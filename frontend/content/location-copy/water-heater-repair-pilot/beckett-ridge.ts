@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was begun in the 1970s and mostly built in the 1980s and 90s, so a water heater call here is rarely about old plumbing. Census figures put the median year built at 1990. What we see instead is a tank that has reached the end of its run, or one failed part on a newer heater. About one home in four is a condo or townhome, where the heater sits in a tight closet against a shared wall. We test it and price it before work.',
+    'Beckett Ridge was begun in the 1970s and mostly built in the 1980s and 90s, and Census figures put the median year built at 1990, so a water heater call here is rarely about old plumbing. What we see instead is a tank that has reached the end of its run, or one failed part on a newer heater. About one home in four is a condo or townhome, where the heater sits in a tight closet against a shared wall, and that cramped spot shapes how we work on it. Either way, we test the heater and price the job before any work starts.',
   emergencyParagraph:
-    'A Beckett Ridge tank leak can reach a shared wall: close the cold supply valve, cut gas or power. Smelling gas, get out with no switches flipped and phone the gas company from the street. A carbon monoxide alarm sends everyone outdoors. Babies, older relatives and the unwell can’t wait; we come same day on most calls, weekends too.',
+    'A tank leak in Beckett Ridge can reach a shared wall, so close the cold supply valve and cut the gas or power. If you smell gas, get out with no switches flipped and phone the gas company from the street, and if a carbon monoxide alarm goes off, everyone heads outdoors. Babies, older relatives and the unwell can’t wait, so we come same day on most calls, weekends too.',
   commonIntro:
     'Beckett Ridge homes are mostly from the 1980s and 90s, including many condos and townhomes. These water heater problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'In Beckett Ridge, a few checks often bring the hot water back. A busy morning of showers drains a tank that then needs a while. The setting knob may have been turned down when someone stored things in the closet. A townhome’s electric heater goes quiet if its breaker trips, and a gas heater stays cold with its supply handle crosswise. With no gas odor, follow the label to light a pilot that went out. If that works, there’s no reason to book. Book when the base is wet, the pilot won’t hold, or the tank pops and rumbles. We trace it, explain, quote flat and test.',
+        body: 'In Beckett Ridge, a few checks often bring the hot water back. A busy morning of showers drains a tank that then needs a while to recover, and the setting knob may have been turned down when someone stored things in the closet. A townhome’s electric heater goes quiet if its breaker trips, and a gas heater stays cold with its supply handle crosswise. With no gas odor, follow the label to light a pilot that went out. If that works, there’s no reason to book. Book when the base is wet, the pilot won’t hold, or the tank pops and rumbles, and we trace the cause, explain it, quote a flat price and test the heater afterward.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Beckett Ridge?',
-        body: 'The heater’s plate shows its install year; trust that over the house’s. Most Beckett Ridge homes were built in the 1980s and 90s, and whether the tank is original varies from house to house. On a sound shell, we replace thermocouples, gas controls, elements, thermostats, relief valves and dip tubes. A shell that leaks has to come out. Both prices are written down and the call is yours. Condo and townhome closets cap the size of a new heater, so we measure the space and vent first. When a permit applies, we pull it and handle the inspection.',
+        body: 'The heater’s plate shows its install year, so trust that over the house’s. Most homes in Beckett Ridge were built in the 1980s and 90s, and whether the tank is original varies from house to house. On a sound shell, we replace thermocouples, gas controls, elements, thermostats, relief valves and dip tubes, but a shell that leaks has to come out. Both prices are written down and the call is yours. If you go with a new heater, condo and townhome closets cap its size, so we measure the space and vent first. When a permit applies, we pull it and handle the inspection.',
       },
     ],
     whyTitle: 'Why Beckett Ridge Homeowners Call Us',

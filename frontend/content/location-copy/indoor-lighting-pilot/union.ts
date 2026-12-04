@@ -31,7 +31,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Union',
-        body: 'In Union, builders often picked one fixture style for the whole house, so we start again from each room’s job. The kitchen wants bright task light at the island and along the counters, from recessed cans or strips tucked under the cabinets. A great room looks warmer with a soft overall layer plus accent light on a mantel, shelving or artwork. Bedrooms get fixtures chosen for the furniture, baths get light aimed at the mirror, and a lower level gets even coverage into every corner. When one light dies, swap in a fresh bulb and look at the wall switch and the breaker.',
+        body: 'In Union, builders often picked one fixture style for the whole house, so we start again from each room’s job. The kitchen wants bright task light at the island and along the counters, from recessed cans or strips tucked under the cabinets. A great room looks warmer with a soft overall layer plus accent light on a mantel, shelving or artwork. Bedrooms get fixtures chosen for the furniture, baths get light aimed at the mirror, and a lower level gets even coverage into every corner. Later on, if one of those lights dies, swap in a fresh bulb and look at the wall switch and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Union',
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of new indoor lighting for a house in Union?',
-        a: 'The fixtures you pick, any box that needs fixing, any room that needs its own circuit or fresh cable, and how much of the house goes in the plan. You see one flat figure and approve it before we start, and qualifying homeowners can finance the work.',
+        a: 'The price comes from the fixtures you pick, any box that needs fixing, any room that needs its own circuit or fresh cable, and how much of the house goes in the plan. You see one flat figure and approve it before we start, and qualifying homeowners can finance the work.',
       },
       {
         q: 'Which kind of light suits which room in a newer house?',

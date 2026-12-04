@@ -31,7 +31,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it when nobody knows who last had the AC open, when you’ve owned the house only a few months, or when water collects under the basement coil. A new buzz from the side yard is a reason, as is a two-family landlord who wants both sides covered on one trip. A system tuned last spring that still cools every room can skip a year. An AC blowing warm air or frosting its pipes calls for AC Repair. When we’ve already told you the system is near the end, steer that money toward AC Installation & Replacement. Window units are outside our work.',
+        body: 'Book it when nobody knows who last had the AC open, when you’ve owned the house only a few months, or when water collects under the basement coil. A new buzz from the side yard is a reason too, and so is a two-family landlord who wants both sides covered on one trip. A system tuned last spring that still cools every room can skip a year. Some problems are past what a tune-up does: an AC blowing warm air or frosting its pipes calls for AC Repair, and when we’ve already told you the system is near the end, steer that money toward AC Installation & Replacement. Window units are outside our work.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Cheviot',

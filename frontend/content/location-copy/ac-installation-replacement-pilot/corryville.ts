@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville is two neighborhoods stacked on one map, and that decides what a new AC involves. Census figures show 33.4% of units from 1939 or earlier, many of them old houses carved into flats, and 40.2% from 2000 onward, many in big apartment blocks. The old ones had cooling squeezed in later through closets and attics, with condensers tucked behind the building. With 92.7% of homes rented, the owner or manager makes every replacement decision. Quotes are flat and agreed before work, and we’ll say when a repair is enough.',
+    'Corryville is two neighborhoods stacked on one map, and that decides what a new AC involves. Census figures show 33.4% of units from 1939 or earlier, many of them old houses carved into flats, and 40.2% from 2000 onward, many in big apartment blocks. The old ones had cooling squeezed in later through closets and attics, with condensers tucked behind the building, so a replacement there means working around those tight paths. With 92.7% of homes rented, the owner or manager makes every replacement decision, and we give them a flat quote agreed before work, along with a plain word when a repair is enough.',
   emergencyParagraph:
-    'Top-floor flats by campus overheat fast, putting grandparents, newborns and asthmatic or sick tenants at risk. About 21 days a year pass 90F, by National Weather Service count. Water seeping into the flat below, or a breaker that trips again, means cutting the power. Given a matching unit, owners usually see it swapped that day, weekends included.',
+    'Top-floor flats by campus overheat fast, and that heat puts grandparents, newborns and asthmatic or sick tenants at risk, especially on the roughly 21 days a year that pass 90F by National Weather Service count. If water is seeping into the flat below, or a breaker trips again after a reset, cut the power to the unit before it does more damage. Given a matching unit, owners usually see it swapped that day, weekends included.',
   commonIntro:
     'Converted old houses and newer apartment buildings both show these signs when cooling equipment is finished:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Corryville',
-        body: 'Each flat gets sized by its own heat load, not by the label on whatever was there before. A unit too big for a small apartment short-cycles and leaves it damp, which tenants notice fast. Ducts in converted houses get checked for size and leaks. The condenser has to match the indoor coil and air handler, and it needs a level spot with clearance, often behind the building. With 57.5% of homes heating with electricity, a heat pump that also heats is often the simplest match. We file the city mechanical permit.',
+        body: 'Each flat gets sized by its own heat load, not by the label on whatever was there before. A unit too big for a small apartment short-cycles and leaves it damp, which tenants notice fast. Ducts in converted houses get checked for size and leaks, since the right unit on a leaky duct still leaves rooms short. The condenser has to match the indoor coil and air handler, and it needs a level spot with clearance, often behind the building. With 57.5% of homes heating with electricity, a heat pump that also heats is often the simplest match, and whichever we install, we file the city mechanical permit.',
       },
       {
         title: 'Financing a New AC in Corryville',
-        body: 'Owners can finance new air conditioners, one unit or a whole building’s worth, with an instant credit decision on approval. Paying off early costs nothing extra. The flat price is signed before work starts, so a tenant without cooling in a heat wave isn’t left waiting on the budget. Spreading several replacements across one plan is easier to manage than a string of emergency calls.',
+        body: 'Owners can finance new air conditioners, one unit or a whole building’s worth, with an instant credit decision on approval and nothing extra for paying off early. The flat price is signed before work starts, so a tenant without cooling in a heat wave isn’t left waiting on the budget, and spreading several replacements across one plan is easier to manage than a string of emergency calls.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Corryville Choose Us for AC Installation',

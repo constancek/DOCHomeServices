@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Goshen means two things, the old crossroads on State Route 28 and the much larger township around it, and the emergencies differ between them. Census figures date the crossroads houses to a median of 1957, while the township’s median is 1983, with roughly one home in seven a mobile home. Prewar pipe at the center tends to split; newer and manufactured homes elsewhere lose supply lines and water heaters. Either way, the water stops first and you approve a fixed price before the repair.',
   emergencyParagraph:
-    'A broken supply line pouring onto a finished floor, or wastewater oozing out of a tub drain where grandchildren splash, gets worse each hour. The region racks up about 100 freezing nights a year, rough on pipe beneath a mobile home or tucked in an exterior wall. Across Goshen Township, most callers have a plumber that day, Sundays included.',
+    'A broken supply line pouring onto a finished floor, or wastewater oozing out of a tub drain where grandchildren splash, gets worse each hour. Winter adds its own risk, since the region racks up about 100 freezing nights a year, rough on pipe beneath a mobile home or tucked in an exterior wall. Across Goshen Township, most callers have a plumber that day, Sundays included.',
   commonIntro:
     'Detached houses, a large share of mobile homes and a small prewar center make up Goshen. These four emergencies come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Goshen',
-        body: 'With most of the township built since 1980, a failing water heater is one of the likelier emergencies around Goshen. Rust-colored water pooling under the tank, or showers gone cold in a full house, earns a repair or a fresh tank or tankless heater during that visit if it can be done. Wastewater surfacing in a tub while other drains gurgle points to a choked main, which we clear quickly. A toilet stuck refilling, or every faucet fading to a dribble, gets the same urgency. Safety gets restored before the lasting repair goes in.',
+        body: 'With most of the township built since 1980, a failing water heater is one of the likelier emergencies around Goshen. Rust-colored water pooling under the tank, or showers gone cold in a full house, earns a repair or a fresh tank or tankless heater during that visit if it can be done. Other calls get the same speed: wastewater surfacing in a tub while other drains gurgle points to a choked main, which we clear quickly, and a toilet stuck refilling or every faucet fading to a dribble gets the same urgency. In each case safety gets restored before the lasting repair goes in.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Goshen',

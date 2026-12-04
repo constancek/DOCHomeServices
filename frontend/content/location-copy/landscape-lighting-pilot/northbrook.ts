@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'In Northbrook, most houses went up in the 1960s and 1970s, and the median year is 1970 by Census figures, so the usual yard has a front lawn, shrubs hugging the foundation, a driveway and backyard trees that reached full size long ago. Apartment and townhouse properties off Colerain Avenue and Pippin Road add shared lawns and walks run by an association or manager. A few houses still carry a dim kit from years back. We tour the yard with you, map the fixtures and quote one flat rate first.',
+    'In Northbrook, most houses went up in the 1960s and 1970s, and the median year is 1970 by Census figures, so the usual yard has a front lawn, shrubs hugging the foundation, a driveway and backyard trees that reached full size long ago. Apartment and townhouse properties off Colerain Avenue and Pippin Road add shared lawns and walks run by an association or manager. A few houses still carry a dim kit from years back, which we look over before planning anything new. We tour the yard with you, map the fixtures and quote one flat rate first.',
   commonIntro:
     'Around Colerain Avenue and Pippin Road, these four lighting requests come up most in Northbrook.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Northbrook',
-        body: 'Houses from that era usually take well lights or small spots among the foundation shrubs, short path heads beside the walk and drive, and uplights under the big backyard trees. A low flood skimming the side of the house fills the gloomy stretch to the back door. Every head is LED, drawing so little that the tail of the run never sags. A photocell or timer sets the hours, zones separate front from back, and dimming, motion or smart home control are optional. If one stretch goes dark, look for a cable nicked by an edger or a garden spade.',
+        body: 'Houses from that era usually take well lights or small spots among the foundation shrubs, short path heads beside the walk and drive, and uplights under the big backyard trees. A low flood skimming the side of the house fills the gloomy stretch to the back door. Every head is LED, and because each one draws so little, the fixtures at the tail of the run never sag. A photocell or timer sets the hours, zones keep the front separate from the back, and dimming, motion or smart home control can be added if you want them. Because the cable runs through beds and lawn, if one stretch goes dark later, look first for a spot where an edger or a garden spade may have nicked it.',
       },
       {
         title: 'Landscape Lighting Design in Northbrook',
@@ -52,7 +52,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'What helps yard lighting last through winter in Northbrook?',
-        a: 'NOAA counts about 100 nights a year at or below freezing at CVG. Lighting that comes through them has sealed joints, burial-rated cable and wet-location fixtures. What fails first is a wire nut in damp soil or a transformer half sunk in a snowbank.',
+        a: 'Sealed joints, burial-rated cable and wet-location fixtures, because NOAA counts about 100 nights a year at or below freezing at CVG and the lighting has to come through every one of them. What fails first is a wire nut in damp soil or a transformer half sunk in a snowbank.',
       },
     ],
   },

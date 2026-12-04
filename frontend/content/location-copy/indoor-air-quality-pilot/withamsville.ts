@@ -31,7 +31,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In Withamsville, filtration or humidity work makes sense when a sneezy or wheezy household member feels worse inside, when a pet shares the apartment, when the basement under an older house smells of mildew, or when the heat leaves knuckles cracked by February. It isn’t worth it when the filter is gray and matted; put in a new one first. A portable purifier can usually manage one close bedroom. Water seeping from a leak needs the leak repaired before equipment. If you smell gas or a carbon monoxide alarm sounds, get out first. Between visits, keep vents unblocked and run the bath fan.',
+        body: 'In Withamsville, filtration or humidity work makes sense when a sneezy or wheezy household member feels worse inside, when a pet shares the apartment, when the basement under an older house smells of mildew, or when the heat leaves knuckles cracked by February. It isn’t worth it when the filter is gray and matted; put in a new one first and see how the house feels. A portable purifier can usually manage one close bedroom, and water seeping from a leak needs the leak repaired before any equipment goes in. Safety comes ahead of all of it: if you smell gas or a carbon monoxide alarm sounds, get out first. Between visits, keep vents unblocked and run the bath fan.',
       },
       {
         title: 'Humidity and Filtration for Homes in Withamsville',

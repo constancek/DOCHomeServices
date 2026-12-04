@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright is mostly mid-century and later, with Census figures putting the median home at 1974. A new water heater here is usually a basement or utility-room swap with decent room around it, though the gas line, the vent connector and the valves may date from the original build. Rentals are a real share of the city too: 29.3% of homes are rented, so landlords call us about as often as owners. If a thermostat or element turns out to be the fault, we fix that and the tank stays.',
+    'Fort Wright is mostly mid-century and later, with Census figures putting the median home at 1974. A new water heater here is usually a basement or utility-room swap with decent room around it, though the gas line, the vent connector and the valves may date from the original build. Rentals are a real share of the city too: 29.3% of homes are rented, so landlords call us about as often as owners. Not every call ends in a new tank, either, because if a thermostat or element turns out to be the fault, we fix that and the tank stays.',
   emergencyParagraph:
-    'Water coming off the tank: close the cold valve at its top, then the gas or power. Gas smell: go outdoors, leave switches and pilot alone, then reach the gas company. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill make no hot water urgent; replacement is same day on most calls, weekends included.',
+    'If water is coming off the tank, close the cold valve at its top, then shut off the gas or power. A gas smell means going outdoors, leaving the switches and pilot alone, and reaching the gas company from there, and a carbon monoxide alarm means everyone gets out. With babies, older relatives or anyone ill in the house, no hot water is urgent, and replacement is same day on most calls, weekends included.',
   commonIntro:
     'In Fort Wright we mostly replace aging tanks in 1950s to 1990s houses, plus heaters in apartment units. The signs we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Fort Wright',
-        body: 'In a house from the 1960s or 1970s, the heater has often been replaced once already, and that one is now wearing out too. A new tank recovers quicker and holds an even temperature, so back-to-back showers don’t fade to lukewarm. The job renews the shutoff, the relief valve and the water and gas connectors, and we check the vent while it’s apart. Where the lower level has been finished, a leak-free tank protects floors and drywall. For a landlord, it means fewer tenant calls. Capacity is matched to the household.',
+        body: 'In a house from the 1960s or 1970s, the heater has often been replaced once already, and that one is now wearing out too. A new tank, with its capacity matched to the household, recovers quicker and holds an even temperature, so back-to-back showers don’t fade to lukewarm. The job renews the shutoff, the relief valve and the water and gas connectors, and we check the vent while it’s apart. Where the lower level has been finished, a leak-free tank protects floors and drywall, and for a landlord it means fewer tenant calls.',
       },
       {
         title: 'Choosing the Right New Water Heater in Fort Wright',
@@ -42,11 +42,11 @@ export const fortWright: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Wright Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace heaters in mid-century basements and rental units across Fort Wright, each quoted flat before work. Licensed and insured, background checks and drug tests on every employee, family owned since 1993.',
+      'We replace heaters in mid-century basements and rental units across Fort Wright, each quoted flat before work. Our technicians are licensed and insured, every employee passes background checks and drug tests, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a water heater replacement cost in Fort Wright?',
-        a: 'A flat rate, set before work. Tank type, fuel, venting and how easy the heater is to reach decide it. A basement swap with clear access is a lighter job than a cramped rental closet. You approve the figure first, and weekends carry no overtime.',
+        a: 'A flat rate, set before work. Tank type, fuel, venting and how easy the heater is to reach decide it, so a basement swap with clear access is a lighter job than a cramped rental closet. You approve the figure first, and weekends carry no overtime.',
       },
       {
         q: 'Should I fix or replace the water heater in my house in Fort Wright?',

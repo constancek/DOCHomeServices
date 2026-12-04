@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Cherry Grove',
-        body: 'On these upland lots, the systems we put in draw from a 12-volt transformer, which costs little to run and is safe to dig near. Line-voltage heads, or an added circuit, typically need an electrical permit through Inspection Bureau, Inc. (IBI), and we take care of it where it applies. Head count and cable footage set your price. We lay soil-rated cable sized for long runs, weatherproof every joint and hang the transformer high on the wall.',
+        body: 'On these upland lots, the systems we put in draw from a 12-volt transformer, which costs little to run and is safe to dig near. Line-voltage heads, or an added circuit, typically need an electrical permit through Inspection Bureau, Inc. (IBI), and we take care of it where it applies. We lay soil-rated cable sized for long runs, weatherproof every joint and hang the transformer high on the wall, and your price comes down to the head count and the cable footage.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Landscape Lighting',

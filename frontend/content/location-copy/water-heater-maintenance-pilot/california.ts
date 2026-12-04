@@ -27,11 +27,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in California',
-        body: 'Minerals come in with the water and pile up on the bottom of the tank. The burner, or the elements, heats through that pile, so you get growling and less hot water per fill. We drain and flush it, opening a stiff old drain valve slowly so it seats again. The anode rod, which corrodes first to protect the steel, comes out and is priced if it’s down to bare wire. The relief valve gets lifted, its outlet pipe followed. Gas units get the burner, pilot, vent and gas joint checked; electric, the elements and thermostats; both, the shutoff and lines. Any repair is priced and waits for your okay.',
+        body: 'Minerals come in with the water and pile up on the bottom of the tank. The burner, or the elements, heats through that pile, so you get growling and less hot water per fill. We drain and flush it, opening a stiff old drain valve slowly so it seats again. The anode rod, which corrodes first to protect the steel, comes out and is priced if it’s down to bare wire. The relief valve gets lifted and its outlet pipe followed. After that we check the burner, pilot, vent and gas joint on a gas unit, or the elements and thermostats on an electric one, and the shutoff and lines on both. Any repair is priced and waits for your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A heater that works and has never been drained is a good candidate, and so is one in a house in California you bought without any record of it. Growling that started recently, or a rental with two or three tanks, also earns a visit. A heater leaking through its own shell does not; the fix there is a new one, and flushing can’t patch steel. Rusty hot water and a tank on borrowed time get the same answer from us: keep that money for the replacement. Between visits, an owner who’s comfortable with a hose can drain off some water. Once a year is the advice we give.',
+        body: 'A heater that works and has never been drained is a good candidate, and so is one in a house in California you bought without any record of it. Growling that started recently, or a rental with two or three tanks, also earns a visit. A heater leaking through its own shell does not; the fix there is a new one, and flushing can’t patch steel. Rusty hot water and a tank on borrowed time get the same answer from us: keep that money for the replacement. Between our visits, an owner who’s comfortable with a hose can drain off some water, and once a year is the service schedule we advise.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in California',
@@ -40,7 +40,7 @@ export const california: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in California Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Families in California tend to stay put and like knowing what shape the heater in the basement is in. Licensed and insured technicians, background checks and drug tests on everyone we employ, and a flat price agreed first.',
+      'Families in California tend to stay put and like knowing what shape the heater in the basement is in. The technicians we send are licensed and insured, everyone we employ passes background checks and drug tests, and the flat price is agreed first.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for water heater maintenance in California?',

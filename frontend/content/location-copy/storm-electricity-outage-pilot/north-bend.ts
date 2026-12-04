@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'If yours is the only porch black once your street in North Bend is lit again, a storm has likely wrecked part of the homeowner’s own mast, meter box or panel, and the utility won’t switch that back on before a licensed electrician rebuilds it. Roughly a third of the village went up since 2000, Census figures show, yet over a quarter is pre-1940. Older places often keep a roof mast and their first entrance cable, while the new ones lose circuit boards to spikes. Photos and pricing come first.',
+    'If yours is the only porch black once your street in North Bend is lit again, a storm has likely wrecked part of the homeowner’s own mast, meter box or panel, and the utility won’t switch that back on before a licensed electrician rebuilds it. What breaks depends a lot on the age of the house. Roughly a third of the village went up since 2000, Census figures show, yet over a quarter is pre-1940. Older places often keep a roof mast and their first entrance cable, while the new ones lose circuit boards to spikes. Whichever kind you have, photos and pricing come first.',
   emergencyParagraph:
-    'Without power in North Bend, there’s no furnace or AC and no sump, and rainwater may still be running down off the hill. Spot a fallen wire and it’s 911, then the utility, before any electrician. By the next morning we’re juggling a crowded list, though most households still get a visit that day, weekend or weekday.',
+    'Without power in North Bend, there’s no furnace or AC and no sump, and rainwater may still be running down off the hill. If you spot a fallen wire, call 911, then the utility, before any electrician. Our list gets crowded by the morning after a storm, though most households still get a visit that day, weekend or weekday.',
   commonIntro:
     'From the riverside up into the hills of North Bend, older houses, new builds and condo rows give way at these four points:',
   localFaqs: [
     {
       q: 'Our condo building in North Bend has a damaged meter bank, so who signs off the repair?',
-      a: 'Roughly one home in six in the village is attached, and gear bolted to a shared exterior wall normally needs the association’s blessing before anybody touches it. Show the board your photos. We record the damage, quote the association, and look after permit and inspection paperwork once it gives the word.',
+      a: 'The association usually does. Roughly one home in six in the village is attached, and gear bolted to a shared exterior wall normally needs the association’s blessing before anybody touches it, so show the board your photos. We record the damage, quote the association, and look after permit and inspection paperwork once it gives the word.',
     },
     {
       q: 'Why does half of my house in North Bend have power and half doesn’t after a storm?',
@@ -33,7 +33,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in North Bend',
-        body: 'Lawns, driveways and the sloping yards in North Bend can all hide a fallen line after a storm, and each one deserves to be handled like a live wire. Stand well clear, get kids and pets inside, and leave tangled branches alone. Ring 911 and the utility ahead of any electrician. A portable generator belongs in the open air, away from windows and doors, with appliances cabled straight to it. Feeding an outlet or the panel with no transfer switch drives current back up the line and can kill a lineworker. Once a main breaker trips twice, stop. Let us know about the meter or mast before the cleanup begins.',
+        body: 'Lawns, driveways and the sloping yards in North Bend can all hide a fallen line after a storm, and each one deserves to be handled like a live wire. Stand well clear, get kids and pets inside, and leave tangled branches alone, then ring 911 and the utility ahead of any electrician. If you run a portable generator while you wait, it belongs in the open air, away from windows and doors, with appliances cabled straight to it. Feeding an outlet or the panel with no transfer switch drives current back up the line and can kill a lineworker. Inside, once a main breaker trips twice, stop resetting it. And if the storm damaged the meter or mast, let us know before the cleanup begins.',
       },
       {
         title: 'Surge Damage After a Storm in North Bend',
@@ -46,11 +46,11 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in North Bend still dark when the neighbours have power?',
-        a: 'Utility workers repair their own lines and call it done at the meter. A box ripped loose or a mast bent over is customer equipment they refuse to energise, so your power waits until a licensed electrician has rebuilt it and an inspector has passed it.',
+        a: 'Utility workers repair their own lines and call it done at the meter. A box ripped loose or a mast bent over is customer equipment they refuse to energize, so your power waits until a licensed electrician has rebuilt it and an inspector has passed it.',
       },
       {
         q: 'What paperwork will my insurer expect after storm damage in North Bend?',
-        a: 'Adjusters generally look for photographs taken before anybody moved the wreckage and an invoice itemised part by part. Damage beyond the meter on your side goes through your own homeowner policy, with the utility playing no role. We photograph on arrival and spell out each item. Qualifying homeowners can finance it.',
+        a: 'Adjusters generally look for photographs taken before anybody moved the wreckage and an invoice itemized part by part. Because damage beyond the meter on your side goes through your own homeowner policy, with the utility playing no role, we photograph on arrival and spell out each item on the bill. Qualifying homeowners can finance it.',
       },
       {
         q: 'How soon can you get an electrician to North Bend after a storm?',

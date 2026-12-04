@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Gas is scarce in Landen. Census figures show 88.4% of homes heating with electricity, and that count lumps heat pumps together with electric furnaces, so our first question is what sits in your utility closet. Most houses around the lake date from the 1980s and 1990s, meaning the furnace has often been swapped once, and the townhomes and condos tuck theirs into narrow closets. A heat pump goes to heat pump service. You’ll hear a fixed price up front, and a straight answer if your furnace needs nothing.',
+    'Gas is scarce in Landen. Census figures show 88.4% of homes heating with electricity, and that count lumps heat pumps together with electric furnaces, so our first question is what sits in your utility closet; if it turns out to be a heat pump, it goes to heat pump service instead. Most houses around the lake date from the 1980s and 1990s, meaning the furnace has often been swapped once, and the townhomes and condos tuck theirs into narrow closets. You’ll hear a fixed price up front, and a straight answer if your furnace needs nothing.',
   commonIntro:
     'In condos, townhomes and houses from the 1980s and 1990s around Landen Lake, these usually lead to a booking:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const landen: LocationServiceCopy = {
     },
     {
       q: 'Is servicing a furnace wedged in a condo closet any different in Landen?',
-      a: 'Same checklist, less elbow room. In a narrow closet we pull the filter, drop the blower and inspect the elements or burners with the door wide open, and stored items have to come out first. Mention the closet when you book. Access is built into the flat price, which you hear beforehand.',
+      a: 'Same checklist, less elbow room. In a narrow closet we pull the filter, drop the blower and inspect the elements or burners with the door wide open, which means any stored items have to come out first. Mention the closet when you book so we arrive expecting it. The tight access is built into the flat price, and you hear that price beforehand.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Landen',
-        body: 'On an electric furnace, which is what most houses in Landen have, the visit runs like this. The filter is checked and replaced if it’s caked. The blower wheel and motor get cleaned and inspected. We test the thermostat, check every wire lug and electrical connection, and confirm the limit switch opens when it should. On the rare gas furnace we add the flame sensor, pressure switch, burners, igniter and flame, a crack inspection of the heat exchanger and a look at the vent and flue. Closet units get the same attention, just slower. A complete heat cycle ends it. Repairs carry a price, and none happen without your go-ahead.',
+        body: 'Most houses in Landen have an electric furnace, and on one of those the visit starts at the filter, which we check and replace if it’s caked. With fresh airflow sorted, the blower wheel and motor get cleaned and inspected, and then we move to the controls: we test the thermostat, check every wire lug and electrical connection, and confirm the limit switch opens when it should. The rare gas furnace adds its own list, covering the flame sensor, pressure switch, burners, igniter and flame, a crack inspection of the heat exchanger and a look at the vent and flue. A unit tucked in a closet gets the same attention, just more slowly. A complete heat cycle ends the visit, and if it turns up a repair, that repair carries a price and nothing happens without your go-ahead.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its keep in Landen for a furnace without any service history, a home you closed on this year, a new rattle or squeal, short cycling, or a burnt smell that doesn’t fade once the heat has run a few days. Pass on it if a technician went over the furnace last fall and nothing has changed. No heat at all calls for Furnace Repair. Once we’ve found the heat exchanger cracked on a gas unit, save the tune-up money for its replacement. A heat pump should get heat pump service instead. Between visits, swap out a dusty filter and keep supply registers open. Annual is right.',
+        body: 'A tune-up earns its keep in Landen for a furnace without any service history, a home you closed on this year, a new rattle or squeal, short cycling, or a burnt smell that doesn’t fade once the heat has run a few days. Pass on it if a technician went over the furnace last fall and nothing has changed. Some problems call for a different visit altogether: no heat at all calls for Furnace Repair, and once we’ve found the heat exchanger cracked on a gas unit, save the tune-up money for its replacement. A heat pump should get heat pump service instead. Annual is the right rhythm, and between visits you can swap out a dusty filter and keep supply registers open.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Landen',
-        body: 'Electric furnaces are the norm in Landen. Our checks cover each heating element, the sequencers that stage them, wiring and terminals, and airflow across the element bank, since a weak blower is what overheats them. Gas furnaces are uncommon here; on those we look over burners, igniter, flame sensor, gas fitting, heat exchanger and venting. Townhome closets follow the same list.',
+        body: 'Electric furnaces are the norm in Landen, so our checks cover each heating element, the sequencers that stage them, wiring and terminals, and airflow across the element bank, since a weak blower is what overheats them. Gas furnaces are uncommon here, but on those we look over burners, igniter, flame sensor, gas fitting, heat exchanger and venting. A furnace squeezed into a townhome closet gets the same full list.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of furnace maintenance decided in Landen?',
-        a: 'It’s a flat rate, stated before we begin. Fuel type, how tight the closet or basement is, and whatever the inspection turns up decide it. A condo closet takes more effort than an open basement. A repair is quoted separately, and it waits for your yes.',
+        a: 'It’s a flat rate, stated before we begin. Fuel type, how tight the closet or basement is, and whatever the inspection turns up decide it, so a furnace in a condo closet takes more effort than one in an open basement. Any repair is quoted separately, and it waits for your yes.',
       },
       {
         q: 'How often should a furnace in Landen be looked at, and when?',

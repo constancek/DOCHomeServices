@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Most Avondale homes are rented, so a water heater repair here usually goes through an owner or property manager. Census figures put the rental share at 76.1%, and about a quarter of units are in three- and four-family buildings, often with a tank per apartment in a shared basement. About 43% of the housing predates 1940, and those older buildings tend to keep heaters next to old venting. We find the fault and quote it before any repair.',
+    'Most Avondale homes are rented, so a water heater repair here usually goes through an owner or property manager. Census figures put the rental share at 76.1%, and about a quarter of units are in three- and four-family buildings, often with a tank per apartment in a shared basement. About 43% of the housing predates 1940, and those older buildings tend to keep heaters next to old venting, so the vent is part of what we look at. Whatever the setup, we find the fault and quote it before any repair.',
   emergencyParagraph:
-    'A tank dribbling onto the floor gets its cold inlet handle turned off, then its gas or breaker. A gas odor or a carbon monoxide alarm gets your household out the door; touch nothing electrical and reach Duke Energy from the sidewalk. Mention a newborn or older relative when you report it. Same day on most calls, weekends included.',
+    'If a tank is dribbling onto the floor, turn off its cold inlet handle, then its gas or breaker. A gas odor or a carbon monoxide alarm is different: get your household out the door, touch nothing electrical and reach Duke Energy from the sidewalk. Mention a newborn or older relative when you report it, and we reach most calls the same day, weekends included.',
   commonIntro:
     'Avondale water heater calls come mostly from two- to four-family buildings and older single houses. These are the usual ones:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const avondale: LocationServiceCopy = {
     },
     {
       q: 'Is a permit needed to replace a water heater in Avondale?',
-      a: 'We pull the permit where one is needed, so owners don’t have to chase it. A repair to the heater in place, such as a new thermocouple or element, is done on the visit. In a three- or four-family building, we can look at every unit’s heater on the same trip.',
+      a: 'Where one is needed, we pull the permit, so owners don’t have to chase it. Plenty of visits never reach a replacement, though, because a repair to the heater in place, such as a new thermocouple or element, is done on the visit. In a three- or four-family building, we can look at every unit’s heater on the same trip.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Avondale?',
-        body: 'An Avondale building may be from the 1920s, but its water heater could be a few years old, so check the label for the date. Elements, thermostats, thermocouples, gas valves and anode rods are repairs, and on a sound tank they’re the sensible choice. A tank leaking through its body is a replacement, because no part fixes it. Owners get both prices and decide. Where several units share one basement, we look at the neighboring tanks too and flag any that look close to failing. Tankless can save closet space, but we only suggest it where it fits.',
+        body: 'A building in Avondale may be from the 1920s, but its water heater could be a few years old, so check the label for the date. Elements, thermostats, thermocouples, gas valves and anode rods are repairs, and on a sound tank they’re the sensible choice. A tank leaking through its body is a replacement, because no part fixes it. Owners get both prices and decide. Where several units share one basement, we look at the neighboring tanks too and flag any that look close to failing. Tankless can save closet space, but we only suggest it where it fits.',
       },
     ],
     whyTitle: 'Why Avondale Landlords and Residents Call Us for Water Heater Repair',
@@ -42,7 +42,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Avondale?',
-        a: 'Two things set it: what broke, and gas versus electric. A thermocouple is a modest part, while a gas control valve or two elements cost more. Owners receive one flat-rate quote after diagnosis and say yes before any work. Saturday and Sunday calls carry no overtime.',
+        a: 'Two things set it: what broke, and whether the heater runs on gas or electric. A thermocouple is a modest part, while a gas control valve or a pair of elements costs more. Once we’ve diagnosed it, owners receive one flat-rate quote and say yes before any work, and Saturday and Sunday calls carry no overtime.',
       },
       {
         q: 'Should an Avondale landlord repair or replace a water heater?',

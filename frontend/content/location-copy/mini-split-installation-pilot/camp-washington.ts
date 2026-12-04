@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Housing in Camp Washington is old almost without exception. Census figures show a median year built of 1938 and 88.9% built in 1939 or earlier, with nothing reported from 1980 on. That means small houses, doubles and small walk-ups that went up with no thought of central air, where ducts would mean gutting plaster. Ductless heads skip all that. About four in five homes are rented, so the building owner is the one who books us. We quote one price up front and tell owners when ductless doesn’t fit.',
+    'Housing in Camp Washington is old almost without exception. Census figures show a median year built of 1938 and 88.9% built in 1939 or earlier, with nothing reported from 1980 on. That means small houses, doubles and small walk-ups that went up with no thought of central air, where ducts would mean gutting plaster, and ductless heads skip all of that. About four in five homes are rented, so the building owner is the one who books us, and we quote that owner one price up front and say so when ductless doesn’t fit.',
   commonIntro:
     'In the doubles, walk-ups and small old houses between Colerain Avenue and the Mill Creek, these are the jobs owners call us about most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Camp Washington',
-        body: 'A studio or single room takes one head on its own outdoor unit. A two-bedroom flat can run several heads off one multi-zone condenser. We calculate each room’s load against a Cincinnati summer, since a head that’s too big switches off before the humidity comes down. Heads hang high on interior walls, clear of beds and drapes. Outdoor units go on wall brackets where the lot line is tight, or on the roof or a rear pad where the building allows. Line sets and drains exit through a small hole under a cover. Each system gets its own circuit, and we file the city mechanical permit.',
+        body: 'A studio or single room takes one head on its own outdoor unit, while a two-bedroom flat can run several heads off one multi-zone condenser. Either way, we calculate each room’s load against a Cincinnati summer, since a head that’s too big switches off before the humidity comes down. Heads hang high on interior walls, clear of beds and drapes. Outside, the building decides placement: units go on wall brackets where the lot line is tight, or on the roof or a rear pad where the building allows, and the line sets and drains exit through a small hole under a cover. Each system gets its own circuit, and we file the city mechanical permit.',
       },
       {
         title: 'Financing a Mini-Split in Camp Washington',
@@ -40,7 +40,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We schedule around tenants and clean up occupied units before we go. All our techs are licensed, insured, background-checked and drug-tested. Owned by one family since 1993, with no overtime fees.',
+      'We schedule around tenants and clean up occupied units before we go, and the people doing that work are licensed, insured, background-checked and drug-tested techs. The company has been owned by one family since 1993, and none of our jobs carry overtime fees.',
     sharedFaqs: [
       {
         q: 'How do landlords get a price for mini-splits in Camp Washington?',

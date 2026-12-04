@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'Housing here spans the decades. Census figures show a median year of 1975 in Monfort Heights, roughly one in ten homes from before 1940, and close to a quarter from 2000 onward. Panels in the postwar and 1970s houses often fall behind central air, an electric range and a finished lower level, while owners of newer places want a garage charger or a spa. We test breakers, feeders and the meter socket, tell you if one breaker solves it, and lock a price before work starts.',
   emergencyParagraph:
-    'Phone the same day about a scorched odor, a door that’s warm or buzzing, arcing, brown marks, or a breaker that won’t hold after reset. Water from a leak on the panel means don’t touch. Kill a circuit only if your hands are dry and it’s cool. For smoke or fire, leave and dial 911. That holds on weekends too.',
+    'Phone the same day about a scorched odor, a door that’s warm or buzzing, arcing, brown marks, or a breaker that won’t hold after reset, and that holds on weekends too. If water from a leak is reaching the panel, don’t touch it at all. Kill a circuit only if your hands are dry and the panel is cool. For smoke or fire, leave the house and dial 911.',
   commonIntro:
     'From older streets off North Bend Road to newer ones near West Fork Road, these are the panel complaints we hear in Monfort Heights:',
   localFaqs: [
@@ -41,7 +41,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Monfort Heights',
-        body: 'Capacity is worked out from today’s load and your list of plans, never copied off the old box’s label. A worn meter base or service wiring adds to the scope, and the quote shows that line by itself. Duke Energy pulls the meter on swap day and sets it again when we’re done. Everything from the meter base inward is ours. Permit and final inspection are in the price.',
+        body: 'Capacity is worked out from today’s load and your list of plans, never copied off the old box’s label. If the meter base or service wiring is worn, that adds to the scope, and the quote shows it as its own line. On swap day Duke Energy pulls the meter and sets it again when we’re done, while everything from the meter base inward is ours, with the permit and final inspection included in the price.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Electrical Panel Replacement',

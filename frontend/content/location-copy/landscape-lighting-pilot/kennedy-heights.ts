@@ -12,7 +12,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'I own a two-family in Kennedy Heights. Can the yard lights run without tenants touching a switch?',
-      a: 'Yes. We can put the yard on a photocell so it comes on at dusk, with a timer that turns it off late. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, and automatic controls make that easier. We install lights, not leases.',
+      a: 'Yes. We can put the yard on a photocell so it comes on at dusk, with a timer that turns it off late, and nobody in either unit has to remember a switch. That helps you as the owner too: Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, and automatic controls make that easier. We install lights, not leases.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Kennedy Heights',
-        body: 'Nearly everything we install on this ridge is low-voltage, a 12-volt transformer feeding the yard at a level that costs little to run and is safe to brush against. Rain and snowmelt drain toward every buried joint on a slope, so each gets a sealed connector on direct-burial cable matched to its run. The transformer sits on a GFCI outlet above the drift line. Inspection Bureau, Inc. (IBI) handles city electrical permits, and we file for line-voltage work.',
+        body: 'Nearly everything we install on this ridge is low-voltage, a 12-volt transformer feeding the yard at a level that costs little to run and is safe to brush against. Rain and snowmelt drain toward every buried joint on a slope, so each gets a sealed connector on direct-burial cable matched to its run. The transformer itself sits on a GFCI outlet above the drift line. Any line-voltage work needs a city electrical permit, which Inspection Bureau, Inc. (IBI) handles, and we file it for you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Landscape Lighting',

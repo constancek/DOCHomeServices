@@ -8,7 +8,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I live in the Villages of Roll Hill. Can I hire you directly for LED work?',
-      a: 'Please go through the management office. The fittings belong to the property, so the office approves new lights or dimmers and books us, although changing a dead bulb is fine. Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping the electrical fixtures they supply safe and in working order. We handle lighting, never lease terms.',
+      a: 'Please go through the management office. The fittings belong to the property, so the office approves new lights or dimmers and books us, although changing a dead bulb yourself is fine. Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping the electrical fixtures they supply safe and in working order, which is why the request runs through them. Once they call, we take care of the lighting, and the lease stays with you and the office.',
     },
     {
       q: 'Is LED worth it for stairwells and entries on President Drive?',
@@ -27,7 +27,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in the Villages of Roll Hill',
-        body: 'In the Villages of Roll Hill, switching to LED is the property office’s call, and it usually starts where fixtures eat the most maintenance hours, such as stairwells, entries and unit kitchens. We survey a sample unit or building, propose fittings and positions, map out the wiring, install, then check light levels and code compliance. A diode produces light from a semiconductor rather than a glowing filament, so it draws less power, gives off little heat and runs far longer between swaps, which shortens the maintenance list. A resident with a dead fixture can try a fresh bulb and the wall switch, then report it.',
+        body: 'In the Villages of Roll Hill, switching to LED is the property office’s call, and it usually starts where fixtures eat the most maintenance hours, such as stairwells, entries and unit kitchens. That focus makes sense because a diode produces light from a semiconductor rather than a glowing filament, so it draws less power, gives off little heat and runs far longer between swaps, which shortens the maintenance list. We survey a sample unit or building, propose fittings and positions, map out the wiring, install, then check light levels and code compliance. A resident with a dead fixture can try a fresh bulb and the wall switch, then report it to the office.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in the Villages of Roll Hill',
@@ -52,7 +52,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'What color of light works best in a townhome?',
-        a: 'Most residents are comfortable with warm light near 2700K in the living room and bedrooms, and 3000K in the kitchen and bathroom. A high-CRI lamp helps the kitchen. Very cold light feels harsh at home and belongs in a utility room. A dimmer softens the living room.',
+        a: 'Most residents are comfortable with warm light near 2700K in the living room and bedrooms, and 3000K in the kitchen and bathroom, where a high-CRI lamp also helps the kitchen counters. Very cold light feels harsh at home and belongs in a utility room. In the living room, a dimmer lets that warm light soften further in the evening.',
       },
     ],
   },

@@ -35,12 +35,12 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Alexandria',
-        body: 'In a kitchen in Alexandria, frying and boiling put steam, heat and fine grease into the air. When the kitchen opens onto a family room, that film travels across to it as well. We get sluggish or noisy kitchen fans running right, replace those that can’t keep pace and always duct them outside. Cooking gets cooler, and the cabinet fronts need wiping far less often.',
+        body: 'In a kitchen in Alexandria, frying and boiling put steam, heat and fine grease into the air, and when the kitchen opens onto a family room, that film travels across to it as well. A fan that pulls the air out before it spreads keeps both rooms cleaner. We get sluggish or noisy kitchen fans running right, replace those that can’t keep pace and always duct them outside. Cooking gets cooler, and the cabinet fronts need wiping far less often.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician opens each visit by reading the airflow and finding the duct’s far end. Fans that need a part get the part. Replacements are wired and vented to code for a set figure.',
+      'A licensed electrician opens each visit by reading the airflow and finding the duct’s far end, since those two checks show whether the fan or the vent is the trouble. Fans that need a part get the part, and replacements are wired and vented to code for a set figure.',
     sharedFaqs: [
       {
         q: 'How is an exhaust fan quote put together in Alexandria?',

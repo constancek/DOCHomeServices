@@ -31,16 +31,16 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in College Hill',
-        body: 'Single-zone means one indoor head tied to its own condenser, and it suits one attic or one porch. Multi-zone connects a few heads to one condenser for a whole upper floor. We calculate the cooling each room needs for a Cincinnati summer separately; a head that’s oversized satisfies the thermostat too fast and leaves damp, clammy air. We hang heads near the ceiling where the airflow is clear. The refrigerant lines and drain pass out through a small hole into a tidy cover. A dedicated circuit is part of it, and Duke Energy is only called if the service needs an upgrade. We file the city permit.',
+        body: 'Single-zone means one indoor head tied to its own condenser, and it suits one attic or one porch, while multi-zone connects a few heads to one condenser for a whole upper floor. For either setup we calculate the cooling each room needs for a Cincinnati summer separately, because a head that’s oversized satisfies the thermostat too fast and leaves damp, clammy air behind. We hang heads near the ceiling where the airflow is clear, and the refrigerant lines and drain pass out through a small hole into a tidy cover on the outside wall. A dedicated circuit is part of the install, and Duke Energy is only called if the service needs an upgrade. We file the city permit as well, so that paperwork stays off your list.',
       },
       {
         title: 'Financing a Mini-Split in College Hill',
-        body: 'Financing is offered on ductless systems in College Hill. An application gets a credit answer instantly, and you can pay the loan off early with no penalty. Our flat price is fixed and approved before any wall is drilled. A landlord cooling the flats in a small building, or a couple of rental houses nearby, can bundle the work into one financed job.',
+        body: 'Financing is offered on ductless systems in College Hill, with an instant credit answer on the application and no penalty for paying the loan off early. Because our flat price is fixed and approved before any wall is drilled, you know the amount being financed from the start. A landlord cooling the flats in a small building, or a couple of rental houses nearby, can bundle the work into one financed job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Attics, sunporches and plaster walls in College Hill are routine work for us, and we look at your existing ducts before selling anything. Licensed, insured, background-checked, drug-tested technicians from a family business founded in 1993.',
+      'Attics, sunporches and plaster walls in College Hill are routine work for us, and we look at your existing ducts before selling anything. The technicians who do it are licensed, insured, background-checked and drug-tested, from a family business founded in 1993.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost me in College Hill?',

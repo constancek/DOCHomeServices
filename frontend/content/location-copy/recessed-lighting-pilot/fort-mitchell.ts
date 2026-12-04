@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Along Beechwood Road and the streets off Dixie Highway, recessed lighting in Fort Mitchell often goes into houses built between the 1890s and the 1930s, with plaster on lath overhead and rooms planned around one fixture. Census figures put the median home at 1971, though, so just as many jobs are in drywall ceilings with attic room in mid-century and 1980s houses. About two in five homes are rented, many in apartment and condo buildings. We chalk out each light and agree the price before cutting.',
+    'Along Beechwood Road and the streets off Dixie Highway, recessed lighting in Fort Mitchell often goes into houses built between the 1890s and the 1930s, with plaster on lath overhead and rooms planned around one fixture. Census figures put the median home at 1971, though, so just as many jobs are in drywall ceilings with attic room in mid-century and 1980s houses. About two in five homes are rented, many in apartment and condo buildings. Whatever the ceiling and whoever owns it, we chalk out each light and agree the price before cutting.',
   commonIntro:
     'In Fort Mitchell, an 1890s house on Beechwood Road can sit a few blocks from a 1970s condo. Between them, these are the recessed lighting jobs we see most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'Can I add recessed lights to a house in a National Register district in Fort Mitchell?',
-      a: 'Yes. Beechwood, Fort Mitchell Heights and Old Fort Mitchell are National Register districts, and that listing alone doesn’t restrict private work inside a house. Recessed lights are interior work. The bigger concerns in those older homes are the plaster and the wiring above it, and we check both first.',
+      a: 'Yes. Beechwood, Fort Mitchell Heights and Old Fort Mitchell are National Register districts, and that listing alone doesn’t restrict private work inside a house, which is exactly where recessed lights go. The bigger concerns in those older homes are the plaster and the wiring above it, and we check both first.',
     },
     {
       q: 'I rent an apartment in Fort Mitchell. Can recessed lights be added?',
@@ -31,15 +31,15 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Fort Mitchell',
-        body: 'In a house from the 1920s, one fixture usually hangs over the middle of the room and leaves the edges dim; in a 1970s house, lamps often do the whole job. Downlights fix both, but only with thought-out spacing. Lights placed far apart leave holes of shadow, and too many in a cluster flatten everything. We look the room over, check what the ceiling hides, then position each can above the table, the counters, the chairs and the path through. Housings, wiring, mounting and testing follow, and we’ll suggest a fixture count. A flickering light you own may just need a fresh bulb or an LED-rated dimmer.',
+        body: 'In a house from the 1920s, one fixture usually hangs over the middle of the room and leaves the edges dim; in a 1970s house, lamps often do the whole job. Downlights fix both, but only with thought-out spacing. Lights placed far apart leave holes of shadow, and too many in a cluster flatten everything. We look the room over, check what the ceiling hides, then position each can above the table, the counters, the chairs and the path through. Housings, wiring, mounting and testing follow, and we’ll suggest a fixture count. If a light you already own is flickering, it may just need a fresh bulb or an LED-rated dimmer rather than a new can.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Fort Mitchell',
-        body: 'Plaster ceilings in the older houses along Dixie Highway often have shallow joist bays and original wiring above them, so we protect that wiring and pick housings built for tight spaces. In a mid-century or newer house, the top floor typically sits under insulation, and every can touching it must be IC-rated. Ceilings between apartments or over a garage can be fire-rated and get planned around, not just cut. Expect a new circuit or a load test. Open joists in a remodel make quick work of it; finished plaster takes slow, careful access. We pull the permit wherever new recessed lights require one, which is most jurisdictions here.',
+        body: 'Plaster ceilings in the older houses along Dixie Highway often have shallow joist bays and original wiring above them, so we protect that wiring and pick housings built for tight spaces. In a mid-century or newer house, the top floor typically sits under insulation, and every can touching it must be IC-rated. Ceilings between apartments or over a garage can be fire-rated, so those get planned around rather than simply cut. Whatever the ceiling, adding a run of lights usually means a new circuit or at least a load test on the existing one. Open joists in a remodel make quick work of the install, while finished plaster takes slow, careful access. We pull the permit wherever new recessed lights require one, which is most jurisdictions here.',
       },
       {
         title: 'LED Recessed Lighting by Room in Fort Mitchell',
-        body: 'In a mid-century kitchen in Fort Mitchell, LED downlights over the counters light the work, not the back of your head. Bathrooms get a damp-rated trim. In an early-1900s house, a long upstairs hall can be lit end to end, and accent cans can show off a fireplace or built-in bookcase. LEDs run for years before a change and use less electricity than older bulbs.',
+        body: 'In a mid-century kitchen in Fort Mitchell, LED downlights over the counters light the work, not the back of your head, and in the bathroom they go in with a damp-rated trim. In an early-1900s house, a long upstairs hall can be lit end to end, and accent cans can show off a fireplace or built-in bookcase. Whichever room they serve, LEDs run for years before a change and use less electricity than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Recessed Lighting',

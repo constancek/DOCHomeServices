@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'Silverton is a village of narrow lots and small rental buildings, and a door hanger left here usually gives the reason. Power stays off until the owner’s equipment has been put right by one of our licensed electricians and signed off by the village’s inspector. The median home dates to 1959, Census figures show, with almost three in five homes rented and many in three- and four-unit buildings, so mid-century panels and worn grounding are most of our work. You get the diagnosis, then the price on paper.',
   emergencyParagraph:
-    'With the service cut to a house or building in Silverton, the furnace or AC goes off and the sump pump quits. Keep your distance from any meter box that has broken loose. A fallen wire is for 911 and Duke Energy Ohio first. Most callers get an electrician the same day, weekends no different.',
+    'With the service cut to a house or building in Silverton, the furnace or AC goes off and the sump pump quits, so both comfort and the basement are at stake. Until help arrives, keep your distance from any meter box that has broken loose, and treat a fallen wire as a job for 911 and Duke Energy Ohio first. Most callers get an electrician the same day, weekends no different.',
   commonIntro:
     'On the narrow lots and in the small rental buildings around Silverton, these disconnections come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Silverton',
-        body: 'In Silverton, tags usually cite an unsafe panel, missing grounding, conductors left exposed, or wiring changed in a rental between tenants without a permit. A red tag tells everyone not to energize, and the utility doesn’t hand them out lightly. It stays put while the cause remains, and comes down only after our licensed electrician corrects that cause and the inspector approves the work; cleaning up the look of things won’t do. Keep the hanger. A pulled or locked meter is not to be touched, since Ohio makes meter tampering a criminal offence and it would energize equipment already rejected as unsafe.',
+        body: 'In Silverton, tags usually cite an unsafe panel, missing grounding, conductors left exposed, or wiring changed in a rental between tenants without a permit. A red tag tells everyone not to energize, and the utility doesn’t hand them out lightly. It stays put while the cause remains and comes down only after our licensed electrician corrects that cause and the inspector approves the work, so cleaning up the look of things won’t do. Keep the hanger, because it records what the utility found. A pulled or locked meter is not to be touched, since Ohio makes meter tampering a criminal offense and it would energize equipment already rejected as unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Silverton',

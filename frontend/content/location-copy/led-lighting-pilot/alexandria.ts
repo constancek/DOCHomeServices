@@ -12,7 +12,7 @@ export const alexandria: LocationServiceCopy = {
     },
     {
       q: 'Is it worth putting LED in a dim garage in Alexandria?',
-      a: 'If the garage holds a workbench or a weekend project, yes. One porcelain socket leaves the corners black. Cool fixtures at 4000K or higher suit tools and engines, and spreading a handful across the ceiling on a separate switch gives even light from the door to the back wall.',
+      a: 'If the garage holds a workbench or a weekend project, yes. A single porcelain socket leaves the corners black, and that is usually where the tools and parts end up. Cool fixtures at 4000K or higher suit tools and engines, and spreading a handful across the ceiling on a separate switch gives even light from the door to the back wall.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Alexandria',
-        body: 'Builder dimmers in houses from the 1990s were meant for reflector and filament lamps, a heavier draw than any LED, so the new lamps hum or pulse. Changing to a dimmer rated for LED handles it, and it’s small work. Strips under cabinets take cable fed from a nearby switch loop, and a finished basement or a kitchen loaded with fresh light could need a dedicated circuit. The city of Alexandria takes electrical permit applications, and we file one when a job calls for it. Wiring costs are on paper before we start.',
+        body: 'Builder dimmers in houses from the 1990s were meant for reflector and filament lamps, a heavier draw than any LED, so the new lamps hum or pulse. Changing to a dimmer rated for LED handles it, and it’s small work. Strips under cabinets take cable fed from a nearby switch loop, and a finished basement or a kitchen loaded with fresh light could need a dedicated circuit. The city of Alexandria takes electrical permit applications, and we file one when a job calls for it, with the wiring costs on paper before we start.',
       },
       {
         title: 'LED Color Temperature by Room in Alexandria',
-        body: 'An island kitchen in a newer Campbell County house looks sharp at 3000K, and matching the cabinet strips to the cans keeps the counters from turning two-tone. Lamps with high color rendering keep a salad green instead of grey. Bedrooms and the great room want warmer light, plus a dimmer for movie nights. Garages and workbenches can handle something much cooler.',
+        body: 'An island kitchen in a newer Campbell County house looks sharp at 3000K, and matching the cabinet strips to the cans keeps the counters from turning two-tone. Lamps with high color rendering go a step further and keep a salad green instead of gray. Bedrooms and the great room want warmer light, plus a dimmer for movie nights, while garages and workbenches can handle something much cooler.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting cost to install in Alexandria?',
-        a: 'LED fixtures are cheap these days, so your quote mostly pays for labor and cable. Recessed housings, cabinet strips, a dedicated circuit or dimmers that won’t handle LED are the usual line items. Fixture count, style of lighting and install difficulty fix the flat price you see first. Qualifying homeowners can finance.',
+        a: 'LED fixtures are cheap these days, so your quote mostly pays for labor and cable. The usual line items are recessed housings, cabinet strips, a dedicated circuit or dimmers that won’t handle LED, and fixture count, style of lighting and install difficulty set the flat price you see first. Qualifying homeowners can finance it.',
       },
       {
         q: 'Why are the LEDs on my dimmer flickering in Alexandria?',
@@ -52,7 +52,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature works best in each room in Alexandria?',
-        a: 'Bedrooms and great rooms feel right at 2700K. Kitchens and baths look clean at 3000K, and high-CRI lamps keep food looking like itself on the island. Go to 4000K or beyond only in a garage or workshop, never where the family winds down after supper.',
+        a: 'Bedrooms and great rooms feel right at 2700K, while kitchens and baths look clean at 3000K, where high-CRI lamps keep food looking like itself on the island. Go to 4000K or beyond only in a garage or workshop, never where the family winds down after supper.',
       },
     ],
   },

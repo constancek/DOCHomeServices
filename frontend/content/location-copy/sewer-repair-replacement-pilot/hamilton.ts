@@ -4,7 +4,7 @@ export const hamilton: LocationServiceCopy = {
   localParagraph:
     'Hamilton runs its own wastewater utility, along with power, gas and water, but the pipe from your foundation to the city main is yours. By Census count, more than a quarter of the city’s housing predates 1940, and well over half was built before 1960. Laterals that old are usually clay or iron, and roots and rust have had generations to find them. Nearly half of households rent, so landlords book most of the work. You watch our footage and sign off on a fixed figure before we excavate.',
   emergencyParagraph:
-    'A caved lateral can flood a basement in Hamilton with raw sewage, and in a double both households lose their drains at once. Babies, young kids and anyone with weakened defences against infection need to stay out of that basement, and taps should stay off. We have a plumber on site the same day for most sewer calls, including weekends.',
+    'A caved lateral can flood a basement in Hamilton with raw sewage, and in a double both households lose their drains at once. Until it’s cleaned up, babies, young kids and anyone with weakened defenses against infection need to stay out of that basement, and taps should stay off so nothing more drains into it. We have a plumber on site the same day for most sewer calls, including weekends.',
   commonIntro:
     'Across the older housing of this river city, these four symptoms lead most of our sewer calls.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Hamilton',
-        body: 'In Hamilton, given how many houses predate the Second World War, a camera survey every second year is wise on an older property, plus one before buying and one after any repeat backup. Between visits, cleanouts flush away the fat and soap crust that builds on rough clay and iron walls, and they keep an ageing lateral in service for longer.',
+        body: 'In Hamilton, given how many houses predate the Second World War, a camera survey every second year is wise on an older property, plus one before buying and one after any repeat backup. Between those surveys, cleanouts flush away the fat and soap crust that builds on rough clay and iron walls, which keeps an aging lateral in service for longer.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Sewer Repair',
@@ -46,11 +46,11 @@ export const hamilton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What points to a failing main lateral in Hamilton?',
-        a: 'Trouble at several fixtures together, not just one. A gurgling toilet while the washer empties, or water creeping up at the basement floor drain, means the pipe carrying everything out is struggling. In a double, the neighbours on the other side usually notice the same symptoms.',
+        a: 'Trouble at several fixtures together, not just one, since the lateral carries everything out of the house. A gurgling toilet while the washer empties, or water creeping up at the basement floor drain, means that shared pipe is struggling. In a double, the neighbors on the other side usually notice the same symptoms, another sign the problem sits in the line rather than at a single fixture.',
       },
       {
         q: 'What should a sewer repair cost me in Hamilton?',
-        a: 'The video sets it, because patching one joint and laying a new lateral are priced far apart. We hand you one fixed written figure and wait for your yes before starting. For larger jobs there is financing, and applying is fast.',
+        a: 'The video sets it, because patching one joint and laying a new lateral are priced far apart. Once the camera shows which job you have, we hand you one fixed written figure and wait for your yes before starting. Larger jobs can be financed, and applying is fast.',
       },
       {
         q: 'Do roots really crack old clay laterals in Hamilton?',

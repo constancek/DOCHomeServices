@@ -4,13 +4,13 @@ export const northbrook: LocationServiceCopy = {
   localParagraph:
     'Northbrook, in Colerain Township, is mostly single-family houses from the 1960s and 70s, with a median build year of 1970 in Census figures. The ductless heads we repair in them usually sit in a lower-level family room, a garage turned into living space or a sunroom tacked onto the back. More than a third of homes here heat with electricity, so some of those heads carry winter duty as well. We learn the fault from the code and our meter, then you approve a set price.',
   emergencyParagraph:
-    'The National Weather Service logs about 21 days a year at 90F or hotter. A sunroom with a stopped head turns stifling fast for an aging parent, a newborn or someone with breathing issues. If the head spills water or the breaker keeps popping, cut the power. Most calls see a technician that day, weekends included.',
+    'The National Weather Service logs about 21 days a year at 90F or hotter, and on one of those a sunroom with a stopped head turns stifling fast for an aging parent, a newborn or someone with breathing issues. If the head spills water or the breaker keeps popping, cut the power to it and leave it off. Most calls see a technician that day, weekends included.',
   commonIntro:
     'Around Colerain Avenue and Pippin Road, these ductless faults top our list of calls in Northbrook.',
   localFaqs: [
     {
       q: 'The power came back after an outage in Northbrook, but my mini-split won’t restart. Why?',
-      a: 'The head’s electronics can lock up when power returns in a few flickers. Duke Energy handles the outage itself. Switch the system off at its breaker, wait a short while, and switch it back on. If the light still blinks a code, the board or a sensor may have taken a hit, and that’s a visit.',
+      a: 'The head’s electronics can lock up when power returns in a few flickers instead of all at once. Duke Energy handles the outage itself, but the reset is on your side of the meter: switch the system off at its breaker, wait a short while, and switch it back on. If the light still blinks a code after that, the board or a sensor may have taken a hit, and that’s a visit.',
     },
     {
       q: 'I rent an apartment in Northbrook. Can I hire you to fix the mini-split?',
@@ -29,7 +29,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Replace the batteries in the wireless controller and set cool, heat or dry, never fan alone. Confirm the breaker is on, then the disconnect hung on the wall beside the condenser. The head’s filters lift out from under its hinged front; rinse them and let them dry. Pull grass and weeds away from the outdoor unit. After an outage, power the system down at the breaker briefly, then up again. When the room responds, you’re set. A puddle under the head, a code that won’t quit, a silent outdoor fan or lukewarm air is ours. We find it, price it, prove it works.',
+        body: 'Replace the batteries in the wireless controller and set cool, heat or dry, never fan alone. Confirm the breaker is on, then the disconnect hung on the wall beside the condenser. The head’s filters lift out from under its hinged front, so rinse them and let them dry. Pull grass and weeds away from the outdoor unit. After an outage, power the system down at the breaker briefly, then up again. If the room responds after all that, you’re set. A puddle under the head, a code that won’t quit, a silent outdoor fan or lukewarm air is a job for us, and we find the fault, price it and prove the repair works before leaving.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Northbrook',
@@ -42,11 +42,11 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a typical mini-split repair cost in Northbrook?',
-        a: 'There’s no typical figure, because the fault drives it. Once we read the code and confirm which part failed, access adds or subtracts; a head above a stairway takes more setup than one in a sunroom. You hear one flat number first and say yes or no.',
+        a: 'There’s no typical figure, because the fault drives it. Once we read the code and confirm which part failed, the price turns on access; a head above a stairway takes more setup than one in a sunroom. You hear one flat number before any work starts and say yes or no.',
       },
       {
         q: 'Is a mini-split from the 2000s worth repairing in Northbrook?',
-        a: 'Plenty are, when the trouble is one part. Where the compressor has failed, the coil leaks, parts aren’t made anymore or service calls keep stacking up, a new unit usually makes more sense. We set the repair price and the replacement price next to each other for you.',
+        a: 'Plenty are worth it, when the trouble is one part. Where the compressor has failed, the coil leaks, parts aren’t made anymore or service calls keep stacking up, a new unit usually makes more sense than pouring money into the old one. Because the answer depends on what we find inside, we set the repair price and the replacement price next to each other for you.',
       },
       {
         q: 'Why does my mini-split leak inside or blow lukewarm air?',

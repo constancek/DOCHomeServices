@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Almost every household in Winton Hills rents. Most homes are CMHA public housing in Winton Terrace and Findlater Gardens, where outlet and switch repairs go through a work order with management. The Census median for buildings here is 1955, and rooms wired that long ago tend to have fewer outlets than tenants use now. For the private houses and two-family buildings around them, our electrician checks the receptacle, its circuit and the panel, says so when a reset is enough, and agrees a price with the owner beforehand.',
+    'Almost every household in Winton Hills rents. Most homes are CMHA public housing in Winton Terrace and Findlater Gardens, where outlet and switch repairs go through a work order with management. Age adds to the strain, since the Census median for buildings here is 1955, and rooms wired that long ago tend to have fewer outlets than tenants use now. For the private houses and two-family buildings around them, our electrician checks the receptacle, its circuit and the panel, says so when a reset is enough, and agrees a price with the owner beforehand.',
   emergencyParagraph:
     'A receptacle or switch that’s hot, sparking or smoking, a burning smell, a shock off a plate, or a breaker that drops after a reset is an emergency in Winton Hills. Stop using that outlet and report it to management. If there’s smoke or fire, get out and call 911. Owners get same day on most calls, weekends included.',
   commonIntro: 'In the private houses and two-family buildings of Winton Hills, these four come up most.',

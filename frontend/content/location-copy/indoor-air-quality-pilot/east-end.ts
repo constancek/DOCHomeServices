@@ -52,7 +52,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Is there a set schedule for swapping the furnace filter?',
-        a: 'No set schedule; pull it out and look. Grey and matted means replace it. A dog, a dusty old house or a summer of the AC running hard will fill it faster, so look more often then. If dust persists with a clean filter, book the test.',
+        a: 'There’s no set schedule; pull it out and look, and if it’s gray and matted, replace it. A dog, a dusty old house or a summer of the AC running hard will fill it faster, so look more often then. If dust persists even with a clean filter, the filter isn’t the cause, and that’s when to book the test.',
       },
     ],
   },

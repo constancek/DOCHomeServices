@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'In Addyston, a good display depends on the shape of each house and on what its exterior outlets will bear. The village grew up around the old pipe works by the Ohio, so Main, Sekitan and Church Streets still carry little worker cottages with sharp gables and stoops, beside later ranches. Census figures say renters fill most of the village, so a landlord’s yes comes before any clip touches a gutter. Our crew tours the property, tries each exterior plug and settles a written price ahead of any climbing.',
+    'In Addyston, a good display depends on the shape of each house and on what its exterior outlets will bear. The village grew up around the old pipe works by the Ohio, so Main, Sekitan and Church Streets still carry little worker cottages with sharp gables and stoops, beside later ranches, and each roofline takes lights in its own way. Census figures say renters fill most of the village, so a landlord’s yes comes before any clip touches a gutter. Once that’s in hand, our crew tours the property, tries each exterior plug and settles a written price ahead of any climbing.',
   commonIntro:
     'In Addyston, holiday jobs tend to mean compact cottages near US 50 and rental houses whose landlords want them dressed for December. Owners ring us for reasons like these:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Addyston',
-        body: 'In Addyston, many cottages offer a lone exterior plug or none at all, so the display gets divided over several circuits, each exterior run GFCI-guarded, every joint sealed against sleet. Should a section fail before Christmas, we return to mend it. Any plug that runs hot, or any socket showing a crack, belongs unplugged till we arrive. Removal lands on our books the moment you schedule the hanging.',
+        body: 'In Addyston, many cottages offer a lone exterior plug or none at all, so the display gets divided over several circuits, each exterior run GFCI-guarded and every joint sealed against sleet. Should a section fail before Christmas, we return to mend it, and until we arrive, any plug that runs hot or any socket showing a crack belongs unplugged. Taking it all down is part of the plan too, since removal lands on our books the moment you schedule the hanging.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Holiday Lighting',
     whyParagraph:
-      'Every crew we send is licensed and insured. They shape the design to each cottage or ranch, anchor heavy-duty lights firmly, and divide the power draw so no breaker gives out. Pricing gets fixed first, the January removal too.',
+      'Every crew we send is licensed and insured. They shape the design to each cottage or ranch in Addyston, anchor heavy-duty lights firmly and divide the power draw so no breaker gives out. The price is fixed before any of that starts, and it covers the January removal too.',
     sharedFaqs: [
       {
         q: 'What will a holiday display cost me in Addyston?',

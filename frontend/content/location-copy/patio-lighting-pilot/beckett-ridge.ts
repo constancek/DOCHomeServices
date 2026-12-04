@@ -27,11 +27,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Beckett Ridge',
-        body: 'Wood decks on houses from the 1980s and 1990s take rail-cap strips well, mounted underneath so the boards glow and nobody squints. Riser lamps outline each stair. Above the table, bulb strings clip along taut galvanized wire, keeping all load off their cords. On a townhouse patio beneath a balcony, fixtures need damp ratings, while anything rained on needs wet ratings. A single spot can lift a Japanese maple or a planting bed near the rail. If the deck receptacle dies, press its GFCI reset and check the panel next.',
+        body: 'Wood decks on houses from the 1980s and 1990s take rail-cap strips well, mounted underneath so the boards glow and nobody squints, and riser lamps then outline each stair. Above the table, bulb strings clip along taut galvanized wire, which keeps all load off their cords. On a townhouse patio beneath a balcony, the fixtures need damp ratings, while anything the rain reaches needs wet ratings. A single spot can lift a Japanese maple or a planting bed near the rail. If the deck receptacle dies, press its GFCI reset first and check the panel next.',
       },
       {
         title: 'Patio Lighting Layouts in Beckett Ridge',
-        body: 'A balanced plan for these decks breaks the space into zones. The grill corner gets crisp, even light. The dining table gets a warm hanging fixture or bulbs strung overhead. Lounge chairs stay dim and relaxed rather than lit up like a gas station, and stairs plus deck edges get a low line of light. We talk through how your evenings go, suggest fixture styles and spots, mount outdoor-rated pieces and review brightness after dark. Patio light can tie into landscape lighting across the yard for one even look. Most patio installs are done in a single day.',
+        body: 'A balanced plan for these decks breaks the space into zones. The grill corner gets crisp, even light, and the dining table gets a warm hanging fixture or bulbs strung overhead. Lounge chairs stay dim and relaxed rather than lit up like a gas station, while stairs and deck edges get a low line of light so each step is easy to see. To get there, we talk through how your evenings go, suggest fixture styles and spots, mount outdoor-rated pieces and review brightness after dark. Patio light can also tie into landscape lighting across the yard for one even look, and most patio installs are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Beckett Ridge',
@@ -48,7 +48,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'Will deck or patio lighting work disrupt my weekend in Beckett Ridge?',
-        a: 'Hardly. Most patio installs are done in a single day. Adding fixtures to existing outdoor power is quick. A dedicated circuit may need a slit cut across the lawn or a soffit panel lowered, and we show you exactly where before we begin.',
+        a: 'Hardly. Most patio installs are done in a single day, and adding fixtures to existing outdoor power is quick. A dedicated circuit takes a little more, since it may need a slit cut across the lawn or a soffit panel lowered, and we show you exactly where before we begin.',
       },
       {
         q: 'How is deck wiring protected from Butler County weather in Beckett Ridge?',

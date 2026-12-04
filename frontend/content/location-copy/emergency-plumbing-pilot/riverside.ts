@@ -4,13 +4,13 @@ export const riverside: LocationServiceCopy = {
   localParagraph:
     'Between the rail line, River Road and the Ohio, Riverside is a thin riverbank strip, and plenty of its plumbing emergencies start in apartment buildings rather than houses. Over a third of homes are in buildings of ten or more units, and roughly six in ten households rent, so water from a single flat travels to its neighbors. Tenants should alert management and shut the valve at the fixture, while owners and managers get the flooding stopped and a fixed price to approve.',
   emergencyParagraph:
-    'Sewage pushing into a ground-floor flat where children live, or a line letting go over a finished room, worsens by the hour. By NOAA normals Cincinnati gets about 100 freezing nights, and each one can crack pipe in a drafty hallway or an outside wall. Most homes in Riverside see a plumber before the day ends, Sundays too.',
+    'Sewage pushing into a ground-floor flat where children live, or a line letting go over a finished room, gets worse by the hour. Each winter brings more of those breaks, because by NOAA normals Cincinnati gets about 100 freezing nights, and each one can crack pipe in a drafty hallway or an outside wall. Most homes in Riverside see a plumber before the day ends, Sundays too.',
   commonIntro:
     'Apartment buildings along River Road, older houses and a riverfront that floods in a big crest set the pattern for plumbing emergencies in Riverside.',
   localFaqs: [
     {
       q: 'Sewage is coming up the tub in my ground-floor apartment in Riverside. What should I do?',
-      a: 'Quit using every drain in the unit, keep kids away from the tub and get word to the manager, since the clog sits in a stack the upper floors share. The owner arranges the repair. Ohio’s ORC 5321.04 holds landlords responsible for keeping supplied plumbing fixtures in good and safe working order. Drains are our job, leases are not.',
+      a: 'Quit using every drain in the unit, keep kids away from the tub and get word to the manager, since the clog sits in a stack the upper floors share and the owner arranges the repair. Ohio’s ORC 5321.04 holds landlords responsible for keeping supplied plumbing fixtures in good and safe working order. Drains are our job, leases are not.',
     },
     {
       q: 'Should I worry about my plumbing when the Ohio River floods near Riverside?',
@@ -33,7 +33,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Riverside',
-        body: 'In Riverside’s apartment buildings, drain stacks are shared, so a blockage can push sewage into the tub or floor drain of whoever lives lowest, and every drain in the building going sluggish together means the main is plugged. We clear it, and repeat offenders get a camera run down the line. A heater leaking at the tank, or a flat with only cold water, gets fixed or replaced that visit with a tank or tankless model. When the Ohio crests high, a dead sump pump lets water in quickly. Toilets that never stop and a sudden pressure loss fill out the list. We make it safe, then we repair it.',
+        body: 'In Riverside’s apartment buildings the drain stacks are shared, so a blockage can push sewage into the tub or floor drain of whoever lives lowest, and when every drain in the building goes sluggish together, the main is plugged. We clear it, and a line that keeps plugging gets a camera run so we can see why. Water heaters are the other common call: a heater leaking at the tank, or a flat with only cold water, gets fixed or replaced that visit with a tank or tankless model. When the Ohio crests high, a dead sump pump lets water in quickly, and toilets that never stop and a sudden pressure loss fill out the list. In every case we make it safe first, then we repair it.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Riverside',
@@ -42,7 +42,7 @@ export const riverside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Building Owners in Riverside Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed and background-checked, our plumbers answer seven days a week and reach most of Riverside on the day of the call. We stop the flooding before anything else, quote before repairing, skip weekend surcharges and fix the cause.',
+      'Licensed and background-checked, our plumbers answer seven days a week and reach most of Riverside on the day of the call. Once there, we stop the flooding before anything else, then quote before repairing, with no weekend surcharges, and fix the cause rather than only the symptom.',
     sharedFaqs: [
       {
         q: 'What kinds of plumbing problems are emergencies in Riverside?',

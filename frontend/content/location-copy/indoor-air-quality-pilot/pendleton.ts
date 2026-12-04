@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is small and old. Census figures show 558 of its 694 homes date from 1939 or earlier, and most occupied units are rented, many in rowhouses and small walk-ups. Buildings that age leak drafts at the window frames, keep their basements damp and pass dust between floors through ducts fitted later. A handful of units built since 2010 are sealed tight, and stale air is the trouble there. Tenants go to the owner. We test first, set the price before work, and tell you if a filter fixes it.',
+    'Pendleton is small and old. Census figures show 558 of its 694 homes date from 1939 or earlier, and most occupied units are rented, many in rowhouses and small walk-ups. Buildings that age leak drafts at the window frames, keep their basements damp and pass dust between floors through ducts fitted later. The handful of units built since 2010 have the opposite problem: they are sealed tight, and stale air is the trouble there. With so many households renting, tenants take air concerns to the owner, and the owner calls us. We test first, set the price before work, and tell you if a filter fixes it.',
   commonIntro:
     'In the rowhouses and small walk-ups, these are the air complaints we hear most from Pendleton.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spending pays off for a household with asthma or allergies, a basement that smells of mildew, heated winter air that leaves sinuses raw, a sealed newer unit that never airs out, a shedding pet, or dust that’s back by the weekend. Spending is wasted on a caked filter, which a new one may cure, or on a single airless bedroom, where a portable unit does the job. A leaking pipe feeding mold gets repaired first. Gas smells and carbon monoxide alarms are emergencies rather than bookings. Tenants and owners alike can replace a gray filter and keep the returns uncovered.',
+        body: 'Spending pays off for a household with asthma or allergies, a basement that smells of mildew, heated winter air that leaves sinuses raw, a sealed newer unit that never airs out, a shedding pet, or dust that’s back by the weekend. It is wasted on a caked filter, which a new one may cure, or on a single airless bedroom, where a portable unit does the job. Some problems come ahead of any equipment: a leaking pipe feeding mold gets repaired first, and gas smells and carbon monoxide alarms are emergencies rather than bookings. In the meantime, tenants and owners alike can replace a gray filter and keep the returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Pendleton',
-        body: 'Summers in Pendleton are humid and winters turn dry once the heat is on, like everywhere in the Ohio Valley. A dehumidifier tied into the system keeps a basement from feeding musty air to the rooms above. A humidifier on the furnace or air handler softens dry winter air. A media filter or whole-home purifier on the ducts cuts lingering odors and allergens in every room it reaches.',
+        body: 'Summers in Pendleton are humid and winters turn dry once the heat is on, like everywhere in the Ohio Valley, and equipment on the system can answer each season. A dehumidifier tied in keeps a basement from feeding musty air to the rooms above, and in winter a humidifier on the furnace or air handler softens the dry air. A media filter or whole-home purifier on the ducts then cuts lingering odors and allergens in every room it reaches.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Pendleton Choose Us for Indoor Air Quality',

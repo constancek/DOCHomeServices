@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Outdoor lighting in Kennedy Heights often begins with the steps. The neighbourhood sits on a ridge above the Little Miami Valley, so many houses stand above the street with a run of concrete steps and a sloped walk. Census figures say close to half the houses predate 1940, so original porch lamps and aging cable turn up on most streets. Doubles and small apartment buildings are in the mix. We walk the slope and check the circuit, then name the price before a spade goes in.',
+    'Outdoor lighting in Kennedy Heights often begins with the steps. The neighborhood sits on a ridge above the Little Miami Valley, so many houses stand above the street with a run of concrete steps and a sloped walk. Census figures say close to half the houses predate 1940, so original porch lamps and aging cable turn up on most streets, and doubles and small apartment buildings are in the mix as well. We walk the slope and check the circuit, then name the price before a spade goes in.',
   commonIntro:
     'Hills and older houses shape most of the requests we get in Kennedy Heights.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Kennedy Heights',
-        body: 'Most houses on the ridge need two kinds of light. On the building, house-current fixtures replace a tired porch lamp, add a lantern at the side entry and set a motion head above the rear door. Down the slope, a 12-volt transformer feeds tread lamps in the risers or retaining wall, markers beside the climbing walk and a handful of uplights aimed into the front shrubs. Each piece carries a wet listing, and all of them are LED. If the old porch light dies, try a fresh bulb, flip the switch off and on, and check the breaker first.',
+        body: 'Most houses on the ridge need two kinds of light. On the building itself, house-current fixtures replace a tired porch lamp, add a lantern at the side entry and set a motion head above the rear door. Down the slope, a 12-volt transformer feeds tread lamps in the risers or retaining wall, markers beside the climbing walk and a handful of uplights aimed into the front shrubs. Because all of it lives outdoors, each piece carries a wet listing, and all of them are LED. A dark porch doesn’t always mean new wiring, though: if the old porch light dies, try a fresh bulb, flip the switch off and on, and check the breaker first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Kennedy Heights',
@@ -39,7 +39,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Kennedy Heights',
-        body: 'On a slope, rain soaks buried cable harder. Our burial wire is jacketed for soil and sun, every joint gets a gel-packed connector, GFCI guards the feed, and a separate circuit goes in when needed. Transformer sizing keeps the top step as bright as the bottom. Buried cable and any switch inside are priced before we dig. Electrical permits in the city are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we pull one where needed.',
+        body: 'On a slope, rain soaks buried cable harder, so the wire has to be built for it. Our burial wire is jacketed for soil and sun, every joint gets a gel-packed connector, GFCI guards the feed, and a separate circuit goes in when needed. Transformer sizing keeps the top step as bright as the bottom. Buried cable and any switch inside are priced before we dig. Electrical permits in the city are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we pull one where the job calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'How long does an outdoor lighting project take?',
-        a: 'Most projects are done within one day. A replacement porch lamp plus tread lights up the hill normally fits. Doing the facade, side path and rear yard at once, or running fresh wiring from the cellar, stretches past that, and you know before we begin.',
+        a: 'Most projects are done within one day, and a replacement porch lamp plus tread lights up the hill normally fits inside that. Doing the facade, side path and rear yard at once, or running fresh wiring from the cellar, stretches past a day, and you know the timing before we begin.',
       },
       {
         q: 'Which is better for steps and paths, low-voltage or line-voltage?',

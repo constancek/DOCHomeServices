@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Furnace maintenance in Wilder is a check on systems from the 1980s and 1990s, which hold 69.4% of homes by Census figures. More than half of units sit in buildings of five or more, and about one home in five is rented, so plenty of owners book a tune-up for the furnace in their own unit. With almost no pre-war housing, the visit centers on the filter, blower, controls and heat source. Electric heat leads, heat pumps included. The price comes before the work, and we’ll say if nothing’s needed.',
+    'Furnace maintenance in Wilder is a check on systems from the 1980s and 1990s, which hold 69.4% of homes by Census figures. More than half of units sit in buildings of five or more, and about one home in five is rented, so plenty of owners book a tune-up for the furnace in their own unit. With almost no pre-war housing, the visit centers on the filter, blower, controls and heat source, and that heat source is most often electric, heat pumps included. The price comes before the work, and we’ll say if nothing’s needed.',
   commonIntro:
     'In Wilder, owners usually book a fall visit after noticing one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Wilder',
-        body: 'In Wilder, the furnace is often in a closet, so the first job is clearing a working space. Then: filter out, replaced if it’s matted. Blower door off, wheel vacuumed, motor checked for wobble and heat. Thermostat set to call; we watch the sequence start. Terminals on the control board get snugged, and the high-limit is tested, along with the flame sensor and pressure switch on a gas unit. Gas: burners lit, igniter and flame watched. Electric: each element metered. Heat exchanger: lit up and checked for cracks. Vent pipe: followed for loose joints. Then a full heating cycle. Repairs come with a price, and you decide on each one.',
+        body: 'In Wilder, the furnace is often in a closet, so the first job is clearing a working space. The filter comes out and is replaced if matted, then the blower door comes off so we can vacuum the wheel and check the motor for wobble and heat. With the thermostat set to call, we watch the startup sequence, snug the terminals on the control board and test the high-limit, along with the flame sensor and pressure switch on a gas unit. On gas we light the burners and watch the igniter and flame; on electric we meter each element. The heat exchanger gets lit up and checked for cracks, and the vent pipe is followed for loose joints. A full heating cycle finishes the visit, and any repair comes with a price for you to decide on.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'The tune-up makes sense in Wilder for a furnace that’s never been serviced, a unit or house you’ve just bought, or a furnace that has begun to short cycle, squeal, rattle, or send up a burnt-dust smell after the season’s first few days. Save your money on a furnace we serviced within the year that’s behaving. If it isn’t heating at all, Furnace Repair is the right page. If you’ve already been shown a cracked heat exchanger, that money should go toward the replacement. Heat pump or boiler: a different service. Yearly visits cover the rest; you keep the filter clean and the thermostat batteries fresh.',
+        body: 'The tune-up makes sense in Wilder for a furnace that’s never been serviced, a unit or house you’ve just bought, or a furnace that has begun to short cycle, squeal, rattle, or send up a burnt-dust smell after the season’s first few days. Save your money on a furnace we serviced within the year that’s behaving. If it isn’t heating at all, Furnace Repair is the right page, and if you’ve already been shown a cracked heat exchanger, that money should go toward the replacement instead. Heat pumps and boilers fall under a different service as well. For a furnace that does fit, yearly visits cover the rest, and your part is keeping the filter clean and the thermostat batteries fresh.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Wilder',

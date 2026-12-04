@@ -31,7 +31,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in East Westwood',
-        body: 'A short roof still turns slick and bitter in December, and our crew is the one up there, never a tenant or a family member. The work follows a plain order of consultation and estimate, then the design, then installation, and most homes are a single day. We fasten each clip to stay put through winter storms. According to the National Weather Service, the normal first freeze comes around October 25. Ice on the shingles ends roof work, and the calendar fills from November, so an early booking keeps your options open.',
+        body: 'A short roof still turns slick and bitter in December, and our crew is the one up there, never a tenant or a family member. The work follows a plain order of consultation and estimate, then the design, then installation, and most homes take a single day. We fasten each clip to stay put through winter storms. Timing matters as much as the clips do. According to the National Weather Service, the normal first freeze comes around October 25, ice on the shingles ends roof work, and the calendar fills from November, so an early booking keeps your options open.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in East Westwood',
@@ -52,7 +52,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'Why bring in a crew for holiday lights in East Westwood?',
-        a: 'No owner, tenant or kid has to climb in December. The circuit load and GFCI protection are worked out alongside the layout, so the front outlet keeps up all season. In January the lights come off on the set date, and nobody in the house has to give it a thought.',
+        a: 'It means no owner, tenant or kid has to climb in December. The circuit load and GFCI protection are worked out alongside the layout, so the front outlet keeps up all season instead of giving out halfway through. In January the lights come off on the set date, and nobody in the house has to give it a thought.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Putting in a water heater in Cold Spring tends to be uncomplicated. By Census figures, 47.5% of homes went up in 2000 or later, which puts most tanks in a garage or utility room with a modern vent and space to maneuver. Another 23.8% are attached townhouses, where the heater is often wedged into a small closet and getting a tank in and out takes some planning. We check first whether one replacement part would keep the old heater going.',
+    'Putting in a water heater in Cold Spring tends to be uncomplicated. By Census figures, 47.5% of homes went up in 2000 or later, which puts most tanks in a garage or utility room with a modern vent and space to maneuver. Another 23.8% are attached townhouses, where the heater is often wedged into a small closet and getting a tank in and out takes some planning. Before quoting any of that work, we check whether one replacement part would keep the old heater going.',
   emergencyParagraph:
-    'A leaking heater: close the cold-water handle above it, then its gas or breaker. Smelling gas means everybody outside before anyone phones the gas company; leave switches and pilot alone. A carbon monoxide alarm means nobody stays inside. A newborn, a grandparent or anyone sick can’t wait days for hot water, so we replace most tanks same day, weekends included.',
+    'If the heater is leaking, close the cold-water handle above it, then shut its gas or breaker. Smelling gas means everybody goes outside before anyone phones the gas company, leaving switches and pilot alone, and a carbon monoxide alarm means nobody stays inside. A newborn, a grandparent or anyone sick can’t wait days for hot water, so we replace most tanks same day, weekends included.',
   commonIntro:
     'Most homes in Cold Spring are newer, so the signs below usually mean the original tank is done:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Cold Spring',
-        body: 'Back-to-back showers are where a new tank earns its keep: it catches up quicker, so whoever goes third isn’t left with tepid water. Without years of sediment on the bottom, the temperature stops wandering too. Out go the old shutoff and relief valve and the tired connectors; in go new ones, and gas models get vent pipe renewed where it’s worn. That trims the odds of a leak beside a finished lower level or soaking a townhouse closet carpet. The size is picked for your family as it is this year.',
+        body: 'Back-to-back showers are where a new tank earns its keep: it catches up quicker, so whoever goes third isn’t left with tepid water, and without years of sediment on the bottom, the temperature stops wandering too. The fittings around the tank get renewed on the same visit. Out go the old shutoff and relief valve and the tired connectors, in go new ones, and gas models get vent pipe renewed where it’s worn, which trims the odds of a leak beside a finished lower level or soaking a townhouse closet carpet. The size is picked for your family as it is this year.',
       },
       {
         title: 'Choosing the Right New Water Heater in Cold Spring',
@@ -37,12 +37,12 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Cold Spring',
-        body: 'Paying for a tank you didn’t plan on is easier spread out. We offer financing, the approval answer is instant when you apply, and if you clear the balance early there’s no penalty for it. The flat-rate figure gets your okay before anyone disconnects the old heater, and it stays put through the job. So the dead tank comes out this week, not after the budget catches up.',
+        body: 'Paying for a tank you didn’t plan on is easier spread out. We offer financing with an instant approval answer when you apply, and there’s no penalty if you clear the balance early. The flat-rate figure gets your okay before anyone disconnects the old heater and stays put through the job, so the dead tank comes out this week, not after the budget catches up.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the subdivisions and townhouse rows off Alexandria Pike and where their heaters sit. Licensed, insured, background-checked technicians, a flat price you approve first, and a family business since 1993.',
+      'We know the subdivisions and townhouse rows off Alexandria Pike and where their heaters sit. The technicians who come out are licensed, insured and background-checked, you approve a flat price first, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How is the price of a new water heater in Cold Spring set?',

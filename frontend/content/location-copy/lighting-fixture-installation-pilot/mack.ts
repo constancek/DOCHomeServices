@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'Who inspects a new light location in Green Township?',
-      a: 'Being unincorporated, Mack is under Inspection Bureau, Inc. (IBI) for electrical plan review and inspection. Adding a light where none existed needs a permit in most places here. We file it, meet the inspector and fold that cost into the quote you sign.',
+      a: 'Inspection Bureau, Inc. (IBI) does, because Mack is unincorporated and falls under IBI for electrical plan review and inspection. Adding a light where none existed needs a permit in most places here, so we file it, meet the inspector and fold that cost into the quote you sign.',
     },
     {
       q: 'Can a tenant renting a house in Mack have a fixture swapped?',
@@ -31,15 +31,15 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mack',
-        body: 'Builder fixtures from forty years ago make a house look its age, and swapping them shows quickly. If one has simply failed, try a spare bulb, click the wall control off and on, peek at the breaker and read the dimmer label for an LED rating. Once a fixture is off in Mack, we check the mounting screws, the wire nuts, the insulation and the ground. Loose splices and undersized boxes are common and get corrected. After that the new fixture goes up straight, is connected and gets switched on while you’re there to look.',
+        body: 'Builder fixtures from forty years ago make a house look its age, and swapping them shows quickly. If one has simply failed, start with the easy checks: try a spare bulb, click the wall control off and on, peek at the breaker and read the dimmer label for an LED rating. When we take a fixture down in Mack, we check the mounting screws, the wire nuts, the insulation and the ground, because loose splices and undersized boxes are common and get corrected before anything new goes up. After that the new fixture goes up straight, is connected and gets switched on while you’re there to look.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mack',
-        body: 'Many builders here used light-duty plastic boxes meant for a simple ceiling dome. A chandelier, a big drum light or a glass globe needs a box listed for that weight, screwed to framing, and anything carrying a fan motor needs a box made for fan support. So the box often changes with the fixture. Grounds are usually present in houses this age, though older homes at the edges may lack one. A light in a new place needs cable, often a switch, and a permit in most places nearby.',
+        body: 'Many builders here used light-duty plastic boxes meant for a simple ceiling dome. A chandelier, a big drum light or a glass globe needs a box listed for that weight, screwed to framing, and anything carrying a fan motor needs a box made for fan support, so the box often changes along with the fixture. While it’s open, we check the ground, which is usually present in houses this age, though older homes at the edges may lack one. Putting a light in a new place is a bigger job, since it needs cable, often a switch, and a permit in most places nearby.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mack',
-        body: 'Today’s fixtures are close to all LED, so a dome from 1981 gets replaced by something that glows evenly, sips power, keeps its glass cool and outlives several old bulbs. Peninsula kitchens on the ridge want room light overhead plus pendants above the stools. Family rooms take a ceiling fixture alongside wall sconces, and stairways need light at every landing so nobody misses a step.',
+        body: 'Today’s fixtures are close to all LED, so a dome from 1981 gets replaced by something that glows evenly, sips power, keeps its glass cool and outlives several old bulbs. Where those fixtures go depends on the room. Peninsula kitchens on the ridge want room light overhead plus pendants above the stools, family rooms take a ceiling fixture alongside wall sconces, and stairways need light at every landing so nobody misses a step.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Light Fixtures',

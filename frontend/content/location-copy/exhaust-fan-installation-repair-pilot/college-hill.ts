@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Two kinds of houses drive fan calls in College Hill. Census figures count 1,659 of its 4,692 homes from 1939 or earlier, and another 1,708 from the 1940s through the 1960s. In the oldest, the bathroom frequently has no fan. In the mid-century ones, the original fan is usually rattling, barely pulling or blowing into the attic. Roughly half of households rent, so owners book much of this work. We check the draw at the grille and the duct’s path, and the price is set before a saw comes out.',
+    'Two kinds of houses drive fan calls in College Hill. Census figures count 1,659 of its 4,692 homes from 1939 or earlier, and another 1,708 from the 1940s through the 1960s. In the oldest, the bathroom frequently has no fan at all, while in the mid-century ones the original fan is usually rattling, barely pulling or blowing into the attic. Roughly half of households rent, so owners book much of this work. In either kind of house, we check the draw at the grille and the duct’s path, and the price is set before a saw comes out.',
   commonIntro:
     'From the big early-1900s houses off Hamilton Avenue to the mid-century streets and apartment blocks in College Hill, these are the four signs owners and tenants mention most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in College Hill',
-        body: 'Point a fan into the attic and the moisture ends up on cold rafters and in the insulation, and mold follows. So where the duct finishes matters more to us than the fan. In College Hill, the route changes from house to house. A second-floor bath beneath the attic gets a duct over to a roof hood or gable. A first-floor powder room, or a basement bath, needs a run between floor joists to a wall hood. Whichever it is, the seams and the exterior hood get sealed so damp air leaves and rain stays out.',
+        body: 'Point a fan into the attic and the moisture ends up on cold rafters and in the insulation, and mold follows, so where the duct finishes matters more to us than the fan itself. In College Hill, that route changes from house to house. A second-floor bath beneath the attic gets a duct over to a roof hood or gable, while a first-floor powder room or a basement bath needs a run between floor joists to a wall hood. Whichever it is, the seams and the exterior hood get sealed so damp air leaves and rain stays out.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in College Hill',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Addyston is older than its median suggests. By Census figures the median home dates from 1965, but 28.9% were built before 1940, many of them small company-era houses where the furnace sits in a basement and vents into an old chimney. Those get the closest look at the flue and heat exchanger. Most households rent, 61.1%, so a landlord usually books the visit. Gas leads, with electric heat close behind. The price is set before we start, and if the furnace needs nothing, we’ll tell you.',
+    'Addyston is older than its median suggests. By Census figures the median home dates from 1965, but 28.9% were built before 1940, many of them small company-era houses where the furnace sits in a basement and vents into an old chimney, so those get the closest look at the flue and heat exchanger. Most households rent, 61.1%, which means a landlord usually books the visit. Gas leads here, with electric heat close behind, and the tune-up covers either kind. The price is set before we start, and if the furnace needs nothing, we’ll tell you.',
   commonIntro:
     'Old company-era houses and newer rentals both turn up on our tune-up list in Addyston. The usual reasons:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const addyston: LocationServiceCopy = {
     },
     {
       q: 'I rent in Addyston. Should I book the furnace tune-up?',
-      a: 'That job is the landlord’s. The furnace came with the rental, and under ORC 5321.04 an Ohio landlord owes tenants reasonable heat. Our work is the furnace; the lease is between you two. A furnace that rattles or smells scorched is worth reporting to the owner in writing, so a visit gets scheduled.',
+      a: 'That job is the landlord’s. The furnace came with the rental, and under ORC 5321.04 an Ohio landlord owes tenants reasonable heat, so its upkeep falls to the owner. We work on the furnace, while the lease stays between you two. If yours rattles or smells scorched, report it to the owner in writing so a visit gets scheduled.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Addyston',
-        body: 'In Addyston, older houses decide how a tune-up goes. Access can be tight in those basements, so we make room first. The filter gets checked and changed, the blower motor looked at and the wheel cleaned, the thermostat and controls tried out. Safety controls follow, the limit switch, flame sensor and pressure switch, along with the wiring. We watch the igniter and burners work, look hard at the flame and the heat exchanger for cracks, and trace the vent into the chimney, which in a house from before 1940 may be original brick. One complete heat cycle ends the visit. Repairs get quoted first; nothing is swapped without your yes.',
+        body: 'In Addyston, older houses decide how a tune-up goes. Access can be tight in those basements, so we make room first. Then the filter gets checked and changed, the blower motor looked at and the wheel cleaned, and the thermostat and controls tried out. The safety controls come next, the limit switch, flame sensor and pressure switch, along with the wiring that feeds them. We watch the igniter and burners work, look hard at the flame and the heat exchanger for cracks, and trace the vent into the chimney, which in a house from before 1940 may be original brick. One complete heat cycle ends the visit. Any repair gets quoted first, and nothing is swapped without your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Addyston',
-        body: 'Gas edges out electricity in Addyston, so we usually arrive for a gas furnace: we check how the burners light, test the igniter and flame sensor, check the gas connection, and look at the heat exchanger and vent. Electric heat is close behind. Those furnaces get their elements and sequencers metered, wiring looked over and airflow confirmed, unless the electric heat proves to be a heat pump, which we book separately.',
+        body: 'Gas edges out electricity in Addyston, so we usually arrive for a gas furnace. On those we check how the burners light, test the igniter and flame sensor, check the gas connection, and look at the heat exchanger and vent. Electric heat is close behind, and those furnaces get their elements and sequencers metered, wiring looked over and airflow confirmed. If the electric heat proves to be a heat pump, that calls for a different service, which we book separately.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Addyston Book Furnace Maintenance With Us',
     whyParagraph:
-      'Addyston has old houses and plenty of rentals, and each furnace is priced before we touch it. Technicians are licensed, insured, background-checked and drug-tested. We make it right, or you don’t pay.',
+      'Addyston has old houses and plenty of rentals, so each furnace is priced before we touch it, whoever owns it. Technicians are licensed, insured, background-checked and drug-tested, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you set the price for a furnace tune-up in Addyston?',
@@ -48,11 +48,11 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'When should I book furnace maintenance in Addyston?',
-        a: 'Every year, early in the fall. Per the National Weather Service, the first freeze normally arrives around October 25, so a visit before that finds problems while the weather is still mild. The pre-1940 houses with older furnaces gain the most from the head start.',
+        a: 'Every year, early in the fall. Per the National Weather Service, the first freeze normally arrives around October 25, so a visit before that finds problems while the weather is still mild enough that a repair can be scheduled without anyone going cold. The pre-1940 houses with older furnaces gain the most from that head start.',
       },
       {
         q: 'Is there furnace maintenance I can do myself in Addyston?',
-        a: 'A little. Swap a filthy filter for a fresh one, keep the registers unobstructed, put new thermostat batteries in each fall, and stop junk from piling up beside the furnace downstairs. Burner compartment and gas valve: hands off. Renters should leave even the filter to the landlord unless the lease says otherwise.',
+        a: 'A little. Swap a filthy filter for a fresh one, keep the registers unobstructed, put new thermostat batteries in each fall, and stop junk from piling up beside the furnace downstairs. The burner compartment and gas valve are hands off, so leave those for a technician. Renters should leave even the filter to the landlord unless the lease says otherwise.',
       },
     ],
   },

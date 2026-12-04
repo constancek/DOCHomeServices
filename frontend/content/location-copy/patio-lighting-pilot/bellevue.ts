@@ -27,7 +27,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Bellevue',
-        body: 'Under a covered porch on one of these old brick or frame houses, a damp-rated flush mount or twin coach lanterns flanking the door suit the facade and spread light evenly. Out on an uncovered patio, every fixture must carry a wet rating instead. For a narrow yard, café strands clipped along a steel cable give that courtyard feel without tugging on sockets. Riser lights help on steep back stairs, and one small spot can graze a brick garden wall. When an exterior receptacle quits, push its GFCI reset button, then glance at the breaker.',
+        body: 'Under a covered porch on one of these old brick or frame houses, a damp-rated flush mount or twin coach lanterns flanking the door suit the facade and spread light evenly. Out on an uncovered patio, every fixture must carry a wet rating instead. For a narrow yard, café strands clipped along a steel cable give that courtyard feel without tugging on sockets. Riser lights help on steep back stairs, and one small spot can graze a brick garden wall. If an exterior receptacle feeding any of this quits, push its GFCI reset button, then glance at the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Bellevue',
@@ -35,7 +35,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Bellevue',
-        body: 'In Bellevue, pre-war walls seldom hold an exterior receptacle, so new porch or patio fixtures usually ride a fresh circuit, fished through plaster, up into a porch ceiling or along a soffit. That run can include a switch beside your back door. GFCI protection guards it, and splices live in sealed boxes. Campbell County Planning, Zoning and Building Inspection takes electrical permits, and we file one wherever required.',
+        body: 'In Bellevue, pre-war walls seldom hold an exterior receptacle, so new porch or patio fixtures usually ride a fresh circuit, fished through plaster, up into a porch ceiling or along a soffit. That run can include a switch beside your back door, and because it ends outdoors, GFCI protection guards it and the splices live in sealed boxes. Campbell County Planning, Zoning and Building Inspection takes electrical permits, and we file one wherever required.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Patio Lighting',

@@ -12,7 +12,7 @@ export const cleves: LocationServiceCopy = {
     },
     {
       q: 'Route 50 flooded near my house in Cleves. Is my spa safe to turn on?',
-      a: 'Not until it’s been checked. Leave the breaker and the GFCI off, and resist testing the pump. Floodwater in the controls or the disconnect can shock someone or kill the board. We go through the wiring, shutoff and GFCI and tell you what can be powered up.',
+      a: 'Not until it’s been checked. Leave the breaker and the GFCI off, and resist testing the pump, because floodwater in the controls or the disconnect can shock someone or kill the board the moment power returns. We go through the wiring, shutoff and GFCI first, then tell you what can be powered up.',
     },
     {
       q: 'Who takes care of the permit for hot tub wiring in Cleves?',
@@ -39,12 +39,12 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Cleves',
-        body: 'When the Great Miami rises high enough, Route 50 floods through Cleves, so we think hard about where the tub and its shutoff will sit. Conduit and fittings are rated for wet weather, ice and summer heat. The disconnect goes within view of the tub without being close enough to touch from the water, and the spa’s metal gets bonded and inspected. Any spa equipment that sat in floodwater stays off until checked.',
+        body: 'When the Great Miami rises high enough, Route 50 floods through Cleves, so we think hard about where the tub and its shutoff will sit. The conduit and fittings we use are rated for wet weather, ice and summer heat, and the disconnect goes within view of the tub without being close enough to touch from the water. The spa’s metal gets bonded and inspected, and any spa equipment that sat in floodwater stays off until it has been checked.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'We see a hot tub in Cleves as safety work from the first look. A licensed electrician opens the panel first, then installs the GFCI circuit, the shutoff and the bonding to code at the price you agreed.',
+      'We see a hot tub in Cleves as safety work from the first look, since water and electricity meet right at the tub. A licensed electrician opens the panel first, then installs the GFCI circuit, the shutoff and the bonding to code at the price you agreed.',
     sharedFaqs: [
       {
         q: 'How is hot tub wiring priced in Cleves?',

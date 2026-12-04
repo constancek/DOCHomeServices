@@ -8,7 +8,7 @@ export const maineville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will a newer house handle a spa with no panel changes in Maineville?',
-      a: 'Quite often. Boxes in houses built since the 1980s usually have an empty seat. Heat pumps and electric furnaces are the variable, because they already pull hard through the coldest weeks. We do the load figures before quoting, so the answer is based on your actual house.',
+      a: 'Quite often. Boxes in houses built since the 1980s usually have an empty seat, so space is rarely the problem. Heat pumps and electric furnaces are the variable, because they already pull hard through the coldest weeks and leave less capacity for a spa. We do the load figures before quoting, so the answer is based on your actual house.',
     },
     {
       q: 'Can renters or condo owners in Maineville get a spa wired?',
@@ -31,7 +31,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Maineville',
-        body: 'A newer house in Maineville can make a spa hookup look easy. It isn’t. The job changes the breaker box, adds a GFCI circuit and a disconnect, bonds the surrounding metal and ends with an inspection, all with 240-volt current beside a tub of water. Get it wrong and breakers trip without end, heaters and control boards burn out, and anybody in the tub faces a shock. A licensed electrician brings honest breaker sizing, a real load figure, a firmly seated GFCI and conduit that passes code, which is why we’d steer you away from doing it on your own.',
+        body: 'A newer house in Maineville can make a spa hookup look easy, but the work runs deeper than it appears. The job changes the breaker box, adds a GFCI circuit and a disconnect, bonds the surrounding metal and ends with an inspection, all with 240-volt current beside a tub of water. Get it wrong and breakers trip without end, heaters and control boards burn out, and anybody in the tub faces a shock. A licensed electrician brings honest breaker sizing, a real load figure, a firmly seated GFCI and conduit that passes code, which is why we’d steer you away from doing it on your own.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Maineville',
@@ -40,7 +40,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Our licensed electricians see every spa in Maineville as safety work, since soaking water ends up beside a heavy draw. They begin at the breaker box and wire GFCI protection, the disconnect and bonding to code, priced up front.',
+      'Our licensed electricians treat every spa in Maineville as safety work, since soaking water ends up sitting right beside a heavy electrical draw. They begin at the breaker box, then wire the GFCI protection, the disconnect and the bonding to code, all at a price you see up front.',
     sharedFaqs: [
       {
         q: 'How does pricing work for spa wiring in Maineville?',

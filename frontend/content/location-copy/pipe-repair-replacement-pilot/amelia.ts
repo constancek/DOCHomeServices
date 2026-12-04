@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia is no longer a village, but its housing is young, and pipe calls follow it. Census figures put the median home at 1995, with over four in ten built since 2000, and a quarter of homes are in complexes of five or more units. Nearly four households in ten rent. That mix sends us to cracked fittings in newer houses and to ceilings soaked from the unit above, so owners, landlords and tenants reporting to management all belong here. You approve a written figure before we open a wall.',
+    'Amelia is no longer a village, but its housing is young, and pipe calls follow it. Census figures put the median home at 1995, with over four in ten built since 2000, and a quarter of homes are in complexes of five or more units, while nearly four households in ten rent. That mix sends us to cracked fittings in newer houses and to ceilings soaked from the unit above, so owners, landlords and tenants reporting to management all belong here. Whoever calls, you approve a written figure before we open a wall.',
   emergencyParagraph:
-    'Water from a burst line upstairs finds the unit underneath fast, so the first move is closing the main or the unit shutoff. Drywall left wet grows mold, toughest on asthmatic residents. Around the 23°F that January nights average, a pipe in an exterior wall can crack. For most bursts in Amelia, a plumber arrives that same day, weekends included.',
+    'Water from a burst line upstairs finds the unit underneath fast, so the first move is closing the main or the unit shutoff. Speed matters after that too, because drywall left wet grows mold, which is toughest on asthmatic residents. Bursts tend to come with the cold, since around the 23°F that January nights average, a pipe in an exterior wall can crack. For most bursts in Amelia, a plumber arrives that same day, weekends included.',
   commonIntro:
     'Newer houses and apartment complexes around Amelia tend to show pipe damage through these four signs.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Amelia',
-        body: 'Here a repair is the usual outcome. A failed coupling, a leaky valve or a frozen span is cut out and spliced, and the surrounding pipe stays in service. Replacement is the smarter spend when a run has cracked along its length, collapsed, or rusted through in an older home. If a line sits under a slab, trenchless methods can sometimes avoid breaking concrete, depending on the path it takes. A full repipe is only for widespread failure. The cost is in writing before cutting, and every joint is tested under pressure.',
+        body: 'Here a repair is the usual outcome: a failed coupling, a leaky valve or a frozen span is cut out and spliced, and the surrounding pipe stays in service. Replacement becomes the smarter spend when a run has cracked along its length, collapsed, or rusted through in an older home. If that line sits under a slab, trenchless methods can sometimes avoid breaking concrete, depending on the path it takes, while a full repipe is kept for widespread failure. Whichever it turns out to be, the cost is in writing before cutting, and every joint is tested under pressure.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Amelia',

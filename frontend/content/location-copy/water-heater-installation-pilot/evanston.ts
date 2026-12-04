@@ -4,7 +4,7 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Most houses in Evanston are prewar, and that shapes every install. By Census count, 70.9% of homes went up in 1939 or earlier, so the new heater typically lands next to an old chimney flue, on gas piping and valves that have been in place for decades. Two-family houses add a second tank, and the apartments above the shops on Montgomery Road keep heaters in small closets. When a part will do, we’ll tell you; when it won’t, a flat quote comes first.',
   emergencyParagraph:
-    'A leak: close the cold-water inlet valve, followed by the gas handle or breaker. Any gas odor: out the front door, nothing switched or relit, utility called from the porch. If carbon monoxide sets off a detector, get the household outdoors first. Babies, older parents and the ill need hot water most. Most tanks are replaced same day, weekends too.',
+    'If the tank is leaking, close the cold-water inlet valve, then the gas handle or breaker. If you smell gas, go out the front door without switching or relighting anything and call the utility from the porch. If carbon monoxide sets off a detector, get the household outdoors first. Babies, older parents and the ill need hot water most, so most tanks are replaced same day, weekends too.',
   commonIntro:
     'Across the older houses and two-family homes of Evanston, these are the usual signs a tank has reached the end:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Evanston',
-        body: 'Start with who lives there and the bathroom count, then picture the worst-case hour. The old tank’s size is no guide, since the house may have gained a bathroom or a few residents since. Gas service is common in Evanston, and a basement gas heater usually goes back on gas after we check the flue and gas line. Apartment closets may need an electric unit that fits. Tankless suits a few gas homes, not most. If a thermostat or relief valve is the actual problem, we repair it and save you the tank. We haul the old heater out.',
+        body: 'Start with who lives there and the bathroom count, then picture the worst-case hour. The old tank’s size is no guide, since the house may have gained a bathroom or a few residents since it went in. Fuel comes next. Gas service is common in Evanston, and a basement gas heater usually goes back on gas after we check the flue and gas line, while apartment closets may need an electric unit that fits the space. Tankless suits a few gas homes, not most. If a thermostat or relief valve is the actual problem, we repair it and save you the tank, and when a new one does go in, we haul the old heater out.',
       },
       {
         title: 'Financing a New Water Heater in Evanston',
-        body: 'Financing is available for a new water heater in Evanston. You get an instant credit decision when approved and no penalty for paying ahead. Owners of two-family houses or small rental buildings can use it to replace several tanks. We quote the flat-rate price and you approve it before any work, so a failed tank comes out without waiting on your budget.',
+        body: 'Financing is available for a new water heater in Evanston, with an instant credit decision when approved and no penalty for paying ahead. Owners of two-family houses or small rental buildings can use it to replace several tanks. Because we quote the flat-rate price and you approve it before any work, a failed tank comes out without waiting on your budget.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Water Heater Installation',
@@ -50,7 +50,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'Should I fix my water heater or put in a new one?',
-        a: 'Fix it when the unit is newer and a single part failed. Put in a new one when the tank leaks from its body, rust shows in the hot water, repairs pile up, or the home has more people than the heater can handle. Check the install date on its label.',
+        a: 'Fix it when the unit is newer and a single part failed. Put in a new one when the tank leaks from its body, rust shows in the hot water, repairs pile up, or the home has more people than the heater can handle. To judge how new it is, check the install date on its label.',
       },
       {
         q: 'What size water heater does a home in Evanston need?',

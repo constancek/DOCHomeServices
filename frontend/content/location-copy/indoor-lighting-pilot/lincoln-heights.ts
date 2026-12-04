@@ -44,15 +44,15 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of lighting work in Lincoln Heights?',
-        a: 'The fittings, whether boxes need swapping, whether a unit or room needs its own circuit or rewiring, and how many rooms or stair halls are included. We see the property first, then give one fixed figure you approve before work begins. Homeowners who qualify can use payment plans.',
+        a: 'The cost comes down to the fittings, whether boxes need swapping, whether a unit or room needs its own circuit or rewiring, and how many rooms or stair halls are included. We see the property first, then give one fixed figure you approve before work begins, and homeowners who qualify can use payment plans.',
       },
       {
         q: 'How do you pick lighting for each room of a unit?',
-        a: 'We begin with what the room is used for. Kitchens get focused light at the worktops, sitting rooms get an overall glow with accents, and cellars, garages or laundry corners get an even spread without gloomy corners. Then we draw a layout to suit.',
+        a: 'We begin with what the room is used for, because that decides where the light needs to land. Kitchens get focused light at the worktops, sitting rooms get an overall glow with accents, and cellars, garages or laundry corners get an even spread without gloomy corners. Once each room’s job is clear, we draw a layout to suit it.',
       },
       {
         q: 'What wiring snags appear in older buildings in Lincoln Heights?',
-        a: 'Older ceiling boxes can lack a bond, and older switch boxes can lack a neutral, which knocks out many app switches. Both have fixes. Owners do well to have one box opened before buying, particularly when an identical fitting is headed into several apartments.',
+        a: 'Older ceiling boxes can lack a bond, and older switch boxes can lack a neutral, which knocks out many app switches. Both can be fixed, but it is better to know before the fixtures arrive, so owners do well to have one box opened before buying, particularly when an identical fitting is headed into several apartments.',
       },
     ],
   },

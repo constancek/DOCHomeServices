@@ -29,11 +29,11 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some Southgate heating calls end at the panel. Set the thermostat to heat and fit new batteries if the screen is blank. Apartment electric furnaces usually run on a double breaker; flip it fully off, then on. Find the furnace’s own power switch and make sure it’s up. Slide in a clean filter and fasten the front panel, since a loose one keeps the furnace from firing. If heat comes back, skip the call, and tenants should alert the landlord. In gas homes, a gas smell means go outside now, leave switches and pilot alone, and phone the gas company from the street. A CO alarm means everybody out first.',
+        body: 'Some Southgate heating calls end at the panel, so a few checks come first. Set the thermostat to heat and fit new batteries if the screen is blank. Apartment electric furnaces usually run on a double breaker, which you flip fully off and then on, and the furnace’s own power switch should be up. Slide in a clean filter and fasten the front panel, since a loose one keeps the furnace from firing. If heat comes back, skip the call, and tenants should alert the landlord. In gas homes, a gas smell means go outside now, leave switches and pilot alone, and phone the gas company from the street, while a CO alarm means everybody out first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Southgate?',
-        body: 'Weigh the furnace, not the building around it. A 1920s Southgate house may hide a gas furnace installed two winters ago, and a new igniter or pressure switch is a quick fix there. Apartment electric furnaces have fewer parts, so swapping an element or blower motor is almost always sensible. A gas furnace with a cracked heat exchanger is a hard stop: carbon monoxide can seep into the living space, so we turn the unit off, advise replacement and pull the Kentucky permit. Keep an eye on the bills too. When gas or electric use climbs during a mild stretch, the furnace is often straining.',
+        body: 'Weigh the furnace, not the building around it. A 1920s Southgate house may hide a gas furnace installed two winters ago, and a new igniter or pressure switch is a quick fix there. Apartment electric furnaces have fewer parts, so swapping an element or blower motor is almost always sensible. A gas furnace with a cracked heat exchanger is a hard stop: carbon monoxide can seep into the living space, so we turn the unit off, advise replacement and pull the Kentucky permit. Short of a breakdown, the bills can tell you something too, since gas or electric use that climbs during a mild stretch often means the furnace is straining.',
       },
     ],
     whyTitle: 'Why Southgate Homeowners and Landlords Call Us for Heating',
@@ -46,7 +46,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Is my older Southgate furnace worth repairing?',
-        a: 'Most of the time, provided one part broke and the heat exchanger has no cracks. Many furnaces in Southgate were put in long after the building went up. If the unit has needed several big parts lately, or a gas furnace’s exchanger is cracked, you’ll get a replacement quote alongside the repair.',
+        a: 'Most of the time, provided one part broke and the heat exchanger has no cracks. The age of the building tells you little here, since many furnaces in Southgate were put in long after the building went up. If the unit has needed several big parts lately, or a gas furnace’s exchanger is cracked, you’ll get a replacement quote alongside the repair.',
       },
       {
         q: 'Why is my Southgate furnace blowing cold air?',

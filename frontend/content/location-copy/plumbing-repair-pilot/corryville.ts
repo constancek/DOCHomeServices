@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'In Corryville, nearly every plumbing call comes from a rental, and a leak in one apartment tends to show up in the one beneath it. More than nine in ten households rent here, and the biggest share lives in buildings with fifty or more units. The housing splits between pre-1940 houses, about a third, and blocks built since 2000, about two in five. We write for owners, landlords and building managers, and tenants should go through management. After the cause is found, the owner approves a set price.',
   emergencyParagraph:
-    'A burst supply hose or an overflowing toilet in an upper apartment sends water into the ceiling of the unit underneath, and every hour adds to the repair. Close the fixture valve or the building main, and alert management. Older relatives can fall on a wet floor. We handle most of these the same day, weekends included.',
+    'A burst supply hose or an overflowing toilet in an upper apartment sends water into the ceiling of the unit underneath, and every hour adds to the repair. Close the fixture valve or the building main, then alert management so the units below can be checked. Get the floor dried quickly too, because older relatives can fall on a wet floor. We handle most of these the same day, weekends included.',
   commonIntro:
     'In Corryville, managers and owners bring us in for these four more than anything else.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Corryville',
-        body: 'When one faucet runs weak in an apartment in Corryville, rinse the aerator first. When every fixture in the unit is weak, the supply feeding it is at fault. A sink that backs up again shortly after clearing has a bad trap or a deeper blockage. We separate those before fixing anything, balance pressure between floors and offer checkup visits so repairs stick.',
+        body: 'When one faucet runs weak in an apartment in Corryville, rinse the aerator first, but when every fixture in the unit is weak, the supply feeding it is at fault. A sink that backs up again shortly after clearing points to a bad trap or a deeper blockage. Because each of those needs a different repair, we separate them before fixing anything, balance pressure between floors and offer checkup visits so repairs stick.',
       },
     ],
     whyTitle: 'Why Owners and Building Managers in Corryville Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a fixture or line failed and lay it out for the owner before starting. Prices are set first, one visit clears most repairs, and we are usually on site the day you call.',
+      'Our licensed plumbers work out why a fixture or line failed and lay it out for the owner before starting. Prices are set first, one visit clears most repairs, and we are usually on site the day you call.',
     sharedFaqs: [
       {
         q: 'What kinds of repairs do you handle in Corryville?',

@@ -27,11 +27,11 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Golf Manor',
-        body: 'Once the old steel comes out of a house in Golf Manor, pressure is the first thing a family notices. Galvanized from the late forties and fifties closes up as scale grows on its inner walls, so a bath upstairs fades the moment the washer fills. Fresh PEX or copper, picked and sized for that particular house, brings strong flow back at each sink and tub, and the rusty tint at the tap goes away. Landlords who own doubles quit paying for drip after drip. Modern supply lines also help when a unit goes up for rent or the building gets listed.',
+        body: 'Once the old steel comes out of a house in Golf Manor, pressure is the first thing a family notices. Galvanized from the late forties and fifties closes up as scale grows on its inner walls, so a bath upstairs fades the moment the washer fills. Fresh PEX or copper, picked and sized for that particular house, brings strong flow back at each sink and tub, and the rusty tint at the tap goes away. For landlords who own doubles, the bigger change is that they quit paying for drip after drip, and modern supply lines also help when a unit goes up for rent or the building gets listed.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Golf Manor',
-        body: 'Our plumbers trace every run they can reach before advising anything, not only the damp spot. Suppose one stretch has rotted and the rest of the steel still moves water well; replacing that stretch is what we propose, and we say so. Drips that keep hopping between rooms, pipe we cut open and find packed with scale, or a house still on its first galvanized all make replacing everything the smarter money. Kitchen or bath remodels that already have plaster off are a natural moment. In a double we look at both halves. Owners sign off on a price on paper before we begin.',
+        body: 'Our plumbers trace every run they can reach before advising anything, not only the damp spot. Suppose one stretch has rotted and the rest of the steel still moves water well; replacing that stretch is what we propose, and we say so. Drips that keep hopping between rooms, pipe we cut open and find packed with scale, or a house still on its first galvanized all make replacing everything the smarter money, and a kitchen or bath remodel that already has plaster off is a natural moment to do it. In a double we look at both halves. Owners sign off on a price on paper before we begin.',
       },
       {
         title: 'Living at Home During a Repipe in Golf Manor',

@@ -52,7 +52,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'How do landscape lights cope with Clermont County cold?',
-        a: 'With proper parts, easily. CVG’s average January low sits around 23°F, per NOAA. Ground-rated cable, wet-location fixtures and sealed joints manage that fine. The trouble spots are indoor connectors put underground and transformers in the path of drifting or shoveled snow.',
+        a: 'With proper parts, easily. CVG’s average January low sits around 23°F, per NOAA, and ground-rated cable, wet-location fixtures and sealed joints manage that fine. When a system does struggle in the cold, the trouble usually traces to indoor connectors put underground or a transformer sitting in the path of drifting or shoveled snow.',
       },
     ],
   },

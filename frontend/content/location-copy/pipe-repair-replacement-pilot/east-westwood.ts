@@ -4,7 +4,7 @@ export const eastWestwood: LocationServiceCopy = {
   localParagraph:
     'In East Westwood, the 1950s decide most of what we find. Census figures put the median home at 1958, and steel water lines from that decade are now rusting closed, so weak taps and brown water are common complaints. Three in four homes are rented, often in apartment buildings where a leak in one unit shows up in another. If you rent, tell management, and if you own or manage the building, we deal with you directly. A signed, fixed price comes before any cutting.',
   emergencyParagraph:
-    'In East Westwood, a supply line that splits inside an apartment wall keeps flowing until the main is closed, and the unit below notices first. Walls that stay wet invite mold, hardest on people with asthma. A long spell below freezing can crack pipe set into an exterior wall. Most burst pipes get a plumber that same day.',
+    'In East Westwood, a supply line that splits inside an apartment wall keeps flowing until the main is closed, and the unit below notices first. Walls that stay wet invite mold, hardest on people with asthma, and the risk of a split climbs in a long spell below freezing, when pipe set into an exterior wall can crack. Most burst pipes get a plumber that same day.',
   commonIntro:
     'These are the problems that show up most in the post-war houses and apartment buildings of East Westwood:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const eastWestwood: LocationServiceCopy = {
     },
     {
       q: 'As a renter in East Westwood, who do I report a leak to?',
-      a: 'Your landlord or the property manager. Send a message with photos, note the date, and close the valve under the fixture if water keeps coming. Ohio’s landlord law, ORC 5321.04 (A)(4), covers plumbing the owner supplies. We handle the pipe, and the owner handles the booking.',
+      a: 'Report it to your landlord or the property manager. Send a message with photos, note the date, and close the valve under the fixture if water keeps coming. Ohio’s landlord law, ORC 5321.04 (A)(4), covers plumbing the owner supplies, so the repair is theirs to arrange. We handle the pipe, and the owner handles the booking.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in East Westwood',
-        body: 'In a building full of apartments, the wet patch you see may be a floor down and a room across from the actual leak. Leak detection lets us track it to the start, whether a dripping shutoff, a corroded fitting tucked behind drywall or a rusted section in the basement. We open one spot and repair it, so neighbouring units aren’t left with holes in their walls.',
+        body: 'In a building full of apartments, the wet patch you see may be a floor down and a room across from the actual leak, because water travels along pipes and framing before it shows. Leak detection lets us track it back to the start, whether that is a dripping shutoff, a corroded fitting tucked behind drywall or a rusted section in the basement. Once we know the spot, we open that one place and repair it, so neighboring units aren’t left with holes in their walls.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in East Westwood Choose Us for Pipe Repair',

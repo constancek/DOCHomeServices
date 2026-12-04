@@ -18,7 +18,7 @@ export const beckettRidge: LocationServiceCopy = {
     },
     {
       q: 'Does a homeowners policy pay for a sewer backup in Beckett Ridge?',
-      a: 'Only when the policy carries a sewer or water backup endorsement, and many basic homeowner policies are sold without one. Dig yours out and read it while the lower level is dry. Our camera stills and video of the cause give you paperwork to file with.',
+      a: 'Only when the policy carries a sewer or water backup endorsement, and many basic homeowner policies are sold without one. Dig yours out and read it while the lower level is dry, so you know where you stand before a backup happens. If you do file, our camera stills and video of the cause give you paperwork to file with.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Beckett Ridge',
-        body: 'Grease is the main cause in Beckett Ridge. Homes from the 1980s and 1990s usually have tight joints, so what closes the line is fat and food waste sent down the kitchen sink over the years. Sags are next, low spots where settled ground lets water pool and solids collect. Roots can still find a joint in the older houses from the 1970s, and any pipe can crack. The public main is sometimes the source. Each problem needs a different fix, so the camera goes in first.',
+        body: 'Grease is the main cause in Beckett Ridge. Homes from the 1980s and 1990s usually have tight joints, so what closes the line is fat and food waste sent down the kitchen sink over the years. Sags are next, low spots where settled ground lets water pool and solids collect. Roots can still find a joint in the older houses from the 1970s, and any pipe can crack. Sometimes the trouble isn’t in your line at all and the public main is the source. Each of these needs a different fix, so the camera goes in first to show which one we’re dealing with.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Beckett Ridge',
@@ -41,7 +41,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Beckett Ridge',
-        body: 'A cable can punch through a grease plug, but the waxy coat stays on the pipe walls, and no cable can lift the dip in a slumped line. Both problems return on their own timetable. In Beckett Ridge, paying to snake one drain line again and again usually means paying for a diagnosis nobody made. One camera run would end that.',
+        body: 'A cable can punch through a grease plug, but the waxy coat stays on the pipe walls, and no cable can lift the dip in a slumped line, so both problems return on their own timetable. In Beckett Ridge, paying to snake one drain line again and again usually means paying for a diagnosis nobody made, and one camera run would end that by showing which problem the line actually has.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Sewer Backup Repair',

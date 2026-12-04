@@ -29,7 +29,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Glendale',
-        body: 'With so many prewar houses in Glendale, roots and rust get checked first. Roots force into clay seams and swell until the pipe splits or its pieces drift apart, and a long lateral simply offers more seams to exploit. Old cast iron rusts from inside, its bore shrinking and turning rough until paper and grease catch and blockages return. Generations of settling can drop a stretch into a sag that never drains, and a pipe worn thin long enough eventually caves. Those causes each take a different repair, so the camera leads.',
+        body: 'With so many prewar houses in Glendale, roots and rust get checked first. Roots force into clay seams and swell until the pipe splits or its pieces drift apart, and a long lateral simply offers more seams to exploit. Old cast iron rusts from inside, its bore shrinking and turning rough until paper and grease catch and blockages return. Generations of settling can drop a stretch into a sag that never drains, and a pipe worn thin long enough eventually caves. Because each of those causes takes a different repair, the camera goes down the line first and the footage decides what we propose.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Glendale',

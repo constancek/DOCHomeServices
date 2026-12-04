@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'In Spring Grove Village, we ask about dampness before we ask about fixtures. Census figures put the median house at 1938, and no new homes have gone up since 2010, so the old Winton Place cellars usually mean block or fieldstone walls, a few porcelain sockets on the joists and wiring older than the people living above it. Two homes in three stand alone, and about four households in ten rent. We inspect the ceiling, trace the circuit and agree a price before starting.',
+    'In Spring Grove Village, we ask about dampness before we ask about fixtures. Census figures put the median house at 1938, and no new homes have gone up since 2010, so the old Winton Place cellars usually mean block or fieldstone walls, a few porcelain sockets on the joists and wiring older than the people living above it. Two homes in three stand alone, and about four households in ten rent, so we hear from owners and landlords alike. Whoever calls, we inspect the ceiling, trace the circuit and agree a price before starting.',
   commonIntro:
     'From the side streets off Winton Road to the blocks near the cemetery, these are the basements we get called to.',
   localFaqs: [
@@ -56,7 +56,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'Does basement lighting add value to an older house in Spring Grove Village?',
-        a: 'Appraisers seldom budge for lighting. Buyers notice it more, because a finished room downstairs that is well lit feels like part of the home and a gloomy one feels like a root cellar. If yours is a working cellar, light the bench and the washer for your own sake.',
+        a: 'Appraisers seldom budge for lighting, but buyers notice it more, because a finished room downstairs that is well lit feels like part of the home and a gloomy one feels like a root cellar. If yours is a working cellar rather than a finished room, resale matters less than daily use, so light the bench and the washer for your own sake.',
       },
     ],
   },

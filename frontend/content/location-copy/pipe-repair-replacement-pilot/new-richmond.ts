@@ -10,7 +10,7 @@ export const newRichmond: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The river got into my basement in New Richmond. What happens to the plumbing?',
-      a: 'Floodwater leaves silt and grit on valves, unions and water heater connections, and corrosion can keep working once everything dries. The weather service lists homes from Market Street down to the river among the first to take water in a big crest. We flush, inspect and pressure-test whatever was submerged before you rely on it.',
+      a: 'Floodwater leaves silt and grit on valves, unions and water heater connections, and corrosion can keep working once everything dries. Houses near the water face this first, since the weather service lists homes from Market Street down to the river among the first to take water in a big crest. Whatever was submerged, we flush, inspect and pressure-test before you rely on it.',
     },
     {
       q: 'Why did a fitting fail when my house in New Richmond is only a few decades old?',
@@ -29,7 +29,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in New Richmond',
-        body: 'Connections cause more trouble than pipe around New Richmond. Houses built since the 1980s generally run copper, CPVC or PEX supply, and those materials hold up, so the failures we find are crimp rings, compression nuts, shutoff stems and spigots split by frost. The small pre-1940 share is another matter, since galvanized steel scales shut from within and drops pressure. River crests that reach basements leave grit and corrosion on valves. Harsh drain chemicals can also pit older metal drain pipe over time. Naming the cause first keeps you from paying for the wrong repair.',
+        body: 'Connections cause more trouble than pipe around New Richmond. Houses built since the 1980s generally run copper, CPVC or PEX supply, and those materials hold up, so the failures we find are crimp rings, compression nuts, shutoff stems and spigots split by frost. The small pre-1940 share is another matter, since galvanized steel scales shut from within and drops pressure. Outside forces add to the list: river crests that reach basements leave grit and corrosion on valves, and harsh drain chemicals can pit older metal drain pipe over time. With that many possible causes, naming the right one first keeps you from paying for the wrong repair.',
       },
       {
         title: 'Pipe Repair or Replacement in New Richmond',
@@ -46,7 +46,7 @@ export const newRichmond: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'When is a whole branch replaced instead of one fitting in New Richmond?',
-        a: 'When the pipe itself is failing rather than a single connection. A good copper or PEX line with one bad crimp gets that crimp redone. A galvanized branch in a pre-1940 house that is scaled shut and leaking at several threads gets replaced. You see both prices side by side.',
+        a: 'We replace the whole branch when the pipe itself is failing rather than a single connection. A sound copper or PEX line with one bad crimp only needs that crimp redone, since the rest of the run is still good. A galvanized branch in a pre-1940 house is different: once it is scaled shut and leaking at several threads, patching one spot just moves the leak along, so it gets replaced. You see both prices side by side.',
       },
       {
         q: 'How much disruption should I expect from a leak fix in New Richmond?',
@@ -54,7 +54,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Do store drain openers damage plumbing in New Richmond?',
-        a: 'They can, mostly in older metal drains. The chemicals settle in the low spots and keep eating after the clog is gone, and repeated doses can leave a pipe pitted enough to seep. If a sink in your house clogs again and again, the cause is in the line, and a camera usually shows it.',
+        a: 'They can, mostly in older metal drains. The chemicals settle in the low spots and keep eating after the clog is gone, and repeated doses can leave a pipe pitted enough to seep. A sink in your house that clogs again after every bottle is telling you the trouble sits in the line itself rather than in what went down it, and a camera usually shows what that trouble is.',
       },
     ],
   },

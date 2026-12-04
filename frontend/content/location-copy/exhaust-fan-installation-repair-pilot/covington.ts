@@ -31,7 +31,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Covington',
-        body: 'Push damp air into an attic or a wall and it hits cold lumber, turns to droplets and sinks into wood and insulation, which is how mold and rot begin. Every duct we run ends at a sealed hood outdoors. On the oldest streets in Covington, an upstairs bath usually exits through the roof. A downstairs bath in a two-story house often means routing duct through the floor framing to a side or rear wall. Because the city has historic preservation zones, if a new hood would face the street, we check with the city first.',
+        body: 'Push damp air into an attic or a wall and it hits cold lumber, turns to droplets and sinks into wood and insulation, which is how mold and rot begin. To keep that moisture out of the house, every duct we run ends at a sealed hood outdoors. The route depends on where the bath sits. On the oldest streets in Covington, an upstairs bath usually exits through the roof, while a downstairs bath in a two-story house often means routing duct through the floor framing to a side or rear wall. Because the city has historic preservation zones, if a new hood would face the street, we check with the city first.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Covington',

@@ -37,7 +37,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Northside',
-        body: 'Ownership splits at the point where the overhead conductors attach to the house. On the pole side, plus the meter itself, it belongs to the utility. The mast, weatherhead, riser, entrance cable and meter box are the homeowner’s. The sequence runs disconnect, our repair (usually a single day), inspection and finally reconnect. Power can’t return until that inspection passes, so the permit goes in when you book.',
+        body: 'Ownership splits at the point where the overhead conductors attach to the house. Everything on the pole side, plus the meter itself, belongs to the utility, while the mast, weatherhead, riser, entrance cable and meter box are the homeowner’s. A repair on your side runs in a fixed order: disconnect, our repair, which usually takes a single day, then inspection and finally reconnect. Power can’t return until that inspection passes, so the permit goes in when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for Mast Repair',

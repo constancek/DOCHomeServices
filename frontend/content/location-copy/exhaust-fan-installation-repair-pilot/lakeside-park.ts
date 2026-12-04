@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Lakeside Park is a small city of mostly owner-occupied, detached houses with a median build year of 1964, by Census count. About one home in six dates from 1939 or before. Postwar houses tend to have a small original fan near the end of its life. The prewar ones often got a bathroom fan decades after they were built, sometimes with the duct left short. We test it, trace it and quote it before touching drywall.',
+    'Lakeside Park is a small city of mostly owner-occupied, detached houses with a median build year of 1964, by Census count, and about one home in six dates from 1939 or before. Each age brings its own fan trouble. Postwar houses tend to have a small original fan near the end of its life, while the prewar ones often got a bathroom fan decades after they were built, sometimes with the duct left short. Since either problem can hide behind the same grille, we test it, trace it and quote it before touching drywall.',
   commonIntro:
     'Along Dixie Highway and the quiet side streets off Buttermilk Pike, these are the fan problems we hear about most in Lakeside Park:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Lakeside Park',
-        body: 'Start with the fan overhead, not the house around it. When it’s fairly new, bolted solid to the framing and ducted outdoors, we usually repair it with a new motor, a fresh switch or a reattached wire. When it’s a 1960s original, was always undersized for a tub-and-shower room, or was hung with no real duct, a replacement sized to the bathroom is the better spend. Pulling steam out before it soaks paint and drywall is how a fan helps head off mold and mildew. We judge airflow, venting, safety and cost before advising.',
+        body: 'Start with the fan overhead, not the house around it. When it’s fairly new, bolted solid to the framing and ducted outdoors, we usually repair it with a new motor, a fresh switch or a reattached wire. When it’s a 1960s original, was always undersized for a tub-and-shower room, or was hung with no real duct, a replacement sized to the bathroom is the better spend, because a fan only helps head off mold and mildew by pulling steam out before it soaks paint and drywall. Either way, we judge airflow, venting, safety and cost before advising.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Lakeside Park',
@@ -52,7 +52,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'What stops a bathroom fan from pulling moisture out?',
-        a: 'Four problems account for most cases. A fan too small for the bathroom, a duct that ends in the attic, dust packed into the grille or duct, and a tired motor all leave the room steamy. Our first step is finding which one you have.',
+        a: 'Four problems account for most cases: a fan too small for the bathroom, a duct that ends in the attic, dust packed into the grille or duct, or a tired motor, and any of them leaves the room steamy. Each one needs a different fix, so our first step is finding which one you have.',
       },
     ],
   },

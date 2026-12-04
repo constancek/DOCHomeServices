@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, most of the hundred or so houses went up before 1940, by Census figures, and nearly every one stands on its own lot. Electric heat is the norm in the village, with some fuel oil still around. A house that old may have had its panel swapped decades ago or never at all, and that decides where a surge device fits. River water that reached a basement changes things too. We open the panel before quoting, admit when strips will cover you, and fix the price up front.',
+    'In Moscow, most of the hundred or so houses went up before 1940, by Census figures, and nearly every one stands on its own lot. Electric heat is the norm in the village, with some fuel oil still around. A house that old may have had its panel swapped decades ago or never at all, and that history decides where a surge device fits, as does any river water that has reached the basement. We open the panel before quoting, admit when strips will cover you, and fix the price up front.',
   commonIntro:
     'Along Water Street and up the hill from the Ohio, older houses tell us they need surge protection like this.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Moscow',
-        body: 'Lightning off the river gets noticed, yet the steady trouble comes from ordinary utility switching and from motors in the house starting and stopping. Those pulses are tiny and constant. Each one nicks the boards in a thermostat, a refrigerator or a TV, and eventually a part gives up. Because electricity carries the heat in so many houses here, the heating controls lead our list. A device mounted at the panel also keeps over-voltage away from the air conditioner, trims the chance that a spike starts a fire, and lets gear plugged in around the house run for more years. Thunderstorms feel less nerve-racking.',
+        body: 'Lightning off the river gets noticed, yet the steady trouble comes from ordinary utility switching and from motors in the house starting and stopping. Those pulses are tiny and constant, and each one nicks the boards in a thermostat, a refrigerator or a TV until eventually a part gives up. Because electricity carries the heat in so many houses here, the heating controls lead our list. A device mounted at the panel also keeps over-voltage away from the air conditioner, trims the chance that a spike starts a fire, and lets gear plugged in around the house run for more years, which makes the next thunderstorm a little less nerve-racking.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Moscow',
-        body: 'Renting a room, or owning nothing fancier than a television and a laptop, means quality strips will probably do, and a panel device would be money you didn’t need to spend. The case for one grows with central cooling, electric heat, a newer fridge or washer full of electronics, and a pile of chargers and smart plugs. Even then, the TV and computer stay on their strips. Two quick checks help. Constant tripping or dimming in a house this age often traces to tired wiring, and we chase that down first. A strip that has soaked up one bad hit may be finished.',
+        body: 'Renting a room, or owning nothing fancier than a television and a laptop, means quality strips will probably do, and a panel device would be money you didn’t need to spend. The case for one grows with central cooling, electric heat, a newer fridge or washer full of electronics, and a pile of chargers and smart plugs. Even then, the TV and computer stay on their strips. Two other things are worth knowing before you decide. Constant tripping or dimming in a house this age often traces to tired wiring rather than surges, and we chase that down first, and a strip that has soaked up one bad hit may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Moscow',
@@ -52,7 +52,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'Can a handy homeowner install a whole-home surge protector?',
-        a: 'We’d say no. It goes inside the panel beside live conductors, often in a box older than you are, and with a weak ground it protects nothing while looking normal. A licensed electrician fits it to code and the maker’s instructions and confirms it’s working.',
+        a: 'We’d say no. It goes inside the panel beside live conductors, often in a box older than you are, and with a weak ground it protects nothing while looking normal, so a mistake wouldn’t show until a surge got through. A licensed electrician fits it to code and the maker’s instructions and confirms it’s working.',
       },
     ],
   },

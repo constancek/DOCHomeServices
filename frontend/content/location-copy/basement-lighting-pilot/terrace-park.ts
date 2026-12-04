@@ -12,7 +12,7 @@ export const terracePark: LocationServiceCopy = {
     },
     {
       q: 'Should we plan the lights before redoing an old rec room in Terrace Park?',
-      a: 'Yes, ideally the moment the old tiles or paneling come down. With the joists exposed, cable runs quickly, each zone gets its own fixtures and switches go exactly where you reach for them. Once the new ceiling is up, the same plan means cutting in and patching.',
+      a: 'Yes, ideally the moment the old tiles or paneling come down. With the joists exposed, cable runs quickly, each zone gets its own fixtures, and switches go exactly where you reach for them. The same plan can still be done once the new ceiling is up, but then every run means cutting in and patching.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Terrace Park',
-        body: 'Start with the easy checks when one light quits, which means a new bulb, the wall switch, the breaker and the reset on any tripped GFCI, because a single basement GFCI can shut off outlets in other rooms. Real upgrades in these postwar basements usually mean recessed lighting. Set into the ceiling, it spreads light across the whole room and removes the dangling shapes that make low ceilings worse. LED keeps that light consistent, pulls less electricity than older bulbs and runs cool. We ask how the family uses the space, measure layout and height, plot fixture positions and wiring, install, test and confirm the work against code.',
+        body: 'Real upgrades in these postwar basements usually mean recessed lighting. Set into the ceiling, it spreads light across the whole room and removes the dangling shapes that make low ceilings worse, and LED keeps that light consistent, pulls less electricity than older bulbs and runs cool. We ask how the family uses the space, measure layout and height, plot fixture positions and wiring, install, test and confirm the work against code. If a single existing light quits, start with the easy checks, which means a new bulb, the wall switch, the breaker and the reset on any tripped GFCI, because a single basement GFCI can shut off outlets in other rooms.',
       },
       {
         title: 'Basement Lighting Layouts in Terrace Park',

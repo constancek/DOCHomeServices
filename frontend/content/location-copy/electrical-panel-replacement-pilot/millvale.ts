@@ -29,15 +29,15 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Millvale',
-        body: 'For a landlord, the payoff is fewer winter calls about dead breakers. In Millvale, a new panel gives electric heat, the range, the dryer and window air units separate circuits, so none of them knocks out another. A labeled directory speeds up the next tenant move-in and the next service call. Leftover fuses, if any, give way to breakers. When a building is sold or refinanced, the buyer’s or lender’s inspector opens the panel, and a current one answers that question early. It also leaves spare spaces for later work.',
+        body: 'For a landlord, the payoff is fewer winter calls about dead breakers. In Millvale, a new panel gives electric heat, the range, the dryer and window air units separate circuits, so none of them knocks out another, and any leftover fuses give way to breakers. A labeled directory speeds up the next tenant move-in and the next service call, and spare spaces leave room for later work. The panel matters again when a building is sold or refinanced, because the buyer’s or lender’s inspector opens it, and a current one answers that question early.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Millvale',
-        body: 'Our findings decide, and the owner or manager gets a plain explanation. One failed breaker, a single loose or heat-browned connection, or one problem circuit is a repair. A box with no room for the unit’s circuits, scorching or heat damage, or parts nobody stocks anymore means replacement. Owners see both figures. A tenant can try resetting the tripped handle once to see if it holds, and pressing reset on GFCI receptacles in the kitchen, bathroom and outdoors, because one GFCI can shut down several outlets at once.',
+        body: 'Our findings decide, and the owner or manager gets a plain explanation. One failed breaker, a single loose or heat-browned connection, or one problem circuit is a repair. A box with no room for the unit’s circuits, scorching or heat damage, or parts nobody stocks anymore means replacement. Where either route could work, owners see both figures. Before anyone calls, a tenant can try resetting the tripped handle once to see if it holds, and pressing reset on GFCI receptacles in the kitchen, bathroom and outdoors, because one GFCI can shut down several outlets at once.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Millvale',
-        body: 'Each panel is sized to what that unit pulls today plus the owner’s plans, not to the one coming out. Meter socket or service conductor work, where needed, changes the scope. Duke Energy Ohio pulls and resets the meter for the changeover. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file for the owner and meet the inspector on site.',
+        body: 'Each panel is sized to what that unit pulls today plus the owner’s plans, not to the one coming out. If the meter socket or the service conductors need work as well, that widens the scope of the job. For the changeover itself, Duke Energy Ohio pulls and resets the meter. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, so we file the permit for the owner and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Landlords in Millvale Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean a panel in Millvale needs replacing?',
-        a: 'Trips every time the electric heat runs, lights that dim when an appliance kicks on, a warm or buzzing door, blackened spots, or no open space for a circuit the unit needs. Tenants who see any of these should report them to the landlord in writing.',
+        a: 'Trips every time the electric heat runs, lights that dim when an appliance kicks on, a warm or buzzing door, blackened spots, or no open space for a circuit the unit needs all point to a panel at its limit. Tenants who see any of these should report them to the landlord in writing, since the panel is the owner’s to replace.',
       },
       {
         q: 'Can a building maintenance worker replace a panel in Millvale?',

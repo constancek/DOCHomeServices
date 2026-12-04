@@ -29,7 +29,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Summerside',
-        body: 'Grease tops the list in Summerside. Most homes went up between the 1960s and the 1990s, and pipe of that age is more often furred with fat than broken. Apartment buildings speed this up, because many kitchens feed one outlet. Roots can still worm into joints on older laterals below big trees, and a section that has settled into a dip holds water and lets solids drop. Cracked pipe shows up less at this age. Sometimes the stoppage sits off the lot in the public sewer. Every cause needs its own remedy, so the camera always looks first.',
+        body: 'Grease tops the list in Summerside. Most homes went up between the 1960s and the 1990s, and pipe of that age is more often furred with fat than broken, a process apartment buildings speed up because many kitchens feed one outlet. Roots can still worm into joints on older laterals below big trees, and a section that has settled into a dip holds water and lets solids drop, while cracked pipe shows up less at this age. Sometimes the stoppage isn’t on the lot at all but sits in the public sewer. Every cause needs its own remedy, so the camera always looks first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Summerside',

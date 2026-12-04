@@ -27,7 +27,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Spend five minutes before you spend money. Outlets in the bathroom, kitchen, garage or yard often share one GFCI, and if it trips they all go quiet; hunt it down and push reset. A breaker that snapped off once when the window unit kicked on, and stayed on after, needs nothing from us. Neither does a College Hill house built recently that the buyer’s home inspector passed. We’re worth a visit when the whole house has ungrounded outlets, a fuse panel is still in charge, power strips feed power strips, or lights waver across several circuits. An older house with a sale or a hot tub coming qualifies.',
+        body: 'Spend five minutes before you spend money. Outlets in the bathroom, kitchen, garage or yard often share one GFCI, and if it trips they all go quiet; hunt it down and push reset. A breaker that snapped off once when the window unit kicked on, and stayed on after, needs nothing from us. Neither does a recently built house in College Hill that the buyer’s home inspector passed. We’re worth a visit when the whole house has ungrounded outlets, a fuse panel is still in charge, power strips feed power strips, or lights waver across several circuits, and an older house with a sale or a hot tub coming qualifies as well.',
       },
       {
         title: 'Inspection, Repair or Rewire in College Hill?',
@@ -44,7 +44,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         q: 'What do you look at during the inspection?',
-        a: 'We take the cover off the panel and test every breaker or fuse, then check grounding and bonding, each outlet’s GFCI and AFCI protection, and power to the smoke alarms. Mid-century College Hill houses get a close count of how many rooms and appliances hang off each circuit, plus whatever wiring shows in the basement or attic.',
+        a: 'We take the cover off the panel and test every breaker or fuse, then check grounding and bonding, each outlet’s GFCI and AFCI protection, and power to the smoke alarms. In mid-century houses in College Hill we also count closely how many rooms and appliances hang off each circuit, and look over whatever wiring shows in the basement or attic.',
       },
       {
         q: 'If you find problems, do I need to use you to fix them?',

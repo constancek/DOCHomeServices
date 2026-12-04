@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'On the plateau where Hyde Park sits, half the housing went up in 1939 or before (51.6%, per Census figures), so cooling arrived long after the houses were built. Typically we find retrofit ductwork snaking through a bedroom closet to an attic air handler, plus a condenser wedged between the house and a driveway. One unit in three is in an apartment building of five or more, and that owner signs off. Expect a flat quote up front, and an honest note when a fix beats a swap.',
   emergencyParagraph:
-    'In Hyde Park, a dead AC becomes an emergency when a grandmother, a newborn or someone with asthma is home, and the National Weather Service logs roughly 21 days a year at 90F. If the breaker trips again, leave it off. We swap most systems same day when we carry the matching unit, Saturdays and Sundays too.',
+    'In Hyde Park, a dead AC becomes an emergency when a grandmother, a newborn or someone with asthma is home, and the National Weather Service logs roughly 21 days a year at 90F. If the breaker trips again, leave it off rather than forcing it. When we carry the matching unit, we swap most systems the same day, Saturdays and Sundays too.',
   commonIntro:
     'Across Hyde Park, from pre-war houses near the Observatory to 1960s and 1970s apartment blocks, these clues usually mean it’s time to price a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Hyde Park, and When a Repair Will Do',
-        body: 'Ignore the cornerstone date and look at the equipment. Plenty of basements in Hyde Park hold a coil far younger than the house. If one component on a younger system gives out, perhaps the blower motor or a contactor, or a fitting weeps refrigerant, we repair it and quote it that way. When the compressor is dead, the evaporator coil leaks through, service calls keep stacking up, replacement parts are discontinued, or the top floor never recovers, a new system earns its keep. Swapping in April instead of gambling on August suits some owners. You get both numbers.',
+        body: 'Ignore the cornerstone date and look at the equipment, because plenty of basements in Hyde Park hold a coil far younger than the house. If one component on a younger system gives out, perhaps the blower motor or a contactor, or a fitting weeps refrigerant, we repair it and quote it that way. A new system earns its keep when the compressor is dead, the evaporator coil leaks through, service calls keep stacking up, replacement parts are discontinued, or the top floor never recovers. Some owners in that spot would rather swap in April than gamble on the old unit lasting through August. Either way, you get both numbers and make the call.',
       },
       {
         title: 'Choosing the Right New AC in Hyde Park',
@@ -42,11 +42,11 @@ export const hydePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Property Owners in Hyde Park Choose Us for AC Installation',
     whyParagraph:
-      'Closet duct chases, cramped driveway clearances and apartment mechanical rooms are familiar ground for our crews in Hyde Park. Since 1993 this family company has sent licensed, insured, drug-tested technicians, and a signed flat price comes before any wrench turns.',
+      'Closet duct chases, cramped driveway clearances and apartment mechanical rooms are familiar ground for our crews in Hyde Park, and the people we send know how to work in them. Since 1993 this family company has sent licensed, insured, drug-tested technicians, and each job starts with a signed flat price before any wrench turns.',
     sharedFaqs: [
       {
         q: 'What drives the price of AC replacement in Hyde Park?',
-        a: 'The number moves with how much cooling the house needs, which kind of system you pick, whether old ducts need sealing or new ones need running, any panel or circuit work, and how tough the attic and yard access is. A straight changeout runs less than a first-time install. We quote one flat figure before starting, and financing exists.',
+        a: 'The number moves with how much cooling the house needs, which kind of system you pick, whether old ducts need sealing or new ones need running, any panel or circuit work, and how tough the attic and yard access is. A straight changeout runs less than a first-time install. We quote one flat figure before starting, and financing is available if you want to spread it out.',
       },
       {
         q: 'Is fixing a struggling AC smarter than replacing it in Hyde Park?',
@@ -54,7 +54,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'How soon could a new AC be running in Hyde Park?',
-        a: 'Usually that day, provided we carry a matching unit, and the typical swap wraps up before evening. Running fresh ducts through a pre-war house stretches the job. Should the unit need ordering, you hear the plan that same day, including what we can do to keep the house bearable.',
+        a: 'Usually that day, provided we carry a matching unit, and the typical swap wraps up before evening. Running fresh ducts through a pre-war house stretches the job, since that work goes beyond a swap. Should the unit need ordering, you hear the plan that same day, including what we can do to keep the house bearable.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a small village of very old houses, and almost none of them have piped gas. Census figures put 76.1% of homes at 1939 or earlier, with heat split mainly between electricity, which counts heat pumps too, and fuel oil at 41.8%. The furnace we service here is usually electric, retrofitted into a house that predates ductwork, in a low cellar or a back room. Tell us your fuel when you call. The price is set before work, and a furnace that’s fine gets left alone.',
+    'Pleasant Plain is a small village of very old houses, and almost none of them have piped gas. Census figures put 76.1% of homes at 1939 or earlier, with heat split mainly between electricity, which counts heat pumps too, and fuel oil at 41.8%. The furnace we service here is usually electric, retrofitted into a house that predates ductwork, in a low cellar or a back room. Electric and oil units need different checks, so tell us your fuel when you call. The price is set before work, and a furnace that’s fine gets left alone.',
   commonIntro:
     'Old village houses with electric furnaces added decades after they were built are most of what we see in Pleasant Plain. Calls usually follow:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'We rent in Pleasant Plain. Who books the furnace tune-up?',
-      a: 'The owner. Under ORC 5321.04, an Ohio landlord keeps reasonable heat running for the people renting, so scheduling and paying for upkeep sit with them. We service furnaces, not leases. If you hear a buzz or smell something odd, write it down and pass it along.',
+      a: 'The owner. Under ORC 5321.04, an Ohio landlord keeps reasonable heat running for the people renting, so scheduling and paying for upkeep sit with them, and we service furnaces, not leases. Your part is noticing: if you hear a buzz or smell something odd, write it down and pass it along so the owner can book us.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A checkup earns its keep when nobody knows the furnace’s history, when you’ve just taken the keys, when a buzz, rattle or choppy cycling appears, or when a toasted smell hangs past opening week. Forget it if a pro went through the furnace last fall and nothing changed. Stone cold already is a Furnace Repair call. If we’ve condemned the heat exchanger on a gas unit, save toward a replacement instead. A house on a heat pump wants heat pump service; one on a boiler, boiler service. Homeowners can swap grey filters and keep the furnace corner clear. Yearly visits suit most houses here.',
+        body: 'A checkup earns its keep when nobody knows the furnace’s history, when you’ve just taken the keys, when a buzz, rattle or choppy cycling appears, or when a toasted smell hangs past opening week. Forget it if a pro went through the furnace last fall and nothing has changed since. A furnace that is stone cold already needs a Furnace Repair call, and if we’ve condemned the heat exchanger on a gas unit, save toward a replacement instead. Other systems need their own visit: a house on a heat pump wants heat pump service, and one on a boiler wants boiler service. Between visits, homeowners can swap gray filters and keep the furnace corner clear, and yearly visits suit most houses here.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Pleasant Plain',
@@ -44,7 +44,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of a furnace checkup in Pleasant Plain?',
-        a: 'Fuel, access and findings. Electric or gas, a crouch into an old cellar or an easy closet, and whatever the inspection catches all feed one flat figure, said aloud before tools come out. Repairs get separate numbers for you to accept or decline. Weekends bring no overtime.',
+        a: 'Three things set it: the fuel, the access and what we find. Whether the furnace is electric or gas, whether it means a crouch into an old cellar or an easy closet, and whatever the inspection catches all feed one flat figure, said aloud before tools come out. Repairs get separate numbers for you to accept or decline, and weekend visits bring no overtime.',
       },
       {
         q: 'Is autumn really the season for furnace work in Pleasant Plain?',
@@ -52,7 +52,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'What can I do myself to keep a furnace running well?',
-        a: 'Slip in a fresh filter whenever the old one greys, keep rugs and furniture off registers and the return, and put new batteries in the thermostat. Clear storage away from the cabinet. Leave element panels, burner doors and any gas valve closed; a technician handles those.',
+        a: 'Slip in a fresh filter whenever the old one grays, keep rugs and furniture off registers and the return, put new batteries in the thermostat and clear storage away from the cabinet so air can reach it. Leave element panels, burner doors and any gas valve closed, because a technician handles those.',
       },
     ],
   },

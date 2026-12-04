@@ -31,7 +31,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Covedale',
-        body: 'In Covedale, a garage holding a treadmill, a weight bench or a workbench wants light from more than one side. So instead of one stronger fixture, we space several across the ceiling, over the equipment, the bench and the parking side, and shadows stop gathering in the corners. Side-wall shelves get a fixture of their own. Once the floor is lit, dumbbells, cords and the step up to the kitchen door are plain to see, so fewer people stumble. Most installs are wrapped up in a few hours.',
+        body: 'In Covedale, a garage holding a treadmill, a weight bench or a workbench wants light from more than one side. So instead of one stronger fixture, we space several across the ceiling, over the equipment, the bench and the parking side, and shadows stop gathering in the corners. Side-wall shelves get a fixture of their own. Once the floor is lit, dumbbells, cords and the step up to the kitchen door are plain to see, so fewer people stumble. Spreading the light this way doesn’t stretch the job much, and most installs are wrapped up in a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Covedale',

@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Edgewood is a detached single-family house, and the Census puts the median at 1976. Houses from those years were wired around a lamp and a TV, so the garage and den now run on extension cords, and rec rooms finished later frequently skipped GFCI protection. Recent remodels mostly ask for USB receptacles or a new circuit. We meter receptacle, circuit and panel before quoting, tell you if a reset was all it took, and hold the price we give.',
   emergencyParagraph:
-    'In Edgewood, don’t sit on a hot plate, a sooty or sparking receptacle, a burning-plastic smell, a jolt, a fused plug or a breaker that pops again immediately. Kill the breaker only if it’s safe and dry. If smoke or flames appear, leave and phone 911. Same-day visits cover most calls, Saturdays and Sundays too.',
+    'In Edgewood, don’t sit on a hot plate, a sooty or sparking receptacle, a burning-plastic smell, a jolt, a fused plug or a breaker that pops again immediately. While you wait for us, kill the breaker only if it’s safe and dry, and if smoke or flames appear, leave and phone 911. Same-day visits cover most calls, Saturdays and Sundays too.',
   commonIntro: 'In the split-levels and ranches that make up most of Edgewood, these four keep coming up.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Edgewood',
-        body: 'Most houses in Edgewood have every room type where code now asks for a GFCI, meaning kitchens, baths, garages, basements and the outdoors, and a 1970s rec room or attached garage frequently has none. The device balances current sent out against current returning and drops power fast when the two don’t match, since that shortfall could be flowing through you. Water doesn’t register with it. Damp concrete and wet hands are simply the common route for the leak. USB receptacles belong on kitchen counters and nightstands where the family charges phones and tablets, purely for ease.',
+        body: 'Most houses in Edgewood have every room type where code now asks for a GFCI, meaning kitchens, baths, garages, basements and the outdoors, yet a 1970s rec room or attached garage frequently has none. The device balances current sent out against current returning and drops power fast when the two don’t match, since that shortfall could be flowing through you. It doesn’t sense water at all; damp concrete and wet hands are simply the common route for that leak, which is why those rooms are on the list. USB receptacles are purely for ease, and they belong on kitchen counters and nightstands where the family charges phones and tablets.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Edgewood',
-        body: 'Homeowners in Edgewood can often solve a dead receptacle without us. Garages, bathrooms and patios usually carry a GFCI that guards outlets further along, and when it trips they all go quiet, so find it and push the reset. Next, open the panel door and look for a breaker thrown to off. Rooms in split-levels sometimes put a lamp outlet on the wall switch, so try that. Adding USB ports or a smart switch is an upgrade you might enjoy, yet it repairs nothing. Heat at a plate, a buzz, browning, a spark, or a breaker tripping twice in a row are signs to ring us.',
+        body: 'Homeowners in Edgewood can often solve a dead receptacle without us. Garages, bathrooms and patios usually carry a GFCI that guards outlets further along, and when it trips they all go quiet, so find it and push the reset. Next, open the panel door and look for a breaker thrown to off. Rooms in split-levels sometimes put a lamp outlet on the wall switch, so try that too. Swapping in USB ports or a smart switch won’t bring a dead outlet back, since that is an upgrade you might enjoy rather than a repair. The signs that do need us are heat at a plate, a buzz, browning, a spark, or a breaker tripping twice in a row.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Edgewood',

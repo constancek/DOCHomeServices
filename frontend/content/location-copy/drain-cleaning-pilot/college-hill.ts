@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Along Hamilton Avenue and the streets off it, College Hill has two kinds of drain trouble. Roughly a third of its homes stood by 1939, Census figures show, with cast-iron stacks and a basement floor drain. Another third went up from 1940 through 1969, and those houses tend to send a long lateral across the yard, where tree roots have had decades to find it. Owners and renters are close to evenly split. You approve a fixed price before the cable turns.',
+    'Along Hamilton Avenue and the streets off it, College Hill has two kinds of drain trouble, and they follow the age of the house. Roughly a third of its homes stood by 1939, Census figures show, and those come with cast-iron stacks and a basement floor drain. Another third went up from 1940 through 1969, and those houses tend to send a long lateral across the yard, where tree roots have had decades to find it. Owners and renters are close to evenly split, so we hear from both, and whoever calls approves a fixed price before the cable turns.',
   emergencyParagraph:
     'In College Hill, a backed-up main shows up as brown water around the basement floor drain. Babies, small kids and anybody on immune-suppressing treatment should keep out of that room, where drywall gets wetter by the hour. Stop all flushing upstairs. MSD expects backups reported within 48 hours, and we open most before evening, Saturdays and Sundays included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in College Hill',
-        body: 'Kitchen sinks give us more calls in College Hill than anything else, from cooking fat, coffee grounds and whatever the disposal chews. Tubs come second, with hair tangled in soap film below the strainer. A toilet may jam by itself, or it may be the first to show the main is closing up. That main carries the whole house out under the yard, so when tub, toilet and floor drain all lag together, it’s the suspect. A plunger and a cleaned strainer are reasonable first tries on one fixture. We scour the pipe back to its full bore, which means fewer repeat calls.',
+        body: 'Kitchen sinks give us more calls in College Hill than anything else, from cooking fat, coffee grounds and whatever the disposal chews. Tubs come second, with hair tangled in soap film below the strainer. A toilet may jam by itself, or it may be the first to show the main is closing up. That main carries the whole house out under the yard, so when tub, toilet and floor drain all lag together, it’s the suspect. On a single slow fixture, a plunger and a cleaned strainer are reasonable first tries. When those don’t hold, we scour the pipe back to its full bore instead of punching a hole through the clog, which means fewer repeat calls.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in College Hill',

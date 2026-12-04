@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'In Monfort Heights, houses come from every decade. By Census count about one in ten predates 1940, and those can still hide ungrounded knob-and-tube. Roughly a quarter are from the 1940s and 1950s and another fifth from the 1960s and 1970s, a stretch when kitchens got fewer circuits than they need now and some may have aluminum branch wire. Newer houses rarely need more than a circuit. Testing decides, healthy wiring gets a clean bill, and the price is fixed in writing before any cutting.',
+    'In Monfort Heights, houses come from every decade. By Census count about one in ten predates 1940, and those can still hide ungrounded knob-and-tube. Roughly a quarter are from the 1940s and 1950s and another fifth from the 1960s and 1970s, a stretch when kitchens got fewer circuits than they need now and some may have aluminum branch wire, while newer houses rarely need more than a circuit. Age only hints at what is inside the walls, so testing decides, healthy wiring gets a clean bill, and the price is fixed in writing before any cutting.',
   commonIntro:
     'Because houses range from prewar to recent in Monfort Heights, the signs vary, but these come up most:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Monfort Heights',
-        body: 'Families in Monfort Heights stay home through most rewires. Each day’s rooms are agreed in advance, we tell you before switching off any circuit, and the written plan shows where plaster or drywall will be cut. Monfort Heights is unincorporated Green Township, so Inspection Bureau, Inc. (IBI) handles electrical permits and inspections. We file the application and meet the inspector.',
+        body: 'Families in Monfort Heights stay home through most rewires, because each day’s rooms are agreed in advance, we tell you before switching off any circuit, and the written plan shows where plaster or drywall will be cut. Monfort Heights is unincorporated Green Township, so Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we file the application and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Home Rewiring',

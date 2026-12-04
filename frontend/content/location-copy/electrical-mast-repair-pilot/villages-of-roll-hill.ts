@@ -37,7 +37,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in the Villages of Roll Hill',
-        body: 'The utility owns its wires from the pole up to where they clamp onto the building, and the meter as well. The property owns the weatherhead, mast, riser, service cable and meter box. Expect a fixed order. Power is cut by the utility, our electrician typically completes the work inside a single day, an inspector reviews it, and then the utility restores service. A permit filed at booking keeps residents from waiting on paperwork.',
+        body: 'The utility owns its wires from the pole up to where they clamp onto the building, and the meter as well. The weatherhead, mast, riser, service cable and meter box are the property’s. Expect the job to keep a fixed order, with the utility cutting power, our electrician typically finishing inside a single day, an inspector reviewing the work and the utility then restoring service. Residents aren’t left waiting on paperwork, because the permit is filed at booking.',
       },
     ],
     whyTitle: 'Why Managers and Residents in the Villages of Roll Hill Choose Us for Mast Repair',

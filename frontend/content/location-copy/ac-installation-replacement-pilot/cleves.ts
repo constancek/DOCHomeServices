@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'The village has two kinds of houses, and the install changes with them. Census counts put the median build year at 1972, with 26% of homes from before 1940 and 19.8% from 2000 onward. A newer place keeps its pad, line set and wiring. An older one had cooling bolted on later, with long duct runs and a condenser set wherever the yard allowed, and a few have none. The flat price is settled first, and a fix gets offered when it’s enough.',
   emergencyParagraph:
-    'A dead air conditioner hits older relatives, babies and anybody ill or wheezing hardest. The National Weather Service gives 86F as the normal July high. Water dripping from a ceiling under the indoor unit, or a breaker that pops again, means switching the system off. With the right equipment on hand, we replace it that day, weekends included.',
+    'A dead air conditioner hits older relatives, babies and anybody ill or wheezing hardest, and July offers little relief, with the National Weather Service giving 86F as the normal July high. If water is dripping from a ceiling under the indoor unit, or a breaker pops again, switch the system off. With the right equipment on hand, we replace it that day, weekends included.',
   commonIntro:
     'River-town houses from the 1930s and newer streets in the village wear out differently, yet these signs show up in both:',
   localFaqs: [

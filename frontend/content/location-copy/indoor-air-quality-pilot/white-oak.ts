@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, the typical house is mid-century, with a median of 1968 by Census figures, and that age shapes the air inside. A basement from that period often turns clammy in July, and ductwork that old can spread dust from the basement into every bedroom, so a dehumidifier or stronger filtration is a frequent fix. Apartment buildings are part of the mix too, and there the owner chooses the equipment. Testing comes first, the price is fixed before work, and a dirty filter gets called a dirty filter.',
+    'In White Oak, the typical house is mid-century, with a median of 1968 by Census figures, and that age shapes the air inside. A basement from that period often turns clammy in July, and ductwork that old can pull dust up from the basement and spread it into every bedroom, so a dehumidifier or stronger filtration is a frequent fix. Apartment buildings are part of the mix too, and in those the owner chooses the equipment. Whichever kind of home it is, testing comes first so the fix answers what the readings show, the price is fixed before work, and a dirty filter gets called a dirty filter.',
   commonIntro:
     'In White Oak, where most houses date from the 1940s to the 70s, air complaints tend to look like this:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In White Oak, the money is well spent when the basement smells like a cellar, when a family member sneezes or wheezes indoors, when the cat or dog sheds, or when furniture needs dusting again by the weekend. It is wasted when a filter nobody has changed in ages is the real story, so start there. A portable purifier often settles one stuffy room. A pipe dripping into the basement wall gets fixed before any dehumidifier goes in. Anyone who smells gas or hears a carbon monoxide alarm should get out, not wait for a booked visit. Keep returns and supply vents clear between visits.',
+        body: 'In White Oak, the money is well spent when the basement smells like a cellar, when a family member sneezes or wheezes indoors, when the cat or dog sheds, or when furniture needs dusting again by the weekend. It is wasted when a filter nobody has changed in ages is the real story, so start there. For a single stuffy room, a portable purifier often settles it. Leaks come before equipment, so a pipe dripping into the basement wall gets fixed before any dehumidifier goes in. Anyone who smells gas or hears a carbon monoxide alarm should get out, not wait for a booked visit. Between visits, keep returns and supply vents clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in White Oak',

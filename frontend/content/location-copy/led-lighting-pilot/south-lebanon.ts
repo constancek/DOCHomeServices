@@ -27,7 +27,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in South Lebanon',
-        body: 'Builders in Warren County handed over plenty of houses with a single flush mount per bedroom and a handful of cans, and owners notice it their first winter in South Lebanon. Diode lamps make light directly as current crosses a semiconductor, so the energy turns into brightness rather than heat, the electricity used drops and swaps become rare. Many fittings let you set brightness and warmth per room. Try another lamp and glance at the breaker first. We then study the floor plan, suggest fittings and positions, plan every feed, install, measure the result by eye and confirm code.',
+        body: 'Builders in Warren County handed over plenty of houses with a single flush mount per bedroom and a handful of cans, and owners notice it their first winter in South Lebanon. Adding LED fittings is how we fix that. Diode lamps make light directly as current crosses a semiconductor, so the energy turns into brightness rather than heat, the electricity used drops and swaps become rare. Many fittings also let you set brightness and warmth per room. If a light has simply quit, try another lamp and glance at the breaker first. For a real upgrade, we study the floor plan, suggest fittings and positions, plan every feed, install, measure the result by eye and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in South Lebanon',
@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in South Lebanon',
-        body: 'In South Lebanon, an open plan puts the kitchen and great room under one ceiling, so we choose their colours as a pair. Prep space under the cabinets wants clean light near 3000K and strong colour rendering, which keeps salad green instead of grey. The sofa end can drop warmer, ideally on an LED dimmer. Garage bays can go cooler still for tools.',
+        body: 'In South Lebanon, an open plan puts the kitchen and great room under one ceiling, so we choose their colors as a pair. Prep space under the cabinets wants clean light near 3000K and strong color rendering, which keeps salad green instead of gray, while the sofa end of that same room can drop warmer, ideally on an LED dimmer. Out in the garage, the bays can go cooler still for tools.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED lighting for a house in South Lebanon?',
-        a: 'Diode fittings cost little now. Most of the bill is labour and wiring, such as a strip feed under the cabinets, cans cut into a great room ceiling, a dedicated circuit or a swapped dimmer. The count of lights, how fiddly the install is and the type of lighting set the flat figure, quoted first. Financing exists for qualifying homeowners.',
+        a: 'Diode fittings cost little now, so most of the bill is labor and wiring, such as a strip feed under the cabinets, cans cut into a great room ceiling, a dedicated circuit or a swapped dimmer. The count of lights, how fiddly the install is and the type of lighting set the flat figure, quoted first. Financing exists for qualifying homeowners.',
       },
       {
         q: 'Why do the LED cans in my great room flicker when dimmed?',

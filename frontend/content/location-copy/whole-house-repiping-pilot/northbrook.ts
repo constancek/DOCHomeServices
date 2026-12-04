@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Northbrook',
-        body: 'For houses this age, the reward is usually reliable pressure and far fewer leaks. Galvanized sections tighten as they corrode, and a house stitched together from old and new pipe can keep springing leaks in one spot after another. Repiping swaps all of it for PEX or copper sized for the house and meant to outlast the house’s current owners, which also clears away rust in the water. Because most households own their homes in Northbrook, many households factor in the resale boost too, especially with a move somewhere on the horizon.',
+        body: 'For houses this age, the reward is usually reliable pressure and far fewer leaks. Galvanized sections tighten as they corrode, and a house stitched together from old and new pipe can keep springing leaks in one spot after another. Repiping swaps all of it for PEX or copper sized for the house and meant to outlast the house’s current owners, which also clears away rust in the water. Because most homes in Northbrook are owner-occupied, many owners factor in the resale boost too, especially with a move somewhere on the horizon.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Northbrook',
@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Northbrook',
-        body: 'Staying home is no problem. Crews finish one room’s lines at a time, keep water available elsewhere, and limit shutoffs to quick splices. Plan on a few days to a week depending on home size. In apartment buildings we work around tenants and keep the owner informed. Each room gets swept clean, fixtures checked and drop cloths folded before the crew moves along.',
+        body: 'Staying home is no problem. Crews finish one room’s lines at a time, keep water available elsewhere, and limit shutoffs to quick splices, so the house stays usable for the few days to a week the job takes, depending on home size. In apartment buildings the same room-by-room approach lets us work around tenants while keeping the owner informed. Each room gets swept clean, fixtures checked and drop cloths folded before the crew moves along.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'What does repiping cost for a house in Northbrook?',
-        a: 'Square footage, the number of fixtures drawing water and PEX versus copper determine it. Phone quotes are not given. After inspecting, we present an itemized written estimate for approval before crews begin, and financing is offered.',
+        a: 'Square footage, the number of fixtures drawing water, and PEX versus copper determine it. We don’t give phone quotes, since those details differ from one house to the next. After inspecting, we present an itemized written estimate for approval before crews begin, and financing is offered.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in West Chester',
-        body: 'In West Chester, plenty of family rooms built during the 1990s got a ceiling fan and nothing else overhead. Cans can fix that if the grid fits the room. Stretched too far, they leave dark lanes across the carpet; packed too close, they make the room glare. We start with your evenings, where you cook, sit and walk to the garage, then read the ceiling, mark the grid, choose housings, wire, install and test. You get a fixture count and the thinking behind it. If an existing can flickers, try a new bulb and check that the dimmer is marked for LED.',
+        body: 'In West Chester, plenty of family rooms built during the 1990s got a ceiling fan and nothing else overhead. Cans can fix that if the grid fits the room. Stretched too far, they leave dark lanes across the carpet; packed too close, they make the room glare. We start with your evenings, where you cook, sit and walk to the garage, then read the ceiling, mark the grid, choose housings, wire, install and test. You get a fixture count and the thinking behind it. If a can you already have flickers, try a new bulb first and check that the dimmer is marked for LED before blaming the wiring.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in West Chester',
-        body: 'When fiberglass batts or blown fill rest on the bedroom ceilings of a 1980s or 1990s house, each can under them carries an IC label. Ceilings over attached garages and between townhomes are fire separations; we keep them sound with rated enclosures or a different layout. A row of cans may justify a fresh circuit, and we always tally what the current one runs. Existing cable is left protected. Unfinished basement joists are the simple case, while a painted family room ceiling takes careful fishing. We take care of the permit too.',
+        body: 'When fiberglass batts or blown fill rest on the bedroom ceilings of a 1980s or 1990s house, each can under them carries an IC label so it can sit against the insulation. Ceilings over attached garages and between townhomes are fire separations, and we keep them sound with rated enclosures or a different layout. A row of cans may justify a fresh circuit, so we always tally what the current one runs, and existing cable is left protected. Access matters as well, since unfinished basement joists are the simple case, while a painted family room ceiling takes careful fishing. We take care of the permit too.',
       },
       {
         title: 'LED Recessed Lighting by Room in West Chester',
-        body: 'In West Chester, LED cans over an island light the prep space evenly and leave the pendants, if you keep them, for looks. A finished basement gets steady light for a pool table or a home office. Over a soaking tub, the trim must be wet-rated. Accent trims can graze a stone fireplace. LEDs rarely need changing on a tall ceiling and use far less power than old floods.',
+        body: 'In West Chester, LED cans over an island light the prep space evenly and leave the pendants, if you keep them, for looks. The same even spread works in a finished basement, where a pool table or a home office needs steady light. Over a soaking tub the trim has to be wet-rated, and accent trims can graze a stone fireplace to bring out the stone. On a tall ceiling the LEDs pay off twice, because they rarely need changing up there and they use far less power than old floods.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Recessed Lighting',

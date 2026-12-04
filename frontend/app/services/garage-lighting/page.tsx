@@ -48,10 +48,10 @@ const fixtures = [
 
 const faqs = [
   { q: 'Why should I upgrade my garage lighting?', a: 'Because most garages were given one fixture in the middle of the ceiling, which puts your own shadow over whatever you are working on. The fix is usually more fixtures spread out rather than one brighter one. If you are also adding outlets for tools, doing both at once saves a second visit and a second permit.' },
-  { q: 'What are the best lighting options for garages?', a: 'LED shop-style fixtures, and one detail worth checking before you buy: in an unheated garage, some LED fixtures have a minimum starting temperature and will flicker or refuse to light on a cold January morning. Look for a cold-rated fixture. For colour, around 4000K reads clean and workshop-like without the blue cast of higher numbers.' },
-  { q: 'Can garage lighting make the garage safer?', a: 'Yes. Proper lighting helps reduce shadows and improves visibility around tools, equipment, and entry areas.' },
+  { q: 'What are the best lighting options for garages?', a: 'LED shop-style fixtures are the best choice, with one detail worth checking before you buy: in an unheated garage, some LED fixtures have a minimum starting temperature and will flicker or refuse to light on a cold January morning, so look for a cold-rated fixture. For color, around 4000K reads clean and workshop-like without the blue cast of higher numbers.' },
+  { q: 'Can garage lighting make the garage safer?', a: 'Yes. Proper lighting helps reduce shadows and improves visibility around tools, equipment, and entry areas, so a cord on the floor or the step up into the house is easy to see before anyone trips on it.' },
   { q: 'How long does a typical garage lighting installation take?', a: 'Most garage lighting installations can be completed within a few hours, depending on the number of fixtures and wiring needed.' },
-  { q: 'How can I maintain my garage lighting after installation?', a: 'Very little. Wipe the dust off the lenses once in a while, because a garage generates more of it than any other room. Integrated LED fixtures have no bulb to replace. When the light finally fails you swap the whole unit, which is worth knowing before you buy fixtures nobody stocks parts for.' },
+  { q: 'How can I maintain my garage lighting after installation?', a: 'Very little. Wipe the dust off the lenses once in a while, because a garage generates more of it than any other room. Beyond that, integrated LED fixtures have no bulb to replace, so when the light finally fails you swap the whole unit, which is worth knowing before you buy fixtures nobody stocks parts for.' },
 ];
 
 const serviceSchema = {
@@ -110,11 +110,13 @@ export default function GarageLightingPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Garage lighting across {site.serviceArea} usually means replacing the one ceiling
-            fixture with several spread out, so your shadow stops landing on the workbench. In an
-            unheated garage the fixture also has to start in the cold. NOAA’s 1991 to 2020 normals
-            put the January low at CVG around 23°F, and some LED fixtures flicker or won’t light
-            below their rated temperature. A brighter LED bulb in the old socket is something you
-            can do yourself. Wired fixtures get a flat-rate price you see first.
+            fixture with several spread out, so your shadow stops landing on the workbench. In
+            an unheated garage the fixture also has to start in the cold, which is harder than
+            it sounds: NOAA’s 1991 to 2020 normals put the January low at CVG around 23°F, and
+            some LED fixtures flicker or won’t light below their rated temperature, so we fit
+            ones rated for that cold. If all you need is more light from the existing socket, a
+            brighter LED bulb is something you can do yourself. Adding new wired fixtures is the
+            electrician’s part of the job, and that work gets a flat-rate price you see first.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -126,9 +128,10 @@ export default function GarageLightingPage() {
             workbenches, and storage spaces.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Many homeowners upgrade lighting when the garage becomes more than a place to park. Garages
-            are often used for hobbies, tool storage, home gyms, or workshop areas. Strong lighting makes
-            these activities easier and safer.
+            Many homeowners upgrade lighting when the garage becomes more than a place to park.
+            Once it holds hobbies, tool storage, a home gym or a workshop bench, the lighting
+            that was enough for parking falls short, and strong lighting makes those activities
+            easier and safer.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Whether you need{' '}
@@ -145,7 +148,7 @@ export default function GarageLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/garage-signs.webp)' }}
             role="img"
             aria-label="LED shop lighting on a garage ceiling"
@@ -185,9 +188,10 @@ export default function GarageLightingPage() {
               Our Garage Lighting Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Every garage lighting installation starts with reviewing how the garage is used. Some
-              homeowners mainly park vehicles there. Others use the space for storage, projects, or
-              equipment. Our installation process includes:
+              Every garage lighting installation starts with reviewing how the garage is used,
+              because a space where you mainly park vehicles needs different light than one used
+              for storage, projects or equipment. Once we know which kind of garage you have, our
+              installation process includes:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {process.map((p) => (
@@ -203,7 +207,7 @@ export default function GarageLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a garage lighting layout"
@@ -241,11 +245,11 @@ export default function GarageLightingPage() {
             using less electricity than older bulbs.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            LED lighting is especially useful in garages used as workspaces. Clear, bright lighting helps
-            improve visibility when using tools, organizing storage, or completing projects. Another
-            advantage of LED garage lights is their lifespan: these fixtures typically last much longer
-            than traditional bulbs, which means fewer replacements over time. Many homeowners choose LED
-            lighting because it combines brightness, durability, and energy efficiency.
+            LED lighting is especially useful in garages used as workspaces, where clear, bright
+            lighting improves visibility when using tools, organizing storage or completing
+            projects. The fixtures also last much longer than traditional bulbs, so you replace
+            them far less often over time. For many homeowners the choice comes down to that mix
+            of brightness, durability and energy efficiency.
           </p>
 
           {/* Exterior */}
@@ -255,10 +259,10 @@ export default function GarageLightingPage() {
             walkways. These fixtures make it easier to move around your property after dark.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Exterior garage lights can also improve visibility when parking vehicles at night. A well-lit
-            driveway reduces shadows and makes entry points easier to see. Our electricians install
-            exterior garage lighting designed to withstand weather conditions while providing dependable
-            illumination.
+            Exterior garage lights also help when you park at night. A well-lit driveway cuts
+            down the shadows and makes doors and steps easier to see, and our electricians
+            install exterior garage lighting built to stand up to the weather while giving
+            dependable light.
           </p>
 
           {/* Fixtures */}
@@ -296,8 +300,9 @@ export default function GarageLightingPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Garage Lighting</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A single bulb in the middle of a garage leaves the workbench and corners in shadow.
-            {site.name} electricians plan fixture placement for even coverage and install
+            A single bulb in the middle of a garage leaves the workbench and corners in shadow, and
+            fixing that takes planning, not just a brighter bulb. {site.name} electricians plan
+            fixture placement for even coverage across the whole space, then install
             energy-efficient LED lights on safe, code-compliant wiring.
           </p>
 

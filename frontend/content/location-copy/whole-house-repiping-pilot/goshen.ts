@@ -8,7 +8,7 @@ export const goshen: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does an older house in Goshen still have galvanized pipe?',
-      a: 'Places built before the sixties are the likeliest, unless a past owner already took it out. Galvanized looks like dull grey steel with threaded joints, and you can sometimes spot it where the main enters. Our visit tells you for sure and shows how far the scale has spread inside.',
+      a: 'Places built before the sixties are the likeliest, unless a past owner already took it out. Galvanized looks like dull gray steel with threaded joints, and you can sometimes spot it where the main enters. Our visit tells you for sure and shows how far the scale has spread inside.',
     },
     {
       q: 'Should I repipe before building an addition onto my house in Goshen?',
@@ -27,7 +27,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Goshen',
-        body: 'Because owners live in most houses in Goshen, a repipe there is mostly about being finished with repairs. A place that has sprung drip after drip in separate rooms is showing that its steel has scaled up from one end to the other, and fixing one spot just sends the next failure elsewhere. New PEX or copper, chosen and sized for that house, lets the kitchen sink and the shower run strong together, and the rusty tint disappears. Those lines are made to hold up. If you sell someday, buyers have one less thing to worry about.',
+        body: 'Because owners live in most houses in Goshen, a repipe there is mostly about being finished with repairs. A place that has sprung drip after drip in separate rooms is showing that its steel has scaled up from one end to the other, and fixing one spot just sends the next failure elsewhere. New PEX or copper, chosen and sized for that house, lets the kitchen sink and the shower run strong together, and the rusty tint disappears. Those lines are made to hold up for the long run, so if you sell someday, buyers have one less thing to worry about.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Goshen',
@@ -35,7 +35,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Goshen',
-        body: 'For a stand-alone house in Goshen, figure on a few days to a week depending on home size. Our crew finishes one room before going to the next, and water keeps flowing apart from brief pauses while each new section gets joined. You hear before every pause and get a plain rundown when each workday ends. Finished rooms are swept clean before we go on.',
+        body: 'For a stand-alone house in Goshen, figure on a few days to a week depending on home size. Our crew finishes one room and sweeps it clean before going to the next, and water keeps flowing apart from brief pauses while each new section gets joined. You hear before every pause and get a plain rundown when each workday ends.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the price of a repipe in Goshen?',
-        a: 'Square footage, how many sinks, tubs and toilets need supply, and your pick of PEX or copper drive the figure. You get it on paper after our visit, and nothing begins until you agree. Financing can help spread out the cost.',
+        a: 'Square footage, how many sinks, tubs and toilets need supply, and your pick of PEX or copper drive the figure. You get it on paper after our visit, and nothing begins until you agree to it. If the total is a stretch, financing can help spread out the cost.',
       },
     ],
   },

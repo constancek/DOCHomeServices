@@ -151,8 +151,9 @@ export default function TanklessPage() {
             Cincinnati Water Works reports hardness of 126 to 140 mg/L, about 7 to 8 grains per gallon,
             and those minerals coat the heat exchanger until the unit throws an error code or the water
             runs lukewarm. A yearly descaling flush keeps that in check, and a well kept unit often
-            lasts 15 to 20 years. We size new systems to the fixtures you run at once and give you a
-            flat-rate price before we start.
+            lasts 15 to 20 years. When a unit does need replacing, we size the new system to the
+            fixtures you run at once, so it keeps up with a shower and the dishwasher together, and we
+            give you a flat-rate price before we start.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -165,9 +166,10 @@ export default function TanklessPage() {
             system to your home’s real demand.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Whether you are upgrading from a tank, fixing an error code, or keeping a healthy unit
-            running with a tune-up, every job comes with upfront, flat-rate pricing you approve before
-            we start.
+            The work ranges from upgrading a home from a tank, to tracking down an error code, to
+            keeping a healthy unit running with a tune-up. The size of the job changes, but the way we
+            price it does not: every job comes with upfront, flat-rate pricing you approve before we
+            start.
           </p>
         </MainWithSidebar>
       </section>
@@ -176,7 +178,7 @@ export default function TanklessPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/tankless-unit.webp)' }}
             role="img"
             aria-label="Tankless water heater unit"
@@ -212,8 +214,9 @@ export default function TanklessPage() {
               Comprehensive Tankless Water Heater Services
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Tankless water heaters require specialized installation and care. {site.name} provides
-              full-service support to keep your system operating safely and efficiently. Our services
+              A tankless water heater heats water only as it passes through, so its installation
+              and upkeep take more care than a standard tank. {site.name} provides full-service
+              support to keep your system operating safely and efficiently, and our services
               include:
             </p>
             <ul className="mt-4 space-y-1.5">
@@ -225,11 +228,12 @@ export default function TanklessPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Each service focuses on performance, safety, and long-term reliability.
+              Because the same unit can need any of these over its life, each service is aimed at how
+              the heater performs today, how safely it runs and how reliably it lasts for years after.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Plumber discussing tankless water heater options with a homeowner"
@@ -260,28 +264,33 @@ export default function TanklessPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Benefits of Switching to a Tankless Water Heater</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Traditional tank water heaters store a limited amount of hot water. Once it runs out, you
-            wait for the tank to refill and reheat. Tankless models work differently: water flows
-            through a heat exchanger and the system heats it instantly. That design delivers endless
-            hot water and avoids the energy loss that happens when stored water cools between uses.
+            Traditional tank water heaters store a limited amount of hot water, and once it runs
+            out, you wait for the tank to refill and reheat before the next shower. Tankless
+            models avoid that wait by working differently: water flows through a heat exchanger
+            and the system heats it instantly as it passes. Because nothing is stored, that
+            design delivers endless hot water and avoids the energy loss that happens when
+            stored water cools between uses.
           </p>
           <BulletList items={benefits} />
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Both gas and electric tankless models perform well when properly sized. Our technicians
-            evaluate flow rate, household demand, and utility access so the system heats water
-            efficiently without strain.
+            Those benefits depend on sizing, and both gas and electric tankless models perform well
+            when they are sized properly. Our technicians evaluate flow rate, household demand and
+            utility access before choosing a unit, so the system heats water efficiently without
+            strain.
           </p>
 
           {/* Repair */}
           <h2 className="mt-12 section-title text-brand-700">Tankless Water Heater Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            When a water heater has an issue, it affects your entire home. Temperature changes, error
-            codes, or reduced hot water output are signs the system needs attention. Common repair
-            issues include:
+            When a water heater has an issue, it affects your entire home, since every shower, sink and
+            appliance draws from the same unit. Temperature changes, error codes or reduced hot water
+            output are the signs that the system needs attention, and behind them we most often find
+            these common repair issues:
           </p>
           <BulletList items={repairIssues} />
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Prompt repairs protect energy efficiency and help prevent larger system failures.
+            Each of these tends to get worse the longer the unit keeps running with it, so prompt
+            repairs protect energy efficiency and help prevent larger system failures.
           </p>
 
           {/* Repair or replace */}
@@ -315,8 +324,9 @@ export default function TanklessPage() {
             </div>
           </div>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Replacing an aging system before it fails reduces downtime and unexpected expenses. We
-            help you understand the cost, the long-term savings, and your financing options.
+            If your unit leans toward the replacement column, replacing it before it fails reduces
+            downtime and unexpected expenses. To help you make that call, we walk you through the cost,
+            the long-term savings and your financing options.
           </p>
 
           {/* Tune-ups */}
@@ -328,7 +338,8 @@ export default function TanklessPage() {
           </p>
           <BulletList items={tuneUp} />
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Routine tune-ups help extend system life and maintain your warranty coverage.
+            Done on a routine schedule, those checks keep scale from building up again, which helps
+            extend system life and maintain your warranty coverage.
           </p>
 
           {/* Why us */}
@@ -336,7 +347,10 @@ export default function TanklessPage() {
             Why Choose {site.name} for Tankless Water Heater Services
           </h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A tankless unit only performs well when it is sized to your household’s demand and the gas or electrical supply can keep up. After install, an annual flush clears the scale hard water leaves across much of the region.
+            A tankless unit only performs well when it is sized to your household’s demand and
+            the gas or electrical supply can keep up with it at full fire. Getting that right
+            covers the install, and keeping it right afterward is mostly about scale: hard water
+            leaves it behind across much of the region, and an annual flush clears it out.
           </p>
 
         </div>
@@ -372,8 +386,8 @@ export default function TanklessPage() {
               Schedule Tankless Water Heater Service Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Installation, repair, or maintenance, we provide clear guidance, dependable service,
-              and financing options. Call now or request an estimate.
+              For installation, repair or maintenance, we give clear guidance and dependable
+              service, with financing options available. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Lincoln Heights',
-        body: 'Residents remain in their apartments while we work. Crews go unit by unit, keep faucets running wherever possible and cut supply only briefly to splice each new branch. Expect a few days to a week depending on the size of the building. Managers receive progress notes to pass along, we pull the permit where code requires one, and every area is swept before the crew moves on.',
+        body: 'Residents remain in their apartments while we work, because crews go unit by unit, keep faucets running wherever possible and cut supply only briefly to splice each new branch. Expect a few days to a week depending on the size of the building. Managers receive progress notes to pass along, we pull the permit where code requires one, and every area is swept before the crew moves on.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lincoln Heights Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'How do you price replumbing a building in Lincoln Heights?',
-        a: 'Square footage of the house or building, how many sinks, tubs and appliances draw water, and copper versus PEX decide it. After inspecting, the owner gets a written estimate to approve. We avoid phone quotes, and financing is available.',
+        a: 'Square footage of the house or building, how many sinks, tubs and appliances draw water, and copper versus PEX decide it, which is why we avoid phone quotes. After inspecting, the owner gets a written estimate to approve, and financing is available.',
       },
     ],
   },

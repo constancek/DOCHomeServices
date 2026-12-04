@@ -4,7 +4,7 @@ export const wilder: LocationServiceCopy = {
   localParagraph:
     'In Wilder, a storm outage that outlasts the neighbors’ usually comes down to a damaged meter bank, riser or panel, and here that is as likely to be a condo building as a house. More than half the homes sit in buildings of five or more units, Census figures show, though most are owner-occupied, and the typical one dates from 1992. Younger wiring still loses to a limb on the overhead wires and to lightning near the line. We photograph the damage, then you or the association approve a price.',
   emergencyParagraph:
-    'In Wilder, storm damage to the service shuts off the heat pump or furnace and stalls the sump pump, often with rain still falling. A wire on the ground goes to 911 and Duke Energy Kentucky first. Half of Campbell County seems to call the morning after, and still we get to most people that day, weekends as well.',
+    'In Wilder, storm damage to the service shuts off the heat pump or furnace and stalls the sump pump, often with rain still falling. Any wire lying on the ground is a call for 911 and Duke Energy Kentucky before it is a call for us. Half of Campbell County seems to call the morning after, and still we get to most people that day, weekends as well.',
   commonIntro:
     'Across the condo buildings and houses off Licking Pike, these are the storm repairs that come up for us:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Wilder',
-        body: 'Any wire you spot draped over a parked car or lying in a yard in Wilder could be carrying current. Keep back, call the kids and the cat in, and don’t try lifting the branch off it. That one is for 911 and the utility, who come before an electrician. Run a portable generator outdoors, nowhere near windows, doors or a neighbor’s dryer vent, and plug lamps and the fridge into it directly. Hooking it to an outlet or the panel with no transfer switch pushes current up the street wire toward a lineworker. When the main breaker drops a second time, stop. Report meter damage to us before cleanup.',
+        body: 'Any wire you spot draped over a parked car or lying in a yard in Wilder could be carrying current. Keep back, call the kids and the cat in, and don’t try lifting the branch off it, because that one is for 911 and the utility, who come before an electrician. If you run a portable generator while you wait, keep it outdoors, nowhere near windows, doors or a neighbor’s dryer vent, and plug lamps and the fridge into it directly. Hooking it to an outlet or the panel with no transfer switch pushes current up the street wire toward a lineworker. Once power is back, watch the main breaker, and when it drops a second time, stop. Report meter damage to us before cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Wilder',
@@ -50,7 +50,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'What will the insurance company ask for after storm damage in Wilder?',
-        a: 'Expect a request for photos taken before any repair and an invoice that names each part. Storm damage past the meter is handled by the homeowner’s or association’s policy, not by the utility. We photograph it as soon as we arrive. Financing is available for qualifying homeowners.',
+        a: 'Expect a request for photos taken before any repair and an invoice that names each part. Storm damage past the meter is handled by the homeowner’s or association’s policy, not by the utility, so those records go to your insurer, and we photograph the damage as soon as we arrive. Financing is available for qualifying homeowners.',
       },
       {
         q: 'How soon after a big storm can you reach Wilder?',

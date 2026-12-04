@@ -27,11 +27,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Book one before buying or selling a Bond Hill house built before 1960, when adding central air, a heat pump or an EV charger to an older panel, or before renting out a unit. Two-prong outlets throughout and an old fuse box are signs on their own. You don’t need us for a tripped GFCI: reset it, and try the kitchen, bath, garage and outdoor ones, because one GFCI can shut off others downstream. One breaker that trips, resets and stays on is fine, and so is a newer house your buyer’s home inspector passed. We leave a written report.',
+        body: 'Book one before buying or selling a Bond Hill house built before 1960, when adding central air, a heat pump or an EV charger to an older panel, or before renting out a unit. Two-prong outlets throughout and an old fuse box are reasons on their own. Smaller problems often aren’t. You don’t need us for a tripped GFCI: reset it, and try the kitchen, bath, garage and outdoor ones, because one GFCI can shut off others downstream. One breaker that trips, resets and stays on is fine, and so is a newer house your buyer’s home inspector passed. When we do inspect, we leave a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Bond Hill?',
-        body: 'What we find decides it. Loose connections and missing GFCI protection are repairs, and in a double they can differ from one side to the other. A panel that’s too small or failing gets replaced. If cloth or knob-and-tube wiring runs through most of an older house, we price rewiring beside spot fixes and show you both. Our inspection is a safety check with a report; work that needs a permit gets the official inspection, and we pull the permit and arrange it. You decide what to fix and who does it.',
+        body: 'What we find decides it. Loose connections and missing GFCI protection are repairs, and in a double they can differ from one side to the other. A panel that’s too small or failing gets replaced. If cloth or knob-and-tube wiring runs through most of an older house, patching it room by room stops making sense, so we price rewiring beside spot fixes and show you both. Our inspection is a safety check with a report, which is separate from a permit inspection. Work that needs a permit gets the official inspection, and we pull the permit and arrange it. You decide what to fix and who does it.',
       },
     ],
     whyTitle: 'Why Bond Hill Homeowners and Landlords Call Us',
@@ -40,7 +40,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Bond Hill?',
-        a: 'It’s quoted as a flat rate before we start. A single 1950s ranch takes less time than a three-unit building, and a buyer’s full report covers more than a check ahead of one new circuit. House size and purpose set the price, and you approve it first.',
+        a: 'It’s quoted as a flat rate before we start, and you approve it first. House size and purpose set the price: a single 1950s ranch takes less time than a three-unit building, and a buyer’s full report covers more than a check ahead of one new circuit.',
       },
       {
         q: 'What do you inspect in a Bond Hill house?',

@@ -63,7 +63,7 @@ const replaceIf = [
 const faqs = [
   { q: 'What shortens the life of a water heater?', a: 'The biggest factors are sediment and scale buildup from hard water, water pressure that is set too high, skipped annual flushes, and corrosion once the anode rod wears out. Routine maintenance addresses most of them.' },
   { q: 'How long does it take to remove and install a hot water heater?', a: 'A standard tank-for-tank swap usually takes a few hours. Switching to tankless, relocating the unit, or upgrading gas or venting takes longer. We will give you a clear time estimate up front.' },
-  { q: 'What size water heater do I need for my home?', a: 'It depends on your household size and peak demand. As a rough guide, many families do well with a 40–50 gallon tank, but we size it to your actual usage or recommend a tankless unit for endless hot water.' },
+  { q: 'What size water heater do I need for my home?', a: 'It depends on your household size and peak demand. As a rough guide, many families do well with a 40 to 50 gallon tank, but we size it to how your household actually uses hot water, or recommend a tankless unit for endless hot water.' },
   { q: 'How often should I flush my water heater?', a: 'About once a year to clear sediment and keep it efficient, more often if you have hard water, which is common across the area.' },
   { q: 'Do electric water heaters last longer than gas water heaters?', a: 'Electric units often last a little longer because they have fewer combustion components, but water quality and regular maintenance affect lifespan far more than fuel type.' },
 ];
@@ -120,10 +120,14 @@ export default function WaterHeaterInstallationPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Water heater installation across {site.serviceArea} usually means swapping out a tank that
-            is leaking or too small for the household. Many families do well with a 40 to 50 gallon
-            tank, but we size it to your real hot water use. Cincinnati water is hard, 126 to 140 mg/L
-            in the Greater Cincinnati Water Works report, so a softener can be worth pricing at the same
-            visit. You approve one flat price for the whole install before the old unit is drained.
+            is leaking or too small for the household, so the first thing we look at is how much hot
+            water your home actually uses. Many families do well with a 40 to 50 gallon tank, but we
+            size the new one to your real showers, laundry and dishes rather than to the label on the
+            old one. The water that tank will heat matters too. Cincinnati water is hard, 126 to 140
+            mg/L in the Greater Cincinnati Water Works report, and that scale settles in a new tank
+            just as it did in the old, so a softener can be worth pricing at the same visit. Once the
+            size and any extras are settled, you approve one flat price for the whole install before
+            the old unit is drained.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -145,7 +149,7 @@ export default function WaterHeaterInstallationPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/wh-signs.webp)' }}
             role="img"
             aria-label="Plumber inspecting a water heater"
@@ -183,8 +187,9 @@ export default function WaterHeaterInstallationPage() {
               Our Water Heater Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Professional installation plays a key role in performance and lifespan. Our team follows
-              a proven process to make sure every system is installed correctly. Our process includes:
+              How a water heater is installed shapes both how well it performs and how long it
+              lasts, so our team follows a proven process on every job to make sure each system
+              goes in correctly. Our process includes:
             </p>
             <ul className="mt-4 space-y-1.5">
               {installSteps.map((s) => (
@@ -195,11 +200,13 @@ export default function WaterHeaterInstallationPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              This careful approach helps ensure reliable hot water and long-term performance.
+              Sizing the tank to your usage at the start and testing it at the end are what tie
+              those steps together, and that careful approach helps ensure reliable hot water and
+              long-term performance.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Plumber discussing water heater installation with a homeowner"
@@ -243,8 +250,9 @@ export default function WaterHeaterInstallationPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Choosing the correct size helps ensure your home has enough hot water for showers,
-            laundry, and dishes without putting extra strain on the system.
+            Most of those gains depend on getting the size right. A tank matched to your household
+            gives you enough hot water for showers, laundry, and dishes without putting extra strain
+            on the system, which is where the faster recovery and steadier temperatures come from.
           </p>
 
           {/* Replacing your old water heater */}
@@ -296,18 +304,19 @@ export default function WaterHeaterInstallationPage() {
             </div>
           </div>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            The right choice comes down to reliability and risk. Continuing to repair an aging system
-            can mean repeated service calls and higher long-term costs. Our technicians help you weigh
-            your immediate needs against future replacement so you can decide with confidence.
+            The right choice comes down to reliability and risk, because continuing to repair an
+            aging system can mean repeated service calls and higher long-term costs. Our
+            technicians help you weigh what you need right now against the cost of a future
+            replacement, so you can decide with confidence.
           </p>
 
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing a New Water Heater</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A new water heater is an important investment, but it does not have to delay service.{' '}
-            {site.name} offers financing options that let homeowners move forward with a replacement
-            or installation without a large upfront cost, so you can restore hot water when timing
-            matters most.
+            A new water heater costs real money, but paying for it should not hold up the
+            repair. {site.name} offers financing options that let homeowners move forward with a
+            replacement or installation without a large upfront cost, so hot water comes back
+            when the old tank fails rather than when the savings catch up.
           </p>
 
           {/* Why us */}
@@ -315,7 +324,7 @@ export default function WaterHeaterInstallationPage() {
             Why Choose {site.name} for Water Heater Installation
           </h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A water heater sized wrong either runs out mid-shower or costs you to heat water nobody uses. If yours is not yet 10 years old and only one part has failed, ask us about a repair first.
+            We size every water heater to the household it serves, because one sized wrong either runs out mid-shower or costs you to heat water nobody uses. We also look at whether you need a new one at all: if yours is not yet 10 years old and only one part has failed, ask us about a repair first.
           </p>
 
         </div>
@@ -351,8 +360,9 @@ export default function WaterHeaterInstallationPage() {
               Schedule Your Water Heater Installation Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Dependable installation and replacement backed by experience, clear communication, and
-              financing options. Call now or request an estimate.
+              Our water heater installation and replacement work is backed by experience, and we
+              keep you informed at each step, with financing options if you need them. Call now
+              or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

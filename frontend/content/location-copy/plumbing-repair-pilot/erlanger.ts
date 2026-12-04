@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Mid-century bathrooms account for most of the plumbing repair we handle in Erlanger. Census figures put the middle home around 1976, and nearly half went up between 1950 and 1979, so plenty of faucets, tub valves and tank parts are original or on their first replacement. About three in ten homes are rented, many inside apartment buildings where a leak can find a neighbour. Tenants go through their landlord or manager. We locate what broke, explain it, and you sign off on one flat figure before work begins.',
+    'Mid-century bathrooms account for most of the plumbing repair we handle in Erlanger. Census figures put the middle home around 1976, and nearly half went up between 1950 and 1979, so plenty of faucets, tub valves and tank parts are original or on their first replacement. About three in ten homes are rented, many inside apartment buildings where a leak can find a neighbor, and in those cases tenants go through their landlord or manager. We locate what broke, explain it, and you sign off on one flat figure before work begins.',
   emergencyParagraph:
-    'If a supply hose splits or a toilet floods, water heads for the ceiling or the apartment underneath, and the damage builds by the hour. Close the main. Older relatives can slip on wet floors. Lines in exterior walls may freeze once temperatures sink below freezing. Same-day service covers most repairs, weekends included.',
+    'If a supply hose splits or a toilet floods, water heads for the ceiling or the apartment underneath, and the damage builds by the hour, so close the main first. Keep older relatives off the wet floor, where a slip comes easily. In a cold snap, lines in exterior walls may freeze once temperatures sink below freezing. Same-day service covers most repairs, weekends included.',
   commonIntro:
     'Across mid-century houses and apartment buildings in Erlanger, four warnings bring us out most often.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const erlanger: LocationServiceCopy = {
     },
     {
       q: 'Living in an apartment in Erlanger, how do I get plumbing fixed?',
-      a: 'Ask your landlord or property manager in writing, since they book the plumber. If water is coming through your ceiling, alert both the neighbour upstairs and management right away. Once we’ve found the cause, we explain it to owner and tenant alike.',
+      a: 'Ask your landlord or property manager in writing, since they book the plumber. If water is coming through your ceiling, alert both the neighbor upstairs and management right away so the source can be shut off. Once we’ve found the cause, we explain it to owner and tenant alike.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Erlanger',
-        body: 'Hidden water is easy to miss until a ceiling discolors or a floor softens underfoot. In apartment buildings, the neighbour below may be first to see it. Left alone, moisture works into framing and gives mold a start. Our detection gear pinpoints the source behind drywall, overhead or beneath a vanity, so we make one small opening instead of several. We replace the seal, fitting or line that failed, then run water through it until we’re confident it stays dry and the damage stops spreading.',
+        body: 'Hidden water is easy to miss until a ceiling discolors or a floor softens underfoot, and in apartment buildings the neighbor below may be first to see it. Left alone, moisture works into framing and gives mold a start. Our detection gear pinpoints the source behind drywall, overhead or beneath a vanity, which lets us make one small opening instead of several. We replace the seal, fitting or line that failed, then run water through it until we’re confident it stays dry and the damage stops spreading.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Erlanger',
-        body: 'Sorting one weak faucet from a weak house matters. The first usually means grit in an aerator; the second points to the line feeding the house. A sink that plugs monthly might be catching at its trap or deeper down. We work out which before repairing, balance pressure where it’s uneven and offer periodic checkups that catch small drips early.',
+        body: 'Sorting one weak faucet from a weak house matters, because the fixes are nothing alike. The first usually means grit in an aerator, while the second points to the line feeding the house. Drains need the same sorting, since a sink that plugs monthly might be catching at its trap or deeper down. We work out which before repairing, balance pressure where it’s uneven and offer periodic checkups that catch small drips early.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const erlanger: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does plumbing repair take in for a house in Erlanger?',
-        a: 'Running or wobbly toilets, dripping faucets and spouts, tub and shower valves, sluggish drains, uneven pressure and appliance connections. In mid-century houses here, worn tub valves and faucet internals are the commonest tickets. Burst lines and sewer work have their own services.',
+        a: 'It covers running or wobbly toilets, dripping faucets and spouts, tub and shower valves, sluggish drains, uneven pressure and appliance connections. In mid-century houses here, worn tub valves and faucet internals are the commonest tickets. Burst lines and sewer work fall outside it, since each has its own service.',
       },
       {
         q: 'How do you come up with a price for plumbing repair in Erlanger?',

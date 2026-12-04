@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Most Spring Grove Village AC calls are in an older detached house or an apartment in a mid-size building. Census figures date the typical home here to 1938, so central air went in later and usually shares the gas furnace’s blower and ducts, which is why we check the furnace on every AC visit. Most homes are owner-occupied, while 40.1% are rented and go through a landlord. Replacing a system takes a city mechanical permit from Buildings & Inspections, which we file. We price every repair before work starts.',
+    'Most AC calls in Spring Grove Village are in an older detached house or an apartment in a mid-size building. Census figures date the typical home here to 1938, so central air went in later and usually shares the gas furnace’s blower and ducts, which is why we check the furnace on every AC visit. Most homes are owner-occupied, while 40.1% are rented and go through a landlord. Replacing a system takes a city mechanical permit from Buildings & Inspections, which we file. We price every repair before work starts.',
   emergencyParagraph:
-    'When an AC fails in a Spring Grove Village apartment or an older house, upper-floor rooms warm quickly and the elderly suffer most. The National Weather Service counts about 21 days a year at 90 degrees or hotter around Cincinnati. Our technicians repair split systems and heat pumps, most on the day of the call, weekends included.',
+    'When an AC fails in an apartment or an older house in Spring Grove Village, upper-floor rooms warm quickly and the elderly suffer most. The National Weather Service counts about 21 days a year at 90 degrees or hotter around Cincinnati, and a breakdown on one of those days leaves the top rooms hot through the afternoon. Our technicians repair split systems and heat pumps, most on the day of the call, weekends included.',
   commonIntro:
     'Older houses sit beside apartment buildings in Spring Grove Village, and the AC trouble differs by type. Here is what turns up most often:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const springGroveVillage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Spring Grove Village Homeowners Call Us',
     whyParagraph:
-      'Spring Grove Village calls range from 1930s houses with ducts added later to apartment condensers on a landlord’s account. Each technician is licensed and drug-tested, and the flat-rate price gets your approval before work begins.',
+      'Our calls in Spring Grove Village range from 1930s houses with ducts added later to apartment condensers on a landlord’s account. Each technician is licensed and drug-tested, and the flat-rate price gets your approval before work begins.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Spring Grove Village?',
@@ -50,7 +50,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'Why does my Spring Grove Village AC blow warm air?',
-        a: 'Rule out the breaker and a dirty filter. If the outdoor unit runs but its fan doesn’t, a capacitor has likely failed. Warm air with everything spinning points to low refrigerant. About 27.0% of households here use electric heat, where the heat pump’s changeover valve may be stuck in heating.',
+        a: 'Start by ruling out the breaker and a dirty filter. If the outdoor unit runs but its fan doesn’t, a capacitor has likely failed. Warm air with everything spinning points to low refrigerant instead. About 27.0% of households here use electric heat, and in those homes a heat pump’s changeover valve stuck in heating can be the cause.',
       },
     ],
   },

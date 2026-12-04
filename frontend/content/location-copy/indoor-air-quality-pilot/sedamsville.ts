@@ -31,16 +31,16 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A dehumidifier or purifier earns its place where the cellar keeps the house musty, where a tenant or family member has asthma or allergies, where dust is back on every sill within a day, or where winter heat leaves the air painfully dry. It doesn’t when the furnace filter is just clogged, since a fresh one may be all it takes. One stuffy room might only need a portable unit. A roof or pipe leak causing mold has to be fixed first. Run bath fans, keep returns clear and change the filter once it’s grey.',
+        body: 'A dehumidifier or purifier earns its place where the cellar keeps the house musty, where a tenant or family member has asthma or allergies, where dust is back on every sill within a day, or where winter heat leaves the air painfully dry. It doesn’t when the furnace filter is just clogged, since a fresh one may be all it takes, and one stuffy room might only need a portable unit. If a roof or pipe leak is causing mold, that has to be fixed first. Between visits, run bath fans, keep returns clear and change the filter once it’s gray.',
       },
       {
         title: 'Humidity and Filtration for Homes in Sedamsville',
-        body: 'Summer on the river is humid, and an old house dries out quickly when the furnace runs all winter. A dehumidifier on the HVAC system keeps a damp cellar from spreading mold and mildew upstairs. A humidifier eases the dry months. A whole-home purifier or media filter cleans air in every room on the ducts, helping with allergies and asthma.',
+        body: 'Summer on the river is humid, and an old house dries out quickly when the furnace runs all winter, so the air here swings between too damp and too dry. A dehumidifier on the HVAC system handles the summer half, keeping a damp cellar from spreading mold and mildew upstairs, while a humidifier eases the dry months. Alongside either one, a whole-home purifier or media filter cleans the air in every room on the ducts, helping with allergies and asthma.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Damp cellars and retrofitted ducts in pre-war cottages are routine work for us in Sedamsville. Licensed and insured technicians, background checks and drug tests on every employee, and we make it right, or you don’t pay.',
+      'Damp cellars and retrofitted ducts in pre-war cottages are routine work for us in Sedamsville. Our technicians are licensed and insured, every employee passes a background check and drug test, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to improve indoor air in Sedamsville?',

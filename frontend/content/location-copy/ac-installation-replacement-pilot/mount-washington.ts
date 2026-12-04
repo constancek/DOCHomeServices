@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'In Mount Washington, Census figures show 30.7% of homes went up between 1940 and 1959 and only 11.4% before that, so most houses have had ductwork for decades, and a new AC is usually a condenser and coil swap after we test those older ducts for leaks. Renters occupy 40.6% of homes, apartment buildings included, where the owner decides. On a sloping lot, the pad can be the harder part. You approve a fixed figure first, and we’ll say if one repair is enough.',
+    'In Mount Washington, Census figures show 30.7% of homes went up between 1940 and 1959 and only 11.4% before that, so most houses have had ductwork for decades, and a new AC is usually a condenser and coil swap after we test those older ducts for leaks. Renters occupy 40.6% of homes, apartment buildings included, where the owner decides. Outside, a sloping lot can make setting the condenser pad the harder part of the job. You approve a fixed figure first, and we’ll say if one repair is enough.',
   emergencyParagraph:
-    'With the AC dead, a house here passes the 86F normal July high, a National Weather Service figure, by early afternoon. Older relatives, babies and anyone short of breath are most at risk. A burning smell means shut it off. We swap most units the day you call when we have the match, weekends included.',
+    'With the AC dead, a house here passes the 86F normal July high, a National Weather Service figure, by early afternoon, and that heat is hardest on older relatives, babies and anyone short of breath. If the unit gives off a burning smell, shut it off rather than letting it keep running. When we have the matching equipment, we swap most units the day you call, weekends included.',
   commonIntro:
     'On the hills of Mount Washington, post-war houses and apartment buildings show these signs before an AC needs replacing:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Mount Washington, and When a Repair Will Do',
-        body: 'A house from the 1950s can easily be on its third air conditioner, so we grade the machine rather than the address. When a reasonably new one has lost a single part, maybe a swollen capacitor, a seized fan motor, a chattering contactor or a drip of refrigerant at a fitting, a repair makes sense and we’ll quote it. A burned-out compressor, an evaporator that won’t stay charged, the same breakdown each July, parts no supplier carries or an upstairs that won’t drop below sticky all point to replacing. Some owners replace in spring so July can’t catch them out. Both numbers are yours to compare.',
+        body: 'A house from the 1950s can easily be on its third air conditioner, so we grade the machine rather than the address. When a reasonably new one has lost a single part, maybe a swollen capacitor, a seized fan motor, a chattering contactor or a drip of refrigerant at a fitting, a repair makes sense and we’ll quote it. A burned-out compressor, an evaporator that won’t stay charged, the same breakdown each July, parts no supplier carries or an upstairs that won’t drop below sticky all point to replacing. Whichever way it leans, both numbers are yours to compare, and some owners replace in spring so July can’t catch them out.',
       },
       {
         title: 'Choosing the Right New AC in Mount Washington',
@@ -37,7 +37,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Mount Washington',
-        body: 'Owners don’t have to find the whole sum at once. Approved buyers get an instant credit answer, and an early payoff carries no fee. Because you sign off on the fixed price before the old condenser is unbolted, an AC that died in a hot week is replaced now instead of waiting on savings. Landlords with apartment buildings in Mount Washington can finance several units and replace them on one schedule.',
+        body: 'Owners don’t have to find the whole sum at once. Approved buyers get an instant credit answer, and paying the balance off early carries no fee. Because you sign off on the fixed price before the old condenser is unbolted, financing means an AC that died in a hot week is replaced now instead of waiting on savings. The same terms suit landlords with apartment buildings in Mount Washington, who can finance several units and replace them on one schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Washington Choose Us for AC Installation',

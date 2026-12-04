@@ -8,11 +8,11 @@ export const independence: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a house built in the 2000s in Independence need a yearly AC tune-up?',
-      a: 'A young house doesn’t keep a coil clean. If the system was looked at last spring and cools the way it always has, give it a pass this year and we’ll say so. After a few summers untouched, though, the indoor coil furs over with dust and the drain line grows slime.',
+      a: 'A young house doesn’t keep a coil clean. After a few summers untouched, the indoor coil furs over with dust and the drain line grows slime, whatever year the house went up. If the system was looked at last spring and cools the way it always has, though, give it a pass this year and we’ll say so.',
     },
     {
       q: 'We have a heat pump in Independence. Is one visit a year enough?',
-      a: 'Not really. A heat pump never gets an off-season; it cools from May and heats from November. That earns it a spring look at the cooling side and an autumn one for heating, which is when the reversing valve and defrost board get tested. Plenty of all-electric houses here run one.',
+      a: 'Not really. A heat pump never gets an off-season, and plenty of all-electric houses in Independence run one: it cools from May and heats from November. That earns it a spring look at the cooling side and an autumn one for heating, which is when the reversing valve and defrost board get tested.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Independence',
-        body: 'Electricity heats 47.3% of homes in Independence, though that figure lumps heat pumps in with electric furnaces and baseboard. Where there’s a heat pump, it gets two visits, one in spring for cooling and one in fall for heating. Houses on gas usually run a furnace with central air on top, and that air conditioner only needs the spring trip. A ductless head is cleaned and its filter washed. Repairs live on our Heat Pumps page.',
+        body: 'Electricity heats 47.3% of homes in Independence, though that figure lumps heat pumps in with electric furnaces and baseboard. Where there’s a heat pump, it gets two visits, one in spring for cooling and one in fall for heating. Houses on gas usually run a furnace with central air on top, and that air conditioner only needs the spring trip. A ductless head gets cleaned and its filter washed. If a heat pump needs fixing rather than servicing, that work is covered on our Heat Pumps page.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Book AC Maintenance With Us',

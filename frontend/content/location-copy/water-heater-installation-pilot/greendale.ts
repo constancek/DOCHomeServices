@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'Most houses in Greendale went up before 1980, and Census figures put the median at 1958. So the usual install is a gas tank in the basement of a postwar house, hooked to a flue that has vented more than one heater, a shutoff that may not seal and gas piping worth a look before anything new is connected. Gas service is common here, and we stay with your heater’s fuel. When the culprit is only a thermocouple or gas valve, you get a repair, not a tank.',
   emergencyParagraph:
-    'With a leak at the heater, the cold-water valve on the tank’s top goes off first, then gas or breaker. Gas odor: go up and out, hands off switches and the pilot, call the gas company from the street. Carbon monoxide alarm: everyone out. Babies, grandparents and sick family can’t wait days. Same-day replacement on most calls, weekends included.',
+    'With a leak at the heater, turn off the cold-water valve on the tank’s top first, then the gas or the breaker. If you smell gas, go up and out without touching switches or the pilot, and call the gas company from the street. If the carbon monoxide alarm sounds, get everyone out. Babies, grandparents and sick family can’t wait days for hot water, so we offer same-day replacement on most calls, weekends included.',
   commonIntro:
     'Gas tanks in the basements of 1940s and 1950s houses make up most installs in Greendale. Signs one has reached its end:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Greendale',
-        body: 'In a postwar basement, a new heater cleans up a corner that’s often been patched for decades. Reheat after a shower or a laundry load comes faster, and the tap holds one temperature. Out goes the shutoff that won’t turn and the relief valve nobody remembers; in go new ones, with fresh fittings to the house piping. We check the flue and draft so exhaust leaves through the chimney or vent as it should. A sound new tank is far less likely to spring a leak across a finished rec room, and its size suits your household today.',
+        body: 'In a postwar basement, a new heater cleans up a corner that’s often been patched for decades. Reheat after a shower or a laundry load comes faster, and the tap holds one temperature. The parts around it get renewed too: out goes the shutoff that won’t turn and the relief valve nobody remembers, and in go new ones, with fresh fittings to the house piping. We check the flue and draft so exhaust leaves through the chimney or vent as it should. A sound new tank is also far less likely to spring a leak across a finished rec room, and its size suits your household today.',
       },
       {
         title: 'Choosing the Right New Water Heater in Greendale',
-        body: 'Pick by people, bathrooms and your worst hour of demand, not by the plate on the tank coming out. Greendale has plenty of gas service, and we stick with whatever your heater runs on. Before the quote, the technician looks at the vent and gas piping, since a 1950s chimney or flue may need work before a newer heater can use it safely. Tankless is there if you want to talk it over. Where a permit applies, we pull it, and the old tank goes up the stairs and off to the scrap pile with us.',
+        body: 'Pick a heater by people, bathrooms and your worst hour of demand, not by the plate on the tank coming out. Greendale has plenty of gas service, and we stick with whatever fuel your heater already runs on. Before the quote, the technician looks at the vent and gas piping, since a 1950s chimney or flue may need work before a newer heater can use it safely. Tankless is there if you want to talk it over during that visit. Where a permit applies, we pull it, and on install day the old tank goes up the stairs and off to the scrap pile with us.',
       },
       {
         title: 'Financing a New Water Heater in Greendale',
@@ -54,11 +54,11 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Does my water heater in Greendale need replacing, or just a part?',
-        a: 'Just a part, if the heater is fairly young and one piece failed; a thermocouple or gas valve swap is a repair. A new heater, if the shell leaks, the hot water comes out orange, service calls keep repeating or the family has outgrown it. You get both prices.',
+        a: 'Just a part, if the heater is fairly young and one piece failed; a thermocouple or gas valve swap is a repair. You need a new heater if the shell leaks, the hot water comes out orange, service calls keep repeating or the family has outgrown it. Either way, you get both prices.',
       },
       {
         q: 'What size water heater suits a house in Greendale?',
-        a: 'Enough to carry your heaviest hour. The technician asks about headcount, bathrooms in use at the same moment and when they run. The tank coming out may have been bought for a smaller family or simply grabbed off a shelf, so it’s not the template.',
+        a: 'Enough to carry your heaviest hour. The technician asks about headcount, how many bathrooms are in use at the same moment and when they run, because those answers set the size. The tank coming out may have been bought for a smaller family or simply grabbed off a shelf, so it’s not the template.',
       },
     ],
   },

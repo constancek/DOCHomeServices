@@ -14,7 +14,7 @@ export const lockland: LocationServiceCopy = {
     },
     {
       q: 'If I rent in Lockland, who should call about a broken sewer line?',
-      a: 'Tell your landlord in writing and let them book us, since the lateral belongs to the property owner. Ohio’s landlord statute, ORC 5321.04, puts plumbing upkeep on them. We fix sewer pipe and stay out of lease disputes. Owners see the footage and agree the price before anything starts.',
+      a: 'Tell your landlord in writing and let them book us, since the lateral belongs to the property owner and Ohio’s landlord statute, ORC 5321.04, puts plumbing upkeep on them. We fix sewer pipe and stay out of lease disputes, so the owner is the one who sees the footage and agrees the price before anything starts.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Lockland',
-        body: 'Houses in Lockland still running on their first lateral deserve a camera look every two years or so, plus one ahead of any purchase and one after a backup that repeats. Between inspections, a cleanout scrubs away the grease, soap film and grit that narrow an aging pipe, which buys the line more working life. We schedule both together if you like.',
+        body: 'Houses in Lockland still running on their first lateral deserve a camera look every two years or so, plus one ahead of any purchase and one after a backup that repeats. Between inspections, a cleanout scrubs away the grease, soap film and grit that narrow an aging pipe, which buys the line more working life, and if you like we can book the cleaning and the camera look on the same visit.',
       },
     ],
     whyTitle: 'Why Owners in Lockland Choose Us for Sewer Repair',

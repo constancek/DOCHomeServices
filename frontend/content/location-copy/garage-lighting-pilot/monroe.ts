@@ -31,7 +31,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Monroe',
-        body: 'The fix is several fixtures spread over the ceiling, not one brighter one. Light then reaches each bay, the bench along the side wall and the racks at the back, and your shadow stops landing on the work. Many garages in the subdivisions now hold a squat rack, a craft table or a row of kids’ bikes, and each zone gets light placed for it. Even coverage also cuts trips over weights and cords. Most of these installs finish within a few hours, depending on fixtures and wiring.',
+        body: 'The fix is several fixtures spread over the ceiling, not one brighter one. Light then reaches each bay, the bench along the side wall and the racks at the back, and your shadow stops landing on the work. Many garages in the subdivisions now hold a squat rack, a craft table or a row of kids’ bikes, and each zone gets light placed for it, which also means fewer trips over weights and cords. Most of these installs finish within a few hours, depending on fixtures and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Monroe',

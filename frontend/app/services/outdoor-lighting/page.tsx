@@ -58,10 +58,10 @@ const proVsDiy = [
 const faqs = [
   { q: 'What is landscape lighting?', a: 'It is exterior lighting aimed at the ground and the planting rather than at the house: path lights, uplights on trees, well lights, step lights. It generally runs low-voltage off a 12-volt transformer, which is why it is cheaper to run and safer to work around than line-voltage fixtures on the building itself.' },
   { q: 'What is the benefit of an outdoor lighting installation?', a: 'Outdoor lighting installation improves visibility, enhances security, increases curb appeal, and expands usable outdoor space.' },
-  { q: 'How long does an exterior lighting installation take?', a: 'Most projects are completed within one day. Larger exterior lighting installation systems may require additional time.' },
-  { q: 'Is a professional outdoor lighting installation better than DIY?', a: 'It depends what you are doing. Plug-in fixtures on an existing outdoor receptacle are a fair weekend job, and we will say so rather than sell you a visit. Where it needs an electrician is new circuits, anything switched from indoors, buried cable, and fixture ratings. A light exposed to rain needs a wet-location rating, and an indoor fixture put outside fails in a season or two.' },
+  { q: 'How long does an exterior lighting installation take?', a: 'Most projects are completed within one day, though larger exterior lighting installation systems may require additional time.' },
+  { q: 'Is a professional outdoor lighting installation better than DIY?', a: 'It depends what you are doing. Plug-in fixtures on an existing outdoor receptacle are a fair weekend job, and we will say so rather than sell you a visit. The work needs an electrician once it involves new circuits, anything switched from indoors, buried cable, or choosing fixture ratings. Ratings matter more than most people expect: a light exposed to rain needs a wet-location rating, and an indoor fixture put outside fails in a season or two.' },
   { q: 'What kind of outdoor lights do you install?', a: 'We install pathway lighting, accent lighting, patio lighting, outdoor landscape lighting systems, security lighting, and holiday lighting.' },
-  { q: 'Can outdoor lights increase energy efficiency?', a: 'Yes. Modern LED light fixtures use less electricity and last longer than traditional bulbs.' },
+  { q: 'Can outdoor lights increase energy efficiency?', a: 'Yes. Modern LED light fixtures use less electricity and last longer than traditional bulbs, so moving porch, path and security lights over to LED lowers what they cost to run each night and cuts how often anyone has to climb up and change a bulb.' },
 ];
 
 const serviceSchema = {
@@ -119,10 +119,11 @@ export default function OutdoorLightingPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Outdoor lighting across {site.serviceArea} splits into two kinds of work: line-voltage
             fixtures on the house, such as entry and security lights, and low-voltage lighting in
-            the yard off a 12-volt transformer. Anything exposed to rain needs a wet-location
-            rating, because an indoor fixture put outside fails in a season or two. Plug-in fixtures
-            on an existing outdoor receptacle are a fair weekend job. New circuits, buried cable and
-            switches inside the house are ours, and each one is priced before we dig or drill.
+            the yard off a 12-volt transformer. Whichever kind it is, anything exposed to rain
+            needs a wet-location rating, because an indoor fixture put outside fails in a season or
+            two. Plug-in fixtures on an existing outdoor receptacle are a fair weekend job, but once
+            the plan calls for new circuits, buried cable or switches inside the house, the work is
+            ours, and each piece of it is priced before we dig or drill.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -162,8 +163,9 @@ export default function OutdoorLightingPage() {
             Types of Outdoor Lights We Install
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Every home and yard is different. Your lighting should reflect how you use your outdoor
-            space. We install:
+            Every home and yard is different, so your lighting should follow how you actually use
+            the space outside, from lit paths for getting in at night to a patio you sit on after
+            dark. We install:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {types.map((t) => (
@@ -184,7 +186,7 @@ export default function OutdoorLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/outdoor-lighting-benefits.webp)' }}
             role="img"
             aria-label="Patio with warm outdoor lighting in the evening"
@@ -222,8 +224,8 @@ export default function OutdoorLightingPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               A successful outdoor lighting installation starts with proper planning and safe electrical
-              execution. We follow a structured process to ensure reliable performance. Our installation
-              process includes:
+              execution, and we follow the same structured process on every yard so the system performs
+              reliably once it’s in. Our installation process includes:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {process.map((p) => (
@@ -234,13 +236,14 @@ export default function OutdoorLightingPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Proper voltage distribution is critical. Our landscape lighting installers calculate load
-              carefully to prevent flickering, uneven brightness, or early component failure. We also
-              offer energy-efficient LED systems that provide long-term savings.
+              Proper voltage distribution is critical once the fixtures are spread across a yard, so
+              our landscape lighting installers calculate load carefully to prevent flickering, uneven
+              brightness, or early component failure. That same layout can then run on one of the
+              energy-efficient LED systems we offer, which provide long-term savings.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning an outdoor lighting layout"
@@ -299,8 +302,9 @@ export default function OutdoorLightingPage() {
             your home’s architecture and landscaping.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We handle secure mounting, proper electrical load balancing, and safe removal after the
-            season ends. You get a polished look without ladder work or wiring concerns.
+            We handle secure mounting, proper electrical load balancing, and safe removal after
+            the season ends. Since the circuits and the ladders stay our job from start to
+            finish, you get a polished look without ladder work or wiring concerns.
           </p>
 
           {/* Hot tub */}
@@ -314,9 +318,9 @@ export default function OutdoorLightingPage() {
             ensure safe operation and code compliance.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Dedicated circuits, GFCI protection, and outdoor-rated wiring are essential for long-term
-            performance. When paired with surrounding outdoor lighting, your spa area becomes a fully
-            illuminated and relaxing extension of your home.
+            Dedicated circuits, GFCI protection and outdoor-rated wiring are what keep a spa
+            area’s lighting working year after year. Paired with the outdoor lighting around it,
+            your spa area becomes a fully lit, relaxing extension of your home.
           </p>
 
           {/* Landscape */}
@@ -329,9 +333,9 @@ export default function OutdoorLightingPage() {
             water features while improving nighttime safety.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Professional landscape lighting installation enhances visibility along paths and elevation
-            changes. Outdoor landscape lighting also creates dimension and visual interest across your
-            yard.
+            Professional landscape lighting installation improves visibility along paths and
+            elevation changes, so steps and slopes are easy to read after dark. The same outdoor
+            landscape lighting also creates dimension and visual interest across your yard.
           </p>
 
           {/* Patio */}
@@ -353,7 +357,7 @@ export default function OutdoorLightingPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Outdoor lighting has to handle rain, snow and freeze-thaw, so the wiring matters as
             much as the fixture. Our licensed electricians plan where each light goes with you,
-            then wire it to keep working through Midwest winters.
+            then wire it with that weather in mind so it keeps working through Midwest winters.
           </p>
 
         </div>
@@ -387,8 +391,8 @@ export default function OutdoorLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Outdoor Lighting Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to transform your property after dark? {site.name} installs outdoor lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If you want your property to look its best after dark, {site.name} installs
+              outdoor lighting across {site.serviceArea}. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

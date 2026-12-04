@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Evendale furnace we see is a gas unit in a detached, owner-occupied house. Census figures put 84.5% of homes on gas heat, and most houses went up between 1980 and 1999, so the furnace in the basement could be the original or a newer replacement. The parts differ a lot between the two. Newer high-efficiency models add a condensate drain, plastic vent pipes and an inducer fan that many older ones lack. We check which you have, find the fault and price the repair first.',
+    'Nearly every furnace we see in Evendale is a gas unit in a detached, owner-occupied house. Census figures put 84.5% of homes on gas heat, and most houses went up between 1980 and 1999, so the furnace in the basement could be the original or a newer replacement. That matters for repairs, because the parts differ a lot between the two: newer high-efficiency models add a condensate drain, plastic vent pipes and an inducer fan that many older ones lack. We check which you have, find the fault and price the repair first.',
   emergencyParagraph:
     'NOAA records at CVG show about 100 nights a year at or below freezing around Evendale. Losing heat on one of those nights is hardest on babies, older parents and anyone unwell, and a long outage can threaten the plumbing. We repair gas and electric furnaces, getting to most calls the same day, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const evendale: LocationServiceCopy = {
     },
     {
       q: 'Mill Creek flooded my Evendale basement. Is the furnace safe to run?',
-      a: 'Leave it off until a technician checks it. Mill Creek runs through Evendale, and water that reaches a furnace can ruin the gas valve, control board and blower motor, and leave rust where you can’t see it. If you smell gas, leave the house and call the gas company from outside. We test every part before restarting it.',
+      a: 'Leave it off until a technician checks it. Mill Creek runs through Evendale, and water that reaches a furnace can ruin the gas valve, control board and blower motor, and leave rust where you can’t see it. We test every one of those parts before restarting the furnace. If you smell gas in the meantime, leave the house and call the gas company from outside.',
     },
   ],
   overrides: {

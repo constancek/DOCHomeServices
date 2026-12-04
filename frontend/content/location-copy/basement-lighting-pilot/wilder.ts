@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Start with what the room is for. In Wilder, a basement office, a home gym and a den each want different light, and the ceiling decides how the wire gets there. Census figures put the median home at 1992, and more than half of all units sit in larger apartment and condo buildings, so basements here come with the houses and townhouses. Most are taller poured ones, bare joists or a thin builder finish. We see the ceiling, check the circuit and quote it before starting.',
+    'Start with what the room is for. In Wilder, a basement office, a home gym and a den each want different light, and the ceiling decides how the wire gets there. Census figures put the median home at 1992, and more than half of all units sit in larger apartment and condo buildings, so the basements we light here come with the houses and townhouses. Most are taller poured ones, left with bare joists or a thin builder finish, and each of those ceilings changes how we route the wire. We see the ceiling, check the circuit and quote it before starting.',
   commonIntro:
     'Owners of houses and townhouses in Wilder usually call about one of these.',
   localFaqs: [
@@ -44,7 +44,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of basement lighting in Wilder?',
-        a: 'Count of fixtures, where they go, open framing or finished drywall above, and any new circuit from the panel. Put together, that becomes one flat figure, quoted after we walk the basement and approved by you before work. Qualifying homeowners may finance it.',
+        a: 'The count of fixtures, where they go, whether open framing or finished drywall sits above, and any new circuit from the panel all set it. We put those together into one flat figure, quoted after we walk the basement and approved by you before work, and qualifying homeowners may finance it.',
       },
       {
         q: 'Can basement lighting in Wilder be finished in one visit?',

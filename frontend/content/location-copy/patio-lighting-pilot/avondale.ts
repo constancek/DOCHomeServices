@@ -35,7 +35,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Avondale',
-        body: 'Very few older houses and two-families here have a receptacle outdoors, so porch or yard lighting nearly always needs its own circuit, routed through a wall, a porch ceiling or a soffit. You hear that cost before work begins. GFCI protection covers it, and joints go in gasketed boxes. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we file one wherever required.',
+        body: 'Very few older houses and two-families here have a receptacle outdoors, so porch or yard lighting nearly always needs its own circuit, routed through a wall, a porch ceiling or a soffit, and you hear that cost before work begins. Because the circuit lives outdoors, GFCI protection covers it and joints go in gasketed boxes. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we file one wherever required.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Avondale Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How do you keep porch and yard lights safe in wet weather in Avondale?',
-        a: 'Each circuit we add carries GFCI protection that cuts power if moisture starts leaking current. NOAA counts roughly 100 freezing nights a year, so fixtures carry wet ratings in the open or damp ratings under porch roofs, joints live in gasketed boxes, and strings hang from support wire.',
+        a: 'Each circuit we add carries GFCI protection that cuts power if moisture starts leaking current. Weather is hard on the hardware as well, with NOAA counting roughly 100 freezing nights a year, so fixtures carry wet ratings in the open or damp ratings under porch roofs, joints live in gasketed boxes, and strings hang from support wire.',
       },
     ],
   },

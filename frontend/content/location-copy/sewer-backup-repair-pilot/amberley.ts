@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Nearly every house in Amberley is a detached, owner-occupied home, and most went up after the village incorporated in 1940, with a median build date of 1959 by Census figures. Sewer lines from those decades are usually clay or cast iron, and many cross a good stretch of yard on the way to the street, which gives roots plenty of joints to try. Sometimes the public main is the culprit instead. A camera answers that, and you sign off on the written price before the pipe is touched.',
+    'Nearly every house in Amberley is a detached, owner-occupied home, and most went up after the village incorporated in 1940, with a median build date of 1959 by Census figures. Sewer lines from those decades are usually clay or cast iron, and many cross a good stretch of yard on the way to the street, which gives roots plenty of joints to try, although sometimes the public main is the culprit instead. A camera answers that question, and you sign off on the written price before the pipe is touched.',
   emergencyParagraph:
     'Treat anything rising from a floor drain in Amberley as a health hazard and keep children and pets on the main floor. Bathing, laundry and flushing stop until we have the line open. When water is still climbing and you can get to the main valve with dry feet, shut it. Most calls get a plumber that day, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'Should I worry about a gurgling toilet in a house in Amberley?',
-      a: 'Take it seriously. A gurgle while the washer drains means air is being shoved back up the line by water that cannot get past a partial blockage. Most people shrug it off. It is the right moment to camera the line, before the plug closes completely and the floor drain overflows.',
+      a: 'Take it seriously. A gurgle while the washer drains means air is being shoved back up the line by water that cannot get past a partial blockage. Most people shrug it off, but that sound is the right moment to camera the line, before the plug closes completely and the floor drain overflows.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the first step when sewage backs up into a house in Amberley?',
-        a: 'Get the kids and the dog upstairs and shut off every tap, toilet and appliance in the house. If the level keeps going up and the main valve is within easy reach, close it. Basement carpet, drywall and subfloor that took on sewage are contaminated, so they get pulled out, not scrubbed. Then phone us.',
+        a: 'Get the kids and the dog upstairs and shut off every tap, toilet and appliance in the house. If the level keeps going up and the main valve is within easy reach, close it, then phone us. Don’t try to save what the sewage soaked: basement carpet, drywall and subfloor that took it on are contaminated, so they get pulled out, not scrubbed.',
       },
       {
         q: 'What decides the cost of sewer backup repair in Amberley?',

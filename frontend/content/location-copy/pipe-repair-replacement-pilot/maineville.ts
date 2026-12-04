@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Maineville are young, so pipe repair here centers on fittings, valves and frost rather than worn-out pipe. Census figures give a median build year of 2004, and more than half the homes went up in 2000 or later. Plastic and copper lines from that period rarely fail along their length. Leaks start at a crimp ring or a sweated joint, at a stop valve or at an outdoor line that froze. Most homes are detached. You approve a written flat price before we open a wall.',
+    'Most houses in Maineville are young, so pipe repair here centers on fittings, valves and frost rather than worn-out pipe. Census figures give a median build year of 2004, and more than half the homes went up in 2000 or later. Plastic and copper lines from that period rarely fail along their length; instead, leaks start at a crimp ring or a sweated joint, at a stop valve or at an outdoor line that froze. Most homes are detached, and in each one you approve a written flat price before we open a wall.',
   emergencyParagraph:
-    'Close the main valve as soon as a line bursts, because water keeps running into walls and floors until it’s off. The mold that follows hits asthmatic family members hardest. A January cold snap can freeze a line inside an exterior wall. A burst pipe in Maineville usually gets a plumber the same day, weekends too.',
+    'Close the main valve as soon as a line bursts, because water keeps running into walls and floors until it’s off, and the longer they stay wet, the more mold follows, which hits asthmatic family members hardest. Lines inside exterior walls are the usual ones to go, since a January cold snap can freeze them there. A burst pipe in Maineville usually gets a plumber the same day, weekends too.',
   commonIntro:
     'Since most houses in Maineville are fairly new, failing pipe here usually shows itself like this.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How many years should household pipes last in Maineville?',
-        a: 'A cast iron drain usually manages 50 to 75 years, clay 50 to 60 years and copper 50 to 80 years, while older galvanized steel falls well short and PVC can go longer than any of them. Most houses here sit well inside those spans, which is why fittings and valves get checked first.',
+        a: 'A cast iron drain usually manages 50 to 75 years, clay 50 to 60 years and copper 50 to 80 years, while older galvanized steel falls well short and PVC can go longer than any of them. Most houses here sit well inside those spans, so the pipe itself is seldom the weak point, and fittings and valves get checked first.',
       },
     ],
   },

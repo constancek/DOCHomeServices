@@ -31,7 +31,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Clifton',
-        body: 'Leveling a ladder on a sloped lot beside a tall house takes more time than the lights do, so our crew brings the gear and handles every climb. We visit, work the design out with you, then install, and most homes need a single day. Every fastener is placed to survive winter storms, so the lines are still straight after the first big blow. Ice ends roof work, and NOAA normals put the January low near 23°F, so we aim to finish before the hard cold settles in. Our calendar fills from November.',
+        body: 'Leveling a ladder on a sloped lot beside a tall house takes more time than the lights do, so our crew brings the gear and handles every climb. We visit, work the design out with you, then install, and most homes need a single day. Every fastener is placed to survive winter storms, so the lines are still straight after the first big blow. Ice ends roof work, and NOAA normals put the January low near 23°F, so we aim to finish before the hard cold settles in. Our calendar fills from November, and an earlier booking keeps your install ahead of that cold.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Clifton',

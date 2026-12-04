@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'Swapping out a water heater in Northgate usually means a house from the 1960s or 1970s, a tank in the basement or a utility room, and a fair chance it runs on electricity. Census figures show 54.5% of homes date from those two decades, and slightly more heat with electricity than with gas. Electric swaps skip flue work entirely. Before we sell anything, we check whether a burned-out element or thermostat is the real culprit, because that’s a repair. Your price is settled ahead of time.',
+    'Swapping out a water heater in Northgate usually means a house from the 1960s or 1970s, a tank in the basement or a utility room, and a fair chance it runs on electricity. Census figures show 54.5% of homes date from those two decades, and slightly more heat with electricity than with gas, which keeps many swaps simple, since electric units skip flue work entirely. Before we sell anything, though, we check whether a burned-out element or thermostat is the real culprit, because that’s a repair. Either way, your price is settled ahead of time.',
   emergencyParagraph:
-    'Puddle under the heater: close the cold handle up top, then its breaker or gas valve. Whiff of gas: step out, hands off switches and pilot, ring the gas company once clear. Carbon monoxide detector sounding: everyone leaves first. Little ones, elderly parents and anyone sick get priority. Most calls get a same-day tank, weekends as well.',
+    'If there’s a puddle under the heater, close the cold handle up top, then its breaker or gas valve. At a whiff of gas, step out with your hands off the switches and pilot, and ring the gas company once you’re clear. When a carbon monoxide detector sounds, everyone leaves first. Little ones, elderly parents and anyone sick get priority, and most calls get a same-day tank, weekends as well.',
   commonIntro:
     'Northgate is mostly houses built between 1960 and 1979, many of them heated by electricity. These are the clues a tank has had its run:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Northgate',
-        body: 'Household first: who lives there, which bathrooms see use, and when everybody wants hot water at once. That sets capacity, not whatever the previous owner bought. Fuel normally stays as is. For electric tanks we look at wiring and breaker size; for gas, the line and the vent. Plumbing permits in Colerain Township go through Hamilton County Public Health, and we pull them where needed. Our crew carries the retired tank out. Tankless gets raised only when a house suits it. And if a single part will cure it, you’ll hear that first.',
+        body: 'Household comes first: who lives there, which bathrooms see use, and when everybody wants hot water at once. That sets capacity, not whatever the previous owner bought. Fuel normally stays as is, and each kind gets its own check, the wiring and breaker size for an electric tank, the line and the vent for gas. Plumbing permits in Colerain Township go through Hamilton County Public Health, and we pull them where needed. If a single part will cure the heater you have, you’ll hear that first, and tankless gets raised only when a house suits it. When a new heater does go in, our crew carries the retired tank out.',
       },
       {
         title: 'Financing a New Water Heater in Northgate',
@@ -42,7 +42,7 @@ export const northgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Water Heater Installation',
     whyParagraph:
-      'Electric or gas, basement or utility closet, these Colerain Township swaps are familiar work for our crews. Licensed, drug-tested technicians, a set price you sign off on, and our guarantee: we make it right, or you don’t pay.',
+      'Electric or gas, basement or utility closet, these Colerain Township swaps are familiar work for our crews. Every technician is licensed and drug-tested, you sign off on a set price, and our guarantee stands behind the work: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Northgate?',

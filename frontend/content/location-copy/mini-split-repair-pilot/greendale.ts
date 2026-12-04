@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale heats with gas, nearly nine homes out of ten by Census figures, and the furnace ducts in those houses often never reached the attic or the back room well. That’s where the mini-splits went. The median house dates to 1958, so heads hang in finished attics, closed-in porches and add-ons, with copper clipped down an outside wall. Owners occupy most homes, so the decision is yours. We pin down the fault and quote it before anything is opened up.',
+    'Greendale heats with gas, nearly nine homes out of ten by Census figures, and the furnace ducts in those houses often never reached the attic or the back room well, which is where the mini-splits went. The median house dates to 1958, so heads hang in finished attics, closed-in porches and add-ons, with copper clipped down an outside wall. Since owners occupy most homes, the repair decision is usually yours to make. We pin down the fault and quote it before anything is opened up.',
   emergencyParagraph:
-    'About 21 days a year reach 90F, per the National Weather Service, and a closed-in porch or attic with a dead head gets hotter still. Children, older relatives and anyone short of breath feel it first. Water through a ceiling or a burning smell means cut the breaker. On most calls we arrive the same day, weekends included.',
+    'About 21 days a year reach 90F, per the National Weather Service, and a closed-in porch or attic with a dead head gets hotter still, which children, older relatives and anyone short of breath feel first. If water comes through a ceiling or you smell burning, cut the breaker to the system. On most calls we arrive the same day, weekends included.',
   commonIntro:
     'In Greendale, most ductless trouble comes from rooms added onto mid-century houses. These four lead the list:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A few quick checks can save you the visit. Load new cells in the wireless remote and set the mode button to cool, heat or dry, since the fan setting only stirs the air. Look at the circuit breaker, then the gray service switch by the condenser. Under the head’s hinged lid sit two mesh screens, so wash them under the tap and let them dry. Keep grass and snow off the condenser. After a blackout, hard-reset the system at the breaker. If the room recovers, you’re done. Dripping, frosted copper, a code that keeps reappearing or a musty smell is a fault we diagnose, quote and test.',
+        body: 'A few quick checks can save you the visit. Load new cells in the wireless remote and set the mode button to cool, heat or dry, since the fan setting only stirs the air. Next look at the circuit breaker, then the gray service switch by the condenser. Under the head’s hinged lid sit two mesh screens; wash them under the tap and let them dry, and keep grass and snow off the condenser outside. After a blackout, hard-reset the system at the breaker. If the room recovers, you’re done. Dripping, frosted copper, a code that keeps reappearing or a musty smell points to a fault we diagnose, quote and test.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Greendale',

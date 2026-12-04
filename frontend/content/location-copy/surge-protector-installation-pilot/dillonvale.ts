@@ -31,7 +31,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Dillonvale',
-        body: 'Owners in Dillonvale whose list of electronics stops at a TV and a computer can lean on a couple of decent strips and leave us out of it. Renters can do the same without asking anybody. The box-mounted unit begins to earn its place when a house carries central air, a gas furnace, board-run appliances and a good number of connected gadgets, with the strips staying behind the delicate pieces. Two things deserve a look first. A breaker that trips a lot, or lights that waver, may be a wiring or panel defect we’d find before quoting, and a strip that once took a big jolt could be done.',
+        body: 'Owners in Dillonvale whose list of electronics stops at a TV and a computer can lean on a couple of decent strips and leave us out of it, and renters can do the same without asking anybody. The box-mounted unit begins to earn its place when a house carries central air, a gas furnace, board-run appliances and a good number of connected gadgets, and even then the strips stay behind the delicate pieces as a second layer. Before choosing either, two things deserve a look. A breaker that trips a lot, or lights that waver, may point to a wiring or panel defect we’d find before quoting, and a strip that once took a big jolt could already be done.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Dillonvale',

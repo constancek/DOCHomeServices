@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Heat in Lincoln Heights divides almost down the middle: Census figures count 52.6% of homes using gas and 47.4% using electricity. A burned-out element is about as common a call here as a gas burner refusing to light. Most households rent, many in apartment buildings, so the person approving our work is usually an owner or manager. The bulk of the village went up in the 1960s and 1970s. You hear the diagnosis and the cost before a single part comes off.',
+    'Heat in Lincoln Heights divides almost down the middle: Census figures count 52.6% of homes using gas and 47.4% using electricity, so a burned-out element is about as common a call here as a gas burner refusing to light. The bulk of the village went up in the 1960s and 1970s, and most households rent, many in apartment buildings, which means the person approving our work is usually an owner or manager. Whoever that is hears the diagnosis and the cost before a single part comes off.',
   emergencyParagraph:
-    'NOAA normals for CVG log close to 100 nights a year at 32F or colder. When a Lincoln Heights apartment furnace quits on one of them, an infant, a grandparent or a tenant who is ill is most at risk, and pipes can split in a cold unit. We usually arrive the day you call, Saturday and Sunday too.',
+    'NOAA normals for CVG log close to 100 nights a year at 32F or colder. When an apartment furnace in Lincoln Heights quits on one of them, an infant, a grandparent or a tenant who is ill is most at risk, and pipes can split in a cold unit. We usually arrive the day you call, Saturday and Sunday too.',
   commonIntro:
     'Lincoln Heights is mostly rented, with gas and electric heat in nearly equal shares. These furnace calls come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'The thermostat should read heat and have live batteries, the furnace’s on/off switch should be up, no breaker should be flipped, the filter shouldn’t be grey and matted, and the blower panel should be pushed fully home, since many furnaces sit dead with it ajar. Sort any of those and the job is done without us. Tenants should hand anything further to management. A gas odor means walking out without touching a light, then ringing the gas utility from outside. A breaker that flips twice or air that never warms means a visit: we diagnose, explain, wait for your yes on price, then confirm the heat.',
+        body: 'Before you call, check that the thermostat reads heat and has live batteries, the furnace’s on/off switch is up, no breaker is flipped, the filter isn’t gray and matted, and the blower panel is pushed fully home, since many furnaces sit dead with it ajar. Sort any of those and the job is done without us. Tenants should hand anything beyond those checks to management. A gas odor is a different matter: walk out without touching a light, then ring the gas utility from outside. A breaker that flips twice or air that never warms means a visit, where we diagnose, explain, wait for your yes on price, then confirm the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in Lincoln Heights?',
-        body: 'Judge the unit in the closet, not the year the building went up. Lots of 1970s apartments in the village have had furnaces swapped since, and a younger one with a dead element or igniter earns a repair. A split heat exchanger on a gas unit is the hard stop. It lets combustion gases, carbon monoxide included, reach the bedrooms, so we treat it as a safety failure ahead of any talk about cost. When a CO detector sounds, move people out to fresh air before phoning anyone. For electric heat, a winter bill rising through a mild week hints at an element relay stuck closed.',
+        body: 'Judge the unit in the closet, not the year the building went up. Lots of 1970s apartments in the village have had their furnaces swapped since, and a younger one with a dead element or igniter earns a repair. On a gas unit, the hard stop is a split heat exchanger, because it lets combustion gases, carbon monoxide included, reach the bedrooms, so we treat it as a safety failure before any talk about cost. If a CO detector sounds, move people out to fresh air before phoning anyone. Electric heat gives a different warning: a winter bill rising through a mild week hints at an element relay stuck closed.',
       },
     ],
     whyTitle: 'Why Lincoln Heights Residents and Landlords Call Us',
     whyParagraph:
-      'This village runs on gas and electric heat in almost equal measure, and we carry parts for both. Managers approve a flat price before we start, and each technician entering a tenant’s home has passed background and drug screening.',
+      'This village runs on gas and electric heat in almost equal measure, so we carry parts for both. Managers approve a flat price before we start, and because the repair usually happens inside a tenant’s home, each technician who goes in has passed background and drug screening.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Lincoln Heights?',
@@ -50,7 +50,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'Why is my Lincoln Heights furnace blowing cold air?',
-        a: 'Thermostat on heat, filter clean: start there. In electric units, lukewarm air usually means a burned element or the sequencer that should switch it in. In gas units, the burners might not be catching, which points to a fouled flame sensor or cracked igniter. Past that point it’s technician work, not a job for a tenant with a screwdriver.',
+        a: 'Start by making sure the thermostat is on heat and the filter is clean. In electric units, lukewarm air usually means a burned element or the sequencer that should switch it in. In gas units, the burners might not be catching, which points to a fouled flame sensor or cracked igniter. Past that point it’s technician work, not a job for a tenant with a screwdriver.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Crestview Hills',
-        body: 'Houses framed in the eighties and nineties usually got a ceiling box somewhere useful, which lets us hang an LED shop fixture or a flat panel without opening much drywall. Condo garages here are almost never heated, and the airport sees roughly 100 freezing nights in NOAA 1991 to 2020 normals, so every unit we order carries a cold-start rating. We like a neutral 4000K that reads as daylight rather than blue. LEDs sip power and almost never want a new lamp. First we talk through how the bay gets used and trace the wiring; afterward each light is tested and checked against code.',
+        body: 'Houses framed in the eighties and nineties usually got a ceiling box somewhere useful, which lets us hang an LED shop fixture or a flat panel without opening much drywall. Condo garages here are almost never heated, and the airport sees roughly 100 freezing nights in NOAA 1991 to 2020 normals, so every unit we order carries a cold-start rating. We like a neutral 4000K that reads as daylight rather than blue, and because LEDs sip power and almost never want a new lamp, the fixtures stay put once they’re up. First we talk through how the bay gets used and trace the wiring; afterward each light is tested and checked against code.',
       },
       {
         title: 'Garage Lighting Layouts in Crestview Hills',
@@ -35,7 +35,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Crestview Hills',
-        body: 'Past the overhead door, a sealed, weather-rated sconce plus a motion sensor over the front walk makes backing in at night less of a guess. Some units feed the garage from a circuit that also runs a bedroom or two. Where that circuit is maxed out, we propose a dedicated one, quote it first and pull the permit where one is needed. Any extra receptacles for tools can ride along on that same trip and paperwork.',
+        body: 'Past the overhead door, a sealed, weather-rated sconce plus a motion sensor over the front walk makes backing in at night less of a guess. Inside, the wiring needs a look before anything is added, because some units feed the garage from a circuit that also runs a bedroom or two. Where that circuit is maxed out, we propose a dedicated one, quote it first and pull the permit where one is needed, and any extra receptacles for tools can ride along on that same trip and paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crestview Hills Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of garage lights for a condo or house in Crestview Hills?',
-        a: 'Fixture count, where each one mounts, how far new cable has to travel and whether a dedicated circuit is part of the plan. All of that goes into one flat rate you read before we begin. Qualifying homeowners can finance a larger layout.',
+        a: 'The price comes from the fixture count, where each one mounts, how far new cable has to travel and whether a dedicated circuit is part of the plan. All of that goes into one flat rate you read before we begin, so you know the figure before any ladder goes up. Qualifying homeowners can finance a larger layout.',
       },
       {
         q: 'Will new garage lighting take all day at my place?',

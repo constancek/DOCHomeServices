@@ -12,7 +12,7 @@ export const california: LocationServiceCopy = {
     },
     {
       q: 'I rent a California house. Who arranges an inspection?',
-      a: 'The owner. Put the problem in writing to them, and if anything sparks or smells hot, flip its breaker off first. Ohio’s landlord statute, ORC 5321.04 (A)(4), makes California landlords responsible for keeping supplied electrical fixtures in good and safe working order. We inspect wiring, not leases.',
+      a: 'The owner does. Put the problem in writing to them, and if anything sparks or smells hot, flip its breaker off first. Ohio’s landlord statute, ORC 5321.04 (A)(4), makes landlords in California responsible for keeping supplied electrical fixtures in good and safe working order, so the inspection is theirs to book. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,16 +27,16 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A dead outlet in a California bathroom or garage is often a GFCI doing its job; one tripped unit in the garage or on the patio can kill others in the house, so find it and press reset. One breaker that trips, gets reset and then stays put isn’t a reason to call. A lamp on a switched outlet isn’t broken either. Do call when breakers keep tripping, when two or three circuits flicker, after water has touched outlets or the panel, or before hanging a large appliance on an older panel. Every finding goes into a written report.',
+        body: 'A dead outlet in a bathroom or garage in California is often a GFCI doing its job; one tripped unit in the garage or on the patio can kill others in the house, so find it and press reset. Likewise, one breaker that trips, gets reset and then stays put isn’t a reason to call, and a lamp on a switched outlet isn’t broken either. Do call when breakers keep tripping, when two or three circuits flicker, after water has touched outlets or the panel, or before hanging a large appliance on an older panel. Every finding from that visit goes into a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in California?',
-        body: 'For a California house, the report sets the job. Corrosion on one breaker, a connection working loose, a bath without GFCI: repairs. A panel that sat under water, or one with no room for what you’re adding, gets replaced, and we can set the new one higher on the wall. Whole-house rewiring seldom comes up in houses from the 1960s; where flood damage spreads wide we price it next to the spot fixes. Our visit is a safety review with a written report, not the official kind. If the job needs a permit, we pull it and line up the inspector.',
+        body: 'For a house in California, the report sets the job. Corrosion on one breaker, a connection working loose or a bath without GFCI are handled as repairs. A panel that sat under water, or one with no room for what you’re adding, gets replaced, and we can set the new one higher on the wall. Whole-house rewiring seldom comes up in houses from the 1960s, but where flood damage spreads wide we price it next to the spot fixes. Our visit is a safety review with a written report, not the official kind, so if the job needs a permit, we pull it and line up the inspector.',
       },
     ],
     whyTitle: 'Why California Homeowners Call Us',
     whyParagraph:
-      'California is a neighborhood of single houses, nearly all owned by the people living in them. The person we send holds a license, carries insurance, and has passed a background check and drug test. Family owned since 1993.',
+      'California is a neighborhood of single houses, nearly all owned by the people living in them. The person we send to inspect yours holds a license, carries insurance, and has passed a background check and drug test, and the company behind them has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What will a California electrical inspection cost?',
@@ -44,7 +44,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'What gets checked in a California electrical inspection?',
-        a: 'Panel first: each breaker or fuse, the main connections, grounding and bonding. Then outlets for ground and polarity, GFCI and AFCI coverage, wiring visible in the basement, garage and attic, and whether the smoke alarms are powered. Urgent items sit at the top of the written report.',
+        a: 'We start at the panel, checking each breaker or fuse, the main connections, grounding and bonding. From there we test outlets for ground and polarity, check GFCI and AFCI coverage, look over wiring visible in the basement, garage and attic, and confirm the smoke alarms are powered. Urgent items sit at the top of the written report.',
       },
       {
         q: 'Do I need to hire you for whatever the inspection turns up?',

@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'In Alexandria, pipe repair rarely means old metal giving out. Census figures put the median house at 1994, and better than a third were finished after 2000, so what we replace is usually a fitting, a stop valve or a span that froze. Close to nine homes in ten are detached and nearly all are owner-occupied, which means the person calling is usually the person paying. We pinpoint the drip, explain it, and you sign off on a fixed written figure before drywall comes down.',
   emergencyParagraph:
-    'When a supply line lets go inside a wall, close the main before anything else. Carpet pad and drywall that stay wet start growing mold, rough on anybody with asthma. A cold snap near the 23°F January norm can split a line feeding an outdoor spigot. Most bursts in Alexandria see one of our plumbers that day, weekends too.',
+    'When a supply line lets go inside a wall, close the main before anything else, because every minute it runs soaks more of the house. Carpet pad and drywall that stay wet start growing mold, which is rough on anybody with asthma. Cold weather sets off plenty of these bursts, and a snap near the 23°F January norm can split a line feeding an outdoor spigot. Most bursts in Alexandria see one of our plumbers that day, weekends too.',
   commonIntro:
     'Young houses still spring leaks, and around Alexandria, they tend to announce it in these ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Alexandria',
-        body: 'Houses in Alexandria are mostly from the late twentieth century onward, and their pipe failures look different from those in river towns. The copper or plastic tubing is usually fine. Trouble starts at the joints, a push-fit coupling that crept, a crimp ring that cracked, an angle stop whose packing dried out. Lines run through an exterior wall, a garage ceiling or out to a spigot freeze when wind finds them. Washing machine and ice maker connections age faster than anything behind the drywall. The smaller number of older homes can still have galvanized and cast iron. Each problem calls for a different fix.',
+        body: 'Houses in Alexandria are mostly from the late twentieth century onward, and their pipe failures look different from those in river towns. The copper or plastic tubing itself is usually fine; trouble starts at the joints, where a push-fit coupling creeps, a crimp ring cracks or an angle stop’s packing dries out. Lines run through an exterior wall, a garage ceiling or out to a spigot freeze when wind finds them. Washing machine and ice maker connections age faster than anything behind the drywall, since they sit under pressure in plain reach of every bump. The smaller number of older homes can still have galvanized and cast iron, which fail in their own ways. Each problem calls for a different fix, so we pin down which one you have before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Alexandria',
-        body: 'Most calls here end with a short repair. We cut out the failed coupling, valve or frozen span, join matching pipe and leave the rest in service. Replacing a whole run is the better money when it has split in more than one spot, keeps failing at fresh joints, or is aged metal corroded clean through. If the line sits under a slab, trenchless work may avoid breaking concrete, depending on the route. A complete repipe almost never comes up in houses this age. The price is agreed in writing beforehand, and we pressure-check our work.',
+        body: 'Most calls here end with a short repair. We cut out the failed coupling, valve or frozen span, join matching pipe and leave the rest in service. Replacing a whole run is the better money when it has split in more than one spot, keeps failing at fresh joints, or is aged metal corroded clean through, because patching it would only move the next leak down the line. If the line sits under a slab, trenchless work may avoid breaking concrete, depending on the route. A complete repipe almost never comes up in houses this age. Whichever fix fits, the price is agreed in writing beforehand, and we pressure-check our work.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Alexandria',

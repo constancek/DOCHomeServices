@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'Electricity heats most of Moscow, 63.2% of homes by Census figures, and that count lumps heat pumps together with electric furnaces and baseboard. Fuel oil heats another 14.5% and gas is rare, so when a heat pump fails here, the backup is usually electric strips or an oil furnace. Most homes in the village predate 1940, which means ducts and wiring were fitted long after the house went up. We find the fault and tell you the price before we start.',
+    'Electricity heats most of Moscow, 63.2% of homes by Census figures, and that count lumps heat pumps together with electric furnaces and baseboard. Fuel oil heats another 14.5% and gas is rare, so when a heat pump fails here, the backup is usually electric strips or an oil furnace. Most homes in the village predate 1940, which means ducts and wiring were fitted long after the house went up, and both shape how a repair goes. We find the fault and tell you the price before we start.',
   emergencyParagraph:
     'NOAA normals count about 100 nights a year at or below freezing at the Cincinnati airport. When a Moscow house loses its heat pump on one of them, young children, older relatives and anyone already ill feel it first. Our technicians repair heat pumps and electric backup heat, usually the day you call, weekends too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const moscow: LocationServiceCopy = {
     },
     {
       q: 'Does replacing a heat pump in Moscow need a permit?',
-      a: 'Yes. Clermont County Building Inspection issues permits in the village and has issued HVAC replacement permits here. On some floodplain properties the county permit also covers equipment work. We handle the permit, so you only deal with us. A repair on your existing unit we price and fix on the visit.',
+      a: 'Yes. Clermont County Building Inspection issues permits in the village and has issued HVAC replacement permits here, and on some floodplain properties the county permit also covers equipment work. We handle the permit, so you only deal with us. Repairs on your existing unit are simpler still: we price and fix them on the visit.',
     },
     {
       q: 'Is Moscow too far out for you to come?',
@@ -33,16 +33,16 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start at the thermostat and make sure it reads heat, since cool or off gives you nothing. A filter caked with dust starves the air handler, so change it. Look at the panel for a tripped breaker; there’s one for the outdoor unit and another for the air handler. Clear ice, snow and leaves from the outdoor cabinet. In defrost the coil may steam, frost over lightly and sit with its fan stopped. If those checks bring the heat back, you don’t need us. A Moscow heat pump that stays iced, keeps the emergency light on or grinds needs a technician, and we price it before any work.',
+        body: 'Start at the thermostat and make sure it reads heat, since cool or off gives you nothing. A filter caked with dust starves the air handler, so change it. Next, look at the panel for a tripped breaker; there’s one for the outdoor unit and another for the air handler. Clear ice, snow and leaves from the outdoor cabinet, and don’t be alarmed by what you see there in defrost, when the coil may steam, frost over lightly and sit with its fan stopped. If those checks bring the heat back, you don’t need us. A heat pump in Moscow that stays iced, keeps the emergency light on or grinds needs a technician, and we price it before any work.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Moscow?',
-        body: 'Age of the house doesn’t matter here, because nearly every Moscow home is decades older than its heat pump. Look at the unit instead. A burned contactor or a failed defrost board on an otherwise healthy heat pump is a repair. A compressor that has seized, or refrigerant that leaks back out after a recharge, is the time to price a new unit beside the fix. If the electric bill climbs sharply in a month with ordinary weather, the backup strips are likely heating the house. We pull the permit on replacements.',
+        body: 'Age of the house doesn’t matter here, because nearly every home in Moscow is decades older than its heat pump, so look at the unit instead. A burned contactor or a failed defrost board on an otherwise healthy heat pump is a repair. A compressor that has seized, or refrigerant that leaks back out after a recharge, is the time to price a new unit beside the fix. The electric bill can give an early hint, since a sharp climb in a month with ordinary weather means the backup strips are likely heating the house. We pull the permit on replacements.',
       },
     ],
     whyTitle: 'Why Moscow Homeowners Call Us',
     whyParagraph:
-      'Moscow households mostly own their homes and mostly heat with electricity, so a failed heat pump leaves few options. Every technician is licensed and background-checked, and if a repair fails, we make it right or you don’t pay.',
+      'Most households in Moscow own their homes and heat with electricity, so a failed heat pump leaves them few options for staying warm. Every technician is licensed and background-checked, and if a repair fails, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Moscow?',

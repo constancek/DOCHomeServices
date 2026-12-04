@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'A drain call in Millville, the Butler County village along US 27 west of Hamilton, usually lands at a floor drain or the sewer pipe of an older house. The Census dates the median house to 1958, with over half put up before 1960. Expect cast-iron stacks, basements and laterals running under trees that have grown for generations. When Indian Creek overflowed onto Ross Hanover Road this past March, many basement drains took on silt that still slows them. We locate the blockage and quote a flat rate first.',
   emergencyParagraph:
-    'In Millville, sewage backing into a basement threatens babies and anyone whose immune system is weak, so keep them upstairs. Hour after hour, it creeps deeper into drywall and paneling. Avoid flushing and doing laundry until the pipe is open. Our plumbers clear most of these backups on the day you call, including weekends.',
+    'In Millville, sewage backing into a basement threatens babies and anyone whose immune system is weak, so keep them upstairs. Every hour it sits, it creeps deeper into drywall and paneling, and flushing or doing laundry only sends more water down to join it, so hold off on both until the pipe is open. Our plumbers clear most of these backups on the day you call, including weekends.',
   commonIntro:
     'In the village of Millville, the older houses send us these drain problems most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Millville',
-        body: 'Most houses in this village are old enough that the sewer line deserves the closest eye. It takes the waste from every fixture, and roots plus years of crust tighten it slowly until a toilet, tub and floor drain lag at the same time. Kitchens clog from cooking fat and leftover scraps, and bathrooms from hair matted in soap film. For a single slow sink or shower, pop out the strainer and use a plunger. A complete cleaning opens the pipe edge to edge, so it keeps flowing and the stale smell of trapped waste disappears.',
+        body: 'Most houses in this village are old enough that the sewer line deserves the closest eye. It takes the waste from every fixture, and roots plus years of crust tighten it slowly until a toilet, tub and floor drain lag at the same time. Kitchens clog from cooking fat and leftover scraps, and bathrooms from hair matted in soap film. When only one sink or shower is slow, pop out the strainer and use a plunger first. When the whole house lags, a complete cleaning opens the sewer line edge to edge, so it keeps flowing and the stale smell of trapped waste disappears.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Millville',

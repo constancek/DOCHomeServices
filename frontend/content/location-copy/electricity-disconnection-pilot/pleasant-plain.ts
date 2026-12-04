@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'A cut service in Pleasant Plain stays dark until our licensed electrician has repaired whatever the owner answers for and, usually, an inspector has approved it; the utility reconnects after that. Census figures for this Harlan Township village date roughly three in four homes before 1940, almost every one a detached house. Original panels, grounding that predates today’s rules and meter sockets cooked by decades of load are all more likely in houses that old. Diagnosis comes first, and the price follows in writing.',
   emergencyParagraph:
-    'Most homes in Pleasant Plain run on electric heat or fuel oil, and an oil burner won’t fire without power, so losing the service leaves the rooms cold, the air conditioning off and the sump pump idle. Avoid a loose meter box. Downed wires go to 911 before the utility. We get to most calls that same day, weekends too.',
+    'Most homes in Pleasant Plain run on electric heat or fuel oil, and an oil burner won’t fire without power, so losing the service leaves the rooms cold, the air conditioning off and the sump pump idle. While you wait, stay clear of a loose meter box, and if wires are down, call 911 before the utility. We get to most calls that same day, weekends too.',
   commonIntro:
     'Among the old detached houses of Pleasant Plain, a service usually gets cut for one of these reasons:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Pleasant Plain',
-        body: 'In Pleasant Plain, the tags we see on old houses usually cite an unsafe panel, absent grounding or bare conductors. The utility issues one on purpose, and tidying up the obvious damage leaves it in force. Removal follows our licensed electrician fixing the root fault and an inspector approving that fix. Save whatever hung on the door, as it usually explains the cut. Pulled and locked meters are strictly off limits; Ohio law calls interfering with them criminal tampering, and on a faulted service it brings the danger right back.',
+        body: 'In Pleasant Plain, the tags we see on old houses usually cite an unsafe panel, absent grounding or bare conductors. The utility issues one on purpose, so tidying up the obvious damage leaves it in force; removal follows only after our licensed electrician fixes the root fault and an inspector approves that fix. Save whatever hung on the door, as it usually explains the cut and tells us where to start. Pulled and locked meters are strictly off limits, because Ohio law calls interfering with them criminal tampering, and on a faulted service it brings the danger right back.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Pleasant Plain',

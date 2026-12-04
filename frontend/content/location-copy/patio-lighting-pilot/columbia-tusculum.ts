@@ -27,7 +27,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Columbia-Tusculum',
-        body: 'Decks that cling to the hillsides of Columbia-Tusculum do best with under-rail lights, which throw a soft wash across the boards from beneath the rail cap, and with a step light on every tread. Recessed deck lights in the decking can outline a landing. Over a flat stretch of deck, string lights work if a steel support line with strain relief takes the load instead of the cord. A fixture beneath the porch roof needs a damp-location rating, and one exposed to rain needs wet-location. If something goes dark, try the GFCI reset, the wall switch and the breaker, then inspect the string for a cracked socket.',
+        body: 'Decks that cling to the hillsides of Columbia-Tusculum do best with under-rail lights, which throw a soft wash across the boards from beneath the rail cap, paired with a step light on every tread so the stairs read as clearly as the deck. Recessed deck lights set into the boards can outline a landing. Over a flat stretch of deck, string lights work as long as a steel support line with strain relief takes the load instead of the cord. A fixture tucked beneath the porch roof needs a damp-location rating, and one open to rain needs wet-location. If something goes dark, try the GFCI reset, the wall switch and the breaker, then inspect the string for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Columbia-Tusculum',
@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, the old houses seldom have an outlet anywhere near the deck. When there isn’t one, or you’d rather switch from inside, a new circuit runs through the basement wall, along the deck framing or up through a soffit. Ground-fault protection and gasketed weatherproof boxes come standard, never taped splices. NOAA counts about 100 nights a year at or below freezing, and those boxes are built for it. You hear the run’s price before we start.',
+        body: 'In Columbia-Tusculum, the old houses seldom have an outlet anywhere near the deck. When there isn’t one, or you’d rather switch from inside, a new circuit runs through the basement wall, along the deck framing or up through a soffit. Every run gets ground-fault protection and gasketed weatherproof boxes, never taped splices, because NOAA counts about 100 nights a year at or below freezing and those boxes are built to take it. You hear the run’s price before we start.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Patio Lighting',

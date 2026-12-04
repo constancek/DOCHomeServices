@@ -50,7 +50,7 @@ export const westChester: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is backing up in West Chester, so what do I do first?',
-        a: 'Shut down every tap, toilet and appliance, and keep youngsters and pets off the lower level. If the main valve can be reached without stepping in sewage, turn it. Carpet, drywall or subfloor that drank sewage holds contamination deep inside and has to be pulled.',
+        a: 'Shut down every tap, toilet and appliance so nothing more drains into the line, and keep youngsters and pets off the lower level. If the main valve can be reached without stepping in sewage, turn it. Once the flow stops, plan on losing anything porous that got wet, because carpet, drywall or subfloor that drank sewage holds contamination deep inside and has to be pulled.',
       },
       {
         q: 'What does sewer backup repair cost in West Chester?',

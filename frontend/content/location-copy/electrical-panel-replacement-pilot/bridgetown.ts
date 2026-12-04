@@ -29,11 +29,11 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Bridgetown',
-        body: 'When these houses were new, the panel fed a range and some lamps. A replacement carries central air, an electric range and a charger in the garage at once, and swaps any leftover fuses for breakers. We mark each circuit plainly, so the one for the furnace is easy to find. Selling later, you’ll find the buyer’s home inspector pays close attention to a panel from the 1950s or 1960s, and a new one removes that line from the report. Nearly nine in ten homes here are owner-occupied, so it’s usually your own call.',
+        body: 'When these houses were new, the panel fed a range and some lamps. A replacement carries central air, an electric range and a charger in the garage at once, and swaps any leftover fuses for breakers. We mark each circuit plainly, so the one for the furnace is easy to find. Selling later, you’ll find the buyer’s home inspector pays close attention to a panel from the 1950s or 1960s, and a new one removes that line from the report. Nearly nine in ten homes here are owner-occupied, so whether to replace the panel is usually your own call rather than a landlord’s.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Bridgetown',
-        body: 'In Bridgetown, lots of panels deserve to stay. Testing settles it, since a house from 1962 may have a solid box or a tired one. A dead breaker, a terminal that’s loose or has cooked, or one faulty circuit gets fixed where it sits. Scorch marks, heat damage, no open spaces for the circuits you’re after, or a model that parts aren’t made for anymore mean a new panel. We price both and leave the choice to you. Before you phone, reset the breaker that tripped, then press reset on GFCI outlets in bathrooms, kitchen, garage and outdoors, since one can shut down others.',
+        body: 'In Bridgetown, lots of panels deserve to stay, and testing is how we settle which ones, since a house from 1962 may have a solid box or a tired one. A dead breaker, a terminal that’s loose or has cooked, or one faulty circuit gets fixed where it sits. Scorch marks, heat damage, no open spaces for the circuits you’re after, or a model that parts aren’t made for anymore mean the box itself is finished, and a new panel is the answer. We price both and leave the choice to you. Some outages are simpler than either, so before you phone, reset the breaker that tripped, then press reset on GFCI outlets in bathrooms, kitchen, garage and outdoors, since one can shut down others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Bridgetown',
@@ -42,7 +42,7 @@ export const bridgetown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We replace panels in mid-century houses across Bridgetown, Cheviot and the rest of Green Township. Every electrician is licensed and insured, quotes are flat and approved before any work, and weekends carry no overtime.',
+      'We replace panels in mid-century houses across Bridgetown, Cheviot and the rest of Green Township, and every one of those jobs goes to an electrician who is licensed and insured. Quotes are flat and approved before any work, and weekends carry no overtime.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in Bridgetown?',
@@ -50,11 +50,11 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean a panel in Bridgetown needs replacing?',
-        a: 'Frequent trips, lights that dim when the air conditioner kicks on, a breaker that’s warm or smells scorched, and appliances short on power. In houses from the 1950s, the sign we hear about most is simply having no space for a new circuit.',
+        a: 'Frequent trips, lights that dim when the air conditioner kicks on, a breaker that’s warm or smells scorched, and appliances short on power all point to a panel that needs replacing. In houses from the 1950s, though, the sign we hear about most is simply having no space for a new circuit.',
       },
       {
         q: 'Can a handy homeowner swap a panel in Bridgetown?',
-        a: 'Being handy isn’t enough here. Service wires carry high voltage until the utility opens the connection at the meter, and the job needs a permit plus a passed inspection before reconnection. A licensed electrician should do it, and we coordinate the utility and the permit.',
+        a: 'Being handy isn’t enough here, for two reasons. Service wires carry high voltage until the utility opens the connection at the meter, and the job needs a permit plus a passed inspection before the power can be reconnected. A licensed electrician should do it, and we coordinate both the utility and the permit for you.',
       },
     ],
   },

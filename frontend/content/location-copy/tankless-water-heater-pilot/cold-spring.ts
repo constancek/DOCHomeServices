@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has grown fast along Alexandria Pike: by Census figures, close to half its housing dates from 2000 or later, and nearly a quarter is townhouses and attached condos. That split shapes a tankless job. A detached house from the last twenty-odd years usually has a utility room or garage wall and a vent route a few feet away. A townhouse is tighter, because shared walls limit where the vent can leave. Electric models depend on the panel. Your number is fixed before we begin.',
+    'Cold Spring has grown fast along Alexandria Pike: by Census figures, close to half its housing dates from 2000 or later, and nearly a quarter is townhouses and attached condos. That split shapes a tankless job. A detached house from the last twenty-odd years usually has a utility room or garage wall and a vent route a few feet away. A townhouse is tighter, because shared walls limit where the vent can leave. In either kind of home, an electric model depends on whether the panel has room for it. Your number is fixed before we begin.',
   emergencyParagraph:
-    'Leak at the cabinet or its pipes: close its cold feed, then shut gas or power. Gas smell: out of the house, no switches, no relighting, call the gas company from the yard. Carbon monoxide alarm: everybody outside first. Small children, elderly parents and anyone sick notice a dead heater soonest; we usually arrive that day, weekends included.',
+    'If the cabinet or its pipes are leaking, close its cold feed, then shut gas or power. If you smell gas, get out of the house without touching switches or relighting anything, and call the gas company from the yard. A carbon monoxide alarm means everybody outside first. Small children, elderly parents and anyone sick notice a dead heater soonest, and we usually arrive that day, weekends included.',
   commonIntro:
     'Here is what usually gets a household in Cold Spring to call about tankless:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Cold Spring',
-        body: 'Rather than keep a stock of heated water, a tankless heater lights when someone opens a hot tap and goes quiet once it closes, so a long soak in the tub doesn’t use up the supply. Because it’s wall-hung, a cramped townhouse closet gains floor space. Suitability rests on how much runs together, the gas line and vent route, or the panel for electric. Kentucky’s state plumbing inspectors check the finished work, and we arrange that. A tight budget plus a healthy tank usually means a straight tank replacement is the wiser buy, and we say it.',
+        body: 'Rather than keep a stock of heated water, a tankless heater lights when someone opens a hot tap and goes quiet once it closes, so a long soak in the tub doesn’t use up the supply. Because it’s wall-hung, it also frees floor space in a cramped townhouse closet. Whether one suits your house rests on how much hot water runs at the same time, and on the gas line and vent route, or the panel for an electric model. Kentucky’s state plumbing inspectors check the finished work, and we arrange that visit. When the budget is tight and the current tank is healthy, a straight tank replacement is usually the wiser buy, and we say so.',
       },
       {
         title: 'Tankless Water Heater Repair in Cold Spring, and When You Don’t Need It',
-        body: 'Some no-heat calls in Cold Spring sort themselves out before we leave the shop. The gas valve or breaker may be off. A gas unit runs on electricity as well, so a tripped GFCI, a loose plug or an outage halts it. The little screen where cold water enters can clog; pull it and rinse it. A trickle may not move enough water to start the burner, and a moment of cold between showers is how these heaters behave. Codes that won’t clear, wavering heat, mid-shower stops, ignition or flame sensor faults, scale or drips mean us. Fix or replace is judged by the heater; you see both prices.',
+        body: 'Some no-heat calls in Cold Spring sort themselves out before we leave the shop, so a few checks are worth a minute first. The gas valve or breaker may simply be off. A gas unit runs on electricity as well, which means a tripped GFCI, a loose plug or an outage halts it just as surely. The little screen where cold water enters can clog, and pulling it and rinsing it often brings the flow back. A trickle at the tap may not move enough water to start the burner, and a moment of cold between showers is simply how these heaters behave. Past those checks, codes that won’t clear, wavering heat, mid-shower stops, ignition or flame sensor faults, scale or drips mean us. Fix or replace is judged by the heater’s condition, and you see both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Cold Spring',
@@ -42,11 +42,11 @@ export const coldSpring: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our work in Cold Spring is in the newer subdivisions and townhouse rows off the pike. Family owned since 1993, licensed and insured technicians, flat prices you approve, and a promise to make it right.',
+      'Most of our work in Cold Spring is in the newer subdivisions and townhouse rows off the pike. We’ve been family owned since 1993, our technicians are licensed and insured, you approve a flat price first, and we promise to make it right.',
     sharedFaqs: [
       {
         q: 'What does tankless work cost in Cold Spring?',
-        a: 'We quote a flat rate before starting. Gas versus electric comes first; then whether the gas line, vent or panel needs work, and where the heater hangs. A garage job with a short vent is generally simpler than an interior townhouse closet with neighbors on both sides.',
+        a: 'We quote a flat rate before starting, and gas versus electric is the first thing that sets it. After that come whether the gas line, vent or panel needs work, and where the heater hangs, so a garage job with a short vent is generally simpler than an interior townhouse closet with neighbors on both sides.',
       },
       {
         q: 'Is a tankless water heater right for my house?',

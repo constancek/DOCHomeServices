@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillon Builders laid out Dillonvale as a subdivision in the 1940s, and close to three quarters of its homes went up before 1960, by Census figures. Sewer laterals of that generation were clay or cast iron, so a backup here is usually a root problem in one family’s line, since nine in ten homes are detached. Now and then the camera traces the clog past the lot to the public sewer. You okay a written flat rate before any work on the pipe.',
+    'Dillon Builders laid out Dillonvale as a subdivision in the 1940s, and close to three quarters of its homes went up before 1960, by Census figures. Sewer laterals of that generation were clay or cast iron, and because nine in ten homes are detached, a backup here is usually a root problem in one family’s line. Now and then the camera traces the clog past the lot to the public sewer instead. Either way, you okay a written flat rate before any work on the pipe.',
   emergencyParagraph:
     'That water is sewage, so keep children and pets out of the basement. Don’t flush or run anything; the one line out of the house is plugged, so it all comes back. Turn the main valve off if it keeps rising and you can reach it dry. Most backups in Dillonvale see a plumber that day, weekends too.',
   commonIntro:
@@ -54,7 +54,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'What sets the price of sewer backup repair in Dillonvale?',
-        a: 'The cause first, then whether the line needs opening or a length replaced. Grinding roots out of a postwar clay lateral is lighter work than replacing a caved-in run of cast iron. Phone quotes aren’t something we do. Once the camera has run, you approve a written flat rate, and qualifying homeowners may finance.',
+        a: 'The cause sets it first, then whether the line needs opening or a length replaced. Grinding roots out of a postwar clay lateral is lighter work than replacing a caved-in run of cast iron, which is why we don’t quote over the phone. Once the camera has run, you approve a written flat rate, and qualifying homeowners may finance.',
       },
       {
         q: 'Does sewer repair always mean digging up the yard in Dillonvale?',

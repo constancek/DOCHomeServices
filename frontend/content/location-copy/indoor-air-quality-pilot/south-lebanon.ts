@@ -31,7 +31,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Three kinds of house in South Lebanon get real value from it. One has a family member with allergies or asthma, or a dog shedding on the carpet. Another is a newer build that feels close every time the windows are shut. The third has a lower floor near the river that still smells of the last high water. Skip the purchase if the filter is just choked with dust, since replacing it costs little. One airless bedroom usually only needs a portable unit, and mold fed by a dripping pipe stays until the pipe is fixed. Swapping dirty filters and running exhaust fans helps everyone in between.',
+        body: 'Three kinds of house in South Lebanon get real value from it. The first has a family member with allergies or asthma, or a dog shedding on the carpet, so the air keeps picking up something new. The second is a newer build that feels close every time the windows are shut, because a tight house holds on to whatever it makes. The third has a lower floor near the river that still smells of the last high water. Other problems in a house have cheaper answers. Skip the purchase if the filter is just choked with dust, since replacing it costs little. One airless bedroom usually only needs a portable unit, and mold fed by a dripping pipe stays until the pipe is fixed. For everyone in between, swapping dirty filters and running exhaust fans helps.',
       },
       {
         title: 'Humidity and Filtration for Homes in South Lebanon',
@@ -52,7 +52,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'How often does the HVAC filter need changing?',
-        a: 'Whenever it looks dirty. A house with pets or a system running hard through summer and winter clogs one sooner. Check it regularly by sliding it out; a grey, matted filter is due, and a clean one can stay.',
+        a: 'Whenever it looks dirty. A house with pets or a system running hard through summer and winter clogs one sooner, so check it regularly by sliding it out; a gray, matted filter is due, and a clean one can stay.',
       },
     ],
   },

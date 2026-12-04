@@ -40,7 +40,7 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians first find where the air and duct end. When fixing the fan you have is the smarter move, we do it. Otherwise the new one gets code wiring and an outdoor vent at a price fixed in advance.',
+      'Licensed electricians first find where the air and duct end, because that decides the job. When fixing the fan you have is the smarter move, we do it; otherwise the new one gets code wiring and an outdoor vent at a price fixed in advance.',
     sharedFaqs: [
       {
         q: 'What does a new bathroom fan cost in Fort Thomas?',

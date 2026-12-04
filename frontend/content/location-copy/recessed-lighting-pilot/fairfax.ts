@@ -8,7 +8,7 @@ export const fairfax: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will cutting plaster for recessed lights crack the ceiling in an older house in Fairfax?',
-      a: 'Not if the cut is done slowly and the lath is supported. We score the plaster first, back the opening so the keys behind it stay put, and look into the cavity for old wiring or joists before settling on positions. You approve the pencilled layout before any opening is made.',
+      a: 'Not if the cut is done slowly and the lath is supported. We score the plaster first, back the opening so the keys behind it stay put, and look into the cavity for old wiring or joists before settling on positions. You approve the penciled layout before any opening is made.',
     },
     {
       q: 'Can we put recessed lights in a basement in Lower Fairfax that has taken water before?',
@@ -16,7 +16,7 @@ export const fairfax: LocationServiceCopy = {
     },
     {
       q: 'Our landlord owns the house we rent in Fairfax. Who arranges recessed lighting?',
-      a: 'The owner does, because opening a ceiling is a change to their property. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep any electrical fixture they supplied safe and working. Lease questions sit between you and the owner; we only do the lighting. Bulbs you can still change.',
+      a: 'The owner does, because opening a ceiling is a change to their property. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep any electrical fixture they supplied safe and working. Lease questions sit between you and the owner, since we only do the lighting, though you can still change the bulbs yourself.',
     },
   ],
   overrides: {
@@ -39,7 +39,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Fairfax',
-        body: 'Swap the lone globe in an upstairs hall in Fairfax for a short run of LED downlights and the whole length lights up. Over kitchen counters, LED cans let you see the cutting board instead of your own shadow. A damp-rated trim belongs over the tub. A lower level finished into a den can be bright without fixtures dangling at head height. LEDs run for years between changes and draw less power than the incandescent bulbs they replace.',
+        body: 'Swap the lone globe in an upstairs hall in Fairfax for a short run of LED downlights and the whole length lights up. The same idea works room by room. Over kitchen counters, LED cans let you see the cutting board instead of your own shadow, and a damp-rated trim belongs over the tub. A lower level finished into a den can be bright without fixtures dangling at head height. In each of those spots, the LEDs run for years between changes and draw less power than the incandescent bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const fairfax: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of recessed lights for a house in Fairfax?',
-        a: 'Three things move it, how many cans the room takes, how hard the cavity above is to reach and how much new wire has to be fished. Once the layout is drawn you get one flat figure. A gutted ceiling costs less to work in than finished plaster, and qualifying homeowners can finance.',
+        a: 'Three things move it, namely how many cans the room takes, how hard the cavity above is to reach and how much new wire has to be fished. Because reach is one of them, a gutted ceiling costs less to work in than finished plaster. Once the layout is drawn you get one flat figure, and qualifying homeowners can finance.',
       },
       {
         q: 'Is a recessed light over the shower allowed in a bathroom in Fairfax?',

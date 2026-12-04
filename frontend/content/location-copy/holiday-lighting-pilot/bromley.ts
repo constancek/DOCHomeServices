@@ -31,11 +31,11 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Bromley',
-        body: 'A tall roof above a narrow side yard on a December morning is where family ladder work goes wrong, so our crew takes the climb. First comes a visit to the house, then a sketch and a fixed figure, and the install follows your approval. A single day covers most homes. Fasteners are matched to the gutter or trim they grip and stay tight until the takedown. Once ice coats a roof, work on it stops, and the first freeze tends to land around October 25, so an early booking is worth it. Our calendar fills from November.',
+        body: 'A tall roof above a narrow side yard on a December morning is where family ladder work goes wrong, so our crew takes the climb. First comes a visit to the house, then a sketch and a fixed figure, and the install follows your approval, with a single day covering most homes. Fasteners are matched to the gutter or trim they grip and stay tight until the takedown. Weather sets the schedule too, because once ice coats a roof, work on it stops, and the first freeze tends to land around October 25. Our calendar fills from November, so an early booking is worth it.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Bromley',
-        body: 'Houses this old often have one outside outlet or none, so the load is spread over more than one circuit, with GFCI on each exterior run. A missing or tired outlet can be put right during the same visit, priced first. Connectors are weather-rated. Unplug any strand with a split socket or a plug that runs warm. We look after the display through December and book the takedown with the install.',
+        body: 'Houses this old often have one outside outlet or none, so the load is spread over more than one circuit, with GFCI on each exterior run, and a missing or tired outlet can be put right during the same visit, priced first. The connectors we use are weather-rated, but on your own strands, unplug any with a split socket or a plug that runs warm. We look after the display through December and book the takedown with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Holiday Lighting',
@@ -44,11 +44,11 @@ export const bromley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much do holiday lights cost to have installed in Bromley?',
-        a: 'House size, the detail in the design and the materials decide it. A steep roof with wrapped porch posts comes in higher than a plain roofline. We look at the house in person and quote a flat price that you approve before anything is hung.',
+        a: 'The price comes down to house size, the detail in the design and the materials. A steep roof with wrapped porch posts comes in higher than a plain roofline, so we look at the house in person and quote a flat price that you approve before anything is hung.',
       },
       {
         q: 'When should holiday lights be booked in Bromley?',
-        a: 'Early, because the calendar fills from November and steep roofs are no place to stand once they ice. Most homes take a single day. The takedown after the holidays is booked in the same conversation as the install, so it is handled from the start.',
+        a: 'Early, because the calendar fills from November and steep roofs are no place to stand once they ice. Most homes take a single day to hang, and the takedown after the holidays is booked in the same conversation as the install, so it is handled from the start.',
       },
       {
         q: 'Why pay a crew to hang holiday lights in Bromley?',

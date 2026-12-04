@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'Most houses in West Price Hill were up by 1970, more than a third of them by 1939, and Census figures show half the homes are rented, including plenty of two-families. A 1950s kitchen was wired for a toaster and a percolator, so today’s counter runs off a strip, and the basement laundry may have no GFCI. Some older bedrooms still have outlets with no ground. We find the fault first, tell you if a tripped breaker was all it was, and price the work before starting.',
   emergencyParagraph:
-    'Phone us the same day in West Price Hill about a receptacle giving off heat or smoke, a sparking switch, a melted plug, or a jolt off an appliance. With dry hands and a dry floor, shut that circuit off. Fire or smoke means getting out, then 911. Weekend or weekday, a truck reaches most of these same day.',
+    'Phone us the same day in West Price Hill about a receptacle giving off heat or smoke, a sparking switch, a melted plug, or a jolt off an appliance. While you wait, and only with dry hands and a dry floor, shut that circuit off. If there is fire or smoke, get out first, then call 911. Weekend or weekday, a truck reaches most of these calls the same day.',
   commonIntro: 'In pre-war and 1950s houses in West Price Hill, two-families included, these four are the usual calls.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in West Price Hill',
-        body: 'Code wants GFCI protection at kitchen counters, in bathrooms, garages and basements, and outside, the spots where a person is likeliest to touch something wet and grounded at the same moment. The device compares the current that leaves with the current that returns. If some is missing, it may be traveling through someone, and the GFCI shuts off fast. It senses the leak, not the water. In West Price Hill, the usual gaps are the basement laundry, an untouched bathroom and the back porch outlet. A USB outlet on the kitchen counter spares the family a drawer full of charger blocks.',
+        body: 'Code wants GFCI protection at kitchen counters, in bathrooms, garages and basements, and outside, the spots where a person is likeliest to touch something wet and grounded at the same moment. The device compares the current that leaves with the current that returns, and if some is missing, it may be traveling through someone, so the GFCI shuts off fast. It senses the leak, not the water. In West Price Hill, the usual gaps are the basement laundry, an untouched bathroom and the back porch outlet, and those are the first places we look. A USB outlet on the kitchen counter is simply handy, sparing the family a drawer full of charger blocks.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in West Price Hill',
-        body: 'Before calling about a dead outlet in West Price Hill, go hunting for a tripped GFCI, likely in the bathroom, beside the laundry tub or on the back porch, and press its reset. Then head down to the breaker panel and look for a handle stuck in the middle. A switch by the doorway may run that outlet, so flip it. A smart switch or a USB face makes a room handier and repairs nothing. Once a receptacle or switch is warm, buzzing, scorched or sparking, or a breaker drops as soon as you reset it, stop resetting and ring us.',
+        body: 'Before calling about a dead outlet in West Price Hill, go hunting for a tripped GFCI, likely in the bathroom, beside the laundry tub or on the back porch, and press its reset. Then head down to the breaker panel and look for a handle stuck in the middle. A switch by the doorway may run that outlet, so flip it too. Swapping in a smart switch or a USB face won’t cure a dead outlet; those make a room handier and repair nothing. Once a receptacle or switch is warm, buzzing, scorched or sparking, or a breaker drops as soon as you reset it, stop resetting and ring us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in West Price Hill',

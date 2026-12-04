@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Just over half the houses in the East End were put up before 1940, Census figures show, and almost nothing was added between 1950 and 1979. The older ones can still run on screw-in fuses or a cramped early breaker box. Newer homes along Riverside Drive mostly call about a car charger or a basement being finished. Our first step is a look at the panel, its breakers and feed, and the meter base. Sometimes one breaker fixes it, and the price is agreed before anything comes apart.',
+    'Just over half the houses in the East End were put up before 1940, Census figures show, and almost nothing was added between 1950 and 1979. The older ones can still run on screw-in fuses or a cramped early breaker box, while newer homes along Riverside Drive mostly call about a car charger or a basement being finished. Whichever kind of house it is, our first step is a look at the panel, its breakers and feed, and the meter base. Sometimes one breaker fixes it, and either way the price is agreed before anything comes apart.',
   emergencyParagraph:
-    'If river water gets into the basement, keep clear of the panel. Burning smells, a hot or humming cover, sparks, or a breaker that won’t hold also mean call us now. Only switch a breaker off if it’s dry around it. With smoke or fire, get out and dial 911. We come the same day for most calls, weekends too.',
+    'If river water gets into the basement, keep clear of the panel. Burning smells, a hot or humming cover, sparks, or a breaker that won’t hold also mean call us now. Only switch a breaker off if it’s dry around it, and with smoke or fire, get out and dial 911. We come the same day for most calls, weekends too.',
   commonIntro:
     'Along Eastern Avenue and Riverside Drive, these are what usually bring us to a panel in the East End:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in the East End',
-        body: 'Our check, not the house’s age, settles this. Plenty of panels here only need one worn breaker swapped, a lug retightened or a single bad circuit fixed, and we’ll stop there. Fuses, a box with no slot left for the circuits you want, heat damage, or a make nobody stocks parts for will mean a new panel. You get both prices side by side. Before you ring us, push the tripped breaker fully off, then on, and see if it holds. Press reset on any GFCI outlets too, in the kitchen, bath, garage and outdoors, because one can kill power to others.',
+        body: 'Our check, not the house’s age, settles this. Plenty of panels here only need one worn breaker swapped, a lug retightened or a single bad circuit fixed, and we’ll stop there. Fuses, a box with no slot left for the circuits you want, heat damage, or a make nobody stocks parts for will mean a new panel, and where both routes are possible you get both prices side by side. Some outages are simpler still, so before you ring us, push the tripped breaker fully off, then on, and see if it holds. Press reset on any GFCI outlets too, in the kitchen, bath, garage and outdoors, because one can kill power to others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in the East End',
-        body: 'Capacity is worked out from the loads in this house, now and after the heat pump or charger you’re planning, rather than copied off the old label. On some river houses the meter base or the line from the street is worn as well, and that widens the job. Duke Energy Ohio’s crew handles the meter itself, and everything from the meter base inward is ours. IBI inspects electrical permits in the city, and we file for you.',
+        body: 'Capacity is worked out from the loads in this house, now and after the heat pump or charger you’re planning, rather than copied off the old label. On some river houses the meter base or the line from the street is worn as well, and that widens the job. The work splits at the meter: Duke Energy Ohio’s crew handles the meter itself, and everything from the meter base inward is ours. IBI inspects electrical permits in the city, and we file for you.',
       },
     ],
     whyTitle: 'Why Homeowners in the East End Choose Us for Electrical Panel Replacement',

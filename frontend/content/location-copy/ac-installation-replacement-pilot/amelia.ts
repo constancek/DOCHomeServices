@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia is mostly newer housing, with a median year built of 1995 in Census figures, so nearly every replacement goes onto an existing pad and ties into ducts already there. Electricity heats 60.8% of homes, which in practice means plenty of heat pumps that cool all summer and heat all winter. Apartment complexes and townhouse rows hold a good share of residents, and in those the property owner makes the call. Houses that never had central air need more planning. If a repair is enough, we say that up front.',
+    'Amelia is mostly newer housing, with a median year built of 1995 in Census figures, so nearly every replacement goes onto an existing pad and ties into ducts already there. Electricity heats 60.8% of homes, which in practice means plenty of heat pumps that cool all summer and heat all winter. Apartment complexes and townhouse rows hold a good share of residents, and in those the property owner makes the call. Houses that never had central air need more planning, since nothing is in place for the new system to tie into. If a repair is enough, we say that up front.',
   emergencyParagraph:
-    'Heat builds fast in an apartment or townhouse once cooling stops, and the area’s July normal high is 86F, per the National Weather Service. Infants, older family members and anyone medically fragile are hit hardest. Switch off at a burning odor or a breaker that won’t stay set. Most replacements land the same day if stock allows, weekends included.',
+    'Heat builds fast in an apartment or townhouse once cooling stops, and the area’s July normal high is 86F, per the National Weather Service. Infants, older family members and anyone medically fragile feel it hardest. Some failures carry their own danger, so switch the system off at a burning odor or a breaker that won’t stay set. Most replacements land the same day if stock allows, weekends included.',
   commonIntro:
     'Townhouses, apartments, manufactured homes and newer subdivisions all appear on our schedule in Amelia, and these signs lead most often to a new system:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Amelia, and When a Repair Will Do',
-        body: 'Base it on the system. A house here built after 2000 can still have a tired heat pump, and an older house may already have a recent one, so we check the nameplate before giving advice. A weak capacitor, a fried contactor or a pinhole at a flare fitting gets repaired, and we’ll make clear that’s enough. A compressor that won’t restart, a coil bleeding refrigerant, a third service call in a few summers, parts that are no longer sold, or bedrooms that stay hot after repairs justify replacing. Swapping in spring spares you a July scramble. Both prices are on one quote.',
+        body: 'Base it on the system. A house here built after 2000 can still have a tired heat pump, and an older house may already have a recent one, so we check the nameplate before giving advice. A weak capacitor, a fried contactor or a pinhole at a flare fitting gets repaired, and we’ll make clear that’s enough. Replacement is justified by a compressor that won’t restart, a coil bleeding refrigerant, a third service call in a few summers, parts that are no longer sold, or bedrooms that stay hot after repairs. If you’re heading that way, swapping in spring spares you a July scramble. Both prices are on one quote.',
       },
       {
         title: 'Choosing the Right New AC in Amelia',

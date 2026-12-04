@@ -37,7 +37,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Elsmere',
-        body: 'Older houses here merit scoping every couple of years, and any house here deserves a look before you buy it or after a second backup. Clay ordinarily lasts 50 to 60 years in the ground and cast iron 50 to 75 years, with plastic outliving both. Routine cleanouts strip grease, soap and grit off the walls and keep things draining.',
+        body: 'Older houses here merit scoping every couple of years, and any house here deserves a look before you buy it or after a second backup. The way pipe ages explains why, since clay ordinarily lasts 50 to 60 years in the ground and cast iron 50 to 75 years, with plastic outliving both, so an older lateral may be near the end of its run. Routine cleanouts in between strip grease, soap and grit off the walls and keep things draining.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Sewer Repair',

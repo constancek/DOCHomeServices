@@ -35,7 +35,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Deer Park',
-        body: 'Wiring from the 1940s often needs attention before it takes a new lantern or a garage feed. Every exterior run here gets direct-burial cable, splices packed in gel and GFCI protection, since NOAA normals show close to 100 freezing nights in a typical year. An added circuit goes in where the job demands it, and trenching or indoor switches get priced first. Inspection Bureau, Inc. handles electrical permits in Deer Park, and we pull ours.',
+        body: 'Wiring from the 1940s often needs attention before it takes a new lantern or a garage feed, and anything we add outside has to survive the weather. Every exterior run here gets direct-burial cable, splices packed in gel and GFCI protection, since NOAA normals show close to 100 freezing nights in a typical year. An added circuit goes in where the job demands it, and trenching or indoor switches get priced first. Inspection Bureau, Inc. handles electrical permits in Deer Park, and we pull ours.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Outdoor Lighting',

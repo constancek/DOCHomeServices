@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'In Mount Repose most inspections are for houses built in the 1960s and 1970s, which Census figures put at 40.4% of homes here. Wiring from that era is usually sound, but the panels were sized for fewer appliances, with only a circuit or two per room. Add a second freezer, a heat pump or an EV charger and those panels run short. Nearly every home is an owner-occupied single house. We test the whole system, note what’s tight or worn, and quote any work before it begins.',
+    'In Mount Repose, where nearly every home is an owner-occupied single house, most inspections are for houses built in the 1960s and 1970s, which Census figures put at 40.4% of homes here. Wiring from that era is usually sound, but the panels were sized for fewer appliances, with only a circuit or two per room, so adding a second freezer, a heat pump or an EV charger leaves them running short. We test the whole system, note what’s tight or worn, and quote any work before it begins.',
   commonIntro:
     'Mount Repose is mostly single homes from the 1960s onward, nearly all owner-occupied. The problems we find most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before booking, check the simple things. A dead bathroom or garage outlet usually means a GFCI tripped somewhere on that run; reset each one. One breaker that trips and then holds is not a warning sign, and a lamp outlet controlled by a wall switch can look dead when it isn’t. Book an inspection for flickering in several rooms, two-prong outlets left over from older work, cords stapled along baseboards, or a sale coming on a house that hasn’t had electrical work in decades. A newer Mount Repose house that passed the buyer’s inspection likely doesn’t need us.',
+        body: 'Before booking, check the simple things. A dead bathroom or garage outlet usually means a GFCI tripped somewhere on that run; reset each one. One breaker that trips and then holds is not a warning sign, and a lamp outlet controlled by a wall switch can look dead when it isn’t. Book an inspection for flickering in several rooms, two-prong outlets left over from older work, cords stapled along baseboards, or a sale coming on a house that hasn’t had electrical work in decades. A newer house in Mount Repose that passed the buyer’s inspection likely doesn’t need us.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Repose?',
@@ -52,7 +52,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'Must I hire you to fix what the report finds?',
-        a: 'No. The report belongs to you. Use it to get other quotes, to plan work over a few years, or to answer a buyer. If a buyer, lender or insurer asks for a written report, you’ll have one. We quote repairs only when you ask.',
+        a: 'No. The report belongs to you, and you can use it to get other quotes, to plan work over a few years, or to answer a buyer. If a buyer, lender or insurer asks for a written report, you’ll have one ready to hand over. We quote repairs only when you ask.',
       },
     ],
   },

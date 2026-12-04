@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Bethel rents more than it owns, by a small margin, and over a third of its units are in buildings with three or more apartments, per Census figures. That puts many charger decisions with landlords. Roughly half the houses predate 1960, and their panels tend to be crammed by now. Our first visit is a look inside that panel plus the math on what the house draws. If the Level 1 cord in your trunk is plenty, you’ll hear it, and the price comes before the drill does.',
+    'Bethel rents more than it owns, by a small margin, and over a third of its units are in buildings with three or more apartments, per Census figures, which puts many charger decisions with landlords. Roughly half the houses predate 1960, and their panels tend to be crammed by now, so room for a new circuit is the first question. Our first visit is a look inside that panel plus the math on what the house draws. If the Level 1 cord in your trunk is plenty, you’ll hear it, and the price comes before the drill does.',
   commonIntro:
     'In a village split nearly evenly between owners and tenants, the charger calls we take tend to look like this.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Bethel',
-        body: 'Speed is the obvious gain in Bethel. Level 2 refills a battery far quicker than a household outlet, which means more range banked per night and fewer hours with the car tethered. Paying at a public station usually costs more than plugging in at the house, and a lot of utilities discount overnight power, so call yours and ask. Nobody waits in line at home. Getting the breaker, conductor size and ground right keeps the wiring cool under a long charge. Landlords also gain an amenity that renters and future buyers increasingly ask for.',
+        body: 'Speed is the obvious gain in Bethel. Level 2 refills a battery far quicker than a household outlet, which means more range banked per night and fewer hours with the car tethered. Charging in your own driveway also saves money and waiting, since paying at a public station usually costs more than plugging in at the house, nobody waits in line at home, and a lot of utilities discount overnight power, so call yours and ask. Those long overnight sessions are also why the install details count: getting the breaker, conductor size and ground right keeps the wiring cool under a long charge. Landlords gain something too, an amenity that renters and future buyers increasingly ask for.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Bethel',
@@ -44,7 +44,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a home charger cost me in Bethel?',
-        a: 'Three things drive it, the charger model, the wire’s length from panel to parking spot, and any panel work, and we roll them into one flat figure after opening the panel. Financing is on offer. Nothing gets installed until you’ve said yes to that figure.',
+        a: 'Three things drive it, starting with the charger model, then the wire’s length from panel to parking spot, and finally any panel work. We roll them into one flat figure after opening the panel, and nothing gets installed until you’ve said yes to it. If you’d rather spread the cost, financing is on offer.',
       },
       {
         q: 'How many hours should I plan for a charger install in Bethel?',

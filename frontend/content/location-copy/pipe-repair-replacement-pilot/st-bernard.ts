@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Built up around the Ivorydale plant, St. Bernard has a working-town mix of houses, doubles and apartments. Census figures put the median home at 1955, with about a third built before 1940, and nearly one in five units is half of a two-family building, so a leak in one side of a double often shows on the other. Older houses may keep galvanized lines and iron drains. More than a third of households rent and report leaks to the owner. You get a written flat rate before we cut.',
+    'Built up around the Ivorydale plant, St. Bernard has a working-town mix of houses, doubles and apartments. Census figures put the median home at 1955, with about a third built before 1940, and nearly one in five units is half of a two-family building, so a leak in one side of a double often shows on the other. The older houses may keep galvanized lines and iron drains, and those are the first pipes we check. More than a third of households rent, and those tenants report leaks to the owner, who gets a written flat rate before we cut.',
   emergencyParagraph:
-    'When a pipe bursts, close the main first, because water will keep flowing into plaster and, in a double, through to the neighbor’s side. Mold that grows in soaked walls hits asthmatic residents hardest. With January lows near 23°F by NOAA normals, lines do freeze here, and we reach most bursts in St. Bernard that same day, weekends too.',
+    'When a pipe bursts, close the main first, because water will keep flowing into plaster and, in a double, through to the neighbor’s side. The longer walls stay soaked, the more room mold has to grow, and that hits asthmatic residents hardest. With January lows near 23°F by NOAA normals, lines do freeze here, and we reach most bursts in St. Bernard that same day, weekends too.',
   commonIntro:
     'Around the older houses, doubles and apartments of St. Bernard, pipe trouble tends to show up in these four forms.',
   localFaqs: [

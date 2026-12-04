@@ -27,7 +27,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Newtown',
-        body: 'A working garage is where LED shop fixtures earn their place. Over a saw or a vise they lay down bright, even light for a fraction of what tubes draw, give off almost no heat and run for years before anything needs replacing. Panel or utility lights handle the storage side. Unheated garages must also start cold, and NOAA lists the January normal low at CVG near 23°F, so only cold-rated units go up. We tend to recommend about 4000K. Each job steps from use and layout through the wiring check, placement, install and a closing test.',
+        body: 'A working garage is where LED shop fixtures earn their place. Over a saw or a vise they lay down bright, even light for a fraction of what tubes draw, give off almost no heat and run for years before anything needs replacing, while panel or utility lights handle the storage side. An unheated garage also asks the fixtures to start cold, and NOAA lists the January normal low at CVG near 23°F, so only cold-rated units go up. For color we tend to recommend about 4000K. Each job steps from use and layout through the wiring check, placement, install and a closing test.',
       },
       {
         title: 'Garage Lighting Layouts in Newtown',

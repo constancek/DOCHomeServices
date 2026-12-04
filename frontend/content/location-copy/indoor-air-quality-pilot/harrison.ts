@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison is mostly newer housing. Census figures put the median home at 1992, and roughly two in five went up in 2000 or later. Tight newer houses hold in stale air along with cooking and cleaning fumes, so ventilation is often the fix. About two thirds of homes heat with electricity, and winter air gets dry. After the August flood on the Whitewater, some basements need a moisture check too. We test first, price everything before work starts and tell you if a filter is enough.',
+    'Harrison is mostly newer housing. Census figures put the median home at 1992, and roughly two in five went up in 2000 or later. Tight newer houses hold in stale air along with cooking and cleaning fumes, so ventilation is often the fix. Heating adds a separate problem, because about two thirds of homes heat with electricity, and winter air gets dry. After the August flood on the Whitewater, some basements need a moisture check too. We test first, price everything before work starts and tell you if a filter is enough.',
   commonIntro:
     'From the older streets of Harrison to its newer subdivisions, these are the signs owners mention:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'Our house in Harrison is only a few years old. Why does the air feel stale?',
-      a: 'Newer houses are built tight to hold heat, which also traps cooking fumes, cleaning smells and shower moisture. Running kitchen and bath fans helps. If that isn’t enough, a ventilation improvement brings in fresh air on purpose, and we test first to see whether that is what your house needs.',
+      a: 'Newer houses are built tight to hold heat, which also traps cooking fumes, cleaning smells and shower moisture inside. Running kitchen and bath fans helps clear them. If that isn’t enough, a ventilation improvement brings in fresh air on purpose, and we test first to see whether that is what your house needs.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is a fair spend for a house with allergies or asthma, a basement that went musty after August, pets, or dust that’s back by midweek. Winter air dry enough to split your knuckles and stale air in a tight house belong on that list too. It is a waste on a filter that just needs replacing, so start there. A portable unit can look after one stuffy room. If water is still getting in somewhere and feeding mold, that leak is the first repair. Gas smells and carbon monoxide alarms are emergencies, never an appointment. Leave returns uncovered and run bath fans after showers.',
+        body: 'Equipment is a fair spend for a house with allergies or asthma, a basement that went musty after August, pets, or dust that’s back by midweek, and winter air dry enough to split your knuckles or stale air in a tight house belong on that list too. It is a waste when the real problem is a filter that just needs replacing, so start there, and a portable unit can look after one stuffy room. If water is still getting in somewhere and feeding mold, that leak is the first repair, ahead of any equipment. Gas smells and carbon monoxide alarms are emergencies, never an appointment. Day to day, leave returns uncovered and run bath fans after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Harrison',
@@ -40,7 +40,7 @@ export const harrison: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Harrison, plenty of owners have newer houses and want to know exactly why the air feels wrong. We test before we quote, our technicians are licensed, insured and background-checked, and we make it right or you don’t pay.',
+      'In Harrison, plenty of owners have newer houses and want to know exactly why the air feels wrong, so we test before we quote. Our technicians are licensed, insured and background-checked, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does indoor air quality equipment cost in Harrison?',
@@ -52,7 +52,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'How often should I swap the air filter in a newer house?',
-        a: 'Swap it once it looks dirty. Pets and long stretches of heating or cooling fill a filter faster, so check it more during winter and midsummer. A tight house recirculates the same air more, which makes a clean filter matter more.',
+        a: 'Swap it once it looks dirty. Pets and long stretches of heating or cooling fill a filter faster, so check it more often during winter and midsummer. A newer, tighter house recirculates the same air more, so a clean filter does more of the work there.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'In Withamsville, a new furnace usually goes one of two places: a hall closet in an apartment building or the basement of a house from the 1950s. Census figures show just over half of homes here are rented and electricity heats more of them than gas, so many closet systems are electric while basement units tend to burn gas and vent up an old flue. The price is settled before anything gets unhooked, and if a repair would carry your furnace through, we say that instead.',
   emergencyParagraph:
-    'Withamsville’s January low averages about 23F (National Weather Service). We usually replace a dead furnace, or one shut off for a cracked heat exchanger, the same day, weekends too, when it’s in stock. If you smell gas, leave without touching a switch and call the gas company. If the carbon monoxide alarm sounds, get newborns and elderly tenants out first.',
+    'Withamsville’s January low averages about 23F (National Weather Service), so a house without heat cools quickly. When the furnace is in stock, we usually replace a dead one, or one shut off for a cracked heat exchanger, the same day, weekends too. If you smell gas, leave without touching a switch and call the gas company, and if the carbon monoxide alarm sounds, get newborns and elderly tenants out first.',
   commonIntro:
     'Around Withamsville, replacement calls split between apartment closets off Ohio Pike and basements under older houses. This is what usually shows up:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Withamsville',
-        body: 'Getting the size right means working out the heat your apartment or house loses on a cold Cincinnati night; the number on the old cabinet is often a guess, and an oversized furnace short-cycles, leaving one room toasty and the next one cool. Closet systems that ran on electricity stay electric. Basement units on gas stay on gas once the piping passes our check. We also look at the flue or the outside-wall vent route and how the ducts are holding up. Our crew carries the old unit out, and we file the county permit.',
+        body: 'Getting the size right means working out the heat your apartment or house loses on a cold Cincinnati night. The number on the old cabinet is often a guess, and an oversized furnace short-cycles, leaving one room toasty and the next one cool. The fuel usually follows what’s already there: closet systems that ran on electricity stay electric, and basement units on gas stay on gas once the piping passes our check. Before the new unit goes in, we also look at the flue or the outside-wall vent route and how the ducts are holding up. On install day our crew carries the old unit out, and we file the county permit.',
       },
       {
         title: 'Financing a New Furnace in Withamsville',
-        body: 'Paying for a new furnace in Withamsville over time is an option. Credit gets an instant decision, and clearing the loan early costs no penalty. The flat-rate figure is signed off by you before a single wire is disconnected, which means a furnace that quits mid-freeze can be replaced now and paid off later. Owners of apartment buildings along the Ohio Pike corridor with several tired furnaces can finance them together.',
+        body: 'Paying for a new furnace in Withamsville over time is an option, with an instant credit decision and no penalty for clearing the loan early. You sign off on the flat-rate figure before a single wire is disconnected, so a furnace that quits mid-freeze can be replaced now and paid off later. Owners of apartment buildings along the Ohio Pike corridor with several tired furnaces can finance them together rather than one at a time.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Withamsville Choose Us for Furnace Installation',
     whyParagraph:
-      'Closets in apartment blocks and 1950s basements across Union Township are familiar work for us. Each technician is licensed and insured and cleared a background check and drug test. Family owned since 1993, with no overtime fee on weekends.',
+      'Closets in apartment blocks and 1950s basements across Union Township are familiar work for us. Each technician is licensed and insured and cleared a background check and drug test, and the company has been family owned since 1993, with no overtime fee on weekends.',
     sharedFaqs: [
       {
         q: 'What will replacing my furnace cost in Withamsville?',

@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'Reading’s radiator homes are the older ones. Census figures put 23.5% of the city’s houses at 1939 or earlier, and the median home was built in 1956, after forced air had taken over most new building. So a boiler call here usually means one of those pre-war houses or a small apartment building on a central boiler. Pressure loss, a seized pump and cold upstairs rooms are the regular faults, and we name the cause and quote it before work.',
   emergencyParagraph:
-    'January nights in Reading drop to about 23F on average (NOAA normals, CVG station), so a house without heat is a real problem for an infant, an elderly parent or someone sick. Let the boiler sit dead through a hard freeze and the radiator piping can be damaged. Most no-heat calls get a technician that day, weekends too.',
+    'January nights in Reading drop to about 23F on average (NOAA normals, CVG station), so a house without heat is a real problem for an infant, an elderly parent or someone sick. The house is at risk too, since a boiler left dead through a hard freeze can let the radiator piping be damaged. Most no-heat calls get a technician that day, weekends too.',
   commonIntro:
     'Reading boiler calls come from pre-war houses and rental buildings. The usual problems:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Reading?',
-        body: 'Decide on the boiler itself; its plate lists the year it was installed, which may be decades after the house. If it doesn’t leak, a failed circulator, zone valve, igniter or expansion tank gets fixed and you move on. When water weeps from a section, the vessel or the heat exchanger, or we’re back every heating season, you get a replacement quote next to the repair quote, with financing if you want it. Book the annual tune-up in early fall; it takes 60 to 90 minutes and covers pressure, expansion tank, leak checks, safety controls, burner, flue and radiator bleeding. Reading landlords with rental buildings gain the most.',
+        body: 'Decide on the boiler itself; its plate lists the year it was installed, which may be decades after the house. If it doesn’t leak, a failed circulator, zone valve, igniter or expansion tank gets fixed and you move on. A leak or repeat visits change the picture. When water weeps from a section, the vessel or the heat exchanger, or we’re back every heating season, you get a replacement quote next to the repair quote, with financing if you want it. To keep a sound boiler that way, book the annual tune-up in early fall; it takes 60 to 90 minutes and covers pressure, expansion tank, leak checks, safety controls, burner, flue and radiator bleeding. Reading landlords with rental buildings gain the most.',
       },
     ],
     whyTitle: 'Why Reading Homeowners and Landlords Call Us',
     whyParagraph:
-      'Plenty of Reading homes are rented, so we work for owners and landlords alike. Every technician is licensed, insured, background-checked and drug-tested, and nobody starts work before you approve the price.',
+      'Plenty of homes in Reading are rented, so we work for owners and landlords alike. Whoever books us gets a technician who is licensed, insured, background-checked and drug-tested, and nobody starts work before you approve the price.',
     sharedFaqs: [
       {
         q: 'How much is boiler repair in Reading?',

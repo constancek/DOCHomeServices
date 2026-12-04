@@ -40,15 +40,15 @@ export const newport: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Book AC Maintenance With Us',
     whyParagraph:
-      'Attic air handlers, condensers boxed in by brick, and older houses split into rentals are ordinary spring work for us. Our technicians hold licenses and insurance, each employee clears background and drug screening, and prices get your okay first.',
+      'Attic air handlers, condensers boxed in by brick, and older houses split into rentals are ordinary spring work for us. Whoever arrives holds licenses and insurance, each employee clears background and drug screening, and prices get your okay before the work starts.',
     sharedFaqs: [
       {
         q: 'How is an AC tune-up priced in Newport?',
-        a: 'A flat rate, named before anything is opened. The figure depends on the type of system and the climb to reach it, and an attic air handler at the top of a narrow stair costs more than a basement unit. Worn parts we find are priced separately, and you decide on each.',
+        a: 'We price an AC tune-up in Newport at a flat rate, and we name it before anything is opened. The figure depends on the type of system and the climb to reach it, so an attic air handler at the top of a narrow stair costs more than a basement unit a few steps from the door. Worn parts we find along the way are priced separately, and you decide on each one before we replace it.',
       },
       {
         q: 'When is the best time to book AC maintenance?',
-        a: 'Spring is the time, once each year, before the first stretch of hot weather and while booking is quick. Because a heat pump also heats the house, it comes back for a fall visit. Landlords tend to group every unit into one week to keep their records simple.',
+        a: 'Spring is the time, once each year, before the first stretch of hot weather and while booking is quick. A heat pump also heats the house, so it comes back for a fall visit to get it ready for winter. Landlords tend to group every unit into one week to keep their records simple.',
       },
       {
         q: 'Is there anything I can safely do to the AC between visits?',

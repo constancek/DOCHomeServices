@@ -29,15 +29,15 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Wyoming',
-        body: 'An old house doesn’t automatically need a new mast. When the pipe stands straight and the metal is sound, one fix often does it: a strap re-anchored, fresh sealant at the weatherhead or new flashing where the roof seal has given up. A pipe that’s bent, rusted through or wrecked in a storm comes down and a new one goes up, and entrance cable with a cracked or chalky jacket, common on the older houses of Wyoming, is always renewed. We check the panel and meter socket before planning. Where the house wiring is as old as the mast, home rewiring deserves a talk.',
+        body: 'An old house doesn’t automatically need a new mast. When the pipe stands straight and the metal is sound, one fix often does it: a strap re-anchored, fresh sealant at the weatherhead or new flashing where the roof seal has given up. A pipe that’s bent, rusted through or wrecked in a storm comes down and a new one goes up, and entrance cable with a cracked or chalky jacket, common on the older houses of Wyoming, is always renewed. We check the panel and meter socket before planning, since the new parts have to suit them, and where the house wiring turns out to be as old as the mast, home rewiring deserves a talk too.',
       },
       {
         title: 'Storm Damage to Service Masts in Wyoming',
-        body: 'Storm work fills more of our mast calendar than anything else. A branch on the service drop tugs at your mast, while the pole, sunk to carry that load, holds. Hard wind works on the same joints more slowly. Real trouble begins once the bend cracks the roof flashing or loosens the hook the drop hangs from, because rain then gets inside and the utility leaves the power off. Your own homeowner’s insurer, not the utility, handles damage on your side. Afterward, glance up from the driveway to see that the mast stands plumb, the weatherhead hugs the siding and the meter box lies flat.',
+        body: 'Storm work fills more of our mast calendar than anything else. A branch on the service drop tugs at your mast, while the pole, sunk to carry that load, holds, and hard wind works on the same joints more slowly. Real trouble begins once the bend cracks the roof flashing or loosens the hook the drop hangs from, because rain then gets inside and the utility leaves the power off. Since the damage is on your side of that hook, your own homeowner’s insurer handles it, not the utility. Afterward, glance up from the driveway to see that the mast stands plumb, the weatherhead hugs the siding and the meter box lies flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Wyoming',
-        body: 'Duke Energy Ohio is responsible for its wire from the pole to the attachment point on your house, and for the meter. Everything below that, from mast and weatherhead to riser, entrance cable and meter box, is the homeowner’s. Service is shut off, we finish the repair in a single day as a rule, the inspector passes it, and then it’s switched back on. Our permit filing happens at booking.',
+        body: 'Duke Energy Ohio is responsible for its wire from the pole to the attachment point on your house, and for the meter. Everything below that, from mast and weatherhead to riser, entrance cable and meter box, is the homeowner’s, and that is the part we repair. We file the permit when you book, so on the day itself the service is shut off, we finish the repair in a single day as a rule, the inspector passes it, and then it’s switched back on.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does service mast repair cost in Wyoming?',
-        a: 'Once we’ve inspected the entrance, you get a single flat figure. Resealing or a strap is a modest job beside a full new mast, and the amount of cable and flashing to renew, with the permit, sets the rest. Roof-through masts on older houses usually mean more flashing. Qualifying homeowners can finance.',
+        a: 'Once we’ve inspected the entrance, you get a single flat figure. Resealing or a strap is a modest job beside a full new mast, and the amount of cable and flashing to renew, along with the permit, sets the rest. Older houses often have masts that pass through the roof, which usually means more flashing work. Qualifying homeowners can finance whatever the figure comes to.',
       },
       {
         q: 'How long will my house in Wyoming be without power?',

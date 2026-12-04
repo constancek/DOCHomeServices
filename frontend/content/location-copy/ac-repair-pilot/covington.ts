@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington cooling is mostly retrofitted, and that drives the repair. Census figures put 44.0% of homes at 1939 or earlier, so the ducts and line sets were squeezed in later and the top floors fall behind first. Nearly half of households rent, so the landlord usually signs off. Gas furnaces with a coil on top are the usual setup, though heat pumps are common too. We trace the fault, then quote it before anyone picks up a tool.',
+    'Cooling in Covington is mostly retrofitted, and that drives the repair. Census figures put 44.0% of homes at 1939 or earlier, so the ducts and line sets were squeezed in later and the top floors fall behind first. Gas furnaces with a coil on top are the usual setup, though heat pumps are common too. Nearly half of households rent, so the landlord usually signs off on the work, and in every case we trace the fault, then quote it before anyone picks up a tool.',
   emergencyParagraph:
     'A dead AC hits hardest in Covington’s larger apartment buildings, where heat collects on the upper floors, and in the top rooms of older rowhouses. CVG weather records put the yearly average at 22 days of 90 degrees and up. Central air and heat pump repairs here usually happen on the day you call, Saturdays and Sundays included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Look at two things first: the filter and the breaker. A filter packed with dust can ice over the coil, and a breaker that tripped once and stays on after a reset may be fine. Renters should go to the landlord first, because in Covington repair decisions normally sit with the owner. Call for a visit if the breaker keeps tripping, an attic unit drips through the ceiling, or the compressor hums with the outdoor fan standing still. The technician tests the indoor and outdoor sides, explains the cause, gives you a flat-rate price to approve, and runs the AC afterward.',
+        body: 'Look at two things first, the filter and the breaker. A filter packed with dust can ice over the coil, and a breaker that tripped once and stays on after a reset may be fine. Renters should go to the landlord before anything else, because in Covington repair decisions normally sit with the owner. Past those checks, call for a visit if the breaker keeps tripping, an attic unit drips through the ceiling, or the compressor hums with the outdoor fan standing still, since each of those points to a fault inside the system. The technician tests the indoor and outdoor sides, explains the cause, gives you a flat-rate price to approve, and runs the AC afterward to confirm it’s cooling.',
       },
       {
         title: 'Repair or Replace AC in a Pre-1940 Home in Covington?',
-        body: 'Base the decision on the equipment, not the house. A Covington rowhouse from the 1800s can have a condenser installed a few summers ago, and that one deserves a repair when its fan motor or capacitor goes. A system past its twelfth year with a failed compressor usually doesn’t. Replacing it needs a county permit, and in the city’s historic overlay zones any exterior change requires a Certificate of Appropriateness, so we talk to the Historic Preservation Office before outdoor equipment moves. Short of replacement, watch your Duke Energy Kentucky bill: a refrigerant leak or a dirty, matted outdoor coil adds compressor hours, and the bill climbs first.',
+        body: 'Base the decision on the equipment, not the house. A rowhouse in Covington from the 1800s can have a condenser installed a few summers ago, and that one deserves a repair when its fan motor or capacitor goes, while a system past its twelfth year with a failed compressor usually doesn’t. Replacing it needs a county permit, and in the city’s historic overlay zones any exterior change requires a Certificate of Appropriateness, so we talk to the Historic Preservation Office before outdoor equipment moves. Short of replacement, watch your Duke Energy Kentucky bill: a refrigerant leak or a dirty, matted outdoor coil adds compressor hours, and the bill climbs before anything else shows.',
       },
     ],
     whyTitle: 'Why Covington Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older AC in Covington?',
-        a: 'Most of the time, yes, provided the unit is under roughly a dozen years old and just one component failed. Most Covington houses are older than central air, but the air conditioner in them is often far newer. If an older unit’s compressor has died, we quote repair and replacement next to each other.',
+        a: 'Most of the time, yes, provided the unit is under roughly a dozen years old and just one component failed. Most houses in Covington are older than central air, but the air conditioner in them is often far newer, so judge the unit rather than the house. If an older unit’s compressor has died, we quote repair and replacement next to each other.',
       },
       {
         q: 'Why is the AC in my Covington home blowing warm air?',

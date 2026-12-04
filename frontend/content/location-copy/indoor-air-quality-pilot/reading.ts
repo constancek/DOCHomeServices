@@ -31,7 +31,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend the money when the basement never loses its wet-cardboard smell, when a family member wheezes or sneezes at home far more than at work, or when furniture wears a coat of dust two days after cleaning. A dog or cat in the house and winter air that crackles with static are fair reasons as well. Don’t spend it on a filter so caked that air can’t pass, since a new one may settle things. A portable unit can handle a single stuffy room. Water still seeping through a foundation crack needs fixing before any dehumidifier makes sense. Change dirty filters and run kitchen and bath fans between visits.',
+        body: 'Spend the money when the basement never loses its wet-cardboard smell, when a family member wheezes or sneezes at home far more than at work, or when furniture wears a coat of dust two days after cleaning. A dog or cat in the house and winter air that crackles with static are fair reasons as well. Don’t spend it on a filter so caked that air can’t pass, since a new one may settle things, and a portable unit can handle a single stuffy room. Water still seeping through a foundation crack needs fixing before any dehumidifier makes sense. Whatever goes in, it keeps working best if you change dirty filters and run kitchen and bath fans between visits.',
       },
       {
         title: 'Humidity and Filtration for Homes in Reading',
@@ -52,7 +52,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'How often does the furnace filter need changing?',
-        a: 'Whenever it looks dirty. Pull it out and check it; a grey, clogged filter is due. A house with pets, a damp basement or a furnace and AC that run hard through the year will need them sooner. If filters keep clogging quickly, that’s a sign worth testing.',
+        a: 'Change it whenever it looks dirty, which you can tell by pulling it out: a gray, clogged filter is due. A house with pets, a damp basement or a furnace and AC that run hard through the year will need them sooner. If filters keep clogging quickly even so, that’s a sign worth testing for.',
       },
     ],
   },

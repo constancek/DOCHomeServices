@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was platted in 1868 as a railroad suburb and joined Cincinnati in 1912, and its plumbing reflects both eras. Census figures date the median home to 1949, so original cast-iron stacks and galvanized supply lines still turn up, alongside apartment buildings where one leaking unit drips into another. Nearly two households in three rent. This page is for owners and landlords, and for tenants, who should report leaks to management. The owner approves a written price before we cut.',
+    'Hartwell was platted in 1868 as a railroad suburb and joined Cincinnati in 1912, and its plumbing reflects both eras. Census figures date the median home to 1949, so original cast-iron stacks and galvanized supply lines still turn up, alongside apartment buildings where one leaking unit drips into another. Nearly two households in three rent, so this page is for owners and landlords, and for tenants, who should report leaks to management. Whoever books us, the owner approves a written price before we cut.',
   emergencyParagraph:
-    'A split supply pipe sends water through walls and floors, and in an apartment building down into the homes below, until the main is shut. If water is coming through your ceiling, alert management right away. The mold that follows bothers people with asthma most. Our plumbers usually reach a burst pipe in Hartwell within the day, weekends included.',
+    'A split supply pipe sends water through walls and floors, and in an apartment building down into the homes below, until the main is shut. If water is coming through your ceiling, alert management right away so the supply can be closed. The harm continues after the water stops, since the mold that follows bothers people with asthma most. Our plumbers usually reach a burst pipe in Hartwell within the day, weekends included.',
   commonIntro:
     'From the older houses to the bigger apartment buildings in Hartwell, failing pipe usually shows itself in one of these ways.',
   localFaqs: [

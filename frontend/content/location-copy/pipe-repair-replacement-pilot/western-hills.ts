@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'In Western Hills, pipe repair usually means a postwar house, built while galvanized water pipe was still standard and iron carried most of the waste. The name stretches over parts of Cincinnati, Cheviot and Green Township, and Census figures for its two ZIP codes put the typical house near 1960, with half or more of homes owner-occupied. Some houses predate the war, and some buildings hold apartments. We run the leak down and agree a written flat figure with you before a wall is opened.',
+    'In Western Hills, pipe repair usually means a postwar house, built while galvanized water pipe was still standard and iron carried most of the waste. The name stretches over parts of Cincinnati, Cheviot and Green Township, and Census figures for its two ZIP codes put the typical house near 1960, with half or more of homes owner-occupied, though some houses predate the war and some buildings hold apartments, so the pipe behind one wall can differ from the next. Whatever we find, we run the leak down and agree a written flat figure with you before a wall is opened.',
   emergencyParagraph:
-    'After a line bursts, water keeps pouring into framing, flooring and the lower level until the main stop is closed. If things stay soggy, mold can follow, and people with asthma suffer most. Exterior walls are where pipes freeze first once a hard cold spell arrives. Throughout Western Hills, we reach most ruptures the same day, Saturdays and Sundays too.',
+    'After a line bursts, water keeps pouring into framing, flooring and the lower level until the main stop is closed, and if things stay soggy, mold can follow, which people with asthma suffer from most. Once a hard cold spell arrives, the pipes in exterior walls are the first to freeze. Throughout Western Hills, we reach most ruptures the same day, Saturdays and Sundays too.',
   commonIntro:
     'In Western Hills, postwar houses generally betray a failing pipe in one of these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Western Hills',
-        body: 'Most pipe failures here trace back to postwar materials running out of road. Galvanized supply scales inward and begins seeping at its threads, while old iron drains rust from within or crack. Roots can find a way into an aging drain line. Stops and unions wear down after decades of service, and a line along an exterior wall can freeze in January, when lows at CVG average about 23°F by NOAA normals. Caustic openers make every one of these worse. Since each cause needs a different repair, we confirm it first.',
+        body: 'Most pipe failures here trace back to postwar materials running out of road. Galvanized supply scales inward and begins seeping at its threads, while old iron drains rust from within or crack, giving roots a way into an aging drain line. Stops and unions wear down after decades of service, and a line along an exterior wall can freeze in January, when lows at CVG average about 23°F by NOAA normals. Caustic openers make every one of these worse. Since each cause needs a different repair, we confirm it first.',
       },
       {
         title: 'Pipe Repair or Replacement in Western Hills',

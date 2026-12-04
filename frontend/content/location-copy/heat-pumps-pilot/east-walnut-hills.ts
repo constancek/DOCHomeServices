@@ -29,11 +29,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'You can rule out the simple causes yourself. A thermostat left on cool or off will not heat, so move it to heat. A clogged filter starves the system; put in a new one. Two breakers matter, the condenser’s and the air handler’s, and a tripped one just needs flipping back. Clear snow and leaf piles from around the condenser. In defrost the unit may steam, wear a light frost and rest its fan for a few minutes, all of which is fine. Heat back? No visit needed. Ice that will not clear, emergency heat that stays on or grinding outside need us to inspect, quote and test.',
+        body: 'You can rule out the simple causes yourself before booking. A thermostat left on cool or off will not heat, so move it to heat, and a clogged filter starves the system, so put in a new one. Two breakers matter, the condenser’s and the air handler’s, and a tripped one just needs flipping back. Outside, clear snow and leaf piles from around the condenser. Defrost can look worrying too: the unit may steam, wear a light frost and rest its fan for a few minutes, all of which is fine. If heat comes back after those checks, no visit is needed. Ice that will not clear, emergency heat that stays on or grinding outside need us to inspect, quote and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in East Walnut Hills?',
-        body: 'The heat pump’s own age is what counts. About half the homes here predate 1940, yet the outdoor unit beside a 1910 house may be only a few winters old, and a worn fan motor or defrost board on that unit gets repaired. Compressor failure and refrigerant loss are where money gets serious, so on an aging system you see a replacement quote next to the repair quote. Your Duke Energy statement gives early warning when it rises sharply in a mild month. Replacing equipment at a city address takes a City of Cincinnati mechanical permit; we file it. Financing is available.',
+        body: 'The heat pump’s own age is what counts. About half the homes here predate 1940, yet the outdoor unit beside a 1910 house may be only a few winters old, and a worn fan motor or defrost board on that unit gets repaired. Compressor failure and refrigerant loss are where money gets serious, so on an aging system you see a replacement quote next to the repair quote. Your Duke Energy statement gives early warning when it rises sharply in a mild month. If replacement wins, equipment at a city address takes a City of Cincinnati mechanical permit, which we file, and financing is available for the new system.',
       },
     ],
     whyTitle: 'Why East Walnut Hills Homeowners and Condo Owners Call Us',
@@ -50,7 +50,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why does my East Walnut Hills heat pump blow cool air in winter?',
-        a: 'A heat pump puts out warmth that is softer than a gas furnace’s, so a tepid register is no cause for worry. Cold air with the outside unit frozen over or stopped is a fault. In an East Walnut Hills dual fuel house, cold air during a hard frost can mean the furnace never kicked in.',
+        a: 'A heat pump puts out warmth that is softer than a gas furnace’s, so a tepid register is no cause for worry. Cold air with the outside unit frozen over or stopped is a fault. In a dual fuel house in East Walnut Hills, cold air during a hard frost can also mean the furnace never kicked in when the heat pump should have handed off to it.',
       },
     ],
   },

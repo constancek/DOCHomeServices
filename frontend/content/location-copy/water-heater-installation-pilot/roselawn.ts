@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Roselawn is largely 1960s and 1970s housing, and much of it is rented: Census figures put 64.2% of homes in the rental column and 30.7% in three- and four-unit buildings. That means a lot of water heaters in apartment closets and small-building basements, often one tank per unit, plus single-family basements on the side streets off Reading Road. Those are usually straightforward swaps. When a pilot has simply gone out or the breaker tripped, you don’t need a new tank. We quote a flat price first.',
+    'Roselawn is largely 1960s and 1970s housing, and much of it is rented: Census figures put 64.2% of homes in the rental column and 30.7% in three- and four-unit buildings. That means a lot of water heaters in apartment closets and small-building basements, often one tank per unit, plus single-family basements on the side streets off Reading Road. Those are usually straightforward swaps, though not every cold tap calls for one: when a pilot has simply gone out or the breaker tripped, you don’t need a new tank. We quote a flat price first.',
   emergencyParagraph:
-    'Tank leaking: shut the cold supply above it, then the gas valve or breaker feeding it. If the closet or basement smells of gas, get out without touching a switch or relighting, and call Duke Energy from the sidewalk. Carbon monoxide alarm: out first, everyone. Same-day replacement on most calls, weekends included, matters with babies, older relatives or anyone ill.',
+    'If the tank is leaking, shut the cold supply above it, then the gas valve or breaker feeding it. If the closet or basement smells of gas, get out without touching a switch or relighting, and call Duke Energy from the sidewalk; if the carbon monoxide alarm sounds, everyone goes out first. With babies, older relatives or anyone ill in the house, speed matters, and most calls get same-day replacement, weekends included.',
   commonIntro:
     'Across Roselawn, from closet heaters in small buildings to basement tanks in houses, these are the signs it’s time for a new one:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Roselawn',
-        body: 'A new heater suits the way housing in Roselawn is built. In a closet unit, a sound tank is the best protection against a leak soaking the floor or the apartment below. In a basement, it ends the slow drip that rusts everything near it. Either way you get faster recovery between showers, a temperature that doesn’t swing, and new shutoff and relief valves with fresh connections and venting. Sized for today’s household, it stops the second shower going cold. For landlords, that also means fewer calls from tenants.',
+        body: 'A new heater suits the way housing in Roselawn is built. In a closet unit, a sound tank is the best protection against a leak soaking the floor or the apartment below. In a basement, it ends the slow drip that rusts everything near it. Either way you get faster recovery between showers, a temperature that doesn’t swing, and new shutoff and relief valves with fresh connections and venting. Because it is sized for today’s household, the second shower stops going cold, which for landlords also means fewer calls from tenants.',
       },
       {
         title: 'Choosing the Right New Water Heater in Roselawn',
@@ -37,7 +37,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Roselawn',
-        body: 'There’s financing for a new water heater in Roselawn, with credit decided while we’re still there and no fee for paying it down early. Because you approve the flat-rate figure before the old tank comes out, a dead heater gets replaced now, not after payday. Landlords swapping heaters across several units in one building can bundle them into a single plan. Ask when we quote.',
+        body: 'There’s financing for a new water heater in Roselawn, with credit decided while we’re still there and no fee for paying it down early. Because you approve the flat-rate figure before the old tank comes out, a dead heater gets replaced now, not after payday. Landlords swapping heaters across several units in one building can bundle them into a single plan, so ask about it when we quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Water Heater Installation',

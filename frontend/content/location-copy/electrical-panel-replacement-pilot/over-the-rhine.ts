@@ -4,13 +4,13 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'Seven in ten homes in Over-the-Rhine were built in 1939 or earlier, Census figures show, and most sit in buildings with several units. That means a row of panels in one basement, some added unit by unit over decades and a few still on fuses. Rehabbed apartments with electric heat lean hard on whatever capacity is left. We start by checking each panel, its breakers, the wiring feeding them and the meter base. If a breaker swap solves it, we say so. Replacement is priced before any power is cut.',
   emergencyParagraph:
-    'Ring us that day if one smells scorched, runs hot, crackles, sparks, or keeps throwing the same breaker. Don’t touch a panel that’s wet from a leak upstairs. Move a breaker only with dry hands on a cool box. If smoke appears, get the building out and call 911. Same day on most calls, weekends included.',
+    'Ring us that day if a panel smells scorched, runs hot, crackles, sparks, or keeps throwing the same breaker. Don’t touch a panel that’s wet from a leak upstairs, and move a breaker only with dry hands on a cool box. If smoke appears, get the building out and call 911. We reach most panel calls the same day, weekends included.',
   commonIntro:
     'In the old tenement buildings and newer infill of Over-the-Rhine, owners and managers usually report these first:',
   localFaqs: [
     {
       q: 'I rent an apartment in Over-the-Rhine and the breakers keep tripping. Can I book you?',
-      a: 'Send the problem to your landlord or manager in writing, and they set up the visit. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of electrical fixtures an owner supplies on that owner. We replace panels, not leases. In a managed building, every request runs through the management office.',
+      a: 'Send the problem to your landlord or manager in writing, and they set up the visit. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of electrical fixtures an owner supplies on that owner, so tripping breakers in your apartment are theirs to fix. We replace panels, not leases, and in a managed building every request runs through the management office.',
     },
     {
       q: 'Does the historic district affect a panel replacement in Over-the-Rhine?',
@@ -33,11 +33,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Over-the-Rhine',
-        body: 'A building from the 1800s may have a panel from last decade, so we read the panel, not the cornerstone. If a lone breaker has died, a terminal has loosened and cooked, or one circuit is faulty, it’s a repair and the box stays. If we find fuses, a panel already full when a rehab needs more circuits, browned or scorched parts, or an orphan model with no parts, the owner gets a replacement quote alongside the repair one. Tenants can try two things. Snap the tripped breaker firmly off and on, then press reset on any GFCI near a sink.',
+        body: 'A building from the 1800s may have a panel from last decade, so we read the panel, not the cornerstone. If a lone breaker has died, a terminal has loosened and cooked, or one circuit is faulty, it’s a repair and the box stays. If we find fuses, a panel already full when a rehab needs more circuits, browned or scorched parts, or an orphan model with no parts, the owner gets a replacement quote alongside the repair one. Before anyone calls, tenants can try two things: snap the tripped breaker firmly off and on, then press reset on any GFCI near a sink.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Over-the-Rhine',
-        body: 'We size each unit’s panel from its own appliance list and the owner’s plans, perhaps a heat pump or splitting a floor in two, never from the old label. Worn meter bases and service lines can enlarge the job. Duke Energy Ohio owns them and handles the shutoff. Inspection Bureau, Inc. (IBI) inspects electrical permits for the city, and we pull ours.',
+        body: 'We size each unit’s panel from its own appliance list and the owner’s plans, perhaps a heat pump or splitting a floor in two, never from the old label. Worn meter bases and service lines can enlarge the job, and because Duke Energy Ohio owns them, the utility handles the shutoff. Inspection Bureau, Inc. (IBI) inspects electrical permits for the city, and we pull ours.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Over-the-Rhine Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'What tells an owner in Over-the-Rhine that a panel is failing?',
-        a: 'Repeat trips, lights flickering or dimming when heat or appliances cycle, a burning smell, fuses still in use, or heating and cooling equipment that seems underpowered. In apartments with electric heat, winter trips are often the first warning. A check tells us which panels need replacing.',
+        a: 'The usual signs are repeat trips, lights flickering or dimming when heat or appliances cycle, a burning smell, fuses still in use, or heating and cooling equipment that seems underpowered. In apartments with electric heat, winter trips are often the first warning, since that is when the panel carries the most load. A check tells us which panels need replacing.',
       },
       {
         q: 'Can building maintenance staff replace a panel in Over-the-Rhine?',

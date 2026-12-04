@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'In Wetherington, homes date from the early 1990s onward, with a median year built of 1998 in Census figures, so replacing a furnace is usually a like-for-like change in a basement or utility room where the venting already exists. Gas is the main fuel at 69.7%, and nearly every home is owner-occupied. Before we quote, the gas line, flue and ducts get a look. If your furnace just needs a part, that is what we’ll recommend, and the price is set before work.',
+    'In Wetherington, homes date from the early 1990s onward, with a median year built of 1998 in Census figures, so replacing a furnace is usually a like-for-like change in a basement or utility room where the venting already exists. Gas is the main fuel at 69.7%, and nearly every home is owner-occupied, so most of these swaps are gas for gas with the owner making the decision. Before we quote, the gas line, flue and ducts get a look to confirm they suit the new unit. If your furnace just needs a part, that is what we’ll recommend, and the price is set before work.',
   emergencyParagraph:
-    'In Wetherington, a January night near 23F (NOAA) chills an unheated house fast enough to endanger infants, older parents or anyone ill. If you smell gas, leave without going near a switch and call the gas company outside. A carbon monoxide alarm means nobody stays in. Most replacements happen the same day, weekends too, if the furnace is on hand.',
+    'In Wetherington, a January night near 23F (NOAA) chills an unheated house fast enough to endanger infants, older parents or anyone ill. A gas smell still overrides the cold, so leave without going near a switch and call the gas company from outside, and a carbon monoxide alarm means nobody stays in either. When the furnace is on hand, most replacements happen the same day, weekends too.',
   commonIntro:
     'In two-story homes and condos across Wetherington, these are the signs that a new furnace is worth pricing:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Wetherington',
-        body: 'We figure the house’s heat loss over a Cincinnati winter, finished basement and bonus room included, and size from that, not the old unit’s label. An oversized furnace starts and stops all day and leaves the second floor uneven. Gas homes, which are most homes here, stay on gas; electric stays electric. A high-efficiency gas furnace exhausts through plastic pipe in an outside wall and needs somewhere to drain condensate. The gas line, vent run and ducts get checked, we handle the permit, and the old furnace leaves with us. Ask about a heat pump with gas backup if you’re curious.',
+        body: 'We figure the house’s heat loss over a Cincinnati winter, finished basement and bonus room included, and size the furnace from that rather than the old unit’s label, because an oversized furnace starts and stops all day and leaves the second floor uneven. The fuel usually stays put, since gas homes, which are most homes here, stay on gas, and electric stays electric. A high-efficiency gas furnace exhausts through plastic pipe in an outside wall and needs somewhere to drain condensate, so the gas line, vent run and ducts all get checked before it goes in. We handle the permit, the old furnace leaves with us, and if you’re curious about a heat pump with gas backup, ask and we’ll go over it.',
       },
       {
         title: 'Financing a New Furnace in Wetherington',
-        body: 'Financing is offered on new furnaces in Wetherington. Credit decisions come instantly once approved, and you can pay the balance off early with no penalty at all. Because you approve the flat-rate price before work begins, a furnace that fails in midwinter can be replaced right away instead of waiting on the household budget. The figure you approve is the figure you finance.',
+        body: 'Financing is offered on new furnaces in Wetherington, with credit decisions that come instantly once approved and no penalty at all for paying the balance off early. Because you approve the flat-rate price before work begins, a furnace that fails in midwinter can be replaced right away instead of waiting on the household budget. The figure you approve is the figure you finance.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Furnace Installation',

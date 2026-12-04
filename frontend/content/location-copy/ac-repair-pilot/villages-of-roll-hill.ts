@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'AC repair at the Villages of Roll Hill starts with property management, because the neighborhood is essentially one apartment complex. It went up in the 1960s as Fay Apartments and was renovated from 2010 to 2012, so any cooling equipment from that rebuild is now well into its teens. Census figures show 86.4% of homes in the area are rented. Tenants report a fault to the leasing office, which decides who works on it. When the owner or manager sends us, we price the repair before any work.',
   emergencyParagraph:
-    'Most Villages of Roll Hill residents are under 18, so a dead AC here usually means a hot apartment full of children. The area averages about 21 days a year at 90 degrees or more, per the National Weather Service. Tell management at once who lives there. Most repairs happen the day we’re sent, weekends included.',
+    'Most residents of the Villages of Roll Hill are under 18, so a dead AC here usually means a hot apartment full of children, and the area averages about 21 days a year at 90 degrees or more, per the National Weather Service. When the cooling quits, tell management at once who lives there so the call gets the right priority. Most repairs happen the day we’re sent, weekends included.',
   commonIntro:
     'Homes here are townhouse rows and garden apartments from the 1960s, renovated about 14 years ago. These are the AC faults that housing of this type tends to develop:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace AC at the Villages of Roll Hill?',
-        body: 'That decision belongs to the owner, but the logic is the same as anywhere. Start with the date on the outdoor unit. If the equipment went in during the 2010 to 2012 renovation, it is now around 14 to 16 years old, past the point where a failed compressor is worth fixing. A younger unit with a bad capacitor or fan motor should be repaired. Replacing an air conditioner here needs a mechanical permit from the City of Cincinnati Department of Buildings & Inspections. Tenants who pay their own Duke Energy Ohio bill should report weak cooling early, since a system low on refrigerant runs longer for the same result.',
+        body: 'That decision belongs to the owner, but the logic is the same as anywhere. Start with the date on the outdoor unit. If the equipment went in during the 2010 to 2012 renovation, it is now around 14 to 16 years old, past the point where a failed compressor is worth fixing, while a younger unit with a bad capacitor or fan motor should be repaired. When it does come to replacing an air conditioner here, the job needs a mechanical permit from the City of Cincinnati Department of Buildings & Inspections. Until then, tenants who pay their own Duke Energy Ohio bill should report weak cooling early, since a system low on refrigerant runs longer for the same result.',
       },
     ],
     whyTitle: 'How We Handle AC Repair for Villages of Roll Hill Managers',
@@ -46,11 +46,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Should the Villages of Roll Hill repair or replace an older AC?',
-        a: 'That’s the owner’s call. Repair a unit that is still fairly young and lost one part. Replace an older one whose compressor is gone. Buildings of one design tend to share faults, so when we find a problem in one townhouse, it’s worth checking the matching units next door before the next hot spell.',
+        a: 'That’s the owner’s call, and the unit’s age and the failed part usually settle it. Repair a unit that is still fairly young and lost one part, and replace an older one whose compressor is gone. Buildings of one design tend to share faults, so when we find a problem in one townhouse, it’s worth checking the matching units next door before the next hot spell.',
       },
       {
         q: 'Why is my Villages of Roll Hill apartment AC blowing warm air?',
-        a: 'Check the thermostat mode and your unit’s breaker. Many homes here heat with electricity, and a heat pump stuck in heating mode blows warm air in summer. A worn capacitor or leaking refrigerant can also do it. Leave the panels closed and report it to management, who can send us.',
+        a: 'A few things can cause it, so check the thermostat mode and your unit’s breaker first. Many homes here heat with electricity, and a heat pump stuck in heating mode blows warm air in summer; a worn capacitor or leaking refrigerant can do the same. Past those two checks, leave the panels closed and report it to management, who can send us.',
       },
     ],
   },

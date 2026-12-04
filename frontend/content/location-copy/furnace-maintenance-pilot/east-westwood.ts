@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in East Westwood. Who books the furnace maintenance?',
-      a: 'Your landlord or property manager; the furnace is theirs. Inside Cincinnati, if tenants can’t set their own heat, the unit must get to 70F once the outdoors has stayed below 60F for a full day. We service furnaces, not leases. A burning smell or a loud blower is worth reporting to the landlord in writing.',
+      a: 'Your landlord or property manager, because the furnace is theirs. Inside Cincinnati, if tenants can’t set their own heat, the unit must get to 70F once the outdoors has stayed below 60F for a full day. We service furnaces, not leases, so the booking comes from them. In the meantime, a burning smell or a loud blower is worth reporting to the landlord in writing.',
     },
     {
       q: 'I own a single house in East Westwood. Is a tune-up worth it on an electric furnace?',
@@ -27,11 +27,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in East Westwood',
-        body: 'With most heat here electric and most units in apartment buildings, the usual visit is a closet furnace with little room to work, and we lay a drop cloth in the hallway. A dirty filter is replaced. The blower wheel gets cleaned and the motor checked, since a choked blower is what cooks electric elements. We meter each element, watch the sequencers stage on, look over the wiring for heat damage and test the high-limit. Gas furnaces add flame rod, igniter, pressure switch, burners, heat exchanger and flue. Every unit then heats through one whole call from the thermostat. Repairs are priced first, never done without a yes.',
+        body: 'With most heat here electric and most units in apartment buildings, the usual visit is a closet furnace with little room to work, so we lay a drop cloth in the hallway before starting. A dirty filter is replaced first. The blower wheel gets cleaned and the motor checked, since a choked blower is what cooks electric elements. Next we meter each element, watch the sequencers stage on, look over the wiring for heat damage and test the high-limit. Gas furnaces add flame rod, igniter, pressure switch, burners, heat exchanger and flue to that list. Every unit then heats through one whole call from the thermostat, and any repair is priced first, never done without a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord, a round across every unit in one visit is where maintenance pays off, especially in a building just bought or one where no service dates exist. Single-house owners benefit for the same reasons, plus any change: a hot-dust smell tenants keep mentioning, a new rattle or squeal, a furnace starting and stopping too often. It’s not worth it on a furnace tuned inside the last year that runs right. One that won’t heat needs Furnace Repair. If a cracked heat exchanger is already known, keep the money toward a new furnace. Heat pumps and boilers have their own services. Change filters between visits.',
+        body: 'For a landlord, a round across every unit in one visit is where maintenance pays off, especially in a building just bought or one where no service dates exist. Single-house owners benefit for the same reasons, plus whenever something changes: a hot-dust smell tenants keep mentioning, a new rattle or squeal, a furnace starting and stopping too often. It’s not worth it on a furnace tuned inside the last year that runs right. A furnace that won’t heat needs Furnace Repair instead, and if a cracked heat exchanger is already known, keep the money toward a new furnace. Heat pumps and boilers have their own services. Between visits, change the filters.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in East Westwood',
@@ -40,11 +40,11 @@ export const eastWestwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in East Westwood Book Furnace Maintenance With Us',
     whyParagraph:
-      'Electric closet furnaces in apartment buildings, and a few basement furnaces in older houses, fill our maintenance schedule in East Westwood. Technicians are licensed, insured and background-checked, and owners approve a flat price first.',
+      'Electric closet furnaces in apartment buildings, and a few basement furnaces in older houses, fill our maintenance schedule in East Westwood, and the technicians servicing them are licensed, insured and background-checked. Owners approve a flat price before any work.',
     sharedFaqs: [
       {
         q: 'How do you price furnace maintenance in East Westwood?',
-        a: 'Every furnace in the building gets its own flat price, and the whole set lands on one quote before work starts. Closet space and fuel decide the number. Any repair we find is listed separately with its cost, and the owner says yes or no to each. No overtime charge on Saturdays.',
+        a: 'Every furnace in the building gets its own flat price, and the whole set lands on one quote before work starts. Closet space and fuel decide each number. Any repair we find is listed separately with its cost, and the owner says yes or no to each one. Booking a weekend costs nothing extra either, since there’s no overtime charge on Saturdays.',
       },
       {
         q: 'How often should rental furnaces in East Westwood be serviced?',

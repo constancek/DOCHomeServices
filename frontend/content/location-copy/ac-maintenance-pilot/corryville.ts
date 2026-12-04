@@ -35,7 +35,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Corryville',
-        body: 'Electric heat outnumbers gas in Corryville, 57.5% of homes to 38.0%, which makes heat pumps likely in a lot of the newer buildings. Because those run through winter as well, they come up twice a year, with the fall trip spent on the reversing valve and defrost board. Plain central air sitting beside a gas furnace only needs the spring round. Ductless heads, where a building has them, get their filters rinsed.',
+        body: 'Electric heat outnumbers gas in Corryville, 57.5% of homes to 38.0%, which makes heat pumps likely in a lot of the newer buildings. Because those run through winter as well, they come up twice a year, with the fall trip spent on the reversing valve and defrost board. Plain central air sitting beside a gas furnace only needs the spring round. Where a building has ductless heads, their filters get rinsed as part of the same visit.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Corryville Book AC Maintenance With Us',

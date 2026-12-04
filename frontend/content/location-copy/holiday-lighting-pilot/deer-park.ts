@@ -31,11 +31,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Deer Park',
-        body: 'Working from ladders against a frosty roof is the hazardous piece, and our crew does that piece. A walk-through comes first, to study the eave, the trees and the power. Next you approve a drawn plan and its price, and only then do we hang anything. A typical house here finishes within one working day. Every fastener grips well enough to ride out ice and gusts without bending gutters. Climbing turns unsafe once shingles ice over, so try to reserve a date in early fall, since November openings go quickly and late callers often wait.',
+        body: 'Working from ladders against a frosty roof is the hazardous piece, and our crew does that piece. A walk-through comes first, to study the eave, the trees and the power. Next you approve a drawn plan and its price, and only then do we hang anything. A typical house here finishes within one working day, and every fastener grips well enough to ride out ice and gusts without bending gutters. Timing counts as much as the hardware, because climbing turns unsafe once shingles ice over. Try to reserve a date in early fall, since November openings go quickly and late callers often wait.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Deer Park',
-        body: 'Load gets divided between separate circuits, so the display won’t trip a breaker that also feeds your kitchen, and each outside run sits behind GFCI protection. Plugs and splices are rated for a winter with close to 100 nights at or below freezing, per NOAA. When lights quit, look at the breaker and push the GFCI reset. Midseason fixes are ours, and January removal is set at booking.',
+        body: 'Load gets divided between separate circuits, so the display won’t trip a breaker that also feeds your kitchen, and each outside run sits behind GFCI protection. Plugs and splices are rated for a winter with close to 100 nights at or below freezing, per NOAA. If lights quit anyway, look at the breaker and push the GFCI reset, and if that doesn’t bring them back, midseason fixes are ours. January removal is set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Holiday Lighting',

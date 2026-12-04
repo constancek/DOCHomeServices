@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'Around Montgomery, much of our patio lighting happens on screened porches and back decks bolted onto 1970s houses. Census figures put the middle home at 1976, with more built in that decade than any other, and nearly every one is a detached house with its owner inside. The porches tend to have a lone ceiling globe and the decks one floodlamp, with no receptacle by the wicker. A solid roof overhead settles the rating. We size up the porch or deck and quote the wiring before any grass is cut.',
+    'Around Montgomery, much of our patio lighting happens on screened porches and back decks bolted onto 1970s houses. Census figures put the middle home at 1976, with more built in that decade than any other, and nearly every one is a detached house with its owner inside. The porches tend to have a lone ceiling globe and the decks one floodlamp, with no receptacle by the wicker. What fixtures can go up depends on cover, and a solid roof overhead settles the rating. We size up the porch or deck and quote the wiring before any grass is cut.',
   commonIntro:
     'Screened porches, cedar decks and brick patios behind houses in Montgomery tend to call for one of these four upgrades.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Montgomery',
-        body: 'Screened porches here take slim recessed cans, sconces and ceiling fixtures listed for damp spots, since the roof keeps rain off. An open cedar deck needs wet-listed lamps, and a strip beneath each rail plus lights set into the stair risers suit the raised decks common behind these houses. For a café strand over a brick patio, we hook the bulbs to a tensioned catenary wire so the cord never bears its own weight. A low beam on a mature oak or a hosta bed gives the yard depth after sundown. If a patio receptacle stops, reset its GFCI, flip the breaker and check for one cracked socket.',
+        body: 'Screened porches here take slim recessed cans, sconces and ceiling fixtures listed for damp spots, since the roof keeps rain off. An open cedar deck needs wet-listed lamps, and a strip beneath each rail plus lights set into the stair risers suit the raised decks common behind these houses. For a café strand over a brick patio, we hook the bulbs to a tensioned catenary wire so the cord never bears its own weight. A low beam on a mature oak or a hosta bed gives the yard depth after sundown. If a patio receptacle ever stops working, reset its GFCI, flip the breaker and check for one cracked socket before calling.',
       },
       {
         title: 'Patio Lighting Layouts in Montgomery',
@@ -35,12 +35,12 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Montgomery',
-        body: 'With no receptacle near the chairs, a new circuit can run through a covered porch ceiling, along a soffit or beneath a narrow cut of turf, and you see that price before any work. A switch indoors can control it. GFCI protects every added circuit, and splices sit in weather-sealed boxes rather than tape, with the January low near 23°F, per NOAA. We pull the permit where one is needed.',
+        body: 'With no receptacle near the chairs, a new circuit can run through a covered porch ceiling, along a soffit or beneath a narrow cut of turf, and you see that price before any work, with a switch indoors to control it if you want one. Outdoor wiring has to stand up to weather, with the January low near 23°F, per NOAA, so GFCI protects every added circuit and splices sit in weather-sealed boxes rather than tape. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians plan the porch, deck and patio as one, around how your family uses each. GFCI protects every added circuit, each lamp is listed for where it sits, and you agree to the quote before work begins.',
+      'Licensed electricians plan the porch, deck and patio as one project, laid out around how your family uses each space. Every added circuit gets GFCI protection, each lamp is listed for the spot where it sits, and you agree to the quote before work begins.',
     sharedFaqs: [
       {
         q: 'How do you price porch and patio lighting in Montgomery?',

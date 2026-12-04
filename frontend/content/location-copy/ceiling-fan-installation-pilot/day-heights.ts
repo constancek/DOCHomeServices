@@ -31,16 +31,16 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Day Heights',
-        body: 'An owner in Day Heights can clear up a good share of fan gripes alone. Go blade by blade with a screwdriver, then the bracket. Clip the weight from the balancing packet on one blade at a time until the wobble quiets, and stick it there. Swap the remote’s battery, click the chain to a real speed, check the switch by the door, and try the reversing slider above the blades. Bring us in for the shallow light-only box, any new cable or switch, a vaulted ceiling, or a fan that hums, smells hot or flickers other lights. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'An owner in Day Heights can clear up a good share of fan gripes alone. For a wobble, go blade by blade with a screwdriver, then the bracket, and if it persists, clip the weight from the balancing packet on one blade at a time until the wobble quiets, and stick it there. For a fan that won’t behave, swap the remote’s battery, click the chain to a real speed, check the switch by the door, and try the reversing slider above the blades. Bring us in for the shallow light-only box, any new cable or switch, a vaulted ceiling, or a fan that hums, smells hot or flickers other lights. We also do Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Day Heights',
-        body: 'A 1960s house loses warmth through its older windows, and what it keeps floats up to the ceiling. Run the fan clockwise on its slowest setting in winter and it folds that warm air back down the walls. The room feels more even and the furnace works a bit less, which counts in the houses here that still burn heating oil. A well-mounted fan is safe either way.',
+        body: 'A 1960s house loses warmth through its older windows, and what it keeps floats up to the ceiling. Run the fan clockwise on its slowest setting in winter and it folds that warm air back down the walls. The room feels more even and the furnace works a bit less, which counts in the houses here that still burn heating oil. Because the fan runs in both seasons, mounting matters, and a well-mounted fan is safe either way.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Ceiling Fans',
     whyParagraph:
-      'We check the box before anything goes up, since a fan outweighs a light and never sits still. If balancing is the fix, you’ll hear it. Each fan is anchored and wired to code, price agreed first.',
+      'We check the box before anything goes up, since a fan outweighs a light and never sits still. If your existing fan only needs balancing, you’ll hear that from us. Each fan we hang is anchored and wired to code, at a price agreed before the work starts.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan for a house in Day Heights?',

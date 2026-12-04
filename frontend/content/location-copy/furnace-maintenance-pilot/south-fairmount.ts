@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Most of South Fairmount is old housing. Census figures put 72.6% of homes at 1939 or earlier, so the typical tune-up is on a replacement furnace in a basement, vented through a far older chimney. The flue path and heat exchanger get the closest inspection. Gas is the main fuel. There are also larger apartment buildings, where closet units or a central system are management’s to book. The price comes first, and if nothing needs doing, we’ll say so.',
+    'Most of South Fairmount is old housing. Census figures put 72.6% of homes at 1939 or earlier, so the typical tune-up is on a replacement furnace in a basement, vented through a far older chimney, and gas is the main fuel. That pairing of new furnace and old chimney is why the flue path and heat exchanger get the closest inspection. The larger apartment buildings are different, with closet units or a central system that management books. The price comes first, and if nothing needs doing, we’ll say so.',
   commonIntro:
     'Owners in South Fairmount tend to call for a fall check after noticing one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In South Fairmount, start with when to skip it: a furnace that had a service last year and still runs right doesn’t need us. It helps on a basement unit nobody has records for, a house you just bought, a landlord prepping several houses, or a furnace that’s started to rattle, squeal, cycle in short bursts or give off a scorched smell that lingers. If it has stopped heating, book Furnace Repair. A heat exchanger we’ve found cracked means putting the money toward a new furnace. Heat pumps and boilers have their own services. Between visits, keep a clean filter in and registers clear. A yearly visit is plenty.',
+        body: 'In South Fairmount, start with when to skip it: a furnace that had a service last year and still runs right doesn’t need us. A tune-up helps on a basement unit nobody has records for, a house you just bought, a landlord prepping several houses, or a furnace that’s started to rattle, squeal, cycle in short bursts or give off a scorched smell that lingers. Some situations call for a different booking. If it has stopped heating, book Furnace Repair, and if we find a cracked heat exchanger, the money is better put toward a new furnace. Heat pumps and boilers have their own services. Between visits, keep a clean filter in and registers clear, and a yearly visit is plenty.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in South Fairmount',
-        body: 'With gas heating 63.1% of homes in South Fairmount, most visits focus on ignition, burner flame, the flame sensor, the valve connection, the heat exchanger and the flue. Electric heat accounts for 25.5%, and that share includes heat pumps and baseboard heaters, not just electric furnaces. When it is an electric furnace, we test the elements, sequencers and wiring and check airflow. We confirm the type at the start.',
+        body: 'With gas heating 63.1% of homes in South Fairmount, most visits focus on ignition, burner flame, the flame sensor, the valve connection, the heat exchanger and the flue. Electric heat accounts for 25.5%, though that share includes heat pumps and baseboard heaters, not just electric furnaces, so we confirm what you have at the start. When it is an electric furnace, we test the elements, sequencers and wiring and check airflow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the price for furnace maintenance in South Fairmount?',
-        a: 'It’s a flat rate given before work. Fuel type, how easy the furnace is to reach and whatever we find decide it. Repairs we turn up are priced separately and only done on your yes. No overtime fees on weekends.',
+        a: 'It’s a flat rate given before work, set by the fuel type, how easy the furnace is to reach and whatever we find. Repairs we turn up are priced separately and only done on your yes, and weekend visits carry no overtime fees.',
       },
       {
         q: 'How often should an old furnace in South Fairmount be serviced?',

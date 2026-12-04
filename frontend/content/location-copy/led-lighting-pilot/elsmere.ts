@@ -27,7 +27,7 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Elsmere',
-        body: 'LED is short for light-emitting diode. Current crossing a small semiconductor makes the light, without the hot filament an old bulb wasted its energy on, so an LED lamp draws far less electricity and keeps going much longer. In a garage shop the payoff is even, bright light across the bench. In a living room it is steady light and fewer trips to the store for bulbs. If one light goes out, test a new bulb and look at the switch and breaker first. For a real upgrade, we walk the room with you, pick fixtures and places for them, plan the connections, install, test the light and confirm code.',
+        body: 'LED is short for light-emitting diode. Current crossing a small semiconductor makes the light, without the hot filament an old bulb wasted its energy on, so an LED lamp draws far less electricity and keeps going much longer. What that buys you depends on the room: in a garage shop it is even, bright light across the bench, and in a living room it is steady light and fewer trips to the store for bulbs. If one light goes out, test a new bulb and look at the switch and breaker before blaming the fixture. For a real upgrade, we walk the room with you, pick fixtures and places for them, plan the connections, install, test the light and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Elsmere',
@@ -35,7 +35,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Elsmere',
-        body: 'Living rooms and bedrooms feel most like home in a warm 2700K. A kitchen wants clear, bright light, and a high-CRI lamp over the counter keeps a plate of dinner from looking grey. The garage or shop is the place for cool light, 4000K and up, which would look harsh by the sofa. Dimmers earn their keep in rooms you sit in after dark.',
+        body: 'Living rooms and bedrooms feel most like home in a warm 2700K. A kitchen wants clear, bright light, and a high-CRI lamp over the counter keeps a plate of dinner from looking gray. The garage or shop is the place for cool light, 4000K and up, which would look harsh by the sofa. Dimmers earn their keep in rooms you sit in after dark, where one brightness rarely suits the whole evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature should go in each room in Elsmere?',
-        a: 'Warm 2700K in living rooms and bedrooms, a crisper and brighter tone at kitchen and bathroom counters, and cool light in the garage or shop. Over the kitchen counter, look for high-CRI lamps so food and paint colors read true.',
+        a: 'Use warm 2700K in living rooms and bedrooms, a crisper and brighter tone at kitchen and bathroom counters, and cool light in the garage or shop. Over the kitchen counter, look for high-CRI lamps so food and paint colors read true.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Evendale',
-        body: 'Houses in this village tend toward open, connected rooms that one fixture can’t carry, so we map light across the whole floor plan. The kitchen gets concentrated light at the counters and island, typically from recessed cans. A great room gets a calm overall wash paired with accent light on a fireplace, artwork or built-ins. Bedrooms and baths receive fixtures that match the finishes of the house. A lower level or garage gets uniform coverage without gloomy pockets. Should a light stop, check the bulb, the wall switch and the breaker before anything else.',
+        body: 'Houses in this village tend toward open, connected rooms that one fixture can’t carry, so we map light across the whole floor plan, room by room. The kitchen gets concentrated light at the counters and island, typically from recessed cans, while a great room gets a calm overall wash paired with accent light on a fireplace, artwork or built-ins. Bedrooms and baths receive fixtures that match the finishes of the house, and a lower level or garage gets uniform coverage without gloomy pockets. Should a light stop, check the bulb, the wall switch and the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Evendale',
-        body: 'A newer house still gets its ceiling boxes opened before you buy. An older box without a grounding conductor limits what can safely hang there, and a wall box without a neutral keeps a lot of smart switches from powering on. Both have fixes, and both are far easier handled before the order is placed. Our electricians observe how each room is used, plan the runs, mount the fixtures and test them. Any room that needs its own circuit or newer cable gets the scope and the cost explained first. Splices meet current code, and the figure is set before work begins.',
+        body: 'A newer house still gets its ceiling boxes opened before you buy fixtures. An older box without a grounding conductor limits what can safely hang there, and a wall box without a neutral keeps a lot of smart switches from powering on. Both have fixes, and both are far easier handled before the order is placed. With the boxes known, our electricians observe how each room is used, plan the runs, mount the fixtures and test them. Any room that needs its own circuit or newer cable gets the scope and the cost explained first. Splices meet current code, and the figure is set before work begins.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Evendale',
-        body: 'LED fixtures consume less electricity than incandescent bulbs and keep shining far longer, which suits a kitchen, a great room or a lower level used most evenings. Contractor-grade fixtures from when the house was new may still take inefficient bulbs. Upgrading to LED reduces what those rooms draw and spares you dragging out the tall ladder to reach a foyer chandelier.',
+        body: 'LED fixtures consume less electricity than incandescent bulbs and keep shining far longer, which suits a kitchen, a great room or a lower level used most evenings. In many houses, the contractor-grade fixtures from when the house was new still take those inefficient bulbs, so upgrading to LED reduces what those rooms draw and spares you dragging out the tall ladder to reach a foyer chandelier.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Indoor Lighting',

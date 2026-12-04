@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Sedamsville, strung along the river flats below Price Hill, is old housing throughout. By Census counts, close to three quarters of its homes date to 1939 or before, worker cottages included, and those cottages went up in the age of cast-iron stacks and threaded galvanized supply that rusts shut from within. Roughly two thirds of households rent here, so landlords and owners book us, while tenants pass leaks along to whoever collects the rent. We find the failing length and set a written flat price before any plaster comes down.',
   emergencyParagraph:
-    'Old supply pipe in Sedamsville usually splits at a rusted thread, and water runs into lath and floorboards until the main stop is closed. Wet walls can grow mold, which asthmatic lungs notice first. NOAA normals put the January low near 23°F, cold enough for exterior-wall pipe. Our plumbers reach most burst pipes the same day, weekends as well.',
+    'Old supply pipe in Sedamsville usually splits at a rusted thread, and water runs into lath and floorboards until the main stop is closed. Those wet walls can grow mold, which asthmatic lungs notice first. Winter raises the odds, since NOAA normals put the January low near 23°F, cold enough for exterior-wall pipe. Our plumbers reach most burst pipes the same day, weekends as well.',
   commonIntro:
     'In the worker cottages and two-family houses of Sedamsville, failing pipe tends to give these signals.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Sedamsville',
-        body: 'Repairs make sense in Sedamsville when the trouble is isolated. A leaking union, one rusted coupling or a short cracked length of drain can be cut out and tied into the sound pipe either side. When galvanized is rusted through in several spots, or a stack is split down its length, the run gets replaced. A full repipe is the honest answer only when failures are everywhere, which in houses this old does happen. Trenchless options apply where the layout allows. Prices come in writing first, and we pull the permit where code requires one.',
+        body: 'Repairs make sense in Sedamsville when the trouble is isolated. A leaking union, one rusted coupling or a short cracked length of drain can be cut out and tied into the sound pipe either side. When galvanized is rusted through in several spots, or a stack is split down its length, the run gets replaced. A full repipe is the honest answer only when failures are everywhere, which in houses this old does happen. Where the layout allows, trenchless options are on the table as well. Whichever route fits, prices come in writing first, and we pull the permit where code requires one.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Sedamsville',

@@ -29,11 +29,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Check these before anyone drives out. The remote should have live batteries and show the snowflake for cooling, the sun for heat or the droplet for dry, since a fan icon alone just stirs the room. Its breaker should be on, and so should the pull-out shutoff by the condenser. The mesh screens under the lid of the head should be washed in the sink and air-dried. After an outage, leave the breaker off a little while before flipping it back. If the room cools again, keep your money. A leaking head, iced copper, a light that keeps blinking or a still outdoor fan means we should come.',
+        body: 'Check these before anyone drives out. The remote should have live batteries and show the snowflake for cooling, the sun for heat or the droplet for dry, since a fan icon alone just stirs the room. Its breaker should be on, and so should the pull-out shutoff by the condenser. The mesh screens under the lid of the head can be washed in the sink and air-dried, and after an outage it helps to leave the breaker off a little while before flipping it back. If the room cools again, keep your money. A leaking head, iced copper, a light that keeps blinking or a still outdoor fan means the fault is past those checks and we should come.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Bethel',
-        body: 'Price the unit, not the building around it. Mini-splits in the older houses of Bethel tend to be far newer than the plaster, and fan motors, sensors, a condensate line clogged with algae, a flare nut weeping oil at the head and a filthy indoor coil are ordinary repairs. When the compressor won’t start, the coil itself leaks, the board is out of production or the same unit has failed again and again, you get a second quote for a new system. Add a multi-zone system near the end of its run that loses one head to that list. The decision stays yours.',
+        body: 'Price the unit, not the building around it. Mini-splits in the older houses of Bethel tend to be far newer than the plaster, and fan motors, sensors, a condensate line clogged with algae, a flare nut weeping oil at the head and a filthy indoor coil are ordinary repairs. A second quote for a new system comes in when the compressor won’t start, the coil itself leaks, the board is out of production or the same unit has failed again and again, and also when a multi-zone system near the end of its run loses one head. With both quotes in front of you, the decision stays yours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Mini-Split Repair',

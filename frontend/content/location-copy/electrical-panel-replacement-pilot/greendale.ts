@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'In Greendale, panel work mostly means houses from the middle of the last century. Census figures put the median at 1958, with more than half built before 1960, and the oldest few still keep fuses by the basement stairs. Those boxes predate central air and electric dryers. Nearly nine in ten homes are owner-occupied. We check the box, the breakers, the feeders and the meter socket first, quote a fix if that’s all it takes, and settle the price before anything comes down.',
+    'In Greendale, panel work mostly means houses from the middle of the last century. Census figures put the median at 1958, with more than half built before 1960, and the oldest few still keep fuses by the basement stairs. Those boxes predate central air and electric dryers. Nearly nine in ten homes are owner-occupied, so the person living with the panel usually makes the call. We check the box, the breakers, the feeders and the meter socket first, quote a fix if that’s all it takes, and settle the price before anything comes down.',
   emergencyParagraph:
-    'Ring us if your panel smells scorched or has a hot cover, a hum, soot, sparks or a reset breaker that drops again. Water anywhere on the cabinet means hands off. Touch a switch only while standing somewhere dry. With smoke in the house, leave before you call 911. We reach most callers that day, Saturdays and Sundays included.',
+    'Ring us if your panel smells scorched or has a hot cover, a hum, soot, sparks or a reset breaker that drops again. If there’s water anywhere on the cabinet, keep your hands off it, and touch a switch only while standing somewhere dry. With smoke in the house, leave before you call 911. We reach most callers that day, Saturdays and Sundays included.',
   commonIntro:
     'In Greendale, most houses date from the 1940s to the 1970s and are lived in by their owners. These are the signs we hear about most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Greendale',
-        body: 'Houses in Greendale from the 1940s and 1950s got their wiring before central air, electric ranges and garages full of power tools were normal. A new panel gives those loads dedicated breakers, with spare slots for a car charger, heat pump or hot tub later, so one appliance stops knocking out another. Old fuses come out for good. We write a label for each circuit, so you know what the switch by the furnace controls. Most homes here are owner-occupied, so a sale comes up sooner or later, and a buyer’s inspector always takes the panel cover off.',
+        body: 'Houses in Greendale from the 1940s and 1950s got their wiring before central air, electric ranges and garages full of power tools were normal. A new panel gives those loads dedicated breakers in place of the old fuses, which come out for good, and leaves spare slots for a car charger, heat pump or hot tub later, so one appliance stops knocking out another. We write a label for each circuit, so you know what the switch by the furnace controls. That labeled, modern panel pays off later as well: most homes here are owner-occupied, so a sale comes up sooner or later, and a buyer’s inspector always takes the panel cover off.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Greendale',
@@ -37,16 +37,16 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Greendale',
-        body: 'Size comes from your load now and what’s on your list, maybe a charger or a heat pump, never from the old box. If the meter socket or the line in from the pole is worn, the job grows, and we explain why before quoting. The city utility handles the shutoff and reconnect for the swap. We pull the permit and arrange the inspection.',
+        body: 'Size comes from your load now and what’s on your list, maybe a charger or a heat pump, never from the old box. If the meter socket or the line in from the pole is worn, the job grows, and we explain why before quoting. For the swap itself, the city utility handles the shutoff and reconnect, while we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Postwar ranches and older two-stories, mostly lived in by the people who own them, make up our panel work around Greendale. Our electricians are licensed and insured, and we’ve been family owned since 1993.',
+      'Postwar ranches and older two-stories, mostly lived in by the people who own them, make up our panel work around Greendale. Those owners get licensed, insured electricians from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a panel replacement cost in Greendale?',
-        a: 'Expect one fixed number after our electrician opens the cabinet. Equipment, the service your household requires, meter socket repairs and the permit shape it. Trading like for like runs cheaper than gaining capacity. You approve the number first, and weekends cost no more.',
+        a: 'Expect one fixed number after our electrician opens the cabinet. The equipment, the service your household requires, any meter socket repairs and the permit shape it, and trading like for like runs cheaper than gaining capacity. You approve the number first, and weekends cost no more.',
       },
       {
         q: 'Which signs mean my panel in Greendale should be replaced?',

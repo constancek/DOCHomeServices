@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington is the Boone County seat, and its housing is young. Census figures put the median house at 1998, with nearly half built in 2000 or later. That means the parts on most roofs here are fairly new, and the usual call is a pipe hauled crooked when a limb drops onto the wires. About one home in ten is a townhouse, and a good number of people live in apartment complexes. Before we touch a thing, the whole entrance gets checked and you get a price.',
+    'Burlington is the Boone County seat, and its housing is young. Census figures put the median house at 1998, with nearly half built in 2000 or later, so the parts on most roofs here are fairly new and the usual call is a pipe hauled crooked when a limb drops onto the wires. About one home in ten is a townhouse, and a good number of people live in apartment complexes. Whatever the building, the whole entrance gets checked before we touch a thing, and you get a price.',
   emergencyParagraph:
     'Torn-loose masts, sparks crackling at the weatherhead and houses half without power are calls we treat as emergencies. If a wire is down, stay back and contact your utility, Duke Energy Kentucky or Owen Electric depending on the street, because a fallen line may still be live. For the homeowner’s side, expect us same day on most calls, weekends included.',
   commonIntro:
@@ -33,11 +33,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Burlington',
-        body: 'A pipe on a house built in the 2000s is no match for a limb dropping across the overhead wires. The pull lands at your roofline, and the pole, which carries more weight by design, stays put. Weeks of gusts can creep the pipe over the same way. Once the lean breaks the seal at the roof boot or tugs the wire clamp loose, rain gets in and the utility won’t reconnect until it’s repaired. For storm damage on the homeowner’s side, the call goes to your insurer, not the utility. Once the wind drops, walk to the end of the driveway in Burlington and sight up the pipe.',
+        body: 'A pipe on a house built in the 2000s is no match for a limb dropping across the overhead wires. The pull lands at your roofline, while the pole, which carries more weight by design, stays put, and weeks of gusts can creep the pipe over the same way. Once the lean breaks the seal at the roof boot or tugs the wire clamp loose, rain gets in, and the utility won’t reconnect until it’s repaired. Because that damage sits on the homeowner’s side, the call after a storm goes to your insurer, not the utility. To check your own, wait until the wind drops, then walk to the end of the driveway in Burlington and sight up the pipe.',
       },
       {
         title: 'The Utility’s Side and Yours in Burlington',
-        body: 'Whichever utility serves your street, several parts on your house belong to you, namely the weatherhead, the pipe, the riser, the cable and the meter box. The sequence never changes. The utility disconnects, we do the electrical work in a single day as a rule, it’s inspected, and the utility reconnects once it passes. Booking the permit and inspection with the job keeps that wait short.',
+        body: 'Whichever utility serves your street, several parts on your house belong to you, namely the weatherhead, the pipe, the riser, the cable and the meter box, and repairing them always follows the same sequence. The utility disconnects, we do the electrical work, in a single day as a rule, the work is inspected, and the utility reconnects once it passes. Booking the permit and inspection along with the job keeps the wait between those steps short.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'Can a storm wreck a mast that’s only a few years old?',
-        a: 'It can. A limb on the wires doesn’t care how new the pipe is, and storms bring us more mast calls than any other cause. If the bend opens up the roof seal or the attachment, water follows. Storm damage on your side is for your homeowner’s insurance, not the utility.',
+        a: 'It can. A limb on the wires doesn’t care how new the pipe is, and storms bring us more mast calls than any other cause. Once the bend opens up the roof seal or the attachment, water follows the gap inside. Because that is storm damage on your side, it goes to your homeowner’s insurance, not the utility.',
       },
     ],
   },

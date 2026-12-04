@@ -29,7 +29,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Bellevue',
-        body: 'Inside the older houses of Bellevue, kitchens clog first. Frying grease and starchy scraps glue themselves to the walls of aging pipe. Bathrooms come second, where shed hair binds with soap below the strainer until a tub holds water at your ankles. When the basement floor drain bubbles up while someone showers upstairs, the trouble is in the main line, the pipe that takes every fixture’s water out to the street. Clearing it fully restores real flow, gets rid of the smell and slows down the next blockage. For one slow tub, fish the hair out of the strainer and give it a few firm plunges.',
+        body: 'Inside the older houses of Bellevue, kitchens clog first, because frying grease and starchy scraps glue themselves to the walls of aging pipe. Bathrooms come second, where shed hair binds with soap below the strainer until a tub holds water at your ankles, and for one slow tub, fishing the hair out of the strainer and giving it a few firm plunges is the place to start. When the basement floor drain bubbles up while someone showers upstairs, though, the trouble is in the main line, the pipe that takes every fixture’s water out to the street. Clearing it fully restores real flow, gets rid of the smell and slows down the next blockage.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Bellevue',

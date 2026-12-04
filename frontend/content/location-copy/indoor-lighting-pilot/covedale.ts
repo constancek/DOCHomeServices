@@ -16,7 +16,7 @@ export const covedale: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Covedale, can I ask for new lights?',
-      a: 'Renting in Covedale means the owner decides. Your landlord signs off on any new fixture or wiring and sets up the visit. Under ORC 5321.04 (A)(4), Ohio expects landlords to maintain the electrical fixtures they furnish. We stick to the lights and stay out of the lease, and we’re glad to plan the job with your landlord.',
+      a: 'Renting in Covedale means the owner decides, so your landlord signs off on any new fixture or wiring and sets up the visit. Under ORC 5321.04 (A)(4), Ohio expects landlords to maintain the electrical fixtures they furnish. We stick to the lights and stay out of the lease, and we’re glad to plan the job with your landlord.',
     },
   ],
   overrides: {
@@ -35,11 +35,11 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Covedale',
-        body: 'Some mid-century ceilings in Covedale, and more of the older ones across the city line, hold a box nobody ever ran a ground to, so a few fixtures have to wait until one is added. Switches from those decades were often wired with no neutral, which is why a new smart switch can sit lifeless. A finished basement may want a circuit to itself, priced first. We plan where each wire goes, put in the fixtures, test them and leave every connection at current code. On either side of the city line, Inspection Bureau, Inc. (IBI) handles the electrical permit, which we take out whenever a job needs one.',
+        body: 'Some mid-century ceilings in Covedale, and more of the older ones across the city line, hold a box nobody ever ran a ground to, so a few fixtures have to wait until one is added. Switches from those decades were often wired with no neutral, which is why a new smart switch can sit lifeless. Wiring of that age also shows up when a finished basement needs a circuit to itself, and we price that first. We plan where each wire goes, put in the fixtures, test them and leave every connection at current code. On either side of the city line, Inspection Bureau, Inc. (IBI) handles the electrical permit, which we take out whenever a job needs one.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Covedale',
-        body: 'Many houses in Covedale still have fixtures from their first years running inefficient bulbs. LED fixtures draw less electricity and last longer, which suits a kitchen or family room in use every evening and a basement where the lights stay on while the laundry runs or someone works out. There’s less upkeep, too. We choose LED fixtures that keep the mid-century look of the rooms, or update it, as you prefer.',
+        body: 'Many houses in Covedale still have fixtures from their first years running inefficient bulbs. LED fixtures draw less electricity and last longer, which suits a kitchen or family room in use every evening and a basement where the lights stay on while the laundry runs or someone works out, and the longer life means less upkeep too. We choose LED fixtures that keep the mid-century look of the rooms, or update it, as you prefer.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Indoor Lighting',
@@ -48,7 +48,7 @@ export const covedale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for indoor lighting in Covedale?',
-        a: 'Four things move a quote in Covedale, which are the fixtures you want, the shape the old boxes are in, any room that needs its own circuit or newer wire, and the number of rooms. That becomes one flat figure you okay before we start, and homeowners who qualify can pay it over time through financing.',
+        a: 'Four things move a quote in Covedale: the fixtures you want, the shape the old boxes are in, any room that needs its own circuit or newer wire, and the number of rooms. Together they become one flat figure you okay before we start, and homeowners who qualify can pay it over time through financing.',
       },
       {
         q: 'How should each room in a mid-century house be lit?',

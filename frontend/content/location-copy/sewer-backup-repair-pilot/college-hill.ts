@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Two building eras shaped College Hill, and its sewer trouble splits the same way. Census figures show about a third of homes predate 1940 and roughly another third come from the next three decades. Older houses tend toward clay or cast-iron seams that roots exploit, and mid-century ones toward long laterals out to the street. Larger apartment buildings put many units on one line. The camera also tells you when the public sewer is the blockage rather than your pipe. You approve a written flat price first.',
+    'Two building eras shaped College Hill, and its sewer trouble splits the same way. Census figures show about a third of homes predate 1940 and roughly another third come from the next three decades. Older houses tend toward clay or cast-iron seams that roots exploit, and mid-century ones toward long laterals out to the street, while larger apartment buildings put many units on one line. Whichever applies, the camera shows where the trouble sits, and it also tells you when the public sewer is the blockage rather than your pipe. You approve a written flat price first.',
   emergencyParagraph:
-    'Backed-up sewage in College Hill is contaminated, so the basement is closed to toddlers and dogs, and upstairs the taps stay off. Climbing water plus a main valve you can safely reach means you shut it. MSD wants city backups reported inside 48 hours, sooner being better. Our plumbers reach most of these calls on the day, weekends as well.',
+    'Backed-up sewage in College Hill is contaminated, so the basement is closed to toddlers and dogs, and upstairs the taps stay off so nothing more comes up. If the water keeps climbing and you can safely reach the main valve, shut it. MSD wants city backups reported inside 48 hours, and sooner is better, so make that call alongside ours. Our plumbers reach most of these calls on the day, weekends as well.',
   commonIntro:
     'Pre-war or mid-century, houses in College Hill usually show one of these four warnings before a lateral closes.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in College Hill',
-        body: 'In College Hill, roots are what we pull out of laterals most, from pre-war and mid-century houses alike, since both have long runs of jointed pipe. Old clay or cast iron can also crack or fall in, and a fallen-in section cannot be reopened with any cable. A line that has sagged keeps a puddle that traps solids. In the apartment buildings, grease from dozens of kitchens accumulates in one pipe. Now and then the public sewer, not the lateral, is blocked. Each case gets its own repair, so the camera looks first.',
+        body: 'In College Hill, roots are what we pull out of laterals most, from pre-war and mid-century houses alike, since both have long runs of jointed pipe for roots to find. Age brings other failures as well: old clay or cast iron can crack or fall in, and a fallen-in section cannot be reopened with any cable. A line that has sagged holds a puddle that traps solids, and in the apartment buildings, grease from dozens of kitchens accumulates in one shared pipe. Now and then the blockage isn’t in the lateral at all but in the public sewer. Because each of these causes calls for its own repair, the camera looks first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in College Hill',
@@ -50,11 +50,11 @@ export const collegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right away if sewage is backing up in College Hill?',
-        a: 'Halt every drain in the house, since anything poured or flushed comes straight back. Children and pets stay up and out of the cellar. Still rising, with the main valve reachable dry, means close it, then ring MSD early about the backup. We usually have a plumber there that same day.',
+        a: 'Stop using every drain in the house, since anything poured or flushed comes straight back, and keep children and pets upstairs and out of the cellar. If the water is still rising and you can reach the main valve while staying dry, close it, then ring MSD early about the backup. We usually have a plumber there that same day.',
       },
       {
         q: 'What is the cost of sewer backup repair in College Hill?',
-        a: 'It turns on what the line holds. Trimming roots out of one seam is a lighter job than digging out a caved run beneath a driveway. Quotes by phone that grow on arrival aren’t our habit. Once the camera has looked, a written flat rate lands in front of you to approve first, and qualifying homeowners can finance.',
+        a: 'It turns on what the line holds: trimming roots out of one seam is a lighter job than digging out a caved run beneath a driveway. With a spread like that, quotes by phone that grow on arrival aren’t our habit. Once the camera has looked, a written flat rate lands in front of you to approve first, and qualifying homeowners can finance.',
       },
       {
         q: 'Will a sewer repair always mean digging up the yard in College Hill?',

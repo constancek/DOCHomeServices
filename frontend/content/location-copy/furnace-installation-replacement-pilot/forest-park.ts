@@ -4,7 +4,7 @@ export const forestPark: LocationServiceCopy = {
   localParagraph:
     'Forest Park was a 1950s plan, with the first houses opening in 1956, and the bulk of what stands dates from 1960 through 1979, per Census figures. That helps, since the old unit sits down the basement steps or behind a utility-room door with the flue and gas cock in place. Electricity heats 46.2% of homes (heat pumps and baseboard included) and gas 52.8%. Renters fill 45.2% of households, so plenty of closet furnaces belong to landlords. Price comes first, and if a repair will do, we say so.',
   emergencyParagraph:
-    'With about 100 freezing nights a year, a newborn or grandparent at home moves you up. If you smell gas, leave without touching switches or relighting anything and call the gas company from the lawn. A carbon monoxide alarm sends people outside. A cracked heat exchanger stays off. Most calls get a same-day swap, weekends too, with your size stocked.',
+    'With about 100 freezing nights a year, a newborn or grandparent at home moves you up the list. If you smell gas, leave without touching switches or relighting anything and call the gas company from the lawn. If a carbon monoxide alarm sounds, everyone goes outside, and a furnace with a cracked heat exchanger stays off. When your size is stocked, most calls get a same-day swap, weekends too.',
   commonIntro:
     'In Forest Park, the replacement conversation usually starts with one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Forest Park',
-        body: 'Old nameplates mislead, so we run the heat-loss numbers for a Cincinnati winter instead. Too much furnace means short, loud bursts and rooms that swing warm and cool. If the house has gas service, you stay on gas. All-electric homes stay electric: an electric furnace, or a heat pump if that suits better. Pairing a heat pump with a gas furnace is something we mention once and drop. Before pricing, the flue, gas pipe and duct runs get a look; afterward the city HVAC permit gets filed and the old furnace rides off in our truck. You’ll notice it runs quieter.',
+        body: 'Old nameplates mislead, so we run the heat-loss numbers for a Cincinnati winter instead, because too much furnace means short, loud bursts and rooms that swing warm and cool. Fuel stays what the house already has. If the house has gas service, you stay on gas, and all-electric homes stay electric, with an electric furnace or a heat pump if that suits better. Pairing a heat pump with a gas furnace is something we mention once and drop. Before pricing, the flue, gas pipe and duct runs get a look. Afterward, the city HVAC permit gets filed, the old furnace rides off in our truck, and the first thing you’ll notice is that the new one runs quieter.',
       },
       {
         title: 'Financing a New Furnace in Forest Park',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'Most of Covedale is owner-occupied single-family houses. On the township side, Census figures give 1959 as the median year built, and a third of all homes there are from the 1950s, while blocks on the city side along Glenway Avenue are older. Over the decades owners added central air, newer furnaces and appliances with electronics, often onto a breaker box that may be undersized or out of slots. We open the box first, admit it when strips are enough, and settle the price before work.',
+    'Most of Covedale is owner-occupied single-family houses. On the township side, Census figures give 1959 as the median year built, and a third of all homes there are from the 1950s, while blocks on the city side along Glenway Avenue are older. Over the decades owners added central air, newer furnaces and appliances with electronics, often onto a breaker box that may be undersized or out of slots, and those electronics are what a surge damages. We open the box first, admit it when strips are enough, and settle the price before work.',
   commonIntro:
     'In a neighborhood of 1950s houses and older homes along Glenway Avenue, these are the signs that usually come up in Covedale.',
   localFaqs: [

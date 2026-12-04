@@ -31,7 +31,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A fall visit makes sense in Glendale for the furnace you inherited at closing, the one with no tag or invoice, and the one that has picked up a habit: a burnt smell lasting beyond the first days of heat, a squeal or rattle, or short runs. Spare the expense if it was serviced inside the last year and runs right. A furnace giving no heat is a Furnace Repair job. If a cracked heat exchanger has already been found, that money belongs to the replacement. Boiler and heat pump houses take their own service. Filters, open registers and thermostat batteries you can manage. We suggest a yearly visit.',
+        body: 'A fall visit makes sense in Glendale for the furnace you inherited at closing, the one with no tag or invoice, and the one that has picked up a habit: a burnt smell lasting beyond the first days of heat, a squeal or rattle, or short runs. Spare the expense if it was serviced inside the last year and runs right. Two situations point elsewhere: a furnace giving no heat is a Furnace Repair job, and if a cracked heat exchanger has already been found, that money belongs to the replacement. Boiler and heat pump houses take their own service. For everyone else we suggest a yearly visit, and filters, open registers and thermostat batteries you can manage in between.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Glendale',
@@ -44,7 +44,7 @@ export const glendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for a furnace tune-up in Glendale?',
-        a: 'You’ll know before we start; it’s one flat rate. Fuel and access move it, and a cramped cellar stair under an old house can take more time than a clear utility room. Repairs we spot are quoted separately and wait for your answer. No overtime on weekends.',
+        a: 'You’ll know before we start, because it’s one flat rate. Fuel type and access move it, and a cramped cellar stair under an old house can take more time than a clear utility room. Any repairs we spot are quoted separately and wait for your answer, and weekend visits carry no overtime.',
       },
       {
         q: 'When should a furnace in an older house get its yearly service?',
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Is there anything I can do for the furnace myself between visits?',
-        a: 'Some things. Slide in a new filter once the old one is grey, keep the cold-air return and registers free of furniture, refresh thermostat batteries, and keep the furnace corner of the basement uncluttered. The burner door and gas valve are off limits; call us for those.',
+        a: 'Some things. Slide in a new filter once the old one is gray, keep the cold-air return and registers free of furniture so air can move, refresh thermostat batteries, and keep the furnace corner of the basement uncluttered. The burner door and gas valve are another matter, since those are off limits, so call us for them.',
       },
     ],
   },

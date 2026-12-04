@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Fort Mitchell has two kinds of AC jobs. Older streets off Dixie Highway hold houses from roughly 1890 to 1935, put up generations before anyone cooled a house with ducts, so the system there was squeezed in afterward, often with an air handler perched among attic rafters. Elsewhere sit 1960s and 1970s homes and apartment blocks, and 41.7% of homes are rented, meaning landlords arrange those appointments. You approve a flat figure before we start, and a healthy system gets a clean bill and no upsell.',
+    'Fort Mitchell has two kinds of AC jobs. Older streets off Dixie Highway hold houses from roughly 1890 to 1935, put up generations before anyone cooled a house with ducts, so the system there was squeezed in afterward, often with an air handler perched among attic rafters. Elsewhere sit 1960s and 1970s homes and apartment blocks, and with 41.7% of homes rented, landlords arrange many of those appointments. On either kind of street, you approve a flat figure before we start, and a healthy system gets a clean bill and no upsell.',
   commonIntro:
     'Across Fort Mitchell, owners and landlords tend to call for a tune-up after noticing one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant book AC maintenance in Fort Mitchell?',
-      a: 'Your landlord owns that equipment, so scheduling falls to them. Should cooling weaken or puddles form beside the air handler, send a written note so a record exists. We service air conditioners, not leases, and buildings with several apartments can be covered during one spring round.',
+      a: 'Your landlord owns that equipment, so scheduling the maintenance falls to them. What you can do as the tenant is send a written note if cooling weakens or puddles form beside the air handler, so a record of the problem exists. We service air conditioners, not leases, and an owner with several apartments can have them all covered during one spring round.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Upkeep pays for itself when no one knows the system’s history, when you’ve recently closed on the house, when a pan overflows or a fresh buzz starts, or when dormer rooms lag badly. Landlords with an apartment block get the most from one spring sweep. Equipment serviced inside the last year and running normally can be left alone. Total loss of cooling or frozen lines means AC Repair. Where we’ve already advised replacement, that tune-up money belongs with AC Installation & Replacement instead. Window units don’t need a technician. Annual visits are plenty.',
+        body: 'Upkeep pays for itself when no one knows the system’s history, when you’ve recently closed on the house, when a pan overflows or a fresh buzz starts, or when dormer rooms lag badly. Landlords with an apartment block get the most from one spring sweep, since every unit gets looked at in a single round. Equipment serviced inside the last year and running normally can be left alone, and annual visits are plenty for anyone keeping up. Some calls belong on other pages: total loss of cooling or frozen lines means AC Repair, and where we’ve already advised replacement, that tune-up money belongs with AC Installation & Replacement instead. Window units don’t need a technician.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Fort Mitchell',
-        body: 'Gas warms most homes in Fort Mitchell, so a typical basement holds a gas furnace topped by an AC coil, and cooling needs just one spring appointment. Heat pumps appear as well. Since one of those runs both summer and winter, it gets spring service plus an autumn visit, when we test its reversing valve and defrost board. See our Heat Pumps page for repairs.',
+        body: 'Gas warms most homes in Fort Mitchell, so a typical basement holds a gas furnace topped by an AC coil, and cooling needs just one spring appointment. Heat pumps appear as well, and since one of those runs both summer and winter, it gets spring service plus a fall visit, when we test its reversing valve and defrost board. If either visit turns up a fault on a heat pump, our Heat Pumps page covers the repair.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'When is the right time for an AC tune-up?',
-        a: 'Spring, before June heat arrives and while our calendar still has room. Yearly service suits plain central air. Heat pumps keep working all winter, so add an October or November visit for those. A new noise between visits is worth a call.',
+        a: 'Spring is best, before June heat arrives and while our calendar still has room. Yearly service suits plain central air, but heat pumps keep working all winter, so add an October or November visit for those. Between tune-ups, a new noise is worth a call rather than a wait for the next visit.',
       },
       {
         q: 'What AC care can a homeowner do?',

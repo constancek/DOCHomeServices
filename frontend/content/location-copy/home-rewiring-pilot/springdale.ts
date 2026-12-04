@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'The 1960s and 1970s shaped most rewiring in Springdale. Census figures put about half of homes in those two decades, the median one built in 1971, and roughly four in ten households rent. Builders then gave a kitchen far fewer circuits than a modern one draws on, and some used aluminum branch wiring that’s worth checking now. Condos and apartments from that period show the same strain. Our electricians measure each circuit before quoting, tell you if it holds up, and hand over the scope and flat rate on paper.',
+    'The 1960s and 1970s shaped most rewiring in Springdale. Census figures put about half of homes in those two decades, the median one built in 1971. Builders then gave a kitchen far fewer circuits than a modern one draws on, and some used aluminum branch wiring that’s worth checking now. Roughly four in ten households rent, and the condos and apartments from that period show the same strain as the houses. Before quoting anything, our electricians measure each circuit, tell you if the wiring holds up, and hand over the scope and flat rate on paper.',
   commonIntro:
     'Houses, condos and apartment complexes built in the 1960s and 1970s in Springdale tend to show their wiring age in these four ways.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'My apartment breaker in Springdale keeps tripping. Who is supposed to fix it?',
-      a: 'Your landlord or property manager. Report it in a dated message and save a copy. Ohio’s ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied electrical fixtures in working, safe condition. We rewire houses, not leases, so management schedules us and approves the job.',
+      a: 'Your landlord or property manager is the one to fix it, so report it in a dated message and save a copy. Ohio’s ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied electrical fixtures in working, safe condition. We rewire houses, not leases, so management schedules us and approves the job.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Springdale',
-        body: 'Many owners here only need part of it done. New lines for a remodeled kitchen, repairs to several runs that flunk our meter, one bedroom that keeps going dark, or grounding receptacles that never had it are partial projects. Should aluminum or worn original cable show up all over, you also get a whole-house number. That one covers new breakers, a rebalanced panel, and a bigger panel when the existing box is full. You choose between them. Before you call, look at the GFCI outlets in kitchens, baths, garage and outdoors, since one tripped GFCI can cut several others.',
+        body: 'Many owners here only need part of it done. New lines for a remodeled kitchen, repairs to several runs that flunk our meter, one bedroom that keeps going dark, or grounding receptacles that never had it are all partial projects. Should aluminum or worn original cable show up all over, you also get a whole-house number, which covers new breakers, a rebalanced panel, and a bigger panel when the existing box is full, and you choose between the two. Before you call, look at the GFCI outlets in kitchens, baths, garage and outdoors, since one tripped GFCI can cut several others.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Springdale',
-        body: 'Most households stay through the work. We schedule it zone by zone, warn you before power goes off, and the scope lists each wall and ceiling we’ll open. The City of Springdale Building Department issues the permit and inspects electrical work, and we take care of the application and the final visit. In condos and apartments, the owner or association coordinates with residents.',
+        body: 'Most households stay through the work, because we schedule it zone by zone and warn you before power goes off. The scope lists each wall and ceiling we’ll open, so you know which rooms to clear. The City of Springdale Building Department issues the permit and inspects electrical work, and we take care of the application and the final visit. In condos and apartments, the owner or association coordinates with residents.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Home Rewiring',
     whyParagraph:
-      'Every electrician we send is licensed and background-checked, and grounding and load balance are their daily work. They meet current code on each job. Your scope and flat price are signed before drywall gets cut.',
+      'Every electrician we send is licensed and background-checked, and grounding and load balance are their daily work, done to current code on each job. Your scope and flat price are signed before any drywall gets cut.',
     sharedFaqs: [
       {
         q: 'How much does it cost to rewire a home in Springdale?',
@@ -52,7 +52,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Why isn’t a home rewire a weekend project in Springdale?',
-        a: 'The cable may be energized while you work, and the city inspector expects code-compliant results. A botched job brings shocks, fire, a rejected inspection and an insurer with questions. A licensed electrician is trained to ground a system and balance the load on it.',
+        a: 'Because the cable may be energized while you work, and the city inspector expects code-compliant results at the end. A botched job brings shocks, fire, a rejected inspection and an insurer with questions. A licensed electrician is trained in the two things a rewire has to get right: grounding the system and balancing the load on it.',
       },
     ],
   },

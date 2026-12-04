@@ -27,15 +27,15 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in North Avondale',
-        body: 'A large house in North Avondale can hold a retrofit air conditioner, furnace controls, a home office, smart speakers and a kitchen of appliances with circuit boards. What wears them down is mostly the steady stream of small surges from grid switching and big motors starting, more than any lightning strike. A protector at the panel, where power fans out to every circuit, sends that extra voltage to ground before it travels. The HVAC is shielded, equipment lasts longer, the risk of a spike-started fire drops and smart systems stay up. A storm no longer means unplugging the house.',
+        body: 'A large house in North Avondale can hold a retrofit air conditioner, furnace controls, a home office, smart speakers and a kitchen of appliances with circuit boards. What wears them down is mostly the steady stream of small surges from grid switching and big motors starting, more than any lightning strike. A protector at the panel, where power fans out to every circuit, sends that extra voltage to ground before it travels. With the HVAC shielded, equipment lasts longer, the risk of a spike-started fire drops and smart systems stay up, and a storm no longer means going room to room unplugging the house.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in North Avondale',
-        body: 'Apartment residents here can usually stop at strips. One good strip on the entertainment stand and one on the desk cover most of what a tenant owns, and we’ll say that rather than pitch a panel device that isn’t theirs to approve. An owner of one of the big houses, with retrofit central air, a furnace, appliances with screens and a crowd of connected gear, gets more from protection at the panel, with strips kept as the inner layer. Flicker and stray trips in a house this age often trace to tired wiring, so we rule that out first. Retire any strip that has absorbed a big surge.',
+        body: 'Apartment residents here can usually stop at strips. One good strip on the entertainment stand and one on the desk cover most of what a tenant owns, and we’ll say that rather than pitch a panel device that isn’t theirs to approve. An owner of one of the big houses, with retrofit central air, a furnace, appliances with screens and a crowd of connected gear, gets more from protection at the panel, with strips kept as the inner layer. Flicker and stray trips in a house this age often trace to tired wiring, so we rule that out before recommending anything. Whichever layer you end up relying on, retire any strip that has absorbed a big surge.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in North Avondale',
-        body: 'An open slot on the panel and a good mounting spot beside it come first. Many panels in the big old houses here are already crowded, and if one needs replacing before it can take a protector, you make that call. We follow the electrical code and the instructions the device ships with. City electrical permits are reviewed and inspected by Inspection Bureau, Inc., and we file and meet the inspector.',
+        body: 'An open slot on the panel and a good mounting spot beside it come first, because the protector mounts right at the panel. Many panels in the big old houses here are already crowded, and if one needs replacing before it can take a protector, you make that call. Once there’s room, we install to the electrical code and the instructions the device ships with. City electrical permits are reviewed and inspected by Inspection Bureau, Inc., and we file the permit and meet the inspector ourselves.',
       },
     ],
     whyTitle: 'Why Residents in North Avondale Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'Does a whole-home surge protector cover all my devices in North Avondale?',
-        a: 'Not entirely. It does its best work against surges coming in from the grid, like utility switching or a nearby strike. A spike from a motor starting on the same circuit inside the house, or one on a cable TV or network line, needs a strip at the device.',
+        a: 'Not entirely. It does its best work against surges coming in from the grid, like utility switching or a nearby strike. Some spikes start where it can’t reach: one from a motor starting on the same circuit inside the house, or one on a cable TV or network line, needs a strip at the device.',
       },
       {
         q: 'Why does a surge protector in North Avondale need a licensed electrician?',

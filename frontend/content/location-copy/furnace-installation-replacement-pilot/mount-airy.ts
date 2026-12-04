@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, electricity edges out gas in Mount Airy, half of homes against 45 percent, though the electric side counts heat pumps and baseboard too. Buildings are mostly post-war, and six households in ten rent, many in the apartment buildings along Colerain Avenue, where furnaces tuck into closets and the owner decides on replacement. A house with a basement is typically a clean swap on existing venting. You see one price before anything changes, and if a repair will hold, that’s the quote.',
+    'By Census figures, electricity edges out gas in Mount Airy, half of homes against 45 percent, though the electric side counts heat pumps and baseboard too. Buildings are mostly post-war, and six households in ten rent, many in the apartment buildings along Colerain Avenue, where furnaces tuck into closets and the owner decides on replacement. A house with a basement is simpler and typically a clean swap on existing venting. In either setting you see one price before anything changes, and if a repair will hold, that’s the quote.',
   emergencyParagraph:
-    'At a 23F January low, an infant, an older relative or someone ill shouldn’t stay in a cold apartment. Walk out if you smell gas, then phone the gas company without touching switches or relighting. Everybody leaves when the CO alarm goes off. A cracked heat exchanger ends that furnace’s service. Stocked units usually go in that day, weekends too.',
+    'At a 23F January low, an infant, an older relative or someone ill shouldn’t stay in a cold apartment while the furnace is down. If you smell gas, walk out and phone the gas company without touching switches or relighting, and if the CO alarm goes off, everybody leaves. A cracked heat exchanger ends that furnace’s service, but stocked units usually go in that day, weekends too.',
   commonIntro:
     'From apartment closets off Colerain Avenue to basements near Mount Airy Forest, these are the problems that usually end in a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mount Airy, and When a Repair Will Do',
-        body: 'Building age doesn’t settle it; the furnace does. Suppose a recent unit’s pressure switch keeps sticking or its control board burned out. That’s a part, and our quote is for the repair. A split heat exchanger flips it, because carbon monoxide can escape, so that furnace stays off and gets replaced. The same goes for units that break down over and over, ones whose parts are discontinued, and ones that leave a bedroom cold through every repair. Plenty of owners off Colerain Avenue replace in October to dodge a January outage. You’ll see both figures.',
+        body: 'Building age doesn’t settle it; the furnace does. Suppose a recent unit’s pressure switch keeps sticking or its control board burned out. That’s a part, and our quote is for the repair. A split heat exchanger flips it, because carbon monoxide can escape, so that furnace stays off and gets replaced. The same goes for units that break down over and over, ones whose parts are discontinued, and ones that leave a bedroom cold through every repair. Whichever side your furnace lands on, you’ll see both figures, and plenty of owners off Colerain Avenue choose to replace in October to dodge a January outage.',
       },
       {
         title: 'Choosing the Right New Furnace in Mount Airy',
@@ -37,12 +37,12 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Mount Airy',
-        body: 'A new furnace can go on financing. You get a credit answer on the spot once approved, and paying it down early costs nothing. The flat-rate figure gets your approval up front, so a unit that dies mid-cold-snap can be swapped that week instead of after months of saving. Building owners in Mount Airy with a handful of units due can run them all through one arrangement.',
+        body: 'A new furnace can go on financing, with a credit answer on the spot and nothing extra for paying it down early. You approve the flat-rate figure up front, so a unit that dies mid-cold-snap can be swapped that week instead of after months of saving. Building owners in Mount Airy with a handful of units due can run them all through one arrangement rather than financing each furnace separately.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Airy Choose Us for Furnace Installation',
     whyParagraph:
-      'We replace furnaces in apartment closets and house basements all over Mount Airy. Family owned since 1993, every technician is licensed, insured, background-checked and drug-tested, and the price is fixed first.',
+      'We replace furnaces in apartment closets and house basements all over Mount Airy. We have been family owned since 1993, every technician we send is licensed, insured, background-checked and drug-tested, and the price is fixed before work starts.',
     sharedFaqs: [
       {
         q: 'What will I pay for a replacement furnace in Mount Airy?',

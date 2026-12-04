@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain was laid out in 1852 under the name New Columbia, and its houses show their years. By Census figures roughly three of every four went up in 1939 or earlier, and almost all stand alone, so trouble usually means one family facing a frozen, split supply line or taps that suddenly sputter dry. About two households in three own their place. In a village this size, our plumber stops the water, pins down the cause and quotes one flat sum before repairs begin.',
   emergencyParagraph:
-    'Picture a supply pipe letting go above a finished room, or sewage rising in a tub where a child bathes. Neither waits politely. Out here, about 100 freezing nights arrive most winters by NOAA normals, and old pipe gives way on them. Our crews make the drive to Harlan Township the same day on most calls, weekends counted.',
+    'Picture a supply pipe letting go above a finished room, or sewage rising in a tub where a child bathes; neither waits politely. Out here, NOAA normals put about 100 freezing nights in most winters, and those are the nights old pipe gives way. When it does, our crews make the drive to Harlan Township the same day on most calls, weekends counted.',
   commonIntro:
     'Village houses this old tend to send us these four calls:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Pleasant Plain',
-        body: 'In a village where most homes went up before 1940, burst pipes follow the cold. Plumbing was added to many of these houses long after they were framed, and runs threaded along outer walls or through drafty corners freeze first. Old galvanized joints also rust thin. A rupture can spill hundreds of gallons of water a day, rotting subfloor, reaching wiring and soaking walls until mold appears. We kill the supply, expose the break, judge how far the damage goes and replace that section. Then we refill the lines, check every joint we touched and talk through keeping the run warm.',
+        body: 'In a village where most homes went up before 1940, burst pipes follow the cold. Plumbing was added to many of these houses long after they were framed, and runs threaded along outer walls or through drafty corners freeze first, especially where old galvanized joints have already rusted thin. A rupture can spill hundreds of gallons of water a day, rotting subfloor, reaching wiring and soaking walls until mold appears. We kill the supply, expose the break, judge how far the damage goes and replace that section. Then we refill the lines, check every joint we touched and talk through keeping the run warm.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Pleasant Plain',
-        body: 'Drains here are often as old as the houses. When a tub, a sink and a toilet all back up at once, the trouble sits in the main line, and the lowest fixture fills first. We clear it, send a camera through if it clogs again and fix the broken stretch. Water heaters that rust out at the bottom or stop heating get a repair, or a replacement installed that day when one is in stock. A toilet that runs without stopping and a sudden pressure drop get similar treatment, with damage contained first and the lasting work after.',
+        body: 'Drains here are often as old as the houses. When a tub, a sink and a toilet all back up at once, the trouble sits in the main line, and the lowest fixture fills first. We clear it, send a camera through if it clogs again and fix the broken stretch. Water heaters are the other common call: one that rusts out at the bottom or stops heating gets a repair, or a replacement installed that day when one is in stock. A toilet that runs without stopping and a sudden pressure drop get similar treatment, with damage contained first and the lasting work after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Pleasant Plain',
-        body: 'Shut the main valve. In these older village houses it often hides near the water heater or where the service pipe comes through the wall. Open a downstairs tap to empty the lines. Keep kids and pets clear of any sewage. If you notice a gas smell, get out of the house before calling 911 or the gas utility. We will talk you through the rest on the phone.',
+        body: 'Shut the main valve first. In these older village houses it often hides near the water heater or where the service pipe comes through the wall, so look there. With the supply off, open a downstairs tap to empty the lines, and keep kids and pets clear of any sewage. If you notice a gas smell, get out of the house before calling 911 or the gas utility. Once you reach us, we will talk you through the rest on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Call Us for Emergency Plumbing',

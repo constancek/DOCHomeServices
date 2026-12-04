@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Old houses set the pace for panel work in Bond Hill. Census figures show more than four in ten homes went up before 1940 and another quarter by 1959, so fuse boxes and early breaker panels turn up, too small for central air beside an electric range. Doubles and small multi-unit buildings mean one panel per household. Testing covers the box, each breaker, the incoming feed and the meter base. When a breaker or one connection is the culprit, we say so, and any replacement is quoted before removal.',
+    'Old houses set the pace for panel work in Bond Hill. Census figures show more than four in ten homes went up before 1940 and another quarter by 1959, so fuse boxes and early breaker panels still turn up, often too small for central air beside an electric range. Doubles and small multi-unit buildings add to the count, since each household has its own panel. Our testing covers the box, each breaker, the incoming feed and the meter base. When a breaker or one connection is the culprit, we say so, and any replacement is quoted before the old panel comes out.',
   emergencyParagraph:
-    'A panel giving off heat, a hum, sparks, black marks or a burnt odor gets a same-day visit, weekends included, and so does a breaker that drops back out. If a leak has wet the box, keep away. Switch the breaker off only with dry hands and cool metal. Smoke or fire calls for getting out and phoning 911.',
+    'A panel giving off heat, a hum, sparks, black marks or a burnt odor gets a same-day visit, weekends included, and so does a breaker that drops back out after you reset it. If a leak has wet the box, keep away from it, and only switch the breaker off if your hands are dry and the metal is cool to the touch. Smoke or fire calls for getting everyone out and phoning 911.',
   commonIntro:
     'Bond Hill runs from Tudor houses on Bella Vista Street to doubles and small apartment buildings, and these panel faults show up across all of them:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Bond Hill',
-        body: 'Wiring in these houses started with a few ceiling lights, then picked up a refrigerator and a television along the way. A new panel lets central air, an electric range or a charger run without the kitchen going dark. Breakers take over from fuses, so nobody rummages for a spare. Labels go on every circuit, which helps in a double where two households share a basement wall of panels. At sale time, the buyer’s home inspector will look at the panel, and a new one closes that question early.',
+        body: 'Wiring in these houses started with a few ceiling lights, then picked up a refrigerator and a television along the way, and the original panel was never sized for what came later. A new panel lets central air, an electric range or a charger run without the kitchen going dark. Breakers take over from fuses, so nobody rummages for a spare when one blows. Labels go on every circuit, which helps in a double where two households share a basement wall of panels and need to know whose breaker is whose. The upgrade helps again at sale time, because the buyer’s home inspector will look at the panel, and a new one closes that question early.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Bond Hill',
-        body: 'The answer sits inside the box, not on the deed. A tired breaker, a lug on one circuit that’s loose or blackened, or one bad run of wire is a repair, and the panel stays. Fuses, a panel too packed to add what the house needs, heat damage through its interior, or a make no supplier still stocks parts for is a replacement. You get both figures and choose. Start by resetting the tripped breaker to see if it holds. Then find any GFCI in the kitchen, bathroom, basement or outdoors and press its reset, because one can kill outlets elsewhere.',
+        body: 'The answer sits inside the box, not on the deed. A tired breaker, a lug on one circuit that’s loose or blackened, or one bad run of wire is a repair, and the panel stays. Fuses, a panel too packed to add what the house needs, heat damage through its interior, or a make no supplier still stocks parts for calls for a replacement. You get both figures and choose. Before calling, reset the tripped breaker to see if it holds, then find any GFCI in the kitchen, bathroom, basement or outdoors and press its reset, because one can kill outlets elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Bond Hill',

@@ -35,7 +35,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Bridgetown',
-        body: 'In Bridgetown, most families carry on as usual during the job. Crews move through the house a section at a time, and faucets keep working apart from short breaks while fresh lines are connected. Figure on a few days to a week depending on home size. You’ll hear about each stage before it starts, and the house is left livable each evening. A permit is pulled wherever code requires one.',
+        body: 'In Bridgetown, most families carry on as usual during the job, because crews move through the house a section at a time and faucets keep working apart from short breaks while fresh lines are connected. Figure on a few days to a week depending on home size. You’ll hear about each stage before it starts, the house is left livable each evening, and a permit is pulled wherever code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const bridgetown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How can an owner tell it’s time to repipe a house in Bridgetown?',
-        a: 'Repeated leaks on different runs, brown or yellow water, flow that has dropped at every fixture, pipes that bang and rust on the exposed lines. Two or three of those together usually mean the system is worn out. We inspect and recommend replacement or a repair.',
+        a: 'Look for repeated leaks on different runs, brown or yellow water, flow that has dropped at every fixture, pipes that bang and rust on the exposed lines. Two or three of those together usually mean the system is worn out, while one alone may not. We inspect and recommend replacement or a repair.',
       },
       {
         q: 'How long will repiping take in Bridgetown, and will we have water?',

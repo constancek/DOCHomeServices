@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Forestville is younger than people assume. Census figures put the median home at 1981, with the 1980s and 1990s building the most, and more than a quarter of units are in larger buildings, with about a third of households renting. A newer mast still bends when a limb lands on the drop, and by now the cable on an early 1980s house has its own wear. We inspect the service entrance end to end and quote a flat price for you to approve.',
+    'Forestville is younger than people assume. Census figures put the median home at 1981, with the 1980s and 1990s building the most, and more than a quarter of units are in larger buildings, with about a third of households renting. Being newer doesn’t protect a mast, though: it still bends when a limb lands on the drop, and by now the cable on an early 1980s house has its own wear. So we inspect the service entrance end to end and quote a flat price for you to approve.',
   emergencyParagraph:
     'A mast wrenched loose, sparks at the weatherhead or rooms that suddenly went dark need a fast response. Keep children and pets away from any downed line, since it may still be live, and phone Duke Energy Ohio about it. We look after the house side and reach most of these calls the same day, including Saturdays and Sundays.',
   commonIntro: 'In the subdivisions and condo buildings around Forestville, these are what people call us about:',
@@ -28,15 +28,15 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Forestville',
-        body: 'Where the mast is still straight and solid, a slipped strap, a cracked weatherhead seal or tired flashing is fixed on its own. Bent pipe, rust that’s eaten into the metal or storm damage means a new mast, and split or chalky cable is swapped out without debate. In Forestville, houses built in the early 1980s are reaching the age where that cable shows it. Before planning a replacement we look at the panel, meter socket and cable so it matches the house. If the panel or inside wiring is due as well, home rewiring is on the table.',
+        body: 'Where the mast is still straight and solid, a slipped strap, a cracked weatherhead seal or tired flashing is fixed on its own. Bent pipe, rust that’s eaten into the metal or storm damage means a new mast, and split or chalky cable is swapped out without debate. That cable question comes up more and more in Forestville, because houses built in the early 1980s are reaching the age where it shows. Before planning a replacement we look at the panel, meter socket and cable so the new mast matches the house, and if the panel or inside wiring is due as well, home rewiring is on the table.',
       },
       {
         title: 'Storm Damage to Service Masts in Forestville',
-        body: 'In Forestville, storms bring the bulk of our mast calls. A limb across the service drop pulls the mast off true while the pole stays put, and a long windy stretch does it gradually. The damage that matters is at the roof, where the flashing seal breaks, and at the bracket holding the drop. Water gets in through both, and the utility won’t reconnect until they’re sound. Storm damage on the owner’s side belongs with your homeowner’s insurance, not the utility. After a storm, look from the driveway. You’re checking for a mast that leans, a weatherhead off the wall or a meter box out of line.',
+        body: 'In Forestville, storms bring the bulk of our mast calls. A limb across the service drop pulls the mast off true while the pole stays put, and a long windy stretch does it gradually. The damage that matters is at the roof, where the flashing seal breaks, and at the bracket holding the drop, because water gets in through both and the utility won’t reconnect until they’re sound. Storm damage on the owner’s side belongs with your homeowner’s insurance, not the utility. After a storm, you can check from the driveway for a mast that leans, a weatherhead off the wall or a meter box out of line.',
       },
       {
         title: 'The Utility’s Side and Yours in Forestville',
-        body: 'Ownership splits at the house. The utility has the line from the pole up to its connection on your wall, plus the meter, and the homeowner has the pipe, weatherhead, riser, cable and meter box. The day goes in order. The utility disconnects, we do roughly a single day of work, the inspector checks it, and the utility reconnects. Filing the permit when you book keeps that order moving.',
+        body: 'Ownership splits at the house. The utility has the line from the pole up to its connection on your wall, plus the meter, and the homeowner has the pipe, weatherhead, riser, cable and meter box. Because both sides are involved, the day goes in order: the utility disconnects, we do roughly a single day of work, the inspector checks it, and the utility reconnects. Filing the permit when you book keeps that order moving.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Mast Repair',

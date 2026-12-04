@@ -31,11 +31,11 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in North Bend',
-        body: 'On a slope, the layout starts with every change in level, then moves to the drive, and only then to planting and the face of the house. We angle each fitting so neighbours further down see the effect, never the bulb. The deck on the low side gets rail-mounted lights and riser lights so evenings out there last past sunset. Lit doors and side yards help deter unwanted activity, while uplit planting gives the house real presence from the road below. We walk it with you, set the plan, install, then tune brightness after dark. Steep lots aside, the work is typically finished within one day.',
+        body: 'On a slope, the layout starts with every change in level, where people are most likely to misstep, then moves to the drive, and only then to planting and the face of the house. We angle each fitting so neighbors further down see the effect, never the bulb. The deck on the low side gets rail-mounted lights and riser lights so evenings out there last past sunset. Lit doors and side yards help deter unwanted activity, while uplit planting gives the house real presence from the road below. The work itself follows a set order: we walk it with you, set the plan, install, then tune brightness once it’s dark. Steep lots aside, the work is typically finished within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in North Bend',
-        body: 'Rainwater follows any trench downhill, so cable here is rated for direct burial, each splice sits in a sealed connector and GFCI protection guards the run. That gear also has to survive about 100 nights a year at or below freezing, per NOAA. We size the transformer so the lowest fixture shines as brightly as the highest. Near the river, a light that sat in floodwater stays off until tested. New circuits usually need a permit, which we file.',
+        body: 'Rainwater follows any trench downhill, so cable here is rated for direct burial, each splice sits in a sealed connector and GFCI protection guards the run. That gear also has to survive about 100 nights a year at or below freezing, per NOAA. The slope shapes the layout as well, so we size the transformer so the lowest fixture shines as brightly as the highest. Near the river, a light that sat in floodwater stays off until tested, and new circuits usually need a permit, which we file.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you build a quote for lighting a hillside yard in North Bend?',
-        a: 'We list each fitting and what kind it is, sort the house-mounted ones from the low-voltage yard pieces, then measure how far cable must travel from the panel and whether a trench or fresh circuit is involved. Slopes slow trenching. The result is a single fixed number up front, and qualifying homeowners may finance.',
+        a: 'We list each fixture and what kind it is, sort the house-mounted ones from the low-voltage yard pieces, then measure how far cable must travel from the panel and whether a trench or fresh circuit is involved, keeping in mind that slopes slow trenching. The result is a single fixed number up front, and qualifying homeowners may finance.',
       },
       {
         q: 'On a hillside lot in North Bend, can outdoor lights go in within a day?',

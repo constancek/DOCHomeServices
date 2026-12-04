@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Milford has pre-war houses where the East Fork meets the Little Miami and big apartment buildings up the hill. Census counts date roughly one home in five to 1939 or before, typically with plaster overhead and a box sized for a lamp. Half of households rent, and about a third live in complexes where management picks every fixture. Lots of older bedrooms never got a fan. Our electrician opens that box first, says so when tightening alone cures a wobble, and quotes before anything is unscrewed.',
+    'Milford has pre-war houses where the East Fork meets the Little Miami and big apartment buildings up the hill. Census counts date roughly one home in five to 1939 or before, typically with plaster overhead and a box sized for a lamp, and lots of those older bedrooms never got a fan. Half of households rent, and about a third live in complexes where management picks every fixture. Our electrician opens that box first, says so when tightening alone cures a wobble, and quotes before anything is unscrewed.',
   commonIntro:
     'These four are what we hear most in Milford, from the old blocks near the Little Miami to the apartment complexes.',
   localFaqs: [
     {
       q: 'As a renter, can I have a ceiling fan installed in Milford?',
-      a: 'Your landlord or property manager has to say yes and set up our visit. Ohio law, ORC 5321.04 (A)(4), makes an owner responsible for keeping electrical fixtures they provided in good and safe working order, a landlord’s fan included. A tenant may still pop fresh batteries into the remote or flip its winter switch. We hang fans, not leases.',
+      a: 'Your landlord or property manager has to say yes and set up our visit. Ohio law, ORC 5321.04 (A)(4), makes an owner responsible for keeping electrical fixtures they provided in good and safe working order, a landlord’s fan included. That leaves the small things to you, such as popping fresh batteries into the remote or flipping its winter switch. We hang fans, not leases.',
     },
     {
       q: 'What’s usually above the ceiling in an older house near Main Street?',
@@ -27,7 +27,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Milford',
-        body: 'Rooms here range from cramped upstairs bedrooms in pre-war houses to wide living areas in newer apartments, so buy for the room, not the sale. A tight room wants a short blade sweep, and a wide one wants more reach. Low ceilings take a hugger mount that tucks up close. Tall or sloped ones take a down rod. Covered porches need a weather-rated fan. Where one ceiling fixture is the room’s only light, a fan with a built-in light keeps it usable at night. More airflow on the label means more air for the same size of fan.',
+        body: 'Rooms here range from cramped upstairs bedrooms in pre-war houses to wide living areas in newer apartments, so buy for the room, not the sale. A tight room wants a short blade sweep and a wide one wants more reach, and the ceiling decides the mount: low ones take a hugger that tucks up close, while tall or sloped ones take a down rod. Covered porches need a weather-rated fan. Where one ceiling fixture is the room’s only light, a fan with a built-in light keeps it usable at night, and between two fans of the same size, more airflow on the label means more air moved.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Milford',
@@ -35,7 +35,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Milford',
-        body: 'Older houses near the river can feel drafty, and the heat that does stay drifts to the ceiling and the second floor. Reverse the fan to clockwise at its lowest speed for the cold months, and it pushes that warmth back along the walls. Rooms even out top to bottom, and the furnace or heat pump does a little less. A fan mounted on a proper box runs safely either way.',
+        body: 'Older houses near the river can feel drafty, and the heat that does stay drifts to the ceiling and the second floor. Reverse the fan to clockwise at its lowest speed for the cold months, and it pushes that warmth back down along the walls, so rooms even out top to bottom and the furnace or heat pump does a little less. A fan mounted on a proper box runs safely in either direction.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a ceiling fan install in Milford?',
-        a: 'What we find in the box. It’s a flat rate, quoted after we look. An existing fan-rated box keeps it short. Replacing the box, a tall ceiling, fresh cable, a new switch or an outdoor rating add labor. Landlords get a per-unit price, and financing is open to qualifying homeowners.',
+        a: 'What we find in the box sets it, so the flat rate is quoted after we look. An existing fan-rated box keeps it short, while replacing the box, a tall ceiling, fresh cable, a new switch or an outdoor rating add labor. Landlords get a per-unit price, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Will a fan hold up on a vaulted ceiling in Milford?',

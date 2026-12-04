@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills is known for Tudor Revival, Dutch Colonial and bungalow houses, and when the utility pulls a meter on one of them, the house stays dark until our licensed electrician has mended the owner’s gear and, nearly every time, an inspector has okayed it. Census figures for the area put roughly four in ten homes at 1939 or earlier, which is where a first panel or tired grounding tends to turn up. The bigger apartment buildings nearby bring shared meter banks instead. We look, then quote on paper.',
   emergencyParagraph:
-    'Lose the service in Paddock Hills and the furnace, the air conditioner and the basement sump all fall silent, with the damage compounding by the day. Stay well clear of a meter box hanging off the brick. Report fallen wires to 911 first, then Duke Energy Ohio. We can usually have an electrician on your porch that day, weekends included.',
+    'Lose the service in Paddock Hills and the furnace, the air conditioner and the basement sump all fall silent, with the damage compounding by the day. If the meter box is hanging off the brick, stay well clear of it, and if wires are down, report them to 911 first, then Duke Energy Ohio. Once the scene is safe, we can usually have an electrician on your porch that day, weekends included.',
   commonIntro:
     'Here is what usually sits behind a disconnection in Paddock Hills, house or apartment:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Paddock Hills',
-        body: 'Four findings earn most red tags on these streets, an unsafe panel, absent grounding, bare conductors or wiring no permit ever covered. The tag is a refusal, and scrubbing away the scorch marks won’t change the utility’s mind. Only a repair of the real cause by our licensed electrician, followed by an inspector’s approval, gets it removed. Hang on to the tag or hanger; the printed reason saves us diagnosis time. Locks and pulled meters stay as the utility left them. In Ohio that equipment is protected by criminal tampering law, and powering a faulted service would simply restore the hazard.',
+        body: 'Four findings earn most red tags on these streets: an unsafe panel, absent grounding, bare conductors or wiring no permit ever covered. The tag is a refusal, and scrubbing away the scorch marks won’t change the utility’s mind. Only a repair of the real cause by our licensed electrician, followed by an inspector’s approval, gets it removed. Hang on to the tag or hanger, because the printed reason saves us diagnosis time. Until then, locks and pulled meters stay as the utility left them, since in Ohio that equipment is protected by criminal tampering law, and powering a faulted service would simply restore the hazard.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Paddock Hills',
-        body: 'A service that’s been dead for a long stretch gets a slower restart in Paddock Hills, since a pre-1940 house may hide a panel or ground far off today’s code. One look tells us whether a brief inspection will do or the panel must go, and you hear that before work begins. Refitting the old service or building a right-sized new one costs the same labour, permit and inspection, so we quote the pair.',
+        body: 'A service that’s been dead for a long stretch gets a slower restart in Paddock Hills, since a pre-1940 house may hide a panel or ground far off today’s code. One look tells us whether a brief inspection will do or the panel must go, and you hear that before work begins. Refitting the old service and building a right-sized new one carry the same labor, permit and inspection, so we quote the pair side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How long is the wait for power in Paddock Hills?',
-        a: 'Often the repair is a single day’s work. The inspection sets the rest of the timeline, and the inspector chooses that date, not us. Requesting it alongside the repair booking trims the outage more than any other step, so we never wait until afterwards.',
+        a: 'Often the repair itself is a single day’s work. The inspection sets the rest of the timeline, and the inspector chooses that date, not us. Because of that, we request the inspection at the same time you book the repair rather than waiting until afterwards, which trims the outage more than any other step.',
       },
       {
         q: 'Can I break the meter lock and restore power in Paddock Hills?',

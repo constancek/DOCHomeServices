@@ -8,7 +8,7 @@ export const bellevue: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you change an outside light on a historic house in Bellevue?',
-      a: 'We can. Indoor fixtures are everyday work. When the house falls inside the Fairfield Avenue or Taylor’s Daughters local historic district, we check with the city first before any exterior light is changed. After that, the new fixture is mounted and wired to code at the price you approved.',
+      a: 'We can. Indoor fixtures are everyday work, and an exterior light takes one extra step. When the house falls inside the Fairfield Avenue or Taylor’s Daughters local historic district, we check with the city before any exterior light is changed. Once that is settled, the new fixture is mounted and wired to code at the price you approved.',
     },
     {
       q: 'Will my plaster ceiling hold a heavy chandelier?',
@@ -27,15 +27,15 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Bellevue',
-        body: 'Owners updating an older house room by room in Bellevue often find a dated fixture is the easiest thing to retire. Should a light go dark, try a known-good bulb, flick the switch, scan the panel for a tripped breaker, and confirm a dimmer, if there is one, carries an LED rating. Once the old fixture is lowered, the box, the conductors and the ground get a close look, and in pre-war plaster at least one usually needs work. Code shortfalls are corrected, and the new fixture is mounted, wired and switched on before we leave.',
+        body: 'Owners updating an older house room by room in Bellevue often find a dated fixture is the easiest thing to retire. If a light simply goes dark, try a known-good bulb, flick the switch, scan the panel for a tripped breaker, and confirm a dimmer, if there is one, carries an LED rating before deciding on a new fixture. Once the old fixture is lowered, the box, the conductors and the ground get a close look, and in pre-war plaster at least one of them usually needs work. Code shortfalls are corrected, and the new fixture is mounted, wired and switched on before we leave.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Bellevue',
-        body: 'Chandeliers call for a box rated to their weight, and fan-and-light combinations call for a fan-rated box. Behind old plaster in Bellevue, a small box meant for a single bulb is common, so we take it out and anchor a proper one to the framing. Plenty of these old ceilings lack a ground wire, which gets handled before some fixtures can go up. Lighting a new spot needs fresh cable, maybe another switch, and generally a permit. Campbell County Planning, Zoning and Building Inspection takes electrical permits for Bellevue, and we file it.',
+        body: 'Chandeliers call for a box rated to their weight, and fan-and-light combinations call for a fan-rated box. Behind old plaster in Bellevue, a small box meant for a single bulb is common, so we take it out and anchor a proper one to the framing. Plenty of these old ceilings also lack a ground wire, and that gets handled before some fixtures can go up. Lighting a brand-new spot is a bigger step, since it needs fresh cable, maybe another switch, and generally a permit. Campbell County Planning, Zoning and Building Inspection takes electrical permits for Bellevue, and we file it.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Bellevue',
-        body: 'LED fixtures fit an old house well, because LED bulbs cast strong, steady light on less electricity, stay cool and rarely need replacing. A kitchen in Bellevue is usually best with a ceiling light plus pendants or counter lights. Light the dining table from above, give a front parlor layered light, and put enough fixtures along a long hall or stair to wipe out the shadows.',
+        body: 'LED fixtures fit an old house well, because LED bulbs cast strong, steady light on less electricity, stay cool and rarely need replacing. Where they go depends on the room. A kitchen in Bellevue is usually best with a ceiling light plus pendants or counter lights, the dining table wants light from above, a front parlor does well with layered light, and a long hall or stair needs enough fixtures along it to wipe out the shadows.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'Do LED fixtures work in an older house?',
-        a: 'Very well. Today’s fixtures are made around LED bulbs. Their light holds steady on less electricity, they stay cool, and they seldom need changing, a plus over a tall stair. An older dimmer on the circuit gets checked for LED compatibility.',
+        a: 'Very well, since today’s fixtures are made around LED bulbs. Their light holds steady on less electricity, they stay cool, and they seldom need changing, a plus over a tall stair. The one thing to watch is an older dimmer on the circuit, which we check for LED compatibility.',
       },
     ],
   },

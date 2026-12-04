@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Around Goshen, the houses split into two camps, and the air problems split with them. The old crossroads village on State Route 28 is where Census figures count a third of homes from 1939 or earlier, and those draft-prone places usually come with a damp cellar. Across the wider township the median home is from 1983, and those tighter houses bottle up stale air and kitchen smells. An air test comes before any advice, and you agree to the price first. A dirty filter gets called just that.',
+    'Around Goshen, the houses split into two camps, and the air problems split with them. The old crossroads village on State Route 28 is where Census figures count a third of homes from 1939 or earlier, and those draft-prone places usually come with a damp cellar. Across the wider township the median home is from 1983, and those tighter houses bottle up stale air and kitchen smells instead. Because the cause differs so much from house to house, an air test comes before any advice, and you agree to the price first. If the culprit is a dirty filter, we call it just that.',
   commonIntro:
     'In older houses near the center of Goshen and newer ones across the township, these are the complaints we hear:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'An air system makes sense if a family member has allergies or asthma, if the cellar smells musty, or if winter air dries your skin until it cracks. Pets and a stuffy, tight newer house are other good reasons. Skip it if the filter is just clogged, because a clean one may be all you need. One stuffy room may be fine with a portable unit. A leak causing mold gets fixed before anything else. You can help yourself by running bath and kitchen fans and replacing a filter the moment it looks dirty.',
+        body: 'An air system makes sense if a family member has allergies or asthma, if the cellar smells musty, or if winter air dries your skin until it cracks, and pets or a stuffy, tight newer house are other good reasons. Skip it if the filter is just clogged, because a clean one may be all you need, and one stuffy room may be fine with a portable unit. A leak causing mold gets fixed before anything else, since cleaning the air won’t stop the source. Between visits, you can help yourself by running bath and kitchen fans and replacing a filter the moment it looks dirty.',
       },
       {
         title: 'Humidity and Filtration for Homes in Goshen',
@@ -40,7 +40,7 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Around Goshen, homeowners hire us because we read the air before recommending anything. Every technician is licensed, insured, background-checked and drug-tested, and our family-owned company has been doing this work since 1993.',
+      'Around Goshen, homeowners hire us because we read the air before recommending anything, and the people doing that reading are ones you can trust inside your house. Every technician is licensed, insured, background-checked and drug-tested, and our family-owned company has been doing this work since 1993.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality equipment cost in Goshen?',

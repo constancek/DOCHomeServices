@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Fort Mitchell has more renters than its old houses suggest: Census figures show 41.7% of homes rented, many in buildings of three or more units, where a furnace sits in a closet or a building system heats everyone, and replacing it is up to the owner. The houses range from 1910s streets off Dixie Highway to 1970s builds. In the older ones, a high-efficiency unit means retiring the masonry chimney vent for PVC through a wall, plus a drain. We price first and will say if a repair is enough.',
+    'Fort Mitchell has more renters than its old houses suggest: Census figures show 41.7% of homes rented, many in buildings of three or more units, where a furnace sits in a closet or a building system heats everyone, and replacing it is up to the owner. The houses themselves range from 1910s streets off Dixie Highway to 1970s builds, and that age changes the job. In the older ones, a high-efficiency unit means retiring the masonry chimney vent for PVC through a wall, plus a drain. Whatever the house, we price first and will say if a repair is enough.',
   emergencyParagraph:
-    'Babies, elders and the sick can’t ride out Fort Mitchell’s January lows near 23F (NOAA) without heat. If you smell gas, skip the switches and call the gas company from the street. A CO alarm empties the building first. A cracked heat exchanger stays off. We install stocked furnaces same day on most calls, weekends too, or explain why not.',
+    'Babies, elders and the sick can’t ride out Fort Mitchell’s January lows near 23F (NOAA) without heat, and the safety steps come before anything else. If you smell gas, skip the switches and call the gas company from the street. If a CO alarm sounds, empty the building first. A furnace with a cracked heat exchanger stays off. We install stocked furnaces same day on most calls, weekends too, or explain why not.',
   commonIntro:
     'From apartment closets to old basements in Fort Mitchell, these are the usual reasons a furnace gets replaced:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Furnace Installation',
     whyParagraph:
-      'Apartment closets, old basements off Dixie Highway and owners with several units are all part of our work in Fort Mitchell. Family owned since 1993, licensed and insured, with a flat price before any work.',
+      'Apartment closets, old basements off Dixie Highway and owners with several units are all part of our work in Fort Mitchell. We have been family owned since 1993, we are licensed and insured, and you get a flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost for a house or apartment in Fort Mitchell?',
-        a: 'One flat rate, quoted before work. It depends on gas or electric, the heating load, the venting, the ductwork and the access. A closet furnace in a 1970s apartment and a basement unit in a 1920s house are different jobs. Landlords can get one quote covering several units. Financing is available.',
+        a: 'One flat rate, quoted before work. It depends on gas or electric, the heating load, the venting, the ductwork and the access, which is why a closet furnace in a 1970s apartment and a basement unit in a 1920s house are different jobs. Landlords can get one quote covering several units, and financing is available.',
       },
       {
         q: 'When should a landlord replace a failing furnace in Fort Mitchell?',

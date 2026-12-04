@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was platted along the railroad in 1868 and annexed by Cincinnati in 1912, and Census figures show close to two in three households there renting, so a charger is often the landlord’s project. Roughly a third of the buildings predate 1940, and a house that old may still carry its first modest service. Panels from the postwar decades tend to be full. We look over the panel, do the load math, tell you if Level 1 will cover it, and the owner signs off on a fixed price.',
+    'Hartwell was platted along the railroad in 1868 and annexed by Cincinnati in 1912, and roughly a third of its buildings predate 1940. A house that old may still carry its first modest service, while panels from the postwar decades tend to be full. Census figures also show close to two in three households renting, so a charger is often the landlord’s project. We look over the panel, do the load math, tell you if Level 1 will cover it, and the owner signs off on a fixed price.',
   commonIntro:
     'Where most homes are rented and plenty sit in apartment buildings, these four situations account for most charger requests we get from Hartwell.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Hartwell',
-        body: 'Not every driver in Hartwell needs a charger. Short hops around the neighborhood can live on the Level 1 cord that came with the car, plugged into ordinary 120-volt power and gaining a few miles an hour. If the car parks beside a dependable outlet, that’s fine, and you can skip calling us. Give that outlet a circuit of its own, plug the cord in directly, and stop using any receptacle that’s aging, loose or warm. A daily commute down I-75 or a second EV is when Level 2 on a dedicated 240-volt line earns its cost. A car parked on the street usually can’t charge from the house.',
+        body: 'Not every driver in Hartwell needs a charger. Short hops around the neighborhood can live on the Level 1 cord that came with the car, plugged into ordinary 120-volt power and gaining a few miles an hour. If the car parks beside a dependable outlet, that’s fine, and you can skip calling us, as long as you give that outlet a circuit of its own, plug the cord in directly and stop using any receptacle that’s aging, loose or warm. A daily commute down I-75 or a second EV is when Level 2 on a dedicated 240-volt line earns its cost. Parking decides a lot too, because a car parked on the street usually can’t charge from the house.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Hartwell',
-        body: 'An older building isn’t automatically out of the running in Hartwell, since the load calculation decides, not the year on the deed. Capacity to spare means a circuit for the charger alone. A shortfall means the owner compares a load-management device with a panel or service upgrade, priced side by side. As a City of Cincinnati neighborhood, Hartwell has its electrical permits reviewed and inspected by Inspection Bureau, Inc. (IBI), and we pull ours there.',
+        body: 'An older building isn’t automatically out of the running in Hartwell, since the load calculation decides, not the year on the deed. If the panel has capacity to spare, the charger gets a circuit of its own. If it falls short, the owner compares a load-management device with a panel or service upgrade, priced side by side. Whichever path you take, Hartwell is a City of Cincinnati neighborhood, so its electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we pull ours there.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Hartwell Choose Us for EV Charger Installation',

@@ -31,7 +31,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mulberry',
-        body: 'Houses built since 1980 often have fixtures in sensible places and the wrong lamps inside them. Changing to LED retires filament bulbs that wasted most of their power as heat, swapping in lamps that make light straight from a semiconductor, so they draw less, stay cool above the drywall and need replacing rarely. We tour the rooms and how you use them, suggest fixtures and spots, plan connections, fit recessed lights, strip lighting or new fixtures, and measure brightness. Code compliance is checked before we wrap up. Should a light stop, a spare bulb and a look at the switch and breaker come first.',
+        body: 'Houses built since 1980 often have fixtures in sensible places and the wrong lamps inside them. Changing to LED retires filament bulbs that wasted most of their power as heat, swapping in lamps that make light straight from a semiconductor, so they draw less, stay cool above the drywall and need replacing rarely. The work starts with a tour of the rooms and how you use them, then we suggest fixtures and spots, plan connections, fit recessed lights, strip lighting or new fixtures, and measure brightness, checking code compliance before we wrap up. Down the road, should a light stop, a spare bulb and a look at the switch and breaker come first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mulberry',
@@ -48,7 +48,7 @@ export const mulberry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Mulberry?',
-        a: 'LED fixtures are inexpensive, so labour and wiring set the total. Recessed housings, cabinet feeds, an extra circuit and replacement dimmers move it most. You get a flat quote before we begin, based on how many lights, how involved the job turns out and the style you pick. Qualifying homeowners can finance.',
+        a: 'LED fixtures are inexpensive, so labor and wiring set the total, with recessed housings, cabinet feeds, an extra circuit and replacement dimmers moving it most. You get a flat quote before we begin, based on how many lights, how involved the job turns out and the style you pick. Qualifying homeowners can finance.',
       },
       {
         q: 'Why do new LED bulbs flicker in my recessed cans?',

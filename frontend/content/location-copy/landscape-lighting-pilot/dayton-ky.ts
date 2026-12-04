@@ -12,11 +12,11 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'Will landscape lights hold up near the river in Dayton?',
-      a: 'The floodwall has protected the city since 1981. If a fixture, splice or transformer ever sits under water, we check it before the system goes back on. We use sealed connections and wet-location fixtures, which recover far better than twist-ons.',
+      a: 'They can, with the right parts. The floodwall has protected the city since 1981, and we still build for water by using sealed connections and wet-location fixtures, which recover far better than twist-ons. If a fixture, splice or transformer ever sits under water, we check it before the system goes back on.',
     },
     {
       q: 'I rent a house in Dayton. Can I have landscape lights put in?',
-      a: 'Only once the owner agrees, and the owner or a property manager does the booking, since stakes and wire stay behind when you move. Many landlords want a lit front walk for tenants coming home late. We plan it with whoever holds the deed.',
+      a: 'Only once the owner agrees, and the owner or a property manager does the booking, since stakes and wire stay behind when you move. It is often an easy yes, because many landlords want a lit front walk for tenants coming home late. We plan the layout and price with whoever holds the deed.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const daytonKy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians shape the plan around your narrow lot and old stonework, gel-seal every joint on burial-rated wire and pick a transformer bigger than today’s load. You approve one fixed figure before any digging.',
+      'Licensed electricians shape the plan around your narrow lot and old stonework in Dayton, gel-seal every joint on burial-rated wire and pick a transformer bigger than today’s load, leaving room for lights you add later. You approve one fixed figure before any digging.',
     sharedFaqs: [
       {
         q: 'How is landscape lighting priced for a house in Dayton?',
@@ -56,7 +56,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'In Dayton, what helps landscape lighting last through cold weather?',
-        a: 'Northern Kentucky sees about 100 nights at or below freezing a year (NOAA). Burial-rated wire, wet-location fixtures and gel-sealed joints stand up to that. A transformer working well under its limit, hung out of the snow, is the other half of a system that lasts.',
+        a: 'Northern Kentucky sees about 100 nights at or below freezing a year (NOAA), so every part outside has to take repeated cold. Burial-rated wire, wet-location fixtures and gel-sealed joints stand up to that. The other half of a system that lasts is a transformer working well under its limit, hung out of the snow.',
       },
     ],
   },

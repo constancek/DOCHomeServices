@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Nearly one home in five in St. Bernard is half of a two-unit building, by Census figures, and both halves usually share a single line to the street. The median house dates from 1955, and a third predate 1940, which means many clay or cast-iron laterals with joints roots can work into. The village also sits on low Mill Creek ground. Tenants should report backups to their landlord. You approve a written flat price before we touch the pipe.',
+    'Nearly one home in five in St. Bernard is half of a two-unit building, by Census figures, and both halves usually share a single line to the street, so a backup on one side can reach both. The median house dates from 1955, and a third predate 1940, which means many clay or cast-iron laterals with joints roots can work into, and the village sits on low Mill Creek ground besides. Tenants should report backups to their landlord, and once we’re called, you approve a written flat price before we touch the pipe.',
   emergencyParagraph:
     'In a double, one blockage can flood both units, and that water is contaminated, so youngsters and pets need to stay well back. Both households should stop running water. When the level keeps climbing and the main shutoff is within safe reach, shut it. A plumber usually reaches backup calls the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in St. Bernard',
-        body: 'Our camera enters at the cleanout before any tool does, and the owner sees roots, silt or a split joint for what they are. A cable machine or a jetter, chosen to suit the blockage, opens the line, and the camera goes back down to inspect the pipe beyond it. Broken pipe means a written flat figure first and excavation only after you sign. Pipe with walls still whole is often relined in place, while a caved or parted length is cut out and renewed. We mark which side of the lot line holds the fault and keep the video for your file.',
+        body: 'Our camera enters at the cleanout before any tool does, and the owner sees roots, silt or a split joint for what they are. A cable machine or a jetter, chosen to suit the blockage, opens the line, and the camera goes back down to inspect the pipe beyond it. If that second look finds broken pipe, its condition sets the repair: walls still whole are often relined in place, while a caved or parted length is cut out and renewed. Either way you get a written flat figure first, and excavation happens only after you sign. We mark which side of the lot line holds the fault and keep the video for your file.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in St. Bernard',

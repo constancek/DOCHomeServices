@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Families from Maine founded this village in 1815, but almost none of today’s houses are that old. Census figures put the median home in Maineville at 2004, mostly detached houses in subdivisions. They tend to arrive with builder lights at the door and garage, a deck or patio out back and beds of young trees that sit unlit. About a quarter of homes are rented, and apartment buildings handle their own grounds. We walk the yard, test the circuit and quote before any digging.',
+    'Families from Maine founded this village in 1815, but almost none of today’s houses are that old. Census figures put the median home in Maineville at 2004, mostly detached houses in subdivisions. They tend to arrive with builder lights at the door and garage, a deck or patio out back and beds of young trees that sit unlit after dark. About a quarter of homes are rented, and apartment buildings handle their own grounds. For any yard we light, we walk it first, test the circuit and quote before any digging.',
   commonIntro:
     'Newer subdivision homes set the pattern for nearly every lighting job in Maineville. These four signs keep appearing.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Maineville',
-        body: 'House-mounted lights on a newer home here, meaning the front entry, the coach lights by the garage and motion heads watching the drive and back door, are line-voltage. Yard pieces, from path stakes and uplights to well lights and deck lights, are low-voltage and fed by a 12-volt transformer. All of it needs a wet-location rating, because indoor fixtures put outside quit in a season or two. LED outlasts the bulbs builders installed and uses less power. If a light goes dark, look at the bulb, the switch, the breaker, any tripped GFCI and the photocell.',
+        body: 'House-mounted lights on a newer home here, meaning the front entry, the coach lights by the garage and motion heads watching the drive and back door, are line-voltage. Yard pieces, from path stakes and uplights to well lights and deck lights, are low-voltage and fed by a 12-volt transformer. All of it needs a wet-location rating, because indoor fixtures put outside quit in a season or two. LED outlasts the bulbs builders installed and uses less power. When one does go dark, look at the bulb, the switch, the breaker, any tripped GFCI and the photocell before assuming the fixture has failed.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Maineville',
@@ -35,7 +35,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Maineville',
-        body: 'A young yard in Warren County still freezes hard, with January lows near 23°F on NOAA records. Cheap cable cracks first. Ours is rated for outdoor burial, every splice is sealed, GFCI guards the feed, and a new circuit appears only when the load needs one. We match the transformer to the run so far beds glow like near ones. For building work the village points residents to the Warren County Building Department, where we file any needed permit.',
+        body: 'A young yard in Warren County still freezes hard, with January lows near 23°F on NOAA records, and that cold is where cheap cable cracks first. Ours is rated for outdoor burial, every splice is sealed, GFCI guards the feed, and a new circuit appears only when the load needs one. We match the transformer to the run so far beds glow like near ones. For building work the village points residents to the Warren County Building Department, where we file any needed permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const maineville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does outdoor lighting installation cost in Maineville?',
-        a: 'Your number grows with each fixture you add, and it shifts depending on which ones mount to siding versus stakes powered by a transformer, how long the trench back to the panel runs, and whether a circuit is added. Wiring in a newer house is usually simple to tap. You get a flat rate first, and qualifying homeowners can finance.',
+        a: 'Your number grows with each fixture you add, and it shifts depending on which ones mount to siding versus stakes powered by a transformer, how long the trench back to the panel runs, and whether a circuit is added. Wiring in a newer house is usually simple to tap, which helps. You get a flat rate first, and qualifying homeowners can finance.',
       },
       {
         q: 'How long does it take to install outdoor lighting in Maineville?',

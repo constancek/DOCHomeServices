@@ -31,16 +31,16 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Madeira',
-        body: 'A single back bedroom gets single-zone, its own head and outdoor unit; an addition plus a basement rec room can share one outdoor unit as multi-zone. Every room’s load is worked out on its own, since a head sized too big chills the room, cuts out and leaves it muggy. Heads go high on a wall, clear of curtains, and the line set runs down the outside wall in a paintable cover. Each system takes its own circuit, and some mid-century panels need work first. A mini-split heats too, though most owners here keep the gas furnace for the hardest cold.',
+        body: 'A single back bedroom gets single-zone, with its own head and outdoor unit, while an addition plus a basement rec room can share one outdoor unit as multi-zone. Every room’s load is worked out on its own, since a head sized too big chills the room, cuts out and leaves it muggy. Heads go high, clear of curtains, and outside the line set runs down the wall in a paintable cover. Each system takes its own circuit, and some mid-century panels need work before they can carry it. A mini-split heats too, though most owners here keep the gas furnace for the hardest cold.',
       },
       {
         title: 'Financing a Mini-Split in Madeira',
-        body: 'Financing is on offer for a mini-split in Madeira. Approval comes with an instant credit decision, and there’s no charge for clearing the balance early. The flat-rate price is fixed and signed before we begin, so the financed amount is exactly the quote. Many owners start with the bedroom that bothers them most and add the rec room or the addition in a later year.',
+        body: 'Financing is on offer for a mini-split in Madeira, with an instant credit decision on approval and no charge for clearing the balance early. The flat-rate price is fixed and signed before we begin, so the financed amount is exactly the quote and never grows partway through. That lets many owners start with the bedroom that bothers them most and add the rec room or the addition in a later year.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We know east-side houses from the 1950s and the rooms their ducts never reached. Technicians are licensed, insured, background-checked and drug-tested, the company has been family owned since 1993, and the price is agreed first.',
+      'We know east-side houses from the 1950s and the rooms their ducts never reached, which is where most mini-splits go. Technicians are licensed, insured, background-checked and drug-tested, the company has been family owned since 1993, and the price is agreed first.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Madeira?',

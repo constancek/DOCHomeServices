@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'South Lebanon was called Deerfield until 1871, but most of it is new: Census figures put the median home at 2007, with the furnace in a basement or utility room, venting run. Gas heats 54.8% of homes, electricity 40.1%, heat pumps and baseboard included. The old riverfront along South Main and King Avenue is different. Basements there take water when the Little Miami climbs, and a furnace that has been underwater gets replaced, never restarted. You get a fixed figure first, and we’ll say if a repair will do.',
+    'South Lebanon was called Deerfield until 1871, but most of it is new: Census figures put the median home at 2007, with the furnace in a basement or utility room and the venting already run. Gas heats 54.8% of homes and electricity 40.1%, heat pumps and baseboard included. The old riverfront along South Main and King Avenue is different, because basements there take water when the Little Miami climbs, and a furnace that has been underwater gets replaced, never restarted. Wherever you live in town, you get a fixed figure first, and we’ll say if a repair will do.',
   emergencyParagraph:
-    'A dead-cold house on a 23F January night is dangerous for babies, older relatives and anyone ill. If you smell gas, step outside without touching a switch, then call the gas company. A carbon monoxide alarm means getting out first. Most cracked heat exchangers or no-heat calls get same-day replacement when stocked, weekends included, or a frank answer.',
+    'A dead-cold house on a 23F January night is dangerous for babies, older relatives and anyone ill. If you smell gas, step outside without touching a switch, then call the gas company, and if a carbon monoxide alarm sounds, get out first. Most cracked heat exchangers or no-heat calls get a same-day replacement when the furnace is stocked, weekends included, or a frank answer.',
   commonIntro:
     'Across the new subdivisions and old river streets of South Lebanon, these are the signs a furnace is finished:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in South Lebanon, and When a Repair Will Do',
-        body: 'The address doesn’t decide; the furnace does. A newer one that’s lost a lone igniter, flame sensor, pressure switch, blower motor or control board needs fixing, and the estimate will say repair. A heat exchanger with a crack can push carbon monoxide into the house, so that unit stays dark and is replaced. So is one that breaks every winter, depends on discontinued parts, or leaves the far bedrooms cold after fix upon fix. Floodwater in the controls lands on that list as well. Some owners would rather replace in October than bet on January. We price it both ways.',
+        body: 'The address doesn’t decide; the furnace does. A newer one that’s lost a lone igniter, flame sensor, pressure switch, blower motor or control board needs fixing, and the estimate will say repair, because one worn part doesn’t condemn a sound furnace. The picture changes when the problem is the furnace itself. A heat exchanger with a crack can push carbon monoxide into the house, so that unit stays dark and is replaced. So is one that breaks every winter, depends on discontinued parts, or leaves the far bedrooms cold after fix upon fix, and floodwater in the controls lands on that list as well. Between those two ends, some owners would rather replace in October than bet on January, so we price it both ways and let you weigh them.',
       },
       {
         title: 'Choosing the Right New Furnace in South Lebanon',
@@ -46,7 +46,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a new furnace cost in South Lebanon?',
-        a: 'One flat figure, quoted after we see the setup and before work begins. Fuel, the heat your home needs, flue work, duct changes and access drive it. Newer basements tend to be simple; cleanup around a flooded old unit can add labor. Financing is available.',
+        a: 'You get one flat figure, quoted after we see the setup and before work begins. What drives that number is the fuel, the heat your home needs, flue work, duct changes and how easy the furnace is to reach. Newer basements tend to make for a simple swap, while cleanup around a flooded old unit can add labor. Whatever the figure comes to, financing is available.',
       },
       {
         q: 'How can I tell whether to repair or replace a furnace in South Lebanon?',

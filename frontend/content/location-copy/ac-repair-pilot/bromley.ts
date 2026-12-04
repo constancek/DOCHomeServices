@@ -4,13 +4,13 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'Most Bromley AC calls are at detached houses that went up long before central air. Census figures put 51.7% of Bromley’s homes at 1939 or earlier, so the condenser out back was added decades after the house. Gas heat is the norm, which means the cooling coil usually sits on the furnace, often in a basement close to the river. Owners live in most of these houses, so you usually book the repair yourself. We find the failed part and give you the price before we start.',
   emergencyParagraph:
-    'Lose cooling in a Bromley heat wave and older residents and small kids suffer first, so check on anyone living alone. CVG sees 21 or 22 days past 90 degrees most years, going by National Weather Service records. Our crews repair heat pumps and central air in Bromley, mostly same day, Saturdays and Sundays too.',
+    'Lose cooling during a heat wave in Bromley and older residents and small kids suffer first, so check on anyone living alone. Heat like that is routine here: CVG sees 21 or 22 days past 90 degrees most years, going by National Weather Service records. Our crews repair heat pumps and central air in Bromley, mostly same day, Saturdays and Sundays too.',
   commonIntro:
     'Nearly every Bromley home is a detached house, many from before 1940, with cooling added decades later. These are the faults we fix most:',
   localFaqs: [
     {
       q: 'My Bromley basement flooded. Is my AC safe to run?',
-      a: 'Not until a technician has checked it. When the Ohio rose in April 2025, the mayor estimated 20 to 30 Bromley basements took water, and in gas-heated homes the furnace and cooling coil often sit down there. Water can ruin the blower motor and the controls, so leave the system off at the breaker until it’s tested.',
+      a: 'Not until a technician has checked it. When the Ohio rose in April 2025, the mayor estimated 20 to 30 basements in Bromley took water, and in gas-heated homes the furnace and cooling coil often sit down there. Water can ruin the blower motor and the controls, so leave the system off at the breaker until it’s tested.',
     },
     {
       q: 'I have a heat pump, not a furnace. Do you fix those in Bromley?',
@@ -29,16 +29,16 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Bromley homeowners can settle some AC problems on their own. Put a new filter in, check that the thermostat is on cooling, and reset the condenser breaker one time. If it cools again, there’s nothing to book. Bring us in when that breaker refuses to hold, or the outdoor unit drones with its fan parked. Water around the furnace base is another reason. Our technician works through the furnace-side equipment and the unit outside, then spells out the problem without jargon. You see a fixed price, and no wrench turns without your go-ahead. Afterward we take a vent reading together.',
+        body: 'Homeowners in Bromley can settle some AC problems on their own. Put a new filter in, check that the thermostat is on cooling, and reset the condenser breaker one time. If it cools again, there’s nothing to book. Bring us in when that breaker refuses to hold, when the outdoor unit drones with its fan parked, or when water collects around the furnace base. Our technician works through the furnace-side equipment and the unit outside, then spells out the problem without jargon. You see a fixed price, no wrench turns without your go-ahead, and once the repair is done we take a vent reading together.',
       },
       {
         title: 'Repair or Replace Your AC in Bromley?',
-        body: 'The house’s age says little here, so find the nameplate on the outdoor unit. Almost no Bromley homes were built after 2000, so nearly every system was fitted to an older house, and some are close to worn out. One bad part on otherwise healthy equipment gets repaired. A seized compressor, or a coil that has leaked twice on an aging unit, points toward replacing it. Kentucky wants a permit for that swap, and Planning and Development Services of Kenton County issues Bromley’s; we arrange it. July and August Duke Energy Kentucky bills that keep climbing often flag a system slipping.',
+        body: 'The house’s age says little here, so find the nameplate on the outdoor unit. Almost no homes in Bromley were built after 2000, so nearly every system was fitted to an older house, and some are close to worn out. One bad part on otherwise healthy equipment gets repaired, while a seized compressor, or a coil that has leaked twice on an aging unit, points toward replacing it. Kentucky wants a permit for that swap, and Planning and Development Services of Kenton County issues the ones for Bromley; we arrange it. Your bills often hint at all this first, since July and August Duke Energy Kentucky bills that keep climbing often flag a system slipping.',
       },
     ],
     whyTitle: 'Why Bromley Homeowners Call Us',
     whyParagraph:
-      'In a city this small, word gets around about who did the job right. The technicians we send carry licenses and insurance, and financing is there when replacing beats repairing.',
+      'In a city this small, word gets around about who did the job right, and the technicians we send to fix an AC in Bromley carry licenses and insurance. When the numbers show replacing beats repairing, financing is there to spread the cost.',
     sharedFaqs: [
       {
         q: 'How much will my Bromley AC repair cost?',

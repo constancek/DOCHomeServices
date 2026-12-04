@@ -33,7 +33,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in the Villages of Roll Hill',
-        body: 'Kitchen drains at the complex fill with frying grease, cereal, noodles and disposal slurry, and in a shared building that mess travels. Tubs and showers gather hair and soap film, and with lots of children in a household it piles up quickly. Toilets usually come after that. Once drains in more than one apartment slow at the same time, the plug has moved past the units into the main they all drain into. Clearing it completely brings flow back to every apartment on that line and removes the trapped debris that makes a hallway smell.',
+        body: 'Kitchen drains at the complex fill with frying grease, cereal, noodles and disposal slurry, and in a shared building that mess travels. Tubs and showers gather hair and soap film, which piles up quickly in a household with lots of children, and toilets usually come after that. Once drains in more than one apartment slow at the same time, the plug has moved past the units into the main they all drain into. Clearing that main completely brings flow back to every apartment on the line and removes the trapped debris that makes a hallway smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in the Villages of Roll Hill',
@@ -41,7 +41,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in the Villages of Roll Hill',
-        body: 'A bottle of drain opener clears only a small channel, and in a shared line the rest of the clog simply moves along to another family. The chemicals also eat away at pipe over time. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that leaves inside older drains gives hair and soap a place to snag. Professional cleaning removes the buildup rather than tunneling through it.',
+        body: 'A bottle of drain opener clears only a small channel, and in a shared line the rest of the clog simply moves along to another family. The chemicals also eat away at pipe over time. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that leaves inside older drains gives hair and soap a place to snag. Professional cleaning removes that buildup from the pipe wall rather than tunneling through it, so the clog doesn’t just travel down the line.',
       },
     ],
     whyTitle: 'Why Residents and Managers in the Villages of Roll Hill Choose Us for Drain Cleaning',

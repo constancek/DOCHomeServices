@@ -4,7 +4,7 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Forestville is younger than most of the east side. By Census figures, 44.2% of its homes went up between 1980 and 1999, which usually means a condenser on a slab poured for it, ducts planned with cooling in mind and wiring already run to the spot. Most jobs here are a straight changeout. Roughly a third of households are tenants, many in big complexes, and those owners sign off themselves. The figure is written down before work, and a cheap part gets mentioned before any new system.',
   emergencyParagraph:
-    '90F shows up on about 21 days a year by National Weather Service count, and a home with no working AC on such a day is a hazard for grandparents, newborns and anyone with breathing problems. Most replacements happen the day of the call when our warehouse has the unit, weekends included.',
+    'By National Weather Service count, 90F shows up on about 21 days a year, and a home with no working AC on such a day is a hazard for grandparents, newborns and anyone with breathing problems. For that reason, most replacements happen the day of the call when our warehouse has the unit, weekends included.',
   commonIntro:
     'Much of Forestville was built in the 1980s and 1990s with central air from the start, and these are the signs an aging system there is through:',
   localFaqs: [

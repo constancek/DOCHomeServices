@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Behind many of the small houses along Sekitan and First Street in Addyston sits a garage with a single socket, wired by some long-ago owner off a kitchen circuit. Spreading light across that ceiling, on a feed sized for it, is the usual cure. Addyston Pipe and Steel built this village as a company town, and Census figures date the median home to 1965. Renters occupy more than half of them. We ask what the garage holds, trace its feed back to the panel, and name a price first.',
+    'Behind many of the small houses along Sekitan and First Street in Addyston sits a garage with a single socket, wired by some long-ago owner off a kitchen circuit. Spreading light across that ceiling, on a feed sized for it, is the usual cure. Addyston Pipe and Steel built this village as a company town, and Census figures date the median home to 1965, with renters occupying more than half of them, so the call comes from landlords as often as owners. Whoever books, we ask what the garage holds, trace its feed back to the panel, and name a price first.',
   commonIntro:
     'Landlords and owners near US 50 in Addyston tend to phone once a garage shows one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Addyston',
-        body: 'Our go-to for garages in Addyston is a shop-style LED fixture. Compared with the incandescent it replaces, it draws less electricity for more light, runs barely warm and seldom needs changing. A garage out back has no furnace, and NOAA puts the January normal low at CVG near 23°F, cold enough that bargain LEDs blink or sit dark, so we specify a fixture rated for it. A shade close to 4000K keeps the bench crisp, not blue. When one dies, swap the bulb, flip the wall switch and look at the breaker. Then we walk through the garage’s uses, its old wiring, placement, mounting and a test to code.',
+        body: 'Our go-to for garages in Addyston is a shop-style LED fixture. Compared with the incandescent it replaces, it draws less electricity for more light, runs barely warm and seldom needs changing. A garage out back has no furnace, and NOAA puts the January normal low at CVG near 23°F, cold enough that bargain LEDs blink or sit dark, so we specify a fixture rated for that cold. A shade close to 4000K keeps the bench crisp, not blue. If a light does die later, swap the bulb, flip the wall switch and look at the breaker before anything else. On the install itself, we walk through how you use the garage, check its old wiring, settle placement and mounting, and finish with a test to code.',
       },
       {
         title: 'Garage Lighting Layouts in Addyston',
@@ -35,7 +35,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Addyston',
-        body: 'Out front, a weather-rated lamp above the overhead door and a motion-sensing light along the side path help when you park late. A backyard garage often hangs off one tired circuit shared with half the house, and new fixtures can overload it. In that case a dedicated circuit goes in, priced first, and tool outlets can ride along on that visit so a second permit isn’t needed. We pull the permit where one is needed.',
+        body: 'Out front, a weather-rated lamp above the overhead door and a motion-sensing light along the side path help when you park late. Inside, the wiring is the bigger question, because a backyard garage often hangs off one tired circuit shared with half the house, and new fixtures can overload it. In that case a dedicated circuit goes in, priced first, with the permit pulled where one is needed, and tool outlets can ride along on that visit so a second permit isn’t needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures stand up to an unheated garage in Addyston?',
-        a: 'Cold-rated LED shop fixtures, in a neutral white that is easy on the eyes at a bench. Cheaper models may flicker or refuse to light on a freezing morning. Integrated units have no bulb, so upkeep means wiping garage dust off the lens, and when one wears out the whole fixture is swapped.',
+        a: 'Cold-rated LED shop fixtures, in a neutral white that is easy on the eyes at a bench, hold up best. The cold rating matters because cheaper models may flicker or refuse to light on a freezing morning in Addyston. These are integrated units with no bulb, so upkeep means wiping garage dust off the lens, and when one wears out the whole fixture is swapped.',
       },
     ],
   },

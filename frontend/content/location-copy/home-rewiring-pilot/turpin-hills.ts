@@ -31,7 +31,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Turpin Hills',
-        body: 'Usually the answer here is part of the house. Fresh lines for a remodeled kitchen, a few runs that flunk testing, a bedroom that keeps going dark, or grounded receptacles added where none exist are all partial. If aluminum or tired original cable shows up in room after room, a whole-home quote sits next to the partial one, covering new breakers, a balanced load and a panel upgrade when the panel can’t take the added circuits. The decision is yours. Try resetting the breaker once before calling, and if it holds, it may have been a one-time overload.',
+        body: 'Usually the answer here is part of the house. Fresh lines for a remodeled kitchen, a few runs that flunk testing, a bedroom that keeps going dark, or grounded receptacles added where none exist are all partial. If aluminum or tired original cable shows up in room after room, a whole-home quote sits next to the partial one, covering new breakers, a balanced load and a panel upgrade when the panel can’t take the added circuits, and the choice between the two is yours. Before any of that, try resetting the breaker once, and if it holds, it may have been a one-time overload.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Turpin Hills',
@@ -48,7 +48,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'Is it realistic to live at home during a rewire in Turpin Hills?',
-        a: 'Very. Almost every family does. We plan each shut-off in advance and tell you before it happens, and we keep the kitchen and a bathroom running through as much of the job as we can. Pets and home offices are worth mentioning up front so we can plan around them.',
+        a: 'Very realistic, and almost every family does it. We plan each shut-off in advance and tell you before it happens, and we keep the kitchen and a bathroom running through as much of the job as we can. Pets and home offices are worth mentioning up front so we can plan around them.',
       },
       {
         q: 'Why does a rewire need a licensed electrician in Turpin Hills?',

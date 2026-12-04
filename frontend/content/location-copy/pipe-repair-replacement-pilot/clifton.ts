@@ -4,7 +4,7 @@ export const clifton: LocationServiceCopy = {
   localParagraph:
     'Clifton was its own village until Cincinnati annexed it in 1893, and a lot of its plumbing followed soon after. Census figures give a median build year of 1938, and roughly six in ten buildings predate 1940, so we routinely meet soil stacks of bell-and-spigot iron and steel water pipe furred with rust. Almost two in three households rent. Owners, landlords and building managers book the work here, and tenants should flag a leak to management. Nobody pays until they’ve approved our flat number in writing.',
   emergencyParagraph:
-    'A cracked supply line upstairs can rain through two ceilings before anyone closes the main. Mold settling into soaked lath and drywall is hardest on residents with asthma. Lines run inside exterior walls freeze on the year’s worst nights. We dispatch to most burst pipes in Clifton on the day you call, weekends no exception.',
+    'A cracked supply line upstairs can rain through two ceilings before anyone closes the main, and the mold that settles into soaked lath and drywall afterward is hardest on residents with asthma. The coldest stretch of winter adds its own risk, since lines run inside exterior walls freeze on the year’s worst nights. We dispatch to most burst pipes in Clifton on the day you call, weekends no exception.',
   commonIntro:
     'Clifton’s pre-war houses and apartment blocks give these four signals most often.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Clifton',
-        body: 'In a building of several stories, the wet patch on a ceiling seldom sits under the leak. Water wanders along joists and pipe chases first. Our detection tools follow it back to the true source, which may be a slipped joint in a chase, a supply stop under a sink one flat up or scaled pipe in the cellar. We cut one small opening, make one repair, and the tenants in Clifton keep their walls.',
+        body: 'In a building of several stories, the wet patch on a ceiling seldom sits under the leak, because water wanders along joists and pipe chases first. Our detection tools follow it back to the true source, which may be a slipped joint in a chase, a supply stop under a sink one flat up or scaled pipe in the cellar. Knowing the exact spot means we cut one small opening and make one repair, and the tenants in Clifton keep their walls.',
       },
     ],
     whyTitle: 'Why Landlords, Managers and Tenants in Clifton Choose Us for Pipe Repair',

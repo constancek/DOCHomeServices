@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'Half or more of the homes in Monroe date from 2000 onward, per Census figures, and close to nine of every ten are freestanding. Pipes that new rarely fail of old age. Instead, a branch or a run of gusty weather hauls on the overhead wires till the mast bows or its cap rips away. A smaller pocket of older houses has original parts that have seen far more seasons. We look over the entire service entrance and fix the price before work.',
+    'Half or more of the homes in Monroe date from 2000 onward, per Census figures, and close to nine of every ten are freestanding. Service masts that new rarely fail of old age. Instead, a branch or a run of gusty weather hauls on the overhead wires till the mast bows or its cap rips away. A smaller pocket of older houses has original parts that have seen far more seasons and can give out on their own. Since the cause could be either, we look over the entire service entrance and fix the price before work.',
   emergencyParagraph:
     'Once a limb has ripped your mast from the siding, the cap is throwing off sparks or half the house has died, it’s urgent. Keep well away from any line in the grass and notify the utility, which may still have it energized. Someone from our crew can usually reach the house the same day for owner-side damage, weekends too.',
   commonIntro:
@@ -33,11 +33,11 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Monroe',
-        body: 'On newer houses, storms start nearly every mast repair we do. A bough across the lines from the pole hauls on the mast and leaves the pole alone, since the pole is the far firmer anchor. Strong gusts do it gradually. It turns serious once the lean cracks the roof boot or pulls the line clamp loose, because rain then gets in and the utility refuses to reconnect. Weather damage on the homeowner’s side is an insurance question, not a utility one. When branches are down, stand on the driveway and confirm the pipe is upright, the cap snug and the meter box flat.',
+        body: 'On newer houses, storms start nearly every mast repair we do. A bough across the lines from the pole hauls on the mast and leaves the pole alone, since the pole is the far firmer anchor, and strong gusts do the same thing gradually. A lean turns serious once it cracks the roof boot or pulls the line clamp loose, because rain then gets in and the utility refuses to reconnect. Weather damage on the homeowner’s side is an insurance question, not a utility one. So when branches are down, stand on the driveway and confirm the pipe is upright, the cap snug and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Monroe',
-        body: 'In Monroe, the homeowner is responsible for the cap, pipe, riser, conductors and meter box. Power is cut by the utility before work begins and comes back only once an inspector has passed the job. Our electrical work in between normally fills a single day. That reconnect hinges on the inspection, so we file the permit and book the inspector the day you schedule.',
+        body: 'In Monroe, the homeowner is responsible for the cap, pipe, riser, conductors and meter box. The utility cuts power before work begins, and it comes back only once an inspector has passed the job, with our electrical work in between normally filling a single day. Because the reconnect hinges on that inspection, we file the permit and book the inspector the day you schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mast repair priced in Monroe?',
-        a: 'One flat figure comes once we’ve inspected the service entrance. Whether it’s a repair or a full swap, how much wiring and flashing must be renewed, and the permit drive that figure. No work starts without your approval, and qualifying homeowners can use financing.',
+        a: 'You get one flat figure once we’ve inspected the service entrance. It’s driven by whether the job is a repair or a full swap, how much wiring and flashing must be renewed, and the permit. No work starts without your approval, and qualifying homeowners can use financing.',
       },
       {
         q: 'How long does it take to fix a mast in Monroe?',
@@ -54,7 +54,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Can wind alone damage the mast on a newer house?',
-        a: 'Yes. Steady wind tugs on the overhead line, the line tugs on the mast, and a mast can lean slowly until the roof flashing or wire hook gives. A falling limb does it in one go. Storms are the most common reason we get these calls.',
+        a: 'Yes. Steady wind tugs on the overhead line, the line tugs on the mast, and a mast can lean slowly until the roof flashing or wire hook gives. A falling limb does the same damage in one go, which is why storms are the most common reason we get these calls.',
       },
     ],
   },

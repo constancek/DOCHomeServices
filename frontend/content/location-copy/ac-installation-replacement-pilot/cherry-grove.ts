@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Cherry Grove is almost entirely single houses from one building wave. Census figures place 78.1% of homes between 1960 and 1979, and over nine in ten are owner-occupied, so the systems we pull out here tend to be second or third replacements on ductwork laid down when the house was new. Those duct runs are usually serviceable, though fifty-odd years leave seams leaking into attics and crawlspaces. We commit to a flat price before the old condenser is unhooked, and if a single part revives it, that comes first.',
   emergencyParagraph:
-    'It gets hot here too, around 21 days a year at 90F or beyond by National Weather Service figures. A house with no cooling is risky for older parents, babies and anybody with a heart or breathing condition. Leave off any breaker that trips the second you reset it. In-stock equipment usually goes in same day, weekends included.',
+    'It gets hot here too, around 21 days a year at 90F or beyond by National Weather Service figures, and a house with no cooling is risky for older parents, babies and anybody with a heart or breathing condition. If a breaker trips the second you reset it, leave it off until we arrive. When the equipment is in stock, it usually goes in the same day, weekends included.',
   commonIntro:
     'Throughout Cherry Grove, houses from the 1960s and 1970s tend to show the same handful of signs before an air conditioner gives out for good:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Cherry Grove, and When a Repair Will Do',
-        body: 'Fifty years on the house tells us nothing about the condenser out back, which may be a fairly recent model. When one component fails on a younger system, a run capacitor, a contactor, a fan motor, or a fitting with a slow refrigerant leak, the fix is cheap and we recommend it. When the compressor has seized, the indoor coil is leaking, repairs have become an annual habit, or nobody makes the parts anymore, replacement deserves a quote. An upstairs that stays warm whatever we fix counts as a sign too. Owners who replace in April skip the July wait. We lay out both.',
+        body: 'Fifty years on the house tells us nothing about the condenser out back, which may be a fairly recent model. When one component fails on a younger system, a run capacitor, a contactor, a fan motor, or a fitting with a slow refrigerant leak, the fix is cheap and we recommend it. When the compressor has seized, the indoor coil is leaking, repairs have become an annual habit, or nobody makes the parts anymore, replacement deserves a quote, and an upstairs that stays warm whatever we fix counts as a sign too. Timing plays a part as well, since owners who replace in April skip the July wait, so we lay out both.',
       },
       {
         title: 'Choosing the Right New AC in Cherry Grove',
-        body: 'The right capacity comes from a heat-gain calculation on your house, including the attic, the west-facing glass and the insulation, not from copying the old condenser. A unit that’s too big runs in short spurts, cools the hallway and leaves bedrooms damp. We pressure-test and seal the ducts and pair the outdoor unit with the matching coil and the furnace or air handler. The condenser goes on a level pad with room to breathe. We pull the permit where one is needed and recycle the old unit.',
+        body: 'The right capacity comes from a heat-gain calculation on your house, including the attic, the west-facing glass and the insulation, not from copying the old condenser. A unit that’s too big runs in short spurts, cools the hallway and leaves bedrooms damp. Once the size is right, we pressure-test and seal the ducts and pair the outdoor unit with the matching coil and the furnace or air handler, then set the condenser on a level pad with room to breathe. We pull the permit where one is needed and recycle the old unit.',
       },
       {
         title: 'Financing a New AC in Cherry Grove',
-        body: 'When a new AC shows up on short notice, financing helps you buy it without draining savings. Approval brings an instant credit decision, and there is no fee for paying early. The flat-rate price is approved before we begin, so a hot house in a July heat wave gets cooled now. We go through the paperwork at the same visit as the quote.',
+        body: 'When a new AC is needed on short notice, financing lets you buy it without draining savings. Approval brings an instant credit decision, there is no fee for paying early, and the flat-rate price is approved before we begin, so a hot house in a July heat wave gets cooled now rather than after months of saving up. We go through the financing paperwork at the same visit as the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for AC Installation',

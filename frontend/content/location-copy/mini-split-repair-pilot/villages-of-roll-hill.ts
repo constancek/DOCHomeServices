@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'The Villages of Roll Hill is a single managed complex, opened in the 1960s as Fay Apartments and rebuilt from 2010 to 2012. Census figures for the area show 86.4% of households renting, so repairs go through the management office rather than straight to us. Where a home has a ductless head, it usually cools an upstairs bedroom, with the condenser on a pad beside the building. After we find the fault, management signs off on the price before anything is done.',
   emergencyParagraph:
-    'Most residents here are children, and an upstairs bedroom stays warm on the roughly 21 days a year the National Weather Service records at 90F. If a head fails where a child, a grandparent or anyone sick sleeps, call the office. We reach most calls that day, weekends too. Shut off the breaker if a head spills water.',
+    'Most residents here are children, and an upstairs bedroom stays warm on the roughly 21 days a year the National Weather Service records at 90F. If a head fails where a child, a grandparent or anyone sick sleeps, call the office, and we reach most calls that day, weekends too. While you wait, shut off the breaker if a head spills water.',
   commonIntro:
     'Ductless trouble in these townhomes and garden buildings tends to look like one of the following.',
   localFaqs: [

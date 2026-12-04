@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'The Villages of Roll Hill is basically one apartment complex of garden apartments and townhomes, renovated from 2010 to 2012, and Census figures show 86.4% of homes in the area are rented. So water heater maintenance here is a property management job. The heaters belong to the owner, and a yearly visit means working through units in sequence, checking each tank’s pan, drain valve and relief valve. Residents report problems to the office. Management sees the price before we start, and we flag any tank that isn’t worth servicing.',
+    'The Villages of Roll Hill is basically one apartment complex of garden apartments and townhomes, renovated from 2010 to 2012, and Census figures show 86.4% of homes in the area are rented. So water heater maintenance here is a property management job. The heaters belong to the owner, and a yearly visit means working through units in sequence, checking each tank’s pan, drain valve and relief valve. Residents who notice a problem report it to the office rather than to us. Management sees the price before we start, and we flag any tank that isn’t worth servicing.',
   commonIntro:
     'Management at the Villages of Roll Hill usually brings us in for one of these:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Across a complex, a yearly round is worth it. It finds the heaters filling with sediment or starting to pop before residents lose hot water, and it gives management a list of which tanks to budget for. It isn’t worth spending on a tank that already leaks from its body; that unit needs replacing, and a flush won’t help. Tanks putting out rusty water or at the end of their run are the same, and we’ll mark them for replacement instead of charging to service them. Once a year per unit is the usual advice.',
+        body: 'Across a complex, a yearly round is worth it, because it finds the heaters filling with sediment or starting to pop before residents lose hot water, and it gives management a list of which tanks to budget for. It isn’t worth spending on a tank that already leaks from its body; that unit needs replacing, and a flush won’t help. Tanks putting out rusty water or at the end of their run are the same, and we’ll mark them for replacement instead of charging to service them. For the rest, once a year per unit is the usual advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in the Villages of Roll Hill',
-        body: 'Tank heaters, by far the usual kind in apartments, get the flush and anode check. Any tankless unit gets descaled with a cleaning solution run through its heat exchanger, and its inlet filter cleaned. Electric and gas heaters each get their own checks, elements and wiring on one, burner and venting on the other. We leave equipment choices on future replacements to management.',
+        body: 'Tank heaters, by far the usual kind in apartments, get the flush and anode check. Any tankless unit gets descaled with a cleaning solution run through its heat exchanger, and its inlet filter cleaned. Electric and gas heaters each get their own checks, elements and wiring on one, burner and venting on the other. Choosing equipment for future replacements we leave to management.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Book Water Heater Maintenance With Us',
     whyParagraph:
-      'We service heaters unit by unit on the schedule management sets, with one flat price agreed first. Licensed and insured technicians, every one background-checked and drug-tested, from a family-owned company working since 1993.',
+      'We service heaters unit by unit on the schedule management sets, with one flat price agreed first. The technicians doing that work are licensed and insured, every one background-checked and drug-tested, and they come from a family-owned company working since 1993.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced for a complex like the Villages of Roll Hill?',

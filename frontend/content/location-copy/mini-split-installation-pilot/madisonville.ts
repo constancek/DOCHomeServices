@@ -35,7 +35,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Madisonville',
-        body: 'Financing is available for a mini-split in Madisonville, with an instant credit decision after approval and no penalty for paying it down early. Because the flat-rate price is approved first, the loan equals the quote. Landlords converting several units, in one building or a few, can finance the lot together, and homeowners can tackle the top floor now and the basement later.',
+        body: 'Financing is available for a mini-split in Madisonville, with an instant credit decision after approval and no penalty for paying it down early, and because the flat-rate price is approved first, the loan equals the quote. That makes it easy to stage the work: landlords converting several units, in one building or a few, can finance the lot together, and homeowners can tackle the top floor now and the basement later.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Mini-Split Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Island pendants and foyer chandeliers top the list in South Lebanon, because so much of the town is new. Census data puts the median home at 2007, and about two of every three went up after 2000, which means grounded wiring, roomy kitchens and entries open to the second floor. The old core by South Main and South High streets is another matter, with pre-1960 houses that may have just one ceiling light per room. We size up the box and splices, then name a firm price.',
+    'Island pendants and foyer chandeliers top the list in South Lebanon, because so much of the town is new. Census data puts the median home at 2007, and about two of every three went up after 2000, which means grounded wiring, roomy kitchens and entries open to the second floor. The old core by South Main and South High streets is another matter, with pre-1960 houses that may have just one ceiling light per room. New house or old, we size up the box and splices before anything is hung, then name a firm price.',
   commonIntro:
     'In South Lebanon, the light fixture requests we hear most look like this.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in South Lebanon',
-        body: 'In South Lebanon, the light coming down is usually a builder-grade dome rather than anything antique, and swapping it is the quickest way to make a new house feel personal. If a light goes dead, swap in a bulb from a lamp that works, click the wall switch twice and glance across the breakers. A dimmer feeding it should be a model designed for LED loads. With the dome off, we confirm the box is solid, the splices are tight and the ground is connected, fixing anything that misses code. The new fixture is fastened snug, then switched on and off before we clean up.',
+        body: 'In South Lebanon, the light coming down is usually a builder-grade dome rather than anything antique, and swapping it is the quickest way to make a new house feel personal. Before calling about a light that has gone dead, swap in a bulb from a lamp that works, click the wall switch twice and glance across the breakers. If a dimmer feeds the fixture, it should be a model designed for LED loads. Once the dome is off, we confirm the box is solid, the splices are tight and the ground is connected, and we fix anything that misses code. The new fixture is then fastened snug and switched on and off before we clean up.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in South Lebanon',
@@ -39,12 +39,12 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in South Lebanon',
-        body: 'Nearly every fixture sold now runs on LED bulbs, which shine evenly, sip power, stay cool to the touch and seldom need a ladder trip. Open kitchens in South Lebanon do best with two layers, a general ceiling light plus pendants over the island where the chopping happens. A dining fixture belongs over the table, and the long upstairs landing in many of these houses wants more than its one builder light.',
+        body: 'Nearly every fixture sold now runs on LED bulbs, which shine evenly, sip power, stay cool to the touch and seldom need a ladder trip, so the real choices come down to placement. Open kitchens in South Lebanon do best with two layers, a general ceiling light plus pendants over the island where the chopping happens. A dining fixture belongs over the table, and the long upstairs landing in many of these houses wants more than its one builder light.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Light Fixtures',
     whyParagraph:
-      'In South Lebanon, every job begins with a licensed electrician probing what sits overhead, from grounding to splices. Fixtures hang from supports sized for them, connections meet code, and the total matches what you okayed.',
+      'In South Lebanon, every job begins with a licensed electrician probing what sits overhead, from grounding to splices, so the new fixture goes onto something sound. It hangs from supports sized for it, connections meet code, and the total matches what you okayed.',
     sharedFaqs: [
       {
         q: 'What sets the price for a new light in South Lebanon?',

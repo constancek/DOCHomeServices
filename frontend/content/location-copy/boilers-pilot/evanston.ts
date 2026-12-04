@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston is mainly pre-war: 70.9% of homes were built in 1939 or earlier, per Census figures, and most are single houses and two-families on narrow lots. Houses of that era were built for radiators, so boiler work here is routine. There are also apartments above the shops on Montgomery Road and in larger buildings. We see low pressure, cold upstairs rooms, pumps at the end of their life and lockouts, and we price the repair before we start.',
+    'Evanston is mainly pre-war: 70.9% of homes were built in 1939 or earlier, per Census figures, and most are single houses and two-families on narrow lots. Houses of that era were built for radiators, so boiler work here is routine, and it extends to the apartments above the shops on Montgomery Road and in larger buildings. We see low pressure, cold upstairs rooms, pumps at the end of their life and lockouts, and we price the repair before we start.',
   emergencyParagraph:
     'The CVG station averages about 100 nights a year at or below freezing (NOAA normals), so a failed Evanston boiler needs attention quickly. Babies, older relatives and anyone ill are most at risk, and radiator pipes can be at risk if the cold drags on. We get a technician out the same day on most calls, weekends too.',
   commonIntro:
@@ -33,16 +33,16 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Evanston?',
-        body: 'We decide by the boiler you own, using its label for the install year and its condition for the rest. Pumps, zone valves, igniters, expansion tanks and air vents are repairs. When the boiler body or heat exchanger leaks, or you are paying for a fix every winter, we set a replacement price beside the repair price and you pick; financing is available. Evanston owners get the most from an annual service, about 60 to 90 minutes before the heat goes on, covering pressure, the expansion tank, leaks, safety controls, burner and venting, and bleeding.',
+        body: 'We decide by the boiler you own, using its label for the install year and its condition for the rest. Pumps, zone valves, igniters, expansion tanks and air vents are repairs. When the boiler body or heat exchanger leaks, or you are paying for a fix every winter, we set a replacement price beside the repair price and you pick, with financing available. Whichever way you go, Evanston owners get the most from an annual service, about 60 to 90 minutes before the heat goes on. It covers pressure, the expansion tank, leaks, safety controls, burner and venting, and bleeding, the checks that catch small faults before they grow into the leaks and yearly repairs above.',
       },
     ],
     whyTitle: 'Why Evanston Homeowners and Landlords Call Us',
     whyParagraph:
-      'In Evanston 57.8% of homes are owner-occupied, and the rest are rentals, from two-families to apartment buildings. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price first.',
+      'In Evanston 57.8% of homes are owner-occupied, and the rest are rentals, from two-families to apartment buildings, so our calls here come from owners and landlords alike. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Evanston?',
-        a: 'It varies by fault. Purging air or replacing an air vent is quick; a worn pump or a section leak takes more time and parts. We find the cause, quote a flat rate and wait for your approval before starting. No overtime fees, even on weekends.',
+        a: 'It varies by fault. Purging air or replacing an air vent is quick, while a worn pump or a section leak takes more time and parts. We find the cause, quote a flat rate and wait for your approval before starting, and there are no overtime fees, even on weekends.',
       },
       {
         q: 'Should I repair or replace the boiler in my Evanston house?',

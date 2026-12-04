@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'North Bend is mostly newer houses. Census figures put the median at 1991, with about a third built in 2000 or later, though more than a quarter predate 1940 and a fair share are townhouses or condos. A house from recent decades usually has a smart thermostat, an air conditioner with its own control board and other things a surge can fry. Some older places are short on panel space. The panel gets opened first, we’ll be honest if strips cover it, and you approve one fixed number before work.',
+    'North Bend is mostly newer houses. Census figures put the median at 1991, with about a third built in 2000 or later, though more than a quarter predate 1940 and a fair share are townhouses or condos. A house from recent decades usually has a smart thermostat, an air conditioner with its own control board and other things a surge can fry, while some older places are short on panel space for a protector. In both cases the panel gets opened first, we’ll be honest if strips cover it, and you approve one fixed number before work.',
   commonIntro:
     'Smart devices, newer cooling and a few short-on-space panels lie behind most of these signs in North Bend.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in North Bend',
-        body: 'Some households here don’t need a panel device. If you rent, or the only things you’d mourn are a television and a laptop, a pair of decent strips is a fair answer, and we’ll tell you that up front. Once a house has central air, a furnace, appliances run by boards and a lot of connected gear, protection at the panel earns its keep, with strips left behind the desk as a second layer. Lights that flicker or breakers that trip can also come from a loose connection, and we rule that out before quoting. Strips don’t last forever, and one that absorbed a big hit may be finished.',
+        body: 'Some households here don’t need a panel device. If you rent, or the only things you’d mourn are a television and a laptop, a pair of decent strips is a fair answer, and we’ll tell you that up front. Once a house has central air, a furnace, appliances run by boards and a lot of connected gear, protection at the panel earns its keep, with strips left behind the desk as a second layer. Those strips don’t last forever, and one that absorbed a big hit may be finished. Lights that flicker or breakers that trip can also come from a loose connection, so we rule that out before quoting.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in North Bend',

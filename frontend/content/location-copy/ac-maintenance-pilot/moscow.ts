@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Moscow',
-        body: 'In a village where most houses predate 1940, the parts we fuss over are the cellar and the duct runs added later. We change out a dirty filter, hose off the condenser and hack back the brush that grows into it. By the air handler, the drain gets flushed and the pan gets a look for slow drips that can sit unseen. We read the capacitor and contactor with a meter, put gauges on the copper, feel for airflow at the farthest register and try the thermostat. Low refrigerant means a leak, priced as a repair. A full cooling run ends things, and you approve any part first.',
+        body: 'In a village where most houses predate 1940, the parts we fuss over are the cellar and the duct runs added later. We change out a dirty filter, hose off the condenser and hack back the brush that grows into it. By the air handler, the drain gets flushed and the pan gets a look for slow drips that can sit unseen. We read the capacitor and contactor with a meter, put gauges on the copper, feel for airflow at the farthest register and try the thermostat. If the refrigerant reads low, that means a leak, and we price it as a repair. The visit ends with a full cooling run, and you approve any part before it goes in.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const moscow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Moscow Book AC Maintenance With Us',
     whyParagraph:
-      'Moscow is a small river village of old houses, and working around their tight attics and cellars is routine for us. Licensed and insured technicians who pass background checks and drug tests, and a flat price you approve first.',
+      'Moscow is a small river village of old houses, and working around their tight attics and cellars is routine for us. Our technicians are licensed and insured and pass background checks and drug tests, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does AC maintenance cost in Moscow?',
@@ -48,7 +48,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'How often should my AC be serviced in Moscow?',
-        a: 'A spring visit once a year suits central air, booked before the hot stretch while there’s still no wait. Heat pumps come back in fall because they heat the house too. Water near the indoor unit or a new noise between visits deserves a call.',
+        a: 'Once a year in spring suits central air, booked before the hot stretch while there’s still no wait. Heat pumps come back in fall as well, because they heat the house too and work through both seasons. Between visits, water near the indoor unit or a new noise deserves a call.',
       },
       {
         q: 'Can I do any of the AC maintenance myself?',

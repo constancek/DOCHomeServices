@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Indian Hill',
-        body: 'A few fixes need nothing but a screwdriver and a step stool. Snug each blade arm where it meets the motor, then the screws on the hanging bracket; if the fan still rocks, the weights in the balancing packet usually finish the job. Swap the battery in a silent remote. Check the chain and wall control. Reversing the spin before winter is yours. Ours are the jobs with a box that isn’t fan-rated, a den getting its first switch or cable, a tall ceiling, or a fan that buzzes, runs warm or dims other lights. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'A few fixes need nothing but a screwdriver and a step stool. Snug each blade arm where it meets the motor, then the screws on the hanging bracket, and if the fan still rocks, the weights in the balancing packet usually finish the job. A silent remote often just wants a new battery, and the chain and wall control are worth checking too. Reversing the spin before winter is yours to do as well. Ours are the jobs with a box that isn’t fan-rated, a den getting its first switch or cable, a tall ceiling, or a fan that buzzes, runs warm or dims other lights. The same electricians also handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Indian Hill',

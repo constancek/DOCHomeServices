@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park is the westernmost neighborhood in Cincinnati, and Census figures date half its homes to 1939 or earlier. That makes plumbing repair here mostly a matter of fixtures that have outlived their insides, such as tub valves that will not close, toilets refilling at midnight and faucet stems worn smooth. In the oldest houses the complaint is often a feeble trickle from every tap. About six in ten homes are owner-occupied. We trace the trouble and settle on one set price with you first.',
   emergencyParagraph:
-    'Should a feed line burst or a toilet overflow upstairs, the ceiling below soaks through and the damage widens by the hour. Close the main first. Older relatives slip on wet boards. After October 25, pipes tucked in outside walls can freeze on nights below freezing. Most homes see a plumber the same day, including Saturday and Sunday.',
+    'Should a feed line burst or a toilet overflow upstairs, the ceiling below soaks through and the damage widens by the hour, so close the main first. Watch older relatives on the way, because they slip on wet boards. Later in the year the risk shifts: after October 25, pipes tucked in outside walls can freeze on nights below freezing. Most homes see a plumber the same day, including Saturday and Sunday.',
   commonIntro:
     'In the pre-war houses of Sayler Park, owners tend to call about one of these.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'When should a vintage toilet in a house in Sayler Park be replaced?',
-        a: 'If the bowl and tank are sound, fresh internal parts usually get it working again. Cracked porcelain, a toilet rocking on a rotted flange or one that fails repeatedly is the time for a new one. We tell you which and set the replacement when needed.',
+        a: 'If the bowl and tank are sound, fresh internal parts usually get it working again. Cracked porcelain, a toilet rocking on a rotted flange or one that fails repeatedly is the time for a new one, since new parts won’t cure those. We tell you which you have and set the replacement when needed.',
       },
     ],
   },

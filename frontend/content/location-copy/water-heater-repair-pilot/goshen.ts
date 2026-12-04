@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Goshen means two kinds of housing. Around the old crossroads on State Route 28, Census figures date 35.1% of homes to 1939 or earlier, and those heaters live in basements next to aging flue pipe. Out in Goshen Township the houses are mostly newer, and roughly 15% of units are mobile homes, where the heater is squeezed into a small closet. The newer homes tend to need a worn part or a tank that has run its course. We diagnose and price before any work.',
   emergencyParagraph:
-    'If a tank in Goshen is leaking, close the cold supply valve above it and turn off the gas or the breaker. Smell gas and you leave, skip every switch, and phone the gas company from the yard. A CO alarm clears the house first. Babies and older parents come first. Same day on most calls, weekends included.',
+    'If a tank in Goshen is leaking, close the cold supply valve above it and turn off the gas or the breaker that feeds it. If you smell gas, leave without touching a switch and phone the gas company from the yard, and if a CO alarm sounds, clear the house first, with babies and older parents out ahead of everyone. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'Goshen water heater calls range from pre-war basements in the old center to mobile homes and newer houses across the township:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some Goshen calls get solved before we pull in. A tank drained by a busy morning recovers once it reheats. A knocked dial, a tripped electric breaker or a shut gas valve takes a minute to fix yourself. A gas pilot that went out may be relit per the label, provided there’s no gas odor. We’re needed for rusty hot water, popping and rumbling, a wet floor under the tank, or a pilot that won’t hold. We test, tell you straight what broke and price it before work.',
+        body: 'Some Goshen calls get solved before we pull in. A tank drained by a busy morning recovers once it reheats, and a knocked dial, a tripped electric breaker or a shut gas valve takes a minute to fix yourself. A gas pilot that went out may be relit per the label, provided there’s no gas odor. Past those checks, we’re needed for rusty hot water, popping and rumbling, a wet floor under the tank, or a pilot that won’t hold, since each of those points to a part that has failed. We test, tell you straight what broke and price it before work.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Goshen?',
-        body: 'The heater decides, not the house. Its data plate shows the install date, and a 1950s Goshen house near the crossroads can have a younger tank than a 1990s place out in the township. Thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes can each be swapped alone. Water coming through the tank body ends the heater’s life. Mobile homes need a replacement rated for manufactured housing, and our quote reflects that. Repair and replacement prices arrive together, and the choice stays yours.',
+        body: 'The heater decides, not the house. Its data plate shows the install date, and a 1950s Goshen house near the crossroads can have a younger tank than a 1990s place out in the township. While the tank itself holds, thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes can each be swapped alone. Water coming through the tank body is different, because it ends the heater’s life. Mobile homes need a replacement rated for manufactured housing, and our quote reflects that. Repair and replacement prices arrive together, and the choice stays yours.',
       },
     ],
     whyTitle: 'Why Goshen Homeowners Call Us for Water Heater Repair',
@@ -42,7 +42,7 @@ export const goshen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Goshen?',
-        a: 'The part and the fuel set the figure. Swapping a gas valve is more work than a thermocouple, and an electric element is different again, particularly in a cramped mobile home closet. A flat rate comes before work, and weekends cost no extra.',
+        a: 'The part and the fuel set the figure. Swapping a gas valve is more work than replacing a thermocouple, and an electric element is different again, particularly when the heater sits in a cramped mobile home closet that slows every step. Once we know which part failed, you get a flat rate before work starts, and a weekend visit costs no extra.',
       },
       {
         q: 'Should I repair or replace my water heater in Goshen?',
@@ -50,7 +50,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'Why is my hot water lukewarm in Goshen?',
-        a: 'On an electric heater, lukewarm water usually means one of the two elements or thermostats has failed. On gas, a weak flame or sediment in the bottom of the tank slows heating. Check that the dial hasn’t been turned down first. We test before replacing parts.',
+        a: 'Usually a failed part or sediment, but first check that the dial hasn’t been turned down. On an electric heater, lukewarm water usually means one of the two elements or thermostats has failed. On gas, a weak flame or sediment in the bottom of the tank slows heating. We test before replacing parts, so only the one that actually failed gets changed.',
       },
     ],
   },

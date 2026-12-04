@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, getting a cut service back takes a repair by a licensed electrician to the owner’s side of the meter, plus, on most jobs, an inspector’s pass. The city grew mostly in the 1960s and 1970s, with a 1978 median year built in Census figures, so plenty of sockets and panels here are on their original parts. Roughly a quarter of homes are apartments, where the owner or manager books us. Diagnosis comes first, then a written quote.',
+    'In Fairfield, getting a cut service back takes a repair by a licensed electrician to the owner’s side of the meter, plus, on most jobs, an inspector’s pass. The city grew mostly in the 1960s and 1970s, with a 1978 median year built in Census figures, so plenty of sockets and panels here are on their original parts. Roughly a quarter of homes are apartments, and there the owner or manager books us. Whoever calls, diagnosis comes first, then a written quote.',
   emergencyParagraph:
     'When the service is cut at a house in Fairfield, the furnace or AC quits and the sump pump goes quiet, which matters on low ground by the Great Miami River and Pleasant Run. Keep clear of a meter box swinging off the wall. A downed wire means 911, then your utility. Most calls get a same-day electrician, weekends too.',
   commonIntro:
@@ -18,7 +18,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Fairfield and the power was cut. Who fixes it?',
-      a: 'The landlord or property manager arranges it. Send them a written report and keep your copy. ORC 5321.04 makes an Ohio owner responsible for keeping the wiring and fixtures they supplied safe and in repair. We restore service, not leases. In a condo, a shared meter bank may also need the association’s approval.',
+      a: 'The landlord or property manager arranges it. Send them a written report and keep your copy, because ORC 5321.04 makes an Ohio owner responsible for keeping the wiring and fixtures they supplied safe and in repair. We restore service, not leases, so the request to us comes from them. In a condo, a shared meter bank may also need the association’s approval.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Fairfield',
-        body: 'A burned socket, bare conductors or wiring that never had a permit can each get a service tagged when the utility finds them on the owner’s side. Once tagged, it stays off. Clearing away the obvious mess won’t change that, and what does is a licensed electrician fixing the real cause and the inspector approving the fix. Save the door hanger or note, since the reason is usually spelled out on it. Pulled or locked meters stay as they are. Ohio counts tampering with a meter as a crime, and on a faulted service it would push current straight into gear already ruled unsafe.',
+        body: 'A burned socket, bare conductors or wiring that never had a permit can each get a service tagged when the utility finds them on the owner’s side. Once tagged, it stays off. Clearing away the obvious mess won’t change that, and what does is a licensed electrician fixing the real cause and the inspector approving the fix. Save the door hanger or note, since the reason is usually spelled out on it. If the meter was pulled or locked, leave it as it is, because Ohio counts tampering with a meter as a crime, and on a faulted service it would push current straight into gear already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Fairfield',
-        body: 'Between leases, apartments in Fairfield can sit empty, and houses do the same after a sale, sometimes long enough that the utility wants the service checked first. It may take a short look or a new panel, and you hear which after we inspect. With original equipment, the quote shows the same parts again beside a correctly sized modern service, as labour, permit and inspection hardly differ.',
+        body: 'Between leases, apartments in Fairfield can sit empty, and houses do the same after a sale, sometimes long enough that the utility wants the service checked first. The fix may take a short look or a new panel, and you hear which after we inspect. Where the equipment is original, the quote shows the same parts again beside a correctly sized modern service, since labor, permit and inspection hardly differ between the two.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to reconnect the meter myself in Fairfield?',
-        a: 'No. Meters belong to the utility, and putting one back yourself counts as tampering under Ohio law. If the cut was for a fault, it would also energise equipment already found unsafe. Leave it for the utility, which reinstalls it once our repair passes inspection.',
+        a: 'No. Meters belong to the utility, and putting one back yourself counts as tampering under Ohio law. If the cut was for a fault, it would also energize equipment already found unsafe. Leave it for the utility, which reinstalls it once our repair passes inspection.',
       },
     ],
   },

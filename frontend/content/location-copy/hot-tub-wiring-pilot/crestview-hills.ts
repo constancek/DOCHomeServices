@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median year built in Crestview Hills at 1984. That works in a spa owner’s favor, because a panel from the eighties or nineties tends to have an empty slot for a hot tub breaker. What changes the quote is the tub’s spot and the conduit’s length. Roughly one home in four is a condo or townhome, and those need the association’s yes first. Our electrician reads the spa’s spec sheet against your panel and gives you a number before anything is dug.',
+    'Census figures put the median year built in Crestview Hills at 1984. That works in a spa owner’s favor, because a panel from the eighties or nineties tends to have an empty slot for a hot tub breaker. What changes the quote, then, is the tub’s spot and the conduit’s length. Roughly one home in four is a condo or townhome, and those need the association’s yes before any of that gets planned. Our electrician reads the spa’s spec sheet against your panel and gives you a number before anything is dug.',
   commonIntro:
     'These four come up most often on spa jobs in Crestview Hills.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Crestview Hills',
-        body: 'In Crestview Hills, the amount of work a spa takes rests on the panel.A house from 1984 often has an open slot, but an open slot and enough spare capacity are different questions. We tally the house’s present draw, hold it against the incoming service, and take the spa breaker size from the tub maker’s sheet. Townhome panels run smaller and fill up sooner. When yours can’t also carry a heater and pumps, we list an Electrical Panel Replacement as a separate line and explain both routes before anyone starts.',
+        body: 'In Crestview Hills, the amount of work a spa takes rests on the panel. A house from 1984 often has an open slot, but an open slot and enough spare capacity are different questions. We tally the house’s present draw, hold it against the incoming service, and take the spa breaker size from the tub maker’s sheet. Townhome panels run smaller and fill up sooner, so they come up short more often. When yours can’t also carry a heater and pumps, we list an Electrical Panel Replacement as a separate line and explain both routes before anyone starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Crestview Hills',
-        body: 'Even if you’re handy, we’d ask you not to wire a spa in Crestview Hills. The job opens the panel, adds a 240-volt circuit with ground-fault protection, sets a shutoff near the tub and bonds the nearby metal, and then an inspector checks it. People sit in water a short way off, which is why the code is strict. A slip shows up as nuisance trips, a dead heater or pump, a fried circuit board, or a shock. A licensed electrician brings the right breaker, a proper load count, tested GFCI protection and hot and neutral kept apart.',
+        body: 'Even if you’re handy, we’d ask you not to wire a spa yourself in Crestview Hills. The job opens the panel, adds a 240-volt circuit with ground-fault protection, sets a shutoff near the tub and bonds the nearby metal, and then an inspector checks all of it. The code is strict because people sit in water a short way from that equipment. When something is done wrong, it shows up as nuisance trips, a dead heater or pump, a fried circuit board, or a shock. A licensed electrician heads those off by bringing the right breaker, a proper load count, tested GFCI protection and hot and neutral kept apart.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Crestview Hills',
-        body: 'On the decks and townhome patios of Crestview Hills, outdoor wiring has to shrug off rain, snow and July humidity. We use gasketed, outdoor-rated boxes and conduit, and seal every entry. From the water, you’ll be able to see the cutoff, though not reach it. Railings, ladders and other metal close to the spa get bonded, and the permit and inspection are ours to handle.',
+        body: 'On the decks and townhome patios of Crestview Hills, outdoor wiring has to shrug off rain, snow and July humidity, so we use gasketed, outdoor-rated boxes and conduit and seal every entry. The cutoff goes where you can see it from the water but can’t reach it. Railings, ladders and other metal close to the spa get bonded, and the permit and inspection are ours to handle.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Hot Tub Wiring',
@@ -52,7 +52,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'When does a hot tub in Crestview Hills mean a new panel?',
-        a: 'Whenever the box is out of open positions, or its headroom won’t stretch to a spa circuit. That gets handled before the spa work. Our electrician shows you the routes, and any upgrade sits on the written quote, so the whole cost is clear on day one.',
+        a: 'A new panel comes in whenever the box is out of open positions, or its headroom won’t stretch to a spa circuit. In that case the panel gets handled before the spa work begins. Our electrician shows you the routes, and any upgrade sits on the written quote, so the whole cost is clear on day one.',
       },
     ],
   },

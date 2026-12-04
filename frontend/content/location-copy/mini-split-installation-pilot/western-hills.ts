@@ -31,11 +31,11 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Western Hills',
-        body: 'Layout follows the room count. A single room gets one wall head and a condenser to itself, while three or four rooms can run off one condenser as a multi-zone system. We do a load calculation for every room, because a head that’s too big satisfies the thermostat fast and leaves the air clammy. Heads hang high where a dresser or bookshelf won’t block them. Condensers go on a pad in the side yard or a bracket on the back wall. Copper and the drain leave through one small opening behind a cover, and before adding the dedicated breaker, we check an older panel for space.',
+        body: 'Layout follows the room count. A single room gets one wall head and a condenser to itself, while three or four rooms can run off one condenser as a multi-zone system. We do a load calculation for every room, because a head that’s too big satisfies the thermostat fast and leaves the air clammy. Heads hang high where a dresser or bookshelf won’t block them, and condensers go on a pad in the side yard or a bracket on the back wall. The copper and the drain connecting the two leave through one small opening behind a cover. Each system also needs a dedicated breaker, so before adding it we check an older panel for space.',
       },
       {
         title: 'Financing a Mini-Split in Western Hills',
-        body: 'Ductless in Western Hills can be financed. The credit answer is immediate, and paying ahead never triggers a penalty. Because the fixed price is approved up front, the financed amount matches the quote. Owners who want the basement and an upstairs bedroom done together can put both heads on one condenser and a single plan rather than waiting another summer.',
+        body: 'Ductless in Western Hills can be financed, with an immediate credit answer and no penalty for paying ahead. Because the fixed price is approved up front, the financed amount matches the quote. That lets owners who want the basement and an upstairs bedroom done together put both heads on one condenser and a single plan rather than waiting another summer.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const westernHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of ductless in Western Hills?',
-        a: 'Once we’ve walked the rooms, you get a single fixed figure and approve it before work. Head count, zones, tubing length, breaker work, condenser mounting and how hard the rooms are to reach all factor in. Payment plans are offered.',
+        a: 'Once we’ve walked the rooms, you get a single fixed figure and approve it before work. That figure reflects head count, zones, tubing length, breaker work, condenser mounting and how hard the rooms are to reach, and payment plans are offered if you’d rather spread it out.',
       },
       {
         q: 'How many days does a ductless job take in Western Hills?',

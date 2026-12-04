@@ -33,20 +33,20 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Fort Thomas',
-        body: 'A dark house calls for a full look, not a guess at whatever seems broken. We inspect the mast, weatherhead and entrance cable outside, then the meter base, and then the panel with its ground and bond connections, which shows us the repair and the permit. While fixing the fault, we also bring grounding and bonding to present-day code, since the inspector reviews them no matter what caused the cut. The inspection is requested alongside the repair so it doesn’t lag. After the meter returns, circuits are restored singly, labels go on the panel, and we write down anything to monitor, aluminium branch wiring for example.',
+        body: 'A dark house calls for a full look, not a guess at whatever seems broken. We inspect the mast, weatherhead and entrance cable outside, then the meter base, and then the panel with its ground and bond connections, which shows us the repair and the permit. While fixing the fault, we also bring grounding and bonding to present-day code, since the inspector reviews them no matter what caused the cut, and the inspection is requested alongside the repair so it doesn’t lag. After the meter returns, circuits are restored singly, labels go on the panel, and we write down anything to monitor, aluminum branch wiring for example.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Fort Thomas',
-        body: 'The utility’s property ends at the meter and the overhead wire, which surprises many owners. Behind that, the socket box, mast, weatherhead, service cable and panel are the homeowner’s, so their repair is yours to book and storm damage to them is a question for your insurer. A red tag marks that equipment unsafe to energise. Cleaning it up doesn’t remove the tag, while a licensed electrician correcting the fault and an inspector passing it does. Save the tag or note, as it usually spells out the problem. Leave a meter lock alone, since tampering with one is a crime in Kentucky.',
+        body: 'The utility’s property ends at the meter and the overhead wire, which surprises many owners. Everything behind that, the socket box, mast, weatherhead, service cable and panel, belongs to the homeowner, so its repair is yours to book and storm damage to it is a question for your insurer. When a red tag goes up, it marks that equipment unsafe to energize. Cleaning it up doesn’t remove the tag, while a licensed electrician correcting the fault and an inspector passing it does. Save the tag or note, as it usually spells out the problem and tells the electrician where to start. Leave a meter lock alone, since tampering with one is a crime in Kentucky.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Fort Thomas',
-        body: 'Most houses here were built before 1960, so an inherited or long-vacant home in Fort Thomas often carries a service far behind current code. A service dead that long is handled cautiously before power goes back. A brief look clears some, and some need a new panel, which we confirm only after inspecting. You get two prices, the same equipment refitted or a correctly sized modern service, as labour and permit don’t change.',
+        body: 'Most houses here were built before 1960, so an inherited or long-vacant home in Fort Thomas often carries a service far behind current code. A service that has sat dead that long gets handled cautiously before power goes back on, because nobody has watched it in the meantime. Some pass after a brief look, and some need a new panel, which we confirm only after inspecting. You get two prices, the same equipment refitted or a correctly sized modern service, since the labor and permit don’t change between them.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Disconnection Repair',
     whyParagraph:
-      'With no service, the heat and sump pump stop, so a disconnection moves up our list. Licensed electricians repair the fault the utility found, file the city permit, walk the inspector through it and set the price in advance.',
+      'With no service, the heat and sump pump stop, so a disconnection moves up our list. Our licensed electricians repair the fault the utility found, file the city permit and walk the inspector through it, and you have the price in advance.',
     sharedFaqs: [
       {
         q: 'How is the cost of disconnection repair set in Fort Thomas?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, the village John Nolen planned for Mary Emery in the 1920s, a lot of garages sit behind or beside houses from that first building era and still run a single parking bulb off an old line. Census figures put the median house at 1945. Those garages now hold mowers and garden tools the bulb never reaches. Attached homes and small apartment buildings make up part of the village too. We look at how you use the garage and that line, then quote a flat price.',
+    'In Mariemont, the village John Nolen planned for Mary Emery in the 1920s, a lot of garages sit behind or beside houses from that first building era and still run a single parking bulb off an old line. Census figures put the median house at 1945. Those garages now hold mowers and garden tools the bulb never reaches. Attached homes and small apartment buildings make up part of the village too, and their garages get the same look. We check how you use the garage and the line that feeds it, then quote a flat price.',
   commonIntro:
     'In Mariemont, owners usually call us about one of these.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Mariemont',
-        body: 'A single bulb in the middle of an older garage puts your shadow on the bench and leaves the walls dark. Spreading several fixtures across the ceiling fixes that better than one brighter bulb. In Mariemont, where garages hold garden tools, bikes and a car, we light the parking space, the bench and the walls where things hang. Even light makes tools easier to see and the path to the door safer to walk, which cuts trips. Most installs take a few hours, depending on the old wiring.',
+        body: 'A single bulb in the middle of an older garage puts your shadow on the bench and leaves the walls dark, and spreading several fixtures across the ceiling fixes that better than one brighter bulb. In Mariemont, where garages hold garden tools, bikes and a car, we light the parking space, the bench and the walls where things hang. Even light makes tools easier to see and the path to the door safer to walk, which cuts trips. How long the job runs depends on the old wiring we find, but most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mariemont',

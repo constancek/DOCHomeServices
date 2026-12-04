@@ -39,7 +39,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in South Cumminsville',
-        body: 'Before any parts talk, you get the price. A 12-volt transformer runs almost every yard on Dreman and Elmore, harmless to a spade, while line-voltage is heavier work. We bury wire graded for the ground, thick enough for its run, and pack each splice in gel, never a bare twist-on in wet soil. The transformer sits on a ground-fault outlet, above the snow. A permit for a new circuit or line-voltage head goes through Inspection Bureau, Inc. (IBI).',
+        body: 'You get the price before any talk of parts. Almost every yard on Dreman and Elmore runs on a 12-volt transformer, harmless if a spade hits the cable, while line-voltage is heavier work. We bury wire graded for the ground and thick enough for its run, and pack each splice in gel, never a bare twist-on left in wet soil. The transformer plugs into a ground-fault outlet set above the snow. If the plan adds a new circuit or a line-voltage head, the permit goes through Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Is it worth paying for LED yard lights in South Cumminsville?',
-        a: 'Yes. LED heads need so little power that the wire barely weakens them, and that weakening is what left the end bulbs on old halogen loops dim and yellow. LED also spares you from replacing buried bulbs every couple of seasons.',
+        a: 'Yes. On old halogen loops the wire itself weakened the power reaching each head, which is what left the end bulbs dim and yellow. LED heads need so little power that the wire barely weakens them, so the last light on the run looks like the first. LED also spares you from replacing buried bulbs every couple of seasons.',
       },
       {
         q: 'What keeps yard lighting working through winter in South Cumminsville?',

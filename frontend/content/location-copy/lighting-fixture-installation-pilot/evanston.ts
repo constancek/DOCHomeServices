@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Between Xavier and Dana Avenue, heavy fixtures on plaster ceilings are a steady part of our lighting work. Whatever box sits above the old canopy, whether a ground ever reached it, and whether the room already had a light shape the job. Evanston was annexed in 1903, and Census counts show 2,269 of its 3,198 homes predate 1940, so plaster, undersized boxes and two-wire cable are the rule. Two-families on narrow lots are common. We look inside before anything comes off and put the price in writing.',
+    'Between Xavier and Dana Avenue, heavy fixtures on plaster ceilings are a steady part of our lighting work. Evanston was annexed in 1903, and Census counts show 2,269 of its 3,198 homes predate 1940, so plaster, undersized boxes and two-wire cable are the rule, and two-families on narrow lots are common. In those houses the job is shaped by whatever box sits above the old canopy, whether a ground ever reached it, and whether the room already had a light. We look inside before anything comes off and put the price in writing.',
   commonIntro:
     'From Hewitt Avenue to the streets off Brewster, our lighting work in Evanston keeps returning to four jobs.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in a two-family in Evanston get a light fixture replaced?',
-      a: 'Yes, through the owner, who approves the change and calls us in. Under ORC 5321.04 (A)(4), an Ohio landlord must keep supplied electrical fixtures in good and safe working order. What the lease says is for you and the owner to sort out; our part stops at the ceiling. Swapping a bulb never needs permission.',
+      a: 'Yes, through the owner, who approves the change and calls us in. Under ORC 5321.04 (A)(4), an Ohio landlord must keep supplied electrical fixtures in good and safe working order, which is why the request goes to them rather than to us. What the lease says is for you and the owner to sort out; our part stops at the ceiling. Swapping a bulb never needs permission.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Evanston',
-        body: 'Practically every fixture we hang takes LED bulbs, giving clear, steady light on less electricity with little heat and very few bulb changes. A gutted 1930s kitchen often ends up with a ceiling light plus pendants over the island. Light the dining table directly, mix overhead and accent light in a front parlour, and space fixtures down the long halls of a two-family so nobody walks through shadow.',
+        body: 'Practically every fixture we hang takes LED bulbs, which give clear, steady light on less electricity with little heat and very few bulb changes. Where each fixture goes depends on the room. A gutted 1930s kitchen often ends up with a ceiling light plus pendants over the island, while the dining table is best lit directly. In a front parlor we mix overhead and accent light, and down the long halls of a two-family we space fixtures so nobody walks through shadow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const evanston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does light fixture installation cost in Evanston?',
-        a: 'One flat figure once the box is open. A heavy chandelier, a braced box in plaster, a ground that has to be added or a room that never had a light each raise it. Financing lets qualifying homeowners spread the cost when both floors of a two-family get new fixtures.',
+        a: 'One flat figure, given once the box is open and we can see what we’re working with. A heavy chandelier, a braced box in plaster, a ground that has to be added or a room that never had a light each raise it. When both floors of a two-family get new fixtures, financing lets qualifying homeowners spread the cost.',
       },
       {
         q: 'How long does a light fixture install take in Evanston?',

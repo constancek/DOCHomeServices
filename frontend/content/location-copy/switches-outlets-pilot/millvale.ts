@@ -28,15 +28,15 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Millvale',
-        body: 'In a kitchen or bathroom in Millvale, the receptacle with test and reset buttons is a GFCI. It shuts off when the current leaving it and the current returning stop agreeing, because the missing part may be travelling through somebody touching an appliance. Water doesn’t set it off on its own, though water is behind most leaks. Code wants this protection in bathrooms, kitchens, garages, basements and outside, and a renovation is the natural moment to bring an older unit’s kitchen and bath up to it. USB outlets beside beds and counters are a courtesy owners can add so residents stop hunting for plug-in chargers.',
+        body: 'In a kitchen or bathroom in Millvale, the receptacle with test and reset buttons is a GFCI. It shuts off when the current leaving it and the current returning stop agreeing, because the missing part may be traveling through somebody touching an appliance. Water doesn’t set it off on its own, though water is behind most leaks. Code wants this protection in bathrooms, kitchens, garages, basements and outside, and a renovation is the natural moment to bring an older unit’s kitchen and bath up to it. While those rooms are being redone, owners can also add USB outlets beside beds and counters as a courtesy, so residents stop hunting for plug-in chargers.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Millvale',
-        body: 'Before a work order goes in, residents can try three things. Press reset on each GFCI in the unit, because the one by the bathroom sink often feeds bedrooms too. If the unit’s breaker box is yours to open, look for a tripped handle and reset it once. Then try the wall switch nearest the dead receptacle. Power coming back means no work order is needed. A smart switch or USB outlet is a nice extra, not a repair. Anything warm, buzzing, blackened or sparking, and any breaker that trips again, goes to management that same day.',
+        body: 'Before a work order goes in, residents can try three things. Press reset on each GFCI in the unit, because the one by the bathroom sink often feeds bedrooms too. If the unit’s breaker box is yours to open, look for a tripped handle and reset it once. Then try the wall switch nearest the dead receptacle. Power coming back means no work order is needed. Anything warm, buzzing, blackened or sparking, and any breaker that trips again, goes to management that same day. Requests for a smart switch or USB outlet can go in too, though those are nice extras rather than repairs.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Millvale',
-        body: 'When an owner or manager wants receptacles added in Millvale, our first step is testing the panel and the wiring that would supply them. If the panel is short of capacity or the cable is outdated, the estimate shows Electrical Panel Replacement or Home Rewiring as separate items, and the owner decides. The work follows code. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file with them whenever a permit applies.',
+        body: 'When an owner or manager wants receptacles added in Millvale, our first step is testing the panel and the wiring that would supply them. If the panel is short of capacity or the cable is outdated, the estimate shows Electrical Panel Replacement or Home Rewiring as separate items, and the owner decides. Whatever goes in follows code, and in Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, so we file with them whenever a permit applies.',
       },
     ],
     whyTitle: 'Why Residents and Property Managers in Millvale Choose Us for Switches and Outlets',
@@ -49,7 +49,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Why does a GFCI outlet cut the power so suddenly?',
-        a: 'Because it has detected a leak, and speed is the whole point. It weighs current leaving the receptacle against current returning, and any mismatch means some is taking another path, perhaps through a person. It never senses water. Water is simply the most frequent cause.',
+        a: 'Because it has detected a leak, and speed is the whole point. It weighs current leaving the receptacle against current returning, and any mismatch means some is taking another path, perhaps through a person, so it cuts the power before that current can do harm. It never senses water itself; water is simply the most frequent cause of the mismatch.',
       },
       {
         q: 'Why shouldn’t residents swap outlets themselves in Millvale?',

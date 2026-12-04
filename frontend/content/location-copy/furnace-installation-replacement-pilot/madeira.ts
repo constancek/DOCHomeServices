@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'Gas heats 88.1% of homes in Madeira, Census figures show, and electric heat is rare. Half the houses, 50.8%, predate 1960, with the 1950s the peak decade. So we’re usually replacing a gas furnace in the basement of a post-war house, sometimes still exhausting into a brick chimney and pushing air through ducts sized for whatever came first. A high-efficiency pick vents sideways through plastic pipe and drains its condensate, and a water heater stranded on the chimney may want a liner. Price agreed up front; repairs offered honestly.',
+    'Gas heats 88.1% of homes in Madeira, Census figures show, and electric heat is rare. Half the houses, 50.8%, predate 1960, with the 1950s the peak decade. So we’re usually replacing a gas furnace in the basement of a post-war house, sometimes still exhausting into a brick chimney and pushing air through ducts sized for whatever came first. A high-efficiency pick changes that setup, since it vents sideways through plastic pipe and drains its condensate, and a water heater stranded on the chimney may want a liner. We agree the price up front, and if a repair would do, we offer it honestly.',
   emergencyParagraph:
-    'NOAA’s normals show about 100 frost-level nights a year, and little kids and older family chill fastest. If there’s a gas smell, everyone leaves without touching a switch and calls the gas company outside. A carbon monoxide alarm gets people out first. A cracked heat exchanger keeps it shut off. We replace same day on most calls, Saturdays included.',
+    'NOAA’s normals show about 100 frost-level nights a year, and little kids and older family chill fastest when the furnace quits. If there’s a gas smell, everyone leaves without touching a switch and calls the gas company from outside, and if a carbon monoxide alarm goes off, getting people out comes before anything else. A cracked heat exchanger keeps the furnace shut off until it’s replaced, which we do the same day on most calls, Saturdays included.',
   commonIntro:
     'Most furnaces we replace in Madeira sit in the basements of 1950s and 1960s houses, and the ones that are finished usually show it like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Madeira, and When a Repair Will Do',
-        body: 'Plenty of 1950s houses are on their second or third furnace already, so we test yours. Where a recent unit has lost a single part, maybe the pressure switch or flame sensor, we’ll tell you to fix it and stop there. Our advice tips toward replacement once the heat exchanger shows a crack, which lets carbon monoxide through and keeps the unit off. It tips the same way for a furnace on its umpteenth service call, one the maker no longer supports with parts, back rooms that stay chilly whatever gets fixed, or an owner who’d rather choose an autumn date than let January choose. Two written prices.',
+        body: 'Plenty of 1950s houses are on their second or third furnace already, so we test yours before saying anything. Where a recent unit has lost a single part, maybe the pressure switch or flame sensor, we’ll tell you to fix it and stop there. Our advice tips toward replacement once the heat exchanger shows a crack, which lets carbon monoxide through and keeps the unit off. It tips the same way for a furnace on its umpteenth service call, one the maker no longer supports with parts, back rooms that stay chilly whatever gets fixed, or an owner who’d rather choose an autumn date than let January choose. Either way you get two written prices, so the choice sits in front of you side by side.',
       },
       {
         title: 'Choosing the Right New Furnace in Madeira',
@@ -37,16 +37,16 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Madeira',
-        body: 'A new furnace can be financed with us. You get the credit answer instantly, and paying it off ahead of schedule carries no penalty. The flat-rate price is yours to approve before any wrench comes out, which means a furnace that gives up in a freeze can be replaced this week instead of after a stretch of saving. Applying during the estimate doesn’t change the install date.',
+        body: 'A new furnace can be financed with us, with an instant credit answer and no penalty for paying it off ahead of schedule. You still approve the flat-rate price before any wrench comes out, and with financing sitting alongside that price, a furnace that gives up in a freeze can be replaced this week instead of after a stretch of saving. Applying during the estimate doesn’t change the install date.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Furnace Installation',
     whyParagraph:
-      'Family owned since 1993, we replace gas furnaces in post-war basements around Madeira and deal with the city building department for you. Each technician is licensed, insured, background-checked and drug-tested. Flat price first.',
+      'Family owned since 1993, we replace gas furnaces in post-war basements around Madeira and deal with the city building department for you. Each technician is licensed, insured, background-checked and drug-tested, and you get a flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Madeira?',
-        a: 'After looking over the basement we write one fixed price, and you approve it before work. Fuel, how much furnace the house needs now, any vent work, duct fixes and how clear the path to the furnace is all count. Financing is available.',
+        a: 'We write one fixed price after looking over the basement, and you approve it before work. Fuel, how much furnace the house needs now, any vent work, duct fixes and how clear the path to the furnace is all count toward that figure, and financing is available if you’d rather spread it out.',
       },
       {
         q: 'Is it worth repairing an older furnace in Madeira?',

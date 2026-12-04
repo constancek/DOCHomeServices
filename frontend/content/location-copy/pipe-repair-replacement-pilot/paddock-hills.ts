@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'In Paddock Hills, two kinds of plumbing sit side by side. The neighbourhood is known for its Dutch Colonial Revival, Tudor Revival and bungalow houses, and Census figures date about four in ten homes to 1939 or earlier, when steel water pipe and iron waste stacks were the norm. Roughly two in three units are in apartment buildings, and about seven in ten households rent. Owners, landlords and tenants all use this page, and tenants take a leak to management. Nothing is cut until a fixed written price is approved.',
+    'In Paddock Hills, two kinds of plumbing sit side by side. The neighborhood is known for its Dutch Colonial Revival, Tudor Revival and bungalow houses, and Census figures date about four in ten homes to 1939 or earlier, when steel water pipe and iron waste stacks were the norm. The other side of the picture is apartments: roughly two in three units are in apartment buildings, and about seven in ten households rent. With that mix, owners, landlords and tenants all use this page, and tenants should take a leak to management. Whoever owns the pipe, nothing is cut until a fixed written price is approved.',
   emergencyParagraph:
-    'When a pipe lets go in an apartment building in Paddock Hills, the water heads for the units underneath, so ring management at once. Plaster that stays soaked grows mold, and asthma makes that worse. Lows near 23 degrees in January can freeze a line inside an exterior wall. Most bursts see a plumber that day, weekends too.',
+    'When a pipe lets go in an apartment building in Paddock Hills, the water heads for the units underneath, so ring management at once. Plaster that stays soaked grows mold, which is worse for anyone with asthma. Cold adds its own risk, since lows near 23 degrees in January can freeze a line inside an exterior wall. Most bursts see a plumber that day, weekends too.',
   commonIntro:
     'In Paddock Hills, revival-style houses and apartment blocks alike give themselves away with these signs.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Paddock Hills',
-        body: 'We fix what broke and keep what still works. A leaking joint, a stuck valve or a short rusted length is cut out and replaced by itself. When a long stretch of steel has rusted through, or an iron drain has caved in, the whole length is replaced instead of being patched again. A trenchless method can reduce digging for a drain below a floor, provided the line’s route permits. Repiping the entire house is only worth raising when the old pipe is failing everywhere. Prices are written down before we begin, and everything is tested before we call it done.',
+        body: 'We fix what broke and keep what still works, so a leaking joint, a stuck valve or a short rusted length is cut out and replaced by itself. The answer changes when a long stretch of steel has rusted through or an iron drain has caved in, because patching that again only buys time, so the whole length is replaced instead. For a drain below a floor, a trenchless method can reduce digging, provided the line’s route permits. Repiping the entire house is only worth raising when the old pipe is failing everywhere, not because one section gave out. Whichever repair fits, prices are written down before we begin, and everything is tested before we call it done.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Paddock Hills',
@@ -42,7 +42,7 @@ export const paddockHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in Paddock Hills Choose Us for Pipe Repair',
     whyParagraph:
-      'Licensed plumbers find the leak before plaster or drywall comes down, explain whether a short repair will last or the run should be replaced, and put the flat price in writing first. Bursts get same-day help.',
+      'Licensed plumbers find the leak before plaster or drywall comes down, explain whether a short repair will last or the run should be replaced, and put the flat price in writing first. When a pipe bursts, that help comes the same day.',
     sharedFaqs: [
       {
         q: 'How do you choose between repair and replacement in Paddock Hills?',

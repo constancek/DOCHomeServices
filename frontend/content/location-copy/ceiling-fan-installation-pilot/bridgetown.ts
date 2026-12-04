@@ -27,15 +27,15 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Bridgetown',
-        body: 'Most bedrooms in the postwar houses here are on the small side, and a compact fan suits them better than a big one. With ceilings that sit low, a hugger or flush mount is usually the right call so nobody clips a blade reaching up. Living rooms and additions with more floor want a wider blade span to move air across the whole space. Back patios under a roof need a fan rated for damp locations. If a bedroom only has the ceiling light, a fan with a light kit replaces it without adding a second fixture. A bigger airflow rating pushes more air.',
+        body: 'Most bedrooms in the postwar houses here are on the small side, and a compact fan suits them better than a big one. With ceilings that sit low, a hugger or flush mount is usually the right call so nobody clips a blade reaching up. Living rooms and additions with more floor want a wider blade span to move air across the whole space. Back patios under a roof need a fan rated for damp locations. If a bedroom only has the ceiling light, a fan with a light kit replaces it without adding a second fixture. And when two fans look alike on the shelf, the one with the bigger airflow rating pushes more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Bridgetown',
-        body: 'A screwdriver handles much of it. Tighten each blade’s screws and the mounting bracket, then work through the little balancing kit packed with most fans until you find the heavy blade. Try new batteries in the remote, pull the chain through every setting, look at the wall switch, and set the direction toggle for the season. Still stuck, call us. An electrician should take a box built only for a light, a room that needs new wiring or a switch, an extra-tall ceiling, or a fan that hums, smells hot or flickers the lights. Lighting Fixture Installation can happen on the same visit.',
+        body: 'A screwdriver handles much of it. Tighten each blade’s screws and the mounting bracket, then work through the little balancing kit packed with most fans until you find the heavy blade. For the controls, try new batteries in the remote, pull the chain through every setting, look at the wall switch, and set the direction toggle for the season. If the fan still misbehaves after all that, call us. An electrician should also take over when the box was built only for a light, the room needs new wiring or a switch, the ceiling is extra tall, or the fan hums, smells hot or flickers the lights. Lighting Fixture Installation can happen on the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Bridgetown',
-        body: 'Once the furnace starts running, flip the reverse switch on the fan and leave it on its lowest speed. Warm air that rises to the ceiling gets drawn back down along the walls, and rooms feel more even from floor to ceiling. That spares the heating system some work, especially in a Cape Cod where the upstairs runs warmer than the ground floor. A securely mounted fan runs safely all year.',
+        body: 'Once the furnace starts running, flip the reverse switch on the fan and leave it on its lowest speed. Warm air that rises to the ceiling gets drawn back down along the walls, and rooms feel more even from floor to ceiling. That spares the heating system some work, especially in a Cape Cod where the upstairs runs warmer than the ground floor. Since the fan now earns its keep in winter as well as summer, a securely mounted one is a fan that runs safely all year.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Ceiling Fans',

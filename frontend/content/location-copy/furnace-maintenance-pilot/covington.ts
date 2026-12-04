@@ -27,15 +27,15 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Covington',
-        body: 'Here’s the visit in Covington. A clogged filter comes out and a clean one goes in. The blower motor gets inspected, and we brush the dust cake off its wheel. The thermostat calls for heat while we watch the control board, then every wire terminal is snugged. Limit switch, flame sensor and pressure switch are each made to trip. We watch the igniter catch the burners, read the flame and inspect the heat exchanger for cracks. Many old houses here exhaust into a chimney generations older than the furnace, so that flue gets time; in closets, we check clearance. One full cycle, then repair quotes for your approval.',
+        body: 'Here’s the visit in Covington. A clogged filter comes out and a clean one goes in. The blower motor gets inspected, and we brush the dust cake off its wheel. Next the thermostat calls for heat while we watch the control board, and every wire terminal is snugged. The limit switch, flame sensor and pressure switch are each made to trip, so we know they will shut the furnace down when they should. Then we watch the igniter catch the burners, read the flame and inspect the heat exchanger for cracks. Many old houses here exhaust into a chimney generations older than the furnace, so that flue gets time, and in closets we check clearance. The visit ends with one full cycle, after which any repair quotes come to you for approval.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money in Covington on a furnace without records, in a house or building newly yours, or once a rattle, squeal or lingering burnt-dust smell shows up. Landlords save trips by putting every unit into one fall round. Hold off if the furnace had service within the year and acts normal. A furnace already blowing cold goes to Furnace Repair. One that sat in flood water near the river needs a repair inspection before anyone runs it. Grey filters and blocked vents are yours to sort out between visits. A yearly tune-up is the rule.',
+        body: 'Spend the money in Covington on a furnace without records, in a house or building newly yours, or once a rattle, squeal or lingering burnt-dust smell shows up. Landlords save trips by putting every unit into one fall round. Hold off if the furnace had service within the year and acts normal. Some furnaces need more than a tune-up: one already blowing cold goes to Furnace Repair, and one that sat in flood water near the river needs a repair inspection before anyone runs it. Between visits, gray filters and blocked vents are yours to sort out, and a yearly tune-up is the rule.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Covington',
-        body: 'Gas heats most homes in Covington. That means the burners lit off the igniter and watched, the flame sensor polished, the gas fitting leak-checked, and the heat exchanger and vent examined. Electric heat makes up much of the remainder, part of it heat pumps or baseboard. On an electric furnace we meter each element, test the sequencers, check the wiring and measure airflow, since a choked blower cooks elements.',
+        body: 'Gas heats most homes in Covington, so most visits mean lighting the burners off the igniter and watching them, polishing the flame sensor, leak-checking the gas fitting, and examining the heat exchanger and vent. Electric heat makes up much of the remainder, part of it heat pumps or baseboard. On an electric furnace we meter each element, test the sequencers, check the wiring and measure airflow, since a choked blower cooks elements.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What furnace care is safe for me to handle?',
-        a: 'Change the filter once it looks grey, keep registers and return grilles uncovered, swap thermostat batteries each fall, and keep boxes away from the furnace. Never pull the burner cover or turn the gas valve. Those jobs belong to a technician.',
+        a: 'Change the filter once it looks gray, keep registers and return grilles uncovered so air moves freely, swap thermostat batteries each fall, and keep boxes away from the furnace. Never pull the burner cover or turn the gas valve, because those jobs involve flame and gas and belong to a technician.',
       },
     ],
   },

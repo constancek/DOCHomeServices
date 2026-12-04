@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell AC repair depends on the building. Census figures show 64.4% of households rent, many in large apartment complexes, so the owner or management office usually books and approves the work. The houses run from railroad-era homes to postwar ones, and most cool through a coil set on a gas furnace, while apartments lean on heat pumps and air handlers. Hartwell is a City of Cincinnati neighborhood, so a replacement goes through the city’s permit office. We find the fault and price it before any repair.',
+    'AC repair in Hartwell depends on the building. Census figures show 64.4% of households rent, many in large apartment complexes, so the owner or management office usually books and approves the work. The houses run from railroad-era homes to postwar ones, and most cool through a coil set on a gas furnace, while apartments lean on heat pumps and air handlers. Because Hartwell is a City of Cincinnati neighborhood, a replacement goes through the city’s permit office, and in every case we find the fault and price it before any repair.',
   emergencyParagraph:
-    'The National Weather Service records about 21 days in a normal Cincinnati year reaching 90 degrees. In Hartwell’s larger apartment complexes, check on older tenants living alone and anyone on a top floor when cooling stops. Our technicians fix condensers, heat pumps and air handlers, and most calls are seen that day, Saturdays and Sundays as well.',
+    'The National Weather Service records about 21 days in a normal Cincinnati year reaching 90 degrees, and on those days a dead AC turns serious quickly. In Hartwell’s larger apartment complexes, check on older tenants living alone and anyone on a top floor when cooling stops. Our technicians fix condensers, heat pumps and air handlers, and most calls are seen that day, Saturdays and Sundays as well.',
   commonIntro:
     'Hartwell mixes railroad-era houses, postwar homes and big apartment complexes, and each type brings its own AC faults:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const hartwell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Hartwell Homeowners and Landlords Call Us',
     whyParagraph:
-      'Hartwell is two-thirds renters with a wide spread of building ages. Residents hear what broke in plain words, owners see a flat figure before work, and each licensed technician has cleared a background check. No overtime, ever.',
+      'Hartwell is two-thirds renters with a wide spread of building ages, so we talk to tenants and owners alike. Residents hear what broke in plain words, owners see a flat figure before work, and each licensed technician has cleared a background check. There is no overtime charge, ever.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in a Hartwell home or apartment?',
@@ -46,11 +46,11 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Should a Hartwell owner repair or replace an older AC?',
-        a: 'Repair a newer system with a single worn part. Replace one with a dead compressor or a coil that keeps leaking. Landlords with several Hartwell units should note each unit’s nameplate date when we visit, so replacements can be planned ahead rather than forced by a July failure.',
+        a: 'Repair a newer system when a single part has worn out, because the rest of it still has plenty of service left. Replace one whose compressor has died or whose coil keeps leaking, since those failures sit at the heart of the system. Landlords with several Hartwell units should note each unit’s nameplate date when we visit, so replacements can be planned ahead rather than forced by a July failure.',
       },
       {
         q: 'Why is my Hartwell AC blowing warm air?',
-        a: 'Check the thermostat mode, filter and breaker first. In a Hartwell apartment heated by electricity, a heat pump left in heat mode will blow warm in summer. Beyond that, a weak capacitor or lost refrigerant is most likely, and both need a technician. Tenants should leave panels shut and tell the owner.',
+        a: 'Check the thermostat mode, filter and breaker first. In a Hartwell apartment heated by electricity, a heat pump left in heat mode will blow warm in summer, so the mode setting matters more than it looks. Beyond that, a weak capacitor or lost refrigerant is most likely, and both need a technician, so tenants should leave panels shut and tell the owner.',
       },
     ],
   },

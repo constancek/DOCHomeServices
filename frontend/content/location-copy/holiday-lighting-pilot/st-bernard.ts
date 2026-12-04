@@ -31,11 +31,11 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in St. Bernard',
-        body: 'The ladders and the roof are ours, and on a tall older house in December they are the risky part. Shingles with ice on them end roof work until it melts. NOAA counts about 100 nights a year at or below freezing across the region, so each fastener goes in to hold through winter storms and the freeze-thaw back and forth. We start with a visit and a quote, move to a design you approve and finish with the hanging. Bookings fill from November, so calling early gets the lights up before the bitter weeks.',
+        body: 'The ladders and the roof are ours, and on a tall older house in December they are the risky part. Ice on the shingles ends roof work until it melts, and the cold shapes the hardware too: NOAA counts about 100 nights a year at or below freezing across the region, so each fastener goes in to hold through winter storms and the freeze-thaw back and forth. We start with a visit and a quote, move to a design you approve and finish with the hanging. Bookings fill from November, so calling early gets the lights up before the bitter weeks.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in St. Bernard',
-        body: 'On a double, the draw needs to be shared fairly between the two units, so we spread it over more than one circuit, guard every outdoor line with GFCI protection and seal each connection against wet weather. If a GFCI trips whenever it rains, leave it off and let us know. We fix trouble during the season, and the takedown is booked with the install.',
+        body: 'On a double, the draw needs to be shared fairly between the two units, so we spread it over more than one circuit, guard every outdoor line with GFCI protection and seal each connection against wet weather. If a GFCI trips whenever it rains, leave it off and let us know, since we fix trouble during the season, and the takedown is booked with the install.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in St. Bernard Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const stBernard: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for holiday lights in St. Bernard?',
-        a: 'Expect the price to follow how big the building is, how far the design goes and the materials. Eaves on one house cost less than both halves of a double with windows and porch lit. We quote a flat rate at the building, and you approve it before any work.',
+        a: 'Expect the price to follow how big the building is, how far the design goes and the materials, so eaves on one house cost less than both halves of a double with windows and porch lit. We quote a flat rate at the building, and you approve it before any work.',
       },
       {
         q: 'How long does a holiday light job take in St. Bernard, and when should I book?',

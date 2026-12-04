@@ -31,11 +31,11 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Batavia',
-        body: 'Renters, and owners guarding little beyond a television and a laptop, can skip the panel unit and buy decent strips. We’ll say that. The panel device makes sense once a house runs central air, a gas or oil furnace, a dishwasher and range with electronic controls, and a houseful of networked things, with strips kept behind the computer as backup. Do some detective work first. Repeated tripping or wavering lights can come from a loose terminal or a tired breaker box, and we chase that before selling anyone a protector. A strip that absorbed a big jolt years back may be spent even while its little light glows.',
+        body: 'Renters, and owners guarding little beyond a television and a laptop, can skip the panel unit and buy decent strips, and we’ll say that. The panel device makes sense once a house runs central air, a gas or oil furnace, a dishwasher and range with electronic controls, and a houseful of networked things, with strips kept behind the computer as backup. Before anyone buys either, some detective work helps. Repeated tripping or wavering lights can come from a loose terminal or a tired breaker box, and we chase that before selling anyone a protector. The strips you already own deserve a look too, because one that absorbed a big jolt years back may be spent even while its little light glows.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Batavia',
-        body: 'A protector wants an open slot and a mounting point near the main breaker, so its wires run short. Where a breaker box is packed or wearing out, a new one comes first, described under Electrical Panel Replacement, and you make that call. We follow code and the maker’s instructions. Permits here come from Clermont County Building Inspection, and our office applies and schedules the inspector.',
+        body: 'A protector wants an open slot and a mounting point near the main breaker, so its wires run short. Where a breaker box is packed or wearing out, a new one comes first, described under Electrical Panel Replacement, and you make that call. In either case the install follows code and the maker’s instructions, and since permits here come from Clermont County Building Inspection, our office applies and schedules the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will surge protection at my panel cost in Batavia?',
-        a: 'We quote after seeing the panel, since its layout and the mounting spot drive the cost. You get one flat rate, approve it, and it stays put. Qualifying homeowners can use financing, which some pair with a new furnace or air conditioner.',
+        a: 'We quote after seeing the panel, since its layout and the mounting spot drive the cost. You get one flat rate, approve it, and it stays put through the install. If the cost is a stretch, qualifying homeowners can use financing, and some pair the surge protector with a new furnace or air conditioner.',
       },
       {
         q: 'Is every appliance and gadget covered once a panel protector is in?',

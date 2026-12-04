@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'Harrison sits on the Indiana line, and its plumbing emergencies come from young houses more than old pipe. Census figures put the median build year at 1992, with roughly four in ten homes finished since 2000 and about one household in four renting. So the calls we expect are a water heater quitting mid-shower, a vanity connector letting go, or the Whitewater River pushing water indoors, as it did this past August. Our first move stops the water; the flat price comes next, and you okay it before repairs.',
   emergencyParagraph:
-    'Picture sewage creeping across a family room floor where toddlers crawl, or a split line raining through a finished ceiling. Each hour adds damage. Cincinnati logs about 100 freezing nights a year, and pipe hugging an exterior wall can burst on any one. A plumber reaches most addresses in Harrison before the day is out, Saturdays and Sundays too.',
+    'Picture sewage creeping across a family room floor where toddlers crawl, or a split line raining through a finished ceiling, with each hour adding damage. The cold makes that second picture a real risk here: Cincinnati logs about 100 freezing nights a year, and pipe hugging an exterior wall can burst on any one of them. A plumber reaches most addresses in Harrison before the day is out, Saturdays and Sundays too.',
   commonIntro:
     'Subdivision houses, a band of apartment buildings and river bottomland shape what goes wrong around Harrison. These four are the ones we expect:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Harrison',
-        body: 'Water heaters lead the rest of the list in Harrison, because so many went in with houses built in the 1990s and 2000s. A tank weeping rust at its base or a household with no hot water gets a repair, a replacement tank or a tankless unit put in on the spot when possible. Sewage is the other worry. Toilets, showers and floor drains all rising together means the main has blocked. In the apartment buildings, a choked stack sends waste into whoever lives lowest. A toilet that keeps refilling or pressure that suddenly sags at every tap earns a quick trip. Safety comes first, the lasting fix second.',
+        body: 'Water heaters lead the rest of the list in Harrison, because so many went in with houses built in the 1990s and 2000s. A tank weeping rust at its base or a household with no hot water gets a repair, a replacement tank or a tankless unit put in on the spot when possible. Sewage is the other worry, and when toilets, showers and floor drains all rise together, the main has blocked. In the apartment buildings, a choked stack sends waste into whoever lives lowest. Smaller signs still earn a quick trip, such as a toilet that keeps refilling or pressure that suddenly sags at every tap. Safety comes first, the lasting fix second.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Harrison',

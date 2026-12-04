@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring splits almost down the middle between electric and gas heat, so plenty of heat pumps here run with electric strips as their only backup. Census figures put electricity at 49.6% of homes and gas at 48.2%. Nearly half the housing was built in 2000 or later, a good share of it townhouses, so many heat pumps in town are original to the house and reaching the age where parts start to fail. We find the failed part, explain it, and quote it before any work.',
+    'Cold Spring splits almost down the middle between electric and gas heat, with Census figures putting electricity at 49.6% of homes and gas at 48.2%, so plenty of heat pumps here run with electric strips as their only backup. Nearly half the housing was built in 2000 or later, a good share of it townhouses, so many heat pumps in town are original to the house and reaching the age where parts start to fail. We find the failed part, explain it, and quote it before any work.',
   emergencyParagraph:
-    'NOAA normals for CVG show about 100 nights a year at or under freezing. If a Cold Spring townhouse goes dark on heat pump and strips during one, babies, older parents and anyone already ill feel it soonest. Our technicians fix outdoor units and electric air handlers, the same day on most calls, Saturdays and Sundays too.',
+    'NOAA normals for CVG show about 100 nights a year at or under freezing. If the heat pump and backup strips both go dark in a townhouse in Cold Spring on one of those nights, babies, older parents and anyone already ill feel it soonest. Our technicians fix outdoor units and electric air handlers, the same day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'Cold Spring heat pump calls mostly come from houses and townhouses built since 2000. These are the usual ones:',
   localFaqs: [
     {
       q: 'Do I need a permit to replace a heat pump in Cold Spring?',
-      a: 'Yes, Kentucky requires one for a heat pump replacement. We handle that paperwork and the inspection for you, so there is nothing to file on your end. A repair to the unit already sitting on your pad is quoted and done on the visit.',
+      a: 'Yes, Kentucky requires one for a heat pump replacement. We handle that paperwork and the inspection for you, so there is nothing to file on your end. A repair is simpler, since fixing the unit already sitting on your pad is quoted and done on the visit.',
     },
     {
       q: 'My Cold Spring electric bill jumped in January. Is the heat pump the problem?',
@@ -29,7 +29,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some Cold Spring winter calls sort themselves out. Confirm the thermostat reads heat. Hold the filter up to a lamp; if no light comes through, replace it. The outdoor unit and the air handler each have a breaker, so make sure neither has flipped. Clear patio snow off the outdoor coil. Steam, thin frost and a fan resting a few minutes mean it’s defrosting, which is normal. Call us when ice won’t melt off, the auxiliary heat light never goes out, heating is stuck on cooling, or the outdoor fan grinds or sits still. We diagnose, quote the fix for your yes, and test it running.',
+        body: 'Some Cold Spring winter calls sort themselves out. Start by confirming the thermostat reads heat, then hold the filter up to a lamp; if no light comes through, replace it. The outdoor unit and the air handler each have a breaker, so make sure neither has flipped, and clear patio snow off the outdoor coil. Steam, thin frost and a fan resting a few minutes mean it’s defrosting, which is normal. Call us when ice won’t melt off, the auxiliary heat light never goes out, heating is stuck on cooling, or the outdoor fan grinds or sits still. We diagnose, quote the fix for your yes, and test it running.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Cold Spring?',
@@ -38,7 +38,7 @@ export const coldSpring: LocationServiceCopy = {
     ],
     whyTitle: 'Why Cold Spring Homeowners Call Us',
     whyParagraph:
-      'Cold Spring homes are split between electric and gas heat, and we repair heat pumps on both kinds of system. Every technician is licensed, insured and drug tested, and the flat-rate price comes before the work.',
+      'Homes in Cold Spring are split between electric and gas heat, and we repair heat pumps on both kinds of system. Every technician is licensed, insured and drug tested, and the flat-rate price comes before the work.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Cold Spring?',

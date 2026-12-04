@@ -18,7 +18,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'Why does the gas furnace in our Mount Carmel house seem to run nonstop?',
-      a: 'If you have a heat pump too, the furnace is built to step in when the heat pump falls behind or stops. A furnace firing on mild afternoons usually means the outdoor unit has quit. Look at its breaker before calling. Any smell of gas means everyone out and a call to the gas company from outside.',
+      a: 'If you have a heat pump too, the furnace is built to step in when the heat pump falls behind or stops. A furnace firing on mild afternoons usually means the outdoor unit has quit, so look at its breaker before calling. Separately, any smell of gas means everyone out and a call to the gas company from outside.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Several Mount Carmel calls end with a phone conversation. Set the thermostat to heat, since cool or off stops both halves of a dual fuel system. Look at the filter and replace it if it’s clogged. The outdoor unit and the indoor unit each have a breaker; reset a tripped one only once. Clear leaves or snow off the outdoor cabinet. Steam, light frost and a short fan pause are the defrost cycle. If heat comes back, you don’t need us. Book a visit when the coil stays iced, the auxiliary heat light stays on or the unit grinds. We inspect, explain and quote first.',
+        body: 'Several calls from Mount Carmel end with a phone conversation, because the fix is something you can check yourself. First set the thermostat to heat, since cool or off stops both halves of a dual fuel system, then look at the filter and replace it if it’s clogged. The outdoor unit and the indoor unit each have a breaker, so reset a tripped one, but only once, and clear leaves or snow off the outdoor cabinet. Steam, light frost and a short fan pause are just the defrost cycle. If heat comes back, you don’t need us. Book a visit when the coil stays iced, the auxiliary heat light stays on or the unit grinds, and we inspect, explain and quote first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mount Carmel?',
-        body: 'Base the call on the heat pump, not on when the house went up. Many mid-century Mount Carmel houses have outdoor units far younger than the walls, and a worn fan motor or bad defrost board on one of those is a repair. A seized compressor, or refrigerant that drains away again after a recharge, is the point to see a replacement price beside the repair. In the apartments, a Duke Energy bill that leaps in a mild month means the strips are carrying the heat. In a dual fuel house, rising gas use tells the same story. We arrange any permit.',
+        body: 'Base the call on the heat pump, not on when the house went up. Many mid-century Mount Carmel houses have outdoor units far younger than the walls, and a worn fan motor or bad defrost board on one of those is a repair. A seized compressor, or refrigerant that drains away again after a recharge, is the point to see a replacement price beside the repair. Your bills can flag trouble before a breakdown: in the apartments, a Duke Energy bill that leaps in a mild month means the strips are carrying the heat, and in a dual fuel house, rising gas use tells the same story. We arrange any permit.',
       },
     ],
     whyTitle: 'Why Mount Carmel Homeowners and Landlords Call Us',

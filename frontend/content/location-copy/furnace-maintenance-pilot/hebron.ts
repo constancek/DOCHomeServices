@@ -27,7 +27,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Hebron',
-        body: 'Our routine runs in order. Filter: checked, swapped if it’s dirty. Blower: motor looked at, wheel cleaned of the dust that builds on its blades. Thermostat and board: tested through a heat call. Terminals get snugged and the safety controls proven, meaning the high limit, flame rod and pressure switch. Since gas is the usual fuel in Hebron, the burner side comes next: igniter, flame, a crack inspection of the heat exchanger, and the PVC or metal vent traced outdoors. One full heating cycle ends the visit. Parts are priced first, and nothing is replaced until you agree.',
+        body: 'Our routine runs in order, starting with the filter, which we check and swap if it’s dirty. Next comes the blower, where we look at the motor and clean the dust that builds on the wheel’s blades. We test the thermostat and board through a heat call, snug the terminals and prove the safety controls, meaning the high limit, flame rod and pressure switch. Since gas is the usual fuel in Hebron, the burner side follows: the igniter, the flame, a crack inspection of the heat exchanger, and the PVC or metal vent traced outdoors. One full heating cycle ends the visit. Parts are priced first, and nothing is replaced until you agree.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Hebron',
-        body: 'Gas is what most furnaces burn in Hebron, so the bulk of each visit is burners, igniter, flame rod and the gas fitting, then the heat exchanger and the vent. Electric heat is the smaller group here; on an electric furnace we meter the elements and sequencers, look over the wiring and confirm airflow. Some homes with electric heat actually run a heat pump, which has its own service.',
+        body: 'Gas is what most furnaces burn in Hebron, so the bulk of each visit is burners, igniter, flame rod and the gas fitting, then the heat exchanger and the vent. Electric heat is the smaller group here, and those furnaces get a different visit: we meter the elements and sequencers, look over the wiring and confirm airflow. Some homes with electric heat actually run a heat pump, which has its own service.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a furnace tune-up priced in Hebron?',
-        a: 'With one flat rate, shown to you and approved before we begin. Fuel and access set the number, and an open basement is the straightforward case. Whatever we find, a worn igniter for instance, gets a separate price and waits on your yes. Weekend visits carry no overtime.',
+        a: 'With one flat rate, shown to you and approved before we begin. Fuel and access set the number, and an open basement is the straightforward case. Whatever we find along the way, a worn igniter for instance, gets a separate price and waits on your yes, and a weekend visit carries no overtime on top of either figure.',
       },
       {
         q: 'When should we schedule furnace maintenance in Hebron?',

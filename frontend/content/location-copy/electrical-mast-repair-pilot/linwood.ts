@@ -33,11 +33,11 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Linwood',
-        body: 'Branches don’t hurt the pole much when they land on the line to a house. They wrench the mast instead, since that’s the weaker end. Wind does the same in small doses, storm after storm. Once the roof opening or the clamp on the line works loose, rain gets in, and the utility won’t reconnect a house in that state. On the owner’s side, storm damage is a homeowner’s insurance matter, not the utility’s. When limbs come down in Linwood, walk out to the sidewalk and look where the wires meet the house. The mast should stand straight, with the weatherhead tight and the meter box flat.',
+        body: 'Branches don’t hurt the pole much when they land on the line to a house; they wrench the mast instead, since that’s the weaker end. Wind does the same in small doses, storm after storm, until the roof opening or the clamp on the line works loose. Then rain gets in, and the utility won’t reconnect a house in that state. On the owner’s side, storm damage is a homeowner’s insurance matter, not the utility’s. When limbs come down in Linwood, walk out to the sidewalk and look where the wires meet the house: the mast should stand straight, with the weatherhead tight and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Linwood',
-        body: 'Up to the attachment on your house, plus the meter, the equipment belongs to the utility. From there, the mast, weatherhead, riser, cable and meter box belong to the owner. The steps never change order. The utility disconnects, we repair, usually within a single day, IBI (Inspection Bureau, Inc.) inspects for the city, and the utility reconnects. That’s why the permit goes in when you book.',
+        body: 'Up to the attachment on your house, plus the meter, the equipment belongs to the utility. From there, the mast, weatherhead, riser, cable and meter box belong to the owner, and those are the pieces we repair. The steps always run in the same order. The utility disconnects, we repair, usually within a single day, IBI (Inspection Bureau, Inc.) inspects for the city, and the utility reconnects. With the inspection standing between our repair and your power, the permit goes in when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Two-Family Owners in Linwood Choose Us for Mast Repair',

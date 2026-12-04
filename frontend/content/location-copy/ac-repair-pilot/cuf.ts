@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'Renters hold 84.5% of CUF’s homes, per Census figures, so the building’s owner or manager signs off on most cooling repairs here. The housing splits in two. Fairview and western Clifton Heights are mostly pre-1940 houses with cooling added later, while other parts lean to large 1970s-era buildings. Gas furnaces with a coil and electric heat pumps turn up in similar numbers, so we check which you have first. The technician names the fault and its cost before picking up a tool.',
   emergencyParagraph:
-    'Heat builds fastest at the top of CUF’s three- and four-unit buildings, and the National Weather Service puts the Cincinnati average at 21 days a year of 90 degrees or more. A tenant can’t fix the landlord’s equipment, so we deal with both, repairing split systems and heat pumps, most on the day of the call, weekends included.',
+    'Heat builds fastest at the top of the three- and four-unit buildings in CUF, and the National Weather Service puts the Cincinnati average at 21 days a year of 90 degrees or more. A tenant can’t fix the landlord’s equipment, so we deal with both, repairing split systems and heat pumps, most on the day of the call, weekends included.',
   commonIntro:
     'CUF mixes pre-1940 houses and two-families with small apartment buildings and large 1970s-era blocks. These four faults come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in CUF?',
-        body: 'The equipment label matters more than the building’s age, since a 1930s Fairview house can have a recent condenser. If the unit has fewer than ten summers behind it and only a capacitor or fan motor quit, fix it. Once it’s into its teens and the compressor goes, a new system is usually the smarter money, and Cincinnati’s Buildings & Inspections office issues the mechanical permit for it. Hillside lots add one more check, since a pad that has shifted strains the refrigerant lines. Neglect costs too: grime on the outdoor fins or a pinhole leak stretches each cycle, and landlords pay for that on the Duke Energy Ohio statement.',
+        body: 'The equipment label matters more than the building’s age, since a house from the 1930s in Fairview can have a recent condenser. If the unit has fewer than ten summers behind it and only a capacitor or fan motor quit, fix it. Once it’s into its teens and the compressor goes, a new system is usually the smarter money, and Cincinnati’s Buildings & Inspections office issues the mechanical permit for it. Hillside lots add one more check, since a pad that has shifted strains the refrigerant lines. Putting off upkeep costs too: grime on the outdoor fins or a pinhole leak stretches each cycle, and landlords pay for that on the Duke Energy Ohio statement.',
       },
     ],
     whyTitle: 'Why CUF Landlords and Renters Call Us',
@@ -50,7 +50,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Why is my CUF AC blowing warm air?',
-        a: 'Check the thermostat mode first. Plenty of CUF systems are heat pumps, and one left on heat or emergency heat blows warm air all day. If the breaker is on and the filter is clean, the usual culprits are a burnt-out capacitor or a refrigerant leak, and both need a technician.',
+        a: 'Check the thermostat mode first, because plenty of systems in CUF are heat pumps, and one left on heat or emergency heat blows warm air all day. If the mode is right, the breaker is on and the filter is clean, the usual culprits are a burnt-out capacitor or a refrigerant leak, and both need a technician.',
       },
     ],
   },

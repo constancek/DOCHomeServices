@@ -12,7 +12,7 @@ export const covedale: LocationServiceCopy = {
     },
     {
       q: 'My house in Covedale was built in the 1950s. Does it still have galvanized pipe?',
-      a: 'Possibly, at least partly. Plenty of houses from that decade began with steel supply line, and many swapped sections for copper later. Such a blend explains why we walk the whole network and then say whether replacing everything or fixing one stretch serves you better.',
+      a: 'Possibly, at least partly. Plenty of houses from that decade began with steel supply line, and many had sections swapped for copper later, so one house can hold both. Because of that mix, we walk the whole network before saying whether replacing everything or fixing one stretch serves you better.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Covedale',
-        body: 'Owners around Covedale have often lived in their houses for decades and intend to stay, so ending repeat leaks matters most to them. Steel line from the fifties or earlier keeps corroding inward, and one fix usually precedes another somewhere else. Replacing it restores steadier flow and clearer glasses as well. We install PEX or copper made for long service and matched to household demand. Whenever the house eventually changes hands, modern plumbing helps it appraise and sell, and inspectors have one fewer item to write up.',
+        body: 'Owners around Covedale have often lived in their houses for decades and intend to stay, so ending repeat leaks matters most to them. Steel line from the fifties or earlier keeps corroding inward, and one fix usually precedes another somewhere else along the same run. Replacing it ends that cycle and restores steadier flow and clearer glasses as well. We install PEX or copper made for long service and matched to household demand, so the new lines suit how the family actually uses water. Whenever the house eventually changes hands, modern plumbing helps it appraise and sell, and inspectors have one fewer item to write up.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Covedale',
-        body: 'Our plumber walks every supply run before suggesting either path. Many houses here received partial updates over the decades, so copper might serve one bathroom while steel still feeds the kitchen. Once drips recur, scale runs heavy or most of the house relies on outdated line, replacing everything pays off over time. If one branch has failed while the remainder looks healthy, fixing that branch alone is our advice. Renovations and additions make sensible timing for a repipe. A signed price sheet always comes first.',
+        body: 'Our plumber walks every supply run before suggesting either path, because many houses here received partial updates over the decades, and copper might serve one bathroom while steel still feeds the kitchen. Once drips recur, scale runs heavy or most of the house relies on outdated line, replacing everything pays off over time. If one branch has failed while the remainder looks healthy, fixing that branch alone is our advice. When a full repipe is the answer, renovations and additions make sensible timing, since walls are often open then anyway. A signed price sheet always comes first.',
       },
       {
         title: 'Living at Home During a Repipe in Covedale',
-        body: 'You keep sleeping in your own bed. We tackle the house a section at a time, so the kitchen sink still runs while a bathroom is being replumbed, and the main valve closes only for the short spell it takes to join new to old. Since nearly every house here is a single-family home, scheduling is simple. Any permit code calls for is ours to file, and the floors get vacuumed nightly.',
+        body: 'You keep sleeping in your own bed through the repipe. We tackle the house a section at a time, so the kitchen sink still runs while a bathroom is being replumbed, and the main valve closes only for the short spell it takes to join new to old. Nearly every house here is a single-family home, which keeps scheduling simple with only one household to work around. Any permit code calls for is ours to file, and at the end of each day we vacuum the floors.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to repipe a house in Covedale?',
-        a: 'House size, the number of fixtures and whether you choose PEX or copper set it. Following our walk-through, one figure goes on paper, and crews begin only after your approval. Phone estimates aren’t something we offer, and financing is available.',
+        a: 'House size, the number of fixtures and whether you choose PEX or copper set it, which is why phone estimates aren’t something we offer. Following our walk-through, one figure goes on paper, crews begin only after your approval, and financing is available to spread the cost.',
       },
     ],
   },

@@ -31,7 +31,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Northbrook',
-        body: 'A garage den or sunroom usually takes single-zone, a lone head and its own condenser. A rec room and an upstairs bonus room can share one on multi-zone. Each space is figured separately, from how much Cincinnati summer heat comes through its glass, roof and slab, and a head with too much muscle switches off before it dries the air, which leaves the room muggy. Heads ride high on a wall, away from shelving and drapes. The condenser rests on a level pad with open space around it. Copper and drain tubing exit one small hole under a cover, and a dedicated breaker is part of every system.',
+        body: 'A garage den or sunroom usually takes single-zone, a lone head and its own condenser. A rec room and an upstairs bonus room can share one on multi-zone. Each space is figured separately, from how much Cincinnati summer heat comes through its glass, roof and slab, and a head with too much muscle switches off before it dries the air, which leaves the room muggy. Once each room is sized, heads ride high on a wall, away from shelving and drapes, and the condenser rests on a level pad with open space around it. Copper and drain tubing exit one small hole under a cover, and a dedicated breaker is part of every system.',
       },
       {
         title: 'Financing a Mini-Split in Northbrook',
@@ -40,7 +40,7 @@ export const northbrook: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Each head is sized for its own room, slab-floor den or glassed-in porch alike. Our people carry licenses and insurance, pass background screening and drug testing, and work for a company the same family has run since 1993.',
+      'Each head is sized for its own room, slab-floor den or glassed-in porch alike, by people who carry licenses and insurance and pass background screening and drug testing. They work for a company the same family has run since 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split installation cost in Northbrook?',
@@ -48,7 +48,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'How long will it take to put in a mini-split in Northbrook?',
-        a: 'A single head is usually a one-day job. Multi-zone systems run longer, since each head is wired and piped on its own. A garage conversion or sunroom on an outside wall is about as simple as these installs get. You get the timeline at the quote.',
+        a: 'A single head is usually a one-day job, and multi-zone systems run longer, since each head is wired and piped on its own. A garage conversion or sunroom on an outside wall is about as simple as these installs get, because the lines have only a short way to go. You get the timeline at the quote.',
       },
       {
         q: 'Will a mini-split heat my home in Northbrook in winter?',

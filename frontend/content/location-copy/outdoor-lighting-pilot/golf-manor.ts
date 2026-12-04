@@ -31,11 +31,11 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Golf Manor',
-        body: 'With houses this close, light that strays lands in somebody’s bedroom, so aim decides everything. Low step lights mark the back stairs. A downward lantern by the side door makes the strip between houses walkable. Two soft fixtures on the patio give you somewhere to sit once the sun goes down. Lit entries and corners also help deter unwanted activity and make the walk to the car easier. We pace the lot with you, chalk each spot, and test the layout after dark. Most projects are done within one day.',
+        body: 'With houses this close, light that strays lands in somebody’s bedroom, so aim decides everything. Low step lights mark the back stairs, a downward lantern by the side door makes the strip between houses walkable, and two soft fixtures on the patio give you somewhere to sit once the sun goes down. Lighting those entries and corners also helps deter unwanted activity and makes the walk to the car easier. We pace the lot with you, chalk each spot, and test the layout after dark, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Golf Manor',
-        body: 'Cable out here sees about 100 nights a year at or below freezing, per NOAA normals, plus rain and snow. Every splice gets sealed, wire is outdoor-rated, and the circuit gets GFCI protection. Yard runs go deep enough to stay clear of a spade. A new circuit or a switch indoors is priced first. Hamilton County handles electrical permits and inspections for the village under contract, and we pull the permit where one is needed.',
+        body: 'Cable out here sees about 100 nights a year at or below freezing, per NOAA normals, plus rain and snow, so every part of the run is built for that. Every splice gets sealed, wire is outdoor-rated, and the circuit gets GFCI protection. Yard runs go deep enough to stay clear of a spade. A new circuit or a switch indoors is priced first. Hamilton County handles electrical permits and inspections for the village under contract, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of outdoor lighting in Golf Manor?',
-        a: 'The fixtures you pick and how many, whether they run on house current or off a transformer, and how far the wire travels from the panel. Small lots keep runs short. A new circuit or any trench adds to it. We hand you one flat figure before starting, and qualifying homeowners can finance.',
+        a: 'Three things set it, namely the fixtures you pick and how many, whether they run on house current or off a transformer, and how far the wire travels from the panel. In Golf Manor, small lots keep those runs short, which helps, while a new circuit or any trench adds to the total. We hand you one flat figure before starting, and qualifying homeowners can finance.',
       },
       {
         q: 'Can a new stoop light and side yard lights go in on one visit to Golf Manor?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville has two kinds of heating, and the street usually tells us which. The older blocks around Whetsel Avenue are mostly houses from 1939 or earlier, heated by gas furnaces that replaced coal or gravity systems long ago. The newer apartment buildings near Madison and Red Bank Roads lean electric, and Census figures put about 36% of homes across the neighborhood on electric heat. Gas here comes from Duke Energy Ohio. We name the fault and agree the price with you before a single part is touched.',
+    'Madisonville has two kinds of heating, and the street usually tells us which. The older blocks around Whetsel Avenue are mostly houses from 1939 or earlier, heated by gas furnaces that replaced coal or gravity systems long ago, with the gas supplied by Duke Energy Ohio. The newer apartment buildings near Madison and Red Bank Roads lean electric, and Census figures put about 36% of homes across the neighborhood on electric heat. Whichever kind you have, we name the fault and agree the price with you before a single part is touched.',
   emergencyParagraph:
-    'No heat in a Madisonville apartment or a prewar house hits newborns, grandparents and sick family members hardest. By NOAA’s count at CVG, about 100 nights a year fall to freezing or lower, so an outage after dark rarely waits well. Gas furnace, electric furnace or heat pump, we come out the same day on most calls, weekends too.',
+    'No heat in an apartment or a prewar house in Madisonville hits newborns, grandparents and sick family members hardest. By NOAA’s count at CVG, about 100 nights a year fall to freezing or lower, so an outage after dark rarely waits well. Gas furnace, electric furnace or heat pump, we come out the same day on most calls, weekends too.',
   commonIntro:
     'Madisonville splits between prewar houses and newer apartments, and close to half of homes are rented. The heating calls we take most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some Madisonville no-heat problems are five-minute fixes. Thermostat on heat, with batteries that aren’t dead. Furnace switch up, breaker not tripped. A filter you can see light through. The blower door clicked fully closed, since lots of furnaces sit idle when it isn’t. Heat back? Then you don’t need us. A gas smell means hands off every switch, no relighting, and a call to the gas company once you’re out on the sidewalk. Ring us when the furnace gives up after a few tries to light, electric heat never warms, or it bangs as it starts. We find the fault, price it and check the heat after.',
+        body: 'Some no-heat problems in Madisonville are five-minute fixes. Make sure the thermostat is on heat with batteries that aren’t dead, the furnace switch is up, the breaker isn’t tripped and the filter is clean enough to see light through. Check that the blower door is clicked fully closed too, since lots of furnaces sit idle when it isn’t. If the heat comes back, you don’t need us. A gas smell is different: keep your hands off every switch, don’t relight anything, and call the gas company once you’re out on the sidewalk. Ring us when the furnace gives up after a few tries to light, electric heat never warms, or it bangs as it starts, and we’ll find the fault, price it and check the heat after.',
       },
       {
         title: 'Repair or Replace Your Furnace in Madisonville?',
@@ -38,7 +38,7 @@ export const madisonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Madisonville Homeowners and Landlords Call Us',
     whyParagraph:
-      'Madisonville owners and landlords hear in plain words what broke and see the full price before we start, overtime never added. Every technician is background-checked and drug-tested. A repair that fails costs you nothing.',
+      'Owners and landlords in Madisonville hear in plain words what broke and see the full price before we start, with overtime never added. The technician explaining it is background-checked and drug-tested, and a repair that fails costs you nothing.',
     sharedFaqs: [
       {
         q: 'How much is furnace repair in Madisonville?',
@@ -50,7 +50,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Why is my Madisonville furnace blowing cold air?',
-        a: 'Check the thermostat reads heat and the fan is on auto. A clogged filter can overheat the furnace until its limit switch shuts the burners off, leaving only the fan. In all-electric apartments, a single tripped breaker can cut the heating elements while the blower keeps going. After that, we test the igniter and sensor.',
+        a: 'First check that the thermostat reads heat and the fan is on auto. A clogged filter can overheat the furnace until its limit switch shuts the burners off, leaving only the fan running, and in all-electric apartments a single tripped breaker can cut the heating elements while the blower keeps going. If none of that explains it, we test the igniter and sensor.',
       },
     ],
   },

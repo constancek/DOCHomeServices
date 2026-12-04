@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Millville is a small village of mostly mid-century houses, median 1958 on Census figures. Half the homes heat with electricity and many of the rest with gas, so we weigh an electric unit against the panel or a gas unit against its pipe and a fresh vent. The mayor said almost every basement went under when Indian Creek flooded in March 2026, which changes where we’d hang one: high on the wall, well off the slab. Renters leave it to the landlord. Price comes first.',
+    'Millville is a small village of mostly mid-century houses, median 1958 on Census figures. Half the homes heat with electricity and many of the rest with gas, so we weigh an electric unit against the panel or a gas unit against its pipe and a fresh vent. The mayor said almost every basement went under when Indian Creek flooded in March 2026, which changes where we’d hang one: high on the wall, well off the slab. For renters, that decision sits with the landlord, and whoever makes it gets the price first.',
   emergencyParagraph:
-    'Water spilling from the unit: shut the cold valve feeding it, then cut gas or power. The faintest gas smell: step out, fingers off switches, skip any relight, dial the gas company from the road. Carbon monoxide alarm: nobody stays inside. Babies, elderly parents and anyone poorly can’t wait on hot water; same day on most calls, weekends too.',
+    'If water is spilling from the unit, shut the cold valve feeding it, then cut gas or power. At the faintest gas smell, step out, keep your fingers off switches, skip any relight, and dial the gas company from the road. When a carbon monoxide alarm sounds, nobody stays inside. Babies, elderly parents and anyone poorly can’t wait on hot water, so we come out the same day on most calls, weekends too.',
   commonIntro:
     'Here’s what usually has someone in Millville calling about a tankless unit:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const millville: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Millville and the hot water is unreliable. Can I hire you?',
-      a: 'Your landlord should, once you’ve told them in writing. In Ohio, ORC 5321.04 (A)(4) and (A)(6) leave supplied appliances and reasonable hot water to the owner, and a switch to tankless is theirs to make. We install and fix tankless water heaters, not leases.',
+      a: 'Your landlord should be the one to book us, once you’ve told them about the problem in writing. In Ohio, ORC 5321.04 (A)(4) and (A)(6) leave supplied appliances and reasonable hot water to the owner, so both the repair and any switch to tankless are theirs to make. We install and fix tankless water heaters, not leases, which is why the visit gets arranged through them.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Millville',
-        body: 'Water flowing through a tankless unit gets heated as it goes, so nobody waits for a tank to recover between baths, and a flat wall cabinet replaces the cylinder on the floor. That second point matters in Millville, where getting equipment off the basement floor is on many minds. Fixture count at peak use, plus gas pipe and vent or panel capacity, decides whether a house suits it. If your tank survived the flood, works fine and serves two people, keep it; we’ll be straight about that. Financing is available, with a quick credit decision and no early-payoff charge. We pull the permit where one is needed.',
+        body: 'Water flowing through a tankless unit gets heated as it goes, so nobody waits for a tank to recover between baths, and a flat wall cabinet replaces the cylinder on the floor. That second point matters in Millville, where getting equipment off the basement floor is on many minds. Whether a house suits it comes down to fixture count at peak use, plus gas pipe and vent or panel capacity. If your tank survived the flood, works fine and serves two people, keep it; we’ll be straight about that. When the switch does make sense, financing is available, with a quick credit decision and no early-payoff charge, and we pull the permit where one is needed.',
       },
       {
         title: 'Tankless Water Heater Repair in Millville, and When You Don’t Need It',
-        body: 'A dead unit is often a closed gas valve, a breaker that dropped, or a gas model whose outlet lost power, since its controls need electricity; reset the GFCI. Silt from the flood can block the inlet screen, so rinse it. A gently opened tap may not start the burner, and a few seconds of cold between users is normal. We’re needed for codes that return, water going lukewarm or see-sawing, shutoffs mid-shower, failed ignition or flame sensing, scale, or drips at the fittings, and for any unit that was under water. Repair or replace is judged on that unit; you get both prices.',
+        body: 'A dead unit is often a closed gas valve, a breaker that dropped, or a gas model whose outlet lost power, since its controls need electricity, so reset the GFCI too. If flow is weak, rinse the inlet screen, because silt from the flood can block it. A gently opened tap may not start the burner, and a few seconds of cold between users is normal. We’re needed for codes that return, water going lukewarm or see-sawing, shutoffs mid-shower, failed ignition or flame sensing, scale, or drips at the fittings, and for any unit that was under water. Repair or replace is judged on that unit alone, and you get both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Millville',
@@ -42,7 +42,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Flood-hit basements and 1950s and 60s houses are what we see most in Millville. Licensed and insured, family owned since 1993, with the price agreed before we start and no overtime fees on weekends.',
+      'Flood-hit basements and 1950s and 60s houses are what we see most in Millville. We’re licensed and insured and have been family owned since 1993, the price is agreed before we start, and weekends carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does going tankless cost in Millville?',

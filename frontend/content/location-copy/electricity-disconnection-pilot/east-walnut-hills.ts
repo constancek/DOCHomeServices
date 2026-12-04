@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'A scorched or melted meter socket ranks near the top of the reasons we find for dead houses in East Walnut Hills. Power waits on a licensed electrician fitting a new one and, most times, on an inspector’s approval of that work. Census figures date roughly half the homes to 1939 or earlier, and sockets and grounding that old have often run hot or slipped behind code. The tall condo buildings raise a separate issue, the shared meter bank. You see a diagnosis before you see a written price.',
+    'A scorched or melted meter socket ranks near the top of the reasons we find for dead houses in East Walnut Hills, and power waits on a licensed electrician fitting a new one and, most times, on an inspector’s approval of that work. Census figures date roughly half the homes to 1939 or earlier, and sockets and grounding that old have often run hot or slipped behind code. The tall condo buildings raise a separate issue, the shared meter bank that serves many units from one spot. Whichever you have, you see a diagnosis before you see a written price.',
   emergencyParagraph:
-    'No service means no furnace or air conditioner, no sump pump and a repair bill that grows the longer the house sits. Keep away from a meter box sagging off the brick. With a wire down across the yard, dial 911, then Duke Energy Ohio. Our electricians get to most jobs the same day, on weekends too.',
+    'No service means no furnace or air conditioner, no sump pump and a repair bill that grows the longer the house sits, so a damaged service is worth moving on quickly, though safely. Keep away from a meter box sagging off the brick, and if a wire is down across the yard, dial 911 first, then Duke Energy Ohio. Our electricians get to most jobs the same day, on weekends too.',
   commonIntro:
     'In the older houses and the big condo buildings of East Walnut Hills, these are the causes we see most when a service has been cut:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     },
     {
       q: 'Why is the burned meter box my bill and not the utility’s?',
-      a: 'Ownership flips at the meter. The utility keeps the incoming wire and the meter, and the rest is yours, from the enclosure that holds that meter to the mast, the roof cap and the breaker panel. Most owners find that surprising. It’s also why storm damage on your side is an insurance matter.',
+      a: 'Ownership flips at the meter. The utility keeps the incoming wire and the meter, and the rest is yours, from the enclosure that holds that meter to the mast, the roof cap and the breaker panel. Most owners find that line surprising, since the box looks like part of the meter, and it’s also why storm damage on your side is an insurance matter.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in East Walnut Hills',
-        body: 'Treat any tag on your service as an order rather than a suggestion. Utilities hang them over an untrustworthy panel, a ground that was never run, live wiring in plain view or work that skipped its permit. Patching the obvious part leaves the tag in place. Only a licensed repair of the cause and the inspector’s sign-off lift it. The notice they left usually prints the reason, which points us straight at the trouble, so hang onto it. A pulled or locked meter stays exactly as found. Ohio makes tampering with metering equipment a criminal offence, and the power would flow into equipment the utility has already condemned.',
+        body: 'Treat any tag on your service as an order rather than a suggestion. Utilities hang them over an untrustworthy panel, a ground that was never run, live wiring in plain view or work that skipped its permit. Patching the obvious part leaves the tag in place, because only a licensed repair of the cause and the inspector’s sign-off lift it. The notice they left usually prints the reason, which points us straight at the trouble, so hang onto it. A pulled or locked meter stays exactly as found. Ohio makes tampering with metering equipment a criminal offense, and the power would flow into equipment the utility has already condemned.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in East Walnut Hills',
-        body: 'Big old houses here can stand unused for a season while a buyer is found. When the service has been off that long, we restart it slowly, because the panel and ground may be decades out of date. Sometimes a quick inspection is enough, sometimes a new panel is needed, and we tell you which after looking. Refitting the original gear and installing a modern service carry identical labour, permit and inspection costs, so we price both.',
+        body: 'Big old houses here can stand unused for a season while a buyer is found, and when the service has been off that long, we restart it slowly, because the panel and ground may be decades out of date. Sometimes a quick inspection is enough and sometimes a new panel is needed, and we tell you which after looking. Since refitting the original gear and installing a modern service carry identical labor, permit and inspection costs, we price both.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in East Walnut Hills Choose Us for Disconnection Repair',

@@ -35,7 +35,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Loveland',
-        body: 'In Loveland, spas end up on hillside decks, lower terraces and now and then a yard by the river downtown. We use outdoor-rated conduit and fittings so moisture and freeze-thaw seasons can’t reach the wire. The shutoff stays in view of the tub, not right beside it, and the metal near the spa is bonded. Downtown has flooded before, and spa equipment that sat under water shouldn’t run until we’ve checked it.',
+        body: 'In Loveland, spas end up on hillside decks, lower terraces and now and then a yard by the river downtown, and each of those spots leaves the wiring outdoors through every season. We use outdoor-rated conduit and fittings so moisture and freeze-thaw seasons can’t reach the wire. The shutoff stays in view of the tub, not right beside it, and the metal near the spa is bonded. Those riverside yards carry one more risk, since downtown has flooded before, and spa equipment that sat under water shouldn’t run until we’ve checked it.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Hot Tub Wiring',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Around Monfort Heights, the plumbing job depends on which decade the house came from. A postwar house usually needs worn faucet stems, a tired tub valve or a toilet that hisses, while a much newer house is likelier to have a loose fitting, a pressure swing or a dishwasher line that drips. Census figures show roughly a quarter of homes date from 1940 to 1959 and another quarter from 2000 on. We pin down the failure and quote a flat price first.',
+    'Around Monfort Heights, the plumbing job depends on which decade the house came from. Census figures show roughly a quarter of homes date from 1940 to 1959 and another quarter from 2000 on, and the two groups wear out in different places. A postwar house usually needs worn faucet stems, a tired tub valve or a toilet that hisses, while a much newer house is likelier to have a loose fitting, a pressure swing or a dishwasher line that drips. Either way, we pin down the failure and quote a flat price first.',
   emergencyParagraph:
-    'Water from a cracked toilet tank or snapped supply line finds the room below, and each hour adds to the repair. Close the main shutoff. A wet floor can take an older relative off their feet. After October 25, the usual first freeze by National Weather Service records, outside-wall lines can freeze. Most calls get same-day help, weekends too.',
+    'Water from a cracked toilet tank or snapped supply line finds the room below, and each hour adds to the repair, so close the main shutoff first. Watch the wet floor as well, since it can take an older relative off their feet. After October 25, the usual first freeze by National Weather Service records, lines in outside walls can freeze too. Most calls get same-day help, weekends too.',
   commonIntro:
     'Across the postwar and newer houses of Monfort Heights, owners usually call us over one of these:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing problems count as plumbing repair in Monfort Heights?',
-        a: 'Toilets that run, leak or clog, dripping sinks and tub spouts, shower valves, sluggish drains, pressure that sags or swings, hidden leaks and hooking up a dishwasher or washer. A collapsed sewer line or a whole-house repipe is its own service, and we tell you plainly if that is what we found.',
+        a: 'Plumbing repair covers toilets that run, leak or clog, dripping sinks and tub spouts, shower valves, sluggish drains, pressure that sags or swings, hidden leaks and hooking up a dishwasher or washer. A collapsed sewer line or a whole-house repipe is its own service, and we tell you plainly if that is what we found.',
       },
       {
         q: 'How do you work out the price of a plumbing repair in Monfort Heights?',

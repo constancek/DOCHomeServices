@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'For houses in Mount Lookout, exterior lighting centers on front walks, sloping steps and big old trees. Census figures place the median house at 1938, and most are detached and owner-occupied, so a typical job is a prewar home on a hilly lot overlooking the Ohio River valley, with one porch lantern, steps rising off the sidewalk and mature shade trees that disappear by nightfall. Original exterior cable remains common. We tour your yard together, test its circuit and settle a price ahead of trenching or drilling.',
+    'For houses in Mount Lookout, exterior lighting centers on front walks, sloping steps and big old trees. Census figures place the median house at 1938, and most are detached and owner-occupied, so a typical job is a prewar home on a hilly lot overlooking the Ohio River valley, with one porch lantern, steps rising off the sidewalk and mature shade trees that disappear by nightfall. Original exterior cable remains common on houses that age, so we tour your yard together, test its circuit and settle a price ahead of trenching or drilling.',
   commonIntro:
     'On the slopes climbing away from Mount Lookout Square, requests mostly involve stairs, shade trees and prewar facades.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'Who books exterior lighting for a rented house in Mount Lookout?',
-      a: 'Its owner. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords, and fresh fixtures or garden lights need landlord approval. Tenants may still swap bulbs. Leases sit outside our trade, so put requests to your owner.',
+      a: 'Its owner books it. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords, so fresh fixtures or garden lights need landlord approval, though tenants may still swap bulbs. Leases sit outside our trade, so put requests to your owner.',
     },
   ],
   overrides: {
@@ -35,11 +35,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Lookout',
-        body: 'Hilly lots here put front stairs ahead of everything. Low stair fixtures and walk markers trace each grade change, then a doorway lantern completes your route inside. Spots in mature trees plus gentle wash across beds bring prewar facades forward, adding curb appeal and helping deter unwanted activity. Out back, terraces and decks get lighting matched to late dinners, reading or quiet conversation. We choose placement together, keep spread even with no glare or harsh shadow, then test and fine-tune. We finish most projects within one day.',
+        body: 'Hilly lots here put front stairs ahead of everything, so low stair fixtures and walk markers trace each grade change, and a doorway lantern completes your route inside. Spots in mature trees plus gentle wash across beds bring prewar facades forward, adding curb appeal and helping deter unwanted activity. Out back, terraces and decks get lighting matched to late dinners, reading or quiet conversation. We choose placement together, keep the spread even with no glare or harsh shadow, then test and fine-tune, and most projects are finished within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Lookout',
-        body: 'Garden cable here endures about 100 nights yearly at or under freezing, under NOAA normals, plus heavy summer storms. We pull outdoor-rated cable, seal splices, add GFCI protection and give heavier loads a separate breaker. Each transformer gets sized so far fixtures match near ones. Trenching and indoor switches get priced first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, which we file whenever required.',
+        body: 'Garden cable here endures about 100 nights yearly at or under freezing, under NOAA normals, plus heavy summer storms, so we pull outdoor-rated cable, seal splices, add GFCI protection and give heavier loads a separate breaker. Each transformer gets sized so far fixtures match near ones in brightness. Any trenching and indoor switches get priced before work starts, and since Inspection Bureau, Inc. (IBI) reviews city electrical permits, we file with them whenever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Outdoor Lighting',
@@ -48,7 +48,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is exterior lighting priced for homes in Mount Lookout?',
-        a: 'By fixture count and style, household current on walls versus low voltage outdoors, cable distance back toward power, and any trenching or fresh circuit. Lighting stepped hillside lots takes more cable than flat walks. You accept one flat figure beforehand, and qualifying homeowners may finance.',
+        a: 'We price it by fixture count and style, by whether the fixtures run on household current on the walls or low voltage out in the yard, by the cable distance back toward power, and by any trenching or fresh circuit the job needs. Cable distance is where lots differ most in Mount Lookout, since lighting stepped hillside lots takes more cable than flat walks. You accept one flat figure beforehand, and qualifying homeowners may finance it.',
       },
       {
         q: 'How many days do exterior lighting jobs take in Mount Lookout?',

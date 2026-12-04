@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'In Pleasant Run, most clogs trace back to bacon fat in the kitchen pipe, long hair in the tub or roots from yard trees that found the sewer lateral. Census figures put the median house at 1974, with not one counted before 1940, so crumbling century-old cast iron is seldom what we meet. Close to nine homes in ten stand alone on their own lot, and each owner answers for the pipe out to the street. We name the problem, quote one fixed price, and wait for your yes.',
   emergencyParagraph:
-    'Raw sewage spreading across a basement floor threatens toddlers and babies first, along with anybody fighting a weak immune system. Every hour, more of it wicks up drywall and into carpet pad. Leave the toilets alone and keep the washer and dishwasher off. Most backups in Pleasant Run get opened the day you phone us, Saturdays and Sundays too.',
+    'Raw sewage spreading across a basement floor threatens toddlers and babies first, along with anybody fighting a weak immune system, and every hour it sits, more of it wicks up drywall and into carpet pad. Until the line is open, leave the toilets alone and keep the washer and dishwasher off, since anything you drain adds to the spill. Most backups in Pleasant Run get opened the day you phone us, Saturdays and Sundays too.',
   commonIntro:
     'Most of Pleasant Run was built across the 1960s and 1970s in Colerain Township, so the yard trees are big now and the kitchens have seen decades of cooking. Here is what usually prompts a call:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Pleasant Run',
-        body: 'Caustic liquid sold by the bottle melts a slim tunnel through a clog, and the rest stays glued to the pipe, so the sink slows again within weeks. Leftover chemical then pools inside the trap and keeps attacking metal and joints. Plumbing in houses around Pleasant Run has already carried water for decades. Our tools take the buildup out entirely and leave nothing caustic behind.',
+        body: 'Caustic liquid sold by the bottle melts a slim tunnel through a clog, and the rest stays glued to the pipe, so the sink slows again within weeks. Leftover chemical then pools inside the trap and keeps attacking metal and joints, which matters more because plumbing in houses around Pleasant Run has already carried water for decades. Our tools take the buildup out entirely and leave nothing caustic behind.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Drain Cleaning',

@@ -4,7 +4,7 @@ export const california: LocationServiceCopy = {
   localParagraph:
     'High water on the Ohio is what the National Weather Service warns about for California, with basements flooding at the bigger crests, and a panel that sat in floodwater stays out of service until it is dealt with. Duke Energy Ohio keeps the meter off the wall until a licensed electrician fixes the homeowner’s side and, usually, an inspector signs it. Census figures date the typical house to the late 1960s, almost all of them single homes, many on their first panel. We diagnose it, then price it on paper.',
   emergencyParagraph:
-    'When the service is cut in California, the furnace or air conditioner and the sump pump stop at once. Give a meter box swinging loose a wide berth. If a wire is down, keep children and pets in and ring 911 and the utility first. On most calls, an electrician reaches you the same day, weekend or not.',
+    'When the service is cut in California, the furnace or air conditioner and the sump pump stop at once, and whatever caused the cut can still be dangerous. Give a meter box swinging loose a wide berth, and if a wire is down, keep children and pets in and ring 911 and the utility first. On most calls, an electrician reaches you the same day, weekend or not.',
   commonIntro:
     'Along Kellogg Avenue and the side streets toward the river in California, services usually get cut for these reasons:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in California',
-        body: 'Our first visit to a dark house in California is spent testing, not replacing. We start at the weatherhead, check the mast and the cable to the meter base, then open the panel and measure every ground and bond, which tells us whether you need a mast repair, a fresh meter base or a new panel, and which permit to file. The fix includes grounding and bonding brought to current code, since that is on the inspector’s list. The inspection date is set the same day as the work date. Once the meter returns, we power up one circuit after another and hand you notes on anything to watch.',
+        body: 'Our first visit to a dark house in California is spent testing, not replacing. We start at the weatherhead, check the mast and the cable to the meter base, then open the panel and measure every ground and bond, which tells us whether you need a mast repair, a fresh meter base or a new panel, and which permit to file. The fix includes grounding and bonding brought to current code, since that is on the inspector’s list, and the inspection date is set the same day as the work date. Once the meter returns, we power up one circuit after another and hand you notes on anything to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in California',
-        body: 'People on this stretch of the river are often surprised to learn the meter box is theirs. The utility owns its wires and the meter, while the box, mast, weatherhead, riser and panel belong to the house, so the repair and any claim to your insurer are yours to start. When the utility hangs a red tag, nobody energises that service, and tidying the visible damage changes nothing. A licensed electrician has to correct the cause and an inspector has to approve it. Save the tag or hanger, which lists the reason. If the meter is locked or gone, leave it, as Ohio treats tampering with one as a crime.',
+        body: 'People on this stretch of the river are often surprised to learn the meter box is theirs. The utility owns its wires and the meter, while the box, mast, weatherhead, riser and panel belong to the house, so the repair and any claim to your insurer are yours to start. When the utility hangs a red tag, nobody energizes that service, and tidying the visible damage changes nothing, because a licensed electrician has to correct the cause and an inspector has to approve it. Save the tag or hanger, since it lists the reason. If the meter is locked or gone, leave it, as Ohio treats tampering with one as a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in California',
-        body: 'Between owners, or while an estate is settled, a house in California can go unlived-in for a long while, and we restart a long-dead service with care. A short inspection might be enough; a panel replacement is the other outcome, and we name it after looking. The original equipment and a correctly sized modern service cost the same labour, permit and inspection to install, so you get two prices side by side.',
+        body: 'Between owners, or while an estate is settled, a house in California can go unlived-in for a long while, so we restart a long-dead service with care. After looking, we tell you whether a short inspection is enough or the panel needs replacing. Since the original equipment and a correctly sized modern service cost the same labor, permit and inspection to install, you get two prices side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Disconnection Repair',

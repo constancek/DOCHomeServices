@@ -31,7 +31,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Sharonville',
-        body: 'In Sharonville, we treat the house as one lighting plan rather than a fixture here and another there. An open kitchen needs pendants or recessed light over the island and counters, switched apart from the family room. Living spaces get a soft ceiling source plus accent light on a wall or shelf, so the room can be set for a crowd or a quiet night. Recessed lights spread even light across open rooms with few shadows. Bedrooms, baths, basements and garages get light matched to their use. If a light fails, check the bulb, the switch and the breaker first.',
+        body: 'In Sharonville, we treat the house as one lighting plan rather than a fixture here and another there. An open kitchen needs pendants or recessed light over the island and counters, switched apart from the family room, and recessed lights also spread even light across open rooms with few shadows. Living spaces get a soft ceiling source plus accent light on a wall or shelf, so the room can be set for a crowd or a quiet night. Bedrooms, baths, basements and garages get light matched to their use. Once it’s all in, a light that fails is usually something simple, so check the bulb, the switch and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Sharonville',

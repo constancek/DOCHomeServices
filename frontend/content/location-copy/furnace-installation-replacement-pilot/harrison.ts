@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Furnace replacement in Harrison is mostly newer-house work: Census figures show 42.4% of homes built in 2000 or later, so the swap usually happens in a basement or utility room with venting in place. Fuel runs the other way from most of the area. Electricity heats 64.5% of homes, a share that includes heat pumps, and an electric house stays electric unless gas already reaches it. Pre-war houses are few and take more work. The price is fixed up front, and we’ll say if a repair will do.',
+    'Furnace replacement in Harrison is mostly newer-house work: Census figures show 42.4% of homes built in 2000 or later, so the swap usually happens in a basement or utility room with venting in place. Fuel runs the other way from most of the area. Electricity heats 64.5% of homes, a share that includes heat pumps, and an electric house stays electric unless gas already reaches it. Pre-war houses are few and take more work, and whatever the age of the house, the price is fixed up front and we’ll say if a repair will do.',
   emergencyParagraph:
-    'About 100 freezing nights a year (NOAA) leave infants and older people in Harrison at risk without heat. If you smell gas, leave the switches untouched and call the gas company outside. Leave if the CO alarm sounds. A cracked heat exchanger stays dark. Stocked units go in same day on most calls, weekends too, or you get a plan.',
+    'About 100 freezing nights a year (NOAA) leave infants and older people in Harrison at risk without heat. If you smell gas, leave the switches untouched and call the gas company from outside. Leave the house if the CO alarm sounds, since a cracked heat exchanger stays dark and the alarm may be your only warning. Stocked units go in same day on most calls, weekends too, or you get a plan.',
   commonIntro:
     'With so many electric houses and newer subdivisions in Harrison, most replacements start from one of these:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a furnace replacement in Harrison?',
-        a: 'You’ll get a flat-rate quote before work begins. Whether the house is electric or gas sets the starting point, then the size it needs, the venting, the condition of the ducts and the access. A straight electric swap in a utility room is the simplest job here. Financing is available.',
+        a: 'You’ll get a flat-rate quote before work begins. Whether the house is electric or gas sets the starting point, and the size it needs, the venting, the condition of the ducts and the access build on top of that. A straight electric swap in a utility room is the simplest job here, so it sits at the low end of that range. Once you have the figure, financing is available if you would rather spread the cost out.',
       },
       {
         q: 'Should I fix or replace a furnace in Harrison?',

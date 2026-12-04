@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'Most boiler work in Mount Auburn is on 19th-century and early 1900s houses, many now split into two to four apartments. Census figures show 56.6% of the homes here went up in 1939 or earlier, back when a cellar boiler and cast-iron radiators were how a house got heat. The apartment blocks built since 2010 lean on electric heat, so our boiler calls cluster on the older streets. We trace the fault first and tell you the price before a single part comes off.',
   emergencyParagraph:
-    'Cincinnati averages about 100 nights a year at or below freezing (NOAA normals, CVG), and a Mount Auburn flat with a dead boiler cools fast. That is hard on a newborn, an older relative or anyone sick. An outage in a cold snap can put radiator piping at risk. Most calls get a technician the same day, weekends too.',
+    'Cincinnati averages about 100 nights a year at or below freezing (NOAA normals, CVG), and a flat in Mount Auburn with a dead boiler cools fast, which is hard on a newborn, an older relative or anyone sick. An outage in a cold snap can also put radiator piping at risk. Most calls get a technician the same day, weekends too.',
   commonIntro:
     'Mount Auburn boiler calls come mostly from old houses cut into flats, where one boiler often heats every unit. What we find most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Three checks first. A radiator that is cold along its top usually holds air, so bleed it until water spits out. On a hot water system, read the gauge after bleeding and add water if it sits low. Then confirm the thermostat is asking for heat and the switch at the boiler is on. If the flat warms up, you didn’t need a technician. Call us when pressure keeps sliding, a radiator valve weeps, the pipes knock or the burner shows a lazy yellow flame. If you smell gas, get out, leave switches alone and call the gas company from the street.',
+        body: 'Start with three checks. A radiator that is cold along its top usually holds air, so bleed it until water spits out. On a hot water system, read the gauge after bleeding and add water if it sits low. Then confirm the thermostat is asking for heat and the switch at the boiler is on. If the flat warms up, you didn’t need a technician. Call us when pressure keeps sliding, a radiator valve weeps, the pipes knock or the burner shows a lazy yellow flame, since none of those clear with a radiator key. If you smell gas, get out, leave switches alone and call the gas company from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Mount Auburn?',
@@ -38,11 +38,11 @@ export const mountAuburn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Auburn Landlords and Residents Call Us',
     whyParagraph:
-      'Two in three Mount Auburn homes are rented, so we often deal with both the owner and the tenant. Our licensed, insured technicians pass background checks and drug tests, and the price is approved before work starts.',
+      'Two in three Mount Auburn homes are rented, so we often deal with both the owner and the tenant, and each wants to know who is coming through the door. Our licensed, insured technicians pass background checks and drug tests, and the price is approved before work starts.',
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in Mount Auburn?',
-        a: 'The fault decides it. Bleeding air or swapping a thermocouple is a short visit; rebuilding a leaking steam boiler section takes far longer. We diagnose first, quote a flat rate and wait for your yes. There are no overtime charges for evenings or weekends.',
+        a: 'The fault decides it. Bleeding air or swapping a thermocouple is a short visit, while rebuilding a leaking steam boiler section takes far longer. We diagnose first, quote a flat rate and wait for your yes, with no overtime charges for evenings or weekends.',
       },
       {
         q: 'Is it worth repairing an old boiler in Mount Auburn?',

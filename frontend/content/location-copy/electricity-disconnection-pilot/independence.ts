@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Storm damage to a mast is a likely reason for a cut in Independence, and the utility leaves the meter out until a licensed electrician has rebuilt the homeowner’s equipment and, usually, an inspector has approved the work. Census figures put the median year built at 1999, with about half the homes dating from 2000 on, so worn-out panels matter less here than wind damage or new work that failed inspection. We trace the fault, then hand you a fixed written price.',
   emergencyParagraph:
-    'With no service, the heat pump or furnace stops, cooling goes too and the sump pump sits idle. Keep away from any meter box torn loose. Anyone seeing a downed wire phones 911 and the utility (Duke Energy Kentucky or Owen Electric, depending on the street). Most calls in Independence see us that same day, weekends included.',
+    'With no service, the heat pump or furnace stops, cooling goes too and the sump pump sits idle. While you wait, keep away from any meter box torn loose, and anyone seeing a downed wire phones 911 and the utility (Duke Energy Kentucky or Owen Electric, depending on the street). Most calls in Independence see us that same day, weekends included.',
   commonIntro:
     'Across the subdivisions and the handful of older houses in Independence, these four reasons cover most cut services we repair:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Independence',
-        body: 'Crews tag a service whenever something on the owner’s side is beyond what they will energise, such as storm damage to the mast, exposed conductors, absent grounding or a heat-scarred socket. Think of the tag as a firm order. Tidying the obvious damage does not cancel it; a licensed repair of the root problem plus a passed inspection does. Keep the door hanger, since it usually lists the reason. If the meter is gone or wears a lock, leave everything exactly as you found it. In Kentucky, tampering with a utility meter is a criminal offence, and it would also feed current into equipment already flagged as dangerous.',
+        body: 'Crews tag a service whenever something on the owner’s side is beyond what they will energize, such as storm damage to the mast, exposed conductors, absent grounding or a heat-scarred socket. Think of the tag as a firm order: tidying the obvious damage does not cancel it, but a licensed repair of the root problem plus a passed inspection does. Keep the door hanger, since it usually lists the reason. If the meter is gone or wears a lock, leave everything exactly as you found it. In Kentucky, tampering with a utility meter is a criminal offense, and it would also feed current into equipment already flagged as dangerous.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Independence',
@@ -42,11 +42,11 @@ export const independence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Disconnection Repair',
     whyParagraph:
-      'Licensed electricians who answer a dead service as an emergency, fix the equipment the utility is waiting on, handle the permit and stand with the inspector. You approve a written price first, and nothing on the service is rushed.',
+      'Our licensed electricians answer a dead service as an emergency, fix the equipment the utility is waiting on, handle the permit and stand with the inspector. Even with that urgency, nothing on the service is rushed, and you approve a written price first.',
     sharedFaqs: [
       {
         q: 'What does it cost to get power reconnected in Independence?',
-        a: 'Damage drives the number. Straightening a storm-bent mast and putting in a whole new service sit far apart on price. We work out the cause, then write one flat figure for your approval before touching anything. Whatever the utility bills is their charge, not part of ours, and qualifying homeowners may finance.',
+        a: 'It depends on the damage, since straightening a storm-bent mast and putting in a whole new service sit far apart on price. We work out the cause first, then write one flat figure for your approval before touching anything. Whatever the utility bills is their charge and separate from ours, and homeowners who qualify can finance our part.',
       },
       {
         q: 'How many days will my house in Independence be without power?',

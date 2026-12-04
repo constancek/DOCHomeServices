@@ -14,7 +14,7 @@ export const northbrook: LocationServiceCopy = {
     },
     {
       q: 'Renting around Northbrook, who should book a sewer fix?',
-      a: 'Send written notice to your landlord or property manager, and they arrange it. ORC 5321.04 (A)(4) compels Ohio landlords to keep supplied plumbing fixtures in good and safe working order. Leases aren’t ours to referee; pipes are, so the owner approves pricing and residents help with access.',
+      a: 'Send written notice to your landlord or property manager, and they arrange the sewer repair. ORC 5321.04 (A)(4) compels Ohio landlords to keep supplied plumbing fixtures in good and safe working order, so the line serving a rental in Northbrook is theirs to fix. Leases aren’t ours to referee; pipes are, so the owner approves pricing and residents help with access when we arrive.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Northbrook',
-        body: 'Grease ranks first around Northbrook, given how many houses carry several decades of family cooking behind them. Fat glazes the bore, thin layer by thin layer, until one hectic day finishes the job. Backyard roots come a close second, probing joints along the lateral. Settled stretches form bellies holding water plus solids, and aging pipe sometimes cracks. Apartment buildings funnel many kitchens through one outlet, so grease accumulates quicker there. Occasionally the public main, not your pipe, has stopped flowing. Since every culprit needs its own remedy, footage leads.',
+        body: 'Grease ranks first around Northbrook, given how many houses carry several decades of family cooking behind them. Fat glazes the bore, thin layer by thin layer, until one hectic day finishes the job. Backyard roots come a close second, probing joints along the lateral. Where a stretch has settled, it forms a belly that holds water plus solids, and aging pipe sometimes cracks outright. Apartment buildings funnel many kitchens through one outlet, so grease accumulates quicker there. Occasionally the public main, not your pipe, is what has stopped flowing. Since every one of these culprits needs its own remedy, the camera footage comes first and the recommendation follows it.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Northbrook',
-        body: 'Our plumber opens your cleanout and lowers a camera while you follow along onscreen. Greasy buildup generally calls for a jetter, roots for a cutting cable, so footage chooses. A second look with the camera then checks pipe past the stoppage. When pipe has truly failed, you get a written flat-rate price before excavation. Structurally solid runs often accept a liner, and caved or separated stretches get swapped. We mark which side of the lot line holds the defect and keep stills and video for your records or an eventual buyer.',
+        body: 'Our plumber opens your cleanout and lowers a camera while you follow along onscreen. Greasy buildup generally calls for a jetter and roots for a cutting cable, so the footage chooses the tool. Once the line is open, a second look with the camera checks the pipe past the stoppage. When pipe has truly failed, you get a written flat-rate price before excavation: structurally solid runs often accept a liner, and caved or separated stretches get swapped. We mark which side of the lot line holds the defect and keep stills and video for your records or an eventual buyer.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Northbrook',
-        body: 'A cable carves a thin gap through grease or roots, leaving the bulk stuck to pipe walls. That greasy coating stays, roots keep growing, and a belly goes on pooling water, so stoppages reform at their usual rate. Homeowners around Northbrook who have paid repeatedly to snake one pipe have bought return visits instead of an answer. Footage reveals what sits inside.',
+        body: 'A cable carves a thin gap through grease or roots, leaving the bulk stuck to pipe walls. That greasy coating stays, roots keep growing, and a belly goes on pooling water, so stoppages reform at their usual rate. Homeowners around Northbrook who have paid repeatedly to snake one pipe have bought return visits instead of an answer. Camera footage supplies that answer by showing what actually sits inside the line.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'What sets sewer backup repair costs around Northbrook?',
-        a: 'Cause sets it, plus whether pipe needs clearing or partial replacement. Jetting grease from a lateral is far smaller work than swapping caved pipe beneath a driveway, so any phone quote would shift on arrival. After footage, you approve one written flat figure, and qualifying homeowners may finance.',
+        a: 'The cause sets it, plus whether pipe needs clearing or partial replacement. Jetting grease from a lateral is far smaller work than swapping caved pipe beneath a driveway, so any phone quote would shift on arrival. Instead, once we have camera footage you approve one written flat figure, and qualifying homeowners may finance it.',
       },
       {
         q: 'Could sewer repair around Northbrook mean digging up the lawn?',

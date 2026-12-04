@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Carthage',
-        body: 'In this neighborhood the panel dictates the scope. Our electrician measures what the house draws today, works out the demand with a spa added, and chooses the breaker listed by the tub’s manufacturer, along with checking for an open position. Most homes here were built before 1940 and have had circuits tacked on for decades, so finding a packed panel is normal. Where it can’t take the load, Electrical Panel Replacement goes on the quote too, and in a double we confirm which unit’s panel serves the yard. Options come first.',
+        body: 'In this neighborhood the panel dictates the scope. Our electrician measures what the house draws today, works out the demand with a spa added, and chooses the breaker listed by the tub’s manufacturer, along with checking for an open position. Most homes here were built before 1940 and have had circuits tacked on for decades, so finding a packed panel is normal. Where it can’t take the load, Electrical Panel Replacement goes on the quote too, and in a double we confirm which unit’s panel serves the yard. You see those options before any work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Carthage',
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Carthage',
-        body: 'Lots around Carthage run narrow, so the tub tends to land on a small patio or deck right behind the house. All of our exterior conduit and fittings are made for wet, freezing weather. Bathers can see the cutoff switch but can’t reach it from the water, nearby metal is tied together, and each install is checked by an inspector.',
+        body: 'Lots around Carthage run narrow, so the tub tends to land on a small patio or deck right behind the house. Being that close to the house and out in the weather, all of our exterior conduit and fittings are made for wet, freezing weather. Bathers can see the cutoff switch but can’t reach it from the water, nearby metal is tied together, and each install is checked by an inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Carthage Choose Us for Hot Tub Wiring',
@@ -48,7 +48,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'How long will hot tub wiring take in Carthage?',
-        a: 'A typical job takes one day. Panel capacity and how far away the tub sits set the pace. Prewar houses often need panel work first, which lengthens things, and the quote tells you so ahead of time.',
+        a: 'A typical job takes one day, with panel capacity and the distance to the tub setting the pace. Prewar houses often need panel work first, which lengthens things, and the quote tells you so ahead of time.',
       },
       {
         q: 'Do older houses in Carthage need a panel upgrade for a hot tub?',

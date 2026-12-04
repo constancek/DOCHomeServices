@@ -27,15 +27,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mount Lookout',
-        body: 'Plenty of houses here pair smaller upstairs bedrooms with larger living rooms on the main floor, and each wants a different fan. Keep the bedrooms to a compact model and give the living room a wide blade span. Under a low or sloped attic-bedroom ceiling, a flush mount or an angled mount is the safer choice; a stairwell or high front room can take a down rod. If a room has one overhead light and you don’t want to lose it, get a fan with a light kit. Porch fans must be weather-rated. A higher airflow rating means more air moved.',
+        body: 'Plenty of houses here pair smaller upstairs bedrooms with larger living rooms on the main floor, and each wants a different fan. Keep the bedrooms to a compact model and give the living room a wide blade span. Under a low or sloped attic-bedroom ceiling, a flush mount or an angled mount is the safer choice; a stairwell or high front room can take a down rod. If a room has one overhead light and you don’t want to lose it, get a fan with a light kit. Out on the porch the fan must be weather-rated, and in any room a higher airflow rating means more air moved.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Lookout',
-        body: 'Give each blade screw and the canopy bracket a firm turn, and if a sway hangs on, the clip-on weight in the fan’s hardware bag usually finds the light blade. Swap the remote battery, set the pull chain to a speed and check the wall switch. Reversing it for the season is a flick of the slider on the housing. Bring us in for a box with no fan rating, a new run of cable or a new switch, a tall stair hall, or a motor that hums, smells hot or dims the lamps. We can add recessed lighting or a fixture while we’re there.',
+        body: 'Before calling, give each blade screw and the canopy bracket a firm turn, and if a sway hangs on, the clip-on weight in the fan’s hardware bag usually finds the light blade. When the fan won’t run at all, swap the remote battery, set the pull chain to a speed and check the wall switch, since one of those is often the whole problem. Reversing it for the season is just a flick of the slider on the housing. Bring us in when the fix goes past that: a box with no fan rating, a new run of cable or a new switch, a tall stair hall, or a motor that hums, smells hot or dims the lamps. We can add recessed lighting or a fixture while we’re there.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Lookout',
-        body: 'Most houses in Mount Lookout heat with gas, and in a prewar house with old windows the warm air climbs past the plaster ceiling and up the staircase. Set the fan to reverse on its slowest speed. It lifts air at the center of the room and rolls the warmth down the walls, so the first floor stops feeling cool and the furnace or boiler eases off. On a fan-rated box it’s safe to run all season.',
+        body: 'Most houses in Mount Lookout heat with gas, and in a prewar house with old windows the warm air climbs past the plaster ceiling and up the staircase. Setting the fan to reverse on its slowest speed brings it back: the blades lift air at the center of the room and roll the warmth down the walls, so the first floor stops feeling cool and the furnace or boiler eases off. On a fan-rated box it’s safe to run all season.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Ceiling Fans',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Every Crescent Springs AC call starts by settling who owns the equipment. Census figures put 49.8% of the city’s homes in buildings of five or more units, and 42.0% of households rent, so the landlord or manager usually approves the repair. Most homes went up from the 1980s on, and electric heat is the norm, which means heat pumps that cool and heat with one outdoor unit. Kenton County’s Planning and Development Services issues replacement permits. With the owner’s go-ahead, we find the fault and quote it first.',
+    'Every AC call in Crescent Springs starts by settling who owns the equipment. Census figures put 49.8% of the city’s homes in buildings of five or more units, and 42.0% of households rent, so the landlord or manager usually approves the repair. Most homes went up from the 1980s on, and electric heat is the norm, which means heat pumps that cool and heat with one outdoor unit. If that unit needs replacing, Kenton County’s Planning and Development Services issues the permit. With the owner’s go-ahead, we find the fault and quote it first.',
   emergencyParagraph:
-    'Upstairs tenants and older people living by themselves suffer first when a Crescent Springs heat pump gives out. In a normal year, the National Weather Service records about 21 days of 90-degree heat at CVG. Owners and landlords across the city usually get a technician that same day for central air or heat pump trouble, on weekends as well.',
+    'Upstairs tenants and older people living by themselves suffer first when a heat pump in Crescent Springs gives out, and the hot spells here last long enough to matter: in a normal year, the National Weather Service records about 21 days of 90-degree heat at CVG. For central air or heat pump trouble, owners and landlords across the city usually get a technician that same day, on weekends as well.',
   commonIntro:
     'Most Crescent Springs housing is in multi-unit buildings from 1980 on, and most homes heat with electricity. Repairs we handle most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Renters, check two things, the filter and the breaker panel, and then report the results to the landlord or management rather than booking us. Owners can start with those same two checks. If swapping the filter or resetting the breaker once solves it, no technician is needed. Call when the heat pump runs yet the vents blow air at room temperature, or water turns up around the closet unit. A breaker tripping twice is a reason too. We test indoor and outdoor parts, explain the cause plainly and quote a flat price the owner approves, then verify the cooling after the fix.',
+        body: 'Renters, check two things, the filter and the breaker panel, and then report the results to the landlord or management rather than booking us. Owners can start with those same two checks, and if swapping the filter or resetting the breaker once solves it, no technician is needed. Call when the heat pump runs yet the vents blow air at room temperature, when water turns up around the closet unit, or when a breaker trips a second time. We test indoor and outdoor parts, explain the cause plainly and quote a flat price the owner approves, then verify the cooling after the fix.',
       },
       {
         title: 'Repair or Replace Your AC in Crescent Springs?',
-        body: 'Decide by the unit’s age rather than the building’s. A lot of Crescent Springs was built during the 1990s and 2000s, so some systems are original and close to worn out. When a newer heat pump loses one part, repair it. When an original unit’s compressor fails, replacing it is usually the smarter money, and the owner sees both prices to compare. We pull the county permit a replacement needs. Before that day comes, watch the monthly Duke Energy Kentucky statement. A heat pump that has lost refrigerant runs longer in July and leans on its backup heat strips in January, and both show up in the total.',
+        body: 'Decide by the unit’s age rather than the building’s. A lot of Crescent Springs was built during the 1990s and 2000s, so some systems are original and close to worn out. When a newer heat pump loses one part, repair it, but when an original unit’s compressor fails, replacing it is usually the smarter money, and the owner sees both prices to compare. If it comes to replacement, we pull the county permit it needs. Before that day comes, the monthly Duke Energy Kentucky statement can warn you, because a heat pump that has lost refrigerant runs longer in July and leans on its backup heat strips in January, and both show up in the total.',
       },
     ],
     whyTitle: 'Why Crescent Springs Owners and Landlords Call Us',
     whyParagraph:
-      'In a city with this many rentals, we work for the equipment’s owner and keep the tenant informed. Each technician is licensed and insured and has passed a drug test, and financing can spread out a bigger repair.',
+      'In a city with this many rentals, we work for the equipment’s owner and keep the tenant informed as the repair moves along. Each technician is licensed and insured and has passed a drug test, and when a repair runs bigger, financing lets the owner spread out the cost.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Crescent Springs?',
@@ -46,7 +46,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Should a Crescent Springs heat pump be repaired or replaced?',
-        a: 'A young heat pump with one bad component is worth fixing. Original 1990s equipment with a failed compressor or coil is usually ready to go. With a 1993 median build year, plenty of Crescent Springs systems are reaching that age now, so the manufacture date on the label matters more than anything.',
+        a: 'A young heat pump with one bad component is worth fixing. Original 1990s equipment with a failed compressor or coil is usually ready to go, and that describes a lot of Crescent Springs, where the median build year is 1993 and plenty of systems are reaching that age now. Because age weighs so heavily in the call, the manufacture date on the label matters more than anything when we advise you.',
       },
       {
         q: 'Why does my Crescent Springs AC blow warm air?',

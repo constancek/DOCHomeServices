@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Doubles and older houses make up much of St. Bernard, and a lot of them had central air added well after they were built. Census figures show the median home dates to 1955 and 17.6% of homes are in two-unit buildings, so condensers often share a narrow side yard and the air handler sits next to the furnace in the basement. In the doubles, the owner books both sides. The price is set before we start, and an AC in good order gets told so.',
+    'Doubles and older houses make up much of St. Bernard, and a lot of them had central air added well after they were built. Census figures show the median home dates to 1955 and 17.6% of homes are in two-unit buildings, so condensers often share a narrow side yard and the air handler sits next to the furnace in the basement. In the doubles, the owner books both sides, and the price for the visit is set before we start. If we find an AC in good order, we tell you so.',
   commonIntro:
     'In the houses and doubles of St. Bernard, these signs usually mean it’s time.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up makes sense for an AC with unknown service, a property you just bought, water at the air handler, a new noise, or rooms that won’t even out. Owners of doubles and small apartment buildings gain the most from a spring round. It makes no sense for a system checked within the year that runs right. If it’s stopped cooling or the lines are frosted, book AC Repair. If we’ve already recommended a replacement, spend the money there. Between visits, owners can change filters, keep the side yard clear around the condenser and keep registers unblocked. Panels and refrigerant lines stay with us.',
+        body: 'A tune-up makes sense when the AC has an unknown service history, when you’ve just bought the property, or when there’s water at the air handler, a new noise, or rooms that won’t even out, since each of those can point to a fault a cleaning and check will catch early. Owners of doubles and small apartment buildings gain the most from a spring round, before the first hot week tests every system in the building. A system checked within the year that runs right gets little from another visit. If it has stopped cooling or the lines are frosted, that is past maintenance and belongs under AC Repair, and if we’ve already recommended a replacement, the money is better spent there. Between visits, owners can change filters, keep the side yard clear around the condenser and keep registers unblocked, while panels and refrigerant lines stay with us.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in St. Bernard',
-        body: 'Gas heat dominates in St. Bernard, so most homes pair a gas furnace with a separate air conditioner that only needs its spring visit. The occasional heat pump is different, since it heats as well as cools, and it gets a visit in spring and another in fall, with the reversing valve and defrost controls tested. Mini-split heads get their filters washed.',
+        body: 'Gas heat dominates in St. Bernard, so most homes pair a gas furnace with a separate air conditioner that only needs its spring visit. The occasional heat pump is different, since it heats as well as cools, and it gets a visit in spring and another in fall, with the reversing valve and defrost controls tested. Where a home cools with mini-split heads instead, those get their filters washed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Book AC Maintenance With Us',
@@ -44,11 +44,11 @@ export const stBernard: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in St. Bernard?',
-        a: 'A flat rate, quoted first. Equipment type and access decide it; a condenser squeezed between two houses takes longer to clean. A double is priced per side. Anything we find that needs repair has its own price, and you decide on each one.',
+        a: 'It’s a flat rate, quoted first, and equipment type and access decide it, so a condenser squeezed between two houses costs more because it takes longer to clean. A double is priced per side. Anything we find that needs repair has its own price, and you decide on each one before we touch it.',
       },
       {
         q: 'When is the best time for an AC tune-up?',
-        a: 'Spring, once a year, before the heat and while openings are easy. The system gets looked at before it carries a full summer. A heat pump also gets an autumn visit. A leak or new noise is worth a call in any month.',
+        a: 'Spring, once a year, before the heat and while openings are easy, so the system gets looked at before it carries a full summer. A heat pump also gets a fall visit, because it keeps working through the heating season. A leak or new noise is worth a call in any month.',
       },
       {
         q: 'Which AC jobs can an owner do between visits?',

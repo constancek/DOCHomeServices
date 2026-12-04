@@ -27,7 +27,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mack',
-        body: 'Since nearly every house in Mack is owner-occupied, a charger there tends to be a long-term fixture. With a Level 2 unit on the wall, a low battery comes back well before morning, and every session yields more driving than a wall plug could manage. Nobody has to drive down Bridgetown Road hunting a public charger and waiting for it to free up. Electricity at home generally undercuts what public chargers bill, and many utilities discount overnight use. When the breaker, conductors and ground are matched to the unit, the circuit stays cool, and on resale a charger is becoming a selling point.',
+        body: 'Since nearly every house in Mack is owner-occupied, a charger there tends to be a long-term fixture. A Level 2 unit on the wall brings a low battery back well before morning, and each session gives more driving than a wall plug could, which spares anyone the trip down Bridgetown Road to hunt for a public charger and wait for it to free up. Home power generally undercuts what public chargers bill, and many utilities discount overnight use on top of that. Match the breaker, conductors and ground to the unit and the circuit stays cool, and for an owner who sells someday, a charger is becoming a selling point.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mack',
@@ -35,7 +35,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mack',
-        body: 'A 1985 house can still come up short, which is why the load calculation gets worked out on paper. Capacity to spare means a breaker just for the charger. No spare capacity means you compare load management against a bigger service, both priced, and decide. In unincorporated Green Township, Inspection Bureau, Inc. inspects electrical work; we pull the permit and meet the inspector on site.',
+        body: 'A 1985 house can still come up short, so the load calculation gets worked out on paper first. Spare capacity earns the charger a breaker of its own. Without it, you weigh load management against a bigger service, each with a price, and make the call. Electrical work in unincorporated Green Township is inspected by Inspection Bureau, Inc., and we pull the permit and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'How long should I expect a charger install to take in Mack?',
-        a: 'Houses like these usually take several hours. Panel work makes the day longer. We go over the timeline before starting, including when the power goes off and roughly for how long, so you can work around it.',
+        a: 'Houses like these usually take several hours, longer on a day with panel work. Before starting, we walk you through the timeline, including when the power goes off and roughly for how long, so you can plan around it.',
       },
       {
         q: 'Why do I need a licensed electrician for a charger in Mack?',

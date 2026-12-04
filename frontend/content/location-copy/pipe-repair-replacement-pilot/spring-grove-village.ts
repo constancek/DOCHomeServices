@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'In Spring Grove Village, the Mill Creek valley neighborhood beside Spring Grove Cemetery, the houses are old enough that pipe work means old metal. Census figures give a median build year of 1938, and just over half the homes were standing before 1940, mostly as single detached houses, so original galvanized feeds and cast-iron stacks may still be in the basement. Four in ten households rent, and tenants pass leaks to the owner. You see the corroded section and approve a written flat rate before a wall is touched.',
+    'In Spring Grove Village, the Mill Creek valley neighborhood beside Spring Grove Cemetery, the houses are old enough that pipe work means old metal. Census figures give a median build year of 1938, and just over half the homes were standing before 1940, mostly as single detached houses, so original galvanized feeds and cast-iron stacks may still be in the basement. Four in ten households rent, and tenants pass leaks to the owner, who then sees the same thing any homeowner does: the corroded section itself, and a written flat rate to approve before a wall is touched.',
   emergencyParagraph:
     'NOAA normals put Cincinnati’s average January low at about 23°F, and at that temperature a supply line tucked inside an outer wall of an old house can freeze, split and then gush as it thaws. Shut the main the moment you see water. Most bursts in Spring Grove Village get a plumber that same day, weekend or not.',
   commonIntro:
@@ -29,7 +29,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Spring Grove Village',
-        body: 'Two forces do most of the harm here, rust and frost. Galvanized feed pipe scales up from the inside, starving the upper floors and leaving its threaded joints to weep. Iron drain lines laid in the 1920s and 1930s wear thin along the bottom and crack, catching grease so the same sink stops up again and again. Lines in an outer wall or a cold corner of the cellar can freeze in January. Washers and old gate valves give out with age. Since rust, frost and wear each need a different repair, we diagnose before pricing.',
+        body: 'Two forces do most of the harm here, rust and frost. Galvanized feed pipe scales up from the inside, starving the upper floors and leaving its threaded joints to weep, and iron drain lines laid in the 1920s and 1930s wear thin along the bottom and crack, catching grease so the same sink stops up again and again. Frost goes after lines in an outer wall or a cold corner of the cellar, which can freeze in January. Plain age finishes off washers and old gate valves. Since rust, frost and wear each need a different repair, we diagnose before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Spring Grove Village',

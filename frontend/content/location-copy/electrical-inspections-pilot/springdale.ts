@@ -12,7 +12,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'I manage apartments in Springdale. Can you inspect several units at once?',
-      a: 'Yes. We can work through units on one visit and give you a report for each, which helps when tenants change over. Ohio law (ORC 5321.04(A)(4)) requires landlords to keep supplied electrical fixtures in good and safe working order. We inspect wiring, not leases.',
+      a: 'Yes. We can work through several units on one visit and give you a separate report for each, which helps when tenants change over. Ohio law (ORC 5321.04(A)(4)) requires landlords to keep supplied electrical fixtures in good and safe working order, and a report per unit shows where each one stands. We inspect wiring, not leases.',
     },
     {
       q: 'I rent in Springdale. Can I hire you to inspect my unit?',
@@ -40,7 +40,7 @@ export const springdale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Springdale Homeowners and Landlords Call Us',
     whyParagraph:
-      'Springdale has a large share of renters, and landlords and owners alike need straight answers about older panels. Our technicians are licensed, insured, background-checked and drug-tested, and you approve the flat-rate price before work begins.',
+      'Springdale has a large share of renters, and landlords and owners alike need straight answers about older panels. Those answers come from technicians who are licensed, insured, background-checked and drug-tested, with a flat-rate price you approve before work begins.',
     sharedFaqs: [
       {
         q: 'What does a Springdale electrical inspection cost?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Dining room chandeliers under tall Victorian ceilings are a big share of our lighting work in Newport, and whether one can go up depends on the box overhead, a ground and whether that spot was ever wired. Close to half the city’s housing went up in 1939 or earlier, Census tables show, with a median of 1947. So we plan around horsehair plaster, pancake boxes and cloth wire with no ground. Roughly half the households rent. The price is set once we have opened the ceiling.',
+    'Dining room chandeliers under tall Victorian ceilings are a big share of our lighting work in Newport, and whether one can go up depends on the box overhead, a ground and whether that spot was ever wired. Close to half the city’s housing went up in 1939 or earlier, Census tables show, with a median of 1947, so we plan around horsehair plaster, pancake boxes and cloth wire with no ground. Roughly half the households rent, so the person approving the work is often a landlord rather than the one living under the ceiling. The price is set once we have opened it.',
   commonIntro:
     'High plaster ceilings, row houses split into flats and Victorian rooms still lit by a single old fixture drive most of our lighting work across Newport.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Newport',
-        body: 'Most fixtures made today take LED bulbs, which keep the light even, ask less of the meter, add little heat near an old box and almost never need replacing. Aim a dining chandelier at the table, not the corners. A slim row-house hallway works better with sconces than one dim ceiling light. Parlors and living rooms read best with a ceiling fixture and wall lights or lamps together.',
+        body: 'Most fixtures made today take LED bulbs, which keep the light even, ask less of the meter, add little heat near an old box and almost never need replacing. Once the bulb is settled, placement does most of the work. Aim a dining chandelier at the table rather than the corners, since that is where people sit and eat. A slim row-house hallway works better with sconces along its length than with one dim ceiling light, and parlors and living rooms read best when a ceiling fixture shares the job with wall lights or lamps.',
       },
     ],
     whyTitle: 'Why Victorian Homeowners and Landlords in Newport Choose Us for Light Fixtures',

@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain is a village of 67 homes, and 76.1% of them were built in 1939 or earlier, per Census figures. In houses that old the water heater usually went in decades after the plumbing, in a basement corner or a back room, with shutoff valves that haven’t been turned in years. Piped gas is rare in the village, so most heaters we expect to see are electric. We find the fault, tell you plainly what it is, and agree a flat price before any repair.',
   emergencyParagraph:
-    'Leaking tank: close the cold-water handle above it, then its breaker, or gas valve if it burns gas. Any odor of gas: get out, hands off every switch, and call the gas company. Carbon monoxide alarm: everyone outside first. Infants, older folks and anyone sick have it roughest without hot water. Usually same day, weekends too.',
+    'If the tank is leaking, close the cold-water handle above it, then shut off its breaker, or the gas valve if it burns gas. At any odor of gas, get out, keep your hands off every switch, and call the gas company. A carbon monoxide alarm means everyone goes outside first. Infants, older folks and anyone sick have it roughest without hot water, and we usually get there the same day, weekends too.',
   commonIntro:
     'Pleasant Plain is a small village of mostly pre-1940 houses with little piped gas. These water heater calls come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Start with the simple causes. A run of baths and laundry can empty the tank, and it needs time to reheat. Make sure the breaker for an electric heater is on, or the gas valve on a gas one, and that the temperature dial hasn’t moved. If hot water comes back and holds, you don’t need a visit. Call us for lukewarm water that never gets hot, which usually means an element or thermostat. Water on the floor, rusty or rotten-egg water, and a relief valve that keeps discharging need us too. We find it, price it, fix it once you agree, and test it.',
+        body: 'Start with the simple causes. A run of baths and laundry can empty the tank, and it needs time to reheat. Make sure the breaker for an electric heater is on, or the gas valve on a gas one, and that the temperature dial hasn’t moved. If hot water comes back and holds, you don’t need a visit. Lukewarm water that never gets hot is different, since it usually means an element or thermostat has failed, so call us for that. Water on the floor, rusty or rotten-egg water, and a relief valve that keeps discharging need us too. In each case we find the cause, price it, fix it once you agree, and test it.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Pleasant Plain?',
@@ -38,7 +38,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Plain Homeowners and Landlords Call Us for Water Heater Repair',
     whyParagraph:
-      'Old houses and little piped gas make most Pleasant Plain jobs electric water heater work, and we come ready for it. Technicians are licensed, insured and background-checked, with a flat price you approve before we start.',
+      'Old houses and little piped gas make most of our jobs in Pleasant Plain electric water heater work, and we come ready for it. Technicians are licensed, insured and background-checked, with a flat price you approve before we start.',
     sharedFaqs: [
       {
         q: 'What does a Pleasant Plain water heater repair run?',

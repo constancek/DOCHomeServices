@@ -12,7 +12,7 @@ export const paddockHills: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Paddock Hills and an outlet sparks. What should I do?',
-      a: 'Unplug whatever was in it and leave that outlet alone. Flip its breaker off if your unit has a panel you can reach, then email or text the landlord so there’s a dated record. Ohio lands that fix on the owner under ORC 5321.04 (A)(4). We inspect wiring, not leases.',
+      a: 'Unplug whatever was in it and leave that outlet alone. Flip its breaker off if your unit has a panel you can reach, then email or text the landlord so there’s a dated record. Ohio lands that fix on the owner under ORC 5321.04 (A)(4), so the landlord is the one who calls us to inspect it, and anything about the lease stays between the two of you.',
     },
   ],
   overrides: {

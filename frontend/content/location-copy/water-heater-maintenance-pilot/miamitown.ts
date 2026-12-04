@@ -27,20 +27,20 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Miamitown',
-        body: 'Unit by unit, each closet heater is drained until the water runs clear of grit. That grit is mineral that drops out of the water and lies on the tank floor, where the element or burner has to heat through it; tenants notice it as popping. Out comes the anode, a rod that corrodes so the steel doesn’t, and a used-up one is quoted. We lift the relief valve and trace its pipe. Electric units get elements and thermostats tested. Gas units get burner, pilot, venting and gas line. Each closet pan and supply line gets checked. Repairs carry a price per unit first.',
+        body: 'Unit by unit, each closet heater is drained until the water runs clear of grit. That grit is mineral that drops out of the water and lies on the tank floor, where the element or burner has to heat through it, and tenants notice it as popping. Next comes the anode, a rod that corrodes so the steel doesn’t; we pull it, and a used-up one is quoted. We lift the relief valve and trace its pipe, then test elements and thermostats on electric units, or burner, pilot, venting and gas line on gas ones. Each closet pan and supply line gets checked too, and any repair carries a price per unit before it’s done.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord in Miamitown, the payoff is a yearly round through every unit: tanks that still work but have never been drained, a building bought without records, or tenants who have just started hearing popping. The payoff vanishes on a tank leaking from its body; that one gets replaced, and no flush will seal it. Rust in a unit’s hot water, or a heater about worn out, earns the same advice: spend the money on a new heater instead. Handy owners can run some water off a drain valve between visits.',
+        body: 'For a landlord in Miamitown, the payoff comes from a yearly round through every unit: tanks that still work but have never been drained, a building bought without records, or tenants who have just started hearing popping. The payoff vanishes on a tank leaking from its body, because no flush will seal it and that one gets replaced. Rust in a unit’s hot water, or a heater about worn out, earns the same advice, which is to spend the money on a new heater instead. Between visits, handy owners can run some water off a drain valve.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Miamitown',
-        body: 'A tank gets drained and its anode looked at. A tankless unit gets descaled, which is a cleaning solution pumped through its heat exchanger, and its inlet filter cleared. Electric heat is the rule in most homes here, so expect plenty of electric tanks with element and thermostat tests, while gas units get combustion checks. Where a landlord asks, we work around tenants’ schedules. Tankless is there to ask about, never pushed.',
+        body: 'A tank gets drained and its anode looked at, while a tankless unit gets descaled, which means a cleaning solution pumped through its heat exchanger, and its inlet filter cleared. Electric heat is the rule in most homes here, so expect plenty of electric tanks with element and thermostat tests, while gas units get combustion checks. Where a landlord asks, we work around tenants’ schedules. If you are curious about tankless, it is there to ask about, but we never push it.',
       },
     ],
     whyTitle: 'Why Landlords in Miamitown Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Landlords in Miamitown get one visit for every tank in a building, a flat price per heater before work starts, and licensed, insured, background-checked technicians. Tenants only need to let us in.',
+      'Landlords in Miamitown get one visit that covers every tank in a building, with a flat price per heater set before work starts and licensed, insured, background-checked technicians doing the work, so the only thing tenants need to do is let us in.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Miamitown?',

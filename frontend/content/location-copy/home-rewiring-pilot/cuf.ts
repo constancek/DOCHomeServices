@@ -27,15 +27,15 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in CUF',
-        body: 'For landlords in CUF, the return shows up as fewer midnight calls and less exposure. Bad wiring is among the top causes of house fires, and in buildings older than 1940, cloth insulation that has dried out and split adds to that. Fresh wire brings every unit up to current code with grounded receptacles, so tenants can run laptops, window units and space heaters without blowing breakers or cooking a run. Circuits get sized for how people live now. The building becomes calmer to manage, handles larger appliances and new lighting, and keeps its value at sale.',
+        body: 'For landlords in CUF, the return shows up as fewer midnight calls and less exposure. Bad wiring is among the top causes of house fires, and in buildings older than 1940, cloth insulation that has dried out and split adds to that risk. Fresh wire brings every unit up to current code with grounded receptacles, and with circuits sized for how people live now, tenants can run laptops, window units and space heaters without blowing breakers or cooking a run. The building becomes calmer to manage, handles larger appliances and new lighting, and keeps its value at sale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in CUF',
-        body: 'Each unit’s test results set its scope. Plenty of buildings need just new kitchen circuits, grounded receptacles swapped in for two-prong ones, or a couple of bad runs on a single floor, which is partial work. Where original wire runs everywhere, or knob-and-tube shows up unit after unit, we quote a full building rewire alongside, with updated breakers, balanced circuits and a panel upgrade if the present one can’t handle the extra load. Owners make the call. A tenant can check one thing beforehand, a tripped GFCI in a kitchen or bathroom, since it can shut off others downstream. One dead outlet is usually just a worn outlet.',
+        body: 'Each unit’s test results set its scope. Plenty of buildings need just new kitchen circuits, grounded receptacles swapped in for two-prong ones, or a couple of bad runs on a single floor, which is partial work. Where original wire runs everywhere, or knob-and-tube shows up unit after unit, we quote a full building rewire alongside, with updated breakers, balanced circuits and a panel upgrade if the present one can’t handle the extra load. Owners make the call. Before anyone books, a tenant can check one thing: a tripped GFCI in a kitchen or bathroom, since it can shut off others downstream. When only one outlet is dead, it is usually just a worn outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in CUF',
-        body: 'Tenants generally stay put while the building is rewired. We sequence it unit by unit, hand the owner notice to share before any shutoff, and the signed scope marks every wall and ceiling we expect to cut into. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits on behalf of the city. We file it and walk the inspector through the job.',
+        body: 'Tenants generally stay put while the building is rewired, because we sequence it unit by unit and hand the owner notice to share before any shutoff. The signed scope also marks every wall and ceiling we expect to cut into, so tenants know what to clear away. On the permit side, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits on behalf of the city, so we file with them and walk the inspector through the job.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Home Rewiring',

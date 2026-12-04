@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Census figures count 94.3% of homes in Edgewood as detached single-family houses, with a median build date of 1976. Most were framed with ductwork from the start and a slab out back for the condenser, which turns a replacement into a one-day swap. Duct seams from that decade are the weak point, and the outdoor disconnect may be original. With electric heat in nearly half of them, a heat pump earns a quote too. The figure comes before any tool does, and we suggest a repair whenever one would do.',
   emergencyParagraph:
-    'The normal July high is 86F, by National Weather Service figures, and a house without AC is hard on infants, grandparents and anyone with lung or heart trouble. If the indoor unit leaks through a ceiling, shut it down. A matching unit in stock means a same-day install, weekends too; otherwise we say that afternoon how we’ll bridge the gap.',
+    'The normal July high is 86F, by National Weather Service figures, and a house without AC in that heat is hard on infants, grandparents and anyone with lung or heart trouble. If the indoor unit leaks through a ceiling, shut it down to limit the damage. When a matching unit is in stock, we install it the same day, weekends too; otherwise we say that afternoon how we’ll bridge the gap.',
   commonIntro:
     'When owners call us about replacing rather than fixing, it’s usually one of these.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Edgewood, and When a Repair Will Do',
-        body: 'We judge the machine on the slab, not the house. If it’s fairly young and one component let go, say a bulging run capacitor, a fan motor with dry bearings, a pitted contactor or a weeping flare nut, we fix it and hand you that number. Once the compressor is seized, the coil leaks from more than one spot, service visits pile up season after season, the factory no longer ships parts, or the upstairs never cools whatever we swap, a new system is the better buy. Some owners move in April so August can’t force their hand. Both quotes come in writing, and the pick is yours.',
+        body: 'We judge the machine on the slab, not the house. If it’s fairly young and one component let go, say a bulging run capacitor, a fan motor with dry bearings, a pitted contactor or a weeping flare nut, we fix it and hand you that number. Once the compressor is seized, the coil leaks from more than one spot, service visits pile up season after season, the factory no longer ships parts, or the upstairs never cools whatever we swap, a new system is the better buy. The timing can be yours as well, and some owners move in April so August can’t force their hand. Both quotes come in writing, and the pick is yours.',
       },
       {
         title: 'Choosing the Right New AC in Edgewood',
-        body: 'Capacity gets worked out from your house, from its windows, attic insulation and the afternoon sun of a Cincinnati July, never lifted off the old nameplate. Oversize it and the system slams on, satisfies the thermostat in a hurry and quits before it has wrung the moisture out, so the rooms feel clammy. We pressure-test the trunk lines, pair the outdoor section with the coil and the furnace or air handler it has to work with, and level the slab. If the panel lacks room, a new circuit goes in. Heat pumps fit some all-electric homes. The permit and the refrigerant recovery are on us.',
+        body: 'Capacity gets worked out from your house, from its windows, attic insulation and the afternoon sun of a Cincinnati July, never lifted off the old nameplate. Oversize it and the system slams on, satisfies the thermostat in a hurry and quits before it has wrung the moisture out, so the rooms feel clammy. Once the size is right, we pressure-test the trunk lines, pair the outdoor section with the coil and the furnace or air handler it has to work with, and level the slab. If the panel lacks room, a new circuit goes in as part of the job. In some all-electric homes a heat pump is the better fit. Whichever system goes in, the permit and the refrigerant recovery are on us.',
       },
       {
         title: 'Financing a New AC in Edgewood',
@@ -46,7 +46,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new air conditioner usually run in Edgewood?',
-        a: 'There’s one flat figure, given after we’ve seen the house. Capacity, equipment type, the shape the ducts are in, panel or wiring work, how easy the unit is to reach, and whether this replaces something or adds central air for the first time all move it. Swapping onto an existing slab is the simplest end. Ask about financing.',
+        a: 'There’s one flat figure, given after we’ve seen the house. Capacity, equipment type, the shape the ducts are in, panel or wiring work, how easy the unit is to reach, and whether this replaces something or adds central air for the first time all move it. Swapping onto an existing slab is the simplest end of that range, and you can ask about financing wherever your job lands.',
       },
       {
         q: 'Is it worth repairing an older AC in Edgewood?',

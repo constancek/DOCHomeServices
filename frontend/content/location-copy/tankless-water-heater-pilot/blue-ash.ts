@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Blue Ash went up in the 1970s and 1980s, with a median of 1981 in Census figures, which makes tankless easier here than in older suburbs. Expect a garage or utility-room wall to hang it on and a short run outdoors for the vent. Sometimes the gas pipe still has to be upsized, and an electric model can ask for more panel capacity. Apartments, 27.7% of homes, are their owners’ decision. One price, agreed before we begin.',
+    'In Blue Ash, most houses went up in the 1970s and 1980s, with a Census median of 1981, so tankless goes in more easily here than in older suburbs. Usually there’s a garage or utility-room wall to hang it on and a short vent run outdoors. Some gas pipes still need upsizing, and an electric model may want more panel capacity. Apartments, 27.7% of homes, are up to their owners. Either way, the price is set once and agreed before we start.',
   emergencyParagraph:
-    'Water coming off the unit: close the cold valve below it, then kill the gas or flip the breaker. Gas in the air: everyone onto the driveway, no switches, phone the utility. Carbon monoxide alarm sounding: empty the house first. Babies, grandparents and sick family suffer most without hot water. Same day on most calls, weekends too.',
+    'Water coming off the unit means closing the cold valve below it, then shutting the gas or flipping the breaker. Gas in the air means getting everyone out onto the driveway, leaving every switch alone and phoning the utility. A sounding carbon monoxide alarm means emptying the house before anything else. Going without hot water is hardest on babies, grandparents and sick family members, and most calls get us the same day, weekends too.',
   commonIntro:
     'In Blue Ash, tankless calls usually come from one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Blue Ash',
-        body: 'A tankless heater has no reservoir to empty; it lights when a faucet opens, so a long shower and a loaded dishwasher won’t leave the last person cold. Hung on the garage wall, it gives back the floor where the tank stood. Houses here from the 1970s and 1980s tend to suit one, with the vent often going out through that wall. We tally the fixtures your family runs at once, then look at gas pipe size, vent path or panel room. A working tank in a small household should stay, and we’ll say so. Financing is available, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'Since a tankless heater has no reservoir to run dry and lights the moment a faucet opens, a long shower plus a loaded dishwasher won’t leave the last person cold. Mounted on the garage wall, it frees the floor space the tank used. The 1970s and 1980s houses here usually suit one, and the vent can often go straight out through that same wall. We count the fixtures your family runs at the same time, then check gas pipe size, vent path or panel room. If a small household has a tank that still works, it should stay, and we’ll say so. For homes that do switch, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Blue Ash, and When You Don’t Need It',
-        body: 'In a garage, two things trip people up: the yellow gas handle got bumped, or the breaker for an electric model let go. Gas models also need current for the fan and board, so a popped GFCI by the garage door or a neighborhood outage leaves them silent. Grit can block the intake screen; unscrew it and flush it at the utility sink. A faucet barely cracked may never wake the burner, and cold for a few seconds between back-to-back uses is normal. Codes that return, lukewarm or swinging water, mid-shower stops, flame faults, scale and drips are ours. We price the repair beside a replacement for that unit.',
+        body: 'Two things trip people up when the heater lives in a garage. Either someone bumped the yellow gas handle, or the breaker for an electric model let go. Gas units also need power for the fan and board, so a popped GFCI near the garage door or a neighborhood outage leaves them silent. If grit blocks the intake screen, unscrew it and flush it at the utility sink. A faucet that’s barely cracked may never wake the burner, and a few seconds of cold between back-to-back uses is normal. Returning codes, lukewarm or swinging water, mid-shower stops, flame faults, scale and drips are our work, and for that unit we price the repair alongside a replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Blue Ash',
@@ -42,11 +42,11 @@ export const blueAsh: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our tankless work in Blue Ash is mostly 1970s and 1980s houses with garage or utility-room installs, plus some apartments. Licensed and insured, background-checked technicians, and we make it right, or you don’t pay.',
+      'Most of the tankless jobs we do in Blue Ash are garage or utility-room installs in 1970s and 1980s houses, with some apartments as well. Each technician is licensed, insured and background-checked, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Blue Ash?',
-        a: 'One flat figure, given before starting. It moves with gas or electric, any gas pipe, vent or panel upgrade, and the wall the unit hangs on. A garage install with a short vent through the wall sits at the simpler end. Repairs get priced once the fault is found.',
+        a: 'One flat figure, quoted before we start. Gas versus electric shifts it, as do any gas pipe, vent or panel upgrade and the wall the unit hangs on, and a garage install venting a short way through the wall lands at the simpler end. For repairs, the price comes once the fault is found.',
       },
       {
         q: 'Will a tankless unit suit my house?',
@@ -54,7 +54,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'Is there upkeep on a tankless water heater?',
-        a: 'Yes, a descaler flush once a year clears minerals out of the heat exchanger. Between visits a handy owner can close the service valves and rinse the intake screen. The flush and anything involving gas stay with us, so the unit is tested after.',
+        a: 'Yes. Once a year, a descaler flush clears minerals from the heat exchanger. In between, a handy owner can shut the service valves and rinse the intake screen, but we keep the flush and anything touching gas, and we test the unit afterward.',
       },
     ],
   },

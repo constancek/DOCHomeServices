@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright is mostly postwar through 1990s housing; the Census median year built is 1974, so ductwork is almost always there already. Ductless jobs on this hilltop usually come down to one stubborn space, a walkout lower level, a bedroom perched over the garage, a glassed-in porch or a rear addition. Of all homes, 29.3% are rentals, where the landlord signs off. Sloping yards decide where an outdoor unit can safely go. Your flat quote comes before any drilling, along with a plain no if ductless won’t fix it.',
+    'Fort Wright is mostly postwar through 1990s housing; the Census median year built is 1974, so ductwork is almost always there already. Ductless jobs on this hilltop usually come down to one stubborn space, a walkout lower level, a bedroom perched over the garage, a glassed-in porch or a rear addition. The hillside also decides where the outdoor unit goes, since sloping yards limit where it can safely sit. Of all homes, 29.3% are rentals, where the landlord signs off. Your flat quote comes before any drilling, along with a plain no if ductless won’t fix it.',
   commonIntro:
     'On the hills and cul-de-sacs of Fort Wright, these are the rooms that most often send owners looking at ductless:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const fortWright: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Sloped yards, walkout lower levels and PDS paperwork are routine for our crews across Kenton County. Each technician holds a license and insurance and has passed a drug test and background check. Family run since 1993, no overtime charges.',
+      'Sloped yards, walkout lower levels and PDS paperwork are routine for our crews across Kenton County. Each technician holds a license and insurance and has passed a drug test and background check. We have been family run since 1993, and we charge no overtime.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for a mini-split in Fort Wright?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'In Silverton, an electrical inspection is as likely to cover a fourplex as a house. Census figures show more than half the homes are rented and almost half sit in buildings of three or more units. The median home dates from 1959, an era of small panels and few circuits per room, and those panels now carry window units, space heaters and modern kitchens. We check each unit and the shared service, then give the owner a written report with repairs priced.',
+    'In Silverton, an electrical inspection is as likely to cover a fourplex as a house, since Census figures show more than half the homes are rented and almost half sit in buildings of three or more units. The median home dates from 1959, an era of small panels and few circuits per room, and those panels now carry window units, space heaters and modern kitchens. So we check each unit and the shared service, then give the owner a written report with repairs priced.',
   commonIntro:
     'Silverton work splits between mid-century houses on narrow lots and small apartment buildings. What we find most:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Silverton tenants can check two things before calling anyone. First the GFCI outlets, since one that trips in a bathroom or kitchen can darken receptacles elsewhere in the unit; press its reset. Then the breaker, which is fine if it tripped once and held after reset. A dead bulb or a switched outlet explains plenty of dark lamps too. Owners should book us when units still run on two-prong receptacles, power strips feed whole rooms, lights flicker in several rooms at once, or a building is about to change hands.',
+        body: 'Tenants in Silverton can check two things before calling anyone. First the GFCI outlets, since one that trips in a bathroom or kitchen can darken receptacles elsewhere in the unit; press its reset. Then the breaker, which is fine if it tripped once and held after reset. A dead bulb or a switched outlet explains plenty of dark lamps too. The bigger warning signs fall to owners, who should book us when units still run on two-prong receptacles, power strips feed whole rooms, lights flicker in several rooms at once, or a building is about to change hands.',
       },
       {
         title: 'Inspection, Repair or Rewire in Silverton?',
-        body: 'The report decides it. In a 1950s Silverton building the usual findings are loose connections, worn breakers, missing GFCI protection and panels too small for how tenants live now. Most of those are repairs. An overloaded or failing panel gets replaced. Rewiring only comes up if old cloth-covered wiring runs through much of the building, and then we price it beside spot repairs. Permits go through Village Hall, and we pull them and arrange the inspection. You keep the report and choose who does the work.',
+        body: 'The report decides it. In a 1950s building in Silverton the usual findings are loose connections, worn breakers, missing GFCI protection and panels too small for how tenants live now, and most of those are repairs. An overloaded or failing panel gets replaced. Rewiring only comes up if old cloth-covered wiring runs through much of the building, and then we price it beside spot repairs. Permits go through Village Hall, and we pull them and arrange the inspection. You keep the report and choose who does the work.',
       },
     ],
     whyTitle: 'Why Silverton Landlords and Residents Call Us',

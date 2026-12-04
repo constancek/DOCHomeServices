@@ -4,17 +4,17 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Inherit an older house in Evanston, or leave one empty for a season, and the lights may not come back with a phone call. The utility needs a licensed electrician’s repair of the service and, nearly every time, an inspector’s approval. Census figures date roughly seven of every ten homes in the neighborhood to before 1940, which means the panel, the socket and the ground wire could all be originals that would fail today. We go over the whole thing and set a written price before work.',
   emergencyParagraph:
-    'With the service off, there’s no furnace, no air conditioner and no sump pump working below the house. Keep clear of a meter box that has torn loose. When a wire is down, hold everyone back and ring 911 and Duke Energy Ohio first. In Evanston, our electricians reach most calls the same day, weekends as well.',
+    'With the service off, there’s no furnace, no air conditioner and no sump pump working below the house, so the trouble grows the longer it waits. Keep clear of a meter box that has torn loose, and when a wire is down, hold everyone back and ring 911 and Duke Energy Ohio before anyone else. In Evanston, our electricians reach most calls the same day, weekends as well.',
   commonIntro:
     'In the pre-war houses, two-families and apartment buildings around Evanston, these are the usual reasons a service gets cut or refused:',
   localFaqs: [
     {
       q: 'Why does only half of my house in Evanston have power?',
-      a: 'Half working and half dead almost always points to a lost leg on the incoming service, either where the drop meets the house or inside the panel. Don’t leave it. Motors and electronic controls, the furnace blower and the refrigerator among them, take odd voltages when a house runs on one leg, and that can damage them.',
+      a: 'Half working and half dead almost always points to a lost leg on the incoming service, either where the drop meets the house or inside the panel. Don’t leave it that way, because when a house runs on one leg, motors and electronic controls, the furnace blower and the refrigerator among them, take odd voltages, and that can damage them.',
     },
     {
       q: 'Who pays to repair the meter box on a rental in Evanston?',
-      a: 'The landlord. The utility stops at its line and meter, and everything from the meter enclosure through the mast, roof cap and breaker panel belongs to the building. In Ohio, ORC 5321.04 holds owners to keeping the electrical systems they furnish safe and repaired. Renters should put the problem in writing. We restore power, not leases.',
+      a: 'The landlord. The utility stops at its line and meter, and everything from the meter enclosure through the mast, roof cap and breaker panel belongs to the building, meter box included. In Ohio, ORC 5321.04 holds owners to keeping the electrical systems they furnish safe and repaired. Renters should put the problem in writing so the owner can book us. We restore power, not leases.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Evanston',
-        body: 'Tags on the older houses here usually come down to a worn-out panel, no ground or live wiring left bare, and they tell the utility one thing, keep it off. Making the hazard look tidier won’t move it. What does is a licensed electrician correcting the root problem, then an inspector’s signature. Keep the tag or hanger for us so the reason is in hand. If it’s gone, we start from the service entrance. A meter the utility has locked or removed stays as it is. Under Ohio law, meddling with metering equipment is a criminal offence, and it would put power into wiring judged unsafe.',
+        body: 'Tags on the older houses here usually come down to a worn-out panel, no ground or live wiring left bare, and they tell the utility one thing: keep it off. Making the hazard look tidier won’t change that. What does is a licensed electrician correcting the root problem, followed by an inspector’s signature. Keep the tag or hanger for us so the reason is in hand; if it’s gone, we start from the service entrance. A meter the utility has locked or removed stays as it is, because under Ohio law meddling with metering equipment is a criminal offense, and it would put power into wiring judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Evanston',
-        body: 'Estates and slow sales can leave a house here dark for a long stretch. Before re-energising one, we look harder, because pre-war panels and grounds can trail the code by decades. One house clears with a quick check, the next needs a new panel, and you hear which once we’ve seen it. On original equipment, a like-for-like rebuild means paying for labour, permit and inspection again soon enough, so we quote an upgrade alongside.',
+        body: 'Estates and slow sales can leave a house here dark for a long stretch, so before re-energizing one we look harder, because pre-war panels and grounds can trail the code by decades. One house clears with a quick check while the next needs a new panel, and you hear which once we’ve seen it. On original equipment, a like-for-like rebuild only holds until you end up paying for labor, permit and inspection again, so we quote an upgrade alongside it and let you compare the two.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Disconnection Repair',
     whyParagraph:
-      'Old houses lose heat and their sump pumps when the service dies, so we move fast. Our licensed electricians do whatever repair the utility is holding out for, handle permit and inspector, and agree the price with you first.',
+      'Old houses lose heat and their sump pumps when the service dies, which leaves the family cold and the basement unprotected, so we move fast. Our licensed electricians do whatever repair the utility is holding out for, handle the permit and the inspector, and agree the price with you first.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for disconnection repair in Evanston?',
@@ -54,7 +54,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'Can I take the lock off the meter myself?',
-        a: 'Please don’t. Removing the lock or reseating the meter is tampering with utility property, which Ohio treats as a criminal offence. The fault that got you cut off would also get power again. Let us repair it, and we’ll arrange for the utility to reconnect.',
+        a: 'Please don’t. Removing the lock or reseating the meter is tampering with utility property, which Ohio treats as a criminal offense, and it would also send power straight back into the fault that got you cut off. Let us repair it, and we’ll arrange for the utility to reconnect.',
       },
     ],
   },

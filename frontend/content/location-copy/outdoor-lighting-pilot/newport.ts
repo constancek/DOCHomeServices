@@ -31,7 +31,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Newport',
-        body: 'With lots this narrow, every fixture has to earn its spot. The stoop gets light on the treads, kept low so it doesn’t glare into the windows opposite. One fixture where the gangway opens to the yard solves most of the dark walk back. At the alley, the gate latch and parking pad get enough light to find keys. A courtyard hemmed in by brick wants gentle, even light rather than a single harsh flood. Lit doorways help deter unwanted activity, and after sunset the brickwork and trim finally get seen. Within one day is normal for jobs like these.',
+        body: 'With lots this narrow in Newport, every fixture has to earn its spot. The stoop gets light on the treads, kept low so it doesn’t glare into the windows opposite. One fixture where the gangway opens to the yard solves most of the dark walk back. At the alley, the gate latch and parking pad get enough light to find keys. A courtyard hemmed in by brick wants gentle, even light rather than a single harsh flood. Lit doorways help deter unwanted activity, and after sunset the brickwork and trim finally get seen. Because so few fixtures do the work, jobs like these are normally finished within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Newport',

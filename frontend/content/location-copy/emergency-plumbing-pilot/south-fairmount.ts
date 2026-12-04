@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'In South Fairmount, the plumbing that fails without warning is usually the oldest plumbing, and this valley has a lot of it. Census figures date close to three in four homes here to 1939 or before, and renters fill roughly six in ten. A corroded supply riser or a choked cast-iron drain that old can flood two floors before anyone spots it. Landlords, owners and tenants reach us here. Our first job is stopping the flow, and nothing gets repaired until you agree a flat price.',
+    'In South Fairmount, the plumbing that fails without warning is usually the oldest plumbing, and this valley has a lot of it. Census figures date close to three in four homes here to 1939 or before, and renters fill roughly six in ten. A corroded supply riser or a choked cast-iron drain that old can flood two floors before anyone spots it. With so many rentals, the call can come from a landlord, an owner or a tenant, and our first job for any of them is stopping the flow. Nothing gets repaired until you agree a flat price.',
   emergencyParagraph:
-    'A ceiling giving way under a split line, or sewage rising where a toddler crawls, gets more dangerous each hour it runs. Old pipe on an outside wall cracks first once it drops below freezing. On most calls, homes in South Fairmount see a plumber the same day, Sunday no different.',
+    'A ceiling giving way under a split line, or sewage rising where a toddler crawls, gets more dangerous each hour it runs. Winter adds to the risk, because old pipe on an outside wall cracks first once it drops below freezing. On most calls, homes in South Fairmount see a plumber the same day, Sunday no different.',
   commonIntro:
     'In South Fairmount, houses this old and a good share of big apartment buildings produce these four emergencies more than any others.',
   localFaqs: [
     {
       q: 'Water from upstairs is dripping through my ceiling in South Fairmount. Who fixes it?',
-      a: 'Ring the landlord or building manager straight away and, if you can reach the upstairs neighbour, have them shut the small valve behind their toilet or below their basin. Unplug lamps near the wet patch. Once the owner books us, we trace the leak in the unit above and stop it where it starts.',
+      a: 'Ring the landlord or building manager straight away and, if you can reach the upstairs neighbor, have them shut the small valve behind their toilet or below their sink. While the water is still coming through, unplug lamps near the wet patch. Once the owner books us, we trace the leak in the unit above and stop it where it starts.',
     },
     {
       q: 'Why does a pipe in a house built before 1940 give out with no warning?',
@@ -42,7 +42,7 @@ export const southFairmount: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners, Landlords and Tenants in South Fairmount Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed, background-checked plumbers take our calls seven days a week and reach most of this neighbourhood the same day. They shut off the damage, settle one flat price, charge nothing extra on Sundays and repair whatever started it.',
+      'Licensed, background-checked plumbers take our calls seven days a week and reach most of this neighborhood the same day. Once there, they shut off the damage, settle one flat price with you, charge nothing extra on Sundays and repair whatever started it.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in South Fairmount?',

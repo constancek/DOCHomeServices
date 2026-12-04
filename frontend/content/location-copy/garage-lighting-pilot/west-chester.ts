@@ -27,7 +27,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in West Chester',
-        body: 'For a woodshop or tool bench in West Chester, LED shop fixtures give strong, even light on less electricity than the old bulb, and they stay cool when you’re leaning in. A garage gym does better with flat LED panels that cut glare, and utility fixtures handle the storage wall. With the January normal low at CVG about 23°F (NOAA normals), every fixture we fit in an unheated garage is cold-rated. Around 4000K reads crisp and neutral. We plan from use, existing wiring and placement, then install and test to code.',
+        body: 'For a woodshop or tool bench in West Chester, LED shop fixtures give strong, even light on less electricity than the old bulb, and they stay cool when you’re leaning in. A garage gym does better with flat LED panels that cut glare, and utility fixtures handle the storage wall. With the January normal low at CVG about 23°F (NOAA normals), every fixture we fit in an unheated garage is cold-rated, and we lean toward around 4000K, which reads crisp and neutral for close work. We plan from use, existing wiring and placement, then install and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in West Chester',
@@ -35,7 +35,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in West Chester',
-        body: 'A pair of sealed coach lights flanking the overhead door, and a motion head watching the front walk, make coming home after dark in the township easier. Builders sized the garage circuit for an opener and a bulb, not a table saw, compressor and treadmill. When the new lights need their own circuit, we explain that cost up front, and tool receptacles added during the same visit keep it to one trip and one permit.',
+        body: 'A pair of sealed coach lights flanking the overhead door, and a motion head watching the front walk, make coming home after dark in the township easier. Inside, the garage circuit is often the limit, because builders sized it for an opener and a bulb, not a table saw, compressor and treadmill. When the new lights need their own circuit, we explain that cost up front, and tool receptacles added during the same visit keep it to one trip and one permit.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Garage Lighting',

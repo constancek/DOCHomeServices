@@ -31,11 +31,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Melbourne',
-        body: 'We shape the plan around how you really use the yard. On older lots in Melbourne, that usually comes out as three layers. A soft glow climbs the big trees and the face of the house, step or path light carries people from the road to the door, and a low graze across block or stone shows off the wall and old stairs. Hooded heads keep glare out of windows. The results are easy to name, with surer footing, entries and darker corners covered for security, a front that looks tended after dark and a lawn worth sitting out on.',
+        body: 'We shape the plan around how you really use the yard. On older lots in Melbourne, that usually comes out as three layers. A soft glow climbs the big trees and the face of the house, step or path light carries people from the road to the door, and a low graze across block or stone shows off the wall and old stairs. Hooded heads keep glare out of windows. Put together, the layers give you surer footing, entries and darker corners covered for security, a front that looks tended after dark and a lawn worth sitting out on.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Melbourne',
-        body: 'Lamp count and cable footage set the price. Nearly everything on these lots runs from a 12-volt transformer, cheap to operate and safe around kids and dogs. We trench in cable rated for burial, matched to each distance, and seal every joint so damp hillside soil can’t rot it. The transformer keeps headroom, sits on a GFCI-guarded receptacle and hangs above the drift line. Line-voltage work or a fresh circuit may need a permit, which we handle.',
+        body: 'Lamp count and cable footage set the price. Nearly everything on these lots runs from a 12-volt transformer, cheap to operate and safe around kids and dogs. Hillside soil stays damp, so we trench in cable rated for burial, matched to each distance, and seal every joint so the soil can’t rot it. The transformer keeps headroom, sits on a GFCI-guarded receptacle and hangs above the drift line. Line-voltage work or a fresh circuit may need a permit, which we handle.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Landscape Lighting',

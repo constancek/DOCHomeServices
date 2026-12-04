@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'I’m a landlord in Carthage. Can you relight a double or a small building?',
-      a: 'Sure. We plan the units and the shared stairs as a set and price each piece, so the work can run in phases if your budget prefers. ORC 5321.04 (A)(4) makes Ohio landlords keep any electrical fixtures they furnish safe and in working order. Your leases are your business; the lighting is ours.',
+      a: 'Sure. We plan the units and the shared stairs as a set and price each piece, so the work can run in phases if your budget prefers. Keeping that lighting in shape is part of owning the building, since ORC 5321.04 (A)(4) makes Ohio landlords keep any electrical fixtures they furnish safe and in working order. Your leases are your business; the lighting is ours.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Carthage',
-        body: 'Pre-war houses along the Vine Street corridor were mostly wired for a single overhead light per room, so we plan each room for how it serves you today. The kitchen gets worktop and sink lighting, sometimes recessed cans where joists and plaster allow. The front room gets general overhead light plus accent light on a wall or a built-in shelf, which gives it depth. Bedrooms and baths get fixtures chosen for their character, halls and stairs get light at both ends, and the cellar gets wide, even coverage. Should something go dark, change the bulb, toggle its switch and check the panel for a tripped breaker.',
+        body: 'Pre-war houses along the Vine Street corridor were mostly wired for a single overhead light per room, so we plan each room for how it serves you today. The kitchen gets worktop and sink lighting, sometimes recessed cans where joists and plaster allow. The front room gets general overhead light plus accent light on a wall or a built-in shelf, which gives it depth. Bedrooms and baths get fixtures chosen for their character, halls and stairs get light at both ends, and the cellar gets wide, even coverage. Once it’s all in, the simple fixes stay with you: should something go dark, change the bulb, toggle its switch and check the panel for a tripped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Carthage',
-        body: 'Ceiling boxes in pre-war houses often lack an equipment ground, so certain fixtures stay off the list until that’s remedied. Switch boxes from those decades seldom have a neutral, so app-run switches won’t operate. Each has a remedy, and both are best discovered before shopping. We ask how each room is used, sketch the wiring, install and test. When a room needs new cable or a dedicated circuit, you hear the reason and the cost before work begins, and every splice follows today’s code. Inspection Bureau, Inc. (IBI) oversees electrical permits for the city, and we pull a permit whenever the job calls for it.',
+        body: 'Ceiling boxes in pre-war houses in Carthage often lack an equipment ground, so certain fixtures stay off the list until that’s remedied, and switch boxes from those decades seldom have a neutral, so app-run switches won’t operate. Each problem has a remedy, and both are best discovered before you shop for fixtures. We start by asking how each room is used, then sketch the wiring, install and test. When a room needs new cable or a dedicated circuit, you hear the reason and the cost before work begins, and every splice follows today’s code. Inspection Bureau, Inc. (IBI) oversees electrical permits for the city, and we pull a permit whenever the job calls for it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Carthage',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Can an older home in Carthage take modern light fixtures?',
-        a: 'Nearly always, once the boxes are sorted. Overhead boxes may lack an equipment ground, and switch boxes may lack a neutral. Both can be remedied, and it pays to know before buying anything, so we open them on our first visit.',
+        a: 'Nearly always, once the boxes are sorted. Overhead boxes may lack an equipment ground, and switch boxes may lack a neutral, and either gap limits what can be installed. Both can be remedied, and it pays to know before buying anything, so we open them on our first visit.',
       },
     ],
   },

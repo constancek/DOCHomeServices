@@ -26,8 +26,8 @@ const signs = [
 ];
 
 const fuelTypes = [
-  { lead: 'Gas furnace installation', text: 'natural gas furnaces are popular across the area for their efficiency and power, a reliable choice for long-term heating. We handle the install safely, including all gas lines and connections.' },
-  { lead: 'Electric furnace installation', text: 'a great choice for homes without natural gas: durable, easy to maintain, and effective at keeping your home warm.' },
+  { lead: 'Gas furnace installation', text: 'Natural gas furnaces are popular across the area for their efficiency and power, which makes them a reliable choice for long-term heating. Because a gas furnace ties into the house’s gas supply, we handle the install safely, including all gas lines and connections.' },
+  { lead: 'Electric furnace installation', text: 'An electric furnace is a great choice for homes without natural gas, since it is durable and easy to maintain while still keeping your home warm.' },
 ];
 
 const advantages = [
@@ -41,7 +41,7 @@ const advantages = [
 
 const faqs = [
   { q: 'What does a professional furnace installation include?', a: 'We size the system to your home, safely remove the old unit, install the new furnace with proper gas, electrical, and venting connections, test airflow and operation, then clean up and walk you through how it runs.' },
-  { q: 'How long does a new furnace installation take?', a: 'A standard replacement usually takes about 4–8 hours. It can take longer if we are adding ductwork, switching fuel types, or correcting older work.' },
+  { q: 'How long does a new furnace installation take?', a: 'A standard replacement usually takes about 4 to 8 hours. It can take longer when there is more to it than swapping the unit, such as adding ductwork, switching fuel types or correcting older work, because each of those adds its own steps on top of the furnace itself.' },
   { q: 'Do you offer financing for furnace installation?', a: 'Yes. We offer financing with low rates and fast approval, so you can get a reliable system now and spread the payments over time.' },
   { q: 'Can I schedule emergency furnace installation during winter?', a: 'Yes. When a furnace fails in a cold snap we install the same day wherever we can, because a house with no heat in January is not a job that waits for a booking slot. If the right unit is not on the van, we will tell you what we can do that day to keep the house warm in the meantime.' },
   { q: 'How far in advance should I book a furnace install?', a: 'For a planned upgrade, a few days is usually plenty. For a no-heat emergency, we handle installs the same day whenever possible.' },
@@ -102,24 +102,25 @@ export default function FurnaceInstallationPage() {
             furnace that is 15 to 20 years old, or one whose repair bills keep climbing. NOAA
             normals put the January low at CVG around 23°F, so we size the new furnace for that
             cold instead of copying the old unit’s rating, then connect gas, venting and
-            electrical to code. A standard replacement takes about 4 to 8 hours. You approve a
-            flat-rate price first, and financing is available if you need it.
+            electrical to code. Before any of that work starts, you approve a flat-rate price,
+            with financing available if you need it, and the work itself is quick, since a standard
+            replacement takes about 4 to 8 hours.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Furnace Installation & Replacement
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            When winter cold hits {site.serviceArea}, the last thing you want is a furnace that breaks
-            down. {site.name} installs and replaces furnaces the right way the first time, giving you
-            peace of mind and day-one comfort you can count on.
+            When winter cold hits {site.serviceArea}, the last thing you want is a furnace that
+            breaks down. {site.name} installs and replaces furnaces the right way the first
+            time, so the house is warm from day one and you have comfort you can count on.
           </p>
 
           {/* Advantages */}
           <h2 className="mt-10 section-title text-brand-700">Advantages of Modern Furnaces</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Today’s high-efficiency furnaces do more than provide heat. They add comfort, save money,
-            and improve your home’s air quality. Benefits include:
+            Today’s high-efficiency furnaces heat the house more evenly on less fuel than the units
+            they replace, and their filtration cleans the air on every cycle. Benefits include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {advantages.map((a) => (
@@ -130,8 +131,8 @@ export default function FurnaceInstallationPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Upgrading to a modern furnace is not just about comfort. It is an investment in your home
-            and your peace of mind. We also handle{' '}
+            Upgrading to a modern furnace is an investment in your home that pays back in comfort every
+            winter, and once it is in, we can look after it and the rest of the system. We also handle{' '}
             <Link href="/services/furnace-repair" className="font-semibold text-pink-600 underline hover:text-pink-700">
               furnace repair
             </Link>
@@ -152,7 +153,7 @@ export default function FurnaceInstallationPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/furnace-install-signs.webp)' }}
             role="img"
             aria-label="Technician inspecting a furnace with a homeowner"
@@ -201,7 +202,7 @@ export default function FurnaceInstallationPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing a new furnace with a homeowner"
@@ -232,9 +233,10 @@ export default function FurnaceInstallationPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Same-Day Furnace Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            When your furnace fails during a cold snap, waiting is not an option. {site.name} offers
-            same-day furnace installation for urgent situations. Our rescue team is ready to install
-            and test your new unit quickly, restoring warmth to your home without delay.
+            When your furnace fails during a cold snap, the house can’t sit for days without
+            heat, so {site.name} offers same-day furnace installation for urgent situations. Our
+            rescue team installs and tests your new unit quickly, restoring warmth to your home
+            without delay.
           </p>
 
           {/* Gas and electric */}
@@ -262,18 +264,19 @@ export default function FurnaceInstallationPage() {
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing a New Furnace</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A new furnace can be a big investment, especially if your current unit failed unexpectedly.
-            {' '}{site.name} offers flexible financing to make the purchase stress-free. With low
-            rates and fast approval, you can enjoy a reliable heating system now and spread the
-            payments out over time.
+            A new furnace can be a big investment, especially when your current unit fails
+            unexpectedly and there was no time to plan for it. {site.name} offers flexible
+            financing to make the purchase stress-free, with low rates and fast approval, so you
+            can have a reliable heating system running now and spread the payments out over
+            time.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Furnace Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A furnace that is the wrong size for your home costs you in comfort and gas bills for
-            years, so we size every install first. {site.name} handles everything from picking the
-            unit to the final test.
+            A furnace that is the wrong size for your home costs you in comfort and gas bills
+            for years, so we size every install before any equipment is chosen. {site.name} then
+            handles the rest, from picking the unit to the final test.
           </p>
 
         </div>
@@ -307,8 +310,9 @@ export default function FurnaceInstallationPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Install a New Furnace Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Do not let an old or unreliable heating system compromise your comfort. We will help you
-              find the perfect furnace. Call now or request an estimate.
+              An old or unreliable heating system tends to give out when the house needs it
+              most, and there is no reason to keep gambling your comfort on it. Call now or request
+              an estimate, and we will size your home and help you find the furnace that fits it.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

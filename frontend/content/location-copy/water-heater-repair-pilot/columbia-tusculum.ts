@@ -4,7 +4,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
     'Columbia-Tusculum hands us two very different water heater jobs. Census figures count 39.1% of homes from before 1940, where a tank shares an old cellar with venting from another era. Another 19.6% date from 2000 or later; in those, we’re usually chasing one worn component or a tank whose time is up. Whether your house is on the Tusculum hillside or down near Delta Avenue, the diagnosis comes before the quote, and the quote comes before any work.',
   emergencyParagraph:
-    'A tank dumping water in Columbia-Tusculum needs its cold inlet valve closed, then the gas or breaker off. At a whiff of gas, get outdoors without using light switches and ring the gas company. A carbon monoxide alarm means people out first. Newborns, grandparents and anyone sick feel it quickest; most calls are same-day, weekends too.',
+    'A tank dumping water in Columbia-Tusculum needs its cold inlet valve closed, then the gas or breaker turned off. At a whiff of gas, get outdoors without using light switches and ring the gas company from there. A carbon monoxide alarm means people out first, because newborns, grandparents and anyone sick feel it quickest. Most of these calls are same-day, weekends too.',
   commonIntro:
     'From Tusculum hillside cellars to houses built this century, here’s what Columbia-Tusculum residents call us about most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Columbia-Tusculum households can clear a lot of cold-tap complaints alone. A string of showers empties any tank, and patience fixes it. A dial nudged toward vacation or low will do it too. Electric models stop when their breaker trips; gas models stop when the supply cock gets closed or the pilot blows out, and the pilot can be relit per the label if no gas smell is present. Phone us when there’s standing water under the heater, rust-tinted or rotten-egg hot water, crackling from sediment, or a flame that won’t stay put. Diagnosis, written price, your approval, then work.',
+        body: 'Households in Columbia-Tusculum can clear a lot of cold-tap complaints on their own. A string of showers empties any tank, and patience fixes that. A dial nudged toward vacation or low will do it too. Electric models stop when their breaker trips, and gas models stop when the supply cock gets closed or the pilot blows out; the pilot can be relit per the label if no gas smell is present. Phone us when there’s standing water under the heater, rust-tinted or rotten-egg hot water, crackling from sediment, or a flame that won’t stay put. We diagnose the heater first and hand you a written price, and the work starts only once you approve it.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Columbia-Tusculum?',
-        body: 'Whether the house dates from before 1940 or after 2000, the heater’s own rating plate decides this, not the deed. Heating elements, thermostats, thermocouples and dip tubes are parts we replace on a tank that’s still sound. Steel that has rusted through and leaks from the shell can’t be welded or patched, so the tank goes. We lay out both costs and you choose. Inside city limits a replacement needs a plumbing permit from the Department of Buildings & Inspections, which we pull. We’ll discuss tankless if you ask.',
+        body: 'Whether the house dates from before 1940 or after 2000, the heater’s own rating plate decides this, not the deed. Heating elements, thermostats, thermocouples and dip tubes are parts we replace on a tank that’s still sound. Steel that has rusted through and leaks from the shell can’t be welded or patched, though, so that tank goes. We lay out both costs and you choose. A replacement inside city limits needs a plumbing permit from the Department of Buildings & Inspections, which we pull, and we’ll discuss tankless as an option if you ask.',
       },
     ],
     whyTitle: 'Why Columbia-Tusculum Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Columbia-Tusculum mixes some of Cincinnati’s oldest streets with new construction, and we work on hot water in both. Technicians are licensed and drug-tested, and the flat price is agreed before work.',
+      'Columbia-Tusculum mixes some of Cincinnati’s oldest streets with new construction, and we work on hot water in both kinds of house. Whichever you live in, the technician at your door is licensed and drug-tested, and the flat price is agreed with you before any work begins.',
     sharedFaqs: [
       {
         q: 'How is Columbia-Tusculum water heater repair priced?',

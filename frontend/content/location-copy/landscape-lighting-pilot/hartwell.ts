@@ -8,7 +8,7 @@ export const hartwell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a landlord in Hartwell have landscape lighting added to a rental?',
-      a: 'Yes, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, so we build with buried cable and sealed joints that need little attention. We install lights, not leases, and tenants should start with the owner.',
+      a: 'Yes, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, and lights an owner adds become fixtures they supply, so we build with buried cable and sealed joints that need little attention between tenants. We install lights, not leases, so a tenant who wants yard lighting should start by asking the owner.',
     },
     {
       q: 'Can you light a big old tree in a small front yard in Hartwell?',
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Hartwell',
-        body: 'Fixture count and cable footage set the cost, and you get one fixed figure. Almost every yard in the neighborhood runs on a 12-volt transformer, plugged into a weatherproof ground-fault outlet and mounted on the wall high enough that drifts never reach it, with headroom for more lights. Burial-rated cable and gel-filled joints keep water out. Inside the City of Cincinnati, electrical work is inspected by Inspection Bureau, Inc. (IBI), and we file a permit when line-voltage work needs one.',
+        body: 'Fixture count and cable footage set the cost, and you get one fixed figure covering both. Almost every yard in the neighborhood runs on a 12-volt transformer, plugged into a weatherproof ground-fault outlet and mounted on the wall high enough that drifts never reach it, with headroom for more lights. From the transformer out, burial-rated cable and gel-filled joints keep water out of the run. Inside the City of Cincinnati, electrical work is inspected by Inspection Bureau, Inc. (IBI), and we file a permit when line-voltage work needs one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'How do you build landscape lighting to last in Hartwell?',
-        a: 'Every joint gets sealed, since twist-on connectors in damp ground go green in a season or two and the lights fade out one by one. We use cable rated for burial and keep the transformer up off the ground with spare room. NOAA puts January lows at about 23°F.',
+        a: 'Every joint gets sealed, since twist-on connectors in damp ground go green in a season or two and the lights fade out one by one. We use cable rated for burial and keep the transformer up off the ground with spare room. Winter tests all of it, with NOAA putting January lows at about 23°F, so the sealed joints and buried cable have to ride out frost as well as wet soil.',
       },
     ],
   },

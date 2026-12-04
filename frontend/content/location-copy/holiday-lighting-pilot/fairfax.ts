@@ -31,7 +31,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Fairfax',
-        body: 'Nobody in your household should be perched on a steep prewar pitch in December, so our crew does every climb. Ice on shingles ends safe roof work, and the National Weather Service lists the usual first freeze near October 25, which is why autumn is the best time for installs in Fairfax. First we visit and price the plan, then you sign off on the design, then we hang it. Fasteners grip tight enough to ride out winter storms. A single day finishes most homes. Our November schedule fills up fast, so earlier booking gets you a better date.',
+        body: 'Nobody in your household should be perched on a steep prewar pitch in December, so our crew does every climb. Timing matters as much as safety: ice on shingles ends safe roof work, and the National Weather Service lists the usual first freeze near October 25, which is why autumn is the best time for installs in Fairfax. The steps run in order. First we visit and price the plan, then you sign off on the design, then we hang it with fasteners that grip tight enough to ride out winter storms. A single day finishes most homes, but our November schedule fills up fast, so earlier booking gets you a better date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Fairfax',

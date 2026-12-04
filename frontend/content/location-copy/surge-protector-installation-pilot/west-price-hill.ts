@@ -12,7 +12,7 @@ export const westPriceHill: LocationServiceCopy = {
     },
     {
       q: 'My two-family in West Price Hill has two breaker boxes. Does each need a surge protector?',
-      a: 'Usually each one does, because a protector guards the box it’s mounted on. We open both, price each separately, and you decide. Ohio’s landlord statute, 5321.04 (A)(4), covers keeping supplied electrical fixtures safe and working; a surge protector goes beyond it. We do the electrical work and stay out of the leases.',
+      a: 'Usually each one does, because a protector only guards the box it’s mounted on. We open both, price each separately, and you decide whether to do one or both. If the house is a rental, Ohio’s landlord statute, 5321.04 (A)(4), covers keeping supplied electrical fixtures safe and working, and a surge protector goes beyond that duty. We do the electrical work and stay out of the leases.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in West Price Hill',
-        body: 'In West Price Hill, a breaker box put in during the 1950s or 1960s is often packed, and a protector has to sit in a free slot beside the breakers, so we open yours before quoting. When that box is crowded or failing, you can have it replaced first through Electrical Panel Replacement. We follow code and the maker’s sheet. The city sends electrical permits to Inspection Bureau, Inc. (IBI); we file one and book their inspector where required.',
+        body: 'In West Price Hill, a breaker box put in during the 1950s or 1960s is often packed, and a protector has to sit in a free slot beside the breakers, so we open yours before quoting. When that box is crowded or failing, you can have it replaced first through Electrical Panel Replacement. Either way, the install follows code and the maker’s sheet, and since the city sends electrical permits to Inspection Bureau, Inc. (IBI), we file one and book their inspector where required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Surge Protection',
@@ -52,7 +52,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I install a surge protector in my own breaker box in West Price Hill?',
-        a: 'You’d be working inside the box, beside service wires from the utility that stay energized with the main off. Short leads and tight connections decide whether the protector does anything at all. A licensed electrician installs it to code, then tests and verifies it before leaving.',
+        a: 'Because you’d be working inside the box, beside service wires from the utility that stay energized even with the main off. On top of that risk, short leads and tight connections decide whether the protector does anything at all. A licensed electrician installs it to code, then tests and verifies it before leaving.',
       },
     ],
   },

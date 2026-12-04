@@ -34,10 +34,10 @@ const otherServices = [
 
 const faqs = [
   { q: 'How much does furnace repair cost?', a: 'It depends on what failed, and we won’t guess before we test. Cleaning a flame sensor is a small job, while a blower motor or control board costs more. The technician gives you one flat price before any work starts, and evening and weekend visits cost the same.' },
-  { q: 'My furnace runs but blows cold air. What’s wrong?', a: 'Check that the thermostat is on heat, not fan only, and swap a dirty filter. If it still blows cold, the burners may be lighting and shutting off because of a dirty flame sensor, a failed igniter or a pressure switch problem. Those need a technician.' },
+  { q: 'My furnace runs but blows cold air. What’s wrong?', a: 'Start by checking that the thermostat is on heat, not fan only, and swap a dirty filter, since either one can cause it. If it still blows cold after that, the burners may be lighting and then shutting off, which points to a dirty flame sensor, a failed igniter or a pressure switch problem. Those need a technician.' },
   { q: 'I smell gas near my furnace. What should I do?', a: 'Don’t flip switches or try to relight anything. Get everyone out of the house, then call the gas company’s emergency line from outside. Once the gas side is safe, we can find and fix whatever went wrong with the furnace.' },
   { q: 'Do you repair all kinds of furnaces?', a: 'Yes. We repair gas and electric furnaces from all major brands, including burners, igniters, flame sensors, gas valves, blower motors, control boards and thermostats. If your furnace is old enough that parts are hard to find, we tell you before you spend money on a repair.' },
-  { q: 'How often should I change my furnace filter?', a: 'Check a standard 1-inch filter every month during heating season and change it when it looks gray, usually every one to three months. Pets, dust and renovation work shorten that. A clogged filter is one of the most common reasons a furnace overheats and shuts itself off.' },
+  { q: 'How often should I change my furnace filter?', a: 'Check a standard 1-inch filter every month during heating season and change it when it looks gray, usually every one to three months. Pets, dust and renovation work load it faster and shorten that. Staying on top of it matters, because a clogged filter is one of the most common reasons a furnace overheats and shuts itself off.' },
 ];
 
 const serviceSchema = {
@@ -93,10 +93,11 @@ export default function FurnaceRepairPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Furnace repair across {site.serviceArea} usually comes down to a few parts: a dirty flame
             sensor, a failed igniter, a worn blower motor, a stuck pressure switch or a filter so clogged
-            the furnace shuts itself off. Older homes here often have a gas furnace in the basement
-            feeding ducts that were sized long ago, while newer subdivisions lean more on electric heat.
-            We repair gas and electric furnaces from all major brands, find the cause first and give you
-            the price before any work starts.
+            the furnace shuts itself off. Which of those we chase first depends partly on the house.
+            Older homes here often have a gas furnace in the basement feeding ducts that were sized long
+            ago, while newer subdivisions lean more on electric heat, and the two fail in different ways.
+            We repair gas and electric furnaces from all major brands, and on either kind we find the
+            cause first and give you the price before any work starts.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -104,8 +105,10 @@ export default function FurnaceRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             No heat is an emergency when someone at home is vulnerable to cold: a baby, an older
-            relative or anyone who is ill. NOAA’s climate normals put Cincinnati at about 100 nights a
-            year at or below freezing. Most no-heat calls are handled the same day, weekends included.
+            relative or anyone who is ill. A house loses its warmth fast on a freezing night, and
+            those nights are common here, with NOAA’s climate normals putting Cincinnati at about
+            100 a year at or below freezing. Because a dead furnace can’t wait for a slot next week,
+            most no-heat calls are handled the same day, weekends included.
           </p>
         </MainWithSidebar>
       </section>
@@ -114,7 +117,7 @@ export default function FurnaceRepairPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/furnace-repair.webp)' }}
             role="img"
             aria-label="Technician diagnosing a furnace"
@@ -162,7 +165,7 @@ export default function FurnaceRepairPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician explaining a furnace repair to a homeowner"
@@ -194,11 +197,13 @@ export default function FurnaceRepairPage() {
           {/* Signs */}
           <h2 className="section-title text-brand-700">Signs Your Furnace Needs Repair, and When It Doesn’t</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Some no-heat calls aren’t repairs. Check that the thermostat is set to heat and its
-            batteries are good, the switch on or near the furnace is on, the breaker hasn’t tripped and
-            the filter isn’t packed with dust. If you smell gas, don’t touch anything: leave the house
-            and call the gas company from outside. If the carbon monoxide alarm sounds, get everyone out
-            first. Book a repair when the furnace short cycles, blows cold air or makes new noises. We
+            Some no-heat calls aren’t repairs, so a few quick checks come first. Make sure the
+            thermostat is set to heat and its batteries are good, the switch on or near the furnace is
+            on, the breaker hasn’t tripped and the filter isn’t packed with dust. Two situations skip
+            those checks entirely. If you smell gas, don’t touch anything: leave the house and call the
+            gas company from outside. If the carbon monoxide alarm sounds, get everyone out first.
+            Once those basics are ruled out, book a repair when the furnace short cycles, blows cold air
+            or makes new noises, because those point to a part inside the unit. On that visit we
             inspect, explain the fault, price it before work and test the heat before we leave.
           </p>
 
@@ -233,8 +238,8 @@ export default function FurnaceRepairPage() {
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Furnace Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             We find the cause before we replace anything, so the same breakdown doesn’t bring us back.
-            You approve the price first, there are no overtime fees, and if you’re not happy, we make it
-            right or you don’t pay.
+            The money side works the same way on every call: you approve the price first, there are no
+            overtime fees, and if you’re not happy with the repair, we make it right or you don’t pay.
           </p>
         </div>
       </section>
@@ -267,7 +272,8 @@ export default function FurnaceRepairPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Furnace Repair Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Honest recommendations and repairs that fix the cause. Call now or request an estimate.
+              You get an honest recommendation and a repair that fixes the cause, so the same
+              fault doesn’t keep coming back. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

@@ -31,11 +31,11 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buy equipment if a child wheezes at night, if the basement smell follows you up the stairs after a storm, if January heat leaves your hands split, or if the dog’s hair is on the couch an hour after vacuuming. Hold off if the filter is grey and caked; try a new one first. A single muggy room is often a portable unit’s job. If water is still getting in, mold will keep coming back until the leak is fixed. A gas smell or carbon monoxide alarm goes to 911 or the gas company, not to an air test. Run bath fans after showers, and the range hood while cooking.',
+        body: 'Buy equipment if a child wheezes at night, if the basement smell follows you up the stairs after a storm, if January heat leaves your hands split, or if the dog’s hair is on the couch an hour after vacuuming. Hold off if the filter is gray and caked, and try a new one first. A single muggy room is often a portable unit’s job. If water is still getting in, mold will keep coming back until the leak is fixed, whatever equipment goes in. A gas smell or carbon monoxide alarm goes to 911 or the gas company, not to an air test. Between visits, run bath fans after showers and the range hood while cooking.',
       },
       {
         title: 'Humidity and Filtration for Homes in Fairfax',
-        body: 'Ohio Valley summers are wet and sticky, and once the furnace runs, the air dries right out, which creek-side basements here feel more than most. A dehumidifier wired into the HVAC system pulls water from the summer air and the basement. In winter, a humidifier on the furnace evens things out. A whole-home purifier or media filter scrubs germs and mold spores from the air in every ducted room.',
+        body: 'Ohio Valley summers are wet and sticky, and once the furnace runs, the air dries right out, a swing that creek-side basements here feel more than most. For the damp months, a dehumidifier wired into the HVAC system pulls water from the summer air and the basement, and in winter a humidifier on the furnace evens things out. Year round, a whole-home purifier or media filter scrubs germs and mold spores from the air in every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Indoor Air Quality',

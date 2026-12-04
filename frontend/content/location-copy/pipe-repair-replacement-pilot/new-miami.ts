@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'In New Miami, most plumbing calls lead us into a mid-century house with steel or iron pipe that has done its time. Census figures place the median construction year at 1960, and roughly half the homes were already built before then, while threaded galvanized was still standard for water lines. Better than nine homes in ten are detached houses, and a little under four in ten are rented. Renters should let the landlord know. Our plumber shows you the trouble and a written flat price before any cutting.',
+    'In New Miami, most plumbing calls lead us into a mid-century house with steel or iron pipe that has done its time. Census figures place the median construction year at 1960, and roughly half the homes were already built before then, when threaded galvanized was still standard for water lines. Better than nine homes in ten are detached houses, and a little under four in ten are rented, so renters should let the landlord know first. Whoever books, our plumber shows you the trouble and a written flat price before any cutting.',
   emergencyParagraph:
-    'Once a water line splits, it keeps soaking plaster and flooring until someone shuts the main. Damp that hangs around can grow mold, which bothers people with asthma most. Cincinnati’s typical January low near 23°F will freeze pipe along an exterior wall. Our plumbers reach most bursts in New Miami on that same day, weekends too.',
+    'Once a water line splits, it keeps soaking plaster and flooring until someone shuts the main, and damp that hangs around afterward can grow mold, which bothers people with asthma most. Winter makes this more likely, since Cincinnati’s typical January low near 23°F will freeze pipe along an exterior wall. Our plumbers reach most bursts in New Miami on that same day, weekends too.',
   commonIntro:
     'Across the older detached houses of New Miami, a pipe that is failing usually gives itself away through one of these four clues.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in New Miami',
-        body: 'For forties and fifties houses, rusting galvanized is the first thing our plumber checks. Scale grows inside the steel until flow sags and the threaded couplings begin to seep. Aging drain pipe in those houses can corrode, split or admit roots. Shutoffs and joints wear out in houses of every age. Lines in exterior walls or unheated rooms freeze when real cold arrives. Caustic drain openers poured into old drain pipe hurry the decline. Since the remedy depends on the cause, we confirm which one you have before quoting.',
+        body: 'For forties and fifties houses, rusting galvanized is the first thing our plumber checks, because scale grows inside the steel until flow sags and the threaded couplings begin to seep. The drain side of those houses ages as well, since old drain pipe can corrode, split or admit roots, and caustic drain openers poured into it hurry the decline. Other trouble turns up in houses of every age, since shutoffs and joints wear out everywhere and lines in exterior walls or unheated rooms freeze when real cold arrives. Because the remedy depends on the cause, we confirm which one you have before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in New Miami',
@@ -50,7 +50,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Walk me through fixing a leaky pipe in New Miami. What are the steps?',
-        a: 'Detection instruments locate the leak, we shut off that branch and open only what the job needs. The damaged length is cut away and new pipe fitted. Water returns, each joint gets watched for drips, and the flat price you agreed to beforehand is what you pay.',
+        a: 'Detection instruments locate the leak first, then we shut off that branch and open only what the job needs. The damaged length is cut away and new pipe fitted in its place. Once water returns, each joint gets watched for drips, and the flat price you agreed to beforehand is what you pay.',
       },
       {
         q: 'Do bottled drain cleaners damage the older pipes in New Miami?',

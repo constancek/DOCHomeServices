@@ -27,7 +27,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Independence',
-        body: 'In a typical house here, the garage is the chilliest room, and NOAA normals for the CVG station count about 100 nights each year at or under freezing, so we only mount LEDs rated to start in that kind of cold. Long shop units suit a bench, flat panels look neat in a finished, painted garage and ceiling utility lights handle storage bays. They put out plenty of light on a fraction of the old electricity and stay cool. The visit goes in order. We walk the space, read the builder wiring, mark positions, then hang, connect and test every light to code.',
+        body: 'In a typical house here, the garage is the chilliest room, and NOAA normals for the CVG station count about 100 nights each year at or under freezing, so we only mount LEDs rated to start in that kind of cold. Within that, the fixture follows the use: long shop units suit a bench, flat panels look neat in a finished, painted garage and ceiling utility lights handle storage bays. All of them put out plenty of light on a fraction of the old electricity and stay cool. On the day, we walk the space, read the builder wiring, mark positions, then hang, connect and test every light to code.',
       },
       {
         title: 'Garage Lighting Layouts in Independence',
@@ -35,7 +35,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Independence',
-        body: 'Outdoor-rated fixtures beside the garage doors and down the front walk make the driveway friendlier after dark, and sensor models wake up as headlights swing in. When freezers, a compressor and the lights all hang off one busy circuit, we add a dedicated one, quoting it beforehand. Tool receptacles put in during that same trip spare you another visit and another permit. We file any permit the work requires.',
+        body: 'Outdoor-rated fixtures beside the garage doors and down the front walk make the driveway friendlier after dark, and sensor models wake up as headlights swing in. Inside, when freezers, a compressor and the lights all hang off one busy circuit, we add a dedicated one, quoting it beforehand. Tool receptacles put in during that same trip spare you another visit and another permit, and we file any permit the work does require.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting cost in Independence?',
-        a: 'Fixture count, layout, the wiring already behind the drywall and any extra circuit set the total. Builder wiring often keeps things simple. You receive a flat number ahead of any work, and financing exists for homeowners who qualify.',
+        a: 'The total comes from the fixture count, the layout, the wiring already behind the drywall and whether an extra circuit is needed. In many garages the builder wiring keeps that simple. You receive a flat number ahead of any work, and financing exists for homeowners who qualify.',
       },
       {
         q: 'How long will it take to light my garage properly?',
@@ -52,7 +52,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'Which garage lights hold up best in a Kentucky winter?',
-        a: 'Cold-start LED shop fixtures are the dependable pick where there is no heat. For colour, about 4000K gives crisp workshop light without tinting everything blue, which helps when matching touch-up paint or reading a socket size.',
+        a: 'Cold-start LED shop fixtures are the dependable pick for a garage with no heat. For color, about 4000K gives crisp workshop light without tinting everything blue, which helps when matching touch-up paint or reading a socket size.',
       },
     ],
   },

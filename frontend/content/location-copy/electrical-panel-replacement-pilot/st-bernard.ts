@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'About a third of houses in St. Bernard were built before 1940, and a quarter more in the 1940s and 1950s, Census figures show. The oldest can still have fuses or a tiny original panel. Many from the 1950s have breakers, just not enough of them for central air and an electric range. Doubles are common in the village, so one basement often holds two meters and two panels. We test each one, the feed wires and the meter bases, then quote a fixed price or the smaller repair.',
   emergencyParagraph:
-    'Ring us today for a burning smell at the panel, sizzling, heat, soot or sparks, or one breaker that snaps off on reset. A panel that water has reached is off-limits. Only shut a breaker off if you’re dry and the box is cool. For smoke, go outside and call 911. Most calls get a same-day visit, weekends too.',
+    'Ring us today for a burning smell at the panel, sizzling, heat, soot or sparks, or one breaker that snaps off on reset. Keep your hands off a panel that water has reached, and only shut a breaker off if you’re dry and the box is cool. If there’s smoke, go outside and call 911. For everything else on that list, most calls get a same-day visit, weekends too.',
   commonIntro:
     'St. Bernard has plenty of doubles and older single houses, and their panels usually send up one of these signals:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'How do you handle the panels in a double in St. Bernard?',
-      a: 'Each side normally has its own meter and panel, and we test both before quoting, since often only one needs replacing. Owners renting out a unit should know that Ohio’s ORC 5321.04 (A)(4) requires landlords to keep supplied electrical fixtures in good and safe working order. We replace panels, not leases.',
+      a: 'Each side normally has its own meter and panel, and we test both before quoting, since often only one needs replacing. If you rent out a unit, the panel on that side is your responsibility, because Ohio’s ORC 5321.04 (A)(4) requires landlords to keep supplied electrical fixtures in good and safe working order. We replace panels, not leases.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in St. Bernard',
-        body: 'Sizing starts with what the house uses today and what’s planned, not the old panel’s number. In a double, each side is sized for its own load. If a meter base or service line also needs work, the scope grows and the quote says so. Duke Energy Ohio owns the meters and the lines in and handles the disconnect and reconnect. The permit and final inspection are on us.',
+        body: 'Sizing starts with what the house uses today and what’s planned, not the old panel’s number. In a double, each side is sized for its own load. If a meter base or service line also needs work, the scope grows and the quote says so. The utility’s part and ours split cleanly: Duke Energy Ohio owns the meters and the lines in and handles the disconnect and reconnect, while the permit and final inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We’ve spent years in the basements of doubles and old houses near Ivorydale. You get a flat price first, licensed and insured technicians, and our promise that if we don’t make it right, you don’t pay.',
+      'We’ve spent years in the basements of doubles and old houses near Ivorydale, so the panels there rarely surprise us. You get a flat price first, licensed and insured technicians, and our promise that if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in St. Bernard?',

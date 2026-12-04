@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Newtonsville, in Wayne Township, is a place of detached houses on open lots, and Census figures put 89.2% of them in their owners’ hands. The biggest share went up between 1960 and 1979, so a spring visit here is usually a straightforward one, with the condenser sitting in plain view on the lawn. Gas service barely reaches these roads, so the AC shares its ductwork with a heat pump, an oil furnace or electric heat. Your flat price comes first, and a system in good order gets told so.',
+    'Newtonsville, in Wayne Township, is a place of detached houses on open lots, and Census figures put 89.2% of them in their owners’ hands. The biggest share went up between 1960 and 1979, so a spring visit here is usually a straightforward one, with the condenser sitting in plain view on the lawn. Gas service barely reaches these roads, so the AC shares its ductwork with a heat pump, an oil furnace or electric heat, and we check it with that pairing in mind. Your flat price comes first, and if the system is in good order, we tell you so.',
   commonIntro:
     'On the roads around the old village, owners tend to call for one of these reasons.',
   localFaqs: [
@@ -52,7 +52,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Which AC checks are safe for a homeowner to do?',
-        a: 'Change a filter that’s gone grey, keep plants trimmed and clippings off the condenser, keep supply vents and returns uncovered, and put new batteries in the thermostat. A technician should be the one opening the outdoor unit’s panels, combing fins or working on refrigerant lines.',
+        a: 'Change a filter that’s gone gray, keep plants trimmed and clippings off the condenser so it can breathe, keep supply vents and returns uncovered, and put new batteries in the thermostat. Opening the outdoor unit’s panels, combing fins or working on refrigerant lines is another matter, and a technician should be the one doing those.',
       },
     ],
   },

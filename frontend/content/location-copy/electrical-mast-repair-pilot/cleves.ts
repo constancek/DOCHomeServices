@@ -33,7 +33,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Cleves',
-        body: 'In Cleves, wind and falling limbs do most of the damage. A limb snagged on the drop pulls on your house, because the pole is built to hold that load and the mast is not. Gusts can bend a mast slowly. What we check is whether it moved enough to break the seal at the roof or loosen the drop bracket. If so, rain can get into the meter base, and the utility won’t switch you back on until it’s repaired. Ask your homeowner’s insurer, not the utility, about damage on your side. After a storm, look from the yard to see if the pipe is still plumb.',
+        body: 'In Cleves, wind and falling limbs do most of the damage. A limb snagged on the drop pulls on your house, because the pole is built to hold that load and the mast is not, and steady gusts can bend a mast slowly over time. Either way, what we check is whether it moved enough to break the seal at the roof or loosen the drop bracket. If it did, rain can get into the meter base, and the utility won’t switch you back on until it’s repaired. For damage on your side, ask your homeowner’s insurer, not the utility. And after any storm, a look from the yard tells you whether the pipe is still plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Cleves',

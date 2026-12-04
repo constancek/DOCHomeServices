@@ -8,7 +8,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you replumb a double in Kennedy Heights while both units stay occupied?',
-      a: 'Yes. We sequence the work so one side keeps running water while the other gets connected, then hand the owner a schedule to share. Ohio’s ORC 5321.04 (A)(4) has landlords keep supplied plumbing fixtures in good and safe working order. We swap pipe, not lease terms.',
+      a: 'Yes. We sequence the work so one side keeps running water while the other gets connected, then hand the owner a schedule to share with both households. The owner is the one who books, since Ohio’s ORC 5321.04 (A)(4) has landlords keep supplied plumbing fixtures in good and safe working order. We swap pipe, not lease terms.',
     },
     {
       q: 'Will older houses in Kennedy Heights still have galvanized pipe?',
@@ -48,7 +48,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Will residents have water while the repipe is underway?',
-        a: 'For most of it, yes. Supply goes off only in short windows while new branches are joined, and we give notice first so people can plan cooking and showers. Larger buildings take longer than single houses.',
+        a: 'For most of it, yes. Supply goes off only in short windows while new branches are joined, and we give notice first so people can plan cooking and showers. A larger building has more branches to join than a single house, so the whole job takes longer there, though each shutoff stays short.',
       },
       {
         q: 'What goes into the price of repiping in Kennedy Heights?',

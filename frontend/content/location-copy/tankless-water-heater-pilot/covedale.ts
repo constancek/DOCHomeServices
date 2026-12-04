@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Two Covedales share the name. On the Green Township side, Census figures put the median house at 1959 and 91.3% are owner-occupied, so a tankless unit usually goes on a basement or garage wall with a short, direct exhaust. The Cincinnati side along Glenway is older, much of it pre-1940, and there the gas pipe often needs enlarging and the unit needs an exhaust of its own, since the chimney belongs to the furnace. Either way, you see the price before we start.',
   emergencyParagraph:
-    'Water pooling by the unit calls for the cold valve below it, then gas handle or breaker. Smelling gas means everyone heads outside without touching a switch or relighting, and someone calls the gas company from there. Carbon monoxide alarm: same, people first. Infants, frail relatives and anyone ill feel it most. Same day on most, weekends included.',
+    'Water pooling by the unit means shutting the cold valve below it, then the gas handle or breaker. When you smell gas, everyone goes outside, nobody touches a switch or relights anything, and someone phones the gas company from out there. A carbon monoxide alarm calls for the same, people first. Infants, frail relatives and anyone ill feel the loss most, and most calls get us out the same day, weekends included.',
   commonIntro:
     'In Covedale, we’re usually called for one of these.',
   localFaqs: [
@@ -37,16 +37,16 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Covedale',
-        body: 'We bring a pump and run descaling fluid through the heat exchanger from the service valves each year, because minerals in the water build up inside all of these units. The inlet filter gets rinsed, a gas unit’s exhaust and condensate drain are inspected, and we check flow and temperature at a tap. On the township side of Covedale, a garage unit is usually done fast.',
+        body: 'Every year we bring a pump and send descaling fluid through the heat exchanger from the service valves, since minerals in the water build up inside every one of these units. We also rinse the inlet filter, inspect a gas unit’s exhaust and condensate drain, and check flow and temperature at a tap. On the township side of Covedale, a unit in the garage is usually quick work.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We know which Covedale your house sits in and which office signs off the work. Licensed and insured, background-checked and drug-tested staff, family owned since 1993, and it’s put right or you don’t pay.',
+      'We know which Covedale your house sits in, and which office signs off the work there. The company has been in the family since 1993, and the staff are licensed, insured, background-checked and drug-tested. If the job isn’t put right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Covedale?',
-        a: 'One flat price, signed off before we start. What moves it: gas or electric, whether the supply line, exhaust or panel needs upgrading, and the mounting spot. In Covedale a garage wall close to the meter keeps the job short; an older house near Glenway with a long exhaust route takes longer.',
+        a: 'One flat price, signed off before we start, and it moves with gas or electric, any upgrade to the supply line, exhaust or panel, and the mounting spot. In Covedale, a garage wall close to the meter keeps the job short, while an older house near Glenway with a long exhaust route takes longer.',
       },
       {
         q: 'Will a tankless water heater suit my house in Covedale?',

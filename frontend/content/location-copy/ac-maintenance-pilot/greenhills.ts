@@ -40,7 +40,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Book AC Maintenance With Us',
     whyParagraph:
-      'Crawl spaces and a village with its own design rules are normal work for us in Greenhills. Technicians are licensed and insured, all staff pass background checks and drug tests, and you agree to a flat price first.',
+      'Crawl spaces and a village with its own design rules are normal work for us in Greenhills, so neither one slows a tune-up down. Technicians are licensed and insured, all staff pass background checks and drug tests, and you agree to a flat price first.',
     sharedFaqs: [
       {
         q: 'What does a spring AC visit cost in Greenhills?',

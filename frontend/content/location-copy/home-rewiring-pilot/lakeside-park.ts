@@ -31,11 +31,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Lakeside Park',
-        body: 'Testing, not the house’s age, decides how big the job gets. Often only part is needed, like a kitchen short of appliance circuits, a bedroom wing whose runs keep failing, or grounded receptacles replacing two-prong ones. When first-generation wire, aluminum or knob-and-tube turns up all over the house, a full-rewire price sits next to the smaller one, and it includes new breakers, rebalanced circuits and a larger panel if the old one runs out of room. You choose. Before booking, check whether a GFCI in the garage, a bath, the kitchen or outdoors has tripped. Fuses over wiring that tests sound may only call for a new panel.',
+        body: 'Testing, not the house’s age, decides how big the job gets. Often only part is needed, like a kitchen short of appliance circuits, a bedroom wing whose runs keep failing, or grounded receptacles replacing two-prong ones. When first-generation wire, aluminum or knob-and-tube turns up all over the house, a full-rewire price sits next to the smaller one, and it includes new breakers, rebalanced circuits and a larger panel if the old one runs out of room, so you can choose between them. Before booking, check whether a GFCI in the garage, a bath, the kitchen or outdoors has tripped. And if the house still has fuses over wiring that tests sound, the answer may only be a new panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Lakeside Park',
-        body: 'Nearly every family keeps living at home while we rewire in Lakeside Park. We map the house into sections and warn you before each one goes without power. Openings in walls and ceilings are listed in the scope you approve. We secure the electrical permit and line up the inspection. If a new service is part of it, Duke Energy Kentucky owns the meter, and we schedule the changeover with them.',
+        body: 'Nearly every family keeps living at home while we rewire in Lakeside Park. We map the house into sections and warn you before each one goes without power, and the openings we need in walls and ceilings are listed in the scope you approve, so you know where they will be before we start. We secure the electrical permit and line up the inspection. If a new service is part of the job, Duke Energy Kentucky owns the meter, so we schedule the changeover with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Home Rewiring',

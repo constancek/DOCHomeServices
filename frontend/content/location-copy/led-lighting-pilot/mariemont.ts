@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, most LED requests come from owners who want a brighter front room without a house that looks rewired. John Nolen planned the village for Mary Emery in the 1920s, and Census figures set the median home at 1945, so Tudor and Colonial Revival interiors with one ceiling light per room, original fixtures and wall dimmers from the incandescent age are common, and some wiring wants updating first. Roughly a quarter of homes are rented. We survey what’s in place and price it before any work.',
+    'In Mariemont, most LED requests come from owners who want a brighter front room without a house that looks rewired. John Nolen planned the village for Mary Emery in the 1920s, and Census figures set the median home at 1945, so Tudor and Colonial Revival interiors with one ceiling light per room, original fixtures and wall dimmers from the incandescent age are common, and some wiring wants updating first. Roughly a quarter of homes are rented, and in those the owner decides on the work. We survey what’s in place and price it before any work.',
   commonIntro:
     'Planned streets lined with 1920s to 1950s houses make up most of Mariemont, and the LED questions we hear there usually begin with one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mariemont',
-        body: 'The village’s houses were wired when a room got one fixture and a pair of table lamps. Living rooms go murky at the edges, kitchens lack light where the cutting happens, and old fixtures chew through bulbs. With LED, a semiconductor gives off the light and there’s no filament to heat, so fixtures stay cooler, the meter turns slower and bulb changes become rare. We start with how you use the room, suggest fixtures and spots that respect a Tudor or Colonial interior, plan the connections, install, judge the brightness and check the code. If one light dies, a new bulb and the breaker come first.',
+        body: 'The village’s houses were wired when a room got one fixture and a pair of table lamps, and that plan shows its age now: living rooms go murky at the edges, kitchens lack light where the cutting happens, and old fixtures chew through bulbs. LED answers much of that, because a semiconductor gives off the light and there’s no filament to heat, so fixtures stay cooler, the meter turns slower and bulb changes become rare. We start with how you use the room, then suggest fixtures and spots that respect a Tudor or Colonial interior, plan the connections, install, judge the brightness and check the code. If one light dies, a new bulb and the breaker come first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mariemont',

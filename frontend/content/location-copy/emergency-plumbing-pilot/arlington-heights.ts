@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a tiny village tucked inside the split lanes of I-75, and roughly two homes in three were built in 1939 or earlier, Census figures show. Slightly more than half are rented. At that age, original galvanized supply and cast-iron drains often linger, so expect our calls here to involve a corroded line cracking open in a freeze or sewage shoving back up a drain. This page serves owners, landlords and tenants alike. Water stops first, and only then is a flat price approved.',
+    'Arlington Heights is a tiny village tucked inside the split lanes of I-75, and roughly two homes in three were built in 1939 or earlier, Census figures show. At that age, original galvanized supply and cast-iron drains often linger, so expect our calls here to involve a corroded line cracking open in a freeze or sewage shoving back up a drain. Slightly more than half the homes are rented, which is why this page serves owners, landlords and tenants alike. On every call the water stops first, and only then is a flat price approved.',
   emergencyParagraph:
-    'A burst line soaking a finished room, or sewage inching toward where youngsters play, grows worse by the hour. NOAA normals credit Cincinnati with about 100 freezing nights a year, and pre-war supply inside an outer wall tends to split first. Most calls from Arlington Heights get a plumber that same day, weekends and Sundays included.',
+    'A burst line soaking a finished room, or sewage inching toward where youngsters play, grows worse by the hour. Cold makes the first one likelier here: NOAA normals credit Cincinnati with about 100 freezing nights a year, and pre-war supply inside an outer wall tends to split first. When it happens, most calls from Arlington Heights get a plumber that same day, weekends and Sundays included.',
   commonIntro:
     'Between the interstate lanes, the pre-war houses and small rentals of Arlington Heights tend to throw these emergencies:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Arlington Heights',
-        body: 'In Arlington Heights, the typical house is older than the Second World War, and plenty still run on galvanized supply quietly rusting from within for generations. A hard freeze hunts out its thinnest joint, usually inside an outside wall or beneath some drafty window. Split open, such a line can release hundreds of gallons of water a day through plaster, floorboards and wiring, with mold settling in whenever things stay wet. Our plumber cuts the water, opens just enough wall, then splices or replaces that failed run. Afterward it gets tested, and you hear which neighboring sections look tired.',
+        body: 'In Arlington Heights, the typical house is older than the Second World War, and plenty still run on galvanized supply that has been quietly rusting from within for generations. A hard freeze hunts out its thinnest joint, usually inside an outside wall or beneath a drafty window. Split open, such a line can release hundreds of gallons of water a day through plaster, floorboards and wiring, with mold settling in wherever things stay wet. Our plumber cuts the water first, opens just enough wall to reach the break, then splices or replaces the failed run. Afterward the line gets tested, and you hear which neighboring sections look tired so you can plan for them.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Arlington Heights',
-        body: 'Cracked or scaled-over cast iron causes most other trouble in Arlington Heights. Sewage then surfaces through a tub or toilet, and when several drains rise at once, the main is the culprit rather than a single fixture. Inside small multi-unit buildings, whoever lives lowest gets it first. Heaters weeping from their tanks, or simply going cold, get mended or replaced that day, tank or tankless. A sudden, whole-house pressure slump usually means aging supply finally failing. Safety and working fixtures come back first, and the permanent repair follows.',
+        body: 'Cracked or scaled-over cast iron causes most other trouble in Arlington Heights. Once it gives, sewage surfaces through a tub or toilet, and when several drains rise at once, the main is the culprit rather than a single fixture. Inside small multi-unit buildings, whoever lives lowest gets it first. Water heaters are the other common call, and heaters weeping from their tanks, or simply going cold, get mended or replaced that day, tank or tankless. A sudden, whole-house pressure slump usually means aging supply finally failing. Whatever the problem, safety and working fixtures come back first, and the permanent repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Arlington Heights',
-        body: 'Close the main water valve first. Around Arlington Heights, older houses mostly hide it low by the front foundation, right where service piping enters, while renters can twist the fixture valve and then ring the landlord. Leave backed-up fixtures untouched, and steer kids and pets well clear of sewage. Noticing gas means walking out and phoning 911 or the gas utility from the curb. Our plumber stays on the phone meanwhile.',
+        body: 'Close the main water valve first. Around Arlington Heights, older houses mostly hide it low by the front foundation, right where service piping enters, while renters can twist the fixture valve and then ring the landlord. With the water off, leave backed-up fixtures untouched and steer kids and pets well clear of any sewage. If you notice gas, walk out and phone 911 or the gas utility from the curb instead. Our plumber stays on the phone with you while you work through these steps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Call Us for Emergency Plumbing',

@@ -4,7 +4,7 @@ export const madeira: LocationServiceCopy = {
   localParagraph:
     'Madeira did most of its growing in the 1950s, its biggest decade for new houses by Census figures, and roughly half its homes predate 1960. Laterals of that era are more often clay or cast iron, and the run from the house to the street has had decades for roots and settling ground to get at it. Nine in ten homes are detached houses on their own line. A plumber scopes the lateral before quoting, and you okay a written number before anything is dug.',
   emergencyParagraph:
-    'A ruptured lateral can put raw sewage on the basement floor quickly. Infants, small children and anybody recovering from illness or with low immunity should be kept upstairs, and the household should stop running water until the pipe is open. Most sewer calls in Madeira get a plumber out that same day, and a Saturday or Sunday is no different.',
+    'A ruptured lateral can put raw sewage on the basement floor quickly, and every drain used upstairs adds to it. The household should stop running water until the pipe is open, and infants, small children and anybody recovering from illness or with low immunity should be kept upstairs, away from the mess. Most sewer calls in Madeira get a plumber out that same day, and a Saturday or Sunday is no different.',
   commonIntro:
     'Houses from the postwar building years in Madeira usually show a failing lateral in one of these ways.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const madeira: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Sewer Repair',
     whyParagraph:
-      'A licensed plumber scopes your lateral before any quote, shows you the video and says which side of the property line holds the fault. The job is planned around local code and scoped again before we go.',
+      'A licensed plumber scopes your lateral before any quote, shows you the video and says which side of the property line holds the fault. From there the job is planned around local code, and once the work is finished we scope the line again before we go.',
     sharedFaqs: [
       {
         q: 'Which signs mean the main sewer line is failing in Madeira?',

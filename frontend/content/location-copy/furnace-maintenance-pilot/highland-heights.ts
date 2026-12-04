@@ -27,11 +27,11 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Highland Heights',
-        body: 'First we pull the filter and fit a new one if it’s caked. The blower comes out next so we can brush the wheel and listen to the motor bearings. We run the thermostat through its calls and test the control board, then go over terminals and every safety device: high limit, flame rod, pressure switch. Gas units get watched through ignition, the burners and flame judged, the heat exchanger examined for splits and the flue traced outside. In apartment closets we may need the door off its hinges. One complete heating run wraps it up. Parts get a quoted price, and nothing is swapped without your say-so.',
+        body: 'First we pull the filter and fit a new one if it’s caked. The blower comes out next so we can brush the wheel and listen to the motor bearings. We run the thermostat through its calls and test the control board, then go over the terminals and every safety device, including the high limit, flame rod and pressure switch. Gas units get watched through ignition, with the burners and flame judged, the heat exchanger examined for splits and the flue traced outside. Reaching all of that in an apartment closet may mean taking the door off its hinges. One complete heating run wraps it up, and if a part needs replacing, you get a quoted price and nothing is swapped without your say-so.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it if nobody can say when the furnace was last opened, if you just took the keys to the house, or if you own rentals that can all be handled in one round. A scorched smell that outlasts the opening days of the season, a fresh rattle, or a burner that fires in short bursts are reasons too. Don’t book it for a furnace that had a tune-up inside the past year and behaves itself. One that’s quit heating is a job for Furnace Repair. Homes warmed by a heat pump should book that service. Yearly visits are plenty; between them, a clean filter does the most good.',
+        body: 'Book it if nobody can say when the furnace was last opened, if you just took the keys to the house, or if you own rentals that can all be handled in one round. A scorched smell that outlasts the opening days of the season, a fresh rattle, or a burner that fires in short bursts are reasons too. Don’t book it for a furnace that had a tune-up inside the past year and behaves itself. A furnace that’s quit heating is a job for Furnace Repair instead, and homes warmed by a heat pump should book that service. Yearly visits are plenty, and between them, a clean filter does the most good.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Highland Heights',
@@ -48,11 +48,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'When is the right time to book furnace maintenance in Highland Heights?',
-        a: 'Once each year, during fall. Going by the National Weather Service, the first freeze usually lands near October 25, and getting in ahead of that lets us catch a tired igniter while the house can still do without heat for an afternoon. A new sound or smell means call sooner.',
+        a: 'Once each year, during fall. Going by the National Weather Service, the first freeze usually lands near October 25, and getting in ahead of that lets us catch a tired igniter while the house can still do without heat for an afternoon. The fall date covers routine care only; a new sound or smell from the furnace means call sooner rather than waiting for the visit.',
       },
       {
         q: 'Which furnace chores are fine for me to handle?',
-        a: 'Sliding in a fresh filter when the old one looks grey, keeping couches off the floor registers, and popping new batteries into the thermostat. Keep the furnace closet free of boxes. The burner area and the gas valve aren’t do-it-yourself territory; leave them closed and call us.',
+        a: 'You can slide in a fresh filter when the old one looks gray, keep couches off the floor registers, and pop new batteries into the thermostat. It also helps to keep the furnace closet free of boxes so nothing crowds the unit. The burner area and the gas valve aren’t do-it-yourself territory, though, so leave them closed and call us.',
       },
     ],
   },

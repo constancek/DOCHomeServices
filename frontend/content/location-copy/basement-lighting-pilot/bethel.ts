@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'In Bethel, three questions shape any lower-level lighting plan: what hides above that ceiling, how much moisture creeps in, and which breaker the new fixtures will hang off. Census figures place the median house at 1958, and better than one in four predates 1940, so the village mixes block-walled cellars under bare joists with 1950s rec rooms paneled later and never rewired. Renters outnumber owners slightly. Before any drilling, we study that overhead, follow the circuit back to its breaker and quote one number.',
+    'In Bethel, three questions shape any lower-level lighting plan: what hides above that ceiling, how much moisture creeps in, and which breaker the new fixtures will hang off. Census figures place the median house at 1958, and better than one in four predates 1940, so the village mixes block-walled cellars under bare joists with 1950s rec rooms paneled later and never rewired. Renters outnumber owners slightly, so the person approving the plan is often a landlord. Either way, before any drilling we study that overhead, follow the circuit back to its breaker and quote one number.',
   commonIntro:
     'Village homeowners and the landlords who own rentals around Main Street usually describe one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Bethel',
-        body: 'Planning starts by asking what the space does, because folding clothes needs different light than watching a game or answering email. Then we check headroom and floor plan. Recessed housings tuck up into the ceiling plane, scattering light evenly without anything bulky dropping into a short room. LED modules hold their brightness, sip less power than older bulbs and run cool, a real plus underground. We map each location, pull cable, mount, test output and verify code compliance. If one light quits, try a fresh bulb, flip its switch, check the breaker and reset any tripped GFCI.',
+        body: 'Planning starts by asking what the space does, because folding clothes needs different light than watching a game or answering email. Headroom and floor plan come next, since a short basement ceiling limits what can hang. Recessed housings tuck up into the ceiling plane, scattering light evenly without anything bulky dropping into a short room. LED modules hold their brightness, sip less power than older bulbs and run cool, a real plus underground. We map each location, pull cable, mount, test output and verify code compliance. If one light quits later, try a fresh bulb, flip its switch, check the breaker and reset any tripped GFCI.',
       },
       {
         title: 'Basement Lighting Layouts in Bethel',
-        body: 'Lower levels in Bethel usually juggle laundry, storage and maybe a couch, so we stack light in layers. Flush fixtures across the ceiling handle general brightness. A focused lamp lands above a folding counter or tool bench, while LED tape tucked under shelf edges makes boxed storage easy to read. Wherever the sofa and TV sit, gentle accent light stops that corner feeling like a crawlspace. Exposed joists in an unfinished room wire fastest; with drywall overhead we work through small openings. Most installs are done within a day.',
+        body: 'Lower levels in Bethel usually juggle laundry, storage and maybe a couch, so we stack light in layers, one for each use. Flush fixtures across the ceiling handle general brightness. Beneath that, a focused lamp lands above a folding counter or tool bench, while LED tape tucked under shelf edges makes boxed storage easy to read. Wherever the sofa and TV sit, gentle accent light stops that corner feeling like a crawlspace. How long the wiring takes depends on the ceiling: exposed joists in an unfinished room wire fastest, and with drywall overhead we work through small openings. Most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Bethel',
-        body: 'Rooms that pick up moisture get damp-rated fixtures, plus GFCI protection when the circuit requires it. Extra lighting may overload an aging line, so the panel gets inspected and a new circuit added whenever the existing one cannot carry more, with that charge spelled out first. Adding circuits, cutting into finished ceilings and damp-basement wiring usually need a permit and inspection; we pull one whenever required.',
+        body: 'Rooms that pick up moisture get damp-rated fixtures, plus GFCI protection when the circuit requires it. The circuit itself gets a look too, since extra lighting may overload an aging line, so the panel gets inspected and a new circuit added whenever the existing one cannot carry more, with that charge spelled out first. Adding circuits, cutting into finished ceilings and damp-basement wiring usually need a permit and inspection, and we pull one whenever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'How long does a basement lighting install take?',
-        a: 'Most installs are done within a day. Fixture total and layout decide the exact pace. Bare joists let cable run quickly, whereas a drywalled lower level means working above that surface or opening small access points first.',
+        a: 'Most installs are done within a day, with the fixture total and the layout deciding the exact pace. What’s overhead makes the biggest difference: bare joists let cable run quickly, whereas a drywalled lower level means working above that surface or opening small access points first.',
       },
       {
         q: 'Will better basement lighting add value to a house in Bethel?',

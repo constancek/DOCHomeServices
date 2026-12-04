@@ -4,7 +4,7 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'South Lebanon is two towns as far as pipes go. Census figures put the median house at 2007, and about two in three were framed after 2000, so their PEX and copper are young and the leaks we chase sit at crimp rings, braided fixture hoses and outside spigots. Around the old village core by the Little Miami, roughly one in five houses predates 1960, and rusty galvanized or iron drains still hide in some. Either way, you sign off on a written flat price before any drywall is opened.',
   emergencyParagraph:
-    'When a fitting blows off a supply line, it sprays until the main valve is turned, and where a lower level is finished that means soggy drywall and carpet. Close the valve first. Drywall left damp grows mold, worst for anyone with asthma. We usually reach a burst pipe in South Lebanon that same day, Saturdays and Sundays as well.',
+    'When a fitting blows off a supply line, it sprays until the main valve is turned, and where a lower level is finished that means soggy drywall and carpet. Close that valve first, because drywall left damp grows mold, which is worst for anyone with asthma. We usually reach a burst pipe in South Lebanon that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Subdivision houses and the older blocks near the river give different clues in South Lebanon, though these four show up across both.',
   localFaqs: [

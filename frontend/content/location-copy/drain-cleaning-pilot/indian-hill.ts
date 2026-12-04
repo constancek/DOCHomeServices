@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'In Indian Hill, drain cleaning covers houses from nearly every decade of the last century, so no two lines are alike. Census figures show almost every home is a single detached house and about one in ten dates from 1939 or earlier, with the rest spread fairly evenly through the decades since. Older houses more often have long sewer laterals that roots can reach, while newer ones clog at the kitchen line and the bathroom drains. We find which it is, and you approve the flat rate before work begins.',
   emergencyParagraph:
-    'If the main line backs up and sewage reaches a basement drain or a lower-level tub, keep small children and anyone with a weak immune system away from it. The water does more harm to drywall and floors with each hour it stands. Stop running water in the house, and we will clear most backups the same day, weekends included.',
+    'If the main line backs up and sewage reaches a basement drain or a lower-level tub, keep small children and anyone with a weak immune system away from it. Stop running water in the house too, because the water does more harm to drywall and floors with each hour it stands. We clear most backups the same day, weekends included.',
   commonIntro:
     'In houses across Indian Hill, these signs usually mean a drain needs more than a plunger.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Indian Hill',
-        body: 'We look before we clean. On a long run from the house to the sewer, the camera shows exactly where a blockage sits and what it is made of. A snake clears a clog in one place. Hydro jetting sends high-pressure water through the line to strip grease and repeat buildup off the walls, and it is our choice for main lines. Where roots have entered, or a stretch of pipe has cracked or sagged, the camera makes it plain, and that part becomes a repair. We finish by running the fixtures we worked on and can schedule a yearly cleaning.',
+        body: 'We look before we clean. On a long run from the house to the sewer in Indian Hill, the camera shows exactly where a blockage sits and what it is made of, and that tells us which tool fits. A snake clears a clog in one place, while hydro jetting sends high-pressure water through the line to strip grease and repeat buildup off the walls, which makes it our choice for main lines. Where roots have entered, or a stretch of pipe has cracked or sagged, the camera makes it plain, and that part becomes a repair. We finish by running the fixtures we worked on and can schedule a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Indian Hill',

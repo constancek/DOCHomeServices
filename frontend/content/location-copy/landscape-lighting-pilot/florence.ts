@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, landscape lighting splits two ways, single houses on one side and condo or apartment grounds on the other. Census figures show more than half of homes here are rented and date the typical one to 1972, so a lot of our requests come from boards and managers, not residents. Houses tend to have a lawn, foundation shrubs and a driveway lit only by the porch fixture. On newer streets the trees are still saplings. Either way, we pace it out and agree a flat price first.',
+    'In Florence, landscape lighting splits two ways, single houses on one side and condo or apartment grounds on the other. Census figures show more than half of homes here are rented and date the typical one to 1972, so a lot of our requests come from boards and managers, not residents. The houses tend to have a lawn, foundation shrubs and a driveway lit only by the porch fixture, and on newer streets the trees are still saplings. Whichever kind of property it is, we pace it out and agree a flat price first.',
   commonIntro:
     'In Florence, homeowners and association boards tend to bring us the same short list:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Florence',
-        body: 'Who walks the space shapes the plan. A homeowner mostly wants the house to look good from the curb and a safe path from the car. A board wants even light on sidewalks, mailbox clusters and parking edges so residents get inside safely. We layer it either way, a soft upward glow on trees and building faces, low light at shoe height on walks, and a graze across any stone sign or wall. Too bright or too patchy looks cheap and annoys neighbors. We plan on site with you and aim every lamp after dark.',
+        body: 'Who walks the space shapes the plan. A homeowner mostly wants the house to look good from the curb and a safe path from the car. A board wants even light on sidewalks, mailbox clusters and parking edges so residents get inside safely. We layer it either way, a soft upward glow on trees and building faces, low light at shoe height on walks, and a graze across any stone sign or wall. Getting the level right matters, because too bright or too patchy looks cheap and annoys neighbors, so we plan on site with you and aim every lamp after dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Florence',

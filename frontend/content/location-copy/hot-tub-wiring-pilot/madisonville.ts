@@ -39,7 +39,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Madisonville',
-        body: 'Behind an older house in Madisonville, the tub often lands on a small patio, while newer homes put it on a deck. We use wet-location conduit and fittings so rain, sleet and muggy summers stay outside the wiring. The disconnect sits within the bather’s view yet out of reach, and bonding ties the metal around the tub together. An inspector approves it before regular use.',
+        body: 'Behind an older house in Madisonville, the tub often lands on a small patio, while newer homes put it on a deck, and either way the wiring lives outdoors. We use wet-location conduit and fittings so rain, sleet and muggy summers stay outside it. The disconnect sits within the bather’s view yet out of reach, and bonding ties the metal around the tub together. An inspector approves the work before the tub goes into regular use.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Hot Tub Wiring',

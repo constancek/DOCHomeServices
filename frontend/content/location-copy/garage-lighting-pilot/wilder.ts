@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Lighting a garage in Wilder tends to mean two jobs, brightening the bays inside and the driveway outside. Most homes in the city are in larger multi-unit buildings, so this work is for owners of the houses and townhouses, even ones with a Cold Spring mailing address. Census figures date the median home to 1992, and houses from those years more often have a larger attached garage wired with the house but lit from one spot. We check what the garage is used for and its circuit, then quote.',
+    'Lighting a garage in Wilder tends to mean two jobs, brightening the bays inside and the driveway outside. Most homes in the city are in larger multi-unit buildings, so this work is for owners of the houses and townhouses, even ones with a Cold Spring mailing address. Census figures date the median home to 1992, and houses from those years more often have a larger attached garage wired along with the house but lit from one spot, which leaves corners and the driveway dim. Before quoting, we check what the garage is used for and the circuit that feeds it.',
   commonIntro:
     'From Licking Pike up to the Cold Spring line, owners in Wilder usually raise garage lighting after one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Wilder',
-        body: 'We mostly fit shop-style LEDs in garages in Wilder, or slim panels where the ceiling runs low or a hobby bench takes over one side. Compared with the tubes and bulbs they replace, they put out more light for less electricity, run cool and go a long stretch between changes. NOAA normals record about 100 nights a year at or below freezing in the area, so an unheated garage gets cold-rated fixtures that come on without stuttering. We stay around 4000K. Each job moves from how you use the space, to the wiring already there, to placement, install and a full test.',
+        body: 'We mostly fit shop-style LEDs in garages in Wilder, or slim panels where the ceiling runs low or a hobby bench takes over one side. Compared with the tubes and bulbs they replace, they put out more light for less electricity, run cool and go a long stretch between changes. Cold is the other thing we plan for. NOAA normals record about 100 nights a year at or below freezing in the area, so an unheated garage gets cold-rated fixtures that come on without stuttering. We stay around 4000K. Each job moves from how you use the space, to the wiring already there, to placement, install and a full test.',
       },
       {
         title: 'Garage Lighting Layouts in Wilder',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Which lights work best in a garage in Wilder?',
-        a: 'Cold-start shop-style LEDs, so they light up in an unheated garage on a January morning. They shrug off dust and temperature swings. An integrated unit asks for nothing more than a wipe of the lens now and again, and when it finally dies, the whole fixture is swapped.',
+        a: 'Cold-start shop-style LEDs work best, because they light up in an unheated garage on a January morning. They also shrug off the dust and temperature swings a garage puts them through. An integrated unit asks for nothing more than a wipe of the lens now and again, and when it finally dies, the whole fixture is swapped rather than a tube or bulb.',
       },
     ],
   },

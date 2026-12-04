@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'Silverton is a small village of narrow lots where nearly half the homes are apartments, so a sewer backup often lands on several households. Census figures put about a quarter of homes in three- and four-unit buildings and more than a fifth in larger ones, and close to six households in ten rent. The median house dates to 1959, and roots have had decades to probe laterals that old. Tenants bring a backup to the owner or manager, who approves a written flat price before we cut anything.',
   emergencyParagraph:
-    'Sewage pooling in a basement or bottom-floor flat is contaminated, so move kids and pets out. Ask everyone sharing the outlet to quit flushing and doing laundry, since every drop above ends up below. Close the main if it’s still rising and safe to reach. Backups in Silverton usually see a plumber that day, weekends included.',
+    'Sewage pooling in a basement or bottom-floor flat is contaminated, so move kids and pets out first. Then ask everyone sharing the outlet to quit flushing and doing laundry, since every drop used above ends up below, and close the main if it’s still rising and safe to reach. Backups in Silverton usually see a plumber that day, weekends included.',
   commonIntro:
     'On narrow lots and in small apartment buildings, these are the signals that the shared outlet is giving out in Silverton.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Silverton',
-        body: 'Snaking slips a cutter through the crust and leaves the rest clinging to the pipe. Grease rebuilds on that base, roots grow back into their joint and a belly still pools, so the next backup arrives as scheduled. Landlords in Silverton who have paid more than once to snake one outlet have been renting a temporary fix. A camera run tells them what to repair.',
+        body: 'Snaking slips a cutter through the crust and leaves the rest clinging to the pipe. Grease rebuilds on that base, roots grow back into their joint and a belly still pools, so the next backup arrives as scheduled. Landlords in Silverton who have paid more than once to snake one outlet have been renting a temporary fix, and a camera run tells them what actually needs repair.',
       },
     ],
     whyTitle: 'Why Village Residents in Silverton Choose Us for Sewer Backup Repair',

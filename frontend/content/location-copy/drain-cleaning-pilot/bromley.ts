@@ -4,7 +4,7 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'In Bromley, the drain we worry about most is the basement floor drain, the lowest opening in the house. Census figures show more than half the homes here were built in 1939 or earlier, and more than nine in ten are single houses, so an aging cast-iron stack and a lateral with years of roots and sludge in it come up often. Kitchen grease and bathroom hair account for most other calls. We track down the cause, and you approve a flat rate before we clean.',
   emergencyParagraph:
-    'Sewage backing out of the floor drain in Bromley is a health risk to little ones and to anybody with a weakened immune system. Stop flushing and leave the laundry until the line is open. Drywall and flooring take in more the longer it sits there. Most backups get cleared the same day, weekends included.',
+    'Sewage backing out of the floor drain in Bromley is a health risk to little ones and to anybody with a weakened immune system. Stop flushing and leave the laundry until the line is open, since every drain you run sends more up through that opening. Drywall and flooring take in more the longer it sits there, which is why we move quickly: most backups get cleared the same day, weekends included.',
   commonIntro:
     'Between Ludlow and Highwater Road, these drain signs turn up most in the older houses of Bromley:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Bromley',
-        body: 'In an older house in Bromley, everything ends at the main line, and the main ends near the basement floor drain. When a toilet, the tub and that floor drain all go slow at once, the main is the problem. Kitchen sinks clog more than any other single fixture, packed with fat, potato peels and disposal sludge. Bathroom drains fill with hair and soap scum. For a sluggish shower, clear the strainer and try the plunger first. Our cleaning takes out the entire blockage, which keeps odors down and makes the next clog slower to form.',
+        body: 'In an older house in Bromley, everything ends at the main line, and the main ends near the basement floor drain, so when a toilet, the tub and that floor drain all go slow at once, the main is the problem. Single fixtures clog for their own reasons. Kitchen sinks clog more than any other, packed with fat, potato peels and disposal sludge, while bathroom drains fill with hair and soap scum. For a sluggish shower, clear the strainer and try the plunger first. When we clean a line, we take out the entire blockage, which keeps odors down and makes the next clog slower to form.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Bromley',
@@ -50,7 +50,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How often should an older house in Bromley have its drains cleaned?',
-        a: 'About once a year works for most homes. A house from before 1940, a full household, big trees near the sewer line or repeat clogs can call for more. The first camera look tells us which group your line falls in.',
+        a: 'About once a year works for most homes. Some lines need it more often, such as in a house from before 1940, a full household, a yard with big trees near the sewer line or a history of repeat clogs. The first camera look tells us which group your line falls in.',
       },
       {
         q: 'Why do clogs keep returning in my house in Bromley?',

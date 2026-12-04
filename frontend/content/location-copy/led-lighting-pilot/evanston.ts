@@ -27,7 +27,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Evanston',
-        body: 'A dim, patchy living room is usually about where the light comes from, not just the bulb. LED lets us put light where the room needs it, with ceiling cans, wall fixtures or a strip along a bookcase, and it holds steady while drawing far less than the old lamps. Current through a semiconductor gives off light without heating a filament, so very little turns into waste heat. We walk through how you use the room, propose fittings and spots, plan the wiring, install, test the light and confirm code. When a single lamp dies, a new bulb and a check of the switch and breaker come first.',
+        body: 'A dim, patchy living room is usually about where the light comes from, not just the bulb. LED lets us put light where the room needs it, with ceiling cans, wall fixtures or a strip along a bookcase, and it holds steady while drawing far less than the old lamps, because current through a semiconductor gives off light without heating a filament, so very little turns into waste heat. If only a single lamp has died, a new bulb and a check of the switch and breaker come first. For the whole room, we walk through how you use it, propose fittings and spots, plan the wiring, install, test the light and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Evanston',
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Evanston',
-        body: 'Front rooms and bedrooms in these older houses look best under a warm 2700K, which also flatters old plaster and painted trim. A kitchen counter wants a crisper, brighter light and a high-CRI lamp so supper doesn’t turn grey. Bathrooms take that same crisp tone. Dimmers suit living and dining rooms used in the evening, and we balance the whole house room by room.',
+        body: 'Front rooms and bedrooms in these older houses look best under a warm 2700K, which also flatters old plaster and painted trim. The kitchen is the exception, since a counter wants a crisper, brighter light and a high-CRI lamp so supper doesn’t turn gray, and bathrooms, where you need a clear look in the mirror, take that same crisp tone. Dimmers suit living and dining rooms used in the evening, and we balance the whole house room by room so the tones don’t clash from one doorway to the next.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for LED Lighting',

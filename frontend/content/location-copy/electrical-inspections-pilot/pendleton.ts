@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is mostly rowhouses and small apartment buildings from before 1940, with a cluster of new construction since 2010. Census figures put about four in five homes in the older group. In a building that age, cloth-covered or knob-and-tube wiring can still hide behind the plaster, often spliced to newer runs from a rehab. Many units also heat with electricity, a load old services weren’t sized for. We trace what’s there, write it up, and price any fixes before you commit to anything.',
+    'Pendleton is mostly rowhouses and small apartment buildings from before 1940, with a cluster of new construction since 2010, and Census figures put about four in five homes in the older group. In a building that age, cloth-covered or knob-and-tube wiring can still hide behind the plaster, often spliced to newer runs from a rehab. Many units also heat with electricity, which adds a load those old services weren’t sized for. We trace what’s there, write it up, and price any fixes before you commit to anything.',
   commonIntro:
     'In Pendleton’s rowhouses and walk-up apartments, these are the problems that come up most:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const pendleton: LocationServiceCopy = {
     },
     {
       q: 'I’m buying a renovated Pendleton rowhouse. Is an electrical inspection worth it?',
-      a: 'Yes, if you can’t see what the rehab replaced. Some renovations rewire the whole house; others only change what shows. We check the panel, look behind cover plates and trace old wiring in the basement and attic, so you know which kind you’re buying before closing.',
+      a: 'Yes, if you can’t see what the rehab replaced. Some renovations rewire the whole house, while others only change what shows, and the two can look the same from the living room. We check the panel, look behind cover plates and trace old wiring in the basement and attic, so you know which kind you’re buying before closing.',
     },
   ],
   overrides: {
@@ -27,16 +27,16 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before calling, check the easy things. Bathrooms and kitchens often run through one GFCI outlet, and when it trips other outlets die with it, so find it and press reset. One breaker that trips and then holds is not a fault. A dead lamp may be a switched outlet or a burnt bulb. Pendleton buildings put up since 2010 rarely need more than a buyer’s home inspection. Call us for fuses, two-prong outlets throughout, extension cords stapled along baseboards, lights flickering on several circuits, or an older unit going up for sale.',
+        body: 'Before calling, check the easy things. Bathrooms and kitchens often run through one GFCI outlet, and when it trips other outlets die with it, so find it and press reset. One breaker that trips and then holds is not a fault, and a dead lamp may be a switched outlet or a burnt bulb. Age matters as well: Pendleton buildings put up since 2010 rarely need more than a buyer’s home inspection. The signs that do call for us are fuses, two-prong outlets throughout, extension cords stapled along baseboards, lights flickering on several circuits, or an older unit going up for sale.',
       },
       {
         title: 'Inspection, Repair or Rewire in Pendleton?',
-        body: 'Pendleton buildings vary too much to judge by age. A rowhouse gutted to the studs in 2015 may only want a GFCI by the sink; the walk-up next door may still run on its original cloth cable. Tired splices and a breaker that won’t latch get fixed one by one. A panel that can’t take electric heat on top of a modern kitchen gets swapped for a larger one. If old wiring fills most of the walls, you see a rewire quote beside the spot-fix quote. Ours is a safety review with a written report; permitted work also gets the official inspection, which we file for and schedule.',
+        body: 'Buildings in Pendleton vary too much to judge by age. A rowhouse gutted to the studs in 2015 may only want a GFCI by the sink, while the walk-up next door may still run on its original cloth cable. What we find decides the fix: tired splices and a breaker that won’t latch get fixed one by one, and a panel that can’t take electric heat on top of a modern kitchen gets swapped for a larger one. If old wiring fills most of the walls, you see a rewire quote beside the spot-fix quote. Ours is a safety review with a written report; permitted work also gets the official inspection, which we file for and schedule.',
       },
     ],
     whyTitle: 'Why Pendleton Owners and Landlords Call Us',
     whyParagraph:
-      'Pendleton owners juggle century-old buildings, tenants and rehab schedules. We inspect a single unit or every floor, explain findings without jargon, and give a flat price first. Our technicians are licensed, insured and background-checked.',
+      'Owners in Pendleton juggle century-old buildings, tenants and rehab schedules, so we inspect a single unit or every floor, explain findings without jargon, and give a flat price first. The technicians doing it are licensed, insured and background-checked.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Pendleton?',

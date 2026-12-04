@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Most electrical inspections we do in Mount Auburn are in 19th-century houses and the two-families and small apartment buildings around them. Census figures put 56.6% of homes here at 1939 or earlier, so knob-and-tube or cloth-covered wire can still be live behind the plaster, feeding ungrounded outlets and a fuse box or a small early panel. The apartment buildings put up since 2010 are another story and usually check out fine. We trace the system, note each problem in writing and give you a price before any repair.',
+    'Most electrical inspections we do in Mount Auburn are in 19th-century houses and the two-families and small apartment buildings around them. Census figures put 56.6% of homes here at 1939 or earlier, so knob-and-tube or cloth-covered wire can still be live behind the plaster, feeding ungrounded outlets and a fuse box or a small early panel. The apartment buildings put up since 2010 are another story and usually check out fine, so most of our time goes into the older stock. Whatever the age of the building, we trace the system from the panel out, note each problem in writing and give you a price before any repair.',
   commonIntro:
     'Mount Auburn houses have often been wired and rewired a piece at a time over a century. What we turn up most:',
   localFaqs: [
@@ -31,12 +31,12 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Auburn?',
-        body: 'The answer comes from the walls, not the deed. A Mount Auburn house built in 1938 may have been rewired in stages, and what’s left could need only a few fixes: a loose neutral, a breaker that runs warm, GFCI outlets at the kitchen and bath. When the panel is undersized or failing, we replace the panel. When knob-and-tube or cloth wire still carries most rooms, we quote a full rewire beside the smaller fixes and let you weigh them. Hiring us for any of it is optional. If a job needs a permit, we pull the permit and arrange the inspection.',
+        body: 'The answer comes from the walls, not the deed. A house in Mount Auburn built in 1938 may have been rewired in stages, and what’s left could need only a few fixes: a loose neutral, a breaker that runs warm, GFCI outlets at the kitchen and bath. Bigger problems get bigger answers. When the panel is undersized or failing, we replace the panel, and when knob-and-tube or cloth wire still carries most rooms, we quote a full rewire beside the smaller fixes and let you weigh them. Hiring us for any of it is optional. If a job needs a permit, we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Mount Auburn Owners and Landlords Call Us',
     whyParagraph:
-      'With 66.9% of Mount Auburn homes rented, many reports go to landlords, buyers and lenders. Every electrician we send holds a license and insurance and has passed a background check and drug test. Prices are flat and agreed first.',
+      'With 66.9% of Mount Auburn homes rented, many of our reports go to landlords, buyers and lenders, and each of them wants to know who did the checking. Every electrician we send holds a license and insurance and has passed a background check and drug test, and prices are flat and agreed first.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Mount Auburn?',

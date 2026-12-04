@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'In Park Hills, a backed-up basement usually points to the lateral under an older house. Park Hills was developed from 1926 beside Devou Park, and Census figures show about six homes in ten built before 1960, an age when clay and cast-iron laterals were common and roots find their joints. One home in five is from this century, where grease is likelier. Three in ten homes are in buildings of five or more units sharing a line. You approve a written price after the camera, before work.',
+    'In Park Hills, a backed-up basement usually points to the lateral under an older house. Park Hills was developed from 1926 beside Devou Park, and Census figures show about six homes in ten built before 1960, an age when clay and cast-iron laterals were common and roots find their joints. One home in five is from this century, and in those the cause is likelier to be grease. Three in ten homes are in buildings of five or more units, where several households share a line. Whatever the camera finds, you approve a written price before work.',
   emergencyParagraph:
-    'That water rising through the floor drain is sewage, and bacteria come with it, so youngsters and animals head upstairs. Flushing, showers and the dishwasher all wait. Should the level keep inching higher, shut the main valve, provided you can reach it safely. In Park Hills, a plumber is usually at the door the same day, weekends included.',
+    'That water rising through the floor drain is sewage, and bacteria come with it, so youngsters and animals head upstairs while flushing, showers and the dishwasher all wait, since whatever goes down the drains can come back up there. Should the level keep inching higher, shut the main valve, provided you can reach it safely. In Park Hills, a plumber is usually at the door the same day, weekends included.',
   commonIntro:
     'Every drain in the house feeds one line, so sewer trouble spreads to more than one fixture in Park Hills. These four signs come first.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Park Hills',
-        body: 'In Park Hills, roots come first. Six in ten houses went up before 1960, and under them a clay or cast-iron lateral often runs in short pieces whose seams a feeder root can split. Houses from this century tend to choke on grease instead, a ring that thickens slowly until one busy evening closes it. Ground that settles can leave a belly where solids park. Pipe that old can also crack or fold in, and a cable can’t reopen a fold. Sometimes the plug is past your lot in the public sewer. Different causes need different fixes, so the camera looks first.',
+        body: 'In Park Hills, roots come first. Six in ten houses went up before 1960, and under them a clay or cast-iron lateral often runs in short pieces whose seams a feeder root can split. Houses from this century tend to choke on grease instead, a ring that thickens slowly until one busy evening closes it. Ground that settles can leave a belly where solids park, and pipe that old can also crack or fold in, which no cable can reopen. Sometimes the plug isn’t on your lot at all but past it in the public sewer. Because each of these causes needs a different fix, the camera looks first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Park Hills',
@@ -46,7 +46,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is backing up in my basement in Park Hills. What should I do?',
-        a: 'Water use stops everywhere in the house, and anyone small or four-legged leaves the basement. Close the main valve if the level keeps inching up and you can get there without stepping through it. Then ring us. Porous things the sewage soaked, carpet and drywall and subfloor alike, get cut away rather than washed.',
+        a: 'Stop water use everywhere in the house, and get anyone small or four-legged out of the basement. Close the main valve if the level keeps inching up and you can get there without stepping through it, then ring us. Once the line is open, porous things the sewage soaked, carpet and drywall and subfloor alike, get cut away rather than washed.',
       },
       {
         q: 'How much does sewer backup repair cost in Park Hills?',

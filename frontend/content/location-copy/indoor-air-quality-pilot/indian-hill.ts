@@ -8,7 +8,7 @@ export const indianHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can one dehumidifier handle a big basement in Indian Hill?',
-      a: 'Often, if the ducts reach all of it. A dehumidifier mounted on the system dries whatever area the ductwork serves. Where a workshop or guest wing sits on a separate system or has no ducts, we point it out on site and price that part on its own. Leaks get fixed first.',
+      a: 'Often, if the ducts reach all of it. A dehumidifier mounted on the system dries whatever area the ductwork serves. Where a workshop or guest wing sits on a separate system or has no ducts, we point it out on site and price that part on its own. Any leaks letting water into the basement get fixed first, so the dehumidifier isn’t fighting them.',
     },
     {
       q: 'Is ventilation worth adding to a newer house in Indian Hill?',
@@ -31,16 +31,16 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment makes sense for a family member with asthma or allergies, a lower level that smells of mildew, skin and throats dried out by winter heat, stale air in a newer sealed house, pets, or dust that’s back on the shelves in two days. It makes no sense for a clogged filter; replace it and see. A single stuffy guest room may only need a plug-in unit. Mold from a slow leak waits until the leak is repaired. Gas odor and carbon monoxide alarms are emergencies, handled above. Owners can change filters, run range hoods and bath fans, and keep returns clear.',
+        body: 'Equipment makes sense for a family member with asthma or allergies, a lower level that smells of mildew, skin and throats dried out by winter heat, stale air in a newer sealed house, pets, or dust that’s back on the shelves in two days. It makes no sense for a clogged filter; replace it and see. In the same spirit, a single stuffy guest room may only need a plug-in unit, and mold from a slow leak waits until the leak is repaired, because the air won’t stay clean while the source stays wet. Gas odor and carbon monoxide alarms are emergencies, handled above. Between visits, owners can change filters, run range hoods and bath fans, and keep returns clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Indian Hill',
-        body: 'Summer here is humid and the heating season dry, and a large house shows both, often unevenly from floor to floor. A dehumidifier on the system keeps the lower level from smelling of mildew in muggy months. A humidifier on the furnace eases winter dryness. A whole-home purifier or media filter cleans what every duct delivers, catching germs and pet dander rather than moving them from room to room.',
+        body: 'Summer here is humid and the heating season dry, and a large house shows both, often unevenly from floor to floor, so the answer usually comes in parts. A dehumidifier on the system keeps the lower level from smelling of mildew in muggy months, while a humidifier on the furnace eases the dryness once winter heating starts. Working in every season, a whole-home purifier or media filter cleans what every duct delivers, catching germs and pet dander rather than moving them from room to room.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Houses here range from pre-war to brand new, and we measure each one rather than guessing. Our technicians are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'Houses here range from pre-war to brand new, so we measure each one rather than guessing what its air needs. The technicians doing that testing are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What do purifiers and humidifiers run for a house in Indian Hill?',

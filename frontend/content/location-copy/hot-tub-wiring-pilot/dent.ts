@@ -52,7 +52,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'Will a newer panel in Dent need upgrading for a spa?',
-        a: 'Often it won’t, though some will. When there’s no opening or not enough headroom for a spa circuit, that comes first. We open the panel, explain the paths, and put any upgrade on the quote ahead of time.',
+        a: 'Often it won’t, though some will. When there’s no opening or not enough headroom for a spa circuit, that upgrade comes first, before the spa line can be run. We open the panel, explain the paths, and put any upgrade on the quote ahead of time.',
       },
     ],
   },

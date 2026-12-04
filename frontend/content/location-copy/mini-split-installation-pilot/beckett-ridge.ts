@@ -35,7 +35,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Beckett Ridge',
-        body: 'Most jobs around here involve one or two wall units. A lone wall unit plus its own condenser handles a bonus room; multi-zone lets two or more wall units share one condenser. Each room’s load is calculated separately from its July heat gain, since an oversized unit shuts off early and leaves things humid. Wall units mount near the ceiling, the condenser sits on a level pad beside the existing central unit when clearance allows, and copper lines run through one modest opening behind trim. Every system gets a dedicated breaker.',
+        body: 'Most jobs around here involve one or two wall units. A lone wall unit plus its own condenser handles a bonus room, while multi-zone lets two or more wall units share one condenser. Each room’s load is calculated separately from its July heat gain, since an oversized unit shuts off early and leaves things humid. Once sizing is settled, wall units mount near the ceiling, the condenser sits on a level pad beside the existing central unit when clearance allows, and copper lines run through one modest opening behind trim, with every system on a dedicated breaker.',
       },
       {
         title: 'Financing a Mini-Split in Beckett Ridge',

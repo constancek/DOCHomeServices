@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, Census figures show 57.7% of homes went up before 1960 and 27.4% before 1940. That puts most furnaces in basements reached by steep stairs, many still flued into brick chimneys, feeding ductwork first run for an older furnace. The city runs its own gas utility, and 61% of homes heat with gas. Close to half the households rent (45.7%), which makes the owner the one who signs off. Your price is settled before we start, and a repair gets recommended when it’s the honest answer.',
+    'In Hamilton, Census figures show 57.7% of homes went up before 1960 and 27.4% before 1940. That puts most furnaces in basements reached by steep stairs, many still flued into brick chimneys, feeding ductwork first run for an older furnace. Fuel is less of a puzzle, since the city runs its own gas utility and 61% of homes heat with gas. Close to half the households rent (45.7%), which makes the owner the one who signs off on a replacement. In every case your price is settled before we start, and a repair gets recommended when it’s the honest answer.',
   emergencyParagraph:
-    'Hamilton’s January lows near 23F (NOAA) make a dead furnace risky for newborns, grandparents and the chronically ill. If you smell gas, get out without touching switches or relighting anything, then phone the gas company. When the carbon monoxide alarm sounds, nobody stays inside. We usually install a new one that same day, weekends included, if it’s on our shelves.',
+    'In Hamilton, January lows near 23F (NOAA) make a dead furnace risky for newborns, grandparents and the chronically ill. Some failures carry a bigger danger than the cold. If you smell gas, get out without touching switches or relighting anything, then phone the gas company, and when the carbon monoxide alarm sounds, nobody stays inside. If the replacement furnace is on our shelves, we usually install it that same day, weekends included.',
   commonIntro:
     'From German Village and Dayton Lane to the postwar streets and apartments across Hamilton, these signs usually mean replacement:',
   localFaqs: [

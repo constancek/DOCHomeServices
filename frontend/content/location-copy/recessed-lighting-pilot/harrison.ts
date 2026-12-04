@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Because Harrison is mostly newer construction, recessed lighting tends to go in more cleanly here than in older towns. Census figures place the median home at 1992, and a big slice of the housing has gone up since 2000. Such houses usually come with drywall ceilings, open kitchens and an attic above the top floor, which leaves two main questions, the insulation up there and spare capacity on the circuit. The handful of older houses play by different rules. Layout and flat price get settled before any cutting.',
+    'Because Harrison is mostly newer construction, recessed lighting tends to go in more cleanly here than in older towns. Census figures place the median home at 1992, and a big slice of the housing has gone up since 2000. Such houses usually come with drywall ceilings, open kitchens and an attic above the top floor, which leaves two main questions, the insulation up there and spare capacity on the circuit. The handful of older houses play by different rules, with their own ceilings and wiring to work around. In either kind, layout and flat price get settled before any cutting.',
   commonIntro:
     'In Harrison, most of our calls come from houses built within the last few decades. These upgrades get requested most.',
   localFaqs: [
@@ -31,24 +31,24 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Harrison',
-        body: 'Across an open floor plan, a single builder fixture can’t cover kitchen, dining and living space together, so some zone always feels dim. Downlights only fix that with deliberate spacing. Gaps set too wide leave dark stretches, and lights packed close make the space glare. We land brightness on the island, the counters, the sofa and the paths linking them. Our process starts at the room and ceiling, moves through choosing each location and housing, then wiring, mounting and testing. Afterward we suggest a fixture count that keeps everything balanced.',
+        body: 'Across an open floor plan, a single builder fixture can’t cover kitchen, dining and living space together, so some zone always feels dim. Downlights fix that only when they are spaced deliberately, because gaps set too wide leave dark stretches and lights packed close make the space glare. Our aim is to land brightness on the island, the counters, the sofa and the paths linking them. To get there, our process starts at the room and ceiling, moves through choosing each location and housing, then wiring, mounting and testing, and afterward we suggest a fixture count that keeps everything balanced.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Harrison',
-        body: 'Newer houses here generally have an insulated attic, so any housing beneath it requires approval for contact with that insulation. Ceilings under a second story, or between units in an apartment or townhome building, could be fire-rated and need planning before they are cut. Added downlights usually mean a dedicated circuit or a load check at minimum. We keep existing wiring protected. Unfinished basements with bare joists wire up quickly, whereas finished drywall calls for careful access. Electrical permits in Harrison run through Inspection Bureau, Inc. (IBI), and we pull ours.',
+        body: 'Newer houses here generally have an insulated attic, so any housing beneath it requires approval for contact with that insulation. Ceilings under a second story, or between units in an apartment or townhome building, could be fire-rated and need planning before they are cut. Adding downlights also adds load, which usually means a dedicated circuit or a load check at minimum, and we keep the existing wiring protected while we work. How quickly the wiring goes depends on the ceiling: unfinished basements with bare joists wire up quickly, whereas finished drywall calls for careful access. Electrical permits in Harrison run through Inspection Bureau, Inc. (IBI), and we pull ours.',
       },
       {
         title: 'LED Recessed Lighting by Room in Harrison',
-        body: 'LED downlights fit the generous rooms in newer houses. Over an island they light the whole work surface evenly. A finished basement or media room keeps a clean ceiling. Primary bathrooms take damp-rated lights above the shower, and a fireplace wall or cabinets can carry accent light. Such fixtures keep shining for many years and consume less electricity than older bulbs.',
+        body: 'LED downlights fit the generous rooms in newer houses. Over an island they light the whole work surface evenly, and in a finished basement or media room they keep the ceiling clean. Primary bathrooms take damp-rated lights above the shower, while a fireplace wall or cabinets can carry accent light. In each of those spots, the fixtures keep shining for many years and consume less electricity than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Recessed Lighting',
     whyParagraph:
-      'Attic insulation, framing and the circuit all get checked before we cut. Licensed electricians space lights for even coverage across open rooms, wire them to code and agree the price up front.',
+      'Attic insulation, framing and the circuit all get checked before we cut, so the layout works with what sits above the ceiling. Our licensed electricians then space lights for even coverage across open rooms, wire them to code and agree the price up front.',
     sharedFaqs: [
       {
         q: 'What does adding recessed lighting cost for a house in Harrison?',
-        a: 'Once the layout is planned, a flat price follows. Fixture count, attic and ceiling access, and wiring set it. A basement with open joists comes in lower than a finished great room ceiling. Nothing starts before you approve, and qualifying homeowners may finance the work.',
+        a: 'Once the layout is planned, a flat price follows, set by the fixture count, attic and ceiling access, and the wiring. Access is the big swing, so a basement with open joists comes in lower than a finished great room ceiling. Nothing starts before you approve, and qualifying homeowners may finance the work.',
       },
       {
         q: 'Can a recessed light be put above a shower in Harrison?',

@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'Close to half the homes in Dayton date from before 1940, so an urgent plumbing call here often starts with pipe that has carried water for generations and finally quits. Census figures also count apartment buildings and houses added since 2000, with about four in ten homes rented, so calls split between owners of old houses and tenants in newer blocks. Renters should tell the landlord first. Either way, our first job is stopping the water, and the price is settled before any repair.',
   emergencyParagraph:
-    'A line that splits over a finished room, or waste rising into a tub where toddlers splash, spreads ruin with every hour. Pipe in cold outer walls of old riverside houses bursts below freezing. If you smell gas, step outside and phone the gas company or 911 from the street. Most homes here see us that day, Sundays included.',
+    'A line that splits over a finished room, or waste rising into a tub where toddlers splash, spreads ruin with every hour it’s left. Cold is the usual trigger in old riverside houses, where pipe in the outer walls bursts below freezing. If you smell gas, step outside and phone the gas company or 911 from the street. Most homes here see us that day, Sundays included.',
   commonIntro:
     'Houses from before 1940 and apartments built since 2000 make for a mixed list in Dayton, and four emergencies lead it:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Dayton',
-        body: 'In most older houses in Dayton, the main valve sits low on the wall facing the street, where the service line comes in, and in apartments it may be in a room only the manager can open. Turn it all the way. Nobody uses the toilets or sinks, belongings come up off the floor and children and pets stay away from sewage. Renters, call your landlord. We’ll coach you through the rest by phone.',
+        body: 'In most older houses in Dayton, the main valve sits low on the wall facing the street, where the service line comes in, and in apartments it may be in a room only the manager can open. Once you reach it, turn it all the way. After that, nobody uses the toilets or sinks, belongings come up off the floor, and children and pets stay away from any sewage. Renters should call the landlord as well. We’ll coach you through the rest by phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Dayton Call Us for Emergency Plumbing',

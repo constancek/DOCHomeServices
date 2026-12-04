@@ -4,7 +4,7 @@ export const bellevue: LocationServiceCopy = {
   localParagraph:
     'Bellevue has some of the oldest housing on our map, with a median build of 1938 and close to two in three homes dating from before 1940, Census figures show. Age changes what a storm does. Plenty of these houses still feed power through a pipe that pokes up through the roof, with the first entrance conductors and a panel from decades back, so one heavy limb can wreck more than anyone sees from Fairfield Avenue. Each break gets photographed, and you okay a written figure ahead of the repair.',
   emergencyParagraph:
-    'Storm-dark rooms in Bellevue mean a cold or stuffy house and a basement pit that the sump can’t empty, often mid-downpour. Someone seeing a wire on the pavement should phone 911 and Duke Energy Kentucky ahead of us. Our board fills early the next day, though most homes still see an electrician that day, Saturdays and Sundays too.',
+    'Storm-dark rooms in Bellevue mean a cold or stuffy house and a basement pit that the sump can’t empty, often mid-downpour. If anyone sees a wire on the pavement, phone 911 and Duke Energy Kentucky first, and us after that. Our board fills early the next day, though most homes still see an electrician that day, Saturdays and Sundays too.',
   commonIntro:
     'Among the brick and frame houses and the small flats of Bellevue, storm calls usually trace back to one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Bellevue',
-        body: 'Consider a wire lying in the street or yard to be carrying current and keep a good distance with kids and dogs indoors. Branches resting on a line belong to the crews, and your first two calls go to 911 and Duke, ahead of any electrician. A generator lives out on the patio, far from open windows, with cords run from it to the fridge and a lamp. Hooking it to a socket or the panel without a transfer switch can electrocute the lineworker up the pole. A main that trips twice stays off. Ring us about the meter while the yard is still a mess.',
+        body: 'Consider any wire lying in the street or yard to be carrying current, and keep a good distance with kids and dogs indoors. Branches resting on a line belong to the utility crews, so your first two calls go to 911 and Duke, ahead of any electrician. While the power is out, a generator lives out on the patio, far from open windows, with cords run from it to the fridge and a lamp. Hooking it to a socket or the panel without a transfer switch can feed power back up the line and electrocute the lineworker on the pole. Once power returns, a main that trips twice stays off. Ring us about the meter while the yard is still a mess, rather than waiting for the cleanup to finish.',
       },
       {
         title: 'Surge Damage After a Storm in Bellevue',
-        body: 'Sometimes the storm’s real cost sits indoors. Lightning close to the service drives a jolt into anything with a cord, killing furnace circuit boards, ranges, TVs and any heat pump inverter. A protector mounted on the panel guards the whole house for less than any other protection we fit, and rebuilding the service after a storm is the natural moment to put one on.',
+        body: 'Sometimes the storm’s real cost sits indoors. Lightning close to the service drives a jolt into anything with a cord, killing furnace circuit boards, ranges, TVs and any heat pump inverter. Guarding against that is cheaper than it sounds: a protector mounted on the panel covers the whole house for less than any other protection we fit, and rebuilding the service after a storm is the natural moment to put one on.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Call Us After a Storm',
@@ -46,7 +46,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my house in Bellevue have no power while the street is lit?',
-        a: 'Duke gets its lines and meter going again, but its crews won’t energise a ripped enclosure, a kinked riser or a split weatherhead on your house. A licensed electrician rebuilds those, an inspector approves them, and only then does the meter go back in. Tenants should tell the landlord, who arranges it.',
+        a: 'The street is back on because Duke has restored its own lines and meter, but its crews won’t energize a ripped enclosure, a kinked riser or a split weatherhead on your house. A licensed electrician rebuilds those parts, an inspector approves them, and only then does the meter go back in. Tenants should tell the landlord, who arranges it.',
       },
       {
         q: 'What does an adjuster look for after storm damage in Bellevue?',

@@ -27,7 +27,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, the panel’s condition varies from one street to the next, and it decides the scope of the job. Riverside houses from before 1940 often have no open position and very little margin. We read the rating, compare it with the service entering the house, add the spa’s heater and pumps to the existing load, select the breaker the maker specifies, and look for space. Where the panel falls short, Electrical Panel Replacement is quoted beside the spa circuit and the choices are explained up front. Houses higher up the hill usually need less.',
+        body: 'In Columbia-Tusculum, the panel’s condition varies from one street to the next, and it decides the scope of the job. Riverside houses from before 1940 often have no open position and very little margin, while houses higher up the hill usually need less. We read the rating, compare it with the service entering the house, add the spa’s heater and pumps to the existing load, select the breaker the maker specifies, and look for space. Where the panel falls short, Electrical Panel Replacement is quoted beside the spa circuit and the choices are explained up front.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Columbia-Tusculum',
@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Columbia-Tusculum',
-        body: 'Lots run from flat ground by Delta Avenue to stepped hillside yards in Columbia-Tusculum, so the conduit path varies a great deal. We use sealed, outdoor-rated conduit and fittings, put the disconnect where it faces the tub but can’t be reached from the water, and bond the nearby metal. Where the tub or shutoff would show from the street, we check with the city first. Spa equipment soaked by floodwater stays off until checked.',
+        body: 'Lots run from flat ground by Delta Avenue to stepped hillside yards in Columbia-Tusculum, so the conduit path varies a great deal. We use sealed, outdoor-rated conduit and fittings, put the disconnect where it faces the tub but can’t be reached from the water, and bond the nearby metal. Where the tub or shutoff would show from the street, we check with the city first. If floodwater ever soaks the spa equipment, it stays off until it has been checked.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Hot Tub Wiring',

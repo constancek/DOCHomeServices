@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was laid out around a railroad station, and its pre-war houses now stand beside postwar homes, doubles and apartment buildings. Census figures put the median home at 1949, and 1,562 of 2,426 occupied homes are rented. So the work here is for owners of houses and doubles, and for landlords relighting units and shared corridors. Older rooms often have plaster ceilings, one center fixture each and boxes that were never grounded. We take the fixture down, show you what sits behind it and name a price before anything changes.',
+    'Hartwell was laid out around a railroad station, and its pre-war houses now stand beside postwar homes, doubles and apartment buildings. Census figures put the median home at 1949, and 1,562 of 2,426 occupied homes are rented, which means much of our work here is for owners of houses and doubles and for landlords relighting units and shared corridors. Older rooms often have plaster ceilings, one center fixture each and boxes that were never grounded. We take the fixture down, show you what sits behind it and name a price before anything changes.',
   commonIntro:
     'On the city’s northern edge, owners, tenants and building managers mostly reach us about these four.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Hartwell',
-        body: 'Houses near the old station were lit one bulb per room, and that seldom fits how people live in them now. We plan the rooms together. In a kitchen, recessed housings or LED tape under the upper cabinets bring brightness right down onto the cutting board. A living room gets light at more than one height, a drum shade for general light plus sconces aimed at a bookcase. Bathrooms get a vanity light that keeps shadows off a face, bedrooms get fixtures fitting their use, and a basement gets light reaching its far wall. If one light stops, swap the bulb and check its switch and breaker.',
+        body: 'Houses near the old station were lit one bulb per room, and that seldom fits how people live in them now, so we plan the rooms together, one use at a time. In a kitchen, recessed housings or LED tape under the upper cabinets bring brightness right down onto the cutting board. A living room gets light at more than one height, a drum shade for general light plus sconces aimed at a bookcase. Bathrooms get a vanity light that keeps shadows off a face, bedrooms get fixtures fitting their use, and a basement gets light reaching its far wall. Once the new lights are in, a dark fixture is usually a simple fix: swap the bulb, then check its switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Hartwell',
-        body: 'A lot of Hartwell’s pre-war and postwar ceilings hide boxes nobody ever bonded to ground, and certain fixtures can’t be fastened to those safely. The switch boxes below them tend to carry a hot and a switch leg but no neutral conductor, so most smart switches won’t wake up. Each gets repaired, ideally before you buy fixtures. We watch how a room is used, map the cable, install and test. A new circuit is explained, with its cost, ahead of any work, and all of it meets current electrical code. Inspection Bureau, Inc. reviews electrical permits for the city, and we pull the permit where needed.',
+        body: 'A lot of Hartwell’s pre-war and postwar ceilings hide boxes nobody ever bonded to ground, and certain fixtures can’t be fastened to those safely. The switch boxes below them tend to carry a hot and a switch leg but no neutral conductor, so most smart switches won’t wake up. We repair both, ideally before you buy fixtures, so what you pick will mount and work. The job itself runs in order: we watch how a room is used, map the cable, install and test. A new circuit is explained, with its cost, ahead of any work, and all of it meets current electrical code. Inspection Bureau, Inc. reviews electrical permits for the city, and we pull the permit where needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Hartwell',
-        body: 'Lots of older houses and flats in the neighborhood still carry fixtures sized for incandescent bulbs. Change those to LED and the circuit pulls less electricity, with lamps that keep going far past the old ones, which matters for stair and corridor lights burning for hours in a shared building and a kitchen busy all evening. Landlords make fewer bulb runs between tenants. We fit each fixture to its room.',
+        body: 'Lots of older houses and flats in the neighborhood still carry fixtures sized for incandescent bulbs. Change those to LED and the circuit pulls less electricity, with lamps that keep going far past the old ones, which matters for stair and corridor lights burning for hours in a shared building and a kitchen busy all evening. Landlords make fewer bulb runs between tenants, and because the swap is a chance to rethink each fixture, we fit every one to the room it lights.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Indoor Lighting',

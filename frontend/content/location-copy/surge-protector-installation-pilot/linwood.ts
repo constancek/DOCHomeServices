@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'About four in five houses in Linwood were already standing in 1940, and two-families account for a big slice of the housing, Census figures show. Houses that old often have an undersized or full panel, and a two-family may carry a separate one for each side, so nobody can say where a protector belongs until an electrician looks. Gas furnaces and newer air conditioners still rely on circuit boards. We begin at the panel, say so when strips will do, and set the price before work.',
+    'About four in five houses in Linwood were already standing in 1940, and two-families account for a big slice of the housing, Census figures show. Houses that old often have an undersized or full panel, and a two-family may carry a separate one for each side, so nobody can say where a protector belongs until an electrician looks. Old houses still hold equipment worth guarding, since gas furnaces and newer air conditioners rely on circuit boards. We begin at the panel, say so when strips will do, and set the price before work.',
   commonIntro:
     'In Linwood, owners of prewar houses and two-families usually raise one of these first.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Linwood',
-        body: 'Even in the oldest houses in Linwood, the equipment is decades younger than the plaster. Think of a gas furnace and its control board, central air retrofitted years later, and a refrigerator or range that is really a small computer. All of it hangs off one panel, and a protector there shields the lot by shedding excess voltage to ground before it can spread. Most surges are minor jolts from the grid and from big appliances cycling, and repeated hits quietly age electronics. Catching them keeps that equipment running longer, lowers the chance of a spike-related fire, and makes storm nights easier to sleep through.',
+        body: 'Even in the oldest houses in Linwood, the equipment is decades younger than the plaster: a gas furnace and its control board, central air retrofitted years later, and a refrigerator or range that is really a small computer. All of it hangs off one panel, and a protector there shields the lot by shedding excess voltage to ground before it can spread. Storms are only part of the story, because most surges are minor jolts from the grid and from big appliances cycling, and repeated hits quietly age electronics. Catching them keeps that equipment running longer, lowers the chance of a spike-related fire, and makes storm nights easier to sleep through.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Linwood',
-        body: 'Plenty of people in Linwood can go without a panel unit. A tenant, or anyone whose valuables are one TV and one laptop, does fine with good strips. Protection at the service makes sense in a house or double where the heating, the cooling, the kitchen and a home network all depend on electronics, with strips kept behind the delicate pieces regardless. In houses this age, flicker and nuisance tripping are often a wiring or panel problem instead of surges, and we check that before quoting. A strip that absorbed a big surge may be useless now.',
+        body: 'Plenty of people in Linwood can go without a panel unit. A tenant, or anyone whose valuables are one TV and one laptop, does fine with good strips. Protection at the service makes sense in a house or double where the heating, the cooling, the kitchen and a home network all depend on electronics, with strips kept behind the delicate pieces regardless. Strips have a limit too, because a strip that absorbed a big surge may be useless now. And in houses this age, flicker and nuisance tripping are often a wiring or panel problem instead of surges, so we check that before quoting.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Linwood',
-        body: 'A small prewar panel may have no proper slot for a protector. When it’s crowded or failing, replacing the panel is the first step, and that choice stays with you. Installation follows code and the maker’s instructions. Inspection Bureau, Inc. (IBI) reviews electrical permits and inspects the work in Linwood, so we file with them and meet the inspector on site when we’re done.',
+        body: 'A small prewar panel may have no proper slot for a protector. When it’s crowded or failing, replacing the panel comes first, though that choice stays with you. Once there’s a place for it, installation follows code and the maker’s instructions. In Linwood, Inspection Bureau, Inc. (IBI) reviews electrical permits and inspects the work, so we file with them and meet the inspector on site when we’re done.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Surge Protection',

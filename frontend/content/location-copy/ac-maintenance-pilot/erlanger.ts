@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Erlanger',
-        body: 'The filter gets checked first and swapped if it’s caked. At the condenser, we spray the coil from inside out and rake away whatever drifted against its base. In the basement, where the coil often rides on an older furnace, we inspect it and flush the condensate line. Gauges measure the refrigerant, and a short charge points to a leak, quoted as a separate repair rather than a top-off. Then the capacitor, contactor and wiring get metered, blower and airflow checked, the thermostat tried, and the AC runs cold through a whole cycle. Any part needs your nod.',
+        body: 'The filter gets checked first and swapped if it’s caked. At the condenser, we spray the coil from inside out and rake away whatever drifted against its base. In the basement, where the coil often rides on an older furnace, we inspect it and flush the condensate line. Gauges measure the refrigerant, and a short charge points to a leak, quoted as a separate repair rather than a top-off. Then the capacitor, contactor and wiring get metered, blower and airflow checked, the thermostat tried, and the AC runs cold through a whole cycle. If a part turns up worn along the way, it waits for your nod before we replace it.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Erlanger',
-        body: 'Gas heats 56.4% of homes in Erlanger and electricity 39.3%, though the electric figure folds heat pumps together with electric furnaces and baseboard. A central air unit beside a gas furnace needs one service in spring, before summer arrives. A heat pump does the heating as well, so it gets two visits, and the fall one covers the reversing valve and defrost controls.',
+        body: 'Gas heats 56.4% of homes in Erlanger and electricity 39.3%, though the electric figure folds heat pumps together with electric furnaces and baseboard. The split matters for maintenance because it decides how much of the year the outdoor unit works. A central air unit beside a gas furnace only cools, so it needs one service in spring, before summer arrives. A heat pump does the heating as well, so it gets two visits, and the fall one covers the reversing valve and defrost controls.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Book AC Maintenance With Us',
     whyParagraph:
-      'Much of what we service here is mid-century houses with add-on coils, plus apartment buildings. Each technician is licensed and insured, every employee clears a background check and drug test, and the flat price comes first.',
+      'Much of what we service here is mid-century houses with add-on coils, plus apartment buildings, and both get the same standards. Each technician is licensed and insured, every employee clears a background check and drug test, and the flat price comes first, before any work.',
     sharedFaqs: [
       {
         q: 'How much does an AC tune-up cost in Erlanger?',
@@ -52,7 +52,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'What can I do myself to keep my AC running well?',
-        a: 'Fit a new filter once the old one turns grey, clear leaves and grass clippings off the condenser, keep rugs and chairs away from registers, and swap the thermostat batteries. The cabinet panels, the copper refrigerant lines and the soft aluminum fins are for a technician to handle.',
+        a: 'Fit a new filter once the old one turns gray, clear leaves and grass clippings off the condenser, keep rugs and chairs away from registers, and swap the thermostat batteries. The cabinet panels, the copper refrigerant lines and the soft aluminum fins are for a technician to handle.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was planned as a garden village in the 1920s, and Census figures show a median house year of 1945. Well over half the homes stood before 1950, so the breaker box we open is often an old one that’s been patched more than once. A soaking tub draws hard on a 240-volt GFCI breaker, and an aged box may have nowhere to seat it. That question is answered first. We read your spa’s install manual, compare it with what the box can carry, and quote before a wire moves.',
+    'Mariemont was planned as a garden village in the 1920s, and Census figures show a median house year of 1945. Well over half the homes stood before 1950, so the breaker box we open is often an old one that’s been patched more than once. A soaking tub draws hard on a 240-volt GFCI breaker, and an aged box may have nowhere to seat it, which is why that question gets answered before anything else. We read your spa’s install manual, compare it with what the box can carry, and quote before a wire moves.',
   commonIntro:
     'For owners in Mariemont, spa calls tend to start in one of four places.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const mariemont: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'For our licensed electricians in Mariemont, soaking water beside an electrical draw makes every tub a safety job. They start at the breaker box, then wire GFCI protection, the disconnect and bonding to code for an agreed figure.',
+      'For our licensed electricians in Mariemont, soaking water beside an electrical draw makes every tub a safety job, so they start at the breaker box to confirm it can carry the spa. Then they wire GFCI protection, the disconnect and bonding to code for an agreed figure.',
     sharedFaqs: [
       {
         q: 'How do you arrive at a price for spa wiring in Mariemont?',

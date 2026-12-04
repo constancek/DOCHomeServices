@@ -33,11 +33,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Cherry Grove',
-        body: 'Weather, not age, starts most mast jobs in Cherry Grove. A limb dropping onto the overhead wires yanks at the pipe bolted to your roof, while the pole, set deep and stout, barely moves. Months of gusts do the same work slowly. Once the pipe tilts far enough to crack the roof boot or work the wire clamp free, rain finds a path inside and the power company won’t restore service. Storm damage on the homeowner’s side is taken up with your insurer, not the utility. Once the weather clears, stand at the end of the driveway and sight up the pipe to see that it still runs plumb.',
+        body: 'Weather, not age, starts most mast jobs in Cherry Grove. A limb dropping onto the overhead wires yanks at the pipe bolted to your roof, while the pole, set deep and stout, barely moves. Months of gusts do the same work slowly. Once the pipe tilts far enough to crack the roof boot or work the wire clamp free, rain finds a path inside and the power company won’t restore service. Because the mast sits on the homeowner’s side, storm damage to it is taken up with your insurer, not the utility. After a big blow, once the weather clears, stand at the end of the driveway and sight up the pipe to see that it still runs plumb, since a lean caught early is easier to fix.',
       },
       {
         title: 'The Utility’s Side and Yours in Cherry Grove',
-        body: 'Duke Energy Ohio’s share ends at two items, its line from the pole and the meter. Each other piece at the entrance, from weatherhead and pipe to riser, cable and meter box, sits on the homeowner’s side. Duke cuts power, our electricians typically need a single working day, the inspector visits, and Duke reconnects only after a pass. Filing the permit at booking stops any of those steps from stalling.',
+        body: 'Duke Energy Ohio’s share ends at two items, its line from the pole and the meter. Each other piece at the entrance, from weatherhead and pipe to riser, cable and meter box, sits on the homeowner’s side, so the repair runs through us and an inspector rather than the utility alone. Duke cuts power first, our electricians typically need a single working day, the inspector visits, and Duke reconnects only after a pass. Filing the permit at booking stops any of those steps from stalling.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Mast Repair',
@@ -50,11 +50,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How long does mast work in Cherry Grove keep the power off?',
-        a: 'Plan on a single day for our wiring. The dark spell itself is set by the utility’s two trips, one to disconnect and one to reconnect, with the inspection wedged between, and nothing gets switched back on before the inspector’s approval. Asking for the inspection at booking is how we keep it brief.',
+        a: 'Plan on a single day for our wiring. The dark spell itself is set by the utility’s two trips, one to disconnect and one to reconnect, with the inspection wedged between, and nothing gets switched back on before the inspector’s approval. Since the inspection is the piece that can stretch it out, we ask for it at booking to keep it brief.',
       },
       {
         q: 'Why do storms damage so many service masts?',
-        a: 'Because the mast is the part that gives. A limb landing on the wires or wind working at them for weeks pulls on the pipe, not the pole. Storms are behind most of the mast work we do. For storm damage on your side, the conversation is with your homeowner’s insurer, not the utility.',
+        a: 'Because the mast is the part that gives. A limb landing on the wires or wind working at them for weeks pulls on the pipe, not the pole, and that is how storms end up behind most of the mast work we do. When the storm damage is on your side, the conversation is with your homeowner’s insurer, not the utility.',
       },
     ],
   },

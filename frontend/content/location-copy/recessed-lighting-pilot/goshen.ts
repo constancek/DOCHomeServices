@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Goshen',
-        body: 'When a room only feels usable with every lamp blazing, or you chop onions inside your own shadow, placement is the cure. Downlights spaced too generously leave bands of dusk across the floor, and ones packed shoulder to shoulder make the room look flat and overcooked. We aim brightness at the cutting board, the reading chair and the route between doorways. A visit moves from looking at the room and its framing to mapping each opening, selecting a housing, wiring, mounting and checking output. If an existing fixture misbehaves, first try a fresh bulb, then look at the wall switch and the breaker.',
+        body: 'When a room only feels usable with every lamp blazing, or you chop onions inside your own shadow, placement is the cure. Downlights spaced too generously leave bands of dusk across the floor, and ones packed shoulder to shoulder make the room look flat and overcooked. So we aim brightness at the cutting board, the reading chair and the route between doorways. A visit moves from looking at the room and its framing to mapping each opening, selecting a housing, wiring, mounting and checking output. If it’s an existing fixture that misbehaves rather than the layout, first try a fresh bulb, then look at the wall switch and the breaker.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Goshen',
@@ -48,7 +48,7 @@ export const goshen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price recessed lighting for a home in Goshen?',
-        a: 'A flat figure follows the layout we plan together. It rests on how many fixtures the room needs, how awkward the ceiling is to get into and what wiring must be added. Basements with open joists sit at the gentler end. Qualifying homeowners can use financing.',
+        a: 'A flat figure follows the layout we plan together. It rests on how many fixtures the room needs, how awkward the ceiling is to get into and what wiring must be added, which is why basements with open joists sit at the gentler end. Qualifying homeowners can use financing to spread it out.',
       },
       {
         q: 'Is a recessed light safe above a shower or in a damp basement in Goshen?',

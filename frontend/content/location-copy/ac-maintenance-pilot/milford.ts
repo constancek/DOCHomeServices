@@ -31,7 +31,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money if no one can show when the AC was last looked at, if you only just got the keys, if water has turned up near the indoor unit, if a rattle is new, or if the front and back rooms disagree. Keep the money if we serviced it this past year and it runs right. Cooling that has quit, or frost on the copper, is an AC Repair call. If we’ve already advised replacement, put the tune-up budget toward it. Your share between visits is a clean filter, plants trimmed off the condenser, open registers and new thermostat batteries. Once a year does it.',
+        body: 'A tune-up is worth the money if no one can show when the AC was last looked at, if you only just got the keys, if water has turned up near the indoor unit, if a rattle is new, or if the front and back rooms disagree. Each of those points to a system nobody has checked lately or one that has started to drift. If we serviced it this past year and it runs right, keep the money for now. Cooling that has quit, or frost on the copper, has gone past maintenance and is an AC Repair call. And if we’ve already advised replacement, the tune-up budget is better put toward the new system. Your share between visits is small: a clean filter, plants trimmed off the condenser, open registers and new thermostat batteries. With that handled at home, once a year from us does it.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Milford',
@@ -40,7 +40,7 @@ export const milford: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Book AC Maintenance With Us',
     whyParagraph:
-      'From basement air handlers in older houses to closet units in apartment blocks, we tune up both kinds of system in Milford. Licensed, insured technicians with background checks and drug tests, and a flat price you approve before work.',
+      'From basement air handlers in older houses to closet units in apartment blocks, we tune up both kinds of system in Milford. The technicians are licensed and insured, with background checks and drug tests behind them, and you approve a flat price before work begins.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for AC maintenance in Milford?',

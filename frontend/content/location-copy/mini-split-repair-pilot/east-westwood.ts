@@ -4,7 +4,7 @@ export const eastWestwood: LocationServiceCopy = {
   localParagraph:
     'In East Westwood, most ductless repair calls come from landlords. Census figures show 75.9% of homes here are rented, and about four in ten sit in buildings of five units or more. The median home was built in 1958, and a mini-split in one of those houses usually serves a room the original heating left short, with the outdoor unit hung on a wall bracket. Owners and managers hear what failed and what it costs before we start, and tenants get a working room back.',
   emergencyParagraph:
-    'On about 21 afternoons a year Cincinnati reaches 90F, the National Weather Service reports. An apartment with a dead mini-split is no place for a newborn, an elderly tenant or anyone on oxygen or with asthma. When a head is leaking into the unit below, flip its breaker off and tell the manager. Same-day visits cover most calls, weekends too.',
+    'Cincinnati hits 90F on about 21 afternoons a year by the National Weather Service count, and on those days an apartment whose mini-split has died is no place for a newborn, an elderly tenant or anyone on oxygen or with asthma. If a head is leaking into the unit below, flip its breaker off and let the manager know. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Apartment buildings and 1950s houses make up much of the work here. The faults below are the ones landlords and residents report most.',
   localFaqs: [
@@ -42,15 +42,15 @@ export const eastWestwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a mini-split repair cost in East Westwood?',
-        a: 'We can’t say before reading the code and finding the fault. A cleared drain is far cheaper than a compressor part, and an outdoor unit high on a bracket takes more setup than one on a pad. Owners get one flat price per repair to approve, weekend or not.',
+        a: 'We can’t give a number before reading the code and tracing the fault, since one symptom can lead back to a cheap part or a costly one. Clearing a drain costs far less than a compressor part, and an outdoor unit high on a bracket takes more setup than one on a pad. After the diagnosis, owners get one flat price per repair to approve, weekend or not.',
       },
       {
         q: 'Is it better to repair or replace an old mini-split in East Westwood?',
-        a: 'Check the install date on the outdoor label first. A unit with one bad part, a fan motor or a sensor, is usually worth fixing. A dead compressor, a coil leak or constant callbacks on the same apartment tip it toward replacing. We quote both.',
+        a: 'Start with the install date on the outdoor label, because the unit’s age shapes the answer. One bad part, such as a fan motor or a sensor, usually makes a repair worthwhile. A dead compressor, a coil leak or constant callbacks on the same apartment tip it toward replacing, and we quote both so the owner sees each figure.',
       },
       {
         q: 'Why would a mini-split leak water or blow warm air?',
-        a: 'Look at the drain. Condensate should leave through a small hose, and when slime blocks it the water spills from the head. A matted filter can freeze the coil, which drips as it melts. Lukewarm air may be a mode mistake or a starved filter, or a leak or dead part. Ice on the copper means switch off and call.',
+        a: 'Look at the drain first. Condensate is meant to leave through a small hose, and once slime blocks it the water spills out of the head. A matted filter is another culprit, since it can freeze the coil, which drips as the ice melts. Lukewarm air could be a wrong mode or a starved filter, or a leak or a dead part. If you see ice on the copper, switch the system off and call.',
       },
     ],
   },

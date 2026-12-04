@@ -12,7 +12,7 @@ export const newRichmond: LocationServiceCopy = {
     },
     {
       q: 'Can a rented house in New Richmond get a holiday display?',
-      a: 'It is, once the owner signs off, since our clips grip gutters, shingles and siding that belong to them. A short email or text from the landlord saying yes is enough for us. We’re glad to meet the owner on site, show the attachment points and bill whoever is paying.',
+      a: 'It can, once the owner signs off, since our clips grip gutters, shingles and siding that belong to them. A short email or text from the landlord saying yes is enough for us. If the owner wants to see how the display attaches, we’re glad to meet them on site, show the attachment points and bill whoever is paying.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in New Richmond',
-        body: 'Our crew climbs, so your family stays on the ground through the cold months. Around October 25 the first freeze normally arrives, per the National Weather Service, and once frost glazes shingles we won’t send anyone up, which is the reason early booking pays off. Openings disappear quickly once November starts. The sequence runs walkthrough and quote, then a drawn-up plan, then the hanging, with every clip seated tightly enough to ride out wind and sleet. A typical house in New Richmond takes us a single day.',
+        body: 'Our crew climbs, so your family stays on the ground through the cold months. That climbing runs on the weather, and the first freeze normally arrives around October 25, per the National Weather Service, and once frost glazes shingles we won’t send anyone up. Openings also disappear quickly once November starts, so early booking pays off. The sequence runs walkthrough and quote, then a drawn-up plan, then the hanging, with every clip seated tightly enough to ride out wind and sleet. A typical house in New Richmond takes us a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in New Richmond',
-        body: 'Gables, beds and saplings together can overwhelm one breaker, so we split them between circuits before the first plug goes in. Exterior runs connect through GFCI protection using weather-rated plugs and splices. When a section blacks out, push the reset on the GFCI, glance at the panel breaker, and pull any strand whose socket has cracked or whose plug feels warm. Mid-season fixes are ours, and January’s takedown is penciled in when you book.',
+        body: 'Gables, beds and saplings together can overwhelm one breaker, so we split them between circuits before the first plug goes in. Exterior runs connect through GFCI protection using weather-rated plugs and splices. When a section blacks out, push the reset on the GFCI, glance at the panel breaker, and pull any strand whose socket has cracked or whose plug feels warm. If that doesn’t bring it back, mid-season fixes are ours, and January’s takedown is penciled in when you book, so the display comes down without another call.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Holiday Lighting',
     whyParagraph:
-      'Every crew member is licensed and insured. The plan is drawn to your house, commercial-grade sets are clipped down hard, circuits get balanced ahead of time, the quote comes before any work, and removal day is fixed when you sign.',
+      'Every crew member is licensed and insured. The plan is drawn to your house, and the commercial-grade sets are clipped down hard on circuits we balance ahead of time. You get the quote before any work, and removal day is fixed when you sign.',
     sharedFaqs: [
       {
         q: 'What decides the price of a holiday display in New Richmond?',
@@ -48,7 +48,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'How soon should I reserve a holiday lighting date in New Richmond?',
-        a: 'Sooner is better. Dates thin out once November arrives, and an icy roof halts our climbing. Hanging usually wraps up within a single day at most homes. Your post-holiday removal goes on the schedule during that same booking call, so January takes care of itself.',
+        a: 'Sooner is better, because dates thin out once November arrives and an icy roof halts our climbing, which can push a late booking further back. Hanging usually wraps up within a single day at most homes. Your post-holiday removal goes on the schedule during that same booking call, so January takes care of itself.',
       },
       {
         q: 'What does a hired crew spare me with holiday lights in New Richmond?',

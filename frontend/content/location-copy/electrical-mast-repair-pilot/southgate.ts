@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Census figures split the housing in Southgate between old and fairly recent. Nearly three in ten homes predate 1940, and almost a third were built from 1980 to 1999. The older ones often have a mast poking up through the roof, its flashing and conductors weathered for generations. Newer ones keep healthy parts until a tree limb lands on the overhead lines. About two of every five households rent, many in apartment buildings. We check every piece from roof to meter and set the price before any work.',
+    'Census figures split the housing in Southgate between old and fairly recent. Nearly three in ten homes predate 1940, and almost a third were built from 1980 to 1999. The older ones often have a mast poking up through the roof, its flashing and conductors weathered for generations. Newer ones keep healthy parts until a tree limb lands on the overhead lines. About two of every five households rent, many in apartment buildings, so the call may come from an owner or a tenant. Whoever calls, we check every piece from roof to meter and set the price before any work.',
   emergencyParagraph:
     'If a branch has knocked the mast loose, the weatherhead is crackling with sparks, or part of the house has gone dark, treat it as an emergency. Anyone near a fallen line should back far away and contact the utility, since it can stay energized. House-side repairs happen the same day on most calls, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Southgate',
-        body: 'Storms account for the bulk of mast work across Southgate. When a limb lands on the overhead lines, the end fixed to your roof gives first, because the pole is buried deep and hardly moves. Long windy spells wear on it too, more gently. A tilt becomes serious once it pries open the roof seal or works the line bracket loose, since rain then gets inside and the utility won’t reconnect. Storm damage on the owner’s side goes through insurance rather than the utility. After the limbs stop falling, stand in the yard and confirm the mast is upright and the weatherhead tight.',
+        body: 'Storms account for the bulk of mast work across Southgate. When a limb lands on the overhead lines, the end fixed to your roof gives first, because the pole is buried deep and hardly moves, and long windy spells wear on it too, only more gently. A tilt becomes serious once it pries open the roof seal or works the line bracket loose, since rain then gets inside and the utility won’t reconnect. Because that damage sits on the owner’s side, the repair goes through insurance rather than the utility. So once the limbs stop falling, stand in the yard and confirm the mast is upright and the weatherhead tight.',
       },
       {
         title: 'The Utility’s Side and Yours in Southgate',
@@ -42,7 +42,7 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Mast Repair',
     whyParagraph:
-      'Licensed electricians check the hookup from weatherhead cap to meter, repair or replace the mast to code and reflash the roof. The permit goes in when you book, and you approve the price first.',
+      'Licensed electricians check the whole hookup from the weatherhead cap down to the meter, then repair or replace the mast to code and reflash the roof where it passes through. We file the permit when you book, and no work starts until you have approved the price.',
     sharedFaqs: [
       {
         q: 'What does mast repair run in Southgate?',
@@ -54,7 +54,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'In what ways do storms damage a mast?',
-        a: 'Almost always through the overhead lines. A branch that falls on them yanks the mast sideways, which can loosen the roof flashing and let water trickle down the conductors into the meter can. Steady wind bends it over time too. Storm damage on the owner’s side belongs to your insurance, not the utility.',
+        a: 'Almost always through the overhead lines. A branch that falls on them yanks the mast sideways, which can loosen the roof flashing and let water trickle down the conductors into the meter can, and steady wind bends it over time too. Either way the mast sits on the owner’s side, so storm damage there belongs to your insurance, not the utility.',
       },
     ],
   },

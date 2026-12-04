@@ -12,7 +12,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'Can an old front porch lamp be updated in Pleasant Plain?',
-      a: 'Yes. Old porches in the village often carry one ceiling lamp on wiring that’s decades old. We test that wiring before tying anything in, hang a damp-rated lamp under the porch roof, and can add a second lamp or a switch inside the door. You approve the figure first.',
+      a: 'Yes. Old porches in the village often carry one ceiling lamp on wiring that’s decades old, so we test that wiring before tying anything in. Then we hang a damp-rated lamp under the porch roof, and we can add a second lamp or a switch inside the door. You approve the figure first.',
     },
     {
       q: 'I rent a house in Pleasant Plain. Can porch lights be added?',

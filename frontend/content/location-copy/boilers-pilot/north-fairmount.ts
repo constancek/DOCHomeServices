@@ -10,7 +10,7 @@ export const northFairmount: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in North Fairmount and the boiler is out. What can I expect?',
-      a: 'If your landlord supplies the heat, Cincinnati requires 70F or more inside once it stays below 60F outside for 24 hours. Report it in writing. Many North Fairmount rentals are whole houses, so check the boiler switch and bleed radiators first. We fix boilers, not leases.',
+      a: 'If your landlord supplies the heat, Cincinnati requires 70F or more inside once it stays below 60F outside for 24 hours, so report the outage in writing. Many North Fairmount rentals are whole houses, which often puts the boiler within your reach, so check its switch and bleed the radiators first. We fix boilers, not leases.',
     },
     {
       q: 'Does my North Fairmount boiler need a state inspection?',
@@ -29,11 +29,11 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Some no-heat calls end with a radiator key. If the top of a radiator is cold, open its bleed valve until water dribbles out. Check the gauge on a hot water boiler and refill it if bleeding pulled it low. The thermostat has to be set to heat, and the boiler switch has to be on. If heat returns, you don’t need a technician. When the pressure won’t hold, a valve leaks, the boiler kettles, or the flame is yellow, book us. If you smell gas, leave, don’t touch switches or relight anything, and call the gas company from outside.',
+        body: 'Some no-heat calls end with a radiator key. If the top of a radiator is cold, open its bleed valve until water dribbles out, then check the gauge on a hot water boiler and refill it if bleeding pulled it low. Make sure the thermostat is set to heat and the boiler switch is on. If heat returns, you don’t need a technician. When the pressure won’t hold, a valve leaks, the boiler kettles, or the flame is yellow, book us. If you smell gas, leave, don’t touch switches or relight anything, and call the gas company from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in North Fairmount?',
-        body: 'Nearly every North Fairmount house is pre-war, so the date that helps is the one on the boiler’s label, along with how it looks inside. We repair a pump, zone valve, igniter or expansion tank when one fails. If water is coming out of a section or the vessel, or we’ve been out to this boiler every winter, we quote a new one beside the fix and the choice is yours, with financing available. A 60 to 90 minute tune-up before the cold months checks pressure and the tank, looks for leaks, tests the safety controls, goes over the burner and flue, and bleeds each radiator.',
+        body: 'Nearly every North Fairmount house is pre-war, so the date that helps is the one on the boiler’s label, along with how it looks inside. We repair a pump, zone valve, igniter or expansion tank when one fails. If water is coming out of a section or the vessel, or we’ve been out to this boiler every winter, we quote a new one beside the fix and the choice is yours, with financing available. Many of those failures show warning signs earlier, which is what a 60 to 90 minute tune-up before the cold months is for: it checks pressure and the tank, looks for leaks, tests the safety controls, goes over the burner and flue, and bleeds each radiator.',
       },
     ],
     whyTitle: 'Why North Fairmount Homeowners and Renters Call Us',
@@ -46,7 +46,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Is repairing my North Fairmount boiler worth it?',
-        a: 'Yes, when the vessel is sound and one part has worn out. No, when the vessel or heat exchanger leaks or it needs fixing every winter. Then we price replacement beside the repair so you can compare, and financing is available.',
+        a: 'Yes, when the vessel is sound and one part has worn out. No, when the vessel or heat exchanger leaks or it needs fixing every winter, and in that case we price replacement beside the repair so you can compare, with financing available.',
       },
       {
         q: 'Why are my North Fairmount radiators cold upstairs?',

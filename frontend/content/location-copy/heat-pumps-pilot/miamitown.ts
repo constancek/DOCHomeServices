@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Most Miamitown homes are rented apartments, and Census figures show 67.4% heat with electricity, so a heat pump or electric air handler is often the only heat a unit has. About 62.8% of homes sit in buildings of five or more units, many from the 1970s through the 1990s, with older houses near the river. Tenants report heat problems to their landlord or manager, and owners and managers book us. We diagnose first and give a flat quote for the repair before any work begins.',
   emergencyParagraph:
-    'Around 100 nights a year at CVG reach freezing or colder, per NOAA normals. Many Miamitown households are one older person living alone, and a cold apartment is a real risk for them, as it is for babies and anyone ill. We repair heat pumps and air handlers for owners and managers, most the same day, weekends included.',
+    'Around 100 nights a year at CVG reach freezing or colder, per NOAA normals. Many households in Miamitown are one older person living alone, and a cold apartment on one of those nights is a real risk for them, as it is for babies and anyone ill. We repair heat pumps and air handlers for owners and managers, most the same day, weekends included.',
   commonIntro:
     'Miamitown calls come mostly from apartment buildings off Route 128 and Harrison Pike. These four heat pump problems lead the list:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'The thermostat has to say heat; on cool or off, the apartment just sits cold. If the lease allows it, change a gray, matted filter. Look in your unit’s panel for a breaker that flipped. Many outdoor units sit out of a tenant’s reach, so ask maintenance to clear snow and ice from them. During defrost, vapor and a fan stopped for a few minutes are expected. Heat returning means nobody needs to come out. Owners, book us for a coil that stays frozen, aux heat that never cuts off or a grinding unit. We diagnose, quote, fix after approval and test.',
+        body: 'The thermostat has to say heat, because on cool or off the apartment just sits cold. If the lease allows it, change a gray, matted filter, and look in your unit’s panel for a breaker that flipped. Many outdoor units sit out of a tenant’s reach, so ask maintenance to clear snow and ice from them, and don’t be alarmed by vapor and a fan stopped for a few minutes during defrost, which is expected. Heat returning means nobody needs to come out. Owners, book us for a coil that stays frozen, aux heat that never cuts off or a grinding unit, and we diagnose, quote, fix after approval and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Miamitown?',
-        body: 'The heat pump’s own condition settles it; the building’s age doesn’t. Miamitown’s apartment stock mostly went up from the 1970s through the 1990s, and many of those heat pumps have been swapped since. One unit with a burnt contactor or tired fan motor gets fixed. An aging unit whose compressor has quit, or whose refrigerant leak returns, gets a replacement price next to the repair price. Anything that sat in floodwater is tested before anyone decides. When an all-electric apartment’s power bill leaps, the backup strips are probably doing the heating. We take care of the permit on a replacement.',
+        body: 'The heat pump’s own condition settles it; the building’s age doesn’t. Miamitown’s apartment stock mostly went up from the 1970s through the 1990s, and many of those heat pumps have been swapped since. One unit with a burnt contactor or tired fan motor gets fixed. An aging unit whose compressor has quit, or whose refrigerant leak returns, gets a replacement price next to the repair price, and anything that sat in floodwater is tested before anyone decides. A leaping power bill in an all-electric apartment is a clue as well, since it usually means the backup strips are doing the heating. If the answer is replacement, we take care of the permit.',
       },
     ],
     whyTitle: 'Why Miamitown Landlords and Property Managers Call Us',

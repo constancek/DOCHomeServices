@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington sits on the city’s east edge, and its housing is mainly postwar, which sets the tone for a spring cooling visit. Census figures put just one home in nine before 1940, against nearly a third from the 1940s and 1950s, so lots of AC coils perch on furnaces whose ducts were laid out for heat alone. Renters hold four homes in ten, and their owners schedule. Hillside lots off Beechmont can tilt a condenser pad. You know the price beforehand, and sound equipment is left alone.',
+    'Mount Washington sits on the city’s east edge, and its housing is mainly postwar, which sets the tone for a spring cooling visit. Census figures put just one home in nine before 1940, against nearly a third from the 1940s and 1950s, so lots of AC coils perch on furnaces whose ducts were laid out for heat alone. Renters hold four homes in ten, and in those the owner schedules the visit. Outside, hillside lots off Beechmont can tilt a condenser pad, so we check that it still sits level. You know the price beforehand, and sound equipment is left alone.',
   commonIntro:
     'Along the postwar streets and among the apartment complexes up here, people tend to ring us about one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money when nobody knows the AC’s history, when you’ve just taken over a house or building, when last summer’s drain backed up, when a squeal or rattle has appeared, or when that back bedroom lags. Owners of several apartments get the most from one yearly sweep. Save the money if a technician went through it within the past year and it runs right. Lukewarm air or frosted lines mean AC Repair. If we’ve already called time on the system, put the funds toward AC Installation & Replacement. Window units are outside our work. Annual service is what we advise.',
+        body: 'Spend the money when nobody knows the AC’s history, when you’ve just taken over a house or building, when last summer’s drain backed up, when a squeal or rattle has appeared, or when that back bedroom lags. Owners of several apartments get the most from one yearly sweep. Save the money if a technician went through it within the past year and it runs right. Other symptoms point to a different service: lukewarm air or frosted lines mean AC Repair, and if we’ve already called time on the system, put the funds toward AC Installation & Replacement. Window units are outside our work. For everything else, annual service is what we advise.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Washington',
@@ -40,11 +40,11 @@ export const mountWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Book AC Maintenance With Us',
     whyParagraph:
-      'Postwar duct layouts, sloping condenser pads and apartment closets fill most of our days on this hill. Technicians are licensed and insured, each hire passes background and drug checks, and a flat price comes first.',
+      'Postwar duct layouts, sloping condenser pads and apartment closets fill most of our days on this hill. The technicians who handle them are licensed and insured, each hire passes background and drug checks, and a flat price comes first.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced in Mount Washington?',
-        a: 'By a flat figure you hear before we start. It follows the kind of system you run and how readily we can get at the furnace-side coil and the condenser, and a whole building is quoted as one round. Repairs found along the way carry separate prices for your approval.',
+        a: 'You get a flat figure before we start. It follows the kind of system you run and how readily we can get at the furnace-side coil and the condenser, and a whole building is quoted as one round. Any repairs found along the way carry separate prices for your approval.',
       },
       {
         q: 'Does an air conditioner really need yearly maintenance?',

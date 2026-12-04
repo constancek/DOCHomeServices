@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Replacing a water heater in Erlanger usually means a garage, basement or utility room in a house from the 1950s to the 1970s. Census figures give a median build year of 1976, and 32.9% of homes went up in 1990 or later, so the flue often just needs a look and the new tank goes back in the same spot. In the older houses we tend to change the shutoff too. When a part would solve it, we say so. The flat price is yours to approve first.',
+    'Replacing a water heater in Erlanger usually means a garage, basement or utility room in a house from the 1950s to the 1970s. Census figures give a median build year of 1976, and 32.9% of homes went up in 1990 or later, so the flue often needs only a look and the new tank goes back in the same spot. In the older houses, we tend to change the shutoff as well. If a part would solve the problem, we tell you, and you approve the flat price first.',
   emergencyParagraph:
-    'Water under the tank: close the cold valve up top, then the gas cock or breaker. Smell gas and get out without touching a switch or the pilot, then call the gas company from the driveway. A carbon monoxide alarm sends everybody outside first. Babies, older relatives and anyone ill go first; most swaps are same day, weekends included.',
+    'Water under the tank means closing the cold valve up top, then the gas cock or breaker. Smell gas and you get out without touching a switch or the pilot, then call the gas company from the driveway. A carbon monoxide alarm sends everybody outside first. Babies, older relatives and anyone ill come first for us, and most swaps happen the same day, weekends included.',
   commonIntro:
     'Erlanger installs are mostly in mid-century and newer houses, with some apartment units. These signs mean it’s time:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Erlanger',
-        body: 'For homes in Erlanger, a new water heater means quicker recovery and steadier temperature, so two showers in a row both run hot. Every install includes new shutoff and relief valves and fresh water connections, and gas models get a vent connector sized to the heater. A sound tank lowers leak risk in a garage full of stored boxes or a finished lower level. In houses from the 1950s and 1960s, it’s also a chance to replace fittings that have been there since the start. We size the heater for the household you have now.',
+        body: 'For homes in Erlanger, a new water heater recovers quicker and holds a steadier temperature, so two showers in a row both run hot. Every install includes new shutoff and relief valves and fresh water connections, and gas models get a vent connector sized to the heater. Leak risk drops with a sound tank, which counts in a garage full of stored boxes or a finished lower level. In houses from the 1950s and 1960s, the job also replaces fittings that have been there since the start. The heater is sized for the household you have now.',
       },
       {
         title: 'Choosing the Right New Water Heater in Erlanger',
-        body: 'Size follows the household: headcount, the bathrooms in use at the same moment and the hour your demand peaks. The house keeps its fuel, gas or electric, and we inspect the flue and gas line, or the breaker and wiring, before quoting. Same-spot swaps are the usual job here, which keeps the install short. Permits are handled on our side where the work calls for one, and the old tank goes off in our truck. Tankless is available, though a tank suits most houses in Erlanger.',
+        body: 'Size follows the household, meaning the headcount, the bathrooms in use at the same moment and the hour your demand peaks. The house keeps its fuel, gas or electric, and before quoting we inspect the flue and gas line, or the breaker and wiring. Here the usual job is a same-spot swap, which keeps the install short. Where the work calls for a permit, we handle it, and the old tank leaves in our truck. Tankless is available, though a tank suits most houses in Erlanger.',
       },
       {
         title: 'Financing a New Water Heater in Erlanger',
-        body: 'Financing can cover a new water heater in Erlanger. Credit is decided instantly when you’re approved, and paying it down early never triggers a penalty. Because the flat-rate figure is agreed before work, the tank can be replaced while the old one is still dripping instead of after you’ve saved up. Landlords with several units can bundle all of their replacements.',
+        body: 'Financing can cover a new water heater in Erlanger, with credit decided instantly and no penalty if you pay it down early. Because the flat-rate figure is agreed before work, the tank can be replaced while the old one is still dripping instead of after you’ve saved up, and landlords with several units can bundle all of their replacements under the same arrangement.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace water heaters in garages, basements and utility rooms across Erlanger, with same-day service on most calls. Licensed, insured technicians, flat-rate pricing you approve first, and no overtime fees on weekends.',
+      'We replace water heaters in garages, basements and utility rooms across Erlanger, with same-day service on most calls. Our technicians hold licenses and insurance, you approve flat-rate pricing first, and a weekend visit adds no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Erlanger?',
-        a: 'We quote a flat price after looking at the tank style, the fuel, the venting and the access. A same-spot swap in a garage is the simplest version. Moving the heater or fixing old venting adds to it. You approve the figure before we start, with no overtime fees.',
+        a: 'We quote a flat price once we’ve looked at the tank style, the fuel, the venting and the access. The simplest version is a same-spot swap in a garage, and moving the heater or fixing old venting adds to it. You approve the figure before we start, and there are no overtime fees.',
       },
       {
         q: 'Should I repair my water heater or replace it?',

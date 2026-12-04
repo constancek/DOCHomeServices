@@ -27,7 +27,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Evendale',
-        body: 'Homes built here in the 1980s and 1990s often have plenty of recessed lighting already, fed with old filament lamps and the dimmers that came with them. LED trims make light from a semiconductor instead of a glowing wire, so they stay cooler, use far less power and outlast the old lamps. Lots of LED fixtures also let you set brightness and color temperature, handy in an open kitchen. We size up the layout, suggest fittings and placement, plan the connections, install, test the result and confirm code. For one dark can, try a fresh bulb and check its switch and breaker first.',
+        body: 'Homes built here in the 1980s and 1990s often have plenty of recessed lighting already, fed with old filament lamps and the dimmers that came with them. LED trims make light from a semiconductor instead of a glowing wire, so they stay cooler, use far less power and outlast the old lamps. Lots of LED fixtures also let you set brightness and color temperature, handy in an open kitchen. We size up the layout, suggest fittings and placement, plan the connections, install, test the result and confirm code. Before calling about one dark can, try a fresh bulb and check its switch and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Evendale',
@@ -35,12 +35,12 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Evendale',
-        body: 'Family rooms and bedrooms feel most relaxed in a warm 2700K. An open kitchen wants crisp, bright light over the counters and a high-CRI lamp so dinner looks appetizing instead of grey. The garage hobby bench is the spot for cool light, 4000K and above, which would look cold in a living area. A dimmer helps where the kitchen opens into the family room.',
+        body: 'Family rooms and bedrooms feel most relaxed in a warm 2700K. An open kitchen wants crisp, bright light over the counters and a high-CRI lamp so dinner looks appetizing instead of gray. The garage hobby bench is the spot for cool light, 4000K and above, which would look cold in a living area. Where the kitchen opens into the family room, the two moods meet, and a dimmer lets the brighter kitchen light settle down in the evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for LED Lighting',
     whyParagraph:
-      'Our licensed electricians look into each ceiling housing, test the dimmers and check the circuit before giving a figure. LED-rated dimmers, retrofit trims and cabinet strips then go in to code at the agreed price.',
+      'Our licensed electricians look into each ceiling housing, test the dimmers and check the circuit before giving a figure, so the LED parts we quote suit what’s already in your ceilings. LED-rated dimmers, retrofit trims and cabinet strips then go in to code at the agreed price.',
     sharedFaqs: [
       {
         q: 'What does an LED retrofit cost for a house in Evendale?',

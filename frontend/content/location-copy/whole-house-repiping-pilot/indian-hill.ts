@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Indian Hill',
-        body: 'Our plumbers trace the full system before suggesting anything at all. If a single corroded stretch sits among otherwise sound copper, we mend that stretch and leave the good pipe in place. Finding galvanized throughout, repeat drips or heavy scale tips the answer toward complete replacement as the better long-term value. Houses of this age often show both conditions, so we point out each one on site. Planned renovations or additions offer natural timing, because the walls are coming open anyway. You receive a written estimate before work starts.',
+        body: 'Our plumbers trace the full system before suggesting anything at all. If a single corroded stretch sits among otherwise sound copper, we mend that stretch and leave the good pipe in place. Galvanized throughout, repeat drips or heavy scale tip the answer the other way, toward complete replacement as the better long-term value. Houses of this age often show both conditions in different parts of the plumbing, so we point out each one on site. A planned renovation or addition offers natural timing, because the walls are coming open anyway. Either way, you receive a written estimate before work starts.',
       },
       {
         title: 'Living at Home During a Repipe in Indian Hill',
@@ -44,7 +44,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tells me my house in Indian Hill is due for new supply lines?',
-        a: 'Recurring drips in separate rooms, rusty or yellowish water, flow that is weak at every fixture, knocking pipes and corrosion on exposed lines. A lone symptom may need only a repair. Several surfacing in an older or mid-century house generally point toward replacing the whole network.',
+        a: 'The signs are recurring drips in separate rooms, rusty or yellowish water, flow that is weak at every fixture, knocking pipes and corrosion on exposed lines. A lone symptom may need only a repair, but several surfacing together in an older or mid-century house generally point toward replacing the whole network, since they show the wear has spread through it.',
       },
       {
         q: 'Is the supply shut off for the entire project?',

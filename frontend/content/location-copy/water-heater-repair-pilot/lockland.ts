@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Lockland water heater work is mostly old-house work. Census figures date 47.9% of the village’s homes to 1939 or earlier, so the typical heater sits in a basement corner on a vent pipe that has been there for decades, with a shutoff valve that may not turn. Another 43.3% of homes are rented, many in larger buildings. Gas service is common here. We trace the problem, check the venting and give you the price before anything is replaced.',
+    'Water heater work in Lockland is mostly old-house work. Census figures date 47.9% of the village’s homes to 1939 or earlier, so the typical heater sits in a basement corner on a vent pipe that has been there for decades, with a shutoff valve that may not turn. Gas service is common here, which puts that old venting on the checklist at nearly every visit. Another 43.3% of homes are rented, many in larger buildings. We trace the problem, check the venting and give you the price before anything is replaced.',
   emergencyParagraph:
-    'Stop a leak first by turning the tank’s cold-water valve closed and shutting off the gas or breaker; if an old valve won’t budge, don’t force it. A gas smell means getting out and calling the gas company from outside, switches untouched. A CO alarm empties the house. Babies and older relatives feel a cold tap hardest. Same day, mostly.',
+    'Stop a leak first by turning the tank’s cold-water valve closed and shutting off the gas or breaker; if an old valve won’t budge, don’t force it. A gas smell means getting out and calling the gas company from outside, switches untouched, and a CO alarm empties the house. While the hot water is off, keep an eye on babies and older relatives, who feel a cold tap hardest. We reach most calls the same day.',
   commonIntro:
     'Lockland’s pre-war basements and apartment buildings bring their own water heater trouble. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lockland: LocationServiceCopy = {
     },
     {
       q: 'I rent in Lockland. Who is responsible for a broken water heater?',
-      a: 'Your landlord, under ORC 5321.04: Ohio owners must keep the appliances they supply working and safe, and provide running water with reasonable hot water. Put your report in writing. In larger Lockland buildings one heater may feed several units, and management decides the repair. We fix water heaters, not leases.',
+      a: 'Your landlord, under ORC 5321.04: Ohio owners must keep the appliances they supply working and safe, and provide running water with reasonable hot water. Put your report in writing. In the larger buildings in Lockland, one heater may feed several units, so management decides the repair. We fix water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy causes first. A family showering one after another empties the tank, and it needs time to reheat. Someone may have nudged the temperature dial or left the gas valve off after basement work. For an electric heater, check the breaker. If the pilot is out and the basement doesn’t smell of gas, the tank’s label explains how to light it. Book us for popping and rumbling, rust in the hot water, scorch marks near the burner, or a relief valve that has opened more than once. Old basements hide slow leaks, so look under the tank too. We quote before work.',
+        body: 'Rule out the easy causes first. A family showering one after another empties the tank, and it simply needs time to reheat. Someone may also have nudged the temperature dial or left the gas valve off after basement work, and on an electric heater a tripped breaker does the same. If the pilot is out and the basement doesn’t smell of gas, the tank’s label explains how to light it. Past those, book us for popping and rumbling, rust in the hot water, scorch marks near the burner, or a relief valve that has opened more than once. Old basements hide slow leaks, so look under the tank too, and we quote before any work.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Lockland?',
-        body: 'Go by the heater, not the year your house went up. The label on the tank gives its install date, and an old house has usually had several heaters. Thermocouples, gas valves, relief valves and anode rods are repairs. A tank leaking through its own wall is a replacement. In these houses we also look at the vent pipe and gas connector, since a new heater on corroded venting is not a finished job. We give you both prices and you decide. We pull the permit where one is needed, and we price tankless only if you ask.',
+        body: 'Go by the heater, not the year your house went up. The label on the tank gives its install date, and an old house has usually had several heaters. Thermocouples, gas valves, relief valves and anode rods are repairs, while a tank leaking through its own wall is a replacement. In these houses we also look at the vent pipe and gas connector, since a new heater on corroded venting is not a finished job. We give you both prices and you decide, we pull the permit where one is needed, and we price tankless only if you ask.',
       },
     ],
     whyTitle: 'Why Lockland Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Why won’t my Lockland water heater make hot water?',
-        a: 'Peek at the pilot on a gas unit and confirm the knob is on, or check the breaker for an electric one. If the flame lights and then drops, the thermocouple is the likely culprit. An electric Lockland tank that stays lukewarm usually has a bad element or thermostat, and years of sediment in an old tank shrink the supply.',
+        a: 'Peek at the pilot on a gas unit and confirm the knob is on, or check the breaker for an electric one. If the flame lights and then drops, the thermocouple is the likely culprit. An electric tank in Lockland that stays lukewarm usually has a bad element or thermostat, and in an old tank, years of sediment take up room and shrink the hot supply.',
       },
     ],
   },

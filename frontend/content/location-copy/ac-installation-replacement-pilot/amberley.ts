@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley is close to all single-family houses, and Census figures put the median year built at 1959, so most went up in the postwar decades, when central air was still a luxury. A great many got cooling bolted onto the gas furnace later, using ducts drawn for heating. That is the heart of most jobs here. The replacement coil must fit the furnace cabinet it rides on, and second-floor rooms fed by small returns deserve a hard look. If repairing is the better deal, we’ll quote that instead.',
+    'Amberley is close to all single-family houses, and Census figures put the median year built at 1959, so most went up in the postwar decades, when central air was still a luxury. A great many got cooling bolted onto the gas furnace later, using ducts drawn for heating, and that history shapes most jobs here. The replacement coil must fit the furnace cabinet it rides on, and second-floor rooms fed by small returns deserve a hard look. If repairing turns out to be the better deal, we’ll quote that instead.',
   emergencyParagraph:
-    'The area averages about 21 days a year at 90F or above, by National Weather Service count, and a house without cooling wears down an older parent, a newborn or anyone with asthma. Shut the system off if it smells scorched or keeps tripping. Same-day swaps are routine with the unit in stock, weekends included, or we explain the plan.',
+    'The area averages about 21 days a year at 90F or above, by National Weather Service count, and a house without cooling on those days wears down an older parent, a newborn or anyone with asthma. If the system smells scorched or keeps tripping, shut it off rather than letting it run. With the unit in stock, same-day swaps are routine, weekends included, and if not, we explain the plan.',
   commonIntro:
     'In Amberley, most owners start pricing a replacement after one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Amberley',
-        body: 'We size cooling with a heat-gain figure for the actual house in a Cincinnati summer, never by reading the capacity off the old nameplate. Too much capacity makes the system short-cycle and leaves rooms sticky. Because most homes here heat with gas, the new outdoor unit and evaporator coil have to be paired with the furnace they share air with, and if that furnace is near its end, we’ll say so. Duct leaks get sealed where we can reach them. A heat pump backed by the gas furnace is an option we can price. Permits and disposal of the old unit are handled by us.',
+        body: 'We size cooling with a heat-gain figure for the actual house in a Cincinnati summer, never by reading the capacity off the old nameplate, because too much capacity makes the system short-cycle and leaves rooms sticky. Since most homes here heat with gas, the new outdoor unit and evaporator coil have to be paired with the furnace they share air with, and if that furnace is near its end, we’ll say so. Duct leaks get sealed where we can reach them. A heat pump backed by the gas furnace is an option we can price as well. Permits and disposal of the old unit are handled by us.',
       },
       {
         title: 'Financing a New AC in Amberley',
-        body: 'For owners who would rather not pay for a new system in one go, financing is available. Approval comes with an instant credit answer, and paying off early never costs extra. The flat-rate figure is fixed and signed before installation, so the work can start the same week the old unit dies rather than waiting until the funds are in place.',
+        body: 'For owners who would rather not pay for a new system in one go, financing is available, with an instant credit answer on approval and no extra cost for paying off early. Because the flat-rate figure is fixed and signed before installation, the financing can be settled around it, and the work can start the same week the old unit dies rather than waiting until the funds are in place.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for AC Installation',

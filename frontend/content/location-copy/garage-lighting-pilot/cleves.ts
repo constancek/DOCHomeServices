@@ -27,7 +27,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Cleves',
-        body: 'An unheated garage in Cleves sits through about 100 nights a year at or below freezing, per NOAA normals for CVG, and a fixture without a cold rating may shimmer or stay dark until the air warms. So we choose LED shop-style or flat-panel fixtures rated for that cold, at around 4000K, a tidy workshop white with no blue tint. They stay cool, use a fraction of an old bulb’s electricity and go ages before replacement. If a light quits, try a fresh bulb, flip the wall switch, check the breaker and press reset on a tripped GFCI. Each install ends with a test against code.',
+        body: 'An unheated garage in Cleves sits through about 100 nights a year at or below freezing, per NOAA normals for CVG, and a fixture without a cold rating may shimmer or stay dark until the air warms. So we choose LED shop-style or flat-panel fixtures rated for that cold, at around 4000K, a tidy workshop white with no blue tint. Beyond starting in the cold, they stay cool, use a fraction of an old bulb’s electricity and go ages before replacement. Each install ends with a test against code, and if a light quits later, try a fresh bulb, flip the wall switch, check the breaker and press reset on a tripped GFCI.',
       },
       {
         title: 'Garage Lighting Layouts in Cleves',
@@ -52,7 +52,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Which fixture handles a frosty garage best?',
-        a: 'An LED shop-style fixture carrying a cold rating, which hits full brightness even in January. The integrated kind has nothing to rebulb; when it eventually dies, the whole fixture comes down and a new one goes up. A damp cloth over the lens now and then keeps it clear.',
+        a: 'An LED shop-style fixture carrying a cold rating, which hits full brightness even in January. The integrated kind has nothing to rebulb, so when it eventually dies, the whole fixture comes down and a new one goes up. Until then, a damp cloth over the lens now and then keeps it clear.',
       },
     ],
   },

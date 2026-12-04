@@ -14,7 +14,7 @@ export const mariemont: LocationServiceCopy = {
     },
     {
       q: 'Why are the upstairs rooms in my older Mariemont house always colder?',
-      a: 'Often it’s the ductwork, not the furnace. Houses from the 1920s and 1940s weren’t always built around forced air, so upper rooms can end up on small or long duct runs. Check that the registers are open and the filter is clean. If the furnace short-cycles or the blower is weak, that part is a repair.',
+      a: 'Often it’s the ductwork, not the furnace. Houses from the 1920s and 1940s weren’t always built around forced air, so upper rooms can end up on small or long duct runs that deliver less heat by the time it arrives. Before calling, check that the registers are open and the filter is clean. If the furnace short-cycles or the blower is weak, that part is a repair.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Mariemont?',
-        body: 'Weigh the furnace, not the house around it. A 1920s Mariemont home can easily have a furnace from five winters ago, and that one deserves a new part when something wears out. A cracked heat exchanger is another matter: combustion gas with carbon monoxide can get into the ducts, which makes it a safety failure before a budget one. If the CO alarm sounds, clear the house, then call. Replacements need the village’s HVAC approval, and we apply for it. Gas use rising through an ordinary winter month often points to a dirty burner or a part on its way out.',
+        body: 'Weigh the furnace, not the house around it. A 1920s Mariemont home can easily have a furnace from five winters ago, and that one deserves a new part when something wears out. A cracked heat exchanger is another matter, because combustion gas with carbon monoxide can get into the ducts, which makes it a safety failure before a budget one. If the CO alarm sounds, clear the house, then call. Replacements need the village’s HVAC approval, and we apply for it. Your gas bill can also tip you off before anything breaks: use rising through an ordinary winter month often points to a dirty burner or a part on its way out.',
       },
     ],
     whyTitle: 'Why Mariemont Homeowners Call Us',

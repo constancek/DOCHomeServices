@@ -35,12 +35,12 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Oakley',
-        body: 'Searing, simmering and boiling put steam, heat and grease into a kitchen in Oakley, and without a fan that pulls, all of it drifts onto the cabinets and the hood. We repair kitchen exhaust fans, retire the ones too far gone and carry the duct outdoors. The room stays easier to cook in on a July evening, and wiping down surfaces gets a lot less tedious.',
+        body: 'Searing, simmering and boiling put steam, heat and grease into a kitchen in Oakley, and without a fan that pulls, all of it drifts onto the cabinets and the hood. We repair kitchen exhaust fans, retire the ones too far gone and carry the duct outdoors so the grease and steam actually leave the house. Once they do, the room stays easier to cook in on a July evening, and wiping down surfaces gets a lot less tedious.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Oakley Choose Us for Exhaust Fans',
     whyParagraph:
-      'Every visit starts with a licensed electrician checking the airflow and the vent path. Repairing your current fan comes first when it’s the better deal. A new fan gets wired and vented to code, with the price settled first.',
+      'Every visit starts with a licensed electrician checking the airflow and the vent path, because those two readings show whether your current fan can be saved. When repairing it is the better deal, that comes first. A new fan gets wired and vented to code, with the price settled before any work.',
     sharedFaqs: [
       {
         q: 'How much will it cost to fix my exhaust fan in Oakley?',
@@ -52,7 +52,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'What keeps a bathroom fan in Oakley from removing moisture?',
-        a: 'We see four causes in Oakley. They are a fan too weak for the room, a duct ending in the attic, a duct clogged with years of lint and a worn motor that spins slowly. An airflow check before we quote shows which one you have, so the money goes to the actual problem.',
+        a: 'We see four causes in Oakley: a fan too weak for the room, a duct ending in the attic, a duct clogged with years of lint, or a worn motor that spins slowly. All four leave the mirror fogged, so an airflow check before we quote shows which one you have, and the money goes to the actual problem.',
       },
     ],
   },

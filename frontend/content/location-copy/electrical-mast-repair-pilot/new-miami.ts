@@ -29,7 +29,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in New Miami',
-        body: 'Light trouble on a pipe that’s still plumb stays a light job. We swap a slack strap, put fresh sealant under the weatherhead cap or replace a cracked roof boot. Anything kinked, rusted thin or folded by a falling limb gets cut out and replaced. Conductors with chalky, split jackets never get taped, so they come out too. Because houses from around 1960 have usually seen a few owners’ improvements, we open the meter socket and panel before quoting, then size the new pipe to what’s actually there. If the panel looks spent, home rewiring is a conversation we’ll offer, nothing more.',
+        body: 'Light trouble on a pipe that’s still plumb stays a light job: we swap a slack strap, put fresh sealant under the weatherhead cap or replace a cracked roof boot. Anything kinked, rusted thin or folded by a falling limb is cut out and replaced, and conductors with chalky, split jackets never get taped, so they come out too. Before we quote, we open the meter socket and panel, because houses from around 1960 have usually seen a few owners’ improvements, and we size the new pipe to what’s actually there. If the panel looks spent, home rewiring is a conversation we’ll offer, nothing more.',
       },
       {
         title: 'Storm Damage to Service Masts in New Miami',
@@ -42,7 +42,7 @@ export const newMiami: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Mast Repair',
     whyParagraph:
-      'Every job starts with a licensed electrician tracing the service entrance top to bottom. We rebuild the pipe to code, seal where it leaves the roof and get the permit moving once you book, with a firm number agreed first.',
+      'Every job starts with a licensed electrician tracing the service entrance top to bottom. With that picture in hand, we agree a firm number first, then rebuild the pipe to code, seal where it leaves the roof and get the permit moving once you book.',
     sharedFaqs: [
       {
         q: 'What does a mast job usually run in New Miami?',

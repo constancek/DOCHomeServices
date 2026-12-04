@@ -33,12 +33,12 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Pleasant Ridge?',
-        body: 'Almost no Pleasant Ridge homes date from 2000 or later, so the air conditioner is nearly always the younger party. Up to about 12 years old with a worn capacitor or fan motor, fix it. Beyond that, with a seized compressor or a coil that won’t hold charge, price new equipment and size it to the prewar ducts, which seldom had cooling in mind. Inside city limits, we file the permit for you. A refrigerant shortfall or fouled outdoor coil keeps the compressor going longer, and Duke Energy Ohio bills you for it.',
+        body: 'Almost no homes in Pleasant Ridge date from 2000 or later, so the air conditioner is nearly always the younger party. Up to about 12 years old with a worn capacitor or fan motor, fix it. Beyond that, with a seized compressor or a coil that won’t hold charge, price new equipment and size it to the prewar ducts, which seldom had cooling in mind, and inside city limits we file the permit for you. Even a repair is worth doing promptly, because a refrigerant shortfall or fouled outdoor coil keeps the compressor going longer, and Duke Energy Ohio bills you for it.',
       },
     ],
     whyTitle: 'Why Pleasant Ridge Homeowners and Landlords Call Us',
     whyParagraph:
-      'Whoever pays for a Pleasant Ridge repair, owner or landlord, hears what failed and agrees the cost first. All our technicians clear background checks and drug screening, and a repair that isn’t right gets corrected or costs you nothing.',
+      'Whoever pays for a repair in Pleasant Ridge, owner or landlord, hears what failed and agrees the cost first. All our technicians clear background checks and drug screening, and a repair that isn’t right gets corrected or costs you nothing.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Pleasant Ridge?',
@@ -50,7 +50,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'Why is my Pleasant Ridge AC blowing warm air?',
-        a: 'Rule out a dirty filter or tripped breaker first. Next on the list are a capacitor that has failed and a refrigerant leak. Where the coil sits on top of a gas furnace, ice can form and block the airflow until it melts away. We pin down the cause before quoting.',
+        a: 'Rule out a dirty filter or tripped breaker first, since both are quick to check. If those are fine, the next likely causes are a capacitor that has failed or a refrigerant leak. Where the coil sits on top of a gas furnace, ice can form on it and block the airflow until it melts away, so the warm air may come and go. We pin down which of these it is before quoting.',
       },
     ],
   },

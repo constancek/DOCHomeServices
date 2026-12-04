@@ -27,11 +27,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mount Carmel',
-        body: 'Hardware fastened onto your house, whether a door lantern, a floodlight beside the garage or a motion light at the back slider, draws household current from your existing circuits. Lawn and bed lighting instead runs from a 12-volt transformer, feeding walk markers, tree spots and recessed well fixtures among shrubs. Rain-facing spots need wet-location listings, because indoor-rated parts mounted outdoors quit inside a couple of seasons. We supply LED only. When a dependable lamp stops, swap its bulb, peek at its breaker and press reset on any GFCI receptacle that popped.',
+        body: 'Hardware fastened onto your house, whether a door lantern, a floodlight beside the garage or a motion light at the back slider, draws household current from your existing circuits. Lawn and bed lighting instead runs from a 12-volt transformer, feeding walk markers, tree spots and recessed well fixtures among shrubs. Rain-facing spots need wet-location listings, because indoor-rated parts mounted outdoors quit inside a couple of seasons. Every fixture we supply is LED, and if one of those dependable lamps stops, swap its bulb, peek at its breaker and press reset on any GFCI receptacle that popped.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Carmel',
-        body: 'Suburban lots here offer plenty of ground, used several different ways. Walk and drive come first for sure footing, then doorway and garage side for visibility, which also helps deter unwanted activity. Spots aimed into maples, plus gentle wash across beds, give your façade some depth after dark. Out back, deck or patio fixtures get set around cookouts, reading or kids’ games. Each position gets picked with you, spaced so beams overlap without glare, then tested and fine-tuned. We finish most projects within one day.',
+        body: 'Suburban lots here offer plenty of ground, used several different ways, so we light them in order of need. Walk and drive come first for sure footing, then doorway and garage side for visibility, which also helps deter unwanted activity. Spots aimed into maples, plus gentle wash across beds, give your façade some depth after dark. Out back, deck or patio fixtures get set around cookouts, reading or kids’ games. Each position gets picked with you, spaced so beams overlap without glare, then tested and fine-tuned, and we finish most projects within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Carmel',
@@ -44,11 +44,11 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives exterior lighting prices in Mount Carmel?',
-        a: 'Fixture count and style, household current on walls versus low voltage outside, cable distance back toward power, and whether trenching or a fresh circuit gets involved. Lighting front, sides and backyard costs more than marking one walk. You accept a flat figure first, and qualifying homeowners can finance it.',
+        a: 'The price comes down to fixture count and style, household current on the walls versus low voltage out in the yard, cable distance back toward power, and whether trenching or a fresh circuit gets involved. Lighting the front, sides and backyard costs more than marking one walk. You accept a flat figure first, and qualifying homeowners can finance it.',
       },
       {
         q: 'How quickly can exterior lights be installed in Mount Carmel?',
-        a: 'We finish most projects within one day, mounting through final brightness checks. Layouts covering front, sides and backyard of bigger lots, or needing fresh circuits, take longer. Your timeline comes attached to our price, so you can plan around it.',
+        a: 'We finish most projects within one day, from mounting through final brightness checks. Bigger lots with layouts covering the front, sides and backyard, or jobs needing fresh circuits, take longer because there is more cable to run. Either way, your timeline comes attached to our price, so you can plan around it.',
       },
       {
         q: 'Which voltage works best for lawn lighting in Mount Carmel?',

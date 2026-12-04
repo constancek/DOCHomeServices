@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Most Downtown Cincinnati homes are apartments and condos heated by electricity, so heat pump repair here usually means a unit inside a large building. Census figures show 69.6% of Downtown homes heat with electricity, which also counts electric furnaces and baseboard, and 71.6% of units are in buildings of 50 or more. Nearly nine in ten households rent, so the building owner or manager usually books the work. We find the fault, explain it to whoever approves it and price it before starting.',
+    'Most homes in Downtown Cincinnati are apartments and condos heated by electricity, so heat pump repair here usually means a unit inside a large building. Census figures show 69.6% of homes Downtown heat with electricity, a count that also takes in electric furnaces and baseboard, and 71.6% of units are in buildings of 50 or more. Nearly nine in ten households rent, so the building owner or manager usually books the work. We find the fault, explain it to whoever approves it and price it before starting.',
   emergencyParagraph:
     'NOAA normals put Cincinnati’s January low around 23F, and a Downtown apartment with a failed heat pump loses heat even with neighbors on every side. Babies, older relatives and anyone sick are the people to check on first. For owners and managers we repair heat pumps, air handlers and backup heat, same day on most calls, weekends too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A Downtown unit can look broken when it is not. If the thermostat reads cool or off, switch it to heat. A dark, dusty filter goes in the trash. Your panel likely has a breaker for the closet air handler and a separate one for the outdoor unit, wherever the building placed it; reset either that tripped. Defrost brings steam, thin frost and a quiet fan for a few minutes, and that is expected. Heat back on means no call, though renters should still let management know. An emergency heat light that never goes out, cold air or grinding are ours to diagnose, price and test.',
+        body: 'A Downtown unit can look broken when it is not, so a few checks come first. If the thermostat reads cool or off, switch it to heat, and if the filter is dark and dusty, it goes in the trash. Your panel likely has a breaker for the closet air handler and a separate one for the outdoor unit, wherever the building placed it, so reset either one that tripped. During defrost you may see steam, thin frost and a quiet fan for a few minutes, and that is expected. If heat comes back on, there is no need to call, though renters should still let management know. An emergency heat light that never goes out, cold air or grinding are different, and those are ours to diagnose, price and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Downtown Cincinnati?',
-        body: 'The age of the heat pump matters more than the age of the building. Towers built in the 2010s can already have tired units, while an older building that was converted may have brand-new ones. A bad fan motor, contactor or defrost control usually gets fixed. Once a refrigerant leak or a seized compressor shows up, we quote replacement next to the repair so the owner or association can choose. If the Duke Energy bill jumps in an ordinary winter month, the backup heat strips are probably covering for the heat pump. Financing is available when replacement wins.',
+        body: 'The age of the heat pump matters more than the age of the building. Towers built in the 2010s can already have tired units, while an older building that was converted may have brand-new ones, so we judge the equipment on its own condition. A bad fan motor, contactor or defrost control usually gets fixed. Once a refrigerant leak or a seized compressor shows up, the math changes, and we quote replacement next to the repair so the owner or association can choose. A Duke Energy bill that jumps in an ordinary winter month is often the first sign of that decline, because the backup heat strips are probably covering for a heat pump that can no longer keep up. When replacement wins, financing is available to spread the cost.',
       },
     ],
     whyTitle: 'Why Downtown Cincinnati Owners and Managers Call Us',
@@ -46,7 +46,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'Should our Downtown condo repair or replace its heat pump?',
-        a: 'Find the install date on the equipment label rather than going by the building’s age. A younger heat pump with one failed part is worth fixing. A failed compressor or repeated refrigerant leaks on an older unit usually make replacement the better spend, and we quote both.',
+        a: 'It depends on the unit, not the building, so find the install date on the equipment label rather than going by the building’s age. A younger heat pump with one failed part is worth fixing. A failed compressor or repeated refrigerant leaks on an older unit usually make replacement the better spend, and we quote both so you can compare.',
       },
       {
         q: 'Why does my Downtown Cincinnati heat pump blow cool air?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Backups in East Price Hill often hit a whole building at once. More than six in ten households rent, many in doubles, three-flats and apartment blocks where every unit empties into one pipe, so a clog floods the lowest tenant. About four in ten homes predate 1940, by Census count, and those old clay and cast-iron runs give roots easy joints. Owners, landlords and the tenants who alert them all land on this page. The owner okays a written flat rate before any pipe work.',
+    'Backups in East Price Hill often hit a whole building at once. More than six in ten households rent, many in doubles, three-flats and apartment blocks where every unit empties into one pipe, so a clog floods the lowest tenant. About four in ten homes predate 1940, by Census count, and those old clay and cast-iron runs give roots easy joints. With so many people sharing each line, owners, landlords and the tenants who alert them all land on this page, and the owner okays a written flat rate before any pipe work.',
   emergencyParagraph:
-    'Raw sewage is what comes up in a backup, so steer toddlers and pets clear of it. Ask the building to hold off on toilets, tubs and laundry. If it keeps rising and the shutoff is safe to reach, turn it. Log the backup with MSD within 48 hours. Most calls see a plumber that day, weekends as well.',
+    'Raw sewage is what comes up in a backup, so steer toddlers and pets clear of it, and ask the building to hold off on toilets, tubs and laundry so no more goes down the line. If it keeps rising and the shutoff is safe to reach, turn it. Log the backup with MSD within 48 hours. Most calls see a plumber that day, weekends as well.',
   commonIntro:
     'Across the doubles and flats of East Price Hill, a choking sewer usually tips its hand like this.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in East Price Hill',
-        body: 'We push the camera in at the cleanout and invite the owner or manager to watch it run. Roots get cut out with a cable head, grease gets scoured with a jetter, and then a second camera trip confirms the pipe beyond is whole. Broken pipe gets a written, flat price before any digging. Solid pipe often takes a liner, while a caved section gets replaced outright. We point to exactly where the building’s responsibility stops and the city’s starts, and the photos and video go into the building file.',
+        body: 'We push the camera in at the cleanout and invite the owner or manager to watch it run, so everyone sees the same pipe. What the camera finds sets the work: roots get cut out with a cable head, grease gets scoured with a jetter, and then a second camera trip confirms the pipe beyond is whole. If the pipe itself is broken, it gets a written, flat price before any digging, and the fix depends on its condition, since solid pipe often takes a liner while a caved section gets replaced outright. Throughout, we point to exactly where the building’s responsibility stops and the city’s starts, and the photos and video go into the building file.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in East Price Hill',
@@ -50,11 +50,11 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What does a building owner pay for sewer backup repair in East Price Hill?',
-        a: 'Whatever the camera says the job is. Jetting grease from a shared line costs differently than replacing a crushed section behind a double. Quotes over the phone that change on arrival are not something we do. Owners see one written flat figure after the inspection and approve it first, and financing is open to qualifying homeowners.',
+        a: 'Whatever the camera says the job is, since jetting grease from a shared line costs differently than replacing a crushed section behind a double. We don’t give quotes over the phone that change on arrival. Owners see one written flat figure after the inspection and approve it first, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Will the yard behind my building in East Price Hill get dug up?',
-        a: 'Only if the pipe has actually failed. Walls that are still sound can often be lined in place. Collapsed or separated stretches get excavated and replaced. Owners hear which applies once the camera inspection wraps up, together with the written price.',
+        a: 'Only if the pipe has actually failed. Walls that are still sound can often be lined in place, while collapsed or separated stretches get excavated and replaced. Owners hear which applies once the camera inspection wraps up, together with the written price.',
       },
     ],
   },

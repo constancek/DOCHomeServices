@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Bond Hill',
-        body: 'Older houses here often have one outside outlet at best, so the load is mapped across circuits before we hang anything. A dead or worn outdoor receptacle can be replaced on the same trip, priced first. GFCI covers each exterior run, with weather-rated plugs. If the porch goes dark, push the GFCI reset before calling. We handle repairs in December and book the takedown with the install.',
+        body: 'Older houses here often have one outside outlet at best, so the load is mapped across circuits before we hang anything, and a dead or worn outdoor receptacle can be replaced on the same trip, priced first. Each exterior run is covered by GFCI and uses weather-rated plugs, so if the porch goes dark, push the GFCI reset before calling. Should something else fail, we handle repairs in December, and the takedown is booked at the same time as the install.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Holiday Lighting',
@@ -44,11 +44,11 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of holiday lights in Bond Hill?',
-        a: 'House size, the scope of the design and the materials do. Tracing a steep gable and wrapping porch columns costs more than outlining a single low eave. We visit, measure up the job by eye and hand you a flat price to approve before a strand is hung.',
+        a: 'House size, the scope of the design and the materials set the cost, and the shape of the house drives the first two. Tracing a steep gable and wrapping porch columns costs more than outlining a single low eave. We visit, measure up the job by eye and hand you a flat price to approve before a strand is hung.',
       },
       {
         q: 'How early do I need to book holiday lights in Bond Hill?',
-        a: 'The sooner the better, since the calendar fills from November and nobody belongs on a steep roof once it glazes over. Install day is a single day for most homes. We put the removal after the holidays on the schedule at the same time, so January is already covered.',
+        a: 'The sooner the better, since the calendar fills from November and nobody belongs on a steep roof once it glazes over. The install itself takes a single day for most homes, and we put the removal after the holidays on the schedule at the same booking, so January is already covered.',
       },
       {
         q: 'Why let a crew hang holiday lights on a tall house in Bond Hill?',

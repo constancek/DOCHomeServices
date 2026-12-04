@@ -29,7 +29,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Riverside',
-        body: 'In Riverside, we check for ground movement first. On the slope above River Road, soil that creeps downhill can pull joints apart, kink a line off its grade or leave a sag where sewage sits. Houses from before 1940 may still have clay or cast iron, so roots and rust add their own damage. Buildings put up after 1970 more often have plastic, and their trouble tends to be a sag or a joint that was never set right. Many kitchens draining into one line add grease. Since each fault has its own repair, the scope goes in before we propose anything.',
+        body: 'In Riverside, we check for ground movement first. On the slope above River Road, soil that creeps downhill can pull joints apart, kink a line off its grade or leave a sag where sewage sits. Houses from before 1940 may still have clay or cast iron, so roots and rust add their own damage. Buildings put up after 1970 more often have plastic, and their trouble tends to be a sag or a joint that was never set right. Where many kitchens drain into one line, grease gets added to whichever of these faults is already there. Since each fault has its own repair, the scope goes in before we propose anything.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Riverside',
@@ -37,7 +37,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Riverside',
-        body: 'For an older house in Riverside, a scope every couple of years catches roots and offsets early. Get one before buying, after a backup repeats, and after any slip on the hillside. Apartment buildings that send many units into one lateral collect grease quickest, so scheduled cleanouts there keep the pipe open between scopes. The recording also gives a landlord a record to plan around.',
+        body: 'For an older house in Riverside, a scope every couple of years catches roots and offsets early, before they turn into a backup. It’s also worth one before buying, after a backup repeats, and after any slip on the hillside. Apartment buildings that send many units into one lateral collect grease quickest, so scheduled cleanouts there keep the pipe open between scopes, and each recording gives the landlord a record to plan around.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Riverside Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'How is a sewer repair priced in Riverside?',
-        a: 'After the scope, since the cause drives the cost. Rejoining one separated length on a slope is a much smaller job than replacing the line under a ten-unit building. You get one written price to approve before work, and financing comes with a quick application and flexible terms.',
+        a: 'After the scope, since the cause drives the cost. Rejoining one separated length on a slope is a much smaller job than replacing the line under a ten-unit building. You get one written price to approve before work, and if the number is more than you planned for, financing comes with a quick application and flexible terms.',
       },
       {
         q: 'How many years does a sewer lateral last in Riverside?',

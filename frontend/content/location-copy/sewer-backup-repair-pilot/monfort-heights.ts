@@ -33,7 +33,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Monfort Heights',
-        body: 'Around Monfort Heights, the age of a house is the best clue to what blocked its sewer. The mid-century stock, with long laterals running beneath established lawns, tends to fail where roots slip into clay or cast-iron seams. Houses put up since 2000 lean toward fat buildup that thickens until a full weekend of cooking and laundry seals it. A settled belly can show up at any age, pooling water and trapping solids. The oldest pipe may also be cracked or crushed. Every so often the culprit is the public sewer. Each calls for a different repair, so a camera looks first.',
+        body: 'Around Monfort Heights, the age of a house is the best clue to what blocked its sewer. The mid-century stock, with long laterals running beneath established lawns, tends to fail where roots slip into clay or cast-iron seams. Houses put up since 2000 lean toward fat buildup that thickens until a full weekend of cooking and laundry seals it. A settled belly can show up at any age, pooling water and trapping solids, and the oldest pipe may be cracked or crushed outright. Every so often the culprit turns out to be the public sewer rather than the house’s own line. Each of these calls for a different repair, so a camera looks first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Monfort Heights',
@@ -54,7 +54,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'How much is sewer backup repair in Monfort Heights?',
-        a: 'The cause decides it, along with whether the line needs clearing or a length replaced. Trimming roots from a mid-century lateral costs far less than digging out crushed pipe below a driveway. A phone quote would only be a guess. Once the camera has seen the line you get a flat figure to approve, and qualifying homeowners can finance.',
+        a: 'The cause decides it, along with whether the line needs clearing or a length replaced. Trimming roots from a mid-century lateral costs far less than digging out crushed pipe below a driveway, so a phone quote would only be a guess. Once the camera has seen the line, you get a flat figure to approve, and qualifying homeowners can finance.',
       },
       {
         q: 'Will you need to dig up my yard in Monfort Heights?',

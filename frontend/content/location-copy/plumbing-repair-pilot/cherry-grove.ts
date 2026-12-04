@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'In Cherry Grove, up on the Anderson Township ridge, most plumbing repair involves fixtures installed when the houses went up in the 1960s and 1970s. Census figures put the median build year at 1971, nearly every home is a detached house, and nine in ten are owner-occupied. So the original shower valves, tank parts and stop valves have been turning for decades, alongside remodeled kitchens and laundries with newer connections. Our plumber pins down what quit, and you approve a fixed figure before work begins.',
   emergencyParagraph:
-    'A toilet tube that lets go or a washer hose that bursts its braid can cover the floor and seep through to the room below, and each hour adds to the bill. Close the main and keep older relatives off slick floors. Outside-wall lines can freeze once nights fall below freezing. Most calls off Beechmont get a plumber that day.',
+    'A toilet tube that lets go or a washer hose that bursts its braid can cover the floor and seep through to the room below, and each hour adds to the bill, so close the main and keep older relatives off slick floors. Cold weather brings its own version of this, because outside-wall lines can freeze once nights fall below freezing. Most calls off Beechmont get a plumber that day.',
   commonIntro:
     'In the houses of Cherry Grove, built mostly in the 1960s and 1970s, owners ring us about these.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Cherry Grove',
-        body: 'A single thin tap gets its aerator cleared or replaced first. When the whole house runs thin, the water service or a main valve that has stiffened is the likelier reason. A basin or tub that backs up over and over gets checked at the trap and then further along. A yearly visit to change tired stop valves and supply tubes heads off the next leak, so the fix sticks.',
+        body: 'Most repairs start small and work outward. A single thin tap gets its aerator cleared or replaced first, since that small screen is where one faucet usually chokes. When the whole house runs thin, the trouble sits further upstream, and the water service or a main valve that has stiffened is the likelier reason. A basin or tub that backs up over and over gets checked at the trap first and then further along the line. Once the fix is in, a yearly visit to change tired stop valves and supply tubes heads off the next leak, so the repair sticks.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Plumbing Repair',
     whyParagraph:
-      'Most owners here have lived with the same plumbing for years and want it sorted once. Our licensed plumbers dig out the reason, explain it, name a fixed figure first, keep stock parts aboard and usually arrive that day.',
+      'Most owners here have lived with the same plumbing for years and want it sorted once, so our licensed plumbers dig out the reason and explain it before naming a fixed figure. They keep stock parts aboard and usually arrive that day.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you take on in Cherry Grove?',
@@ -50,7 +50,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the price of plumbing work in Cherry Grove?',
-        a: 'After we find the cause, your house and the job set one fixed figure. You say yes before anything starts, and it holds even if the work runs long. Saturday and Sunday calls cost what a weekday one would.',
+        a: 'We find the cause first, and then the job itself and the layout of your house set one fixed figure. You say yes before anything starts, and that figure holds even if the work runs long. Saturday and Sunday calls cost what a weekday one would.',
       },
       {
         q: 'Will you rebuild my toilet in Cherry Grove or set a new one?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Highland Heights is the city around Northern Kentucky University, wedged between Fort Thomas, Wilder and Cold Spring, and its emergencies often involve more than one household. Census figures show close to half the homes in buildings of five or more units, a median build year of 1985 and nearly four in ten households renting. That means owners, landlords and managers read this page, and so do tenants, who should alert management and close the fixture valve. Water stops first; a single price gets approved before any repair.',
+    'Highland Heights is the city around Northern Kentucky University, wedged between Fort Thomas, Wilder and Cold Spring, and its emergencies often involve more than one household. Census figures show close to half the homes in buildings of five or more units, a median build year of 1985 and nearly four in ten households renting. That means owners, landlords and managers read this page, and so do tenants, who should alert management and close the fixture valve. Whoever makes the call, the water gets stopped first, and a single price gets approved before any repair begins.',
   emergencyParagraph:
-    'Wastewater climbing out of a tub where a toddler bathes, or a broken line on an upper floor emptying into the apartments underneath, spreads harm hour after hour. The Cincinnati area averages about 100 freezing nights a year, plenty to split pipe near an outside wall. We put a plumber at most doors in Highland Heights that day, weekends too.',
+    'Wastewater climbing out of a tub where a toddler bathes, or a broken line on an upper floor emptying into the apartments underneath, spreads harm hour after hour. Winter adds its own risk, since the Cincinnati area averages about 100 freezing nights a year, plenty to split pipe near an outside wall. When any of that happens, we put a plumber at most doors in Highland Heights that day, weekends too.',
   commonIntro:
     'In Highland Heights, detached houses from the 1960s through the 1990s share the city with apartment buildings, roughly half and half. These four calls keep coming up:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Highland Heights',
-        body: 'Cut off the water first. Houses in Highland Heights usually have the main where the supply line enters, while apartments give each sink and toilet its own small valve and leave the building shutoff to management. Stay off the troubled fixtures and keep kids and pets well clear of sewage. Should you notice a gas smell, step outside and only then call the gas utility or 911. We can coach you over the phone.',
+        body: 'Cut off the water first. Houses in Highland Heights usually have the main where the supply line enters, while apartments give each sink and toilet its own small valve and leave the building shutoff to management. Stay off the troubled fixtures and keep kids and pets well clear of sewage. Should you notice a gas smell, step outside and only then call the gas utility or 911. If you can’t find a valve or aren’t sure what to close, we can coach you over the phone.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Highland Heights Call Us for Emergency Plumbing',

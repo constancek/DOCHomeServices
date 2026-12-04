@@ -39,7 +39,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Loveland',
-        body: 'The lone receptacle a builder left by the slider seldom reaches a grill station, so jobs here often begin with a fresh circuit, switched from the kitchen if you like. It leaves through the rim joist or a soffit, or under a thin strip of turf. GFCI guards every run and sealed boxes hold every splice. Inspection Bureau, Inc. (IBI) inspects electrical work for the city, we pull the permit where one is needed, and pricing comes first.',
+        body: 'The lone receptacle a builder left by the slider seldom reaches a grill station, so jobs here often begin with a fresh circuit, switched from the kitchen if you like. That circuit leaves the house through the rim joist or a soffit, or runs under a thin strip of turf to reach the patio. Because the wiring lives outdoors, GFCI guards every run and sealed boxes hold every splice. Inspection Bureau, Inc. (IBI) inspects electrical work for the city, so we pull the permit where one is needed, and you see our pricing before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How long will a patio lighting job in Loveland take?',
-        a: 'Most patio installs are done in a single day, and a big deck with an outdoor kitchen sits at the long end of that. Hanging lights on a circuit already outside is close to silent work. When a soffit has to open or a stripe of sod has to lift, we say which one before the truck is unloaded.',
+        a: 'Most patio installs are done in a single day, and a big deck with an outdoor kitchen sits at the long end of that. How disruptive the day feels depends on the power: hanging lights on a circuit already outside is close to silent work, while a new run may mean opening a soffit or lifting a stripe of sod, and we say which one before the truck is unloaded.',
       },
       {
         q: 'Do wired deck lights hold up to rain and frost in Loveland?',

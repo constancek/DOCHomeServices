@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, most homes predate 1940, according to Census figures, and almost all are detached houses. That means plaster ceilings, light boxes set long before ceiling fans caught on, and plenty of rooms that have never had a fan. An old box fixed to lath won’t hold a fan’s weight and motion for long, so we fit a fan-rated one where it’s needed. Porch fans need a weather rating. We check the box first, tell you if a wobble only needs tightening, and price it before anything comes down.',
+    'In Moscow, most homes predate 1940, according to Census figures, and almost all are detached houses. That means plaster ceilings, light boxes set long before ceiling fans caught on, and plenty of rooms that have never had a fan. An old box fixed to lath won’t hold a fan’s weight and motion for long, so we fit a fan-rated one where it’s needed, and a fan going out on the porch needs a weather rating as well. We check the box first, tell you if a wobble only needs tightening, and price it before anything comes down.',
   commonIntro:
     'In the old river village of Moscow, these four fan problems come up most.',
   localFaqs: [

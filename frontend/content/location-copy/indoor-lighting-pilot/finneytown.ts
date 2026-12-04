@@ -16,7 +16,7 @@ export const finneytown: LocationServiceCopy = {
     },
     {
       q: 'If I rent in Finneytown, can I book new light fixtures?',
-      a: 'The owner has to approve it and ought to set it up. Ohio’s ORC 5321.04 (A)(4) puts landlords in charge of keeping furnished electrical fixtures in good and safe working order. Lease questions sit with them, not us, so send a written note about any broken light.',
+      a: 'The owner has to approve it and ought to set it up, because Ohio’s ORC 5321.04 (A)(4) puts landlords in charge of keeping furnished electrical fixtures in good and safe working order. Lease questions sit with them, not us, so if a light is broken, send the owner a written note about it.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Finneytown',
-        body: 'Houses from the 1950s handed every room the same treatment, a single box in the center of the ceiling. We sort rooms by what they do. Counters in the kitchen need bright, aimed light, generally recessed lights or a fixture right above where you work. A living room wants layering, a mellow general light plus accent light trained on a bookcase or a wall of family pictures. Bathrooms need crisp light at the mirror, bedrooms softer light. Down in a rec room, light should spread out to every wall. When one fixture fails, a new bulb plus a check of its switch and breaker comes first.',
+        body: 'Houses from the 1950s handed every room the same treatment, a single box in the center of the ceiling, so we start fresh and sort rooms by what they do. Counters in the kitchen need bright, aimed light, generally recessed lights or a fixture right above where you work. A living room wants layering, a mellow general light plus accent light trained on a bookcase or a wall of family pictures. Bathrooms need crisp light at the mirror, bedrooms softer light, and down in a rec room, light should spread out to every wall. If a single fixture stops working, a new bulb plus a check of its switch and breaker comes first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Finneytown',
@@ -39,7 +39,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Finneytown',
-        body: 'A good many of these houses still use the fixtures they were built with, holding old incandescent bulbs. An LED fixture pulls less electricity and keeps glowing many times longer, well suited to a kitchen or a downstairs rec room that’s on after supper. On a stairwell, it means hauling out the ladder far less. We select LED fixtures with a look that belongs in a mid-century room.',
+        body: 'A good many of these houses still use the fixtures they were built with, holding old incandescent bulbs, and those are where an upgrade shows first. An LED fixture pulls less electricity and keeps glowing many times longer, well suited to a kitchen or a downstairs rec room that’s on after supper, and on a stairwell it means hauling out the ladder far less. We select LED fixtures with a look that belongs in a mid-century room.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Indoor Lighting',

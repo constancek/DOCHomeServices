@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Millville heat with electricity, 50.0% by Census figures, so heat pump calls are common here, though that share also counts electric furnaces and baseboard. The village is mostly houses from the 1940s through the 1970s, so many heat pumps were added later to ductwork sized for something else. After the March 2026 Indian Creek flood filled nearly every basement, any air handler that sat in water should be checked before it runs. We find what failed and give you the price before any work.',
+    'Half the homes in Millville heat with electricity, 50.0% by Census figures, so heat pump calls are common here, though that share also counts electric furnaces and baseboard. The village is mostly houses from the 1940s through the 1970s, so many heat pumps were added later to ductwork sized for something else. Water is the other concern: after the March 2026 Indian Creek flood filled nearly every basement, any air handler that sat in water should be checked before it runs. We find what failed and give you the price before any work.',
   emergencyParagraph:
     'Around Millville, overnight lows reach freezing or below on about 100 nights a year, by NOAA normals. A heat pump that quits on one of those nights leaves the house cold by morning, hardest on a baby, a grandparent or someone sick. We come out for heat pumps and air handlers, mostly same day, Saturdays and Sundays too.',
   commonIntro:
@@ -33,11 +33,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'In Millville, look at the thermostat screen first: if it shows cool or off, set it to heat. Hold the filter up to a light; if none shows through, replace it. Two breakers feed the system, one for the outdoor unit and one for the air handler. Kick snow or leaves away from the outdoor cabinet. A white cloud of steam and a frosted coil with the fan stopped is defrost. If the heat comes back on, you don’t need us. Ice that won’t melt, an emergency heat light that won’t go out or a fan that won’t turn means a visit, and we price the fix first.',
+        body: 'In Millville, look at the thermostat screen first: if it shows cool or off, set it to heat. Hold the filter up to a light, and if none shows through, replace it. Two breakers feed the system, one for the outdoor unit and one for the air handler, so check both in the panel. Kick snow or leaves away from the outdoor cabinet, and know that a white cloud of steam and a frosted coil with the fan stopped is just defrost. If the heat comes back on, you don’t need us. Ice that won’t melt, an emergency heat light that won’t go out or a fan that won’t turn means a visit, and we price the fix first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Millville?',
-        body: 'The deciding factor is the heat pump, since a 1960s Millville house says nothing about the unit outside it. When a fan motor or contactor burns out on a heat pump that otherwise runs well, fixing it is the sensible call. Compressor failure is different, and so is refrigerant that drains away again weeks after a recharge; then we write up a repair price and a replacement price for you to compare. An electric bill that jumps during ordinary weather usually means the resistance strips in the air handler are doing the heating. We take care of the permit if you replace.',
+        body: 'The deciding factor is the heat pump, since a house from the 1960s in Millville says nothing about the unit outside it. When a fan motor or contactor burns out on a heat pump that otherwise runs well, fixing it is the sensible call. Compressor failure is different, and so is refrigerant that drains away again weeks after a recharge; then we write up a repair price and a replacement price for you to compare, and we take care of the permit if you replace. Your bill tells part of the story too, because an electric bill that jumps during ordinary weather usually means the resistance strips in the air handler are doing the heating.',
       },
     ],
     whyTitle: 'Why Millville Homeowners Call Us',

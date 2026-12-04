@@ -27,15 +27,15 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Landen',
-        body: 'Yards in Landen usually take uplights on the grown trees, path lights along the front walk and drive, well lights in the foundation beds and spotlights on the front of the house. A backyard running down to the lake suits low path lights and soft accent light. We use LED, which ends the dim, yellow end-of-run look of old halogen kits. Timers, photocells and zones let the front come on at dusk and the back run later, and smart home control or dimming lets you change it with the season. If lights go out, check the transformer’s timer first.',
+        body: 'Yards in Landen usually take uplights on the grown trees, path lights along the front walk and drive, well lights in the foundation beds and spotlights on the front of the house. A backyard running down to the lake suits low path lights and soft accent light instead. We use LED throughout, which ends the dim, yellow end-of-run look of old halogen kits. Timers, photocells and zones let the front come on at dusk and the back run later, and smart home control or dimming lets you change it with the season. If lights go out, check the transformer’s timer before anything else.',
       },
       {
         title: 'Landscape Lighting Design in Landen',
-        body: 'With yards this age, the trees and beds are mature enough to light well, so we layer the design. Accent light picks out the trees and the front of the house, path light marks the walk and any steps to a deck, and feature light falls on stone edging or a retaining wall where the lot slopes toward the water. It should feel natural, with no glare across the lake or into the neighbors’ windows. That brings safer paths, lit entry points, curb appeal and a yard you’ll sit in after dark. We plan the layout with you, then install, conceal and test it.',
+        body: 'With yards this age, the trees and beds are mature enough to light well, so we layer the design. Accent light picks out the trees and the front of the house, path light marks the walk and any steps to a deck, and feature light falls on stone edging or a retaining wall where the lot slopes toward the water. It should feel natural, with no glare across the lake or into the neighbors’ windows. Done that way, the lighting gives you safer paths, lit entry points, curb appeal and a yard you’ll sit in after dark. We plan the layout with you, then install, conceal and test it.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Landen',
-        body: 'Out here a 12-volt transformer steps the house current down, and that low-voltage setup suits nearly every yard by the lake, since it uses little power and is safe around a bed. Lakeside soil rarely dries out, which is where cheap twist-ons turn green and quit, so ours get sealed on cable rated for direct burial. The Warren County Building Department enforces electrical code in Deerfield Township, and line-voltage work or a new circuit gets our permit.',
+        body: 'Out here a 12-volt transformer steps the house current down, and that low-voltage setup suits nearly every yard by the lake, since it uses little power and is safe around a bed. Lakeside soil tests the connections, because it rarely dries out, and that is where cheap twist-ons turn green and quit, so ours get sealed on cable rated for direct burial. The Warren County Building Department enforces electrical code in Deerfield Township, and line-voltage work or a new circuit gets our permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Landscape Lighting',
@@ -48,7 +48,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Why replace a builder kit with LED landscape lights?',
-        a: 'Old kits lose voltage along the run, so the last lights burn dim and yellow. An LED draws so little current that the drop stops mattering, and there are no buried bulbs to replace every couple of seasons. Better connections come with the upgrade too.',
+        a: 'Old kits lose voltage along the run, so the last lights burn dim and yellow. An LED draws so little current that the drop stops mattering, and there are no buried bulbs to replace every couple of seasons. The upgrade brings better connections too, so the far end of the run stays as bright as the start.',
       },
       {
         q: 'How do landscape lights survive winter near the lake?',

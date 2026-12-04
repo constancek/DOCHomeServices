@@ -31,7 +31,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Union',
-        body: 'Houses here are rarely worn out. The issue is that a developer picked the lighting before anyone moved in, and it seldom matches how a family lives in Union. Our process covers a walk-through, a fixture and placement plan, mapping the connections, installation, then a brightness test and a code check. A diode creates light at a semiconductor junction instead of heating a wire until it glows, which keeps it cool, trims the electricity used and stretches the time between replacements, a real gain in a kitchen that stays lit from dinner to bedtime. A dark fixture deserves a new bulb and a look at the breaker first.',
+        body: 'Houses here are rarely worn out. The issue is that a developer picked the lighting before anyone moved in, and it seldom matches how a family lives in Union. Our process covers a walk-through, a fixture and placement plan, mapping the connections, installation, then a brightness test and a code check. A diode creates light at a semiconductor junction instead of heating a wire until it glows, which keeps it cool, trims the electricity used and stretches the time between replacements, a real gain in a kitchen that stays lit from dinner to bedtime. If one of your current fixtures goes dark, try a new bulb and look at the breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Union',
@@ -39,7 +39,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Union',
-        body: 'With kitchen and family room sharing one open space in so many houses in Union, two tones can clash. Around 3000K over the counters reads clean and bright, and a high-CRI lamp stops dinner looking dull and grey. Over the sofa, a softer amber tone feels calmer. The garage can take the cold, blue end of the range. A dimmer helps the open plan shift from cooking to evening.',
+        body: 'With kitchen and family room sharing one open space in so many houses in Union, two tones can clash, so each zone gets its own. Around 3000K over the counters reads clean and bright, and a high-CRI lamp stops dinner looking dull and gray. Over the sofa, a softer amber tone feels calmer, while the garage can take the cold, blue end of the range. A dimmer helps the open plan shift from cooking to evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for LED Lighting',
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED work for a house in Union?',
-        a: 'The lamps and fittings cost little now, so the quote mostly covers labour and wiring for cans, cabinet strips, any new circuit or dimmers that must be replaced. You get one flat number before work, shaped by the fixture count, how tricky the install is and the lighting style, and qualifying homeowners can finance.',
+        a: 'You get one flat number before work, shaped by the fixture count, how tricky the install is and the lighting style. The lamps and fittings cost little now, so the quote mostly covers labor and wiring for cans, cabinet strips, any new circuit or dimmers that must be replaced, and qualifying homeowners can finance.',
       },
       {
         q: 'What makes LED bulbs flicker on a builder’s dimmer?',

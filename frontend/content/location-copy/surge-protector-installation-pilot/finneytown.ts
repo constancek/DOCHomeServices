@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'In Finneytown, the median house was built in 1959, and over half went up in the 1940s and 1950s, by Census figures. Close to nine in ten are detached. Most of those ranches began without central air, and many now run a new condenser and a high-efficiency furnace off the original box. Room in that panel can be scarce, so it gets the first look. If good strips would cover you, we say so, and you get a price up front.',
+    'In Finneytown, the median house was built in 1959, and over half went up in the 1940s and 1950s, by Census figures, with close to nine in ten detached. Most of those ranches began without central air, and many now run a new condenser and a high-efficiency furnace off the original box, so room in that panel can be scarce and it gets the first look. If good strips would cover you, we say so, and you get a price up front.',
   commonIntro:
     'In a ranch from the 1950s that has since picked up modern heating and cooling, surge trouble tends to look like this.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Finneytown',
-        body: 'A lot of owners in Finneytown have already paid for a new furnace and condenser, so that’s where an unguarded panel costs the most. Lightning gets the blame, but the usual culprit is a steady drip of small surges from the grid and from big motors starting up. Each one wears a little more off a control board. A unit at the breaker box sends the excess to ground right where power divides into circuits. The furnace and air conditioner are spared, the appliances hold up longer, and an old house is less likely to see a fire from a spike.',
+        body: 'A lot of owners in Finneytown have already paid for a new furnace and condenser, so that’s where an unguarded panel costs the most. Lightning gets the blame, but the usual culprit is a steady drip of small surges from the grid and from big motors starting up, and each one wears a little more off a control board. A unit at the breaker box sends the excess to ground right where power divides into circuits, so the furnace and air conditioner are spared, the appliances hold up longer, and an old house is less likely to see a fire from a spike.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Finneytown',
@@ -35,7 +35,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Finneytown',
-        body: 'First we make sure the box has room and a proper place for the device. A 1950s panel that’s full or failing gets handled through Electrical Panel Replacement before the surge work, if you decide to go ahead. The installation meets code and the maker’s instructions. Inspection Bureau, Inc. (IBI) covers the electrical permit and inspection in the township, and we look after both.',
+        body: 'First we make sure the box has room and a proper place for the device. A 1950s panel that’s full or failing gets handled through Electrical Panel Replacement before the surge work, if you decide to go ahead with it. Once the panel is ready, the installation meets code and the maker’s instructions. Inspection Bureau, Inc. (IBI) covers the electrical permit and inspection in the township, and we look after both.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Surge Protection',

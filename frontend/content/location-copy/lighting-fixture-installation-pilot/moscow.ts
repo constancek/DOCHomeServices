@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Moscow',
-        body: 'Plenty of houses in Moscow keep a few very old fixtures, and replacing them can make a room feel new again. If one stays dark, try another bulb, test the switch, check that breaker, and see whether any dimmer is labelled for LED. Lowering the old fixture lets us study its box, that aging wire insulation and whether a ground exists anywhere. We update whatever falls short of code, then secure your new fixture, connect it and test it at the switch before we leave.',
+        body: 'Plenty of houses in Moscow keep a few very old fixtures, and replacing them can make a room feel new again. Before you blame a fixture that stays dark, try another bulb, test the switch, check that breaker, and see whether any dimmer is labeled for LED. Once we lower the old fixture, we can study its box, that aging wire insulation and whether a ground exists anywhere, since those decide what the new one needs. We update whatever falls short of code, then secure your new fixture, connect it and test it at the switch before we leave.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Moscow',
@@ -35,7 +35,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Moscow',
-        body: 'Modern fixtures take LED lamps, which run on little power, stay cool and rarely need replacing, a real help on tall old ceilings. Small kitchens do well with one strong ceiling fixture plus a light above the sink. Dining rooms want a fixture over the table. Living rooms get a ceiling light with lamps or sconces, and narrow halls get one well-placed fixture.',
+        body: 'Modern fixtures take LED lamps, which run on little power, stay cool and rarely need replacing, a real help on tall old ceilings where every bulb change means a ladder. Each room then wants its light in a different place. Small kitchens do well with one strong ceiling fixture plus a light above the sink, and dining rooms want a fixture over the table. Living rooms get a ceiling light with lamps or sconces, and narrow halls get one well-placed fixture.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Light Fixtures',

@@ -27,11 +27,11 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Westwood',
-        body: 'An air test opens every visit. It measures dust and particles, humidity in living areas and any basement, and signs of moisture such as window condensation or damp drywall. After that we look over the filter, the ducts and the furnace, heat pump or air handler. A house from the 1950s and a 1970s apartment have different problems, so the recommendation follows the readings for that home. Every item is priced flat, landlords approve work in their units, and nothing is installed without a clear yes.',
+        body: 'An air test opens every visit. It measures dust and particles, humidity in living areas and any basement, and signs of moisture such as window condensation or damp drywall. With those readings in hand we look over the filter, the ducts and the furnace, heat pump or air handler to find where the trouble starts. A house from the 1950s and a 1970s apartment have different problems, so the recommendation follows the readings for that home rather than a set package. Each item on it is priced flat, landlords approve work in their units, and nothing is installed without a clear yes.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment pays off when allergies or asthma affect someone at home, when a basement smells musty, when pets live in the house, when dust is back almost as soon as you clean, or when dry winter air leaves skin cracked. Tight apartments that hold stale air are another good fit. It’s not worth paying for when the filter is clogged; a clean one may be the entire fix. A stuffy single room can do with a portable unit. A leak that’s growing mold needs repairing first. Tenants and owners alike can change dirty filters, run exhaust fans and keep vents clear.',
+        body: 'Equipment pays off when allergies or asthma affect someone at home, when a basement smells musty, when pets live in the house, when dust is back almost as soon as you clean, or when dry winter air leaves skin cracked. Tight apartments that hold stale air are another good fit. It’s not worth paying for when the filter is clogged, because a clean one may be the entire fix, and a stuffy single room can do with a portable unit. A leak that’s growing mold needs repairing before any equipment goes in. Meanwhile, tenants and owners alike can change dirty filters, run exhaust fans and keep vents clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Westwood',

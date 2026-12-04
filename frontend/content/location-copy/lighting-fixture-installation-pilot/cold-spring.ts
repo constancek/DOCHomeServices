@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has grown along Alexandria Pike, and Census data puts the median home at 1999, with close to half built since 2000. For lighting that means grounded wiring, boxes we can work with, two-storey foyers and kitchens built around an island. What still shapes the job is whether the box can carry the new piece, whether a ground is present and whether the light is new to the spot. Lots of bedrooms here have only a switched outlet. We open things up and quote before any work starts.',
+    'Cold Spring has grown along Alexandria Pike, and Census data puts the median home at 1999, with close to half built since 2000. For lighting that means grounded wiring, boxes we can work with, two-story foyers and kitchens built around an island. What still shapes the job is whether the box can carry the new piece, whether a ground is present and whether the light is new to the spot, and that last question comes up often, because lots of bedrooms here have only a switched outlet. We open things up and quote before any work starts.',
   commonIntro:
     'From detached houses to the townhouse blocks of Cold Spring, these four light fixture jobs top the list.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Cold Spring',
-        body: 'Lots of homes in Cold Spring still have the basic domes the builder picked, and swapping them is a fast way to make a room look finished. If one goes dark, change the bulb, flip the switch, check the breaker, and pair LED bulbs with a dimmer meant for them. When the builder light comes off, we confirm the box is solid, the splices are tight and the ground is attached. Anything that misses code is fixed. The new fixture then goes up level, is wired in and gets a test from the wall switch.',
+        body: 'Lots of homes in Cold Spring still have the basic domes the builder picked, and swapping them is a fast way to make a room look finished. If one of those domes goes dark first, change the bulb, flip the switch, check the breaker, and pair LED bulbs with a dimmer meant for them. When we take the builder light down, we confirm the box is solid, the splices are tight and the ground is attached, and anything that misses code is fixed. The new fixture then goes up level, is wired in and gets a test from the wall switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Cold Spring',
-        body: 'A chandelier, or anything else with weight to it, needs a box listed for that load, and a fan-light combo needs a fan-listed box. In a tall foyer that rule matters, because the box up there may have been chosen for a small builder light. The older homes in Cold Spring can lack a ceiling ground, and we add one where a fixture calls for it. A brand-new light location involves new cable, a switch where needed and a permit in most places here. Filing that permit is our job.',
+        body: 'A chandelier, or anything else with weight to it, needs a box listed for that load, and a fan-light combo needs a fan-listed box. In a tall foyer that rule matters, because the box up there may have been chosen for a small builder light. Grounding is the other thing we look at, since the older homes in Cold Spring can lack a ceiling ground, and we add one where a fixture calls for it. A brand-new light location involves new cable, a switch where needed and a permit in most places here, and filing that permit is our job.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Cold Spring',
-        body: 'New fixtures are made for LED bulbs, which keep light steady, cut electricity use, stay cool and rarely need replacing. In an island kitchen in Cold Spring, recessed or flush lights overhead pair with pendants low over the counter. Dining tables need their own light, and a living room that only had a switched lamp changes completely with a ceiling fixture.',
+        body: 'New fixtures are made for LED bulbs, which keep light steady, cut electricity use, stay cool and rarely need replacing. Where they go depends on the room. In an island kitchen in Cold Spring, recessed or flush lights overhead pair with pendants low over the counter, and dining tables need their own light. A living room that only had a switched lamp changes completely with a ceiling fixture.',
       },
     ],
     whyTitle: 'Why Townhouse Owners and Homeowners in Cold Spring Choose Us for Light Fixtures',

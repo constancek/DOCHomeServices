@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Clifton was a village of its own until Cincinnati annexed it in 1893, and by Census figures more than six in ten of its homes predate 1940, with old joints that invite roots. Over a third sit in buildings of ten or more units, where one choked line stops a stack of apartments. With nearly two in three households renting, this page speaks to owners and landlords, and tenants should tell management. The camera also shows when the public sewer is to blame. You approve the written figure first.',
+    'Clifton was a village of its own until Cincinnati annexed it in 1893, and by Census figures more than six in ten of its homes predate 1940, with old joints that invite roots. Over a third sit in buildings of ten or more units, where one choked line stops a stack of apartments. With nearly two in three households renting, this page speaks to owners and landlords, and tenants should tell management. When an owner calls, the camera shows whether the trouble is in the building’s own line or the public sewer, and you approve the written figure first.',
   emergencyParagraph:
     'In Clifton, sewage on a basement floor is a health hazard, so keep children and pets out and silence every tap and toilet. If it still rises and the main valve is reachable dry, shut it. MSD wants a backup reported within 48 hours, so phone it in early. A plumber usually reaches Clifton that same day, weekends too.',
   commonIntro:
@@ -10,7 +10,7 @@ export const clifton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who do I tell if sewage comes up in my apartment in Clifton?',
-      a: 'Your landlord or the building manager, in writing, and right away. Use as little water as you can until it is cleared. Ohio’s ORC 5321.04 (A)(4) leaves landlords answerable for furnished plumbing staying sound and usable. Lease disputes fall outside our trade, sewer pipe falls inside it, and it’s the owner who calls us out.',
+      a: 'Tell your landlord or the building manager right away, and put it in writing. Until the line is cleared, use as little water as you can, since every flush or shower adds to what comes up. Ohio’s ORC 5321.04 (A)(4) leaves landlords answerable for furnished plumbing staying sound and usable, so it’s the owner who calls us out. Lease disputes fall outside our trade, but the sewer pipe falls inside it.',
     },
     {
       q: 'How can I tell if a backup in Clifton is the city sewer or my own lateral?',
@@ -33,7 +33,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Clifton',
-        body: 'In Clifton, every job begins with a camera fed in at the cleanout, its picture on a screen the owner can watch. A cable cutter frees roots and a jetter scours grease. The camera then makes a second pass, checking the walls beyond the clog. Failed pipe gets priced in writing before any excavation. An old lateral that kept its roundness can frequently take a liner, and a caved or split length is cut away and renewed. We record which side of the property line the break sits on, and the building owner keeps the photographs and video.',
+        body: 'In Clifton, every job begins with a camera fed in at the cleanout, its picture on a screen the owner can watch. Depending on what it shows, a cable cutter frees roots or a jetter scours grease, and the camera then makes a second pass to check the walls beyond the clog. If the pipe itself has failed, the fix is priced in writing before any excavation: an old lateral that kept its roundness can frequently take a liner, and a caved or split length is cut away and renewed. We record which side of the property line the break sits on, and the building owner keeps the photographs and video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Clifton',
@@ -50,7 +50,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'What does a sewer backup repair in Clifton usually cost?',
-        a: 'The cause sets it. Cutting roots out of one clay joint is a modest job; replacing a cracked run of lateral beneath a front walk is not. Phone quotes that change at the curb aren’t how we price. After the camera you see a written flat rate to approve, and qualifying homeowners can finance.',
+        a: 'The cause sets it. Cutting roots out of one clay joint is a modest job, while replacing a cracked run of lateral beneath a front walk is not, so a phone quote would only change once we reached the curb, and that isn’t how we price. After the camera inspection you see a written flat rate to approve, and qualifying homeowners can finance.',
       },
       {
         q: 'Will fixing my sewer line in Clifton mean digging?',

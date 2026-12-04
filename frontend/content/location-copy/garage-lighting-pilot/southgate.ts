@@ -8,7 +8,7 @@ export const southgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a townhouse garage in Southgate get better lighting?',
-      a: 'Yes, as long as the association allows changes to the unit’s garage and any outside fixtures. Inside, we can swap the single ceiling light for spread-out LED fixtures on the existing circuit. Outside lights shared with neighbors usually need the association’s approval first, so check with them before we schedule.',
+      a: 'Yes, as long as the association allows changes to the unit’s garage and any outside fixtures. Inside, we can swap the single ceiling light for spread-out LED fixtures on the existing circuit. Outside is where the association usually comes in, since lights shared with neighbors need its approval first, so check with them before we schedule.',
     },
     {
       q: 'Can a tenant book garage lighting work in Southgate?',
@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Southgate',
-        body: 'Builders here mostly gave each garage one dome centered overhead, so whoever stands at a bench eclipses it. Staggering fixtures across rafters and toward side walls lights shelving, workbench and that strip beside your car door. In a one-car garage doubling as a storeroom, even coverage reveals bins, bicycles and that step up into your hallway, so fewer people stumble or drop a hammer. Every fixture gets aimed until corners glow. Plan on a few hours for most jobs, varying with fixture numbers and wire routes.',
+        body: 'Builders here mostly gave each garage one dome centered overhead, so whoever stands at a bench eclipses it. Staggering fixtures across rafters and toward side walls lights shelving, workbench and that strip beside your car door, and every fixture gets aimed until corners glow. In a one-car garage doubling as a storeroom, that even coverage reveals bins, bicycles and the step up into your hallway, so fewer people stumble or drop a hammer. Plan on a few hours for most jobs, varying with fixture numbers and wire routes.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Southgate',
-        body: 'Sealed lamps flanking your overhead door, plus motion sensors beside that front walk, let you ease into a short Campbell County driveway and find your keys at the entry without fumbling. Prewar garages commonly ride on one breaker shared with half that house. When it trips under load, a dedicated circuit gets priced before we begin. Bench receptacles fitted on that trip avoid paying for another visit and permit, which we file wherever required.',
+        body: 'Sealed lamps flanking your overhead door, plus motion sensors beside that front walk, let you ease into a short Campbell County driveway and find your keys at the entry without fumbling. Inside, the wiring is often the limit, because prewar garages commonly ride on one breaker shared with half the house. When it trips under load, a dedicated circuit gets priced before we begin, and bench receptacles fitted on that same trip avoid paying for another visit and permit, which we file wherever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does garage lighting cost in Southgate?',
-        a: 'You approve one fixed figure ahead of any drilling. Fixture quantity, mounting spots, wire routes from your panel and whether that garage deserves its own breaker drive it. Driveway lamps fold into that same quote, and qualifying homeowners may finance it.',
+        a: 'You approve one fixed figure ahead of any drilling. It is driven by fixture quantity, mounting spots, wire routes from your panel and whether that garage deserves its own breaker. Driveway lamps fold into that same quote, and qualifying homeowners may finance it.',
       },
       {
         q: 'How long will a garage lighting install take in Southgate?',

@@ -12,7 +12,7 @@ export const terracePark: LocationServiceCopy = {
     },
     {
       q: 'Do I need the landlord’s okay to add lights to a rented house in Terrace Park?',
-      a: 'Yes. Ohio’s ORC 5321.04 (A)(4) leaves the landlord responsible for keeping supplied electrical fixtures in good and safe working order, so any new garden lamp or wiring is the owner’s choice, and the owner arranges our visit. Renters can still replace a bulb. We install lights, not leases.',
+      a: 'Yes. Ohio’s ORC 5321.04 (A)(4) leaves the landlord responsible for keeping supplied electrical fixtures in good and safe working order, so any new garden lamp or wiring is the owner’s choice, and the owner arranges our visit. Renters can still replace a bulb. Our part is the installation itself, so the lease conversation stays between you and the owner.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Terrace Park',
-        body: 'Garden lamps and house lamps get wired differently. Path lamps through the perennials, spots at the base of a big shade tree, stair lamps on garden steps and well lamps against a stone wall all run low voltage from a 12-volt transformer, which keeps running costs low and digging safe. Porch lamps, a side-door lantern and motion-activated security heads fasten to the house as line-voltage pieces. Any exterior piece needs a wet-location listing. We mount LED only. When an old porch lamp quits, try a fresh bulb and check the switch, breaker and any GFCI first.',
+        body: 'Garden lamps and house lamps get wired differently. Path lamps through the perennials, spots at the base of a big shade tree, stair lamps on garden steps and well lamps against a stone wall all run low voltage from a 12-volt transformer, which keeps running costs low and digging safe. Porch lamps, a side-door lantern and motion-activated security heads fasten to the house as line-voltage pieces. Whichever group a piece belongs to, if it sits outdoors it needs a wet-location listing, and we mount LED only. Before calling about an old porch lamp that quits, try a fresh bulb and check the switch, breaker and any GFCI, since a simple fault there can look like a dead fixture.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Terrace Park',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of outdoor lighting in Terrace Park?',
-        a: 'How many lamps and which style, household current or a low-voltage transformer, how far cable must wind through the garden, how much of it is buried and whether an added circuit is needed. You approve one flat figure before we start, and qualifying homeowners can use financing.',
+        a: 'The cost depends on how many lamps you want and which style, whether they run on household current or a low-voltage transformer, how far cable must wind through the garden, how much of it is buried and whether an added circuit is needed. Once those are settled on the walk, you approve one flat figure before we start, and qualifying homeowners can use financing.',
       },
       {
         q: 'How long will a garden lighting install take in Terrace Park?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Pipe calls in North College Hill keep coming back to galvanized steel. Census figures put the city’s median house at 1952, with about half of all housing built in the 1940s and 1950s, when galvanized supply was still standard, and that pipe has been rusting shut ever since. Eight homes in ten are detached houses and more than four in ten are rented, so landlords make many of these calls. Before we cut, you get a fixed written price.',
+    'Pipe calls in North College Hill keep coming back to galvanized steel. Census figures put the city’s median house at 1952, with about half of all housing built in the 1940s and 1950s, when galvanized supply was still standard, and that pipe has been rusting shut ever since. Eight homes in ten are detached houses and more than four in ten are rented, so landlords make many of these calls, and whoever calls gets a fixed written price before we cut.',
   emergencyParagraph:
-    'When a pipe splits, water keeps pouring into the walls and the basement until the main is shut, so show everyone in the house where the valve sits. Damp drywall breeds mold, which hits people with asthma hardest. In North College Hill, we reach most burst lines that same day, and weekends make no difference.',
+    'When a pipe splits, water keeps pouring into the walls and the basement until the main is shut, so show everyone in the house where the valve sits before it’s needed. The longer drywall stays damp, the better the odds that mold takes hold, and that hits people with asthma hardest. In North College Hill, we reach most burst lines that same day, and weekends make no difference.',
   commonIntro:
     'Mid-century houses in North College Hill usually reveal failing pipe through one of these four signs.',
   localFaqs: [

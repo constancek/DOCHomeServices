@@ -28,7 +28,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Elmwood Place',
-        body: 'Lots of kitchens and baths in Elmwood Place were finished long before anyone fitted GFCIs, and code now expects them there and in basements, garages and outside walls. A GFCI measures current leaving on the hot side and arriving back on the neutral. Once those drift apart, electricity is escaping, maybe through someone’s hand, and it opens the circuit quickly. It can’t tell whether anything is wet. Water just makes that escape far more likely. Inside a crowded rental, USB receptacles free up sockets for phones and tablets, which is handy and no more than that.',
+        body: 'Lots of kitchens and baths in Elmwood Place were finished long before anyone fitted GFCIs, and code now expects them there and in basements, garages and outside walls. A GFCI measures current leaving on the hot side and arriving back on the neutral. Once those drift apart, electricity is escaping, maybe through someone’s hand, and it opens the circuit quickly. It can’t tell whether anything is wet; water just makes that escape far more likely. Inside a crowded rental, USB receptacles free up sockets for phones and tablets, which is handy and no more than that.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Elmwood Place',

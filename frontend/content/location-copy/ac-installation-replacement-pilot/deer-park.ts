@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median house in Deer Park at 1947, and 77.2% of homes predate 1960, so central air here nearly always came as an add-on. Expect ducts squeezed between joists and through low attics, a basement gas furnace carrying the cooling coil, and a condenser parked close to the lot line. A few houses still have no ductwork and need new runs or ductless heads. Gas heats most homes, so new systems usually pair with a gas furnace. If a repair will do, we say so first.',
   emergencyParagraph:
-    'Grandparents, infants and anyone ill or with breathing problems feel a summer outage first, and roughly 21 days annually reach 90F around Deer Park, per the National Weather Service. If something smells burnt or the breaker won’t stay set, keep it off. Weekends included, most calls end with a replacement that day when it’s stocked.',
+    'Grandparents, infants and anyone ill or with breathing problems feel a summer outage first, and roughly 21 days annually reach 90F around Deer Park, per the National Weather Service. If something smells burnt or the breaker won’t stay set, keep the system off until we see it. Most calls, weekends included, end with a replacement that day when the unit is stocked.',
   commonIntro:
     'In Deer Park, postwar houses usually show they need a new AC in one of these ways:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Deer Park, and When a Repair Will Do',
-        body: 'A 1947 house can easily have a condenser installed last spring, so the equipment is judged by itself. If it’s fairly young and one component has quit, maybe a capacitor, the fan motor, the contactor or a leaking fitting, repairing is right, and the estimate says so in writing. A failed compressor, a coil leaking in more than one spot, a system breaking down every summer or parts no supplier carries make replacement the better call. Rooms staying hot after each repair point there too. Spring replacements avoid July surprises. Both prices come to you.',
+        body: 'A 1947 house can easily have a condenser installed last spring, so the equipment is judged on its own. If it’s fairly young and one component has quit, maybe a capacitor, the fan motor, the contactor or a leaking fitting, repairing is right, and the estimate says so in writing. A failed compressor, a coil leaking in more than one spot, a system breaking down every summer or parts no supplier carries make replacement the better call, and rooms that stay hot after each repair point the same way. If you do replace, a spring swap spares you a surprise in July. Either way, both prices come to you.',
       },
       {
         title: 'Choosing the Right New AC in Deer Park',
-        body: 'Copying the old unit’s size is how houses end up with an AC that roars on and off. We work out the heat each room gains on a summer day, because oversized systems cool unevenly and leave damp air behind. Ducts added decades after the walls went up get checked for size and leaks. The condenser is matched to the coil sitting on your gas furnace and set on a level pad with proper clearance from the fence or neighbor. Older panels may need a new circuit. We remove the old unit and recover its refrigerant.',
+        body: 'Copying the old unit’s size is how houses end up with an AC that roars on and off. We work out the heat each room gains on a summer day, because oversized systems cool unevenly and leave damp air behind. Ducts added decades after the walls went up get checked for size and leaks. The condenser is matched to the coil sitting on your gas furnace and set on a level pad with proper clearance from the fence or neighbor. On the electrical side, older panels may need a new circuit, and once the new system is in, we remove the old unit and recover its refrigerant.',
       },
       {
         title: 'Financing a New AC in Deer Park',
@@ -42,7 +42,7 @@ export const deerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for AC Installation',
     whyParagraph:
-      'Low attics, basement furnaces and tight postwar side yards describe most of our installs in Deer Park. Our family has run the company since 1993, technicians carry licenses and insurance, and the price is fixed before anyone starts.',
+      'Low attics, basement furnaces and tight postwar side yards describe most of our installs in Deer Park, and we plan each AC around them. Our family has run the company since 1993, the technicians doing the work carry licenses and insurance, and the price is fixed before anyone starts.',
     sharedFaqs: [
       {
         q: 'How much is a new AC in Deer Park?',

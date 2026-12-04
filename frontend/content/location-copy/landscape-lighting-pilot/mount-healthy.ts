@@ -27,11 +27,11 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Mount Healthy',
-        body: 'Compact lots in this city want compact gear. Low mushroom-style lamps mark the walk, a louvered step light tucks under the stoop’s nosing, and a single beam rakes the front of the house or a favorite tree. In-ground well lamps suit a bed where the mower keeps catching stakes, and a small wall fixture can cover the back gate. We fit LED everywhere, since its tiny draw keeps the lamp at the far corner as strong as the one by the steps. Dusk sensors, timers and motion sensing are all options. A dark system often traces back to the timer dial, a tripped GFCI or the breaker.',
+        body: 'Compact lots in this city want compact gear. Low mushroom-style lamps mark the walk, a louvered step light tucks under the stoop’s nosing, and a single beam rakes the front of the house or a favorite tree. In-ground well lamps suit a bed where the mower keeps catching stakes, and a small wall fixture can cover the back gate. We fit LED everywhere, since its tiny draw keeps the lamp at the far corner as strong as the one by the steps. Dusk sensors, timers and motion sensing are all options, and when a system goes dark, the cause often traces back to that timer dial, a tripped GFCI or the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Mount Healthy',
-        body: 'Restraint looks best on a smaller lot. The route to the door gets lit first, so nobody misses a step. Then a gentle glow goes on the façade or one tree, and if the beds deserve it, a little light on the plantings. Beams stay pointed away from the sidewalk and the house next door. The result is a front that feels warm instead of floodlit, fewer stumbles, the back door and side yard no longer pitch black, and a deep backyard that is pleasant on summer evenings. Fixtures go in solidly, cable runs out of sight, and each one is tested after nightfall.',
+        body: 'Restraint looks best on a smaller lot. The route to the door gets lit first, so nobody misses a step, then a gentle glow goes on the façade or one tree, and if the beds deserve it, a little light on the plantings. Beams stay pointed away from the sidewalk and the house next door. The result is a front that feels warm instead of floodlit, fewer stumbles, the back door and side yard no longer pitch black, and a deep backyard that is pleasant on summer evenings. Fixtures go in solidly, cable runs out of sight, and we test each one after nightfall to see the effect as you will.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mount Healthy',
@@ -52,7 +52,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Do buried yard lights last through the freeze in Mount Healthy?',
-        a: 'They do when built for it. By NOAA counts, CVG logs about 100 nights a year at or below freezing. Cable rated for burial, fixtures rated for wet locations and sealed joints handle that well. The usual casualties are indoor-grade connectors in soil and transformers buried by shoveled snow.',
+        a: 'They do when built for it, and they need to be, since by NOAA counts CVG logs about 100 nights a year at or below freezing. Cable rated for burial, fixtures rated for wet locations and sealed joints handle that well. The usual casualties are indoor-grade connectors left in soil and transformers buried by shoveled snow.',
       },
     ],
   },

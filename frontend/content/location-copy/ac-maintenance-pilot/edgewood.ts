@@ -31,7 +31,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its keep on an AC with no paperwork behind it, a house you moved into this year, a unit leaving water on the floor, a fresh rattle or squeal, or a bedroom that lags the rest of the house. It’s a waste on a system we tuned up less than a year ago that still behaves. A dead AC, or lines coated in ice, needs AC Repair rather than maintenance. When we’ve already said the unit is near the end, spend on AC Installation & Replacement instead. On your own, swap the filter as it greys, mow away from the condenser and keep registers clear.',
+        body: 'A tune-up earns its keep on an AC with no paperwork behind it, a house you moved into this year, a unit leaving water on the floor, a fresh rattle or squeal, or a bedroom that lags the rest of the house. It’s a waste on a system we tuned up less than a year ago that still behaves. Some problems are past what maintenance can do: a dead AC, or lines coated in ice, needs AC Repair, and when we’ve already said the unit is near the end, spend on AC Installation & Replacement instead. On your own, swap the filter as it turns gray, mow away from the condenser and keep registers clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Edgewood',

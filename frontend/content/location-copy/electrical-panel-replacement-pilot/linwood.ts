@@ -29,11 +29,11 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Linwood',
-        body: 'For a prewar house, a new panel is often the first time it can carry modern loads properly. Cooling, an electric range, a heat pump or a car charger each get a circuit of their own. Fuses come out and breakers go in, so an overload means flipping a breaker, not hunting for a spare fuse. Every circuit is labeled, and in a double each unit has its own clearly marked panel. Buyers and their home inspectors always open the panel in a house this old, and a current one leaves less to argue over. Fewer repair calls follow.',
+        body: 'For a prewar house, a new panel is often the first time it can carry modern loads properly, because cooling, an electric range, a heat pump or a car charger each get a circuit of their own. Fuses come out and breakers go in, so an overload means flipping a breaker, not hunting for a spare fuse. Every circuit is labeled, and in a double each unit has its own clearly marked panel. That order pays off later too: buyers and their home inspectors always open the panel in a house this old, and a current one leaves less to argue over, while you live there with fewer repair calls.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Linwood',
-        body: 'Even in Linwood, not every old panel has to go, and testing is how we tell. A worn-out breaker, a screw terminal that loosened and browned, or one circuit with a fault can be fixed on its own. We recommend replacing a fuse box, a panel with no space for circuits the house now needs, anything with burn damage, or equipment so old its parts aren’t made. You pick between the two prices. Before calling, reset a tripped breaker and watch it for a while. Then press the button on each GFCI in the kitchen, bath, basement and yard, since one may control several more.',
+        body: 'Even in Linwood, not every old panel has to go, and testing is how we tell. A worn-out breaker, a screw terminal that loosened and browned, or one circuit with a fault can be fixed on its own. We recommend replacing a fuse box, a panel with no space for circuits the house now needs, anything with burn damage, or equipment so old its parts aren’t made. You pick between the two prices. A dead circuit is sometimes simpler than either, so before calling, reset a tripped breaker and watch it for a while, then press the button on each GFCI in the kitchen, bath, basement and yard, since one may control several more.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Linwood',

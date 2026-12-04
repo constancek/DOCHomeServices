@@ -27,20 +27,20 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Riverside',
-        body: 'Draining comes first, with the sediment rinsed out until the hose runs clear. That sediment is minerals from ordinary water, and as it piles up the burner or elements struggle to heat through it, so the tank gets loud and the hot water fades early. Then we inspect the anode, the rod that’s meant to corrode ahead of the tank, and quote one if it’s down to bare wire. The T&P valve gets lifted and its discharge pipe followed. Gas heaters: burner, pilot, vent, gas line. Electric: elements and their controls. Closet units get their pan and pan drain checked. Nothing changes until you approve the price.',
+        body: 'Draining comes first, with the sediment rinsed out until the hose runs clear. That sediment is minerals from ordinary water, and as it piles up the burner or elements struggle to heat through it, so the tank gets loud and the hot water fades early. Then we inspect the anode, the rod that’s meant to corrode ahead of the tank, and quote one if it’s down to bare wire. The T&P valve gets lifted and its discharge pipe followed. On gas heaters we check the burner, pilot, vent and gas line, and on electric ones the elements and their controls, while closet units also get their pan and pan drain checked. Nothing changes until you approve the price.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord in Riverside, the yearly round makes the most sense when a building has several closet tanks of the same age. It also earns its keep on any working heater nobody has drained, a condo or house bought without records, and a tank that’s just begun to rumble. It doesn’t earn its keep on a tank leaking through its body; that one needs replacing. Rusty hot water or a heater close to done is similar: we’d tell you to bank the money for a new one. Handy owners can open the drain between visits if the valve turns easily. We recommend one visit yearly.',
+        body: 'For a landlord in Riverside, the yearly round makes the most sense when a building has several closet tanks of the same age. It also earns its keep on any working heater nobody has drained, a condo or house bought without records, and a tank that’s just begun to rumble. It doesn’t earn its keep on a tank leaking through its body, because that one needs replacing, and rusty hot water or a heater close to done is similar: we’d tell you to bank the money for a new one. Between visits, handy owners can open the drain if the valve turns easily, and we recommend one visit yearly.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Riverside',
-        body: 'Electric heat is close to as common as gas in Riverside, so electric tanks turn up a lot; they get the flush, the anode check and a meter on each element. Gas tanks get the same flush and anode work plus burner and venting. Tankless heaters are descaled by circulating a cleaning solution through the heat exchanger, and the inlet screen gets rinsed. When a closet tank is due for replacement, tankless can be worth a look.',
+        body: 'Electric heat is close to as common as gas in Riverside, so electric tanks turn up a lot, and they get the flush, the anode check and a meter on each element. Gas tanks get the same flush and anode work, plus a look at the burner and venting. Tankless heaters are descaled by circulating a cleaning solution through the heat exchanger, and the inlet screen gets rinsed. With upkeep that simple, tankless can be worth a look when a closet tank is due for replacement.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Riverside Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Apartment closet heaters and basement tanks in the houses along the river are regular work for us in Riverside. Licensed, insured, background-checked technicians, and a flat price you sign off on before anything starts.',
+      'Apartment closet heaters and basement tanks in the houses along the river are regular work for us in Riverside. The technicians we send are licensed, insured and background-checked, and you sign off on a flat price before anything starts.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance run in Riverside?',

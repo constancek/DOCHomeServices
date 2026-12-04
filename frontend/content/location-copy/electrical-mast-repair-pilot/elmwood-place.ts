@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Nearly a thousand homes sit inside Elmwood Place, a village you can walk end to end, and about three in five of them predate 1940, Census numbers show. Up top on those old frames, the pipe frequently pierces the shingles, and its cable has hung there for generations. Doubles and four-family buildings are everywhere, so one crooked mast can darken several kitchens at once. Our electrician follows the wires from the weatherhead into the panel, then names a price to the owner before work.',
+    'Nearly a thousand homes sit inside Elmwood Place, a village you can walk end to end, and Census numbers show about three in five of them predate 1940. On frames that old, the mast pipe frequently pierces the shingles, and the cable running to it has often hung there for generations. Because doubles and four-family buildings are everywhere, one crooked mast can darken several kitchens at once rather than just one. Our electrician follows the wires from the weatherhead down into the panel to see everything the repair touches, then names a price to the owner before work starts.',
   emergencyParagraph:
-    'Ring us urgently when a branch has torn off the mast, the weatherhead fizzes with sparks or one floor of a double drops out. Stay well back from any fallen line and phone your utility, as it may still be live. Anything wrong on the house end, we normally reach that same day, Sundays no different.',
+    'Ring us urgently when a branch has torn off the mast, the weatherhead fizzes with sparks or one floor of a double drops out. Stay well back from any fallen line and phone your utility, as it may still be live. Damage on the house end is ours to fix, and we normally reach it that same day, Sundays no different.',
   commonIntro:
     'Up and down the tight village blocks of Elmwood Place, tenants and owners describe these to us most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Elmwood Place',
-        body: 'Storms cause most of the mast damage we find around Elmwood Place. A branch dropping onto the overhead wires pulls on the mast, because the pole is never the part that gives. Sustained wind does the same over many gusts. Things turn serious when the bend loosens the roof penetration or the anchor holding the wires, since rain gets in and the utility won’t restore power. Storm damage to the owner’s equipment is for the owner’s insurance, not the utility. When the weather settles, stand on the sidewalk and check the pipe is upright and the meter box sits tight.',
+        body: 'Storms cause most of the mast damage we find around Elmwood Place. A branch dropping onto the overhead wires pulls on the mast, because the pole is never the part that gives, and sustained wind does the same over many gusts. Things turn serious when the bend loosens the roof penetration or the anchor holding the wires, since rain gets in and the utility won’t restore power until it’s fixed. Because that damage is on the owner’s equipment, it goes to the owner’s insurance, not the utility. When the weather settles, stand on the sidewalk and check that the pipe is upright and the meter box sits tight.',
       },
       {
         title: 'The Utility’s Side and Yours in Elmwood Place',
@@ -54,7 +54,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'Can storms damage the mast on a house in Elmwood Place?',
-        a: 'They cause more mast damage than anything else. A branch on the overhead line drags the mast instead of the pole, and strong wind can bend it slowly. If the roof seal or the wire anchor works loose, rain can reach the meter base, and power waits on a passed inspection.',
+        a: 'They cause more mast damage than anything else. A branch on the overhead line drags the mast instead of the pole, and strong wind can bend it slowly. Once the mast has been pulled or bent, the roof seal or the wire anchor can work loose and let rain reach the meter base, and from then on the power waits on a passed inspection after the repair.',
       },
     ],
   },

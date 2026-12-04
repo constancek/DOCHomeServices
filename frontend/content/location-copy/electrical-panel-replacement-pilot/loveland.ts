@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Census figures place the median house in Loveland at 1985, and barely one in twenty predates 1940, so most wiring here is in decent shape. The call starts with a plan, a garage charger, a spa or a heat pump, meeting a panel with no slots left. In houses from the 1960s and 1970s, central air plus an electric range can outrun the box. We open it and check the meter base before pricing, recommend one added breaker whenever that’s enough, and hold the price once agreed.',
+    'Census figures place the median house in Loveland at 1985, and barely one in twenty predates 1940, so most wiring here is in decent shape. The call usually starts with a plan, a garage charger, a spa or a heat pump, that runs into a panel with no slots left. In houses from the 1960s and 1970s, central air plus an electric range can already outrun the box. We open it and check the meter base before pricing, recommend one added breaker whenever that’s enough, and hold the price once agreed.',
   emergencyParagraph:
-    'If water has reached the panel, keep hands off. A scorched odor, a warm or crackling box, sparks, or a breaker that won’t latch after a reset needs a visit today. Shut off the breaker only from dry footing with nothing hot near. With smoke or fire, get out and dial 911. Most calls see us that day, weekends too.',
+    'If water has reached the panel, keep your hands off it. A scorched odor, a warm or crackling box, sparks, or a breaker that won’t latch after a reset needs a visit today. If you do shut off the breaker, do it only from dry footing with nothing hot near, and with smoke or fire, get out and dial 911. Most calls see us that day, weekends too.',
   commonIntro:
     'Across Loveland, which spans three counties and several decades of building, the panel calls we get are mostly these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Loveland',
-        body: 'Age alone doesn’t condemn a panel here, so what we see inside the box makes the call. We repair a breaker that has quit, a terminal that worked loose and discolored, or a lone faulty circuit, and the panel keeps its place. We replace when there’s no slot left for what you’re adding, when heat has scorched the bus or breakers, or when the manufacturer stopped making parts. You see both prices side by side. Ahead of booking, flip a tripped breaker firmly off and on to see whether it stays, and find any GFCI outlet that has popped; garage and patio ones can shut down outlets elsewhere.',
+        body: 'Age alone doesn’t condemn a panel here, so what we see inside the box makes the call. We repair a breaker that has quit, a terminal that worked loose and discolored, or a lone faulty circuit, and the panel keeps its place. We replace when there’s no slot left for what you’re adding, when heat has scorched the bus or breakers, or when the manufacturer stopped making parts. You see both prices side by side. Before booking, two quick checks tell us more about what we’ll find: flip a tripped breaker firmly off and on to see whether it stays, and look for any GFCI outlet that has popped, since garage and patio ones can shut down outlets elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Loveland',
@@ -50,7 +50,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How would I know my panel in Loveland is due for replacement?',
-        a: 'Here it usually announces itself after something new goes in. Breakers trip once the charger, spa or heat pump starts. Lights flicker when the air conditioner cycles. You may notice a hot or burnt smell at the box, or equipment that never seems to get its full power. Any of those is worth a look.',
+        a: 'Here it usually announces itself after something new goes in: breakers trip once the charger, spa or heat pump starts, or lights flicker when the air conditioner cycles. You may also notice a hot or burnt smell at the box, or equipment that never seems to get its full power. Any of those is worth a look.',
       },
       {
         q: 'Why shouldn’t a homeowner change their own panel in Loveland?',

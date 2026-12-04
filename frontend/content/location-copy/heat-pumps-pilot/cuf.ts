@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'CUF heats with a mix of gas and electricity, and most of its homes are rentals. Census figures put electric heat at 42.6% of homes and renters at 84.5% of households, so many of our heat pump calls here come from landlords with all-electric apartments. In Fairview and western Clifton Heights, most houses predate 1940, while the larger buildings lean toward the 1970s. The owner gets the diagnosis and a price before any work begins.',
   emergencyParagraph:
-    'NOAA normals for CVG count roughly 100 nights a year at freezing or colder. In a CUF apartment, a dead heat pump on a night like that falls hardest on infants, elderly tenants and people who are ill. Owners and managers can book us for heat pumps and electric air handlers, often the same day, Saturdays and Sundays included.',
+    'NOAA normals for CVG count roughly 100 nights a year at freezing or colder. In a CUF apartment, a dead heat pump on a night like that falls hardest on infants, elderly tenants and people who are ill, so the repair can’t sit until a convenient week. Owners and managers can book us for heat pumps and electric air handlers, often the same day, Saturdays and Sundays included.',
   commonIntro:
     'CUF heat pump calls come from old houses with two to four units and from 1970s apartment buildings. These come up most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Rule these out first. The thermostat needs to say heat. A grey filter should come out. At the panel, the outdoor unit and the indoor air handler each have a breaker; flip a tripped one back once. Rake leaves off the outdoor unit. Steam or thin frost during defrost is part of normal running. Heat back on means no visit, though a tenant should still let the landlord know. Owners should book us when the coil stays caked in ice, the aux heat light won’t go dark, the system is stuck in one mode, or the outdoor fan scrapes. You see the price before repairs.',
+        body: 'Rule a few things out before calling. The thermostat needs to say heat, and a grey filter should come out. At the panel, the outdoor unit and the indoor air handler each have a breaker, so flip a tripped one back once, then rake any leaves off the outdoor unit. Steam or thin frost during defrost is part of normal running. If the heat comes back on, there is no visit to book, though a tenant should still let the landlord know. Owners should book us when the coil stays caked in ice, the aux heat light won’t go dark, the system is stuck in one mode, or the outdoor fan scrapes, since none of those clear up with a reset. You see the price before any repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in CUF?',
@@ -38,7 +38,7 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why CUF Landlords and Property Managers Call Us',
     whyParagraph:
-      'Most CUF homes are rented, so we work mainly for owners keeping tenants warm in old houses and 1970s buildings. Expect licensed, background-checked technicians, approved flat-rate pricing and no overtime fees on weekend calls.',
+      'Most homes in CUF are rented, so we work mainly for owners keeping tenants warm in old houses and 1970s buildings. Those owners get licensed, background-checked technicians, approved flat-rate pricing and no overtime fees on weekend calls.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost for a CUF rental?',
@@ -50,7 +50,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Why is the heat pump in my CUF apartment blowing cool air?',
-        a: 'Air from a heat pump is warm rather than hot, so after years with a gas furnace it can feel cool. On its own that’s fine. Cold air with the outdoor unit frozen over or sitting still means a repair is due. Let your landlord know; they can call us.',
+        a: 'Most likely it isn’t broken. Air from a heat pump is warm rather than hot, so after years with a gas furnace it can feel cool, and on its own that’s fine. Cold air with the outdoor unit frozen over or sitting still is different and means a repair is due. Let your landlord know, and they can call us.',
       },
     ],
   },

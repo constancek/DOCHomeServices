@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'Glendale water heater jobs often start at the bottom of old basement stairs. Over half the village’s homes date from 1939 or before by Census count, so the tank tends to stand against brick or fieldstone, venting into an aging chimney, with shutoffs as old as the pipe they sit on. Houses built from the 1960s onward usually need a part, not a whole tank. Gas service is common in the village. We check the heater and its flue, then give the price before we start.',
+    'Water heater jobs in Glendale often start at the bottom of old basement stairs. Over half the village’s homes date from 1939 or before by Census count, so the tank tends to stand against brick or fieldstone, venting into an aging chimney, with shutoffs as old as the pipe they sit on. Houses built from the 1960s onward usually need a part, not a whole tank. Gas service is common in the village, so we check the heater and its flue together, then give the price before we start.',
   emergencyParagraph:
-    'For a leak, turn off the cold feed on top and kill the gas or breaker. For a gas smell, go outside, touch no switches, relight nothing, and phone the gas company from there. For a carbon monoxide alarm, everyone out. A home with a baby, elder or sick person gets a same-day visit on most calls, weekends too.',
+    'If the tank is leaking, turn off the cold feed on top and kill the gas or the breaker. If you smell gas, go outside, touch no switches, relight nothing, and phone the gas company from there. If a carbon monoxide alarm sounds, get everyone out of the house. A home with a baby, elder or sick person gets a same-day visit on most calls, weekends too.',
   commonIntro:
     'Glendale calls split between old basements in the historic village and houses built since 1960. These come up:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Glendale?',
-        body: 'A Glendale house can date from the 1800s while the heater in its basement is quite young, and the data plate shows its age. Trust that plate. Swapping a thermocouple, element, gas control or dip tube is a repair. Rust breaking through the tank itself means replacement. In old basements we also judge the flue and the shutoff, because a fresh tank on a crumbling chimney isn’t a finished job. You see the repair price and the replacement price together, and any permit the job needs is ours to pull.',
+        body: 'A Glendale house can date from the 1800s while the heater in its basement is quite young, so trust the data plate, which shows the heater’s real age, over the age of the house. Swapping a thermocouple, element, gas control or dip tube is a repair, while rust breaking through the tank itself means replacement. In old basements we also judge the flue and the shutoff, because a fresh tank on a crumbling chimney isn’t a finished job. You see the repair price and the replacement price together, and any permit the job needs is ours to pull.',
       },
     ],
     whyTitle: 'Why Glendale Homeowners Call Us for Water Heater Repair',

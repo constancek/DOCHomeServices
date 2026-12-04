@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills splits two ways. Its Tudor Revival, Dutch Colonial and bungalow houses, many pre-1940, keep the heater in the basement, so tankless there means a dedicated exhaust out the side and often a heavier gas supply. The other side is apartments: Census figures show 69.3% of homes rented, and in those buildings the owner decides and an electric model must suit the panel. Either way, the number is settled before work begins.',
   emergencyParagraph:
-    'Should the heater leak, shut the cold handle below it, then its gas cock or breaker. A smell of gas sends everyone outdoors, with lights and pilot left alone, before you ring the gas company. Carbon monoxide alarm: out first. Little ones, older relatives and sick family can’t wait long for hot water. Same day on most calls, weekends too.',
+    'Should the heater leak, shut the cold handle below it, then its gas cock or breaker. A smell of gas sends everyone outdoors, with lights and pilot left alone, before you ring the gas company, and a carbon monoxide alarm means everyone gets out first. Little ones, older relatives and sick family can’t wait long for hot water, and we reach most calls the same day, weekends too.',
   commonIntro:
     'Calls about tankless heaters in Paddock Hills tend to start in one of these places:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Paddock Hills',
-        body: 'Scale is minerals from the water settling inside the heat exchanger, and every tankless unit gets it. Our yearly visit flushes a descaling solution through the service valves, cleans the inlet filter, and checks flow and outlet temperature. Gas units also get the vent and condensate drain looked over. Apartment owners can book several units on one trip and get a note for each.',
+        body: 'Scale is minerals from the water settling inside the heat exchanger, and every tankless unit gets it, so our yearly visit flushes a descaling solution through the service valves to clear it out. While we’re there, we clean the inlet filter and check flow and outlet temperature, and gas units also get the vent and condensate drain looked over. Apartment owners with several units can book them all on one trip and get a note on each.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We work on both sides of Paddock Hills, the pre-war basements and the apartment buildings. Family owned since 1993, no overtime fees, and a simple promise: we make it right, or you don’t pay.',
+      'We work on both sides of Paddock Hills, the pre-war basements and the apartment buildings. We’ve been family owned since 1993, we charge no overtime fees, and our promise is simple: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does tankless work cost in Paddock Hills?',
-        a: 'One flat price, agreed before work. What sets it: gas against electric, whether the gas supply, exhaust or panel needs upgrading, and where on the wall the heater can go. A repair is priced by the part that failed, and nothing moves forward without your yes.',
+        a: 'You pay one flat price, agreed before any work starts. What sets that price is gas against electric, whether the gas supply, exhaust or panel needs upgrading, and where on the wall the heater can go. A repair is priced another way, by the part that failed, and in either case nothing moves forward without your yes.',
       },
       {
         q: 'Is tankless a good fit for my house in Paddock Hills?',
@@ -54,7 +54,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How much upkeep does a tankless water heater need?',
-        a: 'One descale a year to clear the minerals that collect in the heat exchanger. If you’re handy, rinse the inlet filter now and then. The flush through the service valves, and anything to do with the burner or venting, should be left to a technician.',
+        a: 'Not much: one descale a year to clear the minerals that collect in the heat exchanger. Between those, if you’re handy, rinse the inlet filter now and then. The flush through the service valves, and anything to do with the burner or venting, should be left to a technician.',
       },
     ],
   },

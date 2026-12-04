@@ -27,7 +27,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Cherry Grove',
-        body: 'A kitchen you cook in by the glow of one fixture, a family room that needs four lamps or a hallway with one small light brings most people to us. Spacing decides it. Spread too thin and you get dark spots between lights; packed too tight and the room goes flat. Light should fall on the sink, the sofa arm and the stair to the lower level. We walk the room, read the ceiling, sketch the grid, choose a housing, wire, mount and test, then say how many fixtures it takes to even the room out. If a dimmer flickers with LED bulbs, check that it’s one made for LED.',
+        body: 'A kitchen you cook in by the glow of one fixture, a family room that needs four lamps or a hallway with one small light brings most people to us, and in each case spacing decides the result. Spread the lights too thin and you get dark spots between them; pack them too tight and the room goes flat. The aim is light falling where you use it, on the sink, the sofa arm and the stair to the lower level. So we walk the room, read the ceiling and sketch the grid, then choose a housing, wire, mount and test, and tell you how many fixtures it takes to even the room out. If a dimmer flickers with LED bulbs afterward, check that it’s one made for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Cherry Grove',
@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Cherry Grove',
-        body: 'LED recessed lights give a 1970s kitchen clean light across the counters and the sink. In a bathroom, fixtures made for damp spaces sit flush with the ceiling. A lower-level family room gets even light, dimmable for evenings. Accent lights can show off a fireplace or shelves. These fixtures go years without a bulb change and draw less power than the incandescents they retire.',
+        body: 'LED recessed lights suit nearly every room in these houses. In a 1970s kitchen they put clean light across the counters and the sink, and in a bathroom, fixtures made for damp spaces sit flush with the ceiling. Down in a lower-level family room they give even light that dims for evenings, and accent lights can pick out a fireplace or shelves. Wherever they go, these fixtures last years without a bulb change and draw less power than the incandescents they retire.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Can you install recessed lights in a bathroom?',
-        a: 'Yes, using fixtures made for damp spaces, installed properly. Over a tub or shower we fit one rated for that location and seal it to the ceiling. In a 1970s bathroom it often replaces a bar light over the mirror and lights the room evenly.',
+        a: 'Yes, as long as the fixtures are made for damp spaces and installed properly. Directly over a tub or shower, where steam and spray reach the light, we fit one rated for that location and seal it to the ceiling. In a 1970s bathroom, recessed lights often replace the bar light over the mirror and light the whole room evenly instead of just the sink.',
       },
       {
         q: 'Will recessed lighting add value to my house in Cherry Grove?',

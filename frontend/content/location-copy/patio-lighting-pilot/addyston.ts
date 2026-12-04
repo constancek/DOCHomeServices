@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Addyston',
-        body: 'On narrow rear lots across Addyston, a short list of fixtures covers the job. Bulb strings over a slim slab look right hung from taut galvanized wire, which keeps every bit of weight off cords and sockets. A wall lamp beside the kitchen door can be traded for a wet-rated one, because most stoops in the village sit fully exposed. Where an overhang shelters part of the slab, a damp-rated fixture fits underneath. Riser lamps on the back steps help anyone carrying a plate down. If a string goes dark, reset its GFCI and check for one cracked socket.',
+        body: 'On narrow rear lots across Addyston, a short list of fixtures covers the job. Bulb strings over a slim slab look right hung from taut galvanized wire, which keeps every bit of weight off cords and sockets. A wall lamp beside the kitchen door can be traded for a wet-rated one, because most stoops in the village sit fully exposed, and where an overhang shelters part of the slab, a damp-rated fixture fits underneath. Riser lamps on the back steps help anyone carrying a plate down. Once it’s all up, the usual fix when a string goes dark is simple: reset its GFCI and check for one cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Addyston',
@@ -44,7 +44,7 @@ export const addyston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does patio lighting cost on a small lot in Addyston?',
-        a: 'It turns on the fixtures you pick, whether an exterior receptacle already exists close to the slab, how far fresh cable must go, and whether an inside switch is wanted. A flat rate comes in writing before work, and financing is open to qualifying homeowners.',
+        a: 'The price turns on the fixtures you pick, whether an exterior receptacle already exists close to the slab, how far fresh cable must go, and whether you want an inside switch. Once we’ve looked at those, a flat rate comes in writing before work, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long will a patio lighting install take in Addyston?',

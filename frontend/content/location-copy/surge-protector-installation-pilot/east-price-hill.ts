@@ -35,7 +35,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in East Price Hill',
-        body: 'We open the panel before quoting to see whether it has an open space and a correct mounting spot. Older buildings here often have panels that are packed or worn, and those get repaired or replaced first, though that call is yours. The work follows local code and the maker’s guidelines. On city addresses, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we file it.',
+        body: 'We open the panel before quoting to see whether it has an open space and a correct mounting spot for the protector. Older buildings here often have panels that are packed or worn, and since the protector depends on a sound panel, those get repaired or replaced first, though that call is yours. The work itself follows local code and the maker’s guidelines, and on city addresses Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we file.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Price Hill Choose Us for Surge Protection',

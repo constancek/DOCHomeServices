@@ -35,7 +35,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Paddock Hills',
-        body: 'A ductless install in Paddock Hills can go on financing. Credit decisions come back immediately on approval, and paying the balance off early costs no penalty. The flat price is settled and approved before we mount anything, so the financing matches the quote line for line. Apartment building owners in the neighborhood can cover several units under the same arrangement.',
+        body: 'A ductless install in Paddock Hills can go on financing, with an immediate credit decision on approval and no penalty for paying the balance off early. The flat price is settled and approved before we mount anything, so the financing matches the quote line for line. Apartment building owners in the neighborhood can cover several units under the same arrangement.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Paddock Hills Choose Us for Mini-Split Installation',

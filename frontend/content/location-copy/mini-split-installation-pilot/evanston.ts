@@ -39,7 +39,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Evanston',
-        body: 'Spreading out payments on a ductless system is possible in Evanston. Once approved, you hear back on credit right away, and clearing the loan early never triggers a fee. We fix the flat price before drilling the first hole, so you borrow the quoted amount and nothing more. An owner with both floors of a two-family to cool, or several rentals near Xavier, can run them all through one application.',
+        body: 'Spreading out payments on a ductless system is possible in Evanston, and the loan is built on the price we set. We fix the flat price before drilling the first hole, so you borrow the quoted amount and nothing more. Once you apply, you hear back on credit right away, and clearing the loan early never triggers a fee. An owner with both floors of a two-family to cool, or several rentals near Xavier, can run them all through one application.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Mini-Split Installation',

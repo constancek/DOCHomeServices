@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Mount Adams',
-        body: 'Tenants keep living there. We take one flat or one floor at a time, leave the water on except for short breaks while a new line is joined, and the owner passes along notice before each break. A repipe takes a few days to a week depending on home size, and a double usually finishes on the quick side. Hallways and stairs get cleaned before we leave.',
+        body: 'Tenants keep living there while we work, because we take one flat or one floor at a time and leave the water on except for short breaks while a new line is joined, with the owner passing along notice before each break. A repipe takes a few days to a week depending on home size, and a double usually finishes on the quick side. Hallways and stairs get cleaned before we leave.',
       },
     ],
     whyTitle: 'Why Building Owners in Mount Adams Choose Us for Repiping',
@@ -48,7 +48,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'Are tenants left without water for days during a repipe in Mount Adams?',
-        a: 'It doesn’t. The job runs a few days to a week depending on home size, yet the water is off only in short spells while a fresh section is joined. A small double tends to wrap up near the short end, and tenants hear about each spell through the owner.',
+        a: 'No. The job runs a few days to a week depending on home size, yet the water is off only in short spells while a fresh section is joined. A small double tends to wrap up near the short end, and tenants hear about each spell through the owner.',
       },
       {
         q: 'What goes into the price of repiping a building in Mount Adams?',

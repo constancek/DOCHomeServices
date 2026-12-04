@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is a young town for housing. Half the houses went up in 2002 or later, Census figures say, newer than Boone County overall, and better than four in five date from 1990 on. Nearly every one is a detached house, and a mast that young seldom wears out. When we’re called, it’s usually because a branch came down on the wires from the street and bent the pipe or yanked the weatherhead. Every visit starts at the full entrance, and you sign off on a price first.',
+    'Hebron is a young town for housing. Half the houses went up in 2002 or later, Census figures say, newer than Boone County overall, and better than four in five date from 1990 on. Nearly every one is a detached house, and a mast that young seldom wears out on its own. So when we’re called, it’s usually because a branch came down on the wires from the street and bent the pipe or yanked the weatherhead. Every visit starts at the full entrance, and you sign off on a price first.',
   emergencyParagraph:
     'Ring us at once if a branch has knocked the mast loose, the weatherhead is spitting sparks or one half of the house is dark. Treat a wire in the yard as energized, keep kids and pets indoors and tell your utility about it. We fix the house side the same day on most calls, weekends too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const hebron: LocationServiceCopy = {
     },
     {
       q: 'After a storm, who pays for mast damage on my house in Hebron?',
-      a: 'That claim belongs with your own homeowner’s policy rather than the utility, since everything from the weatherhead and pipe down to the meter box is your property. We can’t predict what an insurer pays, but we’ll explain plainly what broke and what we did.',
+      a: 'That claim belongs with your own homeowner’s policy rather than the utility, since everything from the weatherhead and pipe down to the meter box is your property. We can’t predict what an insurer pays, but we’ll explain plainly what broke and what we did, which gives the adjuster what they need.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Hebron',
-        body: 'Weather causes most mast calls in Hebron. The overhead wires are tied off at the pole and at your house, and a branch landing on them pulls your end over first. Gusty nights loosen it too. A tilt that cracks the roof boot or pulls the wire bracket out is what turns it into a real problem. Rain finds the gap, and the utility keeps the service off until it’s closed. Your side of storm damage is a matter for homeowner’s insurance, not the utility. Afterward, walk out front and look for a plumb pipe, a weatherhead hugging the wall and a meter box sitting square.',
+        body: 'Weather causes most mast calls in Hebron. The overhead wires are tied off at the pole and at your house, so a branch landing on them pulls your end over first, and gusty nights loosen it too. It turns into a real problem when the tilt cracks the roof boot or pulls the wire bracket out, because rain finds the gap and the utility keeps the service off until it’s closed. Your side of storm damage is a matter for homeowner’s insurance, not the utility. After a storm, walk out front and look for a plumb pipe, a weatherhead hugging the wall and a meter box sitting square.',
       },
       {
         title: 'The Utility’s Side and Yours in Hebron',

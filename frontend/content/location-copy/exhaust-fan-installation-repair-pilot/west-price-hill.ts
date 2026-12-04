@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, most houses in West Price Hill date from before 1970, and more than a third from 1939 or earlier. The 1950s and 1960s houses often have a small original bath fan, now loud and weak. The older ones may have only a window, or a fan cut in later that dumps into the attic. Owners and renters split the neighborhood about evenly, so landlords book much of this work. We find where the air ends up and quote before cutting plaster.',
+    'By Census figures, most houses in West Price Hill date from before 1970, and more than a third from 1939 or earlier, and the bath fans differ by era. The 1950s and 1960s houses often have a small original bath fan, now loud and weak, while the older ones may have only a window, or a fan cut in later that dumps into the attic. Owners and renters split the neighborhood about evenly, so landlords book much of this work. Whoever books it, we find where the air ends up and quote before cutting plaster.',
   commonIntro:
     'Along Glenway Avenue and Rapid Run Road, owners and tenants mostly call about one of these four:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in West Price Hill',
-        body: 'Plenty of older kitchens in West Price Hill have a range hood that only filters and blows the air back out, or no hood at all. Every pan of frying bacon leaves a film on the cupboards, and the steam off the pasta pot beads on the ceiling. We bring weak kitchen fans back, replace the dead ones and duct them outside, which keeps the room cooler and the cupboards cleaner.',
+        body: 'Plenty of older kitchens in West Price Hill have a range hood that only filters and blows the air back out, or no hood at all, so the grease and moisture from cooking have nowhere to go. Every pan of frying bacon leaves a film on the cupboards, and the steam off the pasta pot beads on the ceiling. We bring weak kitchen fans back, replace the dead ones and duct them outside, so the heat, grease and steam leave the house instead of settling in it, which keeps the room cooler and the cupboards cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Exhaust Fans',

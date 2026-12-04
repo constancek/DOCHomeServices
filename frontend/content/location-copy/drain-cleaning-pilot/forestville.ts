@@ -4,7 +4,7 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Most houses in Forestville are young enough that the old cast-iron story rarely applies. Census figures put the median at 1981, and more than four in ten homes date from 1980 to 1999, so the clogs we chase are kitchen grease and bathroom hair more than tired main lines. Over a quarter of homes sit in buildings of five or more units, and about a third of households rent. Tenants go through management, and owners and associations book us directly. The flat rate is yours to approve first.',
   emergencyParagraph:
-    'When sewage reaches a lower-level bath or a first-floor apartment in Forestville, keep small children and anyone with a weak immune system well away. Use no water at all until the line is clear, since carpet and drywall soak it up steadily. Most backups are handled the same day, weekends included.',
+    'When sewage reaches a lower-level bath or a first-floor apartment in Forestville, keep small children and anyone with a weak immune system well away. Use no water at all until the line is clear, because every drain you run feeds the backup, and carpet and drywall soak it up steadily. Most backups are handled the same day, weekends included.',
   commonIntro:
     'Along the Beechmont and Five Mile corridor, newer subdivisions and large apartment complexes share Forestville, and these drain signs turn up in both.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'Can I book drain cleaning myself in an apartment complex in Forestville?',
-      a: 'Send the request to management, because they authorize and pay for the work. Ohio’s ORC 5321.04 (A)(4) has landlords keep supplied plumbing fixtures in good and safe working order. We keep out of lease matters and work out timing with the manager.',
+      a: 'Send the request to management, because they authorize and pay for the work. That duty comes from Ohio’s ORC 5321.04 (A)(4), which has landlords keep supplied plumbing fixtures in good and safe working order. We keep out of lease matters and work out timing with the manager.',
     },
     {
       q: 'Why are several drains slow at the same time in a townhouse in Forestville?',
@@ -33,7 +33,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Forestville',
-        body: 'In Forestville, most clogs start at the kitchen sink, where grease, disposal grit and rinsed plates meet in a pipe that never fully gets flushed. Bathrooms are next in line, with hair and soap building a felt-like mat in the shower. A lone toilet clog stays local, but two or three drains backing up together put the blockage in the main line, or in an apartment building, the shared stack. Lift the hair off the strainer and work a plunger on one slow drain. When it won’t budge, a full cleaning clears every bit of it and spaces out the next clog.',
+        body: 'In Forestville, most clogs start at the kitchen sink, where grease, disposal grit and rinsed plates meet in a pipe that never fully gets flushed. Bathrooms are next in line, with hair and soap building a felt-like mat in the shower. A lone toilet clog stays local, but two or three drains backing up together put the blockage in the main line, or in an apartment building, the shared stack. For one slow drain, lift the hair off the strainer and work a plunger first. When it won’t budge, a full cleaning clears every bit of it and spaces out the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Forestville',

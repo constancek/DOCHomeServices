@@ -33,7 +33,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Kennedy Heights?',
-        body: 'Nearly every house in Kennedy Heights is decades older than the air conditioner beside it, so the condenser’s nameplate date is the one to trust. When a younger unit loses a single part, repair it. When an older compressor gives out or the coil begins leaking, plan for replacement, and choose equipment the existing ducts can feed instead of copying the old unit’s capacity. We handle the permit for a replacement. Until then, longer run cycles and a rising Duke Energy Ohio bill are the usual signs of a refrigerant shortage.',
+        body: 'Nearly every house in Kennedy Heights is decades older than the air conditioner beside it, so the condenser’s nameplate date is the one to trust. When a younger unit loses a single part, repair it. When an older compressor gives out or the coil begins leaking, plan for replacement, and choose equipment the existing ducts can feed instead of copying the old unit’s capacity, and we handle the permit for that replacement. Before a unit reaches that point, a refrigerant shortage usually announces itself through longer run cycles and a rising Duke Energy Ohio bill, so keep an eye on both.',
       },
     ],
     whyTitle: 'Why Kennedy Heights Homeowners Call Us',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the AC in my Kennedy Heights house?',
-        a: 'A system with years left and one bad part should be repaired. An aging one with a dead compressor, or a coil that leaks again after a fix, should be replaced. In a prewar Kennedy Heights house the ducts were often retrofitted, so new equipment has to match what they can carry.',
+        a: 'A system with years left and one bad part should be repaired. An aging one with a dead compressor, or a coil that leaks again after a fix, should be replaced. If replacement is the answer, the ducts set limits: in a prewar house in Kennedy Heights they were often retrofitted, so new equipment has to match what they can carry.',
       },
       {
         q: 'Why is my Kennedy Heights AC blowing warm air?',

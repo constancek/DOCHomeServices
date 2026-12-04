@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Indian Hill',
-        body: 'Sizing happens room by room. We estimate how much heat each space gains on a Cincinnati summer afternoon, because a head sized past that number reaches the setpoint quickly, shuts off, and never runs long enough to wring out the humidity. Rooms close together can share a multi-zone outdoor unit, while a sunroom at one end of the house and a lower level at the other often get separate single-zone systems. Indoor heads go up near the ceiling with nothing in front of them. Outside, we tuck the unit on a pad or bracket out of sight lines where the lot allows, and run a dedicated circuit to it.',
+        body: 'Sizing happens room by room. We estimate how much heat each space gains on a Cincinnati summer afternoon, because a head sized past that number reaches the setpoint quickly, shuts off, and never runs long enough to wring out the humidity. Rooms close together can share a multi-zone outdoor unit, while a sunroom at one end of the house and a lower level at the other often get separate single-zone systems. Once the sizing is settled, the indoor heads go up near the ceiling with nothing in front of them, so the air can spread across the room. Outside, we tuck the unit on a pad or bracket out of sight lines where the lot allows, and run a dedicated circuit to it.',
       },
       {
         title: 'Financing a Mini-Split in Indian Hill',

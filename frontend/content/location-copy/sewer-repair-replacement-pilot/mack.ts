@@ -37,7 +37,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mack',
-        body: 'On the older houses in Mack, filming the lateral every couple of years makes sense. On any house here, do it before buying and after a backup that comes back. In the newer homes the camera is mostly looking for dips and loose couplings rather than worn pipe. Routine cleanouts flush fat, soap and grit before they settle in a low spot.',
+        body: 'On the older houses in Mack, filming the lateral every couple of years makes sense, and on any house here it’s worth doing before buying and after a backup that comes back. In the newer homes the camera is mostly looking for dips and loose couplings rather than worn pipe, and those low spots are where routine cleanouts earn their keep, flushing fat, soap and grit before they settle.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'What does sewer repair cost on a house in Mack?',
-        a: 'It turns on the cause and whether one length or the whole lateral is involved, and only filming shows that. No phone quotes. After the inspection you receive a fixed written figure and approve it first. Larger jobs can be paid over time once a quick form is approved.',
+        a: 'It turns on the cause and whether one length or the whole lateral is involved, and only filming shows that, so we don’t quote by phone. After the inspection you receive a fixed written figure and approve it first. Larger jobs can be paid over time once a quick form is approved.',
       },
       {
         q: 'Can roots get into plastic sewer pipe in Mack?',

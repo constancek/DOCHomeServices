@@ -31,16 +31,16 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Loveland',
-        body: 'How much a house in Loveland needs comes from testing, not its build year. Partial work might be a handful of failing runs, a single room, new circuits for a kitchen or grounded receptacles where two-slot ones linger. Where aluminum or untouched original wiring turns up in almost every room, the quote shows a whole-home rewire next to the partial, covering new breakers, a balanced load and a panel upgrade if the current panel can’t hold the added circuits. The choice is yours. Before booking, look for a tripped GFCI in a bath, the garage or outdoors, and try the breaker once. A single dead receptacle usually just needs replacing.',
+        body: 'How much a house in Loveland needs comes from testing, not its build year. Partial work might be a handful of failing runs, a single room, new circuits for a kitchen or grounded receptacles where two-slot ones linger. Where aluminum or untouched original wiring turns up in almost every room, the quote shows a whole-home rewire next to the partial, covering new breakers, a balanced load and a panel upgrade if the current panel can’t hold the added circuits. The choice is yours. Before booking, look for a tripped GFCI in a bath, the garage or outdoors, and try the breaker once, because a single dead receptacle usually just needs replacing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Loveland',
-        body: 'Families nearly always stay home. Work goes a room at a time, you’re warned before any power goes off, and the written scope names every wall or ceiling to be opened. We handle the permit and the final inspection. For a house inside the downtown historic district, we check with the city first, since work there that needs a building permit can go before the preservation commission.',
+        body: 'Families nearly always stay home. Work goes a room at a time, you’re warned before any power goes off, and the written scope names every wall or ceiling to be opened. We also handle the permit and the final inspection, and for a house inside the downtown historic district, we check with the city first, since work there that needs a building permit can go before the preservation commission.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who understand grounding and how to spread a load evenly do our rewiring in Loveland. Everything meets current code, and the written scope and flat price come to you for approval before work starts.',
+      'Our rewiring in Loveland is done by licensed electricians who understand grounding and how to spread a load evenly across the panel. Everything meets current code, and the written scope and flat price come to you for approval before work starts.',
     sharedFaqs: [
       {
         q: 'How do you set the price to rewire a house in Loveland?',

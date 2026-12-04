@@ -27,15 +27,15 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Newtown',
-        body: 'For a newer build in Newtown, we usually outline each gable peak and the big front windows, then let the planted beds and young trees glow below. A prewar house calls for wrapped porch posts and rails, a traced eave and a wreath with lit garland over the door. Pick crisp white or a multi-color mix, settle the layout and name the features you want to stand out. Commercial-grade sets take the place of retail strands, and each run is set dead level with matched gaps, so the house looks finished from the curb.',
+        body: 'For a newer build in Newtown, we usually outline each gable peak and the big front windows, then let the planted beds and young trees glow below. A prewar house calls for a different treatment, with wrapped porch posts and rails, a traced eave and a wreath with lit garland over the door. Your part is choosing crisp white or a multi-color mix, settling the layout and naming the features you want to stand out. Commercial-grade sets take the place of retail strands, and each run is set dead level with matched gaps, so the house looks finished from the curb.',
       },
       {
         title: 'Safe Holiday Light Installation in Newtown',
-        body: 'High gables and steep prewar roofs are the last places anyone in your family should stand in December, so our crew covers every climb. NOAA normals log about 100 nights a year at or below freezing in the Cincinnati area, and frost on shingles grounds us until it clears, which is why early dates are worth grabbing. November fills quickly. You’ll get a site consultation and quote, a design to sign off on and then the install, every fastener set to hold against winter wind. Most homes take a single day.',
+        body: 'High gables and steep prewar roofs are the last places anyone in your family should stand in December, so our crew covers every climb. NOAA normals log about 100 nights a year at or below freezing in the Cincinnati area, and frost on shingles grounds us until it clears, so with November filling quickly, early dates are worth grabbing. You’ll get a site consultation and quote, a design to sign off on and then the install, every fastener set to hold against winter wind. Most homes take a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Newtown',
-        body: 'Gables, trees and beds plugged into a single outlet will trip it sooner or later, so we assign them to separate circuits from the start. Outside runs get GFCI protection and weather-rated connectors. If you spot a plug that’s warm or melted, pull it and give us a call. Upkeep through the season comes with the job, and removal in January is fixed on the calendar when you book.',
+        body: 'Gables, trees and beds plugged into a single outlet will trip it sooner or later, so we assign them to separate circuits from the start. Because the runs sit outside all season, they get GFCI protection and weather-rated connectors. If you spot a plug that’s warm or melted, pull it and give us a call. Upkeep through the season comes with the job, and removal in January is fixed on the calendar when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Holiday Lighting',

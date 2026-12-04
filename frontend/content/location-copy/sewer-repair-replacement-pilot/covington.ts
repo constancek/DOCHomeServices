@@ -37,7 +37,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Covington',
-        body: 'Most houses in Covington are old enough to warrant filming the lateral every couple of years, and buyers should ask for a recording before closing. A backup that recurs is another reason. Clay often lasts 50 to 60 years and cast iron 50 to 75 years. Scheduled cleanouts clear soap, grease and debris from older pipe, keeping flow steady and stretching the life of the lateral.',
+        body: 'Most houses in Covington are old enough to warrant filming the lateral every couple of years, and buyers should ask for a recording before closing. A backup that recurs is another reason to put a camera down. Pipe age drives the schedule, since clay often lasts 50 to 60 years and cast iron 50 to 75 years. Between filmings, scheduled cleanouts clear soap, grease and debris from older pipe, keeping flow steady and stretching the life of the lateral.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Sewer Repair',

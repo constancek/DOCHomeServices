@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington is mainly postwar, the Census shows, with only about one home in nine older than 1940 and the rest built from the forties into the nineties. A bit over half are single houses, and four in ten households rent. A 1950s house on the hill often still has its first conductors and cap seal, and those conductors tend to fail from the inside where nobody sees. We trace the run from the roof edge to the panel and give you one firm figure before starting.',
+    'Mount Washington is mainly postwar, the Census shows, with only about one home in nine older than 1940 and the rest built from the forties into the nineties. A bit over half are single houses, and four in ten households rent, so our calls come from owners and landlords alike. A 1950s house on the hill often still has its first conductors and cap seal, and those conductors tend to fail from the inside where nobody sees. Because that damage stays hidden, we trace the run from the roof edge to the panel and give you one firm figure before starting.',
   emergencyParagraph:
     'Call us without delay when a branch leaves the riser dangling, the cap crackles and sparks, or the bedrooms are dark while the kitchen still runs. Keep well off any downed line and alert Duke Energy Ohio, since it may be live. Same-day help on the house side is our norm, weekends too.',
   commonIntro:
@@ -33,11 +33,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Mount Washington',
-        body: 'Most of the risers we fix on the hill were pushed over by wind or by a limb on the lines. Weight on those lines goes to the riser, not the pole, which is set deep and built heavy. What makes it serious is a cracked roof boot or a clamp pulled loose, since then water follows the pipe down and the utility declines to switch you back on. That repair runs through your own homeowner’s coverage. Once things settle, take a look from the drive and make sure the riser is upright, the cap tight and the meter box flat.',
+        body: 'Most of the risers we fix on the hill in Mount Washington were pushed over by wind or by a limb on the lines. Weight on those lines goes to the riser, not the pole, which is set deep and built heavy, so the riser is what gives. A lean by itself isn’t the worst of it. What makes it serious is a cracked roof boot or a clamp pulled loose, since then water follows the pipe down and the utility declines to switch you back on. Because the riser is yours, that repair runs through your own homeowner’s coverage. Once things settle after a storm, take a look from the drive and make sure the riser is upright, the cap tight and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Mount Washington',
-        body: 'Duke’s ownership ends at the clamp holding its lines to your wall, though the meter is theirs as well. Below the cap, the riser, conductors and meter box are yours. The utility drops the service, we wire the new setup in a single day as a rule, Inspection Bureau, Inc. (IBI) checks it for the city, and the service goes back up. Filing at booking protects that order.',
+        body: 'Duke’s ownership ends at the clamp holding its lines to your wall, though the meter is theirs as well. Below the cap, the riser, conductors and meter box are yours, and that is the part we rebuild. The utility drops the service, we wire the new setup in a single day as a rule, Inspection Bureau, Inc. (IBI) checks it for the city, and the service goes back up. We file at booking so paperwork never holds up that order.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Mast Repair',

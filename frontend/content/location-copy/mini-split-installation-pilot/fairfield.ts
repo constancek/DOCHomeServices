@@ -35,16 +35,16 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Fairfield',
-        body: 'Most jobs in Fairfield are single-zone, a lone wall head paired with a dedicated condenser, though a basement and a bonus room can share one multi-zone condenser. Every space is load-calculated separately against Cincinnati summer heat; a head sized too big satisfies the thermostat fast and leaves the air damp. Heads go near the ceiling, away from blinds. Condensers sit on a level pad beside the house or a bracket on the garage wall. Copper and drain exit through one small hole under a cover, every system gets its own circuit, and the city HVAC permit is ours to file.',
+        body: 'Most jobs in Fairfield are single-zone, a lone wall head paired with a dedicated condenser, though a basement and a bonus room can share one multi-zone condenser. Every space is load-calculated separately against Cincinnati summer heat, because a head sized too big satisfies the thermostat fast and leaves the air damp. With the sizing settled, heads go near the ceiling, away from blinds, and condensers sit on a level pad beside the house or a bracket on the garage wall. Copper and drain exit through one small hole under a cover, every system gets its own circuit, and the city HVAC permit is ours to file.',
       },
       {
         title: 'Financing a Mini-Split in Fairfield',
-        body: 'A financing plan is available for ductless systems in Fairfield. Credit decisions come back instantly on approval, and retiring the balance early triggers no penalty. Our flat-rate figure is fixed and signed by you before work starts, so the bill holds no surprises. Landlords putting heads into several apartments or rental houses around the city can run the whole batch through one plan.',
+        body: 'A financing plan is available for ductless systems in Fairfield, with credit decisions that come back instantly and no penalty for retiring the balance early. Our flat-rate figure is fixed and signed by you before work starts, so the amount you finance holds no surprises. Landlords putting heads into several apartments or rental houses around the city can run the whole batch through one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Bonus rooms, basement rec rooms and the city’s HVAC permit desk are regular territory for us. Every technician is licensed and insured and has passed a background check and drug test. Pricing is flat, and you see it first.',
+      'Bonus rooms, basement rec rooms and the city’s HVAC permit desk are regular territory for us in Fairfield, and the technicians doing that work are licensed and insured and have passed a background check and drug test. Pricing is flat, and you see it before anything goes on the wall.',
     sharedFaqs: [
       {
         q: 'How is the price of a mini-split set in Fairfield?',

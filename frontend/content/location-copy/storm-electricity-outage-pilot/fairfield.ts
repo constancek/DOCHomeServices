@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'A house in Fairfield that stays dark after a storm, while the rest of the block has power again, nearly always has damage somewhere on the owner’s run from weatherhead to panel. The median home went up in 1978 by Census figures, mostly ranches and split-levels from the 1960s and 1970s, so we tend to find yanked meter boxes and surge-killed control boards more often than worn-out masts. Roughly a quarter of the housing is apartments. Photos first, then a price you approve, then the work.',
+    'A house in Fairfield that stays dark after a storm, while the rest of the block has power again, nearly always has damage somewhere on the owner’s run from weatherhead to panel. The median home went up in 1978 by Census figures, mostly ranches and split-levels from the 1960s and 1970s, so we tend to find yanked meter boxes and surge-killed control boards more often than worn-out masts. Roughly a quarter of the housing is apartments, and those runs get handled in the same order as a house: photos first, then a price you approve, then the work.',
   emergencyParagraph:
-    'Electric heat outnumbers gas in Fairfield, so a storm outage usually leaves a house with no heating, no cooling and a sump pump losing to the rain. Leave a fallen wire for 911 and whichever utility serves your address. Storm mornings are packed, yet most people who call us have an electrician there that day, weekends too.',
+    'Electric heat outnumbers gas in Fairfield, so a storm outage usually leaves a house with no heating, no cooling and a sump pump losing to the rain. If a wire is down, keep everyone well away and leave it for 911 and whichever utility serves your address. Storm mornings are packed, yet most people who call us have an electrician there that day, weekends too.',
   commonIntro:
     'From 1960s ranches to apartment blocks, Fairfield has plenty of each, and storms bring us these repairs:',
   localFaqs: [
     {
       q: 'What should a renter in Fairfield do when a storm knocks out power?',
-      a: 'Tell the landlord or the management office in writing, with pictures if they can be taken safely. Ohio’s landlord statute, ORC 5321.04, says the owner keeps supplied electrical systems in good and safe working order, so the owner books the work. We restore power, not leases. A shared meter bank is the building’s decision.',
+      a: 'Tell the landlord or the management office in writing, with pictures if they can be taken safely. Ohio’s landlord statute, ORC 5321.04, says the owner keeps supplied electrical systems in good and safe working order, so the owner books the work. We restore power, not leases, and if the building runs on a shared meter bank, what happens to it is the building’s decision as well.',
     },
     {
       q: 'Does it matter which utility serves my address in Fairfield?',
@@ -29,11 +29,11 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Fairfield',
-        body: 'Porch lights are burning up and down the street and your switches do nothing. Utility crews finish their work at the meter. On your side sit the weatherhead, mast, entrance cable, meter box and panel, and any of them the storm damaged stays cut off until a licensed electrician repairs it and it passes inspection. Inside city limits, the Building & Zoning Division wants an electrical permit for replacement service work, and only a contractor registered with Fairfield can pull it. We photograph, repair, file that permit and meet the inspector, after which your utility switches the service back on.',
+        body: 'Porch lights are burning up and down the street and your switches do nothing, which points to damage past the meter, where utility crews finish their work. On your side sit the weatherhead, mast, entrance cable, meter box and panel, and any of them the storm damaged stays cut off until a licensed electrician repairs it and it passes inspection. Inside city limits, the Building & Zoning Division wants an electrical permit for replacement service work, and only a contractor registered with Fairfield can pull it. We photograph, repair, file that permit and meet the inspector, after which your utility switches the service back on.',
       },
       {
         title: 'Storm Safety Before the Repair in Fairfield',
-        body: 'Should a wire end up across your driveway or lawn in Fairfield, assume it’s live. Bring the kids and pets in, give it room, and let the branches lie. 911 and the utility hear about it first, before any electrician, us included. A generator runs in the open yard, never in the garage, each appliance on its own cord. Fed into the house through a dryer outlet or the panel without a transfer switch, it backfeeds the street and can kill the lineworker restoring it. Once a main breaker trips a second time, leave it off. Mention meter or mast damage to us before the yard gets cleared.',
+        body: 'Should a wire end up across your driveway or lawn in Fairfield, assume it’s live. Bring the kids and pets in, give it room, and let the branches lie. 911 and the utility hear about it first, before any electrician, us included. If you run a generator while you wait, keep it in the open yard, never in the garage, with each appliance on its own cord. Fed into the house through a dryer outlet or the panel without a transfer switch, it backfeeds the street and can kill the lineworker restoring it. Once a main breaker trips a second time, leave it off, and mention any meter or mast damage to us before the yard gets cleared.',
       },
       {
         title: 'Surge Damage After a Storm in Fairfield',
@@ -50,7 +50,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'What does an adjuster want to see for storm damage in Fairfield?',
-        a: 'Storm damage on the homeowner’s side is your insurance claim, and the utility isn’t part of it. Adjusters want the damage photographed as found and a bill that itemises each part, and we hand over both. If the claim takes its time, financing is there for qualifying homeowners.',
+        a: 'Storm damage on the homeowner’s side is your insurance claim, and the utility isn’t part of it. Adjusters want the damage photographed as found and a bill that itemizes each part, and we hand over both. If the claim takes its time, financing is there for qualifying homeowners.',
       },
       {
         q: 'How fast can you get to a home in Fairfield after a storm?',

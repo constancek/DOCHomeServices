@@ -4,7 +4,7 @@ export const mason: LocationServiceCopy = {
   localParagraph:
     'Most water heater calls in Mason come from subdivision houses built in the 1990s and 2000s, where the heater stands in the basement and the trouble is one worn part or a tank that has done its run. Census figures put the median home here at 1996, and 80.1% are owner-occupied, so you usually make the call yourself. Gas service is common in town. We find what failed, explain it plainly and give you the price before any wrench turns.',
   emergencyParagraph:
-    'If water is pouring from a Mason tank, turn off the cold supply at the valve above the heater, then its gas shutoff or breaker. Smell gas: everyone out, no switches, call the utility outside. A sounding CO alarm means outdoors first. We’re usually there that day, Saturdays and Sundays too, which matters with a baby at home.',
+    'If water is pouring from a Mason tank, turn off the cold supply at the valve above the heater, then its gas shutoff or breaker. If you smell gas, get everyone out without touching switches and call the utility from outside, and if a CO alarm sounds, go outdoors first. We’re usually there that day, Saturdays and Sundays too, which matters with a baby at home.',
   commonIntro:
     'Mason water heaters are mostly builder-installed tanks in 1990s and 2000s houses, now reaching the age when parts give out. These are the calls we see most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Three showers in a row can drain a tank; give it an hour and the water usually comes back. A temperature knob knocked down while storing boxes, an electric heater on a tripped breaker or a gas handle turned off during other work will all mimic a failure. When a gas pilot has gone out and the basement smells normal, follow the relight steps printed on the tank. Bring us in for a damp floor at the base, hot water that smells of rotten eggs, a relief valve that discharges again and again or a pilot that drops out minutes after lighting. Diagnosis and a quote come first.',
+        body: 'Three showers in a row can drain a tank, and if you give it an hour, the water usually comes back. Other false alarms are just as common: a temperature knob knocked down while storing boxes, an electric heater on a tripped breaker or a gas handle turned off during other work will all mimic a failure. When a gas pilot has gone out and the basement smells normal, follow the relight steps printed on the tank. The signs that need us look different, such as a damp floor at the base, hot water that smells of rotten eggs, a relief valve that discharges again and again or a pilot that drops out minutes after lighting. For those, diagnosis and a quote come first.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mason?',
-        body: 'Start with the date on the heater’s label, since a Mason house from 1998 may already be on its second tank. Most failures we see on these builder-grade units are small parts: the thermocouple that proves the pilot, the gas control, an electric element or its thermostat, the pressure relief valve, a sacrificial anode worn to wire, or a cracked cold-inlet dip tube. Those get fixed. Once rust eats through the steel shell and water seeps from the body, no part will help, and the heater gets replaced. You see a price for each path and pick. We pull the permit where one is needed.',
+        body: 'Start with the date on the heater’s label, since a house in Mason from 1998 may already be on its second tank. Most failures we see on these builder-grade units are small parts: the thermocouple that proves the pilot, the gas control, an electric element or its thermostat, the pressure relief valve, a sacrificial anode worn to wire, or a cracked cold-inlet dip tube. Those get fixed. Once rust eats through the steel shell and water seeps from the body, no part will help, and the heater gets replaced. You see a price for each path and pick, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Mason Homeowners Call Us',
     whyParagraph:
-      'We fix gas and electric tanks in Mason subdivisions every week. Technicians are licensed, insured and drug-tested, the flat-rate price is set before work starts, and family ownership since 1993 keeps us accountable.',
+      'We fix gas and electric tanks in the subdivisions of Mason every week. Technicians are licensed, insured and drug-tested, the flat-rate price is set before work starts, and family ownership since 1993 keeps us accountable.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Mason?',

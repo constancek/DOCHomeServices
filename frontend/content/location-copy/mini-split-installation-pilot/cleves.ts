@@ -31,16 +31,16 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Cleves',
-        body: 'A bonus room on its own takes a single-zone setup, meaning one head and a condenser of its own. An upstairs or basement with several rooms suits multi-zone, a few heads piped to one shared condenser. Each room’s cooling need is figured separately for a Cincinnati summer, because a head that’s too big leaves the room cool but clammy. We hang heads close to the ceiling where furniture won’t interfere, and the condenser sits on a pad or a bracket. Lines and drain run out through one small hole. A new circuit is part of the job, and we pull the permit where one is needed.',
+        body: 'A bonus room on its own takes a single-zone setup, meaning one head and a condenser of its own. An upstairs or basement with several rooms suits multi-zone, a few heads piped to one shared condenser. Either way, each room’s cooling need is figured separately for a Cincinnati summer, because a head that’s too big leaves the room cool but clammy. We hang heads close to the ceiling where furniture won’t interfere, and the condenser sits on a pad or a bracket outside. Between the two, lines and drain run out through one small hole. A new circuit is part of the job, and we pull the permit where one is needed.',
       },
       {
         title: 'Financing a Mini-Split in Cleves',
-        body: 'In Cleves, a mini-split can be paid off over time instead of up front. The credit answer is immediate, and closing out the balance early never costs a penalty. You approve our written flat price before the drill comes out, and that is the amount you finance. It fits a single garage-top room as well as a multi-zone system for an older house with no ducts.',
+        body: 'In Cleves, a mini-split can be paid off over time instead of up front. You approve our written flat price before the drill comes out, and that exact amount is what you finance, so the loan matches the quote you agreed to. The credit answer comes back immediately, and closing out the balance early never costs a penalty. The same terms work for a single garage-top room or a multi-zone system for an older house with no ducts.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We size every room on its own, not by guesswork, and we’ve hung heads in garages, basements and old houses around Cleves. Licensed, insured technicians who pass background checks and drug tests, and a family business since 1993.',
+      'We size every room on its own, not by guesswork, and we’ve hung heads in garages, basements and old houses around Cleves. The technicians doing that work are licensed and insured and have passed background checks and drug tests, and the business has been family run since 1993.',
     sharedFaqs: [
       {
         q: 'How much is a mini-split installation in Cleves?',

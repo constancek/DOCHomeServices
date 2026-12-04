@@ -33,7 +33,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Taylor Mill',
-        body: 'Older houses here give us main-line calls, while newer ones keep us busy at the kitchen and bathroom. Kitchens choke on fat, leftovers and disposal grit. Bath traps fill with hair wound through soap scum, and toilets back up once the pipe beyond them narrows. If several drains slow together, or a toilet gurgles while the washer pumps out, the blockage lies in the main line that collects every drain in the house. Removing the whole clog brings back full flow and means fewer repeat visits. On a single slow shower, clean the hair off the strainer and use a plunger.',
+        body: 'In Taylor Mill, older houses give us main-line calls, while newer ones keep us busy at the kitchen and bathroom. Kitchens choke on fat, leftovers and disposal grit, bath traps fill with hair wound through soap scum, and toilets back up once the pipe beyond them narrows. On a single slow shower, clean the hair off the strainer and use a plunger. If several drains slow together, or a toilet gurgles while the washer pumps out, the blockage lies in the main line that collects every drain in the house. Removing the whole clog brings back full flow and means fewer repeat visits.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Taylor Mill',
@@ -46,7 +46,7 @@ export const taylorMill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Drain Cleaning',
     whyParagraph:
-      'Licensed plumbers look inside the pipe with a camera rather than guessing. We take out the entire clog, reach most calls on the same day and give a flat rate for your approval before starting.',
+      'Licensed plumbers look inside the pipe with a camera rather than guessing, which lets us take out the entire clog instead of part of it. We reach most calls on the same day and give a flat rate for your approval before starting.',
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Taylor Mill?',
@@ -58,7 +58,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'What causes a drain in Taylor Mill to clog over and over?',
-        a: 'Grease, hair, soap and food that never got fully cleared out is the common reason. In older lines, roots or a broken, sagging section are possible too. A camera inspection tells them apart, so the next visit deals with the real cause.',
+        a: 'The common reason is grease, hair, soap and food that never got fully cleared out, so the line narrows again soon after each cleaning. In older lines, roots or a broken, sagging section are possible too, and those keep catching debris however often the drain is cleared. A camera inspection tells them apart, so the next visit deals with the real cause.',
       },
     ],
   },

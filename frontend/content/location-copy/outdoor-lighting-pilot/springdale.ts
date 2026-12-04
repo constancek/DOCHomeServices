@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'In Springdale, outdoor lighting mostly means bringing a ranch or two-storey from the late 1960s or 1970s up to the way families use the yard today. Census figures put the median build at 1971, so a single stoop lamp and one garage lantern are often all the house came with, while the rear patio was poured later and never wired. Townhouse rows and complexes off Kemper and Springfield Pike are common as well, and associations look after their grounds. We tour the lot, test the feed and quote before digging.',
+    'In Springdale, outdoor lighting mostly means bringing a ranch or two-story from the late 1960s or 1970s up to the way families use the yard today. Census figures put the median build at 1971, so a single stoop lamp and one garage lantern are often all the house came with, while the rear patio was poured later and never wired. Townhouse rows and complexes off Kemper and Springfield Pike are common as well, and associations look after their grounds. We tour the lot, test the feed and quote before digging.',
   commonIntro:
     'Ranches, two-storeys and townhouse rows from the 1960s and 1970s in Springdale tend to show these signs first.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'Can I add outdoor lights at my townhouse in Springdale?',
-      a: 'Often, though most associations govern exterior fixtures, so ask the board first. Renters go to the landlord, who must keep supplied fixtures in good and safe working order under Ohio’s ORC 5321.04 (A)(4) and books anything new. Once approval is in hand, we swap the entry lamp or light the patio. We install lights, not leases.',
+      a: 'Often, though most associations govern exterior fixtures, so ask the board before anything goes on the wall. Renters go to the landlord instead, who must keep supplied fixtures in good and safe working order under Ohio’s ORC 5321.04 (A)(4) and is the one to book anything new. Once approval is in hand, we can swap the entry lamp or light the patio. The lease side stays between you and the owner, since our part is the lighting itself.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Springdale',
-        body: 'Exterior circuits must survive roughly 100 nights a year below freezing, per NOAA, so we use outdoor-listed cable, weatherproof boxes and sealed splices. Outdoor receptacles get GFCI. A dedicated circuit, an indoor switch or trenched cable is quoted first. The city’s own Building Department reviews and inspects electrical work here, and we take out that permit whenever a job requires one.',
+        body: 'Exterior circuits must survive roughly 100 nights a year below freezing, per NOAA, so we use outdoor-listed cable, weatherproof boxes and sealed splices, and outdoor receptacles get GFCI. Anything beyond the basic hookup, such as a dedicated circuit, an indoor switch or trenched cable, is quoted first. The city’s own Building Department reviews and inspects electrical work here, and we take out that permit whenever a job requires one.',
       },
     ],
     whyTitle: 'Why Homeowners in Springdale Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const springdale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price outdoor lighting installation in Springdale?',
-        a: 'By the lamps and the labour behind them, meaning how many and which kind, household current or a low-voltage transformer, the cable distance from a feed, any trenching and any new circuit. A flat figure comes before we start, and qualifying homeowners can spread the cost with financing.',
+        a: 'By the lamps and the labor behind them, meaning how many and which kind, household current or a low-voltage transformer, the cable distance from a feed, any trenching and any new circuit. A flat figure comes before we start, and qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'Can my outdoor lighting in Springdale be installed in one day?',

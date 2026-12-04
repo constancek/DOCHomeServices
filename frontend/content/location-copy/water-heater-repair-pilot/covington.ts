@@ -4,7 +4,7 @@ export const covington: LocationServiceCopy = {
   localParagraph:
     'A water heater call in Covington can mean a 19th-century basement or a third-floor apartment closet. Census figures show 44.0% of homes were built in 1939 or earlier and nearly half are rented, so many tanks sit in old basements with patched venting, and many others serve one unit in a converted house or apartment building. Owners, landlords and tenants all call us. We test the heater, explain what failed and give a flat price before the work starts.',
   emergencyParagraph:
-    'For a leak, close the cold supply valve over the tank, then switch off its gas or breaker. Smell gas and you leave, no switches, no relighting, and call Duke Energy Kentucky from the street. A carbon monoxide alarm sends everyone out. With a baby or older relative home, most calls are same day, weekends included.',
+    'For a leak, close the cold supply valve over the tank, then switch off its gas or breaker. If you smell gas, leave without touching switches or relighting anything, and call Duke Energy Kentucky from the street. A carbon monoxide alarm means everyone goes outside as well. Once the house is safe, call us, and with a baby or older relative home, most calls are same day, weekends included.',
   commonIntro:
     'Water heater work in Covington runs from pre-war basements near the rivers to apartment closets across town. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const covington: LocationServiceCopy = {
     },
     {
       q: 'Do I need permission to replace a water heater in a Covington historic district?',
-      a: 'Inside the house, the overlay rules rarely apply. Covington wants a Certificate of Appropriateness before exterior alterations in its Historic Preservation Overlay zones, so a fresh vent through an outside wall might need one. Kentucky runs plumbing inspections from the state, and we pull the permit where one is needed.',
+      a: 'Inside the house, the overlay rules rarely apply. Covington wants a Certificate of Appropriateness before exterior alterations in its Historic Preservation Overlay zones, so a heater that needs a fresh vent through an outside wall might need one. The plumbing side is separate: Kentucky runs plumbing inspections from the state, and we pull the permit where one is needed.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'You may not need us at all. Several showers in a row drain a small Covington closet tank, and it comes back given time. Boxes stacked against a basement heater can turn its dial. An electric unit may have lost its circuit at the panel. On gas, look at the supply handle and, if the air smells clean, relight the pilot using the steps printed on the heater. Tenants should leave covers shut and tell the landlord. We’re needed for a wet floor under the tank, brown hot water, a rumble from scale, scorching at the burner door or a relief valve that keeps opening. Price comes before repair.',
+        body: 'You may not need us at all. Several showers in a row drain a small closet tank in Covington, and it comes back given time. Boxes stacked against a basement heater can turn its dial, and an electric unit may have lost its circuit at the panel. On gas, look at the supply handle and, if the air smells clean, relight the pilot using the steps printed on the heater. Tenants should leave covers shut and tell the landlord. We’re needed for a wet floor under the tank, brown hot water, a rumble from scale, scorching at the burner door or a relief valve that keeps opening, and the price comes before the repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Covington?',
-        body: 'Go by the heater’s label, not the year the house went up. Plenty of 1890s houses here have a tank that went in a few years ago. A failed thermocouple, control valve, element, thermostat, relief valve, anode or dip tube is worth fixing when the steel is sound. Once the shell leaks, the tank is finished, and we price its replacement. Where both are options, you see both numbers and pick. Kentucky handles plumbing inspections at the state level, and we pull the permit where one is needed. Tankless can go on the quote as one line if you want to see it.',
+        body: 'Go by the heater’s label, not the year the house went up, because plenty of 1890s houses here have a tank that went in a few years ago. When the steel is sound, a failed thermocouple, control valve, element, thermostat, relief valve, anode or dip tube is worth fixing. Once the shell leaks, the tank is finished, and we price its replacement. Where both are options, you see both numbers and pick, and if you want to see tankless, it can go on the quote as one more line. Kentucky handles plumbing inspections at the state level, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Covington Residents and Landlords Call Us for Water Heater Repair',

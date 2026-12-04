@@ -4,13 +4,13 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton has two kinds of housing: the old town along Main Street and the subdivisions built since 2000, which Census figures put at 55.3% of homes. Boilers belong to the first group. About one home in five went up before 1960, and those are the houses most likely to have radiators. Newer homes run forced air, so for ducts and vents see our furnace repair page. On a boiler, we find the fault and quote it before work begins.',
   emergencyParagraph:
-    'With about 100 nights a year at or below freezing in NOAA’s CVG normals, a Walton boiler gets a long season of work. When it stops, babies, older relatives and anyone ill are the first to suffer, and radiator lines in unheated rooms can freeze if the cold holds. Most no-heat calls get a technician the same day, weekends included.',
+    'With about 100 nights a year at or below freezing in NOAA’s CVG normals, a boiler in Walton gets a long season of work, and a breakdown in that stretch hits hard. When it stops, babies, older relatives and anyone ill are the first to suffer, and if the cold holds, radiator lines in unheated rooms can freeze. For that reason most no-heat calls get a technician the same day, weekends included.',
   commonIntro:
     'Walton boiler calls come almost entirely from the older homes in and around the original town. The problems we see most:',
   localFaqs: [
     {
       q: 'I rent half of an older Walton duplex and the heat is out. What should I do?',
-      a: 'Let your landlord know in writing straight away; the boiler is theirs and so is the repair. Kentucky has no state rental heat standard of the kind Ohio has, so check your lease too. We fix boilers, not leases, and once the owner books, we can usually come the same day.',
+      a: 'Let your landlord know in writing straight away, since the boiler is theirs and so is the repair. Kentucky has no state rental heat standard of the kind Ohio has, so check your lease for what it says about heat. Once the owner books us, we handle the boiler and can usually come the same day.',
     },
     {
       q: 'Does living on South Main Street in Walton limit boiler work?',
@@ -29,7 +29,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Rule out the simple causes first. Put the thermostat in heat mode, turned up past the room’s reading, and make sure the boiler’s power switch is on. A radiator cold up top has trapped air, so bleed it. On a hot water boiler, read the gauge afterward and top it up if it has dropped. Heat back means no need for us. Book us when the pressure falls again, water pools under the boiler, the pipes bang or kettle, a code locks it out, or the burner burns yellow. A gas smell means leaving the house, touching no switches, and calling the gas company or 911 once outside.',
+        body: 'Rule out the simple causes first. Put the thermostat in heat mode, turned up past the room’s reading, and make sure the boiler’s power switch is on. A radiator cold up top has trapped air, so bleed it, and on a hot water boiler, read the gauge afterward and top it up if it has dropped. Heat back means no need for us. Book us when the pressure falls again, water pools under the boiler, the pipes bang or kettle, a code locks it out, or the burner burns yellow. A gas smell is a different matter altogether: leave the house, touch no switches, and call the gas company or 911 once outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Walton?',
@@ -38,7 +38,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Walton Homeowners and Landlords Call Us',
     whyParagraph:
-      'Census figures show 26.8% of Walton homes are rented, so landlords book us here as well as owners. Our technicians are licensed and insured, pass background checks and drug tests, and you approve a flat-rate price before any work.',
+      'Census figures show 26.8% of homes in Walton are rented, so landlords book us here as well as owners. Whoever calls gets technicians who are licensed and insured and have passed background checks and drug tests, along with a flat-rate price to approve before any work.',
     sharedFaqs: [
       {
         q: 'What does boiler repair in Walton cost?',

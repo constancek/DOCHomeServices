@@ -4,7 +4,7 @@ export const carthage: LocationServiceCopy = {
   localParagraph:
     'In Carthage, sewer backups usually point to tired pipe somewhere between the foundation and the public main, and filming locates the weak spot. Census figures show about two-thirds of homes here were standing by 1939, so many laterals are clay or cast iron prone to cracks, sags and root intrusion. Six in ten are detached houses, while doubles and apartment buildings run several units through one outlet, so a single blockage reaches them all. Our plumber writes a fixed price for your approval before cutting anything.',
   emergencyParagraph:
-    'Brown water on the basement floor is contaminated, so keep kids and pets elsewhere. Stop all flushing, bathing and laundry. If the level is still rising and you can reach the main valve dry, shut it. MSD expects backups reported within 48 hours. Most calls get a licensed plumber the same day, weekends included.',
+    'Brown water on the basement floor is contaminated, so keep kids and pets elsewhere and stop all flushing, bathing and laundry, since anything sent down a drain ends up on that floor too. If the level is still rising and you can reach the main valve dry, shut it. MSD expects backups reported within 48 hours, and most calls get a licensed plumber the same day, weekends included.',
   commonIntro:
     'Prewar houses, doubles and apartment buildings in Carthage tend to show a failing lateral in one of these ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'Who arranges a plumber when a rented home backs up in Carthage?',
-      a: 'The landlord does, so send them word immediately and in writing. ORC 5321.04 (A)(4) holds Ohio landlords responsible for keeping the plumbing fixtures they supply in good and safe working order. We handle pipes and leave leases alone. In a building sharing one outlet, a single repair fixes every unit.',
+      a: 'The landlord does, so send them word immediately and in writing. ORC 5321.04 (A)(4) holds Ohio landlords responsible for keeping the plumbing fixtures they supply in good and safe working order. We handle the pipes and leave the lease between the two of you. If the building shares one outlet, a single repair the landlord books clears the backup for every unit at once.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Carthage',
-        body: 'A cable opens a narrow passage through the blockage but leaves its source in place. Dips stay low, splits stay open and roots grow straight back into the hub, so the lateral seals again on the same schedule. Owners in Carthage who have paid to cable one pipe repeatedly have been paying for a diagnosis no one made. Filming shows the actual flaw.',
+        body: 'A cable opens a narrow passage through the blockage but leaves its source in place. Dips stay low, splits stay open and roots grow straight back into the hub, so the lateral seals again on the same schedule. Owners in Carthage who have paid to cable one pipe repeatedly have really been paying for a diagnosis no one made. Filming the line shows the actual flaw, so the repair can go after the cause rather than the clog.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Carthage Choose Us for Sewer Backup Repair',

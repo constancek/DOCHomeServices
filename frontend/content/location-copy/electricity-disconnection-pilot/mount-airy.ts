@@ -4,7 +4,7 @@ export const mountAiry: LocationServiceCopy = {
   localParagraph:
     'In Mount Airy, a door hanger saying the power stays off pending repairs is the utility asking for a licensed electrician’s fix on equipment the owner holds, usually followed by an inspector’s sign-off. Census figures put the median home at 1964, and around six in ten are rented, a good share in larger apartment buildings. Services from that era tend to fail at loosened lugs and tired meter jaws. You’ll have our diagnosis and a written price first.',
   emergencyParagraph:
-    'With the service cut, the furnace, the fridge and the sump pump all stop, and the bill keeps growing. A meter box hanging by its conduit is something to walk around, not touch. A downed line comes first, with calls to 911 and Duke Energy Ohio. We usually get an electrician out the same day, weekend calls included.',
+    'With the service cut, the furnace, the fridge and the sump pump all stop, and the bill keeps growing. Safety comes before any of that: a meter box hanging by its conduit is something to walk around, not touch, and a downed line comes first, with calls to 911 and Duke Energy Ohio. After that, we usually get an electrician out the same day, weekend calls included.',
   commonIntro:
     'Between the mid-century houses and the bigger apartment buildings in Mount Airy, cut services tend to trace back to these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'What does the door hanger tell you about my house in Mount Airy?',
-      a: 'Often the reason for the cut, whether a scorched socket, a damaged mast or an unsafe panel, so bring it out when we arrive. It points us at the right spot and saves diagnosis time. If nothing was left, we start where the line meets the house and work inward.',
+      a: 'It often gives the reason for the cut, whether a scorched socket, a damaged mast or an unsafe panel, so bring it out when we arrive. That note points us at the right spot and saves diagnosis time. If nothing was left, we start where the line meets the house and work inward.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Airy',
-        body: 'An apartment that stood empty between tenants, or a house that sat on the market for a while, gets extra scrutiny before anything is energised. Some need only a short look. Others reveal a panel that has to be replaced, and we tell you which after the inspection, not mid-job. Refitting what was there costs nearly the same in labour and permits as a new service sized for today’s loads, so we write up both.',
+        body: 'An apartment that stood empty between tenants, or a house that sat on the market for a while, gets extra scrutiny before anything is energized. Some need only a short look, while others reveal a panel that has to be replaced, and we tell you which after the inspection, not mid-job. Refitting what was there costs nearly the same in labor and permits as a new service sized for today’s loads, so we write up both for you to compare.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Mount Airy Choose Us for Disconnection Repair',

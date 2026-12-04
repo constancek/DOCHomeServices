@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale is mostly apartments, from the big Reading Road buildings to smaller ones off Burnet Avenue, so garage lighting here is for owners of the houses and townhouses that come with garages, and their landlords. Roughly three in four homes are rented, by Census figures, and many date from before 1940. Older lots more often carry a detached garage at the back or on an alley, lit by one bulb on an old line. We look at the garage’s uses and its circuit, then quote.',
+    'Avondale is mostly apartments, from the big Reading Road buildings to smaller ones off Burnet Avenue, so garage lighting here is for owners of the houses and townhouses that come with garages, and their landlords. Roughly three in four homes are rented, by Census figures, and many date from before 1940. Those older lots more often carry a detached garage at the back or on an alley, lit by one bulb on an old line, and that bulb is usually where the work starts. We look at how the garage gets used and what its circuit can carry, then quote.',
   commonIntro:
     'In Avondale, these are the garage problems owners and landlords usually raise.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Avondale',
-        body: 'Behind the older houses of Avondale, a detached garage sits unheated from Thanksgiving to March, and NOAA counts roughly 100 nights a year when CVG reaches freezing or colder. Our answer is a cold-rated LED shop or utility fixture that lights instantly on those mornings and squeezes more brightness from less electricity than the bare bulb it replaces. It barely warms and outlasts that bulb many times over, which saves a landlord repeat ladder trips. Near 4000K the space reads clean. If one goes out, test a new bulb, the switch and the breaker. Our plan then covers uses, the feed, spacing and a code test.',
+        body: 'Behind the older houses of Avondale, a detached garage sits unheated from Thanksgiving to March, and NOAA counts roughly 100 nights a year when CVG reaches freezing or colder. Our answer is a cold-rated LED shop or utility fixture that lights instantly on those mornings and squeezes more brightness from less electricity than the bare bulb it replaces. It barely warms and outlasts that bulb many times over, which saves a landlord repeat ladder trips, and near 4000K the space reads clean. Our plan covers how the garage is used, the feed, spacing and a code test. If one goes out later, test a new bulb, the switch and the breaker.',
       },
       {
         title: 'Garage Lighting Layouts in Avondale',
-        body: 'An alley garage needs light in more than one place. Fixtures spread over the parking space, any shelving and the side door replace the single bulb that left the walls in shadow. For rentals, a plain layout that tenants can use for parking and storage works best and is easy to keep up. Even light shows tools, steps and the curb at the alley edge, cutting the chance of a fall while you carry something in. Allow a few hours for most installs, depending on fixtures and the wiring needed.',
+        body: 'An alley garage needs light in more than one place. Fixtures spread over the parking space, any shelving and the side door replace the single bulb that left the walls in shadow. Even light shows tools, steps and the curb at the alley edge, cutting the chance of a fall while you carry something in. For rentals, the same idea works as a plain layout that tenants can use for parking and storage and that stays easy to keep up. Allow a few hours for most installs, with the exact time depending on how many fixtures go up and the wiring needed to feed them.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Avondale',

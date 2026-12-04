@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Pleasant Run, off Pippin Road in Colerain Township, is almost all single-family houses, and Census counts date the typical one to 1974. Nearly six in ten were framed in the 1960s and 1970s, before anybody planned on cooling a finished basement or a three-season porch. That is where owners hung ductless heads later, with copper and wiring dropped down the siding to a condenser on a slab or wall mount. Our technician names the failed part and its cost, and you sign before any panel opens.',
   emergencyParagraph:
-    'Nearly half the homes heat electrically, and a ductless head may be all that warms a lower-level bedroom, with January lows near 23F by NOAA normals. If it quits while a newborn or frail parent sleeps there, phone us. A leaking head or a breaker that pops should stay off. Most calls get a same-day visit, weekends included.',
+    'Nearly half the homes heat electrically, and a ductless head may be all that warms a lower-level bedroom, with January lows near 23F by NOAA normals. If it quits while a newborn or frail parent sleeps there, phone us. Until we arrive, a leaking head or a breaker that pops should stay off. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Pleasant Run, most houses date from the 1960s and 1970s, and owners added ductless heads in finished lower levels and porches. Typical calls:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Lower-level heads, porch units and condensers on wall mounts are everyday work for us in this part of Colerain Township. Our technicians pass background checks and drug tests, and the quoted figure is the bill.',
+      'Lower-level heads, porch units and condensers on wall mounts are everyday work for us in this part of Colerain Township. The technicians who handle them pass background checks and drug tests, and the figure we quote is the figure on the bill.',
     sharedFaqs: [
       {
         q: 'How much does mini-split repair cost in Pleasant Run?',

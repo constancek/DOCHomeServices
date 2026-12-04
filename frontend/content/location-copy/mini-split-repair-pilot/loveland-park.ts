@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Much of Loveland Park was wooded river lots handed out in the 1920s, and that history still shows. By Census figures, 37.1% of homes predate 1960, and some of those were never fitted with ducts, so their ductless heads may supply winter warmth along with summer cooling. Gas reaches only 25.8% of households. Newer houses from 1980 onward mostly use a head for a bonus room or screened porch closed in. Whatever the house, our tech names the failed part and its fixed cost before unscrewing anything.',
+    'Much of Loveland Park was wooded river lots handed out in the 1920s, and that history still shows. By Census figures, 37.1% of homes predate 1960, and some of those were never fitted with ducts, so their ductless heads may supply winter warmth along with summer cooling, which suits a place where gas reaches only 25.8% of households. Newer houses from 1980 onward mostly use a head for a bonus room or screened porch closed in. Whatever the house, our tech names the failed part and its fixed cost before unscrewing anything.',
   emergencyParagraph:
-    'NOAA normals count about 100 nights a year at or under freezing, so losing the only heat in an old lot house is serious. Infants, aging parents and the sick feel it first. Water gushing from the head or a breaker that keeps snapping off means leave it off. A visit that day is typical, Saturday and Sunday included.',
+    'NOAA normals count about 100 nights a year at or under freezing, so losing the only heat in an old lot house is serious, and infants, aging parents and the sick feel it first. If water is gushing from the head or a breaker keeps snapping off, leave the system off. A visit that day is typical, Saturday and Sunday included.',
   commonIntro:
     'In Loveland Park, our ductless work divides between former river-lot houses that depend on a head for heat and later homes with one added room. Four complaints top the list.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lovelandPark: LocationServiceCopy = {
     },
     {
       q: 'What should I do if the mini-split is my only heat and it quits?',
-      a: 'Confirm the remote reads heat and its batteries are good, then drop the breaker for a little bit and raise it again. Still blowing chilly air, or the outdoor coil packed in ice, means ring us. Meanwhile, close off unused rooms to hold whatever warmth remains.',
+      a: 'Confirm the remote reads heat and its batteries are good, then drop the breaker for a little bit and raise it again. If it is still blowing chilly air after that, or the outdoor coil is packed in ice, ring us. While you wait, close off unused rooms to hold whatever warmth remains.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does mini-split repair cost in Loveland Park?',
-        a: 'No figure until the code is read and testing pins down the cause. Flushing a clogged drain runs cheap; a new circuit board costs more, and a head up near a vaulted porch ceiling needs extra effort. Your single fixed quote reflects part and access, and work waits for your go-ahead.',
+        a: 'We can’t give a figure until the code is read and testing pins down the cause, because the range is wide. Flushing a clogged drain runs cheap, a new circuit board costs more, and a head up near a vaulted porch ceiling needs extra effort. Your single fixed quote reflects part and access, and work waits for your go-ahead.',
       },
       {
         q: 'Is it worth repairing an older mini-split in Loveland Park?',
@@ -50,7 +50,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         q: 'Why does my mini-split leak water or blow lukewarm air?',
-        a: 'Most leaks start where slime chokes the condensate line, or where a dusty filter let the coil freeze and thaw. Lukewarm output can mean an incorrect setting, that filter again, escaping refrigerant or a broken component. Frost along the copper calls for shutting down and phoning us.',
+        a: 'Most leaks start where slime chokes the condensate line, or where a dusty filter let the coil freeze and then thaw. Lukewarm output can mean an incorrect setting, that same filter, escaping refrigerant or a broken component. If you see frost along the copper, shut the system down and phone us.',
       },
     ],
   },

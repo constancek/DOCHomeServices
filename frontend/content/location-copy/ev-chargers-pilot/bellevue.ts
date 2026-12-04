@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'By Census counts, almost two-thirds of the houses in Bellevue were standing by 1939, and only a sliver were built after 1960. A charger in a house that old often meets a small original service, maybe upgraded once decades ago, with little spare for a 240-volt circuit. Gas heats most of these homes, which leaves more headroom than people expect. Our first stop is the panel and the full load; if the Level 1 cord suits your driving we’ll say so, and the price is agreed before a wire moves.',
+    'By Census counts, almost two-thirds of the houses in Bellevue were standing by 1939, and only a sliver were built after 1960. A charger in a house that old often meets a small original service, maybe upgraded once decades ago, with little spare for a 240-volt circuit. Gas heats most of these homes, though, and with the furnace off the electric side, there’s often more headroom than people expect. Our first stop is the panel and the full load. If the Level 1 cord suits your driving we’ll say so, and the price is agreed before a wire moves.',
   commonIntro:
     'Century-old houses, two local historic districts and a mostly owner-occupied city shape the charger requests we get across Bellevue:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Bellevue',
-        body: 'Pre-war houses vary so much in Bellevue that we trust arithmetic over the date the house went up. Capacity to spare earns the charger a run of its own, typically on a 40 to 60 amp breaker depending on the unit. A shortfall earns one written price for load management and another for a panel or service upgrade. Campbell County takes the electrical permit, and we file it and arrange the final inspection.',
+        body: 'Pre-war houses vary so much in Bellevue that we trust arithmetic over the date the house went up. If the load calculation shows capacity to spare, the charger earns a run of its own, typically on a 40 to 60 amp breaker depending on the unit. If it shows a shortfall, you get one written price for load management and another for a panel or service upgrade to compare. Whichever you choose, Campbell County takes the electrical permit, and we file it and arrange the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for EV Charger Installation',
     whyParagraph:
-      'Houses from before 1940 are routine for our licensed electricians in Bellevue. They size up the old panel and whole load before quoting, tell you straight if it needs an upgrade or load management, and keep the price.',
+      'Houses from before 1940 are routine for our licensed electricians in Bellevue, who size up the old panel and the whole load before quoting a charger. They tell you straight if the panel needs an upgrade or load management, and they keep to the price.',
     sharedFaqs: [
       {
         q: 'How much does a home charger installation run in Bellevue?',

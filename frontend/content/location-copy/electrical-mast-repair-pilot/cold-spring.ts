@@ -33,16 +33,16 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Cold Spring',
-        body: 'In Cold Spring, most bent masts we see trace back to a storm. A falling limb that hangs up on the overhead line loads the pipe on your roof, and the pipe folds well before the pole would. Our worry is the flashing around the pipe cracking or the line’s hook pulling out of the wall, which lets rain reach the meter base and keeps Duke from reconnecting. Damage to equipment you own is a question for your homeowner’s insurer, not the utility. When a storm ends, step into the driveway and see whether the pipe still points straight up.',
+        body: 'In Cold Spring, most bent masts we see trace back to a storm. A falling limb that hangs up on the overhead line loads the pipe on your roof, and the pipe folds well before the pole would. The bend is not our main worry. What concerns us is the flashing around the pipe cracking or the line’s hook pulling out of the wall, which lets rain reach the meter base and keeps Duke from reconnecting. Since the mast is equipment you own, damage to it is a question for your homeowner’s insurer, not the utility. A quick look is worth the minute: when a storm ends, step into the driveway and see whether the pipe still points straight up.',
       },
       {
         title: 'The Utility’s Side and Yours in Cold Spring',
-        body: 'Up to the point where its line is fastened to your house, the wiring is Duke’s, and Duke owns the meter. Everything from there to the ground, the weatherhead, mast, riser, entrance cable and meter box, is yours. During the job, Duke disconnects, our electricians generally need a day, an inspector approves the work, and Duke brings the power back. We get the permit filed as soon as you book.',
+        body: 'Up to the point where its line is fastened to your house, the wiring is Duke’s, and Duke owns the meter. Everything from there to the ground, the weatherhead, mast, riser, entrance cable and meter box, is yours. During the job, Duke disconnects, our electricians generally need a day, an inspector approves the work, and Duke brings the power back. To keep that sequence moving, we get the permit filed as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Mast Repair',
     whyParagraph:
-      'When you book mast repair in Cold Spring, a licensed electrician checks the whole service entrance, repairs or rebuilds the mast to code and reseals the roof. We file the permit then, and you approve the price first.',
+      'When you book mast repair in Cold Spring, a licensed electrician checks the whole service entrance, repairs or rebuilds the mast to code and reseals the roof where it passes through. You approve the price before any of that starts, and we file the permit the job needs.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a mast in Cold Spring?',

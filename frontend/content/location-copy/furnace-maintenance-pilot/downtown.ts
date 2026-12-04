@@ -39,11 +39,11 @@ export const downtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Condo Owners and Landlords in Downtown Cincinnati Book Furnace Maintenance With Us',
     whyParagraph:
-      'Closet furnaces in condos and older apartment buildings are the maintenance work we do in Downtown Cincinnati. Licensed, insured technicians, background checks and drug tests on every employee, and financing if a replacement turns out to be due.',
+      'Closet furnaces in condos and older apartment buildings are the maintenance work we do in Downtown Cincinnati, and the people doing it are licensed, insured technicians. Every employee passes a background check and a drug test, and if a tune-up shows a replacement is due, financing is there to cover it.',
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in Downtown Cincinnati?',
-        a: 'A flat price, quoted before we start. Electric or gas, and how cramped the closet is, decide it. If we find something that needs fixing, it gets its own price and you decide. There are no overtime fees, so a weekend slot costs what a weekday one does.',
+        a: 'You pay a flat price, quoted before we start, and it depends on whether the furnace is electric or gas and how cramped the closet is. If we find something that needs fixing, that repair gets its own price and you decide on it separately. There are no overtime fees, so a weekend slot costs what a weekday one does.',
       },
       {
         q: 'When should a condo furnace in Downtown Cincinnati be serviced?',

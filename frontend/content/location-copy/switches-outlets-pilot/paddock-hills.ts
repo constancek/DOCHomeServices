@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'In Paddock Hills, the streets are lined with Tudor Revival, Dutch Colonial and bungalow houses, and apartment blocks sit closer to Reading Road. Census figures for the area give a median build of 1951 and roughly seven in ten households renting. The single houses usually have plaster walls, sparse receptacles and the odd ungrounded one, while the apartments call more for GFCI work or a tired switch. We test the receptacle, its circuit and the panel, admit when a breaker flip solved it, and fix the price before starting.',
   emergencyParagraph:
-    'Get us out that day if a receptacle is hot, blackened, sparking or smoking, a switch smells burnt, someone gets shocked, a plug has fused to the faceplate, or a breaker refuses to hold. Cut power to it only if you’re dry and nothing is hot. With smoke or flames, get out and call 911. Weekends included.',
+    'Get us out that day if a receptacle is hot, blackened, sparking or smoking, a switch smells burnt, someone gets shocked, a plug has fused to the faceplate, or a breaker refuses to hold, and that applies on weekends too. While you wait, cut power to it only if you’re dry and nothing is hot. If there is smoke or flame, get everyone out and call 911 before anything else.',
   commonIntro:
     'Whether the call comes from a Tudor or a third-floor apartment in Paddock Hills, it’s usually one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Paddock Hills',
-        body: 'Plenty of dead receptacles come back without us. Somewhere in a bath, basement, garage or on the patio there may be a GFCI with its button popped, and that one device can black out outlets two rooms over, so push it back in. Scan the breakers for one sitting crooked. Older houses here sometimes put a living room outlet on the light switch, so flip that as well. Tenants can do all three, then tell the landlord. A USB receptacle or smart switch is a nicety, never a repair. Warmth, buzzing, scorching, sparks or a breaker that will not stay on are ours to handle.',
+        body: 'Plenty of dead receptacles come back without us. Somewhere in a bath, basement, garage or on the patio there may be a GFCI with its button popped, and that one device can black out outlets two rooms over, so push it back in. Next, scan the breakers for one sitting crooked. Older houses here sometimes put a living room outlet on the light switch, so flip that as well. Tenants can do all three, then tell the landlord if the outlet is still dead. Adding a USB receptacle or smart switch is a nicety, never a repair, but warmth, buzzing, scorching, sparks or a breaker that will not stay on point to a real fault and are ours to handle.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Paddock Hills',
-        body: 'Before any new receptacle, we test the panel and the cable that would feed it. If the panel is full or the original cable can’t safely be extended, we explain it and quote the fix beside the outlet job, through Electrical Panel Replacement or Home Rewiring. The choice stays with you. All work meets code, and IBI handles inspection for the city where a permit is needed.',
+        body: 'Before any new receptacle, we test the panel and the cable that would feed it. If the panel is full or the original cable can’t safely be extended, we explain what we found and quote the fix beside the outlet job, through Electrical Panel Replacement or Home Rewiring, and the choice stays with you. Whichever you pick, the work meets code, and where the city needs a permit, IBI handles the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Switches and Outlets',

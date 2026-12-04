@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'New water heaters in Millvale are mostly ordered by owners and property managers, not by the people living there. Census figures show 91% of homes around Beekman Street and Moosewood Avenue are rented, and about a third of residents live in public housing, largely 1950s townhomes that CMHA has renovated. That usually means one tank per unit in a tight utility closet, and a replacement planned around the family’s day. If a part swap would fix the old heater, we tell the owner that instead.',
+    'New water heaters in Millvale are mostly ordered by owners and property managers, not by the people living there. Census figures show 91% of homes around Beekman Street and Moosewood Avenue are rented, and about a third of residents live in public housing, largely 1950s townhomes that CMHA has renovated. That usually means one tank per unit in a tight utility closet, and a replacement planned around the family’s day. Not every old heater needs replacing, though, and if a part swap would fix it, we tell the owner that instead.',
   emergencyParagraph:
-    'Water leaking from a unit’s tank: turn off the cold feed up top, then the gas or the breaker. Smell gas and get outdoors without touching switches or relighting the pilot, then phone the gas company. Carbon monoxide alarm: clear the home. Young kids and older residents are hit hardest. We replace most tanks the day we’re called, weekends too.',
+    'If water is leaking from the tank, turn off the cold feed up top, then the gas or the breaker. If you smell gas, get outdoors without touching switches or relighting the pilot, then phone the gas company. If the carbon monoxide alarm sounds, clear the home, since young kids and older residents are hit hardest. Once everyone is safe, we replace most tanks the day we’re called, weekends too.',
   commonIntro:
     'Owners and managers in Millvale usually replace a unit’s heater for one of these reasons:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Millvale',
-        body: 'Owners can spread the cost of a new heater. The credit decision comes back instantly once you apply and are approved, and there’s no charge for paying early. Because the flat-rate figure is approved before work begins, a family isn’t left with cold taps while paperwork moves. Several units can go on one plan, and a private owner with a single townhome can use it just the same.',
+        body: 'Owners can spread the cost of a new heater through financing. The credit decision comes back instantly once you apply and are approved, and there’s no charge for paying early. Because the flat-rate figure is approved before work begins, a family isn’t left with cold taps while paperwork moves. The plan works at any scale: several units can go on one plan, and a private owner with a single townhome can use it just the same.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Millvale Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work closet installs in occupied units all the time, so we’re in and out without fuss. Licensed, insured and background-checked technicians, flat prices approved first, and a family business since 1993.',
+      'We work closet installs in occupied units all the time, so we’re in and out without fuss. Our technicians are licensed, insured and background-checked, every flat price is approved before work starts, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price a replacement water heater for a rental unit in Millvale?',
@@ -54,7 +54,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'What size water heater does a townhome in Millvale need?',
-        a: 'It depends on how many people live there and how many bathrooms there are. A large family bathing children in the evening needs more than a couple. We size each unit’s heater to the household, and we can match units across a building if the owner prefers.',
+        a: 'It depends on how many people live there and how many bathrooms there are, because a large family bathing children in the evening needs more hot water than a couple does. We size each unit’s heater to the household living in it, and if the owner prefers, we can match units across a building.',
       },
     ],
   },

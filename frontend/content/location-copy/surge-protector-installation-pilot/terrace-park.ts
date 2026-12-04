@@ -31,7 +31,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Terrace Park',
-        body: 'Plenty of owners here can skip the panel unit. If the only electronics you’d mind losing are a TV and a computer, decent strips may be enough, and we’ll say so rather than sell you something. Renters are in the same spot. The whole-home device belongs in a house with central air, a furnace, an induction range and other board-run appliances, plus smart lighting and speakers, and strips remain on the computer and TV. In an older house, frequent flicker or tripping may be an aging connection or a tired panel, and we look there before quoting. A strip that has already taken one heavy jolt may be exhausted.',
+        body: 'Plenty of owners here can skip the panel unit. If the only electronics you’d mind losing are a TV and a computer, decent strips may be enough, and we’ll say so rather than sell you something. Renters are in the same spot. The whole-home device belongs in a house with central air, a furnace, an induction range and other board-run appliances, plus smart lighting and speakers, and even then strips remain on the computer and TV. Strips do wear out, though, and one that has already taken one heavy jolt may be exhausted. In an older house, frequent flicker or tripping may be an aging connection or a tired panel, and we look there before quoting.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Terrace Park',

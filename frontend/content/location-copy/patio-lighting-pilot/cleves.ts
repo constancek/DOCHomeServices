@@ -27,7 +27,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Cleves',
-        body: 'Builder decks around Cleves take well to recessed deck lights set flush with the boards, and to under-rail strips tucked below the cap so the glow lands on the decking instead of in anyone’s eyes. Stair stringers carry step lights. A pergola or a pair of sturdy posts can hold string lights on a tensioned cable, with strain relief so the cord hangs free of load. Under a solid roof or a deep eave, a damp-location rating will do, but out in the weather you want wet-location. When a string quits, reset the outdoor GFCI, flip the breaker back, and look for a split socket.',
+        body: 'Builder decks around Cleves take well to recessed deck lights set flush with the boards, and to under-rail strips tucked below the cap so the glow lands on the decking instead of in anyone’s eyes. Stair stringers carry step lights. A pergola or a pair of sturdy posts can hold string lights on a tensioned cable, with strain relief so the cord hangs free of load. Under a solid roof or a deep eave, a damp-location rating will do, but out in the weather you want wet-location. Even with the right ratings, a string can quit now and then, and when one does, reset the outdoor GFCI, flip the breaker back, and look for a split socket.',
       },
       {
         title: 'Patio Lighting Layouts in Cleves',
@@ -35,7 +35,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Cleves',
-        body: 'Newer houses around Cleves usually got one outdoor outlet, rarely where the chairs ended up. If it’s too far off, or you want an indoor switch, a fresh circuit goes out under a lifted strip of sod or through a soffit. Every run gets a GFCI, outdoor-rated cable and sealed weatherproof boxes. NOAA counts about 100 nights a year at or below freezing. We price the run first and handle the permit where one is needed.',
+        body: 'Newer houses around Cleves usually got one outdoor outlet, rarely where the chairs ended up. If it’s too far off, or you want an indoor switch, a fresh circuit goes out under a lifted strip of sod or through a soffit. Every run gets a GFCI, outdoor-rated cable and sealed weatherproof boxes, which have to hold up through the roughly 100 nights a year NOAA counts at or below freezing. We price the run first and handle the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Patio Lighting',

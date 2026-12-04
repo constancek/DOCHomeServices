@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, the utility waits until our licensed electrician has fixed the owner’s side and, typically, an inspector has passed it before the meter goes back. Census figures date the median home in this Stonelick Township village to 1974, with half built in the 1960s and 1970s. Century-old panels are rare as a result, and a storm limb, a car into the meter or a failed inspection on recent wiring is the likelier cause. We look before we write down any price.',
+    'In Owensville, the utility waits until our licensed electrician has fixed the owner’s side and, typically, an inspector has passed it before the meter goes back. What needs fixing tends to follow the housing: Census figures date the median home in this Stonelick Township village to 1974, with half built in the 1960s and 1970s. Century-old panels are rare as a result, and a storm limb, a car into the meter or a failed inspection on recent wiring is the likelier cause. We look before we write down any price.',
   emergencyParagraph:
-    'Since electric heat is the norm in Owensville, a dead service usually takes every bit of heat with it, plus the cooling and the sump pump. A meter box dangling from the siding is a hazard, so keep off. For wires on the ground, call 911 first and then your utility. Same-day help is usual here, weekends included.',
+    'Since electric heat is the norm in Owensville, a dead service usually takes every bit of heat with it, plus the cooling and the sump pump. If the meter box is dangling from the siding, keep away from it, because it stays a hazard until the service is made safe. For wires on the ground, call 911 first and then your utility. Same-day help is usual here, weekends included.',
   commonIntro:
     'Across the village’s 1960s houses and its small apartment buildings, these are the usual reasons the utility pulls a meter in Owensville:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Owensville',
-        body: 'In Owensville, storm damage, a failed inspection or wiring done without a permit are behind most tags we’re shown, though an unsafe panel or a missing ground still turns up. Either way the tag is a stop sign from the utility, and it doesn’t fall away once the obvious mess is cleared. Our licensed electrician corrects the cause, an inspector approves it, and only then does it lift. Whatever was hung on your door usually states the reason, so keep it handy. Pulled or locked meters stay as they are; tampering with one is a criminal offence in Ohio and would energise a faulted service.',
+        body: 'In Owensville, storm damage, a failed inspection or wiring done without a permit are behind most tags we’re shown, though an unsafe panel or a missing ground still turns up. Either way the tag is a stop sign from the utility, and it doesn’t fall away once the obvious mess is cleared. Our licensed electrician corrects the cause, an inspector approves it, and only then does it lift. Whatever was hung on your door usually states the reason, so keep it handy for us. Pulled or locked meters stay as they are, because tampering with one is a criminal offense in Ohio and would energize a faulted service.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Owensville',
-        body: 'Most homes in Owensville are rented, so a unit that sat dark between tenants gets a careful check before we energise it, since its panel or grounding may trail current code. Sometimes that’s a quick inspection, sometimes a new panel, and you’ll know which once we’ve seen it. A refit of the old service and a properly sized new one carry the same labour, permit and inspection, so we price the two together.',
+        body: 'Most homes in Owensville are rented, so a unit that sat dark between tenants gets a careful check before we energize it, since its panel or grounding may trail current code. Sometimes that’s a quick inspection, sometimes a new panel, and you’ll know which once we’ve seen it. A refit of the old service and a properly sized new one carry the same labor, permit and inspection, so we price the two together and you can compare them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'Can I reconnect the power myself in Owensville?',
-        a: 'No. You own the meter box, mast, weatherhead, entrance cable and panel, but disconnecting and reconnecting is the utility’s job alone, and so is removing a lock. Ohio treats meddling with a pulled or locked meter as a criminal offence, and the fault that caused the cut would still be in the house.',
+        a: 'No. You own the meter box, mast, weatherhead, entrance cable and panel, but disconnecting and reconnecting is the utility’s job alone, and so is removing a lock. Ohio treats meddling with a pulled or locked meter as a criminal offense, and even if it didn’t, the fault that caused the cut would still be in the house.',
       },
     ],
   },

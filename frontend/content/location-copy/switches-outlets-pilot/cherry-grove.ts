@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Cherry Grove is a single house with its owner living in it, and Census figures date about eight in ten to the 1960s and 70s. Those houses were wired for one TV and a phone on the kitchen wall, so counters, offices and family rooms run short of receptacles, and the original switches are wearing out. Our electrician meters the receptacle, its circuit and the panel, tells you if a reset or breaker was the whole issue, and prices it first.',
   emergencyParagraph:
-    'A switch plate that’s warm under your fingers, a receptacle gone yellow or brown, a burnt smell near the counter, or a breaker that won’t stay reset all need us today. Only shut that circuit off with dry hands. If smoke appears, get out and dial 911. We come same day on most calls, weekends included.',
+    'A switch plate that’s warm under your fingers, a receptacle gone yellow or brown, a burnt smell near the counter, or a breaker that won’t stay reset all mean heat is building where it shouldn’t, and they need us today. Shut that circuit off only with dry hands, and if smoke appears, get out and dial 911. We come same day on most calls, weekends included.',
   commonIntro: 'In the 1960s and 70s houses of Cherry Grove, these four outlet and switch problems come up again and again.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Cherry Grove',
-        body: 'A GFCI measures current both ways. When what comes back falls short of what went out, the missing current may be passing through someone, so the outlet cuts power very quickly. It doesn’t sense water. Water is just how that leak most often starts. Code requires GFCIs in kitchens, garages, outdoors, basements and bathrooms, and houses in Cherry Grove from the 1960s and 70s went up before that rule reached all those rooms. We usually start with the kitchen counter, the bathrooms and the garage. USB receptacles are a tidy convenience on a counter or nightstand where phones charge.',
+        body: 'A GFCI measures current both ways, and when what comes back falls short of what went out, the missing current may be passing through someone, so the outlet cuts power very quickly. It doesn’t sense water at all; water is just how that leak most often starts. Code requires GFCIs in kitchens, garages, outdoors, basements and bathrooms, and houses in Cherry Grove from the 1960s and 70s went up before that rule reached all those rooms, so we usually start with the kitchen counter, the bathrooms and the garage. While we are working at a counter or beside a nightstand where phones charge, a USB receptacle is a tidy convenience to add.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Cherry Grove',
@@ -41,11 +41,11 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Switches and Outlets',
     whyParagraph:
-      'Our electricians are licensed, and none of them quotes until the receptacle, circuit and panel have been metered. When a reset or a single new device will do, you hear so plainly, and every device is grounded to code.',
+      'Our electricians are licensed, and none of them quotes until the receptacle, circuit and panel have been metered, so the price reflects the actual fault. When a reset or a single new device will do, you hear so plainly, and every device is grounded to code.',
     sharedFaqs: [
       {
         q: 'What decides the price of outlet work in Cherry Grove?',
-        a: 'After a metered test, you see one flat rate and okay it before work starts. It follows the count of receptacles and switches you want, any GFCI or USB models, and any circuit or panel work behind them. Financing is available, and overtime fees don’t apply.',
+        a: 'After a metered test, you see one flat rate and okay it before work starts. That rate follows the count of receptacles and switches you want, whether any are GFCI or USB models, and any circuit or panel work needed behind them. If the total runs more than you planned, financing is available, and no overtime fees get added on top.',
       },
       {
         q: 'How does a GFCI know when to shut off?',

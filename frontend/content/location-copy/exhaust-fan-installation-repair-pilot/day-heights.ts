@@ -40,7 +40,7 @@ export const dayHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Families in Day Heights Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician measures your fan’s pull and follows the duct before we offer an opinion. Fans worth saving get repaired. New ones are wired and vented to code, and the price is on paper before work begins.',
+      'A licensed electrician measures your fan’s pull and follows the duct before we offer an opinion. If the fan is worth saving, we repair it; if not, the new one is wired and vented to code, and either way the price is on paper before work begins.',
     sharedFaqs: [
       {
         q: 'How will I know the cost of a fan job in Day Heights before you start?',

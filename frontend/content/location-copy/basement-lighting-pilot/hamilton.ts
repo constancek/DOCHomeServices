@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Hamilton is an old river city, and Census figures count 7,368 houses built in 1939 or earlier, with the median at 1956. Many basements under those houses have stone or block walls that let damp through, beams low enough to duck, and bare bulbs wired by several owners in turn. Mid-century houses add full basements finished later on the first circuit. With close to half the homes rented, landlords ring us about as often as owners. We size up the ceiling and the circuit before any figure.',
+    'Hamilton is an old river city, and Census figures count 7,368 houses built in 1939 or earlier, with the median at 1956. Many basements under those houses have stone or block walls that let damp through, beams low enough to duck, and bare bulbs wired by several owners in turn. The mid-century houses bring a different problem: full basements finished later and hung on the first circuit. With close to half the homes rented, landlords ring us about as often as owners, and both get the same start. We size up the ceiling and the circuit before giving any figure, since those two decide what the lighting can be.',
   commonIntro:
     'In houses old and mid-century around Hamilton, these are the basement complaints we keep hearing.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const hamilton: LocationServiceCopy = {
     },
     {
       q: 'I own several rental houses in Hamilton. Whose job is the basement lighting?',
-      a: 'Yours, for whatever fixtures you put in. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they furnish safe and working. We do wiring, not leases. Tenants can change bulbs, while new fixtures, a circuit or ceiling work wait on your approval, with the owner or manager booking it.',
+      a: 'Yours, for whatever fixtures you put in, because Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they furnish safe and working. Tenants can change bulbs, while new fixtures, a circuit or ceiling work wait on your approval, with the owner or manager booking it. We do wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Hamilton',
-        body: 'Under the low beams of a pre-war basement in Hamilton, recessed fixtures earn their keep by riding inside the ceiling and sparing the headroom. Light reaches every corner of the floor rather than puddling below one bulb. In a workshop, LED fixtures give strong, even light, draw less than incandescent bulbs did and keep a stuffy room from warming. We find out what goes on down there, measure clearance, mark fixture spots, route the cable, mount, then judge the brightness and confirm code. Any dead light gets a fresh bulb and a breaker check before we come.',
+        body: 'Under the low beams of a pre-war basement in Hamilton, recessed fixtures earn their keep by riding inside the ceiling and sparing the headroom, and light reaches every corner of the floor rather than puddling below one bulb. In a workshop, LED fixtures give strong, even light, draw less than incandescent bulbs did and keep a stuffy room from warming. We find out what goes on down there, measure clearance, mark fixture spots, route the cable, mount, then judge the brightness and confirm code. Before we come out for a dead light, it is worth trying a fresh bulb and a breaker check.',
       },
       {
         title: 'Basement Lighting Layouts in Hamilton',
@@ -48,7 +48,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'How long will a basement lighting install in Hamilton take?',
-        a: 'Most installs are done within a day. Exposed joists go quickest. An old ceiling crossed with beams and patched wiring, or a finished one we work above, adds time, and the quote spells out which yours is.',
+        a: 'Most installs are done within a day, and the ceiling decides where in that day yours lands. Exposed joists go quickest, since cable and boxes go straight up with nothing in the way. An old ceiling crossed with beams and patched wiring, or a finished one we work above, adds time, and the quote spells out which yours is so you know before we start.',
       },
       {
         q: 'Does basement lighting raise what a house in Hamilton is worth?',

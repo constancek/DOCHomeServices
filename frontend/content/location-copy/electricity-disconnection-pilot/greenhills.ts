@@ -33,11 +33,11 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Greenhills',
-        body: 'Around Greenhills, tags usually trace back to an elderly panel, a ground nobody ever ran or live conductors left bare. Tidying what you can see won’t get one removed. The cause has to be put right by a licensed electrician and the result passed by the village inspector before the tag comes off. Keep the notice from your door, because the reason the meter came out is usually written on it. A locked or pulled meter stays exactly as you found it, since Ohio makes tampering with one a criminal offence and it would push power into wiring already ruled unsafe.',
+        body: 'Around Greenhills, tags usually trace back to an elderly panel, a ground nobody ever ran or live conductors left bare. Tidying what you can see won’t get one removed. The cause has to be put right by a licensed electrician and the result passed by the village inspector before the tag comes off. Keep the notice from your door, because the reason the meter came out is usually written on it. A locked or pulled meter stays exactly as you found it, since Ohio makes tampering with one a criminal offense and it would push power into wiring already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Greenhills',
-        body: 'A townhome waiting on its next tenant, or a postwar house that sat unsold, gets a slower look before the meter returns, more so behind an old panel. The check may be quick or may end in a new panel, and you hear which after we look. Matching the 1950s setup costs about what a modern service sized to the house does once labour, permit and inspection are added up, so both prices go in front of you.',
+        body: 'A townhome waiting on its next tenant, or a postwar house that sat unsold, gets a slower look before the meter returns, and more so when an old panel is involved. That check may be quick or may end in a new panel, and you hear which after we look. If the panel does have to go, matching the 1950s setup costs about what a modern service sized to the house does once labor, permit and inspection are added up, so both prices go in front of you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Can I put the power back on myself in Greenhills?',
-        a: 'No. The meter and any lock are the utility’s equipment, and Ohio makes tampering with them a crime. There was a fault behind the cut too, and bringing power back before that fault is repaired and inspected energises wiring somebody already ruled unsafe.',
+        a: 'No. The meter and any lock are the utility’s equipment, and Ohio makes tampering with them a crime. Beyond the legal side, there was a fault behind the cut, and bringing power back before that fault is repaired and inspected energizes wiring somebody already ruled unsafe.',
       },
     ],
   },

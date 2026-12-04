@@ -8,7 +8,7 @@ export const addyston: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My landlord owns the apartment I rent in Addyston, so who arranges a new ceiling light?',
-      a: 'Your landlord does. In a rental the owner decides on fixture changes and calls us in. Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping the electrical fixtures they provide safe and in good repair. We wire lights and leave lease matters to others. A burnt-out bulb you can still swap.',
+      a: 'Your landlord does. In a rental the owner decides on fixture changes and calls us in, because Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping the electrical fixtures they provide safe and in good repair. We wire lights and leave lease matters to others. Swapping a burnt-out bulb, though, is still something you can do yourself.',
     },
     {
       q: 'Will a cottage ceiling on Sekitan or Church Street carry a heavy chandelier?',
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Addyston',
-        body: 'In Addyston, a cottage kitchen or rented bedroom looks cared for the day its tired ceiling fixture goes. When a light won’t come on, screw in a bulb you trust, toggle the switch, peer at the breakers, and make certain any dimmer controlling it is marked for LED. After the old fixture is lowered, our electrician studies the box, how stiff and cracked the old insulation has become and whether any ground is present. Code gaps get closed, then the new light is set straight on its bracket, connected and cycled at the switch while we’re still there.',
+        body: 'In Addyston, a cottage kitchen or rented bedroom looks cared for the day its tired ceiling fixture goes. Before deciding a light is beyond saving, screw in a bulb you trust, toggle the switch, peer at the breakers, and make certain any dimmer controlling it is marked for LED. When it’s time for a new fixture, our electrician lowers the old one and studies the box, how stiff and cracked the old insulation has become and whether any ground is present. Code gaps get closed, then the new light is set straight on its bracket, connected and cycled at the switch while we’re still there.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Addyston',

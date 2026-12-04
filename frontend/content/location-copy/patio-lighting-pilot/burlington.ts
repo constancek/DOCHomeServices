@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Subdivision decks and paver patios make up most lighting jobs in Burlington, and nearly all of them shipped with one coach lamp by the door. Census figures give a median build year of 1998, with close to half the homes finished after 2000, so plenty of yards have space for a grill island or full outdoor kitchen that the builder never wired. Townhouse and apartment communities let the association decide. We look under the deck, trace a feed from the panel and price it before cutting any sod.',
+    'Subdivision decks and paver patios make up most lighting jobs in Burlington, and nearly all of them shipped with one coach lamp by the door. Census figures give a median build year of 1998, with close to half the homes finished after 2000, so plenty of yards have space for a grill island or full outdoor kitchen that the builder never wired. In townhouse and apartment communities, the association decides what goes up outside. At a house, we look under the deck, trace a feed from the panel and price it before cutting any sod.',
   commonIntro:
     'For subdivision homes in Burlington, these four complaints are what usually bring us out to the deck.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Burlington',
-        body: 'Builder decks in Burlington are straightforward to light because the framing sits open underneath. Riser lamps in each stair face and slim fixtures hidden beneath the top rail keep treads and boards readable, while cap lamps atop each post frame the outline. An outdoor kitchen deserves a brighter task fixture over the grill and prep counter. Across a paver patio we set sturdy posts or anchor to siding, then clip café strands to a steel guide line for strain relief. Exposed lamps need wet ratings, and anything beneath a solid pergola or porch roof takes damp. A dead exterior outlet calls for the GFCI button and a breaker check.',
+        body: 'Builder decks in Burlington are straightforward to light because the framing sits open underneath. Riser lamps in each stair face and slim fixtures hidden beneath the top rail keep treads and boards readable, while cap lamps atop each post frame the outline. An outdoor kitchen deserves a brighter task fixture over the grill and prep counter. Across a paver patio we set sturdy posts or anchor to siding, then clip café strands to a steel guide line for strain relief. Exposed lamps need wet ratings, and anything beneath a solid pergola or porch roof takes damp. If an exterior outlet on the deck ever goes dead, the GFCI button and a breaker check come first.',
       },
       {
         title: 'Patio Lighting Layouts in Burlington',
@@ -35,7 +35,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Burlington',
-        body: 'Builder outlets tend to sit on the wrong side of the deck from the grill, and none come with indoor switching. A dedicated circuit from the panel, run beneath the deck or through a soffit, fixes both, and you get the cost first. GFCI guards each run, and splices close in sealed boxes. NOAA records about 100 nights a year at or below freezing, so every joint must be made right. We handle the permit where one is needed.',
+        body: 'Builder outlets in Burlington tend to sit on the wrong side of the deck from the grill, and none come with indoor switching. A dedicated circuit from the panel, run beneath the deck or through a soffit, fixes both, and you get the cost before we start. Because that circuit lives outdoors, GFCI guards each run and splices close in sealed boxes. NOAA records about 100 nights a year at or below freezing, so every joint has to be made right to last through the cold. We handle the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Patio Lighting',

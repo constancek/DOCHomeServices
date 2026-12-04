@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'In Beckett Ridge, most fixture requests follow a kitchen or bath remodel, when builder lights look out of step with new counters. The ceiling box, the ground and whether a light is going somewhere new shape the job. Begun in the 1970s around the golf course and mostly built in the 1980s and 1990s, the community has a 1990 median by Census count, so grounds are standard and boxes easy to reach. About one home in four is a condo or townhouse. Pricing is settled before anything comes down.',
+    'In Beckett Ridge, most fixture requests follow a kitchen or bath remodel, when builder lights look out of step with new counters. The job itself turns on the ceiling box, the ground and whether a light is going somewhere new. The community was begun in the 1970s around the golf course and mostly built in the 1980s and 1990s, with a 1990 median by Census count, so grounds are standard and boxes are easy to reach. About one home in four is a condo or townhouse. Whatever the home, pricing is settled before anything comes down.',
   commonIntro:
     'Throughout the cul-de-sacs and condo rows of Beckett Ridge, these four lead the requests.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Beckett Ridge',
-        body: 'Current fixtures nearly all take LED bulbs, so the light stays steady, electric use drops, heat is minimal and bulbs go ages between changes, a relief above a tall foyer. In Beckett Ridge, an open kitchen pairs general ceiling light with island pendants. Dining tables want light hung over them, family rooms benefit from layers, and upstairs halls want enough light that no corner stays dim.',
+        body: 'Current fixtures nearly all take LED bulbs, so the light stays steady, electric use drops, heat is minimal and bulbs go ages between changes, a relief above a tall foyer. With bulb changes rarely a worry, the planning can go into where the light lands in each room. In Beckett Ridge, an open kitchen pairs general ceiling light with island pendants, dining tables want light hung over them, family rooms benefit from layers, and upstairs halls want enough light that no corner stays dim.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Light Fixtures',

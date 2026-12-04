@@ -50,7 +50,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What signs mean it’s time to replace a panel in Bellevue?',
-        a: 'A fuse box is the most common one in houses this old. Others include breakers that trip during normal use, lights that dim when the air conditioner starts, a burning smell, buzzing, or a panel that’s warm. If one breaker is the only trouble, it’s usually a repair.',
+        a: 'A fuse box is the most common sign in houses this old. Beyond that, watch for breakers that trip during normal use, lights that dim when the air conditioner starts, a burning smell, buzzing, or a panel that’s warm to the touch, all of which suggest the panel is struggling. If one breaker is the only trouble, though, it’s usually a repair.',
       },
       {
         q: 'Can a homeowner in Bellevue do their own panel swap?',

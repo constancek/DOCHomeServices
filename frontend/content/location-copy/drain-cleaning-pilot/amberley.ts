@@ -4,7 +4,7 @@ export const amberley: LocationServiceCopy = {
   localParagraph:
     'In Amberley, drain calls usually come back to the sewer lateral, the long pipe out to the street. The village is almost entirely detached houses, and Census figures place about three in four of them between 1940 and 1979, the years when laterals often ran a fair distance under what are now mature trees. Roots find a joint, and the lowest toilet or the basement drain backs up. Kitchen grease and bathroom hair make up most other calls. You approve a flat price before the cable goes down.',
   emergencyParagraph:
-    'When the lateral stops and sewage comes up a lower drain, the germs are the first worry, especially for infants, preschoolers and anyone with a weakened immune system. Finished basements take water into drywall and carpet fast. Use no water upstairs until it is cleared. Most backups in Amberley are opened the same day, weekends too.',
+    'When the lateral stops and sewage comes up a lower drain, the germs are the first worry, especially for infants, preschoolers and anyone with a weakened immune system. A finished basement adds damage on top of that, since drywall and carpet take water fast, so use no water upstairs until the line is cleared. Most backups in Amberley are opened the same day, weekends too.',
   commonIntro:
     'On the residential streets off Ridge Road in Amberley, these are the usual first signs of a drain problem.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Amberley',
-        body: 'In Amberley, most drain calls start in one of three places. The kitchen comes first, where grease, food scraps and disposal waste coat the line under the sink. Bathrooms follow, with hair and soap narrowing tub, shower and vanity drains over months. The third is the one that matters most in a house built around 1960, the main line, which every fixture empties into and which shows its trouble at several drains at once. A thorough cleaning brings back the full flow and clears out the buildup that starts the next clog. Fish the hair out of a slow shower and try a plunger first.',
+        body: 'In Amberley, most drain calls start in one of three places. The kitchen comes first, where grease, food scraps and disposal waste coat the line under the sink. Bathrooms follow, with hair and soap narrowing tub, shower and vanity drains over months. The third is the one that matters most in a house built around 1960, the main line, which every fixture empties into and which shows its trouble at several drains at once. A thorough cleaning brings back the full flow and clears out the buildup that starts the next clog. Before calling about a slow shower, though, fish the hair out of the drain and try a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Amberley',
@@ -37,7 +37,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Amberley',
-        body: 'A chemical opener bought at the store makes a narrow hole in a clog and leaves most of it in place. Used again and again, it corrodes the pipe, and iron drains from the 1950s and 1960s don’t need the extra wear. It does nothing at all to roots. In Amberley, we remove the blockage and the roots, and nothing caustic stays in the line.',
+        body: 'A chemical opener bought at the store makes a narrow hole in a clog and leaves most of it in place. Used again and again, it corrodes the pipe, and iron drains from the 1950s and 1960s don’t need the extra wear, while roots in the line are left untouched. In Amberley, we remove the blockage and the roots, and nothing caustic stays in the line.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Drain Cleaning',

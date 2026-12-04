@@ -27,15 +27,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mount Lookout',
-        body: 'Insulation from the 1930s crumbles, and splices made back then loosen, so a rewire takes away two of the most common starting points for an electrical fire. Faulty wiring ranks among the leading causes of house fires. Fresh circuits let a redone kitchen, current heating and cooling equipment and bigger appliances draw what they need without running hot, and grounded receptacles take over from the two-prong kind. Meeting current code reassures buyers and their inspectors. You also gain room for smart devices and new lighting, and steady power means the lights hold when the dishwasher kicks on.',
+        body: 'Insulation from the 1930s crumbles, and splices made back then loosen, so a rewire takes away two of the most common starting points for an electrical fire, and faulty wiring ranks among the leading causes of house fires. Fresh circuits let a redone kitchen, current heating and cooling equipment and bigger appliances draw what they need without running hot, and grounded receptacles take over from the two-prong kind. The work pays off again when you sell, because meeting current code reassures buyers and their inspectors. Day to day, you also gain room for smart devices and new lighting, and steady power means the lights hold when the dishwasher kicks on.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Lookout',
-        body: 'Readings taken at each circuit, never the construction date alone, decide what gets replaced. Troubled runs in a few rooms, a kitchen wanting dedicated lines, or ungrounded receptacles turned into grounded ones stay partial. Cable original to the house throughout, or knob-and-tube surfacing on every floor, earns a whole-home quote alongside the partial, bundling new breakers, a balanced load and a panel upgrade when the current one is out of space. Homeowners can rule out two things alone. Push reset on any GFCI, since one trip can blank out others. Then see if the tripped breaker stays on. A single dead receptacle is usually the receptacle.',
+        body: 'Readings taken at each circuit, never the construction date alone, decide what gets replaced. Troubled runs in a few rooms, a kitchen wanting dedicated lines, or ungrounded receptacles turned into grounded ones stay partial. Cable original to the house throughout, or knob-and-tube surfacing on every floor, earns a whole-home quote alongside the partial, bundling new breakers, a balanced load and a panel upgrade when the current one is out of space. Homeowners can rule out two things alone: push reset on any GFCI, since one trip can blank out others, then see whether the tripped breaker stays on. If only a single receptacle is dead, the problem is usually that receptacle rather than the wiring behind it.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Lookout',
-        body: 'Few families leave home for this. Work goes floor by floor, the power comes back each evening where possible, and shutoffs are announced in advance. Scope paperwork pinpoints any plaster we must open in finished rooms. For anywhere inside Cincinnati, electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI); we apply and walk their inspector through the final.',
+        body: 'Few families leave home for this, because work goes floor by floor, the power comes back each evening where possible, and shutoffs are announced in advance. Scope paperwork pinpoints any plaster we must open in finished rooms, so you know where the cuts go before we start. For anywhere inside Cincinnati, electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI); we apply and walk their inspector through the final.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a rewire in Mount Lookout?',
-        a: 'One flat amount, offered after testing. Square footage, circuit count, how much finished plaster we’d have to work around, and any panel update drive that amount up or down. It’s yours to accept or decline before we lift a tool.',
+        a: 'We offer one flat amount after testing. Square footage, circuit count, how much finished plaster we’d have to work around, and any panel update drive that amount up or down, since each one changes how much wire and labor the rewire takes. It’s yours to accept or decline before we lift a tool.',
       },
       {
         q: 'Can we live at home while our house in Mount Lookout is rewired?',
@@ -52,7 +52,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I rewire part of my house in Mount Lookout on my own?',
-        a: 'Pre-war cable is energized, hard to trace and often missing a ground, and code inspectors are strict. A wrong splice risks shock or fire, a failed inspection and trouble with insurance at sale or claim time. Licensed electricians know grounding and load balance, which this work demands.',
+        a: 'Pre-war cable is energized, hard to trace and often missing a ground, and code inspectors are strict about this work. A wrong splice risks shock or fire, and it can also mean a failed inspection and trouble with insurance at sale or claim time. Licensed electricians know grounding and load balance, which is exactly what this kind of rewiring demands.',
       },
     ],
   },

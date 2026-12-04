@@ -27,11 +27,11 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Pleasant Ridge',
-        body: 'The rooms you actually live in come first. The kitchen gets task light along its counters, a ceiling fixture for the whole room and recessed lights where the ceiling has space. In the living room, an overall glow pairs with an accent over a mantel or a reading corner. Halls and stairs are lit from end to end. Bedrooms and bathrooms get fixtures in their own style, and the basement gets coverage that leaves no dim patches. Drawn together, that makes one layout for a house in Pleasant Ridge. When a fixture quits, swap the bulb and look at the breaker first.',
+        body: 'The rooms you actually live in come first. The kitchen gets task light along its counters, a ceiling fixture for the whole room and recessed lights where the ceiling has space. In the living room, an overall glow pairs with an accent over a mantel or a reading corner, and halls and stairs are lit from end to end so nobody walks into a dark stretch. Bedrooms and bathrooms get fixtures in their own style, and the basement gets coverage that leaves no dim patches. Planned room by room and drawn together, that makes one layout for a house in Pleasant Ridge. When a fixture quits later, swap the bulb and look at the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Pleasant Ridge',
-        body: 'Plaster ceilings in the older houses here often conceal a box that was never grounded, which keeps some fixtures off it. Switch boxes from the same era tend to be missing the neutral a smart switch draws on. Either fix is routine, best done before you shop. Should a room call for an added circuit or rewiring, we name the reason and the cost before starting. Then come the plan, the install, a test and a finish to the code in effect. Inspection Bureau, Inc. (IBI) handles electrical permits inside the city, and near the Norwood, Golf Manor and Amberley Village lines we confirm your jurisdiction first.',
+        body: 'Plaster ceilings in the older houses here often conceal a box that was never grounded, which keeps some fixtures off it, and switch boxes from the same era tend to be missing the neutral a smart switch draws on. Either fix is routine, and it is best done before you shop for fixtures. Should a room call for an added circuit or rewiring, we name the reason and the cost before starting. With that settled, we plan the layout, install, test and finish to the code in effect. Inspection Bureau, Inc. (IBI) handles electrical permits inside the city, and near the Norwood, Golf Manor and Amberley Village lines we confirm your jurisdiction first.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Pleasant Ridge',
@@ -40,7 +40,7 @@ export const pleasantRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Indoor Lighting',
     whyParagraph:
-      'Every job here starts with a ground test at the ceiling box. A licensed electrician then plans light around how each room works, wires to the code in effect and gives the price before work.',
+      'In Pleasant Ridge, every job starts with a ground test at the ceiling box, since that result decides what can safely hang there. A licensed electrician then plans light around how each room works, wires to the code in effect and gives the price before work.',
     sharedFaqs: [
       {
         q: 'What sets the cost of indoor lighting in Pleasant Ridge?',

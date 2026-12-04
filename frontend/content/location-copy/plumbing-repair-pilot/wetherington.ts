@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Around the golf club that opened in Wetherington in 1992, the houses are young, with a median of 1998. Young houses fail differently. Instead of corroded lines, we find a washing machine hose bulging at the crimp, a pressure-balance cartridge sticking in the shower, a fill valve that never quite closes or a fitting that was seated a little short. Almost every home here is owner-occupied. We trace the actual fault, show it to you and agree a flat rate before work.',
+    'Around the golf club that opened in Wetherington in 1992, the houses are young, with a median of 1998, and almost every one is owner-occupied. Young houses fail differently from old ones. Instead of corroded lines, we find a washing machine hose bulging at the crimp, a pressure-balance cartridge sticking in the shower, a fill valve that never quite closes or a fitting that was seated a little short. We trace the actual fault, show it to you and agree a flat rate before work.',
   emergencyParagraph:
-    'A burst washer hose can put water through the ceiling below within minutes, and every hour widens the soaked area. Find the main shutoff and close it, and keep aging parents away from wet tile. Below freezing, a supply line inside an outside wall can freeze. Most calls are handled that day, including Saturday and Sunday.',
+    'A burst washer hose can put water through the ceiling below within minutes, and every hour widens the soaked area, so find the main shutoff and close it, and keep aging parents away from wet tile. Cold weather brings its own version of the problem, since below freezing a supply line inside an outside wall can freeze. Most calls are handled that day, including Saturday and Sunday.',
   commonIntro:
     'Because the houses in Wetherington are fairly new, the warning signs point at fittings and valves more than pipe.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wetherington: LocationServiceCopy = {
     },
     {
       q: 'Do you install dishwasher and washer connections in Wetherington?',
-      a: 'Yes. We run the supply and drain connections, put in a quarter-turn shutoff if the old valve is stiff, route the hose so it won’t kink, and watch a full cycle before packing up. Many original shutoffs in houses here are now old enough to seep once disturbed.',
+      a: 'Yes. We run the supply and drain connections, route the hose so it won’t kink, and watch a full cycle before packing up. The old shutoff gets a close look too, since many original shutoffs in houses here are now old enough to seep once disturbed, and if the valve is stiff we put in a quarter-turn shutoff.',
     },
   ],
   overrides: {

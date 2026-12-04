@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Day Heights is all single houses, and by Census count the median one was built in 1969, with roughly a quarter from the forties and fifties. That spread means two kinds of pipe calls here. Postwar houses may still hide galvanized lines rusting shut, while the sixties and seventies houses mostly run copper whose solder joints and stop valves are tiring. Owners live in more than eight in ten homes. You see the trouble spot and approve a flat written price before we cut.',
   emergencyParagraph:
-    'A split line pours into joists and drywall until the main valve is shut, so find yours before winter. Wet framing breeds mold that is hardest on anyone with asthma. Pipes along exterior walls and in unheated corners give way in deep cold. Calls from Day Heights about burst pipes usually get a plumber that same day, weekend or weekday.',
+    'A split line pours into joists and drywall until the main valve is shut, so find yours before winter. Framing left wet breeds mold, which is hardest on anyone with asthma. Winter is when this happens most, since pipes along exterior walls and in unheated corners give way in deep cold. Calls from Day Heights about burst pipes usually get a plumber that same day, weekend or weekday.',
   commonIntro:
     'On the hill above Milford, homes in Day Heights tend to flag pipe trouble in these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Day Heights',
-        body: 'Day Heights has two plumbing generations, and each fails its own way. In postwar houses, galvanized supply rusts from the inside until a threaded fitting lets go, and older drain pipe can scale or crack. In the sixties and seventies houses, copper tubing itself holds up, so the leak usually starts at a solder joint, a stop valve or a compression fitting. Any line hugging an exterior wall can split when a January night slides to 23°F. Caustic drain cleaners poured into older pipe speed the wear. Rust, frost and a failed valve need different repairs, so we identify the cause first.',
+        body: 'Day Heights has two plumbing generations, and each fails its own way. In postwar houses, galvanized supply rusts from the inside until a threaded fitting lets go, and older drain pipe can scale or crack. In the sixties and seventies houses the copper tubing itself holds up, so the leak usually starts at a solder joint, a stop valve or a compression fitting instead. Both generations share two outside threats. Any line hugging an exterior wall can split when a January night slides to 23°F, and caustic drain cleaners poured into older pipe speed the wear from within. Rust, frost and a failed valve each need a different repair, so we identify the cause first and choose the fix from there.',
       },
       {
         title: 'Pipe Repair or Replacement in Day Heights',

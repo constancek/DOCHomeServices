@@ -35,11 +35,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Over-the-Rhine',
-        body: 'In Over-the-Rhine, cellars under rowhouses run long and slim, and light in layers suits that shape. Downlights carry the general light from the stairs to the back wall. A task light belongs over the workbench, utility sink or desk. LED tape on shelving makes the storage end usable, and an accent light helps if the front becomes a lounge or media room. A rehab that leaves the joists open lets the wiring go fast, while a closed ceiling takes more effort. Most jobs here wrap up within a day.',
+        body: 'In Over-the-Rhine, cellars under rowhouses run long and slim, and light in layers suits that shape. Downlights carry the general light from the stairs to the back wall, then a task light goes over the workbench, utility sink or desk where the close work happens. Toward the storage end, LED tape on shelving makes it usable, and an accent light helps if the front becomes a lounge or media room. A rehab that leaves the joists open lets the wiring go fast, while a closed ceiling takes more effort, though most jobs here wrap up within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Over-the-Rhine',
-        body: 'Old masonry can wick moisture, so fixtures carry a damp-location rating and the circuit gets GFCI protection where needed. Many buildings still run basement lights off one aging circuit, and more fixtures can overload it. We check the panel, add a dedicated circuit if the load calls for one and quote that first. Electrical permits for city addresses go through Inspection Bureau, Inc. (IBI), and we file whenever the scope requires it.',
+        body: 'Old masonry can wick moisture, so fixtures carry a damp-location rating and the circuit gets GFCI protection where needed. The wiring behind them matters just as much. Many buildings still run basement lights off one aging circuit, and adding more fixtures can overload it, so we check the panel, add a dedicated circuit if the load calls for one and quote that first. Electrical permits for city addresses go through Inspection Bureau, Inc. (IBI), and we file whenever the scope requires it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Choose Us for Basement Lighting',

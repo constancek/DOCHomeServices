@@ -29,15 +29,15 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Moscow',
-        body: 'Your neighbour’s porch light is on and your house in Moscow is still dark. When it’s only your house, the fault is nearly always up where the wire meets the wall, in the weatherhead, mast, entrance cable, meter box or panel, which the homeowner owns. Your utility restores its own wires first, then waits to reconnect until that equipment has been repaired and, in most cases, inspected. A box hanging loose or a mast bent over stays unpowered till then. We photograph what the storm did, fix it, file the permit, book the inspection and let the utility know it can restore you.',
+        body: 'Your neighbor’s porch light is on and your house in Moscow is still dark. When it’s only your house, the fault is nearly always up where the wire meets the wall, in the weatherhead, mast, entrance cable, meter box or panel, which the homeowner owns. Your utility restores its own wires first, then waits to reconnect until that equipment has been repaired and, in most cases, inspected, so a box hanging loose or a mast bent over stays unpowered till then. We photograph what the storm did, fix it, file the permit, book the inspection and let the utility know it can restore you.',
       },
       {
         title: 'Storm Safety Before the Repair in Moscow',
-        body: 'Down by the river or out in the yard, assume any fallen wire in Moscow is carrying current. Stay well off, get the kids and the dog indoors, leave any branch on it for the crews, and ring 911 and your utility. If the generator comes out, it lives in the open yard, well clear of the house, and the freezer cord runs straight to it. Hooking it to a wall socket or the breaker panel without a transfer switch sends current up the street’s wire, where it can electrocute a line crew. A main that keeps tripping stays off. Ring us about the mast before you clean up.',
+        body: 'Down by the river or out in the yard, assume any fallen wire in Moscow is carrying current. Stay well off, get the kids and the dog indoors, leave any branch on it for the crews, and ring 911 and your utility. If the generator comes out, it lives in the open yard, well clear of the house, and the freezer cord runs straight to it. Hooking it to a wall socket or the breaker panel without a transfer switch sends current up the street’s wire, where it can electrocute a line crew. If the main keeps tripping, leave it off, and ring us about the mast before you start cleaning up.',
       },
       {
         title: 'Surge Damage After a Storm in Moscow',
-        body: 'In Moscow, the bill from a nearby lightning strike can top the cost of the outage. Electric heat is the norm in the village, so the spike usually ruins the heat pump or furnace electronics, and the cooker and television often go with them. Fitted at the panel, a surge protector for the whole house is the cheapest protection we sell, and the morning we rebuild the storm damage is the time to add it.',
+        body: 'In Moscow, the bill from a nearby lightning strike can top the cost of the outage. Electric heat is the norm in the village, so the spike usually ruins the heat pump or furnace electronics, and the range and television often go with them. A surge protector for the whole house, fitted at the panel, is the cheapest protection we sell against that, and the morning we rebuild the storm damage is the time to add it.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Call Us After a Storm',
@@ -50,11 +50,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer ask for after storm damage in Moscow?',
-        a: 'An adjuster wants the damage exactly as the storm left it, so the mast and meter box get photographed before any tool touches them, and each part is itemised. In Moscow, storm damage on your side of the meter is a claim on your own homeowner’s policy, not the utility’s, and qualifying homeowners can finance the repair.',
+        a: 'An adjuster wants the damage exactly as the storm left it, so the mast and meter box get photographed before any tool touches them, and each part is itemized. In Moscow, storm damage on your side of the meter is a claim on your own homeowner’s policy, not the utility’s, and for whatever the claim leaves to you, qualifying homeowners can finance the repair.',
       },
       {
         q: 'How quickly can you get to Moscow after a storm?',
-        a: 'As soon as it’s safe to step outside, call. Every damaged house in Washington Township rings the next morning, and the inspectors get booked in turn. Most calls in Moscow still get an electrician before the day is out, weekends too, and the repair itself usually fits in a single day.',
+        a: 'Call as soon as it’s safe to step outside, because every damaged house in Washington Township rings the next morning and the inspectors get booked in turn. Even so, most calls in Moscow get an electrician before the day is out, weekends too, and the repair itself usually fits in a single day.',
       },
     ],
   },

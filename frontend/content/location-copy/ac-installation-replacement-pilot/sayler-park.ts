@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Half the houses in Sayler Park were standing by 1939, per Census figures, long before anyone put in central air. When it was added, ducts got squeezed into closets and attic kneewalls, and the air handler usually ended up under the roof. Some houses never got ducts, so the choice is new ductwork or ductless heads. Between the hills and Route 50 the lots can be tight, and we settle the condenser’s spot early. You get one firm price before work, or a repair quote if that’s all it needs.',
   emergencyParagraph:
-    'Attic bedrooms get brutal when the AC dies, and that’s hardest on a baby, a grandparent or anyone who’s sick. The National Weather Service lists 86F as the normal July high. Water coming through a ceiling from the air handler means switch the system off. We can swap most units the same day when we have the match, weekends included.',
+    'Attic bedrooms get brutal when the AC dies, and that’s hardest on a baby, a grandparent or anyone who’s sick, with the National Weather Service listing 86F as the normal July high. If water is coming through a ceiling from the air handler, switch the system off. We can swap most units the same day when we have the match, weekends included.',
   commonIntro:
     'With so many prewar houses on these streets, the signs that a system is finished tend to look like this.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Sayler Park, and When a Repair Will Do',
-        body: 'A prewar house can hold a fairly young system, so the age of the AC is what counts. If one part let go on a recent unit, say a weak capacitor, a tired condenser fan motor, a burnt contactor or a pinhole at a flare joint, we repair that and quote it as a repair. The case for a new system builds when the compressor has seized, the attic coil leaks, the unit breaks down each summer, its parts are gone, or the upstairs never cools whatever gets fixed. Spring is the easier season to do it. Both prices come together.',
+        body: 'A prewar house can hold a fairly young system, so the age of the AC is what counts. If one part let go on a recent unit, say a weak capacitor, a tired condenser fan motor, a burnt contactor or a pinhole at a flare joint, we repair that and quote it as a repair. The case for a new system builds when the compressor has seized, the attic coil leaks, the unit breaks down each summer, its parts are gone, or the upstairs never cools whatever gets fixed. Both prices come together, and if replacement wins, spring is the easier season to do it.',
       },
       {
         title: 'Choosing the Right New AC in Sayler Park',
-        body: 'Capacity is calculated from the house, including how much heat an old roof pours into the attic on a July afternoon. Too much capacity means quick on-off runs and sticky rooms. Attic ducts in houses this age often leak or run undersized, so they get tested and sealed or replaced before the new unit goes in. The condenser is matched to the coil and air handler, set level and kept off the neighbor’s wall on a tight lot. Older panels sometimes need a dedicated circuit. We haul the old equipment off with its refrigerant recovered.',
+        body: 'Capacity is calculated from the house, including how much heat an old roof pours into the attic on a July afternoon. Too much capacity means quick on-off runs and sticky rooms. Attic ducts in houses this age often leak or run undersized, so they get tested and sealed or replaced before the new unit goes in. The condenser is matched to the coil and air handler, set level and kept off the neighbor’s wall on a tight lot. On the electrical side, older panels sometimes need a dedicated circuit added for it. Once the new system is in, we haul the old equipment off with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Sayler Park',
-        body: 'Financing is there for the summer an AC gives out without warning. Approval comes with an instant credit decision, and early payments carry no penalty. Because you agree to the flat-rate price before we begin, the replacement can go ahead now and be paid off over time. For a prewar house that needs ducts added, the same financing covers the whole job, ductwork included.',
+        body: 'Financing is there for the summer an AC gives out without warning, with an instant credit decision on approval and no penalty for early payments. Because you agree to the flat-rate price before we begin, the replacement can go ahead now and be paid off over time. For a prewar house that needs ducts added, the same financing covers the whole job, ductwork included.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for AC Installation',

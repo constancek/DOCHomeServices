@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'In Glendale, AC repair usually means central air fitted into a house far older than cooling. Census figures show 53.4% of the village’s homes were built in 1939 or earlier, so ducts run through walls and attics never planned for them and air handlers end up in tight spots. Most homes are owner occupied and heat with gas, so the coil usually sits on a basement furnace. Inside the historic district, exterior changes need village approval first. We find the fault and price it before any work starts.',
   emergencyParagraph:
-    'On Cincinnati’s hottest stretches, about 21 days a year at 90 degrees or more by National Weather Service counts, the tall upper floors of Glendale’s 19th-century houses stay warm late into the night. Older neighbors are the ones to check on. Our technicians handle central air and heat pumps, most calls the same day you phone, weekend calls too.',
+    'On Cincinnati’s hottest stretches, about 21 days a year at 90 degrees or more by National Weather Service counts, the tall upper floors of Glendale’s 19th-century houses stay warm late into the night, which is hardest on older neighbors, so check on them. Our technicians handle central air and heat pumps, most calls the same day you phone, weekend calls too.',
   commonIntro:
     'Half of Glendale’s homes predate 1940, and the historic district shapes what can change outside. The calls we see most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Glendale?',
-        body: 'Go by the age printed on the condenser, not the year the house went up. If the equipment is young and only one part has given out, repair it. When an aging unit’s compressor quits or its coil leaks, a replacement usually earns its cost, and the new system has to fit ducts squeezed into an older house. Inside the historic district, the preservation commission must approve any exterior change, so we check with the village before relocating a condenser. We handle the permit as well. Until then, a short-charged system runs longer each afternoon, and the electric bill shows it.',
+        body: 'Go by the age printed on the condenser, not the year the house went up. If the equipment is young and only one part has given out, repair it. When an aging unit’s compressor quits or its coil leaks, a replacement usually earns its cost, and the new system has to fit ducts squeezed into an older house. Inside the historic district, the preservation commission must approve any exterior change, so we check with the village before relocating a condenser, and we handle the permit as well. While you weigh the choice, a short-charged system runs longer each afternoon, and the electric bill shows it.',
       },
     ],
     whyTitle: 'Why Glendale Homeowners Call Us',
     whyParagraph:
-      'Glendale owners want careful work in houses that can’t be replaced, and a plain verdict on whether an old system deserves saving. Every technician holds a license and passes a drug test, and nothing starts until you approve the price.',
+      'Owners in Glendale want careful work in houses that can’t be replaced, and a plain verdict on whether an old system deserves saving. The technicians who give that verdict hold licenses and pass drug tests, and nothing starts until you approve the price.',
     sharedFaqs: [
       {
         q: 'How do you price AC repair in Glendale?',

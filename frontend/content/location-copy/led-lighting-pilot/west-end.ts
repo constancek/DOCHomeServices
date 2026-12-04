@@ -8,7 +8,7 @@ export const westEnd: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I put LED lights on the front of a Betts-Longworth rowhouse?',
-      a: 'We check with the city first, since Betts-Longworth is a locally designated historic district where exterior changes can need review. Inside the house, LED is ordinary interior work. Warm diode lamps look right in the period fittings of these rowhouses, and we test old sockets and wire before trusting them.',
+      a: 'Possibly, but we check with the city first, since Betts-Longworth is a locally designated historic district where exterior changes can need review. Inside the house there\'s no such step, and LED is ordinary interior work. Warm diode lamps look right in the period fittings of these rowhouses, and because those fittings are old, we test the sockets and wire before trusting them.',
     },
     {
       q: 'Who arranges LED work in an apartment I rent in the West End?',
@@ -27,7 +27,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in the West End',
-        body: 'In the West End, switching to LED is often a whole-building project for a landlord, though rowhouse owners near Dayton Street tend to go room by room. Halls and stairwells burning through the night gain most, with fewer ladder trips and lower lighting bills. We review the spaces, propose fittings and positions, lay out the wiring, install, then check light levels and code. A diode turns current into light at a semiconductor junction, never heating a filament to a glow, so little energy is lost as heat. If a fitting goes dark, start with a new bulb and the breaker.',
+        body: 'In the West End, switching to LED is often a whole-building project for a landlord, though rowhouse owners near Dayton Street tend to go room by room. Halls and stairwells burning through the night gain most, with fewer ladder trips and lower lighting bills, and the reason lies in how the light is made: a diode turns current into light at a semiconductor junction, never heating a filament to a glow, so little energy is lost as heat. We review the spaces, propose fittings and positions, lay out the wiring, install, then check light levels and code. If a fitting goes dark later, start with a new bulb and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in the West End',
@@ -44,7 +44,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED work priced for a rowhouse or small apartment building?',
-        a: 'The fittings are the cheap part now. Most of the bill is labour and wiring for cans, cabinet strips, extra circuits and dimmers due to go, and a landlord gets one flat figure first, set by fitting count, how awkward the building is and the style of lighting. Qualifying homeowners can finance.',
+        a: 'The fittings are the cheap part now. Most of the bill is labor and wiring for cans, cabinet strips, extra circuits and dimmers due to go, and a landlord gets one flat figure first, set by fitting count, how awkward the building is and the style of lighting. Qualifying homeowners can finance.',
       },
       {
         q: 'What makes LED lamps shimmer in an older building in the West End?',
@@ -52,7 +52,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature suits an old rowhouse?',
-        a: 'Rowhouse parlors and bedrooms look right in amber near 2700K, and so do the period fittings. Kitchens and bathrooms work at 3000K, ideally with a high-CRI lamp so a plate of food keeps its color. Cold light is for a cellar or utility room. Dimmers make sense wherever evenings ought to feel softer.',
+        a: 'Rowhouse parlors and bedrooms look right in amber near 2700K, and so do the period fittings. Kitchens and bathrooms work at 3000K, ideally with a high-CRI lamp so a plate of food keeps its color, while cold light is best kept for a cellar or utility room. Dimmers make sense wherever evenings ought to feel softer.',
       },
     ],
   },

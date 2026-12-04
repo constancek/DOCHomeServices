@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Across the planned streets of Beckett Ridge in West Chester Township, most basements were finished into family rooms or home theaters whose lighting never caught up. Census figures put the median home at 1990, so expect poured walls with decent headroom, drywalled in the nineties or later with a few cans and little thought to placement. Owners live in nearly every house and townhouse. We check above the drywall, trace the lighting circuit and quote flat.',
+    'Across the planned streets of Beckett Ridge in West Chester Township, most basements were finished into family rooms or home theaters whose lighting never caught up. Census figures put the median home at 1990, so expect poured walls with decent headroom, drywalled in the nineties or later with a few cans and little thought to placement. Owners live in nearly every house and townhouse, so the decision is usually yours to make. Before quoting flat, we check above the drywall and trace the lighting circuit to see what it can carry.',
   commonIntro:
     'In the finished lower levels off Beckett Ridge Boulevard, homeowners usually want help with these:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Beckett Ridge',
-        body: 'Fixtures near a sump crock, a lower-level bath or a damp wall carry a damp listing, and GFCI goes on the circuit when required. Basements finished in the nineties commonly hang every light from one general circuit, which a bigger layout can overwhelm. We open the panel, add a run if the load calls for it and quote that portion first. Permits get pulled by us wherever one applies.',
+        body: 'Fixtures near a sump crock, a lower-level bath or a damp wall carry a damp listing, and GFCI goes on the circuit when required. Capacity is the other question, since basements finished in the nineties commonly hang every light from one general circuit, which a bigger layout can overwhelm. We open the panel, add a run if the load calls for it and quote that portion first. Wherever a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'Does updated basement lighting help resale in Beckett Ridge?',
-        a: 'Appraisers give lighting alone very little credit. Buyers, though, treat a bright finished lower level as living area instead of storage, and that shapes offers. If yours remains unfinished, buy light your household will enjoy now rather than betting on resale.',
+        a: 'Only a little on paper, since appraisers give lighting alone very little credit. Buyers, though, treat a bright finished lower level as living area instead of storage, and that shapes offers. If yours remains unfinished, buy light your household will enjoy now rather than betting on resale.',
       },
     ],
   },

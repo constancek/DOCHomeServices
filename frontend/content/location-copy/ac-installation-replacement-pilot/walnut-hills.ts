@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Walnut Hills has been built up around Peebles’ Corner since long before central air, and Census figures show 48.3% of its housing dates from 1939 or earlier. Where cooling came later, ducts snake through closets and attic knee walls and the condenser lands in a gangway. Some older houses never got ducts, so the choice is new ductwork or a ductless system. With 78.6% of homes rented, the owner usually decides. You get the flat price first, and a repair quote when that’s enough.',
+    'Walnut Hills has been built up around Peebles’ Corner since long before central air, and Census figures show 48.3% of its housing dates from 1939 or earlier. Where cooling came later, ducts snake through closets and attic knee walls and the condenser lands in a gangway. Some older houses never got ducts at all, so the choice there is new ductwork or a ductless system. With 78.6% of homes rented, that choice usually belongs to the owner. You get the flat price first, and a repair quote when that’s enough.',
   emergencyParagraph:
-    'Old brick holds the day’s heat well past dark, and about 21 days a year reach 90F or more here (National Weather Service). A third-floor flat with no cooling is risky for elderly relatives, babies and anyone ill or short of breath. Keep the AC off if it smells burnt. Stocked units get swapped that day, weekends too.',
+    'Old brick holds the day’s heat well past dark, and about 21 days a year reach 90F or more here (National Weather Service), so a third-floor flat with no cooling can stay hot through the night. That is risky for elderly relatives, babies and anyone ill or short of breath. If the AC smells burnt, keep it off until it has been checked. When the replacement unit is stocked, we swap it that day, weekends too.',
   commonIntro:
     'In Walnut Hills, from rehabbed walk-ups to the newer buildings near Peebles’ Corner, these are the calls that usually end in a replacement quote.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Walnut Hills, and When a Repair Will Do',
-        body: 'Look inside the cabinet, not at the age of the brick around it. A system from a recent rehab that lost a capacitor, a contactor or a fan motor, or has one leaking joint, should be fixed, and we’ll tell the owner as much. Replacement is the better spend once the compressor fails, the coil leaks badly, the same unit keeps generating tickets, or parts have dried up. Flats that stay hot after every repair count too. Landlords who replace in spring avoid a July scramble with tenants. Both prices come from one visit to the building.',
+        body: 'Look inside the cabinet, not at the age of the brick around it. A system from a recent rehab that lost a capacitor, a contactor or a fan motor, or has one leaking joint, should be fixed, and we’ll tell the owner as much. Replacement becomes the better spend once the compressor fails, the coil leaks badly, the same unit keeps generating tickets, or parts have dried up, and flats that stay hot after every repair count toward that decision too. Timing helps landlords most, since replacing in spring avoids a July scramble with tenants. Either way, both prices come from one visit to the building.',
       },
       {
         title: 'Choosing the Right New AC in Walnut Hills',
-        body: 'We figure the heat each flat or house picks up on a summer afternoon and size to that, not to whatever label was there, since an oversized unit short-cycles, cools in patches and leaves rooms damp. Ducts squeezed into old walls get checked for size and leaks, the outdoor unit is matched to its coil and air handler, and we find a level spot with clearance in a tight yard. With 63.2% of homes heating on electricity, a heat pump deserves a price. The Buildings & Inspections permit, refrigerant recovery and hauling are ours.',
+        body: 'We figure the heat each flat or house picks up on a summer afternoon and size to that, not to whatever label was there, since an oversized unit short-cycles, cools in patches and leaves rooms damp. Ducts squeezed into old walls get checked for size and leaks, the outdoor unit is matched to its coil and air handler, and we find a level spot with clearance in a tight yard. Because 63.2% of homes in Walnut Hills heat on electricity, a heat pump deserves a price alongside the air conditioner. Whichever you pick, the Buildings & Inspections permit, refrigerant recovery and hauling are ours.',
       },
       {
         title: 'Financing a New AC in Walnut Hills',
@@ -42,7 +42,7 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Walnut Hills Choose Us for AC Installation',
     whyParagraph:
-      'Walk-ups, rowhouses and older single homes with ducts squeezed in after the fact are ordinary work for us in Walnut Hills. Licensed, insured, background-checked technicians, a flat price approved first, no overtime, and a satisfaction guarantee on every install.',
+      'Walk-ups, rowhouses and older single homes with ducts squeezed in after the fact are ordinary work for us in Walnut Hills. Every install is done by licensed, insured, background-checked technicians at a flat price you approve first, with no overtime and a satisfaction guarantee.',
     sharedFaqs: [
       {
         q: 'What does a new AC cost in Walnut Hills?',

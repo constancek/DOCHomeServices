@@ -35,7 +35,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Glendale?',
-        body: 'A 19th-century house doesn’t automatically need a full rewire. The inspection decides. Loose connections, a failing breaker or a kitchen counter without GFCI protection are spot repairs. A panel too small for an electric range, central air or an EV charger means a panel replacement. When knob-and-tube or cloth-covered wiring still runs through most of the house, we price a rewire beside the targeted repairs, and in a plaster-walled Glendale house we plan the route to cut as little as possible. The report is yours either way, and you decide who does the work.',
+        body: 'A 19th-century house doesn’t automatically need a full rewire; the inspection decides. Loose connections, a failing breaker or a kitchen counter without GFCI protection are spot repairs. A panel too small for an electric range, central air or an EV charger means a panel replacement. When knob-and-tube or cloth-covered wiring still runs through most of the house, we price a rewire beside the targeted repairs, and in a plaster-walled house in Glendale we plan the route to cut as little as possible. The report is yours either way, and you decide who does the work.',
       },
     ],
     whyTitle: 'Why Glendale Homeowners Call Us',

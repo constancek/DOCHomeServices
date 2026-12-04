@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Homes in Elsmere come from every era. Census figures show 13.2% built in 1939 or earlier, 19.6% built since 2000, and 344 mobile homes counted alongside them. Each needs its own approach: a pre-war cellar with a tired flue and a spigot opened slowly, a newer house with an easy drain and anode pull, a mobile home where the heater hides behind a hatch. A quarter of households rent. The figure is agreed before work, and a heater not worth servicing gets an honest word from us.',
+    'Homes in Elsmere come from every era. Census figures show 13.2% built in 1939 or earlier, 19.6% built since 2000, and 344 mobile homes counted alongside them. Each needs its own approach: a pre-war cellar with a tired flue and a spigot opened slowly, a newer house with an easy drain and anode pull, a mobile home where the heater hides behind a hatch. A quarter of households rent, so we agree the figure with whoever owns the heater before work starts, and a heater not worth servicing gets an honest word from us.',
   commonIntro:
     'From pre-war basements to mobile homes in Elsmere, these tend to prompt a call:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Elsmere',
-        body: 'Draining comes first, with the water run until the grit stops showing. Minerals in water fall to the tank floor and stay; the burner or elements then heat through them, which is why you hear rumbling and run out of hot water early. The anode, a rod that sacrifices itself to rust, gets unscrewed and judged, with a quote if it’s finished. We cycle the relief valve and inspect its discharge line. A gas heater has its flame, pilot, vent and gas joint checked; an electric one, its elements and thermostats. For a mobile home hatch or a pre-war spigot we take time. Nothing changes without a price you’ve approved.',
+        body: 'Draining comes first, with the water run until the grit stops showing. Minerals in water fall to the tank floor and stay; the burner or elements then heat through them, which is why you hear rumbling and run out of hot water early. The anode, a rod that sacrifices itself to rust, gets unscrewed and judged, with a quote if it’s finished. We cycle the relief valve and inspect its discharge line. A gas heater has its flame, pilot, vent and gas joint checked; an electric one, its elements and thermostats. Awkward setups, like a mobile home hatch or a pre-war spigot, get the extra time they need, and nothing changes without a price you’ve approved.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for one on a working tank whose sediment has never come out, a home bought without a service history, rumbling in its first weeks, or several rentals owned by one landlord. Don’t when the tank is wet through its jacket; replacement is the only cure, and draining can’t help. Rust-brown hot water or a clearly exhausted heater is the same case, and we’ll suggest keeping the fee for a new one. A handy owner can let a pail of water out at the spigot between yearly visits, which keeps the layer thinner.',
+        body: 'A maintenance visit is worth paying for on a working tank whose sediment has never come out, in a home bought without a service history, when rumbling starts in your first weeks, or across several rentals owned by one landlord. It isn’t worth it when the tank is wet through its jacket, because replacement is the only cure and draining can’t help. Rust-brown hot water or a clearly exhausted heater is the same case, and we’ll suggest keeping the fee for a new one. Between yearly visits, a handy owner can let a pail of water out at the spigot, which keeps the layer of sediment thinner.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Elsmere',
-        body: 'Storage tanks are what we mostly service in Elsmere: drain and anode first, then flame, pilot and vent on gas or elements and thermostats on electric. Tankless heaters work differently and get descaled, with cleaning solution pumped around the heat exchanger, and the inlet screen washed. Once your current tank wears out, tankless is one idea we can walk through with you.',
+        body: 'Storage tanks are what we mostly service in Elsmere: drain and anode first, then flame, pilot and vent on gas, or elements and thermostats on electric. Tankless heaters work differently, so instead of a drain they get descaled, with cleaning solution pumped around the heat exchanger, and their inlet screen washed. Once your current tank wears out, tankless is one idea we can walk through with you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elsmere Book Water Heater Maintenance With Us',

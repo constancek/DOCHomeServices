@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Camp Washington has almost no new housing. Census figures show 88.9% of homes were built in 1939 or earlier and almost none since 1980, so radiators fed by a boiler are a normal sight here. Most homes are in two-families and small apartment buildings, and 79.4% are rented. The jobs we see are worn pumps and valves, low pressure and steam systems that knock. We trace the problem and agree a price before the work begins.',
+    'Camp Washington has almost no new housing: Census figures show 88.9% of homes were built in 1939 or earlier and almost none since 1980, so radiators fed by a boiler are a normal sight here. Most homes are in two-families and small apartment buildings, and 79.4% are rented. In systems of that age, the jobs we see are worn pumps and valves, low pressure and steam systems that knock. Whatever the symptom, we trace the problem and agree a price before the work begins.',
   emergencyParagraph:
-    'The Cincinnati area sees about 100 nights a year at or below freezing, per NOAA normals at the CVG station, and a Camp Washington house with a dead boiler cools quickly on one of them. Small children, older relatives and anyone ill should not wait it out. Most calls are same day, weekends too.',
+    'The Cincinnati area sees about 100 nights a year at or below freezing, per NOAA normals at the CVG station, and a house in Camp Washington with a dead boiler cools quickly on one of them. Small children, older relatives and anyone ill should not wait it out, so call as soon as the heat stops. Most calls are same day, weekends too.',
   commonIntro:
     'Camp Washington’s boilers sit in pre-1940 houses, two-families and small apartment buildings. What breaks most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const campWashington: LocationServiceCopy = {
     },
     {
       q: 'My Camp Washington basement took water. Can I run the boiler?',
-      a: 'Not until it is checked. Burners, controls and wiring that sat in water can fail unsafely, even if the boiler seems to fire. Keep it off, and have a technician inspect and test it before you turn the heat back on. Report a sewer backup to MSD within 48 hours.',
+      a: 'Not until it is checked. Burners, controls and wiring that sat in water can fail unsafely, even if the boiler seems to fire. Keep it off, and have a technician inspect and test it before you turn the heat back on. If the water came from a sewer backup, report it to MSD within 48 hours.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Camp Washington?',
-        body: 'Ignore the age of the building, since nearly every house here is old. Read the boiler’s label instead; it gives the install date. Low-water cutoffs, pumps, zone valves and igniters are replaceable parts. A leaking section or vessel, or a boiler with a new problem every winter, is when we put a replacement quote next to the repair quote; financing is available. Yearly service, 60 to 90 minutes before the cold, covers the pressure, expansion tank, leaks, safety controls, burner and venting, and we bleed the radiators. On steam we also check the water level and the sight glass.',
+        body: 'Ignore the age of the building, since nearly every house here is old, and read the boiler’s label instead, which gives the install date. Low-water cutoffs, pumps, zone valves and igniters are replaceable parts. A leaking section or vessel, or a boiler with a new problem every winter, is when we put a replacement quote next to the repair quote, with financing available if you replace. Yearly service, 60 to 90 minutes before the cold, covers the pressure, expansion tank, leaks, safety controls, burner and venting, and we bleed the radiators. On steam we also check the water level and the sight glass.',
       },
     ],
     whyTitle: 'Why Camp Washington Owners and Renters Call Us',
     whyParagraph:
-      'Most Camp Washington homes are rented and in buildings with more than one unit. We work with owners on the repair, keep tenants informed, and send licensed, insured, background-checked technicians with flat prices approved first.',
+      'Most Camp Washington homes are rented and in buildings with more than one unit, so a boiler repair usually involves both an owner and tenants. We work with owners on the repair and keep tenants informed, and every technician we send is licensed, insured and background-checked, with flat prices approved first.',
     sharedFaqs: [
       {
         q: 'How much will my Camp Washington boiler repair cost?',
-        a: 'It comes down to what failed. A sticking low-water cutoff, a dead pump and a cracked section are three very different jobs. We find the cause first, give a flat-rate price, and start only when you approve. No overtime charges for evenings or weekends.',
+        a: 'It comes down to what failed. A sticking low-water cutoff, a dead pump and a cracked section are three very different jobs, and they don’t cost the same. We find the cause first, give a flat-rate price, and start only when you approve it, with no overtime charges for evenings or weekends.',
       },
       {
         q: 'Is my old Camp Washington boiler worth fixing?',

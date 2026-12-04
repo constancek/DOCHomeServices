@@ -31,11 +31,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Turpin Hills',
-        body: 'In Turpin Hills, some low-mileage drivers find the factory cord does everything they ask of it. On a sound 120-volt outlet, low mileage refills fine overnight, and you can skip hiring anyone. Run two checks before trusting it. The outlet shouldn’t share its circuit with a freezer or a shop compressor, and the cord should go straight into a firm, cool receptacle, with no extension lead in between. Families commuting daily or running two EVs generally move up to Level 2 on a separate 240-volt circuit. Street parking, where it applies, usually rules out a home unit, and we’ll mention that first.',
+        body: 'In Turpin Hills, some low-mileage drivers find the factory cord does everything they ask of it. On a sound 120-volt outlet, low mileage refills fine overnight, and you can skip hiring anyone. Before trusting it, though, run two checks: the outlet shouldn’t share its circuit with a freezer or a shop compressor, and the cord should go straight into a firm, cool receptacle, with no extension lead in between. Families commuting daily or running two EVs outgrow that overnight trickle and generally move up to Level 2 on a separate 240-volt circuit. Street parking, where it applies, usually rules out a home unit, and we’ll mention that first.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Turpin Hills',
-        body: 'Twin houses from 1977 can land on opposite sides of the line, which is why we trust the load sums over the build date. When they show room, the car gets a circuit to itself. When they don’t, you weigh a priced throttling device against a priced panel or service upgrade. Electrical work in unincorporated Anderson Township is inspected by Inspection Bureau, Inc. (IBI), and the permit is ours to pull.',
+        body: 'Twin houses from 1977 can land on opposite sides of the line, depending on what each has had added since, so we trust the load sums over the build date. When the sums show room, the car gets a circuit to itself. When they don’t, you weigh a priced throttling device against a priced panel or service upgrade. Electrical work in unincorporated Anderson Township is inspected by Inspection Bureau, Inc. (IBI), and the permit is ours to pull.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'How long does an EV charger installation take in Turpin Hills?',
-        a: 'Plan for several hours on a typical house. Panel or service upgrades stretch the job. Ahead of time, we lay out the schedule and the window when your electricity is off, which helps anyone working from home that day.',
+        a: 'Plan for several hours on a typical house, and longer when a panel or service upgrade is part of the job. Ahead of time, we lay out the schedule and the window when your electricity is off, which helps anyone working from home that day.',
       },
       {
         q: 'Do I need an electrician to install an EV charger in Turpin Hills?',

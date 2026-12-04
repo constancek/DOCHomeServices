@@ -14,7 +14,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     },
     {
       q: 'Who arranges the sewer repair if I rent in Columbia-Tusculum?',
-      a: 'Write to your landlord, who then books the work. Ohio’s ORC 5321.04 (A)(4) holds a landlord responsible for keeping furnished plumbing fixtures safe and usable. Leases sit outside our trade; sewer pipe is our trade. So the owner signs off on our flat rate, and then we start.',
+      a: 'Write to your landlord, who then books the work. Ohio’s ORC 5321.04 (A)(4) holds a landlord responsible for keeping furnished plumbing fixtures safe and usable, so the owner signs off on our flat rate before we start. Leases sit outside our trade; sewer pipe is our trade.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Columbia-Tusculum',
-        body: 'Age and location decide most causes in Columbia-Tusculum. Houses from before 1940 bring clay or cast-iron joints where roots slip in, and an old section can crack or give way, stopping everything upstream. Kitchen grease builds a lining in any lateral given enough years. A run that has settled forms a belly that collects solids. Sometimes your lateral is clear and the public main is what failed, and we say so before you spend money. Each of these takes its own repair, so nobody writes a price until the camera has looked.',
+        body: 'Age and location decide most causes in Columbia-Tusculum. Houses from before 1940 bring clay or cast-iron joints where roots slip in, and an old section can crack or give way, stopping everything upstream. Pipe of any age has its own troubles too: kitchen grease builds a lining in any lateral given enough years, and a run that has settled forms a belly that collects solids. Sometimes your lateral is clear and the public main is what failed, and we say so before you spend money. Because each of these takes its own repair, nobody writes a price until the camera has looked.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Columbia-Tusculum',
-        body: 'Every visit here starts with a camera fed through the cleanout, and you watch the same monitor we do. A cutting cable handles roots; a jetter blasts away grease or packed grit. Then a follow-up camera run examines the pipe wall beyond where the clog sat. Should that wall have failed, a written figure reaches you before any digging in Columbia-Tusculum. Aged pipe that keeps its round profile can often take a liner, and a caved or split piece gets swapped out. We note which side of the property line holds the fault, photograph it and film the finished pipe.',
+        body: 'Every visit here starts with a camera fed through the cleanout, and you watch the same monitor we do. What it shows decides the tool: a cutting cable handles roots, and a jetter blasts away grease or packed grit. Then a follow-up camera run examines the pipe wall beyond where the clog sat, and should that wall have failed, a written figure reaches you before any digging in Columbia-Tusculum. Aged pipe that keeps its round profile can often take a liner, while a caved or split piece gets swapped out. We note which side of the property line holds the fault, photograph it and film the finished pipe.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Columbia-Tusculum',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Census figures split the housing three ways in College Hill. About a third was built before 1940, another third between 1940 and 1969, and the rest later. A prewar house may still run on a small first service, while a postwar box is often crammed with breakers. Half the homes are detached houses, the easy case when the car parks off the street. We open the panel and do the load math first, flag it when the trickle cord will cover you, and fix the price before wiring.',
+    'Census figures split the housing three ways in College Hill: about a third was built before 1940, another third between 1940 and 1969, and the rest later. Each era brings its own panel problem for a charger, since a prewar house may still run on a small first service while a postwar box is often crammed with breakers. Half the homes are detached houses, which is the easy case when the car parks off the street. Whatever the age, we open the panel and do the load math first, flag it when the trickle cord will cover you, and fix the price before wiring.',
   commonIntro:
     'Up and down Hamilton Avenue, from prewar houses to postwar ones, the charger questions we get in College Hill tend to fall into these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in College Hill',
-        body: 'For a house in College Hill, a Level 2 unit means the car regains far more range overnight than a household receptacle could give, so there’s more driving per charge and less time parked. You wake to a ready car rather than planning the day around a public charger or a queue for one. Power at home often comes cheaper than public charging, and many utilities set lower prices for off-peak use, which fits overnight charging. Installed properly, breaker, wire size and grounding all match the charger, sparing a postwar panel from heat and strain. House hunters increasingly count a charger as a plus.',
+        body: 'For a house in College Hill, a Level 2 unit means the car regains far more range overnight than a household receptacle could give, so there’s more driving per charge and less time parked. You wake to a ready car rather than planning the day around a public charger or a queue for one. Power at home often comes cheaper than public charging, and many utilities set lower prices for off-peak use, which fits overnight charging. The install itself is what keeps it safe: when the breaker, wire size and grounding all match the charger, a postwar panel is spared heat and strain. A charger done that way stays with the house, and house hunters increasingly count one as a plus.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in College Hill',

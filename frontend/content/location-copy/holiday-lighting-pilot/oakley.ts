@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'In Oakley, a typical holiday display begins on an older bungalow, where a shallow porch roof sits beneath a dormer or a taller main gable. Census figures show close to half the homes here predate the Second World War, and newer houses and apartments have filled in around them since. Roughly half of households rent. So one job might be a single porch line, and the next climbs two rooflines and wraps a tree. We look at every edge, track down the outside outlets and quote the layout first.',
+    'In Oakley, a typical holiday display begins on an older bungalow, where a shallow porch roof sits beneath a dormer or a taller main gable. Census figures show close to half the homes here predate the Second World War, and newer houses and apartments have filled in around them since, with roughly half of households renting. That mix means one job might be a single porch line, and the next climbs two rooflines and wraps a tree. We look at every edge, track down the outside outlets and quote the layout first.',
   commonIntro:
     'Bungalow owners and neighbors in Oakley usually come to us about one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Oakley',
-        body: 'Bungalows carry more edges than first glance suggests, and each one looks best with a straight, evenly spaced run. Our usual order starts at the porch roof, then moves up to that dormer or main gable, so the front reads in tiers. Porch posts can wear wrapped lights or garland, with a wreath on the door tying it all together. Yard trees and foundation shrubs can join in. Newer houses nearby often show a bigger gabled face, and those get a plan of their own. Warm white or multi-color is your call. Our commercial-grade bulbs stay bright through hard freezes.',
+        body: 'Bungalows carry more edges than first glance suggests, and each one looks best with a straight, evenly spaced run. Our usual order starts at the porch roof, then moves up to that dormer or main gable, so the front reads in tiers. Porch posts can wear wrapped lights or garland, with a wreath on the door tying it all together, and yard trees and foundation shrubs can carry the display out across the lawn. Newer houses nearby often show a bigger gabled face, and those get a plan of their own. Warm white or multi-color is your call either way, and our commercial-grade bulbs stay bright through hard freezes.',
       },
       {
         title: 'Safe Holiday Light Installation in Oakley',
-        body: 'We bring the ladders and handle the roof, so climbing onto a dormer in freezing weather never lands on your list. Ice along a roof edge shuts down safe work until spring, which is why early booking matters so much. The National Weather Service lists October 25 as the normal first freeze around Cincinnati, and openings run short from November. Our process starts with a consultation at the bungalow, then design and price approval, then installation. Each clip and run gets anchored firmly enough to stay through winter wind. Most homes are a single day.',
+        body: 'We bring the ladders and handle the roof, so climbing onto a dormer in freezing weather never lands on your list. Our process starts with a consultation at the bungalow, then design and price approval, then installation, and most homes are done in a single day. Each clip and run gets anchored firmly enough to stay through winter wind. Timing is the part to plan for: the National Weather Service lists October 25 as the normal first freeze around Cincinnati, ice along a roof edge shuts down safe work until spring, and openings run short from November, so early booking matters.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Oakley',
-        body: 'An older porch outlet can only feed so much, so we share the display among more than one circuit and keep each outdoor run on GFCI protection with sealed plugs. A tripped GFCI often needs nothing but its reset button. If a plug feels warm, unplug it and let us take a look. Anything that fails while the display is up, we come back and repair, and your takedown is scheduled at booking.',
+        body: 'An older porch outlet can only feed so much, so we share the display among more than one circuit and keep each outdoor run on GFCI protection with sealed plugs. If a section goes dark, a tripped GFCI often needs nothing but its reset button, but if a plug feels warm, unplug it and let us take a look. Anything that fails while the display is up, we come back and repair, and your takedown is scheduled at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Oakley Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'How far ahead should I book holiday lights in Oakley?',
-        a: 'Sooner is better. From November our schedule fills up, and an icy roof halts everything. Most homes are a single day once the crew arrives. Your takedown gets a date when the install is booked, so January needs no planning from you.',
+        a: 'Sooner is better, because our schedule fills up from November and an icy roof halts everything. Once the crew arrives, most homes are a single day, and your takedown gets a date when the install is booked, so January needs no planning from you.',
       },
       {
         q: 'What do I gain by hiring a pro for holiday lights in Oakley?',

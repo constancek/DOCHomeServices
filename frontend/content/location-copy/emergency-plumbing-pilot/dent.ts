@@ -4,7 +4,7 @@ export const dent: LocationServiceCopy = {
   localParagraph:
     'Most homes in Dent are recent builds, so the emergencies here rarely involve crumbling old pipe. By Census count more than four in ten homes went up after 2000, and roughly one in four shares a building with several neighbors. That adds up to blown supply hoses, heaters that have run since move-in day and leaks that drop from one unit into the next. Our first move is stopping the flow, and you approve a written price before repairs.',
   emergencyParagraph:
-    'Water raining onto the people downstairs, or sewage climbing in a tub the kids splash in, does fresh damage every hour. Even a recent build can lose an outside-wall pipe below freezing. If you smell gas, walk out and phone the gas utility or 911 from the curb. A plumber normally arrives that day, Sundays too.',
+    'Water raining onto the people downstairs, or sewage climbing in a tub the kids splash in, does fresh damage every hour, and a newer house is no guarantee against it, since even a recent build can lose an outside-wall pipe below freezing. If you smell gas, the plumbing waits: walk out and phone the gas utility or 911 from the curb. For everything else, a plumber normally arrives that day, Sundays too.',
   commonIntro:
     'Recent single-family builds, side-by-side attached homes and multi-unit buildings all show up on our call sheets in Dent, mostly for these four reasons:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Dent',
-        body: 'Pipe in Dent is younger than in most of Green Township’s neighbors, so bursts here usually start at a connection, such as a supply hose, a push fitting, a valve stem or the line into the heater. Cold still counts. Any run inside an outside wall can freeze and split once a stretch of nights stays below freezing. In attached homes and stacked units, the water often reaches a neighbor before it shows in your own rooms, soaking framing and wiring and inviting mold. We stop the supply, replace the failed part or run, test the whole system and point out connections that are wearing.',
+        body: 'Pipe in Dent is younger than in most of Green Township’s neighbors, so bursts here usually start at a connection, such as a supply hose, a push fitting, a valve stem or the line into the heater. Younger pipe gives no protection from cold, though, and any run inside an outside wall can freeze and split once a stretch of nights stays below freezing. In attached homes and stacked units, the water often reaches a neighbor before it shows in your own rooms, soaking framing and wiring and inviting mold. We stop the supply, replace the failed part or run, test the whole system and point out connections that are wearing.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Dent',
-        body: 'Where several units drain into one pipe, a blockage near the bottom sends everybody’s wastewater up through the ground-floor tub, and a row of gurgling fixtures tells the same story. We open the line and push a scope through to find what caught. A heater that has served since the builder handed over the keys can split a seam or lose its burner, and we fix it, swap it or set a new tank or tankless unit before leaving whenever stock allows. Runaway toilets and a sudden pressure collapse get the identical order, protect the home, then repair it right.',
+        body: 'Where several units drain into one pipe, a blockage near the bottom sends everybody’s wastewater up through the ground-floor tub, and a row of gurgling fixtures tells the same story. We open the line and push a scope through to find what caught. Water heaters in these buildings are often original too, and one that has served since the builder handed over the keys can split a seam or lose its burner; we fix it, swap it or set a new tank or tankless unit before leaving whenever stock allows. Runaway toilets and a sudden pressure collapse get the identical order: protect the home, then repair it right.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Dent',
-        body: 'In newer houses in Dent, the main is usually a lever handle where the supply enters, often near the water heater. In condos and apartments, check near the heater or call the building manager. Close it, give the toilets and sinks a rest, move belongings out of the water and keep children and pets away from sewage. Tell any neighbor below you. We’ll talk you through it on the phone.',
+        body: 'In newer houses in Dent, the main is usually a lever handle where the supply enters, often near the water heater, while in condos and apartments you should check near the heater or call the building manager. Once it’s closed, give the toilets and sinks a rest so nothing more goes down the drains, move belongings out of the water and keep children and pets away from sewage. If anyone lives below you, tell them so they can watch their ceiling. We’ll talk you through it on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Dent Call Us for Emergency Plumbing',

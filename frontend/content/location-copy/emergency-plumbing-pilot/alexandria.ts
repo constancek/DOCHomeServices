@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'Out in the rolling hills of central Campbell County, Alexandria is a young city, with a median house built in 1994 and more than a third finished in 2000 or later, by Census figures. Most households own, so emergencies usually land on a family at home, such as a builder-installed water heater that finally rusts through or a washer hose bursting upstairs. A plumber shuts the water first and then names a flat price that you approve before the repair.',
   emergencyParagraph:
-    'Sewage creeping toward a playroom, or a broken line soaking a finished room, grows costlier every hour it runs. NOAA normals give the Cincinnati area about 100 freezing nights, and an outdoor spigot with a hose still attached can split on one. Most calls in Alexandria see a plumber that same day, weekends too.',
+    'Sewage creeping toward a playroom, or a broken line soaking a finished room, grows costlier every hour it runs. In winter there is another risk. NOAA normals give the Cincinnati area about 100 freezing nights, and an outdoor spigot with a hose still attached can split on any one of them. Whichever it is, most calls in Alexandria see a plumber that same day, weekends too.',
   commonIntro:
     'Newer houses in Alexandria still break, just in different places than old ones. These calls come in most:',
   localFaqs: [

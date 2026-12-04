@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'In Silverton, most sewer repairs involve a lateral from the 1940s or 1950s, when much of the village went up, and Census figures put the median home at 1959. Clay and cast iron from those years have had decades of roots and rust. The early subdivisions here used narrow lots, so a trench has little room to work. Nearly six in ten households rent, so landlords and tenants will find this page useful too. You watch the scope footage and sign off on the figure before a spade comes out.',
+    'In Silverton, most sewer repairs involve a lateral from the 1940s or 1950s, when much of the village went up, and Census figures put the median home at 1959. Clay and cast iron from those years have had decades of roots and rust. The early subdivisions here used narrow lots, so a trench has little room to work, which makes it worth knowing exactly where the damage is before anyone digs. Nearly six in ten households rent, so landlords and tenants will find this page useful too. Whoever owns the line, you watch the scope footage and sign off on the figure before a spade comes out.',
   emergencyParagraph:
     'Sewage on the basement floor of a house or small building in Silverton calls for keeping infants, toddlers and anyone with a fragile immune system upstairs, and for telling the manager at once if you rent. Go easy on taps and toilets until a plumber has looked. That plumber usually arrives the day you call, Saturdays and Sundays too.',
   commonIntro:
@@ -46,11 +46,11 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How can I tell the main sewer line is failing in Silverton?',
-        a: 'Notice whether the misery is shared. If every flat in a small building drains slowly the same evening, or a toilet bubbles while the tub empties, the lateral is to blame. A single sluggish sink nearly always has a clog of its own, close to the trap.',
+        a: 'Notice whether the misery is shared. If every flat in a small building drains slowly the same evening, or a toilet bubbles while the tub empties, the trouble sits in the lateral those fixtures all feed into, and the lateral is to blame. A single sluggish sink, by contrast, nearly always has a clog of its own, close to the trap.',
       },
       {
         q: 'How much does a sewer line repair cost in Silverton?',
-        a: 'Splicing one joint behind a narrow house is a modest job, and renewing a whole clay lateral is a big one, so any phone guess would mislead you. The scope comes first, then a single written number for you to accept. Financing is on offer, with a quick application and flexible terms.',
+        a: 'Splicing one joint behind a narrow house is a modest job, and renewing a whole clay lateral is a big one, so any phone guess would mislead you. The scope comes first, then a single written number for you to accept, and if that number lands on the larger side, financing is on offer, with a quick application and flexible terms.',
       },
       {
         q: 'Can tree roots break a sewer line in Silverton?',

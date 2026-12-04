@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Rolling Campbell County hills hold Alexandria about fourteen miles south of Cincinnati, and lighting work here mostly means a first system for a subdivision yard. Census numbers place the typical house at 1994 and show about nine owners in every ten households, so we usually find saplings, mulched foundation beds and dark lawn beyond the garage coach lights. Sloped drives and walks climbing from the curb come up constantly. We pace the lot with you, rank what deserves light first and fix the price before a spade touches sod.',
+    'Rolling Campbell County hills hold Alexandria about fourteen miles south of Cincinnati, and lighting work here mostly means a first system for a subdivision yard. Census numbers place the typical house at 1994 and show about nine owners in every ten households, so we usually find saplings, mulched foundation beds and dark lawn beyond the garage coach lights, and sloped drives and walks climbing from the curb come up constantly. We pace the lot with you, rank what deserves light first and fix the price before a spade touches sod.',
   commonIntro:
     'Hillside subdivisions near Alexandria Pike keep bringing us four recurring requests, listed here.',
   localFaqs: [
@@ -44,7 +44,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price for landscape lighting on a hillside lot in Alexandria?',
-        a: 'Fixture total and cable footage from transformer to farthest light, rather than acreage. A sloped front walk adds footage, while a few trees hugging the house add hardly any. After pacing the property we lock in one figure, and homeowners who qualify can finance it.',
+        a: 'Fixture total and cable footage from transformer to farthest light set it, rather than acreage. On a hillside, a sloped front walk adds footage, while a few trees hugging the house add hardly any. After pacing the property we lock in one figure, and homeowners who qualify can finance it.',
       },
       {
         q: 'Does LED make sense for a new landscape lighting system in Alexandria?',

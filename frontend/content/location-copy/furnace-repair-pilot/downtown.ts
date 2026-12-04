@@ -10,11 +10,11 @@ export const downtown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Downtown apartment has no heat. Should I call you or my landlord?',
-      a: 'Call building management first. Cincinnati requires rentals whose tenants can’t set their own heat to be kept at 70 degrees or more indoors once the outdoor temperature stays under 60 for 24 hours. Report the outage in writing. We fix furnaces, not leases, and we work for owners and managers.',
+      a: 'Call building management first, and report the outage in writing. Cincinnati requires rentals whose tenants can’t set their own heat to be kept at 70 degrees or more indoors once the outdoor temperature stays under 60 for 24 hours, so the fix is the building’s responsibility. We fix furnaces, not leases, and we work for owners and managers.',
     },
     {
       q: 'Do you need a permit to replace a furnace in a Downtown condo?',
-      a: 'Yes. Replacing heating equipment inside the City of Cincinnati is mechanical work that needs a permit from the Department of Buildings & Inspections, and we pull it. Check with your condo association before the work too, since it may set rules for access to the building.',
+      a: 'Yes. Replacing heating equipment inside the City of Cincinnati is mechanical work that needs a permit from the Department of Buildings & Inspections, and we pull it for you. Check with your condo association before the work too, since it may set rules for access to the building.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Downtown Cincinnati?',
-        body: 'Judge the equipment, not the building. A unit in a pre-1940 Downtown building can have an air handler put in a few years ago, while one in a newer tower can still run on its original equipment. A burned-out element or a failed blower motor is usually a straightforward repair. In gas-heated buildings, a cracked heat exchanger is a carbon monoxide hazard, so we turn that furnace off and price a replacement. A replacement needs a mechanical permit from the Department of Buildings & Inspections, and we file it. Watch your Duke Energy bill too: electric heat that runs nonstop shows up there first.',
+        body: 'Judge the equipment, not the building. A unit in a pre-1940 Downtown building can have an air handler put in a few years ago, while one in a newer tower can still run on its original equipment. A burned-out element or a failed blower motor is usually a straightforward repair, and the early warning often shows up on your Duke Energy bill, because electric heat that runs nonstop shows there first. In gas-heated buildings, a cracked heat exchanger is a carbon monoxide hazard, so we turn that furnace off and price a replacement. A replacement needs a mechanical permit from the Department of Buildings & Inspections, and we file it.',
       },
     ],
     whyTitle: 'Why Downtown Condo Owners and Building Managers Call Us',

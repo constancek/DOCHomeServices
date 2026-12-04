@@ -29,7 +29,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A cold room in Woodlawn is often yours to clear. Set the thermostat to heat, warmer than the room, and make sure the boiler is switched on. Where a radiator or baseboard stays cold up high, release the air at its vent, then add water if the gauge has sunk. Tenants: check your thermostat and report the rest to management. Heat back means you can leave us out of it. Book a visit when the pressure won’t hold, a valve drips, the boiler bangs, the flame shows yellow or a code stops it. Gas smell or a carbon monoxide alarm: everyone out first, then phone the gas company or 911.',
+        body: 'A cold room in Woodlawn is often yours to clear. Set the thermostat to heat, warmer than the room, and make sure the boiler is switched on. Where a radiator or baseboard stays cold up high, release the air at its vent, then add water if the gauge has sunk. If you rent, check your thermostat and report the rest to management. Heat back means you can leave us out of it. Book a visit when the pressure won’t hold, a valve drips, the boiler bangs, the flame shows yellow or a code stops it. If you smell gas or a carbon monoxide alarm goes off, get everyone out first, then phone the gas company or 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Woodlawn?',
@@ -42,7 +42,7 @@ export const woodlawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a Woodlawn boiler repair cost?',
-        a: 'It follows the fault. A reset or bleeding air is short work; a pump or expansion tank costs more; a leaking heat exchanger is the large end. We find the cause, quote a flat rate, and wait for approval before starting. No overtime fees on evenings or weekends.',
+        a: 'It follows the fault. A reset or bleeding air is short work, a pump or expansion tank costs more, and a leaking heat exchanger is the large end. We find the cause, quote a flat rate and wait for approval before starting, and that rate holds on evenings and weekends because we charge no overtime fees.',
       },
       {
         q: 'Repair or replace a boiler in a Woodlawn building?',

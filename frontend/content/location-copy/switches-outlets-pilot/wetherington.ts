@@ -32,7 +32,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Wetherington',
-        body: 'Around Wetherington, plenty of dead outlets come back with one button. Builders often hung several bathroom and kitchen outlets off a single GFCI, which may sit in the garage, the basement, another bath or outside, so hunt for it and push reset. Next, scan the panel for a breaker resting between on and off. Then try the wall switches in the room, because one often runs a lamp outlet. Swapping in USB ports or a smart switch adds convenience and fixes nothing. A device that’s warm, buzzing, scorched or sparking, or a breaker that refuses to hold, is where we come in.',
+        body: 'Around Wetherington, plenty of dead outlets come back with one button. Builders often hung several bathroom and kitchen outlets off a single GFCI, which may sit in the garage, the basement, another bath or outside, so hunt for it and push reset. Next, scan the panel for a breaker resting between on and off. Then try the wall switches in the room, because one often runs a lamp outlet. USB ports or a smart switch are nice to add for convenience, but they won’t bring a dead outlet back. A device that’s warm, buzzing, scorched or sparking, or a breaker that refuses to hold, is where we come in.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Wetherington',

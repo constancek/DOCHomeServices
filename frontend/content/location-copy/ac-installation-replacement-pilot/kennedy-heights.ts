@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'In Kennedy Heights, Census figures date nearly half the houses (46.4%) to 1939 or earlier, and the median to 1944, so central air here was usually a later addition. Expect ducts fished through closets, a coil sitting on a basement furnace, or an attic unit serving the bedrooms. Some houses never got ducts, leaving new ductwork or ductless heads as the options. Doubles and small apartment buildings add rentals to the mix. A fixed price comes first, and a repair if it’s enough.',
+    'In Kennedy Heights, Census figures date nearly half the houses (46.4%) to 1939 or earlier, and the median to 1944, so central air here was usually a later addition. Expect ducts fished through closets, a coil sitting on a basement furnace, or an attic unit serving the bedrooms. Some houses never got ducts, leaving new ductwork or ductless heads as the options. Doubles and small apartment buildings add rentals to the mix. Whatever the house, a fixed price comes first, and if a repair is enough, that is what we recommend.',
   emergencyParagraph:
-    'Under the roof of a pre-war house, upstairs bedrooms climb past July’s 86F normal high (a National Weather Service figure) after the cooling quits. Grandparents, babies and anyone sick or wheezing feel it first. If water drips below an attic unit, shut the system down. When the right unit is stocked, most replacements happen same day, Saturdays and Sundays included.',
+    'Under the roof of a pre-war house, upstairs bedrooms climb past July’s 86F normal high (a National Weather Service figure) after the cooling quits, and grandparents, babies and anyone sick or wheezing feel it first. If water drips below an attic unit, shut the system down so it stops soaking the ceiling while you wait. When the right unit is stocked, most replacements happen same day, Saturdays and Sundays included.',
   commonIntro:
     'In Kennedy Heights, retrofit cooling in pre-war and postwar houses tends to fail in recognizable ways:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Kennedy Heights',
-        body: 'We figure the heat load of your specific house, not the number stamped on the old condenser. An oversized replacement short-cycles, leaves one room cold and the next one warm, and never pulls the humidity out. Ductwork added decades after construction is often undersized or leaky, so it gets tested before we quote. The outdoor unit is paired with the matching coil and furnace and leveled with room to breathe. Houses without ducts can take new runs or ductless heads, and an old panel may need a fresh circuit. The retired equipment and refrigerant go with us.',
+        body: 'We figure the heat load of your specific house in Kennedy Heights, not the number stamped on the old condenser, because an oversized replacement short-cycles, leaves one room cold and the next one warm, and never pulls the humidity out. Ductwork gets the same scrutiny, since ducts added decades after construction are often undersized or leaky, so we test them before we quote. Once the size is settled, the outdoor unit is paired with the matching coil and furnace and leveled with room to breathe. Houses without ducts can take new runs or ductless heads, and an old panel may need a fresh circuit to carry the load. When the job is done, the retired equipment and refrigerant go with us.',
       },
       {
         title: 'Financing a New AC in Kennedy Heights',
@@ -50,7 +50,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older AC in Kennedy Heights?',
-        a: 'Sometimes. A reasonably young system with one bad part deserves the repair. A failed compressor, a coil leaking badly, repeated breakdowns or rooms that never cool point to replacement, and in a pre-war house we look at the ducts at the same time. Both prices arrive on one visit.',
+        a: 'Sometimes, and the answer depends on what failed. A reasonably young system with one bad part deserves the repair, because the rest of it still has years in it. A failed compressor, a coil leaking badly, repeated breakdowns or rooms that never cool point to replacement instead, and in a pre-war house we look at the ducts at the same time. Both prices arrive on one visit, so you can weigh them side by side.',
       },
       {
         q: 'How quickly can a new AC be running in Kennedy Heights?',

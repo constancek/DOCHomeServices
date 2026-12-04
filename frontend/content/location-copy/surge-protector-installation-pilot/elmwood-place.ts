@@ -31,7 +31,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Elmwood Place',
-        body: 'Tenants on these streets, and anyone whose valuables come down to a television and a laptop, can usually stop at decent power strips, and we’ll say that. Mounting anything in the panel is the landlord’s decision, booked by the owner or manager. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the electrical fixtures they supply safe and working, though leases are between tenant and owner and our job is the wiring. Owners with central air and newer appliances get real protection from a panel device, alongside strips on sensitive gear. Lights that flicker all the time may point to a worn termination, which we hunt for first.',
+        body: 'Tenants on these streets, and anyone whose valuables come down to a television and a laptop, can usually stop at decent power strips, and we’ll say that. Mounting anything in the panel is the landlord’s decision, booked by the owner or manager. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the electrical fixtures they supply safe and working, though leases are between tenant and owner and our job is the wiring. Owners with central air and newer appliances get real protection from a panel device, alongside strips on sensitive gear. Lights that flicker all the time may point to a worn termination rather than surges, so we hunt for that before recommending any device.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Elmwood Place',

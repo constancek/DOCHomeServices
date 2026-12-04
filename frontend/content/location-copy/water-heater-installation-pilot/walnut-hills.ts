@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Replacing a water heater in Walnut Hills is usually a job for an owner or manager. Census figures show 78.6% of homes here are rented, and most sit in buildings of five or more units, where each apartment may have a closet tank or the whole building shares one. The 48.3% built in 1939 or earlier keep tanks in basements, with dated venting and gas lines to check. If a part has failed on a newer tank, we repair it and say so.',
+    'Replacing a water heater in Walnut Hills is usually a job for an owner or manager, since Census figures show 78.6% of homes here are rented. Most sit in buildings of five or more units, where each apartment may have a closet tank or the whole building shares one, and each setup needs its own plan. The 48.3% built in 1939 or earlier keep tanks in basements, with dated venting and gas lines we check before swapping anything. Not every call ends in a new heater, though: if a part has failed on a newer tank, we repair it and say so.',
   emergencyParagraph:
-    'For a leak, turn off the cold-water valve on top, then the breaker or gas valve. With a gas smell, leave without using switches or the pilot and call Duke Energy from outside. A carbon monoxide alarm means everyone gets out first. Babies, older tenants and anyone sick are hit hardest. Most are replaced same day, weekends too.',
+    'For a leak, turn off the cold-water valve on top, then the breaker or gas valve. If you smell gas, leave without using switches or the pilot and call Duke Energy from outside, and if a carbon monoxide alarm sounds, everyone gets out first. Babies, older tenants and anyone sick are hit hardest when a heater fails, and most are replaced same day, weekends too.',
   commonIntro:
     'Installs in Walnut Hills range from closet tanks in big apartment buildings to basement heaters under 19th-century houses near Peebles’ Corner. Owners usually notice these first:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Walnut Hills',
-        body: 'Owners notice the drop in complaints. A new tank refills hot sooner, so back-to-back showers in a shared apartment get the same water, and the temperature stops swinging. New shutoff and relief valves replace ones that may not have been turned in years. Fresh water connections and, on gas, a new vent connector go in with it. The lower leak risk matters most in stacked units, where one failed closet tank can ruin the apartment underneath. We size each heater for the people actually in the unit, not the last tenant’s habits.',
+        body: 'Owners notice the drop in complaints first. A new tank refills hot sooner, so back-to-back showers in a shared apartment get the same water, and the temperature stops swinging. The install also renews the parts around the tank: new shutoff and relief valves replace ones that may not have been turned in years, and fresh water connections and, on gas, a new vent connector go in with it. That lower leak risk matters most in stacked units, where one failed closet tank can ruin the apartment underneath. To keep the hot water matched to the household, we size each heater for the people actually in the unit, not the last tenant’s habits.',
       },
       {
         title: 'Choosing the Right New Water Heater in Walnut Hills',
-        body: 'Size the heater for the unit: how many bedrooms, how many people, how many showers in the morning rush. A studio and a three-bedroom don’t need the same tank. Keep the fuel the unit is set up for, gas or electric, since switching means new piping or wiring. On gas, we look over the vent and the gas line before quoting. We pull the permit and haul away the old tank. In a building on one shared heater, management picks the replacement with us. Tankless gets a mention only if it fits the space.',
+        body: 'Size the heater for the unit: how many bedrooms, how many people, how many showers in the morning rush, since a studio and a three-bedroom don’t need the same tank. Keep the fuel the unit is set up for, gas or electric, because switching means new piping or wiring, and on gas we look over the vent and the gas line before quoting. We pull the permit and haul away the old tank. In a building on one shared heater, management picks the replacement with us. Tankless gets a mention only if it fits the space.',
       },
       {
         title: 'Financing a New Water Heater in Walnut Hills',
-        body: 'Financing is available, with an instant credit decision and no prepayment penalties. For a landlord facing several old tanks in one building, it lets the work happen now instead of one unit a year. The flat-rate price for each unit is approved before anything is disconnected, so tenants aren’t left waiting on a budget meeting. Homeowners can use it too.',
+        body: 'Financing is available, with an instant credit decision and no prepayment penalties. For a landlord facing several old tanks in one building, it lets the work happen now instead of one unit a year, and the flat-rate price for each unit is approved before anything is disconnected, so tenants aren’t left waiting on a budget meeting. Homeowners replacing a single tank in Walnut Hills can use the same financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Walnut Hills Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const walnutHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Walnut Hills?',
-        a: 'The owner gets a flat rate before work, priced from the tank type, the fuel, the venting and the access. A closet tank on the fifth floor of a building with a small elevator isn’t priced like a basement heater with an outside door. The price holds on weekends, with no overtime.',
+        a: 'The owner gets a flat rate before work, priced from the tank type, the fuel, the venting and the access. Access matters more than people expect: a closet tank on the fifth floor of a building with a small elevator isn’t priced like a basement heater with an outside door. Whatever the figure, it holds on weekends too, with no overtime added.',
       },
       {
         q: 'When should a landlord in Walnut Hills replace a water heater instead of repairing it?',

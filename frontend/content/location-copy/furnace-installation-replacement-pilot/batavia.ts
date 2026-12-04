@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'Gas heats most homes in Batavia, and many of them are old: by Census figures, 33.7% date to 1939 or earlier. Plenty of furnaces there sit in cellars, flued into a masonry chimney, with duct runs sized for an earlier furnace. Going high-efficiency means a plastic vent out a side wall and somewhere for condensate to drain, and a water heater left on the old flue by itself may need a liner. You get the price first, and a repair quote if that’s the honest answer.',
   emergencyParagraph:
-    'Batavia’s January low averages about 23F on National Weather Service normals. Most calls get a replacement that same day, weekends included, when the unit is on our shelf. Anyone smelling gas should go outdoors without using the switches and ring the gas company. A carbon monoxide alarm means nobody stays inside. Infants and elderly parents feel it soonest.',
+    'Batavia’s January low averages about 23F on National Weather Service normals, so a dead furnace can’t wait long, especially with infants or elderly parents at home, who feel the cold soonest. When the unit is on our shelf, most calls get a replacement that same day, weekends included. Anyone smelling gas should go outdoors without using the switches and ring the gas company, and a carbon monoxide alarm means nobody stays inside.',
   commonIntro:
     'With so many pre-war houses in the village, replacement calls in Batavia, more often than not, start like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Batavia, and When a Repair Will Do',
-        body: 'We size up the furnace, not the house. A pre-war house here might be on its fourth furnace, and if the current one is young and only its control board quit, we fix that and charge for the fix only. A cracked heat exchanger makes the furnace a carbon monoxide hazard; it stays shut down until it’s replaced. It’s also time for a new one when service calls keep stacking up, when the manufacturer no longer makes the parts, or when the second floor never feels warm. Swapping in fall beats a January breakdown. Both prices go to you.',
+        body: 'We size up the furnace, not the house. A pre-war house here might be on its fourth furnace, and if the current one is young and only its control board quit, we fix that and charge for the fix only. A cracked heat exchanger is a different story, because it makes the furnace a carbon monoxide hazard, and it stays shut down until it’s replaced. It’s also time for a new one when service calls keep stacking up, when the manufacturer no longer makes the parts, or when the second floor never feels warm. If replacement is on the horizon, swapping in fall beats a January breakdown. Either way, both prices go to you.',
       },
       {
         title: 'Choosing the Right New Furnace in Batavia',
@@ -42,7 +42,7 @@ export const batavia: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Furnace Installation',
     whyParagraph:
-      'Old cellar stairs and tight basements in Batavia are routine for our crews. Each technician is licensed, insured and has passed a background check and drug test, and weekend work carries no overtime.',
+      'Old cellar stairs and tight basements in Batavia are routine for our crews, and every technician carrying a furnace down them is licensed, insured and has passed a background check and drug test. Weekend work carries no overtime.',
     sharedFaqs: [
       {
         q: 'What decides the cost of a new furnace in Batavia?',
@@ -50,7 +50,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older furnace in Batavia?',
-        a: 'Sometimes. If it’s still fairly new and one part failed, yes. A cracked heat exchanger, constant breakdowns, parts that aren’t made anymore or cold rooms after repairs make replacement the better buy. We price each, and in a rental the landlord chooses.',
+        a: 'Sometimes. If it’s still fairly new and one part failed, repair is the right call. Replacement becomes the better buy with a cracked heat exchanger, constant breakdowns, parts that aren’t made anymore or rooms that stay cold after repairs. We price each option so the comparison is plain, and in a rental the landlord makes the choice.',
       },
       {
         q: 'How fast can you replace a furnace in Batavia?',

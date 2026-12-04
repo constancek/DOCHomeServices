@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'In Pendleton, patio lighting mostly serves rowhouse owners, landlords and condo boards, since about four in five homes here predate 1940 and most share a building with other units. Outdoor space runs small, usually a walled rear yard behind a rowhouse, a court beside a carriage house, or a roof deck on a newer building. Census numbers show roughly six in ten households rent. We look over the yard or deck, trace a route for the feed, and price it before any wall is opened.',
+    'In Pendleton, patio lighting mostly serves rowhouse owners, landlords and condo boards, since about four in five homes here predate 1940, most share a building with other units, and Census numbers show roughly six in ten households rent. Outdoor space runs small, usually a walled rear yard behind a rowhouse, a court beside a carriage house, or a roof deck on a newer building, so getting power out to it takes some planning. We look over the yard or deck, trace a route for the feed, and price it before any wall is opened.',
   commonIntro:
     'In Pendleton, walled rear yards behind rowhouses and newer roof decks show these four most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Pendleton',
-        body: 'In Pendleton, yards are small and walled in brick, so compact fixtures carry the load. A sconce at the back door plus café strings on a taut steel wire with strain relief can light an entire rear yard. Roof decks take lights under the railing and flush or low riser lights. A back door under a hood calls for a damp-rated lamp, and anything open to the sky needs wet. One grazing light on old brick does a lot with very little. When yard lamps go dark, reset the GFCI and look for a string with a cracked socket.',
+        body: 'In Pendleton, yards are small and walled in brick, so compact fixtures carry the load. A sconce at the back door plus café strings on a taut steel wire with strain relief can light an entire rear yard, and against that old brick, a single grazing light does a lot with very little. Roof decks take lights under the railing and flush or low riser lights. A back door under a hood calls for a damp-rated lamp, and anything open to the sky needs wet. When yard lamps go dark, reset the GFCI first, then look along the strings for one with a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Pendleton',
@@ -56,7 +56,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'How are yard and roof deck lights wired safely in Pendleton?',
-        a: 'Every outdoor run is GFCI-protected, so moisture leaking current shuts it down fast. NOAA logs about 100 freezing nights a year, so splices go in gasketed weatherproof boxes, lamps are labeled wet or damp for their spot, and strings hang on steel wire instead of their own cords.',
+        a: 'Every outdoor run is GFCI-protected, so moisture leaking current shuts it down fast. Weather is the other concern. NOAA logs about 100 freezing nights a year, so splices go in gasketed weatherproof boxes, lamps are labeled wet or damp for their spot, and strings hang on steel wire instead of their own cords.',
       },
     ],
   },

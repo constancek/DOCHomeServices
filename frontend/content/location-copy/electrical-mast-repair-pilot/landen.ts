@@ -37,11 +37,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Landen',
-        body: 'When a branch lands on the wires between the pole and your house, the pole stays put and your mast takes the hit. Repeated gusts do the same damage over years. The danger is the roof collar or the wire bracket working loose, because water then gets into the riser and the utility won’t re-energize until it’s sorted out. A homeowner’s insurer, not the utility, handles storm damage to your side. Once branches are down in Landen, stand in the drive and look up at where the wires land. The mast should be upright, the weatherhead snug and the meter box flush.',
+        body: 'When a branch lands on the wires between the pole and your house, the pole stays put and your mast takes the hit, and repeated gusts do the same damage over years. The danger is the roof collar or the wire bracket working loose, because water then gets into the riser and the utility won’t re-energize until it’s sorted out. Since that equipment is yours, a homeowner’s insurer, not the utility, handles storm damage to your side. So once branches are down in Landen, stand in the drive and look up at where the wires land. The mast should be upright, the weatherhead snug and the meter box flush.',
       },
       {
         title: 'The Utility’s Side and Yours in Landen',
-        body: 'Ownership splits at the point where the wires attach to your house. The line from the pole and the meter are the utility’s, and from the meter box up through the cable, riser and weatherhead to the pipe itself, it’s yours. The utility cuts power, we work, usually for a single day, the inspector checks it, and power comes back on. We file the permit at booking for that reason.',
+        body: 'Ownership splits at the point where the wires attach to your house. The line from the pole and the meter are the utility’s, and from the meter box up through the cable, riser and weatherhead to the pipe itself, it’s yours. Because the repair sits on your side but needs the utility’s help, the job runs in order: the utility cuts power, we work, usually for a single day, the inspector checks it, and power comes back on. We file the permit at booking so that sequence doesn’t stall.',
       },
     ],
     whyTitle: 'Why Homeowners and Townhome Owners in Landen Choose Us for Mast Repair',

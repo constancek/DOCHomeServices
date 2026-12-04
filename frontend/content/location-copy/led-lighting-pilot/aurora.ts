@@ -27,24 +27,24 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Aurora',
-        body: 'Older houses in Aurora were wired for filament lamps, which turned most of their power into warmth. An LED makes light the instant current crosses its semiconductor chip, so it stays cool, takes less from the meter and lasts for years, a big plus in a cellar or workshop where lights burn through long evenings. If one fixture quits, try a fresh lamp, then check its switch and the breaker. For a gloomy cellar or parlor, we study the space, choose fixtures and positions, map connections, install, judge the brightness and confirm code.',
+        body: 'Older houses in Aurora were wired for filament lamps, which turned most of their power into warmth. An LED makes light the instant current crosses its semiconductor chip, so it stays cool, takes less from the meter and lasts for years, a big plus in a cellar or workshop where lights burn through long evenings. For a gloomy cellar or parlor, we study the space, choose fixtures and positions, map connections, install, judge the brightness and confirm code. Once it’s in, if one fixture quits, try a fresh lamp, then check its switch and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Aurora',
-        body: 'A filament-era dimmer was built for a load far heavier than LEDs, so it drones or makes lamps flutter. Installing a dimmer rated for LED solves it, small work and no riddle. Pre-war doubles may also need a ceiling box, switch or tired cable brought up to present code before fixtures go up. Cellar lighting can earn a circuit of its own, and recessed housings or cabinet strips take new cable. We pull the permit where one is needed, and you approve any wiring cost before we start.',
+        body: 'A filament-era dimmer was built for a load far heavier than LEDs, so it drones or makes lamps flutter, and installing a dimmer rated for LED solves it, small work and no riddle. Older wiring can need more than that, because pre-war doubles may need a ceiling box, switch or tired cable brought up to present code before fixtures go up. Cellar lighting can earn a circuit of its own, and recessed housings or cabinet strips take new cable. We pull the permit where one is needed, and you approve any wiring cost before we start.',
       },
       {
         title: 'LED Color Temperature by Room in Aurora',
-        body: 'A cellar used as laundry or workshop can take crisp 4000K, the same as a garage bench. Upstairs, parlors and bedrooms want far warmer light, near what the old filament lamps gave. Kitchens land between, and lamps with high color rendering there keep a pie crust golden, not grey. Put the parlor on a dimmer and one set of fixtures covers reading and winding down.',
+        body: 'A cellar used as laundry or workshop can take crisp 4000K, the same as a garage bench. Upstairs, parlors and bedrooms want far warmer light, near what the old filament lamps gave. Kitchens land between the two, and lamps with high color rendering there keep a pie crust golden, not gray. Put the parlor on a dimmer and one set of fixtures covers both reading and winding down.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians test the dimmers, boxes and circuits in older river-town houses before quoting, fit controls rated for LED and run cellar, recessed and cabinet cable to code. The flat figure comes first.',
+      'Older river-town houses often hide dimmers and boxes that won’t suit LED, so licensed electricians test the dimmers, boxes and circuits before quoting. They fit controls rated for LED and run cellar, recessed and cabinet cable to code. The flat figure comes first.',
     sharedFaqs: [
       {
         q: 'How is the cost of LED lighting worked out in Aurora?',
-        a: 'Fixtures are inexpensive now, so a quote here is mostly labor and cable. Recessed housings, cabinet strips, a new cellar circuit and dimmers that must go are the usual parts. Fixture count, lighting style and how tricky the old ceilings prove set one flat figure, shown first. Qualifying homeowners can finance.',
+        a: 'Fixtures are inexpensive now, so a quote here is mostly labor and cable. The usual parts are recessed housings, cabinet strips, a new cellar circuit and replacing old dimmers that must go. How many fixtures you want, the lighting style and how tricky the old ceilings prove to be set one flat figure, which you see first, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do LED bulbs buzz in older houses in Aurora?',

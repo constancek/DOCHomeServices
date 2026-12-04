@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Along Dixie Highway in Fort Mitchell, one block can hold a prewar lateral and another laid in the seventies, so we never assume what pipe is down there. Census figures put roughly one home in six at 1939 or earlier and the median at 1971. Older lots more often carry clay or cast iron with root-opened joints, while later houses lean toward sags. About four in ten households rent, and tenants tell the landlord. Before any excavation, you watch the camera recording and approve a fixed written price.',
+    'Along Dixie Highway in Fort Mitchell, one block can hold a prewar lateral and another laid in the seventies, so we never assume what pipe is down there. Census figures put roughly one home in six at 1939 or earlier and the median at 1971. Older lots more often carry clay or cast iron with root-opened joints, while later houses lean toward sags. About four in ten households rent, so a tenant who spots trouble tells the landlord first. Before any excavation, you watch the camera recording and approve a fixed written price.',
   emergencyParagraph:
     'In Fort Mitchell, a ruptured lateral can send filthy water across the basement. Toddlers and anybody whose immune defenses are fragile should stay on the upper floors, and the whole household should leave toilets and taps alone until the pipe opens. Our plumbers reach most such calls on the day they come in, Saturdays and Sundays as well.',
   commonIntro:
@@ -33,11 +33,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Fort Mitchell',
-        body: 'A seventies lateral with one sunken pocket usually needs only that pocket corrected. A prewar clay run breaking at seam after seam, or cast iron that keeps caving, justifies a whole new lateral rather than a string of patches. Should the recording show the old bore is sound enough to steer a new pipe, we thread one through or coat the old one from inside, sparing the driveway. Badly offset pieces may still mean a hole. You sign a written figure first, we secure any permit code demands, and the lens goes back through when we wrap up.',
+        body: 'A seventies lateral with one sunken pocket usually needs only that pocket corrected. A prewar clay run breaking at seam after seam, or cast iron that keeps caving, justifies a whole new lateral rather than a string of patches. Should the recording show the old bore is sound enough to steer a new pipe, we thread one through or coat the old one from inside, sparing the driveway, though badly offset pieces may still mean a hole. Whichever method fits, you sign a written figure first, we secure any permit code demands, and the lens goes back through when we wrap up.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Fort Mitchell',
-        body: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, so a prewar house still on its first lateral has outrun both. Book a video inspection every couple of years on older pipe, before buying here and after any backup that returns. Scheduled cleanouts remove grease and soap film and keep an aging lateral serviceable.',
+        body: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, so a prewar house still on its first lateral has outrun both. On older pipe, book a video inspection every couple of years, and also before buying here and after any backup that returns. Between those, scheduled cleanouts remove grease and soap film and keep an aging lateral serviceable.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Sewer Repair',

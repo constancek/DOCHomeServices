@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Up on the plateau in Hyde Park, the typical emergency starts in a supply or drain line laid before the Second World War. About half the homes here date from 1939 or earlier, per the Census, and a third of the units are stacked in buildings of five or more, so a failure in one flat seldom stays there. Owners, landlords and the four in ten households who rent all ring us. Our plumber stems the water first, then names one firm price for the repair.',
   emergencyParagraph:
-    'Old plaster under a cracked supply line soaks up more of the room each hour the valve stays open, which is why we treat it as the most urgent call. Pipe on an outside wall gives way once nights fall below freezing. Most callers get a plumber before the day ends, Saturdays and Sundays too.',
+    'Old plaster under a cracked supply line soaks up more of the room each hour the valve stays open, which is why we treat it as the most urgent call, and pipe on an outside wall gives way once nights fall below freezing. Most callers get a plumber before the day ends, Saturdays and Sundays too.',
   commonIntro:
     'These are the four calls that come in most from the old houses and flats around Hyde Park Square:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Hyde Park',
-        body: 'Nearly every burst pipe we answer in Hyde Park sits in a house built before 1940. Galvanized steel from that era corrodes inside and lets go at a threaded fitting. Supply lines tucked into exterior walls are the other culprit, freezing solid in a long cold spell and splitting along their length. Loose water soaks through plaster and lath, finds ceiling light boxes and can leave mold behind in the wall cavity. We isolate the supply, open up enough to find the failed section, then mend it or swap in new pipe. We watch it hold with the water on and show you how to keep that wall warmer.',
+        body: 'Nearly every burst pipe we answer in Hyde Park sits in a house built before 1940, where galvanized steel from that era corrodes inside and lets go at a threaded fitting. Supply lines tucked into exterior walls are the other culprit, freezing solid in a long cold spell and splitting along their length. Either way, loose water soaks through plaster and lath, finds ceiling light boxes and can leave mold behind in the wall cavity. We isolate the supply, open up enough to find the failed section, then mend it or swap in new pipe. Once it’s back under pressure, we watch it hold and show you how to keep that wall warmer.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Hyde Park',
-        body: 'Second on the list here is a drain that has quit. Original cast iron in these houses furs up with scale and splits along its seams, so a stoppage can shove sewage back out of a tub or the lowest opening in the house. If several fixtures go at once, the main has plugged, and our plumber augers it clear, then scopes it with a camera should the clog return. A heater seeping from the bottom of the tank, or one that has gone stone cold, gets mended or replaced, frequently by evening. Getting the household safe comes first, and the lasting repair follows.',
+        body: 'Second on the list here is a drain that has quit. Original cast iron in these houses furs up with scale and splits along its seams, so a stoppage can shove sewage back out of a tub or the lowest opening in the house. If several fixtures go at once, the main has plugged, and our plumber augers it clear, then scopes it with a camera should the clog return. Water heaters in these houses make the list too: one seeping from the bottom of the tank, or one that has gone stone cold, gets mended or replaced, frequently by evening. In every case, getting the household safe comes first, and the lasting repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Hyde Park',
@@ -42,7 +42,7 @@ export const hydePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners, Landlords and Renters in Hyde Park Call Us for Emergency Plumbing',
     whyParagraph:
-      'Each plumber we send is licensed and background-checked. Somebody picks up seven days a week, most callers in Hyde Park see us that same day, and the price is fixed before any work, Saturdays and Sundays included.',
+      'Each plumber we send is licensed and background-checked, and somebody picks up the phone seven days a week. Most callers in Hyde Park see us that same day, and the price is fixed before any work, Saturdays and Sundays included.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency for a house or flat in Hyde Park?',

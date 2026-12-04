@@ -4,7 +4,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'Kennedy Heights sits up on a ridge, and its houses are older than most people guess, with Census figures putting the median at 1944 and close to half built in 1939 or earlier. On houses that age the service often enters through a roof mast, feeds original entrance cable and ends in a panel past its best, so a gust that yanks the drop rarely damages just one piece. Two-families and small rentals are common too. Nothing is touched until it’s photographed and you’ve agreed the price.',
   emergencyParagraph:
-    'Once a storm cuts the power in Kennedy Heights, the heat or cooling and the sump pump all quit, sometimes with rain still pouring. If a wire is down, 911 and Duke Energy Ohio get the first calls. By the next morning the books are full, yet most calls get one of ours there that day, weekends too.',
+    'Once a storm cuts the power in Kennedy Heights, the heat or cooling and the sump pump all quit, sometimes with rain still pouring. If a wire is down, call 911 and Duke Energy Ohio first. Our books fill up by the morning after a storm, yet most calls still get one of our electricians there that day, weekends too.',
   commonIntro:
     'Older single houses, two-families and small apartment buildings share the streets up here, and storms leave these marks on them:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Kennedy Heights',
-        body: 'Up on the ridge in Kennedy Heights, a wire brought down by a storm should be handled as live. Give it a wide circle, bring children and animals indoors, and leave the branch on it. That one belongs to 911 and the utility. Set a generator up in open air, away from doorways, and plug the fridge directly into it. Tied to the panel or a socket without a transfer switch, a generator energises the street’s wires and can kill whoever is repairing them. If the main breaker trips again, leave it down. And call us about the mast or meter while the branches are still on the lawn.',
+        body: 'Up on the ridge in Kennedy Heights, a wire brought down by a storm should be handled as live. Give it a wide circle, bring children and animals indoors, and leave the branch on it, because that one belongs to 911 and the utility. Set a generator up in open air, away from doorways, and plug the fridge directly into it. Tied to the panel or a socket without a transfer switch, a generator energizes the street’s wires and can kill whoever is repairing them. If the main breaker trips again, leave it down, and call us about the mast or meter while the branches are still on the lawn.',
       },
       {
         title: 'Surge Damage After a Storm in Kennedy Heights',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Kennedy Heights still dark when the neighbours have power?',
-        a: 'Your house is fed by poles, a line and a meter that the utility owns and restores. Past the meter, the weatherhead, riser, mast, meter box and panel are yours, and the box is the one few people expect. Anything on your side the storm damaged is left off until a repair passes inspection.',
+        a: 'The problem is probably on your side of the meter. Your house is fed by poles, a line and a meter that the utility owns and restores, but past the meter, the weatherhead, riser, mast, meter box and panel are yours, and the box is the one few people expect. Anything on your side the storm damaged is left off until a repair passes inspection, even after the street is back on.',
       },
       {
         q: 'What should I give my insurer after storm damage in Kennedy Heights?',

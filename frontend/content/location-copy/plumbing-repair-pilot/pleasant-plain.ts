@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain, laid out in Harlan Township as New Columbia, is a tiny village of old detached houses, and Census figures place three in four of them at 1939 or earlier. Indoor plumbing in houses that old arrived piece by piece, so the usual calls are a trickle from every tap, a tank that hisses between flushes, a tub spout dripping all night and a kitchen faucet nobody stocks parts for anymore. Two in three households own. We trace the fault and give one firm price to approve.',
+    'Pleasant Plain, laid out in Harlan Township as New Columbia, is a tiny village of old detached houses, and Census figures place three in four of them at 1939 or earlier. Two in three households own their home, so the person calling is usually the one deciding on the repair. Indoor plumbing in houses that old arrived piece by piece, so the usual calls are a trickle from every tap, a tank that hisses between flushes, a tub spout dripping all night and a kitchen faucet nobody stocks parts for anymore. We trace the fault and give one firm price to approve.',
   emergencyParagraph:
-    'If an upstairs toilet spills over or a supply tube splits, water seeps through old plaster into the room beneath and the stain widens hour after hour. Grandparents can slip on wet hardwood. Close the main shutoff. Lines inside outer walls can freeze in a bitter cold spell. Most of these get repaired that day, weekends included.',
+    'If an upstairs toilet spills over or a supply tube splits, water seeps through old plaster into the room beneath and the stain widens hour after hour, so close the main shutoff first. Wet hardwood is a slipping risk for grandparents, and in a bitter cold spell the lines inside outer walls can freeze too. Most of these get repaired that day, weekends included.',
   commonIntro:
     'Across Pleasant Plain, most houses date from before 1940, and these are the warnings we hear from them most often:',
   localFaqs: [
     {
       q: 'In my old house in Pleasant Plain, why does every faucet barely run?',
-      a: 'If it were one faucet, rinsing grit out of its aerator would likely help. Every tap running thin in a prewar house usually means rust has narrowed the line carrying water in. We check flow at a few fixtures, show you where it falls off and quote the repair up front.',
+      a: 'Every tap running thin in a prewar house usually means rust has narrowed the line carrying water in. If it were only one faucet, rinsing grit out of its aerator would likely help, but a drop at every tap points further back. We check flow at a few fixtures, show you where it falls off and quote the repair up front.',
     },
     {
       q: 'Can you replace a fixture too old for parts in Pleasant Plain?',
@@ -37,7 +37,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Pleasant Plain',
-        body: 'One faint tap usually just needs its aerator rinsed. Faint flow throughout a house this old points to the line bringing water in. A drain that keeps choking might be a trap issue or something farther along, and those repairs differ. We work out which, set pressure properly and offer checkup visits, so a fix holds from one season to the next.',
+        body: 'One faint tap usually just needs its aerator rinsed, but faint flow throughout a house this old points to the line bringing water in. A drain that keeps choking might be a trap issue or something farther along, and those repairs differ, so we work out which before fixing anything. We also set pressure properly and offer checkup visits, so a fix holds from one season to the next.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'How is the cost of plumbing repair worked out in Pleasant Plain?',
-        a: 'We diagnose first, then quote one flat figure based on your house and the labor. A new fill valve and a shower valve set behind old plaster cost different amounts. Nothing starts until you say yes, and the figure stays fixed if the work runs long.',
+        a: 'We diagnose first, then quote one flat figure based on your house and the labor involved, so a new fill valve and a shower valve set behind old plaster come out at different amounts. Nothing starts until you say yes, and the figure stays fixed if the work runs long.',
       },
       {
         q: 'Will you repair toilets in older homes in Pleasant Plain?',

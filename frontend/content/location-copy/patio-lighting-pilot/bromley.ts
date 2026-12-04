@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is a small river town of front porches and modest back lots, so lighting work here mostly means porches on older houses. Census figures date about half the homes before 1940, and almost every one stands alone on its lot, which is why so many porches keep their original ceiling box and lack any exterior outlet. The Ohio has pushed into yards here more than once, too. We look over the porch, pick a feed route that stays above low ground and settle the price before digging.',
+    'Bromley is a small river town of front porches and modest back lots, so lighting work here mostly means porches on older houses. Census figures date about half the homes before 1940, and almost every one stands alone on its lot, which is why so many porches keep their original ceiling box and lack any exterior outlet. The Ohio has pushed into yards here more than once, too, so when we look over the porch, we pick a feed route that stays above low ground and settle the price before digging.',
   commonIntro:
     'Near the Ohio River in Bromley, porch owners usually reach out about one of these four problems.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Bromley',
-        body: 'Porches with no outlet get a fresh circuit, threaded through the porch ceiling or a soffit, or tucked under a thin cut of turf toward the back lot, and you hear that cost first. Indoor control means a toggle inside the door. GFCI sits on each run, and splices stay in sealed weatherproof boxes, never taped. January lows around 23°F expose any careless joint.',
+        body: 'Porches with no outlet get a fresh circuit, threaded through the porch ceiling or a soffit, or tucked under a thin cut of turf toward the back lot, and you hear that cost first. If you want to control the lights from indoors, we add a toggle inside the door. Each run gets GFCI protection, and splices stay in sealed weatherproof boxes, never taped, because January lows around 23°F expose any careless joint.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How long does porch lighting work take in Bromley?',
-        a: 'Most patio installs are done in a single day. Feeding a fresh circuit outside is the only untidy part, maybe a small soffit opening or a strip of sod, and we raise it before starting. Mounting lamps onto an outdoor circuit you already have makes little noise.',
+        a: 'Most patio installs are done in a single day. Feeding a fresh circuit outside is the only untidy part, maybe a small soffit opening or a strip of sod, and we raise it before starting. If you already have an outdoor circuit, mounting lamps onto it makes little noise or mess.',
       },
       {
         q: 'How do you guard porch lights against water in Bromley?',

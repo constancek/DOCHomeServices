@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Ductless repairs in Lower Price Hill are mostly landlord calls in very old buildings. Census figures show 82.7% of homes here are rented and the median one dates to 1938, which means two-family houses and small walk-ups that were never meant to be air-conditioned. Owners added mini-splits room by room, so we often find copper lines snaking up a side wall and condensers hung beside a gangway. We pin down what broke, the owner signs off on a flat rate, and only then do we open anything.',
   emergencyParagraph:
-    'A walk-up’s top floor holds the heat, and the National Weather Service logs around 21 days each summer reaching 90F. Old tenants, babies and asthmatic kids struggle first up there. If the head drips into the apartment below or smells like it’s scorching, shut its breaker. We can usually reach the building within the day, on weekends too.',
+    'A walk-up’s top floor holds the heat, and the National Weather Service logs around 21 days each summer reaching 90F, so old tenants, babies and asthmatic kids up there struggle first when a head quits. If the head drips into the apartment below or smells like it’s scorching, shut its breaker. We can usually reach the building within the day, on weekends too.',
   commonIntro:
     'In Lower Price Hill, owners of two-family houses and small apartment buildings make most of these calls, since heads were added to rooms with no other way to cool. Four faults stand out.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A tenant can try a handful of things before the owner pays for a visit. New batteries go in the remote, and its mode belongs on cool, heat or dry, because fan only leaves the room as it was. The breaker and the outdoor shutoff should both read on. Under the head’s hinged front sit mesh filters that rinse clean in a sink and need drying before they go back. Trash blown against the outdoor coil chokes it. Once power returns from an outage, killing the breaker briefly can clear a stuck board. Ice on the copper, dripping or a code that won’t go away means book us.',
+        body: 'A tenant can try a handful of things before the owner pays for a visit. New batteries go in the remote, and its mode belongs on cool, heat or dry, because fan only leaves the room as it was. The breaker and the outdoor shutoff should both read on. Under the head’s hinged front sit mesh filters that rinse clean in a sink and need drying before they go back, and outside, any trash blown against the coil should be cleared, since it chokes the unit. If the power has just come back from an outage, killing the breaker briefly can clear a stuck board. Ice on the copper, dripping or a code that won’t go away is the point to book us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Lower Price Hill',

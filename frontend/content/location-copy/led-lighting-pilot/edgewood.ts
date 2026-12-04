@@ -31,11 +31,11 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Edgewood',
-        body: 'Slide dimmers installed in the 1970s were made for filament bulbs, so LED lamps on them often hum or shimmer, and replacing one with an LED-rated dimmer is a modest job. Cabinet lighting needs a fresh feed up to the cabinets, and every ceiling can takes its own connection. Aging switches and fixture leads are sometimes worth replacing while the walls are open, and a kitchen or garage gaining a lot of light may need a new circuit. If the job needs a permit, we pull it, and every splice meets current code. You approve the wiring price before anything is cut.',
+        body: 'Slide dimmers installed in the 1970s were made for filament bulbs, so LED lamps on them often hum or shimmer, and replacing one with an LED-rated dimmer is a modest job. Other upgrades take more wiring. Cabinet lighting needs a fresh feed up to the cabinets, every ceiling can takes its own connection, and a kitchen or garage gaining a lot of light may need a new circuit to carry it. While the walls are open, aging switches and fixture leads are sometimes worth replacing too. If the job needs a permit, we pull it, every splice meets current code, and you approve the wiring price before anything is cut.',
       },
       {
         title: 'LED Color Temperature by Room in Edgewood',
-        body: 'A family room or bedroom here feels best in a warm 2700K. Kitchens want light that is crisp and bright over the counters, with a high-CRI lamp so a pot of chili looks appetizing rather than grey. The garage and workbench can go cool, 4000K and above, a tone that would feel clinical in a living room. A dimmer is worth adding in the family room for movie nights.',
+        body: 'A family room or bedroom here feels best in a warm 2700K. Kitchens want light that is crisp and bright over the counters, with a high-CRI lamp so a pot of chili looks appetizing rather than gray. The garage and workbench can go cool, 4000K and above, a tone that would feel clinical in a living room but suits a bench full of tools. Back in the family room, a dimmer is worth adding so the same warm light can drop low for movie nights.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for LED Lighting',

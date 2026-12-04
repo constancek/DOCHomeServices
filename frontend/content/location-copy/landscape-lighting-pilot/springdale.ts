@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'In Springdale, most yard lighting wraps around a house from the 1960s or 1970s: a few lamps up the walk, light along the drive, and a soft wash over the foundation shrubs and the trees that have shot up since the house was new. Census figures put the median home at 1971. Plenty of homes here are apartments and rentals, so the work is mainly for house owners and for associations with shared lawns. We walk it with you, map out each fixture and fix the price first.',
+    'In Springdale, most yard lighting wraps around a house from the 1960s or 1970s, and Census figures put the median home at 1971. That usually means a few lamps up the walk, light along the drive, and a soft wash over the foundation shrubs and the trees that have shot up since the house was new. Plenty of homes here are apartments and rentals, so the work is mainly for house owners and for associations with shared lawns. Whoever looks after the yard, we walk it with you, map out each fixture and fix the price first.',
   commonIntro:
     'Around the 1960s and 1970s houses, and the shared lawns between buildings, the first call usually comes from one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Springdale',
-        body: 'Houses here mostly share one layout, a front walk, a drive, shrubs along the foundation and a back lawn with grown trees. Path lamps take the walk and the edge of the drive, spotlights or in-ground well lights take the trees, and a flood or wall fixture can light the brick front without glare. We install LED so the farthest lamp holds the same brightness as the nearest. The controls carry the load, a dusk sensor to start, a timer to stop, motion by the side gate, an app on your phone and separate zones you can dim.',
+        body: 'Houses here mostly share one layout: a front walk, a drive, shrubs along the foundation and a back lawn with grown trees. Each of those pieces gets its own kind of light. Path lamps take the walk and the edge of the drive, spotlights or in-ground well lights take the trees, and a flood or wall fixture can light the brick front without glare. We install LED so the farthest lamp holds the same brightness as the nearest, which keeps a long walk from fading out toward the street. The controls carry the rest of the load: a dusk sensor starts the system, a timer stops it, motion lights the side gate, an app puts it on your phone and separate zones let you dim each area.',
       },
       {
         title: 'Landscape Lighting Design in Springdale',
@@ -48,11 +48,11 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Do LED yard lights make sense for a 1970s house in Springdale?',
-        a: 'Yes. LED draws so little current that a long run stays bright to the end, unlike older halogen sets that faded yellow at the far lamps. You also stop pulling up shrubs to replace buried bulbs every couple of seasons.',
+        a: 'Yes. LED draws so little current that a long run stays bright to the end, unlike older halogen sets that faded yellow at the far lamps. The lamps also last, so you stop pulling up shrubs to replace buried bulbs every couple of seasons.',
       },
       {
         q: 'What happens to yard lights after high water in Springdale?',
-        a: 'The city keeps flood maps, and some parcels sit in flood hazard areas. If fixtures, joints or the transformer went under water, leave the system off until we test the connections and the outlet. Sealed joints and burial-rated cable are what make a system last here.',
+        a: 'If fixtures, joints or the transformer went under water, leave the system off until we test the connections and the outlet. The city keeps flood maps, and some parcels sit in flood hazard areas, so on those lots the install itself has to be built for wet ground, with sealed joints and burial-rated cable, which are what make a system last here.',
       },
     ],
   },

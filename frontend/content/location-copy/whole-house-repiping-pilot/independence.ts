@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const independence: LocationServiceCopy = {
   localParagraph:
-    'Across Independence, houses mostly went up recently enough that rusted steel is rare, so a whole-house repipe usually comes after drip after drip at failing fittings, sometimes on polybutylene. Census figures put the median house at 1999, with nearly half built in 2000 or later. Older galvanized shows up mainly in the small original core of town. Close to nine in ten dwellings are single detached, mostly owner-occupied. A plumber traces each run, explains the failure, and you sign a written number before work.',
+    'Across Independence, houses mostly went up recently enough that rusted steel is rare, so a whole-house repipe usually comes after drip after drip at failing fittings, sometimes on polybutylene. Census figures put the median house at 1999, with nearly half built in 2000 or later, and close to nine in ten dwellings are single detached, mostly owner-occupied. Older galvanized shows up mainly in the small original core of town. Whatever the pipe, a plumber traces each run and explains the failure, and you sign a written number before work.',
   commonIntro:
     'From the newer subdivisions to the original town center, owners in Independence usually start thinking about a repipe after one of these warnings.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Independence',
-        body: 'For most owners in Independence, the reward is simply that the drips stop. A house that keeps losing fittings, or springs a pinhole somewhere new each season, gets one joint mended per visit while the rest of the tired network waits its turn. Swapping every supply line for PEX or copper resets the whole place at once. Faucets far from the water heater gain steadier flow, and in the handful of older houses near the original town, clearer water follows once rusty steel leaves. In a city that keeps growing, updated plumbing also lifts resale value.',
+        body: 'For most owners in Independence, the reward is simply that the drips stop. A house that keeps losing fittings, or springs a pinhole somewhere new each season, gets one joint mended per visit while the rest of the tired network waits its turn. Swapping every supply line for PEX or copper resets the whole place at once instead. Faucets far from the water heater gain steadier flow, and in the handful of older houses near the original town, clearer water follows once rusty steel leaves. The new plumbing also counts when you sell, since in a city that keeps growing, updated pipe lifts resale value.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Independence',
-        body: 'An inspection settles it. We look at each accessible run, its fittings, the pipe material and flow at every fixture. When one section has failed and everything else holds up, a targeted repair gives better value, and we recommend exactly that. When drips keep multiplying, corrosion runs heavy or the house relies on polybutylene, replacing it all is wiser long term. Building an addition creates good timing because walls stand open anyway. A written estimate reaches you before anything begins, and the plan follows how your rooms are laid out.',
+        body: 'An inspection settles it. We look at each accessible run, its fittings, the pipe material and flow at every fixture. When one section has failed and everything else holds up, a targeted repair gives better value, and we recommend exactly that. When drips keep multiplying, corrosion runs heavy or the house relies on polybutylene, replacing it all is wiser long term, and building an addition creates good timing for it because the walls stand open anyway. A written estimate reaches you before anything begins, with a plan that follows how your rooms are laid out.',
       },
       {
         title: 'Living at Home During a Repipe in Independence',
@@ -52,7 +52,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'How do you price repiping a house in Independence?',
-        a: 'Square footage, how many sinks, tubs and appliances draw water, and PEX versus copper decide it. Following the walkthrough, you receive a written figure, and nothing begins until you accept. No phone quotes. Financing is available.',
+        a: 'Square footage, how many sinks, tubs and appliances draw water, and PEX versus copper decide it. Because those details need eyes on the house, we don’t give phone quotes; following the walkthrough, you receive a written figure, and nothing begins until you accept. Financing is available.',
       },
     ],
   },

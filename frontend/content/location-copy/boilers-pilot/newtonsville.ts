@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Boilers are not the main heat in Newtonsville. Census figures for the area put the typical home in the 1970s, and only 7.6% went up before 1940, so most houses run forced air or electric heat. Natural gas is rare out here, and 16.2% of homes burn fuel oil, which is where most of our boiler work comes in: older homes in and around the old village with oil-fired hot water heat. Ducted homes should see our furnace repair page. For radiators, we find the fault and price it first.',
+    'Boilers are not the main heat in Newtonsville. Census figures for the area put the typical home in the 1970s, and only 7.6% went up before 1940, so most houses run forced air or electric heat. Natural gas is rare out here, and 16.2% of homes burn fuel oil, which is where most of our boiler work comes in: older homes in and around the old village with oil-fired hot water heat. If your home is ducted, our furnace repair page fits it better, and if it has radiators, we find the fault and price it first.',
   emergencyParagraph:
-    'Newtonsville nights in January bottom out around 23F on NOAA normals for the CVG station, so a boiler that dies after bedtime can leave the house cold by breakfast. That is hardest on infants, elderly parents and anyone sick, and a long freeze can endanger radiator piping. Most no-heat calls get a technician the same day, Saturday and Sunday too.',
+    'January nights in Newtonsville bottom out around 23F on NOAA normals for the CVG station, so a boiler that dies after bedtime can leave the house cold by breakfast. That is hardest on infants, elderly parents and anyone sick, and a long freeze can also endanger radiator piping. Most no-heat calls get a technician the same day, Saturday and Sunday too.',
   commonIntro:
     'Boiler calls around Newtonsville are mostly older homes on oil or electric heat. The usual problems:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Newtonsville?',
-        body: 'The rating plate on the boiler matters more than the year the house was built, since it shows when the boiler went in. Pumps, zone valves, igniters, oil burner parts and expansion tanks are all repairs. Replacement becomes worth pricing when water seeps from the vessel or a heat exchanger, or when the same boiler needs work each winter, and we show you both prices. On oil, yearly service matters more than on gas. Plan about 60 to 90 minutes before heating season: pressure, the expansion tank, leaks, safety controls, burner, flue and venting, then bleeding the radiators.',
+        body: 'The rating plate on the boiler matters more than the year the house was built, since it shows when the boiler went in. Pumps, zone valves, igniters, oil burner parts and expansion tanks are all repairs. Replacement becomes worth pricing when water seeps from the vessel or a heat exchanger, or when the same boiler needs work each winter, and we show you both prices. Whichever way it goes, yearly service matters more on oil than on gas. Plan about 60 to 90 minutes before heating season for that visit, which covers pressure, the expansion tank, leaks, safety controls, burner, flue and venting, then bleeding the radiators.',
       },
     ],
     whyTitle: 'Why Newtonsville Homeowners Call Us',
     whyParagraph:
-      'Most homes around Newtonsville are owner-occupied single houses, many on oil or electric heat. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat-rate price before any work starts.',
+      'Most homes around Newtonsville are owner-occupied single houses, many on oil or electric heat, so a boiler visit here usually means working alongside the owner who lives with the system every winter. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat-rate price before any work starts.',
     sharedFaqs: [
       {
         q: 'What will a boiler repair cost me in Newtonsville?',

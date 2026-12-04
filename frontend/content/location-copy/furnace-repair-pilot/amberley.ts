@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Almost every Amberley furnace call is a gas furnace in a detached, owner-occupied house. Census figures show 85.9% of homes here heat with gas, and most were built between 1940 and 1979. That means the furnace has usually been replaced at least once and is working with ductwork and a flue that are decades older than it is. Restricted ducts can make a furnace overheat and shut itself off, and venting faults trip safety switches. We find which one it is and price the repair before starting.',
+    'Almost every furnace call in Amberley is a gas furnace in a detached, owner-occupied house. Census figures show 85.9% of homes here heat with gas, and most were built between 1940 and 1979. That means the furnace has usually been replaced at least once and is working with ductwork and a flue that are decades older than it is. Restricted ducts can make a furnace overheat and shut itself off, and venting faults trip safety switches. We find which one it is and price the repair before starting.',
   emergencyParagraph:
     'An Amberley house that loses its furnace in January is up against NOAA’s average low of roughly 23 degrees at CVG, and the rooms chill within hours. Babies, older parents and anyone getting over an illness feel it first, so don’t wait until morning. Gas or electric, we usually repair it the same day, weekends too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Amberley owners can rule out the small stuff in a few minutes. The thermostat should read heat, with batteries that aren’t dying. Most basements here have a light-style switch on the wall by the furnace; it has to be up, and the breaker can’t be tripped. A grey filter goes in the trash. The blower door needs to sit snug, or many furnaces refuse to start. Heat back after that, and there’s nothing for us to do. Short cycling, burners that won’t hold a flame, or a bang at ignition are worth a call. When a carbon monoxide alarm goes off, take everyone outdoors and phone from there.',
+        body: 'Amberley owners can rule out the small stuff in a few minutes before calling anyone. Start at the thermostat, which should read heat and have batteries that aren’t dying. Next, find the light-style switch most basements here have on the wall by the furnace: it has to be up, and the breaker feeding it can’t be tripped. While you’re down there, pull the filter, because a gray one goes in the trash, and press the blower door snug, since many furnaces refuse to start when it sits loose. Heat back after that, and there’s nothing for us to do. Short cycling, burners that won’t hold a flame or a bang at ignition are a different story, and those are worth a call. When a carbon monoxide alarm goes off, take everyone outdoors and phone from there.',
       },
       {
         title: 'Repair or Replace Your Furnace in Amberley?',
-        body: 'Look at the furnace, not the year the house was finished. Many 1950s Amberley homes have a gas furnace only a few seasons old, and a bad igniter, inducer motor or control board in one of those deserves a repair. A cracked heat exchanger changes the question from cost to safety, because carbon monoxide can get into the living space through it, so that unit should come out. We write up both numbers together and take care of any permit a new furnace requires. A gas bill climbing through an ordinary winter, or rooms that never hit the setpoint, can mean the furnace is wearing out.',
+        body: 'Look at the furnace, not the year the house was finished. Many 1950s Amberley homes have a gas furnace only a few seasons old, and a bad igniter, inducer motor or control board in one of those deserves a repair. A cracked heat exchanger changes the question from cost to safety, because carbon monoxide can get into the living space through it, so that unit should come out. Wear can show before anything breaks, too: a gas bill climbing through an ordinary winter, or rooms that never hit the setpoint, can mean the furnace is wearing out. We write up both numbers together and take care of any permit a new furnace requires.',
       },
     ],
     whyTitle: 'Why Amberley Homeowners Call Us',
@@ -42,7 +42,7 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Amberley?',
-        a: 'The failed part decides the bill, so testing happens before pricing. A flame sensor cleaning or a new igniter is a smaller Amberley job, and an inducer motor or control board needs more parts and labor. One flat number goes in front of you for approval, and evening or weekend visits are priced the same.',
+        a: 'The failed part decides the bill, so testing happens before pricing. A flame sensor cleaning or a new igniter is a smaller job in Amberley, while an inducer motor or control board needs more parts and labor. Whichever it turns out to be, one flat number goes in front of you for approval, and evening or weekend visits are priced the same.',
       },
       {
         q: 'Should I repair or replace my Amberley furnace?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'In Withamsville, exterior lighting work centers on the houses, since apartment owners and associations along Ohio Pike look after their own grounds. Census figures show two big building waves here, one in the 1940s and 1950s and another in the 1980s and 1990s. Older houses tend to have one stoop lamp beside a short driveway, the later ones builder lanterns at the doors and garage, and almost all have an unlit backyard. More than half of households rent. We survey, test the circuit and fix a price before trenching.',
+    'In Withamsville, exterior lighting work centers on the houses, since apartment owners and associations along Ohio Pike look after their own grounds. Census figures show two big building waves here, one in the 1940s and 1950s and another in the 1980s and 1990s. Older houses tend to have one stoop lamp beside a short driveway, the later ones builder lanterns at the doors and garage, and almost all have an unlit backyard. More than half of households rent, so the owner’s go-ahead often comes before the plan. Whoever books, we survey, test the circuit and fix a price before trenching.',
   commonIntro:
     'Whichever building wave a house belongs to, owners in this part of Union Township mention these problems most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Withamsville',
-        body: 'Western Clermont County sees rain, snow and around 100 freezing nights a year, per NOAA normals,, so every run uses outdoor-rated conductor, gel-filled connectors and GFCI protection, the garden loop goes underground, and a dedicated circuit gets added when new fixtures would overload an existing one. Clermont County Building Inspection handles electrical permits for unincorporated Union Township, and we pull one where the job calls for it. You hear the cost before we start.',
+        body: 'Western Clermont County sees rain, snow and around 100 freezing nights a year, per NOAA normals, so every run uses outdoor-rated conductor, gel-filled connectors and GFCI protection, and the garden loop goes underground. When new fixtures would overload an existing circuit, a dedicated one gets added. Clermont County Building Inspection handles electrical permits for unincorporated Union Township, and we pull one where the job calls for it. You hear the cost before we start.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'Should my yard in Withamsville have low-voltage or line-voltage lights?',
-        a: 'Yards usually get the low-voltage loop, with markers, trunk uplights, in-ground wells and step lights aimed at turf and planting. Operating cost stays low and digging nearby is safer. Household current stays on the walls for doors, the garage and security heads.',
+        a: 'Yards usually get the low-voltage loop, with markers, trunk uplights, in-ground wells and step lights aimed at turf and planting, because it keeps operating cost low and makes digging nearby safer. Household current stays on the walls for doors, the garage and security heads.',
       },
     ],
   },

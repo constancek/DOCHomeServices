@@ -31,11 +31,11 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in New Richmond',
-        body: 'For a renter, or a household whose only worry is a TV and a computer, two solid plug-in strips often do the job, and we’ll tell you that on the phone. In New Richmond, a panel unit starts earning its keep once the house holds central air or a heat pump, a furnace, appliances with touch screens and plenty of connected gear, and the strips stay on the most delicate pieces. Frequent breaker trips or flickering can point to a loose connection rather than surges, so we track that down before quoting. Strips wear out without warning, and one that absorbed a big hit may be doing nothing.',
+        body: 'For a renter, or a household whose only worry is a TV and a computer, two solid plug-in strips often do the job, and we’ll tell you that on the phone. In New Richmond, a panel unit starts earning its keep once the house holds central air or a heat pump, a furnace, appliances with touch screens and plenty of connected gear, and the strips stay on the most delicate pieces. Frequent breaker trips or flickering get tracked down before we quote anything, because a loose connection can cause both without a single surge. Whatever you end up with, strips wear out without warning, and one that absorbed a big hit may be doing nothing.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in New Richmond',
-        body: 'The device bolts in at the panel, where the service splits off into every branch circuit, so it needs an open space and short, neat leads. If the panel is jammed full or failing, that gets fixed first, up to a full replacement, and the decision is yours. Everything follows the electrical code and the manufacturer’s guidelines. In the village, permits go through Clermont County Building Inspection, and we schedule the inspection.',
+        body: 'The device bolts in at the panel, where the service splits off into every branch circuit, so it needs an open space and short, neat leads. If the panel is jammed full or failing, that gets fixed first, up to a full replacement, and the decision is yours. The install itself follows the electrical code and the manufacturer’s guidelines, and in the village, permits go through Clermont County Building Inspection, with our office scheduling the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Surge Protection',

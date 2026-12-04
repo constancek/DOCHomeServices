@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Crescent Springs',
-        body: 'Our technician runs a hose from the drain valve to a floor drain or laundry standpipe and empties the tank. Minerals that arrive with the water collect in a layer at the base, and the elements or burner lose heat into it, so the tank rumbles and hot water gives out sooner. The anode, a rod that rusts on purpose to spare the lining, is pulled and judged; worn ones get a price. We open the relief valve and confirm it reseats. Electric models get elements and thermostats metered, gas models the burner, pilot and vent. Pan, shutoff and connectors are inspected, and repairs wait for your okay.',
+        body: 'Our technician runs a hose from the drain valve to a floor drain or laundry standpipe and empties the tank. That clears out the minerals that arrive with the water and collect in a layer at the base, where the elements or burner lose heat into them, so the tank rumbles and hot water gives out sooner. Next the anode, a rod that rusts on purpose to spare the lining, is pulled and judged, and worn ones get a price. We open the relief valve and confirm it reseats, then meter the elements and thermostats on electric models or check the burner, pilot and vent on gas ones. Pan, shutoff and connectors are inspected last, and repairs wait for your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Crescent Springs',
-        body: 'Electric and gas storage tanks both get drained and an anode check; after that, electric means elements and thermostats, gas means burner and venting. Tankless water heaters are serviced differently: we isolate the unit, pump descaling solution through the heat exchanger and rinse the inlet screen. Tankless can save closet room some day, and that’s as far as we’ll push it.',
+        body: 'Electric and gas storage tanks both get drained and an anode check. After that the work splits by fuel: electric means elements and thermostats, gas means burner and venting. Tankless water heaters have no tank to drain, so they are serviced differently: we isolate the unit, pump descaling solution through the heat exchanger and rinse the inlet screen. If you’re weighing a switch, tankless can save closet room some day, and that’s as far as we’ll push it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Book Water Heater Maintenance With Us',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington went up after World War II: Census figures put only 11.4% of homes at 1939 or earlier, and 40.6% of households rent. The heater we service off Beechmont Avenue is usually in a 1950s or 1960s basement, ready for a flush, an anode pull and a relief valve test, plus a look at the flue and gas line. Apartment heaters sit in closets over pans, and the owner books those. The price is set first, and we’ll tell you if a tank isn’t worth it.',
+    'Mount Washington went up after World War II: Census figures put only 11.4% of homes at 1939 or earlier, and 40.6% of households rent. The heater we service off Beechmont Avenue is usually in a 1950s or 1960s basement, ready for a flush, an anode pull and a relief valve test, plus a look at the flue and gas line. Heaters in apartments are a different setup, sitting in closets over pans, and the building owner books those visits. Either way, the price is set first, and we’ll tell you if a tank isn’t worth it.',
   commonIntro:
     'Up on the hills of Mount Washington, these are the usual reasons a service gets booked:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Mount Washington',
-        body: 'Here’s the visit. First the tank gets drained and flushed, because minerals from the water pile up on its floor and the burner or elements waste their heat getting through them; that pile is the rumble. Second, the anode rod: it’s screwed into the top and corrodes so the tank shell can stay whole, and when it’s down to bare wire we quote another. Third, the relief valve, which we trip by hand while watching its discharge line. Gas heaters get the burner, pilot, vent and gas connection inspected, and electric ones get elements and thermostats tested. Apartment closet pans get checked. You okay any repair.',
+        body: 'Here’s the visit. First the tank gets drained and flushed, because minerals from the water pile up on its floor and the burner or elements waste their heat getting through them; that pile is the rumble. Second, the anode rod: it’s screwed into the top and corrodes so the tank shell can stay whole, and when it’s down to bare wire we quote another. Third, the relief valve, which we trip by hand while watching its discharge line. Gas heaters get the burner, pilot, vent and gas connection inspected, and electric ones get elements and thermostats tested. In apartment closets we also check the pan under the tank, and any repair we find waits for your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three Mount Washington situations make the visit worth paying for: a post-war basement tank never once flushed, a house you just bought with nothing in the file, and an owner with a building full of closet units. A heater that has started popping makes four. The visit is wasted on a shell that already weeps water; replacing it is the only fix. It’s also poor value on a heater giving rusty water or one close to the end of its run, and we’ll say keep that money for the new one. Draining a bucket now and then is fine for handy owners. Yearly is our advice.',
+        body: 'Three Mount Washington situations make the visit worth paying for: a post-war basement tank never once flushed, a house you just bought with nothing in the file, and an owner with a building full of closet units. A heater that has started popping makes four. The visit is wasted on a shell that already weeps water, because replacing it is the only fix, and it’s also poor value on a heater giving rusty water or one close to the end of its run, where we’ll say keep that money for the new one. Handy owners can drain a bucket now and then between visits, though yearly is our advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Washington',
@@ -40,7 +40,7 @@ export const mountWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Book Water Heater Maintenance With Us',
     whyParagraph:
-      'From 1950s basements off Beechmont to apartment closets with drain pans, we know how heaters are set up in Mount Washington. Licensed, insured, background-checked and drug-tested technicians, no overtime charges, and your approval on price first.',
+      'From 1950s basements off Beechmont to apartment closets with drain pans, we know how heaters are set up in Mount Washington. Our technicians are licensed, insured, background-checked and drug-tested, we charge no overtime, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Mount Washington?',

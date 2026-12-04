@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, outdoor lighting jobs come from two crowds, owners of detached houses who want the drive, front door and back deck lit, and the condo boards, townhouse owners and landlords behind a big share of the city’s housing. Census figures put the median home at 1972 and show about half of households renting. That means plenty of Boone County ranch streets with builder coach lights and a yard that goes black after supper. We look the lot over, test the circuit and give a flat price before digging.',
+    'In Florence, outdoor lighting jobs come from two crowds: owners of detached houses who want the drive, front door and back deck lit, and the condo boards, townhouse owners and landlords behind a big share of the city’s housing. Census figures put the median home at 1972 and show about half of households renting. That means plenty of ranch streets in Boone County with builder coach lights and a yard that goes black after supper. We look the lot over, test the circuit and give a flat price before digging.',
   commonIntro:
     'Each of these four problems turns up in its own way on older subdivision streets, townhouse rows and rental houses around Florence.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Florence',
-        body: 'Line-voltage covers what is fastened to the house, which on a street in Florence usually means the entry lantern, the coach lights flanking the garage and a motion flood watching the backyard. Low-voltage covers what sits in the yard, such as walk lights, step lights on the deck stairs and accent lights grazing the shrubs and brick, all fed by a 12-volt transformer. An indoor fitting mounted outside falls apart in a season or two, so we only use fixtures labeled for wet locations. LED keeps the power draw down and outlasts older bulbs by a long way.',
+        body: 'Line-voltage covers what is fastened to the house, which on a street in Florence usually means the entry lantern, the coach lights flanking the garage and a motion flood watching the backyard. Low-voltage covers what sits in the yard, such as walk lights, step lights on the deck stairs and accent lights grazing the shrubs and brick, all fed by a 12-volt transformer. An indoor fitting mounted outside falls apart in a season or two, so we only use fixtures labeled for wet locations, fitted with LED that keeps the power draw down and outlasts older bulbs by a long way.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Florence',

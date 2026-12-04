@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Ranch houses from the 1960s often left the bedrooms with a switched outlet and no overhead light, and that’s the gap we fill most along the Colerain Avenue side of Mount Airy. Census counts put the median build year at 1964, with 1,781 homes from 1960 to 1979. Boxes from that era are usually grounded and easier to reuse, but a light where none existed is new cable. About six in ten homes are rented. We size up the circuit and ceiling, then price it.',
+    'Ranch houses from the 1960s often left the bedrooms with a switched outlet and no overhead light, and that’s the gap we fill most along the Colerain Avenue side of Mount Airy. Census counts put the median build year at 1964, with 1,781 homes from 1960 to 1979. Boxes from that era are usually grounded and easier to reuse, but a light where none existed is new cable. About six in ten homes are rented, and whoever owns the place, we size up the circuit and ceiling first, then price it.',
   commonIntro:
     'Four requests make up most of our light fixture work around Mount Airy Forest.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'Who books a lighting change in a rented apartment off Colerain Avenue?',
-      a: 'The landlord or property manager, who has to sign off before any fixture changes. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order. Tenancy disputes aren’t something we referee. Tell management what’s wrong, and replace bulbs as you normally would.',
+      a: 'The landlord or property manager, who has to sign off before any fixture changes. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order, so tell management what’s wrong and let them book us. Replacing bulbs stays with you as normal, and tenancy disputes aren’t something we referee.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mount Airy',
-        body: 'Weight is the first question. A chandelier or other heavy fixture needs a box rated for that weight, and a fixture combining a light with a fan needs one listed for fan use. Most ceilings from the 1960s here are grounded, but the pre-war houses, about one in six, may not be, and that is fixed before some fixtures can go on. Adding a light where there was none involves pulling new cable, often a new switch, and in most places here a permit. We take care of the filing and the inspection visit.',
+        body: 'Weight is the first question we ask about any fixture. A chandelier or other heavy fixture needs a box rated for that weight, and a fixture combining a light with a fan needs one listed for fan use. Grounding comes next, and while most ceilings from the 1960s here are grounded, the pre-war houses, about one in six, may not be, and that is fixed before some fixtures can go on. Adding a light where there was none is a bigger job, since it involves pulling new cable, often a new switch, and in most places here a permit. We take care of the filing and the inspection visit so that paperwork stays off your plate.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Airy',
-        body: 'LED bulbs fit nearly every fixture sold now, giving clean light on a fraction of the electricity, staying cool and seldom needing a ladder. A 1960s living room in Mount Airy usually has a single center light, and adding a reading sconce or two makes it feel finished. A kitchen island wants pendants over the work surface, and a long hall with one fixture needs a second, not a stronger bulb.',
+        body: 'LED bulbs fit nearly every fixture sold now, giving clean light on a fraction of the electricity, staying cool and seldom needing a ladder. The bigger question in most rooms is where the light sits. A 1960s living room in Mount Airy usually has a single center light, and adding a reading sconce or two makes it feel finished. A kitchen island wants pendants over the work surface, and a long hall with one fixture needs a second fixture, not a stronger bulb, to light it end to end.',
       },
     ],
     whyTitle: 'Why Renters, Owners and Managers in Mount Airy Choose Us for Light Fixtures',

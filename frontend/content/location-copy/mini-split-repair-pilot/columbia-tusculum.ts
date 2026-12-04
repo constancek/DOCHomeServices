@@ -33,7 +33,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Columbia-Tusculum',
-        body: 'In a neighborhood this old, the system on the wall is nearly always decades younger than the house, so its nameplate is our guide. A weeping joint at the head, a tired blower, a failed thermistor or a drain line full of sludge gets repaired. A compressor that’s seized, refrigerant escaping from the coil, breakdowns that keep coming, or a part the maker has stopped producing is when a replacement price joins the repair price. Inside city limits, a replacement needs a mechanical permit from the Department of Buildings & Inspections, which we file. You weigh the two and decide.',
+        body: 'In a neighborhood this old, the system on the wall is nearly always decades younger than the house, so its nameplate is our guide. A weeping joint at the head, a tired blower, a failed thermistor or a drain line full of sludge gets repaired. A compressor that’s seized, refrigerant escaping from the coil, breakdowns that keep coming, or a part the maker has stopped producing is when a replacement price joins the repair price, and you weigh the two and decide. Inside city limits, a replacement needs a mechanical permit from the Department of Buildings & Inspections, which we file.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Mini-Split Repair',

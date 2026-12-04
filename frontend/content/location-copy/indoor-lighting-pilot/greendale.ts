@@ -27,15 +27,15 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Greendale',
-        body: 'Lighting the house as a whole beats patching one room and ignoring the rest. Kitchens in these postwar houses want brightness right where the chopping and the dishes happen. Living rooms look their best with two levels of light, a soft overall wash plus something aimed at the shelves, a painting or the reading chair. Bathrooms need clear light at the mirror, and bedrooms need fixtures that suit the way each one gets used. A finished basement deserves light spread from wall to wall. If a light quits, try a new bulb, the wall switch and the breaker before anything else, then we draft a room-by-room layout.',
+        body: 'Lighting the house as a whole beats patching one room and ignoring the rest. Kitchens in these postwar houses want brightness right where the chopping and the dishes happen. Living rooms look their best with two levels of light, a soft overall wash plus something aimed at the shelves, a painting or the reading chair. Bathrooms need clear light at the mirror, and bedrooms need fixtures that suit the way each one gets used. A finished basement deserves light spread from wall to wall. If a single light quits, try a new bulb, the wall switch and the breaker before anything else; for the house as a whole, we draft a room-by-room layout.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Greendale',
-        body: 'Ceiling boxes hung in the years after the war sometimes went up with only two insulated wires and no bare copper, and some metal fixtures shouldn’t be mounted that way. The matching switch boxes rarely got a white wire, which is why plenty of smart switches sit dark in them. Each has a repair. Knowing which you have before a fixture is ordered saves a return. We see how the room is used, plan the runs, install and test each light. Another circuit, if a room needs one, is described and priced up front, and all of it follows the code now in force. We handle the permit.',
+        body: 'Ceiling boxes hung in the years after the war sometimes went up with only two insulated wires and no bare copper, and some metal fixtures shouldn’t be mounted that way. The matching switch boxes rarely got a white wire, which is why plenty of smart switches sit dark in them. Each of those has a repair, and knowing which one your house has before a fixture is ordered saves a return. With that settled, we see how the room is used, plan the runs, install and test each light. Another circuit, if a room needs one, is described and priced up front, and all of it follows the code now in force. We handle the permit.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Greendale',
-        body: 'Plenty of original fixtures in these houses still burn incandescent bulbs. Swap in LED fixtures and a room pulls less electricity, with lamps that outlast the old ones by a wide margin. The payoff is biggest in the family room that’s on every evening and in a basement den or shop. That means fewer trips up the stepladder in the rooms the house leans on. We choose each fixture for its room.',
+        body: 'Plenty of original fixtures in these houses still burn incandescent bulbs. Swap in LED fixtures and a room pulls less electricity, with lamps that outlast the old ones by a wide margin. The payoff is biggest in the family room that’s on every evening and in a basement den or shop, the rooms the house leans on, where it means fewer trips up the stepladder. Whichever rooms you start with, we choose each fixture for its room.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Indoor Lighting',

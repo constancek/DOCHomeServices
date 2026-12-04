@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Waiting on the inspector, not the repair, is the slow part of most disconnections in Corryville. Duke Energy Ohio only sets the meter again once a licensed electrician has fixed the owner’s equipment and the work is signed off, so we ask for the inspection the day we are hired. By Census figures 1,824 of 1,968 occupied homes here are rented, in a mix of old houses, about a third prewar, and large newer buildings. Owners get the diagnosis, then a written price.',
   emergencyParagraph:
-    'When the service fails at a building in Corryville, tenants lose heat or air conditioning and the basement sump pump stops, which gets costly. Keep everyone back from a meter box hanging off the wall. A line on the ground is a 911 call first, the utility second. An electrician reaches most of these the same day, weekends included.',
+    'When the service fails at a building in Corryville, tenants lose heat or air conditioning and the basement sump pump stops, which gets costly. While you wait, keep everyone back from a meter box hanging off the wall, and if a line is on the ground, call 911 first and the utility second. An electrician reaches most of these the same day, weekends included.',
   commonIntro:
     'In Corryville, owners of older houses and newer apartment blocks run into these causes most.',
   localFaqs: [
@@ -37,11 +37,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Corryville',
-        body: 'When the utility tags a service in Corryville, it has judged the equipment unsafe to energise, often a failing panel, missing grounding, bare conductors or a socket marked by heat. Patching the obvious damage does nothing to the tag. It comes off after a licensed electrician fixes the cause and an inspector passes the repair. Hold on to the notice, since the reason printed on it shortens our search. The meter is the utility’s, while the box holding it, the mast and the panel are the owner’s. Nobody should open a locked meter, which is against the law in Ohio and puts current back into a faulted service.',
+        body: 'When the utility tags a service in Corryville, it has judged the equipment unsafe to energize, often a failing panel, missing grounding, bare conductors or a socket marked by heat. Patching the obvious damage does nothing to the tag, which comes off only after a licensed electrician fixes the cause and an inspector passes the repair. Hold on to the notice, since the reason printed on it shortens our search. Knowing who owns what helps too: the meter is the utility’s, while the box holding it, the mast and the panel are the owner’s. Nobody should open a locked meter, which is against the law in Ohio and puts current back into a faulted service.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Corryville',
-        body: 'Turnover is high in a neighborhood this heavily rented, and a unit or house in Corryville that sat dark between leases gets a careful check before power returns, especially an old one on its original panel. A short inspection may do it, or it may become a panel replacement, and we say which after looking. Owners see two prices, since refitting old equipment costs about the same labour and permit as a properly sized upgrade.',
+        body: 'Turnover is high in a neighborhood this heavily rented, and a unit or house in Corryville that sat dark between leases gets a careful check before power returns, especially an old one on its original panel. A short inspection may do it, or it may become a panel replacement, and we say which after looking. Owners see two prices, since refitting old equipment costs about the same labor and permit as a properly sized upgrade.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Corryville Choose Us for Disconnection Repair',
@@ -54,11 +54,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'How long are tenants without power in Corryville?',
-        a: 'The repair itself is often a single day of work. The inspector’s schedule decides the rest. Because the permit and the inspection request go in the moment the owner books, the building spends as little time dark as the process allows.',
+        a: 'The repair itself is often a single day of work, and the inspector’s schedule decides the rest, since the power stays off until that inspection is done. Because the permit and the inspection request go in the moment the owner books, the building spends as little time dark as the process allows.',
       },
       {
         q: 'Can a tenant or owner switch the power back on in Corryville?',
-        a: 'No. Opening the utility’s locked meter breaks Ohio law, and the service was cut because something on it was found unsafe. Putting power back without a repair and inspection feeds that problem directly. The utility reconnects after the work passes.',
+        a: 'No. Opening the utility’s locked meter breaks Ohio law, and it also ignores why the lock is there: the service was cut because something on it was found unsafe. Putting power back without a repair and inspection feeds that problem directly. Once the work passes inspection, the utility reconnects.',
       },
     ],
   },

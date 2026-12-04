@@ -27,7 +27,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Spring Grove Village',
-        body: 'Old ceiling fixtures fire light upward, so the middle of the room glows and the edges stay dim, which is why so many front rooms here lean on lamps. If one light has failed, check the bulb, the switch, the breaker, and whether an older dimmer is LED compatible. A new plan starts from habits, the chair you read in, the counter you chop at, the path to the stairs. Leave too much room between cans and dim valleys appear, and set them shoulder to shoulder and the room loses all depth. We then propose a count, pick housings for each bay, wire, install and test.',
+        body: 'Old ceiling fixtures fire light upward, so the middle of the room glows and the edges stay dim, which is why so many front rooms here lean on lamps. If one of those lights has simply failed, check the bulb, the switch, the breaker, and whether an older dimmer is LED compatible. A new recessed plan starts from habits instead: the chair you read in, the counter you chop at, the path to the stairs. Spacing matters as much as placement, because too much room between cans leaves dim valleys, while setting them shoulder to shoulder strips the room of depth. With the layout settled, we propose a count, pick housings for each bay, wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Spring Grove Village',
@@ -35,16 +35,16 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Spring Grove Village',
-        body: 'Under an older house, a finished basement gains headroom and a tidy look with LED downlights tucked into the ceiling. Kitchen cans sit over the counter edge, and the bathroom gets a trim sealed for steam. A tall front hall gets even light without a chain-hung globe to dust. LEDs need far less power than old incandescents and keep shining for years, so the stepladder rarely comes out.',
+        body: 'Under an older house, a finished basement gains headroom and a tidy look with LED downlights tucked into the ceiling, and the same fixtures solve problems upstairs. Kitchen cans sit over the counter edge where you work, the bathroom gets a trim sealed for steam, and a tall front hall gets even light without a chain-hung globe to dust. Because LEDs need far less power than old incandescents and keep shining for years, the stepladder rarely comes out.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Recessed Lighting',
     whyParagraph:
-      'Plaster over lath on Winton Road and Derby Avenue is familiar ground, so our licensed electricians open a small test hole and read the circuit before cutting. Spacing, code wiring and the flat price all get settled first.',
+      'Plaster over lath on Winton Road and Derby Avenue is familiar ground, so before cutting, our licensed electricians open a small test hole and read the circuit to learn what the ceiling holds. Spacing, code wiring and the flat price all get settled with you first.',
     sharedFaqs: [
       {
         q: 'How do you price recessed lights for an older house in Spring Grove Village?',
-        a: 'Once the layout is sketched, we give one flat figure. It climbs with more fixtures, harder-to-reach joists and longer wire runs, and plaster asks for slower cutting than drywall would. A ceiling already opened during a remodel pulls it down. Financing is offered to qualifying homeowners.',
+        a: 'Once the layout is sketched, we give one flat figure. It climbs with more fixtures, harder-to-reach joists and longer wire runs, and plaster asks for slower cutting than drywall would, while a ceiling already opened during a remodel pulls it down. Qualifying homeowners can finance whatever the figure lands at.',
       },
       {
         q: 'Can a recessed light go in a damp basement laundry or bathroom?',

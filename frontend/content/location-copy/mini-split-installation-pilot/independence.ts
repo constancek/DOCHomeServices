@@ -27,7 +27,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Independence, and Where It Doesn’t',
-        body: 'Picture the rooms the builder didn’t plan for. In Independence that usually means the space above the garage, a basement finished later, an added sunroom, or an office one person keeps cooler. Those are good mini-split jobs. A weak room in a house with a healthy system is a different story, because a closed damper, a dusty filter or a disconnected run often explains it, and we test for that first. A spare room that sees guests twice a summer can make do with a window unit. And a central AC on its last legs may be better handled through AC Installation & Replacement. We quote each route.',
+        body: 'Picture the rooms the builder didn’t plan for. In Independence that usually means the space above the garage, a basement finished later, an added sunroom, or an office one person likes to keep cooler, and those make good mini-split jobs because each room can run on its own head and thermostat. A single weak room in a house with a healthy system is a different story. A closed damper, a dusty filter or a disconnected run often explains it, so we test for that first before suggesting new equipment. A spare room that sees guests twice a summer can make do with a window unit, and a central AC on its last legs may be better handled through AC Installation & Replacement. Whichever route fits the room, we quote it.',
       },
       {
         title: 'Choosing the Right Mini-Split in Independence',
@@ -40,11 +40,11 @@ export const independence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Newer houses across Kenton County get ductless heads from us without any disruption to the central system. Each technician is licensed, insured and drug-tested, and the family behind the business has backed its work since 1993.',
+      'Adding ductless heads to newer houses across Kenton County is routine for us, and we do it without any disruption to the central system already in place. Each technician is licensed, insured and drug-tested, and the family behind the business has backed that work since 1993.',
     sharedFaqs: [
       {
         q: 'How is a mini-split priced in Independence?',
-        a: 'It’s a flat rate you approve before we begin. Head count and zones matter most, then how far the line set has to travel, whether the panel needs a new circuit or more, and whether the outdoor unit sits on a pad or hangs on a bracket. Financing is available.',
+        a: 'It’s a flat rate you approve before we begin. Head count and zones matter most, then how far the line set has to travel, whether the panel needs a new circuit or more, and whether the outdoor unit sits on a pad or hangs on a bracket. If the total is more than you want to pay at once, financing is available.',
       },
       {
         q: 'How long will a mini-split install take in Independence?',

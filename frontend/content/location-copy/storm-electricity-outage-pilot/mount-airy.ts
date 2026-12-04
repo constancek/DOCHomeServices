@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'After a hard blow, a house in Mount Airy that stays dark on a lit street nearly always has a break somewhere the owner is answerable for. Most housing here dates from the 1950s through the 1970s, Census figures show, and well over half of households rent. Ranch houses take limbs on the overhead wires; apartment buildings lose meter banks and riser pipes. We photograph the damage, explain what it means, and fix a price before anyone picks up a tool.',
+    'After a hard blow, a house in Mount Airy that stays dark on a lit street nearly always has a break somewhere the owner is answerable for. Most housing here dates from the 1950s through the 1970s, Census figures show, and well over half of households rent, so the damage tends to show up in two ways: ranch houses take limbs on the overhead wires, and apartment buildings lose meter banks and riser pipes. In either case we photograph the damage, explain what it means, and fix a price before anyone picks up a tool.',
   emergencyParagraph:
-    'With the power gone, a house on Colerain or a flat off Kirby has no heat or cooling, and a sump can overflow while rain keeps falling. Report any downed wire to 911 and Duke Energy Ohio. Calls stack up the next morning, but on most of them an electrician arrives the same day, Saturday or Sunday included.',
+    'With the power gone, a house on Colerain or a flat off Kirby has no heat or cooling, and a sump can overflow while rain keeps falling. If a wire came down with the power, report it to 911 and Duke Energy Ohio before anything else. Calls stack up the next morning, but on most of them an electrician arrives the same day, Saturday or Sunday included.',
   commonIntro:
     'Between the mid-century ranches and the larger apartment buildings, these are the storm repairs we are asked for most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Mount Airy',
-        body: 'Any wire down in a yard, a parking lot or across a sidewalk should be handled as though it’s carrying power, which means staying well back and keeping kids and pets inside. Leave fallen branches resting on it for the utility; they and 911 are the first calls. If you use a portable generator, set it outdoors and well away from openings, with cords running directly to what you need. A generator tied into an outlet or the panel with no transfer switch can energise the line and kill the person repairing it. Stop flipping a main breaker that keeps tripping. Call us about the meter before tackling the yard.',
+        body: 'Any wire down in a yard, a parking lot or across a sidewalk should be handled as though it’s carrying power, which means staying well back and keeping kids and pets inside. Leave fallen branches resting on it for the utility; they and 911 are the first calls. If you use a portable generator, set it outdoors and well away from openings, with cords running directly to what you need, because a generator tied into an outlet or the panel with no transfer switch can energize the line and kill the person repairing it. Stop flipping a main breaker that keeps tripping. Once the line is in the utility’s hands, call us about the meter before tackling the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Mount Airy',
@@ -50,7 +50,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'What will an insurance adjuster ask for after storm damage in Mount Airy?',
-        a: 'Expect a request for photos showing the damage as the storm left it, and an itemised invoice. We supply both as part of the job. Storm damage on the owner’s side falls under your own insurance, not the utility, and the adjuster decides the payout. Financing is offered to qualifying homeowners.',
+        a: 'Expect a request for photos showing the damage as the storm left it, and an itemized invoice, and we supply both as part of the job. Storm damage on the owner’s side falls under your own insurance, not the utility, and the adjuster decides the payout. If the payout or its timing leaves a gap, financing is offered to qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician get to Mount Airy after a storm?',

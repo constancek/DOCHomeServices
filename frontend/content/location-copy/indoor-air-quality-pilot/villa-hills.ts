@@ -31,7 +31,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Filtration and humidity control pay off in a house with allergy or asthma sufferers, a basement that smells musty, a dog or cat on the furniture, or dust that’s back on the shelves soon after you wipe them. Winter dryness that cracks lips and makes every doorknob shock is another good reason. Skip the equipment if the filter is simply clogged, because a new one may settle it, or if only one room feels stuffy, where a portable purifier is cheaper. Water coming in needs stopping before any dehumidifier. Running the bath fan, clearing the returns and changing a dirty filter are all yours to do.',
+        body: 'Filtration and humidity control pay off in a house with allergy or asthma sufferers, a basement that smells musty, a dog or cat on the furniture, or dust that’s back on the shelves soon after you wipe them. Winter dryness that cracks lips and makes every doorknob shock is another good reason. Skip the equipment if the filter is simply clogged, because a new one may settle it, or if only one room feels stuffy, where a portable purifier is cheaper. Water coming in needs stopping before any dehumidifier goes in, since the machine would only be chasing the leak. Running the bath fan, clearing the returns and changing a dirty filter are all yours to do.',
       },
       {
         title: 'Humidity and Filtration for Homes in Villa Hills',
@@ -40,7 +40,7 @@ export const villaHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Many houses in Villa Hills still run on their original ducts, and we plan the work around that. We test first, price each fix flat, and every technician is licensed, insured, background-checked and drug-tested.',
+      'Many houses in Villa Hills still run on their original ducts, and we plan the work around that, starting with a test before we recommend anything. Each fix gets a flat price, and every technician is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What does an air quality fix cost in Villa Hills?',

@@ -31,11 +31,11 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Silverton',
-        body: 'Cold ladders are what make holiday work risky, and slim lots leave little room to set one well. After ice forms on the shingles, roof work stops being safe, so we nudge residents toward an early autumn booking, especially since the calendar fills from November. Jobs run from a site consultation and written quote to a design you approve and then installation, every climb handled by our installers. Fasteners are seated firmly enough to stay put through sleet and storms. Most homes are a single day.',
+        body: 'Cold ladders are what make holiday work risky, and in Silverton, slim lots leave little room to set one well. After ice forms on the shingles, roof work stops being safe, so we nudge residents toward an early autumn booking, especially since the calendar fills from November. Each job runs from a site consultation and written quote to a design you approve and then installation, with every climb handled by our installers. Fasteners are seated firmly enough to stay put through sleet and storms, and most homes are finished in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Silverton',
-        body: 'NOAA normals log about 100 nights a year at or below freezing near Cincinnati, so our plugs and splices carry cold ratings and each outside cord feeds from a GFCI-guarded receptacle. Draw is split over several breakers, keeping that stoop outlet steady. If a plug runs warm or a socket has cracked, disconnect that strand. Mid-season service is included, and removal is reserved during booking.',
+        body: 'NOAA normals log about 100 nights a year at or below freezing near Cincinnati, so our plugs and splices carry cold ratings and each outside cord feeds from a GFCI-guarded receptacle. We also split the draw over several breakers, which keeps that stoop outlet steady instead of loading it with the whole display. If a plug runs warm or a socket has cracked during the season, disconnect that strand, and since mid-season service is included, we come back to sort it out. Removal is reserved at the time you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Holiday Lighting',
@@ -44,11 +44,11 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What do holiday lights cost to install on a house in Silverton?',
-        a: 'Home or building size, design complexity and materials shape it. A compact eave plus a lit front path costs less than a small apartment building lit across its whole front. We quote on site, and you approve a flat figure before work begins.',
+        a: 'Home or building size, design complexity and materials shape it. A compact eave plus a lit front path, for example, costs less than a small apartment building lit across its whole front. Because every house differs, we quote on site, and you approve a flat figure before work begins.',
       },
       {
         q: 'How early should residents book holiday light installation in Silverton?',
-        a: 'Book as soon as you can, because the calendar fills from November and icy shingles end safe roof work. Most homes are a single day after our crew shows up. Removal is reserved during that same call, settling January ahead of time.',
+        a: 'Book as soon as you can, because the calendar fills from November and icy shingles end safe roof work. Once our crew shows up, most homes are done in a single day, and removal is reserved during that same call so January is settled ahead of time.',
       },
       {
         q: 'In Silverton, what does hiring holiday light installers spare me?',

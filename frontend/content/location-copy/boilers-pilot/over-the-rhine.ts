@@ -29,7 +29,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a building with one boiler, tenants report the problem and the owner or manager does the checks. Bleed any radiator cold at the top. A hot water boiler that reads low after bleeding may just need filling. Make sure the thermostat is calling and the boiler switch is on. If the building warms up, we aren’t needed. We are needed when pressure keeps dropping, water shows at the boiler or a valve, it bangs, a code locks it out or one zone stays cold. On any gas smell, everyone leaves, nobody touches a switch, and someone calls the gas company from outside.',
+        body: 'In a building with one boiler, tenants report the problem and the owner or manager does the checks. Any radiator cold at the top gets bled first, and a hot water boiler that still reads low afterward may just need filling. Then confirm the thermostat is calling and the boiler switch is on. If the building warms up, we aren’t needed. Our part starts when pressure keeps dropping, water shows at the boiler or a valve, it bangs, a code locks it out or one zone stays cold. On any gas smell, everyone leaves, nobody touches a switch, and someone calls the gas company from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Over-the-Rhine?',

@@ -27,15 +27,15 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Bridgetown',
-        body: 'A fixture in an unheated garage has to start cold. NOAA normals put the January low at CVG near 23°F, and some LED fixtures flicker or refuse to light below their rated temperature, so ours are cold-rated. Shop-style LEDs belong above the bench, ceiling-mounted units or LED panels over the car, and utility lights along the shelves. Each one gives strong light for less electricity than the old lamp and keeps going for a long time. The process runs from how you use the garage to its layout and wiring, then mounting, testing and a final check against electrical safety standards.',
+        body: 'A fixture in an unheated garage has to start cold. NOAA normals put the January low at CVG near 23°F, and some LED fixtures flicker or refuse to light below their rated temperature, so ours are cold-rated. Placement follows the work each spot does: shop-style LEDs belong above the bench, ceiling-mounted units or LED panels over the car, and utility lights along the shelves. Each one gives strong light for less electricity than the old lamp and keeps going for a long time. We start from how you use the garage, work out the layout and wiring, then mount, test and finish with a check against electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Bridgetown',
-        body: 'Screwing a stronger bulb into that same socket still leaves your shadow across the bench. Several fixtures spread over the ceiling clear it, because light then reaches the work from more than one direction. Postwar garages in Bridgetown tend to be compact, so each fixture has to earn its spot, with one over the car, one above the bench and one reaching the shelving on the side wall. The step up into the house deserves light too, since that’s where people stumble with grocery bags. The work usually fits inside a few hours.',
+        body: 'Screwing a stronger bulb into that same socket still leaves your shadow across the bench. Several fixtures spread over the ceiling clear it, because light then reaches the work from more than one direction. Postwar garages in Bridgetown tend to be compact, so each fixture has to earn its spot, with one over the car, one above the bench and one reaching the shelving on the side wall. The step up into the house deserves light too, since that’s where people stumble with grocery bags. Even with all of those, the work usually fits inside a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Bridgetown',
-        body: 'Weather-rated lights over the overhead door and motion-activated fixtures along the walk help you see the driveway when you get home late. A garage feeding a chest freezer, the opener and power tools from one circuit can be overloaded, and we add a new circuit when that’s the case, with the cost explained first. In unincorporated Green Township, electrical permits go through Inspection Bureau, Inc. (IBI), and we file one whenever it’s required.',
+        body: 'Weather-rated lights over the overhead door and motion-activated fixtures along the walk help you see the driveway when you get home late. Inside, a garage feeding a chest freezer, the opener and power tools from one circuit can be overloaded, and we add a new circuit when that’s the case, with the cost explained first. Work like that may need a permit, and in unincorporated Green Township, electrical permits go through Inspection Bureau, Inc. (IBI), so we file one whenever it’s required.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const bridgetown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does new garage lighting cost in Bridgetown?',
-        a: 'Fixture count, layout, wiring and any new circuit decide it. A flat rate comes before any work, financing is open to qualifying homeowners, and outlets added on the same visit cost less than bringing us back later.',
+        a: 'Fixture count, layout, wiring and any new circuit decide it. You get a flat rate before any work, and financing is open to qualifying homeowners. If you want outlets as well, adding them on the same visit costs less than bringing us back later, since we are already working on the garage wiring.',
       },
       {
         q: 'How long will an electrician be at my house for garage lights?',

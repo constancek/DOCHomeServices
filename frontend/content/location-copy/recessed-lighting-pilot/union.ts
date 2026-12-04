@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union had 233 residents in 1970 and 7,416 by the 2020 Census, so most ceilings we open here belong to houses put up since 2000. That helps. Trusses and loose-fill up top, drywall below, and a lower level often still bare give recessed cans an easy path. The usual request off Mount Zion Road or Hathaway Road is a builder-grade kitchen or a basement turning into a rec room. Before any drywall saw comes out, we pencil each light’s spot and you sign off on one price.',
+    'Union had 233 residents in 1970 and 7,416 by the 2020 Census, so most ceilings we open here belong to houses put up since 2000, and that works in your favor. Trusses and loose-fill up top, drywall below, and a lower level often still bare give recessed cans an easy path. The usual request off Mount Zion Road or Hathaway Road is a builder-grade kitchen or a basement turning into a rec room. Before any drywall saw comes out, we pencil each light’s spot and you sign off on one price.',
   commonIntro:
     'Owners on Union’s newer streets bring us these four rooms more than any others.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Union',
-        body: 'Where loose-fill blankets the attic floor in Union, every can beneath it carries an IC label so insulation can rest against it. A bonus room perched over the garage has a fire-rated ceiling below it, and we keep that barrier whole with rated covers or a different layout. Fresh cans often earn their own home run from the panel; at minimum we total what the existing circuit already feeds. Old cable stays untouched where we work. Open joists downstairs make a simpler, tidier job, while finished drywall means careful fishing. Permits get pulled wherever this part of Boone County calls for one.',
+        body: 'Where loose-fill blankets the attic floor in Union, every can beneath it carries an IC label so insulation can rest against it. A bonus room perched over the garage has a fire-rated ceiling below it, and we keep that barrier whole with rated covers or a different layout. Fresh cans often earn their own home run from the panel, and at minimum we total what the existing circuit already feeds, leaving the old cable untouched where we work. How the ceiling is built sets the pace, since open joists downstairs make a simpler, tidier job, while finished drywall means careful fishing. Permits get pulled wherever this part of Boone County calls for one.',
       },
       {
         title: 'LED Recessed Lighting by Room in Union',
-        body: 'Above an island in Union, LED cans throw clean light onto the cutting board instead of over your shoulder. Down in a basement media room, a dimmable ring of them sets a movie mood or full brightness for game night. Over the shower, a wet-location trim keeps steam out of the housing. LEDs run cool, rarely need replacing on a tall great-room ceiling, and sip far less power than a builder’s old incandescents.',
+        body: 'Above an island in Union, LED cans throw clean light onto the cutting board instead of over your shoulder. Down in a basement media room, a dimmable ring of them sets a movie mood or full brightness for game night, and over the shower, a wet-location trim keeps steam out of the housing. Whichever room they’re in, LEDs run cool, rarely need replacing on a tall great-room ceiling, and sip far less power than a builder’s old incandescents.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const union: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of recessed lights in a newer house in Union?',
-        a: 'Three things move the flat rate, namely how many cans the room needs, how easily we reach the framing above, and how far new cable has to travel from the panel. Bare basement joists keep it lower than a finished great room. You see the figure after the layout, and qualifying homeowners can finance it.',
+        a: 'Three things move the flat rate: how many cans the room needs, how easily we reach the framing above, and how far new cable has to travel from the panel, which is why bare basement joists keep it lower than a finished great room. You see the figure after the layout, and qualifying homeowners can finance it.',
       },
       {
         q: 'Are recessed lights allowed over the shower in our bathroom in Union?',

@@ -52,7 +52,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Which AC jobs can a homeowner do between tune-ups?',
-        a: 'Slide in a clean filter whenever the old one looks grey, trim the shrubs back a good arm’s length from the condenser, keep furniture off the vents and returns, and replace thermostat batteries. Leave the condenser’s cover screwed on. Copper lines and bent coil fins are a technician’s business.',
+        a: 'Slide in a clean filter whenever the old one looks gray, trim the shrubs back a good arm’s length from the condenser, keep furniture off the vents and returns, and replace thermostat batteries. Anything past that waits for the tune-up: leave the condenser’s cover screwed on, because copper lines and bent coil fins are a technician’s business.',
       },
     ],
   },

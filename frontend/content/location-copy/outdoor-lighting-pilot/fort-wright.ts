@@ -27,7 +27,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Fort Wright',
-        body: 'Fixtures fixed to the house run on line voltage, so entry lights, the fixture by the side door, garage lights and motion-activated floods over the back. Fixtures in the yard and on the deck run low-voltage from a 12-volt transformer, which powers path lights along the drive, step and rail lights on the deck and uplights in trees. Every outside fixture needs a wet-location rating, since an indoor one put outdoors gives up in a season or two. We use LED fixtures because they draw less power and last longer. If a light quits, a fresh bulb, the breaker and the GFCI reset are the first things to try.',
+        body: 'Fixtures fixed to the house run on line voltage, which covers entry lights, the fixture by the side door, garage lights and motion-activated floods over the back. Fixtures in the yard and on the deck run low-voltage from a 12-volt transformer, which powers path lights along the drive, step and rail lights on the deck and uplights in trees. Every outside fixture needs a wet-location rating, since an indoor one put outdoors gives up in a season or two. We use LED fixtures because they draw less power and last longer. If a light quits anyway, a fresh bulb, the breaker and the GFCI reset are the first things to try.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Fort Wright',
@@ -48,7 +48,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How long does outdoor lighting installation take in Fort Wright?',
-        a: 'Most projects are done within one day. New entry fixtures and deck step lights usually fit in that. A full system with lights down a long slope, cable trenched around the side of the house and a new circuit at the panel takes longer, and we plan it with you beforehand.',
+        a: 'Most projects are done within one day, and new entry fixtures and deck step lights usually fit in that. A full system takes longer when it runs lights down a long slope, trenches cable around the side of the house and adds a new circuit at the panel, and we plan that timing with you beforehand.',
       },
       {
         q: 'Do I want low-voltage or line-voltage lights for my yard in Fort Wright?',

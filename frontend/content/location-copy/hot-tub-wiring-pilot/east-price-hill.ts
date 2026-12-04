@@ -39,12 +39,12 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in East Price Hill',
-        body: 'On these hills a tub usually sits on a deck off the back or a terrace cut into the slope. Conduit and boxes rated for outdoor use keep rain, snowmelt and the freeze-thaw cycle away from the connections. The shutoff stays visible from the tub yet clear of anyone sitting in it, and the rails, ladder and frame get bonded. An inspector looks it over before the first soak.',
+        body: 'On these hills a tub usually sits on a deck off the back or a terrace cut into the slope, out in the weather all year. Conduit and boxes rated for outdoor use keep rain, snowmelt and the freeze-thaw cycle away from the connections. The shutoff stays visible from the tub yet clear of anyone sitting in it, and the rails, ladder and frame get bonded so no metal near the water can carry stray current. An inspector looks it over before the first soak.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'A tub on a hillside deck still puts people in water by a big load, and we wire it accordingly. Licensed electricians size up the panel, then fit the GFCI circuit, shutoff and bonding to code for the price agreed.',
+      'A tub on a hillside deck still puts people in water next to a big electrical load, and we wire it with that in mind. Our licensed electricians size up the panel first, then fit the GFCI circuit, shutoff and bonding to code for the price agreed.',
     sharedFaqs: [
       {
         q: 'How do you price hot tub wiring in East Price Hill?',

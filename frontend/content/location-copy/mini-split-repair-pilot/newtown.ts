@@ -4,7 +4,7 @@ export const newtown: LocationServiceCopy = {
   localParagraph:
     'Gas furnaces and ducts heat most houses in Newtown, so a mini-split here usually cools one stubborn part of the house the central air can’t reach. In the pre-1940 homes, about a fifth of the village by Census figures, that’s often a hot back bedroom or a room added on later. Newer houses tend to have one in a sunroom or a finished basement. Tell us the code or what it’s doing, and you’ll hear the cause and a flat repair price before we start.',
   emergencyParagraph:
-    'Around 21 days each summer reach 90F (National Weather Service), and an upstairs room with a dead head gets dangerous for grandparents, infants and people who struggle to breathe. Water leaking through to the ceiling underneath, or a breaker that won’t hold, means shut it off. Most calls get a same-day visit, Saturdays and Sundays too.',
+    'Around 21 days each summer reach 90F (National Weather Service), and on those days an upstairs room with a dead head gets dangerous for grandparents, infants and people who struggle to breathe. Some failures shouldn’t be run at all: if water is leaking through to the ceiling underneath, or a breaker won’t hold, shut the unit off. Most calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'In the old village houses and on the newer streets, we get called to Newtown for these ductless faults more than any others.',
   localFaqs: [
@@ -29,16 +29,16 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Some stoppages you can sort out yourself. A remote with weak batteries, or one left on fan, makes a healthy system look broken. Look for a tripped breaker indoors and a pulled disconnect outside. Wash the filters hidden under the head’s front panel and let them air dry. Pull back plants and grass clippings from the outdoor unit. When that does it, save your money. Water dripping from the head, a code that comes straight back, a still outdoor fan, or air no cooler than the room is a real fault. We diagnose it, give you the number, and run every head afterward.',
+        body: 'Some stoppages you can sort out yourself, because a remote with weak batteries, or one left on fan, makes a healthy system look broken. Look for a tripped breaker indoors and a pulled disconnect outside, wash the filters hidden under the head’s front panel and let them air dry, and pull back plants and grass clippings from the outdoor unit. When that does it, save your money. Water dripping from the head, a code that comes straight back, a still outdoor fan, or air no cooler than the room is a real fault, and we diagnose it, give you the number, and run every head afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Newtown',
-        body: 'Go by the unit itself. A house from 1930 can have a mini-split put in last year, and a house from 1990 can have its first one still hanging. Small faults such as a seeping flare joint, a tired blower motor, a failed sensor or a clogged condensate line get fixed. A dead compressor, a leaking coil, a board you can’t buy, constant breakdowns or a unit soaked in floodwater make replacement worth pricing. So can one failed head on a worn multi-zone system. We quote both. Our Mini-Split Installation crew does replacements and pulls the permit where one is needed.',
+        body: 'Go by the unit itself, not the house. A house from 1930 can have a mini-split put in last year, and a house from 1990 can have its first one still hanging. Small faults such as a seeping flare joint, a tired blower motor, a failed sensor or a clogged condensate line get fixed. Bigger faults change the math, since a dead compressor, a leaking coil, a board you can’t buy, constant breakdowns or a unit soaked in floodwater make replacement worth pricing, and so can one failed head on a worn multi-zone system. In those cases we quote both, and if you choose replacement, our Mini-Split Installation crew does it and pulls the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We’re a family business, here since 1993. Every technician we send is licensed and insured and has passed a background check and drug test. You see a flat price before work, and weekend visits carry no overtime fees.',
+      'We’re a family business, here since 1993, and every technician we send is licensed and insured and has passed a background check and drug test. You see a flat price before work, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is a mini-split repair in Newtown?',

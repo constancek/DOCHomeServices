@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'In Sedamsville, moving to LED tends to start behind the switch plate of a worker cottage that has stood on the hillside for over a century. Census figures show nearly three in four homes here date from 1939 or earlier, and about two in three households rent, many in two-family houses off Steiner and Delhi Avenues. Those cottages often keep old toggles, fixtures that run hot and rooms with one light in the ceiling. We open the boxes, test the wiring and agree a flat figure first.',
+    'In Sedamsville, moving to LED tends to start behind the switch plate of a worker cottage that has stood on the hillside for over a century. Census figures show nearly three in four homes here date from 1939 or earlier, and about two in three households rent, many in two-family houses off Steiner and Delhi Avenues. Those cottages often keep old toggles, fixtures that run hot and rooms with one light in the ceiling, so before any LED goes in we open the boxes, test the wiring and agree a flat figure with you.',
   commonIntro:
     'Cottages up the slope and two-family houses near River Road give us these four LED jobs more than any others in Sedamsville.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Sedamsville',
-        body: 'In Sedamsville, people restoring the old cottages want light that’s brighter, cooler and less fuss to keep up. LED fits because no filament gets heated. A small diode chip glows as current crosses it, so very little energy goes into heat, and the lamp lasts many times longer than the bulbs it replaces. On these hillside streets, that means fewer trips up a ladder in a tall-ceilinged front room. We look at the room, choose fixtures and spacing that suit an old house, plan the hookups, mount them, check the light and confirm code. Rule out a spent bulb, the wall switch and the breaker first.',
+        body: 'In Sedamsville, people restoring the old cottages want light that’s brighter, cooler and less fuss to keep up. LED fits because no filament gets heated. A small diode chip glows as current crosses it, so very little energy goes into heat, and the lamp lasts many times longer than the bulbs it replaces. On these hillside streets, that means fewer trips up a ladder in a tall-ceilinged front room. We look at the room, choose fixtures and spacing that suit an old house, plan the hookups, mount them, check the light and confirm code. Before calling about a dark fixture, rule out a spent bulb, the wall switch and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Sedamsville',
@@ -40,11 +40,11 @@ export const sedamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians who open century-old boxes and test the toggles and dimmers before quoting, fit LED-rated controls and wire cans and cabinet strips to code. Owners get a flat figure first, with no overtime fees.',
+      'Our licensed electricians open century-old boxes and test the toggles and dimmers before quoting, then fit LED-rated controls and wire cans and cabinet strips to code. Owners get a flat figure first, with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price LED work in an old cottage in Sedamsville?',
-        a: 'A single flat figure, given before any tools come out. The fixtures barely move the price these days, so your money goes on labour and wiring, which in a cottage this old can include fresh boxes as well as cans, cabinet strips, a new circuit or a dimmer change. Qualifying homeowners can finance.',
+        a: 'You get a single flat figure before any tools come out. The fixtures barely move the price these days, so your money goes on labor and wiring, which in a cottage this old can include fresh boxes as well as cans, cabinet strips, a new circuit or a dimmer change. Qualifying homeowners can finance the job.',
       },
       {
         q: 'Why do LED bulbs hum or flutter in my house in Sedamsville?',
@@ -52,7 +52,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Which color temperature suits the rooms of an old cottage?',
-        a: 'Front rooms and bedrooms want about 2700K, kitchens and the bath about 3000K, and only a cellar bench should run cooler than that. Over a cottage kitchen counter, pick a high-CRI lamp so supper keeps its colour, and fit a dimmer where you relax.',
+        a: 'Front rooms and bedrooms want about 2700K, kitchens and the bath about 3000K, and only a cellar bench should run cooler than that. Over a cottage kitchen counter, pick a high-CRI lamp so supper keeps its color, and fit a dimmer in the rooms where you relax.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'In Millville, the water heater usually sits in the basement of a house built before 1960, which Census figures say is 53.5% of the village’s homes. Expect older flue pipe, older gas lines and shutoffs that may not close, plus a stair to carry the new tank down. After the March 2026 flash flood, when the mayor said almost every basement in the village took water, any tank that sat in it needs a look before it runs. If a part will do, we say so.',
   emergencyParagraph:
-    'Water on the floor around the heater: turn the cold pipe’s valve above it, then the gas cock or breaker. Gas in the air: walk out, leave switches and the pilot be, and phone the gas company outdoors. Carbon monoxide alarm: everyone out. Babies, grandparents and anyone ill can’t go long cold; we swap most tanks that day, weekends included.',
+    'When water is on the floor around the heater, turn the cold pipe’s valve above it, then the gas cock or breaker. When there’s gas in the air, walk out, leave switches and the pilot be, and phone the gas company from outdoors. When the carbon monoxide alarm sounds, everyone goes out. Babies, grandparents and anyone ill can’t go long cold, so we swap most tanks that day, weekends included.',
   commonIntro:
     'Replacements in Millville are mostly basement tanks in houses from the 1940s to the 1970s. These are the signs:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Millville',
-        body: 'Houses in the village split between gas and electric, and the new heater keeps whichever yours already has. On gas we test the line and watch the flue draw; on electric we check the breaker and the wire. The tank size comes from who lives there, the bathroom count and the after-dinner rush of dishes and baths, not from the old label. We pull the permit where one is needed and carry the old tank up the stairs and off. Tankless gets mentioned only if it suits the house. If a thermocouple, element or thermostat is the whole problem, we fix it and explain why.',
+        body: 'Houses in the village split between gas and electric, and the new heater keeps whichever yours already has. On gas we test the line and watch the flue draw; on electric we check the breaker and the wire. The tank size comes from who lives there, the bathroom count and the after-dinner rush of dishes and baths, not from the old label, and tankless gets mentioned only if it suits the house. Sometimes a new heater isn’t needed at all: if a thermocouple, element or thermostat is the whole problem, we fix it and explain why. When we do install, we pull the permit where one is needed and carry the old tank up the stairs and off.',
       },
       {
         title: 'Financing a New Water Heater in Millville',
@@ -42,7 +42,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Water Heater Installation',
     whyParagraph:
-      'Millville is a small village of older houses, and we treat each basement job that way: careful on the stairs, honest about repairs, and one fixed figure before work. Licensed technicians, family owned since 1993.',
+      'Millville is a small village of older houses, and we treat each basement job that way: careful on the stairs, honest about repairs, and one fixed figure before work. The technicians who do it are licensed, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Millville?',
@@ -50,7 +50,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'When should a water heater in Millville be replaced instead of repaired?',
-        a: 'Once the steel tank seeps, the hot tap runs orange, the repair calls keep coming, or the house now needs more hot water than the tank can make. A younger heater where only the gas valve or an element has died just gets that part. We read the label and quote you both.',
+        a: 'Replace it once the steel tank seeps, the hot tap runs orange, the repair calls keep coming, or the house now needs more hot water than the tank can make. A younger heater in Millville where only the gas valve or an element has died just gets that part. To tell which you have, we read the label and quote you both.',
       },
       {
         q: 'How big should a new water heater be for a house in Millville?',

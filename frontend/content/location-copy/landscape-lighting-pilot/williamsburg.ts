@@ -27,7 +27,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Williamsburg',
-        body: 'Older lots in Williamsburg tend to call for step lights on stone stairs, small wells or wall lights at the foot of walls and big trees, and a couple of spots washing the front of the house. Newer lots near the edge of the village get path lamps along the walk and uplights on smaller trees. We fit LED, which asks so little of the cable that a far lamp shines as clean as a near one. Timers or photocells look after dusk, with app control, motion, zones and dimming on offer. If the lights stop, check the timer, the GFCI outlet and the breaker.',
+        body: 'Older lots in Williamsburg tend to call for step lights on stone stairs, small wells or wall lights at the foot of walls and big trees, and a couple of spots washing the front of the house. Newer lots near the edge of the village get path lamps along the walk and uplights on smaller trees. We fit LED, which asks so little of the cable that a far lamp shines as clean as a near one. Timers or photocells look after dusk, with app control, motion, zones and dimming on offer, and because the timer runs the show, it’s the first thing to check if the lights stop, followed by the GFCI outlet and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Williamsburg',
@@ -35,7 +35,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Williamsburg',
-        body: 'A deep village lot lit all the way back costs more than a front bed, because the bill grows with each fixture and each stretch of cable. Nearly everything here hangs off a 12-volt transformer, household-voltage fixtures mean heavier licensed work, and where a permit applies we file it. Cable goes in rated for burial and matched to its run, every joint gets a gel-filled seal, and the transformer keeps headroom, on a GFCI outlet high above the drifts.',
+        body: 'A deep village lot lit all the way back costs more than a front bed, because the bill grows with each fixture and each stretch of cable. The voltage counts as well, since nearly everything here hangs off a 12-volt transformer, while household-voltage fixtures mean heavier licensed work, and where a permit applies we file it. Cable goes in rated for burial and matched to its run, every joint gets a gel-filled seal, and the transformer keeps headroom, on a GFCI outlet high above the drifts.',
       },
     ],
     whyTitle: 'Why Homeowners in Williamsburg Choose Us for Landscape Lighting',

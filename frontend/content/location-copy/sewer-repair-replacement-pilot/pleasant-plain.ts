@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'In Pleasant Plain, sewer repair usually means an old pipe under an old house. By Census count about three in four village homes date from 1939 or earlier, and nearly all are detached, so the line leaving a typical house may still be first-generation clay or cast iron that roots, age and rust have worked on through several owners. Around two in three homes are lived in by their owners. We push a scope down first, and you sign off on a fixed price on paper before anything is dug.',
   emergencyParagraph:
-    'Sewage spreading across a basement floor in Pleasant Plain means the line out of the house has failed. Send young kids, and anyone whose immune system is compromised, out of the basement, and put the taps, tub and toilets on pause. On most sewer calls in the village we have a plumber there that same day, Saturdays and Sundays included.',
+    'Sewage spreading across a basement floor in Pleasant Plain means the line out of the house has failed, and every flush or drain adds to it. Send young kids, and anyone whose immune system is compromised, out of the basement, and put the taps, tub and toilets on pause until the line is open. On most sewer calls in the village we have a plumber there that same day, Saturdays and Sundays included.',
   commonIntro:
     'Beneath the pre-war houses of Pleasant Plain, a lateral on its last legs usually gives these warnings.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Pleasant Plain',
-        body: 'For houses in Pleasant Plain, most of them older than 1940, a scope every couple of years is sensible, along with one before purchase and one after any backup that recurs. Booked cleanouts stop grease, debris and root hair from building up, and the saved footage from each visit gives the next one a baseline. Keep a copy safe with the house papers.',
+        body: 'For houses in Pleasant Plain, most of them older than 1940, a scope every couple of years is sensible, along with one before purchase and one after any backup that recurs. Booked cleanouts stop grease, debris and root hair from building up, and the saved footage from each visit gives the next one a baseline to compare against, so keep a copy safe with the house papers.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Sewer Repair',

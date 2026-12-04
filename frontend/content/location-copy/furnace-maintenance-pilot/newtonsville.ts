@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Newtonsville',
-        body: 'Electric furnaces are the usual job in Newtonsville, since gas lines reach few homes. We test each element and sequencer, look for wiring discolored by heat, and confirm the blower pushes enough air. On the occasional gas furnace, burners, igniter, flame sensor, the gas fitting, heat exchanger and vent pipe all get checked. Tell us ahead of time if your house runs on fuel oil.',
+        body: 'Electric furnaces are the usual job in Newtonsville, since gas lines reach few homes. We test each element and sequencer, look for wiring discolored by heat, and confirm the blower pushes enough air. On the occasional gas furnace, burners, igniter, flame sensor, the gas fitting, heat exchanger and vent pipe all get checked. Fuel oil is the other possibility out here, so tell us ahead of time if your house runs on it and we can come prepared.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Book Furnace Maintenance With Us',

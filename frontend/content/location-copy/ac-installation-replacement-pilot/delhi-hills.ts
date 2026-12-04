@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is nearly all detached houses on the bluff, and Census figures put the median year built at 1971. Most were built with ductwork, so a replacement usually lands on the existing slab and wiring, though ducts from that era deserve a leak test. Close to half of homes heat with electricity, so many outdoor units we change here are heat pumps, not straight air conditioners. On sloping yards the slab itself may have sunk. If one repair would fix things, we say so before pricing equipment.',
   emergencyParagraph:
-    'Grandparents, babies and anyone ill or short of breath struggle first when cooling fails, and about 21 days a year top 90F on the bluff, per the National Weather Service. Water dripping from a ceiling below the air handler means shutting it off. Weekends too, the new unit usually goes in that day when stocked; if not, you get options.',
+    'Grandparents, babies and anyone ill or short of breath struggle first when cooling fails, and about 21 days a year top 90F on the bluff, per the National Weather Service. If water is dripping from a ceiling below the air handler, shut the system off before the leak spreads. When the new unit is in stock, it usually goes in that same day, weekends too; if not, you get options.',
   commonIntro:
     'In Delhi Hills, hillside houses from the 1960s and 1970s usually signal replacement this way:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Delhi Hills',
-        body: 'Sizing begins with your rooms, not the nameplate bolted to the old unit. We calculate how much heat the house absorbs through a Cincinnati summer, since an oversized AC runs short cycles, cools some rooms but not others and leaves the air sticky. Ducts get tested for leakage and size. The outdoor unit is paired with the indoor coil and the furnace or air handler beneath it. Where the house heats electrically, a heat pump is a direct replacement. The new unit sits on a level slab, and the old one leaves with its refrigerant recovered.',
+        body: 'Sizing begins with your rooms, not the nameplate bolted to the old unit. We calculate how much heat the house absorbs through a Cincinnati summer, since an oversized AC runs short cycles, cools some rooms but not others and leaves the air sticky. The ducts that carry that air get tested for leakage and size, and the outdoor unit is paired with the indoor coil and the furnace or air handler beneath it. Where the house heats electrically, a heat pump is a direct replacement. The new unit sits on a level slab, and the old one leaves with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Delhi Hills',
-        body: 'Heat pumps and air conditioners can both be financed. Approval comes back as an instant credit decision, and clearing the loan ahead of schedule costs nothing more. Since you sign the flat-rate price before anyone unhooks the old condenser, a system that quit during a hot week gets replaced immediately. Plenty of owners on the bluff use the same option to replace in spring, well before anything breaks.',
+        body: 'Heat pumps and air conditioners can both be financed, with an instant credit decision and nothing more to pay for clearing the loan ahead of schedule. Since you sign the flat-rate price before anyone unhooks the old condenser, a system that quit during a hot week gets replaced immediately. Plenty of owners on the bluff use the same option to replace in spring, well before anything breaks.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for AC Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newRichmond: LocationServiceCopy = {
   localParagraph:
-    'Kitchen islands put in since the subdivisions grew up the hill are where we hang a lot of pendants in New Richmond, and each one turns on the box, a ground and whether anything was ever wired above that counter. Census numbers give the village a median build year of 1986, with a third of houses added after 2000. Those ceilings mostly hold modern grounded boxes. The few older places along Front Street get more scrutiny. You hear the flat cost once we have looked inside.',
+    'Kitchen islands put in since the subdivisions grew up the hill are where we hang a lot of pendants in New Richmond, and each one turns on the box, a ground and whether anything was ever wired above that counter. Census numbers give the village a median build year of 1986, with a third of houses added after 2000, so those ceilings mostly hold modern grounded boxes. The few older places along Front Street get more scrutiny, since their boxes and wiring predate that growth. Either way, you hear the flat cost once we have looked inside.',
   commonIntro:
     'Newer subdivision kitchens, two-story foyers and the river houses near Front Street account for most fixture jobs in New Richmond.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in New Richmond',
-        body: 'Almost every fixture on the market now runs on LED, giving steady light with lower power draw, little heat and very few bulb changes. Open kitchens with islands work best when a ceiling fixture covers the floor and pendants cover the counter. Over a dining table, keep the light on the table itself. A great room with tall ceilings feels warmer with sconces or lamps beneath the main light.',
+        body: 'Almost every fixture on the market now runs on LED, giving steady light with lower power draw, little heat and very few bulb changes, so the real choice is where each one goes. Open kitchens with islands work best when a ceiling fixture covers the floor and pendants cover the counter, and over a dining table, the light should stay on the table itself. A great room with tall ceilings feels warmer with sconces or lamps beneath the main light.',
       },
     ],
     whyTitle: 'Why Homeowners Along the River in New Richmond Choose Us for Light Fixtures',

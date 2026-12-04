@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Villa Hills',
-        body: 'In Villa Hills, switching to LED usually begins where the first owners got the fewest fixtures, often a basement or kitchen. We walk the space, suggest fittings and where they hang, sketch the connections, install, then measure the result against how the room is used and against code. An LED creates light inside a tiny semiconductor chip rather than by cooking a filament, so very little energy turns into heat and the lamp outlasts what it replaced. A family room on the hill that’s lit every evening sees the clearest savings. When one light quits, test a fresh bulb and the breaker before anything else.',
+        body: 'In Villa Hills, switching to LED usually begins where the first owners got the fewest fixtures, often a basement or kitchen. We walk the space, suggest fittings and where they hang, sketch the connections, install, then measure the result against how the room is used and against code. The savings come from how the lamp works: an LED creates light inside a tiny semiconductor chip rather than by cooking a filament, so very little energy turns into heat and the lamp outlasts what it replaced. A family room on the hill that’s lit every evening therefore sees the clearest savings. If one light quits before the upgrade, test a fresh bulb and the breaker before anything else.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Villa Hills',
@@ -35,7 +35,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Villa Hills',
-        body: 'In a living room or bedroom in Villa Hills, warm amber near 2700K feels most like the filament bulbs people grew up with. A kitchen can be a step crisper, and a high-CRI lamp there keeps salad green instead of grey. Keep bluish light for the garage bench and out of the family room. Dimmers rated for LED let the living spaces settle down after dark.',
+        body: 'In a living room or bedroom in Villa Hills, warm amber near 2700K feels most like the filament bulbs people grew up with. A kitchen can be a step crisper, and a high-CRI lamp there keeps salad green instead of gray. Bluish light has its place too, but that place is the garage bench, not the family room. Dimmers rated for LED then let the living spaces settle down after dark.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for LED Lighting',

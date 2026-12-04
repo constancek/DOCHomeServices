@@ -12,7 +12,7 @@ export const paddockHills: LocationServiceCopy = {
     },
     {
       q: 'Living in an apartment off Reading Road, who approves a new fixture?',
-      a: 'The landlord or building manager signs off and books us; bulbs you can change whenever you like. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they supply in good and safe working order. Our work is the light itself, never the lease.',
+      a: 'The landlord or building manager signs off and books us, though bulbs you can change whenever you like. That split follows Ohio’s ORC 5321.04 (A)(4), which holds landlords to keeping the electrical fixtures they supply in good and safe working order. Our work is the light itself, never the lease.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Paddock Hills',
-        body: 'Fixtures in these Revival houses are often original or nearly so, and the conductors feeding them can be every bit as old. Once one is down, we examine the box, how the wire jackets have survived, and whether a ground was ever run. Below-code items are updated, and only then is the new fixture fastened tight, connected and checked at the switch with you watching. When a light just refuses to work, a fresh bulb, a flick of the wall switch and a glance at the breaker come first, along with a dimmer meant for LED bulbs.',
+        body: 'Fixtures in these Revival houses are often original or nearly so, and the conductors feeding them can be every bit as old. Once one is down, we examine the box, how the wire jackets have survived, and whether a ground was ever run. Below-code items are updated, and only then is the new fixture fastened tight, connected and checked at the switch with you watching. When a light just refuses to work, a fresh bulb, a flick of the wall switch and a glance at the breaker come first, and on a dimmed circuit, the dimmer should be one meant for LED bulbs.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Paddock Hills',
@@ -35,20 +35,20 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Paddock Hills',
-        body: 'Most modern fixtures run on LED bulbs, period reproductions included, delivering steady light on less electricity with cooler running and rare replacements. Above a Tudor dining table the chandelier owns the meal, entry and hall sconces handle getting around, and a living room gains from overhead and accent light layered together. We help choose pieces that respect the architecture and still light the room well.',
+        body: 'Most modern fixtures run on LED bulbs, period reproductions included, so even a fixture styled for an older house delivers steady light on less electricity, runs cooler and rarely needs a new bulb. In a Tudor, each fixture has its own job: above the dining table the chandelier owns the meal, entry and hall sconces handle getting around, and a living room gains from overhead and accent light layered together. We help choose pieces that respect the architecture and still light the room well.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Paddock Hills Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians open the box, check for ground and size up the wiring before anything is hung. Each fixture is anchored to a properly rated box, wired to code, and done for the price we agreed.',
+      'Before anything is hung, our licensed electricians open the box, check for ground and size up the wiring behind it. With that known, each fixture is anchored to a properly rated box, wired to code and finished for the price we agreed.',
     sharedFaqs: [
       {
         q: 'How much should I budget for a chandelier or new light in Paddock Hills?',
-        a: 'Budget for a flat rate that we quote after seeing the box. Fixture heft and style, a box needing replacement, a ground that isn’t there, and a new versus existing location set it. Financing for qualifying homeowners eases the cost when several rooms are updated together.',
+        a: 'Budget for a flat rate, which we quote once we’ve seen the box in the ceiling. The figure depends on the fixture’s heft and style, whether the box needs replacing, whether a ground is missing, and whether the light goes in a new spot or an existing one. If you’re updating several rooms together, financing for qualifying homeowners eases the cost.',
       },
       {
         q: 'How much time does hanging a chandelier take?',
-        a: 'Most installs finish within one visit, governed by how many fixtures and connections are involved. A chandelier on a freshly fitted rated box runs longer than a plain flush mount, and a fresh location with new cable adds again.',
+        a: 'Most installs, chandeliers included, finish within one visit, and the time depends on how many fixtures and connections are involved. A chandelier on a freshly fitted rated box takes longer than a plain flush mount, and a new location that needs fresh cable adds more time again.',
       },
       {
         q: 'Are there LED light fixtures that suit a Revival-style house?',

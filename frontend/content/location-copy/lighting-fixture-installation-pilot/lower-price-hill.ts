@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Along State Avenue and West Eighth Street in Lower Price Hill, the lighting we’re called about is usually a common stair or a flat that still runs on a porcelain socket. Many buildings here date from the 1850s, and the middle one was finished by 1938. Most units are rented, in two-families and three- or four-flat buildings. Behind that plaster sit shallow pans, aging wire and rarely a ground. So we pull the canopy, read what’s there and price the work for the owner ahead of time.',
+    'Along State Avenue and West Eighth Street in Lower Price Hill, the lighting we’re called about is usually a common stair or a flat that still runs on a porcelain socket. The buildings explain it, since many date from the 1850s, the middle one was finished by 1938, and most units are rented, in two-families and three- or four-flat buildings. Behind that plaster sit shallow pans, aging wire and rarely a ground, so we pull the canopy, read what’s there and price the work for the owner ahead of time.',
   commonIntro:
     'For owners keeping up the old buildings of Lower Price Hill, these four requests come first.',
   localFaqs: [
     {
       q: 'My flat in Lower Price Hill has a broken light. Who do I contact?',
-      a: 'Tell your landlord or the building manager in writing. They approve repairs and book us. Ohio’s ORC 5321.04(A)(4) puts the upkeep of supplied electrical fixtures on the landlord, in good and safe working order. Our job is the light, not the lease. Swapping a dead bulb is fine.',
+      a: 'Tell your landlord or the building manager in writing, since they approve repairs and are the ones who book us. Ohio’s ORC 5321.04(A)(4) puts the upkeep of supplied electrical fixtures on the landlord, who must keep them in good and safe working order. Our job is the light, not the lease. A dead bulb is the exception, and swapping it yourself is fine.',
     },
     {
       q: 'Can a dark common stair get a second light in Lower Price Hill?',
@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Lower Price Hill',
-        body: 'Turnover is when most owners here change out old shades, chain pulls and bare sockets, since fresh fixtures help a flat rent. When one stops lighting, first rule out the simple stuff, meaning the bulb, the wall switch, the breaker and a non-LED dimmer. Taking an old fixture down in Lower Price Hill often reveals a pan nailed to lath, insulation turning to powder and no ground. We bring that up to code, then fasten the new fixture, make the connections and switch it on a few times to prove it works.',
+        body: 'Turnover is when most owners here change out old shades, chain pulls and bare sockets, since fresh fixtures help a flat rent. If a fixture simply stops lighting, rule out the simple stuff first, meaning the bulb, the wall switch, the breaker and a non-LED dimmer. When an old fixture does come down in Lower Price Hill, it often reveals a pan nailed to lath, insulation turning to powder and no ground. We bring that up to code, then fasten the new fixture, make the connections and switch it on a few times to prove it works.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Lower Price Hill',
@@ -35,7 +35,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Lower Price Hill',
-        body: 'LED bulbs fit nearly every new fixture and give steady light on little electricity, stay cool and seldom burn out, which saves somebody climbing a ladder in a stairwell. Small flat kitchens work well with one strong ceiling light and a second above the sink. A front room with tall ceilings looks better with a wall light added than with one bare bulb overhead.',
+        body: 'LED bulbs fit nearly every new fixture and give steady light on little electricity. They stay cool and seldom burn out, which saves somebody climbing a ladder in a stairwell. The fixture itself should suit the room: small flat kitchens work well with one strong ceiling light and a second above the sink, and a front room with tall ceilings looks better with a wall light added than with one bare bulb overhead.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lower Price Hill Choose Us for Light Fixtures',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Behind the floodwall finished in 1981, in Dayton, recessed lighting meets two very different ceilings. Census figures put close to half the homes at 1939 or earlier, which means plaster on lath, shallow upper-floor cavities and rooms built around a single fixture. Houses from 2000 on and the apartment buildings have drywall that cuts far more easily. About four in ten homes are rented. Whatever the age, each can gets marked on the ceiling and the price settled before cutting.',
+    'Behind the floodwall finished in 1981, in Dayton, recessed lighting meets two very different ceilings. Census figures put close to half the homes at 1939 or earlier, which means plaster on lath, shallow upper-floor cavities and rooms built around a single fixture. Houses from 2000 on and the apartment buildings have drywall that cuts far more easily. About four in ten homes are rented, and owner-occupied or not, old plaster or new drywall, each can gets marked on the ceiling and the price settled before cutting.',
   commonIntro:
     'From plaster-ceilinged houses off Sixth Avenue to newer condos, owners bring us these four.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Dayton',
-        body: 'The real job lives above the ceiling. Plaster on lath needs a patient cut, and upper floors of older houses often leave a shallow pocket under the roof. Insulation up there calls for IC-rated housings. Ceilings between condos or flats may carry a fire rating, and we route any opening so that rating holds. Most new cans need their own circuit or a load calculation, and the old cable we uncover stays protected. A ceiling already open for a remodel simplifies all of it. We pull the permit wherever one is required.',
+        body: 'The real job lives above the ceiling. Plaster on lath needs a patient cut, and the upper floors of older houses often leave only a shallow pocket under the roof, where insulation calls for IC-rated housings. Ceilings between condos or flats may carry a fire rating, and we route any opening so that rating holds. On the electrical side, most new cans need their own circuit or a load calculation, and any old cable we uncover stays protected. A ceiling already open for a remodel simplifies all of it, and we pull the permit wherever one is required.',
       },
       {
         title: 'LED Recessed Lighting by Room in Dayton',
-        body: 'LED cans over the counters and sink give a kitchen in an older house crisp, even light to cook by. Bathrooms get a damp-rated fixture. A small front room built before 1940 feels wider once light spreads across the whole ceiling rather than pooling under one fixture. LED trims draw less power than the incandescent bulbs before them and can go years untouched.',
+        body: 'LED cans over the counters and sink give a kitchen in an older house crisp, even light to cook by, and bathrooms get a damp-rated version of the same fixture. In a small front room built before 1940, the change is bigger than it sounds, because the room feels wider once light spreads across the whole ceiling rather than pooling under one fixture. Running costs fall too, since LED trims draw less power than the incandescent bulbs before them and can go years untouched.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Recessed Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'A spring tune-up in Withamsville is as likely to be ordered by a landlord as by a resident. More than half of households rent, Census figures say, and 41.4% of units are in buildings of five or more, so we often work down a row of apartments off Ohio Pike. Post-war houses had central air fitted later, through ducts that were never drawn for it. The 1980s and 1990s houses are simpler. The owner sees a fixed price first, and a system that needs nothing is left alone.',
+    'A spring tune-up in Withamsville is as likely to be ordered by a landlord as by a resident. More than half of households rent, Census figures say, and 41.4% of units are in buildings of five or more, so we often work down a row of apartments off Ohio Pike. Post-war houses had central air fitted later, through ducts that were never drawn for it, while the 1980s and 1990s houses are simpler. Whoever books, the owner sees a fixed price first, and a system that needs nothing is left alone.',
   commonIntro:
     'These are the things that tend to prompt a spring booking from owners and tenants’ landlords in Withamsville.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Landlords with a building of untracked units get the most out of a spring round. A house you’ve just closed on, a drain pan that keeps filling, a fresh squeal from the blower, or one room that won’t keep up are good reasons for a homeowner. There’s no point paying for a visit on a system that was serviced in the past year and behaves normally. When cooling has already stopped, or ice is showing, you need AC Repair. And if we have already said a unit is finished, spend the money on AC Installation & Replacement instead. Swapping a dirty filter yourself between visits helps.',
+        body: 'Landlords with a building of untracked units get the most out of a spring round. For a homeowner, the good reasons are a house you’ve just closed on, a drain pan that keeps filling, a fresh squeal from the blower, or one room that won’t keep up. There’s no point paying for a visit on a system that was serviced in the past year and behaves normally, and swapping a dirty filter yourself between visits helps keep it behaving. When cooling has already stopped, or ice is showing, a tune-up is the wrong visit and you need AC Repair. And if we have already said a unit is finished, spend the money on AC Installation & Replacement instead.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Withamsville',
-        body: 'Electricity heats 51.7% of homes here by Census count, and while that includes baseboard and electric furnaces, it also means plenty of apartment heat pumps. Those units never rest, cooling all summer and heating all winter, so they earn a second visit each fall for the reversing valve and defrost board. A straight air conditioner beside a gas furnace is a spring-only job.',
+        body: 'Electricity heats 51.7% of homes here by Census count. That figure includes baseboard and electric furnaces, but it also means plenty of apartment heat pumps, and those units never rest, cooling all summer and heating all winter. Because they work year round, they earn a second visit each fall for the reversing valve and defrost board, while a straight air conditioner beside a gas furnace stays a spring-only job.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Withamsville Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'How often should an AC have a tune-up, and when?',
-        a: 'Yearly is enough. Spring is the time, before the hot stretch arrives and every company’s phone is busy with breakdowns, so you aren’t waiting for a slot. Heat pump owners should also schedule an autumn visit, since that same unit warms the house through winter.',
+        a: 'Yearly is enough, and spring is the time. Booking before the hot stretch arrives means you aren’t waiting for a slot while every company’s phone is busy with breakdowns. Heat pump owners should also schedule an autumn visit, since that same unit warms the house through winter.',
       },
       {
         q: 'What AC care can I do between tune-ups?',

@@ -27,7 +27,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Pendleton',
-        body: 'Light follows the job each room does. A lone center fixture leaves the cook working in shadow, so counters get task light of their own. Living rooms get layered light, ambient for the room and accent for a wall or seating area. Recessed lights spread even light through hallways and open layouts. Bedrooms and baths get fixtures in keeping with the flat. In shared buildings in Pendleton, halls and stairwells need steady light from bottom to top so every step is clear. Landlords can have one layout repeated across units, which keeps fixtures and upkeep consistent. If a light dies, try a new bulb first.',
+        body: 'Light follows the job each room does. A lone center fixture leaves the cook working in shadow, so counters get task light of their own. Living rooms get layered light, ambient for the room and accent for a wall or seating area, while recessed lights spread even light through hallways and open layouts. Bedrooms and baths get fixtures in keeping with the flat. In shared buildings in Pendleton, halls and stairwells need steady light from bottom to top so every step is clear, and landlords can have one layout repeated across units, which keeps fixtures and upkeep consistent. Whatever the room, if a light dies, try a new bulb before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Pendleton',
@@ -35,7 +35,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Pendleton',
-        body: 'LED fixtures use less electricity and outlast older bulbs, so long-term upkeep drops. That counts in Pendleton, where common halls and stairwells stay lit for long stretches and old fixtures still carry inefficient bulbs. Landlords change fewer bulbs, and owners get light that suits the rooms. We can standardize on one LED fixture across every unit and hall, which keeps spare parts simple for the building.',
+        body: 'LED fixtures use less electricity and outlast older bulbs, so long-term upkeep drops. That counts in Pendleton, where common halls and stairwells stay lit for long stretches and old fixtures still carry inefficient bulbs. For landlords it means fewer bulb changes, and owners get light that suits the rooms. In a building with several units, we can standardize on one LED fixture across every unit and hall, which keeps spare parts simple.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Indoor Lighting',

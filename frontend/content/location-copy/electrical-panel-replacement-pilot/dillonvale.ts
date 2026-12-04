@@ -29,24 +29,24 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Dillonvale',
-        body: 'A house built here in the 1950s was wired for a fraction of what a family runs today. A new panel adds the capacity for central air, a bigger kitchen, a dryer and anything coming next, such as an EV charger, without the trips and dimming. Breakers take the place of fuses where a fuse box remains. Every circuit gets labeled, which an original panel seldom has. When a house in Dillonvale is sold, buyers and their inspectors see a current panel rather than a 1950s one, and you avoid problems later.',
+        body: 'A house built here in the 1950s was wired for a fraction of what a family runs today. A new panel adds the capacity for central air, a bigger kitchen, a dryer and anything coming next, such as an EV charger, without the trips and dimming. Where a fuse box remains, breakers take the place of the fuses, and every circuit gets labeled, which an original panel seldom has, so you know which breaker controls which room. That pays off again at sale time: when a house in Dillonvale is sold, buyers and their inspectors see a current panel rather than a 1950s one, and you avoid problems later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Dillonvale',
-        body: 'A panel from the 1950s can still be sound, so we judge it on what we see, not the date. One breaker that no longer holds, a burnt terminal, or a single circuit with a fault gets fixed and the panel carries on. A fuse box, every slot used with doubled breakers, scorching, or parts that are gone mean we’ll recommend a new one. The quote shows both and you choose. Ahead of booking, reset the breaker that tripped and see whether it stays on. A dead outlet can also be a tripped GFCI in the kitchen or bathroom, since one often controls others.',
+        body: 'A panel from the 1950s can still be sound, so we judge it on what we see, not the date. One breaker that no longer holds, a burnt terminal, or a single circuit with a fault gets fixed and the panel carries on. A fuse box, every slot used with doubled breakers, scorching, or parts that are gone mean we’ll recommend a new one. Where it could go either way, the quote shows both and you choose. A couple of quick checks are worth doing ahead of booking: reset the breaker that tripped and see whether it stays on, and remember that a dead outlet can also be a tripped GFCI in the kitchen or bathroom, since one often controls others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Dillonvale',
-        body: 'Sizing is based on everything the house runs today plus what you expect to add, never on the original panel the builder hung. A house from the 1950s often needs a new meter base or service line along with it, which widens the scope. The electric utility disconnects and reconnects at the meter. The IBI permit and inspection are ours to handle for you.',
+        body: 'Sizing is based on everything the house runs today plus what you expect to add, never on the original panel the builder hung. A house from the 1950s often needs a new meter base or service line along with the panel, which widens the scope. On the day of the swap, the electric utility disconnects and reconnects at the meter, while the IBI permit and inspection are ours to handle for you.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Original 1950s panels are steady work for us in Dillonvale and next door in Deer Park. Licensed, insured electricians with background checks and drug tests, flat prices up front, and no overtime fees.',
+      'Original 1950s panels are steady work for us in Dillonvale and next door in Deer Park. The electricians who replace them are licensed and insured, with background checks and drug tests, and you get a flat price up front with no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does a new panel cost in Dillonvale?',
-        a: 'Expect one flat figure once we’ve opened the panel. A fuse box usually costs more to replace than a later panel, since the meter base often goes too. The rest of the price comes from the service the house needs now and the IBI permit. You agree to it before work starts.',
+        a: 'Expect one flat figure once we’ve opened the panel and seen what’s inside. A fuse box usually costs more to replace than a later panel, since the meter base often goes too, and the rest of the price comes from the service the house needs now and the IBI permit. You agree to that figure before work starts.',
       },
       {
         q: 'How do I know the panel in my house in Dillonvale needs replacing?',

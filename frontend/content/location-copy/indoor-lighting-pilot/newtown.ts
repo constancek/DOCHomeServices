@@ -27,7 +27,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Newtown',
-        body: 'In Newtown, the best-lit rooms mix several kinds of light. In the kitchen, a general layer from above is paired with focused task light so the cook never works in shade. In a living room, a ceiling wash plus accent light on artwork or built-ins gives depth without glare. Hallways can take recessed fixtures that spread evenly. Bedrooms and baths get fixtures chosen to match the house, old or new, while basements and garages need light carried end to end. If a light quits, start by trying a new bulb, the switch and the breaker panel.',
+        body: 'In Newtown, the best-lit rooms mix several kinds of light. In the kitchen, a general layer from above is paired with focused task light so the cook never works in shade. In a living room, a ceiling wash plus accent light on artwork or built-ins gives depth without glare. Hallways can take recessed fixtures that spread evenly. Bedrooms and baths get fixtures chosen to match the house, old or new, while basements and garages need light carried end to end. When a single light has simply quit, start by trying a new bulb, the switch and the breaker panel before planning anything bigger.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Newtown',

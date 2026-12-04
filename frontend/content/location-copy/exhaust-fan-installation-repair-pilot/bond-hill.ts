@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Census figures put close to half the housing in Bond Hill before 1940, with most of the remainder finished by 1960. Builders of that era gave a bathroom a window and called it done, so today’s fan was probably a later addition, and its duct often quits in the attic or inside a wall. Doubles and small apartment buildings make up a big part of the neighborhood, and nearly half are rented. We follow the airflow to its end and price the fix before we open any plaster.',
+    'Census figures put close to half the housing in Bond Hill before 1940, with most of the remainder finished by 1960. Builders of that era gave a bathroom a window and called it done, so today’s fan was probably a later addition, and its duct often quits in the attic or inside a wall. Doubles and small apartment buildings make up a big part of the neighborhood, and with nearly half the homes rented, an owner or manager is often the one calling about a damp bathroom. We follow the airflow to its end and price the fix before we open any plaster.',
   commonIntro:
     'In the older houses and doubles around Bond Hill, these are what people notice first:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const bondHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians start by watching the fan pull air and tracing where it sends it. Repairing yours wins when it makes sense. New fans are wired and vented to code at a price set ahead.',
+      'Our licensed electricians start by watching the fan pull air and tracing where it sends it, which shows whether yours is worth repairing. When it is, repair wins; when it isn’t, a new fan is wired and vented to code at a price set ahead.',
     sharedFaqs: [
       {
         q: 'How do you price a bathroom fan job in Bond Hill?',

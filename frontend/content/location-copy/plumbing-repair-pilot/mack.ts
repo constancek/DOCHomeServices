@@ -4,7 +4,7 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'Mack, once known as Dry Ridge, is a ridge-top stretch of Green Township where more than nine in ten homes are detached houses with the owners living in them. Census figures put the median year built at 1981, and about two in five went up in the 1980s and 1990s, so the original fill valves, shower cartridges and laundry connections are wearing out together. A busy family house finds the weak spot fast. Our plumber names the part and the fixed figure before taking anything apart.',
   emergencyParagraph:
-    'When a laundry hose bursts mid-wash or a toilet upstairs spills over, the water can come straight through the family room ceiling, costing more with every hour. Close the main, and keep grandparents off the wet floor. Pipes in outside walls can freeze in a hard cold snap. In Mack, most calls are seen the same day, weekends too.',
+    'When a laundry hose bursts mid-wash or a toilet upstairs spills over, the water can come straight through the family room ceiling, costing more with every hour, so close the main and keep grandparents off the wet floor. A hard cold snap brings its own version of this, since pipes in outside walls can freeze. In Mack, most calls are seen the same day, weekends too.',
   commonIntro:
     'On the family streets of Mack, these are the problems owners usually describe:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mack',
-        body: 'If a single faucet loses flow, unscrew its aerator and rinse out the grit. If the whole house loses flow, look at the main valve or the line that feeds the house. A bathroom sink that clogs again and again has a hair-packed trap or a problem further down. We pin down which, balance pressure where showers swing, and offer a yearly check, so the fix holds instead of coming back.',
+        body: 'If a single faucet loses flow, unscrew its aerator and rinse out the grit, since the trouble usually sits right at the spout. If the whole house loses flow, the cause is further back, at the main valve or the line that feeds the house. A bathroom sink that clogs again and again has a hair-packed trap or a problem further down. We pin down which of those you have, balance pressure where showers swing, and offer a yearly check, so the fix holds instead of coming back.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the cost of a plumbing repair in Mack?',
-        a: 'We diagnose first, then give one fixed figure for you to approve before work. The house and the job decide it, so changing a fill valve costs less than reaching a leak above a finished ceiling. A Saturday or Sunday visit carries no overtime.',
+        a: 'We diagnose first, then give one fixed figure for you to approve before work. The house and the job decide it, so changing a fill valve costs less than reaching a leak above a finished ceiling. The day of the week doesn’t change it, though: a Saturday or Sunday visit carries no overtime.',
       },
       {
         q: 'Is it better to repair or replace a running toilet in Mack?',

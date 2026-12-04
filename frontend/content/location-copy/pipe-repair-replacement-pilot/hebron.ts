@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Leaks around Hebron usually start at the parts that join pipe, rarely the pipe itself. Nearly half the housing here was built during the 2000s, per Census figures, and almost every home is a detached house its owner lives in. Two decades on, compression nuts loosen, angle stops seize and an outside faucet left with a hose attached cracks in its first deep freeze. In a house with a finished lower level, such drips stay hidden. You see the source and agree our price before any drywall is cut.',
+    'Leaks around Hebron usually start at the parts that join pipe, rarely the pipe itself. Nearly half the housing here was built during the 2000s, per Census figures, and almost every home is a detached house its owner lives in. Two decades on, compression nuts loosen, angle stops seize and an outside faucet left with a hose attached cracks in its first deep freeze. In a house with a finished lower level, such drips stay hidden behind drywall, so we pin down the source before anything is opened. You see it and agree our price before any drywall is cut.',
   emergencyParagraph:
-    'Once a supply line bursts, water keeps coming until the main valve is closed. The average January low around Cincinnati sits near 23°F, enough to split a hose bib line inside a wall. Mold creeping into wet drywall hits asthmatic lungs hardest. One of our plumbers can usually reach you in Hebron within the day, weekend or weekday.',
+    'Once a supply line bursts, water keeps coming until the main valve is closed. Cold makes this more likely here: the average January low around Cincinnati sits near 23°F, enough to split a hose bib line inside a wall. Water left in that wall soaks the drywall, and the mold that follows hits asthmatic lungs hardest. One of our plumbers can usually reach you in Hebron within the day, weekend or weekday.',
   commonIntro:
     'In Hebron, newer houses show pipe trouble differently from older ones. These are the signs we see most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Hebron',
-        body: 'Most houses in Hebron were built after 1990, so pipe damage here comes from wear at connections and from cold, rarely from corroded pipe. Shutoff valves and fixture connections wear out after a couple of decades. Hose bibs freeze when a hose is left on. A fitting that wasn’t fully seated during construction can start dripping years later. Drain lines can clog and crack if store-bought cleaners are used on them again and again. The few older houses in the area may have galvanized supply pipe. We confirm the cause first, because the fix differs with each.',
+        body: 'Most houses in Hebron were built after 1990, so pipe damage here comes from wear at connections and from cold, rarely from corroded pipe. Shutoff valves and fixture connections wear out after a couple of decades, and hose bibs freeze when a hose is left on. Some leaks trace back to the build itself, since a fitting that wasn’t fully seated during construction can start dripping years later. On the drain side, lines can clog and crack if store-bought cleaners are used on them again and again, and the few older houses in the area may still have galvanized supply pipe. We confirm the cause first, because the fix differs with each.',
       },
       {
         title: 'Pipe Repair or Replacement in Hebron',
@@ -54,7 +54,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'Can chemical drain openers damage plumbing in a newer house in Hebron?',
-        a: 'They can, mostly with repeated use. Store-bought openers eat at any pipe that has weakened and sometimes do more harm than the clog, and one that fails to clear the blockage leaves caustic liquid sitting in the trap. A camera look shows what is actually stuck so it can be cleared.',
+        a: 'They can, mostly with repeated use. Store-bought openers eat at any pipe that has weakened and sometimes do more harm than the clog, and one that fails to clear the blockage leaves caustic liquid sitting in the trap. Rather than pour in another bottle, we take a camera look to see what is actually stuck so it can be cleared.',
       },
     ],
   },

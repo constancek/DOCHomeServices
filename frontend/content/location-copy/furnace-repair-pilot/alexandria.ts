@@ -29,11 +29,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Start with the thermostat: heat mode, good batteries. Then the furnace’s service switch on the cabinet or the wall next to it should be on, and the breaker set. A filter gone grey gets replaced. Push the front panel until it seats, since its door switch keeps a lot of furnaces off. If the house warms after that, cancel the visit. Phone us when the unit fires and cuts out every few minutes or the breaker refuses to stay set. With a gas odor, leave without touching anything electrical and ring the gas company from the yard. With a carbon monoxide alarm, everybody goes outside first.',
+        body: 'Start with the thermostat: it should be in heat mode with good batteries. Then make sure the furnace’s service switch, on the cabinet or the wall next to it, is on and the breaker is set. A filter gone gray gets replaced, and the front panel needs a push until it seats, since its door switch keeps a lot of furnaces off. If the house warms after that, cancel the visit. Phone us when the unit fires and cuts out every few minutes or the breaker refuses to stay set. With a gas odor, leave without touching anything electrical and ring the gas company from the yard. With a carbon monoxide alarm, everybody goes outside first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Alexandria?',
-        body: 'Ignore the date on the deed and look at the furnace. Plenty of 1990s Alexandria houses have already had a second furnace put in, and when a newer unit loses an igniter, blower motor or element, fixing it is the sensible call. A cracked heat exchanger puts safety ahead of money, since carbon monoxide can escape through it, so that furnace comes out. Campbell County issues the permit for the new one, and we file it. Earlier on, the Duke Energy Kentucky or Owen Electric bill tends to flag trouble first, when a heat pump keeps leaning on its backup strips or an electric furnace runs and runs.',
+        body: 'Ignore the date on the deed and look at the furnace. Plenty of 1990s Alexandria houses have already had a second furnace put in, and when a newer unit loses an igniter, blower motor or element, fixing it is the sensible call. Trouble often shows up on the Duke Energy Kentucky or Owen Electric bill before anything breaks, when a heat pump keeps leaning on its backup strips or an electric furnace runs and runs. A cracked heat exchanger is another matter, because carbon monoxide can escape through it, so safety comes ahead of money and that furnace comes out. Campbell County issues the permit for the new one, and we file it.',
       },
     ],
     whyTitle: 'Why Alexandria Homeowners Call Us',
@@ -42,7 +42,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Alexandria?',
-        a: 'Testing comes first, because the failed part sets the price. A single element or igniter in an Alexandria furnace is a modest repair, while a control board or blower motor runs higher. You get one flat figure to approve before we pick up a tool, and Saturday or Sunday visits are priced like any weekday.',
+        a: 'Testing comes first, because the failed part sets the price. Replacing a single element or igniter in a furnace in Alexandria is a modest repair, while a control board or blower motor runs higher. You get one flat figure to approve before we pick up a tool, and Saturday or Sunday visits are priced like any weekday.',
       },
       {
         q: 'Is it worth repairing an older furnace in Alexandria?',

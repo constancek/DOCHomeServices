@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'In Alexandria, housing skews new. Census figures give a median build year of 1994 and show 35.1% of houses dating from 2000 on, and almost every one is owner-occupied. Ductless equipment here tends to sit over a garage in a bonus room, down in a finished basement, or in a sunroom added to a subdivision house after closing. Depending on the street, power comes from Duke Energy Kentucky or Owen Electric. Our technician diagnoses it, then hands you one number to accept or decline before a screw turns.',
+    'In Alexandria, housing skews new. Census figures give a median build year of 1994 and show 35.1% of houses dating from 2000 on, and almost every one is owner-occupied. Ductless equipment here tends to sit over a garage in a bonus room, down in a finished basement, or in a sunroom added to a subdivision house after closing. Power to those heads comes from Duke Energy Kentucky or Owen Electric, depending on the street. Our technician diagnoses the problem, then hands you one number to accept or decline before a screw turns.',
   emergencyParagraph:
-    'July highs average 86F, per the National Weather Service, and rooms over a garage bake past that. When a wall unit dies where a grandparent, a newborn or someone with asthma sleeps, call. Water spilling out, or a breaker that won’t hold, means you should kill the circuit. Most calls in Alexandria are seen that day, Saturdays and Sundays included.',
+    'July highs average 86F, per the National Weather Service, and rooms over a garage bake past that, so a dead wall unit can turn a bedroom into a hazard. When one fails where a grandparent, a newborn or someone with asthma sleeps, call. If water is spilling out of the head or a breaker won’t hold, kill the circuit first. Most calls in Alexandria are seen that day, Saturdays and Sundays included.',
   commonIntro:
     'In Alexandria, ductless systems mostly serve rooms the central system struggles to reach. These problems bring us out most often.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners in Alexandria can rule out several things before booking. Dead remote batteries top the list, followed by a remote parked on fan when it should read cool, heat or dry. Next, confirm the panel breaker and the outdoor disconnect, usually a gray box on the siding, are both on. The indoor unit hides mesh filters under its front cover, so rinse those in the laundry sink and air-dry them. Sweep grass clippings and snow off the outdoor coil. After a storm outage, reset the circuit. Dripping, frosted copper, a musty odor, rattling or a code that reappears is our cue, and you okay the repair price first.',
+        body: 'Owners in Alexandria can rule out several things before booking. Dead remote batteries top the list, followed by a remote parked on fan when it should read cool, heat or dry. Next, confirm the panel breaker and the outdoor disconnect, usually a gray box on the siding, are both on. The indoor unit hides mesh filters under its front cover, so rinse those in the laundry sink and let them air-dry, and sweep grass clippings and snow off the outdoor coil. If the unit quit after a storm outage, reset the circuit. Dripping, frosted copper, a musty odor, rattling or a code that reappears is our cue to come out, and you okay the repair price first.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Alexandria',

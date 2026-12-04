@@ -35,20 +35,20 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Fort Thomas',
-        body: 'With the January low around 23°F, every joint outside has to ride out frost, so each run we add starts at a GFCI and each splice is sealed in a box made for weather. If no outdoor receptacle is handy, cable leaves through a soffit or a thin cut down the lawn, priced before we begin. A switch indoors can run it all. The city’s General Services Department issues electrical permits, and we file where needed.',
+        body: 'With the January low around 23°F, every joint outside has to ride out frost, so each run we add starts at a GFCI and each splice is sealed in a box made for weather. If no outdoor receptacle is handy, cable leaves through a soffit or a thin cut down the lawn, priced before we begin, and a switch indoors can run it all. The city’s General Services Department issues electrical permits, and we file where needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who light the stairs first and plan the rest around your evenings on the deck. Each circuit starts at a GFCI on cable built for weather, every lamp suits its spot, and the price is written first.',
+      'Our licensed electricians light the stairs first and plan the rest around your evenings on the deck. Each circuit starts at a GFCI on cable built for weather, every lamp suits its spot, and the price is written down before work begins.',
     sharedFaqs: [
       {
         q: 'What does deck or porch lighting cost in Fort Thomas?',
-        a: 'Lamps and fixtures are one part. Beyond that it turns on whether a live receptacle is already handy, how far cable must drop down the yard from the panel, and whether a switch goes indoors. One flat rate is agreed first, and qualifying homeowners can finance it.',
+        a: 'Lamps and fixtures are one part of the price. Beyond that it turns on whether a live receptacle is already handy, how far cable must drop down the yard from the panel, and whether a switch goes indoors. One flat rate is agreed first, and qualifying homeowners in Fort Thomas can finance it.',
       },
       {
         q: 'How long does a patio lighting job take in Fort Thomas?',
-        a: 'Most patio installs are done in a single day. On a stepped deck the cable follows the framing down each level, which keeps the lawn intact. If a soffit panel or a strip of turf has to open, we show you where beforehand.',
+        a: 'Most patio installs are done in a single day. On a stepped deck the cable follows the framing down each level rather than cutting across the yard, which keeps the lawn intact. If a soffit panel or a strip of turf does have to open, we show you where beforehand.',
       },
       {
         q: 'How do deck lights in Fort Thomas hold up in wet weather?',

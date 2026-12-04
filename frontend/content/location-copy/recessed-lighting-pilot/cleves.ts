@@ -31,15 +31,15 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Cleves',
-        body: 'People usually phone us because the spot they use most is the darkest, whether that’s the cutting board, a recliner or the stairs down to the basement. We walk through it together, peek above the ceiling and sketch where light should land. Placement does most of the work. Leave gaps too wide and dark bands show up; pack cans tight and the room glares. From the sketch, we suggest a fixture count, choose housings, wire, hang and test them. For an existing light that blinks, try a new bulb and check the dimmer is rated for LED loads.',
+        body: 'People usually phone us because the spot they use most is the darkest, whether that’s the cutting board, a recliner or the stairs down to the basement. We walk through it together, peek above the ceiling and sketch where light should land. Placement does most of the work, because gaps left too wide show up as dark bands and cans packed tight make the room glare. From the sketch, we suggest a fixture count, choose housings, wire, hang and test them. If the trouble is an existing light that blinks rather than a dark spot, try a new bulb and check the dimmer is rated for LED loads.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Cleves',
-        body: 'Newer houses around Cleves often have a loose-fill attic directly over the top floor, so any can buried there must be rated for insulation contact. A bonus room over an attached garage may sit on a fire-rated ceiling, and that one gets a plan before any hole. The existing circuit gets a load check, and plenty of jobs end up with a dedicated run. We keep the original cable protected while fishing new wire. A ceiling stripped for remodeling is easier than finished drywall, and we pull the permit where one is needed.',
+        body: 'Newer houses around Cleves often have a loose-fill attic directly over the top floor, so any can buried there must be rated for insulation contact. A bonus room over an attached garage may sit on a fire-rated ceiling, and that one gets a plan before any hole is cut. The existing circuit gets a load check before new lights are added to it, and plenty of jobs end up with a dedicated run. While fishing the new wire, we keep the original cable protected. A ceiling stripped for remodeling is easier to work in than finished drywall, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Cleves',
-        body: 'Along kitchen counters in Cleves, LED downlights give steady, shadow-free light for chopping and washing up. In a finished lower level, thin LED panels sit nearly flush and leave headroom alone. Hallways brighten evenly from end to end. Bathrooms take a trim listed for damp locations. LEDs pull less power than incandescent bulbs and go years between swaps, which suits a stairwell ceiling nobody wants to reach.',
+        body: 'Along kitchen counters in Cleves, LED downlights give steady, shadow-free light for chopping and washing up. Each room asks for something a little different. In a finished lower level, thin LED panels sit nearly flush and leave headroom alone, hallways brighten evenly from end to end, and bathrooms take a trim listed for damp locations. Throughout, LEDs pull less power than incandescent bulbs and go years between swaps, which suits a stairwell ceiling nobody wants to reach.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Recessed Lighting',

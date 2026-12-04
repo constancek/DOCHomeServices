@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'Does each side of a double I rent out in Reading need its own surge protector?',
-      a: 'With two panels, yes, one device apiece, because each protects only its own circuits. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases, so the owner approves and books the job, and tenants may add plug-in strips whenever they like.',
+      a: 'With two panels, yes, one device apiece, because each protects only the circuits fed from its own panel. Since both sides are rented, the decision sits with the owner: Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases, so the owner approves and books the job, and tenants on either side may still add plug-in strips whenever they like.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Reading',
-        body: 'A tenant in one of the city’s apartments, or a household that would only miss the TV and a laptop, can stop at two sturdy outlet strips, and we tell people that before any quote. The panel device is worth its price in a house that has added central air, a furnace with a control board, appliances with electronics inside and a tangle of Wi-Fi gadgets, and strips still keep watch over the delicate pieces. Rule out two things before spending. Frequent flicker or tripping can trace to a wiring or panel fault, which we chase first. A strip that soaked up a big hit may be finished.',
+        body: 'A tenant in one of the city’s apartments, or a household that would only miss the TV and a laptop, can stop at two sturdy outlet strips, and we tell people that before any quote. The panel device earns its price in a house that has added central air, a furnace with a control board, appliances with electronics inside and a tangle of Wi-Fi gadgets, and even there the strips still keep watch over the delicate pieces. Before spending on either, rule out two things. Frequent flicker or tripping can trace to a wiring or panel fault, which we chase first, and a strip that soaked up a big hit may already be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Reading',

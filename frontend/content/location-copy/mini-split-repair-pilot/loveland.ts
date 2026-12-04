@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Outside the old downtown along the Little Miami, Loveland is mostly hillside subdivisions. Census figures show 58.6% of homes date from 1980 or later and just 5.4% from before 1940. That puts most of our ductless repairs in a room over the garage, a walkout lower level or a sunroom the central system can’t keep comfortable. In the few older downtown houses, heads were retrofitted with copper run up an exterior wall. Either way, our technician isolates the failure and sets one price for you to accept first.',
   emergencyParagraph:
-    'National Weather Service normals put the July high at 86F, and a room above the garage overshoots that badly once its head fails. Elderly relatives, toddlers and anyone unwell suffer soonest. A head leaking into the ceiling below or any hint of burning means trip the breaker. Most calls get seen that day, Saturdays and Sundays as well.',
+    'National Weather Service normals put the July high at 86F, and a room above the garage overshoots that badly once its head fails, with elderly relatives, toddlers and anyone unwell suffering soonest. If the head is leaking into the ceiling below or you catch any hint of burning, trip the breaker and leave it off. Most calls get seen that day, Saturdays and Sundays as well.',
   commonIntro:
     'Nearly all ductless calls we run in Loveland are to houses built since 1980, where a head or two covers whatever the main system misses. Four faults top the list.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Loveland',
-        body: 'Look at the unit itself. Many mini-splits here went in during remodels over the past twenty years, and on those a new fan motor, a replaced sensor, a resealed flare fitting or a cleared drain is usually money well spent. Once a compressor seizes, a coil leaks, a board goes out of production or the same head keeps failing, we write a replacement price beside the repair price. You compare and decide. Inside city limits a replacement goes on the Building & Zoning permit, and near the historic downtown we check with the city first in case review applies.',
+        body: 'Look at the unit itself. Many mini-splits here went in during remodels over the past twenty years, and on those a new fan motor, a replaced sensor, a resealed flare fitting or a cleared drain is usually money well spent. The math changes once a compressor seizes, a coil leaks, a board goes out of production or the same head keeps failing, and then we write a replacement price beside the repair price so you can compare and decide. Inside city limits a replacement goes on the Building & Zoning permit, and near the historic downtown we check with the city first in case review applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Mini-Split Repair',

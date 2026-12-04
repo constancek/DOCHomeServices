@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'In Monfort Heights, the housing comes from three eras in roughly equal measure, postwar, the 1960s and 1970s, and after 2000, and Census figures put the median at 1975. The postwar houses got very few receptacles per room, so family rooms lean on extension cords. Newer builds mostly want additions, such as a GFCI for the garage freezer or USB ports at the kitchen counter. Our electrician tests the receptacle, circuit and panel, says if a reset cured it, and quotes a firm price before work.',
   emergencyParagraph:
-    'Don’t sit on a switch or receptacle that’s hot, blackened or throwing sparks, a plate that gave someone a jolt, or a breaker that keeps dropping after you reset it. If the floor by the panel is dry, cut that circuit there. Smoke means everyone out and a 911 call. Most calls get us out the same day, weekends included.',
+    'Don’t wait on a switch or receptacle that’s hot, blackened or throwing sparks, a plate that gave someone a jolt, or a breaker that keeps dropping after you reset it. If the floor by the panel is dry, cut that circuit there so nothing on it stays live. If you see smoke, everyone gets out and someone calls 911. Most calls get us out the same day, weekends included.',
   commonIntro: 'Across Monfort Heights, most calls start with one of these four.',
   localFaqs: [
     {

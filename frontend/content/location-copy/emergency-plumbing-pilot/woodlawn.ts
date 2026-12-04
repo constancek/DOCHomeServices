@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'In Woodlawn, the typical emergency call is water crossing from one apartment into another, usually a toilet supply or washer hose that fails upstairs and stains the ceiling beneath. Half the village’s homes sit in large apartment buildings and two in three households rent. The Census median is 1987, so worn hoses and frozen lines cause more trouble than tired pipe. Tenants, owners and managers can all use this page. We stop the flow, and the owner approves a flat price.',
+    'In Woodlawn, the typical emergency call is water crossing from one apartment into another, usually a toilet supply or washer hose that fails upstairs and stains the ceiling beneath. That pattern matches how the village is built, with half its homes in large apartment buildings and two in three households renting. The Census median year built is 1987, so worn hoses and frozen lines cause more trouble here than tired pipe. Because the person who finds the leak is often not the person who pays for it, tenants, owners and managers can all use this page. We stop the flow first, and the owner approves a flat price for the repair.',
   emergencyParagraph:
-    'Water dripping through the ceiling of a child’s room, or sewage rising in a tub where kids bathe, worsens each hour. Exterior-wall line can freeze and split in a hard cold snap. When you notice gas, get out first and phone 911 or the gas utility after. Most calls in Woodlawn get a plumber that day, weekends too.',
+    'Water dripping through the ceiling of a child’s room, or sewage rising in a tub where kids bathe, worsens each hour, so don’t wait it out. In a hard cold snap, line in an exterior wall can freeze and split and start that dripping. If you notice gas, get out first and phone 911 or the gas utility after. Most calls in Woodlawn get a plumber that day, weekends too.',
   commonIntro:
     'Apartments make up about half the housing in the village, so these four lead our calls.',
   localFaqs: [

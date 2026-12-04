@@ -27,7 +27,7 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Turpin Hills',
-        body: 'Family houses on these hillside streets get planned a room at a time, each one matched to its purpose. Above the island and counters, pendants or recessed cans aim brightness at the chopping board. Dens and living rooms take a wash across the space plus accents on built-ins or a fireplace. Bedrooms and baths get fixtures that fit their look, entries and stairs get light that reaches the floor, and a garage or basement gets coverage pushed into the corners. It all lands in one drawing for the house. When a light goes out, try a working bulb, flip the switch and check the panel.',
+        body: 'Family houses on these hillside streets get planned a room at a time, each one matched to its purpose. Above the island and counters, pendants or recessed cans aim brightness at the chopping board. Dens and living rooms take a wash across the space plus accents on built-ins or a fireplace. Bedrooms and baths get fixtures that fit their look, entries and stairs get light that reaches the floor, and a garage or basement gets coverage pushed into the corners. It all lands in one drawing for the house. Should a light go out down the road, try a working bulb, flip the switch and check the panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Turpin Hills',
@@ -35,7 +35,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Turpin Hills',
-        body: 'Lots of houses here still wear their original fixtures with older, wasteful bulbs. Moving to LED fixtures lowers the electricity those rooms use and spaces out bulb changes a long way, a sensible fit for a den, kitchen or finished lower level that stays bright through the evening. Less time on a ladder over the stairwell or island also means less long-term upkeep.',
+        body: 'Lots of houses here still wear their original fixtures with older, wasteful bulbs. Moving to LED fixtures lowers the electricity those rooms use and spaces out bulb changes a long way, which suits a den, kitchen or finished lower level that stays bright through the evening. Fewer changes also mean less time on a ladder over the stairwell or island, so long-term upkeep drops along with the bill.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Indoor Lighting',

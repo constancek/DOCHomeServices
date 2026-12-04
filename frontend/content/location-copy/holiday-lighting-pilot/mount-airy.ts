@@ -27,15 +27,15 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Mount Airy',
-        body: 'A 1960s house offers breadth instead of height, and we use all of it. One unbroken run traces the eaves from gable to gable, then the hedges along the foundation pick up the glow below. A yard tree gets wrapped trunk to crown where it can be reached, and stakes can mark the driveway or the path to the stoop. Garland and a lit wreath dress the door. You settle on bright color or soft white and tell us where the eye should land. Even gaps matter most on a wide front, so we measure them. Our sets are commercial grade, unlike bargain strings that sputter by Christmas.',
+        body: 'A 1960s house offers breadth instead of height, and we use all of it. One unbroken run traces the eaves from gable to gable, then the hedges along the foundation pick up the glow below. A yard tree gets wrapped trunk to crown where it can be reached, and stakes can mark the driveway or the path to the stoop, while garland and a lit wreath dress the door. You settle on bright color or soft white and tell us where the eye should land. Even gaps matter most on a wide front, so we measure them, and the sets we hang are commercial grade, unlike bargain strings that sputter by Christmas.',
       },
       {
         title: 'Safe Holiday Light Installation in Mount Airy',
-        body: 'A single-level roof still puts someone on a ladder over frozen ground, and that someone should be on our crew. We come by first, sketch the design with you and agree a price. Hanging day follows, and most homes are a single day. Fasteners go on firm enough to ride out gusts and wet December snow. NOAA logs about 100 nights a year at or below freezing at the airport, and icy shingles end roof work for us too. Openings shrink from November onward, so reserve early.',
+        body: 'A single-level roof still puts someone on a ladder over frozen ground, and that someone should be on our crew. We come by first to sketch the design with you and agree a price, and hanging day follows, with most homes done in a single day. Fasteners go on firm enough to ride out gusts and wet December snow. Weather limits the calendar, though: NOAA logs about 100 nights a year at or below freezing at the airport, and icy shingles end roof work for us too, so openings shrink from November onward and you should reserve early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Airy',
-        body: 'Stretched across a wide ranch, a display draws more than one exterior plug will tolerate, so we parcel it among several circuits, add GFCI protection on every outside run and join everything with weather-rated fittings. Should part of it fade out, hit the GFCI reset and peek at the breaker. Retire any string with a split socket or a hot plug. Mid-season fixes are on us, and removal is penciled in at signup.',
+        body: 'Stretched across a wide ranch, a display draws more than one exterior plug will tolerate, so we parcel it among several circuits, add GFCI protection on every outside run and join everything with weather-rated fittings. Should part of it fade out during the season, hit the GFCI reset and peek at the breaker, and retire any string with a split socket or a hot plug rather than keep it lit. Mid-season fixes beyond that are on us, and removal is penciled in at signup so the display comes down on schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Airy Choose Us for Holiday Lighting',

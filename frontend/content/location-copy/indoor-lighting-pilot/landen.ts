@@ -8,7 +8,7 @@ export const landen: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should I redo the lighting when I remodel my kitchen in Landen?',
-      a: 'A remodel is the ideal moment. With cabinets and worktops already coming out, we can aim focused light at every prep surface, hang pendants or set recessed fittings above an island and shift switches somewhere sensible. Doing it alongside the remodel spares you cutting into a finished ceiling later. You sign off on the layout and figure first.',
+      a: 'A remodel is the ideal moment. With cabinets and worktops already coming out, we can aim focused light at every prep surface, hang pendants or set recessed fittings above an island and shift switches somewhere sensible. Doing it alongside the remodel spares you cutting into a finished ceiling later, and you sign off on the layout and figure before any of that wiring starts.',
     },
     {
       q: 'Can you update lighting in a townhouse or condo in Landen?',
@@ -35,7 +35,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Landen',
-        body: 'Original fittings in many subdivisions here were made for older, wasteful bulbs. LED fittings pull less electricity and keep going longer, which suits kitchens, family rooms and finished basements that glow through the evening. Lower upkeep matters most beneath tall ceilings, where reaching a dead bulb is awkward. We pick LED fittings that match each room’s style rather than one look throughout.',
+        body: 'Original fittings in many subdivisions here were made for older, wasteful bulbs. LED fittings pull less electricity and keep going longer, which suits kitchens, family rooms and finished basements that glow through the evening. That lower upkeep matters most beneath tall ceilings, where reaching a dead bulb is awkward. We pick LED fittings that match each room’s style rather than one look throughout the house.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Indoor Lighting',
@@ -44,11 +44,11 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will new indoor lighting cost in Landen?',
-        a: 'Fittings set part of it. The remainder rests on box upgrades, whether some room needs a dedicated circuit or rewiring, and how many rooms you fold in. After a walkthrough we name one fixed figure for your approval, and homeowners who qualify can spread payments over time.',
+        a: 'The fittings you choose set part of the price. The remainder rests on box upgrades, whether some room needs a dedicated circuit or rewiring, and how many rooms you fold in. After a walkthrough we name one fixed figure for your approval, and homeowners who qualify can spread payments over time.',
       },
       {
         q: 'How do you choose lighting for different rooms?',
-        a: 'Each room’s purpose decides. Worktops want concentrated light, a family room wants a soft overall glow with accents, and cellars or garages want an even spread without murky corners. That becomes a bespoke drawing suited to every room’s character.',
+        a: 'Each room’s purpose decides. Worktops want concentrated light, a family room wants a soft overall glow with accents, and cellars or garages want an even spread without murky corners. Once we know what each room is used for, we turn those needs into a bespoke drawing suited to every room’s character.',
       },
       {
         q: 'Can older or altered wiring limit my lighting choices?',

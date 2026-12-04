@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Photos come before anything else at a storm-dark house in Southgate, since your insurer will ask for them and they show whether we’re fixing a mast or rebuilding the whole service. Census figures put the median home at 1968, and nearly three in ten predate 1940, so some still carry a rooftop mast and an older panel where damage spreads quietly. About two in five homes sit in apartment buildings. You approve our price before work begins.',
+    'Photos come before anything else at a storm-dark house in Southgate, since your insurer will ask for them and they show whether we’re fixing a mast or rebuilding the whole service. Census figures put the median home at 1968, and nearly three in ten predate 1940, so some still carry a rooftop mast and an older panel where damage spreads quietly. Others are among the two in five homes that sit in apartment buildings. Whatever the building, you approve our price before work begins.',
   emergencyParagraph:
-    'No power after a storm means a cold or stuffy house in Southgate and a sump pump sitting idle, perhaps with rain still falling. A wire on the ground calls for 911 and your utility, right away. Schedules fill within hours the morning after, but most households still get a visit from us that day, including Saturdays and Sundays.',
+    'No power after a storm means a cold or stuffy house in Southgate and a sump pump sitting idle, perhaps with rain still falling. A wire on the ground calls for 911 and your utility right away, before anything else. After that, call us early, because schedules fill within hours the morning after, though most households still get a visit from us that day, including Saturdays and Sundays.',
   commonIntro:
     'Prewar houses, 1980s builds and many apartment blocks share these streets, and these are storm repairs we carry out in Southgate:',
   localFaqs: [
     {
       q: 'What should I do when my apartment in Southgate stays without power?',
-      a: 'Message your landlord or property manager in writing, adding photos of the meter or mast only if you can snap them safely. The owner hires the repair. Where a building shares one meter bank, its association or owner may need to approve exterior work before we start.',
+      a: 'Message your landlord or property manager in writing, adding photos of the meter or mast only if you can snap them safely, because the owner is the one who hires the repair. Where a building shares one meter bank, its association or owner may also need to approve exterior work before we start.',
     },
     {
       q: 'Is a mast running through the roof harder to fix on my older house in Southgate?',
@@ -29,11 +29,11 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Southgate',
-        body: 'Sitting in a dark living room in Southgate, you can count lit porches along the block. If yours is the only house out, the fault nearly always lies with gear the homeowner owns, namely mast, weatherhead, service cable, meter box and panel. Your utility restores its lines but won’t energise a ripped box or crooked mast until a licensed electrician has rebuilt it and an inspector has blessed the work. We photograph the scene, repair it, pull the permit, set up the inspection, and hand the utility its paperwork.',
+        body: 'Sitting in a dark living room in Southgate, you can count lit porches along the block. If yours is the only house out, the fault nearly always lies with gear the homeowner owns, namely mast, weatherhead, service cable, meter box and panel. Your utility restores its lines but won’t energize a ripped box or crooked mast until a licensed electrician has rebuilt it and an inspector has blessed the work. That gap between the utility and the inspector is the part we close: we photograph the scene, repair it, pull the permit, set up the inspection, and hand the utility its paperwork.',
       },
       {
         title: 'Storm Safety Before the Repair in Southgate',
-        body: 'Downed wire in Southgate gets treated as live, however harmless it seems. Children and the dog stay in, and whatever branch is draped across it stays put. Dial 911 and the utility before thinking about an electrician. Portable generators belong outdoors, a good distance from doors and windows, with each appliance on its own cord. Patched into an outlet or panel minus a transfer switch, a generator sends current back toward the street and can kill a lineworker. When the main breaker refuses to hold after one reset, give up on it. Tell us about the meter or mast before clearing debris.',
+        body: 'Downed wire in Southgate gets treated as live, however harmless it seems. Children and the dog stay in, whatever branch is draped across it stays put, and you dial 911 and the utility before thinking about an electrician. Generators are the next danger. Portable ones belong outdoors, a good distance from doors and windows, with each appliance on its own cord, because a generator patched into an outlet or panel without a transfer switch sends current back toward the street and can kill a lineworker. When the main breaker refuses to hold after one reset, give up on it, and tell us about the meter or mast before clearing debris.',
       },
       {
         title: 'Surge Damage After a Storm in Southgate',
@@ -50,7 +50,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'What does an adjuster need from me after storm damage in Southgate?',
-        a: 'Homeowner-side damage is an insurance question for your own carrier, not something the utility handles. The adjuster usually wants untouched-damage photos plus an itemised invoice. We photograph as soon as we arrive and break the invoice down line by line. Qualifying homeowners can finance, too.',
+        a: 'Damage on the homeowner side is a question for your own insurance carrier, not something the utility handles. The adjuster usually wants photos of the damage before anything is touched, plus an itemized invoice, so we photograph as soon as we arrive and break the invoice down line by line. Qualifying homeowners can finance the repair, too.',
       },
       {
         q: 'How fast will you get to Southgate after a storm passes?',

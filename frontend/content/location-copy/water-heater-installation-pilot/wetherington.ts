@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Wetherington grew up around its golf club from the early 1990s on, and Census figures show 41.1% of its homes went up in 2000 or later. A new water heater here is rarely about corroded flue pipe or seized valves. It’s about a builder tank that has run its course, usually in a basement or garage with easy access, in a house the owner lives in. Gas service is common. If a part will put yours right, we’ll say so. If not, you sign off on one fixed figure.',
+    'Wetherington grew up around its golf club from the early 1990s on, and Census figures show 41.1% of its homes went up in 2000 or later. A new water heater here is rarely about corroded flue pipe or seized valves. It’s about a builder tank that has run its course, usually in a basement or garage with easy access, in a house the owner lives in, and with gas service common, many of those tanks burn gas. If a part will put yours right, we’ll say so, and if not, you sign off on one fixed figure.',
   emergencyParagraph:
-    'Water pooling by the heater: turn the cold feed handle above it, then the gas cock or breaker. Any gas smell: everyone out, nothing switched or relit, the gas company called from the yard. Carbon monoxide alarm: clear the house. With a newborn or grandparent at home, hot water can’t wait long; we swap most tanks that day, weekends included.',
+    'If water is pooling by the heater, turn the cold feed handle above it, then the gas cock or breaker. If you smell gas, get everyone out, leave every switch and pilot alone, and call the gas company from the yard. A carbon monoxide alarm means clearing the house right away. With a newborn or grandparent at home, hot water can’t wait long, and we swap most tanks that day, weekends included.',
   commonIntro:
     'Most calls in Wetherington are original or second tanks in 1990s and 2000s houses. These are the signs:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Wetherington',
-        body: 'Gas lines run to many houses in Wetherington, so a gas tank usually gives way to another gas tank once we’ve tested the line and checked the draft in the flue. All-electric homes stay electric. The size depends on who lives there, how many bathrooms run at the same moment, and the morning schedule. We pull the permit where one is needed and the old tank leaves on our truck. Tankless is right for a few houses, and if yours is one we’ll say so, without pressure. A failed thermocouple or gas valve costs less to fix than a heater to replace, and we’ll tell you.',
+        body: 'Gas lines run to many houses in Wetherington, so a gas tank usually gives way to another gas tank once we’ve tested the line and checked the draft in the flue. All-electric homes stay electric. The size depends on who lives there, how many bathrooms run at the same moment, and the morning schedule. We pull the permit where one is needed and the old tank leaves on our truck. Tankless is right for a few houses, and if yours is one we’ll say so, without pressure. Replacement isn’t always the answer either: a failed thermocouple or gas valve costs less to fix than a heater to replace, and we’ll tell you when that’s the case.',
       },
       {
         title: 'Financing a New Water Heater in Wetherington',
@@ -42,7 +42,7 @@ export const wetherington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Water Heater Installation',
     whyParagraph:
-      'Homeowners in Wetherington want the job done once and done cleanly. We send licensed, background-checked technicians, quote one fixed figure before work, charge no overtime, and have been family owned since 1993.',
+      'Homeowners in Wetherington want the job done once and done cleanly, and every install is set up around that. We send licensed, background-checked technicians, quote one fixed figure before work and charge no overtime, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is a water heater replacement in Wetherington?',

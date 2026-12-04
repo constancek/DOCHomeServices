@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Madeira',
-        body: 'A 1950s ranch in Madeira was wired before central air and today’s kitchen were normal. Rewiring hands it the circuits it now needs, spreads the load so no wire overheats, and puts grounded receptacles in every room. Overloaded circuits and tired insulation raise the fire risk, and faulty wiring is a leading cause of house fires, so the safety gain is real. The system turns steadier, the wiring meets current code, and the house holds its value at sale. There’s room left for new HVAC equipment, smart devices, new lighting and bigger appliances.',
+        body: 'A 1950s ranch in Madeira was wired before central air and today’s kitchen were normal. Rewiring hands it the circuits it now needs, spreads the load so no wire overheats, and puts grounded receptacles in every room. Overloaded circuits and tired insulation raise the fire risk, and faulty wiring is a leading cause of house fires, so the safety gain is real. The system turns steadier, the wiring meets current code, and the house holds its value at sale. With the load spread properly, there’s also room left for new HVAC equipment, smart devices, new lighting and bigger appliances.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Madeira',
-        body: 'Plenty of ranches in Madeira need less than a full rewire, and testing shows which. Fresh kitchen lines, one room, a few runs that fail, or grounded receptacles for the two-slot ones are all partial work. If first-generation wiring is worn throughout, or knob-and-tube or aluminum turns up across the house, we put a whole-house figure next to the partial, including new breakers, circuits evened out and a larger panel when the present one is full. Then you decide. First check for a popped GFCI, which can darken other outlets, and whether the breaker stays on after one reset.',
+        body: 'Plenty of ranches in Madeira need less than a full rewire, and testing shows which. Fresh kitchen lines, one room, a few runs that fail, or grounded receptacles for the two-slot ones are all partial work. If first-generation wiring is worn throughout, or knob-and-tube or aluminum turns up across the house, we put a whole-house figure next to the partial, including new breakers, circuits evened out and a larger panel when the present one is full, and then you decide. Before you book, check for a popped GFCI, which can darken other outlets, and see whether the breaker stays on after one reset.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Madeira',
-        body: 'Families keep living in the house throughout. We plan the rewire room by room, warn you before each shutoff, and the written scope names every wall and ceiling we open. We take out the electrical permit and book the final inspection. Work runs inside the city’s posted construction hours, so there’s no Sunday noise on your street. Nobody has to move out for it.',
+        body: 'Families keep living in the house throughout, and nobody has to move out for it. We plan the rewire room by room and warn you before each shutoff, and the written scope names every wall and ceiling we open, so you know ahead of time where the work will be. We take out the electrical permit and book the final inspection, and the crew works inside the city’s posted construction hours, so there’s no Sunday noise on your street.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Home Rewiring',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'A house still dark among lit neighbours in California, after a storm, has nearly always lost a part its owner pays for, a mast, the meter box or the cable that feeds the panel. Nearly every home in this corner of the city, where the Little Miami runs into the Ohio, is a detached house with its own service, and Census figures date the median one to 1968. Older ones with a roof-mounted mast often hide damage beyond the tear you see. We photograph, then you approve a price.',
+    'A house still dark among lit neighbors in California after a storm has nearly always lost a part its owner pays for: a mast, the meter box or the cable that feeds the panel. Nearly every home in this corner of the city, where the Little Miami runs into the Ohio, is a detached house with its own service, and Census figures date the median one to 1968. On the older ones with a roof-mounted mast, the damage often runs past the tear you can see, so we photograph what we find, and you approve a price before any work.',
   emergencyParagraph:
-    'A storm outage stops the furnace or AC and, worse, the sump pump a basement in California leans on when the river rises. Report a wire in the road to 911 and Duke Energy Ohio and stay off it. The morning after is crowded, yet most households get an electrician that day, Saturday and Sunday alike.',
+    'A storm outage stops the furnace or AC and, worse, the sump pump a basement in California leans on when the river rises. Report a wire in the road to 911 and Duke Energy Ohio and stay off it while the utility deals with it. The morning after a storm is crowded with calls, yet most households get an electrician that day, Saturday and Sunday alike.',
   commonIntro:
     'Homes in California are almost all single-family houses, and the storm repairs we get called for there are these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in California',
-        body: 'Count a downed wire on Kellogg Avenue or a lawn in California as carrying current, however limp it lies. Give it a wide berth, keep kids and animals indoors, leave the branches tangled in it, and phone 911 and the utility before anybody else. Generators belong on open lawn, well off from doors, windows and the basement steps, feeding the freezer by cord. Wire that generator into a household socket or the panel without a transfer switch and the power runs backwards to the pole, where it can kill the lineman restoring Kellogg. A main that trips twice stays off. Then call us, and save the yard for later.',
+        body: 'Count a downed wire on Kellogg Avenue or a lawn in California as carrying current, however limp it lies. Give it a wide berth, keep kids and animals indoors, leave the branches tangled in it, and phone 911 and the utility before anybody else. If you run a generator while you wait, it belongs on open lawn, well off from doors, windows and the basement steps, feeding the freezer by cord. Wire that generator into a household socket or the panel without a transfer switch and the power runs backwards to the pole, where it can kill the lineman restoring Kellogg. Inside, a main that trips twice stays off. Once everyone is safe, call us, and save the yard for later.',
       },
       {
         title: 'Surge Damage After a Storm in California',
@@ -46,15 +46,15 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my house in California have no power when the street does?',
-        a: 'The utility restores Kellogg Avenue’s poles, its lines and your meter, and nothing more. A meter box, mast or weatherhead the storm has wrecked is yours, and the crew won’t energise it, so the house sits dark until a licensed electrician rebuilds it and the inspection is passed. We handle both halves of that, then the utility hooks you up.',
+        a: 'The utility restores Kellogg Avenue’s poles, its lines and your meter, and nothing more. A meter box, mast or weatherhead the storm has wrecked is yours, and the crew won’t energize it, so the house sits dark until a licensed electrician rebuilds it and the inspection is passed. We handle both halves of that, then the utility hooks you up.',
       },
       {
         q: 'What will the insurance adjuster ask for after a storm in California?',
-        a: 'Your adjuster will look for photos taken before the first bolt was turned and a bill listing each part and the labour. Storm damage past the meter, on the homeowner’s side, goes through your own insurance rather than the utility, so we photograph before touching anything. Financing is available to qualifying homeowners.',
+        a: 'Your adjuster will look for photos taken before the first bolt was turned and a bill listing each part and the labor. Those records carry weight because storm damage past the meter, on the homeowner’s side, goes through your own insurance rather than the utility, so we photograph before touching anything. Financing is also available to qualifying homeowners.',
       },
       {
         q: 'How soon after a storm can you get to California?',
-        a: 'Ring once the mast or meter looks wrong. After a storm the river neighbourhoods call all at once, and electricians and inspectors fill their diaries in order. Most still see one of our electricians that day, weekends too, and the repair rarely needs more than a single day.',
+        a: 'Ring as soon as the mast or meter looks wrong, because after a storm the river neighborhoods call all at once, and electricians and inspectors fill their calendars in order. Most still see one of our electricians that day, weekends too, and the repair rarely needs more than a single day.',
       },
     ],
   },

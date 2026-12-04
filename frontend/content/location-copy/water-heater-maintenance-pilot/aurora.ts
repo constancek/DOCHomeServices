@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Many houses in Aurora are old: Census figures put 38.8% at 1939 or earlier, and 21.9% sit in buildings of two to four units. That often means a basement heater with old venting, a drain valve that hasn’t turned in years and gas piping worth checking, sometimes with one tank per flat and the landlord deciding. Gas service is common here. Newer houses need only a drain, rod check and valve test. We set the price before work, and if a tank isn’t worth servicing, you’ll hear it from us.',
+    'Many houses in Aurora are old: Census figures put 38.8% at 1939 or earlier, and 21.9% sit in buildings of two to four units. In those older buildings, a service often means a basement heater with old venting, a drain valve that hasn’t turned in years and gas piping worth checking, sometimes with one tank per flat and the landlord deciding. Gas service is common here, so that piping check comes up often. Newer houses are simpler and need only a drain, rod check and valve test. Either way we set the price before work, and if a tank isn’t worth servicing, you’ll hear it from us.',
   commonIntro:
     'In the older parts of Aurora, a service call usually starts with one of these:',
   localFaqs: [
     {
       q: 'Our basement near the riverfront in Aurora took on water. Can you just service the water heater?',
-      a: 'No. Floodwater gets into gas valves, burners and wiring, so a heater that was submerged stays off until we’ve checked it as a repair job, not a flush. The National Weather Service puts riverfront buildings in Aurora among the places that flood when the Ohio runs high.',
+      a: 'No. Floodwater gets into gas valves, burners and wiring, so a heater that was submerged stays off until we’ve checked it as a repair job, not a flush. The risk is real this close to the river, since the National Weather Service puts riverfront buildings in Aurora among the places that flood when the Ohio runs high.',
     },
     {
       q: 'We own a two-family house in Aurora. Can you service both water heaters on one visit?',
@@ -35,7 +35,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Aurora',
-        body: 'Gas tanks get drained, have their anode pulled and their burner and flue checked; electric tanks swap the burner checks for element and thermostat tests. Tankless heaters are descaled with cleaning fluid run through the exchanger, and the inlet screen gets a rinse. Where a cellar has room, a tank usually stays a tank; tankless rates one line in the talk at replacement time.',
+        body: 'Gas tanks get drained, have their anode pulled and their burner and flue checked; electric tanks swap the burner checks for element and thermostat tests. Tankless heaters are descaled with cleaning fluid run through the exchanger, and the inlet screen gets a rinse. Where a cellar has room, a tank usually stays a tank, and tankless earns only a brief mention when replacement time comes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Book Water Heater Maintenance With Us',

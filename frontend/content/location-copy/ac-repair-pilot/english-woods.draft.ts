@@ -54,7 +54,7 @@ export const englishWoods: LocationServiceCopy = {
       },
       {
         q: 'Should an English Woods AC be repaired or replaced?',
-        a: 'That is CMHA’s call. Equipment under about 12 years old with one failed part is normally worth repairing, and older equipment with a dead compressor usually isn’t. After the Marquette Manor renovation, much of that tower’s equipment should be young enough that a repair is the likely answer.',
+        a: 'That is CMHA’s call, though the usual rule of thumb still applies. Equipment under about 12 years old with one failed part is normally worth repairing, and older equipment with a dead compressor usually isn’t. Since the Marquette Manor renovation, much of that tower’s equipment should be young enough that a repair is the likely answer.',
       },
       {
         q: 'Why is my English Woods apartment AC blowing warm air?',

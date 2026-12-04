@@ -4,7 +4,7 @@ export const california: LocationServiceCopy = {
   localParagraph:
     'In California, the neighborhood where the Little Miami empties into the Ohio, high river stages bring the emergency people here dread most, when backwater pushes into basements and up through floor drains along the low streets. Outside flood season, the calls are split supply lines and tired water heaters. Census figures put the median home at 1968, nearly every one a detached house and close to nine in ten owner-occupied. Our plumber stops the water first and agrees the flat price with you before the repair.',
   emergencyParagraph:
-    'River water mixing with sewage on a basement floor where the family does laundry, or a split line over a finished room, worsens by the hour. NOAA normals list about 100 freezing nights in a typical Cincinnati year, any of which can split pipe on a cold outside wall. Most homes in California see a plumber that day, weekends included.',
+    'River water mixing with sewage on a basement floor where the family does laundry, or a split line over a finished room, worsens by the hour. Cold weather adds a second risk, since NOAA normals list about 100 freezing nights in a typical Cincinnati year, any of which can split pipe on a cold outside wall. When either happens, most homes in California see a plumber that day, weekends included.',
   commonIntro:
     'River flooding and mid-century plumbing account for most emergencies in California, and these four top the list.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in California',
-        body: 'Backups rank next. With the Ohio high, the Little Miami can shove water back into low-lying basements near Eldorado Avenue and elsewhere, and on a dry day a choked main sends sewage up the floor drain or into a tub just as surely. Trouble at several fixtures together lives in the main line. A heater that sat in floodwater is often finished, while a tank leaking on an ordinary day gets repaired, replaced or a same-day installation. A sump pump dying mid-storm deserves a call before the water climbs. We make the house safe and draining first, then return for the permanent work.',
+        body: 'Backups rank next. With the Ohio high, the Little Miami can shove water back into low-lying basements near Eldorado Avenue and elsewhere, and on a dry day a choked main sends sewage up the floor drain or into a tub just as surely. When several fixtures act up together, the trouble lives in the main line rather than in one drain. Water heaters split the same way: a heater that sat in floodwater is often finished, while a tank leaking on an ordinary day gets repaired, replaced or a same-day installation. A sump pump dying mid-storm deserves a call before the water climbs. In each case we make the house safe and draining first, then return for the permanent work.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in California',

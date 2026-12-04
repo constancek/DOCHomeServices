@@ -35,7 +35,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Walton',
-        body: 'LED fixtures are the standard now, running cool, using little power and lasting so long that bulb changes become rare. An island kitchen does best with overhead light plus pendants for chopping and homework. A dining fixture should land its light on the table, a vanity needs even light at the mirror, and a family room feels better with layered light from more than one source.',
+        body: 'LED fixtures are the standard now, running cool, using little power and lasting so long that bulb changes become rare. Choosing one comes down to what each room is for. An island kitchen does best with overhead light plus pendants for chopping and homework, while a dining fixture should land its light on the table and a vanity needs even light at the mirror. A family room feels better with layered light from more than one source.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Light Fixtures',

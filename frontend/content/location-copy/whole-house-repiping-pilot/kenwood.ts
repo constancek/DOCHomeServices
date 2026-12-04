@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'In Kenwood, most repipes we see involve a house from the Kennedy and Nixon years that already mixes original lines with decades of spot fixes, and now drips are hopping room to room. Census figures put the median house at 1967, and around a quarter of the stock is older still, from when steel supply was standard. Roughly one unit in five is a condo or apartment in a larger building, where the owner makes the decision. We trace every run and write up a price first.',
+    'In Kenwood, most repipes we see involve a house from the Kennedy and Nixon years that already mixes original lines with decades of spot fixes, and now the drips are hopping from room to room as one patched joint after another gives out. Census figures put the median house at 1967, and around a quarter of the stock is older still, from when steel supply was standard. Roughly one unit in five is a condo or apartment in a larger building, where the owner makes the decision about replacing the pipe. Whoever decides, we trace every run first, so the written price covers the whole system and not just the latest leak.',
   commonIntro:
     'Among the mid-century houses, condos and apartment complexes of this Sycamore Township community, plumbing in Kenwood usually announces it is done through these symptoms.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Kenwood',
-        body: 'We judge after tracing the whole network, not one drip. When a single stretch of old steel causes the trouble and everything else was already redone in sound copper, mending that stretch is better value. When drips keep multiplying, corrosion appears at many joints or steel still feeds most rooms, complete replacement pays off longer. A remodel or addition makes good timing, because walls open regardless and the crew is already there. You receive a written estimate before anything starts, and the routing follows your floor plan.',
+        body: 'We judge after tracing the whole network, not one drip. When a single stretch of old steel causes the trouble and everything else was already redone in sound copper, mending that stretch is better value. When drips keep multiplying, corrosion appears at many joints or steel still feeds most rooms, complete replacement pays off longer. A remodel or addition makes good timing, because walls open regardless and the crew is already there. You receive a written estimate before anything starts, with the new routing planned around your floor plan.',
       },
       {
         title: 'Living at Home During a Repipe in Kenwood',
@@ -52,7 +52,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How is repiping priced for a house in Kenwood?',
-        a: 'By square footage, how many sinks, tubs and appliances draw water, and copper versus PEX. We inspect first, then hand over a written estimate, and nothing starts until you approve. We skip phone quotes. Financing is offered.',
+        a: 'By square footage, how many sinks, tubs and appliances draw water, and copper versus PEX, which is why we skip phone quotes. We inspect first, then hand over a written estimate, and nothing starts until you approve. Financing is offered if you want to spread the cost.',
       },
     ],
   },

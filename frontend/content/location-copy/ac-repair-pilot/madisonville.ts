@@ -10,7 +10,7 @@ export const madisonville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Madisonville. Who arranges the AC repair?',
-      a: 'Tell management first. In most Madisonville rentals the owner chose the equipment and pays for its repair, and Ohio landlords must keep the appliances they supply in good and safe working order. Check the filter and the thermostat setting before you report it. We can work for the owner once they approve the price.',
+      a: 'Tell management first, because in most Madisonville rentals the owner chose the equipment and pays for its repair, and Ohio landlords must keep the appliances they supply in good and safe working order. Before you report it, check the filter and the thermostat setting so those two are already ruled out. Once the owner approves the price, we can do the repair on their behalf.',
     },
     {
       q: 'Does a 45227 address always need a City of Cincinnati permit for a new AC?',
@@ -29,11 +29,11 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some warm Madisonville homes need only a clean filter, the thermostat flipped to cool or one breaker reset. When the air turns cold again, skip the appointment. In the older houses near Whetsel Avenue, also make sure upstairs registers are open and nothing blocks the return grille. Apartment residents along Madison Road can peek at the closet unit for a brimming drain pan, then tell management instead of handling it. A technician is warranted once the condenser hums while its fan stays put, or frost creeps along the suction line. We pin down the cause, explain it plainly and quote a flat rate. Repairs begin only after your yes.',
+        body: 'Some warm homes in Madisonville need only a clean filter, the thermostat flipped to cool or one breaker reset, and when the air turns cold again, you can skip the appointment. In the older houses near Whetsel Avenue, also make sure upstairs registers are open and nothing blocks the return grille. Apartment residents along Madison Road can peek at the closet unit for a brimming drain pan, then tell management instead of handling it. A technician is warranted once the condenser hums while its fan stays put, or frost creeps along the suction line. We pin down the cause, explain it plainly and quote a flat rate, and repairs begin only after your yes.',
       },
       {
         title: 'Repair or Replace Your AC in Madisonville?',
-        body: 'Equipment age settles most of these decisions, and in Madisonville that rarely matches the house’s age. A unit younger than roughly 12 years with one broken component deserves repair. An older one with a ruined compressor or a coil that leaks usually earns replacement. For a pre-1940 house near Whetsel Avenue, fit the new system to the existing ducts rather than copying the old nameplate. In the newer rental buildings along Red Bank Road, the owner makes this call, not the tenant. Until anything changes, a filthy outdoor coil or low refrigerant charge drags out each cycle and shows up on Duke Energy Ohio statements.',
+        body: 'Equipment age settles most of these decisions, and in Madisonville that rarely matches the house’s age. A unit younger than roughly 12 years with one broken component deserves repair, while an older one with a ruined compressor or a coil that leaks usually earns replacement. For a pre-1940 house near Whetsel Avenue, fit the new system to the existing ducts rather than copying the old nameplate. In the newer rental buildings along Red Bank Road, the owner makes this call, not the tenant. Whichever way it goes, don’t let the decision sit, because until anything changes, a filthy outdoor coil or low refrigerant charge drags out each cycle and shows up on Duke Energy Ohio statements.',
       },
     ],
     whyTitle: 'Why Madisonville Homeowners Call Us',
@@ -42,7 +42,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Madisonville?',
-        a: 'Only after diagnosis. A blocked drain in a newer apartment and a failed compressor on an older furnace-and-coil setup cost very different amounts. We show you the broken part, state one flat price and begin when you approve. Saturday and Sunday visits cost the same. Renters, the property owner gives that approval.',
+        a: 'Only after diagnosis, because a blocked drain in a newer apartment and a failed compressor on an older furnace-and-coil setup cost very different amounts. We show you the broken part, state one flat price and begin when you approve, and Saturday and Sunday visits cost the same as any weekday. If you rent, the property owner is the one who gives that approval.',
       },
       {
         q: 'Should I repair or replace the AC in my older Madisonville house?',

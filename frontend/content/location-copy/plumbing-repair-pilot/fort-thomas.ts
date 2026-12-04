@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Up in Fort Thomas, the complaint our plumbers hear most often is a shower or sink that barely dribbles. Census numbers put the median house at 1955, and roughly a third were finished before 1940, so much of the plumbing here has served a long time. When flow fades at one tap, its screen or cartridge is the usual suspect. When it fades everywhere, the line bringing water into the house is closing up. Running toilets rank next. Our plumber names the worn part, then you approve one firm price.',
+    'Up in Fort Thomas, the complaint our plumbers hear most often is a shower or sink that barely dribbles. Census numbers put the median house at 1955, and roughly a third were finished before 1940, so much of the plumbing here has served a long time. When flow fades at one tap, its screen or cartridge is the usual suspect. When it fades everywhere, the line bringing water into the house is closing up. Running toilets are the next most common call after weak flow. Whatever the problem, our plumber names the worn part, then you approve one firm price.',
   emergencyParagraph:
-    'A ruptured connector or a spilling toilet upstairs can soak the dining-room ceiling, and every hour it runs widens the damage. Close the main, and help elderly relatives avoid wet floors. Around October 25 comes the normal first freeze, after which lines inside exterior walls can split. Most repairs finish that day, Saturdays and Sundays included.',
+    'A ruptured connector or a spilling toilet upstairs can soak the dining-room ceiling, and every hour it runs widens the damage, so close the main and help elderly relatives avoid wet floors. Cold weather adds its own risk: after the normal first freeze around October 25, lines inside exterior walls can split. Most repairs finish that day, Saturdays and Sundays included.',
   commonIntro:
     'Across the older homes of Fort Thomas, these four warnings bring most calls:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const fortThomas: LocationServiceCopy = {
     },
     {
       q: 'Can a dripping old faucet in my house in Fort Thomas be rebuilt?',
-      a: 'Frequently. Older faucets typically need fresh washers, seats or cartridges, and our vans stock the common ones. Discontinued parts or a cracked body make replacement smarter, and our plumber prices that option before lifting a wrench.',
+      a: 'Frequently. Older faucets typically need fresh washers, seats or cartridges, and our vans stock the common ones, so the rebuild often happens on the first visit. Discontinued parts or a cracked body make replacement smarter, and our plumber prices that option before lifting a wrench.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Fort Thomas',
-        body: 'If just one spout weakens, unscrew its screen and rinse the grit. If every spout weakens, the incoming line is closing up, which our plumber confirms by gauging pressure at several fixtures. A basin plugging again soon after clearing is stuck either at its trap or deeper along, and testing shows which. Pressure balancing plus periodic checkups cover the remainder, so causes get fixed for good.',
+        body: 'If just one spout weakens, unscrew its screen and rinse the grit. If every spout weakens, the incoming line is closing up, which our plumber confirms by gauging pressure at several fixtures. A basin that plugs again soon after clearing is stuck either at its trap or deeper along the line, and testing shows which. Pressure balancing and periodic checkups take care of the rest, so the causes get fixed for good rather than just the symptoms.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const fortThomas: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing repairs does your team handle in Fort Thomas?',
-        a: 'Running or leaking toilets, dripping faucets, tub and shower valves, weak or erratic pressure, sluggish basins, concealed leaks, and dishwasher or laundry hookups. Older homes frequently reveal a second worn part during the visit, and the plumber lists each one. Burst lines and sewer laterals belong under separate services.',
+        a: 'We handle running or leaking toilets, dripping faucets, tub and shower valves, weak or erratic pressure, sluggish basins, concealed leaks, and dishwasher or laundry hookups. In older homes, fixing one of those frequently reveals a second worn part nearby, and the plumber lists each one for you. Burst lines and sewer laterals are bigger jobs, so they belong under separate services.',
       },
       {
         q: 'How does your plumber price repairs in Fort Thomas?',

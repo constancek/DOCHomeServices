@@ -31,11 +31,11 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Monfort Heights',
-        body: 'Ladders, roofs and freezing air are our part of the deal, so your family stays on the lawn. The work follows a set order, starting with a visit and estimate, moving to a design you sign off on, and finishing with the hang. Most homes are a single day. Clips are seated firmly on gutters and shingle edges so they last until removal. NOAA puts the January low at CVG near 23°F, and once ice forms on the roof, safe work there ends, so it pays to reserve a date before November fills the book.',
+        body: 'Ladders, roofs and freezing air are our part of the deal, so your family stays on the lawn. The work follows a set order, starting with a visit and estimate, moving to a design you sign off on, and finishing with the hang, which takes a single day at most homes. During the hang, clips are seated firmly on gutters and shingle edges so they last until removal. The date you pick matters as much as the clips, because NOAA puts the January low at CVG near 23°F, and once ice forms on the roof, safe work there ends, so it pays to reserve a date before November fills the book.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Monfort Heights',
-        body: 'A full front plus yard trees can ask more than one receptacle should give, so the display is divided over separate circuits and every exterior leg sits behind GFCI. Plugs and splices are weather-rated. If one side goes out, the GFCI reset and the breaker come first, and any strand with a cracked socket should be unplugged. We swing back for in-season fixes, and removal is on the calendar from day one.',
+        body: 'A full front plus yard trees can ask more than one receptacle should give, so the display is divided over separate circuits, every exterior leg sits behind GFCI, and the plugs and splices are weather-rated. That setup also makes trouble easy to trace: if one side goes out, check the GFCI reset and the breaker first, and unplug any strand with a cracked socket. We swing back for in-season fixes, and removal is on the calendar from day one.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Holiday Lighting',

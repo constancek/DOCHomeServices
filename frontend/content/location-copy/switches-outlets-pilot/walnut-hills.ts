@@ -28,7 +28,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Walnut Hills',
-        body: 'Old buildings in Walnut Hills were wired long before anyone thought about ground faults, so kitchens and baths in the older flats are where GFCI protection goes missing most. Code wants it there, plus in basements, garages and on outdoor outlets. The device compares current out with current back. A mismatch suggests current is escaping, maybe through a person at the sink, and the GFCI shuts off. Water alone doesn’t trip it. On a two-prong outlet with no ground wire, a GFCI is one fix code allows. USB outlets are worth adding by the bed in a studio.',
+        body: 'Old buildings in Walnut Hills were wired long before anyone thought about ground faults, so kitchens and baths in the older flats are where GFCI protection goes missing most. Code wants it there, plus in basements, garages and on outdoor outlets. The device works by comparing the current going out with the current coming back; a mismatch suggests current is escaping, maybe through a person at the sink, and the GFCI shuts off. Water alone doesn’t trip it. On a two-prong outlet with no ground wire, a GFCI is one fix code allows. While we are working in a studio, USB outlets are worth adding by the bed.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Walnut Hills',
@@ -45,7 +45,7 @@ export const walnutHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price outlet and switch jobs in Walnut Hills?',
-        a: 'We test, then quote a flat figure that the owner approves before work starts. More devices, GFCI or USB outlets, and any brittle wiring or a full panel all raise it. Owners can finance a whole-building job, and we never bill overtime.',
+        a: 'We test, then quote a flat figure that the owner approves before work starts. More devices, GFCI or USB outlets, and any brittle wiring or a full panel all raise it, and since that can add up across a building, owners can finance a whole-building job. We never bill overtime.',
       },
       {
         q: 'Why does a GFCI cut the power in Walnut Hills?',

@@ -33,7 +33,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in the Villages of Roll Hill',
-        body: 'Each apartment is sized for its own square footage, windows and exposure rather than for whatever sat on the pad before, because an oversized unit cycles constantly, cools unevenly and leaves bedrooms damp. We check that the ducts are tight and big enough, pair the new outdoor unit with the right indoor coil and furnace, and set it level with room to breathe, away from walkways. Permits are part of our job. Old equipment and refrigerant leave the property properly, and tenants notice steadier, quieter cooling and stop phoning the office about it.',
+        body: 'Each apartment is sized for its own square footage, windows and exposure rather than for whatever sat on the pad before, because an oversized unit cycles constantly, cools unevenly and leaves bedrooms damp. We check that the ducts are tight and big enough, pair the new outdoor unit with the right indoor coil and furnace, and set it level with room to breathe, away from walkways. We pull the permits as part of the job, and old equipment and refrigerant leave the property properly. Once the new system is running, tenants notice steadier, quieter cooling and stop phoning the office about it.',
       },
       {
         title: 'Financing a New AC in the Villages of Roll Hill',
@@ -54,7 +54,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Can you replace an apartment AC on the day it fails?',
-        a: 'Most calls, yes, when matching equipment is on the truck, and a typical apartment replacement is finished in a day. Several apartments get scheduled back to back. When a unit has to be ordered, management hears that morning what we can do for the tenant meanwhile.',
+        a: 'Most calls, yes, when matching equipment is on the truck, and a typical apartment replacement is finished in a day. When several apartments in a building need units, we schedule them back to back. If a unit has to be ordered, management hears that morning what we can do for the tenant in the meantime.',
       },
     ],
   },

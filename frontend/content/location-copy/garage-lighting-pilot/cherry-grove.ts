@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Cherry Grove',
-        body: 'Out front, a weather-rated lantern each side of the overhead door and a motion-activated light over the drive mean nobody gropes for keys at night. Treadmills, compressors and a spare freezer can swamp the single circuit a 1970s builder gave the garage, so we add a dedicated one when needed and name the cost first. Tool outlets put in during that visit spare you another trip and a second permit. Inspection Bureau, Inc. (IBI) handles township electrical permits.',
+        body: 'Out front, a weather-rated lantern each side of the overhead door and a motion-activated light over the drive mean nobody gropes for keys at night. Treadmills, compressors and a spare freezer can swamp the single circuit a 1970s builder gave the garage, so we add a dedicated one when needed and name the cost first. Tool outlets put in during that visit spare you another trip and a second permit, and since Inspection Bureau, Inc. (IBI) handles township electrical permits, that one permit goes through them.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for garage lights in Cherry Grove?',
-        a: 'Four things set it, namely the number of fixtures, where they hang, the wiring needed and whether the garage gets its own circuit. The flat figure arrives before any work, and qualifying homeowners can finance it. Adding outlets on the same trip beats paying for a return visit.',
+        a: 'Four things set it, namely the number of fixtures, where they hang, the wiring needed and whether the garage gets its own circuit. The flat figure arrives before any work, and qualifying homeowners can finance it. Since an electrician is already running wire in the garage, adding outlets on the same trip beats paying for a return visit.',
       },
       {
         q: 'Can new garage lights be put in within a day in Cherry Grove?',

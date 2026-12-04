@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Before it was New Miami, the village was Coke Otto, a settlement beside coke ovens built around 1905, and it incorporated in 1929. Today more than nine in ten homes are detached houses and most predate 1980, by Census figures. Laterals laid in those decades are often clay or cast iron, and roots, cracks and sagging joints are what close them. Close to four households in ten rent. A camera run shows which problem you have, and you approve a written price before any work.',
+    'Before it was New Miami, the village was Coke Otto, a settlement beside coke ovens built around 1905, and it incorporated in 1929. Today more than nine in ten homes are detached houses and most predate 1980, by Census figures. Laterals laid in those decades are often clay or cast iron, and roots, cracks and sagging joints are what close them. Close to four households in ten rent, so landlords book a good share of this work. Whoever calls, a camera run shows which problem you have, and you approve a written price before any work.',
   emergencyParagraph:
-    'Sewage in a basement is a health hazard, so the kids and the dog belong upstairs. Hold every flush, shower and load of laundry until the line clears. If water keeps coming and the valve is reachable without wading, shut it. Village calls like this usually see a plumber the day they come in, weekend or weekday.',
+    'Sewage in a basement is a health hazard, so the kids and the dog belong upstairs. Hold every flush, shower and load of laundry until the line clears, because each one sends more water toward the backup. If water keeps coming and the valve is reachable without wading, shut it. Calls like this in the village usually see a plumber the day they come in, weekend or weekday.',
   commonIntro:
     'In the older single houses of New Miami, a sewer line on its way to failing usually shows itself in these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in New Miami',
-        body: 'Roots come first in New Miami. Most houses in the village are old enough for clay or cast-iron laterals, and roots wriggle between the joints and fatten there. Iron that old rusts and splits, clay cracks or slumps, and no cable gets past a stretch that has fallen in. Ground that has shifted over the decades can drop part of a lateral into a low belly where water lies and paper catches. Grease piles onto all of it. Every so often the trouble sits out in the public sewer instead of under your yard. Each of those needs its own remedy, so the camera leads.',
+        body: 'Roots come first in New Miami. Most houses in the village are old enough for clay or cast-iron laterals, and roots wriggle between the joints and fatten there. Age brings other failures too, since iron that old rusts and splits, clay cracks or slumps, and no cable gets past a stretch that has fallen in. Ground that has shifted over the decades can drop part of a lateral into a low belly where water lies and paper catches, and grease piles onto all of it. Every so often the trouble sits out in the public sewer instead of under your yard. Each of those needs its own remedy, so the camera leads.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in New Miami',

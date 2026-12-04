@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Landen',
-        body: 'We often find ducts in these attics that have slipped off the fan, been crushed under insulation or end a short way from the roof cap. Then the moist air stays in the attic, where it dampens the insulation, wets the framing and can grow mold. We reconnect or replace the duct, run it to an exterior cap and seal the joints. Upstairs bathrooms in two-story houses usually have an easy route through the roof. In townhouses, where attics may be divided, a side-wall cap is sometimes the better path, subject to the association.',
+        body: 'We often find ducts in these attics that have slipped off the fan, been crushed under insulation or end a short way from the roof cap. When that happens, the moist air stays in the attic, where it dampens the insulation, wets the framing and can grow mold. We reconnect or replace the duct, run it to an exterior cap and seal the joints. The route depends on the house: upstairs bathrooms in two-story houses usually have an easy path through the roof, while in townhouses, where attics may be divided, a side-wall cap is sometimes the better choice, subject to the association.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Landen',
@@ -44,7 +44,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to fix or replace an exhaust fan in Landen?',
-        a: 'Pricing is flat and set before anything begins. We test how the fan pulls, trace the duct, then write it up. The figure follows wiring access, duct length, the fan you want and whether the outdoor cap needs fixing or replacing, and qualifying homeowners can finance it.',
+        a: 'Pricing is flat and set before anything begins. We test how the fan pulls and trace the duct, then write up a figure that follows what we found: wiring access, duct length, the fan you want and whether the outdoor cap needs fixing or replacing. Qualifying homeowners can finance it.',
       },
       {
         q: 'How long should a bathroom fan swap take?',

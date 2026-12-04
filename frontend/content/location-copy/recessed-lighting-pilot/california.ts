@@ -31,7 +31,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in California',
-        body: 'Counters in shadow, a bedroom hall with one weak dome and a living room you light with lamps bring most people in California to us. Spacing decides it. Lights too far apart leave gloomy patches, and lights crowded close wash everything out. We place the light where the family actually spends time, over the sink, the couch and the path to the back door. We check the room and the framing, plan the spots, choose a housing that fits the ceiling, wire, install and test the brightness. You’ll also hear how many fixtures that room needs for balanced light.',
+        body: 'Counters in shadow, a bedroom hall with one weak dome and a living room you light with lamps bring most people in California to us, and in nearly every case spacing is what decides the fix. Lights set too far apart leave gloomy patches between them, while lights crowded close wash everything out, so we place each one where the family actually spends time: over the sink, over the couch and along the path to the back door. The work starts with a look at the room and the framing above it. We plan the spots, choose a housing that fits the ceiling, then wire, install and test the brightness, and along the way you’ll hear how many fixtures that room needs for balanced light.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in California',
@@ -39,7 +39,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in California',
-        body: 'LED recessed lights put clear light on kitchen counters in these houses. A basement that has taken river water before is better off with damp-rated fixtures, and so is any bathroom. A hallway gets steady light end to end. Accent lights can highlight cabinets or shelving. Fixtures like these go years between changes and draw less electricity than the bulbs they replace.',
+        body: 'LED recessed lights put clear light on kitchen counters in these houses, and the same fixtures work in other rooms with the right rating. A basement that has taken river water before is better off with damp-rated fixtures, and so is any bathroom. In a hallway they give steady light end to end, and accent lights can highlight cabinets or shelving. Fixtures like these go years between changes and draw less electricity than the bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Recessed Lighting',

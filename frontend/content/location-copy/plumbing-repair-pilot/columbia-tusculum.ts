@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, a typical call is a tub spout dripping after the handle is closed, a tank that hisses between flushes or a shower valve that grinds. Census counts show close to two in five homes here were standing by 1939, yet about one in five went up in 2000 or later, so the fault can be a worn seat in an old bath or a loose joint in a new kitchen. Most households own. We pin down the failed part and settle a set price with you before work.',
+    'In Columbia-Tusculum, a typical call is a tub spout dripping after the handle is closed, a tank that hisses between flushes or a shower valve that grinds. Census counts show close to two in five homes here were standing by 1939, yet about one in five went up in 2000 or later, so the fault can be a worn seat in an old bath or a loose joint in a new kitchen. Most households own their homes, so we usually work with the owner directly, pin down the failed part and settle a set price before work.',
   emergencyParagraph:
-    'If an upstairs toilet spills over or a supply hose lets go, water runs through the floor into the ceiling of the room beneath, and the longer it flows the more there is to tear out. Shut off the main, and keep older relatives away from slick floors. We reach most of these the day you call, weekends included.',
+    'If an upstairs toilet spills over or a supply hose lets go, water runs through the floor into the ceiling of the room beneath, and the longer it flows the more there is to tear out. Shut off the main to stop it, and keep older relatives away from the slick floors it leaves behind. We reach most of these the day you call, weekends included.',
   commonIntro:
     'From the old houses on the hills to the newer homes built since 2000 in Columbia-Tusculum, these signs bring most plumbing repair calls.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, one faucet running weak usually has scale clogging the aerator, so clean it before anything else. Every faucet running weak in an older house points to the supply line. A drain that clogs again soon after clearing needs a new trap or a clear line farther on. We find which, balance uneven pressure and suggest a checkup visit, so the repair sticks.',
+        body: 'In Columbia-Tusculum, one faucet running weak usually has scale clogging the aerator, so clean it before anything else. When every faucet in an older house runs weak, though, the trouble sits in the supply line rather than the fixtures. A drain that clogs again soon after clearing is a separate problem, and it needs a new trap or a clear line farther on. We find which of these you have, balance uneven pressure and suggest a checkup visit, so the repair sticks.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who track down why a valve, fitting or fixture quit and explain it first. You agree the price before work, one visit takes care of most repairs, and same-day service is how we usually run.',
+      'Our licensed plumbers track down why a valve, fitting or fixture quit and explain it before anything is touched. You agree the price before work, one visit takes care of most repairs, and same-day service is how we usually run.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair include in Columbia-Tusculum?',

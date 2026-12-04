@@ -4,13 +4,13 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'A meter socket cooked by decades of heavy load is a classic reason for a disconnection in North Avondale, and the house stays dark until a licensed electrician repairs the owner’s side and, almost every time, an inspector signs it off. Census figures date about two of every three homes to before 1940, from the big Rose Hill Avenue houses to the apartment blocks between them. First-generation panels and thin grounding come with that age. We diagnose the service, then put a price on paper.',
   emergencyParagraph:
-    'Once the meter is dead, the furnace quits, the air conditioning quits and the sump pump quits, and a tall old house sheds heat quickly. Give a meter box pulling off the brick plenty of room. For wires down in North Avondale, dial 911 and then Duke Energy Ohio. A same-day electrician is the usual outcome, weekends included.',
+    'Once the meter is dead, the furnace quits, the air conditioning quits and the sump pump quits, and a tall old house sheds heat quickly. While you wait, give a meter box pulling off the brick plenty of room, and for wires down in North Avondale, dial 911 and then Duke Energy Ohio. A same-day electrician is the usual outcome, weekends included.',
   commonIntro:
     'Among the grand old houses and apartment buildings of North Avondale, a dead service usually comes from one of these:',
   localFaqs: [
     {
       q: 'Does the new historic district change meter work in North Avondale?',
-      a: 'It can. In August 2026 City Council approved a local historic district covering part of the neighbourhood, and outside changes to its contributing buildings now go through design review at the Historic Conservation Office. A meter base moved or a mast replaced is outside work, so we check with the city first.',
+      a: 'It can. In August 2026 City Council approved a local historic district covering part of the neighborhood, and outside changes to its contributing buildings now go through design review at the Historic Conservation Office. A meter base moved or a mast replaced counts as outside work, so we check with the city first.',
     },
     {
       q: 'Who hires the electrician for an apartment building in North Avondale?',
@@ -29,11 +29,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in North Avondale',
-        body: 'If you call with the power already off, we walk the entire service from roofline to ground rod, so the mast, weatherhead, entrance cable, meter socket, panel and bonding all get eyes on them. That defines the repair and the permit. Inside Cincinnati, the electrical permit runs through Inspection Bureau, Inc. (IBI), and we ask for its inspector on the same call that books your repair. Grounding and bonding are lifted to current code even if they weren’t the original complaint. After the meter is reseated, breakers return one at a time, the panel gets labelled and you keep written notes on what to watch.',
+        body: 'If you call with the power already off, we walk the entire service from roofline to ground rod, so the mast, weatherhead, entrance cable, meter socket, panel and bonding all get eyes on them. That walk defines the repair and the permit. Inside Cincinnati, the electrical permit runs through Inspection Bureau, Inc. (IBI), and we ask for its inspector on the same call that books your repair. Grounding and bonding are lifted to current code even if they weren’t the original complaint. After the meter is reseated, breakers return one at a time, the panel gets labeled and you keep written notes on what to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in North Avondale',
-        body: 'Most owners are startled that the utility owns the line and the meter itself but not the box the meter rides in. That box, plus the mast, weatherhead, entrance cable and panel, is yours, so a tag for a hazardous panel, a ground that’s missing or conductors left exposed is yours to resolve. The tag is a standing order to keep things off, and it doesn’t lift because the scariest bit was tidied away. It lifts once a licensed correction is inspected and passed. Hold on to the door hanger. Never fiddle with a locked meter, since Ohio law treats that as a criminal offence.',
+        body: 'Most owners are startled that the utility owns the line and the meter itself but not the box the meter rides in. That box, plus the mast, weatherhead, entrance cable and panel, is yours, so a tag for a hazardous panel, a ground that’s missing or conductors left exposed is yours to resolve. The tag is a standing order to keep things off, and it doesn’t lift because the scariest bit was tidied away. It lifts once a licensed correction is inspected and passed, and the door hanger helps with that, so hold on to it. Never fiddle with a locked meter, since Ohio law treats that as a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in North Avondale',
@@ -46,7 +46,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does restoring a disconnected service cost in North Avondale?',
-        a: 'That depends on the failure. One scorched socket is small next to a full service replacement on a three-storey pre-war house. Once diagnosed, you get one flat written figure before work begins, with any utility fees kept apart from ours. Qualifying homeowners can finance it.',
+        a: 'That depends on the failure, since one scorched socket is small next to a full service replacement on a three-story pre-war house. Once it’s diagnosed, you get one flat written figure before work begins, with any utility fees kept apart from ours. Qualifying homeowners can finance it.',
       },
       {
         q: 'How long will the house stay dark in North Avondale?',

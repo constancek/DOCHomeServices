@@ -31,20 +31,20 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'If a few outlets in the kitchen, bath, garage or outside go dead, look for a GFCI that tripped and reset it; one can kill power to the rest. A breaker that trips once and holds after a reset is fine, and a newer New Richmond house that came through the buyer’s home inspection clean probably doesn’t need us. Book an inspection after any flood that reached outlets or the panel, when two-prong outlets fill an older house, when cords serve as permanent wiring, or before a sale or a big appliance like a hot tub.',
+        body: 'If a few outlets in the kitchen, bath, garage or outside go dead, look for a GFCI that tripped and reset it, since one can kill power to the rest. A breaker that trips once and holds after a reset is fine, and a newer house in New Richmond that came through the buyer’s home inspection clean probably doesn’t need us. The cases worth booking an inspection look different: after any flood that reached outlets or the panel, when two-prong outlets fill an older house, when cords serve as permanent wiring, or before a sale or a big appliance like a hot tub.',
       },
       {
         title: 'Inspection, Repair or Rewire in New Richmond?',
-        body: 'We let the findings decide. A corroded outlet, a breaker that doesn’t trip cleanly or a missing GFCI is a repair. A panel that took water, is too small or is failing gets a replacement quote. If cloth-covered or knob-and-tube wiring runs through much of an older house, we price rewiring next to spot repairs so you can see both. Newer homes rarely get past the repair line. The report is yours to keep, and you can hire anyone to do the work. Any permit, we handle.',
+        body: 'We let the findings decide. A corroded outlet, a breaker that doesn’t trip cleanly or a missing GFCI is a repair, while a panel that took water, is too small or is failing gets a replacement quote. If cloth-covered or knob-and-tube wiring runs through much of an older house, we price rewiring next to spot repairs so you can see both, though newer homes rarely get past the repair line. The report is yours to keep, and you can hire anyone to do the work. When we do it, any permit is ours to handle.',
       },
     ],
     whyTitle: 'Why New Richmond Homeowners Call Us',
     whyParagraph:
-      'River towns get flood calls, and we know which parts to replace after water and which only need testing. Our electricians are licensed and insured, pass background checks and drug tests, and quote a flat price first.',
+      'River towns get flood calls, and once the water goes down we know which parts have to be replaced and which only need testing. The electricians who make that call are licensed and insured, pass background checks and drug tests, and quote a flat price first.',
     sharedFaqs: [
       {
         q: 'How do you price a New Richmond electrical inspection?',
-        a: 'One flat rate, given before we start. The size of the house and the reason, whether a sale or a post-flood check, set it. Fixes found during the inspection get their own quotes, and nothing is done until you approve. Financing is available for bigger repairs.',
+        a: 'We charge one flat rate, given before we start, and the size of the house and the reason for the inspection, whether a sale or a post-flood check, set it. Anything the inspection turns up gets its own quote, and nothing is fixed until you approve it. If those repairs turn out to be bigger, financing is available.',
       },
       {
         q: 'What does a New Richmond electrical inspection include?',

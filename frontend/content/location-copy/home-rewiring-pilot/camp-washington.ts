@@ -31,7 +31,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Camp Washington',
-        body: 'The cornerstone doesn’t decide this; the meter does. Rewiring a single unit, giving a kitchen its own circuits, replacing a few failed runs, or trading two-slot outlets for grounded ones all count as partial. If knob-and-tube or the original cloth wiring threads through the entire building, the owner gets a second quote for the whole thing, with breakers swapped, circuits rebalanced at the panel, and a larger panel if the old one is full. The owner decides. Tenants can try resetting a kitchen or bathroom GFCI before reporting a dead outlet, and an old fuse box over healthy wiring may only need the panel replaced.',
+        body: 'The cornerstone doesn’t decide this; the meter does. Rewiring a single unit, giving a kitchen its own circuits, replacing a few failed runs, or trading two-slot outlets for grounded ones all count as partial. If knob-and-tube or the original cloth wiring threads through the entire building, the owner gets a second quote for the whole thing, with breakers swapped, circuits rebalanced at the panel, and a larger panel if the old one is full, and the owner decides between the two. Smaller problems can turn out simpler than they look: tenants can try resetting a kitchen or bathroom GFCI before reporting a dead outlet, and an old fuse box over healthy wiring may only need the panel replaced.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Camp Washington',
@@ -40,7 +40,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for Home Rewiring',
     whyParagraph:
-      'Our licensed electricians know grounding and load balance in old buildings, and they work around tenants. Every job is rewired to current code, and owners approve the scope and flat price before work begins.',
+      'Our licensed electricians know grounding and load balance in old buildings, and they plan each day’s work around the tenants still living there. Every job is rewired to current code, and owners approve the scope and flat price before work begins.',
     sharedFaqs: [
       {
         q: 'How much does it cost to rewire a rental in Camp Washington?',

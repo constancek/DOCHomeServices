@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'Who handles permits for porch lighting in Carthage?',
-      a: 'A new circuit and newly wired outdoor fixtures usually need a permit. Carthage is a City of Cincinnati neighborhood, so electrical permits go through Inspection Bureau, Inc. (IBI), and we pull the permit where one is needed. Filing it is our chore, not yours.',
+      a: 'We do. A new circuit and newly wired outdoor fixtures usually need a permit, and because Carthage is a City of Cincinnati neighborhood, electrical permits go through Inspection Bureau, Inc. (IBI). We pull the permit where one is needed, so filing it is our chore, not yours.',
     },
     {
       q: 'Can a renter in Carthage get the front porch lit?',
@@ -35,11 +35,11 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Carthage',
-        body: 'Here, porches and yards host families unwinding after a shift. Our layout puts sharper light over the grill or supper table, a softer wash where people relax, and enough brightness on the steps to stop stumbles. Before installing anything outdoor-listed, we study the space, suggest fixture styles and positions, then agree a balanced plan and check its glow together after dark. If the yard beyond deserves light too, patio lighting can tie into landscape lighting. Most patio installs are done in a single day, a new receptacle included.',
+        body: 'Here, porches and yards host families unwinding after a shift, so the light has to suit both the meal and the rest afterward. Our layout puts sharper light over the grill or supper table, a softer wash where people relax, and enough brightness on the steps to stop stumbles. Before installing anything outdoor-listed, we study the space, suggest fixture styles and positions, then agree a balanced plan with you and check its glow together after dark. If the yard beyond deserves light too, patio lighting can tie into landscape lighting. Most patio installs are done in a single day, a new receptacle included.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Carthage',
-        body: 'Because these houses never got an outside receptacle, the job almost always involves a brand-new feed, routed through a porch ceiling, a soffit or beneath a narrow lift of sod, and priced before we start. A wall switch indoors can control the lamps. Ground-fault protection covers each feed, and every wire nut sits in a gasketed box. With January lows near 23°F, taped joints give out.',
+        body: 'Because these houses never got an outside receptacle, the job almost always involves a brand-new feed, routed through a porch ceiling, a soffit or beneath a narrow lift of sod, and priced before we start. A wall switch indoors can control the lamps. Ground-fault protection covers each feed, and every wire nut sits in a gasketed box rather than under tape, since with January lows near 23°F, taped joints give out.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Patio Lighting',

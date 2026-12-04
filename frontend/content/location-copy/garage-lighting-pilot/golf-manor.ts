@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Lots in Golf Manor were laid out in the mid-1920s, but Census figures put the median house at 1954, so most went up in the postwar boom with a one-car garage tucked beside or behind it. Close to half the homes sit in duplexes or small multi-family buildings, and about half are rented, so owners usually make this call. The usual fix swaps the lone fixture by the opener for several spread overhead. We learn what the garage does for you, trace its feed and quote before starting.',
+    'Lots in Golf Manor were laid out in the mid-1920s, but Census figures put the median house at 1954, so most went up in the postwar boom with a one-car garage tucked beside or behind it. Close to half the homes sit in duplexes or small multi-family buildings, and about half are rented, so owners usually make this call. Whoever decides, the usual fix swaps the lone fixture by the opener for several spread overhead, and we learn what the garage does for you, trace its feed and quote before starting.',
   commonIntro: 'These four complaints bring most owners in Golf Manor to the phone.',
   localFaqs: [
     {
@@ -30,11 +30,11 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Golf Manor',
-        body: 'Screwing a stronger bulb into that old socket just sharpens every shadow. Light from several points works better, a strip over the parking spot and another above the bench or shelving, so nothing sits in your silhouette. Narrow one-car garages often get fixtures marching down their length instead of a lone one at center. Mower handles and stray cords stop catching ankles, and the step up into the kitchen shows clearly. For most jobs in Golf Manor, expect a few hours, depending on fixture count and the wiring already there.',
+        body: 'Screwing a stronger bulb into that old socket just sharpens every shadow. Light from several points works better, a strip over the parking spot and another above the bench or shelving, so nothing sits in your silhouette, and narrow one-car garages often get fixtures marching down their length instead of a lone one at center. With the whole floor lit, mower handles and stray cords stop catching ankles, and the step up into the kitchen shows clearly. For most jobs in Golf Manor, expect a few hours, depending on fixture count and the wiring already there.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Golf Manor',
-        body: 'Outside, a weather-rated light above the overhead door plus a sensor fixture along the walk make parking and the trip indoors simpler after sunset. Plenty of older garages here hang off one circuit shared with the house, and a chest freezer, an air compressor or a space heater can trip it. When a new circuit makes sense, its price comes before work, and receptacles for tools fitted that same day save a repeat appointment and permit.',
+        body: 'Outside, a weather-rated light above the overhead door plus a sensor fixture along the walk make parking and the trip indoors simpler after sunset. Inside is where the wiring shows its age. Plenty of older garages here hang off one circuit shared with the house, and a chest freezer, an air compressor or a space heater can trip it. When a new circuit makes sense, its price comes before work, and fitting tool receptacles that same day saves a repeat appointment and permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Garage Lighting',

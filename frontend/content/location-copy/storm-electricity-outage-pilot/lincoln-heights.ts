@@ -18,7 +18,7 @@ export const lincolnHeights: LocationServiceCopy = {
     },
     {
       q: 'Why do some units in my building in Lincoln Heights have power while others don’t?',
-      a: 'On a shared meter bank, one damaged socket can leave a single unit dark while its neighbours stay on. Inside one unit, half the circuits out usually means a lost leg of the service or damage in the panel. Either way, stop resetting breakers and have it diagnosed properly before anyone turns things back on.',
+      a: 'On a shared meter bank, one damaged socket can leave a single unit dark while its neighbors stay on. Inside one unit, half the circuits out usually means a lost leg of the service or damage in the panel. Either way, stop resetting breakers and have it diagnosed properly before anyone turns things back on.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Lincoln Heights',
-        body: 'A wire brought down in Lincoln Heights can end up over a parking lot or a shared yard, and it counts as live. Keep back, bring kids and pets inside, and leave the limb alone. 911 and the utility get that call, not an electrician. Generators run in the open, away from any window or doorway, feeding the fridge by cord. Connected to the panel or an outlet with no transfer switch, a generator backfeeds the line and can kill a lineworker. Leave a main breaker off once it trips again. Landlords, send mast or meter damage our way before the yard is cleared.',
+        body: 'A wire brought down in Lincoln Heights can end up over a parking lot or a shared yard, and it counts as live. Keep back, bring kids and pets inside, and leave the limb alone, because that call goes to 911 and the utility, not an electrician. If you run a generator, keep it in the open, away from any window or doorway, and feed the fridge by cord. Connected to the panel or an outlet with no transfer switch, a generator backfeeds the line and can kill a lineworker. Leave a main breaker off once it trips again. Landlords, send mast or meter damage our way before the yard is cleared.',
       },
       {
         title: 'Surge Damage After a Storm in Lincoln Heights',
-        body: 'Close to half the homes in Lincoln Heights heat electrically, so a lightning strike near the service can hurt more than the outage. The jolt comes in on the wiring and wipes out heat pump and air handler boards, furnace electronics, ranges and TVs. Owners of several units can add whole-home surge protection at each panel, the least expensive safeguard we install, while the service is being rebuilt.',
+        body: 'Close to half the homes in Lincoln Heights heat electrically, so a lightning strike near the service can hurt more than the outage. The jolt comes in on the wiring and wipes out heat pump and air handler boards, furnace electronics, ranges and TVs. Since we already have the service open while it is being rebuilt, owners of several units can add whole-home surge protection at each panel at the same time, and it is the least expensive safeguard we install.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Call Us After a Storm',
@@ -54,7 +54,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer need after storm damage to a property in Lincoln Heights?',
-        a: 'Expect an adjuster to want two things, pictures of the damage before repairs and an invoice that itemises the work. We give both to the owner. Damage on the owner’s side of the service is for the property’s insurer to weigh, not the utility, and the policy decides payment. Qualifying homeowners can finance.',
+        a: 'Expect an adjuster to want two things, pictures of the damage before repairs and an invoice that itemizes the work, and we give both to the owner. Damage on the owner’s side of the service is for the property’s insurer to weigh, not the utility, and the policy decides what gets paid. For the repair itself, qualifying homeowners can finance.',
       },
       {
         q: 'How quickly can you get an electrician to Lincoln Heights after a storm?',

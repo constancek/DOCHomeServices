@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Wedged inside I-75, Arlington Heights is a tiny village of old houses. Nearly two homes in three went up in 1939 or before, Census figures show, and steel supply line of that vintage rusts through from within, so one leak in the dining room is followed by another in the bathroom a season later. A bit more than half the homes are rented. Landlords decide, and tenants should flag drips or brown water to them. Our plumber traces each run, and the owner signs a firm number before anything happens.',
+    'Wedged inside I-75, Arlington Heights is a tiny village of old houses. Nearly two homes in three went up in 1939 or before, Census figures show, and steel supply line of that vintage rusts through from within, so one leak in the dining room is followed by another in the bathroom a season later. A bit more than half the homes are rented, which puts the decision with landlords, so tenants should flag drips or brown water to them. Our plumber traces each run, and the owner signs a firm number before anything happens.',
   commonIntro:
     'Old houses squeezed into this little village give a handful of recurring warnings.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Arlington Heights',
-        body: 'The pattern of leak after leak is the big reason people repipe in Arlington Heights. Galvanized steel in a house from before 1940 has thinned from the inside, so fixing one joint simply sends the next failure somewhere else. New PEX or copper breaks that pattern and the emergency visits along with it. It returns the flow decades of scale have taken and clears the brown cast rusty steel puts in the water. Landlords gain property value and hear fewer complaints from tenants. Owners who rent also stop paying for the same visit twice.',
+        body: 'The pattern of leak after leak is the big reason people repipe in Arlington Heights. Galvanized steel in a house from before 1940 has thinned from the inside, so fixing one joint simply sends the next failure somewhere else. New PEX or copper breaks that pattern and the emergency visits along with it, while also returning the flow decades of scale have taken and clearing the brown cast rusty steel puts in the water. For landlords, that adds up to property value and fewer complaints from tenants, and owners who rent stop paying for the same visit twice.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Arlington Heights',
@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Arlington Heights',
-        body: 'Owners and tenants generally keep living in the house. We tackle one room, then the next, and the water goes off only during the brief splice of each new line into the old system. The job runs a few days to a week depending on home size in Arlington Heights, and you hear about each step before it starts. Floors get swept before the crew heads out.',
+        body: 'Owners and tenants generally keep living in the house while we work, because we tackle one room, then the next, and the water goes off only during the brief splice of each new line into the old system. Depending on home size in Arlington Heights, the job runs a few days to a week, and you hear about each step before it starts. Floors get swept before the crew heads out.',
       },
     ],
     whyTitle: 'Why Rental Owners in Arlington Heights Choose Us for Repiping',

@@ -8,7 +8,7 @@ export const campWashington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Camp Washington has rusty water. Who handles it?',
-      a: 'Your landlord or property manager. Put the problem in writing, with when it started and which taps are affected. The owner books the inspection and approves any repair or repipe, and we let the owner know about every shutoff so tenants are warned.',
+      a: 'Your landlord or property manager handles it, so put the problem in writing, with when it started and which taps are affected. The owner then books the inspection and approves any repair or repipe, and we let the owner know about every shutoff so tenants are warned.',
     },
     {
       q: 'Can you repipe an entire apartment building in Camp Washington?',

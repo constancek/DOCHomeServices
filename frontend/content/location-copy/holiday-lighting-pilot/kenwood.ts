@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'In Kenwood, the typical holiday display hugs a long, low eave line. Census figures put the median home at 1967, and most of the housing went up between the 1940s and 1970s, which here means wide fronts, shrubs under the windows, a front walk and a driveway. Condos, townhouses and apartments fill much of the rest, and close to four in ten households rent. A low roof is simple to reach and hard to keep dead level corner to corner. We inspect the outlets and quote the plan first.',
+    'In Kenwood, the typical holiday display hugs a long, low eave line. Census figures put the median home at 1967, and most of the housing went up between the 1940s and 1970s, which here means wide fronts, shrubs under the windows, a front walk and a driveway. Condos, townhouses and apartments fill much of the rest, and close to four in ten households rent. Those long, low roofs bring their own trade-off, since a low eave is simple to reach and hard to keep dead level corner to corner. We inspect the outlets and quote the plan first.',
   commonIntro:
     'For mid-century houses and townhouses in Kenwood, these are the reasons owners hand the season over to us.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Kenwood',
-        body: 'A single-level roof still means hours on a cold ladder, and our installers gladly spend them so your family does not. It begins with a walk around the house together, followed by a drawn design and its quote for your okay. The installation fills a single day at most homes. Each fastener is pressed home to hold through sleet and December gusts. Since January lows near 23°F at CVG, per NOAA, leave shingles slick, and our November openings vanish quickly, get on the list early.',
+        body: 'A single-level roof still means hours on a cold ladder, and our installers gladly spend them so your family does not. It begins with a walk around the house together, followed by a drawn design and its quote for your okay, and the installation itself fills a single day at most homes. Each fastener is pressed home to hold through sleet and December gusts. Because January lows near 23°F at CVG, per NOAA, leave shingles slick, and our November openings vanish quickly, it pays to get on the list early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Kenwood',
-        body: 'Houses from the 1960s seldom have more than a token outdoor receptacle, so we work out the draw over separate circuits before connecting anything. Exterior runs go behind GFCI, with weather-rated plugs throughout. Unplug any string showing a cracked socket or a plug warm to the touch. Should a section quit before Christmas, our crew comes back to repair it, and your removal date is reserved at booking.',
+        body: 'Houses from the 1960s seldom have more than a token outdoor receptacle, so we work out the draw over separate circuits before connecting anything. Exterior runs go behind GFCI, with weather-rated plugs throughout. Through the season, unplug any string showing a cracked socket or a plug warm to the touch and let us know. Should a section quit before Christmas, our crew comes back to repair it, and your removal date is reserved at booking so the display comes down on schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How long does installation take, and when should I schedule it?',
-        a: 'We finish a single day after starting at most homes. Ring us around October, because November dates go quickly and ice halts roof work. Your removal is reserved alongside the install, so the lights leave in January with no second phone call.',
+        a: 'At most homes in Kenwood, we finish in a single day. Ring us around October, because November dates go quickly and ice halts roof work once it arrives. Your removal is reserved at the same time as the install, so the lights come down in January with no second phone call.',
       },
       {
         q: 'Why have a pro install holiday lights in Kenwood?',

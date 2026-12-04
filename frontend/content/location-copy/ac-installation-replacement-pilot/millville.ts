@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'In Millville, most houses are detached and owner-occupied, and Census figures show more than half were built before 1960. Cooling came to those houses later, with ducts threaded through a basement or attic, so a replacement often turns up ductwork never sized for central air. In March 2026, Indian Creek put water in almost every basement in the village, and any air handler or furnace that sat in it should be checked before it runs. You get a quote first, and a repair if that covers it.',
   emergencyParagraph:
-    'An elderly, very young or breathless person at home turns a dead AC in a heat wave into a same-day call. The National Weather Service counts about 21 days a year at 90F or higher. A tripping breaker or a burning smell means switch it off. Most units are changed that day when we hold the right one, weekends included.',
+    'A dead AC in a heat wave becomes a same-day call when an elderly, very young or breathless person is at home, and the National Weather Service counts about 21 days a year at 90F or higher, so it happens often enough. If the breaker keeps tripping or you smell burning, switch the system off and leave it off until we arrive. Most units are changed that day when we hold the right one, weekends included.',
   commonIntro:
     'Millville is mostly older detached houses, and these signs tend to mean a new AC is the right answer:',
   localFaqs: [
@@ -33,24 +33,24 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Millville',
-        body: 'We size the replacement from your house’s summer heat gain, not from the old unit’s sticker. An oversized one cycles on and off without drying the air. In houses from the 1950s and 1960s, the ducts often need sealing or a bigger return before new equipment performs. Many homes here heat with electricity, so a heat pump replacement comes up often. The condenser is matched to the coil, set on a level pad and given a new circuit if the panel needs it, and the old unit goes to proper disposal with its refrigerant recovered.',
+        body: 'We size the replacement from your house’s summer heat gain, not from the old unit’s sticker, because an oversized one cycles on and off without drying the air. Sizing is only part of it: in houses from the 1950s and 1960s, the ducts often need sealing or a bigger return before new equipment performs. Many homes here heat with electricity, so a heat pump replacement comes up often. The condenser is matched to the coil, set on a level pad and given a new circuit if the panel needs it, and the old unit goes to proper disposal with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Millville',
-        body: 'Financing is available on a new AC. Approval comes with an instant credit decision, and paying it off ahead of time costs nothing extra. The flat price is settled before work starts, so a failed system gets replaced now rather than after a long stretch of saving. It covers new ductwork too, which matters in older houses where the original runs need redoing first.',
+        body: 'Financing is available on a new AC, with an instant credit decision and nothing extra for paying it off ahead of time. Because the flat price is settled before work starts, you know the amount you are financing, and a failed system gets replaced now rather than after a long stretch of saving. The financing covers new ductwork too, which matters in older houses where the original runs need redoing before a new unit can do its job.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for AC Installation',
     whyParagraph:
-      'Older houses with basement ductwork make up most of our replacement work in Millville. We’ve been a family business since 1993, our technicians hold licenses and insurance, the price is agreed first, and overtime costs nothing extra.',
+      'Older houses with basement ductwork make up most of our replacement work in Millville. We’ve been a family business since 1993, and our technicians hold licenses and insurance. The price is agreed before any work starts, and overtime costs nothing extra.',
     sharedFaqs: [
       {
         q: 'How much will a new AC cost in Millville?',
-        a: 'After seeing the house, we give you one flat figure. It turns on how much cooling the house needs, whether you want central AC or a heat pump, duct repairs, electrical work and how easy the basement or attic is to work in. New ducts push it higher. Financing is there if you want it.',
+        a: 'After seeing the house, we give you one flat figure. It turns on how much cooling the house needs, whether you want central AC or a heat pump, duct repairs, electrical work and how easy the basement or attic is to work in, and needing new ducts pushes it higher. If the figure is more than you want to pay at once, financing is there.',
       },
       {
         q: 'Is it worth repairing an older AC in Millville?',
-        a: 'Sometimes it is. A younger unit with one bad part deserves a repair. A dead compressor, a leaking coil, repeated failures or parts nobody makes anymore usually mean the money goes further on a new system. We price both and let you weigh them.',
+        a: 'Sometimes it is. A younger unit with one bad part deserves a repair. Older systems are where the math shifts, since a dead compressor, a leaking coil, repeated failures or parts nobody makes anymore usually mean the money goes further on a new system. We price both and let you weigh them.',
       },
       {
         q: 'How soon can you replace an AC in Millville?',

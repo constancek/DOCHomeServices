@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Six of every ten homes in Addyston are rentals, going by Census figures. Many of the small company houses along Main, Sekitan and Church Streets date from before 1930. Back then a front room might get a single receptacle, and today that lone spot runs a television, a router and somebody’s phone. Before any quote, we put a tester on the device, trace its circuit and look over the panel. If pressing reset fixes it, you’ll hear that, and the price is agreed ahead of the work.',
+    'Six of every ten homes in Addyston are rentals, going by Census figures, and many of the small company houses along Main, Sekitan and Church Streets date from before 1930. Back then a front room might get a single receptacle, and today that lone spot runs a television, a router and somebody’s phone, which is a lot to ask of wiring that old. Before any quote, we put a tester on the device, trace its circuit and look over the panel. If pressing reset fixes it, you’ll hear that, and when there is real work to do, the price is agreed ahead of it.',
   emergencyParagraph:
-    'In Addyston, a cover plate warm to your palm, a switch that flashes, a plug gone soft and fused, or a buzz through a lamp base needs a call. Reach for the breaker only if the floor near the panel is dry. Smoke from a wall sends everybody outside to dial 911. Same-day visits are usual, weekends too.',
+    'In Addyston, a cover plate warm to your palm, a switch that flashes, a plug gone soft and fused, or a buzz through a lamp base needs a call. While you wait, reach for the breaker only if the floor near the panel is dry. If smoke comes from a wall, everybody goes outside and someone dials 911. Same-day visits are usual, weekends too.',
   commonIntro:
     'Four jobs keep coming up in the company houses and apartment buildings of Addyston.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const addyston: LocationServiceCopy = {
     },
     {
       q: 'Is it safe to keep using outlets the river covered in Addyston?',
-      a: 'No, swap them. River silt dries inside the box and around the terminals, and it can carry current where it shouldn’t. We change every device that went under and test the line before it’s switched back on. The weather service expects a major crest to swamp most land between Route 50 and the Ohio.',
+      a: 'No, swap them. River silt dries inside the box and around the terminals, and it can carry current where it shouldn’t. We change every device that went under and test the line before it’s switched back on. This is a real concern in Addyston, since the weather service expects a major crest to swamp most land between Route 50 and the Ohio.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Addyston',
-        body: 'Inside a GFCI, a sensor compares the power heading out on the hot wire with the power returning on the neutral. Those two should match. When they don’t, some current has strayed, maybe through somebody’s arm, and the device opens the circuit almost instantly. Moisture itself never registers; it’s only the likeliest reason for the gap. Code expects that protection at kitchen counters, in bathrooms and basements, inside garages, and on exterior walls, and few old kitchens in Addyston were built with it. A USB receptacle beside a bed spares everyone the bent charging brick.',
+        body: 'Inside a GFCI, a sensor compares the power heading out on the hot wire with the power returning on the neutral, and those two should match. When they don’t, some current has strayed, maybe through somebody’s arm, and the device opens the circuit almost instantly. Moisture itself never registers; it’s only the likeliest reason for the gap. Code expects that protection at kitchen counters, in bathrooms and basements, inside garages, and on exterior walls, and few old kitchens in Addyston were built with it, so that is often where we start. Other upgrades are about convenience rather than shock: a USB receptacle beside a bed spares everyone the bent charging brick.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Addyston',
-        body: 'Begin by hunting down every GFCI in the place. A single tripped one, maybe in the bath, the cellar or by the back door, can silence receptacles a couple of rooms off, so push in any reset that has popped. Afterward, peer into the breaker box for a handle cocked sideways. Then work each switch on that room’s walls, since one might govern the dead spot. Renters can try all of it. USB ports or a smart switch are upgrades, never repairs. Stop and phone us once a plate feels warm, hums, browns or flashes, or a breaker refuses to stay put.',
+        body: 'Begin by hunting down every GFCI in the place. A single tripped one, maybe in the bath, the cellar or by the back door, can silence receptacles a couple of rooms off, so push in any reset that has popped. Afterward, peer into the breaker box for a handle cocked sideways. Then work each switch on that room’s walls, since one might govern the dead spot. Renters can try all of it. Swapping in USB ports or a smart switch won’t bring a dead outlet back, because those are upgrades, never repairs. Stop and phone us once a plate feels warm, hums, browns or flashes, or a breaker refuses to stay put.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Addyston',

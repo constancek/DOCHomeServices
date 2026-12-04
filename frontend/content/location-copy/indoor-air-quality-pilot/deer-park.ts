@@ -12,7 +12,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Deer Park and the basement smells of damp. Who deals with it?',
-      a: 'Your landlord does, after you report it in writing with the dates and what you’ve seen or smelled. Under Ohio’s ORC 5321.04 (A)(2), keeping a rental fit and habitable is the landlord’s duty, and damp counts. We fix air, not leases. Once the owner calls, we test and quote what the readings show.',
+      a: 'Your landlord does, after you report it in writing with the dates and what you’ve seen or smelled. Under Ohio’s ORC 5321.04 (A)(2), keeping a rental fit and habitable is the landlord’s duty, and damp counts. We stay out of the lease side and work for whoever owns the house, so once the owner calls, we test the basement and quote what the readings show.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is a sound buy when allergies or asthma are part of daily life, when the basement smells damp, when cats or dogs share the house, or when furniture needs dusting again inside two days. Lips that crack every winter are another reason. It’s not a sound buy when a filter packed with dust is the cause, so replace that before anything else. A single stuffy bedroom may do fine with a plug-in air cleaner. Mold fed by a pipe that’s still dripping needs the pipe fixed first. You can help by changing a grey filter, running the bath fan after showers, and keeping floor registers uncovered.',
+        body: 'Equipment is a sound buy when allergies or asthma are part of daily life, when the basement smells damp, when cats or dogs share the house, or when furniture needs dusting again inside two days, and lips that crack every winter point the same way. It’s not a sound buy when a filter packed with dust is the cause, so replace that before spending on anything else. The size of the problem matters too: a single stuffy bedroom may do fine with a plug-in air cleaner, and mold fed by a pipe that’s still dripping needs the pipe fixed first. Between visits, you can help by changing a gray filter, running the bath fan after showers, and keeping floor registers uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Deer Park',
-        body: 'Around Cincinnati, summer air is thick and winter air indoors goes dry once the furnace settles in. For an older basement house, a dehumidifier plumbed into the ductwork draws summer damp out and keeps mold and mildew from getting a foothold. Come heating season, a humidifier hung on the gas furnace restores some moisture. Trap pet dander everywhere at once with a purifier or media cabinet installed at the return.',
+        body: 'Around Cincinnati, summer air is thick and winter air indoors goes dry once the furnace settles in. For an older basement house, a dehumidifier plumbed into the ductwork draws summer damp out and keeps mold and mildew from getting a foothold. Come heating season, a humidifier hung on the gas furnace restores some moisture. Pet dander doesn’t follow the seasons, and a purifier or media cabinet installed at the return traps it everywhere in the house at once.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'What should make me suspect a problem with the air in my home?',
-        a: 'Allergy symptoms that flare indoors, damp or stale smells, dust back on shelves quickly, windows that fog or drip on the inside, and static in winter. In older houses, a basement smell that reaches the bedrooms through the ducts is a common sign.',
+        a: 'Watch for allergy symptoms that flare indoors, damp or stale smells, dust settling back on shelves quickly, windows that fog or drip on the inside, and static in winter. In older houses, a basement smell that reaches the bedrooms through the ducts is a common sign too, because the system is drawing that air up and spreading it room to room.',
       },
       {
         q: 'Is there a set schedule for changing the furnace filter?',

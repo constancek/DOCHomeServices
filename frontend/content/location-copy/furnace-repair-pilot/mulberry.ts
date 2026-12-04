@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Most Mulberry homes heat with electricity, more than nearby Mount Repose. Census figures put electric heat at 61.5% and gas at 33.5%, and those figures don’t separate electric furnaces from heat pumps, so we come ready for either. 40.7% of homes are in buildings of five or more units, mostly built after 1980. In a condo or apartment, the association or landlord may own the furnace, so we confirm who signs off. We find the fault and give you the price before we touch it.',
+    'Most Mulberry homes heat with electricity, more than nearby Mount Repose. Census figures put electric heat at 61.5% and gas at 33.5%, and those figures don’t separate electric furnaces from heat pumps, so we come ready for either. Ownership matters as much as fuel here, since 40.7% of homes are in buildings of five or more units, mostly built after 1980, and in a condo or apartment the association or landlord may own the furnace. We confirm who signs off, find the fault and give you the price before we touch it.',
   emergencyParagraph:
-    'Losing heat is serious with an infant, an older relative or someone sick at home. The Cincinnati area averages about 100 freezing nights a year in NOAA normals, and a burst pipe in a cold unit can leak into the neighbor’s. Mulberry calls usually get a technician the same day, weekends included.',
+    'Losing heat is serious with an infant, an older relative or someone sick at home, and the weather leaves little slack: the Cincinnati area averages about 100 freezing nights a year in NOAA normals. In a cold unit, a burst pipe can also leak into the neighbor’s. For those reasons, Mulberry calls usually get a technician the same day, weekends included.',
   commonIntro:
     'Mulberry’s furnaces are mostly electric, in townhouses, condos and apartments built from the 1980s on. These are the usual calls:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'An electric furnace has fewer things to check, but they still matter. Confirm the thermostat is on heat with good batteries, the disconnect switch beside the furnace is on, and no breaker labeled for the furnace has tripped. Replace a dusty filter and make sure the panel door is fully closed. If heat returns, you don’t need us. If breakers keep tripping or the air stays lukewarm, call. In a gas unit, a gas smell means hands off the switches, no relighting, and a call to the gas company from outside. A sounding carbon monoxide alarm means getting out first. We test, explain, price, then verify.',
+        body: 'An electric furnace has fewer things to check, but they still matter. Confirm the thermostat is on heat with good batteries, the disconnect switch beside the furnace is on, and no breaker labeled for the furnace has tripped. Replace a dusty filter and make sure the panel door is fully closed. If heat returns, you don’t need us, but if breakers keep tripping or the air stays lukewarm, call. A gas unit adds its own warnings: a gas smell means hands off the switches, no relighting, and a call to the gas company from outside, and a sounding carbon monoxide alarm means getting out first. Whatever the cause, we test, explain, price, then verify.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mulberry?',
-        body: 'Decide on the furnace, not the building. Many Mulberry units date from the 1980s and 1990s, but the furnace inside may have been changed since. Burned-out heating elements, a failed sequencer or a bad blower motor are normal repairs on an electric furnace. On a gas furnace, a cracked heat exchanger can let carbon monoxide into the home, so it gets replaced. Replacement needs a permit from Clermont County Permit Central, and Miami Township zoning may come into it; we handle both. A struggling electric furnace shows up quickly on the Duke Energy Ohio bill.',
+        body: 'Decide on the furnace, not the building. Many Mulberry units date from the 1980s and 1990s, but the furnace inside may have been changed since, so its own condition matters more than the age of the walls around it. On an electric furnace, burned-out heating elements, a failed sequencer or a bad blower motor are normal repairs, and a struggling unit shows up quickly on the Duke Energy Ohio bill. A gas furnace with a cracked heat exchanger is a different matter, because the crack can let carbon monoxide into the home, so it gets replaced rather than patched. Replacement needs a permit from Clermont County Permit Central, and Miami Township zoning may come into it, and we handle both.',
       },
     ],
     whyTitle: 'Why Mulberry Owners and Landlords Call Us',

@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Woodlawn',
-        body: 'In Woodlawn, newer houses mostly have sound wiring and a thin lighting plan, so we rebuild the plan room by room. A kitchen gets task light at the counters, often recessed lights with a pendant over the island. An open living area sits better with a soft background layer across the room and accent light picking out a wall or shelf. Bedrooms and baths get fixtures in a style that suits them, and basements and garages get light right into the corners. For landlords, units and stair halls are laid out to stay bright and simple to service. If one light fails, test a new bulb first.',
+        body: 'In Woodlawn, newer houses mostly have sound wiring and a thin lighting plan, so we rebuild the plan room by room. A kitchen gets task light at the counters, often recessed lights with a pendant over the island. An open living area sits better with a soft background layer across the room and accent light picking out a wall or shelf. Bedrooms and baths get fixtures in a style that suits them, and basements and garages get light right into the corners. For landlords, units and stair halls are laid out to stay bright and simple to service, and if one light fails later, test a new bulb before calling.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Woodlawn',

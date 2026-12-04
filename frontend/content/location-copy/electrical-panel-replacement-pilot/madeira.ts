@@ -33,11 +33,11 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Madeira',
-        body: 'A 1950s house doesn’t need a new panel by default; the check decides. If we find one failed breaker, a loose connection that has run hot, or a single faulty circuit, we repair it and the old panel carries on. If we find a fuse box, a panel with no space for the circuits you need, heat damage or scorching, or one too old to get parts for, we recommend replacing it. You get both prices. Reset any tripped breaker first and see if it holds, and walk the house pressing reset on each GFCI outlet, because one tripped in a basement or bath can kill outlets upstairs.',
+        body: 'A 1950s house doesn’t need a new panel by default; the check decides. If we find one failed breaker, a loose connection that has run hot, or a single faulty circuit, we repair it and the old panel carries on. If we find a fuse box, a panel with no space for the circuits you need, heat damage or scorching, or one too old to get parts for, we recommend replacing it. You get both prices. Before you call, reset any tripped breaker and see if it holds, then walk the house pressing reset on each GFCI outlet, because one tripped in a basement or bath can kill outlets upstairs and pass for a panel problem.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Madeira',
-        body: 'We size the panel for what the house actually draws, with central air, any electric appliances and planned additions counted, instead of copying the 1950s box. When the meter base or service line needs replacing as well, the scope grows, and the quote shows it. The electric utility cuts and restores the power. The permit is ours to file, and we don’t call the job finished until the inspector passes it.',
+        body: 'We size the panel for what the house actually draws, with central air, any electric appliances and planned additions counted, instead of copying the 1950s box. When the meter base or service line needs replacing as well, the scope grows, and the quote shows it. That part of the swap brings in the electric utility, which cuts and restores the power, while the permit is ours to file, and we don’t call the job finished until the inspector passes it.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Electrical Panel Replacement',

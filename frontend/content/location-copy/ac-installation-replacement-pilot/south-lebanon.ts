@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median home in South Lebanon at 2007, and 65.9% were built in 2000 or later, so most replacements are subdivision houses with the ductwork, slab and outdoor wiring already roughed in. Those jobs mostly mean pulling the builder’s unit and setting a properly sized one in its place. The older blocks by the river differ. Cooling went into those houses as an afterthought, and a handful never got ducts. The quote is flat and comes first, and if a part fixes it, you hear that.',
+    'Census figures put the median home in South Lebanon at 2007, and 65.9% were built in 2000 or later, so most replacements are subdivision houses with the ductwork, slab and outdoor wiring already roughed in. Those jobs mostly mean pulling the builder’s unit and setting a properly sized one in its place. The older blocks by the river are a different job, because cooling went into those houses as an afterthought and a handful never got ducts. Either way the quote is flat and comes first, and if a part fixes it, you hear that.',
   emergencyParagraph:
-    'A house with no cooling is hardest on babies, aging parents and people with asthma or heart trouble. July highs around Cincinnati average 86F, the National Weather Service says. Shut the system down if you smell hot wiring or the breaker keeps tripping. Usually we put a new unit in that day if we stock the match, weekends too.',
+    'A house with no cooling is hardest on babies, aging parents and people with asthma or heart trouble, and July highs around Cincinnati average 86F, the National Weather Service says, so a dead AC is felt quickly. If you smell hot wiring or the breaker keeps tripping, shut the system down rather than keep resetting it. When we stock the matching unit, we usually put the new one in that day, weekends too.',
   commonIntro:
     'Newer subdivisions and the older core by the Little Miami River give different warnings, and these are the ones we see most often in South Lebanon.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southLebanon: LocationServiceCopy = {
     },
     {
       q: 'Do the ducts in a newer house in South Lebanon need work before a new AC?',
-      a: 'Usually not much, but we still test them. A new system only cools as well as the air its ducts carry, so we check for leaky joints and undersized runs before quoting. Many homes here heat with electricity, so the outdoor unit has to match an air handler rather than a gas furnace.',
+      a: 'Usually not much, but we still test them, because a new system only cools as well as the air its ducts carry, so we check for leaky joints and undersized runs before quoting. The equipment pairing matters as well: many homes here heat with electricity, so the outdoor unit has to match an air handler rather than a gas furnace.',
     },
   ],
   overrides: {

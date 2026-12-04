@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'In Clifton, recessed lighting nearly always means working around old plaster, because the houses are old. Census figures put the median build year at 1938, and more homes predate 1940 than not. Tall ceilings, lath, a heavy pendant hung from a medallion and a cramped cavity under the third floor are typical. Roughly a third of homes are detached houses; the rest are flats and apartment blocks. Layout marks and a signed price come before the first cut.',
+    'In Clifton, recessed lighting nearly always means working around old plaster, because the houses are old: Census figures put the median build year at 1938, and more homes predate 1940 than not. Tall ceilings, lath, a heavy pendant hung from a medallion and a cramped cavity under the third floor are typical. Roughly a third of homes are detached houses, and the rest are flats and apartment blocks. Whatever the building, layout marks and a signed price come before the first cut.',
   commonIntro:
     'Tall plaster rooms with one old pendant each make up much of the neighborhood, and in Clifton, these are the requests we get.',
   localFaqs: [
     {
       q: 'How do you cut downlights into old plaster in Clifton without big cracks?',
-      a: 'Patience and the right tools. We map the joists, score a clean circle so the keys stay locked into the lath and cut in slow passes. Remodel housings clamp onto the ceiling itself, and any small chip at the edge disappears under the trim. What the trim can’t hide, we patch.',
+      a: 'It takes patience and the right tools. We map the joists first, then score a clean circle so the plaster keys stay locked into the lath, and cut through in slow passes rather than forcing the saw. Remodel housings clamp onto the ceiling itself instead of leaning on the plaster around the hole, and any small chip at the edge disappears under the trim. Whatever the trim can’t hide, we patch.',
     },
     {
       q: 'Is it possible for a tenant in Clifton to get recessed lights added?',
@@ -27,7 +27,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Clifton',
-        body: 'High ceilings scatter light from a single pendant before it reaches the counter or the armchair, so corners in these old rooms stay dim. We begin with how the room actually gets used and which way the joists run above it. Good placement throws light onto worktops, seating and the route to the door. Cans set too far apart leave dark pools, and too many make a parlor feel like an office. We then propose a fixture count, pick plaster-friendly housings, wire, fit and test each one. If something already installed flickers, try a new bulb and confirm the dimmer is LED-rated.',
+        body: 'High ceilings scatter light from a single pendant before it reaches the counter or the armchair, so corners in these old rooms stay dim. We begin with how the room actually gets used and which way the joists run above it, since good placement throws light onto worktops, seating and the route to the door. Cans set too far apart leave dark pools, and too many make a parlor feel like an office. We then propose a fixture count, pick plaster-friendly housings, wire, fit and test each one. If a light you already have flickers, try a new bulb and confirm the dimmer is LED-rated before planning anything bigger.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Clifton',
@@ -35,7 +35,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Clifton',
-        body: 'Over an old kitchen’s counters and range, LED downlights cut through the gloom a pendant left behind. Bathrooms take a damp-listed trim. A long front hall gets steady light from vestibule to staircase. Adjustable trims can wash a fireplace surround or a wall of books. LEDs draw less power than old bulbs and seldom need changing, which matters when the ceiling is out of ladder reach.',
+        body: 'Over an old kitchen’s counters and range, LED downlights cut through the gloom a pendant left behind. The same fixtures adapt room by room: bathrooms take a damp-listed trim, a long front hall gets steady light from vestibule to staircase, and adjustable trims can wash a fireplace surround or a wall of books. LEDs draw less power than old bulbs and seldom need changing, which matters when the ceiling is out of ladder reach.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Recessed Lighting',

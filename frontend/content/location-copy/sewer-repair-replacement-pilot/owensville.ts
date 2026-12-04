@@ -10,7 +10,7 @@ export const owensville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a renter in Owensville, who arranges sewer line repair?',
-      a: 'The landlord or manager. Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for keeping the plumbing fixtures they furnish safe and working properly. Write down the slow drains, gurgling or backup and send it to the owner, who books our scope and okays the figure. Our job ends at the pipe, and the lease is yours to sort out together.',
+      a: 'The landlord or manager arranges it, because Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for keeping the plumbing fixtures they furnish safe and working properly. Your part is to write down the slow drains, gurgling or backup and send that to the owner, who then books our scope and okays the figure. Our job ends at the pipe, and the lease is yours to sort out together.',
     },
     {
       q: 'Why do lines fail under 1960s and 1970s houses in Owensville?',
@@ -37,7 +37,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Owensville',
-        body: 'In Owensville, a house of this age merits a scope every couple of years, and so does a purchase or any backup that repeats. Booked cleanouts flush away grease and debris before they build into a blockage, and in apartment buildings they ease the load that many units put on one pipe. Ask us to keep each recording so the next scope has a baseline.',
+        body: 'In Owensville, a house of this age merits a sewer scope every couple of years, and so does a purchase or any backup that repeats. Between scopes, booked cleanouts flush away grease and debris before they build into a blockage, which matters most in apartment buildings where many units put their load on one pipe. Ask us to keep each recording, so the next scope has a baseline to compare against and any change in the line stands out.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Owensville Choose Us for Sewer Repair',

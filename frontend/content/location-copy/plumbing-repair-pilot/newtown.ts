@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'In Newtown, plumbing repair leans toward valves, fixtures and the connections behind appliances more than old piping. The Census puts the typical home at 1989, yet roughly one in five dates from before 1940, so the village has both newer houses with balancing or fitting trouble and older ones whose taps and toilets are simply worn. Over a third of homes are rentals. Owner or landlord, you hear what broke and approve a price before we begin.',
+    'In Newtown, plumbing repair leans toward valves, fixtures and the connections behind appliances more than old piping. The Census puts the typical home at 1989, yet roughly one in five dates from before 1940, so the village has both newer houses with balancing or fitting trouble and older ones whose taps and toilets are simply worn. Over a third of homes are rentals, so the call often comes from a landlord rather than the person living there. Owner or landlord, you hear what broke and approve a price before we begin.',
   emergencyParagraph:
-    'A washer hose that bursts or a toilet that overflows will soak a floor and the room below, and more gets ruined by the hour. Close the house valve and help older relatives around the wet spots. After the first freeze, near October 25, lines in outside walls can freeze. Expect most repairs that same day, even on a weekend.',
+    'A washer hose that bursts or a toilet that overflows will soak a floor and the room below, and more gets ruined by the hour, so close the house valve and help older relatives around the wet spots. Cold adds its own risk here: after the first freeze, near October 25, lines in outside walls can freeze. Expect most repairs that same day, even on a weekend.',
   commonIntro:
     'On the older and newer streets of Newtown alike, these are what people notice first:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const newtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who dig into why a part gave out, say so before starting and quote a price you sign off on. Most jobs in Newtown get a visit the same day and are finished in one trip.',
+      'Our licensed plumbers dig into why a part gave out, tell you before starting and quote a price you sign off on. Most jobs in Newtown get a visit the same day and are finished in one trip.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair include for a house in Newtown?',

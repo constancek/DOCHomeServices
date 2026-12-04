@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'Close to nine in ten homes in the West End are rented, so this page is for owners, managers and the tenants who call them. Census figures date nearly four in ten units to 1939 or earlier, and attached rowhouses are the most common single-family type, which means old drain lines and supply pipe sharing walls. Tenants should report a leak to the landlord at once and close the fixture valve if water is spreading. We stop the water first and settle a flat price with the owner before repairs.',
   emergencyParagraph:
-    'Sewage pushing into a rowhouse kitchen or a ceiling soaking through from the unit above turns worse with each hour, and it reaches the neighbors through shared walls. In a cold spell, about 100 freezing nights a year test any pipe left in an unheated rear room. Most addresses near downtown get a plumber that same day, weekends included.',
+    'Sewage pushing into a rowhouse kitchen or a ceiling soaking through from the unit above turns worse with each hour, and it reaches the neighbors through shared walls. Winter brings its own emergencies, as about 100 freezing nights a year test any pipe left in an unheated rear room. Most addresses near downtown get a plumber that same day, weekends included.',
   commonIntro:
     'In the West End, rowhouses, older walk-ups and larger apartment buildings send us these four plumbing emergencies most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westEnd: LocationServiceCopy = {
     },
     {
       q: 'Who pays for an emergency plumbing repair in a rented rowhouse in the West End?',
-      a: 'Usually the landlord. ORC 5321.04 requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order. We fix plumbing, not leases. Report the problem in writing right away, and once the owner books us, we stop the damage and quote the owner first.',
+      a: 'Usually the landlord, since ORC 5321.04 requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order. Report the problem to them in writing right away. We fix plumbing, not leases, so once the owner books us, we stop the damage and quote the owner first.',
     },
   ],
   overrides: {

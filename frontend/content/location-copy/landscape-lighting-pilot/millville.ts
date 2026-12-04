@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, landscape lighting usually goes onto a mid-century village lot west of Hamilton, shaded by trees nearly as old as the house. Census figures put the median home at 1958, and almost all are detached houses, most of them owner-lived. Picture a front lawn edged with foundation shrubs, a driveway out to Ross-Hanover Road and a back yard under big maples, lit by nothing but a porch bulb. A few lots sit near Indian Creek. We tour the yard with you, mark each lamp and fix one price first.',
+    'In Millville, landscape lighting usually goes onto a mid-century village lot west of Hamilton, shaded by trees nearly as old as the house. Census figures put the median home at 1958, and almost all are detached houses, most of them owner-lived. Picture a front lawn edged with foundation shrubs, a driveway out to Ross-Hanover Road and a back yard under big maples, lit by nothing but a porch bulb, with a few of those lots sitting near Indian Creek. We tour that yard with you, mark where each lamp goes and fix one price first.',
   commonIntro:
     'Homeowners in this small Butler County village usually call about one of these four:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Millville',
-        body: 'Village lots here suit a modest setup. Path lamps along the driveway edge and front walk, a well light beneath the big maple and one spotlight on the house face cover the basics, plus step lights wherever a porch or back stoop needs them. Every head we fit is LED, which barely draws current, so the lamp at the end of a long cable back toward the garage stays bright. Controls can stay plain, with a photocell at dusk and a timer at bedtime, or go zoned and dimmable to keep the back yard separate. When lamps quit, try the GFCI reset and the breaker.',
+        body: 'Village lots here suit a modest setup. Path lamps along the driveway edge and front walk, a well light beneath the big maple and one spotlight on the house face cover the basics, plus step lights wherever a porch or back stoop needs them. Every head we fit is LED, which barely draws current, so the lamp at the end of a long cable back toward the garage stays bright. Controls can stay plain, with a photocell at dusk and a timer at bedtime, or go zoned and dimmable to keep the back yard separate. If the lamps go dark one evening, start with the GFCI reset and then the breaker, since either one can cut power to the whole run.',
       },
       {
         title: 'Landscape Lighting Design in Millville',

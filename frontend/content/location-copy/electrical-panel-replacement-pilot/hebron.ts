@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'In Hebron, panel calls rarely start with a failing box. Census figures show nearly half the houses went up between 2000 and 2009, so the panel on the garage or basement wall is usually the one the builder hung. It suited the house on closing day, then filled up as owners added a hot tub, a finished lower level or a car charger. Our electrician checks every breaker, the feeders, the bus and the meter base. Often a single new breaker covers it, and the quote comes before work.',
   emergencyParagraph:
-    'Phone us about a burning odor, a hot or humming cover, black marks, sparks, or a breaker that won’t stay on. Leave a wet panel alone. Flip the breaker only if you’re standing dry and the box is cool. If you see smoke, go outside and dial 911. Most calls get a same-day visit.',
+    'Phone us about a burning odor, a hot or humming cover, black marks, sparks, or a breaker that won’t stay on, since each one points to trouble inside the panel. Leave a wet panel alone, and flip a breaker only if you’re standing dry and the box is cool. If you see smoke, go outside and dial 911. Most calls get a same-day visit.',
   commonIntro:
     'In the subdivisions around Hebron, most houses still carry their original builder panel. These are the reasons owners call.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Hebron',
-        body: 'Because these panels are fairly young, we expect a repair more often than not, and we only recommend what the inspection backs up. One breaker that has quit, a lug that has worked loose and run hot, or a shorted run of wire gets fixed in place. A box with no space for the circuits on your list, heat or burn damage on the bus, or a model you can’t buy breakers for anymore gets swapped. Two prices, your call. Before we come, reset the breaker to see if it holds, and test the GFCI outlets in the garage and lower level.',
+        body: 'Because these panels are fairly young, we expect a repair more often than not, and we only recommend what the inspection backs up. One breaker that has quit, a lug that has worked loose and run hot, or a shorted run of wire gets fixed in place. A box with no space for the circuits on your list, heat or burn damage on the bus, or a model you can’t buy breakers for anymore gets swapped. Either way you see two prices, and the call is yours. Before we come, reset the breaker to see if it holds, and test the GFCI outlets in the garage and lower level.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Hebron',

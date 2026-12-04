@@ -8,11 +8,11 @@ export const greendale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will repiping help when I sell my house in Greendale?',
-      a: 'Generally it does. Buyers, and the inspectors they hire, zero in on old steel supply pipe in a fifties house, and a completed repipe in PEX or copper answers that before anyone asks. It adds property value too. If a listing is coming, have us out early so the job wraps up before showings.',
+      a: 'Generally it does. Buyers, and the inspectors they hire, zero in on old steel supply pipe in a fifties house, and a completed repipe in PEX or copper answers that before anyone asks while adding property value too. If a listing is coming, have us out early so the job wraps up before showings.',
     },
     {
       q: 'My house in Greendale has some copper and some galvanized. Does it all need replacing?',
-      a: 'Not necessarily. Earlier owners often swapped out the worst piece and left the rest alone. If what steel remains still moves water freely and shows little rust, swapping just that portion works. If it is scaled up everywhere or drips keep moving around, one new system ties it all together.',
+      a: 'Not necessarily. In Greendale, earlier owners often swapped out the worst piece of galvanized and left the rest alone. If the steel that remains still moves water freely and shows little rust, replacing just that portion works fine. If it is scaled up everywhere, or drips keep turning up in new spots, one new system ties it all together.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Greendale',
-        body: 'A place already patched with old and new pipe deserves a careful look before anybody suggests replacing all of it. Our plumber checks each piece within reach, notes how much steel is left and how scaled it is, and runs water at the fixtures to see how it moves. A single bad stretch gets fixed on its own. Frequent drips, deep rust or a house still on its first pipe point toward replacing everything, which pays off better over time. Remodeling a kitchen or bath is sensible timing. Either way, the price lands on paper before work.',
+        body: 'A place already patched with old and new pipe deserves a careful look before anybody suggests replacing all of it. Our plumber checks each piece within reach, notes how much steel is left and how scaled it is, and runs water at the fixtures to see how it moves. What that turns up decides the advice. A single bad stretch gets fixed on its own, while frequent drips, deep rust or a house still on its first pipe point toward replacing everything, which pays off better over time. If you’re remodeling a kitchen or bath anyway, that is sensible timing, since those walls are already open. Either way, the price lands on paper before work.',
       },
       {
         title: 'Living at Home During a Repipe in Greendale',

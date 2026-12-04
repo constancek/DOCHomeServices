@@ -31,16 +31,16 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tank that heats fine but has gone years without draining is the classic case, and there are plenty in Finneytown. New owners with no paperwork on the heater, and anyone hearing the first rumbles, should book too. Where we’d talk you out of it: a tank weeping through its body needs replacing, not flushing. The same applies to rusty hot water or a heater on its last legs; that money is better kept toward a new one, and we’ll say so. Draining a few gallons between visits is a fine job for someone handy. Once a year covers it.',
+        body: 'A tank that heats fine but has gone years without draining is the classic case, and there are plenty in Finneytown. New owners with no paperwork on the heater, and anyone hearing the first rumbles, should book too. Where we’d talk you out of it is a tank weeping through its body, which needs replacing, not flushing. The same applies to rusty hot water or a heater on its last legs; that money is better kept toward a new one, and we’ll say so. For a healthy tank, once a year covers it, and draining a few gallons between visits is a fine job for someone handy.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Finneytown',
-        body: 'Tanks get flushed and the anode checked. A tankless unit is descaled instead, by pumping a cleaning solution through the heat exchanger, and its inlet filter gets cleaned. Gas service is common in Finneytown, so burner, pilot and vent checks come up most visits. Electric heaters get element and thermostat tests. Tankless is there if you want to discuss it at replacement time.',
+        body: 'What gets done depends on the heater. Tanks get flushed and the anode checked, while a tankless unit is descaled instead, by pumping a cleaning solution through the heat exchanger, and its inlet filter gets cleaned. Gas service is common in Finneytown, so burner, pilot and vent checks come up on most visits, and electric heaters get element and thermostat tests. Tankless is there to discuss when replacement time comes, if you want to.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Gas tanks in 1950s basements are most of our water heater work in Finneytown. Licensed and insured technicians who’ve passed background checks and drug tests, and a price agreed before we lift a wrench.',
+      'Gas tanks in 1950s basements make up most of our water heater work in Finneytown, and the technicians who service them are licensed and insured and have passed background checks and drug tests. You agree to the price before we lift a wrench.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Finneytown?',
@@ -48,7 +48,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'How often does a water heater need servicing?',
-        a: 'For most households in Finneytown, once a year. Minerals in the water drop to the floor of the tank, and the burner heats through them. If the tank starts crackling or rumbling, or the hot water gives out sooner, have it seen before the year is up.',
+        a: 'For most households in Finneytown, once a year. The reason is sediment: minerals in the water drop to the floor of the tank, and the burner has to heat through them. If the tank starts crackling or rumbling, or the hot water gives out sooner, the buildup is getting ahead of you, so have it seen before the year is up.',
       },
       {
         q: 'Should I drain my own water heater?',

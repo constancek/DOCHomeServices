@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Newtown is younger than its old village center suggests. Census figures give a median build year of 1989, so a lot of family rooms rise tall enough to want a down rod for the fan. About one house in five predates 1940, though, and those village houses carry plaster ceilings with a box meant for one bulb. Close to four homes in ten are rented. We take the canopy down and test that box before quoting, say plainly if balancing fixes it, and lock the price before any work.',
+    'Newtown is younger than its old village center suggests. Census figures give a median build year of 1989, so a lot of family rooms rise tall enough to want a down rod for the fan. About one house in five predates 1940, though, and those village houses carry plaster ceilings with a box meant for one bulb. Close to four homes in ten are rented, so the owner often makes the call. In either kind of house, we take the canopy down and test that box before quoting, say plainly if balancing fixes it, and lock the price before any work.',
   commonIntro:
     'Plaster-ceiling village houses, tall newer rooms and rentals keep us busy with fans in Newtown.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Newtown',
-        body: 'Plenty here is a screwdriver job for the owner. Tighten each blade screw plus the two holding the bracket, and if the fan keeps drifting, the clip-on weights shipped with it usually steady things. A silent remote often needs nothing but a battery. Before you decide the fan is dead, check its pull chain and the wall switch, and push the direction slider over when fall and spring arrive. Hand us a box without a fan rating, new wire or a switch, a vaulted ceiling, or a fan that hums, smells hot or dims the lights. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'Plenty here is a screwdriver job for the owner. Tighten each blade screw plus the two holding the bracket, and if the fan keeps drifting, the clip-on weights shipped with it usually steady things. A silent remote often needs nothing but a battery, and before you decide the fan is dead, check its pull chain and the wall switch. The direction slider is yours too, pushed over when fall and spring arrive. Hand us a box without a fan rating, new wire or a switch, a vaulted ceiling, or a fan that hums, smells hot or dims the lights. Beyond fans, we do Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Newtown',
-        body: 'Heat from the furnace rises, so in a two-story house it pools under the bedroom ceilings while the den stays cool. Reverse the fan for the cold season and keep it at its lowest setting. The blades push that trapped warmth down the walls with no breeze at your chair, the floors feel more alike, and the furnace eases off a touch. A fan secured to a fan-rated box handles this all winter.',
+        body: 'Heat from the furnace rises, so in a two-story house it pools under the bedroom ceilings while the den stays cool. Reverse the fan for the cold season and keep it at its lowest setting. The blades push that trapped warmth down the walls with no breeze at your chair, the floors feel more alike, and the furnace eases off a touch. Running it that way all winter is fine, as long as the fan is secured to a fan-rated box.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Ceiling Fans',

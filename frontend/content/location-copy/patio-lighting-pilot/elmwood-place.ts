@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in Elmwood Place is usually small-scale work, a back yard the width of a house or a front porch a few steps from the neighbour’s. The village was laid out in 1875 and most houses predate 1940, so their wiring seldom made it outdoors, and a lone bulb by the door is common. Renters outnumber owners, so landlords phone us often. We study the yard or porch, choose where the new feed will exit the house and give a price before any grass is lifted.',
+    'Patio lighting in Elmwood Place is usually small-scale work, a back yard the width of a house or a front porch a few steps from the neighbor’s. The village was laid out in 1875 and most houses predate 1940, so their wiring seldom made it outdoors, and a lone bulb by the door is common. Renters outnumber owners, which is why landlords are often the ones who phone us. Either way, we study the yard or porch, choose where the new feed will exit the house and give a price before any grass is lifted.',
   commonIntro:
     'Behind and in front of the close-set houses of Elmwood Place, four lighting requests come up again and again.',
   localFaqs: [

@@ -27,15 +27,15 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Withamsville',
-        body: 'LED does the most good in Withamsville where the lights burn longest, a family room in the evening or an apartment kitchen that’s never dark. Old incandescents squandered most of their power warming a filament, whereas LEDs push current across a semiconductor that glows on contact, so running costs fall and replacements come rarely. A spare bulb, a flick of the switch and a look at the breaker come first. Then we walk each room, suggest fixtures and positions, plan the feeds, install, test the brightness and confirm code.',
+        body: 'LED does the most good in Withamsville where the lights burn longest, a family room in the evening or an apartment kitchen that’s never dark. Old incandescents squandered most of their power warming a filament, whereas LEDs push current across a semiconductor that glows on contact, so running costs fall and replacements come rarely. If a light is out now, try a spare bulb, a flick of the switch and a look at the breaker before booking. For a full change, we walk each room, suggest fixtures and positions, plan the feeds, install, test the brightness and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Withamsville',
-        body: 'Most LED gripes we hear along the Ohio Pike corridor trace back to the dimmer. Units installed for incandescent loads expect hefty current, so diodes hooked to them buzz or shimmer until we fit an LED-rated control, a minor swap. Post-war houses may also need fixtures, toggles or wiring brought to current code first. Cabinet runs, recessed housings and a new basement circuit are the heavier jobs. Clermont County Building Inspection covers unincorporated Union Township, and we pull the permit where one is needed. The wiring price is yours to approve before anything is connected.',
+        body: 'Most LED gripes we hear along the Ohio Pike corridor trace back to the dimmer. Units installed for incandescent loads expect hefty current, so diodes hooked to them buzz or shimmer until we fit an LED-rated control, which is a minor swap. Post-war houses may also need fixtures, toggles or wiring brought to current code before the new lights go in. Cabinet runs, recessed housings and a new basement circuit are the heavier jobs and take more planning. Clermont County Building Inspection covers unincorporated Union Township, and we pull the permit where one is needed. Whatever the size of the job, the wiring price is yours to approve before anything is connected.',
       },
       {
         title: 'LED Color Temperature by Room in Withamsville',
-        body: 'In Withamsville, apartments and houses both do best when each room gets its own color temperature. Bedrooms and the front room look right around 2700K. A kitchen is sharper at 3000K, and a high-CRI lamp keeps vegetables from turning grey. Accent strips under shelves can go warmer for a soft glow, and a dimmer suits a family room that switches between homework and a ballgame.',
+        body: 'In Withamsville, apartments and houses both do best when each room gets its own color temperature. Bedrooms and the front room look right around 2700K, while a kitchen is sharper at 3000K, and a high-CRI lamp there keeps vegetables from turning gray. Accent strips under shelves can go warmer for a soft glow, and a dimmer suits a family room that switches between homework and a ballgame.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for LED Lighting',

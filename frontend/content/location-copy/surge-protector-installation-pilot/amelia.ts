@@ -27,15 +27,15 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Amelia',
-        body: 'Houses that run entirely on electricity lean hard on circuit boards. The heat pump, the air handler, the water heater thermostat and the kitchen all take tiny hits whenever the utility switches lines or a big motor spins up, and those hits add up long before a storm arrives. Mounted where power enters the breaker box, a protector dumps the overflow into the grounding system. For owners in Amelia, that means a heat pump that isn’t worn out early, smart gear that keeps behaving, appliances that reach their full working life, and a lower chance that a spike ignites anything. Storm nights get calmer.',
+        body: 'Houses that run entirely on electricity lean hard on circuit boards. The heat pump, the air handler, the water heater thermostat and the kitchen all take tiny hits whenever the utility switches lines or a big motor spins up, and those hits add up long before a storm arrives. Mounted where power enters the breaker box, a protector dumps the overflow into the grounding system. For owners in Amelia, that means a heat pump that isn’t worn out early, smart gear that keeps behaving, appliances that reach their full working life, and a lower chance that a spike ignites anything, which makes storm nights calmer as well.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Amelia',
-        body: 'Renters, plus anyone whose only concern is one television and one laptop, can spend a little on decent outlet strips and call it done. We’ll say so. A panel unit becomes worthwhile in a place with a heat pump or central air, an electric furnace, a washer and fridge with digital controls, and a crowd of networked gadgets, with strips still guarding the desk. Investigate before you book. Repeated tripping or wavering lights may trace back to a loose terminal or a weak breaker rather than surges, and we hunt for that first. A worn strip that once caught a big jolt could now pass surges straight along.',
+        body: 'Renters, plus anyone whose only concern is one television and one laptop, can spend a little on decent outlet strips and call it done, and we’ll say so. A panel unit becomes worthwhile in a place with a heat pump or central air, an electric furnace, a washer and fridge with digital controls, and a crowd of networked gadgets, with strips still guarding the desk. Before you book, look at what’s actually happening. Repeated tripping or wavering lights may trace back to a loose terminal or a weak breaker rather than surges, and we hunt for that first. Check your strips too, because a worn one that once caught a big jolt could now pass surges straight along.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Amelia',
-        body: 'Placement near the main breaker keeps the protector’s wires short, which is how it does its job, so we check for an open slot there. If the box is packed or failing, it’s replaced first, as laid out under Electrical Panel Replacement, and the decision stays with you. The work follows code and the maker’s instructions. Clermont County Building Inspection handles the permit here, and our office files it.',
+        body: 'Placement near the main breaker keeps the protector’s wires short, which is how it does its job, so we check for an open slot there. If the box is packed or failing, it’s replaced first, as laid out under Electrical Panel Replacement, and the decision stays with you. Either way the work follows code and the maker’s instructions, and since Clermont County Building Inspection handles the permit here, our office files it with them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const amelia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of surge protection in Amelia?',
-        a: 'The breaker box does most of the deciding. How it’s arranged and where the unit has to sit set the scope, so we see it first and name one flat figure for your signature. That number holds. Qualifying homeowners can finance it, useful when panel work comes along with it.',
+        a: 'The breaker box does most of the deciding. How it’s arranged and where the unit has to sit set the scope, so we see it first and name one flat figure for your signature, a number that won’t change once you’ve signed. Financing is open to qualifying homeowners, useful when panel work comes along with it.',
       },
       {
         q: 'Can one surge protector at the panel guard every device I own?',

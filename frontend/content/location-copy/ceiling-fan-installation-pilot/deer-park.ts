@@ -12,7 +12,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'Who takes care of a permit for a ceiling fan in Deer Park?',
-      a: 'We do. Where a permit is required, we pull it. In Deer Park, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, so there’s nothing for you to file, and we explain what your job involves up front.',
+      a: 'We do. Where a permit is required, we pull it ourselves, and in Deer Park that means working with Inspection Bureau, Inc. (IBI), which handles electrical permits and inspections. There’s nothing for you to file, and we explain up front what your particular job involves.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Deer Park',
-        body: 'Bedrooms in a house from 1947 are small, so pick a modest blade span that clears the dresser rather than whatever is biggest on the shelf. A hugger mount suits a low ceiling. Finished attic rooms with a slope may want a short rod on an angled canopy. A front porch fan has to carry a damp or wet listing. Where a room has one overhead light and nothing else, choose a fan with its own light so the room isn’t left dim. A bigger living room benefits from a higher airflow rating.',
+        body: 'Bedrooms in a house from 1947 are small, so pick a modest blade span that clears the dresser rather than whatever is biggest on the shelf, and on a low ceiling a hugger mount is the better fit. Finished attic rooms with a slope may want a short rod on an angled canopy instead. Out front, a porch fan has to carry a damp or wet listing to stand up to the weather. Where a room has one overhead light and nothing else, choose a fan with its own light so the room isn’t left dim, and in a bigger living room, look for a higher airflow rating.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Deer Park',
-        body: 'Some of this is a Saturday job for the owner. Firm up each blade and the bracket above. The balancing kit’s clip goes on one blade, then the next, until the shake fades, and that’s where a weight sticks. New batteries revive a lot of remotes. A fan that won’t spin may only have its chain clicked to off or its wall switch down. Beyond that, call a licensed electrician, meaning for a box meant only for a light, new cable or a new switch, a sloped attic-room ceiling, or a motor that hums, runs hot or dims the lights. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'Some of this is a Saturday job for the owner. Start by firming up each blade and the bracket above. Then clip the balancing kit’s clip on one blade, then the next, until the shake fades, and stick a weight where it does. New batteries revive a lot of remotes, and a fan that won’t spin may only have its chain clicked to off or its wall switch down. Past those fixes, the work calls for a licensed electrician: a box meant only for a light, new cable or a new switch, a sloped attic-room ceiling, or a motor that hums, runs hot or dims the lights. We do Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Deer Park',
@@ -44,7 +44,7 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a new ceiling fan cost me in Deer Park?',
-        a: 'Once we’ve seen what the old light is hanging from, you get one flat figure. It moves with a box that can’t carry a fan, a sloped or tall ceiling, new cable or a switch, and an outdoor-rated porch fan. Qualifying homeowners can finance it, handy when new lighting goes in on the same visit.',
+        a: 'Once we’ve seen what the old light is hanging from, you get one flat figure. That figure moves with a box that can’t carry a fan, a sloped or tall ceiling, new cable or a switch, and whether you want an outdoor-rated porch fan. Qualifying homeowners can finance it, which helps when new lighting goes in on the same visit.',
       },
       {
         q: 'Can you safely hang a fan on a sloped upstairs ceiling?',

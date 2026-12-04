@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Florence has a housing mix the mast work has to fit. Census figures date the median house to 1972, a little over half of households rent, and a large share of homes are apartments and condos. A ranch from the 1970s may still have the mast and cable it was built with, yet the calls we get here mostly start with a branch on the service drop. In every case we inspect the full service entrance and settle the price before anything comes apart.',
+    'Florence has a housing mix the mast work has to fit. Census figures date the median house to 1972, a little over half of households rent, and a large share of homes are apartments and condos. A ranch from the 1970s may still have the mast and cable it was built with, yet age is rarely what brings us out; the calls we get here mostly start with a branch on the service drop. Whatever the building and whatever the cause, we inspect the full service entrance and settle the price before anything comes apart.',
   emergencyParagraph:
     'Get help the same day if the mast is hanging from the wall, the weatherhead is sparking or half the rooms have lost power. A fallen line might still be energized, so stay well clear and let your utility know at once. For the house side, our electricians usually arrive that day, weekends as well.',
   commonIntro: 'Across the houses and condo buildings of Florence, these are the signs we see most:',
@@ -32,11 +32,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Florence',
-        body: 'In Florence, bad weather sets off most mast repairs. Poles are sunk to take strain and your mast isn’t, so a limb across the service drop bends the house end first. Gusty wind does it slowly. As it leans, the boot sealing the roof hole splits and the clip anchoring the drop starts to slip, water gets a route in, and the utility won’t switch it back on. Questions about storm damage on your side go to your homeowner’s insurer, not the utility. Afterward, look up from the sidewalk for a pipe drifted off vertical, a weatherhead peeling from the wall or a crooked meter box.',
+        body: 'In Florence, bad weather sets off most mast repairs. Poles are sunk to take strain and your mast isn’t, so a limb across the service drop bends the house end first, and gusty wind does the same thing slowly. As it leans, the boot sealing the roof hole splits and the clip anchoring the drop starts to slip, water gets a route in, and the utility won’t switch it back on. After a storm, look up from the sidewalk for a pipe drifted off vertical, a weatherhead peeling from the wall or a crooked meter box. Questions about storm damage on your side go to your homeowner’s insurer, not the utility.',
       },
       {
         title: 'The Utility’s Side and Yours in Florence',
-        body: 'Whether your street is on Duke Energy Kentucky or Owen Electric, the pipe, weatherhead, riser, entrance cable and meter box outside your house are yours to maintain. The utility pulls the service before we start and puts it back after. Our electrical work fills the gap, usually in a single day, followed by the inspection. Nothing gets re-energized ahead of that sign-off, so the permit and inspection are booked with the job.',
+        body: 'Whether your street is on Duke Energy Kentucky or Owen Electric, the pipe, weatherhead, riser, entrance cable and meter box outside your house in Florence are yours to maintain. The utility pulls the service before we start and puts it back after, and our electrical work fills the gap between, usually in a single day. An inspection follows, and since nothing gets re-energized ahead of that sign-off, we book the permit and inspection with the job so the house isn’t left waiting.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Mast Repair',
@@ -45,7 +45,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will mast repair cost on my house in Florence?',
-        a: 'One flat price, given once we’ve seen the service entrance. A strap and a reseal cost far less than a new mast, and the cable, the flashing and the permit all feed into it. Homeowners who qualify can use financing. Landlords and condo boards get the same written figure to approve before we begin.',
+        a: 'One flat price, given once we’ve seen the service entrance. What we find there sets it: a strap and a reseal cost far less than a new mast, and the cable, the flashing and the permit all feed into the figure. Homeowners who qualify can use financing, and landlords and condo boards get the same written figure to approve before we begin.',
       },
       {
         q: 'How long will the power be off for mast work in Florence?',

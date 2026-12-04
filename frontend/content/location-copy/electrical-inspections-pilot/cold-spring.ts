@@ -27,7 +27,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Many Cold Spring calls end with a reset button. GFCI outlets in kitchens, baths, garages and on patios protect others down the line, so a dead outlet in one room may come back when you press reset in another. A breaker that tripped during a storm or a heavy load and then held is fine. If your purchase inspection on a 2000s house came back clean, skip ours. We’re worth booking before you finish a basement or add a hot tub, or when the same circuit keeps dropping out. You get the findings written up.',
+        body: 'Many Cold Spring calls end with a reset button. GFCI outlets in kitchens, baths, garages and on patios protect others down the line, so a dead outlet in one room may come back when you press reset in another. In the same way, a breaker that tripped during a storm or a heavy load and then held is fine. If your purchase inspection on a 2000s house came back clean, skip ours. Where we’re worth booking is before you finish a basement or add a hot tub, or when the same circuit keeps dropping out, and you get the findings written up.',
       },
       {
         title: 'Inspection, Repair or Rewire in Cold Spring?',

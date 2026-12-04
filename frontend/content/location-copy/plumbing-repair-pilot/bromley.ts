@@ -4,7 +4,7 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'Bromley sits low beside the Ohio, and plumbing repair here usually means an old house whose taps, tanks and valves have outworked their parts. Census figures show over half the homes built by 1939, and over nine in ten are detached houses, mostly owner-occupied. High water has put basements here under before, which is hard on laundry valves and the main shutoff below the floor. Our plumber pins down what quit, and you approve a fixed figure before any wrench turns.',
   emergencyParagraph:
-    'A snapped supply tube or a toilet spilling over soaks the floor and seeps into the room below, and each hour adds to the bill. Close the main and keep older relatives off slick floors. After the first freeze, near October 25 by National Weather Service records, outside-wall pipes can freeze. Most calls get a plumber that day.',
+    'A snapped supply tube or a toilet spilling over soaks the floor and seeps into the room below, and each hour adds to the bill. Close the main and keep older relatives off the slick floors. Cold weather brings a second risk: after the first freeze, near October 25 by National Weather Service records, pipes on outside walls can freeze. Most calls get a plumber that day.',
   commonIntro:
     'Along the river streets of Bromley, owners of pre-war houses ring us about these.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bromley: LocationServiceCopy = {
     },
     {
       q: 'How does a repair work when a tenant reports a leak in my rental in Bromley?',
-      a: 'Book the stop and tell us how to reach the tenant. We find the source, ring you with what quit and the fixed figure, and start once you say yes. Kentucky tenants report leaks to the owner or manager, who sets up the visit.',
+      a: 'Kentucky tenants report leaks to the owner or manager, who sets up the visit, so your part is to book the stop and tell us how to reach the tenant. We find the source, ring you with what quit and the fixed figure, and start once you say yes.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Bromley',
-        body: 'A lone thin tap usually has grit in its aerator, so that gets cleared first. Thin flow in every room means the water service into an old house has likely narrowed, and we test before suggesting anything bigger. A basin that backs up over and over may only need its trap emptied, or the blockage sits further on. Knowing which keeps the fix in place.',
+        body: 'A lone thin tap usually has grit in its aerator, so that gets cleared first. When the flow is thin in every room, the water service into an old house has likely narrowed instead, and we test it before suggesting anything bigger. A basin that backs up over and over needs the same kind of sorting, because it may only need its trap emptied, or the blockage may sit further down the line. Knowing which one you have is what keeps the fix in place.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the price of plumbing work in Bromley?',
-        a: 'We look first, find the cause, and your house and the job set one fixed figure. Nothing begins until you say yes. Calls on a Saturday or Sunday cost exactly what a midweek one would.',
+        a: 'The price is one fixed figure, and we set it only after we have looked at the problem and found the cause, because your house and the specific job decide what the work involves. Nothing begins until you say yes to that number, and calls on a Saturday or Sunday cost exactly what a midweek one would.',
       },
       {
         q: 'Do you repair old toilets in Bromley?',

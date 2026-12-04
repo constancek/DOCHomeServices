@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Pleasant Run',
-        body: 'Short-hop drivers often get by on the Level 1 cord in the trunk, and if your week looks like that, keep your money. That cord runs off an ordinary 120-volt outlet and puts back only a few miles for every hour on the plug. Anyone commuting daily, covering long distances or running two EVs is better served by Level 2 on a separate 240-volt line. Two things are worth checking yourself first. See whether anything else, a chest freezer for instance, shares that outlet’s breaker. And never plug the cord into a power strip, an extension lead or an outlet that wobbles or warms up.',
+        body: 'Short-hop drivers often get by on the Level 1 cord in the trunk, and if your week looks like that, keep your money. That cord runs off an ordinary 120-volt outlet and puts back only a few miles for every hour on the plug. Anyone commuting daily, covering long distances or running two EVs is better served by Level 2 on a separate 240-volt line. If you stay on the Level 1 cord, two things are worth checking yourself. See whether anything else, a chest freezer for instance, shares that outlet’s breaker, since the two would be competing for one circuit. And never plug the cord into a power strip, an extension lead or an outlet that wobbles or warms up.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Pleasant Run',
-        body: 'Whether your panel can take a charger is answered by arithmetic, not by the age of the house. Where there’s headroom, the charger gets a circuit nobody else shares. Where there isn’t, you see two prices side by side, one for a smart controller that throttles charging when the house is drawing hard and one for a bigger panel or service. Pleasant Run sits in unincorporated Colerain Township, so inspectors from Inspection Bureau, Inc. check the work.',
+        body: 'Whether your panel can take a charger is answered by arithmetic, not by the age of the house. Where there’s headroom, the charger gets a circuit nobody else shares. Where there isn’t, you see two prices side by side, one for a smart controller that throttles charging when the house is drawing hard and one for a bigger panel or service. Whichever you pick, the work gets inspected: Pleasant Run sits in unincorporated Colerain Township, so inspectors from Inspection Bureau, Inc. check it.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for EV Charger Installation',

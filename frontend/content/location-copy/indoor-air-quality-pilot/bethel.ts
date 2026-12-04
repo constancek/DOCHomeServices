@@ -31,7 +31,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend the money when the readings back it up: a family member wheezing with asthma or fighting allergies, a cellar that smells sour, winter air dry enough to split knuckles, pets, or dust that resettles within days. Hold off when the filter is choked, since swapping it may be the whole cure. A single stuffy bedroom often does fine with a plug-in room unit. Where mold grows from a dripping pipe, the drip is repaired before any equipment. Gas odors and carbon monoxide alarms are emergency calls, not air quality work. Meanwhile, replace a grimy filter, let the bathroom fan run after showers, and don’t park furniture over a return.',
+        body: 'Spend the money when the readings back it up: a family member wheezing with asthma or fighting allergies, a cellar that smells sour, winter air dry enough to split knuckles, pets, or dust that resettles within days. Hold off when the filter is choked, since swapping it may be the whole cure, and a single stuffy bedroom often does fine with a plug-in room unit. Where mold grows from a dripping pipe, the drip is repaired before any equipment goes in. Gas odors and carbon monoxide alarms belong in another category altogether, as emergency calls rather than air quality work. Between visits, replace a grimy filter, let the bathroom fan run after showers, and don’t park furniture over a return.',
       },
       {
         title: 'Humidity and Filtration for Homes in Bethel',
@@ -48,11 +48,11 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'How do I know the air in my place is bad?',
-        a: 'Sneezing that eases when you leave home, a closed-up cellar smell, shelves needing a dust again by the weekend, fog on the inside of the glass on cold days, and static or split lips through winter. Any two of those together make the test worthwhile.',
+        a: 'The usual signs are sneezing that eases when you leave home, a closed-up cellar smell, shelves needing a dust again by the weekend, fog on the inside of the glass on cold days, and static or split lips through winter. Any one of those alone can have a simple cause, but any two together make the test worthwhile.',
       },
       {
         q: 'How often should a furnace filter get changed?',
-        a: 'Go by its color, not the calendar. Slide it out, and if it’s gone gray and blocks the light from a lamp, put a new one in. Pets and long stretches of heat or cooling load it faster. Landlords should check every unit’s filter on the same round.',
+        a: 'Go by its color, not the calendar. Slide it out, and if it’s gone gray and blocks the light from a lamp, put a new one in. Pets and long stretches of heat or cooling load a filter faster, so houses with either will need that check more often. Landlords can keep it simple by checking every unit’s filter on the same round.',
       },
     ],
   },

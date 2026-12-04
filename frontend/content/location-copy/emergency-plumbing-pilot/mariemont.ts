@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was laid out by John Nolen for Mary Emery as a planned village, and many of its houses run on supply and drain lines from their early decades. The median house here dates to 1945 by Census figures, and barely one home in eight is newer than 1980. Party walls are common, since about four in ten homes are attached houses or apartments, so one failure can wander next door. Our plumber halts the water, then you okay a flat price ahead of any repair.',
+    'Mariemont was laid out by John Nolen for Mary Emery as a planned village, and many of its houses still run on supply and drain lines from their early decades. The median house here dates to 1945 by Census figures, and barely one home in eight is newer than 1980. Party walls are common too, since about four in ten homes are attached houses or apartments, so one failure can wander next door. For that reason our plumber halts the water first, and then you okay a flat price ahead of any repair.',
   emergencyParagraph:
-    'Water coming through a ceiling over a finished room, or sewage welling up where kids play, gets costlier each hour it runs, and through a party wall it soon becomes the neighbor’s problem too. Older pipe near an outside wall can crack once nights dip below freezing. Most calls in Mariemont get a plumber there that day, Sundays included.',
+    'Water coming through a ceiling over a finished room, or sewage welling up where kids play, gets costlier each hour it runs, and through a party wall it soon becomes the neighbor’s problem too. Cold nights add their own risk, since older pipe near an outside wall can crack once temperatures dip below freezing. Most calls in Mariemont get a plumber there that day, Sundays included.',
   commonIntro:
     'Planned-village houses from the 1920s through the 1940s, plus attached homes and a handful of apartment buildings, give us these calls most in Mariemont:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Mariemont',
-        body: 'Nolen’s village filled in mostly between the 1920s and the 1940s, and plenty of those houses still hold older supply lines. Threads thin, aging lines constrict, and a run near an outside wall can freeze and crack during a bitter week. In attached homes and apartment buildings, one burst can soak next door before anybody knows. Water gets into floors, framing and wiring quickly. We close the supply, open the wall at the break, swap the damaged length and test the system, then explain how to keep that run from freezing again.',
+        body: 'Nolen’s village filled in mostly between the 1920s and the 1940s, and plenty of those houses still hold older supply lines. As those lines age, threads thin and the pipe constricts, and a run near an outside wall can freeze and crack during a bitter week. In attached homes and apartment buildings, one burst can soak next door before anybody knows, and the water gets into floors, framing and wiring quickly. We close the supply, open the wall at the break, swap the damaged length and test the system, then explain how to keep that run from freezing again.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Mariemont',
-        body: 'When sewage burbles out of a bathtub drain in one of the village’s older houses, the main to the street has usually plugged, and if every fixture burps at once, there’s no doubt left. We open the line and camera it if clogs return. A tank weeping from its base, or a morning with no hot water, earns a repair or a same-day replacement, tank or tankless. A toilet that keeps refilling and pressure sagging at every faucet also count. We put safety and working taps back first, and then the lasting fix.',
+        body: 'When sewage burbles out of a bathtub drain in one of the village’s older houses in Mariemont, the main to the street has usually plugged, and if every fixture burps at once, there’s no doubt left. We open the line, and if clogs return, we camera it to see why. Water heaters are the other big call: a tank weeping from its base, or a morning with no hot water, earns a repair or a same-day replacement, tank or tankless. A toilet that keeps refilling and pressure sagging at every faucet count as well. In each case, we put safety and working taps back first, and then the lasting fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mariemont',

@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'In Williamsburg, the village founded in 1796 on the East Fork, our sewer calls lean toward old houses. Census figures count nearly three homes in ten as built in 1939 or before, and a lateral that old is often clay or cast iron, its seams open to roots, with the basement floor drain as the first fixture to overflow. The village operates its own sewer, so a jam may sit in the village main instead; the camera settles it. Work waits for your yes on a written flat price.',
   emergencyParagraph:
-    'Any sewage in a basement in Williamsburg is contaminated, so children and animals stay away. Every flush or rinse upstairs comes out of the floor drain, so the taps stay off. If the level is still going up and the path to the house shutoff is safe, turn it. We reach most backup calls the same day, weekends among them.',
+    'Any sewage in a basement in Williamsburg is contaminated, so children and animals stay away from it. Because every flush or rinse upstairs comes out of the floor drain, the taps stay off until the line is open again. If the level is still going up and the path to the house shutoff is safe, turn it. We reach most backup calls the same day, weekends among them.',
   commonIntro:
     'Houses old and new around Williamsburg tend to show one of these signs before the sewer shuts.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'Who books the sewer repair for a rented house in Williamsburg?',
-      a: 'The landlord. Write to them about the backup and hold off on using water. In Ohio, ORC 5321.04 (A)(4) puts landlords on the hook for the plumbing fixtures they furnish being kept in good, safe working order. Pipes are our business and leases aren’t, so the owner signs off on the price and sets the visit.',
+      a: 'The landlord. Write to them about the backup and hold off on using water, since every drain you run adds to it. In Ohio, ORC 5321.04 (A)(4) puts landlords on the hook for the plumbing fixtures they furnish being kept in good, safe working order. Pipes are our business and leases aren’t, so the owner signs off on the price and sets the visit.',
     },
   ],
   overrides: {

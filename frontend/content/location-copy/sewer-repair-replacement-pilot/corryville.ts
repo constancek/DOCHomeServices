@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Up on the uptown hill in Corryville, old rental houses stand beside big newer apartment blocks, and their sewer lines break down differently. By Census figures about a third of homes predate 1940, and those houses frequently still drain through clay or iron eaten by roots and rust. Around four in ten were built in 2000 or later, largely in large buildings where PVC sags or separates. With more than nine in ten homes rented, we write for owners and landlords, and tenants should take a backup straight to management.',
   emergencyParagraph:
-    'In a shared building, sewage on one basement floor can affect several households at once in Corryville. Children and anyone with a weak immune system should stay clear, and residents should stop running water until the line drains. Report the backup to MSD within 48 hours. A plumber reaches most of our sewer calls here that day, weekends included.',
+    'In a shared building in Corryville, sewage on one basement floor can affect several households at once. Children and anyone with a weak immune system should stay clear, and every resident should stop running water until the line drains, since water from any unit ends up in the same pipe. Report the backup to MSD within 48 hours. A plumber reaches most of our sewer calls here that day, weekends included.',
   commonIntro:
     'These are the sewer warnings owners and managers report most often in Corryville, from old houses to big new blocks.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const corryville: LocationServiceCopy = {
     },
     {
       q: 'Can a new apartment building in Corryville have sewer line trouble?',
-      a: 'Yes, of another kind. PVC never corrodes, yet the ground beneath a run can settle into a dip, or a joint can slip apart. With many residents sending waste down one line, fat and wipes pile up quickly at such a low spot. Our recording shows precisely where.',
+      a: 'Yes, of another kind. PVC never corrodes, yet the ground beneath a run can settle into a dip, or a joint can slip apart. With many residents sending waste down one line, fat and wipes pile up quickly at such a low spot, and our camera recording shows precisely where it sits.',
     },
   ],
   overrides: {

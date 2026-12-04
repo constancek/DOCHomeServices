@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'In Hyde Park, the pipe from the basement wall to the street main is usually the builder’s original. Census figures put just over half the housing here at 1939 or earlier, with the median house in two of its three parts dating to 1938. Pipe from those years is more often vitrified clay or cast iron, and decades of roots and shifting ground show in it. A third of residences are apartments sharing outlets. Before a shovel moves, you watch the video and sign off on one flat price.',
+    'In Hyde Park, the pipe from the basement wall to the street main is usually the builder’s original. Census figures put just over half the housing here at 1939 or earlier, with the median house in two of its three parts dating to 1938, and pipe from those years is more often vitrified clay or cast iron that shows decades of roots and shifting ground. A third of residences are apartments sharing outlets, so one bad line can reach several households. Before a shovel moves, you watch the camera video of your line and sign off on one flat price.',
   emergencyParagraph:
     'When a lateral gives way, sewage can rise through the lowest drain onto the basement floor. Toddlers and anyone with a weakened immune system face the most risk, so keep them upstairs and stop the dishwasher and showers. Report the backup to MSD inside 48 hours. A plumber reaches you the day you call, Saturdays and Sundays too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Hyde Park',
-        body: 'Original laterals here deserve a scope every second year or so, plus one ahead of any purchase and another whenever a backup repeats. Clay commonly holds up 50 to 60 years and cast iron 50 to 75 years, figures most pre-1940 pipe in the neighborhood has already outrun. Routine cleanouts in between scour away grease and soap film before they harden into a dam.',
+        body: 'Original laterals here deserve a scope every second year or so, plus one ahead of any purchase and another whenever a backup repeats, because of how old the pipe is. Clay commonly holds up 50 to 60 years and cast iron 50 to 75 years, figures most pre-1940 pipe in the neighborhood has already outrun. Between scopes, routine cleanouts scour away grease and soap film before they harden into a dam.',
       },
     ],
     whyTitle: 'Why Property Owners in Hyde Park Choose Us for Sewer Repair',

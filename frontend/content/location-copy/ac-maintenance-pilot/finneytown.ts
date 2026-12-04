@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'In Finneytown, the typical house is a 1950s ranch or two-story; Census figures place the median at 1959, and most homes are detached single-family houses. Plenty of them were heated long before they were cooled, so the ducts were drawn for a furnace and the AC arrived later, with its coil stacked on that basement furnace and its condenser parked beside the foundation. You see a flat price before work begins, and if the AC is in good shape, we say so and leave.',
+    'In Finneytown, the typical house is a 1950s ranch or two-story; Census figures place the median at 1959, and most homes are detached single-family houses. Plenty of them were heated long before they were cooled, so the ducts were drawn for a furnace and the AC arrived later, with its coil stacked on that basement furnace and its condenser parked beside the foundation. That pairing is what we tune, and you see a flat price before work begins; if the AC is in good shape, we say so and leave.',
   commonIntro:
     'Across Finneytown, these are the four things that most often prompt a tune-up.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Schedule one when the AC’s service history is a blank, when you’re new to the house, when there’s water near the furnace and coil, or when you hear a rattle that wasn’t there last summer. A back room that lags behind the rest of the house is also a fair reason. If the system had a proper tune-up within the past year and runs as it should, save your money. No cooling at all, or icy lines, calls for AC Repair. And if we’ve told you replacement is near, put the money there. Keep a clean filter and a clear condenser in between. Once a year is the right rhythm.',
+        body: 'Schedule one when the AC’s service history is a blank, when you’re new to the house, when there’s water near the furnace and coil, or when you hear a rattle that wasn’t there last summer, and a back room that lags behind the rest of the house is also a fair reason. If the system had a proper tune-up within the past year and runs as it should, save your money. Maintenance also isn’t the answer for a system giving no cooling at all or showing icy lines, which calls for AC Repair, and if we’ve told you replacement is near, put the money there instead. Between visits, keep a clean filter and a clear condenser, and stick to once a year, which is the right rhythm.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Finneytown',

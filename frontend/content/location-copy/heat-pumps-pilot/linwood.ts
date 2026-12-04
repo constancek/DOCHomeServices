@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'Almost every Linwood home heats with gas, according to Census figures, so a heat pump here is nearly always the dual fuel kind, added beside an existing gas furnace. The houses are old: 82.1% were built before 1940, plenty of them doubles, so heat pump line sets and ducts were fitted into basements and walls never planned for them. When we come out, we test the heat pump, the furnace and the controls that switch between them, then quote the repair before starting.',
   emergencyParagraph:
-    'Linwood sees about 100 nights a year at 32F or colder, going by NOAA’s CVG records. Should the heat pump and the gas furnace both fail on one of those nights, a baby, an older relative or a sick person is most at risk. We fix heat pumps and dual fuel systems, generally the same day, weekends included.',
+    'Linwood sees about 100 nights a year at 32F or colder, going by NOAA’s CVG records, and if the heat pump and the gas furnace both fail on one of those nights, a baby, an older relative or a sick person in the house is most at risk. We fix heat pumps and dual fuel systems, generally the same day, weekends included.',
   commonIntro:
     'Linwood heat pump calls are almost all dual fuel systems in pre-war houses and doubles. These four problems come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'In Linwood the heat pump shares the job with a gas furnace, so check both halves before calling. The thermostat belongs on heat. A dusty filter gets swapped. Look for two breakers, one feeding the outdoor unit and one feeding the furnace, and reset whichever tripped. Pull leaves and snow off the outside coil. During defrost the unit steams, frosts over lightly and lets the fan sit idle, which is normal. Warm air back means no visit. We’re needed when ice stays on, the system won’t leave cooling, the fan grinds or the furnace never takes over. You get the diagnosis and the quote before any repair.',
+        body: 'In Linwood the heat pump shares the job with a gas furnace, so check both halves before calling. Set the thermostat to heat and swap a dusty filter. Then look for two breakers, one feeding the outdoor unit and one feeding the furnace, reset whichever tripped, and pull leaves and snow off the outside coil. Don’t mistake defrost for a fault: during defrost the unit steams, frosts over lightly and lets the fan sit idle, which is normal. Warm air back means no visit. We’re needed when ice stays on, the system won’t leave cooling, the fan grinds or the furnace never takes over, and you get the diagnosis and the quote before any repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Linwood?',
-        body: 'Decide on the heat pump, not the house. A Linwood house may be more than 80 years old with a heat pump only a few years old, so check the outdoor unit’s label. Bad fan motors and contactors on newer units are repairs. Refrigerant leaks and failed compressors on older units are where replacement becomes a real option, and we price both. A replacement needs a mechanical permit from the city’s Department of Buildings & Inspections, which we pull. Because the furnace covers for a failing heat pump, a gas bill that rises without a cold snap is often the first sign.',
+        body: 'Decide on the heat pump, not the house. A house in Linwood may be more than 80 years old with a heat pump only a few years old, so check the outdoor unit’s label. Bad fan motors and contactors on newer units are repairs, while refrigerant leaks and failed compressors on older units are where replacement becomes a real option, and we price both. A replacement needs a mechanical permit from the city’s Department of Buildings & Inspections, which we pull. Between visits, watch the gas bill: because the furnace covers for a failing heat pump, a gas bill that rises without a cold snap is often the first sign.',
       },
     ],
     whyTitle: 'Why Linwood Homeowners and Landlords Call Us',
     whyParagraph:
-      'Nearly every Linwood house runs on gas, and we repair the heat pumps added alongside those furnaces. Our technicians are licensed, insured and drug-tested, and we make it right or you don’t pay.',
+      'Nearly every Linwood house runs on gas, and we repair the heat pumps added alongside those furnaces, so both halves of the system get looked at. Our technicians are licensed, insured and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Linwood?',

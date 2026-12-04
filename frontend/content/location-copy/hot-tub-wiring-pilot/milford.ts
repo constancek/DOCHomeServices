@@ -16,7 +16,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Milford get a hot tub wired?',
-      a: 'Yes, once the landlord approves it in writing, since the feed starts at the building’s panel and belongs to the property. The owner then books us. Condo and apartment complexes add a second sign-off from the association or management.',
+      a: 'Yes, once the landlord approves it in writing. The feed for a hot tub starts at the building’s panel and belongs to the property, so the owner is the one who books us once that approval is in hand. Condo and apartment complexes add a second sign-off, from the association or management, before any wire is run.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Milford',
-        body: 'With 2,434 local homes built before 1980, most breaker boxes in town predate anybody’s plans for a backyard spa. That’s why the panel decides the size of the job. Our electrician notes the service rating, lists the circuits already drawing from it, works out the total load, matches a breaker to the spa manual and confirms an open position. An older or crowded box that can’t handle it gets Electrical Panel Replacement listed on the quote from day one, not sprung on you halfway through, and we talk through each choice first.',
+        body: 'With 2,434 local homes built before 1980, most breaker boxes in town predate anybody’s plans for a backyard spa, so the panel decides the size of the job. Our electrician notes the service rating, lists the circuits already drawing from it, works out the total load, matches a breaker to the spa manual and confirms an open position. An older or crowded box that can’t handle it gets Electrical Panel Replacement listed on the quote from day one, not sprung on you halfway through, and we talk through each choice first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Milford',
@@ -44,7 +44,7 @@ export const milford: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Owners here get licensed electricians who see a spa as safety work first. They read the panel before quoting, wire the GFCI feed, disconnect and bonding to code, and the price is fixed before any tool comes out.',
+      'Owners in Milford get licensed electricians who see a spa as safety work first. They read the panel before quoting, then wire the GFCI feed, disconnect and bonding to code, all at a price fixed before any tool comes out.',
     sharedFaqs: [
       {
         q: 'What sets the price of hot tub wiring in Milford?',

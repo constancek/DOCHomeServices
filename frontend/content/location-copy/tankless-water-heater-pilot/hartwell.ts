@@ -4,13 +4,13 @@ export const hartwell: LocationServiceCopy = {
   localParagraph:
     'Hartwell pairs 1940s and 1950s houses with large apartment complexes; by Census count the median home dates to 1949 and 64.4% of homes are rented. In the houses, the old tank often vents into the furnace’s chimney, which a tankless unit can’t use, so it gets its own wall vent and, often, a heavier gas pipe to the basement. In the complexes, units sit in closets and the switch is management’s decision. We quote the job before touching anything.',
   emergencyParagraph:
-    'A drip from the unit: cold valve below it off, then gas or breaker. Smell gas and you leave, switches untouched, nothing relit, ringing the utility from the parking lot. If the CO detector sounds, empty the place. Infants, grandparents and anyone ill feel cold taps first; a technician usually reaches Hartwell that day, weekends too.',
+    'A drip from the unit means turning the cold valve below it off, then the gas or breaker. Smell gas and you should leave, touching no switches and relighting nothing, and ring the utility from the parking lot. When the CO detector sounds, empty the place. Infants, grandparents and anyone ill feel cold taps first, and a technician usually gets to Hartwell that day, weekends too.',
   commonIntro:
     'Calls in Hartwell split between older houses and the big complexes, and these come up most:',
   localFaqs: [
     {
       q: 'I rent in one of the big complexes in Hartwell. Who do I call about the hot water?',
-      a: 'Management, in writing. Ohio’s ORC 5321.04 (A)(4) and (A)(6) leave the owner responsible for supplied appliances and reasonable hot water, and the tank-or-tankless decision is theirs, not a tenant’s. We install and fix tankless water heaters, not leases.',
+      a: 'Management, in writing. Under Ohio’s ORC 5321.04 (A)(4) and (A)(6), the owner is responsible for supplied appliances and reasonable hot water, and choosing a tank or tankless is their call, not a tenant’s. Our work is installing and fixing tankless water heaters, not leases.',
     },
     {
       q: 'My house in Hartwell dates to the 1940s. Can it take a tankless unit?',
@@ -29,20 +29,20 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Hartwell',
-        body: 'A tankless unit swaps a stored supply for heat made as water flows, so a household that showers one after another isn’t left short, and it hangs on the wall. It turns on the count of fixtures running together and what it takes to get gas and a vent to the spot, or whether the panel can carry an electric model. The Department of Buildings & Inspections issues the permit and we file it. We offer financing, with an instant credit decision on approval and no charge for paying early. A small household with a sound tank should keep it.',
+        body: 'Instead of a stored supply, a tankless unit makes heat as water flows, so a household showering one after another isn’t left short, and the unit hangs on the wall. Fit depends on how many fixtures run together and what it takes to bring gas and a vent to the spot, or whether the panel can carry an electric model. We file the permit, which the Department of Buildings & Inspections issues. Financing is offered, with an instant credit decision on approval and no charge for paying early. In a small household with a sound tank, the tank should stay.',
       },
       {
         title: 'Tankless Water Heater Repair in Hartwell, and When You Don’t Need It',
-        body: 'First, the gas handle at the unit should be open, and its breaker on. Because the unit needs electricity even to burn gas, a GFCI that tripped or an outage near Anthony Wayne Avenue leaves it dead. Unscrew the intake screen and wash off any grit. Faucets turned only slightly may not trigger the burner, and a cold second between showers is normal. Ring us for codes that keep returning, tepid or seesawing water, a unit that quits partway through a shower, igniter or flame rod trouble, scale, or water at the valves. That unit gets a repair quote and a replacement quote.',
+        body: 'Before calling, open the gas handle at the unit and make sure its breaker is on. Even though it burns gas, this heater runs on electricity, so a tripped GFCI or a power outage near Anthony Wayne Avenue leaves it dead. Unscrew the intake screen next and wash the grit off it. A faucet turned only slightly may never trigger the burner, and a cold second between one shower and the next is how the unit behaves, not a breakdown. Ring us when codes keep returning, when the water runs tepid or seesaws, when the unit quits partway through a shower, or when the igniter, the flame rod, scale or water at the valves is the trouble. We give that unit a repair quote and a replacement quote together.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Hartwell',
-        body: 'Minerals in the water collect in every unit, so the heat exchanger needs descaling each year. A pump pushes cleaner through it from the isolation valves; then the inlet screen is washed, the flue and condensate drain checked on gas models, and flow and heat tested. Management can book a round of units in one visit and get a written list of findings.',
+        body: 'Every unit collects minerals from the water, which is why its heat exchanger gets descaled each year. We pump cleaner through it from the isolation valves, wash the inlet screen, check the flue and condensate drain on gas models, and finish by testing flow and heat. Management can book a whole round of units in one visit and receive a written list of findings afterward.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Hartwell gives us both kinds of job: basement installs in 1940s houses and closet units in the big complexes. Licensed and insured, no overtime fees, and a flat price agreed first.',
+      'Hartwell gives us both kinds of job, basement installs in 1940s houses and closet units in the big complexes. Whichever one you have, the crew is licensed and insured, nobody pays overtime fees, and we agree a flat price first.',
     sharedFaqs: [
       {
         q: 'How is tankless work priced in Hartwell?',
@@ -54,7 +54,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Do tankless water heaters need maintenance?',
-        a: 'Yes. A descale every year keeps scale off the heat exchanger. Handy owners can wash the inlet screen between visits. Leave the descale and any gas work to us; skipped visits are how scale codes start.',
+        a: 'Yes. A yearly descale stops scale from coating the heat exchanger, and if you’re handy, washing the inlet screen between our visits helps too. The descale and any gas work belong with us, since scale codes usually start when those visits get skipped.',
       },
     ],
   },

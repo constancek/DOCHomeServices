@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Headroom is the first basement lighting problem we solve in East Price Hill. By Census counts, two of every five homes went up in 1939 or earlier, and their cellars come with squat clearance, a beam every few steps, sweating stone and a pull chain or two on worn wire. The 1960s houses tend to have deeper basements somebody paneled later, still on the builder’s original breaker. Almost two-thirds of households rent, so property owners do much of the calling. Each quote follows a look at ceiling and circuit.',
+    'Headroom is the first basement lighting problem we solve in East Price Hill. By Census counts, two of every five homes went up in 1939 or earlier, and their cellars come with squat clearance, a beam every few steps, sweating stone and a pull chain or two on worn wire. The 1960s houses tend to have deeper basements somebody paneled later, still on the builder’s original breaker. Almost two-thirds of households rent, so property owners do much of the calling, and for owner or landlord alike, each quote follows a look at ceiling and circuit.',
   commonIntro:
     'From two-families near Warsaw Avenue to older single houses up the hill, these complaints come up again and again.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in East Price Hill',
-        body: 'Beamed ceilings are where recessed downlights pay off most. Their trims sit level with the surface, so a low room keeps its clearance, and spaced along the bays between beams they leave none of the dark stripes a center globe casts. LED versions hold steady output without flicker, pull less power than incandescent and barely warm the air, a plus with the furnace already heating the cellar. First we ask what the room will be for, then measure height and bays, mark fixture spots, route cable, mount, test brightness and confirm code. When one won’t come on, try the bulb, wall switch and breaker before anything else.',
+        body: 'Beamed ceilings are where recessed downlights pay off most. Their trims sit level with the surface, so a low room keeps its clearance, and spaced along the bays between beams they leave none of the dark stripes a center globe casts. LED versions hold steady output without flicker, pull less power than incandescent and barely warm the air, a plus with the furnace already heating the cellar. First we ask what the room will be for, then measure height and bays, mark fixture spots, route cable, mount, test brightness and confirm code. Later, if one won’t come on, try the bulb, wall switch and breaker before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in East Price Hill',
-        body: 'Here a basement is usually a work zone shared by a washer, the furnace, tenants’ boxes and maybe a tool bench. Layering the light suits that mix. Downlights spaced over the open floor give the base light, a strong task fixture hangs above the bench or folding table, and LED strips along shelving make box labels readable. Where one end is finished as a den, a soft accent light near the television keeps the corners from sinking into gloom. Bare joists accept cable faster than drywall we have to open, and one working day handles most of these installs.',
+        body: 'Here a basement is usually a work zone shared by a washer, the furnace, tenants’ boxes and maybe a tool bench, and layering the light suits that mix. Downlights spaced over the open floor give the base light, a strong task fixture hangs above the bench or folding table, and LED strips along shelving make box labels readable. Where one end is finished as a den, a soft accent light near the television keeps the corners from sinking into gloom. The open ceilings help with the work, since bare joists accept cable faster than drywall we have to open, and one working day handles most of these installs.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in East Price Hill',
-        body: 'Stone that sweats needs fixtures rated for damp locations, and the circuit may need GFCI protection. Two-family basements often feed both units’ laundry and the cellar lights from one aging breaker, so we study the panel before adding anything and pull a fresh circuit where it’s overloaded. Inspection Bureau, Inc. reviews electrical permits for city addresses. Ours gets filed when the job needs one, and extra costs come up before work begins.',
+        body: 'Stone that sweats needs fixtures rated for damp locations, and the circuit may need GFCI protection. Two-family basements often feed both units’ laundry and the cellar lights from one aging breaker, so we study the panel before adding anything and pull a fresh circuit where it’s overloaded. For city addresses, Inspection Bureau, Inc. reviews electrical permits, and we file ours with them when the job needs one. Any extra costs come up before work begins.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in East Price Hill Choose Us for Basement Lighting',

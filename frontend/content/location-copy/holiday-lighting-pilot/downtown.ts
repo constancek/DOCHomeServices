@@ -31,11 +31,11 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Downtown Cincinnati',
-        body: 'Climbing above pedestrians in freezing weather is the piece to hand off, and our crew does it with an eye on everyone below. First comes a site survey covering the facade, access and power. Next the owner signs off on a drawn plan and price, and then we hang it. Most jobs here finish inside one working day. Fasteners hold through winter gusts, and nothing hangs loose over the sidewalk until takedown. An icy ledge or roof rules out safe work, so reserve in early fall, because openings disappear quickly once November arrives.',
+        body: 'Climbing above pedestrians in freezing weather is the piece to hand off, and our crew does it with an eye on everyone below. First comes a site survey covering the facade, access and power, then the owner signs off on a drawn plan and price, and then we hang it, with most jobs here finishing inside one working day. Fasteners hold through winter gusts, and nothing hangs loose over the sidewalk until takedown. Weather sets the calendar as much as anything: an icy ledge or roof rules out safe work, so reserve in early fall, because openings disappear quickly once November arrives.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Downtown Cincinnati',
-        body: 'Older buildings seldom have exterior outlets where a display needs them, so draw is shared between circuits and each outside line sits behind GFCI protection. Plugs and splices are rated for a January low near 23°F, per NOAA. A missing or worn exterior outlet is quoted before we repair it. Midseason repairs are ours, and removal is set at booking.',
+        body: 'Older buildings seldom have exterior outlets where a display needs them, so we share the draw between circuits and put each outside line behind GFCI protection. Plugs and splices are rated for a January low near 23°F, per NOAA, so the connections hold through the coldest part of the season. If an exterior outlet is missing or worn, we quote that repair before doing it. Once the display is up, midseason repairs are ours, and the removal date is set when you book.',
       },
     ],
     whyTitle: 'Why Owners and Businesses in Downtown Cincinnati Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'How early should building owners reserve holiday lights in Downtown Cincinnati?',
-        a: 'Reserve in early fall, since November dates go fast and ice on ledges and roofs slows things down. Most jobs take one working day. Removal is scheduled in that same booking, so the display leaves in January without another round of approvals from the board.',
+        a: 'Reserve in early fall, since November dates go fast and ice on ledges and roofs slows things down once the weather turns. Most jobs take one working day to hang. Removal is scheduled in that same booking, so the display leaves in January without another round of approvals from the board.',
       },
       {
         q: 'Why should a shop or condo board hire a crew for holiday lights in Downtown Cincinnati?',

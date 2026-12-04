@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Most houses in South Lebanon were handed over with lighting the builder picked in a hurry, and changing it starts with a walk through each room. The Census puts the median home at 2007, and roughly two of every three went up since the turn of the century. That means open kitchens on a few flush mounts, great rooms with one fixture and nothing else, and entry halls two floors tall. An older stock predates the subdivisions. We open the box, show you the wiring and quote before any change.',
+    'Most houses in South Lebanon were handed over with lighting the builder picked in a hurry, and changing it starts with a walk through each room. The Census puts the median home at 2007, and roughly two of every three went up since the turn of the century, which means open kitchens on a few flush mounts, great rooms with one fixture and nothing else, and entry halls two floors tall. The older houses that predate the subdivisions get the same walk-through. Whatever the age, we open the box, show you the wiring and quote before any change.',
   commonIntro:
     'Here is what owners in South Lebanon usually describe when they call, whether the house is a recent build or one of the older ones.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in South Lebanon',
-        body: 'In South Lebanon, open plans blur the kitchen into the great room, so each zone needs its own kind of light. Pendants or recessed cans over the island put light on the work. The sitting area gets soft general light with accent on a mantel or built-in shelving. Primary bedrooms and baths get fixtures sized to the room, and a basement rec room or garage bay gets light spread out to the walls. We draw the whole house as one plan. When a light dies, swap in a good bulb, flip the switch and check the panel for a breaker sitting in the middle position.',
+        body: 'In South Lebanon, open plans blur the kitchen into the great room, so each zone needs its own kind of light. Pendants or recessed cans over the island put light on the work, while the sitting area gets soft general light with accent on a mantel or built-in shelving. Primary bedrooms and baths get fixtures sized to the room, and a basement rec room or garage bay gets light spread out to the walls. We draw the whole house as one plan so those zones work together. When a light dies, swap in a good bulb, flip the switch and check the panel for a breaker sitting in the middle position.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in South Lebanon',
@@ -39,7 +39,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in South Lebanon',
-        body: 'Plenty of subdivision fixtures still carry the bulbs that came in the builder’s carton. LED fixtures draw a smaller share of power and hold up for far longer, a natural pick for an open kitchen, a great room or a finished basement on from dinner until the kids head upstairs. Over the years, that means fewer replacement bulbs in the cart and fewer extension-ladder climbs to that high entry fixture.',
+        body: 'Plenty of subdivision fixtures still carry the bulbs that came in the builder’s carton, and those are the first ones worth replacing. LED fixtures draw a smaller share of power and hold up for far longer, which suits an open kitchen, a great room or a finished basement that stays lit from dinner until the kids head upstairs. Over the years, that adds up to fewer replacement bulbs in the cart and fewer extension-ladder climbs to that high entry fixture.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Indoor Lighting',
@@ -52,7 +52,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'How do I pick lighting for an open kitchen and great room?',
-        a: 'Light each zone for its job. The island and counters want focused light for prep, the seating side wants a soft base with some accent, and the basement and garage want even light out to the walls. We combine those into one layout that matches the house.',
+        a: 'Light each zone for its job, because an open plan asks one space to do several. The island and counters want focused light for prep, while the seating side wants a soft base with some accent on top, and the basement and garage want even light carried out to the walls. We combine those into one layout that matches the house, so the kitchen and great room read as one room without sharing one kind of light.',
       },
       {
         q: 'What wiring issues show up in the older homes in South Lebanon?',

@@ -8,7 +8,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you light the side driveway at my house in Pleasant Ridge?',
-      a: 'Yes. Low drive markers along the edge, plus a brighter lamp by the side door or garage, usually handle it. We aim them away from the neighbour’s windows and trench the cable beside the drive. The layout and the flat price are agreed before we start.',
+      a: 'Yes. Low drive markers along the edge, plus a brighter lamp by the side door or garage, usually handle it. We aim them away from the neighbor’s windows and trench the cable beside the drive, and the layout and the flat price are agreed before we start.',
     },
     {
       q: 'I rent half of a two-family in Pleasant Ridge. Who handles outdoor lights?',
@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Pleasant Ridge',
-        body: 'Most houses on the ridge need a mix. On the building, house current feeds the porch lantern, the door off the side drive and a motion head over the garage front or a back corner. Out in the yard, drive markers, path stakes and patio lamps take low voltage from a 12-volt transformer tucked by the foundation. Every outdoor fixture must be built for wet spots, since an indoor lamp out in Ridge Avenue weather fails inside a season or two. We install LED, which draws less and lasts longer than old bulbs. If a lamp quits, check the bulb, the switch, the breaker and the timer or photocell.',
+        body: 'Most houses on the ridge need a mix. On the building, house current feeds the porch lantern, the door off the side drive and a motion head over the garage front or a back corner. Out in the yard, drive markers, path stakes and patio lamps take low voltage from a 12-volt transformer tucked by the foundation. Every outdoor fixture must be built for wet spots, since an indoor lamp out in Ridge Avenue weather fails inside a season or two. We install LED, which draws less and lasts longer than old bulbs. When a lamp does quit, check the bulb, the switch, the breaker and the timer or photocell before calling.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Pleasant Ridge',

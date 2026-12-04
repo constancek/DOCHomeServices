@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Around Dent, yard lighting is usually a first system for a newer house that came with nothing outdoors except the builder’s coach lamps flanking the garage. Census figures put the median home at 1995, and a large share has gone up since 2000, so lots are open, trees are still saplings, and the beds hug the foundation. Condo buildings and townhome rows are common too, which brings boards into it. We pace the lot with you, pick each spot and quote one fixed figure first.',
+    'Around Dent, yard lighting is usually a first system for a newer house that came with nothing outdoors except the builder’s coach lamps flanking the garage. Census figures put the median home at 1995, and a large share has gone up since 2000, so lots are open, trees are still saplings, and the beds hug the foundation. Condo buildings and townhome rows are common too, and there the association board has a say in what goes on shared ground. Whatever the setting, we pace the lot with you, pick each spot and quote one fixed figure first.',
   commonIntro:
     'Much of Dent was built from the 1980s on, in subdivisions and condo communities along the valley. These are the reasons owners and boards there call us:',
   localFaqs: [
@@ -31,15 +31,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Dent',
-        body: 'Yards in Dent are newer and open. Short stakes along the walk and drive, well lights sunk in the foundation beds and a spotlight or two grazing the facade make up most first systems. A sapling takes one uplight now, and more can follow as it fills out. Townhome rows suit tiny step lights tucked low at the sidewalk edge. Everything we install is LED, whose small current draw keeps the farthest stake as bright as the closest. Owners tend to start with a dusk sensor and a timer, then add motion on a side yard, phone control, zones or dimming.',
+        body: 'Yards in Dent are newer and open, so most first systems are simple: short stakes along the walk and drive, well lights sunk in the foundation beds and a spotlight or two grazing the facade. A sapling takes one uplight now, and more can follow as it fills out. Townhome rows suit tiny step lights tucked low at the sidewalk edge. Everything we install is LED, whose small current draw keeps the farthest stake as bright as the closest. Owners tend to start with a dusk sensor and a timer, then add motion on a side yard, phone control, zones or dimming.',
       },
       {
         title: 'Landscape Lighting Design in Dent',
-        body: 'A brand-new subdivision lot can look flat once the sun goes down. Tiers fix that, with path light from the car to the door, accent light lifting the facade and whatever trees exist, and a little feature light on a stone bed border or a mailbox pillar. We keep it soft so it reads as natural and stays out of the windows next door, which counts on close lots. You end up with surer footing, a better-lit entry, more curb appeal and a lawn worth using after dark. We plan it with you, seat each stake, bury the wire and check it at dusk.',
+        body: 'A brand-new subdivision lot can look flat once the sun goes down, and tiers of light fix that: path light from the car to the door, accent light lifting the facade and whatever trees exist, and a little feature light on a stone bed border or a mailbox pillar. We keep it soft so it reads as natural and stays out of the windows next door, which counts on close lots. Done that way, you end up with surer footing, a better-lit entry, more curb appeal and a lawn worth using after dark. We plan it with you, seat each stake, bury the wire and check it at dusk.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Dent',
-        body: 'How many lights you want and how many feet of wire feed them set the price, and we tally both on the walk. First systems here mostly hang off a 12-volt transformer with burial-rated wire heavy enough for the distance and gel-sealed joints, never twist-ons in damp valley clay. January lows around 23°F (NOAA) punish cheap parts, so the transformer mounts above drifts on a GFCI receptacle, with headroom.',
+        body: 'How many lights you want and how many feet of wire feed them set the price, and we tally both on the walk. First systems here mostly hang off a 12-volt transformer with burial-rated wire heavy enough for the distance and gel-sealed joints, never twist-ons in damp valley clay. January lows around 23°F (NOAA) punish cheap parts, which is also why the transformer mounts above drifts on a GFCI receptacle, with headroom.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Dent Choose Us for Landscape Lighting',

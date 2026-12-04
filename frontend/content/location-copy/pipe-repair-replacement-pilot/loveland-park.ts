@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'In Loveland Park, the pipe job depends on which half of the housing you live in. Census figures show a little over a third of homes predate 1960, many sitting on the original lots that ran along the Little Miami, while about half arrived after 1980. Steel water lines and iron drains belong to that first group. The later houses mostly suffer cracked fittings, worn stops and outdoor spigots that iced up. Nine in ten are single detached houses, and every price is set in writing before a cut.',
   emergencyParagraph:
-    'Find the main shutoff and close it the moment a line ruptures, or the flow keeps soaking drywall and subfloor. Mold sets in afterward and is roughest on asthmatic family members. Exterior-wall plumbing is first to ice up during a hard freeze. For a burst line in Loveland Park, a plumber usually arrives that same day, weekends too.',
+    'Find the main shutoff and close it the moment a line ruptures, or the flow keeps soaking drywall and subfloor. Water left in those materials lets mold set in afterward, and that is roughest on asthmatic family members. Hard freezes are when it tends to happen, since exterior-wall plumbing is first to ice up. For a burst line in Loveland Park, a plumber usually arrives that same day, weekends too.',
   commonIntro:
     'Whether the house dates from the river-lot days or the 1990s, plumbing in Loveland Park tends to signal trouble this way.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Loveland Park',
-        body: 'In Loveland Park, the cause tracks the build year. Midcentury houses tend to have threaded steel water lines rusting shut from within and iron waste pipe eroding along its belly. Houses from 1980 onward usually keep sound pipe and fail at the small parts, a compression nut, a stop valve or a supply line packed into an outside wall where January can split it. Pouring caustic clog remover into old iron only hastens the damage. We name the culprit before naming a price, since a frost split and a rusted run need opposite answers.',
+        body: 'In Loveland Park, the cause tracks the build year. Midcentury houses tend to have threaded steel water lines rusting shut from within and iron waste pipe eroding along its belly, and pouring caustic clog remover into that old iron only hastens the damage. Houses from 1980 onward usually keep sound pipe and fail at the small parts: a compression nut, a stop valve or a supply line packed into an outside wall where January can split it. We name the culprit before naming a price, since a frost split and a rusted run need opposite answers.',
       },
       {
         title: 'Pipe Repair or Replacement in Loveland Park',

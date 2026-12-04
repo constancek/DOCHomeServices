@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, the Butler County seat on the Great Miami, plumbing emergencies tend to come from age. Census figures date the typical home to 1956, place more than one in four before 1940 and show renters in nearly half of all households. Corroded galvanized supply lines and tired cast-iron drains give out without much notice in houses like these. Owners, landlords and tenants all land on this page; tenants should phone the landlord and close the fixture stop. We contain the water, then quote one figure.',
+    'In Hamilton, the Butler County seat on the Great Miami, plumbing emergencies tend to come from age. Census figures date the typical home to 1956, place more than one in four before 1940 and show renters in nearly half of all households. Corroded galvanized supply lines and tired cast-iron drains give out without much notice in houses like these, and with so many rented, owners, landlords and tenants all land on this page. Tenants should phone the landlord and close the fixture stop. In every case, we contain the water, then quote one figure.',
   emergencyParagraph:
-    'Raw sewage spreading toward toys on a playroom floor, or a cracked line dripping through a ceiling, turns costlier with every hour. Butler County gets the Cincinnati figure of about 100 freezing nights a year, and prewar pipe against exterior walls is the first to rupture. Calls from Hamilton usually get a plumber that day, Sundays no exception.',
+    'Raw sewage spreading toward toys on a playroom floor, or a cracked line dripping through a ceiling, turns costlier with every hour it runs. Winter brings its own version, since Butler County gets the Cincinnati figure of about 100 freezing nights a year, and prewar pipe against exterior walls is the first to rupture. Whichever it is, calls from Hamilton usually get a plumber that day, Sundays no exception.',
   commonIntro:
     'Prewar houses, postwar streets, rentals and land along the Great Miami River all shape plumbing trouble in Hamilton. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Hamilton',
-        body: 'More than half of the housing predates 1960 in Hamilton, and in many of those homes galvanized steel may still feed the taps, scaling shut inside and thinning at the threads. A joint near an exterior wall usually goes on the season’s first deep freeze. Escaping water travels under floorboards, down through ceilings and into electrical boxes, and lingering damp brings mold. Our plumber kills the supply, cuts into the wall right at the rupture, swaps the corroded run for new pipe instead of clamping it, runs every tap afterward and flags other suspect stretches.',
+        body: 'More than half of the housing predates 1960 in Hamilton, and in many of those homes galvanized steel may still feed the taps, scaling shut inside and thinning at the threads. A joint near an exterior wall usually goes on the season’s first deep freeze, and the damage spreads from there: escaping water travels under floorboards, down through ceilings and into electrical boxes, and lingering damp brings mold. Our plumber kills the supply, cuts into the wall right at the rupture, swaps the corroded run for new pipe instead of clamping it, runs every tap afterward and flags other suspect stretches.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Hamilton',
@@ -54,7 +54,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Do Saturday or Sunday plumbing calls cost more in Hamilton?',
-        a: 'They cost not a cent more. Weekend repairs are priced by the job exactly as weekday ones are, with zero overtime. Your plumber pins down the fault, describes the fix and states the figure, and the homeowner or landlord gives the go-ahead before tools come out.',
+        a: 'They cost not a cent more. Weekend repairs are priced by the job exactly as weekday ones are, with zero overtime. The process is the same too: your plumber pins down the fault, describes the fix and states the figure, and the homeowner or landlord gives the go-ahead before tools come out.',
       },
     ],
   },

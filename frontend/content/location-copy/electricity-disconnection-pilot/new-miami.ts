@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'When power is cut at a house in New Miami, it comes back once a licensed electrician has fixed the owner’s equipment and, in most cases, an inspector has approved it, and an older house left empty for a while is a common case. Almost every home in this Butler County village is detached, and Census figures give 1960 as the median year built. Grounding and panels from around then rarely satisfy today’s code, so a single inspection may list several items. Our price arrives in writing after we look.',
+    'When power is cut at a house in New Miami, it comes back once a licensed electrician has fixed the owner’s equipment and, in most cases, an inspector has approved it. An older house left empty for a while is a common case here. Almost every home in this Butler County village is detached, and Census figures give 1960 as the median year built, so grounding and panels from around then rarely satisfy today’s code, and a single inspection may list several items. We look first, and our price arrives in writing after that.',
   emergencyParagraph:
-    'In a gas-heated house a cut service still stops the furnace blower, plus the air conditioner and sump pump, and each dark day costs more. Give a sagging meter box a wide berth. A wire across a yard means 911 first, then Duke Energy Ohio. Most of these calls get an electrician the same day, weekends too.',
+    'Even in a gas-heated house, a cut service stops the furnace blower along with the air conditioner and sump pump, and each dark day costs more as the house cools and the basement goes unprotected. While you wait, give a sagging meter box a wide berth, and if a wire is lying across the yard, call 911 first and then Duke Energy Ohio. Most of these calls get an electrician the same day, weekends too.',
   commonIntro:
     'Across the detached mid-century houses of New Miami, north of Hamilton along the Great Miami River, these are what usually sit behind a cut:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in New Miami',
-        body: 'In the village, what gets a service tagged is mostly an unsafe panel, grounding that isn’t there, conductors left bare or a socket that burned. A tag forbids energising, and no amount of tidying outlasts it. A licensed electrician’s correction plus an inspector’s approval does. The split falls at the meter, with the line and meter on the utility’s side, and the enclosure the meter plugs into, the mast and the panel on the homeowner’s, along with the repair bill. Save the tag or note, which usually gives the reason. Leave a locked meter as you found it, since tampering with utility metering is a criminal offence in Ohio.',
+        body: 'In the village, what gets a service tagged is mostly an unsafe panel, grounding that isn’t there, conductors left bare or a socket that burned. A tag forbids energizing the service, and no amount of tidying up outlasts it; only a licensed electrician’s correction plus an inspector’s approval lifts it. Responsibility splits at the meter, with the line and meter on the utility’s side, and the enclosure the meter plugs into, the mast and the panel on the homeowner’s, along with the repair bill. Save the tag or note, since it usually gives the reason and tells us where to start. Leave a locked meter as you found it, because tampering with utility metering is a criminal offense in Ohio.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in New Miami',
-        body: 'Some older houses here sit unoccupied after a sale or between renters, and they get extra caution before power returns, since a 1950s panel or ground can lag far behind code. A short look clears a few. Others need a new panel, confirmed after inspecting, not partway in. Refitting the old gear takes the same labour and inspection as a new service sized for the house, so both prices are shown.',
+        body: 'Some older houses here sit unoccupied after a sale or between renters, and they get extra caution before power returns, since a 1950s panel or ground can lag far behind code. A short look clears a few of them. Others need a new panel, and we confirm that after inspecting, not partway into the job. Because refitting the old gear takes the same labor and inspection as a new service sized for the house, both prices are shown.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Is it all right to put the meter back myself in New Miami?',
-        a: 'It isn’t. The utility owns the lock, and tampering with metering is a criminal offence in Ohio. Your service was cut over an unsafe condition, so restoring power without the repair sends current back into it. We fix the fault and handle the reconnect.',
+        a: 'It isn’t. The utility owns the lock, and tampering with metering is a criminal offense in Ohio. Your service was cut over an unsafe condition, so restoring power without the repair sends current back into it. We fix the fault and handle the reconnect.',
       },
     ],
   },

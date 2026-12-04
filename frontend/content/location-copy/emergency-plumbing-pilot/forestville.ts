@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'In Forestville, most emergency calls involve something that failed fast rather than pipe that wore out slowly, such as a washer hose that let go, a heater tank that split or a toilet fill valve stuck open. Census figures date the median home to 1981 and show about a third of households renting, many in big apartment communities or attached townhomes. Tenants should tell management and close the fixture valve. Across this part of Anderson Township, we stop the water first and settle a flat price before repairs.',
+    'In Forestville, most emergency calls involve something that failed fast rather than pipe that wore out slowly, such as a washer hose that let go, a heater tank that split or a toilet fill valve stuck open. Census figures date the median home to 1981 and show about a third of households renting, many in big apartment communities or attached townhomes. If you rent, tell management and close the valve at the fixture that failed. Across this part of Anderson Township, our first job is stopping the water, and we settle a flat price before any repairs.',
   emergencyParagraph:
-    'A tank rupturing in a closet beside a nursery, or sewage welling up in a lower unit where kids play, multiplies the harm hourly. NOAA normals credit greater Cincinnati with about 100 freezing nights a year, and even newer homes route supply runs near outside walls that can crack. Most calls see a plumber that same day, Sundays included.',
+    'A tank rupturing in a closet beside a nursery, or sewage welling up in a lower unit where kids play, multiplies the harm hourly. Cold snaps add their own risk, because NOAA normals credit greater Cincinnati with about 100 freezing nights a year, and even newer homes route supply runs near outside walls that can crack. Most calls see a plumber that same day, Sundays included.',
   commonIntro:
     'In Forestville, newer houses, townhomes and apartment communities mostly hand us these four emergencies.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Forestville',
-        body: 'Find the main valve, typically by the water meter where service enters, and close it. Apartment dwellers should shut the fixture stop and ask management to kill the building supply. A leaking heater also needs its cold inlet closed and its gas or breaker switched off. Leave involved fixtures untouched, and keep children and pets away from sewage. Anyone smelling gas should get outdoors before phoning the gas company or 911. Our dispatcher stays on the line.',
+        body: 'Find the main valve, typically by the water meter where service enters, and close it; apartment dwellers should shut the fixture stop and ask management to kill the building supply. If the water heater is the one leaking, it also needs its cold inlet closed and its gas or breaker switched off. After that, leave the fixtures involved untouched and keep children and pets away from any sewage. Anyone smelling gas should get outdoors before phoning the gas company or 911. Through all of it, our dispatcher stays on the line.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Forestville Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'What should I do as soon as a pipe bursts in Forestville?',
-        a: 'Shut the main or the nearest fixture stop, then drain the lines through a low faucet. Leave the connected fixtures unused, move rugs and electronics off wet flooring and keep people out of puddles near outlets. Flip that circuit off from dry ground. Renters should call management right away.',
+        a: 'Shut the main or the nearest fixture stop first, then drain the lines through a low faucet so the pressure drops. Leave the connected fixtures unused and move rugs and electronics off wet flooring. Where water has reached an outlet, keep people out of the puddles near it and flip that circuit off, standing on dry ground when you do. Renters should call management right away.',
       },
       {
         q: 'Do you charge extra for weekend or evening emergency plumbing in Forestville?',

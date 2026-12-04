@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Before quoting a furnace in Delhi Hills, we check what fuel the house burns, because Census figures show a near coin toss: 48.1% heat with gas and 48.5% with electricity, a share that also covers heat pumps and baseboard. Houses up here mostly date from the 1960s and 1970s. The old furnace tends to stand in a lower level or laundry room, vent pipe and duct trunk already run, so the new one drops in. You approve a fixed figure first, and a fixable furnace gets fixed.',
   emergencyParagraph:
-    'NOAA counts about 100 freezing nights a year here. If you smell gas, get out and call the gas company, leaving the switches and pilot alone. A CO alarm means everyone leaves. A baby or frail grandparent makes it urgent. If we stock your size, it usually goes in that day, weekends too; otherwise we’ll say what today allows.',
+    'NOAA counts about 100 freezing nights a year here, so a dead furnace is urgent, and more so with a baby or frail grandparent at home. If you smell gas, get out and call the gas company, leaving the switches and pilot alone, and if a CO alarm sounds, everyone leaves. When we stock your size, it usually goes in that day, weekends too; otherwise we’ll say what today allows.',
   commonIntro:
     'Up on the Delhi bluff, furnace replacements usually trace back to one of these:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const delhiHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Furnace Installation',
     whyParagraph:
-      'This bluff is split between gas and electric heat, and we install both. Family owned since 1993. Each technician is licensed and insured and has passed a background check and a drug test. The figure you approve is the bill.',
+      'This bluff is split between gas and electric heat, and we install both. We’ve been family owned since 1993, and each technician is licensed and insured and has passed a background check and a drug test. The figure you approve is the bill.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a new furnace in Delhi Hills?',
-        a: 'Fuel type, the capacity your house actually needs, the flue or vent route, any duct changes, and how tight the path to the furnace is. Most lower levels on this bluff are easy to work in. We hand you a single fixed number after looking, nothing starts until you agree, and financing is on offer.',
+        a: 'Fuel type, the capacity your house actually needs, the flue or vent route, any duct changes, and how tight the path to the furnace is. Access is rarely the hard part here, since most lower levels on this bluff are easy to work in. We hand you a single fixed number after looking, nothing starts until you agree, and financing is on offer.',
       },
       {
         q: 'When is a furnace better repaired than replaced in Delhi Hills?',

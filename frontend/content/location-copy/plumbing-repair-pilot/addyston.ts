@@ -4,7 +4,7 @@ export const addyston: LocationServiceCopy = {
   localParagraph:
     'In Addyston, a running toilet or a dripping kitchen tap is usually someone’s rental. The Census puts renters at roughly six households in ten, and better than one home in four is in a building with five or more apartments, so a worn wax ring often sits over a neighbor. Half the housing predates 1965, and the old company houses from the pipe works go back further. This page serves landlords, owners and tenants. Our plumber pins down the broken part, and the price is settled before a wrench turns.',
   emergencyParagraph:
-    'Water from a cracked toilet tank or a popped hose drops into the apartment underneath fast, and plaster soaks up more every hour. Close the main and walk grandparents around the puddles. Past the usual first freeze near October 25, lines in exterior walls may freeze. Most calls get a visit that day, Saturdays and Sundays too.',
+    'Water from a cracked toilet tank or a popped hose drops into the apartment underneath fast, and plaster soaks up more every hour. Close the main first, then walk grandparents around the puddles so nobody slips. Cold weather brings its own risk, because past the usual first freeze near October 25, lines in exterior walls may freeze. Most calls get a visit that day, Saturdays and Sundays too.',
   commonIntro:
     'Rentals stacked above rentals and a few old company houses explain most of what we see in Addyston.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Addyston',
-        body: 'Shared floors make leaks sneaky here. A drip from a toilet flange or a tub overflow can travel along framing and surface two rooms over, or in the apartment beneath, long after it began. Left running, one leak can burn through tens of thousands of gallons and rot subfloor around the fixture. Our detection gear locates the wet spot behind drywall or above the ceiling first, so we cut a single neat hole, mend the flange, joint or valve, and close it up. Quick action also means mold never gets a foothold.',
+        body: 'Shared floors make leaks sneaky here. A drip from a toilet flange or a tub overflow can travel along framing and surface two rooms over, or in the apartment beneath, long after it began. Left running, one leak can burn through tens of thousands of gallons and rot subfloor around the fixture. Our detection gear locates the wet spot behind drywall or above the ceiling first, so we cut a single neat hole, mend the flange, joint or valve, and close it up, and because the leak is stopped quickly, mold never gets a foothold.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Addyston',

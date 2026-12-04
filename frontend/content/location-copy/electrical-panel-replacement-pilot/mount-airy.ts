@@ -29,7 +29,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Mount Airy',
-        body: 'Because electric heat warms half the homes in Mount Airy, an old panel is already near its limit each winter before anyone asks it to feed central air, an electric range, a heat pump or a charger for a car. Replacing it splits those loads onto breakers of their own, so the furnace and the dryer quit tripping each other. Leftover fuses come out. Each breaker gets a written label, which saves a property manager a lot of guessing on the next service call. And buyers, plus their home inspectors, open the panel before almost anything else.',
+        body: 'Because electric heat warms half the homes in Mount Airy, an old panel is already near its limit each winter before anyone asks it to feed central air, an electric range, a heat pump or a charger for a car. Replacing it splits those loads onto breakers of their own, so the furnace and the dryer quit tripping each other. Any leftover fuses come out in the same job, and each breaker gets a written label, which saves a property manager a lot of guessing on the next service call. A clean panel counts at sale time too, since buyers, plus their home inspectors, open the panel before almost anything else.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mount Airy',

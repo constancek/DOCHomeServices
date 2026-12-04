@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Island pendants top the list of lighting calls from Fairfield, and the first question is whether any wiring reaches that spot. Going by Census numbers, the typical house here dates to 1978, out of the big 1960s and 1970s building run, and those kitchens were planned around one fixture in the middle. Roughly a quarter of homes are in apartment complexes and better than a third are rented. A short look at the existing box and circuit lets us quote a fixed figure before any drywall is touched.',
+    'Island pendants top the list of lighting calls from Fairfield, and the first question is whether any wiring reaches that spot. Going by Census numbers, the typical house here dates to 1978, out of the big 1960s and 1970s building run, and those kitchens were planned around one fixture in the middle. Roughly a quarter of homes are in apartment complexes and better than a third are rented, so the go-ahead often comes from an owner rather than whoever cooks there. In every case, a short look at the existing box and circuit lets us quote a fixed figure before any drywall is touched.',
   commonIntro:
     'Jobs in Fairfield tend to fall into these four.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'My apartment in Fairfield has a broken ceiling light. Can I replace it?',
-      a: 'Put it in writing to your landlord or the leasing office instead, since the fixture belongs to them and they schedule us. Section 5321.04(A)(4) of Ohio law makes the owner keep supplied fixtures in safe, working shape. Who pays is a lease question, not an electrical one. Swapping the bulb is fine.',
+      a: 'Put it in writing to your landlord or the leasing office instead, since the fixture belongs to them and they schedule us. Section 5321.04(A)(4) of Ohio law makes the owner keep supplied fixtures in safe, working shape. Swapping the bulb is fine, but the fixture itself is theirs to replace, and who pays is a lease question, not an electrical one.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Do the fixtures you install in Fairfield take LED bulbs?',
-        a: 'Almost all modern ones are built for them. LEDs throw clean, even light, pull less from the panel, rarely burn out, and run cool enough to sit in a closed glass shade over a bed. The spare bulb drawer gets a lot less use.',
+        a: 'Almost all modern ones are built for them. LEDs throw clean, even light, pull less from the panel and run cool enough to sit in a closed glass shade over a bed, and because they rarely burn out, the spare bulb drawer gets a lot less use.',
       },
     ],
   },

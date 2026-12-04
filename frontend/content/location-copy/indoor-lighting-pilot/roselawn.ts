@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Roselawn, strung along Reading Road, mixes mid-century houses with walk-up buildings of a few units, so our lighting work here divides between owners and landlords. Census figures date the median home to 1961 or 1962, and 1,185 homes sit in buildings of three or four units. Mid-century rooms here often lean on one center fixture, leave the hall gloomy and light the kitchen from a single point, while the pre-war houses may conceal boxes with no ground. We open the box, show you and quote.',
+    'Roselawn, strung along Reading Road, mixes mid-century houses with walk-up buildings of a few units, so our lighting work here divides between owners and landlords. Census figures date the median home to 1961 or 1962, and 1,185 homes sit in buildings of three or four units. Mid-century rooms here often lean on one center fixture, leave the hall gloomy and light the kitchen from a single point, while the pre-war houses may conceal boxes with no ground, so we open the box, show you what’s inside and quote from there.',
   commonIntro:
     'Here are the four lighting complaints we hear most often in Roselawn, from houses and small buildings alike.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Roselawn',
-        body: 'We start with the rooms where families spend their evenings in Roselawn and work outward. The kitchen gets light pointed where you chop and rinse. The living room gets a mellow overhead source matched with a lamp-like accent on a picture, shelf or wall. Hallways and open rooms suit recessed lights that sit flush and spread light without hard shadows. Bedrooms, baths and basements get fixtures matched to their job. In a small apartment building, the shared stair usually comes first. When a fixture dies, try another bulb and look at the switch and breaker.',
+        body: 'We start with the rooms where families spend their evenings in Roselawn and work outward. The kitchen gets light pointed where you chop and rinse, and the living room gets a mellow overhead source matched with a lamp-like accent on a picture, shelf or wall. Hallways and open rooms suit recessed lights that sit flush and spread light without hard shadows, while bedrooms, baths and basements get fixtures matched to their job. In a small apartment building, the shared stair usually comes first, since every household climbs it. When an existing fixture dies, try another bulb and look at the switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Roselawn',

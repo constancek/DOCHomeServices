@@ -54,7 +54,7 @@ const proBenefits = [
 
 const faqs = [
   { q: 'What types of basement lighting options do you offer?', a: 'We install recessed lighting, LED basement lights, ceiling fixtures, and other lighting solutions designed for basement spaces.' },
-  { q: 'Can I install basement lights myself?', a: 'For a like-for-like fixture swap on an existing circuit, plenty of homeowners manage it, and we are not going to pretend otherwise. Where it stops being a DIY job is adding circuits, cutting into a finished ceiling, or wiring in a damp basement. Fixtures there need the right damp rating and the circuit may need GFCI protection. That work wants a permit and an inspection in most jurisdictions here.' },
+  { q: 'Can I install basement lights myself?', a: 'For a like-for-like fixture swap on an existing circuit, plenty of homeowners manage it, and we are not going to pretend otherwise. It stops being a DIY job once you are adding circuits, cutting into a finished ceiling, or wiring in a damp basement, where fixtures need the right damp rating and the circuit may need GFCI protection. That kind of work wants a permit and an inspection in most jurisdictions here.' },
   { q: 'Will upgrading my basement lighting increase my home’s value?', a: 'Lighting on its own does not move an appraisal much. What it does is make a finished basement read as usable living space rather than storage, and that is what buyers actually respond to. If the basement is unfinished, spend the money on lighting you will enjoy rather than on resale.' },
   { q: 'Do you handle wiring and electrical work as part of the installation?', a: 'Yes. Our electricians complete all required electrical work, including wiring and fixture installation.' },
   { q: 'How long will the installation take?', a: 'Most basement lighting installations are done within a day, depending on the number of fixtures and the layout of the space. An unfinished ceiling is quicker than one we have to work above or open up.' },
@@ -116,9 +116,10 @@ export default function BasementLightingPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Basement lighting across {site.serviceArea} usually comes down to what is above the
-            ceiling and how damp the room gets. An open joist ceiling is quicker to wire than a
-            finished one we have to work above. A basement that takes on moisture needs damp-rated
-            fixtures, and the circuit may need GFCI protection. A like-for-like fixture swap on an
+            ceiling and how damp the room gets. The ceiling sets the pace of the job, since an open
+            joist ceiling is quicker to wire than a finished one we have to work above. Dampness sets
+            the parts list, because a basement that takes on moisture needs damp-rated fixtures, and
+            the circuit may need GFCI protection. A like-for-like fixture swap on an
             existing circuit is a job plenty of homeowners handle without us. For anything more, we
             look at the ceiling and quote the job before work starts.
           </p>
@@ -151,7 +152,7 @@ export default function BasementLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/basement-signs.webp)' }}
             role="img"
             aria-label="Modern finished basement living area"
@@ -209,7 +210,7 @@ export default function BasementLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a basement lighting layout"
@@ -247,9 +248,11 @@ export default function BasementLightingPage() {
             ceiling, creating a clean and modern appearance.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Basement recessed lighting distributes brightness evenly without bulky fixtures that can make
-            ceilings feel lower. This style works well in media rooms, living areas, and home offices.
-            Proper placement helps eliminate shadows and keeps the entire basement well lit.
+            Because the fixtures sit flush, basement recessed lighting distributes brightness evenly
+            without bulky fixtures that can make ceilings feel lower, which counts for a lot in a room
+            below ground. That combination is why this style works well in media rooms, living areas,
+            and home offices. The spacing of the cans across the ceiling does the rest, since proper
+            placement helps eliminate shadows and keeps the entire basement well lit.
           </p>
 
           {/* LED */}
@@ -262,19 +265,21 @@ export default function BasementLightingPage() {
             uses less electricity and lasts significantly longer.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Many homeowners choose LED lighting because it delivers consistent brightness while helping
-            reduce energy costs. LEDs also produce less heat, which makes them well suited for enclosed
-            spaces like basements. LED lights work well with recessed lighting layouts and other modern
-            lighting designs.
+            Many homeowners choose LED lighting because it delivers consistent brightness while
+            helping reduce energy costs. LEDs also produce less heat, which makes them well
+            suited for enclosed spaces like basements, and they work just as well in recessed
+            lighting layouts and other modern lighting designs.
           </p>
 
           {/* Layout ideas */}
           <h2 className="mt-12 section-title text-brand-700">Lighting Layout Ideas for Finished Basements</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Finished basements often serve multiple purposes. Some homeowners create entertainment rooms,
-            while others use the space as a home office or workout area. Lighting should match how the
-            space is used, and a layered lighting layout usually provides the best results. Common
-            basement lighting layouts include:
+            Finished basements often serve multiple purposes. Some homeowners create
+            entertainment rooms, while others use the space as a home office or workout area,
+            and each of those asks something different of the lights overhead. Lighting should
+            match how the space is used, which is why a layered lighting layout, mixing general,
+            task and accent light, usually provides the best results. Common basement lighting
+            layouts include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {layouts.map((l) => (
@@ -312,8 +317,8 @@ export default function BasementLightingPage() {
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Basement Lights</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Basements bring damp spots and low ceilings, so fixtures need the right rating and
-            careful placement. {site.name} sends licensed electricians who plan the lighting around
-            how you use the room, and you approve the price first.
+            careful placement. Getting both right is the job of the licensed electricians {site.name} sends,
+            who plan the lighting around how you use the room and give you a price to approve first.
           </p>
 
         </div>

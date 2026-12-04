@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Woodlawn was platted in 1876, but its median home dates from 1987 by Census figures, and about half of homes sit in apartment buildings. In those buildings units share stacks, so a clog in one kitchen can push water into a neighbor’s sink. Two in three households rent. That makes kitchen grease and bathroom hair the usual jobs, not old mains, and this page is for owners, landlords and property managers, with tenants reporting clogs to management. Owners approve our fixed price before work.',
+    'Woodlawn was platted in 1876, but its median home dates from 1987 by Census figures, and about half of homes sit in apartment buildings where units share stacks, so a clog in one kitchen can push water into a neighbor’s sink. Two in three households rent. Newer buildings full of tenants make kitchen grease and bathroom hair the usual jobs, not old mains, and this page is for owners, landlords and property managers, with tenants reporting clogs to management. Owners approve our fixed price before work.',
   emergencyParagraph:
     'Sewage surfacing in a tub or floor drain in Woodlawn is a danger to small children and anyone with a weakened immune system. Stop flushing until the line runs again, because drywall and flooring take up more of it the longer it sits. We clear most backups by the end of the day, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Woodlawn',
-        body: 'In Woodlawn, kitchen branches clog most, as grease and disposal scraps coat the pipe and narrow it. Bathroom drains pick up hair wrapped in soap film, and toilets back up on wipes and heavy paper use. In apartment buildings each unit feeds a shared stack and then the main, so several units slowing together means a blockage deeper than any one sink. Newer houses show the same pattern in miniature. For a single slow drain, lift out the strainer, clear it and try a plunger. Cleaning the line properly takes out the coating and its smell, so clogs come back less often.',
+        body: 'In Woodlawn, kitchen branches clog most, as grease and disposal scraps coat the pipe and narrow it. Bathroom drains pick up hair wrapped in soap film, and toilets back up on wipes and heavy paper use. In apartment buildings each unit feeds a shared stack and then the main, so several units slowing together means a blockage deeper than any one sink, and newer houses show the same pattern in miniature. When only one drain is slow, lift out the strainer, clear it and try a plunger, but cleaning the line properly takes out the coating and its smell, so clogs come back less often.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Woodlawn',
@@ -54,7 +54,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'What makes a drain clog again soon after cleaning in Woodlawn?',
-        a: 'A previous clearing that only opened a pinhole through grease, hair, soap and food lets the remainder trap fresh waste. Less commonly, roots or a sunken stretch of pipe are to blame. Our camera separates the two, so the owner hears whether to expect a cleaning or a repair.',
+        a: 'Usually a previous clearing only opened a pinhole through the grease, hair, soap and food, and the remainder traps fresh waste until the line closes again. Less commonly, roots or a sunken stretch of pipe are to blame. Our camera separates the two causes, so the owner hears whether to expect a cleaning or a repair.',
       },
     ],
   },

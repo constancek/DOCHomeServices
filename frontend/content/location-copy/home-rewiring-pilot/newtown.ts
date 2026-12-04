@@ -31,11 +31,11 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Newtown',
-        body: 'The scope comes from what testing shows. Re-running two or three bad circuits, swapping two-slot outlets for grounded ones, giving a kitchen dedicated lines or redoing one room counts as partial, and that covers most houses in Newtown. Should the original cable fill an old house, or knob-and-tube or aluminum turn up throughout, a whole-home rewire gets priced next to the partial and you choose. Before you phone, push the reset buttons on the GFCIs near sinks, in the garage and outdoors, then see whether the tripped breaker stays on. Fuses over healthy wire may only need a panel swap.',
+        body: 'The scope comes from what testing shows. Re-running two or three bad circuits, swapping two-slot outlets for grounded ones, giving a kitchen dedicated lines or redoing one room counts as partial, and that covers most houses in Newtown. Should the original cable fill an old house, or knob-and-tube or aluminum turn up throughout, a whole-home rewire gets priced next to the partial and you choose. Sometimes the answer is smaller than either, since fuses over healthy wire may only need a panel swap. Before you phone at all, push the reset buttons on the GFCIs near sinks, in the garage and outdoors, then see whether the tripped breaker stays on.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Newtown',
-        body: 'Nobody moves out. The crew works through a part of the house, closes it up and moves on, warning you before the lights go out each time. The scope marks which walls and ceilings get opened. Our office handles the permit and books the final inspection, so you’re never stuck working out which office covers the village, and we don’t close the job until it passes.',
+        body: 'Nobody moves out. The crew works through a part of the house, closes it up and moves on, warning you before the lights go out each time, and the scope marks ahead of time which walls and ceilings get opened. Our office handles the permit and books the final inspection, so you’re never stuck working out which office covers the village, and we don’t close the job until it passes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t a homeowner rewire a house in Newtown?',
-        a: 'Because energized wiring and a strict code don’t forgive guesses. A bad splice can start a fire or shock someone later, fail inspection and give your insurer a reason to push back. Licensed electricians handle grounding and load balance as routine. Trying a tripped breaker or GFCI yourself is fine.',
+        a: 'Because energized wiring and a strict code don’t forgive guesses. A bad splice can start a fire or shock someone later, fail inspection and give your insurer a reason to push back, while licensed electricians handle grounding and load balance as routine. That doesn’t rule out every bit of homeowner effort, and resetting a tripped breaker or GFCI yourself is fine.',
       },
     ],
   },

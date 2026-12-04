@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'In Clifton, outdoor lighting usually means steep front steps, a wide porch on a very old house and a back lot nobody ever wired. Census figures date most homes here to 1939 or earlier, and close to two in three households rent, so we often work for owners of big houses carved into flats. The neighborhood’s gas lamps brighten the sidewalk, not the climb to your door. Apartment grounds are the owner’s call. We look it over, trace the circuit and settle a flat price before drilling.',
+    'In Clifton, outdoor lighting usually means steep front steps, a wide porch on a very old house and a back lot nobody ever wired. Census figures date most homes here to 1939 or earlier, and close to two in three households rent, so we often work for owners of big houses carved into flats, and apartment grounds are the owner’s call. The neighborhood’s gas lamps brighten the sidewalk but not the climb to your door, and that climb is what we light. We look it over, trace the circuit and settle a flat price before drilling.',
   commonIntro:
     'Calls from the Gaslight District tend to involve grand old houses, plenty split into flats, on streets that rise and fall. These four come up again and again.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Clifton',
-        body: 'Here the light has to follow the terrain. Each tread of a sloped walk needs its own soft pool, mounted low so you never climb into glare. A broad porch on a grand old house calls for a lantern sized to match, and a walk back to parking needs steady coverage without a black stretch midway. We plan placement standing on the lot with you, then wire, mount, test and dial in brightness. Done right, it means fewer stumbles, better sightlines at doors that help deter unwanted activity, and a facade worth seeing at night. Most projects are done within one day.',
+        body: 'Here the light has to follow the terrain. Each tread of a sloped walk needs its own soft pool, mounted low so you never climb into glare. A broad porch on a grand old house calls for a lantern sized to match, and a walk back to parking needs steady coverage without a black stretch midway. We plan placement standing on the lot with you, then wire, mount, test and dial in brightness, and most projects are done within one day. Done right, it means fewer stumbles, better sightlines at doors that help deter unwanted activity, and a facade worth seeing at night.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Clifton',
-        body: 'Parts of the neighborhood fall inside the city’s Hillside Overlay District, so trenches across a slope get laid out with the grade in mind. We run exterior-rated cable with sealed fittings and GFCI protection, size the transformer so the top step glows like the bottom, and add a dedicated circuit when the load demands it. Inspection Bureau, Inc. (IBI) reviews and inspects city electrical permits, and we pull one where required. You see the price first.',
+        body: 'Parts of the neighborhood fall inside the city’s Hillside Overlay District, so trenches across a slope get laid out with the grade in mind. We run exterior-rated cable with sealed fittings and GFCI protection, size the transformer so the top step glows like the bottom, and add a dedicated circuit when the load demands it. Inspection Bureau, Inc. (IBI) reviews and inspects city electrical permits, and we pull one where required, with the price in front of you before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Outdoor Lighting',

@@ -27,15 +27,15 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Riverside',
-        body: 'Every system in the building gets the same round. Traffic grime from Route 50 sticks to condenser fins, so we wash each outdoor coil first. Then the start and run components get checked, along with the contactor and the high-voltage connections. With gauges on, we can tell whether a unit is short of refrigerant; if it is, there is a leak to chase, and that goes to the owner as its own quote. Inside the hall closet we look at the evaporator coil, flush the drain line and make sure the pan is dry. New filters, a thermostat test and a cooling cycle finish each unit. Owners approve any part.',
+        body: 'Every system in the building gets the same round. Traffic grime from Route 50 sticks to condenser fins, so we wash each outdoor coil first. Then the start and run components get checked, along with the contactor and the high-voltage connections. With gauges on, we can tell whether a unit is short of refrigerant, and if it is, there is a leak to chase, which goes to the owner as its own quote. Inside the hall closet we look at the evaporator coil, flush the drain line and make sure the pan is dry. New filters, a thermostat test and a cooling cycle finish each unit, and any part a unit needs goes to the owner for approval first.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners of apartment buildings in Riverside get the most from one spring round across every unit, especially with no records, a property bought this year, closet units tenants say are dripping, or systems rattling and cooling one room better than another. It makes no sense on a unit we went through within the year that still works normally. A system already blowing warm, or with ice on its lines, belongs with AC Repair. Where we’ve said a unit is finished, spend on AC Installation & Replacement instead. Window units aren’t our job. Tenants can keep vents clear and report problems early. Yearly is the usual advice.',
+        body: 'Owners of apartment buildings in Riverside get the most from one spring round across every unit, especially with no records, a property bought this year, closet units tenants say are dripping, or systems rattling and cooling one room better than another. It makes no sense on a unit we went through within the year that still works normally. Some units need a different service altogether: a system already blowing warm, or with ice on its lines, belongs with AC Repair, and where we’ve said a unit is finished, spend on AC Installation & Replacement instead. Window units aren’t our job. Between visits, tenants can keep vents clear and report problems early, and yearly is the usual advice for the round itself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Riverside',
-        body: 'Electric heat is more common in Riverside than in Sedamsville next door, which makes heat pumps likelier in the apartment blocks. A heat pump never gets a season off, cooling all summer and heating all winter, so we see it twice, in spring and again in fall for its reversing valve and defrost board. A gas-heated building’s central air works only in summer and needs the spring trip.',
+        body: 'Electric heat is more common in Riverside than in Sedamsville next door, which makes heat pumps likelier in the apartment blocks here. A heat pump never gets a season off, cooling all summer and heating all winter, so we see it twice: in spring, and again in fall for its reversing valve and defrost board. Central air in a gas-heated building works only in summer, so it needs just the spring trip.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'What can building staff do between AC visits?',
-        a: 'Maintenance staff can change grey filters, pick litter and leaves out from around the condensers, move furniture off the returns and replace thermostat batteries. Opening a condenser cabinet or handling the refrigerant piping is where they stop and call us.',
+        a: 'Maintenance staff can change gray filters, pick litter and leaves out from around the condensers, move furniture off the returns and replace thermostat batteries. Opening a condenser cabinet or handling the refrigerant piping is where they stop and call us.',
       },
     ],
   },

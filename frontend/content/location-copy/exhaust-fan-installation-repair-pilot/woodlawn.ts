@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Woodlawn',
-        body: 'The building’s age doesn’t settle it in Woodlawn; the fan’s age, airflow and venting do. Since so much housing here went up after 1980, a lot of fans are worth fixing. When the housing is firm and the duct gets outdoors, a worn motor, a loose connection or a switch that works on and off usually comes down to a repair. When the fan was undersized from day one, put in poorly or vented into the attic, a correctly sized replacement pulls out the moisture and keeps mildew off the walls. For landlords, that means fewer calls from tenants. Safety and cost count as well.',
+        body: 'The building’s age doesn’t settle it in Woodlawn; the fan’s age, airflow and venting do. Since so much housing here went up after 1980, a lot of fans are worth fixing. When the housing is firm and the duct gets outdoors, a worn motor, a loose connection or a switch that works on and off usually comes down to a repair. When the fan was undersized from day one, put in poorly or vented into the attic, a correctly sized replacement pulls out the moisture and keeps mildew off the walls, which for landlords means fewer calls from tenants. Safety and cost go into that choice as well.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Woodlawn',

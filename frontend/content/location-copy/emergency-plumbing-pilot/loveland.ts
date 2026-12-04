@@ -33,11 +33,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Loveland',
-        body: 'Houses from the 1980s and 1990s fill the hills here, and their heaters are a common reason the phone rings. We fix the old one or fit a tank or tankless replacement before the day ends when possible. If sewage climbs a tub while other drains back up too, the main is blocked, and in apartment buildings a shared stack can swamp the lowest unit. We clear it and look inside with a camera if it recurs. A toilet that refuses to shut off and a sudden pressure drop also qualify. The house gets safe first, then gets the lasting repair.',
+        body: 'Houses from the 1980s and 1990s fill the hills here, and their heaters are a common reason the phone rings, so we fix the old one or fit a tank or tankless replacement before the day ends when possible. Drains bring the other big calls. If sewage climbs a tub while other drains back up too, the main is blocked, and in apartment buildings a shared stack can swamp the lowest unit; we clear it and look inside with a camera if it recurs. A toilet that refuses to shut off and a sudden pressure drop also qualify. In every case the house gets safe first, then gets the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Loveland',
-        body: 'The main shutoff is your first stop. In most houses in Loveland, it lives beside the water heater or where the service pipe enters, and every apartment has small stops under the sinks and behind the toilets. Use nothing on the broken line, clear the wet patch and keep kids and pets away from sewage. If gas is in the air, step outside first and then call the gas utility or 911. Renters should alert the manager.',
+        body: 'The main shutoff is your first stop. In most houses in Loveland, it lives beside the water heater or where the service pipe enters, and every apartment also has small stops under the sinks and behind the toilets, so a single fixture can be shut off on its own. Once the water is off, use nothing on the broken line, clear the wet patch and keep kids and pets away from any sewage. If gas is in the air, step outside first and then call the gas utility or 911. Renters should alert the manager as well.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Call Us for Emergency Plumbing',

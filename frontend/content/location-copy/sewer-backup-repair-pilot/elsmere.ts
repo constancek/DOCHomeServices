@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Elsmere was settled in 1885 as South Erlanger, and its houses span the decades since, so a backup here can stem from very different things. The median home dates to 1970, by Census count, and about one in five went up in 2000 or later, so we cut roots from older laterals and jet grease from newer ones. Three in four homes are detached and one in four is rented. You approve a written flat rate first.',
+    'Elsmere was settled in 1885 as South Erlanger, and its houses span the decades since, so a backup here can stem from very different things. The median home dates to 1970, by Census count, and about one in five went up in 2000 or later, which is why we cut roots from older laterals and jet grease from newer ones. Three in four homes are detached and one in four is rented, so the call may come from an owner or from the person living there. Either way, you approve a written flat rate before we start.',
   emergencyParagraph:
     'In Elsmere, sewage spilling from a drain is germ-laden, so kids and pets keep clear of that room. Leave every fixture unused until the line drains again. If the level still climbs and the main valve is safe to reach, turn it off. Most backups here get a plumber the day you phone, Saturdays and Sundays included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Elsmere',
-        body: 'In Elsmere, a cable through a clogged lateral cuts a slot and leaves the roots, grease or sag on either side of it. So the line shuts again on its own calendar. Paying to snake the same line twice means paying twice for a guess. The camera tells you what is really inside, and the fix goes after that instead of the symptom.',
+        body: 'In Elsmere, a cable through a clogged lateral cuts a slot and leaves the roots, grease or sag on either side of it, so the line shuts again on its own calendar. Paying to snake the same line a second time means paying twice for a guess, since nobody has looked at why it keeps closing. The camera tells you what is really inside, and the fix goes after that cause instead of the symptom.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Elsmere Choose Us for Sewer Backup Repair',

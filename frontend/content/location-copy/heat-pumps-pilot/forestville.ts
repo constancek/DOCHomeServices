@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Electricity heats 38.2% of Forestville homes by Census figures, a count that lumps in electric furnaces and baseboard, while 58.8% burn gas. The median home dates to 1981, and over a quarter of homes are in buildings with five or more units. That can make a heat pump the sole heat in an apartment or townhouse, or a partner to a gas furnace in a house. Either way, we track down what broke and give you the price before we start.',
+    'Electricity heats 38.2% of homes in Forestville by Census figures, a count that lumps in electric furnaces and baseboard, while 58.8% burn gas. The median home dates to 1981, and over a quarter of homes are in buildings with five or more units. That mix can make a heat pump the sole heat in an apartment or townhouse, or a partner to a gas furnace in a house. Either way, we track down what broke and give you the price before we start.',
   emergencyParagraph:
-    'About 100 nights a year drop to freezing or lower at the Cincinnati airport, by NOAA normals. When a Forestville heat pump quits on one of them, the home keeps losing warmth, and infants, aging parents and sick relatives are first to feel it. We fix the heat pump and its backup strips, often that same day, weekends too.',
+    'About 100 nights a year drop to freezing or lower at the Cincinnati airport, by NOAA normals, and when a heat pump in Forestville quits on one of them, the home keeps losing warmth. Infants, aging parents and sick relatives are first to feel it. We fix the heat pump and its backup strips, often that same day, weekends too.',
   commonIntro:
     'Forestville heat pump calls come from 1980s and 1990s houses, townhouses and apartment complexes. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Run four quick tests before you book. Look at the thermostat screen: it needs to say heat. Slide the filter out; a gray, clogged one starves the air handler, so put in a clean one. The panel has a breaker for the outside unit and another for the inside one, and a tripped switch gets one reset. Townhouse units wedged between neighbors collect drifts, so dig yours out. Steam, light frost and a fan that idles for a few minutes are just defrost. Warm air again means you can skip the call. Book us when ice stays put or the outdoor fan sits still, and we price it first.',
+        body: 'Run four quick tests before you book. First look at the thermostat screen, which needs to say heat. Then slide the filter out, since a gray, clogged one starves the air handler, and put in a clean one. The panel has a breaker for the outside unit and another for the inside one, and a tripped switch gets one reset. Townhouse units wedged between neighbors collect drifts, so dig yours out as well. While you watch, keep in mind that steam, light frost and a fan that idles for a few minutes are just defrost. Warm air again means you can skip the call. Book us when ice stays put or the outdoor fan sits still, and we price it first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Forestville?',

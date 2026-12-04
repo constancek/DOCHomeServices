@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 72.6% of the housing in South Fairmount to before 1940, and 59.8% of homes are rented, anything from a two-family on Queen City Avenue to a large building of 50 or more units. Builders back then left ducts out, and snaking them through old lath and plaster now is a bill few owners want. A wall-mounted head asks for one modest opening instead. On rentals, the landlord makes the decision. We agree a figure before starting, and if ductless is a poor match, we’ll tell you straight.',
+    'Census figures date 72.6% of the housing in South Fairmount to before 1940, and 59.8% of homes are rented, anything from a two-family on Queen City Avenue to a large building of 50 or more units. Builders back then left ducts out, and snaking them through old lath and plaster now is a bill few owners want to pay. A wall-mounted head gets around that by asking for one modest opening instead of opened walls. On rentals, the landlord makes the decision, and in every case we agree a figure before starting. If ductless is a poor match for the building, we’ll tell you straight.',
   commonIntro:
     'Up and down Queen City and Harrison Avenues, these are the usual openers for a ductless call in South Fairmount:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in South Fairmount, and Where It Doesn’t',
-        body: 'In South Fairmount, ductless belongs in prewar houses that never had ducts, on separate floors of a two-family, and in any room someone wants on its own thermostat. Some calls end with us recommending something smaller. If a house has central air that runs and one bedroom trails behind, look for a damper someone shut, a filter caked with dust or a joint that’s separated, which we test before quoting. A room opened twice a summer gets along with a window unit. And when a central AC is the real failure, AC Installation & Replacement may serve better. Owners get each price and pick.',
+        body: 'In South Fairmount, ductless belongs in prewar houses that never had ducts, on separate floors of a two-family, and in any room someone wants on its own thermostat. Not every visit ends with a mini split, though, and some end with us recommending something smaller. If a house has central air that runs and one bedroom trails behind, look first for a damper someone shut, a filter caked with dust or a joint that’s separated, which we test before quoting. A room opened twice a summer gets along with a window unit. And when the central AC itself is the real failure, AC Installation & Replacement may serve better. Owners get each price and pick.',
       },
       {
         title: 'Choosing the Right Mini-Split in South Fairmount',

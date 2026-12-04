@@ -12,7 +12,7 @@ export const hamilton: LocationServiceCopy = {
     },
     {
       q: 'Who supplies the power for a hot tub in Hamilton?',
-      a: 'The city does. Hamilton runs its own electric utility, so Duke Energy isn’t involved. The spa still feeds from your own panel, which is what we check first. The electrical permit comes from the City of Hamilton, and we file it and book the inspection before the tub runs.',
+      a: 'The city does. Hamilton runs its own electric utility, so Duke Energy isn’t involved, but the spa still feeds from your own panel, which is what we check first. The electrical permit comes from the City of Hamilton, and we file it and book the inspection before the tub runs.',
     },
     {
       q: 'I rent in Hamilton. Can I have a hot tub wired?',
@@ -39,7 +39,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Hamilton',
-        body: 'Back decks, porches and the yards of small city lots are where tubs land in Hamilton. Weather-rated conduit and fittings keep the line dry through rain, snow and freezing nights. You can see the tub from the shutoff, which stands well back from it. We bond the metal around the spa. If the yard took water in a flood, nothing gets switched on until it’s checked, and each install is inspected.',
+        body: 'Back decks, porches and the yards of small city lots are where tubs land in Hamilton. Weather-rated conduit and fittings keep the line dry through rain, snow and freezing nights, and the shutoff stands well back from the tub while still in sight of it. We bond the metal around the spa, and each install is inspected. If the yard took water in a flood, nothing gets switched on until it’s checked.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Hot Tub Wiring',

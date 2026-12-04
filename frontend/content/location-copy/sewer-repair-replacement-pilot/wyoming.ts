@@ -37,7 +37,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Wyoming',
-        body: 'Older houses in Wyoming still on their first lateral deserve a scope every couple of years, and another after any backup that repeats. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, so a lateral laid in the 1950s is inside that window or past it. Routine cleanouts scour off the grease, soap and grit that crowd an aging pipe and keep it serviceable longer.',
+        body: 'Older houses in Wyoming still on their first lateral deserve a scope every couple of years, and another after any backup that repeats. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, so a lateral laid in the 1950s is inside that window or past it. Routine cleanouts scour off the grease, soap and grit that crowd an aging pipe, which keeps it serviceable longer and gives the camera a clear view of what is left.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Wyoming Choose Us for Sewer Repair',

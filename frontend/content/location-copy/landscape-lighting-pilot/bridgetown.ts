@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Bridgetown',
-        body: 'On a postwar lot in Bridgetown, low path lights along the front walk and markers on the driveway edge handle the practical side, while bullet spotlights or well lights under the backyard maples give the place depth. A soft flood can wash the brick front. We fit LED heads, since they barely draw current and the light at the back fence stays as bright as the one by the door. Timers, photocells, a motion sensor on the drive and dimmable zones let each part keep its own hours. When a run goes dark, look at the timer, the GFCI outlet and the breaker.',
+        body: 'On a postwar lot in Bridgetown, low path lights along the front walk and markers on the driveway edge handle the practical side, while bullet spotlights or well lights under the backyard maples give the place depth. A soft flood can wash the brick front. We fit LED heads, since they barely draw current and the light at the back fence stays as bright as the one by the door. Timers, photocells, a motion sensor on the drive and dimmable zones let each part keep its own hours. If a run goes dark later on, look at the timer, the GFCI outlet and the breaker first, because those three sit between the power and every fixture on the run.',
       },
       {
         title: 'Landscape Lighting Design in Bridgetown',
@@ -35,7 +35,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Bridgetown',
-        body: 'Around Bridgetown, most systems hang off a 12-volt transformer, which costs little to run and is safe around kids and dogs. Line-voltage heads or a new circuit carry more electrical work and usually need a permit through Inspection Bureau, Inc. (IBI), which we pull where one is needed. You pay for the fixtures and the cable it takes to reach them. Splices get sealed, cable is rated for burial, and the transformer sits above where snow drifts.',
+        body: 'Around Bridgetown, most systems hang off a 12-volt transformer, which costs little to run and is safe around kids and dogs. Line-voltage heads or a new circuit carry more electrical work and usually need a permit through Inspection Bureau, Inc. (IBI), which we pull where one is needed. Either way, you pay for the fixtures and the cable it takes to reach them. So the system lasts outdoors, splices get sealed, cable is rated for burial, and the transformer sits above where snow drifts.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Landscape Lighting',

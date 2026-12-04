@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck, once called West Union, is mostly houses from the fifties, sixties and seventies, and their pipe can be first-generation steel or a mixed bag of steel and later copper. Census numbers give a median construction date of 1970. Roughly one home in six went up after 2000, and those seldom need everything replaced unless drips keep recurring. A third of households rent, and in apartment buildings the owner makes the call. Our plumber checks every run, then puts a figure on paper first.',
+    'Groesbeck, once called West Union, is mostly houses from the fifties, sixties and seventies, and Census numbers give a median construction date of 1970. Pipe in those houses can be first-generation steel or a mixed bag of steel and later copper. Roughly one home in six went up after 2000, and those seldom need everything replaced unless drips keep recurring. A third of households rent, and in apartment buildings the owner makes the call, so our plumber checks every run and puts a figure on paper first for whoever decides.',
   commonIntro:
     'Throughout Groesbeck, mid-century houses and apartment buildings point toward new pipe with symptoms like these.',
   localFaqs: [

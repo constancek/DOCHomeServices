@@ -31,7 +31,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Dillonvale',
-        body: 'In Dillonvale, a few fixes are yours to try first. Tighten the screws where each blade meets its iron, plus the canopy screws. Most fans come with a clip and stick-on weights, so put them on whichever blade dips. Swap the remote’s battery, tug the chain through its clicks, and confirm the switch by the door is on. Flipping the direction switch is fine too. Hire us for a box that wasn’t built to carry a fan, any new wire or switch, a ceiling beyond your stepladder, or a motor that hums, runs hot or dims the lights. We handle Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'In Dillonvale, a few fixes are yours to try first. Tighten the screws where each blade meets its iron, plus the canopy screws, then put the clip and stick-on weights that come with most fans on whichever blade dips. If the fan won’t start, swap the remote’s battery, tug the chain through its clicks and confirm the switch by the door is on. Flipping the direction switch is fine too. Hire us for a box that wasn’t built to carry a fan, any new wire or switch, a ceiling beyond your stepladder, or a motor that hums, runs hot or dims the lights, and while we’re there, we handle Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Dillonvale',
@@ -40,7 +40,7 @@ export const dillonvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians test the box and wires behind the old fixture first. If the blades only need weights, we tell you. If not, we anchor, wire and balance the fan to code for the price you signed off on.',
+      'Our licensed electricians test the box and wires behind the old fixture first. If a wobbling fan only needs blade weights, we tell you. If it needs more, we anchor, wire and balance the fan to code for the price you signed off on.',
     sharedFaqs: [
       {
         q: 'What sets the price of a fan installation in Dillonvale?',

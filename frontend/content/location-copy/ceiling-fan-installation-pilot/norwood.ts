@@ -8,7 +8,7 @@ export const norwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We own a two-family in Norwood. Can you do fans in both flats?',
-      a: 'Sure. Upstairs and downstairs each get their own look at the box and their own flat figure, so you might approve one floor now and the other in spring. Ohio’s ORC 5321.04 (A)(4) leaves fans you supplied as yours to keep safe and working. We hang fans, not leases; tenants can still change remote batteries.',
+      a: 'Sure. Upstairs and downstairs each get their own look at the box and their own flat figure, so you might approve one floor now and the other in spring. Since the fans would be yours, Ohio’s ORC 5321.04 (A)(4) leaves fans you supplied as yours to keep safe and working, though tenants can still change remote batteries. We hang fans, not leases.',
     },
     {
       q: 'Our bedroom in Norwood has no ceiling light at all. Can a fan still go in?',
@@ -31,11 +31,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Norwood',
-        body: 'When a fan shakes in Norwood, look for a blade screw or canopy bracket that has crept loose and turn it snug, then clip the spare weights that came with the fan onto whichever blade rides low. A silent remote usually has a flat battery, and a fan that won’t spin may be off at the pull chain or the wall. Move the housing slider when the heat comes on and again when it goes off. Bring us in when the old plaster box was never rated for a fan, the room needs new cable or a switch, or the motor hums, smells hot or dims the lights.',
+        body: 'When a fan shakes in Norwood, look for a blade screw or canopy bracket that has crept loose and turn it snug, then clip the spare weights that came with the fan onto whichever blade rides low. A silent remote usually has a flat battery, and a fan that won’t spin may be off at the pull chain or the wall. As the seasons change, move the housing slider when the heat comes on and again when it goes off, so the blades push air the way the season calls for. Bring us in when the old plaster box was never rated for a fan, the room needs new cable or a switch, or the motor hums, smells hot or dims the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Norwood',
-        body: 'When the radiators or registers start up for the year, set the fan to reverse and run it slowly. Heat climbs and sits against the ceiling, and a reversed fan eases it back down to where people actually sit. An upstairs flat that runs warmer than the one below evens out a little, and the furnace or boiler gets a small break. A properly hung fan runs safely in either direction.',
+        body: 'When the radiators or registers start up for the year, set the fan to reverse and run it slowly. Heat climbs and sits against the ceiling, and a reversed fan eases it back down to where people actually sit. An upstairs flat that runs warmer than the one below evens out a little, and the furnace or boiler gets a small break. Running backward puts no extra risk on a properly hung fan, which runs safely in either direction.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Norwood Choose Us for Ceiling Fans',

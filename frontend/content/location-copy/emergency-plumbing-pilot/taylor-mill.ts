@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Taylor Mill, the Kenton County city that absorbed Winston Park, is overwhelmingly owner-occupied houses, and that is where nearly all our emergency calls land. A supply pipe cracking during a cold snap tops the list. Census figures put about three in ten homes in the two decades after 1940 and roughly four in ten in the two after 1980, so we meet tired galvanized steel in one house and worn heaters and connectors in the next. We get the water off, then agree one flat price.',
+    'Taylor Mill, the Kenton County city that absorbed Winston Park, is overwhelmingly owner-occupied houses, and that is where nearly all our emergency calls land, with a supply pipe cracking during a cold snap at the top of the list. The houses come from two eras, as Census figures put about three in ten homes in the two decades after 1940 and roughly four in ten in the two after 1980, so we meet tired galvanized steel in one house and worn heaters and connectors in the next. We get the water off, then agree one flat price.',
   emergencyParagraph:
-    'Picture a supply line tearing open above a finished family room, or sewage creeping toward a toy box; both grow costlier hourly. Kenton County hillsides see about 100 freezing nights each year by NOAA normals, and an outer-wall pipe in a postwar house usually fails first. Our plumber reaches most addresses here the day you ring, Sundays included.',
+    'Picture a supply line tearing open above a finished family room, or sewage creeping toward a toy box, and both grow costlier by the hour. Cold adds to the risk, since Kenton County hillsides see about 100 freezing nights each year by NOAA normals, and an outer-wall pipe in a postwar house usually fails first. Our plumber reaches most addresses here the day you ring, Sundays included.',
   commonIntro:
     'Postwar houses, homes from the 1980s and 1990s and a few apartment buildings shape the four plumbing emergencies we answer most often in Taylor Mill.',
   localFaqs: [
     {
       q: 'A pipe cracked in our house during a freeze in Taylor Mill. What should we do?',
-      a: 'Close the main straight away and open the lowest tap so the line drains down. Stay clear of wet sockets and light fittings, then ring us. Our plumber finds the crack, cuts in new pipe, checks neighbouring runs for hidden damage and leaves you ideas for keeping that spot from freezing again.',
+      a: 'Close the main straight away and open the lowest tap so the line drains down and stops feeding the crack. Stay clear of wet sockets and light fittings, then ring us. Our plumber finds the crack, cuts in new pipe, checks neighboring runs for hidden damage and leaves you ideas for keeping that spot from freezing again.',
     },
     {
       q: 'Can a failed water heater be swapped the same day in Taylor Mill?',
@@ -33,11 +33,11 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Taylor Mill',
-        body: 'Next to burst pipes, the usual calls are a water heater dripping from the tank or going cold in a busy household, a toilet running over, or several fixtures rising together because the main line out of the house has plugged. If sewage surfaces in a tub or the lowest drain, stop using water until we clear it. Losing pressure or water everywhere also warrants a quick visit. We repair or replace water heaters, emergency installations included, that day when we can, and safe, working plumbing comes before the permanent fix.',
+        body: 'Next to burst pipes, the usual calls in Taylor Mill are a water heater dripping from the tank or going cold in a busy household, a toilet running over, or several fixtures rising together because the main line out of the house has plugged. If sewage surfaces in a tub or the lowest drain, stop using water until we clear it, since every flush adds to the backup. Losing pressure or water everywhere also warrants a quick visit. For the water heater calls, we repair or replace the heater that day when we can, emergency installations included, and in every case safe, working plumbing comes before the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Taylor Mill',
-        body: 'Look for the main where the incoming line pokes through the wall, frequently a step from the heater in houses here, and crank it clockwise to the stop. Give the overflowing toilet or sink a rest, rescue boxes and rugs from the wet and shepherd kids and the dog away from sewage. Anybody who notices a gas odour should usher the family outdoors before phoning the gas utility or 911. We stay on the line throughout.',
+        body: 'Look for the main where the incoming line pokes through the wall, frequently a step from the heater in houses here, and crank it clockwise to the stop. Give the overflowing toilet or sink a rest, rescue boxes and rugs from the wet and shepherd kids and the dog away from sewage. Anybody who notices a gas odor should usher the family outdoors before phoning the gas utility or 911. We stay on the line throughout, walking you through each of these steps.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Call Us for Emergency Plumbing',

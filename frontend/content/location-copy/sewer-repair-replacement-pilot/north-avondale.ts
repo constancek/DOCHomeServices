@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Under the big pre-war homes of North Avondale, a failing sewer is nearly always original pipe giving out. Census figures put half the houses at 1938 or earlier, and close to two in three by 1939, so their clay or cast-iron laterals have spent a lifetime collecting root intrusions and corrosion. Roughly a third of homes sit in buildings with five or more units, where one pipe can carry everything. Owners and landlords see the playback and approve a written flat price before excavation, and tenants alert management.',
+    'Under the big pre-war homes of North Avondale, a failing sewer is nearly always original pipe giving out. Census figures put half the houses at 1938 or earlier, and close to two in three by 1939, so their clay or cast-iron laterals have spent a lifetime collecting root intrusions and corrosion. Roughly a third of homes sit in buildings with five or more units, where one pipe can carry everything. In those buildings tenants alert management, and owners and landlords see the playback and approve a written flat price before excavation.',
   emergencyParagraph:
     'Once sewage backs onto a basement floor, the people to protect first are babies, young children and anyone with lowered immunity, so keep them off that level and pause all water use. MSD asks City of Cincinnati households to report any backup within 48 hours. Our plumbers reach most sewer calls in this neighborhood the same day, including weekends.',
   commonIntro:
@@ -37,7 +37,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in North Avondale',
-        body: 'On a house this old, schedule a video inspection every couple of years, and always before buying or after a second backup. Expect clay to serve around 50 to 60 years and cast iron 50 to 75 years, with PVC going well past both. Between visits, a cleanout scours fat, soap residue and grit off the pipe walls so the full diameter stays open.',
+        body: 'On a house this old, schedule a video inspection every couple of years, and always before buying or after a second backup. That pace fits how long old sewer pipe lasts: expect clay to serve around 50 to 60 years and cast iron 50 to 75 years, with PVC going well past both. Between inspections, a cleanout scours fat, soap residue and grit off the pipe walls so the full diameter stays open.',
       },
     ],
     whyTitle: 'Why Property Owners in North Avondale Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'What determines the price of a sewer repair in North Avondale?',
-        a: 'The cause and how much pipe is affected, both visible only on video, so phone quotes would be guesses. After the inspection we write one flat price, and work begins only after you agree. Larger projects can be financed through a quick application, which suits a full lateral replacement.',
+        a: 'The price comes down to the cause and how much pipe is affected, and both only show up on video, so any quote over the phone would be a guess. Once the camera inspection is done we write one flat price, and work begins only after you agree to it. If the footage points to a full lateral replacement, that larger project can be financed through a quick application.',
       },
       {
         q: 'Must the whole yard be excavated to replace a sewer in North Avondale?',

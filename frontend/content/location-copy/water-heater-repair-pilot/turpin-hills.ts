@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'A Turpin Hills water heater call usually means a tank in a 1970s or 1980s house has worn out a part. Census figures show 81.4% of homes here went up between 1960 and 1999, and nearly all are detached houses with the heater in the basement. Gas service is common in this part of Anderson Township. Many of these houses are on a later heater by now, so we check the venting and the shutoff along with the tank and price the repair before we touch it.',
+    'A water heater call in Turpin Hills usually means a tank in a 1970s or 1980s house has worn out a part. Census figures show 81.4% of homes here went up between 1960 and 1999, and nearly all are detached houses with the heater in the basement. Gas service is common in this part of Anderson Township. Many of these houses are on a later heater by now, so we check the venting and the shutoff along with the tank and price the repair before we touch it.',
   emergencyParagraph:
-    'For a tank spilling across the basement, shut the cold-water valve at its top and kill the gas or breaker. Smelling gas, get out without touching switches and phone the gas company from the driveway. A CO alarm sends everyone outside first. Homes with a baby or an older parent need hot water back soon, and weekends cost no extra.',
+    'For a tank spilling across the basement, shut the cold-water valve at its top and kill the gas or breaker. If you smell gas, get out without touching switches and phone the gas company from the driveway, and if a CO alarm goes off, everyone goes outside first. Homes with a baby or an older parent need hot water back soon, so we come out on weekends at no extra cost.',
   commonIntro:
     'Turpin Hills is mostly detached houses from the 1960s through the 1990s, each with one tank doing the work. These problems come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Start with the simple stuff. A house full of guests can drain the tank, so wait for it to reheat. See whether the temperature dial was turned down or the gas valve was switched off during other basement work. Electric heaters need their breaker on. If the pilot is out and you smell no gas, the label on the tank shows how to light it. We’re worth calling when the pilot won’t stay lit, the hot water runs rusty, scorch marks show around the burner door or water is collecting under the tank. We find the fault and quote it before any repair.',
+        body: 'Start with the simple stuff. A house full of guests can drain the tank, so wait for it to reheat, and check whether the temperature dial was turned down or the gas valve switched off during other basement work. On an electric heater, make sure the breaker is on. If the pilot is out and you smell no gas, the label on the tank shows how to light it. We’re worth calling when the pilot won’t stay lit, the hot water runs rusty, scorch marks show around the burner door or water is collecting under the tank, and we find the fault and quote it before any repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Turpin Hills?',
@@ -38,7 +38,7 @@ export const turpinHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Turpin Hills Homeowners Call Us',
     whyParagraph:
-      'Most Turpin Hills homes are detached houses with one tank doing all the work. A licensed, background-checked technician finds the fault, quotes a flat rate and waits for your approval before replacing anything.',
+      'Most homes in Turpin Hills are detached houses with one tank doing all the work, so when it fails, the whole house goes without. A licensed, background-checked technician finds the fault, quotes a flat rate and waits for your approval before replacing anything.',
     sharedFaqs: [
       {
         q: 'How much is water heater repair in Turpin Hills?',
@@ -46,7 +46,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'Is an older water heater in Turpin Hills worth repairing?',
-        a: 'If the tank is dry and one part has failed, usually yes. Read the label to see when it went in, since the heater is often far younger than the house. A leak from the tank body means replacement. We quote both options on the visit and you choose.',
+        a: 'If the tank is dry and one part has failed, usually yes. Age matters too, so read the label to see when it went in, since the heater is often far younger than the house. A leak from the tank body, though, means replacement. We quote both options on the visit and you choose.',
       },
       {
         q: 'Why is there no hot water at all in my Turpin Hills house?',

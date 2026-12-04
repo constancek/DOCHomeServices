@@ -16,7 +16,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'If I rent a double in Bond Hill, who arranges new garage lights?',
-      a: 'The owner does. Ohio’s landlord statute, ORC 5321.04 (A)(4), leaves keeping supplied electrical fixtures safe and working with the landlord. Screwing in a fresh bulb is up to you. We hang fixtures and run wire, and we stay out of the lease.',
+      a: 'The owner does, because Ohio’s landlord statute, ORC 5321.04 (A)(4), leaves keeping supplied electrical fixtures safe and working with the landlord. Screwing in a fresh bulb is up to you, but new fixtures or wiring in the garage go through the owner. We hang fixtures and run wire, and we stay out of the lease.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Bond Hill',
-        body: 'Most of these garages were built to hold one car under one bulb, and that bulb drops your shadow across the bench the moment you lean in. Our plan spreads several fixtures so the bench, the shelves and the far corners all catch light without a dark gap. It also lights the short walk from the overhead door to the back gate when your arms are full of groceries. Owners here keep bikes, lawn gear, tools and sometimes a car inside, and the fixtures go where each lives. A few hours is the normal length of the job.',
+        body: 'Most of these garages were built to hold one car under one bulb, and that bulb drops your shadow across the bench the moment you lean in. Our plan spreads several fixtures so the bench, the shelves and the far corners all catch light without a dark gap. It also lights the short walk from the overhead door to the back gate when your arms are full of groceries. Owners here keep bikes, lawn gear, tools and sometimes a car inside, and the fixtures go where each lives. Even with several fixtures going in, the job normally takes a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Bond Hill',
@@ -52,11 +52,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'How much time should I set aside for garage lighting work in Bond Hill?',
-        a: 'Most jobs fit into a few hours. A fresh line out to an alley garage takes longer than relighting an attached one. City electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we file the permit whenever the job calls for one.',
+        a: 'Most jobs fit into a few hours, though a fresh line out to an alley garage takes longer than relighting an attached one. A permit can add a step: city electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we file the permit whenever the job calls for one.',
       },
       {
         q: 'Which lights hold up in an unheated detached garage?',
-        a: 'Cold-rated LED shop-style fixtures, which start without a stutter on frozen mornings. A color around 4000K looks clean and workshop-like, with no blue cast, so tool markings, wire colors and paint labels stay easy to read at the bench.',
+        a: 'Cold-rated LED shop-style fixtures hold up best, because they start without a stutter on frozen mornings. For color, around 4000K looks clean and workshop-like with no blue cast, so tool markings, wire colors and paint labels stay easy to read at the bench.',
       },
     ],
   },

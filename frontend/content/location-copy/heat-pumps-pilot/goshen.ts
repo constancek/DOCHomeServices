@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Across Goshen Township, electric heat is the norm: Census figures show 52.2% of homes heat with electricity, more than with gas. Over half the houses went up in 1980 or later, so many all-electric homes have a heat pump and backup strips as their only heat. About 15% of homes are manufactured, with the air handler in a closet and ducts under the floor. A few older houses near the State Route 28 crossroads still burn oil. We find the fault and agree the price with you before any repair.',
   emergencyParagraph:
-    'NOAA records January lows around 23F at CVG, the area’s main weather station. When a Goshen home on electric heat loses its heat pump and the backup strips fail too, the cold reaches babies, older family members and anyone ill fast. We repair heat pumps, air handlers and backup heat, usually the same day, weekends too.',
+    'When a home in Goshen on electric heat loses its heat pump and the backup strips fail too, the cold reaches babies, older family members and anyone ill fast, because NOAA records January lows around 23F at CVG, the area’s main weather station. We repair heat pumps, air handlers and backup heat, usually the same day, weekends too.',
   commonIntro:
     'Goshen heat pump calls come from all-electric houses, manufactured homes and a few older homes in the village core. These four are the most common:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some checks are yours to make before booking. The thermostat has to be on heat. In a manufactured home the filter usually sits at the closet air handler; swap it if it’s dirty. One breaker serves the outdoor unit and another the inside unit, and either can trip. Out on an open Goshen lot, wind drifts snow against the condenser, so shovel it clear. Steam rising, light frost and a fan that halts briefly are defrost doing its job. Heat coming back means no visit. Phone us for ice that won’t clear, an emergency heat light stuck on, grinding, or a unit that won’t start.',
+        body: 'Some checks are yours to make before booking. Start with the thermostat, which has to be on heat, then the filter, which in a manufactured home usually sits at the closet air handler and should be swapped if it’s dirty. One breaker serves the outdoor unit and another the inside unit, and either can trip, so look at both. Out on an open lot in Goshen, wind drifts snow against the condenser, so shovel it clear. Steam rising, light frost and a fan that halts briefly are defrost doing its job, not a fault. Heat coming back after those checks means no visit. Phone us for ice that won’t clear, an emergency heat light stuck on, grinding, or a unit that won’t start.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Goshen?',
-        body: 'Go by the heat pump, not the house. Many Goshen homes from the 1990s and 2000s still have the outdoor unit they were built with, and a few have already replaced it. One failed part on a healthy system, such as a contactor or a fan motor, is a repair. A refrigerant leak or a failed compressor is the point to compare repair and replacement prices. In an all-electric house the bill is a good warning: if it jumps sharply in a normal winter month, the backup strips are carrying the heat. Financing is available on a replacement.',
+        body: 'Go by the heat pump, not the house. Many Goshen homes from the 1990s and 2000s still have the outdoor unit they were built with, and a few have already replaced it, so the house’s age tells you little about the equipment. One failed part on a healthy system, such as a contactor or a fan motor, is a repair. A refrigerant leak or a failed compressor is the point to compare repair and replacement prices, and if replacement wins, financing is available. In an all-electric house the bill is a good warning: if it jumps sharply in a normal winter month, the backup strips are carrying the heat.',
       },
     ],
     whyTitle: 'Why Goshen Homeowners Call Us',
     whyParagraph:
-      'Heat pumps are the main heat in many Goshen houses and manufactured homes, so they’re a big part of our work here. Every technician is licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'Heat pumps are the main heat in many houses and manufactured homes in Goshen, so they’re a big part of our work here. Every technician is licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Goshen?',
@@ -50,7 +50,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'Why does my Goshen heat pump blow cool air in winter?',
-        a: 'Heat pump air comes out warm, just not furnace-hot, so it reads cooler at the vent, and that’s fine. Trouble is cold air with the outdoor unit frozen solid or not running. Make sure the thermostat says heat and both breakers are on, then give us a call.',
+        a: 'Heat pump air comes out warm, just not furnace-hot, so it reads cooler at the vent, and that’s fine. The sign of real trouble is cold air with the outdoor unit frozen solid or not running at all. In that case, make sure the thermostat says heat and both breakers are on, and if it still blows cold, give us a call.',
       },
     ],
   },

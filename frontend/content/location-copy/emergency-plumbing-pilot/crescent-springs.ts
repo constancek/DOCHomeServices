@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Here an emergency is roughly as likely to start in an apartment as a house. Census counts put half the homes in Crescent Springs in buildings of five or more units and the median build year at 1993, and four households in ten rent, so one leak upstairs can become a stain on a neighbor’s ceiling. This page is meant for owners and landlords, and for tenants, whose part is telling management and closing the fixture valve. We stop the water first, then you agree a flat price.',
+    'Here an emergency is roughly as likely to start in an apartment as a house. Census counts put half the homes in Crescent Springs in buildings of five or more units and the median build year at 1993, and four households in ten rent, so one leak upstairs can become a stain on a neighbor’s ceiling. This page is meant for owners and landlords, and for tenants, whose part is telling management and closing the fixture valve. We stop the water first, then you agree to a flat price.',
   emergencyParagraph:
-    'A line failing above someone else’s ceiling, or sewage in a tub where kids bathe, worsens hourly. Northern Kentucky gets about 100 freezing nights a year by NOAA normals. If you smell gas, step outside and ring the gas utility or 911. Most homes in Crescent Springs get a plumber before the day is out, weekends too.',
+    'A line failing above someone else’s ceiling, or sewage in a tub where kids bathe, worsens hourly, and winter adds burst pipes to the list, since Northern Kentucky gets about 100 freezing nights a year by NOAA normals. If you smell gas, step outside and ring the gas utility or 911 before anything else. Most homes in Crescent Springs get a plumber before the day is out, weekends too.',
   commonIntro:
     'Apartment buildings and newer houses in Crescent Springs keep calling us for these.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Crescent Springs',
-        body: 'Shared drains raise the stakes in apartment buildings. When a common line plugs, sewage surfaces in the bottom unit’s tub as the floors above keep sending water down. A toilet that never stops, a run of fixtures backing up at once, a heater weeping from its tank, cold taps where hot should be and pressure suddenly slumping make up the rest. A failing heater gets repaired, or swapped that same day for a new tank or tankless model. Safety is sorted first, then the permanent repair is priced for whoever signs off.',
+        body: 'Shared drains raise the stakes in apartment buildings. When a common line plugs, sewage surfaces in the bottom unit’s tub as the floors above keep sending water down. The rest of our calls are a toilet that never stops, a run of fixtures backing up at once, a heater weeping from its tank, cold taps where hot should be and pressure suddenly slumping. A failing heater gets repaired, or swapped that same day for a new tank or tankless model. Whatever the problem, safety is sorted first, then the permanent repair is priced for whoever signs off.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Crescent Springs',
-        body: 'Owners can shut the main, normally inside near the point where the water line enters. Renters should turn the shutoff beneath the sink or behind the toilet, then call management. In a building, warn whoever lives below, because the water is headed their way. Use no fixtures, hold children and pets back from any sewage and stay away from water by outlets. We’ll guide you on the phone.',
+        body: 'Owners can shut the main, normally found inside near the point where the water line enters. Renters should turn the shutoff beneath the sink or behind the toilet, then call management. In a building, warn whoever lives below, because the water is headed their way. Until a plumber arrives, use no fixtures, hold children and pets back from any sewage and stay away from water near outlets, and we’ll guide you through each step on the phone.',
       },
     ],
     whyTitle: 'Why Owners and Renters in Crescent Springs Call Us for Emergency Plumbing',

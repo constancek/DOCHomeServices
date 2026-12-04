@@ -16,7 +16,7 @@ export const mountRepose: LocationServiceCopy = {
     },
     {
       q: 'Can a renter in Mount Repose have recessed lights installed?',
-      a: 'With the owner’s approval only, because the ceiling gets opened, so the landlord makes the appointment. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping supplied electrical fixtures safe and working. We put in lights and leave leases alone. Replacing a lamp in the meantime is fine.',
+      a: 'With the owner’s approval only, because the ceiling gets opened, so the landlord makes the appointment. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping supplied electrical fixtures safe and working, and we put in lights and leave leases alone. Replacing a lamp yourself in the meantime is fine.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mount Repose',
-        body: 'Lamps in each corner and still a dim middle is the usual story. Check the quick items before booking, a new bulb, the wall switch, the breaker and an LED-compatible dimmer. If the space is simply short of light, we look at the room and the attic, lay out each can and choose its housing. Spacing is what makes recessed light look intentional. Push cans far apart and dark stretches open between them, and cluster them and the great room glares. We direct light onto the island, the seating and the hall route, and recommend the can count that balances it.',
+        body: 'Lamps in each corner and still a dim middle is the usual story. Before booking, check the quick items: a new bulb, the wall switch, the breaker and an LED-compatible dimmer. If the space is simply short of light, we look at the room and the attic, lay out each can and choose its housing. Spacing is what makes recessed light look intentional. Push cans far apart and dark stretches open between them, but cluster them and the great room glares. So we direct light onto the island, the seating and the hall route, and recommend the can count that balances it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Repose',
@@ -39,7 +39,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Repose',
-        body: 'LED cans fit roomy kitchens and great rooms. Over an island they lay down steady light for cooking, a finished lower level feels brighter under them, and a bath gets a trim listed for damp spots near the shower. They draw a fraction of what incandescents used and run for many years, so bulb changes rarely come up. Fireplace accent cans can sit on a separate switch.',
+        body: 'LED cans fit roomy kitchens and great rooms, and each room puts them to its own use. Over an island they lay down steady light for cooking, a finished lower level feels brighter under them, and a bath gets a trim listed for damp spots near the shower. Fireplace accent cans can sit on a separate switch. Wherever they go, they draw a fraction of what incandescents used and run for many years, so bulb changes rarely come up.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will recessed lighting cost in Mount Repose?',
-        a: 'Once the grid is set, we give one flat figure. How many cans, how easily we can move through the attic and ceiling and how much new cable runs to the panel shape it. A remodel with the drywall down comes in lower. Financing is offered to qualifying homeowners.',
+        a: 'Once the grid is set, we give one flat figure, shaped by how many cans there are, how easily we can move through the attic and ceiling and how much new cable runs to the panel. A remodel with the drywall down comes in lower, since the ceiling is already open. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Can recessed lights be installed in a bathroom in Mount Repose?',

@@ -27,7 +27,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some Greenhills calls end with a reset. If a bath, kitchen, garage or outdoor outlet is dead, look for a GFCI that tripped; one can shut down others downstream. A breaker that trips once and stays on after you reset it is fine, and a dark light may only need a bulb. Book us if you still have a fuse box, mostly two-prong outlets, cords run as permanent wiring, or lights flickering on several circuits. Selling or buying a Greenhills house with no electrical work in decades is reason enough to book too.',
+        body: 'Some calls in Greenhills end with a reset. If a bath, kitchen, garage or outdoor outlet is dead, look for a GFCI that tripped, since one can shut down others downstream. A breaker that trips once and stays on after you reset it is fine, and a dark light may only need a bulb. The real reasons to book us are a fuse box still in service, mostly two-prong outlets, cords run as permanent wiring, or lights flickering on several circuits. Selling or buying a house in Greenhills with no electrical work in decades is reason enough too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Greenhills?',
@@ -36,7 +36,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Greenhills Homeowners Call Us',
     whyParagraph:
-      'Greenhills homes are 65.8% owner-occupied, and many date from before 1960. Owners get a licensed, insured electrician who has passed a background check and drug test, and who quotes a flat price first.',
+      'In Greenhills, 65.8% of homes are owner-occupied, and many date from before 1960. Owners get a licensed, insured electrician who has passed a background check and drug test, and who quotes a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Greenhills?',

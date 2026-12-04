@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Most Woodlawn AC repairs happen in rented apartments, and an owner or manager approves the bill. Census figures show two-thirds of village households rent and about half the units sit in buildings of five or more. The housing is mostly recent, with a typical home from 1987, and electric heat is more common than gas, so many of the systems we open are heat pumps that work all year. You hear the fault and the price before a wrench turns.',
+    'Most AC repairs we do in Woodlawn happen in rented apartments, where an owner or manager approves the bill. Census figures show two-thirds of village households rent and about half the units sit in buildings of five or more. The housing is mostly recent, with a typical home from 1987, and electric heat is more common than gas, so many of the systems we open are heat pumps that cool in summer and heat in winter. Whoever signs off, you hear the fault and the price before a wrench turns.',
   emergencyParagraph:
     'Woodlawn renters on upper floors can’t open up a broken system themselves, and a hot apartment is toughest on seniors and infants. National Weather Service figures put Cincinnati at 21 days a year reaching 90. Landlords and owners can get a technician to a failed heat pump or split system the same day on most calls, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const woodlawn: LocationServiceCopy = {
     },
     {
       q: 'Woodlawn housing is fairly new. Why does the AC keep failing?',
-      a: 'Newer doesn’t mean young equipment. A building from the late 1980s or 1990s may be on its second heat pump already, and electric heat is common in Woodlawn. A heat pump runs in winter and summer, so its parts wear faster than a cooling-only unit’s.',
+      a: 'Newer doesn’t mean young equipment. A building from the late 1980s or 1990s may be on its second heat pump already. Electric heat is common in Woodlawn, and a heat pump runs in winter and summer, so its parts wear faster than a cooling-only unit’s.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A warm Woodlawn apartment sometimes needs nothing more than a reset. Confirm the thermostat shows cool, find your unit’s breaker in the panel, and change the filter if your lease allows. Cooling again means no service call. Warm air that won’t quit, a wet closet floor or a silent outdoor fan should go to your landlord or leasing office, not to a contractor you hire yourself. Once management books us, the technician tests the heat pump and indoor unit, walks you both through the failure, and holds off until the owner okays the price. Before leaving, we confirm cold air at the registers.',
+        body: 'A warm apartment in Woodlawn sometimes needs nothing more than a reset. Confirm the thermostat shows cool, find your unit’s breaker in the panel, and change the filter if your lease allows. If it starts cooling again, there is no need for a service call. Warm air that won’t quit, a wet closet floor or a silent outdoor fan should go to your landlord or leasing office, not to a contractor you hire yourself. Once management books us, the technician tests the heat pump and indoor unit, walks you both through the failure, and holds off until the owner okays the price. Before leaving, we confirm cold air at the registers.',
       },
       {
         title: 'Repair or Replace Your AC in Woodlawn?',
-        body: 'Read the manufacture date on the equipment, since the building’s year can mislead. A Woodlawn complex finished in 2005 may now run heat pumps close to 20 years old, while a 1960s house could have a unit put in last spring. One failed component on a young system gets repaired. A compressor that dies after about 12 years usually justifies replacement, and landlords often save by doing several units together. Permit paperwork for replacements is ours. Until then, a heat pump that’s leaking refrigerant cycles longer for the same comfort, and the Duke Energy Ohio bill shows it.',
+        body: 'Read the manufacture date on the equipment, since the building’s year can mislead. A complex in Woodlawn finished in 2005 may now run heat pumps close to 20 years old, while a 1960s house could have a unit put in last spring. Equipment age then shapes the advice: one failed component on a young system gets repaired, while a compressor that dies after about 12 years usually justifies replacement, and landlords often save by doing several units together. If you replace, the permit paperwork is ours. Putting off the decision has a cost of its own, because a heat pump that’s leaking refrigerant cycles longer for the same comfort, and the Duke Energy Ohio bill shows it.',
       },
     ],
     whyTitle: 'Why Woodlawn Landlords and Residents Call Us',
@@ -46,7 +46,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'Should a Woodlawn landlord repair or replace an older AC?',
-        a: 'If the unit is younger than roughly 12 years and one component broke, fix it. If an aging compressor quits or a patched coil starts leaking again, replace it. About a third of Woodlawn units went up after 2000, so many complexes are now reaching their first full round of heat pump replacements.',
+        a: 'If the unit is younger than roughly 12 years and one component broke, fix it. If an aging compressor quits or a patched coil starts leaking again, replace it, since more patching only puts off the decision. Across whole properties the timing is lining up: about a third of Woodlawn units went up after 2000, so many complexes are now reaching their first full round of heat pump replacements.',
       },
       {
         q: 'Why does my Woodlawn AC blow warm air?',

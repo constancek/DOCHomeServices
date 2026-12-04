@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Housing in Elsmere runs from old to new, and that sets how a replacement goes. Census figures show 13.2% of homes were built in 1939 or earlier and 19.6% in 2000 or later, with 344 mobile homes counted as well. Older houses often need a new flue connector or shutoff valve along with the tank. Newer ones are usually a direct swap. A manufactured home takes a heater rated for one. Before any of that, we check whether a repair would do the job.',
+    'Housing in Elsmere runs from old to new, and the age of the house shapes how a replacement goes. Census figures show 13.2% of homes were built in 1939 or earlier and 19.6% in 2000 or later, with 344 mobile homes counted as well. The older houses often need a new flue connector or shutoff valve along with the tank, the newer ones are usually a direct swap, and a manufactured home takes a heater rated for one. First, though, we check whether a repair would do the job.',
   emergencyParagraph:
-    'Close the cold-water valve on top of a leaking tank, then the gas valve or breaker. Smell gas and everyone heads outside, no switches, to call the gas company from the street. A carbon monoxide alarm also means out first. Babies, older relatives and anyone ill feel the loss most. Tanks replaced same day on most calls, weekends too.',
+    'On a leaking tank, close the cold-water valve on top, then the gas valve or breaker. Smell gas and everyone heads outside, skipping the switches, to call the gas company from the street. With a carbon monoxide alarm, getting out comes first as well. Babies, older relatives and anyone ill feel the loss most, and on most calls the tank is replaced the same day, weekends too.',
   commonIntro:
     'These are the situations that most often lead to a new water heater in Elsmere:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Elsmere',
-        body: 'Laundry, dishes and a string of showers stop draining the hot water the way they used to. That’s the faster recovery, and a steadier temperature comes with it. In the older houses in Elsmere, the swap also retires a shutoff and relief valve that may be older than the owner, and replaces the connectors and flue pipe. In a manufactured home, a sound tank keeps water off a floor that doesn’t forgive leaks. We pick the size for the household living there today, not the one that lived there before.',
+        body: 'Laundry, dishes and a string of showers stop draining the hot water the way they used to, since the new tank recovers faster and the temperature holds steadier. In the older houses in Elsmere, the swap also retires a shutoff and relief valve that may be older than the owner, along with replacing the connectors and flue pipe. In a manufactured home, a sound tank keeps water off a floor that doesn’t forgive leaks. The size we pick fits the household living there today, not the one that lived there before.',
       },
       {
         title: 'Choosing the Right New Water Heater in Elsmere',
-        body: 'The right size comes from your household, not the old label: who lives there and when everyone wants hot water. We stay on the fuel the home already uses and, on gas units, test the line and the flue draft. A manufactured home must get a heater approved for manufactured housing, and we fit the correct one rather than a house model. Kentucky inspects plumbing at the state level; we pull the permit. Tankless only comes up if it truly suits the home. The old tank leaves with us when we go.',
+        body: 'The right size comes from your household rather than the old label, meaning who lives there and when everyone wants hot water. The home keeps the fuel it already uses, and on gas units we test the line and the flue draft. A manufactured home must get a heater approved for manufactured housing, and we fit that one, not a house model. Plumbing in Kentucky is inspected at the state level, and we pull the permit. We bring up tankless only when it truly suits the home, and the old tank goes with us when we leave.',
       },
       {
         title: 'Financing a New Water Heater in Elsmere',

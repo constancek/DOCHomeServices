@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Thomas More University and the shops along Town Center Boulevard sit inside Crestview Hills, and around them most housing went up in the 1980s and 1990s, so recessed lighting here usually means cutting drywall rather than plaster. Census figures put the median build year at 1984. Roughly one home in four is an attached condo or townhouse, where a shared ceiling or an association signature can come first. Detached houses typically carry an insulated attic overhead. Each can gets marked and priced before we cut.',
+    'Thomas More University and the shops along Town Center Boulevard sit inside Crestview Hills, and around them most housing went up in the 1980s and 1990s, with Census figures putting the median build year at 1984. Recessed lighting here therefore usually means cutting drywall rather than plaster. Roughly one home in four is an attached condo or townhouse, where a shared ceiling or an association signature can come first, while detached houses typically carry an insulated attic overhead that we plan around. Either way, each can gets marked and priced before we cut.',
   commonIntro:
     'Condo boards, townhouse owners and families in detached houses near Thomas More Parkway bring us these four.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Crestview Hills',
-        body: 'For a kitchen island or a run of counters, LED downlights pour bright, even light right onto the cutting board. Bathrooms take a damp-rated can. In a finished basement, a low ceiling stays clean with nothing hanging. Hallways and townhouse stairwells go a very long time between bulb changes once they’re LED, and they draw less power than whatever incandescent fixture came out.',
+        body: 'For a kitchen island or a run of counters, LED downlights pour bright, even light right onto the cutting board. Other rooms get a fit of their own: bathrooms take a damp-rated can, and in a finished basement a low ceiling stays clean with nothing hanging. Hallways and townhouse stairwells go a very long time between bulb changes once they’re LED, and they draw less power than whatever incandescent fixture came out.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Recessed Lighting',

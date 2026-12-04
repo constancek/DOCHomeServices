@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'How do you figure repiping costs in Newport?',
-        a: 'Pricing follows the size of the house or building, how many sinks, tubs and appliances draw water, and whether the owner picks PEX or copper. Quotes never happen by phone. After inspecting, we deliver an itemized figure for approval, and financing is offered.',
+        a: 'Pricing follows the size of the house or building, how many sinks, tubs and appliances draw water, and whether the owner picks PEX or copper. Because those details only show up on site, quotes never happen by phone: after inspecting, we deliver an itemized figure for approval, and financing is offered.',
       },
     ],
   },

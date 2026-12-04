@@ -56,7 +56,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'Why does the mirror stay fogged in my bathroom in Over-the-Rhine, even with the fan on?',
-        a: 'Usually the fan is undersized, it exhausts into the wall or attic, the duct is clogged with lint, or the motor has worn down. Any of these leaves steam in the room. We test the airflow first, so the repair targets the real cause.',
+        a: 'Usually the fan is undersized, it exhausts into the wall or attic, the duct is clogged with lint, or the motor has worn down. Any of these leaves steam hanging on the mirror, and guessing among them wastes money, so we test the airflow first and the repair targets the real cause.',
       },
     ],
   },

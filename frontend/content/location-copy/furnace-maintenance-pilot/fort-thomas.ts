@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Owners occupy 71.2% of homes in Fort Thomas, by Census figures, and the median one dates to 1955, so a typical tune-up lands on a gas furnace sitting downstairs in a mid-century house. That job is mostly filter, blower, burners and the safety switches. Still, 32.1% of the housing predates 1940, and there the vent often ties into a chimney that earns a slower look. Landlords schedule the apartment buildings. We quote before starting, and if yours needs nothing, we’ll tell you that straight.',
+    'Owners occupy 71.2% of homes in Fort Thomas, by Census figures, and the median one dates to 1955, so a typical tune-up lands on a gas furnace sitting downstairs in a mid-century house. That job is mostly filter, blower, burners and the safety switches. Still, 32.1% of the housing predates 1940, and there the vent often ties into a chimney that earns a slower look. In the apartment buildings, landlords do the scheduling. Whoever books, we quote before starting, and if yours needs nothing, we’ll tell you that straight.',
   commonIntro:
     'In the mid-century neighborhoods and older streets of Fort Thomas, owners tend to call over one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Fort Thomas',
-        body: 'Count on about an hour for a furnace in Fort Thomas. A grimy filter is swapped first. We open the blower compartment, look the motor over and brush the wheel clean. Thermostat and control board get tested; wiring terminals get tightened. Each safety device is tested on its own: limit switch, flame sensor, pressure switch. We watch the igniter light the burners, judge the flame color and inspect the heat exchanger for cracks. Pre-1940 houses get their chimney flue checked; mid-century homes, the vent pipe joints. One full cycle on heat, then a price on any repair, done only if you agree.',
+        body: 'Count on about an hour for a furnace in Fort Thomas. A grimy filter is swapped first, then we open the blower compartment, look the motor over and brush the wheel clean. The thermostat and control board get tested and the wiring terminals tightened, and each safety device is tested on its own: limit switch, flame sensor, pressure switch. We watch the igniter light the burners, judge the flame color and inspect the heat exchanger for cracks. Venting depends on the house, so pre-1940 houses get their chimney flue checked and mid-century homes get the vent pipe joints. One full cycle on heat finishes the visit, then you get a price on any repair, done only if you agree.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a furnace in Fort Thomas, the visit earns its keep when nobody knows its history, when the house is new to you, or when a habit has changed: a fresh squeal, a rattle, burnt-dust odor lingering beyond the opening days of heat, or cycles that cut short. It earns nothing on a furnace we serviced within the past year that still behaves. Quit heating altogether means Furnace Repair. Heat pump houses want heat pump service, which is a separate check. Between our visits, you can swap a filter once it’s grey, keep registers unblocked and leave a clear path around the furnace. Once a year is our advice.',
+        body: 'For a furnace in Fort Thomas, the visit earns its keep when nobody knows its history, when the house is new to you, or when a habit has changed: a fresh squeal, a rattle, burnt-dust odor lingering beyond the opening days of heat, or cycles that cut short. It earns nothing on a furnace we serviced within the past year that still behaves. A furnace that has quit heating altogether needs Furnace Repair instead, and heat pump houses want heat pump service, which is a separate check. Between our visits, you can swap a filter once it’s gray, keep registers unblocked and leave a clear path around the furnace, and we advise having it serviced once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Fort Thomas',

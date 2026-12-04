@@ -27,24 +27,24 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Northside',
-        body: 'Rooms that always felt gloomy need a drawing before a drill. We study how the room gets used, tap around to learn whether it is plaster or drywall up there, then sketch each can above the counters, the sofa and the walking path. Spread cans wide and murky bands fall between them; pack them tight and everything looks bleached. From that sketch comes our suggested count, a housing that fits your ceiling, then wiring, mounting and testing each one. When a single existing light simply dies, put in a new bulb, try the switch, peek at the breaker and make sure the dimmer is LED-compatible.',
+        body: 'Rooms that always felt gloomy need a drawing before a drill. We study how the room gets used, tap around to learn whether it is plaster or drywall up there, then sketch each can above the counters, the sofa and the walking path. Spacing is where most layouts go wrong: spread cans wide and murky bands fall between them, while packing them tight leaves everything looking bleached. From that sketch comes our suggested count and a housing that fits your ceiling, followed by wiring, mounting and testing each one. A room that already has cans, where a single light has simply died, is a different matter, and there the first steps are a new bulb, a try of the switch, a peek at the breaker and a check that the dimmer is LED-compatible.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Northside',
-        body: 'Lift a ceiling panel in Northside and you may meet blown-in cellulose, a shallow cavity below the rafters or simply the underside of floorboards upstairs. Anywhere insulation will press against a can, that housing must carry an insulation-contact listing. Fire-rated ceilings get a plan for keeping their rating before anyone cuts. Expect a dedicated circuit for new cans, or at minimum a measured check of the existing load, while we keep older cable shielded. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file the paperwork.',
+        body: 'Lift a ceiling panel in Northside and you may meet blown-in cellulose, a shallow cavity below the rafters or simply the underside of floorboards upstairs, and each of those changes which housing can go in. Anywhere insulation will press against a can, that housing must carry an insulation-contact listing, and a fire-rated ceiling gets a plan for keeping its rating before anyone cuts. The wiring needs the same care: expect a dedicated circuit for new cans, or at minimum a measured check of the existing load, and we keep older cable shielded while we work around it. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file that paperwork so the new lights get signed off.',
       },
       {
         title: 'LED Recessed Lighting by Room in Northside',
-        body: 'Kitchens off Hamilton Avenue get crisp, even light poured straight onto cutting boards and stovetops. Bathrooms take a damp-listed trim near the tub. Finished basements gain brightness with nothing hanging down to bump a head on, and skinny hallways finally trade that lonely globe for a steady row. LED cans burn far less electricity than old incandescent bulbs and go years between changes.',
+        body: 'Recessed lights suit nearly every room in these houses. Kitchens off Hamilton Avenue get crisp, even light poured straight onto cutting boards and stovetops, while bathrooms take a damp-listed trim near the tub. Finished basements gain brightness with nothing hanging down to bump a head on, and skinny hallways finally trade that lonely globe for a steady row. Running them costs little, because LED cans burn far less electricity than old incandescent bulbs and go years between changes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for Recessed Lighting',
     whyParagraph:
-      'Before cutting through lath, our licensed electricians check the cavity above and measure what your circuit already carries. Cans then go in evenly spaced and wired to code, at a figure agreed before we begin.',
+      'Before cutting through lath, our licensed electricians check what sits in the cavity above and measure what your circuit already carries, so the new cans don’t overload it. With that known, the cans go in evenly spaced and wired to code, at a figure agreed before we begin.',
     sharedFaqs: [
       {
         q: 'How do you work out a price for recessed lighting in Northside?',
-        a: 'After sketching the layout together, you receive one flat figure. Can count, how easily we reach the joists and the amount of fresh cable drive it, and a gutted kitchen costs less to light than finished plaster. Qualifying homeowners can finance it, and that approved figure stays fixed.',
+        a: 'You receive one flat figure after we sketch the layout together. Can count, how easily we reach the joists and the amount of fresh cable drive it, which is why a gutted kitchen costs less to light than a room with finished plaster still up. Qualifying homeowners can finance it, and that approved figure stays fixed.',
       },
       {
         q: 'Will recessed lights hold up above a bathtub in Northside?',

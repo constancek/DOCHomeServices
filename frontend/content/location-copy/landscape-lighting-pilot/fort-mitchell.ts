@@ -35,7 +35,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Fort Mitchell',
-        body: 'One flat price comes before any trench. Low-voltage setups run off a 12-volt transformer on a GFCI outlet, cheaper to run and safer to work around than lamps on household current, which are licensed work. Those or a new circuit generally need a permit, and we arrange that where required. Every joint gets a sealed connector, the cable is rated for burial, and the transformer hangs above drifting snow.',
+        body: 'One flat price comes before any trench. Low-voltage setups run off a 12-volt transformer on a GFCI outlet, which makes them cheaper to run and safer to work around than lamps on household current. Those line-voltage lamps are licensed work, and they or a new circuit generally need a permit, which we arrange where required. Every joint gets a sealed connector, the cable is rated for burial, and the transformer hangs above drifting snow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Landscape Lighting',

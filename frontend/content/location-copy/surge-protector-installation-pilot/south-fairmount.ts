@@ -31,11 +31,11 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in South Fairmount',
-        body: 'Plenty of tenants here need nothing from us. Someone renting a flat with a television and a laptop can buy two decent strips at the hardware store and be covered, and we’ll say that. Where the panel feeds central air, a gas furnace, a washer with a touchpad and a houseful of connected gadgets, a panel unit pulls its weight, and strips stay behind the computer and TV as a backup. Two things first. A house that flickers or keeps tripping breakers may have a loose or worn connection rather than surges, and we’d find that before selling anything. Strips that have soaked up a big hit may be done.',
+        body: 'Plenty of tenants here need nothing from us. Someone renting a flat with a television and a laptop can buy two decent strips at the hardware store and be covered, and we’ll say that. Where the panel feeds central air, a gas furnace, a washer with a touchpad and a houseful of connected gadgets, a panel unit pulls its weight, and strips stay behind the computer and TV as a backup. Before any of that, two things get checked. A house that flickers or keeps tripping breakers may have a loose or worn connection rather than surges, and we’d find that before selling anything, while strips that have soaked up a big hit may be done.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in South Fairmount',
-        body: 'A whole-home unit needs a free breaker space and a sensible position, and pre-war panels often lack both. A full or failing box gets dealt with first, whether by freeing space or through Electrical Panel Replacement, and that choice is yours. We follow code and the maker’s installation guidelines. South Fairmount is inside city limits, so Inspection Bureau, Inc. (IBI) reviews the electrical permit and does the inspection, and we apply and set the date.',
+        body: 'A whole-home unit needs a free breaker space and a sensible position, and pre-war panels often lack both. A full or failing box gets dealt with first, whether by freeing space or through Electrical Panel Replacement, and that choice is yours. The protector then goes in to code and to the maker’s installation guidelines. South Fairmount is inside city limits, so Inspection Bureau, Inc. (IBI) reviews the electrical permit and does the inspection, and we apply and set the date.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in South Fairmount Choose Us for Surge Protection',

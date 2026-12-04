@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'South Cumminsville is a pocket of owner-occupied houses around Dreman and Follett Avenues, where about seven households in ten own. Census figures for the surrounding blocks put close to half the housing at 1939 or earlier, with a run of new houses added since 2010. That mix splits calls between old laterals with clay or cast-iron joints, where roots get in and the floor drain floods first, and young pipe clogged by grease. The camera also catches a public-sewer fault. Your flat price is written and approved before we cut.',
+    'South Cumminsville is a pocket of owner-occupied houses around Dreman and Follett Avenues, where about seven households in ten own. Census figures for the surrounding blocks put close to half the housing at 1939 or earlier, with a run of new houses added since 2010. That mix splits calls between old laterals with clay or cast-iron joints, where roots get in and the floor drain floods first, and young pipe clogged by grease. Sometimes the fault isn’t in your pipe at all, and the camera catches a public-sewer fault as well. Either way, your flat price is written and approved before we cut.',
   emergencyParagraph:
-    'A basement drain spilling sewage means contaminated water, so children and animals stay upstairs. Hold every flush and drain cycle in the house. If it’s still climbing and the main valve is in dry reach, close it. MSD should hear about the backup within 48 hours. Most calls get a plumber the same day, weekends included.',
+    'A basement drain spilling sewage means contaminated water, so keep children and animals upstairs and hold every flush and drain cycle in the house, since each one adds to the spill. If it’s still climbing and the main valve is in dry reach, close it. MSD should hear about the backup within 48 hours, and most calls get a plumber the same day, weekends included.',
   commonIntro:
     'The old houses and the new ones show trouble a little differently, but all of these mean the line out is closing in South Cumminsville.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in South Cumminsville',
-        body: 'Snaking makes a narrow opening and leaves the real problem sitting in the pipe. The roots keep their hold, grease stays caked on and a sag still holds its puddle, so the line chokes again on its usual schedule. Homeowners in South Cumminsville who have paid for the same snaking twice have been paying for a guess, repeated. A camera inspection ends the guessing.',
+        body: 'Snaking makes a narrow opening and leaves the real problem sitting in the pipe. The roots keep their hold, grease stays caked on and a sag still holds its puddle, so the line chokes again on its usual schedule. Homeowners in South Cumminsville who have paid for the same snaking twice have been paying for a guess, repeated, and a camera inspection ends the guessing by showing which of those problems the pipe holds.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Sewer Backup Repair',

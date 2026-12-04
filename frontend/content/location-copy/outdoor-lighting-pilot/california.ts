@@ -27,7 +27,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in California',
-        body: 'Houses here generally need both kinds of fixture. Line-voltage lights go on the structure, at the front and side doors, above the deck and as motion-activated security lights at the rear. Low-voltage lights go into the yard, with path markers lining the drive, uplights at the base of trees and step lights on the deck stairs, all drawing from a 12-volt transformer. Every outdoor fixture carries a wet-location rating, since indoor hardware corrodes quickly in river-valley weather. LED keeps running costs down over the years. A light that refuses to come on deserves a quick look at the bulb, switch, breaker, GFCI reset and timer or photocell.',
+        body: 'Houses here generally need both kinds of fixture. Line-voltage lights go on the structure, at the front and side doors, above the deck and as motion-activated security lights at the rear. Low-voltage lights go into the yard, with path markers lining the drive, uplights at the base of trees and step lights on the deck stairs, all drawing from a 12-volt transformer. Every outdoor fixture carries a wet-location rating, since indoor hardware corrodes quickly in river-valley weather, and LED keeps running costs down over the years. When a light still refuses to come on, it deserves a quick look at the bulb, switch, breaker, GFCI reset and timer or photocell before anyone blames the fixture itself.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in California',
@@ -44,7 +44,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is outdoor lighting priced for a house in California?',
-        a: 'By the fixture count and type, whether each goes on the house at line voltage or in the yard at low voltage, how far current must travel and whether trenching or a new circuit is involved. Long runs to the back of a deep lot add to it. A flat rate comes first, and qualifying homeowners can finance.',
+        a: 'By the fixture count and type, whether each goes on the house at line voltage or in the yard at low voltage, how far current must travel and whether trenching or a new circuit is involved. Distance is the factor that grows on a deep lot, since long runs to the back of the yard add to the price. You see a flat rate before any work starts, and qualifying homeowners can finance.',
       },
       {
         q: 'How much time does an outdoor lighting install take in California?',

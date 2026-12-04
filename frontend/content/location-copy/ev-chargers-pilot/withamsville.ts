@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Renters hold just over half the households in Withamsville, by Census figures, and roughly four in ten homes sit in buildings of five units or more, so a landlord often decides. Houses come from two waves, 1940 to 1959 and 1980 to 1999. Panels from the first wave are often packed, and the later ones usually have room or can work with load management. Electric heat is the most common kind. Every job starts with the panel, an honest word when Level 1 will do, and a quote before work.',
+    'Renters hold just over half the households in Withamsville, by Census figures, and roughly four in ten homes sit in buildings of five units or more, so a landlord often decides. Houses come from two waves, 1940 to 1959 and 1980 to 1999, and the wave matters for a charger: panels from the first are often packed, while the later ones usually have room or can work with load management. Electric heat is the most common kind, which is already a big draw on the panel. Every job starts with the panel, an honest word when Level 1 will do, and a quote before work.',
   commonIntro:
     'Along the Ohio Pike side of Union Township, these are the charger requests that reach us from Withamsville.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Withamsville',
-        body: 'Off-peak charging is a strong reason to install at home in Withamsville. A Level 2 unit can be scheduled for the small hours, and many utilities price that power lower, so ask yours what applies. Against a household socket, Level 2 refills in far less time, so each session restores more range and downtime shrinks. The car is ready by morning, and the side trip to a public station disappears. Power at home generally costs less than public charging, too. Getting breaker size, wiring and grounding right prevents overheating. For landlords, a charger helps a unit appeal to tenants and later buyers.',
+        body: 'Off-peak charging is a strong reason to install at home in Withamsville. A Level 2 unit can be scheduled for the small hours, and many utilities price that power lower, so ask yours what applies. Against a household socket, Level 2 refills in far less time, so each session restores more range and downtime shrinks, the car is ready by morning, and the side trip to a public station disappears. Power at home generally costs less than public charging, too, as long as the install is done right, because correct breaker size, wiring and grounding are what prevent overheating. For landlords, a charger also helps a unit appeal to tenants and later buyers.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Withamsville',
@@ -35,7 +35,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Withamsville',
-        body: 'In Withamsville, whether the house went up in 1955 or 1990, the load calculation shows if there’s room. If there is, the charger runs on its own circuit, typically on a 40 to 60 amp breaker depending on the unit. If not, a load controller gets priced against a bigger panel or service. Clermont County Building Inspection covers unincorporated Union Township, so the electrical permit is filed there and we arrange the inspection.',
+        body: 'In Withamsville, whether the house went up in 1955 or 1990, the load calculation shows if there’s room for a charger. If there is, the charger runs on its own circuit, typically on a 40 to 60 amp breaker depending on the unit. If not, the choice is between a load controller and a bigger panel or service, and we price one against the other. Clermont County Building Inspection covers unincorporated Union Township, so the electrical permit is filed there and we arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'Why should a licensed electrician install my EV charger in Withamsville?',
-        a: 'A charger needs a circuit sized to it and to the panel, which takes a proper load calculation, plus a permit and inspection. A licensed electrician does that work and signs off on it. Undersized wire or a bad ground is how chargers and outlets overheat.',
+        a: 'A charger needs a circuit sized to it and to the panel, which takes a proper load calculation, plus a permit and inspection. A licensed electrician does that work and signs off on it, and getting those details right is what keeps the install safe, because undersized wire or a bad ground is how chargers and outlets overheat.',
       },
     ],
   },

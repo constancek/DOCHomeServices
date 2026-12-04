@@ -31,16 +31,16 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Golf Manor',
-        body: 'Our crew handles every rung and every roof edge, so nobody in your family is up on the gutters in the cold. The job starts with a walk around the house to talk about the look. Next comes the design, then your approval of the plan and the price, and then the install. Most homes take a single day. Clips and hangers are fixed to ride out wind and wet snow. Ice puts roofs off limits, and the normal first freeze arrives around October 25, so get on the list early. Our November dates book up.',
+        body: 'Our crew handles every rung and every roof edge, so nobody in your family is up on the gutters in the cold. The job starts with a walk around the house to talk about the look. Next comes the design, then your approval of the plan and the price, and then the install, which takes a single day at most homes. Clips and hangers are fixed to ride out wind and wet snow. Ice puts roofs off limits, and the normal first freeze arrives around October 25, so get on the list early, because our November dates book up.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Golf Manor',
-        body: 'A mid-century house in this village may have one outlet outside, and a full display asks too much of it. We share the draw out over a second circuit where one is handy, keep each outdoor run on a GFCI and seal the plugs against sleet. Should a GFCI pop, press reset once, and leave it off if it pops again. Dead strands get swapped, and the January takedown is booked with the install.',
+        body: 'A mid-century house in this village may have one outlet outside, and a full display asks too much of it. So we share the draw out over a second circuit where one is handy, keep each outdoor run on a GFCI and seal the plugs against sleet. Should a GFCI pop during the season, press reset once, and leave it off if it pops again. Dead strands get swapped, and the January takedown is booked with the install.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Holiday Lighting',
     whyParagraph:
-      'Licensed, insured crews plan the display around your house, clip commercial-grade lights on firmly and divide the load so breakers stay on. You see the flat price before we begin, and January removal is fixed at booking.',
+      'Licensed, insured crews plan the display around your house, clip commercial-grade lights on firmly and divide the load so breakers stay on through the season. You see the flat price before we begin, and January removal is fixed at booking, so the takedown is already settled.',
     sharedFaqs: [
       {
         q: 'How much does holiday lighting cost in Golf Manor?',

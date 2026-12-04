@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Around the golf course in Wetherington, building began from the early 1990s on, and the median one dates to 1998 by Census count, so rust-choked steel isn’t the story. When an owner asks us to replace every supply line, the trigger is gray polybutylene letting go at its crimp rings, or pinholes surfacing in a laundry room, a hall bath and then a kitchen. Close to all of these homes are owner-occupied. We trace each line, and you approve a priced scope on paper before any wall is opened.',
+    'Around the golf course in Wetherington, building began from the early 1990s on, and the median one dates to 1998 by Census count, so rust-choked steel isn’t the story. When an owner asks us to replace every supply line, the trigger is gray polybutylene letting go at its crimp rings, or pinholes surfacing in a laundry room, a hall bath and then a kitchen. Close to all of these homes are owner-occupied, so the decision rests with you: we trace each line, and you approve a priced scope on paper before any wall is opened.',
   commonIntro:
     'For houses this young, the clues that point toward new supply lines are narrow ones:',
   localFaqs: [

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale has more renters than people expect: 40.9% of homes, by Census figures, with plenty of apartments and townhouses. In those, the heater sits in a utility closet and going tankless is the owner’s call. The houses are mostly from the 1960s and 1970s, median 1971, so there’s a basement or garage wall, a gas line that may be too small, and a flue the new unit can’t share. Every job gets a fixed price first.',
+    'Springdale has more renters than people expect: 40.9% of homes, by Census figures, with plenty of apartments and townhouses. In those, the heater sits in a utility closet and going tankless is the owner’s call. The houses are mostly from the 1960s and 1970s, median 1971, so there’s a basement or garage wall, a gas line that may be too small, and a flue the new unit can’t share. We look at all three before quoting, and every job gets a fixed price first.',
   emergencyParagraph:
-    'Leak at the heater or its pipes: cold handle underneath off, then the gas cock or circuit. Gas odor in a townhouse or flat: out the front door, no switches, gas company called from the sidewalk. CO alarm: everybody out, then phone. Young children, older adults and anyone ill need it fixed fast. Same day on most calls, weekends included.',
+    'If the heater or its pipes leak, turn the cold handle underneath off, then the gas cock or circuit. Gas odor in a townhouse or flat means going out the front door, touching no switches and calling the gas company from the sidewalk, and a CO alarm means everybody out before anyone phones. Young children, older adults and anyone ill need the heater fixed fast, and we come the same day on most calls, weekends included.',
   commonIntro:
     'For houses, townhouses and apartment buildings in Springdale, tankless calls usually start like this:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'I rent a townhouse in Springdale. Who fixes the tankless unit?',
-      a: 'The owner or management company, so email or write to them, noting any code on the display. Under Ohio’s ORC 5321.04, an owner must keep the appliances they furnish safe and working, and keep reasonable hot water flowing. They schedule us. We install and fix tankless water heaters, not leases.',
+      a: 'The owner or management company handles it, so email or write to them, noting any code on the display. Under Ohio’s ORC 5321.04, an owner must keep the appliances they furnish safe and working, and keep reasonable hot water flowing, so they are the ones who schedule us. We install and fix tankless water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Springdale',
-        body: 'A tankless heater has no storage. It fires as hot water is drawn and stops when the tap shuts, and it takes up wall space instead of floor. The questions in Springdale: how many showers and machines run together, whether the gas line can be upsized and a separate vent run, or with electric heat, whether the panel has capacity. Townhouse closets often make venting the deciding factor. Financing is available, with an instant credit decision on approval and no prepayment penalties. For a single person with a good tank, the tank is often the smarter keep, and we’ll tell you so.',
+        body: 'A tankless heater has no storage: it fires as hot water is drawn, stops when the tap shuts, and takes up wall space instead of floor. Whether it suits a house in Springdale comes down to how many showers and machines run together, whether the gas line can be upsized and a separate vent run, or, with electric heat, whether the panel has capacity. Townhouse closets often make venting the deciding factor. For a single person with a good tank, the tank is often the smarter keep, and we’ll tell you so. Where tankless does fit, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Springdale, and When You Don’t Need It',
-        body: 'Some no-hot-water calls end at the breaker box. Check that breaker and the gas valve. A gas tankless unit plugs in, so a GFCI trip or an outage turns it off as surely as a gas problem. A clogged inlet filter can be rinsed by hand. A trickle from the tap may not start the unit, and a quick cold flash between two showers is expected. What needs us: an error code that keeps showing, hot and cold swings, lukewarm water, the unit quitting partway, ignition or flame sensor failures, scale in the exchanger, water at the valves. Both repair and replacement get a price.',
+        body: 'Some no-hot-water calls end at the breaker box, so check that breaker and the gas valve first. A gas tankless unit plugs in, which means a GFCI trip or an outage turns it off as surely as a gas problem. A clogged inlet filter can be rinsed by hand. Some behavior is normal: a trickle from the tap may not start the unit, and a quick cold flash between two showers is expected. We should come out for an error code that keeps showing, hot and cold swings, lukewarm water, the unit quitting partway, ignition or flame sensor failures, scale in the exchanger, or water at the valves. Both repair and replacement get a price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Springdale',
@@ -42,11 +42,11 @@ export const springdale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'From townhouse closets to 1970s basements, we know where a tankless unit fits in Springdale and where it doesn’t. Family owned since 1993, licensed and insured, and we make it right, or you don’t pay.',
+      'From townhouse closets to 1970s basements, we know where a tankless unit fits in Springdale and where it doesn’t. We’ve been family owned since 1993, we’re licensed and insured, and we make the work right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does tankless work cost in Springdale?',
-        a: 'You get a fixed figure up front. Fuel type, any pipe enlarging, flue work or breaker space, and the mounting spot drive it, and a townhouse closet prices differently from a basement wall. A repair is quoted on the part. Nothing starts until you approve.',
+        a: 'You get a fixed figure up front. What it comes to depends on fuel type, any pipe enlarging, flue work or breaker space, and the mounting spot, which is why a townhouse closet prices differently from a basement wall. A repair is quoted on the part that failed instead. Either way, nothing starts until you approve the number.',
       },
       {
         q: 'Is tankless a good idea for our home?',
@@ -54,7 +54,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Do tankless water heaters need maintenance?',
-        a: 'Each year the exchanger needs descaling, since crust left by minerals eventually triggers lockouts. Unscrewing and rinsing the little cold-inlet screen between visits is fine for an owner with a wrench. The descale flush and gas checks are the parts to leave with us.',
+        a: 'Yes, once a year the exchanger needs descaling, since the crust minerals leave behind eventually triggers lockouts. Between visits, an owner with a wrench can unscrew and rinse the little cold-inlet screen, but the descale flush and gas checks are the parts to leave with us.',
       },
     ],
   },

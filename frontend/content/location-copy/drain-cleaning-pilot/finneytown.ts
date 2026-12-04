@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'In Finneytown, a typical drain job happens in a postwar house. Census figures give 1959 as the median build date, with more than half the homes put up between 1940 and 1959, and almost every one is a detached house on its own lot. The trees planted with them now shade long sewer laterals, and their roots probe every loose joint. About one in seven households rents. We spell out the flat rate, and the cable waits for your yes.',
+    'In Finneytown, a typical drain job happens in a postwar house. Census figures give 1959 as the median build date, with more than half the homes put up between 1940 and 1959, and almost every one is a detached house on its own lot. The trees planted with those houses have had decades to grow, and they now shade long sewer laterals while their roots probe every loose joint. About one in seven households rents, and owners and tenants hear the same thing from us: we spell out the flat rate first, and the cable waits for your yes.',
   emergencyParagraph:
-    'If sewage starts pushing up into the basement or a shower pan in Finneytown, treat it as a health problem first. Small kids and anyone with poor immune defenses are most at risk. Skip the toilet, washer and dishwasher until we’ve cleared it, since drywall and flooring keep soaking. Most backups clear the same day, weekends included.',
+    'If sewage starts pushing up into the basement or a shower pan in Finneytown, treat it as a health problem first, because small kids and anyone with poor immune defenses are most at risk. Skip the toilet, washer and dishwasher until we’ve cleared it, since anything you send down adds to what the drywall and flooring keep soaking up. Most backups clear the same day, weekends included.',
   commonIntro:
     'Most streets in Finneytown are lined with mid-century houses and the big trees that grew up beside them. That pairing explains most of these warning signs.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Finneytown',
-        body: 'Kitchen lines in Finneytown take the most punishment, from fat, coffee grounds and whatever the disposal minced, and pipes from the fifties have had decades to grow a lining. In the bathroom the villain is hair matted with soap, which hits tubs first. One clogged toilet is a toilet problem. A toilet, tub and floor drain going slow together means the main line under the house is blocked. Scrape the strainer clean and plunge one slow drain if you like. A full cleaning lifts out the whole deposit and keeps the next one at bay.',
+        body: 'Kitchen lines in Finneytown take the most punishment, from fat, coffee grounds and whatever the disposal minced, and pipes from the fifties have had decades to grow a lining. In the bathroom the villain is hair matted with soap, which hits tubs first. Where the clog sits tells you how big it is: one clogged toilet is a toilet problem, but a toilet, tub and floor drain going slow together means the main line under the house is blocked. For a single slow drain, scrape the strainer clean and plunge it if you like. That only moves part of the buildup, though, while a full cleaning lifts out the whole deposit and keeps the next one at bay.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Finneytown',

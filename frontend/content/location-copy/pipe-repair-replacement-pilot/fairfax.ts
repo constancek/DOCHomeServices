@@ -4,7 +4,7 @@ export const fairfax: LocationServiceCopy = {
   localParagraph:
     'Fairfax is a small village with an old housing stock, and that decides most pipe jobs here. The Census puts nearly half its homes at 1939 or earlier and the median at 1942. Water lines from that period were usually threaded steel, which clogs with scale until a joint finally drips, and the drains were heavy iron. Close to nine in ten homes are single houses, so decisions sit with the owner. We name the failing piece and hand you a fixed figure on paper before opening a wall.',
   emergencyParagraph:
-    'If a line bursts, the water won’t quit until the main is closed, and a basement in Fairfax can take plenty before anyone notices. Lingering damp feeds mold, rough on anyone with asthma. A January night around 23°F freezes pipe that runs in an exterior wall. Our plumbers reach most bursts in the village the same day, weekends included.',
+    'If a line bursts, the water won’t quit until the main is closed, and a basement in Fairfax can take plenty before anyone notices. The damp that lingers afterward feeds mold, rough on anyone with asthma. Cold brings its own breaks, since a January night around 23°F freezes pipe that runs in an exterior wall. Our plumbers reach most bursts in the village the same day, weekends included.',
   commonIntro:
     'Houses in Fairfax that are due for pipe work tend to tell you through one of these.',
   localFaqs: [

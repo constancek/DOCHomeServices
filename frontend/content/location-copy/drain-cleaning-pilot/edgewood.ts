@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Drain cleaning in Edgewood is almost always for a detached house. Census figures show nearly every home is one, more than nine in ten are owner-occupied, and the typical house dates from 1976, with about half built in the 1960s and 1970s. Houses of that vintage send their sewer lateral out under front-yard trees that were saplings when the street was graded, and roots find the joints. Kitchen grease and bathroom hair account for most other calls. You agree to a flat price before any cable goes in.',
   emergencyParagraph:
-    'Sewage coming up into a lower-level family room or basement shower is a health hazard, especially to a toddler on the carpet or a relative with a weakened immune system. Drywall and carpet pad wick it up fast. Hold off on flushing and laundry until we’ve opened the line, which we usually manage the same day, weekends included.',
+    'Sewage coming up into a lower-level family room or basement shower is a health hazard, especially to a toddler on the carpet or a relative with a weakened immune system, and drywall and carpet pad wick it up fast, so the damage spreads the longer it sits. Hold off on flushing and laundry until we’ve opened the line, which we usually manage the same day, weekends included.',
   commonIntro:
     'Around the subdivisions of Edgewood, these are the drain problems we see most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Edgewood',
-        body: 'We find out what’s in the pipe first. For a repeat stoppage or the lateral, that means a sewer scope. A cable handles a single blockage in one place. Hydro jetting, pressurized water, scrubs grease and root growth off the pipe walls and suits kitchen branches and sewers. If the video shows a cracked or sunken section, we tell you it needs repair and point to it. Once water runs clear, we test the drains, mention what shouldn’t go down them and offer an optional yearly cleaning.',
+        body: 'We find out what’s in the pipe first, and the tool follows from that. For a repeat stoppage or the lateral, that means a sewer scope, while a cable handles a single blockage in one place. Hydro jetting, which uses pressurized water, scrubs grease and root growth off the pipe walls and suits kitchen branches and sewers. If the video shows a cracked or sunken section, we tell you it needs repair and point to it on screen. Once water runs clear, we test the drains, mention what shouldn’t go down them and offer an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Edgewood',

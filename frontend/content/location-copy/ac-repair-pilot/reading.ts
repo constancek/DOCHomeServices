@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'Most Reading cooling calls land in postwar houses where a gas furnace and an add-on coil share the basement. Census figures say the typical Reading home was built in 1956, and most heat with gas. Detached houses are the norm, yet 41.5% of homes are rented, which is a lot for a suburb, so a landlord often signs off on our work and the tenant lets us in. Our technician finds the fault and you hear the cost first.',
   emergencyParagraph:
-    'When a 1950s Reading house loses its AC, the bedrooms upstairs bake first, and so do the grandparents and newborns sleeping in them. NWS Wilmington figures give the Cincinnati area roughly 21 days of 90-degree heat each year. Our crews fix both heat pumps and conventional central systems, generally on the day you phone, Saturday and Sunday too.',
+    'When a 1950s house in Reading loses its AC, the bedrooms upstairs bake first, and so do the grandparents and newborns sleeping in them. That kind of heat comes around often enough, since NWS Wilmington figures give the Cincinnati area roughly 21 days of 90-degree heat each year. Our crews fix both heat pumps and conventional central systems, generally on the day you phone, Saturday and Sunday too.',
   commonIntro:
     'Gas furnaces in 1950s basements, plus a sizable share of rentals, shape what Reading calls look like:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A few minutes at home can save you a service call. Slide in a new filter and nudge the thermostat to cool a few degrees under room temperature. A flipped AC breaker in the panel is worth checking too. Chilled air coming back means the system was fine. Phone us if that breaker flips a second time or frost appears on the copper pipe outside. Tenants should go to the owner first. Our technician looks over the basement coil and the condenser, then names one flat price for the repair. No work happens until you agree, and afterward we read the supply temperature to prove it.',
+        body: 'A few minutes at home can save you a service call. Slide in a new filter and nudge the thermostat to cool a few degrees under room temperature, and check the panel for a flipped AC breaker too. If chilled air comes back, the system was fine. Phone us if that breaker flips a second time or frost appears on the copper pipe outside, though tenants should go to the owner first. Our technician looks over the basement coil and the condenser, then names one flat price for the repair. No work happens until you agree, and afterward we read the supply temperature to prove it.',
       },
       {
         title: 'Repair or Replace Your AC in Reading?',
-        body: 'A Reading house from 1956 could easily be on its third air conditioner, which is why the condenser’s data plate matters more than the deed. Fix a younger unit when a contactor or blower motor gives out. Once an older compressor quits, or the coil over the furnace starts leaking, money usually goes further on new equipment, and a landlord facing two big bills in two summers should compare both. XPEX runs Reading’s building department under contract and issues the HVAC permit; we file for it. Meanwhile, a tired system shows up as climbing Duke Energy Ohio charges from hours of extra running.',
+        body: 'A house in Reading from 1956 could easily be on its third air conditioner, which is why the condenser’s data plate matters more than the deed. Fix a younger unit when a contactor or blower motor gives out. Once an older compressor quits, or the coil over the furnace starts leaking, money usually goes further on new equipment, and a landlord facing two big bills in two summers should compare both. A tired system also shows itself before it fails, as climbing Duke Energy Ohio charges from hours of extra running. If replacement is the call, XPEX runs Reading’s building department under contract and issues the HVAC permit, and we file for it.',
       },
     ],
     whyTitle: 'Why Reading Homeowners and Landlords Call Us',
     whyParagraph:
-      'Reading owners hear exactly what broke in their system and see a flat figure they can say no to. Every employee clears a background check and drug test, and a repair that doesn’t hold gets made right at no cost.',
+      'Owners in Reading hear exactly what broke in their system and see a flat figure they can say no to. Every employee clears a background check and drug test, and a repair that doesn’t hold gets made right at no cost.',
     sharedFaqs: [
       {
         q: 'What decides the price of a Reading AC repair?',
@@ -50,7 +50,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'What causes warm air from a Reading AC?',
-        a: 'First try a fresh filter and confirm the breaker hasn’t tripped. In gas-heated Reading basements, a coil iced over on top of the furnace can choke airflow; set the thermostat to fan only for two hours and let it thaw. Warm air after that usually means a refrigerant leak or a failing fan component.',
+        a: 'First try a fresh filter and confirm the breaker hasn’t tripped. In gas-heated basements around Reading, a coil iced over on top of the furnace can choke airflow, so set the thermostat to fan only for two hours and let it thaw. Warm air after that usually means a refrigerant leak or a failing fan component, which needs a technician.',
       },
     ],
   },

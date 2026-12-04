@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'In Montgomery, much of the plumbing has now been in the walls for about fifty years. Census figures put the median house at 1976, and about six in ten went up between 1950 and 1979, so sweated copper joints, stiff stop valves and the odd galvanized branch in the oldest houses account for most drips. Nearly every home is a detached house its owners live in. We find the drip, explain the fix and agree a written flat figure before any wall or floor is opened.',
   emergencyParagraph:
-    'If a supply line bursts where a basement is finished, carpet and drywall soak until someone closes the main. The average January low around Cincinnati hovers near 23°F, cold enough to crack copper in an outside wall. Mold can follow, hardest on anyone with asthma. In Montgomery, a burst pipe usually gets a plumber the same day, weekends included.',
+    'If a supply line bursts where a basement is finished, carpet and drywall soak until someone closes the main, and mold can follow, hardest on anyone with asthma. Cold often sets it off, since the average January low around Cincinnati hovers near 23°F, cold enough to crack copper in an outside wall. In Montgomery, a burst pipe usually gets a plumber the same day, weekends included.',
   commonIntro:
     'These are the signs of pipe damage we see most in the mid-century and 1970s houses of Montgomery:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Montgomery',
-        body: 'Time is the main cause in Montgomery. Copper laid in the 1960s and 1970s often holds up, but its soldered joints and the original shutoff valves wear out first, and pinholes can open where water has been eating at the pipe wall for decades. Houses from the 1950s may still have galvanized supply pipe narrowing with rust, and cast-iron drain stacks corrode from the inside. Pipe in an outside wall can freeze. Store-bought drain cleaner wears on older drains too. We find the cause before pricing, because each calls for a different repair.',
+        body: 'Time is the main cause in Montgomery. Copper laid in the 1960s and 1970s often holds up, but its soldered joints and the original shutoff valves wear out first, and pinholes can open where water has been eating at the pipe wall for decades. Houses from the 1950s may still have galvanized supply pipe narrowing with rust, and cast-iron drain stacks corrode from the inside. A few causes have nothing to do with age: pipe in an outside wall can freeze, and store-bought drain cleaner wears on older drains too. We find the cause before pricing, because each calls for a different repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Montgomery',
-        body: 'One weeping joint, a seized stop or a short stretch of copper gets mended, and the healthy pipe around it stays. When pinholes keep breaking out along one branch, swapping that branch beats paying for return trips. Rusted-through galvanized and split iron stacks come out. If a line runs beneath a slab or yard, trenchless work may spare the digging where the route permits. A full repipe comes up only when failures are scattered through the house. You see the figure in writing before we cut, and where code wants a permit, we file it. Every repair is tested.',
+        body: 'One weeping joint, a seized stop or a short stretch of copper gets mended, and the healthy pipe around it stays. The answer shifts as failures spread: when pinholes keep breaking out along one branch, swapping that branch beats paying for return trips, and rusted-through galvanized and split iron stacks come out. If a line runs beneath a slab or yard, trenchless work may spare the digging where the route permits. A full repipe comes up only when failures are scattered through the house. Whatever the scope, you see the figure in writing before we cut, we file the permit where code wants one, and every repair is tested.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Montgomery',

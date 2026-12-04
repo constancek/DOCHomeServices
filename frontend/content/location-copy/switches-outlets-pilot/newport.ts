@@ -4,7 +4,7 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Newport is old housing first, and that shapes every outlet job. Census figures place nearly half the homes at 1939 or earlier and the median at 1947, so bedrooms built around one receptacle now feed a fan of extension cords. A fair number of ungrounded two-slot outlets remain, the kind a three-prong plug won’t fit. More than half the households rent, often in two-family and small apartment buildings. We measure the outlet, its circuit and the panel, tell you if a reset was the whole fix, and quote before work.',
   emergencyParagraph:
-    'In Newport, same-day calls cover a switch too warm to touch, an outlet giving off a burnt odor, a tingle from a cover plate, and a breaker that refuses to stay up. Reach into the panel only with dry hands. Smoke or fire means leaving and dialing 911. Weekend calls are no different, and most are seen that day.',
+    'In Newport, same-day calls cover a switch too warm to touch, an outlet giving off a burnt odor, a tingle from a cover plate, and a breaker that refuses to stay up. Until we arrive, reach into the panel only with dry hands, and if there’s smoke or fire, leave and dial 911. Weekend calls are no different, and most are seen that day.',
   commonIntro:
     'Across Newport, pre-war houses, two-family buildings and apartments bring us these four calls most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Newport',
-        body: 'The outlets with little test and reset buttons are GFCIs, and their whole job is bookkeeping. All the current sent to a hair dryer or a toaster ought to come home. A shortfall means it is leaking, and a person can be the leak, so the device kills power almost instantly. Moisture doesn’t trigger it; moisture is only the usual way a leak starts. Code expects GFCIs beside kitchen and bath sinks, in basements and garages, and outdoors. In Newport, plenty of houses older than 1940 have none in the kitchen or cellar. A USB receptacle beside the couch frees up a plug for something else.',
+        body: 'The outlets with little test and reset buttons are GFCIs, and their whole job is bookkeeping. All the current sent to a hair dryer or a toaster ought to come home. A shortfall means it is leaking, and a person can be the leak, so the device kills power almost instantly. Moisture doesn’t trigger it; moisture is only the usual way a leak starts. Code expects GFCIs beside kitchen and bath sinks, in basements and garages, and outdoors. Yet in Newport, plenty of houses older than 1940 have none in the kitchen or cellar. While we’re changing devices, a USB receptacle beside the couch frees up a plug for something else.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Newport',
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Newport',
-        body: 'In Newport, more outlets in an older house means testing the panel and the old runs first. If the panel can’t carry more circuits or the wiring isn’t safe to extend, the quote says so, with Home Rewiring for the runs and Electrical Panel Replacement for the box priced beside the outlets. You choose. The work follows code, and the City of Newport Building Department receives our electrical permit application where one is needed.',
+        body: 'In Newport, more outlets in an older house means testing the panel and the old runs first. If the panel can’t carry more circuits or the wiring isn’t safe to extend, the quote says so, with Home Rewiring for the runs and Electrical Panel Replacement for the box priced beside the outlets, and you choose which parts go ahead. All of the work follows code, and the City of Newport Building Department receives our electrical permit application where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Switches and Outlets',

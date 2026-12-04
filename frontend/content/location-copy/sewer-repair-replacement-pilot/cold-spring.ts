@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'In Cold Spring, most sewer calls involve young pipe that settled badly. Census figures put the median home at 1999, with nearly half built in 2000 or later, so newer PVC, which won’t rust and shrugs off most roots, is what we usually find. Its weak points are a dip where trench backfill sank and a coupling that was never seated fully. Roughly a quarter are attached houses, and close to nine in ten are owner-occupied. A camera locates the low spot before you approve a written figure.',
+    'In Cold Spring, most sewer calls involve young pipe that settled badly. Census figures put the median home at 1999, with nearly half built in 2000 or later, so newer PVC, which won’t rust and shrugs off most roots, is what we usually find. Its weak points are a dip where trench backfill sank and a coupling that was never seated fully. Roughly a quarter are attached houses, and close to nine in ten are owner-occupied, so the call usually comes from the person who owns the line. A camera locates the low spot before you approve a written figure.',
   emergencyParagraph:
-    'A failed main can push sewage onto the lower floor of even a recent house in Cold Spring. Keep little ones and anyone with a compromised immune system out, and turn off the taps until the line runs again. Our plumbers usually reach a sewer call here on the day it comes in, Saturdays and Sundays as well.',
+    'A failed main can push sewage onto the lower floor of even a recent house in Cold Spring. Keep little ones and anyone with a compromised immune system away from it, and turn off the taps so no more water goes down the line until it runs again. Our plumbers usually reach a sewer call here on the day it comes in, Saturdays and Sundays as well.',
   commonIntro:
     'Cold Spring sees sewer trouble arrive in a few predictable ways, mostly in newer detached and attached homes.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const coldSpring: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tells me the main sewer line is backing up in Cold Spring?',
-        a: 'Several fixtures misbehaving together. If the shower glugs as a toilet flushes, or dirty water appears at a basement floor drain, the obstruction sits in the lateral. A single sluggish sink while every other drain runs freely is a separate, local clog.',
+        a: 'Several fixtures misbehaving together is the sign. If the shower glugs as a toilet flushes, or dirty water appears at a basement floor drain, the obstruction sits in the lateral that all those fixtures share. A single sluggish sink while every other drain runs freely is a separate, local clog.',
       },
       {
         q: 'How do you price sewer repairs in Cold Spring?',

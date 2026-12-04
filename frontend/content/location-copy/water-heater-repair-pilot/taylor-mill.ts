@@ -4,17 +4,17 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Taylor Mill homes fall into two eras, and the water heater call changes with each. Census figures show 31.4% were built from 1940 to 1959, where the tank sits in a basement corner on old venting and valves, and 39.4% from 1980 to 1999, where it’s more often one failed part on a replacement tank. Owners occupy 84.2% of homes here, and both gas and electric heaters turn up. We test the heater and quote a flat price before any work.',
   emergencyParagraph:
-    'For a Taylor Mill tank that’s leaking, close the cold supply valve above the heater, then the gas control or breaker. Smell gas: leave, skip switches and pilot, and call the gas company from outside. A carbon monoxide alarm sends everyone out first. Babies and anyone ill shouldn’t wait. Same day on most calls, weekends too.',
+    'If the tank is leaking in a Taylor Mill house, close the cold supply valve above the heater, then the gas control or breaker. If you smell gas, leave without touching switches or the pilot, and call the gas company from outside. A carbon monoxide alarm sends everyone out first. Babies and anyone ill shouldn’t wait on hot water, so we come the same day on most calls, weekends too.',
   commonIntro:
     'Taylor Mill water heater calls run from 1940s and 1950s basements to subdivision houses from the 1980s and 1990s. The common ones:',
   localFaqs: [
     {
       q: 'There’s rust on the vent pipe over my Taylor Mill water heater. Should I worry?',
-      a: 'Worth a look. That pipe carries a gas heater’s exhaust out of the house, and in a 1950s Taylor Mill basement a rusted or loose section can let it spill back. Never silence a carbon monoxide alarm and stay inside. We check venting on every gas heater we repair, priced first.',
+      a: 'It’s worth a look. That pipe carries a gas heater’s exhaust out of the house, and in a 1950s basement in Taylor Mill a rusted or loose section can let it spill back indoors. If a carbon monoxide alarm sounds, never silence it and stay inside; get everyone out. We check venting on every gas heater we repair, priced first.',
     },
     {
       q: 'Who inspects a water heater replacement in Taylor Mill?',
-      a: 'A state plumbing inspector. PDS in Covington handles building and HVAC permits for Taylor Mill, but Kentucky keeps plumbing inspections with the state, and water heaters count as plumbing. We pull the permit where needed. Swapping an element or thermocouple is a repair done that visit.',
+      a: 'A state plumbing inspector does. PDS in Covington handles building and HVAC permits for Taylor Mill, but Kentucky keeps plumbing inspections with the state, and water heaters count as plumbing, so we pull the permit where one is needed for a replacement. Swapping an element or thermocouple is a repair rather than a replacement, and it gets done that visit.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Is my Taylor Mill water heater worth fixing?',
-        a: 'Usually, when the tank is dry and one part gave out. The label tells you the install date. A tank seeping from its body has to be replaced. We price both ways so you can weigh them side by side.',
+        a: 'Usually, when the tank is dry and one part gave out. Check the label for the install date, which helps you weigh the repair against the heater’s age. A tank seeping from its body is the exception and has to be replaced. Otherwise, we price both ways so you can weigh them side by side.',
       },
       {
         q: 'Why is my Taylor Mill hot water running short, or gone?',

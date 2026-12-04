@@ -27,7 +27,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Fort Wright',
-        body: 'Sloped lots here need short path lamps and small step fixtures first, on stakes long enough to bite firm soil. A wide flood along a bending driveway helps when you back out, ground spots suit the grown trees, and flush well lamps sit inside beds where a mower deck never reaches. Every lamp is LED, so the bottom of a long downhill run glows like the top. A photocell or timer handles dusk, with an app, motion, zones and dimming available. If something quits, check the transformer timer, the GFCI outlet and the breaker, and look for a lamp knocked flat.',
+        body: 'Sloped lots here need short path lamps and small step fixtures first, on stakes long enough to bite firm soil. The rest of the yard follows: a wide flood along a bending driveway helps when you back out, ground spots suit the grown trees, and flush well lamps sit inside beds where a mower deck never reaches. Every lamp is LED, so the bottom of a long downhill run glows like the top. A photocell or timer handles dusk, with an app, motion, zones and dimming available. If something quits, check the transformer timer, the GFCI outlet and the breaker, and look for a lamp knocked flat.',
       },
       {
         title: 'Landscape Lighting Design in Fort Wright',
@@ -35,7 +35,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Fort Wright',
-        body: 'You see the flat price before any trench. Most setups hang off a 12-volt transformer on a GFCI outlet, mounted above the snow with spare room for later lamps. Lamps on household current are licensed work and, like a new circuit, generally need a permit, which we arrange where required. On a grade, sealed joints and burial-rated cable matter more, because water gathers at the lowest connection.',
+        body: 'Most setups hang off a 12-volt transformer on a GFCI outlet, mounted above the snow with spare room for lamps you add later. Lamps on household current are a different matter, because that is licensed work and, like a new circuit, generally needs a permit, which we arrange where required. On a grade, sealed joints and burial-rated cable matter more, because water gathers at the lowest connection. Whichever system suits the yard, you see the flat price before anyone digs a trench.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Landscape Lighting',

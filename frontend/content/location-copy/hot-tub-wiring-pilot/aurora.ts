@@ -27,7 +27,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Aurora',
-        body: 'In Aurora, the panel is what decides how much wiring a hot tub needs. The oldest houses in town often have no free slot at all, while those from the 1950s on vary widely. We open the panel, total the existing load, add the spa and pick the breaker from the maker’s spec sheet. A panel that can’t carry it is quoted alongside the tub circuit, with Electrical Panel Replacement covering that work. In a two-family or small apartment building, we first confirm which panel feeds the yard. You see every option, priced, before work starts.',
+        body: 'In Aurora, the panel is what decides how much wiring a hot tub needs. The oldest houses in town often have no free slot at all, while those from the 1950s on vary widely, so we never judge it by the age of the house. We open the panel, total the existing load, add the spa and pick the breaker from the maker’s spec sheet. If the panel can’t carry it, that work is quoted alongside the tub circuit under Electrical Panel Replacement, so you see the whole job at once. In a two-family or small apartment building, there is one step before any of that math: we confirm which panel feeds the yard. Either way, you see every option, priced, before work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Aurora',

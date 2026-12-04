@@ -33,11 +33,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in West Chester',
-        body: 'In West Chester, ownership divides at the meter. The utility has the overhead line and the meter, whereas the box housing the meter belongs to the homeowner, which surprises nearly everyone, along with the mast, weatherhead, service cable and panel. Any red tag on that gear bans energising. Someone hung it over a definite hazard, say a dangerous panel or absent ground, and cleaning the visible mess leaves it in place. Only a licensed electrician’s correction of the cause, then an inspector’s approval, takes it off. Keep the tag or hanger. Ohio counts tampering with a pulled or locked meter as a criminal offence, so please don’t.',
+        body: 'In West Chester, ownership divides at the meter. The utility has the overhead line and the meter itself, whereas the box housing the meter belongs to the homeowner, which surprises nearly everyone, along with the mast, weatherhead, service cable and panel. That split matters when a red tag goes on any of that gear, because the tag bans energizing it. Someone hung it over a definite hazard, say a dangerous panel or absent ground, and cleaning up the visible mess leaves it in place. Only a licensed electrician’s correction of the cause, then an inspector’s approval, takes it off, so keep the tag or hanger until then. Ohio counts tampering with a pulled or locked meter as a criminal offense, so please don’t.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in West Chester',
-        body: 'Any house in West Chester that sat empty during a long sale is checked carefully before we energise it. Often a short inspection settles it, though now and then it turns into a new panel, which we confirm after looking. Where a house still runs original 1980s equipment, refitting the same service means paying labour, permit and inspection a second time before long, so we quote refit and upgrade together.',
+        body: 'Any house in West Chester that sat empty during a long sale gets a careful check before we energize it, because nobody has been watching the equipment in the meantime. Often a short inspection settles it, though now and then what we find calls for a new panel, and we confirm that only after looking. Where a house still runs original 1980s equipment, refitting the same service would mean paying labor, permit and inspection a second time before long, so we quote the refit and the upgrade together and you can compare them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Disconnection Repair',

@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Hartwell',
-        body: 'We go top to bottom in Hartwell, in the same order every time. The filter is pulled, and a gray one replaced. The blower motor gets a listen and the wheel a cleaning. Thermostat, wiring and terminal connections are tested. Each safety, flame sensor, pressure switch and limit, has to prove it works. Ignition gets watched, then the flame judged. A light goes onto the heat exchanger to look for cracks. The vent gets followed to the chimney, often original masonry in a 1940s house. A full heat cycle, panels on, ends it. Repairs are priced; none happen until you agree.',
+        body: 'We go top to bottom in Hartwell, in the same order every time. The filter is pulled first, and a gray one replaced, then the blower motor gets a listen and the wheel a cleaning. Next we test the thermostat, wiring and terminal connections, and each safety, the flame sensor, pressure switch and limit, has to prove it works. We watch ignition, judge the flame and put a light onto the heat exchanger to look for cracks. The vent gets followed to the chimney, which in a 1940s house is often original masonry. A full heat cycle with the panels on ends the visit. Any repairs are priced, and none happen until you agree.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Hartwell',
-        body: 'Gas heats the majority of homes in Hartwell, and a small number run propane. Either way, we check burners, igniter and flame sensor, the fuel connection, heat exchanger and venting. Electric heat, about three homes in ten, also takes in heat pumps and baseboard. Electric furnaces get their elements and sequencers metered, wiring checked for loose or browned connections, and air across the elements measured.',
+        body: 'Gas heats the majority of homes in Hartwell, and a small number run propane, so on a fuel-burning furnace we check burners, igniter and flame sensor, the fuel connection, heat exchanger and venting. Electric heat covers about three homes in ten, and that group also takes in heat pumps and baseboard. On an electric furnace we meter the elements and sequencers, check the wiring for loose or browned connections and measure the air moving across the elements.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Hartwell Book Furnace Maintenance With Us',

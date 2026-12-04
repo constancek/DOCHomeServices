@@ -27,15 +27,15 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Dillonvale',
-        body: 'In a compact postwar garage, an LED shop or ceiling-mount fixture takes over from the old socket, and a second one reaches the tools and shelves. LEDs give more light for the electricity than the bulbs these houses started with, stay cool and outlast them by a wide margin. NOAA 1991 to 2020 normals put the January low at CVG near 23°F, and nobody heats these bays, so each fixture we choose starts in that kind of cold. We use 4000K for a clean look. We review the garage’s use and wiring, then place, mount and test everything to code.',
+        body: 'In a compact postwar garage, an LED shop or ceiling-mount fixture takes over from the old socket, and a second one reaches the tools and shelves. LEDs give more light for the electricity than the bulbs these houses started with, stay cool and outlast them by a wide margin. NOAA 1991 to 2020 normals put the January low at CVG near 23°F, and nobody heats these bays, so each fixture we choose starts in that kind of cold. For the color of the light we use 4000K, which gives the bay a clean look. Before any of it goes up, we review the garage’s use and wiring, then place, mount and test everything to code.',
       },
       {
         title: 'Garage Lighting Layouts in Dillonvale',
-        body: 'In a one-car bay, the original socket tends to sit over the hood, which leaves the storage walls in the dark and your silhouette on the bench. Spreading fixtures along the ceiling beats one hotter bulb. These small garages hold the car, the mower and a workbench in very little room, and light along the walls cuts down on tripping over a hose or a bike pedal. The door into the kitchen and its single step get lit too. Most installs take a few hours.',
+        body: 'In a one-car bay the original socket usually hangs over the hood, which leaves the storage walls dark and throws your own shadow across the bench. Spreading several fixtures along the ceiling fixes that far better than one hotter bulb could. These small garages squeeze the car, the mower and a workbench into very little room, so light that reaches the walls cuts down on tripping over a hose or a bike pedal on the way past. We light the door into the kitchen and its single step as well, since that step is easy to miss in a dim garage. Most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Dillonvale',
-        body: 'Above the overhead door, a weatherproof fixture lights the drive, and a motion sensor by the side path switches on as you get home. Many of these garages share one old circuit with the house, so if a compressor or saw trips it, we add a dedicated circuit and quote it first. In Sycamore Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where required.',
+        body: 'Above the overhead door, a weatherproof fixture lights the drive, and a motion sensor by the side path switches on as you get home. Many of these garages share one old circuit with the house, so if a compressor or saw trips it, we add a dedicated circuit and quote it first. Circuit work like that can need a permit, and in Sycamore Township, Inspection Bureau, Inc. (IBI) handles electrical permits, so we file one where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Which lights hold up in a small garage with no heat?',
-        a: 'Cold-rated LED shop or ceiling-mount fixtures. They start without a struggle in winter, spread light down the walls and tolerate dust. Wipe the lens now and then, and an integrated unit gets replaced whole when it fails.',
+        a: 'Cold-rated LED shop or ceiling-mount fixtures hold up best. They start without a struggle on winter mornings in an unheated space, spread light down the walls where you need it and tolerate the dust a garage collects. Wiping the lens now and then keeps them bright, and when an integrated unit fails it gets replaced whole.',
       },
     ],
   },

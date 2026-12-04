@@ -8,7 +8,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I live at the Villages of Roll Hill. Can I hire you to check my apartment?',
-      a: 'Management owns the wiring and decides who works on it, so report the problem to the leasing office in writing and keep a copy. If an outlet is hot or sparking, say so plainly. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep supplied electrical fixtures in good and safe working order.',
+      a: 'Management owns the wiring and decides who works on it, so report the problem to the leasing office in writing and keep a copy. If an outlet is hot or sparking, say so plainly. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep supplied electrical fixtures in good and safe working order, and a written report puts that duty squarely in front of them.',
     },
     {
       q: 'We manage units at the Villages of Roll Hill. Can you inspect several in one visit?',
@@ -40,7 +40,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Villages of Roll Hill Managers Call Us',
     whyParagraph:
-      'Managing hundreds of family apartments means needing findings by unit, priced clearly and fixed without fuss. Our electricians are licensed and insured, pass background checks and drug tests, and work at flat rates with no overtime fees.',
+      'Managing hundreds of family apartments means you need findings sorted by unit, priced clearly and fixed without fuss. Our electricians work to that standard: they are licensed and insured, pass background checks and drug tests, and charge flat rates with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced at the Villages of Roll Hill?',

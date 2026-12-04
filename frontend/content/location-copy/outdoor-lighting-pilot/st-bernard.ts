@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Outdoor lighting in St. Bernard often means two front doors on one porch, because so many homes in this village beside Ivorydale are doubles. Census figures put the median build at 1955, so a stoop or porch lamp usually hangs on older wiring, a slim strip of side yard leads round back, and the rear door goes unlit. Roughly a third of homes are rented, leaving any new fixture to the owner. We go over the property, test the feed and hand you a firm figure before any drilling.',
+    'Outdoor lighting in St. Bernard often means two front doors on one porch, because so many homes in this village beside Ivorydale are doubles. Census figures put the median build at 1955, so a stoop or porch lamp usually hangs on older wiring, a slim strip of side yard leads round back, and the rear door goes unlit. Roughly a third of homes are rented, and on those the owner decides on any new fixture. Owner or occupant, we go over the property, test the feed and hand you a firm figure before any drilling.',
   commonIntro:
     'Doubles, postwar singles and compact yards around Ross, Tower and Washington avenues keep producing the same lighting gaps in St. Bernard.',
   localFaqs: [
@@ -48,7 +48,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'How long does outdoor lighting installation take in St. Bernard?',
-        a: 'Most projects are done within one day. Swapping both porch lamps on a double and adding a side-strip light normally fits easily. An added circuit or a longer trenched run takes extra time, and we let you know before the start date.',
+        a: 'Most projects are done within one day. Swapping both porch lamps on a double and adding a light along the side strip normally fits easily into that. An added circuit or a longer trenched run takes extra time, and if your job needs one, we let you know before the start date.',
       },
       {
         q: 'Is low-voltage lighting safe for a small yard in St. Bernard?',

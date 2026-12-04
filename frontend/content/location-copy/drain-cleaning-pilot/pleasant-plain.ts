@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a tiny village in Harlan Township, and nearly every house in it is old and freestanding. Census figures show about three in four homes built in 1939 or earlier. A house that age usually drains through iron, keeps a floor drain in the basement and sends its waste out an old line under the yard, which roots like to find. About a third are rented. We work out what’s clogged and why, then you okay a fixed price before any cable goes in.',
+    'Pleasant Plain is a tiny village in Harlan Township, and nearly every house in it is old and freestanding. Census figures show about three in four homes built in 1939 or earlier. A house that age usually drains through iron, keeps a floor drain in the basement and sends its waste out an old line under the yard, which roots like to find. About a third are rented. Owner or tenant, we start by working out what’s clogged and why, then you okay a fixed price before any cable goes in.',
   emergencyParagraph:
     'Sewage or gray water coming up a floor drain or the tub can make a baby or a young child sick, and anyone with a weakened immune system too. The longer it stands, the deeper it creeps into drywall and floors, so give the toilet, washer and dishwasher a rest. We clear most backups the same day, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do old houses in Pleasant Plain have cast-iron drains?',
-      a: 'In a house built before the war, the main stack and the line leaving the house are often iron, though some fixtures have been re-piped since. Old iron roughens inside and grabs grease and hair. A quick camera look shows what you have and how it has held up.',
+      a: 'Often, yes. In a house built before the war, the main stack and the line leaving the house are often iron, though some fixtures have been re-piped since. Old iron roughens inside, and that rough surface grabs grease and hair. A quick camera look shows what you have and how it has held up.',
     },
     {
       q: 'I rent a house in Pleasant Plain. Who books drain cleaning?',
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Pleasant Plain',
-        body: 'In village houses this age, kitchen grease, potato peels and disposal grit build up on the walls of the kitchen line, while hair and soap film slowly choke the tub. A toilet backs up sooner once the pipe beyond it has narrowed. Keep an eye on the main, the one pipe that carries everything out, because two or three fixtures slowing together means the blockage is down there, past any single drain. With a slow shower, lift the hair out of the strainer and try a plunger. Proper cleaning removes the whole clog, not a pinhole through it, so water runs freely and the smell goes.',
+        body: 'In village houses this age, kitchen grease, potato peels and disposal grit build up on the walls of the kitchen line, while hair and soap film slowly choke the tub, and a toilet backs up sooner once the pipe beyond it has narrowed. For a single slow shower, lift the hair out of the strainer and try a plunger. Watch the main, though, the one pipe that carries everything out, because two or three fixtures slowing together means the blockage is down there, past any single drain. Proper cleaning removes the whole clog, not a pinhole through it, so water runs freely and the smell goes.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Pleasant Plain',

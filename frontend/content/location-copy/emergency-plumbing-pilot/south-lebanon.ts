@@ -4,7 +4,7 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'Two very different emergencies come out of South Lebanon. Out in the subdivisions, where about two in three homes went up after 2000, Census figures say, the first big failure is often the builder’s original water heater. Down near the Little Miami, the National Weather Service lists basement flooding along South Main, South High and King Avenue when the river crests, and a basement full of river water brings its own plumbing trouble. Either way, we stop the water, then you approve a flat price.',
   emergencyParagraph:
-    'River water rising in a basement where kids play, or a line splitting over a finished room, turns costlier by the hour. NOAA normals give the area about 100 freezing nights a year, plenty to crack a hose bib line. Most calls in South Lebanon get a plumber that same day, Saturdays and Sundays too.',
+    'River water rising in a basement where kids play, or a line splitting over a finished room, turns costlier by the hour. Cold brings the other common call, since NOAA normals give the area about 100 freezing nights a year, plenty to crack a hose bib line. Most calls in South Lebanon get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'Riverfront streets and young subdivisions each have their weak spots, and these four account for most emergency calls from South Lebanon.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in South Lebanon',
-        body: 'In South Lebanon, the emergency to plan for is water coming in from below. When the Little Miami runs high, river water and sewage can push up through the lowest drain in a riverfront house, and that needs a plumber before it spreads. In the newer neighbourhoods, the calls lean toward a builder’s water heater giving out, a toilet running over, or every drain gurgling at once because the main line has blocked. We repair the heater or replace it, installing a new one the same day when we can, and we make the house safe and usable before the permanent fix.',
+        body: 'In South Lebanon, the emergency to plan for is water coming in from below. When the Little Miami runs high, river water and sewage can push up through the lowest drain in a riverfront house, and that needs a plumber before it spreads. In the newer neighborhoods, the calls lean toward a builder’s water heater giving out, a toilet running over, or every drain gurgling at once because the main line has blocked. We repair the heater or replace it, installing a new one the same day when we can, and we make the house safe and usable before the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in South Lebanon',
@@ -50,7 +50,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'What should I do before the plumber gets to my house?',
-        a: 'Close the main, open a low faucet to drain what is left in the pipes, and move valuables up and away from the water. Keep everyone out of standing water near outlets. Most homes in South Lebanon see a plumber the same day, weekends too.',
+        a: 'Close the main, open a low faucet to drain what is left in the pipes, and move valuables up and away from the water. Keep everyone out of standing water near outlets, because water and live wiring together are a bigger danger than the leak itself. Those steps hold the damage down until help arrives, and most homes in South Lebanon see a plumber the same day, weekends too.',
       },
       {
         q: 'Will a Sunday plumbing emergency cost more in South Lebanon?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'In Groesbeck, mid-century houses, apartment complexes, newer builds and a few hundred mobile homes share one Colerain Township community, so no single pipe story fits. Census figures place the median home in 1970, and about a third of households rent. The older houses may still carry galvanized, while the next wave often ran copper that now fails at joints and valves. In apartments, one leaking unit soaks the next. Before work starts, the owner sees the problem and approves a written figure.',
+    'In Groesbeck, mid-century houses, apartment complexes, newer builds and a few hundred mobile homes share one Colerain Township community, so no single pipe story fits. Census figures place the median home in 1970, and about a third of households rent. The older houses may still carry galvanized, while the next wave often ran copper that now fails at joints and valves, and in apartments one leaking unit soaks the next. Whatever the building, the owner sees the problem and approves a written figure before work starts.',
   emergencyParagraph:
     'Water from a ruptured line keeps coming until the main is off, and in a stacked apartment building it can reach several units first. Wet drywall that lingers grows mold, which hits people with asthma hardest. We aim to get a plumber to you in Groesbeck on the day you call, Saturday and Sunday as well.',
   commonIntro:

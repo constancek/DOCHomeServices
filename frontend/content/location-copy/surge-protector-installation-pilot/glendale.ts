@@ -8,7 +8,7 @@ export const glendale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a surge protector need historic review in Glendale?',
-      a: 'The device mounts at the panel indoors, and the village’s certificate of appropriateness covers exterior changes. If anything on the outside of the house would change for the job, we check with the village first. Most surge work happens entirely inside the house.',
+      a: 'Usually not, because the device mounts at the panel indoors, and the village’s certificate of appropriateness covers exterior changes. Most surge work happens entirely inside the house. If anything on the outside would change for the job, we check with the village first.',
     },
     {
       q: 'Our old house in Glendale has a new kitchen, so is surge protection worth it?',
@@ -27,20 +27,20 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Glendale',
-        body: 'The newest things in a house in Glendale are usually the ones most at risk. The furnace, the central air and a redone kitchen are packed with circuit boards, and the surges that hurt them are rarely lightning. Mostly they’re small, constant bumps from the grid and from big motors switching on and off. A unit at the breaker box steers that excess into the ground before it fans out to the circuits. The heating and cooling stays protected, the appliances run longer, and a spike is less likely to start a fire in old wiring.',
+        body: 'The newest things in a house in Glendale are usually the ones most at risk. The furnace, the central air and a redone kitchen are packed with circuit boards, and the surges that hurt them are rarely lightning. Mostly they’re small, constant bumps from the grid and from big motors switching on and off. A unit at the breaker box steers that excess into the ground before it fans out to the circuits. With the surges stopped at the panel, the heating and cooling stays protected, the appliances run longer, and a spike is less likely to start a fire in old wiring.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Glendale',
-        body: 'In Glendale, a renter, or anyone guarding just a TV and a computer, may be well served by a decent power strip for each, and we’ll tell you so. The panel device is for houses with central air, a furnace, electronic kitchen appliances and a fair amount of connected equipment, with the strips kept behind the delicate pieces as a backstop. In a house this old, flicker or a breaker that drops often is as likely to be the wiring or the box as surges, so we test that first. A strip that once took a heavy jolt may now be just a plug extender.',
+        body: 'In Glendale, a renter, or anyone guarding just a TV and a computer, may be well served by a decent power strip for each, and we’ll tell you so, though a strip that once took a heavy jolt may now be just a plug extender. The panel device is for houses with central air, a furnace, electronic kitchen appliances and a fair amount of connected equipment, with the strips kept behind the delicate pieces as a backstop. In a house this old, flicker or a breaker that drops often is as likely to be the wiring or the box as surges, so we test that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Glendale',
-        body: 'A surge unit needs an empty slot in the box and a spot near where the service lands. If the panel is crowded or failing, Electrical Panel Replacement may come first, and the decision stays with you. Everything goes in to code and the maker’s instructions. We take out any permit the job needs and book the inspection. If anything outside the house would change, we check with the village first.',
+        body: 'A surge unit needs an empty slot in the box and a spot near where the service lands, so the panel itself decides how the job goes. If it’s crowded or failing, Electrical Panel Replacement may come first, and that decision stays with you. Whichever route you pick, everything goes in to code and the maker’s instructions, and we take out any permit the job needs and book the inspection. If anything outside the house would change, we check with the village first.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Surge Protection',
     whyParagraph:
-      'A licensed electrician looks in your breaker box before suggesting anything, then tells you plainly what a panel unit stops and what it won’t. It’s installed to code for a flat price you’ve already agreed to.',
+      'A licensed electrician looks in your breaker box before suggesting anything, then tells you plainly what a panel unit stops and what it won’t, so you know what you are paying for. It’s installed to code for a flat price you’ve already agreed to.',
     sharedFaqs: [
       {
         q: 'What decides the price of surge protection for a house in Glendale?',
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Could I save money by fitting a surge unit at the panel myself?',
-        a: 'It isn’t worth the risk. The unit connects inside the box, where the incoming lines stay hot even with the main breaker off. A licensed electrician installs it to code and the maker’s instructions, then tests that it’s secure and working. A bad connection can look fine and protect nothing.',
+        a: 'It isn’t worth the risk. The unit connects inside the box, where the incoming lines stay hot even with the main breaker off, and a bad connection there can look fine while protecting nothing. A licensed electrician installs it to code and the maker’s instructions, then tests that it’s secure and actually working.',
       },
     ],
   },

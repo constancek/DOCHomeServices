@@ -31,11 +31,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Families around Winton and Galbraith get real value from equipment when someone has hay fever or an inhaler, when the basement smells like an old cellar, when furnace heat leaves lips split by February, or when a shedding dog is part of the family. They get little when the filter is just overdue; replace it and wait a week. A purifier on a nightstand often fixes one close bedroom. Where mold comes from a leak still running, the leak gets repaired before anything else. A gas smell or carbon monoxide alarm is a 911 or gas company call. Keep registers free of rugs and furniture.',
+        body: 'Families around Winton and Galbraith get real value from air quality equipment when someone in the house has hay fever or uses an inhaler, when the basement smells like an old cellar, when furnace heat leaves lips split by February, or when a shedding dog is part of the family. They get little from it when the filter is simply overdue, so replace that first and give it a week before deciding. For one close bedroom, a purifier on the nightstand often does the job. Where mold comes from a leak that’s still running, the leak gets repaired before anything else, since no filter keeps up with fresh water. Keeping registers free of rugs and furniture helps any system move air. A gas smell or a carbon monoxide alarm is a different matter entirely: that is a 911 or gas company call.',
       },
       {
         title: 'Humidity and Filtration for Homes in Finneytown',
-        body: 'Summer here is sticky, and furnace heat strips the moisture out of the air from November on, so postwar houses go from clammy to dry within a few weeks. A dehumidifier tied to the HVAC system handles July and the basement. A humidifier on the gas furnace runs whenever the heat does. A whole-home purifier or media filter takes pet dander and stale odors out of each room the ducts serve.',
+        body: 'Summer here is sticky, and furnace heat strips the moisture out of the air from November on, so postwar houses go from clammy to dry within a few weeks. Each half of that swing gets its own equipment: a dehumidifier tied to the HVAC system handles July and the basement, and a humidifier on the gas furnace runs whenever the heat does. Alongside both, a whole-home purifier or media filter takes pet dander and stale odors out of each room the ducts serve.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'What signs point to poor indoor air at home?',
-        a: 'Allergies or asthma that get worse indoors, air that smells stale or musty, dust that comes back fast, fog or drips on the inside of windows, and air that dries out your skin through the winter. Any one of these is worth a test.',
+        a: 'The usual signs are allergies or asthma that get worse indoors, air that smells stale or musty, dust that comes back fast, fog or drips on the inside of windows, and air that dries out your skin through the winter. Any one of these is worth a test.',
       },
       {
         q: 'How often should the furnace filter be replaced?',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'College Hill splits between old and mid-century. Census figures put 35.4% of homes here at 1939 or earlier and 36.4% at 1940 to 1969, so one week’s tune-ups might take us to an early flue and a reluctant drain valve in a prewar basement, then to an easy flush in a 1950s utility room. Small apartment buildings along Hamilton Avenue stand their tanks in closets, in pans, and the owners book. Price comes before work, and a tank not worth servicing is called that.',
+    'College Hill splits between old and mid-century. Census figures put 35.4% of homes here at 1939 or earlier and 36.4% at 1940 to 1969, so one week’s tune-ups might take us to an early flue and a reluctant drain valve in a prewar basement, then to an easy flush in a 1950s utility room. Small apartment buildings along Hamilton Avenue are different again: their tanks stand in closets, in pans, and the owners book the visits. Wherever the tank is, you get the price before work starts, and a tank not worth servicing is called that.',
   commonIntro:
     'People in College Hill usually book a first service after spotting one of these:',
   localFaqs: [
     {
       q: 'Is a yearly service worth it for a 1950s house in College Hill?',
-      a: 'Usually. Heaters in houses of that age tend to sit in a utility room or an open basement, so we get to them easily and the visit moves fast. Draining, the anode and the relief valve are where early trouble shows. A tank rusting at its base, or brown hot water, and we’ll tell you to skip the flush.',
+      a: 'Usually. Heaters in houses of that age tend to sit in a utility room or an open basement, so we get to them easily and the visit moves fast. Draining the tank and checking the anode and the relief valve are where early trouble shows. If the tank is already rusting at its base or the hot water runs brown, though, we’ll tell you to skip the flush, since it won’t help a tank in that state.',
     },
     {
       q: 'Renting in College Hill, can I set up the water heater maintenance?',
@@ -31,16 +31,16 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking in College Hill: a tank that heats fine but has never had a flush, a house just bought along Hamilton Avenue whose heater came without paperwork, or a burner that has started crackling. Landlords with closet tanks in one building save a trip by doing them all at once each year. Not worth booking: a shell already leaking, since flushing can’t stop it and the tank must be replaced, or brown hot water from a heater clearly at its end. Put that money toward the new one; we’ll tell you so. The standard advice is a yearly visit.',
+        body: 'A visit is worth booking in College Hill for a tank that heats fine but has never had a flush, for a house just bought along Hamilton Avenue whose heater came without paperwork, or for a burner that has started crackling. Landlords with closet tanks in one building save a trip by doing them all at once each year. It isn’t worth booking for a shell already leaking, since flushing can’t stop it and the tank must be replaced, or for brown hot water from a heater clearly at its end. In those cases, put that money toward the new one, and we’ll tell you so. For everything else, the standard advice is a yearly visit.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in College Hill',
-        body: 'Tanks get flushed and the anode pulled for a look. Tankless units don’t collect silt the same way; scale coats their heat exchanger, so we run a descaling solution through it and clean the screen at the inlet. Electric models get element and thermostat tests, gas models the burner and vent. Gas service is common in College Hill. Tankless talk waits until you’re replacing anyway.',
+        body: 'Tanks get flushed and the anode pulled for a look. Tankless units don’t collect silt the same way, since scale coats their heat exchanger instead, so we run a descaling solution through it and clean the screen at the inlet. Beyond that, electric models get element and thermostat tests, and gas models get the burner and vent checked, which covers a lot of homes because gas service is common in College Hill. If you’ve been weighing a move to tankless, that talk waits until you’re replacing anyway.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Prewar basements, 1950s utility rooms and closet tanks in small buildings on Hamilton Avenue are what maintenance looks like for us in College Hill. Licensed, insured, background-checked technicians, and a flat price you agree first.',
+      'Prewar basements, 1950s utility rooms and closet tanks in small buildings on Hamilton Avenue are what maintenance looks like for us in College Hill. Whichever one you have, you get licensed, insured, background-checked technicians and a flat price you agree to first.',
     sharedFaqs: [
       {
         q: 'How much is a yearly water heater service in College Hill?',

@@ -27,16 +27,16 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before you book, try the easy things. Find every GFCI outlet, in the bath, kitchen, garage and outside, and press reset; one tripped GFCI can kill power to several rooms. Reset the breaker once. If it holds, you are fine. A switch that works one outlet for a lamp is normal. If the buyer’s home inspector found nothing in a house this new, you likely don’t need us. Book a visit when breakers keep tripping, several circuits flicker, the panel feels warm, or you plan to add a big load and want to know it fits.',
+        body: 'Before you book, try the easy things. Find every GFCI outlet, in the bath, kitchen, garage and outside, and press reset, since one tripped GFCI can kill power to several rooms. Reset the breaker once, and if it holds, you are fine. A switch that works one outlet for a lamp is normal, too. If the buyer’s home inspector found nothing in a house this new, you likely don’t need us. Book a visit when breakers keep tripping, several circuits flicker, the panel feels warm, or you plan to add a big load and want to know it fits.',
       },
       {
         title: 'Inspection, Repair or Rewire in Crestview Hills?',
-        body: 'With most homes here built after 1980, the question is almost never rewiring. Our findings tend to be repairs: a loose lug in the panel, a breaker that runs hot, a missing GFCI, a circuit a past owner added badly. When the panel can’t carry a new charger or addition, we price a bigger panel and tell you if load management would work instead. The written report is yours, and you choose who does the repairs. Where a permit is needed, we pull the permit and arrange the inspection.',
+        body: 'With most homes here built after 1980, the question is almost never rewiring, and our findings tend to be repairs: a loose lug in the panel, a breaker that runs hot, a missing GFCI, a circuit a past owner added badly. The bigger decisions usually arrive with new loads. When the panel can’t carry a new charger or addition, we price a bigger panel and tell you if load management would work instead. The written report is yours either way, and you choose who does the repairs. Where a permit is needed, we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Crestview Hills Homeowners Call Us',
     whyParagraph:
-      'Crestview Hills owners want a clear answer before a sale or a big purchase. Our electricians are licensed and insured, pass background checks and drug tests, and quote a flat rate first.',
+      'Owners in Crestview Hills want a clear answer before a sale or a big purchase, and our electricians give one. They are licensed and insured, pass background checks and drug tests, and quote a flat rate first.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Crestview Hills?',

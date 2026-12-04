@@ -8,11 +8,11 @@ export const campWashington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Camp Washington. Can I ask for a whole-home surge protector?',
-      a: 'You can raise it, though the owner makes the call, because the protector is wired into the building’s panel. Under ORC 5321.04 (A)(4), Ohio landlords keep the electrical fixtures they supply in good, safe working order. We stick to surge protection and leave the lease to the two of you. Your own strips work right now.',
+      a: 'You can raise it, though the owner makes the call, because the protector is wired into the building’s panel. Under ORC 5321.04 (A)(4), Ohio landlords keep the electrical fixtures they supply in good, safe working order. We stick to surge protection and leave the lease to the two of you. While that conversation plays out, your own plug-in strips work right now.',
     },
     {
       q: 'I live in the lofts in the old Fashion Frocks building in Camp Washington. Who handles electrical work?',
-      a: 'The building’s management does. Report flickering lights, dead outlets or tripping breakers to them, and they arrange an electrician. If management books us, we check the panel and give them the price. For your own TV and computer, a good outlet strip is your call.',
+      a: 'The building’s management does. Report flickering lights, dead outlets or tripping breakers to them, and they arrange an electrician; if management books us, we check the panel and give them the price. What stays with you is protecting your own TV and computer, and choosing a good outlet strip for them is your call.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Camp Washington',
-        body: 'For a landlord in Camp Washington, a protector on each panel guards the equipment the owner supplies, which usually means the furnace, any central air and the appliances with circuit boards. It sends excess voltage to ground before it can travel the branch circuits, shielding that HVAC equipment, helping it last longer and lowering the risk of a power spike starting a fire in an old building. Small surges from the grid and from big motors cycling happen far more often than lightning, and over time they ruin parts. Tenants’ electronics benefit too, and a storm is less of a worry for the whole building.',
+        body: 'For a landlord in Camp Washington, a protector on each panel guards the equipment the owner supplies, which usually means the furnace, any central air and the appliances with circuit boards. Lightning is the rare case, since small surges from the grid and from big motors cycling happen far more often, and over time they ruin parts. The protector sends excess voltage to ground before it can travel the branch circuits, shielding that HVAC equipment, helping it last longer and lowering the risk of a power spike starting a fire in an old building. Tenants’ electronics benefit too, and a storm is less of a worry for the whole building.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Camp Washington',
-        body: 'Tenants in Camp Washington can protect a TV, a laptop and a router on their own with sturdy outlet strips, and no landlord has to sign anything. Owners are in a different spot. Once a building has central air, furnaces, appliances run by electronics and tenants with a lot of connected gear, a panel device does more, and tenants keep their strips as a backup. Old buildings bring one more caution. Flicker and breakers that keep dropping often come from a wiring or panel fault, which we chase down before selling a protector. A strip that has taken a large surge may be worn out.',
+        body: 'Tenants in Camp Washington can protect a TV, a laptop and a router on their own with sturdy outlet strips, and no landlord has to sign anything. Owners are in a different spot. Once a building has central air, furnaces, appliances run by electronics and tenants with a lot of connected gear, a panel device does more, and tenants keep their strips as a backup. Old buildings bring one more caution: flicker and breakers that keep dropping often come from a wiring or panel fault, which we chase down before selling a protector. The strips themselves don’t last forever either, and one that has taken a large surge may be worn out.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Camp Washington',
@@ -40,7 +40,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Tenants in Camp Washington Choose Us for Surge Protection',
     whyParagraph:
-      'Licensed electricians go panel by panel before the owner sees a price, are clear about what a panel unit covers and what tenants’ strips still have to, and install to code. The flat price is settled before work begins.',
+      'Licensed electricians go panel by panel through each building in Camp Washington, and the owner sees no price until they have. They are clear about what a panel unit covers and what tenants’ strips still have to protect, and the install is done to code at a flat price settled before work begins.',
     sharedFaqs: [
       {
         q: 'How much does surge protection cost for a rental building in Camp Washington?',

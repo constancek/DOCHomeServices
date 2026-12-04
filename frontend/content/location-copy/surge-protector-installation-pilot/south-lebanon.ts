@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Two-thirds of the homes in South Lebanon have gone up since 2000, Census figures show, and the median sits at 2007. Those subdivision houses are where surge damage gets expensive, because the heat pump or gas furnace, the range, the washer and the garage door opener all hang on circuit boards. The older houses in the original village may have tight panels. Whichever you own, the panel gets opened first, you’ll hear if strips would do, and the price is fixed before work begins.',
+    'Two-thirds of the homes in South Lebanon have gone up since 2000, Census figures show, and the median sits at 2007. Those subdivision houses are where surge damage gets expensive, because the heat pump or gas furnace, the range, the washer and the garage door opener all hang on circuit boards. The older houses in the original village bring a different concern, since their panels may be tight with little room to spare. Whichever you own, the panel gets opened first, you’ll hear if strips would do, and the price is fixed before work begins.',
   commonIntro:
     'Owners in the newer subdivisions and the original village tend to call us after one of these.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in South Lebanon',
-        body: 'In a house from the 2000s the breaker box often has a spare slot, though the protector still has to land in the position its maker specifies. Should the box be full or failing, fixing it comes first, through Electrical Panel Replacement if needed, and you make that decision. Everything is wired to code. We pull the permit, line up the inspection, and test the unit before leaving.',
+        body: 'In a house from the 2000s the breaker box often has a spare slot, though the protector still has to land in the position its maker specifies. Should the box be full or failing, fixing it comes first, through Electrical Panel Replacement if needed, and you make that decision. Once the panel is ready, the protector is wired to code, and we pull the permit, line up the inspection and test the unit before leaving.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Surge Protection',

@@ -27,24 +27,24 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Northside',
-        body: 'Owners in Northside tend to move to LED after one too many ladder trips or a bill that seems out of line for a handful of lamps. Inside an LED, current crosses a tiny semiconductor chip and that chip glows directly, whereas an old bulb cooked a wire filament and threw most of its energy off as heat. So it draws less and lasts far longer. We see how you use the space, sketch which fixtures go where, map the connections, mount everything, check brightness with you and make sure it passes code. If a lamp dies first, test a spare bulb, flip the switch and look at the breaker.',
+        body: 'Owners in Northside tend to move to LED after one too many ladder trips or a bill that seems out of line for a handful of lamps. Inside an LED, current crosses a tiny semiconductor chip and that chip glows directly, whereas an old bulb cooked a wire filament and threw most of its energy off as heat, so an LED draws less and lasts far longer. The switch starts with how you use the space: we sketch which fixtures go where, map the connections, mount everything, check brightness with you and make sure it passes code. Should a lamp go dark later, test a spare bulb, flip the switch and look at the breaker before assuming the fixture has failed.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Northside',
-        body: 'Around Northside, a flicker complaint almost always traces to the dimmer. Controls from the incandescent era were sized for filament bulbs drawing far more current, and with LEDs they buzz, strobe or drop out near the bottom of the slider. A dimmer listed for LED loads cures that. Pre-war boxes and splices may need bringing to present code before new lights hang. Strips under cupboards and recessed housings each need their own feed, and adding several fixtures to one room can justify a separate circuit. You see that wiring price before anything is opened, and Inspection Bureau, Inc. (IBI) inspects electrical permits for the city.',
+        body: 'Around Northside, a flicker complaint almost always traces to the dimmer. Controls from the incandescent era were sized for filament bulbs drawing far more current, and with LEDs they buzz, strobe or drop out near the bottom of the slider, so swapping in a dimmer listed for LED loads cures it. The wiring behind the switch can need attention as well, since pre-war boxes and splices may need bringing to present code before new lights hang. New fixtures add their own demands: strips under cupboards and recessed housings each need their own feed, and adding several fixtures to one room can justify a separate circuit. You see that wiring price before anything is opened, and Inspection Bureau, Inc. (IBI) inspects electrical permits for the city.',
       },
       {
         title: 'LED Color Temperature by Room in Northside',
-        body: 'Front parlors and bedrooms in older houses around Northside, amber light near 2700K looks right, kind to old plaster and glass shades, with a dimmer for late evenings. Kitchens want 3000K and lamps with high color rendering, so tomatoes stay red instead of going dull. Save the bluer, cooler light for a cellar bench, a laundry corner or the garage.',
+        body: 'In the front parlors and bedrooms of older houses around Northside, amber light near 2700K looks right, kind to old plaster and glass shades, with a dimmer for late evenings. Kitchens want a step cooler, 3000K with lamps of high color rendering, so tomatoes stay red instead of going dull. Save the bluer, cooler light for a cellar bench, a laundry corner or the garage, where seeing clearly matters more than mood.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for LED Lighting',
     whyParagraph:
-      'We send licensed electricians who open the boxes and test the dimmers and circuit before pricing, swap in LED-rated controls and run recessed or cupboard lighting to code. In Northside, owners hear one flat figure first.',
+      'We send licensed electricians who open the boxes and test the dimmers and circuit before pricing anything. They swap in LED-rated controls and run recessed or cupboard lighting to code, and in Northside, owners hear one flat figure before work begins.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for LED lights in Northside?',
-        a: 'LED fixtures are cheap these days. What costs money is labour and whatever wiring the room needs, whether recessed housings, a cupboard run, a fresh circuit or swapping old dimmers. We name one flat figure before starting, worked out from the fixture count, how tricky the install gets and which lighting you pick. Qualifying homeowners can finance it.',
+        a: 'LED fixtures are cheap these days, so what costs money is the labor and whatever wiring the room needs, whether that’s recessed housings, a cabinet run, a fresh circuit or swapping old dimmers. We name one flat figure before starting, worked out from the fixture count, how tricky the install gets and which lighting you pick, and qualifying homeowners can finance it.',
       },
       {
         q: 'My LEDs strobe at low dimmer settings. What causes that?',
@@ -52,7 +52,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Which bulb color works best in a kitchen versus a bedroom?',
-        a: 'Bedrooms and living rooms suit amber light near 2700K. Kitchens and baths sit better at 3000K, and a high color rendering lamp keeps food from looking grey on the counter. Garages and benches can go cooler. We walk through your house in Northside with you and settle each room before ordering.',
+        a: 'Bedrooms and living rooms suit amber light near 2700K. Kitchens and baths sit better at 3000K, and a high color rendering lamp keeps food from looking gray on the counter. Garages and benches can go cooler. We walk through your house in Northside with you and settle each room before ordering.',
       },
     ],
   },

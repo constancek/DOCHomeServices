@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'In Edgewood, the usual emergency is a fitting that finally lets go inside a family house, under a sink, behind a toilet or at the washer, rather than a whole system failing. Census figures put the median house at 1976, with more than half built in the 1960s and 1970s, and nearly every home here is a detached, owner-occupied house. Joints that age can seep quietly for months, then give way in one go. Our plumber stops the water first, then sets a flat price you approve.',
   emergencyParagraph:
-    'An upstairs bathroom leaking into the kitchen ceiling, or sewage reaching a family room where kids sit, gets worse with every hour. Pipe on an outside wall can crack once the weather drops below freezing. A plumber gets to most streets in Edgewood on the day you ring, Saturdays and Sundays counted.',
+    'An upstairs bathroom leaking into the kitchen ceiling, or sewage reaching a family room where kids sit, gets worse with every hour. Freezing weather brings its own version, since pipe on an outside wall can crack once the temperature drops below freezing. A plumber gets to most streets in Edgewood on the day you ring, Saturdays and Sundays counted.',
   commonIntro:
     'Family houses from the 1960s and 1970s fill most streets in Edgewood, and these four emergencies show up in them most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const edgewood: LocationServiceCopy = {
     },
     {
       q: 'If my water heater dies on a weekend in Edgewood, how quickly can you replace it?',
-      a: 'Usually that day. Weekends cost the same as weekdays, and we can fit a tank or tankless model. Until we arrive, turn off the water feeding the heater and cut its gas or power so the leak stops growing. You approve one flat price before the installation begins.',
+      a: 'Usually that day, and weekends cost the same as weekdays. We can fit a tank or tankless model. Until we arrive, turn off the water feeding the heater and cut its gas or power so the leak stops growing. Once we’re there and have looked it over, you approve one flat price before the installation begins.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Edgewood',
-        body: 'Locate the shutoff, usually beside the heater or on the pipe coming through the front wall, and close it. Leave the broken fixture and any gurgling drains unused. Children and dogs should stay out of dirty water, and rugs, boxes and furniture should come out of the wet. A smell of gas means going outdoors first and phoning the gas utility or 911 from there. Our dispatcher will walk you through the rest.',
+        body: 'Locate the shutoff, usually beside the heater or on the pipe coming through the front wall, and close it. After that, leave the broken fixture and any gurgling drains unused so no more water goes where it shouldn’t. Children and dogs should stay out of dirty water, and rugs, boxes and furniture should come out of the wet. A smell of gas changes the order: go outdoors first and phone the gas utility or 911 from there. Our dispatcher will walk you through the rest.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Call Us for Emergency Plumbing',

@@ -31,11 +31,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Williamsburg',
-        body: 'Not everyone in the village needs one. A renter, or a household whose electronics stop at one TV and a computer, may be well served by quality outlet strips, and we’ll say that during the visit. The panel protector makes sense once central air, a furnace, electronic-control appliances and a stack of connected gear share the house, with strips kept on the sensitive pieces. Check two things first. In an older house, flicker and repeated tripping often trace to wiring or the panel itself, so that’s where we start. A strip that absorbed one big spike may no longer offer anything.',
+        body: 'Not everyone in the village needs one. A renter, or a household whose electronics stop at one TV and a computer, may be well served by quality outlet strips, and we’ll say that during the visit. The panel protector makes sense once central air, a furnace, electronic-control appliances and a stack of connected gear share the house, with strips kept on the sensitive pieces. Two checks come before any device, though. In an older house, flicker and repeated tripping often trace to wiring or the panel itself, so that’s where we start, and a strip that absorbed one big spike may no longer offer anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Williamsburg',
-        body: 'A protector needs space and a correct position in the panel. Since an older panel may be full or failing, it gets checked first, and replacing it, through Electrical Panel Replacement, is a separate decision you make. The work follows the electrical code and the maker’s instructions. Clermont County Building Inspection serves as the village’s building department, and when a permit applies, we file for it and schedule the inspection.',
+        body: 'A protector needs space and a correct position in the panel, so an older panel, which may be full or failing, gets checked first. If it needs replacing, that goes through Electrical Panel Replacement as a separate decision you make. The installation itself follows the electrical code and the maker’s instructions, and because Clermont County Building Inspection serves as the village’s building department, we file there when a permit applies and schedule the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Williamsburg Choose Us for Surge Protection',

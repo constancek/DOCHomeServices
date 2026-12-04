@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Avondale are rented, and many sit in two-families and apartment buildings, so a hot tub here usually belongs to someone who owns a single-family house with a yard. Census figures show many of those houses predate 1940, and their panels often lack a free slot or the headroom a spa breaker needs. That gets fixed before anything else. Newer houses more often have room, so the work turns on the conduit route. We check the panel against the tub’s spec and quote it in writing.',
+    'Most homes in Avondale are rented, and many sit in two-families and apartment buildings, so a hot tub here usually belongs to someone who owns a single-family house with a yard. Census figures show many of those houses predate 1940, and their panels often lack a free slot or the headroom a spa breaker needs, which has to be fixed before anything else. Newer houses more often have room, so the work there turns on the conduit route. Either way, we check the panel against the tub’s spec and quote it in writing.',
   commonIntro:
     'Among the single-family houses off Reading Road and Burnet Avenue, these are what usually lead to a spa wiring call.',
   localFaqs: [

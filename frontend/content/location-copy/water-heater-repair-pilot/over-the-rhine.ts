@@ -4,7 +4,7 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'Over-the-Rhine water heaters mostly live in apartments carved out of 19th-century buildings. Census figures show 70.1% of homes here were built in 1939 or earlier, and 85.7% sit in buildings of two or more units, so the tank is usually in a hall closet or a shared basement, sometimes one per unit, sometimes one for the building. Newer condos from the 2000s have their own setups. Gas and electric service are both common. We diagnose the fault and give a flat price before work starts.',
   emergencyParagraph:
-    'Leak in an upstairs closet: close the cold inlet valve on the tank, kill its gas or breaker, and warn downstairs. Gas smell in the hall: everyone out, no switches, call the gas company from the street. A carbon monoxide alarm clears the building first. Babies, older relatives and the sick suffer most. Same day on most calls, weekends included.',
+    'If a tank leaks in an upstairs closet, close its cold inlet valve, kill its gas or breaker, and warn the neighbors downstairs. If you smell gas in the hall, everyone goes out without touching switches and calls the gas company from the street, and a carbon monoxide alarm clears the building first. Babies, older relatives and the sick suffer most in these situations, and we reach most calls the same day, weekends included.',
   commonIntro:
     'In Over-the-Rhine the heater is often in a closet or a basement shared by several apartments. These calls come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const overTheRhine: LocationServiceCopy = {
     },
     {
       q: 'My Over-the-Rhine apartment has no hot water. Who do I call?',
-      a: 'Your landlord or property manager, in writing. In Ohio, ORC 5321.04 requires an owner to keep the appliances it supplies in good and safe working order and to deliver reasonable hot water. Over-the-Rhine buildings often share one basement heater, so say whether neighbors are out too. We fix water heaters, not leases.',
+      a: 'Your landlord or property manager, in writing. In Ohio, ORC 5321.04 requires an owner to keep the appliances it supplies in good and safe working order and to deliver reasonable hot water. Many buildings in Over-the-Rhine share one basement heater, so say whether neighbors are out too. We fix water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Closet heaters in apartments are small, so two showers back to back can empty one. Wait and it recovers. The temperature dial gets turned when people store things around the tank. Electric heaters can lose their breaker, and gas heaters can have the gas valve shut or the pilot out; relight by the label only when there’s no gas smell. Renters report anything past that to the landlord. We come for a leak at the base, popping or rumbling, rusty water, a pilot that won’t stay lit or scorch marks near the burner. We explain the fault and price it before the repair, then test it.',
+        body: 'Closet heaters in apartments are small, so two showers back to back can empty one, and waiting a while lets it recover. The temperature dial also gets turned when people store things around the tank. Electric heaters can lose their breaker, and gas heaters can have the gas valve shut or the pilot out, which you can relight by the label only when there’s no gas smell. Renters report anything past that to the landlord. We come for a leak at the base, popping or rumbling, rusty water, a pilot that won’t stay lit or scorch marks near the burner, and we explain the fault and price it before the repair, then test it.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Over-the-Rhine?',
-        body: 'A building from the 1870s can have a heater installed five years ago, so read the tank’s label, not the cornerstone. Elements, thermostats, thermocouples, gas valves, relief valves, anode rods and dip tubes are repairs. A tank leaking from its body is a replacement, and in an upstairs closet that leak can damage the ceiling below, so don’t wait on it. We quote both and you decide. The Department of Buildings & Inspections covers permits in the city, and we pull one where needed. Tankless can work in a tight closet, though it’s rarely the only answer.',
+        body: 'A building from the 1870s can have a heater installed five years ago, so read the tank’s label, not the cornerstone. Most failures come down to parts we can replace: elements, thermostats, thermocouples, gas valves, relief valves, anode rods and dip tubes are all repairs. A tank leaking from its body is a replacement, and in an upstairs closet that leak can damage the ceiling below, so don’t wait on it. We quote both and you decide. If the new heater has to fit a tight closet, tankless can work, though it’s rarely the only answer. The Department of Buildings & Inspections covers permits in the city, and we pull one where needed.',
       },
     ],
     whyTitle: 'Why Over-the-Rhine Residents and Owners Call Us for Water Heater Repair',

@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'In the 1920s, lots in Loveland Park were given away with an Enquirer subscription, and housing still splits two ways: Census figures show 37.1% built before 1960, most of the rest after 1980. Heating is unusual for the area, with only 25.8% on gas and 10.4% on fuel oil. An older house may have an oil burner on a masonry flue or ducts that need a hard look; a newer one is usually a swap. The price is fixed up front, and if a repair will do, we’ll say so.',
   emergencyParagraph:
-    'A 23F January night without heat endangers a baby, an older relative or anyone sick. If you smell gas, walk outside without touching switches, then call the gas company. With a carbon monoxide alarm, get out first. No heat or a cracked heat exchanger gets same-day replacement on most calls if stocked, weekends too. If not, we’re straight about today.',
+    'A 23F January night without heat endangers a baby, an older relative or anyone sick. If you smell gas, walk outside without touching switches and call the gas company from there, and if a carbon monoxide alarm goes off, get out first. When the problem is no heat or a cracked heat exchanger, we do same-day replacement on most calls if the unit is stocked, weekends too, and if it isn’t, we’re straight about what today looks like.',
   commonIntro:
     'These are the symptoms we see most in Loveland Park, in old houses and new:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Loveland Park',
-        body: 'Sizing starts with a heat-loss figure for your house on a Cincinnati winter night, not with the old nameplate. Go too big and the furnace runs in quick spurts and the rooms heat unevenly. We match the fuel that’s already there, so that means gas where it’s piped, electric where it isn’t, and oil if you’d rather stay with it. Radiators and a boiler mean a boiler replacement, since a furnace would need ducts added. In the older houses, expect us to spend real time on the ductwork. We check flue and gas piping too, take care of permits and cart the old unit off.',
+        body: 'Sizing starts with a heat-loss figure for your house on a Cincinnati winter night, not with the old nameplate, because a furnace that is too big runs in quick spurts and heats the rooms unevenly. We match the fuel that’s already there: gas where it’s piped, electric where it isn’t, and oil if you’d rather stay with it. Radiators and a boiler mean a boiler replacement, since a furnace would need ducts added. In the older houses, expect us to spend real time on the ductwork, because a new furnace only heats as well as the ducts carry its air. We check flue and gas piping too, take care of permits and cart the old unit off.',
       },
       {
         title: 'Financing a New Furnace in Loveland Park',
@@ -46,7 +46,7 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a furnace replacement priced in Loveland Park?',
-        a: 'A single flat figure, given after we look and before we begin. Fuel, required size, venting, duct work and access shape it. An oil burner on an old chimney nearly always takes more labor than a modern basement swap. Financing is offered.',
+        a: 'A single flat figure, given after we look and before we begin. Fuel, required size, venting, duct work and access shape it, so an oil burner on an old chimney nearly always takes more labor than a modern basement swap. Once you have the figure, financing is offered.',
       },
       {
         q: 'Should an old furnace in Loveland Park be fixed or replaced?',

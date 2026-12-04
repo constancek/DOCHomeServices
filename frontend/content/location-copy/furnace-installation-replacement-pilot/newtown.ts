@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Newtown is younger than its 1792 founding suggests: Census figures put the median house at 1989, so many replacements are a clean swap where the PVC vent already runs outside. About one home in five predates 1940, though, and there the furnace sits in a cellar flued into brick, which a high-efficiency unit can’t share. Gas is the usual fuel. Streets that flooded in 2018 get a hard look at what sat in water. Price first, and we’ll say if a repair covers it.',
+    'Newtown is younger than its 1792 founding suggests: Census figures put the median house at 1989, so many replacements are a clean swap where the PVC vent already runs outside. About one home in five predates 1940, though, and there the furnace sits in a cellar flued into brick, which a high-efficiency unit can’t share. Gas is the usual fuel in both kinds of house, and on streets that flooded in 2018 we take a hard look at anything that sat in water. You get the price first, and we’ll say if a repair covers it.',
   emergencyParagraph:
-    'January lows near 23F, the National Weather Service normal, make a dead furnace urgent with a newborn or grandparent in the house. If you smell gas, walk out without touching a switch and call the gas company from the lawn. If the CO alarm sounds, get everybody outside first. We replace same day on most calls when stocked, weekends too.',
+    'January lows near 23F, the National Weather Service normal, make a dead furnace urgent with a newborn or grandparent in the house. Two situations come before the furnace: if you smell gas, walk out without touching a switch and call the gas company from the lawn, and if the CO alarm sounds, get everybody outside first. When the right furnace is in stock, we replace it the same day on most calls, weekends too.',
   commonIntro:
     'In Newtown, homes split between 1980s and 1990s builds and a ring of far older ones near the river, and replacements usually start with one of these:',
   localFaqs: [
     {
       q: 'Should a furnace in Newtown be replaced after a flood?',
-      a: 'If river water or a drain backup reached the burners, gas valve or blower, keep it shut off. In 2018 roughly 80 homes in the village took river water, most along the north side of Crull Street. We look at what got soaked, price a new unit if needed, and mount it higher where the cellar allows.',
+      a: 'If river water or a drain backup reached the burners, gas valve or blower, keep it shut off until it has been checked. Flooding is a real risk in the village: in 2018 roughly 80 homes took river water, most along the north side of Crull Street. We look at what got soaked, price a new unit if needed, and mount it higher where the cellar allows.',
     },
     {
       q: 'Who decides on a new furnace in a rented home in Newtown?',
@@ -33,11 +33,11 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Newtown',
-        body: 'Capacity comes from your house, not the sticker on the outgoing furnace. We figure how fast your rooms give up heat through a Cincinnati winter night; overshoot and the burner short-cycles, leaving one end of the house warm and the other not. In Newtown, most homes already have gas, so gas stays, and electric heat remains electric without a gas line. Oil can stay oil or convert, priced both ways. A boiler with radiators means a boiler. Venting, gas piping and ducts get checked before the quote, any permit gets filed by us, and the old unit leaves in our van.',
+        body: 'Capacity comes from your house, not the sticker on the outgoing furnace. We figure how fast your rooms give up heat through a Cincinnati winter night; overshoot and the burner short-cycles, leaving one end of the house warm and the other not. Fuel usually follows what the house already has. In Newtown, most homes already have gas, so gas stays, and electric heat remains electric where there’s no gas line. Oil can stay oil or convert, and we price it both ways, while a boiler with radiators means a boiler. Venting, gas piping and ducts get checked before the quote, any permit gets filed by us, and the old unit leaves in our van.',
       },
       {
         title: 'Financing a New Furnace in Newtown',
-        body: 'You can finance a furnace in Newtown. Applicants who qualify get the credit answer on the spot, and an early payoff costs nothing extra. The flat price is settled before we disconnect anything, so a breakdown in a frigid week doesn’t mean waiting on savings in a cold house. Owners of a duplex or a few village rentals can use it for every unit.',
+        body: 'You can finance a furnace in Newtown. Applicants who qualify get the credit answer on the spot, and an early payoff costs nothing extra. The flat price is settled before we disconnect anything, so a breakdown in a frigid week doesn’t mean waiting on savings in a cold house. The same option works for owners of a duplex or a few village rentals, who can use it for every unit.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Furnace Installation',

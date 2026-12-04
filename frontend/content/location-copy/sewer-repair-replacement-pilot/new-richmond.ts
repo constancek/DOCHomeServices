@@ -37,7 +37,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in New Richmond',
-        body: 'In New Richmond, have an older house video-inspected every couple of years, and any house before you buy it, plus whenever a backup comes back for a second round. Clay usually gives 50 to 60 years of service and cast iron 50 to 75 years, while PVC goes considerably longer. Routine cleanouts scrape off soap and grease deposits so the pipe keeps its full bore.',
+        body: 'In New Richmond, have an older house video-inspected every couple of years, and any house before you buy it, plus whenever a backup comes back for a second round. The age of the pipe is the reason: clay usually gives 50 to 60 years of service and cast iron 50 to 75 years, while PVC goes considerably longer, so the camera shows how much life an old line has left. Between inspections, routine cleanouts scrape off soap and grease deposits so the pipe keeps its full bore.',
       },
     ],
     whyTitle: 'Why Households in New Richmond Choose Us for Sewer Repair',

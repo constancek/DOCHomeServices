@@ -4,13 +4,13 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park, the old Home City at the western tip of Cincinnati, is mostly prewar housing. Census figures show about half the homes were built in 1939 or earlier, and six households in ten own their place. Houses of that era were often plumbed in galvanized supply and cast-iron drains, and where those remain they pinch with rust and give way at the threads. Newer houses tend to lose a fitting or a stop instead. We find which you have and agree the flat price before cutting.',
   emergencyParagraph:
-    'A burst line in an older house in Sayler Park can soak plaster and floorboards unseen, so close the main stop at once. Mold follows walls that stay wet, and asthmatic family members feel it most. Lines along exterior walls freeze in a hard winter. Our plumbers reach most burst pipes the same day, Saturdays and Sundays included.',
+    'A burst line in an older house in Sayler Park can soak plaster and floorboards unseen, so close the main stop at once. Walls that stay wet invite mold, and asthmatic family members feel it most. The risk climbs in a hard winter, when lines along exterior walls freeze. Our plumbers reach most burst pipes the same day, Saturdays and Sundays included.',
   commonIntro:
     'Between the hillside and Route 50, older houses in Sayler Park usually flag pipe trouble with these four signs.',
   localFaqs: [
     {
       q: 'How can I tell if my prewar house in Sayler Park has galvanized pipe?',
-      a: 'Check where the water line comes through the basement wall. Galvanized is dull grey steel joined by threads, and copper looks reddish with soldered joints. Weak pressure and brownish water at the first tap each morning point the same direction. We can confirm it and estimate how much galvanized remains.',
+      a: 'Check where the water line comes through the basement wall. Galvanized is dull gray steel joined by threads, and copper looks reddish with soldered joints. Weak pressure and brownish water at the first tap each morning point the same direction. We can confirm it and estimate how much galvanized remains.',
     },
     {
       q: 'Can a cast-iron stack in Sayler Park be saved?',

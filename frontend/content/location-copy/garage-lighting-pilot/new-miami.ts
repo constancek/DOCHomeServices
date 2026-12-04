@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'Does my landlord in New Miami have to fix a dead garage light?',
-      a: 'When the landlord supplied it, yes. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping the electrical fixtures they furnish in good and safe working order. Tell them in writing, after trying a fresh bulb to rule that out. Upgrades need their go-ahead. Our electricians handle wire around Whitaker Avenue and Riverside Drive, never leases.',
+      a: 'When the landlord supplied it, yes. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping the electrical fixtures they furnish in good and safe working order. Try a fresh bulb first to rule that out, then tell them in writing. Any upgrade beyond the repair needs their go-ahead too. Our electricians handle wire around Whitaker Avenue and Riverside Drive, never leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in New Miami',
-        body: 'For a garage workshop in a village built around coke ovens and a steel mill, shop-style LED bars make the most sense. They throw strong light on less power than old bulbs, stay cool, and run so long that changing lamps becomes a rare chore. Grit is the real enemy of a working garage, so we fit enclosed housings with lenses you can wipe. Colour near 4000K gives clean, workmanlike light. Unheated garages along the Great Miami get cold-start fixtures, since some LEDs stutter below their rating. We start with your habits, check layout and wire, then position, mount and prove every fixture against electrical safety standards.',
+        body: 'For a garage workshop in a village built around coke ovens and a steel mill, shop-style LED bars make the most sense. They throw strong light on less power than old bulbs, stay cool, and run so long that changing lamps becomes a rare chore. Grit is the real enemy of a working garage, so we fit enclosed housings with lenses you can wipe, and color near 4000K gives clean, workmanlike light at the bench. Unheated garages along the Great Miami get cold-start fixtures, since some LEDs stutter below their rating. Each job starts with your habits, then we check layout and wire, position, mount and prove every fixture against electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in New Miami',

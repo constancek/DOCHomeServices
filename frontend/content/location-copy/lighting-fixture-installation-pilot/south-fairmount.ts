@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in South Fairmount',
-        body: 'Pulling down a tired globe brightens a room faster than new paint, and the box behind it here is usually as old as the plaster. If a light went dark, screw in a known-good bulb, work the switch, and peek at the panel for a tripped handle. A dimmer on that circuit has to be one built for LED loads. With the canopy off, we look for a ground, loose splices, brittle cloth insulation and a box that wobbles. Whatever falls short of code is corrected right then. The replacement goes up square and snug, and we cycle it at the switch several times.',
+        body: 'Pulling down a tired globe brightens a room faster than new paint, and the box behind it here is usually as old as the plaster. If a light went dark, screw in a known-good bulb, work the switch, and peek at the panel for a tripped handle, and if a dimmer runs that circuit, it has to be one built for LED loads. With the canopy off, we look for a ground, loose splices, brittle cloth insulation and a box that wobbles. Whatever falls short of code is corrected right then. The replacement goes up square and snug, and we cycle it at the switch several times.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in South Fairmount',
@@ -35,7 +35,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in South Fairmount',
-        body: 'Nearly every fixture on the shelf today is built around LED bulbs, so you get even light, a smaller draw on the meter, less heat near old plaster and long stretches between ladder trips. In South Fairmount, deep and narrow rooms swallow the glow from one center fixture. A sconce partway down the hall, a light above the sink and a stronger kitchen ceiling fixture let each room suit what happens in it.',
+        body: 'Nearly every fixture on the shelf today is built around LED bulbs, so you get even light, a smaller draw on the meter, less heat near old plaster and long stretches between ladder trips. Placement matters as much as the bulb in South Fairmount, where deep and narrow rooms swallow the glow from one center fixture. A sconce partway down the hall, a light above the sink and a stronger kitchen ceiling fixture let each room suit what happens in it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Light Fixtures',

@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family in Carthage. Can I get a fan put up?',
-      a: 'Your landlord has to say yes and book the visit. ORC 5321.04 (A)(4) makes an Ohio landlord responsible for keeping supplied electrical fixtures, a fan they hung among them, in good and safe working order. We do fans, not leases. You’re free to flip the direction switch or swap the remote’s battery yourself.',
+      a: 'Your landlord has to say yes and book the visit. ORC 5321.04 (A)(4) makes an Ohio landlord responsible for keeping supplied electrical fixtures, a fan they hung among them, in good and safe working order, so a new fan is their call. We put the fan up once they book it, and anything in the lease is between you and them. You’re free to flip the direction switch or swap the remote’s battery yourself.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Carthage',
-        body: 'Several fixes cost nothing but a few minutes. Run a screwdriver over every blade screw and the ceiling bracket, and if it still wobbles, stick on weights from the balancing kit until it settles. Swap the remote’s battery, cycle the pull chain and make sure nobody has turned off the wall switch. Reversing for winter is yours as well. Call a licensed electrician to hang a fan on a lamp box, to run wire for a new switch, to reach a lofty ceiling, or to find the cause of a hum, a hot smell or blinking lights. Lighting Fixture Installation is part of our work as well.',
+        body: 'Several fixes cost nothing but a few minutes. Run a screwdriver over every blade screw and the ceiling bracket, and if it still wobbles, stick on weights from the balancing kit until it settles. If the fan won’t respond, swap the remote’s battery, cycle the pull chain and make sure nobody has turned off the wall switch, and reversing the blades for winter is a job you can handle too. Call a licensed electrician to hang a fan on a lamp box, to run wire for a new switch, to reach a lofty ceiling, or to find the cause of a hum, a hot smell or blinking lights. If other fixtures need attention, Lighting Fixture Installation is part of our work as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Carthage',
-        body: 'Older houses in Carthage, many from before 1940, let heat slip out around old windows, and what stays climbs to the plaster ceiling. When the heat goes on in fall, set the fan turning the other way at its lowest speed. That light updraft spills warm air back down along the walls, so the floor and ceiling end up closer in temperature and the furnace has an easier time. A well-mounted, balanced fan is safe all winter and all summer.',
+        body: 'Older houses in Carthage, many from before 1940, let heat slip out around old windows, and what stays climbs to the plaster ceiling. When the heat goes on in fall, set the fan turning the other way at its lowest speed. That light updraft spills warm air back down along the walls, so the floor and ceiling end up closer in temperature and the furnace has an easier time. Because the fan then works through both seasons, the mount and balance matter, and a well-mounted, balanced fan is safe all winter and all summer.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Ceiling Fans',
     whyParagraph:
-      'In Carthage, shallow lamp boxes in prewar ceilings explain a lot of wobbling fans. Licensed electricians check the box and wiring before mounting, say when a rebalance will do, and hang it to code at a price fixed up front.',
+      'In Carthage, shallow lamp boxes in prewar ceilings explain a lot of wobbling fans, so our licensed electricians check the box and wiring before mounting anything. They say when a rebalance will do, and otherwise hang the fan to code at a price fixed up front.',
     sharedFaqs: [
       {
         q: 'What does it cost to put in a ceiling fan in Carthage?',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Why has my ceiling fan started making noise?',
-        a: 'On an old lamp box, noise usually means the mount has worked loose or the blades have lost their balance. Grinding or humming from the motor points to wear. We tighten, rebalance and run every speed, and when the motor is the problem, a new fan is money better spent.',
+        a: 'On an old lamp box, noise usually means the mount has worked loose or the blades have lost their balance, and both can be put right on the spot. Grinding or humming from the motor itself is a different matter, since it points to wear inside. We tighten, rebalance and run every speed to find which it is, and when the motor is the problem, a new fan is money better spent.',
       },
     ],
   },

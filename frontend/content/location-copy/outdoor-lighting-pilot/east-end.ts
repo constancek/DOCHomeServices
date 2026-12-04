@@ -8,7 +8,7 @@ export const eastEnd: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'A tenant reports a dead stoop light at my rental in the East End. Whose job is that?',
-      a: 'Yours, as the landlord. Under ORC 5321.04 (A)(4), Ohio landlords must keep supplied electrical fixtures in good and safe working order. Tenants may screw in a fresh bulb, and anything wired waits for your sign-off. We hang lights and leave lease questions to you, then book the visit with you directly.',
+      a: 'Yours, as the landlord. Under ORC 5321.04 (A)(4), Ohio landlords must keep supplied electrical fixtures in good and safe working order. A tenant may screw in a fresh bulb, but anything wired waits for your sign-off. We stay out of the lease and work for you directly, booking the visit with you and hanging the light.',
     },
     {
       q: 'Will IBI inspect new outdoor lights at my house in the East End?',
@@ -35,7 +35,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in the East End',
-        body: 'Winter brings about 100 nights a year at or below freezing, per NOAA, so every splice outside gets sealed and every run uses outdoor-rated cable. GFCI protection goes on, and a dedicated circuit joins it if the load demands. Trenches and any switch indoors are priced up front. Weather Service flood notes name the East End, so if the Ohio rose over a fixture or yard cable, keep it switched off until we test it.',
+        body: 'Winter brings about 100 nights a year at or below freezing, per NOAA, so every splice outside gets sealed and every run uses outdoor-rated cable built to sit through that cold. GFCI protection goes on, and a dedicated circuit joins it if the load demands one. Trenches and any switch indoors are priced up front along with the rest of the job. Water is the other risk here: Weather Service flood notes name the East End, so if the Ohio rose over a fixture or yard cable, keep it switched off until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Outdoor Lighting',

@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Census figures count every home in Day Heights as a detached house, with a median year built of 1969, so a new furnace usually goes into a basement and connects to ductwork laid out for the original unit. Many of those first furnaces vented into a masonry chimney. A high-efficiency replacement needs a plastic vent run out a side wall plus a condensate drain, and a water heater still using the chimney may then need a liner. We price it before work, and tell you if a repair is enough.',
   emergencyParagraph:
-    'January lows here run near 23F (National Weather Service). When a furnace dies in Day Heights, we usually replace it that day, weekends included, if we stock it. If you smell gas, leave the switches alone and call the gas company from the yard. If the carbon monoxide alarm goes, clear the house, because babies and frail relatives can’t wait.',
+    'January lows here run near 23F (National Weather Service), so when a furnace dies in Day Heights, we usually replace it that day, weekends included, if we stock it. Two situations come before the furnace: if you smell gas, leave the switches alone and call the gas company from the yard, and if the carbon monoxide alarm goes, clear the house, because babies and frail relatives can’t wait.',
   commonIntro:
     'Day Heights is mostly houses from the 1940s through the 1970s, and replacement calls here tend to start with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Day Heights, and When a Repair Will Do',
-        body: 'The 1969 house tells us nothing; the furnace in it tells us plenty. If the unit in your basement in Day Heights is a newer one and the blower motor or control board gave out, we repair it and quote it that way. If the heat exchanger shows a crack, carbon monoxide can leak, so the unit stays off and gets replaced. Oil furnaces that soot up between cleanings, any furnace that breaks every winter, models whose parts are gone, and far bedrooms that stay cold all point to replacement. Doing it before winter is sensible. You get both quotes.',
+        body: 'The 1969 house tells us nothing; the furnace in it tells us plenty. If the unit in your basement in Day Heights is a newer one and the blower motor or control board gave out, we repair it and quote it that way. If the heat exchanger shows a crack, carbon monoxide can leak, so the unit stays off and gets replaced. Oil furnaces that soot up between cleanings, any furnace that breaks every winter, models whose parts are gone, and far bedrooms that stay cold all point to replacement, which is easier to schedule before winter than during it. Either way, you get both quotes.',
       },
       {
         title: 'Choosing the Right New Furnace in Day Heights',
-        body: 'Before choosing a size, we add up the heat your rooms lose through a Cincinnati winter, since the label on a furnace from decades ago is no guide and an oversized replacement would run in short spurts and leave the far end of the house cool. A gas house keeps gas once the line passes. An oil or electric house keeps its fuel unless you’d like a price on switching. Radiators and a boiler are a boiler job. We look over the vent and ducts, file the county permit and take the old furnace with us when we go.',
+        body: 'Before choosing a size, we add up the heat your rooms lose through a Cincinnati winter, since the label on a furnace from decades ago is no guide and an oversized replacement would run in short spurts and leave the far end of the house cool. The fuel generally stays put. A gas house keeps gas once the line passes, and an oil or electric house keeps its fuel unless you’d like a price on switching, while radiators and a boiler are a boiler job rather than a furnace one. We also look over the vent and ducts, file the county permit and take the old furnace with us when we go.',
       },
       {
         title: 'Financing a New Furnace in Day Heights',

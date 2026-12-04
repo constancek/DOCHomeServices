@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'Swapping a furnace in South Cumminsville means, most of the time, a detached house with a basement, and Census figures date 45.5% of the houses to 1939 or earlier. On those, expect the flue to run into a brick chimney and supply ducts cut for whatever furnace stood there first, plus a cellar stair the crate barely clears. Gas heats 70.2% of homes on Dreman and Elmore, so gas-to-gas is normal. Your number is settled before tools come out, and if a single part fixes it, we’ll say that instead.',
   emergencyParagraph:
-    'Lows near 23F make a cold house urgent for an infant, a grandparent or someone sick. If you smell gas, walk out without touching switches or relighting, then phone the gas company. Everybody leaves when the CO alarm sounds. A cracked heat exchanger keeps it off. Most stocked installs happen the same day, weekends too, or we lay out options.',
+    'Lows near 23F make a cold house urgent for an infant, a grandparent or someone sick. If you smell gas, walk out without touching switches or relighting anything, then phone the gas company, and if the CO alarm sounds, everybody leaves. A cracked heat exchanger keeps the furnace off until it’s dealt with. Most stocked installs happen the same day, weekends too, and when one can’t, we lay out the options.',
   commonIntro:
     'Owners along Dreman Avenue and Elmore Street tend to start shopping for a replacement after one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southCumminsville: LocationServiceCopy = {
     },
     {
       q: 'I rent in South Cumminsville and the furnace died. Can I hire you?',
-      a: 'Your landlord has to make that call, since the furnace belongs to them. Put the problem in a dated letter or text and save it. Where the tenant can’t set the heat, city code wants a rental at 70F or warmer through cold weather. We swap furnaces; the lease is between the two of you.',
+      a: 'Your landlord has to make that call, since the furnace belongs to them, so put the problem in a dated letter or text and save it. City code backs you in the meantime: where the tenant can’t set the heat, a rental has to be kept at 70F or warmer through cold weather. We swap furnaces, while the lease stays between the two of you.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in South Cumminsville, and When a Repair Will Do',
-        body: 'Look at the furnace itself, never the age of the house. If yours is fairly recent and only the igniter quit, or a flame sensor got dirty, fixing it beats buying new, and the quote will say so. Things change if the heat exchanger has a crack. That can push carbon monoxide into the house, so the unit stays shut down until it’s gone. A third service call in two winters, a discontinued board, or an owner in South Cumminsville who just wants this settled before the first hard freeze all lean toward replacing. You get both figures side by side and pick.',
+        body: 'Look at the furnace itself, never the age of the house. If yours is fairly recent and only the igniter quit, or a flame sensor got dirty, fixing it beats buying new, and the quote will say so. A cracked heat exchanger changes that, because the crack can push carbon monoxide into the house, so the unit stays shut down until it’s gone. A third service call in two winters, a discontinued board, or an owner in South Cumminsville who just wants this settled before the first hard freeze all lean toward replacing. You get both figures side by side and pick.',
       },
       {
         title: 'Choosing the Right New Furnace in South Cumminsville',
@@ -37,12 +37,12 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in South Cumminsville',
-        body: 'Heat shouldn’t sit on hold until a savings account recovers. Owners in South Cumminsville can finance the new furnace through us, hear back on credit instantly when approved, and clear the balance ahead of schedule without a penalty. The flat price gets your signature before the old unit is touched, so nothing changes after the crew starts. A cold snap is a poor week to sit shivering over a budget.',
+        body: 'Heat shouldn’t sit on hold until a savings account recovers, and a cold snap is a poor week to sit shivering over a budget. Owners in South Cumminsville can finance the new furnace through us, hear back on credit instantly when approved, and clear the balance ahead of schedule without a penalty. The flat price gets your signature before the old unit is touched, so the amount you finance is settled and nothing changes after the crew starts.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Furnace Installation',
     whyParagraph:
-      'Since 1993 our family has run the company, and cellar stairs in South Cumminsville are routine for our crews. Technicians hold licenses and insurance and pass background checks and drug screens. Prices get locked first.',
+      'Since 1993 our family has run the company, and cellar stairs in South Cumminsville are routine for our crews. Every technician holds a license and insurance and has passed background checks and drug screens, and the price gets locked before any work begins.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a new furnace in South Cumminsville?',
@@ -50,7 +50,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Is my old furnace worth fixing in South Cumminsville, or is it time to replace?',
-        a: 'Recent furnace, one dead part such as a pressure switch: fix it. A cracked exchanger, a repair bill every winter, parts nobody makes or rooms that stay chilly through every fix: replace it. We hand you both numbers at the same visit and let the decision stay yours.',
+        a: 'If the furnace is recent and one part such as a pressure switch has died, fix it. If the exchanger has cracked, a repair bill arrives every winter, parts are no longer made or rooms stay chilly through every fix, replace it. We hand you both numbers at the same visit and let the decision stay yours.',
       },
       {
         q: 'How fast can you get a new furnace into a house in South Cumminsville?',

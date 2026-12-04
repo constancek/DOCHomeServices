@@ -37,7 +37,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in California',
-        body: 'Two things belong to Duke Energy Ohio, the line from the pole and the meter. The pipe, weatherhead, riser, cable and the box holding the meter belong to whoever owns the house. Duke shuts off the service first, our crew generally needs a single day, an inspector then reviews the work, and Duke restores power after a pass. Because of that order, the permit is filed the day you book.',
+        body: 'Two things belong to Duke Energy Ohio, the line from the pole and the meter, while the pipe, weatherhead, riser, cable and the box holding the meter belong to whoever owns the house. Repairs on the owner’s side follow a set order: Duke shuts off the service first, our crew generally needs a single day, an inspector then reviews the work, and Duke restores power after a pass. Because the inspection has to happen before power comes back, the permit is filed the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'How can I tell if a storm has damaged my mast?',
-        a: 'Usually a pipe leaning off true, a weatherhead pulled from the wall or a meter box tipped away from the siding. Most of these follow a limb on the wires during a storm. Once the roof seal loosens, water starts getting in. Your homeowner’s insurance, not the utility, deals with damage on your side.',
+        a: 'Usually you can see it from the yard: a pipe leaning off true, a weatherhead pulled from the wall or a meter box tipped away from the siding. Most of these follow a limb landing on the wires during a storm. Don’t let it sit, because once the roof seal loosens, water starts getting in. Your homeowner’s insurance, not the utility, deals with damage on your side.',
       },
     ],
   },

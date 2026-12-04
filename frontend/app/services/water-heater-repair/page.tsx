@@ -40,10 +40,10 @@ const problems = [
 
 
 const faqs = [
-  { q: 'Why is my water heater not producing hot water?', a: 'On an electric unit it is usually a failed heating element or thermostat; on a gas unit it is often a pilot, ignition, or gas-supply issue. A tank thick with sediment can also struggle to heat. We diagnose which it is and fix it.' },
+  { q: 'Why is my water heater not producing hot water?', a: 'On an electric unit it is usually a failed heating element or thermostat; on a gas unit it is often a pilot, ignition, or gas-supply issue. On either kind, a tank thick with sediment can also struggle to heat, because the buildup sits between the heat and the water. We diagnose which of these it is and fix it.' },
   { q: 'What causes a leaking water heater?', a: 'Leaks come from a failing temperature-and-pressure relief valve, loose fittings, or corrosion inside the tank. A valve or fitting leak is usually a quick repair; a tank that is rusted through means it is time to replace.' },
   { q: 'How fast can you repair a water heater?', a: 'Most repairs are handled the same day (we carry common parts), and we are on call 7 days a week for emergencies like a leak or a total loss of hot water.' },
-  { q: 'Do you repair gas and electric water heaters?', a: 'Yes: gas, electric, and tankless, on all major brands.' },
+  { q: 'Do you repair gas and electric water heaters?', a: 'Yes. We repair gas, electric, and tankless water heaters on all major brands.' },
   { q: 'How do I know if I should repair or replace?', a: 'If the unit is under about 10 years old and the issue is isolated, a repair makes sense. If it is older, leaking from the tank, or failing repeatedly, replacement is usually the better long-term value, and we will tell you honestly which we would do.' },
 ];
 
@@ -101,18 +101,22 @@ export default function WaterHeaterRepairPage() {
             Water heater repair across {site.serviceArea} usually traces back to one part: a
             thermocouple or gas valve on a gas tank, a burned out element on an electric one, or a
             relief valve that drips. Scale is the other regular, since Greater Cincinnati Water Works
-            reports hardness of 126 to 140 mg/L. If the unit is under about 10 years old and the fault
-            is isolated, repair makes sense. You see the cause and the flat rate before a new part goes
-            in.
+            reports hardness of 126 to 140 mg/L, and that buildup is often what wears those parts out
+            early. When the trouble is a single part like these, the age of the unit decides the
+            rest: if it is under about 10 years old and the fault is isolated, repair makes sense.
+            Either way, you see the cause and the flat rate before a new part goes in.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Emergency Water Heater Repair in {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A tank leaking from the bottom keeps spilling into the basement until the cold supply is
-            shut off, and no hot water is hardest on babies and older relatives. Winter makes it worse:
-            NOAA normals count about 100 nights a year at or below freezing in Cincinnati. Most water
+            A tank leaking from the bottom keeps spilling into the basement until the cold
+            supply is shut off, so a leak like that is the first kind of water heater emergency.
+            The second is simply losing hot water, which is hardest on babies and older relatives
+            who cannot wash or bathe in cold water. Winter raises the stakes on both, since NOAA
+            normals count about 100 nights a year at or below freezing in Cincinnati, and a cold
+            house with no hot water gets hard to live in quickly. For either one, most water
             heater emergencies get a technician the same day, weekends included.
           </p>
 
@@ -132,7 +136,7 @@ export default function WaterHeaterRepairPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/wh-signs.webp)' }}
             role="img"
             aria-label="Technician servicing a water heater"
@@ -143,7 +147,9 @@ export default function WaterHeaterRepairPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Everything {site.name} does is fueled by passion. We are a family-owned company that
-              specializes in plumbing, heating, cooling, and electrical.
+              specializes in plumbing, heating, cooling, and electrical, and a water heater draws on
+              more than one of those trades, with gas or electric making the heat and plumbing
+              carrying the water.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Water heaters often show warning signs before they stop working completely. Addressing
@@ -191,7 +197,7 @@ export default function WaterHeaterRepairPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician explaining a water heater repair to a homeowner"
@@ -204,8 +210,9 @@ export default function WaterHeaterRepairPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Common Water Heater Problems</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Over time, normal use leads to wear and performance issues. Our technicians repair a wide
-            range of water heater problems, including:
+            Over time, normal use wears down the parts inside a water heater, and that wear shows up
+            as performance issues you notice at the tap. Our technicians repair the water heater
+            problems behind them, including:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {problems.map((p) => (
@@ -216,8 +223,9 @@ export default function WaterHeaterRepairPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            These problems reduce efficiency and comfort if left unaddressed. Timely repair restores
-            hot water and protects your system from further damage.
+            Left unaddressed, these problems cut into efficiency and comfort, and they tend to
+            grow while the heater keeps running with a fault. Repairing them promptly restores
+            your hot water and protects the rest of the system from further damage.
           </p>
 
         </div>
@@ -246,7 +254,10 @@ export default function WaterHeaterRepairPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Water Heater Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            No hot water usually means a failed element or thermostat on an electric unit, or a pilot or ignition fault on gas. If the tank itself is leaking, replacement is usually the better value, and we will say so.
+            No hot water usually means a failed element or thermostat on an electric unit, or a
+            pilot or ignition fault on gas, and those parts can be replaced on their own. If the
+            tank itself is leaking, though, replacement is usually the better value, and we will
+            say so.
           </p>
 
         </div>
@@ -282,8 +293,9 @@ export default function WaterHeaterRepairPage() {
               Get Fast, Reliable Water Heater Repair Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              When your water heater stops working, you need fast, dependable service backed by
-              experience and honest recommendations. Call now or request an estimate.
+              When your water heater stops working, you need a fast, dependable repair from
+              people with the experience to find the fault and the honesty to recommend only
+              what it needs. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

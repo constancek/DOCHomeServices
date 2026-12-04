@@ -27,16 +27,16 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Check the basics before calling. An outlet that quits in the bathroom, kitchen, basement or porch often traces to a tripped GFCI, which may be in another room; press reset. One breaker that trips and resets cleanly is routine. A lamp that won’t come on may need a bulb or be on a switched outlet. You probably need us for a fuse box, two-prong outlets through most of the house, cords stapled along walls, lights flickering on several circuits, or before buying, selling or adding air conditioning to an older Evanston home.',
+        body: 'Check the basics before calling. An outlet that quits in the bathroom, kitchen, basement or porch often traces to a tripped GFCI, which may be in another room, so press reset. One breaker that trips and resets cleanly is routine, and a lamp that won’t come on may need a bulb or be on a switched outlet. The signs that you probably need us look different: a fuse box, two-prong outlets through most of the house, cords stapled along walls, lights flickering on several circuits, or plans to buy, sell or add air conditioning to an older home in Evanston.',
       },
       {
         title: 'Inspection, Repair or Rewire in Evanston?',
-        body: 'Age is a clue; the findings decide. A 1915 Evanston house rewired in the 1990s may need just a few things: a splice tightened, a tired breaker swapped, GFCI protection added at the kitchen counter. A panel too small for central air, or one that’s failing, gets replaced. If cloth or knob-and-tube wiring still feeds a good part of the house, you see a full rewire quote beside the room-by-room repairs. Ours is a safety inspection with a written report; permitted work also needs the official inspection, and we file for the permit and book it. Then you choose.',
+        body: 'Age is a clue, but the findings decide. A house in Evanston built in 1915 and rewired in the 1990s may need just a few things: a splice tightened, a tired breaker swapped, GFCI protection added at the kitchen counter. A panel too small for central air, or one that’s failing, gets replaced. If cloth or knob-and-tube wiring still feeds a good part of the house, you see a full rewire quote beside the room-by-room repairs, and then you choose. Ours is a safety inspection with a written report, while permitted work also needs the official inspection, and we file for the permit and book it.',
       },
     ],
     whyTitle: 'Why Evanston Homeowners and Landlords Call Us',
     whyParagraph:
-      'Evanston has owners on some streets and landlords on others, mostly in pre-war houses. We inspect either way, explain the findings plainly, and quote flat before starting. Licensed, insured technicians.',
+      'Evanston has owners on some streets and landlords on others, mostly in pre-war houses. Our licensed, insured technicians inspect for either, explain the findings plainly, and quote a flat price before starting.',
     sharedFaqs: [
       {
         q: 'What does an Evanston electrical inspection cost?',

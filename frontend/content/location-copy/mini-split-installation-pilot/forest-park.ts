@@ -48,7 +48,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'How long will it take to put in a mini-split in Forest Park?',
-        a: 'Usually a day when one head feeds one condenser. Every added head adds copper and a drain to route, so multi-zone stretches out. Occupied apartments can take longer while we work around tenants. The owner gets expected start and finish dates when the price is given.',
+        a: 'Usually a day when one head feeds one condenser. Every added head adds copper and a drain to route, so multi-zone stretches out, and occupied apartments can take longer while we work around tenants. Whatever the setup, the owner gets expected start and finish dates when the price is given.',
       },
       {
         q: 'Does a mini-split also heat a home in Forest Park?',

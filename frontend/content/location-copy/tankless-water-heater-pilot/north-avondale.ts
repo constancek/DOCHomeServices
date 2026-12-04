@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'North Avondale’s median house dates to 1938 by Census figures, and 64.8% were built before 1940, so a tankless job here usually starts in the basement of a big Queen Anne or Craftsman. Down there the old tank shares the furnace chimney. A tankless heater can’t join it, so it gets a dedicated exhaust through a side wall, and the gas supply from the meter often has to grow. In the apartment buildings, the owner decides. One flat price comes first.',
+    'North Avondale’s median house dates to 1938 by Census figures, and 64.8% were built before 1940, so a tankless job here usually starts in the basement of a big Queen Anne or Craftsman. There the old tank shares the furnace chimney, which a tankless heater can’t join, so the new unit gets a dedicated exhaust through a side wall, and the gas supply from the meter often has to grow. Owners make the decision for the apartment buildings. We give one flat price first.',
   emergencyParagraph:
-    'When water shows beneath the heater, close the cold handle under it and switch off its gas or circuit. Gas odor: leave by the nearest door, no switches, no relighting, then ring the gas utility. Carbon monoxide alarm: nobody stays inside. Babies, grandparents and the sick feel it first. Expect us same day on most calls, weekends included.',
+    'When water shows beneath the heater, close the cold handle under it and switch off its gas or circuit. With a gas odor, leave by the nearest door, skip the switches and any relighting, and ring the gas utility. Nobody stays inside once a carbon monoxide alarm sounds. Babies, grandparents and the sick feel it first, and you can expect us the same day on most calls, weekends included.',
   commonIntro:
     'These are the tankless calls we see most in North Avondale, from both houses and apartment buildings:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in North Avondale, and When You Don’t Need It',
-        body: 'Plenty of no-hot-water calls in big old houses never need a truck. Make sure the gas handle runs along the pipe and the breaker hasn’t tripped; a gas tankless still has a fan and a circuit board, so a dead GFCI or a Duke outage shuts it down. A crusted intake screen can be rinsed in the sink. Faucets cracked open only slightly may not trigger the burner, and a cool slug between back-to-back showers is part of the design. We come for repeat fault codes, temperature that wanders, mid-shower shutoffs, ignition and flame-sensing failures, scale, or seepage at the fittings. Repair versus replace is priced for that heater.',
+        body: 'Plenty of no-hot-water calls in big old houses never need a truck. Make sure the gas handle runs along the pipe and the breaker hasn’t tripped, since a gas tankless still has a fan and a circuit board that a dead GFCI or a Duke outage will shut down. A crusted intake screen can be rinsed in the sink. Faucets cracked open only slightly may not trigger the burner, and a cool slug between back-to-back showers is part of the design. We come out for repeat fault codes, temperature that wanders, mid-shower shutoffs, ignition and flame-sensing failures, scale, or seepage at the fittings, and we price repair versus replacement for that heater.',
       },
       {
         title: 'Tankless Water Heater Maintenance in North Avondale',
@@ -42,7 +42,7 @@ export const northAvondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old basements, shared chimneys and a new historic district make tankless work in North Avondale slower to plan than most. We’re family owned since 1993, licensed and insured, and we make it right, or you don’t pay.',
+      'Old basements, shared chimneys and a new historic district make tankless work in North Avondale slower to plan than most. We’ve been family owned since 1993, we’re licensed and insured, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a tankless job priced in North Avondale?',

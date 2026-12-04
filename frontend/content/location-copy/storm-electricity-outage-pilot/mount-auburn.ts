@@ -29,7 +29,7 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Mount Auburn',
-        body: 'Your neighbour’s porch light is on, the streetlights are back, and your flat is still black. That gap means the fault lives on gear the owner of the building is responsible for, namely the weatherhead, mast, entrance cable, meter base and panel. The utility owns the poles, the line running to the house and the meter itself, and that’s where its crew stops. A meter base torn from the wall or a buckled mast won’t be energised again until a licensed electrician fixes it. We document it, rebuild it, arrange the Inspection Bureau, Inc. visit and give the utility what it asks for.',
+        body: 'Your neighbor’s porch light is on, the streetlights are back, and your flat is still black. That gap means the fault lives on gear the owner of the building is responsible for, namely the weatherhead, mast, entrance cable, meter base and panel. The utility owns the poles, the line running to the house and the meter itself, and that’s where its crew stops, so a meter base torn from the wall or a buckled mast won’t be energized again until a licensed electrician fixes it. We document the damage, rebuild it, arrange the Inspection Bureau, Inc. visit and give the utility what it asks for.',
       },
       {
         title: 'Storm Safety Before the Repair in Mount Auburn',
@@ -42,7 +42,7 @@ export const mountAuburn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Call Us After a Storm',
     whyParagraph:
-      'Licensed electricians who see a house without power as urgent. We photograph damage for the insurer, rebuild masts, meter bases and entrance cable, meet the inspector so the utility can reconnect, and quote first.',
+      'Our licensed electricians treat a house without power as urgent. We photograph damage for the insurer, rebuild masts, meter bases and entrance cable, meet the inspector so the utility can reconnect, and quote first.',
     sharedFaqs: [
       {
         q: 'Why is my building in Mount Auburn still dark when the street has power?',
@@ -50,11 +50,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'What should I give my insurer after storm damage in Mount Auburn?',
-        a: 'Adjusters lean on two things, pictures of the wreckage before cleanup and an invoice broken down line by line. We hand you both. A ruined mast or meter base belongs on your homeowner claim rather than with the utility, and how much gets paid is the adjuster’s decision. Financing helps qualifying homeowners spread the cost.',
+        a: 'Adjusters lean on two things, pictures of the wreckage before cleanup and an invoice broken down line by line, and we hand you both. A ruined mast or meter base belongs on your homeowner claim rather than with the utility, and how much gets paid is the adjuster’s decision. For whatever the claim leaves uncovered, financing helps qualifying homeowners spread the cost.',
       },
       {
         q: 'How soon can you come to Mount Auburn after a storm?',
-        a: 'Get your name on our list right away. After a big storm the uptown neighbourhoods all ring at once, and we work through the list strictly in order. On most calls an electrician is at the door that day, weekends too, and putting the service right is normally a single day of work.',
+        a: 'Get your name on our list right away, because after a big storm the uptown neighborhoods all ring at once and we work through the list strictly in order. On most calls an electrician is at the door that day, weekends too, and putting the service right is normally a single day of work.',
       },
     ],
   },

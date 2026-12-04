@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, most homes went up after the war, and the median house dates from 1968 by Census figures. About seven in ten homes are detached houses on their own lots, which usually means a long sewer lateral crossing a yard where trees have grown for decades. Roots find the joints in laterals that age. Roughly three in ten homes are rented, spread across the Green and Colerain township sides. We find the clog first, then hand you a fixed price, and the cable waits for your approval.',
+    'In White Oak, most homes went up after the war, and the median house dates from 1968 by Census figures. About seven in ten homes are detached houses on their own lots, which usually means a long sewer lateral crossing a yard where trees have grown for decades, and roots find the joints in laterals that age. Roughly three in ten homes are rented, spread across the Green and Colerain township sides, so a landlord may be the one approving the work. Either way, we find the clog first, then hand you a fixed price, and the cable waits for your approval.',
   emergencyParagraph:
-    'If sewage starts pushing up through a basement floor drain in White Oak, keep small children and anyone with a fragile immune system upstairs. Paneling, drywall and carpet keep absorbing it the longer it stays. Don’t flush, and leave the washer and dishwasher off. Our plumbers clear most of these the day they happen, Saturday and Sunday included.',
+    'If sewage starts pushing up through a basement floor drain in White Oak, keep small children and anyone with a fragile immune system upstairs. After that, stop adding water. Don’t flush, and leave the washer and dishwasher off, because paneling, drywall and carpet keep absorbing it the longer it stays. Our plumbers clear most of these the day they happen, Saturday and Sunday included.',
   commonIntro:
     'Post-war houses from the 1950s through the 1970s make up much of White Oak, and their drains tend to complain in these ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in White Oak',
-        body: 'Around White Oak, most kitchens clog on fat and food scraps, worse where a disposal grinds peelings into paste. Family bathrooms trap hair wrapped in soap film, and toilets back up on wipes. The main line under the basement floor is the weak point in houses of this age, since every fixture empties into it and an older lateral lets roots in at the joints. A gurgling floor drain, or two fixtures slowing at once, points there. On one slow sink, pull the stopper, fish out the hair and try a plunger. A thorough cleaning restores full flow and delays the next clog considerably.',
+        body: 'Around White Oak, most kitchens clog on fat and food scraps, worse where a disposal grinds peelings into paste. Family bathrooms trap hair wrapped in soap film, and toilets back up on wipes. The main line under the basement floor is the weak point in houses of this age, since every fixture empties into it and an older lateral lets roots in at the joints, so a gurgling floor drain, or two fixtures slowing at once, points there. A single slow sink is usually a local clog: pull the stopper, fish out the hair and try a plunger. When the trouble runs deeper than one drain, a thorough cleaning restores full flow and delays the next clog considerably.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in White Oak',
-        body: 'Our plumber diagnoses before cleaning anything. A repeat clog or a backed-up main gets an inspection camera, which shows what is blocking the pipe and how far along. A cable machine opens a plug in a single spot, such as a toilet trap or a vanity drain. A hydro jetter blasts water at high pressure around the pipe walls, scouring grease, chronic buildup and root mats from mains across White Oak. When the camera shows a cracked or dropped section, we say so once, as a repair. Finally every fixture is run full, and you can book a yearly cleaning if you like.',
+        body: 'Our plumber diagnoses before cleaning anything. A repeat clog or a backed-up main gets an inspection camera, which shows what is blocking the pipe and how far along. A cable machine opens a plug in a single spot, such as a toilet trap or a vanity drain. A hydro jetter blasts water at high pressure around the pipe walls, scouring grease, chronic buildup and root mats from mains across White Oak. When the camera shows a cracked or dropped section, no cleaning will hold, so we tell you once, plainly, that it needs a repair. Finally every fixture is run full to prove the line is clear, and you can book a yearly cleaning if you like.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in White Oak',
@@ -42,7 +42,7 @@ export const whiteOak: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Drain Cleaning',
     whyParagraph:
-      'We look down the line on camera before touching it, pull out the full blockage, reach most houses the same day and give you a flat figure first. Every plumber we send to White Oak is licensed.',
+      'We look down the line on camera before touching it, so we know what is in there and pull out the full blockage. We reach most houses the same day, give you a flat figure first, and every plumber we send to White Oak is licensed.',
     sharedFaqs: [
       {
         q: 'How much does it cost to clear a drain in White Oak?',

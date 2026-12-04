@@ -12,7 +12,7 @@ export const monfortHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Monfort Heights. May I put up a ceiling fan?',
-      a: 'Ask the owner first, because a landlord or property manager has to approve the fan and book our visit. In Ohio, ORC 5321.04 (A)(4) puts a landlord on the hook for keeping any electrical fixture they provided in good and safe working order. Swapping remote batteries or reversing the spin is fine for tenants. We hang fans, not leases.',
+      a: 'Ask the owner first, because a landlord or property manager has to approve the fan and book our visit. In Ohio, ORC 5321.04 (A)(4) puts a landlord on the hook for keeping any electrical fixture they provided in good and safe working order, which is why the decision sits with them. Small jobs like swapping remote batteries or reversing the spin are fine for tenants. We hang fans, not leases.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Monfort Heights',
-        body: 'Buy the fan for the room it’s headed to. A small bedroom in an older house takes a short blade span, while a large family room or open kitchen in a newer house needs a wider sweep to reach the corners. Sloped or tall ceilings call for a down rod, and low ones for a flush mount. Decks and porches need weather-rated fans. A fan with a light suits any room that has only one ceiling fixture. Between two lookalikes on the shelf, the higher airflow rating moves more air, and that’s the one to take home.',
+        body: 'Buy the fan for the room it’s headed to. A small bedroom in an older house takes a short blade span, while a large family room or open kitchen in a newer house needs a wider sweep to reach the corners. Ceiling height decides the mount, with a down rod for sloped or tall ceilings and a flush mount for low ones, and anything going on a deck or porch has to be weather-rated. If the room has only one ceiling fixture, a fan with a light keeps you from losing it. When two lookalikes sit side by side on the shelf, the higher airflow rating moves more air, and that’s the one to take home.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Monfort Heights',
-        body: 'Around Monfort Heights, lots of fan gripes end with a screwdriver. Firm up every blade screw plus the hanger, then press the carton’s stick-on weights to whichever blade droops. Fresh batteries wake most silent remotes. Glance at the pull chain notch and the wall toggle, and nudge the reversing slide once frost arrives. Our part starts with a dome-light box that can’t hold a fan, any new cable or switch, a two-story family room, or a motor that hums, runs hot or makes bulbs flicker. Inspection Bureau, Inc. handles electrical permits across Green Township, and where one is required, we pull it.',
+        body: 'Around Monfort Heights, lots of fan gripes end with a screwdriver. Firm up every blade screw plus the hanger, then press the carton’s stick-on weights to whichever blade droops. Fresh batteries wake most silent remotes, and if the fan still won’t respond, glance at the pull chain notch and the wall toggle. Once frost arrives, nudge the reversing slide. Our part starts where those fixes end: a dome-light box that can’t hold a fan, any new cable or switch, a two-story family room, or a motor that hums, runs hot or makes bulbs flicker. Inspection Bureau, Inc. handles electrical permits across Green Township, and where one is required, we pull it.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Monfort Heights',

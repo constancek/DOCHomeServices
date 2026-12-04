@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'White Oak is mostly mid-century houses, and their sewer trouble tends to come from age and roots. Census numbers put the typical home at 1968, with about seven in ten detached, so a long run from the house to the street main under an established yard is common. Roughly one home in five is in a building of five or more units, where neighbors share a line. A camera tells us whether your lateral or the public main is blocked, and you okay the written figure first.',
+    'White Oak is mostly mid-century houses, and their sewer trouble tends to come from age and roots. Census numbers put the typical home at 1968, with about seven in ten detached, so a long run from the house to the street main under an established yard is common. Roughly one home in five is in a building of five or more units, where neighbors share a line and one blockage reaches several households. Because the fault could sit in your pipe or the city’s, a camera tells us whether your lateral or the public main is blocked, and you okay the written figure first.',
   emergencyParagraph:
     'Sewage from a floor drain in White Oak is a health hazard, so the kids and the pets go elsewhere. Shut off the dishwasher and washer and stop flushing. If it keeps creeping up and the water shutoff is within safe reach, turn it off. We get a plumber to most backup calls the same day, weekends as well.',
   commonIntro:
@@ -41,7 +41,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in White Oak',
-        body: 'In White Oak, feeding a snake through a root-packed lateral trims a tunnel and leaves the root ball growing in the joint. Water moves for a while, then the same blockage returns on its own timetable. Paying for a second or third snaking on one line usually means paying for a diagnosis that was never done. A single camera run shows what is really down there.',
+        body: 'In White Oak, feeding a snake through a root-packed lateral trims a tunnel and leaves the root ball growing in the joint. Water moves for a while, then the same blockage returns on its own timetable, because nothing was done about the roots themselves. Paying for a second or third snaking on one line usually means paying for a diagnosis that was never done. A single camera run shows what is really down there, and what the line needs beyond another clearing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Sewer Backup Repair',

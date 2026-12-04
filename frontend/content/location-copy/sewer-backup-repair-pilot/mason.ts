@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, cooking fat does more harm to sewer lines than roots do. Half the houses were built across the 1990s and 2000s, and the Census median sits at 1996, so most laterals here are young pipe that years of kitchen grease have slowly coated shut. Townhouses, close to a fifth of homes, can tie several kitchens into one run. Roots still matter near the original town center. Sometimes the plug lies in the public main instead. Either way, a price is agreed in writing before work starts.',
+    'In Mason, cooking fat does more harm to sewer lines than roots do. Half the houses were built across the 1990s and 2000s, and the Census median sits at 1996, so most laterals here are young pipe that years of kitchen grease have slowly coated shut. The problem compounds in townhouses, close to a fifth of homes, which can tie several kitchens into one run. Roots still matter near the original town center, and sometimes the plug lies in the public main instead. Either way, a price is agreed in writing before work starts.',
   emergencyParagraph:
     'Anything seeping out of a lower-level drain is sewage, and youngsters and pets should stay well away. Hold off on dishes, laundry and flushing until the line runs free. Should the level keep inching up, shut the house water valve if you can get there safely. Most calls in Mason see a plumber that day, weekend or not.',
   commonIntro:
@@ -37,11 +37,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mason',
-        body: 'From the cleanout, our plumber runs a camera while you watch on a screen beside the opening. A grease plug gets sliced with a cable cutter or scoured off the walls with a high-pressure jetter. A follow-up run with the camera checks the pipe past the blockage. Should the pipe itself have failed, the flat price arrives in writing before any lawn is opened. A cracked line that holds its round shape is usually lined from inside, and a crushed or separated stretch is replaced. You learn which side of the property line the fault lies on, and the video stays with you for any future sale.',
+        body: 'From the cleanout, our plumber runs a camera while you watch on a screen beside the opening. A grease plug gets sliced with a cable cutter or scoured off the walls with a high-pressure jetter, and a follow-up run with the camera checks the pipe past the blockage. Should the pipe itself have failed, the footage shows how: a cracked line that holds its round shape is usually lined from inside, and a crushed or separated stretch is replaced, with the flat price arriving in writing before any lawn is opened. You also learn which side of the property line the fault lies on, and the video stays with you for any future sale.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Mason',
-        body: 'In Mason, a snake mostly bores a hole through the fat and leaves the coating on the walls, so the line narrows back on schedule. With a sag, solids simply settle in the low spot again. If your household has paid for that visit twice, you paid twice for a guess. A camera shows the grease, belly or root mass, and the repair follows that.',
+        body: 'In Mason, a snake mostly bores a hole through the fat and leaves the coating on the walls, so the line narrows back on schedule. Where the pipe has a sag, solids simply settle in the low spot again once the snake is pulled out. If your household has paid for that visit twice, you paid twice for a guess. A camera shows whether grease, a belly or a root mass is behind it, and the repair follows what the footage shows.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Sewer Backup Repair',

@@ -37,12 +37,12 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Newtonsville',
-        body: 'The utility’s wires end where they meet your house, and the meter is theirs as well. Everything from the weatherhead to the meter box is the homeowner’s, mast, riser and cable included. The sequence runs like this. The utility shuts off the service, we spend a day on the work, an inspector takes a look, and the utility turns it back on. We send in the permit as soon as you book.',
+        body: 'The utility’s wires end where they meet your house, and the meter is theirs as well, but everything from the weatherhead to the meter box is the homeowner’s, mast, riser and cable included. Because both sides are involved, the repair runs in a set order: the utility shuts off the service, we spend a day on the work, an inspector takes a look, and the utility turns it back on. We send in the permit as soon as you book so the inspection doesn’t hold up the reconnect.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Mast Repair',
     whyParagraph:
-      'Our licensed electricians check every piece from mast top to panel, then repair or replace it to code and reflash the roof. We send the permit in at booking, and the price is settled before anyone climbs a ladder.',
+      'Our licensed electricians check every piece from mast top to panel, then repair or replace it to code and reflash the roof where the mast passes through. We send the permit in at booking so the inspection isn’t held up, and the price is settled before anyone climbs a ladder.',
     sharedFaqs: [
       {
         q: 'How do you price a mast repair out near Newtonsville?',
@@ -54,7 +54,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Are storms the main cause of mast damage around Newtonsville?',
-        a: 'They are. When a limb lands across the line to the house, the mast can bend, the roof seal can crack and rain can run straight down into the meter base. A steady wind leans masts slowly as well. Damage on your side of the connection is a matter for your own homeowner’s insurance.',
+        a: 'They are. When a limb lands across the line to the house, the mast can bend, the roof seal can crack and rain can run straight down into the meter base, and a steady wind leans masts slowly as well. When storm damage like that sits on your side of the connection, it is a matter for your own homeowner’s insurance.',
       },
     ],
   },

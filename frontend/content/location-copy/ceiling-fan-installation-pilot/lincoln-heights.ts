@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Lincoln Heights',
-        body: 'A landlord outfitting units should go room by room. Bedrooms in the apartment buildings and 1960s and 70s houses here run small, so a compact fan suits them, and a hugger keeps headroom under a standard ceiling. A big living room wants longer blades to reach the far corners of the room. Where a room has just one ceiling outlet, a fan with its own light spares you a second fixture. Balconies and covered patios take an outdoor-rated fan. Comparing two similar models, the higher airflow rating moves more air.',
+        body: 'A landlord outfitting units should go room by room. Bedrooms in the apartment buildings and 1960s and 70s houses here run small, so a compact fan suits them, and a hugger keeps headroom under a standard ceiling. A big living room is the opposite case and wants longer blades to reach its far corners. Where a room has just one ceiling outlet, a fan with its own light spares you a second fixture, and balconies and covered patios take an outdoor-rated fan. When you are down to two similar models, compare the airflow ratings, because the higher one moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Lincoln Heights',
@@ -40,7 +40,7 @@ export const lincolnHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Lincoln Heights Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians open the ceiling box and look over the wiring first. Owners hear it straight when a rebalance will do. When it won’t, the price is approved first and the fan is hung to code.',
+      'Our licensed electricians open the ceiling box and look over the wiring first, and owners hear it straight when a rebalance of the existing fan will do. When it won’t, the price is approved first and the new fan is hung to code.',
     sharedFaqs: [
       {
         q: 'How do you price ceiling fan installation for a rental in Lincoln Heights?',

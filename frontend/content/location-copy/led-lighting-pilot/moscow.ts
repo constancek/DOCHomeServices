@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'Moscow was platted in 1816, and Census figures show most of its roughly 100 homes still predate 1940, nearly all detached and owner-occupied. On Water Street and the lanes behind it, LED work usually starts with a plaster ceiling, a rotary switch and fixtures wired long before anyone pictured LED. Warm lamps suit those rooms. Where the Ohio has reached a ground floor, that lighting gets checked before it’s reused. We look over every fixture, control and run of wire, then fix the price.',
+    'Moscow was platted in 1816, and Census figures show most of its roughly 100 homes still predate 1940, nearly all detached and owner-occupied. On Water Street and the lanes behind it, LED work usually starts with a plaster ceiling, a rotary switch and fixtures wired long before anyone pictured LED, and warm lamps suit those rooms. Where the Ohio has reached a ground floor, that lighting gets checked before it’s reused. In every house we look over each fixture, control and run of wire, then fix the price.',
   commonIntro:
     'Moscow is a river village of pre-war houses, and its lighting gives away the age of the wiring in a few ways:',
   localFaqs: [
     {
       q: 'Can the old ceiling fixtures in a pre-war house in Moscow take LED?',
-      a: 'Most can. Warm LED lamps sit well in period glass and stay far cooler than the bulbs those fixtures were built around. We first look at the socket, the leads inside the canopy and the control on the wall, because a worn lead or a dimmer from another era is usually where trouble hides. Repairs are priced on their own.',
+      a: 'Most can. Warm LED lamps sit well in period glass and stay far cooler than the bulbs those fixtures were built around. We first look at the socket, the leads inside the canopy and the control on the wall, because a worn lead or a dimmer from another era is usually where trouble hides, and any repair those need is priced on its own.',
     },
     {
       q: 'Who books LED work if I’m renting a house in Moscow?',
-      a: 'Your landlord. You can replace a bulb, but new fixtures, dimmers or under-cabinet lighting need the owner’s approval and the owner’s booking. Under ORC 5321.04 (A)(4), an Ohio landlord must keep the electrical fixtures they supply in good and safe working order. Our part is lights and wiring, not lease terms.',
+      a: 'Your landlord does. You can replace a bulb, but new fixtures, dimmers or under-cabinet lighting need the owner’s approval and the owner’s booking. Under ORC 5321.04 (A)(4), an Ohio landlord must keep the electrical fixtures they supply in good and safe working order, so changes to them run through the owner. We handle the lights and wiring once they call, and the lease terms are for the two of you to settle.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Moscow',
-        body: 'In Moscow, the aim with LED is usually to keep what makes an old house pleasant and replace what burns through bulbs. An LED makes light inside a semiconductor as current crosses it, with no filament glowing hot, so almost nothing is lost as heat. The lamps draw less electricity and go much longer between changes. Warm LED looks right in old shades, and a dim parlor can gain fixtures without losing its feel. One dark light calls for a spare bulb and a look at its switch and breaker. Our visit covers each room, fixture choice and placement, the wiring plan, installation, a brightness test and a code check.',
+        body: 'In Moscow, the aim with LED is usually to keep what makes an old house pleasant and replace what burns through bulbs. An LED makes light inside a semiconductor as current crosses it, with no filament glowing hot, so almost nothing is lost as heat, the lamps draw less electricity and they go much longer between changes. Warm LED also looks right in old shades, so a dim parlor can gain fixtures without losing its feel. Our visit covers each room, fixture choice and placement, the wiring plan, installation, a brightness test and a code check. If only one light has gone dark, try a spare bulb and look at its switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Moscow',
@@ -35,7 +35,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Moscow',
-        body: 'In Moscow, old rooms carry 2700K well, a warm color close to the incandescent glow their fixtures were made for. Kitchens and bathrooms benefit from something crisper, and above the counter a high-CRI lamp keeps vegetables and bread looking like food instead of grey shapes. Put LED-rated dimmers in the parlor and bedrooms, where low light suits a quiet evening.',
+        body: 'In Moscow, old rooms carry 2700K well, a warm color close to the incandescent glow their fixtures were made for. Kitchens and bathrooms benefit from something crisper, and above the counter a high-CRI lamp keeps vegetables and bread looking like food instead of gray shapes. The parlor and bedrooms go the other way, with LED-rated dimmers to bring the light down for a quiet evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for LED Lighting',

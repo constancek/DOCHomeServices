@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'In Independence, most drain calls come from houses built in the last few decades, and the clogs track how a family cooks and bathes more than the pipe’s age. Census figures show nearly half the homes date from 2000 or later, and well over eight in ten stand alone on their own lot. So the usual suspects are a fat-coated kitchen run, disposal pulp and hair in an upstairs shower. We find the plug first, and you sign off on a fixed price before we start.',
   emergencyParagraph:
-    'A backed-up main can push dirty water into a basement shower or the lowest tub, and that water carries health risks for babies, toddlers and anyone with a weakened immune system. Drywall and flooring take it in more with each hour. Stop using water until we clear the line, which on most calls happens the same day, weekends included.',
+    'A backed-up main can push dirty water into a basement shower or the lowest tub, and that water carries health risks for babies, toddlers and anyone with a weakened immune system. Drywall and flooring soak more of it up with each hour, so stop using water until we clear the line, which on most calls happens the same day, weekends included.',
   commonIntro:
     'In the subdivisions around Independence, the warning signs usually start at the kitchen sink or an upstairs bathroom.',
   localFaqs: [

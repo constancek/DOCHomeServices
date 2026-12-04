@@ -12,7 +12,7 @@ export const northCollegeHill: LocationServiceCopy = {
     },
     {
       q: 'Can a renter in North College Hill have new LED lights installed?',
-      a: 'The landlord has to sign off and book it. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping supplied electrical fixtures in good and safe working order, so put a failing light to them in writing. Swapping a bulb doesn’t need permission. We install lights, not leases.',
+      a: 'The landlord has to sign off and book it. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping supplied electrical fixtures in good and safe working order, so put a failing light to them in writing. Swapping a bulb yourself doesn’t need permission, but new fixtures go through the owner, because we install lights, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in North College Hill',
-        body: 'An LED is a small semiconductor chip that lights up when current flows through it. Nothing gets red-hot, so very little energy turns into heat, the electric draw drops and a lamp goes far longer before it needs replacing. In a house from the 1950s, the change usually begins downstairs or in the kitchen. We walk the space with you, talk through fixtures and spacing, work out where the new connections go, install, check how bright it reads and make sure it passes code. Under-cabinet strips cure shadowed counters. When a light quits, a known-good bulb and the breaker are worth checking first.',
+        body: 'An LED is a small semiconductor chip that lights up when current flows through it. Nothing gets red-hot, so very little energy turns into heat, the electric draw drops and a lamp goes far longer before it needs replacing. In a house from the 1950s, the change usually begins downstairs or in the kitchen, where under-cabinet strips cure shadowed counters. We walk the space with you, talk through fixtures and spacing, work out where the new connections go, install, check how bright it reads and make sure it passes code. If one of those lights quits later, a known-good bulb and the breaker are worth checking before you call.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in North College Hill',
@@ -44,7 +44,7 @@ export const northCollegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED work priced in North College Hill?',
-        a: 'LED fixtures are inexpensive, so the rest is labour and wiring. Around here that means recessed housings in a low basement ceiling, a strip under the kitchen cabinets, a garage circuit or a dimmer replacement. One flat rate is set first, from fixture count, complexity and lighting type. Qualifying homeowners can finance.',
+        a: 'LED fixtures are inexpensive, so most of the price is labor and wiring. Around here that means recessed housings in a low basement ceiling, a strip under the kitchen cabinets, a garage circuit or a dimmer replacement. One flat rate is set first, from fixture count, complexity and lighting type, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why does my dimmer make the new LED bulbs flutter?',
@@ -52,7 +52,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Which colour temperature fits a basement, kitchen or bedroom?',
-        a: 'A basement workshop takes cool light, 4000K and up. A kitchen does best around 3000K, with high-CRI lamps over the counters. Bedrooms and living rooms want warm light near 2700K. Dimmers help in rooms that shift from busy to quiet as the night goes on.',
+        a: 'Match the light to what happens in the room. A basement workshop takes cool light, 4000K and up, so you can see detail at the bench. A kitchen does best around 3000K, with high-CRI lamps over the counters where the food gets prepped. Bedrooms and living rooms, where people wind down, want warm light near 2700K, and dimmers help in rooms that shift from busy to quiet as the night goes on.',
       },
     ],
   },

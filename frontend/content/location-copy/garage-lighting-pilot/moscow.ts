@@ -27,15 +27,15 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Moscow',
-        body: 'In an old outbuilding, LED fixtures squeeze strong light from a small draw, which suits a line strung out generations back. They stay cool and keep going for years, so the ladder rarely comes down. We mount ceiling fixtures for the car, shop-style lights over a bench and utility lights by the storage. Hardly anyone heats a garage like this, and January nights at CVG bottom out near 23°F on average per NOAA’s 1991 to 2020 normals, so every fixture we hang is cold-rated. When a light quits, check the bulb and the breaker first. Then we review your use and the wiring, plan placement, mount and test.',
+        body: 'In an old outbuilding, LED fixtures squeeze strong light from a small draw, which suits a line strung out generations back, and they stay cool and keep going for years, so the ladder rarely comes down. We mount ceiling fixtures for the car, shop-style lights over a bench and utility lights by the storage. Hardly anyone heats a garage like this, and January nights at CVG bottom out near 23°F on average per NOAA’s 1991 to 2020 normals, so every fixture we hang is cold-rated. When a light quits, check the bulb and the breaker first. If the garage needs more than that, we review your use and the wiring, plan placement, mount and test.',
       },
       {
         title: 'Garage Lighting Layouts in Moscow',
-        body: 'A single bulb hung mid-ceiling in an old garage leaves tools, walls and corners in the dark. Fixtures spread along the rafters light the whole floor and shine on the bench from the front instead of over your head. Garages in Moscow tend to be part storage, part shop and part parking, and the plan serves each part. Even light also exposes the uneven old slab and any cords across it, so fewer feet catch. Figure a few hours for a typical install, depending on fixtures and wiring.',
+        body: 'A single bulb hung mid-ceiling in an old garage leaves tools, walls and corners in the dark. Fixtures spread along the rafters light the whole floor and shine on the bench from the front instead of over your head, so you aren’t working in your own shadow. Garages in Moscow tend to be part storage, part shop and part parking, and the plan serves each part. Even light also exposes the uneven old slab and any cords across it, so fewer feet catch. Figure a few hours for a typical install, depending on fixtures and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Moscow',
-        body: 'Weather-rated lamps above the garage door and down the path to the kitchen door ease the walk after dark, and motion-activated fixtures wake as you come through. Old outbuildings often lean on a tired house circuit, so if yours needs its own, the cost is explained first and tool outlets go in that same trip under a single permit. We pull permits where they apply.',
+        body: 'Weather-rated lamps above the garage door and down the path to the kitchen door ease the walk after dark, and motion-activated fixtures wake as you come through. Inside, old outbuildings often lean on a tired house circuit, so if yours needs its own, the cost is explained first and tool outlets go in that same trip under a single permit, which we pull where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Garage Lighting',

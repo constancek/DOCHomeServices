@@ -31,11 +31,11 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Wyoming',
-        body: 'Hanging is half the safety story and wiring is the other half. Chandeliers belong on a box rated for their weight, and a fixture that includes a fan belongs on a fan-rated box. Behind the plaster of a pre-war house in Wyoming, there’s often no ground conductor, and some fixtures can’t be installed until that’s solved. A light where the room never had one means new cable fished through old walls, a switch where needed and a permit in most places here. Nothing is left until it meets code.',
+        body: 'Hanging is half the safety story and wiring is the other half. Chandeliers belong on a box rated for their weight, and a fixture that includes a fan belongs on a fan-rated box. Behind the plaster of a pre-war house in Wyoming, there’s often no ground conductor, and some fixtures can’t be installed until that’s solved, so we check for one before the new light goes up. Adding a light where the room never had one means new cable fished through old walls, a switch where needed and a permit in most places here. Whichever of these the job involves, we don’t leave until the work meets code.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Wyoming',
-        body: 'LED bulbs work in most current fixtures and give strong, even light while drawing less power, lasting far longer and staying cool. Layering suits the way rooms in a house here get used, so a kitchen gets ceiling light plus pendants above the island, the dining table its chandelier, the living room a blend of ambient and accent light and the front hall enough to see the stairs by.',
+        body: 'LED bulbs work in most current fixtures and give strong, even light while drawing less power, lasting far longer and staying cool. The bigger gain comes from layering, which suits the way rooms in a house here get used: a kitchen gets ceiling light plus pendants above the island, the dining table its chandelier, the living room a blend of ambient and accent light and the front hall enough to see the stairs by.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Light Fixtures',

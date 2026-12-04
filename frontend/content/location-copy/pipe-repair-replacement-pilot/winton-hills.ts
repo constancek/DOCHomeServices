@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Almost everyone in Winton Hills rents, and most homes are housing authority property at Winton Terrace and Findlater Gardens, so this page speaks to owners and managers, and to tenants, whose first step is a work order or a call to the landlord. Winton Terrace’s brick townhouses went up in 1940 and 1941 and Findlater Gardens in 1958, years when galvanized water lines and cast-iron drains were standard practice. For owners, we pinpoint the failing run and put a flat price in writing before cutting.',
   emergencyParagraph:
-    'When a pipe bursts, tenants should close the unit’s shutoff if they know where it is and report it, since water in a two-storey townhouse runs into the rooms beneath. Mold follows lingering damp and hits asthmatic residents hardest. Exterior walls let pipes freeze in deep cold. Owners and managers get same-day help on most burst pipes, weekends included.',
+    'When a pipe bursts, tenants should close the unit’s shutoff if they know where it is and report it right away, since water in a two-story townhouse runs into the rooms beneath. If the damp lingers, mold follows, and it hits asthmatic residents hardest. Deep cold adds its own risk, because pipes in exterior walls can freeze. Owners and managers get same-day help on most burst pipes, weekends included.',
   commonIntro:
     'Residents of Winton Hills tend to notice these first, and getting a work order in early keeps a small drip from growing into a big job.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Winton Hills',
-        body: 'In Winton Hills, much of the housing stock dates to the 1940s and 1950s, so the causes follow from that. Original galvanized supply rusts on the inside until pressure falls off and threaded joints start to seep. Cast-iron drains of the same vintage corrode, crack and snag debris, which is why some drains stop up over and over. In two-storey townhouses, a joint failing on the upper floor stains the ceiling downstairs first. Pipe along exterior walls can freeze, and frequent use of drain chemicals wears down metal that’s already aged. We find the cause before settling on a repair.',
+        body: 'In Winton Hills, much of the housing stock dates to the 1940s and 1950s, so the causes follow from that. Original galvanized supply rusts on the inside until pressure falls off and threaded joints start to seep. Cast-iron drains of the same vintage corrode, crack and snag debris, which is why some drains stop up over and over. In two-story townhouses, a joint failing on the upper floor stains the ceiling downstairs first. Pipe along exterior walls can freeze, and frequent use of drain chemicals wears down metal that’s already aged. We find the cause before settling on a repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Winton Hills',

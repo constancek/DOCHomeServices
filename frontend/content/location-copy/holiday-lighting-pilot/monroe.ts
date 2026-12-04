@@ -31,7 +31,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Monroe',
-        body: 'Tall entries and broad gables put a ladder high in cold air, and our crew is the one on it. The job moves from a visit and estimate, to a design you approve, to the install, and most homes are a single day. Clips are pressed firmly onto shingle edges and gutters so they hold until removal. The National Weather Service marks the normal first freeze near October 25, and once ice coats a roof the work has to stop, so early booking gets the better dates before November fills up.',
+        body: 'Tall entries and broad gables put a ladder high in cold air, and our crew is the one on it. The job moves from a visit and estimate, to a design you approve, to the install, and most homes are a single day. Clips are pressed firmly onto shingle edges and gutters so they hold until removal. Timing matters as much as the hardware. The National Weather Service marks the normal first freeze near October 25, and once ice coats a roof the work has to stop, so early booking gets the better dates before November fills up.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Monroe',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Why pay a crew to hang holiday lights in Monroe?',
-        a: 'Nobody in the family has to climb in December. Load and GFCI planning go into the layout so the outlets keep up, and after the holidays the display comes down without you having to think about it.',
+        a: 'Because nobody in the family has to climb a ladder in December. The crew builds load and GFCI planning into the layout so the outlets keep up with the display, and after the holidays it all comes down without you having to think about it.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'A Bridgetown water heater usually lives in the basement of a postwar house. Census figures put the median home at 1962, with 40.0% built between 1940 and 1959, and close to nine in ten are owner-occupied. Those basements tend to have old gas line fittings, steel vent pipe and shutoff valves that haven’t moved in years, which we check while we’re fixing the tank. Most calls are a single part, and we tell you which one and the price before starting.',
   emergencyParagraph:
-    'Basement leak: close the valve on the cold pipe into the tank, then the gas cock or the breaker. Gas smell or carbon monoxide alarm, get everyone out, leave switches alone, and call from the yard. An infant, an older relative or someone sick makes it urgent, and most calls are same day, weekends included.',
+    'If the tank in the basement is leaking, close the valve on the cold pipe into it, then the gas cock or the breaker. If you smell gas or a carbon monoxide alarm sounds, get everyone out, leave switches alone, and call from the yard. An infant, an older relative or someone sick in the house makes it urgent, and most calls are same day, weekends included.',
   commonIntro:
     'Bridgetown calls mostly come from owners of 1940s to 1960s houses with the heater in the basement. These problems show up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Four checks come before a Bridgetown service call. Give the tank time if the household just ran several showers. See that the temperature setting is where you left it. On an electric heater, look for a tripped breaker; on gas, make sure the supply valve is open, and relight a blown-out pilot by the label if you smell nothing. Call us for rust in the hot water, rumbling, a wet floor under the tank, or a relief valve that has discharged more than once. We find the cause, explain it, agree a flat price with you and run the hot water to prove it.',
+        body: 'Four checks come before a service call in Bridgetown. Give the tank time if the household just ran several showers, and see that the temperature setting is where you left it. On an electric heater, look for a tripped breaker; on gas, make sure the supply valve is open, and relight a blown-out pilot by the label if you smell nothing. Signs that go beyond those checks are ours: rust in the hot water, rumbling, a wet floor under the tank, or a relief valve that has discharged more than once. We find the cause, explain it, agree a flat price with you and run the hot water to prove it.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Bridgetown?',
-        body: 'The house being from 1955 says nothing about the heater, so start with the date on its label. Worn thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes get repaired. A tank leaking through its own shell gets replaced, since the leak can’t be patched. We show you the repair price and the replacement price together, and you pick. If the basement venting or gas fitting needs updating for a new heater, that goes into the same quote, along with the permit. We won’t sell you a tankless unit you didn’t ask about.',
+        body: 'The house being from 1955 says nothing about the heater, so we start with the date on its label and then find the part that failed. Worn thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes can all be repaired, but a tank leaking through its own shell gets replaced, since that leak can’t be patched. Where both options are open, we show you the repair price and the replacement price together, and you pick. If the basement venting or gas fitting needs updating for a new heater, that goes into the same quote along with the permit, and we won’t sell you a tankless unit you didn’t ask about.',
       },
     ],
     whyTitle: 'Why Bridgetown Homeowners Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace my Bridgetown water heater?',
-        a: 'Fix it if one part failed and the tank is dry. The label shows its age, which matters more than when the house went up. Rust coming through the tank or a leak from its body means it’s time for a new one. We give you both numbers.',
+        a: 'Fix it if one part failed and the tank itself is dry. Go by the date on the label rather than the year the house went up, because the heater’s own age is what matters here. Rust coming through the tank or a leak from its body means it’s time for a new one, and when the choice is close, we give you both numbers so you can compare.',
       },
       {
         q: 'Why is my Bridgetown hot water running out or not coming at all?',

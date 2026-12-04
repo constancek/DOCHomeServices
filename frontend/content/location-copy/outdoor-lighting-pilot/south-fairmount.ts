@@ -8,7 +8,7 @@ export const southFairmount: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a landlord in South Fairmount be asked to fix a dead porch light?',
-      a: 'Yes, when the lamp came with the unit. Ohio’s ORC 5321.04 (A)(4) obliges an Ohio landlord to keep supplied electrical fixtures in good and safe working order. Renters on Queen City or Harrison may screw in a bulb, yet anything new outside waits for the owner, who schedules our visit. We install lights, not leases.',
+      a: 'Yes, when the lamp came with the unit. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good and safe working order, and a porch light that came with the place is one of those fixtures. Renters on Queen City or Harrison may screw in a bulb, yet anything new outside waits for the owner, who schedules our visit. We install lights, not leases.',
     },
     {
       q: 'Can you light the gangway beside my house in South Fairmount?',
@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in South Fairmount',
-        body: 'Jobs on these blocks fall into one of two camps. Lamps fixed to brick or siding, such as a porch globe, a rear-door lantern or a motion head over the gangway, are line-voltage and share the household wiring. Little yard lights for a garden strip or stair edge are low-voltage, fed by a 12-volt transformer that plugs into an outdoor receptacle. Whatever faces weather must be wet-location listed, since a hallway fixture hung outdoors corrodes within a couple of winters. Everything we mount uses LED. When a porch globe goes dark, swap the bulb, flip the wall switch and peek at the breaker.',
+        body: 'Jobs on these blocks fall into one of two camps. Lamps fixed to brick or siding, such as a porch globe, a rear-door lantern or a motion head over the gangway, are line-voltage and share the household wiring. Little yard lights for a garden strip or stair edge are low-voltage, fed by a 12-volt transformer that plugs into an outdoor receptacle. In both camps, whatever faces weather must be wet-location listed, since a hallway fixture hung outdoors corrodes within a couple of winters, and everything we mount uses LED. When a porch globe goes dark, start by swapping the bulb, flipping the wall switch and peeking at the breaker.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in South Fairmount',

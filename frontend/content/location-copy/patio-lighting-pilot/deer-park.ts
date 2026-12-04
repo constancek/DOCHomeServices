@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'In Deer Park, patio lighting mostly means bringing power to a back slab or little deck poured long after the house, beside a kitchen door with one lamp and maybe a lone old outlet nobody meant for a run of bulbs. The city was incorporated in 1912, and Census figures put the median house at 1947. About a quarter of homes are rented, so landlords make many of the calls. We look the patio over, find a power source and quote the job before any lawn is lifted.',
+    'In Deer Park, patio lighting mostly means bringing power to a back slab or little deck poured long after the house, beside a kitchen door with one lamp and maybe a lone old outlet nobody meant for a run of bulbs. The houses themselves go back much further than those patios: the city was incorporated in 1912, and Census figures put the median house at 1947. About a quarter of homes are rented, so landlords make many of the calls. We look the patio over, find a power source and quote the job before any lawn is lifted.',
   commonIntro:
     'Around Blue Ash Road and the side streets off it, patio work mostly involves 1940s and 1950s houses. These four requests arrive most:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Deer Park',
-        body: 'Slabs behind these houses usually sit open to the weather, so fixtures and bulb strands there need a wet listing. Under a solid patio roof or an awning, damp-listed fixtures are enough. A string across the yard belongs on a stretched steel line running from a fascia bracket to a sturdy post, with the line taking the strain so the cord never does. Little decks here suit riser lights and short strips under the rail. Wall lanterns on each side of the back door give the step real light. When a strand quits, reset the GFCI, flip the switch and check for a broken socket.',
+        body: 'Slabs behind these houses usually sit open to the weather, so fixtures and bulb strands there need a wet listing, though under a solid patio roof or an awning, damp-listed fixtures are enough. A string across the yard belongs on a stretched steel line running from a fascia bracket to a sturdy post, with the line taking the strain so the cord never does. The little decks here suit riser lights and short strips under the rail, and wall lanterns on each side of the back door give the step real light. If a strand quits later, reset the GFCI, flip the switch and check for a broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Deer Park',
@@ -35,7 +35,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Deer Park',
-        body: 'These houses were wired before anyone strung lights over a slab, so the back-door outlet is often the only outdoor power. We add a dedicated circuit, out through a soffit or under a strip of turf, with an inside switch on request. GFCI guards it, and splices sit in sealed boxes that ride out January lows near 23°F. Inspection Bureau, Inc. (IBI) handles electrical permits in the city; we pull one where needed and give the price first.',
+        body: 'These houses were wired before anyone strung lights over a slab, so the back-door outlet is often the only outdoor power. Rather than stretching cords from it, we add a dedicated circuit, out through a soffit or under a strip of turf, with an inside switch on request. GFCI guards it, and splices sit in sealed boxes that ride out January lows near 23°F. Inspection Bureau, Inc. (IBI) handles electrical permits in the city, so we pull one where needed and give the price first.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'How much mess does a patio lighting job leave in Deer Park?',
-        a: 'Very little. Expect most patio installs to wrap in a single day. A circuit run under the lawn lifts a narrow line of sod that gets tamped back, and a soffit run opens a short section of trim, and we explain which before the date is set. Hanging new fixtures on outdoor wiring that already works is cleaner still.',
+        a: 'Very little. Expect most patio installs to wrap in a single day. How much gets disturbed depends on the route the circuit takes: a run under the lawn lifts a narrow line of sod that gets tamped back, and a soffit run opens a short section of trim, and we explain which before the date is set. Hanging new fixtures on outdoor wiring that already works is cleaner still.',
       },
       {
         q: 'How do patio lights stay safe in wet weather in Deer Park?',

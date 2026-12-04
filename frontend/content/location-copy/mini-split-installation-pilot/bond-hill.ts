@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Bond Hill',
-        body: 'For one room, one head with its own condenser. For a double, each floor often gets a shared multi-zone condenser of its own so tenants never argue over one thermostat. Every room gets a load figure for Cincinnati summers, because heads that are too big hit the setpoint, shut off and leave the air sticky. Indoors, we mount near the ceiling on an inside wall, away from drapes. Outdoors, narrow side yards often mean a wall bracket instead of a pad. One small hole carries copper and the drain, under a cover. A new breaker feeds it, and we pull the city permit.',
+        body: 'One room needs one head with its own condenser. In a double, each floor often gets a shared multi-zone condenser of its own so tenants never argue over one thermostat. Every room gets a load figure for Cincinnati summers, because heads that are too big hit the setpoint, shut off and leave the air sticky. Indoors, we mount near the ceiling on an inside wall, away from drapes, and outdoors, narrow side yards often mean a wall bracket instead of a pad. Connecting the two takes one small hole that carries copper and the drain, under a cover. A new breaker feeds the system, and we pull the city permit.',
       },
       {
         title: 'Financing a Mini-Split in Bond Hill',
@@ -44,7 +44,7 @@ export const bondHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster, tight side yards and stacked flats are ordinary days for our crews. Every tech holds a license and insurance and has cleared background and drug screening. A family business since 1993, with no overtime charges.',
+      'Plaster, tight side yards and stacked flats are ordinary days for our crews in Bond Hill. Every tech who comes through your door holds a license and insurance and has cleared background and drug screening. We’ve been a family business since 1993, and we don’t charge overtime.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost me in Bond Hill?',

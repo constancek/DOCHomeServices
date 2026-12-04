@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'Two eras share the blocks of South Cumminsville. Census figures date nearly half the homes to 1939 or earlier, and those houses bring tired faucet seats, sweating toilet tanks and thin flow at every tap. About one in six went up after 2010, where a leaky push fitting or a badly hung dishwasher line is likelier. Roughly eight in ten are detached houses, most of them lived in by their owners. Whichever kind you own, we pinpoint the failure and quote one set price before any wrench turns.',
   emergencyParagraph:
-    'A snapped toilet feed or an overflowing bowl upstairs pours into the room below, and every hour of it costs more plaster and flooring. Turn the main off first. Wet stairs are where older parents fall. After about October 25, lines along outside walls can freeze solid. We get to most houses the same day, weekend calls included.',
+    'A snapped toilet feed or an overflowing bowl upstairs pours into the room below, and every hour of it costs more plaster and flooring, so turn the main off first. Watch the stairs while you do it, since wet steps are where older parents fall. After about October 25, lines along outside walls can freeze solid as well. We get to most houses the same day in South Cumminsville, weekend calls included.',
   commonIntro:
     'Whether the house is a century old or only a few years old, owners in South Cumminsville usually call about one of these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in South Cumminsville',
-        body: 'Water in an old house in South Cumminsville tends to travel behind plaster, while in the newer ones it hides behind painted drywall. Either way it surfaces late, as a tea-colored ceiling stain, a spongy patch of floor or a bill that jumped for no reason. A house with a leak can waste tens of thousands of gallons of water. Leak detection lets us mark the exact spot first, so we cut one opening, renew the joint or run of pipe that gave out and spare the rest of the room. Mold never gets a foothold.',
+        body: 'Water in an old house in South Cumminsville tends to travel behind plaster, while in the newer ones it hides behind painted drywall. Either way it surfaces late, as a tea-colored ceiling stain, a spongy patch of floor or a bill that jumped for no reason, and by then a house with a leak can waste tens of thousands of gallons of water. Leak detection lets us mark the exact spot first, so we cut one opening, renew the joint or run of pipe that gave out and spare the rest of the room. With the leak found and stopped that directly, mold never gets a foothold.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in South Cumminsville',

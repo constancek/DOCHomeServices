@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Half the housing on this hill, 50.2% by Census figures, dates from 1939 or earlier, so whatever cools it now was retrofitted. Expect an air handler wedged under rafters or beside a basement chimney, with supply lines threaded up through closets. Doubles and small walk-ups are common, and 66.1% of units are rented, meaning the building owner signs for any new system. Before a screw comes out, you’ll have one fixed figure to approve, and if patching the old unit makes more sense, that’s what we’ll recommend.',
   emergencyParagraph:
-    'Roughly 21 days a year hit 90F or more, per the National Weather Service, and a top-floor flat here bakes fast with the AC dead. Grandparents, infants and anyone sick suffer first. If it smells scorched, leave it off. Most calls get a new unit that day when we stock the right one, weekends too.',
+    'Roughly 21 days a year hit 90F or more, per the National Weather Service, and a top-floor flat here bakes fast with the AC dead, with grandparents, infants and anyone sick suffering first. If the unit smells scorched, leave it off. When we stock the right one, most calls get a new unit that day, weekends too.',
   commonIntro:
     'Up in Mount Adams, the replacement calls we take tend to look like one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mount Adams',
-        body: 'Sizing begins with a heat-gain calculation for your actual rooms, windows and roof, because the plate on the old condenser may have been a guess. An oversized unit flicks on and off, leaves the far bedroom stuffy and the air muggy. Retrofit ductwork in these houses gets measured and sealed where it leaks. The new condenser has to pair with the indoor coil and furnace, on a level pad even where the yard slopes. Mechanical permits come from the City of Cincinnati Department of Buildings & Inspections, and we file the one you need. The old unit and its refrigerant leave with us.',
+        body: 'Sizing begins with a heat-gain calculation for your actual rooms, windows and roof, because the plate on the old condenser may have been a guess. An oversized unit flicks on and off, leaving the far bedroom stuffy and the air muggy. The ducts count as much as the unit, so retrofit ductwork in these houses gets measured and sealed where it leaks. The new condenser has to pair with the indoor coil and furnace, on a level pad even where the yard slopes. Mechanical permits come from the City of Cincinnati Department of Buildings & Inspections, and we file the one you need. The old unit and its refrigerant leave with us.',
       },
       {
         title: 'Financing a New AC in Mount Adams',
-        body: 'Paying for a new system all at once is optional. Apply, and the credit decision comes back instantly once you’re approved; settling the balance early costs nothing extra. Because the flat figure is agreed before work begins, a unit that gave out mid-heat wave can be swapped now. Owners of doubles and small walk-ups in Mount Adams can roll several apartments into one financed job.',
+        body: 'Paying for a new system all at once is optional. Apply, and once you’re approved the credit decision comes back instantly, with nothing extra to pay for settling the balance early. Because the flat figure is agreed before work begins, a unit that gave out mid-heat wave can be swapped now, and owners of doubles and small walk-ups in Mount Adams can roll several apartments into one financed job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for AC Installation',
     whyParagraph:
-      'Retrofit ductwork and condensers on sloping lots are ordinary days for our crews in Mount Adams. Everyone we send is licensed, insured and background-checked, and nobody pays for work that isn’t right.',
+      'Retrofit ductwork and condensers on sloping lots are ordinary days for our crews in Mount Adams. Everyone we send up those hills is licensed, insured and background-checked, and nobody pays for work that isn’t right.',
     sharedFaqs: [
       {
         q: 'How do you price a new AC for a house in Mount Adams?',

@@ -8,7 +8,7 @@ export const cleves: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should landscape lights go back on after high water in Cleves?',
-      a: 'Not until someone looks them over. The weather service lists flooding along Route 50 in Cleves when the Great Miami crests high. Any fixture, splice or transformer that sat in floodwater gets opened up and dried or swapped out first, and sealed splices make that inspection quick.',
+      a: 'Not until someone looks them over. The weather service lists flooding along Route 50 in Cleves when the Great Miami crests high, and any fixture, splice or transformer that sat in that water gets opened up and dried or swapped out first. Sealed splices make that inspection quick.',
     },
     {
       q: 'How do you plan lighting for saplings in a newer yard in Cleves?',
@@ -31,7 +31,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Cleves',
-        body: 'Detached houses on open lots light best in tiers. Accent light gives the trees and the front of the house shape, path light marks where to walk and where the drive ends, and a low wash across beds keeps the lawn from reading as one dark gap. Aim for dusk, not daylight. Done this way the yard is safer underfoot, the doors are lit and the house looks lived-in from the road. We walk the lot with you, mark it up and price it, then trench the cable out of sight and run every circuit through its paces.',
+        body: 'Detached houses on open lots light best in tiers. Accent light gives the trees and the front of the house shape, path light marks where to walk and where the drive ends, and a low wash across beds keeps the lawn from reading as one dark gap. The aim is a yard lit like dusk, not daylight, and done this way it is safer underfoot, the doors are lit and the house looks lived-in from the road. We walk the lot with you, mark it up and price it, then trench the cable out of sight and run every circuit through its paces.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Cleves',

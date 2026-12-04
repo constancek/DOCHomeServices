@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the city’s largest neighborhood, and its plumbing calls come from two directions. Roughly a third of homes are detached houses, most put up between the 1940s and the 1970s, where shower valves and toilet tanks are wearing thin. Many others sit in apartment blocks, and about two in three households rent, by Census counts, so one tired wax ring upstairs becomes a stained ceiling downstairs. Tenants should go through management. We pin down the failure, then you sign off on a fixed price.',
+    'Westwood is the city’s largest neighborhood, and its plumbing calls come from two directions. Roughly a third of homes are detached houses, most put up between the 1940s and the 1970s, where shower valves and toilet tanks are wearing thin. Many others sit in apartment blocks, and about two in three households rent, by Census counts, so one tired wax ring upstairs becomes a stained ceiling downstairs. In those buildings, tenants should go through management, who books the repair. We pin down the failure, then you sign off on a fixed price.',
   emergencyParagraph:
-    'Water from a split supply hose or a toilet spilling over will find the apartment underneath, soaking further into plaster each hour. Close the nearest shutoff or the main, and steer grandparents away from slick tile. Outside-wall pipes are exposed once temperatures sink below freezing. We reach most repairs here that same day, Saturdays and Sundays as well.',
+    'Water from a split supply hose or a toilet spilling over will find the apartment underneath, soaking further into plaster each hour. Close the nearest shutoff or the main, and steer grandparents away from the slick tile while you deal with it. Cold brings its own risk, since outside-wall pipes are exposed once temperatures sink below freezing. We reach most repairs here that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Across Westwood, landlords and householders describe these symptoms to us more than any others.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'How does pricing work for plumbing repair in Westwood?',
-        a: 'Before anything starts, you get one fixed figure based on the home and the work it needs. We diagnose and explain first. Landlords holding several units receive a figure per unit and okay each separately, so no surprise lines appear on the bill afterward.',
+        a: 'Before anything starts, you get one fixed figure based on the home and the work it needs, and it comes after we diagnose the problem and explain what we found. Landlords holding several units receive a figure per unit and okay each one separately, so no surprise lines appear on the bill afterward.',
       },
       {
         q: 'Will you repair our toilet in Westwood, or does it need replacing?',

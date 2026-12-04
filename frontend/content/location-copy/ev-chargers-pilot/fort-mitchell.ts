@@ -27,20 +27,20 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Fort Mitchell',
-        body: 'The everyday gain is plain enough. You plug in at home, sleep, and drive off full, so public chargers and their waits are for long trips only. Level 2 refills far faster than a household receptacle, which makes each session count and keeps the car off the cord for more of the evening. Power from your own meter usually costs less than public charging, and certain utilities bill late-night use lower, letting you pick when the car draws. A pro sizes breaker, wire and ground to the charger, so neither the circuit nor an older panel is pushed into overheating. Buyers increasingly expect one.',
+        body: 'The everyday gain is plain enough. You plug in at home, sleep, and drive off full, so public chargers and their waits are for long trips only. Level 2 refills far faster than a household receptacle, which makes each session count and keeps the car off the cord for more of the evening. Power from your own meter usually costs less than public charging, and certain utilities bill late-night use lower, letting you pick when the car draws. A pro sizes breaker, wire and ground to the charger, so neither the circuit nor an older panel is pushed into overheating. The charger also counts for something when you sell, since buyers increasingly expect one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Fort Mitchell',
-        body: 'Light driving and a car resting by a good receptacle may mean the portable cord is plenty, and we’d tell you that before selling anything. It charges at a crawl on 120 volts. Level 2 belongs on a dedicated 240-volt run and suits daily drivers, longer commutes and two-EV households. Two checks are worth doing. Confirm the cord’s receptacle isn’t shared with other rooms, and never pair the cord with an extension cord or a receptacle that’s old, loose or warm. Curbside parking usually puts a home charger out of reach.',
+        body: 'Light driving and a car resting by a good receptacle may mean the portable cord is plenty, and we’d tell you that before selling anything, even though it charges at a crawl on 120 volts. If you go that route, two checks are worth doing: confirm the cord’s receptacle isn’t shared with other rooms, and never pair the cord with an extension cord or a receptacle that’s old, loose or warm. Level 2 belongs on a dedicated 240-volt run and suits daily drivers, longer commutes and two-EV households. Curbside parking usually puts a home charger out of reach.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Fort Mitchell',
-        body: 'Arithmetic decides it, not the year carved on the cornerstone. Headroom gives the car its own circuit. A shortfall gets two numbers, one for a load manager and one for more panel or service, and the pick is yours. Any new service means working with Duke Energy Kentucky, which we coordinate for you. Permit paperwork and the final inspection are on us from start to finish.',
+        body: 'Arithmetic decides it, not the year carved on the cornerstone: we add up the house’s load against what the panel and service can carry. Where there’s headroom, the car simply gets its own circuit. Where there’s a shortfall, you get two numbers, one for a load manager and one for more panel or service, and the pick is yours. Choosing new service means working with Duke Energy Kentucky, which we coordinate for you, and the permit paperwork and final inspection are on us from start to finish.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for EV Charger Installation',
     whyParagraph:
-      'Every era of house turns up in Fort Mitchell. A licensed electrician opens the panel, does the arithmetic, gives you a straight answer on upgrade versus load manager, and wires to code at a figure settled first.',
+      'Every era of house turns up in Fort Mitchell, so a licensed electrician opens the panel and does the arithmetic before suggesting anything. You get a straight answer on upgrade versus load manager, and the charger is wired to code at a figure settled first.',
     sharedFaqs: [
       {
         q: 'How is the cost of an EV charger set in Fort Mitchell?',

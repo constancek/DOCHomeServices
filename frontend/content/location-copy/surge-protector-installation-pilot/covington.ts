@@ -31,7 +31,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Covington',
-        body: 'Some callers in Covington are better off not hiring us. A renter, or someone whose most expensive electronics are a television and a laptop, gets what they need from two good strips. Panel protection is the better buy when an owner’s house has central air, a furnace, a fridge and washer with displays and a crowd of connected devices, with the strips left in place. Before booking, ask yourself whether the flicker or tripping is the real problem; in a house this old it often comes from a loose splice or a worn breaker, and we rule that out first. Strips that caught a big jolt may be finished.',
+        body: 'Some callers in Covington are better off not hiring us. A renter, or someone whose most expensive electronics are a television and a laptop, gets what they need from two good strips, though strips that already caught a big jolt may be finished. Panel protection is the better buy when an owner’s house has central air, a furnace, a fridge and washer with displays and a crowd of connected devices, with the strips left in place behind it. Before booking, ask yourself whether the flicker or tripping is the real problem; in a house this old it often comes from a loose splice or a worn breaker, and we rule that out first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Covington',

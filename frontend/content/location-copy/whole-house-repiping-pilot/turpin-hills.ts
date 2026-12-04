@@ -35,7 +35,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Turpin Hills',
-        body: 'The family stays home. Our crew moves room by room, keeps water flowing most of the day and closes the main only while a new line is joined. A repipe runs a few days to a week depending on home size, and a bigger house sits nearer the week. You hear the plan each morning, and the crew sweeps up before leaving. Rooms we are not working in stay untouched.',
+        body: 'The family stays home during the work. Our crew moves room by room, keeps water flowing most of the day and closes the main only while a new line is joined. A repipe runs a few days to a week depending on home size, and a bigger house sits nearer the week. Rooms we are not working in stay untouched, you hear the plan each morning, and the crew sweeps up before leaving.',
       },
     ],
     whyTitle: 'Why Owners of Detached Houses in Turpin Hills Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'How is whole-house repiping priced in Turpin Hills?',
-        a: 'House size, the number of fixtures and the choice between PEX and copper set the figure. We won’t guess at it over the phone. Once we have inspected, you get the estimate in writing, and no work happens until you approve it. Financing is available.',
+        a: 'House size, the number of fixtures and the choice between PEX and copper set the figure, and with that many variables we won’t guess at it over the phone. Once we have inspected, you get the estimate in writing, and no work happens until you approve it. If the total is easier to handle spread out, financing is available.',
       },
     ],
   },

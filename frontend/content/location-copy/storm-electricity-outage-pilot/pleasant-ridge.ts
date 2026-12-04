@@ -33,7 +33,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Pleasant Ridge',
-        body: 'Treat a line lying on a street in Pleasant Ridge as energised and keep everybody back. The kids and pets stay inside, a fallen limb on the wire is not yours to move, and the calls to 911 and the utility come ahead of any electrician. A portable generator lives in the yard, a fair distance from doors and windows, with cords running to whatever needs power. Patched into a receptacle or the panel without a transfer switch, it pushes current out along the service and can kill a lineworker. Once the main trips again after a single reset, leave it. Before raking, ring us about the meter.',
+        body: 'Treat a line lying on a street in Pleasant Ridge as energized and keep everybody back. The kids and pets stay inside, a fallen limb on the wire is not yours to move, and the calls to 911 and the utility come ahead of any electrician. A portable generator lives in the yard, a fair distance from doors and windows, with cords running to whatever needs power, because patched into a receptacle or the panel without a transfer switch, it pushes current out along the service and can kill a lineworker. If the main trips again after a single reset, leave it off, and ring us about the meter before you start raking.',
       },
       {
         title: 'Surge Damage After a Storm in Pleasant Ridge',
@@ -46,11 +46,11 @@ export const pleasantRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does the rest of the street have power while my house is dark in Pleasant Ridge?',
-        a: 'Utility crews mend the poles, lines and meters they own and stop right there. Storm damage to the meter box, mast or weatherhead belongs to the owner, and nobody from the utility will energise it until a licensed electrician has made the repair and an inspector has signed off. We’re the ones who make it.',
+        a: 'Utility crews mend the poles, lines and meters they own and stop right there. Storm damage to the meter box, mast or weatherhead belongs to the owner, and nobody from the utility will energize it until a licensed electrician has made the repair and an inspector has signed off. That repair on your side of the meter is the work we do.',
       },
       {
         q: 'What will my insurer ask for after storm damage in Pleasant Ridge?',
-        a: 'Expect your adjuster to ask for pictures of the meter and mast before anyone touched them and a bill that separates parts from labour. Our electricians take the pictures on arrival and write the bill to suit. Storm damage on the owner’s side goes to the homeowner’s insurer rather than the utility, and financing is there for qualifying homeowners.',
+        a: 'Expect your adjuster to ask for pictures of the meter and mast before anyone touched them and a bill that separates parts from labor. Our electricians take those pictures on arrival and write the bill to suit. Storm damage on the owner’s side goes to the homeowner’s insurer rather than the utility, and if the claim falls short, financing is there for qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician get to Pleasant Ridge after a storm?',

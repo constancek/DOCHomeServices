@@ -40,11 +40,11 @@ export const taylorMill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Water and a heavy circuit side by side is the reason we handle every spa as safety work. Licensed electricians check the panel first, then put in the GFCI breaker, outdoor cutoff and bonding to code at the quoted price.',
+      'Water and a heavy circuit side by side are the reason we handle every spa as safety work. Licensed electricians check the panel first to see that it can carry the load, then put in the GFCI breaker, outdoor cutoff and bonding to code at the quoted price.',
     sharedFaqs: [
       {
         q: 'What price should I expect for hot tub wiring in Taylor Mill?',
-        a: 'A single flat figure, quoted once the panel has been opened up. Spare spaces and capacity, the length of the trench down the yard and any panel replacement push it up or down. Approve it before we begin, and qualifying homeowners can spread it out with financing.',
+        a: 'You get a single flat figure, quoted once the panel has been opened up, because what sits inside it sets much of the price. Spare spaces and capacity, the length of the trench down the yard to the tub and any panel replacement push that figure up or down. You approve it before we begin, and qualifying homeowners can spread it out with financing.',
       },
       {
         q: 'How long will wiring a hot tub take in Taylor Mill?',

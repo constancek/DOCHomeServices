@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'A new basement or addition that flunked its electrical check is one of the commoner reasons we get called to a house in Loveland, though every cause ends the same way. The utility holds the service off until our licensed electrician has put the owner’s gear right and, nearly always, an inspector has approved it. Census figures put the median home in the city at 1985. Older houses near downtown are likelier to keep a first panel or weak grounding. You see the fault named and priced on paper first.',
+    'A new basement or addition that flunked its electrical check is one of the commoner reasons we get called to a house in Loveland, though every cause ends the same way. The utility holds the service off until our licensed electrician has put the owner’s gear right and, nearly always, an inspector has approved it. Census figures put the median home in the city at 1985, and the older houses near downtown are likelier to keep a first panel or weak grounding, which can surface once the service is opened. You see the fault named and priced on paper first.',
   emergencyParagraph:
-    'Cut off, a house loses its furnace or air conditioner and the sump pump falls quiet, and each dark day adds cost. Stay clear of a meter box peeled from the wall. A downed line in Loveland calls for 911 and Duke Energy Ohio before anything else. Most calls bring an electrician that day, weekends included.',
+    'A house that has been cut off loses its furnace or air conditioner, the sump pump falls quiet, and each dark day adds cost. Until we arrive, stay clear of a meter box peeled from the wall, and if a line is down in Loveland, call 911 and Duke Energy Ohio before anything else. Most calls bring an electrician that day, weekends included.',
   commonIntro:
     'In the hillside subdivisions, the condos and the older streets near downtown Loveland, these come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const loveland: LocationServiceCopy = {
     },
     {
       q: 'Can a flooded panel in Loveland be turned back on?',
-      a: 'Not as it is. A panel that’s been under water can’t be re-energised, and downtown has a long flood history, with 1913 and 1959 the worst years before the dike was built. Wet equipment gets replaced rather than dried out, and that price is in writing before we start.',
+      a: 'Not as it is. A panel that’s been under water can’t be re-energized, and that comes up here because downtown has a long flood history, with 1913 and 1959 the worst years before the dike was built. Wet equipment gets replaced rather than dried out, and that price is in writing before we start.',
     },
     {
       q: 'Who arranges the repair when the utility cuts off a rental in Loveland?',
@@ -37,11 +37,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Loveland',
-        body: 'Around Loveland, tags usually trace to a failing panel, absent grounding, conductors left exposed, or work that skipped its permit and therefore its inspection. That tag forbids energising, and it stays until our licensed electrician cures the cause and an inspector approves the cure. Sweeping up whatever looks wrong won’t shift it. Hold on to the hanger, because the utility normally writes its reason there. Leave a pulled or locked meter alone. Ohio prosecutes tampering with one as a crime, and it would push current into a service the crew already refused.',
+        body: 'Around Loveland, tags usually trace to a failing panel, absent grounding, conductors left exposed, or work that skipped its permit and therefore its inspection. That tag forbids energizing, and it stays until our licensed electrician cures the cause and an inspector approves the cure, so sweeping up whatever looks wrong won’t shift it. Hold on to the hanger, because the utility normally writes its reason there. Leave a pulled or locked meter alone, too: Ohio prosecutes tampering with one as a crime, and it would push current into a service the crew already refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Loveland',
-        body: 'Before current returns to a long-empty house, whether a rental between tenants or an inherited place on the older streets, we take extra care. Some pass a brief inspection; others need a new panel, and you learn which after we look. Labour, permit and inspection add up about equally for refitting old gear or fitting a service sized for today, so both prices get laid out.',
+        body: 'Before current returns to a long-empty house, whether a rental between tenants or an inherited place on the older streets, we take extra care and look over what is there first. Some houses pass a brief inspection; others need a new panel, and you learn which after we look. If it turns out to be the panel, labor, permit and inspection add up about equally whether we refit the old gear or fit a service sized for today, so we lay out both prices side by side for you to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const loveland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of a disconnection repair in Loveland?',
-        a: 'Chiefly whatever broke. Swapping one scorched socket and rebuilding every part of a service make very different days. Diagnosis comes first, then one fixed figure on paper for your approval, while utility charges stay theirs, never folded into ours. Qualifying homeowners may finance.',
+        a: 'Chiefly whatever broke, since swapping one scorched socket and rebuilding every part of a service make very different days. Diagnosis comes first, then one fixed figure on paper for your approval, while utility charges stay theirs, never folded into ours. If the figure runs high, qualifying homeowners may finance it.',
       },
       {
         q: 'How long could a house in Loveland be without power?',
@@ -58,7 +58,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Can I just refit the meter myself in Loveland?',
-        a: 'No. Any meter the utility pulled or locked is its property, and Ohio makes meddling with one a criminal offence. A fault also triggered the shutoff, so refitting it would power gear that already failed a safety check. Once our repair passes, the utility reconnects.',
+        a: 'No. Any meter the utility pulled or locked is its property, and Ohio makes meddling with one a criminal offense. Refitting it would also be unsafe, because a fault triggered the shutoff in the first place and the gear behind the meter already failed a safety check. Once our repair passes, the utility reconnects.',
       },
     ],
   },

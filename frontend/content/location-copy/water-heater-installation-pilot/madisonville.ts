@@ -4,13 +4,13 @@ export const madisonville: LocationServiceCopy = {
   localParagraph:
     'Madisonville has two kinds of housing, and the install differs between them. Census figures show about two-thirds of the homes around Whetsel and Bramble Avenues date from 1939 or earlier, mostly owner-occupied, with tanks in old basements reached by steep stairs and vented through aging flues. Along Madison and Red Bank Roads the housing is newer, with large apartment buildings where most units are rented and each heater fits in a closet. Either way, if a part would get the old one working, we say so first.',
   emergencyParagraph:
-    'On a leak, the cold-water handle on top turns first, the gas valve or breaker second. Gas smell: everyone out, nobody touches a switch or the pilot, and the gas company gets called from the street. Treat a carbon monoxide alarm the same way. Babies, older relatives and anyone ill can’t wait long. Same-day replacement on most calls, weekends included.',
+    'When a tank leaks, the cold-water handle on top gets turned first and the gas valve or breaker second. A gas smell means everyone goes out, nobody touches a switch or the pilot, and someone calls the gas company from the street. Handle a carbon monoxide alarm the same way. Babies, older relatives and anyone ill can’t wait long, and most calls get a same-day replacement, weekends included.',
   commonIntro:
     'In Madisonville we see these in old basements and new apartments alike:',
   localFaqs: [
     {
       q: 'The water heater in my apartment in Madisonville quit. Who replaces it?',
-      a: 'That’s on your landlord. Put the complaint in writing. Ohio’s ORC 5321.04 makes the owner responsible for keeping supplied appliances in good and safe working order and for reasonable amounts of hot water. A big building may share one heater, and that call sits with management. We install water heaters, not leases, so the owner schedules us.',
+      a: 'That’s on your landlord, so put the complaint about the cold taps in writing. Ohio’s ORC 5321.04 makes the owner responsible for keeping supplied appliances in good and safe working order and for reasonable amounts of hot water. In one of the bigger apartment buildings in Madisonville, several units may draw from one heater, and that decision sits with management. We install water heaters, not leases, so the owner is the one who books our visit.',
     },
     {
       q: 'Does the City of Cincinnati issue the permit for my water heater in Madisonville?',
@@ -33,7 +33,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Madisonville',
-        body: 'Choose by the household first: people, bathrooms and the hour when everyone wants hot water. Gas service is common in the older streets, so a gas tank usually replaces a gas tank once we’ve checked the flue and the gas line. Apartments with electric heaters stay electric. We pull the City of Cincinnati permit for addresses inside the city and haul the old heater out. Tankless suits a few homes; we’ll raise it only if yours is one. And if a thermocouple or element would do, that’s the quote you get.',
+        body: 'The household sets the size, meaning the number of people, the bathrooms and the hour when everyone wants hot water at once. Gas service is common on the older streets in Madisonville, so a gas tank usually replaces a gas tank once we’ve checked the flue and the gas line, while apartments with electric heaters stay electric. For addresses inside the city we pull the City of Cincinnati permit, and the old heater leaves on our truck. Tankless suits a few homes, and you’ll hear about it only if yours is one. Sometimes the old heater just needs a thermocouple or element, and then that repair is the quote you get.',
       },
       {
         title: 'Financing a New Water Heater in Madisonville',
@@ -42,7 +42,7 @@ export const madisonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Madisonville Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace heaters in 1930s basements and in newer apartment closets all over Madisonville. Licensed technicians, flat prices approved before work, and no overtime fees on weekends. Every technician is background-checked and drug-tested.',
+      'Across Madisonville, we swap heaters in 1930s basements and in newer apartment closets. Whichever one you have, the technician is licensed, background-checked and drug-tested, the flat price gets your approval before work, and a weekend job carries no overtime fee.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Madisonville?',

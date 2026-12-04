@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'In Turpin Hills, yard lighting mostly goes around owner-occupied houses from the 1960s through the 1990s, set on Anderson Township hill ground above the Little Miami. Census figures put the median home at 1977. Lots like these more often have a drive that climbs or bends, outside stairs on a grade, shrub beds along the house and trees with decades of growth. So path, step and tree light make up most plans. An electrician walks the lot, works out each zone with you and fixes the price first.',
+    'In Turpin Hills, yard lighting mostly goes around owner-occupied houses from the 1960s through the 1990s, set on Anderson Township hill ground above the Little Miami. Census figures put the median home at 1977. Lots like these more often have a drive that climbs or bends, outside stairs on a grade, shrub beds along the house and trees with decades of growth, so path, step and tree light make up most plans. An electrician walks the lot, works out each zone with you and fixes the price first.',
   commonIntro:
     'On the sloping, grown-in lots off Bartels and Clough, these are the usual reasons people call us.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Turpin Hills',
-        body: 'Fixture count and cable length set the cost, and a long drive up the hill means more cable. Most systems in Turpin Hills run low-voltage on a 12-volt transformer. We match burial-rated cable to each run, seal joints so they hold up in wet ground, and mount a transformer with headroom on a GFCI outlet clear of snow. IBI inspects line-voltage fixtures or a new circuit, and we pull the permit where one is needed.',
+        body: 'Fixture count and cable length set the cost, and a long drive up the hill means more cable. Most systems in Turpin Hills run low-voltage on a 12-volt transformer, and we build them to last in that setting. We match burial-rated cable to each run, seal joints so they hold up in wet ground, and mount a transformer with headroom on a GFCI outlet clear of snow. IBI inspects line-voltage fixtures or a new circuit, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Landscape Lighting',

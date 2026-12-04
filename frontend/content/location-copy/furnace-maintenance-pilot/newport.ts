@@ -27,32 +27,32 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Newport',
-        body: 'In Newport, the filter is the first thing out of the furnace, and a dirty one gets replaced. Next comes the blower: motor inspected, wheel cleaned of its felt of dust. The thermostat sends a call for heat while we test the control board and tighten each wire terminal. Limit switch, flame sensor, pressure switch: all three have to trip on cue. We watch the burners catch from the igniter, read the flame and look for cracks in the heat exchanger. Where a 19th-century house vents into brick, we check the connector and the draft. In apartment closets, storage gets moved off the return. A complete cycle ends it.',
+        body: 'In Newport, the filter is the first thing out of the furnace, and a dirty one gets replaced. Next comes the blower, where we inspect the motor and clean the wheel of its felt of dust. With the thermostat sending a call for heat, we test the control board and tighten each wire terminal, and the limit switch, flame sensor and pressure switch each have to trip on cue. We watch the burners catch from the igniter, read the flame and look for cracks in the heat exchanger. Where a 19th-century house vents into brick, we check the connector and the draft as well, and in apartment closets, storage gets moved off the return so the furnace can draw air. A complete cycle ends the visit.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A fall round pays in Newport for landlords holding several units and no service history, for a house just bought, and for any furnace that’s begun short cycling, squealing, or putting out a burning smell that’s still there once the first few days of heat are past. It doesn’t pay on a furnace we serviced within the year that runs fine, or one that’s already quit; that’s Furnace Repair. A furnace that sat under water when the river came up needs a repair inspection before it runs. Dirty filters and blocked vents are the owner’s to deal with between visits. Yearly is enough.',
+        body: 'A fall round pays in Newport for landlords holding several units and no service history, for a house just bought, and for any furnace that’s begun short cycling, squealing, or putting out a burning smell that’s still there once the first few days of heat are past. It doesn’t pay on a furnace we serviced within the year that runs fine, or one that’s already quit; that’s Furnace Repair. A furnace that sat under water when the river came up needs a repair inspection before it runs. Between visits, dirty filters and blocked vents are the owner’s to deal with, and with those handled, yearly is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Newport',
-        body: 'Gas heats most homes in Newport, and Duke Energy Kentucky supplies it in Campbell County. On those furnaces we watch the burners light from the igniter, clean the flame sensor, check the gas fitting and inspect the heat exchanger and flue. Electric heat runs a close second, a count that folds in heat pumps and baseboard. Electric furnaces get elements metered, sequencers and wiring checked, and blower airflow confirmed.',
+        body: 'Gas heats most homes in Newport, and Duke Energy Kentucky supplies it in Campbell County. On those furnaces we watch the burners light from the igniter, clean the flame sensor, check the gas fitting and inspect the heat exchanger and flue. Electric heat runs a close second, a count that folds in heat pumps and baseboard, and electric furnaces get their own checklist: elements metered, sequencers and wiring checked, and blower airflow confirmed.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Newport Book Furnace Maintenance With Us',
     whyParagraph:
-      'Much of our fall in Newport is spent going unit to unit for landlords and into old basements for owners. Each technician holds a license and insurance and has cleared background and drug screening, and flat prices come first.',
+      'Much of our fall in Newport is spent going unit to unit for landlords and into old basements for owners. Whoever lets us in, the technician holds a license and insurance and has cleared background and drug screening, and the flat price comes before any work.',
     sharedFaqs: [
       {
         q: 'What will I pay for furnace maintenance in Newport?',
-        a: 'A flat price, given up front. The fuel, the access to the furnace and the inspection results set it. Each repair has its own price and waits for your yes. A whole building can sit on one quote, with each unit shown separately.',
+        a: 'A flat price, given up front, set by the fuel, the access to the furnace and the inspection results. Any repair we find has its own price and waits for your yes. A whole building can sit on one quote, with each unit shown separately so you can see what each one costs.',
       },
       {
         q: 'How often and when should a furnace in Newport be serviced?',
-        a: 'Every year, as autumn starts. Try to book before the first freeze, which the National Weather Service puts around October 25. Landlords who book a single round early tend to avoid the first-cold-night calls from tenants.',
+        a: 'Every year, as autumn starts, and ideally before the first freeze, which the National Weather Service puts around October 25. Landlords who book a single round early tend to avoid the first-cold-night calls from tenants.',
       },
       {
         q: 'What furnace upkeep can I do without a technician?',
-        a: 'Swap a filter once it greys, keep vents and the return grille free of furniture, put fresh batteries in the thermostat, and don’t let the furnace closet become a storage room. The burner area and the gas valve stay shut to anyone but us.',
+        a: 'Swap a filter once it turns gray, keep vents and the return grille free of furniture, put fresh batteries in the thermostat, and don’t let the furnace closet become a storage room. The burner area and the gas valve stay shut to anyone but us.',
       },
     ],
   },

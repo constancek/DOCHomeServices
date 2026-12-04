@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Most plumbing repair we do in Deer Park is a weeping tub spout, a flapper letting the tank trickle or a kitchen faucet gone stiff to turn. By Census count the typical house here dates to 1947, and about three in every four are older than 1960, so original bathrooms with hard-to-source valve stems are normal. Eight in ten homes are single houses and roughly one in four is a rental. We pin down the failed part, then you okay a flat price before a wrench comes out.',
+    'Most plumbing repair we do in Deer Park is a weeping tub spout, a flapper letting the tank trickle or a kitchen faucet gone stiff to turn. By Census count the typical house here dates to 1947, and about three in every four are older than 1960, so original bathrooms with hard-to-source valve stems are normal. Eight in ten homes are single houses and roughly one in four is a rental, so we hear from owners and landlords alike. We pin down the failed part, then you okay a flat price before a wrench comes out.',
   emergencyParagraph:
-    'Close the main shutoff if a toilet is spilling over or a sink line has burst, since that water soaks the ceiling underneath and the stain keeps spreading. Grandparents on a wet floor can fall hard. After frost season opens around October 25, lines in exterior walls can freeze. Same-day help covers most calls, Saturdays and Sundays too.',
+    'Close the main shutoff if a toilet is spilling over or a sink line has burst, since that water soaks the ceiling underneath and the stain keeps spreading, and watch grandparents around the wet floor, where they can fall hard. Once frost season opens around October 25, lines in exterior walls can freeze as well. Same-day help covers most calls, Saturdays and Sundays too.',
   commonIntro:
     'Most bathrooms were plumbed before 1960 in Deer Park, so these complaints come up again and again.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Deer Park',
-        body: 'A lone sluggish faucet usually has grit in its aerator, and rinsing that screen comes first. When every tap sags at once in a 1940s house, the incoming line or a half-open main is choking the flow, and that is a separate job. A bathroom sink that keeps backing up has either a gunked trap or a blockage past the wall. Knowing which keeps you from paying twice. We also even out pressure between floors and offer checkup visits.',
+        body: 'A lone sluggish faucet usually has grit in its aerator, and rinsing that screen comes first. When every tap sags at once in a 1940s house, the incoming line or a half-open main is choking the flow, and that is a separate job. A bathroom sink that keeps backing up has either a gunked trap or a blockage past the wall, and knowing which one you have keeps you from paying twice. Beyond single fixtures, we also even out pressure between floors and offer checkup visits.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Deer Park Choose Us for Plumbing Repair',
     whyParagraph:
-      'We ask what made the valve or seal give out, and you hear the answer before anything is opened. A licensed plumber quotes one price up front, usually wraps up in a single trip and often arrives the same day.',
+      'We ask what made the valve or seal give out, and you hear the answer before anything is opened. With the cause known, a licensed plumber, who often arrives the same day, quotes one price up front and usually wraps up in a single trip.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs count as plumbing repair in Deer Park?',

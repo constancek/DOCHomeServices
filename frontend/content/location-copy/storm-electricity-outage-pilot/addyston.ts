@@ -4,7 +4,7 @@ export const addyston: LocationServiceCopy = {
   localParagraph:
     'When porch lights come back along Main Street and one house in Addyston stays dark, the storm has almost always broken equipment that belongs to that house rather than to the utility. The village mixes small company houses from before 1930 with postwar homes and apartment buildings, and more renters than owners live here, Census figures show. On the oldest houses, wind dragging the drop can kink the riser and split cable that has been there for generations. Photographs come first, and a fixed price comes before any tools.',
   emergencyParagraph:
-    'Once the storm has cut a house off in Addyston, heating and cooling stop and the sump pit creeps upward. Whoever notices a fallen wire should dial 911 and the utility, then us. Our lines jam the day after a blow, but most callers have an electrician round that day, Saturday or Sunday included.',
+    'Once the storm has cut a house off in Addyston, heating and cooling stop and the sump pit creeps upward. Whoever notices a fallen wire should dial 911 and the utility first, then us. Our lines jam the day after a blow, but most callers still have an electrician out that day, Saturday or Sunday included.',
   commonIntro:
     'Across the old company houses and the newer apartment buildings in Addyston, storm calls tend to land on one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Addyston',
-        body: 'You can see your neighbours’ kitchens lit up while your own switches do nothing. That pattern points to damage on parts you own, which here means the riser, weatherhead, entrance cable, meter enclosure and panel. The utility repairs its lines and then holds off, because a crew can’t safely tie into an enclosure dangling by its conduit or a riser leaning over the gutter. Power stays off until a licensed electrician puts it right. We take pictures before touching anything, carry out the repair, handle the permit and the inspection visit, then send the utility the paperwork it asks for.',
+        body: 'You can see your neighbors’ kitchens lit up while your own switches do nothing. That pattern points to damage on parts you own, which here means the riser, weatherhead, entrance cable, meter enclosure and panel. The utility repairs its lines and then holds off, because a crew can’t safely tie into an enclosure dangling by its conduit or a riser leaning over the gutter, so power stays off until a licensed electrician puts it right. We take pictures before touching anything, carry out the repair, handle the permit and the inspection visit, then send the utility the paperwork it asks for.',
       },
       {
         title: 'Storm Safety Before the Repair in Addyston',
-        body: 'Streets here are close, so a snapped wire can trail across a porch. Behave as if it is hot, give it a long berth, and herd youngsters and pets inside. Whatever limb is resting on it stays there; 911 and the utility are your first two calls, with an electrician third. A generator can run in the yard, far from any opening, powering a fridge by extension lead, but bridging it into a wall socket or the breaker box without a transfer switch energises the street and can kill a lineworker. When the main trips again, leave it. Then ring us about the meter.',
+        body: 'Streets here are close, so a snapped wire can trail across a porch. Treat it as hot, give it a long berth, and herd youngsters and pets inside. Whatever limb is resting on it stays there; 911 and the utility are your first two calls, with an electrician third. A generator can run in the yard, far from any opening, powering a fridge by extension lead, but bridging it into a wall socket or the breaker box without a transfer switch energizes the street and can kill a lineworker. If the main trips again after a reset, leave it off. Once the wire is dealt with, ring us about the meter.',
       },
       {
         title: 'Surge Damage After a Storm in Addyston',
@@ -42,11 +42,11 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Call Us After a Storm',
     whyParagraph:
-      'After high winds, our licensed crew moves a dark house up the list. Damage is pictured for the adjuster, the riser, socket or cable is rebuilt, the inspector is met, and you sign off on the cost first.',
+      'After high winds, our licensed crew moves a dark house up the list. We photograph the damage for the adjuster, rebuild the riser, socket or cable and meet the inspector, and you sign off on the cost first.',
     sharedFaqs: [
       {
         q: 'Why is my house in Addyston still dark when the street has power back?',
-        a: 'Utility crews bring their own wires back and then refuse to energise a riser, weatherhead or meter enclosure that the storm has wrecked. Those parts belong to the house. After we rebuild them and the inspection is signed off, the utility restores your service and we bring the circuits back one at a time.',
+        a: 'Utility crews bring their own wires back and then refuse to energize a riser, weatherhead or meter enclosure that the storm has wrecked, because those parts belong to the house. After we rebuild them and the inspection is signed off, the utility restores your service and we bring the circuits back one at a time.',
       },
       {
         q: 'What will my insurer want to see after storm damage in Addyston?',

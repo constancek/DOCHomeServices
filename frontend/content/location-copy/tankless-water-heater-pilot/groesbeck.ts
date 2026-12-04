@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck is a mixed bag for tankless. Census figures put the median home at 1970, with 59% built from 1940 through 1979, so the typical job is a ranch or split-level with a basement wall for the unit and gas pipe that needs upsizing. The 16.3% built since 2000 are often a simple garage install. About a third of homes are rented, and there are apartments and mobile homes where the owner decides. The quote is settled before we pick up a tool.',
+    'Groesbeck is a mixed bag for tankless. Census figures put the median home at 1970, with 59% built from 1940 through 1979, so the typical job is a ranch or split-level with a basement wall for the unit and gas pipe that needs upsizing. The 16.3% built since 2000 are often a simple garage install. About a third of homes are rented, and there are apartments and mobile homes where the owner decides. Whoever makes that call, the quote is settled before we pick up a tool.',
   emergencyParagraph:
-    'Puddle forming under the wall unit: twist its cold supply shut, then cut its gas or power. Rotten-egg odor: out the door, hands off switches, and dial the gas company from the driveway. Carbon monoxide alarm chirping: nobody stays inside. Toddlers, grandparents and anyone sick can’t wait days. Same day on most calls, weekends too.',
+    'If a puddle is forming under the wall unit, twist its cold supply shut, then cut its gas or power. If you smell rotten eggs, get out the door without touching any switches and dial the gas company from the driveway. When a carbon monoxide alarm chirps, nobody stays inside. Toddlers, grandparents and anyone sick can’t wait days for hot water, so we get to most calls the same day, weekends too.',
   commonIntro:
     'Tankless calls in Groesbeck mostly come down to these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Groesbeck, and When You Don’t Need It',
-        body: 'Plenty of “broken” units in Groesbeck turn out fine. Someone bumps the yellow gas handle sideways, or the circuit trips. A gas heater plugs into an outlet, so when a GFCI in the basement pops or Duke loses a line, it goes dark. Unscrew the cold-side screen and rinse the grit off. Opening a tap a crack sometimes isn’t enough to wake the burner, and a cool blip as one shower follows another is just how they work. We’re needed for codes that reappear, water lurching hot and cold, quitting mid-rinse, failed lighting or flame sensing, scale, or drips. We price fixing that heater alongside a new one.',
+        body: 'Plenty of “broken” units in Groesbeck turn out fine. Sometimes someone bumped the yellow gas handle sideways, or the circuit tripped. A gas heater still plugs into an outlet, so when a GFCI in the basement pops or Duke loses a line, it goes dark too. Grit is another easy one: unscrew the cold-side screen and rinse it off. Opening a tap only a crack sometimes isn’t enough to wake the burner, and a cool blip as one shower follows another is just how these heaters work. We’re needed for codes that reappear, water lurching hot and cold, quitting mid-rinse, failed lighting or flame sensing, scale, or drips, and in those cases we price fixing that heater alongside a new one.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Groesbeck',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Taylor Mill has two furnace jobs. By Census figures, 31.4% of homes date from the 1940s and 1950s and 39.4% from the 1980s and 1990s. The postwar houses hide the furnace in a basement, flued into a masonry chimney, so that venting and the heat exchanger earn a slower look. The later houses want airflow, ignition and safety switches checked. Gas and electricity heat near-even shares of homes. The price is settled before we start, and a furnace in good shape gets a clean bill, not a sales pitch.',
+    'Taylor Mill has two furnace jobs. By Census figures, 31.4% of homes date from the 1940s and 1950s and 39.4% from the 1980s and 1990s, and gas and electricity heat near-even shares of homes. The postwar houses hide the furnace in a basement, flued into a masonry chimney, so that venting and the heat exchanger earn a slower look. In the later houses, the checks that matter most are airflow, ignition and the safety switches. In either kind of house, the price is settled before we start, and a furnace in good shape gets a clean bill, not a sales pitch.',
   commonIntro:
     'Across both the postwar streets and the newer subdivisions of Taylor Mill, these usually prompt a booking:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Taylor Mill, book if the furnace has no paper trail, if the house changed hands this year, or if the furnace has started squealing, rattling, cutting its cycles short or giving off a hot-dust smell that hasn’t burned off. Skip it if we were out last fall and it has run quietly since. A furnace producing no heat is a Furnace Repair call. Where a cracked heat exchanger is already on record, that tune-up money belongs in the replacement budget. Heat pumps and boilers have separate services. On your side: swap a dirty filter and keep the furnace corner clear. Yearly visits are plenty.',
+        body: 'In Taylor Mill, book a tune-up if the furnace has no paper trail, if the house changed hands this year, or if the furnace has started squealing, rattling, cutting its cycles short or giving off a hot-dust smell that hasn’t burned off. Skip it if we were out last fall and it has run quietly since, because yearly visits are plenty. Some situations call for a different booking: a furnace producing no heat is a Furnace Repair call, and where a cracked heat exchanger is already on record, that tune-up money belongs in the replacement budget. Heat pumps and boilers have separate services too. Between visits, your part is to swap a dirty filter and keep the furnace corner clear.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Taylor Mill',
@@ -40,7 +40,7 @@ export const taylorMill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Book Furnace Maintenance With Us',
     whyParagraph:
-      'Postwar basements with brick chimneys on one street, 1990s utility rooms on the next: that’s furnace work in Taylor Mill. Background-checked, drug-tested, licensed and insured technicians, and a flat price you approve before anything starts.',
+      'Postwar basements with brick chimneys on one street and 1990s utility rooms on the next make up furnace work in Taylor Mill. Our technicians are background-checked, drug-tested, licensed and insured, and you approve a flat price before anything starts.',
     sharedFaqs: [
       {
         q: 'How is a furnace tune-up priced in Taylor Mill?',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Can I take care of any furnace maintenance on my own?',
-        a: 'A few things. Replace the filter once it’s grey, keep floor registers uncovered, swap thermostat batteries and keep paint and laundry away from the cabinet. Don’t take the burner cover off or turn the gas valve. If the furnace smells or sounds wrong, call rather than poke around.',
+        a: 'A few things. Replace the filter once it’s gray, keep floor registers uncovered, swap thermostat batteries and keep paint and laundry away from the cabinet. Leave the burner cover on and the gas valve alone, though, and if the furnace smells or sounds wrong, call rather than poke around.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'For a whole-home surge protector, the houses in Mason are mostly about what they hold. The median home dates from 1996, Census figures show, and more than half were built between 1990 and 2009, so central air, a gas furnace or heat pump and a kitchen full of control boards are standard. Many of those original systems are being replaced now. A finished basement can box in the panel, which is one reason we look at it first. We’ll say when strips are plenty and price it before starting.',
+    'For a whole-home surge protector, the houses in Mason are mostly about what they hold. The median home dates from 1996, Census figures show, and more than half were built between 1990 and 2009, so central air, a gas furnace or heat pump and a kitchen full of control boards are standard, and many of those original systems are being replaced now with newer equipment worth guarding. A finished basement can box in the panel, which is one reason we look at it first. We’ll say when strips are plenty and price the job before starting.',
   commonIntro:
     'Subdivisions near Kings Island and along Tylersville Road raise the same four surge questions again and again.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mason',
-        body: 'Lots of people don’t need us for this. Somebody renting a townhouse, or a household with a TV and a laptop as the only fragile gear, will do fine with good strips. The math changes once you’ve got central air, a furnace or heat pump, appliances run by circuit boards and a network of connected devices, and even then the strips stay behind the TV and computer. Before buying anything, watch for frequent breaker trips or flickering. That can be a loose neutral or a panel fault, and we’d find it before talking surge devices. An old strip that has taken a hard hit may be useless now.',
+        body: 'Lots of people don’t need us for this. Somebody renting a townhouse, or a household with a TV and a laptop as the only fragile gear, will do fine with good strips. The math changes once you’ve got central air, a furnace or heat pump, appliances run by circuit boards and a network of connected devices, and even then the strips stay behind the TV and computer. Before buying anything, watch for frequent breaker trips or flickering, since that can be a loose neutral or a panel fault, and we’d find it before talking surge devices. Look over the strips you already own too, because an old strip that has taken a hard hit may be useless now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mason',
-        body: 'Placement matters, so the unit needs an open space at the panel close to the main breaker. When the panel is packed or failing, that’s the first fix, perhaps through Electrical Panel Replacement, and you decide. We mount it to code and the manufacturer’s guidelines and test it. The City of Mason Engineering & Building Department handles most permits, and our office files ours and books the inspection.',
+        body: 'Placement matters, so the unit needs an open space at the panel close to the main breaker. When the panel is packed or failing, fixing that comes first, perhaps through Electrical Panel Replacement, and the decision is yours. Once there’s room, we mount the protector to code and the manufacturer’s guidelines and test it. The City of Mason Engineering & Building Department handles most permits, and our office files ours and books the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Surge Protection',

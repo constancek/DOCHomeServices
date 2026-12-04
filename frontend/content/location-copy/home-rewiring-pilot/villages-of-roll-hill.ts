@@ -8,7 +8,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant book rewiring directly in the Villages of Roll Hill?',
-      a: 'No. The wiring belongs to the property, so management books the work. Report flickering lights, a warm outlet or a breaker that keeps tripping to the office in writing and keep a copy. Ohio’s ORC 5321.04 (A)(4) puts the duty on the landlord to keep the electrical fixtures it supplies safe and working. We rewire buildings, not leases.',
+      a: 'No. The wiring belongs to the property, so management books the work, and Ohio’s ORC 5321.04 (A)(4) puts the duty on the landlord to keep the electrical fixtures it supplies safe and working. What you can do is report flickering lights, a warm outlet or a breaker that keeps tripping to the office in writing and keep a copy. Once the owner calls, we handle the rewiring; the lease stays between you and them.',
     },
     {
       q: 'Does a renovated unit in the Villages of Roll Hill still need rewiring?',
@@ -31,11 +31,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in the Villages of Roll Hill',
-        body: 'Each unit gets its own verdict from the meter, whatever year the buildings opened. A bedroom circuit that keeps failing, a kitchen short of appliance lines, or a handful of ungrounded receptacles counts as partial work. If a building turns out to carry its first wiring from end to end, management sees a full-rewire figure next to the partial one, covering new breakers, rebalanced loads and a larger panel where the present one is out of room. The office decides. First, maintenance can reset a popped GFCI in the kitchen or bath, because one can darken several outlets, and a single dead receptacle is usually just that receptacle.',
+        body: 'Each unit gets its own verdict from the meter, whatever year the buildings opened. A bedroom circuit that keeps failing, a kitchen short of appliance lines, or a handful of ungrounded receptacles counts as partial work. If a building turns out to carry its first wiring from end to end, management sees a full-rewire figure next to the partial one, covering new breakers, rebalanced loads and a larger panel where the present one is out of room. The office decides. Before anyone calls, maintenance can reset a popped GFCI in the kitchen or bath, because one can darken several outlets, and a single dead receptacle is usually just that receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in the Villages of Roll Hill',
-        body: 'Tenants stay in their apartments while we work. We plan it with management room by room and unit by unit, and households hear through the office ahead of any time without power. The written scope lists which walls and ceilings get opened. Inspection Bureau, Inc. reviews electrical permits and inspects the work for the City of Cincinnati, and we file for the permit and meet the inspector at the final.',
+        body: 'Tenants stay in their apartments while we work. We plan it with management room by room and unit by unit, and households hear through the office ahead of any time without power. The written scope lists which walls and ceilings get opened, so management knows in advance what each unit will go through. On the permit side, Inspection Bureau, Inc. reviews electrical permits and inspects the work for the City of Cincinnati, and we file for the permit and meet the inspector at the final.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t maintenance staff rewire a unit in the Villages of Roll Hill?',
-        a: 'It’s live wiring held to strict code, and errors lead to shocks, fires, failed inspections and insurance trouble for the property. Grounding and load balance call for a licensed electrician, and the work needs an electrical permit and an inspection before it’s signed off.',
+        a: 'It’s live wiring held to strict code, and errors lead to shocks, fires, failed inspections and insurance trouble for the property. Getting the grounding and load balance right calls for a licensed electrician, and on top of that the work needs an electrical permit and an inspection before it’s signed off.',
       },
     ],
   },

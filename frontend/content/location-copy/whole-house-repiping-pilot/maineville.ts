@@ -31,7 +31,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Maineville',
-        body: 'Our plumber examines the full supply, from where water enters to each fixture, before recommending a complete repipe. In a newer house, that often shows a single run is at fault, and we repair that run. Frequent leaks in different places, corrosion on several lines or an outdated material such as polybutylene make full replacement the better long-term value. An addition is the right time to repipe, since walls are open and new lines are going in anyway. You see a written estimate before work begins.',
+        body: 'Our plumber examines the full supply, from where water enters to each fixture, before recommending a complete repipe. In a newer house, that often shows a single run is at fault, and we repair that run. Full replacement becomes the better long-term value when there are frequent leaks in different places, corrosion on several lines or an outdated material such as polybutylene. If you’re planning an addition, that’s the right time to repipe, since walls are open and new lines are going in anyway. Whichever way it goes, you see a written estimate before work begins.',
       },
       {
         title: 'Living at Home During a Repipe in Maineville',
@@ -52,7 +52,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How much does repiping cost in Maineville?',
-        a: 'House size, the number of fixtures and the material, PEX or copper, set the price. We don’t give phone quotes. A written estimate follows the inspection, and nothing begins until you approve it. Financing is available.',
+        a: 'The price comes down to house size, the number of fixtures and the material, PEX or copper. Those can’t be judged over the phone, so we don’t give phone quotes; a written estimate follows the inspection, and nothing begins until you approve it. Financing is available if you would rather spread the cost.',
       },
     ],
   },

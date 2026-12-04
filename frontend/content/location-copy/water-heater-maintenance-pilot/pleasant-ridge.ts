@@ -12,7 +12,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'Is an old water heater in a pre-war basement in Pleasant Ridge worth maintaining?',
-      a: 'Look at the heater, not the house. Its label carries the install date. A solid tank beneath a 1930s house is worth draining and an anode check. If the hot tap runs rusty or the base is damp, servicing is throwing money away, and we’d point you to a replacement quote.',
+      a: 'Look at the heater, not the house, since its label carries the install date. A solid tank beneath a 1930s house is worth draining and an anode check. If the hot tap runs rusty or the base is damp, servicing is throwing money away, and we’d point you to a replacement quote.',
     },
   ],
   overrides: {
@@ -27,24 +27,24 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Pleasant Ridge',
-        body: 'Start with the crackle. Mineral grit the water leaves behind settles on the tank floor, and the burner or elements must cook through it before they reach the water. Draining and flushing clears it. Out comes the anode rod next, a rod made to corrode ahead of the tank wall; spent ones get a price for replacement. We lift the relief valve’s lever and check its pipe. Gas tanks get the burner, pilot, flue and gas connection inspected; electric tanks, the elements and thermostats. In pre-war basements on Ridge Avenue the shutoff and drain spigot get tested. Nothing is swapped without your say-so.',
+        body: 'Start with the crackle you may hear from the tank. Mineral grit the water leaves behind settles on the tank floor, and the burner or elements must cook through it before they reach the water, so draining and flushing to clear it comes first. Out comes the anode rod next, a rod made to corrode ahead of the tank wall; spent ones get a price for replacement. Then we lift the relief valve’s lever and check its pipe. Gas tanks get the burner, pilot, flue and gas connection inspected, while electric tanks have their elements and thermostats checked. In pre-war basements on Ridge Avenue the shutoff and drain spigot get tested too. Nothing is swapped without your say-so.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A two-family off Ridge Avenue with one tank per side, neither drained since installation, makes the plainest argument for a yearly visit. So does a house bought with no papers for the heater, or a crackle you only started hearing this season. On the other side sits the tank weeping through its shell: a flush is wasted on it, and only a new tank solves the problem. Rusty hot water or a heater close to worn out earns the same advice, to save the money for its replacement. Between visits, owners who are handy can draw a pail off the spigot. One full service a year is what we advise.',
+        body: 'A two-family off Ridge Avenue with one tank per side, neither drained since installation, makes the plainest argument for a yearly visit, and so does a house bought with no papers for the heater or a crackle you only started hearing this season. A tank weeping through its shell sits on the other side of the line: a flush is wasted on it, and only a new tank solves the problem. Rusty hot water or a heater close to worn out earns the same advice, to save the money for its replacement. For every other tank we advise one full service a year, and between visits, owners who are handy can draw a pail off the spigot.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Pleasant Ridge',
-        body: 'Gas service is common in Pleasant Ridge, which adds the burner, pilot and flue to the drain and anode checks on a gas tank. Electric models get the elements and thermostats metered instead. Tankless heaters skip the tank drain; a cleaning solution is pumped round the heat exchanger to descale it, and the inlet filter is cleaned. If tankless is on your mind for later, ask, and you’ll get no pitch.',
+        body: 'Gas service is common in Pleasant Ridge, which adds the burner, pilot and flue to the drain and anode checks on a gas tank. Electric models get the elements and thermostats metered instead. Tankless heaters skip the tank drain; a cleaning solution is pumped around the heat exchanger to descale it, and the inlet filter is cleaned. If tankless is on your mind for later, ask during the visit, and you’ll get a straight answer with no pitch.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar tanks under pre-war houses and two-families off Ridge Avenue are familiar ground for us. Every technician is licensed, insured and has passed a background check and drug test; there are no overtime fees, and you approve the price first.',
+      'Cellar tanks under pre-war houses and two-families off Ridge Avenue are familiar ground for us, and every technician who works on them is licensed, insured and has passed a background check and drug test. There are no overtime fees, and you approve the price before the work begins.',
     sharedFaqs: [
       {
         q: 'What do you charge for water heater maintenance in Pleasant Ridge?',
-        a: 'A flat rate, quoted before we lift a tool. What changes it: tank or tankless, which fuel, and how easy the heater is to reach. In a two-family basement each tank is quoted separately. A worn anode rod or valve gets its own price and waits for your answer.',
+        a: 'A flat rate, quoted before we lift a tool. The figure moves with tank or tankless, which fuel, and how easy the heater is to reach, and in a two-family basement each tank is quoted separately. A worn anode rod or valve gets its own price and waits for your answer.',
       },
       {
         q: 'How often does a water heater need a flush?',

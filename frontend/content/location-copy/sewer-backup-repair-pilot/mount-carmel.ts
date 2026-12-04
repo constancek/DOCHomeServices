@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Mount Carmel is an unincorporated corner of Union Township in Clermont County, and by Census figures its typical home dates to 1973. Two thirds are detached houses whose laterals often run a long way to the street, handing roots plenty of seams. About a quarter sit in buildings of five or more units, where several kitchens send grease down one pipe. Close to four households in ten rent. The camera shows what is choking the line, and you okay a fixed written price first.',
+    'Mount Carmel is an unincorporated corner of Union Township in Clermont County, and by Census figures its typical home dates to 1973. Two thirds are detached houses whose laterals often run a long way to the street, handing roots plenty of seams. About a quarter sit in buildings of five or more units, where several kitchens send grease down one pipe, and close to four households in ten rent. Whatever the building, the camera shows what is choking the line, and you okay a fixed written price first.',
   emergencyParagraph:
-    'Sewage on the lower level is unsanitary, so shepherd kids and pets upstairs. Hold every flush, shower and wash cycle, since that water has no exit but back up. Should it keep gaining and the main valve sit within easy reach, close it. Most calls to Union Township get a plumber the day they come in, weekends too.',
+    'Sewage on the lower level is unsanitary, so shepherd kids and pets upstairs and hold every flush, shower and wash cycle, since that water has no exit but back up into the room. If the water keeps gaining and the main valve sits within easy reach, close it. Most calls to Union Township get a plumber the day they come in, weekends too.',
   commonIntro:
     'In the 1970s houses and apartment buildings of Mount Carmel, a sewer about to fail usually warns you like this.',
   localFaqs: [
     {
       q: 'Our apartment in Mount Carmel has sewage in the tub. Who handles it?',
-      a: 'Whoever owns the building, once you tell them. Ohio’s landlord-tenant law, ORC 5321.04 (A)(4), puts the duty on owners to keep the plumbing fixtures in a rental in good and safe working order. Write it down and snap a photo. Rental agreements are not our department, sewer lines are, so we set the visit up with the owner.',
+      a: 'Whoever owns the building, once you tell them. Write it down and snap a photo, because Ohio’s landlord-tenant law, ORC 5321.04 (A)(4), puts the duty on owners to keep the plumbing fixtures in a rental in good and safe working order. Rental agreements are not our department, sewer lines are, so we set the visit up with the owner.',
     },
     {
       q: 'Will homeowners insurance help with a sewer backup in Mount Carmel?',
@@ -29,7 +29,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Carmel',
-        body: 'In Mount Carmel, most houses went up between the 1940s and the 1970s, and their laterals tend to be long, which gives roots joint after joint to pick from. Decades of settling put dips in some runs, and a dip holds water and snags solids until it seals. In the apartment buildings, and in newer kitchens, grease is the more common trouble. Older pipe can split or flatten too. Now and again the plug is in the public sewer rather than the lateral. Treatment varies with the cause, so a camera picks the approach before any tool goes in.',
+        body: 'In Mount Carmel, most houses went up between the 1940s and the 1970s, and their laterals tend to be long, which gives roots joint after joint to pick from. Decades of settling put dips in some runs, and a dip holds water and snags solids until it seals. In the apartment buildings, and in newer kitchens, grease is the more common trouble, while older pipe can also split or flatten. Now and again the plug isn’t in the lateral at all but in the public sewer. Treatment varies with the cause, so a camera picks the approach before any tool goes in.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Carmel',
@@ -42,7 +42,7 @@ export const mountCarmel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'No guessing. Licensed plumbers play back the inspection video, tell you if the trouble is on your side of the lot line or the public side, sort true repairs from cleaning, and quote a flat price beforehand.',
+      'We don’t guess. Licensed plumbers play back the inspection video with you, tell you whether the trouble is on your side of the lot line or the public side, sort true repairs from cleaning, and quote a flat price beforehand.',
     sharedFaqs: [
       {
         q: 'What is the first thing to do when sewage backs up in Mount Carmel?',

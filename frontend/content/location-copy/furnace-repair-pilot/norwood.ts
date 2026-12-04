@@ -4,13 +4,13 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'In Norwood, a furnace repair usually means working around a house that was never built for one. Census figures put two in three homes here at 1939 or earlier, so most furnaces sit in tight basements with ducts threaded up through closets. About a quarter of homes are in two to four unit buildings, often with one furnace per unit side by side. More than half of households rent, so the owner usually decides on repairs. We find what failed and set the price with you before work begins.',
   emergencyParagraph:
-    'Babies, older relatives and anyone sick are the Norwood residents a dead furnace puts at risk first. CVG’s NOAA normals count about 100 nights a year at or below freezing, and a century-old Norwood house loses its heat fast once the burners stop. Gas or electric, we usually get there the day you call, Saturdays and Sundays included.',
+    'A dead furnace puts babies, older relatives and anyone sick at risk first. CVG’s NOAA normals count about 100 nights a year at or below freezing, and a century-old house in Norwood loses its heat fast once the burners stop. So, gas or electric, we usually get there the day you call, Saturdays and Sundays included.',
   commonIntro:
     'Norwood’s furnaces mostly live in century-old basements and in two-family and four-family buildings. These problems come up most:',
   localFaqs: [
     {
       q: 'Who issues the permit to replace a furnace in Norwood?',
-      a: 'The City of Norwood Building Department, because Norwood is its own city and not part of Cincinnati. Its HVAC permit covers furnaces, air conditioning and ductwork. Repairing the Norwood furnace you already have needs no permit; for a replacement, we take care of it before installation.',
+      a: 'The City of Norwood Building Department, because Norwood is its own city and not part of Cincinnati. Its HVAC permit covers furnaces, air conditioning and ductwork. Repairing the furnace you already have in Norwood needs no permit, while a replacement does, and we take care of that before installation.',
     },
     {
       q: 'I rent in Norwood and the furnace quit. Who fixes it?',
@@ -29,28 +29,28 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run down a short list before you pick up the phone. Thermostat on heat, batteries good. Furnace switch on. Breaker not tripped. Filter not packed with dust. Furnace door seated, since lots of units refuse to start with it loose. In a Norwood two-family, make sure you are standing at the right furnace. If heat comes back, we are not needed. Smelling gas changes everything: no switches, out the door, and call the gas company from outside. A carbon monoxide alarm means everyone out first. When we do come, we inspect, explain what broke, quote it for approval and test the heat.',
+        body: 'Run down a short list before you pick up the phone. Make sure the thermostat is set to heat with good batteries, the furnace switch is on, the breaker hasn’t tripped and the filter isn’t packed with dust. Check that the furnace door is seated, since lots of units refuse to start with it loose, and in a Norwood two-family, make sure you are standing at the right furnace. If heat comes back, we are not needed. Smelling gas changes everything: touch no switches, get out the door and call the gas company from outside, and if a carbon monoxide alarm sounds, everyone gets out first. When we do come, we inspect, explain what broke, quote it for approval and test the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in Norwood?',
-        body: 'Let the furnace make the call. A 1915 Norwood house may hold a furnace only a few years old, and a bad igniter or pressure switch on it deserves fixing. A cracked heat exchanger can put carbon monoxide in the house, so that furnace does not stay in service with us. When a repair approaches a big share of a new furnace’s price, you get both quotes. Replacement means a City of Norwood Building Department permit, which we file. The gas bill tells on a struggling furnace too: it runs longer for the same warmth, and the bill rises before it quits.',
+        body: 'Let the furnace make the call. A house in Norwood built in 1915 may hold a furnace only a few years old, and a bad igniter or pressure switch on it deserves fixing. A cracked heat exchanger is another matter, because it can put carbon monoxide in the house, so that furnace does not stay in service with us. When a repair approaches a big share of a new furnace’s price, you get both quotes, and replacement means a City of Norwood Building Department permit, which we file. The gas bill tells on a struggling furnace too: it runs longer for the same warmth, and the bill rises before it quits.',
       },
     ],
     whyTitle: 'Why Norwood Homeowners and Landlords Call Us',
     whyParagraph:
-      'Norwood is mostly older houses and two-families, and we know the odd corners their furnaces get tucked into. Technicians are licensed, insured and drug tested, the flat price comes first, and the work is guaranteed.',
+      'Norwood is mostly older houses and two-families, and we know the odd corners their furnaces get tucked into. The technicians who work in those corners are licensed, insured and drug tested, the flat price comes first, and the work is guaranteed.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Norwood?',
-        a: 'An honest figure has to wait for the test. A flame sensor cleaning is quick. Swapping an inducer motor in a cramped Norwood basement takes longer. Diagnosis comes first, then a flat-rate price for you to approve, and a night or weekend visit adds nothing to it.',
+        a: 'An honest figure has to wait for the test, because the range is wide: a flame sensor cleaning is quick, while swapping an inducer motor in a cramped Norwood basement takes longer. Diagnosis comes first, then a flat-rate price for you to approve, and a night or weekend visit adds nothing to it.',
       },
       {
         q: 'Is it worth repairing an older furnace in Norwood?',
-        a: 'Usually, when the heat exchanger is sound and a single part gave out. A Norwood house past a hundred years old says little, since the furnace inside is often far younger. Several big parts at once, or a cracked heat exchanger, and we price replacement beside the repair.',
+        a: 'Usually, when the heat exchanger is sound and a single part gave out. A house in Norwood past a hundred years old says little, since the furnace inside is often far younger. If several big parts fail at once, or the heat exchanger has cracked, we price replacement beside the repair.',
       },
       {
         q: 'Why does my Norwood furnace blow cold air?',
-        a: 'Set the thermostat to heat with the fan on auto, not on, and change the filter. With gas heat, a dirty flame sensor or a blocked vent can kill the burners while the blower keeps pushing air. If that keeps happening in your Norwood home, the furnace needs a technician.',
+        a: 'Start with the settings: put the thermostat on heat with the fan on auto, not on, and change the filter. If cold air still comes out on gas heat, a dirty flame sensor or a blocked vent can kill the burners while the blower keeps pushing air. When that keeps happening in your Norwood home, the furnace needs a technician.',
       },
     ],
   },

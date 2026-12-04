@@ -8,7 +8,7 @@ export const covington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does rewiring a house in a historic zone in Covington need approval?',
-      a: 'Interior wiring generally doesn’t. The city’s Historic Preservation Overlay zones call for a Certificate of Appropriateness before outside alterations. If a rewire brings a new service drop, a relocated meter or anything mounted on the facade, we raise it with the Historic Preservation Office first.',
+      a: 'Interior wiring generally doesn’t, because the city’s Historic Preservation Overlay zones call for a Certificate of Appropriateness before outside alterations. A rewire can still reach the outside, though, so if yours brings a new service drop, a relocated meter or anything mounted on the facade, we raise it with the Historic Preservation Office first.',
     },
     {
       q: 'I rent in Covington and the outlets in my unit don’t work. Who fixes it?',
@@ -27,15 +27,15 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Covington',
-        body: 'Fire risk is where this starts in a house of that age. Wiring faults rank high among house fire causes, and rubber insulation that flakes away, terminals that work loose and circuits asked to run space heaters and window units all feed it. New copper takes the damaged runs away, more circuits keep each one cool, and the house meets current code. A good share of homes here heat electrically, so added capacity pays off quickly. Grounded receptacles, space for a modern heat pump, ready wiring for smart devices and lighting, and a stronger sale price follow from that.',
+        body: 'Fire risk is where this starts in a house of that age. Wiring faults rank high among house fire causes, and rubber insulation that flakes away, terminals that work loose and circuits asked to run space heaters and window units all feed it. New copper takes the damaged runs away, more circuits keep each one cool, and the house meets current code. A good share of homes here heat electrically, so added capacity pays off quickly. Other gains follow from the same work: grounded receptacles, space for a modern heat pump, ready wiring for smart devices and lighting, and a stronger sale price.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Covington',
-        body: 'We go by the test, not the date on the deed. One parlor on old wire, a pair of failing runs, kitchen lines or three-prong receptacles replacing two-slot ones are partial work. If original conductors run the full height of the rowhouse, the quote shows both routes, the targeted repair and the whole building, with the larger covering new breakers, an even load and a panel upgrade where there’s no room. You choose. For a new service, Duke Energy Kentucky owns and handles the meter and the line from the street. Reset any GFCI that has tripped first.',
+        body: 'We go by the test, not the date on the deed. One parlor on old wire, a pair of failing runs, kitchen lines or three-prong receptacles replacing two-slot ones are partial work. If original conductors run the full height of the rowhouse, the quote shows both routes, the targeted repair and the whole building, with the larger covering new breakers, an even load and a panel upgrade where there’s no room, and you choose. Where a new service is part of it, Duke Energy Kentucky owns and handles the meter and the line from the street. Before booking the test, reset any GFCI that has tripped, since a dead outlet is sometimes only that.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Covington',
-        body: 'Owners and tenants nearly always stay on while we work. Floors get done in turn, and you hear from us before the lights go out anywhere. Narrow rowhouses with plaster on every wall need planning, so each cut we expect to make is on the signed sheet. Permit filing and the inspection visit are handled by our office from beginning to end.',
+        body: 'Owners and tenants nearly always stay on while we work. We do the floors in turn, and you hear from us before the lights go out anywhere. Narrow rowhouses with plaster on every wall need planning, so each cut we expect to make is listed on the signed sheet, and our office handles the permit filing and the inspection visit from beginning to end.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Home Rewiring',

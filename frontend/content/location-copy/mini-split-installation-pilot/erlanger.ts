@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 58.3% of houses in Erlanger were built before 1980, and roughly three in ten homes are rented, many in mid-size apartment buildings. In a house from those decades, the ductless job tends to be a finished basement, a garage turned into a family room, or the bedroom above it, spaces the original system was never sized to cover. In apartments, owners decide. The flat price is set before work, and if fixing a duct beats adding a head, we’ll say so.',
+    'Census figures show 58.3% of houses in Erlanger were built before 1980, and roughly three in ten homes are rented, many in mid-size apartment buildings. In a house from those decades, the ductless job tends to be a finished basement, a garage turned into a family room, or the bedroom above it, spaces the original system was never sized to cover. In the apartment buildings, the decision to add a head rests with the owner. Either way, the flat price is set before work, and if fixing a duct beats adding a head, we’ll say so.',
   commonIntro:
     'Across the mid-century houses and apartment buildings of Erlanger, these spaces bring most of our ductless calls:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Erlanger',
-        body: 'Owners in Erlanger can pay for ductless work over time. An approved application gets an instant credit decision, and an early payoff comes with no penalty. You approve a flat price before we drill, so the borrowed amount is the quote, no more. Landlords putting heads in several apartments, in one building or spread around the city, can finance it all as one project rather than unit by unit.',
+        body: 'Owners in Erlanger can pay for ductless work over time. An approved application gets an instant credit decision, and an early payoff comes with no penalty. Because you approve a flat price before we drill, the borrowed amount is the quote, no more. The same terms stretch to bigger jobs, so landlords putting heads in several apartments, in one building or spread around the city, can finance it all as one project rather than unit by unit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Mini-Split Installation',

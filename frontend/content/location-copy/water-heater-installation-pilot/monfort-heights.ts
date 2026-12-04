@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Homes in Monfort Heights range widely: Census figures show 23.4% built since 2000, 10.0% from before 1940, and a median of 1975. In the newer houses a water heater is usually a straight swap in a garage or utility room. In the older ones, the tank sits in a basement with older venting and shutoffs we often replace too. There are also apartment complexes, where the tank belongs to management. If a repair would do, we say so, and you see the price first.',
+    'Homes in Monfort Heights range widely: Census figures show 23.4% built since 2000, 10.0% from before 1940, and a median of 1975. In the newer houses a water heater is usually a straight swap in a garage or utility room, while in the older ones the tank sits in a basement with older venting and shutoffs we often replace too. The apartment complexes are a separate case, since the tank there belongs to management. Whatever the building, if a repair would do, we say so, and you see the price first.',
   emergencyParagraph:
-    'Leaking tank: twist the cold inlet closed, then shut its gas cock or flip its breaker. Gas odor means walking out, hands off every switch, and ringing the gas utility. A shrieking carbon monoxide alarm clears the house. Young kids and anyone ill feel a cold tap most; most new tanks go in that day, weekends included.',
+    'If the tank is leaking, twist the cold inlet closed, then shut its gas cock or flip its breaker. A gas odor means walking out with hands off every switch and ringing the gas utility, and a shrieking carbon monoxide alarm clears the house. Young kids and anyone ill feel a cold tap most, so we move fast: most new tanks go in that day, weekends included.',
   commonIntro:
     'From older basements to newer garages in Monfort Heights, these signs mean the tank is due:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Monfort Heights',
-        body: 'We size the heater to the people and bathrooms in the house and to the moment when everyone wants hot water at once. Electric heat is common in Monfort Heights alongside gas, per Census figures, so step one is matching what the house already runs on. Gas installs get the flue and supply line inspected before a figure. Hamilton County Public Health handles the plumbing permit; we file it. The old tank leaves on our truck. If a single part, like an element, is the real fault, we’ll suggest repairing it.',
+        body: 'We size the heater to the people and bathrooms in the house and to the moment when everyone wants hot water at once. Electric heat is common in Monfort Heights alongside gas, per Census figures, so step one is matching what the house already runs on. Gas installs get the flue and supply line inspected before we give a figure, and Hamilton County Public Health handles the plumbing permit, which we file for you. The old tank leaves on our truck. And if a single part, like an element, is the real fault, we’ll suggest repairing it instead of replacing the heater.',
       },
       {
         title: 'Financing a New Water Heater in Monfort Heights',
-        body: 'Paying over time is offered on a new water heater in Monfort Heights. Lenders give an instant credit decision on approval, and settling early costs nothing. You see the flat-rate figure and sign off before work starts, so you can say yes the same day the tank quits. It works whether the heater sits in a garage, a basement or a utility closet.',
+        body: 'Paying over time is offered on a new water heater in Monfort Heights. Lenders give an instant credit decision on approval, and settling early costs nothing. You see the flat-rate figure and sign off before work starts, so you can say yes the same day the tank quits, wherever it sits, whether in a garage, a basement or a utility closet.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Water Heater Installation',
     whyParagraph:
-      'From garages in newer builds to basements off North Bend Road, we fit water heaters all over Green Township. Licensed, insured technicians cleared by background checks and drug tests, one agreed figure first, and no overtime.',
+      'From garages in newer builds to basements off North Bend Road, we fit water heaters all over Green Township. The technicians doing that work are licensed, insured and cleared by background checks and drug tests, and you get one agreed figure first, with no overtime added.',
     sharedFaqs: [
       {
         q: 'What does water heater installation cost in Monfort Heights?',

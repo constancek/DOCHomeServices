@@ -39,7 +39,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in East Price Hill',
-        body: 'Today’s fixtures mostly take LED bulbs, which keep a room bright and even on less power, stay cool and almost never need swapping. A 1960s kitchen that had one overhead globe gains a lot from pendants over the counter. Light the dining table itself, layer a front room with ceiling and accent light, and give a long upstairs hall enough fixtures that no stretch of it stays dim.',
+        body: 'Today’s fixtures mostly take LED bulbs, which keep a room bright and even on less power, stay cool and almost never need swapping, and that makes it easier to add light where an older house had little. A 1960s kitchen that had one overhead globe gains a lot from pendants over the counter. Elsewhere, light the dining table itself, layer a front room with ceiling and accent light, and give a long upstairs hall enough fixtures that no stretch of it stays dim.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in East Price Hill Choose Us for Light Fixtures',

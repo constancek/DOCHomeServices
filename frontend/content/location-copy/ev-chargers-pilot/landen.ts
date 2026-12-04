@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Nearly every house in Landen was built between the 1960s and the 1990s, and Census figures put the median at 1985. The catch here is heat. Close to nine in ten homes heat with electricity, so winter heating already leans hard on the service, and a charger stacks on top of it. Load management often solves it. We look at the panel and run the load calculation first, say so if plain Level 1 charging fits your driving, and quote a fixed price before work starts.',
+    'Nearly every house in Landen was built between the 1960s and the 1990s, and Census figures put the median at 1985. The catch here is heat. Close to nine in ten homes heat with electricity, so winter heating already leans hard on the service, and a charger stacks on top of it, though load management often solves that. We look at the panel and run the load calculation first, say so if plain Level 1 charging fits your driving, and quote a fixed price before work starts.',
   commonIntro:
     'Most houses in Landen heat with electricity, which shapes these four common reasons for a charger call.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Landen',
-        body: 'Compared with a standard receptacle, Level 2 is quick, which means the car spends less time tethered and each session yields more driving. In Landen, you can plug in after the day’s errands and find the battery topped up by morning, skipping the public charger entirely. Home charging tends to undercut public stations on price, and many utilities set cheaper off-peak rates, which suits a charger told to wait until late. Getting the breaker size, the wire and the ground right protects a service that already carries electric heat. Buyers notice a charger, too.',
+        body: 'Compared with a standard receptacle, Level 2 is quick, which means the car spends less time tethered and each session yields more driving. In Landen, you can plug in after the day’s errands and find the battery topped up by morning, skipping the public charger entirely. That habit saves money too, since home charging tends to undercut public stations on price, and many utilities set cheaper off-peak rates, which suits a charger told to wait until late. The install matters as much as the charger, because the correct breaker size, wire and ground protect a service that already carries electric heat. Buyers notice a charger, too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Landen',
-        body: 'Running off an ordinary 120-volt receptacle, the Level 1 cord is slow, yet a driver who stays close to Landen and leaves the car by a working outlet may find it plenty, and we’ll say as much. Long commutes, heavy daily mileage or a second EV usually point to Level 2, which means pulling a new 240-volt circuit. It’s worth learning whether that receptacle shares its breaker with appliances. Never use an extension with the cord, and get any outlet that feels warm or loose looked at before charging from it again. A car kept at the curb is a poor fit for a home charger.',
+        body: 'Running off an ordinary 120-volt receptacle, the Level 1 cord is slow, yet a driver who stays close to Landen and leaves the car by a working outlet may find it plenty, and we’ll say as much. Long commutes, heavy daily mileage or a second EV usually point to Level 2, which means pulling a new 240-volt circuit. If you stay with Level 1, it’s worth learning whether that receptacle shares its breaker with appliances, since the cord draws on it for hours at a time. Never use an extension with the cord, and get any outlet that feels warm or loose looked at before charging from it again. Where the car sleeps matters too: one kept at the curb is a poor fit for a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Landen',
-        body: 'Electric heat doesn’t automatically mean there’s no room. We count the heating at full winter draw in the load calculation and go from there. With headroom, it gets a circuit to itself. Without it, load management and a panel or service upgrade get priced side by side, and you choose. Warren County Building Department enforces electrical codes in Deerfield Township, and we take care of the permit and inspection.',
+        body: 'Electric heat doesn’t automatically mean there’s no room for a charger. We count the heating at full winter draw in the load calculation and go from there. If headroom remains, the charger gets a circuit to itself; if it doesn’t, load management and a panel or service upgrade get priced side by side, and you choose. Warren County Building Department enforces electrical codes in Deerfield Township, and we take care of the permit and inspection with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for EV Charger Installation',

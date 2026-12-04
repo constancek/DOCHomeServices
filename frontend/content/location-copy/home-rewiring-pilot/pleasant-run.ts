@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run is a community of 1960s and 1970s houses, Census figures show, with nothing built before 1940. Builders then gave a kitchen very few circuits, so a microwave and dishwasher fighting over one breaker is common. A few houses from that period may also carry aluminum branch wire, which loosens at receptacles as it heats and cools. Newer places usually need one added circuit, not a rewire. Our first step is a test. Sound wiring gets called sound, and any work comes with a written scope and flat price.',
+    'Pleasant Run is a community of 1960s and 1970s houses, Census figures show, with nothing built before 1940. Builders then gave a kitchen very few circuits, so a microwave and dishwasher fighting over one breaker is common, and a few houses from that period may also carry aluminum branch wire, which loosens at receptacles as it heats and cools. Newer places usually need one added circuit, not a rewire, so our first step is always a test. Sound wiring gets called sound, and any work comes with a written scope and flat price.',
   commonIntro:
     'Around Pleasant Run, a rewire usually starts with one of these complaints:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const pleasantRun: LocationServiceCopy = {
     },
     {
       q: 'We’re adding a room in Pleasant Run. Do we need to rewire the house?',
-      a: 'Usually not. A new room gets its own runs, and we confirm the panel has space for them. If it doesn’t, or the older circuits test badly, you get the options priced. Additions here need Colerain Township zoning approval before the county will take a building application.',
+      a: 'Usually not. A new room gets its own runs, and we confirm the panel has space for them. If it doesn’t, or the older circuits test badly, you get the options priced. One step comes before any wiring, though: additions here need Colerain Township zoning approval before the county will take a building application.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Pleasant Run',
-        body: 'Houses wired around 1970 were never planned for a heat pump or an induction range, and circuits pushed past their design run hot. Rewiring gives those loads circuits of their own, so the system holds steady. It also removes the usual reasons wiring fails, tired insulation and loose terminations, and faulty wiring ranks among the leading causes of house fires. Any aluminum branch wire comes out in favor of copper. The result meets current code, has room for smart switches, new lighting and larger appliances, and reads well on a buyer’s inspection report when you eventually sell.',
+        body: 'Houses wired around 1970 in Pleasant Run were never planned for a heat pump or an induction range, and circuits pushed past their design run hot. Rewiring gives those loads circuits of their own, so the system holds steady when they run. It also removes the usual reasons wiring fails, tired insulation and loose terminations, which matters because faulty wiring ranks among the leading causes of house fires, and any aluminum branch wire comes out in favor of copper. What you end up with meets current code, has room for smart switches, new lighting and larger appliances, and reads well on a buyer’s inspection report when you eventually sell.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Pleasant Run',
-        body: 'The test results set the scope, not the year the house went up. Here that usually means a partial job, perhaps a dedicated kitchen run or swapping old two-prong receptacles for grounded ones. Aluminum found room after room changes the picture, and then you see two prices side by side, partial and whole-home, the larger one covering new breakers, rebalanced circuits and a bigger panel if yours is out of space. It’s your call. Before booking, push the reset on any GFCI by the sink, tub, garage or patio, because one tripped unit can kill several outlets downstream.',
+        body: 'The test results set the scope, not the year the house went up. Here that usually means a partial job, perhaps a dedicated kitchen run or swapping old two-prong receptacles for grounded ones. Aluminum found room after room changes the picture, and then you see two prices side by side, partial and whole-home, the larger one covering new breakers, rebalanced circuits and a bigger panel if yours is out of space. It’s your call. One check is worth doing before you book: push the reset on any GFCI by the sink, tub, garage or patio, because one tripped unit can kill several outlets downstream and pass for a wiring failure.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Pleasant Run',

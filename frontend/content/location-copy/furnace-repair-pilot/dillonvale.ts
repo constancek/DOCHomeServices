@@ -29,7 +29,7 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Not every Dillonvale no-heat call needs a technician. Start at the thermostat: heat mode, live batteries, set above the room’s temperature. Next, the furnace switch, which looks like a light switch on or beside the unit, and the breaker. Swap a dirty filter, and press the furnace door shut firmly, because a loose door blocks many furnaces from firing. Heat back on? We aren’t needed. Burners that light and drop out, or a furnace that won’t start, mean it’s time to call. Gas smell: get out first, touch no switches, then ring the gas company from the yard. We diagnose, quote one flat price and test it running.',
+        body: 'Not every Dillonvale no-heat call needs a technician. Start at the thermostat and confirm it is in heat mode, has live batteries and is set above the room’s temperature. Next check the furnace switch, which looks like a light switch on or beside the unit, and the breaker. Swap a dirty filter, and press the furnace door shut firmly, because a loose door blocks many furnaces from firing. If the heat comes back on, we aren’t needed. Burners that light and drop out, or a furnace that won’t start, mean it’s time to call. If you smell gas, get out first, touch no switches, then ring the gas company from the yard. When we come, we diagnose, quote one flat price and test it running.',
       },
       {
         title: 'Repair or Replace Your Furnace in Dillonvale?',
@@ -38,7 +38,7 @@ export const dillonvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Dillonvale Homeowners Call Us',
     whyParagraph:
-      'Gas heat in 1940s and 1950s Dillonvale houses keeps our trucks busy all winter. Our technicians are licensed and drug tested, the flat-rate price comes before the work, and weekends add no overtime charge.',
+      'Gas heat in the 1940s and 1950s houses of Dillonvale keeps our trucks busy all winter. Every technician we send is licensed and drug tested, the flat-rate price comes before the work, and weekends add no overtime charge.',
     sharedFaqs: [
       {
         q: 'How much is furnace repair in Dillonvale?',
@@ -50,7 +50,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Why is my Dillonvale furnace blowing cold air?',
-        a: 'Set the thermostat to heat rather than fan on, and slide in a fresh filter. Cold air from a Dillonvale gas furnace usually means the burners lit, then cut out, from a dirty flame sensor or a blocked vent. Testing tells us which one before we price anything.',
+        a: 'Cold air from a gas furnace in Dillonvale usually means the burners lit, then cut out, from a dirty flame sensor or a blocked vent. Before calling, set the thermostat to heat rather than fan on, and slide in a fresh filter, since those two rule out the simple causes. If it still blows cold, testing tells us which fault it is before we price anything.',
       },
     ],
   },

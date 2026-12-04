@@ -27,11 +27,11 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in CUF',
-        body: 'A porch roof on these old houses keeps the rain off, so damp-listed ceiling fixtures or a flush mount under the porch ceiling suit it. Anything past the drip edge needs a wet listing. In a skinny back yard, a strand of bulbs crossing the space should hang from a cable anchored to the house and a post, so the strain relief is in the cable and none of the weight lands on the cord. Riser lights help on the stairs that climb these slopes. If a porch light dies, test the switch and the breaker before calling it a fixture problem.',
+        body: 'A porch roof on these old houses keeps the rain off, so damp-listed ceiling fixtures or a flush mount under the porch ceiling suit it, though anything past the drip edge needs a wet listing. Out in a skinny back yard, a strand of bulbs crossing the space should hang from a cable anchored to the house and a post, so the strain relief sits in the cable and none of the weight lands on the cord. Where stairs climb these slopes, riser lights help people see each step. And if a porch light dies, test the switch and the breaker before calling it a fixture problem.',
       },
       {
         title: 'Patio Lighting Layouts in CUF',
-        body: 'Yards in CUF are tight, so a plan has to get a lot from very few fixtures. The brightest light goes where tenants cook or eat, and the seating stays dimmer. Each step and the lip of every drop gets lit, because a dark slope is where falls happen. Landlords usually ask for fixtures tough enough to outlast several leases, and we can put them on an inside switch or a photocell so nobody has to remember. We check brightness across the whole yard before leaving. A single day handles most patio installs.',
+        body: 'Yards in CUF are tight, so a plan has to get a lot from very few fixtures. The brightest light goes where tenants cook or eat, and the seating stays dimmer. Each step and the lip of every drop gets lit, because a dark slope is where falls happen. Landlords usually ask for fixtures tough enough to outlast several leases, and we can put them on an inside switch or a photocell so nobody has to remember to turn them on. Before leaving, we check brightness across the whole yard so no corner is left dark. A single day handles most patio installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in CUF',

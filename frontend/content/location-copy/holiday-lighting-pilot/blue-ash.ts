@@ -40,7 +40,7 @@ export const blueAsh: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Holiday Lighting',
     whyParagraph:
-      'Crews hold a license and insurance, plan the lights to the shape of your roof and yard, fix commercial-grade sets firmly and share the load between circuits. You agree a flat price, and the takedown is dated before install day.',
+      'Crews hold a license and insurance and plan the lights to the shape of your roof and yard, then fix commercial-grade sets firmly and share the load between circuits. You agree to a flat price, and the takedown date is set before install day.',
     sharedFaqs: [
       {
         q: 'How is a holiday light job priced in Blue Ash?',

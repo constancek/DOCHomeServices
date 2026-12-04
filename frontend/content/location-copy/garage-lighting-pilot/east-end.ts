@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in the East End',
-        body: 'Swapping in a stronger bulb at the center only sharpens the shadow you cast on the bench. What works is light coming from several spots, so the hood of the car, the bench and the shelf at the back all read clearly. Many garages in the East End hold bikes and river gear more than cars, so we hang fixtures over the storage first. Good spread also shows the cord on the floor and the step up to the kitchen door, so fewer people trip. Count on a few hours for most installs, more if new wiring has to run.',
+        body: 'Swapping in a stronger bulb at the center only sharpens the shadow you cast on the bench. What works is light coming from several spots, so the hood of the car, the bench and the shelf at the back all read clearly. Many garages in the East End hold bikes and river gear more than cars, so we hang fixtures over the storage first. Good spread also shows the cord on the floor and the step up to the kitchen door, so fewer people trip. Spreading fixtures across the ceiling like this takes a few hours for most installs, longer if new wiring has to run to reach them.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in the East End',

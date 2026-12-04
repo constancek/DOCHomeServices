@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'In Sayler Park, Census figures put half the homes at 1939 or earlier, so a branch landing on the overhead wires often tears into an original roof mast, tired entrance cable and an old panel all at once. Out here at the city’s western edge, the damage usually runs past the break you can see from the sidewalk. Most homes are detached, a fair number are two-families, and about four households in ten rent. We photograph everything, then the owner signs off on a set price.',
   emergencyParagraph:
-    'A home in Sayler Park that a storm has blacked out loses its furnace or AC and its sump pump, sometimes while runoff is still coming down off the hills behind it. A wire across the yard means 911, then the power company. The morning after books up early, though most callers see an electrician that day, weekends included.',
+    'A home in Sayler Park that a storm has blacked out loses its furnace or AC and its sump pump, sometimes while runoff is still coming down off the hills behind it. Check the yard before anything else, because a wire down across it means calling 911 first, then the power company. Once it’s safe, call us early, since the morning after a storm books up fast, though most callers still see an electrician that day, weekends included.',
   commonIntro:
     'In the pre-war houses and two-families between the hills and River Road, storms leave this kind of damage in Sayler Park:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Sayler Park',
-        body: 'From a dark front room in Sayler Park, watching window after window between the hills and River Road wake up again, you can be fairly sure the storm broke something of yours. Duke Energy Ohio keeps the poles along US-50, the overhead wires to each house and the meter, and its job ends at that meter. Weatherhead, mast, entrance cable, socket box and breaker panel all belong to you, and owners never suspect that box. A crew leaves a pried-off box or a leaning mast dead. We photograph it, fix it, get it inspected and set up reconnection.',
+        body: 'From a dark front room in Sayler Park, watching window after window between the hills and River Road wake up again, you can be fairly sure the storm broke something of yours. Duke Energy Ohio keeps the poles along US-50, the overhead wires to each house and the meter, and its job ends at that meter. Weatherhead, mast, entrance cable, socket box and breaker panel all belong to you, and owners never suspect that box. Because those parts are yours, a crew leaves a pried-off box or a leaning mast dead. We photograph it, fix it, get it inspected and set up reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Sayler Park',
-        body: 'In Sayler Park, a wire the storm pulled down along River Road is live until the power company says otherwise. Keep the kids and the cat in, leave the limb across it alone, and make 911 and then the electric company your first two calls. Set a generator on open ground well off the porch, nowhere near a window, and run a cord to the fridge. Hook it into the house wiring with no transfer switch and it pushes current past the meter onto the wires along US-50, where a lineworker could be killed. A main that trips twice stays off. Ring us about the meter or mast.',
+        body: 'In Sayler Park, a wire the storm pulled down along River Road is live until the power company says otherwise. Keep the kids and the cat in, leave the limb across it alone, and make 911 and then the electric company your first two calls. Set a generator on open ground well off the porch, nowhere near a window, and run a cord to the fridge. Hook it into the house wiring with no transfer switch and it pushes current past the meter onto the wires along US-50, where a lineworker could be killed. If the main trips twice, leave it off, and ring us about the meter or mast.',
       },
       {
         title: 'Surge Damage After a Storm in Sayler Park',
@@ -50,7 +50,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What do insurers ask for after storm damage to a house in Sayler Park?',
-        a: 'Adjusters on the west side of the city usually ask for photographs taken before the repair and an invoice itemising every part. Damage to the owner’s equipment belongs with your insurer, not the power company. We photograph before touching anything, and qualifying homeowners can finance the job.',
+        a: 'Adjusters on the west side of the city usually ask for photographs taken before the repair and an invoice itemizing every part. Since damage to the owner’s equipment belongs with your insurer rather than the power company, we photograph before touching anything, and qualifying homeowners can finance the job.',
       },
       {
         q: 'How quickly can an electrician get to Sayler Park after a storm?',

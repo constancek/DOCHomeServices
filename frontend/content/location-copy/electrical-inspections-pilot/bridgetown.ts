@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'A Bridgetown electrical inspection usually means a house built in the 1950s or early 1960s. Census figures give a median of 1962, and 40.0% of homes date from 1940 through 1959. Builders then ran a couple of circuits per room off a modest panel, years before central air, island kitchens and EV chargers came along. Some bedrooms still have two-slot receptacles. We test the system end to end, write up the results and quote any fix up front.',
+    'An electrical inspection in Bridgetown usually means a house built in the 1950s or early 1960s. Census figures give a median of 1962, and 40.0% of homes date from 1940 through 1959. Builders then ran a couple of circuits per room off a modest panel, years before central air, island kitchens and EV chargers came along, and some bedrooms still have two-slot receptacles. We test the system end to end, write up the results and quote any fix up front.',
   commonIntro:
     'Most Bridgetown homes are postwar, and their wiring shows it. These come up most:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'If an outlet in a bath, kitchen, garage or outside goes dead, check every GFCI in the house first, since one tripped GFCI can switch off the rest. One breaker that trips and then resets fine, or a lamp that won’t light because of a wall switch, doesn’t need an inspection. Call us when a Bridgetown house is getting sold or bought, when adapters cover two-prong outlets, when several circuits flicker, or when an EV charger or hot tub is planned. We test the panel and each room, then write up what we found.',
+        body: 'If an outlet in a bath, kitchen, garage or outside goes dead, check every GFCI in the house first, since one tripped GFCI can switch off the rest further down the line. Small, one-off trouble like that rarely points to the wiring: one breaker that trips and then resets fine, or a lamp that won’t light because of a wall switch, doesn’t need an inspection. Call us when the question is bigger, such as when a Bridgetown house is getting sold or bought, when adapters cover two-prong outlets, when several circuits flicker, or when an EV charger or hot tub is planned and you need to know the wiring can take it. We test the panel and each room, then write up what we found.',
       },
       {
         title: 'Inspection, Repair or Rewire in Bridgetown?',
-        body: 'We go by test results. In a 1950s Bridgetown house the usual findings are repairs: double-tapped breakers, a loose connection, a bathroom with no GFCI, an ungrounded receptacle. A crowded box, or one that can’t feed central air on top of a remodeled kitchen, means a new panel. Full rewiring is rare in homes this age, and if spot fixes will do, we say so. Duke Energy owns the meter and the line in; our work starts at the meter base. The findings are yours to use with any electrician.',
+        body: 'We go by test results, not by the age of the house. In a 1950s Bridgetown house the usual findings are repairs: double-tapped breakers, a loose connection, a bathroom with no GFCI, an ungrounded receptacle. A crowded box, or one that can’t feed central air on top of a remodeled kitchen, means a new panel. Full rewiring is rare in homes this age, and if spot fixes will do, we say so. Our part of the system has a clear edge: Duke Energy owns the meter and the line in, and our work starts at the meter base. The findings are yours to use with any electrician.',
       },
     ],
     whyTitle: 'Why Bridgetown Homeowners Call Us',
     whyParagraph:
-      'Bridgetown is mostly owner-occupied houses built between the 1940s and the 1960s, plus some apartment buildings. Each tech is licensed, insured, background-checked and drug-tested, and you approve a flat price before any work begins.',
+      'Bridgetown is mostly owner-occupied houses built between the 1940s and the 1960s, plus some apartment buildings, and whichever kind you live in, the tech who inspects it is licensed, insured, background-checked and drug-tested. You approve a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Bridgetown?',
-        a: 'A flat price, given before anything starts. House size and your purpose set it, for example a purchase or a new appliance on the way. Repairs are quoted separately after the inspection, and nothing happens until you agree to them.',
+        a: 'You get a flat price, given before anything starts. House size and your purpose set it, for example a purchase or a new appliance on the way. Any repairs the inspection turns up are quoted separately afterward, and nothing happens until you agree to them.',
       },
       {
         q: 'What does the inspection check?',
-        a: 'Panel with every breaker, grounding and bonding, each room’s receptacles and switches, GFCI and AFCI coverage, exposed cable in basement and attic, and power to the smoke alarms. In Bridgetown’s postwar houses we pay close attention to ungrounded outlets and crowded panels.',
+        a: 'We check the panel with every breaker, grounding and bonding, each room’s receptacles and switches, GFCI and AFCI coverage, exposed cable in the basement and attic, and power to the smoke alarms. In the postwar houses of Bridgetown, we pay close attention to ungrounded outlets and crowded panels.',
       },
       {
         q: 'Do I need to hire you for the fixes?',

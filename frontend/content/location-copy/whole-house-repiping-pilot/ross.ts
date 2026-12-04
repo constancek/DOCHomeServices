@@ -12,7 +12,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'Is it smart to repipe before adding on to a house in Ross?',
-      a: 'It is the moment to look hard at it. With framing open, fresh PEX or copper can run through the original house and the addition in one go, sized for the extra baths. We inspect first, so you know whether the old lines deserve to stay.',
+      a: 'It is the moment to look hard at it. With framing open, fresh PEX or copper can run through the original house and the addition in one go, sized for the extra baths, which saves opening walls a second time later. We inspect first, so you know whether the old lines deserve to stay.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Ross',
-        body: 'We walk the whole system before suggesting either route. A targeted repair fits when one run has failed and the rest is healthy. A whole-house repipe wins when leaks keep wandering, corrosion is heavy or an outdated material runs throughout. In Ross, some houses carry a hybrid system, part galvanized and part later copper, and the joins between the two are where trouble tends to start. If an addition is already on the drawing board, decide then. The written estimate comes first, and you approve it.',
+        body: 'We walk the whole system before suggesting either route. A targeted repair fits when one run has failed and the rest is healthy, while a whole-house repipe wins when leaks keep wandering, corrosion is heavy or an outdated material runs throughout. In Ross, some houses carry a hybrid system, part galvanized and part later copper, and the joins between the two are where trouble tends to start. If an addition is already on the drawing board, decide on the piping then, while the walls will be open anyway. The written estimate comes first, and you approve it.',
       },
       {
         title: 'Living at Home During a Repipe in Ross',

@@ -31,11 +31,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Fort Wright',
-        body: 'Moisture that ends in the attic or a wall cavity stays in the house. It soaks the insulation, swells the framing and grows mold where nobody looks. On the hillside lots in Fort Wright, a top-floor bathroom usually vents straight up through the roof, while a lower-level bath vents out through a side or rear wall. In a split-level house, the duct sometimes has to run between joists to reach an outside wall. We seal every joint, support the duct so it can’t sag and check that the exterior flap opens.',
+        body: 'Moisture that ends in the attic or a wall cavity stays in the house, where it soaks the insulation, swells the framing and grows mold where nobody looks, so the duct has to reach outdoors. On the hillside lots in Fort Wright, a top-floor bathroom usually vents straight up through the roof, while a lower-level bath vents out through a side or rear wall. In a split-level house, the duct sometimes has to run between joists to reach an outside wall. Whatever the route, we seal every joint, support the duct so it can’t sag and check that the exterior flap opens.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Fort Wright',
-        body: 'Every pot on the stove adds steam, heat and grease to the kitchen air. In Fort Wright, the older range fans we see often blow into a cabinet or just stir the air around, so the grease builds up on cabinets and the wall behind the stove. We get kitchen exhaust fans working again or replace them, with ducts that end outdoors. A ventilated kitchen is cooler to cook in and easier to keep clean.',
+        body: 'Every pot on the stove adds steam, heat and grease to the kitchen air. In Fort Wright, the older range fans we see often blow into a cabinet or just stir the air around, so the grease builds up on cabinets and the wall behind the stove. We get kitchen exhaust fans working again or replace them, with ducts that end outdoors, so the steam and grease leave the house and the kitchen stays cooler to cook in and easier to keep clean.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Exhaust Fans',

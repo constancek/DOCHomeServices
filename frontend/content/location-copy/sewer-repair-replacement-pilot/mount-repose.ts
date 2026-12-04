@@ -37,7 +37,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Repose',
-        body: 'Give a 1960s or 1970s lateral a camera look every couple of years, and scope any house here before buying it or after a backup comes back. Clay commonly serves 50 to 60 years and cast iron 50 to 75 years, while modern plastic outlives both when bedded properly. A cleanout now and then keeps grease, soap and grit from settling in a sag.',
+        body: 'Give a 1960s or 1970s lateral a camera look every couple of years, and scope any house here before buying it or after a backup comes back. Those intervals track how long pipe lasts, since clay commonly serves 50 to 60 years and cast iron 50 to 75 years, while modern plastic outlives both when bedded properly. A cleanout now and then keeps grease, soap and grit from settling in a sag while you wait for the next look.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Sewer Repair',

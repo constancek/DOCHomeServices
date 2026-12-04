@@ -12,7 +12,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'Who pays to fix mold or damp in a rental in Elmwood Place?',
-      a: 'Usually the owner. Ohio’s ORC 5321.04 (A)(2) makes a landlord keep rentals fit and habitable, so put the mold, the damp or the broken bath fan in a written note. We fix air, not leases. The landlord books our test and okays the quote.',
+      a: 'Usually the owner. Ohio’s ORC 5321.04 (A)(2) makes a landlord keep rentals fit and habitable, so put the mold, the damp or the broken bath fan in a written note to them. The landlord then books our test and okays the quote, since we fix air, not leases.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is a sound buy when someone in the house wheezes or sneezes through the night, when the cellar smells sour after rain, or when dust and pet hair come back faster than anyone can sweep. Heating-season air that makes doorknobs bite with static counts too. It’s a poor buy when a filthy filter is the real culprit, and a new one costs far less. A plug-in purifier may be enough for one stuffy room. While water is still getting in, mold returns until the leak is fixed. Tenants can run fans, keep vents open and report leaks quickly.',
+        body: 'Equipment is a sound buy when someone in the house wheezes or sneezes through the night, when the cellar smells sour after rain, or when dust and pet hair come back faster than anyone can sweep, and heating-season air that makes doorknobs bite with static counts too. It’s a poor buy when a filthy filter is the real culprit, since a new one costs far less, and a plug-in purifier may be enough for one stuffy room. Leaks come before equipment, because while water is still getting in, mold returns until the leak is fixed. Tenants can help by running fans, keeping vents open and reporting leaks quickly.',
       },
       {
         title: 'Humidity and Filtration for Homes in Elmwood Place',
@@ -40,7 +40,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Prewar houses on small lots, many of them rented, are the norm in this village, and we test before recommending anything. Technicians carry licenses and insurance, pass background and drug checks, and work from a flat, approved price.',
+      'Prewar houses on small lots, many of them rented, are the norm in this village, and they differ enough that we test before recommending anything. The technicians doing that testing carry licenses and insurance, pass background and drug checks, and work from a flat price you approve first.',
     sharedFaqs: [
       {
         q: 'How is the price for air quality equipment set?',
@@ -52,7 +52,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'How often should I put in a fresh filter?',
-        a: 'Put one in as soon as the old one looks grey. Dogs and cats, drafty prewar houses and systems running hard through summer and winter all clog filters quicker. Renters can ask the landlord who handles filters and keep a spare in the hall closet.',
+        a: 'Put one in as soon as the old one looks gray. Dogs and cats, drafty prewar houses and systems running hard through summer and winter all clog filters quicker, so homes with any of those will be changing them more often. Renters can ask the landlord who handles filters and keep a spare in the hall closet.',
       },
     ],
   },

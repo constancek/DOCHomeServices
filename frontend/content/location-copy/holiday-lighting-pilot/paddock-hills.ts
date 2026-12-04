@@ -27,15 +27,15 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Paddock Hills',
-        body: 'Here, architecture leads every design. On a Tudor Revival, each steep gable gets a clean line of its own, and the entry can be framed with garland and a lit wreath. A Dutch Colonial’s long, flared roof calls for one steady run under its eaves, often with the upper windows outlined beneath. Bungalows get a lower, simpler pattern across the porch. Trees and foundation plantings can be added, and the front walk can glow as well. Warm white or multi-color is up to you, as is what draws the eye. Commercial-grade bulbs hold color through the whole winter.',
+        body: 'Here, architecture leads every design. On a Tudor Revival, each steep gable gets a clean line of its own, and the entry can be framed with garland and a lit wreath. A Dutch Colonial’s long, flared roof calls for one steady run under its eaves, often with the upper windows outlined beneath. Bungalows get a lower, simpler pattern across the porch. Trees and foundation plantings can be added, and the front walk can glow as well. Warm white or multi-color is up to you, as is what draws the eye, and whichever you choose, our commercial-grade bulbs hold color through the whole winter.',
       },
       {
         title: 'Safe Holiday Light Installation in Paddock Hills',
-        body: 'Steep revival gables are no place for a relative on a borrowed ladder in December, so the roof belongs to our crew. Ice on a roof ends safe work, and that is the strongest case for booking early. NOAA counts about 100 nights a year at or below freezing for the Cincinnati area, and openings thin out from November. Work follows a clear order, from a visit at the house to a design and price you approve, and then the install. Each clip is anchored to hold through sleet and gusts.',
+        body: 'Steep revival gables are no place for a relative on a borrowed ladder in December, so the roof belongs to our crew. Ice on a roof ends safe work for anyone, and that is the strongest case for booking early: NOAA counts about 100 nights a year at or below freezing for the Cincinnati area, and openings thin out from November. Work follows a clear order, from a visit at the house to a design and price you approve, and then the install, with each clip anchored to hold through sleet and gusts.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Paddock Hills',
-        body: 'Several gables plus lit trees can ask more of one outdoor receptacle than it can give, so the load gets planned across more than one circuit. Exterior runs have GFCI protection and sealed connectors. If a GFCI trips, press its reset and check the breaker, and if it trips again with every rain, let us know. Repairs during the season are included, and takedown is scheduled at booking.',
+        body: 'Several gables plus lit trees can ask more of one outdoor receptacle than it can give, so the load gets planned across more than one circuit, and every exterior run has GFCI protection and sealed connectors. If a GFCI trips, press its reset and check the breaker; if it trips again with every rain, let us know, because repairs during the season are included. Takedown is scheduled at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Paddock Hills Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install holiday lights in Paddock Hills?',
-        a: 'Most homes are a single day. Reserve early, because openings disappear from November and icy roofs halt the work. Your January removal is set together with the install, so no one has to remember to phone us after the holidays.',
+        a: 'Most homes take a single day. Reserve early, because openings disappear from November and icy roofs halt the work. When you book, your January removal is set together with the install, so no one has to remember to phone us after the holidays.',
       },
       {
         q: 'Why hire a pro to hang holiday lights in Paddock Hills?',

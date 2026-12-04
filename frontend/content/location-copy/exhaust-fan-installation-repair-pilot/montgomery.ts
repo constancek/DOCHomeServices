@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'The 1970s were the biggest building decade in Montgomery, and Census figures put the median house at 1976. Most of those houses came with bathroom fans, but small ones, and many are now loud, weak or venting into the attic rather than through an exterior cap. Remodeled bathrooms with larger showers and tubs often kept the old fan. Some of the older houses near Montgomery Road may never have had one. We trace the airflow and quote the fix before opening a ceiling.',
+    'The 1970s were the biggest building decade in Montgomery, and Census figures put the median house at 1976. Most of those houses came with bathroom fans, but small ones, and many are now loud, weak or venting into the attic rather than through an exterior cap. Remodels didn’t always help, since bathrooms rebuilt with larger showers and tubs often kept the old fan, and some of the older houses near Montgomery Road may never have had one at all. Whichever you have, we trace the airflow and quote the fix before opening a ceiling.',
   commonIntro:
     'In the 1970s houses and the newer homes around Montgomery, these four signs come up most often.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const montgomery: LocationServiceCopy = {
     },
     {
       q: 'Can a fan be added to a bathroom that never had one in Montgomery?',
-      a: 'Yes. We locate the ceiling joists, plan how the duct reaches the roof or a side wall, and match the fan to the size of the bathroom. The wiring is done to code by a licensed electrician, at a set price agreed first. Older houses near Montgomery Road are where this comes up.',
+      a: 'Yes, and it comes up most in the older houses near Montgomery Road. We locate the ceiling joists, plan how the duct reaches the roof or a side wall, and match the fan to the size of the bathroom. The wiring is done to code by a licensed electrician, at a set price agreed first.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Montgomery',
-        body: 'An attic-vented fan hides moisture rather than removing it. Warm, wet air drifts into the batts, beads on cold rafters through the winter and eventually blooms into mold. In Montgomery, ranches and second-floor baths in two-story houses normally get a taped run climbing to a cap on the roof. Half baths on the main floor and lower-level baths leave through a side wall instead. Crushed, disconnected or skinny old ducts get pulled and replaced, every joint gets sealed, and we confirm the outside cap is actually blowing air before packing up.',
+        body: 'An attic-vented fan hides moisture rather than removing it, because the warm, wet air drifts into the batts, beads on cold rafters through the winter and eventually blooms into mold. In Montgomery, we send it outside instead, and ranches and second-floor baths in two-story houses normally get a taped run climbing to a cap on the roof, while half baths on the main floor and lower-level baths leave through a side wall. Crushed, disconnected or skinny old ducts get pulled and replaced, every joint gets sealed, and we confirm the outside cap is actually blowing air before packing up.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Montgomery',
@@ -40,7 +40,7 @@ export const montgomery: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Exhaust Fans',
     whyParagraph:
-      'Nothing gets recommended until a licensed electrician has checked the draw and followed the duct. Fans that can be saved are saved. Replacements go in to code for wiring and venting, at a price you see first.',
+      'Nothing gets recommended until a licensed electrician has checked the draw and followed the duct. If the fan can be saved, we save it, and if it can’t, the replacement goes in to code for wiring and venting, at a price you see first.',
     sharedFaqs: [
       {
         q: 'What affects the cost of exhaust fan work in Montgomery?',

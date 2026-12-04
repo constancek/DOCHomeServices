@@ -27,20 +27,20 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mulberry',
-        body: 'Since most houses in Mulberry are wired safely already, the gain from partial rewiring is mostly capacity. Finishing a basement, enlarging a kitchen or building an addition calls for dedicated circuits, and those take strain off older circuits that run warm. Six in ten homes heat with electricity, which makes a steady system worth having. When an older house turns up aluminum branch wiring, replacing it gets rid of connections that loosen and build heat, and faulty wiring is a leading cause of house fires. New work meets current code and leaves space for smart devices, new lighting and larger appliances, which adds resale value.',
+        body: 'Since most houses in Mulberry are wired safely already, the gain from partial rewiring is mostly capacity. Finishing a basement, enlarging a kitchen or building an addition calls for dedicated circuits, and those take strain off older circuits that run warm. A steady system counts for a lot here, because six in ten homes heat with electricity. Safety enters the picture when an older house turns up aluminum branch wiring: replacing it gets rid of connections that loosen and build heat, and faulty wiring is a leading cause of house fires. In both cases the new work meets current code and leaves space for smart devices, new lighting and larger appliances, which adds resale value.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mulberry',
-        body: 'Our readings settle this, and in a neighborhood this new they nearly always land on partial. Bringing a handful of bad runs back, wiring a single room, setting up dedicated kitchen lines or grounding some old two-prong receptacles keeps the job small. Only original cable failing everywhere, or aluminum turning up all through a house, earns a whole-home number beside the partial one, folding in new breakers, an even load and a bigger panel when yours has no room. A couple of things are worth trying alone. Push the reset on every GFCI, since one trip blacks out others. And a lone dead receptacle tends to be only that.',
+        body: 'Our readings settle this, and in a neighborhood this new they nearly always land on partial. Bringing a handful of bad runs back, wiring a single room, setting up dedicated kitchen lines or grounding some old two-prong receptacles keeps the job small. Only original cable failing everywhere, or aluminum turning up all through a house, earns a whole-home number beside the partial one, folding in new breakers, an even load and a bigger panel when yours has no room. Before calling about a dead outlet, a couple of things are worth trying alone. Push the reset on every GFCI, since one trip blacks out others, and remember that a lone dead receptacle tends to be only that.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mulberry',
-        body: 'Residents stay home throughout. We work room by room, or unit by unit in a condo building, and warn you before every shutoff, and the scope lists any wall or ceiling we open. Clermont County Permit Central handles the electrical permit and its inspections in unincorporated Miami Township, sometimes after a township zoning certificate. Our office files it and books the final.',
+        body: 'Residents stay home throughout the rewire. We work room by room, or unit by unit in a condo building, warn you before every shutoff, and list in the scope any wall or ceiling we open. On the paperwork side, Clermont County Permit Central handles the electrical permit and its inspections in unincorporated Miami Township, sometimes after a township zoning certificate, and our office files it and books the final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mulberry Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who understand grounding and load balance handle each job, and new circuits meet current code. We’ll tell you when a small repair beats a rewire, and price and scope come first, in writing.',
+      'Licensed electricians who understand grounding and load balance handle each job, and every new circuit meets current code. Price and scope come to you in writing before any work, and if a small repair beats a rewire, we’ll tell you so.',
     sharedFaqs: [
       {
         q: 'What will rewiring cost for a home in Mulberry?',

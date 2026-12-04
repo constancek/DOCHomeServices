@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Damp comes first on any basement we light in Lawrenceburg. A lower level that sweats steers us toward damp-rated fixtures and a GFCI-guarded circuit before we talk about looks. Census figures date the median house to 1983, and roughly one home in three went up after 2000, mostly with poured walls and bare joists overhead. About a third of homes are apartments, so this page speaks to people who own houses or townhouses. Ceiling and circuit get inspected first, and then you hear a fixed price.',
+    'Damp comes first on any basement we light in Lawrenceburg. A lower level that sweats steers us toward damp-rated fixtures and a GFCI-guarded circuit before we talk about looks. Census figures date the median house to 1983, and roughly one home in three went up after 2000, mostly with poured walls and bare joists overhead. About a third of homes are apartments, so the basements we light here belong mainly to people who own houses or townhouses. For them, the ceiling and circuit get inspected first, and then you hear a fixed price.',
   commonIntro:
     'Around Lawrenceburg, owners and landlords bring us these four more than any others.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Lawrenceburg',
-        body: 'Flush ceiling fixtures earn their keep in a finished basement in Lawrenceburg because nothing dangles to bump into or to drag the ceiling visually down, and the light lands across the whole floor instead of in pools. We fit LED in them almost every time. It holds steady output, draws less power than the incandescent bulbs and fluorescent tubes it replaces, and keeps a closed, humid room from warming up. Planning runs in order. We ask what the room is for, measure the height, mark positions, route the wire, mount, power up and test against code. A dead light may only need a bulb or a GFCI reset.',
+        body: 'Flush ceiling fixtures earn their keep in a finished basement in Lawrenceburg because nothing dangles to bump into or to drag the ceiling visually down, and the light lands across the whole floor instead of in pools. We fit LED in them almost every time, since it holds steady output, draws less power than the incandescent bulbs and fluorescent tubes it replaces, and keeps a closed, humid room from warming up. We plan in order, asking what the room is for, then measuring the height, marking positions, routing the wire, mounting, powering up and testing against code. Once it is in, a light that goes dead may only need a bulb or a GFCI reset.',
       },
       {
         title: 'Basement Lighting Layouts in Lawrenceburg',
-        body: 'Newer basements in Lawrenceburg are often asked to be a TV room, a home office and a laundry at once, and one string of ceiling lights can’t serve all of that. Layers solve it. Flush LED across the main ceiling sets a base, a softer accent run frames the screen, the desk or sewing table gets its own pool, and strip light under shelving keeps boxes findable. Machines at the laundry end want plain brightness. Bare joists let us pull wire quickly, while a drywalled ceiling means working through small openings, and most jobs still wrap up within a day.',
+        body: 'Newer basements in Lawrenceburg are often asked to be a TV room, a home office and a laundry at once, and one string of ceiling lights can’t serve all of that. Layers solve it. Flush LED across the main ceiling sets a base, a softer accent run frames the screen, the desk or sewing table gets its own pool, and strip light under shelving keeps boxes findable, while the machines at the laundry end want plain brightness. As for the install, bare joists let us pull wire quickly, while a drywalled ceiling means working through small openings, and most jobs still wrap up within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Lawrenceburg',

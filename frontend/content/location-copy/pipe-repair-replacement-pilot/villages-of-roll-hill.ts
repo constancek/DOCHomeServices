@@ -29,7 +29,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in the Villages of Roll Hill',
-        body: 'In the Villages of Roll Hill, most pipe damage traces back to the age of the buildings and the way they’re stacked. Buildings from the 1960s can still carry original cast-iron drains and older supply pipe, though how much piping the complex’s renovation renewed isn’t on record. Joints and valves wear faster under heavy use from many households on the same lines. Clogs pushed with store-bought drain cleaner can eat at old pipe, and a line in an exterior wall can freeze in a hard cold spell. Since each cause needs its own fix, we find out which one it is first.',
+        body: 'In the Villages of Roll Hill, most pipe damage traces back to the age of the buildings and the way they’re stacked. Buildings from the 1960s can still carry original cast-iron drains and older supply pipe, though how much piping the complex’s renovation renewed isn’t on record. Stacking adds wear of its own, because joints and valves give out faster when many households draw on the same lines. Clogs pushed with store-bought drain cleaner can eat at old pipe, and a line in an exterior wall can freeze in a hard cold spell. Since each cause needs its own fix, we find out which one it is first.',
       },
       {
         title: 'Pipe Repair or Replacement in the Villages of Roll Hill',

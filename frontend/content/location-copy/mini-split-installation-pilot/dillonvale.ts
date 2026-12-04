@@ -27,7 +27,7 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Dillonvale, and Where It Doesn’t',
-        body: 'The typical house here has a main floor the ducts serve well, and then the finished attic, the rec room downstairs, or a back bedroom hanging off the end of a long branch. Those are the ductless jobs in Dillonvale, plus any room wanting its own control. Where the trouble is a register someone shut, a filter gone gray or a duct joint that let go, a mini-split is overkill, and that inspection comes before any quote. Summer guests a few weekends a year can have a window unit. And an aging central AC may point to AC Installation & Replacement. You pick from priced options.',
+        body: 'The typical house here has a main floor the ducts serve well, and then the finished attic, the rec room downstairs or a back bedroom hanging off the end of a long branch. Those rooms are the ductless jobs in Dillonvale, along with any room that wants its own control. Before we quote, though, we inspect the ducts, because a register someone shut, a filter gone gray or a duct joint that let go can leave a room just as uncomfortable, and a mini-split is overkill for that. A room that only hosts summer guests a few weekends a year can have a window unit, and an aging central AC may point to AC Installation & Replacement instead. Either way, you pick from priced options.',
       },
       {
         title: 'Choosing the Right Mini-Split in Dillonvale',

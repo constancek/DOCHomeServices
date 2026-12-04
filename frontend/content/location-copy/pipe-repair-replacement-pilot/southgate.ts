@@ -29,7 +29,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Southgate',
-        body: 'Each of the two housing types here has its own weak spot. In the pre-war houses, galvanized water lines build rust inside until the threads seep, and old iron drains thin out and catch hair and grease. In the apartment complexes, it is more often a toilet feed line, a corroded angle stop or a joint behind a tub, and since units stack, the evidence turns up one floor down. Lines running through an exterior wall can freeze in a deep cold spell. Chemical drain openers poured into aging iron speed its decay. Finding which of these you have decides the repair.',
+        body: 'Each of the two housing types here has its own weak spot. In the pre-war houses, galvanized water lines build rust inside until the threads seep, and old iron drains thin out and catch hair and grease. In the apartment complexes, it is more often a toilet feed line, a corroded angle stop or a joint behind a tub, and since units stack, the evidence turns up one floor down. Two other things add to the damage in either kind of building: lines running through an exterior wall can freeze in a deep cold spell, and chemical drain openers poured into aging iron hasten its decay. Finding which of these you have decides the repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Southgate',
@@ -50,7 +50,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'In an apartment in Southgate, how is a leaky pipe repaired?',
-        a: 'We usually start in the unit below the stain and work upward until detection gear isolates the line. That line is shut off, one opening is made, and the bad fitting or section is replaced. The water goes back on for a leak check, and the owner has approved the price first.',
+        a: 'We usually start in the unit below the stain and work upward until detection gear isolates the line, since the water often shows up below where it escapes. Once it is found, that line is shut off, one opening is made, and the bad fitting or section is replaced. The water then goes back on for a leak check, and the owner has approved the price before any of it starts.',
       },
       {
         q: 'Is pouring drain cleaner into old pipes a bad idea in Southgate?',

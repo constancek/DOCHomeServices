@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Most boiler work in Lower Price Hill is in doubles and small apartment buildings heated by radiators. The housing is old: Census figures put 64.9% of homes at 1939 or earlier, and the historic district holds houses from as far back as the 1850s. With 82.7% of homes rented, the boiler is usually the landlord’s to fix, and the tenant’s job is to report it. We diagnose the fault and quote the repair before we start.',
   emergencyParagraph:
-    'Lower Price Hill sees the same January lows as the rest of Cincinnati, near 23F by NOAA normals. A building without heat on those nights puts babies, older neighbors and anyone sick at risk, and a long outage can threaten the radiator piping. Most boiler calls get a same-day visit, weekends included.',
+    'Lower Price Hill sees the same January lows as the rest of Cincinnati, near 23F by NOAA normals, and a building without heat on those nights puts babies, older neighbors and anyone sick at risk. The longer the outage runs, the more the cold threatens the radiator piping as well. We treat those calls as urgent, and most boiler calls get a same-day visit, weekends included.',
   commonIntro:
     'Lower Price Hill boiler calls come mostly from rented doubles and three- and four-unit buildings. The problems that come up:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'If you rent, tell the owner about a cold apartment and leave a shared boiler alone. Owners can rule out the small stuff. Let the air out of radiators with a cold top band, then add water if the hot water boiler’s dial dropped. Set the thermostat above room temperature and make sure the power switch is on. Heat coming back means you don’t need us. Book a visit when the dial keeps falling, water shows at a valve or the boiler, the piping hammers, a code locks it out, or a zone stays cold. Gas smell: everyone out, hands off switches, and phone the gas company from the street.',
+        body: 'If you rent, tell the owner about a cold apartment and leave a shared boiler alone. Owners can rule out the small stuff themselves. Let the air out of radiators with a cold top band, then add water if the hot water boiler’s dial dropped. Set the thermostat above room temperature and make sure the power switch is on. Heat coming back means you don’t need us. Book a visit when the dial keeps falling, water shows at a valve or the boiler, the piping hammers, a code locks it out, or a zone stays cold. If you smell gas, get everyone out, keep hands off switches, and phone the gas company from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Lower Price Hill?',
@@ -38,7 +38,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lower Price Hill Landlords and Residents Call Us',
     whyParagraph:
-      'Most Lower Price Hill homes are rented, so we work for owners while keeping tenants informed. Licensed, insured technicians who pass background checks and drug tests, a flat price before work, and no overtime fees.',
+      'Most Lower Price Hill homes are rented, so we work for owners while keeping tenants informed. Our technicians are licensed and insured and pass background checks and drug tests, owners get a flat price before work, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Lower Price Hill?',
@@ -50,7 +50,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Why are some radiators cold in my Lower Price Hill apartment?',
-        a: 'Often air has collected at the top of the radiator, or the boiler pressure is low and the radiators farthest away lose out. Tell your landlord which rooms are cold. When we visit, we bleed the system, check pressure, and test the radiator valves, zone valves and pump.',
+        a: 'Often air has collected at the top of the radiator, or the boiler pressure is low and the radiators farthest from it lose out. Since the boiler belongs to the building, tell your landlord which rooms are cold so the visit gets booked. When we come out, we bleed the system, check pressure, and test the radiator valves, zone valves and pump to find which one is holding the heat back.',
       },
     ],
   },

@@ -35,16 +35,16 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Golf Manor',
-        body: 'Tank heaters get the rinse and anode check. A tankless unit gets descaling, a cleaning solution circulated through its heat exchanger by a small pump, and its inlet screen cleared. Gas service is common in Golf Manor, so burners and vents get looked at on most units; electric ones have their elements and thermostats tested. If a tankless swap interests you at replacement time, ask; we won’t raise it twice.',
+        body: 'Tank heaters get the rinse and anode check, while a tankless unit gets descaling, a cleaning solution circulated through its heat exchanger by a small pump, and its inlet screen cleared. Gas service is common in Golf Manor, so burners and vents get looked at on most units, and electric ones have their elements and thermostats tested. If a tankless swap interests you at replacement time, ask; we won’t raise it twice.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Golf Manor Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Our schedule in Golf Manor is mostly shared basements and closet heaters in 1950s multi-unit buildings. Licensed, insured techs, each one background-checked and drug-tested, and a flat price the owner approves first.',
+      'Our schedule in Golf Manor is mostly shared basements and closet heaters in 1950s multi-unit buildings. The techs we send into them are licensed and insured, each one background-checked and drug-tested, and the owner approves a flat price before the work starts.',
     sharedFaqs: [
       {
         q: 'What decides the price of water heater maintenance in Golf Manor?',
-        a: 'Three things: tank or tankless, gas or electric, and access. A heater in an open basement goes faster than one squeezed into a closet behind a washer. With several units, each tank gets its own line on the quote. The owner agrees to the flat rate before we begin.',
+        a: 'Three things set it: tank or tankless, gas or electric, and access. A heater in an open basement goes faster than one squeezed into a closet behind a washer, so it takes less time to service. With several units, each tank gets its own line on the quote, and the owner agrees to the flat rate before we begin.',
       },
       {
         q: 'How often should the tanks in a rental be serviced?',
@@ -52,7 +52,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'Can I drain my own tanks between visits?',
-        a: 'A handy owner can let a pail run from each spigot. Hand us the rest: an old plastic spigot that may weep once it’s turned, any gas burner work, and testing the relief valve, which has to be replaced on the spot if it sticks.',
+        a: 'Yes, a handy owner can let a pail run from each spigot between visits. Hand us the rest, since each part carries its own risk: an old plastic spigot may weep once it’s turned, gas burner work belongs with a technician, and the relief valve has to be tested and replaced on the spot if it sticks.',
       },
     ],
   },

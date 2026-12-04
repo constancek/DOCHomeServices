@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Clifton water heaters live under buildings older than the 1940s. Census figures put 62.2% of the housing at 1939 or earlier, and hardly any is newer than 2000, so a tank often sits under flue pipe and valves left from earlier installs. Gas service is common. About a third of homes are detached houses; a larger share of units are in buildings of ten or more, where every apartment may run its own small tank. You hear the diagnosis and the flat price before we start.',
+    'Clifton water heaters live under buildings older than the 1940s. Census figures put 62.2% of the housing at 1939 or earlier, and hardly any is newer than 2000, so a tank often sits under flue pipe and valves left from earlier installs, and gas service is common across the neighborhood. About a third of homes are detached houses, while a larger share of units are in buildings of ten or more, where every apartment may run its own small tank. Whichever you have, you hear the diagnosis and the flat price before we start.',
   emergencyParagraph:
-    'Leaks first: shut the valve on the cold line above the tank, then its gas or breaker. Any gas odor means out the door without flipping a light; ring the gas company from the yard. If the carbon monoxide detector sounds, nobody stays inside. A baby or frail grandparent raises the stakes. Clifton visits are usually same day, weekends too.',
+    'Leaks first: shut the valve on the cold line above the tank, then its gas or breaker. Any gas odor means out the door without flipping a light, and you ring the gas company from the yard. If the carbon monoxide detector sounds, nobody stays inside. With a baby or frail grandparent in the house the stakes are higher, and visits in Clifton are usually same day, weekends too.',
   commonIntro:
     'Clifton water heater calls come mostly from pre-1940 houses and apartment buildings, many on gas. These are the usual ones:',
   localFaqs: [
     {
       q: 'Do I need a permit to replace a water heater in Clifton?',
-      a: 'Yes. Inside city limits, which covers Clifton, the Department of Buildings & Inspections wants a plumbing permit on every new or replacement installation. Filing it is part of our job, not yours. Fixing what you already have, a thermocouple for instance, normally wraps up on the first visit.',
+      a: 'Yes. Inside city limits, which covers Clifton, the Department of Buildings & Inspections wants a plumbing permit on every new or replacement installation, and filing it is part of our job, not yours. A repair to the heater you already have, a thermocouple for instance, normally wraps up on the first visit.',
     },
     {
       q: 'I rent in Clifton and the hot water is out. What should I do?',
-      a: 'Write to your landlord today and keep a copy. Ohio’s ORC 5321.04 obliges landlords to furnish reasonable amounts of hot water and to keep the appliances they supplied in safe working order. Some larger Clifton buildings share one big heater, and that heater is management’s problem. We fix water heaters, not leases.',
+      a: 'Write to your landlord today and keep a copy. Ohio’s ORC 5321.04 obliges landlords to furnish reasonable amounts of hot water and to keep the appliances they supplied in safe working order. Some larger buildings in Clifton share one big heater, and that heater is management’s problem. We fix water heaters, not leases.',
     },
   ],
   overrides: {
@@ -38,11 +38,11 @@ export const clifton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Clifton Landlords and Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Big old Clifton houses and dense apartment blocks sit side by side, and their heaters are both our work. Every technician is licensed and drug-tested, and the flat price comes before any wrench.',
+      'Big old Clifton houses and dense apartment blocks sit side by side, and we work on the heaters in both. Every technician is licensed and drug-tested, and whichever building you’re in, the flat price comes before any wrench.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Clifton?',
-        a: 'We can’t say until we see it. A gas heater needing a new thermocouple is a different job from an electric one with two failed elements. After the diagnosis you get a flat rate to approve, and nothing happens until you agree. No overtime fees on weekends.',
+        a: 'We can’t give a number until we see it, because a gas heater needing a new thermocouple is a very different job from an electric one with two failed elements. After the diagnosis you get a flat rate to approve, nothing happens until you agree, and there are no overtime fees on weekends.',
       },
       {
         q: 'Is it worth repairing an old water heater in Clifton?',

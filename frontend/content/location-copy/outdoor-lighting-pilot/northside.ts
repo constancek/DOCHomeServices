@@ -12,7 +12,7 @@ export const northside: LocationServiceCopy = {
     },
     {
       q: 'My landlord owns the house I rent in Northside, so who orders new outdoor lights?',
-      a: 'The owner places that order, because added fixtures alter the building. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good, safe working order, so a dead porch lamp belongs in a dated note to them. Lease disputes are not our trade; wiring is. A tenant can still change a bulb.',
+      a: 'The owner places that order, because added fixtures alter the building. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good, safe working order, so a dead porch lamp belongs in a dated note to them. Lease disputes are not our trade, wiring is, so the work starts once the owner books it. A tenant can still change a bulb in the meantime.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Northside',
-        body: 'In Northside, jobs come in two flavours. House-mounted fixtures run on household current, so that covers the porch ceiling box, a lantern beside the kitchen door and a motion head above the rear stoop. Yard pieces such as path stakes, riser lights and a tree uplight hang off a 12-volt transformer, which keeps the shock risk low. Anything that sees weather has to be listed for wet locations, because an indoor lamp screwed under an open porch roof corrodes within a season or two. Every fixture we hang is LED. Before anything else, swap the bulb, flip the breaker, push the GFCI reset and check the timer.',
+        body: 'In Northside, jobs come in two kinds, and the split depends on where the light hangs. House-mounted fixtures run on household current, which covers the porch ceiling box, a lantern beside the kitchen door and a motion head above the rear stoop. Yard pieces such as path stakes, riser lights and a tree uplight hang off a 12-volt transformer, which keeps the shock risk low. Either way, anything that sees weather has to be listed for wet locations, because an indoor lamp screwed under an open porch roof corrodes within a season or two. Every fixture we hang is LED. If an outdoor light goes dark, swap the bulb, flip the breaker, push the GFCI reset and check the timer before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Northside',
@@ -44,7 +44,7 @@ export const northside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does outdoor lighting cost in Northside?',
-        a: 'Four things move the figure in Northside. They are how many lamps you choose, whether each hangs on the house at household current or sits in the yard on low voltage, how far the cable travels from the panel, and whether a trench or fresh circuit is involved. One flat number comes first, and qualifying homeowners may finance it.',
+        a: 'Four things move the figure in Northside: how many lamps you choose, whether each hangs on the house at household current or sits in the yard on low voltage, how far the cable travels from the panel, and whether a trench or fresh circuit is involved. You get one flat number before anything starts, and qualifying homeowners may finance it.',
       },
       {
         q: 'Will an outdoor lighting job at my house in Northside take more than a day?',

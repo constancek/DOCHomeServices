@@ -27,15 +27,15 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Fort Wright',
-        body: 'Light ought to follow your routine. In the kitchen, that means bright task light over the counters, from recessed lights or a fixture right above where you prep. In the living room, it means two layers, a wide ambient light and accent light drawn to a wall, a shelf or the fireplace. The basement and garage need coverage reaching every corner. Bedrooms and bathrooms take fixtures that fit their look. We start with the rooms where you spend your evenings and then move through the rest. If a light goes out, swap the bulb and test the switch and breaker before looking further.',
+        body: 'Light ought to follow your routine. In the kitchen, that means bright task light over the counters, from recessed lights or a fixture right above where you prep. In the living room, it means two layers, a wide ambient light and accent light drawn to a wall, a shelf or the fireplace. Rooms used for work and storage, like the basement and garage, need coverage reaching every corner, while bedrooms and bathrooms take fixtures that fit their look. We start with the rooms where you spend your evenings and then move through the rest of the house. A single light going out is a smaller matter: swap the bulb and test the switch and breaker before looking further.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Fort Wright',
-        body: 'Postwar houses sometimes have ceiling boxes without a ground conductor, which rules certain fixtures out, and switch boxes lacking a neutral, which stops a lot of smart switches from powering on. We can correct both, and it’s far easier when you know before buying fixtures. The routine runs like this. We learn how the room is used, draw out the wiring, put in the fixtures and switches, then test, and every connection follows current code. If a room is short a circuit or needs updated wiring, you get an explanation and the cost up front. We take care of any permit the work needs.',
+        body: 'Postwar houses sometimes have ceiling boxes without a ground conductor, which rules certain fixtures out, and switch boxes lacking a neutral, which stops a lot of smart switches from powering on. We can correct both, and it’s far easier when you know before buying fixtures. Finding those gaps is part of how we work. We learn how the room is used, draw out the wiring, put in the fixtures and switches, then test, and every connection follows current code. If a room is short a circuit or needs updated wiring, you get an explanation and the cost up front. We take care of any permit the work needs.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Fort Wright',
-        body: 'Lots of houses in Fort Wright still have their first fixtures, burning dated bulbs, and a finished basement may stay lit from dinner till late. LED fixtures cut electricity use and outlive those bulbs by years of evenings, so they fit any room that’s on for hours. Bulb changes get rarer and upkeep drops over time. We choose LED fixtures that look right in each room.',
+        body: 'Lots of houses in Fort Wright still have their first fixtures, burning dated bulbs, and a finished basement may stay lit from dinner till late. LED fixtures cut electricity use and outlive those bulbs by years of evenings, so they fit any room that’s on for hours, and with bulb changes rarer, upkeep drops over time. We choose LED fixtures that look right in each room, so the savings don’t cost you the look you want.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Indoor Lighting',

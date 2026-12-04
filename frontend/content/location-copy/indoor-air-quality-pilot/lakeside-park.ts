@@ -31,11 +31,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a ranch with an allergic child or an adult with asthma, a basement that smells like mildew by August, January air that splits lips, rooms that feel close, a shedding dog or dust that won’t stay off the shelves, the equipment earns its keep. With a filter that’s simply packed with dirt, it doesn’t; swap the filter and give it a week. A stuffy spare bedroom can get by with a portable unit. A leak behind mold gets repaired before we sell anything. Gas smells and carbon monoxide alarms are emergencies, listed above. Owners can swap filters and run exhaust fans between visits.',
+        body: 'In a ranch with an allergic child or an adult with asthma, a basement that smells like mildew by August, January air that splits lips, rooms that feel close, a shedding dog or dust that won’t stay off the shelves, the equipment earns its keep. A filter that’s simply packed with dirt is another story, and there it doesn’t; swap the filter and give it a week. A stuffy spare bedroom can get by with a portable unit. When mold traces back to a leak, the leak gets repaired before we sell anything. Gas smells and carbon monoxide alarms are emergencies, listed above. Between our visits, owners can help by swapping filters and running exhaust fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Lakeside Park',
-        body: 'Across the river from Cincinnati, Lakeside Park gets the same muggy summers and the same parched rooms once the furnace starts in fall. A dehumidifier tied into the ductwork keeps a ranch basement from turning mildewy in July. A humidifier mounted on the furnace eases the dry months. A whole-home purifier or media filter catches allergens and pet dander in each room the ducts feed.',
+        body: 'Across the river from Cincinnati, Lakeside Park gets the same muggy summers and the same parched rooms once the furnace starts in fall, so the fix follows the season. In July, a dehumidifier tied into the ductwork keeps a ranch basement from turning mildewy, and through the dry months a humidifier mounted on the furnace eases the air. Year round, a whole-home purifier or media filter catches allergens and pet dander in each room the ducts feed.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'What are the warning signs of poor indoor air?',
-        a: 'Allergies that are worse inside than out, stale or mildewy air, dust that comes back quickly, water on the inside of windows, and very dry air in winter. A house that shows two or more of those is worth testing.',
+        a: 'The usual signs are allergies that are worse inside than out, stale or mildewy air, dust that comes back quickly, water on the inside of windows, and very dry air in winter. A house that shows two or more of those is worth testing.',
       },
       {
         q: 'How often should I swap out my air filter?',

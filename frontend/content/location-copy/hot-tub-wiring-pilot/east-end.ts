@@ -12,7 +12,7 @@ export const eastEnd: LocationServiceCopy = {
     },
     {
       q: 'Does my landlord have to agree before I get a hot tub in the East End?',
-      a: 'It does, and get the yes in writing. A spa circuit hangs off the owner’s breaker box and remains long after your lease runs out, so the building owner is the person who calls us in and okays the price. Condo owners clear the tub with their association before ordering one.',
+      a: 'Yes, and get that agreement in writing. A spa circuit hangs off the owner’s breaker box and remains long after your lease runs out, so the building owner is the person who calls us in and okays the price. Condo owners face a similar step and clear the tub with their association before ordering one.',
     },
     {
       q: 'Which office inspects spa wiring in the East End?',
@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in the East End',
-        body: 'Everything starts at the panel, because it decides whether this is a one-circuit job or a bigger one. We read the service rating, total what the house already pulls, and work out what the spa adds using the manufacturer’s sheet. That tells us the breaker size and whether a slot is open for it. Older panels near Eastern Avenue are often maxed out, and then we quote an Electrical Panel Replacement next to the spa work so the two costs sit side by side. Riverside Drive panels usually have headroom. You choose once you’ve seen both paths.',
+        body: 'Everything starts at the panel, because it decides whether this is a one-circuit job or a bigger one. We read the service rating, total what the house already pulls, and work out what the spa adds using the manufacturer’s sheet. That tells us the breaker size and whether a slot is open for it. Older panels near Eastern Avenue are often maxed out, while panels along Riverside Drive usually have headroom. Where the box is full, we quote an Electrical Panel Replacement next to the spa work so the two costs sit side by side, and you choose once you’ve seen both paths.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in the East End',
@@ -52,7 +52,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Can my hot tub be wired in a single day in the East End?',
-        a: 'Usually, yes. Two things can push it longer. One is a panel with no spare capacity, the other a long conduit route, say from a basement panel to a deck at the back of a narrow lot. The quote tells you how many days to set aside.',
+        a: 'Usually, yes. Two things can push it longer: a panel with no spare capacity, or a long conduit route, say from a basement panel to a deck at the back of a narrow lot. The quote tells you how many days to set aside.',
       },
       {
         q: 'Do older houses in the East End need a new panel for a spa?',

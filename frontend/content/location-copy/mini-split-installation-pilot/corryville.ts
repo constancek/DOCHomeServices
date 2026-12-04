@@ -35,7 +35,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Corryville',
-        body: 'Most rental jobs here are single-zone per apartment, a head in each flat on its own outdoor unit, so tenants never share controls. Multi-zone, with several heads on one outdoor unit, suits a single-family house or one large unit. We size every room separately from the heat it gains in a Cincinnati summer, because a head that’s too big turns off before the air dries. Heads go up near the ceiling in a spot tenants can’t easily block. In a tight yard, wall brackets keep outdoor units off the ground. Each system gets its own circuit, and older panels may need work first.',
+        body: 'Most rental jobs here are single-zone per apartment, a head in each flat on its own outdoor unit, so tenants never share controls. Multi-zone, with several heads on one outdoor unit, suits a single-family house or one large unit instead. Either way, we size every room separately from the heat it gains in a Cincinnati summer, because a head that’s too big turns off before the air dries. Placement follows the same practical thinking: heads go up near the ceiling in a spot tenants can’t easily block, and in a tight yard, wall brackets keep outdoor units off the ground. Each system gets its own circuit, so older panels may need work before the install.',
       },
       {
         title: 'Financing a Mini-Split in Corryville',
@@ -44,7 +44,7 @@ export const corryville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Corryville Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We work in occupied rentals all the time, so we give tenants notice and clean up as we go. Licensed, insured, background-checked and drug-tested technicians, a family business since 1993, and a flat price first.',
+      'We work in occupied rentals all the time, so we give tenants notice and clean up as we go. The technicians are licensed, insured, background-checked and drug-tested, the business has been family-run since 1993, and you get a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Corryville?',

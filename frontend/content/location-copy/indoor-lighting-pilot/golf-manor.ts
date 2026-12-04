@@ -27,7 +27,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Golf Manor',
-        body: 'A plan here covers the whole house, because each postwar room got one light and nothing more. Kitchens gain the most, with recessed cans or a strip under the upper cabinets throwing brightness onto the counter instead of onto your back. Front rooms want two layers, a general glow from the ceiling and a sconce or switched lamp aimed at a chair or a picture. Baths need clean light at the mirror; bedrooms need something softer. When a single fixture dies, a fresh bulb, the wall switch and the breaker panel are worth a look first. Each room then gets a layout suited to its style.',
+        body: 'A plan here covers the whole house, because each postwar room got one light and nothing more. Kitchens gain the most, with recessed cans or a strip under the upper cabinets throwing brightness onto the counter instead of onto your back. Front rooms want two layers, a general glow from the ceiling and a sconce or switched lamp aimed at a chair or a picture. Baths need clean light at the mirror, while bedrooms need something softer, and each room gets a layout suited to its style. If a single fixture has simply died, a fresh bulb, the wall switch and the breaker panel are worth a look before any of that.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Golf Manor',
@@ -35,7 +35,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Golf Manor',
-        body: 'Lots of hall and kitchen fixtures in these doubles still hold incandescent bulbs that turn most of their power into heat. An LED fixture pulls less electricity and goes far longer between changes, which pays off in a stairway left burning for upstairs tenants or a kitchen used from supper to dishes. Landlords end up climbing fewer ladders between leases. We size each fixture to the room it serves.',
+        body: 'Lots of hall and kitchen fixtures in these doubles still hold incandescent bulbs that turn most of their power into heat. An LED fixture pulls less electricity and goes far longer between changes, which pays off in a stairway left burning for upstairs tenants or a kitchen used from supper to dishes, and landlords end up climbing fewer ladders between leases. Each new fixture is sized to the room it serves, so a narrow stair and a working kitchen each get the light they need.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Indoor Lighting',

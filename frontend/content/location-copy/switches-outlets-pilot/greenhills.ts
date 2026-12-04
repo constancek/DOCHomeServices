@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills was planned as a federal Greenbelt town, and Census figures date more than half its homes to 1940 through 1959, with a median of 1955. The original row houses were built without basements, on tile-covered concrete floors, so new receptacles can’t simply be fed from below. Rooms laid out for a radio now carry computers and televisions on chains of strips. About a third of homes are rented. We test the receptacle, its circuit and the panel, say so when a reset did it, and settle the price first.',
+    'Greenhills was planned as a federal Greenbelt town, and Census figures date more than half its homes to 1940 through 1959, with a median of 1955. The original row houses were built without basements, on tile-covered concrete floors, so new receptacles can’t simply be fed from below. Rooms laid out for a radio now carry computers and televisions on chains of strips. About a third of homes are rented, so a landlord often makes the call. Whoever books, we test the receptacle, its circuit and the panel, say so when a reset did it, and settle the price first.',
   emergencyParagraph:
-    'Ring us straight away if a receptacle or switch turns hot, scorches or arcs, if a plate or appliance shocks you, if a plug melts in place, or if a breaker trips again on reset. Touch the panel only from a dry floor. With smoke or fire, everyone leaves and calls 911. Most calls get same-day service, weekends included.',
+    'Ring us straight away if a receptacle or switch turns hot, scorches or arcs, if a plate or appliance shocks you, if a plug melts in place, or if a breaker trips again on reset. If you need to shut a breaker off, touch the panel only from a dry floor, and if there’s smoke or fire, everyone leaves and calls 911. Most calls get same-day service, weekends included.',
   commonIntro:
     'Row houses without basements and postwar single homes set the pattern in Greenhills, and these four lead it:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'I rent a townhouse in Greenhills. Who arranges an outlet repair?',
-      a: 'The landlord or the property manager arranges it. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep supplied electrical fixtures in good and safe working order, so a dated written report puts the problem on record. Trying a GFCI reset or a tripped breaker is fine. Wiring is our trade; leases belong to you and the owner.',
+      a: 'The landlord or the property manager arranges it. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep supplied electrical fixtures in good and safe working order, so send a dated written report that puts the problem on record. In the meantime, trying a GFCI reset or checking for a tripped breaker is fine. Once the owner books us we handle the wiring, and anything about the lease is a matter for you and the owner.',
     },
   ],
   overrides: {
@@ -41,7 +41,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Greenhills',
-        body: 'Townhouse units built in the 1930s and 1940s were never meant for a modern load, so the panel and the cable get tested before we add a single receptacle. Should either fall short, Electrical Panel Replacement or Home Rewiring is priced on its own line beside the outlets, and the choice stays with you. Code covers every connection. Electrical permits come from the village, and we file one whenever the job requires it.',
+        body: 'Townhouse units built in the 1930s and 1940s were never meant for a modern load, so the panel and the cable get tested before we add a single receptacle. Should either fall short, Electrical Panel Replacement or Home Rewiring is priced on its own line beside the outlets, and the choice stays with you. Whatever you choose, every connection is made to code, and since electrical permits come from the village, we file one whenever the job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Greenhills Choose Us for Switches and Outlets',
@@ -58,7 +58,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Can I safely replace a switch myself in Greenhills?',
-        a: 'We’d rather you didn’t. A switch has to be on the correct circuit, the box has to be grounded, and the connections have to meet code. In an older row house the wiring may be brittle where it enters the box. A licensed electrician checks that before closing the wall back up.',
+        a: 'We’d rather you didn’t. A switch has to be on the correct circuit, the box has to be grounded, and the connections have to meet code. Older row houses add a risk of their own, since the wiring may be brittle where it enters the box. A licensed electrician checks all of that before closing the wall back up.',
       },
     ],
   },

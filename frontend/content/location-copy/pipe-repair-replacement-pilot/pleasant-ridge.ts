@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Ridge, centred on Montgomery Road and Ridge Avenue, is a neighbourhood of older houses and plenty of two-families. Census figures date over half its homes to 1939 or earlier and roughly a fifth more to the 1940s and 1950s, when iron waste stacks and threaded steel water lines were standard. Somewhat under half of households rent. A drain that clogs again and again in one of these houses often points to an iron line wearing out. The cause and a written price come before anything is opened.',
+    'Pleasant Ridge, centered on Montgomery Road and Ridge Avenue, is a neighborhood of older houses and plenty of two-families. Census figures date over half its homes to 1939 or earlier and roughly a fifth more to the 1940s and 1950s, when iron waste stacks and threaded steel water lines were standard. A drain that clogs again and again in one of these houses often points to an iron line wearing out. Somewhat under half of households rent, so many of these calls come through owners, and the cause and a written price come before anything is opened.',
   emergencyParagraph:
-    'When pipe bursts in Pleasant Ridge, water pours into plaster and flooring until the house shutoff is closed, and the lower flat of a two-family takes it next. Wet plaster breeds mold, hard on asthmatic kids and grandparents. Frost reaches exterior-wall pipe when January dips to about 23 degrees. Most bursts see a plumber there that day, weekends as well.',
+    'When pipe bursts in Pleasant Ridge, water pours into plaster and flooring until the house shutoff is closed, and the lower flat of a two-family takes it next. Wet plaster then breeds mold, which is hard on asthmatic kids and grandparents. The risk peaks in winter, when frost reaches exterior-wall pipe as January dips to about 23 degrees. Most bursts see a plumber there that day, weekends as well.',
   commonIntro:
     'In older houses and two-families across Pleasant Ridge, these four signs come up most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Pleasant Ridge',
-        body: 'One cracked fitting, a valve that weeps or a rusty stub of pipe gets fixed on its own, and good pipe stays put. A cracked iron stack or steel rusted through is replaced as a full length, since patches on failing pipe never last long. Beneath a basement floor, a trenchless approach can cut the digging if the drain’s route permits. Replumbing the whole house makes sense only when failures turn up everywhere. In a two-family we schedule around both households. A written figure is agreed before we cut, and each repair is put under pressure before our van pulls away.',
+        body: 'One cracked fitting, a valve that weeps or a rusty stub of pipe gets fixed on its own, and good pipe stays put. Failing pipe is another matter, so a cracked iron stack or steel rusted through is replaced as a full length, since patches on it never last long. Beneath a basement floor, a trenchless approach can cut the digging if the drain’s route permits. Replumbing the whole house makes sense only when failures turn up everywhere. In a two-family we schedule around both households. Whatever the scope, a written figure is agreed before we cut, and each repair is put under pressure before our van pulls away.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Pleasant Ridge',

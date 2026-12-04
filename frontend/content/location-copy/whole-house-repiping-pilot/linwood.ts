@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Linwood',
-        body: 'In Linwood, clear water is usually what owners notice first. Steel pipe inside a house this old has rusted inward for a very long time, and that rust stains the water while narrowing the bore until flow fades. New PEX or copper sized for the house fixes both problems. It also ends the run of pinholes that old steel produces, and it lifts resale value, which counts for owners who rent or plan to sell. Inside a double, both units get steady flow at the same moment.',
+        body: 'In Linwood, the change owners usually notice first is clear water. Steel pipe inside a house this old has rusted inward for a very long time, and that rust stains the water while narrowing the bore until flow fades. New PEX or copper sized for the house fixes both problems, and it also ends the run of pinholes that old steel produces. It lifts resale value too, which counts for owners who rent or plan to sell, and inside a double, both units get steady flow at the same moment.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Linwood',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Highland Heights is close to half houses and half apartment buildings, so the first question on an AC call is often who owns the system. Census figures show 65.2% of homes heat with electricity, which makes the heat pump the usual equipment here, and a summer failure also means no heat in winter until it’s fixed. Kentucky lists Campbell County as the HVAC permit office for the city. We find the fault and give you the price before work starts.',
+    'Highland Heights is close to half houses and half apartment buildings, so the first question on an AC call is often who owns the system. Census figures show 65.2% of homes heat with electricity, which makes the heat pump the usual equipment here, and a summer failure also means no heat in winter until it’s fixed. If the heat pump needs replacing rather than repair, Kentucky lists Campbell County as the HVAC permit office for the city. Either way, we find the fault and give you the price before work starts.',
   emergencyParagraph:
-    'A renter in an upstairs Highland Heights apartment can’t throw open the place like a homeowner can once the cooling quits. The weather station at CVG averages roughly 21 days annually that reach 90, by National Weather Service records. Most calls here get a technician that day, weekends included.',
+    'A renter in an upstairs apartment in Highland Heights can’t throw the place open the way a homeowner can once the cooling quits. That matters most on the hottest days, and the weather station at CVG averages roughly 21 days annually that reach 90, by National Weather Service records. When the AC fails on one of them, most calls here get a technician that day, weekends included.',
   commonIntro:
     'Highland Heights housing is mostly from 1960 through 1999, and most of it heats electrically. The usual repairs:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Highland Heights?',
-        body: 'The house’s age matters less than the equipment’s. A Highland Heights home from 1985 might carry a 1990s condenser or one set last summer, so read its data plate. If the equipment is fairly new and one part failed, repair it. If an older heat pump’s compressor is weakening, replacement usually wins, and since electric heat dominates here, the new unit handles winter as well. State rules require a permit for that swap, and we take it to the county. Keep an eye on Duke Energy Kentucky usage too: kilowatt hours rising against the same month a year ago often point to a heat pump short on refrigerant.',
+        body: 'The house’s age matters less than the equipment’s. A Highland Heights home from 1985 might carry a 1990s condenser or one set last summer, so read its data plate. If the equipment is fairly new and one part failed, repair it. If an older heat pump’s compressor is weakening, replacement usually wins, and since electric heat dominates here, the new unit handles winter as well. State rules require a permit for that swap, and we take it to the county. Your bill can also flag trouble before anything fails: kilowatt hours on Duke Energy Kentucky usage rising against the same month a year ago often point to a heat pump short on refrigerant.',
       },
     ],
     whyTitle: 'Why Highland Heights Owners and Landlords Call Us',
     whyParagraph:
-      'Highland Heights landlords and homeowners settle on a price before any work, and the tenant gets the same explanation the owner does. Family owned since 1993, we’ll say so when a repair costs more than it’s worth.',
+      'Highland Heights landlords and homeowners settle on a price before any work, and the tenant gets the same explanation the owner does. Family owned since 1993, we’ll also say so plainly when a repair costs more than it’s worth.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Highland Heights?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Most Mount Lookout AC calls start in the basement, where the indoor cooling coil sits on a gas furnace. Census figures put 50.9% of homes at 1939 or earlier, so central air was fitted into houses designed without it, and the upstairs bedrooms usually lag behind. Most houses here are owner-occupied, so you make the call and approve the work yourself. Before any work begins, you hear the diagnosis and see the price.',
+    'Most AC calls in Mount Lookout start in the basement, where the indoor cooling coil sits on a gas furnace. Census figures put 50.9% of homes at 1939 or earlier, so central air was fitted into houses designed without it, and the upstairs bedrooms usually lag behind. Most houses here are owner-occupied, which means you make the call and approve the work yourself, and before any work begins you hear the diagnosis and see the price.',
   emergencyParagraph:
-    'In an average Cincinnati year, NWS Wilmington logs 21 days at or above 90 degrees, and older Mount Lookout houses hold that heat on their top floors. Infants and older people are the first to struggle. We fix central systems and heat pumps, and most emergency calls get a technician the same day, weekends no exception.',
+    'In an average Cincinnati year, NWS Wilmington logs 21 days at or above 90 degrees, and older houses in Mount Lookout hold that heat on their top floors, where infants and older people are the first to struggle. We fix central systems and heat pumps, and most emergency calls get a technician the same day, weekends no exception.',
   commonIntro:
     'Mount Lookout’s pre-1940 houses mostly run central air through a basement furnace, so most AC calls start downstairs. What we see most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A warm house isn’t always a repair. Fit a fresh filter, set the thermostat to cool, and if the cold air comes back, you don’t need us. If your basement took water in the July 2026 storms, leave any furnace or air handler that sat in it off until someone has checked the wiring and blower. Otherwise, call for a visit if the copper line ices over or the outdoor fan stops spinning. The technician looks over the basement equipment and the condenser, tells you plainly what failed, and quotes a flat-rate price for your approval before starting. Afterward we check every register for cold air.',
+        body: 'A warm house isn’t always a repair. Fit a fresh filter and set the thermostat to cool, and if the cold air comes back, you don’t need us. Flooding is the exception to trying things yourself: if your basement took water in the July 2026 storms, leave any furnace or air handler that sat in it off until someone has checked the wiring and blower. Otherwise, call for a visit if the copper line ices over or the outdoor fan stops spinning. The technician looks over the basement equipment and the condenser, tells you plainly what failed, and quotes a flat-rate price for your approval before starting, and once the repair is done we check every register for cold air.',
       },
       {
         title: 'Repair or Replace Your AC in Mount Lookout?',
-        body: 'Let the equipment’s age decide, not the house’s. Repair a system put in within the last 12 years when a single part, like a fan motor or capacitor, has failed. Replace it when an older unit’s compressor dies, or when the indoor coil sitting over the furnace has also started leaking. For a 1938 house, match the new system to the existing ductwork rather than copying the old unit’s label. Inside city limits, a replacement requires a mechanical permit. Before that point, a slow leak or a dirty outdoor coil shows up first as a bigger Duke Energy Ohio bill.',
+        body: 'Let the equipment’s age decide, not the house’s. Repair a system put in within the last 12 years when a single part, like a fan motor or capacitor, has failed. Replace it when an older unit’s compressor dies, or when the indoor coil sitting over the furnace has also started leaking. For a 1938 house, match the new system to the existing ductwork rather than copying the old unit’s label, and keep in mind that inside city limits a replacement requires a mechanical permit. Trouble often announces itself well before either point: a slow leak or a dirty outdoor coil shows up first as a bigger Duke Energy Ohio bill.',
       },
     ],
     whyTitle: 'Why Mount Lookout Homeowners Call Us',
     whyParagraph:
-      'Most Mount Lookout calls involve a cooling coil perched on a basement furnace, in a house older than central air itself. Our licensed, background-checked technicians price every job for your approval first, with no overtime fees.',
+      'Most of our calls in Mount Lookout involve a cooling coil perched on a basement furnace, in a house older than central air itself. Our licensed, background-checked technicians price every job for your approval first, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Mount Lookout?',
@@ -46,7 +46,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'When should a Mount Lookout home replace its AC instead of repairing it?',
-        a: 'Once the equipment is older than roughly 12 years and its compressor fails, or once the indoor coil is leaking too. If the system is younger and only one part went bad, repair it. In a pre-1940 Mount Lookout house, we check what the old ductwork can carry before sizing the new unit.',
+        a: 'Once the equipment is older than roughly 12 years and its compressor fails, or once the indoor coil is leaking too. If the system is younger and only one part went bad, repair it. Replacing in an older home brings one more step: in a pre-1940 house in Mount Lookout, we check what the old ductwork can carry before sizing the new unit.',
       },
       {
         q: 'What makes a Mount Lookout AC blow warm air?',

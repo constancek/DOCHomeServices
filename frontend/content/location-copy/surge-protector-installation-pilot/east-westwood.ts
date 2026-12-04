@@ -35,7 +35,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in East Westwood',
-        body: 'Step one is confirming the panel has an unused slot and a spot where the device mounts properly. Plenty of 1950s panels around Harrison Avenue are packed or tired, and when that’s the case we lay out the repair before any surge device goes in, leaving the decision with you. Everything follows code and the maker’s guidelines. Within city limits, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection, and we take out the permit.',
+        body: 'Step one is confirming the panel has an unused slot and a spot where the device mounts properly. That check matters around Harrison Avenue, where plenty of 1950s panels are packed or tired, and when that’s the case we lay out the repair before any surge device goes in, leaving the decision with you. Everything follows code and the maker’s guidelines. Within city limits, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection, and we take out the permit.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in East Westwood Choose Us for Surge Protection',

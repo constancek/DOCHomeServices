@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Blue Ash',
-        body: 'A 12-volt transformer runs nearly every system we put in across Blue Ash, because it is cheaper to operate and safer near kids digging in the mulch. Line-voltage fixtures or a fresh outdoor circuit usually need an electrical permit from the City of Blue Ash Community Development department, and we pull it where one is needed. Cost tracks the fixture count and cable distance. Splices are sealed, cable is rated for burial, and the transformer keeps headroom for later zones.',
+        body: 'A 12-volt transformer runs nearly every system we put in across Blue Ash, because it is cheaper to operate and safer near kids digging in the mulch. Line-voltage fixtures or a fresh outdoor circuit usually need an electrical permit from the City of Blue Ash Community Development department, and we pull it where one is needed. Whatever the setup, splices are sealed, cable is rated for burial, and the transformer keeps headroom for later zones, while the cost tracks the fixture count and cable distance.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Landscape Lighting',

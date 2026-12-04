@@ -14,7 +14,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'Who arranges mast repair on a townhouse or rental in Springdale?',
-      a: 'For a rental, the landlord books it. ORC 5321.04 requires Ohio landlords to keep the electrical systems they supply in good and safe working order, so tenants should report damage straight to the owner. We fix masts, not leases. Townhouse owners may need their association to approve outside work first.',
+      a: 'For a rental, the landlord books it. ORC 5321.04 requires Ohio landlords to keep the electrical systems they supply in good and safe working order, so tenants should report damage straight to the owner, and we fix masts, not leases. Townhouses work differently, since owners there may need their association to approve outside work first.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Springdale',
-        body: 'Utility property stretches from the pole to the clamp where its line grabs your house, meter included. Past that clamp, the mast, weatherhead, riser, cable and meter base are the owner’s. On the day, the utility cuts service, our electricians usually wrap up within a single day, and the city’s inspector has to pass the work before the utility switches you back on. Filing the permit when you book keeps it all moving.',
+        body: 'Utility property stretches from the pole to the clamp where its line grabs your house, meter included, and past that clamp the mast, weatherhead, riser, cable and meter base are the owner’s. On the day, the utility cuts service and our electricians usually wrap up within a single day, but the city’s inspector has to pass the work before the utility switches you back on. Filing the permit when you book keeps that inspection from holding everything up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Mast Repair',

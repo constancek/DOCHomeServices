@@ -8,7 +8,7 @@ export const avondale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I, as a renter in Avondale, have a broken bathroom light replaced?',
-      a: 'Your landlord has to approve that and book us, or, in a managed building, the office does. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook to keep the electrical fixtures they supply safe and working. Lease questions belong elsewhere, and lights are what we handle. Swapping a dead bulb is still yours.',
+      a: 'Your landlord has to approve that and book us, or in a managed building the office does, because Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook to keep the electrical fixtures they supply safe and working. Lease questions belong elsewhere, and lights are what we handle. Swapping a dead bulb is still yours to do.',
     },
     {
       q: 'Can you relight several units of my building in Avondale at once?',
@@ -27,15 +27,15 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Avondale',
-        body: 'Vanity fixtures that light only half the face are among the swaps we make most often in Avondale. Start with the easy checks, a new bulb, the switch, the breaker, and a dimmer that says it handles LED. When we take the old bar off the wall, we look over the box behind it, the condition of each conductor and whether a ground is present. Anything falling short of code gets brought up to it, then the replacement is fastened, connected and switched on to test. Owners can have several bathrooms in one building done on the same visit.',
+        body: 'Vanity fixtures that light only half the face are among the swaps we make most often in Avondale. If the old fixture is simply dim or dead, start with the easy checks: a new bulb, the switch, the breaker, and a dimmer that says it handles LED. When we take the old bar off the wall, we look over the box behind it, the condition of each conductor and whether a ground is present. Anything falling short of code gets brought up to it, then the replacement is fastened, connected and switched on to test. Owners can have several bathrooms in one building done on the same visit.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Avondale',
-        body: 'Across Avondale, older plaster ceilings tend to cradle a box meant for a lightweight shade. Hang a chandelier or a weighty fixture and that box must give way to one rated to carry it, and add a fan and it must be fan-rated. Grounds are often absent in those ceilings, and we supply one before certain fixtures go up. A first light in a room needs new cable and frequently a new switch. Within city limits, Inspection Bureau, Inc. reviews and inspects electrical permits, and we file whatever that work requires.',
+        body: 'Across Avondale, older plaster ceilings tend to cradle a box meant for a lightweight shade. Hang a chandelier or a weighty fixture and that box must give way to one rated to carry it, and add a fan and it must be fan-rated. Grounds are often absent in those ceilings, and we supply one before certain fixtures go up. Rooms that never had a light need more again, since a first fixture means new cable and frequently a new switch. Work on that scale usually needs a permit, and within city limits, Inspection Bureau, Inc. reviews and inspects electrical permits, so we file whatever that work requires.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Avondale',
-        body: 'LED fixtures give even light on less electricity and little heat, and their bulbs outlast the old kind by a long way, something landlords feel in a shared stairwell. A kitchen in Avondale is best served by a ceiling light plus another over the counter. Hang the dining fixture above the table, layer the living room, and light each stair so no tread falls in shadow.',
+        body: 'LED fixtures give even light on less electricity and little heat, and their bulbs outlast the old kind by a long way, something landlords feel in a shared stairwell. Placement matters as much as the fixture. A kitchen in Avondale is best served by a ceiling light plus another over the counter, the dining fixture belongs above the table, the living room works best in layers, and each stair should be lit so no tread falls in shadow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Avondale Choose Us for Light Fixtures',

@@ -27,7 +27,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Spring Grove Village',
-        body: 'Houses here were usually wired with a single drop in each room, so the work begins with the rooms your household actually uses. In the kitchen, recessed cans or an over-sink fixture throw usable light on the counters. A front parlor or living room gets an overhead wash and then a second layer on the mantel or bookcase. Bedrooms and bathrooms get fixtures in keeping with older trim, and the basement gets light spread across the stairs, washer and storage shelves. If a light stops, start with a fresh bulb, flip the wall switch a couple of times and see if a breaker has tripped.',
+        body: 'Houses here were usually wired with a single drop in each room, so the work begins with the rooms your household actually uses. In the kitchen, recessed cans or an over-sink fixture throw usable light on the counters. A front parlor or living room gets an overhead wash and then a second layer on the mantel or bookcase. Bedrooms and bathrooms get fixtures in keeping with older trim, and the basement gets light spread across the stairs, washer and storage shelves. With that many new fixtures sharing circuits first run for one drop per room, a light that later goes out often has a simple cause, so start with a fresh bulb, flip the wall switch a couple of times and see if a breaker has tripped.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Spring Grove Village',

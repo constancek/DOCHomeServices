@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Landscape lighting around Goshen often means long runs of cable, because lots here are deep and driveways are long. The older center has a median home built in 1957, with big trees and older beds, while the wider township is much newer, with a median of 1983 by Census figures and a lot of recent houses on open ground with young trees. Nearly everything is a detached, owner-occupied house. We walk the property with you, plan where each fixture and cable goes and settle a flat price first.',
+    'Landscape lighting around Goshen often means long runs of cable, because lots here are deep and driveways are long. The older center has a median home built in 1957, with big trees and older beds, while the wider township is much newer, with a median of 1983 by Census figures and a lot of recent houses on open ground with young trees. Nearly everything, old or new, is a detached, owner-occupied house, so we walk the property with you, plan where each fixture and cable goes and settle a flat price first.',
   commonIntro:
     'Around Goshen, deep lots and long drives go dark in a few predictable ways.',
   localFaqs: [
@@ -52,7 +52,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'How do you keep landscape lighting working through winter in Goshen?',
-        a: 'It comes from keeping water out of the connections. Bare twist-ons buried in wet ground corrode within a season or two and the far fixtures quit first. We use joints packed with sealant, cable meant for burial and a transformer mounted above where drifts build. January lows in the region average about 23°F, per NOAA.',
+        a: 'It comes from keeping water out of the connections. Bare twist-ons buried in wet ground corrode within a season or two, and the far fixtures quit first. With January lows in the region averaging about 23°F, per NOAA, we use joints packed with sealant, cable meant for burial and a transformer mounted above where drifts build.',
       },
     ],
   },

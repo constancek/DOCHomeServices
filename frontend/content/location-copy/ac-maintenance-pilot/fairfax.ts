@@ -31,7 +31,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking makes sense for a system with no paper trail, a house that just changed hands, a new buzz from the side yard, water by the furnace, or a second floor that won’t keep up. Skip it if a technician went over the AC within the last year and it still runs right. If it has stopped cooling outright, that’s AC Repair, and if we’ve already said replacement is coming, the tune-up money is better saved toward it. Between visits, keep a fresh filter in, trim shrubs back from the condenser and leave vents uncovered. Yearly is plenty.',
+        body: 'Booking makes sense for a system with no paper trail, a house that just changed hands, a new buzz from the side yard, water by the furnace, or a second floor that won’t keep up. Skip it if a technician went over the AC within the last year and it still runs right. If it has stopped cooling outright, that’s AC Repair, and if we’ve already said replacement is coming, the tune-up money is better saved toward it. For a system that is running well, a yearly visit is plenty, and between visits you can keep a fresh filter in, trim shrubs back from the condenser and leave vents uncovered.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Fairfax',

@@ -8,7 +8,7 @@ export const montgomery: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We’re selling a 1970s house in Montgomery. Will the buyer’s inspector flag the wiring?',
-      a: 'It’s possible. Inspectors often note two-prong outlets, signs of aluminum branch wire, overloaded circuits or warm devices. Testing before you list tells you what’s there, and fixing a few items ahead of time is usually easier than negotiating over them. Current wiring also supports resale value.',
+      a: 'It’s possible. Inspectors often note two-prong outlets, signs of aluminum branch wire, overloaded circuits or warm devices. Testing before you list tells you what’s there, and fixing a few items ahead of time is usually easier than negotiating over them, since current wiring also supports resale value.',
     },
     {
       q: 'Is it dangerous to have aluminum wiring in our house in Montgomery?',
@@ -31,7 +31,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Montgomery',
-        body: 'Plenty of houses here need only some of the work once tested, like runs serving a kitchen remodel, one bedroom’s circuits, three-prong grounded outlets swapped for two-prong ones, or several weak aluminum circuits redone in copper. Where worn original wire fills the house, or aluminum shows up on most circuits, a whole-home figure sits next to the partial one, and it includes new breakers, an even split of loads and a bigger panel when the existing one lacks room. Choose either. Before booking, see if a tripped breaker stays on, and look for a tripped GFCI in a bath or the garage, since one can kill other outlets.',
+        body: 'Plenty of houses here need only some of the work once tested, like runs serving a kitchen remodel, one bedroom’s circuits, three-prong grounded outlets swapped for two-prong ones, or several weak aluminum circuits redone in copper. Where worn original wire fills the house, or aluminum shows up on most circuits, a whole-home figure sits next to the partial one, and it includes new breakers, an even split of loads and a bigger panel when the existing one lacks room. The choice between the two is yours. Before booking, see whether a tripped breaker stays on once reset, and look for a tripped GFCI in a bath or the garage, since one can kill other outlets down the line.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Montgomery',

@@ -31,11 +31,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Winton Hills',
-        body: 'Safe mounting starts with a box rated for the job. A chandelier or heavy glass light hangs from a box that can bear its weight, and any light with a fan has to be on a fan-rated box. Many ceilings in the neighborhood’s houses from the 1940s and 1950s were run without a ground, and some fixtures have to wait until one is added. A new light location calls for cable, possibly a switch and a permit. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in City of Cincinnati neighborhoods, and we file it.',
+        body: 'Safe mounting starts with a box rated for the job. A chandelier or heavy glass light hangs from a box that can bear its weight, and any light with a fan has to be on a fan-rated box. Grounding is the next question, because many ceilings in the neighborhood’s houses from the 1940s and 1950s were run without a ground, and some fixtures have to wait until one is added. Putting a light in a new location goes further, calling for cable, possibly a switch and a permit. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in City of Cincinnati neighborhoods, and we file that permit for you.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Winton Hills',
-        body: 'Today’s fixtures are nearly all made for LED bulbs, which draw less power, hold up for years and stay cool, so tenants rarely report a dead bulb. In a two-family or small house in Winton Hills, the best value tends to come from a stronger kitchen light, one over the dining table and a bright stair or front entry. We help owners choose fixtures sturdy enough for rental wear.',
+        body: 'Today’s fixtures are nearly all made for LED bulbs, which draw less power, hold up for years and stay cool, so tenants rarely report a dead bulb. With bulbs off the worry list, the money goes further on where the light lands. In a two-family or small house in Winton Hills, the best value tends to come from a stronger kitchen light, one over the dining table and a bright stair or front entry, and we help owners choose fixtures sturdy enough for rental wear.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Winton Hills Choose Us for Light Fixtures',

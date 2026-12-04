@@ -31,20 +31,20 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Covington',
-        body: 'Deep, narrow rooms under tall ceilings are hard to light well, because a single fixture leaves the far end murky and lamps only help where they stand. We study the room and its ceiling, then plan light along the counters, above the table and down the walkway. Spacing decides the outcome. Spread too far and shadows band the floor; bunch too close and the room flattens into glare. We recommend a fixture count, choose housings that suit old plaster, then wire, fit and test them. When a present light flickers, try a new bulb and a dimmer meant for LED.',
+        body: 'Deep, narrow rooms under tall ceilings are hard to light well, because a single fixture leaves the far end murky and lamps only help where they stand. We study the room and its ceiling, then plan light along the counters, above the table and down the walkway. Spacing decides the outcome, because cans spread too far leave shadows banding the floor, and cans bunched too close flatten the room into glare. We recommend a fixture count, choose housings that suit old plaster, then wire, fit and test them. For a light you already have that flickers, try a new bulb and a dimmer meant for LED first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Covington',
-        body: 'On a ground floor in a two-story house, there’s usually a floor directly above, so housing depth and joist direction steer the plan. Top-floor ceilings under an attic accept only cans rated for insulation contact. Where a building holds more than one unit, the ceiling between them may be fire-rated and can’t be opened without a strategy for keeping it so. Added lights usually want a dedicated circuit or at least a load check, and we shield older wiring while working. A rehab with bare joists is the easiest moment. We pull the permit where one is needed.',
+        body: 'On a ground floor in a two-story house, there’s usually a floor directly above, so housing depth and joist direction steer the plan. Top-floor ceilings under an attic accept only cans rated for insulation contact. Where a building holds more than one unit, the ceiling between them may be fire-rated and can’t be opened without a strategy for keeping it so. Added lights usually want a dedicated circuit or at least a load check, and we shield older wiring while working. The easiest moment for all of this is a rehab with bare joists, when the ceiling is still open. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Covington',
-        body: 'Along a narrow galley kitchen in Covington, LED cans light the counters from the doorway to the back window. Bathrooms get a trim rated for damp areas. Adjustable trims can graze exposed brick or a fireplace mantel. A long hall once served by one dim globe now lights evenly. LEDs draw less power than older bulbs and need replacing far less, which helps under tall ceilings.',
+        body: 'Along a narrow galley kitchen in Covington, LED cans light the counters from the doorway to the back window. Elsewhere in the house, bathrooms get a trim rated for damp areas, adjustable trims can graze exposed brick or a fireplace mantel, and a long hall once served by one dim globe now lights evenly. LEDs draw less power than older bulbs and need replacing far less, which helps under tall ceilings where every bulb change means hauling out a ladder.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Recessed Lighting',
     whyParagraph:
-      'Our licensed electricians check the plaster, probe the space above it and load-test the circuit before cutting. They space lights for even coverage in deep, narrow rooms, wire to code and agree one flat price.',
+      'Our licensed electricians check the plaster, probe the space above it and load-test the circuit before cutting a single hole. With that known, they space lights for even coverage in deep, narrow rooms, wire to code and agree one flat price with you.',
     sharedFaqs: [
       {
         q: 'What sets the cost of downlights in an older house in Covington?',

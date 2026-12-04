@@ -27,7 +27,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Union',
-        body: 'In Union, a tall, newer basement gives recessed lighting room to work. The housings sit up in the drywall, light falls evenly over the whole floor and nothing hangs down to break up the space. Fitting LED in those housings keeps the brightness steady, trims what the lights draw and keeps a sealed concrete room from warming up. We go room use first, then ceiling height and layout, fixture spacing, cable routes, the install, a lights-on test and a code check. If one light dies, a fresh bulb, the wall switch, the breaker and any tripped GFCI are worth a look.',
+        body: 'In Union, a tall, newer basement gives recessed lighting room to work. The housings sit up in the drywall, light falls evenly over the whole floor and nothing hangs down to break up the space. Fitting LED in those housings keeps the brightness steady, trims what the lights draw and keeps a sealed concrete room from warming up. Planning starts with how the room will be used, then moves to ceiling height and layout, fixture spacing and cable routes, and the job ends with the install, a lights-on test and a code check. Should one light die later, a fresh bulb, the wall switch, the breaker and any tripped GFCI are worth a look.',
       },
       {
         title: 'Basement Lighting Layouts in Union',

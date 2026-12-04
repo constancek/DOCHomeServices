@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook furnace work splits between gas and electric more than most suburbs do. Census figures show 59.4% of homes on gas and 35.7% on electricity, in mostly 1960s and 1970s houses, so a heat pump or electric furnace is as routine for us as a gas burner. Fifty-odd winters in, many of these homes have gone through two or three furnaces. Most are owner-occupied, with condos and apartment buildings scattered between. Testing comes first, then a fixed price for you to accept.',
+    'Furnace work in Northbrook splits between gas and electric more than in most suburbs. Census figures show 59.4% of homes on gas and 35.7% on electricity, so a heat pump or electric furnace is as routine for us as a gas burner. Most of those homes are 1960s and 1970s houses, and fifty-odd winters in, many have already gone through two or three furnaces. Most are owner-occupied, with condos and apartment buildings scattered between, and every one of them gets the same order of work: testing comes first, then a fixed price for you to accept.',
   emergencyParagraph:
-    'NOAA normals for CVG count roughly 100 freezing nights a year. A Northbrook furnace that dies after midnight on one of them means a cold house by breakfast, hard on infants, grandparents and anyone ill, and risky for pipes. Gas, electric or heat pump, most calls get a same-day visit, weekends included.',
+    'NOAA normals for CVG count roughly 100 freezing nights a year, and a furnace in Northbrook that dies after midnight on one of them means a cold house by breakfast. That is hard on infants, grandparents and anyone ill, and risky for pipes. Whether the system is gas, electric or a heat pump, most calls get a same-day visit, weekends included.',
   commonIntro:
     'Northbrook heating is split between gas and electric, mostly in houses from the 1960s and 1970s. These calls come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'With so many electric furnaces in Northbrook, the breaker panel is worth a look first; heating elements draw hard and can trip one. Next, the thermostat: heat mode, live batteries. In condo closets the furnace service switch often sits right beside the unit at eye level. A filter clogged grey can stall the system, and a loose blower door leaves its safety switch open. If any of that restores warm air, you’ve saved a service call. A breaker that keeps tripping, air that stays cool or a furnace quitting after minutes means phone us. Gas smell: no switches, leave, call the gas company outdoors. We diagnose, quote, repair, retest.',
+        body: 'With so many electric furnaces in Northbrook, the breaker panel is worth a look first, because heating elements draw hard and can trip one. Next comes the thermostat, which should be in heat mode with live batteries. In condo closets the furnace service switch often sits right beside the unit at eye level, so check that it is on. A filter clogged gray can stall the system, and a loose blower door leaves its safety switch open. If any of that restores warm air, you’ve saved a service call. A breaker that keeps tripping, air that stays cool or a furnace quitting after minutes means phone us. If you smell gas, touch no switches, leave the house and call the gas company from outdoors. On our visit we diagnose, quote, repair and retest.',
       },
       {
         title: 'Repair or Replace Your Furnace in Northbrook?',
@@ -42,7 +42,7 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Northbrook?',
-        a: 'Gas or electric, the bill depends on which part quit, and testing tells us. Clearing a sooty flame sensor on a gas unit is fast. A sequencer plus a heating element on an electric furnace takes more parts and time. One flat price comes to you for a yes before we start, with no surcharge after hours or on weekends.',
+        a: 'Gas or electric, the bill depends on which part quit, and testing tells us that. Clearing a sooty flame sensor on a gas unit is fast, so it stays at the low end. A sequencer plus a heating element on an electric furnace takes more parts and time, so it lands higher. Whatever we find, one flat price comes to you for a yes before we start, with no surcharge after hours or on weekends.',
       },
       {
         q: 'Should I repair or replace my Northbrook furnace?',

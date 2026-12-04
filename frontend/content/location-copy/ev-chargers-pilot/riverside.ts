@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Riverside',
-        body: 'With Level 2, charging stops being an errand. The battery fills much faster than on a wall outlet, so you get more driving per session and less time tethered to a plug. The car is ready when you head out in the morning, and nobody waits behind strangers at a public station. Power at home usually comes cheaper than those stations, and a charger can be scheduled for the overnight discounts many utilities offer. Installed by a licensed electrician, with the breaker, conductors and ground matched to it, the circuit won’t run hot. Owners can count it as a selling point later, too.',
+        body: 'With Level 2, charging stops being an errand. The battery fills much faster than on a wall outlet, so you get more driving per session and less time tethered to a plug, and the car is ready when you head out in the morning without anyone waiting behind strangers at a public station. Cost works in your favor too, since power at home usually comes cheaper than those stations and a charger can be scheduled for the overnight discounts many utilities offer. All of that depends on a circuit that won’t run hot, so a licensed electrician matches the breaker, conductors and ground to the charger. Done that way, owners can count it as a selling point later, too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Riverside',

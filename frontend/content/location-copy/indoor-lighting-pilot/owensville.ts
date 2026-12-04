@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a Stonelick Township village whose houses mostly went up after the war, when one ceiling light per room was thought plenty. Census figures put the median home at 1974 and count 195 single detached houses among 311 homes. That age usually means a long dim hall, a kitchen lit only from its middle and bedrooms on one fixture apiece. Since most homes in the village are rented, landlords book much of this work. We pull the cover, show you the wires and quote before starting.',
+    'Owensville is a Stonelick Township village whose houses mostly went up after the war, when one ceiling light per room was thought plenty. Census figures put the median home at 1974 and count 195 single detached houses among 311 homes. That age usually means a long dim hall, a kitchen lit only from its middle and bedrooms on one fixture apiece, all wired for far less light than people want now. Since most homes in the village are rented, landlords book much of this work, and whoever books it sees the same first step: we pull the cover, show you the wires and quote before starting.',
   commonIntro:
     'Village houses of this vintage tend to share the same lighting gripes, and these four come up most often.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Owensville',
-        body: 'Our plan starts where the household spends its hours, usually the kitchen and the front room. In the kitchen, task light goes above the counters and sink, so chopping and washing up happen in full light rather than in your own shadow. The front room gets a gentle general light, with an accent for reading or a cabinet worth showing off. Long halls get flush or recessed fixtures along their length. Bedrooms and bathrooms each get a fixture in keeping with the room, and a garage or basement gets even, corner-to-corner coverage. When a fixture goes dark, swap in a fresh bulb and check for a tripped breaker.',
+        body: 'Our plan starts where the household spends its hours, usually the kitchen and the front room. In the kitchen, task light goes above the counters and sink, so chopping and washing up happen in full light rather than in your own shadow. The front room gets a gentle general light, with an accent for reading or a cabinet worth showing off. Long halls get flush or recessed fixtures along their length. Bedrooms and bathrooms each get a fixture in keeping with the room, and a garage or basement gets even, corner-to-corner coverage. If a fixture in any of those rooms goes dark later, swap in a fresh bulb and check for a tripped breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Owensville',
@@ -35,7 +35,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Owensville',
-        body: 'Rooms that stay lit through the evening, like a kitchen, a family room or a basement, are where LED fixtures earn their place. They draw less electricity than old bulbs and keep going far longer, so owners climb the stepladder less and tenants report fewer dead lights. Plenty of older fixtures around the village still hold inefficient bulbs. Once we have checked the boxes, most new LED fixtures can mount right where the old ones hung.',
+        body: 'LED fixtures earn their place in rooms that stay lit through the evening, like a kitchen, a family room or a basement. They draw less electricity than old bulbs and keep going far longer, so owners climb the stepladder less and tenants report fewer dead lights. Plenty of older fixtures around the village still hold inefficient bulbs, and changing them over is usually simple, because once we have checked the boxes, most new LED fixtures can mount right where the old ones hung.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Indoor Lighting',

@@ -27,15 +27,15 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Montgomery',
-        body: 'LED garage lights top the request list here. Each one turns a modest draw into bright, even light, runs cool near paint, and keeps going years past the bulbs it replaces. Overhead we fit shop-style units or flat LED panels, a utility light rides above the bench, and a motion-activated lamp can greet you at the side door. Attached garages still chill down, and CVG logs roughly 100 nights a year at freezing or colder in NOAA’s 1991 to 2020 normals, so cold-rated fixtures are the rule. Work begins with how the garage gets used and how it is wired, then placement, mounting and a test of every fixture.',
+        body: 'LED garage lights top the request list here, since each one turns a modest draw into bright, even light, runs cool near paint, and keeps going years past the bulbs it replaces. Overhead we fit shop-style units or flat LED panels, a utility light rides above the bench, and a motion-activated lamp can greet you at the side door. Even attached garages chill down, and CVG logs roughly 100 nights a year at freezing or colder in NOAA’s 1991 to 2020 normals, so cold-rated fixtures are the rule. Work begins with how the garage gets used and how it is wired, then placement, mounting and a test of every fixture.',
       },
       {
         title: 'Garage Lighting Layouts in Montgomery',
-        body: 'Spacing several fixtures over the ceiling achieves what a single brighter one never will, putting light on the cars, the bench and the shelving from more than one side. Bikes, golf bags and garden tools line the walls of many garages here, so the plan pushes light right out to the drywall. Good coverage reveals the mudroom step and stray extension cords, so fewer people stumble and fewer tools hit the floor. Most of these jobs take a few hours, more if the layout calls for extra wiring.',
+        body: 'Spacing several fixtures over the ceiling achieves what a single brighter one never will, putting light on the cars, the bench and the shelving from more than one side. Bikes, golf bags and garden tools line the walls of many garages here, so the plan pushes light right out to the drywall. Good coverage reveals the mudroom step and stray extension cords, so fewer people stumble and fewer tools hit the floor. Getting there takes a few hours on most of these jobs, more if the layout calls for extra wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Montgomery',
-        body: 'Weather-rated lamps above the overhead door, the drive and the front walk make the arrival home easier after dark, and motion-activated heads wake as headlights sweep in. When a workshop or a second freezer has overwhelmed the garage circuit, a new one gets quoted first, and tool outlets ride along on that visit to spare a second permit. In Montgomery, the city contracts electrical plan review and inspections to an outside agency.',
+        body: 'Weather-rated lamps above the overhead door, the drive and the front walk make the arrival home easier after dark, and motion-activated heads wake as headlights sweep in. When a workshop or a second freezer has overwhelmed the garage circuit, a new one gets quoted first, and tool outlets ride along on that visit to spare a second permit. Those permits are handled a little differently in Montgomery, where the city contracts electrical plan review and inspections to an outside agency.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting installation cost in Montgomery?',
-        a: 'Fixture count, placement, the wiring and whether a new circuit must go in decide it. Plenty of garages from the 1970s here still have serviceable wiring, which keeps the job simpler. One flat rate arrives before any work, and qualifying homeowners may finance.',
+        a: 'Fixture count, placement, the wiring and whether a new circuit must go in decide it. Plenty of garages from the 1970s here still have serviceable wiring, which keeps the job simpler. Whatever yours needs, one flat rate arrives before any work, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does garage lighting take to install in Montgomery?',

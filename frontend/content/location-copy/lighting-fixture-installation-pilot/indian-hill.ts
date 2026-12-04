@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Large rooms set the tone for light fixture work in Indian Hill, from a great-room chandelier to a run of pendants over a long island. Census data puts the median home at 1974, nearly all detached, built anywhere from before the war to recent years. A pre-war house may hide a flimsy box in plaster that no heavy fixture should trust. Newer ones bring soaring entries. We assess the ceiling first and commit to a fixed quote before a single fixture is unbolted.',
+    'Large rooms set the tone for light fixture work in Indian Hill, from a great-room chandelier to a run of pendants over a long island. Census data puts the median home at 1974, nearly all detached, built anywhere from before the war to recent years, and that spread changes what we find above the ceiling. A pre-war house may hide a flimsy box in plaster that no heavy fixture should trust, while newer ones bring soaring entries that need a different kind of support and reach. We assess the ceiling first and commit to a fixed quote before a single fixture is unbolted.',
   commonIntro:
     'Owners of houses in Indian Hill usually reach out to us for one of these four.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Indian Hill',
-        body: 'A kitchen or bath remodel is the usual trigger, leaving an old fixture that no longer suits the finished room. If one has simply stopped, try a spare bulb, toggle the switch, look for a tripped breaker, and make sure the dimmer is sold for LED loads. When we take the old fixture down, we judge the box and how it’s secured, the age of the conductors, and whether a grounding path exists. Older work that misses code is put right. The new piece is then bolted firm, finished neatly against the ceiling and tried for brightness and switching.',
+        body: 'A kitchen or bath remodel is the usual trigger, leaving an old fixture that no longer suits the finished room. A fixture that has simply stopped is another matter, so try a spare bulb, toggle the switch, look for a tripped breaker and make sure the dimmer is sold for LED loads. When we take the old fixture down, we judge the box and how it’s secured, the age of the conductors, and whether a grounding path exists, and older work that misses code is put right before anything new goes up. The new piece is then bolted firm, finished neatly against the ceiling and tried for brightness and switching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Indian Hill',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was planned by John Nolen for Mary Emery, and ground was broken in 1923. Census figures put the median house at 1945, so laterals here are more often clay or cast iron that roots and age have worked on for generations. Most homes are owner-occupied houses, with some attached homes and apartment buildings that can drain several units into one pipe. We run a sewer camera before quoting, and you approve a written price before any digging.',
+    'Mariemont was planned by John Nolen for Mary Emery, and ground was broken in 1923. Census figures put the median house at 1945, so laterals here are more often clay or cast iron that roots and age have worked on for generations. Most homes are owner-occupied houses, though some attached homes and apartment buildings can drain several units into one pipe, where a single blockage reaches every household on it. Because so much depends on what the pipe looks like inside, we run a sewer camera before quoting, and you approve a written price before any digging.',
   emergencyParagraph:
     'When a lateral breaks, raw sewage can spread over the basement floor. Young children, and any family member whose immune defenses are low, should stay out of the basement, and it helps to stop using water until the pipe is cleared. Most sewer calls in Mariemont get a plumber within the same day, Saturday and Sunday alike.',
   commonIntro:
@@ -33,7 +33,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Mariemont',
-        body: 'Age and roots cause most sewer damage in Mariemont. Houses from the 1920s through the 1940s more often drain through clay, whose bell joints loosen over time and admit roots until the pipe cracks or chokes. Cast iron from those years rusts inside and narrows, catching paper and fat. Ground that has settled for most of a century can knock joints out of true or leave a dip that holds wastewater. Now and then a weakened length caves in and needs prompt work. Each cause takes a different fix, so the camera run comes before any recommendation.',
+        body: 'Age and roots cause most sewer damage in Mariemont. Houses from the 1920s through the 1940s more often drain through clay, whose bell joints loosen over time and admit roots until the pipe cracks or chokes. Where the builder used cast iron instead, the pipe rusts inside and narrows, catching paper and fat as it goes. The ground plays its part too, because soil that has settled for most of a century can knock joints out of true or leave a dip that holds wastewater, and now and then a weakened length caves in and needs prompt work. Each of those causes takes a different fix, so the camera run comes before any recommendation.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Mariemont',
@@ -50,11 +50,11 @@ export const mariemont: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do I know the main sewer line is the trouble in Mariemont?',
-        a: 'Look at how far the trouble reaches. A single slow lavatory is a local clog, but when the bathtub water reappears in the basement, or a first-floor toilet hiccups whenever the laundry drains, the fault is beyond every branch. In an apartment building, a neighbour with the same complaint confirms it.',
+        a: 'Look at how far the trouble reaches. A single slow lavatory is a local clog, but when the bathtub water reappears in the basement, or a first-floor toilet hiccups whenever the laundry drains, the fault is beyond every branch. In an apartment building, a neighbor with the same complaint confirms it.',
       },
       {
         q: 'What does fixing a sewer line cost in Mariemont?',
-        a: 'The cause and the extent of the damage set the price, and repairing one length costs less than replacing an old lateral. No estimates by phone. After the camera run you get a firm figure on paper to approve before we begin, and financing is available through a quick application.',
+        a: 'The cause and the extent of the damage set the price, and repairing one length costs less than replacing an old lateral. Neither shows until the camera goes in, so we don’t give estimates by phone. After the camera run you get a firm figure on paper to approve before we begin, and financing is available through a quick application.',
       },
       {
         q: 'Can roots break an older sewer pipe in Mariemont?',

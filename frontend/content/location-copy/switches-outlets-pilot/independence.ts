@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const independence: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Independence at 1999, so most calls are about adding rather than rescuing. What owners ask for is a weatherproof GFCI by the deck, extra receptacles before a basement gets drywall, or a charging spot on the island. The few pre-war houses near Madison Pike are a different story. We meter the receptacle and its run back to the breaker box, and if a reset sorts it, that’s what we tell you. The number is agreed up front.',
+    'Census figures put the median house in Independence at 1999, so most calls are about adding rather than rescuing. What owners ask for is a weatherproof GFCI by the deck, extra receptacles before a basement gets drywall, or a charging spot on the island. The few pre-war houses near Madison Pike are a different story and get a closer look. In either kind of house, we meter the receptacle and its run back to the breaker box, and if a reset sorts it, that’s what we tell you. The number is agreed up front.',
   emergencyParagraph:
-    'Same day on most calls, weekends included, we’ll come to Independence for a receptacle that’s hot, a plug that fused to the face, a switch that shocked someone, or a breaker that kicks off again the moment it’s reset. From a dry spot, cut that breaker. If smoke shows, get everyone out and phone 911 from the yard.',
+    'We’ll come out the same day on most calls in Independence, weekends included, for a receptacle that’s hot, a plug that fused to the face, a switch that shocked someone, or a breaker that kicks off again the moment it’s reset. Until we get there, cut that breaker from a dry spot, and if smoke shows, get everyone out and phone 911 from the yard.',
   commonIntro: 'Around Independence, owners ring us most often about these:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Independence',
-        body: 'A GFCI is built around a small sensing coil that both circuit conductors pass through. As long as the same current flows out and back, the coil stays quiet. When some current slips off another way, maybe through a person standing on a damp patio, the coil notices the imbalance and the device opens the circuit almost at once. Water itself isn’t detected. Code requires this protection in bathrooms, garages, kitchens, basements and outside, and in Independence, the gaps are usually additions, a new deck or a freshly finished basement. A USB receptacle on the island is a simple upgrade.',
+        body: 'A GFCI is built around a small sensing coil that both circuit conductors pass through. As long as the same current flows out and back, the coil stays quiet. When some current slips off another way, maybe through a person standing on a damp patio, the coil notices the imbalance and the device opens the circuit almost at once. Water itself isn’t detected. Code requires this protection in bathrooms, garages, kitchens, basements and outside, and in Independence, the gaps are usually additions, a new deck or a freshly finished basement. While we’re adding protection to a kitchen, a USB receptacle on the island is a simple upgrade.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Independence',
-        body: 'In Independence, plenty of dead outlets come back on with one push. Look for a tripped GFCI in the garage, a bathroom, the basement or by the patio door, because a single one can serve receptacles across the house. Next, open the breaker box and look for a handle out of line with its neighbors. Try any wall switch near the dead receptacle as well. USB ports or a smart switch add convenience, not a repair. If a plate feels warm, a device buzzes or shows a scorch mark, or a breaker refuses to hold, stop there and book us.',
+        body: 'In Independence, plenty of dead outlets come back on with one push. Look for a tripped GFCI in the garage, a bathroom, the basement or by the patio door, because a single one can serve receptacles across the house. Next, open the breaker box and look for a handle out of line with its neighbors. Try any wall switch near the dead receptacle as well. If a plate feels warm, a device buzzes or shows a scorch mark, or a breaker refuses to hold, stop there and book us. Upgrades like USB ports or a smart switch are a separate matter, since they add convenience but don’t repair a dead outlet.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Independence',
@@ -45,7 +45,7 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of outlet work in Independence?',
-        a: 'Mostly scope. Once we’ve tested, you get a single flat rate to approve before any work. More devices, GFCI or USB units instead of standard ones, and circuit or panel changes all raise it, and a straight swap keeps it low. Financing is there if you want it, and we don’t bill overtime.',
+        a: 'Mostly scope. Once we’ve tested, you get a single flat rate to approve before any work starts. More devices, GFCI or USB units in place of standard ones, and circuit or panel changes all raise that figure, while a straight swap keeps it low. Financing is there if you want it, and we don’t bill overtime on top.',
       },
       {
         q: 'How does a GFCI know when to cut power?',

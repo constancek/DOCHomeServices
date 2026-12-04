@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'In Ludlow, a holiday display usually goes on a river-town house older than anyone living in it. Census figures put three of every five homes at 1939 or earlier, so fronts run tall with sharp roof pitches, deep porches on turned posts and a flight of steps from the sidewalk. Many houses are attached or nearly touching the neighbor. Most families own rather than rent. Before a ladder leaves the truck, we walk the house with you, track down the exterior plugs and give you a firm number.',
+    'In Ludlow, a holiday display usually goes on a river-town house older than anyone living in it. Census figures put three of every five homes at 1939 or earlier, so fronts run tall with sharp roof pitches, deep porches on turned posts and a flight of steps from the sidewalk. Many houses are attached or nearly touching the neighbor, and most families own rather than rent. Since no two of those fronts hang lights the same way, we walk the house with you before a ladder leaves the truck, track down the exterior plugs and give you a firm number.',
   commonIntro:
     'In Ludlow, sharp roof pitches and wide porches account for most of our holiday calls. These four show up the most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Ludlow',
-        body: 'Sharp pitches and frozen ladders are the dangerous part, so our crew takes on both. We tour the house, sketch the layout, settle the price with you and then hang it, with most houses finished in one day. Every clip is chosen to hold through winter wind and wet snow. Ice on a steep roof ends safe climbing for the season, and with January lows around 23°F it shows up reliably. Our openings dwindle through November, so a call in autumn leaves the most dates on the table.',
+        body: 'Sharp pitches and frozen ladders are the dangerous part, so our crew takes on both. We tour the house, sketch the layout, settle the price with you and then hang it, with most houses finished in one day, and every clip is chosen to hold through winter wind and wet snow. Timing matters because ice on a steep roof ends safe climbing for the season, and with January lows around 23°F it shows up reliably. Our openings also dwindle through November, so a call in autumn leaves the most dates on the table.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Ludlow',
-        body: 'An old house may have one exterior plug at most, and a full display on it will trip the breaker. We share the draw between circuits, keep outdoor legs on GFCI protection and seal each joint with weather-rated fittings. A dark section usually returns after a GFCI reset or a breaker flip. Should it trip each time it rains, we come back mid-season to track it down. January removal is booked when you schedule the hanging.',
+        body: 'An old house may have one exterior plug at most, and a full display on it will trip the breaker, so we share the draw between circuits, keep outdoor legs on GFCI protection and seal each joint with weather-rated fittings. If a section goes dark during the season, a GFCI reset or a breaker flip usually brings it back, and should it trip each time it rains, we come back mid-season to track it down. January removal is booked at the same time you schedule the hanging.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does holiday light installation cost in Ludlow?',
-        a: 'The figure rests on the size of the house, the amount of design detail and the materials. Wrapping a porch adds to an eaves-only job. We see the house in person, then give you a single fixed price, and nothing goes up without your yes.',
+        a: 'The figure rests on the size of the house, the amount of design detail and the materials, so wrapping a porch, for example, adds to what an eaves-only job would cost. We see the house in person, then give you a single fixed price, and nothing goes up without your yes.',
       },
       {
         q: 'How long does it take, and when should I book in Ludlow?',

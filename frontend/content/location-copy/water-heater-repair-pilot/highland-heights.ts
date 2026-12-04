@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Most no-hot-water calls in Highland Heights come down to one failed part, such as a gas burner that won’t light or an electric element that burned out. Census figures show nearly half the housing here sits in buildings of five or more units, so many heaters are tucked into a tight apartment closet, one tank per unit. The houses mostly date from the 1960s to the 1990s, with the tank in a basement or utility room. We find what failed and quote it before any work starts.',
   emergencyParagraph:
-    'A tank leaking into the unit below can’t wait. Shut its supply valve, then gas or power. With a gas odor, leave without touching switches and call the gas company outside. A carbon monoxide alarm sends everyone out first. Babies, older relatives and anyone ill suffer most. Same day on most calls, weekends too.',
+    'A tank leaking into the unit below can’t wait, so shut its supply valve first, then the gas or power. If you smell gas, leave without touching switches and call the gas company from outside, and if a carbon monoxide alarm sounds, everyone goes out before anything else. Babies, older relatives and anyone ill suffer most from both. We get there the same day on most calls, weekends too.',
   commonIntro:
     'In Highland Heights we work on apartment closet tanks as often as basement heaters in houses. These calls come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Apartment tanks here are often small, and a roommate’s long shower right before yours can leave nothing but cold. Give it an hour. Someone moving boxes past the closet may have knocked the dial down. Electric units stop dead if their panel breaker trips. Gas units go cold when the supply handle is turned off or the pilot blows out, and that pilot can be relit by its printed instructions provided nobody smells gas. Rust-colored hot water, a puddle at the base, or a popping noise is our cue. So is the side valve spitting water twice. We find the cause, quote it, wait for your yes, then retest.',
+        body: 'Apartment tanks here are often small, and a roommate’s long shower right before yours can leave nothing but cold, so give it an hour. Someone moving boxes past the closet may have knocked the dial down. Electric units stop dead if their panel breaker trips. Gas units go cold when the supply handle is turned off or the pilot blows out, and that pilot can be relit by its printed instructions provided nobody smells gas. Our cue is different: rust-colored hot water, a puddle at the base, a popping noise, or the side valve spitting water twice. We find the cause, quote it, wait for your yes, then retest.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Highland Heights?',
-        body: 'Read the label on the heater rather than guessing from the age of the building; it shows when the tank went in. A thermocouple, gas valve, element or thermostat is a repair. So are a relief valve, anode rod or dip tube. A tank leaking from its body can’t be patched, and that means a new heater. We price both options and you decide. In a cramped closet the replacement has to fit the same space, which we measure before quoting. We pull the permit where one is needed. Tankless is an option in some units, but we won’t push it.',
+        body: 'Read the label on the heater rather than guessing from the age of the building, since it shows when the tank went in. A failed thermocouple, gas valve, element or thermostat is a repair, and so is a worn relief valve, anode rod or dip tube. A tank leaking from its body can’t be patched, and that means a new heater, so we price both options and you decide. In a cramped closet the replacement has to fit the same space, which we measure before quoting, and we pull the permit where one is needed. Tankless is an option in some units, but we won’t push it.',
       },
     ],
     whyTitle: 'Why Highland Heights Residents and Landlords Call Us',
@@ -46,7 +46,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater?',
-        a: 'When only one component quit and the shell is dry, fixing it is normally the smart money. Read the sticker on the side to see what year it went in. Water seeping from the steel itself means a new unit. Landlords get both quotes on one visit to compare.',
+        a: 'When only one component quit and the shell is dry, fixing it is normally the smart money. Water seeping from the steel itself is different, because a tank leaking through its shell means a new unit. Read the sticker on the side to see what year it went in, since the age weighs on the choice too. Landlords get both quotes on one visit to compare.',
       },
       {
         q: 'Why does my hot water run out so fast, or not come at all?',

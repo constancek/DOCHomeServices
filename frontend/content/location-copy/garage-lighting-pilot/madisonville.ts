@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'In Madisonville, an old village the city absorbed long ago, garages come in two kinds. The blocks around Whetsel, Bramble and Roe hold mostly pre-1940 houses, often with a detached garage out back and one bulb on an old feed. Along Red Bank and Madison Road, a lot of the housing went up after 2000, with attached garages wired at construction and lit by one fixture, plus apartment buildings whose garages are run by management. We check use and circuit, then quote.',
+    'In Madisonville, an old village the city absorbed long ago, garages come in two kinds. The blocks around Whetsel, Bramble and Roe hold mostly pre-1940 houses, often with a detached garage out back and one bulb on an old feed. Along Red Bank and Madison Road, a lot of the housing went up after 2000, with attached garages wired at construction and lit by one fixture, plus apartment buildings whose garages are run by management. Either kind starts the same way with us: we check how the garage is used and what its circuit can carry, then quote.',
   commonIntro:
     'Owners and landlords in Madisonville usually call about one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Madisonville',
-        body: 'An older garage off Whetsel or Bramble, or a newer one near Red Bank, does better on LED, which wrings more light from less electricity, stays cool and seldom needs replacing. In Madisonville, an unheated garage also sits through roughly a hundred freezing nights each year, going by NOAA’s 1991 to 2020 normals for CVG, so the fixtures must be cold-rated. Shop-style strips serve a bench and utility lights serve the storage side, at about 4000K. Sealed housings keep the dust out. Every job begins with a walk through the garage with you and a look at the wiring, and ends with each fixture tested to code.',
+        body: 'An older garage off Whetsel or Bramble, or a newer one near Red Bank, does better on LED, which wrings more light from less electricity, stays cool and seldom needs replacing. An unheated garage in Madisonville, going by NOAA’s 1991 to 2020 normals for CVG, also sits through roughly a hundred freezing nights each year, so the fixtures must be cold-rated. Inside, the layout follows how the space gets used, with shop-style strips over a bench and utility lights on the storage side, at about 4000K, all in sealed housings that keep the dust out. Every job begins with a walk through the garage with you and a look at the wiring, and ends with each fixture tested to code.',
       },
       {
         title: 'Garage Lighting Layouts in Madisonville',
-        body: 'A single fixture dead center leaves the bench in your own shadow and the walls in the dark, and a brighter bulb won’t change that. Spreading several out will. Behind the pre-war houses, we light the parking spot, the shelves and the side door that faces the house. In the newer attached garages, the light goes over both bays, the bench and the step inside. Being able to see the floor and the tools means fewer stumbles. Most installs take a few hours, depending on fixture count and wiring.',
+        body: 'A single fixture dead center leaves the bench in your own shadow and the walls in the dark, and a brighter bulb won’t change that, though spreading several fixtures out will. Behind the pre-war houses, we light the parking spot, the shelves and the side door that faces the house. In the newer attached garages, the light goes over both bays, the bench and the step inside, so you can see the floor and the tools and stumble less often. Most installs take a few hours, depending on fixture count and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Madisonville',

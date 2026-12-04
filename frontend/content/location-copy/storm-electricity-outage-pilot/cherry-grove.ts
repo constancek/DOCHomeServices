@@ -29,15 +29,15 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Cherry Grove',
-        body: 'Next door the porch light is glowing, and your house in Cherry Grove is the only dark one on the street. Its crew has already rehung the line, checked its poles and set the meter right, and that is the full extent of the utility’s job. Everything from the weatherhead and mast down through the meter box to the panel belongs to you, and most owners assume the box was the utility’s. Faced with that box ripped off the siding or the mast leaning, a crew walks away and leaves the service dead. We take the pictures, rebuild what broke, see the inspection through and send the utility its go-ahead.',
+        body: 'Next door the porch light is glowing, and your house in Cherry Grove is the only dark one on the street. By then the utility’s crew has already rehung the line, checked its poles and set the meter right, and that is the full extent of the utility’s job. Everything from the weatherhead and mast down through the meter box to the panel belongs to you, and most owners assume the box was the utility’s. Faced with that box ripped off the siding or the mast leaning, a crew walks away and leaves the service dead. We take the pictures, rebuild what broke, see the inspection through and send the utility its go-ahead.',
       },
       {
         title: 'Storm Safety Before the Repair in Cherry Grove',
-        body: 'In Cherry Grove, treat a wire on the ground as carrying current. Keep everyone a long way back, and don’t drag limbs off it; 911 and the utility need that call before we do. A portable generator runs out on the lawn, not in the garage or by a window, with heavy cords to the fridge. Back-feeding through a dryer outlet or the panel without a transfer switch energises the wire outside and can electrocute the lineman fixing it. One reset of a tripped main breaker is enough; if it trips again, leave it. Phone in the meter or mast damage before the cleanup, because the list fills fast.',
+        body: 'In Cherry Grove, treat a wire on the ground as carrying current. Keep everyone a long way back, and don’t drag limbs off it; 911 and the utility need that call before we do. If you run a portable generator, it goes out on the lawn, not in the garage or by a window, with heavy cords to the fridge. Never back-feed through a dryer outlet or the panel without a transfer switch, because that energizes the wire outside and can electrocute the lineman fixing it. One reset of a tripped main breaker is enough; if it trips again, leave it. Phone in the meter or mast damage before the cleanup, because the list fills fast.',
       },
       {
         title: 'Surge Damage After a Storm in Cherry Grove',
-        body: 'Nearly half the houses in Cherry Grove run on electric heat, which makes the heat pump inverter board the part most likely to die when lightning lands near the line. Furnace controls, stoves and TVs come next, and the total can top the outage. A surge protector mounted at the breaker panel guards every circuit and costs less than any other protection on our trucks. We fit one most easily while the service is already apart.',
+        body: 'Nearly half the houses in Cherry Grove run on electric heat, which makes the heat pump inverter board the part most likely to die when lightning lands near the line. Furnace controls, stoves and TVs come next, and the total repair bill can top the outage itself. A surge protector mounted at the breaker panel guards every circuit at once and costs less than any other protection on our trucks, and the easiest time to fit one is while the service is already apart.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Call Us After a Storm',
@@ -50,7 +50,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer want to see after storm damage in Cherry Grove?',
-        a: 'An adjuster wants proof of how the storm left things, so we photograph on arrival, plus a bill naming each part and the labour. Damage beyond the meter goes on your own homeowner’s claim, not the utility’s. Qualifying homeowners can spread the cost with financing.',
+        a: 'An adjuster wants proof of how the storm left things, so we photograph on arrival and then give you a bill naming each part and the labor. Damage beyond the meter goes on your own homeowner’s claim, not the utility’s, and if the bill is more than you want to pay at once, qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How soon can you get to Cherry Grove after a storm hits?',

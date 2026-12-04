@@ -27,24 +27,24 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in New Richmond',
-        body: 'Inside an LED, current crosses a semiconductor that gives off light with almost no heat. An old incandescent bulb did it by cooking a filament, and most of its power went to warmth. So an LED stays cool, takes less electricity and goes far longer before it needs replacing. In New Richmond, homeowners tend to start with the kitchen, the lower level or a family room that’s on most of the evening. We look at the room, suggest fixtures and their spots, plan the wiring, install, test the light and confirm it passes code. A dead light deserves a new bulb and a glance at the breaker first.',
+        body: 'Inside an LED, current crosses a semiconductor that gives off light with almost no heat. An old incandescent bulb did it by cooking a filament, and most of its power went to warmth. So an LED stays cool, takes less electricity and goes far longer before it needs replacing. In New Richmond, homeowners tend to start with the kitchen, the lower level or a family room that’s on most of the evening. We look at the room, suggest fixtures and their spots, plan the wiring, install, test the light and confirm it passes code. If an existing light goes dead in the meantime, give it a new bulb and a glance at the breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in New Richmond',
-        body: 'Incandescent dimmers were built for a much heavier load than LED puts on them, which is why new lamps buzz or flicker on one. A dimmer made for LED fixes it, a modest swap and no mystery. The wiring jobs are bigger, such as a strip feed under kitchen cabinets, recessed housings in a lower-level ceiling, or an extra circuit where one is already full. Pre-war houses near the river may need old switches and fixtures brought up to code. Clermont County Building Inspection handles electrical permits for the village, and we file where one is needed. You approve the wiring price first.',
+        body: 'Incandescent dimmers were built for a much heavier load than LED puts on them, which is why new lamps buzz or flicker on one. A dimmer made for LED fixes it, a modest swap and no mystery. The bigger jobs are the ones that need wiring, such as a strip feed under kitchen cabinets, recessed housings in a lower-level ceiling, or an extra circuit where one is already full, and pre-war houses near the river may also need old switches and fixtures brought up to code. Clermont County Building Inspection handles electrical permits for the village, and we file where one is needed. You approve the wiring price first.',
       },
       {
         title: 'LED Color Temperature by Room in New Richmond',
-        body: 'How warm or cool the light is changes how a room feels. Living rooms and bedrooms sit best around 2700K. For a kitchen or bathroom, 3000K gives a crisper light to cook and get ready by. Pick high-CRI lamps for the kitchen too, so dinner looks like dinner. In a family room, a dimmer brings the level down once the dishes are done and the television goes on.',
+        body: 'How warm or cool the light is changes how a room feels, so we match the color temperature to what each room is for. Living rooms and bedrooms sit best around 2700K, a softer light for winding down. A kitchen or bathroom does better at 3000K, which gives a crisper light to cook and get ready by, and the kitchen should get high-CRI lamps too, so dinner looks like dinner. In a family room the level matters as much as the tone, and a dimmer brings it down once the dishes are done and the television goes on.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for LED Lighting',
     whyParagraph:
-      'Before any quote, licensed electricians check what fixtures, dimmers and circuit you have. We fit LED-ready dimmers, wire recessed and under-cabinet lighting to code, and hold to a flat price you’ve already agreed.',
+      'Before any quote, licensed electricians check what fixtures, dimmers and circuit you have, since those decide what the LED work involves. We fit LED-ready dimmers, wire recessed and under-cabinet lighting to code, and hold to a flat price you’ve already agreed.',
     sharedFaqs: [
       {
         q: 'How do you price LED lighting in New Richmond?',
-        a: 'LED fixtures are cheap to buy now, so the price is mainly the labour and wiring behind them, for example under-cabinet feeds, recessed housings, an added circuit or a dimmer that has to change. A flat rate comes first, built from the fixture count, the install’s difficulty and the lighting type. Financing is there for qualifying homeowners.',
+        a: 'LED fixtures are cheap to buy now, so the price is mainly the labor and wiring behind them, for example under-cabinet feeds, recessed housings, an added circuit or a dimmer that has to change. We build one flat rate from the fixture count, the install’s difficulty and the lighting type, and you have it before any work starts. Financing is there for qualifying homeowners.',
       },
       {
         q: 'Why do my new LED bulbs flicker or buzz on the dimmer?',
@@ -52,7 +52,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Which colour temperature suits each room of a newer house?',
-        a: 'Go warm, near 2700K, in living rooms and bedrooms. A kitchen or bathroom is happier around 3000K, with high-CRI lamps in the kitchen so food shows its true colour. Garages and workshops take cooler light. A dimmer in the family room softens things at night.',
+        a: 'Go warm, near 2700K, in living rooms and bedrooms where you relax. A kitchen or bathroom is happier around 3000K, with high-CRI lamps in the kitchen so food shows its true color. Garages and workshops take cooler light for detail work. A dimmer in the family room softens things at night.',
       },
     ],
   },

@@ -27,11 +27,11 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Dent',
-        body: 'Even a 2000s furnace in Dent gets the whole list. A loaded filter is replaced and the blower wheel cleaned, with the motor checked while we’re in there. The thermostat calls for heat so we can watch the controls. Then wiring, plus the safety devices: pressure switch, high-limit, flame sensor. On gas units the igniter, burners and flame get a close look, the heat exchanger a crack inspection, and the plastic or metal vent pipe a trace to where it exits. One complete heating cycle closes the visit, and any repair is priced before parts go in.',
+        body: 'Even a 2000s furnace in Dent gets the whole list. A loaded filter is replaced and the blower wheel cleaned, with the motor checked while we’re in there. Next the thermostat calls for heat so we can watch the controls respond, and we go over the wiring and the safety devices, including the pressure switch, high-limit and flame sensor. On gas units the igniter, burners and flame get a close look, the heat exchanger gets a crack inspection, and the plastic or metal vent pipe is traced to where it exits. One complete heating cycle closes the visit, and any repair is priced before parts go in.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Dent get the most value when the builder’s furnace has never been opened, the house just changed hands, a new rattle or whistle starts, the burner short cycles, or a hot-dust smell hangs on after the heat has run a few days. A furnace that had real service within the past year and runs fine can skip it. A furnace giving no heat is a Furnace Repair call instead. Once we’ve found a cracked heat exchanger, keep the money for replacing it. Heat pump and boiler homes should book those services. One visit a year is the norm.',
+        body: 'Owners in Dent get the most value when the builder’s furnace has never been opened, the house just changed hands, a new rattle or whistle starts, the burner short cycles, or a hot-dust smell hangs on after the heat has run a few days. A furnace that had real service within the past year and runs fine can skip it, and one visit a year is the norm. Some furnaces need something other than a tune-up: one giving no heat is a Furnace Repair call instead, and once we’ve found a cracked heat exchanger, keep the money for replacing it. Heat pump and boiler homes should book those services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Dent',
@@ -44,11 +44,11 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in Dent?',
-        a: 'A flat figure you hear before the cabinet opens. Gas or electric and the space around the furnace set it, so a cramped condo closet can differ from a roomy basement. Parts that need replacing are priced separately, and nothing gets replaced without a yes. No overtime fees on weekends.',
+        a: 'A flat figure you hear before the cabinet opens. Gas or electric and the space around the furnace set it, so a cramped condo closet can differ from a roomy basement. Parts that need replacing are priced separately, nothing gets replaced without a yes, and a weekend visit carries no overtime fee.',
       },
       {
         q: 'When is the right time for furnace maintenance?',
-        a: 'Early fall, every year. According to the National Weather Service, the first freeze around Cincinnati normally comes about October 25, so a September or early October booking gets the furnace proven before it runs day and night.',
+        a: 'Early fall, every year, before the heating season starts in earnest. The National Weather Service puts the normal first freeze around Cincinnati at about October 25, so a September or early October booking gets the furnace tested and proven before cold nights have it running day and night.',
       },
       {
         q: 'What furnace upkeep can I do on my own?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in New Miami is a single-family house, Census figures show, and close to nine in ten went up before 1980. Plenty of them had central air tacked onto the gas furnace later, and the ducts never made it to the back bedroom or the rear addition. The oldest may have none. About a third of homes are rentals, and those are the owner’s decision. You get a flat price before any work, and if ductless is a poor fit, we’ll tell you.',
+    'Nearly every home in New Miami is a single-family house, Census figures show, and close to nine in ten went up before 1980. Plenty of them had central air tacked onto the gas furnace later, and the ducts never made it to the back bedroom or the rear addition, while the oldest may have no ducts at all, which is where a ductless head earns its place. About a third of homes are rentals, and in those the choice is the owner’s. You get a flat price before any work, and if ductless is a poor fit, we’ll tell you.',
   commonIntro:
     'In the small postwar houses around New Miami, owners usually call us about one of these four rooms:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in New Miami',
-        body: 'Owners in New Miami can finance a mini-split, and the credit decision comes back instantly on approval. There’s no penalty for clearing the balance ahead of schedule. Since you approve the flat-rate price before work, the number on the quote is the number you finance. Landlords cooling more than one rental in the village can bundle them together on a single application.',
+        body: 'Owners in New Miami can finance a mini-split, and the credit decision comes back instantly on approval, with no penalty for clearing the balance ahead of schedule. Since you approve the flat-rate price before work, the number on the quote is the number you finance, with nothing added later. Landlords cooling more than one rental in the village can bundle them together on a single application.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Mini-Split Installation',
@@ -48,7 +48,7 @@ export const newMiami: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in New Miami?',
-        a: 'Each job is priced on its own. You get a flat rate after we walk through the house, and work waits for your yes. It turns on how many heads, one zone or several, the refrigerant line run, any electrical or panel work, the mounting and access. Financing is available.',
+        a: 'Each job is priced on its own, because the figure turns on how many heads, one zone or several, the refrigerant line run, any electrical or panel work, the mounting and access. You get a flat rate after we walk through the house, and work waits for your yes. Financing is available.',
       },
       {
         q: 'How long does it take to put in a mini-split in New Miami?',

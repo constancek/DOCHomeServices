@@ -27,7 +27,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Southgate',
-        body: 'Our most common call in Southgate is an older system going out light by light. That nearly always traces to the joints, where cheap twist-on caps buried in damp ground corrode until everything past them dies. Start by checking the timer or dusk sensor, the GFCI outlet and the breaker, then walk the line looking for a toppled fixture or a mower nick. On a new layout we mix path, step and well lights, spotlights for trees and small wall fixtures on stone, all LED, switched by timer, sensor, app or dimmable sections.',
+        body: 'Our most common call in Southgate is an older system going out light by light. That nearly always traces to the joints, where cheap twist-on caps buried in damp ground corrode until everything past them dies. Before calling, check the timer or dusk sensor, the GFCI outlet and the breaker, then walk the line looking for a toppled fixture or a mower nick. When a system is past repairing, a new layout avoids those weak joints and mixes path, step and well lights, spotlights for trees and small wall fixtures on stone, all LED, switched by timer, sensor, app or dimmable sections.',
       },
       {
         title: 'Landscape Lighting Design in Southgate',
@@ -35,7 +35,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Southgate',
-        body: 'We go through cost before quoting, and it comes from fixture count and cable distance. Most systems in Southgate use a 12-volt transformer, cheaper to run and safer around than household voltage. Burial-rated cable gets matched to each run, joints are sealed, and the transformer gets headroom and a GFCI outlet up out of snow. Line-voltage fixtures are licensed-electrician work, and we pull the permit where one is needed.',
+        body: 'We go through cost before quoting, and it comes from fixture count and cable distance. Most systems in Southgate use a 12-volt transformer, which is cheaper to run and safer to be around than household voltage. Burial-rated cable gets matched to each run and the joints are sealed, while the transformer gets headroom and a GFCI outlet up out of snow. Line-voltage fixtures are a different matter and need a licensed electrician, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Southgate Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'How do you keep yard lights working through a Northern Kentucky winter in Southgate?',
-        a: 'Wet-location fixtures, burial-rated cable and sealed joints, plus a transformer with room to spare that snow can’t bury. The region sees about 100 nights a year at or below freezing (NOAA), and that freezing is what cracks cheap connectors.',
+        a: 'We use wet-location fixtures, burial-rated cable and sealed joints, plus a transformer with room to spare, mounted where snow can’t bury it. Those choices matter because the region sees about 100 nights a year at or below freezing (NOAA), and that freezing is what cracks cheap connectors.',
       },
     ],
   },

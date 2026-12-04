@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Out in Pleasant Run, off Pippin Road, a dead service gets its power back only after our licensed electrician has fixed the parts you own and, nearly every time, the electrical inspector has passed them. Then the utility reconnects. Census figures put the median home here at 1974, and close to nine in ten are detached houses, so we find fewer original panels and more trouble from storms, a car meeting the service, or newer work that never passed. We look, then price it on paper.',
   emergencyParagraph:
-    'A house in Pleasant Run that sits without power loses its furnace or AC and its sump pump, and that bill grows by the day. Give a meter box dangling from the siding a wide gap. Downed wire means phoning 911 and then Duke Energy Ohio. We usually have someone there the day you call, Saturdays and Sundays too.',
+    'A house in Pleasant Run that sits without power loses its furnace or AC and its sump pump, and that bill grows by the day. While you wait, give a meter box dangling from the siding a wide gap, and if a wire is down, phone 911 and then Duke Energy Ohio. We usually have someone there the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Detached houses from the 1960s on make up most of Pleasant Run, and they tend to lose service in one of these four ways:',
   localFaqs: [
@@ -41,7 +41,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Pleasant Run',
-        body: 'Houses change hands in Pleasant Run, and one that stood empty through an estate or a long listing gets a slower start-up, since a dead service can hide a wet meter base or corrosion. A brief check may clear it; a new panel may be the honest answer, and we say which once we have looked. Since refitting the old gear and installing a right-sized modern service carry the same permit and inspection, you get both prices.',
+        body: 'Houses change hands in Pleasant Run, and one that stood empty through an estate or a long listing gets a slower start-up, since a dead service can hide a wet meter base or corrosion. A brief check may clear it, or a new panel may be the honest answer, and we say which once we have looked. Either path ends at the same permit and inspection, whether we refit the old gear or install a right-sized modern service, so you get both prices and can compare them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'Can I put the meter back in myself in Pleasant Run?',
-        a: 'Please don’t. That meter is the utility’s property, and Ohio treats breaking its seal or lock as a crime. Beyond the law, the power was cut because something on your side failed, so forcing it back on feeds electricity into the very fault that got it shut off.',
+        a: 'Please don’t. That meter is the utility’s property, and Ohio treats breaking its seal or lock as a crime. There’s a practical danger as well: the power was cut because something on your side failed, so forcing it back on feeds electricity into the very fault that got it shut off.',
       },
     ],
   },

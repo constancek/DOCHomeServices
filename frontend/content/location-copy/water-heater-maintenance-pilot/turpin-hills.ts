@@ -27,7 +27,7 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Turpin Hills',
-        body: 'First we cut fuel or power, run a hose from the spigot at the tank’s base, and empty it until the sediment clears. Every heater collects that sandy layer, and it sits between flame and water. Next the anode comes out, the rod meant to corrode before the tank lining does; if it’s eaten to the core wire, you get a quote for a new one. We raise the relief valve lever and trace its pipe. On gas: the burner, pilot, flue and the fitting at the gas valve. On electric: both elements and thermostats. Shutoff and supply connectors get looked at, and nothing gets fitted until you agree.',
+        body: 'First we cut fuel or power, run a hose from the spigot at the tank’s base, and empty it until the sediment clears. Every heater collects that sandy layer, and it sits between flame and water, so the heat has to push through it before it reaches the water. Next the anode comes out, the rod meant to corrode before the tank lining does; if it’s eaten to the core wire, you get a quote for a new one. We raise the relief valve lever to test it and trace its pipe. On a gas heater we then check the burner, pilot, flue and the fitting at the gas valve, and on an electric one we test both elements and thermostats. The shutoff and supply connectors get looked at too, and nothing gets fitted until you agree.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Turpin Hills',
-        body: 'Storage tanks get the drain-out and anode inspection. A tankless heater needs descaling: we circulate a descaling solution through its heat exchanger with a pump, flush it, then pull and rinse the inlet filter. Gas runs to most houses in Turpin Hills, so burner and venting checks are routine; electric models get elements, wiring and thermostats tested. Tankless suits a few households up here, and we won’t press it.',
+        body: 'Storage tanks get the drain-out and anode inspection, while a tankless heater needs descaling instead: we circulate a descaling solution through its heat exchanger with a pump, flush it, then pull and rinse the inlet filter. The fuel decides the rest of the visit. Gas runs to most houses in Turpin Hills, so burner and venting checks are routine, and electric models get their elements, wiring and thermostats tested. Tankless suits a few households up here, and we won’t press it on anyone whose tank is doing the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Book Water Heater Maintenance With Us',

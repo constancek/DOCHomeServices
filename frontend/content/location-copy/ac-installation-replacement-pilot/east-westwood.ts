@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'Most homes in East Westwood are rented, 75.9% by Census figures, so a new AC here is usually the landlord’s call. Much of the housing went up in the 1950s, before central air was standard, which means ducts added later, a furnace or air handler tucked in a basement or closet, and an outdoor unit set wherever there was room. Houses from the 2000s are mostly straight swaps. Owners get the full price before anything starts, and we’ll say when a repair will hold.',
+    'Most homes in East Westwood are rented, 75.9% by Census figures, so a new AC here is usually the landlord’s call. Much of the housing went up in the 1950s, before central air was standard, which means ducts added later, a furnace or air handler tucked in a basement or closet, and an outdoor unit set wherever there was room, and that history shapes the install. Houses from the 2000s, by contrast, are mostly straight swaps. Owners get the full price before anything starts, and we’ll say when a repair will hold.',
   emergencyParagraph:
-    'Infants, older tenants and anyone with asthma or a weak heart suffer first without cooling, and the National Weather Service says about 21 days a year reach 90F. If the unit smells of burning, leave it off. From stock, most replacements happen the same day, weekends too; when they can’t, the owner hears what’s possible meanwhile.',
+    'Infants, older tenants and anyone with asthma or a weak heart suffer first without cooling, and the National Weather Service says about 21 days a year reach 90F. If the unit smells of burning, leave it off. When the replacement is in stock, most go in the same day, weekends too, and when they can’t, the owner hears what’s possible in the meantime.',
   commonIntro:
     'These are the reasons owners here end up talking to us about a new system rather than another repair.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in East Westwood, and When a Repair Will Do',
-        body: 'A landlord’s real question is whether to spend on this unit one more time. If the AC is newer and the fault is one part, such as a bulged capacitor, contactor points burned black, a seized fan motor or a pinhole at a brazed joint, spend it, and we’ll price that repair. A compressor that’s gone, a coil losing refrigerant fast, a breakdown every season, parts nobody stocks, or tenants still hot after repairs mean it’s time to replace. Doing it in spring spares tenants a July outage. Both prices come in writing, and the owner picks.',
+        body: 'A landlord’s real question is whether to spend on this unit one more time. If the AC is newer and the fault is one part, such as a bulged capacitor, contactor points burned black, a seized fan motor or a pinhole at a brazed joint, spend it, and we’ll price that repair. A compressor that’s gone, a coil losing refrigerant fast, a breakdown every season, parts nobody stocks, or tenants still hot after repairs all mean it’s time to replace, and the timing of that replacement counts: doing it in spring spares tenants a July outage. Both prices come in writing, and the owner picks.',
       },
       {
         title: 'Choosing the Right New AC in East Westwood',
-        body: 'Every apartment gets its own load figure, based on how much a Cincinnati summer afternoon heats that particular space through its windows, roof or sun-facing wall, and whatever was stamped on the old unit gets ignored. Oversized equipment sprints and stalls, cooling the room by the thermostat while the far bedroom stays sticky. Duct leakage is measured, the condenser is paired with its own coil and air handler, and the pad is set dead level with clearance. Electric heat warms 61.9% of homes here, Census figures show, which makes a heat pump worth one look. We file the Buildings & Inspections permit.',
+        body: 'Every apartment gets its own load figure, based on how much a Cincinnati summer afternoon heats that particular space through its windows, roof or sun-facing wall, and whatever was stamped on the old unit gets ignored. Sizing it this way matters because oversized equipment sprints and stalls, cooling the room by the thermostat while the far bedroom stays sticky. Duct leakage is measured, the condenser is paired with its own coil and air handler, and the pad is set dead level with clearance. Census figures show electric heat warms 61.9% of homes here, so a heat pump, which would handle the heating as well, is worth one look while the equipment is being chosen. We file the Buildings & Inspections permit for the job.',
       },
       {
         title: 'Financing a New AC in East Westwood',

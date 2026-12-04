@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Arlington Heights',
-        body: 'Here the tub typically lands on a patio or deck a step or two from the house. Rain, frozen nights and summer storms all reach it, so outdoor-rated boxes, sealed fittings and conduit that keeps water out are standard. The cutoff sits where the tub is in view but nobody in the water can touch it, and the metal around the spa is bonded. Permit and inspection are on us.',
+        body: 'In Arlington Heights, the tub typically lands on a patio or deck a step or two from the house, where rain, frozen nights and summer storms all reach it, so outdoor-rated boxes, sealed fittings and conduit that keeps water out are standard. The cutoff sits where the tub is in view but nobody in the water can touch it, and the metal around the spa is bonded. Permit and inspection are on us.',
       },
     ],
     whyTitle: 'Why Residents in Arlington Heights Choose Us for Hot Tub Wiring',

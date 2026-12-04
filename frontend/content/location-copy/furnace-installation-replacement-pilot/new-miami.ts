@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'This village grew up around the coke ovens and the ARMCO mill. Census figures put the median house in New Miami at 1960, with 80.1% heating on gas. Most replacements pull a gas furnace from a basement where the flue climbs a brick chimney and the ducts were cut for an older unit. A high-efficiency furnace exhausts through PVC to a side wall, and the water heater may need a chimney liner. Your price is fixed first, and if a fix will do, we quote the fix.',
+    'This village grew up around the coke ovens and the ARMCO mill. Census figures put the median house in New Miami at 1960, with 80.1% heating on gas, so most replacements pull a gas furnace from a basement where the flue climbs a brick chimney and the ducts were cut for an older unit. A high-efficiency furnace exhausts through PVC to a side wall instead, which can leave the water heater venting alone up the chimney and needing a liner. Your price is fixed first, and if a fix will do, we quote the fix.',
   emergencyParagraph:
-    'January lows near 23F hit newborns, grandparents and sick people hardest. If you smell gas, leave without touching switches and call the gas company outside. If the carbon monoxide alarm sounds, get out first. No heat or a cracked heat exchanger usually means a same-day swap when the unit’s on our shelf, weekends too. Otherwise we’ll explain today’s options.',
+    'January lows near 23F hit newborns, grandparents and sick people hardest, so a dead furnace shouldn’t wait in New Miami. If you smell gas, leave without touching switches and call the gas company from outside, and if the carbon monoxide alarm sounds, get out first. For no heat or a cracked heat exchanger, a same-day swap is usual when the unit’s on our shelf, weekends too, and otherwise we’ll explain today’s options.',
   commonIntro:
     'Here’s what usually starts the furnace shopping for owners in New Miami:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'Can a new furnace in New Miami keep using the brick chimney?',
-      a: 'A standard furnace can, once we’ve inspected the flue. A condensing one can’t; it exhausts through PVC to a side wall. Take the furnace off the chimney and an older gas water heater is left venting there alone, which can call for a stainless liner. That goes in the quote.',
+      a: 'A standard furnace can, once we’ve inspected the flue, but a condensing one can’t, because it exhausts through PVC to a side wall. Taking the furnace off the chimney leaves an older gas water heater venting there alone, which can call for a stainless liner, and that cost goes in the quote.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in New Miami',
-        body: 'Size follows the house. We calculate what your rooms lose on the coldest Cincinnati nights rather than copying the nameplate downstairs; too much furnace fires, shuts off, fires again, and the bedrooms lag. Most homes here have gas, so gas stays gas, and a house with no gas line gets electric. Radiators fed by a boiler mean you need a boiler, not ducts retrofitted for a furnace. Ask about a heat pump and we’ll explain dual fuel once. Flue, gas piping and ducts all get inspected, any permit is ours to file, and the old furnace leaves on our truck.',
+        body: 'Size follows the house, so we calculate what your rooms lose on the coldest Cincinnati nights rather than copying the nameplate downstairs; too much furnace fires, shuts off, fires again, and the bedrooms lag. Fuel follows the house too. Most homes in New Miami have gas, so gas stays gas, and a house with no gas line gets electric. Radiators fed by a boiler mean you need a boiler, not ducts retrofitted for a furnace. If you ask about a heat pump, we’ll explain dual fuel once and leave the choice with you. Before the swap, the flue, gas piping and ducts all get inspected, any permit is ours to file, and the old furnace leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in New Miami',
-        body: 'Financing works for a new furnace in New Miami. Approval comes with an immediate credit answer, and there’s no fee for clearing it ahead of schedule. Since you sign off on the flat-rate number before anyone unbolts the old unit, a breakdown during a freeze can be dealt with that week, savings or not. Owners with a couple of rental houses here can use it for each one.',
+        body: 'Financing works for a new furnace in New Miami, with an immediate credit answer and no fee for clearing it ahead of schedule. Since you sign off on the flat-rate number before anyone unbolts the old unit, a breakdown during a freeze can be dealt with that week, savings or not. Owners with a couple of rental houses here can use it for each one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Furnace Installation',
     whyParagraph:
-      'Basements with brick flues and cramped stairs are our usual furnace work in New Miami. We’re a family business, here since 1993. Expect licensed, insured people who passed background checks and drug tests, and a flat figure up front.',
+      'Basements with brick flues and cramped stairs are our usual furnace work in New Miami, and as a family business here since 1993, we’ve worked in plenty of them. Expect licensed, insured people who passed background checks and drug tests, and a flat figure up front.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a new furnace in New Miami?',
@@ -50,7 +50,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'How do I decide between fixing and replacing a furnace in New Miami?',
-        a: 'One worn part on a young furnace means fix it. Heat exchanger cracked, the same breakdowns every season, parts out of production, or cold rooms that never come around: replace it. We write up both on the visit so you can compare.',
+        a: 'One worn part on a young furnace means fix it, because the rest of the furnace is still sound. Replace it when the heat exchanger is cracked, the same breakdowns come back every season, parts are out of production, or cold rooms never come around, since another repair won’t cure any of those. We write up both options on the visit so you can compare.',
       },
       {
         q: 'Can a furnace in New Miami be swapped out the same day?',

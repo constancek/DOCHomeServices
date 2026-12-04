@@ -33,11 +33,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some Williamsburg no-heat calls end before the truck leaves. The thermostat may have been nudged off heat. A clogged filter starves the system of air; swap it. Your panel holds a breaker for the outside unit plus a second one feeding the indoor side, and either can trip. Sweep drifted snow and fallen leaves away from the cabinet. A defrost cycle brings a puff of steam, a frosty coil and a silent fan for several minutes, all harmless. When warmth returns, you’re done. When ice never melts or cooling runs in place of heat, phone us, and you approve a price before we touch anything.',
+        body: 'Some Williamsburg no-heat calls end before the truck leaves. The thermostat may have been nudged off heat, or a clogged filter may be starving the system of air, in which case swap it. Your panel holds a breaker for the outside unit plus a second one feeding the indoor side, and either can trip. Outside, sweep drifted snow and fallen leaves away from the cabinet. A defrost cycle can look worrying, with a puff of steam, a frosty coil and a silent fan for several minutes, but all of it is harmless. When warmth returns, you’re done. When ice never melts or cooling runs in place of heat, phone us, and you approve a price before we touch anything.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Williamsburg?',
-        body: 'The heat pump’s age matters, not the house’s. A home from the 1800s can have a heat pump that’s only a few years old, and the label on the outdoor unit gives the date. A worn contactor, capacitor or fan motor on a sound unit gets repaired. When an older unit has a failed compressor or a leak that won’t stay sealed, we price both choices so you can weigh them. Clermont County issues the replacement permit, and we take care of it. A heat pump that’s slipping shows up as a higher electric bill while the backup heat runs longer.',
+        body: 'The heat pump’s age matters, not the house’s. A home from the 1800s can have a heat pump that’s only a few years old, and the label on the outdoor unit gives the date. A worn contactor, capacitor or fan motor on a sound unit gets repaired. When an older unit has a failed compressor or a leak that won’t stay sealed, we price both choices so you can weigh them, and if you replace it, Clermont County issues the permit and we take care of it. The decline often shows before anything breaks, because a heat pump that’s slipping shows up as a higher electric bill while the backup heat runs longer.',
       },
     ],
     whyTitle: 'Why Williamsburg Homeowners and Landlords Call Us',
@@ -50,11 +50,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Williamsburg heat pump?',
-        a: 'Fix a unit that has one bad part and is otherwise healthy. Think about replacing an older unit with a dead compressor or a recurring leak. In a dual fuel house the furnace keeps you warm while you decide. We show both prices, and financing can spread the cost of a new system.',
+        a: 'Fix a unit that has one bad part and is otherwise healthy. Replacement makes more sense for an older unit with a dead compressor or a leak that keeps coming back. In a dual fuel house the furnace keeps you warm while you decide, so nobody has to choose on the coldest night. We show both prices side by side, and financing can spread the cost if you go with a new system.',
       },
       {
         q: 'Why does my Williamsburg heat pump blow cool air?',
-        a: 'Williamsburg families used to gas heat often expect hotter air than a heat pump ever delivers, and the gentler stream it puts out is how the system is built. Worry when the vents push genuinely cold air while the outside coil sits frozen or the outdoor fan stays still. That one needs a technician.',
+        a: 'Usually because families in Williamsburg used to gas heat expect hotter air than a heat pump ever delivers, and the gentler stream it puts out is how the system is built. Worry when the vents push genuinely cold air while the outside coil sits frozen or the outdoor fan stays still, because that one needs a technician.',
       },
     ],
   },

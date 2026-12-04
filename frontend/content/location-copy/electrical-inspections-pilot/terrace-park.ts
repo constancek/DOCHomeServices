@@ -27,16 +27,16 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Quick checks come first. Kitchens and baths redone in different decades may have their GFCI reset button somewhere unexpected; find it and push it, since one trip can darken several outlets. A breaker that tripped once and held after reset is not a problem. Check the bulb and any wall switch. In a newer house that passed a buyer’s home inspection, you probably don’t need us. In an older one, call before a remodel, a sale or a big new appliance, or if you see two-prong outlets in most rooms, a fuse box or flicker on several circuits.',
+        body: 'Quick checks come first. Kitchens and baths redone in different decades may have their GFCI reset button somewhere unexpected, so find it and push it, since one trip can darken several outlets. A breaker that tripped once and held after reset is not a problem, and a dead light may only need a new bulb or a look at its wall switch. In a newer house that passed a buyer’s home inspection, you probably don’t need us. An older house is a different story: call before a remodel, a sale or a big new appliance, or if you see two-prong outlets in most rooms, a fuse box or flicker on several circuits.',
       },
       {
         title: 'Inspection, Repair or Rewire in Terrace Park?',
-        body: 'We decide from the findings. A loose splice, a worn breaker and a bath without GFCI protection are repairs. A panel that is failing, or too small for the charger or heat pump you want, gets replaced. When old cloth-covered or knob-and-tube circuits still run through much of a pre-war Terrace Park house, we quote a rewire beside spot fixes, and during a remodel the two often go together because the plaster is already off. Permits, when needed, we pull. Any licensed electrician can work from the report.',
+        body: 'What we recommend comes from the findings. Small faults such as a loose splice, a worn breaker or a bath without GFCI protection are handled as repairs, while a panel that is failing, or too small for the charger or heat pump you want, gets replaced. When old cloth-covered or knob-and-tube circuits still run through much of a pre-war Terrace Park house, we quote a rewire beside the spot fixes, and during a remodel the two often go together because the plaster is already off. We pull permits when the work needs them, and any licensed electrician can work from the report.',
       },
     ],
     whyTitle: 'Why Terrace Park Homeowners Call Us',
     whyParagraph:
-      'Almost every Terrace Park home is lived in by the people who own it, so our reports go straight to the ones deciding. Licensed, insured electricians who have cleared background checks and drug tests, with the price set before work.',
+      'Almost every Terrace Park home is lived in by the people who own it, so our reports go straight to the ones deciding. Those reports come from licensed, insured electricians who have cleared background checks and drug tests, and the price is set before work.',
     sharedFaqs: [
       {
         q: 'What should a Terrace Park electrical inspection cost?',

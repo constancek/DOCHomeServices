@@ -31,7 +31,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Lockland?',
-        body: 'Plenty of 1920s Lockland houses were rewired by a previous owner, and plenty weren’t; only opening boxes and tracing circuits tells you which. A scorched splice, a fuse holder that’s overheating or a kitchen with no GFCI is a repair. Trading the fuse box, or a breaker panel with no spare spaces, for a modern panel is the next step up. Rewiring gets priced when cloth-insulated or knob-and-tube runs still feed most rooms, and we set it beside a room-by-room alternative. Permits and the official sign-off, we handle. Any electrician can work from our report.',
+        body: 'Plenty of 1920s Lockland houses were rewired by a previous owner, and plenty weren’t, and only opening boxes and tracing circuits tells you which, so what we find decides the work. A scorched splice, a fuse holder that’s overheating or a kitchen with no GFCI is a repair. Trading the fuse box, or a breaker panel with no spare spaces, for a modern panel is the next step up. Rewiring gets priced when cloth-insulated or knob-and-tube runs still feed most rooms, and we set it beside a room-by-room alternative. We handle the permits and the official sign-off, and any electrician can work from our report.',
       },
     ],
     whyTitle: 'Why Lockland Homeowners and Landlords Call Us',

@@ -41,7 +41,7 @@ const config: ServiceLocationConfig = {
   relatedCards: [
     { slug: 'gas-line-repair-replacement', title: 'Gas Line Repair & Replacement' },
     { slug: 'water-heater-installation', title: 'Water Heater Installation' },
-    { slug: 'leak-detection', title: 'Leak Detection' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
     { slug: 'plumbing-repair', title: 'Plumbing Repair' },
   ],
   band1Image: '/services/gas-disconnection-meter.webp',
@@ -95,7 +95,7 @@ const config: ServiceLocationConfig = {
     { label: 'Gas Service Disconnection (overview)', href: '/services/gas-service-disconnection' },
     { label: 'Gas Line Repair & Replacement', href: '/services/gas-line-repair-replacement' },
     { label: 'Water Heater Installation', href: '/services/water-heater-installation' },
-    { label: 'Leak Detection', href: '/services/leak-detection' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
     { label: 'Emergency Plumbing', href: '/services/emergency-plumbing' },
   ],
 };

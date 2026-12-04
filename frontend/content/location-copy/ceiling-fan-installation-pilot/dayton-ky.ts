@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'There are two kinds of houses in Dayton. Census figures date close to half its 2,809 homes to 1939 or earlier and nearly one in five to 2000 or later. Above the plaster in the old ones, the light usually hangs from a shallow pancake box that was never meant to hold a turning fan. A few newer front rooms run tall enough for a rod. We look at what the box is fastened to, say when a snug mount fixes it, and lock the price first.',
+    'There are two kinds of houses in Dayton. Census figures date close to half its 2,809 homes to 1939 or earlier and nearly one in five to 2000 or later. Above the plaster in the old ones, the light usually hangs from a shallow pancake box that was never meant to hold a turning fan, while a few of the newer front rooms run tall enough for a rod. In either kind, we look at what the box is fastened to before anything else, say when a snug mount fixes it, and lock the price first.',
   commonIntro:
     'Plaster ceilings from before 1940 and taller rooms from after 2000 account for most fan work we do in Dayton.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Dayton',
-        body: 'Older houses in Dayton tend to have drafty first floors and upstairs rooms that run warm. Run the fan backward on low through the winter and the warm air that pools under the ceiling gets pushed down along the walls. Each floor evens out a little and the furnace runs less. Fastened to a proper box, the fan is safe turning either direction year round.',
+        body: 'Older houses in Dayton tend to have drafty first floors and upstairs rooms that run warm, and a ceiling fan can help even that out in winter. Run it backward on low and the warm air that pools under the ceiling gets pushed down along the walls, so each floor evens out a little and the furnace runs less. Fastened to a proper box, the fan is safe turning either direction year round.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Ceiling Fans',
     whyParagraph:
-      'Older streets here are full of shallow pre-war boxes behind plaster. Our licensed electricians find out what the box is fastened to, say if a balancing kit will settle it, and anchor each fan to code at a fixed price.',
+      'Older streets here are full of shallow pre-war boxes behind plaster, and a spinning fan needs more than that to hang from. Our licensed electricians find out what the box is fastened to, say if a balancing kit will settle it, and anchor each fan to code at a fixed price.',
     sharedFaqs: [
       {
         q: 'How do you work out the cost of a ceiling fan in Dayton?',

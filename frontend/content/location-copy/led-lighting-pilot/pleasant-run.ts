@@ -27,7 +27,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Pleasant Run',
-        body: 'Around Pleasant Run, most switches to LED begin with a family room that turns gloomy by evening or a hall fixture that eats bulbs. An LED skips the glowing wire entirely, because its light comes off a chip of semiconductor the moment current flows. That keeps the fixture cool to the hand and means far fewer trips up the hallway stepladder. We walk the room with you, pick fixtures and positions, plan the hookups, mount them, check the brightness and confirm code. Before booking, try a fresh bulb and check the wall switch and the breaker.',
+        body: 'Around Pleasant Run, most switches to LED begin with a family room that turns gloomy by evening or a hall fixture that eats bulbs. An LED skips the glowing wire entirely, because its light comes off a chip of semiconductor the moment current flows, which keeps the fixture cool to the hand and means far fewer trips up the hallway stepladder. If a fixture has simply stopped, try a fresh bulb and check the wall switch and the breaker before booking. When the room itself needs better light, we walk it with you, pick fixtures and positions, plan the hookups, mount them, check the brightness and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Pleasant Run',
@@ -35,12 +35,12 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Pleasant Run',
-        body: 'Kitchens in these 1970s houses look their best near 3000K, with high-CRI lamps over the counters so a salad looks crisp rather than grey. The garage and a basement workshop can go to 4000K or cooler, since you need to see small parts. Keep the family room and bedrooms warmer and softer, and give the family room a dimmer rated for LED for movie nights.',
+        body: 'Kitchens in these 1970s houses look their best near 3000K, with high-CRI lamps over the counters so a salad looks crisp rather than gray. The garage and a basement workshop can go to 4000K or cooler, since you need to see small parts. Keep the family room and bedrooms warmer and softer, and give the family room a dimmer rated for LED for movie nights.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians who test the switches, boxes and garage circuit before quoting, fit LED-rated dimmers and wire cans and cabinet strips to code. One flat figure comes first, from a family firm in business since 1993.',
+      'Our licensed electricians test the switches, boxes and garage circuit before quoting, then fit LED-rated dimmers and wire cans and cabinet strips to code. You get one flat figure first, from a family firm in business since 1993.',
     sharedFaqs: [
       {
         q: 'How much does LED lighting cost for a house in Pleasant Run?',

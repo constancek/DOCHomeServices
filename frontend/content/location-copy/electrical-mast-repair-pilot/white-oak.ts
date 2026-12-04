@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, Census figures date the median home to 1968, and most of the stock is ranches and split-levels from the post-war decades onward. Plenty of them still carry the original entrance cable, the conductors that drop to the meter. That cable gives up slowly and from the inside, so trouble hides until the meter base corrodes. Roughly one home in five sits in a bigger apartment building. Before quoting, we go over every part of the entrance, cable included, and you approve the figure first.',
+    'In White Oak, Census figures date the median home to 1968, and most of the stock is ranches and split-levels from the post-war decades onward. Plenty of them still carry the original entrance cable, the conductors that drop to the meter. That cable gives up slowly and from the inside, so trouble hides until the meter base corrodes. Roughly one home in five sits in a bigger apartment building rather than a house, and those entrances get the same scrutiny. Before quoting, we go over every part of the entrance, cable included, and you approve the figure first.',
   emergencyParagraph:
     'A mast peeled off the wall by a limb, a weatherhead throwing sparks or one whole side of the house gone dead needs help now. Steer everybody well away from a wire on the ground and ring the utility, as that wire can still be hot. For the homeowner’s side, our crews come same day on most calls, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in White Oak',
-        body: 'Duke Energy Ohio is responsible for the overhead wires from its pole to the attachment at your house, and for the meter. Everything else in the entrance, mast, weatherhead, riser, cable and meter box, is the owner’s. The sequence runs disconnect, repair (a single day as a rule), inspection, reconnect. Since the utility can’t restore power until the inspection clears, the permit is filed the day you book.',
+        body: 'Duke Energy Ohio is responsible for the overhead wires from its pole to the attachment at your house, and for the meter. Everything else in the entrance, mast, weatherhead, riser, cable and meter box, is the owner’s, and that is the side a mast repair covers. The work runs in a fixed order: disconnect, repair (a single day as a rule), inspection, then reconnect. Because the utility can’t restore power until the inspection clears, we file the permit the day you book, so the house isn’t left dark while paperwork catches up.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for Mast Repair',

@@ -27,7 +27,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Newtonsville',
-        body: 'Lots of houses around Newtonsville were wired with one ceiling light per room and little more, so our plan covers the whole house instead of one fixture. At the kitchen we aim light down onto the counters and sink. In the family room we pair a soft ceiling layer with accent light for pictures or a bookcase. Bedroom corridors and bedrooms can take flush recessed lights that spread out evenly. A basement gym or workshop gets coverage out to the walls. If a fixture quits, test a spare bulb, try the switch and check the breaker panel.',
+        body: 'Lots of houses around Newtonsville were wired with one ceiling light per room and little more, so our plan covers the whole house instead of one fixture. At the kitchen we aim light down onto the counters and sink. In the family room we pair a soft ceiling layer with accent light for pictures or a bookcase. Bedroom corridors and bedrooms can take flush recessed lights that spread out evenly, and a basement gym or workshop gets coverage out to the walls. Once it’s all in, if a fixture ever quits, test a spare bulb, try the switch and check the breaker panel first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Newtonsville',

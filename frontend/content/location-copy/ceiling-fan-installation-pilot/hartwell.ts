@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'In Hartwell, a railroad suburb platted in 1868, plenty of houses still have their original plaster ceilings. The Census dates the typical home here to 1949, and one in three is older than 1940, so a new fan often goes where an old steel light box is buried in plaster and lath. Roughly two households out of three rent, many in large complexes. We check the box before quoting, tell you if a tightened mount is all it needs, and settle the price before anything is unscrewed.',
+    'In Hartwell, a railroad suburb platted in 1868, plenty of houses still have their original plaster ceilings. The Census dates the typical home here to 1949, and one in three is older than 1940, so a new fan often goes where an old steel light box is buried in plaster and lath. Roughly two households out of three rent, many in large complexes, so the call often comes from an owner or manager. Whoever books, we check the box before quoting, tell you if a tightened mount is all it needs, and settle the price before anything is unscrewed.',
   commonIntro:
     'In the old single homes, the doubles and the apartment blocks, these four fan problems reach us most often in Hartwell.',
   localFaqs: [
     {
       q: 'Does my landlord have to fix a wobbly ceiling fan in Hartwell?',
-      a: 'If the landlord supplied the fan, yes. That duty comes from ORC 5321.04 (A)(4), Ohio’s rule that fixtures a landlord provides stay safe and in working order. Put the problem in writing, because the owner approves and books the repair. We fix fans; the lease is between you two. A remote battery is still yours to try.',
+      a: 'If the landlord supplied the fan, yes. Ohio’s ORC 5321.04 (A)(4) says fixtures a landlord provides must stay safe and in working order, and a wobbling fan falls under that rule. Put the problem in writing, since the owner is the one who approves and books the repair. We fix fans, but the lease is between you two. Small things like a fresh battery in the remote are still yours to try.',
     },
     {
       q: 'Can a fan hang from the plaster ceiling in an older house in Hartwell?',
@@ -27,15 +27,15 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Hartwell',
-        body: 'Pre-war bedrooms in this neighborhood are snug, and a compact fan with a short span leaves them room. A double parlor or a living room running front to back can take a wider one. Where an old room has a tall ceiling, a down rod lowers the blades to where they help; where it’s low, a flush mount keeps heads clear. Pick a fan with a built-in light if the room has a single ceiling fixture. Front porches want a weather-rated model. A top-floor apartment that holds heat is the place for a higher airflow rating.',
+        body: 'Pre-war bedrooms in this neighborhood are snug, so a compact fan with a short span leaves them room, while a double parlor or a living room running front to back can take a wider one. Ceiling height matters as much as floor size: where an old room has a tall ceiling, a down rod lowers the blades to where they help, and where it’s low, a flush mount keeps heads clear. Pick a fan with a built-in light if the room has a single ceiling fixture, since the fan will take that spot. Front porches want a weather-rated model, and a top-floor apartment that holds heat is the place for a higher airflow rating.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Hartwell',
-        body: 'Owners can start here. Snug each blade and the bracket, then clip on the balancing weights from the fan’s carton if it still rocks. A remote that has stopped answering may need a battery, and a fan that won’t run may have its chain pulled to off. In a rental, a tenant can try the battery and the summer-winter switch, but the rest is the landlord’s call. Hanging a fan on an old box in plaster, running new wiring or a switch, working at a tall ceiling, or chasing a hum or hot smell belongs to us, as does Lighting Fixture Installation.',
+        body: 'A few checks are fair game for owners before calling. Snug each blade and the bracket, then clip on the balancing weights from the fan’s carton if it still rocks. A remote that has stopped answering may need a battery, and a fan that won’t run may simply have its chain pulled to off. In a rental, a tenant can try the battery and the summer-winter switch, but the rest is the landlord’s call. Past those checks, the work belongs to us: hanging a fan on an old box in plaster, running new wiring or a switch, working at a tall ceiling, or chasing a hum or hot smell, along with Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Hartwell',
-        body: 'Drafty windows in the older houses let the floor go cold while warm air hangs near the ceiling. Run the fan in reverse at its slowest speed through the heating season and that warmth drifts back down to the chairs. Rooms even out, and the furnace or boiler gets a little help. Mounted on a proper fan box, it’s safe to leave running in January.',
+        body: 'Drafty windows in the older houses let the floor go cold while warm air hangs near the ceiling. A ceiling fan closes that gap: run it in reverse at its slowest speed through the heating season and the warmth drifts back down to the chairs without a breeze on anyone. Rooms even out, and the furnace or boiler gets a little help. Mounted on a proper fan box, the fan is safe to leave running all through January.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Ceiling Fans',

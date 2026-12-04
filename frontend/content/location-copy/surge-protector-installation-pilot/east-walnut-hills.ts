@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'In East Walnut Hills, big houses from around 1900 sit a few blocks from condo towers, and Census figures put roughly half the housing at 1939 or earlier. A panel squeezed into one of those older houses decades ago may have no free space left, so mounting gets worked out before anything else. The same houses often hide renovated kitchens and home offices crammed with circuit boards. We open your panel, say so if a few good strips would cover you, and agree the price before we start.',
+    'In East Walnut Hills, big houses from around 1900 sit a few blocks from condo towers, and Census figures put roughly half the housing at 1939 or earlier. A panel squeezed into one of those older houses decades ago may have no free space left, so mounting the surge protector gets worked out before anything else. It’s worth the trouble, because the same houses often hide renovated kitchens and home offices crammed with circuit boards. We open your panel, say so if a few good strips would cover you, and agree the price before we start.',
   commonIntro:
     'Around DeSales Corner and along Madison Road, these are the four situations that bring us out most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in East Walnut Hills',
-        body: 'An apartment renter, or a condo owner whose most precious electronics are a TV and a laptop, will generally be fine with quality power strips, and we’ll be upfront about that. Anyone in a managed building takes panel work to management. A house with central air, a heat pump and a renovated kitchen is where a panel unit pays its way, and strips stay on the TV and computers as backup. Before buying, rule out breakers that trip often or lights that flicker, since a tired panel or a loose connection can look like surge damage. We check for that first.',
+        body: 'An apartment renter, or a condo owner whose most precious electronics are a TV and a laptop, will generally be fine with quality power strips, and we’ll be upfront about that. Anyone in a managed building takes panel work to management anyway. A house with central air, a heat pump and a renovated kitchen is where a panel unit pays its way, with strips staying on the TV and computers as backup. Before buying, rule out breakers that trip often or lights that flicker, since a tired panel or a loose connection can look like surge damage, and we check for that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in East Walnut Hills',

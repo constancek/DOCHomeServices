@@ -4,7 +4,7 @@ export const campWashington: LocationServiceCopy = {
   localParagraph:
     'In Camp Washington, one tenant’s emergency usually becomes the neighbors’ too, since most people rent in doubles and small apartment buildings strung together by shared drain stacks and supply risers. Close to nine in ten homes were standing by 1939, the Census reports, and about four in five are rented out. We write this page for owners, landlords and the tenants upstairs and downstairs from the leak. Our plumber shuts the flow down, and the owner signs off on a flat price before repairs.',
   emergencyParagraph:
-    'Waste backing out of a stack into a ground-floor flat where children live, or a riser splitting above a neighbor’s bedroom, spreads with each hour. About 100 freezing nights reach Cincinnati in a typical NOAA year, and walls that old do little to keep pipe from cracking. Most buildings in Camp Washington get a plumber the same day, weekends included.',
+    'Waste backing out of a stack into a ground-floor flat where children live, or a riser splitting above a neighbor’s bedroom, spreads with each hour it is left. Cold makes the second one more likely: about 100 freezing nights reach Cincinnati in a typical NOAA year, and walls that old do little to keep pipe from cracking. When either happens, most buildings in Camp Washington get a plumber the same day, weekends included.',
   commonIntro:
     'Old buildings full of renters set the pattern in Camp Washington, and these four emergencies come up most.',
   localFaqs: [
@@ -33,16 +33,16 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Camp Washington',
-        body: 'Shared cast-iron stacks cause most of the other emergencies here. When one clogs or cracks, wastewater comes up in the lowest unit first, through a tub, shower or toilet, while the people upstairs keep draining into it without knowing. Several units backing up together tells us the problem is in the stack or the building’s main. Water heaters in older buildings fail too, and we repair them, replace them or install new tank or tankless units the same day where we can, so tenants are not left without hot water. A sudden pressure loss across a building is another urgent call. We make it safe first.',
+        body: 'Shared cast-iron stacks cause most of the other emergencies here. When one clogs or cracks, wastewater comes up in the lowest unit first, through a tub, shower or toilet, while the people upstairs keep draining into it without knowing. Several units backing up together tells us the problem is in the stack or the building’s main. Water heaters in older buildings fail too, and we repair them, replace them or install new tank or tankless units the same day where we can, so tenants are not left without hot water. A sudden pressure loss across a building is another urgent call, and in every one of these cases we make the building safe first.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Camp Washington',
-        body: 'Renters should phone the landlord or manager straight away, then turn the little valve under the sink or behind the toilet if the water comes from their own fixture. Owners and managers need to know where the building’s main or riser shutoff hides and close it for a split riser. Knock on the doors above and below. Keep kids and pets out of any sewage. If you smell gas, leave and call the gas utility or 911 from outside.',
+        body: 'Renters should phone the landlord or manager straight away, then turn the little valve under the sink or behind the toilet if the water comes from their own fixture. A split riser is a building problem, so owners and managers need to know where the main or riser shutoff hides and close it, then knock on the doors above and below, since those units share the pipe. Keep kids and pets out of any sewage, and if you smell gas, leave and call the gas utility or 911 from outside.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in Camp Washington Call Us for Emergency Plumbing',
     whyParagraph:
-      'Seven days a week, licensed plumbers who cleared background checks answer and reach most buildings in Camp Washington within hours. Water comes off first, the owner gets a flat price that weekends leave alone, and the true failure gets fixed.',
+      'Seven days a week, licensed plumbers who cleared background checks answer the call and reach most buildings in Camp Washington within hours. The water comes off first, then the owner gets a flat price that weekends leave alone, and the true failure behind the leak gets fixed.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems are emergencies for renters and owners in Camp Washington?',

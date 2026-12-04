@@ -31,11 +31,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Lookout',
-        body: 'A pre-war ceiling box in this neighborhood often lacks any grounding conductor, which limits the fixtures that may hang from it. Old switch boxes mostly lack a neutral, so many connected switches sit dark. Each is correctable, and catching them ahead of any fixture order saves trouble. Each visit moves from how a family uses the room, to a wiring sketch, to install and a final test. Should a room need a dedicated circuit or replacement cable, you hear why and what it costs before we begin. Inspection Bureau, Inc. (IBI) reviews the electrical permit we take out where one applies, and every splice meets present code.',
+        body: 'A pre-war ceiling box in this neighborhood often lacks any grounding conductor, which limits the fixtures that may hang from it, and old switch boxes mostly lack a neutral, so many connected switches sit dark. Each is correctable, and catching them ahead of any fixture order saves trouble. That check fits into the way every visit runs, moving from how a family uses the room, to a wiring sketch, to install and a final test. Should a room need a dedicated circuit or replacement cable, you hear why and what it costs before we begin. Every splice meets present code, and Inspection Bureau, Inc. (IBI) reviews the electrical permit we take out where one applies.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Lookout',
-        body: 'LED fixtures use less electricity than incandescent bulbs and run a good deal longer, which pays off in kitchens, family rooms and basements lit late into the evening. In houses this old, plenty of fixtures still hold wasteful bulbs. Converting room by room as you relight keeps the color of light consistent and cuts the chore of changing bulbs high above a stairwell.',
+        body: 'LED fixtures use less electricity than incandescent bulbs and run a good deal longer, which pays off in kitchens, family rooms and basements lit late into the evening. The savings add up in Mount Lookout, because in houses this old plenty of fixtures still hold wasteful bulbs. Converting room by room as you relight keeps the color of light consistent from one fixture to the next, and it cuts the chore of changing bulbs high above a stairwell.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Indoor Lighting',
@@ -52,7 +52,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'Can a pre-war house in Mount Lookout take modern light fixtures?',
-        a: 'Yes, after a look inside the boxes. Older houses here frequently lack grounding at the ceiling and a neutral at the switch. Both get solved, and spotting them before buying fixtures spares you from ordering pieces the box can’t yet support.',
+        a: 'Yes, after a look inside the boxes. Older houses here frequently lack grounding at the ceiling and a neutral at the switch, and modern fixtures and switches often count on having both. Both get solved, and spotting them before buying fixtures spares you from ordering pieces the box can’t yet support.',
       },
     ],
   },

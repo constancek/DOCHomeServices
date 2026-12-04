@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Most fan work in Mount Carmel means a postwar ranch or split-level whose bedroom still carries the shallow box behind a flat glass light. Census figures date the median home to 1973, and roughly one home in four is an apartment in a larger building. That shallow box was sized for a light, not a motor that spins and pulls. We look at it first, admit it when a snug bracket is the whole cure, and fix the price while the old light still hangs.',
+    'Most fan work in Mount Carmel means a postwar ranch or split-level whose bedroom still carries the shallow box behind a flat glass light. Census figures date the median home to 1973, and roughly one home in four is an apartment in a larger building, but in the houses that shallow box is the common thread. It was sized for a light, not a motor that spins and pulls. We look at it first, admit it when a snug bracket is the whole cure, and fix the price while the old light still hangs.',
   commonIntro:
     'Postwar ranches, 1970s split-levels and the larger apartment buildings bring us most fan calls in Mount Carmel.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Carmel',
-        body: 'A screwdriver often does it. Turn every blade screw a little tighter, do the same up at the canopy bracket, and if the fan still rocks, hang the little balancing clip partway out on one blade, then move it around until it steadies. Remotes go dead on batteries more than anything. Confirm the chain and the wall switch are on, and use the slider on the housing to change direction twice a year. Our job starts at a box without fan rating, any new wire or switch, a vaulted room, or a motor that hums, runs hot or flickers lamps. We do recessed lights and fixture swaps too.',
+        body: 'A wobbly fan often needs only a screwdriver. Turn every blade screw a little tighter, do the same up at the canopy bracket, and if the fan still rocks, hang the little balancing clip partway out on one blade, then move it around until it steadies. When the remote goes dead, batteries are the cause more than anything, and it is worth confirming the chain and the wall switch are on before assuming worse. The slider on the housing changes direction, and you should use it twice a year. Our job starts where those fixes stop: a box without fan rating, any new wire or switch, a vaulted room, or a motor that hums, runs hot or flickers lamps. We do recessed lights and fixture swaps too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Carmel',

@@ -4,7 +4,7 @@ export const parkHills: LocationServiceCopy = {
   localParagraph:
     'Park Hills was laid out starting in 1926, and the Census puts its median year built at 1953, so much of the housing went up between the late 1920s and 1959. The mini-splits in them came later, usually serving a finished attic, a back addition or a room the furnace leaves short, and the outdoor box may perch on a sloping lot or a wall bracket. About one home in five dates from 2000 or later. We track down what failed, and you hear the price before we fix anything.',
   emergencyParagraph:
-    'Summers bring about 21 afternoons of 90F or hotter, per the National Weather Service, and a hillside bedroom whose mini-split is dead gets rough for babies, older relatives and anyone ill. Water dripping from the head into a ceiling, or a breaker that trips again, means turn it off. Most calls see us the same day, weekends too.',
+    'Summers bring about 21 afternoons of 90F or hotter, per the National Weather Service, and a hillside bedroom whose mini-split is dead gets rough for babies, older relatives and anyone ill. If water is dripping from the head into a ceiling, or the breaker trips again after a reset, turn the system off and leave it off. Most calls see us the same day, weekends too.',
   commonIntro:
     'In Park Hills, most ductless calls trace back to heads added to houses built before 1960, and this handful leads:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Low batteries in the remote, or a remote set to fan only, stop the head from cooling or heating. Look for a tripped breaker in the panel and a pulled disconnect at the outdoor box. Lift the head’s front panel, wash the screens and dry them. Hillside lots wash leaves and mulch against the outdoor box after rain, so pull them clear. A system knocked out by a power cut often recovers if its breaker sits off briefly and goes back on. Water leaking from the head, frost on the copper, a code that won’t go away or a grinding noise means calling us. We quote the fix, then test.',
+        body: 'Before calling, check the remote, because low batteries or a remote set to fan only will stop the head from cooling or heating. Next look for a tripped breaker in the panel and a pulled disconnect at the outdoor box. The screens matter too, so lift the head’s front panel, wash them and dry them. On hillside lots, rain washes leaves and mulch against the outdoor box, so pull them clear. A system knocked out by a power cut often recovers if its breaker sits off briefly and goes back on. If none of that helps, or you see water leaking from the head, frost on the copper or a code that won’t go away, or you hear a grinding noise, call us. We quote the fix first and test the system once it’s done.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Park Hills',
@@ -38,11 +38,11 @@ export const parkHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Two in three homes in Park Hills are owner-occupied, many built before 1960 and fitted with ductless heads since. Our people are licensed and drug-tested, and you see the flat price before anything starts.',
+      'Two in three homes in Park Hills are owner-occupied, and many of them were built before 1960 and fitted with ductless heads since. The people we send to them are licensed and drug-tested, and you see the flat price before anything starts.',
     sharedFaqs: [
       {
         q: 'What does mini-split repair cost in Park Hills?',
-        a: 'Once we’ve found the fault. Our technician reads the code, tests the system, and quotes a flat rate built on the part and on how hard the head and outdoor box are to reach, which on a steep lot can add work. You okay the price first, and a weekend visit carries no overtime.',
+        a: 'We can name it once we’ve found the fault. Our technician reads the code, tests the system, and quotes a flat rate built on the part and on how hard the head and outdoor box are to reach, which on a steep lot can add work. You okay the price first, and a weekend visit carries no overtime.',
       },
       {
         q: 'Should I keep fixing an older mini-split in Park Hills?',

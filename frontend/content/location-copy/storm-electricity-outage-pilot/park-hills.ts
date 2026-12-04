@@ -33,7 +33,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Park Hills',
-        body: 'In Park Hills, give a fallen wire all the room you can, and assume it is energised. Children and the dog stay in the house, and nobody tugs at a branch that has landed on a line. Ring 911 and the utility before you ring us. A generator must sit outside with its exhaust nowhere near a window or door, and each appliance gets its own cord to it. Hooked to a wall socket or the breaker box with no transfer switch, it feeds the drop backwards and can kill a lineworker. Stop at a single reset of the main breaker. Call in mast damage before you clear the yard.',
+        body: 'In Park Hills, give a fallen wire all the room you can, and assume it is energized. Keep children and the dog in the house, and don’t let anyone tug at a branch that has landed on a line. Ring 911 and the utility before you ring us. If you run a generator, it must sit outside with its exhaust nowhere near a window or door, and each appliance gets its own cord to it, because a generator hooked to a wall socket or the breaker box with no transfer switch feeds the drop backwards and can kill a lineworker. Inside, stop at a single reset of the main breaker. If the mast is damaged, call that in before you clear the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Park Hills',
@@ -42,7 +42,7 @@ export const parkHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Park Hills Call Us After a Storm',
     whyParagraph:
-      'We treat storm calls in Park Hills as emergencies, and our electricians are licensed. You get photos for your insurer, a rebuilt mast, meter base or entrance cable, an inspector met on your behalf and a price agreed first.',
+      'We treat storm calls in Park Hills as emergencies, and our licensed electricians handle the whole repair: a rebuilt mast, meter base or entrance cable, photos for your insurer and an inspector met on your behalf, all at a price agreed first.',
     sharedFaqs: [
       {
         q: 'My neighbours’ lights are on. Why is my house in Park Hills still dark?',

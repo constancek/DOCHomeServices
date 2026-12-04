@@ -4,7 +4,7 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'In Bromley, a river town on low ground beside the Ohio, the worst plumbing calls tend to arrive with high water, when the river pushes back through basement floor drains. More than half the houses were already standing by 1939, according to the Census, and over nine in ten are single detached homes, many with prewar supply and drain lines that can fail with no river involved at all. We get the water stopped, then settle a flat rate with you before any repair.',
   emergencyParagraph:
-    'Floor-drain sewage creeping toward the toys in a basement playroom, or a ruptured line soaking a finished room overhead, grows costlier with each hour. Old pipe along outside walls faces about 100 freezing nights in an average Cincinnati-area year, by NOAA normals. Most of Bromley sees a plumber on the same day, Sundays included.',
+    'Floor-drain sewage creeping toward the toys in a basement playroom, or a ruptured line soaking a finished room overhead, grows costlier with each hour. Winter raises the stakes for old pipe along outside walls, which faces about 100 freezing nights in an average Cincinnati-area year, by NOAA normals. When either happens, most of Bromley sees a plumber on the same day, Sundays included.',
   commonIntro:
     'Low ground, prewar houses and the river explain most of what goes wrong in Bromley, starting with these four.',
   localFaqs: [

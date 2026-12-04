@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Fairfield grew mostly between the 1960s and 1990s, with a median home of 1978 by Census figures, so a house here tends to need an uncomplicated service: drain, flush, anode, relief valve. Apartment buildings hold a big share of homes, and in those each unit usually has its own closet heater standing in a pan, which the landlord or property manager schedules. Renters occupy 36.8% of homes. You agree to the price ahead of time, and we’ll tell you if a tank isn’t worth it.',
+    'Fairfield grew mostly between the 1960s and 1990s, with a median home of 1978 by Census figures, so a house here tends to need an uncomplicated service: drain, flush, anode, relief valve. Renters occupy 36.8% of homes, and apartment buildings hold a big share of the housing; there, each unit usually has its own closet heater standing in a pan, which the landlord or property manager schedules. In a house or a unit, you agree to the price ahead of time, and we’ll tell you if a tank isn’t worth it.',
   commonIntro:
     'In Fairfield, a service call usually starts with one of these:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For houses in Fairfield, a yearly visit makes most sense while the tank is still sound: never flushed, inherited with a purchase, or just starting to pop. Landlords with several units get the most from a scheduled round. Skip it for a tank leaking from its body; flushing won’t help, and the tank has to be replaced. Rusty hot water or a heater near the end of its run gets the same answer: save the money for its replacement. Letting some water out of the drain cock between visits is fine for a handy owner. Once a year is our advice.',
+        body: 'For houses in Fairfield, a yearly visit makes most sense while the tank is still sound: never flushed, inherited with a purchase, or just starting to pop. Landlords with several units get the most from a scheduled round. Skip it for a tank leaking from its body, because flushing won’t help and the tank has to be replaced. Rusty hot water or a heater near the end of its run gets the same answer, and the money is better saved for its replacement. Between our visits, letting some water out of the drain cock is fine for a handy owner, though once a year is still our advice for the full service.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Fairfield',
-        body: 'Storage tanks in Fairfield get the drain-out and anode inspection. Tankless models get descaled: our technician hooks up a small pump, cycles a cleaning solution through the heat exchanger, then cleans the filter where water enters. On electric heaters we test each element and thermostat; on gas, the burner, flue and supply line. Tankless only enters the conversation when you’re replacing a tank and you ask.',
+        body: 'Storage tanks in Fairfield get the drain-out and anode inspection. Tankless models get descaled: our technician hooks up a small pump, cycles a cleaning solution through the heat exchanger, then cleans the filter where water enters. On electric heaters we test each element and thermostat; on gas, the burner, flue and supply line. The visit is about keeping the heater you have in good order, so tankless only enters the conversation when you’re replacing a tank and you ask.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Book Water Heater Maintenance With Us',
     whyParagraph:
-      'From 1970s houses to apartment closets, we service plenty of heaters in Fairfield. Licensed, insured technicians who pass background checks and drug tests, a flat price before we start, and a satisfaction guarantee on the work.',
+      'From 1970s houses to apartment closets, we service plenty of heaters in Fairfield. The technicians we send are licensed and insured and pass background checks and drug tests, you get a flat price before we start, and the work carries a satisfaction guarantee.',
     sharedFaqs: [
       {
         q: 'What does a water heater service cost in Fairfield?',

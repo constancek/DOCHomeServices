@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale is really two places when we replace a water heater. The Green Township side is mostly single-family houses with a median build year of 1959 by Census figures, so a tank swap there is usually a plain basement job. Near Glenway Avenue, inside the city, houses run older, with a median of 1938, and the vent, gas valve and shutoff often get replaced along with the tank. If yours needs only a part, we’ll tell you. The flat price comes first.',
   emergencyParagraph:
-    'Tank leaking: close the cold valve on its top, then its gas or breaker. A gas smell means leaving, switches and pilot untouched, and calling the gas company from the yard. On a carbon monoxide alarm, out first, questions later. Babies, older relatives and anyone ill feel it first. We swap most tanks the same day, weekends included.',
+    'If the tank is leaking, close the cold valve on its top, then shut off its gas or breaker. A gas smell means leaving the house with switches and pilot untouched and calling the gas company from the yard. If a carbon monoxide alarm sounds, get everyone out first and ask questions later, since babies, older relatives and anyone ill feel it first. Once everyone is safe, we swap most tanks the same day, weekends included.',
   commonIntro:
     'Covedale installs are mostly 1950s and 1960s basements, with older houses on the city side. Signs that the tank is done:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Covedale',
-        body: 'Financing is offered for a new water heater in Covedale, with an instant credit decision on approval and no penalty for paying it off early. Because the flat-rate price is agreed before the old tank is disconnected, nobody has to take cold showers while saving up. It works the same on the township side and the city side: one plan, one price.',
+        body: 'Financing is offered for a new water heater in Covedale, with an instant credit decision on approval and no penalty for paying it off early. Because the flat-rate price is agreed before the old tank is disconnected, you know exactly what you are financing, and nobody has to take cold showers while saving up. It works the same on the township side and the city side: one plan, one price.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know where the city line runs through Covedale and which office signs off on each side of it. Licensed, insured, background-checked technicians, a flat price you approve, and a family business since 1993.',
+      'We know where the city line runs through Covedale and which office signs off on each side of it, so the permit is filed with the right one. Our technicians are licensed, insured and background-checked, you approve a flat price, and we have been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What will a new water heater in Covedale cost?',

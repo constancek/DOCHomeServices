@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Before you drag a single branch off the lawn in Mack, phone us about any pulled meter or bent mast, because the queue the morning after a storm forms early. Census figures put the median house here at 1981, and nearly every home is detached and owner-occupied. Newer houses still lose meter boxes when limbs fall on the drop, and surges take out furnace boards. The older ranches add roof masts and aging panels to the list. Every repair is photographed and priced before work.',
+    'Before you drag a single branch off the lawn in Mack, phone us about any pulled meter or bent mast, because the queue the morning after a storm forms early. Census figures put the median house here at 1981, and nearly every home is detached and owner-occupied. Age doesn’t spare a house from storm damage, though: newer houses still lose meter boxes when limbs fall on the drop, and surges take out furnace boards. The older ranches add roof masts and aging panels to the list. Every repair is photographed and priced before work.',
   emergencyParagraph:
-    'Anywhere in Mack, a storm outage shuts off heating or cooling and the sump pump, sometimes while the rain is still heavy. Wires on the ground are a call to 911 and Duke Energy, not an electrician. Bookings pile up the morning after, but most houses in Mack still get an electrician that day, weekends too.',
+    'Anywhere in Mack, a storm outage shuts off heating or cooling and the sump pump, sometimes while the rain is still heavy. Wires on the ground are a call to 911 and Duke Energy, not an electrician. For damage on the house side, bookings pile up the morning after, but most houses in Mack still get an electrician that day, weekends too.',
   commonIntro:
     'Houses from the 1960s through the 1990s make up most of Mack, and these are the storm repairs they need:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Mack',
-        body: 'You notice it first from the couch, with the house next door watching TV and yours silent. That points to something you own. The utility’s part ends at the meter, and the poles, the drop and the meter are theirs. The weatherhead, mast, hardware, meter box and panel are yours, and the box surprises most people in Mack. Crews restore lines, then leave damaged gear switched off. We photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), which handles electrical inspections in Green Township, and set up the reconnect.',
+        body: 'You notice it first from the couch, with the house next door watching TV and yours silent, and that points to something you own. The utility’s part ends at the meter, so the poles, the drop and the meter are theirs, while the weatherhead, mast, hardware, meter box and panel are yours, and the box surprises most people in Mack. Crews restore their lines, then leave damaged gear on your side switched off. We photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), which handles electrical inspections in Green Township, and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Mack',
-        body: 'Count a wire on the ground in the yard or across the road as live until the utility clears it. Stay back, keep the kids and the dog inside, and leave the branches on it alone while 911 and the utility take your first two calls. A portable generator runs on the driveway, away from doors and windows, with appliances plugged directly in, since tying it into the house without a transfer switch can backfeed and kill a lineworker. Once the main has tripped twice, leave it. Then call us before the chainsaw starts.',
+        body: 'Count a wire on the ground in the yard or across the road as live until the utility clears it. Stay back, keep the kids and the dog inside, and leave the branches on it alone while 911 and the utility take your first two calls. If you run a portable generator, it belongs on the driveway, away from doors and windows, with appliances plugged directly in, since tying it into the house without a transfer switch can backfeed and kill a lineworker. Inside, once the main has tripped twice, leave it off. Then call us before the chainsaw starts, while the damage is still where the storm left it.',
       },
       {
         title: 'Surge Damage After a Storm in Mack',
@@ -50,7 +50,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer ask for after storm damage in Mack?',
-        a: 'Mostly photos and a detailed invoice. Damage to the homeowner’s equipment runs through your own insurance policy rather than the utility. We shoot photos before starting and itemise the invoice so an adjuster can follow it. Qualifying homeowners can finance the work.',
+        a: 'Mostly photos and a detailed invoice, since damage to the homeowner’s equipment runs through your own insurance policy rather than the utility. We shoot photos before starting and itemize the invoice so an adjuster can follow it, and qualifying homeowners can finance the work.',
       },
       {
         q: 'How quickly can someone come to Mack after a storm?',

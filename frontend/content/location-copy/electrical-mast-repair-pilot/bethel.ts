@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Calls from Bethel are usually about a bent pipe at the roof edge, a weatherhead leaking at its seal or a drop pulled taut by a fallen branch. Census figures date the median house in the village to 1958, and roughly one in four predates 1940, so a lot of entrance cables and flashings here are original and have sat through many winters. More than half the households rent, many in small apartment buildings. Before anything is unbolted, we walk the entire service entrance and hand you a fixed price.',
+    'Calls from Bethel are usually about a bent pipe at the roof edge, a weatherhead leaking at its seal or a drop pulled taut by a fallen branch. Census figures date the median house in the village to 1958, and roughly one in four predates 1940, so a lot of entrance cables and flashings here are original and have sat through many winters. More than half the households rent, many in small apartment buildings, and owners and landlords get the same process: before anything is unbolted, we walk the entire service entrance and hand over a fixed price.',
   emergencyParagraph:
     'A limb wrenching the pipe off the house, sparking at the weatherhead, or lights dead in half the rooms means we come now. Should a wire be lying in the yard, keep kids and dogs clear and let the power company know, since a fallen line can stay energized. We handle our side same day on most calls, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Bethel',
-        body: 'Duke Energy Ohio’s ownership ends with the line from the pole and the meter itself. From the weatherhead down to the meter box, including the pipe, riser and entrance cable, the parts are yours. Duke pulls the service, our crew usually wraps up the electrical side in a single day, an inspector looks it over, and only after that approval does Duke restore power. Hence the permit and inspection get filed the moment you book.',
+        body: 'Duke Energy Ohio’s ownership ends with the line from the pole and the meter itself. From the weatherhead down to the meter box, including the pipe, riser and entrance cable, the parts are yours, so the repair passes between the utility, our crew and the inspector in turn. Duke pulls the service, our crew usually wraps up the electrical side in a single day, an inspector looks it over, and only after that approval does Duke restore power. Because the approval holds everything up, the permit and inspection get filed the moment you book.',
       },
     ],
     whyTitle: 'Why Property Owners in Bethel Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I budget for mast repair in Bethel?',
-        a: 'We can’t say until we’ve seen the entrance, and then you get one flat figure. Resealing a weatherhead sits at the low end, a new pipe with fresh cable and flashing at the high end, and the permit is folded in. You sign off on it first. Financing is offered to homeowners who qualify.',
+        a: 'We can’t say until we’ve seen the entrance, and then you get one flat figure, with the permit folded in, that you sign off on before work starts. Resealing a weatherhead sits at the low end and a new pipe with fresh cable and flashing at the high end. Financing is offered to homeowners who qualify.',
       },
       {
         q: 'How long are you without power during mast work in Bethel?',
@@ -54,7 +54,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'Do thunderstorms bend service masts?',
-        a: 'They’re the usual culprit. Most of our mast work follows a storm, when a limb lands on the overhead wires or a gale works at the pipe until it leans. A lean that loosens the roof seal lets water in. Your homeowner’s insurer, not the utility, is who you talk to about storm damage on your side.',
+        a: 'They’re the usual culprit. Most of our mast work follows a storm, when a limb lands on the overhead wires or a gale works at the pipe until it leans, and a lean that loosens the roof seal lets water in as well. For storm damage on your side, your homeowner’s insurer, not the utility, is who you talk to.',
       },
     ],
   },

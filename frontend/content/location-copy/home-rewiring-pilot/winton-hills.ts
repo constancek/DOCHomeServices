@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'CMHA owns most of the housing here, at Winton Terrace and Findlater Gardens, and those tenants use CMHA work orders instead of us. Census counts show nearly every household in Winton Hills rents. We rewire for private owners of doubles, townhouses and small buildings. The median home dates from 1955, so many units have ungrounded two-prong outlets and too few circuits for electric heat plus a modern kitchen. We test first, tell the owner if the wiring holds up, and write scope and flat price before any wall opens.',
+    'Census counts show nearly every household in Winton Hills rents, and CMHA owns most of the housing here, at Winton Terrace and Findlater Gardens, where tenants use CMHA work orders instead of us. Our rewiring work is for private owners of doubles, townhouses and small buildings. The median home dates from 1955, so many units have ungrounded two-prong outlets and too few circuits for electric heat plus a modern kitchen. We test first, tell the owner if the wiring holds up, and write scope and flat price before any wall opens.',
   commonIntro:
     'In the private doubles and townhouses of Winton Hills, tenants and owners usually report wiring trouble like this:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Winton Hills',
-        body: 'For a rental owner here, the main payoff is fewer calls that begin with flickering lights or a dead kitchen. Circuits sized for electric heat and a modern kitchen stop overloading. Brittle insulation comes out, cutting the fire risk, since faulty wiring sits among the leading causes of house fires. Grounded receptacles mean tenants stop leaning on adapters. The unit meets current code, the system runs steadier, and there’s capacity for a heat pump, bigger appliances and better lighting. Inspected wiring on record also helps when a double is sold or refinanced.',
+        body: 'For a rental owner here, the main payoff is fewer calls that begin with flickering lights or a dead kitchen, because circuits sized for electric heat and a modern kitchen stop overloading. Brittle insulation comes out, which cuts the fire risk, since faulty wiring sits among the leading causes of house fires, and grounded receptacles mean tenants stop leaning on adapters. Once the unit meets current code, the system runs steadier and there’s capacity for a heat pump, bigger appliances and better lighting. Inspected wiring on record also helps later, when a double is sold or refinanced.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Winton Hills',
-        body: 'Testing tells the owner how much to do, and the building’s age doesn’t. Partial work could be one side of a double, a couple of runs that failed, a kitchen moved onto new dedicated runs, or grounded receptacles replacing the two-prong kind. If first-generation wiring runs through the whole building, or aluminum or knob-and-tube surfaces everywhere, a whole-building price goes beside the partial, with new breakers, the load evened out and a panel upgrade where it’s short. The owner decides. Tenants can press reset on a tripped GFCI first, and a breaker that resets and holds may have been a one-off overload.',
+        body: 'In Winton Hills, testing tells the owner how much rewiring a building needs, and the building’s age doesn’t. When the results point to partial work, that could be one side of a double, a couple of runs that failed, a kitchen moved onto new dedicated runs, or grounded receptacles replacing the two-prong kind. If first-generation wiring runs through the whole building, or aluminum or knob-and-tube surfaces everywhere, a whole-building price goes beside the partial, with new breakers, the load evened out and a panel upgrade where it’s short, and the owner decides between the two. Before anyone calls, tenants can press reset on a tripped GFCI, and a breaker that resets and holds may have been a one-off overload rather than a sign of failing wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Winton Hills',
@@ -40,7 +40,7 @@ export const wintonHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords in Winton Hills Choose Us for Home Rewiring',
     whyParagraph:
-      'Outages get planned with tenants at home, not sprung on them. Grounding and load balance are second nature to our licensed electricians, the work meets current code, and the owner signs a written scope and price before we start.',
+      'In these rentals, outages get planned with tenants at home, not sprung on them. Our licensed electricians treat grounding and load balance as second nature and build the work to current code, and the owner signs a written scope and price before we start.',
     sharedFaqs: [
       {
         q: 'How do you price rewiring for a rental in Winton Hills?',

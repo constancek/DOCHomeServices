@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Mount Healthy is its own small city, and its housing shapes what a cooling checkup looks like. Census figures give a median build year of 1956, with roughly three in ten homes older than 1940, so plenty of air conditioners were bolted onto a basement furnace long after the fact. Half of all homes are rented, so landlords decide on service for many of them. Postwar houses tend to be quicker. We name the flat price first, and when there’s nothing worth doing, you hear that too.',
+    'Mount Healthy is its own small city, and its housing shapes what a cooling checkup looks like. Census figures give a median build year of 1956, with roughly three in ten homes older than 1940, so plenty of air conditioners were bolted onto a basement furnace long after the fact, and those take more time to check than the setups in postwar houses. Half of all homes are rented, so landlords decide on service for many of them. We name the flat price first, and when there’s nothing worth doing, you hear that too.',
   commonIntro:
     'Between the older blocks near Compton Road and the postwar streets, these are what usually prompt a booking:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its fee on an AC with no history, a house you just moved into, a condensate drain that has overflowed, a squeal or buzz that wasn’t there before, or bedrooms that won’t cool as well as the living room. Landlords with a handful of rentals in town get the most out of a yearly round. It isn’t needed on equipment serviced within the year that runs as it should. Equipment that already blows warm or frosts up belongs with AC Repair. If we’ve advised replacing it, hold onto that money for the new system. Yearly is our usual advice.',
+        body: 'It earns its fee on an AC with no history, a house you just moved into, a condensate drain that has overflowed, a squeal or buzz that wasn’t there before, or bedrooms that won’t cool as well as the living room. Landlords with a handful of rentals in town get the most out of a yearly round, and yearly is our usual advice. It isn’t needed on equipment serviced within the year that runs as it should. Equipment that already blows warm or frosts up is past a tune-up and belongs with AC Repair, and if we’ve advised replacing it, hold onto that money for the new system.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Healthy',
@@ -40,7 +40,7 @@ export const mountHealthy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Book AC Maintenance With Us',
     whyParagraph:
-      'From pre-war houses to postwar ones and rentals, we service the full spread of cooling systems in this city. Licensed, insured technicians, background checks and drug tests for all staff, and pricing fixed beforehand.',
+      'From pre-war houses to postwar ones and rentals, we service the full spread of cooling systems in this city. The technicians who do it are licensed and insured, every staff member has passed a background check and drug test, and the price is fixed before work starts.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for AC maintenance in Mount Healthy?',

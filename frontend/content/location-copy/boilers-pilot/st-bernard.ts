@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'St. Bernard grew up around Procter & Gamble’s Ivorydale plant, and about a third of its homes, 32.6% by Census figures, were built in 1939 or earlier, when a boiler and radiators were the usual setup. Newer houses here, which pull the median to 1955, mostly run forced air, and those owners want furnace repair. Doubles make up a big share of the village, so we often work on one boiler serving two families. We find the fault and agree the price with you before work starts.',
   emergencyParagraph:
-    'On NOAA’s normals CVG sees roughly 100 freezing nights a year. A St. Bernard double that loses its boiler on one of them can leave two families cold, and the risk is highest for babies, older relatives and anyone ill. Radiator pipes can freeze if it lasts. Same-day service covers most no-heat calls, weekends too.',
+    'On NOAA’s normals CVG sees roughly 100 freezing nights a year. A double in St. Bernard that loses its boiler on one of them can leave two families cold, and the risk is highest for babies, older relatives and anyone ill. If the outage drags on, the radiator pipes themselves can freeze. Same-day service covers most no-heat calls, weekends too.',
   commonIntro:
     'St. Bernard boiler calls come from its older houses and its many two-family buildings. What comes up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in St. Bernard?',
-        body: 'The boiler nameplate settles the age question; the house can’t. Worn circulators, zone valves, igniters and expansion tanks are routine swaps on a boiler that’s otherwise sound. A seeping section or heat exchanger, or repairs every winter, is when a new-boiler price goes next to the repair quote. In a St. Bernard double, one boiler is two households’ heat, so the yearly tune-up earns its keep: about 60 to 90 minutes cleaning the burner, testing the expansion tank and pressure, tracing seeps, checking the flue, proving safety controls and bleeding radiators upstairs and down.',
+        body: 'The boiler nameplate settles the age question, because the house can’t. On a boiler that’s otherwise sound, worn circulators, zone valves, igniters and expansion tanks are routine swaps. A seeping section or heat exchanger, or repairs every winter, is when a new-boiler price goes next to the repair quote. In a St. Bernard double, one boiler is two households’ heat, so the yearly tune-up earns its keep by catching those problems before they leave both units cold: about 60 to 90 minutes cleaning the burner, testing the expansion tank and pressure, tracing seeps, checking the flue, proving safety controls and bleeding radiators upstairs and down.',
       },
     ],
     whyTitle: 'Why St. Bernard Homeowners and Landlords Call Us',
     whyParagraph:
-      'Most St. Bernard homes are owner-occupied, but the doubles mean plenty of landlords too. Each technician is licensed, insured, background-checked and drug-tested, and no work starts until you approve the flat-rate price.',
+      'Most St. Bernard homes are owner-occupied, but the doubles mean plenty of landlords too, and both get the same standard from us. Each technician is licensed, insured, background-checked and drug-tested, and no work starts until you approve the flat-rate price.',
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in St. Bernard?',

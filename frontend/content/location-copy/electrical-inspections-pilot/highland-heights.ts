@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of dead outlets in Highland Heights apartments come back with one button. Find the GFCI, which may be in a bathroom or the kitchen rather than the room that went dark, and reset it. A breaker that tripped when a space heater and a hair dryer shared a circuit, then held after reset, was simply overloaded. Book us if the tripping repeats, outlets feel warm, lights waver in more than one room, or cords snake under rugs to reach the far wall. Owners selling a 1970s or 1980s house book us too. Findings come in writing.',
+        body: 'Plenty of dead outlets in apartments in Highland Heights come back with one button. Find the GFCI, which may be in a bathroom or the kitchen rather than the room that went dark, and reset it. A breaker that tripped when a space heater and a hair dryer shared a circuit, then held after reset, was simply overloaded. Book us if the tripping repeats, outlets feel warm, lights waver in more than one room, or cords snake under rugs to reach the far wall. Owners selling a 1970s or 1980s house book us too, and either way the findings come in writing.',
       },
       {
         title: 'Inspection, Repair or Rewire in Highland Heights?',
@@ -44,7 +44,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'What do you check during the inspection?',
-        a: 'We open the panel and look at each breaker and its wire, test the ground and bonding, then go room by room checking outlets, switches and GFCI and AFCI protection. Exposed cable in a basement or attic gets a look, and so does smoke alarm power. Apartments: your unit and its panel only.',
+        a: 'We open the panel and look at each breaker and its wire, test the ground and bonding, then go room by room checking outlets, switches and GFCI and AFCI protection. Exposed cable in a basement or attic gets a look, and so does smoke alarm power. In an apartment, we check your unit and its panel only.',
       },
       {
         q: 'Do I have to hire you to make the repairs?',

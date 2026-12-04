@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'On both banks of the Great Miami, Hamilton has a deep stock of old houses, and more than a quarter of them predate 1940 by Census count, with a citywide median of 1956. Tall plaster ceilings in German Village, Dayton Lane and Rossville are lovely under a chandelier, but the box above often was sized for a single bare bulb, and a ground is often missing. Almost half of all homes are rented. Your electrician opens that box and tests the feed first, then writes up a flat price.',
+    'On both banks of the Great Miami, Hamilton has a deep stock of old houses, and more than a quarter of them predate 1940 by Census count, with a citywide median of 1956. Tall plaster ceilings in German Village, Dayton Lane and Rossville are lovely under a chandelier, but the box above often was sized for a single bare bulb, and a ground is often missing. Almost half of all homes are rented, so the owner is often the one approving that work. Your electrician opens that box and tests the feed first, then writes up a flat price.',
   commonIntro:
     'In Hamilton, these four lighting jobs come our way most.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Hamilton',
-        body: 'Brass chandeliers and big etched-glass pendants are heavy, so each one hangs from a box listed to bear it, braced between joists, never from the shallow pan an early builder left. Blades on a fixture mean a fan-support box. Around German Village and Rossville the oldest ceilings can lack any grounding conductor, and we bring one in before certain metal fixtures go up. Lighting a room that has always been dark takes fished cable, a new switch and, in most Butler County towns, a permit. Plaster and oak trim get spared, and openings get patched.',
+        body: 'Brass chandeliers and big etched-glass pendants are heavy, so each one hangs from a box listed to bear it, braced between joists, never from the shallow pan an early builder left. A fixture with blades gets a fan-support box for the same reason, since a fan adds motion to the weight. Around German Village and Rossville the oldest ceilings can lack any grounding conductor, and we bring one in before certain metal fixtures go up. Lighting a room that has always been dark is a bigger job: it takes fished cable, a new switch and, in most Butler County towns, a permit. Through all of it, plaster and oak trim get spared, and any openings get patched.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Hamilton',
-        body: 'LED fixtures cast a steady glow on little power, stay cool and almost never need a bulb, which matters when the ceiling is high. Dining rooms in older houses here deserve light focused on the table. A redone kitchen with an island wants ceiling light plus pendants, and a long upper hall reads better with two or three small fixtures than one weak one.',
+        body: 'LED fixtures cast a steady glow on little power, stay cool and almost never need a bulb, which matters when the ceiling is high. In the older houses here, where the light sits matters as much as the bulb. Dining rooms deserve light focused on the table, a redone kitchen with an island wants ceiling light plus pendants, and a long upper hall reads better with two or three small fixtures than one weak one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Light Fixtures',

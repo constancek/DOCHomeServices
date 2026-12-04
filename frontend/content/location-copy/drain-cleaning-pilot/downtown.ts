@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'In Downtown, a drain call almost always comes from a unit in a large building, where the kitchen or bath line ties into a stack shared with other floors. Census figures show roughly seven in ten homes sit in buildings of fifty or more units, and close to nine in ten are rented. Some are pre-war conversions with cast-iron stacks, others towers finished since 2010. This page is for condo owners, associations and managers, and for tenants, who report clogs to management. Work starts after the flat rate is approved.',
+    'In Downtown, a drain call almost always comes from a unit in a large building, where the kitchen or bath line ties into a stack shared with other floors. Census figures show roughly seven in ten homes sit in buildings of fifty or more units, and close to nine in ten are rented. The buildings vary in age as well: some are pre-war conversions with cast-iron stacks, others towers finished since 2010. This page is for condo owners, associations and managers, and for tenants, who report clogs to management. Work starts after the flat rate is approved.',
   emergencyParagraph:
     'When a shared stack backs up, sewage can surface in a tub or toilet several floors down. That is a health risk, worst for small children and anyone with a weak immune system, and it spreads into drywall. The Metropolitan Sewer District asks for backups to be reported within 48 hours. Most are cleared the same day, weekends included.',
   commonIntro:

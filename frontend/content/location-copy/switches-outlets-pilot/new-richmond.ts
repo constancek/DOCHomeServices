@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newRichmond: LocationServiceCopy = {
   localParagraph:
-    'Most outlet calls we take are from houses younger than the village of New Richmond. Census figures date a third of homes to 2000 or later, with the median at 1986, so owners usually want a GFCI added in a garage, USB ports by the coffee maker, or a dedicated line for a workshop. One house in eight is pre-1940, and those were built for a lamp per wall, not a charging station. We test first, say so when a reset did the trick, and quote before starting.',
+    'Most outlet calls we take are from houses younger than the village of New Richmond. Census figures date a third of homes to 2000 or later, with the median at 1986, so owners usually want a GFCI added in a garage, USB ports by the coffee maker, or a dedicated line for a workshop. One house in eight is pre-1940, and those were built for a lamp per wall, not a charging station, so they tend to need more than a new device. Whatever the age, we test first, say so when a reset did the trick, and quote before starting.',
   emergencyParagraph:
     'In New Richmond, a cover plate gone brown and hot, a switch that shocks you, or a breaker that snaps off again after a reset can’t wait. Kill that circuit only if the panel is somewhere dry. If there’s smoke or flame, get outside and call 911. A visit that same day is normal for most calls, weekends included.',
   commonIntro:
@@ -29,15 +29,15 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in New Richmond',
-        body: 'Ask an electrician what a GFCI does and you’ll hear about balance. Power leaves on the hot wire and should return, all of it, on the neutral. If some fails to return, it has slipped out another way, possibly through your hand, and the GFCI opens the circuit before that can hurt you. Water itself isn’t what it senses; water simply makes those escapes common. Code wants that protection at kitchen counters, bathrooms, garages, basements and outdoor receptacles. In New Richmond, basements close to the river and garages on newer houses need it most. A USB outlet earns its place next to a nightstand or the coffee maker.',
+        body: 'Ask an electrician what a GFCI does and you’ll hear about balance. Power leaves on the hot wire and should return, all of it, on the neutral. If some fails to return, it has slipped out another way, possibly through your hand, and the GFCI opens the circuit before that can hurt you. Water itself isn’t what it senses; water simply makes those escapes common. Code wants that protection at kitchen counters, bathrooms, garages, basements and outdoor receptacles, and in New Richmond, basements close to the river and garages on newer houses need it most. A USB outlet is a different sort of upgrade, a convenience rather than a safety device, and it earns its place next to a nightstand or the coffee maker.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in New Richmond',
-        body: 'In New Richmond, several dead outlets often trace back to one tripped GFCI, usually in a bathroom, the garage, the basement or by the back door. Push its reset button and see if power returns. If not, open the panel and find any breaker resting off or halfway. A wall switch might also be feeding that outlet, so flick the ones nearby. Remember that USB ports and smart switches are add-ons for convenience and won’t cure a fault. Warmth at the plate, a buzz, brown marks, sparks, or a breaker that won’t hold after one reset all mean leaving it for us.',
+        body: 'In New Richmond, several dead outlets often trace back to one tripped GFCI, usually in a bathroom, the garage, the basement or by the back door, because one GFCI can protect every outlet wired after it. Push its reset button and see if power returns. If it doesn’t, open the panel and look for any breaker resting off or halfway, and flick the wall switches nearby too, since one of them might be feeding that outlet. USB ports and smart switches are add-ons for convenience and won’t cure a fault, so swapping in a new device won’t bring back a dead circuit. Warmth at the plate, a buzz, brown marks, sparks, or a breaker that won’t hold after one reset all point to trouble inside the wall, and those mean leaving it for us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in New Richmond',
-        body: 'In New Richmond, adding outlets to a house starts with a test of the panel and the runs behind the walls. A full panel or tired wiring gets named on the quote and priced as its own line beside the outlets, with Electrical Panel Replacement covering one and Home Rewiring the other. You pick what happens. All of it meets code, and Clermont County Building Inspection gets the permit from us where one is required.',
+        body: 'In New Richmond, adding outlets to a house starts with a test of the panel and the runs behind the walls. If the panel is full or the wiring is tired, we name it on the quote and price it as its own line beside the outlets, with Electrical Panel Replacement covering one and Home Rewiring the other. You pick what happens. All of it meets code, and Clermont County Building Inspection gets the permit from us where one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Switches and Outlets',

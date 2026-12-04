@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Aurora has a deep stock of old houses: Census figures show 38.8% were built in 1939 or earlier. In those, the water heater tends to live in a basement corner, venting through an old flue, with shutoff valves that predate the tank. Plenty of homes sit in two- to four-unit buildings with a tank per unit, often in a closet, and 36.1% of homes are rented. Gas service is common. We pin down what failed and quote a flat price before any work.',
+    'Aurora has a deep stock of old houses: Census figures show 38.8% were built in 1939 or earlier. In those, the water heater tends to live in a basement corner, venting through an old flue, with shutoff valves that predate the tank. Plenty of homes sit in two- to four-unit buildings with a tank per unit, often in a closet, and 36.1% of homes are rented. Gas service is common in both kinds of building, which puts the burner and venting on our list. We pin down what failed and quote a flat price before any work.',
   emergencyParagraph:
-    'Leak at the tank: shut the cold supply valve above it, then the gas cock or breaker. Smelling gas, leave, don’t touch a switch, and call Aurora Utilities, which supplies gas here, from outside. A carbon monoxide alarm means everyone out first. Children, older relatives and anyone ill feel a cold tap hardest. Usually same day, weekends too.',
+    'If the tank is leaking, shut the cold supply valve above it, then the gas cock or breaker. If you smell gas, leave without touching a switch and call Aurora Utilities, which supplies gas here, from outside. A carbon monoxide alarm means everyone goes out first. Children, older relatives and anyone ill feel a cold tap hardest, and we usually handle it the same day, weekends too.',
   commonIntro:
     'Pre-1940 houses and small apartment buildings make up a lot of Aurora, and gas service is common. These are the usual calls:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Aurora?',
-        body: 'Pay attention to the water heater’s age, not the house’s. A pre-1940 Aurora house might have a tank installed a few years back, and a thermocouple, gas valve or relief valve on it is a repair. Leaks from the tank body mean replacement, and we price that alongside any repair so you decide. In old basements we also check the flue and the shutoff valve, which often date from earlier installs and may need replacing with the tank. We pull the permit where one is needed. For rentals, the owner gets both prices.',
+        body: 'Pay attention to the water heater’s age, not the house’s. A pre-1940 house in Aurora might have a tank installed a few years back, and a thermocouple, gas valve or relief valve on it is a repair. Leaks from the tank body mean replacement, and we price that alongside any repair so you decide. In old basements we also check the flue and the shutoff valve, which often date from earlier installs and may need replacing with the tank, and we pull the permit where one is needed. For rentals, the owner gets both prices.',
       },
     ],
     whyTitle: 'Why Aurora Homeowners and Landlords Call Us for Water Heater Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Day Heights is single houses from the 1940s through the 1970s, and that shapes the inspection. Census figures put the median home at 1969, with 25.6% built from 1940 to 1959. Panels from those years were small, and many houses have only a circuit or two per room. Fuel oil still heats 8.1% of homes, and owners moving off oil to a heat pump add a big electric load. We check whether the panel can take it and quote any work before starting.',
+    'Day Heights is single houses from the 1940s through the 1970s, and that shapes the inspection. Census figures put the median home at 1969, with 25.6% built from 1940 to 1959. Panels from those years were small, and many houses have only a circuit or two per room, which leaves little slack for new loads. Heating brings the biggest of those: fuel oil still heats 8.1% of homes, and owners moving off oil to a heat pump add a big electric load. We check whether the panel can take it and quote any work before starting.',
   commonIntro:
     'Every home counted in Day Heights is a single house, most of them from the 1960s and 1970s. What we find:',
   localFaqs: [
@@ -16,7 +16,7 @@ export const dayHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Day Heights. What does Ohio require?',
-      a: 'Ohio Revised Code 5321.04 (A)(4) holds landlords responsible for keeping the electrical fixtures they provide in safe repair. A written report between tenants tells you what passes and what needs fixing before the next lease. Ask tenants to put problems in writing. We look at circuits, not leases.',
+      a: 'Ohio Revised Code 5321.04 (A)(4) holds landlords responsible for keeping the electrical fixtures they provide in safe repair. A written report between tenants tells you what passes and what needs fixing before the next lease, and asking tenants to put problems in writing keeps that record going while they live there. Our part is the circuits, not the lease itself.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every dead outlet calls for an electrician. When the garage, kitchen or a bathroom goes quiet at a few receptacles, look for a GFCI that tripped; one device often protects the others downstream. A breaker that flipped once and stayed on after you reset it can be left alone. Try a new bulb, and see whether a wall switch runs that outlet. Inspections make sense when flicker shows up on several circuits, the house still has two-prong outlets in most rooms, cords stand in for wiring, or a 1950s or 1960s Day Heights house is about to change hands after years without electrical work.',
+        body: 'Not every dead outlet calls for an electrician. When the garage, kitchen or a bathroom goes quiet at a few receptacles, look for a GFCI that tripped, because one device often protects the others downstream. A breaker that flipped once and stayed on after you reset it can be left alone. It’s also worth trying a new bulb and seeing whether a wall switch runs that outlet. Inspections make sense when flicker shows up on several circuits, the house still has two-prong outlets in most rooms, cords stand in for wiring, or a 1950s or 1960s house in Day Heights is about to change hands after years without electrical work.',
       },
       {
         title: 'Inspection, Repair or Rewire in Day Heights?',

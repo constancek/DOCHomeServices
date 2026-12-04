@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'In Bridgetown, the typical house went up around 1962, per Census figures, and nine in ten are lived in by their owners. Those houses often came with one stoop light and a lamp by the garage, and the patio or deck out back arrived later with no wiring of its own. Most sit on their own lots off Bridgetown Road and the side streets of Green Township. We meter the circuit, walk the property with you and settle a price before a shovel or drill comes out.',
+    'In Bridgetown, the typical house went up around 1962, per Census figures, and nine in ten are lived in by their owners. Most sit on their own lots off Bridgetown Road and the side streets of Green Township, and they often came with one stoop light and a lamp by the garage, while the patio or deck out back arrived later with no wiring of its own. We meter the circuit, walk the property with you and settle a price before a shovel or drill comes out.',
   commonIntro:
     'Green Township owners mostly ask us to fix the dark front of the house and the unlit patio behind it, and the signs below come up again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Bridgetown',
-        body: 'A house built around the middle of the last century needs work on two fronts. The structure carries line-voltage fixtures, which means the stoop light, a side-door lamp and any motion-activated security light covering the back lawn. The ground carries low-voltage pieces, such as driveway path lights, patio step lights and accent spots on the shrubs, all fed by a 12-volt transformer. Fixtures we install outdoors carry wet-location ratings, because rain finds its way into indoor hardware quickly. LED replacements trim what the yard costs to light and outlive older bulbs. If a lamp quits, first try the bulb, the breaker and any tripped GFCI.',
+        body: 'A house built around the middle of the last century needs work on two fronts. The structure carries line-voltage fixtures, which means the stoop light, a side-door lamp and any motion-activated security light covering the back lawn. The ground carries low-voltage pieces, such as driveway path lights, patio step lights and accent spots on the shrubs, all fed by a 12-volt transformer. Fixtures we install outdoors carry wet-location ratings, because rain finds its way into indoor hardware quickly. LED replacements trim what the yard costs to light and outlive older bulbs, and if a lamp quits anyway, first try the bulb, the breaker and any tripped GFCI.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Bridgetown',
@@ -52,7 +52,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'Why put low-voltage lights in the yard rather than standard fixtures?',
-        a: 'Lights down in the soil around the drive, beds and trees are safer and cheaper to run on a 12-volt transformer than on house current. Standard line-voltage fixtures stay on the building, at the stoop, side door and security positions, each on the right circuit.',
+        a: 'Low-voltage is safer and cheaper to run for lights down in the soil around the drive, beds and trees, because a 12-volt transformer feeds them instead of house current. Standard line-voltage fixtures still have their place on the building itself, at the stoop, side door and security positions, each on the right circuit.',
       },
     ],
   },

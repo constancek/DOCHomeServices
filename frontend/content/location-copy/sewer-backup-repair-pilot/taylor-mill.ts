@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'In Taylor Mill, about four in five homes are detached houses, by Census figures, so a backup usually traces to one family’s own lateral. Close to a third are mid-century, and their long clay or cast-iron laterals often cross beneath mature trees whose roots find the joints. Another big group went up in the two decades before 2000, where congealed grease is the likelier culprit. Our scope tells which. You agree to a written flat figure before a single pipe is touched.',
+    'In Taylor Mill, about four in five homes are detached houses, by Census figures, so a backup usually traces to one family’s own lateral. Close to a third are mid-century, and their long clay or cast-iron laterals often cross beneath mature trees whose roots find the joints. Another big group went up in the two decades before 2000, where congealed grease is the likelier culprit. Running our scope down the line tells us which of the two you have, and you agree to a written flat figure before a single pipe is touched.',
   emergencyParagraph:
-    'When sewage wells up from a basement drain or tub, it’s contaminated, so children and pets need to stay away. Shut off showers, the washer and flushing until the line is open again. Should it keep rising with the main shutoff safely in reach, close it. In Taylor Mill, backup calls usually see a plumber that day, weekends included.',
+    'When sewage wells up from a basement drain or tub, it’s contaminated, so children and pets need to stay away. Shut off showers, the washer and flushing until the line is open again, since water sent down upstairs only comes back up at the lowest drain. Should it keep rising with the main shutoff safely in reach, close it. In Taylor Mill, backup calls usually see a plumber that day, weekends included.',
   commonIntro:
     'Across the mid-century and newer houses of Taylor Mill, a lateral in trouble tends to give one of these signs first.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Taylor Mill',
-        body: 'Roots cause most of the trouble in the mid-century houses of Taylor Mill, where long clay or cast-iron laterals pass beneath mature trees and every joint is a doorway. Houses from the 1980s and 1990s lean toward grease, as year after year of kitchen fat narrows the bore until one heavy day shuts it. Any line of either age can sink into a belly that pools water and collects solids, and older pipe can split or cave in. The public sewer is sometimes the real problem. The camera goes first, since every cause wants a different repair.',
+        body: 'Roots cause most of the trouble in the mid-century houses of Taylor Mill, where long clay or cast-iron laterals pass beneath mature trees and every joint is a doorway. Houses from the 1980s and 1990s lean toward grease, as year after year of kitchen fat narrows the bore until one heavy day shuts it. Any line of either age can sink into a belly that pools water and collects solids, and older pipe can split or cave in. Sometimes the lateral is fine and the public sewer is the real problem. With that many possible causes, the camera goes first, since every cause wants a different repair.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Taylor Mill',
-        body: 'In Taylor Mill, the camera rides in through the cleanout first, and its picture plays on a screen right beside you. Roots meet a cutting cable, fat meets the jetter, and then a second run of the camera inspects the pipe past the blockage. A failed pipe means you see a written flat figure before soil is disturbed. Walls that are still whole can often take a liner instead of a trench, and a caved or parted length gets renewed. You find out whether the fault is yours or on the public side of the lot line, and we film the finished lateral.',
+        body: 'In Taylor Mill, the camera rides in through the cleanout first, and its picture plays on a screen right beside you. Roots meet a cutting cable, fat meets the jetter, and then a second run of the camera inspects the pipe past the blockage. If that run shows a failed pipe, the repair depends on what is left of it: walls that are still whole can often take a liner instead of a trench, while a caved or parted length gets renewed. Either way, you see a written flat figure before soil is disturbed. You also find out whether the fault is yours or on the public side of the lot line, and we film the finished lateral.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Taylor Mill',
-        body: 'A cable carves a slot through roots and leaves the rest in the joint, or slips through fat without scraping the wall. Neither one fixes a dip. That’s why the line closes again on its usual timetable. Homeowners in Taylor Mill who have paid for snaking over and over were sold relief, not an explanation. The camera shows what’s really inside, and that tells us what to fix.',
+        body: 'A cable carves a slot through roots and leaves the rest in the joint, or slips through fat without scraping the wall, and neither one fixes a dip in the pipe. Whatever caused the clog is still there afterward, so the line closes again on its usual timetable. Homeowners in Taylor Mill who have paid for snaking over and over were sold relief, not an explanation. The camera shows what’s really inside, and that tells us what to fix.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'How much does sewer backup repair cost in Taylor Mill?',
-        a: 'The cause decides it. Cutting roots from a long mid-century lateral is a different scale of job from renewing a collapsed stretch under a driveway. A phone quote would only change at the house, so we skip guessing. After the camera, you approve a written flat figure, and financing helps qualifying homeowners.',
+        a: 'The cause decides it. Cutting roots from a long mid-century lateral is a different scale of job from renewing a collapsed stretch under a driveway, and a phone quote would only change once we saw the house, so we skip guessing. After the camera shows which job you have, you approve a written flat figure, and financing helps qualifying homeowners.',
       },
       {
         q: 'Will my yard in Taylor Mill have to be dug up?',

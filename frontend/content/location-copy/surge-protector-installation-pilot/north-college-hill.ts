@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Most houses in North College Hill are detached and went up in the 1940s and 1950s, with a median of 1952 in Census figures and a quarter even older. Panels from that period were often modest, and many have since been loaded with an air conditioner, a newer furnace and kitchen upgrades, which is exactly the equipment surges damage. Over four in ten households rent, so landlords often decide. Our first job is opening the panel. We’ll say if strips are enough, and you see the price before work.',
+    'Most houses in North College Hill are detached and went up in the 1940s and 1950s, with a median of 1952 in Census figures and a quarter even older. Panels from that period were often modest, and many have since been loaded with an air conditioner, a newer furnace and kitchen upgrades, which is exactly the equipment surges damage. Over four in ten households rent, so landlords often make the call. Whoever books, our first job is opening the panel, and we’ll say if strips are enough, with the price in front of you before work.',
   commonIntro:
     'Mid-century houses carrying modern equipment show these signs most in North College Hill.',
   localFaqs: [
     {
       q: 'Should landlords add surge protection to rentals in North College Hill?',
-      a: 'It depends on what you supply. A rental with central air, a furnace and appliances you own has more exposed to surges. Ohio’s ORC 5321.04 obliges landlords to keep the electrical fixtures they furnish safe and working. Tenants are free to use plug-in strips. We install surge protection and leave leases to you.',
+      a: 'It depends on what you supply. A rental with central air, a furnace and appliances you own has more exposed to surges, and Ohio’s ORC 5321.04 obliges landlords to keep the electrical fixtures they furnish safe and working, so guarding that equipment at the panel can make sense. Tenants are free to add plug-in strips for their own things. We install surge protection and leave leases to you.',
     },
     {
       q: 'Is a panel from the 1950s in North College Hill too small for a surge protector?',
@@ -27,11 +27,11 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in North College Hill',
-        body: 'Grid switching and heavy appliances cycling send small surges through a house all day, and those wear things out faster than lightning ever does. Since the 1950s, plenty of houses in North College Hill have picked up central air, a modern furnace and appliances with screens, each with a control board that takes those jolts. A unit at the panel drains the extra voltage to ground before it spreads. It guards the HVAC, helps appliances and electronics last longer, reduces the risk of a fire from a spike and supports any smart devices you’ve added. Storms bring less worry.',
+        body: 'Grid switching and heavy appliances cycling send small surges through a house all day, and those wear things out faster than lightning ever does. Since the 1950s, plenty of houses in North College Hill have picked up central air, a modern furnace and appliances with screens, each with a control board that takes those jolts. A unit at the panel drains the extra voltage to ground before it spreads to them. That guards the HVAC, helps appliances and electronics last longer, reduces the risk of a fire from a spike and supports any smart devices you’ve added, so a storm rolling in brings less worry too.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in North College Hill',
-        body: 'For tenants, the right buy is usually a pair of good strips for the TV and computer, and we’ll say so instead of selling something only the owner can approve. Owners are different once the house carries central air, a furnace, screen-equipped appliances and a lot of connected equipment, and protection at the panel then makes sense, with strips staying on the sensitive pieces. In houses from the 1940s and 1950s, nuisance trips or flicker can be worn wiring rather than surges, and we check for that first. A strip that has absorbed a big hit could be doing nothing now.',
+        body: 'For tenants, the right buy is usually a pair of good strips for the TV and computer, and we’ll say so instead of selling something only the owner can approve. Owners are different once the house carries central air, a furnace, screen-equipped appliances and a lot of connected equipment, and protection at the panel then makes sense, with strips staying on the sensitive pieces. In houses from the 1940s and 1950s, nuisance trips or flicker can be worn wiring rather than surges, and we check for that first. The strips you already own deserve a look too, because one that has absorbed a big hit could be doing nothing now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in North College Hill',

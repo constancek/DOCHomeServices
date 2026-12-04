@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Almost every home in Dry Run is an owner-occupied detached house, and Census figures put the median at 1986. Panels that age usually still work, so a replacement here tends to start with a plan, such as an EV charger, a pool, a heat pump or an addition. Houses from the 1970s are the exception, and their panels can be full before anything new goes in. We go through the panel and meter base, tell you if a new circuit or breaker is enough, and lock the price first.',
   emergencyParagraph:
-    'Most panel work can wait for a booked day. A hot-plastic smell, a panel that buzzes or is warm, scorch marks, or a breaker that won’t reset can’t; we come the same day on most calls, weekends included. Keep off a wet panel; touch breakers only when dry. With smoke or fire, get out and call 911.',
+    'Most panel work can wait for a booked day, but a hot-plastic smell, a panel that buzzes or is warm, scorch marks, or a breaker that won’t reset can’t, and we come the same day on most calls, weekends included. Until then, keep off a wet panel and touch breakers only when they are dry. With smoke or fire, get out and call 911.',
   commonIntro:
     'Most houses in Dry Run were built between the 1970s and the 2000s, and these are the signs that lead owners to a new panel:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Dry Run',
-        body: 'In houses this new, the check often ends in a repair. A single breaker that has failed, one hot connection, or a circuit with a fault can be fixed with the panel left alone, and a planned load sometimes fits on a new circuit or a subpanel. We move to replacement when there’s no room for what you need, the panel shows heat damage, or that make’s breakers can’t be bought anymore. Each path gets its own price. Worth doing before you call is resetting the tripped breaker once and walking the house for a GFCI outlet that has popped, since one outdoor or garage GFCI may cut power elsewhere.',
+        body: 'In houses this new, the check often ends in a repair. A single breaker that has failed, one hot connection, or a circuit with a fault can be fixed with the panel left alone, and a planned load sometimes fits on a new circuit or a subpanel. We move to replacement when there’s no room for what you need, the panel shows heat damage, or that make’s breakers can’t be bought anymore, and each path gets its own price. Before you call, though, reset the tripped breaker once and walk the house for a GFCI outlet that has popped, since one outdoor or garage GFCI may cut power elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Dry Run',
-        body: 'We size the panel to the house’s current load plus the project ahead, whether that’s a pool, a charger or an addition, not to the panel that came with the house. A larger panel can also need a new meter base or service line, which changes the scope. The electric utility disconnects and reconnects power at the meter. The IBI permit and final inspection come with the job.',
+        body: 'We size the panel to the house’s current load plus the project ahead, whether that’s a pool, a charger or an addition, not to the panel that came with the house. A larger panel can also need a new meter base or service line, which changes the scope, and on swap day the electric utility disconnects and reconnects power at the meter. The IBI permit and final inspection come with the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Electrical Panel Replacement',
@@ -50,11 +50,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'What signs show a panel in Dry Run needs replacing?',
-        a: 'Frequent trips, lights that dim when the air or a pool pump starts, a burning smell, a warm or buzzing panel, or no free spaces for the circuit your project needs. In the 1970s houses here, a full panel is the usual reason; in newer ones, it’s a big new load.',
+        a: 'Frequent trips, lights that dim when the air or a pool pump starts, a burning smell, a warm or buzzing panel, or no free spaces for the circuit your project needs. What brings it on depends on the house: in the 1970s houses here, a full panel is the usual reason, while in newer ones it’s a big new load.',
       },
       {
         q: 'Should I try replacing my panel myself in Dry Run?',
-        a: 'No. Power from the meter stays live until the utility disconnects it, and a panel change needs a permit and an IBI inspection. Leave it to a licensed electrician. We arrange the shutoff, install the panel and handle the inspection from start to finish.',
+        a: 'No. Power from the meter stays live until the utility disconnects it, and a panel change needs a permit and an IBI inspection, so the work belongs with a licensed electrician. We arrange the shutoff, install the panel and handle the inspection from start to finish.',
       },
     ],
   },

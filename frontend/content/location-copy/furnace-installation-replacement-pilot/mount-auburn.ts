@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Up the hill from downtown, swapping a furnace in Mount Auburn means cellars dug under 19th-century brick. Census figures date 56.6% of homes to 1939 or before, and renters fill 66.9% of them. Many old units still vent up the masonry flue. Go high efficiency and the exhaust moves to plastic pipe through the foundation wall, a condensate line gets run to a floor drain, and a water heater stranded alone in that flue may want a liner. Expect a firm figure first, or a cheaper fix if one exists.',
+    'Up the hill from downtown, swapping a furnace in Mount Auburn means working in cellars dug under 19th-century brick. Census figures date 56.6% of homes to 1939 or before, and renters fill 66.9% of them. Many old units in those cellars still vent up the masonry flue, and that changes when you go high efficiency: the exhaust moves to plastic pipe through the foundation wall, a condensate line gets run to a floor drain, and a water heater stranded alone in that flue may want a liner. Whichever way you go, expect a firm figure first, or a cheaper fix if one exists.',
   emergencyParagraph:
-    'January nights bottom out near 23F on National Weather Service normals, hard on an infant or frail grandparent. If you smell gas, walk out without touching switches or pilots and ring the gas company from the street. A CO alarm sends people out. We swap a dead or red-tagged furnace that day on most calls, weekends too, when it’s stocked.',
+    'January nights bottom out near 23F on National Weather Service normals, which is hard on an infant or frail grandparent in a house without heat. If you smell gas, walk out without touching switches or pilots and ring the gas company from the street, and if a CO alarm sounds, everyone goes out. When the furnace is stocked, we swap a dead or red-tagged one that day on most calls, weekends too.',
   commonIntro:
     'Below 19th-century rowhouses and in the closets of rented flats, these are what tip owners from patching toward a new furnace:',
   localFaqs: [
     {
       q: 'What can I do if my landlord refuses to replace a dead furnace in Mount Auburn?',
-      a: 'Put it on paper to the owner and save your copy. City rules say a rental whose heat the tenant can’t adjust must hold 70F or more once outdoor air has sat under 60F for a whole day. Leases are between you and the owner; we only do the installing, once the owner hires us.',
+      a: 'Put it on paper to the owner and save your copy, because the city backs you up: a rental whose heat the tenant can’t adjust must hold 70F or more once outdoor air has sat under 60F for a whole day. Leases are between you and the owner, so our part starts once the owner hires us to do the installing.',
     },
     {
       q: 'Does a new furnace vent on Prospect Hill need city approval in Mount Auburn?',
@@ -46,7 +46,7 @@ export const mountAuburn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a new furnace cost in Mount Auburn?',
-        a: 'A single flat number, given after we see the cellar and agreed by you before anything starts. Fuel type, the size your heat loss calls for, flue work, duct condition and the route down to the basement all move it. Payment plans exist for anyone who would rather spread it out.',
+        a: 'A single flat number, given after we see the cellar and agreed by you before anything starts. It depends on what we find down there: fuel type, the size your heat loss calls for, flue work, duct condition and the route down to the basement all move it. Payment plans exist for anyone who would rather spread it out.',
       },
       {
         q: 'Should I repair or replace my furnace in Mount Auburn?',

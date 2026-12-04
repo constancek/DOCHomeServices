@@ -27,11 +27,11 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Southgate',
-        body: 'Fixtures we unscrew in Southgate are often period pieces from the 1970s or 1980s, frosted glass and brass trim included. Should one go dark, borrow a bulb from a working lamp, click the toggle and scan your breakers. Any dimmer on that circuit should be a version made for LED bulbs. Once the canopy drops, we judge the box, the splices and the ground, and anything off code is put right on the spot. The new light is fastened flat to the ceiling, connected and flipped on and off a few times.',
+        body: 'Fixtures we unscrew in Southgate are often period pieces from the 1970s or 1980s, frosted glass and brass trim included. Should one go dark, borrow a bulb from a working lamp, click the toggle and scan your breakers before deciding the fixture itself has failed, and make sure any dimmer on that circuit is a version made for LED bulbs. When we replace it, we judge the box, the splices and the ground once the canopy drops, and anything off code is put right on the spot. The new light is fastened flat to the ceiling, connected and flipped on and off a few times.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Southgate',
-        body: 'Hidden hardware, not the canopy, holds a fixture up. Dining chandeliers and other weighty glass want a box whose listing covers them, and light kits hung beneath fan blades want fan-rated support. Prewar houses in Southgate may have plaster ceilings with no ground at all, so that is sorted before certain fixtures are mounted. A spot that has never had a light, such as a bedroom wired only for a lamp, needs new cable, maybe a switch, and in most places around here a permit. We pull the permit where one is needed.',
+        body: 'Hidden hardware, not the canopy, holds a fixture up. Dining chandeliers and other weighty glass want a box whose listing covers them, and light kits hung beneath fan blades want fan-rated support. Prewar houses in Southgate may have plaster ceilings with no ground at all, so that is sorted before certain fixtures are mounted. A spot that has never had a light, such as a bedroom wired only for a lamp, needs new cable, maybe a switch, and in most places around here a permit, which we pull where one is needed.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Southgate',
@@ -48,7 +48,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'How long will my light fixture installation take?',
-        a: 'Usually one visit covers it. A straight condo swap moves fast. A prewar house with several fixtures, no ground or a brand-new location runs longer, since there are more connections to make and test before we pack the van.',
+        a: 'Usually one visit covers it. A straight condo swap moves fast, while a prewar house with several fixtures, no ground or a brand-new location runs longer, since there are more connections to make and test before we pack the van.',
       },
       {
         q: 'Are LED light fixtures worth it for my home?',

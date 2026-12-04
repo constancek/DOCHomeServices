@@ -52,7 +52,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Will a hot tub mean panel work for a building in Pendleton?',
-        a: 'In the older buildings, often yes. If there’s no space or spare capacity for the spa breaker, that’s sorted before anything else. We inspect the panel, explain each option and its price, and you choose before work begins.',
+        a: 'In the older buildings, often yes. The spa needs a breaker of its own, and if the panel has no space or spare capacity for it, that gets sorted before anything else. We inspect the panel, explain each option and its price, and you choose before work begins.',
       },
     ],
   },

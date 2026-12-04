@@ -246,7 +246,7 @@ export default function MoldPreventionRemediationPage() {
               water damage restoration
             </Link>{' '}
             for the full process. Where a hidden leak is feeding the growth,{' '}
-            <Link href="/services/leak-detection" className="font-semibold text-brand-600 underline">
+            <Link href="/services/leak-detection-repair" className="font-semibold text-brand-600 underline">
               leak detection
             </Link>{' '}
             comes first.

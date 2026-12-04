@@ -31,7 +31,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Villa Hills, book the tune-up for a system nobody kept paperwork on, a house you moved into this spring, a damp floor by the furnace, a fresh rattle, or a room that won’t keep pace. It makes no sense for a system we serviced in the past year that still behaves. If the AC has quit cooling or frost is building on its lines, you want AC Repair. If we’ve already recommended replacing it, hold the money for AC Installation & Replacement. Window units are outside what we service. Owners can handle filters, keep shrubs trimmed off the condenser and keep returns clear. A yearly visit is plenty.',
+        body: 'In Villa Hills, book the tune-up for a system nobody kept paperwork on, a house you moved into this spring, a damp floor by the furnace, a fresh rattle, or a room that won’t keep pace. It makes no sense for a system we serviced in the past year that still behaves. If the AC has quit cooling or frost is building on its lines, you want AC Repair. If we’ve already recommended replacing it, hold the money for AC Installation & Replacement. Window units are outside what we service. Owners can handle filters, keep shrubs trimmed off the condenser and keep returns clear, and with that upkeep in place, a yearly visit is plenty.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Villa Hills',
@@ -44,7 +44,7 @@ export const villaHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price an AC tune-up in Villa Hills?',
-        a: 'We quote a flat rate before we start. The type of system and how tight the furnace room or the condenser spot is decide it. Anything else we find, a tired capacitor for example, gets its own number and waits until you okay it.',
+        a: 'We quote a flat rate before we start, and it is set by the type of system and how tight the furnace room or the condenser spot is. Anything else we find during the tune-up, a tired capacitor for example, gets its own number and waits until you okay it.',
       },
       {
         q: 'What month should I book AC maintenance?',

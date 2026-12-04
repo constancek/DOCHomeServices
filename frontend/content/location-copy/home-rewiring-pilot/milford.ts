@@ -8,11 +8,11 @@ export const milford: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We plan to sell our house in Milford. Should the wiring be updated first?',
-      a: 'Get it tested before you list. A buyer’s inspector is likely to write up two-prong outlets, a fuse panel or signs of aluminum branch wire, and those notes can slow a sale. Often grounded receptacles and a couple of new circuits settle it. Up-to-date wiring also helps resale value.',
+      a: 'Get it tested before you list. A buyer’s inspector is likely to write up two-prong outlets, a fuse panel or signs of aluminum branch wire, and those notes can slow a sale. Often grounded receptacles and a couple of new circuits settle it, and wiring brought up to date also helps resale value.',
     },
     {
       q: 'The river put water in our basement in Milford. Can we turn the power back on?',
-      a: 'Keep any circuit that got wet switched off until it’s tested. Receptacles, wire and panels that sat in floodwater corrode and can fail well after they look fine. National Weather Service notes put low areas between Main Street and the Little Miami under water at 21 feet on the gauge at Milford.',
+      a: 'Keep any circuit that got wet switched off until it’s tested, because receptacles, wire and panels that sat in floodwater corrode and can fail well after they look fine. If your basement sits on the low ground near the river, that is the area the National Weather Service describes: its notes put low areas between Main Street and the Little Miami under water at 21 feet on the gauge at Milford.',
     },
     {
       q: 'I rent in Milford and the lights keep flickering. Who handles it?',
@@ -35,7 +35,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Milford',
-        body: 'We let the readings choose the job instead of the deed. Smaller jobs often mean a few worn-out runs, a single bedroom, two fresh lines feeding the kitchen counters, or three-prong grounded receptacles taking over from the old two-prong kind. If the house never got past its first wiring, or the tester finds knob-and-tube or aluminum throughout, a whole-house figure goes beside the smaller one, with new breakers, loads spread evenly and a larger panel if the present one has no space left. Pick whichever suits you. A fuse box sitting on healthy wire sometimes needs nothing more than a new panel.',
+        body: 'We let the readings choose the job instead of the deed. Smaller jobs often mean a few worn-out runs, a single bedroom, two fresh lines feeding the kitchen counters, or three-prong grounded receptacles taking over from the old two-prong kind. If the house never got past its first wiring, or the tester finds knob-and-tube or aluminum throughout, a whole-house figure goes beside the smaller one, with new breakers, loads spread evenly and a larger panel if the present one has no space left, and you pick whichever suits you. Sometimes the panel is the whole answer: a fuse box sitting on healthy wire may need nothing more than a new panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Milford',

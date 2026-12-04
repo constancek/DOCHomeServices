@@ -4,7 +4,7 @@ export const southFairmount: LocationServiceCopy = {
   localParagraph:
     'Along Queen City Avenue and Harrison Avenue, most houses predate the Second World War. Census figures date the median one to 1938, with nearly three in four standing before 1940, so rust inside galvanized risers and scale inside cast-iron stacks is what our plumbers fight here. Roughly six in ten households are renters, many in big apartment blocks, so owners, landlords and tenants, who tell management first, all read this page. Nothing gets cut until you have seen the bad pipe and signed off on a written flat rate.',
   emergencyParagraph:
-    'A split supply pipe behaves like an open tap inside the plaster. It keeps soaking joists, flooring and the flat underneath until somebody turns the main valve, so find yours now. Lingering damp breeds mold, which is rough on asthmatic lungs. A plumber from us reaches a burst pipe in South Fairmount within the same day, Saturday and Sunday too.',
+    'A split supply pipe behaves like an open tap inside the plaster, soaking joists, flooring and the flat underneath until somebody turns the main valve, so find yours now. The harm outlasts the leak, because lingering damp breeds mold, which is rough on asthmatic lungs. A plumber from us reaches a burst pipe in South Fairmount within the same day, Saturday and Sunday too.',
   commonIntro:
     'Old iron and steel announce their failure in fairly predictable ways around South Fairmount, and these four turn up most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in South Fairmount',
-        body: 'One sweating coupling, a seized gate valve or a short rotten nipple is a repair, and the healthy steel and iron stay. Where a length is split end to end, crushed or eaten paper-thin, we cut back to sound pipe and replace it, because clamping it would only chase the leak. A buried drain under the cellar floor can sometimes be renewed with trenchless gear, but only when its route makes that practical. If rot shows in every riser and stack, a full repipe beats a dozen visits. The quote is written first, permits are pulled when code calls for them, and new pipe is pressure-checked before we pack.',
+        body: 'One sweating coupling, a seized gate valve or a short rotten nipple is a repair, and the healthy steel and iron around it stay in place. Where a length is split end to end, crushed or eaten paper-thin, we cut back to sound pipe and replace that section, because clamping it would only chase the leak a few inches along. A buried drain under the cellar floor can sometimes be renewed with trenchless gear, but only when its route makes that practical, so we check the run before suggesting it. If rot shows in every riser and stack, a full repipe beats a dozen visits patching one failure after another. Whichever way it goes, the quote is written first, permits are pulled when code calls for them, and new pipe is pressure-checked before we pack.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in South Fairmount',

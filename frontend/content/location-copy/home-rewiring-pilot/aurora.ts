@@ -31,11 +31,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Aurora',
-        body: 'What the meter finds sets the scope. Partial work covers a handful of failing branch circuits, one room, new kitchen lines, or swapping ungrounded receptacles for grounded ones. Should old cable, knob-and-tube or aluminum be spread across the house, we also price a complete rewire, which brings new breakers, evened-out circuits and a larger panel where the present one is full. Either price can be the right one, and the decision is yours. A GFCI can quietly trip and take other outlets with it, so check those first. After any flooding, every circuit that got wet gets metered before anything else.',
+        body: 'What the meter finds sets the scope. Partial work covers a handful of failing branch circuits, one room, new kitchen lines, or swapping ungrounded receptacles for grounded ones. Should old cable, knob-and-tube or aluminum be spread across the house, we also price a complete rewire, which brings new breakers, evened-out circuits and a larger panel where the present one is full. Either price can be the right one, and the decision is yours. Before blaming the wiring for a dead outlet, check the GFCIs, since one can quietly trip and take other outlets with it. After any flooding, every circuit that got wet gets metered before anything else.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Aurora',
-        body: 'Nobody in the family has to move out. We rewire one room after another, give a warning before each outage, and the scope names which walls and ceilings get opened. Permit and inspection are arranged by us. In the downtown historic district, outside changes like a new service mast may need the Aurora Historic Preservation Commission to sign off first, and we ask before starting.',
+        body: 'Nobody in the family has to move out. We rewire one room after another and give a warning before each outage, and the scope names which walls and ceilings get opened, so you know what to clear ahead of time. We arrange the permit and inspection as well. In the downtown historic district, outside changes like a new service mast may need the Aurora Historic Preservation Commission to sign off first, and we ask before starting.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const aurora: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in Aurora?',
-        a: 'Testing comes first, then one flat figure. What moves it is the house’s size, the count of circuits, the work of fishing cable behind old plaster or newer drywall, and whether the panel stays. A partial job comes in well under a full rewire.',
+        a: 'Testing comes first, then one flat figure. What moves it is the house’s size, the count of circuits, the work of fishing cable behind old plaster or newer drywall, and whether the panel stays. If only part of the house needs it, a partial job comes in well under a full rewire.',
       },
       {
         q: 'Can we live in our house during a rewire in Aurora?',

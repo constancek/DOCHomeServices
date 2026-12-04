@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Most Dayton heat pumps work alongside a gas furnace, and the furnace takes the load when the weather turns bitter. Census figures put gas heat at 62.7% of homes and electricity at 35.2%, though that electric share also includes baseboard and electric furnaces. Close to half of Dayton’s houses predate 1940, so every heat pump in them was retrofitted long after the house was built. On a call we check the outdoor unit and the furnace controls as one system and quote before touching anything.',
+    'Most heat pumps in Dayton work alongside a gas furnace, which takes the load when the weather turns bitter. Census figures put gas heat at 62.7% of homes and electricity at 35.2%, though that electric share also includes baseboard and electric furnaces. Close to half of Dayton’s houses predate 1940, so every heat pump in them was retrofitted long after the house was built. Because the two machines share the heating, on a call we check the outdoor unit and the furnace controls as one system and quote before touching anything.',
   emergencyParagraph:
-    'NOAA’s count at the airport gives the Cincinnati area about 100 nights a year at freezing or below, and an old Dayton house loses its warmth fast on one of them. Infants, elderly parents and anyone sick notice first. We repair heat pumps and dual fuel controls, same day on most calls, weekends included.',
+    'NOAA’s count at the airport gives the Cincinnati area about 100 nights a year at freezing or below, and an old house in Dayton loses its warmth fast on one of them once the heat pump stops. Infants, elderly parents and anyone sick feel that drop first, so we treat a dead system as urgent and repair heat pumps and dual fuel controls same day on most calls, weekends included.',
   commonIntro:
     'Dayton heat pump calls split between pre-war houses where a heat pump was paired with the gas furnace and the city’s apartment and condo buildings. These four come up most:',
   localFaqs: [
     {
       q: 'Do I need a permit to replace a heat pump in Dayton?',
-      a: 'Yes. Kentucky requires a permit to replace a heat pump, and for Dayton the HVAC inspector works out of the Campbell County office in Newport. We pull the permit and book the inspection as part of a replacement. A repair on the unit you already have is priced and done on the visit.',
+      a: 'Yes. Kentucky requires a permit to replace a heat pump, and for Dayton the HVAC inspector works out of the Campbell County office in Newport. We pull the permit and book the inspection as part of a replacement. If the unit you already have only needs a repair, that work is priced and done on the visit.',
     },
     {
       q: 'I live on Sixth Avenue in Dayton. Does the historic district affect a heat pump replacement?',
@@ -29,7 +29,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start with the thermostat in a Dayton dual fuel house: heat, not cool or off. Pull a filter that looks clogged. Two breakers matter, one for the outdoor unit and one for the air handler, and both belong on. Keep snow and leaves raked off the outdoor coil. During defrost you’ll see steam, a skin of frost and an outdoor fan that rests a few minutes; none of that is a fault. Warm air again means you can skip the visit. Book us when ice keeps growing, the auxiliary light never goes out or the outdoor unit grinds. We explain and price the fault before work, then test.',
+        body: 'Start with the thermostat in a dual fuel house in Dayton: it should be on heat, not cool or off. Pull a filter that looks clogged. Two breakers matter, one for the outdoor unit and one for the air handler, and both belong on. Keep snow and leaves raked off the outdoor coil. During defrost you’ll see steam, a skin of frost and an outdoor fan that rests a few minutes, and none of that is a fault. Warm air again means you can skip the visit. Book us when ice keeps growing, the auxiliary light never goes out or the outdoor unit grinds, and we’ll explain and price the fault before work, then test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Dayton?',

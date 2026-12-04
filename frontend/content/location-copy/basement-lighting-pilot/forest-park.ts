@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Brighter basements in Forest Park often start at the panel, since so many lower levels here still hang the lights, the furnace blower and the washer off one breaker. Warner-Kanter opened the first homes in 1956, and Census figures put the median at 1969, so the typical basement is a 1960s or 1970s poured box, paneled or tiled later with a few fixtures. About a quarter of homes are apartments; this page is for the houses. We read the ceiling and circuit, then price it.',
+    'Brighter basements in Forest Park often start at the panel, since so many lower levels here still hang the lights, the furnace blower and the washer off one breaker. That traces back to when they were built. Warner-Kanter opened the first homes in 1956, and Census figures put the median at 1969, so the typical basement is a 1960s or 1970s poured box, paneled or tiled later with a few fixtures. About a quarter of homes are apartments; this page is for the houses. We read the ceiling and circuit, then price it.',
   commonIntro:
     'In the paneled rec rooms and utility basements across Forest Park, these four are the usual starting point.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Forest Park',
-        body: 'When we redo a paneled rec room in Forest Park, recessed LED usually takes over from the few surface globes the room started with. The housings sit inside the ceiling, so headroom under the ductwork stays put, and with careful spacing the paneling and corners get lit as well as the middle of the floor. LED holds the same output for years, draws much less power than the bulbs it replaces and runs cool. We go from how the room is used to the ceiling height, spot marks, cable runs, mounting, a test and a code check.',
+        body: 'When we redo a paneled rec room in Forest Park, recessed LED usually takes over from the few surface globes the room started with. The housings sit inside the ceiling, so headroom under the ductwork stays put, and with careful spacing the paneling and corners get lit as well as the middle of the floor. LED holds the same output for years, draws much less power than the bulbs it replaces and runs cool. We work in order, starting from how the room is used, then checking the ceiling height, marking the spots, running cable, mounting, testing and finishing with a code check.',
       },
       {
         title: 'Basement Lighting Layouts in Forest Park',
@@ -44,11 +44,11 @@ export const forestPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of basement lighting in Forest Park?',
-        a: 'How many fixtures you want, how the room is laid out, whether we drill bare joists or work around paneling and tiles, and whether the lights need their own breaker. You get a single flat quote first, and qualifying homeowners can finance it.',
+        a: 'The price comes down to how many fixtures you want, how the room is laid out, whether we drill bare joists or work around paneling and tiles, and whether the lights need their own breaker. You get a single flat quote covering all of that first, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can you light our basement in Forest Park in one visit?',
-        a: 'Usually. Most installs are done within a day, and the utility side with bare joists goes quickest. A paneled or drywall ceiling on the family side takes longer, because we fish cable above it or open a few small holes and patch them.',
+        a: 'Usually. Most installs are done within a day, and the utility side goes quickest because its bare joists leave the cable easy to run. A paneled or drywall ceiling on the family side takes longer, because we have to fish cable above it or open a few small holes and patch them afterward.',
       },
       {
         q: 'Do better basement lights add value to a house in Forest Park?',

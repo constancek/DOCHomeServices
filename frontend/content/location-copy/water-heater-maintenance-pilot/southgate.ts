@@ -12,7 +12,7 @@ export const southgate: LocationServiceCopy = {
     },
     {
       q: 'I rent in Southgate and the hot water gives out fast. What can I do?',
-      a: 'Write to your landlord; the heater is theirs, so they arrange its service. A thick sediment layer is often the reason, and draining helps more often than not. We service water heaters, not leases, and we deal with the owner. If the building shares one large heater, management makes the call.',
+      a: 'Write to your landlord, because the heater is theirs and they arrange its service. A thick sediment layer is often why the hot water gives out fast, and draining it helps more often than not. We service water heaters, not leases, so we deal with the owner, and if the building shares one large heater, management makes the call.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Southgate',
-        body: 'The visit opens with the heater drained and the grit rinsed from its floor. All water carries minerals that sink and harden there, and the burner or elements then heat through the layer: that’s the knocking, and why hot water fades early. We pull the anode, a rod there to corrode in the tank’s place, and quote a new one if little is left. The relief valve is cycled and its pipe inspected. On gas we look at the flame, pilot, vent and gas line; on electric, the elements and thermostats. In old houses the original spigot gets babied; in apartments, the pan gets checked. Any fix is priced first.',
+        body: 'The visit opens with the heater drained and the grit rinsed from its floor. All water carries minerals that sink and harden there, and the burner or elements then heat through the layer, which causes the knocking and is why hot water fades early. We pull the anode, a rod there to corrode in the tank’s place, and quote a new one if little is left. The relief valve is cycled and its pipe inspected. On gas we look at the flame, pilot, vent and gas line, and on electric, the elements and thermostats. In old houses the original spigot gets babied, in apartments the pan gets checked, and any fix is priced first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -48,7 +48,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater in Southgate be serviced?',
-        a: 'Yearly is the norm. Knocking or rumbling before then is a reason to look sooner, since sediment is building on the bottom. Landlords often schedule the whole building at once so no unit gets missed.',
+        a: 'Yearly is the norm for a tank in Southgate, but the heater can tell you when it needs attention earlier. Knocking or rumbling before the year is up is a reason to look sooner, since that sound means sediment is building on the bottom. Landlords often schedule the whole building at once so no unit gets missed.',
       },
       {
         q: 'Can I drain the heater myself between visits?',

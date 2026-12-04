@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'In Millvale, most residents rent, and about a third live in public housing, so a new AC is nearly always decided by the housing authority or a private landlord rather than the tenant. A lot of homes are 1950s townhomes, many of them renovated in recent years, and most heat with electricity, so the equipment being replaced is often a heat pump handling summer and winter. Private owners get a flat figure before work, and when a repair will carry the unit, we tell them.',
   emergencyParagraph:
-    'July’s normal high is 86F (National Weather Service), and in hotter stretches a broken AC is serious for tenants living with an elderly relative, a baby or someone with breathing trouble. Tell management or your landlord right away. A unit that smells burnt or keeps tripping its breaker should stay off. Owners can usually get same-day replacement, weekends included.',
+    'July’s normal high is 86F (National Weather Service), and in hotter stretches a broken AC is serious for tenants living with an elderly relative, a baby or someone with breathing trouble, so tell management or your landlord right away. Until it is looked at, a unit that smells burnt or keeps tripping its breaker should stay off. Owners can usually get same-day replacement, weekends included.',
   commonIntro:
     'Rented townhomes and small apartment buildings account for most AC replacements in Millvale. Owners and tenants tend to report these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Millvale, and When a Repair Will Do',
-        body: 'Owners should weigh the unit itself; a 1950s townhome can have a perfectly good recent heat pump. When a fairly new system loses one part, say a weak capacitor, a burnt contactor, a dead fan motor or a slow leak at a fitting, we repair it and quote only that. Replacing pays off once the compressor is gone, the coil weeps refrigerant, one apartment generates call after call, parts are no longer made, or tenants stay hot after each fix. Planning it for spring beats an emergency swap in an occupied unit mid-July. Owners see both prices together.',
+        body: 'Owners should weigh the unit itself, since a 1950s townhome can have a perfectly good recent heat pump. When a fairly new system loses one part, say a weak capacitor, a burnt contactor, a dead fan motor or a slow leak at a fitting, we repair it and quote only that. Replacing pays off once the compressor is gone, the coil weeps refrigerant, one apartment generates call after call, parts are no longer made, or tenants stay hot after each fix. When replacement is the answer, planning it for spring beats an emergency swap in an occupied unit mid-July. Owners see both prices together and can weigh them side by side.',
       },
       {
         title: 'Choosing the Right New AC in Millvale',
@@ -41,7 +41,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Millvale',
-        body: 'Owners can finance a replacement. An instant credit decision comes with approval, and an early payoff carries no penalty. With the flat price approved up front, a tenant isn’t sweating in a dead unit while the owner sorts out cash flow. Landlords with several townhomes or apartments due for new air conditioners can finance them as one job and have the installs scheduled back to back.',
+        body: 'Owners can finance a replacement, with an instant credit decision at approval and no penalty for paying it off early. Paired with a flat price approved up front, that means a tenant isn’t sweating in a dead unit while the owner sorts out cash flow. Landlords with several townhomes or apartments due for new air conditioners can finance them as one job and have the installs scheduled back to back.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Millvale Choose Us for AC Installation',

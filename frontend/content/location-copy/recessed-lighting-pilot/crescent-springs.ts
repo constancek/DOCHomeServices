@@ -31,11 +31,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Crescent Springs',
-        body: 'Under blown-in attic insulation, only an IC-rated housing, meaning one rated for contact, belongs there, and we air-seal it so conditioned air stays downstairs. Stacked condos are different. That ceiling may be a rated fire barrier, so we design around keeping it intact. Next comes the circuit. Adding cans usually calls for a load calculation, sometimes a fresh home run from the panel, and we route around whatever wiring the builder left. Bare basement joists make for quick work; finished drywall asks for patient fishing. Permits get pulled wherever one applies.',
+        body: 'Under blown-in attic insulation, only an IC-rated housing, meaning one rated for contact, belongs there, and we air-seal it so conditioned air stays downstairs. Stacked condos are different, because that ceiling may be a rated fire barrier, so we design around keeping it intact. With the housings settled, the circuit comes next. Adding cans usually calls for a load calculation, sometimes a fresh home run from the panel, and we route around whatever wiring the builder left. Bare basement joists make for quick work, while finished drywall asks for patient fishing, and permits get pulled wherever one applies.',
       },
       {
         title: 'LED Recessed Lighting by Room in Crescent Springs',
-        body: 'Over condo countertops, LED downlights throw clean, shadow-free light right where the knife meets the board. Bathrooms get a wet-listed trim above the tub. Down in a finished lower level, slim LED wafers hug the drywall and keep headroom. Adjustable gimbal trims can graze a bookcase or kitchen cabinets. LED draws less power than older bulbs and rarely needs replacing, so ladders stay in the garage.',
+        body: 'Over condo countertops, LED downlights throw clean, shadow-free light right where the knife meets the board. Each room asks for something a little different: bathrooms get a wet-listed trim above the tub, and down in a finished lower level, slim LED wafers hug the drywall and keep headroom. Where you want to show something off, adjustable gimbal trims can graze a bookcase or kitchen cabinets. Whichever fixtures you pick, LED draws less power than older bulbs and rarely needs replacing, so ladders stay in the garage.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Crescent Springs Choose Us for Recessed Lighting',

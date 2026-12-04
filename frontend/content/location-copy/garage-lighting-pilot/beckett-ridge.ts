@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Started on Beckett family farmland in the 1970s, Beckett Ridge is a planned community around a golf course, and Census figures put its median home at 1990. Builders of that era gave the attached two-car garage one ceiling box, usually beside the opener, and left the second bay to the headlights. Roughly a quarter of homes here are townhouses or condos, and owners occupy most of them. Our first questions are what happens in your garage and which breaker feeds it; a flat quote follows before any tools come out.',
+    'Started on Beckett family farmland in the 1970s, Beckett Ridge is a planned community around a golf course, and Census figures put its median home at 1990. Builders of that era gave the attached two-car garage one ceiling box, usually beside the opener, and left the second bay to the headlights. Roughly a quarter of homes here are townhouses or condos, and owners occupy most of them. Our first questions are what happens in your garage and which breaker feeds it, since those answers decide the fixtures and the wiring, and a flat quote follows before any tools come out.',
   commonIntro:
     'Across Beckett Ridge, these are the garage complaints we hear most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Beckett Ridge',
-        body: 'Shop fixtures and slim LED panels make up most of what we hang in garages in Beckett Ridge. Swapping the builder’s fixture for LED buys more brightness per unit of electricity, a housing that stays cool, and years without climbing up for a replacement. Attached isn’t heated, though. NOAA records the January normal low at CVG near 23°F, and cheap LEDs stall below their rating, so every one we install carries a cold rating. Pick something around 4000K for a crisp bay. If one quits, a fresh bulb, the switch, the breaker and a tripped GFCI deserve a look. Our walk-through covers uses, existing wiring, spacing, mounting and testing.',
+        body: 'Shop fixtures and slim LED panels make up most of what we hang in garages in Beckett Ridge. Swapping the builder’s fixture for LED buys more brightness per unit of electricity, a housing that stays cool, and years without climbing up for a replacement. An attached garage still isn’t heated, though. NOAA records the January normal low at CVG near 23°F, and cheap LEDs stall below their rating, so every one we install carries a cold rating. For a crisp bay, pick something around 4000K. If one quits later, a fresh bulb, the switch, the breaker and a tripped GFCI deserve a look first. Our walk-through covers uses, existing wiring, spacing, mounting and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Beckett Ridge',
-        body: 'Back when most of these houses went up, the garage light went wherever the opener rail ended, not where anyone works. Several fixtures spread across both bays light the cars, the storage shelving and a bench against the rear wall evenly, which one brighter fixture cannot. With fewer shadows, bikes, golf bags and the step up into the laundry room are easier to see. If your association asks for approval first, get it before we schedule. Expect a few hours for most installs, more when the wiring is harder to reach.',
+        body: 'Back when most of these houses went up, the garage light went wherever the opener rail ended, not where anyone works. Several fixtures spread across both bays light the cars, the storage shelving and a bench against the rear wall evenly, which one brighter fixture cannot. With fewer shadows, bikes, golf bags and the step up into the laundry room are easier to see. If your association asks for approval first, get it before we schedule, and then expect a few hours for most installs, more when the wiring is harder to reach.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Beckett Ridge',
-        body: 'Weatherproof lamps flanking the overhead door, plus a motion-sensing fixture aimed down the driveway, mean no fumbling for keys at night. Once a garage freezer or a treadmill has maxed out the builder’s circuit, a fresh one goes in with its price stated beforehand, and tool outlets can piggyback on that same trip and permit. We pull the permit where one is needed.',
+        body: 'Weatherproof lamps flanking the overhead door, plus a motion-sensing fixture aimed down the driveway, mean no fumbling for keys at night. Once a garage freezer or a treadmill has maxed out the builder’s circuit, a fresh one goes in with its price stated beforehand, and tool outlets can piggyback on that same trip, with us pulling the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'Which garage fixtures hold up in Beckett Ridge?',
-        a: 'Go with a cold-rated LED shop fixture in neutral white, so the bay looks the same on a freezing morning as in July. Driveway grit coats the lens, and a damp rag handles that. Integrated models have no bulb, so when one finally gives out, we swap the fixture itself.',
+        a: 'A cold-rated LED shop fixture in neutral white holds up best, and it makes the bay look the same on a freezing morning as in July. Driveway grit coats the lens over time, which a damp rag handles. Integrated models have no bulb to change, so when one finally gives out, we swap the fixture itself.',
       },
     ],
   },

@@ -40,15 +40,15 @@ export const amelia: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in Amelia Choose Us for Repiping',
     whyParagraph:
-      'We begin by surveying the plumbing end to end and planning routes around the building. Licensed plumbers then install PEX or copper matched to the fixtures, leak-test every run and tidy up, all after you approve the figure.',
+      'We begin by surveying the plumbing end to end and planning routes around the building, so the new lines go where they disturb the least. Licensed plumbers then install PEX or copper matched to the fixtures, leak-test every run and tidy up, all after you approve the figure.',
     sharedFaqs: [
       {
         q: 'What usually shows that a house in Amelia needs repiping?',
-        a: 'Leaks in more than one place, especially at fittings, are the common sign here. Brown or yellow water, sagging pressure at every tap, banging pipes and rust on exposed lines show up mostly in the older houses. Polybutylene is a reason by itself.',
+        a: 'Leaks in more than one place, especially at fittings, are the common sign here. Brown or yellow water, sagging pressure at every tap, banging pipes and rust on exposed lines show up mostly in the older houses. If the house was plumbed with polybutylene, that alone is reason enough to repipe.',
       },
       {
         q: 'How long is the water off when you repipe in Amelia?',
-        a: 'Just for short windows while each new line is tied in, with notice beforehand, so cooking and showers continue. Figure on anywhere from a few days to roughly a week, longer for a building with several units.',
+        a: 'Only for short windows while each new line is tied in, with notice beforehand, so cooking and showers continue through the job. The whole repipe runs anywhere from a few days to roughly a week, longer for a building with several units.',
       },
       {
         q: 'How do you work out the price of a repipe in Amelia?',

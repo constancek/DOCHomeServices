@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Most sewer laterals in Crestview Hills are younger than the ones we dig up in river towns. Census figures date the median house to 1984, with more than half from the 1980s and 1990s, so the pipe is more often plastic and fails at a dip or a joint nobody glued straight. Barely four in ten homes stand alone; attached townhouses and apartment blocks can tie several kitchens into one outlet. Before a shovel moves, you watch the footage with us and sign off on a written flat price.',
+    'Most sewer laterals in Crestview Hills are younger than the ones we dig up in river towns. Census figures date the median house to 1984, with more than half from the 1980s and 1990s, so the pipe is more often plastic and fails at a dip or a joint nobody glued straight. Barely four in ten homes stand alone, and attached townhouses and apartment blocks can tie several kitchens into one outlet, which means one bad joint can back up more than one household. Whatever the camera shows, you watch the footage with us and sign off on a written flat price before a shovel moves.',
   emergencyParagraph:
     'A cracked or crushed sewer pipe can push raw waste up through the lowest fixture. Keep toddlers, and anyone whose immune system is weakened by illness or treatment, well clear of it, and don’t flush or run a tap until the pipe is open. A plumber reaches most sewer calls in Crestview Hills that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Crestview Hills',
-        body: 'Ask for a camera look before you close on a townhouse or house in Crestview Hills, because a sag or an open joint hides well at a showing, and again after any stoppage that returns. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and PVC well beyond either, so how a line was bedded counts for more here than its age. A periodic cleanout scours off fat and soap film.',
+        body: 'Ask for a camera look before you close on a townhouse or house in Crestview Hills, because a sag or an open joint hides well at a showing, and again after any stoppage that returns. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and PVC well beyond either, so how a line was bedded counts for more here than its age. Between those checks, a periodic cleanout keeps the pipe flowing by scouring off fat and soap film.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Sewer Repair',

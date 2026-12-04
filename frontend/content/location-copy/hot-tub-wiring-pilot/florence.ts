@@ -12,7 +12,7 @@ export const florence: LocationServiceCopy = {
     },
     {
       q: 'Who takes care of the permit for hot tub wiring in Florence?',
-      a: 'We do, start to finish. Our electricians file for the spa circuit, wire it and meet the inspector, and the job isn’t closed out until it passes. Depending on the street, power in Florence is from Duke Energy Kentucky or Owen Electric, and we work with either one.',
+      a: 'We do, start to finish. Our electricians file for the spa circuit, wire it and meet the inspector, and the job isn’t closed out until it passes. We also coordinate with the utility, which in Florence is Duke Energy Kentucky or Owen Electric depending on the street, and we work with either one.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'How long will hot tub wiring take in Florence?',
-        a: 'A day covers most installs. More time goes in when the box needs work first or the tub sits far from it, because the conduit run grows. In a condo, waiting on the association happens before we schedule, so it doesn’t hold up the work itself.',
+        a: 'A day covers most installs. The job runs longer when the electrical box needs work first or when the tub sits far from it, because the conduit run grows with the distance. In a condo, the association’s approval comes before we schedule, so waiting on it doesn’t hold up the work itself once we start.',
       },
       {
         q: 'Could a hot tub require a panel upgrade in Florence?',

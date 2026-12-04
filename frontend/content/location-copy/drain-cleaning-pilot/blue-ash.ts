@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'The busiest building decade in Blue Ash was the 1980s, and a house from then rarely has a pipe problem so much as a habit problem. Census figures put the median home at 1981, so the usual call is a kitchen line coated in cooking fat or a shower drain matted with hair. More than a quarter of homes sit in buildings of five or more units with shared stacks, so this page also serves landlords, associations and their tenants. We price it flat and you approve before we start.',
   emergencyParagraph:
-    'Sewage coming out of a lower-level shower or floor drain in Blue Ash is a real health hazard, especially for little kids and for anyone whose immunity is low. Turn off the washer and stop flushing. Carpet and drywall in a finished basement soak it up quickly. Most backups are opened the same day, weekends included.',
+    'Sewage coming out of a lower-level shower or floor drain in Blue Ash is a real health hazard, especially for little kids and for anyone whose immunity is low. Turn off the washer and stop flushing so nothing more pushes up through the drain, because carpet and drywall in a finished basement soak it up quickly. Most backups are opened the same day, weekends included.',
   commonIntro:
     'In the 1980s houses and the apartment complexes around Blue Ash, drains usually let you know something is wrong in one of these ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Blue Ash',
-        body: 'In Blue Ash, kitchens cause the bulk of our calls. A busy disposal sends peels, rice and grease into the line, and the fat glues it all to the pipe. Bathrooms follow, because hair and soap scum gather fastest under a shower or tub. Toilets usually stop over too much paper or a wipe that was never meant to be flushed. Once several drains slow on the same day, look past them to the main line. Clean the strainer and try a plunger first. A thorough cleaning clears the whole blockage, which cuts down on future clogs and the smells that come with them.',
+        body: 'In Blue Ash, kitchens cause the bulk of our calls. A busy disposal sends peels, rice and grease into the line, and the fat glues it all to the pipe. Bathrooms follow, because hair and soap scum gather fastest under a shower or tub. Toilets usually stop over too much paper or a wipe that was never meant to be flushed. Once several drains slow on the same day, look past them to the main line. For a single slow drain, clean the strainer and try a plunger first, and when that doesn’t do it, a thorough cleaning clears the whole blockage, which cuts down on future clogs and the smells that come with them.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Blue Ash',

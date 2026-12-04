@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'In St. Bernard, much of our plumbing repair happens inside doubles, small walk-up buildings and houses older than 1960. Census figures put the median home at 1955, and almost one unit in five is half of a two-family building, where two households draw on one aging set of risers and fixtures. Roughly a third of homes predate 1940, and over a third of households rent. We look over what gave out, tell you straight and hand over an upfront price before any work.',
+    'In St. Bernard, much of our plumbing repair happens inside doubles, small walk-up buildings and houses older than 1960. Census figures put the median home at 1955, and almost one unit in five is half of a two-family building, where two households draw on one aging set of risers and fixtures. Roughly a third of homes predate 1940, and over a third of households rent. With pipes and fixtures that old, we look over what gave out, tell you straight and hand over an upfront price before any work.',
   emergencyParagraph:
-    'A toilet overflowing upstairs in a double, or a sink riser snapping, rains into the rooms beneath, and the harm adds up hour by hour. Wet linoleum is how a grandparent takes a bad fall. Shut off the main. Lines inside outer walls can freeze once it dips below freezing. We reach most homes that day, weekends included.',
+    'A toilet overflowing upstairs in a double, or a sink riser snapping, rains into the rooms beneath, and the harm adds up hour by hour, so shut off the main first. Watch the floors as well, because wet linoleum is how a grandparent takes a bad fall. Lines inside outer walls can freeze once it dips below freezing. We reach most homes that day, weekends included.',
   commonIntro:
     'These warnings are what usually bring us to the doubles, walk-ups and older houses of St. Bernard.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in St. Bernard',
-        body: 'Toilets and faucets work overtime in St. Bernard, above all in doubles where two families lean on one building’s plumbing. We renew tired ballcocks, flappers and stems, and change out dated faucets and tub trim in the older houses. Pressure dips show up when both halves open taps together. Landlords readying a unit for the next tenant book us for laundry and dishwasher hookups and for a toilet rocking on its flange. Stock parts travel with us, so one call handles most jobs, and you hear what broke and how to keep it from recurring.',
+        body: 'Toilets and faucets work overtime in St. Bernard, above all in doubles where two families lean on one building’s plumbing, and pressure dips show up when both halves open taps together. We renew tired ballcocks, flappers and stems, and change out dated faucets and tub trim in the older houses. Landlords readying a unit for the next tenant book us for laundry and dishwasher hookups and for a toilet rocking on its flange. Stock parts travel with us, so one call handles most jobs, and you hear what broke and how to keep it from recurring.',
       },
       {
         title: 'Plumbing Leak Repair in St. Bernard',
-        body: 'Leaks around St. Bernard usually begin small, at a toilet flange or under a tub, then sit tucked in a wall or ceiling until the plaster browns. In a double, the downstairs family often spots it before anyone upstairs does. Left that long, a drip can waste tens of thousands of gallons. We zero in on the source with detection gear, open the ceiling or wall just at that point, repair the fitting or line, and run it again to confirm. Then you see what we found. Early repair stops mold before it begins.',
+        body: 'Leaks around St. Bernard usually begin small, at a toilet flange or under a tub, then sit tucked in a wall or ceiling until the plaster browns. In a double, the downstairs family often spots it before anyone upstairs does, and a drip left that long can waste tens of thousands of gallons. We zero in on the source with detection gear, open the ceiling or wall just at that point, repair the fitting or line, and run it again to confirm, then show you what we found. Getting to it early stops mold before it begins.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in St. Bernard',
@@ -42,7 +42,7 @@ export const stBernard: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who look for what started the leak, talk it over before any work and set the price up front. Around St. Bernard, most repairs in houses and doubles alike are done that day.',
+      'Our licensed plumbers look for what started the leak, talk it over with you before any work and set the price up front. Around St. Bernard, most repairs in houses and doubles alike are done that day.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair mean for a house or double in St. Bernard?',

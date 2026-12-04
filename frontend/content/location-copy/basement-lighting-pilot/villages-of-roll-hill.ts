@@ -12,7 +12,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     },
     {
       q: 'Who answers for the basement lights in a rented townhome in this complex?',
-      a: 'That responsibility belongs to the owner. Under ORC 5321.04 (A)(4), an Ohio landlord must maintain the electrical fixtures that come with a unit so they stay safe and working. Leases are between residents and management, and our end is the wiring. For managers, every unit is priced flat ahead of the work.',
+      a: 'That responsibility belongs to the owner. Under ORC 5321.04 (A)(4), an Ohio landlord must maintain the electrical fixtures that come with a unit so they stay safe and working. The lease itself is between residents and management, while our end is the wiring, and for managers every unit is priced flat ahead of the work.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in the Villages of Roll Hill',
-        body: 'Block walls that sweat get damp-rated fixtures beside them, and a laundry-side circuit may want GFCI protection. Should extra lights overload what’s there, the panel is checked and a new circuit is priced before any wire is pulled. New circuits and wiring in a damp lower level typically involve a permit and inspection. Inside city limits, Inspection Bureau, Inc. (IBI) handles review and inspection of electrical permits, and we file one where it’s required.',
+        body: 'Block walls that sweat get damp-rated fixtures beside them, and a laundry-side circuit may want GFCI protection. If the extra lights would overload what’s there, we check the panel and price a new circuit before any wire is pulled. New circuits and wiring in a damp lower level typically involve a permit and inspection, and inside city limits Inspection Bureau, Inc. (IBI) handles review and inspection of electrical permits, so we file with them where one is required.',
       },
     ],
     whyTitle: 'Why Property Managers and Homeowners in the Villages of Roll Hill Choose Us for Basement Lighting',

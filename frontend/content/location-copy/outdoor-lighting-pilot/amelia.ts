@@ -12,7 +12,7 @@ export const amelia: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Amelia, can I have outdoor lights installed?',
-      a: 'Go to the landlord, since a new lantern, path light or circuit on the property needs their go-ahead and they arrange our visit. In Ohio, ORC 5321.04 holds landlords responsible for keeping the wiring and lamps they supplied working and safe. We put up lights and leave leases to owners. Changing a dead bulb remains a tenant job.',
+      a: 'Go to the landlord, since a new lantern, path light or circuit on the property needs their go-ahead and they arrange our visit. In Ohio, ORC 5321.04 holds landlords responsible for keeping the wiring and lamps they supplied working and safe, though changing a dead bulb remains a tenant job. We put up lights and leave leases to owners.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Amelia',
-        body: 'On a subdivision street, the facade and drive face the neighbors, and the patio out back is where summer happens. We walk both with you, then plot lamps so the front walk and steps glow evenly, young trees and beds get a gentle lift and no beam crosses into the next yard. Stronger coverage along the side yard and rear door helps deter unwanted activity. For townhouse owners, we light the private stoop and patio only. Fixture choice, cable route and voltage all get settled on paper first, and most projects are done within one day.',
+        body: 'On a subdivision street in Amelia, the facade and drive face the neighbors, and the patio out back is where summer happens, so we walk both with you. Then we plot lamps so the front walk and steps glow evenly, young trees and beds get a gentle lift and no beam crosses into the next yard. Stronger coverage along the side yard and rear door helps deter unwanted activity. Townhouse owners get the same planning on a smaller scale, with light on the private stoop and patio only. Fixture choice, cable route and voltage all get settled on paper first, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Amelia',

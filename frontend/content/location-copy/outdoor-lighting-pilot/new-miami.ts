@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'For most houses in New Miami, exterior lighting means small postwar houses with backyards that go completely black. This St. Clair Township village grew up around coke ovens and, later, the ARMCO mill, and Census figures date its median house to 1960, nearly all of them detached. Picture one lantern by a front door, a short gravel or blacktop drive, and a rear door plus yard with no lamp at all. Over a third of households rent. We pace your yard, test its circuit and quote before digging.',
+    'For most houses in New Miami, exterior lighting means small postwar houses with backyards that go completely black. This St. Clair Township village grew up around coke ovens and, later, the ARMCO mill, and Census figures date its median house to 1960, nearly all of them detached. Picture one lantern by a front door, a short gravel or blacktop drive, and a rear door plus yard with no lamp at all. Over a third of households rent, so for many homes the owner makes the call. Whoever decides, we pace your yard, test its circuit and quote before digging.',
   commonIntro:
     'Close to the Great Miami River and Four Mile Creek, older houses on modest lots share a few plain gaps once dusk arrives.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'Who arranges added exterior lamps at rental houses in New Miami?',
-      a: 'Its owner. Fresh fixtures, circuits or garden lights need landlord approval, although renters may swap bulbs. Ohio’s ORC 5321.04 (A)(4) places upkeep of supplied electrical fixtures on landlords. Wiring is our trade, not leases, so send repair requests to your owner and keep copies.',
+      a: 'The owner arranges them. Fresh fixtures, circuits or garden lights need landlord approval, although renters may swap bulbs themselves. Ohio’s ORC 5321.04 (A)(4) places upkeep of supplied electrical fixtures on landlords, so send repair requests to your owner and keep copies. Once the owner books us, we handle the wiring, because wiring is our trade, not leases.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in New Miami',
-        body: 'Porch lanterns, a rear-door motion lamp or a security flood all bolt onto the house and share its ordinary wiring. Yard pieces work differently, with a 12-volt transformer powering walkway markers, stair lights and maybe one accent spot pointed at a maple or a flower bed. Every exterior fixture we hang is listed for wet locations, because indoor hardware left in Butler County weather corrodes fast. LED is standard on our jobs. If a lamp that always worked goes dark, put in a fresh bulb, toggle the wall switch, reset the breaker, and check for a GFCI outlet that has tripped.',
+        body: 'Porch lanterns, a rear-door motion lamp or a security flood all bolt onto the house and share its ordinary wiring. Yard pieces work differently, with a 12-volt transformer powering walkway markers, stair lights and maybe one accent spot pointed at a maple or a flower bed. Whichever kind it is, every exterior fixture we hang is listed for wet locations, because indoor hardware left in Butler County weather corrodes fast, and LED is standard on our jobs. When a lamp that always worked goes dark, put in a fresh bulb, toggle the wall switch, reset the breaker, and check for a GFCI outlet that has tripped, since any one of those can cut an outdoor light.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in New Miami',
-        body: 'Modest lots mean every fixture must earn its place. We begin at the front stoop and walk, move to the rear door, then the side yard if that’s your route around back. Motion lighting by rear entries sharpens visibility and helps deter unwanted activity. Patios or gardens get soft fixtures near ground level, so evenings outside keep going. Placement gets decided together, each beam aimed away from windows next door, and everything gets tested before we pack up. We finish most projects within one day.',
+        body: 'Modest lots mean every fixture must earn its place. We begin at the front stoop and walk, move to the rear door, then the side yard if that’s your route around back. Motion lighting by rear entries sharpens visibility and helps deter unwanted activity, while patios or gardens get soft fixtures near ground level, so evenings outside keep going. Placement gets decided together, each beam aimed away from windows next door, and everything gets tested before we pack up, which on most projects happens within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in New Miami',
-        body: 'Butler County winters freeze and thaw buried cable over and over, with January lows around 23°F in NOAA normals. So we run outdoor-rated cable, keep splices in sealed housings, protect each run with GFCI, put bigger loads on a breaker of their own and size every transformer for the fixtures it serves. Trenches and indoor switches are quoted first. New circuits and hardwired exterior fixtures usually need a permit, and we take care of it whenever one applies.',
+        body: 'Butler County winters freeze and thaw buried cable over and over, with January lows around 23°F in NOAA normals. So we run outdoor-rated cable, keep splices in sealed housings, protect each run with GFCI, put bigger loads on a breaker of their own and size every transformer for the fixtures it serves. Any trenching or indoor switches the plan calls for are quoted before work starts. New circuits and hardwired exterior fixtures usually need a permit, and we take care of it whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Outdoor Lighting',

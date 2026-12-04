@@ -35,7 +35,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Loveland',
-        body: 'Gas still heats most of the city, so the familiar pairing is a gas furnace carrying a central air coil, serviced each spring. But 39.4% of homes heat with electricity, and a good number of those will be heat pumps, which never get a season off. Those get two appointments, spring for cooling and fall for the reversing valve and defrost side. Our Heat Pumps page goes further.',
+        body: 'Gas still heats most of the city, so the familiar setup in Loveland is a gas furnace carrying a central air coil, and one visit each spring covers the cooling side. The other 39.4% of homes heat with electricity, and a good number of those run heat pumps, which work all year and never get a season off. Because the same outdoor unit heats in winter and cools in summer, those get two appointments: spring for cooling, and fall for the reversing valve and defrost side that carry it through the cold months. Our Heat Pumps page goes further into that equipment.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'What AC upkeep can a homeowner handle?',
-        a: 'Swap the filter when it greys, rake clippings off the condenser, keep sofas off the return grilles and change thermostat batteries when they’re low. Don’t take the panels off the outdoor unit, touch the refrigerant tubing or try to straighten the fins; that work should be left to us.',
+        a: 'Swap the filter when it turns gray, rake clippings off the condenser, keep sofas off the return grilles and change thermostat batteries when they’re low. Don’t take the panels off the outdoor unit, touch the refrigerant tubing or try to straighten the fins; that work should be left to us.',
       },
     ],
   },

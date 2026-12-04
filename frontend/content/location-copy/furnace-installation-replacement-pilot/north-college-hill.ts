@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'In North College Hill, Census figures place about half the homes in the 1940s and 1950s and another 25.9% earlier, and gas carries most of the heating. In those basements, furnaces still breathe through brick chimneys and push air into ducts sized for whatever came first. Going high efficiency puts plastic exhaust pipe through the rim joist, a condensate line to a drain, and perhaps a water heater liner. Renters, 43.6% here, leave the decision to the owner. Price comes first; a repair gets suggested when it’s enough.',
+    'In North College Hill, Census figures place about half the homes in the 1940s and 1950s and another 25.9% earlier, and gas carries most of the heating. In those basements, furnaces still breathe through brick chimneys and push air into ducts sized for whatever came first. Going high efficiency puts plastic exhaust pipe through the rim joist, a condensate line to a drain, and perhaps a water heater liner. Renters, 43.6% here, leave the decision to the owner. Whoever decides hears the price first, and when a repair is enough, we suggest that instead.',
   emergencyParagraph:
-    'January lows at CVG average about 23F, NOAA reports. If you catch a whiff of gas, leave without touching the switches or pilot, then call the gas company. Everybody gets out when a CO alarm sounds. Small children and grandparents can’t wait for heat. A stocked furnace usually goes in same day, weekends too, or you get today’s plan.',
+    'January lows at CVG average about 23F, NOAA reports, and small children and grandparents can’t wait for heat at that temperature. If you catch a whiff of gas, leave without touching the switches or pilot, then call the gas company, and everybody gets out when a CO alarm sounds. A stocked furnace usually goes in same day, weekends too, or you get today’s plan.',
   commonIntro:
     'Calls from postwar basements and rented houses in North College Hill tend to start like this:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in North College Hill',
-        body: 'We start sizing over with a heat-loss number worked out for your house against a Cincinnati winter, and we ignore the old rating plate. Oversize it and the furnace short-cycles while the far bedrooms go without. Since gas heats most homes here, gas usually replaces gas, and electric stays electric. Radiators and a boiler mean boiler work; putting a furnace there would mean ducting the house. The vent gets tested, gas piping and ducts get looked over, the old furnace leaves on our truck, and the city permit is ours to pull. Steadier, quieter heat follows.',
+        body: 'We start sizing over with a heat-loss number worked out for your house against a Cincinnati winter, and we ignore the old rating plate, because an oversized furnace short-cycles while the far bedrooms go without. Since gas heats most homes here, gas usually replaces gas, and electric stays electric. Houses with radiators and a boiler are another case: they mean boiler work, since putting a furnace there would mean ducting the house. On installation day the vent gets tested, gas piping and ducts get looked over, the old furnace leaves on our truck, and the city permit is ours to pull. With the size right, steadier, quieter heat follows.',
       },
       {
         title: 'Financing a New Furnace in North College Hill',
-        body: 'Bank balances and furnace failures keep different calendars. So a new furnace can be financed: the credit decision is instant on approval, and early payoff carries no penalty. You sign the flat-rate price before work begins. A landlord with several failing rental furnaces can run each through the same way, and a homeowner can replace in the fall instead of waiting for January to force it.',
+        body: 'Bank balances and furnace failures keep different calendars, which is why a new furnace can be financed, with an instant credit decision on approval and no penalty for early payoff. You sign the flat-rate price before work begins, so the amount you finance is settled from the start. A landlord with several failing rental furnaces can run each through the same way, and a homeowner can replace in the fall instead of waiting for January to force it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Furnace Installation',
     whyParagraph:
-      'Owner-occupied or rented, we replace furnaces across North College Hill and file the city permit ourselves. Family owned since 1993. Licensed, insured technicians, every one background-checked and drug-tested. Flat price first.',
+      'Owner-occupied or rented, we replace furnaces across North College Hill and file the city permit ourselves. We have been family owned since 1993, our licensed, insured technicians are every one background-checked and drug-tested, and you get a flat price first.',
     sharedFaqs: [
       {
         q: 'What will a new furnace run me in North College Hill?',
@@ -50,7 +50,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Should I keep repairing the old furnace in my house in North College Hill?',
-        a: 'Only while the problems are small. A newer furnace with one failed part earns a repair. A cracked heat exchanger, breakdown after breakdown, discontinued parts or rooms that stay cold mean it’s time for new. We write up both, and in a rental the owner chooses.',
+        a: 'Only while the problems are small. A newer furnace with one failed part earns a repair, but a cracked heat exchanger, breakdown after breakdown, discontinued parts or rooms that stay cold mean it’s time for new. We write up both options so they can be compared side by side, and if the house is a rental, the owner makes the call.',
       },
       {
         q: 'If the furnace quits, how soon can it be replaced in North College Hill?',

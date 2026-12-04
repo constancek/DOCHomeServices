@@ -27,15 +27,15 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Dry Run',
-        body: 'Builders in this part of Anderson Township often used one dome fixture per bedroom, so most houses gain a lot from a room-by-room plan. Over the island and prep counters, we want bright, shadow-free work light, usually recessed cans or pendants. A family room reads best in layers, with soft overall light from above and a lamp-like glow on built-ins or a fireplace. Hallway cans carry you from the stairs to the bedrooms. Bathrooms get mirror light that flatters, and a rec room or garage gets broad, even coverage. When a single fixture dies, a fresh bulb, the wall switch and the breaker are worth checking.',
+        body: 'Builders in this part of Anderson Township often used one dome fixture per bedroom, so most houses gain a lot from a room-by-room plan that gives each space the light its use calls for. Over the island and prep counters, we want bright, shadow-free work light, usually recessed cans or pendants. A family room reads best in layers, with soft overall light from above and a lamp-like glow on built-ins or a fireplace. Hallway cans carry you from the stairs to the bedrooms, bathrooms get mirror light that flatters, and a rec room or garage gets broad, even coverage. Not every dark room calls for a new plan, though: when a single fixture dies, a fresh bulb, the wall switch and the breaker are worth checking first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Dry Run',
-        body: 'Most houses here are grounded, yet earlier homes still turn up a ceiling box missing its bare copper conductor, and that narrows the fixtures we’d hang. Plenty of switch boxes carry only the hot leg and switch loop, with no white neutral, so a Wi-Fi switch sits dead. We can correct either one, ideally before you order a single fixture. Our sequence runs from how the family uses each space, to a wiring plan, to installation, to testing every switch. A fresh circuit gets explained and priced at the start, and Inspection Bureau, Inc. issues electrical permits, which we pull where required.',
+        body: 'Most houses here are grounded, yet earlier homes still turn up a ceiling box missing its bare copper conductor, and that narrows the fixtures we’d hang. Plenty of switch boxes carry only the hot leg and switch loop, with no white neutral, so a Wi-Fi switch sits dead. We can correct either one, ideally before you order a single fixture, which is why wiring comes early in how we work: we start from how the family uses each space, move to a wiring plan, then install and test every switch. A fresh circuit gets explained and priced at the start, and Inspection Bureau, Inc. issues electrical permits, which we pull where required.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Dry Run',
-        body: 'A kitchen or rec room in Dry Run may burn its lights from homework time until bedtime. LED fixtures draw less power than incandescent or halogen bulbs and run far longer before they fail, so the ladder comes out less often, which matters under a cathedral ceiling. Swapping those tired domes for LED fixtures also gives a cleaner, brighter look. We size each one to what the room is for.',
+        body: 'A kitchen or rec room in Dry Run may burn its lights from homework time until bedtime, and that is where LED pays off. LED fixtures draw less power than incandescent or halogen bulbs and run far longer before they fail, so the ladder comes out less often, which matters under a cathedral ceiling. Swapping those tired domes for LED fixtures also gives a cleaner, brighter look, and we size each one to what the room is for.',
       },
     ],
     whyTitle: 'Why Families in Dry Run Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of an indoor lighting project in Dry Run?',
-        a: 'Four things move it. Your fixture picks, any box that needs replacing or bracing, whether a room calls for a fresh circuit or new runs of cable, and how many rooms join the plan. You see one fixed figure ahead of time, and financing is open to homeowners who qualify.',
+        a: 'Four things move it, starting with your fixture picks, then any box that needs replacing or bracing, whether a room calls for a fresh circuit or new runs of cable, and how many rooms join the plan. Once we have looked at all four, you see one fixed figure ahead of time, and financing is open to homeowners who qualify.',
       },
       {
         q: 'Which kind of light belongs in which room of my house in Dry Run?',

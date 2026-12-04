@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, a lot of garages stand on their own behind the house and still run on the bulb and the wire they began with. Census figures put the median home at 1958, more than half went up before 1960, and nearly every home in the village is a detached house. The mid-century ones tend to have a one-car garage on the side, with a lone fixture near the opener. We learn how you use the space and trace its circuit, then agree a price before any wire is cut.',
+    'In Millville, a lot of garages stand on their own behind the house and still run on the bulb and the wire they began with. Census figures put the median home at 1958, with more than half built before 1960, and nearly every home in the village is a detached house. The mid-century ones tend to have a one-car garage on the side with a lone fixture near the opener, which leaves most of the floor in shadow. We learn how you use the space and trace its circuit, then agree a price before any wire is cut.',
   commonIntro:
     'Homeowners in Millville tend to ring us about garage lighting after running into something like this.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Millville',
-        body: 'A brighter bulb where the old one hung still throws shade behind each shelf and under the bench. Fixtures strung across the ceiling come at the work from several angles, giving the car, the tool wall and the bench a fair share. Garages in the village often hold a mower, a shop and a car at once, and the plan has to suit them together. Even light also reveals cords on the floor and the step into the house before a foot does. A few hours is typical for the install.',
+        body: 'A brighter bulb where the old one hung still throws shade behind each shelf and under the bench. Fixtures strung across the ceiling come at the work from several angles instead, giving the car, the tool wall and the bench a fair share. That spread matters here, because garages in the village often hold a mower, a shop and a car at once, and the plan has to suit them together. Even light also reveals cords on the floor and the step into the house before a foot does. A few hours is typical for the install.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Millville',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'For most houses in Burlington, recessed lighting is a cleaner job than in older towns, because the ceilings are drywall and the framing is regular. Census figures put the median home at 1998, and 4,736 of the 6,892 homes are single detached houses. Builder kitchens from that era often came with one light over the sink and a bare island, and many basements were left unfinished. Townhouses and apartments add shared ceilings. We check the attic and the circuit, then set the layout and price before cutting.',
+    'For most houses in Burlington, recessed lighting is a cleaner job than in older towns, because the ceilings are drywall and the framing is regular. Census figures put the median home at 1998, and 4,736 of the 6,892 homes are single detached houses. Builder kitchens from that era often came with one light over the sink and a bare island, and many basements were left unfinished, so those are the rooms that most often ask for cans. Townhouses and apartments add shared ceilings to the plan. Whatever the house, we check the attic and the circuit, then set the layout and price before cutting.',
   commonIntro:
     'Most of Burlington was built in the 1990s and 2000s, so the ceilings we open here tend to be builder drywall over regular framing. Four requests lead the list.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Burlington',
-        body: 'A newer house can still be badly lit. Big rooms with one ceiling fixture, kitchens where you work in your own shadow and great rooms that need lamps in every corner are common here. Planned spacing makes the difference. Lights set too far apart leave dim gaps; too many close together leave the room glaring and flat. We put the light over the island, the sofa and the walkways. We look at the room and the framing, map out every light, choose the housing, wire it, install it and test the brightness, then recommend how many fixtures give the room balanced light.',
+        body: 'A newer house can still be badly lit. Big rooms with one ceiling fixture, kitchens where you work in your own shadow and great rooms that need lamps in every corner are common here, and planned spacing is what fixes them. Lights set too far apart leave dim gaps, while too many close together leave the room glaring and flat, so we put the light where people spend their time: over the island, the sofa and the walkways. We look at the room and the framing, map out every light, choose the housing, wire it, install it and test the brightness, then recommend how many fixtures give the room balanced light.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Burlington',
-        body: 'When blown insulation blankets the attic floor, as it often does over a 1990s ceiling, every housing we set is one rated for contact with it. The ceiling of an attached garage, or one a townhouse shares with the unit next door, can be fire-rated, and we decide how to keep that rating before cutting. Expect a dedicated circuit or a load check on the circuit you have, with existing runs left undisturbed. A basement with its joists still bare wires up easily. Finished drywall gets tight, tidy openings and patching kept to the trim’s edge.',
+        body: 'When blown insulation blankets the attic floor, as it often does over a 1990s ceiling, every housing we set is one rated for contact with it. The ceiling of an attached garage, or one a townhouse shares with the unit next door, can be fire-rated, and we decide how to keep that rating before cutting. New lights also need power, so expect a dedicated circuit or a load check on the circuit you have, with existing runs left undisturbed. How the ceiling is finished sets the pace: a basement with its joists still bare wires up easily, while finished drywall gets tight, tidy openings and patching kept to the trim’s edge.',
       },
       {
         title: 'LED Recessed Lighting by Room in Burlington',
-        body: 'The builder kitchens around Burlington can trade their single sink light for LED cans lined up over the island. A finished basement gets flat, even light with no fixture hanging into the headroom. Bathrooms take damp-rated fixtures. Accent cans can wash a fireplace wall or the glass fronts of cabinets. LED fixtures run for years and pull less power than the bulbs the builder installed.',
+        body: 'The builder kitchens around Burlington can trade their single sink light for LED cans lined up over the island, and the same idea carries into the rest of the house. A finished basement gets flat, even light with no fixture hanging into the headroom, bathrooms take damp-rated fixtures, and accent cans can wash a fireplace wall or the glass fronts of cabinets. Because they’re LED, these fixtures run for years and pull less power than the bulbs the builder installed.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const burlington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does recessed lighting cost in Burlington?',
-        a: 'Expect a single flat rate, set after we draw the layout with you. Fixture count, ceiling access and the run of new cable drive it. An unfinished basement, or a kitchen ceiling a remodel has already opened, keeps the number down. Qualifying homeowners can finance the job.',
+        a: 'Expect a single flat rate, set after we draw the layout with you. Fixture count, ceiling access and the run of new cable drive it, which is why an unfinished basement, or a kitchen ceiling a remodel has already opened, keeps the number down. Qualifying homeowners can finance the job.',
       },
       {
         q: 'Can recessed lights go over a shower in Burlington?',

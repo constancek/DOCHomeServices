@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Two things shape this work along the river, namely what sits over your head down there and how wet the floor gets. Census numbers give the core of the neighborhood a median build date of 1938, which means stone foundations, squat headroom and porcelain sockets nailed to old joists. Riverside Drive is different, since its 1990s houses sit on poured walls with more height and usually a thin scattering of fixtures. An electrician studies that ceiling and traces which breaker feeds it, then writes down one price for you.',
+    'Two things shape this work along the river: what sits over your head down there and how wet the floor gets. Census numbers give the core of the neighborhood a median build date of 1938, which means stone foundations, squat headroom and porcelain sockets nailed to old joists. Riverside Drive is different, since its 1990s houses sit on poured walls with more height and usually a thin scattering of fixtures. Whichever kind of basement you have in East End, an electrician studies that ceiling and traces which breaker feeds it, then writes down one price for you.',
   commonIntro:
     'Eastern Avenue rowhouses and the newer places on Riverside Drive bring us roughly the same short list.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in the East End',
-        body: 'Pre-war cellars here rarely give you headroom, and a beam crossing the room puts any dangling globe right at eye level. Recessed cans tuck their trim up flat against the drywall, so the space keeps all the clearance it had, and a grid of them washes the floor with light instead of pooling it. Put LED modules in those cans and the output stays even, the meter turns slower than with incandescent, and the air stays cooler beside the furnace. Planning begins with what you’ll do down there, then headroom, spacing, cable routes, mounting, a brightness test and a code check. A dark fixture first gets a fresh bulb.',
+        body: 'Pre-war cellars here rarely give you headroom, and a beam crossing the room puts any dangling globe right at eye level. Recessed cans tuck their trim up flat against the drywall, so the space keeps all the clearance it had, and a grid of them washes the floor with light instead of pooling it. Put LED modules in those cans and the output stays even, the meter turns slower than with incandescent, and the air stays cooler beside the furnace. Planning begins with what you’ll do down there, then headroom, spacing, cable routes, mounting, a brightness test and a code check. Later on, if one of those cans goes dark, try a fresh bulb in it before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in the East End',
@@ -35,7 +35,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in the East End',
-        body: 'Moisture creeping through old stone calls for fixtures rated for damp locations, plus GFCI protection on the circuit where code wants it. Plenty of the older basements here hang every light off the same breaker as the washer and furnace, so the panel gets inspected before anything is added, and a dedicated run goes in where that breaker is maxed out. Inspection Bureau, Inc. handles electrical permits inside city limits, and we file ours and mention any added cost beforehand.',
+        body: 'Moisture creeping through old stone calls for fixtures rated for damp locations, plus GFCI protection on the circuit where code wants it. Plenty of the older basements here hang every light off the same breaker as the washer and furnace, so the panel gets inspected before anything is added, and a dedicated run goes in where that breaker is maxed out. New wiring like that needs a permit, and inside city limits Inspection Bureau, Inc. handles electrical permits; we file ours and mention any added cost beforehand.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in the East End Choose Us for Basement Lighting',

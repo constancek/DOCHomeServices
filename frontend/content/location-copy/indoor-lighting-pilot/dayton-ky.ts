@@ -35,7 +35,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Dayton',
-        body: 'Lots of older fixtures in Dayton still burn incandescent bulbs every evening. LED fixtures run on less power and go much longer between failures, so a kitchen or front room lit all night costs less to keep up. For landlords, fewer dead bulbs also means fewer tenant calls. We choose LED fixtures that look at home in a pre-war room and give the light each space needs.',
+        body: 'Lots of older fixtures in Dayton still burn incandescent bulbs every evening. LED fixtures run on less power and go much longer between failures, so a kitchen or front room lit all night costs less to keep up, and for landlords, fewer dead bulbs also means fewer tenant calls. LED doesn’t have to look modern in an old house, either: we choose fixtures that look at home in a pre-war room and give the light each space needs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Indoor Lighting',

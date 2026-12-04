@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Across Covington, the age of the house usually decides what breaks. By Census reckoning the middle home dates to 1947, and better than four homes in ten were standing by 1939, so original galvanized lines and cast-iron drains are common. Renters fill nearly half the households, many of them in apartment buildings. This page serves owners and landlords too, plus tenants, who should alert the landlord the moment water shows. We halt the flow, then price the repair flat before work.',
+    'Across Covington, the age of the house usually decides what breaks. By Census reckoning the middle home dates to 1947, and better than four homes in ten were standing by 1939, so original galvanized lines and cast-iron drains are common. Renters fill nearly half the households, many of them in apartment buildings, so we work for owners and landlords as well as tenants, who should alert the landlord the moment water shows. Whoever calls, we halt the flow first, then price the repair flat before work.',
   emergencyParagraph:
-    'Sewage seeping from a drain near the kids, or a pipe failing over finished rooms, piles up damage hourly. In NOAA normals, the river cities log about 100 freezing nights a year. If you smell gas, get out and phone the gas utility or 911 outdoors. Plumbers reach most calls in Covington within the day, Sundays included.',
+    'Sewage seeping from a drain near the kids, or a pipe failing over finished rooms, piles up damage hourly. Cold adds to the risk, since in NOAA normals the river cities log about 100 freezing nights a year. If you smell gas, get out and phone the gas utility or 911 from outdoors. For the plumbing itself, our plumbers reach most calls in Covington within the day, Sundays included.',
   commonIntro:
     'Old houses and apartment buildings in Covington tend to bring us these first.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Covington',
-        body: 'Cast-iron drains from the same era are the other weak link. One that cracks or chokes sends sewage up the lowest drain or tub, and in multi-unit buildings it can surface in whichever apartment sits at the foot of the stack. Beyond that, the calls are clusters of fixtures backing up, toilets overflowing, heater tanks leaking and pressure falling off across the house. When a tank is past saving, a new heater goes in that day. The flow stops first, and then you hear the permanent repair and its price.',
+        body: 'Cast-iron drains from the same era are the other weak link. One that cracks or chokes sends sewage up the lowest drain or tub, and in multi-unit buildings it can surface in whichever apartment sits at the foot of the stack. The rest of our emergency calls are clusters of fixtures backing up, toilets overflowing, heater tanks leaking and pressure falling off across the house, and when a leaking tank is past saving, a new heater goes in that day. In every case the flow stops first, and then you hear the permanent repair and its price.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Covington',
-        body: 'Turn off the main first. Older houses in Covington usually hide it by the meter, at the spot the water service comes in. Renters can close the small shutoff beneath a sink or behind a toilet and then tell the landlord. Run nothing on that line. Keep kids and animals well clear of sewage, lift belongings off the wet floor and avoid water around outlets. Someone stays on the call until the plumber arrives.',
+        body: 'Turn off the main first; older houses in Covington usually hide it by the meter, at the spot the water service comes in. Renters can close the small shutoff beneath a sink or behind a toilet and then tell the landlord. With the water off, run nothing on that line. Keep kids and animals well clear of sewage, lift belongings off the wet floor and avoid water around outlets, and someone stays on the call with you until the plumber arrives.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Call Us for Emergency Plumbing',

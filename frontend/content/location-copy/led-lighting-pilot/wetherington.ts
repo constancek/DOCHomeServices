@@ -44,7 +44,7 @@ export const wetherington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of LED lighting in Wetherington?',
-        a: 'Mostly the electrician’s labour and whatever wiring the job needs, since LED fixtures themselves are cheap these days. Cabinet feeds, new housings, an added circuit or swapped dimmers push it up. Fixture count, the kind of lighting and how fiddly the install is decide the flat rate we give you first. Qualifying homeowners can finance.',
+        a: 'Mostly the electrician’s labor and whatever wiring the job needs, since LED fixtures themselves are cheap these days. Cabinet feeds, new housings, an added circuit or swapped dimmers push it up. We put those together with the fixture count, the kind of lighting and how fiddly the install is, and that sets the flat rate we give you first. Qualifying homeowners can finance.',
       },
       {
         q: 'How come my new LEDs hum on the dimmer by the kitchen door?',

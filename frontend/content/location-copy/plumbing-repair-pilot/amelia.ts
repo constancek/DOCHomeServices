@@ -4,13 +4,13 @@ export const amelia: LocationServiceCopy = {
   localParagraph:
     'Around Amelia, plumbing repair usually means fairly new construction. Half the homes date from 1995 or later, more than four in ten went up after 2000, and roughly a quarter are in larger apartment complexes, where close to four households in ten rent. So the faults tend to be push fittings, mismatched shower valves and appliance connections, not aging pipe. Owners and landlords book us directly; tenants should go through their manager. We locate the failure, and the price is agreed before tools come out.',
   emergencyParagraph:
-    'When a toilet floods or a hose bursts in a second-floor apartment, water lands on the unit beneath before long, and each passing hour costs more drywall. Close the main and help older relatives step around wet spots. After the typical first freeze around October 25, lines inside exterior walls can freeze. Most calls get handled that day, weekends too.',
+    'When a toilet floods or a hose bursts in a second-floor apartment, water lands on the unit beneath before long, and each passing hour costs more drywall, so close the main and help older relatives step around wet spots. Cold weather adds its own risk, because after the typical first freeze around October 25, lines inside exterior walls can freeze. Most calls get handled that day, weekends too.',
   commonIntro:
     'Newer subdivisions and apartment complexes make up most of Amelia, and these are the warnings people mention.',
   localFaqs: [
     {
       q: 'Who should I call about a toilet leaking at its base in an apartment in Amelia?',
-      a: 'Your landlord or property office. ORC 5321.04 (A)(4) makes an Ohio landlord keep the plumbing fixtures they supply in good and safe working order. Report it in writing and lay a towel down meanwhile. Leases aren’t our business; the wax ring is, once the owner books us.',
+      a: 'Call your landlord or property office. ORC 5321.04 (A)(4) makes an Ohio landlord keep the plumbing fixtures they supply in good and safe working order, so a toilet leaking at its base is theirs to fix. Report it in writing and lay a towel down in the meantime. Leases aren’t our business, but the wax ring is, once the owner books us.',
     },
     {
       q: 'Can you connect a new washing machine in a newer house in Amelia?',
@@ -29,7 +29,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Amelia',
-        body: 'With so much recent construction, we mostly fix installation shortcuts and heavy wear. Push fittings weep, shower valves drift out of balance, toilet fill valves stick open, and sink traps set at a bad angle drain sluggishly. Washer and dishwasher hookups come up with every move-in or upgrade. Complexes see the same fixtures fail unit after unit, often within the same season. We stock the usual parts on board, finish most calls during a single trip, and explain exactly what broke so it doesn’t keep happening.',
+        body: 'With so much recent construction in Amelia, we mostly fix installation shortcuts and heavy wear. Push fittings weep, shower valves drift out of balance, toilet fill valves stick open, and sink traps set at a bad angle drain sluggishly. Washer and dishwasher hookups come up with every move-in or upgrade. In complexes the same fixtures fail unit after unit, often within the same season. Since the repairs repeat like that, we stock the usual parts on board, finish most calls during a single trip, and explain exactly what broke so it doesn’t keep happening.',
       },
       {
         title: 'Plumbing Leak Repair in Amelia',
@@ -37,7 +37,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Amelia',
-        body: 'A lone slow faucet usually just needs its aerator cleared. Every fixture slowing together suggests the line coming into the home. A tub that plugs repeatedly may hide its trouble in the trap or further along the drain, and we sort out which. Add pressure balancing between bathrooms and an occasional checkup visit, and the fix sticks instead of turning into a second call.',
+        body: 'A lone slow faucet usually just needs its aerator cleared, but every fixture slowing together points to the line coming into the home. A tub that plugs repeatedly may hide its trouble in the trap or further along the drain, and we sort out which before clearing it. Add pressure balancing between bathrooms and an occasional checkup visit, and the fix sticks instead of turning into a second call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Plumbing Repair',

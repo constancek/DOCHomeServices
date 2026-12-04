@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'Indian Creek is the reason basement plumbing tops our list in Millville. After the creek jumped its banks in March 2026, the mayor said nearly every basement in the village had water in it. Census figures put the median house at 1958, and close to nine in ten homes are detached, so the water heater and floor drain down there are usually the first things a flood or a backup reaches. We stop the water, make the plumbing safe and price the repair flat before starting.',
   emergencyParagraph:
-    'Floodwater or sewage in a basement where children play, or a burst line over a finished room, grows more destructive each hour. In a typical year NOAA counts about 100 freezing nights at Cincinnati, and older pipe near a cold outside wall can give way on one. Most calls in Millville get a plumber that same day, Sundays too.',
+    'Floodwater or sewage in a basement where children play, or a burst line over a finished room, grows more destructive each hour it sits. Cold snaps are when lines burst: in a typical year NOAA counts about 100 freezing nights at Cincinnati, and older pipe near a cold outside wall can give way on any one of them. When it does, most calls in Millville get a plumber that same day, Sundays too.',
   commonIntro:
     'In the older houses of Millville, these four emergencies bring the most calls.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Millville',
-        body: 'Much of Millville was built in the middle of the last century, and supply pipe from those decades tends to fail at rusted galvanized joints or where it runs close to an outside wall. One hard freeze is enough. A burst line can flood a basement or living space fast, drenching joists, wiring and whatever is stored down there, and mold follows if it stays wet. Our plumber turns off the supply, inspects the damaged section, repairs or replaces it and runs the system before leaving. You also get pointers on keeping that line from freezing again.',
+        body: 'Much of Millville was built in the middle of the last century, and supply pipe from those decades tends to fail at rusted galvanized joints or where it runs close to an outside wall, where one hard freeze is enough. A burst line can flood a basement or living space fast, drenching joists, wiring and whatever is stored down there, and mold follows if it stays wet. Our plumber turns off the supply, inspects the damaged section, repairs or replaces it and runs the system before leaving, then gives you pointers on keeping that line from freezing again.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Millville',
@@ -37,7 +37,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Millville',
-        body: 'Start at the main shutoff, which in most houses here is in the basement where the line comes through the wall. Stay out of a flooded basement if the water has reached outlets or appliances, and tell us when you call. If one fixture is leaking, close its own valve. Keep children and pets away from sewage, and if you smell gas, leave and call the gas utility or 911 from outside. We stay on the phone with you.',
+        body: 'Start at the main shutoff, which in most houses here is in the basement where the line comes through the wall. If the basement is flooded and the water has reached outlets or appliances, stay out of it and tell us when you call. When only one fixture is leaking, closing its own valve is enough. Keep children and pets away from sewage, and if you smell gas, leave and call the gas utility or 911 from outside. We stay on the phone with you.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Call Us for Emergency Plumbing',

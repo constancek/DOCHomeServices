@@ -27,7 +27,7 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Indian Hill',
-        body: 'In Indian Hill, most switches to LED begin with the rooms used longest and the corners that never got enough light. Kitchens, family rooms and long halls kept on through the evening show the biggest drop in electricity, since a diode releases light directly from a semiconductor rather than cooking a filament. Workshops, garages and dim basements follow close behind. Our electrician reviews the layout and your routines, recommends fixtures and where each belongs, plans the circuit connections, installs, checks brightness room by room and confirms everything meets electrical code. If a lamp goes dark, try another bulb and look at the switch and breaker before booking.',
+        body: 'In Indian Hill, most switches to LED begin with the rooms used longest and the corners that never got enough light. Kitchens, family rooms and long halls kept on through the evening show the biggest drop in electricity, since a diode releases light directly from a semiconductor rather than cooking a filament. Workshops, garages and dim basements follow close behind. Our electrician reviews the layout and your routines, recommends fixtures and where each belongs, plans the circuit connections, installs, checks brightness room by room and confirms everything meets electrical code. Not every dark lamp is a wiring job, so if one goes out, try another bulb and look at the switch and breaker before booking.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Indian Hill',

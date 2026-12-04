@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, Census figures date over a quarter of all houses to 1939 or earlier, and some brick places in the historic areas keep a fuse cabinet or a tiny first panel downstairs. Postwar houses across the city often run out of slots once central air and an electric range arrive. Nearly half of homes are rented. We open the box and test the breakers, the conductors feeding it and the meter socket. When a breaker swap solves it, we say so, and you approve the price first.',
+    'In Hamilton, Census figures date over a quarter of all houses to 1939 or earlier, and some brick places in the historic areas keep a fuse cabinet or a tiny first panel downstairs. Postwar houses across the city often run out of slots once central air and an electric range arrive. With nearly half of homes rented, the person approving the work is often a landlord rather than whoever lives there. Either way, we open the box and test the breakers, the conductors feeding it and the meter socket. When a breaker swap solves it, we say so, and you approve the price first.',
   emergencyParagraph:
-    'Certain panel faults can’t sit until Monday. A hot or buzzing cabinet, a charred smell, sooty marks, sparks or a handle that won’t stay put all need us. Wet from a leak means hands off. Switch off only from a dry spot. If there’s smoke, get out and call 911. Same day on most calls, weekends included.',
+    'Certain panel faults can’t sit until Monday. A hot or buzzing cabinet, a charred smell, sooty marks, sparks or a handle that won’t stay put all need us. If a leak has wet the panel, keep your hands off it, and switch off power only from a dry spot. If there’s smoke, get out and call 911. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'From brick houses near the river to postwar streets farther out, these are the signs we hear about in Hamilton.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Hamilton',
-        body: 'Houses in Hamilton from before the war were wired for bulbs and a radio, and many postwar boxes filled up long ago. A new panel clears room for the central air, an electric range, a car charger or a heat pump, each on its own breaker, so the kitchen doesn’t go dark when the dryer runs. Fuses come out for good. Every circuit gets a written label, handy in a double where tenants change. On a sale, the buyer’s inspector removes the panel cover first, and a current one avoids an awkward line in the report.',
+        body: 'Houses in Hamilton from before the war were wired for bulbs and a radio, and many postwar boxes filled up long ago. A new panel clears room for the central air, an electric range, a car charger or a heat pump, each on its own breaker, so the kitchen doesn’t go dark when the dryer runs. The fuses come out for good, and every circuit gets a written label, which is handy in a double where tenants change and nobody remembers which breaker feeds what. A current panel also helps on a sale, because the buyer’s inspector removes the panel cover first, and a new one avoids an awkward line in the report.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Hamilton',
@@ -41,7 +41,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Hamilton',
-        body: 'A load count drives the size. We total what the household runs now, add anything planned such as a charger in the garage, and ignore the rating stamped on the old cabinet. A rusted meter socket or a weathered service drop expands the job, and the quote spells that out. City utility crews handle the cutover. Permit filing and the inspector’s visit stay with us.',
+        body: 'A load count drives the size, not the rating stamped on the old cabinet. We total what the household runs now and add anything planned, such as a charger in the garage. A rusted meter socket or a weathered service drop expands the job, and the quote spells that out. When it’s time to switch over, city utility crews handle the cutover, while permit filing and the inspector’s visit stay with us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'What are the signs a panel in Hamilton needs replacing?',
-        a: 'Fuses are the obvious one in older brick houses. Beyond that, look for trips whenever the dryer and window units overlap, bulbs that flutter as the furnace fires, a cabinet warm to your palm, a hot-plastic odor, or black streaks. In postwar ranches, a full cabinet stops new circuits.',
+        a: 'Fuses are the obvious one in older brick houses. Beyond that, look for trips whenever the dryer and window units overlap, bulbs that flutter as the furnace fires, a cabinet warm to your palm, a hot-plastic odor, or black streaks. In postwar ranches the sign is often different, a full cabinet with no room left, which stops you from adding new circuits.',
       },
       {
         q: 'Why can’t I replace my own panel in Hamilton?',

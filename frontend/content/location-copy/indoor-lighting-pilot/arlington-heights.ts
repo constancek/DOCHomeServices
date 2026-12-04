@@ -27,11 +27,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Arlington Heights',
-        body: 'We begin with the rooms people spend their evenings in. In an old kitchen, that means light over the worktop rather than one fixture over your shoulder. In the front room, it means an overhead light for general use plus accent light for a mantel, a row of photos or a reading chair. Stairs need light that shows each step, bathrooms need light at the mirror, and a basement needs light pushed out to its walls. Every fixture should suit the age of the house. When one goes dark, test a fresh bulb, the switch and the breaker panel first.',
+        body: 'We begin with the rooms people spend their evenings in. In an old kitchen, that means light over the worktop rather than one fixture over your shoulder. In the front room, it means an overhead light for general use plus accent light for a mantel, a row of photos or a reading chair. Stairs need light that shows each step, bathrooms need light at the mirror, and a basement needs light pushed out to its walls. Every fixture should suit the age of the house, so the new light looks like it belongs. Later on, when one goes dark, test a fresh bulb, the switch and the breaker panel first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Arlington Heights',
-        body: 'Pre-war electricians wired these houses with no thought of a ground at the ceiling, so many boxes overhead still have none, and the fixture choices shrink until one is run. At the wall, switch boxes rarely got a neutral, and that leaves most smart switches with nothing to draw standby power from. None of this kills a project. It just has to be known before fixtures are bought. We talk through how the room is used, plan the runs, install and test. A room that needs its own circuit or newer wiring gets the reason and the price first. Splices meet current code, and we handle the permit.',
+        body: 'Pre-war electricians wired these houses with no thought of a ground at the ceiling, so many boxes overhead still have none, and the fixture choices shrink until one is run. At the wall, switch boxes rarely got a neutral, and that leaves most smart switches with nothing to draw standby power from. None of this kills a project, but it has to be known before fixtures are bought, so we open the boxes early. We talk through how the room is used, plan the runs, install and test, and a room that needs its own circuit or newer wiring gets the reason and the price first. Splices meet current code, and we handle the permit.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Arlington Heights',

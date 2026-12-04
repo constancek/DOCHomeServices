@@ -4,13 +4,13 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Roughly half the homes in Crescent Springs are in buildings of five or more units, going by Census figures, so storm work there often waits on a condo board or a landlord to approve a repair at a shared meter bank. With the median home built in 1993, panels tend to be newer, though a strike near the line still kills circuit boards and a limb landing on the drop still bends a mast. Our photos come first, and the price gets approved before any work.',
   emergencyParagraph:
-    'Because most homes in Crescent Springs run on electric heat, an outage after a storm turns cold in winter and hot in summer, and the sump pump stops too. Keep clear of a fallen line and let 911 and Duke Energy Kentucky hear first. Next-morning slots vanish quickly, though we reach most calls that same day, weekend or not.',
+    'Because most homes in Crescent Springs run on electric heat, an outage after a storm turns cold in winter and hot in summer, and the sump pump stops too. If a line has fallen, keep clear of it and let 911 and Duke Energy Kentucky hear first. Next-morning slots vanish quickly after a storm, though we reach most calls that same day, weekend or not.',
   commonIntro:
     'Condo buildings, apartments and newer houses make up most of Crescent Springs, and these are the storm repairs we do there most.',
   localFaqs: [
     {
       q: 'A storm knocked out the meter bank on our condo building in Crescent Springs. Who approves the repair?',
-      a: 'The association, in most buildings, because the meter bank and the outside wall are shared. We photograph each damaged position, send the board one itemised price, and start once someone with authority signs. Individual owners get the photos for their own insurers if their units had damage too.',
+      a: 'The association approves it in most buildings, because the meter bank and the outside wall are shared. We photograph each damaged position, send the board one itemized price, and start once someone with authority signs. Individual owners get the photos for their own insurers if their units had damage too.',
     },
     {
       q: 'I rent in Crescent Springs and my apartment is still dark after the storm. What should I do?',
@@ -29,7 +29,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Crescent Springs',
-        body: 'Over in the next building the lights are on, and your unit or house is still dark. Duke Energy Kentucky is answerable for the poles, the service line and the meters, and its crews stop there. Everything from the weatherhead down, mast or riser, meter enclosures and panels, is the owner’s, or the association’s in a condo, which few people expect. Seeing a loose enclosure or a bent mast, a crew leaves the power off. We photograph the damage, repair it, file the permit and line up the inspector, and after it passes, the utility reconnects.',
+        body: 'Over in the next building the lights are on, and your unit or house is still dark. The split usually comes down to where the utility’s job ends: Duke Energy Kentucky is answerable for the poles, the service line and the meters, and its crews stop there. Everything from the weatherhead down, the mast or riser, meter enclosures and panels, belongs to the owner, or to the association in a condo, which few people expect. If a crew sees a loose enclosure or a bent mast, it leaves the power off. We photograph the damage, repair it, file the permit and line up the inspector, and after it passes, the utility reconnects.',
       },
       {
         title: 'Storm Safety Before the Repair in Crescent Springs',
@@ -50,11 +50,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'What does the insurance company need after storm damage in Crescent Springs?',
-        a: 'Most adjusters ask for pictures showing the damage as found and a bill broken out by part and task. Storm damage on the owner’s side is claimed on the homeowner’s, landlord’s or association’s policy, and the utility pays nothing toward it. You get both from us, and qualifying homeowners may finance the repair meanwhile.',
+        a: 'Most adjusters ask for pictures showing the damage as found and a bill broken out by part and task, and you get both from us. Storm damage on the owner’s side is claimed on the homeowner’s, landlord’s or association’s policy, and the utility pays nothing toward it. While the claim is pending, qualifying homeowners may finance the repair.',
       },
       {
         q: 'How soon can an electrician get to Crescent Springs after a storm?',
-        a: 'Phone as soon as you see damage. Right after a big storm, Northern Kentucky seems to call all at once, and we take bookings in turn. Most still have an electrician there that day, weekends included, and repairs usually need only a single day.',
+        a: 'Most callers have an electrician there that day, weekends included, as long as they phone as soon as they see damage. Right after a big storm, Northern Kentucky seems to call all at once and we take bookings in turn, so an early call keeps you near the front. Once the electrician is there, repairs usually need only a single day.',
       },
     ],
   },

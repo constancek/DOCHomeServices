@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has boomed along US 27, and by Census counts its median house dates only to 1999, with close to half the homes newer than 2000. So the clog we usually meet here is hardened kitchen grease inside a young lateral, not roots in an old seam. Nearly one home in five belongs to an apartment building of five or more units, many households draining through one pipe. Sometimes our camera pins the fault on the public sewer. A fixed written price gets your okay first.',
+    'Cold Spring has boomed along US 27, and by Census counts its median house dates only to 1999, with close to half the homes newer than 2000. So the clog we usually meet here is hardened kitchen grease inside a young lateral, not roots in an old seam. Nearly one home in five belongs to an apartment building of five or more units, where many households drain through one pipe and the grease adds up faster. Sometimes our camera pins the fault on the public sewer instead. Either way, a fixed written price gets your okay first.',
   emergencyParagraph:
-    'Treat a backup in Cold Spring as contaminated water from the start. Keep youngsters and pets back, and let the dishwasher, washer, showers and toilets all sit idle. Climbing water and a main valve within dry reach means turn that valve. Most backup calls in Cold Spring have a plumber on site that day, weekends counted.',
+    'Treat a backup in Cold Spring as contaminated water from the start. Keep youngsters and pets back, and let the dishwasher, washer, showers and toilets all sit idle, since every drain you use adds to what comes up. If the water is climbing and the main valve is within dry reach, turn that valve. Most backup calls in Cold Spring have a plumber on site that day, weekends counted.',
   commonIntro:
     'Young laterals, attached houses and apartment buildings in Cold Spring usually drop one of four hints before closing up.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Cold Spring',
-        body: 'In Cold Spring, a snake pushed through congealed grease pokes a narrow hole and leaves the coating on every wall, so the line pinches shut again on its familiar timetable. Roots and a belly shrug off a snake too. Homeowners who keep hiring that same snaking keep buying a diagnosis nobody delivered. A camera inspection exposes what really fills the pipe.',
+        body: 'In Cold Spring, a snake pushed through congealed grease pokes a narrow hole and leaves the coating on every wall, so the line pinches shut again on its familiar timetable. Roots and a belly shrug off a snake too, since roots keep growing back into the joints and a belly keeps pooling water. Homeowners who keep hiring that same snaking keep buying a diagnosis nobody delivered. A camera inspection exposes what really fills the pipe, so the fix can match the cause.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const coldSpring: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do the moment sewage comes up in Cold Spring?',
-        a: 'Shut off every source of drain water in the house, from the dishwasher to the shower, because each one feeds what is surfacing. Children and pets belong elsewhere. If the level keeps creeping and the main valve is safe to get at, turn it. Our plumbers arrive at most such calls the same day.',
+        a: 'Shut off every source of drain water in the house, from the dishwasher to the shower, because each one feeds what is surfacing. Move children and pets away from the area while you do it. If the level keeps creeping and the main valve is safe to get at, turn that off as well. Our plumbers arrive at most such calls the same day.',
       },
       {
         q: 'How does pricing work for sewer repair in Cold Spring?',

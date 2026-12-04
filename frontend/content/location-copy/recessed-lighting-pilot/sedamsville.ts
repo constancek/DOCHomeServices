@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'A rehab with the old ceiling torn back to its joists is the cleanest chance for recessed lighting in Sedamsville. Census figures show close to 73 of every 100 homes went up in 1939 or earlier, many as Italianate worker cottages off Steiner and Delhi Avenues, and roughly 65 in 100 are rented. Expect plaster, a shallow cavity under the roof and rooms planned around one bare bulb. The Port has single-family rehabs underway here in 2025 and 2026. We pencil the layout and lock the price before cutting.',
+    'A rehab with the old ceiling torn back to its joists is the cleanest chance for recessed lighting in Sedamsville. Census figures show close to 73 of every 100 homes went up in 1939 or earlier, many as Italianate worker cottages off Steiner and Delhi Avenues, and roughly 65 in 100 are rented. In those houses, expect plaster, a shallow cavity under the roof and rooms planned around one bare bulb, which is why an open ceiling helps so much. The Port has single-family rehabs underway here in 2025 and 2026. Open ceiling or closed, we pencil the layout and lock the price before cutting.',
   commonIntro:
     'In Sedamsville, recessed lighting mostly goes into cottages and two-family houses near River Road, many of them mid-rehab, in rooms like these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Sedamsville',
-        body: 'In the small, old rooms of Sedamsville, light in the wrong spot makes a room feel smaller still. When a light seems weak, swap the bulb and check the switch, the breaker and that a dimmer handles LED. If none of that fixes it, we plan placement fresh. We look at the room and its framing, mark where people cook, sit and pass through, pick housings that fit the cavity above, wire, mount and test. Spacing makes or breaks the look. Lights far apart leave shadowy bands, and lights crowded together glare. We recommend a number sized to that room.',
+        body: 'In the small, old rooms of Sedamsville, light in the wrong spot makes a room feel smaller still. When a light seems weak, start by swapping the bulb and checking the switch, the breaker and that a dimmer handles LED. If none of that fixes it, the problem is placement, and we plan it fresh: we look at the room and its framing, mark where people cook, sit and pass through, pick housings that fit the cavity above, then wire, mount and test. Spacing makes or breaks the look, because lights far apart leave shadowy bands and lights crowded together glare, so we recommend a number sized to that room.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Sedamsville',
-        body: 'In Sedamsville, the space above a ceiling may hold very little, perhaps a shallow gap under the roof, some old insulation or the floor of the unit upstairs. Any housing that touches insulation needs approval for that contact, and a fire-rated ceiling between two units is planned before we cut. New recessed lights usually call for a fresh circuit or a check of how much an old one already feeds, and nearby wiring stays protected while we work. A rehab with the ceiling open is simple. Finished plaster needs gentle access and often extra wire.',
+        body: 'In Sedamsville, the space above a ceiling may hold very little, perhaps a shallow gap under the roof, some old insulation or the floor of the unit upstairs. Any housing that touches insulation needs approval for that contact, and a fire-rated ceiling between two units is planned before we cut. New recessed lights usually call for a fresh circuit or a check of how much an old one already feeds, and nearby wiring stays protected while we work. How open the ceiling is decides the effort: a rehab with the ceiling open is simple, while finished plaster needs gentle access and often extra wire.',
       },
       {
         title: 'LED Recessed Lighting by Room in Sedamsville',
-        body: 'LED fixtures do a lot of work in the compact rooms of Sedamsville. A narrow kitchen gets light straight over the counters, and a bathroom gets a damp-rated fixture. A stairway or hall that once had a bare bulb lights evenly. A shelf can take a small accent light. LEDs last many years between changes, which rental owners here appreciate.',
+        body: 'LED fixtures do a lot of work in the compact rooms of Sedamsville. A narrow kitchen gets light straight over the counters, a bathroom gets a damp-rated fixture, and a stairway or hall that once had a bare bulb lights evenly, with room for a small accent light on a shelf. Because LEDs last many years between changes, rental owners here appreciate them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Recessed Lighting',

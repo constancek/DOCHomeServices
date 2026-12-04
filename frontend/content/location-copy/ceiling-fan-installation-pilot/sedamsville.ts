@@ -27,15 +27,15 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Sedamsville',
-        body: 'Cottage rooms tend to be small, so a compact blade span is usually plenty, and a flush mount keeps the blades clear under a low upstairs ceiling. Where an attic room slopes, use an angled mount and a down rod so the blades don’t clip the pitch. A front room opened up during a rehab will want a broader fan. With only one overhead fixture in most rooms, pick a fan that includes a light. A higher airflow rating means a stronger draft, which is welcome in a top-floor bedroom. On a porch, use a weather-rated fan.',
+        body: 'Cottage rooms tend to be small, so a compact blade span is usually plenty, and a flush mount keeps the blades clear under a low upstairs ceiling. Where an attic room slopes, use an angled mount and a down rod so the blades don’t clip the pitch. A front room opened up during a rehab is the exception and will want a broader fan. With only one overhead fixture in most rooms, pick a fan that includes a light. A higher airflow rating means a stronger draft, which is welcome in a top-floor bedroom, and on a porch, use a weather-rated fan.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Sedamsville',
-        body: 'Owners in Sedamsville can settle a rocking or idle fan themselves surprisingly often. Power down, snug the blade irons and hanger bolts, then shift the clip weights from the carton until the sway quiets. An unresponsive remote may want new cells, and a fan that won’t start may just have its chain parked on off. Swap the reverse slider each spring and fall. Stop if the cottage box was built for a lamp, if cable or a toggle must be added, if the stairwell is tall, or if the motor drones, smells hot or blinks bulbs. Those go to us, along with Lighting Fixture Installation and Recessed Lighting.',
+        body: 'Owners in Sedamsville can settle a rocking or idle fan themselves surprisingly often. Power down, snug the blade irons and hanger bolts, then shift the clip weights from the carton until the sway quiets. An unresponsive remote may want new cells, a fan that won’t start may just have its chain parked on off, and the reverse slider should be swapped each spring and fall in any case. Stop, though, if the cottage box was built for a lamp, if cable or a toggle must be added, if the stairwell is tall, or if the motor drones, smells hot or blinks bulbs. Those go to us, along with Lighting Fixture Installation and Recessed Lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Sedamsville',
-        body: 'Little river cottages with original sash feel every cold snap, and furnace heat drifts up into the plaster and the upstairs bedrooms. Leave the fan reversed on its slowest setting from December on. It spreads that stalled warmth outward and down past the windows, the ground floor loses its chill, and the gas furnace cycles somewhat less. On a proper box it’s safe both ways.',
+        body: 'Little river cottages with original sash feel every cold snap, and the furnace heat that should warm the rooms drifts up into the plaster and the upstairs bedrooms instead. Leaving the fan reversed on its slowest setting from December on pushes that stalled warmth outward along the ceiling and back down past the windows, so the ground floor loses its chill and the gas furnace cycles somewhat less. Running it backward carries no risk either, since a fan hung on a proper box is safe turning both ways.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Ceiling Fans',

@@ -12,7 +12,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Kennedy Heights, can I arrange recessed lights myself?',
-      a: 'Holes in a rented ceiling are the owner’s call, so your landlord signs off and schedules us. Ohio puts upkeep of landlord-supplied wiring and light fixtures on owners in ORC 5321.04 (A)(4). We’re electricians, not lease referees, and a dead bulb remains something a tenant may swap.',
+      a: 'Holes in a rented ceiling are the owner’s call, so your landlord signs off and schedules us. Ohio puts upkeep of landlord-supplied wiring and light fixtures on owners in ORC 5321.04 (A)(4). We handle the electrical work rather than refereeing leases, and a dead bulb remains something a tenant may swap without asking.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Kennedy Heights',
-        body: 'Rooms wired around a center fixture glow in the middle and fade at the walls, and table lamps only patch that. On an existing light, start with a new bulb, the wall switch and the breaker, and make sure the dimmer is meant for LED. When a room is simply too dark, we map where you chop vegetables, read and walk through, and aim the cans there. Leave big gaps and bands of shadow cross the floor; overdo it and the room looks bleached. We study the room and ceiling, place the lights, pick housings, connect and mount each one, test it, and say how many fixtures the room needs.',
+        body: 'Rooms wired around a center fixture glow in the middle and fade at the walls, and table lamps only patch that. If an existing light is the complaint, start with a new bulb, the wall switch and the breaker, and make sure the dimmer is meant for LED. When a room is simply too dark, the answer is light in the right places, so we map where you chop vegetables, read and walk through, and aim the cans there. The spacing takes balance, since big gaps let bands of shadow cross the floor and too many cans leave the room looking bleached. We study the room and ceiling, say how many fixtures it needs, place the lights and pick housings, then connect, mount and test each one.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Kennedy Heights',
-        body: 'Ceilings in older houses on the ridge tend to be plaster over tight framing, with old cable running through the bays, and attic insulation may sit right on top of the upper floor. Housings in contact with that insulation need an IC rating. Adding lights usually means a new circuit or a load check on the one already there, and we guard the original wiring as we fish new cable. A remodel with open framing goes quickly; finished plaster needs small openings and patching. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for the city, and we arrange ours.',
+        body: 'Ceilings in older houses on the ridge tend to be plaster over tight framing, with old cable running through the bays, and attic insulation may sit right on top of the upper floor. Housings in contact with that insulation need an IC rating. Adding lights usually means a new circuit or a load check on the one already there, and we guard the original wiring as we fish new cable. A remodel with open framing goes quickly, while finished plaster needs small openings and patching. In both cases we arrange the permit, which Inspection Bureau, Inc. (IBI) reviews and inspects for the city.',
       },
       {
         title: 'LED Recessed Lighting by Room in Kennedy Heights',
-        body: 'LED cans do the most good in the dark corners these older houses have. An upstairs hall gets light from the top step to the far bedroom. Kitchen counters come out of shadow. A bathroom over the dining room takes a damp-listed trim. A basement den feels taller. The LEDs run for years between changes and pull less power than the old incandescent globes.',
+        body: 'LED cans do the most good in the dark corners these older houses have. An upstairs hall gets light from the top step to the far bedroom, and kitchen counters come out of shadow. A bathroom over the dining room takes a damp-listed trim, and a basement den feels taller. The LEDs run for years between changes and pull less power than the old incandescent globes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of recessed lights in an older home in Kennedy Heights?',
-        a: 'The fixture count, how hard the joists are to reach through plaster, and how much new cable the layout needs. We draw the plan, then quote a flat figure you approve before work. Open framing during a remodel costs less. Qualifying homeowners can finance it.',
+        a: 'The fixture count, how hard the joists are to reach through plaster, and how much new cable the layout needs. For the same reason, open framing during a remodel costs less, since nothing has to be fished through plaster. We draw the plan, then quote a flat figure you approve before work, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can I put recessed lights in an older bathroom in Kennedy Heights?',

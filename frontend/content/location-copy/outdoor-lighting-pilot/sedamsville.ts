@@ -12,7 +12,7 @@ export const sedamsville: LocationServiceCopy = {
     },
     {
       q: 'Who arranges outdoor lighting for a rented cottage or double in Sedamsville?',
-      a: 'The landlord does. A tenant can ask, but new fixtures or wiring on a rented cottage or double are the owner’s approval to give and the owner’s bill. Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for keeping the electrical fixtures they provide good and safe. We install lights, not leases. Swapping a dead bulb is fine.',
+      a: 'The landlord does. A tenant can ask, but new fixtures or wiring on a rented cottage or double are the owner’s approval to give and the owner’s bill, and Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for keeping the electrical fixtures they provide good and safe. Swapping a dead bulb is still fine for a tenant. We install lights, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Sedamsville',
-        body: 'Most work in Sedamsville is line-voltage hardware on the building, such as a new stoop lamp, a separate light at each door of a double and a motion head in the gangway. The steep lot out back can take low-voltage step lights on a 12-volt transformer, a safer choice on damp ground. We hang nothing outdoors without a wet-location label, because a fixture meant for a hallway gives out quickly in rain off the river valley. We fit LED. When a lamp stops, try a new bulb and check the breaker and any GFCI outlet first.',
+        body: 'Most work in Sedamsville is line-voltage hardware on the building, such as a new stoop lamp, a separate light at each door of a double and a motion head in the gangway. The steep lot out back can take low-voltage step lights on a 12-volt transformer, a safer choice on damp ground. Whatever goes up, we hang nothing outdoors without a wet-location label, because a fixture meant for a hallway gives out quickly in rain off the river valley, and every lamp we fit is LED. When one stops later, try a new bulb and check the breaker and any GFCI outlet first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Sedamsville',
@@ -35,7 +35,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Sedamsville',
-        body: 'These cottages often still carry original wiring, and we look it over before it feeds anything outdoors. New runs get outdoor cable, sealed splices and GFCI protection, built for the roughly 100 nights a year at or below freezing that NOAA counts at CVG. The 1937 flood hit this neighborhood hard, so a fixture that has been underwater stays off until tested. In Cincinnati, IBI (Inspection Bureau, Inc.) handles electrical permits, and we file one when needed.',
+        body: 'These cottages often still carry original wiring, so we look it over before it feeds anything outdoors. New runs get outdoor cable, sealed splices and GFCI protection, built for the roughly 100 nights a year at or below freezing that NOAA counts at CVG. Water is the other concern here, since the 1937 flood hit this neighborhood hard, and any fixture that has been underwater stays off until tested. In Cincinnati, IBI (Inspection Bureau, Inc.) handles electrical permits, and we file one when needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Outdoor Lighting',

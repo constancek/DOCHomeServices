@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'As the Clermont County seat on the East Fork, Batavia has houses that go back generations, and their plumbing shows it. Census figures put the median home at 1955, with roughly six in ten built before 1960, years when galvanized supply and cast-iron drains were standard. Four households in ten rent, and a quarter of homes sit in buildings of five or more units. Landlords, owners and tenants who pass leaks along to them can all use this page. We price the repair in writing before cutting.',
+    'As the Clermont County seat on the East Fork, Batavia has houses that go back generations, and their plumbing shows it. Census figures put the median home at 1955, with roughly six in ten built before 1960, years when galvanized supply and cast-iron drains were standard. Four households in ten rent, and a quarter of homes sit in buildings of five or more units. Landlords, owners and tenants who pass leaks along to them can all use this page, and whoever books the work sees the repair priced in writing before we cut.',
   emergencyParagraph:
-    'Once a supply line bursts, it will flood walls and floors until someone closes the main. Within days the wet areas can grow mold, a real problem for anyone with asthma. The area’s January low hovers near 23°F, enough to freeze a pipe in an exterior wall. Most bursts get a plumber from us the same day, weekends too.',
+    'Once a supply line bursts, it will flood walls and floors until someone closes the main. The harm continues after the water stops, because within days the wet areas can grow mold, a real problem for anyone with asthma. Cold makes a burst more likely here, since the area’s January low hovers near 23°F, enough to freeze a pipe in an exterior wall. Most bursts get a plumber from us the same day, weekends too.',
   commonIntro:
     'In older houses and apartment buildings around the county seat, a damaged pipe in Batavia usually gives these four signs.',
   localFaqs: [

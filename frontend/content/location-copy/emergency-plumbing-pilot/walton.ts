@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton is really two towns in plumbing terms, an old core around Main Street and a ring of newer subdivisions. Census figures place one home in five before 1960 and more than half after 2000, which splits our emergency calls between corroded pipe in the old houses and failed water heaters and fittings in the new ones. Some homes are rented, including a number of two-unit houses. Whatever the call, the plumber stops the water and settles a flat price with you before fixing anything.',
   emergencyParagraph:
-    'Water coming through the ceiling of a finished room, or sewage spreading where children play, costs more every hour it runs. Boone County sees about 100 freezing nights a year, and a pipe in the outside wall of an older house near Main Street cracks first. A plumber gets to most houses in town that same day, weekends included.',
+    'Water coming through the ceiling of a finished room, or sewage spreading where children play, costs more every hour it runs. Cold brings its own share of these calls: Boone County sees about 100 freezing nights a year, and a pipe in the outside wall of an older house near Main Street cracks first. A plumber gets to most houses in town that same day, weekends included.',
   commonIntro:
     'In Walton, old houses near Main Street and the newer subdivisions around them give us these four plumbing emergencies most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Walton',
-        body: 'In Walton, burst pipes depend on which half of town you live in. Around Main Street, the oldest houses may still carry steel supply pipe that corrodes from inside until a thin spot opens in a cold snap. In the subdivisions, the failure is more often a fitting, valve or appliance hose. A broken line releases hundreds of gallons of water a day, soaking floors and walls, threatening wiring and giving mold somewhere to grow. Our plumber shuts the supply, removes the failed piece, installs new pipe and runs water through the line to confirm the fix. You also get advice on the runs most exposed to cold.',
+        body: 'In Walton, burst pipes depend on which half of town you live in. Around Main Street, the oldest houses may still carry steel supply pipe that corrodes from inside until a thin spot opens in a cold snap. In the subdivisions, the failure is more often a fitting, valve or appliance hose. A broken line releases hundreds of gallons of water a day, soaking floors and walls, threatening wiring and giving mold somewhere to grow. Our plumber shuts the supply, removes the failed piece, installs new pipe and runs water through the line to confirm the fix, and before leaving gives you advice on the runs most exposed to cold.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Walton',
@@ -37,7 +37,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Walton',
-        body: 'Find the main and turn it fully off. Older houses usually hide it where the service pipe enters, and the newer ones mostly put it beside the heater. Leave every fixture on the bad line unused, get rugs and electronics clear and keep kids and pets away from waste water. Smelling gas means everybody leaves, and then someone calls the gas utility or 911 from outside. Ring us and we’ll talk you through the valve.',
+        body: 'Find the main and turn it fully off. Older houses usually hide it where the service pipe enters, and the newer ones mostly put it beside the heater. Once it’s off, leave every fixture on the bad line unused, get rugs and electronics clear and keep kids and pets away from waste water. If you smell gas, the order changes, and everybody leaves before someone calls the gas utility or 911 from outside. If the valve won’t turn up, ring us and we’ll talk you through finding it.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Call Us for Emergency Plumbing',

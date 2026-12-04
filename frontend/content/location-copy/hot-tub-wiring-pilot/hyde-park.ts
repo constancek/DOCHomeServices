@@ -43,7 +43,7 @@ export const hydePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does hot tub wiring cost in Hyde Park?',
-        a: 'Nobody can say until the panel is opened. After that you get one fixed figure to approve before any work. Panel room and headroom, the length of run between panel and tub, and whether the panel has to be replaced first are what move it. Qualifying homeowners can finance.',
+        a: 'Nobody can say until the panel is opened, because what moves the price starts there: panel room and headroom, the length of run between panel and tub, and whether the panel has to be replaced first. Once we’ve looked, you get one fixed figure to approve before any work. Qualifying homeowners can finance.',
       },
       {
         q: 'How long does it take to wire a hot tub in Hyde Park?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Globes and flush mounts that swallow bulbs month after month drive most LED calls from Bond Hill. Census figures show nearly half of local homes predate 1940 and most of the remainder went up before 1960, a mix of doubles, small multi-family buildings east and west of Reading Road and the Tudor Revival row on Bella Vista. Plenty still have push-button or toggle switches, shallow ceiling boxes and cloth-wrapped leads. Our electrician checks each fitting, dimmer and run of cable and sets a fixed figure before a ladder goes up.',
+    'Globes and flush mounts that swallow bulbs month after month drive most LED calls from Bond Hill. Census figures show nearly half of local homes predate 1940 and most of the remainder went up before 1960, a mix of doubles, small multi-family buildings east and west of Reading Road and the Tudor Revival row on Bella Vista. Wiring that old leaves its marks, and plenty still have push-button or toggle switches, shallow ceiling boxes and cloth-wrapped leads. Our electrician checks each fitting, dimmer and run of cable and sets a fixed figure before a ladder goes up.',
   commonIntro:
     'Pre-war doubles and older single houses fill Bond Hill, which shapes the lighting troubles we see most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Bond Hill',
-        body: 'Sealed glass domes trap the heat a filament throws off, which is why, in Bond Hill, sockets brown and bulbs quit so fast. Diodes emit light as current crosses a semiconductor chip, so the dome stays cool, the meter turns slower and replacements become rare. A spare bulb, a flip of the breaker and a dimmer labeled for LED rule out simple causes. When a parlor or kitchen just feels gloomy, we study the layout, choose fittings and their positions, map safe wiring, mount the new pieces and judge brightness and code compliance before leaving.',
+        body: 'Sealed glass domes trap the heat a filament throws off, which is why, in Bond Hill, sockets brown and bulbs quit so fast. Diodes emit light as current crosses a semiconductor chip, so the dome stays cool, the meter turns slower and replacements become rare. If a light acts up, a spare bulb, a flip of the breaker and a dimmer labeled for LED rule out the simple causes first. When a parlor or kitchen just feels gloomy, we study the layout, choose fittings and their positions, map safe wiring, mount the new pieces and judge brightness and code compliance before leaving.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Bond Hill',
-        body: 'Push-button switches and shallow pancake boxes from the 1920s and 1930s often need replacing to satisfy today’s code once new fittings go up. Rotary dimmers of that era were engineered to throttle heavy filament loads, and diodes draw too little for them, so expect hum or shimmer until an LED-rated control takes over, a modest swap. Cabinet strips in a compact kitchen and any new ceiling housing need fresh feeds. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file one wherever the work calls for it. You sign off on the wiring figure first.',
+        body: 'Push-button switches and shallow pancake boxes from the 1920s and 1930s often need replacing to satisfy today’s code once new fittings go up. The dimmers from that era bring their own trouble. Rotary dimmers were engineered to throttle heavy filament loads, and diodes draw too little for them, so expect hum or shimmer until an LED-rated control takes over, which is a modest swap. Cabinet strips in a compact kitchen and any new ceiling housing need fresh feeds run to them. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file one wherever the work calls for it. You sign off on the wiring figure first.',
       },
       {
         title: 'LED Color Temperature by Room in Bond Hill',
@@ -52,7 +52,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'What makes my LED bulbs shimmer when I turn the dimmer down?',
-        a: 'A control from the filament era needs a heavy load to regulate. Diodes sip so little current that it loses its grip, so the light wavers or the plate drones. An LED-rated replacement is a quick change and usually ends it.',
+        a: 'Usually the dimmer. A control from the filament era needs a heavy load to regulate, and LEDs sip so little current that it loses its grip, so the light wavers or the plate drones. Swapping in an LED-rated dimmer is a quick change and usually ends it.',
       },
       {
         q: 'Which shade of LED white belongs in each part of the house?',

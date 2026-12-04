@@ -35,7 +35,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Alexandria',
-        body: 'That single receptacle a builder left near the slider rarely reaches a patio down the hill, and it cannot run lights switched from the kitchen. So we bring a dedicated circuit out through the rim joist or a soffit, or lay it in a slit trench under sod. GFCI protection covers each run, and joints sit in gasketed boxes built to handle a January low near 23°F, per NOAA. The cost comes first.',
+        body: 'That single receptacle a builder left near the slider rarely reaches a patio down the hill, and it cannot run lights switched from the kitchen. So we bring a dedicated circuit out through the rim joist or a soffit, or lay it in a slit trench under sod. GFCI protection covers each run, and joints sit in gasketed boxes built to handle a January low near 23°F, per NOAA. You see the cost of that route before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Patio Lighting',

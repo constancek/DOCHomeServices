@@ -8,11 +8,11 @@ export const ross: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We heat with fuel oil in Ross. Can that affect the air inside?',
-      a: 'A healthy oil furnace shouldn’t leave a smell in the living space. If you notice an oily or sooty odor, or black dust near registers, the burner or flue needs a look before any air equipment does, and we’ll book that as a furnace repair. A working carbon monoxide alarm on each floor matters in an oil-heated house.',
+      a: 'A healthy oil furnace shouldn’t leave a smell in the living space. If you notice an oily or sooty odor, or black dust near registers, the burner or flue needs a look before any air equipment does, and we’ll book that as a furnace repair. A burner that isn’t running clean can also put out carbon monoxide, which is why a working carbon monoxide alarm on each floor matters in an oil-heated house.',
     },
     {
       q: 'Our basement in Ross got wet in the March flooding. Is the air safe?',
-      a: 'Dry the space out fully before judging it, and don’t run a furnace or air handler that sat in water until it’s been checked. Then a test shows whether moisture and mold spores are still in the air. A dehumidifier on the system usually follows. Visible mold growth goes to Mold Prevention & Remediation.',
+      a: 'Dry the space out fully before judging it, and don’t run a furnace or air handler that sat in water until it’s been checked. Once it’s dry, a test shows whether moisture and mold spores are still in the air, and a dehumidifier on the system usually follows to keep the basement from staying damp. Visible mold growth is a separate job that goes to Mold Prevention & Remediation.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Fitting equipment makes sense when allergies or asthma run in the family, when a crawlspace or basement keeps the house smelling damp, when pets shed through every room, or when winter heat leaves everyone with dry skin and static. It doesn’t make sense for a dirty filter, which a new one may fix on its own. A portable unit can handle one stuffy room. Water coming in from a crack or bad gutter has to be fixed before any dehumidifier will help. You can change the filter when it’s grey and keep returns uncovered between visits.',
+        body: 'Fitting equipment makes sense when allergies or asthma run in the family, when a crawlspace or basement keeps the house smelling damp, when pets shed through every room, or when winter heat leaves everyone with dry skin and static. It doesn’t make sense for a dirty filter, since a new one may fix the problem on its own, and a portable unit can handle a single stuffy room without anything installed. Damp has its own order of work too: water coming in from a crack or a bad gutter has to be fixed before any dehumidifier will help. Between visits, you can keep things on track by changing the filter when it turns gray and keeping the returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Ross',
-        body: 'Ohio Valley summers bring heavy, humid air, and heating season dries the house out. A dehumidifier on the system protects a basement or crawlspace through the wet months and helps stop mold and mildew. A humidifier on the furnace adds moisture back once the heat is on. A whole-home purifier or media filter cleans the air through every duct, cutting allergens and pet dander.',
+        body: 'Ohio Valley summers bring heavy, humid air, and heating season dries the house out, so in Ross, a home swings between too much moisture and too little over a year. In the wet months, a dehumidifier on the system protects a basement or crawlspace and helps stop mold and mildew. Once the heat is on, a humidifier on the furnace adds moisture back. Through both seasons, a whole-home purifier or media filter cleans the air moving through every duct, cutting allergens and pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Most of our work in Ross is in 1960s and 1970s houses, some still heated by oil. Our team has been family owned since 1993, with licensed, insured technicians who pass background checks and drug tests.',
+      'Most of our work in Ross is in 1960s and 1970s houses, some still heated by oil, so our technicians know those older systems well. The team behind that work has been family owned since 1993, and every technician is licensed and insured and has passed background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality service cost in Ross?',
@@ -48,11 +48,11 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean my house has poor indoor air?',
-        a: 'Allergies that are worse inside than out, a stale or earthy smell, dust that settles again within a day, sweating windows in cold weather and dry, cracked skin once the furnace runs. A single sign can have a simple cause. When several show up together, a test is worth booking.',
+        a: 'The common signs are allergies that are worse inside than out, a stale or earthy smell, dust that settles again within a day, sweating windows in cold weather and dry, cracked skin once the furnace runs. A single sign can have a simple cause, but when several show up together, a test is worth booking.',
       },
       {
         q: 'How often should I swap out my furnace filter?',
-        a: 'Swap it whenever it looks dirty. Slide it out and look; if the surface is grey and matted, it’s time. Dogs, cats and a damp crawlspace all load a filter faster, as does a furnace and AC working through long seasons. A filter that clogs fast is a reason to test.',
+        a: 'Swap it whenever it looks dirty: slide it out and look, and if the surface is gray and matted, it’s time. Dogs, cats and a damp crawlspace all load a filter faster, as does a furnace and AC working through long seasons. If yours clogs fast even so, that is a reason to test the air.',
       },
     ],
   },

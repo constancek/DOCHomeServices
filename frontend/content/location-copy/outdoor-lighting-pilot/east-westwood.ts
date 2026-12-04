@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'In East Westwood, outdoor lighting is mostly something landlords arrange. Census figures show about three households in four renting, spread across doubles, small houses and sizable apartment buildings, and the median home dating from 1958. Practically, that means a lone stoop light up front, a weak bulb over the side entry and a parking pad or back stairs left unlit. Property managers look after complex grounds. Before any drilling, we tour the building, meter the circuit and put a written price in front of the owner.',
+    'In East Westwood, outdoor lighting is mostly something landlords arrange. Census figures show about three households in four renting, spread across doubles, small houses and sizable apartment buildings, with the median home dating from 1958. In practice, that often leaves a lone stoop light up front, a weak bulb over the side entry and a parking pad or back stairs left unlit. On the larger complexes, property managers look after the grounds and are the people we walk the site with. Before any drilling, we tour the building, meter the circuit and put a written price in front of the owner.',
   commonIntro:
     'Rental buildings set the tone off Harrison Avenue, and most requests come from owners who want entries and walkways safer for tenants after dark.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in East Westwood',
-        body: 'Nearly everything we put up in this neighborhood is line-voltage, fastened to brick or siding and tied into a building circuit, whether that is a new entry fixture, a wall light beside the side door or a motion head sweeping the drive. Houses with a strip of grass or a short front walk can add low-voltage path lights off a 12-volt transformer. Each outdoor fixture carries a wet-location rating, because indoor hardware breaks down fast in the weather. LED trims the electric bill for whoever pays it. If yesterday’s working light is dark today, try the bulb, the switch, the breaker and the photocell.',
+        body: 'Nearly everything we put up in this neighborhood is line-voltage, fastened to brick or siding and tied into a building circuit, whether that is a new entry fixture, a wall light beside the side door or a motion head sweeping the drive. Houses with a strip of grass or a short front walk can add low-voltage path lights off a 12-volt transformer. Each outdoor fixture carries a wet-location rating, because indoor hardware breaks down fast in the weather, and going LED trims the electric bill for whoever pays it. If a light that worked yesterday is dark today, try the bulb, the switch, the breaker and the photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in East Westwood',
-        body: 'Tenants use side and rear doors at least as much as the front, so those come first, with fixtures angled down over steps and the route to parking. Glare control matters because buildings stand close together and nobody wants a floodlight aimed into the bedroom next door. Light at entries and shadowed corners improves visibility and helps deter unwanted activity. The owner walks the lot with us, approves layout and price, and then we mount, connect and test. Most rental jobs here wrap up within one day.',
+        body: 'Tenants use side and rear doors at least as much as the front, so those come first, with fixtures angled down over steps and the route to parking. Glare control matters because buildings stand close together and nobody wants a floodlight aimed into the bedroom next door. Kept low and aimed well, light at entries and shadowed corners improves visibility and helps deter unwanted activity. The owner walks the lot with us and approves layout and price, then we mount, connect and test, and most rental jobs here wrap up within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in East Westwood',

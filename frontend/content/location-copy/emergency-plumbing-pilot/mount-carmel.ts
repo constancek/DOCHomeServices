@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'In Mount Carmel, the call we get most is a tank heater giving out in a house full of people, with storm-day drain backups close behind. The median home in this Union Township community dates from 1973, and two in three are single detached houses, per Census figures, so many heaters and drain lines are the originals. Tenants in the apartment complexes should ring the office first. We stop the damage, then settle a price with you before repairs.',
+    'In Mount Carmel, the call we get most is a tank heater giving out in a house full of people, with storm-day drain backups close behind. Both trace back to the housing: the median home in this Union Township community dates from 1973, and two in three are single detached houses, per Census figures, so many heaters and drain lines are the originals. Tenants in the apartment complexes should ring the office first. We stop the damage, then settle a price with you before repairs.',
   emergencyParagraph:
-    'Wastewater on a basement floor where the kids play, or a split line soaking the room below, does more harm each hour it sits. NOAA counts about 100 freezing nights in a Cincinnati-area year, plenty to crack exposed pipe in a fifties or sixties house. We get a plumber to most of Union Township that day, Saturday and Sunday too.',
+    'Wastewater on a basement floor where the kids play, or a split line soaking the room below, does more harm each hour it sits. Cold makes these calls more common, because NOAA counts about 100 freezing nights in a Cincinnati-area year, plenty to crack exposed pipe in a fifties or sixties house. We get a plumber to most of Union Township that day, Saturday and Sunday too.',
   commonIntro:
     'Mid-century and seventies houses, plus the apartment complexes, keep these emergencies on our board.',
   localFaqs: [

@@ -35,7 +35,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in White Oak',
-        body: 'Families keep living in the house. The crew moves through one room after another, keeps the taps working wherever it can and closes the main only briefly while a new branch is connected. Expect a few days to a week depending on home size. In an apartment block, shutoff times go to the owner in advance so renters can plan, and every space is swept clean before the crew leaves it.',
+        body: 'Families keep living in the house while we repipe. The crew moves through one room after another, keeps the taps working wherever it can and closes the main only briefly while a new branch is connected, and the whole job takes a few days to a week depending on home size. In an apartment block, shutoff times go to the owner in advance so renters can plan, and every space is swept clean before the crew leaves it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Repiping',

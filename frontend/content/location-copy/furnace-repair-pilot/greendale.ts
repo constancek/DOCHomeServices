@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'In Greendale, furnace repair nearly always means a gas furnace, since Census figures show 87.4% of homes heat with gas. Most houses here went up between 1940 and 1979, so the furnace has usually been swapped at some point and connected to older ductwork and venting, and we look at both while we’re there. Most homes are owner-occupied, so you’re the one approving the work. You hear what broke, and what it costs, before a tool comes out.',
+    'In Greendale, furnace repair nearly always means a gas furnace, since Census figures show 87.4% of homes heat with gas. Most houses here went up between 1940 and 1979, so the furnace has usually been swapped at some point and connected to older ductwork and venting, and we look at both while we’re there. Most homes are owner-occupied, so you’re the one approving the work, and we make sure you hear what broke, and what it costs, before a tool comes out.',
   emergencyParagraph:
-    'Greendale sits across the state line, yet NOAA normals for the CVG weather station still put its January low around 23 degrees. With the furnace out, babies, older relatives and anyone ill get cold first, and a long outage puts pipes at risk. Gas or electric, most Greendale furnace calls get a same-day visit from us, weekends too.',
+    'Greendale sits across the state line, yet NOAA normals for the CVG weather station still put its January low around 23 degrees. At that temperature a house without heat cools fast, babies, older relatives and anyone ill feel it first, and a long outage puts pipes at risk. Gas or electric, most furnace calls in Greendale get a same-day visit from us, weekends too.',
   commonIntro:
     'Greendale burns gas in mostly mid-century houses, and the furnaces in them are getting on. The calls we take most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Five minutes of checking can save a Greendale service call. Thermostat on heat, new batteries in it. Furnace switch on, breaker not tripped, filter not clogged. Then push the furnace door in hard, since a lot of furnaces sit dead behind a safety switch until that panel seats. If heat returns, cancel the visit. A gas smell changes everything: leave switches alone, try no relighting, walk out and ring the gas company from the yard. If none of the checks helps, our technician tracks down the fault, explains it in plain words, sets a flat price you approve, then runs the furnace through a cycle before leaving.',
+        body: 'Five minutes of checking can save a Greendale service call. Make sure the thermostat is on heat and has new batteries. Then confirm the furnace switch is on, the breaker isn’t tripped and the filter isn’t clogged. Finally, push the furnace door in hard, since a lot of furnaces sit dead behind a safety switch until that panel seats. If heat returns, cancel the visit. A gas smell changes everything: leave switches alone, try no relighting, walk out and ring the gas company from the yard. If none of the checks helps, our technician tracks down the fault, explains it in plain words, sets a flat price you approve, then runs the furnace through a cycle before leaving.',
       },
       {
         title: 'Repair or Replace Your Furnace in Greendale?',
-        body: 'A mid-century Greendale house can hold a furnace from any decade, so the house’s age says little. Read the date on the furnace label. On a fairly young unit, a worn igniter or weak inducer motor gets repaired. A crack in the heat exchanger is a carbon monoxide risk first and a money question second, and if the CO alarm sounds, everybody outside straight away. We pull the permit on any replacement. Before deciding anything, line up this winter’s gas bills against last winter’s. A jump in an ordinary winter often traces back to a furnace fault.',
+        body: 'A mid-century house in Greendale can hold a furnace from any decade, so the house’s age says little and the date on the furnace label tells us far more. On a fairly young unit, a worn igniter or weak inducer motor gets repaired. A crack in the heat exchanger is different: it is a carbon monoxide risk first and a money question second, and if the CO alarm sounds, everybody goes outside straight away. When replacement is the answer, we pull the permit. Before deciding anything, line up this winter’s gas bills against last winter’s, because a jump in an ordinary winter often traces back to a furnace fault.',
       },
     ],
     whyTitle: 'Why Greendale Homeowners Call Us',
     whyParagraph:
-      'In Greendale you get an account of the failed part and a flat-rate price to sign off before work begins. Family owned since 1993, and if a repair falls short, we make it right or you don’t pay.',
+      'In Greendale you get an account of the failed part and a flat-rate price to sign off before work begins. We have been family owned since 1993, and if a repair falls short, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Greendale?',

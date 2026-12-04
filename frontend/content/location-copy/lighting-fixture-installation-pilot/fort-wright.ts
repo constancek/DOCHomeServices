@@ -27,11 +27,11 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Fort Wright',
-        body: 'In Fort Wright, taking an old fixture off a ceiling tells us how the builder did things in the 1950s, 1970s or 1990s. Should a light go dark, put in a bulb you trust, cycle the switch, look for a flipped breaker, and read the dimmer’s label for LED. When the old one is down, we test how solidly the box is attached, look the conductors over and find out if a ground runs to it. Whatever falls below code is fixed. Then the new fixture is snugged up, connected and switched on and off a few times before we pack the ladder.',
+        body: 'In Fort Wright, taking an old fixture off a ceiling tells us how the builder did things in the 1950s, 1970s or 1990s. If a light simply goes dark, a few checks come first: put in a bulb you trust, cycle the switch, look for a flipped breaker, and read the dimmer’s label for LED. When a fixture is being replaced, we test how solidly the box is attached once the old one is down, look the conductors over and find out if a ground runs to it. Whatever falls below code is fixed. Then the new fixture is snugged up, connected and switched on and off a few times before we pack the ladder.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Fort Wright',
-        body: 'A fixture weighs on its box every minute it’s up, so the box has to be equal to it. Chandeliers and other hefty pieces need hardware listed for that load, and a fixture spinning fan blades needs a box labelled for fans. Split-levels and ranches from the 1950s and 1960s in Fort Wright can be missing a ground at the ceiling, and that’s resolved before some fixtures are hung. Lighting a spot that never had a fixture means new cable, a switch where sensible and, in most places here, a permit, all written into the quote.',
+        body: 'A fixture weighs on its box every minute it’s up, so the box has to be equal to it. Chandeliers and other hefty pieces need hardware listed for that load, and a fixture spinning fan blades needs a box labeled for fans. Split-levels and ranches from the 1950s and 1960s in Fort Wright can be missing a ground at the ceiling, and that’s resolved before some fixtures are hung. Lighting a spot that never had a fixture means new cable, a switch where sensible and, in most places here, a permit, all written into the quote.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Fort Wright',

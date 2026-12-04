@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Milford',
-        body: 'A frosty roof is the job we take off your plate. First comes an on-site talk and estimate, next a design you approve, then the hang, and most homes are a single day. Every clip is set to grip until takedown day, snow and ice included. National Weather Service records put the first freeze around October 25, and a glazed roof is no place for a ladder, which is why early callers get first pick of dates. Once November arrives, the calendar fills quickly and stays full.',
+        body: 'A frosty roof is the job we take off your plate. National Weather Service records put the first freeze around October 25, and a glazed roof is no place for a ladder, which is why early callers get first pick of dates; once November arrives, the calendar fills quickly and stays full. The work starts with an on-site talk and estimate, next comes a design you approve, then the hang, and most homes are a single day. Every clip is set to grip until takedown day, snow and ice included.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Milford',
-        body: 'An older house near Main Street might have one outdoor outlet, or none that still works. We map the load over more than one circuit, guard outside runs with GFCI and use connectors rated for weather. A missing receptacle can be added on the same visit, priced before the work. When lights fail, the reset on the GFCI and the breaker are the places to look first. We handle repairs during the season, and removal is booked with the install.',
+        body: 'An older house near Main Street might have one outdoor outlet, or none that still works, so we map the load over more than one circuit, guard outside runs with GFCI and use connectors rated for weather. A missing receptacle can be added on the same visit, priced before the work. If lights fail during the season, the reset on the GFCI and the breaker are the places to look first, and anything past that is a repair we handle. Removal is booked with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Milford Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to light a home in Milford for the holidays?',
-        a: 'Three things drive it, namely the size of the house, how involved the design gets and the materials. A ranch eave by itself prices differently from a tall house with the porch, trees and walk lit. You get a flat rate on site, before the crew climbs anything.',
+        a: 'The size of the house, how involved the design gets and the materials set the price. That is why a ranch eave lit by itself prices differently from a tall house with the porch, trees and walk all lit. You get a flat rate on site, before the crew climbs anything.',
       },
       {
         q: 'How long does the install take, and when should I call in Milford?',
@@ -52,7 +52,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'What do I gain by having holiday light installers come to Milford?',
-        a: 'No one in your family climbs a ladder in December. Load and GFCI protection are worked into the layout, so the display stays lit, and in January it disappears on schedule without anyone giving it a thought.',
+        a: 'You gain a December with no one in your family on a ladder. Load and GFCI protection are worked into the layout, so the display stays lit through the season, and in January it disappears on schedule without anyone giving it a thought.',
       },
     ],
   },

@@ -33,7 +33,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Many Columbia-Tusculum no-heat calls turn out to need a radiator key, not a technician. Feel each radiator: cool along its upper fins while the base is hot means trapped air, so crack the valve at the side until it sputters water. Next, glance at the boiler gauge; a hot water system sitting under its usual mark after that wants refilling. A thermostat left on cool or off, or a boiler switch someone bumped, fools people too. Ring us once the gauge sinks again, a valve weeps, pipes hammer, or a code flashes. Gas odor: walk out, leave switches alone, phone Duke Energy or 911 from the sidewalk.',
+        body: 'Many Columbia-Tusculum no-heat calls turn out to need a radiator key, not a technician. Start by feeling each radiator: cool along its upper fins while the base is hot means trapped air, so crack the valve at the side until it sputters water. Bleeding lets a little water out, so glance at the boiler gauge next; a hot water system sitting under its usual mark after that wants refilling. A thermostat left on cool or off, or a boiler switch someone bumped, fools people too. Ring us once the gauge sinks again, a valve weeps, pipes hammer, or a code flashes. If you smell gas, walk out, leave switches alone, and phone Duke Energy or 911 from the sidewalk.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Columbia-Tusculum?',
@@ -42,7 +42,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     ],
     whyTitle: 'Why Columbia-Tusculum Homeowners Call Us',
     whyParagraph:
-      'Columbia was settled in 1788, a month before the town that became Cincinnati, and plenty of the houses here still heat with radiators. Our techs are licensed, insured, background-checked and drug-tested, and you approve the flat-rate price first.',
+      'Columbia was settled in 1788, a month before the town that became Cincinnati, and plenty of the houses here still heat with radiators, which is the work our techs come ready for. Each one is licensed, insured, background-checked and drug-tested, and you approve the flat-rate price first.',
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in Columbia-Tusculum?',

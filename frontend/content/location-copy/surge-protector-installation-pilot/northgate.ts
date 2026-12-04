@@ -8,7 +8,7 @@ export const northgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'How do residents of an apartment complex in Northgate get surge protection?',
-      a: 'Through the management office, because panel work in a managed complex is the owner’s call and they schedule it. Today you can put decent strips on the television, laptop and modem you own. Ohio’s landlord statute, ORC 5321.04, makes owners keep the electrical fixtures they supply safe and working. We fit surge protection; leases are theirs.',
+      a: 'Through the management office, because panel work in a managed complex is the owner’s call and they schedule it. Ohio’s landlord statute, ORC 5321.04, makes owners keep the electrical fixtures they supply safe and working. In the meantime, you can put decent strips on the television, laptop and modem you own. We fit surge protection; leases are theirs.',
     },
     {
       q: 'Is a heat pump worth protecting from surges in Northgate?',
@@ -27,7 +27,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Northgate',
-        body: 'Lightning is the rare case. Far more surges are small blips from the grid and from motors and compressors starting, and over the years they cook the electronics inside a heat pump, an electric furnace, a fridge and a washer. For a house heated by electricity in Northgate, a unit mounted at the panel bleeds that extra voltage off to ground before any branch circuit carries it. Your HVAC gets shielded, equipment tends to stay in service longer, a spike is less likely to start a fire, and thermostats and doorbell cameras keep working. Storm nights need less unplugging.',
+        body: 'Lightning is the rare case. Far more surges are small blips from the grid and from motors and compressors starting, and over the years they cook the electronics inside a heat pump, an electric furnace, a fridge and a washer. For a house heated by electricity in Northgate, a unit mounted at the panel bleeds that extra voltage off to ground before any branch circuit carries it. That shields your HVAC, tends to keep equipment in service longer, makes a spike less likely to start a fire and keeps thermostats and doorbell cameras working, so storm nights need less unplugging.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Northgate',
@@ -35,7 +35,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Northgate',
-        body: 'Placement is the first question, because the device has to sit on the panel in a spot that suits it. If the panel has no space or is wearing out, that is dealt with first, electrical panel replacement being one route, and the choice is yours. The work follows code and the maker’s instructions. Inspection Bureau, Inc. handles electrical permits for unincorporated Colerain Township, and we file ours with them and book the inspector.',
+        body: 'Placement is the first question, because the device has to sit on the panel in a spot that suits it. If the panel has no space or is wearing out, that is dealt with first, electrical panel replacement being one route, and the choice is yours. Once the panel is ready, the work follows code and the maker’s instructions. Inspection Bureau, Inc. handles electrical permits for unincorporated Colerain Township, and we file ours with them and book the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Surge Protection',

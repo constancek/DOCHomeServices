@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, plenty of garage work happens out back, in freestanding garages that face an alley behind older houses, often with one bulb hanging off a feed strung from the house generations ago. Census figures show more than a quarter of homes date from 1939 or earlier, against a median of 1956, so mid-century attached garages turn up too. Close to half of homes are rented. Whichever kind you own, we learn what goes on inside it and what feeds it, and the price is fixed before work begins.',
+    'In Hamilton, plenty of garage work happens out back, in freestanding garages that face an alley behind older houses, often with one bulb hanging off a feed strung from the house generations ago. Census figures show more than a quarter of homes date from 1939 or earlier, against a median of 1956, so mid-century attached garages turn up too, and close to half of homes are rented. Whichever kind of garage it is and whoever owns it, we learn what goes on inside it and what feeds it, and the price is fixed before work begins.',
   commonIntro: 'Owners and landlords in Hamilton usually reach for the phone once one of these wears thin.',
   localFaqs: [
     {
@@ -38,7 +38,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Hamilton',
-        body: 'A weather-rated lamp above the overhead door and a sensor light aimed down the alley make parking and the walk to the back porch easier after dark. Freestanding garages here often run on one elderly circuit from the house that won’t take more lighting or a miter saw. Then we pull a new circuit, spell out its cost first, and add tool receptacles during that same visit so a second appointment and permit never come up.',
+        body: 'A weather-rated lamp above the overhead door and a sensor light aimed down the alley make parking and the walk to the back porch easier after dark. Freestanding garages here often run on one elderly circuit from the house that won’t take more lighting or a miter saw. When that’s the case, we pull a new circuit, spell out its cost first, and add tool receptacles during that same visit so a second appointment and permit never come up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Garage Lighting',

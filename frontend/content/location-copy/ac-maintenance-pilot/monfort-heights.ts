@@ -40,7 +40,7 @@ export const monfortHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Book AC Maintenance With Us',
     whyParagraph:
-      'We tune up older houses with added central air and newer ones built with it all over Monfort Heights. Licensed, insured, background-checked and drug-tested technicians, with a flat price you approve before work.',
+      'We tune up older houses with added central air and newer ones built with it all over Monfort Heights. The technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Monfort Heights?',

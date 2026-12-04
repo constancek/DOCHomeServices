@@ -4,7 +4,7 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'Most homes in South Lebanon are recent: Census figures put the median year built at 2007, so many tanks are originals in garages and utility rooms, and swapping one is usually quick. The older houses in the town’s core are different, with basement heaters, older vents and valves that haven’t been turned in years. Apartments mostly have a closet tank per unit. If your heater just needs a new thermostat or the pilot relit, you don’t need a new one, and we’ll say so.',
   emergencyParagraph:
-    'Water escaping the tank: the cold valve above it goes off, then gas or breaker. Gas smell in the house: leave switches and pilot alone, get out, ring the gas company from the sidewalk. A carbon monoxide alarm means the house empties first. Infants, the sick and the elderly need hot water soonest. Same-day replacement on most calls, weekends included.',
+    'If water is escaping the tank, turn off the cold valve above it, then the gas or breaker. If you smell gas in the house, leave the switches and pilot alone, get out and ring the gas company from the sidewalk, and when a carbon monoxide alarm sounds, the house empties first. Infants, the sick and the elderly need hot water soonest, and we replace most tanks the same day, weekends included.',
   commonIntro:
     'In South Lebanon, replacements split between original tanks in newer subdivisions and basement heaters in the older core. These signs come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southLebanon: LocationServiceCopy = {
     },
     {
       q: 'Do you replace water heaters in the apartments in South Lebanon?',
-      a: 'Yes, when the owner or manager books it. A tenant’s part is a written note to the landlord about the dead heater; under ORC 5321.04 an Ohio landlord keeps the appliances they provide safe and working and supplies reasonable hot water. We install water heaters, not leases. A building on one shared heater is management’s decision.',
+      a: 'Yes, when the owner or manager books it. A tenant’s part is a written note to the landlord about the dead heater, because under ORC 5321.04 an Ohio landlord keeps the appliances they provide safe and working and supplies reasonable hot water. We install water heaters, not leases, so in a building on one shared heater the replacement is management’s decision.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in South Lebanon',
-        body: 'Size comes from the household: headcount, bathrooms going at once, and when demand spikes. A builder or a previous owner picked the tank that’s there now. Gas service is common in South Lebanon, but many houses run on electricity, so the new heater keeps whichever fuel the house is set up for. Gas models get their venting and supply line inspected before the quote. Tankless is an option you can ask about, not something we recommend by default. We pull the permit where one is needed and leave with the old tank.',
+        body: 'Size comes from the household, meaning headcount, bathrooms going at once, and when demand spikes. The tank that’s there now was picked by a builder or a previous owner, so we size the new one around the people using it today. Gas service is common in South Lebanon, but many houses run on electricity, so the new heater keeps whichever fuel the house is set up for, and on gas models we inspect the venting and supply line before the quote. Tankless is an option you can ask about, not something we recommend by default. We pull the permit where one is needed and leave with the old tank.',
       },
       {
         title: 'Financing a New Water Heater in South Lebanon',
-        body: 'A new water heater in South Lebanon can be financed. Approval comes with an instant credit decision, and early payoff carries no penalty. You approve the flat-rate price before work starts, so nobody puts off a replacement just because the tank picked a bad week to fail. Landlords with rental units in town can cover several heaters the same way. The technician has the details.',
+        body: 'A new water heater in South Lebanon can be financed, with an instant credit decision on approval and no penalty for paying it off early. You approve the flat-rate price before work starts, so nobody has to put off a replacement just because the tank picked a bad week to fail. Landlords with rental units in town can cover several heaters the same way, and the technician can walk you through the details on site.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Lebanon Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a water heater in South Lebanon?',
-        a: 'You get one flat price after the technician has seen the heater, and nothing starts until you approve it. The tank style, gas versus electric, the vent and the access decide it; a garage swap in a 2000s house is simpler than a basement in the older core. Weekend jobs cost no more.',
+        a: 'You get one flat price after the technician has seen the heater, and nothing starts until you approve it. The number depends on the tank style, gas versus electric, the vent and the access, which is why a garage swap in a 2000s house comes out simpler than a basement job in the older core. Weekend jobs cost no more than weekday ones.',
       },
       {
         q: 'Should I repair my water heater or replace it in South Lebanon?',

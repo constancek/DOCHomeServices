@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Expect a gas furnace in a postwar basement: that describes most North College Hill heating calls. Census figures place 51.0% of homes between 1940 and 1959 and show 72.1% heating with gas. After this many decades, most of these houses are on a replacement furnace, sometimes a fairly recent one. Another 22.8% of homes run on electric heat, and we fix those too. We trace the fault and settle the price with you before we start.',
+    'Expect a gas furnace in a postwar basement, since that describes most heating calls in North College Hill. Census figures place 51.0% of homes between 1940 and 1959 and show 72.1% heating with gas, and after this many decades, most of these houses are on a replacement furnace, sometimes a fairly recent one. Another 22.8% of homes run on electric heat, and we fix those too. We trace the fault and settle the price with you before we start.',
   emergencyParagraph:
-    'NOAA normals for CVG count close to 100 nights a year at or under freezing. If the North College Hill furnace dies on one, look in on the baby, the grandparents and anyone sick before anything else, then on pipes in the coldest rooms. We repair gas and electric furnaces, same day on most calls, weekends too.',
+    'NOAA normals for CVG count close to 100 nights a year at or under freezing. If your furnace in North College Hill dies on one of them, look in on the baby, the grandparents and anyone sick before anything else, then on pipes in the coldest rooms. We repair gas and electric furnaces, same day on most calls, weekends too.',
   commonIntro:
     'Most North College Hill heating calls involve gas furnaces in mid-century houses with basements. These are the repairs we make most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'In a lot of North College Hill basements, the furnace shutoff looks exactly like a light switch, and someone flips it off by mistake. Check that one, the breaker, and a thermostat set to heat with working batteries. Rental furnaces in particular go a season without a filter change; pull it, and if it’s grey and matted, replace it. Push the blower door until it clicks, or the safety switch holds the furnace off. Heat back on? You can skip us. Repeated shutdowns or no flame mean call. Gas smell means touch nothing electrical, get out, call the gas company. We diagnose, quote, repair and retest.',
+        body: 'In a lot of North College Hill basements, the furnace shutoff looks exactly like a light switch, and someone flips it off by mistake. Check that one first, then the breaker, and make sure the thermostat is set to heat with working batteries. Rental furnaces in particular go a season without a filter change, so pull it, and if it’s gray and matted, replace it. Push the blower door until it clicks, because the safety switch holds the furnace off while it’s loose. If the heat comes back on, you can skip us. Repeated shutdowns or no flame mean it’s time to call. If you smell gas, touch nothing electrical, get out and call the gas company. Once we’re there, we diagnose, quote, repair and retest.',
       },
       {
         title: 'Repair or Replace Your Furnace in North College Hill?',
-        body: 'Check the date on the furnace, since the house date says little. A 1952 Cape Cod running a furnace from a few winters back deserves a repair when one part gives out. A worn unit that wants a control board this year and an inducer next year deserves a harder look. Cracks in the heat exchanger let carbon monoxide out, so we switch that furnace off and show you the crack. If a carbon monoxide alarm sounds, get everyone outside first, then call. Gas bills that rise in a normal winter often point to a furnace losing ground. Replacements need a city Building Department permit, and we file it.',
+        body: 'Check the date on the furnace, since the house date says little. A 1952 Cape Cod running a furnace from a few winters back deserves a repair when one part gives out, while a worn unit that wants a control board this year and an inducer next year deserves a harder look. Gas bills that rise in a normal winter often point to a furnace losing ground. The one fault that ends the discussion is a cracked heat exchanger, which lets carbon monoxide out, so we switch that furnace off and show you the crack. If a carbon monoxide alarm sounds, get everyone outside first, then call. Replacements need a city Building Department permit, and we file it.',
       },
     ],
     whyTitle: 'Why North College Hill Homeowners and Landlords Call Us for Heating',
     whyParagraph:
-      'We know North College Hill’s mid-century basements and where their furnaces tend to fail. Technicians are licensed, insured and background-checked, prices are agreed before work begins, and if the repair isn’t right, you don’t pay.',
+      'We know North College Hill’s mid-century basements and where the furnaces in them tend to fail, which shortens the hunt for the fault. The technicians who come out are licensed, insured and background-checked, the price is agreed before work begins, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in North College Hill?',
-        a: 'Not until we’ve tested it, because a guess helps nobody. A sooty flame sensor is a few minutes of cleaning. An inducer motor or a circuit board is more parts and more time. You’ll have one flat figure to accept before work starts, and an evening visit is priced like a midday one.',
+        a: 'We can’t give a number until we’ve tested it, because a guess helps nobody. The cost depends on what failed: a sooty flame sensor is a few minutes of cleaning, while an inducer motor or a circuit board means more parts and more time. Once we know which it is, you’ll have one flat figure to accept before work starts, and an evening visit is priced like a midday one.',
       },
       {
         q: 'Is an older furnace in North College Hill worth repairing?',

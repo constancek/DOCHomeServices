@@ -27,15 +27,15 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Monfort Heights',
-        body: 'Second-storey decks here look sharp with a band of low light below each handrail, pucks in the risers and post caps that glow at the corners. On the slab underneath, a sealed drainage ceiling allows damp-rated fixtures, while open boards that let rain fall through call for a wet rating. Café strands over that lower slab hook to a tensioned stainless line, so the cords never bear the weight. A spot on an old oak at the yard’s edge gives the view some depth. When a deck receptacle quits, press its GFCI reset, check the panel breaker and inspect the strand for a split socket.',
+        body: 'Second-story decks here look sharp with a band of low light below each handrail, pucks in the risers and post caps that glow at the corners. The slab underneath needs its own plan, and the rating depends on what is overhead: a sealed drainage ceiling allows damp-rated fixtures, while open boards that let rain fall through call for a wet rating. Café strands over that lower slab hook to a tensioned stainless line, so the cords never bear the weight, and a spot on an old oak at the yard’s edge gives the view from both levels some depth. Outdoor circuits do trip now and then, so when a deck receptacle quits, press its GFCI reset, check the panel breaker and inspect the strand for a split socket.',
       },
       {
         title: 'Patio Lighting Layouts in Monfort Heights',
-        body: 'Split-level outdoor space means splitting the light too. The grill and dining table up top get the crispest lamps, the lounge chairs a mellow glow, and the stairs between levels a run of their own. Trading one glaring floodlamp for several low fixtures calms the whole deck. We hear how you use each level, mark lamp positions, wire to code and then stand outside with you after dark to adjust the aim. Lights farther out in the yard can tie in for one even look. Plan on a single day for most of these.',
+        body: 'Split-level outdoor space means splitting the light too. The grill and dining table up top get the crispest lamps, the lounge chairs a mellow glow, and the stairs between levels a run of their own. Trading one glaring floodlamp for several low fixtures calms the whole deck. We hear how you use each level, mark lamp positions, wire to code and then stand outside with you after dark to adjust the aim, and lights farther out in the yard can tie in for one even look. Plan on a single day for most of these.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Monfort Heights',
-        body: 'Where the seating sits far from any receptacle, a new circuit can follow the deck joists or slip beneath one narrow slit of sod, and that line of the quote is priced first. A switch beside the kitchen slider can control it. A GFCI covers each added circuit, and every splice gets a sealed box. Inspection Bureau, Inc. (IBI) handles electrical work in unincorporated Hamilton County, and we pull the permit where one is needed.',
+        body: 'Where the seating sits far from any receptacle, a new circuit can follow the deck joists or slip beneath one narrow slit of sod, and that line of the quote is priced first, along with a switch beside the kitchen slider if you want to control the lights from inside. A GFCI covers each added circuit, and every splice gets a sealed box. Inspection Bureau, Inc. (IBI) handles electrical work in unincorporated Hamilton County, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Patio Lighting',
@@ -44,15 +44,15 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price deck and patio lighting in Monfort Heights?',
-        a: 'Fixture choice starts it. Then comes whether a receptacle already sits on the deck, the length of any new circuit from the panel and whether you want a kitchen switch. Replacing a floodlamp with deck lights on the same circuit is the lighter job. We set a flat rate up front, and qualifying homeowners can finance it.',
+        a: 'Fixture choice starts it, and then comes whether a receptacle already sits on the deck, the length of any new circuit from the panel and whether you want a kitchen switch. Replacing a floodlamp with deck lights on the same circuit is the lighter job because no new wire has to run. We set a flat rate up front, and qualifying homeowners can finance it.',
       },
       {
         q: 'Will adding deck lights tear up the yard in Monfort Heights?',
-        a: 'Seldom. Expect a single day for most. A fresh circuit may need one slit in the lawn, pressed back afterward, or a soffit panel opened, and we name which before starting. Running cable along the joists often leaves the grass alone entirely, and hanging lamps on existing exterior power is quiet.',
+        a: 'Seldom, and most jobs take a single day. Running cable along the joists often leaves the grass alone entirely, and hanging lamps on existing exterior power is quiet work. When a fresh circuit is needed, it may take one slit in the lawn, pressed back afterward, or a soffit panel opened, and we name which before starting.',
       },
       {
         q: 'How do you keep raised deck lights safe in Monfort Heights?',
-        a: 'A GFCI on each exterior circuit trips the instant moisture starts a leakage path. Fixtures carry a wet or damp rating to suit where they hang, splices sit in sealed boxes and café strands hook to a stainless line. NOAA puts the January low near 23°F, so every seal is chosen for frost.',
+        a: 'A GFCI on each exterior circuit trips the instant moisture starts a leakage path, which matters on a raised deck where rain and snow reach every fixture. Each fixture also carries a wet or damp rating to suit where it hangs, the splices sit in sealed boxes, and café strands hook to a stainless line so their weight never hangs on the wiring. NOAA puts the January low near 23°F, so every seal is chosen to hold through frost.',
       },
     ],
   },

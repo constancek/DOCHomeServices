@@ -27,7 +27,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Rule out the quick fixes before you book. When a Kenwood bathroom, kitchen, garage or porch receptacle quits, there is often a tripped GFCI somewhere upstream of it, maybe two rooms away. Push in every reset. A breaker that tripped, got switched back and is now staying put needs nothing from us. Sometimes it really is just the bulb, or a switch that controls a lamp plug. Call when the house is still mostly two-prong, when cords snake under rugs to do the work of outlets, or when lights dip in more than one room. A 1960s purchase with no wiring updates on record deserves a look too.',
+        body: 'Rule out the quick fixes before you book. When a receptacle in a bathroom, kitchen, garage or porch in Kenwood quits, there is often a tripped GFCI somewhere upstream of it, maybe two rooms away, so push in every reset. A breaker that tripped, got switched back and is now staying put needs nothing from us, and sometimes it really is just the bulb, or a switch that controls a lamp plug. Call when the house is still mostly two-prong, when cords snake under rugs to do the work of outlets, or when lights dip in more than one room. A 1960s house bought with no wiring updates on record deserves a look too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Kenwood?',

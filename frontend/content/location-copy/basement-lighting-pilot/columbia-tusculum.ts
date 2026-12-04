@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, moisture decides basement lighting as often as the room’s purpose does. The neighborhood runs from the Delta Avenue bowl, where Crawfish Creek once flowed, up the Tusculum hills, and Census figures put close to two in five homes at 1939 or earlier. That puts a squat fieldstone cellar and a tall poured basement on the same street. About seven households in ten own. Our electrician reads the ceiling and the circuit first, then writes a price before anything is touched.',
+    'In Columbia-Tusculum, moisture decides basement lighting as often as the room’s purpose does. The neighborhood runs from the Delta Avenue bowl, where Crawfish Creek once flowed, up the Tusculum hills, and Census figures put close to two in five homes at 1939 or earlier. That puts a squat fieldstone cellar and a tall poured basement on the same street, and with about seven households in ten owning their homes, most of these projects are the owner’s own call. Whichever kind of basement it is, our electrician reads the ceiling and the circuit first, then writes a price before anything is touched.',
   commonIntro:
     'From the river flats to the hillside lanes of Columbia-Tusculum, owners ask us for these four things most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Columbia-Tusculum',
-        body: 'Recessed cans serve both of the basement types found in Columbia-Tusculum. Under squat old joists they sit flush and keep every bit of headroom, while in newer rooms they give a finished look with nothing bulky overhead. Spacing does the real work, since trims set at sensible intervals erase shadows end to end. LED modules inside give level brightness, a lighter electric bill than incandescent bulbs, longer service and barely any heat. The sequence runs from asking about the room’s purpose to measuring, placing, wiring, mounting, testing and checking code. A lamp gone dark might only want a bulb or a GFCI reset.',
+        body: 'Recessed cans serve both of the basement types found in Columbia-Tusculum. Under squat old joists they sit flush and keep every bit of headroom, while in newer rooms they give a finished look with nothing bulky overhead. Spacing does the real work, since trims set at sensible intervals erase shadows end to end, and LED modules inside give level brightness, a lighter electric bill than incandescent bulbs, longer service and barely any heat. The job starts with asking what the room is for, then moves through measuring, placing, wiring, mounting, testing and checking code. If an existing lamp has simply gone dark, it might only want a bulb or a GFCI reset.',
       },
       {
         title: 'Basement Lighting Layouts in Columbia-Tusculum',
-        body: 'A lower level in Columbia-Tusculum might be a home office up the hill or a laundry and storage room down on the flats, sometimes both under one roof. Build the light in layers. Cans spaced over the main floor handle general brightness, a soft accent sits near a media wall, a work lamp hangs over the bench, and LED tape traces the shelving. Bare joists let cable pass straight through. Plaster or drywall means fishing above it or opening a careful slot. Most installs are done within a day, and the wetter end of the room gets its own hardware.',
+        body: 'A lower level in Columbia-Tusculum might be a home office up the hill or a laundry and storage room down on the flats, sometimes both under one roof, so the light is built in layers to suit each use. Cans spaced over the main floor handle general brightness, a soft accent sits near a media wall, a work lamp hangs over the bench, and LED tape traces the shelving. How the cable gets there depends on the ceiling: bare joists let it pass straight through, while plaster or drywall means fishing above it or opening a careful slot. Most installs are done within a day, and the wetter end of the room gets its own hardware.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Columbia-Tusculum',
-        body: 'MSD has described the Delta Avenue area as very low-lying, with overland flooding and sewer backups, so any light or cable that sat in water there gets tested before power returns. Sweating walls call for damp-location hardware and GFCI devices as needed. When the lights hang on an overloaded circuit, we add a fresh one and give you that cost first. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for this part of the city.',
+        body: 'MSD has described the Delta Avenue area as very low-lying, with overland flooding and sewer backups, so any light or cable that sat in water there gets tested before power returns. Even without a flood, sweating walls call for damp-location hardware and GFCI devices as needed. If the lights hang on an overloaded circuit, we add a fresh one and give you that cost first, and the permit goes through Inspection Bureau, Inc. (IBI), which reviews and inspects electrical permits for this part of the city.',
       },
     ],
     whyTitle: 'Why Hillside and River-Flat Homeowners in Columbia-Tusculum Choose Us for Basement Lighting',

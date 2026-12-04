@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'Census figures put close to two in three houses in North Fairmount at 1939 or earlier, and about half are rented. A house that age on the hillside may still have fuses, or a small panel put in decades later that never planned for central air, an electric dryer and a full kitchen. Often the caller owns a rental or two. We open the box, go over the breakers, feeders and meter base, tell you if a repair covers it, and settle the price before the old panel comes off.',
+    'Census figures put close to two in three houses in North Fairmount at 1939 or earlier, and about half are rented, so the person calling us often owns a rental or two. A house that age on the hillside may still have fuses, or a small panel put in decades later that never planned for central air, an electric dryer and a full kitchen. We open the box, go over the breakers, feeders and meter base, and tell you if a repair covers it. Either way, the price is settled before the old panel comes off.',
   emergencyParagraph:
     'Same-day trouble looks like a burning odor, sparks, a buzzing or scorched panel, a hot cover, or a breaker that won’t hold after a reset, and Saturdays and Sundays are no different. Don’t touch a panel water has come in on. Turn the breaker off only with dry hands. If there’s smoke, get out and call 911.',
   commonIntro:
@@ -29,20 +29,20 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in North Fairmount',
-        body: 'Most houses here were wired long before anyone owned central air, and many still show it. A new panel lets an owner add central air or a heat pump, cook on an electric range and run the rest of the kitchen without blown fuses or dropped breakers. Each circuit carries a label, so the next tenant or owner knows what controls what. Landlords take fewer calls about outlets gone dead. When a house sells, the buyer’s inspector studies the panel early, which makes a fuse box better replaced before listing than flagged after.',
+        body: 'Most houses here were wired long before anyone owned central air, and many still show it. A new panel lets an owner add central air or a heat pump, cook on an electric range and run the rest of the kitchen without blown fuses or dropped breakers. Each circuit also carries a label, so the next tenant or owner knows what controls what, and landlords take fewer calls about outlets gone dead. The panel matters at sale time too, because the buyer’s inspector studies it early, which makes a fuse box better replaced before listing than flagged after.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in North Fairmount',
-        body: 'On these hillside houses, the inspection decides it, not the build year. If one breaker has failed, a connection came loose and cooked, or a single circuit went bad, that gets repaired, even in a panel older than the tenant. Fuses, a panel with every space taken, scorching or heat damage, or a box nobody makes parts for anymore means replacing it. Both prices go on the quote. Before booking, see whether the tripped breaker resets and holds. Then check the GFCI outlets in the bathroom, basement, kitchen and outside, since one that tripped can leave several others dead.',
+        body: 'On these hillside houses in North Fairmount, the inspection decides it, not the build year. If one breaker has failed, a connection came loose and cooked, or a single circuit went bad, that gets repaired, even in a panel older than the tenant. Fuses, a panel with every space taken, scorching or heat damage, or a box nobody makes parts for anymore means replacing it. Both prices go on the quote so the owner can weigh them. A tripped breaker is worth one try before booking: see whether it resets and holds. Then check the GFCI outlets in the bathroom, basement, kitchen and outside, since one that tripped can leave several others dead.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in North Fairmount',
-        body: 'Sizing follows the load the house carries today and whatever the owner has in mind, like central air or a heat pump, and not the old box. If the meter base or the wires running up the hill need work, the scope grows and the quote says so first. Duke Energy Ohio owns its meter and those wires and does the shutoff and reconnection. Our office files the permit and books the city inspection.',
+        body: 'Sizing follows the load the house carries today and whatever the owner has in mind, like central air or a heat pump, and not the old box. Sometimes the work reaches past the panel: if the meter base or the wires running up the hill need work, the scope grows and the quote says so first. Duke Energy Ohio owns its meter and those wires, so it does the shutoff and reconnection, and we time our work around it. Our office files the permit and books the city inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We know the older single houses up the hill in North Fairmount and the fuse boxes a few of them still hide. Our electricians are licensed and insured, the price is flat and approved first, and weekends cost no more.',
+      'We know the older single houses up the hill in North Fairmount and the fuse boxes a few of them still hide, so nothing behind the panel cover surprises us. Our electricians are licensed and insured, the price is flat and approved first, and weekends cost no more.',
     sharedFaqs: [
       {
         q: 'What does a new panel cost in North Fairmount?',
@@ -50,7 +50,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'How can I tell my panel in North Fairmount needs replacing?',
-        a: 'Fuses rather than breakers, trips most weeks, lights that dim when the air conditioner starts, a burning odor or scorch marks. A small panel with every slot used is a sign too, especially before adding central air. One breaker tripping while the rest hold is usually just a repair.',
+        a: 'The signs are fuses rather than breakers, trips most weeks, lights that dim when the air conditioner starts, a burning odor or scorch marks. A small panel with every slot used is a sign too, especially before adding central air. One breaker tripping while the rest hold is a different story, and usually just a repair.',
       },
       {
         q: 'Can I replace the panel in my house myself in North Fairmount?',

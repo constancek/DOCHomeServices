@@ -33,7 +33,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Linwood?',
-        body: 'Find the sticker or plate on the boiler; its install year guides the decision far more than the age of a Linwood house. Circulators, zone valves, igniters and expansion tanks wear out and get swapped on boilers that are otherwise healthy. It’s different when water seeps from a cast-iron section, the vessel or the heat exchanger, or when you’ve had us out three winters running; then you see a replacement quote beside the repair quote. Fall maintenance runs 60 to 90 minutes. We test the safety controls, check the pressure and expansion tank, look at the burner and flue, trace any leaks and bleed the radiators.',
+        body: 'Find the sticker or plate on the boiler; its install year guides the decision far more than the age of a Linwood house. Circulators, zone valves, igniters and expansion tanks wear out and get swapped on boilers that are otherwise healthy. It’s different when water seeps from a cast-iron section, the vessel or the heat exchanger, or when you’ve had us out three winters running; then you see a replacement quote beside the repair quote. The yearly fall visit is where most of those worn parts get caught, and it runs 60 to 90 minutes. We test the safety controls, check the pressure and expansion tank, look at the burner and flue, trace any leaks and bleed the radiators.',
       },
     ],
     whyTitle: 'Why Linwood Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a boiler repair cost in Linwood?',
-        a: 'We can’t price it until we know what failed. A new thermocouple or clearing an air lock is a small bill; a leaking section on an old cast-iron boiler is a large one. We diagnose, quote a flat rate and start only when you agree. No overtime fees apply.',
+        a: 'We can’t price it until we know what failed. A new thermocouple or clearing an air lock is a small bill, while a leaking section on an old cast-iron boiler is a large one. So we diagnose first, quote a flat rate and start only when you agree, and that rate carries no overtime fees.',
       },
       {
         q: 'Should I repair or replace my Linwood boiler?',

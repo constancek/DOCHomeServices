@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'In Cold Spring about half the homes heat with electricity, so a no-heat call here is as likely to be a heat pump or electric furnace as a gas furnace. Census figures put electric at 49.6% and gas at 48.2%. Nearly half the houses went up in 2000 or later, many of them townhouses, so plenty of builder-installed systems are aging at the same pace. We test the whole system, tell you plainly what broke, and give you the price before we pick up a tool.',
+    'In Cold Spring about half the homes heat with electricity, so a no-heat call here is as likely to be a heat pump or electric furnace as a gas furnace; Census figures put electric at 49.6% and gas at 48.2%. Age matters as much as fuel. Nearly half the houses went up in 2000 or later, many of them townhouses, so plenty of builder-installed systems are aging at the same pace. We test the whole system, tell you plainly what broke, and give you the price before we pick up a tool.',
   emergencyParagraph:
     'NOAA normals put the January low near 23 degrees in the Cincinnati area, and Cold Spring sits right in it. A house without heat at that temperature gets risky for babies, older relatives and anyone ill, and a long cold spell can freeze pipes. We repair gas and electric heating, heat pumps included, mostly the same day, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Cold Spring?',
-        body: 'Look at the furnace or heat pump, not the year on the deed. Many Cold Spring systems went in with houses built after 2000, and a newer unit with a bad igniter, inducer motor or capacitor is usually worth fixing. Equipment that keeps breaking, or needs a major part, should be priced against replacement, and we quote both. A cracked heat exchanger can leak carbon monoxide, so that is a safety call first. When a CO alarm sounds, get everyone outside before you do anything else. An electric bill from Duke Energy Kentucky that climbs in mild weather often points to backup heat running too much.',
+        body: 'Look at the furnace or heat pump, not the year on the deed. Many Cold Spring systems went in with houses built after 2000, and a newer unit with a bad igniter, inducer motor or capacitor is usually worth fixing. Equipment that keeps breaking, or needs a major part, should be priced against replacement, and we quote both. A cracked heat exchanger is different, because it can leak carbon monoxide, so that is a safety call first, and when a CO alarm sounds, get everyone outside before you do anything else. On heat pumps, watch the bill too: an electric bill from Duke Energy Kentucky that climbs in mild weather often points to backup heat running too much.',
       },
     ],
     whyTitle: 'Why Cold Spring Homeowners Call Us',

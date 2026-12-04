@@ -8,7 +8,7 @@ export const dryRun: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should the recessed cans go in before the drywall in our basement in Dry Run?',
-      a: 'Yes, ideally while the joists still show. Each housing lands exactly where the drawing says, a fresh circuit runs straight back to the panel, and the rough-in inspection happens with nothing to patch. For Anderson Township addresses, Inspection Bureau, Inc. (IBI) issues the electrical permit, which we apply for.',
+      a: 'Yes, ideally while the joists still show. Each housing lands exactly where the drawing says, a fresh circuit runs straight back to the panel, and the rough-in inspection happens with nothing to patch afterward. That inspection hangs on the permit, and for Anderson Township addresses, Inspection Bureau, Inc. (IBI) issues the electrical permit, which we apply for on your behalf.',
     },
     {
       q: 'Our 1990s house in Dry Run has an attic. Does that make recessed lights easier?',
@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Dry Run',
-        body: 'Builders in the 1980s and 1990s tended to hang one fixture dead center and call the room lit, so the floor glows while counters and corners stay murky. Rule out the easy stuff before anything else, meaning a fresh bulb, the wall switch, the breaker and whether the dimmer is LED-compatible. Past that, we watch how the family moves through the room and pin light over the island, the sofa and the hall path. Stretch the cans apart and puddles of shadow appear between them; bunch them and everything glares. From there we sketch placement, suggest a fixture count and quote before a single cut.',
+        body: 'Builders in the 1980s and 1990s tended to hang one fixture dead center and call the room lit, so the floor glows while counters and corners stay murky. Before planning new lights, rule out the easy stuff, meaning a fresh bulb, the wall switch, the breaker and whether the dimmer is LED-compatible. If the room is still dim after that, we watch how the family moves through it and pin light over the island, the sofa and the hall path. Spacing is the balance to strike: stretch the cans apart and puddles of shadow appear between them; bunch them and everything glares. With that worked out, we sketch placement, suggest a fixture count and quote before a single cut.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Dry Run',
@@ -35,7 +35,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Dry Run',
-        body: 'Kitchens with an island benefit first, because LED downlights there throw crisp, shadow-free light onto prep space and homework alike. Downstairs, a rec room or home gym keeps its full headroom with nothing dangling. Bathroom cans carry a damp rating. Over built-ins or a fireplace, small accent trims add depth. LED draws less power than the old incandescents ever did and rarely has to be swapped, which suits a busy household.',
+        body: 'Kitchens with an island benefit first, because LED downlights there throw crisp, shadow-free light onto prep space and homework alike. Downstairs, a rec room or home gym keeps its full headroom with nothing dangling, and in the bathroom the cans carry a damp rating. Over built-ins or a fireplace, small accent trims add depth. In every room, LED draws less power than the old incandescents ever did and rarely has to be swapped, which suits a busy household.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to put recessed cans over a shower in Dry Run?',
-        a: 'It is, provided the can carries a damp or wet rating for that exact location and is sealed properly. When the bathroom sits beneath the attic, the cable route is simple. We match the trim to the spot, whether that’s above the vanity, the tub or the shower itself.',
+        a: 'It is, provided the can carries a damp or wet rating for that exact location and is sealed properly. We match the trim to the spot, whether that’s above the vanity, the tub or the shower itself. When the bathroom sits beneath the attic, running the cable to the new cans is simple as well.',
       },
       {
         q: 'Will new recessed lights help us someday when we sell our house in Dry Run?',

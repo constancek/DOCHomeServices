@@ -27,7 +27,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in California',
-        body: 'Spa projects in this corner of Cincinnati rise or fall on the panel. Our electrician adds up the existing demand, works the numbers with the tub included, and picks the breaker the spa maker lists, plus checks for an available space. Local housing spans roughly the 1940s through the 1990s, so we see everything from cramped, full panels to roomy ones. Some houses burn propane or oil for heat, leaving more electrical margin than expected. If capacity falls short, Electrical Panel Replacement appears beside the spa line, explained before anything starts.',
+        body: 'Spa projects in this corner of Cincinnati rise or fall on the panel, and what we find varies, since local housing spans roughly the 1940s through the 1990s and panels range from cramped, full ones to roomy ones. Some houses burn propane or oil for heat, which leaves more electrical margin than expected. Our electrician adds up the existing demand, works the numbers with the tub included, picks the breaker the spa maker lists and checks for an available space. If capacity falls short, Electrical Panel Replacement appears beside the spa line on the quote, explained before anything starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in California',
@@ -35,7 +35,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in California',
-        body: 'Tubs in this neighborhood usually sit on a rear patio on low ground not far from the river. Every outdoor fitting and stretch of conduit we use is built for wet locations, so damp winters stay out. Bathers can see the cutoff switch but can’t reach it, metal near the shell is tied together, and anything that has been underwater stays off until tested.',
+        body: 'Tubs in this neighborhood usually sit on a rear patio on low ground not far from the river, so we wire them expecting water. Every outdoor fitting and stretch of conduit we use is built for wet locations, which keeps damp winters out of the connections. Bathers can see the cutoff switch but can’t reach it, and metal near the shell is tied together so no stray voltage builds between them. If high water ever reaches the equipment, anything that has been underwater stays off until tested.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Hot Tub Wiring',

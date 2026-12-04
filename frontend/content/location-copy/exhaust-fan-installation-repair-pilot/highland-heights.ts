@@ -52,7 +52,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'Why does my bathroom in Highland Heights stay foggy with the fan on?',
-        a: 'There are four likely causes. An undersized fan, a duct that runs into the attic, lint packed into the duct and a worn motor cover nearly every case. Once we know which one, we recommend fixing it or replacing the fan.',
+        a: 'There are four likely causes, and between them they cover nearly every case: an undersized fan, a duct that runs into the attic, lint packed into the duct or a worn motor. Once we know which one it is, we recommend fixing it or replacing the fan.',
       },
     ],
   },

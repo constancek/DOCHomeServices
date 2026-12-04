@@ -27,11 +27,11 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Blue Ash',
-        body: 'In Blue Ash, raised decks respond best to hardware set into the framing itself. Riser lamps mark every tread clearly, while strips mounted beneath the top rail spill a soft wash across the boards and stay out of guests’ eyes. Caps on the corner posts sketch the deck’s outline from the yard. Over a paver terrace, café strands clip to a taut messenger wire with strain relief, so their weight never hangs on conductors. Exposed spots need wet ratings, and the covered nook by the slider gets by with damp. A spotlight on a nearby maple pulls the yard into view.',
+        body: 'In Blue Ash, raised decks respond best to hardware set into the framing itself. Riser lamps mark every tread clearly, while strips mounted beneath the top rail spill a soft wash across the boards and stay out of guests’ eyes. Caps on the corner posts sketch the deck’s outline from the yard. Over a paver terrace, café strands clip to a taut messenger wire with strain relief, so their weight never hangs on conductors. Exposed spots need wet ratings, and the covered nook by the slider gets by with damp. Beyond the deck and terrace, a spotlight on a nearby maple pulls the yard into view.',
       },
       {
         title: 'Patio Lighting Layouts in Blue Ash',
-        body: 'Many decks here double as summer dining rooms. So we aim strong task light at the grill station and the table, then let lounge chairs rest in a mellower glow. Treads, rail tops and the spot where boards meet lawn all get marked, which keeps evenings glare-free and safe. We ask how your household uses the deck, propose fixture styles and spots, and settle a balanced plan with you. A matching landscape lighting run can make deck and garden read as one picture. Most patio installs are done in a single day, wall switch by the slider included.',
+        body: 'Many decks here double as summer dining rooms, so we aim strong task light at the grill station and the table, then let lounge chairs rest in a mellower glow. Treads, rail tops and the spot where boards meet lawn all get marked, which keeps evenings glare-free and safe. We ask how your household uses the deck, propose fixture styles and spots, and settle a balanced plan with you, and a matching landscape lighting run can make deck and garden read as one picture. Most patio installs are done in a single day, wall switch by the slider included.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Blue Ash',
@@ -52,7 +52,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'How do you weatherproof deck lights in Blue Ash?',
-        a: 'GFCI protection sits on every exterior run, cutting power the moment moisture forms a leakage path. Lamps out in the open are wet-rated, and those beneath a roof are damp-rated. Sealed weatherproof boxes hold each splice, and café strands hang from a messenger cable carrying their weight.',
+        a: 'Every exterior run gets GFCI protection, which cuts power the moment moisture forms a leakage path. The fixtures are matched to where they hang: lamps out in the open are wet-rated, and those beneath a roof are damp-rated. Each splice sits in a sealed weatherproof box, and café strands hang from a messenger cable that carries their weight, so the light wire itself never takes the strain.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'If your house in Melbourne is the dark one after a storm and the neighbours’ lights are back, the damage is nearly always on your side. Our first job is photographs, because the insurer will want them and they show how far the repair reaches. The Census puts the median year built at 1958, with three homes in ten from before 1940, so roof masts, original entrance cable and aging panels are common, and a storm that bends one often strains the rest. You approve a fixed price first.',
+    'If your house in Melbourne is the dark one after a storm and the neighbors’ lights are back, the damage is nearly always on your side. The Census puts the median year built at 1958, with three homes in ten from before 1940, so roof masts, original entrance cable and aging panels are common, and a storm that bends one often strains the rest. Our first job is photographs, because the insurer will want them and they show how far the repair reaches. You approve a fixed price before any of that repair starts.',
   emergencyParagraph:
     'When the power goes in a storm, a house in Melbourne has no furnace or heat pump, no cooling and no sump pump, sometimes mid-downpour. Leave any fallen line to 911 and the utility. The day after, phones along KY 8 never stop, yet most of our calls still see an electrician that day, weekends as well.',
   commonIntro:
@@ -50,7 +50,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'What should we keep for the insurance claim after storm damage in Melbourne?',
-        a: 'Hang on to the photos from before the repair and the itemised invoice, since those are what adjusters ask for. Damage on your side of the service in Melbourne is a claim on your own homeowner’s policy, not something the utility pays. We take the photos when we arrive, and financing is open to qualifying homeowners.',
+        a: 'Hang on to the photos from before the repair and the itemized invoice, since those are what adjusters ask for. Damage on your side of the service in Melbourne is a claim on your own homeowner’s policy, not something the utility pays, so that paperwork carries the claim. We take the photos when we arrive, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How fast can you get out to Melbourne after a storm passes?',

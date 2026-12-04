@@ -37,11 +37,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Crescent Springs',
-        body: 'A tag on a service in Crescent Springs is the utility refusing to energise it, usually over a damaged meter base, bare conductors, missing grounding or a panel it doesn’t trust. Treat it as an order rather than a formality, because tidying up won’t make it go. Correction by a licensed electrician, followed by an inspector’s pass, is what removes it. Any notice left at the door is worth keeping, since it tends to state the reason. Line and meter are the utility’s, and box, mast and panel belong to the owner or the association. A locked meter stays locked, as Kentucky makes tampering a criminal offence.',
+        body: 'A tag on a service in Crescent Springs is the utility refusing to energize it, usually over a damaged meter base, bare conductors, missing grounding or a panel it doesn’t trust. Treat it as an order rather than a formality, because tidying up won’t make it go away; only correction by a licensed electrician, followed by an inspector’s pass, removes it. Keep any notice left at the door, since it tends to state the reason. The line and meter are the utility’s, while the box, mast and panel belong to the owner or the association, and a locked meter stays locked, as Kentucky makes tampering a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Crescent Springs',
-        body: 'Units in Crescent Springs that sat empty between tenants or during a sale get a careful check before their service is energised. Often a short inspection is enough; sometimes a panel needs replacing, and we say which after looking. Because labour and permits cost about the same whether we rebuild the old setup or install a properly sized new service, owners and associations get both prices to compare.',
+        body: 'Units in Crescent Springs that sat empty between tenants or during a sale get a careful check before their service is energized. Often a short inspection is enough, though sometimes a panel needs replacing, and we say which after looking. Because labor and permits cost about the same whether we rebuild the old setup or install a properly sized new service, owners and associations get both prices to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Crescent Springs Choose Us for Disconnection Repair',
@@ -54,11 +54,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'How long does a reconnection take in Crescent Springs?',
-        a: 'In most cases the repair fits in a single day. How long the power then stays off depends on the inspection, which keeps the inspector’s calendar. We lodge the permit and book the inspector when you hire us, the best lever there is on outage length.',
+        a: 'In most cases the repair fits in a single day. How long the power then stays off depends on the inspection, which runs on the inspector’s calendar rather than ours. For that reason we lodge the permit and book the inspector as soon as you hire us, which is the best lever there is on outage length.',
       },
       {
         q: 'Can we turn the power back on ourselves in Crescent Springs?',
-        a: 'No. Kentucky law makes tampering with a utility meter lock a criminal offence, and the cut was ordered because the service has a fault judged unsafe. Restoring power without fixing and inspecting it sends current right into that fault. Once our work passes, the utility handles the reconnect.',
+        a: 'No. Kentucky law makes tampering with a utility meter lock a criminal offense, and the cut was ordered in the first place because the service has a fault judged unsafe. Restoring power without fixing and inspecting it sends current right into that fault. Once our repair passes inspection, the utility handles the reconnect.',
       },
     ],
   },

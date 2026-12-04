@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton is really two towns as far as drains go. Roughly one home in five predates 1960 and sits near the old center along Main Street, where aging laterals gather crust and the odd root. More than half went up after 2000 in the subdivisions, and out there the plug is usually kitchen grease or shower hair a short way past the fixture. Census figures put the median house at 2002. Whichever side of town you’re on, we quote first, and you decide before any cable goes in.',
+    'Walton is really two towns as far as drains go, and Census figures put the median house at 2002. Roughly one home in five predates 1960 and sits near the old center along Main Street, where aging laterals gather crust and the odd root. More than half went up after 2000 in the subdivisions, and out there the plug is usually kitchen grease or shower hair a short way past the fixture. Whichever side of town you’re on, we quote first, and you decide before any cable goes in.',
   emergencyParagraph:
-    'Raw sewage coming out of a floor drain or bathtub can make young children sick, and anyone with a weak immune system too. It also wicks into walls and floor coverings the longer it stays. Don’t flush, and leave the washer and dishwasher off. In Walton, we get most backups cleared on the day you call, weekends included.',
+    'Raw sewage coming out of a floor drain or bathtub can make young children sick, and anyone with a weak immune system too, and the longer it sits, the further it wicks into walls and floor coverings. Until the line is open, don’t flush, and leave the washer and dishwasher off so nothing more goes down it. In Walton, we get most backups cleared on the day you call, weekends included.',
   commonIntro:
     'The older houses around Main Street and the newer subdivisions clog in different spots. These are the signs we hear about from both ends of town.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Walton',
-        body: 'We look before we clean, sending a camera down the line when the cause isn’t obvious. A snake handles a single plug, like one bathroom sink. Hydro jetting, high-pressure water that scrubs the pipe walls, takes on greasy kitchen lines, clogs that return and whole mains. In an older lateral near Main Street, a clog that keeps coming back can mean roots or a damaged, sagging pipe, and the picture tells us which. A broken line is a repair job. Once everything flows, you get a few habits for keeping it that way and the option of a yearly cleaning.',
+        body: 'We look before we clean, sending a camera down the line when the cause isn’t obvious, because the right tool depends on what’s down there. A snake handles a single plug, like one bathroom sink. Hydro jetting, high-pressure water that scrubs the pipe walls, takes on greasy kitchen lines, clogs that return and whole mains. In an older lateral near Main Street, a clog that keeps coming back can mean roots or a damaged, sagging pipe, and the picture tells us which; a broken line won’t stay clear after cleaning, so it becomes a repair job. Once everything flows, you get a few habits for keeping it that way and the option of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Walton',
-        body: 'Chemical openers make a narrow channel and leave most of the clog sitting in the pipe, so the drain bogs down again before long. Over time they corrode pipe, and the older lines under houses near the center of Walton are the most exposed. Leave them in the cupboard. Professional cleaning gets the buildup out entirely, with nothing harsh left behind.',
+        body: 'Chemical openers make a narrow channel and leave most of the clog sitting in the pipe, so the drain bogs down again before long. Over time they also corrode pipe, and the older lines under houses near the center of Walton are the most exposed to that damage, which is reason enough to leave the bottle in the cupboard. Professional cleaning gets the buildup out entirely, with nothing harsh left behind to keep eating at the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Drain Cleaning',

@@ -8,7 +8,7 @@ export const corryville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Corryville. Can I get a whole-home surge protector?',
-      a: 'Not on your own. The protector wires into the building’s panel, so the owner or manager approves and books it, and in managed complexes every request goes through the office. Under ORC 5321.04(A)(4), an Ohio landlord has to keep the electrical fixtures they supply in good and safe working order. We install surge protection, not leases. Strips are yours.',
+      a: 'Not on your own. The protector wires into the building’s panel, so the owner or manager approves and books it, and in managed complexes every request goes through the office. Under ORC 5321.04(A)(4), an Ohio landlord has to keep the electrical fixtures they supply in good and safe working order. We install surge protection, not leases, and plug-in strips for your own things are yours to use without asking.',
     },
     {
       q: 'I own a converted house in Corryville. Does each unit need its own device?',
@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Corryville',
-        body: 'For owners in Corryville, a box-mounted protector guards the pieces of a rental that are dearest to replace and most likely to set off a tenant call. It drains extra voltage to ground at the panel, ahead of the circuits feeding the air conditioning, the furnace or air handler, refrigerators and stoves with touch controls, and the smart locks or thermostats some buildings use. Spikes come from the grid and from large appliances switching on, and most are minor, so the damage builds quietly. Stopping them lowers the risk of fire from a power spike, helps equipment last longer, and leaves less to worry about when a storm rolls through.',
+        body: 'For owners in Corryville, a box-mounted protector guards the pieces of a rental that are dearest to replace and most likely to set off a tenant call. It drains extra voltage to ground at the panel, ahead of the circuits feeding the air conditioning, the furnace or air handler, refrigerators and stoves with touch controls, and the smart locks or thermostats some buildings use. Those spikes come from the grid and from large appliances switching on, and most are minor, so the damage builds quietly until a board fails. Stopping them lowers the risk of fire from a power spike, helps equipment last longer, and leaves less to worry about when a storm rolls through.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Corryville',

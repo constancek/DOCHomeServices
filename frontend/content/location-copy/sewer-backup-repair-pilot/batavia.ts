@@ -33,7 +33,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Batavia',
-        body: 'Batavia gets every cause on the list, which is why we never guess. In the third of houses older than 1940, roots squeeze into clay or cast-iron seams. Mid-century homes bring long laterals over settled ground, and settling leaves sags that trap solids. In the apartment buildings, many kitchens feed grease into one shared line. Corroded iron cracks until a length drops. After East Fork high water, silt can sit in the main. And some blockages live in the district’s sewer, not yours. Each gets a different repair, so the camera runs before anything else.',
+        body: 'Batavia gets every cause on the list, which is why we never guess. In the third of houses older than 1940, roots squeeze into clay or cast-iron seams. Mid-century homes bring long laterals over settled ground, and that settling leaves sags that trap solids. In the apartment buildings, many kitchens feed grease into one shared line, while elsewhere corroded iron cracks until a length drops. After East Fork high water, silt can sit in the main, and some blockages live in the district’s sewer rather than yours. Since each of these gets a different repair, the camera runs before anything else.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Batavia',
@@ -41,7 +41,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Batavia',
-        body: 'Snaking opens a hole in the plug and leaves whatever made it, whether roots in a seam, a grease skin or a sag full of water. The lateral fills in again on schedule. If you are in Batavia and have bought the same snaking twice, the money went toward a diagnosis nobody made, and one camera trip shows what is sitting down there.',
+        body: 'Snaking opens a hole in the plug and leaves whatever made it, whether roots in a seam, a grease skin or a sag full of water, so the lateral fills in again on schedule. If you are in Batavia and have bought the same snaking twice, the money went toward a diagnosis nobody made, and one camera trip shows what is sitting down there.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Sewer Backup Repair',

@@ -12,7 +12,7 @@ export const clifton: LocationServiceCopy = {
     },
     {
       q: 'In Clifton, can an apartment tenant change a ceiling light?',
-      a: 'Only with the landlord’s blessing, and the owner, landlord or association is who schedules us. Ohio’s landlord statute, ORC 5321.04 (A)(4), says supplied electrical fixtures must be kept safe and working. We hang lights, not leases. Bulbs remain yours to change, and owners can get one quote for a single flat or an entire building.',
+      a: 'Only with the landlord’s blessing, so the owner, landlord or association is who schedules us. Ohio’s landlord statute, ORC 5321.04 (A)(4), says supplied electrical fixtures must be kept safe and working, which puts the fixture in their hands. We hang lights, not leases, though bulbs remain yours to change, and owners can get one quote for a single flat or an entire building.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Clifton',
-        body: 'Plenty of older homes in Clifton still wear a fixture somebody hung decades back, and replacing it can make a tall room feel finished again. For a light that quit, swap the bulb, try the switch, check the breaker, and make sure any dimmer is labelled for LED bulbs. After the canopy comes down we study the box, any cloth or rubber insulation, and whether there’s a ground. Whatever falls short gets brought to code before the new fixture is hung straight, connected and tried at the wall switch.',
+        body: 'Plenty of older homes in Clifton still wear a fixture somebody hung decades back, and replacing it can make a tall room feel finished again. If the problem is a light that quit rather than one that looks dated, swap the bulb, try the switch, check the breaker, and make sure any dimmer is labeled for LED bulbs. Once the canopy comes down, we study the box, any cloth or rubber insulation, and whether there’s a ground. Whatever falls short gets brought to code before the new fixture is hung straight, connected and tried at the wall switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Clifton',
-        body: 'Weight decides the hardware. Anything as heavy as a crystal chandelier gets a box listed to hold it, and a light combined with fan blades gets a fan-listed one. Plaster slows that work in Clifton, since the original box is commonly nailed to lath instead of a joist. Plenty of ceilings here never got a ground, and certain fixtures can’t go up until they do. A new location takes fresh cable, a switch where sensible and a permit in most places here. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits throughout Clifton.',
+        body: 'Weight decides the hardware. Anything as heavy as a crystal chandelier gets a box listed to hold it, and a light combined with fan blades gets a fan-listed one. Plaster slows that work in Clifton, since the original box is commonly nailed to lath instead of a joist. Grounding is the other common holdup: plenty of ceilings here never got a ground, and certain fixtures can’t go up until they do. A new location takes fresh cable, a switch where sensible and a permit in most places here, and Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits throughout Clifton.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Clifton',
-        body: 'Current fixtures are built around LED bulbs, so light is steady, power use drops, heat at the ceiling falls and ladders come out less. In a high-ceilinged dining room in Clifton, a chandelier over the table and sconces on either side look right. A remodelled kitchen wants overhead light plus pendants above the island, and a long front hall needs two or three fixtures, not one.',
+        body: 'Current fixtures are built around LED bulbs, so light is steady, power use drops, heat at the ceiling falls and ladders come out less. The rooms themselves then decide which fixtures go where. In a high-ceilinged dining room in Clifton, a chandelier over the table and sconces on either side look right. A remodeled kitchen wants overhead light plus pendants above the island, and a long front hall needs two or three fixtures, not one.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Clifton Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a light fixture in Clifton?',
-        a: 'It’s one flat rate, settled after we’ve seen what’s inside the box. A heavier or more ornate fixture, a worn box that must go, an absent ground and a spot with no wiring all push it. Qualifying homeowners can finance the project, handy when a large old house is getting new lights in the parlour, dining room and halls.',
+        a: 'It’s one flat rate, settled after we’ve seen what’s inside the box. A heavier or more ornate fixture, a worn box that must go, an absent ground and a spot with no wiring all push it. Qualifying homeowners can finance the project, handy when a large old house is getting new lights in the parlor, dining room and halls.',
       },
       {
         q: 'How much of the day does a fixture install take?',

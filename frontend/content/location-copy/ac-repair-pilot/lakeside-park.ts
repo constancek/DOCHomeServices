@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Lakeside Park has some of the oldest housing in ZIP 41017, and that shapes most AC repairs here. Census figures show 17.5% of homes went up before 1940, and central air came to those as a retrofit, with ducts snaking through attics and closets. Most homes are owner-occupied, so you usually make the call yourself. Swapping a condenser takes a permit from Planning and Development Services of Kenton County, which we file. We pinpoint the fault, and you approve a price before repairs.',
+    'Lakeside Park has some of the oldest housing in ZIP 41017, and that shapes most AC repairs here. Census figures show 17.5% of homes went up before 1940, and central air came to those as a retrofit, with ducts snaking through attics and closets. Most homes are owner-occupied, so you usually make the call yourself, and if the condenser has to be swapped, that takes a permit from Planning and Development Services of Kenton County, which we file. Before any of that, we pinpoint the fault, and you approve a price before repairs.',
   emergencyParagraph:
-    'Second floors of the older houses, and upper apartments, get hot fastest when the cooling stops, which is hardest on elderly residents. By National Weather Service normals, CVG sees 21 days a year at 90 degrees or warmer, on average. Most Lakeside Park repairs on central systems and heat pumps get done the day you call, weekends included.',
+    'Second floors of the older houses, and upper apartments, get hot fastest when the cooling stops, which is hardest on elderly residents. Hot days come often enough here to plan for: by National Weather Service normals, CVG sees 21 days a year at 90 degrees or warmer, on average. Most Lakeside Park repairs on central systems and heat pumps get done the day you call, weekends included.',
   commonIntro:
     'Lakeside Park homes run from prewar houses to apartment buildings, most of them built before 1980. What shows up on our tickets most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Try a new filter, and give a tripped breaker one reset. Cold air coming back means you can skip the visit and keep your money. In Lakeside Park’s prewar homes, a warm upstairs on a scorching afternoon can be a duct limit rather than a failure. Book us when the system runs but the vents push air that’s barely cool, or when water pools by the indoor unit. A breaker that won’t stay reset is another reason. We test the equipment and walk you through what we found, then quote a flat price for your approval. The system runs a full cycle before we leave.',
+        body: 'Before you call, try a new filter and give a tripped breaker one reset. Cold air coming back means you can skip the visit and keep your money. In Lakeside Park’s prewar homes, a warm upstairs on a scorching afternoon can also be a duct limit rather than a failure. Book us when the system runs but the vents push air that’s barely cool, when water pools by the indoor unit, or when a breaker won’t stay reset. We test the equipment and walk you through what we found, then quote a flat price for your approval, and the system runs a full cycle before we leave.',
       },
       {
         title: 'Repair or Replace Your AC in Lakeside Park?',
@@ -38,7 +38,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lakeside Park Homeowners Call Us',
     whyParagraph:
-      'Most Lakeside Park homes are owner-occupied, so the caller usually decides, and we explain what older ductwork can handle. Each technician clears a background check and drug screen, and the business has stayed in one family since 1993.',
+      'Most Lakeside Park homes are owner-occupied, so the person who calls usually decides, and we explain what older ductwork can handle before they choose. Each technician clears a background check and drug screen, and the business has stayed in one family since 1993.',
     sharedFaqs: [
       {
         q: 'How much will an AC repair run in Lakeside Park?',
@@ -46,11 +46,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Does it make sense to fix the AC in an older Lakeside Park house?',
-        a: 'Often it does. The house may be decades old, yet the cooling system inside is usually much younger. A sound unit with one broken part deserves the repair. When an old system’s compressor dies, a replacement paired with a duct check is the better spend.',
+        a: 'Often it does, because the house may be decades old while the cooling system inside is usually much younger. A sound unit with one broken part deserves the repair. The math changes when an old system’s compressor dies, and at that point a replacement paired with a duct check is the better spend.',
       },
       {
         q: 'Why is warm air coming from my Lakeside Park AC vents?',
-        a: 'Confirm the thermostat is calling for cooling and the breaker hasn’t tripped. Then check the filter. Past that, the outdoor unit may not be starting, usually a bad capacitor, or refrigerant has leaked out. About a third of homes here heat with electricity, and a heat pump can get stuck heating.',
+        a: 'Start with the simple checks: confirm the thermostat is calling for cooling, the breaker hasn’t tripped and the filter isn’t clogged. Past that, either the outdoor unit isn’t starting, usually because of a bad capacitor, or refrigerant has leaked out. One more cause is common here, since about a third of homes heat with electricity, and a heat pump can get stuck in heating mode and send warm air through the vents.',
       },
     ],
   },

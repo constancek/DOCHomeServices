@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Most St. Bernard furnaces burn gas. Census figures put utility gas at about 70% of homes, and nearly all the rest heat with electricity. The houses are older than they look from the street, with a median build year of 1955, so many furnaces sit in tight basements and push air through ducts sized for an earlier system. About four in ten homes are in doubles or apartment buildings, where one owner may keep several furnaces running. We find what failed and give you the price before we start.',
+    'Most furnaces in St. Bernard burn gas. Census figures put utility gas at about 70% of homes, and nearly all the rest heat with electricity. The houses are older than they look from the street, with a median build year of 1955, so many furnaces sit in tight basements and push air through ducts sized for an earlier system. About four in ten homes are in doubles or apartment buildings, where one owner may keep several furnaces running. We find what failed and give you the price before we start.',
   emergencyParagraph:
-    'Babies, elderly parents and anyone who’s ill take the worst of it when a St. Bernard furnace dies on a January night. NOAA normals at CVG put the month’s lows near 23F, and a brick double loses its warmth quickly at that temperature, then the pipes. Gas and electric furnace repairs are usually done the day you call, weekends included.',
+    'Babies, elderly parents and anyone who’s ill take the worst of it when a furnace in St. Bernard dies on a January night. NOAA normals at CVG put the month’s lows near 23F, and at that temperature a brick double loses its warmth quickly, with the pipes next in line. Gas and electric furnace repairs are usually done the day you call, weekends included.',
   commonIntro:
     'In St. Bernard we mostly work on basement gas furnaces heating single houses, doubles and small apartment buildings. The repeat calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run through the quick checks before booking. Thermostat on heat, batteries new. Furnace power switch on. Breaker reset one time. Filter swapped if it’s gray and packed. Front panel pressed home, because a loose one keeps most furnaces from starting. Heat back? Then there’s nothing for us to do. We are needed when the burners light and quit again, or the breaker keeps tripping. A smell of gas means hands off the switches, no relighting, out the door and a call to the gas company from the sidewalk. On a visit we find the fault, explain it in plain terms and wait for your yes on the price.',
+        body: 'Run through the quick checks before booking: make sure the thermostat is on heat with new batteries, the furnace power switch is on, and the breaker has been reset one time. Swap the filter if it’s gray and packed, and press the front panel home, because a loose one keeps most furnaces from starting. If the heat comes back after that, there’s nothing for us to do. We are needed when the burners light and quit again, or the breaker keeps tripping. A smell of gas means hands off the switches, no relighting, out the door and a call to the gas company from the sidewalk. On a visit we find the fault, explain it in plain terms and wait for your yes on the price.',
       },
       {
         title: 'Repair or Replace Your Furnace in St. Bernard?',
@@ -38,7 +38,7 @@ export const stBernard: LocationServiceCopy = {
     ],
     whyTitle: 'Why St. Bernard Homeowners and Landlords Call Us',
     whyParagraph:
-      'Gas units in 1950s St. Bernard basements and electric furnaces in apartment blocks are both daily work for us. Our technicians are licensed and background checked, and the price is yours to approve before anything gets fixed.',
+      'Gas units in 1950s basements in St. Bernard and electric furnaces in apartment blocks are both daily work for us. Our technicians are licensed and background checked, and the price is yours to approve before anything gets fixed.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in St. Bernard?',
@@ -50,7 +50,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'Why is my St. Bernard furnace blowing cold air?',
-        a: 'Make sure the thermostat is set to heat rather than fan on. Next pull the filter: a clogged one lets a gas furnace overheat, so the burners shut down while the blower carries on. Burners that light and won’t stay lit usually point to the flame sensor or igniter, which is our job.',
+        a: 'Most often it’s the thermostat, a clogged filter, or the flame sensor or igniter. Check that the thermostat says heat rather than fan on, since the fan setting moves air with the burners off. Then pull the filter: a clogged one lets a gas furnace overheat, so the burners shut down while the blower keeps running. Burners that light and won’t stay lit usually point to the flame sensor or igniter, which is our job.',
       },
     ],
   },

@@ -31,11 +31,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Goshen',
-        body: 'Ceilings are only as strong as the box set into them. A plain box handles a small globe, but a chandelier or thick glass fixture needs a box listed for that load, and a light with fan blades needs a box made for fans. In the old village houses, ceilings may lack a ground wire, so that gets fixed before certain fixtures go up. A light where there was none means new cable, a switch and, across most of Clermont County, a permit. We handle all of it.',
+        body: 'Ceilings are only as strong as the box set into them. A plain box handles a small globe, but a chandelier or thick glass fixture needs a box listed for that load, and a light with fan blades needs a box made for fans. In the old village houses, ceilings may lack a ground wire, so that gets fixed before certain fixtures go up. A light where there was none means new cable, a switch and, across most of Clermont County, a permit, and we handle all of it.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Goshen',
-        body: 'LED fixtures give clean, even light, use less power than the old bulbs and hardly ever need a change. Bigger township kitchens pair a ceiling light with pendants over the island. Dining rooms need light on the table, not in your eyes, and a long hall in an older house does better with two small fixtures than one weak one in the middle.',
+        body: 'LED fixtures give clean, even light, use less power than the old bulbs and hardly ever need a change, so the real decisions are about where the light lands in each room. Bigger township kitchens pair a ceiling light with pendants over the island. Dining rooms need light on the table, not in your eyes. A long hall in an older house does better with two small fixtures than with one weak one in the middle that leaves both ends dim.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Light Fixtures',

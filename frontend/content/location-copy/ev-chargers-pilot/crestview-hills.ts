@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Census figures date the typical home in Crestview Hills to 1984, and a detached house from that era tends to have breaker space left for a 240-volt line. Roughly one home in four is an attached condo or townhome, so the association weighs in before we drill a hole. Electric heat runs in more than half of homes, and that heat counts first. Our electrician opens the panel, works through a load calculation, tells you when the Level 1 cord is plenty, and writes the price before wiring begins.',
+    'Census figures date the typical home in Crestview Hills to 1984, and a detached house from that era tends to have breaker space left for a 240-volt line. Roughly one home in four is an attached condo or townhome, so the association weighs in before we drill a hole. Space in the panel is not the same as capacity, though, because electric heat runs in more than half of homes, and that heat counts first in the load. Our electrician opens the panel, works through a load calculation, tells you when the Level 1 cord is plenty, and writes the price before wiring begins.',
   commonIntro:
     'Townhome boards, electric-heat houses and new EV owners in Crestview Hills tend to reach us for reasons like these:',
   localFaqs: [
@@ -44,7 +44,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of an EV charger in Crestview Hills?',
-        a: 'After a look at the panel, we quote one flat rate. Three things move it, namely the charger model, how many feet of wire separate the panel from your parking spot, and whether the panel or service needs work. Financing is an option.',
+        a: 'After a look at the panel, we quote one flat rate. Three things move it, namely the charger model, how many feet of wire separate the panel from your parking spot, and whether the panel or service needs work. When that panel or service work makes the job bigger, financing is an option.',
       },
       {
         q: 'How much of the day does a charger install take in Crestview Hills?',

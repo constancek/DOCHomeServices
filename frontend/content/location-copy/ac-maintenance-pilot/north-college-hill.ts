@@ -35,12 +35,12 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in North College Hill',
-        body: 'Census figures show 72.1% of homes here burn gas for heat, which makes an AC coil riding on a gas furnace the setup we meet most. That air conditioner rests all winter and needs only its spring visit. Heat pumps turn up less often. One that warms the house through January works both seasons, so we come back each fall to check heating, the reversing valve and the defrost board included.',
+        body: 'Census figures show 72.1% of homes here burn gas for heat, which makes an AC coil riding on a gas furnace the setup we meet most. That air conditioner rests all winter and needs only its spring visit. Heat pumps turn up less often, and they keep a different schedule: one that warms the house through January works both seasons, so we come back each fall to check heating, the reversing valve and the defrost board included.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Book AC Maintenance With Us',
     whyParagraph:
-      'Basement coils on postwar furnaces and landlords with a few houses each are most of our spring work in North College Hill. Licensed and insured technicians, background checks and drug tests on every employee, and prices you approve.',
+      'Basement coils on postwar furnaces and landlords with a few houses each make up most of our spring work in North College Hill. The technicians who handle it are licensed and insured, every employee passes a background check and drug test, and you approve the price before work begins.',
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in North College Hill?',
@@ -52,7 +52,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'What can I do between AC tune-ups?',
-        a: 'Slide a new filter into the furnace slot once the old one is grey. Cut the bushes back so the condenser can breathe, move boxes off the return grille, and put fresh batteries in the thermostat. Opening the outdoor cabinet, raking the fins straight or touching the copper lines is our work, not yours.',
+        a: 'Slide a new filter into the furnace slot once the old one is gray. Outside, cut the bushes back so the condenser can breathe, and inside, move boxes off the return grille and put fresh batteries in the thermostat. Opening the outdoor cabinet, raking the fins straight or touching the copper lines is our work, not yours.',
       },
     ],
   },

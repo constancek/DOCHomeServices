@@ -4,7 +4,7 @@ export const forestPark: LocationServiceCopy = {
   localParagraph:
     'Close to half the homes in Forest Park are rented, Census figures show, and most went up during the 1960s and 1970s, so a lot of our disconnection calls come from landlords with a unit sitting dark between tenants. The rule is the same for everyone. The utility won’t put power back until a licensed electrician has repaired the owner’s equipment and, on most jobs, an inspector has approved that work. We look the service over first, then give the owner a written price.',
   emergencyParagraph:
-    'With no service, a house in Forest Park has no furnace, no air conditioner and no sump pump, and costs grow. A meter box hanging off its wall is one to walk away from. Downed lines get a 911 call, then a call to Duke Energy Ohio. On most calls, an electrician shows up that day, weekends too.',
+    'With no service, a house in Forest Park has no furnace, no air conditioner and no sump pump, and costs grow the longer it stays dark. If the meter box is hanging off its wall, walk away from it, and if lines are down, call 911 first and then Duke Energy Ohio. On most calls, an electrician shows up that day, weekends too.',
   commonIntro:
     'Forest Park was laid out as a planned town, and across its houses and apartment complexes, services usually get cut for one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Forest Park',
-        body: 'Ask most landlords who owns the meter box and they’ll say the utility. In fact the utility owns just the line in and the meter. The socket box, the mast, the weatherhead, the service cable and the panel are the property owner’s, and so is the repair bill. When the utility hangs a red tag, it’s refusing to energise that equipment until the danger is gone. Real correction by a licensed electrician plus an inspector’s pass gets it removed, and a quick tidy does not. Keep whatever was left on the door. Never break a meter lock, since Ohio law calls that tampering, a crime.',
+        body: 'Ask most landlords who owns the meter box and they’ll say the utility. In fact the utility owns just the line in and the meter. The socket box, the mast, the weatherhead, the service cable and the panel are the property owner’s, and so is the repair bill. When the utility hangs a red tag, it’s refusing to energize that equipment until the danger is gone. Only real correction by a licensed electrician plus an inspector’s pass gets it removed; a quick tidy does not. Keep whatever was left on the door, and never break a meter lock, since Ohio law calls that tampering, a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Forest Park',
-        body: 'Units in Forest Park often sit vacant between leases, and a house can go dark for weeks during a sale. Either one may need the service checked before the utility restores it. Sometimes that’s a short look, and sometimes the panel or grounding is so dated that it becomes a replacement, which we only confirm after inspecting. The owner gets two written prices, an old-for-old refit and a correctly sized modern service, since labour and permit match.',
+        body: 'Units in Forest Park often sit vacant between leases, a house can go dark for weeks during a sale, and either one may need the service checked before the utility restores it. Sometimes that’s a short look, and sometimes the panel or grounding is so dated that it becomes a replacement, which we only confirm after inspecting. In that case the owner gets two written prices, an old-for-old refit and a correctly sized modern service, and since the labor and permit match, the two are easy to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Disconnection Repair',

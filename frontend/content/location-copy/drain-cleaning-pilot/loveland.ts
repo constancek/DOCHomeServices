@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Up on the hills around Loveland, where most families live, a stopped drain is nearly always about what went into it, since cooking fat, coffee grounds and long hair outlast any modern pipe. The typical house dates from 1985, and close to six in ten went up after 1979. Down in the valley by the Little Miami, the scattered older houses add tired sewer laterals that roots like. Apartment complexes hold a big slice of the rest. We name one firm price, and the work waits for your nod.',
+    'Up on the hills around Loveland, where most families live, the houses are fairly young: the typical one dates from 1985, and close to six in ten went up after 1979. A stopped drain there is nearly always about what went into it, since cooking fat, coffee grounds and long hair outlast any modern pipe. Down in the valley by the Little Miami, the scattered older houses add tired sewer laterals that roots like, and apartment complexes make up a big slice of the rest of the housing. Whichever kind of home you have, we name one firm price, and the work waits for your nod.',
   emergencyParagraph:
-    'Wastewater surging out of a shower pan or a lower-level drain is no small mess. It can sicken a baby, a young child or a relative on immune-suppressing medication. It creeps into wallboard and carpet pad as it stands. Hold off on toilets and taps. In Loveland, our crews clear most backups that same day, Saturdays and Sundays too.',
+    'Wastewater surging out of a shower pan or a lower-level drain is no small mess, because it can sicken a baby, a young child or a relative on immune-suppressing medication, and the longer it stands, the further it creeps into wallboard and carpet pad. Until the line is clear, hold off on toilets and taps so you don’t send more water toward that drain. In Loveland, our crews clear most backups that same day, Saturdays and Sundays too.',
   commonIntro:
     'Across the hillside subdivisions and riverside streets of Loveland, these signs come up on our calls again and again.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Loveland',
-        body: 'Because most houses here are young, the sink beside the stove brings in the bulk of our calls. Fat cools on the pipe wall, peels and starch catch on it, and a busy disposal feeds the pile. Vanity sinks and tub drains choke on hair tangled with soap residue, which explains a shower that floods while everything else empties fine. If the toilets, tubs and laundry drain all stall at once, the blockage has reached the building sewer. For a single lazy shower, tug the hair from its cover and work a plunger a few times. A full scouring brings back the pipe’s whole capacity and cuts repeat visits.',
+        body: 'Because most houses here are young, the sink beside the stove brings in the bulk of our calls. Fat cools on the pipe wall, peels and starch catch on it, and a busy disposal feeds the pile. Vanity sinks and tub drains choke on hair tangled with soap residue instead, which explains a shower that floods while everything else empties fine. For a single lazy shower, tug the hair from its cover and work a plunger a few times. It’s a different story if the toilets, tubs and laundry drain all stall at once, because then the blockage has reached the building sewer. When we clean a line, a full scouring brings back the pipe’s whole capacity and cuts repeat visits.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Loveland',
@@ -50,7 +50,7 @@ export const loveland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the drain cleaning price in Loveland?',
-        a: 'We look at which fixture is stopped, how far along the pipe the plug sits and whether it calls for a cable, a jetter or a video scope. Then you get a single fixed number to accept before we begin. Financing exists for homeowners who qualify.',
+        a: 'We look at which fixture is stopped, how far along the pipe the plug sits and whether it calls for a cable, a jetter or a video scope, since each of those changes the work involved. Then you get a single fixed number to accept before we begin, and homeowners who qualify can spread that number out with financing.',
       },
       {
         q: 'Should our family book drain cleaning every year in Loveland?',

@@ -4,7 +4,7 @@ export const eastWestwood: LocationServiceCopy = {
   localParagraph:
     'In East Westwood, the sewer lines we replace mostly went in during the 1950s and are now splitting, dipping or sprouting roots. Census figures place the median home at 1958, an era of clay and cast-iron laterals that often run a good distance before they reach the street. Close to three in four households rent, so owners and landlords make the call, and tenants should alert management. Our plumber sends a camera through first, and the owner signs off on a fixed price before any yard is opened.',
   emergencyParagraph:
-    'Sewage creeping over a basement floor sickens the youngest and frailest first, so keep infants, small kids and anyone fighting a weak immune system upstairs. Hold off on the washer. Cincinnati households should let MSD know about a backup inside 48 hours. Most sewer calls here bring a plumber to the door that same day, weekend or not.',
+    'Sewage creeping over a basement floor sickens the youngest and frailest first, so keep infants, small kids and anyone fighting a weak immune system upstairs. Hold off on the washer, because every load you run ends up on that floor. Cincinnati households should let MSD know about a backup inside 48 hours, and most sewer calls here bring a plumber to the door that same day, weekend or not.',
   commonIntro:
     'Postwar houses and apartment buildings in East Westwood usually show a dying main line through hints like these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in East Westwood',
-        body: 'Roots account for much of what our camera finds in East Westwood. A clay lateral laid in the 1950s has had generations for roots to locate its joints, and a longer run gives them more joints to choose from. Cast iron of that era rusts inward, narrowing the bore until waste catches on it. A sunken stretch, or belly, pools water and brings the same clog back after every clearing. Apartment buildings push grease and debris down one shared main all day long. Left alone, a weakened section can cave in. Because roots, rust, sags and collapses call for separate fixes, the camera always comes first.',
+        body: 'Roots account for much of what our camera finds in East Westwood. A clay lateral laid in the 1950s has had generations for roots to locate its joints, and a longer run gives them more joints to choose from. Cast iron of that era rusts inward, narrowing the bore until waste catches on it. A sunken stretch, or belly, pools water and brings the same clog back after every clearing. Apartment buildings add their own load, pushing grease and debris down one shared main all day long. Whatever the cause, a weakened section left alone can cave in. Because roots, rust, sags and collapses call for separate fixes, the camera always comes first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in East Westwood',
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in East Westwood',
-        body: 'Scoping a postwar lateral every couple of years makes sense, and so does a look before buying a house or rental building here, or after any repeat backup. Clay commonly survives 50 to 60 years and cast iron 50 to 75 years, which leaves many original laterals here on borrowed time. Cleanouts between scopings keep grease, soap and grit from settling in.',
+        body: 'Clay commonly survives 50 to 60 years and cast iron 50 to 75 years, which leaves many original laterals here on borrowed time. That makes scoping a postwar lateral every couple of years sensible, along with a look before buying a house or rental building here, or after any repeat backup. Between scopings, cleanouts keep grease, soap and grit from settling into the old pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Westwood Choose Us for Sewer Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'East End water heater work splits two ways. Along Eastern Avenue, 54.4% of homes predate 1940, per Census figures, and their tanks sit in old river-cottage basements with aging vent pipe and valves. Toward Riverside Drive, much of the housing went up in the 1990s and after, so those calls are usually a worn part on a heater in a utility closet. Gas service is common, with 79.6% of homes heating with gas. We find the fault and quote it before touching the tank.',
+    'Water heater work in the East End splits two ways. Along Eastern Avenue, 54.4% of homes predate 1940, per Census figures, and their tanks sit in old river-cottage basements with aging vent pipe and valves. Toward Riverside Drive, much of the housing went up in the 1990s and after, so those calls are usually a worn part on a heater in a utility closet. On both ends gas service is common, with 79.6% of homes heating with gas, and either way we find the fault and quote it before touching the tank.',
   emergencyParagraph:
-    'Stop an East End leak at the cold supply valve above the tank, then cut the gas or power. Smelling gas, step out, touch no switches and ring the utility outside. When a CO alarm sounds, people leave first. Babies and older relatives feel a cold-tap day soonest; most calls get a visit that day, weekends too.',
+    'For a leak in the East End, stop the water at the cold supply valve above the tank, then cut the gas or power. If you smell gas, step out, touch no switches and ring the utility from outside, and when a CO alarm sounds, people leave first. Babies and older relatives feel a day without hot water soonest, and most calls get a visit that day, weekends too.',
   commonIntro:
     'East End water heaters range from tanks in pre-1940 Eastern Avenue basements to closet units in newer riverfront homes. We fix these most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'After a houseful of guests showers, a tank can run cold and simply need an hour to reheat. Look at the knob for a bump, the breaker if the unit is electric and the gas handle if it isn’t. A dark pilot can be relit from the steps on the label when no gas smell is present. Book a visit if the tank weeps onto the floor, the relief valve has let go more than once, the pilot won’t stay on, or an electric tank only delivers lukewarm water. We test it, explain the problem and quote before repairing.',
+        body: 'After a houseful of guests showers, a tank can run cold and simply need an hour to reheat. If waiting doesn’t bring it back, look at the knob for a bump, the breaker if the unit is electric and the gas handle if it isn’t. A dark pilot can be relit from the steps on the label when no gas smell is present. Book a visit if the tank weeps onto the floor, the relief valve has let go more than once, the pilot won’t stay on, or an electric tank only delivers lukewarm water. We test it, explain the problem and quote before repairing.',
       },
       {
         title: 'Repair or Replace Your Water Heater in East End?',
-        body: 'Read the heater’s label for its install date before deciding anything. Worn thermocouples, sticking gas controls, burned elements, dead thermostats, dripping relief valves, spent anodes and broken dip tubes are fixed on site. A shell leaking from rust is finished. Here by the river, a heater that sat in floodwater is usually a replacement too, since its controls can’t be trusted afterward. We price both routes and the choice is yours. We pull the permit where one is needed. Tankless can suit a newer riverfront home, but we raise it only if you ask.',
+        body: 'Read the heater’s label for its install date before deciding anything. Worn thermocouples, sticking gas controls, burned elements, dead thermostats, dripping relief valves, spent anodes and broken dip tubes are fixed on site, but a shell leaking from rust is finished. Here by the river, a heater that sat in floodwater is usually a replacement too, since its controls can’t be trusted afterward. We price both routes, the choice is yours, and we pull the permit where one is needed. Tankless can suit a newer riverfront home, but we raise it only if you ask.',
       },
     ],
     whyTitle: 'Why East End Homeowners Call Us',
     whyParagraph:
-      'Old river cottages and new riverfront homes both depend on one water heater, and we repair both kinds. Licensed, insured technicians, flat-rate pricing approved first and financing available on a replacement.',
+      'Old river cottages and new riverfront homes both depend on one water heater, and we repair both kinds. Our technicians are licensed and insured, you approve a flat-rate price first, and financing is available on a replacement.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in the East End?',
@@ -50,7 +50,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Why does my East End water heater run out of hot water?',
-        a: 'Sediment settling in the bottom of the tank is the most common reason, followed by a broken dip tube. Electric heaters lose half their output when one element fails. If you have no hot water at all, check the pilot, the breaker and the gas valve before calling.',
+        a: 'Sediment settling in the bottom of the tank is the most common reason, and a broken dip tube, which lets incoming cold water mix into the hot, comes next. On an electric heater, one failed element cuts the output in half, so the hot water runs out much sooner. Having no hot water at all points somewhere else, so check the pilot, the breaker and the gas valve before calling.',
       },
     ],
   },

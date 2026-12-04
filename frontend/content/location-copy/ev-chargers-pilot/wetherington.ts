@@ -27,7 +27,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Wetherington',
-        body: 'Charging at home on Level 2 gets the battery back far quicker than an ordinary outlet, which means more range from every plug-in and a car that’s rarely out of action. Where almost every house is owned, as in Wetherington, the routine is simple. Connect after dinner, unplug at breakfast, and stop detouring to public chargers or idling behind other drivers. Home power often comes cheaper than a public station, and many utilities give a better price off-peak, so check with yours. A professional install pairs the breaker, wire gauge and ground with the charger, so nothing runs hot. Buyers increasingly ask whether one is on the wall.',
+        body: 'Charging at home on Level 2 gets the battery back far quicker than an ordinary outlet, which means more range from every plug-in and a car that’s rarely out of action. Where almost every house is owned, as in Wetherington, the routine is simple. Connect after dinner, unplug at breakfast, and stop detouring to public chargers or idling behind other drivers. Home power often comes cheaper than a public station, and many utilities give a better price off-peak, so check with yours. A professional install pairs the breaker, wire gauge and ground with the charger, so nothing runs hot, and that wiring counts again later, since buyers increasingly ask whether one is on the wall.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Wetherington',

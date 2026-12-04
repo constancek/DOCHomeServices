@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Miamitown is mostly apartments: Census figures show 80.3% of homes rented and 62.8% in buildings of five or more units. For tenants, a tankless unit is the owner’s decision and repairs go through the landlord. For owners, the buildings are mostly electric, 67.4% heated by electricity, so an electric tankless model has to clear the panel first. The 31.8% of homes built before 1940 bring old basements and gas lines too small for a tankless burner. Owners get the price before work starts.',
   emergencyParagraph:
-    'Wet closet floor under the heater: cold supply handle off, then its breaker or gas. Gas odor in a hallway or flat: step outside, no switches, phone the gas company. CO detector sounding: residents out first. Many residents here are older and live alone, so no hot water can’t wait. Same day on most calls, weekends included.',
+    'If the closet floor under the heater is wet, turn the cold supply handle off, then its breaker or gas. If you smell gas in a hallway or flat, step outside without touching switches and phone the gas company, and if a CO detector sounds, get residents out first. Many residents here are older and live alone, so no hot water can’t wait, and we come the same day on most calls, weekends included.',
   commonIntro:
     'For apartment owners, tenants and the older houses along the river in Miamitown, these are the usual calls:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Miamitown, and When You Don’t Need It',
-        body: 'Tenants and owners can check a few things first. Is the breaker on? Electric tankless units may use two. On gas units, is the valve open, and is there power at the outlet, since a tripped GFCI or an outage stops them too? A blocked inlet filter can be rinsed. A tap barely open may not trigger heating, and a short cold spell between showers is normal. A code that keeps coming back, temperature swings, lukewarm water, shutoffs mid-shower, ignition or flame sensor faults, scale and leaks are ours. We price repair and replacement by the unit, and the owner decides.',
+        body: 'Tenants and owners can check a few things first. Make sure the breaker is on, keeping in mind that electric tankless units may use two. On gas units, confirm the valve is open and that there is power at the outlet, since a tripped GFCI or an outage stops them too. A blocked inlet filter can be rinsed, and a tap barely open may not trigger heating at all, while a short cold spell between showers is normal. Past those checks, the problems are ours: a code that keeps coming back, temperature swings, lukewarm water, shutoffs mid-shower, ignition or flame sensor faults, scale and leaks. We price repair and replacement by the unit, and the owner decides.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Miamitown',
@@ -42,11 +42,11 @@ export const miamitown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Apartment buildings on electric heat and a few old riverside houses make up our tankless work in Miamitown. Licensed and insured, background-checked technicians, family owned since 1993, flat prices approved first.',
+      'Apartment buildings on electric heat and a few old riverside houses make up our tankless work in Miamitown. The technicians are licensed, insured and background-checked, we’ve been family owned since 1993, and prices are flat and approved first.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work in Miamitown?',
-        a: 'Flat rate, quoted before work. Gas or electric, any panel, gas line or vent upgrade, and where the unit mounts set the price. A building can be priced unit by unit so owners can plan. Repairs are quoted by the part that failed.',
+        a: 'It’s a flat rate, quoted before work, set by gas or electric, any panel, gas line or vent upgrade, and where the unit mounts. A building can be priced unit by unit so owners can plan, and repairs are quoted by the part that failed.',
       },
       {
         q: 'Is a tankless water heater right for a small apartment?',

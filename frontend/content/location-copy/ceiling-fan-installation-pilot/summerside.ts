@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Summerside sits in Union Township beside Mount Carmel. Its houses and condos went up between the 1960s and the 1990s; by Census figures the median is 1981. Roughly a third of the homes sit in apartment or condo buildings with five units or more, where managers often have a say. House bedrooms and family rooms tend to have a plain light box, and some never got a fan. We check that box, say when a snugged canopy will do, and price the work before the fixture comes off.',
+    'Summerside sits in Union Township beside Mount Carmel. Its houses and condos went up between the 1960s and the 1990s, and by Census figures the median is 1981. Roughly a third of the homes sit in apartment or condo buildings with five units or more, where managers often have a say in what goes on a ceiling. In the houses, bedrooms and family rooms tend to have a plain light box, and some never got a fan at all, so the box decides the job. We check it, say when a snugged canopy will do, and price the work before the fixture comes off.',
   commonIntro:
     'Condos, townhouses and 1960s-to-1990s houses send us most of the fan requests we get from Summerside.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Summerside',
-        body: 'Owners can try several things first. Work around each blade with a screwdriver and then the bracket, and settle a light wobble with the clip and stick-on weights in most fan kits. A remote that ignores you may want new batteries. Check that the chain hasn’t been pulled to off and the wall switch is on, then set the reversing switch for the weather. The jobs that belong to a licensed electrician are a box lacking a fan rating, new cable or a new switch, anything up a vaulted ceiling, and a fan that hums, runs hot or blinks the lights. Recessed lighting is ours too.',
+        body: 'Owners can try several things first. Work around each blade with a screwdriver and then the bracket, and settle a light wobble with the clip and stick-on weights in most fan kits. If the fan won’t respond, the remote may want new batteries, and it’s worth checking that the chain hasn’t been pulled to off and the wall switch is on before setting the reversing switch for the weather. The jobs that belong to a licensed electrician are a box lacking a fan rating, new cable or a new switch, anything up a vaulted ceiling, and a fan that hums, runs hot or blinks the lights, and recessed lighting is ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Summerside',
@@ -40,7 +40,7 @@ export const summerside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Summerside Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians check the box and the wiring behind it first. They’ll say so when a wobble is only balance. A new fan goes up on solid anchoring with code-compliant wiring and balanced blades, at the signed-off price.',
+      'Our licensed electricians check the box and the wiring behind it first, and when a wobble is only balance, they say so. When a new fan does go up, it hangs on solid anchoring with code-compliant wiring and balanced blades, at the signed-off price.',
     sharedFaqs: [
       {
         q: 'How much should I budget for a ceiling fan installation in Summerside?',

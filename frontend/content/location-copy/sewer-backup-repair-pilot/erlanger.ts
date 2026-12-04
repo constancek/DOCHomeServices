@@ -10,11 +10,11 @@ export const erlanger: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why do roots keep blocking my sewer line in Erlanger?',
-      a: 'Houses from the fifties through the seventies often have long laterals with many joints, and roots find the smallest gap. Cutting them out reopens the line, but they regrow into that same joint. A camera shows whether that stretch can be lined or should be replaced.',
+      a: 'Houses from the fifties through the seventies often have long laterals with many joints, and roots find the smallest gap. Cutting them out reopens the line, but the gap stays, so they regrow into that same joint. A camera shows whether that stretch can be lined or should be replaced, and either fix closes the opening the roots keep finding.',
     },
     {
       q: 'Does homeowner’s insurance pay for sewer backups in Erlanger?',
-      a: 'Only if your policy includes a sewer or water backup endorsement, and lots of standard policies do not. Look it up before you need it. We photograph and write up the cause, giving you the evidence a claim asks for.',
+      a: 'Only if your policy includes a sewer or water backup endorsement, and lots of standard policies do not. Look it up before you need it, since a backup is the wrong moment to learn it’s missing. If you do file, we photograph and write up the cause, giving you the evidence a claim asks for.',
     },
     {
       q: 'Who arranges the repair if I rent an apartment in Erlanger?',
@@ -33,11 +33,11 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Erlanger',
-        body: 'Across the mid-century houses, roots come first, slipping into the joints of laterals laid generations ago. A bellied run keeps a pool of water that traps solids until nothing moves. Apartment buildings pour grease from many kitchens into one shared line. Older clay or cast-iron pipe can split or cave in, and a caved piece stays shut whatever cable goes down. Once in a while the blockage lies in the public main past your lot, and you hear that before spending a dollar. Each cause needs its own fix in Erlanger, so the camera goes first.',
+        body: 'Across the mid-century houses, roots come first, slipping into the joints of laterals laid generations ago. A sag causes trouble of its own, because a bellied run keeps a pool of water that traps solids until nothing moves. Apartment buildings pour grease from many kitchens into one shared line, and older clay or cast-iron pipe can split or cave in, and a caved piece stays shut whatever cable goes down. Once in a while the blockage lies in the public main past your lot, and you hear that before spending a dollar. Each cause needs its own fix in Erlanger, so the camera goes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Erlanger',
-        body: 'Before anybody names a fix in Erlanger, the camera goes in at the cleanout and shows you the inside of the lateral. A root-cutting cable or a jetter clears it, depending on what turned up, and the camera then runs a second lap to check the pipe beyond. A pipe that has failed is priced flat, in writing, before the first shovelful. Sound mid-century pipe can often be relined, and collapsed or parted runs are renewed. We show you the spot where your lateral joins the public sewer and keep the video for whoever buys the house next.',
+        body: 'Before anybody names a fix in Erlanger, the camera goes in at the cleanout and shows you the inside of the lateral. A root-cutting cable or a jetter clears it, depending on what turned up, and the camera then runs a second lap to check the pipe beyond. If that lap shows a pipe that has failed, the repair is priced flat, in writing, before the first shovelful: sound mid-century pipe can often be relined, and collapsed or parted runs are renewed. We also show you the spot where your lateral joins the public sewer and keep the video for whoever buys the house next.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Erlanger',

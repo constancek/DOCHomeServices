@@ -52,11 +52,11 @@ const longTerm = [
 
 const faqs = [
   { q: 'How long does an AC maintenance appointment take?', a: 'Most AC maintenance visits take about one hour, depending on system condition and accessibility.' },
-  { q: 'Is AC maintenance necessary if my system is working fine?', a: 'Yes. Routine maintenance helps improve performance, protect energy efficiency, and extend the system’s life.' },
+  { q: 'Is AC maintenance necessary if my system is working fine?', a: 'Yes. Routine maintenance helps a working system keep performing well, protects its energy efficiency and extends its life, and all of that is easier to keep than to win back after a breakdown.' },
   { q: 'What happens if I skip AC maintenance?', a: 'Skipping maintenance can lead to reduced performance, higher energy use, and an increased risk of breakdowns.' },
   { q: 'How often should air conditioners be serviced?', a: 'Most systems benefit from annual maintenance, especially before the cooling season.' },
   { q: 'Can AC maintenance improve indoor air quality?', a: 'Yes. Maintenance includes checking airflow and air filters, which can help reduce dust buildup and improve indoor air quality.' },
-  { q: 'Is AC maintenance required to keep my warranty valid?', a: 'Often, yes. Most manufacturers make annual professional maintenance a condition of the parts warranty, and some will ask for records before paying a claim. Keep the invoices. The paper trail matters as much as the service when something expensive fails at year eight.' },
+  { q: 'Is AC maintenance required to keep my warranty valid?', a: 'Often, yes. Most manufacturers make annual professional maintenance a condition of the parts warranty, and some will ask for records before paying a claim. That is the reason to keep every invoice, because when something expensive fails at year eight, the paper trail matters as much as the service itself.' },
 ];
 
 const serviceSchema = {
@@ -111,22 +111,25 @@ export default function ACMaintenancePage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             AC maintenance across {site.serviceArea} usually means one visit a year before the
-            cooling season, and it takes about an hour. The technician cleans and checks the
-            condenser and evaporator coils, tests electrical connections and controls, and
-            reviews refrigerant levels. NWS Wilmington puts the normal July high at CVG at 86°F,
-            and the outdoor unit works hardest through those weeks. Most manufacturers make
-            annual service a condition of the parts warranty, so keep the invoice. Anything we
-            find gets explained and priced before we touch it.
+            cooling season, and it takes about an hour. In that hour the technician cleans and
+            checks the condenser and evaporator coils, tests electrical connections and controls,
+            and reviews refrigerant levels, which are the parts that carry the load once summer
+            arrives. NWS Wilmington puts the normal July high at CVG at 86°F, and the outdoor unit
+            works hardest through those weeks, so spring is the time to find a dirty coil or a
+            loose connection. The invoice from that visit is worth keeping, because most
+            manufacturers make annual service a condition of the parts warranty. Anything we find
+            gets explained and priced before we touch it.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             AC Maintenance & Tune-Ups
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Air conditioning systems work hard during the summer. Without regular care, even a
-            reliable system can lose efficiency and struggle to keep your home comfortable. {site.name}{' '}
-            provides professional AC maintenance and tune-ups for homeowners across {site.serviceArea}
-            {' '}to keep systems reliable throughout the cooling season.
+            Air conditioning systems work hard during the summer, and without regular care even
+            a reliable system can lose efficiency and struggle to keep your home comfortable
+            when the heat peaks. {site.name} provides professional AC maintenance and tune-ups
+            for homeowners across {site.serviceArea}, catching that slow slide in performance so
+            systems stay reliable throughout the cooling season.
           </p>
         </MainWithSidebar>
       </section>
@@ -135,7 +138,7 @@ export default function ACMaintenancePage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/ac-maintenance.webp)' }}
             role="img"
             aria-label="Technician checking an air conditioner"
@@ -145,9 +148,9 @@ export default function ACMaintenancePage() {
               Signs You Need an AC Tune-Up
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Many air conditioning systems show early warning signs before performance drops. Paying
-              attention to these changes can help prevent bigger issues later. Common signs your AC may
-              need a tune-up include:
+              Many air conditioning systems show early warning signs before performance drops,
+              and catching those changes early can head off bigger problems later. Common signs
+              your AC may need a tune-up include:
             </p>
             <ul className="mt-4 space-y-1.5">
               {signs.map((s) => (
@@ -191,7 +194,7 @@ export default function ACMaintenancePage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing an AC tune-up with a homeowner"
@@ -251,9 +254,9 @@ export default function ACMaintenancePage() {
           {/* Long-term */}
           <h2 className="mt-12 section-title text-brand-700">How Maintenance Supports Long-Term Performance</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Routine maintenance helps the system operate efficiently year after year. Clean components
-            and proper airflow let it cool your home efficiently. Over time, regular maintenance helps
-            by:
+            Routine maintenance helps the system operate efficiently year after year, because
+            clean components and proper airflow let it cool your home without working harder
+            than it should. Over time, regular maintenance helps by:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {longTerm.map((l) => (
@@ -280,8 +283,8 @@ export default function ACMaintenancePage() {
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Your AC Tune-Up</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A spring tune-up is about catching the small problem before the first hot week turns it
-            into a repair call. {site.name} technicians tell you plainly what needs work now and
-            what can safely wait.
+            into a repair call. When a {site.name} technician finds one, you hear plainly what
+            needs work now and what can safely wait, so the decision on timing stays with you.
           </p>
 
         </div>
@@ -315,8 +318,8 @@ export default function ACMaintenancePage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your AC Tune-Up Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Routine maintenance protects your cooling system and supports dependable comfort all
-              summer. Call now or request an estimate.
+              Routine maintenance keeps your cooling system clean and adjusted, so it runs more
+              dependably through the summer. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

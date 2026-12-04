@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'California sits at the far southeast tip of Cincinnati, where the Little Miami meets the Ohio, and it is almost all single houses with owners living in them. Census figures give a median year built of 1968, mixing prewar houses with mid-century ones, so some were built with ducts and some never were. Ductless handles either case. Low lots by the river take on water at high stages, which decides where we hang the outdoor unit. You sign off on the price first, and a bad fit gets called out.',
+    'California sits at the far southeast tip of Cincinnati, where the Little Miami meets the Ohio, and it is almost all single houses with owners living in them. Census figures give a median year built of 1968, mixing prewar houses with mid-century ones, so some were built with ducts and some never were, and ductless handles either case. Low lots by the river take on water at high stages, which decides where we hang the outdoor unit. Before anything goes on the wall you sign off on the price, and if a house turns out to be a bad fit, we call that out.',
   commonIntro:
     'Along Kellogg Avenue and the streets off it in California, these are the reasons people most often ask us about a ductless system:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const california: LocationServiceCopy = {
     },
     {
       q: 'Is a permit required for a mini-split in California?',
-      a: 'It is. The neighborhood lies within Cincinnati city limits, and the Department of Buildings & Inspections there wants a mechanical permit any time air conditioning goes in. A ductless system qualifies. Our office files the application, and we meet the city inspector afterward.',
+      a: 'It is. The neighborhood lies within Cincinnati city limits, and the Department of Buildings & Inspections there wants a mechanical permit any time air conditioning goes in, which a ductless system counts as. Our office files the application, and we meet the city inspector afterward, so the paperwork stays off your plate.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in California',
-        body: 'For one room, a single head pairs with its own condenser outside. For a duct-free house, several heads can hang off a single multi-zone condenser. Every room gets its own load figure for Cincinnati summers, because too much capacity cools the air fast, quits, and leaves it sticky. Indoors, the head goes up near the ceiling where drapes won’t smother it. Outdoors, we pick a bracket or pad spot with room to breathe. A covered line set and drain leave through one small opening, a new breaker circuit feeds the system, and the city permit is on us.',
+        body: 'For one room, a single head pairs with its own condenser outside, while a duct-free house can run several heads off a single multi-zone condenser. Either way, every room gets its own load figure for Cincinnati summers, because too much capacity cools the air fast, quits, and leaves it sticky. Indoors, the head goes up near the ceiling where drapes won’t smother it, and outdoors we pick a bracket or pad spot with room to breathe. The two are joined by a covered line set and drain that leave through one small opening, a new breaker circuit feeds the system, and the city permit is on us.',
       },
       {
         title: 'Financing a Mini-Split in California',
@@ -40,7 +40,7 @@ export const california: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Before suggesting new equipment, we test what you already have. Each tech holds a license and insurance and has cleared a background check and drug screen. The same family has owned the company since 1993.',
+      'Before suggesting new equipment, we test what you already have, and the person doing that testing holds a license and insurance and has cleared a background check and drug screen. The same family has owned the company since 1993.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a mini-split in California?',

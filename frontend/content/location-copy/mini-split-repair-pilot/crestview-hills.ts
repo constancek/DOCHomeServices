@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Condos, townhomes and 1980s or 1990s houses make up most of Crestview Hills, where Census figures date 56.9% of homes to those two decades. Ductless heads here tend to be afterthoughts, added to a sunroom off the kitchen, a lower level someone finished, or a bonus room the builder’s central unit shortchanged. With roughly one home in four attached, plenty of outdoor units hang from a wall bracket beside a patio door. Expect a diagnosis first and a flat number you sign off on before any wrench turns.',
+    'Condos, townhomes and 1980s or 1990s houses make up most of Crestview Hills, where Census figures date 56.9% of homes to those two decades. Ductless heads here tend to be afterthoughts, added to a sunroom off the kitchen, a lower level someone finished, or a bonus room the builder’s central unit shortchanged. With roughly one home in four attached, plenty of outdoor units hang from a wall bracket beside a patio door rather than sitting on the ground. Wherever yours is mounted, expect a diagnosis first and a flat number you sign off on before any wrench turns.',
   emergencyParagraph:
-    'Most homes here heat with electricity, and National Weather Service normals put January nights near 23F. A ductless head that quits leaves a cold room for a newborn, a grandparent or someone sick. If water spills from the head, something smells scorched, or its breaker flips again, kill the breaker. We aim for same-day on most calls, weekends too.',
+    'Most homes here heat with electricity, and National Weather Service normals put January nights near 23F, so a ductless head that quits leaves a cold room for a newborn, a grandparent or someone sick. If water spills from the head, something smells scorched, or its breaker flips again, kill the breaker and leave it off. We aim for same-day on most calls, weekends too.',
   commonIntro:
     'Nearly all of it is one-room ductless work in condos, townhomes and newer houses, and four faults keep coming up:',
   localFaqs: [

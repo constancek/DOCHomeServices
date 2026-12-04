@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Sharonville is a newer city, with a median house from 1974 and its biggest building boom in the eighties and nineties, by Census figures. Newer pipe means grease, not roots, behind more of our calls, and about three homes in ten sit in buildings of five or more units, where one jammed outlet reaches every apartment on it. The city counts a fifth or more of its properties in the FEMA floodplain along Mill Creek. Tenants report to management, and owners approve a written flat price before we cut pipe.',
+    'Sharonville is a newer city, with a median house from 1974 and its biggest building boom in the eighties and nineties, by Census figures. Newer pipe means grease, not roots, behind more of our calls, and about three homes in ten sit in buildings of five or more units, where one jammed outlet reaches every apartment on it. Water from outside is the other risk, since the city counts a fifth or more of its properties in the FEMA floodplain along Mill Creek. Whatever the cause, tenants report to management, and owners approve a written flat price before we cut pipe.',
   emergencyParagraph:
-    'That water rising from a floor drain or tub is sewage, and it’s no place for kids or pets. In an apartment, warn the neighbours above, whose showers drain to the same outlet. If it keeps creeping up and the shutoff is handy, close it. Backup calls in Sharonville usually get a plumber that day, Saturdays and Sundays included.',
+    'That water rising from a floor drain or tub is sewage, so keep kids and pets well away from it. In an apartment, warn the neighbors above too, because their showers drain to the same outlet and each one they take adds to what’s coming up. If it keeps creeping up and the shutoff is handy, close it. Backup calls in Sharonville usually get a plumber that day, Saturdays and Sundays included.',
   commonIntro:
     'Grease and shared outlets make these the symptoms we hear about most from owners and residents in Sharonville.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Sharonville',
-        body: 'The scope goes in at the cleanout, its feed on a tablet you can hold. A jetter blasts the grease skin off the walls, and roots meet a toothed cutter. Once water runs freely, the scope makes a return trip along the newly bared pipe. A broken pipe gets its written repair price ahead of any excavation. Where the pipe is round and whole, a liner slipped inside usually ends the matter, and a crushed or pulled-apart length is cut out and renewed. You learn whether the defect lies on the owner’s side or the city’s, the permit gets pulled where code wants one, and the video is yours.',
+        body: 'The scope goes in at the cleanout, and its feed plays on a tablet you can hold. A jetter blasts the grease skin off the walls, and roots meet a toothed cutter. Once water runs freely, the scope makes a return trip along the newly bared pipe to show what the blockage was hiding. Where the pipe is round and whole, a liner slipped inside usually ends the matter, while a crushed or pulled-apart length is cut out and renewed, and any broken pipe gets its written repair price ahead of excavation. You learn whether the defect lies on the owner’s side or the city’s, the permit gets pulled where code wants one, and the video is yours.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Sharonville',
-        body: 'Snaking a greasy outlet scrapes a tunnel through the plug and leaves the coating that caused it. Grease starts rebuilding at once, roots refill their gap and a dip still holds a puddle, so the backup comes back right on time. Owners in Sharonville who have bought repeat snaking for the same building have paid for a delay, not a diagnosis. The camera supplies the diagnosis.',
+        body: 'Snaking a greasy outlet scrapes a tunnel through the plug and leaves behind the coating that caused it. Grease starts rebuilding at once, roots refill their gap and a dip in the line still holds a puddle, so the backup comes back right on time. Owners in Sharonville who have bought repeat snaking for the same building have paid for a delay, not a diagnosis. A camera run through the line is what supplies the diagnosis, showing which of those causes is at work before anyone picks a fix.',
       },
     ],
     whyTitle: 'Why Property Owners and Residents in Sharonville Choose Us for Sewer Backup Repair',

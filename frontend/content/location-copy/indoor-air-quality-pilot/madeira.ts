@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'In Madeira, the 1950s decide most of our air work. By Census figures the median home dates to 1960, and that decade built more of them than any other. Duct runs from that era often leak basement dust into the rooms, and basements that age tend to sweat in summer, which a dehumidifier fixes. Nearly every home is detached and lived in by its owner. We test first, quote a flat price before work, and tell you if a new filter will do.',
+    'In Madeira, the 1950s decide most of our air work. By Census figures the median home dates to 1960, and that decade built more of them than any other. Duct runs from that era often leak basement dust into the rooms, and basements that age tend to sweat in summer, a problem a dehumidifier fixes. Nearly every home is detached and lived in by its owner, so the ducts and the basement are yours to put right. We test first to see which of those problems you have, quote a flat price before work, and tell you if a new filter will do.',
   commonIntro:
     'In the 1950s basements of Madeira and the rooms above them, air trouble tends to look like this.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Madeira',
-        body: 'Madeira gets the Ohio Valley’s heavy summer air and the dry indoor air of a long heating season. A 1950s basement soaks up the summer damp, so a dehumidifier on the system does its best work from late spring on, and a humidifier balances the winter. A whole-home purifier or media filter at the furnace treats every room the ducts serve, removing airborne bacteria and mold spores.',
+        body: 'Madeira gets the Ohio Valley’s heavy summer air and the dry indoor air of a long heating season, and the house feels each in turn. A 1950s basement soaks up the summer damp, so a dehumidifier on the system does its best work from late spring on, while a humidifier balances the winter. Because both ride on the ductwork, a whole-home purifier or media filter at the furnace can treat every room the ducts serve as well, removing airborne bacteria and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'Do I need a calendar reminder to change the furnace filter?',
-        a: 'Skip the calendar and use your eyes. Check it now and then and swap it once it’s visibly grey. A furnace running hard through a cold snap, or a shedding dog in the house, clogs one sooner. A clean filter also keeps dust off the furnace parts.',
+        a: 'Skip the calendar and use your eyes. Check it now and then and swap it once it’s visibly gray, which comes sooner when a furnace is running hard through a cold snap or a shedding dog lives in the house. A clean filter does more than help the air, since it also keeps dust off the furnace parts.',
       },
     ],
   },

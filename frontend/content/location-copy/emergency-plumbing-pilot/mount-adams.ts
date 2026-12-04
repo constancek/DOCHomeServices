@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'On Mount Adams, most emergency calls start with a leak one floor up working its way down. Half the buildings on this hill east of downtown went up in 1939 or earlier, and two in three homes are rented, by Census figures, so an old supply line often sits over somebody else’s kitchen. We write for owners, landlords and the tenants who spot it first; tenants, ring management and close the valve under the fixture. We halt the water, then name a flat price you sign off before any repair.',
+    'On Mount Adams, most emergency calls start with a leak one floor up working its way down. Half the buildings on this hill east of downtown went up in 1939 or earlier, and two in three homes are rented, by Census figures, so an old supply line often sits over somebody else’s kitchen. We write this for owners, landlords and the tenants who spot the leak first, and if you rent, ring management and close the valve under the fixture. Once we arrive, we halt the water, then name a flat price you sign off before any repair.',
   emergencyParagraph:
-    'A split line above a finished room in a stacked double sags the ceiling, fills the light fixture and reaches the flat underneath, worse by the hour. Cincinnati averages about 100 freezing nights, per NOAA, and pipe tucked in an outside wall on this exposed hill feels them. Most calls see a plumber that same day, Sundays too.',
+    'A split line above a finished room in a stacked double sags the ceiling, fills the light fixture and reaches the flat underneath, worse by the hour. Winter makes those splits more likely: Cincinnati averages about 100 freezing nights, per NOAA, and pipe tucked in an outside wall on this exposed hill feels them. Most calls see a plumber that same day, Sundays too.',
   commonIntro:
     'Doubles, three- and four-flats and pre-war houses packed onto the slope give us these calls most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Mount Adams',
-        body: 'In a building of three or four flats, one choked stack sends waste up through whichever tub sits lowest while the neighbors upstairs keep flushing into it. Ask everyone above to hold off on water until the stack is clear. A toilet that keeps filling, a row of slow drains that all quit together, and an old tank leaking onto the floor round out the calls from the hill. Tanks get a repair where one holds, a replacement where it won’t, or a new heater put in that same day. We make the place safe and usable first and come back for the lasting fix.',
+        body: 'In a building of three or four flats, one choked stack sends waste up through whichever tub sits lowest while the neighbors upstairs keep flushing into it, so ask everyone above to hold off on water until the stack is clear. The other calls from the hill are a toilet that keeps filling, a row of slow drains that all quit together, and an old tank leaking onto the floor. Tanks get a repair where one holds, a replacement where it won’t, or a new heater put in that same day. Whatever the problem, we make the place safe and usable first and come back for the lasting fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Adams',

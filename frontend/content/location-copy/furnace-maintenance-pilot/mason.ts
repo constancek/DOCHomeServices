@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Mason’s furnaces are young by Cincinnati standards. Census figures show 52% of houses here were framed between 1990 and 2009, which means most tune-ups happen on a builder-grade unit sitting in an unfinished basement or tucked into a townhome utility closet. There’s rarely an old chimney to worry about. Our time goes to the burner, blower, filter and safety switches instead. Gas heats 60.3% of homes. We name the flat price before touching anything, and if your furnace is in good shape, you’ll hear that from us.',
+    'Mason’s furnaces are young by Cincinnati standards. Census figures show 52% of houses here were framed between 1990 and 2009, which means most tune-ups happen on a builder-grade unit sitting in an unfinished basement or tucked into a townhome utility closet. Gas heats 60.3% of homes, and with houses this young there’s rarely an old chimney to worry about, so our time goes to the burner, blower, filter and safety switches instead. We name the flat price before touching anything, and if your furnace is in good shape, you’ll hear that from us.',
   commonIntro:
     'Owners in Mason tend to book a fall check when they notice something like this:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mason',
-        body: 'Furnaces in Mason sit mostly in open basements or hall closets, easy to reach. First the filter comes out; a dirty one gets replaced. The blower’s wheel and motor get cleaned and looked over. Next we run the thermostat through a call for heat and test the controls. We tighten electrical terminals and check each safety device: pressure switch, high-limit, the sensor that proves the flame. Then we watch ignition, judge the burner flame, look over the heat exchanger for any crack, and trace the vent pipe to its exit. One full cycle ends it. Repairs get quoted first; nothing gets swapped without your go-ahead.',
+        body: 'Furnaces in Mason sit mostly in open basements or hall closets, easy to reach, and a visit works through them in order. First the filter comes out, and a dirty one gets replaced. The blower’s wheel and motor get cleaned and looked over. Next we run the thermostat through a call for heat and test the controls, tighten electrical terminals and check each safety device, including the pressure switch, the high-limit and the sensor that proves the flame. Then we watch ignition, judge the burner flame, look over the heat exchanger for any crack, and trace the vent pipe to its exit. One full cycle ends it. Repairs get quoted first, and nothing gets swapped without your go-ahead.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one in Mason if the furnace has no history, if you’ve just moved in, or if it began squealing or short cycling. The scorched-dust smell of the first chilly days is normal; when it hangs around, call. Hold off if it was serviced inside the past year and behaves. A furnace that already quit belongs on a Furnace Repair visit. If we’ve told you the heat exchanger is cracked, put tune-up money toward the replacement. A heat pump house wants Heat Pump service instead. Your part between visits: fresh filters when they’re gray, open registers, new thermostat batteries. One visit a year covers it.',
+        body: 'Book one in Mason if the furnace has no history, if you’ve just moved in, or if it began squealing or short cycling. The scorched-dust smell of the first chilly days is normal, but when it hangs around, call. Hold off if it was serviced inside the past year and behaves. Some furnaces need a different visit altogether: one that already quit belongs on a Furnace Repair visit, a heat pump house wants Heat Pump service instead, and if we’ve told you the heat exchanger is cracked, put tune-up money toward the replacement. Between visits, your part is fresh filters when they’re gray, open registers and new thermostat batteries. With that done, one visit a year covers it.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mason',
-        body: 'With gas the leading fuel in Mason, most of our time goes to the gas train: ignition, burner flame, the flame sensor, the pipe connection at the valve, the heat exchanger and the exhaust venting. Electric heat is widespread too, though some of it is heat pumps. For a true electric furnace, we test the elements and sequencers, check wiring for heat damage and measure airflow. The label inside the door tells us which you have.',
+        body: 'With gas the leading fuel in Mason, most of our time goes to the gas train: ignition, burner flame, the flame sensor, the pipe connection at the valve, the heat exchanger and the exhaust venting. Electric heat is widespread too, though some of that count is heat pumps rather than furnaces. For a true electric furnace, we test the elements and sequencers, check wiring for heat damage and measure airflow. Before any of it, the label inside the door tells us which you have.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Book Furnace Maintenance With Us',
     whyParagraph:
-      'Newer furnaces in owner-occupied houses fill most of our fall calendar in Mason. Technicians are licensed and insured and have cleared background checks and drug tests. You see a flat price first, and weekends cost nothing extra.',
+      'Newer furnaces in owner-occupied houses fill most of our fall calendar in Mason. Technicians are licensed and insured and have cleared background checks and drug tests. Pricing is simple too: you see a flat price first, and weekends cost nothing extra.',
     sharedFaqs: [
       {
         q: 'How is a furnace tune-up priced for a house in Mason?',
-        a: 'One flat number, given to you before we open the cabinet. Gas versus electric, the route to the furnace and anything we turn up decide it. A worn part is priced as its own line and waits for your yes. Most basements in Mason are a straight walk in.',
+        a: 'One flat number, given to you before we open the cabinet. Gas versus electric, the route to the furnace and anything we turn up decide it, and the route is rarely a hurdle, since most basements in Mason are a straight walk in. If we do find a worn part, it is priced as its own line and waits for your yes.',
       },
       {
         q: 'Is there a best month to schedule furnace service in Mason?',

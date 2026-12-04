@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Linwood was a railroad village before Cincinnati annexed it in 1893, and about eight in ten of its homes date from 1939 or earlier, by Census figures. Pipe repair here nearly always means old cast-iron drain stacks, galvanized supply lines and a century of patches joining them. Close to three in ten homes are in two-family houses, where a leak in the upstairs flat shows up on the ceiling below. Just over half of households rent. You see the failing pipe and a written flat rate before we cut.',
+    'Linwood was a railroad village before Cincinnati annexed it in 1893, and about eight in ten of its homes date from 1939 or earlier, by Census figures. Pipe repair here nearly always means old cast-iron drain stacks, galvanized supply lines and a century of patches joining them. Close to three in ten homes are in two-family houses, where a leak in the upstairs flat shows up on the ceiling below, and with just over half of households renting, the person who spots the stain is often not the one who books the repair. Whoever books it, you see the failing pipe and a written flat rate before we cut.',
   emergencyParagraph:
-    'A split supply pipe in a two-family house can soak both flats until the main is shut off. Mold tends to follow and troubles anyone with asthma first. January lows near 23°F can freeze pipe on an outside wall. Most burst pipes in Linwood get a plumber that same day, weekends too.',
+    'A split supply pipe in a two-family house can soak both flats until the main is shut off, and the mold that tends to follow troubles anyone with asthma first. Winter raises the odds, since January lows near 23°F can freeze pipe on an outside wall. Most burst pipes in Linwood get a plumber that same day, weekends too.',
   commonIntro:
     'Nearly all of the houses in Linwood are pre-war, and pipe damage in them tends to announce itself like this.',
   localFaqs: [
     {
       q: 'Can an old cast-iron stack in a house in Linwood be repaired?',
-      a: 'Often, yes. A stack that drains slowly may just be crusted with scale that can be cleared. A camera shows whether the iron is cracked or rotted through near the bottom. One bad stretch can be cut out and spliced into the sound iron with new pipe. A stack failing along its length needs replacing.',
+      a: 'Often, yes. A stack that drains slowly may just be crusted with scale that can be cleared, so we run a camera first to see whether the iron is cracked or rotted through near the bottom. If only one stretch is bad, it can be cut out and new pipe spliced into the sound iron. A stack failing along its length needs replacing.',
     },
     {
       q: 'Who handles a leak between the flats of a two-family house in Linwood?',

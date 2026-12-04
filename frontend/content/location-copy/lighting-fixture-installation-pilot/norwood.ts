@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'Plenty of bedrooms in Norwood still rely on a lamp plugged into a switched receptacle, and hanging a proper ceiling light there hinges on whether we can snake cable up to the spot. This old railroad and factory town went up early, and Census figures place its middle house around 1938, so horsehair plaster, cramped boxes and ungrounded ceilings come with the territory. Brick two-families are everywhere and more than half of households rent. We map the circuit and quote one firm price long before anything gets unscrewed.',
+    'Plenty of bedrooms in Norwood still rely on a lamp plugged into a switched receptacle, and hanging a proper ceiling light there hinges on whether we can snake cable up to the spot. That takes care here, because this old railroad and factory town went up early, and Census figures place its middle house around 1938, so horsehair plaster, cramped boxes and ungrounded ceilings come with the territory. Brick two-families are everywhere and more than half of households rent. We map the circuit and quote one firm price long before anything gets unscrewed.',
   commonIntro:
     'For owners and landlords in Norwood, these four lighting jobs fill most of the schedule.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const norwood: LocationServiceCopy = {
     },
     {
       q: 'Can both halves of my two-family in Norwood get new lights on one trip?',
-      a: 'Most of the time. Upstairs and downstairs each get their own box check and wiring test, priced side by side so you can do one now and one later. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they furnish in good and safe working order. We wire lights; tenants should still route requests through you.',
+      a: 'Most of the time. Upstairs and downstairs each get their own box check and wiring test, priced side by side so you can do one now and one later. As the landlord, you are the one who books it, since Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they furnish in good and safe working order. We wire the lights, and tenants should still route requests through you.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Norwood',
-        body: 'Current fixtures nearly all run on LED bulbs, which put out bright, flicker-free light on a fraction of the electricity, stay cool and last for ages, trimming lighting costs year after year. In Norwood, the skinny kitchens light best with an overhead fixture plus a second one above the sink. A long two-family hallway usually wants another light halfway down, so nobody walks a dark stretch.',
+        body: 'Current fixtures nearly all run on LED bulbs, which put out bright, flicker-free light on a fraction of the electricity, stay cool and last for ages, trimming lighting costs year after year. Where those fixtures go matters as much as what’s in them. In Norwood, the skinny kitchens light best with an overhead fixture plus a second one above the sink, and a long two-family hallway usually wants another light halfway down, so nobody walks a dark stretch.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Norwood Choose Us for Light Fixtures',

@@ -27,7 +27,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Ross',
-        body: 'Filament lighting eats electricity and bulbs, and in a house in Ross where the den burns all evening, the cost piles up. An LED works on a different principle. Inside it, a tiny diode chip lights up as current crosses it, so there’s no glowing wire and almost nothing is lost as heat. Our visit starts with how you use the room, then fixtures and spacing, the hookup plan, mounting, a check of the brightness and a code check. If one fixture goes dark, try a fresh bulb and look at the wall switch and the breaker first.',
+        body: 'Filament lighting eats electricity and bulbs, and in a house in Ross where the den burns all evening, the cost piles up. An LED works on a different principle. Inside it, a tiny diode chip lights up as current crosses it, so there’s no glowing wire and almost nothing is lost as heat. Our visit starts with how you use the room, then fixtures and spacing, the hookup plan, mounting, a check of the brightness and a code check. Later on, if one fixture goes dark, try a fresh bulb and look at the wall switch and the breaker before anything else.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Ross',
@@ -35,16 +35,16 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Ross',
-        body: 'Dens and bedrooms in Ross feel right at about 2700K, the warm, slightly golden light people expect after dinner. An attached garage or workbench can take 4000K or cooler, which shows a stripped screw or a drip of oil clearly. Kitchens want crisp, bright light and a high-CRI lamp so a steak looks pink, not grey. A dimmer rated for LED belongs in the den.',
+        body: 'Dens and bedrooms in Ross feel right at about 2700K, the warm, slightly golden light people expect after dinner, and in the den a dimmer rated for LED lets you bring it lower still. An attached garage or workbench can take 4000K or cooler, which shows a stripped screw or a drip of oil clearly. Kitchens want crisp, bright light and a high-CRI lamp so a steak looks pink, not gray.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians who test the dimmers, boxes and circuit before quoting, fit LED-rated controls and wire cans, strips and cabinet lights to code. You agree one flat figure first, from a family firm going since 1993.',
+      'Our licensed electricians test the dimmers, boxes and circuit before quoting, then fit LED-rated controls and wire cans, strips and cabinet lights to code. You agree one flat figure first, with a family firm going since 1993.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of LED lighting in Ross?',
-        a: 'With LED fixtures so cheap, most of a quote in Ross is labour and whatever wiring the job needs, such as ceiling cans, cabinet strips, a new garage circuit or a dimmer swap. Fixture count, how tricky the install is and the type of light decide it. We quote flat before starting, and qualifying homeowners can finance.',
+        a: 'With LED fixtures so cheap, most of a quote in Ross is labor and whatever wiring the job needs, such as ceiling cans, cabinet strips, a new garage circuit or a dimmer swap. Fixture count, how tricky the install is and the type of light decide it. We quote flat before starting, and qualifying homeowners can finance.',
       },
       {
         q: 'Why does my den dimmer buzz since I put in LED bulbs?',

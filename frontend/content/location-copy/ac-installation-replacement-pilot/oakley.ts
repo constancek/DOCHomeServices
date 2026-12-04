@@ -4,7 +4,7 @@ export const oakley: LocationServiceCopy = {
   localParagraph:
     'In Oakley, housing comes in two kinds, Census figures show. Nearly half the homes predate 1940, houses and two-families whose central air was squeezed in later, often through a basement air handler, with the condenser on a slim side lot. About one in eight went up in 2000 or later, many of them apartments, and there the ducts, pad and wiring already wait for a direct swap. Your price is settled in writing first, and if a repair beats replacing, we say so.',
   emergencyParagraph:
-    'About 21 days a year reach 90F or higher (National Weather Service), which is rough on elderly neighbors, toddlers and anyone sick. Shut the AC down if it smells burnt, keeps knocking out its breaker, or drips through the ceiling. Most dead units get replaced that day when stock allows, weekends included, or we explain the alternatives at once.',
+    'About 21 days a year reach 90F or higher (National Weather Service), which is rough on elderly neighbors, toddlers and anyone sick when the AC quits. Before calling, shut the AC down if it smells burnt, keeps knocking out its breaker, or drips through the ceiling. Most dead units get replaced that day when stock allows, weekends included, and when stock doesn’t allow it, we explain the alternatives at once.',
   commonIntro:
     'Across the older streets and the newer complexes, here is what usually tells us that a system in Oakley is done.',
   localFaqs: [
@@ -29,20 +29,20 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Oakley, and When a Repair Will Do',
-        body: 'The year on the deed says little, while the air conditioner’s own story says plenty. When a newer system has lost one part, whether a capacitor, a contactor, a condenser fan motor or a fitting seeping refrigerant, fixing it is the sensible spend and we tell you so. A burnt compressor, a corroded coil leaking badly, service visits that keep stacking up, components no longer manufactured, or hot rooms nothing has cured make a new system the better buy. Replacing in April also beats a midsummer gamble. We write up both routes, priced.',
+        body: 'The year on the deed says little, while the air conditioner’s own story says plenty. When a newer system has lost one part, whether a capacitor, a contactor, a condenser fan motor or a fitting seeping refrigerant, fixing it is the sensible spend and we tell you so. A burnt compressor, a corroded coil leaking badly, service visits that keep stacking up, components no longer manufactured, or hot rooms nothing has cured make a new system the better buy, and if you’re headed that way, replacing in April beats a midsummer gamble. We write up both routes, priced, so you choose with the numbers in front of you.',
       },
       {
         title: 'Choosing the Right New AC in Oakley',
-        body: 'Capacity comes from a heat-gain calculation on the house as it stands, its windows, insulation and sun exposure in a Cincinnati summer, never from the label on whatever is outside now. Oversized units satisfy the thermostat quickly, stop, and leave the air sticky and some rooms behind. We measure duct sizes and seal leaky joints, pair the condenser with the indoor coil and furnace, and level it on a narrow lot with room around it. Ductless heads suit rooms the ducts never reached. We pull the permit and recover the old refrigerant before hauling the unit away.',
+        body: 'Capacity comes from a heat-gain calculation on the house as it stands, its windows, insulation and sun exposure in a Cincinnati summer, never from the label on whatever is outside now. Size matters because oversized units satisfy the thermostat quickly, stop, and leave the air sticky and some rooms behind. The ducts get the same attention: we measure their sizes and seal leaky joints, then pair the condenser with the indoor coil and furnace and level it on a narrow lot with room around it. For rooms the ducts never reached, ductless heads are the better fit. We pull the permit and recover the old refrigerant before hauling the unit away.',
       },
       {
         title: 'Financing a New AC in Oakley',
-        body: 'Financing is available, and approval comes with an instant credit decision plus no charge if you clear the balance early. The flat-rate figure is agreed before the old equipment comes out, so a unit that failed in mid-July can be replaced this week, not after a season of saving. Owners replacing cooling in several apartments, or both sides of a two-family, can bundle the work into a single financed job.',
+        body: 'Financing is available, with an instant credit decision and no charge if you clear the balance early. Because the flat-rate figure is agreed before the old equipment comes out and the payments can be spread out, a unit that failed in mid-July can be replaced this week, not after a season of saving. Owners replacing cooling in several apartments, or both sides of a two-family, can bundle the work into a single financed job.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Oakley Choose Us for AC Installation',
     whyParagraph:
-      'Retrofitted ductwork, flood-soaked basements and newer complexes with everything in place all land on our schedule in Oakley. Licensed, insured, background-checked crews, one flat price agreed up front, and family owned since 1993.',
+      'Retrofitted ductwork, flood-soaked basements and newer complexes with everything in place all land on our schedule in Oakley. Whichever one yours is, the crew that arrives is licensed, insured and background-checked, the flat price is agreed up front, and the business has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much should I budget for a new AC in Oakley?',

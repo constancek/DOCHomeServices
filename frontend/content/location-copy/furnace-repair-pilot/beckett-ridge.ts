@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Heat in Beckett Ridge divides almost down the middle. Census figures put gas at 49.2% of homes and electricity at 49.4%, so next-door neighbors can own a gas furnace and a heat pump with electric backup. Most of the community was built from 1980 to 1999, which means the original furnaces are largely gone and their replacements now carry the load. Condos and townhomes make up about a quarter of homes, with equipment packed into narrow closets. Our price is set and approved ahead of any repair.',
+    'Heat in Beckett Ridge divides almost down the middle. Census figures put gas at 49.2% of homes and electricity at 49.4%, so next-door neighbors can own a gas furnace and a heat pump with electric backup. Most of the community was built from 1980 to 1999, which means the original furnaces are largely gone and their replacements now carry the load. Condos and townhomes make up about a quarter of homes, with equipment packed into narrow closets. Whether we’re working in a basement or squeezed into one of those closets, our price is set and approved ahead of any repair.',
   emergencyParagraph:
     'January nights here average about 23 degrees, according to NOAA. Losing heat at that temperature matters most for a newborn, a grandparent staying over or a family member who is unwell, and a cold house can freeze its pipes. We fix gas furnaces, electric furnaces and heat pumps here, generally the day you call, Saturdays and Sundays as well.',
   commonIntro:
@@ -29,16 +29,16 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls here end before a technician is needed. Confirm the thermostat says heat and its batteries still work. The furnace’s power switch looks like a light switch; it should be up, and the breaker on. A grey, matted filter goes in the trash. The furnace door must sit snug, or the safety switch behind it keeps everything off. If one of those fixes it, skip the service call. A gas smell is different: leave switches untouched, make no attempt to relight, and phone the gas company from the yard. Otherwise we test, explain and quote first.',
+        body: 'Plenty of no-heat calls here end before a technician is needed, so run through a few checks first. Confirm the thermostat says heat and its batteries still work. The furnace’s power switch looks like a light switch; it should be up, and the breaker on. A gray, matted filter goes in the trash, and the furnace door must sit snug, or the safety switch behind it keeps everything off. If one of those fixes it, skip the service call. A gas smell is different: leave switches untouched, make no attempt to relight, and phone the gas company from the yard. If none of the checks brings heat back, we test, explain and quote first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Beckett Ridge?',
-        body: 'Size up the furnace, not the house. Many 1980s Beckett Ridge homes already traded their first furnace for a newer one, and when it loses an igniter, flame sensor or inducer motor, fixing it is the sensible move. An older unit that needs a costly part gets a replacement quote too, and you see both numbers. A cracked heat exchanger can pass carbon monoxide into living space, which makes it a safety question before a money one. Should the CO alarm sound, everybody leaves the house first. With a heat pump, a Duke Energy Ohio bill that climbs in an ordinary month often flags trouble early.',
+        body: 'Size up the furnace, not the house. Many homes in Beckett Ridge from the 1980s already traded their first furnace for a newer one, and when it loses an igniter, flame sensor or inducer motor, fixing it is the sensible move. An older unit that needs a costly part gets a replacement quote too, and you see both numbers. A cracked heat exchanger can pass carbon monoxide into living space, which makes it a safety question before a money one, and should the CO alarm sound, everybody leaves the house first. With a heat pump, a Duke Energy Ohio bill that climbs in an ordinary month often flags trouble early.',
       },
     ],
     whyTitle: 'Why Beckett Ridge Homeowners Call Us',
     whyParagraph:
-      'Half our Beckett Ridge work is gas and half is electric. Licensed, background-checked technicians handle both. You approve a flat price first. For rentals, Ohio law (ORC 5321.04) makes heat the landlord’s duty; we fix furnaces, not leases.',
+      'Half our Beckett Ridge work is gas and half is electric, and the same licensed, background-checked technicians handle both, at a flat price you approve first. For rentals, Ohio law (ORC 5321.04) makes heat the landlord’s duty, and since we fix furnaces, not leases, the owner is the one who books us.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Beckett Ridge?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Practically every home in Terrace Park is a detached, owner-occupied house. Census figures date about a quarter of them to before 1940 and more than four in ten to the 1940s and 1950s, with the median at 1954. The oldest may still have cloth-jacketed wire or knob-and-tube with no ground. The postwar houses were wired for a handful of appliances, not the load a family runs today. Testing comes first, you’ll hear if your wiring is sound, and the scope and flat price get written down.',
+    'Practically every home in Terrace Park is a detached, owner-occupied house. Census figures date about a quarter of them to before 1940 and more than four in ten to the 1940s and 1950s, with the median at 1954. The oldest may still have cloth-jacketed wire or knob-and-tube with no ground, and the postwar houses were wired for a handful of appliances, not the load a family runs today. With that much range, testing comes first: if your wiring is sound you’ll hear it, and either way the scope and flat price get written down.',
   commonIntro:
     'In the older houses of Terrace Park, especially those from before 1960, the wiring tends to give these warnings before anything worse happens.',
   localFaqs: [
@@ -48,7 +48,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'Will we need to move out during a rewire in Terrace Park?',
-        a: 'No. Owners nearly always remain at home. We stage the job so the kitchen and at least one bathroom stay in use, and you hear from us before each outage. If you’d rather travel during the noisier stretches, we can plan the schedule around that.',
+        a: 'No. Owners nearly always remain at home, because we stage the job so the kitchen and at least one bathroom stay in use, and you hear from us before each outage. If you’d rather travel during the noisier stretches, we can plan the schedule around that.',
       },
       {
         q: 'Why shouldn’t a handy homeowner tackle a rewire in Terrace Park?',

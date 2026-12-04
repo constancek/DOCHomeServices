@@ -29,7 +29,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Springdale',
-        body: 'Original kitchen pipe in houses built while the city was filling in has taken fat, gravy and disposal grit for decades, and it shows. Bathroom traps snarl with hair cemented by soap scum, and a toilet that clogs repeatedly is often telling you about the line past it. When the lowest fixtures burble and several drains lag together, the main line that carries the whole house is the problem. Removing the full blockage brings real flow back, cuts down on future clogs and clears out whatever has been smelling. With one sluggish shower, empty the strainer and try a plunger.',
+        body: 'Original kitchen pipe in houses built while the city was filling in has taken fat, gravy and disposal grit for decades, and it shows. Bathroom traps snarl with hair cemented by soap scum, and with one sluggish shower, emptying the strainer and trying a plunger is the place to start. A toilet that clogs repeatedly is often telling you about the line past it, and when the lowest fixtures burble and several drains lag together, the main line that carries the whole house is the problem. Removing the full blockage brings real flow back, cuts down on future clogs and clears out whatever has been smelling.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Springdale',

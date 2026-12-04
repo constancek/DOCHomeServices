@@ -16,7 +16,7 @@ export const springGroveVillage: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Spring Grove Village have a light fixture replaced?',
-      a: 'Only with the landlord approving and booking it, because the fixture belongs to the house. ORC 5321.04(A)(4) obliges Ohio landlords to keep supplied electrical fixtures safe and in working order. Leases are a matter between you and the owner. Our end is the wiring, and changing a bulb stays yours.',
+      a: 'Only with the landlord approving and booking it, because the fixture belongs to the house, and ORC 5321.04(A)(4) obliges Ohio landlords to keep supplied electrical fixtures safe and in working order. Leases are a matter between you and the owner, so our part begins once they make the call. We handle the wiring, and changing a bulb stays yours.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Spring Grove Village',
-        body: 'In Spring Grove Village, the fixtures we lower are often hanging from boxes nearly as old as the houses. Before booking, try a bulb you trust, work the wall switch, and see whether a breaker has tripped. An older dimmer may also flicker or buzz unless it’s rated for LED bulbs. With the shade down, we examine the box, the splices and the ground, and any part below code is corrected right away. The new fixture is drawn tight to the plaster, its canopy sitting flush, then switched through its paces.',
+        body: 'In Spring Grove Village, the fixtures we lower are often hanging from boxes nearly as old as the houses. Before booking, try a bulb you trust, work the wall switch, and see whether a breaker has tripped, since any of those can make a fixture look dead. If the light flickers or buzzes instead, an older dimmer may be the cause unless it’s rated for LED bulbs. Once the shade is down, we examine the box, the splices and the ground, and any part below code is corrected right away. Only then is the new fixture drawn tight to the plaster, its canopy sitting flush, and switched through its paces.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Spring Grove Village',
@@ -39,7 +39,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Spring Grove Village',
-        body: 'Fixtures made today are designed around LED bulbs, which glow evenly, ask little of the meter, give off scant heat and seldom need replacing. In older rooms in Spring Grove Village, one ceiling light leaves shadows in every corner. Kitchens do better with a ceiling fixture plus a light over the sink, dining rooms with light pooled on the table, and parlors with general light and a sconce for warmth.',
+        body: 'Fixtures made today are designed around LED bulbs, which glow evenly, ask little of the meter, give off scant heat and seldom need replacing. In older rooms in Spring Grove Village, though, one ceiling light leaves shadows in every corner, so the light needs spreading out. Kitchens do better with a ceiling fixture plus a light over the sink, dining rooms with light pooled on the table, and parlors with general light and a sconce for warmth.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Light Fixtures',
@@ -56,7 +56,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'Are LED bulbs a sensible pick for a house this old?',
-        a: 'They do. LED bulbs suit nearly all current fixtures and give bright, steady light with less electricity and less heat. They last far longer than incandescent bulbs, so climbing to tall ceilings becomes rare, and period-style fixtures keep the house looking like itself.',
+        a: 'They are. LED bulbs suit nearly all current fixtures and give bright, steady light with less electricity and less heat. Because they last far longer than incandescent bulbs, climbing to tall ceilings becomes rare, and period-style fixtures with LEDs inside keep the house looking like itself.',
       },
     ],
   },

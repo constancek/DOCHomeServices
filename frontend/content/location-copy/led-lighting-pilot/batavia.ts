@@ -8,7 +8,7 @@ export const batavia: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you light a detached garage or workshop in Batavia with LED?',
-      a: 'Certainly. Many garages here run off one pull-chain socket. We space LED fixtures across the rafters so the workbench and the far corners get even light, and 4000K or cooler fits that kind of work. A detached building might need a fresh circuit run out to it, priced before any trenching.',
+      a: 'Certainly. Many garages here run off one pull-chain socket, which leaves the bench and corners in shadow, so we space LED fixtures across the rafters to give the workbench and the far corners even light, at 4000K or cooler, which fits that kind of work. A detached building might need a fresh circuit run out to it, and that is priced before any trenching.',
     },
     {
       q: 'I’m a landlord in Batavia. What do I need to know about LED in rental units?',
@@ -27,24 +27,24 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Batavia',
-        body: 'Houses built around Batavia in the 1950s often got one fixture per room, and garages or cellars even less. LED changes that with barely any heat, since current lights a semiconductor chip directly instead of warming a filament, and the lamps outlast the old ones many times over. If a light quits, swap its lamp and look at the switch and the breaker. Otherwise our electrician sees how you use the room, shed or garage, proposes fixtures and spots, plots connections, mounts them, judges the brightness and confirms code.',
+        body: 'Houses built around Batavia in the 1950s often got one fixture per room, and garages or cellars even less. LED changes that with barely any heat, since current lights a semiconductor chip directly instead of warming a filament, and the lamps outlast the old ones many times over. When an existing light quits, swap its lamp and look at the switch and the breaker first. For new light, our electrician sees how you use the room, shed or garage, proposes fixtures and spots, plots connections, mounts them, judges the brightness and confirms code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Batavia',
-        body: 'When LEDs quiver or a dimmer snarls, that dimmer was likely made for filament lamps and a far heavier draw. One rated for LED is a small swap, no mystery about it. Village houses from before 1940 can need boxes, switches or brittle cable brought to present code first. Detached garages and sheds often want a circuit run out to them, and cabinet strips or recessed housings take new cable. Clermont County Building Inspection issues permits in the village, and we pull one where required. Wiring costs wait for your approval.',
+        body: 'When LEDs quiver or a dimmer snarls, that dimmer was likely made for filament lamps and a far heavier draw, and swapping in one rated for LED is a small job with no mystery about it. Bigger wiring work turns up in other spots. Village houses from before 1940 can need boxes, switches or brittle cable brought to present code first, detached garages and sheds often want a circuit run out to them, and cabinet strips or recessed housings take new cable. Clermont County Building Inspection issues permits in the village, and we pull one where required. Any of that wiring is priced first and waits for your approval.',
       },
       {
         title: 'LED Color Temperature by Room in Batavia',
-        body: 'Garages, sheds and workshops in Batavia can run 4000K or cooler, the clear white that shows every drill bit on the bench. Indoors, living rooms and bedrooms rest easier near 2700K. Kitchens fall between, and lamps with high color rendering by the stove keep a casserole looking cooked rather than grey. A dimmer suits a front room used for reading and quiet evenings.',
+        body: 'Garages, sheds and workshops in Batavia can run 4000K or cooler, the clear white that shows every drill bit on the bench. Indoors, living rooms and bedrooms rest easier near 2700K. Kitchens fall between, and lamps with high color rendering by the stove keep a casserole looking cooked rather than gray. A dimmer suits a front room used for reading and quiet evenings.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians test boxes, dimmers and circuits first, fit controls rated for LED and run garage, recessed and cabinet cable to code. In Batavia, owners and landlords sign the flat figure before tools come out.',
+      'Licensed electricians test boxes, dimmers and circuits first, so the controls they fit are rated for LED and the garage, recessed and cabinet cable they run meets code. In Batavia, owners and landlords sign the flat figure before tools come out.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for LED lighting in Batavia?',
-        a: 'Less on fixtures than most people guess, since LED hardware is cheap now. Labor and cable make up the quote, covering recessed housings, cabinet strips, a garage circuit and dimmers that must go. Fixture count, lighting style and install difficulty fix one flat figure, given first. Qualifying homeowners can finance.',
+        a: 'Less on fixtures than most people guess, since LED hardware is cheap now. Most of the quote is labor and cable, covering recessed housings, cabinet strips, a garage circuit and dimmers that must go. We weigh fixture count, lighting style and install difficulty to fix one flat figure, given first. Qualifying homeowners can finance.',
       },
       {
         q: 'Why do my LED bulbs flicker on a dimmer in Batavia?',

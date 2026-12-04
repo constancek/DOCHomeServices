@@ -27,7 +27,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Avondale',
-        body: 'To a landlord in Avondale, a Level 2 charger is a listing feature that EV-driving tenants notice, and buyers are starting to look for one too. For whoever drives, the battery refills many times faster than from a household outlet, so an evening plugged in covers far more miles and the car is parked less. Nobody circles the neighborhood for an open public charger. Charging at your own building tends to cost less than public charging, and many utilities discount late-night power. In buildings this old, a professional install sizes the breaker and wire and grounds the circuit, so an aging panel isn’t pushed into overheating.',
+        body: 'To a landlord in Avondale, a Level 2 charger is a listing feature that EV-driving tenants notice, and buyers are starting to look for one too. For whoever drives, the battery refills many times faster than from a household outlet, so an evening plugged in covers far more miles, the car is parked less, and nobody circles the neighborhood for an open public charger. Charging at your own building also tends to cost less than public charging, and many utilities discount late-night power. In buildings this old the install itself needs care: a professional sizes the breaker and wire and grounds the circuit, so an aging panel isn’t pushed into overheating.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Avondale',
@@ -35,7 +35,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Avondale',
-        body: 'A two-family from 1910 and a newer apartment building in Avondale can land on opposite answers, so we trust the load calculation over the building’s age. Headroom means the charger is wired alone, typically on a 40 to 60 amp breaker depending on the unit. No headroom means the owner compares load management with a panel or service upgrade. IBI permits and inspects the work, and we arrange both.',
+        body: 'A two-family from 1910 and a newer apartment building in Avondale can land on opposite answers, so we trust the load calculation over the building’s age. When the calculation shows headroom, the charger is wired on its own, typically on a 40 to 60 amp breaker depending on the unit. When it doesn’t, the owner compares load management with a panel or service upgrade. Either way, IBI permits and inspects the work, and we arrange both.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Avondale Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a charger cost an owner in Avondale?',
-        a: 'Once the panel has been opened, the owner gets one flat number to approve before any work. The charger model, the wire distance from that panel out to the parking spot, and any panel work set it. In a multi-unit building the wire run often outweighs the charger itself. Financing is available.',
+        a: 'Once the panel has been opened, the owner gets one flat number to approve before any work. That number depends on the charger model, the wire distance from the panel out to the parking spot, and any panel work, and in a multi-unit building the wire run often outweighs the charger itself. Financing is available.',
       },
       {
         q: 'How long is the power off for a charger install in Avondale?',

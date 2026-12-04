@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a small village, and most of its homes are rented, by Census figures. Most also heat with electricity, so a typical replacement here is an electric furnace or heat pump air handler in a closet or utility room of an apartment or a 1960s or 1970s house. Few homes in the village use gas. In a rental, replacing the furnace is the owner’s decision. Whoever pays sees the flat price before work, and hears it from us if a repair would carry the furnace another winter.',
+    'Owensville is a small village, and most of its homes are rented, by Census figures. Most also heat with electricity and few use gas, so a typical replacement here is an electric furnace or heat pump air handler in a closet or utility room of an apartment or a 1960s or 1970s house. In a rental, replacing the furnace is the owner’s decision. Whoever pays sees the flat price before work, and hears it from us if a repair would carry the furnace another winter.',
   emergencyParagraph:
-    'The National Weather Service puts the January low around 23F, so an apartment in Owensville without heat gets dangerous fast. Most calls get a new furnace that day, weekends too, if stocked. Anyone smelling gas should get outside without touching a switch and phone the gas company. A carbon monoxide alarm empties the place, babies and frail neighbors first.',
+    'The National Weather Service puts the January low around 23F, so an apartment in Owensville without heat gets dangerous fast, and when the furnace is stocked, most calls get a new one that day, weekends too. Gas and carbon monoxide come before the cold. Anyone smelling gas should get outside without touching a switch and phone the gas company, and a carbon monoxide alarm empties the place, babies and frail neighbors first.',
   commonIntro:
     'Owensville has a lot of apartments and electric heat, so the signs we see before a replacement tend to look like this:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Owensville Choose Us for Furnace Installation',
     whyParagraph:
-      'Apartment closets and small village houses in Stonelick Township are work we know well. Our licensed, insured technicians pass background checks and drug tests. Prices are flat and approved first, and we make it right, or you don’t pay.',
+      'Apartment closets and small village houses in Stonelick Township are work we know well, and the technicians we send into them are licensed, insured and have passed background checks and drug tests. Prices are flat and approved before work starts, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a furnace in Owensville?',
-        a: 'One flat rate, before any work. Whether it’s electric or gas matters most, then the size the apartment or house needs, any venting, duct repairs and access to the closet or utility room. Financing is available to owners and landlords.',
+        a: 'You get one flat rate before any work starts. Whether the furnace is electric or gas matters most, followed by the size the apartment or house needs, any venting, duct repairs and access to the closet or utility room. Financing is available to owners and landlords.',
       },
       {
         q: 'Should a furnace in Owensville be repaired or replaced?',

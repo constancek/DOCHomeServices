@@ -44,7 +44,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a panel surge protector cost in Park Hills?',
-        a: 'Your panel sets the flat rate. Its layout and where the protector must sit account for most of it, along with what code requires, and we quote only after seeing it. You approve the figure before any work, and qualifying homeowners can finance.',
+        a: 'The flat rate depends on your panel, so we quote only after seeing it. Its layout and where the protector must sit account for most of the price, along with what code requires for that setup. You approve the figure before any work begins, and qualifying homeowners can finance it.',
       },
       {
         q: 'Is everything plugged into my house protected by a whole-home device?',

@@ -41,7 +41,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Northside',
-        body: 'Spreading the payments out works here. You learn on the spot whether you’re approved, and settling up ahead of time costs nothing. You sign off on the flat price before the old condenser is disconnected, so a breakdown in a July heat wave gets handled now while the savings account catches up later. A landlord redoing cooling across several units, say upstairs and downstairs of a two-family, can roll them into one financed job.',
+        body: 'Spreading the payments out works here: you learn on the spot whether you’re approved, and settling up ahead of time costs nothing. You still sign off on the flat price before the old condenser is disconnected, so a breakdown in a July heat wave gets handled now while the savings account catches up later. A landlord redoing cooling across several units, say upstairs and downstairs of a two-family, can roll them into one financed job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for AC Installation',
@@ -50,7 +50,7 @@ export const northside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new AC in Northside?',
-        a: 'Mostly the house. How much cooling it needs, which kind of system, how the ductwork tests, whether the panel needs a circuit, and how hard the basement and yard are to work in. Adding central air from scratch costs more than a swap. One flat number comes first, and financing is offered.',
+        a: 'Mostly the house itself, meaning how much cooling it needs, which kind of system suits it, how the ductwork tests, whether the panel needs a circuit, and how hard the basement and yard are to work in. Adding central air from scratch costs more than a swap, since there is no existing system to build on. You get one flat number first, and financing is offered.',
       },
       {
         q: 'Is it worth fixing my AC in Northside, or is it time to replace it?',

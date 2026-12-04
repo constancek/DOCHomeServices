@@ -27,11 +27,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Edgewood',
-        body: 'Recessed lighting tends to be the single biggest change in a finished basement here. Fixtures set up into the ceiling keep a family room’s full height, and a planned grid replaces the bright middle and dim edges a lone center fixture creates. LED belongs inside them, giving consistent output, a smaller electric bill than old tubes and bulbs, and little heat on a closed lower level. We start from how the family uses the room, then height, layout, spacing, cable routes, installation and a code check. If a light already down there quits, swap the bulb and look at the breaker before calling.',
+        body: 'Recessed lighting tends to be the single biggest change in a finished basement here. Fixtures set up into the ceiling keep a family room’s full height, and a planned grid replaces the bright middle and dim edges a lone center fixture creates. LED belongs inside them, giving consistent output, a smaller electric bill than old tubes and bulbs, and little heat on a closed lower level. We start from how the family uses the room, then height, layout, spacing, cable routes, installation and a code check. For a light already down there that quits, swap the bulb and look at the breaker first.',
       },
       {
         title: 'Basement Lighting Layouts in Edgewood',
-        body: 'A typical lower level in this city holds a family room, a play corner, a small office and storage, which is why we light it in layers. Downlights across the ceiling cover the general light. Accent fixtures sit near the television or wet bar, a task light hangs over the desk or craft table, and LED runs under storage shelving. Good spacing gets rid of shadowy corners. A suspended grid is quick to wire above, drywall slower, and most jobs still finish within one working day.',
+        body: 'A typical lower level in this city holds a family room, a play corner, a small office and storage, which is why we light it in layers. Downlights across the ceiling cover the general light. On top of that, accent fixtures sit near the television or wet bar, a task light hangs over the desk or craft table, and LED runs under storage shelving. Good spacing gets rid of shadowy corners. A suspended grid is quick to wire above and drywall slower, but most jobs still finish within one working day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Edgewood',

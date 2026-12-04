@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is mostly detached houses on the hill above the Mill Creek valley, and Census figures date nearly two-thirds of them to 1939 or earlier. Electric service in houses that age was often upgraded in stages, so the panel can be small, packed or an odd mix of old and new. That is why the panel decides where a surge device could go. About half of households rent. We open the panel first, tell you if strips are the smarter buy, and fix the price before work.',
+    'North Fairmount is mostly detached houses on the hill above the Mill Creek valley, and Census figures date nearly two-thirds of them to 1939 or earlier. Electric service in houses that age was often upgraded in stages, so the panel can be small, packed or an odd mix of old and new, and that panel decides where a surge device could go. About half of households rent, so it is often the owner who weighs the options. We open the panel first, tell you if strips are the smarter buy, and fix the price before work.',
   commonIntro:
     'Old houses on the hill, plenty of them rented, show these signs most often in North Fairmount.',
   localFaqs: [
     {
       q: 'I rent a house in North Fairmount. Can I get surge protection?',
-      a: 'Strips on your own TV, computer and router are yours to buy today, no permission needed. Anything at the panel belongs to the owner, so the landlord says yes and books us. Under ORC 5321.04, Ohio landlords must keep the electrical fixtures they supply safe. Your lease is between you two; the surge device is our end.',
+      a: 'Strips on your own TV, computer and router are yours to buy today, no permission needed. Anything at the panel belongs to the owner, though, and under ORC 5321.04, Ohio landlords must keep the electrical fixtures they supply safe, so the landlord says yes and books us. Your lease is between you two; the surge device is our end.',
     },
     {
       q: 'Can an old panel take a surge protector in North Fairmount?',
@@ -27,7 +27,7 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in North Fairmount',
-        body: 'Big strikes are rare, but small surges are constant, coming off the grid and from appliances switching on and off. Over time they weaken the boards in a furnace, a new air conditioner, a refrigerator and a TV. In an older house on the hill in North Fairmount, a device at the panel stops that excess voltage before it spreads along the circuits. It protects the HVAC and appliances, helps electronics last longer and lowers the risk of fire from a power spike. Storms become less of a worry for owners and tenants alike.',
+        body: 'Big strikes are rare, but small surges are constant, coming off the grid and from appliances switching on and off, and over time they weaken the boards in a furnace, a new air conditioner, a refrigerator and a TV. In an older house on the hill in North Fairmount, a device at the panel stops that excess voltage before it spreads along the circuits. That protects the HVAC and appliances, helps electronics last longer and lowers the risk of fire from a power spike, so storms become less of a worry for owners and tenants alike.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in North Fairmount',

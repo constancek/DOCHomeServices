@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale was largely built out in the 1960s and 1970s, and Census figures put its median home at 1971. Panels from that stretch tend to be crowded, with each slot spoken for by a range, a dryer or central air, so a charger can mean rearranging circuits or adding load management. Just under six in ten homes are detached houses. About four in ten households rent. Expect a panel check and load math first, a candid word when the trickle cord is enough, and a quote that stays put.',
+    'Springdale was largely built out in the 1960s and 1970s, and Census figures put its median home at 1971. Panels from that stretch tend to be crowded, with each slot spoken for by a range, a dryer or central air, so a charger can mean rearranging circuits or adding load management. Just under six in ten homes are detached houses, and about four in ten households rent. Whatever kind of home you have, expect a panel check and load math first, a candid word when the trickle cord is enough, and a quote that stays put.',
   commonIntro:
     'Across the 1960s and 1970s houses and the apartment buildings of Springdale, the charger calls we see usually come down to one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Springdale',
-        body: 'Getting back your evenings is the real draw. A Level 2 unit pushes charge in much faster than a standard receptacle, so the battery is topped up by breakfast and you aren’t circling a lot for an open public plug. Home charging is usually the cheaper option too, and many utilities price overnight power lower off-peak. On a house from 1971, though, the install quality matters more than speed. A correctly rated breaker, wire of the right gauge and a solid ground stop an older circuit from running hot and keep the panel from straining. Buyers touring houses are starting to ask about chargers as well.',
+        body: 'Getting back your evenings is the real draw. A Level 2 unit pushes charge in much faster than a standard receptacle, so the battery is topped up by breakfast and you aren’t circling a lot for an open public plug. Home charging is usually the cheaper option too, since many utilities price overnight power lower off-peak. On a house from 1971, though, the install quality matters more than speed. A correctly rated breaker, wire of the right gauge and a solid ground stop an older circuit from running hot and keep the panel from straining. A charger wired that carefully also counts for something when you sell, because buyers touring houses in Springdale are starting to ask about chargers as well.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Springdale',

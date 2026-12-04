@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'In New Miami, furnace repair almost always means a gas furnace. Gas heats 80.1% of homes, and the median house went up in 1960, so most furnaces serve small single-family houses that have been heated the same way for decades, often with central air added on top. Census figures also show 37.3% of households renting, so the owner often makes the repair call. We also work on mobile home furnaces. We find the problem and price it before work starts.',
+    'In New Miami, furnace repair almost always means a gas furnace. Gas heats 80.1% of homes, and the median house went up in 1960, so most furnaces serve small single-family houses that have been heated the same way for decades, often with central air added on top. Census figures also show 37.3% of households renting, so the owner often makes the repair call. Mobile home furnaces are on our list too, and on any of them we find the problem and put a price on it before work starts.',
   emergencyParagraph:
     'A cold house is risky for babies, older people and anyone who’s sick. NOAA normals put January lows around 23 degrees in the Cincinnati area, and pipes in an unheated house can freeze. We repair gas and electric furnaces, and most New Miami calls get a technician the same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run through the basics first. The thermostat should read heat and have batteries that work. Find the switch on or beside the furnace and make sure it’s on, then look for a tripped breaker. A blocked filter can shut a furnace down, so change it. The front panel has to sit tight, or the door switch keeps the furnace off. If there’s still no heat, or it lights and dies, call us. With a gas smell, don’t flip switches or relight, get out and phone the gas company. With a carbon monoxide alarm, everyone leaves first. We inspect, explain, price for your approval, and test.',
+        body: 'Run through the basics first. The thermostat should read heat and have batteries that work. Find the switch on or beside the furnace and make sure it’s on, then look for a tripped breaker. A blocked filter can shut a furnace down, so change it. The front panel has to sit tight, or the door switch keeps the furnace off. If there’s still no heat, or it lights and dies, call us. A gas smell means no switches and no relighting, just get out and phone the gas company, and with a carbon monoxide alarm, everyone leaves first. We inspect, explain, price for your approval, and test.',
       },
       {
         title: 'Repair or Replace Your Furnace in New Miami?',
@@ -38,7 +38,7 @@ export const newMiami: LocationServiceCopy = {
     ],
     whyTitle: 'Why New Miami Homeowners and Landlords Call Us',
     whyParagraph:
-      'Most New Miami homes are older houses on gas heat, owned or rented. We send licensed, background-checked technicians, fix what we find with your approval, and if the repair isn’t right, you don’t pay.',
+      'Most homes in New Miami are older houses on gas heat, some owned and some rented. The technicians we send are licensed and background-checked, they fix what we find once you approve, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair in New Miami cost?',

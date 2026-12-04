@@ -35,11 +35,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Walton',
-        body: 'One brighter bulb in the same spot just sharpens the shadows. Several fixtures, spread out, light the work from more than one side so your own outline drops off the bench. In a newer attached garage that usually means a row over the parking side and a separate fixture where the bench or shelves stand. In a back garage on an older lot it means reaching the far corners where rakes and gas cans end up. Cords and the house step become visible, and a few hours covers most installs.',
+        body: 'One brighter bulb in the same spot just sharpens the shadows. Several fixtures, spread out, light the work from more than one side so your own outline drops off the bench. In a newer attached garage in Walton that usually means a row over the parking side and a separate fixture where the bench or shelves stand, while in a back garage on an older lot it means reaching the far corners where rakes and gas cans end up. With light arriving from several directions, cords and the house step become visible too. A few hours covers most installs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Walton',
-        body: 'Outside, weather-rated lights beside the overhead door and a motion fixture down the drive make it easier to park after dark. A garage now running a chest freezer or an air compressor can outgrow its circuit, and if the lights need a new one, the cost comes first. Tool outlets added that day save a second trip and permit, and we pull the permit where one is needed.',
+        body: 'Outside, weather-rated lights beside the overhead door and a motion fixture down the drive make it easier to park after dark. Inside, a garage now running a chest freezer or an air compressor can outgrow its circuit, and if the lights need a new one, the cost comes first. Adding tool outlets that same day saves a second trip and permit, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'How long is a typical garage lighting install in Walton?',
-        a: 'A few hours in most garages. Attic access over a newer attached garage speeds it up, while a back garage on an old line that needs a new feed takes longer. The estimate arrives together with your quote.',
+        a: 'A few hours in most garages, though the wiring path changes that. Attic access over a newer attached garage speeds it up, while a back garage on an old line that needs a new feed takes longer. Since we see which kind you have when we look at the job, the time estimate arrives together with your quote.',
       },
       {
         q: 'What garage light fixtures suit the winters in Walton?',

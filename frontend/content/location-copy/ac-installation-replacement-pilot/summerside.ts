@@ -4,13 +4,13 @@ export const summerside: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median home in Summerside at 1981. Many of these houses were ducted from the start, so a new AC usually reuses the duct runs and pad once we’ve tested them. Attached homes and the 34.5% of units in buildings of five or more are different, since the outdoor unit can be awkward to reach and the owner decides. The price is settled before any work, and if a repair is enough, that’s what we recommend.',
   emergencyParagraph:
-    'Summer heat in a closed-up townhouse is dangerous for grandparents, infants and anyone sick. About 21 afternoons a year reach 90F or more here, per National Weather Service data. If something smells burnt or a breaker trips twice, the AC stays off. With the unit in our warehouse, a replacement is usually running that day, weekends too.',
+    'Summer heat in a closed-up townhouse is dangerous for grandparents, infants and anyone sick, and about 21 afternoons a year reach 90F or more here, per National Weather Service data. If something smells burnt or a breaker trips twice, leave the AC off rather than forcing it back on. With the unit in our warehouse, a replacement is usually running that day, weekends too.',
   commonIntro:
     'In Summerside, houses from the 1970s and 1980s, townhouses and apartments tend to show these warnings before a replacement.',
   localFaqs: [
     {
       q: 'Can I replace the AC in my townhouse in Summerside?',
-      a: 'If you own it, yes. Townhouse condensers often sit close to a neighbor’s unit or a fence, and the new one needs breathing room, so we measure before quoting. If you rent, the landlord decides; Ohio’s ORC 5321.04 (A)(4) puts upkeep of supplied air conditioning on them. We install air conditioners, not leases.',
+      a: 'If you own it, yes. Townhouse condensers often sit close to a neighbor’s unit or a fence, and the new one needs breathing room, so we measure the space before quoting. Renting changes who makes the call: Ohio’s ORC 5321.04 (A)(4) puts upkeep of supplied air conditioning on the landlord, so the landlord decides. We install air conditioners, not leases, which means the request has to come from them.',
     },
     {
       q: 'Who handles the permit for a new AC in Summerside?',
@@ -33,16 +33,16 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Summerside',
-        body: 'We size the system to the house, never by reading the old nameplate. A heat-gain calculation for a Cincinnati summer tells us the capacity; too big and the AC short-cycles and leaves the rooms clammy. The ducts get a leak and size test. The condenser has to match the indoor coil and whatever sits under it, a gas furnace in most homes here and an air handler in the rest, where a heat pump is worth pricing. In a townhouse we make sure the pad is level and the unit can breathe. We pull the permit where one is needed and recover the old refrigerant.',
+        body: 'We size the system to the house, never by reading the old nameplate. A heat-gain calculation for a Cincinnati summer tells us the capacity, which matters because an AC that’s too big short-cycles and leaves the rooms clammy. The ducts get a leak and size test as well. The condenser has to match the indoor coil and whatever sits under it, a gas furnace in most homes here and an air handler in the rest, where a heat pump is worth pricing. In a townhouse we make sure the pad is level and the unit can breathe. We pull the permit where one is needed and recover the old refrigerant.',
       },
       {
         title: 'Financing a New AC in Summerside',
-        body: 'Paying over time is an option. You hear yes or no on credit instantly when approved, and settling early is never penalized. Once the flat figure is signed, the install can go ahead, which matters when the hottest week of July takes out a condenser. Landlords who own several apartments or rental townhouses in Summerside can bundle those replacements into one financed job.',
+        body: 'Paying over time is an option when a new AC can’t wait. You hear yes or no on credit instantly when approved, and settling early is never penalized. Once the flat figure is signed, the install can go ahead without waiting on savings, which matters when the hottest week of July takes out a condenser. Landlords who own several apartments or rental townhouses in Summerside can bundle those replacements into one financed job instead of arranging each one separately.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Summerside Choose Us for AC Installation',
     whyParagraph:
-      'Second and third replacements on houses from the 1970s and 1980s, plus townhouses and apartments, are the jobs we do most around Summerside. We’ve been family owned since 1993, and every technician is licensed, insured and background-checked.',
+      'Around Summerside, the jobs we do most are second and third replacements on houses from the 1970s and 1980s, plus townhouses and apartments. We’ve done that work as a family owned company since 1993, and every technician we send is licensed, insured and background-checked.',
     sharedFaqs: [
       {
         q: 'What should I budget for a new AC in Summerside?',

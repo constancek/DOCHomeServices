@@ -12,7 +12,7 @@ export const forestPark: LocationServiceCopy = {
     },
     {
       q: 'I own a rental in Forest Park. Why get an electrical inspection?',
-      a: 'Forest Park runs a rental registration program, and Ohio law (ORC 5321.04(A)(4)) requires landlords to keep supplied electrical fixtures in good and safe working order. A written report between tenants shows the condition and what you fixed. We inspect wiring, not leases.',
+      a: 'Forest Park runs a rental registration program, and Ohio law (ORC 5321.04(A)(4)) requires landlords to keep supplied electrical fixtures in good and safe working order. An inspection between tenants gives you a written report showing the condition of the wiring and what you fixed, a record that serves you on both counts. We inspect wiring, not leases.',
     },
     {
       q: 'I rent in Forest Park and a breaker keeps tripping. What should I do?',

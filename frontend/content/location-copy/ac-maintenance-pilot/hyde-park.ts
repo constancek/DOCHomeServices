@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Most of the tune-up work in Hyde Park is on cooling that was retrofitted. Census figures date 51.6% of homes here to 1939 or earlier, decades ahead of central air, so ductwork got squeezed through closets later and the air handler usually ended up in the attic. About a third of the housing is apartments, booked by their owners. The price is fixed and agreed up front, and an AC in good shape gets told it’s in good shape.',
+    'Most of the tune-up work in Hyde Park is on cooling that was retrofitted. Census figures date 51.6% of homes here to 1939 or earlier, decades ahead of central air, so ductwork got squeezed through closets later and the air handler usually ended up in the attic. About a third of the housing is apartments, where the owners book the visit. In a house or an apartment alike, the price is fixed and agreed up front, and an AC in good shape gets told it’s in good shape.',
   commonIntro:
     'Across the prewar streets and apartment blocks of Hyde Park, owners usually call about one of these:',
   localFaqs: [

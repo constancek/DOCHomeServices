@@ -39,7 +39,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Wyoming',
-        body: 'Wyoming is a gas-service town, so a typical tank visit adds a burner, pilot and draft check to the flush and anode pull. Electric tanks swap that for testing each element and thermostat. Tankless owners get a descale instead, a cleaning solution looped through the heat exchanger, and a rinse of the inlet screen. Thinking tankless when this tank retires is reasonable; we raise it once.',
+        body: 'Wyoming is a gas-service town, so a typical tank visit adds a burner, pilot and draft check to the flush and anode pull. Electric tanks swap that for testing each element and thermostat. Tankless owners get a descale instead, a cleaning solution looped through the heat exchanger, and a rinse of the inlet screen. If you’re weighing tankless for when your current tank retires, that’s a reasonable thought, and we’ll raise it once during the visit rather than pressing it.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Book Water Heater Maintenance With Us',

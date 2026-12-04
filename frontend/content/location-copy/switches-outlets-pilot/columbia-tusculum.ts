@@ -4,7 +4,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
     'In Columbia-Tusculum, Victorian houses on the hillsides sit beside infill from the 1970s onward. Census figures show roughly four in ten homes predate 1940, and those rooms got a fraction of the receptacles a family uses now, with ground wires often absent. The newer houses call for different things, mainly GFCI protection in a basement, bath or garage and the odd USB outlet. Either way, we test the device, its circuit and the panel, admit it when a reset does the trick, and settle the price before starting.',
   emergencyParagraph:
-    'We treat these as today’s work. Think of a cover gone tan with heat, an outlet giving off a fishy or burnt odor, plastic fused around a plug, a tingle off a toggle, or a breaker that keeps jumping. Flip that breaker only from dry footing. Flames or smoke mean evacuate and phone 911. Same-day help is normal, weekends too.',
+    'We treat these as today’s work: a cover gone tan with heat, an outlet giving off a fishy or burnt odor, plastic fused around a plug, a tingle off a toggle, or a breaker that keeps jumping. Since the trouble sits on a live circuit, flip that breaker off while you wait, but only from dry footing. Flames or smoke mean evacuate and phone 911. Same-day help is normal, weekends too.',
   commonIntro:
     'From the hills of Tusculum down to the low streets near Delta Avenue, these four come up most in Columbia-Tusculum:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Columbia-Tusculum',
-        body: 'A GFCI keeps score between two wires. Current leaves on the hot one and should return in full on the neutral. If part of it goes missing, it is flowing out through something else, and that can be a person, so the outlet cuts off fast. It isn’t a moisture sensor, though wet conditions cause most of those leaks. Code expects GFCIs in kitchens, bathrooms, garages, basements and outside. In Columbia-Tusculum, the basements on low ground matter most, then old bathrooms and outdoor outlets. USB outlets are a small convenience for a desk, a nightstand or a kitchen where phones and tablets charge.',
+        body: 'A GFCI keeps score between two wires. Current leaves on the hot one and should return in full on the neutral, and if part of it goes missing, it is flowing out through something else, which can be a person, so the outlet cuts off fast. It isn’t a moisture sensor, though wet conditions cause most of those leaks, which is why code expects GFCIs in kitchens, bathrooms, garages, basements and outside. In Columbia-Tusculum, the basements on low ground matter most, then old bathrooms and outdoor outlets. While outlets are being swapped, USB versions are a small convenience for a desk, a nightstand or a kitchen where phones and tablets charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Columbia-Tusculum',
@@ -37,7 +37,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Columbia-Tusculum',
-        body: 'Hillside Victorians in Columbia-Tusculum were never built for today’s load, so the breaker box and branch wiring get tested ahead of any added receptacle. Should breaker space be gone or old wire look doubtful, that finding goes on the estimate, with Electrical Panel Replacement or Home Rewiring shown apart from the outlet price. You choose. All of it goes in to code, and Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we arrange.',
+        body: 'Hillside Victorians in Columbia-Tusculum were never built for today’s load, so the breaker box and branch wiring get tested ahead of any added receptacle. Should breaker space be gone or old wire look doubtful, that finding goes on the estimate, with Electrical Panel Replacement or Home Rewiring shown apart from the outlet price so you can choose what to take on. All of it goes in to code, and Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we arrange.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Switches and Outlets',
@@ -46,11 +46,11 @@ export const columbiaTusculum: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How are outlet and switch jobs priced in Columbia-Tusculum?',
-        a: 'Expect one fixed number once testing is done. Device count drives it, along with GFCI or USB choices and any old wiring or panel repairs uncovered. Your approval comes before tools come out, overtime never gets billed, and bigger projects can be financed.',
+        a: 'You get one fixed number once testing is done. How many devices are involved drives it, along with your GFCI or USB choices and any old wiring or panel repairs that the testing uncovers. Your approval comes before tools come out, overtime never gets billed, and bigger projects can be financed.',
       },
       {
         q: 'How does a GFCI outlet stop a shock?',
-        a: 'Think of it as a balance scale for electricity. Outgoing and returning current should weigh the same; a gap shows current slipping away through someone or something, perhaps a hand on a damp faucet, and the device trips within an instant. Wetness causes most gaps, but the scale only reads current.',
+        a: 'Think of it as a balance scale for electricity. Outgoing and returning current should weigh the same; a gap shows current slipping away through someone or something, perhaps a hand on a damp faucet, and the device trips within an instant. Wetness causes most gaps, but the scale doesn’t sense water itself, only the current that goes missing.',
       },
       {
         q: 'Should I replace a basement outlet myself in Columbia-Tusculum?',

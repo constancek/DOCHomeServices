@@ -40,7 +40,7 @@ const config: ServiceLocationConfig = {
     { slug: 'emergency-water-extraction', title: 'Emergency Water Extraction' },
     { slug: 'structural-drying', title: 'Structural Drying' },
     { slug: 'mold-prevention-remediation', title: 'Mold Prevention & Remediation' },
-    { slug: 'leak-detection', title: 'Leak Detection' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   ],
   band1Image: '/services/water-damage-restoration-signs.webp',
   band1Heading: 'Signs Your {neighborhood} Home Needs Water Restoration',

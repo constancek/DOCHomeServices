@@ -35,7 +35,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Linwood',
-        body: 'A 12-volt transformer feeds almost every yard here, keeping the system low-voltage, safe to handle and cheap to operate. Price follows fixtures and cable length, and narrow lots keep runs short. Each run gets burial-rated cable, every joint a sealed connector rather than a twist-on, and the transformer keeps headroom on a GFCI outlet out of the drifts. Inspection Bureau, Inc. (IBI) reviews city permits for line-voltage work or a new circuit, and we file them.',
+        body: 'A 12-volt transformer feeds almost every yard here, keeping the system low-voltage, safe to handle and cheap to operate. Price follows the number of fixtures and the length of cable, and narrow lots keep those runs short. Each run gets burial-rated cable, every joint a sealed connector rather than a twist-on, and the transformer keeps headroom on a GFCI outlet out of the drifts. Line-voltage work or a new circuit is the exception that needs a city permit, which Inspection Bureau, Inc. (IBI) reviews, and we file them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Landscape Lighting',
@@ -48,7 +48,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Do LED landscape lights make sense for an old house?',
-        a: 'They do. LED pulls so little current that voltage drop over a run doesn’t dim the far lights the way it did with halogen. You also aren’t digging up buried bulbs every couple of seasons in a small garden full of plants.',
+        a: 'They do. LED pulls so little current that voltage drop over a run doesn’t dim the far lights the way it did with halogen. In a small garden full of plants there’s a second gain, since you also aren’t digging up buried bulbs every couple of seasons.',
       },
       {
         q: 'How do landscape lights handle Cincinnati winters?',

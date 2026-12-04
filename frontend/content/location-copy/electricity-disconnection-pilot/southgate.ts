@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'A disconnection notice on a door in Southgate means the power is staying off until a licensed electrician fixes whatever the owner is responsible for and, most often, an inspector passes it. Housing in the city is a real mix. By Census figures, close to three in ten homes predate 1940, where you find old panels and thin grounding, while roughly four in ten units sit in bigger buildings fed through one bank of meters. We find the fault and write the price down before touching anything.',
   emergencyParagraph:
-    'Once the meter’s pulled, the furnace or AC and the sump all stop, so the outage gets dearer as it drags on. Treat a meter box torn from the wall as off limits. Anyone who spots a wire down should phone 911 and the utility first. Most calls in Southgate get our electrician that day, weekends too.',
+    'Once the meter’s pulled, the furnace or AC and the sump all stop, so the outage gets dearer the longer it drags on. While you wait, treat a meter box torn from the wall as off limits, and anyone who spots a wire down should phone 911 and the utility first. Most calls in Southgate get our electrician that day, weekends too, which keeps those costs from piling up.',
   commonIntro:
     'In Southgate, pre-war houses and apartment blocks lose their service for a handful of reasons, and these four lead:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Southgate',
-        body: 'Guessing wastes time you don’t have. We go over each piece in turn, from the service head and riser to the entrance cable, the meter enclosure, the breaker box, and the ground and bonding. Those findings decide whether you need a riser, a meter socket or a new panel, and which permit to pull. The failure gets fixed, and any weak grounding is brought to current code, because no inspector will pass it. For houses in Southgate, our office books the inspector when it files the permit. After the utility resets the meter, circuits return singly, the panel is relabelled, and anything worth watching goes in writing.',
+        body: 'Guessing wastes time you don’t have, so we go over each piece in turn, from the service head and riser to the entrance cable, the meter enclosure, the breaker box, and the ground and bonding. Those findings decide whether you need a riser, a meter socket or a new panel, and which permit to pull. The failure gets fixed, and any weak grounding is brought to current code, because no inspector will pass it. For houses in Southgate, our office books the inspector when it files the permit. After the utility resets the meter, circuits return singly, the panel is relabeled, and anything worth watching goes in writing.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Southgate',
-        body: 'Utility crews leave a tag when something is plainly wrong, whether a panel nobody should rely on, a ground never run or wiring left bare, and as long as it hangs there the service stays off. Sweeping away the scary-looking part won’t get it removed. Our licensed electrician has to correct the cause, then an inspector has to approve the work. The box, riser, entrance cable and panel are the owner’s to repair. The meter, pulled or locked, isn’t, so don’t touch it. Kentucky counts meddling with utility metering as a criminal offence, and on a faulted service it would push current into condemned equipment.',
+        body: 'Utility crews leave a tag when something is plainly wrong, whether a panel nobody should rely on, a ground never run or wiring left bare, and as long as it hangs there the service stays off. Sweeping away the scary-looking part won’t get the tag removed, because the crew wants the cause fixed: our licensed electrician has to correct it, then an inspector has to approve the work. The box, riser, entrance cable and panel are the owner’s to repair. The meter, pulled or locked, isn’t, so don’t touch it. Kentucky counts meddling with utility metering as a criminal offense, and on a faulted service it would push current into condemned equipment.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Southgate',
-        body: 'Rentals between tenants and pre-war houses left shut up for a long time get a slower look before the power is restored. For some, that look is the whole job; for others the panel is beyond saving, and you’ll know which as soon as we have looked. A straight refit costs about the same labour, permit and inspection as a properly sized modern service, so both prices sit side by side on the quote.',
+        body: 'Rentals between tenants and pre-war houses left shut up for a long time get a slower look before the power is restored. For some, that look is the whole job; for others the panel is beyond saving, and you’ll know which as soon as we have looked. A straight refit costs about the same labor, permit and inspection as a properly sized modern service, which is why both prices sit side by side on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Could I just put the meter back in myself?',
-        a: 'No. The meter and its lock are utility property, and Kentucky makes tampering with either a criminal offence. After a fault-related cut, you’d also be sending power back into the failed equipment. The utility puts the meter back once the repair passes inspection.',
+        a: 'No. The meter and its lock are utility property, and Kentucky makes tampering with either a criminal offense. After a cut for a fault, you’d also be sending power straight back into the failed equipment. The utility puts the meter back once the repair passes inspection.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const milford: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'In Milford, can outdoor lights near the Little Miami come through a flood?',
-      a: 'Mounting fixtures higher and hanging the transformer well up the wall helps, but anything that went under gets inspected before power returns. National Weather Service flood notes say the low ground between Main Street and the river is first to take water. Wet pieces are dried, tested or replaced.',
+      a: 'Mounting fixtures higher and hanging the transformer well up the wall helps, and that matters here because National Weather Service flood notes say the low ground between Main Street and the river is first to take water. Anything that went under still gets inspected before power returns, and wet pieces are dried, tested or replaced.',
     },
     {
       q: 'Who arranges exterior lighting at a rented house in Milford?',

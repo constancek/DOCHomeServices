@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillon Builders put Dillonvale up as a 1940s subdivision; Census figures give a median year built of 1956, and 82.9% of homes burn gas. Expect the furnace in the basement, its flue in a brick chimney, feeding ducts that were cut for whatever furnace came first. A high-efficiency unit trades the chimney for plastic pipe out the rim joist and adds a condensate drain, which can leave the water heater alone in the flue needing a liner. Flat price first, or a repair quote if that’s enough.',
+    'Dillon Builders put Dillonvale up as a 1940s subdivision; Census figures give a median year built of 1956, and 82.9% of homes burn gas. Expect the furnace in the basement, its flue in a brick chimney, feeding ducts that were cut for whatever furnace came first. A high-efficiency unit trades the chimney for plastic pipe out the rim joist and adds a condensate drain, which can leave the water heater alone in the flue needing a liner. You get a flat price first, or a repair quote if a repair is enough.',
   emergencyParagraph:
-    'January lows hover near 23F (NOAA normals), so a dead furnace can’t wait in Dillonvale. If you smell gas, walk to the sidewalk, flipping nothing on the way, and phone the gas company. A CO alarm means leaving before you call anyone. Infants and grandparents feel the cold soonest. Most calls end with a new furnace that day, weekends too.',
+    'January lows hover near 23F (NOAA normals), so a dead furnace can’t wait in Dillonvale, and infants and grandparents feel the cold soonest. A gas smell or a CO alarm outranks the cold. If you smell gas, walk to the sidewalk, flipping nothing on the way, and phone the gas company, and if a CO alarm sounds, leave before you call anyone. Most calls end with a new furnace that day, weekends too.',
   commonIntro:
     'In the postwar houses that make up most of Dillonvale, these are the usual signs a furnace is ready for replacement:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Dillonvale, and When a Repair Will Do',
-        body: 'Postwar walls don’t date the furnace. A lot of these basements hold a unit put in well after the house, and when one of those loses a pressure switch, we write up a repair and leave it there. Replacement is the call if the heat exchanger has cracked; carbon monoxide can leak, so the furnace is shut off until it’s gone. It’s also the call when service visits become a winter routine, when the maker no longer supplies parts, or when the back bedrooms stay cold whatever gets fixed. Some families here would rather do it on a calm fall day. Both prices, your choice.',
+        body: 'Postwar walls don’t date the furnace. A lot of these basements hold a unit put in well after the house, and when one of those loses a pressure switch, we write up a repair and leave it there. Replacement is the call if the heat exchanger has cracked, because carbon monoxide can leak, and the furnace stays shut off until it’s gone. It’s also the call when service visits become a winter routine, when the maker no longer supplies parts, or when the back bedrooms stay cold whatever gets fixed. Some families here would rather replace on a calm fall day than wait for the next breakdown, so we write up both prices and the choice stays yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Dillonvale',
-        body: 'Picking the furnace starts with arithmetic on the house: its walls, windows and floor area against a cold Cincinnati night. The nameplate downstairs is irrelevant. A unit that’s too strong for these small postwar ducts roars, cuts out, and starves the back bedrooms. With gas in nearly every house here, gas typically replaces gas. Where radiators and a boiler do the heating, the job belongs to boiler work, since a furnace would need ductwork added. Before quoting, we inspect the chimney or a new vent path, the gas line and the ducts; a permit is filed where the work requires one, and the old unit leaves with us.',
+        body: 'Picking the furnace starts with arithmetic on the house, its walls, windows and floor area against a cold Cincinnati night, rather than whatever the nameplate on the old unit downstairs says. A unit that’s too strong for these small postwar ducts roars, cuts out, and starves the back bedrooms. With gas in nearly every house here, gas typically replaces gas. Where radiators and a boiler do the heating, the job belongs to boiler work, since a furnace would need ductwork added. Before quoting, we inspect the chimney or a new vent path, the gas line and the ducts; a permit is filed where the work requires one, and the old unit leaves with us.',
       },
       {
         title: 'Financing a New Furnace in Dillonvale',
-        body: 'Owners in Dillonvale can pay off a new furnace gradually through financing. Credit comes back instantly on approval, and clearing the balance early costs nothing. You okay the flat-rate figure before a wrench turns, so a basement furnace that gives out on a frozen night gets replaced without a savings delay. Expect steadier heat in the back bedrooms and a quieter basement afterward.',
+        body: 'Owners in Dillonvale can pay off a new furnace gradually through financing, with the credit answer back instantly on approval and nothing charged for clearing the balance early. You okay the flat-rate figure before a wrench turns, so a basement furnace that gives out on a frozen night gets replaced without waiting on savings. Once it is in, expect steadier heat in the back bedrooms and a quieter basement.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Furnace Installation',
     whyParagraph:
-      'Brick chimneys, steep basement stairs and ducts cut in the 1940s are standard work for us in Dillonvale. We’ve been family owned since 1993; technicians are licensed, insured, background-checked and drug-tested, and the price is set first.',
+      'Brick chimneys, steep basement stairs and ducts cut in the 1940s are standard work for us in Dillonvale, and we’ve been doing it as a family owned company since 1993. The technicians who handle those jobs are licensed, insured, background-checked and drug-tested, and the price is set first.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Dillonvale?',

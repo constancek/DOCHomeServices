@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Day Heights sits on the hill east of Milford, and every one of its homes is a single detached house, by Census figures, so a backup here belongs to one lateral and one family. Half the housing went up in the 1960s and 1970s. Those runs from house to street often pass beneath yard trees whose roots hunt for joints. Sometimes the clog turns out to be in the public sewer, which the camera also shows. Price is settled on paper, with your signature, before we work on the pipe.',
+    'Day Heights sits on the hill east of Milford, and every one of its homes is a single detached house, by Census figures, so a backup here belongs to one lateral and one family. Half the housing went up in the 1960s and 1970s, and those runs from house to street often pass beneath yard trees whose roots hunt for joints. Roots aren’t the only possibility, though: sometimes the clog turns out to be in the public sewer, which the camera also shows. Whatever it finds, price is settled on paper, with your signature, before we work on the pipe.',
   emergencyParagraph:
     'Sewer water carries bacteria, so children and animals stay out of the basement. Hold every flush and switch off the washer; the single way out is plugged. If water keeps climbing and the valve is reachable without stepping in it, shut the supply. We usually have a plumber out to Day Heights on the same day, weekend or not.',
   commonIntro:
@@ -37,11 +37,11 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Day Heights',
-        body: 'The cleanout is where the camera goes in, and the picture is on a screen beside you. For roots we run a cable with a cutting blade; for grease or silt, a high-pressure jetter. A second trip with the camera tells us whether the pipe past the blockage survived. If it did not, the written flat price arrives before a spade enters your yard. Intact pipe can frequently be relined, and a crushed or separated length is replaced outright. The footage settles which side of the property line owns the fault, and the photos and recording are yours to keep.',
+        body: 'The cleanout is where the camera goes in, and the picture is on a screen beside you. For roots we run a cable with a cutting blade, and for grease or silt, a high-pressure jetter. A second trip with the camera then tells us whether the pipe past the blockage survived. Intact pipe can frequently be relined, while a crushed or separated length is replaced outright, and if the pipe did not survive, the written flat price arrives before a spade enters your yard. The same footage settles which side of the property line owns the fault, and the photos and recording are yours to keep.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Day Heights',
-        body: 'Snaking punches through the middle of a root ball and leaves the outer roots gripping the joint, so they fill back in on roughly the old schedule. A sag doesn’t care how often a cable passes through. If you live in Day Heights and have paid more than once to snake one lateral, the missing piece was a diagnosis. Put a camera in and you will know.',
+        body: 'Snaking punches through the middle of a root ball and leaves the outer roots gripping the joint, so they fill back in on roughly the old schedule. A sag fares no better, since it doesn’t care how often a cable passes through. If you live in Day Heights and have paid more than once to snake one lateral, what was missing each time was a diagnosis. Put a camera in and you will know which problem you have.',
       },
     ],
     whyTitle: 'Why Families in Day Heights Choose Us for Sewer Backup Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville is mostly renters, upward of nine households in ten, so most drain work here happens in apartment buildings. More than a third of homes sit in complexes of fifty units or more, where dozens of kitchens empty into one stack and a plug on a low floor floods somebody else’s sink. The older houses near Short Vine, about a third of the stock and built before 1940, drain through cast iron. This page serves owners, managers and associations; tenants, report it to management. Owners approve our fixed price first.',
+    'Corryville is mostly renters, upward of nine households in ten, so most drain work here happens in apartment buildings. More than a third of homes sit in complexes of fifty units or more, where dozens of kitchens empty into one stack and a plug on a low floor floods somebody else’s sink. The older houses near Short Vine, about a third of the stock and built before 1940, drain through cast iron. This page serves owners, managers and associations, so tenants should report a clog to management, and owners approve our fixed price first.',
   emergencyParagraph:
-    'In Corryville, sewage coming out of a floor drain or a ground-floor tub is a hazard for toddlers and anyone with weak immunity, and drywall keeps wicking it. Residents should stop using water and call the manager right away. MSD expects a report within 48 hours, and our plumbers open most backups before evening, Saturdays and Sundays included.',
+    'In Corryville, sewage coming out of a floor drain or a ground-floor tub is a hazard for toddlers and anyone with weak immunity, and drywall keeps wicking it the longer it sits. Residents should stop using water and call the manager right away, and the backup needs reporting too, since MSD expects a report within 48 hours. Our plumbers open most backups before evening, Saturdays and Sundays included.',
   commonIntro:
     'Around Short Vine and the big newer complexes, building managers mostly call us about these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Corryville',
-        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and inside older cast iron in Corryville that crust grabs hair and soap. A tenant’s bottle of drain opener bores a narrow hole, corrodes the metal and can end up pooled in a stack several units share. Our cable or jetter pulls the deposit out instead, leaving nothing caustic behind.',
+        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and inside older cast iron in Corryville that mineral crust grabs hair and soap until the drain slows. A tenant’s bottle of drain opener only bores a narrow hole through it, corrodes the metal and can end up pooled in a stack several units share. Our cable or jetter pulls the deposit out instead, leaving nothing caustic behind.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Corryville Choose Us for Drain Cleaning',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Around Newtonsville, out in Wayne Township, repiping follows a string of leaks, not one burst. Most houses here went up between the 1960s and the 1990s, and about nine in ten are owner-occupied detached homes. Pipe from those decades might be galvanized steel, early replacement copper or a jumble of both, and a few houses still hide polybutylene that cracks at its joints. Very few date before 1940. We look over every branch and give you a written figure to sign before old pipe comes out.',
+    'Around Newtonsville, out in Wayne Township, repiping follows a string of leaks, not one burst. Most houses here went up between the 1960s and the 1990s, very few date before 1940, and about nine in ten are owner-occupied detached homes. Pipe from those decades might be galvanized steel, early replacement copper or a jumble of both, and a few houses still hide polybutylene that cracks at its joints. We look over every branch and give you a written figure to sign before old pipe comes out.',
   commonIntro:
     'Owners around Newtonsville, often after a repair or two already, tend to notice these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Newtonsville',
-        body: 'Our walk-through decides it. We follow the lines from where water enters to every fixture, hear out what you have spotted, and check for crusted joints, thin walls and outdated material. Repeated leaks, heavy corrosion, galvanized steel or polybutylene steer us toward full repiping. A single tired branch in otherwise healthy pipe gets mended by itself. Anyone sketching a remodel or addition can time the new pipe alongside it, since framing will already be open. We pull the permit where code requires one, and your signed written estimate comes first.',
+        body: 'Our walk-through decides whether you need a full repipe or a repair. We follow the lines from where water enters the house to every fixture, hear out what you have spotted, and check for crusted joints, thin walls and outdated material along the way. Repeated leaks, heavy corrosion, galvanized steel or polybutylene steer us toward full repiping, since those point to trouble running through the whole system rather than one spot. When the trouble is a single tired branch in otherwise healthy pipe, that branch gets mended by itself. If you are sketching a remodel or addition, the new pipe can be timed alongside it, since the framing will already be open. Your signed written estimate comes first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Newtonsville',

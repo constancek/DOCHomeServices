@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale sits next to Lawrenceburg in Dearborn County, and most of its plumbing emergencies come out of older owner-occupied houses. Census figures give a median build year of 1958 and show more than half the homes built before 1960. Pipe of that age splits in a freeze and drains of that age clog, so those are the calls we expect. Stopping the water comes first, then a single price you sign off on.',
+    'Greendale sits next to Lawrenceburg in Dearborn County, and most of its plumbing emergencies come out of older owner-occupied houses. Census figures give a median build year of 1958 and show more than half the homes built before 1960, and pipe of that age splits in a freeze while drains of that age clog, so those are the calls we expect. When one comes in, stopping the water comes first, then a single price you sign off on.',
   emergencyParagraph:
-    'Sewage welling out of a tub where a grandchild bathes, or a split line above a finished room, does more damage every hour it runs. NOAA puts nearby Cincinnati at about 100 freezing nights a year, and 1950s pipe on an outside wall goes first. Most households in Greendale see a plumber that day, Saturdays and Sundays too.',
+    'Sewage welling out of a tub where a grandchild bathes, or a split line above a finished room, does more damage every hour it runs. Winter makes those breaks likelier, since NOAA puts nearby Cincinnati at about 100 freezing nights a year, and 1950s pipe on an outside wall goes first. Most households in Greendale see a plumber that day, Saturdays and Sundays too.',
   commonIntro:
     'Greendale is mostly detached, owner-occupied houses from the 1940s through the 1970s, with some parcels in a mapped floodplain. These four emergencies come up most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Greendale',
-        body: 'Locate the main shutoff right away. In houses built before 1960 in Greendale, it usually sits where the water service comes through the foundation, close to the meter. Stop using the affected fixture, move valuables up off the floor and keep kids and pets well back from sewage. If gas is in the air, walk out and ring the gas company or 911 once outside. We will guide you over the phone until the plumber gets there.',
+        body: 'Locate the main shutoff right away, since closing it stops the water while you wait. In houses built before 1960 in Greendale, it usually sits where the water service comes through the foundation, close to the meter. Once it’s off, stop using the affected fixture, move valuables up off the floor and keep kids and pets well back from any sewage. If gas is in the air, walk out and ring the gas company or 911 once outside. We will guide you over the phone until the plumber gets there.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Call Us for Emergency Plumbing',

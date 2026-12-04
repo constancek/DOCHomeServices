@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Paddock Hills',
-        body: 'Each room is lit by its purpose and by how it was built. Kitchen counters get focused task light. Living and dining rooms get layers, a fixture that suits the house plus accent light on walls, built-ins or shelves. Stairs and landings get enough light to see every step. Bedrooms and baths get fixtures in step with the rest of the house, and a basement gets light into every corner. In a Tudor or a bungalow in Paddock Hills, the right fixture lights the room and looks as if it always belonged. If one light goes out, try a new bulb and the wall switch first.',
+        body: 'Each room is lit by its purpose and by how it was built. Kitchen counters get focused task light. Living and dining rooms get layers, a fixture that suits the house plus accent light on walls, built-ins or shelves. Stairs and landings get enough light to see every step. Bedrooms and baths get fixtures in step with the rest of the house, and a basement gets light into every corner. In a Tudor or a bungalow in Paddock Hills, the right fixture lights the room and looks as if it always belonged. When an existing light goes out, a new bulb and a flip of the wall switch are the first things to try.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Paddock Hills',
@@ -35,7 +35,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Paddock Hills',
-        body: 'LED fixtures use less electricity and last longer than older bulbs, so upkeep falls. They fit the rooms in Paddock Hills that stay lit through the evening, such as kitchens, living rooms and finished basements. LED fixtures now come in period styles that suit a revival-style house as well as a later one, so efficiency doesn’t cost the room its look. A period fixture can often take an LED bulb as well.',
+        body: 'LED fixtures use less electricity and last longer than older bulbs, so upkeep falls, and the saving shows most in the rooms in Paddock Hills that stay lit through the evening, such as kitchens, living rooms and finished basements. Efficiency no longer costs a room its look, either. LED fixtures now come in period styles that suit a revival-style house as well as a later one, and a period fixture can often take an LED bulb as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Paddock Hills Choose Us for Indoor Lighting',

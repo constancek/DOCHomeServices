@@ -27,7 +27,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Kenwood',
-        body: 'Patios here are mostly mid-sized slabs and decks tucked against the house, which keeps the fixture choices straightforward. Under an overhang or a roofed slab, ceiling lights rated for damp conditions fit, and open decks need wet-rated ones. Flush fixtures set into deck boards or risers, plus small units under the top rail, keep things usable without glare. A bulb strand over a slab should clip to a taut galvanized wire. An uplight on a nearby tree or planter adds depth. If a fixture fails, press the GFCI reset and flip the wall switch before calling.',
+        body: 'Patios in Kenwood are mostly mid-sized slabs and decks tucked against the house, which keeps the fixture choices straightforward. Under an overhang or a roofed slab, ceiling lights rated for damp conditions fit, while open decks take the rain directly and need wet-rated ones. On the deck itself, flush fixtures set into boards or risers, plus small units under the top rail, keep steps and edges usable without glare. A bulb strand over a slab should clip to a taut galvanized wire rather than hang on its own, and an uplight on a nearby tree or planter adds depth past the patio edge. If a fixture fails later, press the GFCI reset and flip the wall switch before calling.',
       },
       {
         title: 'Patio Lighting Layouts in Kenwood',
@@ -48,11 +48,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Is a patio lighting install disruptive to the house in Kenwood?',
-        a: 'Rarely. Mounting fixtures on a circuit that already reaches outside is tidy. A brand-new line might mean a thin trench, an opened soffit or a ceiling panel on a roofed slab, and we say so at the estimate. For rentals, Ohio’s ORC 5321.04 makes landlords keep supplied fixtures safe and working.',
+        a: 'Rarely. Mounting fixtures on a circuit that already reaches outside is tidy. A brand-new line might mean a thin trench, an opened soffit or a ceiling panel on a roofed slab, and we say so at the estimate. On a rented house that work goes through the owner, since Ohio’s ORC 5321.04 makes landlords keep supplied fixtures safe and working.',
       },
       {
         q: 'How do you protect patio lights from the weather in Kenwood?',
-        a: 'GFCI cuts power the moment moisture starts leaking current. Fixtures are wet-rated in the rain and damp-rated under cover, splices are sealed, and strands hang on steel wire. NOAA places the average January low near 23°F, so all of it is chosen to stand up to frost.',
+        a: 'Several layers of protection handle it. GFCI cuts power the moment moisture starts leaking current, fixtures are wet-rated where rain hits them and damp-rated under cover, splices are sealed, and strands hang on steel wire. NOAA places the average January low near 23°F, so every one of those parts is chosen to stand up to frost as well as rain.',
       },
     ],
   },

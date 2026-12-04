@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mason',
-        body: 'Just the bonus room takes one wall head paired with its own condenser. Add the basement and two heads can share a multi-zone condenser. Each space gets its own load figure for a Cincinnati summer, because a head sized too large reaches the setpoint, shuts down and leaves the room clammy. We hang heads near the ceiling where bookcases won’t block them, and the condenser usually sits on a pad beside the old one. Refrigerant lines leave through a modest wall opening inside a paintable cover. A fresh breaker gets added at the panel. We handle permits, and HOA rules on outdoor equipment deserve a look first.',
+        body: 'If it’s just the bonus room, one wall head pairs with its own condenser, and if you add the basement, two heads can share a multi-zone condenser. Each space gets its own load figure for a Cincinnati summer, because a head sized too large reaches the setpoint, shuts down and leaves the room clammy. We hang heads near the ceiling where bookcases won’t block them, and the condenser usually sits on a pad beside the old one, with refrigerant lines leaving through a modest wall opening inside a paintable cover. At the panel, a fresh breaker gets added. We handle permits, though HOA rules on outdoor equipment deserve a look first, since the condenser sits in plain view outside.',
       },
       {
         title: 'Financing a Mini-Split in Mason',
-        body: 'Financing is open to anyone we quote for a mini-split in Mason. Credit approval comes back instantly, and there’s no charge for clearing the balance early. Your flat-rate figure gets signed before the job begins, so what you borrow is what the paper says. Some families do the bonus room first and leave the basement for next summer, financing each one separately.',
+        body: 'Financing is open to anyone we quote for a mini-split in Mason, with instant credit approval and no charge for clearing the balance early. Because your flat-rate figure gets signed before the job begins, what you borrow is what the paper says. That also lets you stage the work: some families do the bonus room first and leave the basement for next summer, financing each one separately.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Mini-Split Installation',

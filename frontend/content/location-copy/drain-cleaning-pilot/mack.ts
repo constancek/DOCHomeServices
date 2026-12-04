@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Up on the ridge that settlers once called Dry Ridge, most drain calls in Mack are about 1980s and 1990s houses, and the pipe is seldom what failed. Bacon grease, hair and soap residue do the clogging. The median home dates from 1981, and almost all are detached houses lived in by their owners. A smaller group of mid-century places sit on roomier lots with tall trees, and their laterals see more roots. The cable stays in the truck until you approve our set price.',
+    'Up on the ridge that settlers once called Dry Ridge, most drain calls in Mack are about 1980s and 1990s houses, and the pipe is seldom what failed; bacon grease, hair and soap residue do the clogging. The median home dates from 1981, and almost all are detached houses lived in by their owners. A smaller group of mid-century places sit on roomier lots with tall trees, and their laterals see more roots, so those calls run differently. Whichever kind of house it is, the cable stays in the truck until you approve our set price.',
   emergencyParagraph:
-    'Waste coming back into a lower level or a tub can make an infant, a toddler or someone with a compromised immune system seriously ill. Finished basement walls and carpet absorb more of it with each hour. Leave the toilets and washer alone for now. Most backups in Mack are opened the day we hear of them, weekends included.',
+    'Waste coming back into a lower level or a tub can make an infant, a toddler or someone with a compromised immune system seriously ill, and finished basement walls and carpet absorb more of it with each hour it sits. Until we get there, leave the toilets and washer alone so no more water goes down the blocked line. Most backups in Mack are opened the day we hear of them, weekends included.',
   commonIntro:
     'In the subdivisions off Bridgetown Road, homeowners in Mack usually notice one of these first.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mack',
-        body: 'Because most houses on the ridge are newer, the sink by the stove makes up the largest share of our work here. Grease from cooking hardens inside it, scraps stick, and the disposal sends down more. Bath basins and showers clog on hair tied up in soap scum, and a toilet will back up as soon as the pipe beyond it tightens. Once several fixtures falter together, the stoppage has moved into the house sewer. With one slow shower, lift the cover, pull out the hair and work a plunger. A full cleaning brings the pipe back to its true width, which spaces out future clogs.',
+        body: 'Because most houses on the ridge are newer, the sink by the stove makes up the largest share of our work here. Grease from cooking hardens inside the drain, scraps stick to it, and the disposal sends down more. Elsewhere in the house, bath basins and showers clog on hair tied up in soap scum, and a toilet will back up as soon as the pipe beyond it tightens. Once several fixtures falter together, the stoppage has moved into the house sewer. One slow shower is a different matter: lift the cover, pull out the hair and work a plunger. When that isn’t enough, a full cleaning brings the pipe back to its true width, which spaces out future clogs.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mack',
-        body: 'First we size up the problem, and a clog that has come back earns a camera trip to find its cause and location. A drain cable deals with a plug in one spot, such as a single toilet or bathroom basin. The jetter sprays water at high pressure, scouring fat and crud from pipe walls, which is why we use it on kitchen runs, the house sewer and recurring stoppages. On older lots the camera sometimes shows roots or a dipped section, and that calls for a repair. We prove everything drains before leaving, and you keep tips and an optional once-a-year visit.',
+        body: 'First we size up the problem, and a clog that has come back earns a camera trip to find its cause and location. A drain cable deals with a plug in one spot, such as a single toilet or bathroom basin. The jetter sprays water at high pressure and scours fat and crud from pipe walls, so we use it on kitchen runs, the house sewer and recurring stoppages. On older lots the camera sometimes shows roots or a dipped section, which cleaning alone won’t cure, and that calls for a repair. Either way, we prove everything drains before leaving, and you keep our tips plus the option of a once-a-year visit.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mack',
@@ -54,7 +54,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'Why do clogs keep returning in a home in Mack?',
-        a: 'Most come back because fat, hair, soap and food build up faster than a quick fix removes them. On older lots, roots or a cracked, sinking sewer can be the reason. One look with the camera separates the two.',
+        a: 'Most come back because fat, hair, soap and food build up in the line faster than a quick fix removes them, so the drain clogs again within weeks. On older lots in Mack, the reason can instead be roots or a cracked, sinking sewer, which no amount of clearing will cure. One look with the camera separates the two, so you know which fix the pipe actually needs.',
       },
     ],
   },

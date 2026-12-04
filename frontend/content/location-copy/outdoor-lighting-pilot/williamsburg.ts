@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Many Williamsburg calls begin at a front porch, often on an older house near Main Street whose lantern still hangs from wiring older than anyone living there. The village dates to 1796, and Census figures show more than a quarter of its homes went up before 1940, so porches, a few steps up from the sidewalk and a shed or detached garage behind the house are routine. Single houses dominate, though plenty of households rent. We inspect the porch box, test the circuit and quote before drilling.',
+    'In Williamsburg, many calls begin at a front porch, often on an older house near Main Street whose lantern still hangs from wiring older than anyone living there. The village dates to 1796, and Census figures show more than a quarter of its homes went up before 1940, so porches a few steps up from the sidewalk, and a shed or detached garage behind the house, are routine. Single houses dominate, though plenty of households rent. Whoever owns the porch, we inspect the box, test the circuit and quote before drilling.',
   commonIntro:
     'Pre-war porches near the village center and postwar ranches farther out share a handful of recurring complaints.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Williamsburg',
-        body: 'On the older houses here, work usually begins on the building itself. Porch lanterns, a fixture over the kitchen door and a motion head watching the path to the garage all take household current, and on a pre-war house we open the box and check that original conductor before hanging something new. Garden lighting is a separate loop, where walk markers, step lights and trunk uplights share buried cable from a 12-volt transformer. Anything mounted outside must be wet-location rated, because an indoor fixture rusts through fast in East Fork valley weather. We use LED. For a dead porch light, try a fresh bulb, the switch and the breaker first.',
+        body: 'On the older houses here, work usually begins on the building itself. Porch lanterns, a fixture over the kitchen door and a motion head watching the path to the garage all take household current, and on a pre-war house we open the box and check that original conductor before hanging something new. Garden lighting is a separate loop, where walk markers, step lights and trunk uplights share buried cable from a 12-volt transformer. Anything mounted outside must be wet-location rated, because an indoor fixture rusts through fast in East Fork valley weather, and every fixture we hang is LED. If a porch light has simply died, try a fresh bulb, the switch and the breaker first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Williamsburg',
-        body: 'Where a porch sits close to the sidewalk, the steps and that porch deserve the first thought. Side-mounted step lights keep each tread readable, a shielded warm lantern greets visitors, and a soft wash across the front wall adds curb appeal. Behind the house, markers guide you toward the shed or garage, and a patio gets just enough glow for sitting out after supper. Brightening doors and dark corners improves visibility and helps deter unwanted activity. Every position is planned for even coverage with no glare. Most projects here finish inside one day.',
+        body: 'Where a porch sits close to the sidewalk, the steps and that porch deserve the first thought. Side-mounted step lights keep each tread readable, a shielded warm lantern greets visitors, and a soft wash across the front wall adds curb appeal. Behind the house, markers guide you toward the shed or garage, and a patio gets just enough glow for sitting out after supper. Brightening doors and dark corners on both sides improves visibility and helps deter unwanted activity, and every position is planned for even coverage with no glare. Most projects here finish inside one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Williamsburg',
@@ -40,7 +40,7 @@ export const williamsburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Outdoor Lighting',
     whyParagraph:
-      'A licensed electrician walks the porch and yard with you, agrees on fixture spots and inspects old wiring before touching it. Wet-rated hardware, outdoor-rated cable built for freeze-thaw, code-compliant connections and a quoted price come first.',
+      'A licensed electrician walks the porch and yard with you, agrees on fixture spots and inspects old wiring before touching it. Everything then goes in with wet-rated hardware, outdoor-rated cable built for freeze-thaw and code-compliant connections, at a price quoted before work.',
     sharedFaqs: [
       {
         q: 'What does it cost to install outdoor lighting in Williamsburg?',

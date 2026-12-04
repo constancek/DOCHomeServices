@@ -40,7 +40,7 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Home Rewiring',
     whyParagraph:
-      'Our licensed electricians understand grounding, load balance and how aluminum wire fails. Every job is done to current code, and you have the scope and a flat price in hand before we start.',
+      'Our licensed electricians understand grounding, load balance and how aluminum wire fails, and that knowledge goes into every job, done to current code. You have the scope and a flat price in hand before we start.',
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in Cherry Grove?',

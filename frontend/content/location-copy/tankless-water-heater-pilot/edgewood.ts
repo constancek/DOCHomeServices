@@ -14,7 +14,7 @@ export const edgewood: LocationServiceCopy = {
     },
     {
       q: 'Who signs off on a tankless installation in Edgewood?',
-      a: 'Plumbing in Kentucky is inspected by the state, so a state plumbing inspector approves the work in Edgewood. Where a permit applies, we pull it and schedule the inspection. Nothing for you to file, and nobody for you to chase.',
+      a: 'Plumbing in Kentucky is inspected by the state, so a state plumbing inspector approves the work in Edgewood. Where a permit applies, we pull it and schedule the inspection, which leaves you nothing to file and nobody to chase.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Edgewood',
-        body: 'Tankless heaters only work when water moves, warming it as it goes, which is how they keep pace through a string of showers that would drain a tank, and since they mount on a wall, the floor space comes back. For a house in Edgewood, suitability depends on how many fixtures overlap and whether new gas piping and an exhaust route are simple, or, for electric, whether the panel can carry it. Gas service is common in Edgewood. Small household, healthy tank, or a long gas run for a modest gain: keep the tank. We’ll say so plainly.',
+        body: 'Tankless heaters only work when water moves, warming it as it goes, which is how they keep pace through a string of showers that would drain a tank, and since they mount on a wall, the floor space comes back. For a house in Edgewood, suitability depends on how many fixtures overlap and whether new gas piping and an exhaust route are simple, or, for electric, whether the panel can carry it. Gas service is common in Edgewood. For a small household with a healthy tank, or where a long gas run would buy only a modest gain, keeping the tank makes more sense, and we’ll say so plainly.',
       },
       {
         title: 'Tankless Water Heater Repair in Edgewood, and When You Don’t Need It',
-        body: 'Lots of calls end without a visit. Confirm the gas supply valve is open and the breaker is on. A gas unit depends on electricity as well, so a tripped GFCI or blackout knocks it out. Wash out a clogged strainer at the cold-water connection. A trickle from the tap may be too little to start it, and a short cold patch between back-to-back draws is normal. Where we come in: a code that won’t stay cleared, tepid or swinging water, cutoffs in the middle of a shower, ignition and flame-sensor faults, scale in the exchanger, leaking valves. We price both repair and replacement.',
+        body: 'Lots of calls end without a visit. Confirm the gas supply valve is open and the breaker is on, because a gas unit depends on electricity as well, and a tripped GFCI or blackout knocks it out. Wash out a clogged strainer at the cold-water connection. Keep in mind that a trickle from the tap may be too little to start it, and a short cold patch between back-to-back draws is normal. We come in when those checks don’t settle it, for a code that won’t stay cleared, tepid or swinging water, cutoffs in the middle of a shower, ignition and flame-sensor faults, scale in the exchanger or leaking valves. We price both repair and replacement so you can compare them side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Edgewood',
@@ -42,7 +42,7 @@ export const edgewood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our tankless jobs in Edgewood are conversions in 1960s and 1970s houses. Family owned since 1993, with background checks and drug tests on every employee, and one promise: we make it right, or you don’t pay.',
+      'Most of our tankless jobs in Edgewood are conversions in 1960s and 1970s houses, done by a company family owned since 1993. Every employee has passed a background check and drug test, and we stand behind one promise: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater run in Edgewood?',

@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Census figures date 66.5% of homes in Norwood to before 1940, and 26.5% are in buildings with two to four units. Expect the furnace in a basement down a tight stair, hooked to a brick chimney and to ductwork built around a heater from another era. A high-efficiency model exhausts sideways through plastic pipe and drains its condensate, which can strand the water heater on the chimney until it gets a liner. You sign off on the number before work, and we offer the repair when it will do.',
   emergencyParagraph:
-    'January lows average near 23F, NOAA notes, and that’s hard on babies and elderly parents. At any whiff of gas, go outside without touching a switch and call the gas company. Nobody stays in after a carbon monoxide alarm. A furnace tagged for a cracked heat exchanger isn’t restarted. Most calls get a new furnace that day, weekends too.',
+    'January lows average near 23F, NOAA notes, and that’s hard on babies and elderly parents. A few dangers still come before getting the heat back. At any whiff of gas, go outside without touching a switch and call the gas company, and nobody stays in after a carbon monoxide alarm. A furnace tagged for a cracked heat exchanger isn’t restarted. Most calls get a new furnace that day, weekends too.',
   commonIntro:
     'In the century-old houses and two-families of Norwood, a furnace near the end usually shows one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Norwood',
-        body: 'Old houses with patched duct runs are where an oversized furnace does the most harm, short-cycling and heating some rooms far more than others. So we calculate this building’s winter heat loss and size from that, ignoring the old tag. The fuel stays whatever the house already uses, gas or electric. Radiators fed by a boiler call for a boiler, as a furnace would need ducts run through the whole house. Flue, gas piping and ducts get checked, the city HVAC permit and site plan get filed, and the old furnace rides out with us.',
+        body: 'Old houses with patched duct runs are where an oversized furnace does the most harm, short-cycling and heating some rooms far more than others. So we calculate this building’s winter heat loss and size from that, ignoring the old tag. The fuel stays whatever the house already uses, gas or electric, and the kind of system follows what’s there too: radiators fed by a boiler call for a boiler, since a furnace would need ducts run through the whole house. Before the new unit goes in, the flue, gas piping and ducts get checked, the city HVAC permit and site plan get filed, and the old furnace rides out with us.',
       },
       {
         title: 'Financing a New Furnace in Norwood',
@@ -46,7 +46,7 @@ export const norwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a furnace replacement cost me in Norwood?',
-        a: 'We walk the house, then hand you one flat figure to approve before any work. What moves it is the fuel, how much heat the space requires, the vent setup, duct changes and how tough the basement is to get into. Financing is available.',
+        a: 'We walk the house, then hand you one flat figure to approve before any work. What moves it is the fuel, how much heat the space requires, the vent setup, duct changes and how tough the basement is to get into. If that figure is more than you want to pay at once, financing is available.',
       },
       {
         q: 'How do I know if a repair is enough for a furnace in Norwood?',

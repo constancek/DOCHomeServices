@@ -27,15 +27,15 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Evanston',
-        body: 'At home, Level 2 refills the battery at a rate no ordinary outlet can match, so you get more driving per charge and the car sits idle less. It also hands you the schedule. Connect at night, wake to a charged car, and forget hunting for a public plug. Electricity at home normally costs less than charging in public, and lower off-peak pricing is common among utilities. An old house raises the stakes on installation, because breaker, wire and grounding must be sized correctly to prevent overheating. Buyers are also beginning to ask whether a house has a charger.',
+        body: 'At home, Level 2 refills the battery at a rate no ordinary outlet can match, so you get more driving per charge and the car sits idle less. It also puts you in charge of the schedule: connect at night, wake to a charged car, and forget hunting for a public plug. The cost usually favors home too, since electricity there normally costs less than charging in public, and lower off-peak pricing is common among utilities. In an old house the installation carries higher stakes, because breaker, wire and grounding must be sized correctly to prevent overheating. Buyers are also beginning to ask whether a house has a charger, so the work counts when you sell.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Evanston',
-        body: 'Drive lightly and park close to a sound receptacle, and the cord packed with your car might be enough, in which case we’ll tell you to keep your money. It runs from regular 120-volt household power and returns only a little range for each hour on the plug. Daily commuters, long-distance drivers and two-EV households generally want Level 2 fed by its own 240-volt line. Find out whether other rooms share that receptacle’s breaker, which in an old house is quite possible. Skip extension cords, and stop using outlets that are aged, loose or warm. Street parking usually makes a home charger impractical.',
+        body: 'Drive lightly and park close to a sound receptacle, and the cord packed with your car might be enough, in which case we’ll tell you to keep your money. It runs from regular 120-volt household power and returns only a little range for each hour on the plug, which falls behind for daily commuters, long-distance drivers and two-EV households, who generally want Level 2 fed by its own 240-volt line. If you stay on the cord, find out whether other rooms share that receptacle’s breaker, which in an old house is quite possible. Skip extension cords, and stop using outlets that are aged, loose or warm. Street parking usually makes a home charger impractical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Evanston',
-        body: 'Plaster and old framing don’t decide this, because arithmetic does, adding the charger to every load already on the panel. Spare capacity earns the charger a breaker of its own. A shortfall earns two quotes, load management and a panel or service upgrade, and you pick between them. Inspection Bureau, Inc. (IBI) reviews electrical permits at city addresses and performs the final inspection.',
+        body: 'Plaster and old framing don’t decide this; arithmetic does, adding the charger to every load already on the panel. If the panel has spare capacity, the charger gets a breaker of its own. If it comes up short, you get two quotes, one for load management and one for a panel or service upgrade, and you pick between them. At city addresses, Inspection Bureau, Inc. (IBI) reviews the electrical permit and performs the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Evanston Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'Can I install an EV charger myself in Evanston?',
-        a: 'We’d steer you away from it. Circuit size, demand calculation and grounding all have to be correct, and the job requires a permit plus a final inspection. Old wiring makes mistakes costlier, so a licensed electrician is the sensible choice here.',
+        a: 'We’d steer you away from it. A charger pulls a heavy load for hours at a stretch, so the circuit size, the demand calculation and the grounding all have to be correct, and the job requires a permit plus a final inspection before you plug in. Old wiring makes any mistake on those points costlier to undo, so a licensed electrician is the sensible choice here.',
       },
     ],
   },

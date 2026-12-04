@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'A new water heater in White Oak usually goes into a 1950s or 1960s basement. Census figures put the median house at 1968, so the tank often shares a corner with an old flue, a steel gas line and shutoff valves that stick; we replace or check them during the swap. About a fifth of homes are in apartment buildings, where the job is a closet unit. Sometimes the tank isn’t finished at all, and a new thermocouple or element will do. We’ll say so.',
+    'A new water heater in White Oak usually goes into a 1950s or 1960s basement. Census figures put the median house at 1968, so the tank often shares a corner with an old flue, a steel gas line and shutoff valves that stick, all of which we replace or check during the swap. About a fifth of homes are in apartment buildings, and there the job is a closet unit. Some tanks aren’t finished at all and only need a new thermocouple or element, and when that’s the case, we’ll tell you.',
   emergencyParagraph:
-    'Leaking tank: turn the cold supply valve above it, then cut its gas or breaker. Gas odor: leave the house, don’t touch the pilot or any switch, and phone the gas company outside. Carbon monoxide alarm: everyone out. Infants, older family and anyone ill go without hot water worst. Same-day swaps on most calls, weekends too.',
+    'With a leaking tank, turn the cold supply valve above it, then cut the gas or breaker feeding it. A gas odor means leaving the house without touching the pilot or any switch and phoning the gas company from outside. When the carbon monoxide alarm sounds, everyone goes out before anything else. Infants, older family and anyone ill suffer most without hot water, and most calls get a same-day swap, weekends too.',
   commonIntro:
     'Across White Oak, from mid-century basements to apartment closets, these are the signs that a tank is done:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in White Oak',
-        body: 'Houses from the 1950s and 1960s in White Oak often still have the original fittings around the heater, even after the tank itself has been changed once. A replacement is the moment to renew them: new shutoff and relief valves, new water lines to the heater, and a flue connection checked all the way up. You get quicker recovery between showers and a temperature that holds. A dry floor matters if the basement has since become a family room, and in the apartment buildings it protects the unit below. The size fits the people living there now.',
+        body: 'Plenty of 1950s and 1960s houses in White Oak still carry the original fittings around the heater, even where the tank has already been changed once. Replacing the tank is the time to renew them, with new shutoff and relief valves, new water lines to the heater and a flue connection checked all the way up. The new tank, sized for the people living there now, recovers quicker between showers and holds its temperature. Fresh fittings keep the floor dry too, which counts if the basement has since become a family room, and in the apartment buildings a dry floor protects the unit below.',
       },
       {
         title: 'Choosing the Right New Water Heater in White Oak',
@@ -37,16 +37,16 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in White Oak',
-        body: 'A new water heater in White Oak can be financed. Credit approval comes back on the spot, and paying ahead of schedule carries no penalty. Because we settle the flat price with you before any work, nobody has to ration hot water while the budget catches up. Landlords on the Colerain side or the Green side replacing several tanks can use it the same way. Ask when we quote.',
+        body: 'A new water heater in White Oak can be financed, with credit approval on the spot and no penalty for paying ahead of schedule. We settle the flat price with you before any work, so nobody in the house rations hot water while the budget catches up. Landlords on the Colerain side or the Green side who are replacing several tanks can finance them the same way, and you only need to ask when we quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the basements on the Green Township side and the apartment closets near Blue Rock Road. Licensed, drug-tested technicians, a flat rate approved first, and most tanks replaced the same day.',
+      'We know the basements on the Green Township side and the apartment closets near Blue Rock Road. Whichever you have, the technician is licensed and drug-tested, you approve the flat rate first, and most tanks get replaced the same day.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in White Oak?',
-        a: 'The price follows four things: tank type, fuel, venting and access. A basement swap with a sound flue is simpler than one where the vent needs rework. We look first, then give a single flat price, and work begins only after you agree. A Saturday costs the same as a Tuesday.',
+        a: 'Four things move the price, namely tank type, fuel, venting and access. Swapping a basement tank under a sound flue is simpler than a job where the vent needs rework. We look first and then give one flat price, nothing starts until you agree, and a Saturday is priced the same as a Tuesday.',
       },
       {
         q: 'Repair or replace a water heater in White Oak?',

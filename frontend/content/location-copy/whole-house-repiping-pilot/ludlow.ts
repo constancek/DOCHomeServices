@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow, a river town just west of Covington, has many Victorian and early-1900s houses, and that age drives most of the repipes we do here. Census figures put the median build year at 1938, and about six homes in ten date from 1939 or earlier, so steel supply rusting from the inside is a fair bet wherever nobody has replaced it. Most homes are detached or attached houses, and roughly three in four are lived in by their owners. Our plumber inspects, then you approve a written price.',
+    'Ludlow, a river town just west of Covington, has many Victorian and early-1900s houses, and that age drives most of the repipes we do here. Census figures put the median build year at 1938, and about six homes in ten date from 1939 or earlier, so steel supply rusting from the inside is a fair bet wherever nobody has replaced it. Most homes are detached or attached houses, and roughly three in four are lived in by their owners, so the person deciding is usually the one living with the pipes. Our plumber inspects first, then you approve a written price.',
   commonIntro:
     'A tired supply system in an older house in Ludlow usually announces itself in one of these ways.',
   localFaqs: [

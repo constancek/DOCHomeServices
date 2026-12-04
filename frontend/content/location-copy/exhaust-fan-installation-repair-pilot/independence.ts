@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const independence: LocationServiceCopy = {
   localParagraph:
-    'Independence is mostly newer houses, so the bathroom almost always has a fan. Census figures give a median build year of 1999, and about half the homes went up in 2000 or later. The problem is usually the fan itself. Builders tend to fit the smallest unit that will do, and in a big primary bath with a walk-in shower it simply can’t keep up. Detached houses make up most of the city. We measure the room, find where the duct ends and price the fix before opening any drywall.',
+    'Independence is mostly newer houses, so the bathroom almost always has a fan. Census figures give a median build year of 1999, and about half the homes went up in 2000 or later, with detached houses making up most of the city. The problem is usually the fan itself. Builders tend to fit the smallest unit that will do, and in a big primary bath with a walk-in shower it simply can’t keep up. We measure the room, find where the duct ends and price the fix before opening any drywall.',
   commonIntro:
     'In the subdivisions off Madison Pike and the newer streets toward Boone County, these are the fan problems we see most:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const independence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians look at the airflow and the duct before anything else. When your current fan only needs a part, that’s the job we quote. A new fan gets wired to code, vented outside and priced before we start.',
+      'Licensed electricians look at the airflow and the duct before anything else, because those two show whether the fan needs a part or a replacement. When your current fan only needs a part, that’s the job we quote. A new fan gets wired to code, vented outside and priced before we start.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Independence?',

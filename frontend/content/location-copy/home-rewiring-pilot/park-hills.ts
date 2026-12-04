@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Building began in Park Hills in 1926, and Census figures put the median home at 1953. The earliest houses may hide knob-and-tube or cloth-wrapped conductors with no ground. Postwar houses were wired for a fraction of what a kitchen and laundry pull now. Roughly one home in five dates from 2000 or later, and those owners usually call about an addition or a single stubborn circuit. Our visit opens with testing, healthy wiring gets a clean report, and you sign scope and flat price before we open anything.',
+    'Building began in Park Hills in 1926, and Census figures put the median home at 1953, so the wiring changes a lot from one house to the next. The earliest houses may hide knob-and-tube or cloth-wrapped conductors with no ground, while postwar houses were wired for a fraction of what a kitchen and laundry pull now. Roughly one home in five dates from 2000 or later, and those owners usually call about an addition or a single stubborn circuit. Whatever the age, our visit opens with testing: healthy wiring gets a clean report, and you sign the scope and flat price before we open anything.',
   commonIntro:
     'Across the older streets of Park Hills, the houses that need wiring work usually show one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Park Hills',
-        body: 'Wire put in between the 1920s and the 1950s has had decades for its insulation to crumble and its terminals to work loose. In Park Hills, replacing it cuts fire risk, since wiring faults rank among the leading causes of house fires, and it ends the heat that makes switch plates warm and lights flicker. What goes in is grounded at every receptacle, meets current code and has the capacity for central air, a heat pump or a bigger range. Updated wiring matters to buyers and helps resale, and the house is ready for smart devices and new fixtures.',
+        body: 'Wire put in between the 1920s and the 1950s has had decades for its insulation to crumble and its terminals to work loose. In Park Hills, replacing it cuts fire risk, since wiring faults rank among the leading causes of house fires, and it ends the heat that makes switch plates warm and lights flicker. What goes in is grounded at every receptacle, meets current code and has the capacity for central air, a heat pump or a bigger range. That pays off later as well, because updated wiring matters to buyers and helps resale, and the house is ready for smart devices and new fixtures.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Park Hills',
-        body: 'We size the job from the readings, not the build date. A couple of rooms, a few runs that fail, separate kitchen circuits or grounded receptacles taking the place of two-slot ones all fall under partial work. Where first-generation wire or knob-and-tube fills most walls, the whole-home option gets priced beside it, with new breakers, circuits rebalanced and a panel upgrade if the old panel can’t take the added circuits. Press reset on a tripped GFCI before calling. If only one receptacle is dead, it’s usually that device, which is a far smaller job.',
+        body: 'We size the job from the readings, not the build date. A couple of rooms, a few runs that fail, separate kitchen circuits or grounded receptacles taking the place of two-slot ones all fall under partial work. Where first-generation wire or knob-and-tube fills most walls, the whole-home option gets priced beside it, with new breakers, circuits rebalanced and a panel upgrade if the old panel can’t take the added circuits. Before calling, press reset on any tripped GFCI. If only one receptacle is dead, the fault is usually in that device, which is a far smaller job than any rewiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Park Hills',
-        body: 'Nearly every family stays in the house while we work in Park Hills. One section goes dark at a time, and you get notice before it does. The signed scope marks each wall or ceiling to be opened. Permitting and the inspection are handled on our end. When a whole-home rewire includes a new service, Duke Energy Kentucky owns the meter and service line, and we schedule that part with the utility.',
+        body: 'Nearly every family stays in the house while we work in Park Hills, because only one section goes dark at a time, and you get notice before it does. The signed scope marks each wall or ceiling to be opened, and permitting and the inspection are handled on our end. When a whole-home rewire includes a new service, Duke Energy Kentucky owns the meter and service line, and we schedule that part with the utility.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Home Rewiring',
@@ -48,7 +48,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'Do we have to move out while our house in Park Hills is rewired?',
-        a: 'No. Families stay as a rule. We take the house in pieces, give notice before every shutoff and leave the rest live. Renters should hear the schedule from the owner, who books the work and plans the shutoffs with us.',
+        a: 'No, families stay as a rule. We take the house in pieces, give notice before every shutoff and leave the rest live, so daily life carries on around the work. If the house is rented, tenants should hear the schedule from the owner, who books the work and plans the shutoffs with us.',
       },
       {
         q: 'Can I rewire one room myself in Park Hills?',

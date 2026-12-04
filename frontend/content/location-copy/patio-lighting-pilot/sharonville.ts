@@ -35,7 +35,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Sharonville',
-        body: 'Newer houses around Sharonville usually have one exterior outlet, though it seldom sits near the grill and often can’t carry extra lighting anyway. A fresh circuit might lift a narrow strip of turf or travel through a soffit, and an indoor switch can be added. GFCI protects each run, with splices sealed in weatherproof boxes. You get the cost first, and we pull an electrical permit from the City of Sharonville when one applies.',
+        body: 'Newer houses around Sharonville usually have one exterior outlet, though it seldom sits near the grill and often can’t carry extra lighting anyway, so patio lighting often calls for a fresh circuit. That circuit might lift a narrow strip of turf or travel through a soffit, and an indoor switch can be added along the way. GFCI protects each run, with splices sealed in weatherproof boxes. You get the cost first, and we pull an electrical permit from the City of Sharonville when one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Patio Lighting',

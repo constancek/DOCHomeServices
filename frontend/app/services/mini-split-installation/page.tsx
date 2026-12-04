@@ -57,15 +57,15 @@ const replaceWhen = [
 ];
 
 const fitScenarios = [
-  { title: 'You’re Adding On or Renovating a Space', text: 'Mini-splits are a popular choice for additions, remodeled rooms, finished basements, garages, and converted spaces. Because they need no ductwork, they install without major structural changes. That is practical when extending ductwork is difficult or not cost-effective, and each indoor unit goes exactly where comfort is needed.' },
-  { title: 'You Want to Improve Energy Efficiency and Reduce Costs', text: 'Mini-splits heat and cool individual areas rather than the whole home, so you can focus comfort where it is needed instead of wasting energy on unused rooms. Delivering conditioned air directly to each space reduces energy loss and supports more efficient operation than traditional systems.' },
+  { title: 'You’re Adding On or Renovating a Space', text: 'Mini-splits are a popular choice for additions, remodeled rooms, finished basements, garages, and converted spaces. Because they need no ductwork, they install without major structural changes, which matters most when extending ductwork into the new space is difficult or not cost-effective. Instead of tying into the main system, each indoor unit goes exactly where comfort is needed in the room you just built or finished.' },
+  { title: 'You Want to Improve Energy Efficiency and Reduce Costs', text: 'Mini-splits heat and cool individual areas rather than the whole home, so you can put comfort where it is needed instead of wasting energy on rooms nobody uses. Because each head delivers conditioned air directly into its own space, less energy is lost on the way, and the system runs more efficiently than traditional systems.' },
   { title: 'You Struggle With Uneven Temperatures', text: 'Many homes have hot and cold spots from layout, insulation, or duct design. A mini-split provides independent temperature control for different areas, so each space holds a more consistent temperature without overworking the system.' },
 ];
 
 
 const faqs = [
   { q: 'How long does a ductless mini-split installation take?', a: 'A single-zone installation often takes a few hours to most of a day. Multi-zone systems with several indoor heads take longer, and we will give you a clear time estimate up front.' },
-  { q: 'What is a good efficiency rating for a mini-split?', a: 'Ratings are given as SEER2 now, tested under a tougher procedure than the old SEER figure, so the numbers read lower on the same equipment. Plenty of good ductless systems sit in the high teens to low twenties SEER2. Compare quotes on the same measure rather than against an older brochure, and we will help you weigh efficiency against budget.' },
+  { q: 'What is a good efficiency rating for a mini-split?', a: 'Plenty of good ductless systems sit in the high teens to low twenties SEER2. Ratings are given as SEER2 now, tested under a tougher procedure than the old SEER figure, so the numbers read lower on the same equipment, and quotes should be compared on that same measure rather than against an older brochure. We will help you weigh efficiency against budget.' },
   { q: 'Does a ductless mini-split installation require major home changes?', a: 'No. A mini-split only needs a small (roughly three-inch) hole for the line set that connects the indoor and outdoor units, so it is far less invasive than adding or extending ductwork.' },
   { q: 'What are the signs I need a new ductless mini-split system?', a: 'Rooms that no longer cool or heat evenly, weak airflow, rising energy bills, ongoing comfort issues, and an aging system that no longer meets your needs are all signs it may be time for a new system.' },
   { q: 'Will a new ductless mini-split system improve efficiency?', a: 'Yes. Inverter-driven compressors adjust output to demand and there are no duct losses, so a new mini-split typically uses noticeably less energy than older equipment.' },
@@ -126,31 +126,34 @@ export default function MiniSplitInstallationPage() {
             Mini-split installation across {site.serviceArea} usually goes into a space central
             air never reached well, such as a remodeled room, a converted garage or a house with
             no ductwork. The work is lighter than most people expect: a hole roughly three
-            inches wide carries the line set between the indoor and outdoor units. What changes
-            the job is the number of indoor heads, single-zone or multi-zone design, and the
-            electrical feed. We settle sizing and placement with you and give the price before
-            we drill anything.
+            inches wide carries the line set between the indoor and outdoor units. The size of
+            the job comes down to the number of indoor heads, whether the design is single-zone
+            or multi-zone, and the electrical feed the outdoor unit needs. Because those choices
+            set the price, we settle sizing and placement with you and give that price before we
+            drill anything.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Ductless Mini-Split Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Ductless mini-split systems give homeowners flexible cooling and heating without ductwork.
-            {' '}{site.name} provides professional ductless mini-split installation for homes across{' '}
-            {site.serviceArea}.
+            Ductless mini-split systems give homeowners flexible cooling and heating without
+            ductwork, which makes them a fit for rooms and houses a duct system can’t reach.
+            {' '}{site.name} provides professional ductless mini-split installation for those
+            homes across {site.serviceArea}.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Homeowners choose mini-splits for better control and reliable performance. Each system
-            cools or heats specific areas, improving comfort and reducing wasted energy.
+            Homeowners choose mini-splits for better control and reliable performance. Because
+            each system cools or heats specific areas, you set the temperature room by room,
+            which improves comfort and cuts the energy wasted on spaces nobody is using.
           </p>
 
           {/* Cost */}
           <h2 className="mt-10 section-title text-brand-700">Cost of a New Ductless Mini-Split System</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            The cost of a ductless mini-split depends on several factors. Every home has different
-            needs, and pricing varies with layout and system size. Factors that affect installation
-            cost include:
+            The cost of a ductless mini-split depends on the home it goes into, because pricing
+            follows the layout and the size of system that layout calls for. The factors that
+            move installation cost up or down include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {costFactors.map((c) => (
@@ -171,7 +174,7 @@ export default function MiniSplitInstallationPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/mini-split-installation.webp)' }}
             role="img"
             aria-label="Ductless mini-split indoor unit"
@@ -207,8 +210,9 @@ export default function MiniSplitInstallationPage() {
               Our Mini-Split Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Proper installation plays a major role in a mini-split system’s performance. Our process
-              focuses on accuracy, safety, and comfort. During a mini-split install, you can expect:
+              How well a mini-split performs depends heavily on how it was installed, so our process
+              is built around getting the size, the connections and the placement right the first
+              time. During a mini-split install, you can expect:
             </p>
             <ul className="mt-4 space-y-1.5">
               {process.map((p) => (
@@ -224,7 +228,7 @@ export default function MiniSplitInstallationPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing a mini-split installation with a homeowner"
@@ -299,8 +303,9 @@ export default function MiniSplitInstallationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Ductless mini-splits are a flexible option for homeowners who want greater control over
             cooling and heating, and they work especially well where traditional systems struggle to
-            deliver consistent comfort: when you want targeted comfort, improved efficiency, or a
-            solution that does not rely on existing ductwork.
+            deliver consistent comfort. They tend to suit homes where you want comfort aimed at
+            particular rooms, lower running costs, or a system that does not rely on existing
+            ductwork, and the situations below are where we see them chosen most.
           </p>
           <div className="mt-5 space-y-5">
             {fitScenarios.map((f) => (
@@ -314,9 +319,10 @@ export default function MiniSplitInstallationPage() {
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing a System</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A ductless mini-split is an investment in home comfort. {site.name} offers flexible
-            financing to make installation more manageable. Our team explains the available options
-            and helps you choose a payment plan that fits your budget.
+            A ductless mini-split is an investment in home comfort, and {site.name} offers
+            flexible financing so the installation is easier to manage. Our team walks you
+            through the available options and helps you choose a payment plan that fits your
+            budget.
           </p>
 
           {/* Why us */}
@@ -358,9 +364,9 @@ export default function MiniSplitInstallationPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Get a Mini-Split Installed Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Considering a ductless mini-split installation or replacement? We are ready to help,
-              with the right system, a clean install, and financing options. Call now or request an
-              estimate.
+              If you are considering a ductless mini-split installation or replacement, we can help
+              you pick the right system, install it cleanly and set up financing if you want it.
+              Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

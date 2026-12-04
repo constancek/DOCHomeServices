@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'In Bethel, the call we take most is about a mirror still beaded with water long after somebody showered. Census figures date the village’s typical home to 1958, and roughly a quarter predates 1940, back when a bathroom relied on a window. Fans in those houses were retrofits, and a few of the retrofits blow into the attic and nowhere else. Renters now outnumber owners slightly. Our electrician walks the airflow from grille to exit and writes down a price before a ceiling gets touched.',
+    'In Bethel, the call we take most is about a mirror still beaded with water long after somebody showered. Census figures date the village’s typical home to 1958, and roughly a quarter predates 1940, back when a bathroom relied on a window to clear the steam. Fans in those houses were retrofits, and a few of the retrofits blow into the attic and nowhere else, which keeps the moisture inside the house. Renters now outnumber owners slightly. Whoever calls, our electrician walks the airflow from grille to exit and writes down a price before a ceiling gets touched.',
   commonIntro:
     'Between the old village center and the small apartment blocks on its edges, four signs keep turning up:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Bethel',
-        body: 'Attic-dumping fans are the classic retrofit mistake in the village’s older houses. Shower air hits cold insulation and rafters, condenses, and slowly rots and molds them out of sight. Our fix in Bethel is a proper duct ending in a roof or sidewall cap, every seam taped and sealed, and insulation wrapped around the length that crosses the cold attic so water doesn’t run back into the fan. For a ground-floor bathroom under a second story, the run threads between joists until it meets an exterior wall. Then the moisture is truly gone.',
+        body: 'Attic-dumping fans are the classic retrofit mistake in the village’s older houses. Shower air hits cold insulation and rafters, condenses, and slowly rots and molds them out of sight. Our fix in Bethel is a proper duct ending in a roof or sidewall cap, every seam taped and sealed, and insulation wrapped around the length that crosses the cold attic so water doesn’t run back into the fan. A ground-floor bathroom under a second story takes a longer route, with the run threading between joists until it meets an exterior wall. Done that way, the moisture leaves the house for good.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Bethel',
@@ -40,7 +40,7 @@ export const bethel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before quoting, a licensed electrician of ours checks how strongly the fan pulls and traces its duct to the end. Fixable fans get fixed. Replacements are wired and vented to code, for a figure you agree to beforehand.',
+      'Before quoting, a licensed electrician of ours checks how strongly the fan pulls and traces its duct to the end. A fan that can be fixed gets fixed, and a replacement is wired and vented to code, for a figure you agree to beforehand.',
     sharedFaqs: [
       {
         q: 'What will exhaust fan work cost me in Bethel?',
@@ -52,7 +52,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'My bathroom fan in Bethel runs but the room stays steamy. Why?',
-        a: 'Four culprits account for nearly every case we see. Sometimes the fan is undersized for the room. Sometimes its duct quits in the attic. Lint can clog the duct, and an aging motor can spin without pulling much. A check at the grille, then a look along the duct, points to the right one.',
+        a: 'Four culprits account for nearly every case we see: a fan undersized for the room, a duct that quits in the attic, lint clogging the duct, or an aging motor that spins without pulling much air. We start with a check at the grille and then follow the duct, and working in that order points to the right one.',
       },
     ],
   },

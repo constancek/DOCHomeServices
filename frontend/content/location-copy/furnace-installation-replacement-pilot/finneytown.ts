@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Finneytown was mostly built in one push: 52.5% of its homes date from 1940 through 1959, by Census figures, and 74.3% heat with gas. A furnace here usually sits in the basement, its flue running into the chimney and its ducts sized around whatever the builder installed first. Going high-efficiency swaps the chimney for plastic pipe out a wall, adds a drain line, and may leave the water heater needing a liner. You get a firm price before we start, and a plain answer if repair wins.',
   emergencyParagraph:
-    'About 100 CVG nights a year reach freezing, per NOAA normals. Anyone who smells gas should get out without using switches or relighting anything, then call the gas company. Everyone exits if a CO alarm sounds. Infants, the elderly and the ill are most exposed. Stocked units usually go in that day, weekends too; if not, you hear the plan.',
+    'About 100 CVG nights a year reach freezing, per NOAA normals, so a furnace that quits soon becomes hard on the household, and infants, the elderly and the ill are most exposed. Anyone who smells gas should get out without using switches or relighting anything, then call the gas company, and everyone exits if a CO alarm sounds. Stocked units usually go in that day, weekends too; if not, you hear the plan.',
   commonIntro:
     'Most houses here went up in the 1950s, and these are the replacement calls we get from basements in Finneytown:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Finneytown',
-        body: 'We size by calculating how much heat this particular house sheds on a Cincinnati winter night. The old nameplate doesn’t count, and a furnace that’s too large lights, overshoots and quits, leaving uneven rooms. With most homes in Finneytown on gas, the new furnace is usually gas, while electric houses stay electric. If a heat pump backed by a gas furnace interests you, we’ll explain it once. Before installing, we check the vent, gas piping and ducts; afterward the old furnace leaves with us, the permit is pulled, and the blower runs noticeably quieter.',
+        body: 'We size by calculating how much heat this particular house sheds on a Cincinnati winter night, not by the old nameplate, because a furnace that’s too large lights, overshoots and quits, leaving uneven rooms. With most homes in Finneytown on gas, the new furnace is usually gas, while electric houses stay electric. If a heat pump backed by a gas furnace interests you, we’ll explain it once. Before installing, we check the vent, gas piping and ducts, and afterward the old furnace leaves with us and the permit is pulled. What you’ll notice day to day is a blower that runs noticeably quieter.',
       },
       {
         title: 'Financing a New Furnace in Finneytown',
-        body: 'Financing can cover a new furnace here. Approval brings an instant credit decision, and paying ahead carries no penalty. Your flat-rate price is agreed before any work, which means a furnace that quits during a cold snap gets replaced this week, not after savings recover. The amount you finance is the amount on the quote. A planned fall replacement can be financed just the same.',
+        body: 'Financing can cover a new furnace here, with an instant credit decision when you’re approved and no penalty for paying ahead. Your flat-rate price is agreed before any work, and the amount you finance is the amount on that quote. The option matters most when a furnace quits during a cold snap, because it can be replaced this week, not after savings recover, though a planned fall replacement can be financed just the same.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Furnace Installation',
     whyParagraph:
-      'Basements from the 1950s are the bread and butter of furnace work in Finneytown, and we’ve done it as a family business since 1993. Licensed, insured technicians, background-checked and drug-tested, quote one flat price first.',
+      'Basements from the 1950s are the bread and butter of furnace work in Finneytown, and we’ve done it as a family business since 1993. Our licensed, insured technicians are background-checked and drug-tested, and they quote one flat price first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a new furnace in Finneytown?',

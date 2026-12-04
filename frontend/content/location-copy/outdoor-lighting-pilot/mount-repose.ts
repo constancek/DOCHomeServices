@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mount Repose',
-        body: 'Lighting on a lot this size falls into two groups. Anything fixed to the house, such as entry lights, garage-side fixtures and motion floodlights, runs on line voltage from the home’s panel. Lighting out in the lawn and beds runs on low voltage from a 12-volt transformer, with path lights, well lights, spread lights and uplights for trees. Each fixture outdoors has to carry a wet-location rating; indoor-rated parts break down in a season or two of Ohio weather. We use LED. Before you book for a light that stopped, change the bulb and check the breaker, the timer or photocell, and any GFCI outlet that tripped.',
+        body: 'Lighting on a lot this size falls into two groups. Anything fixed to the house, such as entry lights, garage-side fixtures and motion floodlights, runs on line voltage from the home’s panel. Lighting out in the lawn and beds runs on low voltage from a 12-volt transformer, with path lights, well lights, spread lights and uplights for trees. Each fixture outdoors has to carry a wet-location rating, since indoor-rated parts break down in a season or two of Ohio weather, and every one we install is LED. Before you book for a light that stopped, change the bulb and check the breaker, the timer or photocell, and any GFCI outlet that tripped.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Repose',
@@ -39,7 +39,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Repose',
-        body: 'Cable snaking across a Miami Township lawn sits through roughly 100 nights yearly at or under freezing, under NOAA normals. Ours is outdoor-rated, spliced inside sealed connectors, GFCI-guarded, and given its own breaker whenever load demands. Long stretches need transformer and conductor matched, so fixtures near the back fence glow as brightly as those by your porch. Clermont County Permit Central issues electrical permits, which we file when required. Trenching gets priced first.',
+        body: 'Cable snaking across a Miami Township lawn sits through roughly 100 nights yearly at or under freezing, under NOAA normals, so ours is built for it: outdoor-rated, spliced inside sealed connectors, GFCI-guarded, and given its own breaker whenever load demands. Long stretches also need transformer and conductor matched, so fixtures near the back fence glow as brightly as those by your porch. Clermont County Permit Central issues electrical permits, which we file when required, and any trenching gets priced before we dig.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Outdoor Lighting',
@@ -48,7 +48,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of outdoor lighting installation in Mount Repose?',
-        a: 'Fixture count and style lead, then household current on walls versus low voltage across lawns, cable footage back toward power, and any trench or fresh circuit. Wide lots off SR 28 make distance count. You see one flat figure ahead of work, and qualifying homeowners may finance.',
+        a: 'Fixture count and style lead, followed by whether walls get household current or lawns get low voltage, the cable footage back toward power, and any trench or fresh circuit. On the wide lots off SR 28, that footage back to power makes distance count more than it would on a small yard. You see one flat figure ahead of work, and qualifying homeowners may finance.',
       },
       {
         q: 'How many days does an outdoor lighting job take in Mount Repose?',

@@ -8,7 +8,7 @@ export const mountHealthy: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in Mount Healthy and the furnace smells like burning. What should I do?',
-      a: 'A faint burnt-dust smell on the first cold days is normal and fades. If it hangs on, or smells of gas or hot wiring, tell your landlord right away; servicing the furnace is the owner’s job, and Ohio’s ORC 5321.04 asks landlords to supply reasonable heat. We fix furnaces, not leases. Gas smell: leave first.',
+      a: 'A faint burnt-dust smell on the first cold days is normal and fades. If it hangs on, or smells of gas or hot wiring, tell your landlord right away, because servicing the furnace is the owner’s job and Ohio’s ORC 5321.04 asks landlords to supply reasonable heat. We fix furnaces, not leases, so the landlord is the one to book the visit. If the smell is gas, leave the house first and make that call from outside.',
     },
     {
       q: 'Our house in Mount Healthy is from the 1950s. Does the furnace still use the chimney?',
@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mount Healthy',
-        body: 'The filter comes first; a clogged one goes in the trash. Blower wheel cleaned, motor checked. A heat call tests the thermostat and controls. Connections get tightened and each safety device proven, from high-limit to pressure switch to flame sensor. We watch the igniter bring the burners up, look at the flame, and inspect the heat exchanger for cracks. In many older houses in Mount Healthy, the furnace and water heater share a chimney, so we check its draft. Apartment closet units get the identical list. A full cycle ends things; repairs are priced before anything changes.',
+        body: 'The filter comes first, and a clogged one goes in the trash. Next we clean the blower wheel and check the motor, then run a heat call to test the thermostat and controls. With the furnace running, connections get tightened and each safety device proven, from high-limit to pressure switch to flame sensor. We watch the igniter bring the burners up, look at the flame, and inspect the heat exchanger for cracks. In many older houses in Mount Healthy, the furnace and water heater share a chimney, so we check its draft as well. Apartment closet units get the identical list. The visit ends with a full cycle to confirm everything works together, and any repair is priced before anything changes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Mount Healthy?',
-        a: 'Per furnace, flat, and stated before we start; fuel type and how hard the unit is to get at set it. Landlords can bundle several units together. Anything broken we find is priced line by line, and none of it goes ahead without your yes.',
+        a: 'Each furnace gets a flat price, stated before we start, and the fuel type and how hard the unit is to get at set it. Landlords can bundle several units together on one visit. Anything broken we find is priced line by line, and none of it goes ahead without your yes.',
       },
       {
         q: 'How often do furnaces in rentals need servicing, and when?',

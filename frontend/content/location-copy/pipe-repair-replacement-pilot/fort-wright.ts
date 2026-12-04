@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'Fort Wright sits in the Kenton County hills, and its pipe calls tend to be a stiff valve, a weeping coupling or an iron drain giving out. The Census dates the typical home to 1974, while roughly a fifth went up between 1940 and 1959, old enough to keep some iron drain and threaded steel. Around two thirds of homes stand alone, and close to three in ten households rent. You get the cause named and a firm price on paper before any saw comes out.',
   emergencyParagraph:
-    'Turn the main the moment a line lets go; nothing else stops the flow. Damp that sits around invites mold, worst for family members with asthma. Pipe in an outer wall can freeze solid and crack once January dips to roughly 23°F. In Fort Wright, bursts generally get one of our plumbers that same day, Saturday and Sunday too.',
+    'Turn the main the moment a line lets go, because nothing else stops the flow, and the faster it stops, the less damp sits around to invite mold, which is worst for family members with asthma. Pipe in an outer wall can freeze solid and crack once January dips to roughly 23°F. In Fort Wright, bursts generally get one of our plumbers that same day, Saturday and Sunday too.',
   commonIntro:
     'Across Fort Wright, failing pipe in houses and apartments usually shows itself in one of these ways.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'What is involved in repairing a leaky pipe for a house in Fort Wright?',
-        a: 'Detection equipment shows where the water starts, so the only opening is at the leak. We swap the tired valve, coupling or rusted piece, restore the water and check the line under pressure. The firm rate is approved before work begins, and there are no overtime fees.',
+        a: 'Detection equipment shows where the water starts, so the only opening we make is right at the leak. Through that one opening we swap the tired valve, coupling or rusted piece, restore the water and check the line under pressure to be sure the fix holds. You approve a firm rate before work begins, and there are no overtime fees.',
       },
     ],
   },

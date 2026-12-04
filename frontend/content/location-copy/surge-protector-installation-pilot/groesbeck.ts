@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'In Groesbeck, 1950s houses sit beside newer builds, apartment complexes and many manufactured homes, and the Census puts the median house at 1970. Older breaker boxes here are often full, while the newer houses hold more of what surges hurt, such as central air, a smart thermostat and a kitchen full of electronic controls. A third of households rent, so the owner normally decides. We open your box before anything else, own up when a couple of strips would be plenty, and settle the price ahead of any wiring.',
+    'In Groesbeck, 1950s houses sit beside newer builds, apartment complexes and many manufactured homes, and the Census puts the median house at 1970. Older breaker boxes here are often full, while the newer houses hold more of what surges hurt, such as central air, a smart thermostat and a kitchen full of electronic controls. A third of households rent, and in those homes the owner normally makes the call on a protector. Either way, we open your box before anything else, since a full or aging panel changes how a protector gets mounted, own up when a couple of strips would be plenty, and settle the price ahead of any wiring.',
   commonIntro:
     'Across older houses, apartment complexes and manufactured homes in Groesbeck, these four signs bring most of our surge calls.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Groesbeck',
-        body: 'Plenty of people in Groesbeck can skip us. A renter in a complex, or anyone whose prized gear is a TV and a gaming setup, can get by on decent strip protectors, and we’ll say so before quoting. The breaker-box device earns its keep for an owner whose house runs central air and a furnace, plus a washer, fridge and range that each hide a circuit board, and the strips stay behind the TV. Frequent trips and flicker often come from a slack connection or an aging breaker box, so we hunt for that before selling surge protection. A strip that ate a big hit may be dead weight.',
+        body: 'Plenty of people in Groesbeck can skip us. A renter in a complex, or anyone whose prized gear is a TV and a gaming setup, can get by on decent strip protectors, and we’ll say so before quoting. The breaker-box device earns its keep for an owner whose house runs central air and a furnace, plus a washer, fridge and range that each hide a circuit board, and the strips stay behind the TV. Frequent trips and flicker often come from a slack connection or an aging breaker box, so we hunt for that before selling surge protection. The strips you already own deserve a look as well, because one that ate a big hit may be dead weight.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Groesbeck',

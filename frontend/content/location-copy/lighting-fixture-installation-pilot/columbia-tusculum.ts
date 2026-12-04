@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia was settled in 1788, a month before Cincinnati, and the old houses on the Tusculum hills show it. In Columbia-Tusculum, the box above the light, a ground wire or the lack of one, and whether the fixture is reusing an old spot decide the job. In the neighbourhood’s core, Census figures count 285 of 729 homes from before 1940, which often means plaster, an undersized box and no ground. The newer houses are simpler. We check and quote before anything comes down.',
+    'Columbia was settled in 1788, a month before Cincinnati, and the old houses on the Tusculum hills show it. In Columbia-Tusculum, the box above the light, a ground wire or the lack of one, and whether the fixture is reusing an old spot decide the job. In the neighborhood’s core, Census figures count 285 of 729 homes from before 1940, which often means plaster, an undersized box and no ground, while the newer houses are simpler. Whichever you have, we check and quote before anything comes down.',
   commonIntro:
     'Between the river-founded streets and the newer homes up the hill, these four light fixture jobs come up most in Columbia-Tusculum.',
   localFaqs: [
     {
       q: 'Is a new porch light allowed on a historic house in Columbia-Tusculum?',
-      a: 'Indoor fixtures are routine interior work. Outdoors is another matter, since the neighbourhood is a locally designated historic district where exterior changes can need sign-off. Before a porch or entry light goes on the facade, we check with the city first, so nobody has to take it back down later.',
+      a: 'Indoor fixtures are routine interior work. Outdoors is another matter, since the neighborhood is a locally designated historic district where exterior changes can need sign-off. Before a porch or entry light goes on the facade, we check with the city, so nobody has to take it back down later.',
     },
     {
       q: 'Must my landlord in Columbia-Tusculum fix a light that stopped working?',
@@ -27,15 +27,15 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Columbia-Tusculum',
-        body: 'Plenty of houses in Columbia-Tusculum have a ceiling fixture someone screwed up generations after the plaster dried, and a better one can make a period room look right again. If a light fails, try a fresh bulb, the switch and the breaker, and check the dimmer is labelled for LED bulbs. With the old fixture down, we size up the box, the age of the wiring and whether any ground exists. Code gaps are closed. The new fixture is then anchored, spliced properly and switched on before we pack the ladder.',
+        body: 'Plenty of houses in Columbia-Tusculum have a ceiling fixture someone screwed up generations after the plaster dried, and a better one can make a period room look right again. If the light simply fails, try a fresh bulb, the switch and the breaker, and check that the dimmer is labeled for LED bulbs. Once we take the old fixture down, we size up the box, the age of the wiring and whether any ground exists, and we close any code gaps we find. The new fixture is then anchored, spliced properly and switched on before we pack the ladder.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Columbia-Tusculum',
-        body: 'Heavy fixtures and chandeliers hang only from a box listed for their weight, and a light that includes a fan needs a fan-listed box. In the old houses here, the box we find is usually shallow and nailed to lath in the plaster, sometimes with no ground, which some fixtures need first. Bringing light to a spot with none means new cable, a switch if needed and a permit in most places here. Electrical permits in Columbia-Tusculum are reviewed and inspected by Inspection Bureau, Inc. (IBI).',
+        body: 'Heavy fixtures and chandeliers hang only from a box listed for their weight, and a light that includes a fan needs a fan-listed box. In the old houses here, the box we find is usually shallow and nailed to lath in the plaster, sometimes with no ground, which some fixtures need first. Bringing light to a spot with none means new cable, a switch if needed and a permit in most places here, and Inspection Bureau, Inc. (IBI) reviews and inspects those electrical permits in Columbia-Tusculum.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Columbia-Tusculum',
-        body: 'Period styles included, nearly every new fixture takes LED bulbs, which give steady light, sip power, stay cool and seldom need replacing. In an old dining room in Columbia-Tusculum, a chandelier over the table plus a sconce or two gives the softest light. Kitchens in the newer houses up the hill pair overhead light with island pendants, and a narrow stair hall wants a light at the top and the bottom.',
+        body: 'Period styles included, nearly every new fixture takes LED bulbs, which give steady light, sip power, stay cool and seldom need replacing. Which fixture goes where depends on the room. In an old dining room in Columbia-Tusculum, a chandelier over the table plus a sconce or two gives the softest light, while kitchens in the newer houses up the hill pair overhead light with island pendants. A narrow stair hall wants a light at the top and the bottom.',
       },
     ],
     whyTitle: 'Why Owners of Historic and Newer Homes in Columbia-Tusculum Choose Us for Light Fixtures',

@@ -31,11 +31,11 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in East Price Hill',
-        body: 'Centered light, however strong, puts your head and shoulders between the bulb and the work. Spread it out instead. Fixtures over the bench, the parking bay and the back shelves leave no dark band, so a dropped drill bit or a stray extension cord shows up before someone steps on it. Detached garages in East Price Hill tend to carry a car plus decades of storage, and a few have turned into home gyms, so the layout follows that. We also light the alley door and the path to the house. A few hours usually does it.',
+        body: 'Centered light, however strong, puts your head and shoulders between the bulb and the work, so we spread it out instead. Fixtures over the bench, the parking bay and the back shelves leave no dark band, and a dropped drill bit or a stray extension cord shows up before someone steps on it. Detached garages in East Price Hill tend to carry a car plus decades of storage, and a few have turned into home gyms, so the layout follows how yours is actually used. The light doesn’t have to stop at the walls either: we also light the alley door and the path to the house, and the whole job usually takes a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in East Price Hill',
-        body: 'A sealed light over the alley-side door and a motion fixture by the parking pad help after dark. If the garage hangs on a single old run from the house, or the breaker trips once tools come on, we pull a new circuit and give you its cost first, and tool receptacles can share that trip and permit. In the Warsaw Avenue local historic district, we check with the city first before swapping a fixture facing the street.',
+        body: 'A sealed light over the alley-side door and a motion fixture by the parking pad help after dark. Before adding them, we look at how the garage gets its power: if it hangs on a single old run from the house, or the breaker trips once tools come on, we pull a new circuit and give you its cost first, and tool receptacles can share that trip and permit. In the Warsaw Avenue local historic district, we check with the city before swapping a fixture facing the street.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Garage Lighting',

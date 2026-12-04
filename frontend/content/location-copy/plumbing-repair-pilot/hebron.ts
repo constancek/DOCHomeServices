@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Kids, laundry and a full house wear out plumbing fast, and in Hebron that shows up as a tank that never settles, a shower head that drips overnight or a seeping laundry box. Census figures put the median home at 2002, and close to nine in ten are lived in by their owners, mostly in subdivision houses. Builder-grade valves and fittings from that boom are now reaching their limits, and pressure often differs by floor. We find the failed part, and you approve one set price before work begins.',
+    'Kids, laundry and a full house wear out plumbing fast, and in Hebron that shows up as a tank that never settles, a shower head that drips overnight or a seeping laundry box. Census figures put the median home at 2002, and close to nine in ten are lived in by their owners, mostly in subdivision houses. That timing matters, because builder-grade valves and fittings from that boom are now reaching their limits, and pressure often differs by floor. We find the failed part, and you approve one set price before work begins.',
   emergencyParagraph:
-    'If a second-floor toilet floods or a laundry hose bursts, water slips through the subfloor and stains the room under it, spreading hour by hour. Turn off the main and keep grandparents off slick tile. After the October 25 first freeze, a line in an exterior wall can freeze. We handle most same day, Saturdays and Sundays too.',
+    'If a second-floor toilet floods or a laundry hose bursts, water slips through the subfloor and stains the room under it, spreading hour by hour. Turn off the main and keep grandparents off slick tile. Cold weather adds another risk, because after the October 25 first freeze a line in an exterior wall can freeze. We handle most of these calls the same day, Saturdays and Sundays too.',
   commonIntro:
     'Throughout the newer subdivisions around Hebron, these are the clues that usually mean a fix is due.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Hebron',
-        body: 'A large share of houses in Hebron date from the building boom around the turn of the century, and their builder-grade fixtures are now wearing. We renew ballcocks and flappers, rebuild or replace dripping shower and tub valves and fix kitchen faucets that leak around the base. Newer construction can also hide installation shortcuts, like a compression nut that was never fully snugged or a pressure imbalance between floors. Dishwasher and laundry connections round out the work. Common parts ride along, so most calls finish in one stop, and we explain what failed.',
+        body: 'A large share of houses in Hebron date from the building boom around the turn of the century, and their builder-grade fixtures are now wearing. We renew ballcocks and flappers, rebuild or replace dripping shower and tub valves and fix kitchen faucets that leak around the base. Newer construction can also hide installation shortcuts, like a compression nut that was never fully snugged or a pressure imbalance between floors, and we watch for those while we’re at the fixture. Dishwasher and laundry connections round out the work. Because common parts ride along, most calls finish in one stop, and before we leave we explain what failed.',
       },
       {
         title: 'Plumbing Leak Repair in Hebron',
@@ -37,7 +37,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Hebron',
-        body: 'One weak faucet usually means a spout screen clogged with sediment, and cleaning it clears things up. Weak water from every tap points to the service line or a valve supplying the house. A drain that keeps clogging could be the trap or something further along. We work out which, even out pressure between bathrooms and arrange checkups, so the same fault stays gone.',
+        body: 'Low pressure and repeat clogs each have a short list of causes, and the pattern tells us where to look. One weak faucet usually means a spout screen clogged with sediment, and cleaning it clears things up. Weak water from every tap points further back, to the service line or a valve supplying the house. A drain that keeps clogging could be the trap or something further along the line. We work out which it is, even out pressure between bathrooms and arrange checkups, so the same fault stays gone.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover in Hebron?',
-        a: 'Tanks that run or seep, dripping faucets, tub and shower trim, slow drains, pressure trouble and connections for dishwashers or laundry machines. In newer houses we also correct installation shortcuts, like loose fittings, that tend to start leaking years after move-in.',
+        a: 'In Hebron, plumbing repair covers the everyday problems, from tanks that run or seep and dripping faucets to tub and shower trim, slow drains, pressure trouble and the connections for dishwashers or laundry machines. In newer houses we also correct installation shortcuts, like loose fittings, that tend to start leaking years after move-in.',
       },
       {
         q: 'How do you price plumbing repair in Hebron?',
-        a: 'Once we find the cause, you get one fixed figure based on your home and the job. You accept it before any work starts. A new flapper costs a small fraction of a shower valve behind tile, and you always know which one you are buying.',
+        a: 'Once we find the cause, you get one fixed figure based on your home and the job, and you accept it before any work starts. The figure follows the repair, so a new flapper costs a small fraction of a shower valve behind tile, and you always know which one you are buying.',
       },
       {
         q: 'Do you repair toilets in Hebron, or only replace them?',

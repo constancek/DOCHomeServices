@@ -8,7 +8,7 @@ export const wintonHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I live in Winton Terrace or Findlater Gardens. Can I book basement lighting work myself?',
-      a: 'No, because those units are housing authority property. A dead light, a switch that sparks or a fixture that got wet goes to management as a work order. Changing a bulb is fine. Anything wet, buzzing or smelling hot should be reported right away.',
+      a: 'No, because those units are housing authority property. A dead light, a switch that sparks or a fixture that got wet goes to management as a work order instead. Changing a bulb yourself is fine, but anything wet, buzzing or smelling hot should be reported right away.',
     },
     {
       q: 'I own a two-family house in Winton Hills. Who pays for the basement lights?',
@@ -31,7 +31,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Winton Hills',
-        body: 'Basements here are mostly working rooms, so we light them for where people stand and carry things. In a two-family house, the shared laundry gets a strong fixture over the machines and a dedicated light at the foot of the stairs, LED strips over each tenant’s storage shelf end the flashlight hunts, and an even run of ceiling fixtures erases the dark corners. An owner finishing a rec room can add recessed lighting plus a lamp-level accent around seating. Bare joists wire faster than drywall. Most installs are done within a day.',
+        body: 'Basements here are mostly working rooms, so we light them for where people stand and carry things. In a two-family house, the shared laundry gets a strong fixture over the machines and a dedicated light at the foot of the stairs, LED strips over each tenant’s storage shelf end the flashlight hunts, and an even run of ceiling fixtures erases the dark corners. An owner finishing a rec room can add recessed lighting plus a lamp-level accent around seating. Bare joists wire faster than drywall, so an open ceiling speeds things along, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Winton Hills',

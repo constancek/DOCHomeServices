@@ -31,11 +31,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in CUF',
-        body: 'A hillside rental mostly needs sure footing and an entrance people can find. An owner who lives in the house may also want the stonework and trees to show from the street. So we build it in layers, lighting steps and landings first, then lifting a tree or the facade, then grazing whichever old wall deserves it. Nothing should look like a parking garage. On site we choose each spot with you, pin fixtures solidly into the slope, run wire tight along walls and check how it reads after dark.',
+        body: 'A hillside rental mostly needs sure footing and an entrance people can find. An owner who lives in the house may also want the stonework and trees to show from the street. So we build it in layers, lighting steps and landings first, then lifting a tree or the facade, then grazing whichever old wall deserves it, keeping each layer soft enough that nothing looks like a parking garage. On site we choose each spot with you, pin fixtures solidly into the slope, run wire tight along walls and check how it reads after dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in CUF',
-        body: 'Two numbers set the price, how many lights and how much wire reaches them, and we tally both on the climb. Most hillside jobs here hang off a 12-volt transformer, with burial-rated wire and gel-sealed joints, since twist-ons in wet hillside clay rot fast. It plugs into a GFCI receptacle mounted above where snow slides and piles, with room to add stakes. Line-voltage fixtures or a new circuit need a permit from Inspection Bureau, Inc. (IBI), which we file.',
+        body: 'Two numbers set the price, how many lights and how much wire reaches them, and we tally both on the climb. Most hillside jobs here hang off a 12-volt transformer, with burial-rated wire and gel-sealed joints, since twist-ons in wet hillside clay rot fast. The transformer plugs into a GFCI receptacle mounted above where snow slides and piles, with room to add stakes. Line-voltage fixtures or a new circuit go beyond that setup and need a permit from Inspection Bureau, Inc. (IBI), which we file.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const cuf: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost for a house in CUF?',
-        a: 'Light count and wire length decide it; lot size barely figures in. A tall stair climb can run higher than a flat yard twice as wide. We walk up the property, then give one fixed number, and financing is open to homeowners who qualify.',
+        a: 'Light count and wire length decide it; lot size barely figures in, which is why a tall stair climb can run higher than a flat yard twice as wide. We walk up the property, count what it needs, then give one fixed number, and financing is open to homeowners who qualify.',
       },
       {
         q: 'Do LED landscape lights make sense on a hillside lot in CUF?',

@@ -37,7 +37,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Finneytown',
-        body: 'Snaking a root plug makes a hole through it and leaves the roots alive in the joint. They regrow and the lateral closes again on its usual schedule, and a sag keeps collecting debris the same way. Homeowners in Finneytown who pay for the same cabling every so often are paying for a guess. A camera look trades the guess for an answer.',
+        body: 'Snaking a root plug punches a hole through it but leaves the roots alive in the joint, so they regrow and the lateral closes again on its usual schedule, while a sag keeps collecting debris the same way it did before. Homeowners in Finneytown who pay for the same cabling every so often are really paying for a guess about what is wrong down there. A camera look trades that guess for an answer, showing whether roots, a sag or both are behind it.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Sewer Backup Repair',

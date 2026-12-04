@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley furnace repair splits into two jobs. Census figures show about 61% of homes heat with gas, mostly the pre-1940 houses south of Madison Road with the furnace in the basement. Electric heat runs over a third overall and about half in the area with the newer apartment buildings, where the furnace or air handler sits in a closet. Duke Energy Ohio supplies gas and power. We diagnose the furnace first, then you approve the price before any work.',
+    'Furnace repair in Oakley splits into two jobs. Census figures show about 61% of homes heat with gas, mostly the pre-1940 houses south of Madison Road with the furnace in the basement. Electric heat runs over a third overall and about half in the area with the newer apartment buildings, where the furnace or air handler sits in a closet. Duke Energy Ohio supplies both the gas and the power, but the equipment differs from one end of the neighborhood to the other, so we diagnose the furnace first, then you approve the price before any work.',
   emergencyParagraph:
-    'Going by NOAA normals for the CVG station, Oakley’s January nights bottom out around 23F. A house with no furnace at that temperature is rough on babies, older family members and anyone unwell, and pipes can freeze. Basement gas furnace, apartment electric unit or air handler, most Oakley repairs happen the same day, weekends included.',
+    'Going by NOAA normals for the CVG station, January nights in Oakley bottom out around 23F. A house with no furnace at that temperature is rough on babies, older family members and anyone unwell, and pipes can freeze. Whether you have a basement gas furnace, an apartment electric unit or an air handler, most repairs here happen the same day, weekends included.',
   commonIntro:
     'Oakley mixes old houses with basement gas furnaces and newer apartments with electric units in a closet. These calls come up most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Give the simple causes a minute first. Oakley thermostat on heat, decent batteries. Furnace switch up, breaker set, filter clean. Furnace door shut tight, because many models sit dead with it ajar. If one of those brings the heat back, keep your money. Gas smell is different: no switches, no relighting, walk out and call the gas company from the sidewalk. A carbon monoxide alarm empties the house before anything else. When none of that fits, our technician inspects the furnace, explains the problem, gets your approval on the price and watches it through a full heating cycle.',
+        body: 'Around Oakley, give the simple causes a minute first. Check that the thermostat is on heat with decent batteries, the furnace switch is up, the breaker is set and the filter is clean. Make sure the furnace door is shut tight too, because many models sit dead with it ajar. If one of those brings the heat back, keep your money. A gas smell is different: touch no switches, don’t try relighting, and walk out and call the gas company from the sidewalk. A carbon monoxide alarm empties the house before anything else. When none of that fits, our technician inspects the furnace, explains the problem, gets your approval on the price and watches it through a full heating cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Oakley?',
-        body: 'The furnace in front of us decides it. A 1920s Oakley bungalow can have a nearly new furnace, and putting a new igniter or blower capacitor in it is sensible. A cracked heat exchanger can put carbon monoxide into the air your family breathes, so that furnace comes out of service. Flood damage to the gas valve and control board can tip the choice toward replacement as well. You get repair and replacement prices together, and any replacement needs a city mechanical permit, which we pull. A gas bill climbing without colder weather is often the first clue.',
+        body: 'The furnace in front of us decides it, not the house around it. A 1920s bungalow in Oakley can have a nearly new furnace, and putting a new igniter or blower capacitor in it is sensible. A cracked heat exchanger is another story, because it can put carbon monoxide into the air your family breathes, so that furnace comes out of service. Flood damage to the gas valve and control board can tip the choice toward replacement as well. Often the first clue that something is wrong is a gas bill climbing without colder weather. You get repair and replacement prices together, and any replacement needs a city mechanical permit, which we pull.',
       },
     ],
     whyTitle: 'Why Oakley Homeowners and Renters Call Us',
     whyParagraph:
-      'Basement gas furnaces or apartment electric units, Oakley calls get a licensed, background-checked technician, usually the same day. The flat-rate price is settled before we start, and if the repair isn’t right, you don’t pay.',
+      'Whether it’s a basement gas furnace or an apartment electric unit, Oakley calls get a licensed, background-checked technician, usually the same day. The flat-rate price is settled before we start, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Oakley?',
-        a: 'The fault sets the cost, so we find it before we put a number on it. A tripped limit switch on an Oakley apartment electric furnace can be quick. A dead inducer on a basement gas furnace takes more. The flat-rate price is yours to approve first, with no overtime for evenings or weekends.',
+        a: 'The fault sets the cost, so we find it before we put a number on it. A tripped limit switch on an electric furnace in an apartment in Oakley can be quick, while a dead inducer on a basement gas furnace takes more. The flat-rate price is yours to approve first, with no overtime for evenings or weekends.',
       },
       {
         q: 'Should I repair or replace my Oakley furnace?',

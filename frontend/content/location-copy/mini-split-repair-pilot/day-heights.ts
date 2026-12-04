@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Every home Census figures count in Day Heights is a detached house, and the median one went up in 1969, so ductless systems here were added years after the builder left. Most cool or heat one room, often a family-room addition, a garage turned into living space, or the bonus room above it. Outdoor units usually sit on a pad in the side yard with plenty of room to work. You get a diagnosis, then a flat price, and nothing gets replaced until you agree.',
   emergencyParagraph:
-    'July’s normal high is 86F by National Weather Service figures, and rooms over garages run hotter. If the head in one dies with a grandparent, a baby or someone with asthma sleeping there, call us. A wet wall, a scorched smell or a breaker that keeps flipping means switch that breaker off. Most calls get a same-day technician, weekends too.',
+    'July’s normal high is 86F by National Weather Service figures, and rooms over garages run hotter, so if the head in one dies with a grandparent, a baby or someone with asthma sleeping there, call us. A wet wall, a scorched smell or a breaker that keeps flipping points to a fault, and that breaker should be switched off until we arrive. Most calls get a same-day technician, weekends too.',
   commonIntro:
     'Single-family houses from the 1950s through the 1970s fill Day Heights, and the ductless work we do there centers on rooms added later. Four repairs top the list:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Put new cells in the remote and flip it out of fan mode onto cool, heat or dry. Check the panel breaker, plus the disconnect mounted outside by the condenser. The head’s front cover lifts off, and the mesh filters behind it wash in a sink and air-dry. Rake clippings and leaves back from the pad. If a storm knocked the power out, turn the system’s breaker off a moment and then on to reset it. Water dripping, ice on the lines, a code that keeps flashing or a silent outdoor unit need us. We read the code, quote it, and run the system before we pack up.',
+        body: 'Start by putting new cells in the remote and flipping it out of fan mode onto cool, heat or dry. Next check the panel breaker, plus the disconnect mounted outside by the condenser. The head’s front cover lifts off, and the mesh filters behind it wash in a sink and air-dry, while outside you should rake clippings and leaves back from the pad. If a storm knocked the power out, turn the system’s breaker off a moment and then on to reset it. Water dripping, ice on the lines, a code that keeps flashing or a silent outdoor unit are our cue, and we read the code, quote the fix, and run the system before we pack up.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Day Heights',
-        body: 'Most houses in Day Heights were built before 1980, yet the ductless unit in the added room is usually much younger, so trust its label. A clogged condensate line, a fan motor, a sensor, a flare connection seeping refrigerant or a board still in production all get repaired. A compressor that’s quit, a coil with a leak, one breakdown after another or a part the maker dropped are when we price a new system too. You pick between the two quotes. If you replace, our Mini-Split Installation crew takes it from there, county permit included.',
+        body: 'Most houses in Day Heights were built before 1980, yet the ductless unit in the added room is usually much younger, so trust its label rather than the age of the house. A clogged condensate line, a fan motor, a sensor, a flare connection seeping refrigerant or a board still in production all get repaired. When the compressor has quit, the coil leaks, breakdowns come one after another or the maker has dropped the part, we price a new system too, and you pick between the two quotes. If you replace, our Mini-Split Installation crew takes it from there, county permit included.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Mini-Split Repair',

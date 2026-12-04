@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Close to half the housing stock in Kennedy Heights was standing by 1940, per the Census, with a median of 1944. Plenty of it is doubles and small apartment buildings, and a bit more than two households in five rent. That age shows at the service entrance. Masts climb past the eaves on flashing nobody has touched in years, and meter bases on the side walls rust from the bottom up. We inspect the whole entrance and agree a price with you first.',
+    'Close to half the housing stock in Kennedy Heights was standing by 1940, per the Census, with a median of 1944. Plenty of it is doubles and small apartment buildings, and a bit more than two households in five rent. That age shows at the service entrance, where masts climb past the eaves on flashing nobody has touched in years and meter bases on the side walls rust from the bottom up. Since those parts aged together, we inspect the whole entrance and agree a price with you first.',
   emergencyParagraph:
     'A limb that’s levered the mast away from the siding, sparks dancing at the weatherhead or a double with half its rooms dark all count as emergencies. Treat anything on the ground as live, stay well back and tell Duke Energy Ohio. We usually get house-side repairs done the same day you reach us, weekends too.',
   commonIntro:
@@ -33,11 +33,11 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Kennedy Heights',
-        body: 'Branches do their damage by prying. One lands across the line feeding the house, the pole barely flexes, and the mast bends under the load. A windy season gets there gradually. How far it bends is what counts. Far enough, and the mast cracks its roof seal or tears at the clamp holding the line, rain gets in, and the utility won’t reconnect until it’s fixed. Storm repairs on the owner’s side go through homeowner’s insurance, not the utility. After limbs come down in Kennedy Heights, look from the sidewalk to see that the mast stands upright, the weatherhead is tight and the meter box hasn’t moved.',
+        body: 'Branches do their damage by prying. One lands across the line feeding the house, the pole barely flexes, and the mast bends under the load, and a windy season can get there gradually. How far it bends is what counts: far enough, and the mast cracks its roof seal or tears at the clamp holding the line, rain gets in, and the utility won’t reconnect until it’s fixed. Because those repairs are on the owner’s side, they go through homeowner’s insurance, not the utility. After limbs come down in Kennedy Heights, look from the sidewalk to see that the mast stands upright, the weatherhead is tight and the meter box hasn’t moved.',
       },
       {
         title: 'The Utility’s Side and Yours in Kennedy Heights',
-        body: 'The house is where ownership changes. Up to it, the overhead line and the meter are the utility’s. From it, the meter box, cable, riser, weatherhead and pipe are the owner’s. Repair day runs one way. The utility drops service, we finish the electrical repair, normally inside a single day, the inspector visits, and the power is switched back on. Getting the permit filed as you book keeps those steps tight.',
+        body: 'The house is where ownership changes. Up to it, the overhead line and the meter are the utility’s, and from it, the meter box, cable, riser, weatherhead and pipe are the owner’s, which is why both sides have a part on repair day. That day runs in one order: the utility drops service, we finish the electrical repair, normally inside a single day, the inspector visits, and the power is switched back on. Getting the permit filed as you book keeps those steps tight.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Kennedy Heights Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I budget for a mast repair in Kennedy Heights?',
-        a: 'You get one flat rate after the service entrance is inspected. A targeted fix costs well under a full replacement, and the cable and flashing to renew plus the permit fill in the rest. The owner signs off before we start. Qualifying homeowners can use financing.',
+        a: 'You get one flat rate once the service entrance is inspected. A targeted fix costs well under a full replacement, and the cable and flashing that need renewing plus the permit fill in the rest of the figure. The owner signs off before we start, and qualifying homeowners can use financing to spread the cost.',
       },
       {
         q: 'How long will a mast repair in Kennedy Heights keep the power off?',

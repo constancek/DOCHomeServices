@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'For a house in Alexandria, the costly part of a storm is often indoors rather than hanging off the siding. Lightning near the line fries circuit boards, and a falling limb can still rip the meter enclosure loose. Homes here are young for the region, with half of them built after 1994, and nearly all are detached houses their owners live in, Census figures show. That means more electronics to lose. We take pictures of every break and agree a figure with you before tools come out.',
+    'For a house in Alexandria, the costly part of a storm is often indoors rather than hanging off the siding. Lightning near the line fries circuit boards, and a falling limb can still rip the meter enclosure loose. Homes here are young for the region, with half of them built after 1994, and nearly all are detached houses their owners live in, Census figures show, so a nearby strike has more electronics to ruin. Whatever the damage, we take pictures of every break and agree a figure with you before tools come out.',
   emergencyParagraph:
     'Once wind or lightning knocks out a home in Alexandria, the heat pump or furnace quits and so does the sump, just as runoff arrives. A wire lying in a yard or ditch calls for 911 and the utility before anyone phones us. Mornings after stack up, though most homes still see an electrician that day, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Alexandria',
-        body: 'On a hilly lot a broken line can slide down the slope into a backyard, so regard it as hot and herd the kids and the dog indoors. Nobody should tug at boughs lying across it; dial 911 and the utility, and save the electrician for after. A portable generator earns its place on the driveway, set clear of windows and the garage door, feeding the freezer through its own lead. Joined to a wall socket or the breaker box with no transfer switch, it energises the overhead wire where a crew could be working. Should the main snap off twice, stop. Report meter trouble before the chainsaw comes out.',
+        body: 'On a hilly lot a broken line can slide down the slope into a backyard, so regard it as hot and herd the kids and the dog indoors. Nobody should tug at boughs lying across it, so dial 911 and the utility, and save the electrician for after. A portable generator earns its place on the driveway, set clear of windows and the garage door, feeding the freezer through its own lead. Joined to a wall socket or the breaker box with no transfer switch, it energizes the overhead wire where a crew could be working. Inside, should the main snap off twice, stop resetting it. And report meter trouble before the chainsaw comes out, so the repair gets in line early.',
       },
       {
         title: 'Surge Damage After a Storm in Alexandria',

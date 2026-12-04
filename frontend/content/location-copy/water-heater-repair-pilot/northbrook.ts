@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'A Northbrook water heater that quits usually needs one part, and it usually sits in a 1960s or 1970s basement or garage. The median house here dates from 1970 by Census count, so the tank itself is often a later swap while the shutoff valves and flue pipe beside it stayed original, and valves that old like to stick. Roughly one home in six is in an apartment building, with the tank tucked into a closet. You hear what broke and what it costs before we unbolt anything.',
+    'A water heater in Northbrook that quits usually needs one part, and it usually sits in a 1960s or 1970s basement or garage. The median house here dates from 1970 by Census count, so the tank itself is often a later swap while the shutoff valves and flue pipe beside it stayed original, and valves that old like to stick. Roughly one home in six is in an apartment building, with the tank tucked into a closet. You hear what broke and what it costs before we unbolt anything.',
   emergencyParagraph:
-    'A tank dumping water: close the cold supply valve above it, then the gas valve or breaker. Gas smell or carbon monoxide alarm: get everyone outside, flip nothing, relight nothing, and ring the gas company from the yard. Most Northbrook homes see us that day, weekends too, which counts with a newborn, frail parent or someone sick.',
+    'When the tank is dumping water, close the cold supply valve above it, then the gas valve or breaker. A gas smell or a carbon monoxide alarm means getting everyone outside, flipping nothing, relighting nothing, and ringing the gas company from the yard. We reach most homes in Northbrook that day, weekends too, which counts when the house holds a newborn, a frail parent or someone sick.',
   commonIntro:
     'In Northbrook the calls lean toward 1960s and 1970s houses, with a share of apartment closets. Worth a call:',
   localFaqs: [
     {
       q: 'Which office handles a water heater permit in Northbrook?',
-      a: 'Northbrook sits in unincorporated Colerain Township, so plumbing permits come from Hamilton County Public Health. Colerain also hands out zoning certificates for most projects, and nobody has confirmed whether a straight tank swap needs one. That paperwork is ours to sort out on a replacement. Fixing the heater already in place, say a new thermocouple, gets priced right there.',
+      a: 'Northbrook sits in unincorporated Colerain Township, so plumbing permits come from Hamilton County Public Health. Colerain also hands out zoning certificates for most projects, and nobody has confirmed whether a straight tank swap needs one, so on a replacement we sort out that paperwork ourselves. A repair to the heater already in place, say a new thermocouple, is simpler, and it gets priced right there.',
     },
     {
       q: 'I rent in Northbrook and the hot water is out. Who fixes it?',
@@ -29,7 +29,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some cold showers fix themselves. Three people bathing in a row can drain a tank, and it simply needs a while to catch up. See if somebody nudged the dial. With an electric unit, look at the panel for a flipped breaker. A gas tank whose pilot blew out can be relit off the printed instructions, as long as nothing smells of gas and its valve is open. We are worth calling for a puddle, brown or sulfur-scented hot water, rumbling as sediment boils, or a pilot that keeps dying. You get the diagnosis and a price, and nothing happens until you agree.',
+        body: 'Some cold showers fix themselves. Three people bathing in a row can drain a tank, and it simply needs a while to catch up. If that isn’t it, see whether somebody nudged the dial. With an electric unit, look at the panel for a flipped breaker, and with a gas tank whose pilot blew out, relight it from the printed instructions, as long as nothing smells of gas and its valve is open. Call us for a puddle, brown or sulfur-scented hot water, rumbling as sediment boils, or a pilot that keeps dying. You get the diagnosis and a price, and nothing happens until you agree.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Northbrook?',
@@ -46,7 +46,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Is a Northbrook water heater worth fixing, or is it time for a new one?',
-        a: 'Fix it when a single part failed and the floor beneath stays dry. The sticker tells you its age, and plenty of Northbrook tanks are far younger than their houses. A shell that leaks rules out repair. Anything in between, we put both prices on paper.',
+        a: 'Fix it when a single part failed and the floor beneath stays dry. The sticker tells you its age, which matters because plenty of Northbrook tanks are far younger than their houses. A shell that leaks rules out repair altogether. For anything in between, we put both prices on paper so you can compare them.',
       },
       {
         q: 'Why does my Northbrook hot water run out so fast?',

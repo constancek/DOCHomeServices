@@ -27,7 +27,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Cleves',
-        body: 'When a fixture starts flickering, goes yellow or just looks tired, changing it does more for a room in Cleves than paint. If a light has gone dark, rule out the easy stuff first by trying another bulb, cycling the switch and checking the breaker, and make sure any dimmer on the circuit is sold for LED loads. With the old one off, we check how the box is fastened, how the wire ends look and whether a ground is present. Weak spots get corrected to code, the new fixture goes up square, and the switch test happens with you watching.',
+        body: 'When a fixture starts flickering, goes yellow or just looks tired, changing it does more for a room in Cleves than paint. A light that has gone fully dark deserves a quick check first: try another bulb, cycle the switch and check the breaker, and make sure any dimmer on the circuit is sold for LED loads. Once the old fixture is off, we check how the box is fastened, how the wire ends look and whether a ground is present. Weak spots get corrected to code, the new fixture goes up square, and the switch test happens with you watching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Cleves',
@@ -40,7 +40,7 @@ export const cleves: LocationServiceCopy = {
     ],
     whyTitle: 'Why Families in Cleves Choose Us for Light Fixtures',
     whyParagraph:
-      'Before we hang anything in Cleves, a licensed electrician pokes into the box, tests for a ground and checks the feed. Then the fixture is fastened to a suitable box, connected to code and billed at the agreed price.',
+      'Before we hang anything in Cleves, a licensed electrician opens the box, tests for a ground and checks the feed, because those decide what the box can safely carry. Then the fixture is fastened to a suitable box, connected to code and billed at the agreed price.',
     sharedFaqs: [
       {
         q: 'How do you price a light fixture job in Cleves?',

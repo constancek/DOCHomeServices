@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'Over half of Monroe is housing from this century: Census figures count 53.3% of homes built in 2000 or later, with 60.8% on gas heat. That puts most of our autumn checkups in front of a builder-grade gas furnace in a basement or utility closet, often the original. On those we hunt for early wear, like a glazed igniter or a blower bearing starting to growl. Electric heat covers a big slice too, heat pumps among it. Quote first, and an honest pass when nothing’s wrong.',
+    'Over half of Monroe is housing from this century: Census figures count 53.3% of homes built in 2000 or later, with 60.8% on gas heat. That puts most of our autumn checkups in front of a builder-grade gas furnace in a basement or utility closet, often the original. On those we hunt for early wear, like a glazed igniter or a blower bearing starting to growl. Electric heat covers a big slice of homes too, heat pumps among them. Whichever you have, the quote comes first, and you get an honest pass when nothing’s wrong.',
   commonIntro:
     'Across the newer subdivisions on both sides of the county line, owners in Monroe tend to call us for a checkup after noticing:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Monroe',
-        body: 'Our tech slides out the filter and fits a fresh one if it’s loaded. The blower housing comes open so the wheel and motor can be inspected and brushed clean. We test the thermostat and snug the board terminals. The limit switch gets tripped on purpose, and the flame sensor and pressure switch are proven. Then the burners light so we can watch the igniter and the flame pattern. A camera or mirror goes over the heat exchanger for cracks, and the PVC or metal vent is followed outside. A full cycle runs before we pack up. Any repair is priced, and nothing is replaced unless you sign off.',
+        body: 'Our tech starts by sliding out the filter and fitting a fresh one if it’s loaded. Next the blower housing comes open so the wheel and motor can be inspected and brushed clean, and then we test the thermostat and snug the board terminals. The safeties come after that: the limit switch gets tripped on purpose, and the flame sensor and pressure switch are proven. With those confirmed, the burners light so we can watch the igniter and the flame pattern, a camera or mirror goes over the heat exchanger for cracks, and the PVC or metal vent is followed outside. A full cycle runs before we pack up. Any repair is priced, and nothing is replaced unless you sign off.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For builder equipment with no history, a house you just took over, or a new whine, clunk or short cycling, a visit is money well spent in Monroe. Same for a burnt-dust smell that lingers for days. A furnace that had a professional service last fall and behaves fine can sit this one out. Stone cold already means Furnace Repair, not us on a tune-up. If we’ve already documented a split heat exchanger, keep that cash for the new furnace. Heat pump houses want heat pump service. On your own: a fresh filter when the old one greys, and clear registers. Annually is the right rhythm.',
+        body: 'A visit is money well spent in Monroe for builder equipment with no history, a house you just took over, or a new whine, clunk or short cycling, and the same goes for a burnt-dust smell that lingers for days. A furnace that had a professional service last fall and behaves fine can sit this one out. If it is stone cold already, that calls for Furnace Repair rather than us on a tune-up, and if we’ve already documented a split heat exchanger, keep that cash for the new furnace. Heat pump houses want heat pump service instead. Between visits, put in a fresh filter when the old one grays and keep the registers clear, and book the service annually, which is the right rhythm.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Monroe',
-        body: 'Gas furnaces make up the larger share in Monroe, and for those the inducer, burners, igniter, flame rod, gas valve fitting, heat exchanger and vent pipe are all checked. Plenty of homes here are electric, though many of those run a heat pump. A straight electric furnace has its elements and sequencers metered, its wiring inspected and its airflow measured so nothing overheats.',
+        body: 'Gas furnaces make up the larger share in Monroe, and for those the inducer, burners, igniter, flame rod, gas valve fitting, heat exchanger and vent pipe are all checked. Plenty of homes here are electric, though many of those run a heat pump rather than an electric furnace. Where a straight electric furnace does the heating, its elements and sequencers are metered, its wiring inspected and its airflow measured so nothing overheats.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a furnace checkup run me in Monroe?',
-        a: 'A single flat number, given before anything is touched. Gas versus electric, a basement versus a cramped closet, and what the inspection reveals all move it. A part that needs replacing is quoted on its own line, and you can say no. No overtime on weekends.',
+        a: 'A single flat number, given before anything is touched. Gas versus electric, a basement versus a cramped closet, and what the inspection reveals all move it. A part that needs replacing is quoted on its own line, and you can say no to it. A weekend visit costs the same as a weekday one, with no overtime added.',
       },
       {
         q: 'What time of year is best for furnace maintenance in Monroe?',

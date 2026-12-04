@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'In Ludlow, about three in five homes went up in 1939 or earlier, according to Census figures, and plenty are attached houses that share a wall with the neighbors. A mast on a house that old often runs up through the roof, its flashing and cable exposed to the weather for generations. Rain that slips past a worn weatherhead can find the meter long before anyone spots it. We inspect the full entrance and settle a firm price before starting.',
   emergencyParagraph:
-    'Sparks at the weatherhead, a mast dragged off the wall by a falling branch or lights out across half the house need a quick response. Give any fallen wire a wide berth, since it may still be live, and report it to Duke Energy Kentucky. Damage to the homeowner’s equipment usually gets a same-day visit, Saturdays and Sundays included.',
+    'Sparks at the weatherhead, a mast dragged off the wall by a falling branch or lights out across half the house need a quick response. Until help arrives, give any fallen wire a wide berth, since it may still be live, and report it to Duke Energy Kentucky so the line can be dealt with on their side. Damage to the homeowner’s equipment usually gets a same-day visit, Saturdays and Sundays included.',
   commonIntro:
     'On the older detached and attached houses along these streets, mast trouble usually shows up in one of these ways:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Ludlow',
-        body: 'After a storm drops branches, look from the sidewalk at where the wires reach the house. Check that the pipe is still vertical, the weatherhead is tight against the wall and the meter box sits flat. Those spots give, because a limb on the drop wires pulls at the house end long before the pole moves. Wind can work a mast loose more gradually. Once the pipe bends, the roof flashing or wire anchor opens, rain gets in and the utility holds off on reconnecting until it’s fixed. Damage to the homeowner’s equipment is an insurance matter, not a utility one. Storms cause most of our mast calls.',
+        body: 'Storms cause most of our mast calls, so after one drops branches, look from the sidewalk at where the wires reach the house. Check that the pipe is still vertical, the weatherhead is tight against the wall and the meter box sits flat. Those spots give first, because a limb on the drop wires pulls at the house end long before the pole moves, and wind can work a mast loose more gradually. Once the pipe bends, the roof flashing or wire anchor opens, rain gets in and the utility holds off on reconnecting until it’s fixed. Damage to the homeowner’s equipment is an insurance matter, not a utility one.',
       },
       {
         title: 'The Utility’s Side and Yours in Ludlow',
-        body: 'Think of the attachment point on your wall as the property line. The drop wires back to the pole and the meter itself are the utility’s, while the weatherhead, mast, riser, cable and meter box are yours. A typical job runs disconnect, a day of our electrical work, inspection and reconnect. We file the permit and request the inspection as soon as you book, because the power stays off until the inspector approves.',
+        body: 'Think of the attachment point on your wall as the property line. The drop wires back to the pole and the meter itself are the utility’s, while the weatherhead, mast, riser, cable and meter box are yours, so repairs on that side fall to you and us. A typical job runs in four steps: disconnect, a day of our electrical work, inspection and reconnect. We file the permit and request the inspection as soon as you book, because the power stays off until the inspector approves.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'How often do storms damage service masts?',
-        a: 'More often than anything else does. A branch on the drop wires drags the mast sideways, which can loosen the flashing and let rain run down the cable into the meter. Wind can lever a mast over more slowly. Storm damage to your side goes through insurance, and the utility isn’t part of it.',
+        a: 'More often than anything else does. A branch on the drop wires drags the mast sideways, which can loosen the flashing and let rain run down the cable into the meter, while wind can lever a mast over more slowly. Either way, storm damage to your side goes through insurance, and the utility isn’t part of it.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Greenhills was built in stages, from the federal townhome rows of the late 1930s to the postwar houses that make up most of the village, and Census figures put the median home at 1955. That means many masts here still carry original entrance cable and flashing with decades of weather on them. Townhome rows add one more step, since work on a shared exterior may need an association’s approval first. We inspect the whole entrance and set the price with you before work starts.',
   emergencyParagraph:
-    'A mast levered off the siding by a limb, a weatherhead throwing sparks or a house with half its rooms dark is an emergency. Back away from any wire that’s down, because it may still be live, and let Duke Energy Ohio deal with it. We put the house end right the same day on most calls, weekends too.',
+    'A mast levered off the siding by a limb, a weatherhead throwing sparks or a house with half its rooms dark is an emergency. Back away from any wire that’s down, because it may still be live, and let Duke Energy Ohio deal with the line itself. The house end is our part, and we put it right the same day on most calls in Greenhills, weekends too.',
   commonIntro:
     'In the townhome rows and the postwar streets alike, one of these four usually tells an owner in Greenhills that the mast has a problem.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Greenhills',
-        body: 'Storm damage is behind most of the masts we fix in Greenhills. Branches that catch the overhead wires put the strain on the house end, so the mast folds before the pole moves, and a gusty week does the same at a slower pace. The bend splits the seal on the roof boot and loosens the hook the wires hang from. Then rain gets in, and Duke won’t restore power until that’s sorted. Claims for your side belong with your house insurance, not Duke. Afterward, check from the front walk for a plumb mast, a weatherhead tight to the wall and a meter box that hasn’t tipped.',
+        body: 'Storm damage is behind most of the masts we fix in Greenhills. Branches that catch the overhead wires put the strain on the house end, so the mast folds before the pole moves, and a gusty week does the same at a slower pace. As it bends, it splits the seal on the roof boot and loosens the hook the wires hang from, which lets rain in, and Duke won’t restore power until that’s sorted. Claims for your side belong with your house insurance, not Duke. Afterward, check from the front walk for a plumb mast, a weatherhead tight to the wall and a meter box that hasn’t tipped.',
       },
       {
         title: 'The Utility’s Side and Yours in Greenhills',
@@ -50,7 +50,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'How long is the power off for a mast repair in Greenhills?',
-        a: 'Our electrical work on most jobs is a single day. Duke’s shutoff, the village inspection and Duke’s turn-on set the real calendar, because the power stays off until the inspector signs. Filing the permit at booking gets that inspection on the schedule early, which keeps the wait short.',
+        a: 'Our electrical work on most jobs is a single day. Duke’s shutoff, the village inspection and Duke’s turn-on set the real calendar, because the power stays off until the inspector signs. To keep that wait short, we file the permit at booking, which gets the inspection on the schedule early.',
       },
       {
         q: 'Do storms cause most service mast damage?',

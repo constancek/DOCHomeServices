@@ -35,7 +35,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Westwood',
-        body: 'Warm air climbs. In a three-story walk-up the top unit gets more than its share, and in a postwar house it hangs at the ceiling of the front room. When the heat kicks on for the season, flip the blades to their winter direction and leave them on the slowest setting. That warmth slides down the walls with no breeze on anyone, rooms feel even, and the heat pump or electric furnace has an easier time of it.',
+        body: 'Warm air climbs, so in a three-story walk-up the top unit gets more than its share, and in a postwar house it hangs at the ceiling of the front room. A fan can bring it back down. When the heat kicks on for the season, flip the blades to their winter direction and leave them on the slowest setting, and that warmth slides down the walls with no breeze on anyone. Rooms feel even, and the heat pump or electric furnace has an easier time of it.',
       },
     ],
     whyTitle: 'Why Property Owners in Westwood Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a ceiling fan installation run in Westwood?',
-        a: 'The figure is flat and comes once we’ve had the canopy down and seen the box, and work waits for your OK. Four things shift it here, namely swapping the box, the ceiling height, new wire or a new switch, and an outdoor fan. Building owners can have it per apartment, and qualifying homeowners can finance it.',
+        a: 'The figure is flat and comes once we’ve had the canopy down and seen the box, and work waits for your OK. Four things shift it here, namely swapping the box, the ceiling height, new wire or a new switch, and an outdoor fan. Building owners can have it priced per apartment, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can a fan safely hang from a high ceiling in Westwood?',

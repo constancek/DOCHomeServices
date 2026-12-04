@@ -31,7 +31,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Bridgetown',
-        body: 'Not every house in Bridgetown needs a panel unit. If the only electronics you care about are a television and a desktop, two well-made outlet strips handle it, and we’ll tell you that before booking anything. Where the house runs central air and a furnace, the laundry and kitchen appliances have control boards, and the office and doorbell live on Wi-Fi, the panel device is worth it, and the strips remain at the TV and computer. Dimming or tripping that repeats can be a loose wire or a worn breaker, and we chase that down first. A strip that has stopped a big surge may be used up.',
+        body: 'Not every house in Bridgetown needs a panel unit. If the only electronics you care about are a television and a desktop, two well-made outlet strips handle it, and we’ll tell you that before booking anything. Where the house runs central air and a furnace, the laundry and kitchen appliances have control boards, and the office and doorbell live on Wi-Fi, the panel device is worth it, and the strips remain at the TV and computer. If what you’ve noticed is dimming or tripping that repeats, it can be a loose wire or a worn breaker rather than surges, and we chase that down first. Old strips deserve replacing too, since one that has stopped a big surge may be used up.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Bridgetown',

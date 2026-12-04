@@ -103,12 +103,15 @@ export default function PlumbingRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Plumbing repair across {site.serviceArea} usually means a running toilet, a slow
-            drain, a dripping fixture or pressure that dropped. In homes from the 1920s to the
-            1950s, galvanized supply lines close up with corrosion, and weak flow at every tap
-            is often the first sign. Greater Cincinnati Water Works reports 126 to 140 mg/L of
-            hardness, which leaves scale on faucet cartridges and toilet fill valves. If one
-            faucet runs weak, clean its aerator first. Otherwise we find what failed and you
-            approve a flat rate first.
+            drain, a dripping fixture or pressure that dropped, and both the pipes and the water
+            have a hand in it. In homes from the 1920s to the 1950s, galvanized supply lines
+            close up with corrosion, and weak flow at every tap is often the first sign. The
+            water does its share at the fixtures themselves: Greater Cincinnati Water Works
+            reports 126 to 140 mg/L of hardness, which leaves scale on faucet cartridges and
+            toilet fill valves until they stick or run. That same scale collects in aerators, so
+            when only one faucet runs weak, clean its aerator first, since that is the easy fix.
+            If the problem is anywhere else, we find what failed, and you approve a flat rate
+            before the repair.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -116,10 +119,11 @@ export default function PlumbingRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A broken supply line or an overflowing toilet can soak the ceiling below, and the
-            damage widens every hour, while wet floors are a fall risk for older relatives. The
-            National Weather Service puts the normal first freeze around October 25, after which
-            pipes in outside walls can freeze. Most repairs are handled the same day, weekends
-            included.
+            damage widens every hour, while the wet floors it leaves are a fall risk for older
+            relatives. Cold weather brings its own risk: the National Weather Service puts the
+            normal first freeze around October 25, after which pipes in outside walls can
+            freeze. Since every hour counts with these, most repairs are handled the same day,
+            weekends included.
           </p>
         </MainWithSidebar>
       </section>
@@ -128,7 +132,7 @@ export default function PlumbingRepairPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/plumbing-repair-signs.webp)' }}
             role="img"
             aria-label="Plumber diagnosing a plumbing problem"
@@ -180,16 +184,17 @@ export default function PlumbingRepairPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Unlike many plumbers, we do not rush through the job. We take time to explain what went
-              wrong, what needs repair, and how to prevent future issues. That transparency is is one of
-              the reasons homeowners across {site.serviceArea} keep choosing us. Every home is
-              different, too: older homes may have galvanized pipes or outdated fixtures, while newer
-              builds can have pressure imbalances or installation flaws. We are trained to spot and
-              fix both.
+              Unlike many plumbers, we do not rush through the job. We take time to explain what
+              went wrong, what needs repair, and how to prevent future issues, and that
+              transparency is one of the reasons homeowners across {site.serviceArea} keep
+              choosing us. Those explanations differ from house to house, because every home is
+              different: older homes may have galvanized pipes or outdated fixtures, while newer
+              builds can have pressure imbalances or installation flaws. We are trained to spot
+              and fix both.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Plumber explaining a repair to a homeowner"
@@ -224,7 +229,7 @@ export default function PlumbingRepairPage() {
             homes with leaks can waste tens of thousands of gallons of water. Our team uses advanced
             detection tools to find the source fast, preventing water damage and mold growth. Whether
             the leak is under your slab, behind drywall, or hidden in a ceiling, we{' '}
-            <Link href="/services/leak-detection" className="font-semibold text-pink-600 underline hover:text-pink-700">
+            <Link href="/services/leak-detection-repair" className="font-semibold text-pink-600 underline hover:text-pink-700">
               locate it accurately
             </Link>{' '}
             and repair it efficiently.
@@ -232,10 +237,11 @@ export default function PlumbingRepairPage() {
 
           <h2 className="mt-10 section-title text-brand-700">Our Supplementary Plumbing Solutions</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            We also help with fixture replacements, water-pressure balancing, and preventive
-            maintenance to extend the life of your entire plumbing system. Routine maintenance visits
-            from our licensed plumbers catch small issues before they become major repairs, saving
-            you time, stress, and money in the long run.
+            We also help with fixture replacements, water-pressure balancing and preventive
+            maintenance that extends the life of your whole plumbing system. On those routine
+            visits our licensed plumbers catch small issues, like a weeping valve or a slow
+            drain, before they grow into major repairs, which saves you money and the hassle of
+            a bigger job later.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">Other Plumbing Services We Offer</h2>
@@ -258,11 +264,11 @@ export default function PlumbingRepairPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Fluctuating water pressure, strange odors, or higher-than-usual water bills can all be
-            signs of a deeper problem. Our experts inspect your whole system, explain the cause, and
-            offer the most cost-effective solution, whether that is a quick fix or a partial line
-            installation. From appliance repair to a leaking main line, {site.name} has you covered
-            with friendly, knowledgeable service.
+            Fluctuating water pressure, strange odors, or higher-than-usual water bills can all
+            be signs of a deeper problem somewhere in the pipes. Our plumbers inspect your whole
+            system, explain the cause, and offer the most cost-effective solution, whether that
+            is a quick fix or a partial line installation. From appliance repair to a leaking
+            main line, {site.name} handles the job with friendly, knowledgeable service.
           </p>
 
           {/* Why us */}
@@ -304,8 +310,8 @@ export default function PlumbingRepairPage() {
               Schedule Your Plumbing Repair Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Fast scheduling, clear communication, and repairs built to last. Call now or request a
-              estimate.
+              We schedule fast, explain clearly what we find and build repairs to last, so call
+              now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

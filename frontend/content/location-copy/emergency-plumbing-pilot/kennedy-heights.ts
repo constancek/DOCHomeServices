@@ -4,7 +4,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'Up on the ridge in Kennedy Heights, many plumbing emergencies start in houses built before the Second World War. The typical home dates from 1944 and close to half were built before 1940, Census figures show, with doubles, small apartment buildings and single houses mixed along the same ridge streets. Roughly four in ten households rent, so landlords and tenants call as often as owners. We get the water stopped, then you approve a fixed price before any repair.',
   emergencyParagraph:
-    'A double or a fourplex turns one cracked line into two or three households’ problem, as water works down through the floor. Sewage backing into a tub where kids bathe is just as pressing. Old supply pipe on an outside wall splits when nights drop below freezing. We send a plumber the same day on most calls, Sundays too.',
+    'Old supply pipe on an outside wall splits when nights drop below freezing, and in a double or a fourplex one cracked line becomes two or three households’ problem as water works down through the floor. Sewage backing into a tub where kids bathe is just as pressing. We send a plumber the same day on most calls, Sundays too.',
   commonIntro:
     'In the prewar doubles, fourplexes and single houses up on the ridge, these four calls come in most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'How quickly can an emergency plumber reach Kennedy Heights?',
-      a: 'On most calls the same day, including weekends. The neighbourhood sits close to Pleasant Ridge, Madisonville and Silverton, which are all regular stops for our plumbers. Shut the main while you wait, and we’ll stay on the phone to help you find it if needed.',
+      a: 'On most calls the same day, including weekends, since the neighborhood sits close to Pleasant Ridge, Madisonville and Silverton, which are all regular stops for our plumbers. Shut the main while you wait, and we’ll stay on the phone to help you find it if needed.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Kennedy Heights',
-        body: 'Shared drains in older multi-unit buildings mean one blockage can flood several households at once, so sewage rising in a tub or the lowest drain is a call we hurry on. When every fixture slows together, the trouble is in the main, and after clearing it we send a camera through if it keeps returning. A heater dripping from its tank, or one that has gone cold, gets repaired or swapped the same day where possible. We also handle toilets that won’t shut off. Making the building safe comes first, and the permanent repair follows.',
+        body: 'Shared drains in older multi-unit buildings mean one blockage can flood several households at once, so sewage rising in a tub or the lowest drain is a call we hurry on. When every fixture slows together, the trouble is in the main, and after clearing it we send a camera through if it keeps returning. A heater dripping from its tank, or one that has gone cold, gets repaired or swapped the same day where possible, and toilets that won’t shut off are on our list as well. In every case, making the building safe comes first, and the permanent repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Kennedy Heights',
-        body: 'Closing the main valve matters most, and in prewar houses here it tends to hide low on the wall where the service pipe pokes in. Tenants who can’t get to it should turn the small valve behind the toilet or under the sink and tell the landlord. Hold off on flushing, keep little ones and pets back from any sewage, and if you smell gas, go outside before phoning the gas utility or 911. We’ll coach you through it.',
+        body: 'Closing the main valve matters most, and in prewar houses here it tends to hide low on the wall where the service pipe pokes in. Tenants who can’t get to it should turn the small valve behind the toilet or under the sink and tell the landlord. With the water stopped, hold off on flushing and keep little ones and pets back from any sewage. A gas smell changes the order, so go outside before phoning the gas utility or 911. If any of those steps leaves you unsure, we’ll coach you through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Call Us for Emergency Plumbing',

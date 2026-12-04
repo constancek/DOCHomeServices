@@ -31,11 +31,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Montgomery',
-        body: 'Tall trees and a cold roof both mean ladder work, and that belongs to our crew rather than your family. First comes a consultation and estimate on site, then a design for approval, then the install, and most homes are a single day. Attachments are fixed firmly enough to stay put through snow and ice, the ones up in the tree limbs included. NOAA counts about 100 nights a year at or below freezing at CVG, and an iced roof halts safe work, so reserve early. Our calendar fills from November.',
+        body: 'Tall trees and a cold roof both mean ladder work, and that belongs to our crew rather than your family. The process starts with a consultation and estimate on site, then a design for approval, then the install, which takes a single day for most homes. Attachments are fixed firmly enough to stay put through snow and ice, the ones up in the tree limbs included. Getting on the schedule early counts for a lot here, since NOAA counts about 100 nights a year at or below freezing at CVG and an iced roof halts safe work, so reserve early, because our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Montgomery',
-        body: 'Roof, trees and drive together pull more than one circuit should carry, so the load is spread across several and every outdoor run stays on GFCI protection. Connections are weather-rated. If one part of the display drops out, push reset on the GFCI outlet and check the breaker. We take care of in-season fixes, and the takedown date is picked when you book the install.',
+        body: 'Roof, trees and drive together pull more than one circuit should carry, so the load is spread across several and every outdoor run stays on GFCI protection, with weather-rated connections at each joint. If one part of the display drops out anyway, push reset on the GFCI outlet and check the breaker before anything else. Anything those two steps don’t cure is ours to fix during the season, and the takedown date is picked when you book the install, so the end of the season is already on the calendar.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'When is the best time to book holiday lights in Montgomery?',
-        a: 'Early fall. Our November dates fill up, and once ice sets in on the roof the work stops. Most homes are a single day. The takedown goes on the schedule at booking, so you already know when the lights will come down.',
+        a: 'Early fall, because our November dates fill up and once ice sets in on the roof the work stops. Most homes are a single day, and the takedown goes on the schedule at booking, so you already know when the lights will come down.',
       },
       {
         q: 'Why have a pro install holiday lights in Montgomery?',

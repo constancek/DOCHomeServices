@@ -29,15 +29,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in North College Hill',
-        body: 'Light damage on a straight mast, such as a slipped strap, a weatherhead whose seal has dried or flashing gone thin, takes a targeted repair and nothing more. Conduit that a storm has bent, rusted out or snapped is replaced, and cable whose jacket has split or turned chalky comes out with it. Mid-century houses in North College Hill often still have that cable. Our electrician checks the panel and meter socket before any plan is written, so the new parts match how the house was built. Worn indoor wiring leads to a talk with the owner about home rewiring.',
+        body: 'Light damage on a straight mast, such as a slipped strap, a weatherhead whose seal has dried or flashing gone thin, takes a targeted repair and nothing more. Conduit that a storm has bent, rusted out or snapped is replaced, and cable whose jacket has split or turned chalky comes out with it, which matters here because mid-century houses in North College Hill often still have that cable. Before any plan is written, our electrician checks the panel and meter socket, so the new parts match how the house was built. If that check turns up worn indoor wiring, it leads to a talk with the owner about home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in North College Hill',
-        body: 'Storm calls top our list in North College Hill. A heavy branch draped over the drop leaves the pole standing and drags the mast toward the street. Gusts can work it over too. The test is whether that lean has split the seal around the roof hole or pried at the drop’s bracket. If it has, rain works its way in, and the utility holds the power off until our repair is finished. For storm damage on the homeowner’s side, talk to your insurance company. When the skies clear, take a look from the curb that the pipe is upright and the meter box is snug to the siding.',
+        body: 'Storm calls top our list in North College Hill. A heavy branch draped over the drop leaves the pole standing and drags the mast toward the street, and steady gusts can work it over too. The test is whether that lean has split the seal around the roof hole or pried at the drop’s bracket. If it has, rain works its way in, and the utility holds the power off until our repair is finished. Because that damage sits on the homeowner’s side, it is a matter for your insurance company. When the skies clear, take a look from the curb that the pipe is upright and the meter box is snug to the siding.',
       },
       {
         title: 'The Utility’s Side and Yours in North College Hill',
-        body: 'Ownership is split at the bracket. The utility has its wires up to that point and the meter, while the owner has the mast, the weatherhead on top, the riser, the cable inside and the box the meter plugs into. A job runs in order, with the disconnect, a day of our work, the inspection and then the reconnect. Permit and inspection are both arranged on the day you call.',
+        body: 'Ownership is split at the bracket. The utility has its wires up to that point and the meter, while the owner has the mast, the weatherhead on top, the riser, the cable inside and the box the meter plugs into. Because both sides are involved, a job runs in order: the disconnect, a day of our work, the inspection and then the reconnect. To keep that sequence moving, the permit and inspection are both arranged on the day you call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Do storms cause most bent masts in North College Hill?',
-        a: 'They do. When a branch lands on the drop, it can lever the mast out of plumb, open the flashing around the roof and send rain down inside the cable. Steady wind leans masts too, just slowly. If the storm damaged your side, take it up with your insurer.',
+        a: 'They do. When a branch lands on the drop, it can lever the mast out of plumb, open the flashing around the roof and send rain down inside the cable. Steady wind leans masts too, just slowly. If the storm damaged your side, that is worth taking up with your insurer.',
       },
     ],
   },

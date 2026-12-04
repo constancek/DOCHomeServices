@@ -12,7 +12,7 @@ export const loveland: LocationServiceCopy = {
     },
     {
       q: 'Is there extra review for a porch light in downtown Loveland?',
-      a: 'Interior lights are inside work. The historic district around downtown has its own Historic Preservation and Planning Commission, so before we mount an exterior light on a house there, we check with the city first. Electrical permits in Loveland are inspected by Inspection Bureau, Inc. (IBI).',
+      a: 'There can be. Interior lights are inside work, but the historic district around downtown has its own Historic Preservation and Planning Commission, so before we mount an exterior light on a house there, we check with the city first. Either way, electrical permits in Loveland are inspected by Inspection Bureau, Inc. (IBI).',
     },
     {
       q: 'Can I ask for a fixture upgrade in an apartment I rent in Loveland?',
@@ -31,7 +31,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Loveland',
-        body: 'Lots of houses in Loveland still wear the brass, etched glass and frosted globes picked by the builder, and changing a few of them can make the whole floor look newer. If one simply stopped working, swap in a bulb you trust, check the switch and the breaker, and look at whether the dimmer says LED on it. With the old unit lowered, we check the screws holding the box, the condition of each wire end and whether bare copper ground is available. Code gaps get corrected. Then the new fixture is fastened, connected and run through its switch.',
+        body: 'Lots of houses in Loveland still wear the brass, etched glass and frosted globes picked by the builder, and changing a few of them can make the whole floor look newer. If one has simply stopped working, swap in a bulb you trust, check the switch and the breaker, and look at whether the dimmer says LED on it. When a fixture does come down, we check the screws holding the box, the condition of each wire end and whether bare copper ground is available, and any code gaps we find get corrected. Only then is the new fixture fastened, connected and run through its switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Loveland',
@@ -39,7 +39,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Loveland',
-        body: 'Fixtures now ship ready for LED bulbs, which give an even glow on modest electric use, run cool and almost never need replacing. In Loveland, big open kitchens work best with general ceiling light plus pendants over the counter where you chop. Family rooms like layers, a ceiling light plus sconces, and a two-story stair needs light that reaches each tread.',
+        body: 'Fixtures now ship ready for LED bulbs, which give an even glow on modest electric use, run cool and almost never need replacing. Placement does the rest of the work. In Loveland, big open kitchens work best with general ceiling light plus pendants over the counter where you chop. Family rooms like layers, a ceiling light plus sconces, and a two-story stair needs light that reaches each tread.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How long will island pendants and a few fixture swaps take?',
-        a: 'Most installs finish in a single visit. Time follows the count of fixtures and connections. Each pendant needs a new box and its own cable, so a set over an island runs longer than trading out a foyer lantern on a box that is already sound.',
+        a: 'Most installs finish in a single visit, with the time following the count of fixtures and connections. Each pendant needs a new box and its own cable, so a set over an island runs longer than trading out a foyer lantern on a box that is already sound.',
       },
       {
         q: 'Is switching old light fixtures to LED a sensible upgrade?',

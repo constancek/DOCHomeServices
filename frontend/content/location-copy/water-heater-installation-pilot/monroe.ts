@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'A typical call in Monroe: the tank that shipped with a 2000s house has started weeping or takes forever to reheat. Census figures show 53.3% of homes here went up in 2000 or later, so a big wave of first tanks is wearing out in the same stretch. They mostly live in a garage or a utility room, with room to work, and the swap rarely runs long. First, though, we rule out a dead thermostat, element or gas valve that a repair would cure.',
   emergencyParagraph:
-    'When the heater floods the garage, close the cold-water handle on top, then cut its gas or breaker. Smell gas: get out, no switches, no relighting, call the gas company from the driveway. If a carbon monoxide alarm trips, everyone outdoors first. Little kids, older folks and the sick need hot water quickly. Same-day replacement on most calls, weekends too.',
+    'When the heater floods the garage, close the cold-water handle on top, then cut its gas or breaker. If you smell gas, get out without touching switches or trying to relight anything, and call the gas company from the driveway. If a carbon monoxide alarm trips, everyone goes outdoors first. Little kids, older folks and the sick need hot water back quickly, and we handle same-day replacement on most calls, weekends too.',
   commonIntro:
     'Garage tanks in 2000s subdivision houses make up most replacements in Monroe. The reasons owners give up on them:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Monroe',
-        body: 'For a house built in the 2000s, the new heater is often the first time anyone has opened up that corner of the garage. Recovery after back-to-back showers improves, and the water quits drifting cooler near the end. The shutoff and relief valves, untouched since the drywall went up, come out with the tank, and new supply connectors and a checked vent go in on gas models. Less chance of a slow leak matters where a finished basement sits underneath. And the size gets matched to how your household runs now, not to the builder’s order sheet.',
+        body: 'For a house built in the 2000s, the new heater is often the first time anyone has opened up that corner of the garage. Recovery after back-to-back showers improves, and the water quits drifting cooler near the end. The shutoff and relief valves, untouched since the drywall went up, come out with the tank, and new supply connectors and a checked vent go in on gas models. Fresh valves and connectors mean less chance of a slow leak, which matters where a finished basement sits underneath. And the size gets matched to how your household runs now, not to the builder’s order sheet.',
       },
       {
         title: 'Choosing the Right New Water Heater in Monroe',
-        body: 'Start with headcount and bathrooms, then the hour when everyone wants hot water at once; that’s what the new heater has to cover. The builder picked the old size without meeting you. Monroe has plenty of gas service, though a good share of houses heat with electricity, so we keep your heater’s fuel unless you want to switch and the house can take it. Vent and gas piping get a look before the quote. Tankless is on the table only if you raise it. The Butler County Health Department handles the plumbing permit, which we file, and the old tank goes out on our truck.',
+        body: 'Start with headcount and bathrooms, then the hour when everyone wants hot water at once, because that’s what the new heater has to cover. The builder picked the old size without meeting you, so it may not fit the way your household actually uses water. Monroe has plenty of gas service, though a good share of houses heat with electricity, so we keep your heater’s fuel unless you want to switch and the house can take it. Vent and gas piping get a look before the quote, since either one can change what fits. Tankless is on the table only if you raise it. The Butler County Health Department handles the plumbing permit, which we file, and the old tank goes out on our truck.',
       },
       {
         title: 'Financing a New Water Heater in Monroe',
-        body: 'Spreading the cost is possible: a new water heater in Monroe can be financed, with the credit decision coming back instantly on approval and no charge for finishing payments early. You okay a flat-rate price before anything is disconnected, so a weeping tank comes out today rather than sitting in the garage until the budget allows. The technician can set it up during the visit.',
+        body: 'Spreading the cost is possible. A new water heater in Monroe can be financed, with the credit decision coming back instantly on approval and no charge for finishing payments early, and the technician can set that up during the visit. You okay a flat-rate price before anything is disconnected, so a weeping tank comes out today rather than sitting in the garage until the budget allows.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Water Heater Installation',

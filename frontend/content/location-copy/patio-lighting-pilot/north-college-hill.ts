@@ -27,7 +27,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in North College Hill',
-        body: 'Back patios on these postwar lots in North College Hill run small and level, so most fixtures land on the house wall or overhead. Swapping the solitary door lamp for two wet-rated lanterns flanking it spreads light across the slab. A strand of bulbs above the table should hang from a tensioned steel line, gripped by strain relief at both ends, so the cord never carries itself. One low step light marks a drop from the doorway. Beneath a solid awning, a damp-rated fixture is the floor. If something goes dark, press the GFCI reset and peek at the breaker first.',
+        body: 'Back patios on these postwar lots in North College Hill run small and level, so most fixtures land on the house wall or overhead. Swapping the solitary door lamp for two wet-rated lanterns flanking it spreads light across the slab. A strand of bulbs above the table should hang from a tensioned steel line, gripped by strain relief at both ends, so the cord never carries its own weight. Where the doorway drops to the patio, one low step light marks the edge, and beneath a solid awning, a damp-rated fixture is the minimum. If something goes dark, press the GFCI reset and peek at the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in North College Hill',
@@ -35,7 +35,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in North College Hill',
-        body: 'Postwar houses here often own one outdoor receptacle at best, usually on the wrong wall. If none sits close, or the kitchen switch should run the patio, we add a fresh run of cable, which might mean slicing a narrow strip of sod or threading the soffit. Its price comes first. GFCI guards it, splices go in sealed covered boxes rather than under tape, and we handle the permit.',
+        body: 'Postwar houses here often own one outdoor receptacle at best, usually on the wrong wall. If none sits close, or the kitchen switch should run the patio, we add a fresh run of cable, which might mean slicing a narrow strip of sod or threading the soffit, and you get its price before we start. GFCI guards it, splices go in sealed covered boxes rather than under tape, and we handle the permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How long does wiring patio lights take in North College Hill?',
-        a: 'Most patio installs are done in a single day, depending on the slab size and the fixture count. Hanging lights off an outdoor circuit that already exists stays quiet. A fresh run might lift some sod or open the soffit, and we flag that before starting.',
+        a: 'Most patio installs are done in a single day, depending on the slab size and the fixture count. Hanging lights off an outdoor circuit that already exists is a quiet job that leaves the yard alone. A fresh run is different, since it might lift some sod or open the soffit, and we flag that before starting.',
       },
       {
         q: 'How are patio lights kept safe from the weather in North College Hill?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Inside Pendleton, rowhouses and multi-unit buildings fill a small triangle north of downtown, and Census figures show about four in five homes there predate 1940. That older service may be small, leaving little for a 240-volt circuit. Condos and townhouses built since 2010 usually have room or can use load management, though the association has to approve first. We look at the panel and run the load calculation before anything, say if the dealer cord will do, and agree the price first.',
+    'Inside Pendleton, rowhouses and multi-unit buildings fill a small triangle north of downtown, and Census figures show about four in five homes there predate 1940. Service from that era may be small, leaving little for a 240-volt circuit. Condos and townhouses built since 2010 are another matter, since they usually have room or can use load management, though the association has to approve first. In either case, we look at the panel and run the load calculation before anything, say if the dealer cord will do, and agree the price first.',
   commonIntro:
     'In Pendleton, charger talk usually starts with one of these four situations.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Pendleton',
-        body: 'Charge comes back on Level 2 far faster than through a household outlet, so the car spends fewer hours parked and more miles on the road between plug-ins. Where a car parks by the house in Pendleton, an overnight session has it ready before work, sparing you laps around the block in search of a public station. Paying home rates usually costs less than public charging, and off-peak pricing is offered by a lot of utilities. Licensed installers size the breaker, conductors and grounding so an old building’s wiring stays cool. Owners also gain a feature future buyers are beginning to expect.',
+        body: 'Charge comes back on Level 2 far faster than through a household outlet, so the car spends fewer hours parked and more miles on the road between plug-ins. Where a car parks by the house in Pendleton, an overnight session has it ready before work, sparing you laps around the block in search of a public station. Paying home rates usually costs less than public charging, and off-peak pricing is offered by a lot of utilities. Licensed installers size the breaker, conductors and grounding so an old building’s wiring stays cool, and installed that way, the charger becomes a feature future buyers are beginning to expect.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Pendleton',
-        body: 'Light drivers who park by a working outlet can often stay on the slow cord, which uses a standard 120-volt outlet and recovers only a few miles each hour. We’ll tell you if your week fits that. Daily commuters and two-EV households tend to need Level 2, on a 240-volt circuit given over to the charger alone. Find out first whether the cord’s outlet shares its circuit with the room, and keep it clear of extension cords and of outlets that are old or loose. With only street parking, a home charger in Pendleton is usually a poor fit, and we’ll say that before quoting.',
+        body: 'Light drivers who park by a working outlet can often stay on the slow cord, which uses a standard 120-volt outlet and recovers only a few miles each hour, and we’ll tell you if your week fits that. Daily commuters and two-EV households tend to need Level 2, on a 240-volt circuit given over to the charger alone. If you do stay on the cord, find out first whether its outlet shares a circuit with the room, and keep it clear of extension cords and of outlets that are old or loose. With only street parking, a home charger in Pendleton is usually a poor fit, and we’ll say that before quoting.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Pendleton',

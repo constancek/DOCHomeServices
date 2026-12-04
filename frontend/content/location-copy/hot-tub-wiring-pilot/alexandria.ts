@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Alexandria is a young city by local standards. Census figures put the typical house at 1994, with over a third built since 2000, and nearly all are owned by the people living in them. Panels that new usually have a couple of open slots, so a spa tends to turn on the yard, not the breaker box. A long, sloping run down to a lower patio costs more than one off the deck. We confirm the panel can carry the tub, then quote the whole thing in writing.',
+    'Alexandria is a young city by local standards. Census figures put the typical house at 1994, with over a third built since 2000, and nearly all are owned by the people living in them. Panels that new usually have a couple of open slots, so the price of a spa job tends to turn on the yard rather than the breaker box. The farther the tub sits from the house, the more cable goes in the ground, and a long, sloping run down to a lower patio costs more than one off the deck. We confirm the panel can carry the tub first, then quote the whole thing in writing.',
   commonIntro:
     'Out along Alexandria Pike and in the newer subdivisions off it, these are what usually start a spa conversation with us.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Alexandria',
-        body: 'Even in a newer house in Alexandria, the panel decides how much work a spa takes. An empty slot looks promising, but about half the homes here heat with electricity, and a heat pump, central air, a range and a dryer already lean on the same service. We total that up, add the tub, and pick the spa breaker straight from the maker’s spec sheet. If the math doesn’t work, panel work goes on the same quote, and Electrical Panel Replacement explains it. Most of the time it fits. Either way, you see every choice with a price on it first.',
+        body: 'Even in a newer house in Alexandria, the panel decides how much work a spa takes. An empty slot looks promising, but about half the homes here heat with electricity, and a heat pump, central air, a range and a dryer already lean on the same service. We total that up, add the tub, and pick the spa breaker straight from the maker’s spec sheet. Most of the time it fits. If the math doesn’t work, panel work goes on the same quote, and Electrical Panel Replacement explains it. Either way, you see every choice with a price on it first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Alexandria',
-        body: 'Plenty of owners here do their own projects, and we’d still ask you to leave this one alone. A spa means opening the panel, running a GFCI-protected 240-volt circuit, adding a shutoff, grounding the equipment and bonding the tub, then passing an inspection. Errors here aren’t cosmetic. They trip breakers, cook pump motors and heater elements, fry the control board, and in the worst case put current in the water. A licensed electrician brings the right breaker, load numbers that hold up, a properly seated GFCI and clean, separated conductors.',
+        body: 'Plenty of owners here do their own projects, and we’d still ask you to leave this one alone. A spa means opening the panel, running a GFCI-protected 240-volt circuit, adding a shutoff, grounding the equipment and bonding the tub, then passing an inspection. Errors in that work aren’t cosmetic, since they trip breakers, cook pump motors and heater elements, fry the control board, and in the worst case put current in the water. A licensed electrician brings the right breaker, load numbers that hold up, a properly seated GFCI and clean, separated conductors.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Alexandria',

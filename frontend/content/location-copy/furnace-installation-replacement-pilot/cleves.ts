@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'In Cleves, fuel shapes the job. Census figures show 48.6% of homes on gas and 43.3% on electricity, a number that lumps in heat pumps and baseboard. One house in four predates 1940; those hide the furnace in a basement venting up a brick flue, so going high-efficiency there means PVC out a side wall and somewhere for the condensate to drain. Houses from the 1960s onward mostly just swap. Our flat price is on paper first, and a fixable furnace gets fixed, not replaced.',
   emergencyParagraph:
-    'January lows near 23F (NOAA) endanger newborns, grandparents and sick family in Cleves. With gas in the house, go next door without touching lights and ring the gas company. Nobody stays in when the CO alarm sounds. A crack in the heat exchanger keeps it unplugged. Most stocked replacements happen same day, weekends too, or we lay out options.',
+    'January lows near 23F (NOAA) endanger newborns, grandparents and sick family in Cleves when the furnace quits. If you smell gas in the house, go next door without touching lights and ring the gas company from there, and when the CO alarm sounds, nobody stays inside. A furnace with a crack in the heat exchanger stays unplugged. Most stocked replacements happen same day, weekends too, or we lay out options.',
   commonIntro:
     'From around Cleves, replacement calls tend to trace back to one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Cleves',
-        body: 'Sizing comes from the house itself. We add up what the walls, windows and attic give away through a Cincinnati January and match the furnace to that; an oversized one fires, shuts off, fires again and leaves the far rooms behind. Gas stays gas, and electric stays electric. Radiators mean a boiler, because a furnace would need ductwork built from scratch. Heat pumps get mentioned once, only if they suit. Before quoting we look over the flue, the gas piping and the duct runs, and the old furnace leaves on our truck. Where a permit is required, we file it.',
+        body: 'Sizing comes from the house itself. We add up what the walls, windows and attic give away through a Cincinnati January and match the furnace to that, because an oversized one fires, shuts off, fires again and leaves the far rooms behind. The fuel follows what you already have: gas stays gas, and electric stays electric. Radiators mean a boiler, since a furnace would need ductwork built from scratch, and a heat pump gets mentioned once, only if it suits. Before quoting we look over the flue, the gas piping and the duct runs, and the old furnace leaves on our truck. Where a permit is required, we file it.',
       },
       {
         title: 'Financing a New Furnace in Cleves',
-        body: 'Paying over time is an option on a new furnace in Cleves. Approval gives you a credit answer right away, and there’s no fee for settling early. We agree the flat-rate figure before the old unit is disconnected, so a furnace that quit mid-freeze gets replaced this week, not after a long stretch of saving. If you own a rental or two in the village, the same financing works for each house.',
+        body: 'Paying over time is an option on a new furnace in Cleves, with a credit answer right away and no fee for settling early. We agree the flat-rate figure before the old unit is disconnected, so a furnace that quit mid-freeze gets replaced this week, not after a long stretch of saving. If you own a rental or two in the village, the same financing works for each house.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Furnace Installation',

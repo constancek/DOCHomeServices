@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mariemont was laid out in the 1920s as a planned village; Census figures put the median house at 1945 and show 78.2% of homes heating on gas. Most replacements mean an old basement staircase and the masonry chimney the furnace vents into. A high-efficiency model needs a PVC exhaust through a wall and somewhere to drain its condensate; in one of the seven local historic districts, the village hears about that wall vent before we drill. Our price comes first, and a cheaper repair gets mentioned when it fits.',
   emergencyParagraph:
-    'If there’s gas in the air, everyone walks out without touching a switch or the pilot and calls the gas company. A carbon monoxide alarm clears the house too. A heat exchanger crack finishes that furnace. January nights near 23F are rough on babies, older parents and anyone unwell. Most calls get a same-day swap from stock, weekends too.',
+    'If there’s gas in the air, everyone walks out without touching a switch or the pilot and calls the gas company, and a carbon monoxide alarm clears the house too. A heat exchanger crack finishes that furnace for good. January nights near 23F are rough on babies, older parents and anyone unwell, which is why most calls get a same-day swap from stock, weekends too.',
   commonIntro:
     'Under the 1920s to 1940s houses of Mariemont, these are what usually bring us out to price a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mariemont, and When a Repair Will Do',
-        body: 'A 1930s house in Mariemont can hold a fairly young furnace, so we judge the unit, not the address. If an igniter, blower motor or pressure switch let go on a newer model, that’s a repair, written up as one. A split in the heat exchanger is a different story; carbon monoxide can drift up to the bedrooms, and we won’t fire that furnace again, which makes replacement the honest advice. So does a furnace that needs us most winters, one the manufacturer stopped supporting with parts, or an upstairs room still chilly after everything’s been fixed. Many owners here book the swap for autumn. Two numbers, your call.',
+        body: 'A 1930s house in Mariemont can hold a fairly young furnace, so we judge the unit, not the address. If an igniter, blower motor or pressure switch let go on a newer model, that’s a repair, written up as one. A split in the heat exchanger is a different story; carbon monoxide can drift up to the bedrooms, and we won’t fire that furnace again, which makes replacement the honest advice. So does a furnace that needs us most winters, one the manufacturer stopped supporting with parts, or an upstairs room still chilly after everything’s been fixed. Many owners here book the swap for autumn. Either way, you get two numbers, repair and replacement, and the call is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Mariemont',
@@ -37,7 +37,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Mariemont',
-        body: 'Financing can cover a new furnace in Mariemont. Approval comes back on the spot, and clearing the loan ahead of schedule costs no fee. We settle the flat number with you before anyone touches the old unit, so a furnace that quit in a January cold snap doesn’t wait for savings. Owners of the village’s apartment buildings can finance several furnaces the same way.',
+        body: 'Financing can cover a new furnace in Mariemont, so a furnace that quit in a January cold snap doesn’t have to wait for savings. Approval comes back on the spot, clearing the loan ahead of schedule costs no fee, and we settle the flat number with you before anyone touches the old unit. Owners of the village’s apartment buildings can finance several furnaces the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Furnace Installation',

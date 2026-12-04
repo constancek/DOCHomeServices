@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'On an Avondale AC call, we first sort out who owns the equipment. Census figures put 76.1% of homes here as rentals and 49.6% on electric heat, so the usual job is an apartment heat pump or electric air handler, often in a building of three or four units. Cincinnati Buildings & Inspections issues the permit for any replacement. Tenants should report the fault to the landlord first. The tenant hears what broke, and the owner approves the price before we touch a part.',
+    'On an Avondale AC call, we first sort out who owns the equipment. Census figures put 76.1% of homes here as rentals and 49.6% on electric heat, so the usual job is an apartment heat pump or electric air handler, often in a building of three or four units. Tenants should report the fault to the landlord first, and once we’ve looked, the tenant hears what broke and the owner approves the price before we touch a part. If the unit needs replacing, Cincinnati Buildings & Inspections issues the permit.',
   emergencyParagraph:
-    'About 21 days a year reach 90 degrees or higher in Cincinnati, the National Weather Service reports. Top-floor apartments and older tenants in Avondale’s aging buildings face the most danger once the cooling quits. Our technicians fix electric air handlers, heat pumps and central air, and most emergency calls get a same day visit, weekends included.',
+    'About 21 days a year reach 90 degrees or higher in Cincinnati, the National Weather Service reports, and top-floor apartments and older tenants in Avondale’s aging buildings face the most danger once the cooling quits. Whether a building runs on electric air handlers, heat pumps or central air, our technicians fix it, and most emergency calls get a same day visit, weekends included.',
   commonIntro:
     'Most Avondale homes are rented and many sit in multi-unit buildings, so these are the AC calls that come in most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Before a tenant reports anything, three quick looks are worth it: thermostat on cool, breaker not tripped, filter clean if it’s reachable. When cooling comes back, the visit isn’t needed. Report it once water drips from the closet unit, or when the system hums while the outdoor fan never turns. Landlords holding several Avondale units can save trips by having every drain line and filter serviced on one visit. Our technician traces the cause and explains it to whoever opens the door. Nothing gets fixed until the owner okays one flat-rate number.',
+        body: 'Before a tenant reports anything, three quick looks are worth it: thermostat on cool, breaker not tripped, filter clean if it’s reachable. If cooling comes back after those, the visit isn’t needed. Report it once water drips from the closet unit, or when the system hums while the outdoor fan never turns, since neither of those clears up on its own. Landlords holding several Avondale units can save trips by having every drain line and filter serviced on one visit. Our technician traces the cause and explains it to whoever opens the door, and nothing gets fixed until the owner okays one flat-rate number.',
       },
       {
         title: 'Repair or Replace Your AC in Avondale?',
@@ -46,7 +46,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Should an Avondale landlord repair or replace an old heat pump?',
-        a: 'Repair it when it’s fairly young and one part broke. Replace it after a compressor failure on an older unit. The same heat pump warms the apartment, so a patch that fails in January leaves the tenant cold and the owner paying twice.',
+        a: 'Repair it when the heat pump is fairly young and only one part broke, because a single failed part on a sound unit is money well spent. After a compressor failure on an older unit, replace it. In an Avondale rental that same heat pump also warms the apartment, so a patch that fails in January leaves the tenant cold and the owner paying twice.',
       },
       {
         q: 'Why is the AC in my Avondale apartment blowing warm air?',

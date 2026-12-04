@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington is mostly recent construction. The Census median year built is 1998, and 46.3% of homes date from 2000 on, which means ductwork and central air were part of the original build almost everywhere. Ductless units are the add-ons, mounted over a bed in the bonus room, high on a sunroom wall, in a finished-basement office, or in a garage people now use as a gym. When the house is rented, the owner or manager arranges our visit. We explain the fault and settle on one price first.',
+    'Burlington is mostly recent construction. The Census median year built is 1998, and 46.3% of homes date from 2000 on, which means ductwork and central air were part of the original build almost everywhere. Ductless units are the add-ons, mounted over a bed in the bonus room, high on a sunroom wall, in a finished-basement office, or in a garage people now use as a gym. When the house is rented, the owner or manager arranges our visit, and whoever books it, we explain the fault and settle on one price before any repair.',
   emergencyParagraph:
-    'Roughly 21 days a year reach 90F or more, by National Weather Service records, and a bonus room above a hot garage turns dangerous fast without its mini-split. Infants and grandparents feel it first. If you smell burning or the breaker keeps snapping off, leave the system dead. On most calls we’re there the same day, weekends included.',
+    'Roughly 21 days a year reach 90F or more, by National Weather Service records, and a bonus room above a hot garage turns dangerous fast without its mini-split, with infants and grandparents feeling it first. If you smell burning or the breaker keeps snapping off, leave the system dead until we look at it. On most calls we’re there the same day, weekends included.',
   commonIntro:
     'In Burlington, a ductless call is usually about one add-on room that the ductwork doesn’t serve. These four turn up most.',
   localFaqs: [
     {
       q: 'My mini-split died after a power outage in Burlington. What now?',
-      a: 'Depending on the street, the power company is Duke Energy Kentucky or Owen Electric. When the lights are back, kill the mini-split’s breaker, wait a bit, and restore it so the board reboots cleanly. If the head still flashes or stays dark, a board or sensor may have taken a hit, and that’s our job.',
+      a: 'Once the lights are back, kill the mini-split’s breaker, wait a bit, and restore it so the board reboots cleanly. If the head still flashes or stays dark, a board or sensor may have taken a hit, and that’s our job. While the outage itself is still on, the call goes to your power company, which depending on the street is Duke Energy Kentucky or Owen Electric.',
     },
     {
       q: 'Who issues the permit for a mini-split replacement in Burlington?',
@@ -29,11 +29,11 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Plenty of calls here end at the handset. Fresh batteries, and the cooling or heating mode on its screen rather than fan, which only moves air, put a lot of systems back to work. Check the panel for a tripped breaker and the outdoor switch box for a pulled disconnect. The filters behind the hinged cover of the indoor unit lift out, and a rinse and full dry brings airflow back. Keep mulch, leaves and drifted snow clear of the condenser. After an outage, cycle the breaker. Water from the indoor unit, ice on the lines, an error that comes back, or a condenser fan that won’t turn needs us.',
+        body: 'Plenty of calls here end at the handset. Fresh batteries, and setting its screen to cooling or heating mode rather than fan, which only moves air, put a lot of systems back to work. If the handset isn’t the problem, check the panel for a tripped breaker and the outdoor switch box for a pulled disconnect. Airflow is the next suspect, and the filters behind the hinged cover of the indoor unit lift out so a rinse and a full dry can bring it back. Outside, keep mulch, leaves and drifted snow clear of the condenser, and after an outage, cycle the breaker. Water coming from the indoor unit, ice on the lines, an error that keeps coming back or a condenser fan that won’t turn are past those simple checks, and they need us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Burlington',
-        body: 'Because the houses are young, many ductless units in Burlington are young too, and most faults on them get repaired, not replaced. Thermistors, fan motors, a control board still sold, a leaking flare connection, a stopped condensate pump and a grimy coil can usually be handled on the first visit. We bring replacement into the conversation for a failed compressor, a leaking coil, breakdowns that stack up, or a discontinued part. A worn multi-zone system losing one head can tip it too. Read the install date on the condenser label and weigh that, not the house. The choice is yours.',
+        body: 'Because the houses are young, many ductless units in Burlington are young too, and most faults on them get repaired, not replaced. Thermistors, fan motors, a control board still sold, a leaking flare connection, a stopped condensate pump and a grimy coil can usually be handled on the first visit. We bring replacement into the conversation for a failed compressor, a leaking coil, breakdowns that stack up, or a discontinued part, and a worn multi-zone system losing one head can tip it too. When you weigh it, go by the install date on the condenser label rather than the age of the house. The choice is yours either way.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Mini-Split Repair',

@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Northbrook',
-        body: 'For a house in Northbrook, we sketch the whole floor plan rather than fixing the single worst room. The kitchen wants concentrated light where knives meet boards, with recessed cans filling out the ceiling. A living room comes alive with a soft general layer plus accent light on a fireplace or a wall of family photos. A finished basement doubling as a playroom or workshop wants light pushed into every corner. Bedrooms, baths and the hall get fixtures that suit their style. If a light dies, swap the bulb, work the wall switch and glance at the breaker panel first.',
+        body: 'For a house in Northbrook, we sketch the whole floor plan rather than fixing the single worst room. The kitchen wants concentrated light where knives meet boards, with recessed cans filling out the ceiling. A living room comes alive with a soft general layer plus accent light on a fireplace or a wall of family photos. A finished basement doubling as a playroom or workshop wants light pushed into every corner, and bedrooms, baths and the hall get fixtures that suit their style. Once the plan is in, if a light dies, swap the bulb, work the wall switch and glance at the breaker panel first, since those checks rule out the simple causes.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Northbrook',
@@ -44,7 +44,7 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'In Northbrook, what should a family budget for indoor lighting?',
-        a: 'Every quote weighs your fixtures, what the boxes behind them need, whether new wiring or another circuit comes into it, and how many rooms you are tackling. You see a flat rate before work, and homeowners who qualify can spread payments with financing.',
+        a: 'Every quote weighs your fixtures, what the boxes behind them need, whether new wiring or another circuit comes into it, and how many rooms you are tackling. Those add up to a flat rate you see before work, and homeowners who qualify can spread payments with financing.',
       },
       {
         q: 'How should we light each room in a family house?',

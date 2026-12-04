@@ -4,7 +4,7 @@ export const oakley: LocationServiceCopy = {
   localParagraph:
     'Two eras of plumbing meet in Oakley. By Census figures, close to half its homes were standing by 1939, built with screwed steel water pipe and iron waste lines, while about one in eight went up in 2000 or later, much of it apartments, where trouble usually means one fitting or a braided supply line. A little over half of households rent. Where a basement has been finished, a slow leak can hide behind drywall. You see the culprit and approve a fixed price before any wall is opened.',
   emergencyParagraph:
-    'In Oakley, water from a burst line spreads quickly, so close the shutoff the moment you spot it. Drywall and carpet that stay wet breed mold, which hits asthma sufferers worst. With the January low around 23°F, a pipe tucked in an exterior wall can freeze. Most bursts get a plumber that day, weekends counted.',
+    'In Oakley, a pipe tucked in an exterior wall can freeze when the January low sits around 23°F, and water from a burst line spreads quickly, so close the shutoff the moment you spot it. Drywall and carpet that stay wet breed mold, which hits asthma sufferers worst. Most bursts get a plumber that day, weekends counted.',
   commonIntro:
     'In Oakley, both the pre-war houses and the newer apartment buildings show trouble in these four ways.',
   localFaqs: [

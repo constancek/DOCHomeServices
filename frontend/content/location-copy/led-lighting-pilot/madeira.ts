@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'In Madeira, the job we see most is a basement or kitchen that never had enough light. Census figures put the median house at 1960, and more homes went up in the 1950s than in any other decade, so many mid-century houses have a dim basement, a garage on one fixture and a kitchen lit from a single ceiling light. More than nine in ten are detached and owner-occupied, and some keep dimmers bought for incandescent bulbs. We check what’s there and quote before work begins.',
+    'In Madeira, the job we see most is a basement or kitchen that never had enough light. Census figures put the median house at 1960, and more homes went up in the 1950s than in any other decade, so many mid-century houses have a dim basement, a garage on one fixture and a kitchen lit from a single ceiling light. More than nine in ten are detached and owner-occupied, and some still keep dimmers bought for incandescent bulbs, so we check what’s there, dimmers included, and quote before work begins.',
   commonIntro:
     'Mid-century houses make up most of Madeira, and four signs account for nearly all the LED requests we get from them.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Madeira',
-        body: 'Mid-century houses were lit for a different time. Basements got a bulb or two, kitchens got one ceiling fixture and living rooms leaned on table lamps. LED fills those gaps with recessed LED overhead, under-cabinet strips for counter work and brighter fixtures for basements and garages. An LED gives off light straight from a semiconductor as current passes through, instead of warming a filament, so less energy ends up as heat and the lights last far longer. We review the room, choose fixtures and positions for balanced light, plan safe connections, install, test brightness and confirm code. If a single light dies, try a new bulb and the breaker.',
+        body: 'Mid-century houses were lit for a different time: basements got a bulb or two, kitchens got one ceiling fixture and living rooms leaned on table lamps. LED fills those gaps with recessed LED overhead, under-cabinet strips for counter work and brighter fixtures for basements and garages. Because an LED gives off light straight from a semiconductor as current passes through, instead of warming a filament, less energy ends up as heat and the lights last far longer. On the job, we review the room, choose fixtures and positions for balanced light, plan safe connections, install, test brightness and confirm code. If a single light dies afterward, try a new bulb and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Madeira',
@@ -35,7 +35,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Madeira',
-        body: 'In Madeira, kitchens and baths suit 3000K, bright enough for cooking without feeling cold. In the kitchen, a lamp with strong color rendering keeps food appetizing rather than gray. A basement used as a family room should stay warmer, while a garage or workshop can go to 4000K and above for detail. Living rooms want soft, warm light, and a dimmer helps there.',
+        body: 'In Madeira, kitchens and baths suit 3000K, bright enough for cooking without feeling cold, and in the kitchen a lamp with strong color rendering keeps food appetizing rather than gray. Other rooms pull in different directions. A basement used as a family room should stay warmer, while a garage or workshop can go to 4000K and above for detail work. Living rooms want soft, warm light, and a dimmer lets you set it for the evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for LED Lighting',

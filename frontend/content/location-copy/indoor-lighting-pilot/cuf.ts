@@ -27,7 +27,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in CUF',
-        body: 'A flat cut from an old house on a steep street and a unit in a newer block call for different plans, so each gets planned room by room. In a cramped kitchen, the goal is light on the counter, not a stronger globe behind your head. A living room is better with layering, gentle general light plus an accent on a bookshelf or a framed print. Bedrooms and baths get fixtures sized to the space. Shared corridors and stairs need steady coverage from door to door. Tenants and owners can rule out the easy causes by trying a fresh bulb, the switch and the breaker.',
+        body: 'A flat cut from an old house on a steep street and a unit in a newer block call for different plans, so each gets planned room by room. In a cramped kitchen, the goal is light on the counter, not a stronger globe behind your head, while a living room is better with layering, gentle general light plus an accent on a bookshelf or a framed print. Bedrooms and baths get fixtures sized to the space, and shared corridors and stairs need steady coverage from door to door. When a light quits rather than falling short, tenants and owners can rule out the easy causes first by trying a fresh bulb, the switch and the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in CUF',
@@ -48,7 +48,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'How do you choose lighting for a flat or a shared hallway?',
-        a: 'We start from what the space is for. A kitchen wants light on the counters, a living room wants layered general and accent light, and corridors, basements and garages want steady coverage without dark patches. Then we fit the fixtures to the style of the building.',
+        a: 'We start from what the space is for. A kitchen wants light on the counters, a living room wants layered general and accent light, and corridors, basements and garages want steady coverage without dark patches. Once the job of each space is clear, we fit the fixtures to the style of the building.',
       },
       {
         q: 'Why do pre-war houses complicate a lighting upgrade?',

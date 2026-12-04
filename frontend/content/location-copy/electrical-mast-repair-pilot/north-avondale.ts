@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'Nearly two in three homes in North Avondale date from 1939 or earlier, by Census figures, and prewar single houses stand beside two-family homes and apartment buildings. On many of those older houses the mast passes right through the roof, so the flashing around it and the original cable inside it have weathered for a lifetime. A leak there often shows up as a brown ring on an attic or bedroom ceiling. We examine the whole service from top to bottom and agree the price with you before starting.',
   emergencyParagraph:
-    'Don’t wait to call if a falling branch has wrenched the mast sideways, sparks are coming off the weatherhead or the lights went out in half the house. Treat any wire that’s come down as live, keep a good distance and phone Duke Energy Ohio. On the homeowner’s side, we’re usually there the same day, weekends as well.',
+    'Don’t wait to call if a falling branch has wrenched the mast sideways, sparks are coming off the weatherhead or the lights went out in half the house. Treat any wire that’s come down as live, keep a good distance and phone Duke Energy Ohio about the line itself. The mast and everything else on the homeowner’s side is our work, and we’re usually there the same day, weekends as well.',
   commonIntro:
     'These four signs, seen on the prewar houses and two-families of North Avondale, usually mean the mast needs work.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in North Avondale',
-        body: 'In North Avondale, storms bring more mast work than anything else. Picture a limb dropping across the line to an old two-story. The pole was set for that strain, so the mast is what tilts. Wind can push it over too, season by season. A lean big enough to split the roof seal or tug the drop bracket loose lets rain inside, and the utility won’t turn power back on until it’s repaired. Storm damage on the homeowner’s side is for your insurer. When the weather passes, glance up from the sidewalk and make sure the mast still stands straight.',
+        body: 'In North Avondale, storms bring more mast work than anything else. Picture a limb dropping across the line to an old two-story: the pole was set for that strain, so the mast is what tilts. Wind can push it over too, a little more each season. Once the lean is big enough to split the roof seal or tug the drop bracket loose, rain gets inside, and the utility won’t turn power back on until it’s repaired. Storm damage on the homeowner’s side is for your insurer. When the weather passes, glance up from the sidewalk and make sure the mast still stands straight.',
       },
       {
         title: 'The Utility’s Side and Yours in North Avondale',
-        body: 'Ownership on the utility’s side stops where its wires attach to the house, and the meter is theirs. Everything else, from the riser and meter box up through the cable, mast and weatherhead, belongs to the owner. The utility disconnects first. We do the electrical work, normally in one day, an inspector reviews it, and service comes back on. That order is why your permit gets filed the day you book.',
+        body: 'Ownership on the utility’s side stops where its wires attach to the house, and the meter is theirs, but everything else, from the riser and meter box up through the cable, mast and weatherhead, belongs to the owner. Because the work straddles both sides, it follows a set order: the utility disconnects first, we do the electrical work, normally in one day, an inspector reviews it, and service comes back on. That inspection step is why your permit gets filed the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does mast repair cost on a prewar house in North Avondale?',
-        a: 'There’s one flat price, which we work out after studying the mast, meter and panel on your house. Keeping a sound mast costs less than replacing it, and how much cable and flashing the job needs, plus the permit, shapes the rest. You approve before work starts, and financing is offered to qualifying homeowners.',
+        a: 'There’s one flat price, which we work out after studying the mast, meter and panel on your house. The biggest factor is whether the mast is sound enough to keep, since that costs less than replacing it, and after that the amount of cable and flashing the job needs, plus the permit, shapes the rest. You approve that price before work starts, and financing is offered to qualifying homeowners.',
       },
       {
         q: 'How long does a mast replacement take in North Avondale?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Gas heats 61.3% of Oakley homes and electricity 36.5%, per Census figures, and the electric share sits mostly in the newer large apartment buildings, not the older streets. That makes many heat pumps here the electric half of a dual fuel setup. Nearly half of Oakley’s housing dates from before 1940, so ducts in those houses were retrofitted decades later. We look at the outdoor unit and the furnace side on the same visit and quote before any work.',
+    'Gas heats 61.3% of homes in Oakley and electricity 36.5%, per Census figures, and the electric share sits mostly in the newer large apartment buildings, not the older streets. That makes many heat pumps here the electric half of a dual fuel setup. Nearly half of Oakley’s housing dates from before 1940, so ducts in those houses were retrofitted decades later. With both halves in play, we look at the outdoor unit and the furnace side on the same visit and quote before any work.',
   emergencyParagraph:
-    'By NOAA’s CVG normals, around 100 nights in a typical year drop to freezing or lower. An Oakley house or apartment that goes without heat then gets dangerous fast for infants, grandparents and sick family members. Our technicians fix heat pumps, dual fuel controls and electric air handlers, usually on the day you phone, Saturday and Sunday too.',
+    'By NOAA’s CVG normals, around 100 nights in a typical year drop to freezing or lower, and a house or apartment in Oakley that goes without heat on one of them gets dangerous fast for infants, grandparents and sick family members. Our technicians fix heat pumps, dual fuel controls and electric air handlers, usually on the day you phone, Saturday and Sunday too.',
   commonIntro:
     'Oakley heat pump calls split between dual fuel systems in pre-war houses and all-electric units in newer apartments. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A few Oakley no-heat problems you can sort out yourself. The thermostat has to read heat, not cool or off. A dirty filter should go. There are two breakers, condenser and indoor unit, and a tripped one kills the system, so look at the panel. Snow drifts and wet leaves pile up in narrow side yards; get them off the condenser. Defrost explains steam, light frost and the outdoor fan sitting idle a few minutes. If warmth returns, you’re finished. We should come out for ice that never melts off, an auxiliary light that won’t go out, a system jammed in one mode, or a grinding fan.',
+        body: 'A few no-heat problems in Oakley you can sort out yourself. The thermostat has to read heat, not cool or off, and a dirty filter should go. There are two breakers, one for the condenser and one for the indoor unit, and a tripped one kills the system, so look at the panel. Snow drifts and wet leaves pile up in narrow side yards, so get them off the condenser. Defrost explains steam, light frost and the outdoor fan sitting idle a few minutes. If warmth returns, you’re finished. We should come out for ice that never melts off, an auxiliary light that won’t go out, a system jammed in one mode, or a grinding fan.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Oakley?',
-        body: 'Let the equipment’s shape decide, since the house’s age won’t tell you much. Plenty of pre-1940 Oakley houses run heat pumps installed within the last few years, and when one of those loses a fan motor or control board, we fix it. An aging coil that leaks refrigerant, or a compressor that quits, is when you get two quotes from us: repair and new. A new unit requires a Cincinnati Buildings & Inspections mechanical permit, which we pull for you. With dual fuel, the furnace masks a struggling heat pump, so watch for a Duke Energy Ohio gas bill rising with no cold snap to explain it.',
+        body: 'Let the equipment’s shape decide, since the house’s age won’t tell you much. Plenty of pre-1940 houses in Oakley run heat pumps installed within the last few years, and when one of those loses a fan motor or control board, we fix it. An aging coil that leaks refrigerant, or a compressor that quits, is when you get two quotes from us: repair and new. On a dual fuel system, the furnace masks a struggling heat pump, so watch for a Duke Energy Ohio gas bill rising with no cold snap to explain it. If you do go new, the unit requires a Cincinnati Buildings & Inspections mechanical permit, which we pull for you.',
       },
     ],
     whyTitle: 'Why Oakley Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Why does my Oakley heat pump blow cool air in winter?',
-        a: 'Next to the furnace heat you know, heat pump air comes out mild, warm rather than hot, and that’s how it should feel. Vents blowing truly cold air while the outdoor unit is iced or sitting still means a fault. With dual fuel, see whether the furnace kicked on.',
+        a: 'Next to the furnace heat you know, heat pump air comes out mild, warm rather than hot, and that’s how it should feel. Vents blowing truly cold air while the outdoor unit is iced or sitting still means a fault. If you have dual fuel, also check whether the furnace kicked on, since it is there to take over when the heat pump falls behind.',
       },
     ],
   },

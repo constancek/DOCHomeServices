@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Indian Hill',
-        body: 'If your only concern is one television and a computer, a quality strip for each may be enough, and we’d rather say so than sell you hardware. Most houses here carry far more, from central air and a furnace to a kitchen of electronic appliances, and that’s where a panel unit is worth its cost. Keep the strips behind the sensitive gear anyway. Before we recommend anything, we check whether flicker or nuisance tripping comes from a wiring or panel fault rather than surges. And an old strip that has already soaked up a hard hit may have quit protecting without telling you.',
+        body: 'If your only concern is one television and a computer, a quality strip for each may be enough, and we’d rather say so than sell you hardware. Most houses here carry far more, from central air and a furnace to a kitchen of electronic appliances, and that’s where a panel unit is worth its cost. Keep the strips behind the sensitive gear anyway, bearing in mind that an old strip which has already soaked up a hard hit may have quit protecting without telling you. Before we recommend anything, we check whether flicker or nuisance tripping comes from a wiring or panel fault rather than surges.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Indian Hill',

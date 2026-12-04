@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Around DeSales Corner, people mostly call us about the dining room, where a chandelier should be centred over the table and the ceiling may be plaster from before 1920. What that box can take, whether a ground runs to it, and whether the spot is wired already decide the job. Of 2,364 homes in the Census count, 1,165 predate 1940, and big condo towers on Madison Road add another kind of ceiling. Nothing comes off until we have looked inside the box and written out your cost.',
+    'Around DeSales Corner, people mostly call us about the dining room, where a chandelier should be centered over the table and the ceiling may be plaster from before 1920. What that box can take, whether a ground runs to it, and whether the spot is wired already decide the job. Older ceilings are common here, since of 2,364 homes in the Census count, 1,165 predate 1940, and big condo towers on Madison Road add another kind of ceiling. In either kind of home, nothing comes off until we have looked inside the box and written out your cost.',
   commonIntro:
     'From the side streets off Woodburn Avenue to the towers on Madison Road, our lighting jobs mostly look like this.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in East Walnut Hills',
-        body: 'Almost every fixture we put up now takes LED bulbs, giving strong, steady light on less electricity, staying cooler and rarely needing a change. A formal dining room looks right with the chandelier centred on the table. Tall-ceilinged parlours want light from above and sconces lower down, and a long front hall needs fixtures spaced so no part of it falls into shadow.',
+        body: 'Almost every fixture we put up now takes LED bulbs, giving strong, steady light on less electricity, staying cooler and rarely needing a change. In these older rooms, placement matters as much as the bulb. A formal dining room looks right with the chandelier centered on the table, tall-ceilinged parlors want light from above and sconces lower down, and a long front hall needs fixtures spaced so no part of it falls into shadow.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for Light Fixtures',

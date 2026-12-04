@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Just a third of homes in Crescent Springs are detached houses, by Census figures, and about half are in buildings of five units or more. A detached house with off-street parking is a simple job. Most of the housing was built between the 1960s and the 1990s, so panels run anywhere from crowded to roomy, and the newer ones can often use load management. We check the panel and total the load before quoting, mention when the slow cord is enough, and fix the price before wiring.',
+    'Just a third of homes in Crescent Springs are detached houses, by Census figures, and about half are in buildings of five units or more. Of the two, a detached house with off-street parking is the simple job. Most of the housing was built between the 1960s and the 1990s, so panels run anywhere from crowded to roomy, and the newer ones can often use load management. Given that spread, we check the panel and total the load before quoting, mention when the slow cord is enough, and fix the price before wiring.',
   commonIntro:
     'In Crescent Springs, with apartment buildings and houses side by side, these are the reasons people start asking about charging at home.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Crescent Springs',
-        body: 'Mounted near where you park in Crescent Springs, a Level 2 unit restores range much faster than a wall socket, which adds driving per charge and trims the idle time between trips. Overnight charging means a full battery at breakfast and no search for a public plug or a wait behind someone else. Charging at home often costs less than public stations, and lots of utilities sell off-peak power for less. A professional install gets breaker, wire gauge and ground right, so the panel stays cool under load. Future buyers are also beginning to look for a home charger.',
+        body: 'Mounted near where you park in Crescent Springs, a Level 2 unit restores range much faster than a wall socket, which adds driving per charge and trims the idle time between trips. Plugging in overnight means a full battery at breakfast, with no search for a public plug and no wait behind someone else. Home charging often costs less than public stations as well, and lots of utilities sell off-peak power for less, which suits a car that charges while you sleep. For that nightly load to stay safe, a professional install gets the breaker, wire gauge and ground right, so the panel stays cool. The setup pays off again at sale time, since future buyers are beginning to look for a home charger.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Crescent Springs',

@@ -12,7 +12,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'I rent a townhouse in Springdale. Can I change the dining light?',
-      a: 'Clear it with your landlord before anything else, as the fixture is the owner’s property and they arrange the electrician. Under ORC 5321.04(A)(4), an Ohio landlord must keep the electrical fixtures provided with the unit safe and functioning. We handle the wiring and leave the lease alone. Bulbs you can change whenever.',
+      a: 'Clear it with your landlord before anything else, as the fixture is the owner’s property and they arrange the electrician. Under ORC 5321.04(A)(4), an Ohio landlord must keep the electrical fixtures provided with the unit safe and functioning, which is why the swap goes through them. We handle the wiring and leave the lease alone. The bulbs are a different matter, and you can change those whenever you like.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Springdale',
-        body: 'Almost every fixture on sale now expects LED bulbs, which deliver bright, unwavering light, cut the draw on the circuit, stay cool and go a long time between swaps. In 1960s and 1970s kitchens in Springdale, a ceiling fixture paired with pendants over the counter covers both cooking and homework. A dining light belongs over the table, and a living room gaining its first ceiling light still looks best with lamps added.',
+        body: 'Almost every fixture on sale now expects LED bulbs, which deliver bright, unwavering light, cut the draw on the circuit, stay cool and go a long time between swaps. Where each fixture goes matters as much as the bulb inside it. In 1960s and 1970s kitchens in Springdale, a ceiling fixture paired with pendants over the counter covers both cooking and homework. In the dining room the light belongs over the table, and a living room gaining its first ceiling light still looks best with lamps added around it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Light Fixtures',

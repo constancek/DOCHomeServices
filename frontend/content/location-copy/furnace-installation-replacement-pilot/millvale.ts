@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'Most furnaces we replace in Millvale sit in rented townhomes and small apartment buildings rather than owner basements: Census figures show 91% of homes near Beekman Street and Moosewood Avenue are rented, with a median build year of 1982. Electricity heats 65% of them, a share that includes heat pumps and baseboard, so we confirm what’s in the closet before quoting. A closet furnace in a townhome is usually a direct swap. Owners get a firm price ahead of the work, and a straight answer when a repair is enough.',
   emergencyParagraph:
-    'Babies, older relatives and the sick suffer first through about 100 freezing nights. On smelling gas, leave without relighting anything or touching a switch, then ring the gas utility. A CO alarm sends everyone outdoors. Once a heat exchanger cracks, that furnace isn’t run again. A stocked furnace usually goes in that day, weekends too, or we explain options.',
+    'Babies, older relatives and the sick suffer first through about 100 freezing nights, so a dead furnace here is urgent, but safety still comes before heat. On smelling gas, leave without relighting anything or touching a switch, then ring the gas utility, and if a CO alarm sounds, everyone goes outdoors. Once a heat exchanger cracks, that furnace isn’t run again. A stocked furnace usually goes in that day, weekends too, or we explain the options.',
   commonIntro:
     'In Millvale, townhome owners and building managers usually call about a replacement after one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const millvale: LocationServiceCopy = {
     },
     {
       q: 'My landlord hasn’t replaced a broken furnace in Millvale. What are my options?',
-      a: 'Send the landlord a dated written notice and hold on to a copy. Cincinnati expects rentals to stay at 70F or warmer in cold weather when tenants can’t run their own heat, and the city health department enforces that. We put furnaces in; the lease is yours and the owner’s to sort out.',
+      a: 'Send the landlord a dated written notice and hold on to a copy, so there is a record of when you asked. Cincinnati expects rentals to stay at 70F or warmer in cold weather when tenants can’t run their own heat, and the city health department enforces that. We put furnaces in; the lease is yours and the owner’s to sort out.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Millvale, and When a Repair Will Do',
-        body: 'Some townhomes in Millvale have had recent renovations, so a unit’s furnace might be fairly new or long overdue. Check the equipment, not the building. A recent furnace with one bad part, a blower motor or a control board, is a repair, and the owner gets that price. A cracked heat exchanger means carbon monoxide can reach the rooms, so it stays off and gets replaced. Breakdowns that keep returning, parts no supplier carries, or rooms that stay cold after every fix also make replacing the better use of the money. We price both; the owner picks.',
+        body: 'Some townhomes in Millvale have had recent renovations, so a unit’s furnace might be fairly new or long overdue, which is why we check the equipment, not the building. A recent furnace with one bad part, a blower motor or a control board, is a repair, and the owner gets that price. A cracked heat exchanger means carbon monoxide can reach the rooms, so it stays off and gets replaced. Breakdowns that keep returning, parts no supplier carries, or rooms that stay cold after every fix also make replacing the better use of the money. We price both, and the owner picks.',
       },
       {
         title: 'Choosing the Right New Furnace in Millvale',

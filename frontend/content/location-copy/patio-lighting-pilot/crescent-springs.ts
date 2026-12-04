@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Crescent Springs',
-        body: 'In Crescent Springs, recent decks pair nicely with flush puck lights sunk into the decking and low-profile strips hidden beneath the top rail, so people see boards, not bulbs. Every riser or stringer can hold its own step light. Over the dining spot, bistro strings work once a taut aircraft cable, fitted with strain relief, carries them and the cord just rides along. Beneath an upper deck or a pergola roof, damp-rated fittings do the job, whereas full exposure to rain demands wet-rated ones. If a section goes dark, push reset on the deck GFCI, try the wall switch and breaker, and hunt for a busted socket.',
+        body: 'In Crescent Springs, recent decks pair nicely with flush puck lights sunk into the decking and low-profile strips hidden beneath the top rail, so people see boards, not bulbs. Every riser or stringer can hold its own step light. Over the dining spot, bistro strings work once a taut aircraft cable, fitted with strain relief, carries them and the cord just rides along. Beneath an upper deck or a pergola roof, damp-rated fittings do the job, whereas full exposure to rain demands wet-rated ones. Once it’s all in, if a section goes dark, push reset on the deck GFCI, try the wall switch and breaker, and hunt for a busted socket.',
       },
       {
         title: 'Patio Lighting Layouts in Crescent Springs',
@@ -35,7 +35,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Crescent Springs',
-        body: 'In Crescent Springs, newer houses mostly came with an outdoor outlet, just seldom by the chairs. If it’s misplaced, or you want indoor switching, new wire leaves the breaker box through the rim joist, a soffit or a lawn trench. A GFCI guards it, and splices close in sealed covers. NOAA counts about 100 nights a year at or below freezing. We price the run first and handle the permit where one is needed.',
+        body: 'In Crescent Springs, newer houses mostly came with an outdoor outlet, just seldom by the chairs. If it’s misplaced, or you want indoor switching, new wire leaves the breaker box through the rim joist, a soffit or a lawn trench. NOAA counts about 100 nights a year at or below freezing, so that run is built for weather: a GFCI guards it, and splices close in sealed covers. We price the run first and handle the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Crescent Springs Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const crescentSprings: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does deck lighting cost in Crescent Springs?',
-        a: 'Fittings are one piece. Others include whether your deck already has a usable outlet near the seating, the length of the run back to the breaker box, and whether wall switches inside are on the list. You get a flat number before work starts, and qualifying homeowners can finance it.',
+        a: 'The fittings are only one piece of the price. The rest depends on whether your deck already has a usable outlet near the seating, how long the run back to the breaker box is, and whether wall switches inside are on the list. You get a flat number before work starts, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does a deck lighting job take in Crescent Springs?',

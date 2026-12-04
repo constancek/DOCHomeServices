@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Up on this hill, most recessed lighting jobs swap a lone centre fixture for light that reaches every corner, and the house’s era decides the route. Census figures show roughly two in five homes went up in 1939 or before, usually with plaster ceilings and rooms planned around a single pull-chain or switch light. Streets filled in during the 1960s lean toward drywall with attic space above. Close to two of every three homes are rented. Positions get pencilled overhead and the figure gets agreed before any cutting.',
+    'Up on this hill, most recessed lighting jobs swap a lone center fixture for light that reaches every corner, and the house’s era decides the route. Census figures show roughly two in five homes went up in 1939 or before, usually with plaster ceilings and rooms planned around a single pull-chain or switch light, while streets filled in during the 1960s lean toward drywall with attic space above. Close to two of every three homes are rented. In every one, positions get penciled overhead and the figure gets agreed before any cutting.',
   commonIntro:
     'Pre-war houses, two-families near Warsaw Avenue and the newer 1960s blocks each hand us a different ceiling. Four jobs dominate.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const eastPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Can an owner of a two-family on the hill have both units done together?',
-      a: 'Yes. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied electrical fixtures in good and safe working order, and a lighting upgrade is a fair moment to get there. We install lights, not leases. Tenants may swap bulbs, while ceiling cuts get booked by you.',
+      a: 'Yes, and a lighting upgrade across both units is a fair moment to meet Ohio’s ORC 5321.04 (A)(4), which holds landlords to keeping supplied electrical fixtures in good and safe working order. Because we install lights, not leases, the ceiling cuts get booked by you as the owner, while tenants may still swap bulbs themselves.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in East Price Hill',
-        body: 'Rooms laid out around one fixture glow in the middle and fade toward the walls, and table lamps only half fix it. Recessed light works once spacing gets planned. Cans placed far apart throw shadowy bands between their pools, while cans crowded together leave a room flat and harsh. First we ask where cooking, reading and walking happen, then study the joists, sketch positions, pick a housing to suit plaster or drywall, wire, mount and test each can. Our fixture count comes with its reasoning. Should a current light flicker, a fresh bulb and a quick look at the wall switch are worth trying.',
+        body: 'Rooms laid out around one fixture glow in the middle and fade toward the walls, and table lamps only half fix it. Recessed light solves that, but only once the spacing gets planned: cans placed far apart throw shadowy bands between their pools, while cans crowded together leave a room flat and harsh. So we start by asking where cooking, reading and walking happen, then study the joists, sketch positions, pick a housing to suit plaster or drywall, wire, mount and test each can. The fixture count we give you comes with its reasoning. Meanwhile, should a current light flicker, a fresh bulb and a quick look at the wall switch are worth trying.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in East Price Hill',
-        body: 'Lath, joists running against your planned row and original cable all turn up above pre-war ceilings, so we look before sawing. Where insulation will touch a housing, only an IC-rated one goes in. Any fire-rated ceiling waits for a plan that keeps its protection intact. Added cans often justify a dedicated circuit, and at the very least we tally what your present one already feeds. Old cable gets guarded while new runs are fished alongside. A stripped room goes quicker. Inspection Bureau, Inc. (IBI) handles electrical review and inspection for city addresses, and that paperwork is ours.',
+        body: 'Lath, joists running against your planned row and original cable all turn up above pre-war ceilings, so we look before sawing. What we find there sets the rules for the cans. Where insulation will touch a housing, only an IC-rated one goes in, and any fire-rated ceiling waits for a plan that keeps its protection intact. Then there is power. Added cans often justify a dedicated circuit, and at the very least we tally what your present one already feeds. While new runs are fished alongside, the old cable gets guarded. A stripped room goes quicker, since the ceiling is already open. Inspection Bureau, Inc. (IBI) handles electrical review and inspection for city addresses, and that paperwork is ours.',
       },
       {
         title: 'LED Recessed Lighting by Room in East Price Hill',
-        body: 'Kitchen counters get LED cans aimed at prep space the old ceiling globe never reached. Bathrooms take a damp-listed trim near the tub. A lower level being finished gains steady, even brightness without anything dangling. On a stairwell, cans make each tread plain to see. LEDs draw less power than incandescent bulbs and run for years, which landlords appreciate when ladder calls cost a visit.',
+        body: 'Kitchen counters get LED cans aimed at the prep space the old ceiling globe never reached, and bathrooms take a damp-listed trim near the tub. A lower level being finished gains steady, even brightness without anything dangling, and on a stairwell, cans make each tread plain to see. In every one of those rooms, LEDs draw less power than incandescent bulbs and run for years, which landlords appreciate when every ladder call costs a visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Recessed Lighting',

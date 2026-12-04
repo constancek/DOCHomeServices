@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Up on the hill east of Milford, a house in Day Heights that stays without power after the road comes back has usually lost its mast, meter box or panel to the storm, and all three are the homeowner’s. Census figures show every home here is detached and most were built in the 1960s and 1970s, so a limb that bends the mast often strains half-century-old entrance cable and an ageing panel too. Get on our list early. Pictures and a price you approve come before any tools.',
+    'Up on the hill east of Milford, a house in Day Heights that stays without power after the road comes back has usually lost its mast, meter box or panel to the storm, and all three are the homeowner’s. Census figures show every home here is detached and most were built in the 1960s and 1970s, so a limb that bends the mast often strains half-century-old entrance cable and an aging panel too. Getting on our list early puts your house in line sooner, and pictures and a price you approve come before any tools.',
   emergencyParagraph:
     'A storm outage here shuts down the furnace blower, the AC and the basement sump, frequently while water is still pouring off the gutters. Downed lines are 911 and utility business first. Expect a crowded morning after, yet we still get to most calls in Day Heights before dark, weekend days included.',
   commonIntro:
@@ -10,11 +10,11 @@ export const dayHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a permit needed before power comes back after storm repair in Day Heights?',
-      a: 'It is. Repairs to the mast, meter base or entrance cable must be permitted and inspected before any reconnect. We can begin urgent work ahead of the filing, yet the paperwork still goes in and the inspection still happens, since the utility refuses to energise a repair that bypassed them.',
+      a: 'It is. Repairs to the mast, meter base or entrance cable must be permitted and inspected before any reconnect. We can begin urgent work ahead of the filing, yet the paperwork still goes in and the inspection still happens, since the utility refuses to energize a repair that bypassed them.',
     },
     {
       q: 'After a storm, why would only half our house have power in Day Heights?',
-      a: 'Often one of the two legs feeding the house has been lost, or the panel took damage inside, though the outside looks normal. Every time a tripping breaker gets reset, fault current runs through parts that may already be hurt. We track down the cause, and now and then the answer is a new panel.',
+      a: 'Often one of the two legs feeding the house has been lost, or the panel took damage inside, though the outside looks normal. Try not to keep resetting a breaker that trips, because every reset sends fault current through parts that may already be hurt. We track down the cause, and now and then the answer is a new panel.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Day Heights',
-        body: 'A wire the wind tore loose may lie hidden in wet grass, so assume it carries current. Herd the family and the dog indoors, and let branches stay where they fell. Your first two calls are 911 and the utility. A portable generator belongs in the driveway, nowhere near doors or windows, with separate cords to the freezer or lamps. Never patch it into a socket or the panel without a transfer switch, since current then flows out along the drop toward a lineworker. A main breaker that won’t stay on stays off. Ring us about mast or meter damage before the rake comes out.',
+        body: 'A wire the wind tore loose may lie hidden in wet grass, so assume it carries current, herd the family and the dog indoors, and let branches stay where they fell. Your first two calls are 911 and the utility. If you run a portable generator, it belongs in the driveway, nowhere near doors or windows, with separate cords to the freezer or lamps. Never patch it into a socket or the panel without a transfer switch, since current then flows out along the drop toward a lineworker. Likewise, a main breaker that won’t stay on stays off. Once everyone is safe, ring us about mast or meter damage before the rake comes out.',
       },
       {
         title: 'Surge Damage After a Storm in Day Heights',
@@ -50,7 +50,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'What does an insurance adjuster want after a storm damages my mast?',
-        a: 'Damage on the homeowner’s side is a matter for your own policy, since the utility doesn’t pay for it. Adjusters usually ask for pictures and an itemised invoice, so we photograph before moving a thing and break the bill down part by part. Financing is open to qualifying homeowners.',
+        a: 'Adjusters usually ask for pictures and an itemized invoice, so we photograph before moving a thing and break the bill down part by part. That paperwork goes to your own policy, since damage on the homeowner’s side is a matter for you and your insurer and the utility doesn’t pay for it. If the claim leaves a gap, financing is open to qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician come to Day Heights after a bad storm?',

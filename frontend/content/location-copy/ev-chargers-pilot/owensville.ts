@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, about half the homes went up in the 1960s and 1970s, Census figures show, and a panel from those years has usually been filled breaker by breaker since. Electric heat is the norm here too, so winter already leans on that panel before any car does. The load calculation decides the job. Detached houses, the bulk of the village, make the layout simple if the car parks alongside. We read the panel first, tell you if the dealer cord suffices, and price everything up front.',
+    'In Owensville, about half the homes went up in the 1960s and 1970s, Census figures show, and a panel from those years has usually been filled breaker by breaker since. Electric heat is the norm here too, so winter already leans on that panel before any car does, which is why the load calculation decides the job. Detached houses, the bulk of the village, make the layout simple if the car parks alongside. We read the panel first, tell you if the dealer cord suffices, and price everything up front.',
   commonIntro:
     'Around Owensville and the rest of Stonelick Township, four signs usually tell us a house is due for proper charging.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Owensville',
-        body: 'On Level 2 the battery climbs back far quicker than it does on a wall socket, which means longer drives between charges and the car spending fewer hours tied to the house. Come home to Owensville, plug in, and by the time the coffee is made it’s full, with no side trip to find a public charger. Electricity at home usually runs cheaper than public charging, and off-peak discounts are common among utilities, so it pays to ask yours. In a house that already carries electric heat, the correct breaker, wire and grounding matter doubly, since an undersized circuit cooks. Future buyers have started looking for chargers, too.',
+        body: 'On Level 2 the battery climbs back far quicker than it does on a wall socket, which means longer drives between charges and the car spending fewer hours tied to the house. Come home to Owensville, plug in, and by the time the coffee is made it’s full, with no side trip to find a public charger. Electricity at home usually runs cheaper than public charging, and off-peak discounts are common among utilities, so it pays to ask yours. In a house that already carries electric heat, the correct breaker, wire and grounding matter doubly, since an undersized circuit cooks. Done right, the charger also counts when you sell, because future buyers have started looking for one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Owensville',
-        body: 'Level 1, the cord from the trunk on a plain 120-volt outlet, puts back only a few miles an hour. Short errands with a healthy outlet near the car can run on that indefinitely, and if your week looks like that, skip us. A long daily drive or a second EV usually justifies Level 2 on a 240-volt circuit nobody else shares, typically on a 40 to 60 amp breaker depending on the unit. Ahead of any call, confirm the cord’s outlet isn’t feeding other things, and keep extension cords and tired, loose or warm outlets out of the picture.',
+        body: 'Level 1, the cord from the trunk on a plain 120-volt outlet, puts back only a few miles an hour. Short errands with a healthy outlet near the car can run on that indefinitely, and if your week looks like that, skip us. A long daily drive or a second EV usually justifies Level 2 on a 240-volt circuit nobody else shares, typically on a 40 to 60 amp breaker depending on the unit. Whichever way you lean, look at the outlet the cord uses now: confirm it isn’t feeding other things, and keep extension cords and tired, loose or warm outlets out of the picture until a circuit is sorted.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Owensville',
-        body: 'The year a house was built in Owensville is only a hint. What decides it is the load calculation, which totals the electric heat, the water heater and the appliances before the charger is added. Leftover capacity becomes a dedicated circuit. No leftover means load management and a panel or service upgrade quoted together, and you decide. Clermont County Building Inspection issues permits in the village, and we pull ours there and book the final inspection.',
+        body: 'The year a house was built in Owensville is only a hint about whether a charger will fit. What decides it is the load calculation, which totals the electric heat, the water heater and the appliances before the charger is added. If capacity is left over, it becomes a dedicated circuit for the charger. If none is left, we quote load management and a panel or service upgrade together, and you decide which way to go. Clermont County Building Inspection issues permits in the village, and we pull ours there and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How does pricing work for an EV charger at a house in Owensville?',
-        a: 'A single flat rate follows the panel check. The charger itself, the distance the wire travels to your parking spot, and any panel work needed to carry the new load shape that number. Work begins only after you approve it, and financing can help spread the cost.',
+        a: 'You get a single flat rate once we have checked your panel. That number is shaped by the charger itself, the distance the wire travels from the panel to your parking spot in Owensville, and any panel work needed to carry the new load. Work begins only after you approve it, and financing can help spread the cost.',
       },
       {
         q: 'How many hours will an EV charger installation take in Owensville?',

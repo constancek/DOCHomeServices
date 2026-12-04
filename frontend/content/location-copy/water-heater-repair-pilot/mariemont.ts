@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'In Mariemont the water heater is nearly always in the basement of a house built before or just after the war. Census figures put the median home at 1945, with 36.8% built in 1939 or earlier, so tanks often sit on flue connections and gas lines that have been rerouted more than once. The village’s apartment buildings are a different job, with smaller tanks tucked into closets. Either way, we track down the fault and give you a price before any work begins.',
   emergencyParagraph:
-    'Water spreading from the tank: turn the handle on the cold pipe overhead, then shut off its fuel. Gas in the air: get outside, don’t touch a light or the pilot, and phone the gas company from the sidewalk. Carbon monoxide alarm: people out first. Most calls get a same-day visit, weekends too; infants and grandparents shouldn’t go without.',
+    'If water is spreading from the tank, turn the handle on the cold pipe overhead, then shut off its fuel. If you smell gas, get outside, don’t touch a light or the pilot, and phone the gas company from the sidewalk. A carbon monoxide alarm means people out first. Infants and grandparents shouldn’t go without for long, so most calls get a same-day visit, weekends too.',
   commonIntro:
     'Most water heater calls in Mariemont start in a pre-war basement. These are the ones we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some Mariemont calls end before we park. Weekend guests can drain a tank, and patience refills it. The dial on the front may have been nudged toward warm. Gas tanks need their supply handle lined up with the pipe; with no odor in the basement, a dead pilot can be relit using the printed steps on the jacket. Electric ones need their circuit on in the panel. Past that, book us for a puddle that keeps coming back, brown hot water, a relief valve that has let go twice, or soot and scorching around the burner door. We find the cause and you approve the price first.',
+        body: 'Some calls in Mariemont end before we park, because the heater isn’t actually broken. Weekend guests can drain a tank, and patience refills it, or the dial on the front may have been nudged toward warm. Gas tanks need their supply handle lined up with the pipe, and with no odor in the basement, a dead pilot can be relit using the printed steps on the jacket, while electric ones need their circuit on in the panel. Past that, book us for a puddle that keeps coming back, brown hot water, a relief valve that has let go twice, or soot and scorching around the burner door. We find the cause and you approve the price first.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mariemont?',

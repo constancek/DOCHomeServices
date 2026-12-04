@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'A door hanger left at a house in Lakeside Park, saying power stays off pending repairs, means a licensed electrician has to set right the owner’s equipment and, in most cases, an inspector must approve it before the utility comes back. Census figures put the median house here in 1964, with roughly one in six built before 1940. Those prewar houses are where tired panels and long-overheated sockets turn up most. You get a diagnosis first, then a written price to approve.',
   emergencyParagraph:
-    'A house cut off at the meter has no furnace, no air conditioning and no sump pump, and every outage day adds expense. Stay clear of any meter box leaning away from the siding. A fallen wire means calling 911 and Duke Energy Kentucky before anything else. Most homes in Lakeside Park get an electrician the same day, weekends included.',
+    'A house cut off at the meter has no furnace, no air conditioning and no sump pump, and every outage day adds expense. While you wait, stay clear of any meter box leaning away from the siding, and if a wire has fallen, call 911 and Duke Energy Kentucky before anything else. Most homes in Lakeside Park get an electrician the same day, weekends included.',
   commonIntro:
     'Across the postwar streets and the older prewar houses in Lakeside Park, a service gets cut for one of these reasons more than any other:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Lakeside Park',
-        body: 'With the house dark, a plan beats guesses. Ours runs from the weatherhead and roof bracket, down the riser and service conductors, through the socket and into the panel, finishing at the ground connections. Postwar houses here sometimes hide a second weak spot behind the obvious one,, and we quote it now. The findings decide between a mast, a socket or a panel and set the permit. We correct grounding and bonding to present code as part of the same visit. Paperwork and the inspection request are filed on booking day. After the meter returns, circuits come up in turn, with a written list of concerns.',
+        body: 'With the house dark, a plan beats guesses. Ours runs from the weatherhead and roof bracket, down the riser and service conductors, through the socket and into the panel, finishing at the ground connections. Postwar houses here sometimes hide a second weak spot behind the obvious one, and following that whole path is how we find it and quote it now rather than after the power is back. What we find decides between a mast, a socket or a panel, and that choice sets the permit. Grounding and bonding get corrected to present code during the same visit, and the paperwork and inspection request are filed on booking day. After the meter returns, circuits come up in turn, and you get a written list of any concerns.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Lakeside Park',
-        body: 'Utility crews tag a service they will not switch on, typically because the panel is unsafe, grounding is absent, conductors are exposed or the socket shows heat damage. Read the tag as an instruction issued for cause. Sweeping away the burnt debris changes nothing. The tag is lifted only once a licensed electrician fixes what caused it and the inspector signs. If your meter is missing or carries a lock, leave both alone. Kentucky makes tampering with a utility meter a criminal offence, and reconnecting a faulted service on your own drives power into equipment that has already failed a safety call.',
+        body: 'Utility crews tag a service they will not switch on, typically because the panel is unsafe, grounding is absent, conductors are exposed or the socket shows heat damage. Read the tag as an instruction issued for cause. Sweeping away the burnt debris changes nothing. The tag is lifted only once a licensed electrician fixes what caused it and the inspector signs. If your meter is missing or carries a lock, leave both alone, because Kentucky makes tampering with a utility meter a criminal offense, and reconnecting a faulted service on your own drives power into equipment that has already failed a safety call.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Lakeside Park',
-        body: 'An inherited prewar house, or one that sat empty after a sale, can have a panel and grounding well behind today’s code, so we take more care before energising it. A short inspection settles some cases and a new panel settles others. The labour, permit and inspection run about even for a rebuild or a correctly sized modern service, so both prices go side by side.',
+        body: 'An inherited prewar house, or one that sat empty after a sale, can have a panel and grounding well behind today’s code, so we take more care before energizing it. What we find decides the path: a short inspection settles some cases and a new panel settles others. The labor, permit and inspection run about even for a rebuild or a correctly sized modern service, so both prices go side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Can I remove the meter lock and switch the power on myself?',
-        a: 'Please leave it. Locks and meters are utility property, and Kentucky makes tampering with them a criminal offence. The defect behind the cut also remains, so early power lands right on it. A licensed fix and an approved inspection have to happen before the utility puts the meter back.',
+        a: 'Please leave it alone. Locks and meters are utility property, and Kentucky makes tampering with them a criminal offense. Switching on early doesn’t solve anything either, because the defect behind the cut is still there and the power lands right on it. A licensed fix and an approved inspection have to happen before the utility puts the meter back.',
       },
     ],
   },

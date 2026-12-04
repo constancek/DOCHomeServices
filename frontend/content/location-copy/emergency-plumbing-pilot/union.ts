@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union has gone from farmland to subdivisions in a hurry, and its plumbing emergencies follow that history. Census figures put eight in ten homes here at 2000 or newer, with a median build year of 2007, so the culprit is seldom rusted pipe. It’s a washer hose that bursts, a fitting that slips behind drywall or an original water heater finally splitting its tank. Most houses are detached and lived in by their owners. We halt the water, then quote one flat price for you to accept before any repair.',
+    'Union has gone from farmland to subdivisions in a hurry, and its plumbing emergencies follow that history. Census figures put eight in ten homes here at 2000 or newer, with a median build year of 2007, so the culprit is seldom rusted pipe. Instead it’s a washer hose that bursts, a fitting that slips behind drywall or an original water heater finally splitting its tank, and since most houses are detached and lived in by their owners, the owner is usually the one standing in the water. We halt the flow first, then quote one flat price for you to accept before any repair.',
   emergencyParagraph:
     'A split hose beside a finished room or a toilet spilling over upstairs can ruin drywall, carpet and cabinets long before evening. Northern Kentucky sees about 100 freezing nights a year, and a pipe run through an exterior wall can freeze. Call and a plumber is usually at your door before the day is out, Saturday and Sunday too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Union',
-        body: 'In a town this new, the water heater is often the first big appliance to quit, and it tends to pick a morning when the whole family needs a shower. A tank weeping at the base gets replaced with a tank or tankless unit as soon as we can manage that day, while a bad control or element gets fixed on the spot. Sewer trouble here is usually a main line choked with wipes or grease, so the tub gurgles whenever the toilet flushes. We clear it and send a camera down if it returns. A toilet that keeps running or a sudden pressure drop gets the same quick visit.',
+        body: 'In a town this new, the water heater is often the first big appliance to quit, and it tends to pick a morning when the whole family needs a shower. A tank weeping at the base gets replaced with a tank or tankless unit as soon as we can manage that day, while a bad control or element gets fixed on the spot. Sewer trouble here is usually a main line choked with wipes or grease, so the tub gurgles whenever the toilet flushes. We clear it and send a camera down if it returns. Smaller problems, such as a toilet that keeps running or a sudden pressure drop, get the same quick visit.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Union',

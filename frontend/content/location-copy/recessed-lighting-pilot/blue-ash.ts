@@ -8,7 +8,7 @@ export const blueAsh: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who issues the permit for new recessed lights in Blue Ash?',
-      a: 'Blue Ash has its own Community Development department, and it takes building and electrical permits on a single application. Most jurisdictions around here want a permit for new recessed lights. We prepare the application, set the inspection date and stand in the room when the inspector arrives.',
+      a: 'Blue Ash has its own Community Development department, and it takes building and electrical permits on a single application. Most jurisdictions around here want a permit for new recessed lights, so we prepare the application, set the inspection date and stand in the room when the inspector arrives.',
     },
     {
       q: 'Can you put recessed lights in a first-floor ceiling with a bedroom above it?',
@@ -31,20 +31,20 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Blue Ash',
-        body: 'Most rooms we see in Blue Ash were lit for the 1980s, with one flush dome per room and a fluorescent box in the kitchen. The fix is a planned grid. Leave big gaps and the floor between cans goes gray; bunch them up and the room glares like an office. We line the light up with the island, the sofa and the route from the garage door to the stairs. We study the room, sketch the grid along the joists, choose a housing, run the wire, set each light and check the brightness. Then we tell you how many fixtures that room actually needs.',
+        body: 'Most rooms we see in Blue Ash were lit for the 1980s, with one flush dome per room and a fluorescent box in the kitchen. The fix is a planned grid, and spacing makes or breaks it: leave big gaps and the floor between cans goes gray, bunch them up and the room glares like an office. We line the light up with the island, the sofa and the route from the garage door to the stairs. We study the room and sketch the grid along the joists, which tells you how many fixtures that room actually needs, then choose a housing, run the wire, set each light and check the brightness.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Blue Ash',
-        body: 'Blown insulation often covers the attic floor in a 1980s house, so each housing over a top-floor room is one rated to sit in direct contact with it, and the insulation goes back over it when we leave. The ceiling of an attached garage with a bedroom over it is usually a fire separation, and we won’t punch holes in it without a plan to keep it rated. Expect a dedicated circuit, or at minimum a load check on the panel. We fish new cable past the existing runs without nicking them. With the kitchen drywall down, this goes fast. If it’s finished, openings stay small and patching stays tidy.',
+        body: 'Blown insulation often covers the attic floor in a 1980s house, so each housing over a top-floor room is one rated to sit in direct contact with it, and the insulation goes back over it when we leave. The ceiling of an attached garage with a bedroom over it is usually a fire separation, and we won’t punch holes in it without a plan to keep it rated. Expect a dedicated circuit, or at minimum a load check on the panel. We fish new cable past the existing runs without nicking them. How much opening that takes depends on the kitchen: with the drywall down, this goes fast, and if it’s finished, openings stay small and patching stays tidy.',
       },
       {
         title: 'LED Recessed Lighting by Room in Blue Ash',
-        body: 'Kitchens from the 1980s in Blue Ash usually trade the fluorescent box for a row of LED cans over the island and counters. Bathrooms get trims built for damp spaces. A family room can drop to a low glow for a movie and come up for homework. Accent cans can graze a fireplace wall or light the inside of glass cabinets. LED fixtures keep going for years and draw less electricity than the bulbs they replace.',
+        body: 'Kitchens from the 1980s in Blue Ash usually trade the fluorescent box for a row of LED cans over the island and counters, and the other rooms follow with their own needs. Bathrooms get trims built for damp spaces. A family room can drop to a low glow for a movie and come up for homework, while accent cans can graze a fireplace wall or light the inside of glass cabinets. Whichever room they go in, LED fixtures keep going for years and draw less electricity than the bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Recessed Lighting',
     whyParagraph:
-      'We read the joists, the attic and the panel schedule before a saw comes out, lay the grid so no corner goes dim, wire it to code and hand you a flat number first. Our electricians are licensed.',
+      'Our licensed electricians read the joists, the attic and the panel schedule before a saw comes out, then lay the grid so no corner goes dim, wire it to code and hand you a flat number first.',
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost in Blue Ash?',

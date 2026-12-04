@@ -35,12 +35,12 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Cold Spring',
-        body: 'Northern Kentucky Augusts feel like a damp towel, and a winter of electric heat leaves a sealed house parched. Wired into the ducts, a dehumidifier pulls the summer moisture down. Mounted at the air handler, a humidifier restores some in winter. Whole-home purifiers and media filters reach each room on the system, eliminating pet dander and airborne bacteria where allergic kids sleep.',
+        body: 'Northern Kentucky Augusts feel like a damp towel, and a winter of electric heat leaves a sealed house parched, so the air here needs help in both directions. Wired into the ducts, a dehumidifier pulls the summer moisture down, and mounted at the air handler, a humidifier restores some in winter. Because they ride the same system, whole-home purifiers and media filters reach each room too, eliminating pet dander and airborne bacteria where allergic kids sleep.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Newer, tightly sealed houses and townhomes are most of our air quality work in Cold Spring. We send licensed, insured technicians, screen every employee with background checks and drug tests, and agree the price first.',
+      'Newer, tightly sealed houses and townhomes are most of our air quality work in Cold Spring, since a home built that tight holds onto whatever gets into its air. We send licensed, insured technicians, screen every employee with background checks and drug tests, and agree the price first.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality work cost in Cold Spring?',
@@ -48,7 +48,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'How do I know if my house has poor indoor air?',
-        a: 'Sniffles that clear up on vacation, a closed-up or locker-room smell, furniture needing a wipe again by tomorrow, fogged glass on winter mornings and sparks off the carpet. Sealed newer houses add one more tell, which is dinner still scenting the hallway at lunchtime. A single clue justifies a test.',
+        a: 'The signs are sniffles that clear up on vacation, a closed-up or locker-room smell, furniture needing a wipe again by tomorrow, fogged glass on winter mornings and sparks off the carpet. Sealed newer houses add one more tell, which is dinner still scenting the hallway at lunchtime. Any single one of those clues justifies a test.',
       },
       {
         q: 'How often should a furnace or heat pump filter be replaced?',

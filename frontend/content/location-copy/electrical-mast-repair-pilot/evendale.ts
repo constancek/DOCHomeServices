@@ -33,11 +33,11 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Evendale',
-        body: 'Newer houses don’t dodge weather, so storms still top our list of mast calls from Evendale. Think of a big branch draped over the line heading to your gutter. That pole was sized for punishment, so it’s your pipe that yields and leans. A blustery week can coax the same lean out of it without any branch. The leak is what we chase, since a cracked roof boot or a pulled bracket invites rain, and Duke keeps you dark until that’s sorted. Weather damage to your gear belongs with your homeowner’s policy, not the utility. Once skies clear, walk to the driveway and eyeball the pipe.',
+        body: 'Newer houses don’t dodge weather, so storms still top our list of mast calls from Evendale. Picture a big branch draped over the line heading to your gutter: the pole was sized for that kind of punishment, so it’s the pipe on your house that yields and leans, and a blustery week can coax the same lean out of it without any branch at all. The leak is what we chase, since a cracked roof boot or a pulled bracket invites rain, and Duke keeps you dark until that’s sorted. Weather damage to your gear belongs with your homeowner’s policy, not the utility. Once skies clear, walk to the driveway and eyeball the pipe.',
       },
       {
         title: 'The Utility’s Side and Yours in Evendale',
-        body: 'Duke’s property runs from its pole along the overhead span to the bracket on your siding, and it includes the meter. Weatherhead, pipe, riser, entrance cable and meter box sit on your side of that bracket. Duke shuts things down, we spend a single day working, an inspector approves it, and Duke flips you back on. Booking with us puts that permit in motion straight away.',
+        body: 'Duke’s property runs from its pole along the overhead span to the bracket on your siding, and it includes the meter. The weatherhead, pipe, riser, entrance cable and meter box sit on your side of that bracket, and that is the part we repair. Duke shuts things down first, we spend a single day working, an inspector approves it, and then Duke flips you back on. Because the permit has to come first, booking with us puts it in motion straight away.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'Can a storm damage the mast on a newer house?',
-        a: 'Sure, a young house offers no protection there. Branches dropping across the overhead wires strain the pipe while the pole stands firm, and persistent wind leans it slowly. Should the roof boot crack or the bracket slip, rainwater heads for the meter base, and nobody re-energizes until a passed inspection.',
+        a: 'Sure, a young house offers no protection there. Branches dropping across the overhead wires strain the pipe while the pole stands firm, and persistent wind leans it slowly over time. The trouble also travels past the mast itself: should the roof boot crack or the bracket slip, rainwater heads for the meter base, and nobody re-energizes the house until it passes inspection.',
       },
     ],
   },

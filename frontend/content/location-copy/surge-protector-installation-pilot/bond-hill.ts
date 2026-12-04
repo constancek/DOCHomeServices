@@ -31,11 +31,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Bond Hill',
-        body: 'Renting a flat in Bond Hill with a TV and a computer as your valuables means a couple of solid outlet strips will do, and you can skip us. An owner with central air, a furnace, a newer fridge and a house wired with smart devices gets more from a panel unit, while the strips stay put on the TV and computer as backup. Two checks come before buying anything. In houses this old, flicker and stray trips are often a wiring or panel fault rather than surges, and we look for that before quoting. A strip that soaked up one big surge might be spent.',
+        body: 'Renting a flat in Bond Hill with a TV and a computer as your valuables means a couple of solid outlet strips will do, and you can skip us. An owner with central air, a furnace, a newer fridge and a house wired with smart devices gets more from a panel unit, while the strips stay put on the TV and computer as backup. Two checks come before buying anything. First, in houses this old, flicker and stray trips are often a wiring or panel fault rather than surges, and we look for that before quoting. Second, a strip that soaked up one big surge might be spent, so an older strip may not be protecting much.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Bond Hill',
-        body: 'Our electrician pulls the panel cover to find an empty slot and the best place to land the protector, and older panels here often turn out crowded or tired. Those get put right first, through Electrical Panel Replacement when it’s warranted, and you call it. The work meets code and the maker’s instructions, and we prove it before we pack up. IBI, Inspection Bureau, Inc., checks electrical permits for the city, and we file and schedule.',
+        body: 'Our electrician pulls the panel cover to find an empty slot and the best place to land the protector, and older panels here often turn out crowded or tired. A protector is only as good as the panel it sits in, so those get put right first, through Electrical Panel Replacement when it’s warranted, and you call it. The work meets code and the maker’s instructions, and we prove it before we pack up. IBI, Inspection Bureau, Inc., checks electrical permits for the city, and we file and schedule.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Bond Hill Choose Us for Surge Protection',

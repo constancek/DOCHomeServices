@@ -4,7 +4,7 @@ export const owensville: LocationServiceCopy = {
   localParagraph:
     'Owensville is a small Stonelick Township village whose houses mostly came along during the Johnson and Nixon years. Census figures give a median build year of 1974, and about half went up between 1960 and 1979, so plenty of vanities, tub spouts and toilet tanks are still the ones the builder set. A fair share of homes sit in small apartment buildings, and most households rent, so tenants should alert the landlord quickly. We identify the worn piece, and the owner accepts a set price before tools come out.',
   emergencyParagraph:
-    'An overflowing toilet or a burst laundry hose floods vinyl floors within moments and creeps under cabinets and into rooms below. Older relatives slip easily on that wet vinyl, so close the house shutoff right away. When winter turns bitter, water lines along outer walls can freeze. Most calls in Owensville get fixed that day, weekends included.',
+    'An overflowing toilet or a burst laundry hose floods vinyl floors within moments and creeps under cabinets and into rooms below. Older relatives slip easily on that wet vinyl, so close the house shutoff right away. Winter brings its own risk, because when it turns bitter, water lines along outer walls can freeze. Most calls in Owensville get fixed that day, weekends included.',
   commonIntro:
     'Across Owensville, homes from the sixties and seventies tend to warn us in these four ways:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Owensville',
-        body: 'Here, hidden leaks favor three spots, namely around toilets and tubs, inside sink cabinets and within the drywall separating two apartments. They go unseen until flooring softens or a mark spreads, and one steady seep can send tens of thousands of gallons down the drain. Our plumbers check each fixture in turn and meter the wall or floor for moisture before opening anything. After the repair, water runs through everything again to confirm it’s dry, and the work area gets cleaned. Early fixes keep mold from settling in.',
+        body: 'In Owensville, hidden leaks favor three spots: around toilets and tubs, inside sink cabinets and within the drywall separating two apartments. They go unseen until flooring softens or a mark spreads, and one steady seep can send tens of thousands of gallons down the drain. Our plumbers check each fixture in turn and meter the wall or floor for moisture before opening anything. After the repair, water runs through everything again to confirm it’s dry, and the work area gets cleaned. Catching a leak early also keeps mold from settling into the wet spot.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Owensville',
-        body: 'When only one faucet is feeble, we unscrew its aerator first. When every tap is feeble, the incoming line or a half-closed valve is to blame. A recurring clog may sit in a trap or farther down the drain, and the cure differs. We find which, tame showers that swing temperature and offer checkup visits, so the same complaint doesn’t return.',
+        body: 'Weak water tells us different things depending on where it shows up. When only one faucet is feeble, we unscrew its aerator first, since the trouble is often right at that tap. When every tap is feeble, the incoming line or a half-closed valve is to blame. Clogs work along the same lines, since a recurring one may sit in a trap or farther down the drain, and the cure differs. We find which it is, tame showers that swing temperature and offer checkup visits, so the same complaint doesn’t return.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who figure out why a part quit, tell you before starting and give one fixed price to approve. Most repairs in Owensville are finished in a single visit, typically the day you phone.',
+      'Our licensed plumbers figure out why a part quit, tell you before starting and give you one fixed price to approve. Most repairs in Owensville are finished in a single visit, typically the day you phone.',
     sharedFaqs: [
       {
         q: 'What sorts of plumbing repair do you handle in Owensville?',

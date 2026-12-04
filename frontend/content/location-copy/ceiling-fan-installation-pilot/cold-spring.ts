@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'In Cold Spring, close to half of today’s homes went up after 1999, Census figures show, and nearly a quarter are townhouses or condos. So the questions are height and weather, since two-story family rooms call for a down rod and covered decks for a fan built for damp air. A builder’s light box over a newer bedroom can still be too light for a fan. Before quoting, we open it up, tell you if rebalancing would do, and pin down the price ahead of removing the old fixture.',
+    'In Cold Spring, close to half of today’s homes went up after 1999, Census figures show, and nearly a quarter are townhouses or condos. With houses that new, the questions are mostly height and weather, since a two-story family room calls for a down rod and a covered deck needs a fan built for damp air. Newer does not always mean ready, though, because a builder’s light box over a bedroom can still be too light to carry a fan. Before quoting, we open that box up, tell you if rebalancing would do, and pin down the price ahead of removing the old fixture.',
   commonIntro:
     'Newer houses and townhouses make up most of Cold Spring, and these are the fan problems they bring us.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Cold Spring',
-        body: 'Townhouse and newer-house owners can clear up a lot alone. Snug the blade screws and hanger bracket, then shift the balance kit’s clip weights until the shake settles. Fresh batteries revive most remotes, and a fan that seems dead is sometimes only switched off by its pull chain or the wall switch. Each autumn, slide the reverse switch. Hand it to a licensed electrician once the box lacks a fan rating, new cable or a switch is involved, the ceiling is two stories up, or the fan hums, smells hot or sets lights flickering. Rooms that stay gloomy can get Recessed Lighting from us too.',
+        body: 'Townhouse and newer-house owners can clear up a lot alone. A wobble usually traces to loose hardware, so snug the blade screws and hanger bracket, then shift the balance kit’s clip weights until the shake settles. Fresh batteries revive most remotes, and a fan that seems dead is sometimes only switched off by its pull chain or the wall switch. Each autumn, slide the reverse switch so the blades send warm air back down. Hand it to a licensed electrician once the box lacks a fan rating, new cable or a switch is involved, the ceiling is two stories up, or the fan hums, smells hot or sets lights flickering. And if a room stays gloomy even with the fan sorted, we can add Recessed Lighting there too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Cold Spring',

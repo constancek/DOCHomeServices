@@ -12,7 +12,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'I rent in a large apartment complex in Forestville. Can I hire you directly?',
-      a: 'Your request has to go through management. Send the office a written note, keep your own copy, and let them book the electrician. Under ORC 5321.04 (A)(4), an Ohio landlord answers for keeping any electrical fixtures provided in good and safe working order. Leases sit outside our work. Meanwhile, quit using an outlet that smells hot.',
+      a: 'Your request has to go through management. Send the office a written note, keep your own copy, and let them book the electrician. Under ORC 5321.04 (A)(4), an Ohio landlord answers for keeping any electrical fixtures provided in good and safe working order, and leases sit outside our work. While you wait for the office to act, quit using any outlet that smells hot.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Forestville',
-        body: 'In a newer house the gain is usually targeted. A remodel or addition gets properly sized circuits, and the rest of the system stops carrying more than it was built for. In the older houses, swapping aluminum branch wire removes the connections that loosen and heat up over the years. Wiring faults are a leading cause of house fires, and fewer overloaded runs means less overheating. Either way the work meets current code, keeps the system steady, supports a modern heat pump and larger appliances, and helps resale. Smart devices and new lighting fit in easily afterward.',
+        body: 'In a newer house the gain is usually targeted: a remodel or addition gets properly sized circuits, and the rest of the system stops carrying more than it was built for. In the older houses, swapping aluminum branch wire removes the connections that loosen and heat up over the years. Both changes cut the same risk, since wiring faults are a leading cause of house fires and fewer overloaded runs means less overheating. Either way the work meets current code and keeps the system steady, with room for a modern heat pump and larger appliances, which also helps at resale. Smart devices and new lighting fit in easily afterward.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Forestville',
-        body: 'Most houses here end up with a partial job, and testing confirms it. New circuits for a kitchen, a finished basement or an addition, plus repairs to a few weak runs, are partial work. A whole-home price only makes sense if aluminum or failing original wiring turns up throughout, and then it sits beside the partial, with breakers updated, loads balanced and a panel upgrade if needed. You decide. Before you book, reset GFCI outlets in baths, the garage and outside, check that a tripped breaker holds, and remember one dead outlet is usually just that outlet.',
+        body: 'Most houses here end up with a partial job, and testing confirms it. Partial work means new circuits for a kitchen, a finished basement or an addition, plus repairs to a few weak runs. A whole-home price only makes sense if aluminum or failing original wiring turns up throughout, and then it sits beside the partial price, with breakers updated, loads balanced and a panel upgrade if needed, so you can decide between them. Some problems are simpler still, so before you book, reset GFCI outlets in baths, the garage and outside, check that a tripped breaker holds, and remember one dead outlet is usually just that outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Forestville',
@@ -44,11 +44,11 @@ export const forestville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'In Forestville, what does rewiring part of a house cost?',
-        a: 'Once testing is done, a written flat rate follows. Its size depends on the area involved, the count of new circuits, access through attic or basement, and any panel update. Approval comes from you before anyone starts.',
+        a: 'Once testing is done, a written flat rate follows. Its size depends on the area involved, the count of new circuits, access through the attic or basement, and whether the panel needs an update to carry the new work. You approve that figure before anyone starts.',
       },
       {
         q: 'Can we keep living at home during a rewire in Forestville?',
-        a: 'Yes. A single area is worked on at a time, so lights and appliances elsewhere keep running, and we call ahead before every shutoff. With an addition or remodel, much of the house is never touched. Planned openings are listed in the scope.',
+        a: 'Yes. A single area is worked on at a time, so lights and appliances elsewhere keep running, and we call ahead before every shutoff. With an addition or remodel, much of the house is never touched, and every planned opening in a wall or ceiling is listed in the scope, so you know ahead of time where we’ll be cutting.',
       },
       {
         q: 'Can I wire my own addition or remodel in Forestville?',

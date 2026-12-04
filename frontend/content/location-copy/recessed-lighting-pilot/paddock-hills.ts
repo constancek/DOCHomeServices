@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Paddock Hills',
-        body: 'Period houses here were drawn up for a single ceiling light per room plus plenty of lamps. Wanting more, you start with us reviewing the room and its framing and learning where you cook, read and walk, so light lands right there. Cans set far apart leave a patchwork of bright spots and gloom; jammed together, they wash a room flat. We suggest a count for balanced light, pick housings suited to plaster and joists, then wire, mount and test. If a light has just quit, try a new bulb, its switch, the breaker and an LED-rated dimmer first.',
+        body: 'Period houses here were drawn up for a single ceiling light per room plus plenty of lamps. When you want more, we start by reviewing the room and its framing and learning where you cook, read and walk, so light lands right there. How the room feels depends on spacing, since cans set far apart leave a patchwork of bright spots and gloom, and cans jammed together wash a room flat. We suggest a count for balanced light, pick housings suited to plaster and joists, then wire, mount and test. If a light has simply quit, try a new bulb, its switch, the breaker and an LED-rated dimmer before planning anything bigger.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Paddock Hills',
@@ -35,7 +35,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Paddock Hills',
-        body: 'In a kitchen in Paddock Hills, LED cans light the counters evenly and can wash soft light down cabinet faces. Bathrooms get damp-listed trims. A finished basement turns bright and open with nothing hanging low. Upstairs, a dim landing brightens without another globe. LEDs use a fraction of the power of incandescent bulbs and run for years, so changes are rare.',
+        body: 'In a kitchen in Paddock Hills, LED cans light the counters evenly and can wash soft light down cabinet faces. The same fixtures adapt to the rest of the house: bathrooms get damp-listed trims, a finished basement turns bright and open with nothing hanging low, and upstairs a dim landing brightens without another globe. Because LEDs use a fraction of the power of incandescent bulbs and run for years, changes are rare wherever they go.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Recessed Lighting',

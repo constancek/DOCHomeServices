@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Crescent Springs is not what people expect. The median home here dates from 1993 by Census figures, and 49.8% of homes are in buildings of five or more units, so plenty of our calls come from condos and apartment complexes. Where there’s a house, the ductless unit usually serves a bonus room, a three-season room or a garage converted to a workshop. In rentals, the owner or the complex office arranges repairs. With systems this young, the answer is usually one part, named and priced before work.',
+    'Crescent Springs is not what people expect. The median home here dates from 1993 by Census figures, and 49.8% of homes are in buildings of five or more units, so plenty of our calls come from condos and apartment complexes, and in the rentals among them the owner or the complex office arranges repairs. Where there’s a house, the ductless unit usually serves a bonus room, a three-season room or a garage converted to a workshop. With systems this young, the answer is usually one part, named and priced before work.',
   emergencyParagraph:
-    'Northern Kentucky gets about 21 days a year at 90F, by National Weather Service counts. In Crescent Springs, an apartment with a dead wall unit is dangerous for an older parent, a baby or anyone with breathing trouble. A leak into the unit, or a breaker that keeps tripping, means switch it off. Same-day visits are the norm, weekends included.',
+    'Northern Kentucky gets about 21 days a year at 90F, by National Weather Service counts, and on those days an apartment in Crescent Springs with a dead wall unit is dangerous for an older parent, a baby or anyone with breathing trouble. Some failures also call for shutting the system down: a leak into the unit, or a breaker that keeps tripping, means switch it off and leave it off. Same-day visits are the norm, weekends included.',
   commonIntro:
     'In Crescent Springs, our ductless work splits between newer condos and apartments and houses from the 1970s onward. These four problems come up most.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start with the handset. Fresh batteries, and a mode of cool, heat or dry instead of fan, revive many units. The breaker in your panel and the disconnect beside the condenser should both be on. Pop the indoor unit’s face, slide out the filters and wash them under the tap, then let them dry. After a storm outage, switch the system off at its breaker for a bit and back on. A unit that runs again needs no visit. We’re needed for drips into the condo below, refrigerant lines frosting in July, a fault code that won’t clear or air at room temperature.',
+        body: 'Start with the handset, because fresh batteries and a mode of cool, heat or dry instead of fan revive many units. If it still sits idle, the breaker in your panel and the disconnect beside the condenser should both be on. For airflow, pop the indoor unit’s face, slide out the filters and wash them under the tap, then let them dry. After a storm outage, switch the system off at its breaker for a bit and back on. A unit that runs again needs no visit. We’re needed for drips into the condo below, refrigerant lines frosting in July, a fault code that won’t clear or air at room temperature.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Crescent Springs',
-        body: 'Since most housing here went up in 1980 or later, the systems we open are often fairly new and the fix is usually a part. That might be a flare nut weeping refrigerant, a blower motor, a thermistor, a condensate pump that’s quit or a coil matted with dust. A compressor that’s failed, a leak in the coil itself, a board the maker dropped, or the same unit back on our list is when a replacement price sits next to the repair. For a condo owner or landlord with several zones, one failing on an aging system is worth pricing both ways. You decide.',
+        body: 'Since most housing here went up in 1980 or later, the systems we open are often fairly new and the fix is usually a part. That might be a flare nut weeping refrigerant, a blower motor, a thermistor, a condensate pump that’s quit or a coil matted with dust. A compressor that’s failed, a leak in the coil itself, a board the maker dropped, or the same unit back on our list is when a replacement price sits next to the repair. For a condo owner or landlord with several zones, one failing on an aging system is worth pricing both ways, and the decision stays with you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Mini-Split Repair',
@@ -46,7 +46,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my mini-split in Crescent Springs?',
-        a: 'On most systems here, one failed part is a repair. A failed compressor, a leaking coil, repeat breakdowns or a part nobody makes anymore is the point to compare a new system. The condenser’s label shows the install date. We price both for you.',
+        a: 'On most systems here, one failed part is a repair. The picture changes with a failed compressor, a leaking coil, repeat breakdowns or a part nobody makes anymore, and that is the point to compare a new system. Age weighs in as well, and the condenser’s label shows the install date. We price both options so you can weigh them side by side.',
       },
       {
         q: 'My wall unit drips and blows warm air. What does that mean?',

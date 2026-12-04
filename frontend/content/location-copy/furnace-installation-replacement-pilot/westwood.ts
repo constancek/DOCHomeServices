@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is Cincinnati’s biggest neighborhood, and per Census figures 65.7% of its homes are rented, with heat split nearly evenly between gas and electricity. Electric can mean a heat pump or baseboard. Many units are in apartment buildings, where the furnace sits in a closet or one system serves everyone, and the owner decides on replacement. The 1950s and 1960s houses usually get a direct swap, flue and ducts in place. One agreed price first, and a straight answer if a repair covers it.',
+    'Westwood is Cincinnati’s biggest neighborhood, and per Census figures 65.7% of its homes are rented, with heat split nearly evenly between gas and electricity, where electric can mean a heat pump or baseboard. Many units are in apartment buildings, where the furnace sits in a closet or one system serves everyone, and the owner decides on replacement. The 1950s and 1960s houses are simpler and usually get a direct swap, flue and ducts in place. Either way, you get one agreed price first, and a straight answer if a repair covers it.',
   emergencyParagraph:
-    'NOAA counts about 100 freezing nights a year. If you smell gas, get the household out, leave the switches alone and call the gas company outside. If a carbon monoxide alarm sounds, clear everybody out. A cracked heat exchanger means the furnace can’t run. Infants and elderly tenants feel the cold soonest. We usually replace it that day, weekends included.',
+    'NOAA counts about 100 freezing nights a year, and infants and elderly tenants feel the cold soonest. If you smell gas, get the household out, leave the switches alone and call the gas company from outside. If a carbon monoxide alarm sounds, clear everybody out. A cracked heat exchanger means the furnace can’t run, and we usually replace it that day, weekends included.',
   commonIntro:
     'Across Westwood, from apartment closets to basements under post-war houses, a worn-out furnace tends to give itself away like this:',
   localFaqs: [
     {
       q: 'My rented apartment in Westwood has a dead furnace. Who replaces it?',
-      a: 'Your landlord. Write to them about it, date the note and save a copy; tenants in a managed complex go through the office. Under the city’s health code, a rental where tenants don’t control the heat has to hold 70F indoors once outdoor temperatures sit under 60F for a day. Our job is furnaces; the lease is between you two.',
+      a: 'Your landlord does. Write to them about it, date the note and save a copy; tenants in a managed complex go through the office instead. That written record carries weight because of the city’s health code: a rental where tenants don’t control the heat has to hold 70F indoors once outdoor temperatures sit under 60F for a day. Our job is furnaces, so the lease stays between you and the landlord.',
     },
     {
       q: 'Can you replace furnaces in several apartments at once in Westwood?',
@@ -29,7 +29,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Westwood, and When a Repair Will Do',
-        body: 'House or apartment makes no difference to the verdict; the furnace’s own condition does. Should a newer unit need an igniter or a pressure switch, it gets that part, and the owner is told a repair is all it takes. We recommend a new one when the heat exchanger has a crack, because carbon monoxide can escape and the unit must stay off. Same answer for a furnace we keep coming back to, one built with parts nobody stocks now, one that never warms the far bedroom, or a landlord who’d rather schedule this in October than take a January no-heat call. Two prices, owner’s pick.',
+        body: 'House or apartment makes no difference to the verdict; the furnace’s own condition does. Should a newer unit need an igniter or a pressure switch, it gets that part, and the owner is told a repair is all it takes. We recommend a new one when the heat exchanger has a crack, because carbon monoxide can escape and the unit must stay off. We give the same advice for a furnace we keep coming back to, one built with parts nobody stocks now, or one that never warms the far bedroom, and for a landlord who’d rather schedule this in October than take a January no-heat call. Either way the owner sees two prices side by side and picks.',
       },
       {
         title: 'Choosing the Right New Furnace in Westwood',
@@ -46,7 +46,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a new furnace in Westwood?',
-        a: 'Fuel, the capacity the space truly calls for, the venting, duct changes and the trip to the furnace. A closet unit up three flights isn’t priced like a basement swap. The quote is a single flat rate you see before work, with financing on offer.',
+        a: 'Fuel, the capacity the space truly calls for, the venting, duct changes and the trip to the furnace all set it, which is why a closet unit up three flights isn’t priced like a basement swap. The quote is a single flat rate you see before work, with financing on offer.',
       },
       {
         q: 'When should a furnace in Westwood be repaired instead of replaced?',

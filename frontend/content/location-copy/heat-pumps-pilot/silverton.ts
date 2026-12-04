@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'In Silverton, a heat pump repair is often a renter’s problem as much as an owner’s. Census figures show 58.6% of homes are rented and nearly a quarter sit in three- and four-unit buildings, so the call often comes through a landlord. Gas heats most homes; 32.2% use electricity, which includes heat pumps, electric furnaces and baseboard. Many homes went up in the 1940s and 1950s on narrow lots, so outdoor units are often squeezed between houses. We find the fault and quote it before starting.',
+    'In Silverton, a heat pump repair is often a renter’s problem as much as an owner’s. Census figures show 58.6% of homes are rented and nearly a quarter sit in three- and four-unit buildings, so the call often comes through a landlord. Gas heats most homes, while 32.2% use electricity, which includes heat pumps, electric furnaces and baseboard. Many homes went up in the 1940s and 1950s on narrow lots, so outdoor units are often squeezed between houses and can be tight to reach. Wherever yours sits, we find the fault and quote it before starting.',
   emergencyParagraph:
     'January nights in Silverton average lows near 23F, based on NOAA normals for the Cincinnati airport. If the heat pump stops on one of them, an apartment or narrow house loses heat, and a baby, an older parent or anyone sick feels it first. We repair heat pumps and backup heat strips, most calls the same day, weekends included.',
   commonIntro:
@@ -18,7 +18,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'The outdoor unit at our Silverton house sits in a narrow side yard. Is that a problem?',
-      a: 'It can be. Many of Silverton’s early lots were laid out about 25 feet wide, so outdoor units often sit tight against a fence or the neighbor’s wall. A heat pump needs open air around its coil to heat and to defrost. Keep bins and leaves away from it, and we’ll tell you if the spot causes trouble.',
+      a: 'It can be. Many of Silverton’s early lots were laid out about 25 feet wide, so outdoor units often sit tight against a fence or the neighbor’s wall. That matters because a heat pump needs open air around its coil, both to pull in heat and to clear frost in winter, and a cramped side yard can starve it. Keep bins and leaves away from the unit, and we’ll tell you if the spot itself causes trouble.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some no-heat problems in Silverton have simple fixes. After a mild week, the thermostat may still be on cool; put it back to heat. A gray filter gets swapped. The panel holds a breaker for the outside cabinet and another for the air handler, and either can trip without the other, so flip back whichever is off. Pull leaves and snow off the outside unit, which matters more in a tight side yard. Steam, thin frost and a resting fan for a few minutes are just defrost. Warm air back means skip the call. Grinding, or ice that stays, means call us. We price the fix first.',
+        body: 'Some no-heat problems in Silverton have simple fixes worth trying first. After a mild week, the thermostat may still be on cool, so put it back to heat, and swap a gray filter while you’re at it. The panel holds a breaker for the outside cabinet and another for the air handler, and either can trip without the other, so flip back whichever is off. Pull leaves and snow off the outside unit, which matters more in a tight side yard. If you then see steam, thin frost and a fan resting for a few minutes, that is just defrost. Warm air back means skip the call. Grinding, or ice that stays, means call us, and we price the fix first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Silverton?',
-        body: 'Go by the heat pump’s age, which has little to do with the house. Silverton’s median home dates from 1959, yet the heat pump outside may be only a few years old, and a failed defrost board or reversing valve coil on that is worth fixing. A compressor failure or a leak that keeps coming back on an older unit is when we price both repair and replacement. We handle the permit. A Duke Energy Ohio bill rising in a steady month usually means backup heat is doing the heating.',
+        body: 'Go by the heat pump’s age, which has little to do with the house. Silverton’s median home dates from 1959, yet the heat pump outside may be only a few years old, and a failed defrost board or reversing valve coil on that is worth fixing. A compressor failure or a leak that keeps coming back on an older unit is when we price both repair and replacement, and if you replace, we handle the permit. One sign to watch in the meantime: a Duke Energy Ohio bill rising in a steady month usually means backup heat is doing the heating.',
       },
     ],
     whyTitle: 'Why Silverton Landlords and Homeowners Call Us',

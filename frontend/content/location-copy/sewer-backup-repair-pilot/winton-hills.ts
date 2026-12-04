@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Nearly every household in Winton Hills rents, and most of the homes belong to CMHA at Winton Terrace and Findlater Gardens, so this page speaks to residents and to whoever owns or manages a building. Winton Terrace is rows of two-storey brick townhouse units with basements, and units in one building often drain through a common line, so one clog can flood several. Census figures put the median home at 1955. The camera separates a lateral problem from a public sewer problem, and owners sign a written flat price first.',
+    'Nearly every household in Winton Hills rents, and most of the homes belong to CMHA at Winton Terrace and Findlater Gardens, so this page speaks to residents and to whoever owns or manages a building. Winton Terrace is rows of two-story brick townhouse units with basements, and units in one building often drain through a common line, so one clog can flood several. Census figures put the median home at 1955. When a backup hits, the camera separates a lateral problem from a public sewer problem, and owners sign a written flat price first.',
   emergencyParagraph:
     'Sewage is contaminated, so keep children and pets away. Stop running water and ask neighbors sharing the line to stop too. If it’s still climbing and the main valve is safe to reach, shut it. The Metropolitan Sewer District (MSD) wants backups reported within 48 hours, so phone early. Most backup calls get a plumber that day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Winton Hills',
-        body: 'Grease turns up often in Winton Hills, where many kitchens empty into one building line and fat accumulates quickly. Roots are a close second in laterals laid around the middle of the last century, which more often have clay or cast-iron joints. A sagging stretch keeps water pooled and traps solids. An aging length can crack or collapse until a cable gets nowhere. Some backups begin in the public main rather than the building’s lateral, and that part belongs to MSD. Each cause has its own repair, so the camera inspection comes before any decision.',
+        body: 'Grease turns up often in Winton Hills, where many kitchens empty into one building line and fat accumulates quickly. Roots are a close second in laterals laid around the middle of the last century, which more often have clay or cast-iron joints for them to find. The pipe itself can be the problem too: a sagging stretch keeps water pooled and traps solids, and an aging length can crack or collapse until a cable gets nowhere. Some backups begin in the public main rather than the building’s lateral, and that part belongs to MSD. Since each cause has its own repair, the camera inspection comes before any decision.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Winton Hills',

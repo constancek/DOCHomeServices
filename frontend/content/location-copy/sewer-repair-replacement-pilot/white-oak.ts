@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'White Oak is split between Green and Colerain townships, and most laterals here went in during the post-war building run. Census figures date the median house to 1968, with roughly two-thirds put up between 1940 and 1979. Pipe from those decades was commonly vitrified clay or cast iron, and by now root intrusion, rust scale and slipped seams are the familiar complaints. One dwelling in five belongs to a bigger apartment complex. Before a shovel touches dirt, you watch the footage and sign off on a fixed price.',
+    'White Oak is split between Green and Colerain townships, and most laterals here went in during the post-war building run. Census figures date the median house to 1968, with roughly two-thirds put up between 1940 and 1979. Pipe from those decades was commonly vitrified clay or cast iron, and by now root intrusion, rust scale and slipped seams are the familiar complaints, whether the line serves a house or one of the bigger apartment complexes that hold one dwelling in five. Before a shovel touches dirt, you watch the footage and sign off on a fixed price.',
   emergencyParagraph:
     'Sewage pooling on a basement floor in White Oak is a health hazard first. Toddlers and anybody with a weakened immune system should go upstairs and stay there. Stop flushing and running the washer so the pipe takes no more load. Someone from our crew is usually at the door that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -10,7 +10,7 @@ export const whiteOak: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why do roots keep finding my clay lateral in White Oak?',
-      a: 'Clay pipe went down in short lengths, so an older lateral here is a chain of seams, and every seam is a doorway for hair-fine rootlets hunting moisture. Once inside they fatten, pry the bell apart and eventually fracture it. Cutting buys a breather. Mending the fractured stretch is what ends the cycle.',
+      a: 'Clay pipe went down in short lengths, so an older lateral here is a chain of seams, and every seam is a doorway for hair-fine rootlets hunting moisture. Once inside they fatten, pry the bell apart and eventually fracture it. Cutting the roots out buys a breather, but mending the fractured stretch is what ends the cycle.',
     },
     {
       q: 'Is a sewer scope worth ordering before closing on a house in White Oak?',
@@ -50,7 +50,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'How do you price sewer line work for a house in White Oak?',
-        a: 'Cause and scope set it, and one mended seam costs less than a brand-new lateral. We won’t throw out a number by phone. After scoping, you get a fixed price in writing, and nothing starts until you agree. For bigger projects, financing is available through a short application.',
+        a: 'Cause and scope set the price, and mending one seam costs less than laying a brand-new lateral, so we won’t throw out a number by phone before we know which you need. After scoping the line, you get a fixed price in writing, and nothing starts until you agree. For bigger projects, financing is available through a short application.',
       },
       {
         q: 'Are roots strong enough to wreck a clay sewer pipe in White Oak?',

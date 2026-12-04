@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Renters hold 76.1% of homes in Avondale, by Census figures, spread across two-families, three- and four-unit walk-ups and big apartment blocks on Reading Road and Burnet Avenue. Some 43% of units predate 1940, when plaster went up over lath and nobody planned duct chases, so retrofitting central air means opening walls. A ductless wall unit only needs one modest opening to reach its condenser. Owners make that call. Our figure gets approved before any work, and if ductless won’t suit a building, we’ll say it.',
+    'Renters hold 76.1% of homes in Avondale, by Census figures, spread across two-families, three- and four-unit walk-ups and big apartment blocks on Reading Road and Burnet Avenue. Some 43% of units predate 1940, when plaster went up over lath and nobody planned duct chases, so retrofitting central air means opening walls. A ductless wall unit only needs one modest opening to reach its condenser, and in a rental building the owner is the one who makes that call. Our figure gets approved before any work, and if ductless won’t suit a building, we’ll say it.',
   commonIntro:
     'Near the zoo, the hospital campus and the Reading Road corridor, these are what ductless calls from Avondale tend to involve:',
   localFaqs: [
     {
       q: 'Can a tenant ask for ductless cooling in Avondale?',
-      a: 'Yes, ask in writing, though the owner or management office decides. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied air conditioning in good and safe working order; new equipment remains the owner’s choice. In managed or redeveloped buildings, go through the management office. We install mini-splits, not leases.',
+      a: 'Yes, ask in writing, though the owner or management office makes the decision. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied air conditioning in good and safe working order, but adding new equipment remains the owner’s choice. In managed or redeveloped buildings, the request goes through the management office. Once the owner approves, we install the mini-split and leave the lease terms between the two of you.',
     },
     {
       q: 'Which city office permits ductless work in Avondale?',
@@ -35,11 +35,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Avondale',
-        body: 'One apartment or one room usually needs a lone wall unit matched to its own condenser; a whole flat or house can go multi-zone, several wall units sharing one condenser. Every room’s load is figured separately from its July heat gain, because an oversized unit shuts off before moisture gets pulled out. On walk-ups, condensers often hang from wall brackets along the rear elevation. Copper lines and the drain travel through one modest covered opening, each system wants a dedicated breaker, and the city permit is ours to handle.',
+        body: 'One apartment or one room usually needs a lone wall unit matched to its own condenser, while a whole flat or house can go multi-zone, with several wall units sharing one condenser. Every room’s load is figured separately from its July heat gain, because an oversized unit shuts off before moisture gets pulled out. Outside, on walk-ups, condensers often hang from wall brackets along the rear elevation. Inside, the copper lines and the drain travel through one modest covered opening, each system wants a dedicated breaker, and the city permit is ours to handle.',
       },
       {
         title: 'Financing a Mini-Split in Avondale',
-        body: 'Owners adding ductless cooling in Avondale can finance it. Approval returns an immediate credit answer, and paying the balance early carries no penalty. Since our fixed price gets approved before work begins, the financed amount mirrors the quote. A landlord doing several apartments in one building, or a few two-families scattered around the neighborhood, can run everything through one approval and phase units around tenants.',
+        body: 'Owners adding ductless cooling in Avondale can finance it, with an immediate credit answer on approval and no penalty for paying the balance early. Because our fixed price gets approved before work begins, the financed amount mirrors the quote. That setup also suits a landlord doing several apartments in one building, or a few two-families scattered around the neighborhood, who can run everything through one approval and phase units around tenants.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Avondale Choose Us for Mini-Split Installation',
@@ -48,7 +48,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a ductless job priced for a building in Avondale?',
-        a: 'Each apartment or house gets one flat figure, quoted after a walkthrough and approved by the owner before work. Wall unit count, one zone or several, copper line runs, breaker or panel work, and bracket or pad mounting set it. Financing covers a single flat or an entire building.',
+        a: 'Each apartment or house gets one flat figure, quoted after a walkthrough and approved by the owner before work. What sets it is the number of wall units, whether it’s one zone or several, the copper line runs, any breaker or panel work, and whether the outdoor unit goes on a bracket or a pad. Financing covers a single flat or an entire building.',
       },
       {
         q: 'How many days will a ductless install take in Avondale?',

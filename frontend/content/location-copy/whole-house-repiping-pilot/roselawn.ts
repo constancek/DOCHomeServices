@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'In Roselawn, along Reading Road, a repipe is usually the call of whoever owns a small apartment building. Census figures show almost two homes in three are rented and roughly three units in ten sit in three- and four-family buildings, so this page is for owners, and tenants should report leaks to management. The median home dates from 1961 and one in five is prewar, so galvanized may linger in the oldest stock. We inspect everything and price it in writing for the owner to approve.',
+    'In Roselawn, along Reading Road, a repipe is usually the call of whoever owns a small apartment building. Census figures show almost two homes in three are rented and roughly three units in ten sit in three- and four-family buildings, so this page is written for owners, and tenants should report leaks to management. The median home dates from 1961 and one in five is prewar, so galvanized may linger in the oldest stock. We inspect every line in the building and price the work in writing for the owner to approve.',
   commonIntro:
     'The three- and four-family buildings and older houses in Roselawn tend to give these warnings.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Roselawn',
-        body: 'For owners in Roselawn, the change tenants feel first is pressure. Narrowed galvanized makes an upstairs shower fade every time someone below starts the dishwasher, and the calls start. PEX or copper sized to the building puts an end to that, along with the drip-then-patch routine aging pipe brings. Prewar buildings also lose the tinted water. New supply pipe is built to last, so it is a one-time job. Owners come out ahead on property value and on fewer midnight emergencies, which shows at turnover and when a buyer makes an offer.',
+        body: 'For owners in Roselawn, the change tenants feel first is pressure. Narrowed galvanized makes an upstairs shower fade every time someone below starts the dishwasher, and the calls start. PEX or copper sized to the building puts an end to that, along with the drip-then-patch routine aging pipe brings, and in prewar buildings it also clears up the tinted water those old lines send to the taps. New supply pipe is built to last, so the repipe is a one-time job rather than another round of repairs. Owners come out ahead on property value and on fewer midnight emergencies, and both show at turnover and when a buyer makes an offer.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Roselawn',
-        body: 'Repiping the whole building is the better long-term value when leaks pop up in different apartments, corrosion is heavy or the plumbing is an outdated material from end to end. When a single branch is the culprit and the rest passes, we fix that branch and tell you plainly. Our walk-through covers the shared main and every unit, which is how we know. Vacancies, a renovation or an addition make the larger job easier. The owner signs a written estimate before we begin, and we pull the permit where code requires one.',
+        body: 'Repiping the whole building is the better long-term value when leaks pop up in different apartments, corrosion is heavy or the plumbing is an outdated material from end to end. Our walk-through covers the shared main and every unit, which is how we can tell those cases apart, and when a single branch is the culprit and the rest passes, we fix that branch and tell you plainly. If the full job is the right call, vacancies, a renovation or an addition make it easier to carry out. The owner signs a written estimate before we begin, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Roselawn',
@@ -52,7 +52,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'What goes into the price of repiping a building in Roselawn?',
-        a: 'Its size, the fixtures in each apartment and whether the owner picks PEX or copper. Nobody should quote that blind over the phone. After the walk-through the owner receives a written estimate and approves it before any work. Financing is available.',
+        a: 'Its size, the fixtures in each apartment and whether the owner picks PEX or copper set the price, and with that many variables nobody should quote it blind over the phone. After the walk-through the owner receives a written estimate and approves it before any work, and financing is available.',
       },
     ],
   },

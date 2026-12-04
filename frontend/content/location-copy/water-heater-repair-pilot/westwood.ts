@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is Cincinnati’s largest neighborhood and mostly rental, so many hot water calls come from landlords and tenants. Census figures show 65.7% of households rent and 44.5% of homes sit in buildings of five or more units. In those buildings a heater is often one small tank per apartment in a closet, and sometimes one big shared unit downstairs. Westwood’s houses are largely mid-century, with basement tanks. We pin down the fault and the owner approves a flat price first.',
+    'Westwood is Cincinnati’s largest neighborhood and mostly rental, so many hot water calls come from landlords and tenants. Census figures show 65.7% of households rent and 44.5% of homes sit in buildings of five or more units. In those buildings a heater is often one small tank per apartment in a closet, and sometimes one big shared unit downstairs. The houses outside them are largely mid-century, and their tanks sit in basements. Whichever kind it is, we pin down the fault and the owner approves a flat price first.',
   emergencyParagraph:
-    'A Westwood tank leaking toward the unit below: close its top cold valve, then shut the gas or breaker. Smell gas: out the door, lights untouched, call the gas company from outside. A carbon monoxide alarm means everyone out first. Babies, older tenants and anyone sick need hot water back soonest; same day on most calls, weekends too.',
+    'If a Westwood tank is leaking toward the unit below, close its top cold valve, then shut the gas or breaker. If you smell gas, get out the door without touching any lights and call the gas company from outside. A carbon monoxide alarm means everyone out first. Babies, older tenants and anyone sick need hot water back soonest, and we’re there the same day on most calls, weekends too.',
   commonIntro:
     'Apartment closets and mid-century basements account for most Westwood water heater work. Here’s what comes up:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Westwood managers can save a service call by checking a few things. Several showers in a row drain a small apartment tank, and it needs time to recover. Look at the temperature dial and, on electric units, the breaker in that apartment’s panel. On gas units, confirm the supply valve is open; relight a pilot by the label only when nothing smells of gas. Once hot water returns, there’s nothing for us to do. Send us when water gathers under the tank, comes out rust-brown or sulfur-smelling, or the tank pops and rumbles. Tenants report to the landlord. Diagnosis and price come first.',
+        body: 'Building managers in Westwood can save a service call by checking a few things. Several showers in a row drain a small apartment tank, and it needs time to recover, so give it that before assuming a fault. Then look at the temperature dial and, on electric units, the breaker in that apartment’s panel. On gas units, confirm the supply valve is open; relight a pilot by the label only when nothing smells of gas. Once hot water returns, there’s nothing for us to do. Send us when water gathers under the tank, comes out rust-brown or sulfur-smelling, or the tank pops and rumbles. Tenants report to the landlord, and on every call, diagnosis and price come first.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Westwood?',
-        body: 'Go by the rating plate, not the building. Westwood’s apartment blocks and mid-century houses hold tanks of every age. On electric heaters, elements and thermostats are repairs; on gas heaters, so are a thermocouple, gas valve, relief valve or anode rod. A tank seeping from its own body must be replaced. Landlords see both prices and choose. In buildings where every tank went in the same year, one failure is a fair warning to budget for the others. Where a permit is needed, we pull it.',
+        body: 'Go by the rating plate, not the building, because Westwood’s apartment blocks and mid-century houses hold tanks of every age. On electric heaters, elements and thermostats are repairs, and on gas heaters, so are a thermocouple, gas valve, relief valve or anode rod. A tank seeping from its own body is past repair and must be replaced. Landlords see both prices and choose, and in buildings where every tank went in the same year, one failure is a fair warning to budget for the others. Where a permit is needed, we pull it.',
       },
     ],
     whyTitle: 'Why Westwood Landlords and Residents Call Us for Water Heater Repair',
     whyParagraph:
-      'Most of Westwood rents, so we work for owners and property managers as much as homeowners, keeping those tanks running. Technicians are licensed and drug-tested, and each price is agreed before work.',
+      'Most of Westwood rents, so we work for owners and property managers as much as homeowners, keeping those tanks running. Whoever calls, the technician who shows up is licensed and drug-tested, and each price is agreed before work.',
     sharedFaqs: [
       {
         q: 'What does a Westwood water heater repair cost?',
-        a: 'That depends on the fault and on gas versus electric. A lower element in an apartment tank is a short job; a bad gas valve on a big shared heater is longer. After diagnosis we quote one flat rate, and work waits for approval. No overtime fees.',
+        a: 'That depends on the fault and on gas versus electric. A lower element in an apartment tank is a short job; a bad gas valve on a big shared heater is longer. After diagnosis we quote one flat rate, the work waits for your approval, and there are no overtime fees on top of it.',
       },
       {
         q: 'Should a Westwood landlord repair or replace a water heater?',

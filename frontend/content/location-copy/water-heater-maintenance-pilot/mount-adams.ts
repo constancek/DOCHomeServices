@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Mount Adams mixes older homes, two-family houses and little apartment buildings. Half the housing, 50.2% by Census figures, predates 1940, and 66.1% of homes are rented. In the older ones we usually find the heater at the bottom of a narrow stair, vented through an old flue, with a drain spigot that may fight back, plus a gas line. A double often has two heaters and one owner. Condos built later are quick work. You see the price first, and we’ll tell you if a heater is past saving.',
+    'Mount Adams mixes older homes, two-family houses and little apartment buildings. Half the housing, 50.2% by Census figures, predates 1940, and 66.1% of homes are rented. In the older ones we usually find the heater at the bottom of a narrow stair, vented through an old flue and fed by a gas line, with a drain spigot that may fight back. A double often has two heaters and one owner. Condos built later are quick work by comparison. You see the price first, and we’ll tell you if a heater is past saving.',
   commonIntro:
     'Plenty of tanks around Mount Adams keep working long after anyone last looked at them. A few signs say it’s time:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountAdams: LocationServiceCopy = {
     },
     {
       q: 'We just closed on an older house in Mount Adams. Does the heater need service?',
-      a: 'If it isn’t leaking and nobody left records, yes. The label gives us a rough age. Then comes a drain and flush, a look at the anode, a lift of the pressure valve, and a check of flue and gas piping. Should it turn out to be close to finished, you’ll hear that, and you can budget a replacement.',
+      a: 'If it isn’t leaking and nobody left records, yes. The label gives us a rough age, and from there the visit covers a drain and flush, a look at the anode, a lift of the pressure valve, and a check of flue and gas piping. Should it turn out to be close to finished, you’ll hear that, and you can budget a replacement.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Mount Adams',
-        body: 'Each visit on the hill starts the same way: drain the tank, then flush until the hose runs clean. Minerals carried by the water sink to the floor of the tank, where the burner or elements have to heat through them; popping and early cold water are the symptoms. The anode comes out next. It’s a rod that sacrifices itself to rust so the tank shell won’t, and when it’s down to its core we price a replacement. We lift the T&P lever and trace where its pipe discharges. Gas: flame, pilot, vent, gas cock. Electric: every element and thermostat. Old shutoffs get tried gently. Repairs get priced first.',
+        body: 'Each visit on the hill starts the same way: drain the tank, then flush until the hose runs clean. Minerals carried by the water sink to the floor of the tank, where the burner or elements have to heat through them; popping and early cold water are the symptoms. The anode comes out next. It’s a rod that sacrifices itself to rust so the tank shell won’t, and when it’s down to its core we price a replacement. We lift the T&P lever and trace where its pipe discharges. On gas heaters we check the flame, pilot, vent and gas cock, and on electric ones every element and thermostat. Old shutoffs get tried gently, and any repairs get priced first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Adams',
-        body: 'Gas units on the hill get flame, pilot and flue checks after the flush and the anode look. Electric heaters swap that for a test of each element and its thermostat. Tankless models need descaling instead, a cleaning solution pumped around the heat exchanger, and a rinse of the screen at the inlet. In a cramped condo closet, tankless frees space once the old tank is replaced.',
+        body: 'Gas units on the hill get flame, pilot and flue checks after the flush and the anode look, while electric heaters swap that for a test of each element and its thermostat. Tankless models need descaling instead, a cleaning solution pumped around the heat exchanger, plus a rinse of the screen at the inlet. Tankless is worth weighing in a cramped condo closet, since it frees space once the old tank is replaced.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Book Water Heater Maintenance With Us',

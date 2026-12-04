@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'In Roselawn, lots of kitchens have fresh cabinets under the frosted dome the building came with. Trading that dome for something better, or mounting a vanity bar above a bath mirror, depends on the box overhead, whether a grounding wire was run, and whether power already reaches that point. Per the Census, buildings here date from about 1961 on the median, one in five predates 1940, and renters fill nearly two homes in three, many in walk-ups off Reading Road. Owners get a quote once the box is open.',
+    'In Roselawn, lots of kitchens have fresh cabinets under the frosted dome the building came with. Per the Census, buildings here date from about 1961 on the median, one in five predates 1940, and renters fill nearly two homes in three, many in walk-ups off Reading Road. Trading that dome for something better, or mounting a vanity bar above a bath mirror, depends on the box overhead, whether a grounding wire was run, and whether power already reaches that point, so owners get a quote once the box is open.',
   commonIntro:
     'Walk-up owners, landlords and the families who own houses on these streets usually ask us for these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'I rent in Roselawn and want a brighter kitchen light. Can I book you?',
-      a: 'Not without the landlord agreeing, and normally they do the booking. ORC 5321.04 (A)(4) puts the owner in charge of keeping the electrical fixtures they provide in good, safe order. Fitting a fresh bulb is your call. We hang the fixture; the tenancy is a matter for you and the owner.',
+      a: 'Not without the landlord agreeing, and normally they do the booking. ORC 5321.04 (A)(4) puts the owner in charge of keeping the electrical fixtures they provide in good, safe order, so a new kitchen fixture is their decision, while fitting a fresh bulb is your call. We hang the fixture; the tenancy is a matter for you and the owner.',
     },
   ],
   overrides: {

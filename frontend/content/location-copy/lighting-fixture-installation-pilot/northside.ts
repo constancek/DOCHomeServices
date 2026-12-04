@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Northside',
-        body: 'Pulling down a tired fixture is where we learn what the house has been hiding. Behind the canopy we often find cloth-wrapped conductors gone stiff, a box held by one nail, or no bare copper for grounding at all. Each of those is corrected to current code before the replacement goes up, then it’s fastened, connected, and flipped on and off with you watching. Before booking, screw in a fresh bulb, flick the wall toggle, and look for a tripped handle in the panel. Older dimmers also misbehave with LED bulbs, so a dimmer labelled for LED loads can cure a flicker.',
+        body: 'Pulling down a tired fixture is where we learn what the house has been hiding. Behind the canopy we often find cloth-wrapped conductors gone stiff, a box held by one nail, or no bare copper for grounding at all. Each of those is corrected to current code before the replacement goes up, then it’s fastened, connected, and flipped on and off with you watching. If a light won’t come on or keeps flickering, a few checks are worth doing before booking: screw in a fresh bulb, flick the wall toggle, and look for a tripped handle in the panel. Older dimmers also misbehave with LED bulbs, so a dimmer labeled for LED loads can cure a flicker.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Northside',
@@ -35,7 +35,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Northside',
-        body: 'LED bulbs fit nearly all current fixtures, and they throw a strong, even glow while sipping electricity, staying cool to the touch and outlasting old bulbs by a wide margin. That means fewer ladder trips and smaller lighting costs. Over a dining table, the chandelier handles the meal and a pair of sconces warms the walls. Kitchens do well with one ceiling light for the room plus pendants above the counter, so no corner sits in shadow.',
+        body: 'LED bulbs fit nearly all current fixtures, and they throw a strong, even glow while sipping electricity, staying cool to the touch and outlasting old bulbs by a wide margin, which means fewer ladder trips and smaller lighting costs. Good bulbs only help if the fixtures sit in the right places, though. Over a dining table, the chandelier handles the meal and a pair of sconces warms the walls. Kitchens do well with one ceiling light for the room plus pendants above the counter, so no corner sits in shadow.',
       },
     ],
     whyTitle: 'Why House Owners and Landlords in Northside Choose Us for Light Fixtures',

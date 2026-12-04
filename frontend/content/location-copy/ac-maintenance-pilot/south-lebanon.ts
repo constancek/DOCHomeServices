@@ -31,11 +31,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its cost on a system with no paperwork, a house you just closed on, water near the air handler, a buzz at start-up, or an upstairs that lags the main floor. Landlords with a few rentals benefit too. It earns nothing on a unit serviced within the year that runs right. Warm air or frosted lines mean AC Repair, and a system we’ve already flagged for replacement should get the money instead. Window units don’t need us. Between visits, change filters as they gray, keep the condenser clear and leave the cover panels alone.',
+        body: 'It earns its cost on a system with no paperwork, a house you just closed on, water near the air handler, a buzz at start-up, or an upstairs that lags the main floor, and landlords with a few rentals benefit too. It earns nothing on a unit serviced within the year that runs right. Some problems belong to other services: warm air or frosted lines mean AC Repair, and a system we’ve already flagged for replacement should get the money instead. Window units don’t need us. Between visits, change filters as they gray, keep the condenser clear and leave the cover panels alone.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in South Lebanon',
-        body: 'Electric heat runs in a large share of homes in South Lebanon, so heat pumps turn up more than in gas-heavy towns. Those units cool and heat, so they get two visits, one before summer and one before winter, with the reversing valve and defrost cycle tested. A straight air conditioner paired with a gas furnace rests all winter and needs just the spring visit. See our Heat Pumps page for more.',
+        body: 'Electric heat runs in a large share of homes in South Lebanon, so heat pumps turn up more than in gas-heavy towns. Those units cool and heat, so they get two visits, one before summer and one before winter, with the reversing valve and defrost cycle tested. A straight air conditioner paired with a gas furnace rests all winter and needs just the spring visit. Our Heat Pumps page covers those dual-duty systems in more detail.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Book AC Maintenance With Us',

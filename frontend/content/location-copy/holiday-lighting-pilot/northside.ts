@@ -31,11 +31,11 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Northside',
-        body: 'Our crew climbs so you don’t, which matters on a steep turn-of-the-century roof in December. When frost turns to ice along the shingles, roof work becomes unsafe for anyone, and that’s the best argument for booking ahead. The National Weather Service puts normal first freeze for the Cincinnati area around October 25, and our schedule tightens from November. Things begin with a visit and a sketch, then you sign off on a price, then install day arrives. Every clip and run is fastened tight enough to ride out a winter storm.',
+        body: 'Our crew climbs so you don’t, which matters on a steep turn-of-the-century roof in December. When frost turns to ice along the shingles, roof work becomes unsafe for anyone, and that’s the best argument for booking ahead: the National Weather Service puts normal first freeze for the Cincinnati area around October 25, and our schedule tightens from November. The process runs in a set order, starting with a visit and a sketch, then a price you sign off on, then install day. On that day every clip and run is fastened tight enough to ride out a winter storm.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Northside',
-        body: 'An old porch outlet can carry only so much, so we divide the display over several circuits before anything goes up. Each outside run sits behind GFCI protection, joined through weatherproof connectors. Should a section go dark, push the GFCI reset button, then glance at the breaker. Pull any plug that feels warm. We return for repairs while the display is up, and removal gets dated before install day.',
+        body: 'An old porch outlet can carry only so much, so we divide the display over several circuits before anything goes up, and each outside run sits behind GFCI protection, joined through weatherproof connectors. That protection is also the first thing to check: should a section go dark, push the GFCI reset button, then glance at the breaker, and pull any plug that feels warm. We return for repairs while the display is up, and removal gets dated before install day.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for Holiday Lighting',

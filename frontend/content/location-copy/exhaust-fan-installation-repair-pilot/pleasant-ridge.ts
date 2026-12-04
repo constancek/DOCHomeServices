@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, prewar houses and two-families line the streets off Montgomery Road, and Census figures date just over half the homes to 1939 or earlier. Bathrooms in those houses frequently have no fan, or one fitted during a later remodel that exhausts into the attic. The postwar houses usually do have a fan, but it’s often too weak for the room. A little under half of households rent. Our electrician checks the pull and the duct’s exit, then quotes the fix before any ceiling work.',
+    'In Pleasant Ridge, prewar houses and two-families line the streets off Montgomery Road, and Census figures date just over half the homes to 1939 or earlier. Bathrooms in those houses frequently have no fan, or one fitted during a later remodel that exhausts into the attic. The postwar houses usually do have a fan, but it’s often too weak for the room. With a little under half of households renting, the owner often makes the call. Our electrician checks the pull and the duct’s exit, then quotes the fix before any ceiling work.',
   commonIntro:
     'From the two-families off Montgomery Road to the older houses near Ridge Avenue, these signs come up most:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const pleasantRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Households in Pleasant Ridge Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians check airflow and venting first. If your fan just needs a repair, you won’t be sold a new one. When replacement is right, the new fan is wired and vented to code at a price you approve.',
+      'Our licensed electricians check airflow and venting first, so they know whether your fan just needs a repair, and if it does, you won’t be sold a new one. When replacement is right, the new fan is wired and vented to code at a price you approve.',
     sharedFaqs: [
       {
         q: 'What does a bathroom fan repair cost in Pleasant Ridge?',

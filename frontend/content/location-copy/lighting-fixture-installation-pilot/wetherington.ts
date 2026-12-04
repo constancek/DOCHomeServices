@@ -31,11 +31,11 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Wetherington',
-        body: 'Weight is the first question on a big fixture. A chandelier hangs from a box rated to carry it, and anything with a fan has to go on a fan-rated box, which a builder in the 1990s may not have used over a great room. Most houses of this age have a ground at the ceiling, and we confirm it with a tester rather than assume. Putting a light somewhere new means a fresh run of cable, often a new switch, and a permit in most places here, which we pull where one is needed. The work is left up to electrical code.',
+        body: 'Weight is the first question on a big fixture. A chandelier hangs from a box rated to carry it, and anything with a fan has to go on a fan-rated box, which a builder in the 1990s may not have used over a great room. Most houses of this age have a ground at the ceiling, and we confirm it with a tester rather than assume. Putting a light somewhere new means a fresh run of cable, often a new switch, and a permit in most places here, which we pull where one is needed, and every connection is left to electrical code.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Wetherington',
-        body: 'LED bulbs are what most modern fixtures take now, and they cut electricity use, outlast older bulbs by a long way and stay cool to the touch. That matters most on a foyer fixture you can only reach from a tall ladder. Open floor plans look best with layers, so we pair a kitchen ceiling light with island pendants, center a fixture on the dining table and add sconces or lamps in the family room.',
+        body: 'LED bulbs are what most modern fixtures take now, and they cut electricity use, outlast older bulbs by a long way and stay cool to the touch. That matters most on a foyer fixture you can only reach from a tall ladder. The bulb is only half the plan, though, and placement is the other half. Open floor plans look best with layers, so we pair a kitchen ceiling light with island pendants, center a fixture on the dining table and add sconces or lamps in the family room.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Light Fixtures',

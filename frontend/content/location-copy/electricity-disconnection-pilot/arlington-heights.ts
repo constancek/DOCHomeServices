@@ -4,7 +4,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'Squeezed between the lanes of I-75, Arlington Heights is mostly houses from before 1940, nearly two in three by Census figures, and just over half are rented. When the utility pulls a meter here, it stays out until whatever the owner is answerable for gets a licensed repair and, most of the time, an inspector’s approval. Fuse-era panels, thin ground wires and sockets browned by years of load are what we usually open up. We explain the fault and price it in writing first.',
   emergencyParagraph:
-    'In Arlington Heights, a cut service silences the furnace or the air conditioning along with the basement pump, and each dark day adds to the bill. Keep children clear of a meter box hanging by its wires. Ring 911 for a line lying in the street, then the utility. Most such calls get an electrician the same day, weekends too.',
+    'In Arlington Heights, a cut service silences the furnace or the air conditioning along with the basement pump, and each dark day adds to the bill. While you wait, keep children clear of a meter box hanging by its wires, and if a line is lying in the street, ring 911 first and then the utility. Most such calls get an electrician the same day, weekends too.',
   commonIntro:
     'Pre-war houses and small apartment buildings fill the village, and in Arlington Heights, the cut usually comes down to one of these.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Arlington Heights',
-        body: 'In Arlington Heights, most red tags trace to an unsafe panel, grounding that isn’t there, live conductors left bare, or work done without a permit or rejected at inspection. The tag means no power, and it stays on after the obvious mess is cleaned up. It is lifted only when a licensed electrician fixes the cause and an inspector approves what was done. Any note or door hanger the utility left is worth keeping, since it normally names the reason. Leave a pulled or locked meter alone. Ohio counts interfering with utility metering as a criminal act, and it energises equipment someone already judged dangerous.',
+        body: 'In Arlington Heights, most red tags trace to an unsafe panel, grounding that isn’t there, live conductors left bare, or work done without a permit or rejected at inspection. The tag means no power, and it stays on after the obvious mess is cleaned up. It is lifted only when a licensed electrician fixes the cause and an inspector approves what was done. Any note or door hanger the utility left is worth keeping, since it normally names the reason. Whatever it says, leave a pulled or locked meter alone: Ohio counts interfering with utility metering as a criminal act, and it energizes equipment someone already judged dangerous.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Arlington Heights',
-        body: 'In Arlington Heights, rentals can sit dark between leases and inherited houses can wait for a buyer. Before power goes back to either, we go slowly, because pre-war breakers and the grounding behind them rarely meet today’s rules. Some pass after a quick look; others need a new panel, and we say which. Rebuilding the old setup and installing a modern service cost about the same in labour, permit and inspection, so both figures go on the quote.',
+        body: 'In Arlington Heights, rentals can sit dark between leases and inherited houses can wait for a buyer. Before power goes back to either, we go slowly, because pre-war breakers and the grounding behind them rarely meet today’s rules. Some pass after a quick look and others need a new panel, and we say which. Rebuilding the old setup and installing a modern service cost about the same in labor, permit and inspection, so both figures go on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Disconnection Repair',

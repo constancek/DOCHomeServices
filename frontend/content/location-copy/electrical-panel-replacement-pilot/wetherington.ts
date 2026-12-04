@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'In Wetherington, panel work usually starts with something being added. The typical house went up in 1998, according to Census figures, and the streets grew around the golf club from the early 1990s. Builders fitted panels to the original floor plans, so adding an EV charger can leave them short of spaces. We first look inside the panel, at every breaker, the feeders and the meter base. When one breaker or a snug lug fixes things, that’s our advice. Any replacement gets a set price ahead of time.',
+    'In Wetherington, panel work usually starts with something being added. The typical house went up in 1998, according to Census figures, and the streets grew around the golf club from the early 1990s. Builders fitted panels to the original floor plans, so adding an EV charger can leave them short of spaces. Before recommending anything, we look inside the panel, at every breaker, the feeders and the meter base. When one breaker or a snug lug fixes things, that’s our advice, and when a replacement is the real answer, it gets a set price ahead of time.',
   emergencyParagraph:
-    'Phone us that day if the panel gives off a hot electrical smell, hisses, has blackened spots or throws sparks, or if one breaker refuses to stay on. Water dripping into a panel means nobody touches it. Smoke or flames mean the family leaves the house first and dials 911. Same-day visits on most calls, weekends included.',
+    'Phone us that day if the panel gives off a hot electrical smell, hisses, has blackened spots or throws sparks, or if one breaker refuses to stay on. Water dripping into a panel means nobody touches it, and smoke or flames mean the family leaves the house first and dials 911. For any of these, we make same-day visits on most calls, weekends included.',
   commonIntro:
     'Houses in Wetherington are young by local standards, so the warning signs here tend to come from new loads on an original panel:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Wetherington',
-        body: 'A load calculation sets the size, covering today’s appliances and the project on your list, whether that’s a charger or a sunroom. The old panel’s rating doesn’t decide it. When the meter base or the drop from the street needs upgrading for extra capacity, that becomes part of the quote. Duke Energy Ohio cuts power at the meter and restores it after. Permit paperwork and the final inspection are our job.',
+        body: 'A load calculation sets the size, covering today’s appliances and the project on your list, whether that’s a charger or a sunroom, rather than the old panel’s rating. When the meter base or the drop from the street needs upgrading for extra capacity, that becomes part of the quote. On the day of the swap, Duke Energy Ohio cuts power at the meter and restores it after, and the permit paperwork and final inspection are our job.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const wetherington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a new electrical panel cost in Wetherington?',
-        a: 'Once we’ve seen the panel, you get one flat number. Four things move it, namely the new panel, how much service the house should have, any meter base replacement, and permit costs. Nothing starts until you sign off on that figure, and weekend work costs the same.',
+        a: 'Once we’ve seen the panel, you get one flat number. Four things move it, and they are the new panel, how much service the house should have, any meter base replacement, and permit costs. Nothing starts until you sign off on that figure, and weekend work costs the same.',
       },
       {
         q: 'What are the signs my panel in Wetherington needs replacing?',

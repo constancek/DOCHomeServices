@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 41% of homes in Southgate are in buildings of five or more units, so the owner or manager is usually who calls us. Houses make up most of the rest, many from before 1940, with ducts snaked in after the fact, and a few have none. Electric heat is common, so the new outdoor unit often pairs with an air handler. Your price is fixed ahead of time, and if one part will do, we say so.',
+    'Census figures show 41% of homes in Southgate are in buildings of five or more units, so the owner or manager is usually who calls us. Houses make up most of the rest, many from before 1940, with ducts snaked in after the fact, and a few have none. Electric heat is common here, so the new outdoor unit often pairs with an air handler instead of a furnace. Whatever the building, your price is fixed ahead of time, and if one part will do, we say so.',
   emergencyParagraph:
-    'Heat is hardest on aging parents, newborns and anyone with a heart or lung condition. Around Southgate, the National Weather Service puts the normal July high at 86F. Keep the system off if there’s a scorched smell or a breaker that won’t reset. Provided the replacement is in our warehouse, we usually install it that same day, weekends as well.',
+    'Heat is hardest on aging parents, newborns and anyone with a heart or lung condition, and around Southgate, the National Weather Service puts the normal July high at 86F. If there’s a scorched smell or a breaker that won’t reset, keep the system off until we see it. Provided the replacement is in our warehouse, we usually install it that same day, weekends as well.',
   commonIntro:
     'In Southgate, apartment buildings and older houses show different warning signs, and these come up most before a replacement.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Southgate',
-        body: 'Never let the old label pick the new unit. We work out the heat gain for your rooms on a Cincinnati summer day, because a unit that’s too big runs in short spurts and leaves the air muggy. Duct runs get a leak test and a size check. Electric heat is common here, so the condenser has to match the air handler and its coil, and in those homes a heat pump is worth a look. Houses that never had ducts can take new runs or ductless heads. We handle the permit and recover the old unit’s refrigerant before it leaves.',
+        body: 'Never let the old label pick the new unit. We work out the heat gain for your rooms on a Cincinnati summer day, because a unit that’s too big runs in short spurts and leaves the air muggy, and the duct runs get a leak test and a size check. Electric heat is common here, so the condenser has to match the air handler and its coil, and in those homes a heat pump is worth a look. Houses that never had ducts can take new runs or ductless heads. We handle the permit and recover the old unit’s refrigerant before it leaves.',
       },
       {
         title: 'Financing a New AC in Southgate',
@@ -42,7 +42,7 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Southgate Choose Us for AC Installation',
     whyParagraph:
-      'Apartment buildings and older houses bring different install headaches, and we plan around them before quoting. Every technician is licensed, insured, background-checked and drug-tested, and our guarantee is plain. We make it right, or you don’t pay.',
+      'Apartment buildings and older houses bring different install headaches, and we plan around them before we quote. The technician doing your install is licensed, insured, background-checked and drug-tested, and the guarantee behind the work is plain: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced in Southgate?',

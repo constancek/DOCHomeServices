@@ -27,15 +27,15 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Greendale',
-        body: 'For a paneled rec room in Greendale, recessed fixtures are the usual upgrade. They sit up in the ceiling, light the whole room evenly and keep a low or gridded ceiling from feeling lower. LED in those housings gives the same brightness from the first minute, runs on less electricity than the old bulbs and puts little heat into a closed room. We begin with what the family does down there, look at layout and headroom, suggest each light’s spot, plan the wiring, install, test and confirm code. When a light goes dead, start with a new bulb, the switch and the breaker.',
+        body: 'For a paneled rec room in Greendale, recessed fixtures are the usual upgrade. They sit up in the ceiling, light the whole room evenly and keep a low or gridded ceiling from feeling lower. LED in those housings gives the same brightness from the first minute, runs on less electricity than the old bulbs and puts little heat into a closed room. We begin with what the family does down there, look at layout and headroom, suggest each light’s spot, plan the wiring, install, test and confirm code. Should a light go dead later on, start with a new bulb, the switch and the breaker, which clears most of those calls.',
       },
       {
         title: 'Basement Lighting Layouts in Greendale',
-        body: 'In Greendale, many basements fit a TV den, the laundry and decades of saved things under one ceiling, and each part wants its own light. Flush fixtures cover the open floor evenly, low, warm light near the TV or bar keeps evenings easy, and a focused task light sits over the sewing table or bench. Strip lighting tucked under the shelving finishes the storage end at the back. An unfinished laundry ceiling wires fast, while a finished or gridded one means working above it. Most installs are done within a day.',
+        body: 'In Greendale, many basements fit a TV den, the laundry and decades of saved things under one ceiling, and each part wants its own light. Flush fixtures cover the open floor evenly, low, warm light near the TV or bar keeps evenings easy, and a focused task light sits over the sewing table or bench. Strip lighting tucked under the shelving finishes the storage end at the back. An unfinished laundry ceiling wires fast, while a finished or gridded one means working above it, though even then most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Greendale',
-        body: 'Where block walls in Greendale take on moisture, we fit damp-rated fixtures and add GFCI protection where the circuit calls for it. If an older circuit is near its limit, we check the panel and run a new one, quoting that cost first. The city’s permit form asks about flood plain status, so in a mapped flood area, any light or wiring that sat in water gets checked before power returns. We pull the permit where one is needed.',
+        body: 'Where block walls in Greendale take on moisture, we fit damp-rated fixtures and add GFCI protection where the circuit calls for it. If an older circuit is near its limit, we check the panel and run a new one, quoting that cost first. The city’s permit form asks about flood plain status, and in a mapped flood area any light or wiring that sat in water gets checked before power returns, with the permit pulled wherever one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'How long does lighting a basement in Greendale take?',
-        a: 'Most installs are done within a day. More fixtures or a busy layout add time. Open joists over an unfinished laundry go quickest, and a finished ceiling we have to work above or open takes longer. The quote says which applies.',
+        a: 'Most installs are done within a day, though more fixtures or a busy layout add time. The ceiling makes the biggest difference: open joists over an unfinished laundry go quickest, while a finished ceiling we have to work above or open takes longer. The quote says which applies, so you know the timeline before we start.',
       },
       {
         q: 'Is basement lighting worth doing for resale in Greendale?',

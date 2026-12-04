@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the houses in Dayton, KY, 47.5% by Census figures, were standing by 1939. Swapping a furnace in one of them usually means a steep cellar stair, a brick chimney the old unit vented into, and ducts laid out around a coal or gravity furnace. A condensing furnace exhausts through PVC out a side or rear wall instead, and a water heater on that chimney may need a liner. Gas heats 62.7% of homes. You approve the flat price first, and a repair gets quoted when it’s enough.',
+    'Nearly half the houses in Dayton, KY, 47.5% by Census figures, were standing by 1939. Swapping a furnace in one of them usually means a steep cellar stair, a brick chimney the old unit vented into, and ducts laid out around a coal or gravity furnace. Gas heats 62.7% of homes, and a new condensing furnace exhausts through PVC out a side or rear wall instead of that chimney, so a water heater left on it may need a liner. You approve the flat price first, and a repair gets quoted when it’s enough.',
   emergencyParagraph:
-    'January lows near 23F chill an old river-town house fast, and a baby, older relative or sick person shouldn’t stay in it. If you smell gas, leave without touching the lights and call the gas company from the street. A carbon monoxide alarm sends everyone outside. A cracked exchanger stays off. Stocked sizes usually go in that day, weekends included.',
+    'January lows near 23F chill an old river-town house fast, and a baby, older relative or sick person shouldn’t stay in it. If you smell gas, leave without touching the lights and call the gas company from the street, and a carbon monoxide alarm sends everyone outside. A furnace with a cracked exchanger stays off for good, and stocked sizes usually go in that day, weekends included.',
   commonIntro:
     'In the brick houses near Sixth Avenue and the newer riverfront buildings of Dayton, KY, replacement time usually looks like this:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'My landlord in Dayton, KY, won’t replace the furnace. What can I do?',
-      a: 'Send your landlord a written notice and hang on to a copy. Whether the furnace gets replaced is the owner’s decision, and in a managed building it goes through management. We install furnaces, not leases, so the owner is the one who calls us. After that, even old-house jobs rarely run past one working day.',
+      a: 'Send your landlord a written notice and hang on to a copy. Whether the furnace gets replaced is the owner’s decision, and in a managed building it goes through management. We install furnaces, not leases, so the owner is the one who calls us. Once they do, the disruption for you is short, since even old-house jobs rarely run past one working day.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Dayton, KY, and When a Repair Will Do',
-        body: 'Plenty of 1910 houses on these blocks got a furnace in the last decade, so judge the machine sitting in the cellar. When a recent model has one dead piece, a hot surface igniter or a seized blower motor, we fix that piece and the bill stops there. A new furnace earns its cost once the heat exchanger cracks: carbon monoxide can work its way into the house, so that unit stays switched off. Same story when service visits keep coming back, when a part has been discontinued, when the second floor never warms, or when river water reached the cabinet. Two quotes, your call.',
+        body: 'Plenty of 1910 houses on these blocks got a furnace in the last decade, so judge the machine sitting in the cellar. When a recent model has one dead piece, a hot surface igniter or a seized blower motor, we fix that piece and the bill stops there. A new furnace earns its cost once the heat exchanger cracks: carbon monoxide can work its way into the house, so that unit stays switched off. Same story when service visits keep coming back, when a part has been discontinued, when the second floor never warms, or when river water reached the cabinet. Either way you get two quotes, and the call is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Dayton, KY',
-        body: 'Generations ago, many of these houses got a furnace sized for drafty sash windows and no insulation. Since then most have been tightened up, so we figure the heat your house actually loses on a Cincinnati winter night today. An oversized replacement would just fire, stop and fire again while the upstairs lags. Houses on gas, which is most of them here, stay on gas; with no gas line, it’s electric. Radiators and a boiler mean boiler work instead. We inspect the chimney, gas piping and ducts, file the Campbell County permit and carry the old furnace up the cellar stairs and out.',
+        body: 'Generations ago, many of these houses got a furnace sized for drafty sash windows and no insulation. Since then most have been tightened up, so we figure the heat your house actually loses on a Cincinnati winter night today, because an oversized replacement would just fire, stop and fire again while the upstairs lags. The fuel follows what the house already has: homes on gas, which is most of them here, stay on gas, and with no gas line it’s electric. Radiators and a boiler mean boiler work instead. Before installing, we inspect the chimney, gas piping and ducts, file the Campbell County permit and carry the old furnace up the cellar stairs and out.',
       },
       {
         title: 'Financing a New Furnace in Dayton, KY',

@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'When sewage surfaces in a house in Blue Ash, congealed cooking fat is a likelier suspect than roots, and footage from inside the lateral settles it. The 1980s were the busiest building decade here, by Census figures, with the median home finished in 1981. More than a quarter of units sit in buildings of five or more apartments, where many kitchens may drain toward one pipe, so a single plug backs up several neighbors. You see the video and a firm written price, and nothing gets cut until you agree.',
   emergencyParagraph:
-    'Liquid rising from a lower-level drain is raw sewage, so steer toddlers and pets well clear. Stop the dishwasher, laundry and flushing. If it keeps coming and the main water valve can be reached without stepping through it, shut that valve. Most calls in Blue Ash get a plumber on site the same day, weekends included.',
+    'Liquid rising from a lower-level drain is raw sewage, so steer toddlers and pets well clear of it. Then stop the dishwasher, laundry and flushing, because whatever goes down those drains comes right back up through that lower-level drain. If it keeps coming and the main water valve can be reached without stepping through it, shut that valve. Most calls in Blue Ash get a plumber on site the same day, weekends included.',
   commonIntro:
     'Grease-narrowed laterals rarely close in Blue Ash without some warning, and these are the hints owners mention most.',
   localFaqs: [

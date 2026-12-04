@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'In Monfort Heights, housing spans every decade, so tune-ups vary more than in most suburbs. Census figures put the median home at 1975, yet 23.4% went up in 2000 or later and about a third predate 1960. Gas heats 64.0% of homes. A newer house along North Bend Road mostly needs filter, blower, burner and safety checks; an older basement furnace gets a closer look at venting and the heat exchanger. Apartment furnaces are booked by the owner or manager. Price comes first, and an honest no if nothing’s needed.',
+    'In Monfort Heights, housing spans every decade, so tune-ups vary more than in most suburbs. Census figures put the median home at 1975, yet 23.4% went up in 2000 or later and about a third predate 1960, and gas heats 64.0% of homes. That spread changes what a visit looks like. A newer house along North Bend Road mostly needs filter, blower, burner and safety checks, while an older basement furnace gets a closer look at venting and the heat exchanger. Apartment furnaces are booked by the owner or manager. In every case the price comes first, and you get an honest no if nothing’s needed.',
   commonIntro:
     'From 1950s ranches to houses built since 2000, these are what bring owners in Monfort Heights to book:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const monfortHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Monfort Heights. Who books the furnace tune-up?',
-      a: 'Management or the owner books it, because the furnace is part of their property. ORC 5321.04 obliges Ohio landlords to keep heating equipment they supply in good and safe working order. We service furnaces, not leases. Put weak heat, noises or odd smells in writing to the office.',
+      a: 'Management or the owner books it, because the furnace is part of their property, and ORC 5321.04 obliges Ohio landlords to keep heating equipment they supply in good and safe working order. Your part is to put weak heat, noises or odd smells in writing to the office, so the problem is on record. We service furnaces, not leases, so the booking has to come from them.',
     },
   ],
   overrides: {
@@ -31,28 +31,28 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three kinds of owners in Monfort Heights get real value. The new buyer, who inherited a furnace and no paperwork. The owner whose furnace has changed lately: a smell of scorched dust that hangs on once the season is under way, a whine at startup, burners that light and drop out too soon. And the manager with a block of apartment units to get through. Others can probably pass: a furnace checked last fall that behaves needs nothing, and one that won’t heat at all is a Furnace Repair job. After we’ve pointed out a cracked heat exchanger, spend toward the replacement. Heat pump or boiler homes should book those.',
+        body: 'Three kinds of owners in Monfort Heights get real value. The first is the new buyer, who inherited a furnace and no paperwork. The second is the owner whose furnace has changed lately, with a smell of scorched dust that hangs on once the season is under way, a whine at startup, or burners that light and drop out too soon. The third is the manager with a block of apartment units to get through. Others can probably pass: a furnace checked last fall that behaves needs nothing, and one that won’t heat at all is a Furnace Repair job. After we’ve pointed out a cracked heat exchanger, spend toward the replacement instead. Heat pump or boiler homes should book those services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Monfort Heights',
-        body: 'Gas furnaces are the larger group in Monfort Heights, and their visit is built around the flame: igniter, burners, flame sensor, a leak test at the gas fitting, the heat exchanger and the exhaust. Plenty of homes run on electricity, which might mean an electric furnace or a heat pump. Electric furnaces get their elements, sequencers and wiring tested and the airflow read. Heat pumps belong to a separate service.',
+        body: 'Gas furnaces are the larger group in Monfort Heights, and their visit is built around the flame: igniter, burners, flame sensor, a leak test at the gas fitting, the heat exchanger and the exhaust. Plenty of homes run on electricity instead, which might mean an electric furnace or a heat pump. An electric furnace has no flame to check, so we test its elements, sequencers and wiring and read the airflow, while heat pumps belong to a separate service.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Monfort Heights Book Furnace Maintenance With Us',
     whyParagraph:
-      'We work on furnaces of every age around Monfort Heights. Each technician is licensed, insured, background-checked and drug-tested. Prices are flat and approved before work, and if we miss something, we make it right.',
+      'We work on furnaces of every age around Monfort Heights, and the technician who comes to yours is licensed, insured, background-checked and drug-tested. Prices are flat and approved before work starts, and if we miss something, we make it right.',
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Monfort Heights?',
-        a: 'Before any tools come out, you hear one flat rate. Gas or electric matters, and so does the setting: an open basement goes quicker than an apartment closet. If a part is worn, it gets its own price, and you decide.',
+        a: 'Before any tools come out, you hear one flat rate, and two things shape it. Gas or electric matters, and so does the setting, since an open basement goes quicker than an apartment closet. If we find a worn part, it gets its own price, and you decide whether we replace it.',
       },
       {
         q: 'How often and in what season should a furnace be serviced?',
-        a: 'Yearly, in the fall. The National Weather Service puts the normal first freeze around October 25, and booking before then means any fix happens while you can still do without heat for a day. Newer houses benefit as much as older ones.',
+        a: 'Yearly, in the fall. The National Weather Service puts the normal first freeze around October 25, and booking before then means any fix happens while you can still do without heat for a day. That timing applies to every furnace, because newer houses benefit as much as older ones.',
       },
       {
         q: 'Which furnace jobs can a homeowner handle?',
-        a: 'Filters are yours: change one whenever it looks dirty. So are the registers, which should stay open and uncovered, and the thermostat batteries. Give the furnace some open floor around it. The burner compartment and the gas valve aren’t; a licensed technician handles those. If something new reaches your ear or nose, shut it down and call.',
+        a: 'A homeowner can handle the filter, the registers and the thermostat batteries. Change the filter whenever it looks dirty, keep the registers open and uncovered, and give the furnace some open floor around it. The burner compartment and the gas valve are different, and a licensed technician should handle those. If the furnace makes a new sound or gives off a new smell, shut it down and call.',
       },
     ],
   },

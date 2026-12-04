@@ -8,7 +8,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The rental I live in at Arlington Heights has a damp, musty basement. What should I do?',
-      a: 'Write to your landlord about it and keep a copy. Under Ohio’s ORC 5321.04 (A)(2), a landlord has to keep the place fit and habitable, and a basement that stays wet or grows mold falls under that. Leases aren’t our trade. When the owner books us, we test the basement and price a dehumidifier or other fix first.',
+      a: 'Write to your landlord about it and keep a copy. Under Ohio’s ORC 5321.04 (A)(2), a landlord has to keep the place fit and habitable, and a basement that stays wet or grows mold falls under that. The lease side is between you and the owner, and when the owner books us, we test the basement and price a dehumidifier or other fix first.',
     },
     {
       q: 'Is a whole-home purifier worth it for an old house in Arlington Heights?',
@@ -31,11 +31,11 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent in a prewar house with someone who wheezes, a basement that smells of mildew, a cat or dog, dust settling on the window sills again within days, or winter air that leaves skin flaking. It’s money thrown away when a filter is choked with lint, since a new one may be the whole fix. A portable unit can sort out one airless upstairs room. Water coming through a foundation crack or a pipe gets stopped before any mold treatment. Tenants and owners can both keep returns uncovered and swap filters once they turn gray.',
+        body: 'Equipment is money well spent in a prewar house with someone who wheezes, a basement that smells of mildew, a cat or dog, dust settling on the window sills again within days, or winter air that leaves skin flaking. It’s money thrown away when a filter is choked with lint, since a new one may be the whole fix. Smaller problems have smaller answers too: a portable unit can sort out one airless upstairs room. Where mold is involved, water coming through a foundation crack or a pipe gets stopped before any treatment begins. Between visits, tenants and owners can both keep returns uncovered and swap filters once they turn gray.',
       },
       {
         title: 'Humidity and Filtration for Homes in Arlington Heights',
-        body: 'The Ohio Valley stays muggy through summer and goes dry once the furnace starts. Basements under houses this old pull in that summer damp, and a dehumidifier wired into the furnace and AC draws it out before mildew settles in. A humidifier on the furnace softens the dry months. Filtration at the air handler reaches each room the ducts serve and cuts down airborne germs and mold spores.',
+        body: 'The Ohio Valley stays muggy through summer and goes dry once the furnace starts, so a house here needs help in both directions. Basements under houses this old pull in that summer damp, and a dehumidifier wired into the furnace and AC draws it out before mildew settles in, while a humidifier on the furnace softens the dry months. Since all of that rides on the air handler, filtration there reaches each room the ducts serve as well and cuts down airborne germs and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Indoor Air Quality',

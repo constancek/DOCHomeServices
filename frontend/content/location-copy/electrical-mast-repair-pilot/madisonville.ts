@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is really two neighborhoods sharing a name. Census figures show nearly half its homes went up in 1939 or earlier, yet about one in five dates from 2000 on, many in big apartment buildings. Owners and renters split close to evenly. Older houses often have a mast climbing through the roof with original flashing and cable, and the newer buildings usually see trouble when a limb hits the line running in from the pole. Our electrician checks the whole service entrance and agrees a price before starting.',
+    'Madisonville is really two neighborhoods sharing a name. Census figures show nearly half its homes went up in 1939 or earlier, yet about one in five dates from 2000 on, many in big apartment buildings, and owners and renters split close to evenly. Each half has its own mast trouble: older houses often have a mast climbing through the roof with original flashing and cable, while the newer buildings usually see trouble when a limb hits the line running in from the pole. Either way, our electrician checks the whole service entrance and agrees a price before starting.',
   emergencyParagraph:
-    'Sparking at the weatherhead, a mast hanging by its straps after a limb came down, or half the house without lights is worth a call at once. Treat any wire on the lawn as live, keep back and phone Duke Energy Ohio. Renters should alert the landlord or leasing office. Owners usually see us the same day, weekends too.',
+    'Sparking at the weatherhead, a mast hanging by its straps after a limb came down, or half the house without lights is worth a call at once. Until we get there, treat any wire on the lawn as live, keep back and phone Duke Energy Ohio, and if you rent, alert the landlord or leasing office. Owners usually see us the same day, weekends too.',
   commonIntro:
     'From prewar houses to the newest buildings, these are the signs that most often lead to mast repair in Madisonville:',
   localFaqs: [
     {
       q: 'If I rent a house in Madisonville with a leaning mast, who arranges the repair?',
-      a: 'Send the landlord a written note about it. In Ohio, ORC 5321.04 is the statute that obliges landlords to keep the electrical systems they supplied in good and safe working order, and we repair masts, not leases. In a managed complex, the management office handles outside contractors, so report it there.',
+      a: 'Send the landlord a written note about it. In Ohio, ORC 5321.04 is the statute that obliges landlords to keep the electrical systems they supplied in good and safe working order, so the repair is theirs to arrange, and we repair masts, not leases. In a managed complex, the management office handles outside contractors, so report it there.',
     },
     {
       q: 'Who inspects mast work in Madisonville?',

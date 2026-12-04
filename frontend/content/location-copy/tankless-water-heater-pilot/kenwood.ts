@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Kenwood is a mix of 1950s to 1970s houses, condos and apartment buildings; Census figures put the median at 1967 and show 38.3% of homes rented. In the houses, the old tank stands in the basement next to the furnace. A tankless replacement needs a sidewall vent of its own and a gas supply big enough to fire it, and gas heat is the norm here. Condo boards and landlords decide on switches in their buildings. The flat price comes first.',
+    'Kenwood mixes 1950s to 1970s houses with condos and apartment buildings; Census figures put the median at 1967 and show 38.3% of homes rented. In a house, the old tank usually stands in the basement beside the furnace, and since gas heat is the norm here, going tankless means giving the new heater a sidewall vent of its own and a gas supply big enough to fire it. For a condo or apartment, the switch is the board’s call or the landlord’s. Either way, you see the flat price before anything starts.',
   emergencyParagraph:
-    'A leak at the unit means closing the cold supply beneath it, then shutting gas or power. Smelling gas, you go outdoors without touching a switch or the pilot and dial the gas company from the sidewalk. A carbon monoxide alarm empties the house. Infants, grandparents and the sick need hot water most. Same day on most calls, weekends included.',
+    'Should the unit start leaking, close the cold supply beneath it and then shut off its gas or power. Smelling gas calls for something else entirely: go outdoors without touching a switch or the pilot, and dial the gas company from the sidewalk. A carbon monoxide alarm empties the house. Hot water matters most to infants, grandparents and the sick, so on most calls we come the same day, weekends included.',
   commonIntro:
     'In Kenwood, tankless jobs mostly start one of these ways:',
   localFaqs: [
     {
       q: 'Can I put a tankless heater in my condo in Kenwood?',
-      a: 'Often, once the association agrees, because the vent may need to pass through an exterior or shared wall. Then we look at the gas supply and vent path, or the panel, and quote it. Hamilton County Public Health issues the plumbing permit; we apply for it.',
+      a: 'Often, yes, once the association agrees, since the vent may have to pass through an exterior or shared wall. After the board signs off, we look at the gas supply and vent path, or the panel, and quote the job. The plumbing permit comes from Hamilton County Public Health, and we apply for it ourselves.',
     },
     {
       q: 'Who pays when the tankless heater fails in my rental in Kenwood?',
@@ -29,11 +29,11 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Kenwood',
-        body: 'The idea is simple: no stored water, just a burner that fires when a tap opens. Showers in a row stay hot, and the heater hangs on the wall, giving back a corner of the basement. For a house in Kenwood we start with how many fixtures your household runs at once, then measure the gas line, then plan a vent, since the furnace keeps the chimney. Paying over time is possible: credit is decided instantly on approval, and early payoff carries no penalty. If your tank is fairly new and the house is quiet, another tank later may serve you better.',
+        body: 'A tankless heater stores no water; its burner fires when a tap opens, so back-to-back showers stay hot, and because it hangs on the wall, you get a corner of the basement back. For a house in Kenwood, we count the fixtures your household runs at once, measure the gas line, and then plan a vent, since the furnace keeps the chimney. A fairly new tank in a quiet house may be better left alone, with another tank later on. Should tankless suit you, you can pay over time, with credit decided instantly on approval and no penalty for paying early.',
       },
       {
         title: 'Tankless Water Heater Repair in Kenwood, and When You Don’t Need It',
-        body: 'Some no-heat calls in Kenwood cost nothing to solve. Check that the gas cock is turned on and the breaker up. Gas tankless heaters run on household current, so a power cut or a popped GFCI darkens them. A choked inlet screen comes out for rinsing. One faucet cracked open might not push enough water through to light the burner, and a moment of cold between uses comes with the design. Beyond those, phone us: recurring codes, heat that wanders, a heater that quits mid-shower, ignition or flame sensor faults, scale, moisture at the unit. We weigh that unit alone and price fixing against replacing.',
+        body: 'Some no-heat calls in Kenwood cost nothing to solve. Look first at the gas cock, which should be on, and the breaker, which should be up; gas tankless heaters still run on household current, so a power cut or a popped GFCI darkens them. A choked inlet screen comes out and rinses clean. If only one faucet is cracked open, it might not push enough water through to light the burner, and a moment of cold between uses comes with the design. Phone us when the trouble is recurring codes, heat that wanders, a heater that quits mid-shower, ignition or flame sensor faults, scale, or moisture at the unit. We weigh that unit by itself and price fixing it against replacing it.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Kenwood',
@@ -54,7 +54,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Do tankless heaters need maintenance?',
-        a: 'Yes. Scale coats the heat exchanger over time, so we descale it every year. Handy owners can pull and rinse the inlet screen in between. The flush itself and any burner or gas work stay with us.',
+        a: 'Yes. Over time scale coats the heat exchanger, and a yearly descale removes it. A handy owner can pull and rinse the inlet screen between visits, and the flush and any burner or gas work we keep for ourselves.',
       },
     ],
   },

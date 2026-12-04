@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Most of the housing in Forestville is fairly young. The Census puts the median home at 1981, and more than four in ten were built from 1980 to 1999, with more than a quarter of homes in large apartment buildings. In housing that age, it’s usually a fitting, a valve or a frozen line that fails, not the pipe. Owners, landlords and renters can use this page, and renters should notify management. You see the problem and agree a written price before any cut.',
+    'Most of the housing in Forestville is fairly young. The Census puts the median home at 1981, and more than four in ten were built from 1980 to 1999, with more than a quarter of homes in large apartment buildings. In housing that age, it’s usually a fitting, a valve or a frozen line that fails, not the pipe. We work for owners, landlords and renters alike, though renters should notify management first. Whoever calls, you see the problem and agree a written price before any cut.',
   emergencyParagraph:
-    'When a pipe bursts, water runs until somebody closes the main, and in stacked apartments it pours into the unit underneath. Renters should alert management. Drywall that stays wet grows mold, worst for people with asthma. Exterior-wall lines are the usual freeze victims. In Forestville, most bursts get our plumber the same day, weekends included.',
+    'When a pipe bursts, water runs until somebody closes the main, and in stacked apartments it pours into the unit underneath, so renters should alert management right away. Drywall that stays wet grows mold, which is worst for people with asthma, and lines on exterior walls are the usual freeze victims. In Forestville, most bursts get our plumber the same day, weekends included.',
   commonIntro:
     'In both houses and apartments in Forestville, pipe trouble usually shows up as one of these.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Forestville',
-        body: 'In housing this young, the pipe is seldom the weak link. Valves wear, compression fittings loosen, and early plastic connectors and braided hoses crack with age. Spigots and lines in exterior walls freeze when January lows average about 23°F. If a basement has been finished, a slow drip can hide behind drywall for a long while. The older houses in Forestville can still have galvanized or iron sections that corrode, and store-bought drain chemicals speed that along. Each cause needs a different fix, so we find it before quoting.',
+        body: 'In housing this young, the pipe is seldom the weak link; the parts attached to it are. Valves wear, compression fittings loosen, and early plastic connectors and braided hoses crack with age. Spigots and lines in exterior walls freeze when January lows average about 23°F, and if a basement has been finished, a slow drip from any of these can hide behind drywall for a long while. The older houses in Forestville are a different case, since they can still have galvanized or iron sections that corrode, and store-bought drain chemicals speed that along. Each cause needs a different fix, so we find it before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Forestville',
-        body: 'In a newer house, most repairs are small. We replace the dripping valve, the loose fitting or the frost-split section and then pressure-test the line. A length that has cracked, caved or corroded through is replaced instead. Where a line runs under a slab or a lawn, trenchless methods may spare some digging if the layout allows. A full repipe makes sense only when leaks keep appearing all over the house, which is rare in housing this young. The price is written down before anything is cut, and we pull the permit where code requires one.',
+        body: 'In a newer house, most repairs are small: we replace the dripping valve, the loose fitting or the frost-split section and then pressure-test the line. A length that has cracked, caved or corroded through is replaced instead, and where that line runs under a slab or a lawn, trenchless methods may spare some digging if the layout allows. A full repipe makes sense only when leaks keep appearing all over the house, which is rare in housing this young. Whatever the job, the price is written down before anything is cut, and we pull the permit where code requires one.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Forestville',

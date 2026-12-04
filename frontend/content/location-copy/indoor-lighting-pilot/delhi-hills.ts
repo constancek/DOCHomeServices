@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const delhiHills: LocationServiceCopy = {
   localParagraph:
-    'On the bluff above the Ohio, indoor lighting in Delhi Hills usually means long-time owners asking more of a house they know well. Census figures put the median home at 1971 and count 1,971 of 2,008 homes as detached houses. Builders then commonly gave each bedroom a ceiling dome, ran a dim corridor to the back of the house and lit the kitchen from one point. Lower levels have often since turned into dens. We open the fixture, explain the wiring in plain terms and price everything up front.',
+    'On the bluff above the Ohio, indoor lighting in Delhi Hills usually means long-time owners asking more of a house they know well. Census figures put the median home at 1971 and count 1,971 of 2,008 homes as detached houses. Builders then commonly gave each bedroom a ceiling dome, ran a dim corridor to the back of the house and lit the kitchen from one point, and many lower levels have since become dens, which adds one more room asking for better light. When we come out, we open the fixture, explain the wiring in plain terms and price everything up front.',
   commonIntro:
     'Long-time owners around Delhi Hills tend to call about one of these four things:',
   localFaqs: [
     {
       q: 'What can you do for a lower-level den in a house in Delhi Hills?',
-      a: 'Dens that started life as storage often still have a few porcelain sockets. We spread soft, uniform light across the ceiling, add brighter pools over a desk, treadmill or craft table, and confirm the circuit has room for the extra fixtures. You approve the figure beforehand.',
+      a: 'Dens that started life as storage often still have a few porcelain sockets, so we light them from a fresh plan. We spread soft, uniform light across the ceiling, add brighter pools over a desk, treadmill or craft table, and confirm the circuit has room for the extra fixtures before anything goes up. You approve the figure beforehand.',
     },
     {
       q: 'Will connected switches run in an older house in Delhi Hills?',
@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Delhi Hills',
-        body: 'Once a kitchen has been redone or the children have moved out, rooms get used differently, and the lighting should follow. We rethink the house space by space. At the counters you want strong, aimed light, usually recessed. A family room works with two layers, a calm overall glow and a brighter accent on built-in shelves or a hearth. Corridors get cans spaced from end to end so nobody walks into shadow. Bathrooms and bedrooms get fixtures that suit their decor, and the den downstairs gets coverage without gloomy corners. If one stops, try a spare bulb, the switch and the breaker.',
+        body: 'Once a kitchen has been redone or the children have moved out, rooms get used differently, and the lighting should follow. We rethink the house space by space. At the counters you want strong, aimed light, usually recessed. A family room works with two layers, a calm overall glow and a brighter accent on built-in shelves or a hearth. Corridors get cans spaced from end to end so nobody walks into shadow. Bathrooms and bedrooms get fixtures that suit their decor, and the den downstairs gets coverage without gloomy corners. Once the new fixtures are in, a light that stops is worth a quick check of the bulb, the switch and the breaker before you call.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Delhi Hills',
@@ -35,7 +35,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Delhi Hills',
-        body: 'A family room or den in Delhi Hills can stay lit right through the evening news. LED fixtures need markedly less electricity than incandescent bulbs and carry on far longer, which suits those rooms and the kitchen too. Houses still holding their first fixtures see the biggest change, and tall stairwells need the ladder less often. We choose LED fixtures that suit each room.',
+        body: 'A family room or den in Delhi Hills can stay lit right through the evening news, and those long hours are where LED earns its keep. LED fixtures need markedly less electricity than incandescent bulbs and carry on far longer, which suits those rooms and the kitchen too. Houses still holding their first fixtures see the biggest change, and in tall stairwells the longer life means the ladder comes out less often. We choose LED fixtures that suit each room.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Indoor Lighting',

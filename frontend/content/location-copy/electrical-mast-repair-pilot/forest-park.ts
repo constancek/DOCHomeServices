@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park was planned from scratch, with the first houses opening in 1956, and Census figures put the median at 1969. That makes most homes here ranches and bi-levels from the 1960s and 1970s, with a short mast on a low roof. About a quarter of units are apartments and close to half of households rent. Short masts still get bent by branches, and their original cable has been out in the weather a long time. Every job starts with an inspection and a price you approve.',
+    'Forest Park was planned from scratch, with the first houses opening in 1956, and Census figures put the median at 1969. That makes most homes here ranches and bi-levels from the 1960s and 1970s, each with a short mast on a low roof, alongside about a quarter of units in apartments and close to half of households renting. A short mast is no safer for its height: branches still bend it, and its original cable has been out in the weather a long time. Every job starts with an inspection and a price you approve.',
   emergencyParagraph:
-    'Sparking at the top of the mast, a mast hauled off the roof by a limb or half the house losing power is urgent. A wire on the ground can still carry current, so stay back and tell Duke Energy Ohio. We cover the homeowner’s side and reach most of these the same day, Saturdays and Sundays too.',
+    'Sparking at the top of the mast, a mast hauled off the roof by a limb or half the house losing power is urgent, because each one means the service feeding your home has been damaged. A wire on the ground can still carry current, so stay well back from it and report it to Duke Energy Ohio, whose crews handle the utility side. We cover the homeowner’s side of the repair and reach most of these calls the same day, Saturdays and Sundays too.',
   commonIntro: 'Ranch and bi-level owners in Forest Park usually notice one of these first:',
   localFaqs: [
     {
@@ -32,7 +32,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Forest Park',
-        body: 'Forest Park sees most mast repairs after rough weather. On a ranch here, the short mast is what gives when a limb settles on the service drop, because the pole is built not to. Long windy spells do it slowly. The bend cracks the flashing collar at the roof and tugs the drop’s anchor loose, letting water trickle in, and the utility leaves service off until both are fixed. For storm damage on the owner’s side, ask the company that insures the house, not the utility. Afterward, check from the street that the pipe is upright, the weatherhead hugs the siding and the meter box sits even.',
+        body: 'Forest Park sees most mast repairs after rough weather. On a ranch here, the short mast is what gives when a limb settles on the service drop, because the pole is built not to, and long windy spells can bend it slowly as well. Either way, the bend cracks the flashing collar at the roof and tugs the drop’s anchor loose, letting water trickle in, and the utility leaves service off until both are fixed. For storm damage on the owner’s side, ask the company that insures the house, not the utility. Afterward, check from the street that the pipe is upright, the weatherhead hugs the siding and the meter box sits even.',
       },
       {
         title: 'The Utility’s Side and Yours in Forest Park',
@@ -45,7 +45,7 @@ export const forestPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is mast repair for a house in Forest Park?',
-        a: 'It’s quoted as a flat rate after the service entrance has been looked at. Resealing a weatherhead is a much smaller job than a new mast, and the cable, the flashing and the permit change the total too. Financing is available to qualifying homeowners. Landlords and owners approve the number before work starts.',
+        a: 'It’s quoted as a flat rate after the service entrance has been looked at. Resealing a weatherhead is a much smaller job than a new mast, and the cable, the flashing and the permit change the total too. Landlords and owners approve that number before work starts, and financing is available to qualifying homeowners who want to spread it out.',
       },
       {
         q: 'How long is a house in Forest Park without power for mast replacement?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Half the houses in Fort Thomas are older than 1955, by Census figures, and nearly a third reach back to 1939 or earlier. Prewar houses here sometimes still draw on a modest original service, leaving little for a 240-volt line, while the 1950s houses tend to have panels stuffed edge to edge. Owners live in most of them. The first step is the open panel and a load total, then an honest read on whether the trunk cord already does the job, then a price fixed before work begins.',
+    'By Census figures, half the houses in Fort Thomas are older than 1955 and nearly a third reach back to 1939 or earlier, with owners living in most of them. The prewar ones sometimes still run on a modest original service with little left for a 240-volt line, while the 1950s houses tend to have panels stuffed edge to edge. So in this town we start with the panel open and a load total, give you an honest read on whether the trunk cord already does the job, and fix the price before any work begins.',
   commonIntro:
     'The older houses of Fort Thomas tend to bring us these four charger situations.',
   localFaqs: [
@@ -35,16 +35,16 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Fort Thomas',
-        body: 'The house’s age hints, but the arithmetic answers. Headroom gets the car a circuit of its own, typically on a 40 to 60 amp breaker depending on the unit. A shortfall gets a load manager and more panel or service priced side by side for your pick. Every figure is in front of you before work starts, and the permit and inspection stay with us.',
+        body: 'The house’s age hints, but the arithmetic answers. Once the load is totaled, a panel with headroom gives the car its own circuit, typically on a 40 to 60 amp breaker depending on the unit. A panel that comes up short gets two prices side by side, a load manager or more panel or service, and the pick is yours. You see every figure before work starts, and we keep the permit and inspection on our side.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for EV Charger Installation',
     whyParagraph:
-      'Old panels make up a large share of our work in Fort Thomas. A licensed electrician totals the load, says plainly whether it’s an upgrade or a load manager, and wires the charger to code for a figure fixed first.',
+      'Old panels make up a large share of our work in Fort Thomas. A licensed electrician adds up the load on yours, tells you plainly whether it needs an upgrade or a load manager, and wires the charger to code for a figure settled up front.',
     sharedFaqs: [
       {
         q: 'What decides the price of an EV charger installation in Fort Thomas?',
-        a: 'A look at the panel comes first, then a single flat figure. It follows the charger you choose, the stretch between panel and parking spot, and whatever the panel itself needs. Work begins only with your yes, and financing is available.',
+        a: 'We look at the panel before giving you one flat figure, which reflects the charger you choose, the stretch between panel and parking spot, and whatever the panel itself needs. Nothing begins without your yes, and financing is available.',
       },
       {
         q: 'How long does an EV charger install take in Fort Thomas?',

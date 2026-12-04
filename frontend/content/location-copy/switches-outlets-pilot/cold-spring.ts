@@ -29,7 +29,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Cold Spring',
-        body: 'Most houses in Cold Spring were built with GFCIs already, so the job is often replacing tired ones and filling gaps. The device balances the current it sends out against what comes back. If some fails to return, it’s leaking through another path, a person included, and the outlet shuts power off without delay. It doesn’t sense water, which simply happens to be the leading cause of those leaks. Kitchens, bathrooms, garages, basements and outdoor outlets need that protection by code. A finished basement or a new deck often lacks it. USB outlets are a convenience by the bed, the island or the desk.',
+        body: 'Most houses in Cold Spring were built with GFCIs already, so the job is often replacing tired ones and filling gaps. The device works by balancing the current it sends out against what comes back. If some fails to return, it’s leaking through another path, a person included, and the outlet shuts power off without delay. It doesn’t sense water at all; water simply happens to be the leading cause of those leaks, which is why code requires the protection in kitchens, bathrooms, garages, basements and at outdoor outlets. A finished basement or a new deck often lacks it, even in a house that has GFCIs elsewhere. While we’re replacing outlets, USB versions are a convenience by the bed, the island or the desk.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Cold Spring',
@@ -37,7 +37,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Cold Spring',
-        body: 'Newer panels fill up too, especially after a finished basement or an added room. We test the panel and the wiring in Cold Spring before adding outlets, and if space or capacity has run out, you see that on the quote with Electrical Panel Replacement priced separately from the outlet work. You decide. Everything meets code, and we pull the permit and arrange the inspection.',
+        body: 'Newer panels fill up too, especially after a finished basement or an added room. For that reason we test the panel and the wiring in Cold Spring before adding outlets. If space or capacity has run out, you see that on the quote, with Electrical Panel Replacement priced separately from the outlet work so you can decide on each one. Whichever way you go, everything meets code, and we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Switches and Outlets',
@@ -54,7 +54,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'Can I install a new outlet or circuit myself in Cold Spring?',
-        a: 'Adding outlets means choosing the right circuit, keeping it grounded, sizing the wire and box for the device, and meeting code for that room. Mistakes there hide in the wall until something overheats. A licensed electrician does it correctly and tests every device before leaving.',
+        a: 'We’d advise against it. Adding outlets means choosing the right circuit, keeping it grounded, sizing the wire and box for the device, and meeting code for that room, and mistakes there hide in the wall until something overheats. A licensed electrician does it correctly and tests every device before leaving.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'The name Covedale is shared by two places, a Green Township community whose middle house dates to 1959 and a slice of the city whose middle house dates to 1938, by Census reckoning. On the township side almost every home is a detached, owner-occupied house. Pipe of either vintage tends to quit without much notice, and usually when a full household needs it most. Our plumber kills the water, pins down the failed part and names a flat price, which you okay before the repair.',
   emergencyParagraph:
-    'Spreading water in a finished room, or sewage pooling where kids play, costs more by the hour. NOAA normals give the region about 100 freezing nights a year. If you smell gas, walk outside and phone the gas utility or 911 from the curb. Most households in Covedale get a plumber before the day ends, Sundays included.',
+    'Spreading water in a finished room, or sewage pooling where kids play, costs more by the hour. NOAA normals give the region about 100 freezing nights a year, and any one of them can split a line in a cold wall. If you smell gas, walk outside and phone the gas utility or 911 from the curb. Most households in Covedale get a plumber before the day ends, Sundays included.',
   commonIntro:
     'Mid-century houses on the township side and older ones in the city part of Covedale call us for these most.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Covedale',
-        body: 'Shut the main. Most houses here keep it where the water service comes through, beside the meter. If the leak is close to the water heater, switch that off too. Use nothing on the failing line, and hold children and pets back from any sewage. Lift rugs, cords and anything plugged in off the wet floor. Phone us, and we’ll guide you while the plumber is on the way.',
+        body: 'Shut the main first; most houses here keep it where the water service comes through, beside the meter. If the leak is close to the water heater, switch that off too. After that, use nothing on the failing line, hold children and pets back from any sewage, and lift rugs, cords and anything plugged in off the wet floor. Phone us, and we’ll guide you while the plumber is on the way.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed plumbers who’ve cleared background checks answer seven days a week. Most houses in Covedale see one the day they call. Water goes off first, and the flat rate is fixed before work and never rises on a weekend.',
+      'Licensed plumbers who’ve cleared background checks answer seven days a week, and most houses in Covedale see one the day they call. Once there, we shut the water off first, and the flat rate is fixed before work and never rises on a weekend.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in Covedale?',

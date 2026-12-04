@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'In Northbrook, much of our sewer work begins with a home sale. Census figures give a median build year of 1970, and roughly half the houses went up from 1960 to 1979, so a pre-purchase scope of the original lateral can find roots, a sag or a fractured joint. About seven in ten homes are detached, and nearly one unit in five is in a complex of five or more, where one pipe serves many households. Nobody digs until you watch the video and sign a written flat price.',
+    'In Northbrook, much of our sewer work begins with a home sale. Census figures give a median build year of 1970, and roughly half the houses went up from 1960 to 1979, so a pre-purchase scope of the original lateral can find roots, a sag or a fractured joint before the papers are signed. About seven in ten homes are detached, and nearly one unit in five is in a complex of five or more, where one pipe serves many households. Whatever the building, nobody digs until you watch the video and sign a written flat price.',
   emergencyParagraph:
     'With sewage on the basement floor, guard the most vulnerable first, meaning infants, preschoolers and anyone on treatment that weakens immunity, and stop flushing, laundering and bathing until the pipe runs again. Every extra load of water ends up on that floor. In Northbrook, most sewer calls get a plumber on site the same day, weekends too.',
   commonIntro:
@@ -50,7 +50,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'How is a sewer repair priced in Northbrook?',
-        a: 'By the cause and the length of pipe involved, which only the video reveals. A phone number would be a guess. After the scope we hand you a written flat price, and nothing begins until you approve. Because lateral work is a larger investment, financing with a quick application is on offer.',
+        a: 'By the cause and the length of pipe involved, which only the video reveals, so any figure given over the phone would be a guess. After the scope we hand you a written flat price, and nothing begins until you approve. Because lateral work is a larger investment, financing with a quick application is on offer.',
       },
       {
         q: 'Do roots really break sewer laterals in Northbrook?',

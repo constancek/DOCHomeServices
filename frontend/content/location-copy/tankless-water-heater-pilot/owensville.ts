@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a small village where most homes are rented, per Census figures, and about half went up between 1960 and 1979. That puts many tankless questions in front of landlords. Apartments here usually keep the heater in a cramped closet, and most homes heat with electricity, so an electric tankless unit often hinges on whether a 1970s panel has spare capacity. Gas models need a vent route out of that closet. The houses are simpler. Either way, we quote a firm price before work.',
+    'Owensville is a small village where most homes are rented, per Census figures, and about half went up between 1960 and 1979, so landlords face many of the tankless questions. Apartments here usually keep the heater in a cramped closet, and most homes heat with electricity, which means an electric tankless unit often hinges on whether a 1970s panel has spare capacity. A gas model needs a vent route out of that closet. Houses are simpler. In both, we quote a firm price before work.',
   emergencyParagraph:
-    'Water escaping at the unit: close the cold supply below it, then the gas or breaker. Gas smell: leave at once, no switches, nothing relit, utility called from outdoors. Carbon monoxide detector: people out first. An infant, older person or someone ill without any hot water is serious. We can usually be there the same day, even on a weekend.',
+    'Water escaping at the unit means closing the cold supply below it, then the gas or breaker. A gas smell means leaving at once, touching no switches, relighting nothing and calling the utility from outdoors. With the carbon monoxide detector sounding, people go out first. An infant, older person or someone ill without any hot water is serious, and we can usually be there the same day, even on a weekend.',
   commonIntro:
     'For landlords and residents in Owensville, tankless calls start here:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Owensville',
-        body: 'In a cramped apartment closet, a tankless model wins floor space back: it hangs on the wall and heats what you draw, so there’s no stored supply to empty. Whether it fits comes down to how many taps run together and how the unit is fed, which here usually means panel amps in an electric building, or a gas supply and flue route otherwise. Clermont County Public Health issues the plumbing permit in the village; we file it. Financing is available, with an instant credit decision on approval and no prepayment penalties. If the panel needs a costly upgrade for one small unit, buy a tank.',
+        body: 'In a cramped apartment closet, a tankless model wins floor space back, since it hangs on the wall and heats what you draw, leaving no stored supply to empty. Whether it fits comes down to how many taps run together and how the unit is fed, which here usually means panel amps in an electric building, or a gas supply and flue route otherwise. Clermont County Public Health issues the plumbing permit in the village, and we file it. Financing is available, with an instant credit decision on approval and no prepayment penalties. If the panel would need a costly upgrade for one small unit, buy a tank instead.',
       },
       {
         title: 'Tankless Water Heater Repair in Owensville, and When You Don’t Need It',
-        body: 'On electric apartment units, the breaker is the first thing to look at, and it’s often the whole answer. Gas models are also electric underneath, with a board and fan, so an outage or a tripped GFCI shuts them down, and a closed gas valve does the same. If pressure fell, the cold inlet screen may be packed with grit; rinse it. A barely open faucet can draw too little to switch heating on, and a short cold patch between back-to-back uses is expected. Codes that recur, water going lukewarm or swinging, shutoffs mid-shower, ignition or flame sensor failure, scale or drips at connections bring us out. Both get priced.',
+        body: 'On electric apartment units, the breaker is the first thing to look at, and often it’s the whole answer. Underneath, gas models are electric too, with a board and fan, so an outage or a tripped GFCI shuts them down, as does a closed gas valve. If pressure fell, grit may be packing the cold inlet screen, and rinsing it helps. A barely open faucet can draw too little to switch heating on, and a short cold patch between back-to-back uses is expected. We come out for codes that recur, water going lukewarm or swinging, shutoffs mid-shower, ignition or flame sensor failure, scale or drips at connections, and both options get priced.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Owensville',
@@ -42,7 +42,7 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Owensville Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Rental closets and 1970s electric panels are most of our tankless work in Owensville. Background checks and drug tests on every employee, licensed and insured technicians, and family owned since 1993.',
+      'Rental closets and 1970s electric panels are most of our tankless work in Owensville. We run background checks and drug tests on every employee, send licensed and insured technicians, and have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How are tankless water heater jobs priced in Owensville?',

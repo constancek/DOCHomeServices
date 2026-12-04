@@ -27,15 +27,15 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Bromley',
-        body: 'In Bromley, a Level 2 unit lets the car charge while you sleep and wake up ready. It runs well ahead of a household outlet, so each night banks more range and less of the day goes to waiting. Charging at home often costs less than a public station, and a number of utilities cut the rate off-peak, which is worth a call to yours. You stop looking around for an open public plug. The install is really a safety job, because breaker size, wire and grounding have to match the charger to keep it from heating up. Buyers of older houses have begun noticing a charger, too.',
+        body: 'In Bromley, a Level 2 unit lets the car charge while you sleep and wake up ready. It runs well ahead of a household outlet, so each night banks more range and less of the day goes to waiting, and you stop looking around for an open public plug. Charging at home often costs less than a public station too, and a number of utilities cut the rate off-peak, which is worth a call to yours. Getting those savings safely is what the install is really about, because breaker size, wire and grounding have to match the charger to keep it from heating up. A charger also counts when you sell, since buyers of older houses have begun noticing one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Bromley',
-        body: 'Some owners in Bromley can skip us altogether. A handful of short trips a day, plus a parking spot near a sound outlet, may be all the slow Level 1 cord ever needs to handle. Commuters and two-EV homes usually want Level 2 on its own 240-volt circuit. Check what that outlet shares a circuit with, because in older houses one breaker often feeds several rooms. Don’t ever run the cord through an extension cord or into a receptacle that’s worn, loose or warm. A car parked on the street is a hard case for any home charger, and we’ll say so.',
+        body: 'Some owners in Bromley can skip us altogether. A handful of short trips a day, plus a parking spot near a sound outlet, may be all the slow Level 1 cord ever needs to handle. Commuters and two-EV homes usually want more, which means Level 2 on its own 240-volt circuit. If you stay with the cord, check what that outlet shares a circuit with, because in older houses one breaker often feeds several rooms. Don’t ever run the cord through an extension cord or into a receptacle that’s worn, loose or warm. A car parked on the street is a hard case for any home charger, and we’ll say so.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Bromley',
-        body: 'A 1930s date on the house doesn’t settle it, but the load figures do. If they leave room, the charger gets a dedicated circuit. If not, you see a controller that limits charging priced beside a larger panel or service, and the pick is yours. A service upgrade involves Duke Energy Kentucky, and we coordinate it. We pull the permit and set up the final inspection.',
+        body: 'A 1930s date on the house doesn’t settle it, but the load figures do. If they leave room, the charger gets a dedicated circuit. If they don’t, you see a controller that limits charging priced beside a larger panel or service, and the pick is yours. Should you choose the service upgrade, Duke Energy Kentucky has to be involved, and we coordinate that with them. Whichever way it goes, we pull the permit and set up the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const bromley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a charger install in Bromley?',
-        a: 'You’ll get one flat rate once we’ve seen the panel. Three things push it up or down, namely the charger you want, how far the wire travels to where you park and whether the panel needs work. Financing is available, and you approve first.',
+        a: 'You’ll get one flat rate once we’ve seen the panel, because three things move the number: the charger you want, how far the wire has to travel to where you park, and whether the panel needs work first. You approve that price before anything starts, and financing is available if you’d rather spread the cost.',
       },
       {
         q: 'How long will a charger install keep you at my house in Bromley?',

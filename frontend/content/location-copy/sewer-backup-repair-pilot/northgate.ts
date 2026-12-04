@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Northgate is largely freestanding houses built through the 1960s and 1970s, over half its housing by Census figures, so when sewage backs up here we usually find congealed grease, roots wedged in a seam or pipe beginning to droop. A smaller slice of households live in apartment complexes, several with fifty or more units, where one choked outlet strands lots of neighbors and residents notify management. Footage settles whether the fault is your lateral or the public main, and our flat rate is written and agreed first.',
   emergencyParagraph:
-    'Sewage surfacing indoors is unsanitary, so keep kids and four-legged family members out of that area. Halt every toilet, sink, washer and dishwasher, since each one feeds what is rising downstairs. When it keeps climbing and the main valve is within reach without wading, close it. Most backup calls get a plumber that same day, Saturdays and Sundays too.',
+    'Sewage surfacing indoors is unsanitary, so keep kids and four-legged family members out of that area. Stop using every toilet, sink, washer and dishwasher in the house, since each one feeds what is rising downstairs, and if it keeps climbing and the main valve is within reach without wading, close it. Most backup calls get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'From detached houses to sizable apartment complexes, sewer pipes across Northgate tend to warn of closing through these four clues.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northgate: LocationServiceCopy = {
     },
     {
       q: 'Renting a house in Northgate, who pays when the sewer backs up?',
-      a: 'Your landlord arranges repairs once written notice arrives. ORC 5321.04 (A)(4) makes Ohio landlords keep supplied plumbing fixtures in good and safe working order. Leases aren’t our field; pipes are, so the owner approves our flat figure ahead of any work.',
+      a: 'Your landlord arranges repairs once your written notice arrives, because ORC 5321.04 (A)(4) makes Ohio landlords keep supplied plumbing fixtures in good and safe working order. Leases aren’t our field; pipes are, so we work with the owner, who approves our flat figure ahead of any work.',
     },
     {
       q: 'Could homeowners insurance pay for sewage damage at Northgate?',
@@ -33,15 +33,15 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Northgate',
-        body: 'Northgate is full of houses with decades of cooking behind them, so grease is what we look for first. Fat lines the pipe gradually until a big day of laundry and dishes closes it off. Roots follow, worming into seams along the lateral, while any drooping stretch forms a belly trapping water and solids. Older pipe may crack as well. Apartment complexes push many kitchens through one outlet, so grease piles up quicker in them. Once in a while the public main is at fault. Remedies vary by cause, so footage always comes first.',
+        body: 'Northgate is full of houses with decades of cooking behind them, so grease is what we look for first. Fat lines the pipe gradually until a big day of laundry and dishes closes it off. Roots follow, worming into seams along the lateral, while any drooping stretch forms a belly trapping water and solids, and older pipe may crack as well. Apartment complexes push many kitchens through one outlet, so grease piles up quicker in them, and once in a while the public main is at fault rather than anything on the property. Since the remedy depends on which of these it is, footage always comes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Northgate',
-        body: 'Each visit begins with our camera entering the cleanout, and you see everything we see. Footage picks the tool, a jetter for grease or a cutting cable for roots, and afterward the camera rides through again to verify sound pipe past the stoppage. A pipe that has failed gets a written flat-rate quote before any shovel moves. Structurally solid runs can frequently take a liner, while caved or pulled-apart stretches get swapped. We show which side of the lot line owns the defect and save photos and video for you.',
+        body: 'Each visit begins with our camera entering the cleanout, and you see everything we see. Footage picks the tool, a jetter for grease or a cutting cable for roots, and afterward the camera rides through again to verify sound pipe past the stoppage. If that second pass finds a pipe that has failed, it gets a written flat-rate quote before any shovel moves. Structurally solid runs can frequently take a liner, while caved or pulled-apart stretches get swapped. We show which side of the lot line owns the defect and save photos and video for you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Northgate',
-        body: 'Snakes shove one skinny passage through a stoppage and leave its cause in place. Grease stays plastered on the walls, roots resprout from their seam, and a drooping belly goes on pooling water, so clogs come back on cue. Owners around Northgate who have paid for snaking on one pipe again and again have bought return trips, not answers. Footage exposes the real culprit.',
+        body: 'Snakes shove one skinny passage through a stoppage and leave its cause in place. Grease stays plastered on the walls, roots resprout from their seam, and a drooping belly goes on pooling water, so clogs come back on cue. Owners around Northgate who have paid for snaking on one pipe again and again have bought return trips, not answers. Breaking that cycle starts with seeing the line, because camera footage exposes the real culprit and shows which of those problems needs fixing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northgate Choose Us for Sewer Backup Repair',

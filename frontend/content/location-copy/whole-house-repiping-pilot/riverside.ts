@@ -8,7 +8,7 @@ export const riverside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant arrange a repipe directly in Riverside?',
-      a: 'Write to your landlord or property manager about the discolored water and any drips, dated, and keep a copy. Arranging the work falls to the owner. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they furnish in good and safe working order. We replace pipe, not tenancy agreements.',
+      a: 'Not directly, because arranging the work falls to the owner. Write to your landlord or property manager about the discolored water and any drips, dated, and keep a copy. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they furnish in good and safe working order, so your letter puts the pipes on their list. We replace pipe, not tenancy agreements.',
     },
     {
       q: 'How do you repipe a ten-unit building in Riverside without emptying it?',
@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Riverside',
-        body: 'For an owner in Riverside, the return shows up as quieter phones. When an older building’s original lines start to go, the reports hop from apartment to apartment and every patch just relocates the trouble. A full set of PEX or copper sized to the building stops the hopping and gives the top floor the same pressure as the bottom. In the prewar houses, losing the galvanized also clears brownish water. New supply pipe is built to last, and it adds property value that counts at refinance or sale time.',
+        body: 'For an owner in Riverside, the return shows up as quieter phones. When an older building’s original lines start to go, the reports hop from apartment to apartment and every patch just relocates the trouble. A full set of PEX or copper sized to the building stops the hopping and gives the top floor the same pressure as the bottom. In the prewar houses, losing the galvanized also clears brownish water from the taps. Because new supply pipe is built to last, it adds property value that counts at refinance or sale time.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Riverside',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Census figures date just over half the homes in Pleasant Ridge to 1939 or earlier, and one unit in seven sits in a two-family. In houses that age, panels are often small or full of added circuits, so we can’t promise a spot for the device until the cover is off. Owners who have put in central air, a gas furnace or smart devices have more to protect. Our first step is the panel, we’ll say if plug-in strips are enough, and the price is set before work begins.',
+    'Census figures date just over half the homes in Pleasant Ridge to 1939 or earlier, and one unit in seven sits in a two-family. In houses that age, panels are often small or full of added circuits, so we can’t promise a spot for the device until the cover is off. Owners who have put in central air, a gas furnace or smart devices have more to protect. We start at the panel, tell you if plug-in strips are enough, and set the price before work begins.',
   commonIntro:
     'Along Montgomery Road and Ridge Avenue, in single homes and two-families alike, these are the signs we see most in Pleasant Ridge.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Pleasant Ridge',
-        body: 'In Pleasant Ridge, most homes heat with gas, and even a gas furnace depends on a control board, an igniter and a blower motor that small surges gradually ruin. Stack central air, a refrigerator with a touch panel and a houseful of smart devices on top, and repeated surges from grid switching and cycling appliances have plenty to chew on. A protector at the panel sends the excess to ground ahead of the branch circuits. The HVAC system is shielded, appliances last, smart home systems keep running, and a power spike becomes less likely to start a fire.',
+        body: 'In Pleasant Ridge, most homes heat with gas, and even a gas furnace depends on a control board, an igniter and a blower motor that small surges gradually ruin. Stack central air, a refrigerator with a touch panel and a houseful of smart devices on top, and repeated surges from grid switching and cycling appliances have plenty to chew on. A protector at the panel sends the excess to ground ahead of the branch circuits. With the surge stopped there, the HVAC system is shielded, appliances last, smart home systems keep running, and a power spike becomes less likely to start a fire.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Pleasant Ridge',

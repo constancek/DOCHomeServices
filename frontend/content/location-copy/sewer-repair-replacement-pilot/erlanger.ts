@@ -4,7 +4,7 @@ export const erlanger: LocationServiceCopy = {
   localParagraph:
     'Of all the faults we dig up in Erlanger, roots in a mid-century lateral lead. By Census count, close to half the homes went up between 1950 and 1979, and pipe from those decades is usually clay or cast iron, often a long run that trees have had years to find. Around three in ten households rent, many in apartment buildings where every unit drains through one line, so tenants report trouble to the owner. You watch the scope footage and approve a fixed figure before any digging.',
   emergencyParagraph:
-    'A lateral that fails in Erlanger can leave a sheet of raw sewage across the basement, and the people it sickens first are infants, little ones and anyone whose immune defenses are low. Send them upstairs and shut off the faucets. Licensed plumbers get to most sewer calls in this part of Kenton County the same day, weekends included.',
+    'A lateral that fails in Erlanger can leave a sheet of raw sewage across the basement, and the people it sickens first are infants, little ones and anyone whose immune defenses are low. Send them upstairs and shut off the faucets so no more water heads down the drains while you wait. Licensed plumbers get to most sewer calls in this part of Kenton County the same day, weekends included.',
   commonIntro:
     'From mid-century houses to apartment buildings in Erlanger, a lateral in trouble usually signals it like this.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Erlanger',
-        body: 'Houses here built between the 1950s and the 1970s earn a scope every couple of years, and buyers or anyone hit by a second backup should not wait that long. Clay tends to give 50 to 60 years of service underground and cast iron 50 to 75 years, so plenty of original Kenton County laterals are near retirement. Scheduled cleanouts scour off grease, soap and grit.',
+        body: 'Houses here built between the 1950s and the 1970s earn a scope every couple of years, and buyers or anyone hit by a second backup should not wait that long. Clay tends to give 50 to 60 years of service underground and cast iron 50 to 75 years, so plenty of original Kenton County laterals from those decades are near retirement. Scheduled cleanouts in the years between scour off grease, soap and grit, keeping an aging line flowing while the camera keeps watch on its condition.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Sewer Repair',

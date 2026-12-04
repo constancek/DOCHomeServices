@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton furnace calls mostly take us into small houses on narrow lots and three- and four-unit apartment buildings. Census figures date the typical home to 1959. Over half of Silverton households rent, which means the building owner or manager signs off on the work. Roughly six homes in ten heat with gas, and most others are electric, so our vans stock igniters and heating elements alike. Before any part comes out, you hear what broke and what the fix will cost.',
+    'Furnace calls in Silverton mostly take us into small houses on narrow lots and three- and four-unit apartment buildings, with Census figures dating the typical home to 1959. Over half of households here rent, which means the building owner or manager signs off on the work. Roughly six homes in ten heat with gas and most others are electric, so our vans stock igniters and heating elements alike. Whichever kind of furnace we find, you hear what broke and what the fix will cost before any part comes out.',
   emergencyParagraph:
-    'January nights at CVG bottom out near 23F on NOAA normals. In a Silverton apartment, a dead furnace lets that cold in quickly, and a baby, an elderly tenant or someone recovering from illness feels it first. Water lines in outside walls can freeze. We fix gas, electric and heat pump systems the same day on most calls, weekends too.',
+    'January nights at CVG bottom out near 23F on NOAA normals. In an apartment in Silverton, a dead furnace lets that cold in quickly, and a baby, an elderly tenant or someone recovering from illness feels it first, while water lines in the outside walls are at risk of freezing. We fix gas, electric and heat pump systems the same day on most calls, weekends too.',
   commonIntro:
     'Silverton heating calls mostly come from postwar houses and small apartment buildings, and the same few faults keep showing up:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Set the thermostat to heat and give it fresh batteries. Look at the light-style switch beside the furnace and the furnace breaker in your panel; neither should be off. Pull the filter, since a gray, matted one makes the furnace overheat and quit. Push the blower door until it seats, because a loose panel keeps most furnaces from starting. Heat back on means you can skip our visit. A gas smell means walk out, touch no switches and call the gas company once you’re outside. For anything else, we find the cause, walk you through it, quote a price you approve, then run a full heating cycle.',
+        body: 'Start with the thermostat: set it to heat and give it fresh batteries. Then look at the light-style switch beside the furnace and the furnace breaker in your panel, since neither should be off. Pull the filter while you’re there, because a gray, matted one makes the furnace overheat and quit, and push the blower door until it seats, as a loose panel keeps most furnaces from starting. If the heat comes back on, you can skip our visit. A gas smell is different: walk out, touch no switches and call the gas company once you’re outside. For anything else, we find the cause, walk you through it, quote a price you approve, then run a full heating cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Silverton?',
-        body: 'Go by the furnace, not the 1959 house around it. Its own age and condition matter more. An igniter, blower motor or pressure switch failure on an otherwise sound furnace is a repair. A crack in the heat exchanger can leak carbon monoxide into the rooms, so we turn that furnace off and discuss a new one. Landlords with three- and four-unit buildings get a separate quote for each furnace. Replacements need a Village permit, and we take care of it. On electric heat, a Duke Energy bill that jumps while the weather holds steady points to a system working too hard.',
+        body: 'Go by the furnace, not the 1959 house around it, since the furnace’s own age and condition matter more. An igniter, blower motor or pressure switch failure on an otherwise sound furnace is a repair. A crack in the heat exchanger can leak carbon monoxide into the rooms, so we turn that furnace off and discuss a new one. Landlords with three- and four-unit buildings get a separate quote for each furnace, and replacements need a Village permit, which we take care of. Electric heat has its own tell: a Duke Energy bill that jumps while the weather holds steady points to a system working too hard.',
       },
     ],
     whyTitle: 'Why Silverton Residents and Landlords Call Us',

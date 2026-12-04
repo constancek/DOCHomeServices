@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'Storms do a lot of the damage in Bridgetown. A limb comes down across the drop, the mast bends or the meter box tears loose, and Duke Energy holds off on reconnecting until a licensed electrician repairs that equipment and, in most cases, an inspector passes it. Census figures put the median house here at 1962, and most are single homes their owners live in, many still on the panel and ground they were built with. Once we know what broke, you get the price on paper before work.',
   emergencyParagraph:
-    'Without electricity, a house in Green Township has no heat or cooling and no sump pump. Stay well back from a meter box ripped off the siding. Treat any downed wire as live, keep kids and pets inside and call 911 and the utility. On most calls in Bridgetown, an electrician is there the same day, weekends included.',
+    'Without electricity, a house in Green Township has no heat or cooling and no sump pump, so a cut service needs fixing fast, but safety comes first. Stay well back from a meter box ripped off the siding. Treat any downed wire as live, keep kids and pets inside and call 911 and the utility. Once the area is safe, an electrician is there the same day on most calls in Bridgetown, weekends included.',
   commonIntro:
     'In Bridgetown, most houses went up between the 1940s and the 1970s, and their services tend to get cut for reasons like these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Bridgetown',
-        body: 'Owner-occupied streets still see houses sit dark while an estate settles or a sale drags on. A service off that long is restarted slowly, more so with its original 1960s panel. Sometimes a brief inspection does it, sometimes the panel has to be swapped, and we say which once we’ve looked. Rebuilding the old setup and fitting a correctly sized one involve identical labour, permit and inspection, so both prices go on the quote.',
+        body: 'Owner-occupied streets still see houses sit dark while an estate settles or a sale drags on, and a service off that long is restarted slowly, more so with its original 1960s panel. Sometimes a brief inspection does it and sometimes the panel has to be swapped, and we say which once we’ve looked. Since rebuilding the old setup and fitting a correctly sized one involve identical labor, permit and inspection, both prices go on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'Can I put the meter back in myself after a storm in Bridgetown?',
-        a: 'No. The meter and its lock belong to the utility, and Ohio treats tampering with them as a crime. A storm-damaged service can also be dangerous to energise. If you run a generator meanwhile, keep it outdoors, away from windows and doors, and never wire it into an outlet or panel without a transfer switch.',
+        a: 'No. The meter and its lock belong to the utility, Ohio treats tampering with them as a crime, and a storm-damaged service can also be dangerous to energize. While you wait for the repair, if you run a generator, keep it outdoors, away from windows and doors, and never wire it into an outlet or panel without a transfer switch.',
       },
     ],
   },

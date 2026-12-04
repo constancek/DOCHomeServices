@@ -4,7 +4,7 @@ export const golfManor: LocationServiceCopy = {
   localParagraph:
     'Galvanized steel is the usual suspect when a pipe gives out in Golf Manor. Developers laid out the village lots in the mid-1920s, yet most houses came later, and Census figures date the median one to 1954. Pipe from that era scales shut from within before it ever springs a leak. Duplexes and fourplexes make up nearly half the housing, and half the households rent, so we often hear from a landlord first. Nothing gets opened until you have seen the trouble and signed off on our price.',
   emergencyParagraph:
-    'Should a supply line split, close the main shutoff, because nothing else stops the water. Soggy drywall and framing breed mold, and those spores trouble asthmatic lungs worst. A January night around Cincinnati averages near 23°F, plenty to rupture a pipe along an outside wall. A plumber from our crew usually reaches Golf Manor that same day, Sunday or not.',
+    'Should a supply line split, close the main shutoff, because nothing else stops the water. Cold makes splits more likely here, as a January night around Cincinnati averages near 23°F, plenty to rupture a pipe along an outside wall. Every hour the water runs, drywall and framing soak further and breed mold, and those spores trouble asthmatic lungs worst. A plumber from our crew usually reaches Golf Manor that same day, Sunday or not.',
   commonIntro:
     'Here is how trouble with galvanized and cast-iron lines tends to announce itself around Golf Manor.',
   localFaqs: [

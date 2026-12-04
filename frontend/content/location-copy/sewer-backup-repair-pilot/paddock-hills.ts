@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills is known for Dutch Colonial Revival, Tudor Revival and bungalow houses, and under those older homes the usual sewer trouble is roots in a clay or cast-iron lateral. Census figures put about four in ten homes at 1939 or earlier and another four in ten at 1960 to 1979, many in larger apartment buildings where grease from many kitchens shares one line. Nearly seven in ten households rent. A camera tells you which problem you have before you approve a written price.',
+    'Paddock Hills is known for Dutch Colonial Revival, Tudor Revival and bungalow houses, and under those older homes the usual sewer trouble is roots in a clay or cast-iron lateral. Census figures put about four in ten homes at 1939 or earlier and another four in ten at 1960 to 1979, many in larger apartment buildings where grease from many kitchens shares one line. With nearly seven in ten households renting, plenty of those backups land on an owner or manager to sort out. Either way, a camera tells you which problem you have before you approve a written price.',
   emergencyParagraph:
-    'Backed-up sewage is germ-laden water, so toddlers and pets belong on another floor. Hold every flush and faucet. If it keeps climbing and the main valve is reachable without stepping in it, turn it off. MSD needs to hear about it within 48 hours. In Paddock Hills, most calls get a plumber the same day, weekends included.',
+    'Backed-up sewage is germ-laden water, so toddlers and pets belong on another floor. Hold every flush and faucet, since each one adds to what comes up. If it keeps climbing and the main valve is reachable without stepping in it, turn it off. MSD needs to hear about it within 48 hours. In Paddock Hills, most calls get a plumber the same day, weekends included.',
   commonIntro:
     'Bungalows and apartment buildings sit near each other in Paddock Hills, and these are the four sewer warnings we hear from both.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const paddockHills: LocationServiceCopy = {
     },
     {
       q: 'Why do older bungalows in Paddock Hills get roots in the sewer line?',
-      a: 'Under a Tudor or bungalow from before 1940, the lateral was often laid in short clay or cast-iron lengths, and each seam is an opening. A root finds the damp, squeezes in and fattens, then snags tissue until nothing passes. Cable cutting buys time; the camera tells you if a joint has opened wide enough to need fixing.',
+      a: 'Under a Tudor or bungalow from before 1940, the lateral was often laid in short clay or cast-iron lengths, and each seam is an opening. A root finds the damp, squeezes in and fattens, then snags tissue until nothing passes. Cable cutting clears that and buys time, but the camera is what tells you whether a joint has opened wide enough to need fixing.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Paddock Hills',
-        body: 'The camera threads in at the cleanout in Paddock Hills, and you watch on the monitor. A root plug gets trimmed back with a bladed cable; grease from an apartment building’s kitchens is stripped off with a jetter. We push the lens through again to confirm open, unbroken pipe on the far side. Pipe that has given way earns a written figure in your hand before anyone digs. If the old pipe is still round and whole, a liner may do; if it has fallen in, that piece is replaced. You get the photos, the recording and a plain answer on whether the fault is yours or the city’s.',
+        body: 'The camera threads in at the cleanout in Paddock Hills, and you watch on the monitor. A root plug gets trimmed back with a bladed cable, while grease from an apartment building’s kitchens is stripped off with a jetter, and either way we push the lens through again to confirm open, unbroken pipe on the far side. Pipe that has given way is a different job, and it earns a written figure in your hand before anyone digs: if the old pipe is still round and whole, a liner may do, and if it has fallen in, that piece is replaced. You get the photos, the recording and a plain answer on whether the fault is yours or the city’s.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Paddock Hills',

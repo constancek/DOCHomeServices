@@ -33,7 +33,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Florence, and When a Repair Will Do',
-        body: 'Start with the condenser and coil, not the house. A unit that’s still young and lost one part, such as a dead capacitor, a worn condenser fan, a contactor or a small leak at a flare connection, is a repair, and we say so even when a landlord expects a replacement. A seized compressor, a coil that won’t hold refrigerant, a third repair bill in a short stretch or parts that are no longer made tip it the other way. Apartments that stay muggy through every fix belong there too. Some owners prefer replacing in spring to risking a July failure with tenants waiting. Both prices go on one quote.',
+        body: 'Start with the condenser and coil, not the house. A unit that’s still young and lost one part, such as a dead capacitor, a worn condenser fan, a contactor or a small leak at a flare connection, is a repair, and we say so even when a landlord expects a replacement. A seized compressor, a coil that won’t hold refrigerant, a third repair bill in a short stretch or parts that are no longer made tip it the other way, and apartments that stay muggy through every fix belong on that side too. Timing weighs on some owners, who prefer replacing in spring to risking a July failure with tenants waiting. Both prices go on one quote so the choice is laid out plainly.',
       },
       {
         title: 'Choosing the Right New AC in Florence',
@@ -50,7 +50,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a new AC for a home or condo in Florence?',
-        a: 'We give one flat figure after seeing the place, and you approve it before anything comes apart. It depends on the capacity needed, air conditioner or heat pump, the ductwork, any electrical work, and access, which in a condo can mean a long line set or a shared pad. First installs cost more. Financing is available.',
+        a: 'We give one flat figure after seeing the place, and you approve it before anything comes apart. It depends on the capacity needed, air conditioner or heat pump, the ductwork, any electrical work, and access, which in a condo can mean a long line set or a shared pad. First installs cost more than replacements, and financing is available for either.',
       },
       {
         q: 'Should a landlord repair or replace a failing AC in Florence?',

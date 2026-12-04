@@ -52,7 +52,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Why check the boxes before buying fixtures for an older house?',
-        a: 'Because two old building habits can derail a purchase. Many ceiling boxes from that era have no ground wire, which limits what can hang there, and many switch boxes have no neutral, which leaves smart switches dead. Both are fixable, and we find out first so your fixtures arrive ready to install.',
+        a: 'Because two old building habits can derail a purchase. Many ceiling boxes from that era have no ground wire, which limits what can hang there, and many switch boxes have no neutral, which leaves smart switches dead. Both are fixable, and checking first means the fix happens before your fixtures arrive, so they’re ready to install.',
       },
     ],
   },

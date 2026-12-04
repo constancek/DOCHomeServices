@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'Loveland Park splits into two housing stocks, and which one you live in decides the install. Census figures show 37.1% of homes went up before 1960, the oldest on the original wooded lots along the Little Miami, where the heater sits in a cramped basement reached by steep steps, with valves to match. Most of the rest date from 1980 on and take a direct swap in a garage or utility room. A failed element or a blown-out pilot isn’t a tank problem, and we won’t sell you one.',
   emergencyParagraph:
-    'A tank spilling water gets the cold inlet on top closed, then its gas valve or breaker. Smell gas and step outside without flipping a switch or touching the pilot; the gas company takes the call from your yard. Carbon monoxide alarm: household out. Babies and frail relatives struggle most without hot water. Same-day replacement on most calls, weekends included.',
+    'If a tank is spilling water, close the cold inlet on top, then its gas valve or breaker. If you smell gas, step outside without flipping a switch or touching the pilot, and call the gas company from your yard. If a carbon monoxide alarm sounds, get the whole household out. Going without hot water is hardest on babies and frail relatives, so we replace the heater the same day on most calls, weekends included.',
   commonIntro:
     'In Loveland Park the job looks different in an old riverside house than in a newer one. These are the signs that usually mean a new heater:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lovelandPark: LocationServiceCopy = {
     },
     {
       q: 'My house in Loveland Park heats with oil. What kind of water heater can it have?',
-      a: 'Fuel oil heats 10.4% of homes here, and an oil-heated house often has no gas service at all. In that case an electric tank sized to the household is the usual choice. If gas does reach the house, we can price a gas heater too, including the line and the vent.',
+      a: 'Usually an electric tank sized to the household. Fuel oil heats 10.4% of homes here, and an oil-heated house often has no gas service at all, which leaves electric as the usual choice. If gas does reach the house, we can price a gas heater too, including the line and the vent.',
     },
     {
       q: 'I rent my house in Loveland Park. Can I book the water heater replacement?',
@@ -33,15 +33,15 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Loveland Park',
-        body: 'Old lot houses get the most out of a new heater: often the first new shutoff and relief valves in decades, new water connectors, and on gas models a sound vent pipe in place of a rusted one. In the houses built since 1980, it retires a builder tank before it lets go over a finished lower level. Both kinds gain quicker reheat after showers and laundry, a temperature that holds, and much lower odds of a leak. Then the size gets matched to your household now, bigger or smaller than whoever bought the last tank.',
+        body: 'Old lot houses get the most out of a new heater, since the install often brings the first new shutoff and relief valves in decades, new water connectors, and on gas models a sound vent pipe in place of a rusted one. In the houses built since 1980, the gain is different: it retires a builder tank before it lets go over a finished lower level. Both kinds gain quicker reheat after showers and laundry, a temperature that holds, and much lower odds of a leak. The size also gets matched to your household now, which may be bigger or smaller than whoever bought the last tank had in mind.',
       },
       {
         title: 'Choosing the Right New Water Heater in Loveland Park',
-        body: 'How your house uses hot water sets the size: headcount, bathrooms, and the stretch when they’re all running. Gas heat is the minority in Loveland Park, so plenty of homes stay electric, and we match whatever fuel the house already has. Gas heaters get a vent and gas-line check first, with extra care in older basements. Tankless is available on request and nothing more. We take out the permit from the right county office where one is needed, and the old tank comes out with us, steep stairs or not.',
+        body: 'How your house uses hot water sets the size: headcount, bathrooms, and the stretch when they’re all running at once. Gas heat is the minority in Loveland Park, so plenty of homes stay electric, and we match whatever fuel the house already has rather than pushing a switch. When the house does run on gas, the heater gets a vent and gas-line check before anything goes in, with extra care in older basements where the flue and fittings have aged. Tankless is available on request and nothing more. We take out the permit from the right county office where one is needed, and the old tank leaves with us when we go, steep stairs or not.',
       },
       {
         title: 'Financing a New Water Heater in Loveland Park',
-        body: 'Financing covers new water heaters in Loveland Park, and approval brings an instant credit decision. Pay it off whenever you like; there’s no prepayment penalty. You see the flat-rate price and sign off before we touch anything, so a tank that quit this morning can be replaced today instead of after a few paychecks. Ask when the technician writes the quote.',
+        body: 'Financing covers new water heaters in Loveland Park, and approval brings an instant credit decision, so a tank that quit this morning can be replaced today instead of after a few paychecks. You see the flat-rate price and sign off before we touch anything, and the loan itself can be paid off whenever you like, since there’s no prepayment penalty. Ask about it when the technician writes the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Water Heater Installation',

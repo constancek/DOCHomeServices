@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is mostly subdivisions from the 1990s and 2000s, so an electrical inspection here is usually about a transaction or an upgrade, not old wiring. Census figures for the 41048 ZIP put the median home at 2002, with 82.1% built in 1990 or later. Wiring that new is generally sound. The common questions are whether the panel can take a hot tub or a heat pump upgrade, and whether a past owner’s add-ons were done right. We check, report, and price fixes up front.',
+    'Hebron is mostly subdivisions from the 1990s and 2000s, so an electrical inspection here is usually about a transaction or an upgrade, not old wiring. Census figures for the 41048 ZIP put the median home at 2002, with 82.1% built in 1990 or later. Wiring that new is generally sound, so the common questions are different: whether the panel can take a hot tub or a heat pump upgrade, and whether a past owner’s add-ons were done right. We check, report, and price fixes up front.',
   commonIntro:
     'Around Hebron, nearly every call is a detached house in a subdivision, and the findings follow a pattern:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'In Hebron, a lot of “electrical problems” are a tripped GFCI. Check the kitchen, the bathrooms, the garage and the outdoor outlets, and press reset; one can cut power to several others. A breaker that trips once, resets and holds is usually nothing. Book us if a breaker keeps tripping, several rooms flicker, an outlet is warm, or you’re adding a large load and want to know the panel can carry it. We look over the whole system, talk you through it on the spot, and leave you a written report.',
+        body: 'In Hebron, a lot of “electrical problems” are a tripped GFCI. Check the kitchen, the bathrooms, the garage and the outdoor outlets and press reset, since one can cut power to several others. Likewise, a breaker that trips once, resets and holds is usually nothing. The time to book us is when a breaker keeps tripping, several rooms flicker, an outlet is warm, or you’re adding a large load and want to know the panel can carry it. We look over the whole system, talk you through it on the spot, and leave you a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Hebron?',
-        body: 'Rewiring is almost never the answer in a Hebron house; most went up after 1990. The inspection sorts findings into two piles. Repairs cover things like a loose neutral, a double-tapped breaker or a missing GFCI. A panel replacement comes up when the existing one can’t take what you’re adding. Our inspection is a safety review with a written report. The permit inspection is different: it’s the official sign-off on permitted work, and we pull the permit and set it up. You’re free to use the report with any electrician.',
+        body: 'Rewiring is almost never the answer in a Hebron house, since most went up after 1990, so the inspection sorts findings into two piles instead. Repairs cover things like a loose neutral, a double-tapped breaker or a missing GFCI, while a panel replacement comes up when the existing one can’t take what you’re adding. Our inspection is a safety review with a written report, and you’re free to use that report with any electrician. The permit inspection is a different thing: it’s the official sign-off on permitted work, and we pull the permit and set it up.',
       },
     ],
     whyTitle: 'Why Hebron Homeowners Call Us',
@@ -48,7 +48,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'Do I have to hire you for what the report finds?',
-        a: 'No. The report belongs to you. Hand it to any licensed electrician, or ask us for flat-rate prices on the items you want fixed. If you rent the house out, tenants report problems to you in writing and you book the visit; we inspect wiring, not leases.',
+        a: 'No. The report belongs to you, so you can hand it to any licensed electrician or ask us for flat-rate prices on just the items you want fixed. Landlords use it the same way: if you rent the house out, tenants report problems to you in writing and you book the visit, since we inspect wiring, not leases.',
       },
     ],
   },

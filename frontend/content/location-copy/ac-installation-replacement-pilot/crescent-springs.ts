@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Housing in Crescent Springs is younger than most people guess, which keeps the majority of AC swaps simple. Census figures put the median build year at 1993, and only 5.4% of homes predate 1960. Another 49.8% sit in buildings of five or more units, where closet air handlers and a bank of condensers out back are typical and the owner or manager picks the equipment. Detached houses usually keep their pad, line set and disconnect. Pricing is flat and settled first, and a cheaper fix gets flagged when it works.',
   emergencyParagraph:
-    'Top-floor apartments warm fast once cooling stops, hitting grandparents, newborns and anyone short of breath soonest. Roughly 21 days a year climb past 90F, the National Weather Service reports. A breaker refusing to reset, or a leak dripping toward the unit below, means switching off. If matching equipment is on hand, expect a swap that day, weekends too.',
+    'Top-floor apartments warm fast once cooling stops, hitting grandparents, newborns and anyone short of breath soonest, and the National Weather Service reports roughly 21 days a year that climb past 90F. If a breaker refuses to reset, or a leak is dripping toward the unit below, switch the system off and leave it off. When matching equipment is on hand, expect a swap that day, weekends too.',
   commonIntro:
     'Whether it’s a townhouse, a flat or a detached house from the 1990s, these signs mean the original cooling equipment has reached its end:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Crescent Springs',
-        body: 'Census figures show 61.8% of homes heat with electricity, a number that also counts baseboard and electric furnaces, so a heat pump that both cools and heats is often the natural match. We size it by a load calculation for your house or apartment, never the old nameplate, because oversized equipment cycles in spurts and leaves rooms clammy. Ducts are checked for leaks, and the outdoor section is paired with the indoor coil and air handler. Condensers packed side by side need proper clearance. PDS issues the permit, and the old unit rides off with us.',
+        body: 'Census figures show 61.8% of homes heat with electricity, a number that also counts baseboard and electric furnaces, so a heat pump that both cools and heats is often the natural match. We size it by a load calculation for your house or apartment, never the old nameplate, because oversized equipment cycles in spurts and leaves rooms clammy. Before the new system goes in, ducts are checked for leaks, and the outdoor section is paired with the indoor coil and air handler so the parts work as one. Where condensers are packed side by side, we set the new one with proper clearance so it has room to breathe. PDS issues the permit, and when the job is done the old unit rides off with us.',
       },
       {
         title: 'Financing a New AC in Crescent Springs',
@@ -42,7 +42,7 @@ export const crescentSprings: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for AC Installation',
     whyParagraph:
-      'Closet air handlers, long rows of condensers and newer detached houses make up most of our installs here. Expect licensed, insured, drug-tested technicians, a flat figure approved before anything starts, and no overtime billing.',
+      'Closet air handlers, long rows of condensers and newer detached houses make up most of our installs here. The technicians doing that work are licensed, insured and drug-tested, the flat figure is approved before anything starts, and nobody bills overtime.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace an AC in Crescent Springs?',

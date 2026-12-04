@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Highland Heights is home to Northern Kentucky University, and nearly half its housing sits in buildings of five units or more, per Census figures. With a median build year of 1985, the pipe itself is seldom worn out. Joints, valves and supply connections fail first, and in a stacked building one small drip finds the ceiling below. Owners and landlords book our visits, while tenants pass leaks to their manager. Nobody cuts into a wall until the problem has been shown and the written price approved.',
   emergencyParagraph:
-    'In an apartment, a split line can soak the unit and the ones below until the main or riser valve is closed, so tell management immediately. January lows near Cincinnati hover around 23 degrees. Mold that follows is worst for asthma sufferers. For most burst pipes in Highland Heights, a plumber arrives the day you call, weekends included.',
+    'In an apartment, a split line can soak the unit and the ones below until the main or riser valve is closed, so tell management immediately. Cold makes splits more likely, with January lows near Cincinnati hovering around 23 degrees, and the mold that follows a soaking is worst for asthma sufferers. For most burst pipes in Highland Heights, a plumber arrives the day you call, weekends included.',
   commonIntro:
     'In the apartment buildings and houses of Highland Heights, a damaged pipe tends to show itself in these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Highland Heights',
-        body: 'With most housing here built between the 1960s and the 1990s, worn parts cause more trouble than corroded pipe. Joints, shutoffs and fixture connections tire with age and use, and in apartment buildings one bad connection leaks into shared walls and the units below. Supply lines in exterior walls freeze in hard winters. Aging drain lines may crack or clog, and frequent doses of caustic drain opener make that worse. The smaller group of houses predating 1960 might still carry galvanized. We figure out which cause applies before recommending a fix.',
+        body: 'With most housing here built between the 1960s and the 1990s, worn parts cause more trouble than corroded pipe. Joints, shutoffs and fixture connections tire with age and use, and in apartment buildings one bad connection leaks into shared walls and the units below. Weather and habits add to the wear: supply lines in exterior walls freeze in hard winters, and aging drain lines may crack or clog, which frequent doses of caustic drain opener make worse. The smaller group of houses predating 1960 might still carry galvanized pipe. With that many possible causes, we figure out which one applies before recommending a fix.',
       },
       {
         title: 'Pipe Repair or Replacement in Highland Heights',
@@ -37,7 +37,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Highland Heights',
-        body: 'Detection gear finds hidden leaks without opening walls on a guess. In apartments the culprit is often a worn valve under a sink or a joint inside a wall shared with the neighbors. We repair only that and pressure-test the line before water goes back on, so adjoining ceilings stay closed, nobody else loses water for long and the building returns to normal faster.',
+        body: 'Detection gear finds hidden leaks without opening walls on a guess, which matters most in apartments, where the culprit is often a worn valve under a sink or a joint inside a wall shared with the neighbors. We repair only that spot and pressure-test the line before water goes back on, so adjoining ceilings stay closed, nobody else loses water for long and the building returns to normal faster.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Highland Heights Choose Us for Pipe Repair',

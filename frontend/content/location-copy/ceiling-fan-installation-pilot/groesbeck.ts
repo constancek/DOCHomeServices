@@ -31,16 +31,16 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Groesbeck',
-        body: 'Several fixes are yours before you ring us. Snug the screws in each blade and at the mounting bracket. Most fans ship with a small bag of balancing weights, and its directions are simple. Replace a dead remote battery, and check the pull chain and wall switch before blaming the motor. Reverse the direction with the switch on the housing as seasons change. Ours to do are fans on boxes not rated for them, new wiring or switches, and any fan that hums, smells hot or flickers the lights. Recessed Lighting can be part of the same visit.',
+        body: 'Several fixes are yours to try before you ring us. A wobble often comes from loose hardware, so snug the screws in each blade and at the mounting bracket, and if it still rocks, use the small bag of balancing weights most fans ship with; its directions are simple. A fan that won’t respond may only need a fresh battery in the remote, and the pull chain and wall switch are worth checking before you blame the motor. As the seasons change, reverse the direction with the switch on the housing. The work that stays ours is a fan hung on a box not rated for it, new wiring or switches, and any fan that hums, smells hot or flickers the lights. If you’re also planning Recessed Lighting, it can be part of the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Groesbeck',
-        body: 'The tall family rooms in the newer houses collect heat up high while the floor stays cool. In ranches with drafty bedrooms the effect is smaller but still worth having. Run the fan backward on its lowest setting through the heating months. It eases warm air down off the ceiling, the room feels more even, and the furnace gets a little relief. A fan fixed to a rated box and balanced is safe to use in either season.',
+        body: 'The tall family rooms in the newer houses collect heat up high while the floor stays cool, and in ranches with drafty bedrooms the effect is smaller but still worth having. In both, the answer is to run the fan backward on its lowest setting through the heating months. That eases warm air down off the ceiling, so the room feels more even and the furnace gets a little relief. A fan fixed to a rated box and balanced is safe to use in either season.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians open the box and check the wiring before mounting a thing. If rebalancing is all it takes, you’ll hear that first. Otherwise the fan is secured, wired and balanced to code at the agreed price.',
+      'Our licensed electricians open the box and check the wiring before mounting a thing, and if rebalancing is all your fan needs, you’ll hear that first. Otherwise the fan is secured, wired and balanced to code at the agreed price.',
     sharedFaqs: [
       {
         q: 'How do you put a price on a ceiling fan job in Groesbeck?',

@@ -35,7 +35,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Lakeside Park',
-        body: 'A generous display can draw more than any single exterior circuit cares to supply, so we divide it up and the breakers hold. GFCI guards each outdoor run, and every plug and splice is weather-rated for snow, sleet and thaw cycles lasting into January. If a stretch fails mid-season, our crew comes back to sort it, and the takedown is reserved at the moment you book.',
+        body: 'A generous display can draw more than any single exterior circuit cares to supply, so we divide it across circuits and the breakers hold. Each outdoor run is guarded by a GFCI, and every plug and splice is weather-rated for the snow, sleet and thaw cycles that last into January. If a stretch still fails mid-season, our crew comes back to sort it, and since the takedown is reserved at the moment you book, the season ends on schedule too.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro to hang holiday lights in Lakeside Park?',
-        a: 'Your family keeps its feet on the ground through December. Circuits and GFCI coverage are figured into the plan from the start. After the holidays the display comes down without anyone organizing it. And the eave lines come out level, which is tough to manage from a wobbling ladder.',
+        a: 'Mostly so your family keeps its feet on the ground through December. Circuits and GFCI coverage are figured into the plan from the start, rather than the display being piled onto whatever outlet is handy. When the holidays end, it comes down without anyone organizing it. And the eave lines come out level, which is tough to manage from a wobbling ladder.',
       },
     ],
   },

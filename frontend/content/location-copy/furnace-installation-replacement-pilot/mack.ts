@@ -4,13 +4,13 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'Mack is mostly a 1980s and 1990s place: the Census median home dates to 1981, and nearly every house is owner-occupied. For a furnace, that usually means an easy swap in a basement or utility room, vent and return air already set up. Two in three homes use gas. More than a quarter heat with electricity, which counts heat pumps and baseboard too, and a few still burn fuel oil. You’ll have a fixed price before we unbolt anything, and if one part is the fault, that’s what we quote.',
   emergencyParagraph:
-    'January nights average near 23F, per NOAA. If there’s gas in the air, get out and call the gas company without touching the switches or pilot. Everybody leaves first when a CO alarm sounds. Toddlers, grandparents and the sick feel the cold fastest. Most calls get a stocked furnace that day, weekends too; if not, we say what today covers.',
+    'January nights average near 23F, per NOAA, and toddlers, grandparents and the sick feel the cold fastest when a furnace quits. Safety still comes first. If there’s gas in the air, get out and call the gas company without touching the switches or pilot, and when a CO alarm sounds, everybody leaves before anything else. Most calls get a stocked furnace that day, weekends too; if not, we say what today covers.',
   commonIntro:
     'Across the 1980s and 1990s subdivisions of Mack, replacement calls usually start like this:',
   localFaqs: [
     {
       q: 'Can an oil furnace be converted to gas at a house in Mack?',
-      a: 'Often, if gas service is available on your street. Census figures show a small share of homes here still heat with fuel oil. A conversion takes a gas line, possibly a new meter, and a fresh vent, and the old oil line gets capped. We price the whole change before you commit to anything.',
+      a: 'Often, if gas service is available on your street, and Census figures show a small share of homes here still heat with fuel oil, so the question does come up. A conversion takes a gas line, possibly a new meter, and a fresh vent, and the old oil line gets capped. We price the whole change before you commit to anything.',
     },
     {
       q: 'Is replacing a furnace usually a simple swap in Mack?',
@@ -42,7 +42,7 @@ export const mack: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Furnace Installation',
     whyParagraph:
-      'We swap furnaces in basements and utility rooms across Mack, gas and electric alike. Family owned since 1993, with licensed, insured technicians who have passed background checks and drug tests, and one flat price before we start.',
+      'We swap furnaces in basements and utility rooms across Mack, gas and electric alike. We have been family owned since 1993, our licensed, insured technicians have passed background checks and drug tests, and you get one flat price before we start.',
     sharedFaqs: [
       {
         q: 'What sets the price of a furnace replacement in Mack?',

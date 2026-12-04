@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'Gas heats most Monfort Heights homes, 64.0% by Census figures, so a lot of the heat pumps we fix here are paired with a gas furnace that takes over in deep cold. Electricity heats another 34.3%, which takes in electric furnaces and baseboard as well as heat pumps. Housing runs from 1950s houses to subdivisions built after 2000, so equipment ages vary from street to street. We work out which part of the system failed and price it before we start.',
   emergencyParagraph:
-    'A typical January night near Cincinnati bottoms out around 23F, per NOAA normals. When both the heat pump and the furnace behind it go down in a Monfort Heights house, small children, aging parents and anyone recovering from illness get cold first. We repair heat pumps and dual fuel setups, mostly on the day you call, weekends too.',
+    'A typical January night near Cincinnati bottoms out around 23F, per NOAA normals. When both the heat pump and the furnace behind it go down in a house in Monfort Heights, small children, aging parents and anyone recovering from illness get cold first. We repair heat pumps and dual fuel setups, mostly on the day you call, weekends too.',
   commonIntro:
     'In Monfort Heights we see dual fuel systems in houses and all-electric heat pumps in apartments. These four problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const monfortHeights: LocationServiceCopy = {
     },
     {
       q: 'Who handles the permit for a heat pump replacement in Monfort Heights?',
-      a: 'Monfort Heights is in unincorporated Green Township, so there’s no city building department; county rules apply. If a replacement needs a permit, we pull it as part of the job. Repairing the heat pump you have is a different matter: we diagnose it, price it and fix it on the visit.',
+      a: 'Monfort Heights is in unincorporated Green Township, so there’s no city building department and county rules apply. If a replacement needs a permit, we pull it as part of the job. Repairing the heat pump you have is a different matter, with no permit involved: we diagnose it, price it and fix it on the visit.',
     },
     {
       q: 'I rent an apartment in Monfort Heights and it’s cold. Can I call you?',
@@ -33,7 +33,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'On a dual fuel system one thermostat runs both halves, and cool or off leaves both idle, so set it to heat. Replace a filter that’s dark with dust. Look for a tripped breaker on the outdoor or indoor circuit. Rake or shovel the outdoor cabinet clear. Steam off the coil, a thin frost and the fan pausing are defrost at work. If any of that brings back heat, you don’t need us. When the coil stays packed with ice or the auxiliary heat light won’t go out, we come to your Monfort Heights home, find the fault and quote it first.',
+        body: 'On a dual fuel system one thermostat runs both halves, and cool or off leaves both idle, so set it to heat. Next, replace a filter that’s dark with dust and look for a tripped breaker on the outdoor or indoor circuit. Outside, rake or shovel the cabinet clear, and don’t worry about steam off the coil, a thin frost or the fan pausing, because that is defrost at work. If any of that brings back heat, you don’t need us. When the coil stays packed with ice or the auxiliary heat light won’t go out, we come to your Monfort Heights home, find the fault and quote it first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Monfort Heights?',
@@ -42,7 +42,7 @@ export const monfortHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Monfort Heights Homeowners Call Us',
     whyParagraph:
-      'Gas heats most Monfort Heights homes and owners live in most of them, so dual fuel work fills a lot of our days here. Technicians are licensed and insured, and you approve a flat-rate price before anything starts.',
+      'Gas heats most homes in Monfort Heights and owners live in most of them, so dual fuel work fills a lot of our days here. The technicians who come out are licensed and insured, and you approve a flat-rate price before anything starts.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Monfort Heights?',

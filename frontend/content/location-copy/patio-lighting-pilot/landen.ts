@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Landen',
-        body: 'Decks behind the houses in Landen do most of the outdoor living, so deck lighting carries the load. Small flush fixtures fit into stair risers or boards, and units under the cap rail spread light across the floor without glare. Bulb strands across the deck should clip to a taut galvanized wire rather than hang by their cords. Anything open to the rain takes a wet rating, while fixtures beneath a solid roof take a damp one. An uplight on a tree or at the lawn edge gives the deck a backdrop. If something stops, try the GFCI reset and the breaker.',
+        body: 'Decks behind the houses in Landen do most of the outdoor living, so deck lighting carries the load. Small flush fixtures fit into stair risers or boards, and units under the cap rail spread light across the floor without glare. Bulb strands across the deck should clip to a taut galvanized wire rather than hang by their cords. Anything open to the rain takes a wet rating, while fixtures beneath a solid roof take a damp one. Beyond the railing, an uplight on a tree or at the lawn edge gives the deck a backdrop. If any of it stops working, the GFCI reset and the breaker are the first two things to try.',
       },
       {
         title: 'Patio Lighting Layouts in Landen',
@@ -39,7 +39,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Landen',
-        body: 'Builders in the 1980s seldom put an outlet out by the deck. To get power there, we route cable along the joists below the boards, out through an eave, or down a slim trench in the yard, with that cost spelled out ahead. Each outdoor branch carries GFCI, every joint sits behind a gasketed cover, and a switch beside the slider can run it all. With January lows near 23°F (NOAA), nothing flimsy goes outside.',
+        body: 'Builders in the 1980s seldom put an outlet out by the deck. To get power there, we route cable along the joists below the boards, out through an eave, or down a slim trench in the yard, with that cost spelled out ahead. Each outdoor branch carries GFCI and every joint sits behind a gasketed cover, because with January lows near 23°F (NOAA), nothing flimsy goes outside. A switch beside the slider can run it all.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Patio Lighting',

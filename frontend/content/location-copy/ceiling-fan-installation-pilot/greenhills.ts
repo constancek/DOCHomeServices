@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, most fan jobs land in a row townhome the federal government built from 1935 to 1938, or in a postwar veterans’ house. By the Census count, half the village’s homes predate 1955, and a third or so are rentals. Those bedrooms were wired for one ceiling bulb, not a turning motor, so we inspect the box first. When snugging the mount cures a wobble, you’ll hear it from us, and either way the number’s agreed before that old fixture is unscrewed.',
+    'In Greenhills, most fan jobs land in a row townhome the federal government built from 1935 to 1938, or in a postwar veterans’ house. By the Census count, half the village’s homes predate 1955, and a third or so are rentals. Those bedrooms were wired for one ceiling bulb, not a turning motor, so we inspect the box first to see whether it can carry a fan. When snugging the mount cures a wobble, you’ll hear it from us, and either way the number’s agreed before that old fixture is unscrewed.',
   commonIntro:
     'In the original row houses and on the postwar streets alike, these four fan troubles come up again and again for us in Greenhills.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'Do renters in Greenhills need the landlord to sign off on a fan?',
-      a: 'Yes. The owner approves the fan and calls us to set it up. Under Ohio’s landlord law, ORC 5321.04 (A)(4), whatever fan the landlord provided stays the landlord’s job to keep safe. We handle wiring, not lease terms. Tenants can still put a fresh battery in the remote or change the blade direction when the weather turns.',
+      a: 'Yes. The owner approves the fan and calls us to set it up, because under Ohio’s landlord law, ORC 5321.04 (A)(4), whatever fan the landlord provided stays the landlord’s job to keep safe. We handle the wiring and leave lease terms between you and the owner. That still leaves tenants a couple of everyday tasks, like putting a fresh battery in the remote or changing the blade direction when the weather turns.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Greenhills',
-        body: 'Room size in the village sets the limits. Bedrooms in the row townhomes are compact, so a smaller fan tucked tight against the ceiling beats a big one dangling on a rod. The veterans’ houses have a little more room downstairs, and a living room there handles a wider span. Since many bedrooms here have only the ceiling fixture for light, choose a fan carrying a lamp so the room isn’t left dark. A screened porch needs a damp-rated model. Upstairs rooms that soak up afternoon sun deserve a fan with a higher airflow rating.',
+        body: 'Room size in the village sets the limits. Bedrooms in the row townhomes are compact, so a smaller fan tucked tight against the ceiling beats a big one dangling on a rod. The veterans’ houses have a little more room downstairs, and a living room there handles a wider span. Since many bedrooms here have only the ceiling fixture for light, choose a fan carrying a lamp so swapping the fixture doesn’t leave the room dark. Beyond size, location matters too: a screened porch needs a damp-rated model, and upstairs rooms that soak up afternoon sun deserve a fan with a higher airflow rating.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Greenhills',
-        body: 'Plenty of townhome fan complaints never need an electrician. Climb up and turn each blade screw and canopy bracket screw tighter; loose ones cause much of the rattle. Next, try the stick-on weights from the balancing pouch in the fan’s carton. Put a new battery in a remote that has gone silent. Before deciding the motor quit, look at the pull chain and the switch by the door. The little direction toggle on the motor is yours to flip. Leave us the boxes never meant for fans, fresh wiring or switches, and any fan that hums, smells hot or makes lights flicker. Lighting Fixture Installation is ours too.',
+        body: 'Plenty of townhome fan complaints never need an electrician, and the rattle is the clearest example. Climb up and turn each blade screw and canopy bracket screw tighter, since loose ones cause much of the noise, and if the wobble stays, try the stick-on weights from the balancing pouch in the fan’s carton. A remote that has gone silent usually just wants a new battery. Before deciding the motor quit, look at the pull chain and the switch by the door, because either one can leave a good fan sitting still. The little direction toggle on the motor is yours to flip as well. Leave us the boxes never meant for fans, fresh wiring or switches, and any fan that hums, smells hot or makes lights flicker, since those point past the fan to the wiring behind it, and Lighting Fixture Installation is ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Greenhills',

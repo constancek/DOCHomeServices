@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Mack is a single house with its owner living in it, and Census figures put the median at 1981, with the biggest share from the 1980s and 1990s. Those houses off Bridgetown Road now hold far more electronics than their builders pictured, from smart thermostats and cameras to home offices and board-run appliances, often on the original panel. Opening that panel decides where a protector fits. If strips are all you need, we say so, and the price is fixed before work.',
+    'Nearly every home in Mack is a single house with its owner living in it, and Census figures put the median at 1981, with the biggest share from the 1980s and 1990s. Those houses off Bridgetown Road now hold far more electronics than their builders pictured, from smart thermostats and cameras to home offices and board-run appliances, often on the original panel. Opening that panel decides where a protector fits, and if strips are all you need, we say so. Either way, the price is fixed before work.',
   commonIntro:
     'Up on the old Dry Ridge, in houses mostly from the 1980s and 1990s, these signs tend to come before a call from owners in Mack.',
   localFaqs: [
     {
       q: 'My house in Mack is full of smart devices. Does a whole-home surge protector help them?',
-      a: 'It helps with the surges that come in from the street and hit everything at once. Smart switches, cameras and hubs carry tiny boards that wear down under repeated jolts. The panel device takes the brunt, and strips on the router, TV and computer catch what slips past, so the two together cover most of the house.',
+      a: 'It helps with the surges that come in from the street and hit everything at once, and smart devices feel those more than most. Smart switches, cameras and hubs carry tiny boards that wear down under repeated jolts. The panel device takes the brunt of each surge, and strips on the router, TV and computer catch what slips past, so the two together cover most of the house.',
     },
     {
       q: 'In Mack, can our original 1980s panel take a surge protector?',
@@ -31,11 +31,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mack',
-        body: 'Renters on the ridge, and owners who’d only miss a television and a laptop, can stop at a couple of strips from the hardware store, and we’ll say that up front. A panel unit makes sense in a house with central air, a furnace, a newer kitchen and a houseful of connected toys, which describes many houses in Mack. Before you book anything, look at two things. Frequent flicker or trips can point at a wiring or panel problem, which we check for before selling surge protection. Any strip that soaked up a heavy hit might have nothing left to give.',
+        body: 'Renters on the ridge, and owners who’d only miss a television and a laptop, can stop at a couple of strips from the hardware store, and we’ll say that up front. A panel unit makes sense in a house with central air, a furnace, a newer kitchen and a houseful of connected toys, which describes many houses in Mack. Before you book anything, look at two things. First, frequent flicker or trips can point at a wiring or panel problem, which we check for before selling surge protection. Second, any strip that soaked up a heavy hit might have nothing left to give.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mack',
-        body: 'First we look for a free space in the panel that suits the protector. When the box is jammed or tired, Electrical Panel Replacement goes first, if you want it. Mack is unincorporated, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. Installation follows code and the maker’s directions, and we pull the permit, set up the inspection and test the device ourselves.',
+        body: 'First we look for a free space in the panel that suits the protector, and when the box is jammed or tired, Electrical Panel Replacement goes first, if you want it. Installation follows code and the maker’s directions. Because Mack is unincorporated, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we pull that permit, set up the inspection and test the device ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Surge Protection',

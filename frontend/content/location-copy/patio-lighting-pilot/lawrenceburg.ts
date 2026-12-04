@@ -16,7 +16,7 @@ export const lawrenceburg: LocationServiceCopy = {
     },
     {
       q: 'Who arranges patio lights at a rental in Lawrenceburg?',
-      a: 'The landlord or property manager approves and books wired patio lights, since they become part of the building. Tenants can ask, and we’ll quote it for the owner. If high river water ever reached a patio fixture or outlet, leave that circuit off until an electrician has opened and checked it.',
+      a: 'The landlord or property manager approves and books wired patio lights, since they become part of the building. Tenants can ask, and we’ll quote the job for the owner. Water is the other concern this close to the river: if high river water ever reached a patio fixture or outlet, leave that circuit off until an electrician has opened and checked it.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Lawrenceburg',
-        body: 'Small townhouse patios, older porches and newer decks are the usual outdoor spaces in Lawrenceburg, and each takes different hardware. A townhouse patio often needs only a good sconce plus an outlet for bulb strands, which clip to a taut galvanized wire so their cords carry no weight. A porch or a patio under a balcony takes fixtures rated for damp spots, and anything in the open takes the wet rating. Newer decks can hold flush riser lights and small units under the cap rail. When a light quits, press the GFCI reset and check the switch and breaker.',
+        body: 'Small townhouse patios, older porches and newer decks are the usual outdoor spaces in Lawrenceburg, and each takes different hardware. A townhouse patio often needs only a good sconce plus an outlet for bulb strands, which clip to a taut galvanized wire so their cords carry no weight. A porch or a patio under a balcony takes fixtures rated for damp spots, and anything in the open takes the wet rating. Newer decks can hold flush riser lights and small units under the cap rail. Once everything is up, if a light quits, press the GFCI reset and check the switch and breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Lawrenceburg',
@@ -39,7 +39,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Lawrenceburg',
-        body: 'Around Lawrenceburg, older downtown houses tend to have no outlet facing the yard, and plenty of townhouses have one stuck on the wrong wall. We bring a new feed across the attic to an eave, over a covered patio ceiling, or down a slim trench, and the owner hears that cost ahead of time. GFCI sits on each outdoor branch, every joint hides under a gasketed cover, and a switch inside runs it. Permits are filed wherever required.',
+        body: 'Around Lawrenceburg, older downtown houses tend to have no outlet facing the yard, and plenty of townhouses have one stuck on the wrong wall. So the job usually starts with power: we bring a new feed across the attic to an eave, over a covered patio ceiling, or down a slim trench, and the owner hears that cost ahead of time. Once it reaches the patio, GFCI sits on each outdoor branch, every joint hides under a gasketed cover, and a switch inside runs it. Permits are filed wherever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const lawrenceburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of patio lighting in Lawrenceburg?',
-        a: 'Three questions shape most of it. They are which hardware you pick, whether any outlet already serves the patio wall, and how long the new feed is from breaker box to seating. An inside switch adds a little. You see one firm number ahead of work, and qualifying homeowners may finance.',
+        a: 'Three questions shape most of it: which hardware you pick, whether any outlet already serves the patio wall, and how long the new feed has to run from the breaker box to the seating. On a house in Lawrenceburg with no outdoor outlet, that feed is the biggest piece, and an inside switch adds a little on top. You see one firm number ahead of work, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does a patio lighting job last in Lawrenceburg?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Edgewood homes are divided almost down the middle on heat. Census figures count 48.7% heating with electricity and 50.8% with gas, and the electric number lumps heat pumps together with electric furnaces and baseboard. Detached houses make up nearly the whole town, roughly half of them built in the 1960s and 1970s. In practice an Edgewood heat pump either heats the house alone or hands off to a gas furnace on the coldest days. We work out which setup you have, then find and price the fault before starting.',
+    'Edgewood homes are divided almost down the middle on heat. Census figures count 48.7% heating with electricity and 50.8% with gas, and the electric number lumps heat pumps together with electric furnaces and baseboard. Detached houses make up nearly the whole town, roughly half of them built in the 1960s and 1970s. In practice, a heat pump here either heats the house alone or hands off to a gas furnace on the coldest days, so we work out which setup you have, then find and price the fault before starting.',
   emergencyParagraph:
-    'Edgewood winters bring January lows near 23F, using NOAA’s normals for the Cincinnati airport. A heat pump failure on one of those nights drains warmth from the house steadily, which matters most with a baby, an older relative or someone sick. Our technicians fix heat pumps and their backup heat, mostly the same day you call, weekends too.',
+    'Winters in Edgewood bring January lows near 23F, using NOAA’s normals for the Cincinnati airport. A heat pump failure on one of those nights drains warmth from the house steadily, which matters most with a baby, an older relative or someone sick in the home. Our technicians fix heat pumps and their backup heat, mostly the same day you call, weekends too.',
   commonIntro:
     'Edgewood heat pump calls come almost entirely from owner-occupied houses, split between all-electric and dual fuel. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Edgewood owners often sort this out themselves. Set the thermostat to heat. A gray, furry filter goes out and a clean one goes in. Two separate breakers power the outdoor cabinet and the indoor blower; check both. Chip snow and ice back from the outdoor cabinet. Defrost sends up vapor and parks the fan a few minutes, which is routine. Warm again? Cancel the call. We want to hear about ice that refuses to melt or an emergency heat light that never goes dark. Smell gas near the furnace? Get out and call the gas company from outside. We diagnose and quote first.',
+        body: 'Edgewood owners often sort this out themselves with a few checks. Set the thermostat to heat, and if the filter is gray and furry, take it out and put a clean one in. Two separate breakers power the outdoor cabinet and the indoor blower, so check both, then chip snow and ice back from the outdoor cabinet. Defrost sends up vapor and parks the fan a few minutes, which is routine. If the house warms again, cancel the call. We want to hear about ice that refuses to melt or an emergency heat light that never goes dark. If you smell gas near the furnace, get out and call the gas company from outside. When we come, we diagnose and quote first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Edgewood?',
@@ -42,7 +42,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Edgewood?',
-        a: 'We cannot quote blind. Changing a contactor takes little time; tracing and sealing a refrigerant leak can take much of a visit. After testing, you get a flat-rate figure to accept or decline, and nothing starts without your yes. Saturday and Sunday visits add no overtime fee.',
+        a: 'The cost depends on what failed, so we test before quoting. Changing a contactor takes little time, while tracing and sealing a refrigerant leak can take much of a visit. After testing, you get a flat-rate figure to accept or decline, nothing starts without your yes, and Saturday and Sunday visits add no overtime fee.',
       },
       {
         q: 'Should I repair or replace my Edgewood heat pump?',
@@ -50,7 +50,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'Why is my Edgewood heat pump blowing cool air?',
-        a: 'Often nothing is wrong. Supply air from a heat pump is warm but never furnace-hot, so a hand at the register expecting gas furnace heat reads it as cool. In an Edgewood dual fuel house, the furnace ought to pick up on the bitter days. A frozen or motionless outdoor unit with cold vents is a genuine fault.',
+        a: 'Often nothing is wrong. Supply air from a heat pump is warm but never furnace-hot, so a hand at the register expecting gas furnace heat reads it as cool. In a dual fuel house in Edgewood, the furnace ought to pick up on the bitter days. A frozen or motionless outdoor unit with cold vents is a genuine fault.',
       },
     ],
   },

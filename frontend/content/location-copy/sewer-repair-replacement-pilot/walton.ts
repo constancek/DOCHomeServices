@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'In Walton, the sewer pipe under a house tends to belong to one of two eras, and that era decides the repair. Census figures show about one home in five predates 1960 in the original town, where clay or cast-iron laterals have had generations of roots and wear. Over half went up after 2000 on PVC, and their weak points are a sunken stretch or a fitting that was never properly set. Whichever you own, the camera footage comes first and a written quote yours to okay comes before excavation.',
+    'In Walton, the sewer pipe under a house tends to belong to one of two eras, and that era decides the repair. Census figures show about one home in five predates 1960 in the original town, where clay or cast-iron laterals have had generations of roots and wear. Over half went up after 2000 on PVC, and their weak points are a sunken stretch or a fitting that was never properly set. Whichever era your house belongs to, we run the camera first, and you get a written quote to okay before any excavation starts.',
   emergencyParagraph:
-    'Sewage pushing up onto a basement floor in Walton is a health hazard, so keep kids and anyone with weakened immunity out until it’s been cleaned and disinfected. Use no water in the house so nothing more comes up. Plumbers from our team reach most sewer calls in Walton that same day, including Saturday and Sunday.',
+    'Sewage pushing up onto a basement floor in Walton is a health hazard, so keep kids and anyone with weakened immunity out until it’s been cleaned and disinfected. Stop using water anywhere in the house, because every flush or rinse heads for the same blocked line and pushes more up through the floor. Plumbers from our team reach most sewer calls in Walton that same day, including Saturday and Sunday.',
   commonIntro:
     'Whether the house sits in the old town or a newer subdivision of Walton, these clues point at the sewer pipe.',
   localFaqs: [
     {
       q: 'Do older homes in Walton tend to have clay sewer pipe?',
-      a: 'Some are. Houses built before 1960 were commonly tied in with clay or cast iron, and pipe that old has had decades for roots to locate its seams. Nobody can say from the curb which material yours is. One scope shows the pipe, its seams and any damage in a single visit.',
+      a: 'Some do. Houses built before 1960 were commonly tied in with clay or cast iron, and pipe that old has had decades for roots to locate its seams. Nobody can say from the curb which material yours is, but one scope shows the pipe, its seams and any damage in a single visit.',
     },
     {
       q: 'Is a sewer scope worth it when buying a newer house in Walton?',
@@ -18,7 +18,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Walton. Who calls about a sewer line repair?',
-      a: 'Your landlord. Describe the backup or odor to them in writing and save a copy. The owner books the work and approves the figure after the scope, and we coordinate access with them. Until then, use as little water as you can so the backup doesn’t spread.',
+      a: 'Your landlord does. Describe the backup or odor to them in writing and save a copy. The owner books the work and approves the figure after the scope, and we coordinate access with them. While you wait for that visit, use as little water as you can so the backup doesn’t spread.',
     },
   ],
   overrides: {
@@ -33,15 +33,15 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Walton',
-        body: 'In Walton, what goes wrong depends on when the house was built. Pre-1960 houses often have clay or cast iron, where roots push through tired seams and iron rusts from within until it fractures. Houses from the 2000s usually have PVC, which can’t rust, so their trouble is more often a dip where backfill settled or a fitting that came loose. Grease and wipes clog either kind. A caved-in line needs prompt attention. Each of these is repaired differently, so the camera goes in before any quote is written.',
+        body: 'In Walton, what goes wrong depends on when the house was built. Pre-1960 houses often have clay or cast iron, where roots push through tired seams and iron rusts from within until it fractures. Houses from the 2000s usually have PVC, which can’t rust, so their trouble is more often a dip where backfill settled or a fitting that came loose. Grease and wipes clog either kind whatever the pipe is made of, and a caved-in line in any house needs prompt attention. Because each of these is repaired differently, the camera goes in before any quote is written.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Walton',
-        body: 'In Walton, one cracked seam, one root-filled length or one sagging stretch normally gets a targeted repair. An old clay or iron lateral failing at several points calls for replacement, and both options go to you in writing after the scope. If the pipe qualifies, we can thread a new pipe along the old one’s route or coat its inside with a liner, so the lawn, driveway and walks stay put. A caved or badly offset section may still need excavating. You approve the price before any ground opens, we pull the permit where code requires one, and the camera inspects our work afterward.',
+        body: 'In Walton, one cracked seam, one root-filled length or one sagging stretch normally gets a targeted repair. An old clay or iron lateral failing at several points calls for replacement, and both options go to you in writing after the scope. Replacement doesn’t always mean digging. If the pipe qualifies, we can thread a new pipe along the old one’s route or coat its inside with a liner, so the lawn, driveway and walks stay put. A caved or badly offset section may still need excavating. You approve the price before any ground opens, we pull the permit where code requires one, and the camera inspects our work afterward.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Walton',
-        body: 'In Walton, an older house deserves a scope every couple of years, and any house here is worth scoping before purchase or after a backup that recurs. Clay tends to last 50 to 60 years and cast iron 50 to 75 years, with PVC going well past either. Cleanouts remove fat, soap and grit, which keeps any lateral working longer.',
+        body: 'In Walton, an older house deserves a scope every couple of years, and any house here is worth scoping before purchase or after a backup that recurs. The pipe material sets the clock: clay tends to last 50 to 60 years and cast iron 50 to 75 years, with PVC going well past either. Whatever it’s made of, cleanouts remove fat, soap and grit, which keeps the lateral working longer.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Sewer Repair',

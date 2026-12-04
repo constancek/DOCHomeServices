@@ -4,7 +4,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
     'Two kinds of house share Columbia-Tusculum: Census figures count 39.1% from before 1940 and a solid run of homes built from the 1970s on, and 36.8% heat with electricity. In the old ones, the furnace lives in a cellar and often shares a masonry chimney with the water heater, so a high-efficiency model brings a plastic wall vent, a condensate drain and maybe a chimney liner. Newer houses tend to take a plain swap. You agree the price before we begin, and we’ll say plainly if a repair is enough.',
   emergencyParagraph:
-    'NOAA counts about 100 freezing nights a year. If you smell gas, walk out without flipping a switch and ring the gas company outside. A carbon monoxide alarm means everyone gets out. A furnace tagged off for a cracked heat exchanger stays off. Infants and frail relatives suffer first. We replace same day on most calls, weekends too.',
+    'NOAA counts about 100 freezing nights a year, and infants and frail relatives suffer first when a furnace quits on one of them. If you smell gas, walk out without flipping a switch and ring the gas company from outside. A carbon monoxide alarm means everyone gets out, and a furnace tagged off for a cracked heat exchanger stays off until it is replaced. We do that replacement same day on most calls, weekends too.',
   commonIntro:
     'Columbia-Tusculum runs from riverside cellars to hillside homes built in the last few decades, and the furnaces we replace show up in a few familiar ways:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Columbia-Tusculum',
-        body: 'We size by load, meaning the heat this particular house bleeds off in a Cincinnati winter, not by what the last installer chose. Too much furnace short-cycles and leaves warm and cool rooms side by side. A gas house generally stays gas; where there’s no gas line, an electric furnace or a heat pump fits, and we’ll mention dual fuel once if it suits. Old houses on boilers and radiators belong on a boiler, since a furnace would need ductwork added. We inspect venting, piping and ducts, handle the permit and cart off the old unit.',
+        body: 'We size by load, meaning the heat this particular house bleeds off in a Cincinnati winter, not by what the last installer chose, because too much furnace short-cycles and leaves warm and cool rooms side by side. The fuel follows the house as well. A gas house generally stays gas, where there’s no gas line an electric furnace or a heat pump fits, and we’ll mention dual fuel once if it suits. Old houses on boilers and radiators belong on a boiler, since a furnace would need ductwork added. Whatever goes in, we inspect venting, piping and ducts, handle the permit and cart off the old unit.',
       },
       {
         title: 'Financing a New Furnace in Columbia-Tusculum',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Wetherington houses went up from the early 1990s on, and Census figures put the median at 1998, so many systems here are original or on a first replacement. Most homes heat with gas, which means the typical repair is on a split system: a condenser outside and a coil sitting on top of the furnace inside. A furnace blower problem can stop the cooling, so we check both. Almost everyone here owns, so the decision is yours. We locate the problem and tell you the price before any work starts.',
+    'Houses in Wetherington went up from the early 1990s on, and Census figures put the median at 1998, so many systems here are original or on a first replacement. Most homes heat with gas, which means the typical repair is on a split system: a condenser outside and a coil sitting on top of the furnace inside. Because the cooling relies on the furnace blower to move air, a blower problem can stop the cooling, so we check both. Almost everyone here owns, so the decision is yours, and we locate the problem and tell you the price before any work starts.',
   emergencyParagraph:
     'In Wetherington the risk on a hot day is highest for older residents and for upstairs rooms in two-story houses, which warm up first when the AC stops. The National Weather Service averages about 21 days a year at 90 degrees or higher in the region. We fix central air and heat pumps, most calls the same day, weekends too.',
   commonIntro:
@@ -33,12 +33,12 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Wetherington?',
-        body: 'Go by the date on the equipment. A system that went in with a 2001 house is now about 25 years old, and a failed compressor at that age usually means replacement. A newer condenser with one worn part is a sensible repair. Replacing outdoor equipment here needs a township zoning certificate and a county permit, and we handle both. Your Duke Energy Ohio bill gives early warning. A dirty outdoor coil or a slow leak keeps the compressor running longer, so a summer bill that jumps without a heat wave means something is working too hard.',
+        body: 'Go by the date on the equipment. A system that went in with a 2001 house is now about 25 years old, and a failed compressor at that age usually means replacement, while a newer condenser with one worn part is a sensible repair. Replacing outdoor equipment here needs a township zoning certificate and a county permit, and we handle both. Before it gets that far, your Duke Energy Ohio bill can give early warning: a dirty outdoor coil or a slow leak keeps the compressor running longer, so a summer bill that jumps without a heat wave means something is working too hard.',
       },
     ],
     whyTitle: 'Why Wetherington Homeowners Call Us',
     whyParagraph:
-      'Wetherington is nearly all owner-occupied, so we talk straight to the person deciding. Our licensed, insured technicians quote a flat-rate price before work starts. We’ve been family owned since 1993, and financing is available if you replace.',
+      'Wetherington is nearly all owner-occupied, so we talk straight to the person deciding. Our licensed, insured technicians quote that person a flat-rate price before work starts. We’ve been family owned since 1993, and if the answer turns out to be replacement, financing is available.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Wetherington?',

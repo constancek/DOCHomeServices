@@ -27,15 +27,15 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Spring Grove Village',
-        body: 'Rear porches on these houses mostly sit under a roof, so a damp-rated flush mount or a pair of sconces is where we begin. Riser lights in the porch stairs soften that drop onto the lawn. In a skinny yard, café strands or two pendant lanterns give plenty of light with little clutter, and every strand rides a steel messenger with strain relief. Any fixture standing in open weather has to be wet-rated. When an outdoor outlet stops working, push its GFCI reset, look at the breaker and check each bulb socket along the strand.',
+        body: 'Rear porches on these houses mostly sit under a roof, so a damp-rated flush mount or a pair of sconces is where we begin. Riser lights in the porch stairs soften that drop onto the lawn. In a skinny yard, café strands or two pendant lanterns give plenty of light with little clutter, and every strand rides a steel messenger with strain relief. Any fixture standing in open weather has to be wet-rated, and those outdoor runs all feed from protected outlets. When one of those outlets stops working, push its GFCI reset, look at the breaker and check each bulb socket along the strand.',
       },
       {
         title: 'Patio Lighting Layouts in Spring Grove Village',
-        body: 'Lots here run small, so the plan keeps light close to where people really sit and eat. A table or grill gets the stronger fixture, the porch swing gets something softer, and the stairs plus any slab edge are picked out. We begin by asking how your household uses porch and yard, propose fixture types and placements, wire outdoor-rated hardware to code, and then judge it together at dusk. A few garden lights farther back can come later without redoing anything. Most patio installs are done in a single day.',
+        body: 'Lots here run small, so the plan keeps light close to where people really sit and eat. A table or grill gets the stronger fixture, the porch swing gets something softer, and the stairs plus any slab edge are picked out. We begin by asking how your household uses porch and yard, propose fixture types and placements, wire outdoor-rated hardware to code, and then judge it together at dusk. Most patio installs are done in a single day, and a few garden lights farther back can come later without redoing anything.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Spring Grove Village',
-        body: 'Without an outdoor outlet, fresh wiring leaves the panel and is usually fished up through the porch ceiling or along the soffit, with that cost given first. A switch beside the back door adds little. GFCI protects each circuit and splices sit in gasketed boxes. NOAA puts the January low near 23°F, which tape can’t handle. Within the city, IBI reviews electrical work, and we pull the permit where one is needed.',
+        body: 'Without an outdoor outlet, fresh wiring leaves the panel and is usually fished up through the porch ceiling or along the soffit, with that cost given first, and a switch beside the back door adds little to it. GFCI protects each circuit, and splices sit in gasketed boxes rather than tape, because NOAA puts the January low near 23°F and tape can’t handle that. Within the city, IBI reviews electrical work, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'How disruptive is a patio lighting job in Spring Grove Village?',
-        a: 'Most patio installs are done in a single day. Fresh wiring is the untidy bit when it happens, because it may mean opening soffit trim, getting into a porch ceiling or lifting some turf. You hear about that first. Hanging lights from a live outdoor circuit makes little fuss.',
+        a: 'Most patio installs are done in a single day, and hanging lights from an outdoor circuit that is already live makes little fuss. Fresh wiring is the untidy bit when it happens, because it may mean opening soffit trim, getting into a porch ceiling or lifting some turf, and you hear about that before we start.',
       },
       {
         q: 'How do you connect patio lights to power safely in Spring Grove Village?',

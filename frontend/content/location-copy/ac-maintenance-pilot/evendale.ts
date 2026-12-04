@@ -31,11 +31,11 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A system that has gone years without anyone opening it up is the best candidate, along with a house that just sold, a drip near the indoor unit, a hum that wasn’t there last summer, or one bedroom that lags behind. If we serviced it within the year and it’s cooling as it should, don’t spend the money. If it has quit or iced up, that’s AC Repair. If our last visit ended with advice to replace, put the budget toward AC Installation & Replacement. You can keep it going between visits with a fresh filter, open vents and a trimmed border around the condenser.',
+        body: 'A system that has gone years without anyone opening it up is the best candidate for a tune-up, and so is a house that just sold, a drip near the indoor unit, a hum that wasn’t there last summer, or one bedroom that lags behind the rest. Each of those is a sign something has drifted, and a maintenance visit is where we catch it. If we serviced it within the year and it’s cooling as it should, don’t spend the money. A system that has quit or iced up needs AC Repair rather than a tune-up, and if our last visit ended with advice to replace, put the budget toward AC Installation & Replacement. In the months between visits, you can keep the system breathing with a fresh filter, open vents and a trimmed border around the condenser.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Evendale',
-        body: 'Gas heats 84.5% of homes here, by Census figures, so the standard setup is a gas furnace with central air, and the AC needs one service a year before summer. The smaller number with a heat pump book twice, before cooling season and before heating season, with the reversing valve and defrost controls tested on the fall trip. Ductless heads in an addition get their filters cleaned.',
+        body: 'Gas heats 84.5% of homes here, by Census figures, so the standard setup is a gas furnace with central air, and the AC needs one service a year before summer. The smaller number of homes with a heat pump book twice, before cooling season and before heating season, because the same unit does both jobs, and the reversing valve and defrost controls are tested on the fall trip. Ductless heads in an addition get their filters cleaned on the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Book AC Maintenance With Us',

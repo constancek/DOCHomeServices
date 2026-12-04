@@ -31,11 +31,11 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Westwood',
-        body: 'A studio, or one bedroom that cooks, needs a single head and a condenser of its own. A whole house or a three-bedroom unit can run several heads off one condenser. Rooms get sized one at a time, since a head that’s oversized cycles off early and leaves the air damp. Heads go high, with clear space below. Condensers line up on pads or brackets along the back of the building, out of the way of trash pickup and parking. Copper and the drain leave through one small opening under a cover, a new breaker feeds each system, and we pull the permit where one is needed.',
+        body: 'A studio, or one bedroom that cooks, needs a single head and a condenser of its own, while a whole house or a three-bedroom unit can run several heads off one condenser. Either way, rooms get sized one at a time, since a head that’s oversized cycles off early and leaves the air damp. Inside, heads go high, with clear space below. Outside, condensers line up on pads or brackets along the back of the building, out of the way of trash pickup and parking. Copper and the drain leave through one small opening under a cover, a new breaker feeds each system, and we pull the permit where one is needed.',
       },
       {
         title: 'Financing a Mini-Split in Westwood',
-        body: 'Ductless in Westwood can be financed. Approved applicants get their credit answer instantly, and paying the balance early adds no penalty. The owner approves the fixed price before work. A landlord adding heads across a whole building, or across several buildings in the neighborhood, can finance them together rather than one apartment at a time. That keeps the work moving through a building in one season.',
+        body: 'Ductless in Westwood can be financed, and approved applicants get their credit answer instantly, with no penalty for paying the balance early. Either way, the owner approves the fixed price before work. A landlord adding heads across a whole building, or across several buildings in the neighborhood, can finance them together rather than one apartment at a time, which keeps the work moving through a building in one season.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Westwood Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How does a landlord get a ductless price in Westwood?',
-        a: 'We see the unit or house and quote one fixed figure, approved before work. Heads, zones, tubing length, breaker or panel work, how the condenser mounts and how many flights of stairs are involved set it. Payment plans are available.',
+        a: 'We see the unit or house and quote one fixed figure, which the landlord approves before work. The number is set by the heads, zones, tubing length, breaker or panel work, how the condenser mounts and how many flights of stairs are involved. Payment plans are available.',
       },
       {
         q: 'How long does a ductless install take in an apartment in Westwood?',

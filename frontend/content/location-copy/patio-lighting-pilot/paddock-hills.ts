@@ -27,11 +27,11 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Paddock Hills',
-        body: 'Older houses in Paddock Hills usually pair a front porch with a back patio, and the two want different hardware. Under the porch roof, a flush ceiling lamp or twin sconces with a damp-location label suit period architecture. The open patio needs wet-location lamps, and festoon or hanging strings clip to a tensioned steel line so the cord never carries weight. Riser lamps help on the kitchen steps, and a gentle beam can pick out a mature tree or the facade. If an outdoor lamp quits, push the GFCI reset and then look at the breaker.',
+        body: 'Older houses in Paddock Hills usually pair a front porch with a back patio, and the two want different hardware because one is sheltered and the other isn’t. Under the porch roof, a flush ceiling lamp or twin sconces with a damp-location label suit period architecture. The open patio takes rain directly, so it needs wet-location lamps, and festoon or hanging strings clip to a tensioned steel line so the cord never carries weight. Riser lamps help on the kitchen steps, and a gentle beam can pick out a mature tree or the facade. Since outdoor lamps sit behind GFCI protection, one that quits usually needs a push of the GFCI reset first, and then a look at the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Paddock Hills',
-        body: 'A patio plan here works best when every lamp has a job. Brighter light goes where food is cooked or served, gentler light sits over the chairs, and the steps and front walk get enough for guests to find the door. A porch with even light looks welcoming from the street and shows the house at its best. We study the space, propose fixture types and placement, hang outdoor-rated lamps and check them after sundown. Fewer dark pockets around the house make the yard easier to enjoy at night. A single day handles most patio installs.',
+        body: 'A patio plan here works best when every lamp has a job. Brighter light goes where food is cooked or served, gentler light sits over the chairs, and the steps and front walk get enough for guests to find the door. A porch with even light looks welcoming from the street and shows the house at its best, and with fewer dark pockets around the house, the yard becomes easier to enjoy at night. To get there, we study the space, propose fixture types and placement, hang outdoor-rated lamps and check them after sundown, and a single day handles most patio installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Paddock Hills',
@@ -52,7 +52,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How do patio lights hold up through winter in Paddock Hills?',
-        a: 'GFCI protection trips any outdoor run where moisture lets current stray. By NOAA’s count about 100 nights a year fall to freezing or below, so splices get sealed in gasketed boxes instead of tape, and each lamp is labeled for its spot, damp under cover and wet outside.',
+        a: 'They hold up because every part is chosen for wet and cold. GFCI protection trips any outdoor run where moisture lets current stray, and since NOAA counts about 100 nights a year at freezing or below, splices get sealed in gasketed boxes instead of tape. Each lamp is also labeled for its spot, damp under cover and wet outside.',
       },
     ],
   },

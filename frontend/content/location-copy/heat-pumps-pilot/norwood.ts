@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Norwood heat pump repair usually means a heat pump retrofitted into a house built before 1940, often one side of a two-family. Census figures show 66.5% of Norwood homes went up in 1939 or earlier and 52.5% are rented, so ductwork tends to run through closets and attics, and outdoor units sit side by side on narrow lots. We confirm which unit belongs to which home, trace the fault and give the owner a price before we start.',
   emergencyParagraph:
-    'About 100 nights each year reach freezing or colder at CVG, going by NOAA normals. In a Norwood two-family with a failed heat pump, the cold hits infants, older relatives and anyone sick first. We repair heat pumps, air handlers, backup strips and the thermostats running them, on the same day for most calls, weekends included.',
+    'About 100 nights each year reach freezing or colder at CVG, going by NOAA normals, so a failed heat pump in a Norwood two-family leaves the rooms cold quickly. That cold hits infants, older relatives and anyone sick first. We repair heat pumps, air handlers, backup strips and the thermostats running them, on the same day for most calls, weekends included.',
   commonIntro:
     'Norwood is mostly century-old houses and two- to four-family buildings, more than half of them rented. These heat pump calls come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Most no-heat calls start with something you can check. Put the thermostat on heat. Pull the filter and replace it if it’s dirty. Each system has two breakers, outdoor unit and indoor air handler; reset whichever tripped. Clear snow or leaves from your outdoor unit, making sure it’s yours if you share a lot. Steam, light frost and a fan that stops for a few minutes are a normal defrost. If that restores heat, skip the call. Ring us when ice won’t melt, the auxiliary heat light stays on or the system is locked on cooling. We inspect, explain and quote for approval, then test.',
+        body: 'Most no-heat calls start with something you can check. Put the thermostat on heat, and pull the filter and replace it if it’s dirty. Each system has two breakers, one for the outdoor unit and one for the indoor air handler, so reset whichever tripped. Clear snow or leaves from your outdoor unit, making sure it’s yours if you share a lot. Steam, light frost and a fan that stops for a few minutes are a normal defrost, not a fault. If that restores heat, skip the call. Ring us when ice won’t melt, the auxiliary heat light stays on or the system is locked on cooling, and we inspect, explain and quote for approval, then test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Norwood?',
-        body: 'Go by the heat pump, not the century-old house around it. A heat pump installed five years ago in a pre-1940 house is young equipment, and a failed fan motor or contactor on it is a repair. Compressor failure, or a leak that keeps losing refrigerant, is the point where we price replacement and repair together. A heat pump that’s slipping lets the backup strips take over, and the electric bill rises fast. Landlords with several units can plan replacements one at a time instead of all at once. We handle the permit on a replacement, and financing is available.',
+        body: 'Go by the heat pump, not the century-old house around it. A heat pump installed five years ago in a pre-1940 house is young equipment, and a failed fan motor or contactor on it is a repair. Compressor failure, or a leak that keeps losing refrigerant, is the point where we price replacement and repair together. Letting a weak unit limp along costs money, because a heat pump that’s slipping lets the backup strips take over and the electric bill rises fast. Landlords with several units can plan replacements one at a time instead of all at once. We handle the permit on a replacement, and financing is available.',
       },
     ],
     whyTitle: 'Why Norwood Homeowners and Landlords Call Us',
     whyParagraph:
-      'Many Norwood lots have two or more heat pumps on them, and we sort out which system is which before quoting. Technicians are licensed, insured, background-checked and drug-tested. Family owned since 1993.',
+      'Many lots in Norwood have two or more heat pumps on them, so before quoting we sort out which system is which. The technicians doing that are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Norwood?',
@@ -54,7 +54,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'Why does my Norwood heat pump blow cool air?',
-        a: 'Heat pump air is gentler than furnace air, so it often feels cool at the register while the system is doing its job. Cold air with the outdoor unit iced over or not running is a real fault. So is cool air that never warms with the thermostat on heat.',
+        a: 'Heat pump air is gentler than furnace air, so it often feels cool at the register while the system is doing its job. It becomes a real fault when the air is cold and the outdoor unit has iced over or stopped running, or when the air never warms up with the thermostat set to heat.',
       },
     ],
   },

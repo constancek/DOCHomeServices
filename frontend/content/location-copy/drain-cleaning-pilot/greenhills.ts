@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Greenhills was planned as a New Deal greenbelt town without basements, so a clog here has no floor drain to escape through, and some units hide pipes in a crawl space. Census figures date the typical home to 1955, built after the first federal row houses of the late 1930s, and about a third of households rent. Neighboring row units may tie into common drain piping, so trouble next door can reach you. Owners, landlords and renters all use this page, and work starts once the quote is approved.',
   emergencyParagraph:
-    'With nothing below to catch it, a blocked sewer pushes waste out of the lowest toilet or tub and across tile laid on concrete. Keep toddlers and anyone with a weakened immune system out of that room. Use no water until the line is open. Most of these are opened the day you phone, weekends too.',
+    'With nothing below to catch it, a blocked sewer pushes waste out of the lowest toilet or tub and across tile laid on concrete. Keep toddlers and anyone with a weakened immune system out of that room, and use no water until the line is open, because whatever goes down the drains comes back up there. Most of these are opened the day you phone, weekends too.',
   commonIntro:
     'In the original row houses and the postwar homes built around them, the warning signs usually look like these.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Greenhills',
-        body: 'In Greenhills, kitchen lines need us most, as grease, scraps and disposal sludge harden inside them. Two-story units keep their single bathroom upstairs, where hair and soap gradually close off the tub and basin, and a toilet can quit by itself. Clean the hair from under the grate and work a plunger on one slow basin. Everything leaves the house by one building drain, and without a basement, a blockage there announces itself at the lowest fixture. Opening the whole run brings back full drainage and gets rid of the trapped gunk that causes the smell.',
+        body: 'In Greenhills, kitchen lines need us most, as grease, scraps and disposal sludge harden inside them. Two-story units keep their single bathroom upstairs, where hair and soap gradually close off the tub and basin, and a toilet can quit by itself. For one slow basin, clean the hair from under the grate and work a plunger first. When several fixtures act up, the trouble is usually further down: everything leaves the house by one building drain, and without a basement, a blockage there announces itself at the lowest fixture. Opening the whole run brings back full drainage and gets rid of the trapped gunk that causes the smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Greenhills',
-        body: 'Diagnosis comes before the tools, and when a stoppage is deep or keeps coming back, a camera has a look first. A drain auger clears one plug in one place. Jetting, a stream of water at high pressure that scrubs pipe walls clean, suits grease, building drains and repeat stoppages. In older piping the picture sometimes reveals roots or a crack or dip in the line, which is repair work we explain to the owner first. In attached units we trace where the shared piping runs. Then every fixture gets tested, and you get a few prevention habits and the option of a yearly cleaning.',
+        body: 'Diagnosis comes before the tools, and when a stoppage is deep or keeps coming back, a camera has a look first. What it shows decides the method. A drain auger clears one plug in one place, while jetting, a stream of water at high pressure that scrubs pipe walls clean, suits grease, building drains and repeat stoppages. In older piping the picture sometimes reveals roots or a crack or dip in the line, which is repair work we explain to the owner before going further. In attached units we also trace where the shared piping runs. Then every fixture gets tested, and you get a few prevention habits and the option of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Greenhills',
-        body: 'Chemical openers from the hardware aisle burn through only a slim opening and leave most of the clog to rebuild. Over time they wear away at pipe, and many homes here still drain through lines from the postwar years, often in a tight crawl space where a slow leak goes unnoticed. Mechanical cleaning takes the buildup out, so nothing harsh sits in the pipe afterward.',
+        body: 'Chemical openers from the hardware aisle burn through only a slim opening and leave most of the clog to rebuild. Over time they also wear away at the pipe, which matters here, because many homes still drain through lines from the postwar years, often in a tight crawl space where a slow leak goes unnoticed. Mechanical cleaning takes the buildup out, so nothing harsh sits in the pipe afterward.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Drain Cleaning',

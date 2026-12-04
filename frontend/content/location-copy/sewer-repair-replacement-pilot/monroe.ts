@@ -33,7 +33,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Monroe',
-        body: 'With so many houses built since 2000, the cause we find most in Monroe is a belly. Trench soil settles under a PVC lateral, a stretch sinks, and the dip holds water and keeps snagging paper, grease and debris no matter how many times it’s cleared. A badly seated coupling comes next, and roots can sneak in through one. Clay and cast iron in the smaller share of older houses crack and corrode with age. Any damaged pipe can eventually cave in. Each needs its own fix, which is why the camera goes down before we name one.',
+        body: 'With so many houses built since 2000, the cause we find most in Monroe is a belly. Trench soil settles under a PVC lateral, a stretch sinks, and the dip holds water and keeps snagging paper, grease and debris no matter how many times it’s cleared. A badly seated coupling comes next, and roots can sneak in through one. Clay and cast iron in the smaller share of older houses crack and corrode with age, and any of these damaged pipes can eventually cave in. Because each needs its own fix, the camera goes down before we name one.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Monroe',
@@ -41,7 +41,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Monroe',
-        body: 'On a newer lateral, the moments for a camera look are after a backup that returns, before buying a house, and periodically as the pipe ages. For the older houses in Monroe, that routine starts sooner. Cleanouts clear grease, soap and debris before they settle at a low spot, and keeping wipes and fat out of the drains does the rest.',
+        body: 'On a newer lateral, the moments for a camera look are after a backup that returns, before buying a house, and periodically as the pipe ages, and for the older houses in Monroe that routine starts sooner. In between camera checks, cleanouts clear grease, soap and debris before they settle at a low spot, and keeping wipes and fat out of the drains does the rest.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Sewer Repair',

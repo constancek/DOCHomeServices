@@ -35,7 +35,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in St. Bernard',
-        body: 'Families and tenants stay put. The crew finishes a room, then the next, leaving the taps live whenever possible and closing the main just long enough to splice each fresh run in. A single house needs a few days to a week depending on home size, and a double runs a bit longer. You get the plan before each step, and we leave the rooms swept.',
+        body: 'Families and tenants stay put during a repipe, because the crew finishes a room, then the next, leaving the taps live whenever possible and closing the main just long enough to splice each fresh run in. A single house needs a few days to a week depending on home size, and a double runs a bit longer. You get the plan before each step, and we leave the rooms swept.',
       },
     ],
     whyTitle: 'Why Owners of Doubles and Houses in St. Bernard Choose Us for Repiping',

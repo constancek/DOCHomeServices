@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Ross were built between 1960 and 1979, per Census figures, so a replacement here usually finds the ducts, pad and wiring already where they need to be. Gas and electricity each heat over a third of homes, and nearly one in seven still burns fuel oil, which is high for this area. We match the new coil to whatever furnace you have. You approve the price first, and a repair gets quoted if that’s all it needs.',
+    'Most houses in Ross were built between 1960 and 1979, per Census figures, so a replacement here usually finds the ducts, pad and wiring already where they need to be. Gas and electricity each heat over a third of homes, and nearly one in seven still burns fuel oil, which is high for this area. With heat sources that mixed, we match the new coil to whatever furnace you have. You approve the price first, and a repair gets quoted if that’s all it needs.',
   emergencyParagraph:
-    'Grandparents, infants and people with heart or lung trouble are the ones a hot house endangers. This corner of Butler County sees 21 days a year at 90F or higher, per the National Weather Service. Leave the system off if its breaker trips a second time. If we stock your model, the swap happens the same day, weekends included.',
+    'Grandparents, infants and people with heart or lung trouble are the ones a hot house endangers, and this corner of Butler County sees 21 days a year at 90F or higher, per the National Weather Service. If the system’s breaker trips a second time, leave it off rather than resetting it again. When we stock your model, the swap happens the same day, weekends included.',
   commonIntro:
     'Most homes in Ross still have the layout they were built with. When a new AC is due, these are the signs we usually find.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Ross',
-        body: 'Most people don’t keep the cost of a new air conditioner sitting in a checking account, and they don’t have to. Financing is offered on every install, approved buyers hear back on credit immediately, and an early payoff carries no fee. Your flat price is fixed and signed before the old condenser is unhooked, so the new one goes in on schedule. Mention it when we measure the house.',
+        body: 'Most people don’t keep the cost of a new air conditioner sitting in a checking account, and they don’t have to. Financing is offered on every install, approved buyers hear back on credit immediately, and an early payoff carries no fee. Your flat price is fixed and signed before the old condenser is unhooked, so the new one goes in on schedule. If you want to finance, mention it when we measure the house, and the application can go in alongside the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for AC Installation',
     whyParagraph:
-      'Ross is mostly single-family houses from the 1960s and 1970s, many with an oil or electric furnace under the coil. Our technicians are licensed, insured and drug-tested, and the family-owned company has stood behind its work since 1993.',
+      'Ross is mostly single-family houses from the 1960s and 1970s, many with an oil or electric furnace under the coil, and we plan each new AC around what sits beneath it. Our technicians are licensed, insured and drug-tested, and the family-owned company has stood behind its work since 1993.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a new AC in Ross?',

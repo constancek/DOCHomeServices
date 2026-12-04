@@ -12,7 +12,7 @@ export const montgomery: LocationServiceCopy = {
     },
     {
       q: 'We remodeled the kitchen in our house in Montgomery. Should we protect the new appliances?',
-      a: 'If they have touch controls or displays, they run on boards that small, repeated spikes slowly degrade, so it’s worth pricing. The bigger question is the original panel. We see whether a remodel left room for the device or whether something has to move first.',
+      a: 'If they have touch controls or displays, they run on boards that small, repeated spikes slowly degrade, so it’s worth pricing. The bigger question is the original panel, since a remodel can use up its spare room. We see whether yours left space for the device or whether something has to move first.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Montgomery',
-        body: 'A condo renter, or anyone whose valuable electronics amount to one television and a desktop, can buy decent strips and skip us entirely. Once the house has central cooling, a furnace, appliances with touch panels and a rack of networked devices, protection at the panel earns its keep, and the strips stay behind the TV and the computer anyway. Do one check before calling. If breakers trip a lot or lights flicker, the cause may be a loose connection or a worn panel rather than surges, and we’d sort that first. Strips that survived a big hit may be spent.',
+        body: 'A condo renter, or anyone whose valuable electronics amount to one television and a desktop, can buy decent strips and skip us entirely. Once the house has central cooling, a furnace, appliances with touch panels and a rack of networked devices, protection at the panel earns its keep, and the strips stay behind the TV and the computer anyway. Before calling, check one thing. If breakers trip a lot or lights flicker, the cause may be a loose connection or a worn panel rather than surges, and we’d sort that first. Keep in mind, too, that strips which survived a big hit may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Montgomery',
@@ -48,7 +48,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'Is everything in my house protected once the surge protector is in?',
-        a: 'Most surge damage comes in on the service, and that’s where it shines. A compressor starting on a shared circuit can still create a spike it handles less well, and coax, phone or network cables aren’t touched by it at all. Keep strips under the desk and the TV.',
+        a: 'Not everything. Most surge damage comes in on the service, and that’s where the protector shines. A compressor starting on a shared circuit can still create a spike it handles less well, and coax, phone or network cables aren’t touched by it at all, so keep strips under the desk and the TV for those.',
       },
       {
         q: 'Why does a licensed electrician need to install a surge protector?',

@@ -2,14 +2,14 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, most houses went up after the war. The Census Bureau’s median year is 1956, and roughly six in ten were finished before 1960, back when a bedroom got one receptacle or two. Lamps and chargers now hang off daisy-chained strips, and a few boxes still hold ungrounded outlets. With about four in ten homes rented, landlords phone us regularly. Nothing gets quoted before the device, its wiring and the panel are tested; when a flipped breaker is the fix, we say so, and you approve the price first.',
+    'In Reading, most houses went up after the war. The Census Bureau’s median year is 1956, and roughly six in ten were finished before 1960, back when a bedroom got one receptacle or two. That explains why lamps and chargers now hang off daisy-chained strips, and why a few boxes still hold ungrounded outlets. With about four in ten homes rented, landlords phone us regularly too. Nothing gets quoted before the device, its wiring and the panel are tested; when a flipped breaker is the fix, we say so, and you approve the price first.',
   emergencyParagraph:
-    'A jolt from a switch plate, heat at a receptacle, smoke or a scorched smell, a plug fused in place, or a breaker that snaps off again after reset warrant a call. A technician reaches Reading that same day on most, weekends too. Kill that circuit only from a dry panel. Smoke or flame means you leave, then dial 911.',
+    'Call us for a jolt from a switch plate, heat at a receptacle, smoke or a scorched smell, a plug fused in place, or a breaker that snaps off again after reset. While you wait, kill that circuit only from a dry panel, and if there is smoke or flame, leave the house first and then dial 911. On most of these calls a technician reaches Reading that same day, weekends too.',
   commonIntro: 'These are the four outlet calls we take most often in Reading:',
   localFaqs: [
     {
       q: 'What should I do with basement outlets after Mill Creek floods in Reading?',
-      a: 'Treat any receptacle, switch or box that went under water as finished, even once it dries, because silt stays inside. Revised FEMA maps, the city says, placed many households in Reading inside the 100-year floodplain. Leave those circuits off until we’ve tested them and replaced what was soaked.',
+      a: 'Treat any receptacle, switch or box that went under water as finished, even once it dries, because silt stays inside. That covers a lot of basements here, since revised FEMA maps, the city says, placed many households in Reading inside the 100-year floodplain. Leave those circuits off until we’ve tested them and replaced what was soaked.',
     },
     {
       q: 'My landlord owns the house I rent in Reading. Who arranges an outlet repair?',
@@ -28,7 +28,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Reading',
-        body: 'A GFCI does its work by bookkeeping. Current leaving on one conductor should equal current returning on the other; when the return comes up short, the shortfall may be running through somebody, and the device shuts off quickly. It doesn’t sense moisture. Water just happens to be the most common way current escapes. Code expects GFCIs in bathrooms, kitchens, basements, garages and outside. Lots of houses in Reading still have a 1950s kitchen or a basement laundry from before those rules. USB receptacles are a comfort item, handy on a nightstand or beside the counter where chargers pile up.',
+        body: 'A GFCI does its work by bookkeeping. Current leaving on one conductor should equal current returning on the other; when the return comes up short, the shortfall may be running through somebody, and the device shuts off quickly. It doesn’t sense moisture at all; water just happens to be the most common way current escapes. Code expects GFCIs in bathrooms, kitchens, basements, garages and outside, yet lots of houses in Reading still have a 1950s kitchen or a basement laundry from before those rules. While we’re updating those, USB receptacles are a comfort item worth adding, handy on a nightstand or beside the counter where chargers pile up.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Reading',
@@ -45,7 +45,7 @@ export const reading: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of switch or outlet work in Reading?',
-        a: 'We won’t quote until we’ve tested. After that you get one flat rate to approve. The count of devices matters most, then GFCI or USB, then any wiring or panel work required to support them. Landlords with several units can spread a bigger job with financing.',
+        a: 'We won’t quote until we’ve tested, and after that you get one flat rate to approve. The count of devices matters most, then whether they are GFCI or USB, then any wiring or panel work required to support them. Landlords with several units can spread a bigger job with financing.',
       },
       {
         q: 'What exactly is a GFCI receptacle measuring?',

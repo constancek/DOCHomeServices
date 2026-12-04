@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is a small Kenton County city on the Ohio River beside Ludlow, and its houses are old. More than half were built in 1939 or earlier, Census figures show, so plenty still carry galvanized steel that has rusted inward for generations. Nearly all are detached single-family houses, and about three in four are lived in by their owners. Once that pipe weeps in several spots, we swap the lot for PEX or copper, after an inspection and a price you agree to on paper.',
+    'Bromley is a small Kenton County city on the Ohio River beside Ludlow, and its houses are old. More than half were built in 1939 or earlier, Census figures show, so plenty still carry galvanized steel that has rusted inward for generations. Nearly all are detached single-family houses, and about three in four are lived in by their owners, which means the person living with the old pipe is usually the one deciding on the fix. Once that pipe weeps in several spots, we swap the lot for PEX or copper, after an inspection and a price you agree to on paper.',
   commonIntro:
     'Houses this old in a river city tend to give one of these hints that the supply is finished.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Bromley',
-        body: 'Staying home during a repipe in Bromley is normal. We finish one part of the house before starting the next, and the water stays on apart from quick shutoffs while new lines are joined. It takes a few days to a week depending on home size. We tell you what is next before it happens, arrive when promised and leave each work area swept.',
+        body: 'Staying home during a repipe in Bromley is normal, because we finish one part of the house before starting the next, and the water stays on apart from quick shutoffs while new lines are joined. The whole job takes a few days to a week depending on home size. Throughout, we tell you what is next before it happens, arrive when promised and leave each work area swept.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How is a whole-house repipe priced in Bromley?',
-        a: 'By how big the house is, the number of fixtures and whether you choose PEX or copper. We don’t quote by phone, because we need to see the pipe first. After the inspection you get a written estimate to approve before work starts. Financing is available.',
+        a: 'The price depends on how big the house is, the number of fixtures and whether you choose PEX or copper. We don’t quote by phone, because we need to see the pipe first. After the inspection you get a written estimate to approve before work starts, and financing is available if you want to spread the cost.',
       },
     ],
   },

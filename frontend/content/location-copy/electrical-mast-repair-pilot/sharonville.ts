@@ -33,11 +33,11 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Sharonville',
-        body: 'Storms bring most of the bent masts we see in Sharonville. When a branch comes down across the service drop, the pole hardly moves, because it’s planted for that load, and the pull goes to the pipe on your roof. Steady wind wears on it over years. Trouble begins when the flexing opens the seal around the roof penetration or loosens the drop’s fastening, since rainwater follows and the utility leaves power off until it’s made right. For storm damage on the homeowner’s side, talk to your insurer, not the utility. Afterward, a glance from the driveway shows whether the pipe stands plumb and the box still hugs the wall.',
+        body: 'Storms bring most of the bent masts we see in Sharonville. When a branch comes down across the service drop, the pole hardly moves, because it’s planted for that load, so the pull goes to the pipe on your roof, and steady wind wears on that same pipe over years. Trouble begins when the flexing opens the seal around the roof penetration or loosens the drop’s fastening, since rainwater follows and the utility leaves power off until it’s made right. Because that damage sits on the homeowner’s side, talk to your insurer about it, not the utility. After any storm, a glance from the driveway shows whether the pipe stands plumb and the box still hugs the wall.',
       },
       {
         title: 'The Utility’s Side and Yours in Sharonville',
-        body: 'Ownership splits at the clamp on your siding. From the pole to that clamp, plus the meter, it’s the utility’s. Past it, you own the meter box, the riser and the entrance cable inside it, the weatherhead and the pipe itself. The utility disconnects, our electrician generally needs one day, an inspector checks the work, and only then does power come back. Filing the permit at booking keeps the inspection from being the wait.',
+        body: 'Ownership splits at the clamp on your siding. From the pole to that clamp, plus the meter, it’s the utility’s; past it, you own the meter box, the riser and the entrance cable inside it, the weatherhead and the pipe itself. A repair on your side runs in order: the utility disconnects, our electrician generally needs one day, an inspector checks the work, and only then does power come back. Filing the permit at booking keeps the inspection from being the wait.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Mast Repair',

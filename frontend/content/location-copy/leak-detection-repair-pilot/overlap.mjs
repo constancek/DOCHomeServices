@@ -1,0 +1,23 @@
+// Shows which strings of one town share 5-word phrases with other leak detection
+// and repair pages and every Emergency Plumbing, Plumbing Repair, Repiping, Pipe Repair, Sewer Repair, Sewer Backup Repair, Drain Cleaning,
+// Water Heater Repair, Water Heater Installation, Water Heater Maintenance and
+// Tankless Water Heater page, so a writer can see what to reword. Hits from those
+// folders are tagged [emergency], [plumbing], [repipe], [pipe], [sewer], [backup], [drain], [whrepair], [whinstall],
+// [whmaint] or [tankless]; untagged hits are other leak detection and repair pages.
+// Run from ./frontend:  node content/location-copy/leak-detection-repair-pilot/overlap.mjs <slug>
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { strings, shingles, loadDir, otherPhrases } from './phrase-cache.mjs';
+const dir = path.dirname(fileURLToPath(import.meta.url));
+const target = process.argv[2];
+const towns = loadDir(dir);
+if (!towns[target]) { console.log(`no one-format file for "${target}"`); process.exit(1); }
+const own = new Set(Object.entries(towns).filter(([s]) => s !== target).flatMap(([, x]) => strings(x).flatMap(shingles)));
+const TAGS = [['emergency', 'emergency-plumbing-pilot'], ['plumbing', 'plumbing-repair-pilot'], ['repipe', 'whole-house-repiping-pilot'], ['pipe', 'pipe-repair-replacement-pilot'], ['sewer', 'sewer-repair-replacement-pilot'], ['backup', 'sewer-backup-repair-pilot'], ['drain', 'drain-cleaning-pilot'], ['whrepair', 'water-heater-repair-pilot'], ['whinstall', 'water-heater-installation-pilot'], ['whmaint', 'water-heater-maintenance-pilot'], ['tankless', 'tankless-water-heater-pilot']];
+const phraseSets = otherPhrases(TAGS.map(([, d]) => [d, path.join(dir, '..', d)]), 'leak-detection-repair');
+const others = TAGS.map(([tag, d]) => [tag, phraseSets.get(d)]);
+const tagOf = x => { const t = others.find(([, set]) => set.has(x)); return t ? `[${t[0]}] ` : ''; };
+for (const s of strings(towns[target])) {
+  const sh = shingles(s); const hit = sh.filter(x => own.has(x) || others.some(([, set]) => set.has(x)));
+  if (hit.length) console.log(`${hit.length}/${sh.length}  ${s.slice(0, 90)}\n   ${[...new Set(hit)].map(x => tagOf(x) + x).join(' | ')}\n`);
+}

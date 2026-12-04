@@ -4,7 +4,7 @@ export const coldSpring: LocationServiceCopy = {
   localParagraph:
     'A plumbing emergency in Cold Spring is rarely about ancient pipe. It’s about parts from the original build wearing out at the same time. The typical house here dates to 1999 by Census count, and close to half went up after 2000, so tanks, braided supply hoses and toilet fill valves are all reaching middle age together. Roughly a quarter of homes share a wall with a neighbor, which lets a leak wander. Our plumber stops the water, then you approve a flat price before any repair.',
   emergencyParagraph:
-    'When a heater tank splits or a line lets loose over finished drywall, every hour adds to the damage. NOAA normals give northern Kentucky about 100 freezing nights a year. If you smell gas, go outside and phone the gas utility or 911 from the driveway. Most calls see a plumber in Cold Spring that day, weekends too.',
+    'When a heater tank splits or a line lets loose over finished drywall, every hour adds to the damage. Cold raises the odds of a split line, with NOAA normals giving northern Kentucky about 100 freezing nights a year. If you smell gas, go outside and phone the gas utility or 911 from the driveway. Most calls see a plumber in Cold Spring that day, weekends too.',
   commonIntro:
     'Newer houses and attached homes in Cold Spring tend to ring us about these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Cold Spring',
-        body: 'In houses as new as most of the city’s, a burst rarely starts mid-pipe. It starts at a connection. The weak points are braided hoses under sinks and toilets, washing machine hoses, and any run inside an outside wall or over the garage that ices up when a cold snap drags on. Left running, a burst line can put out hundreds of gallons of water a day and ruin drywall, flooring and wiring. We kill the supply, find the failure, and repair or replace the damaged piping. Before we go, we test the system and show you which valves to shut next time.',
+        body: 'In houses as new as most of the city’s, a burst rarely starts mid-pipe; it starts at a connection. The weak points are braided hoses under sinks and toilets, washing machine hoses, and any run inside an outside wall or over the garage that ices up when a cold snap drags on. Left running, a burst line can put out hundreds of gallons of water a day and ruin drywall, flooring and wiring. We kill the supply, find the failure, and repair or replace the damaged piping. Before we go, we test the system and show you which valves to shut next time.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Cold Spring',
@@ -37,7 +37,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Cold Spring',
-        body: 'Shut the main valve. Newer houses usually put it indoors near where the water line enters, often a step or two from the water heater. If you share a wall, warn the neighbor, since the water may already be on their side. Switch off the heater, use no fixtures, and pull rugs and boxes clear. Keep kids and pets well away from any sewage. We’ll take you through each step by phone.',
+        body: 'Shut the main valve first. Newer houses usually put it indoors near where the water line enters, often a step or two from the water heater. If you share a wall, warn the neighbor, since the water may already be on their side. Then switch off the heater, stop using every fixture, and pull rugs and boxes clear of the water. Keep kids and pets well away from any sewage. If any step is unclear, we’ll take you through it by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Call Us for Emergency Plumbing',

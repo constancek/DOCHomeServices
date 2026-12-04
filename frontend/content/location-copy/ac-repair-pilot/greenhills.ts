@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'In Greenhills, the furnace and cooling coil may sit in a crawl space or utility closet instead of a basement. The village’s history page says the original 1930s plans never included basements, and Census figures show 52.1% of homes went up between 1940 and 1959, so the air conditioning came long after the house. Many homes are attached row units with bedrooms upstairs. Inside the local historic overlay, changes visible from the street need village approval. We find the fault and settle the price with you before any work.',
   emergencyParagraph:
-    'Upstairs rooms in a two-story Greenhills townhome warm quickly after the cooling quits, and the people to check on are older neighbors and infants. The National Weather Service counts roughly 21 days a year over 90 at CVG. Central systems and heat pumps both get same-day service from us on most calls, weekends included.',
+    'Upstairs rooms in a two-story townhome in Greenhills warm quickly after the cooling quits, and the people to check on are older neighbors and infants. Heat like that is no rarity here, with the National Weather Service counting roughly 21 days a year over 90 at CVG. Central systems and heat pumps both get same-day service from us on most calls, weekends included.',
   commonIntro:
     'Many Greenhills homes date from the New Deal build or the postwar years that followed, and the originals lack basements. These AC calls come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Greenhills?',
-        body: 'A Greenhills home from the 1930s or 1950s is far older than any air conditioner in it, so judge by the label on the equipment. One failed part on a younger system is worth repairing. A worn-out compressor or a leaking coil on an older unit points to replacement, and in a crawl space the new indoor equipment has to fit the space available. The Village of Greenhills requires a building permit for replacement HVAC equipment, and we handle it. A struggling system shows up on the Duke Energy Ohio bill as longer run times for the same comfort.',
+        body: 'A Greenhills home from the 1930s or 1950s is far older than any air conditioner in it, so judge by the label on the equipment. One failed part on a younger system is worth repairing, while a worn-out compressor or a leaking coil on an older unit points to replacement, and in a crawl space the new indoor equipment has to fit the space available. The Village of Greenhills requires a building permit for replacement HVAC equipment, and we handle it. Before a system quits outright, the struggle tends to show on the Duke Energy Ohio bill as longer run times for the same comfort.',
       },
     ],
     whyTitle: 'Why Greenhills Homeowners Call Us',
     whyParagraph:
-      'Greenhills homes ask for patience, with furnaces tucked in crawl spaces and historic rules on visible changes. We price every job before starting, and our licensed, background-checked technicians take the time the house needs.',
+      'Homes in Greenhills ask for patience, with furnaces tucked in crawl spaces and historic rules on visible changes. We price every job before starting, and our licensed, background-checked technicians take the time the house needs.',
     sharedFaqs: [
       {
         q: 'How do you price AC repair in Greenhills?',
@@ -46,11 +46,11 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the AC in my Greenhills home?',
-        a: 'Repair a younger system with one failed part. Replace an older system with a failed compressor or repeated leaks. If you’re in the local historic district and the condenser’s location would change, we ask the village before anything moves. Financing is available if a replacement comes at a bad time.',
+        a: 'Repair a younger system with one failed part, and replace an older system with a failed compressor or repeated leaks. Replacement can raise a location question too: if you’re in the local historic district and the condenser would move, we ask the village before anything shifts. Financing is available if a replacement comes at a bad time.',
       },
       {
         q: 'Why does my Greenhills AC blow warm air?',
-        a: 'Check the breaker and filter first. In a Greenhills unit heated by electricity, confirm the heat pump isn’t set to heat. In crawl space installs, a clogged drain can trip a float switch that shuts cooling off while the fan keeps running. Beyond that, a technician needs to test for an electrical or refrigerant fault.',
+        a: 'Check the breaker and filter first. If your home in Greenhills is heated by electricity, confirm the heat pump isn’t set to heat. In crawl space installs, a clogged drain can trip a float switch that shuts cooling off while the fan keeps running. Beyond those checks, a technician needs to test for an electrical or refrigerant fault.',
       },
     ],
   },

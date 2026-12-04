@@ -25,10 +25,10 @@ export const metadata: Metadata = withSocial({
 
 const whyItWasDisconnected = [
   { lead: 'Damaged Meter Base or Mast', text: 'A pulled-away meter box or a bent mast is homeowner-owned, and Duke will not reconnect to it.' },
-  { lead: 'Burned or Overheating Meter Socket', text: 'Scorch marks at the socket mean heat damage. That equipment does not go back into service as it is.' },
+  { lead: 'Burned or Overheating Meter Socket', text: 'Scorch marks at the socket mean heat damage, and a socket that has cooked once will not be put back into service as it is.' },
   { lead: 'A Red Tag on the Service', text: 'An unsafe panel, missing grounding, or exposed conductors gets tagged and the power stays off.' },
   { lead: 'Failed Inspection', text: 'Work that did not pass, or that was never permitted, keeps the meter out until it is corrected.' },
-  { lead: 'The Property Sat Vacant', text: 'Homes that have been off for a long stretch often need the service checked before it is energised.' },
+  { lead: 'The Property Sat Vacant', text: 'Homes that have been off for a long stretch often need the service checked before it is energized.' },
   { lead: 'Storm or Impact Damage', text: 'A limb through the drop or a vehicle into the service leaves damage on your side of the meter.' },
 ];
 
@@ -49,11 +49,11 @@ const faqs = [
   },
   {
     q: 'Duke says I need an electrician before they will reconnect. What does that mean?',
-    a: 'It means the damage is on equipment you own rather than equipment they own. Duke installs and maintains the service line and the meter. The weatherhead, riser, mast, attachment hardware, meter box, and everything in the panel are yours. They will not energise your equipment until someone licensed has repaired it.',
+    a: 'It means the damage is on equipment you own rather than equipment they own. Duke installs and maintains the service line and the meter, but the weatherhead, riser, mast, attachment hardware, meter box, and everything in the panel are yours. Because that equipment belongs to you, they will not energize it until someone licensed has repaired it.',
   },
   {
     q: 'The meter has Duke’s name on it. How is the meter box mine?',
-    a: 'The meter is theirs, the box it sits in is not. It surprises nearly everyone. It is also why this repair lands on the homeowner and why your insurance, rather than the utility, is usually the one paying for storm damage to it.',
+    a: 'The meter is theirs, but the box it sits in is not, which surprises nearly everyone. That split is also why this repair lands on the homeowner, and why your insurance, rather than the utility, is usually the one paying for storm damage to the box.',
   },
   {
     q: 'How fast can you get me reconnected?',
@@ -73,11 +73,11 @@ const faqs = [
   },
   {
     q: 'The house has been vacant. Why will they not just turn it on?',
-    a: 'A service that has been dead for a long period gets treated with more caution, particularly on older properties where the panel or the grounding may not meet anything close to current code. Often a short inspection is all it takes. Sometimes it turns into a panel replacement, and we will tell you which after looking.',
+    a: 'A service that has been dead for a long period gets treated with more caution, particularly on older properties where the panel or the grounding may not meet anything close to current code. Often a short inspection of the old equipment is all it takes, though sometimes what we find turns it into a panel replacement, and we will tell you which after looking.',
   },
   {
     q: 'What does it cost?',
-    a: 'It depends entirely on what failed. A meter base repair and a full service replacement are very different days. We quote flat-rate in writing after the diagnosis and before any work starts, and we separate our costs from anything Duke charges so you can see which is which.',
+    a: 'It depends entirely on what failed, because a meter base repair and a full service replacement are very different days of work. That is why we quote flat-rate in writing after the diagnosis and before any work starts, and we separate our costs from anything Duke charges so you can see which is which.',
   },
 ];
 
@@ -150,9 +150,11 @@ export default function ElectricityDisconnectionPage() {
             Electricity disconnection repair across {site.serviceArea} usually means Duke Energy has
             cut service because something on the homeowner’s side failed: a pulled-away meter base,
             a bent mast or a damaged panel. Duke Energy Ohio and Duke Energy Kentucky both stop at
-            the meter, so the repair and the inspection fall to the homeowner. We do the electrical
-            work and the permit, then set up the reconnect with Duke. The repair is priced in
-            writing after the diagnosis and before anything is touched.
+            the meter, and everything past that point belongs to the house, so the repair and the
+            inspection fall to the homeowner rather than the utility. We take that whole side off
+            your hands, doing the electrical work and pulling the permit, then setting up the
+            reconnect with Duke once the inspector has signed off. Before anything is touched, we
+            diagnose what failed and put the price for the repair in writing.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -160,9 +162,11 @@ export default function ElectricityDisconnectionPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A house with no power loses heat or cooling along with the sump pump, and every day
-            without it costs more than the last. Stay clear of a meter box that has pulled off the
-            wall, and for a downed line call 911 and Duke Energy first. Most disconnection calls get
-            an electrician the same day, weekends included.
+            without it costs more than the last, which is why we treat a disconnection as urgent.
+            Most disconnection calls get an electrician the same day, weekends included. Until
+            that electrician gets there, stay clear of a meter box that has pulled off the wall,
+            since the damaged equipment can still be live, and if a line is down, call 911 and
+            Duke Energy first.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -178,14 +182,14 @@ export default function ElectricityDisconnectionPage() {
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/panel-signs.webp)' }} role="img" aria-label="Electrician inspecting a damaged electrical service" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/panel-signs.webp)' }} role="img" aria-label="Electrician inspecting a damaged electrical service" />
           <div>
             <h2 className="section-title">
               Why Your Power Was Disconnected
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Homeowners are rarely given much detail at the door. These are the reasons we actually turn up
-              to:
+              Homeowners are rarely given much detail at the door, so the cause is often a mystery until we
+              look. These are the reasons we actually find when we turn up:
             </p>
             <ul className="mt-4 space-y-2">
               {whyItWasDisconnected.map((s) => (
@@ -209,8 +213,8 @@ export default function ElectricityDisconnectionPage() {
               What We Handle
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Everything between the disconnection and the lights coming back on, quoted flat-rate before we
-              start.
+              We handle everything between the disconnection and the lights coming back on, and the whole job
+              is quoted flat-rate before we start.
             </p>
             <ul className="mt-4 space-y-2">
               {whatWeHandle.map((w) => (
@@ -221,7 +225,7 @@ export default function ElectricityDisconnectionPage() {
               ))}
             </ul>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/inspect-hero.webp)' }} role="img" aria-label="Electrical inspection of residential service equipment" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/inspect-hero.webp)' }} role="img" aria-label="Electrical inspection of residential service equipment" />
         </div>
       </section>
 
@@ -255,8 +259,9 @@ export default function ElectricityDisconnectionPage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             <span className="font-bold text-brand-700">Keep whatever Duke left you.</span> A tag, a door
-            hanger, or a note usually names the reason for the disconnection. It saves diagnostic time, which
-            saves you money. If you have nothing, we start at the service and work in.
+            hanger, or a note usually names the reason for the disconnection, and handing it to us points
+            straight at the failed equipment, which saves diagnostic time and therefore saves you money. If
+            you have nothing, that is fine too: we start at the service and work in.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">How We Get Your Power Restored</h2>
@@ -277,10 +282,11 @@ export default function ElectricityDisconnectionPage() {
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">2. Repair</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            New mast pipe, weatherhead, entrance cable, meter socket, or panel as required, with the roof
-            penetration resealed properly where we have been up there. Grounding and bonding get corrected to
-            current code even when they were not part of the original complaint, because the inspector will
-            look at them and because they are what makes the rest safe.
+            We replace the mast pipe, weatherhead, entrance cable, meter socket or panel as
+            required, and wherever we have been up on the roof, the penetration gets resealed
+            properly. Grounding and bonding get corrected to current code even when they were
+            not part of the original complaint, because the inspector will look at them and
+            because they are what makes the rest safe.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">3. Inspection</h3>
@@ -296,9 +302,9 @@ export default function ElectricityDisconnectionPage() {
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">4. Reconnect</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            We give Duke what they need and schedule the reconnect. When the meter goes back in we energise
+            We give Duke what they need and schedule the reconnect. When the meter goes back in we energize
             circuit by circuit rather than throwing the main and hoping, label the panel properly, and put in
-            writing anything we found that is worth watching: aluminium branch wiring, an overloaded
+            writing anything we found that is worth watching: aluminum branch wiring, an overloaded
             subpanel, or wiring old enough to need a{' '}
             <Link href="/services/home-rewiring" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               rewire
@@ -335,7 +341,7 @@ export default function ElectricityDisconnectionPage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             <span className="font-bold text-brand-700">If the whole street is dark, this is not your repair.</span>{' '}
-            Look at your neighbours. If they are out too, it is a utility outage, Duke already knows, and
+            Look at your neighbors. If they are out too, it is a utility outage, Duke already knows, and
             you wait. You should not be paying a call-out fee to be told that. Duke publishes what is
             homeowner-owned and what is theirs on their{' '}
             <a href="https://www.duke-energy.com/outages/meter-damage" target="_blank" rel="noopener noreferrer" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
@@ -354,9 +360,9 @@ export default function ElectricityDisconnectionPage() {
 
           <h2 className="mt-12 section-title text-brand-700">Why Homeowners Call {site.name}</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Family-owned since {site.founded}. Service-entrance work is where shortcuts show up years later in someone
-            else&rsquo;s house fire, so we do it the long way, and we tell you plainly when the problem is
-            not ours to fix.
+            Family-owned since {site.founded}, we treat service-entrance work as the place where
+            shortcuts show up years later in someone else&rsquo;s house fire. So we do it the
+            long way, and we tell you plainly when the problem is not ours to fix.
           </p>
 
         </div>
@@ -382,8 +388,8 @@ export default function ElectricityDisconnectionPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Get Your Power Back On</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Tell us what Duke told you and we will tell you what it takes to fix it. Diagnosis, repair,
-              inspection, and reconnect across {site.serviceArea}.
+              Tell us what Duke told you and we will tell you what it takes to fix it. We handle
+              the diagnosis, the repair, the inspection and the reconnect across {site.serviceArea}.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">
@@ -404,9 +410,10 @@ export default function ElectricityDisconnectionPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Electricity disconnection by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              Housing age decides most of this: how old the panel is, whether the meter base has ever
-              been replaced, and what an inspector will want to see before Duke reconnects. All{' '}
-              {locations.length} neighborhoods we cover are below.
+              Housing age decides most of this: how old the panel is, whether the meter base has
+              ever been replaced, and what an inspector will want to see before Duke reconnects.
+              Because those details vary from one neighborhood to the next, all {locations.length} neighborhoods
+              we cover are listed below.
             </p>
             <NeighborhoodLinks
               copy={electricityDisconnectionCopy}

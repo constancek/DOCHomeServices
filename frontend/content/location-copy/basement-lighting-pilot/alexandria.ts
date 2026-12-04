@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Alexandria',
-        body: 'Below a newer house in Alexandria, one open room might hold a sectional, a home office, a rowing machine and a wall of bins, and no single fixture type can cover all of that. Layers can. Cans spread the base light, sconces or a dimmable strip set the mood near the screen, a focused lamp hangs over the desk or craft table, and LED tape under shelving finishes the job. Raw joists wire faster than any finished or drop ceiling. Most installs are done within a day.',
+        body: 'Below a newer house in Alexandria, one open room might hold a sectional, a home office, a rowing machine and a wall of bins, and no single fixture type can cover all of that. Layers can. Cans spread the base light, sconces or a dimmable strip set the mood near the screen, a focused lamp hangs over the desk or craft table, and LED tape under shelving finishes the job. The ceiling decides how quickly it goes, since raw joists wire faster than any finished or drop ceiling, but most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Alexandria',
-        body: 'Even young foundations sweat beside a window well or sump crock, so fixtures there carry a damp listing, with GFCI added where the circuit requires it. Builders commonly hung basement lights off a shared bedroom or garage circuit, and a full layout can overwhelm it. We open the panel, run a dedicated line if the math says so, and price that separately up front.',
+        body: 'Even young foundations sweat beside a window well or sump crock, so fixtures there carry a damp listing, with GFCI added where the circuit requires it. The circuit itself is the other question: builders commonly hung basement lights off a shared bedroom or garage circuit, and a full layout can overwhelm it. We open the panel, run a dedicated line if the math says so, and price that separately up front.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'How quickly can you install basement lighting in Alexandria?',
-        a: 'Most installs are done within a day, give or take with fixture count and floor plan. Unfinished joists go fastest. Drywall overhead means fishing cable or cutting small holes, which stretches things, and we flag that during the estimate.',
+        a: 'Most installs are done within a day, give or take with fixture count and floor plan. Unfinished joists go fastest because cable runs straight along them, while drywall overhead means fishing cable or cutting small holes, which stretches things, and we flag that during the estimate.',
       },
       {
         q: 'Will new basement lighting raise the value of my home in Alexandria?',

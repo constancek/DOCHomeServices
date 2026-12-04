@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'In Arlington Heights, two of every three homes went up before 1940, according to Census figures. Wiring that old often ran without any ground conductor, as knob-and-tube or cloth-sheathed cable, and such houses may still have only two-slot receptacles. Slightly more than half the households rent, so landlords make many of our calls. Every circuit is metered before we propose a thing. If it passes, you hear that, and the flat price and written scope arrive before a single plate comes off.',
+    'In Arlington Heights, two of every three homes went up before 1940, according to Census figures. Wiring that old often ran without any ground conductor, as knob-and-tube or cloth-sheathed cable, and such houses may still have only two-slot receptacles. Slightly more than half the households rent, so landlords make many of our calls. Whoever books, every circuit is metered before we propose a thing. If it passes, you hear that, and if it needs work, the flat price and written scope arrive before a single plate comes off.',
   commonIntro:
     'Here is what failing wiring usually looks like in the pre-war houses of Arlington Heights:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Arlington Heights',
-        body: 'Age suggests, but the meter decides. When testing narrows the trouble to a handful of runs, a single bedroom, a kitchen without its own lines, or swapping two-slot receptacles for grounded ones, that’s partial work. If old cable is everywhere, knob-and-tube included, we write up a whole-house quote too, which brings new breakers, a rebalanced load and a larger panel if the present one can’t take more lines. You pick between them. Quick things worth trying first include pressing reset on a GFCI by the sink, tub or porch. Screw-in fuses over healthy cable sometimes mean only the panel needs changing.',
+        body: 'Age suggests, but the meter decides. When testing narrows the trouble to a handful of runs, such as a single bedroom, a kitchen without its own lines, or swapping two-slot receptacles for grounded ones, that’s partial work. If old cable is everywhere, knob-and-tube included, we write up a whole-house quote too, which brings new breakers, a rebalanced load and a larger panel if the present one can’t take more lines. You pick between the two quotes. Before any of that, a few quick things are worth trying, starting with pressing reset on a GFCI by the sink, tub or porch, since a tripped one can make a dead outlet look like bad wiring. Screw-in fuses deserve a look as well, because when they sit over healthy cable, sometimes only the panel needs changing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Arlington Heights',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Families from Maine settled this village two centuries ago, but nearly all of its basements are recent, and plenty are still bare concrete waiting to be finished. Census figures put the median house at 2004, with more than half built since 2000, so most lower levels are tall poured rooms with open joists that make wiring simple. Others got drywall and a scattering of cans with no plan. Most homes are detached and owner-occupied. We check the framing and the circuit, then name a fixed price.',
+    'Families from Maine settled this village two centuries ago, but nearly all of its basements are recent, and plenty are still bare concrete waiting to be finished. Census figures put the median house at 2004, with more than half built since 2000, so most lower levels are tall poured rooms with open joists that make wiring simple, while others got drywall and a scattering of cans with no plan. Most homes are detached and owner-occupied. Whichever kind of basement you have, we check the framing and the circuit, then name a fixed price.',
   commonIntro:
     'Basement lighting calls from homeowners in Maineville usually look like one of these:',
   localFaqs: [

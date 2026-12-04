@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Replumbing Downtown tends to mean an entire building. Census counts place close to seven in ten homes inside structures holding 50 or more units, and almost nine in ten households rent. The stock splits in two, with better than four in ten units dating to 1939 or before and nearly a third finished since 2010. Galvanized risers in the older buildings are what scale up and fail. Owners, landlords and building managers are who this page serves; tenants should report drips or rusty water to management.',
+    'Replumbing Downtown tends to mean an entire building. Census counts place close to seven in ten homes inside structures holding 50 or more units, and almost nine in ten households rent. The stock splits in two, with better than four in ten units dating to 1939 or before and nearly a third finished since 2010, and it’s the galvanized risers in the older buildings that scale up and fail. Because a repipe at that scale is the owner’s decision, this page serves owners, landlords and building managers; tenants should report drips or rusty water to management.',
   commonIntro:
     'In older apartment buildings and converted properties Downtown, these clues say the supply system is failing top to bottom:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const downtown: LocationServiceCopy = {
     },
     {
       q: 'What must a landlord provide on plumbing Downtown?',
-      a: 'ORC 5321.04 (A)(4) requires Ohio landlords to keep plumbing fixtures they furnish in good and safe working order. Residents should report drips and rusty water to management in writing. We replumb buildings, not leases, so disagreements stay between landlord and tenant.',
+      a: 'ORC 5321.04 (A)(4) requires Ohio landlords to keep plumbing fixtures they furnish in good and safe working order. To put that duty to work, residents should report drips and rusty water to management in writing. We replumb buildings, not leases, so disagreements stay between landlord and tenant.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How does an owner tell a building Downtown needs new supply lines?',
-        a: 'Drips across several flats, weak flow up high, amber or yellow water, banging within walls and visible scale on risers. Inside older buildings, several together usually mean galvanized has failed throughout. Tracing the system shows whether the whole building or one branch needs work.',
+        a: 'The signs are drips across several flats, weak flow up high, amber or yellow water, banging within walls and visible scale on risers. Inside older buildings, several of those together usually mean galvanized has failed throughout. Tracing the system then shows whether the whole building or one branch needs work.',
       },
       {
         q: 'Will residents Downtown have water while lines get replaced?',
@@ -52,7 +52,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'What sets the price of replumbing a building Downtown?',
-        a: 'Building size, unit and fixture counts, and whether the owner selects PEX or copper. We never quote by phone. After tracing the system, the owner receives an itemized proposal to approve before work begins. Financing is available.',
+        a: 'The price rests on building size, unit and fixture counts, and whether the owner selects PEX or copper, which is why we never quote by phone. After tracing the system, the owner receives an itemized proposal to approve before work begins, and financing is available.',
       },
     ],
   },

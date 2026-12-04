@@ -35,12 +35,12 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Delhi Hills',
-        body: 'Price comes from fixture count and cable length, and on a slope the route matters, so we measure on the walk. Most jobs use a 12-volt transformer with direct-burial cable sized for the run and sealed splices. The transformer gets a GFCI outlet, a spot clear of drifting snow and spare capacity. A new circuit or line-voltage lights usually need a permit through Inspection Bureau, Inc. (IBI), which we pull where needed.',
+        body: 'Price comes from fixture count and cable length, and on a slope the route the cable takes matters too, so we measure it on the walk. Most jobs use a 12-volt transformer with direct-burial cable sized for the run and sealed splices. That transformer plugs into a GFCI outlet in a spot clear of drifting snow, and it keeps spare capacity for lights you add later. A new circuit or line-voltage lights usually need a permit through Inspection Bureau, Inc. (IBI), which we pull where needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians who plan the lights around your slope with you, seal every connection on direct-burial cable and size the transformer with room to grow. The price is set and approved first.',
+      'Our licensed electricians plan the lights around your slope with you, seal every connection on direct-burial cable, and size the transformer with room to grow so more fixtures can be added later. The price is set and you approve it before any work starts.',
     sharedFaqs: [
       {
         q: 'What does landscape lighting usually cost in Delhi Hills?',

@@ -18,7 +18,7 @@ export const goshen: LocationServiceCopy = {
     },
     {
       q: 'Who handles a sewer backup if I rent my house in Goshen?',
-      a: 'Your landlord. Send a text or letter about it that same day. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the plumbing fixtures they supply in good and safe working order. We fix sewer laterals and stay clear of lease arguments, and we will walk the owner through the footage.',
+      a: 'Your landlord handles it, so send a text or letter about it that same day. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the plumbing fixtures they supply in good and safe working order, and a backed-up sewer falls under that. We fix sewer laterals and stay clear of lease arguments, and once the owner books us, we will walk them through the footage.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'You watch the footage with us, hear whether the fault sits on your side or the public one, and learn what can be cleaned and what must be renewed. Licensed plumbers agree the flat price first.',
+      'You watch the camera footage with us, hear whether the fault sits on your side or the public one, and learn which parts of the line can be cleaned and which must be renewed. Once that’s clear, our licensed plumbers agree the flat price with you before any work.',
     sharedFaqs: [
       {
         q: 'What should happen first when sewage backs up in Goshen?',

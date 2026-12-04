@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Most furnaces we replace in Clifton sit in the basement of a big pre-Depression house; Census figures place 62.2% of homes at 1939 or earlier. Ducts were laid out for some long-gone coal unit, and the flue is usually the chimney. A condensing furnace exits a side wall in plastic pipe and needs a drain. Much of the rest is apartments: 36.2% of homes are in buildings of ten units or more, where the owner decides. You get the figure first, and the cheaper fix if there is one.',
+    'Most furnaces we replace in Clifton sit in the basement of a big pre-Depression house; Census figures place 62.2% of homes at 1939 or earlier. Their ducts were laid out for some long-gone coal unit and the flue is usually the chimney, so a condensing furnace changes the setup, since it exits a side wall in plastic pipe and needs a drain. Much of the rest is apartments, with 36.2% of homes in buildings of ten units or more, where the owner decides. You get the figure first, and the cheaper fix if there is one.',
   emergencyParagraph:
-    'About 100 nights a year freeze, by NOAA normals, hitting babies, the elderly and the sick hardest. Should a gas odor reach you, go outside and phone the gas company, and don’t touch switches or relight anything. A CO alarm sends you out first. No heat or a cracked heat exchanger usually means a same-day replacement, weekends too, when stocked.',
+    'About 100 nights a year freeze, by NOAA normals, and a dead furnace on those nights hits babies, the elderly and the sick hardest. Even so, safety comes before heat. Should a gas odor reach you, go outside and phone the gas company, and don’t touch switches or relight anything, and if a CO alarm sounds, get out first. When the problem is no heat or a cracked heat exchanger, that usually means a same-day replacement, weekends too, when the furnace is stocked.',
   commonIntro:
     'From Gaslight-era houses near Ludlow Avenue to the larger apartment blocks, these are the signals that a furnace has earned retirement:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Clifton',
-        body: 'We run a heat-loss calculation room by room, since a large Victorian with high ceilings and original windows loses heat very differently from a modern box. The old nameplate often overstated the need, and too big a furnace short-cycles and leaves the far rooms cold. Gas heats 63.8% of homes in Clifton, so most get a gas furnace back; electric units stay electric where no gas line runs. Radiator houses on a boiler should keep the boiler. Venting, the gas line and the ducts get checked, we pull the mechanical permit, and the old furnace leaves on our truck.',
+        body: 'We run a heat-loss calculation room by room, since a large Victorian with high ceilings and original windows loses heat very differently from a modern box. The old nameplate often overstated the need, and too big a furnace short-cycles and leaves the far rooms cold. Gas heats 63.8% of homes in Clifton, so most get a gas furnace back, and electric units stay electric where no gas line runs. Radiator houses on a boiler should keep the boiler. Venting, the gas line and the ducts get checked, we pull the mechanical permit, and the old furnace leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in Clifton',

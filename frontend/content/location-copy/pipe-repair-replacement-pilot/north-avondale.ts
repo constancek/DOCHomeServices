@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'Along Rose Hill, Clinton Springs and Reading Road, the housing in North Avondale is mostly from before 1940, and Census figures put the median at 1938. That age means galvanized supply risers scaled half shut and cast-iron stacks rusting at the hubs, whether the building is a big single-family house, a two-family or an apartment block. Close to four in ten households rent, so this page speaks to owners, landlords and tenants, who should tell management first. We quote a fixed price in writing before opening plaster.',
   emergencyParagraph:
-    'A riser that bursts on an upper floor sends water down through every ceiling beneath it until someone reaches the main. Wet plaster can grow mold, which is worst for residents with asthma. Cincinnati’s January low averages about 23°F, and in North Avondale, we get a plumber to most burst lines that same day, weekends no different.',
+    'A riser that bursts on an upper floor sends water down through every ceiling beneath it until someone reaches the main. The wet plaster left behind can grow mold, which is worst for residents with asthma. Winter raises the odds, with Cincinnati’s January low averaging about 23°F, and in North Avondale, we get a plumber to most burst lines that same day, weekends no different.',
   commonIntro:
     'Across North Avondale’s older houses and apartment blocks, failing pipe tends to give these four warnings.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northAvondale: LocationServiceCopy = {
     },
     {
       q: 'My ceiling in North Avondale is wet from the unit above. What should I do?',
-      a: 'Report it to management or the owner in writing, with photos and the time you noticed it. The source is usually a supply connection, a toilet seal or a drain joint upstairs, so the owner arranges the repair. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order.',
+      a: 'Report it to management or the owner in writing, with photos and the time you noticed it. The source is usually a supply connection, a toilet seal or a drain joint in the unit upstairs, so the owner arranges the repair, as Ohio law expects, since ORC 5321.04 (A)(4) requires landlords to keep the plumbing fixtures they supply in good and safe working order.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'When should an old riser in North Avondale be replaced rather than patched?',
-        a: 'When the rust is along the pipe, not at one fitting. A galvanized riser that has narrowed and weeps at several threads, or a stack the camera shows cracked through, gets replaced. One leaking union on otherwise solid pipe is a patch. We put both prices in front of you.',
+        a: 'Replace it when the rust runs along the pipe rather than sitting at one fitting. A galvanized riser that has narrowed inside and weeps at several threads is failing in more than one place, and so is a stack the camera shows cracked through, so those get replaced. One leaking union on otherwise solid pipe is a different case, and a patch there is the sensible fix. We put both prices in front of you so you can compare.',
       },
       {
         q: 'How does a leak repair work in an apartment building in North Avondale?',

@@ -27,15 +27,15 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Turpin Hills',
-        body: 'Polished brass from the 1970s and 1980s still hangs in many houses in Turpin Hills, and retiring it modernizes a home faster than most projects. Should a light fail, swap in a proven bulb, toggle the wall switch and scan the panel. Dimmers older than your LED bulbs can buzz or flicker, so match those too. With the old fixture down, we examine the box, the splices and the ground, and anything outside code gets fixed. The new light is fastened securely, connected and tested from each switch that runs it.',
+        body: 'Polished brass from the 1970s and 1980s still hangs in many houses in Turpin Hills, and retiring it modernizes a home faster than most projects. Before replacing a light that has failed, swap in a proven bulb, toggle the wall switch and scan the panel, and since dimmers older than your LED bulbs can buzz or flicker, match those too. With the old fixture down, we examine the box, the splices and the ground, and anything outside code gets fixed. The new light is fastened securely, connected and tested from each switch that runs it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Turpin Hills',
-        body: 'Sometimes the original builder set a lightweight box exactly where today’s owner wants a heavy chandelier. Anything that weighty needs a box listed for its load, and a fixture that includes fan blades calls for fan-rated support. Most houses here are grounded, though an older one may have a ceiling box with no grounding wire, which we fix before hanging fixtures that need it. A light in a new spot brings new cable, often an extra switch, and a permit in most places around here.',
+        body: 'Sometimes the original builder set a lightweight box exactly where today’s owner wants a heavy chandelier. Anything that weighty needs a box listed for its load, and a fixture that includes fan blades calls for fan-rated support on top of that. Grounding is the other thing we check: most houses here are grounded, though an older one may have a ceiling box with no grounding wire, which we fix before hanging fixtures that need it. Moving a light to a new spot is a bigger job, since it brings new cable, often an extra switch, and a permit in most places around here.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Turpin Hills',
-        body: 'Stores now sell fixtures built around LED bulbs, so a high foyer light glows brightly on modest current, keeps cool and seldom asks for a ladder. In Turpin Hills, roomy kitchens shine with overhead light layered under island pendants. A dining fixture should center on the table, and family rooms look finished when soft ambient light and a focused accent light work together.',
+        body: 'Stores now sell fixtures built around LED bulbs, so a high foyer light glows brightly on modest current, keeps cool and seldom asks for a ladder. The rest of the house is about layering. In Turpin Hills, roomy kitchens shine with overhead light layered under island pendants. A dining fixture should center on the table, and family rooms look finished when soft ambient light and a focused accent light work together.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Light Fixtures',

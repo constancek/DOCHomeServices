@@ -4,7 +4,7 @@ export const mason: LocationServiceCopy = {
   localParagraph:
     'Most Mason houses went up between 1990 and 2009, so the furnace we’re called to is often the one the builder installed, now 17 to 36 years old. Census figures show 60.3% of homes heat with gas and 36.6% with electricity, so we see heat pumps and electric air handlers alongside the gas furnaces. Townhomes add tight closet and attic installs where airflow is the usual problem. We tell you what failed and what it costs before any work begins.',
   emergencyParagraph:
-    'January nights at CVG bottom out around 23F, according to NOAA normals. A Mason house without heat on one of those nights is cold by breakfast. Infants, older parents and anyone recovering from illness handle that worst, and long outages put pipes at risk. Gas furnace or electric heat, we usually repair it the same day you call, weekends included.',
+    'January nights at CVG bottom out around 23F, according to NOAA normals. A house in Mason without heat on one of those nights is cold by breakfast. Infants, older parents and anyone recovering from illness handle that worst, and long outages put pipes at risk. Gas furnace or electric heat, we usually repair it the same day you call, weekends included.',
   commonIntro:
     'Mason is mostly owner-occupied houses and townhomes from the 1990s and 2000s. These furnace calls come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mason: LocationServiceCopy = {
     },
     {
       q: 'My Mason townhome furnace is in a closet. Does that change the repair?',
-      a: 'It can. Closet and attic furnaces have less room around them, so the filter is easy to forget and the return air can be cramped, which makes the furnace overheat and shut off. Change the filter and keep the closet door louvers clear. If it still trips, we check the limit switch and blower.',
+      a: 'It can. Closet and attic furnaces have less room around them, so the filter is easy to forget and the return air can be cramped, which makes the furnace overheat and shut off. Before calling, change the filter and keep the louvers on the closet door clear so the furnace can draw air. If it still trips after that, we check the limit switch and blower, the two parts that react when the return is starved.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before you book, work through the basics. Thermostat set to heat, batteries good. The furnace switch, which looks like an ordinary light switch, flipped on. Breaker set. Filter clean. Furnace door closed tight, because a loose one keeps many units from starting. If the heat comes on, save yourself the visit. Smelling gas changes everything: don’t touch a switch or try to relight, get out of the house, and report it from the driveway. We’re worth calling when the furnace keeps quitting, blows cool, or makes a noise it didn’t make last winter. We inspect, explain, agree a price, and test.',
+        body: 'Before you book, work through the basics. Make sure the thermostat is set to heat with good batteries, the furnace switch, which looks like an ordinary light switch, is flipped on, the breaker is set and the filter is clean. Check that the furnace door is closed tight too, because a loose one keeps many units from starting. If the heat comes on, save yourself the visit. Smelling gas changes everything: don’t touch a switch or try to relight, get out of the house, and report it from the driveway. We’re worth calling when the furnace keeps quitting, blows cool, or makes a noise it didn’t make last winter, and on that visit we inspect, explain, agree a price and test.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mason?',
-        body: 'Judge the furnace itself. A builder-grade unit from the 1990s has put in a lot of winters; one swapped in a few years ago hasn’t. Igniters, inducers and blower motors are usually worth fixing on either. A cracked heat exchanger is not, since it can feed carbon monoxide into the supply air; if the detector goes off, get the family outdoors first. Replacements need a city permit, and we take care of it. In homes on electric heat, a Duke Energy bill climbing in a normal winter often means the backup strips are carrying the house.',
+        body: 'Judge the furnace itself rather than the house. A builder-grade unit from the 1990s has put in a lot of winters, while one swapped in a few years ago hasn’t, yet igniters, inducers and blower motors are usually worth fixing on either. A cracked heat exchanger is not, since it can feed carbon monoxide into the supply air, and if the detector goes off, get the family outdoors first. When the answer is replacement, the job needs a city permit, and we take care of it. Homes on electric heat give a different clue: a Duke Energy bill climbing in a normal winter often means the backup strips are carrying the house.',
       },
     ],
     whyTitle: 'Why Mason Homeowners Call Us',

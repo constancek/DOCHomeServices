@@ -30,7 +30,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Sharonville',
-        body: 'Single-zone means one indoor head working with one condenser; multi-zone hangs several heads from one condenser to cover a group of rooms. We calculate each room’s summer heat gain separately, since an oversized head cycles on and off and leaves a sticky room. Heads go high on the wall with open airflow. The condenser sits on a level pad or bracket, and on a floodplain lot we pay attention to its height. A small opening carries the copper and drain line under a cover, and the system gets a dedicated circuit. It heats too, and most owners keep the gas furnace for deep winter.',
+        body: 'Single-zone means one indoor head working with one condenser; multi-zone hangs several heads from one condenser to cover a group of rooms. We calculate each room’s summer heat gain separately, since an oversized head cycles on and off and leaves a sticky room. Heads go high on the wall with open airflow. The condenser sits on a level pad or bracket, and on a floodplain lot we pay attention to its height. A small opening carries the copper and drain line under a cover, and the system gets a dedicated circuit. Once it is in, it heats as well as cools, though most owners keep the gas furnace for deep winter.',
       },
       {
         title: 'Financing a Mini-Split in Sharonville',

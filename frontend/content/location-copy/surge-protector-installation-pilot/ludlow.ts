@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Along the river in Ludlow, the houses are old, and their age decides where a surge protector can sit. Census figures show three in five went up in 1939 or earlier, which leaves a lot of panels cramped or full by now. Most are lived in by their owners, many of whom have added central air, a newer furnace or a modern kitchen over the years. The cover comes off the panel before we quote, you’ll hear if strips would serve, and the price is settled up front.',
+    'Along the river in Ludlow, the houses are old, and their age decides where a surge protector can sit. Census figures show three in five went up in 1939 or earlier, which leaves a lot of panels cramped or full by now. Most are lived in by their owners, many of whom have added central air, a newer furnace or a modern kitchen over the years. Because those additions have crowded panels that were already old, the cover comes off before we quote, you’ll hear if strips would serve, and the price is settled up front.',
   commonIntro:
     'In Ludlow, where Victorian and early-1900s houses line most streets near Elm Street, these are the signs that bring owners to us.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Ludlow',
-        body: 'Ask around Ludlow and lightning gets the blame, yet the routine wear comes from minor spikes, the grid rerouting power and a fridge or air conditioner lurching on and off. Each one nicks the boards inside furnaces and electronics. A protector at the panel turns that excess voltage away to ground. In an old house in Ludlow that has picked up central air or a newer furnace, it guards that equipment, keeps connected gear going longer, lowers the chance of a fire from a power spike, and backs up any smart thermostat or camera. Storm season in Ludlow gets a little less stressful.',
+        body: 'Ask around Ludlow and lightning gets the blame, yet the routine wear comes from minor spikes, the grid rerouting power and a fridge or air conditioner lurching on and off. Each one nicks the boards inside furnaces and electronics. A protector at the panel turns that excess voltage away to ground. In an old house here that has picked up central air or a newer furnace, it guards that equipment, keeps connected gear going longer, lowers the chance of a fire from a power spike, and backs up any smart thermostat or camera, which makes storm season a little less stressful.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Ludlow',
-        body: 'Plenty of people in Ludlow are better off spending on strips than on us. If you rent, or the electronics you care about fit on one TV stand, a quality plug-in strip or two is the honest answer. A panel unit is worth the money once the house runs central air, a furnace, a newer fridge and range, and a crowd of smart devices. Flicker and breakers that trip often in a house this old might be a loose splice or a worn panel rather than surges, so we rule that out first. A strip from years back that caught a hard surge may have nothing left.',
+        body: 'Plenty of people in Ludlow are better off spending on strips than on us. If you rent, or the electronics you care about fit on one TV stand, a quality plug-in strip or two is the honest answer. A panel unit is worth the money once the house runs central air, a furnace, a newer fridge and range, and a crowd of smart devices. Flicker and breakers that trip often in a house this old might be a loose splice or a worn panel rather than surges, so we rule that out first. Even the strips you have deserve a second look, because one from years back that caught a hard surge may have nothing left.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Ludlow',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I install a whole-home surge protector myself?',
-        a: 'It connects directly inside the electrical panel, and one wrong connection can leave the house unprotected or create a shock or fire hazard. A licensed electrician has to do it to code and test it afterward. Plug-in strips are the part an owner can handle.',
+        a: 'It connects directly inside the electrical panel, where one wrong connection can leave the house unprotected or create a shock or fire hazard. For that reason a licensed electrician has to do it to code and test it afterward, while plug-in strips are the part an owner can handle.',
       },
     ],
   },

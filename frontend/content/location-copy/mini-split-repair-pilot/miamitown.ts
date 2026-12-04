@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Renters fill most homes in Miamitown, and Census figures place roughly six in ten in buildings of five units or more. A failed mini-split here usually travels from tenant to landlord before it reaches us, and the owner or manager is the one who books and approves. The heads we see are mostly in apartments built in the 1980s and 1990s, with some in older houses close to the river. The person paying gets the diagnosis and the flat rate before any part is ordered or replaced.',
   emergencyParagraph:
-    'In Miamitown, an upper-floor apartment climbs past the 86F July normal high the National Weather Service lists once its head quits. Older residents living alone, infants and anyone sick or short of breath are at risk. If water leaks toward the unit below or something smells burnt, shut the breaker off. Most calls get a same-day visit, weekends included.',
+    'In Miamitown, an upper-floor apartment climbs past the 86F July normal high the National Weather Service lists once its head quits, and that heat puts older residents living alone, infants and anyone sick or short of breath at risk. If water leaks toward the unit below or something smells burnt, shut the breaker off. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Apartments account for most of the ductless work we do here, with a handful of older riverside houses mixed in.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Nothing on this list involves opening a cover with tools. Swap the remote’s batteries and pick cool or dry, because fan mode only stirs the air. Look at your apartment’s breaker panel for a tripped switch. Unclip the front of the head, slide out the filters, rinse them and give them time to dry. Leaves piled against an outdoor unit you can reach should be pulled away. If none of that helps, or the head drips, blinks a code or the condenser fan sits still, put it in writing to the landlord. Once booked, we diagnose, quote the owner and test every head.',
+        body: 'Nothing on this list involves opening a cover with tools. Start by swapping the remote’s batteries and picking cool or dry, because fan mode only stirs the air. Then look at your apartment’s breaker panel for a tripped switch. If power is fine, unclip the front of the head, slide out the filters, rinse them and give them time to dry, and pull away any leaves piled against an outdoor unit you can reach. If none of that helps, or the head drips, blinks a code or the condenser fan sits still, put it in writing to the landlord. Once the owner books us, we diagnose, quote the owner and test every head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Miamitown',
-        body: 'Owners with several rentals here want a straight answer on whether a failed head deserves the money. We look at that one system, never the building’s age. Plugged condensate pumps, grimy coils, failed sensors and tired fan motors are repairs, along with control boards that can still be ordered. A burnt-out compressor, a leaking coil or a unit that keeps returning to the work order is where replacement gets priced. For a multi-zone setup with one dead head and aging equipment, both options go to the owner. Our Mini-Split Installation page covers replacements, and we pull the permit where one is needed.',
+        body: 'Owners with several rentals here want a straight answer on whether a failed head deserves the money, so we look at that one system, never the building’s age. Plugged condensate pumps, grimy coils, failed sensors and tired fan motors are repairs, along with control boards that can still be ordered. The bigger failures are a different matter: a burnt-out compressor, a leaking coil or a unit that keeps returning to the work order is where replacement gets priced. For a multi-zone setup with one dead head and aging equipment, both options go to the owner. Our Mini-Split Installation page covers replacements, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Mini-Split Repair',

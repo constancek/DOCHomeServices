@@ -4,7 +4,7 @@ export const dent: LocationServiceCopy = {
   localParagraph:
     'Houses in Dent are young. Census figures put the median year built at 1995, with 42.9% finished in 2000 or later, so a replacement normally reuses ductwork, a pad and a circuit that were planned for cooling. Roughly a quarter of homes sit in buildings of five or more units, where getting equipment in and out, plus owner or association rules, shape the job. Electric heat is common, so the outdoor unit is often a heat pump. If one repair would keep yours going, that price comes first.',
   emergencyParagraph:
-    'Heat waves hit older relatives, babies and anyone with heart or breathing trouble hardest, and July’s normal high is 86F, per the National Weather Service. A hot smell from the condenser, or a breaker that keeps tripping, means leave it off. Weekends included, most calls finish with new equipment running that day if it’s stocked, and otherwise with a plan.',
+    'Heat waves hit older relatives, babies and anyone with heart or breathing trouble hardest, and July’s normal high is 86F, per the National Weather Service. If the condenser gives off a hot smell or the breaker keeps tripping, leave the system off rather than forcing it. Weekends included, most calls finish with new equipment running that day if it’s stocked, and otherwise with a plan for when it will be.',
   commonIntro:
     'Newer houses, townhomes and condo buildings in Dent tend to show these replacement signs:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Dent',
-        body: 'Sizing comes from your house, not the old unit’s data plate. An oversized AC turns on and off quickly, cools rooms unevenly and leaves the air damp, so right-sizing matters more than matching what was there. We measure duct size and leakage, pair the outdoor unit with the indoor coil and furnace or air handler, and confirm clearance around the condenser. For townhomes and condos we settle where the unit can sit before quoting. Electrically heated homes often take a heat pump. The old unit and its refrigerant are removed responsibly.',
+        body: 'Sizing comes from your house, not the old unit’s data plate. An oversized AC turns on and off quickly, cools rooms unevenly and leaves the air damp, so right-sizing matters more than matching what was there. Electrically heated homes often take a heat pump instead. We measure duct size and leakage, pair the outdoor unit with the indoor coil and furnace or air handler, and confirm clearance around the condenser, and for townhomes and condos we settle where the unit can sit before quoting. The old unit and its refrigerant are removed responsibly.',
       },
       {
         title: 'Financing a New AC in Dent',
@@ -46,7 +46,7 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of a new AC in Dent?',
-        a: 'After a look, you get one flat figure built from the capacity your house needs, the choice between AC and heat pump, duct condition, any wiring and access. Replacements in newer houses tend to be simpler than first installs. Financing is offered as well.',
+        a: 'After a look, you get one flat figure built from the capacity your house needs, the choice between AC and heat pump, duct condition, any wiring and access. Replacements in newer houses tend to be simpler than first installs, because the ducts and wiring are already there to work from. Financing is offered as well if you’d rather spread that figure out.',
       },
       {
         q: 'Is my old AC worth fixing in Dent, or is it time to replace it?',

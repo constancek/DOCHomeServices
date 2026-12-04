@@ -31,15 +31,15 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in South Lebanon',
-        body: 'In South Lebanon, plans start with the question of what the room is for, followed by a tape measure on the layout and ceiling height. Recessed fixtures are the usual pick in newer basements, set into the ceiling so the room fills with even light and nothing dangles at head level. LED belongs in that grid, holding full brightness, pulling less power than older bulbs and adding very little warmth underground. We map each position, pull cable, mount, test and confirm code compliance. A single dead light is worth checking first, with a new bulb, the switch, the breaker and the reset on any GFCI.',
+        body: 'In South Lebanon, plans start with the question of what the room is for, followed by a tape measure on the layout and ceiling height. Recessed fixtures are the usual pick in newer basements, set into the ceiling so the room fills with even light and nothing dangles at head level. LED belongs in that grid, holding full brightness, pulling less power than older bulbs and adding very little warmth underground. Once the layout is settled, we map each position, pull cable, mount, test and confirm code compliance. If you already have lights down there and a single one goes dark, check it before anything else: try a new bulb, then the switch, the breaker and the reset on any GFCI.',
       },
       {
         title: 'Basement Lighting Layouts in South Lebanon',
-        body: 'Basements here pull double and triple duty, which is why we layer them. A grid of recessed downlights handles everyday brightness. Accent light around the TV wall or a bar counter gives the media end its own mood. A craft table, a desk or a workbench gets close task light, aimed so hands don’t throw shadows on the work. LED strips along shelving or beneath the stairs keep storage findable. Because many builders left the joists bare, the wiring runs fast, and most of these jobs are complete within a day.',
+        body: 'Basements here pull double and triple duty, which is why we layer them. A grid of recessed downlights handles everyday brightness, while accent light around the TV wall or a bar counter gives the media end its own mood. A craft table, a desk or a workbench gets close task light, aimed so hands don’t throw shadows on the work, and LED strips along shelving or beneath the stairs keep storage findable. Because many builders left the joists bare, the wiring runs fast, and most of these jobs are complete within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in South Lebanon',
-        body: 'Dampness downstairs calls for fixtures listed for damp locations, and the circuit may need ground-fault protection. Builder circuits were often sized for a few lights, so a full plan can overload one. We open the panel, add a circuit where the load says so and quote that piece separately before work. New circuits and ceiling cuts usually mean a permit and an inspection, and we take care of that paperwork when the job needs it.',
+        body: 'Dampness downstairs calls for fixtures listed for damp locations, and the circuit may need ground-fault protection. Capacity is the other concern, because builder circuits were often sized for a few lights and a full plan can overload one. We open the panel, add a circuit where the load says so and quote that piece separately before work. New circuits and ceiling cuts usually mean a permit and an inspection, and we take care of that paperwork when the job needs it.',
       },
     ],
     whyTitle: 'Why Families in South Lebanon Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of basement lighting in South Lebanon?',
-        a: 'Four things decide it. The number of fixtures, the layout, a bare or finished ceiling, and whether the panel needs a fresh circuit. You see one flat rate before any work, and financing is open to qualifying homeowners.',
+        a: 'The number of fixtures, the layout, a bare or finished ceiling, and whether the panel needs a fresh circuit are the four things that decide it. You see one flat rate covering all of that before any work, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How fast can a basement lighting install be finished in South Lebanon?',

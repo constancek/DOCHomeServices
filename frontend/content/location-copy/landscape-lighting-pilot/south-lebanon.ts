@@ -12,7 +12,7 @@ export const southLebanon: LocationServiceCopy = {
     },
     {
       q: 'What should I do with yard lights after the Little Miami floods near South Lebanon?',
-      a: 'National Weather Service flood notes say some riverside homes along South Main, South High and King Avenue take water in their basements when the river crests. Any fixture, splice or transformer that went under should stay switched off until our electrician opens and tests each one.',
+      a: 'Any fixture, splice or transformer that went under should stay switched off until our electrician opens and tests each one. National Weather Service flood notes say some riverside homes along South Main, South High and King Avenue take water in their basements when the river crests, and yard lighting on those lots sits even lower than the basement wiring.',
     },
   ],
   overrides: {

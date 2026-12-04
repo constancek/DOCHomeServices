@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Florence is close to an even split between owners and renters, and Census figures show about four homes in ten are in buildings with two or more units. In an apartment, equipment is the owner’s call. The houses date mostly from the 1950s to the 70s, with a median of 1972, with the dust and damp that older ducts and basements bring. Gas and electric heat are close to even. We test the air before quoting, fix the price first, and tell you if a filter is enough.',
+    'Florence is close to an even split between owners and renters, and Census figures show about four homes in ten are in buildings with two or more units, where the equipment is the owner’s call. The houses date mostly from the 1950s to the 70s, with a median of 1972, and they come with the dust and damp that older ducts and basements bring. Gas and electric heat are close to even here, and we test either kind of system the same way. We check the air before quoting, fix the price first, and tell you if a filter is enough.',
   commonIntro:
     'From the apartment complexes to the streets of 1960s ranches, these are the signs we see most.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For renters and owners alike, equipment helps when a child uses an inhaler, a basement under a 1970s ranch smells like a cellar, winter heat leaves everyone with chapped lips, a tight apartment never seems to air out, or the cat sheds on everything. It won’t help when the filter is matted grey; swap it first. A tabletop purifier often does for one stuffy room. Mold from a dripping pipe or roof stays until that leak is fixed. Gas smells and carbon monoxide alarms are for 911 or the gas company, not an air test. Keep exhaust fans running and vents uncovered.',
+        body: 'For renters and owners alike, equipment helps when a child uses an inhaler, a basement under a 1970s ranch smells like a cellar, winter heat leaves everyone with chapped lips, a tight apartment never seems to air out, or the cat sheds on everything. It won’t help when the filter is matted gray, so swap that first, and for one stuffy room a tabletop purifier often does. Mold from a dripping pipe or roof stays until that leak is fixed, whatever runs in the ductwork. Gas smells and carbon monoxide alarms are for 911 or the gas company, not an air test. Day to day, keep exhaust fans running and vents uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Florence',
-        body: 'Boone County summers are muggy, and a winter of steady heat leaves rooms dry, which apartments with little fresh air feel most. A dehumidifier hooked into the HVAC system dries the summer air and any basement. A humidifier on the furnace or air handler covers the heating months. A whole-home purifier or media filter clears allergens and germs from the air in every ducted room.',
+        body: 'Boone County summers are muggy, and a winter of steady heat leaves rooms dry, which apartments with little fresh air feel most. Each season gets its own fix: a dehumidifier hooked into the HVAC system dries the summer air and any basement, and a humidifier on the furnace or air handler covers the heating months. Year round, a whole-home purifier or media filter clears allergens and germs from the air in every ducted room.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Florence Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Florence, we work for single-house owners and for landlords with whole buildings. Expect licensed, insured technicians who have passed background checks and drug tests, and a flat price you sign off before work.',
+      'In Florence, we work for single-house owners and for landlords with whole buildings, and both get the same standard: licensed, insured technicians who have passed background checks and drug tests, and a flat price you sign off on before work.',
     sharedFaqs: [
       {
         q: 'How much will air quality equipment cost in Florence?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillon Builders put up Dillonvale in the 1940s, and Census figures count roughly three of every four houses here as built from 1940 through 1959. Wire from that era was strung for a few lamps and a radio. Many of these houses may still have two-prong outlets with no ground, and kitchens often share one circuit with other rooms. That doesn’t mean a full rewire. We test, tell you plainly if it’s sound, and you get the scope and flat price on paper before a wall is opened.',
+    'Dillon Builders put up Dillonvale in the 1940s, and Census figures count roughly three of every four houses here as built from 1940 through 1959. Wire from that era was strung for a few lamps and a radio. Many of these houses may still have two-prong outlets with no ground, and kitchens often share one circuit with other rooms. Neither problem automatically means a full rewire. We test, tell you plainly if it’s sound, and you get the scope and flat price on paper before a wall is opened.',
   commonIntro:
     'In the postwar houses off East Galbraith Road in Dillonvale, these signs usually appear first:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Dillonvale',
-        body: 'For a house in Dillonvale, the first benefit is a ground on every circuit. Without one, a fault can energize a metal fixture or appliance, and worn insulation from the 1940s and 1950s adds to the fire risk. Faulty wiring stands among the leading causes of house fires. A rewire removes the damaged wire, adds circuits so nothing overheats, and gives the kitchen dedicated runs for modern appliances. It brings the house to current code, steadies the whole system, and makes room for central air, smart devices and new lighting. Buyers notice updated wiring too, which helps resale value.',
+        body: 'For a house in Dillonvale, the first benefit is a ground on every circuit. Without one, a fault can energize a metal fixture or appliance, and worn insulation from the 1940s and 1950s adds to the fire risk, which matters because faulty wiring stands among the leading causes of house fires. A rewire removes the damaged wire, adds circuits so nothing overheats, and gives the kitchen dedicated runs for modern appliances. With the house brought to current code, the whole system runs steadier and has room for central air, smart devices and new lighting. Buyers notice updated wiring too, so the work helps resale value when the time comes to sell.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Dillonvale',
-        body: 'Test results point the way. In a house in Dillonvale, partial work might mean trading two-prong receptacles for grounded ones, running separate circuits to the kitchen, or fixing a handful of runs that keep failing. Where the original wire has worn out through most of the house, we quote a whole-house rewire next to the partial job, including new breakers, balanced circuits and a panel upgrade only if the panel can’t take the new circuits. A fuse box over sound wire may need only a new panel. Before calling, reset any GFCI and see whether the tripped breaker holds. A single dead outlet usually means only that outlet.',
+        body: 'Test results point the way. In a house in Dillonvale, partial work might mean trading two-prong receptacles for grounded ones, running separate circuits to the kitchen, or fixing a handful of runs that keep failing. Where the original wire has worn out through most of the house, we quote a whole-house rewire next to the partial job, including new breakers, balanced circuits and a panel upgrade only if the panel can’t take the new circuits, while a fuse box over sound wire may need only a new panel. Some problems turn out smaller still, so before calling, reset any GFCI and see whether the tripped breaker holds, because a single dead outlet usually means only that outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Dillonvale',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Old houses set the job in Lockland. By Census figures the village’s median home went up in 1944 and close to half are 1939 or older, so expect loose sashes, cellars that sweat in July and duct runs dragging basement dust upstairs. More than two in five households rent, nearly a quarter of homes sit in buildings of five units or more, and there the landlord picks any equipment. We test before quoting, quote before a wrench turns, and call a dirty filter a dirty filter.',
+    'Old houses set the job in Lockland. By Census figures the village’s median home went up in 1944 and close to half are 1939 or older, so expect loose sashes, cellars that sweat in July and duct runs dragging basement dust upstairs. Who owns the place shapes the work as well, since more than two in five households rent, nearly a quarter of homes sit in buildings of five units or more, and in those the landlord picks any equipment. Whoever makes the decision, we test before quoting, quote before a wrench turns, and call a dirty filter a dirty filter.',
   commonIntro:
     'Here is how poor air tends to announce itself in the older houses and rental units of Lockland.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const lockland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Lockland has plenty of houses where the real culprit is a damp cellar, not the furnace, and our meter shows which before we suggest a thing. Family owned since 1993, we background-check and drug-test every employee.',
+      'Lockland has plenty of houses where the real culprit is a damp cellar, not the furnace, and our meter shows which before we suggest a thing. The people taking those readings work for a company that has been family owned since 1993 and that background-checks and drug-tests every employee.',
     sharedFaqs: [
       {
         q: 'What will indoor air quality work cost me in Lockland?',
@@ -52,7 +52,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Is there a set schedule for changing the furnace filter?',
-        a: 'Not one we’d give you. Pull it and look. Once the pleats have gone grey and you can’t see light through them, it’s done. A dog or cat in the house, or a furnace that hasn’t stopped running all week, will clog one faster than you’d expect.',
+        a: 'Not one we’d give you, because the right timing depends on the house. Pull the filter and look, and once the pleats have gone gray and you can’t see light through them, it’s done. A dog or cat in the house, or a furnace that hasn’t stopped running all week, will clog one faster than you’d expect.',
       },
     ],
   },

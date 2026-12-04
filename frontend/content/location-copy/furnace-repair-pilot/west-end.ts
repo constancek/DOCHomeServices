@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before a West End tenant reports a dead furnace, a short check can save the owner a visit. Set the thermostat to heat and replace weak batteries. Make sure the furnace’s power switch and its breaker are both on. A packed filter or an unlatched furnace door shuts down plenty of units by itself. If warmth returns, no technician is needed. Smell gas? Leave the switches alone, don’t relight anything, and call Duke Energy after you’re out of the building. With a carbon monoxide alarm, clear everyone out first. On genuine breakdowns, we find the fault, explain it to the owner, get the price approved and confirm heat before leaving.',
+        body: 'Before a West End tenant reports a dead furnace, a short check can save the owner a visit. Set the thermostat to heat and replace weak batteries, then make sure the furnace’s power switch and its breaker are both on. A packed filter or an unlatched furnace door shuts down plenty of units by itself. If warmth returns, no technician is needed. If you smell gas, leave the switches alone, don’t relight anything, and call Duke Energy after you’re out of the building. If a carbon monoxide alarm sounds, clear everyone out first. On genuine breakdowns, we find the fault, explain it to the owner, get the price approved and confirm heat before leaving.',
       },
       {
         title: 'Repair or Replace Your Furnace in the West End?',
@@ -38,7 +38,7 @@ export const westEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why West End Landlords and Property Managers Call Us',
     whyParagraph:
-      'West End owners hear in plain words what failed and see a flat price before any work. Tenants open the door to a technician who has cleared a background check and drug test. A fix that doesn’t hold costs nothing.',
+      'West End owners hear in plain words what failed and see a flat price before any work, and the tenants who open the door meet a technician who has cleared a background check and drug test. If the furnace repair doesn’t hold, the fix costs nothing.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in the West End?',

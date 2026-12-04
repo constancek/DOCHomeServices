@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, a basement lighting quote hinges on two things, the ceiling overhead and spare capacity on the circuit. Census figures date the middle house in Mason to 1996, and over half of them rose during the subdivision boom of the 1990s and 2000s. That leaves tall poured basements, some with bare joists still waiting, others drywalled years later around a scatter of builder cans that never followed any plan. Townhomes bring lower basement ceilings. We study the ceiling, test the circuit and name a flat figure before drilling.',
+    'In Mason, a basement lighting quote hinges on two things, the ceiling overhead and spare capacity on the circuit. Census figures date the middle house in Mason to 1996, and over half of them rose during the subdivision boom of the 1990s and 2000s. That leaves tall poured basements, some with bare joists still waiting, others drywalled years later around a scatter of builder cans that never followed any plan. Townhomes are the exception, with lower basement ceilings to plan around. We study the ceiling, test the circuit and name a flat figure before drilling.',
   commonIntro:
     'Around Mason, the basements behind these calls tend to look like one of the following.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mason',
-        body: 'Across Mason, drywalled basements mostly end up with recessed housings, because a flush trim keeps a family room looking finished and throws light across it without a bulky shade dragging the ceiling down. LED goes inside those housings for sound reasons. Brightness stays steady year after year, the power draw is far smaller than incandescent, and an enclosed lower level stays cooler. We begin by asking what happens down there, from movie nights to treadmill sessions, then measure headroom, mark fixture spots, route cable, mount everything, check the output and confirm code compliance. Before calling, swap the bulb and look at the breaker.',
+        body: 'Across Mason, drywalled basements mostly end up with recessed housings, because a flush trim keeps a family room looking finished and throws light across it without a bulky shade dragging the ceiling down. LED goes inside those housings for sound reasons: brightness stays steady year after year, the power draw is far smaller than incandescent, and an enclosed lower level stays cooler. We begin by asking what happens down there, from movie nights to treadmill sessions, then measure headroom, mark fixture spots, route cable, mount everything, check the output and confirm code compliance. If a light you already have down there simply goes out, swap the bulb and look at the breaker before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Mason',
@@ -44,7 +44,7 @@ export const mason: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into a basement lighting quote in Mason?',
-        a: 'Fixture count, layout, an exposed or drywalled ceiling and any added circuit decide the figure. You see one flat number before a tool comes out, and you sign off on it. Qualifying homeowners in Mason can spread that cost through financing.',
+        a: 'Fixture count, layout, whether the ceiling is exposed or drywalled, and any added circuit decide the figure. Once we have seen those, you get one flat number before a tool comes out, and nothing starts until you sign off on it. Qualifying homeowners in Mason can spread that cost through financing.',
       },
       {
         q: 'How many days will our basement lighting job in Mason take?',
@@ -52,7 +52,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'Will a better-lit basement help when we sell our house in Mason?',
-        a: 'Appraisers hardly budge over lighting. Buyers touring a lit, finished basement read it as a real family room, though, not a storage cellar, and that impression sells. If yours is unfinished, light it for your own hobbies and comfort, not for some future listing.',
+        a: 'Not much on the appraisal, since appraisers hardly budge over lighting. Where it helps is the showing: buyers touring a lit, finished basement read it as a real family room rather than a storage cellar, and that impression sells. An unfinished basement is a different case, so if yours is bare, light it for your own hobbies and comfort, not for some future listing.',
       },
     ],
   },

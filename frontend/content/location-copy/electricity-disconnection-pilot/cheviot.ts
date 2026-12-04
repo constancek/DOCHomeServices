@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'Duke Energy Ohio will keep the power off at a house in Cheviot until the fault on the owner’s side is fixed by a licensed electrician and, nearly always, passed by an inspector. We handle both. Census figures date 1,746 of the city’s 3,893 homes to 1939 or earlier, with a median of 1946, so a lot of meter sockets in town have carried load since before the war and show it as heat damage. We find the cause, then quote a flat price on paper before touching it.',
   emergencyParagraph:
-    'A dark house in Cheviot has a cold furnace or silent air conditioner and a stopped sump pump, so each day costs you. Give a meter box sagging from the siding plenty of room. Treat a wire across the yard as live, calling 911 first and the utility after. We reach most of these the same day, weekends too.',
+    'A dark house in Cheviot means a cold furnace or silent air conditioner and a stopped sump pump, so each day without power costs you. While you wait, give a meter box sagging from the siding plenty of room, and treat any wire lying across the yard as live: call 911 first and the utility after. Once the scene is safe, we reach most of these the same day, weekends too.',
   commonIntro:
     'These are the four we meet most often in Cheviot, in older single houses and two-families alike.',
   localFaqs: [
@@ -33,16 +33,16 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Cheviot',
-        body: 'Most tags we see go up in Cheviot over a panel the utility no longer trusts, a ground that was never run, bare conductors, or a socket browned by heat. Red means nobody energises it. Paint over the scorch or tape the wire and the tag still stays put; it lifts after a licensed electrician fixes the real fault and an inspector initials the job. Keep the hanger, because whatever it names is where we start. Leave a pulled or locked meter where it is. Ohio counts meddling with utility metering as a crime, and it would feed current back into gear already ruled unsafe.',
+        body: 'Most tags we see go up in Cheviot over a panel the utility no longer trusts, a ground that was never run, bare conductors, or a socket browned by heat. Red means nobody energizes it. Paint over the scorch or tape the wire and the tag still stays put; it lifts after a licensed electrician fixes the real fault and an inspector initials the job. Keep the hanger, because whatever it names is where we start. Leave a pulled or locked meter where it is, since Ohio counts meddling with utility metering as a crime, and it would feed current back into gear already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Cheviot',
-        body: 'Empty houses in Cheviot, say one between tenants or one whose owner moved on, are handled carefully before power returns, because a prewar panel left idle can hide trouble. A quick inspection clears some. Others end with a new panel, and that call is made once we have opened it up, never halfway through. Refitting old gear and installing a correctly sized new service carry similar labour and permit costs, so both prices go on the quote.',
+        body: 'Empty houses in Cheviot, say one between tenants or one whose owner moved on, are handled carefully before power returns, because a prewar panel left idle can hide trouble. A quick inspection clears some of them. Others end with a new panel, and that call is made once we have opened it up, never halfway through the job. Refitting old gear and installing a correctly sized new service carry similar labor and permit costs, so both prices go on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Disconnection Repair',
     whyParagraph:
-      'A disconnection jumps the queue with us, since it takes the heat and sump pump down. A licensed electrician does the work the utility is holding out for, files the permit, meets the inspector and quotes first.',
+      'A disconnection jumps the queue with us, since it takes the heat and sump pump down with it. A licensed electrician quotes first, then does the work the utility is holding out for, files the permit and meets the inspector.',
     sharedFaqs: [
       {
         q: 'How much does disconnection repair cost in Cheviot?',

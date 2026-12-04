@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Four in five homes in Lower Price Hill are rentals, 82.7% by Census figures, and close to two thirds went up before 1940, in the old streets around State Avenue, West Eighth and Storrs. So a tankless conversion is nearly always a landlord’s project in an old building. Gas units need their own exhaust and heavier pipe, since the chimney already serves the furnace. Electric heat is about as common as gas, and an electric unit can swamp an aged panel. Owners see a flat figure before work.',
   emergencyParagraph:
-    'If water runs from the unit, close the cold valve feeding it, then the gas or breaker. A gas smell means leaving, hands off switches and pilots, and calling the gas company outside. A carbon monoxide alarm means everybody out. With no hot water, babies, older relatives and the ill suffer first. Same day on most calls, weekends too.',
+    'If water runs from the unit, close the cold valve feeding it, then shut off the gas or the breaker. A gas smell means leaving, keeping hands off switches and pilots, and calling the gas company from outside, while a carbon monoxide alarm means everybody out. Losing hot water is hardest on babies, older relatives and the ill, so we reach most calls the same day, weekends too.',
   commonIntro:
     'Most tankless calls we take in Lower Price Hill come from landlords, and they look like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Lower Price Hill',
-        body: 'For an owner, going tankless means water heated as tenants draw it, no closet tank waiting to rust out over a neighbor’s ceiling, and a wall-mounted cabinet that gives back floor. Each apartment needs its own look: how many fixtures its tenants run together, whether gas can be piped there with an exhaust to outside, or whether its panel will carry an electric model. In buildings this old, those can add up fast. Where a one-bedroom is fine on a tank, a tank it should be. Financing, with an instant credit decision on approval, can cover several units at once.',
+        body: 'For an owner, going tankless means water heated as tenants draw it, no closet tank waiting to rust out over a neighbor’s ceiling, and a wall-mounted cabinet that gives back floor. Whether it works depends on the apartment, so each one gets its own look: how many fixtures its tenants run together, whether gas can be piped there with an exhaust to outside, or whether its panel will carry an electric model. In buildings this old, gas runs, venting and panel work can add up fast, and the answer can differ from one unit to the next. Where a one-bedroom is fine on a tank, a tank it should be. For the units that do switch, financing, with an instant credit decision on approval, can cover several at once.',
       },
       {
         title: 'Tankless Water Heater Repair in Lower Price Hill, and When You Don’t Need It',

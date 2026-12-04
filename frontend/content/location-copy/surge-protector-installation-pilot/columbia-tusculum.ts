@@ -31,7 +31,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Columbia-Tusculum',
-        body: 'Not everyone in Columbia-Tusculum should buy one, and we’ll say so. If you rent, or if a television and a laptop are the only pricey electronics, two decent strips cover you. The panel unit is the right buy for an owner running central air, a furnace with its own board, appliances with displays and a houseful of networked things, and the strips stay in service alongside it. One thing to rule out first is frequent flicker or tripping, which often comes from a loose splice or a worn breaker; we look for that before quoting. An old strip that once took a jolt may be used up.',
+        body: 'Not everyone in Columbia-Tusculum should buy one, and we’ll say so. If you rent, or if a television and a laptop are the only pricey electronics, two decent strips cover you. The panel unit is the right buy for an owner running central air, a furnace with its own board, appliances with displays and a houseful of networked things, and the strips stay in service alongside it. Before quoting, we rule out frequent flicker or tripping, which often comes from a loose splice or a worn breaker rather than from surges. The strips themselves get a look too, since an old strip that once took a jolt may be used up.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Columbia-Tusculum',

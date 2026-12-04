@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'In Elsmere, the houses span almost every decade, from pre-war homes to the 19.6% of homes built since 2000, with a 1970 median by Census count. That range shows up in the repairs. In older houses the mini-split was a later fix for a hot upstairs room or a closed-in porch. In newer ones it often serves a bonus room. The city also has 344 mobile homes, where a ductless unit may be the only cooling. Whatever the house, you see the fault and the price before we start.',
   emergencyParagraph:
-    'Northern Kentucky averages roughly 21 days a year at 90F, the National Weather Service says, and a mobile home or attic room with a dead head heats fast. Call if a baby, an older relative or anyone with breathing problems lives there. Water streaming from the indoor unit means switch off its breaker. Most calls are same day, weekends included.',
+    'Northern Kentucky averages roughly 21 days a year at 90F, the National Weather Service says, and a mobile home or attic room with a dead head heats fast. Call if a baby, an older relative or anyone with breathing problems lives there. If water is streaming from the indoor unit, switch off its breaker before you call. Most calls are same day, weekends included.',
   commonIntro:
     'Elsmere has a bit of everything, so the calls vary. These four turn up more than the rest.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to repair a mini-split in Elsmere?',
-        a: 'We quote once the code is read and the fault is found. Unclogging a drain line is a small job, and a new fan motor or a board is larger. A head high in a stairwell or a unit behind a shed adds time. You approve one flat rate before any work.',
+        a: 'We quote once the code is read and the fault is found, because the fault sets the size of the job. Unclogging a drain line is a small job, while a new fan motor or a board is larger, and a head high in a stairwell or a unit behind a shed adds time. Whatever it turns out to be, you approve one flat rate before any work.',
       },
       {
         q: 'Should I repair or replace an old mini-split in Elsmere?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Every home in Day Heights is a detached house, per Census figures, and half were built between 1960 and 1979. The furnace is nearly always downstairs, rarely the original, and sometimes still flued into the masonry chimney the house was built with. That vent path and the heat exchanger are where we slow down. Gas is the main fuel, with oil in a few houses. You know the flat price before we pick up a tool, and if the furnace is in good shape, we tell you.',
+    'Every home in Day Heights is a detached house, per Census figures, and half were built between 1960 and 1979. The furnace is nearly always downstairs, rarely the original, and sometimes still flued into the masonry chimney the house was built with, so that vent path and the heat exchanger are where we slow down. Gas is the main fuel, with oil in a few houses, and we work on whichever one feeds yours. You know the flat price before we pick up a tool, and if the furnace is in good shape, we tell you.',
   commonIntro:
     'Up on the hill in Day Heights, owners tend to book after noticing one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Day Heights',
-        body: 'Most visits here start at the basement stairs and end at the chimney. On the way: the filter, checked and swapped if it’s clogged; the blower, its wheel cleaned and its motor inspected; the thermostat, put through a call for heat; the wiring, tightened. Three safety controls must each prove they work: limit switch, flame sensor, pressure switch. While the burners fire we judge the igniter and flame and look over the heat exchanger for cracks. Then the chimney flue gets checked for draft and anything fallen in. A complete cycle closes it. Repairs are quoted first and only go ahead on your yes.',
+        body: 'Most visits here start at the basement stairs and end at the chimney. Along the way we check the filter and swap it if it’s clogged, clean the blower wheel and inspect its motor, put the thermostat through a call for heat and tighten the wiring. Three safety controls, the limit switch, the flame sensor and the pressure switch, must each prove they work. While the burners fire we judge the igniter and flame and look over the heat exchanger for cracks, and then the chimney flue gets checked for draft and anything fallen in. A complete cycle closes the visit, and any repairs are quoted first and only go ahead on your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,16 +35,16 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Day Heights',
-        body: 'Gas is the main furnace fuel up here, so the visit covers burners, igniter, flame sensor, the gas connection, heat exchanger and the vent. Electricity comes second, a count that includes heat pumps. For an electric furnace we check the heating elements, the sequencers that bring them on in stages, the wiring and the airflow. Tell us which you have when you book, and we bring the right parts.',
+        body: 'Gas is the main furnace fuel up here, so the visit usually covers burners, igniter, flame sensor, the gas connection, heat exchanger and the vent. Electricity comes second, a count that includes heat pumps, and an electric furnace calls for a different check: we look at the heating elements, the sequencers that bring them on in stages, the wiring and the airflow. Tell us which you have when you book, and we bring the right parts.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Book Furnace Maintenance With Us',
     whyParagraph:
-      'Day Heights is almost all owner-occupied houses from the 1950s to the 70s, and that’s the furnace work we know best here. Licensed, insured, background-checked and drug-tested technicians; flat prices you approve; no overtime fees.',
+      'Day Heights is almost all owner-occupied houses from the 1950s to the 70s, and that’s the furnace work we know best here. The technicians who handle it are licensed, insured, background-checked and drug-tested, and every job runs on a flat price you approve, with no overtime fees.',
     sharedFaqs: [
       {
         q: 'What sets the price of a furnace tune-up in Day Heights?',
-        a: 'Three things: fuel, how easy the furnace is to reach, and what the inspection turns up. The tune-up itself is one flat rate, and you approve it before we start. Any repair we find comes with its own price and happens only if you agree to it.',
+        a: 'Three things set it: fuel, how easy the furnace is to reach, and what the inspection turns up. The tune-up itself is one flat rate, and you approve it before we start. Any repair we find comes with its own price and happens only if you agree to it.',
       },
       {
         q: 'How often should I book furnace maintenance in Day Heights?',

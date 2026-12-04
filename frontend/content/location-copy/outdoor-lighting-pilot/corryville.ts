@@ -8,7 +8,7 @@ export const corryville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant book an outdoor light install at a rental in Corryville?',
-      a: 'Not on your own. With nearly every unit in this neighborhood rented, the request goes through whoever owns or manages the building, and they call us. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for supplied electrical fixtures staying in good and safe working order. Lease questions sit outside our trade, though swapping a bulb is fine.',
+      a: 'Not on your own. With nearly every unit in this neighborhood rented, the request goes through whoever owns or manages the building, and they call us. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for keeping supplied electrical fixtures in good and safe working order, which is why the install is theirs to arrange. Swapping a bulb yourself is fine, and lease questions are between you and the landlord rather than part of our trade.',
     },
     {
       q: 'Can you put motion lights on the back lot of a rental in Corryville?',
@@ -31,7 +31,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Corryville',
-        body: 'Most outdoor jobs in Corryville are line-voltage fixtures on the building, at the front entry, the back stairs and the rear lot, and every one needs a wet-location rating, because an indoor fixture hung outside fails in a season or two. Motion and security lights suit a back lot or the alley side. Where a house has a small yard, path or step lights can run low-voltage from a 12-volt transformer. We fit LED fixtures, which use less power and last longer than old bulbs. A tenant with a dead light should try a new bulb and tell management if that fails.',
+        body: 'Most outdoor jobs in Corryville are line-voltage fixtures on the building, at the front entry, the back stairs and the rear lot, and every one needs a wet-location rating, because an indoor fixture hung outside fails in a season or two. Motion and security lights suit a back lot or the alley side. Where a house has a small yard, path or step lights can run low-voltage from a 12-volt transformer. We fit LED fixtures, which use less power and last longer than old bulbs. Before calling about a single dead light, a tenant should try a new bulb and tell management if that fails.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Corryville',
@@ -39,7 +39,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Corryville',
-        body: 'Outdoor lights on older buildings in Corryville may have to come off circuits that already serve several rooms. We check the load first and add a dedicated circuit where the job needs one. Cable is outdoor-rated, connections are sealed and outdoor circuits get GFCI protection, built for about 100 nights a year at or below freezing, per NOAA. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where needed. Pricing comes first.',
+        body: 'Outdoor lights on older buildings in Corryville may have to come off circuits that already serve several rooms, so we check the load first and add a dedicated circuit where the job needs one. The outdoor side is built for about 100 nights a year at or below freezing, per NOAA, with outdoor-rated cable, sealed connections and GFCI protection on every outdoor circuit. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where needed, with pricing settled first.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Corryville Choose Us for Outdoor Lighting',
@@ -56,7 +56,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'Should a rental property in Corryville use line-voltage or low-voltage lights?',
-        a: 'On the building, line-voltage fixtures at the entries, stairs and back lot. In a small yard, low-voltage path and step lights aimed at the ground, fed from a 12-volt transformer, which cost less to run and are safer around tenants and planting than line-voltage on the wall.',
+        a: 'Use line-voltage fixtures on the building, at the entries, stairs and back lot. In a small yard, low-voltage path and step lights aimed at the ground suit better, fed from a 12-volt transformer; they cost less to run and are safer around tenants and planting than line-voltage on the wall.',
       },
     ],
   },

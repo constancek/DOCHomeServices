@@ -12,7 +12,7 @@ export const villaHills: LocationServiceCopy = {
     },
     {
       q: 'Should I replace the original stoop lamp on my house in Villa Hills?',
-      a: 'When it’s pitted, blinks or lets rain into the box behind it, yes. A lot of lamps from the first build were never wet-rated at all. We open the box, look over the conductors, mount a sealed wet-location fixture and prove it out. A dark lamp can also be a burnt bulb or a tripped GFCI, so test those first.',
+      a: 'When it’s pitted, blinks or lets rain into the box behind it, yes, and a lot of lamps from the first build were never wet-rated at all. We open the box, look over the conductors, mount a sealed wet-location fixture and prove it out. If the lamp has simply gone dark, test the bulb and the GFCI first, since a burnt bulb or a tripped GFCI can look just like a failed fixture.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const villaHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of outdoor lighting in Villa Hills?',
-        a: 'The count and style of fixtures, house current or low-voltage, the distance back to a power source, any cable sunk under the lawn, and whether the deck or yard needs a circuit of its own. After the walk you get one flat number, and nothing moves until you approve it. Financing is open to qualifying homeowners.',
+        a: 'The price comes from the count and style of fixtures, whether they run on house current or low-voltage, the distance back to a power source, any cable sunk under the lawn, and whether the deck or yard needs a circuit of its own. We size all of that up on the walk, and afterward you get one flat number; nothing moves until you approve it, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long is the typical outdoor lighting job in Villa Hills?',

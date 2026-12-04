@@ -27,15 +27,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Mount Lookout',
-        body: 'On the older houses in Mount Lookout, the display has plenty to follow, so we start with the architecture. Steep gables and eaves get a crisp outline, front windows get framed, porch columns and railings get wrapped and the steps from the sidewalk get lit. Shade trees and foundation shrubs carry the glow into the yard, and a garland swag with a lit wreath finishes the door. Warm white suits these prewar fronts, color works too, and the look is your call. Runs stay level and gaps balanced. We hang commercial-grade strings, because bargain sets fade or quit before New Year.',
+        body: 'On the older houses in Mount Lookout, the display has plenty to follow, so we start with the architecture. Steep gables and eaves get a crisp outline, front windows get framed, porch columns and railings get wrapped and the steps from the sidewalk get lit. Shade trees and foundation shrubs carry the glow into the yard, and a garland swag with a lit wreath finishes the door. Warm white suits these prewar fronts, though color works too, and the look is your call. Whichever you pick, runs stay level and gaps balanced, and we hang commercial-grade strings, because bargain sets fade or quit before New Year.',
       },
       {
         title: 'Safe Holiday Light Installation in Mount Lookout',
-        body: 'Tall houses on sloping lots are where cold-weather ladder work turns dangerous, and our crew does every bit of it so your household doesn’t. We meet on site first, plan the design and agree the price. Then we hang it, and most homes are a single day. Every anchor is fastened to ride out wind and winter storms without scarring trim. Ice on the shingles makes roof work unsafe, and the first freeze typically lands near October 25, going by National Weather Service normals. Dates thin out from November, so reserve early.',
+        body: 'Tall houses on sloping lots are where cold-weather ladder work turns dangerous, and our crew does every bit of it so your household doesn’t. We meet on site first to plan the design and agree the price, then we hang it, and most homes take a single day. Every anchor is fastened to ride out wind and winter storms without scarring trim. Timing matters because ice on the shingles makes roof work unsafe, and the first freeze typically lands near October 25, going by National Weather Service normals. Dates thin out from November, so reserve early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Lookout',
-        body: 'Eaves plus mature trees can swamp one circuit, so we divide the draw among several before anything is hung, guard every outside run with GFCI and join everything with weather-rated fittings. If a stretch goes black, tap the GFCI reset and check the breaker, and unplug any string with a cracked socket. We come back for mid-season fixes, and teardown is dated when you sign up.',
+        body: 'Eaves plus mature trees can swamp one circuit, so we divide the draw among several before anything is hung, guard every outside run with GFCI and join everything with weather-rated fittings. Even so, a stretch can go black during the season; if it does, tap the GFCI reset and check the breaker, and unplug any string with a cracked socket. We come back for mid-season fixes, and teardown is dated when you sign up.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Holiday Lighting',

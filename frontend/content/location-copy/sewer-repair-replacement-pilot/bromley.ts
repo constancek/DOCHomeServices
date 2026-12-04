@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Bromley',
-        body: 'Moving soil and age cause most damage in Bromley. Low, damp ground swells and shrinks with the seasons, and across decades that can crack an old clay seam, shove a length out of line or sink it into a dip that holds sewage. Prewar cast iron has had ample time to rust inward, and its rough bore snags tissue and fat. Roots still find any open seam. A badly broken piece may cave in completely. Because each needs a separate fix, our camera goes in before we price anything.',
+        body: 'Moving soil and age cause most damage in Bromley. Low, damp ground swells and shrinks with the seasons, and across decades that can crack an old clay seam, shove a length out of line or sink it into a dip that holds sewage. Prewar cast iron has had ample time to rust inward, and its rough bore snags tissue and fat. On top of either problem, roots still find any open seam, and a badly broken piece may cave in completely. Because each of those needs a separate fix, our camera goes in before we price anything.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Bromley',
@@ -37,7 +37,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Bromley',
-        body: 'In Bromley, roughly half the houses went up before 1940, so filming every couple of years makes sense, as does a look before a purchase and after any repeat backup. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, and an original pipe under these houses has used its full span. Scheduled cleanouts stop silt, grease and soap from collecting in low spots.',
+        body: 'In Bromley, roughly half the houses went up before 1940, and clay often lasts 50 to 60 years and cast iron 50 to 75 years, so an original pipe under these houses has used its full span. With pipe that old, filming every couple of years makes sense, as does a look before a purchase and after any repeat backup. Between those camera checks, scheduled cleanouts stop silt, grease and soap from collecting in the low spots of the line.',
       },
     ],
     whyTitle: 'Why Riverside Homeowners in Bromley Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How much might sewer pipe repair cost in Bromley?',
-        a: 'The figure follows cause and scope, a short section or an entire pipe, and guessing by phone helps no one. After filming, you get one firm price in writing, and nothing starts without your approval. Financing is available through a brief application.',
+        a: 'The figure follows cause and scope, whether that’s a short section or an entire pipe, so guessing by phone helps no one. After filming the line, you get one firm price in writing, and nothing starts without your approval. Financing is available through a brief application.',
       },
       {
         q: 'Can tree roots crack an older sewer pipe in Bromley?',

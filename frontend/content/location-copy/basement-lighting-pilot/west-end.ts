@@ -12,7 +12,7 @@ export const westEnd: LocationServiceCopy = {
     },
     {
       q: 'Which party handles basement lighting in a rented rowhouse in the West End?',
-      a: 'The owner handles it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they furnish safe and working. We sort out wiring and stay out of leases. A renter can put in a new bulb, but changes to fixtures, circuits or the ceiling wait for the owner’s go-ahead and booking.',
+      a: 'The owner handles it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they furnish safe and working, and since we sort out wiring and stay out of leases, our work starts with them. A renter can put in a new bulb, but changes to fixtures, circuits or the ceiling wait for the owner’s go-ahead and booking.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'How long will lighting a rowhouse basement take?',
-        a: 'One day is the norm for most. Bare joists are fastest. A covered ceiling we have to fish above or open, or a new circuit pulled back to the panel, takes more time, and we tell you which you’re facing at the quote.',
+        a: 'One day is the norm for most rowhouse basements, and bare joists are the fastest of all because the cable runs in the open. A covered ceiling we have to fish above or open, or a new circuit pulled back to the panel, takes more time, and we tell you which you’re facing at the quote.',
       },
       {
         q: 'Does basement lighting help when selling or renting in the West End?',

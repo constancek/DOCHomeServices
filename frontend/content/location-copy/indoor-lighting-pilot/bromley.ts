@@ -27,15 +27,15 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Bromley',
-        body: 'Pre-war houses were lit for a different routine, so in Bromley, our plan starts with the rooms your family uses most. Kitchens need focused light over the worktop, since a center globe leaves you chopping in your own shade. A parlor or front room is gentler with ambient light overhead and a sconce or lamp for accent. Bedrooms and baths get fixtures that match their character, and a staircase gets light at its top and bottom. The cellar wants an even spread. When a lamp quits, try a new bulb, check its switch and peek at the breakers first.',
+        body: 'Pre-war houses were lit for a different routine, so in Bromley, our plan starts with the rooms your family uses most. Kitchens need focused light over the worktop, since a center globe leaves you chopping in your own shade. A parlor or front room is gentler with ambient light overhead and a sconce or lamp for accent. Bedrooms and baths get fixtures that match their character, a staircase gets light at its top and bottom, and the cellar wants an even spread. If one of the old lamps quits in the meantime, try a new bulb, check its switch and peek at the breakers first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Bromley',
-        body: 'Overhead boxes in houses from before the war frequently lack a grounding conductor, which narrows the fixtures they can safely carry. Wall boxes generally lack the white return wire, so connected switches won’t power up. Either can be fixed, and both are smarter to learn about before buying fixtures. We look at how each room is used, map out the runs, install and test. When a room needs rewiring or a dedicated circuit, we explain why and give the cost before starting, and we arrange the permit whenever one applies. Every splice is made to today’s code. Renters need the owner’s go-ahead first.',
+        body: 'Overhead boxes in houses from before the war frequently lack a grounding conductor, which narrows the fixtures they can safely carry, and wall boxes generally lack the white return wire, so connected switches won’t power up. Either can be fixed, and both are smarter to learn about before buying fixtures. Our work starts with how each room is used, then we map out the runs, install and test, with every splice made to today’s code. When a room needs rewiring or a dedicated circuit, we explain why and give the cost before starting, and we arrange the permit whenever one applies. If you rent, the owner’s go-ahead comes first.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Bromley',
-        body: 'Many old glass globes in Bromley still hold incandescent bulbs. LED fixtures draw less power and outlast those bulbs, which suits a kitchen or front room that stays lit through long evenings. They also spare you trips up a ladder over a staircase, where reaching a bulb is awkward at best. We can convert the whole house in one plan.',
+        body: 'Many old glass globes in Bromley still hold incandescent bulbs. LED fixtures draw less power and outlast those bulbs, which suits a kitchen or front room that stays lit through long evenings. They also spare you trips up a ladder over a staircase, where reaching a bulb is awkward at best. Rather than replacing the globes one room at a time, we can convert the whole house in one plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Indoor Lighting',

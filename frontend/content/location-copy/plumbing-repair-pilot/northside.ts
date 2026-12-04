@@ -4,7 +4,7 @@ export const northside: LocationServiceCopy = {
   localParagraph:
     'Northside calls us mostly for toilets, faucets and drips that have worked their way into a plaster ceiling. Census figures date more than half its homes to 1939 or earlier, so many still run on patched fittings and original valves. Two-families and apartment buildings fill much of the rest, which is why a drip upstairs so often ends up in somebody else’s kitchen. We pinpoint the worn part, then quote one fixed price for your yes.',
   emergencyParagraph:
-    'Water from a cracked toilet hose or an overflowing bowl upstairs in a two-family heads for the downstairs ceiling, and the stain spreads fast. Grandparents slip on wet boards. Twist the main shutoff closed. After the usual October 25 first frost, lines in exterior walls can ice up. Most get fixed the same day, Saturdays and Sundays too.',
+    'Water from a cracked toilet hose or an overflowing bowl upstairs in a two-family heads for the downstairs ceiling, and the stain spreads fast, while the wet boards it leaves are easy for grandparents to slip on. Twist the main shutoff closed before anything else. Winter brings its own version of this: after the usual October 25 first frost, lines in exterior walls can ice up and split. Most get fixed the same day, Saturdays and Sundays too.',
   commonIntro:
     'Old singles, two-families and bigger apartment blocks sit side by side around Hamilton and Spring Grove Avenues, and these warnings show up in all of them:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Northside',
-        body: 'A seep beneath an old tub or behind a toilet in a two-family usually stays secret until the neighbor downstairs mentions a bulge in the paint. Over months, one such seep can pour away tens of thousands of gallons, rot subflooring and breed mold inside the cavity. Our plumbers shut fixtures off one at a time and use a moisture meter, so the access hole lands on the culprit the first time. After the fix, we pressurize the line again and watch it, then tell you which plaster or drywall needs patching.',
+        body: 'A seep beneath an old tub or behind a toilet in a two-family usually stays secret until the neighbor downstairs mentions a bulge in the paint. Over months, one such seep can pour away tens of thousands of gallons, rot subflooring and breed mold inside the cavity, so finding it without opening more wall than needed is the whole job. Our plumbers shut fixtures off one at a time and use a moisture meter to narrow it down, which puts the access hole on the culprit the first time. After the fix, we pressurize the line again and watch it, then tell you which plaster or drywall needs patching.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Northside',
-        body: 'Grit in an aerator starves a single tap. Rust narrowing the incoming line starves the whole house, and treating that as a faucet problem wastes your money. Likewise, hair caught in a bathroom trap differs from a blockage further along the drain, and we check which before clearing anything. Balancing pressure between floors and an occasional checkup visit keep homes in Northside from booking the same fix twice.',
+        body: 'Grit in an aerator starves a single tap, but rust narrowing the incoming line starves the whole house, and treating that as a faucet problem wastes your money. In the same way, hair caught in a bathroom trap differs from a blockage further along the line, and we check which before clearing anything. Once the real cause is fixed, balancing pressure between floors and an occasional checkup visit keep homes in Northside from booking the same fix twice.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who chase a drip back to the reason it started. Before a single tool comes out, you get the diagnosis and one fixed number to approve, and most visits wrap up the day you phone.',
+      'Our licensed plumbers chase a drip back to the reason it started instead of just stopping it. Before a single tool comes out, you get the diagnosis and one fixed number to approve. In Northside, most visits wrap up the day you phone.',
     sharedFaqs: [
       {
         q: 'Which household plumbing jobs do you take on in Northside?',

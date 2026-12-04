@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Most of the housing in Amelia is from the last thirty years. Census figures put the typical home at 1995, and over two in five went up after 2000, so panels often still have open slots. That makes the yard the bigger question, meaning where the tub sits and how much trench the conduit needs. Most homes here heat with electricity, and that load counts against spa capacity. Renters and townhome owners need sign-off first. We size the panel against the tub’s spec and quote before any digging.',
+    'Most of the housing in Amelia is from the last thirty years. Census figures put the typical home at 1995, and over two in five went up after 2000, so panels often still have open slots. That makes the yard the bigger question: where the tub sits and how much trench the conduit needs to reach it. Capacity still needs a check, though, because most homes here heat with electricity, and that load counts against what the panel can give a spa. Renters and townhome owners need sign-off before anything is planned. We size the panel against the tub’s spec and quote before any digging.',
   commonIntro:
     'From the newer cul-de-sacs to the older blocks along Main Street, these are the things that bring a spa wiring call in Amelia.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Amelia',
-        body: 'Spas in Amelia tend to land on back patios, decks or the small yards behind townhomes. Out there the wiring faces rain, ice and summer sun, so we use outdoor-rated boxes and fittings and conduit sealed against moisture. The shutoff stays in sight of the tub without crowding it, and nearby metal gets bonded. Townhome owners should clear the plan with the association first. Each install is inspected.',
+        body: 'Spas in Amelia tend to land on back patios, decks or the small yards behind townhomes. Out there the wiring faces rain, ice and summer sun, so we use outdoor-rated boxes and fittings and conduit sealed against moisture. The shutoff stays in sight of the tub without crowding it, and nearby metal gets bonded. If you own a townhome, clear the plan with the association before we start, and once the work is in, each install is inspected.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Amelia Choose Us for Hot Tub Wiring',
@@ -44,7 +44,7 @@ export const amelia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of hot tub wiring in Amelia?',
-        a: 'The panel’s free space and spare capacity, the distance out to the tub, and whether the panel has to be upgraded first. We look before quoting, then give you a flat number to approve. Qualifying homeowners can finance it.',
+        a: 'The price rests on the panel’s free space and spare capacity, the distance out to the tub, and whether the panel has to be upgraded first. We look before quoting, then give you a flat number to approve, and qualifying homeowners can finance it.',
       },
       {
         q: 'Is hot tub wiring a one-day job in Amelia?',

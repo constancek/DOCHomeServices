@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, sewage backing up is as often a whole-building headache as a single-house one. Just over half of households rent and about two in five homes stand in buildings of two or more units, by Census figures, so lots of apartments empty through one outlet pipe. The median house was built in 1972, old enough for roots and sags. Owners, landlords, managers and tenants are all welcome here, and renters report to management. The owner signs off on a set figure on paper before we start.',
+    'In Florence, sewage backing up is as often a whole-building headache as a single-house one. Just over half of households rent and about two in five homes stand in buildings of two or more units, by Census figures, so lots of apartments empty through one outlet pipe. The median house was built in 1972, old enough for roots and sags in that shared line. Owners, landlords, managers and tenants are all welcome to call, though renters should report to management, because the owner signs off on a set figure on paper before we start.',
   emergencyParagraph:
-    'Sewage climbing out of a drain spreads germs, so steer kids and pets away. Ask the people in your unit to stop flushing and leave the faucets off. Where the water keeps rising and the incoming shutoff can be reached without risk, turn it. Most backup calls in Florence get a plumber that day, Saturdays and Sundays too.',
+    'Sewage climbing out of a drain spreads germs, so steer kids and pets away, and ask the people in your unit to stop flushing and leave the faucets off so nothing more goes down the line. Where the water keeps rising and the incoming shutoff can be reached without risk, turn it. Most backup calls in Florence get a plumber that day, Saturdays and Sundays too.',
   commonIntro:
     'Around Florence, in apartment blocks and houses alike, these clues point past one clogged drain to the sewer line itself.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Florence',
-        body: 'Inside the apartment blocks around Florence, kitchen fat is the prime suspect, because many units pour it into one outlet where it cools and stacks up until the pipe shuts. Houses from the 1960s and 1970s lean more toward roots worming into lateral joints, or a dip where standing water collects solids. Older pipe may split or drop in, and cabling can’t reopen a section that has dropped. Sometimes the plug sits in the public sewer, off the property entirely, and we say so before anyone spends money. Different causes, different work, which is why filming comes first.',
+        body: 'Inside the apartment blocks around Florence, kitchen fat is the prime suspect, because many units pour it into one outlet where it cools and stacks up until the pipe shuts. Houses from the 1960s and 1970s lean more toward roots worming into lateral joints, or a dip where standing water collects solids. Older pipe may split or drop in, and cabling can’t reopen a section that has dropped. Sometimes the plug sits in the public sewer, off the property entirely, and we say so before anyone spends money. Each of those causes takes different work, which is why filming comes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Florence',

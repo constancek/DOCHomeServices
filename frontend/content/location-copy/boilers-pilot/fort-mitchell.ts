@@ -4,13 +4,13 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'Most Fort Mitchell homes run forced air, and Census figures put the median home at 1971. The boilers we work on are in the older neighborhoods along Dixie Highway, such as Beechwood and Fort Mitchell Heights, where houses date from the 1890s to the 1920s, and in some older apartment buildings. If your home has ducts and floor vents, our furnace team is the better call. For radiator systems, we find the fault and price it before any work starts.',
   emergencyParagraph:
-    'A Fort Mitchell boiler that fails on a January night, when lows average about 23F (NOAA normals, CVG), is hard on babies, older relatives and anyone ill. In a building on one boiler, every unit goes cold at once, and radiator piping can freeze if it lasts. Most no-heat calls get a technician the same day, weekends included.',
+    'A boiler in Fort Mitchell that fails on a January night, when lows average about 23F (NOAA normals, CVG), is hard on babies, older relatives and anyone ill. In a building on one boiler, every unit goes cold at once, and if the outage lasts, radiator piping can freeze. Most no-heat calls get a technician the same day, weekends included.',
   commonIntro:
     'Fort Mitchell boiler calls come from the older Dixie Highway neighborhoods and from apartment buildings heated by one boiler. The usual ones:',
   localFaqs: [
     {
       q: 'I rent in Fort Mitchell and my radiators are cold. Who fixes the boiler?',
-      a: 'The owner or manager, so tell them first and keep it in writing. Some Fort Mitchell rentals are in buildings where one boiler heats every unit, and only management can book that repair. If they book us, we come out the same day on most calls. We fix boilers, not leases.',
+      a: 'The owner or manager fixes it, so tell them first and keep it in writing. Some rentals in Fort Mitchell are in buildings where one boiler heats every unit, and only management can book that repair. If they book us, we come out the same day on most calls. We fix boilers, not leases.',
     },
     {
       q: 'Do Fort Mitchell’s historic districts limit what I can do with my boiler?',
@@ -29,16 +29,16 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Start with what you can check in a Fort Mitchell home. Turn the thermostat up and confirm it is on heat, and check that the switch by the boiler is on. Use a radiator key on any radiator cold along the top, and afterward, read the pressure gauge; a hot water boiler that is low needs water added. If that works, skip the call. If the building’s boiler has a service contract with another company, they come first. Book us if the pressure won’t stay up, a radiator valve leaks, you hear kettling, or the flame looks yellow. A carbon monoxide alarm means everyone leaves, then you call 911.',
+        body: 'Start with what you can check in a Fort Mitchell home. Turn the thermostat up and confirm it is on heat, and check that the switch by the boiler is on. Use a radiator key on any radiator cold along the top, then read the pressure gauge, since a hot water boiler that is low needs water added. If that works, skip the call. If the building’s boiler has a service contract with another company, they come first. Book us if the pressure won’t stay up, a radiator valve leaks, you hear kettling, or the flame looks yellow. A carbon monoxide alarm means everyone leaves, then you call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Fort Mitchell?',
-        body: 'Read the boiler label for its install date; a 1920s Fort Mitchell house could easily be on a much newer boiler. Igniters, pumps, zone valves and expansion tanks are the repairs we make most. A leaking section or heat exchanger, or a boiler you have had repaired for several winters running, is when we quote replacement beside the repair. For homeowners and building owners, a yearly visit before the heat goes on takes 60 to 90 minutes: we check pressure and the expansion tank, test the safety controls, look over the burner and flue, find leaks and bleed the radiators.',
+        body: 'Read the boiler label for its install date, because a 1920s Fort Mitchell house could easily be on a much newer boiler, and the boiler’s age is what guides the decision. Igniters, pumps, zone valves and expansion tanks are the repairs we make most. A leaking section or heat exchanger, or a boiler you have had repaired for several winters running, is when we quote replacement beside the repair. A yearly visit before the heat goes on keeps more boilers in the repair column, and for homeowners and building owners alike it takes 60 to 90 minutes: we check pressure and the expansion tank, test the safety controls, look over the burner and flue, find leaks and bleed the radiators.',
       },
     ],
     whyTitle: 'Why Fort Mitchell Homeowners and Landlords Call Us',
     whyParagraph:
-      'Of Fort Mitchell homes, 41.7% are rented, so a good share of our boiler calls come from landlords. Every technician we send is licensed, insured, background-checked and drug-tested, and the flat-rate price is approved before work.',
+      'Of Fort Mitchell homes, 41.7% are rented, so a good share of our boiler calls come from landlords. Whoever owns the house, every technician we send is licensed, insured, background-checked and drug-tested, and the flat-rate price is approved before work.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Fort Mitchell?',

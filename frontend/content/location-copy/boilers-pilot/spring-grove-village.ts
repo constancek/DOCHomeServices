@@ -14,7 +14,7 @@ export const springGroveVillage: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family in Spring Grove Village and the radiators are cold. Who pays?',
-      a: 'If the landlord controls the boiler, it’s the landlord’s repair. As a Cincinnati neighborhood, Spring Grove Village falls under the city rule: 70F indoors once it stays under 60F outside for 24 hours. Tell the landlord in writing. We fix boilers, not leases.',
+      a: 'If the landlord controls the boiler, it’s the landlord’s repair. As a Cincinnati neighborhood, Spring Grove Village falls under the city rule, which calls for 70F indoors once it stays under 60F outside for 24 hours. Tell the landlord in writing so the request is on record. We fix boilers, not leases, so the landlord is the one who books us.',
     },
   ],
   overrides: {

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Mount Repose is mostly owner-occupied detached houses, 85.6% by Census figures, and its biggest building years were 1960 to 1979. The furnace usually sits downstairs and has been replaced at least once since the house was new. So a tune-up is a straight check of filter, blower, burners and safety controls, plus a closer look at the vent where it still runs into an original chimney. Gas heats nearly half the homes. You approve a flat price first, and we’ll say so if the furnace is fine.',
+    'Mount Repose is mostly owner-occupied detached houses, 85.6% by Census figures, and its biggest building years were 1960 to 1979. The furnace usually sits downstairs and has been replaced at least once since the house was new. So a tune-up is a straight check of filter, blower, burners and safety controls, and because gas heats nearly half the homes, it includes a closer look at the vent where it still runs into an original chimney. You approve a flat price first, and we’ll say so if the furnace is fine.',
   commonIntro:
     'In Mount Repose, homeowners along State Route 28 and the side streets book a tune-up after one of these:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mount Repose',
-        body: 'Gas is the leading heating fuel in Mount Repose, so most tune-ups mean the burners, igniter and flame sensor, the gas connection, the heat exchanger and the venting. A large share of homes heat with electricity as well, a number that also includes heat pumps. On an electric furnace we test the heating elements and sequencers, inspect the wiring, and confirm the blower moves enough air over the elements.',
+        body: 'Gas is the leading heating fuel in Mount Repose, so most tune-ups mean the burners, igniter and flame sensor, the gas connection, the heat exchanger and the venting. A large share of homes heat with electricity as well, a number that also includes heat pumps, and those houses get a different checklist. On an electric furnace we test the heating elements and sequencers, inspect the wiring, and confirm the blower moves enough air over the elements.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Book Furnace Maintenance With Us',
@@ -48,7 +48,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'When is the best time for furnace maintenance in Mount Repose?',
-        a: 'Each fall, once a year. Normal first freeze comes around October 25, according to the National Weather Service. A slot in September or early October lets us handle any part we flag before the furnace is running through every night.',
+        a: 'Once a year, each fall. The National Weather Service puts the normal first freeze around October 25, so a slot in September or early October lets us handle any part we flag before the furnace is running through every night.',
       },
       {
         q: 'Can I maintain my own furnace between visits?',

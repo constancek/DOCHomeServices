@@ -16,7 +16,7 @@ export const millville: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Millville. Can the stoop light get fixed?',
-      a: 'Put the request to your landlord in writing. ORC 5321.04 (A)(4) has Ohio landlords keep the electrical fixtures they supply in good and safe working order. We wire lights, not leases, so the owner okays and books any new fixture or yard lighting, and you can still change a bulb.',
+      a: 'Put the request to your landlord in writing, since ORC 5321.04 (A)(4) has Ohio landlords keep the electrical fixtures they supply in good and safe working order. We wire lights, not leases, so the owner okays and books any new fixture or yard lighting, though you can still change a bulb without asking.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Millville',
-        body: 'A 1950s ranch or a 1960s cape here usually takes two kinds of lighting. Hardware fixed to the walls is line-voltage, covering fixtures at the front and kitchen doors, one at the corner facing the drive, and motion or security heads. Gear out on the lot is low-voltage, fed from a 12-volt transformer, with markers for the walk and drive edge, step lights and a soft glow over the patio. Rain hits all of it, so each fixture needs a wet-location rating, because indoor ones last a season or two outside. LED throughout. If an old fixture quits, try a new bulb, its switch, the breaker and the timer.',
+        body: 'A 1950s ranch or a 1960s cape here usually takes two kinds of lighting. Hardware fixed to the walls is line-voltage, covering fixtures at the front and kitchen doors, one at the corner facing the drive, and motion or security heads. Gear out on the lot is low-voltage, fed from a 12-volt transformer, with markers for the walk and drive edge, step lights and a soft glow over the patio. Rain hits all of it, so each fixture needs a wet-location rating, because indoor ones last a season or two outside, and we use LED throughout. When an old fixture quits, try a new bulb, its switch, the breaker and the timer before replacing it.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Millville',

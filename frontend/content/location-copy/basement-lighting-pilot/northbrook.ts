@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Northbrook',
-        body: 'In Northbrook, recessed trims are usually the pick once a family decides the basement deserves better light. Set flush, they light the room evenly and remove the bulky fixtures that make a ceiling seem lower. LED fits these rooms well, keeping steady brightness, drawing less power than the old incandescent bulbs and staying cool in a closed lower level. Our work starts with how the room gets used, then ceiling height and floor plan, where each trim goes and how the cable runs, followed by installation, testing and a code check. If one light dies, check the bulb, the switch and any tripped GFCI before calling.',
+        body: 'In Northbrook, recessed trims are usually the pick once a family decides the basement deserves better light. Set flush, they light the room evenly and remove the bulky fixtures that make a ceiling seem lower. LED fits these rooms well, keeping steady brightness, drawing less power than the old incandescent bulbs and staying cool in a closed lower level. Our work starts with how the room gets used, then ceiling height and floor plan, where each trim goes and how the cable runs, followed by installation, testing and a code check. Once it’s in, if one light dies, check the bulb, the switch and any tripped GFCI before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Northbrook',
@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Northbrook',
-        body: 'Where a lower level in this part of Colerain Township gets damp along the floor or walls, damp-rated housings go in, and the run may need GFCI protection. Builders back then rarely expected a treadmill, a second freezer and a home theater on one basement breaker. The panel shows whether yours is overloaded, and any dedicated line it needs comes with a written price first. Inspection Bureau, Inc. (IBI) handles electrical permits in the township, and we file them.',
+        body: 'Where a lower level in this part of Colerain Township gets damp along the floor or walls, damp-rated housings go in, and the run may need GFCI protection. Load is the other question, since builders back then rarely expected a treadmill, a second freezer and a home theater on one basement breaker. The panel shows whether yours is overloaded, and any dedicated line it needs comes with a written price first. Inspection Bureau, Inc. (IBI) handles electrical permits in the township, and we file them.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Can basement lighting in Northbrook be installed in a day?',
-        a: 'In most cases, yes. Most installs are done within a day, and a big fixture list or a long, narrow room stretches it toward evening. Bare joists are fastest, a tile grid is close behind, and drywall that has to be opened adds the most time.',
+        a: 'In most cases, yes, the job is done within a day, though a big fixture list or a long, narrow room stretches it toward evening. The ceiling makes the biggest difference: bare joists are fastest, a tile grid is close behind, and drywall that has to be opened adds the most time.',
       },
       {
         q: 'Is basement lighting a good investment for resale in Northbrook?',

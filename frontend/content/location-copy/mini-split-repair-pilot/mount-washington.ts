@@ -4,7 +4,7 @@ export const mountWashington: LocationServiceCopy = {
   localParagraph:
     'By Census figures, only 11.4% of the housing in Mount Washington is older than 1940. Most of it went up after World War II and through the 1970s, with furnace ducts laid out for the main floor. That is why a ductless head usually lives in a half-story bedroom under the roof, a basement rec room or a later addition. Renters hold 40.6% of homes, so for apartments and many condos the owner or association signs off. We name the fault and its cost before any tools come out.',
   emergencyParagraph:
-    'On about 21 days a year the hill reaches 90F, by National Weather Service counts, and rooms under the roof take the worst of it. If a grandparent, a baby or someone with breathing trouble sleeps in one, call. We come the same day on most calls, weekends too. A leak below means flip the breaker off.',
+    'On about 21 days a year the hill reaches 90F, by National Weather Service counts, and rooms under the roof take the worst of it. If a grandparent, a baby or someone with breathing trouble sleeps in one, call us; we come the same day on most calls, weekends too. If the unit is leaking onto the room below, flip its breaker off while you wait.',
   commonIntro:
     'On this side of town, mini-splits usually cool the rooms the original furnace never kept comfortable, and these problems come up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A quick round of checks can save the trip. Put new batteries in the remote and confirm the screen says cool, heat or dry, not the fan symbol. Power reaches the system through a panel breaker and a disconnect on the wall by the outdoor unit, and both should be on. The head’s filters come out by hand and rinse under a tap. After an outage, rest the system at the breaker briefly. A drip, frost on the copper in July, a still outdoor fan or a code that keeps coming back means book us. We check, price, get your go-ahead and test every head.',
+        body: 'A quick round of checks can save the trip. Put new batteries in the remote and confirm the screen says cool, heat or dry, not the fan symbol, since fan mode only moves air around. Power reaches the system through a panel breaker and a disconnect on the wall by the outdoor unit, and both should be on. While you are at the indoor head, its filters come out by hand and rinse under a tap. After an outage, rest the system at the breaker briefly so it can restart cleanly. If none of that helps, or you see a drip, frost on the copper in July, a still outdoor fan or a code that keeps coming back, book us. We check the system, price the repair, get your go-ahead and test every head before we leave.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mount Washington',

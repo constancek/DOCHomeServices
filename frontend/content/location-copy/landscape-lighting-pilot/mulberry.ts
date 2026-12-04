@@ -35,7 +35,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mulberry',
-        body: 'The price arrives first, worked out from fixture count and cable footage. Most work is low-voltage from a 12-volt transformer with spare capacity, on a GFCI outlet above where plows and shovels pile snow. Burial-rated cable and watertight joints replace twist caps that corrode in damp soil. A line-voltage fixture or a new circuit usually needs a permit, which Clermont County Permit Central issues for Miami Township, and we pull it where needed.',
+        body: 'The price arrives first, worked out from fixture count and cable footage. Most of that work is low-voltage from a 12-volt transformer with spare capacity, plugged into a GFCI outlet set above where plows and shovels pile snow. Underground, burial-rated cable and watertight joints replace twist caps that corrode in damp soil. A line-voltage fixture or a new circuit usually needs a permit, which Clermont County Permit Central issues for Miami Township, and we pull it where needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Mulberry Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'What do Clermont County winters do to yard lighting?',
-        a: 'Not much, with proper parts. NOAA counts about 100 nights a year at or below freezing at CVG. Burial cable, wet-rated fixtures and sealed joints take that in stride. The weak points are indoor connectors used in soil and transformers where plowed snow piles up.',
+        a: 'Not much, as long as the parts are right. NOAA counts about 100 nights a year at or below freezing at CVG, and burial cable, wet-rated fixtures and sealed joints take that freeze and thaw in stride. Trouble shows up at the weak points instead: indoor connectors that someone used in soil, and transformers mounted where plowed snow piles up against them.',
       },
     ],
   },

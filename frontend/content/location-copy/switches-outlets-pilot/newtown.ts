@@ -4,7 +4,7 @@ export const newtown: LocationServiceCopy = {
   localParagraph:
     'Newtown has two housing stocks, and outlet work differs between them. Around a fifth of homes predate 1940; they were wired for a few receptacles per room, so cords and strips fill the gaps and two-slot ungrounded outlets hang on. Most of the rest is much newer, with a median of 1989 in Census figures, and owners there mainly ask for GFCI protection, USB receptacles or an added circuit. Testing comes before any quote, you hear plainly when a reset solves it, and the price is settled first.',
   emergencyParagraph:
-    'In Newtown, treat these as urgent. A cover plate that’s gone brown, a switch that buzzes and smells like a hot iron, a shock off a lamp, and a breaker that won’t hold all qualify. Shut that circuit off only from dry floor. If there’s smoke, leave and phone 911. Most get a visit the same day, weekends too.',
+    'In Newtown, treat these as urgent: a cover plate that’s gone brown, a switch that buzzes and smells like a hot iron, a shock off a lamp, or a breaker that won’t hold. Each one points to heat or current where it shouldn’t be, so shut that circuit off, but only while standing on a dry floor. If there’s smoke, leave and phone 911. Most of these calls get a visit the same day, weekends too.',
   commonIntro:
     'Older streets and newer subdivisions bring different calls in Newtown, but these four lead.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const newtown: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Newtown. Can I book you for a dead outlet?',
-      a: 'Call your landlord, since arranging and paying for wiring repairs falls to the owner. Under Ohio law, ORC 5321.04 (A)(4), a landlord has to keep the electrical fixtures that came with the rental working and safe. Meanwhile, nothing stops you pushing a GFCI reset button or putting a tripped breaker back. We fix outlets, not leases.',
+      a: 'Call your landlord first, since arranging and paying for wiring repairs falls to the owner. Under Ohio law, ORC 5321.04 (A)(4), a landlord has to keep the electrical fixtures that came with the rental working and safe. While you wait, nothing stops you pushing a GFCI reset button or putting a tripped breaker back, and either one may bring the outlet back. Past that, the repair sits with the owner; we fix outlets, not leases.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Newtown',
-        body: 'Inside a GFCI, a sensing coil checks that whatever current goes out comes back. A shortfall means another path, and if that path is a person, the receptacle has to cut power immediately, and it does. Moisture isn’t what it reacts to, although moisture is behind most trips. Code calls for GFCIs in garages, basements, bathrooms, kitchens and outdoors. In Newtown, older houses tend to lack them in the kitchen and basement, while newer ones skip them on the patio or in a finished lower level. USB receptacles help at a desk, a nightstand or the kitchen island.',
+        body: 'Inside a GFCI, a sensing coil checks that whatever current goes out comes back. A shortfall means the current has found another path, and if that path is a person, the receptacle has to cut power immediately, and it does. Moisture isn’t what it reacts to, although moisture is behind most trips, which is why code calls for GFCIs in garages, basements, bathrooms, kitchens and outdoors. In Newtown, older houses tend to lack them in the kitchen and basement, while newer ones skip them on the patio or in a finished lower level, so we look for gaps in both. When we’re swapping receptacles anyway, USB versions help at a desk, a nightstand or the kitchen island.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Newtown',
@@ -37,7 +37,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Newtown',
-        body: 'Before any outlet is added in Newtown, the panel and the wiring that will feed it get a meter on them. A box with no free space or older runs that shouldn’t be stretched get explained, and Home Rewiring or a panel swap under Electrical Panel Replacement shows up as its own line beside the outlets. The decision is yours. Everything meets code, and if a permit is required, we file it and meet the inspector.',
+        body: 'Before any outlet is added in Newtown, the panel and the wiring that will feed it get a meter on them, because a new outlet is only as sound as what supplies it. A box with no free space or older runs that shouldn’t be stretched get explained, and Home Rewiring or a panel swap under Electrical Panel Replacement shows up as its own line beside the outlets, so the decision is yours. Everything meets code, and if a permit is required, we file it and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Switches and Outlets',

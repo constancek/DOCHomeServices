@@ -31,11 +31,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent for asthma or allergies in the family, a flooded basement that never lost its smell, January air that zaps you at every doorknob, a sealed new build where yesterday’s air hangs around, a shedding pet, or dust back in two days. It’s money wasted on a choked filter, which a new one may solve, or on one airless bedroom, which a portable unit can handle. Seepage feeding mold gets stopped first. Smelling gas or hearing a carbon monoxide alarm means an emergency, not an appointment with us. Run kitchen and bath exhaust fans while cooking and showering.',
+        body: 'Equipment is money well spent for asthma or allergies in the family, a flooded basement that never lost its smell, January air that zaps you at every doorknob, a sealed new build where yesterday’s air hangs around, a shedding pet, or dust back in two days. It’s money wasted on a choked filter, which a new one may solve, or on one airless bedroom, which a portable unit can handle. Where seepage is feeding mold, that water gets stopped first, since the mold returns as long as the wall stays wet. Smelling gas or hearing a carbon monoxide alarm means an emergency, not an appointment with us. For everyday steam and cooking odors, run kitchen and bath exhaust fans while cooking and showering.',
       },
       {
         title: 'Humidity and Filtration for Homes in Oakley',
-        body: 'Ohio Valley humidity soaks the summer, and the furnace bakes it out of winter air. In a basement in Oakley, a dehumidifier hooked to the system keeps mildew from taking hold over the summer. A humidifier at the furnace evens out dry heating-season air. A media filter or whole-home purifier on the return traps dander and mold spores before the blower sends them to the bedrooms.',
+        body: 'Ohio Valley humidity soaks the summer, and the furnace bakes it out of winter air, so a house in Oakley needs help in both directions. In the basement, a dehumidifier hooked to the system keeps mildew from taking hold over the summer, and a humidifier at the furnace evens out dry heating-season air. A media filter or whole-home purifier on the return then traps dander and mold spores before the blower sends them to the bedrooms.',
       },
     ],
     whyTitle: 'Why Residents and Owners in Oakley Choose Us for Indoor Air Quality',

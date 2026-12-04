@@ -4,7 +4,7 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'In Sharonville, the worst plumbing days often follow a downpour. Mill Creek cuts through the city, and city officials count roughly a fifth of properties inside the FEMA floodplain, so storm water shoving back up a floor drain, or a sump pump that quits mid-storm, tops our list here. Housing leans to the 1960s through the 1990s, split between detached houses and sizable apartment complexes, plus some mobile homes. Our plumber stops what is flooding first and holds the repair until you approve a fixed price.',
   emergencyParagraph:
-    'A bursting line above a finished room, or wastewater pooling around a floor drain where kids play, does more harm with each hour. By NOAA normals the area logs about 100 freezing nights, enough chances for a hose-bib line or an outside-wall pipe to crack open. Most addresses in Sharonville see our plumber before the day wraps up, Sunday included.',
+    'A bursting line above a finished room, or wastewater pooling around a floor drain where kids play, does more harm with each hour. Cold makes these calls common here, since by NOAA normals the area logs about 100 freezing nights, enough chances for a hose-bib line or an outside-wall pipe to crack open. Most addresses in Sharonville see our plumber before the day wraps up, Sunday included.',
   commonIntro:
     'Floodplain lots near the creek, big apartment complexes and blocks of later-built detached houses give Sharonville a particular mix of plumbing calls.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Sharonville',
-        body: 'Storms bring the second wave of calls. On low ground in the city, a heavy rain can shove sewage up a floor drain or into a tub, and when the sink, toilet and shower all gurgle and slow together, the main is blocked. We open it, then camera the line if the clog returns. Water heaters get their share too. A tank seeping at the base or a house gone cold gets a repair, or a replacement tank or tankless unit fitted on the same visit. Running toilets and a sudden pressure collapse are on our list as well. Safety comes before the lasting repair.',
+        body: 'Storms bring the second wave of calls. On low ground in the city, a heavy rain can shove sewage up a floor drain or into a tub, and when the sink, toilet and shower all gurgle and slow together, the main is blocked. We open it, then camera the line if the clog returns. Water heaters bring their share of calls too: a tank seeping at the base or a house gone cold gets a repair, or a replacement tank or tankless unit fitted on the same visit. Running toilets and a sudden pressure collapse are on our list as well. Whatever the problem, we make the house safe first and then do the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Sharonville',

@@ -29,11 +29,11 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Delhi Hills',
-        body: 'In a house that heats with electricity, a new panel gives the heat the capacity it needs without starving everything else. You can run the heat, the dryer and the oven on a January evening without the main breaker going. There’s room for what families here add now, such as an EV charger, a hot tub or a finished lower level. Each circuit gets a clear label. And since most homes in Delhi Hills are owner-occupied and kept for years, a current panel means fewer problems later and a cleaner report when you sell.',
+        body: 'In a house that heats with electricity, a new panel gives the heat the capacity it needs without starving everything else, so you can run the heat, the dryer and the oven on a January evening without the main breaker going. It also leaves room for what families here add now, such as an EV charger, a hot tub or a finished lower level, and each circuit gets a clear label. Since most homes in Delhi Hills are owner-occupied and kept for years, a current panel means fewer problems later and a cleaner report when you sell.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Delhi Hills',
-        body: 'With electric heat in the picture, we load-test before deciding. A heat breaker that has weakened and trips under load, a lug that has overheated from years of heavy current, or one bad circuit can be repaired alone. A panel already maxed out by the heat, one with burn marks on the bus, or one using breakers no longer made is better replaced. Each option gets a price, and the call is yours. To rule out the simple stuff, reset the breaker once to see if it stays, and hunt down any tripped GFCI in a bath, kitchen, garage or outside outlet.',
+        body: 'With electric heat in the picture, we load-test before deciding between repair and replacement. A heat breaker that has weakened and trips under load, a lug that has overheated from years of heavy current, or one bad circuit can be repaired alone. A panel already maxed out by the heat, one with burn marks on the bus, or one using breakers no longer made is better replaced. Each option gets a price, and the call is yours. Before you phone, rule out the simple stuff: reset the breaker once to see if it stays, and hunt down any tripped GFCI in a bath, kitchen, garage or outside outlet.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Delhi Hills',
@@ -42,7 +42,7 @@ export const delhiHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Electric heat on a 1970s panel is a regular job for us in Delhi Hills and across Delhi Township. Our licensed, insured electricians give one flat price before work, with no overtime fees.',
+      'Electric heat on a 1970s panel is a regular job for us in Delhi Hills and across Delhi Township, and the electricians who take it on are licensed and insured. You get one flat price before work, and a weekend replacement carries no overtime fee.',
     sharedFaqs: [
       {
         q: 'How much does a panel replacement cost in Delhi Hills?',

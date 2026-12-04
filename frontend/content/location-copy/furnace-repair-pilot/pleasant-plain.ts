@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain has almost no piped gas, so the furnace here is usually oil or electric. Census figures put 41.8% of homes on fuel oil and 43.3% on electricity, and nearly every house in the village dates from before 1960. An oil furnace needs its nozzle, filter and burner kept clean, and an electric furnace fails at its elements or controls. Ductwork in these older houses was added over time, so airflow problems are common. We find the fault, then you get a price before we start.',
+    'Pleasant Plain has almost no piped gas, so the furnace here is usually oil or electric. Census figures put 41.8% of homes on fuel oil and 43.3% on electricity, and nearly every house in the village dates from before 1960. An oil furnace needs its nozzle, filter and burner kept clean, while an electric furnace fails at its elements or controls. Ductwork in these older houses was added over time, so airflow problems are common too. Whatever the cause, we find the fault, then you get a price before we start.',
   emergencyParagraph:
-    'Pleasant Plain is a small village of older houses, and a furnace that stops overnight is hardest on babies, older relatives and anyone who is ill. NOAA normals at CVG show about 100 nights a year at or below freezing, so pipes are at risk too. We repair oil and electric furnaces, usually the same day, weekends included.',
+    'Pleasant Plain is a small village of older houses, and a furnace that stops overnight is hardest on babies, older relatives and anyone who is ill. The cold works on the house as well: NOAA normals at CVG show about 100 nights a year at or below freezing, so pipes are at risk too. We repair oil and electric furnaces, usually the same day, weekends included.',
   commonIntro:
     'Pleasant Plain houses mostly heat with oil or electricity, not gas. These are the furnace problems we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Check the basics first: the thermostat set to heat with fresh batteries, the furnace switch on, the breaker, a clean filter and the furnace door latched. On an oil furnace, look at the tank gauge too. If one of those was the problem, you don’t need us. If a carbon monoxide alarm goes off or you see soot around the burner, get everyone outside first. In a house on gas, a gas smell means touching no switches, relighting nothing, leaving and calling the gas company from the yard. Call us when the burner keeps locking out. We inspect, get your OK on a flat price and test the heat after.',
+        body: 'Check the basics first: the thermostat set to heat with fresh batteries, the furnace switch on, the breaker, a clean filter and the furnace door latched, and on an oil furnace, the tank gauge too. If one of those was the problem, you don’t need us. Safety comes before any troubleshooting, though: if a carbon monoxide alarm goes off or you see soot around the burner, get everyone outside first, and in a house on gas, a gas smell means touching no switches, relighting nothing, leaving and calling the gas company from the yard. Call us when the burner keeps locking out, and we inspect, get your OK on a flat price and test the heat after.',
       },
       {
         title: 'Repair or Replace Your Furnace in Pleasant Plain?',

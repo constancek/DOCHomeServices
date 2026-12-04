@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has grown fast along Alexandria Pike since 2000, and its yards show it. Census figures put the median home at 1999, so most lots are subdivision yards with mulched beds hugging the foundation, saplings staked in the lawn and no outdoor light past the pair the builder hung by the door. Many homes are attached townhouses, whose common grounds fall to the association. We tour the yard with you, plot each fixture and settle a flat price.',
+    'Cold Spring has grown fast along Alexandria Pike since 2000, and its yards show it. Census figures put the median home at 1999, so most lots are subdivision yards with mulched beds hugging the foundation, saplings staked in the lawn and no outdoor light past the pair the builder hung by the door. Many homes are attached townhouses, where the common grounds fall to the association, so the plan covers the part of the yard that is yours. We tour it with you, plot each fixture and settle a flat price.',
   commonIntro:
     'In Cold Spring, subdivision lots start out nearly bare, and owners tend to want the same four things fixed first.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Cold Spring',
-        body: 'Fixture count and cable length set the price. Most systems here are low-voltage, fed by a 12-volt transformer we mount with spare capacity on a GFCI-protected outlet, away from the side of the house where snow drifts deepest. Each run gets direct-burial cable sized to it, and each joint gets a sealed splice. Line-voltage fixtures or a new circuit may need a permit, and we pull it whenever one applies.',
+        body: 'Fixture count and cable length set the price, and both depend on how the system is laid out. Most systems here are low-voltage, fed by a 12-volt transformer we mount with spare capacity on a GFCI-protected outlet, away from the side of the house where snow drifts deepest. Each run gets direct-burial cable sized to it, and each joint gets a sealed splice. Line-voltage fixtures or a new circuit may need a permit, and we pull it whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'What do landscape lights need to survive winters in Cold Spring?',
-        a: 'Sealed joints above all, since frozen, wet ground cracks cheap connectors and lets water into twist-ons. Add direct-burial cable, wet-location fixtures and a transformer with reserve capacity sitting where snow can’t bury it. NOAA puts the January low at CVG near 23°F.',
+        a: 'Sealed joints above all, since frozen, wet ground cracks cheap connectors and lets water into twist-ons, and NOAA puts the January low at CVG near 23°F. Add direct-burial cable, wet-location fixtures and a transformer with reserve capacity sitting where snow can’t bury it.',
       },
     ],
   },

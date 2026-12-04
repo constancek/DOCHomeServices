@@ -48,7 +48,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'What makes new LED bulbs buzz in a house in Greendale?',
-        a: 'Nearly always the dimmer. One designed for filament bulbs expects a far heavier load, and LEDs on it whine, flicker or dim unevenly. Plenty of postwar houses here still have that type on the wall. A dimmer rated for LED is a small job and usually stops the noise.',
+        a: 'Nearly always the dimmer. One designed for filament bulbs expects a far heavier load, and LEDs on it whine, flicker or dim unevenly. Plenty of postwar houses here still have that type on the wall, and swapping it for a dimmer rated for LED is a small job that usually stops the noise.',
       },
       {
         q: 'Which color temperature should I choose for rooms in Greendale?',

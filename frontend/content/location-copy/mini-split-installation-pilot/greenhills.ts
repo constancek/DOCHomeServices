@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills was laid out by the federal government as a Greenbelt town in the 1930s, and Census figures put its median home at 1955, once postwar houses filled in around the first townhomes. Those original units have no basements, and some tuck their mechanicals into a crawl space, which leaves nowhere to snake a new duct. A head on an upstairs wall avoids the problem. With 34.2% of homes rented, owners decide there. Your price is fixed before drilling, and we’ll say if ductless is the wrong call.',
+    'Greenhills was laid out by the federal government as a Greenbelt town in the 1930s, and Census figures put its median home at 1955, once postwar houses filled in around the first townhomes. Those original units have no basements, and some tuck their mechanicals into a crawl space, which leaves nowhere to snake a new duct. A head on an upstairs wall avoids the problem. About 34.2% of homes are rented, and in those the owner decides. Either way, your price is fixed before drilling, and we’ll say if ductless is the wrong call.',
   commonIntro:
     'In the original row townhomes of Greenhills and the postwar houses around them, these are the usual starting points:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Greenhills, and Where It Doesn’t',
-        body: 'In Greenhills, the case for ductless comes down to construction. With no basement and sometimes only a crawl space, the original townhomes give ducts little room, so a head on the wall reaches rooms a duct can’t. The postwar houses bring the other common jobs, such as a sunroom, an addition or a hot upstairs. Where central air works and one bedroom is warm, we first check the register, filter and duct, since that costs less. A room in use a few weeks a summer can keep its window unit. If the central system is failing, AC Installation & Replacement may suit better. We price every option.',
+        body: 'In Greenhills, the case for ductless comes down to construction. With no basement and sometimes only a crawl space, the original townhomes give ducts little room, so a head on the wall reaches rooms a duct can’t. The postwar houses bring the other common jobs, such as a sunroom, an addition or a hot upstairs. Not every warm room calls for new equipment, though. Where central air works and one bedroom runs warm, we first check the register, filter and duct, since that costs less, and a room in use only a few weeks a summer can keep its window unit. At the other end, if the central system itself is failing, AC Installation & Replacement may suit better. Whichever way the house points, we price every option.',
       },
       {
         title: 'Choosing the Right Mini-Split in Greenhills',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Crawl spaces, shared row walls and historic review are what we plan around in Greenhills. Our technicians are screened with background checks and drug tests and carry licenses and insurance. The business has been in one family since 1993.',
+      'Crawl spaces, shared row walls and historic review are what we plan around in Greenhills, and the technicians doing that work are licensed, insured and screened with background checks and drug tests. The business has been in one family since 1993.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost for a home in Greenhills?',

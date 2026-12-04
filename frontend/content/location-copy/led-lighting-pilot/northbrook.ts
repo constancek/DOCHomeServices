@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Northbrook',
-        body: 'A light-emitting diode turns current straight into light inside a semiconductor, skipping the hot filament an incandescent bulb relied on. Less heat means less wasted power, a smaller draw on the meter and lamps that go many times longer between changes. In Northbrook, our process runs from a walk-through of the room to suggested fixtures and positions, a plan for the connections, the install itself, a brightness check and a code check. Strip LED along shelves gives accent light, and recessed LED evens out a rec room. For a light that just went dark, try another bulb and look at the breaker.',
+        body: 'A light-emitting diode turns current straight into light inside a semiconductor, skipping the hot filament an incandescent bulb relied on. Less heat means less wasted power, a smaller draw on the meter and lamps that go many times longer between changes. In Northbrook, our process runs from a walk-through of the room to suggested fixtures and positions, a plan for the connections, the install itself, a brightness check and a code check. Strip LED along shelves gives accent light, and recessed LED evens out a rec room. If an existing light has just gone dark rather than needing an upgrade, try another bulb and look at the breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Northbrook',
@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Northbrook',
-        body: 'Kitchens want light that’s crisp and bright, and 3000K fits there and in a bathroom. Ask for high-CRI lamps over the counters so a steak looks cooked and not grey. In the garage, 4000K and above is fine for spotting a dropped bolt, but that cool tone is too stark for a living room, which needs warmth. Dimmers help in a rec room used for films.',
+        body: 'Kitchens want light that’s crisp and bright, and 3000K fits there and in a bathroom. Over the counters, ask for high-CRI lamps so a steak looks cooked and not gray. The garage can go cooler, since 4000K and above is fine for spotting a dropped bolt, but that cool tone is too stark for a living room, which needs warmth. In a rec room used for films, dimmers let you bring the light down when the movie starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price for LED in Northbrook?',
-        a: 'The LED fixtures are a small part now, so labour and wiring drive it. A kitchen strip that needs a feed, recessed housings, an added circuit or a dimmer that has to come out all count. One flat figure is quoted first, built from fixture count, install difficulty and the lighting type. Qualifying homeowners can use financing.',
+        a: 'The LED fixtures themselves are a small part of the cost now, so labor and wiring drive it. A kitchen strip that needs a feed, recessed housings, an added circuit or a dimmer that has to come out all add to that side. We quote one flat figure first, built from fixture count, install difficulty and the lighting type, and qualifying homeowners can use financing.',
       },
       {
         q: 'Why are my LED lights flickering when I dim them?',
@@ -52,7 +52,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'What colour temperature works best in a kitchen or a garage?',
-        a: 'In the kitchen, aim for crisp light near 3000K and pick high-CRI lamps so food colours stay true. A garage or workshop handles cool light, 4000K and above. Bedrooms and living rooms do better with something warmer. A dimmer suits any room that changes pace over the evening.',
+        a: 'In the kitchen, aim for crisp light near 3000K and pick high-CRI lamps so food colors stay true while you cook. A garage or workshop handles cool light, 4000K and above, while bedrooms and living rooms do better with something warmer. A dimmer suits any room that changes pace over the evening.',
       },
     ],
   },

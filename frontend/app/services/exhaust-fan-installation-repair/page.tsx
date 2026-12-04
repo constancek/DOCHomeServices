@@ -35,10 +35,10 @@ const installSigns = [
 ];
 
 const process = [
-  { lead: 'Evaluate the Space', text: 'We assess the size of the bathroom and identify current airflow concerns. Proper fan capacity is critical for effectively removing moisture.' },
-  { lead: 'Select the Right Fan', text: 'Not all fans are equal. Choosing the correct airflow rating ensures the system supports indoor air quality and prevents excess humidity from lingering.' },
+  { lead: 'Evaluate the Space', text: 'We assess the size of the bathroom and identify current airflow concerns, because a fan only removes moisture effectively if its capacity matches the room.' },
+  { lead: 'Select the Right Fan', text: 'Not all fans are equal, and the difference that matters most is airflow. Choosing the correct airflow rating for the room ensures the system supports indoor air quality and keeps excess humidity from lingering.' },
   { lead: 'Safe Electrical Installation', text: 'Our licensed electricians complete all wiring to local building codes, with secure connections that are safe for daily use.' },
-  { lead: 'Proper Exterior Venting', text: 'Venting matters as much as the fan itself. We confirm ductwork vents outdoors, not into attic spaces, to reduce the risk of mold and mildew.' },
+  { lead: 'Proper Exterior Venting', text: 'Venting matters as much as the fan itself, because a fan that dumps moist air into the attic only moves the problem somewhere else. We confirm the ductwork vents outdoors, not into attic spaces, to reduce the risk of mold and mildew.' },
   { lead: 'Testing & Final Inspection', text: 'Before finishing, we test airflow, confirm quiet operation, and check that the system is securely mounted and properly sealed.' },
 ];
 
@@ -55,10 +55,10 @@ const benefits = [
 
 
 const faqs = [
-  { q: 'Can you repair noisy exhaust fans?', a: 'Yes. Fan noise usually comes from a worn motor, a loose mount, or built-up debris. We diagnose the source and either repair it or recommend a replacement if the motor is failing.' },
+  { q: 'Can you repair noisy exhaust fans?', a: 'Yes. Fan noise usually comes from a worn motor, a loose mount, or built-up debris, and each of those calls for a different fix, so we diagnose the source first. A loose mount or a clogged housing can usually be repaired, and if the motor is failing, we recommend a replacement.' },
   { q: 'Do you offer financing for exhaust fan installation and repair?', a: 'Yes. We offer financing for qualifying homeowners and explain pricing clearly so you understand the scope of work before the project begins.' },
-  { q: 'Can I install a bathroom exhaust fan myself?', a: 'We do not recommend it. Installation involves electrical wiring and proper exterior venting, and a licensed electrician ensures the fan is safe, to code, and actually vented outdoors rather than into the attic.' },
-  { q: 'Why isn’t my bathroom exhaust fan removing moisture?', a: 'The most common reasons are a fan that is undersized for the room, ductwork that vents into the attic instead of outdoors, a clogged duct, or a weak or worn motor. We check all of these.' },
+  { q: 'Can I install a bathroom exhaust fan myself?', a: 'We do not recommend it. Installation involves electrical wiring and proper exterior venting, and both have to be right, so a licensed electrician ensures the fan is safe, to code, and actually vented outdoors rather than into the attic.' },
+  { q: 'Why isn’t my bathroom exhaust fan removing moisture?', a: 'The most common reasons are a fan that is undersized for the room, ductwork that vents into the attic instead of outdoors, a clogged duct, or a weak or worn motor. Since more than one can be at work in the same bathroom, we check all of these before recommending a fix.' },
   { q: 'How long does exhaust fan installation take?', a: 'A standard replacement usually takes a couple of hours. A brand-new installation that requires running new ductwork and exterior venting takes longer, and we will give you a clear estimate up front.' },
 ];
 
@@ -113,12 +113,14 @@ export default function ExhaustFanPage() {
             Local Exhaust Fan Installation Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Exhaust fan work across {site.serviceArea} usually means a bathroom fan that runs but leaves
-            the mirror fogged. The cause is most often a fan too small for the room, a duct that dumps
-            into the attic instead of outdoors, a clogged duct or a worn motor. Attic venting matters
-            most, since that moisture soaks into insulation and framing. A newer fan in a sound housing
-            often needs only a motor or switch. We trace the airflow and quote the fix before cutting
-            into a ceiling.
+            Exhaust fan work across {site.serviceArea} usually means a bathroom fan that runs
+            but leaves the mirror fogged. The cause is most often a fan too small for the room,
+            a duct that dumps into the attic instead of outdoors, a clogged duct or a worn
+            motor. Of those, attic venting matters most, since that moisture soaks into
+            insulation and framing. Finding which of those it is matters, because the fix isn’t
+            always a new fan: a newer fan in a sound housing often needs only a motor or switch.
+            So we trace the airflow from the grille to wherever the duct ends, and you get a quote
+            for the fix before anyone cuts into a ceiling.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -131,8 +133,9 @@ export default function ExhaustFanPage() {
             structural damage.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A properly functioning exhaust fan does more than clear fog from mirrors. It plays a key
-            role in preventing mold growth and keeping your home comfortable.
+            A properly functioning exhaust fan does more than clear fog from mirrors. By pulling
+            damp air out of the room before it settles into walls and ceilings, it helps prevent
+            mold growth and keeps your home comfortable.
           </p>
 
           {/* Repair or replace */}
@@ -166,7 +169,7 @@ export default function ExhaustFanPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-start gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:sticky lg:top-28"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/exhaust-fan-installation-repair.webp)' }}
             role="img"
             aria-label="Exhaust fan service"
@@ -189,8 +192,9 @@ export default function ExhaustFanPage() {
               ))}
             </ul>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              These usually indicate mechanical wear or minor electrical issues. In many cases,
-              professional repair can restore normal performance.
+              These usually point to mechanical wear or a minor electrical issue inside a fan that is
+              otherwise sized and vented correctly, which is why repair can often restore normal
+              performance without replacing the unit.
             </p>
             <h3 className="mt-5 font-display text-base font-extrabold uppercase">Signs you may need installation</h3>
             <ul className="mt-2 space-y-1.5">
@@ -202,8 +206,9 @@ export default function ExhaustFanPage() {
               ))}
             </ul>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              These often mean the fan is undersized or no longer removing moisture effectively. A new
-              installation may be needed to improve airflow and protect surrounding materials.
+              These often mean the fan is undersized or no longer removing moisture effectively, and the
+              damp is already reaching the paint and drywall. A new installation may be needed to move
+              enough air to protect those surrounding materials.
             </p>
           </div>
         </div>
@@ -231,12 +236,12 @@ export default function ExhaustFanPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Professional installation helps protect drywall, ceilings, insulation, and nearby
-              finishes from moisture damage.
+              Done in that order, the installation keeps steam moving out of the house instead of into
+              it, which protects drywall, ceilings, insulation and nearby finishes from moisture damage.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing an exhaust fan installation with a homeowner"
@@ -283,22 +288,25 @@ export default function ExhaustFanPage() {
           {/* Kitchen */}
           <h2 className="mt-12 section-title text-brand-700">Kitchen Exhaust Fan Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Moisture is not limited to bathrooms. Cooking produces steam, heat, and airborne grease
-            that can circulate through your home and settle on cabinets and surfaces. Kitchen exhaust
-            fan installation pulls that air out efficiently.
+            Moisture is not limited to bathrooms. Cooking produces steam, heat, and airborne
+            grease that can circulate through your home and settle on cabinets and surfaces, and
+            a kitchen exhaust fan installation pulls that air out efficiently before it gets the
+            chance.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            If your kitchen fan is outdated or underperforming, we offer both repair and replacement.
-            Improving kitchen ventilation enhances comfort and helps keep your surfaces cleaner.
+            If your kitchen fan is outdated or underperforming, we offer both repair and replacement,
+            depending on what we find. Either way, better kitchen ventilation keeps the room more
+            comfortable while you cook and leaves less grease to settle on your cabinets and surfaces.
           </p>
 
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing an Exhaust Fan</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Installation cost can vary based on electrical access, ductwork requirements, and fan
-            selection, and replacement cost may depend on whether adjustments are needed to improve
-            exterior venting. {site.name} offers financing for qualifying homeowners and explains
-            pricing clearly so you understand the scope of work before the project begins.
+            Installation cost depends on electrical access, ductwork requirements and the fan
+            you choose, while replacement cost may depend on whether the exterior venting needs
+            adjusting to work properly. {site.name} explains that pricing clearly so you
+            understand the scope of work before the project begins, and offers financing for
+            qualifying homeowners.
           </p>
 
           {/* Why us */}
@@ -343,7 +351,8 @@ export default function ExhaustFanPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               If your bathroom stays humid long after showers or your ventilation is underperforming,
-              it may be time for service. Call now or request an estimate.
+              the moisture is going somewhere it should not, and it may be time for service. Call now
+              or request an estimate and we will find out where the air is going.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

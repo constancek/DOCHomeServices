@@ -29,11 +29,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Northgate',
-        body: 'Next door in Northgate, the garage door rumbles open, while your own opener ignores the button, and that’s your clue the damage sits on your side. Duke Energy Ohio answers for the poles, the drop to your wall and the meter, and its crews put those right before driving off. Above the meter, the weatherhead, mast, attachment hardware, box and panel are homeowner equipment, and the box catches nearly everybody unawares. A loose box or a buckled mast gets left dead. We photograph the damage, rebuild it, file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Colerain Township, and organise the reconnect.',
+        body: 'Next door in Northgate, the garage door rumbles open while your own opener ignores the button, and that’s your clue the damage sits on your side. Duke Energy Ohio answers for the poles, the drop to your wall and the meter, and its crews put those right before driving off. Above the meter, the weatherhead, mast, attachment hardware, box and panel are homeowner equipment, and the box catches nearly everybody unawares. If it hangs loose or the mast has buckled, the crew leaves the house dead. We photograph the damage, rebuild it, file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Colerain Township, and organize the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Northgate',
-        body: 'In Northgate, any wire that ends up draped over a fence, a car or a road counts as hot. Retreat, round up the kids and the dog, and leave branches on it alone. 911 and the utility get your first two calls, an electrician the third. Portable generators live outdoors, set apart from every opening into the house, each appliance corded straight to the machine. Lacking a transfer switch, a generator wired into an outlet or the panel puts voltage on the street line and can kill a lineworker. Leave a main breaker off once it trips after one reset. Tell us about meter or mast damage before the cleanup.',
+        body: 'In Northgate, any wire that ends up draped over a fence, a car or a road counts as hot, so retreat, round up the kids and the dog, and leave branches on it alone. 911 and the utility get your first two calls, and an electrician the third. If you run a portable generator, it lives outdoors, set apart from every opening into the house, with each appliance corded straight to the machine. Lacking a transfer switch, a generator wired into an outlet or the panel puts voltage on the street line and can kill a lineworker. Inside, leave a main breaker off once it trips after one reset. If you spot meter or mast damage, tell us about it before the cleanup starts.',
       },
       {
         title: 'Surge Damage After a Storm in Northgate',
@@ -50,7 +50,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'What will my insurance company want after storm damage in Northgate?',
-        a: 'Adjusters in our experience want photos of the scene before cleanup and a bill broken out by part and labour. Breakage on the homeowner’s side of the meter goes to your own insurer, and the utility doesn’t pay for it. We start photographing as we walk up the drive. Qualifying homeowners may use financing.',
+        a: 'In our experience, adjusters want photos of the scene before cleanup and a bill broken out by part and labor, so we start photographing as we walk up the drive. Breakage on the homeowner’s side of the meter goes to your own insurer, and the utility doesn’t pay for it. Qualifying homeowners may also use financing for the repair.',
       },
       {
         q: 'How soon can you get an electrician to Northgate after a storm?',

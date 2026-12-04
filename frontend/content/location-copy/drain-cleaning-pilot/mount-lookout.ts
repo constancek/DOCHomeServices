@@ -4,7 +4,7 @@ export const mountLookout: LocationServiceCopy = {
   localParagraph:
     'In Mount Lookout, most of our work starts at the basement floor drain of an owner-occupied house from the interwar years and follows its main out beneath the front lawn to the combined sewer under the street. Census figures give a median build year of 1938, and nearly eight in ten homes are detached houses. Decades of kitchen fat and bath hair line those old mains, and the roots of mature street trees work into their joints. Before anything goes down the pipe, you okay our flat price.',
   emergencyParagraph:
-    'Sewage bubbling out of a basement floor drain or a tub in Mount Lookout is unsafe around toddlers and anyone whose immune defenses are low, and finished walls absorb more with every passing hour. Hold off on flushing. The Metropolitan Sewer District wants each backup reported within 48 hours, and our plumbers clear most that same day, weekends included.',
+    'Sewage bubbling out of a basement floor drain or a tub in Mount Lookout is unsafe around toddlers and anyone whose immune defenses are low, and finished walls absorb more with every passing hour, so hold off on flushing until the line is clear. The Metropolitan Sewer District wants each backup reported within 48 hours, and our plumbers clear most that same day, weekends included.',
   commonIntro:
     'Beneath the older houses on the sloping streets above Mount Lookout Square, these four signs most often mean a main or drain needs cleaning.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Lookout',
-        body: 'In Mount Lookout, kitchen stoppages build the familiar way, from fat, coffee grounds and disposal pulp that stiffen inside the trap arm. Upstairs bathrooms in these older houses tend to slow first, as hair knots with soap film in tubs and basins. The main deserves extra attention here, since it runs from an old basement out under the yard. When the floor drain, a toilet and a tub misbehave together, that main is blocked. Pulling hair off the shower strainer and plunging is sensible to try. Our cleaning scours the main and branch lines bare, so full flow comes back and the gunk leaves with it.',
+        body: 'In Mount Lookout, kitchen stoppages build the familiar way, from fat, coffee grounds and disposal pulp that stiffen inside the trap arm, while upstairs bathrooms in these older houses tend to slow first as hair knots with soap film in tubs and basins. The main deserves extra attention here, since it runs from an old basement out under the yard, and when the floor drain, a toilet and a tub misbehave together, that main is blocked. For a single slow shower, pulling hair off the strainer and plunging is sensible to try. Our cleaning goes further, scouring the main and branch lines bare so full flow comes back and the gunk leaves with it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Lookout',

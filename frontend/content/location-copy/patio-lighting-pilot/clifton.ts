@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'In Clifton, the porch is usually the patio. Big houses near Ludlow Avenue went up with deep front porches and brick back terraces long before anyone pictured outdoor power, and 2,799 of roughly 4,500 homes counted by the Census predate 1940. Flats fill much of the rest, so this work mostly serves the houses, their owners, and boards running a shared courtyard. Behind those beadboard ceilings hides tired wiring and no outlet. We size up the porch, chart a route for power, and settle the price first.',
+    'In Clifton, the porch is usually the patio. Big houses near Ludlow Avenue went up with deep front porches and brick back terraces long before anyone pictured outdoor power, and 2,799 of roughly 4,500 homes counted by the Census predate 1940. Flats fill much of the rest, so this work mostly serves the houses, their owners, and boards running a shared courtyard. On those old porches, the beadboard ceilings hide tired wiring and there is no outlet to plug into, so we size up the porch, chart a route for power, and settle the price first.',
   commonIntro:
     'Around the Gaslight District and the streets off Ludlow, calls tend to start with one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Clifton',
-        body: 'Because porches on the big houses in Clifton sit under a roof, a damp-location label covers their fixtures, whereas an open terrace or garden wall calls for wet-location. Beadboard ceilings can carry a flush mount, a pendant or a few small recessed lights. Over a terrace, strings stretch from the eaves to the garage or a tree post, clipped along a steel support line, with strain relief keeping tension off the cord. Stone steps take low riser lights. When something goes dark, press the GFCI reset, flip the switch, check the breaker, and inspect each socket on the string for cracks.',
+        body: 'Because porches on the big houses in Clifton sit under a roof, a damp-location label covers their fixtures, whereas an open terrace or garden wall calls for wet-location. Beadboard ceilings can carry a flush mount, a pendant or a few small recessed lights. Over a terrace, strings stretch from the eaves to the garage or a tree post, clipped along a steel support line, with strain relief keeping tension off the cord. Stone steps take low riser lights. If any of these go dark later, press the GFCI reset, flip the switch, check the breaker, and inspect each socket on the string for cracks.',
       },
       {
         title: 'Patio Lighting Layouts in Clifton',

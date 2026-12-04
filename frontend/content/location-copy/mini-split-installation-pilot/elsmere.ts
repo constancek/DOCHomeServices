@@ -31,7 +31,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Elsmere',
-        body: 'In Elsmere, a single room takes single-zone, one indoor head on its own condenser. An upstairs full of bedrooms suits multi-zone, two or more heads drawing on one condenser outside. We size each room from the heat it soaks up during a Cincinnati July, since an oversized head switches off fast and leaves the air muggy. Heads mount high where nothing blocks the airflow. On a mobile home we confirm the wall framing before anything is hung. The condenser rests on a level pad or bracket, and each system runs on its own circuit, sometimes after panel work.',
+        body: 'In Elsmere, a single room takes single-zone, one indoor head on its own condenser, while an upstairs full of bedrooms suits multi-zone, two or more heads drawing on one condenser outside. We size each room from the heat it soaks up during a Cincinnati July, since an oversized head switches off fast and leaves the air muggy. Heads mount high where nothing blocks the airflow, and on a mobile home we confirm the wall framing before anything is hung. Outside, the condenser rests on a level pad or bracket, and each system runs on its own circuit, sometimes after panel work.',
       },
       {
         title: 'Financing a Mini-Split in Elsmere',

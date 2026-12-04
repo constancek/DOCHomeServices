@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Along the Vine Street corridor, a plumbing call in Carthage usually begins with threaded steel water line choked by rust. By Census figures the median home dates to 1938 and over two thirds were up before 1940, the years when steel supply and cast-iron waste pipe were the standard build. Six in ten homes stand alone, while doubles and small apartment buildings fill out the rest, and roughly four in ten households rent. Nothing is cut until you’ve seen the fault and signed a flat written rate.',
+    'Along the Vine Street corridor, a plumbing call in Carthage usually begins with threaded steel water line choked by rust. By Census figures the median home dates to 1938 and over two thirds were up before 1940, the years when steel supply and cast-iron waste pipe were the standard build. Six in ten homes stand alone, while doubles and small apartment buildings fill out the rest, and roughly four in ten households rent. Whether you live in the house or rent it out, nothing is cut until you’ve seen the fault and signed a flat written rate.',
   emergencyParagraph:
     'If a pipe bursts in Carthage, close the main shutoff right away, because the water keeps flowing into floors and walls until you do. Pipes along an outside wall or in an unheated part of the basement freeze first when January drops toward its average low of 23°F. We get to most burst pipes the same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Carthage',
-        body: 'Galvanized steel is the biggest cause in Carthage. Laid in before 1940, it rusts from the inside until pressure drops, then leaks at the threads. Cast-iron drain stacks of the same age scale up and crack, which shows as slow or smelly drains. In doubles and apartment buildings, worn joints and valves see more use. Pipes along an outside wall can freeze in a cold snap, and drain cleaners poured into old pipe eat at it. Each of these takes a different repair, so our plumber finds the real cause before quoting a price for the work.',
+        body: 'Galvanized steel is the biggest cause in Carthage. Laid in before 1940, it rusts from the inside until pressure drops, then leaks at the threads. Cast-iron drain stacks of the same age scale up and crack, which shows as slow or smelly drains. In doubles and apartment buildings, worn joints and valves see more use, so they give out sooner. Weather and habits add to the list, since pipes along an outside wall can freeze in a cold snap and drain cleaners poured into old pipe eat at it. Each of these takes a different repair, so our plumber finds the real cause before quoting a price for the work.',
       },
       {
         title: 'Pipe Repair or Replacement in Carthage',
@@ -42,7 +42,7 @@ export const carthage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Pipe Repair',
     whyParagraph:
-      'Our licensed plumbers trace the leak before opening any plaster, tell you whether old galvanized needs a section repair or replacement and why, and set a flat rate before starting. Most burst pipes get same-day service.',
+      'Our licensed plumbers trace the leak before opening any plaster, tell you whether old galvanized needs a section repair or replacement and why, and set a flat rate before starting. When a pipe bursts, most calls get same-day service.',
     sharedFaqs: [
       {
         q: 'How do you decide between pipe repair and replacement in Carthage?',

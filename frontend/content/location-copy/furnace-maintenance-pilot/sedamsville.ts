@@ -8,7 +8,7 @@ export const sedamsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My rented cottage in Sedamsville has an old furnace. Am I the one to schedule a tune-up?',
-      a: 'No, your landlord is, because it’s their equipment. Cincinnati’s heat rule covers rentals where the tenant doesn’t run the thermostat: 70F or more indoors once cold weather settles in. We service furnaces, not leases. Forward this page and we’ll arrange a time with the owner.',
+      a: 'No, your landlord is, because it’s their equipment. Cincinnati’s heat rule also covers rentals where the tenant doesn’t run the thermostat, calling for 70F or more indoors once cold weather settles in. We service furnaces, not leases, so forward this page and we’ll arrange a time with the owner.',
     },
     {
       q: 'The house I bought in Sedamsville is from the 1920s. What gets checked first?',
@@ -31,7 +31,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Sedamsville, money on a tune-up is well placed when nobody can say who last opened the furnace, when a rehabbed or newly bought cottage comes with no paperwork, or when the blower has picked up a rattle, a squeal, or the burner keeps firing and quitting. Money is wasted on a furnace serviced last fall that behaves itself. A furnace that won’t heat at all belongs with Furnace Repair, and a heat exchanger we’ve already found split means saving for a new one. Between visits, swap a dirty filter, clear the registers and the space around the cabinet, and change thermostat batteries. Once a year covers it.',
+        body: 'In Sedamsville, money on a tune-up is well placed when nobody can say who last opened the furnace, when a rehabbed or newly bought cottage comes with no paperwork, or when the blower has picked up a rattle, a squeal, or the burner keeps firing and quitting. Money is wasted on a furnace serviced last fall that behaves itself. A furnace that won’t heat at all belongs with Furnace Repair, and a heat exchanger we’ve already found split means saving for a new one. Between visits, swap a dirty filter, clear the registers and the space around the cabinet, and change thermostat batteries, and with that done, one professional visit a year covers it.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Sedamsville',

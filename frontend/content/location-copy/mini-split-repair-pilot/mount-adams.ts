@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'By Census figures, the median year built in Mount Adams is 1938, and 50.2% of units date from 1939 or earlier. Those houses, doubles and walk-ups were never ducted for cooling upstairs, so the head tends to sit in a third-floor bedroom or a rear addition, its copper snaking down the siding to a bracket-hung outdoor unit. Renters live in 66.1% of homes, and the building owner signs off on repairs. Our technician tracks down what failed, and you hear a firm number before anything is unscrewed.',
   emergencyParagraph:
-    'Heat climbs the stairs. With roughly 21 days a year topping 90F, per the National Weather Service, a top-floor room with a dead head gets risky for a grandparent, an infant or someone with asthma. On most calls we’re there that same day, weekends included. If water soaks toward the flat downstairs, flip the breaker off.',
+    'Heat climbs the stairs, so a top-floor room with a dead head warms fastest. With roughly 21 days a year topping 90F, per the National Weather Service, that room gets risky for a grandparent, an infant or someone with asthma, and on most calls we’re there that same day, weekends included. If water from the unit soaks toward the flat downstairs, flip the breaker off while you wait.',
   commonIntro:
     'Here is what gets us called up the hill most often.',
   localFaqs: [

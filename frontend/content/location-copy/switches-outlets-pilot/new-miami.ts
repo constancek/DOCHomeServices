@@ -28,15 +28,15 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in New Miami',
-        body: 'Older kitchens, baths, basements and garages around the village were finished long before GFCIs were standard, so many still have plain receptacles. Code wants GFCIs in all four of those rooms and outdoors. Inside each GFCI, a sensor keeps comparing the two wires of the circuit. If more leaves on one than returns on the other, the difference is leaking out, quite possibly through someone, and the device snaps off. Damp hands make that leak likely, but the GFCI never feels the water. A USB receptacle is a smaller thing, a tidy way to charge phones at the kitchen counter or by the bed in New Miami.',
+        body: 'Older kitchens, baths, basements and garages around the village were finished long before GFCIs were standard, so many still have plain receptacles, even though code wants GFCIs in all four of those rooms and outdoors. Inside each GFCI, a sensor keeps comparing the two wires of the circuit. If more leaves on one than returns on the other, the difference is leaking out, quite possibly through someone, and the device snaps off. Damp hands make that leak likely, but the GFCI never feels the water, only the current. While receptacles are being changed, a USB receptacle is a smaller upgrade, a tidy way to charge phones at the kitchen counter or by the bed in New Miami.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in New Miami',
-        body: 'A few looks can spare you a wait. A GFCI on a bathroom, basement or garage wall can feed outlets in other rooms, and when it trips they all go quiet, so press any reset you spot. In the breaker box, a handle resting halfway has tripped and must go to off before it will go back on. Older rooms often hang a lamp outlet off the switch by the door, so try that. A USB receptacle or smart switch is not a repair. Warmth, buzzing, scorch marks, sparks, or a breaker that trips again straight away mean you leave it for us.',
+        body: 'A few looks can spare you a wait. A GFCI on a bathroom, basement or garage wall can feed outlets in other rooms, and when it trips they all go quiet, so press any reset you spot. In the breaker box, a handle resting halfway has tripped and must go to off before it will go back on. Older rooms often hang a lamp outlet off the switch by the door, so try that switch too. If the outlet is still dead, swapping in a USB receptacle or smart switch won’t bring it back, because those are upgrades, not repairs. Warmth, buzzing, scorch marks, sparks, or a breaker that trips again straight away mean you leave it for us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in New Miami',
-        body: 'Extra receptacles only help if what feeds them can cope, so the panel and old wiring in a house in New Miami get metered first. If the panel is full or the wiring is past extending, Electrical Panel Replacement or Home Rewiring appears as its own priced line beside the outlet job, and it’s your call. Everything meets code. Where a permit is required, we pull it and book the inspection.',
+        body: 'Extra receptacles only help if what feeds them can cope, so the panel and old wiring in a house in New Miami get metered first. If the panel is full or the wiring is past extending, Electrical Panel Replacement or Home Rewiring appears as its own priced line beside the outlet job, and it’s your call whether that part goes ahead. Everything we install meets code, and where a permit is required, we pull it and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Switches and Outlets',
@@ -45,7 +45,7 @@ export const newMiami: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is outlet and switch work priced in New Miami?',
-        a: 'We price by the job, not the hour. Once the fault is found, you get one flat number, and the work waits for your okay. It rises with more devices, with GFCI or USB versions and with any wiring or panel changes. Financing covers jobs that add a new circuit.',
+        a: 'We price by the job, not the hour. Once the fault is found, you get one flat number, and the work waits for your okay. That number rises with more devices, with GFCI or USB versions and with any wiring or panel changes, and financing covers jobs that add a new circuit.',
       },
       {
         q: 'What is a GFCI outlet sensing when it trips?',

@@ -4,7 +4,7 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'If the tank in your basement is leaking or the hot water quits by the second shower, we can usually have a new one in place the same day. The median house here dates from 1960, by Census figures, and nearly one in five predates 1940, so most installs mean a basement corner, a flue pipe that’s seen a few heaters come and go, and supply valves stiff from disuse. A single bad part doesn’t mean a new tank; we say so when a repair is enough.',
   emergencyParagraph:
-    'Tank leaking: turn the handle on the cold line feeding it, then its gas cock or breaker. A whiff of gas: out the door, lights and pilot untouched, gas company called from the sidewalk. A sounding carbon monoxide alarm: people out first. Newborns, grandparents and sick family shouldn’t wait for hot water. We swap most tanks same day, weekends included.',
+    'If the tank is leaking, turn the handle on the cold line feeding it, then its gas cock or breaker. At a whiff of gas, go out the door with lights and pilot untouched and call the gas company from the sidewalk, and if a carbon monoxide alarm sounds, get people out first. Newborns, grandparents and sick family shouldn’t wait for hot water, and we swap most tanks the same day, weekends included.',
   commonIntro:
     'In New Miami, most installs are basement jobs in houses put up from the 1940s to the late 1970s. What usually tips an old tank toward replacement:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in New Miami',
-        body: 'Sizing starts with who showers and when. Tell the technician how many live in the house, how many bathrooms see use before work, and whether anyone runs laundry at night, and the heater gets picked from that, not copied off the old label. Plenty of homes in New Miami have gas service; we stay with the fuel the house is set up for. The flue and gas piping get inspected before the quote, because a vent from the 1960s can be wrong for a modern heater. Tankless exists if you’re curious, no pressure. Permits, where needed, are on us, and the old tank rides away on our truck.',
+        body: 'Sizing starts with who showers and when. Tell the technician how many live in the house, how many bathrooms see use before work, and whether anyone runs laundry at night, and the heater gets picked from that, not copied off the old label. Plenty of homes in New Miami have gas service, and we stay with the fuel the house is set up for. Before the quote, the flue and gas piping get inspected, because a vent from the 1960s can be wrong for a modern heater. If you’re curious about tankless, we’ll talk it through, with no pressure either way. Permits, where needed, are on us, and the old tank rides away on our truck.',
       },
       {
         title: 'Financing a New Water Heater in New Miami',
-        body: 'Nobody budgets for a tank that splits on a Tuesday. You can finance the new heater: the credit decision is instant when you’re approved, and there’s no fee for clearing the balance early. The flat-rate price is agreed before the old tank is disconnected, so the swap doesn’t wait on your savings. Landlords with rental houses in New Miami can put a replacement on it as well.',
+        body: 'Nobody budgets for a tank that splits on a Tuesday, which is why you can finance the new heater. The credit decision is instant when you’re approved, and there’s no fee for clearing the balance early, so you can pay it off whenever the money is there. The flat-rate price is agreed before the old tank is disconnected, and with financing in place the swap doesn’t wait on your savings. Landlords with rental houses in New Miami can put a replacement on it as well, so a tenant isn’t left with cold taps while the owner sorts out payment.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Water Heater Installation',
@@ -54,7 +54,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'What size water heater does my house in New Miami need?',
-        a: 'Count morning showers and bathrooms in use at the same time, not whatever the last owner bought. A couple and a family of five living in the same 1950s house need different heaters. The technician asks about your peak hour and picks a size that covers it.',
+        a: 'Size it by how you use hot water: count morning showers and bathrooms in use at the same time, not whatever the last owner bought. A couple and a family of five living in the same 1950s house need different heaters, even though the house hasn’t changed. So the technician asks about your peak hour and picks a size that covers it.',
       },
     ],
   },

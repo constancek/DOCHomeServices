@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'Williamsburg splits almost evenly between gas and electric heat, so we come ready for either. Census figures put 52.4% of homes on gas and 44.8% on electricity. Nearly three in ten houses here went up before 1940, so a modern furnace often sits in an old basement or vents through an older chimney, and we check the venting along with the furnace. Clermont County Building Inspection handles replacement permits for the village. We diagnose first and quote the repair before starting.',
   emergencyParagraph:
-    'January lows average around 23 degrees, per NOAA normals at CVG, and a drafty Williamsburg house loses heat quickly at that temperature. Get infants, elderly family and anyone who’s sick somewhere warm, and remember a cold house can freeze pipes. We repair gas and electric furnaces, same day on most calls, weekends included.',
+    'January lows average around 23 degrees, per NOAA normals at CVG, and a drafty house in Williamsburg loses heat quickly at that temperature. Get infants, elderly family and anyone who’s sick somewhere warm, and keep in mind that a cold house can freeze pipes too. We repair gas and electric furnaces, same day on most calls, weekends included.',
   commonIntro:
     'Williamsburg mixes pre-war houses with newer homes, on gas and electric heat in nearly equal numbers. These problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Williamsburg?',
-        body: 'The house’s age won’t settle it, because a pre-war Williamsburg home may hold a furnace only a few years old. Read the date on the rating plate and think about the repair history. A bad igniter, inducer motor or limit switch is worth fixing on a sound furnace. A cracked heat exchanger can leak carbon monoxide, so we shut that furnace down and quote a replacement. Old venting matters here too: a new high-efficiency furnace usually vents through plastic pipe instead of the chimney, and we plan that route before the install. If a carbon monoxide alarm sounds, get everyone outside first.',
+        body: 'The house’s age won’t settle it, because a pre-war home in Williamsburg may hold a furnace only a few years old. Read the date on the rating plate and think about the repair history. On a sound furnace, a bad igniter, inducer motor or limit switch is worth fixing. A cracked heat exchanger is another matter, since it can leak carbon monoxide, so we shut that furnace down and quote a replacement. Old venting matters here too: a new high-efficiency furnace usually vents through plastic pipe instead of the chimney, and we plan that route before the install. If a carbon monoxide alarm sounds, get everyone outside first.',
       },
     ],
     whyTitle: 'Why Williamsburg Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace an old furnace in Williamsburg?',
-        a: 'Repair a furnace with one failed part and a sound heat exchanger. Replace one with a cracked heat exchanger, because of the carbon monoxide risk, or one that fails every winter. In older Williamsburg houses we also look at the venting, since that can change what a replacement costs.',
+        a: 'Repair a furnace with one failed part and a sound heat exchanger. Replace one with a cracked heat exchanger, because of the carbon monoxide risk, or one that fails every winter. In older houses in Williamsburg we also look at the venting, since that can change what a replacement costs.',
       },
       {
         q: 'Why is my furnace in Williamsburg blowing cold air?',

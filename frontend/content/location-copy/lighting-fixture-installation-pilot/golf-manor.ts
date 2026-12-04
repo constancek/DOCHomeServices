@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Golf Manor is barely more than half a square mile, wedged between Pleasant Ridge and Roselawn, and most of it went up in one burst after the war. By Census count the median building dates to 1954, and nearly half the units share a roof in doubles or four-family buildings along streets like Losantiville. Rooms from that era usually got one center light and a dim hall. Half the households rent. Our electrician unscrews the canopy, reads the box and wiring, then hands over a single figure.',
+    'Golf Manor is barely more than half a square mile, wedged between Pleasant Ridge and Roselawn, and most of it went up in one burst after the war. By Census count the median building dates to 1954, and nearly half the units share a roof in doubles or four-family buildings along streets like Losantiville. Rooms from that era usually got one center light and a dim hall. Half the households rent. Owner or landlord, the first step is the same: our electrician unscrews the canopy, reads the box and wiring, then hands over a single figure.',
   commonIntro:
     'In Golf Manor, nearly every lighting request we see is one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const golfManor: LocationServiceCopy = {
     },
     {
       q: 'I rent one side of a double off Wiehe Road. Can I get a new dining light?',
-      a: 'Only through the owner, who approves the change and schedules it. Section 5321.04(A)(4) of Ohio’s landlord law says a landlord keeps any fixture he furnished safe and working. Lease terms aren’t our business, so ask your landlord to call. Replacing a burned-out bulb yourself is fine.',
+      a: 'Only through the owner, who approves the change and schedules it, because Section 5321.04(A)(4) of Ohio’s landlord law says a landlord keeps any fixture he furnished safe and working. Lease terms aren’t our business, so ask your landlord to call us about the dining light. Replacing a burned-out bulb yourself is fine.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Golf Manor',
-        body: 'Postwar fixtures with cloudy glass or rust at the canopy drag down a room, and a new one lifts it almost instantly. If the old light just won’t turn on, screw in a bulb that works in another lamp, try the switch twice and look in the panel for a tripped breaker. An LED bulb on a dimmer needs an LED-rated dimmer to behave. Once we lower the old fixture, our electrician checks that the box holds firm, that the conductors aren’t cracked and that a ground exists. Any code shortfall is corrected first, then the new piece goes up square and gets tested.',
+        body: 'Postwar fixtures with cloudy glass or rust at the canopy drag down a room, and a new one lifts it almost instantly. If the old light just won’t turn on, check the simple things first: screw in a bulb that works in another lamp, try the switch twice and look in the panel for a tripped breaker. If you plan to run an LED bulb on a dimmer, the dimmer needs to be LED-rated to behave. Once we lower the old fixture, our electrician checks that the box holds firm, that the conductors aren’t cracked and that a ground exists. Any code shortfall is corrected first, then the new piece goes up square and gets tested.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Golf Manor',
@@ -35,7 +35,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Golf Manor',
-        body: 'Today’s LED fixtures shine evenly, sip power, stay cool and go a long while between bulb changes. Rooms in Golf Manor are compact, so one center light leaves the corners dim, and a sconce or under-cabinet strip fills the gap. Kitchens want bright light over the cutting board, and living rooms feel easier with soft overhead light and a lamp or two working together.',
+        body: 'Today’s LED fixtures shine evenly, sip power, stay cool and go a long while between bulb changes, which makes it easy to use more than one in a room. Rooms in Golf Manor are compact, so a single center light leaves the corners dim, and a sconce or under-cabinet strip fills the gap. Each room then gets the mix it needs: kitchens want bright light over the cutting board, while living rooms feel easier with soft overhead light and a lamp or two working together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a light fixture in Golf Manor?',
-        a: 'We quote a flat figure after peeking inside the box. A heavy chandelier costs more than a simple flush mount, and so do replacing a pancake box, bringing in a ground and running cable to a fresh spot. Qualifying homeowners can finance doing several rooms together.',
+        a: 'We quote a flat figure after peeking inside the box, because what’s up there shapes the price as much as the fixture does. A heavy chandelier costs more than a simple flush mount, and so do replacing a pancake box, bringing in a ground and running cable to a fresh spot. If you’re doing several rooms together, qualifying homeowners can finance the lot.',
       },
       {
         q: 'Can a whole double get new lights in one trip?',

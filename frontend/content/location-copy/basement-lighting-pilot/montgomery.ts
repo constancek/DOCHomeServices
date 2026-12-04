@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'In Montgomery, the typical basement lighting job begins by lifting a ceiling tile. Census figures put the middle house at 1976, and the 1970s produced more homes here than any other decade, so most lower levels are full basements refinished long after move-in, usually under suspended grids and still fed by the original lighting circuit. Nine homes in ten are owner-occupied, mostly detached. Newer builds off Montgomery Road have taller basements, some still unfinished. We look above that grid, test the circuit and quote flat.',
+    'In Montgomery, the typical basement lighting job begins by lifting a ceiling tile. Census figures put the middle house at 1976, and the 1970s produced more homes here than any other decade, so most lower levels are full basements refinished long after move-in, usually under suspended grids and still fed by the original lighting circuit. Nine homes in ten are owner-occupied, mostly detached. The newer builds off Montgomery Road are a different case, with taller basements, some still unfinished and open for wiring. Whichever you have, we look above the ceiling, test the circuit and quote flat.',
   commonIntro:
     'Between Montgomery Road and the I-71 and I-275 interchange, these are the basement complaints we field most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Montgomery',
-        body: 'Replacing dated suspended-ceiling lighting in Montgomery usually means switching to recessed housings. Those sit up inside that ceiling, look sharp and distribute brightness evenly without making a room feel shorter. LED belongs inside them, holding output consistent, using much less power than old incandescent or fluorescent tubes and keeping a closed basement cooler. Our process starts with your plans for that space, then covers headroom, layout, fixture spacing, safe wiring, mounting, testing and a code check. Should one lamp quit, try a fresh bulb and look at the breaker first.',
+        body: 'Replacing dated suspended-ceiling lighting in Montgomery usually means switching to recessed housings, which sit up inside that ceiling, look sharp and distribute brightness evenly without making a room feel shorter. LED belongs inside them, because it holds output consistent, uses much less power than old incandescent or fluorescent tubes and keeps a closed basement cooler. Our process starts with your plans for that space, then covers headroom, layout, fixture spacing, safe wiring, mounting, testing and a code check. Later on, should one lamp quit, try a fresh bulb and look at the breaker first.',
       },
       {
         title: 'Basement Lighting Layouts in Montgomery',
-        body: 'In Montgomery, lower levels frequently hold a family room, a study and a laundry or storage end, which suits layered lighting. A recessed grid delivers even general light. Accent fixtures highlight a media wall or wet bar, and task light covers a desk or card table. LED tape along shelving or walls keeps storage visible. Suspended grids offer easy access, bare joists go faster yet, and drywall means working above it or opening a patch. Most installs finish within a day, with spacing planned so no corner stays dim.',
+        body: 'In Montgomery, lower levels frequently hold a family room, a study and a laundry or storage end, which suits layered lighting. A recessed grid delivers even general light, accent fixtures highlight a media wall or wet bar, task light covers a desk or card table, and LED tape along shelving or walls keeps storage visible. Suspended grids offer easy access, bare joists go faster yet, and drywall means working above it or opening a patch, yet most installs finish within a day, with spacing planned so no corner stays dim.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Montgomery',
-        body: 'Wherever moisture reaches a lower level in Montgomery, fixtures need a damp rating and that circuit may need GFCI protection. Basements refinished during the 1970s often still ride on their original circuit, which extra lamps can overload. We study the panel, add a circuit if warranted and lay out costs first. The city contracts electrical plan review and inspections to an outside agency, and we secure any permit needed.',
+        body: 'Wherever moisture reaches a lower level in Montgomery, fixtures need a damp rating and that circuit may need GFCI protection. Basements refinished during the 1970s often still ride on their original circuit, which extra lamps can overload, so before adding fixtures we study the panel, add a circuit if warranted and lay out costs first. Permits are handled the same way: the city contracts electrical plan review and inspections to an outside agency, and we secure any permit needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Basement Lighting',

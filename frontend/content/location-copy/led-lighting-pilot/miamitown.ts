@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Miamitown',
-        body: 'In Miamitown, shared spaces and private units want different light. Inside an apartment, kitchens and bathrooms look clean at 3000K, and a high-CRI lamp over the counter keeps groceries from turning grey. Stairs, laundry and storage rooms can take 4000K and up so residents see every step. Bedrooms and living rooms stay warmer, ideally on a dimmer rated for LED.',
+        body: 'In Miamitown, shared spaces and private units want different light. Inside an apartment, kitchens and bathrooms look clean at 3000K, and a high-CRI lamp over the counter keeps groceries from turning gray. Stairs, laundry and storage rooms can take 4000K and up so residents see every step. Bedrooms and living rooms stay warmer, ideally on a dimmer rated for LED.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const miamitown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost for an apartment building in Miamitown?',
-        a: 'You get one flat number before anyone picks up a drill. LED hardware is inexpensive these days, so what you pay for is labor and wire, such as an extra circuit, recessed housings, under-cabinet runs or swapping outdated dimmers. How many fixtures, which style and how awkward the building proves set it. Financing exists for qualifying homeowners.',
+        a: 'You get one flat number before anyone picks up a drill. LED hardware is inexpensive these days, so most of what you pay for is labor and wire, such as an extra circuit, recessed housings, under-cabinet runs or swapping outdated dimmers. The number of fixtures, the style you pick and how awkward the building proves to work in set the final figure, and financing exists for qualifying homeowners.',
       },
       {
         q: 'What makes LED bulbs flicker in older apartments in Miamitown?',

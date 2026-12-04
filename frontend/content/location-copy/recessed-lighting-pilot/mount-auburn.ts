@@ -12,7 +12,7 @@ export const mountAuburn: LocationServiceCopy = {
     },
     {
       q: 'Does a historic district limit where recessed lights can go in Mount Auburn?',
-      a: 'Lights set inside the rooms are interior work. Prospect Hill, bounded by Liberty, Sycamore, Boal and Highland, is a city historic district whose board reviews outside changes, so for cans in a porch ceiling or exterior soffit there, we check with the city first. Indoor layouts are settled between you and us.',
+      a: 'Not indoors. Lights set inside the rooms are interior work, so indoor layouts are settled between you and us. The district matters only outside. Prospect Hill, bounded by Liberty, Sycamore, Boal and Highland, is a city historic district whose board reviews outside changes, so for cans in a porch ceiling or exterior soffit there, we check with the city first.',
     },
     {
       q: 'Who arranges recessed lighting for a rented unit in Mount Auburn?',
@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mount Auburn',
-        body: 'Height changes the math. Under a lofty ceiling, cans spread too wide leave islands of brightness with murky floor between them, while bunching them makes a parlor look like a showroom. Rule out a dead lamp, a tripped breaker, a worn switch or a dimmer not rated for LED before anything else. After that, we stand in the room with you, note where you cook, read and walk, and check what the ceiling is built from. The plan, the housing style and the number of cans all come out of that visit.',
+        body: 'Height changes the math. Under a lofty ceiling, cans spread too wide leave islands of brightness with murky floor between them, while bunching them makes a parlor look like a showroom. If the complaint is a room that has gone dim, rule out a dead lamp, a tripped breaker, a worn switch or a dimmer not rated for LED before anything else. After that, we stand in the room with you, note where you cook, read and walk, and check what the ceiling is built from. The plan, the housing style and the number of cans all come out of that visit.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Auburn',
-        body: 'In an older house the questions hide above the lath. Abandoned cable that is still live, blocking nailed between joists, or the floor above sitting so near that a standard housing won’t clear are all possible. We locate the live wiring, protect it and pick a shallow housing where depth is short. Ceilings dividing units can be fire-rated, which calls for a plan before cutting. Cans normally earn their own circuit, or a load check at minimum. Newer buildings go faster. Electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI) on the city’s behalf.',
+        body: 'In an older house the questions hide above the lath. Abandoned cable that is still live, blocking nailed between joists, or the floor above sitting so near that a standard housing won’t clear are all possible. We locate the live wiring, protect it and pick a shallow housing where depth is short. Ceilings dividing units can be fire-rated, which calls for a plan before cutting. On the electrical side, cans normally earn their own circuit, or a load check at minimum. Newer buildings go faster because fewer of these surprises turn up. In either kind of building, electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI) on the city’s behalf.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Auburn',

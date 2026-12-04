@@ -12,7 +12,7 @@ export const pleasantRun: LocationServiceCopy = {
     },
     {
       q: 'Can the original box in a split-level hold a heavier light?',
-      a: 'Sometimes not. Builders then often used a shallow pancake or plastic box meant for a simple dome. A drum light or chandelier calls for a box made to hold that load, anchored to a joist, so we look before you order anything.',
+      a: 'Sometimes not. Builders back then often used a shallow pancake or plastic box meant for a simple dome, and a drum light or chandelier calls for a box made to hold that load, anchored to a joist. You can’t tell from below which one you have, so we look before you order anything.',
     },
     {
       q: 'I’m renting a house in Pleasant Run. Can I swap the dining light?',
@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Pleasant Run',
-        body: 'Lots of houses here still wear the amber glass and brass trim they came with, and pulling those down changes a room in an afternoon. Should a light simply go dark, try another bulb, work the switch, check the breaker panel, and make sure a dimmer on that circuit is labeled for LED. With the old fixture off, we see how the box is held, what shape the conductors are in, and whether a ground was run. Anything below code is fixed on the spot. The replacement goes up snug and level, and we run it through its switch before calling it done.',
+        body: 'Lots of houses here still wear the amber glass and brass trim they came with, and pulling those down changes a room in an afternoon. With the old fixture off, we see how the box is held, what shape the conductors are in, and whether a ground was run, and anything below code is fixed on the spot. The replacement goes up snug and level, and we run it through its switch before calling it done. If a light simply goes dark rather than looking dated, try another bulb, work the switch, check the breaker panel, and make sure any dimmer on that circuit is labeled for LED.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Pleasant Run',
-        body: 'A fixture is held up by its box, not by the drywall. Heavy glass shades and chandeliers want a box marked for that weight and screwed into framing, and a combined fan and light needs one marked for fan use. Most houses from this era have a ground at the ceiling, but a room reworked by a past owner may not, and we settle that before some fixtures go on. Lighting a spot that never had power means pulling new cable from the attic, possibly a switch, and in most places around here a permit.',
+        body: 'A fixture is held up by its box, not by the drywall. Heavy glass shades and chandeliers want a box marked for that weight and screwed into framing, and a combined fan and light needs one marked for fan use. Grounding is the next check, since most houses from this era have a ground at the ceiling, but a room reworked by a past owner may not, and we settle that before some fixtures go on. Lighting a spot that never had power means pulling new cable from the attic, possibly a switch, and in most places around here a permit.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Pleasant Run',

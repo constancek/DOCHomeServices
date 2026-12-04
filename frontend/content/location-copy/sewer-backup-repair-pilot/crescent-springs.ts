@@ -37,7 +37,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Crescent Springs',
-        body: 'Our plumber runs a camera through the cleanout while you or the property manager watch the feed. A grease plug usually comes off with the jetter; roots and softer clogs answer to a cable. Then the camera takes another lap, studying the walls past the blockage. Pipe that has genuinely failed is priced on paper ahead of any excavation in Crescent Springs. A line that kept its shape can often be relined, and a collapsed or separated stretch gets replaced. We mark which side of the property line holds the defect and film the finished line.',
+        body: 'Our plumber runs a camera through the cleanout while you or the property manager watch the feed. A grease plug usually comes off with the jetter, while roots and softer clogs answer to a cable. Then the camera takes another lap, studying the walls past the blockage to judge what shape the pipe is in. A line that kept its shape can often be relined, and a collapsed or separated stretch gets replaced; in Crescent Springs, pipe that has genuinely failed is priced on paper ahead of any excavation. We mark which side of the property line holds the defect and film the finished line.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Crescent Springs',
@@ -54,7 +54,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'How much does sewer backup repair cost in Crescent Springs?',
-        a: 'That depends on what sits in the pipe. Jetting a grease plug from a building line is a different job from cutting out a cracked length. A phone quote that shifts once we arrive isn’t our way. Once the camera has run, you sign off on a written flat rate before work, and qualifying homeowners may finance.',
+        a: 'That depends on what sits in the pipe. Jetting a grease plug from a building line is a different job from cutting out a cracked length, which is why we don’t give a phone quote that shifts once we arrive. Once the camera has run, you sign off on a written flat rate before work, and qualifying homeowners may finance.',
       },
       {
         q: 'Does a sewer repair in Crescent Springs mean digging up the ground?',

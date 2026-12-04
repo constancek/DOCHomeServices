@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Plenty of the AC we look after in Aurora was added to a house that predates it by decades; Census figures put 38.8% of homes there at 1939 or earlier. In those houses the ducts were worked in afterward, the air handler often ended up in a basement or attic, and the outdoor unit sits in a narrow gap beside the wall. Many two- to four-unit buildings mean several systems and one owner booking them. Prices are flat and set before work, and we’ll say so if nothing needs doing.',
+    'Plenty of the AC we look after in Aurora was added to a house that predates it by decades; Census figures put 38.8% of homes there at 1939 or earlier. In those houses the ducts were worked in afterward, the air handler often ended up in a basement or attic, and the outdoor unit sits in a narrow gap beside the wall. The town also has many two- to four-unit buildings, which means several systems and one owner booking them. Either way, prices are flat and set before work, and we’ll say so if nothing needs doing.',
   commonIntro:
     'In Aurora, spring visits usually get booked once an owner notices one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Aurora',
-        body: 'We usually start indoors in Aurora. A loaded filter gets swapped, the evaporator coil gets a look, and the condensate line is flushed out to its drain. In an attic, the pan under that coil is all that stands between a clog and a stained ceiling, so we check it for rust and standing water. At the outdoor unit, the coil is rinsed and leaves raked out of the base. We meter the capacitor and contactor, tug on connections, read refrigerant pressures and measure airflow. Low pressure points to a leak, priced on its own. After a thermostat test, a full cooling run finishes up. Parts wait for your yes.',
+        body: 'We usually start indoors in Aurora. A loaded filter gets swapped, the evaporator coil gets a look, and the condensate line is flushed out to its drain. In an attic, the pan under that coil is all that stands between a clog and a stained ceiling, so we check it for rust and standing water. At the outdoor unit, the coil is rinsed and leaves raked out of the base. We meter the capacitor and contactor, tug on connections, read refrigerant pressures and measure airflow. Low pressure points to a leak, which gets priced on its own. A thermostat test and a full cooling run finish the visit, and any parts wait for your yes.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'The owners in Aurora who get real value from a spring visit are those with an AC that has no service history, a house that just changed hands, or a converted two- to four-family building full of units. Water by the indoor unit, a new noise or one floor running warmer add to the case. There’s little value on a system serviced last year that still works fine. When cooling has stopped or the lines have iced, call AC Repair instead. Once we’ve told you a replacement is due, keep the money for it. Swap grey filters and keep the outdoor unit clear in between. Yearly is enough.',
+        body: 'The owners in Aurora who get real value from a spring visit are those with an AC that has no service history, a house that just changed hands, or a converted two- to four-family building full of units, and water by the indoor unit, a new noise or one floor running warmer add to the case. There’s little value on a system serviced last year that still works fine. When cooling has stopped or the lines have iced, call AC Repair instead, and once we’ve told you a replacement is due, keep the money for it. In between, swap gray filters and keep the outdoor unit clear, and a yearly visit is enough.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Aurora',
-        body: 'Gas is the more common heat in Aurora, so central air there usually shares its ducts with a gas furnace and gets a single spring service. Homes heated by electricity may have a heat pump instead, cooling in summer and heating in winter. Because it never gets a season off, it needs a fall service too, when we test the reversing valve and defrost controls. Ductless heads in converted apartments get their filters washed.',
+        body: 'Gas is the more common heat in Aurora, so central air there usually shares its ducts with a gas furnace and gets a single spring service. Homes heated by electricity may have a heat pump instead, cooling in summer and heating in winter. Because it never gets a season off, it needs a fall service too, when we test the reversing valve and defrost controls. Converted apartments sometimes cool with ductless heads instead, and those get their filters washed.',
       },
     ],
     whyTitle: 'Why Homeowners in Aurora Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'What can I do safely to look after an AC?',
-        a: 'Put in a new filter when the old one looks grey, rake leaves and grass out from around the outdoor cabinet, keep rugs and furniture off the registers, and replace weak thermostat batteries. The panels, the copper piping and the coil fins outside are ours to deal with.',
+        a: 'Put in a new filter when the old one looks gray, rake leaves and grass out from around the outdoor cabinet, keep rugs and furniture off the registers, and replace weak thermostat batteries. The panels, the copper piping and the coil fins outside are ours to deal with.',
       },
     ],
   },

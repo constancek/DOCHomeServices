@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'With a newer house in Monroe, the surge usually costs more than the meter box the limb pulled off, and one storm can deliver both. Census figures date the median house to 2001, and nearly nine in ten are detached, so storm damage tends to mean a box on the siding outside and fried control boards inside. Older houses in the original town core add roof masts and older panels. We photograph the damage and set the price first.',
   emergencyParagraph:
-    'In Monroe, a storm outage silences the furnace or heat pump, the cooling and the sump pump together, sometimes in the rain. A line down is for 911 and your utility. Next morning, houses on the Butler and Warren County sides all phone at once, yet we still get to most of them that day, weekends included.',
+    'In Monroe, a storm outage silences the furnace or heat pump, the cooling and the sump pump together, sometimes in the rain. If a line is down, report it to 911 and your utility first. The next morning, houses on the Butler and Warren County sides all phone at once, yet we still get to most of them that day, weekends included.',
   commonIntro:
     'With most houses built since 2000, these are the storm repairs we handle in Monroe:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Monroe',
-        body: 'A wire lying in a yard in Monroe is live until someone qualified says it isn’t. Kids and the dog go inside, the branch on it stays put, and 911 and your utility get the first calls. Put a portable generator out on the open driveway and run the freezer’s cord to it. Joined to the house wiring with no transfer switch, it pushes current up toward the pole, where a lineworker could be killed. Quit resetting a main breaker that trips again, and ring us about the meter or mast before the yard gets cleared.',
+        body: 'A wire lying in a yard in Monroe is live until someone qualified says it isn’t, so kids and the dog go inside, the branch on it stays put, and 911 and your utility get the first calls. If the freezer needs power, put a portable generator out on the open driveway and run the freezer’s cord to it. Joined to the house wiring with no transfer switch, that generator pushes current up toward the pole, where a lineworker could be killed. Quit resetting a main breaker that trips again, and ring us about the meter or mast before the yard gets cleared.',
       },
       {
         title: 'Surge Damage After a Storm in Monroe',
@@ -50,7 +50,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'What does the insurance adjuster need after storm damage in Monroe?',
-        a: 'Most adjusters want photos taken before the work and an invoice itemised by part. Storm damage to your own equipment runs through your homeowner’s insurance, not the utility. We take the photos as soon as we get there, and qualifying homeowners can finance the job.',
+        a: 'Most adjusters want photos taken before the work and an invoice itemized by part. Because storm damage to your own equipment runs through your homeowner’s insurance, not the utility, we take those photos as soon as we get there and lay out the invoice part by part. Qualifying homeowners in Monroe can finance the job.',
       },
       {
         q: 'How soon can an electrician reach Monroe after a storm?',

@@ -27,15 +27,15 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Edgewood',
-        body: 'In Edgewood, most houses benefit from a plan for the whole floor instead of one new fixture at a time. Over kitchen counters, recessed cans deliver the focused light a lone ceiling fixture never managed. A den or living room gets two layers, a calm base glow and accent light grazing a fireplace or bookshelves. Bedrooms and baths get fixtures that match their finish and use. A finished lower level wants even coverage from the stairs to the back wall, and the garage wants bright, steady light. If a single light quits, swap the bulb and peek at the breaker before anything else.',
+        body: 'In Edgewood, most houses benefit from a plan for the whole floor instead of one new fixture at a time, because each room asks for a different kind of light. Over kitchen counters, recessed cans deliver the focused light a lone ceiling fixture never managed. A den or living room gets two layers, a calm base glow and accent light grazing a fireplace or bookshelves, while bedrooms and baths get fixtures that match their finish and use. A finished lower level wants even coverage from the stairs to the back wall, and the garage wants bright, steady light. If a single light quits, swap the bulb and peek at the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Edgewood',
-        body: 'Even a newer house earns a look inside the ceiling box before you buy, because an old box lacking a bare copper ground shrinks the list of safe fixtures. A switch box without a neutral is the other snag, and many smart switches go dark without that wire. Both have remedies, easier known before a store trip. We watch how the room is used, route the cable, mount the lights and test them. If a room needs a circuit of its own or fresh wiring, the reason and the cost arrive first. Each splice meets current code, and we take care of any permit the work requires.',
+        body: 'Even a newer house earns a look inside the ceiling box before you buy, because an old box lacking a bare copper ground shrinks the list of safe fixtures. A switch box without a neutral is the other snag, and many smart switches go dark without that wire. Both have remedies, and they are easier to plan around before a store trip than after one. Once we know what the boxes hold, we watch how the room is used, route the cable, mount the lights and test them. If a room needs a circuit of its own or fresh wiring, the reason and the cost arrive first. Each splice meets current code, and we take care of any permit the work requires.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Edgewood',
-        body: 'An LED fixture uses less electricity than an incandescent bulb and keeps going far longer, so it fits rooms lit straight through the evening, like the kitchen, the den or a finished lower level. Some original ceiling fixtures in Edgewood still take inefficient screw-in bulbs. Moving those rooms to LED lowers what they pull from the panel and leaves the stepladder in the garage.',
+        body: 'An LED fixture uses less electricity than an incandescent bulb and keeps going far longer, so it fits rooms lit straight through the evening, like the kitchen, the den or a finished lower level. Some original ceiling fixtures in Edgewood still take inefficient screw-in bulbs, and replacing them in the rooms that stay lit longest lowers what those rooms pull from the panel and leaves the stepladder in the garage.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to relight rooms in a house in Edgewood?',
-        a: 'Your fixture choices set part of the figure. The rest depends on repairs to ceiling or switch boxes, any new circuit or fresh cable, and how many rooms the plan covers. A walkthrough comes first, then one flat number you can accept or decline. Qualifying homeowners may finance the job.',
+        a: 'Your fixture choices set part of the figure. The rest depends on what the house needs behind them: repairs to ceiling or switch boxes, any new circuit or fresh cable, and how many rooms the plan covers. So a walkthrough comes first, and after it you get one flat number you can accept or decline. Qualifying homeowners may finance the job.',
       },
       {
         q: 'How do I decide what lighting each room of my house needs?',

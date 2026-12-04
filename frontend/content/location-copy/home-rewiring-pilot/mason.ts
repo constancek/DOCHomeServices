@@ -27,11 +27,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mason',
-        body: 'The biggest gain in most houses here is room to grow. A kitchen, a home office and a finished lower level pull more than a 1990s builder planned for, and a circuit asked to carry too much runs warm. Fresh runs cut that fire risk, and faulty wiring ranks among the leading causes of house fires. They steady the whole system, meet today’s code and leave space for newer heating and cooling equipment, bigger appliances, extra lighting and smart controls. In the few prewar houses, new wire also brings a ground where none existed and pulls out worn insulation. Current wiring counts in your favor at resale.',
+        body: 'The biggest gain in most houses here is room to grow. A kitchen, a home office and a finished lower level pull more than a 1990s builder planned for, and a circuit asked to carry too much runs warm. Faulty wiring ranks among the leading causes of house fires, and fresh runs cut that risk. New wiring also steadies the whole system, meets today’s code and leaves space for newer heating and cooling equipment, bigger appliances, extra lighting and smart controls. In the few prewar houses, it brings a ground where none existed and pulls out worn insulation. All of that counts in your favor at resale, since current wiring is one less question for a buyer.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mason',
-        body: 'Our test results set the scope, and the year the house was built doesn’t. Here that usually means a partial job, like dedicated kitchen circuits after a remodel, fresh runs to a single room, or grounded receptacles swapped in for two-prong ones. When original wire fills the whole house, or aluminum or knob-and-tube shows up room after room, you get two quotes, partial and whole-home, and the whole-home one covers new breakers, balanced circuits and a panel upgrade if the old panel lacks space. First, push the reset on any GFCI in the kitchen, baths, garage or outdoors, because one tripped GFCI can kill several outlets.',
+        body: 'Our test results set the scope, and the year the house was built doesn’t. Here that usually means a partial job, like dedicated kitchen circuits after a remodel, fresh runs to a single room, or grounded receptacles swapped in for two-prong ones. When original wire fills the whole house, or aluminum or knob-and-tube shows up room after room, you get two quotes, partial and whole-home, and the whole-home one covers new breakers, balanced circuits and a panel upgrade if the old panel lacks space. Before you book testing for dead outlets, though, push the reset on any GFCI in the kitchen, baths, garage or outdoors, because one tripped GFCI can kill several outlets and make a sound circuit look like failed wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mason',
@@ -48,7 +48,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'Can we live in the house while it’s rewired in Mason?',
-        a: 'Yes, and most families here do. You’ll know in advance which circuits are going off and when. Where the basement ceiling is still open, new wire can often come up from below, which spares the walls upstairs.',
+        a: 'Yes, and most families here do. You’ll know in advance which circuits are going off and when, so you can plan meals, work and laundry around the gaps. The upstairs can get off lightly too: where the basement ceiling is still open, new wire can often come up from below, which spares the walls.',
       },
       {
         q: 'Why shouldn’t I rewire my own house in Mason?',

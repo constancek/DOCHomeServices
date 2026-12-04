@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Leaks on this hill trace back to old pipe more than bad luck. Census figures give Mount Adams a median build year of 1938, with half its housing standing since 1939 or before, so threaded galvanized risers and cast-iron stacks are the usual suspects. Two out of three households rent, mostly in doubles and two- to four-unit buildings, and water from one unit tends to surface in the unit underneath. Tenants should tell the landlord. Nothing gets opened until you’ve seen the fault and signed off on our flat price.',
+    'Leaks on this hill trace back to old pipe more than bad luck. Census figures give Mount Adams a median build year of 1938, with half its housing standing since 1939 or before, so threaded galvanized risers and cast-iron stacks are the usual suspects. Two out of three households rent, mostly in doubles and two- to four-unit buildings, where water from one unit tends to surface in the unit underneath, so tenants who spot a stain should tell the landlord. Nothing gets opened until you’ve seen the fault and signed off on our flat price.',
   emergencyParagraph:
-    'When a supply line lets go in a double here, it soaks plaster, subfloor and the neighbor’s ceiling until somebody closes the main. Damp framing breeds mold, and asthmatic lungs suffer first. January nights at Cincinnati’s average low near 23°F freeze pipes hugging exterior walls. Our plumbers get to most bursts the same day, Saturdays and Sundays too.',
+    'When a supply line lets go in a double here, it soaks plaster, subfloor and the neighbor’s ceiling until somebody closes the main. Framing that stays damp breeds mold, and asthmatic lungs suffer first. Cold raises the odds of a break, since January nights at Cincinnati’s average low near 23°F freeze pipes hugging exterior walls. Our plumbers get to most bursts the same day, Saturdays and Sundays too.',
   commonIntro:
     'Old doubles and hillside apartment houses in Mount Adams tend to give away a failing pipe through one of the four clues below.',
   localFaqs: [

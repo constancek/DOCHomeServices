@@ -4,7 +4,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
     'Lawrenceburg is a river city where two eras of housing sit side by side. About one home in six went up before 1940 and may still carry galvanized supply pipe or cast-iron drains, while more than a third of all units are in apartment buildings of five or more, where a leak upstairs travels into the flat below. Roughly four in ten households rent, so this page speaks to owners, landlords and tenants, who report leaks to management. Before work starts, you see the problem and a written flat rate.',
   emergencyParagraph:
-    'One split supply line on an upper floor in Lawrenceburg can rain into every flat beneath it until somebody reaches the main. Damp ceilings breed mold, and asthmatic neighbors pay for it first. January lows near 23°F can freeze pipe in an outside wall. Most burst pipes see a plumber that same day, weekends too.',
+    'One split supply line on an upper floor in Lawrenceburg can rain into every flat beneath it until somebody reaches the main, and the damp ceilings it leaves breed mold that asthmatic neighbors pay for first. Winter raises the odds, since January lows near 23°F can freeze pipe in an outside wall. Most burst pipes see a plumber that same day, weekends too.',
   commonIntro:
     'From older houses to newer apartment blocks, a damaged pipe in Lawrenceburg usually reveals itself through one of these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Lawrenceburg',
-        body: 'Which decade raised the building tells us most of the story. The pre-1940 houses hold galvanized lines choking on their own rust and iron drains thinning underneath. Anything put up since 2000 has young pipe, so trouble there starts at a fitting, a stop valve or a braided hose. In multi-unit buildings, one failing joint can stain several ceilings stacked below it. Pipe in outside walls can freeze in a hard cold spell, and harsh drain cleaners speed corrosion in old drains. We confirm the cause first, because each calls for a different repair.',
+        body: 'Which decade raised the building tells us most of the story. The pre-1940 houses hold galvanized lines choking on their own rust and iron drains thinning underneath. Anything put up since 2000 has young pipe, so trouble there starts at a fitting, a stop valve or a braided hose. In multi-unit buildings, one failing joint can stain several ceilings stacked below it. Weather and habits do their own damage in any decade, since pipe in outside walls can freeze in a hard cold spell and harsh drain cleaners speed corrosion in old drains. With that many possible causes, we confirm which one you have first, because each calls for a different repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Lawrenceburg',

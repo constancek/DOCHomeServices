@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue sits on the Ohio across from Mount Adams, and close to two in three of its houses date to 1939 or earlier, by Census figures. That age shows up in our calls as a galvanized line that rusted thin and finally let go, or a cast-iron stack that clogged and shoved sewage back up a tub. About three in ten households rent, often in doubles or small multi-unit buildings. First our plumber stops the water, then you approve one flat figure before any repair.',
+    'Bellevue sits on the Ohio across from Mount Adams, and close to two in three of its houses date to 1939 or earlier, by Census figures. That age shows up in our calls as a galvanized line that rusted thin and finally let go, or a cast-iron stack that clogged and shoved sewage back up a tub. About three in ten households rent, often in doubles or small multi-unit buildings, where one failure can reach more than one family. Whatever the building, our plumber stops the water first, and then you approve one flat figure before any repair.',
   emergencyParagraph:
-    'Sewage creeping across a floor where children play, or a split line raining onto a finished room, gets uglier hour by hour. NOAA normals count about 100 freezing nights, and old supply tucked in an outer wall of a house in Bellevue is first to crack. Most callers here have a plumber at the door that day, Sundays included.',
+    'Sewage creeping across a floor where children play, or a split line raining onto a finished room, gets uglier hour by hour. Winter adds its own risk, because NOAA normals count about 100 freezing nights, and old supply tucked in an outer wall of a house in Bellevue is first to crack. When it happens, most callers here have a plumber at the door that day, Sundays included.',
   commonIntro:
     'When something goes badly wrong in the pre-war houses and doubles of Bellevue, it usually looks like one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Bellevue',
-        body: 'Cast-iron drains cause much of the remaining trouble in Bellevue. When an old stack cracks or scales nearly closed, sewage finds the lowest opening, so the downstairs half of a double usually floods first. Several fixtures gurgling and rising together means the main line, not one sink. A tank weeping at the bottom calls for a repair or a replacement heater, tank or tankless, which we can fit the same day. Pressure collapsing across a whole old house usually means corroded supply giving out. We restore safety and basic function first, then finish the permanent fix.',
+        body: 'Cast-iron drains cause much of the remaining trouble in Bellevue. When an old stack cracks or scales nearly closed, sewage finds the lowest opening, so the downstairs half of a double usually floods first, and several fixtures gurgling and rising together tells you the main line is the problem, not one sink. Water heaters and supply pipes fail in their own ways. A tank weeping at the bottom calls for a repair or a replacement heater, tank or tankless, which we can fit the same day, while pressure collapsing across a whole old house usually means corroded supply giving out. In every case we restore safety and basic function first, then finish the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Bellevue',

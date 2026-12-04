@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'In Springdale, the tank we’re replacing might be in a detached house, a townhouse or an apartment. Census figures show 40.9% of homes are rented and close to a quarter of units sit in buildings of five or more, so plenty of heaters live in closets, one per unit. The houses lean toward the 1960s and 1970s, with the heater in a basement or garage. When an element, thermostat or gas valve is all that’s wrong, we repair it. Owners approve the installed figure in advance.',
+    'In Springdale, the tank we’re replacing might be in a detached house, a townhouse or an apartment. Census figures show 40.9% of homes are rented and close to a quarter of units sit in buildings of five or more, so plenty of heaters live in closets, one per unit. The houses lean toward the 1960s and 1970s, with the heater in a basement or garage. Not every call ends in a new tank: when an element, thermostat or gas valve is all that’s wrong, we repair it. When it does need replacing, owners approve the installed figure in advance.',
   emergencyParagraph:
-    'If a closet tank leaks, crank its cold inlet shut and kill the breaker or gas cock. Smell gas: walk out, leave switches and pilot alone, ring the gas company from the lot. When a carbon monoxide alarm sounds, people exit first. Babies, older relatives and the sick are most exposed. Most calls get a same-day tank, weekends too.',
+    'If a closet tank leaks, crank its cold inlet shut and kill the breaker or gas cock. If you smell gas, walk out, leave the switches and pilot alone, and ring the gas company from the lot. When a carbon monoxide alarm sounds, people exit first. Babies, older relatives and the sick are the most exposed in any of these, and most calls get a same-day tank, weekends too.',
   commonIntro:
     'Springdale mixes apartment closets, townhouse utility rooms and basements in 1960s houses. Tanks there tend to fail in a handful of familiar ways:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Springdale',
-        body: 'Capacity comes from the people and bathrooms a heater serves and from the busiest stretch of the day. A one-bedroom unit near Tri-County Mall needs far less than a family of five in a detached house. Keep the fuel already there: gas service is common in Springdale, and many homes heat with electricity as well, so we match what you have unless you ask to change. Venting, gas piping and wiring get checked before the quote, and the dead tank leaves with us. Tankless gets one honest answer for your space.',
+        body: 'Capacity comes from the people and bathrooms a heater serves and from the busiest stretch of the day, so a one-bedroom unit near Tri-County Mall needs far less than a family of five in a detached house. Keep the fuel already there: gas service is common in Springdale, and many homes heat with electricity as well, so we match what you have unless you ask to change. Venting, gas piping and wiring get checked before the quote, the dead tank leaves with us, and if tankless is on your mind, you get one honest answer about whether it suits your space.',
       },
       {
         title: 'Financing a New Water Heater in Springdale',
-        body: 'You can finance the new heater. Approved applicants get an instant credit decision, and settling early costs nothing extra. An owner with half a dozen tired tanks spread through a complex in Springdale could replace them as a batch, spreading payments, while a homeowner simply avoids a week of cold showers. Each unit carries its own flat-rate figure, signed off before our crew lifts a wrench.',
+        body: 'You can finance the new heater, with an instant credit decision for approved applicants and nothing extra for settling early. That helps in different ways: an owner with half a dozen tired tanks spread through a complex in Springdale could replace them as a batch and spread the payments, while a homeowner simply avoids a week of cold showers. Each unit carries its own flat-rate figure, signed off before our crew lifts a wrench.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Water Heater Installation',
     whyParagraph:
-      'Apartment closets, townhouse utility rooms and 1960s basements across Springdale are everyday work for us. Licensed, insured, background-checked technicians, one flat figure the owner approves, and weekend installs at weekday prices.',
+      'Apartment closets, townhouse utility rooms and 1960s basements across Springdale are everyday work for us. The technicians we send are licensed, insured and background-checked, the owner approves one flat figure, and weekend installs cost the same as weekday ones.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Springdale?',
@@ -50,7 +50,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace the water heater in a rental in Springdale?',
-        a: 'A newer unit with one bad part, like an element or thermostat, gets repaired. Water weeping through the tank wall, rusty hot water, a service call every few months, or a heater that can no longer keep up means replacing. We read the install sticker and quote the owner both.',
+        a: 'A newer unit with one bad part, like an element or thermostat, gets repaired. Replacement makes more sense when water weeps through the tank wall, the hot water comes out rusty, a service call is needed every few months, or the heater can no longer keep up. We read the install sticker to see how old the heater is and quote the owner both options.',
       },
       {
         q: 'What size water heater does a home in Springdale need?',

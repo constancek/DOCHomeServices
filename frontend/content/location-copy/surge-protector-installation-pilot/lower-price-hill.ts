@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most households in Lower Price Hill rent, and most buildings off State Avenue and Eighth Street hold two or more families, so a panel surge protector here is the owner’s call. By Census figures, the median building went up in 1938, and some date back to the 1850s. Panels that old tend to be cramped, full, or split one per flat, and opening them shows whether a device fits. Tenants get a lot from plug-in strips. We look first, say when strips will do, and quote owners before starting.',
+    'Most households in Lower Price Hill rent, and most buildings off State Avenue and Eighth Street hold two or more families, so a panel surge protector here is the owner’s call, while tenants can still get a lot from plug-in strips. By Census figures, the median building went up in 1938, and some date back to the 1850s. Panels that old tend to be cramped, full, or split one per flat, and only opening them shows whether a device fits. We look first, say when strips will do, and quote owners before starting.',
   commonIntro:
     'Two-families, small apartment buildings and old row houses fill the blocks of Lower Price Hill, and these are the signs owners and tenants bring up.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Lower Price Hill',
-        body: 'Each protector needs an open space and a sensible position in its own panel. A crowded or failing panel gets handled first through Electrical Panel Replacement, and only if the owner agrees. Installation follows code and the maker’s directions. For Cincinnati neighborhoods, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit and set the inspection.',
+        body: 'Each protector needs an open space and a sensible position in its own panel, so we check that first. A crowded or failing panel gets handled before the protector goes in, through Electrical Panel Replacement, and only if the owner agrees. Installation then follows code and the maker’s directions. For Cincinnati neighborhoods, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit and set the inspection.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for Surge Protection',

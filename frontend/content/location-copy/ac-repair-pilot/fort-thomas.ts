@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Most Fort Thomas AC repairs are on cooling added to mid-century houses, many of them heat pumps. Census figures show half the homes were built by 1955, so the ducts were laid out for a furnace and the air conditioning came later. Electricity heats 31.4% of homes, a high heat pump share for a town this age, and those units carry the winter too. The city’s General Services Department issues its own HVAC permits if a replacement comes up. We find the fault and price it before any work.',
+    'Most AC repairs in Fort Thomas are on cooling added to mid-century houses, many of them heat pumps. Census figures show half the homes were built by 1955, so the ducts were laid out for a furnace and the air conditioning came later. Electricity heats 31.4% of homes, a high heat pump share for a town this age, and those units carry the winter too. The city’s General Services Department issues its own HVAC permits if a replacement comes up. Whatever the system, we find the fault and price it before any work.',
   emergencyParagraph:
-    'Top-floor apartments and the upstairs of older Fort Thomas houses turn hot fast once cooling stops, and older residents and babies feel it first. CVG daily readings from 1991 to 2020 average 22 days a year at 90 degrees or more. Most Fort Thomas cooling breakdowns get a technician the day you report them, Saturdays and Sundays included.',
+    'Top-floor apartments and the upstairs of older Fort Thomas houses turn hot fast once cooling stops, and older residents and babies feel it first. Those days are not rare here: CVG daily readings from 1991 to 2020 average 22 days a year at 90 degrees or more. When cooling breaks down in Fort Thomas, most calls get a technician the day you report them, Saturdays and Sundays included.',
   commonIntro:
     'Fort Thomas divides between 1950s houses on gas furnaces and electrically heated homes and apartments that rely on heat pumps. Here is what breaks most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some Fort Thomas cooling complaints clear up in five minutes. Swap the filter, look at the thermostat to be sure it reads cool, and give a tripped breaker a single reset. Heat pump owners should also trim back shrubs and pull mulch away from the outdoor cabinet. When cold air comes back, there’s nothing for us to do. Have a technician out if ice coats the copper lines or the condenser drones with its fan stopped. We go over the equipment inside and out, show you what failed and put a flat price in front of you. After your yes, we repair it and watch a full cycle.',
+        body: 'Some cooling complaints in Fort Thomas clear up in five minutes. Swap the filter, look at the thermostat to be sure it reads cool, and give a tripped breaker a single reset. Heat pump owners should also trim back shrubs and pull mulch away from the outdoor cabinet so it can breathe. When cold air comes back after that, there’s nothing for us to do. Ice coating the copper lines or a condenser droning with its fan stopped is another story, and that calls for a technician. We go over the equipment inside and out, show you what failed and put a flat price in front of you, and after your yes, we repair it and watch a full cycle.',
       },
       {
         title: 'Repair or Replace Your AC in Fort Thomas?',
@@ -50,7 +50,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'Why does my Fort Thomas AC run but blow warm air?',
-        a: 'See whether the filter is clogged, the thermostat is set wrong or the breaker has tripped. If all three look right, suspect a dead capacitor or escaping refrigerant. Heat pump owners have one more possibility: a reversing valve stuck on heat. We find out which before you see a price.',
+        a: 'Start by seeing whether the filter is clogged, the thermostat is set wrong or the breaker has tripped. If all three look right, suspect a dead capacitor or escaping refrigerant, and heat pump owners have one more possibility, a reversing valve stuck on heat. We find out which it is before you see a price.',
       },
     ],
   },

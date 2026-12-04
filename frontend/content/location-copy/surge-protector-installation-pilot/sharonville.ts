@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Much of Sharonville was built in the 1970s through the 1990s, with a median build year of 1974 in Census figures. Houses from those decades usually have a decent breaker box, and today they are packed with video doorbells, mesh routers, smart thermostats and appliances that run on circuit boards. Around four in ten homes are rented, many in apartment complexes, where strips are the tenant’s tool. We inspect the panel before anything is sold, tell you honestly if strips cover it, and you approve a price first.',
+    'Much of Sharonville was built in the 1970s through the 1990s, with a median build year of 1974 in Census figures. Houses from those decades usually have a decent breaker box, but today they are packed with video doorbells, mesh routers, smart thermostats and appliances that run on circuit boards. Around four in ten homes are rented, many in apartment complexes, where plug-in strips are the tenant’s tool and the panel belongs to the owner. In either situation we inspect the panel before anything is sold, tell you honestly if strips cover it, and you approve a price first.',
   commonIntro:
     'These warning signs show up in houses and condos all over Sharonville before owners ask about protecting the whole panel.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Sharonville',
-        body: 'The biggest win in a house in Sharonville is usually the connected equipment. Smart thermostats, video doorbells, network gear and appliances with touch controls all take damage from the small surges that grid fluctuations and big appliances cycling on and off produce, often without anyone noticing until something fails. Central air and a newer furnace sit on the same panel. A device there sends excess voltage to ground before it spreads, protecting the HVAC system, supporting the smart home setup, helping equipment last longer and lowering the risk of a fire from a power spike. Storm season gets less nerve-racking as well.',
+        body: 'The biggest win in a house in Sharonville is usually the connected equipment. Smart thermostats, video doorbells, network gear and appliances with touch controls all take damage from the small surges that grid fluctuations and big appliances cycling on and off produce, often without anyone noticing until something fails. The central air and a newer furnace sit on the same panel and share that exposure. A device at the panel sends excess voltage to ground before it spreads, protecting the HVAC system, supporting the smart home setup, helping equipment last longer and lowering the risk of a fire from a power spike, which makes storm season less nerve-racking as well.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Sharonville',
-        body: 'If you rent in one of the apartment complexes, or your list of valuables stops at a TV and a computer, spend your money on two well-made strips instead of us. A panel unit is the smarter buy once the house carries central air, a furnace controlled by a board, a smart home system and appliances full of electronics, with strips kept on the touchiest equipment. Rule out two things before buying. Breakers that keep tripping or lights that keep flickering often trace to a loose connection or failing panel, which we hunt down first. A strip that soaked up one big surge may have nothing left.',
+        body: 'If you rent in one of the apartment complexes, or your list of valuables stops at a TV and a computer, spend your money on two well-made strips instead of us. A panel unit is the smarter buy once the house carries central air, a furnace controlled by a board, a smart home system and appliances full of electronics, with strips kept on the touchiest equipment. Either way, rule out two things before buying. Breakers that keep tripping or lights that keep flickering often trace to a loose connection or failing panel, which no protector will cure, so we hunt that down first. And a strip that already soaked up one big surge may have nothing left, so it shouldn\'t be trusted to stop the next one.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Sharonville',
-        body: 'The protector needs an open spot in the panel and a placement the manufacturer allows. A full or failing panel gets taken care of first, perhaps with an electrical panel replacement, and you decide. We wire it to code. Sharonville has its own permit office, and the City of Sharonville, which issues electrical permits, gets the application from us, along with the inspection.',
+        body: 'The protector needs an open spot in the panel and a placement the manufacturer allows. If the panel is full or failing, that gets taken care of first, perhaps with an electrical panel replacement, and the choice is yours. Either way, we wire the protector to code. Sharonville has its own permit office, so the City of Sharonville, which issues electrical permits, gets the application from us, along with the inspection request.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Surge Protection',

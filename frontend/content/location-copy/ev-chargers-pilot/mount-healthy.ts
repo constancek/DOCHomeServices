@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Plenty of houses in Mount Healthy can add a Level 2 charger, though a 1950s panel is often crowded already. Census figures put the median home in this small city at 1956, and 1,707 of its 2,987 homes are freestanding, which suits charging when the car parks off the street. Close to half are rented, so a landlord usually decides. Our visit opens with the panel and a load calculation, includes a frank word if the Level 1 cord covers you, and closes on a price you approve first.',
+    'Plenty of houses in Mount Healthy can add a Level 2 charger, though a 1950s panel is often crowded already. Census figures put the median home in this small city at 1956, and 1,707 of its 2,987 homes are freestanding, which suits charging when the car parks off the street. Close to half are rented, so a landlord usually decides whether a charger goes in. Because the panel is the likely limit, our visit opens with it and a load calculation, includes a frank word if the Level 1 cord covers you, and closes on a price you approve first.',
   commonIntro:
     'Close to half the houses in this city are rentals and plenty went up during the 1950s, which shapes the four requests below.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mount Healthy',
-        body: 'Measured against a household outlet, Level 2 is much quicker, so every charge carries you further and the car sits out of action less. Connect it when you get in from work, and the battery’s ready at breakfast without queuing at a public charger across town. Paying for electricity at home generally undercuts public charging, and lots of utilities knock the price down late at night, so quiz yours. A proper install pairs breaker, conductor and ground with the charger and stops a 1950s panel running hot under fresh demand. Renters and buyers in this city now ask whether a home station comes with the place.',
+        body: 'Measured against a household outlet, Level 2 is much quicker, so every charge carries you further and the car sits out of action less. Connect it when you get in from work, and the battery’s ready at breakfast without waiting at a public charger across town. Paying for electricity at home generally undercuts public charging, and lots of utilities knock the price down late at night, so ask yours. A proper install pairs breaker, conductor and ground with the charger and stops a 1950s panel running hot under fresh demand. The station counts later too, since renters and buyers in this city now ask whether a home station comes with the place.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mount Healthy',
@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Healthy',
-        body: 'In this city the 1956 median is a hint, and the load calculation is the verdict. With room, the charger earns its own breaker and circuit. If capacity falls short, you’ll see a load-management device and a panel or service upgrade priced against each other, and the pick is yours. We pull whatever permit the job needs, book the final inspection and keep the landlord or owner posted throughout.',
+        body: 'In this city the 1956 median is a hint, and the load calculation is the verdict. With room, the charger earns its own breaker and circuit. If capacity falls short, you’ll see a load-management device and a panel or service upgrade priced against each other, and the pick is yours. Whichever way it goes, we pull whatever permit the job needs, book the final inspection and keep the landlord or owner posted throughout.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for EV Charger Installation',
@@ -44,11 +44,11 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a Level 2 charger install cost in Mount Healthy?',
-        a: 'A flat rate follows our look at the panel. Three inputs shape it, namely the charger itself, how far cable must travel to the parking spot, and any panel changes the numbers call for. Landlords and owners approve it before work starts, and financing can spread it out.',
+        a: 'You get a flat rate after we look at the panel. Three inputs shape it, namely the charger itself, how far cable must travel to the parking spot, and any panel changes the numbers call for. Landlords and owners approve that figure before work starts, and financing can spread it out.',
       },
       {
         q: 'How long does it take to install a home charger in Mount Healthy?',
-        a: 'Most jobs here wrap up in several hours. Upgrading the panel stretches that, and the load calculation tells us early whether you need it. The timeline comes before we start, so a landlord can tell tenants when to expect us at the house.',
+        a: 'Most jobs here wrap up in several hours. Upgrading the panel stretches that, and the load calculation tells us early whether you need one, so it doesn’t turn up halfway through. You get the timeline before we start, which also lets a landlord tell tenants when to expect us at the house.',
       },
       {
         q: 'Why shouldn’t I install an EV charger myself in Mount Healthy?',

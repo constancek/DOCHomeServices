@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Mid-century houses in Amberley were usually wired for one light per room, which is why so many owners ask us to brighten a dining room or a long bedroom corridor. Whether that works depends on the box overhead, any ground wire, and whether the light is new to its spot. Census figures date the typical house to 1959, and almost every one is a detached, owner-lived home from the 1940s to the 1970s. We inspect the box and the conductors, then quote, all before the old glass comes off.',
+    'Mid-century houses in Amberley were usually wired for one light per room, which is why so many owners ask us to brighten a dining room or a long bedroom corridor. Census figures date the typical house to 1959, and almost every one is a detached, owner-lived home from the 1940s to the 1970s. Whether a brighter plan works depends on the box overhead, any ground wire, and whether the light is new to its spot, so we inspect the box and the conductors, then quote, all before the old glass comes off.',
   commonIntro:
     'These four requests turn up constantly in the ranches and colonials of Amberley.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Amberley',
-        body: 'Plenty of ceilings in Amberley still hold the original fixture from the Eisenhower or Kennedy years, and retiring one is a quick lift for any room. Should a light stop working, start by swapping the bulb, then test the wall switch and look over the breakers, and confirm that a dimmer on that light carries an LED rating. After we lower the old fixture, we see how the box is fixed, how the wire insulation has aged and whether a ground exists. Anything below code is brought up to it, and the new fixture is fastened, wired and tested.',
+        body: 'Plenty of ceilings in Amberley still hold the original fixture from the Eisenhower or Kennedy years, and retiring one is a quick lift for any room. After we lower the old fixture, we see how the box is fixed, how the wire insulation has aged and whether a ground exists. Anything below code is brought up to it, and the new fixture is fastened, wired and tested. If a light simply stops working, start by swapping the bulb, then test the wall switch and look over the breakers, and confirm that a dimmer on that light carries an LED rating.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Amberley',
@@ -35,7 +35,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Amberley',
-        body: 'Trading old fixtures for LED ones is about the simplest upgrade a house in Amberley can get. LED bulbs hold a steady glow, use less electricity, run cool and almost never need swapping. Give a kitchen general ceiling light plus pendants where people chop and plate, aim the dining fixture at the table, layer the living room, and add enough hall fixtures to erase the gloomy stretches.',
+        body: 'Trading old fixtures for LED ones is about the simplest upgrade a house in Amberley can get. LED bulbs hold a steady glow, use less electricity, run cool and almost never need swapping. Where they go counts just as much: give a kitchen general ceiling light plus pendants where people chop and plate, aim the dining fixture at the table, layer the living room, and add enough hall fixtures to erase the gloomy stretches.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Light Fixtures',

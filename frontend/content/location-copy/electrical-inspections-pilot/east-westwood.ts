@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who signs off electrical work in East Westwood?',
-      a: 'East Westwood is inside Cincinnati, so permitted wiring jobs go through the city’s Department of Buildings & Inspections, whose inspector passes or fails the finished job. That visit is tied to a permit. What we sell is different: a top-to-bottom safety review of your system, delivered as a written report. We file permits ourselves.',
+      a: 'East Westwood is inside Cincinnati, so permitted wiring jobs go through the city’s Department of Buildings & Inspections, whose inspector passes or fails the finished job. That visit is tied to a permit. What we sell is different: a top-to-bottom safety review of your system, delivered as a written report. If the review leads to permitted repairs, we file those permits ourselves.',
     },
     {
       q: 'I rent in East Westwood and half my outlets are dead. What now?',
@@ -36,7 +36,7 @@ export const eastWestwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why East Westwood Landlords and Residents Call Us',
     whyParagraph:
-      'Landlords with East Westwood units want clear findings by unit and flat prices they can plan around. Our electricians are licensed and insured, pass background checks and drug tests, and we’ve been family owned since 1993.',
+      'Landlords with units in East Westwood want clear findings by unit and flat prices they can plan around. The electricians who do that work are licensed and insured and pass background checks and drug tests, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does an East Westwood electrical inspection cost?',

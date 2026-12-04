@@ -35,7 +35,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Maineville',
-        body: 'Where the builder put nothing outdoors by the seating, we bring a dedicated line out of the panel. Most go via a soffit, and some duck under a slim slot of lawn to a post. It can switch from the kitchen. Ground-fault protection sits on the run and each splice lives in a gasketed box, because NOAA counts about 100 nights a year at or below freezing. We pull any permit required and price it first.',
+        body: 'Where the builder put nothing outdoors by the seating, we bring a dedicated line out of the panel. Most go via a soffit, some duck under a slim slot of lawn to a post, and the new line can switch from the kitchen. Ground-fault protection sits on the run and each splice lives in a gasketed box, because NOAA counts about 100 nights a year at or below freezing. We pull any permit required and price the job first.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How long does patio lighting installation take in Maineville?',
-        a: 'Most patio installs are done in a single day, and a broad slab with a grill station uses up most of it. Hooking lights onto outdoor wiring the house already has makes hardly a sound. A brand new line might mean opening a soffit or a seam of turf, and we tell you which beforehand.',
+        a: 'Most patio installs are done in a single day, and a broad slab with a grill station uses up most of it. How much disruption that day brings depends on where the power comes from. Hooking lights onto outdoor wiring the house already has makes hardly a sound, while a brand new line might mean opening a soffit or a seam of turf, and we tell you which beforehand.',
       },
       {
         q: 'What keeps wired patio lights safe through winter in Maineville?',

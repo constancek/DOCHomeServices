@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Elsmere housing spans more than a century, so no two inspections here look alike. Census figures put the median home at 1970, yet 13.2% went up in 1939 or earlier and 19.6% in 2000 or later. In the oldest houses we look hard for cloth-covered wire and two-prong outlets. In 1960s homes it is usually panel size. Newer ones mostly get booked for a sale or a big appliance. We check every part, write it down and price repairs before doing any.',
+    'Housing in Elsmere spans more than a century, so no two inspections here look alike. Census figures put the median home at 1970, yet 13.2% went up in 1939 or earlier and 19.6% in 2000 or later. Each era brings its own usual concern. In the oldest houses we look hard for cloth-covered wire and two-prong outlets, in 1960s homes it is usually panel size, and newer ones mostly get booked for a sale or a big appliance. We check every part, write it down and price repairs before doing any.',
   commonIntro:
     'Elsmere has early 1900s houses, postwar ranches, newer builds and a few hundred mobile homes. These are the findings that come up most:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'You may not need us at all. If a bathroom or outdoor outlet goes dead, press reset on each GFCI in the house; one can protect outlets in several rooms. Reset a tripped breaker once, and if it stays on, leave it be. Check the bulb before blaming the fixture. In a newer house with a clean buyer’s inspection, skip the visit. Do book us for a fuse box, two-prong outlets throughout, flickering on several circuits, extension cords standing in for wiring, or an older house about to change hands or take on a big new load.',
+        body: 'You may not need us at all. If a bathroom or outdoor outlet goes dead, press reset on each GFCI in the house, since one can protect outlets in several rooms. Reset a tripped breaker once, and if it stays on, leave it be, and check the bulb before blaming the fixture. In a newer house with a clean buyer’s inspection, skip the visit. Older wiring changes the picture, so do book us for a fuse box, two-prong outlets throughout, flickering on several circuits, extension cords standing in for wiring, or an older house about to change hands or take on a big new load.',
       },
       {
         title: 'Inspection, Repair or Rewire in Elsmere?',
@@ -36,11 +36,11 @@ export const elsmere: LocationServiceCopy = {
     ],
     whyTitle: 'Why Elsmere Homeowners and Landlords Call Us',
     whyParagraph:
-      'A quarter of Elsmere households rent, so we hear from owners, landlords and buyers alike. Our electricians are licensed and insured, pass background checks and drug tests, and quote flat rates first.',
+      'A quarter of Elsmere households rent, so we hear from owners, landlords and buyers alike. Whoever calls gets electricians who are licensed and insured, pass background checks and drug tests, and quote flat rates first.',
     sharedFaqs: [
       {
         q: 'What will an electrical inspection cost me in Elsmere?',
-        a: 'That depends on the size of the home and what the report is for. A mobile home before a sale is a quicker visit than an old two-story house before a renovation. We give you a flat price before starting, and repairs are quoted on their own.',
+        a: 'That depends on the size of the home and what the report is for. A mobile home before a sale, for instance, is a quicker visit than an old two-story house before a renovation. Whichever it is, we give you a flat price before starting, and repairs are quoted on their own.',
       },
       {
         q: 'What does the inspection cover?',

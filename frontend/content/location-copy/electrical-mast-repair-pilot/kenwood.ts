@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Most of Kenwood was built in the 1960s and 1970s, with a Census median of 1967, and condos and apartment buildings make up a good part of it. Close to four households in ten rent. A mast on a house from that era has had more than fifty years of sun and ice working on its seals. Once they give, water heads down the cable to the meter. We inspect the whole service entrance and quote a set price first.',
+    'Most of Kenwood was built in the 1960s and 1970s, with a Census median of 1967, and condos and apartment buildings make up a good part of it, with close to four households in ten renting. A mast on a house from that era has had more than fifty years of sun and ice working on its seals, and once they give, water heads down the cable to the meter. Because the damage travels, we inspect the whole service entrance and quote a set price first.',
   emergencyParagraph:
     'Pick up the phone if a branch has ripped the mast off the house, the weatherhead is giving off sparks or several rooms have gone dark. Wires on the ground can still be energized, so stand well back and get Duke Energy Ohio on the phone. On our end, house-side repairs usually happen that same day, weekends as well.',
   commonIntro:
@@ -41,7 +41,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Kenwood',
-        body: 'The utility’s gear runs from the pole to your house and includes the meter. Everything mounted on the house, from the meter box and cable to the riser, weatherhead and pipe, is yours. Repair day has a set rhythm. Service gets shut off, we work, usually within a single day, an inspector looks it over, and the lights come back. Because it all waits on that inspection, the permit goes in as soon as you book.',
+        body: 'The utility’s gear runs from the pole to your house and includes the meter, while everything mounted on the house, from the meter box and cable to the riser, weatherhead and pipe, is yours. Repair day has a set rhythm: service gets shut off, we do the work, usually within a single day, an inspector looks it over, and the lights come back. Because it all waits on that inspection, the permit goes in as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Kenwood Choose Us for Mast Repair',

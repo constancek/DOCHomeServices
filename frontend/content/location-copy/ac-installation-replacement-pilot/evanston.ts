@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 70.9% of the houses in Evanston to 1939 or earlier, standing on what the neighborhood’s National Register nomination calls small, narrow lots. Nobody planned those for central air, so retrofits snake supply lines through closets to an attic air handler, and the condenser gets wedged into a side yard a few strides across. Houses that skipped ducts need new runs or ductless heads. Two-family owners decide for their tenants. The number is fixed before work, and we flag any repair that would carry the old unit.',
+    'Census figures date 70.9% of the houses in Evanston to 1939 or earlier, standing on what the neighborhood’s National Register nomination calls small, narrow lots. Nobody planned those for central air, so retrofits snake supply lines through closets to an attic air handler, and the condenser gets wedged into a side yard a few strides across. Houses that skipped ducts altogether need new runs or ductless heads instead. In a two-family house, the owner makes the call for the tenants. Either way, the number is fixed before work, and we flag any repair that would carry the old unit.',
   emergencyParagraph:
-    'Without AC, an older parent, a baby or anyone sick or short of breath can get into trouble, and around 21 days a year reach 90F by National Weather Service counts. When a breaker won’t stay on, stop resetting it. We usually install a replacement the same day from inventory, weekends included; otherwise you hear what comes next.',
+    'Without AC, an older parent, a baby or anyone sick or short of breath can get into trouble, and around 21 days a year reach 90F by National Weather Service counts. If the system quits and a breaker won’t stay on, stop resetting it and call us instead. We usually install a replacement the same day from inventory, weekends included; otherwise you hear what comes next.',
   commonIntro:
     'In pre-war houses on narrow lots near Xavier and Montgomery Road, these are the problems that lead to a new AC.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Evanston, and When a Repair Will Do',
-        body: 'How long the house has stood matters less than what’s bolted to the slab outside. When a newer unit has a single fault, maybe a capacitor that’s puffed up, a contactor scorched at the points, a fan motor that’s frozen or a fitting weeping oil and refrigerant, we repair it at a quoted price. A compressor that’s dead, a coil leaking from several points, breakdowns stacking up, unobtainable parts, or upstairs rooms that swelter through every fix tip it toward replacement. An April install beats a July emergency for plenty of owners. One visit gets you both numbers to weigh.',
+        body: 'How long the house has stood matters less than what’s bolted to the slab outside. When a newer unit has a single fault, maybe a capacitor that’s puffed up, a contactor scorched at the points, a fan motor that’s frozen or a fitting weeping oil and refrigerant, we repair it at a quoted price. A compressor that’s dead, a coil leaking from several points, breakdowns stacking up, unobtainable parts, or upstairs rooms that swelter through every fix tip it toward replacement. Timing counts as well, since for plenty of owners an April install beats a July emergency. One visit gets you both numbers to weigh.',
       },
       {
         title: 'Choosing the Right New AC in Evanston',

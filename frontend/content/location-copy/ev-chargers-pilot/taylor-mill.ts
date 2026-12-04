@@ -27,11 +27,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Taylor Mill',
-        body: 'For a household juggling two EVs on one cord, the main benefit is ending the turn-taking. Level 2 pours energy into a battery at a pace a wall socket can’t match, so each car can be topped up overnight and the weekend trip to a public station disappears. Paying your own utility usually works out cheaper than public charging, and many utilities set off-peak rates that reward a late start. A licensed install is the safety half, with breaker, conductor and ground all matched so nothing cooks inside the wall. Northern Kentucky buyers are also starting to look for a charger.',
+        body: 'For a household juggling two EVs on one cord, the main benefit is ending the turn-taking. Level 2 pours energy into a battery at a pace a wall socket can’t match, so each car can be topped up overnight and the weekend trip to a public station disappears. Paying your own utility usually works out cheaper than public charging, and many utilities set off-peak rates that reward a late start. A licensed install is the safety half, with breaker, conductor and ground all matched so nothing cooks inside the wall. There’s a resale side as well, since buyers in Northern Kentucky are starting to look for a charger in the houses they consider.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Taylor Mill',
-        body: 'Remote workers and short-hop drivers in Taylor Mill can often get by without us. Their mileage is light enough for the basic cord, drawing ordinary 120-volt power from a decent outlet near the car. Look that outlet over first. It shouldn’t share a circuit with anything heavy, it shouldn’t be loose or cracked, and it shouldn’t warm up overnight. Skip the extension cord entirely. A weekday commute or a second EV usually tips things toward Level 2, wired on a 240-volt circuit set aside for the charger. Houses where the car can only park on the street are poor candidates, and we say so before quoting.',
+        body: 'Remote workers and short-hop drivers in Taylor Mill can often get by without us. Their mileage is light enough for the basic cord, drawing ordinary 120-volt power from a decent outlet near the car, but that outlet deserves a look first. It shouldn’t share a circuit with anything heavy, it shouldn’t be loose or cracked, and it shouldn’t warm up overnight, and an extension cord should be skipped entirely. A weekday commute or a second EV usually tips things toward Level 2, wired on a 240-volt circuit set aside for the charger. Houses where the car can only park on the street are poor candidates, and we say so before quoting.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Taylor Mill',
@@ -44,7 +44,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an EV charger installation cost in Taylor Mill?',
-        a: 'One flat figure, given after a look at the panel. Your choice of charger, the cable length out to the parking spot, and any panel work drive it up or down. A second charger or a panel upgrade adds to the total. Financing is available for any of it.',
+        a: 'One flat figure, given after a look at the panel. Your choice of charger, the cable length out to the parking spot and any panel work drive it up or down, so a second charger or a panel upgrade adds to the total. Financing is available for any of it.',
       },
       {
         q: 'How long does it take to install an EV charger in Taylor Mill?',

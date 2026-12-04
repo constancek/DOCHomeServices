@@ -27,7 +27,7 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in East Price Hill',
-        body: 'Porch lanterns, side-door sconces and a motion head over the alley gate are line-voltage pieces, tied into a house circuit. Stairs are where low-voltage pays off, with step lights set into risers or beside each flight and path lights along terraced walks, all run from a 12-volt transformer. Every outdoor fixture we mount here is wet-location rated, since indoor hardware fails in hill weather within a season or two. LED draws little and outlives older bulbs. If a light that worked last week goes out, test a new bulb, the wall switch, the breaker and the timer or photocell before anything else.',
+        body: 'Porch lanterns, side-door sconces and a motion head over the alley gate are line-voltage pieces, tied into a house circuit. Stairs are where low-voltage pays off, with step lights set into risers or beside each flight and path lights along terraced walks, all run from a 12-volt transformer. Every outdoor fixture we mount here is wet-location rated, since indoor hardware fails in hill weather within a season or two, and the LED lamps inside draw little and outlive older bulbs. Because of that, if a light that worked last week goes out, test a new bulb, the wall switch, the breaker and the timer or photocell before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in East Price Hill',
@@ -35,7 +35,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in East Price Hill',
-        body: 'January lows here sit near 23°F, per NOAA, and freeze-thaw pries at any sloppy outdoor connection. We pull outdoor-rated cable, use sealed boxes and GFCI protection, and run a dedicated circuit when the load needs one. Cable laid along a terraced yard and any switch added indoors get priced first. Inspection Bureau, Inc. (IBI) reviews electrical permits for Cincinnati, and we file wherever a permit applies.',
+        body: 'January lows here sit near 23°F, per NOAA, and freeze-thaw pries at any sloppy outdoor connection, so we pull outdoor-rated cable, use sealed boxes and GFCI protection, and run a dedicated circuit when the load needs one. Cable laid along a terraced yard and any switch added indoors get priced before the work begins. Inspection Bureau, Inc. (IBI) reviews electrical permits for Cincinnati, and we file wherever a permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Outdoor Lighting',

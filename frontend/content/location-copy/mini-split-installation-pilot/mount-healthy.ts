@@ -31,7 +31,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mount Healthy',
-        body: 'A common job in Mount Healthy is one upstairs bedroom, and that’s single-zone, a wall head and a condenser of its own. Cooling the whole second floor of a prewar house usually goes multi-zone, with two or three heads drawing on one condenser. We calculate each room’s heat gain for a Cincinnati July, because an oversized head reaches the set point, quits, and leaves a sticky room behind. Heads hang up near the ceiling line. Refrigerant lines and the drain exit through a single capped hole, the condenser gets a pad or bracket, and the circuit is new and dedicated, sometimes after a panel upgrade.',
+        body: 'A common job in Mount Healthy is one upstairs bedroom, and that’s single-zone, a wall head and a condenser of its own. Cooling the whole second floor of a prewar house usually goes multi-zone, with two or three heads drawing on one condenser. Either way, we calculate each room’s heat gain for a Cincinnati July, because an oversized head reaches the set point, quits, and leaves a sticky room behind. On install day the heads hang up near the ceiling line, refrigerant lines and the drain exit through a single capped hole, the condenser gets a pad or bracket, and the circuit is new and dedicated, sometimes after a panel upgrade.',
       },
       {
         title: 'Financing a Mini-Split in Mount Healthy',
@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a ductless mini-split in Mount Healthy?',
-        a: 'That depends on the house, and you approve one flat rate before we touch anything. The count of indoor heads, one zone or several, how far the refrigerant lines run, any circuit or panel work, the mounting and access each move the number. Financing is an option too.',
+        a: 'That depends on the house, and you approve one flat rate before we touch anything. The count of indoor heads, one zone or several, how far the refrigerant lines run, any circuit or panel work, the mounting and access each move the number, and financing is an option once you have it.',
       },
       {
         q: 'How long does a ductless install take in Mount Healthy?',

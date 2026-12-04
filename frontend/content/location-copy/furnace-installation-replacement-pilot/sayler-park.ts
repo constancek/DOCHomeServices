@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'In Sayler Park, the westernmost neighborhood in the city, a furnace replacement is usually a basement job in a detached house. Census figures date 50.8% of homes to 1939 or earlier, and 62.3% heat with gas. Older houses may still exhaust into a masonry chimney and carry ductwork drawn up for a far older furnace; the postwar houses mostly take a direct swap. We hand you the total before a wrench turns, and when a single part will fix it, the quote says repair.',
   emergencyParagraph:
-    'About 100 nights a year freeze, and babies, older parents and the sick feel a dead furnace first. When there’s gas in the air, step outside before touching any switch, then call the gas company. If a CO alarm sounds, the family gets out. A stocked furnace usually goes in that day, weekends too; if not, you get today’s plan.',
+    'About 100 nights a year freeze here, and babies, older parents and the sick feel a dead furnace first. Safety comes before heat, though: when there’s gas in the air, step outside before touching any switch, then call the gas company, and if a CO alarm sounds, the family gets out. A stocked furnace usually goes in that day, weekends too; if not, you get today’s plan.',
   commonIntro:
     'Detached houses in Sayler Park, prewar and postwar, tend to give a few familiar warnings before the furnace needs replacing:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Sayler Park, and When a Repair Will Do',
-        body: 'How old the house is matters less than how the furnace is holding up. One tired component in a younger furnace, an igniter, control board, flame sensor or pressure switch, is a repair job, and we’ll say so plainly. Once a heat exchanger cracks, though, carbon monoxide can get into the air, so the furnace stays shut down until a new one takes its place. Breakdowns that come back each winter, parts nobody stocks anymore, or bedrooms that stay cold after every fix point the same way. Some owners would rather replace on a mild October day. We quote both routes.',
+        body: 'How old the house is matters less than how the furnace is holding up. One tired component in a younger furnace, an igniter, control board, flame sensor or pressure switch, is a repair job, and we’ll say so plainly. Once a heat exchanger cracks, though, carbon monoxide can get into the air, so the furnace stays shut down until a new one takes its place. Breakdowns that come back each winter, parts nobody stocks anymore, or bedrooms that stay cold after every fix point the same way. When a replacement is coming anyway, some owners would rather do it on a mild October day, so we quote both routes.',
       },
       {
         title: 'Choosing the Right New Furnace in Sayler Park',
@@ -37,7 +37,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Sayler Park',
-        body: 'Financing covers a new furnace in Sayler Park. You get a credit answer immediately once approved, and an early payoff costs no fee. The price is flat and signed before the old furnace is disconnected, so a breakdown in a frigid week at the city’s western edge doesn’t have to wait on the savings account. It serves a planned fall replacement just as well.',
+        body: 'Financing covers a new furnace in Sayler Park, with a credit answer right away once you’re approved and no fee for paying it off early. The price is flat and signed before the old furnace is disconnected, so a breakdown in a frigid week at the city’s western edge doesn’t have to wait on the savings account. The same terms serve a planned fall replacement just as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Furnace Installation',
@@ -50,7 +50,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'How do you decide between repairing and replacing a furnace in Sayler Park?',
-        a: 'By looking at the furnace. One failed part in a younger unit means repair. A cracked heat exchanger, a long run of breakdowns, discontinued parts or rooms that never warm up mean replace. You get both numbers from the same visit and make the call yourself.',
+        a: 'We decide by looking at the furnace itself. One failed part in a younger unit points to a repair. A cracked heat exchanger, a long run of breakdowns, discontinued parts or rooms that never warm up point to replacement. Because you get both numbers from the same visit, you can set them side by side and make the call yourself.',
       },
       {
         q: 'Is same-day furnace replacement possible in Sayler Park?',

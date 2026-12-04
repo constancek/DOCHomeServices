@@ -27,7 +27,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Pleasant Run',
-        body: 'Two families of fixtures cover this work in Pleasant Run. On the siding go line-voltage pieces fed by household current, such as a replacement coach lamp, a floodlight over the rear corner or a motion head above the side door. Out in the lawn, a 12-volt transformer feeds the low-voltage set, with bullet uplights for the trees, mushroom-cap path lights for the walk and small spots grazing the shrub borders. Anything we hang or stake outside is listed for wet locations, since an interior-rated part rusts and shorts within a couple of seasons. All of it is LED. For a lamp that quits, swap the bulb first.',
+        body: 'Two families of fixtures cover this work in Pleasant Run. On the siding go line-voltage pieces fed by household current, such as a replacement coach lamp, a floodlight over the rear corner or a motion head above the side door. Out in the lawn, a 12-volt transformer feeds the low-voltage set, with bullet uplights for the trees, mushroom-cap path lights for the walk and small spots grazing the shrub borders. Anything we hang or stake outside is listed for wet locations, since an interior-rated part rusts and shorts within a couple of seasons. All of it is LED, and when a lamp does quit, swapping the bulb is the first thing to try.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Pleasant Run',

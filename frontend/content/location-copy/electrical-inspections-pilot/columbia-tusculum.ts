@@ -36,7 +36,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     ],
     whyTitle: 'Why Columbia-Tusculum Homeowners Call Us',
     whyParagraph:
-      'Houses here run from before 1940 to this century, sometimes on the same street, so we come ready for either. Every technician is licensed, insured, background-checked and drug-tested, and family owned since 1993.',
+      'Houses here run from before 1940 to this century, sometimes on the same street, so we come ready to inspect either kind. We have been family owned since 1993, and every technician we send is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Columbia-Tusculum?',
@@ -44,7 +44,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'What gets checked during the inspection?',
-        a: 'Everything from where Duke Energy’s meter ends. That means the panel and each breaker or fuse, how the system is grounded and bonded, a test of outlets including GFCI and AFCI protection, any wiring we can see, and whether the smoke alarms have power. In older Columbia-Tusculum houses, the attic gets extra attention.',
+        a: 'Everything from where Duke Energy’s meter ends. That means the panel and each breaker or fuse, how the system is grounded and bonded, a test of outlets including GFCI and AFCI protection, any wiring we can see, and whether the smoke alarms have power. In the older houses of Columbia-Tusculum, the attic gets extra attention as well.',
       },
       {
         q: 'If the report finds problems, do you have to fix them?',

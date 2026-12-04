@@ -28,15 +28,15 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Linwood',
-        body: 'The trick inside a GFCI is a comparison. Current runs out to a lamp or kettle on one wire and back on another, and the device checks that both match. If some never returns, it may be travelling through a person, and the GFCI opens the circuit. Water isn’t what it senses, only the usual cause. Code now expects GFCIs at the kitchen sink, in baths, basements and garages, and at every outdoor receptacle, and since most houses in Linwood were built before those rules, the usual gaps are the basement laundry, the porch and an original bath. USB receptacles suit a bedside.',
+        body: 'The trick inside a GFCI is a comparison. Current runs out to a lamp or kettle on one wire and back on another, and the device checks that both match. If some never returns, it may be travelling through a person, and the GFCI opens the circuit. Water isn’t what it senses, only the usual cause. Code now expects GFCIs at the kitchen sink, in baths, basements and garages, and at every outdoor receptacle, and since most houses in Linwood were built before those rules, the usual gaps are the basement laundry, the porch and an original bath. Beyond safety upgrades, USB receptacles suit a bedside.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Linwood',
-        body: 'In Linwood, pre-war houses often hide a GFCI in an odd spot, so before calling, check the bath, the cellar stairs, the garage and the porch for one whose reset button sits proud, and push it. Then peer into the panel for a handle stuck between on and off. Old parlors were often wired with a receptacle controlled by the switch by the door, so flip that too. Putting in USB charging or a smart switch is for convenience and won’t cure a fault. A warm plate, a buzz, scorch marks, sparks or a breaker that refuses to hold are ours to deal with.',
+        body: 'In Linwood, pre-war houses often hide a GFCI in an odd spot, so before calling, check the bath, the cellar stairs, the garage and the porch for one whose reset button sits proud, and push it. Then peer into the panel for a handle stuck between on and off. Old parlors were often wired with a receptacle controlled by the switch by the door, so flip that too. Putting in USB charging or a smart switch is for convenience and won’t cure a fault, so those upgrades come after the circuit works. A warm plate, a buzz, scorch marks, sparks or a breaker that refuses to hold point to a real fault, and those are ours to deal with.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Linwood',
-        body: 'A house in Linwood gets its panel and old wiring tested before a new receptacle goes in. If the box is undersized or the original wire is already carrying all it should, we spell that out and quote Home Rewiring or Electrical Panel Replacement beside the outlet work, and you pick. All of it meets code, and IBI inspects for the city where a permit is required.',
+        body: 'A house in Linwood gets its panel and old wiring tested before a new receptacle goes in, because a new outlet is only as good as what feeds it. If the box is undersized or the original wire is already carrying all it should, we spell that out and quote Home Rewiring or Electrical Panel Replacement beside the outlet work, and you pick. All of it meets code, and IBI inspects for the city where a permit is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Switches and Outlets',

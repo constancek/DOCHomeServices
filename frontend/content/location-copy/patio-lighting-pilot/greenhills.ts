@@ -27,7 +27,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Greenhills',
-        body: 'Patios in this village tend to be compact slabs tucked behind townhomes and small houses, so each fixture has to justify itself. A wall lamp throwing light downward over the table suits the spot beside a back door. Strings across a yard belong on a messenger cable with strain relief, keeping weight off cords and sockets. Where a slab drops to the lawn, a low step light shows its edge. Under a porch roof, use damp-rated fixtures, and out in open weather, use wet-rated ones. When something outside quits, try its GFCI reset and then the breaker.',
+        body: 'Patios in this village tend to be compact slabs tucked behind townhomes and small houses, so each fixture has to justify itself. Beside a back door, a wall lamp throwing light downward over the table does most of the work. If you want strings across the yard, they belong on a messenger cable with strain relief, which keeps weight off the cords and sockets. Where a slab drops to the lawn, a low step light shows its edge so nobody misses it after dark. The rating has to match the spot too, so fixtures under a porch roof should be damp-rated and those out in open weather wet-rated. When something outside quits, try its GFCI reset and then the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Greenhills',
@@ -35,7 +35,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Greenhills',
-        body: 'Without a basement to work from, new cable here travels through a crawl space where one exists, or through the soffit down to a weatherproof box at the patio, and you hear its cost first. A switch can go indoors. GFCI protection and outdoor-grade wire cover every circuit, with no taped splices, built for about 100 nights a year at or below freezing. Electrical permits come through the Village of Greenhills, and we file one wherever required.',
+        body: 'Without a basement to work from, new cable here travels through a crawl space where one exists, or through the soffit down to a weatherproof box at the patio, and you hear its cost first. The switch for it can go indoors. Every circuit gets GFCI protection and outdoor-grade wire with no taped splices, so it holds up through about 100 nights a year at or below freezing. Electrical permits come through the Village of Greenhills, and we file one wherever required.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of patio lighting in Greenhills?',
-        a: 'The lamps you choose are one factor. Others are an existing outside receptacle by the chairs or not, the length of cable needed when no basement offers a path, and any wish for a switch indoors. A flat quote lands before work, with financing open to qualifying homeowners.',
+        a: 'The lamps you choose are one factor. The others are whether there’s an existing outside receptacle by the chairs, the length of cable needed when no basement offers a path, and any wish for a switch indoors. A flat quote lands before work, with financing open to qualifying homeowners.',
       },
       {
         q: 'How much mess comes with patio lighting work in Greenhills?',

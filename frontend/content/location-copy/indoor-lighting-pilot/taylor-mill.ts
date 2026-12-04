@@ -27,7 +27,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Taylor Mill',
-        body: 'A family house lights up properly when each room is designed around its daily routine. In the kitchen, cans in the ceiling or a row of pendants put brightness where meals get made. The living room starts from a gentle base and adds highlights on a mantel, a painting or built-in shelves. Halls and stairs get light that carries along their length without bright spots. Bedrooms and baths get fixtures in keeping with their finishes, and a basement or garage gets light reaching all four walls. If a fixture goes dark, test a working bulb, try the switch and check the breaker box.',
+        body: 'A family house lights up properly when each room is designed around its daily routine. In the kitchen, cans in the ceiling or a row of pendants put brightness where meals get made. The living room starts from a gentle base and adds highlights on a mantel, a painting or built-in shelves. Halls and stairs get light that carries along their length without bright spots. Bedrooms and baths get fixtures in keeping with their finishes, and a basement or garage gets light reaching all four walls. Should one of those fixtures go dark later on, test it with a working bulb, try the switch and check the breaker box before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Taylor Mill',
@@ -35,12 +35,12 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Taylor Mill',
-        body: 'Basements and garages in Taylor Mill often still run older fixtures with power-hungry bulbs, sometimes left on through the evening. LED fixtures use less electricity and hold up far longer, so they suit a family room, a kitchen or a lower level that stays lit for hours. That adds up to fewer bulbs to swap on the stairs and less fuss keeping the house lit.',
+        body: 'Basements and garages in Taylor Mill often still run older fixtures with power-hungry bulbs, sometimes left on through the evening, and those are the rooms where a switch to LED makes the biggest difference. LED fixtures use less electricity and hold up far longer, so they suit a family room, a kitchen or a lower level that stays lit for hours. Over time that adds up to fewer bulbs to swap on the stairs and less fuss keeping the house lit.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Indoor Lighting',
     whyParagraph:
-      'First, a licensed electrician confirms whether each ceiling box is bonded to ground. Only then do we plan light around your household’s routine, connect it all to code as it stands today and agree on a price.',
+      'First, a licensed electrician confirms whether each ceiling box is bonded to ground, since that decides what can safely hang there. Only then do we plan light around your household’s routine, connect it all to code as it stands today and agree on a price with you.',
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Taylor Mill?',

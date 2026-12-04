@@ -12,7 +12,7 @@ export const aurora: LocationServiceCopy = {
     },
     {
       q: 'Am I allowed to add lights to the house I rent in Aurora?',
-      a: 'Not without the owner’s blessing, because new fixtures or wiring alter their building. The landlord or manager makes the booking. A failed light that came with the house should go to the landlord in writing. When they sign off, we install it and wire it to current code.',
+      a: 'Not without the owner’s blessing, because new fixtures or wiring alter their building, so the landlord or manager makes the booking. A failed light that came with the house is a repair rather than an addition, and it should go to the landlord in writing. When they sign off, we install it and wire it to current code.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Aurora',
-        body: 'We walk the house with you and give each room the light its job calls for. Kitchens get bright task light on the worktops and sink, often from recessed lights. Living rooms get a gentle overall light with accents on a fireplace, a stair rail or shelves. Bathrooms get light at the mirror, bedrooms get fixtures that feel calm, and basements and garages get light that carries right to the walls. What you end up with is a custom layout, not a carton of matching fixtures. If something stops working, try a new bulb, the switch and the breaker before anything else.',
+        body: 'We walk the house with you and give each room the light its job calls for. Kitchens get bright task light on the worktops and sink, often from recessed lights. Living rooms get a gentle overall light with accents on a fireplace, a stair rail or shelves. Bathrooms get light at the mirror, bedrooms get fixtures that feel calm, and basements and garages get light that carries right to the walls. What you end up with is a custom layout, not a carton of matching fixtures. Once it’s in, a light that quits is often something simple, so try a new bulb, the switch and the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Aurora',
-        body: 'Older houses in Aurora often have nothing but two wires at the ceiling and no ground, and that trims the list of fixtures that can safely hang there. Their wall boxes tend to lack a neutral as well, so many smart switches sit lifeless until fresh wire is pulled. Both are well-worn problems with well-worn fixes, and they cause far less trouble when spotted before you buy fixtures. We find out how each room is used, plan the runs, install and test. A room or flat needing its own circuit gets explained, price included, before we begin. Splices meet current code, and we handle the permit.',
+        body: 'Older houses in Aurora often have nothing but two wires at the ceiling and no ground, and that trims the list of fixtures that can safely hang there. Their wall boxes tend to lack a neutral as well, so many smart switches sit lifeless until fresh wire is pulled. Both are well-worn problems with well-worn fixes, and they cause far less trouble when spotted before you buy fixtures. So we start by finding out how each room is used, then plan the runs, install and test. A room or flat needing its own circuit gets explained, price included, before we begin. Splices meet current code, and we handle the permit.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Aurora',

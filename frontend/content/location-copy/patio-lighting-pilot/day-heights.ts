@@ -39,7 +39,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Day Heights',
-        body: 'Houses from the 1960s here often have one outdoor receptacle, and seldom near the seating. A fresh circuit leaves the panel through the band joist and follows the slab edge or slips under a seam of sod, with an indoor switch if you want it. GFCI protection and gasket-sealed boxes carry it through January lows near 23°F. Clermont County Permit Central handles electrical permits for Miami Township; we pull one where needed and give you the cost first.',
+        body: 'Houses from the 1960s here often have one outdoor receptacle, and it’s seldom near the seating, so most patio jobs start with a fresh circuit. It leaves the panel through the band joist and follows the slab edge or slips under a seam of sod, with an indoor switch if you want it. GFCI protection and gasket-sealed boxes carry it through January lows near 23°F. Clermont County Permit Central handles electrical permits for Miami Township; we pull one where needed and give you the cost first.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const dayHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of patio lighting in Day Heights?',
-        a: 'The fixtures, whether a working outdoor receptacle already reaches the patio, how far a new circuit must travel and whether the lights get an indoor switch. You approve one flat rate ahead of time, and qualifying homeowners can use financing.',
+        a: 'The price comes from the fixtures you pick, whether a working outdoor receptacle already reaches the patio, how far a new circuit must travel if it doesn’t, and whether the lights get an indoor switch. We add those up into one flat rate that you approve ahead of time, and qualifying homeowners can use financing.',
       },
       {
         q: 'Is a patio lighting job messy in Day Heights?',

@@ -12,7 +12,7 @@ export const alexandria: LocationServiceCopy = {
     },
     {
       q: 'Is a 1990s house too new to need rewiring in Alexandria?',
-      a: 'For the whole house, yes, nearly always. Cable from the 1990s usually tests fine, and we’ll say so. Demand is what changes. A sunroom, a basement, a car charger or a breaker that keeps popping may call for new runs, and that’s a partial job with its own price.',
+      a: 'For the whole house, yes, nearly always. Cable from the 1990s usually tests fine, and we’ll say so. The thing that changes over the years is demand, and a sunroom, a basement, a car charger or a breaker that keeps popping may call for new runs, which is a partial job with its own price.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Alexandria',
-        body: 'Here, partial work is the norm, and the meter readings confirm which kind you need. Running new lines for a remodeled kitchen, chasing down one bedroom’s bad runs, or replacing two-slot receptacles with grounded ones all fall on the partial side. Should testing find aluminum or original cable throughout an older house, a whole-house quote sits beside the partial one, with fresh breakers, an evened-out load and a larger panel if the current box runs out of room. Which to do is up to you. Reset any GFCI in the garage, bathroom or patio first, and a single dead receptacle usually just needs replacing.',
+        body: 'Here, partial work is the norm, and the meter readings confirm which kind you need. Running new lines for a remodeled kitchen, chasing down one bedroom’s bad runs, or replacing two-slot receptacles with grounded ones all fall on the partial side. Should testing find aluminum or original cable throughout an older house, a whole-house quote sits beside the partial one, with fresh breakers, an evened-out load and a larger panel if the current box runs out of room. Which to do is up to you. Before any testing, reset any GFCI in the garage, bathroom or patio, since a tripped one can pass for failed wiring, and a single dead receptacle usually just needs replacing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Alexandria',
-        body: 'Electrical permits are applied for with the City of Alexandria, and we file ours there and book the final inspection. Families keep living at home throughout. We work through one area at a time, give a heads-up before each power cut, and list in the scope every wall and ceiling we expect to open. If the project includes a new service, the meter belongs to whichever electric utility serves your street, and we coordinate with it.',
+        body: 'Electrical permits are applied for with the City of Alexandria, and we file ours there and book the final inspection. Families keep living at home throughout, because we work through one area at a time, give a heads-up before each power cut, and list in the scope every wall and ceiling we expect to open. If the project includes a new service, the meter belongs to whichever electric utility serves your street, and we coordinate with it.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does rewiring part or all of a house cost in Alexandria?',
-        a: 'You’ll get a flat rate once the testing is done. Floor area, the number of circuits being added, how easily we can reach inside walls and ceilings, and whether the panel must change all shape it. One remodel circuit runs far below a whole house.',
+        a: 'You’ll get a flat rate once the testing is done. Floor area, the number of circuits being added, how easily we can reach inside walls and ceilings, and whether the panel must change all shape it, so a single remodel circuit runs far below a whole house.',
       },
       {
         q: 'Can my family stay home during the work in Alexandria?',

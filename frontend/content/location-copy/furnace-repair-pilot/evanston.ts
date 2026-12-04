@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston heat is mostly gas, and the houses are old. Census figures show about 71% of homes here were built before 1940, so whatever furnace is in the basement went in long after the house did, and its venting and ducts had to be adapted to fit. Roughly three in four homes heat with gas from Duke Energy Ohio. Two-family houses and apartment buildings sit alongside the single homes, so one call can involve two furnaces. We find what failed and tell you the price before any work starts.',
+    'Evanston heat is mostly gas, and the houses are old. Roughly three in four homes heat with gas from Duke Energy Ohio, and Census figures show about 71% were built before 1940, so whatever furnace is in the basement went in long after the house did, and its venting and ducts had to be adapted to fit. Two-family houses and apartment buildings sit alongside the single homes, so one call can involve two furnaces. Either way, we find what failed and tell you the price before any work starts.',
   emergencyParagraph:
-    'January nights at CVG average a low of about 23F, according to NOAA, and an Evanston house without a working furnace cools off fast at that temperature. Get help quickly if a baby, an older relative or someone ill is at home, and before pipes start to freeze. We repair gas and electric furnaces, typically the same day, weekends included.',
+    'January nights at CVG average a low of about 23F, according to NOAA, and a house in Evanston without a working furnace cools off fast at that temperature. Get help quickly if a baby, an older relative or someone ill is at home, and before pipes start to freeze. We repair gas and electric furnaces, typically the same day, weekends included.',
   commonIntro:
     'Most Evanston furnace calls come from pre-1940 houses and two-family homes on gas heat. These come up most:',
   localFaqs: [

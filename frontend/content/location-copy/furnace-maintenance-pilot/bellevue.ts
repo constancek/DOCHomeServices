@@ -12,7 +12,7 @@ export const bellevue: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family in Bellevue. Who books the furnace maintenance?',
-      a: 'The owner books it, since the furnace belongs to them. A text or email describing the noise, smell or short cycling helps us when we arrive. We service furnaces, not leases. Gas smell or a carbon monoxide alarm is a different story: get out first, then call.',
+      a: 'The owner books it, since the furnace belongs to them. You can still help: a text or email to the owner describing the noise, smell or short cycling gets passed along and helps us when we arrive. Anything about who pays under the lease stays between you and the owner, because we service furnaces, not leases. Gas smell or a carbon monoxide alarm is a different story, so get out first, then call.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Bellevue',
-        body: 'In Bellevue, nothing on the furnace gets skipped. The filter comes out, and a clogged one is replaced. With the blower door open we inspect the motor and scrub the wheel. Thermostat, control board and wiring terminals get tested and tightened. Then the safety trio, limit switch, flame sensor and pressure switch, each made to trip. Ignition is watched, the burner flame judged, and the heat exchanger searched for cracks. In a house from before 1940, the vent pipe gets traced into the chimney so we know exhaust rises instead of spilling into the basement. A full cycle proves the heat. Fixes are priced before we touch them.',
+        body: 'In Bellevue, nothing on the furnace gets skipped. The filter comes out, and a clogged one is replaced. With the blower door open we inspect the motor and scrub the wheel, then test and tighten the thermostat, control board and wiring terminals. After that comes the safety trio, the limit switch, flame sensor and pressure switch, each made to trip. We watch the ignition, judge the burner flame and search the heat exchanger for cracks. In a house from before 1940, the vent pipe gets traced into the chimney so we know exhaust rises instead of spilling into the basement. A full cycle proves the heat, and any fix we find is priced before we touch it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Bellevue get their money’s worth from a visit when nobody can date the furnace, when the closing was last month, or when a new rattle, squeal or scorched smell shows up and won’t fade once heat season is a few days old. Money is wasted on one we tuned less than a year ago that runs normally, or one that’s quit, which is Furnace Repair work. Where a cracked heat exchanger has already been found, keep the tune-up money for the replacement. Radiator homes heat by boiler, so book boiler service. Your part between visits: dirty filters out, registers clear. One visit yearly is enough.',
+        body: 'Owners in Bellevue get their money’s worth from a visit when nobody can date the furnace, when the closing was last month, or when a new rattle, squeal or scorched smell shows up and won’t fade once heat season is a few days old. Money is wasted on one we tuned less than a year ago that runs normally, or one that’s quit, which is Furnace Repair work. Where a cracked heat exchanger has already been found, keep the tune-up money for the replacement. Radiator homes heat by boiler, so book boiler service. Between visits, your part is pulling dirty filters and keeping registers clear, and one visit yearly is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Bellevue',
@@ -44,7 +44,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to have a furnace serviced in Bellevue?',
-        a: 'One flat figure, stated before any screwdriver turns. Fuel type, how tight the old basement is, and what the inspection turns up all feed into it. A repair gets its own quote and waits on your approval. Weekend appointments cost what weekday ones do.',
+        a: 'You get one flat figure, stated before any screwdriver turns. Fuel type, how tight the old basement is, and what the inspection turns up all feed into it. If the check uncovers something that needs fixing, that repair gets its own quote and waits on your approval. Weekend appointments cost what weekday ones do.',
       },
       {
         q: 'When should I book furnace maintenance, and how often?',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What can I take care of on my own furnace?',
-        a: 'Filters, thermostat batteries, and clear space around the furnace and in front of every register. That keeps air moving and the controls dependable. Leave the burner compartment and the gas valve alone, however simple an old furnace looks; a licensed technician handles those.',
+        a: 'You can take care of the filters, the thermostat batteries, and clear space around the furnace and in front of every register, which keeps air moving and the controls dependable. Leave the burner compartment and the gas valve alone, however simple an old furnace looks; a licensed technician handles those.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'Up on the hilltop around Peebles’ Corner, plumbing repair in Walnut Hills is mostly a question of stacked homes and aging fixtures. Census counts put almost half the housing here at 1939 or earlier, and roughly a quarter of homes are in buildings of fifty units or more. About four in five households rent. Owners, landlords and building associations can call us straight away, while tenants should go through whoever manages the property. Once we know what gave out, you get a set price to approve.',
   emergencyParagraph:
-    'A cracked toilet tank or a feed hose that lets go can rain through two ceilings in a tall building, spreading as each hour passes. Turn the valve behind the fixture or the main, and keep elderly neighbours off the slick floor. Exterior-wall pipes can freeze once nights fall below freezing. Most are fixed that day, weekends included.',
+    'A cracked toilet tank or a feed hose that lets go can rain through two ceilings in a tall building, spreading as each hour passes. Turn the valve behind the fixture or the main, and keep elderly neighbors off the slick floor until it is dry. Winter adds another way for this to start, because exterior-wall pipes can freeze once nights fall below freezing. Most are fixed that day, weekends included.',
   commonIntro:
     'From pre-war houses to the big apartment blocks of Walnut Hills, we hear about these signs most.',
   localFaqs: [
@@ -29,20 +29,20 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Walnut Hills',
-        body: 'Dripping faucets and toilets that hiss all night lead the list. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so cartridges and fill valves crust over and stop sealing. In the older houses, a cast tub with a leaking spout or a vanity missing its shutoff is a regular find, and the trim is often decades out of date. In the newer high-rise and mid-size buildings, we see more uneven pressure between floors and fittings snugged badly during construction. Each visit, we bring the spares to finish most jobs and talk you through what went wrong.',
+        body: 'Dripping faucets and toilets that hiss all night lead the list, and the water is a big part of the reason: Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so cartridges and fill valves crust over and stop sealing. In the older houses, a cast tub with a leaking spout or a vanity missing its shutoff is a regular find, and the trim is often decades out of date. In the newer high-rise and mid-size buildings, we see more uneven pressure between floors and fittings snugged badly during construction. Whatever the building, we bring the spares to finish most jobs on the visit and talk you through what went wrong.',
       },
       {
         title: 'Plumbing Leak Repair in Walnut Hills',
-        body: 'Big buildings hide leaks well. A wax ring that has slipped, or a compression nut sweating behind a shower, can drip unseen for weeks until a neighbour finds a soft patch in their ceiling. That slow trickle can waste tens of thousands of gallons and leave mold inside the cavity. Nobody has to guess where it is. Detection gear lets us pinpoint the source behind drywall or above the ceiling before cutting, keep the opening small and close it once the repair holds dry under running water.',
+        body: 'Big buildings hide leaks well. A wax ring that has slipped, or a compression nut sweating behind a shower, can drip unseen for weeks until a neighbor finds a soft patch in their ceiling. That slow trickle can waste tens of thousands of gallons and leave mold inside the cavity, but finding it takes no guesswork. Detection gear lets us pinpoint the source behind drywall or above the ceiling before cutting, keep the opening small and close it once the repair holds dry under running water.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Walnut Hills',
-        body: 'Low flow from one faucet comes down to a grit-clogged aerator more often than not. Low flow at every outlet in a pre-war house says the supply line has closed up. Likewise, a trap blockage clears in short order, yet a basin that fills back up each month has a restriction further down. Sorting out which applies, plus pressure balancing and scheduled checkups, keeps the repair in place.',
+        body: 'Low flow from one faucet comes down to a grit-clogged aerator more often than not, while low flow at every outlet in a pre-war house says the supply line has closed up. Drains divide along similar lines, since a trap blockage clears in short order, yet a basin that fills back up each month has a restriction further down. Sorting out which applies, plus pressure balancing and scheduled checkups, keeps the repair in place.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Walnut Hills Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who dig for the reason a fixture or line quit, then lay it out for you before touching it. You agree to the price beforehand, and one trip handles most jobs, often on the day you ring.',
+      'Our licensed plumbers dig for the reason a fixture or line quit, then lay it out for you before touching it. You agree to the price beforehand, and one trip handles most jobs, often on the day you ring.',
     sharedFaqs: [
       {
         q: 'What sort of work counts as plumbing repair in Walnut Hills?',

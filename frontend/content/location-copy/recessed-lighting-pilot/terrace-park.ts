@@ -31,11 +31,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Terrace Park',
-        body: 'The attic answers most of our questions. Insulation over the ceiling means each housing has to be listed for direct contact, and the drywall under a room above an attached garage is often a fire separation that needs fixtures built to preserve it. Houses this age commonly ran several rooms on one breaker, so we either measure that load or bring a new circuit from the panel. The original wiring stays protected. An open ceiling during a remodel goes faster than finished plaster. We pull the permit where one is needed.',
+        body: 'The attic answers most of our questions. Insulation over the ceiling means each housing has to be listed for direct contact, and the drywall under a room above an attached garage is often a fire separation that needs fixtures built to preserve it. Houses this age commonly ran several rooms on one breaker, so we either measure that load or bring a new circuit from the panel, and either way the original wiring stays protected. Timing matters too, since an open ceiling during a remodel goes faster than finished plaster. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Terrace Park',
-        body: 'Above kitchen counters, LED cans light the work instead of the back of your head. The bathroom gets a trim sealed against steam, and an old finished basement gets an even, flat ceiling. In the living room, a few dimmable downlights take over from a scatter of lamps, and accent cans can pick out shelves. LEDs draw little power and run for years between changes.',
+        body: 'Each room gets light matched to what happens in it. Above kitchen counters, LED cans light the work instead of the back of your head, while the bathroom gets a trim sealed against steam and an old finished basement gets an even, flat ceiling. In the living room, a few dimmable downlights take over from a scatter of lamps, and accent cans can pick out shelves. Because LEDs draw little power and run for years between changes, the new cans rarely need attention once they’re in.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Recessed Lighting',

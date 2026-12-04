@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Fairfield',
-        body: 'Air pushed into an attic or a wall cavity stays in the house, wetting insulation, slowly rotting framing and feeding mold. Around Fairfield, we often open things up and find original ducts that were never attached to anything or that dropped off long ago. With attic space over the bathroom, insulated duct runs to a roof cap with every seam sealed. A first-floor bath under a bedroom gets its duct between the joists to a wall cap. Condo owners may need the association’s sign-off on any new exterior vent first.',
+        body: 'Air pushed into an attic or a wall cavity stays in the house, wetting insulation, slowly rotting framing and feeding mold. Around Fairfield, we often open things up and find original ducts that were never attached to anything or that dropped off long ago. The proper fix depends on where the bathroom sits. With attic space over it, an insulated duct runs to a roof cap with every seam sealed, while a first-floor bath under a bedroom gets its duct between the joists to a wall cap. Condo owners may need the association’s sign-off first, since either route can mean a new exterior vent.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Fairfield',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of an exhaust fan job in Fairfield?',
-        a: 'Four things drive the number, getting to the wiring, the duct’s length, the fan you like and whether the outside cap is worn out. Once we’ve checked where the air goes, you see one fixed figure and approve it before anyone climbs a ladder. Qualifying homeowners can finance it.',
+        a: 'The number depends on four things, namely how easy the wiring is to reach, the length of the duct, the fan you pick and whether the outside cap is worn out. We check where the air goes first, because that settles the duct and the cap, and then you see one fixed figure and approve it before anyone climbs a ladder. Qualifying homeowners can finance the job.',
       },
       {
         q: 'How long will a new bathroom fan take in Fairfield?',

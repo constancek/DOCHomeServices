@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'The City of Greendale Electric Department won’t set a meter back into a socket that has cooked, scorched or melted, and that is one of the commonest reasons power stays off in Greendale. The cure is a licensed electrician’s repair, then usually an inspection. By Census figures, half the houses in town were standing by 1958, and nearly nine in ten are lived in by their owners, so original sockets, panels and grounding hang on for decades. We pin down the cause, then write up the price.',
   emergencyParagraph:
-    'Without electricity in Greendale, heat, cooling and the sump pump all stop together, and the bill for that keeps climbing. Stay a good distance from any meter box that has peeled away from the house. When a line is down, phone 911 and then the utility. We usually have an electrician out the same day for these, weekends too.',
+    'Without electricity in Greendale, heat, cooling and the sump pump all stop together, and the bill for that keeps climbing the longer it lasts. While you wait, stay a good distance from any meter box that has peeled away from the house, and if a line is down, phone 911 and then the utility. We usually have an electrician out the same day for these, weekends too.',
   commonIntro:
     'Among the older houses and mid-century streets of Greendale, a service usually ends up cut for reasons like these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greendale: LocationServiceCopy = {
     },
     {
       q: 'Can a flooded panel in Greendale be switched back on once it dries?',
-      a: 'Not as it stands, however dry it looks. Some parcels in town sit inside the mapped floodplain, and a panel that sat in water can’t safely be re-energised. We swap out everything the water touched, file the permit, get the inspection booked and arrange the reconnect.',
+      a: 'Not as it stands, however dry it looks. Some parcels in town sit inside the mapped floodplain, and a panel that sat in water can’t safely be re-energized. Instead, we swap out everything the water touched, file the permit, get the inspection booked and arrange the reconnect.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Greendale',
-        body: 'In Greendale, a tag usually goes on over an unsafe panel, absent grounding or conductors left in the open. Read it as a standing do-not-energise order. Fixing the worst-looking corner won’t clear it, and it holds until the cause is corrected by a licensed electrician and the work passes inspection. Whatever note the utility hung on the door, keep it, because the reason tends to be written right there. Hands off a pulled or locked meter. Indiana leaves that lock with the utility, and the utility is the one that removes it.',
+        body: 'In Greendale, a tag usually goes on over an unsafe panel, absent grounding or conductors left in the open. Read it as a standing do-not-energize order. Fixing the worst-looking corner won’t clear it, because it holds until the cause is corrected by a licensed electrician and the work passes inspection. Whatever note the utility hung on the door, keep it, because the reason tends to be written right there. Keep your hands off a pulled or locked meter, too, since Indiana leaves that lock with the utility, and the utility is the one that removes it.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Greendale',
-        body: 'Houses that sat empty through an estate or a long sale are treated carefully before the meter comes back, particularly with original equipment inside. A brief inspection sometimes settles it, other times the house needs a new panel, and you hear which after we’ve looked. Since rebuilding the old arrangement takes nearly the same labour, permit and inspection as a correctly sized modern service, we quote both.',
+        body: 'Houses that sat empty through an estate or a long sale are treated carefully before the meter comes back, particularly with original equipment inside. A brief inspection sometimes settles it, other times the house needs a new panel, and you hear which after we’ve looked. Since rebuilding the old arrangement takes nearly the same labor, permit and inspection as a correctly sized modern service, we quote both.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'When will the lights come back on in Greendale?',
-        a: 'Often our repair takes a single day. The inspection is what fixes the date, and the building inspector keeps that diary. We put the request in as soon as you book, and nothing else trims an outage as much.',
+        a: 'The inspection sets the date, because our repair often takes a single day and the building inspector keeps the diary that decides when power comes back. We put the request in as soon as you book, and nothing else trims an outage as much.',
       },
       {
         q: 'Is it okay to reinstall the meter on my own in Greendale?',

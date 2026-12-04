@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow is an old river town, and its wiring often shows it. Census figures put 60.5% of homes before 1940, and the median house dates to that same era. In houses that old we look for cloth-covered or knob-and-tube wiring still in the walls, two-prong outlets with no ground, and small fuse boxes or panels that later owners kept adding to. Two-family homes and attached houses are common too. We inspect the whole system, then quote any repair before starting.',
+    'Ludlow is an old river town, and its wiring often shows it. Census figures put 60.5% of homes before 1940, and the median house dates to that same era. In houses that old we look for cloth-covered or knob-and-tube wiring still in the walls, two-prong outlets with no ground, and small fuse boxes or panels that later owners kept adding to. Two-family homes and attached houses are common too, and we go through each unit’s wiring the same way. We inspect the whole system, then quote any repair before starting.',
   commonIntro:
     'Six in ten Ludlow homes are pre-war, many of them two-families and attached houses. These are the findings that repeat:',
   localFaqs: [
     {
       q: 'Water came into our Ludlow basement when the Ohio rose. Is the panel safe?',
-      a: 'Assume it isn’t until it’s tested. In April 2025, low-lying parts of the city’s north end were partly under water. A panel or outlets that got wet can corrode and fail later. Keep those circuits off, and we check and replace what needs it before power goes back on.',
+      a: 'Assume it isn’t until it’s tested. In April 2025, low-lying parts of the city’s north end were partly under water, and a panel or outlets that got wet can corrode and fail later, even if they seem fine today. Keep those circuits off, and we check and replace what needs it before power goes back on.',
     },
     {
       q: 'Does the Ludlow historic district affect electrical work?',
@@ -27,7 +27,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every dead outlet in an old Ludlow house means trouble. Walk round and press reset on the GFCI outlets in the kitchen, bath, basement and outside; one of them may be feeding the dead one. If a breaker went once and has held since you reset it, it’s doing its job. A lamp on a switched outlet may only need the wall switch. Book us if you have a fuse box, ungrounded outlets throughout or extension cords doing the work of wiring. The same goes for a pre-war house changing hands, or one where nobody remembers the last electrician.',
+        body: 'Not every dead outlet in an old Ludlow house means trouble. Walk around and press reset on the GFCI outlets in the kitchen, bath, basement and outside, because one of them may be feeding the dead one. A breaker that went once and has held since you reset it is doing its job, and a lamp on a switched outlet may only need the wall switch flipped. The signs that do call for us look different: a fuse box, ungrounded outlets throughout, or extension cords doing the work of wiring. Book us as well when a pre-war house is changing hands, or when nobody remembers the last electrician.',
       },
       {
         title: 'Inspection, Repair or Rewire in Ludlow?',
@@ -48,7 +48,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Do I need to use you for whatever the report finds?',
-        a: 'You don’t. Take the report to any licensed electrician for a second price. Should you hire us, each repair is flat-priced and waits for your yes, with no overtime fees, and a rewire can be financed.',
+        a: 'You don’t. The report is yours, so take it to any licensed electrician for a second price. Should you hire us, each repair is flat-priced and waits for your yes, with no overtime fees, and a rewire can be financed.',
       },
     ],
   },

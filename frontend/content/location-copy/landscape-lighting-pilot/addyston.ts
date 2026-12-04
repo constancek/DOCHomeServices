@@ -12,7 +12,7 @@ export const addyston: LocationServiceCopy = {
     },
     {
       q: 'Once the Ohio recedes, can yard lights go straight back on in Addyston?',
-      a: 'No. Keep the transformer unplugged for now. The 1937 flood wrecked much of the village, and any crest that reaches a yard pushes silt into lenses and splice housings. We take apart whatever was submerged, swap the corroded pieces, meter the cable for faults and only then restore power.',
+      a: 'No. Keep the transformer unplugged for now, because floodwater leaves damage you can’t see from the yard. The 1937 flood wrecked much of the village, and any crest that reaches a yard pushes silt into lenses and splice housings. We take apart whatever was submerged, swap the corroded pieces, meter the cable for faults and only then restore power.',
     },
   ],
   overrides: {

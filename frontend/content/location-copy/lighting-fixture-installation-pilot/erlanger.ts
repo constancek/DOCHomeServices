@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Erlanger',
-        body: 'Most fixtures on the shelf today run LED bulbs, which light a room steadily on less power, barely warm up and outlast old bulbs by a wide margin. A lamp-lit living room changes completely with one ceiling fixture and a sconce for accent. Kitchens want strong light over the counters, a dining chandelier belongs over the middle of the table, and halls need enough fixtures to leave no dim patch.',
+        body: 'Most fixtures on the shelf today run LED bulbs, which light a room steadily on less power, barely warm up and outlast old bulbs by a wide margin. Placement matters as much as the bulb. A lamp-lit living room changes completely with one ceiling fixture and a sconce for accent, kitchens want strong light over the counters, a dining chandelier belongs over the middle of the table, and halls need enough fixtures to leave no dim patch.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Light Fixtures',

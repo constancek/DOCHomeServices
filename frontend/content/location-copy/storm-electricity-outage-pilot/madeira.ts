@@ -29,11 +29,11 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Madeira',
-        body: 'From inside, the clue is the porch light next door burning while your hallway stays black. In Madeira that pattern nearly always traces to equipment the homeowner owns. Poles, service line and meter sit with the utility, but weatherhead, mast, fittings, meter box and panel are yours, the box being what owners least expect. Line crews energise their own network and hold back from any service the storm mangled until a licensed electrician rebuilds it and an inspector passes it. We photograph the break, fix it, file the permit, book the inspection and arrange the reconnect.',
+        body: 'From inside, the clue is the porch light next door burning while your hallway stays black. In Madeira that pattern nearly always traces to equipment the homeowner owns. Poles, service line and meter sit with the utility, but weatherhead, mast, fittings, meter box and panel are yours, the box being what owners least expect. Line crews energize their own network and hold back from any service the storm mangled until a licensed electrician rebuilds it and an inspector passes it. We photograph the break, fix it, file the permit, book the inspection and arrange the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Madeira',
-        body: 'Downed wires should be handled as if they were live, however still they lie. Bring children and pets inside, leave the limb tangled in the wire exactly where it fell, and phone 911 and the power company, with an electrician as the third call, not the first. A portable generator earns its keep outdoors, well away from the doors and windows, with appliances plugged straight in. Wired into the house without a transfer switch, it can energise the street’s line and kill the lineworker fixing it. Resetting a main breaker that keeps dropping only adds damage. Book us before the raking starts.',
+        body: 'Downed wires should be handled as if they were live, however still they lie. Bring children and pets inside, leave the limb tangled in the wire exactly where it fell, and phone 911 and the power company, with an electrician as the third call, not the first. If you run a portable generator, it belongs outdoors, well away from the doors and windows, with appliances plugged straight into it. Wired into the house without a transfer switch, it can energize the street’s line and kill the lineworker fixing it. Inside, leave alone a main breaker that keeps dropping, since each reset only adds damage. Book us to check the service before the raking starts.',
       },
       {
         title: 'Surge Damage After a Storm in Madeira',
@@ -50,7 +50,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer need from a storm repair in Madeira?',
-        a: 'Two things, mostly. The adjuster wants photographs of the damage from before anyone touched it and an invoice with parts and labour on separate lines. Storm damage on the homeowner’s side is a claim for your own insurer, not the utility, and we supply both items. Qualifying homeowners may finance the work.',
+        a: 'Two things, mostly. The adjuster wants photographs of the damage from before anyone touched it and an invoice with parts and labor on separate lines, and we supply both. Storm damage on the homeowner’s side is a claim for your own insurer, not the utility. Qualifying homeowners may finance the work.',
       },
       {
         q: 'How soon can you get to my house in Madeira after a storm?',

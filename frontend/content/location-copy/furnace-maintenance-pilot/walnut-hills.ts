@@ -8,7 +8,7 @@ export const walnutHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Walnut Hills and my furnace sounds rough. Can I call you myself?',
-      a: 'Put it in writing to your landlord or manager; they own the furnace and they schedule us. Cincinnati’s 70F rental heat rule is on the owner, and we service furnaces, not leases. Buildings run on one central system are handled entirely by management, so a tenant report is the right first step.',
+      a: 'Put it in writing to your landlord or manager, because they own the furnace and they are the ones who schedule us. Cincinnati’s 70F rental heat rule also falls on the owner, and we service furnaces, not leases. In buildings run on one central system, management handles everything, so a tenant report to them is the right first step.',
     },
     {
       q: 'We manage a building in Walnut Hills with dozens of closet furnaces. How does a fall round work?',
@@ -31,20 +31,20 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'An owner gets real value from a fall round when the units have never been logged, when the building just changed hands, when residents report scorched-dust odor well after the first warm-up, when a closet starts clanking or whining, or when run times get choppy. One planned day costs less hassle than a winter of single calls. Leave out a furnace that was properly serviced within the year and runs normally. A unit blowing cold needs Furnace Repair. If we’ve found a cracked heat exchanger, set that money aside for replacement. Heat pump and boiler units book those services.',
+        body: 'An owner gets real value from a fall round when the units have never been logged, when the building just changed hands, when residents report scorched-dust odor well after the first warm-up, when a closet starts clanking or whining, or when run times get choppy. One planned day costs less hassle than a winter of single calls. A furnace that was properly serviced within the year and runs normally can be left out of the round. Some problems belong to other services: a unit blowing cold needs Furnace Repair, heat pump and boiler units book those services, and if we’ve found a cracked heat exchanger, set that money aside for replacement.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Walnut Hills',
-        body: 'Most homes in Walnut Hills heat with electricity, so an electric furnace visit is common: heating elements and sequencers tested, wiring checked, airflow measured at the registers. Not every electric unit is a furnace; heat pumps and baseboard heat need other service. Gas furnaces, mostly in the older houses, get burners, igniter, flame sensor, gas connection, heat exchanger and venting checked.',
+        body: 'Most homes in Walnut Hills heat with electricity, so an electric furnace visit is common, with the heating elements and sequencers tested, the wiring checked and airflow measured at the registers. Not every electric unit is a furnace, though, and heat pumps and baseboard heat need other service, so we confirm what you have before we start. Gas furnaces, found mostly in the older houses, get their burners, igniter, flame sensor, gas connection, heat exchanger and venting checked.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Walnut Hills Book Furnace Maintenance With Us',
     whyParagraph:
-      'Most of our furnace days in Walnut Hills are spent in apartment closets, shared central systems and pre-war cellars. Every technician is licensed, insured, background-checked and drug-tested, and owners sign off on flat pricing before work.',
+      'Most of our furnace days in Walnut Hills are spent in apartment closets, shared central systems and pre-war cellars, and every technician we send into them is licensed, insured, background-checked and drug-tested. Owners sign off on a flat price before work begins.',
     sharedFaqs: [
       {
         q: 'How are furnace tune-ups priced for rental buildings in Walnut Hills?',
-        a: 'One flat figure per unit, stated up front. Electric or gas and how hard the closet is to work in move it, and the whole building can share a single quote. Failing parts are itemized unit by unit for the owner’s approval. No overtime fees on weekend rounds.',
+        a: 'One flat figure per unit, stated up front. Electric or gas and how hard the closet is to work in move that figure, and the whole building can share a single quote. Failing parts are itemized unit by unit for the owner’s approval, and weekend rounds carry no overtime fees.',
       },
       {
         q: 'Is a yearly round enough for the furnaces in our building?',
@@ -52,7 +52,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Which furnace tasks can a building handyman take on?',
-        a: 'Filter changes when they look dirty, keeping registers and returns open, new thermostat batteries and keeping closets around the furnace clear. Nobody without a license should open the burner compartment or touch the gas valve. Leave those to us.',
+        a: 'A building handyman can change filters when they look dirty, keep registers and returns open, put new batteries in the thermostat and keep the closet around the furnace clear. The burner compartment and the gas valve are another matter: nobody without a license should open or touch them, so leave those to us.',
       },
     ],
   },

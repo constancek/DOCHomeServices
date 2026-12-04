@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Aurora has some of the oldest housing we inspect. Census figures count 38.8% of homes as built in 1939 or earlier, and over a fifth of all homes sit in two- to four-unit buildings. That means cloth-covered or knob-and-tube wiring may still be live in the walls, outlets often lack a ground, and old fuse boxes are still around. Aurora’s riverfront has no levee, so after Ohio River flooding we check what got wet. We report it all and price fixes first.',
+    'Aurora has some of the oldest housing we inspect. Census figures count 38.8% of homes as built in 1939 or earlier, and over a fifth of all homes sit in two- to four-unit buildings. In houses that age, cloth-covered or knob-and-tube wiring may still be live in the walls, outlets often lack a ground, and old fuse boxes are still around. Aurora’s riverfront has no levee, so after Ohio River flooding we also check what got wet. Everything we find goes in the report, and you see the price of each fix first.',
   commonIntro:
     'Aurora inspections mostly involve prewar houses and small buildings split into two to four apartments. What we see most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some things you can check first. A dead outlet in a kitchen, bath, garage or porch is often a tripped GFCI elsewhere on the circuit; press reset. A breaker that trips once and then holds is likely just an overload. Try a new bulb, and a wall switch, before assuming a fault. Book us for a fuse box, ungrounded outlets in most rooms, cords standing in for wiring, flickering on several circuits, or before buying or selling one of Aurora’s prewar houses. A newer home with a clean buyer’s inspection can skip us.',
+        body: 'Some things you can check first. A dead outlet in a kitchen, bath, garage or porch is often a tripped GFCI elsewhere on the circuit, so press reset. A breaker that trips once and then holds is likely just an overload. Before assuming a fault, try a new bulb, and the wall switch. The signs that call for an inspection are different: book us for a fuse box, ungrounded outlets in most rooms, cords standing in for wiring, flickering on several circuits, or before buying or selling one of Aurora’s prewar houses. A newer home with a clean buyer’s inspection can skip us.',
       },
       {
         title: 'Inspection, Repair or Rewire in Aurora?',

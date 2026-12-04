@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'Glendale is an old village, and plumbing repair here mostly involves fixtures that have outlasted every replacement part ever made for them. Census numbers place its median house at 1938, with over half standing by 1939, and nearly all homes are detached houses. Expect tub valves rebuilt again and again, toilets with exhausted ballcocks and faucets dripping from a scored seat. Feeble flow throughout a house is common as well. Our plumber pinpoints what failed, explains why, and settles one firm price with you first.',
   emergencyParagraph:
-    'A split connector or an overflowing toilet upstairs can push water straight through the ceiling below, with the soaked area growing each hour. Close the main, and guide elderly relatives around wet boards. Once the first freeze arrives near October 25, lines buried in exterior walls can split. Same-day repairs are usual, Saturdays and Sundays included.',
+    'A split connector or an overflowing toilet upstairs can push water straight through the ceiling below, with the soaked area growing each hour, so close the main right away and guide elderly relatives around wet boards. The cold season is its own hazard, because once the first freeze arrives near October 25, lines buried in exterior walls can split. Same-day repairs are usual, Saturdays and Sundays included.',
   commonIntro:
     'Inside the village’s older houses, these four warnings bring most calls to Glendale:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Glendale',
-        body: 'When a lone faucet weakens, rinse its tip screen before anything else. When every faucet weakens, the incoming line has probably narrowed, and our plumber tests to confirm. A basin plugging again soon after clearing may be stuck at the trap or deeper along, and testing reveals which. Pressure balancing and periodic checkups catch small faults early, so fixes aimed at causes hold.',
+        body: 'When a lone faucet weakens, rinse its tip screen before anything else. When every faucet weakens, the incoming line has probably narrowed, and our plumber tests to confirm. A basin plugging again soon after clearing may be stuck at the trap or deeper along, and testing reveals which. Finding the cause that way is what lets a fix hold, and pressure balancing and periodic checkups then catch the next small fault early.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Plumbing Repair',
@@ -54,7 +54,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Do your plumbers fix toilets as well, here in Glendale?',
-        a: 'It does. Running, leaking and clogged toilets get new flappers, ballcocks, trip levers and wax rings during the visit. When an old toilet keeps plugging or its tank has cracked, replacing it makes more sense, and our plumber installs the new one after you approve the price.',
+        a: 'They do. Running, leaking and clogged toilets get new flappers, ballcocks, trip levers and wax rings during the visit. When an old toilet keeps plugging or its tank has cracked, replacing it makes more sense than another repair, and our plumber installs the new one after you approve the price.',
       },
     ],
   },

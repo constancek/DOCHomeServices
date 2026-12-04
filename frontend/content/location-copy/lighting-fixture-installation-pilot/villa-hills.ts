@@ -8,7 +8,7 @@ export const villaHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a new chandelier hang where the old dining light was?',
-      a: 'Usually, as long as the box agrees. Dining rooms finished in the 1970s and 1980s often have a thin pancake box screwed to one joist, fine for the old smoked-glass piece but not for something with more crystal or iron. We pull the canopy, judge the support, add a brace if needed, and centre the new chandelier over your table.',
+      a: 'Usually, as long as the box agrees. Dining rooms finished in the 1970s and 1980s often have a thin pancake box screwed to one joist, fine for the old smoked-glass piece but not for something with more crystal or iron. We pull the canopy, judge the support, add a brace if needed, and center the new chandelier over your table.',
     },
     {
       q: 'Can you add more light to a dim hallway in Villa Hills?',
@@ -35,7 +35,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Villa Hills',
-        body: 'LED fixtures are now the norm, giving crisp light while drawing little power, running cool and rarely asking for a ladder. A family room in a split-level that only had lamps can get a ceiling fixture plus dimmable sconces for layered light. Dining fixtures should pool light on the table, and a remodelled kitchen usually wants pendants over the island with cans over the counters.',
+        body: 'LED fixtures are now the norm, giving crisp light while drawing little power, running cool and rarely asking for a ladder. That makes it easy to add light where a room never had enough. A family room in a split-level that only had lamps can get a ceiling fixture plus dimmable sconces for layered light. Each room has its own job, too: dining fixtures should pool light on the table, and a remodeled kitchen usually wants pendants over the island with cans over the counters.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Light Fixtures',

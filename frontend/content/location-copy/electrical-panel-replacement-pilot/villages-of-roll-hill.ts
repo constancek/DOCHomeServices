@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'Most homes in the Villages of Roll Hill are garden apartments and townhomes in one managed complex, where Census figures show more than four households in five rent. Management makes panel decisions. The buildings date from the 1960s and were overhauled between 2010 and 2012, so no unit gets a verdict until its cover is off. We read the panel, the breakers, the conductors feeding them and the meter base, say when one breaker or one tightened lug settles it, and the price is fixed before anything is pulled.',
+    'Most homes in the Villages of Roll Hill are garden apartments and townhomes in one managed complex, where Census figures show more than four households in five rent, so management makes the panel decisions. The buildings date from the 1960s and were overhauled between 2010 and 2012, so no unit gets a verdict until its cover is off and we can see what it actually holds. We read the panel, the breakers, the conductors feeding them and the meter base, say when one breaker or one tightened lug settles it, and the price is fixed before anything is pulled.',
   emergencyParagraph:
-    'Burning smells, sparks, a scorched cover, or a breaker that won’t hold after one reset mean a tenant should phone management and say urgent. Water in the panel means hands off. Flip that breaker only if all is dry and cool. With smoke, leave the unit and dial 911. We come same day for management on most calls, weekends too.',
+    'Burning smells, sparks, a scorched cover, or a breaker that won’t hold after one reset mean a tenant should phone management and say urgent, and we come same day for management on most calls, weekends too. Until then, keep hands off a panel with water in it, and flip that breaker only if everything is dry and cool. If there is smoke, leave the unit and dial 911.',
   commonIntro:
     'In the apartments and townhomes of the Villages of Roll Hill, tenants usually notice these before management hears about them:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in the Villages of Roll Hill',
-        body: 'Each apartment’s new panel is sized from what that unit pulls today and anything management means to add, never copied off the panel being retired. Should the meter base or the building’s service need work for more capacity, the scope widens and the quote says so. Duke Energy Ohio drops power for the swap and restores it. Inspection Bureau, Inc. handles electrical permit review and inspection for the city; we pull the permit.',
+        body: 'Each apartment’s new panel is sized from what that unit pulls today and anything management means to add, never copied off the panel being retired. Should the meter base or the building’s service need work for more capacity, the scope widens and the quote says so. On the day of the swap, Duke Energy Ohio drops power and restores it afterward. On the permit side, Inspection Bureau, Inc. handles electrical permit review and inspection for the city, and we pull the permit.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Electrical Panel Replacement',

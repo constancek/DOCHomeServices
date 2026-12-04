@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'In Winton Hills, nearly every home is rented, Census figures show, and most belong to CMHA at Winton Terrace and Findlater Gardens, where the housing authority runs its own repairs. Our panel jobs come from private owners of doubles and townhouses. The median home dates from 1955, and more than half heat with electricity, which strains original panels in winter. Each visit starts with the cover off, every breaker tested and the feeders traced to the meter. Sometimes one breaker is the cure. Otherwise the owner agrees a price first.',
+    'In Winton Hills, nearly every home is rented, Census figures show, and most belong to CMHA at Winton Terrace and Findlater Gardens, where the housing authority runs its own repairs. Our panel jobs come from private owners of doubles and townhouses. The median home dates from 1955, and more than half heat with electricity, which strains original panels in winter. Each visit starts with the cover off, every breaker tested and the feeders traced to the meter, because sometimes one breaker is the cure. When it isn’t, the owner agrees a price before we replace anything.',
   emergencyParagraph:
-    'Some panel trouble can’t wait, such as a scorching smell, heat coming off the cover, a hum, black marks, sparks, or a breaker that flips off again instantly. Nobody should touch a panel wet from a leak. If smoke or fire appears, everyone goes outside and calls 911. Owners get same-day help on most calls, weekends included.',
+    'Some panel trouble can’t wait, such as a scorching smell, heat coming off the cover, a hum, black marks, sparks, or a breaker that flips off again instantly. Nobody should touch a panel wet from a leak. If smoke or fire appears, everyone goes outside and calls 911. For the other warning signs, owners get same-day help on most calls, weekends included.',
   commonIntro:
     'Electric heat on post-war panels causes most of the trouble owners report to us in Winton Hills. These are the usual signs:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Winton Hills',
-        body: 'For each unit we add up the heat, the range, the water heater and anything the owner plans, then size from that load instead of the old rating. A worn meter socket or a service drop that can’t take more capacity adds to the scope, and it’s listed before you approve. Duke Energy Ohio pulls and resets the meter. Inspection Bureau, Inc. (IBI) handles electrical permits here, and we file and meet the inspector.',
+        body: 'For each unit we add up the heat, the range, the water heater and anything the owner plans, then size from that load instead of the old rating. A worn meter socket or a service drop that can’t take more capacity adds to the scope, and it’s listed before you approve. On the day of the swap, Duke Energy Ohio pulls and resets the meter, and since Inspection Bureau, Inc. (IBI) handles electrical permits here, we file with them and meet the inspector.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Winton Hills Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Owners in Winton Hills need panel work done with tenants at home and power off for as little time as possible. We plan around that. Every electrician is licensed, insured, background-checked and drug-tested.',
+      'Owners in Winton Hills need panel work done with tenants at home and power off for as little time as possible, so we schedule the swap around the people living there. Every electrician who does it is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How do you price a panel replacement for a rental in Winton Hills?',

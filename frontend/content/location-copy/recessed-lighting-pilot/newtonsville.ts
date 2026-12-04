@@ -27,7 +27,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Newtonsville',
-        body: 'Gloomy rooms out here tend to share a pattern. One fixture sits in the middle, the edges fade, and lamps try to fill in. Older fixtures also scatter light badly. Cans can spread it evenly, but only with planning, since wide gaps leave dim stripes and crowding bleaches everything. We watch how your family uses the room, crawl above to read the framing, map where each light lands, pick a housing, then run cable, mount and test. You also get a straight count of how many fixtures will balance the space.',
+        body: 'Gloomy rooms out here tend to share a pattern: one fixture sits in the middle, the edges fade, and lamps try to fill in, while older fixtures scatter what light they give. Cans can spread it evenly, but only with planning, since wide gaps leave dim stripes and crowding bleaches everything. So the work begins with watching how your family uses the room and crawling above to read the framing. With that in hand we map where each light lands and pick a housing, then run cable, mount and test, and you also get a straight count of how many fixtures will balance the space.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Newtonsville',
@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Newtonsville',
-        body: 'LED cans make bulb changes a rare chore and pull far less power than the incandescent globes in many ranch kitchens. Counters get crisp, even light for canning or baking. Bathrooms get trims made for damp air. A lower-level rec room feels roomy with nothing hanging down, a dark entry gets easy to cross after sunset, and a small spot can pick out a china hutch or bookshelf.',
+        body: 'LED cans make bulb changes a rare chore and pull far less power than the incandescent globes in many ranch kitchens. Each room then gets cans suited to how it is used. Counters get crisp, even light for canning or baking, and bathrooms get trims made for damp air. A lower-level rec room feels roomy with nothing hanging down, a dark entry gets easy to cross after sunset, and a small spot can pick out a china hutch or bookshelf.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Recessed Lighting',

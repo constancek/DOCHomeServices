@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'Census figures show 54.5% of homes in Maineville went up in 2000 or later, which puts a lot of first-generation tanks at the point of giving out now. In the subdivisions they sit in garages, basements and laundry rooms with space around them, so the new heater usually goes in on the same visit. The village’s apartment buildings mostly run a compact tank per unit, tucked in a closet. When the trouble is just a flipped breaker or one burned element, we fix that and leave the tank.',
   emergencyParagraph:
-    'Tank leaking onto the floor: twist the cold inlet shut, then kill the breaker or close the gas. Gas in the air: walk out, skip the light switch and pilot knob, phone the gas company outside. Carbon monoxide detector sounding: empty the house first. Infants and aging parents feel it first. Most swaps happen same day, weekends too.',
+    'If the tank is leaking onto the floor, twist the cold inlet shut, then kill the breaker or close the gas. If you smell gas, walk out without touching the light switch or pilot knob and phone the gas company from outside. If a carbon monoxide detector sounds, empty the house first, since infants and aging parents feel it first. Once everyone is safe, most swaps happen same day, weekends too.',
   commonIntro:
     'Most tanks we replace in Maineville came with houses built after 2000. Here’s what tends to finish them:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Maineville',
-        body: 'A house built since 2000 has had years for small things to wear: valves that drip, a relief valve no one has tested, connectors gone crusty. The new heater replaces all of it. Showers stay hot through the end instead of tapering off, and the tank brings its heat back faster when the next person steps in. Gas units get a refitted vent. Water damage is the quiet risk with an old tank over a finished lower level or carpet, and a new one cuts that. Then there’s sizing: we pick for the family living there, not the builder’s spec sheet.',
+        body: 'A house built since 2000 has had years for small things to wear: valves that drip, a relief valve no one has tested, connectors gone crusty. Installing a new heater replaces all of it at once, and the difference shows in daily use. Showers stay hot through the end instead of tapering off, and the tank brings its heat back faster when the next person steps in. On gas units we also refit the vent to suit the new heater. Water damage is the quiet risk with an old tank sitting over a finished lower level or carpet, and swapping it out cuts that risk. Sizing ties it together: we pick the tank for the family living there now, not for the builder’s spec sheet.',
       },
       {
         title: 'Choosing the Right New Water Heater in Maineville',
-        body: 'Tell us who’s in the house, how many bathrooms run in the morning crush and whether a big tub gets filled, and the size falls out of that. The sticker on the outgoing tank was the builder’s choice. Homes in Maineville are split between gas and electric heat, so the replacement keeps the fuel your heater already uses unless you’d rather switch and the house allows it. On gas we look over vent and supply line. Tankless if you’d like to discuss it, no push. Where a permit applies, the Warren County Health District issues it and we file. Your old tank leaves in our van.',
+        body: 'Tell us who’s in the house, how many bathrooms run in the morning crush and whether a big tub gets filled, and the size falls out of that, rather than from the sticker on the outgoing tank, which was the builder’s choice. Homes in Maineville are split between gas and electric heat, so the replacement keeps the fuel your heater already uses unless you’d rather switch and the house allows it, and on gas we look over the vent and supply line. If you’d like to talk about tankless, we will, without any push. Where a permit applies, the Warren County Health District issues it and we file. Your old tank leaves in our van.',
       },
       {
         title: 'Financing a New Water Heater in Maineville',

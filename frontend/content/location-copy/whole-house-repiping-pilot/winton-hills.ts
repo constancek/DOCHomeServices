@@ -35,7 +35,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Winton Hills',
-        body: 'Residents stay in their homes. We move unit by unit, room by room, keep water flowing to the rest of the building and close valves only briefly while new lines are joined. The manager receives the timetable early so households have notice. A single house takes a few days to a week depending on home size, and a building more. Each apartment is swept before we leave.',
+        body: 'Residents stay in their homes while we work. We move unit by unit and room by room, keeping water flowing to the rest of the building and closing valves only briefly while new lines are joined. The manager receives the timetable early, so households have notice before their water goes off. A single house takes a few days to a week depending on home size, a building takes more, and each apartment is swept before we leave.',
       },
     ],
     whyTitle: 'Why Property Owners and Managers in Winton Hills Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'What shapes the price of repiping a building in Winton Hills?',
-        a: 'The size of the building or house, the number of sinks, tubs and appliances on the supply, and copper versus PEX. We don’t price by phone. After tracing, the owner gets a priced scope to approve before work begins, and financing is available on request.',
+        a: 'It comes down to the size of the building or house, the number of sinks, tubs and appliances on the supply, and copper versus PEX. Since those only become clear once we trace the lines, we don’t price by phone. After tracing, the owner gets a priced scope to approve before work begins, and financing is available on request.',
       },
     ],
   },

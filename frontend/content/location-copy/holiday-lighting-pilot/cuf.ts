@@ -31,11 +31,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in CUF',
-        body: 'Pitch underfoot and height overhead make the climbing hazardous, and that hazard stays with our crew. A walk-through comes first, where we judge the grade, the eaves and the power. Next, the owner approves a drawn plan and its cost, and only then do we hang anything. Fasteners grip tightly enough for gusts and snow on a hillside lot. Climbing an icy roof is never safe, which is why we urge owners to reserve dates in early fall, before November fills. A typical house wraps up within one working day.',
+        body: 'Pitch underfoot and height overhead make the climbing hazardous, and that hazard stays with our crew. A walk-through comes first, where we judge the grade, the eaves and the power. Next, the owner approves a drawn plan and its cost, and only then do we hang anything. Fasteners grip tightly enough for gusts and snow on a hillside lot. Climbing an icy roof is never safe, which is why we urge owners to reserve dates in early fall, before November fills, and once the date comes, a typical house wraps up within one working day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in CUF',
-        body: 'Older houses and two-families seldom have many outdoor outlets, so we divide the draw between circuits and route each outside line through GFCI protection. Plugs and splices are built for a wet season with close to 100 nights a year at or below freezing, per NOAA. Pull any strand with a cracked socket. Midseason fixes are ours, and January removal is set at booking.',
+        body: 'Older houses and two-families seldom have many outdoor outlets, so we divide the draw between circuits and route each outside line through GFCI protection. Plugs and splices are built for a wet season with close to 100 nights a year at or below freezing, per NOAA. Even so, pull any strand that develops a cracked socket, and let us handle it, since midseason fixes are ours. January removal is set at booking, so the display comes down without another call.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Holiday Lighting',

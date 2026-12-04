@@ -35,7 +35,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in California',
-        body: 'An eave, a tree and a lit drive together can pull more than a single outdoor circuit should carry, so the load is shared across circuits. GFCI protects each exterior run, with weather-rated connectors. If a GFCI trips every time it rains, or a plug feels warm, unplug that set and let us take a look. We service the lights in December and book the takedown with the install.',
+        body: 'An eave, a tree and a lit drive together can pull more than a single outdoor circuit should carry, so the load is shared across circuits, and GFCI protects each exterior run, with weather-rated connectors. Even so, if a GFCI trips every time it rains, or a plug feels warm, unplug that set and let us take a look. We service the lights in December and book the takedown with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Holiday Lighting',

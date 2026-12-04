@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, plenty of reconnect calls trace back to a recent project, a finished basement, a sunroom, a hot tub circuit, that an inspector turned down or that never had a permit at all. Until our licensed electrician sorts out the owner’s wiring and the inspector approves it, the utility leaves the meter out. Census figures put the median house at 1996, and the city is mostly detached homes plus a good number of townhomes. We trace the fault, then hand you a written number.',
+    'In Mason, plenty of reconnect calls trace back to a recent project, a finished basement, a sunroom or a hot tub circuit, that an inspector turned down or that never had a permit at all. Until our licensed electrician sorts out the owner’s wiring and the inspector approves it, the utility leaves the meter out. Census figures put the median house at 1996, and the city is mostly detached homes plus a good number of townhomes, so we start with whatever was added most recently. We trace the fault, then hand you a written number.',
   emergencyParagraph:
-    'Lose the service in Mason and the furnace or air conditioner stops along with the sump pump, and the damage compounds daily. Stay back from a meter box peeling off the siding. A downed wire is live; ring 911 and Duke Energy Ohio before anyone goes near it. We send an electrician that day on most calls, weekends too.',
+    'Lose the service in Mason and the furnace or air conditioner stops along with the sump pump, and the damage compounds daily while it stays off. While you wait, stay back from a meter box peeling off the siding, and treat a downed wire as live, so ring 911 and Duke Energy Ohio before anyone goes near it. We send an electrician that day on most calls, weekends too.',
   commonIntro:
     'Across the subdivisions and townhome rows of Mason, the meter usually comes out for one of these reasons:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mason',
-        body: 'Most houses in Mason are young, so a service that sat dead between owners often clears with a short inspection. The older houses near Main Street, some from before 1940, are a different job if the panel or ground is far behind today’s rules, and we say which after looking. When equipment must go, labour, permit and inspection run about the same for a like-for-like refit or a correctly sized new service, so you see both numbers.',
+        body: 'Most houses in Mason are young, so a service that sat dead between owners often clears with a short inspection. The older houses near Main Street, some from before 1940, are a different job if the panel or ground is far behind today’s rules, and we tell you which applies after looking. When equipment must go, labor, permit and inspection run about the same for a like-for-like refit or a correctly sized new service, so you see both numbers and can weigh them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Disconnection Repair',

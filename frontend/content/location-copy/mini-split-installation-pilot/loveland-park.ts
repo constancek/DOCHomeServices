@@ -31,7 +31,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Loveland Park',
-        body: 'Count the rooms first. A single room means a single-zone pairing of one head with one condenser; a bonus room plus a basement can share a multi-zone condenser. Each space is sized on its own against summer heat gain here, since a head too large for the room cycles fast and leaves things clammy. Heads hang high on the wall, out of the way of curtains. A sleeved opening carries copper and drain line outside. Every system needs a dedicated circuit, and Duke Energy only enters the picture for a service upgrade. Warren County handles the mechanical permit on that side; elsewhere we pull the permit where one is needed.',
+        body: 'Count the rooms first. A single room means a single-zone pairing of one head with one condenser, while a bonus room plus a basement can share a multi-zone condenser. Either way, each space is sized on its own against summer heat gain here, since a head too large for the room cycles fast and leaves things clammy. The heads hang high on the wall, out of the way of curtains, and a sleeved opening carries the copper and drain line outside to the condenser. Every system needs a dedicated circuit, but Duke Energy only enters the picture if the house needs a service upgrade. Warren County handles the mechanical permit on that side, and elsewhere we pull the permit where one is needed.',
       },
       {
         title: 'Financing a Mini-Split in Loveland Park',

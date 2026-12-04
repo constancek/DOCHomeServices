@@ -28,7 +28,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Melbourne',
-        body: 'Current that goes into a toaster on one wire should come home on the other, and a GFCI sits in the middle counting both. Should the return come up short, the leftover is draining through something it shouldn’t, a person included, and the device shuts that outlet down quickly. It has no water sensor, though damp is how most leaks begin. The code list covers bathrooms, kitchens, garages, basements and anything outside, and most houses in Melbourne were framed decades ahead of that list, so we often protect the bath and the basement first. A USB outlet for phones and tablets is a nice extra and no more.',
+        body: 'Current that goes into a toaster on one wire should come home on the other, and a GFCI sits in the middle counting both. Should the return come up short, the leftover is draining through something it shouldn’t, a person included, and the device shuts that outlet down quickly. It has no water sensor, though damp is how most leaks begin, which is why the code list covers bathrooms, kitchens, garages, basements and anything outside. Most houses in Melbourne were framed decades ahead of that list, so we often protect the bath and the basement first. A USB outlet for phones and tablets is a nice extra and no more.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Melbourne',
@@ -36,7 +36,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Melbourne',
-        body: 'In a house from 1958, the panel and the old cable decide how many outlets you can add, so we test both before quoting. Where either falls short, you’ll see Electrical Panel Replacement or Home Rewiring priced as its own line, and the call is yours. Work is done to code. If the job needs a permit and inspection, we take care of both.',
+        body: 'In a house from 1958, the panel and the old cable decide how many outlets you can add, so we test both before quoting. Where either falls short, you’ll see Electrical Panel Replacement or Home Rewiring priced as its own line, and the call is yours. Whatever the scope, the work is done to code, and if the job needs a permit and inspection, we take care of both.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Switches and Outlets',

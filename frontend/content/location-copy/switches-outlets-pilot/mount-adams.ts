@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Half the homes in Mount Adams were standing by 1939, Census figures show, and many are doubles or little apartment buildings above Eden Park. Kitchens then got a lone outlet by the icebox, so today a toaster, a kettle and a coffee maker share a tired receptacle, and some bedrooms keep two-slot outlets with no ground. Our electrician meters that receptacle, traces where its circuit runs and opens the panel. If pushing a GFCI button fixes it, you’ll hear so, and nothing is opened until you’ve agreed the figure.',
   emergencyParagraph:
-    'In Mount Adams, warm cover plates, a scorched smell near a receptacle, a switch throwing blue sparks or a tingle off a lamp put you at the front of our queue. Switch that breaker off only with dry hands. If smoke shows, walk out and phone 911. Same-day help covers most calls, Saturday and Sunday too.',
+    'In Mount Adams, warm cover plates, a scorched smell near a receptacle, a switch throwing blue sparks or a tingle off a lamp put you at the front of our queue. Until we get there, switch that breaker off, but only with dry hands, and if smoke shows, walk out and phone 911. Same-day help covers most calls, Saturday and Sunday too.',
   commonIntro: 'Up the hill from downtown, these four turn up in our notes again and again.',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Mount Adams',
-        body: 'A GFCI keeps a running tally. All the current heading out on the hot wire should come back on the neutral, and if the two ever disagree, it opens the circuit in a blink, because the missing current may be travelling through somebody. It isn’t reacting to water; wet hands are just the most common path. Code asks for that protection in kitchens, bathrooms, garages, basements and outdoors, and plenty of bathrooms in Mount Adams were tiled long before anyone fitted one. USB receptacles solve a different problem, freeing up the nightstand or desk where the household charges its phones.',
+        body: 'A GFCI keeps a running tally. All the current heading out on the hot wire should come back on the neutral, and if the two ever disagree, it opens the circuit in a blink, because the missing current may be traveling through somebody. It isn’t reacting to water; wet hands are just the most common path. Code asks for that protection in kitchens, bathrooms, garages, basements and outdoors, and plenty of bathrooms in Mount Adams were tiled long before anyone fitted one. USB receptacles solve a different problem altogether, freeing up the nightstand or desk where the household charges its phones.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mount Adams',
-        body: 'A good share of dead receptacles on the hill wake up without us. Tripped GFCIs are the usual reason, and one tucked behind a bathroom vanity or down by the basement stairs can silence plugs two rooms over, so press every reset you find. A breaker handle parked halfway in the panel has also tripped, and it wants a shove to off before it goes back on. Old parlors sometimes hang a lamp outlet off the wall switch, so flick that. USB receptacles and smart switches fix nothing. Heat, humming, browning, sparks or a breaker that won’t stay on are where you stop and phone us.',
+        body: 'A good share of dead receptacles on the hill wake up without us. Tripped GFCIs are the usual reason, and one tucked behind a bathroom vanity or down by the basement stairs can silence plugs two rooms over, so press every reset you find. A breaker handle parked halfway in the panel has also tripped, and it wants a shove to off before it goes back on. Old parlors sometimes hang a lamp outlet off the wall switch, so flick that too. Swapping in a USB receptacle or a smart switch won’t revive a dead plug. Heat, humming, browning, sparks or a breaker that won’t stay on are where you stop and phone us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mount Adams',
-        body: 'In Mount Adams, new receptacles in an old double work only if the wiring and panel behind them can carry the load, so both get tested first. If they can’t, Electrical Panel Replacement or Home Rewiring is written up beside the outlet price, and whether to go ahead is up to you. Work meets code. Inspection Bureau, Inc. (IBI) reviews city electrical permits and inspects the work, and we file one where it applies.',
+        body: 'In Mount Adams, new receptacles in an old double work only if the wiring and panel behind them can carry the load, so both get tested first. If they can’t, Electrical Panel Replacement or Home Rewiring is written up beside the outlet price, and whether to go ahead is up to you. Whichever you choose, the work meets code, and since Inspection Bureau, Inc. (IBI) reviews city electrical permits and inspects the work, we file one where it applies.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Mount Adams Choose Us for Switches and Outlets',

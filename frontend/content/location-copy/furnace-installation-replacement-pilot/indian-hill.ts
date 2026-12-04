@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Indian Hill has houses from every decade: Census figures count 11.5% from 1939 or earlier and 22.2% from 2000 on. In older ones, the furnace may still share a masonry chimney with the water heater. Moving to a high-efficiency furnace takes it off that chimney, onto plastic pipe through a side wall plus a condensate drain, and the water heater left behind may need a liner. The newer houses are a direct swap. We hand you the price before work, and if a repair covers it, we tell you.',
+    'Indian Hill has houses from every decade: Census figures count 11.5% from 1939 or earlier and 22.2% from 2000 on, and that spread changes the furnace job. In older ones, the furnace may still share a masonry chimney with the water heater. Moving to a high-efficiency furnace takes it off that chimney, onto plastic pipe through a side wall plus a condensate drain, and the water heater left behind may then need a liner. The newer houses are a direct swap. Either way, we hand you the price before work, and if a repair covers it, we tell you.',
   emergencyParagraph:
-    'January lows around 23F are hardest on older or ill relatives. If you notice a gas odor, get everyone outdoors without touching switches, then ring the gas company. A carbon monoxide alarm means everyone goes out first. A cracked heat exchanger stays shut down. If your size is stocked, most calls get a new furnace that day, weekends too.',
+    'January lows around 23F are hardest on older or ill relatives, so a furnace failure in that cold is urgent. If you notice a gas odor, get everyone outdoors without touching switches, then ring the gas company. A carbon monoxide alarm means everyone goes out first, and a cracked heat exchanger stays shut down until it’s replaced. If your size is stocked, most calls get a new furnace that day, weekends too.',
   commonIntro:
     'Across houses in Indian Hill, old and new, these are the signs that tend to come before a replacement:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Indian Hill',
-        body: 'We size by the house, not by the old nameplate: how much heat the rooms, additions and all, lose on a hard Cincinnati night. Overshoot and the furnace cycles in quick bursts, leaving some rooms behind others. Fuel follows what’s already at the property, gas where it’s piped, electric where it isn’t, and a gas-backed heat pump gets a single mention when it suits. Before a number reaches you, we’ve checked the flue, gas piping and ductwork. We pull the permit where one is needed and haul away the old unit. Newer safety controls come with the new one.',
+        body: 'We size by the house, not by the old nameplate: how much heat the rooms, additions and all, lose on a hard Cincinnati night. Overshoot and the furnace cycles in quick bursts, leaving some rooms behind others. Fuel follows what’s already at the property, gas where it’s piped, electric where it isn’t, and a gas-backed heat pump gets a single mention when it suits. Before a number reaches you, we’ve checked the flue, gas piping and ductwork. We pull the permit where one is needed and haul away the old unit, and the new furnace brings newer safety controls with it.',
       },
       {
         title: 'Financing a New Furnace in Indian Hill',
-        body: 'A new furnace in Indian Hill can be financed. Approval comes with an instant credit decision, and there’s no penalty for clearing the balance early. Because the flat-rate price is agreed before we start, nobody has to put off a replacement when a furnace dies in a cold snap. Paying outright works the same way, with the same price. We can set it up during the visit where you get the quote.',
+        body: 'A new furnace in Indian Hill can be financed, with an instant credit decision on approval and no penalty for clearing the balance early. Because the flat-rate price is agreed before we start, nobody has to put off a replacement when a furnace dies in a cold snap. Paying outright works the same way, at the same price, and if you do want financing, we can set it up during the visit where you get the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new furnace in Indian Hill?',
-        a: 'The price depends on fuel, the size your house really needs, venting, duct changes, and how hard the old furnace is to get out. We see the house first, then give one flat number before any work. Financing is there if you want it, and weekends add no overtime.',
+        a: 'The price depends on fuel, the size your house really needs, venting, duct changes and how hard the old furnace is to get out, so we see the house first and then give one flat number before any work. Financing is there if you want it, and a weekend install adds no overtime to that number.',
       },
       {
         q: 'Is it worth repairing my furnace in Indian Hill?',

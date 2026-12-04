@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Alexandria is young as Northern Kentucky towns go, and its sewer trouble mostly matches. Half of the homes went up in 1994 or later, by Census figures, and better than nine in ten are lived in by the people who own them. In houses that new the pipe itself is rarely the weak point. Years of fat poured down a kitchen drain usually are, along with the odd sag. The camera also shows a blockage out in the public sewer, and you okay a written number before we cut anything.',
+    'Alexandria is young as Northern Kentucky towns go, and its sewer trouble mostly matches. Half of the homes went up in 1994 or later, by Census figures, and better than nine in ten are lived in by the people who own them. In houses that new the pipe itself is rarely the weak point; years of fat poured down a kitchen drain usually is, along with the odd sag. Our camera shows which one you have, and it also shows when the blockage sits out in the public sewer instead. You okay a written number before we cut anything.',
   emergencyParagraph:
-    'Sewage coming back into a lower level in Alexandria is full of germs, so park the kids and the dog on another floor. Every flush, shower and wash cycle waits. If water keeps rising and the shutoff sits where you can reach it dry, turn it. A plumber usually gets to Alexandria that same day, weekends no exception.',
+    'Sewage coming back into a lower level in Alexandria is full of germs, so move the kids and the dog to another floor. Hold off on every flush, shower and wash cycle too, because each one sends more water down the same blocked line. If the water keeps rising and the shutoff sits where you can reach it while staying dry, turn it. A plumber usually gets to Alexandria that same day, weekends no exception.',
   commonIntro:
     'Newer plumbing in Alexandria tends to give these warnings before a full backup.',
   localFaqs: [
@@ -41,7 +41,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Alexandria',
-        body: 'A snake drills a tunnel through the grease and leaves the rest clinging to the pipe, and it cannot lift a belly. So the line closes again, more or less on schedule. Paying in Alexandria to snake the same pipe twice means paying for a diagnosis nobody made. One look with the camera tells you what is really down there.',
+        body: 'A snake drills a tunnel through the grease and leaves the rest clinging to the pipe walls, and it cannot lift a belly where the line has sagged. So the line closes again, more or less on schedule, because the cause is still down there. Paying in Alexandria to snake the same pipe twice means paying for a diagnosis nobody made. One look with the camera tells you what is really down there, and the repair can be aimed at that instead of at the clog.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Sewer Backup Repair',

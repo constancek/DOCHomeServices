@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in the Villages of Roll Hill',
-        body: 'Garden apartment buildings of this kind seldom have an outdoor receptacle near a patio. Where power is missing, we bring a dedicated circuit out from the building through a soffit or a shallow trench under the lawn and control it from an indoor switch or timer. A GFCI heads each circuit, and splices sit in gasketed boxes rather than tape. Inspection Bureau, Inc. (IBI) reviews city electrical permits, we pull one when required, and management sees the cost first.',
+        body: 'Garden apartment buildings of this kind seldom have an outdoor receptacle near a patio. Where power is missing, we bring a dedicated circuit out from the building through a soffit or a shallow trench under the lawn and control it from an indoor switch or timer. A GFCI heads each circuit, and splices sit in gasketed boxes rather than tape. Inspection Bureau, Inc. (IBI) reviews city electrical permits, so we pull one through them when required, and management sees the cost before any of it starts.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Patio Lighting',

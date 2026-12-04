@@ -8,7 +8,7 @@ export const woodlawn: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I have a ceiling fan added to my apartment in Woodlawn?',
-      a: 'The landlord or manager has to say yes and make the booking. ORC 5321.04 (A)(4) makes an Ohio landlord keep any fan they hung in good repair. We stick to wiring and hanging the fan and leave lease questions alone. A tenant can change the remote’s battery or flip the seasonal slider without asking.',
+      a: 'The landlord or manager has to say yes and make the booking, since ORC 5321.04 (A)(4) makes an Ohio landlord keep any fan they hung in good repair. We stick to wiring and hanging the fan and leave lease questions alone. The small things stay with you, though, so a tenant can change the remote’s battery or flip the seasonal slider without asking.',
     },
     {
       q: 'How do you hang a fan in a two-story foyer or great room in Woodlawn?',
@@ -35,7 +35,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Woodlawn',
-        body: 'Electricity heats over half the homes in Woodlawn, often through a heat pump, and a tall great room lets that warmth rise past where anyone sits. Once the thermostat flips to heat, put the fan in reverse at its gentlest setting. The blades draw air upward, the warmth spills back along the walls, and the room feels level from floor to ceiling without a draft. Your heat pump runs shorter cycles.',
+        body: 'Electricity heats over half the homes in Woodlawn, often through a heat pump, and a tall great room lets that warmth rise past where anyone sits. Once the thermostat flips to heat, put the fan in reverse at its gentlest setting. The blades draw air upward, the warmth spills back along the walls, and the room feels level from floor to ceiling without a draft, so your heat pump runs shorter cycles.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Woodlawn Choose Us for Ceiling Fans',

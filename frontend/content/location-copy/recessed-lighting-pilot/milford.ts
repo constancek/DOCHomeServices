@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Milford',
-        body: 'Old lath plaster chips if you rush it, so openings get scored and cut slowly, and upstairs ceilings in prewar houses often leave only a sliver of cavity. Under attic insulation, each housing must carry an insulation-contact listing. Between stacked apartments or over an attached garage, a rated firebreak ceiling stays intact unless we have a plan that keeps it so. Extra cans typically earn a dedicated run back to the panel, or at minimum a load tally of the existing circuit, and older cable already up there gets shielded while we work. An opened-up remodel ceiling is the gentle case.',
+        body: 'Old lath plaster chips if you rush it, so openings get scored and cut slowly, and upstairs ceilings in prewar houses often leave only a sliver of cavity. Under attic insulation, each housing must carry an insulation-contact listing. Between stacked apartments or over an attached garage, a rated firebreak ceiling stays intact unless we have a plan that keeps it so. Extra cans typically earn a dedicated run back to the panel, or at minimum a load tally of the existing circuit, and older cable already up there gets shielded while we work. All of this is simpler when a remodel has already opened the ceiling, which is the gentle case.',
       },
       {
         title: 'LED Recessed Lighting by Room in Milford',
-        body: 'Over a kitchen counter in Milford, LED downlights give chopping light without glare. Bathrooms get a damp-listed housing near the tub. Finished lower levels lose that cave feeling, and a long upstairs hall stops relying on one tired globe. These LED units keep going for years, rarely need a bulb, and pull far less from the meter than incandescent ever did.',
+        body: 'Over a kitchen counter in Milford, LED downlights give chopping light without glare, and in bathrooms a damp-listed housing goes in near the tub. Finished lower levels lose that cave feeling once the ceiling is lit, and a long upstairs hall stops relying on one tired globe. In every one of those rooms, these LED units keep going for years, rarely need a bulb, and pull far less from the meter than incandescent ever did.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Recessed Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most repipes we price start with a homeowner in West Price Hill who is tired of chasing drips from room to room. Over a third of the housing here dates from 1939 or before and nearly half from the 1940s through the 1960s, per Census figures, so many houses still carry steel supply lines that rust shut inside. Ownership splits almost evenly between owners and landlords. Our plumber walks every exposed run first, and you sign off on a price on paper before a single line comes out.',
+    'Most repipes we price start with a homeowner in West Price Hill who is tired of chasing drips from room to room. Over a third of the housing here dates from 1939 or before and nearly half from the 1940s through the 1960s, per Census figures, so many houses still carry steel supply lines that rust shut inside. Ownership splits almost evenly between owners and landlords, and both start the same way with us. Our plumber walks every exposed run first, and you sign off on a price on paper before a single line comes out.',
   commonIntro:
     'Steel supply pipe on this side of the hill tends to give itself away in one of four ways.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in West Price Hill',
-        body: 'Owners here mostly want the drip-chasing to end. Steel pipe rusts from its bore outward, and by the time one joint lets go, its neighbors are usually thin too, so patching turns into a habit with a ceiling stain to match. Swapping the full supply side breaks that habit. The tea color leaves the tub, the upstairs shower gets its push back because nothing inside the new line is clogged with scale, and surprise plumber visits mostly disappear. We fit PEX or copper, both good for decades. Landlords and sellers on this hill also find a freshly plumbed house easier to rent or list at a better figure.',
+        body: 'Owners here mostly want the drip-chasing to end. Steel pipe rusts from its bore outward, and by the time one joint lets go, its neighbors are usually thin too, so patching turns into a habit with a ceiling stain to match. Swapping the full supply side breaks that habit. The tea color leaves the tub, the upstairs shower gets its push back because nothing inside the new line is clogged with scale, and surprise plumber visits mostly disappear. We fit PEX or copper, both good for decades, and that long life is what landlords and sellers on this hill are counting on too, since a freshly plumbed house is easier to rent or list at a better figure.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in West Price Hill',
@@ -44,7 +44,7 @@ export const westPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tells me a house in West Price Hill is due for a repipe?',
-        a: 'A pattern, more than any one symptom. Drips that keep surfacing in new rooms, brownish or yellow water, a drop in force at every faucet, knocking behind the plaster and orange rust on exposed steel. Two or three of those in a house this age usually mean the steel has run its course.',
+        a: 'A pattern tells you, more than any one symptom. Watch for drips that keep surfacing in new rooms, brownish or yellow water, a drop in force at every faucet, knocking behind the plaster and orange rust on exposed steel. Two or three of those together in a house this age usually mean the steel has run its course.',
       },
       {
         q: 'Will we go days without water during a repipe in West Price Hill?',
@@ -52,7 +52,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What drives the price of repiping in West Price Hill?',
-        a: 'Square footage, how many fixtures need new feeds and your choice between PEX and copper. Nobody gets a number over the phone, because we have to see the pipe first. After the walkthrough you receive a written breakdown to approve, and financing can spread the cost.',
+        a: 'Square footage, how many fixtures need new feeds and your choice between PEX and copper drive it. Nobody gets a number over the phone, because we have to see the pipe first. After the walkthrough you receive a written breakdown to approve, and financing can spread the cost.',
       },
     ],
   },

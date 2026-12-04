@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Northside',
-        body: 'Think about the room before the fan. Second-floor bedrooms in the pre-war houses here are rarely big, and a compact fan hugging the ceiling on a flush mount leaves headroom. Where a rehab knocked the parlor into the dining room, go wider so the blades reach both ends. One ceiling outlet and no lamps nearby means buying a fan with its own light kit. Porch ceilings want a fan stamped for damp or wet use, since indoor motors corrode outdoors. Between two similar models, pick the bigger airflow figure on the carton.',
+        body: 'Think about the room before the fan. Second-floor bedrooms in the pre-war houses here are rarely big, and a compact fan hugging the ceiling on a flush mount leaves headroom, while a parlor that a rehab knocked into the dining room needs a wider fan so the blades reach both ends. Where the room has one ceiling outlet and no lamps nearby, buy a fan with its own light kit. Porch ceilings want a fan stamped for damp or wet use, since indoor motors corrode outdoors. And between two similar models, pick the bigger airflow figure on the carton.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Northside',

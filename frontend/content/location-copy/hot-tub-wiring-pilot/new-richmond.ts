@@ -8,7 +8,7 @@ export const newRichmond: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I put a hot tub near the river in New Richmond?',
-      a: 'Plenty of people do, and we mount the shutoff and junctions as high as the lot sensibly allows. The National Weather Service says houses from Market Street down to the Ohio take water when the river crests high. Any spa gear that sat under floodwater stays unplugged until we’ve tested it.',
+      a: 'Plenty of people do, but the spot carries a flood risk: the National Weather Service says houses from Market Street down to the Ohio take water when the river crests high. So we mount the shutoff and junctions as high as the lot sensibly allows, and any spa gear that sat under floodwater stays unplugged until we’ve tested it.',
     },
     {
       q: 'Who inspects hot tub wiring in New Richmond?',

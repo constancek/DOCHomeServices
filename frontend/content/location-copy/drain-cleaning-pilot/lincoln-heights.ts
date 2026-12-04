@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Lincoln Heights are rented, so a stopped drain here is usually a matter for the landlord or the office that runs the complex. Census figures show nearly three in four households rent, and roughly a third of the housing is in complexes of five units or more, where several kitchens empty into one stack and a clog on the second floor can surface in a ground-floor tub. This page speaks to owners, managers and their tenants. The owner okays a fixed price before we start.',
+    'Most homes in Lincoln Heights are rented, so a stopped drain here is usually a matter for the landlord or the office that runs the complex. Census figures show nearly three in four households rent, and roughly a third of the housing is in complexes of five units or more, where several kitchens empty into one stack and a clog on the second floor can surface in a ground-floor tub. Because of that, this page speaks to owners, managers and their tenants alike, and the owner okays a fixed price before we start.',
   emergencyParagraph:
-    'Sewage rising into a ground-floor tub or spreading over a basement slab is a sickness risk for toddlers and anyone whose immunity is weak. Drywall and flooring wick it up the longer it sits. Tenants should stop running water and phone the manager. Owners can count on most of these cleared that same day, Saturday and Sunday too.',
+    'Sewage rising into a ground-floor tub or spreading over a basement slab is a sickness risk for toddlers and anyone whose immunity is weak, and drywall and flooring wick it up the longer it sits. Tenants should stop running water and phone the manager right away. Owners can count on most of these being cleared that same day, Saturday and Sunday too.',
   commonIntro:
     'In the apartment complexes and houses of Lincoln Heights, stopped drains usually show up in these ways.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Lincoln Heights',
-        body: 'In shared buildings, the kitchen stack takes the worst of it, since grease and food scraps from several units collect in the same pipe. Bathroom drains slow with hair and soap scum, and tubs in ground-floor units can fill with water from above when the stack is blocked. In the houses, the kitchen line and the main to the street are the usual suspects. Several drains going slow at once means the main. A tenant can pull hair from the strainer and try a plunger, then report the clog to management. Cleaning removes the buildup so the problem does not keep repeating.',
+        body: 'In shared buildings, the kitchen stack takes the worst of it, since grease and food scraps from several units collect in the same pipe. Bathroom drains slow with hair and soap scum, and when the stack is blocked, tubs in ground-floor units can fill with water from above. In the houses, the kitchen line and the main to the street are the usual suspects, and several drains going slow at once points to the main. A tenant can pull hair from the strainer and try a plunger, then report the clog to management. A proper cleaning removes the buildup itself, so the problem does not keep repeating.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Lincoln Heights',
-        body: 'Diagnosis goes first, and the camera gets fed down the stack whenever a clog sits deep or comes back. A cable punches through a plug at one spot. Hydro jetting, a high-pressure spray that strips fat and sludge off the inside of the pipe, is what a shared kitchen stack or a chronic main usually needs. If roots have found an older sewer pipe, or a stretch has dropped into a belly, the screen shows it, and that becomes a repair we explain to the owner. Then we run several fixtures at once to prove the flow and can put the whole building on an annual cleaning.',
+        body: 'Diagnosis goes first, and the camera gets fed down the stack whenever a clog sits deep or comes back. What it shows decides the tool. A cable punches through a plug at one spot, while hydro jetting, a high-pressure spray that strips fat and sludge off the inside of the pipe, is what a shared kitchen stack or a chronic main usually needs. If roots have found an older sewer pipe, or a stretch has dropped into a belly, the screen shows that too, and it becomes a repair we explain to the owner. Once it’s clear, we run several fixtures at once to prove the flow, and we can put the whole building on an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Lincoln Heights',

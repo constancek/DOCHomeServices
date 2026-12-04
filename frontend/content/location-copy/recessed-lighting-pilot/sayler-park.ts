@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Plaster is usually the first thing we cut through for recessed lighting in Sayler Park, the westernmost corner of Cincinnati and the old Home City. Census figures show about half its houses went up in 1939 or earlier, so ceilings tend to be plaster on lath, with a thin gap below the roof upstairs. Those rooms were laid out around one center light, which leaves the edges gloomy. Owners live in about 61 of every 100 homes. Each light is marked and the flat price agreed before a saw starts.',
+    'Plaster is usually the first thing we cut through for recessed lighting in Sayler Park, the westernmost corner of Cincinnati and the old Home City. Census figures show about half its houses went up in 1939 or earlier, so ceilings tend to be plaster on lath, with a thin gap below the roof upstairs. Those rooms were laid out around one center light, which leaves the edges gloomy, and recessed lights are how we bring them up. Owners live in about 61 of every 100 homes, and in each one the lights are marked and the flat price agreed before a saw starts.',
   commonIntro:
     'In Sayler Park, most recessed lighting goes into older houses tucked between the hills and US 50, and these rooms come first.',
   localFaqs: [
@@ -27,24 +27,24 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Sayler Park',
-        body: 'Old rooms in Sayler Park are often bright beneath their one fixture and shadowed along every wall. Try the simple things first, a new bulb, the wall switch, the breaker and a dimmer meant for LED. If the room still struggles, the light has to move to where you use it. We study the room and how its ceiling is framed, place light over the sink, the reading chair and the route through the house, choose housings, wire, mount and test. Spacing them wide leaves dark gaps, and setting them tight floods the room with glare. We recommend a count that sits right.',
+        body: 'Old rooms in Sayler Park are often bright beneath their one fixture and shadowed along every wall. Try the simple things first, a new bulb, the wall switch, the breaker and a dimmer meant for LED. If the room still struggles, the light has to move to where you use it. We study the room and how its ceiling is framed, then place light over the sink, the reading chair and the route through the house. Spacing counts as much as placement, since cans set wide leave dark gaps and cans set tight flood the room with glare, so we recommend a count that sits right, then choose housings, wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Sayler Park',
-        body: 'In a house from the 1930s or 1940s, the space overhead might be a shallow cavity under the roof, an attic with insulation or the floorboards of the room above. Wherever insulation touches a housing, that housing must be approved for it, and a fire-rated ceiling gets planned out before cutting. The new lights normally need their own circuit, or a check of what the existing one already feeds, and older wiring close by is kept out of harm’s way. A gutted kitchen is the easy case. A finished plaster ceiling asks for patience and sometimes added wire.',
+        body: 'In a house from the 1930s or 1940s, the space overhead might be a shallow cavity under the roof, an attic with insulation or the floorboards of the room above. Wherever insulation touches a housing, that housing must be approved for it, and a fire-rated ceiling gets planned out before cutting. The new lights normally need their own circuit, or a check of what the existing one already feeds, and older wiring close by is kept out of harm’s way. A gutted kitchen is the easy case, while a finished plaster ceiling asks for patience and sometimes added wire.',
       },
       {
         title: 'LED Recessed Lighting by Room in Sayler Park',
-        body: 'LED lights brighten the rooms that feel darkest in the older houses of Sayler Park. Over kitchen counters they light your work without glare in your eyes. An upstairs hall lights along its whole length. A bathroom takes a damp-rated fixture, and a mantel or built-in shelf can carry an accent light. These fixtures keep running for many years and use less electricity than older bulbs.',
+        body: 'LED lights brighten the rooms that feel darkest in the older houses of Sayler Park. Over kitchen counters they light your work without glare in your eyes, and an upstairs hall can be lit along its whole length. A bathroom takes a damp-rated fixture, while a mantel or built-in shelf can carry an accent light. Wherever they go, these fixtures keep running for many years and use less electricity than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Recessed Lighting',
     whyParagraph:
-      'Our licensed electricians know how plaster behaves, and they check the ceiling and the circuit before cutting. Lights are spaced so every room is lit evenly, wired to code and priced flat before any work.',
+      'Our licensed electricians know how plaster behaves, so they check the ceiling and the circuit before cutting. Lights are then spaced so every room is lit evenly, wired to code and priced flat before any work.',
     sharedFaqs: [
       {
         q: 'What sets the price of recessed lights in an older house in Sayler Park?',
-        a: 'We plan the layout and then quote a flat rate. That number moves with how many fixtures there are, how reachable the ceiling is and how much wiring they need. Plaster takes more care than a ceiling opened for a remodel. Qualifying homeowners can pay through financing.',
+        a: 'The price is a flat rate we quote once the layout is planned. That number moves with how many fixtures there are, how reachable the ceiling is and how much wiring they need, and in an older house the ceiling itself counts, since plaster takes more care than a ceiling already opened for a remodel. Qualifying homeowners can pay that rate through financing.',
       },
       {
         q: 'Can an older bathroom in Sayler Park take recessed lights?',

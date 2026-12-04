@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Linwood house was standing long before central air arrived, so the AC is usually a coil resting on the basement gas furnace, with a condenser out back. Census figures put the typical Linwood home at 1939 or earlier, which means the ducts were laid out for heat alone and often limit the cooling. More than half the homes are rented, and many buildings are two-family doubles. Replacing a unit takes a mechanical permit from the city. We pin down the fault and name the price first.',
+    'Nearly every house in Linwood was standing long before central air arrived, so the AC is usually a coil resting on the basement gas furnace, with a condenser out back. Census figures put the typical home here at 1939 or earlier, which means the ducts were laid out for heat alone and often limit the cooling. More than half the homes are rented, and many buildings are two-family doubles. When a unit has to be replaced, that takes a mechanical permit from the city. We pin down the fault and name the price first.',
   emergencyParagraph:
-    'In Linwood’s two-family houses the upper flat warms first once the cooling stops, and older residents and babies feel it most. NWS Wilmington counts roughly 21 days each year at 90 degrees or hotter near Cincinnati. We repair furnace-coil central air and the odd heat pump, and most urgent visits happen the same day, weekends among them.',
+    'In two-family houses in Linwood, the upper flat warms first once the cooling stops, and older residents and babies feel it most. That adds up quickly here, since NWS Wilmington counts roughly 21 days each year at 90 degrees or hotter near Cincinnati. We repair furnace-coil central air and the odd heat pump, and most urgent visits happen the same day, weekends among them.',
   commonIntro:
     'Linwood is a small neighborhood of prewar houses and doubles heated by gas, so its cooling trouble is fairly predictable. Here is what we find most often:',
   localFaqs: [
     {
       q: 'Linwood houses are mostly prewar. Can they handle central air?',
-      a: 'Yes, though the ducts often set the limit. Most Linwood central air was fitted into ductwork laid out for a gas furnace alone. We check return size and airflow before faulting the condenser, because a choked return will freeze the coil on a perfectly good system.',
+      a: 'Yes, though the ducts often set the limit. Most central air in Linwood was fitted into ductwork laid out for a gas furnace alone. We check return size and airflow before faulting the condenser, because a choked return will freeze the coil on a perfectly good system.',
     },
     {
       q: 'I live in half of a Linwood double. Which AC is mine?',
@@ -29,11 +29,11 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start with what you can sort out yourself. A filter caked with dust, a thermostat still on heat from spring, or a breaker that tripped once can each stop the cooling, and none of them needs a visit. In a Linwood basement, also look at the floor drain beside the furnace: if the coil’s drain hose has slipped out of it, water pools there. Ask for a technician when the condenser hums while its fan sits idle. Ice on the larger copper line, or a second breaker trip, means the same. We inspect, name the fault, give one flat price and test the supply air after the fix.',
+        body: 'Start with what you can sort out yourself. A filter caked with dust, a thermostat still on heat from spring, or a breaker that tripped once can each stop the cooling, and none of them needs a visit. In a Linwood basement, also look at the floor drain beside the furnace, because if the coil’s drain hose has slipped out of it, water pools there. The picture changes when the condenser hums while its fan sits idle, ice forms on the larger copper line, or the breaker trips a second time, and any of those calls for a technician. We inspect, name the fault, give one flat price and test the supply air after the fix.',
       },
       {
         title: 'Repair or Replace Your AC in Linwood?',
-        body: 'Almost every Linwood home went up before 1950, but the condenser beside it is far younger, so go by the date on its data plate. Roughly 12 years or less with one worn part, a capacitor say, means repair. A dead compressor in an aging unit points toward replacement, and so does an R-22 charge, a refrigerant the EPA reports has not been made in or shipped into the country since 2020. Match the new system to what the prewar ducts can carry, not the old label. Meanwhile a slow leak stretches each cycle, and Duke Energy Ohio meters every extra hour of run time.',
+        body: 'Almost every Linwood home went up before 1950, but the condenser beside it is far younger, so go by the date on its data plate. Roughly 12 years or less with one worn part, a capacitor say, means repair. A dead compressor in an aging unit points toward replacement, and so does an R-22 charge, a refrigerant the EPA reports has not been made in or shipped into the country since 2020. Match the new system to what the prewar ducts can carry, not the old label. Putting the decision off has a cost in the meantime, because a slow leak stretches each cycle, and Duke Energy Ohio meters every extra hour of run time.',
       },
     ],
     whyTitle: 'Why Linwood Homeowners Call Us',

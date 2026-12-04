@@ -40,7 +40,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Long trenches and roomy yards are normal work for our licensed electricians. They start with your panel, then install the spa line, shutoff and bonding to code at a price you’ve okayed, treating the job as safety work.',
+      'Long trenches and roomy yards are normal work for our licensed electricians, who treat a spa hookup as safety work. They start with your panel, then install the spa line, shutoff and bonding to code at a price you’ve okayed.',
     sharedFaqs: [
       {
         q: 'What will hot tub wiring cost in Ross?',

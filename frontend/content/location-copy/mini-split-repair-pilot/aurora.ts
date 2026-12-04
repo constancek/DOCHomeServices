@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora has a lot of old river-town housing, with 38.8% of homes built in 1939 or earlier and a median year of 1952 by Census figures. Many of those houses, and the two- to four-unit buildings scattered among them, got a mini-split as an add-on for rooms the original heating and cooling left out. Outside units end up on wall brackets or in tight gaps between buildings. We locate the fault first, then settle on a flat price with you before the repair starts.',
   emergencyParagraph:
-    'The July normal high is 86F (National Weather Service), and an upper-floor apartment by the river in Aurora, once its wall unit quits, warms quickly. Older relatives, babies and anyone short of breath come first. Water dripping below or a burning smell means turn the breaker off. We come that day on most calls, weekends included.',
+    'The July normal high is 86F (National Weather Service), and once the wall unit quits in an upper-floor apartment by the river in Aurora, the rooms warm quickly. Older relatives, babies and anyone short of breath feel that heat first, so they come first. If water is dripping below or you notice a burning smell, turn the breaker off before anything else. We come that day on most calls, weekends included.',
   commonIntro:
     'These are the mini-split repairs we get called out for most often in Aurora.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Aurora',
-        body: 'In Aurora, many pre-1940 buildings carry ductless systems added long after, and the decision rides on that equipment. Seeping flare connections, a fan motor, a sensor, a board still being made, a plugged drain or pump, or a filthy coil count as repairs. A seized compressor, a coil leaking refrigerant, a board no longer made or a run of breakdowns tips it toward replacing. On a multi-zone setup with one indoor unit gone and the outdoor unit tired, you get both numbers. We pull the permit where one is needed. Tenants put problems to the landlord in writing, and the owner decides.',
+        body: 'In Aurora, many pre-1940 buildings carry ductless systems added long after, and the decision rides on that equipment. Seeping flare connections, a fan motor, a sensor, a board still being made, a plugged drain or pump, or a filthy coil count as repairs. A seized compressor, a coil leaking refrigerant, a board no longer made or a run of breakdowns tips it toward replacing. On a multi-zone setup with one indoor unit gone and the outdoor unit tired, you get both numbers. Whichever way it goes, we pull the permit where one is needed, and in a rental, tenants put problems to the landlord in writing and the owner makes the call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Mini-Split Repair',

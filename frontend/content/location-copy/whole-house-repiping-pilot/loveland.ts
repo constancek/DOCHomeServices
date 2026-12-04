@@ -16,7 +16,7 @@ export const loveland: LocationServiceCopy = {
     },
     {
       q: 'Can you repipe my apartment building in Loveland with renters living there?',
-      a: 'Yes. We sequence the job apartment by apartment, so most households keep water throughout, with short breaks as new lines connect. Under ORC 5321.04 (A)(4), Ohio owners keep the plumbing fixtures they provide in good and safe working order. We swap pipe, not lease clauses.',
+      a: 'Yes. We sequence the job apartment by apartment, so most households keep water throughout, with short breaks as new lines connect. Keeping that water running is part of the owner’s duty, since under ORC 5321.04 (A)(4) Ohio owners keep the plumbing fixtures they provide in good and safe working order. We swap pipe, not lease clauses.',
     },
   ],
   overrides: {

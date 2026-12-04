@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Two-thirds of South Lebanon’s housing dates from 2000 onward, so a typical repair here is on a subdivision house, and its heat pump may be the one the builder put in. Electricity heats 40.1% of homes by Census figures, a total that mixes heat pumps with electric furnaces and baseboard units; gas covers most others. Some houses rely on the heat pump alone, and others back it with a gas furnace. We pin down the fault and quote it before a wrench comes out.',
+    'Two-thirds of South Lebanon’s housing dates from 2000 onward, so a typical repair here is on a subdivision house, and its heat pump may be the one the builder put in. Electricity heats 40.1% of homes by Census figures, a total that mixes heat pumps with electric furnaces and baseboard units; gas covers most others. Some houses rely on the heat pump alone, and others back it with a gas furnace, which changes where we look when the heat falls short. In either setup, we pin down the fault and quote it before a wrench comes out.',
   emergencyParagraph:
-    'South Lebanon nights in January typically bottom out near 23F, by NOAA’s normals for the Cincinnati airport. Lose the heat pump then and the house chills steadily, which matters most for toddlers, elderly parents and anyone recovering from sickness. We fix heat pumps and the backup heat behind them, usually the day you call, weekends included.',
+    'In South Lebanon, January nights typically bottom out near 23F, by NOAA’s normals for the Cincinnati airport. Lose the heat pump then and the house chills steadily, which matters most for toddlers, elderly parents and anyone recovering from sickness. We fix heat pumps and the backup heat behind them, usually the day you call, weekends included.',
   commonIntro:
     'South Lebanon calls come mostly from owners of newer subdivision houses, with some from the older streets near the river. These four lead the list:',
   localFaqs: [
     {
       q: 'Our South Lebanon house is near the Little Miami. What should we do if the heat pump got wet in a flood?',
-      a: 'Don’t switch it back on. The National Weather Service gauge notes say riverfront homes along South Main and South High can take several feet of water in basements during bigger floods. If water reached the outdoor unit or a basement air handler, leave both breakers off and have us check the controls first.',
+      a: 'Don’t switch it back on. The National Weather Service gauge notes say riverfront homes along South Main and South High can take several feet of water in basements during bigger floods, and that water can reach both halves of the system. If it reached the outdoor unit or a basement air handler, leave both breakers off and have us check the controls first, before any power goes back to them.',
     },
     {
       q: 'I rent a house in South Lebanon. Who pays for a heat pump repair?',
-      a: 'In most cases, the owner. South Lebanon renters are covered by ORC 5321.04, the Ohio rule that landlords keep the heating equipment they supply in good and safe working order. Send the owner a written note with the date. Once they book us, we handle the repair. We fix heat pumps, not leases.',
+      a: 'In most cases, the owner. Renters in South Lebanon are covered by ORC 5321.04, the Ohio rule that landlords keep the heating equipment they supply in good and safe working order. Send the owner a written note with the date, and once they book us, we handle the repair. We fix heat pumps, not leases.',
     },
     {
       q: 'Does South Lebanon need a permit for a new heat pump?',
@@ -33,16 +33,16 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'South Lebanon owners can rule out the simple causes first. The thermostat should be on heat, and on a newer smart thermostat, make sure a schedule hasn’t turned the system off. A gray filter gets swapped. The panel has a breaker for the outside cabinet and another for the air handler; flip back the tripped one. Shovel snow away from the outside unit. Steam, a skin of frost and a fan that pauses briefly are a defrost cycle. Once the house warms up, the visit can wait. An outdoor fan that won’t turn or an emergency heat light that won’t go out needs a visit. We price before we repair.',
+        body: 'Owners in South Lebanon can rule out the simple causes first. The thermostat should be on heat, and on a newer smart thermostat, make sure a schedule hasn’t turned the system off. A gray filter gets swapped. The panel has a breaker for the outside cabinet and another for the air handler, so flip back whichever one tripped. Shovel snow away from the outside unit. Steam, a skin of frost and a fan that pauses briefly are a defrost cycle, not a fault, and once the house warms up, the visit can wait. An outdoor fan that won’t turn or an emergency heat light that won’t go out does need a visit, and we price before we repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in South Lebanon?',
-        body: 'Look at the heat pump’s age and condition, not the house’s. Many South Lebanon houses date from the 2000s and may still run their first heat pump, and a failed capacitor or contactor on that is a normal repair. A dead compressor or a refrigerant leak that returns after a recharge is the point where we put a replacement price beside the repair price. We handle the permit. If your electric bill jumps while the weather holds steady, the backup heat strips are probably covering for a heat pump that has lost capacity.',
+        body: 'Look at the heat pump’s age and condition, not the house’s. Many South Lebanon houses date from the 2000s and may still run their first heat pump, and a failed capacitor or contactor on that is a normal repair. A dead compressor or a refrigerant leak that returns after a recharge is the point where we put a replacement price beside the repair price, and if you choose replacement, we handle the permit. Before it gets that far, the electric bill can warn you: if it jumps while the weather holds steady, the backup heat strips are probably covering for a heat pump that has lost capacity.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners Call Us',
     whyParagraph:
-      'South Lebanon is mostly owner-occupied subdivisions where a lot of homes heat with electricity. We repair all-electric and dual fuel heat pumps, give you a flat price before work, and if we don’t make it right, you don’t pay.',
+      'South Lebanon is mostly owner-occupied subdivisions where a lot of homes heat with electricity, so heat pumps make up much of our work here. We repair all-electric and dual fuel heat pumps, give you a flat price before work, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in South Lebanon?',
@@ -54,7 +54,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'Why is my South Lebanon heat pump blowing cool air?',
-        a: 'Partly because heat pumps run warm, not hot. Anyone who grew up with gas heat will find the registers feel lukewarm, and in an all-electric South Lebanon subdivision house that’s simply how the system heats. An outside unit caked in ice or sitting idle, or truly cold air, is a fault and we’ll find it.',
+        a: 'Partly because heat pumps run warm, not hot. Anyone who grew up with gas heat will find the registers feel lukewarm, and in an all-electric subdivision house in South Lebanon that’s simply how the system heats. An outside unit caked in ice or sitting idle, or truly cold air from the vents, is a different matter, and that’s a fault we’ll find.',
       },
     ],
   },

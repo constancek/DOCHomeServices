@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 80.9% of homes in Taylor Mill are detached houses, built mostly in two waves, the postwar years and the 1980s and 1990s. The postwar houses were cooled as an afterthought, so their ducts can be undersized or run long, and the outdoor unit sits wherever there was room. The later houses were mostly built ducted, which makes a new AC a straight swap. Heat here splits almost evenly between gas and electric. You get one flat price first, and an honest word if a repair will do.',
+    'Census figures show 80.9% of homes in Taylor Mill are detached houses, built mostly in two waves, the postwar years and the 1980s and 1990s. The postwar houses were cooled as an afterthought, so their ducts can be undersized or run long, and the outdoor unit sits wherever there was room. The later houses were mostly built ducted, which makes a new AC a straight swap. Heat here splits almost evenly between gas and electric, so the furnace or air handler the new unit pairs with varies from house to house. You get one flat price first, and an honest word if a repair will do.',
   emergencyParagraph:
-    'No cooling is a real risk for older relatives, little ones and anyone with a chronic illness. The National Weather Service gives a normal July high of 86F around Cincinnati. A burning odor or a breaker that won’t stay set means keep the system off. With the right unit in our warehouse, replacement usually happens that day, weekends included.',
+    'No cooling is a real risk for older relatives, little ones and anyone with a chronic illness, with the National Weather Service giving a normal July high of 86F around Cincinnati. A burning odor or a breaker that won’t stay set means keep the system off until we look. With the right unit in our warehouse, replacement usually happens that day, weekends included.',
   commonIntro:
     'These are the signs we run into most in Taylor Mill before a new AC goes in.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Taylor Mill, and When a Repair Will Do',
-        body: 'Some owners assume that a house from the 1990s in Taylor Mill means a worn-out AC. Not necessarily, since the unit may have been changed since. If a recent system has one failure, a weak run capacitor, a condenser fan motor that won’t spin, a pitted contactor or a slow leak at a service port, we fix it and say so. A compressor that’s gone, a coil that won’t hold its charge, callbacks every summer, parts nobody stocks or rooms that never cool are when a new system earns its cost. Spring swaps beat July emergencies. Both prices are yours to compare.',
+        body: 'Some owners assume that a house from the 1990s in Taylor Mill means a worn-out AC, but the unit may have been changed since the house was built. If a recent system has one failure, a weak run capacitor, a condenser fan motor that won’t spin, a pitted contactor or a slow leak at a service port, we fix it and say so. A compressor that’s gone, a coil that won’t hold its charge, callbacks every summer, parts nobody stocks or rooms that never cool are when a new system earns its cost. If you do replace, a spring swap beats a July emergency, and either way both prices are yours to compare.',
       },
       {
         title: 'Choosing the Right New AC in Taylor Mill',
-        body: 'Reading the old condenser’s nameplate tells us what somebody bought, not what the house needs. We do a heat-gain calculation for your rooms instead, because an oversized AC flicks on and off and never dries the air out. Postwar ducts tend to be undersized, so we measure them and seal what leaks. With electric and gas heat about evenly split here, the coil we match to the condenser sits either in an air handler or on a furnace. The pad gets leveled, the circuit checked, and the old refrigerant recovered. Houses without ducts can go ductless.',
+        body: 'Reading the old condenser’s nameplate tells us what somebody bought, not what the house needs. We do a heat-gain calculation for your rooms instead, because an oversized AC flicks on and off and never dries the air out. Postwar ducts tend to be undersized, so we measure them and seal what leaks. With electric and gas heat about evenly split here, the coil we match to the condenser sits either in an air handler or on a furnace. The pad gets leveled, the circuit checked, and the old refrigerant recovered. Where a house has no ducts at all, a ductless system is the route instead.',
       },
       {
         title: 'Financing a New AC in Taylor Mill',

@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'Plenty of Lakeside Park can host a tankless unit, though the older end of town asks more of the job. Census figures show 17.5% of homes here date to 1939 or before, with the median at 1964. Those pre-war basements usually lack a clean route for exhaust, because the unit won’t vent through the old chimney beside the furnace, so we cut a fresh wall exit and upsize the gas feed. Later houses go quicker. Your number is fixed before a wrench comes out.',
   emergencyParagraph:
-    'A unit in Lakeside Park dripping wants its cold-water valve closed, then the gas or breaker shut. Smell gas: everybody out, hands off switches, no relight, gas company called from the yard. An alarm for carbon monoxide empties the house. Infants and frail parents can’t wait out a loss of hot water. Same day on most, weekends too.',
+    'If the unit is dripping, close its cold-water valve, then shut the gas or breaker. If you smell gas, get everybody out, keep hands off switches, don’t relight anything, and call the gas company from the yard. A carbon monoxide alarm empties the house. Infants and frail parents can’t wait out a loss of hot water, so we come the same day on most calls in Lakeside Park, weekends too.',
   commonIntro:
     'What brings us to a tankless unit in Lakeside Park, most weeks:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Lakeside Park',
-        body: 'Rather than holding a tank of water hot all day, a tankless heater fires a burner or elements the moment a tap opens and warms what passes by. Showers in a row don’t drain it, and it lives on the wall, off the basement floor. Three questions settle whether it suits a house in Lakeside Park: how many fixtures you use at once, whether the gas pipe can supply it, and where fresh exhaust can leave the house. Gas service is common here. A sound tank serving a couple is worth keeping, and we’ll say that. Financing is available: instant credit decision, no prepayment penalties.',
+        body: 'Rather than holding a tank of water hot all day, a tankless heater fires a burner or elements the moment a tap opens and warms what passes by. Showers in a row don’t drain it, and it lives on the wall, off the basement floor. Three questions settle whether it suits a house in Lakeside Park: how many fixtures you use at once, whether the gas pipe can supply it, and where fresh exhaust can leave the house. Gas service is common here, which helps with the second question. A sound tank serving a couple is worth keeping, and we’ll say that. If tankless does fit, financing is available, with an instant credit decision and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Lakeside Park, and When You Don’t Need It',
-        body: 'A breaker sitting in the middle position has tripped; reset it. On gas units, the valve handle should line up with the pipe. Because even the gas versions plug in, a GFCI that popped or a power cut kills them. Unscrew the strainer where cold water arrives and rinse it. A faucet barely on might be under the flow that starts the unit, and a short cool slug between back-to-back uses is normal. Ring us about a fault code that returns, temperature that wanders, a shower cutting cold midway, ignition or flame-sensor trouble, a scaled heat exchanger, or water at the valves. Fix or replace, both get priced.',
+        body: 'Start with the breaker: one sitting in the middle position has tripped, so reset it. On gas units, the valve handle should line up with the pipe. Even the gas versions plug in, so a GFCI that popped or a power cut kills them too. Next, unscrew the strainer where cold water arrives and rinse it. Some complaints aren’t faults at all, since a faucet barely on might be under the flow that starts the unit, and a short cool slug between back-to-back uses is normal. Ring us about a fault code that returns, temperature that wanders, a shower cutting cold midway, ignition or flame-sensor trouble, a scaled heat exchanger, or water at the valves, and we’ll price both fixing and replacing.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Lakeside Park',
@@ -42,7 +42,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Pre-war basements and 1970s houses with a spare garage wall account for most of our tankless calls in Lakeside Park. Family owned since 1993, licensed and insured, and nothing starts until you approve the price.',
+      'Pre-war basements and 1970s houses with a spare garage wall account for most of our tankless calls in Lakeside Park. We’ve been family owned since 1993, we’re licensed and insured, and nothing starts until you approve the price.',
     sharedFaqs: [
       {
         q: 'What decides the price of a tankless unit in Lakeside Park?',
@@ -50,11 +50,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Would my house in Lakeside Park suit a tankless heater?',
-        a: 'Picture your busiest moment, say a shower plus the washer, and that tells us the size. Then it’s the gas pipe and an exhaust route, or the panel. Where it means a long new pipe run for a household of two, a fresh tank is the smarter buy, and we’ll tell you.',
+        a: 'Picture your busiest moment, say a shower plus the washer, and that tells us the size. After that it comes down to whether the gas pipe and an exhaust route can support it, or for an electric unit, whether the panel can. Where it means a long new pipe run for a household of two, a fresh tank is the smarter buy, and we’ll tell you.',
       },
       {
         q: 'What does a tankless heater need each year in Lakeside Park?',
-        a: 'A descaling visit. In between, a handy owner can close the isolation valves and rinse the cold-water screen. Leave the chemical flush and anything touching the gas to us; those take the right pump and a licensed hand.',
+        a: 'A descaling visit. In between, a handy owner can close the isolation valves and rinse the cold-water screen, but leave the chemical flush and anything touching the gas to us, since those take the right pump and a licensed hand.',
       },
     ],
   },

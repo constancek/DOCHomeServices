@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Deer Park is older than most suburbs around it. Census figures give a median build year of 1947, and more than three quarters of homes predate 1960. For light fixtures, expect small baths with one weak light over the mirror, plaster ceilings, and boxes set for nothing heavier than a glass shade. Grounds are often missing at the ceiling. About a quarter of homes are rented. We inspect the box first and agree a price with you before the shade comes off.',
+    'Deer Park is older than most suburbs around it. Census figures give a median build year of 1947, more than three quarters of homes predate 1960, and about a quarter are rented. That age shows as soon as a fixture comes down: expect small baths with one weak light over the mirror, plaster ceilings, and boxes set for nothing heavier than a glass shade, often with no ground at the ceiling. We inspect the box first and agree a price with you before the shade comes off.',
   commonIntro:
     'In Deer Park, owners call us for these more than anything else.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Deer Park',
-        body: 'In Deer Park, a new fixture can turn a 1940s bedroom from dim to welcoming in an afternoon. Before anyone books us, it pays to screw in a bulb you trust, flip the wall switch, glance at the panel and read the label on any dimmer to see that it handles LED. Once the old glass shade is off, we note what holds the box up, whether the cable sheathing has cracked and whether a ground wire exists. Code shortfalls come first. Then the fixture is secured, wired and switched on while you look on.',
+        body: 'In Deer Park, a new fixture can turn a 1940s bedroom from dim to welcoming in an afternoon. Before anyone books us, it pays to screw in a bulb you trust, flip the wall switch, glance at the panel and read the label on any dimmer to see that it handles LED. Once the old glass shade is off, we note what holds the box up, whether the cable sheathing has cracked and whether a ground wire exists. Any code shortfalls we find get corrected first, and only then is the fixture secured, wired and switched on while you look on.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Deer Park',
-        body: 'Most ceilings in Deer Park were framed in the 1940s and 1950s around boxes chosen for a glass shade. A chandelier calls for a box that can bear its weight, and a fan fixture calls for a fan-listed box. A missing ground is common in these ceilings, and we put that right before certain fixtures go on. Adding a fixture where none was means new cable, usually a switch, and a permit in most places here. Electrical permits and inspections in Deer Park run through Inspection Bureau, Inc. (IBI).',
+        body: 'Most ceilings in Deer Park were framed in the 1940s and 1950s around boxes chosen for a glass shade, which suits that shade but not much else. A chandelier calls for a box that can bear its weight, and a fan fixture calls for a fan-listed box. A missing ground is common in these ceilings too, and we put that right before certain fixtures go on. Adding a fixture where none was means new cable, usually a switch, and a permit in most places here, and Inspection Bureau, Inc. (IBI) handles the electrical permits and inspections in Deer Park.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Deer Park',
-        body: 'Nearly every fixture sold now takes LED bulbs, which give strong, even light on little electricity and run far cooler than the bulbs these houses were wired for. Because rooms in Deer Park are small, placement counts. A kitchen wants overhead light plus light at the counter, a dining room a fixture over the table, and a living room ambient light with an accent lamp or sconce.',
+        body: 'Nearly every fixture sold now takes LED bulbs, which give strong, even light on little electricity and run far cooler than the bulbs these houses were wired for. The bulb is the easy part, though, and because rooms in Deer Park are small, placement counts for more. A kitchen wants overhead light plus light at the counter, a dining room a fixture over the table, and a living room ambient light with an accent lamp or sconce.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Light Fixtures',

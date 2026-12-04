@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood sees every kind of rewiring job, as the city’s largest neighborhood with buildings spanning most of a century. Census counts place roughly a fifth of its homes before 1940 and show nearly two-thirds rented. A pre-war house may run knob-and-tube, ungrounded throughout. Apartment blocks from the 1960s and 1970s sometimes have aluminum branch circuits and seldom enough lines for electric heat plus a current kitchen. Testing comes ahead of any recommendation, we’re straight when nothing needs doing, and the scope and flat price go down in writing.',
+    'Westwood sees every kind of rewiring job, as the city’s largest neighborhood with buildings spanning most of a century. Census counts place roughly a fifth of its homes before 1940 and show nearly two-thirds rented. The age of the building tells us what to look for: a pre-war house may run knob-and-tube, ungrounded throughout, while apartment blocks from the 1960s and 1970s sometimes have aluminum branch circuits and seldom enough lines for electric heat plus a current kitchen. Testing comes ahead of any recommendation, we’re straight when nothing needs doing, and the scope and flat price go down in writing.',
   commonIntro:
     'Whether it’s an old house on a side street or a big apartment building on a main road in Westwood, these are the signs we see most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Westwood',
-        body: 'Our testing settles the scope, for a single house and for a large building alike. Partial jobs cover bad runs in one unit, a kitchen short on appliance circuits, or two-prong outlets traded for grounded ones. When knob-and-tube or aluminum is found everywhere, or the wiring was never replaced, a full-rewire quote is laid alongside the partial, with new breakers, rebalanced circuits and, if the old panel is maxed out, a panel upgrade. The owner decides. First, push reset on any tripped GFCI in a kitchen, bath, garage or outside wall, since one trip can kill other receptacles. A single dead outlet tends to be just that outlet.',
+        body: 'Our testing settles the scope, for a single house and for a large building alike. Partial jobs cover bad runs in one unit, a kitchen short on appliance circuits, or two-prong outlets traded for grounded ones. When knob-and-tube or aluminum is found everywhere, or the wiring was never replaced, a full-rewire quote is laid alongside the partial, with new breakers, rebalanced circuits and, if the old panel is maxed out, a panel upgrade, and the owner decides between them. Before booking a test for dead receptacles, push reset on any tripped GFCI in a kitchen, bath, garage or outside wall, since one trip can kill other receptacles. A single dead outlet tends to be just that outlet, not a sign the whole run is failing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Westwood',
-        body: 'Owners and tenants keep living in place throughout the work. Landlords get a unit-by-unit plan and homeowners a room-by-room one, and everyone hears before the power drops. Every wall or ceiling to be opened is listed in the written scope. Within city limits, Inspection Bureau, Inc. handles electrical permit review and inspection for Cincinnati, and we prepare the filing and book the final visit.',
+        body: 'Owners and tenants keep living in place throughout the work. Landlords get a unit-by-unit plan and homeowners a room-by-room one, and everyone hears before the power drops. Nothing gets opened by surprise either, because every wall or ceiling to be opened is listed in the written scope. Within city limits, Inspection Bureau, Inc. handles electrical permit review and inspection for Cincinnati, and we prepare the filing and book the final visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Home Rewiring',

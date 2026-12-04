@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'Between Blue Ash and Indian Hill, Montgomery is a city of wooded lots, and a typical drain call here is a sewer lateral under one of those trees or a kitchen line after decades of family meals. The Census puts the median house at 1976, the seventies being the busiest building decade, and around six in ten homes went up between 1950 and 1979. Those laterals run long under trees now fully grown. We trace the clog and its cause, and you approve a flat rate first.',
+    'Between Blue Ash and Indian Hill, Montgomery is a city of wooded lots, and a typical drain call here is a sewer lateral under one of those trees or a kitchen line after decades of family meals. The Census puts the median house at 1976, the seventies being the busiest building decade, and around six in ten homes went up between 1950 and 1979, so the laterals run long and the trees above them are now fully grown. We trace the clog and its cause, and you approve a flat rate first.',
   emergencyParagraph:
     'In Montgomery, sewage spreading into the lower level of a house puts toddlers and anyone with a weakened immune system in harm’s way. With every hour it stays, more of it seeps into finished drywall and carpet. Go easy on water use until the line opens. We clear most such backups the same day, including Saturdays and Sundays.',
   commonIntro:
@@ -29,7 +29,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Montgomery',
-        body: 'Since so many houses in Montgomery date from the fifties through the seventies, the worst clogs form in the main. Roots and years of crust close it down until several fixtures stall together. Kitchens plug with fat and food scraps, especially in homes that cook a lot, and baths with hair caught in soap film. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale inside older drains gives soap and hair something to cling to. For one slow shower, lift the strainer and plunge. A full cleaning restores flow and ends the odor.',
+        body: 'Since so many houses in Montgomery date from the fifties through the seventies, the worst clogs form in the main. Roots and years of crust close it down until several fixtures stall together. Kitchens plug with fat and food scraps, especially in homes that cook a lot, and baths with hair caught in soap film. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale inside older drains gives soap and hair something to cling to. A single slow shower often clears if you lift the strainer and plunge, but once the main or several fixtures are involved, a full cleaning restores flow and ends the odor.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Montgomery',
@@ -37,12 +37,12 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Montgomery',
-        body: 'Drain chemicals from the store sear a thin channel through a clog and leave scale, grease and hair coating the pipe. Sitting inside lines that have served a house for decades, they speed up corrosion. Professional cleaning takes the buildup off wall to wall, so the line moves water the way it should. A plunger is the better thing to try first.',
+        body: 'Drain chemicals from the store sear a thin channel through a clog and leave scale, grease and hair coating the pipe, and sitting inside lines that have served a house for decades, they speed up corrosion. A plunger is the better thing to try first. If that doesn’t clear it, professional cleaning takes the buildup off wall to wall, so the line moves water the way it should.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Drain Cleaning',
     whyParagraph:
-      'Clearing a drain without looking inside is a guess, so our licensed plumbers use a camera. We remove the full clog, finish most calls the same day and set a flat rate you sign off on beforehand.',
+      'Clearing a drain without looking inside is a guess, so our licensed plumbers use a camera to see the clog before removing all of it. Most calls are finished the same day, at a flat rate you sign off on beforehand.',
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Montgomery?',

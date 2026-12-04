@@ -27,11 +27,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A dead receptacle often comes back with one button. Hunt down every GFCI (kitchen, bathroom, basement, outdoors) and press reset, because one of them can kill power downstream. If a breaker kicked off once and has stayed on since, leave it. Same for a lamp that only works with the wall switch flipped. Book us when the house still runs on fuses, nearly every outlet has two slots, extension cords stay plugged in year-round as wiring, or lights flutter in more than one room. Landlords between tenants and buyers of these prewar houses are regular callers too.',
+        body: 'A dead receptacle often comes back with one button. Hunt down every GFCI in the kitchen, bathroom, basement and outdoors and press reset, because one tripped device can kill power to outlets downstream. If a breaker kicked off once and has stayed on since, leave it, and the same goes for a lamp that only works with the wall switch flipped. Book us when the house still runs on fuses, nearly every outlet has two slots, extension cords stay plugged in year-round as wiring, or lights flutter in more than one room. Landlords between tenants and buyers of these prewar houses are regular callers too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Arlington Heights?',
-        body: 'A 1930s date makes rewiring a fair question; only opening the panel and testing circuits answers it. Tightening a loose splice, swapping a bad breaker or adding GFCI protection are ordinary repairs, old house or not. Fuses, or a box too small for the way people live now, point to a new panel. When most of the walls still hold cloth or knob-and-tube cable, we write up two prices, a full rewire and targeted repairs, so you can compare. Permits are on us. Hire whoever you like for the work.',
+        body: 'A 1930s date makes rewiring a fair question, but only opening the panel and testing circuits answers it. Tightening a loose splice, swapping a bad breaker or adding GFCI protection are ordinary repairs, old house or not. Fuses, or a box too small for the way people live now, point to a new panel instead. When most of the walls still hold cloth or knob-and-tube cable, we write up two prices, a full rewire and targeted repairs, so you can compare. Permits are on us. Hire whoever you like for the work.',
       },
     ],
     whyTitle: 'Why Arlington Heights Owners and Landlords Call Us',
@@ -40,7 +40,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will an inspection run in Arlington Heights?',
-        a: 'One flat price, given up front. A one-family house costs less to go through than a building with several units, and the purpose matters too, say a sale versus a tenant turnover. Repairs come later with their own number, and none start without your yes.',
+        a: 'One flat price, given up front. The building and the reason both move it: a one-family house costs less to go through than a building with several units, and a sale is a different job from a tenant turnover. Any repairs come later with their own number, and none start without your yes.',
       },
       {
         q: 'Which parts of the house get checked?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Housing in Elsmere runs from pre-war to brand new, and each era changes a tankless install. Census figures place the median home at 1970, and 13.2% were built in 1939 or earlier; those older houses generally need a dedicated exhaust and a heavier gas feed, since the furnace chimney is off limits to the unit. Houses from 2000 onward usually have a garage wall ready to go. And 24.9% of homes are rented, so there the switch is the landlord’s call. Price first, always.',
+    'Housing in Elsmere runs from pre-war to brand new, and each era changes what a tankless install involves. Census figures place the median home at 1970, and 13.2% were built in 1939 or earlier. Those older houses generally need a dedicated exhaust and a heavier gas feed, because the furnace chimney is off limits to the unit. Houses from 2000 onward usually have a garage wall ready to go, so the work there is lighter. And because 24.9% of homes are rented, in those the switch is the landlord’s call. Whoever makes the decision sees the price first, always, before any work begins.',
   emergencyParagraph:
-    'A heater dripping in Elsmere: turn the cold supply under it, then cut gas or power. Gas in the air: household outdoors, switches untouched, no relight, gas company notified from out there. A sounding carbon monoxide alarm clears the house first. No hot water with an infant or aging parent inside matters. We reach most the same day, weekends included.',
+    'If a heater is dripping in Elsmere, turn the cold supply valve above it, then cut the gas or power. If you smell gas, get the household outdoors, leave switches untouched, don’t relight anything and call the gas company from outside. A sounding carbon monoxide alarm means everyone clears the house first. Losing hot water with an infant or aging parent inside matters too, and we reach most of those calls the same day, weekends included.',
   commonIntro:
     'Across Elsmere, tankless calls usually stem from one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Elsmere',
-        body: 'A tankless heater has no storage. It heats on demand while water passes through, which keeps it from running dry by evening, and the whole thing is a box on the wall instead of a tank on the floor. In Elsmere the fit hinges on how many fixtures you run together, then the gas pipe and exhaust, or the panel for an electric model. State inspectors cover plumbing in Kentucky, and we pull the permit where one is needed. If the tank works in a small house, or the gas and exhaust job is big for a modest gain, buy another tank.',
+        body: 'A tankless heater has no storage; it heats on demand while water passes through, which keeps it from running dry by evening, and the whole thing is a box on the wall instead of a tank on the floor. In Elsmere the fit hinges first on how many fixtures you run together, then on the gas pipe and exhaust, or the panel for an electric model. State inspectors cover plumbing in Kentucky, and we pull the permit where one is needed. The switch isn’t always worth it, though: if the tank works in a small house, or the gas and exhaust job is big for a modest gain, buy another tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Elsmere, and When You Don’t Need It',
-        body: 'Before anyone drives out, try a few things. Flip the breaker back if it tripped, and open the gas valve if someone shut it. Gas models also run on current, so a ground-fault outlet that popped or a power cut silences them. Unscrew and rinse the cold-inlet strainer if it’s blocked. A faucet opened a crack may not draw enough to fire it, and a quick cold spell between uses is normal. What calls for us: a code that keeps coming back, tepid or swinging temperatures, the unit dying mid-shower, ignition or flame-sensor faults, scale in the exchanger, water around the unit. We price both repair and replacement.',
+        body: 'Before anyone drives out, try a few things. Flip the breaker back if it tripped, and open the gas valve if someone shut it. Gas models also run on current, so a ground-fault outlet that popped or a power cut silences them. Unscrew and rinse the cold-inlet strainer if it’s blocked. A faucet opened a crack may not draw enough to fire it, and a quick cold spell between uses is normal. You need us when a code keeps coming back, temperatures run tepid or swing, the unit dies mid-shower, ignition or flame-sensor faults show up, scale builds in the exchanger or water appears around the unit, and in those cases we price both repair and replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Elsmere',
@@ -42,7 +42,7 @@ export const elsmere: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Elsmere Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'From pre-war houses to 2000s builds and rentals, Elsmere hands us every kind of tankless job. Licensed and insured technicians, background-checked and drug-tested, with each price approved before work starts.',
+      'From pre-war houses to 2000s builds and rentals, Elsmere hands us every kind of tankless job. The technicians who take them on are licensed and insured, background-checked and drug-tested, and each price is approved before work starts.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Elsmere?',
@@ -54,7 +54,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless unit need regular service?',
-        a: 'A descale every year keeps scale off the heat exchanger. A handy owner can clean the strainer between visits. The flush with cleaning solution and any checks on the gas side are jobs for us, done in a single trip.',
+        a: 'Yes, a descale every year keeps scale off the heat exchanger. Between those visits, a handy owner can clean the strainer. The flush with cleaning solution and any checks on the gas side are jobs for us, and we handle both in a single trip.',
       },
     ],
   },

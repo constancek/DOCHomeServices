@@ -27,7 +27,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Spring Grove Village, and Where It Doesn’t',
-        body: 'Here in Spring Grove Village, most houses were never given ducts, and that is where ductless pays off most, along with attic bedrooms and a nursery or office kept at its own temperature. A house that does have newer central air is different. A hot room there is usually a register someone closed, a filter gone gray or a duct crushed in the attic, and we rule those out before we quote a head. A sewing room used a few weeks each summer can keep its window unit. If the central AC is dying, AC Installation & Replacement may be the wiser spend. Every path gets a price.',
+        body: 'Here in Spring Grove Village, most houses were never given ducts, and that is where ductless pays off most, along with attic bedrooms and a nursery or office kept at its own temperature. A house that does have newer central air is different, because a hot room there is usually a register someone closed, a filter gone gray or a duct crushed in the attic, and we rule those out before we quote a head. A sewing room used a few weeks each summer can keep its window unit, and if the central AC is dying, AC Installation & Replacement may be the wiser spend. Whichever path fits the house, it gets a price.',
       },
       {
         title: 'Choosing the Right Mini-Split in Spring Grove Village',
@@ -35,12 +35,12 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Spring Grove Village',
-        body: 'Owners in Spring Grove Village can finance a ductless install instead of paying all at once. You hear back on credit right away, and settling the loan ahead of schedule costs nothing. You sign the flat price before the first hole goes through the siding, so the loan equals the quote. A landlord with a two-family, or a few rentals scattered through the neighborhood, can finance every unit together.',
+        body: 'Owners in Spring Grove Village can finance a ductless install instead of paying all at once. You hear back on credit right away, and settling the loan ahead of schedule costs nothing. Because you sign the flat price before the first hole goes through the siding, the loan equals the quote. A landlord with a two-family, or a few rentals scattered through the neighborhood, can finance every unit together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster bedrooms, cramped attics and two-families in Cincinnati’s older neighborhoods fill our calendar. Our licensed, insured technicians have all cleared drug tests and background checks, and our guarantee is plain: we make it right, or you owe nothing.',
+      'Plaster bedrooms, cramped attics and two-families in Cincinnati’s older neighborhoods fill our calendar, which means our people spend their days inside occupied homes. Our licensed, insured technicians have all cleared drug tests and background checks, and our guarantee is plain: we make it right, or you owe nothing.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost me in Spring Grove Village?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Out of 3,893 homes counted in Cheviot by the Census, 1,746 predate 1940, and the median house went up in 1946. Plenty of those houses have had their electrical service redone once or twice since, which leaves some breaker boxes crammed with no open slot. So a protector here starts with opening the box, not with a sales pitch. Two-family houses and renters are common too. If cheap strips would do for your setup, we’ll tell you, and the price is fixed before anyone picks up a screwdriver.',
+    'Out of 3,893 homes counted in Cheviot by the Census, 1,746 predate 1940, and the median house went up in 1946. Plenty of those houses have had their electrical service redone once or twice since, which leaves some breaker boxes crammed with no open slot, so a protector here starts with opening the box, not with a sales pitch. Two-family houses and renters are common too, and their panels get the same look. If cheap strips would do for your setup, we’ll tell you, and the price is fixed before anyone picks up a screwdriver.',
   commonIntro:
     'Around Harrison Avenue and the side streets off it, these four signs are the usual reason we get called to Cheviot about a protector.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Cheviot',
-        body: 'Plenty of people never need us for this. A tenant in a two-family in Cheviot, or a household whose only pricey electronics are a television and a laptop, gets solid cover from a couple of decent strips. The panel unit makes sense once a house has central air, a furnace with a board in it, newer appliances and a pile of connected gadgets; keep the strips anyway. Know two things before you call. Lights that flutter or breakers that drop often can be a loose wire or a worn box, and we hunt for that first. A strip that once soaked up a big jolt may be dead inside.',
+        body: 'Plenty of people never need us for this. A tenant in a two-family in Cheviot, or a household whose only pricey electronics are a television and a laptop, gets solid cover from a couple of decent strips. The panel unit makes sense once a house has central air, a furnace with a board in it, newer appliances and a pile of connected gadgets, and even then the strips stay in place. Before you call, know two things. Lights that flutter or breakers that drop often can point to a loose wire or a worn box rather than surges, and we hunt for that first. And a strip that once soaked up a big jolt may be dead inside, so it may be time to replace it.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Cheviot',

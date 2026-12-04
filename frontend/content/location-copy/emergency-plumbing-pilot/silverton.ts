@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Plenty of households are packed into the small village of Silverton. About a quarter of its homes sit in small multi-unit buildings, where a cracked line upstairs drips onto the neighbor below within minutes. Many others are houses from the war years through the 1950s, still carrying supply piping and cast-iron stacks of that vintage. Close to six households in ten rent, so tenants should alert the manager and close the fixture valve. For owners, halting the water comes first, and a fixed price gets your sign-off before any repair.',
+    'Plenty of households are packed into the small village of Silverton, and that shapes what an emergency looks like here. About a quarter of its homes sit in small multi-unit buildings, where a cracked line upstairs drips onto the neighbor below within minutes. Many others are houses from the war years through the 1950s, still carrying supply piping and cast-iron stacks of that vintage, and those are the parts most likely to give way. Close to six households in ten rent, so tenants should alert the manager and close the fixture valve. For owners, halting the water comes first, and a fixed price gets your sign-off before any repair begins.',
   emergencyParagraph:
     'Picture a ceiling bulging over a finished room, or sewage welling up the tub where a toddler bathes. Both get uglier hour by hour. NOAA normals give the region about 100 freezing nights, and a supply line against an outside wall can split on any of them. Most addresses in Silverton get our plumbers before nightfall, Sundays too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Silverton',
-        body: 'A stack that serves several flats will dump its overflow into whichever unit sits lowest, usually up through a tub or shower drain. When sinks, toilets and that tub all slow together, the blockage is in the building main, and we clear it, then send a camera down if it comes back. Tank heaters fail in these buildings too, leaving a weeping puddle or simply cold taps. We repair the unit, or fit a new tank or tankless model on the visit. A toilet that runs nonstop and pressure that collapses throughout the building round out the list. Making things safe comes ahead of the lasting fix.',
+        body: 'A stack that serves several flats will dump its overflow into whichever unit sits lowest, usually up through a tub or shower drain. When sinks, toilets and that tub all slow together, the blockage is in the building main, and we clear it, then send a camera down if it comes back. Tank heaters fail in these buildings too, leaving a weeping puddle or simply cold taps, and we repair the unit or fit a new tank or tankless model on the visit. A toilet that runs nonstop and pressure that collapses throughout the building round out the list. Whatever the call, making things safe comes ahead of the lasting fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Silverton',
@@ -46,7 +46,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing problems count as emergencies in Silverton?',
-        a: 'Anything where water or sewage threatens the building, your health or your safety. That covers a ruptured line, a heater spilling from the tank, sewage rising in a lower unit and any leak that has started travelling through floors. A sewer backup or burst pipe left alone can run up thousands of dollars of damage within a few hours.',
+        a: 'Anything where water or sewage threatens the building, your health or your safety. That covers a ruptured line, a heater spilling from the tank, sewage rising in a lower unit and any leak that has started traveling through floors. A sewer backup or burst pipe left alone can run up thousands of dollars of damage within a few hours.',
       },
       {
         q: 'What is the first thing to do when a pipe bursts in Silverton?',

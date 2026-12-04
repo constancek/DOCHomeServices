@@ -27,15 +27,15 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Bellevue',
-        body: 'Long, narrow rooms in old houses here usually got one fixture in the middle, so the front of the room and the back wall both sit in gloom. If an existing light looks tired, replace the bulb, try the switch, check the breaker and make sure the dimmer is listed for LED. When the room needs better light for good, we study the layout and the ceiling, then line cans up over the counters, the chairs and the walkway. Too wide a gap leaves dark bands down the room; too tight and it flattens. That plan gives the count, and then we pick housings, wire, mount and test.',
+        body: 'Long, narrow rooms in old houses here usually got one fixture in the middle, so the front of the room and the back wall both sit in gloom. If an existing light looks tired, replace the bulb, try the switch, check the breaker and make sure the dimmer is listed for LED. When the room needs better light for good, we study the layout and the ceiling, then line cans up over the counters, the chairs and the walkway. Getting the spacing right takes balance, since too wide a gap leaves dark bands down the room and too tight a spread flattens it. That plan gives the count, and then we pick housings, wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Bellevue',
-        body: 'Lath and plaster crumbles when rushed, so each opening gets scored first and cut slowly. Upstairs, the space under the roof is often shallow, and where insulation has been blown in since, any can touching it must be IC-rated. In a two-family house or a small apartment building, the ceiling between units may be built to slow fire, and we plan around it first. Old circuits weren’t laid out for a row of new lights, so expect a dedicated circuit or at least a tally of what the current one carries, with the old wiring left protected. A house gutted to the studs goes fastest.',
+        body: 'Lath and plaster crumbles when rushed, so each opening gets scored first and cut slowly. Above the ceiling, conditions vary from house to house. Upstairs, the space under the roof is often shallow, and where insulation has been blown in since, any can touching it must be IC-rated. In a two-family house or a small apartment building, the ceiling between units may be built to slow fire, and we plan around that before cutting. The circuit needs thought as well, because old circuits weren’t laid out for a row of new lights, so expect a dedicated circuit or at least a tally of what the current one carries, with the old wiring left protected. A house gutted to the studs goes fastest, since nothing stands in the way.',
       },
       {
         title: 'LED Recessed Lighting by Room in Bellevue',
-        body: 'In a slim galley kitchen, LED cans run light down the counters with nothing hanging into your path. A long front room finally reads bright from window to back wall. Over the tub or shower, a damp-location trim does the job. A shadowy upstairs hall turns steady. LEDs rarely need replacing, which spares a lot of climbing to tall plaster ceilings.',
+        body: 'In a slim galley kitchen, LED cans run light down the counters with nothing hanging into your path. The same cans help through the rest of the house: a long front room finally reads bright from window to back wall, a shadowy upstairs hall turns steady, and over the tub or shower a damp-location trim does the job. Because LEDs rarely need replacing, they also spare a lot of climbing to tall plaster ceilings.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much do recessed lights cost in an old house in Bellevue?',
-        a: 'A sketch of where every can goes comes first, then a single fixed quote. What moves it is how many cans, whether we can work from above or must fish through finished plaster, and how far new cable travels. A gutted house costs less. Financing is open to qualifying homeowners, and work starts only on your say-so.',
+        a: 'A sketch of where every can goes comes first, then a single fixed quote. What moves it is how many cans, whether we can work from above or must fish through finished plaster, and how far new cable travels, so a gutted house costs less. Financing is open to qualifying homeowners, and work starts only on your say-so.',
       },
       {
         q: 'Is a recessed light safe over the tub in an old bathroom in Bellevue?',

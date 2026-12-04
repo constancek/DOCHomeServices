@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Next to the biggest park in the city’s system, Mount Airy is mostly a place of postwar houses and apartment blocks, and that shapes the lighting work. Census figures place the median build year at 1964, fewer than two in five units are stand-alone houses, and close to two in five sit in larger apartment buildings. So we light houses and condos for owners, plus units and corridors for landlords. Many rooms run off one overhead globe. We uncover the box, explain its wiring and price that before anything moves.',
+    'Next to the biggest park in the city’s system, Mount Airy is mostly a place of postwar houses and apartment blocks, and that shapes the lighting work. Census figures place the median build year at 1964, fewer than two in five units are stand-alone houses, and close to two in five sit in larger apartment buildings. So we light houses and condos for owners, plus units and corridors for landlords. In many of those rooms the only light is one overhead globe, so we uncover its box, explain the wiring and price that before anything moves.',
   commonIntro:
     'From Colerain Avenue over to Kirby and North Bend Road, these complaints come up again and again.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mount Airy',
-        body: 'Our first question in each room is simple, namely what happens there after dark. Postwar kitchens near the forest usually need under-cabinet or recessed light pointed at the work surface, paired with a calmer general light. A family room gains a lot from overhead fill mixed with a picture light or a lit shelf. Hallways that feel like tunnels can take a row of flush recessed lights. Bedrooms and baths get pieces sized to their use. When one light goes dark, test with a fresh bulb, toggle its switch and look over the breaker panel, since that sometimes settles it.',
+        body: 'Our first question in each room is simple, namely what happens there after dark. Postwar kitchens near the forest usually need under-cabinet or recessed light pointed at the work surface, paired with a calmer general light. A family room gains a lot from overhead fill mixed with a picture light or a lit shelf. Hallways that feel like tunnels can take a row of flush recessed lights, and bedrooms and baths get pieces sized to their use. One fixture going dark is a smaller matter: test with a fresh bulb, toggle its switch and look over the breaker panel, since that sometimes settles it.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Airy',
-        body: 'Cable from that era often reaches a ceiling box without any bare grounding wire, which rules out some metal fixtures. Switch boxes of that age commonly lack the neutral that connected switches draw on, so those switches stay blank. Both can be corrected, ideally before money goes on new fixtures. We begin with how the room is used, sketch the wiring, then install and test. If a room really needs its own circuit or a new run of cable, we explain why and quote it beforehand. Inspection Bureau, Inc. (IBI) checks electrical permits here, and we take one out where the job calls for it, to present code.',
+        body: 'Cable from that era often reaches a ceiling box without any bare grounding wire, which rules out some metal fixtures, and switch boxes of the same age commonly lack the neutral that connected switches draw on, so those switches stay blank. Both can be corrected, ideally before money goes on new fixtures that would otherwise sit waiting. Our process begins with how the room is used; we sketch the wiring, then install and test. If a room really needs its own circuit or a new run of cable, we explain why and quote it beforehand. Inspection Bureau, Inc. (IBI) checks electrical permits here, and we take one out where the job calls for it, with the work done to present code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Airy',
@@ -44,7 +44,7 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor lighting installation cost in Mount Airy?',
-        a: 'Fixtures you pick account for part of it. The rest depends on what shape the ceiling and switch boxes are in, whether any room requires a new circuit or new cable, and how many rooms are involved. We quote one flat amount up front, with financing open to qualifying homeowners.',
+        a: 'Part of it is the fixtures you pick. The rest depends on what shape the ceiling and switch boxes are in, whether any room requires a new circuit or new cable, and how many rooms are involved. Once we have seen all of that, we quote one flat amount up front, with financing open to qualifying homeowners.',
       },
       {
         q: 'How do I choose lighting for each room in my house?',

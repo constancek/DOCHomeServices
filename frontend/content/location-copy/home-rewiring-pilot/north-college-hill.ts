@@ -27,15 +27,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in North College Hill',
-        body: 'Here the payoff is mostly capacity. A postwar house with a handful of circuits strains under a modern kitchen, central air and a houseful of electronics, and an overloaded run with worn insulation is a fire risk. A rewire spreads the load over more circuits and ends the heat at outlets and switches. Old cable comes out, grounded receptacles go in, and the house meets current code. The result is a steadier system with space for larger appliances, new lighting and smart controls, plus a house that shows better when it’s listed.',
+        body: 'Here the payoff is mostly capacity. A postwar house with a handful of circuits strains under a modern kitchen, central air and a houseful of electronics, and an overloaded run with worn insulation is a fire risk. A rewire spreads that load over more circuits and ends the heat at outlets and switches. To get there, old cable comes out, grounded receptacles go in, and the house is brought up to current code. What you end up with is a steadier system with space for larger appliances, new lighting and smart controls, and a house that shows better when it’s listed.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in North College Hill',
-        body: 'Test results set the job. Around Galbraith Road that usually means partial work, such as counter circuits for a kitchen, two or three failing runs, a single bedroom or grounded receptacles replacing two-slot ones. If original cable fills the house, or knob-and-tube or aluminum shows up throughout, you get a whole-home price as well, with breakers replaced and circuits rebalanced. You choose between them. A few checks come first. Hit reset on GFCIs in the kitchen, bath, basement and outside, and watch whether the breaker stays up. Fuses over healthy wiring may need nothing more than a panel.',
+        body: 'Test results set the job. Around Galbraith Road that usually means partial work, such as counter circuits for a kitchen, two or three failing runs, a single bedroom or grounded receptacles replacing two-slot ones. If original cable fills the house, or knob-and-tube or aluminum shows up throughout, you get a whole-home price as well, with breakers replaced and circuits rebalanced, and you choose between them. Before any of that, a few checks are worth doing yourself: hit reset on GFCIs in the kitchen, bath, basement and outside, and watch whether the breaker stays up. And if the house still runs on fuses, healthy wiring behind them may need nothing more than a panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in North College Hill',
-        body: 'Almost every household keeps living there during a rewire. Work moves through the house in sections, and each shutoff is announced beforehand. The scope spells out where we’ll open walls and ceilings. Our office takes out the permit and schedules the final inspection, and we don’t leave the job until the inspector signs off. In a one-story house, the disruption is usually small.',
+        body: 'Almost every household keeps living there during a rewire in North College Hill, because work moves through the house in sections and each shutoff is announced beforehand. The scope spells out where we’ll open walls and ceilings, so you know which rooms to clear. Our office takes out the permit and schedules the final inspection, and we don’t leave the job until the inspector signs off. In a one-story house, the disruption is usually small.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Home Rewiring',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, we light two very different basements. Along the streets off Dixie Highway, the 1910s and 1920s houses sit over squat cellars with block or stone walls and porcelain sockets screwed to the joists. Most of the rest went up between the 1950s and the 1970s, and Census figures put the median at 1971, so expect a full basement, finished later under acoustic tiles, still fed by the builder’s circuit. Many homes are rented apartments; this page is for the houses. We inspect, then quote.',
+    'In Fort Mitchell, we light two very different basements. Along the streets off Dixie Highway, the 1910s and 1920s houses sit over squat cellars with block or stone walls and porcelain sockets screwed to the joists. Most of the rest went up between the 1950s and the 1970s, and Census figures put the median at 1971, so expect a full basement, finished later under acoustic tiles, still fed by the builder’s circuit. Many homes in the city are rented apartments, but this page is for the houses, and whichever kind of basement yours is, we inspect it before we quote.',
   commonIntro:
     'From the 1920s cellars near Dixie Highway to the 1960s ranch basements, people in Fort Mitchell tend to describe one of these.',
   localFaqs: [
@@ -44,11 +44,11 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of basement lighting in Fort Mitchell?',
-        a: 'How many lights go in, the shape of the room, whether we work through bare joists, acoustic tiles or drywall, and whether the old circuit can take the extra load. One flat figure comes first, and financing is open to qualifying homeowners.',
+        a: 'It comes down to how many lights go in, the shape of the room, whether we work through bare joists, acoustic tiles or drywall, and whether the old circuit can take the extra load. Once we’ve weighed those, one flat figure comes first, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Can you finish a basement lighting job in Fort Mitchell in one visit?',
-        a: 'In most cases. Most installs are done within a day. Exposed timbers and lift-out tiles let our drill and cable move quickly, whereas sheetrock means snaking wire through a handful of little cutouts we close up afterward.',
+        a: 'In most cases, yes, since most installs are done within a day. How fast it goes depends on the ceiling: exposed timbers and lift-out tiles let our drill and cable move quickly, whereas sheetrock means snaking wire through a handful of little cutouts we close up afterward.',
       },
       {
         q: 'In Fort Mitchell, do brighter basement lights help a house sell?',

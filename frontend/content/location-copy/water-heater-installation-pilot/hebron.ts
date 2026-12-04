@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'Most new water heaters in Hebron replace the first one the house ever had. Census figures show 44.8% of homes here went up between 2000 and 2009, and 92.6% are detached houses, so the heater usually stands in a garage or open basement where the new one can go in the same spot. That keeps most installs simple, with room to carry the old tank out. If yours only needs a thermocouple or element, we’ll say so and fix it instead.',
   emergencyParagraph:
-    'For a leaking tank, close the cold-water valve above it, then the gas valve or breaker. With gas in the air, touch no switch or pilot; go outside, then call the gas company. A carbon monoxide alarm: out you go, all of you. Infants, aging parents and anyone ill need hot water soon; same-day replacement on most calls, weekends included.',
+    'If the tank is leaking, close the cold-water valve above it, then the gas valve or breaker. If there’s gas in the air, touch no switch or pilot; go outside first, then call the gas company. When a carbon monoxide alarm sounds, all of you go out. Infants, aging parents and anyone ill need hot water back soon, so most calls get a same-day replacement, weekends included.',
   commonIntro:
     'In Hebron, where many houses still have their first heater, these signs usually mean it’s time:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Hebron',
-        body: 'Copying the tank the house came with is the most common mistake. We start with the household instead: who gets ready in the morning and which bathrooms run together. Fuel stays as it is, gas or electric, and a gas unit only gets hooked up after we’ve gone over its vent and supply line. Some of these houses suit a tankless heater, and we’ll raise it only if yours is one of them. Any permit the job needs gets handled, and we haul the old tank off.',
+        body: 'Copying the tank the house came with is the most common mistake. We start with the household instead: who gets ready in the morning and which bathrooms run together, since that is what the heater has to keep up with. Fuel stays as it is, gas or electric, and a gas unit only gets hooked up after we’ve gone over its vent and supply line. Some of these houses suit a tankless heater, and we’ll raise it only if yours is one of them. Whichever heater goes in, any permit the job needs gets handled, and we haul the old tank off.',
       },
       {
         title: 'Financing a New Water Heater in Hebron',
-        body: 'If the tank failed before you’d budgeted for it, spreading the cost is an option. Apply and the credit answer is instant; settle early and nothing extra is charged. The flat-rate price for the full install, haul-away included, is approved before anyone touches a fitting, so the house isn’t left without hot water for days while you sort out the money.',
+        body: 'If the tank failed before you’d budgeted for it, spreading the cost is an option. Apply and the credit answer is instant, and settling early adds no extra charge. Because the flat-rate price for the full install, haul-away included, is approved before anyone touches a fitting, the financed amount is known from the start, and the house isn’t left without hot water for days while you sort out the money.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Hebron?',
-        a: 'It’s a flat price set by tank type, fuel, venting and access. A garage install with room around it is the simplest; a basement corner behind shelving takes longer. We see it first, then quote, and we don’t start until you approve. Sundays are priced like Tuesdays.',
+        a: 'It’s a flat price set by tank type, fuel, venting and access, and access is where houses differ: a garage install with room around it is the simplest, while a basement corner behind shelving takes longer. We see it first, then quote, and we don’t start until you approve. Sundays are priced like Tuesdays.',
       },
       {
         q: 'Is my water heater in Hebron worth repairing?',

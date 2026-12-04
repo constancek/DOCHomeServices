@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Indian Hill has houses from every era, and that decides what a furnace tune-up there looks like. By Census figures, 11.5% predate 1940 and 22.2% went up since 2000, with the rest spread across the decades between. Older houses tend to hide the furnace in a basement, venting through masonry that may have outlasted more than one furnace, so draft and heat exchanger get scrutiny. A newer house is filter, blower, burners and safety controls. We name the price before starting, and we’ll tell you when nothing is needed.',
+    'Indian Hill has houses from every era, and that decides what a furnace tune-up there looks like. By Census figures, 11.5% predate 1940 and 22.2% went up since 2000, with the rest spread across the decades between. Older houses tend to hide the furnace in a basement, venting through masonry that may have outlasted more than one furnace, so draft and heat exchanger get scrutiny, while in a newer house the visit centers on filter, blower, burners and safety controls. We name the price before starting, and we’ll tell you when nothing is needed.',
   commonIntro:
     'In Indian Hill, pre-war houses sit beside ones finished this century, and owners usually ask us out after one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Indian Hill, the visit pays off on a furnace that arrived with the house and no history, or one that has started something new: a burnt-dust odor still there well into the season, a squeal or rattle, run times shrinking. It doesn’t pay on a furnace serviced in the past year that behaves. A furnace producing no heat should go to Furnace Repair; one with a cracked heat exchanger already on record should be replaced, not tuned. Houses warmed by a boiler or heat pump belong with those services. Filters, open registers and thermostat batteries are yours. We advise once a year.',
+        body: 'In Indian Hill, the visit pays off on a furnace that arrived with the house and no history, or on one that has started something new: a burnt-dust odor still there well into the season, a squeal or rattle, or run times shrinking. It doesn’t pay on a furnace that was serviced in the past year and behaves. A furnace producing no heat should go to Furnace Repair rather than a tune-up, and one with a cracked heat exchanger already on record should be replaced, not tuned. Houses warmed by a boiler or heat pump belong with those services instead. Between our visits, the filters, open registers and thermostat batteries are yours to keep up, and for the furnace itself we advise a visit once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Indian Hill',
@@ -52,7 +52,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         q: 'What furnace upkeep is safe for a homeowner to do?',
-        a: 'Mostly the small stuff: slide in a fresh filter when the old one turns grey, keep rugs and furniture off the floor registers and cold-air returns, change thermostat batteries, and keep the mechanical room uncluttered. Burner compartment and gas valve aren’t homeowner territory.',
+        a: 'Mostly the small stuff: slide in a fresh filter when the old one turns gray, keep rugs and furniture off the floor registers and cold-air returns, change thermostat batteries, and keep the mechanical room uncluttered. The burner compartment and gas valve aren’t homeowner territory, so leave those to us.',
       },
     ],
   },

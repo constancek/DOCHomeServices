@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'In Withamsville, holiday lighting is split between houses and the businesses along Ohio Pike. By Census count, close to half the homes around Withamsville are rentals and a big portion are apartment units, so our customers here are mainly people owning houses or townhouses, plus associations on shared buildings. The houses run from small post-war homes with low eaves and foundation shrubs to 1980s and 1990s houses with gabled fronts. Renters get the landlord’s okay first. Then we circle the house, find each outdoor receptacle and price the layout.',
+    'In Withamsville, holiday lighting is split between houses and the businesses along Ohio Pike. By Census count, close to half the homes around Withamsville are rentals and a big portion are apartment units, so our customers here are mainly people owning houses or townhouses, plus associations on shared buildings. The houses run from small post-war homes with low eaves and foundation shrubs to 1980s and 1990s houses with gabled fronts, and each shape takes lights differently. If you rent, get the landlord’s okay before anything goes on the roofline. Then we circle the house, find each outdoor receptacle and price the layout.',
   commonIntro:
     'Across this corner of Union Township, house and townhouse owners usually ask us about one of these four.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Withamsville',
-        body: 'A netted shrub row plus a gabled roofline is more than one outside outlet should feed, so we wire the display from separate circuits. GFCI guards each outside run, and the connectors are made for snow and rain. When a section blacks out, check the GFCI reset and then the breaker. Unplug any set with a split socket or a warm plug. We stop by for mid-season fixes, and the January takedown is written into your booking.',
+        body: 'A netted shrub row plus a gabled roofline is more than one outside outlet should feed, so we wire the display from separate circuits. GFCI guards each outside run, and the connectors are made for snow and rain. If a section blacks out anyway, check the GFCI reset and then the breaker, and unplug any set with a split socket or a warm plug. The display stays looked after through the season too: we stop by for mid-season fixes, and the January takedown is written into your booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Withamsville Choose Us for Holiday Lighting',

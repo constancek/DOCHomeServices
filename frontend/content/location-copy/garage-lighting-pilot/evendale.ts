@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Evendale',
-        body: 'Weatherproof wall lights flank the overhead door and a motion fixture watches the drive, so pulling in at night is easier. Where a treadmill, compressor or saw overloads the garage circuit, a dedicated one goes in at a price quoted beforehand, with tool receptacles added on the same trip and permit. Mill Creek winds through the village, so after high water, any garage light or wiring that got wet is checked before power returns.',
+        body: 'Outside the overhead door, weatherproof wall lights flank the opening and a motion fixture watches the drive, so pulling in at night is easier. Inside, where a treadmill, compressor or saw overloads the garage circuit, a dedicated one goes in at a price quoted beforehand, with tool receptacles added on the same trip and permit. Mill Creek winds through Evendale, so after high water any garage light or wiring that got wet is checked before power returns.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Garage Lighting',

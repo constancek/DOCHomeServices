@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Settled along the East Fork in 1796, Williamsburg has more than a quarter of its homes predating 1940 by Census figures. Houses in the older blocks of the village tend to send everything through iron pipe toward a basement floor drain, then out a lateral to the village’s own sewer, and tree roots love an aging lateral. Rentals make up close to four in ten homes. Our plumber pins down the blockage before naming a price, and nobody feeds a cable in until you’ve agreed to it.',
+    'Settled along the East Fork in 1796, Williamsburg has more than a quarter of its homes predating 1940 by Census figures, and close to four in ten homes are rentals. Houses in the older blocks of the village tend to send everything through iron pipe toward a basement floor drain, then out a lateral to the village’s own sewer, and tree roots love an aging lateral. Because the blockage could sit anywhere along that path, our plumber pins it down before naming a price, and nobody feeds a cable in until you’ve agreed to it.',
   emergencyParagraph:
-    'Once wastewater starts climbing out of a basement floor drain in Williamsburg, toddlers and anybody whose immune system is fragile should keep clear of it. Each hour it stands, more plaster, paneling and carpet wick it up. Leave toilets unflushed and the washer off. Our crews get most backed-up lines moving again before nightfall, Saturdays and Sundays as well.',
+    'Once wastewater starts climbing out of a basement floor drain in Williamsburg, toddlers and anybody whose immune system is fragile should keep clear of it. Every hour it stands, more plaster, paneling and carpet wick it up, so leave toilets unflushed and the washer off to keep from adding to it. Our crews get most backed-up lines moving again before nightfall, Saturdays and Sundays as well.',
   commonIntro:
     'Prewar homes close to the river and newer ones out toward the township each clog for their own reasons, and calls from Williamsburg usually start with one of these.',
   localFaqs: [

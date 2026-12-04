@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mount Adams',
-        body: 'How many lamps and how much cable climbs the terraces sets the price, quoted before any trench. Hillside jobs here are nearly all low-voltage, with a 12-volt transformer on a GFCI outlet above the snow. Cable rated to lie in the soil is matched to each run, and splices get sealed shut, because twist caps rot fast in damp slope dirt. Inspection Bureau, Inc. (IBI) reviews permits for line-voltage fixtures or a new circuit, and we file one where needed.',
+        body: 'Hillside jobs here are nearly all low-voltage, running off a 12-volt transformer on a GFCI outlet above the snow. Cable rated to lie in the soil is matched to each run, and splices get sealed shut, because twist caps rot fast in damp slope dirt. Inspection Bureau, Inc. (IBI) reviews permits for line-voltage fixtures or a new circuit, and we file one where needed. The price follows how many lamps you want and how much cable has to climb the terraces, and you get it before any trench is dug.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Landscape Lighting',

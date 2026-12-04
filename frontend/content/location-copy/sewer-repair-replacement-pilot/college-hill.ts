@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'In College Hill, long laterals of clay or iron are behind most failures. By Census figures roughly a third of homes predate 1940 and over a third more were built from then until 1969, so plenty of pipe has spent many decades underground, and mid-century lots often send it a good distance to the street beneath lawn and trees. About half the homes are detached houses, and about half are rented. Our plumber films the whole length and puts a written figure in front of you before any digging.',
+    'In College Hill, long laterals of clay or iron are behind most failures. By Census figures roughly a third of homes predate 1940 and over a third more were built from then until 1969, so plenty of pipe has spent many decades underground, and mid-century lots often send it a good distance to the street beneath lawn and trees. About half the homes are detached houses and about half are rented, so whether you live in the house or lease it out, our plumber films the whole length and puts a written figure in front of you before any digging.',
   emergencyParagraph:
     'In College Hill, raw sewage spreading across a basement puts babies, young children and anyone with a weak immune system at risk first, so keep them upstairs and stop using water. Because College Hill is a city neighborhood, MSD wants backups reported inside 48 hours. Most sewer calls here see a plumber arrive that day, weekends too.',
   commonIntro:
@@ -37,12 +37,12 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in College Hill',
-        body: 'In College Hill, older houses justify filming the lateral every couple of years, and so does any purchase or a backup that recurs. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, so many original lines here have reached that age. Routine cleanouts scour grease, soap and debris off a long run so it keeps draining fully.',
+        body: 'In College Hill, older houses justify filming the lateral every couple of years, and so does any purchase or a backup that recurs. The age of the pipe is what makes that worthwhile, because clay often lasts 50 to 60 years and cast iron 50 to 75 years, and many original lines here have reached that point. Routine cleanouts in the years between scour grease, soap and debris off a long run so it keeps draining fully.',
       },
     ],
     whyTitle: 'Why Owners and Property Managers in College Hill Choose Us for Sewer Repair',
     whyParagraph:
-      'We film the lateral before naming a price, go through the recording with you and point out whether damage sits on your property or the public side. Licensed plumbers follow city code and verify each repair on camera.',
+      'We film the lateral before naming a price, then go through the recording with you and point out whether the damage sits on your property or the public side, so you know where the problem is. Licensed plumbers do the repair to city code and verify it on camera.',
     sharedFaqs: [
       {
         q: 'How do I tell a failing main line from one slow drain in College Hill?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a small village in Stonelick Township. Census figures show most of its homes rented and most heated by electricity, and half the housing dates from 1960 to 1979, a mix of houses and small apartment buildings. The typical tune-up, then, is an electric furnace or air handler tucked in a hall closet, booked by the owner, frequently several units in one trip. Gas units are few. We name the flat price before touching anything, and if a furnace is fine, you’ll know.',
+    'Owensville is a small village in Stonelick Township. Census figures show most of its homes rented and most heated by electricity, and half the housing dates from 1960 to 1979, a mix of houses and small apartment buildings. The typical tune-up, then, is an electric furnace or air handler tucked in a hall closet, booked by the owner and frequently several units in one trip, with gas units the exception. We name the flat price before touching anything, and if a furnace is fine, you’ll know.',
   commonIntro:
     'For landlords and owners in Owensville, these are the usual reasons to book a fall visit:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Owensville',
-        body: 'In a hall closet or a basement, the steps are the same. Filter first, swapped when dirty. Then the blower: the wheel scrubbed, the motor checked for heat and bearing noise. A call for heat from the thermostat tells us the controls respond; terminals get snugged and the high-limit gets proven. Gas units add more: burner flame and igniter watched, flame sensor and pressure switch tested, the heat exchanger searched for cracks, the vent followed outside. Plenty of closet installs in Owensville have a door or stored boxes starving the return, so we check that too. One full run ends it. Repairs are quoted, and wait on your yes.',
+        body: 'In a hall closet or a basement, the steps are the same. The filter comes first and gets swapped when dirty. Then comes the blower, with the wheel scrubbed and the motor checked for heat and bearing noise. A call for heat from the thermostat tells us the controls respond, and the terminals get snugged and the high-limit proven. Gas units add more: we watch the burner flame and igniter, test the flame sensor and pressure switch, search the heat exchanger for cracks and follow the vent outside. Plenty of closet installs in Owensville have a door or stored boxes starving the return, so we check that too. One full run ends the visit, and any repairs are quoted and wait on your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Owensville',
-        body: 'Electricity is the usual heat in Owensville, a count that also takes in heat pumps and baseboard. With an electric furnace we meter every element, watch the sequencers bring them on one step at a time, look for loose or burnt wiring, and confirm air is moving across the elements. Gas furnaces are few in the village, and those get the burners, igniter, flame sensor, gas fitting, heat exchanger and vent checked.',
+        body: 'Electricity is the usual heat in Owensville, a count that takes in heat pumps and baseboard too, so most of our tune-ups here are on electric equipment. With an electric furnace we meter every element, watch the sequencers bring them on one step at a time, look for loose or burnt wiring, and confirm air is moving across the elements so they don\'t overheat. Gas furnaces are few in the village, and on those we check the burners, igniter, flame sensor, gas fitting, heat exchanger and vent instead.',
       },
     ],
     whyTitle: 'Why Landlords in Owensville Book Furnace Maintenance With Us',
     whyParagraph:
-      'Most furnaces we tune up in Owensville sit in rentals, so we schedule around tenants and report to owners. Licensed, insured technicians; background checks and drug tests for every employee; a flat price on each unit before work.',
+      'Most furnaces we tune up in Owensville sit in rentals, so we schedule around tenants and report to owners. Our technicians are licensed and insured, every employee has passed a background check and drug test, and each unit gets a flat price before work.',
     sharedFaqs: [
       {
         q: 'How much does furnace maintenance cost in Owensville?',
@@ -48,7 +48,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'How often should rental furnaces in Owensville be serviced?',
-        a: 'Once a year for every unit, early in the fall. The National Weather Service gives the normal first freeze as around October 25. Book in September and there’s room to swap a worn part before tenants need the heat running.',
+        a: 'Once a year for every unit, early in the fall, because the National Weather Service gives the normal first freeze as around October 25. Book in September and there’s room to swap a worn part before tenants need the heat running.',
       },
       {
         q: 'What should tenants or owners do between furnace tune-ups?',

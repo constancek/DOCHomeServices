@@ -12,7 +12,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'Who arranges deck lights at a rented house in Harrison?',
-      a: 'The landlord or manager arranges them, since permanent wiring alters the property. ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied electrical fixtures in good and safe working order. Our crew installs lights, not lease terms, so a tenant hoping for a brighter deck should talk with the owner.',
+      a: 'The landlord or manager arranges them, since permanent wiring alters the property, and ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied electrical fixtures in good and safe working order once they are in. Our crew installs lights, not lease terms, so a tenant hoping for a brighter deck should talk with the owner.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Harrison',
-        body: 'A smart scheme for a suburban deck puts strong light at the grill and table, softer light near the lounge chairs, and enough glow on stairs and edges that nothing trips anyone. First we hear how your evenings go, maybe homework at the patio table or neighbors over for brats on Saturday. Then come our fixture and placement suggestions. Patio lights can link with lights out in the yard for one balanced look. We connect each piece to power, test it, and a single day finishes most jobs.',
+        body: 'A smart scheme for a suburban deck puts strong light at the grill and table, softer light near the lounge chairs, and enough glow on stairs and edges that nothing trips anyone. Getting that balance right starts with hearing how your evenings go, maybe homework at the patio table or neighbors over for brats on Saturday, and our fixture and placement suggestions follow from what you tell us. If you have lights out in the yard, the patio lights can link with them for one balanced look. We connect each piece to power and test it, and a single day finishes most jobs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Harrison',

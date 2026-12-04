@@ -27,11 +27,11 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in New Richmond',
-        body: 'Measure the room before you fall for a fan. A great room that opens to the kitchen suits a broad blade sweep, while a guest bedroom takes something narrower. Under a cathedral or sloped ceiling, a down rod lowers the blades to where you sit, and in a basement rec room with a low ceiling, go flush. Decks and screened porches near the river get damp air, so only a fan labeled for damp or wet locations belongs there. A fan carrying its own light can replace a lone ceiling fixture, and a better airflow rating pushes more air.',
+        body: 'Measure the room before you fall for a fan. A great room that opens to the kitchen suits a broad blade sweep, while a guest bedroom takes something narrower. Under a cathedral or sloped ceiling, a down rod lowers the blades to where you sit, and in a basement rec room with a low ceiling, go flush. Decks and screened porches near the river get damp air, so only a fan labeled for damp or wet locations belongs there. Beyond size and location, two features are worth weighing: a fan carrying its own light can replace a lone ceiling fixture, and a better airflow rating pushes more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in New Richmond',
-        body: 'A screwdriver cures plenty of fan complaints. Go blade by blade tightening screws, then snug the bracket where it meets the box. The clip and stick-on weights packed with most fans will level out a wobble. If the remote quits, try a new battery, then check the pull chain and wall switch. Each spring and fall, slide the direction switch on the motor. Leave us the jobs involving a box not rated for a fan, fresh wiring or an added switch, anything up a vaulted ceiling, or a motor that hums, smells hot or makes the lights dip. Recessed Lighting and Lighting Fixture Installation are ours to do too.',
+        body: 'A screwdriver cures plenty of fan complaints. Go blade by blade tightening screws, then snug the bracket where it meets the box, and if a wobble remains, the clip and stick-on weights packed with most fans will level it out. When the remote quits, try a new battery, then check the pull chain and wall switch. Each spring and fall, slide the direction switch on the motor so the airflow suits the season. Leave us the jobs involving a box not rated for a fan, fresh wiring or an added switch, anything up a vaulted ceiling, or a motor that hums, smells hot or makes the lights dip. Recessed Lighting and Lighting Fixture Installation are ours to do too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in New Richmond',
@@ -40,7 +40,7 @@ export const newRichmond: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Ceiling Fans',
     whyParagraph:
-      'Before a fan goes up, our licensed electricians open the ceiling box and trace its wiring. A rebalance that fixes things gets said out loud. Anything new gets anchored, wired and balanced to code, at a price you accepted.',
+      'Before a fan goes up, our licensed electricians open the ceiling box and trace its wiring. If a rebalance fixes the fan you have, we tell you so, and anything new gets anchored, wired and balanced to code at a price you accepted.',
     sharedFaqs: [
       {
         q: 'How is the cost of a ceiling fan set in New Richmond?',

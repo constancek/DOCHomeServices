@@ -8,7 +8,7 @@ export const williamsburg: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Williamsburg. Should I book the furnace tune-up?',
-      a: 'No; scheduling it falls to whoever owns or manages your building. ORC 5321.04 makes an Ohio landlord responsible for keeping supplied heat in good working order and for reasonable heat. We service furnaces, not leases. If your unit runs cold or noisy, write to management and let them call us.',
+      a: 'No, scheduling it falls to whoever owns or manages your building. ORC 5321.04 makes an Ohio landlord responsible for keeping supplied heat in good working order and for reasonable heat, and the tune-up is part of meeting that duty. We service furnaces, not leases, so if your unit runs cold or noisy, write to management and let them call us.',
     },
     {
       q: 'How is a tune-up different for an old house in Williamsburg?',
@@ -27,11 +27,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Williamsburg',
-        body: 'The order we follow in Williamsburg is the same every visit. Filter out, and a new one in if it’s dirty. Blower motor inspected, wheel cleaned. Thermostat and control board taken through a heating call, wiring tightened, and the flame sensor, pressure switch and high limit each tested. On a gas furnace the burners are lit and watched, the igniter checked, and the heat exchanger examined for cracks. Pre-war houses get extra time at the flue connector and the chimney. A complete cycle runs at the end. Anything worn gets a price, and none of it is replaced until you say yes.',
+        body: 'The order we follow in Williamsburg is the same every visit. We pull the filter first and put a new one in if it’s dirty, then inspect the blower motor and clean the wheel. Next the thermostat and control board are taken through a heating call, the wiring is tightened, and the flame sensor, pressure switch and high limit are each tested. On a gas furnace the burners are lit and watched, the igniter checked, and the heat exchanger examined for cracks. Pre-war houses get extra time at the flue connector and the chimney, where older venting tends to need the closest look. A complete cycle runs at the end to confirm everything works together. Anything worn gets a price, and none of it is replaced until you say yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one in Williamsburg if the furnace arrived with the deed and zero history, or if it’s gotten noisy lately, a squeal here, a rattle there. Short cycling counts too, as does burning dust you still smell after several days of heat. Landlords: lining up every unit in one autumn round costs less per furnace. Skip it for a unit somebody tuned up since last fall that keeps running fine. Dead furnace, cold house: that’s Furnace Repair. Your part between annual visits is small, and it goes like this: dirty filter out, vents unblocked, thermostat batteries new before the cold.',
+        body: 'Book one in Williamsburg if the furnace arrived with the deed and zero history, or if it’s gotten noisy lately, a squeal here, a rattle there. Short cycling counts too, as does burning dust you still smell after several days of heat. For landlords, lining up every unit in one autumn round costs less per furnace. Skip it for a unit somebody tuned up since last fall that keeps running fine. A dead furnace and a cold house call for Furnace Repair instead. Between annual visits your part is small: take the dirty filter out, keep vents unblocked and put new thermostat batteries in before the cold.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Williamsburg',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Williamsburg?',
-        a: 'A flat rate, named before we begin. What sets it: gas or electric, how we get to the furnace, and what the check finds. Repairs are priced on their own and wait for your okay. Landlords with several units get one quote for the lot, and weekends cost no more.',
+        a: 'A flat rate, named before we begin. The figure depends on whether the furnace is gas or electric, how we get to it and what the check finds. Repairs are priced on their own and wait for your okay, so the tune-up price never grows without your say. Landlords with several units get one quote for the lot, and weekends cost no more.',
       },
       {
         q: 'What time of year should a furnace in Williamsburg be serviced?',

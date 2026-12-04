@@ -12,7 +12,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     },
     {
       q: 'I rent in Lower Price Hill and the water heater is popping. What should I do?',
-      a: 'Tell your landlord in writing, and describe the noise and when it happens. Popping usually means grit on the bottom of the tank, which a flush handles. The landlord books the visit, not the tenant. If water is leaking or you smell gas, that’s urgent and goes to the landlord and the gas company right away.',
+      a: 'Tell your landlord in writing, and describe the noise and when it happens, because the landlord books the visit, not the tenant. Popping usually means grit on the bottom of the tank, which a flush handles. If water is leaking or you smell gas, that’s urgent and goes to the landlord and the gas company right away.',
     },
   ],
   overrides: {
@@ -27,24 +27,24 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Lower Price Hill',
-        body: 'Each tank gets emptied through its spigot and flushed until the hose stops carrying grit. Water brings minerals in; they pack onto the tank floor, and the burner or elements heat through that layer, so the heater pops and the hot water quits early. The anode, a rod that gives itself up to corrosion to spare the tank, gets inspected and priced if it’s finished. We lift the pressure-relief valve and check its discharge pipe. On gas: flame, pilot, vent, gas line. On electric: each element and its thermostat. Many spigots and shutoffs in buildings this old are original, so we handle them gently. You approve any replacement.',
+        body: 'Each tank gets emptied through its spigot and flushed until the hose stops carrying grit. Water brings minerals in, they pack onto the tank floor, and the burner or elements have to heat through that layer, which is why the heater pops and the hot water quits early. The anode, a rod that gives itself up to corrosion to spare the tank, gets inspected and priced if it’s finished. We lift the pressure-relief valve and check its discharge pipe, then turn to the heat source: on a gas heater we check the flame, pilot, vent and gas line, and on an electric one each element and its thermostat. Many spigots and shutoffs in buildings this old are original, so we handle them gently, and you approve any replacement before it happens.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Lower Price Hill the strongest case is a landlord with one heater per apartment and no idea when any was last drained. It’s also worth it on a working tank in a building you just bought, and on popping that has only begun. It isn’t worth it on a tank seeping through its body; that heater is done, and flushing can’t save it. Brownish hot water, or a heater plainly at the end, gets the same advice: save the visit fee toward a new tank. Between visits, a handy owner can bleed a little from each spigot. We advise servicing every tank yearly.',
+        body: 'In Lower Price Hill the strongest case is a landlord with one heater per apartment and no idea when any was last drained. It’s also worth it on a working tank in a building you just bought, and on popping that has only begun, while the sediment can still be cleared. It isn’t worth it on a tank seeping through its body; that heater is done, and flushing can’t save it. Brownish hot water, or a heater plainly at the end, gets the same advice: save the visit fee toward a new tank. For the tanks worth keeping, a handy owner can bleed a little from each spigot between visits, and we advise servicing every tank yearly.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Lower Price Hill',
-        body: 'Electric and gas heat are close to even in Lower Price Hill, so we service both kinds of tank. Each one gets the flush and anode check; gas adds burner and flue, electric adds a meter on each element. A tankless unit, where an owner has put one in, gets descaled with cleaning solution through the heat exchanger and a cleaned inlet filter. Tankless can suit a small unit at replacement time, if the space allows.',
+        body: 'Electric and gas heat are close to even in Lower Price Hill, so we service both kinds of tank. Each one gets the flush and anode check, and then gas adds the burner and flue while electric adds a meter on each element. Where an owner has put in a tankless unit, it gets descaled with cleaning solution through the heat exchanger and its inlet filter cleaned. For a small unit, tankless can be worth considering at replacement time if the space allows.',
       },
     ],
     whyTitle: 'Why Landlords in Lower Price Hill Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Doubles, small apartment buildings and old basements are almost all of our work in Lower Price Hill, and we plan visits around tenants. Licensed, insured, background-checked technicians, and a flat price agreed first.',
+      'Doubles, small apartment buildings and old basements are almost all of our work in Lower Price Hill, and we plan visits around tenants. Our technicians are licensed, insured and background-checked, and the flat price is agreed first.',
     sharedFaqs: [
       {
         q: 'What do landlords pay for water heater maintenance in Lower Price Hill?',
-        a: 'A flat rate per tank, quoted before work. The kind of heater, its fuel and the way in set it. A tank in a cramped cellar under a 19th-century building takes longer than one in an open closet. Several units can go on a single quote.',
+        a: 'A flat rate per tank, quoted before work and set by the kind of heater, its fuel and the way in. A tank in a cramped cellar under a 19th-century building takes longer than one in an open closet, and the rate reflects that. Landlords with several units can put them all on a single quote.',
       },
       {
         q: 'How often should the water heaters in my rentals be serviced?',

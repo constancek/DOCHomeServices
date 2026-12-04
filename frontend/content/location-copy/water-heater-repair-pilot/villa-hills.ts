@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Villa Hills went up mostly between the 1960s and the 1990s, and 84.4% of its homes are owner-occupied, by Census figures, with a median build year of 1981. So the typical call here is one failed part on a heater worth saving, or an aging tank that we price against a new one so the owner can compare. Gas service is common on these streets, and so is electric. We test the heater first, then give a flat price.',
   emergencyParagraph:
-    'In Villa Hills, a tank losing water: shut the cold inlet handle, then the gas cock or breaker. Gas odor: get out, leave switches alone, dial the gas company from the curb. A CO alarm clears the house first. Infants, older parents and anyone ill are most exposed. Same-day visits on most calls, weekends included.',
+    'In Villa Hills, if a tank is losing water, shut the cold inlet handle, then the gas cock or breaker. If you smell gas, get out, leave switches alone and dial the gas company from the curb. A CO alarm means clearing the house first, since infants, older parents and anyone ill are most exposed. Once you’re safe, call us, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'Most water heaters in Villa Hills serve single-family houses from the 1960s through the 1990s. These calls come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Villa Hills?',
-        body: 'Read the sticker on the tank; a house on Amsterdam Road built in 1975 says nothing about a heater swapped in recently. Thermocouples, gas controls, elements, thermostats, relief valves, anode rods and dip tubes are fixable on a sound tank. Once water comes through the tank wall, the heater is replaced. Both prices go in front of you, and you decide. Kentucky runs plumbing inspections at the state level, and we arrange the permit where one is needed. Financing is available, and tankless gets explained only if you raise it. After the work, we run a hot tap to confirm it.',
+        body: 'Read the sticker on the tank; a house on Amsterdam Road built in 1975 says nothing about a heater swapped in recently. On a sound tank, thermocouples, gas controls, elements, thermostats, relief valves, anode rods and dip tubes are all fixable, but once water comes through the tank wall, the heater is replaced. Both prices go in front of you, and you decide, with financing available and tankless explained only if you raise it. Kentucky runs plumbing inspections at the state level, so we arrange the permit where one is needed, and after the work we run a hot tap to confirm it.',
       },
     ],
     whyTitle: 'Why Villa Hills Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Villa Hills homes span the 1960s through the 2000s, and we’ve fixed water heaters from every one of those decades. Family owned since 1993, we make it right, or you don’t pay.',
+      'Homes in Villa Hills span the 1960s through the 2000s, and we’ve fixed water heaters from every one of those decades, so whatever tank your house has is unlikely to surprise us. We have been family owned since 1993, and on every repair we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Villa Hills?',

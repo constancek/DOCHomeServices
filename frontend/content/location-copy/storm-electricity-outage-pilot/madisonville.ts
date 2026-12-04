@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'In Madisonville, Duke Energy Ohio won’t restore a storm-damaged service until it has been repaired and inspected, so getting the repair booked comes first. The neighbourhood has two housing halves, Census figures show. Around Whetsel Avenue roughly two-thirds of homes predate 1940, many with roof masts and old panels, while the streets near Red Bank Road hold newer houses and large apartment buildings. About half of all homes are rented. We photograph the damage and set the price before any work.',
+    'In Madisonville, Duke Energy Ohio won’t restore a storm-damaged service until it has been repaired and inspected, so getting the repair booked comes first. The neighborhood splits into two housing halves, Census figures show, and what the repair involves depends on which half you live in. Around Whetsel Avenue roughly two-thirds of homes predate 1940, many with roof masts and old panels, while the streets near Red Bank Road hold newer houses and large apartment buildings. About half of all homes are rented. We photograph the damage and set the price before any work.',
   emergencyParagraph:
     'In Madisonville, a storm outage means no furnace or air conditioning and a sump that sits idle while rain keeps falling. Report wires lying in the street to 911 and the power company before ringing us. Next-morning bookings pile high, though most homes here still see one of our electricians that day, Saturdays and Sundays as well.',
   commonIntro:
@@ -33,7 +33,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Madisonville',
-        body: 'Sparking or silent, a fallen line near the house may still be energised, so keep well away. Children and pets are kept indoors, branches are left exactly where they dropped, and the calls run 911 first, the power company second and us third. A running portable generator sits outdoors away from windows and doors, with cords going straight to the fridge or a lamp. Plugged into a wall outlet or the panel without a transfer switch, it can feed current back up the street and kill a lineworker. Quit flipping a main breaker that drops again. Then tell us about the mast, and leave the cleanup.',
+        body: 'Sparking or silent, a fallen line near the house may still be energized, so keep well away from it. Keep children and pets indoors, leave branches exactly where they dropped, and make your calls in order, 911 first, the power company second and us third. If you run a portable generator, it sits outdoors away from windows and doors, with cords going straight to the fridge or a lamp, because plugged into a wall outlet or the panel without a transfer switch it can feed current back up the street and kill a lineworker. Quit flipping a main breaker that keeps dropping, since each reset pushes power into whatever fault tripped it. Then tell us about the mast, and leave the cleanup to us.',
       },
       {
         title: 'Surge Damage After a Storm in Madisonville',
@@ -46,15 +46,15 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my house in Madisonville stay dark after the street comes back?',
-        a: 'Your neighbours’ services came through and yours didn’t. Crews restore power only as far as each meter, and they won’t energise a loosened box or a bent mast, so your power waits on a licensed repair and a signed-off inspection.',
+        a: 'Your neighbors’ services came through and yours didn’t. Crews restore power only as far as each meter, and they won’t energize a loosened box or a bent mast, so your power waits on a licensed repair and a signed-off inspection.',
       },
       {
         q: 'What should I give my insurer after storm damage in Madisonville?',
-        a: 'Insurers deal with damage on the owner’s side of the meter, not the utility. The adjuster will want photos showing the damage before work began and an invoice broken into parts and labour. We take those pictures on arrival and write the invoice that way. Qualifying homeowners can finance.',
+        a: 'Damage on the owner’s side of the meter is a claim with your insurer, not the utility, and the adjuster will want photos showing that damage before work began, along with an invoice broken into parts and labor. We take those pictures on arrival and write the invoice that way, and qualifying homeowners can finance the repair.',
       },
       {
         q: 'How soon can an electrician get to Madisonville after a storm?',
-        a: 'Earlier is better. After a bad storm the whole city is calling electricians and inspectors at once, and the list fills in order. Most calls still see us the same day, and once we start, the job rarely runs past a single day.',
+        a: 'Most calls still see us the same day, though calling early helps. After a bad storm the whole city is calling electricians and inspectors at once, and the list fills in order. Once we start, the job rarely runs past a single day.',
       },
     ],
   },

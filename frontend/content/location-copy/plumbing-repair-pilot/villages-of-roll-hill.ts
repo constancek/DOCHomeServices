@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'The Villages of Roll Hill is essentially one hilltop complex of garden apartments and townhomes, opened in the 1960s as Fay Apartments and reworked from 2010 to 2012. Nearly nine in ten homes are rented, and about two in three residents are children, so toilets and tubs take a beating. Plumbing repair here is written for property management and owners, and for tenants, who should always report a problem to the office first. We trace the failure and agree a price with management before any work.',
   emergencyParagraph:
-    'If a toilet overruns or a sink feed line comes apart, water heads straight for the unit beneath, and the stain grows by the hour. Tenants should close the valve behind the fixture and phone the office. Keep older family members off the wet floor. Outside-wall lines can freeze below freezing. Most repairs get done that day, weekends included.',
+    'If a toilet overruns or a sink feed line comes apart, water heads straight for the unit beneath, and the stain grows by the hour. Tenants should close the valve behind the fixture and phone the office, and keep older family members off the wet floor. Lines on outside walls bring a second risk, since they can freeze once temperatures drop below freezing. Most repairs get done that day, weekends included.',
   commonIntro:
     'Across the garden apartments and townhome rows in the Villages of Roll Hill, these problems reach the office most.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Managers in the Villages of Roll Hill Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a fixture failed and explain it to management first. Prices are settled before work, most repairs need only one trip, and we usually arrive that same day.',
+      'Our licensed plumbers work out why a fixture failed and explain it to management before any repair. Prices are settled before work, most repairs need only one trip, and we usually arrive that same day.',
     sharedFaqs: [
       {
         q: 'Which repairs do you handle in the Villages of Roll Hill?',

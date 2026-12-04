@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, a lot of our fixture work is a dining chandelier in a brick house from around the war years. Whether it can hang where the old light was depends on the box, on a ground wire, and on whether cable already runs there. The city’s median house dates from 1956 by Census count, close to a quarter predate 1940, and two homes in five are rented. The older ones have lath and plaster. We open the ceiling box first and quote from what we find.',
+    'In Reading, a lot of our fixture work is a dining chandelier in a brick house from around the war years. The city’s median house dates from 1956 by Census count, close to a quarter predate 1940, and two homes in five are rented, with lath and plaster in the older ones. Whether a new chandelier can hang where the old light was depends on the box, on a ground wire, and on whether cable already runs there, so we open the ceiling box first and quote from what we find.',
   commonIntro:
     'Homeowners and landlords around Benson Street and the side streets off it mostly call for these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'I rent in Reading. Who decides if a broken fixture gets replaced?',
-      a: 'The owner decides, so put the problem in a short letter or text and leave the booking to them. ORC 5321.04 (A)(4) is the part of Ohio law that makes a landlord responsible for the fixtures they installed. Bulbs remain yours. We fit lights and keep clear of lease arguments.',
+      a: 'The owner decides, so put the problem in a short letter or text and leave the booking to them. ORC 5321.04 (A)(4) is the part of Ohio law that makes a landlord responsible for the fixtures they installed, though bulbs remain yours to replace. We fit lights and keep clear of lease arguments, so once the owner calls, our job is the fixture itself.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Reading',
-        body: 'Modern fixtures run LED bulbs that give steady light for less electricity, run cool and rarely need replacing. Center the dining fixture over the table, not the room, since older dining rooms often had the box placed oddly. A kitchen wants an overhead plus something over the counters. In a living room from the 1950s, a dimmable ceiling light and a lamp or two make a comfortable mix.',
+        body: 'Modern fixtures run LED bulbs that give steady light for less electricity, run cool and rarely need replacing, and where they hang matters as much as the bulb. Center the dining fixture over the table, not the room, since older dining rooms often had the box placed oddly. A kitchen wants an overhead plus something over the counters, and in a living room from the 1950s, a dimmable ceiling light and a lamp or two make a comfortable mix.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Light Fixtures',

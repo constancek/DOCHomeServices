@@ -27,11 +27,11 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Batavia',
-        body: 'Chalk dust and sawdust don’t bother LED shop fixtures and flat panels, which is why they suit a garage gym or workshop in Batavia. Compared with older bulbs, an LED pours out more light per unit of electricity, stays cool beside equipment and seldom needs a ladder trip. CVG sits at or under freezing roughly 100 nights each year per NOAA normals, so for an unheated bay we only hang cold-rated models. Around 4000K keeps plates and tools easy to see. When a light quits, a fresh bulb, the switch and the breaker come first. We then plan around your uses, wiring, spacing and a code test.',
+        body: 'Chalk dust and sawdust don’t bother LED shop fixtures and flat panels, which is why they suit a garage gym or workshop in Batavia. Compared with older bulbs, an LED pours out more light per unit of electricity, stays cool beside equipment and seldom needs a ladder trip. CVG sits at or under freezing roughly 100 nights each year per NOAA normals, so for an unheated bay we only hang cold-rated models, and around 4000K keeps plates and tools easy to see. When a light quits, check a fresh bulb, the switch and the breaker first, and if the bay needs more than that, we plan the lighting around your uses, wiring and spacing and finish with a code test.',
       },
       {
         title: 'Garage Lighting Layouts in Batavia',
-        body: 'A home gym wants light across the floor and in front of the mirror, and a shop wants it at the bench and the saw. Several fixtures spread out serve both far better than one stronger one in the middle. We place them so your shadow never lands where you are lifting or cutting, and light the walls where plates or tools hang. Even light also shows cords, dropped plates and the step to the kitchen, so there are fewer trips. Plan on a few hours for most installs.',
+        body: 'A home gym wants light across the floor and in front of the mirror, and a shop wants it at the bench and the saw. Several fixtures spread out serve both far better than one stronger one in the middle. We place them so your shadow never lands where you are lifting or cutting, and light the walls where plates or tools hang. Even light also shows cords, dropped plates and the step to the kitchen, so there are fewer trips. For all that planning, the install itself is short: plan on a few hours for most.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Batavia',
@@ -44,7 +44,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting cost in Batavia?',
-        a: 'Count of fixtures, where they mount, the wire run and whether a gym or shop calls for a separate circuit. Once we have stood in the garage, you get a single flat figure, and nothing happens without your go-ahead. Financing is open to qualifying homeowners.',
+        a: 'The price depends on the count of fixtures, where they mount, the wire run and whether a gym or shop calls for a separate circuit. Once we have stood in the garage and seen those things, you get a single flat figure, and nothing happens without your go-ahead. Financing is open to qualifying homeowners.',
       },
       {
         q: 'How long is a garage lighting install in Batavia?',

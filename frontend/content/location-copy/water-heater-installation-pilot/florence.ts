@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'Houses in Florence lean toward the 1960s and 1970s. Census figures put the median home at 1972, so a replacement here is usually a same-spot swap in a garage, utility room or basement, with a flue that only needs checking and maybe a stiff old shutoff to change. Renters hold 51.2% of households, and the apartment and condo buildings mostly give each unit its own closet tank. A failed element can be fixed instead, and we’ll tell you. Price is settled first.',
   emergencyParagraph:
-    'Puddle under the tank: spin the cold valve on top shut, then kill the gas or the breaker. Gas smell: leave, hands off switches and the pilot, and ring the gas company from the lawn. Carbon monoxide alarm: everybody outside first. Babies, older relatives and anyone ill get priority; most tanks are swapped same day, weekends included.',
+    'If there’s a puddle under the tank in Florence, spin the cold valve on top shut, then turn off the gas or the breaker. If you smell gas, leave, keep your hands off switches and the pilot, and ring the gas company from the lawn. If the carbon monoxide alarm sounds, everybody goes outside first. Homes with babies, older relatives or anyone ill get priority, and most tanks are swapped the same day, weekends included.',
   commonIntro:
     'Here’s what usually tells us a tank in Florence is finished:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Florence',
-        body: 'Tell us who’s in the house and when the hot water rush hits, and we’ll size from there rather than from the sticker. Gas and electric are both common in Florence, and the new heater stays on whichever the house already uses. Gas jobs get a look at the flue and the gas line; electric jobs, the wiring and the breaker. A closet unit almost always goes back in the same spot. Permits are our job where the work calls for one, and the old tank rides away on our truck. Tankless comes up only where the space and the habits suit it.',
+        body: 'Tell us who’s in the house and when the hot water rush hits, and we’ll size from there rather than from the sticker. Gas and electric are both common in Florence, and the new heater stays on whichever the house already uses, which decides what else we check: gas jobs get a look at the flue and the gas line, electric jobs the wiring and the breaker. A closet unit almost always goes back in the same spot. Tankless comes up only where the space and the habits suit it. Permits are our job where the work calls for one, and the old tank rides away on our truck.',
       },
       {
         title: 'Financing a New Water Heater in Florence',
-        body: 'A dead tank in Florence shouldn’t wait a week for the budget. Financing is an option, credit gets decided instantly on approval, and an early payoff carries no penalty. The flat-rate figure is fixed and agreed before any work. Landlords with several apartments can roll the tanks into one plan and replace them unit by unit, starting with whichever one is leaking.',
+        body: 'A dead tank in Florence shouldn’t wait a week for the budget, and financing is there so it doesn’t have to: credit gets decided instantly on approval, and an early payoff carries no penalty. Financed or not, the flat-rate figure is fixed and agreed before any work. Landlords with several apartments can roll the tanks into one plan and replace them unit by unit, starting with whichever one is leaking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Water Heater Installation',
     whyParagraph:
-      'Garage tanks under 1970s houses and closet heaters in apartment complexes make up most of our work in Florence. Licensed and insured technicians, background checks on everyone we employ, and a price that’s approved before we start.',
+      'Garage tanks under 1970s houses and closet heaters in apartment complexes make up most of our work in Florence. The technicians who do it are licensed and insured, everyone we employ has passed a background check, and the price is approved before we start.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Florence?',

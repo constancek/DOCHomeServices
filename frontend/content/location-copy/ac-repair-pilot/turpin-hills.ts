@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Turpin Hills AC call is at an owner-occupied detached house with a gas furnace in the basement and a condenser out back. Most homes went up between the 1960s and the 1990s, and Census figures put the typical one at 1977, so the condenser is usually a replacement joined to the original ductwork and copper lines. Old joints leak and coils clog with years of dust. Anderson Township handles zoning, and we pull the permit. We find the failure and settle the cost with you before any work.',
+    'Nearly every AC call in Turpin Hills is at an owner-occupied detached house with a gas furnace in the basement and a condenser out back. Most homes went up between the 1960s and the 1990s, and Census figures put the typical one at 1977, so the condenser is usually a replacement joined to the original ductwork and copper lines. That pairing is where trouble tends to start, since old joints leak and coils clog with years of dust. Anderson Township handles zoning, and we pull the permit. We find the failure and settle the cost with you before any work.',
   emergencyParagraph:
-    'A Turpin Hills two-story or split-level loses its comfort upstairs first when the AC stops, and retirees and young kids feel that heat soonest. Cincinnati logs 21 days in an average year at 90 or hotter, National Weather Service records show. Our technicians fix split systems and heat pumps here, usually the day you call, Saturdays and Sundays included.',
+    'When the AC stops in a two-story or split-level in Turpin Hills, the upstairs loses its comfort first, and retirees and young kids feel that heat soonest. It happens often enough here, as Cincinnati logs 21 days in an average year at 90 or hotter, National Weather Service records show. Our technicians fix split systems and heat pumps here, usually the day you call, Saturdays and Sundays included.',
   commonIntro:
     'Most Turpin Hills homes are 1960s to 1990s houses with a basement gas furnace and an outdoor condenser. The repairs we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-cool calls end with a filter. Put a fresh one in the furnace, confirm cool mode on the thermostat, and flip a tripped AC breaker back once. If cold air returns, save your money. In a finished lower level, make sure the condensate pump is plugged in and its tube is clear. Phone us if the condenser fan won’t spin, the breaker keeps tripping, or frost creeps along the refrigerant line. Our technician inspects the furnace, coil and condenser, tells you what failed, and quotes a fixed price for your okay. We then take temperatures at the supply vents.',
+        body: 'Plenty of no-cool calls in Turpin Hills end with a filter. Put a fresh one in the furnace, confirm cool mode on the thermostat, and flip a tripped AC breaker back once. If cold air returns, save your money. In a finished lower level, also make sure the condensate pump is plugged in and its tube is clear. Phone us if the condenser fan won’t spin, the breaker keeps tripping or frost creeps along the refrigerant line. Our technician inspects the furnace, coil and condenser, tells you what failed and quotes a fixed price for your okay, then takes temperatures at the supply vents once the repair is done.',
       },
       {
         title: 'Repair or Replace Your AC in Turpin Hills?',
-        body: 'Trust the manufacture date stamped on the outdoor unit over the year the house went up. A 1972 Turpin Hills house could have a 2019 outdoor unit that just needs one part. Once equipment passes about 12 years and the compressor dies, or the coil above the furnace leaks for a second time, replacement usually wins. Size any new system to the ducts already in the walls instead of copying the old tonnage, because too much capacity on 1970s ductwork short-cycles. Permit filing on a replacement is ours. Until you decide, a dirty condenser or a refrigerant leak makes every cooling cycle drag, and July’s electric bill reflects it.',
+        body: 'Trust the manufacture date stamped on the outdoor unit over the year the house went up. A house in Turpin Hills built in 1972 could have a 2019 outdoor unit that just needs one part. Once equipment passes about 12 years and the compressor dies, or the coil above the furnace leaks for a second time, replacement usually wins. Size any new system to the ducts already in the walls instead of copying the old tonnage, because too much capacity on 1970s ductwork short-cycles, and the permit filing on a replacement is ours. Whichever way you lean, a dirty condenser or a refrigerant leak makes every cooling cycle drag until you decide, and July’s electric bill reflects it.',
       },
     ],
     whyTitle: 'Why Turpin Hills Homeowners Call Us',
@@ -50,7 +50,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'Why does my Turpin Hills AC blow warm air?',
-        a: 'Check the furnace filter, the thermostat mode and the AC breaker first. If all three are fine, a failed capacitor, a stalled condenser fan or low refrigerant from a leak are the usual causes in Turpin Hills homes. A coil frozen over the furnace can also block air. We test before quoting.',
+        a: 'Check the furnace filter, the thermostat mode and the AC breaker first. If all three are fine, a failed capacitor, a stalled condenser fan or low refrigerant from a leak are the usual causes in homes in Turpin Hills. A coil frozen over the furnace can also block air. We test before quoting.',
       },
     ],
   },

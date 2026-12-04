@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in West Price Hill',
-        body: 'Plenty of spas in West Price Hill sit on a deck built out over a sloping yard, or on a small patio by the back door. Conduit and fittings rated for outdoor use keep moisture out from the first freeze to the hottest week of summer. The off switch is placed in view of the tub, a few paces from it. Nearby metal is bonded, and the city’s inspector looks the install over.',
+        body: 'Plenty of spas in West Price Hill sit on a deck built out over a sloping yard, or on a small patio by the back door, and both spots take weather all year. Conduit and fittings rated for outdoor use keep moisture out from the first freeze to the hottest week of summer. For safety, the off switch is placed in view of the tub, a few paces from it, and nearby metal is bonded. When we finish, the city’s inspector looks the install over.',
       },
     ],
     whyTitle: 'Why Hillside Owners in West Price Hill Choose Us for Hot Tub Wiring',

@@ -4,13 +4,13 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'In Loveland Park, backups split by the age of the house. Some homes sit on the narrow riverside lots the Enquirer handed out with subscriptions in the 1920s, and there roots in clay joints are the usual story. Most houses are newer, with a median build year of 1990, per Census figures, and grease or a sagging run is likelier in those. Almost every home is detached, so a clog stays in one family’s pipe. We name the cause on camera and price it in writing before touching anything.',
   emergencyParagraph:
-    'Anything welling out of a shower or floor drain during a backup is raw sewage, so shut that door on toddlers and animals. Skip dishes, showers and laundry for now. Should it keep climbing with the shutoff easy to reach, turn the water off at the main. Sewer emergencies around here usually get a plumber that day, weekend or not.',
+    'Anything welling out of a shower or floor drain during a backup is raw sewage, so shut that door on toddlers and animals. Every dish load, shower or wash adds to what comes up, so skip them for now. Should it keep climbing and the shutoff is easy to reach, turn the water off at the main. Sewer emergencies around here usually get a plumber that day, weekend or not.',
   commonIntro:
     'The age of the house changes which warning shows up first in Loveland Park, but these are the ones we get called about.',
   localFaqs: [
     {
       q: 'Why do older and newer houses back up for different reasons in Loveland Park?',
-      a: 'Lines laid early in the last century were usually clay or cast iron in short lengths, and every joint gives roots a door. Pipe from the building boom since the 1980s has fewer seams, so kitchen grease or a settled low spot tends to be what closes it. Footage settles which.',
+      a: 'Lines laid early in the last century were usually clay or cast iron in short lengths, and every joint gives roots a door. Pipe from the building boom since the 1980s has fewer seams, so kitchen grease or a settled low spot tends to be what closes it. Camera footage of the line settles which of those you’re dealing with.',
     },
     {
       q: 'Could the clog be in the public sewer instead of my pipe in Loveland Park?',
@@ -41,7 +41,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Loveland Park',
-        body: 'Snaking punches a hole through roots or fat and leaves most of the blockage stuck to the pipe wall, and it does nothing at all to a sag. So the same line closes again on about the same timetable. Homeowners in Loveland Park who keep scheduling the snake for one line are paying again and again for an answer nobody gave them. The camera gives it.',
+        body: 'Snaking punches a hole through roots or fat and leaves most of the blockage stuck to the pipe wall, and it does nothing at all to a sag. So the same line closes again on about the same timetable. Homeowners in Loveland Park who keep scheduling the snake for one line are paying again and again for an answer nobody gave them, which is what is actually wrong inside that pipe. A camera run gives that answer, showing whether it is roots, fat or a low spot before anyone picks a fix.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Sewer Backup Repair',

@@ -35,12 +35,12 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Cold Spring',
-        body: 'Homeowners in Cold Spring can pay for a ductless system in parts, because we offer financing. You hear yes or no on credit before we leave the table, and clearing the balance early costs nothing extra. You sign off on one flat figure first, and that figure is what gets financed. It works for one head above the garage or several heads spread through a finished lower level.',
+        body: 'Homeowners in Cold Spring can pay for a ductless system in parts, because we offer financing. You sign off on one flat figure first, and that figure is what gets financed, whether it covers one head above the garage or several heads spread through a finished lower level. You hear yes or no on credit before we leave the table, and clearing the balance early costs nothing extra.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Before we sell a head, we look over the ducts, and each head is sized to its own room. Every technician is licensed, insured, background-checked and drug-tested, and the same family has owned the business since 1993.',
+      'Before we sell a head, we look over the ducts, and each head we do install is sized to its own room. Every technician is licensed, insured, background-checked and drug-tested, and the same family has owned the business since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Cold Spring?',

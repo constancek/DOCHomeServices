@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'In Sayler Park, half the housing dates from 1939 or earlier, by Census figures, and most is owner-occupied, on streets climbing from River Road toward the hills. Plenty of these houses went from fuses to a modest breaker box long ago, and that box is often out of spare slots now. Meanwhile the furnace, condenser and kitchen got replaced with board-driven equipment that a surge can ruin. First we open the box. If outlet strips are enough, we’ll admit it, and you approve the price before we start.',
+    'In Sayler Park, half the housing dates from 1939 or earlier, by Census figures, and most is owner-occupied, on streets climbing from River Road toward the hills. Plenty of these houses went from fuses to a modest breaker box long ago, and that box is often out of spare slots now. Meanwhile the furnace, condenser and kitchen got replaced with board-driven equipment that a surge can ruin. So the first step is opening the box to see what room it has left. If outlet strips are enough, we’ll admit it, and you approve the price before we start.',
   commonIntro:
     'These four signs come up most when owners ask us about a protector for a house in Sayler Park.',
   localFaqs: [
     {
       q: 'A storm killed the television and the modem together in Sayler Park. Would a panel protector have helped?',
-      a: 'Possibly. When both die at once, the surge often arrived over the electric service, and that is exactly where a panel device works. But if it travelled in on the coax or the internet cable, nothing at the panel would have changed the outcome. We trace how each one was connected before recommending anything, and sometimes strips win.',
+      a: 'Possibly. When both die at once, the surge often arrived over the electric service, and that is exactly where a panel device works. But if it traveled in on the coax or the internet cable, nothing at the panel would have changed the outcome. We trace how each one was connected before recommending anything, and sometimes strips win.',
     },
     {
       q: 'How many surge devices does a two-family house with separate panels need in Sayler Park?',
-      a: 'One per panel, since each protects only the circuits it feeds. An owner renting out the second unit is bound by Ohio law, ORC 5321.04 (A)(4), to keep supplied electrical fixtures in good and safe working order. Each side gets its own flat quote, so you can do one now and one later.',
+      a: 'One per panel, since each protects only the circuits it feeds. If you rent out the second unit, its panel is your concern as owner too, because Ohio law, ORC 5321.04 (A)(4), binds you to keep supplied electrical fixtures in good and safe working order. Each side gets its own flat quote, so you can do one now and one later.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Sayler Park',
-        body: 'No protector goes in until we find an unused slot and a mounting position the manufacturer accepts. A breaker box that is packed or falling apart comes first, maybe through an electrical panel replacement, and only if you say yes. Code governs the wiring. Inside city limits, electrical permits go through Inspection Bureau, Inc. (IBI) for review and inspection, and we line both up for you.',
+        body: 'No protector goes in until we find an unused slot and a mounting position the manufacturer accepts. If the breaker box is packed or falling apart, that has to be dealt with first, maybe through an electrical panel replacement, and only if you say yes. From there, code governs the wiring. Inside city limits, electrical permits go through Inspection Bureau, Inc. (IBI) for review and inspection, and we line both up for you.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'Can one surge protector at the panel guard all of our electronics?',
-        a: 'Not entirely. Its strength is surges that come down the electric service from outside, the events that can wreck several appliances in one go. A spike born inside the house, from a compressor or motor on the same circuit, gets by more often, and coax and ethernet wiring are outside its reach. Pair it with strips.',
+        a: 'Not entirely. Its strength is surges that come down the electric service from outside, the events that can wreck several appliances in one go. A spike born inside the house, from a compressor or motor on the same circuit, gets by more often, and coax and ethernet wiring are outside its reach, so pair it with strips at the electronics themselves.',
       },
       {
         q: 'Why does a panel surge protector need a licensed electrician?',

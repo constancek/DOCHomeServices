@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'LED work in Forest Park often begins with a living room that never had enough light. Warner-Kanter opened the first homes here in 1956, and Census figures date the middle house to 1969, so most are ranches and split-levels from an era when a lamp in the corner and one hall globe were considered plenty. About a quarter of homes are in apartment complexes, and close to half of households rent. We test the fixtures, dimmers and wiring, and settle a flat price first.',
+    'LED work in Forest Park often begins with a living room that never had enough light. Warner-Kanter opened the first homes here in 1956, and Census figures date the middle house to 1969, so most are ranches and split-levels from an era when a lamp in the corner and one hall globe were considered plenty. About a quarter of homes are in apartment complexes, and close to half of households rent, so in many units the owner or manager books the work. Whoever calls, we test the fixtures, dimmers and wiring, and settle a flat price first.',
   commonIntro:
     'Across the planned 1960s streets of Forest Park, LED upgrades usually begin with one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Forest Park',
-        body: 'Ranches and split-levels from the late 1950s and 1960s were lit for incandescent lamps, and it shows in rooms here with a bright circle beside the sofa and dusk everywhere else. LED gives several ways out. Ceiling downlights spread an even wash, bars under the cabinets put light on the counters, and accent tape glows along a bookcase or cabinet top. Because the chip makes light without heating a wire, it draws far less power and rarely needs replacing. We study the room, choose fixture types and positions, plan the cable runs, mount everything, check brightness and confirm code compliance.',
+        body: 'Ranches and split-levels from the late 1950s and 1960s were lit for incandescent lamps, and it shows in rooms here with a bright circle beside the sofa and dusk everywhere else. LED fixes that in several ways, depending on where the room falls short. Ceiling downlights spread an even wash across the floor, bars under the cabinets put light on the counters where the work happens, and accent tape glows along a bookcase or cabinet top to lift the corners the old lamp never reached. Because the chip makes light without heating a wire, it draws far less power and rarely needs replacing, which counts once a room has several fixtures instead of one. Our part is to study the room, choose fixture types and positions, plan the cable runs, mount everything, check brightness and confirm code compliance.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Forest Park',
-        body: 'Original slide dimmers still sit on the walls of many houses here, and they explain most of the flicker and hum people notice after switching bulbs. They were built to rein in heavy incandescent loads, and a dimmer rated for LED settles things quickly. A lower-level family room or a kitchen getting cabinet bars may need more, such as a new feed, ceiling cans or a separate circuit. Older toggles and fixture leads get updated to current code as we work. Inspection Bureau, Inc. (IBI) handles electrical permits in Forest Park, and you approve the wiring cost before anything starts.',
+        body: 'Original slide dimmers still sit on the walls of many houses here, and they explain most of the flicker and hum people notice after switching bulbs. They were built to rein in heavy incandescent loads, and a dimmer rated for LED settles things quickly. A lower-level family room or a kitchen getting cabinet bars may need more, such as a new feed, ceiling cans or a separate circuit, and older toggles and fixture leads get updated to current code as we work. Inspection Bureau, Inc. (IBI) handles electrical permits in Forest Park, and whatever the scope, you approve the wiring cost before anything starts.',
       },
       {
         title: 'LED Color Temperature by Room in Forest Park',
-        body: 'Living rooms and bedrooms want an amber tone, and around 2700K is what most people picture when a room feels relaxed at night. A split-level family room downstairs can run a little brighter. Kitchens get crisp counter light from lamps with good color rendering so food looks fresh, and garages take cool light for the workbench. A dimmer lets the same living room handle a ball game and a movie.',
+        body: 'Living rooms and bedrooms want an amber tone, and around 2700K is what most people picture when a room feels relaxed at night. A split-level family room downstairs can run a little brighter than the rooms above it. Kitchens call for something crisper, so lamps with good color rendering give clean counter light and food looks fresh, and garages take cool light for the workbench. For a room that does more than one job, a dimmer lets the same living room handle a ball game and a movie.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for LED Lighting',

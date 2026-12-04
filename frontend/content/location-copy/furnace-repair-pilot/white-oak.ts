@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'White Oak furnaces are mostly gas, and many sit in the basements of houses put up between the 1940s and 1970s. Census figures put 66.8% of homes on gas heat and most of the rest on electric. Half the homes here were built before 1968, so the furnace is rarely the original, but the ducts and chimney flue it connects to may be. We look at how the newer furnace fits that older venting as well as the part that failed, and you get the price before any work starts.',
+    'Furnaces in White Oak are mostly gas, and many sit in the basements of houses put up between the 1940s and 1970s. Census figures put 66.8% of homes on gas heat and most of the rest on electric. Half the homes here were built before 1968, so the furnace is rarely the original, but the ducts and chimney flue it connects to may be. That mismatch is part of every repair: we look at how the newer furnace fits that older venting as well as the part that failed, and you get the price before any work starts.',
   emergencyParagraph:
     'January nights in Cincinnati drop to about 23 degrees on average, per NOAA normals at CVG, and an older house gives up its heat fast at that temperature. Get infants, older family members and anyone who is sick somewhere warm first. We repair gas and electric furnaces, with same-day service on most calls, Saturdays and Sundays included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'If you smell gas, skip all of this: leave, don’t touch switches, and call the gas company from outside. Otherwise, run through the basics. The thermostat should be on heat with fresh batteries, and the power switch near the furnace and its breaker should both be on. Replace the filter if you can’t see light through it, and seat the front panel, since a loose door holds a safety switch open. Heat back on means you can skip the visit. Call us for burners that won’t light, a lingering burning smell or a blower that won’t stop. We find the cause, quote it, repair it and test the heat.',
+        body: 'If you smell gas, skip all of this: leave, don’t touch switches, and call the gas company from outside. Otherwise, run through the basics. The thermostat should be on heat with fresh batteries, and the power switch near the furnace and its breaker should both be on. Replace the filter if you can’t see light through it, and seat the front panel, since a loose door holds a safety switch open. If the heat comes back on after that, you can skip the visit. If it doesn’t, or the burners won’t light, a burning smell lingers or the blower won’t stop, call us. We find the cause, quote it, repair it and test the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in White Oak?',
-        body: 'Judge the furnace by its own age and condition. A White Oak house from the 1950s may be on its third furnace, so the house tells you little. A new igniter, pressure switch or blower motor is a fair repair on a furnace that’s otherwise sound. A cracked heat exchanger can let carbon monoxide into the living space, so that furnace stays off until it’s replaced. If repairs come every winter, the money is better spent on new equipment, and we take care of the permit. On electric heat, watch your Duke Energy Ohio bill: a furnace with a weak element runs longer to keep up.',
+        body: 'Judge the furnace by its own age and condition. A White Oak house from the 1950s may be on its third furnace, so the house tells you little. A new igniter, pressure switch or blower motor is a fair repair on a furnace that’s otherwise sound. A cracked heat exchanger can let carbon monoxide into the living space, so that furnace stays off until it’s replaced. If repairs come every winter, the money is better spent on new equipment, and we take care of the permit. On electric heat, your Duke Energy Ohio bill gives early warning, because a furnace with a weak element runs longer to keep up.',
       },
     ],
     whyTitle: 'Why White Oak Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Why is my White Oak furnace running but the air is cold?',
-        a: 'A fan left on at the thermostat moves unheated air, so set it to auto. A badly clogged filter can trip the high-limit switch and shut the burners off while the blower keeps going. If those aren’t it, the igniter or flame sensor is a likely cause, and that’s our job.',
+        a: 'Start with the thermostat, because a fan left on there moves unheated air, so set it to auto. A badly clogged filter is the next suspect, since it can trip the high-limit switch and shut the burners off while the blower keeps going. If neither of those is it, the igniter or flame sensor is a likely cause, and that’s our job.',
       },
     ],
   },

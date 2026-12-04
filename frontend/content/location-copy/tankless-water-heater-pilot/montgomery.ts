@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'Owners live in 90.1% of homes in Montgomery, per Census figures, and the median house was built in 1976. For a tankless unit, those houses usually offer a basement or garage wall and a short vent route out. What tends to add cost is the gas pipe, which often must be upsized to feed the unit, and the city building permit that gas work needs. Both are in the price you approve before we begin.',
   emergencyParagraph:
-    'Leaking unit: close the cold valve under it, then gas or breaker. Gas smell: leave the house, touch no switches, and call Duke Energy or 911 from outside. Carbon monoxide alarm: everyone out first. Babies, older relatives and anyone ill feel a loss of hot water most. Same-day visits on most calls, weekends included.',
+    'If the unit is leaking, close the cold valve under it, then shut off the gas or the breaker. If you smell gas, leave the house, touch no switches, and call Duke Energy or 911 from outside, and if a carbon monoxide alarm sounds, get everyone out first. Losing hot water is hardest on babies, older relatives and anyone ill, so we make same-day visits on most calls, weekends included.',
   commonIntro:
     'In Montgomery, a tankless call usually starts with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Montgomery',
-        body: 'Water passes a burner on its way to the tap, so a house full of teenagers doesn’t drain it, and the heater hangs on a wall. In a 1970s house here we count the fixtures in use at once, check whether the gas pipe can feed the unit, and find a new vent exit, because the furnace flue can’t be shared. That gas work goes on a city building permit. If your tank works and hot water rarely runs short, keep it; we’ll tell you. Financing is available, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'A tankless heater warms water as it passes a burner on its way to the tap, so a house full of teenagers doesn’t drain it, and the heater hangs on a wall. Fitting one in a 1970s house here in Montgomery takes some checking: we count the fixtures in use at once, check whether the gas pipe can feed the unit, and find a new vent exit, because the furnace flue can’t be shared. That gas work goes on a city building permit. If your tank works and hot water rarely runs short, keep it; we’ll tell you. For owners who do switch, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Montgomery, and When You Don’t Need It',
-        body: 'Some calls end at the first check. Find the gas cock and make sure it’s on, or the breaker for an electric heater. Gas units still need current, so look at the receptacle or GFCI and any recent outage. Grit in the intake screen rinses out. Turn the faucet up, as a trickle may be too little demand to light the burner, and a few seconds of cold between uses is normal. Ring us when a code keeps returning, water turns lukewarm or swings, the heater quits mid-shower, it won’t light, scale builds or water drips. We price a repair and a replacement for your unit.',
+        body: 'Some calls end at the first check, so start by finding the gas cock and making sure it’s on, or the breaker for an electric heater. Gas units still need current, which puts the receptacle or GFCI and any recent outage on the list too. Grit in the intake screen rinses out. A trickle at the faucet may be too little demand to light the burner, so turn it up, and expect a few seconds of cold between uses, which is normal. When a code keeps returning, water turns lukewarm or swings, the heater quits mid-shower, it won’t light, scale builds or water drips, ring us, and we price a repair and a replacement for your unit.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Montgomery',
@@ -42,11 +42,11 @@ export const montgomery: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Nearly all our tankless work in Montgomery is in houses their owners live in, built between the 1950s and 1970s, where the gas pipe and vent shape the job. Family owned since 1993, licensed and insured.',
+      'Nearly all our tankless work in Montgomery is in owner-occupied houses built between the 1950s and 1970s, where the existing gas pipe and vent shape how the job goes. We have handled that kind of install as a family owned company since 1993, licensed and insured throughout.',
     sharedFaqs: [
       {
         q: 'What will tankless work cost in Montgomery?',
-        a: 'Expect one flat rate, approved before we begin. Gas or electric, whether the gas pipe needs upsizing, the vent route and the mounting wall set it. A basement beside an outside wall is simpler than an interior closet. Repairs are priced by the fault we find.',
+        a: 'Expect one flat rate, approved before we begin. What sets it is whether the unit is gas or electric, whether the gas pipe needs upsizing, the vent route and the mounting wall, so a basement beside an outside wall is simpler than an interior closet where the vent has farther to travel. Repairs are priced a different way, by the fault we find.',
       },
       {
         q: 'Is tankless worth it in a house like ours?',

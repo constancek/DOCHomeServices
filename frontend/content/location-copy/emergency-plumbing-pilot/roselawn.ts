@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'On Reading Road and the streets branching off it, a plumbing problem seldom stays in a single apartment in Roselawn. Nearly a third of homes are in small buildings of a few units, and close to two in three households rent, so a choked shared drain affects several families together. Most of the housing dates from the postwar decades. Tenants should phone management and close the fixture valve. Owners and managers get the damage contained first and approve the price before we repair.',
+    'On Reading Road and the streets branching off it, a plumbing problem seldom stays in a single apartment in Roselawn. Most of the housing dates from the postwar decades, nearly a third of homes are in small buildings of a few units, and close to two in three households rent, so a choked shared drain affects several families together. When it happens, tenants should phone management and close the fixture valve, while owners and managers get the damage contained first and approve the price before we repair.',
   emergencyParagraph:
-    'A supply line snapping above a finished room, or sewage creeping into a tub the kids use, piles on damage hour by hour. NOAA normals list about 100 freezing nights for greater Cincinnati, plenty of chances for an exposed pipe to crack. Most homes in Roselawn have a plumber there that same day, weekend calls included.',
+    'A supply line snapping above a finished room, or sewage creeping into a tub the kids use, piles on damage hour by hour. Winter makes those breaks more likely, since NOAA normals list about 100 freezing nights for greater Cincinnati, plenty of chances for an exposed pipe to crack. When it happens, most homes in Roselawn have a plumber there that same day, weekend calls included.',
   commonIntro:
     'Small apartment buildings, mid-century houses and a high share of renters along the Reading Road corridor shape the plumbing emergencies we see in Roselawn.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Roselawn',
-        body: 'In the small apartment buildings here, shared drains are the weak point. A clog in the stack drives sewage up through the lowest tub or floor drain, and when every fixture in the building turns sluggish together, the main line is blocked. We rod it open, and if it plugs again we scope it with a camera. A heater weeping from the tank or a unit stuck with cold taps gets repaired, or a new tank or tankless heater goes in before we leave. Toilets that won’t shut off and pressure sagging across the building round out the work. Safety leads, and the lasting repair follows.',
+        body: 'In the small apartment buildings here, shared drains are the weak point. A clog in the stack drives sewage up through the lowest tub or floor drain, and when every fixture in the building turns sluggish together, the main line is blocked. We rod it open, and if it plugs again we scope it with a camera. A heater weeping from the tank or a unit stuck with cold taps gets repaired, or a new tank or tankless heater goes in before we leave. Toilets that won’t shut off and pressure sagging across the building round out the work. Whatever the call, we make the building safe first and then put in the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Roselawn',
-        body: 'Close the building shutoff where water enters, generally near the meter. Renters can turn the valve beneath the sink or behind the toilet and ring the manager, who can reach the main. Don’t use fixtures that are backing up, and keep kids and pets away from sewage entirely. Should a gas odor reach you, walk outside and phone the gas utility or 911 from there. We stay connected by phone until help arrives.',
+        body: 'Close the building shutoff where water enters, generally near the meter, to stop the flow. Renters who can’t get to it can turn the valve beneath the sink or behind the toilet and ring the manager, who can reach the main. While you wait, don’t use fixtures that are backing up, and keep kids and pets away from sewage entirely. Should a gas odor reach you, walk outside and phone the gas utility or 911 from there. We stay connected by phone until help arrives.',
       },
     ],
     whyTitle: 'Why Landlords, Managers and Homeowners in Roselawn Call Us for Emergency Plumbing',

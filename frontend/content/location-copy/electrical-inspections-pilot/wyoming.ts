@@ -35,7 +35,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Wyoming?',
-        body: 'The findings settle it, not the decade. A neutral that has worked loose, a breaker that won’t latch, or a bath outlet missing GFCI protection we simply fix. A 1950s panel without the room or amperage for a car charger is a swap. When cloth or knob-and-tube wire still feeds most rooms of an older house near the Village, you see two numbers side by side: a full rewire and the spot repairs. IBI signs off anything permitted. Duke Energy Ohio is responsible up to the meter; we start at the meter base. Who does the repairs is your call.',
+        body: 'The findings settle it, not the decade. A neutral that has worked loose, a breaker that won’t latch, or a bath outlet missing GFCI protection we simply fix, and a 1950s panel without the room or amperage for a car charger is a swap. When cloth or knob-and-tube wire still feeds most rooms of an older house near the Village, you see two numbers side by side: a full rewire and the spot repairs. Anything permitted gets signed off by IBI. Our work starts at the meter base, since Duke Energy Ohio is responsible up to the meter, and who does the repairs is your call.',
       },
     ],
     whyTitle: 'Why Wyoming Homeowners Call Us',

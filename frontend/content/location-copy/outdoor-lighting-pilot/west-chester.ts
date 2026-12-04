@@ -35,7 +35,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in West Chester',
-        body: 'Cable buried in a yard here sees rain, snow and January lows near 23°F in NOAA normals, so it is outdoor-rated, sealed at every joint and GFCI-protected. A deck circuit, a switch inside the house or a long run under the lawn is priced before work starts. Butler County Building and Zoning enforces electrical code in the township, and we file there when a permit applies. Transformer and load are matched so every light glows alike.',
+        body: 'Cable buried in a yard here sees rain, snow and January lows near 23°F in NOAA normals, so it is outdoor-rated, sealed at every joint and GFCI-protected. Transformer and load are matched so every light glows alike. A deck circuit, a switch inside the house or a long run under the lawn is priced before work starts, and since Butler County Building and Zoning enforces electrical code in the township, we file there when a permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'Should yard lighting in West Chester run on low-voltage?',
-        a: 'Almost always. Lights aimed at ground, paths and planting run low-voltage from a 12-volt transformer, cheaper to operate and safer to work around than line-voltage. Lanterns on the house itself, like entry and security fixtures, stay on household current.',
+        a: 'Almost always. Lights aimed at ground, paths and planting run low-voltage from a 12-volt transformer, which makes them cheaper to operate and safer to work around than line-voltage. Lanterns on the house itself, like entry and security fixtures, are the exception and stay on household current.',
       },
     ],
   },

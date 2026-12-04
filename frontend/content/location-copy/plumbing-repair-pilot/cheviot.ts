@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'In Cheviot, most visits are for a tank that hisses back to life between flushes, a kitchen spout that drips till morning, or a tub handle that turns and turns without shutting off. Going by Census counts, the typical house dates from 1946 and nearly half were up by 1939, so each owner has swapped a part here and there. Almost half the households rent, often in doubles or apartment buildings. We track down the worn piece, name a set price, and wait for your yes.',
   emergencyParagraph:
-    'If a supply line splits under a sink or a toilet overflows on the upper floor of a two-family house, the water lands in the ceiling of the downstairs unit and keeps spreading each hour. Turn off the main. An older relative can slip on a wet floor. We get to most the same day, weekends too.',
+    'If a supply line splits under a sink or a toilet overflows on the upper floor of a two-family house, the water lands in the ceiling of the downstairs unit and keeps spreading each hour. Turn off the main to stop it, and keep everyone off the wet floor, where an older relative can easily slip. We get to most of these the same day, weekends too.',
   commonIntro:
     'Owners and landlords in Cheviot usually reach for the phone over one of these four.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Cheviot',
-        body: 'A single faucet in Cheviot that slows to a dribble usually has grit packed in its aerator, so unscrew and rinse it. When every tap dribbles, the line bringing water into the house is giving out, and that is larger work. A basin that backs up every few weeks has a tired trap or a snag deeper along. Knowing which comes first, then pressure gets balanced and the fix sticks.',
+        body: 'A single faucet in Cheviot that slows to a dribble usually has grit packed in its aerator, so unscrew and rinse it. When every tap dribbles, the line bringing water into the house is giving out, and that is larger work. A basin that backs up every few weeks is a different problem again, with a tired trap or a snag deeper along. We work out which of these you have first, then balance the pressure so the fix sticks.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Plumbing Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Around Chester Road and the side streets off Reading Road in Sharonville, the usual request is a deck or patio behind a 1970s or 1980s house that nobody can use after dark. The Census median home is 1974, and about half the homes are detached houses, the rest mostly apartments whose owners look after the grounds. Our work here is for houses, townhouses and the people who own them. Builder lamps by the doors rarely reach the walk. We tour the yard, test the circuit and quote before trenching.',
+    'Around Chester Road and the side streets off Reading Road in Sharonville, the usual request is a deck or patio behind a 1970s or 1980s house that nobody can use after dark. The Census median home is 1974, and about half the homes are detached houses, the rest mostly apartments whose owners look after the grounds, so our work here is for houses, townhouses and the people who own them. On those lots, the builder lamps by the doors rarely reach the walk, let alone the patio. We tour the yard, test the circuit and quote before trenching.',
   commonIntro:
     'Split between 1970s and 1980s houses, townhouses and apartment complexes, the city has plenty of decks and patios waiting for light. Here is what owners mention.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Sharonville',
-        body: 'Most houses in Sharonville have line-voltage lamps by the doors and garage, so upgrading those is a common start. The deck and yard get low-voltage lighting from a 12-volt transformer, with post-cap and under-rail lights on the deck, path lights along the walk and uplights in the trees. A fixture built for a dry hallway gives up quickly on an exposed deck post, so we only use wet-location models. LED is standard and uses less electricity. If a lamp stops working, check the switch, the breaker and the photocell or timer first.',
+        body: 'Most houses in Sharonville have line-voltage lamps by the doors and garage, so upgrading those is a common start. The deck and yard get low-voltage lighting from a 12-volt transformer, with post-cap and under-rail lights on the deck, path lights along the walk and uplights in the trees. A fixture built for a dry hallway gives up quickly on an exposed deck post, so we only use wet-location models, all LED, which is standard and uses less electricity. If one of your existing lamps stops working, check the switch, the breaker and the photocell or timer first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Sharonville',
-        body: 'We plan around how you use the back of the house. The deck and patio get light where you sit, eat and grill, kept low and soft so evenings outside work. The walk, steps and driveway get even coverage so nobody trips, and a lamp at the slider and the garage side door helps deter unwanted activity. Lit beds and trees improve curb appeal. Each fixture is placed to avoid glare and blind spots. We plan on site, install and test, and most of these installs finish within one day.',
+        body: 'We plan around how you use the back of the house. The deck and patio get light where you sit, eat and grill, kept low and soft so evenings outside stay comfortable. The walk, steps and driveway get even coverage so nobody trips, and a lamp at the slider and the garage side door helps deter unwanted activity. Beyond those working areas, lit beds and trees add curb appeal. Whatever it lights, each fixture is placed to avoid glare and blind spots. We plan on site, install and test, and most of these installs finish within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Sharonville',
@@ -40,7 +40,7 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Outdoor Lighting',
     whyParagraph:
-      'We stand on your deck and walk the yard with you before planning a single light. Our licensed electricians use wet-listed fixtures and freeze-thaw cable, follow code and quote a flat price first.',
+      'We stand on your deck and walk the yard with you before planning a single light, so the plan fits how you use the space. Our licensed electricians then use wet-listed fixtures and freeze-thaw cable, follow code and quote a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'What does outdoor lighting cost for a house in Sharonville?',

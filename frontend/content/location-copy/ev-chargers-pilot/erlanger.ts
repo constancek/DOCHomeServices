@@ -12,7 +12,7 @@ export const erlanger: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Erlanger, so can I get a home charger?',
-      a: 'Yes, but your landlord has to say so in writing first, and then the owner or manager arranges our visit. Parking in a shared lot is entirely their decision. We install chargers, not lease terms. If permission is refused, the slow cord on a safe receptacle serving nothing else may still get you by.',
+      a: 'Yes, but your landlord has to say so in writing first, and then the owner or manager arranges our visit, since parking in a shared lot is entirely their decision. We install chargers, not lease terms. If permission is refused, the slow cord on a safe receptacle serving nothing else may still get you by.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Erlanger',
-        body: 'Charging turns into a background chore done overnight. Level 2 delivers energy at a rate an ordinary receptacle can’t approach, so a commute’s worth of range is back by breakfast and the car is out of action less. Utilities often bill off-peak use at lower rates, and charging at home usually undercuts public stations. You also avoid busy stations and the queue that forms at them. A professional install picks the breaker, conductor size and grounding to suit the unit, which stops overheating and keeps strain off the house. Buyers in Erlanger, as elsewhere, increasingly hope to find one.',
+        body: 'Charging turns into a background chore done overnight. Level 2 delivers energy at a rate an ordinary receptacle can’t approach, so a commute’s worth of range is back by breakfast and the car spends less time out of action. The savings come from the same habit: utilities often bill off-peak use at lower rates, charging at home usually undercuts public stations, and you skip busy stations and the queue that forms at them. What keeps it safe is the install, where a professional picks the breaker, conductor size and grounding to suit the unit, which stops overheating and keeps strain off the house. A setup like that is also something buyers in Erlanger, as elsewhere, increasingly hope to find.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Erlanger',
-        body: 'Light drivers can usually skip the electrician. Kept beside a working receptacle, a car driven modest distances can get by on the cord included with it, even though household 120-volt current puts back only a sliver of range per hour, and if that fits you, we’ll admit it. Heavy commuting, regular highway trips or an extra EV usually mean Level 2 with its own 240-volt line. See first whether the receptacle you rely on has a breaker to itself. Keep extension cords out of the setup, along with outlets that are loose, warm or worn. A car that parks on the street rarely suits a home charger.',
+        body: 'Light drivers can usually skip the electrician. Kept beside a working receptacle, a car driven modest distances can get by on the cord included with it, even though household 120-volt current puts back only a sliver of range per hour, and if that fits you, we’ll admit it. Heavy commuting, regular highway trips or an extra EV usually mean Level 2 with its own 240-volt line. If you stay on the cord, first see whether the receptacle you rely on has a breaker to itself, and keep extension cords out of the setup, along with any outlet that is loose, warm or worn, since the car will pull on it for hours at a time. A car that parks on the street rarely suits a home charger at all.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Erlanger',
-        body: 'Capacity is a calculation, whatever year the house was framed. With room available, the panel gains one breaker feeding only the charger. Without it, you’ll see a load-management price and a panel or service upgrade price side by side, and Duke Energy Kentucky handles the utility end of any service change. You choose. Our office pulls the permit and arranges the final inspection.',
+        body: 'Capacity is a calculation, whatever year the house was framed. With room available, the panel gains one breaker feeding only the charger. Without it, you’ll see a load-management price and a panel or service upgrade price side by side, and the choice between them is yours. If you pick a service change, Duke Energy Kentucky handles the utility end, while our office pulls the permit and arranges the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for EV Charger Installation',

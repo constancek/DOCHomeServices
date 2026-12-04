@@ -35,7 +35,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Montgomery',
-        body: 'You can finance ductless work in Montgomery. The lender gives an instant credit decision, and paying the balance down early costs nothing extra. Because you sign the flat price before work begins, the financed amount and the quote match to the dollar. Owners finishing a lower level or building a sunroom sometimes schedule the mini-split alongside that project and finance it as a separate line.',
+        body: 'You can finance ductless work in Montgomery. The lender gives an instant credit decision, and paying the balance down early costs nothing extra. Because you sign the flat price before work begins, the financed amount and the quote match to the dollar. That also makes it simple to pair with a bigger project: owners finishing a lower level or building a sunroom sometimes schedule the mini-split alongside that work and finance it as a separate line.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Mini-Split Installation',

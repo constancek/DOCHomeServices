@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'Lakeside Park is mostly detached houses from mid-century, with a Census median of 1964, yet about one in six homes went up in 1939 or earlier, more than in the neighboring cities sharing its ZIP code. On those older houses, the mast, its roof flashing and the cable inside can all be originals. On the mid-century ones, a limb across the wires is the likelier culprit. Either way, we go over the whole entrance and you approve the price before we start.',
   emergencyParagraph:
-    'A branch that tears the mast free, sparks at the weatherhead or a house half without power needs a call to us at once. Any line lying on the ground could be energized, so keep well back and report it to Duke Energy Kentucky. Our crew usually reaches house-side damage that same day, and weekends are no exception.',
+    'A branch that tears the mast free, sparks at the weatherhead or a house half without power needs a call to us at once. While you wait, treat any line lying on the ground as energized, keep well back and report it to Duke Energy Kentucky. Our crew usually reaches house-side damage that same day, and weekends are no exception.',
   commonIntro:
     'Older and mid-century houses both turn up these signs in Lakeside Park.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Lakeside Park',
-        body: 'In Lakeside Park, storm damage to a mast usually starts with a branch settling onto the wires. The pole is built to carry that weight and the mast isn’t, so the mast bows. Wind adds the same strain a little at a time. Bowed far enough, it pries the roof flashing open or tugs the wire bracket off the fascia, water seeps down the pipe, and the utility can’t reconnect. Homeowner’s insurance, not the utility, is where storm damage on your side goes. After branches fall, look up from the driveway to make sure the mast is plumb, the weatherhead is against the wall and the meter box is flat.',
+        body: 'In Lakeside Park, storm damage to a mast usually starts with a branch settling onto the wires. The pole is built to carry that weight and the mast isn’t, so the mast bows, and wind adds the same strain a little at a time. Bowed far enough, it pries the roof flashing open or tugs the wire bracket off the fascia, water seeps down the pipe, and the utility can’t reconnect. After branches fall, look up from the driveway to make sure the mast is plumb, the weatherhead is against the wall and the meter box is flat. If something on your side is damaged, the claim goes to homeowner’s insurance, not the utility.',
       },
       {
         title: 'The Utility’s Side and Yours in Lakeside Park',
-        body: 'Where the wires reach your house is the dividing line. Up to there, the line belongs to the utility, which also owns the meter. Past it, the pipe, weatherhead, riser, cable and meter box are yours. The utility cuts the power, we finish the electrical job, typically in a single day, an inspector signs off, and only then is the house reconnected. Booking the permit and inspection right away means nothing waits on paperwork.',
+        body: 'Where the wires reach your house is the dividing line. Up to there, the line belongs to the utility, which also owns the meter, and past it the pipe, weatherhead, riser, cable and meter box are yours. The job follows a fixed sequence across that line: the utility cuts the power, we finish the electrical job, typically in a single day, an inspector signs off, and only then is the house reconnected. Booking the permit and inspection right away means nothing waits on paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Mast Repair',

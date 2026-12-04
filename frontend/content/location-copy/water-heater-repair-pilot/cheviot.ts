@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Cheviot water heater calls split two ways: basement tanks in old single houses and closet tanks in apartments. Census figures show 44.9% of homes were built in 1939 or earlier and 45.8% are rented, so we see a lot of cramped basements and a lot of landlords. Two-family houses often have one heater per side, and the older ones still vent into the original chimney. We check the heater, tell you what broke and agree the price with you first.',
+    'Water heater calls in Cheviot split two ways: basement tanks in old single houses and closet tanks in apartments. Census figures show 44.9% of homes were built in 1939 or earlier and 45.8% are rented, so we see a lot of cramped basements and a lot of landlords. Two-family houses often have one heater per side, and the older ones still vent into the original chimney. We check the heater, tell you what broke and agree the price with you first.',
   emergencyParagraph:
-    'A tank dripping onto the floor gets its cold inlet closed, then its gas or circuit off. With a gas smell, leave, hands off switches and the pilot, and call Duke Energy from the curb. Carbon monoxide alarm: everyone outside. Babies and grandparents need hot water, so most calls are same day, weekends included.',
+    'If a tank is dripping onto the floor, close its cold inlet, then turn off its gas or circuit. If you smell gas, leave without touching switches or the pilot, and call Duke Energy from the curb. If a carbon monoxide alarm sounds, get everyone outside. Babies and grandparents need hot water, so most calls are same day, weekends included.',
   commonIntro:
     'Cheviot mixes pre-war houses, two-families and apartment blocks, and each has its own water heater trouble. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy ones first. Showers stacked up with a load of laundry can drain a Cheviot closet tank, and it recovers on its own. The dial may have been turned when someone stored a mop bucket beside it. Electric closet units sometimes just trip their circuit. Gas tanks can have the supply handle off, or a pilot blown out; if the room smells normal, relight it from the printed steps. Tenants, please report it instead of pulling covers. We’re the call for a wet floor under the tank, a popping sound, sulfur-smelling water or a pilot that dies again. You get the fault and price before work.',
+        body: 'Rule out the easy ones first. Showers stacked up with a load of laundry can drain a closet tank in Cheviot, and it recovers on its own. The dial may have been turned when someone stored a mop bucket beside it. Electric closet units sometimes just trip their circuit, and gas tanks can have the supply handle off, or a pilot blown out; if the room smells normal, relight it from the printed steps. Tenants should report it instead of pulling covers. We’re the call for a wet floor under the tank, a popping sound, sulfur-smelling water or a pilot that dies again, and you get the fault and price before work.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Cheviot?',
-        body: 'Decide by the heater, not the building. A Cheviot house from the 1920s can have a tank that went in last spring, and its thermocouple, control valve, element, thermostat, anode or relief valve can each be swapped alone. Once the steel shell itself leaks, the heater is done. Owners and landlords get both prices whenever both make sense. We pull the permit where one is needed. In a tight closet, the new tank has to fit the space, so we measure before we quote. Tankless gets a quote if you ask for one.',
+        body: 'Decide by the heater, not the building. A house in Cheviot from the 1920s can have a tank that went in last spring, and its thermocouple, control valve, element, thermostat, anode or relief valve can each be swapped alone. Once the steel shell itself leaks, though, the heater is done, and owners and landlords get both prices whenever both make sense. In a tight closet, the new tank has to fit the space, so we measure before we quote, and we pull the permit where one is needed. Tankless gets a quote if you ask for one.',
       },
     ],
     whyTitle: 'Why Cheviot Landlords and Homeowners Call Us for Water Heater Repair',
@@ -42,11 +42,11 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Cheviot?',
-        a: 'We can’t say until we’ve tested it. A thermocouple on a gas tank is a short job, while a control valve or both electric elements take longer. The failed part and the fuel set one flat rate, which you or your landlord sign off on first. No overtime charges.',
+        a: 'We can’t say until we’ve tested it. A thermocouple on a gas tank is a short job, while a control valve or both electric elements take longer. The failed part and the fuel set one flat rate, which you or your landlord sign off on first, and that rate carries no overtime charges.',
       },
       {
         q: 'Should a landlord repair or replace a water heater in Cheviot?',
-        a: 'Where one part quit and the tank holds water, repair usually wins. Read the date on the heater’s label. A tank leaking from the shell has to be replaced. We price both, and in buildings with several heaters we tell you which others are showing the same wear.',
+        a: 'Where one part quit and the tank holds water, repair usually wins, and the date on the heater’s label helps confirm whether it’s worth it. A tank leaking from the shell has to be replaced. We price both, and in buildings with several heaters we tell you which others are showing the same wear.',
       },
       {
         q: 'Why does the hot water run out so fast in my unit?',

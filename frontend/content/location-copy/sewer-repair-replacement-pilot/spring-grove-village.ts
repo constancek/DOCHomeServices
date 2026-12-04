@@ -41,7 +41,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Spring Grove Village',
-        body: 'A house from before 1940 merits a camera inspection every couple of years, as does any house you plan to buy here or one that has backed up twice. An original clay lateral often lasts 50 to 60 years and an iron one 50 to 75 years, so the oldest are well past due a look. Between visits, routine cleanouts clear fat and soap residue.',
+        body: 'A house from before 1940 merits a camera inspection every couple of years, as does any house you plan to buy here or one that has backed up twice. The pipe ages explain why, since an original clay lateral often lasts 50 to 60 years and an iron one 50 to 75 years, so the oldest are well past due a look. Routine cleanouts clear the fat and soap residue that builds up between visits.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Spring Grove Village Choose Us for Sewer Repair',

@@ -27,15 +27,15 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Park Hills',
-        body: 'Nearly every fixture we hang in Park Hills is LED. Winter evenings come early, and LEDs flood a garage with light on a small draw, stay cool to the touch and can go years untouched. A home workshop earns shop-style units over its bench, a garage kept for the car takes flat panels, and the shelving wall takes plain utility lights. The region logs about 100 nights a year at or below freezing in NOAA normals, which is why our fixtures carry a cold-start rating. Should one go dark, fit a fresh bulb and look over the switch, the breaker and a GFCI that may have popped.',
+        body: 'Nearly every fixture we hang in Park Hills is LED. Winter evenings come early, and LEDs flood a garage with light on a small draw, stay cool to the touch and can go years untouched. Which LED depends on how the space is used: a home workshop earns shop-style units over its bench, a garage kept for the car takes flat panels, and the shelving wall takes plain utility lights. Cold matters too, since the region logs about 100 nights a year at or below freezing in NOAA normals, so our fixtures carry a cold-start rating and still come on in an unheated bay. Should one go dark anyway, fit a fresh bulb first, then look over the switch, the breaker and a GFCI that may have popped.',
       },
       {
         title: 'Garage Lighting Layouts in Park Hills',
-        body: 'A one-car garage in Park Hills has close walls, and a single overhead fixture leaves you working in your own shadow. In a bigger attached garage, that same light hardly reaches the second bay. After seeing how the garage is used and what wiring is in place, we spread fixtures over each car, the bench and the shelves. Even light lets you spot a cord, a bike pedal or the step up into the house before it trips you. Most installs need a few hours, depending on fixture count and wiring.',
+        body: 'A one-car garage in Park Hills has close walls, and a single overhead fixture leaves you working in your own shadow. In a bigger attached garage, that same light hardly reaches the second bay. After seeing how the garage is used and what wiring is in place, we spread fixtures over each car, the bench and the shelves, and that even light lets you spot a cord, a bike pedal or the step up into the house before it trips you. Most installs need a few hours, with the fixture count and the existing wiring setting the exact time.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Park Hills',
-        body: 'Over the door we like a fixture sealed against Kentucky rain, with sensor lamps stepping down the drive so the car and the front step are never guesswork. Garages here pick up chest freezers, mitre saws and compressors over the decades, and the original circuit gives up. We string a fresh one, add tool outlets during that same trip so one permit does, and tell you the cost before starting. Where a permit applies, we pull it.',
+        body: 'Over the door we like a fixture sealed against Kentucky rain, with sensor lamps stepping down the drive so the car and the front step are never guesswork. Inside, the trouble is usually power. Garages here pick up chest freezers, miter saws and compressors over the decades, and the original circuit gives up, so we string a fresh one and add tool outlets during that same trip so a single permit covers both. You hear the cost before we start, and where a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Garage Lighting',

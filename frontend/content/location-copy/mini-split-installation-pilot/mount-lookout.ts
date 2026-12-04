@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'In Mount Lookout, half the homes were built in 1939 or earlier, Census figures show, and most are detached houses. Central air arrived in those houses long after the plaster, so the third floor, the attic bedroom or the back sunroom is usually the last room it reaches. A ductless head cools that room by itself, without opening a single ceiling. You get a fixed price before work, and if a mini-split isn’t the right answer, we’ll tell you.',
+    'In Mount Lookout, half the homes were built in 1939 or earlier, Census figures show, and most are detached houses. Central air arrived in those houses long after the plaster, and because the ducts had to be threaded through finished walls, the third floor, the attic bedroom or the back sunroom is usually the last room it reaches and the first to feel stuffy. A ductless head cools that room by itself, without opening a single ceiling, since only a slim line set runs outside to the condenser. You get a fixed price before work, and if a mini-split isn’t the right answer for that room, we’ll tell you.',
   commonIntro:
     'On the hillside streets of Mount Lookout, these are the rooms owners of prewar houses most want cooled:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mount Lookout',
-        body: 'Here the usual job is a third-floor bedroom or office under the roof. One room means one wall head and one condenser, the single-zone setup. Finish the whole top floor and you’d hang two or three heads from one condenser. Sizing happens room by room for a Cincinnati summer under the roof, since too big a head shuts off before the air dries. The lines drop three floors down the back of the house inside a covered chase, from a small hole behind the head. A dedicated circuit feeds it, and older panels may need work first.',
+        body: 'Here the usual job is a third-floor bedroom or office under the roof. One room means one wall head and one condenser, the single-zone setup, while finishing the whole top floor would mean two or three heads hung from one condenser. In both cases, sizing happens room by room for a Cincinnati summer under the roof, since too big a head shuts off before the air dries. From a small hole behind the head, the lines drop three floors down the back of the house inside a covered chase. A dedicated circuit feeds the system, and older panels may need work first.',
       },
       {
         title: 'Financing a Mini-Split in Mount Lookout',
-        body: 'Owners in Mount Lookout can finance a mini-split. Applying returns an instant credit decision, and settling early carries no penalty of any kind. The flat-rate price is fixed and approved before the first hole is drilled, so the third-floor bedroom gets cooled this summer rather than after another year of saving. A single head or a whole floor of them can be financed.',
+        body: 'Owners in Mount Lookout can finance a mini-split, whether that’s a single head or a whole floor of them. Applying returns an instant credit decision, and settling early carries no penalty of any kind. Because the flat-rate price is fixed and approved before the first hole is drilled, the third-floor bedroom gets cooled this summer rather than after another year of saving.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a mini-split in Mount Lookout?',
-        a: 'Seeing the rooms comes first, then a flat rate you approve before work starts. It moves with how many heads, one zone or more, the length of the refrigerant run from the attic to the yard, circuit or panel work, the condenser mount and how tight the attic stairs are. Financing is offered as well.',
+        a: 'We see the rooms first, then give a flat rate you approve before work starts. It moves with how many heads you need, one zone or more, the length of the refrigerant run from the attic to the yard, circuit or panel work, the condenser mount and how tight the attic stairs are. Financing is offered as well.',
       },
       {
         q: 'How long does it take to fit a mini-split in Mount Lookout?',

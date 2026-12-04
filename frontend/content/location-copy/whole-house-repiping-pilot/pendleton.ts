@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Repiping in this small triangle of nineteenth-century town homes and tenement buildings, Pendleton, usually means replacing original steel supply lines in a building with more than one unit. Census figures show about eight in ten homes predate 1940 and roughly three in four sit in multi-unit buildings, with six in ten rented. That puts the call with owners and landlords, and tenants should tell management about leaks. A lone rowhouse goes faster than a tenement. We inspect, then the owner signs a written price.',
+    'Repiping in Pendleton, this small triangle of nineteenth-century town homes and tenement buildings, usually means replacing original steel supply lines in a building with more than one unit. Census figures show about eight in ten homes predate 1940 and roughly three in four sit in multi-unit buildings, with six in ten rented. That puts the call with owners and landlords, and tenants should tell management about leaks. The building also sets the pace, since a lone rowhouse goes faster than a tenement with several units to replumb. We inspect first, then the owner signs a written price.',
   commonIntro:
     'In the rowhouses and tenement buildings around Pendleton, these show up most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Pendleton',
-        body: 'We follow the lines floor by floor and unit by unit, noting material and condition, before suggesting a thing. Heavy scale, leaks reported by several tenants or steel running through the whole building make a complete repipe the better long-term value. If one apartment’s run is the only weak spot, we repair that run alone and say the rest is holding. A gut renovation with open walls is the time to replace it all. The scope and price are written down, and nothing starts until the owner approves.',
+        body: 'We follow the lines floor by floor and unit by unit, noting material and condition, before suggesting a thing. Heavy scale, leaks reported by several tenants or steel running through the whole building make a complete repipe the better long-term value. If one apartment’s run is the only weak spot, we repair that run alone and say the rest is holding. Timing counts as well, since a gut renovation with open walls is the time to replace it all. Whichever way it goes in Pendleton, the scope and price are written down, and nothing starts until the owner approves.',
       },
       {
         title: 'Living at Home During a Repipe in Pendleton',
@@ -52,7 +52,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'How do you price a repipe in Pendleton?',
-        a: 'We base it on the size of the rowhouse or building, how many fixtures it holds and whether the owner picks copper or PEX. We don’t price by phone. After the inspection, the owner gets a written estimate to approve before work starts.',
+        a: 'We base it on the size of the rowhouse or building, how many fixtures it holds and whether the owner picks copper or PEX. Those details only show up in person, so we don’t price by phone; after the inspection, the owner gets a written estimate to approve before work starts.',
       },
     ],
   },

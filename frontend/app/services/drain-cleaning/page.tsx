@@ -45,16 +45,16 @@ const specialized = [
   { title: 'Main Line Cleaning', text: 'Clears the main sewer line that every drain in your home feeds into, the source of the worst backups.' },
   { title: 'Bathroom & Toilet Drains', text: 'Sinks, tubs, showers, and toilets, where hair and soap scum build up fastest.' },
   { title: 'Kitchen Sink Drains', text: 'Grease, food scraps, and disposal lines that clog more often than any other drain in the house.' },
-  { title: 'Emergency & Same-Day', text: 'A drain backing up now? We answer 7 days a week and reach most homes the same day.' },
+  { title: 'Emergency & Same-Day', text: 'If a drain is backing up right now, call us: we answer 7 days a week and reach most homes the same day.' },
 ];
 
 
 const faqs = [
   { q: 'How often should I schedule professional drain cleaning?', a: 'For most homes, about once a year keeps drains flowing freely. Schedule more often if you have an older home, a large household, big trees near the sewer line, or a history of recurring clogs.' },
-  { q: 'What are the signs of a clogged drain?', a: 'Slow drainage, standing water, gurgling sounds, bad odors, and clogs that keep returning. If more than one fixture is affected at once, the blockage is likely deeper in the main line.' },
+  { q: 'What are the signs of a clogged drain?', a: 'Slow drainage, standing water, gurgling sounds, bad odors, and clogs that keep returning are the usual signs. One slow sink usually points to a clog near that fixture, but if more than one fixture is affected at once, the blockage is likely deeper in the main line they all drain into.' },
   { q: 'Can I use chemical drain cleaners instead of hiring professionals?', a: 'We advise against them. Chemical cleaners can corrode pipes over time and usually only clear a small channel through the clog rather than removing it. Professional cleaning is safer and far more thorough.' },
   { q: 'What causes recurring drain clogs?', a: 'Usually grease, hair, soap, and food debris building up over time, but a clog that keeps coming back can point to a deeper issue like root intrusion or a damaged, sagging line. A camera inspection tells us which it is.' },
-  { q: 'What should I do if my shower drain is clogged?', a: 'Start by removing hair from the strainer and trying a plunger. Skip the chemical cleaners. If it stays slow, keeps clogging, or other drains are affected too, it is time to call a plumber to clear it properly.' },
+  { q: 'What should I do if my shower drain is clogged?', a: 'Start by removing hair from the strainer and trying a plunger, but skip the chemical cleaners. If the drain stays slow, keeps clogging, or other drains are affected too, the blockage sits deeper than the strainer, and it is time to call a plumber to clear it properly.' },
 ];
 
 const serviceSchema = {
@@ -112,11 +112,13 @@ export default function DrainCleaningPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Drain cleaning across {site.serviceArea} usually means a kitchen line packed with
             grease, a shower drain choked with hair or a main sewer line that roots have found.
-            Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale
-            inside older cast-iron drains gives soap and hair something to cling to. A snake
-            clears most single-fixture clogs, and hydro jetting handles grease and repeat
-            blockages. A clog that keeps returning gets a camera, and you approve the flat rate
-            before the cable goes in.
+            Our water plays a part in all three. Greater Cincinnati Water Works reports hardness of
+            126 to 140 mg/L, and the scale it leaves inside older cast-iron drains gives soap and
+            hair a rough surface to cling to, so clogs build faster than they would in a smooth
+            pipe. The tool we pick depends on what is in the line: a snake clears most
+            single-fixture clogs, while hydro jetting scours out grease and the buildup behind
+            repeat blockages. When a clog keeps returning, we send a camera down to see why, and
+            either way you approve the flat rate before the cable goes in.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -125,18 +127,21 @@ export default function DrainCleaningPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A main line pushing sewage into the basement is a health risk, especially for small
             children and anyone with a weak immune system, and every hour it sits the water
-            soaks into drywall. In the City of Cincinnati, the Metropolitan Sewer District asks
-            for backups to be reported within 48 hours. Most are cleared the same day, weekends
-            included.
+            soaks further into drywall. The clock matters for paperwork too: in the City of
+            Cincinnati, the Metropolitan Sewer District asks for backups to be reported within
+            48 hours. We clear most of these lines the same day, weekends included, so you can
+            start the cleanup and file that report on time.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Drain Cleaning
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A clogged drain is easy to ignore until it is not. A slow sink becomes standing water, a
-            sluggish main line becomes a backup in the basement. Left alone, clogs put pressure on
-            your pipes and can lead to leaks, water damage, and expensive repairs.
+            A clogged drain is easy to ignore until it is not, because clogs rarely stay the same
+            size. A slow sink turns into standing water, and a sluggish main line turns into a
+            backup in the basement. The whole time the blockage is growing, water is pushing
+            against it, and that pressure on your pipes can lead to leaks, water damage and
+            expensive repairs.
           </p>
 
           {/* Benefits */}
@@ -158,7 +163,7 @@ export default function DrainCleaningPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/drains-signs.webp)' }}
             role="img"
             aria-label="Plumber clearing a clogged drain line"
@@ -205,7 +210,7 @@ export default function DrainCleaningPage() {
             </div>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/drain-cleaning-process.webp)' }}
             role="img"
             aria-label="Drain cleaning equipment in use"
@@ -257,7 +262,7 @@ export default function DrainCleaningPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Drain Cleaning</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Snaking a drain without seeing inside it is guessing, so we use a camera to find the real cause of the clog. Most calls are handled the same day, at a flat-rate price you approve first.
+            Snaking a drain without seeing inside it is guessing, so we use a camera to find the real cause of the clog, whether that turns out to be grease, roots or a sagging section of pipe. Knowing the cause lets us quote the right fix up front, and most calls are handled the same day at a flat-rate price you approve before any work starts.
           </p>
 
         </div>
@@ -293,8 +298,8 @@ export default function DrainCleaningPage() {
               Schedule Your Drain Cleaning Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Same-day service, upfront pricing, and a camera inspection to clear that clog for good.
-              Call now or request an estimate.
+              We offer same-day service with upfront pricing, and a camera inspection shows us what
+              is causing the clog so we can clear it for good. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

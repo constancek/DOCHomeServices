@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Greendale',
-        body: 'How many rooms decides the setup. A single attic room takes a single-zone system with its own small condenser, while an attic plus a basement can share one condenser on multi-zone. Each head is sized to that room’s heat gain through a Cincinnati summer; too big, and it shuts off before the moisture is out, so the room feels clammy. Heads mount high, where nothing blocks the airflow. Outside, the condenser gets a level pad, or a wall bracket where the yard is narrow. The refrigerant lines and drain exit through a small covered hole. The heads heat too, so the furnace can stay for the coldest weeks.',
+        body: 'How many rooms decides the setup. A single attic room takes a single-zone system with its own small condenser, while an attic plus a basement can share one condenser on multi-zone. Each head is sized to that room’s heat gain through a Cincinnati summer, because a head that’s too big shuts off before the moisture is out and leaves the room feeling clammy. The heads mount high, where nothing blocks the airflow, and outside the condenser gets a level pad, or a wall bracket where the yard is narrow, with the refrigerant lines and drain exiting through a small covered hole. Those same heads heat too, so the furnace can stay for the coldest weeks.',
       },
       {
         title: 'Financing a Mini-Split in Greendale',
@@ -52,7 +52,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Can a mini-split also heat a room in Greendale?',
-        a: 'It can. The same head that cools in summer runs in reverse in winter, since a mini-split is a heat pump. Most homes in Greendale heat with gas, and owners nearly always keep the furnace for deep cold. An addition that’s always chilly gets warmth of its own from the head.',
+        a: 'It can, since a mini-split is a heat pump and the same head that cools in summer runs in reverse in winter. Most homes in Greendale heat with gas, and owners nearly always keep the furnace for deep cold, so the head works alongside it. Where it earns its keep is an addition that’s always chilly, which gets warmth of its own.',
       },
     ],
   },

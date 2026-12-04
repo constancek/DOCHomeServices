@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in South Fairmount',
-        body: 'In South Fairmount, the argument for a repipe usually comes down to the steel itself. Pipe that went in before the war has been rusting inward for most of a century, so pressure sags throughout the building and the first glass of the morning comes out brown. New PEX or copper fixes both, and a landlord stops paying for one emergency call after another as joints let go in different units. Modern lines are made to serve for decades. For an owner who might sell a building in South Fairmount, a clean supply system also adds value at closing.',
+        body: 'In South Fairmount, the argument for a repipe usually comes down to the steel itself. Pipe that went in before the war has been rusting inward for most of a century, so pressure sags throughout the building and the first glass of the morning comes out brown. New PEX or copper fixes both problems, and a landlord stops paying for one emergency call after another as joints let go in different units. Modern lines are made to serve for decades, so the money goes into pipe that lasts instead of into repeat repairs. For an owner who might sell a building in South Fairmount, a clean supply system also adds value at closing.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in South Fairmount',
@@ -35,7 +35,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in South Fairmount',
-        body: 'Residents keep living in their units. The crew handles one room or one apartment at a time, leaves the water on wherever possible and shuts the main only long enough to tie in each new run. For a house it is a few days to a week depending on home size, and a multi-unit building takes longer. Tenants get notice before every shutoff, and hallways are cleared each night.',
+        body: 'Residents keep living in their units while the work goes on. The crew handles one room or one apartment at a time, leaves the water on wherever possible and shuts the main only long enough to tie in each new run. For a house that adds up to a few days to a week depending on home size, and a multi-unit building takes longer because there are more units to work through. Tenants get notice before every shutoff, and hallways are cleared each night so people can come and go.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in South Fairmount Choose Us for Repiping',

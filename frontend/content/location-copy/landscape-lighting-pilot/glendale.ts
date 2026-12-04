@@ -8,7 +8,7 @@ export const glendale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do landscape lights need approval in the historic district in Glendale?',
-      a: 'Most lamps sit low in the lawn and beds. A fixture on the street face of the house may need review by the village Planning and Historic Preservation Commission, which oversees the local district, so we check with the village before anything goes up there.',
+      a: 'Usually not, because most lamps sit low in the lawn and beds. A fixture on the street face of the house may need review by the village Planning and Historic Preservation Commission, which oversees the local district, so we check with the village before anything goes up there.',
     },
     {
       q: 'How do you light very large old trees in Glendale?',
@@ -35,7 +35,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Glendale',
-        body: 'You get one flat price before work starts. Most setups here hang off a 12-volt transformer on a GFCI outlet, mounted above drifting snow, with spare room for more lamps later. Lamps on household current or a new circuit are licensed work and usually need a permit, which we arrange where required. Cable is rated for burial, every joint is sealed, and the old roots decide its path.',
+        body: 'You get one flat price before work starts, and it covers a setup built for winter. Most systems here hang off a 12-volt transformer on a GFCI outlet, mounted above drifting snow, with spare room for more lamps later. Cable is rated for burial, every joint is sealed, and the old roots decide its path. Lamps on household current or a new circuit are licensed work and usually need a permit, which we arrange where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How do landscape lights cope with winter in Glendale?',
-        a: 'With the right parts, they cope well. CVG averages about 100 nights a year at or below freezing (NOAA), and water freezing inside a cheap twist-on cap is how old setups fail. We use sealed joints, burial-rated cable, wet-rated fixtures and a roomy transformer kept clear of snow.',
+        a: 'With the right parts, they cope well. CVG averages about 100 nights a year at or below freezing (NOAA), and water freezing inside a cheap twist-on cap is how old setups fail. So every connection we make is a sealed joint on burial-rated cable, feeding wet-rated fixtures and a roomy transformer kept clear of snow.',
       },
     ],
   },

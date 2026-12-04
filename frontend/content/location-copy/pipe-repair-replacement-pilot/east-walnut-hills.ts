@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'East Walnut Hills has two very different plumbing stories. About half the homes predate 1940, by Census count, and in those older houses the drain stacks are usually iron and some supply lines are still threaded steel. The rest is largely mid-century and later apartment buildings, about one home in five in a building of 50 or more units, where a leak can cross several floors. Apartment residents should go through their building office. Anyone booking us sees the fault and a firm written price before a wall is opened.',
+    'East Walnut Hills has two very different plumbing stories. About half the homes predate 1940, by Census count, and in those older houses the drain stacks are usually iron and some supply lines are still threaded steel. The rest is largely mid-century and later apartment buildings, about one home in five in a building of 50 or more units, where a leak can cross several floors, so residents there should report it through their building office. Anyone booking us sees the fault and a firm written price before a wall is opened.',
   emergencyParagraph:
-    'In an apartment block, one ruptured supply line can travel down floor after floor before the riser valve is closed. Plaster left damp grows mold, a real problem for asthma sufferers. The coldest January nights average about 23°F, enough to freeze an exposed line. We get to most burst pipes the same day, weekend calls included.',
+    'In an apartment block, one ruptured supply line can travel down floor after floor before the riser valve is closed, and plaster left damp afterward grows mold, a real problem for asthma sufferers. Winter raises the odds, since the coldest January nights average about 23°F, enough to freeze an exposed line. We get to most burst pipes the same day, weekend calls included.',
   commonIntro:
     'From iron stacks in older houses to supply risers in apartment blocks, here is what a struggling pipe looks like in East Walnut Hills:',
   localFaqs: [

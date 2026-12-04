@@ -27,7 +27,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Madisonville',
-        body: 'In a pre-war house the attic comes first. We climb up to the air handler, flush its drain and make sure the pan under it is dry, because any overflow lands on a ceiling. The filter is changed if it’s dirty. Out on the side lot, the condenser gets its coil washed and the trash cans and weeds moved back from it. In the newer apartment blocks the routine is the same but closet by closet. Refrigerant is measured on every system, and a short charge means a leak to price, not a refill. Electrical parts, blower, thermostat and a full run close it out. Owners approve every part.',
+        body: 'In a pre-war house the attic comes first. We climb up to the air handler, flush its drain and make sure the pan under it is dry, because any overflow lands on a ceiling, and the filter is changed if it’s dirty. Out on the side lot, the condenser gets its coil washed and the trash cans and weeds moved back from it. In the newer apartment blocks the routine is the same, just closet by closet. Refrigerant is measured on every system, and a short charge means a leak to price, not a refill. Electrical parts, blower, thermostat and a full run close it out, and owners approve every part before it goes in.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Madisonville',
-        body: 'Older houses here mostly heat with gas, and their central air needs one visit, in spring. Electricity heats 35.7% of homes overall, much of it in the newer buildings, so some of those run heat pumps, which both heat and cool. They’re seen twice, in spring and fall, with the reversing valve and defrost controls checked on the fall trip.',
+        body: 'Older houses here mostly heat with gas, so their central air only cools and needs one visit, in spring. Electricity heats 35.7% of homes overall, much of it in the newer buildings, and some of those run heat pumps, which both heat and cool. Since a heat pump works in both seasons, it’s seen twice, in spring and fall, with the reversing valve and defrost controls checked on the fall trip.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'What can I safely do for my AC myself?',
-        a: 'Change a filter that’s turned grey, keep the trash cans and weeds a few steps from the condenser, and move anything blocking a return. Thermostat batteries are an easy job too. Leave the outdoor panels shut and the copper lines and fins alone, since those need a technician.',
+        a: 'Change a filter that’s turned gray, keep the trash cans and weeds a few steps from the condenser, and move anything blocking a return so air can reach the system. Thermostat batteries are an easy job too. Leave the outdoor panels shut and the copper lines and fins alone, since those need a technician.',
       },
     ],
   },

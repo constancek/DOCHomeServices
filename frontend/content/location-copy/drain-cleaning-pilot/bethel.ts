@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Platted in 1798 as Plainfield, Bethel is old, but the drains we open here mostly date from the middle of the last century. Census figures put the typical house at 1958, and just over half of homes are rented, a lot of them in small apartment buildings where several flats feed one stack. A tub clog on the second floor can surface downstairs. Whoever owns the building books the visit, and renters let the landlord know. We quote a flat rate, and the owner says yes before we cable.',
   emergencyParagraph:
-    'Sewer water creeping across a basement floor in Bethel is no place for a baby, a toddler or a relative with a weakened immune system. Hold off on showers, flushing and the dishwasher until we arrive. The longer it stands, the farther it wicks up the drywall. Most of these backups are cleared on the day you call, weekends included.',
+    'Sewer water creeping across a basement floor in Bethel is no place for a baby, a toddler or a relative with a weakened immune system. Hold off on showers, flushing and the dishwasher until we arrive, since every drain you use adds to the water on the floor. The longer it stands, the farther it wicks up the drywall. Most of these backups are cleared on the day you call, weekends included.',
   commonIntro:
     'Here is what tends to go wrong with drains in the apartments and mid-century houses of Bethel:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Bethel',
-        body: 'Kitchen sinks give us the most work in Bethel. Bacon grease and gravy go down hot, set like candle wax in the pipe and catch rice, pasta and coffee grounds until the sink holds water. Bathrooms are a close second, since long hair and soap scum knot together just below a tub stopper. If a sink, a toilet and the basement floor drain all act up on one day, the blockage is in the main line that every fixture empties into. Start by pulling hair from the strainer and working a plunger. A proper cleaning gets the entire clog, so full flow comes back and stays.',
+        body: 'Kitchen sinks give us the most work in Bethel. Bacon grease and gravy go down hot, set like candle wax in the pipe and catch rice, pasta and coffee grounds until the sink holds water. Bathrooms are a close second, since long hair and soap scum knot together just below a tub stopper. If a sink, a toilet and the basement floor drain all act up on one day, the blockage is in the main line that every fixture empties into. For a single slow fixture, start by pulling hair from the strainer and working a plunger. When that doesn’t clear it, a proper cleaning gets the entire clog, so full flow comes back and stays.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Bethel',
@@ -37,12 +37,12 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Bethel',
-        body: 'Pouring a jug of chemical cleaner down a sink only melts a pencil-thin path through the clog. The rest stays on the pipe, and the chemical keeps eating at the metal long after the drain seems fine. In Bethel, about half the houses went up before 1960, so their lines have already taken decades of wear. We scrub the buildup out mechanically and leave nothing harsh behind.',
+        body: 'Pouring a jug of chemical cleaner down a sink only melts a pencil-thin path through the clog. The rest stays on the pipe, and the chemical keeps eating at the metal long after the drain seems fine. That matters more in Bethel, where about half the houses went up before 1960 and their lines have already taken decades of wear. We scrub the buildup out mechanically instead and leave nothing harsh behind.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Bethel Choose Us for Drain Cleaning',
     whyParagraph:
-      'A licensed plumber with a camera sees the clog instead of guessing and takes out all of it. On most calls in Bethel, we get there the same day, and the flat rate is set and approved up front.',
+      'A licensed plumber with a camera sees the clog instead of guessing, which means all of it comes out rather than just enough to get water moving. In Bethel, we get there the same day on most calls, and the flat rate is set and approved up front.',
     sharedFaqs: [
       {
         q: 'What does it cost to unclog a drain in Bethel?',

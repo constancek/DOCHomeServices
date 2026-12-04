@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Ground that won’t sit still is behind a good share of the broken laterals we dig out in East Price Hill. Elberon Avenue has been shut by landslides more than once, and soil that creeps or settles drags on buried joints until they crack or slip out of line. Census counts put roughly four in ten homes at 1939 or earlier, mostly on clay or cast iron, and nearly two in three households rent. Tenants tell management, and footage and a fixed written price come before any excavation.',
+    'Ground that won’t sit still is behind a good share of the broken laterals we dig out in East Price Hill. Elberon Avenue has been shut by landslides more than once, and soil that creeps or settles drags on buried joints until they crack or slip out of line. Census counts put roughly four in ten homes at 1939 or earlier, mostly on clay or cast iron, so the pipe taking that strain is old to begin with. Nearly two in three households rent, which means tenants should tell management, and footage and a fixed written price come before any excavation.',
   emergencyParagraph:
-    'Once the line gives way, sewage can bubble out of the basement drain. Keep babies, toddlers and anyone with a fragile immune system upstairs, and leave toilets and the washer alone. MSD wants a backup in the City of Cincinnati reported inside 48 hours. A plumber gets to most sewer calls the same day, Saturdays and Sundays too.',
+    'Once the line gives way, sewage can bubble out of the basement drain. Keep babies, toddlers and anyone with a fragile immune system upstairs, and leave toilets and the washer alone so nothing more goes down the broken line. If you are in the City of Cincinnati, MSD wants the backup reported inside 48 hours. A plumber gets to most sewer calls the same day, Saturdays and Sundays too.',
   commonIntro:
     'From pre-war doubles to big apartment blocks in East Price Hill, a lateral on its way out usually drops hints like these.',
   localFaqs: [
@@ -29,20 +29,20 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in East Price Hill',
-        body: 'Two forces do most of the harm on this side of town. Age is one. Clay laterals under the pre-war houses have joints that roots have been probing for decades, and cast iron that old rusts thin and rough inside. Moving ground is the other, the same kind that has closed Elberon Avenue, and it can snap a pipe, pull a coupling apart or press a section down into a belly where waste sits and rots. Big apartment buildings pour a heavy load of grease and wipes into one main. Any weakened stretch can cave in, and each fault takes its own remedy, so our plumber scopes before deciding.',
+        body: 'Two forces do most of the harm on this side of town, and age is the first. Clay laterals under the pre-war houses have joints that roots have been probing for decades, and cast iron that old rusts thin and rough inside. Moving ground is the other, the same kind that has closed Elberon Avenue, and it can snap a pipe, pull a coupling apart or press a section down into a belly where waste sits and rots. On top of both, big apartment buildings pour a heavy load of grease and wipes into one main. Any weakened stretch can cave in, and each fault takes its own remedy, so our plumber scopes before deciding.',
       },
       {
         title: 'Sewer Line Repair or Replacement in East Price Hill',
-        body: 'When the footage shows one snapped joint or a single run choked with roots, a spot repair normally settles it and only that patch of yard gets opened. A pipe that is cracked, scaled or offset over much of its length is cheaper to replace than to patch again and again. If the camera says the line qualifies, we pull fresh pipe through the old bore or reline it, sparing the yard. A caved-in or parted section may still have to be excavated. You see both choices on paper, the plumbing permit comes from the City of Cincinnati Department of Buildings & Inspections, and a final scope proves the flow.',
+        body: 'When the footage shows one snapped joint or a single run choked with roots, a spot repair normally settles it and only that patch of yard gets opened. A pipe that is cracked, scaled or offset over much of its length is cheaper to replace than to patch again and again. If the camera says the line qualifies, we pull fresh pipe through the old bore or reline it, sparing the yard, though a caved-in or parted section may still have to be excavated. You see both choices on paper before deciding. The plumbing permit comes from the City of Cincinnati Department of Buildings & Inspections, and once the work is done, a final scope proves the flow.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in East Price Hill',
-        body: 'Under a house built before the war, scoping every couple of years is a fair rhythm, and buying here or living through a repeat backup are both good reasons to look sooner. Clay tends to hold up for 50 to 60 years and cast iron for 50 to 75 years, so many original pipes are overdue. Periodic cleanouts strip grease, soap film and grit off the walls.',
+        body: 'Clay sewer pipe tends to hold up for 50 to 60 years and cast iron for 50 to 75 years, so under a house built before the war, many original pipes are overdue. Scoping every couple of years is a fair rhythm for a line that old, and buying here or living through a repeat backup are both good reasons to look sooner. Between camera checks, periodic cleanouts strip grease, soap film and grit off the pipe walls so the flow stays open.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Sewer Repair',
     whyParagraph:
-      'Licensed plumbers scope the lateral before naming a price, replay the footage with you and mark whether the fault lies on your side of the property line or the public one. They plan to city code and rescope afterward.',
+      'Before naming a price, our licensed plumbers scope the lateral, replay the footage with you and mark whether the fault lies on your side of the property line or the public one. The repair is then planned to city code, and once it’s finished they rescope the line so you can see the result.',
     sharedFaqs: [
       {
         q: 'How would I know the main line has failed in East Price Hill?',

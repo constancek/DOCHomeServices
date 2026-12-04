@@ -27,7 +27,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Blue Ash',
-        body: 'Whether a spa here is a simple add or a bigger project depends on the panel. We tally what the service carries now, run a load calculation, and size the spa breaker to the number the manufacturer prints. A physical slot matters as well. Around Blue Ash, plenty of houses from the 1970s and 80s pass easily, yet central air, an electric range and a remodeled kitchen can use up what looks like spare room. If yours can’t take it, Electrical Panel Replacement goes on the same quote, and you hear the choices first.',
+        body: 'Whether a spa here is a simple add or a bigger project depends on the panel. We tally what the service carries now, run a load calculation, and size the spa breaker to the number the manufacturer prints, then check that the box has a physical slot for that breaker, since spare capacity is no help without a place to put it. Around Blue Ash, plenty of houses from the 1970s and 80s pass easily, yet central air, an electric range and a remodeled kitchen can use up what looks like spare room. If yours can’t take it, Electrical Panel Replacement goes on the same quote, and you hear the choices first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Blue Ash',

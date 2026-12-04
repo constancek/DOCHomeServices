@@ -31,7 +31,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Hamilton',
-        body: 'Steep pitches and cold rungs are the dangerous part of any display, so that part belongs to our crew and not to your family. First comes a walk around the house together, then a drawn layout, then installation once you sign off on the plan and its cost. We finish most homes in a single day. Every hanger is fastened to ride out sleet and gusts on a tall roof. Once ice glazes the shingles, nobody should be up there, and the first freeze usually arrives near October 25, so get on our list early. November bookings go quickly.',
+        body: 'Steep pitches and cold rungs are the dangerous part of any display, so that part belongs to our crew and not to your family. First comes a walk around the house together, then a drawn layout, then installation once you sign off on the plan and its cost, and we finish most homes in a single day. Every hanger is fastened to ride out sleet and gusts on a tall roof. Booking early is the other half of it. Once ice glazes the shingles, nobody should be up there, and the first freeze usually arrives near October 25, so get on our list early, since November bookings go quickly.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Hamilton',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills is not one town, so whether your storm repair goes through the city, Cheviot or Green Township comes down to the address, and we sort that out. By Census figures the typical home dates from 1958 in ZIP 45211 and 1962 in 45238, so plenty of mid-century houses still run original entrance cable into older panels. A limb tugging at the drop can leave harm hidden well past the break you notice. Ring early, since the morning after fills fast, and approve a price before work.',
+    'Western Hills is not one town, so whether your storm repair goes through the city, Cheviot or Green Township comes down to the address, and we sort that out. By Census figures the typical home dates from 1958 in ZIP 45211 and 1962 in 45238, so plenty of mid-century houses still run original entrance cable into older panels. On cable that age, a limb tugging at the drop can leave harm hidden well past the break you notice. Ring early, since the morning after fills fast, and you approve a price before work.',
   emergencyParagraph:
     'From Glenway Avenue to Ferguson Road, a storm-dark house in Western Hills has no furnace or AC and no sump pump, and the rain may not be done. Give 911 and Duke Energy Ohio the first word about any low or fallen wire. Our schedule packs tight by breakfast, though an electrician still reaches most calls that day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Western Hills',
-        body: 'Both neighbours’ windows are lit and you’re hunting through a drawer for the flashlight. Then the trouble almost always sits on your equipment. The utility’s share runs from the poles along the line to your house and stops at the meter. Everything after that, the meter box, the mast and its hardware, the weatherhead and the panel inside, is the homeowner’s, and that meter box surprises people most. Crews won’t feed power into a torn box or bent mast, so you wait for a licensed electrician’s repair and an inspector’s approval. We photograph the damage, mend it, file with the office that covers your street and arrange the reconnect.',
+        body: 'When both neighbors’ windows are lit and you’re hunting through a drawer for the flashlight, the trouble almost always sits on your equipment. The utility’s share runs from the poles along the line to your house and stops at the meter. Everything after that, the meter box, the mast and its hardware, the weatherhead and the panel inside, is the homeowner’s, and that meter box surprises people most. Crews won’t feed power into a torn box or bent mast, so you wait for a licensed electrician’s repair and an inspector’s approval. We photograph the damage, mend it, file with the office that covers your street and arrange the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Western Hills',
@@ -46,11 +46,11 @@ export const westernHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Western Hills without power when the street has it back?',
-        a: 'Line crews restore what the utility owns, and the meter is where their job ends. If a limb ripped your meter box off the wall or bent the mast, that’s your equipment, and nobody will energise it until a licensed electrician has repaired it and an inspector has approved it.',
+        a: 'Line crews restore what the utility owns, and the meter is where their job ends. If a limb ripped your meter box off the wall or bent the mast, that’s your equipment, and nobody will energize it until a licensed electrician has repaired it and an inspector has approved it.',
       },
       {
         q: 'What does my insurer need after storm damage in Western Hills?',
-        a: 'Your adjuster will expect photographs taken before a single part is changed and a bill that shows the job piece by piece. Storm damage on the homeowner’s side goes to your own insurer, never the utility, and your policy wording decides it. We take the pictures, write the bill, and qualifying homeowners can finance.',
+        a: 'Your adjuster will expect photographs taken before a single part is changed and a bill that shows the job piece by piece. Storm damage on the homeowner’s side goes to your own insurer, never the utility, and your policy wording decides it. We take the pictures and write the itemized bill, and qualifying homeowners can finance the repair.',
       },
       {
         q: 'How soon can you get to Western Hills after a storm?',

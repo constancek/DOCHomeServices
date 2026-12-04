@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price basement lighting in Williamsburg?',
-        a: 'One flat rate, quoted once we have seen the cellar and before any drilling. The figure reflects fixture count, the layout, open joists versus a finished ceiling and whether a separate circuit is needed. Qualifying homeowners can finance the job.',
+        a: 'You get one flat rate, quoted once we have seen the cellar and before any drilling starts. It reflects how many fixtures you want, the layout, whether we’re working through open joists or a finished ceiling, and whether a separate circuit is needed. Qualifying homeowners can finance the job.',
       },
       {
         q: 'How much time does basement lighting take in Williamsburg?',

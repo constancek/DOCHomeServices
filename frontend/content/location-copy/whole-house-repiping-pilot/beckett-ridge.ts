@@ -31,7 +31,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Beckett Ridge',
-        body: 'Our plumber goes over every reachable stretch of supply line, reads pressure at the fixtures and looks hard at the material and its fittings. Polybutylene, leaks in several spots or corrosion around old joints tip the scales toward replacing everything. One failed run in a healthy system gets repaired by itself. If a remodel or an addition in Beckett Ridge is on the calendar, that is the cleanest time to do the whole house, with the framing already exposed. The owner signs a firm number before work, and we pull the permit where code requires one.',
+        body: 'Our plumber goes over every reachable stretch of supply line, reads pressure at the fixtures and looks hard at the material and its fittings, because those findings decide the scope. Polybutylene, leaks in several spots or corrosion around old joints tip the scales toward replacing everything, while one failed run in a healthy system gets repaired by itself. If a remodel or an addition in Beckett Ridge is on the calendar, that is the cleanest time to do the whole house, with the framing already exposed. The owner signs a firm number before work, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Beckett Ridge',

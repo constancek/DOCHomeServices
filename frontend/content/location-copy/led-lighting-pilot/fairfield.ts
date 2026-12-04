@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Fairfield',
-        body: 'Kitchen cabinet strips are the wiring job we handle most in Fairfield. Each run needs a concealed feed behind the uppers and a switch somewhere handy, and some 1970s kitchens need their own circuit to carry it. A dimmer that hums or makes a new LED shimmer is quicker. Those controls were designed for heavy incandescent loads, so a replacement rated for LED fixes it. Worn toggles and aging fixture leads get updated to current code as we go. You approve wiring costs up front, and permits run through the city’s Building and Zoning Division when one is required.',
+        body: 'Kitchen cabinet strips are the wiring job we handle most in Fairfield. Each run needs a concealed feed behind the uppers and a switch somewhere handy, and some 1970s kitchens need their own circuit to carry it. A dimmer that hums or makes a new LED shimmer is a quicker fix: those controls were designed for heavy incandescent loads, so a replacement rated for LED cures it. Worn toggles and aging fixture leads get updated to current code as we go. You approve wiring costs up front, and when a permit is required, it runs through the city’s Building and Zoning Division.',
       },
       {
         title: 'LED Color Temperature by Room in Fairfield',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Fairfield?',
-        a: 'The lamps and fixtures are a small part of it now. Labor and wiring drive the price, such as cabinet strips, ceiling cans, a dedicated circuit or dimmers that won’t play well with LED. One flat quote, based on fixture count, complexity and lighting style, comes before we start. Qualifying homeowners can arrange financing.',
+        a: 'The price comes mostly from labor and wiring, because the lamps and fixtures are a small part of it now: cabinet strips, ceiling cans, a dedicated circuit or dimmers that won’t play well with LED. Before we start you get one flat quote based on fixture count, complexity and lighting style, and qualifying homeowners can arrange financing for it.',
       },
       {
         q: 'Why are the LED bulbs I just put in flickering?',

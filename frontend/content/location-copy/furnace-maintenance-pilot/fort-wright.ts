@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright is ranch and split-level country: the median home dates from 1974, by Census figures, and hardly any predate 1940. Gas heats 65.3% of homes. Expect a furnace in the basement or a utility room, likely the second the house has owned, vented through metal pipe rather than an old brick chimney. That makes our visit mostly cleaning and testing: filter, blower, burners, safety switches. Rented apartments are a landlord’s booking. You hear the price before we lift a panel, and nothing gets sold to a furnace that’s fine.',
+    'Fort Wright is ranch and split-level country: the median home dates from 1974, by Census figures, and hardly any predate 1940. Gas heats 65.3% of homes, and you can expect the furnace in the basement or a utility room, likely the second one the house has owned, vented through metal pipe rather than an old brick chimney. With equipment that young, our visit is mostly cleaning and testing the filter, blower, burners and safety switches. Rented apartments are booked by the landlord. You hear the price before we lift a panel, and nothing gets sold to a furnace that’s fine.',
   commonIntro:
     'Ranches and split-levels from the 1960s and 1970s, plus apartment buildings, supply most of our furnace work in Fort Wright. Bookings tend to follow:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For owners in Fort Wright, the visit is worth it on a furnace with no paper trail, in a house bought this year, when a burnt smell lingers at the registers, when a new squeal or rattle starts, or when the cycles get choppy. Landlords with a few rental units get the most from a single round. Hold off on a furnace serviced within the year that runs as it should. No heat: book Furnace Repair. A crack already spotted in the heat exchanger: save for the replacement. Heat pump or boiler: those services. Filters and open vents are your part. Yearly is our advice.',
+        body: 'For owners in Fort Wright, the visit is worth it on a furnace with no paper trail, in a house bought this year, when a burnt smell lingers at the registers, when a new squeal or rattle starts, or when the cycles get choppy. Landlords with a few rental units get the most from a single round. Hold off on a furnace serviced within the year that runs as it should. A furnace giving no heat calls for a Furnace Repair booking instead, and if a crack has already been spotted in the heat exchanger, save the money for the replacement. Homes on a heat pump or boiler belong with those services. Between visits, filters and open vents are your part, and once a year is our advice for the visit itself.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Fort Wright',
-        body: 'Gas leads in Fort Wright. On a gas furnace the visit covers how the burners light and burn, the igniter and flame sensor, a leak check at the gas fitting, and a look at the heat exchanger and the metal vent pipe. Many other homes heat with electricity, which can mean a heat pump or an electric furnace. For the furnace, elements and sequencers get metered, wiring gets checked and airflow is measured through the house.',
+        body: 'Gas leads in Fort Wright, so most visits are to a gas furnace. There the visit covers how the burners light and burn, the igniter and flame sensor, a leak check at the gas fitting, and a look at the heat exchanger and the metal vent pipe. Many other homes heat with electricity, which can mean a heat pump or an electric furnace. For an electric furnace, elements and sequencers get metered, wiring gets checked and airflow is measured through the house.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Wright Book Furnace Maintenance With Us',
     whyParagraph:
-      'We service a lot of mid-century basements and apartment furnaces in Fort Wright. Each technician is licensed and insured and has passed a background check and drug test, and every job starts with a flat price you approve.',
+      'We service a lot of mid-century basements and apartment furnaces in Fort Wright, so the technician at your door has likely worked on a setup like yours. Each one is licensed and insured and has passed a background check and drug test, and every job starts with a flat price you approve.',
     sharedFaqs: [
       {
         q: 'How do you price a furnace tune-up in Fort Wright?',
@@ -52,7 +52,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'What can I safely do for my furnace myself?',
-        a: 'Swap a dirty filter, keep floor registers and return grilles open, and put fresh batteries in the thermostat before winter. Store nothing against the furnace. Burner compartment and gas valve: hands off, and call us. That covers your part.',
+        a: 'Swap a dirty filter, keep floor registers and return grilles open, put fresh batteries in the thermostat before winter, and store nothing against the furnace. That covers your part. The burner compartment and gas valve are a different matter, so keep your hands off those and call us instead.',
       },
     ],
   },

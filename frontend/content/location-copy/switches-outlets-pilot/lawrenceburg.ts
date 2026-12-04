@@ -28,11 +28,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Lawrenceburg',
-        body: 'Two wires carry current through a GFCI, out to whatever is plugged in and back again, and the device keeps comparing the two. The instant the return comes up short, it assumes current has found a path through someone and opens the circuit. Dampness never trips it directly; it only creates the path. Code wants this protection at kitchen counters, in baths and garages, in basements and at outdoor receptacles. Across Lawrenceburg, older basements and kitchens are where it’s most often absent, and a receptacle that’s been under water gets replaced, not reset. USB receptacles earn a spot wherever tablets charge overnight.',
+        body: 'Two wires carry current through a GFCI, out to whatever is plugged in and back again, and the device keeps comparing the two. The instant the return comes up short, it assumes current has found a path through someone and opens the circuit. Dampness never trips it directly; it only creates that path, which is why code wants this protection at kitchen counters, in baths and garages, in basements and at outdoor receptacles. Across Lawrenceburg, older basements and kitchens are where it’s most often absent, and a receptacle that’s been under water gets replaced, not reset. While we’re updating receptacles, USB ones earn a spot wherever tablets charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Lawrenceburg',
-        body: 'Before calling us in Lawrenceburg, remember that a dead receptacle is often downstream of a GFCI that tripped in a bath, the kitchen, the garage, the basement or outdoors, so press each reset firmly. After that, open the panel and look for a handle that’s moved off its row. A wall switch near the door may control the dead receptacle, so try it. New USB receptacles or smart switches are handy, but neither repairs a fault. Heat at the plate, buzzing, scorching, sparks or a breaker that throws itself again right away mean you call an electrician.',
+        body: 'Before calling us in Lawrenceburg, remember that a dead receptacle is often downstream of a GFCI that tripped in a bath, the kitchen, the garage, the basement or outdoors, so press each reset firmly. After that, open the panel and look for a handle that’s moved off its row. A wall switch near the door may control the dead receptacle, so try it. If the receptacle still won’t wake up, swapping in a USB receptacle or smart switch won’t change that, because handy as they are, neither repairs a fault. Heat at the plate, buzzing, scorching, sparks or a breaker that throws itself again right away mean you call an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Lawrenceburg',
@@ -45,7 +45,7 @@ export const lawrenceburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will outlet work cost in Lawrenceburg?',
-        a: 'The figure is flat and comes after testing; nothing moves until you approve it. Receptacle and switch count does most of the work on the price, with GFCI or USB units and any repairs to the wiring or panel adding to it. Financing is on offer, and overtime never shows up on the bill.',
+        a: 'The figure is flat and comes after testing, and nothing moves until you approve it. Most of the price comes from the receptacle and switch count, with GFCI or USB units and any repairs to the wiring or panel adding to it. Financing is on offer, and overtime never shows up on the bill.',
       },
       {
         q: 'How does a GFCI outlet sense danger?',

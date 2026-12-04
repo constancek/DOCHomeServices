@@ -27,7 +27,7 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Loveland Park',
-        body: 'We open the drain and let the tank run until the mineral grit on its floor washes out; that layer is what the burner or elements have been heating through. Then the anode rod, which sacrifices itself so the tank’s steel survives, comes out for a look. Worn to bare wire, it gets a quote. The temperature and pressure valve gets tested and its pipe followed to the end. Electric tanks, frequent here, get both elements and thermostats checked; gas tanks get burner, pilot, flue and gas fitting. In older basements we inspect the shutoff hard. Every repair waits for your approval.',
+        body: 'We open the drain and let the tank run until the mineral grit on its floor washes out, since that layer is what the burner or elements have been heating through. Then the anode rod, which sacrifices itself so the tank’s steel survives, comes out for a look, and if it’s worn to bare wire you get a quote for a new one. The temperature and pressure valve gets tested and its pipe followed to the end. Electric tanks, frequent here, get both elements and thermostats checked, while gas tanks get the burner, pilot, flue and gas fitting looked over. In older basements we give the shutoff a hard inspection as well. Every repair waits for your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Loveland Park',
-        body: 'Gas or electric, tank heaters get drained and their anode checked, then fuel-specific checks: burner and flue for gas, elements and thermostats for electric. Tankless units get descaled, with a cleaning fluid pumped through the heat exchanger, and a rinse of the inlet screen. With houses in Loveland Park running from the 1920s to now, we see every type. Tankless comes up only when a tank is due for replacing.',
+        body: 'With houses in Loveland Park running from the 1920s to now, we see every type of heater, and each gets its own service. Gas or electric, tank heaters get drained and their anode checked, then fuel-specific checks: burner and flue for gas, elements and thermostats for electric. Tankless units get descaled, with a cleaning fluid pumped through the heat exchanger, and a rinse of the inlet screen. Switching to tankless comes up only when a tank is due for replacing, so a maintenance visit stays about the heater you already have.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Book Water Heater Maintenance With Us',
     whyParagraph:
-      'We service both halves of Loveland Park, river-lot houses and newer builds, on either side of the county line. Licensed, insured, background-checked and drug-tested technicians, with a flat price settled before work.',
+      'We service both halves of Loveland Park, river-lot houses and newer builds, on either side of the county line. Whichever side you’re on, the technicians are licensed, insured, background-checked and drug-tested, and the flat price is settled before work.',
     sharedFaqs: [
       {
         q: 'How do you price water heater maintenance in Loveland Park?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'East Walnut Hills water heaters live in two kinds of buildings. Census figures show 49.3% of the housing predates 1940, mostly houses with the heater in a basement and older venting above it. Much of the rest is mid-century or later apartments and condos, where the heater often sits in a closet or utility space inside the unit. Gas service is common here. Whichever you have, you hear what failed and the flat price before we do the work.',
+    'Water heaters in East Walnut Hills live in two kinds of buildings. Census figures show 49.3% of the housing predates 1940, and those are mostly houses with the heater in a basement and older venting running above it. Much of the rest is mid-century or later apartments and condos, where the heater often sits in a closet or utility space inside the unit, so reaching it is a different job. Gas service is common in both, which means most of the heaters we open here have a burner and a vent to check along with the tank. Whichever building you have, you hear what failed and the flat price before we do the work.',
   emergencyParagraph:
-    'For a leak, turn the cold inlet handle above the tank, then shut its gas or breaker. Gas odor sends you outdoors with every switch left alone; Duke Energy takes the call from the sidewalk. A carbon monoxide alarm empties the house. Young children and older residents can’t wait long. Same day on most calls, weekends included.',
+    'For a leak, turn the cold inlet handle above the tank, then shut off its gas or breaker. If you smell gas, go outdoors and leave every switch alone, then call Duke Energy from the sidewalk, and if a carbon monoxide alarm sounds, everyone leaves the house. Young children and older residents can’t wait long without hot water, and we reach most calls the same day, weekends included.',
   commonIntro:
     'East Walnut Hills water heater calls come from old houses and from mid-century condo and apartment buildings. These are the common ones:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in East Walnut Hills?',
-        body: 'The label on the heater gives its install date, and a 1910 house can easily hold a tank from the last decade. On a dry tank, worn thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes are all fixable. Once the tank body itself weeps, the lining is gone and only replacement answers it. You see both prices side by side and decide. Condo owners should check whether the association has contractor rules before an install day. Where a permit applies, we pull it.',
+        body: 'The label on the heater gives its install date, and a 1910 house can easily hold a tank from the last decade, so the age of the house tells you little. On a dry tank, worn thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes are all fixable. Once the tank body itself weeps, the lining is gone and only replacement answers it. You see both prices side by side and decide. If replacement wins and you own a condo, check whether the association has contractor rules before install day. Where a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why East Walnut Hills Homeowners Call Us for Water Heater Repair',

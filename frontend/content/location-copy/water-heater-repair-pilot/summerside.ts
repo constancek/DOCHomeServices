@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'In Summerside, water heater repair splits between houses and apartments. Census figures show about a third of homes are in buildings of five or more units, where the tank usually sits in a small closet, one per unit. The houses and condos mostly went up from the 1960s to the 1990s, so their heaters have been swapped at least once and sit in basements or utility rooms. Renters, owners and managers all call us. We find the fault and agree the price before we begin.',
+    'In Summerside, water heater repair splits between houses and apartments. Census figures show about a third of homes are in buildings of five or more units, where the tank usually sits in a small closet, one per unit. The houses and condos mostly went up from the 1960s to the 1990s, so their heaters have been swapped at least once and sit in basements or utility rooms. Renters, owners and managers all call us, and whoever books, we find the fault and agree the price before we begin.',
   emergencyParagraph:
-    'For a leaking closet tank, turn the handle on the pipe above it, then cut its fuel or power. Gas smell: get the household outdoors without flipping lights, then phone the utility. A CO alarm means nobody stays inside. Infants, older relatives and anyone sick struggle most. Same-day visits on most calls, weekends too.',
+    'For a leaking closet tank, turn the handle on the pipe above it, then cut its fuel or power. If you smell gas, get the household outdoors without flipping lights, then phone the utility, and if a CO alarm sounds, nobody stays inside. Infants, older relatives and anyone sick have the hardest time going without hot water, so we make same-day visits on most calls, weekends too.',
   commonIntro:
     'Summerside calls come from apartment closets, condos and 1970s and 1980s houses. These problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Summerside calls need no visit at all. Closet tanks in the apartments are small, and a second shower right after the first can leave only cold; an hour later it’s back. A dial knocked gives tepid taps. Electric units stop when the panel breaker flips. Gas units stop with the supply handle shut or the pilot out, and with no gas odor you can relight by the steps printed on the jacket. Phone us once the carpet by the closet gets wet, the hot water runs brown, or the tank cracks and rumbles. Tenants should tell the landlord first. We test, quote and repair after approval.',
+        body: 'Plenty of Summerside calls need no visit at all. Closet tanks in the apartments are small, and a second shower right after the first can leave only cold; an hour later it’s back. A dial that got knocked gives tepid taps, an electric unit stops when the panel breaker flips, and a gas unit stops with the supply handle shut or the pilot out, which you can relight by the steps printed on the jacket as long as there is no gas odor. Phone us once the carpet by the closet gets wet, the hot water runs brown, or the tank cracks and rumbles, though tenants should tell the landlord first. We test, quote and repair after approval.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Summerside?',
-        body: 'Most Summerside buildings went up in the 1970s and 1980s, yet the heater inside may be just a few years old, so read its sticker before deciding anything. A worn thermocouple or burned element gets fixed. A stuck gas valve, faulty thermostat or noisy relief valve does too, and anode rods and dip tubes swap out easily. Once the steel shell itself weeps, there’s no saving it. You see a repair figure and a replacement figure side by side. Condo and apartment closets are tight, so we measure the opening and door before quoting a new unit. Tankless comes up only if you raise it.',
+        body: 'Most Summerside buildings went up in the 1970s and 1980s, yet the heater inside may be just a few years old, so read its sticker before deciding anything. Plenty of failures are worth fixing: a worn thermocouple or burned element, a stuck gas valve, a faulty thermostat or a noisy relief valve, and anode rods and dip tubes swap out easily. Once the steel shell itself weeps, though, there’s no saving it. In every case you see a repair figure and a replacement figure side by side. Condo and apartment closets are tight, so if you lean toward a new unit, we measure the opening and door before quoting it. Tankless comes up only if you raise it.',
       },
     ],
     whyTitle: 'Why Summerside Residents and Landlords Call Us',
@@ -46,7 +46,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'Is it better to repair or replace a Summerside water heater?',
-        a: 'A dry shell with one dead part is worth fixing. A shell that seeps water is finished. The sticker on the side shows the year it went in, which helps more than the building’s age. Owners and landlords get two quotes and pick.',
+        a: 'A dry shell with one dead part is worth fixing, but a shell that seeps water is finished. To judge your own heater, check the sticker on the side, which shows the year it went in and tells you more than the building’s age does. Owners and landlords then get two quotes, repair and replacement, and pick.',
       },
       {
         q: 'Why does my hot water run out fast or never show up?',

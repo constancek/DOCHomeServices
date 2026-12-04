@@ -12,7 +12,7 @@ export const springGroveVillage: LocationServiceCopy = {
     },
     {
       q: 'Who handles a broken porch light in a rental in Spring Grove Village?',
-      a: 'Whoever owns the house, if that lamp came with the lease. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied electrical fixtures in good and safe working order. Renters may screw in a bulb, but new lamps wait for the owner’s okay, and the owner calls us out. We install lights, not leases.',
+      a: 'Whoever owns the house, if that lamp came with the lease. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied electrical fixtures in good and safe working order, so a broken porch light falls to the owner. Renters may screw in a bulb, but new lamps wait for the owner’s okay, and the owner is the one who calls us out. Our part is the lights themselves, and the lease stays between you and your landlord.',
     },
   ],
   overrides: {

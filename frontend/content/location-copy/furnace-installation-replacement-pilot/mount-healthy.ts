@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Mount Healthy are rented, by Census figures, so the caller is often a landlord. The houses lean old, with 29.3% put up by 1939: picture the furnace in a cellar, its flue tied into a masonry chimney, and duct runs drawn for a heating plant from another era. A high-efficiency model exits through PVC on a side wall and has to drain condensate. Owners get a firm number before we lift a wrench, plus a straight answer when fixing it costs less.',
+    'Half the homes in Mount Healthy are rented, by Census figures, so the caller is often a landlord. The houses lean old, with 29.3% put up by 1939: picture the furnace in a cellar, its flue tied into a masonry chimney, and duct runs drawn for a heating plant from another era. That setup changes at replacement, because a high-efficiency model leaves the chimney behind, exits through PVC on a side wall and has to drain condensate. Owners get a firm number before we lift a wrench, plus a straight answer when fixing it costs less.',
   emergencyParagraph:
-    'NOAA puts about 100 freezing nights a year here, so a dead furnace is serious for anyone frail, young or sick. Should you smell gas, get out with your hands off the switches and ring the gas company outside. When the CO alarm goes, clear the house first. Most calls get a same-day replacement when stocked, weekends too.',
+    'NOAA puts about 100 freezing nights a year here, so a dead furnace is serious for anyone frail, young or sick. Rule out danger before anything else: should you smell gas, get out with your hands off the switches and ring the gas company from outside, and when the CO alarm goes, clear the house first. After that, most calls get a same-day replacement when the furnace is stocked, weekends too.',
   commonIntro:
     'Cellar furnaces under pre-war houses and closet units in apartment buildings make up most of our replacement work in Mount Healthy. What usually tips it:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Mount Healthy',
-        body: 'Capacity is matched to the dwelling, house or flat, by calculating what it sheds on a hard Cincinnati night, and the old data plate gets ignored. Oversize a furnace and it fires, stops, fires again, with hot and cold rooms to show for it. Gas service is common in Mount Healthy, so a gas unit normally replaces a gas unit; places on electric heat with no gas piping keep electric. Radiators fed by a boiler call for a boiler. Flue, piping and ducts are inspected up front, permits handled, and the old cabinet goes on our truck. Expect quieter cycles.',
+        body: 'Capacity is matched to the dwelling, house or flat, by calculating what it sheds on a hard Cincinnati night, and the old data plate gets ignored. Oversize a furnace and it fires, stops, fires again, with hot and cold rooms to show for it, while a correctly sized one runs quieter cycles. Gas service is common in Mount Healthy, so a gas unit normally replaces a gas unit; places on electric heat with no gas piping keep electric, and radiators fed by a boiler call for a boiler. Flue, piping and ducts are inspected up front, permits handled, and the old cabinet goes on our truck.',
       },
       {
         title: 'Financing a New Furnace in Mount Healthy',
@@ -42,11 +42,11 @@ export const mountHealthy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Healthy Choose Us for Furnace Installation',
     whyParagraph:
-      'Owned by one family since 1993, we know the cellars and closets of Mount Healthy. Each tech holds a license and insurance and has cleared a background check and drug screen. Owners okay one flat figure up front.',
+      'Owned by one family since 1993, we know the cellars and closets of Mount Healthy where furnaces get tucked away. Each tech holds a license and insurance and has cleared a background check and drug screen, and owners okay one flat figure up front.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Mount Healthy?',
-        a: 'There’s one flat figure, given before anything is unhooked. Fuel, the capacity the place calls for, venting changes, duct condition and the route out all shift it, and hauling equipment up a cramped cellar stair takes longer than a closet swap upstairs. Financing exists for those who want it.',
+        a: 'There’s one flat figure, given before anything is unhooked. Fuel, the capacity the place calls for, venting changes, duct condition and the route out all shift it, since hauling equipment up a cramped cellar stair takes longer than a closet swap upstairs. Financing exists for those who want to spread that figure out.',
       },
       {
         q: 'Should a furnace in Mount Healthy be repaired or replaced?',

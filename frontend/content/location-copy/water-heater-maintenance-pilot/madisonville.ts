@@ -27,32 +27,32 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Madisonville',
-        body: 'An old cellar by Bramble Avenue or a new closet off Red Bank Road, our checklist doesn’t change. Mineral silt rides in with the supply and settles inside the tank, so the flame or elements push their heat through a layer of it, hence the grumbling. Draining and flushing clears that layer. Then the anode rod: its job is corroding so the shell stays sound, and once it’s eaten to bare wire we quote a fresh rod. We lift the relief valve lever and trace the discharge pipe down. Gas units: burner, pilot, vent and gas joint. Electric: elements and thermostats. Fixes are priced and wait for your yes.',
+        body: 'An old cellar by Bramble Avenue or a new closet off Red Bank Road, our checklist doesn’t change. Mineral silt rides in with the supply and settles inside the tank, so the flame or elements push their heat through a layer of it, hence the grumbling, and draining and flushing clears that layer. Then comes the anode rod, whose job is corroding so the shell stays sound, and once it’s eaten to bare wire we quote a fresh rod. We lift the relief valve lever and trace the discharge pipe down. On gas units we also check the burner, pilot, vent and gas joint, and on electric units the elements and thermostats. Any fixes are priced and wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book the visit in Madisonville for any of four reasons: a tank on Whetsel or Bramble that still heats fine but whose drain has never been opened, a home bought without a scrap of paperwork, a grumble that started this season, or a landlord with heaters scattered across a complex. Don’t spend the money on a tank weeping through its shell; only a new one cures that. Brown hot water, or a heater plainly near retirement, gets the same verdict: put the fee toward the replacement. Handy owners may drain a bucket or two in between. We advise a yearly service.',
+        body: 'Book the visit in Madisonville for any of four reasons: a tank on Whetsel or Bramble that still heats fine but whose drain has never been opened, a home bought without a scrap of paperwork, a grumble that started this season, or a landlord with heaters scattered across a complex. Don’t spend the money on a tank weeping through its shell; only a new one cures that. Brown hot water, or a heater plainly near retirement, gets the same verdict: put the fee toward the replacement. Handy owners may drain a bucket or two in between, though we still advise a yearly service.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Madisonville',
-        body: 'Fuel splits along the same line: the older houses near Whetsel Avenue mostly heat with gas, the newer apartment buildings far more often with electricity. On gas, we look at the burner, pilot and vent; on electric, every element and thermostat gets tested. Every tank is drained and its anode inspected. Tankless units get descaled through the heat exchanger with cleaning solution, and their inlet filter rinsed. Tankless comes up at replacement time, if you raise it.',
+        body: 'Fuel splits along the same line: the older houses near Whetsel Avenue mostly heat with gas, the newer apartment buildings far more often with electricity, and the maintenance follows the fuel. On gas, we look at the burner, pilot and vent, and on electric, every element and thermostat gets tested. Whatever the fuel, every tank is drained and its anode inspected. Tankless units get descaled through the heat exchanger with cleaning solution and their inlet filter rinsed, and for tank owners, switching to tankless comes up at replacement time only if you raise it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Pre-1940 basements on one side of Madisonville and big apartment complexes on the other keep us busy here. Licensed, insured technicians, background checks and drug tests on every one, and a flat price approved before work.',
+      'Pre-1940 basements on one side of Madisonville and big apartment complexes on the other keep us busy here, and the same standards apply on both sides. Every technician is licensed and insured, background-checked and drug-tested, and you approve a flat price before work starts.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Madisonville?',
-        a: 'A single flat rate, quoted before we start. It moves with tank or tankless, the fuel, and the access; hauling tools down narrow 1930s basement stairs takes longer than opening a hallway closet. Landlords get every unit priced on one quote. Worn parts are listed separately, and you decide.',
+        a: 'A single flat rate, quoted before we start. The price moves with tank or tankless, the fuel and the access, since hauling tools down narrow 1930s basement stairs takes longer than opening a hallway closet. Landlords get every unit priced on one quote. If we find worn parts during the visit, they are listed separately and you decide what to do about them.',
       },
       {
         q: 'How often should a water heater be flushed?',
-        a: 'We advise once a year. If it begins to grumble or pop between visits, call sooner, since that noise means sediment is settling on the bottom. In a building with many tanks, doing them all on one visit keeps the dates in one place.',
+        a: 'We advise once a year, which keeps sediment from building up on the bottom of the tank. If it begins to grumble or pop between visits, call sooner, since that noise means sediment is already settling there. In a building with many tanks, doing them all on one visit keeps the service dates in one place.',
       },
       {
         q: 'Can I drain the water heater on my own?',
-        a: 'Running a bucket or two off the drain valve between our visits is a fine owner job. Hand the rest to a technician: an aged valve that may not seat again, any work near the burner, and lifting the relief valve lever. Renters in the Madison Road complexes should leave the owner’s tank to the owner.',
+        a: 'Yes, running a bucket or two off the drain valve between our visits is a fine owner job. The rest belongs with a technician: an aged valve that may not seat again once it is opened, any work near the burner, and lifting the relief valve lever. If you rent in one of the Madison Road complexes, the tank belongs to the owner, so leave draining it to them.',
       },
     ],
   },

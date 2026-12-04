@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Up Colerain Avenue in Mount Airy, beside the biggest park in the city’s system, our plumbing calls mostly come from apartment kitchens and baths. Census figures put the median build year at 1964, and nearly two in five units sit in buildings of five or more, so cartridges, flush valves and shared risers from the 1960s and 1970s are still in daily service. Three in five homes are rented. Owners and managers book the work, and tenants should tell management first. We diagnose, then one fixed price waits for approval.',
+    'Up Colerain Avenue in Mount Airy, beside the biggest park in the city’s system, our plumbing calls mostly come from apartment kitchens and baths. Census figures put the median build year at 1964, and nearly two in five units sit in buildings of five or more, so cartridges, flush valves and shared risers from the 1960s and 1970s are still in daily service. With three in five homes rented, owners and managers book the work, and tenants should tell management first. We diagnose, then one fixed price waits for approval.',
   emergencyParagraph:
-    'A flooding toilet or a burst washer hose in one apartment drips into the unit underneath within minutes, and the bill climbs by the hour. Shut the fixture’s stop or the building main, and guide older neighbors past the wet hallway. Pipes along outside walls can freeze once nights fall below freezing. Most repairs are same-day, weekends too.',
+    'A flooding toilet or a burst washer hose in one apartment drips into the unit underneath within minutes, and the bill climbs by the hour. Shut the fixture’s stop or the building main, and guide older neighbors past the wet hallway. Winter adds its own risk, since pipes along outside walls can freeze once nights fall below freezing. Most repairs are same-day, weekends too.',
   commonIntro:
     'In the apartment blocks and mid-century houses along Colerain Avenue in Mount Airy, these are the usual complaints.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Airy',
-        body: 'A single bathroom tap in Mount Airy that has gone weak usually has a gritty aerator, and rinsing it is step one. A whole unit running weak means its supply branch is failing. A kitchen sink that clogs monthly has scraps packed in the trap or a blockage deeper in the shared line, and we confirm which before clearing it, so the tenant isn’t calling again by next month.',
+        body: 'A single bathroom tap in Mount Airy that has gone weak usually has a gritty aerator, and rinsing it is step one. When a whole unit runs weak, the trouble sits further back and means its supply branch is failing. Clogs follow the same logic. A kitchen sink that clogs monthly has scraps packed in the trap or a blockage deeper in the shared line, and we confirm which before clearing it, so the tenant isn’t calling again by next month.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Airy Choose Us for Plumbing Repair',

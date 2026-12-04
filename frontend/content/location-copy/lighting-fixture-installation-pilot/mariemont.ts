@@ -2,21 +2,21 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'John Nolen laid out Mariemont for Mary Emery starting in 1923, and the lighting in those cottages, row houses and small apartment blocks along Wooster Pike was planned for a much dimmer age. The middle home dates from 1945. Owners now want sconces by the stair, a chandelier that suits a Tudor or Colonial dining room, and brighter baths. Behind the plaster we usually meet shallow pans and wiring without a ground, so we examine those before quoting.',
+    'John Nolen laid out Mariemont for Mary Emery starting in 1923, and the lighting in those cottages, row houses and small apartment blocks along Wooster Pike was planned for a much dimmer age, with the middle home dating from 1945. Owners now want sconces by the stair, a chandelier that suits a Tudor or Colonial dining room, and brighter baths. Behind the plaster we usually meet shallow pans and wiring without a ground, so we examine those before quoting.',
   commonIntro:
     'Inside the village’s planned streets and in Mariemont Gardens across the tracks, these four lighting jobs lead our list.',
   localFaqs: [
     {
       q: 'Does a new porch light need approval in Mariemont?',
-      a: 'Interior fixtures are inside work. The village has seven local historic districts where any exterior change needs a Certificate of Appropriateness from the Architectural Review Board, so before an entry or porch light goes up we check with the village first. The Inspection Bureau, Inc. handles electrical inspections.',
+      a: 'It can. Interior fixtures are inside work, but the village has seven local historic districts where any exterior change needs a Certificate of Appropriateness from the Architectural Review Board, so before an entry or porch light goes up we check with the village first. Once it’s cleared, The Inspection Bureau, Inc. handles electrical inspections.',
     },
     {
       q: 'Can sconces go into plaster walls in a house in Mariemont?',
-      a: 'Yes. Each sconce gets its own wall box, and cable is fished down to a switch, which makes these new locations. In plaster we cut tidy openings and keep the patching small. You get a price for the route and any plaster repair before a single cut.',
+      a: 'Yes. Because each sconce is a new location, it gets its own wall box, and we fish cable down through the wall to a switch. In plaster we cut tidy openings and keep the patching small, and before a single cut you get a price for the cable route and any plaster repair.',
     },
     {
       q: 'If I rent an apartment in Mariemont, may a fixture be installed?',
-      a: 'Once your landlord agrees, and the landlord does the booking. ORC 5321.04(A)(4) makes it an Ohio landlord’s duty to keep supplied electrical fixtures in good and safe working order. Leases are yours to settle with the owner, and fixtures are our part. Bulbs you can change any time.',
+      a: 'Yes, once your landlord agrees, and the landlord does the booking. ORC 5321.04(A)(4) makes it an Ohio landlord’s duty to keep supplied electrical fixtures in good and safe working order, which is why the decision is theirs. Leases are yours to settle with the owner, and fixtures are our part, though bulbs you can change any time.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mariemont',
-        body: 'In a village built to a plan, the right fixture can make a room look the way its architect meant. When one goes dark, try a reliable bulb, flip the switch, open the panel door to look for a tripped handle and read the dimmer for an LED rating. With the old light down, we check how the pan sits in the plaster, whether the old rubber or cloth jacket has crumbled and whether any ground exists. Code shortfalls get corrected first. The new fixture then goes up, gets spliced and is switched on in front of you.',
+        body: 'In a village built to a plan, the right fixture can make a room look the way its architect meant. Before replacing one that has gone dark, though, try a reliable bulb, flip the switch, open the panel door to look for a tripped handle and read the dimmer for an LED rating. Once the old light is down, we check how the pan sits in the plaster, whether the old rubber or cloth jacket has crumbled and whether any ground exists, and any code shortfalls get corrected first. The new fixture then goes up, gets spliced and is switched on in front of you.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mariemont',
@@ -39,7 +39,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mariemont',
-        body: 'Period-looking fixtures now ship for LED bulbs too, so you keep the style while getting steady light, low electric use, cool shades and few bulb changes. A compact cottage kitchen works well with a ceiling fixture plus one above the sink. Dining rooms want the light over the table, and living rooms feel warmer with sconces beside the ceiling light.',
+        body: 'Period-looking fixtures now ship for LED bulbs too, so you keep the style while getting steady light, low electric use, cool shades and few bulb changes. Where they go depends on the room. A compact cottage kitchen works well with a ceiling fixture plus one above the sink, a dining room wants the light over the table, and a living room feels warmer with sconces beside the ceiling light.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Light Fixtures',

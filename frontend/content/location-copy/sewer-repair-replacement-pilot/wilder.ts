@@ -37,7 +37,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Wilder',
-        body: 'Scope the lateral before buying a home in Wilder, and again after any backup that comes back. In buildings where many units share a line, regular cleanouts strip away grease, soap residue and grit before they close the pipe. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and modern PVC outlasts both, so upkeep matters more than age here.',
+        body: 'Scope the lateral before buying a home in Wilder, and again after any backup that comes back, because the camera shows what the pipe looks like now rather than what its age suggests. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and modern PVC outlasts both, but upkeep matters more than age here. In buildings where many units share a line, regular cleanouts strip away grease, soap residue and grit before they close the pipe.',
       },
     ],
     whyTitle: 'Why Building Owners and Landlords in Wilder Choose Us for Sewer Repair',

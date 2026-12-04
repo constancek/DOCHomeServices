@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Addyston were standing by 1965, Census figures show, and six of every ten households rent. Company houses on Main and Church Streets went up before 1930, so original cloth-wrapped wire without a ground conductor is possible behind their walls. Houses from the 1960s and 1970s tend to run a kitchen on too few circuits, and a few could hide aluminum branch runs. Our meter goes on every circuit first. Sound wiring gets left alone. You approve a written scope and flat price before anything is cut.',
+    'Half the homes in Addyston were standing by 1965, Census figures show, and six of every ten households rent. Company houses on Main and Church Streets went up before 1930, so original cloth-wrapped wire without a ground conductor is possible behind their walls. Houses from the 1960s and 1970s tend to run a kitchen on too few circuits, and a few could hide aluminum branch runs. With that much variety, our meter goes on every circuit first, and sound wiring gets left alone. You approve a written scope and flat price before anything is cut.',
   commonIntro:
     'Down by the river, company cottages and apartment blocks alike tend to flag tired wiring in one of these ways in Addyston:',
   localFaqs: [
     {
       q: 'Is a tenant in Addyston at risk from ungrounded wiring?',
-      a: 'Yes. Without a ground, a frayed conductor can leave a lamp base or toaster case live, and the same fault can heat up inside a wall. Put the complaint in writing to your landlord. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they provide in good and safe working order. We deal with wiring, never lease disputes.',
+      a: 'Yes. Without a ground, a frayed conductor can leave a lamp base or toaster case live, and the same fault can heat up inside a wall where nobody sees it. The fix starts with the owner, so put the complaint in writing to your landlord: ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they provide in good and safe working order. Once the landlord calls, we deal with the wiring, never the lease dispute.',
     },
     {
       q: 'After the Ohio River gets into a basement, is the wiring safe in Addyston?',
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Addyston',
-        body: 'Swapping out brittle conductors in a company cottage removes the cracked insulation and loosened splices that start electrical fires, and faulty wiring is a leading cause of house fires. A proper ground conductor means three-slot receptacles actually protect what plugs into them. Fresh circuits let a window air conditioner, microwave and space heater share a flat without the lights sagging, and they leave headroom for heat pumps, bigger appliances, smart switches and better lighting. Landlords get fewer midnight tenant complaints, the building satisfies today’s code, and at sale time an updated system helps the asking price.',
+        body: 'Swapping out brittle conductors in a company cottage removes the cracked insulation and loosened splices that start electrical fires, and faulty wiring is a leading cause of house fires. The new runs carry a proper ground conductor, so three-slot receptacles actually protect what plugs into them. Adding fresh circuits at the same time lets a window air conditioner, microwave and space heater share a flat without the lights sagging, and it leaves headroom for heat pumps, bigger appliances, smart switches and better lighting later on. For landlords, that safer system means fewer midnight tenant complaints and a building that satisfies today’s code, and at sale time an updated system helps the asking price.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Addyston',
@@ -44,7 +44,7 @@ export const addyston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I budget to rewire a house in Addyston?',
-        a: 'There’s no figure until we’ve tested, and then you get one flat number. Square footage, how many new circuits go in, whether we’re fishing cable through old plaster or open framing, and the state of the panel all move it. Rewiring one flat is a fraction of the whole cottage.',
+        a: 'There’s no figure until we’ve tested, and then you get one flat number. Square footage, how many new circuits go in, whether we’re fishing cable through old plaster or open framing, and the state of the panel all move it, which is why rewiring one unit costs a fraction of the whole cottage.',
       },
       {
         q: 'Will we have to move out during a rewire in Addyston?',

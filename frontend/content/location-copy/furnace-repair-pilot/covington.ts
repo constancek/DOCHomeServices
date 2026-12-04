@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Most Covington heating calls take us down to a basement gas furnace in a house far older than the furnace. Census figures put 44.0% of homes at 1939 or earlier, and their ductwork was squeezed between plaster walls decades after construction, which is why the top floor runs cold. About 37.7% of homes heat with electricity, many of them apartments. Nearly half of Covington households rent, so the owner normally approves the repair. You’ll know the cause and the cost before a single part comes off.',
+    'Most heating calls in Covington take us down to a basement gas furnace in a house far older than the furnace. Census figures put 44.0% of homes at 1939 or earlier, and their ductwork was squeezed between plaster walls decades after construction, which is why the top floor runs cold. About 37.7% of homes heat with electricity, many of them apartments, and with nearly half of households in the city renting, the owner normally approves the repair. Whoever signs off, you’ll know the cause and the cost before a single part comes off.',
   emergencyParagraph:
     'Babies, older relatives and anyone ill feel it first, and in Covington that is often a top-floor flat or the back bedroom of a rowhouse. NOAA normals put CVG’s January low near 23F, cold enough to freeze pipes in a house left without heat. We get to most Covington furnace and heat pump calls that day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Rule out five things first. The thermostat has to be on heat, with fresh batteries. The furnace has its own switch, sometimes a wall switch near the basement stairs that gets flipped by mistake. Then the breaker, the filter, and the front cover, since many furnaces refuse to fire with it sitting loose. If one of those was the problem, skip the call. Book us for short-cycling, a thump at ignition or a breaker that won’t hold. On any whiff of gas, walk out without flicking a light or relighting the burner, and ring Duke Energy Kentucky from the sidewalk. A beeping carbon monoxide detector means the household leaves first.',
+        body: 'Rule out five things first. The thermostat has to be on heat, with fresh batteries. The furnace has its own switch, sometimes a wall switch near the basement stairs that gets flipped by mistake. After that come the breaker, the filter and the front cover, since many furnaces refuse to fire with the cover sitting loose. If one of those was the problem, skip the call. Book us for short-cycling, a thump at ignition or a breaker that won’t hold, because those come from inside the furnace. On any whiff of gas, walk out without flicking a light or relighting the burner, and ring Duke Energy Kentucky from the sidewalk. A beeping carbon monoxide detector means the household leaves first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Covington?',

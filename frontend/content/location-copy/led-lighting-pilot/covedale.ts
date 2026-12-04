@@ -27,7 +27,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Covedale',
-        body: 'Most houses in Covedale were built when one bulb per room was thought plenty, so going LED usually means adding light where people actually work. Current through an LED’s semiconductor becomes light without heating anything to a glow, while those 1950s bulbs burned most of their power off as heat. LED therefore draws less, runs cool and lasts far longer between changes. If one fitting has gone dark, try a spare bulb, then the switch and breaker. We assess the space, pick fittings and positions, plan connections, install, check brightness and confirm code compliance.',
+        body: 'Most houses in Covedale were built when one bulb per room was thought plenty, so going LED usually means adding light where people actually work. Current through an LED’s semiconductor becomes light without heating anything to a glow, while those 1950s bulbs burned most of their power off as heat, so LED draws less, runs cool and lasts far longer between changes. If one fitting has gone dark, try a spare bulb, then the switch and breaker. For a fuller upgrade, we assess the space, pick fittings and positions, plan connections, install, check brightness and confirm code compliance.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Covedale',
@@ -35,7 +35,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Covedale',
-        body: 'In Covedale, garages and basement workshops suit cool light, 4000K and above, so a dropped washer or a cut line shows clearly. Living rooms and bedrooms want warmth instead. Kitchens land between at 3000K, where a high-CRI lamp stops a roast from looking grey. A dimmer helps in any finished basement used for films or visitors, letting it move from bright to low.',
+        body: 'In Covedale, garages and basement workshops suit cool light, 4000K and above, so a dropped washer or a cut line shows clearly. Living rooms and bedrooms want warmth instead, and kitchens land between the two at 3000K, where a high-CRI lamp stops a roast from looking gray. In any finished basement used for films or visitors, a dimmer lets the room move from bright to low as the evening calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for LED Lighting',
@@ -48,7 +48,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'Why do my new LED bulbs flicker in an older house in Covedale?',
-        a: 'Look first at the dimmer. Designed around heavy filament loads, it makes LEDs pulse or crackle. A dimmer made for LED sorts it as a modest job. Where no dimmer exists, flicker may mean a loose connection, which we find and fix.',
+        a: 'Look first at the dimmer. One designed around heavy filament loads makes LEDs pulse or crackle, and swapping it for a dimmer made for LED is a modest job that sorts it out. Where no dimmer exists, the flicker may mean a loose connection, which we find and fix.',
       },
       {
         q: 'What color temperature should I pick for each room in Covedale?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'The 1950s were the busiest building decade in Wyoming, and the median house here dates to 1954, with about a quarter older still, from before 1940. That makes the typical repair a family bathroom where the toilet refills on its own in the middle of the night, a kitchen faucet weeping at the base or showers that have gone soft. Nearly nine in ten homes are detached houses lived in by their owners. We figure out what gave way, then you okay a flat rate before work begins.',
+    'The 1950s were the busiest building decade in Wyoming, and the median house here dates to 1954, with about a quarter older still, from before 1940. That makes the typical repair a family bathroom where the toilet refills on its own in the middle of the night, a kitchen faucet weeping at the base or showers that have gone soft, and since nearly nine in ten homes are detached houses lived in by their owners, it’s usually the owner who meets us at the door. We figure out what gave way, then you okay a flat rate before work begins.',
   emergencyParagraph:
-    'If an upstairs toilet spills over or a braided supply line lets go, the ceiling beneath takes the water, and the bill climbs hourly. Close the house valve, and keep Grandma or Grandpa out of the wet hallway. After the October 25 first freeze, exterior-wall lines are the ones that split. We reach most homes the same day, weekends too.',
+    'If an upstairs toilet spills over or a braided supply line lets go, the ceiling beneath takes the water, and the bill climbs hourly. Close the house valve, and keep Grandma or Grandpa out of the wet hallway. Cold weather adds its own risk, since after the October 25 first freeze, the lines in exterior walls are the ones that split. We reach most homes the same day, weekends too.',
   commonIntro:
     'Across the pre-war and post-war houses of Wyoming, four complaints keep coming up.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Wyoming',
-        body: 'When only one faucet runs thin, its aerator has usually caught sediment, and a rinse sorts it. When the whole pre-war house runs thin, the supply coming in has probably narrowed with age. A drain that backs up again soon after clearing points to a dirty trap or something further down. We pin it down, balance pressure and offer preventive check-ups, so the problem doesn’t return.',
+        body: 'When only one faucet runs thin, its aerator has usually caught sediment, and a rinse sorts it. When the whole pre-war house runs thin, the supply coming in has probably narrowed with age, which takes more than a rinse. A drain that backs up again soon after clearing points to a dirty trap or something further down the line. In each case we pin down the cause, balance pressure and offer preventive check-ups, so the problem doesn’t return.',
       },
     ],
     whyTitle: 'Why Families in Wyoming Choose Us for Plumbing Repair',

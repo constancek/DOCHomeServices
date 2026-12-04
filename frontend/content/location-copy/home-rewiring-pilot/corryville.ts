@@ -31,7 +31,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Corryville',
-        body: 'Meter readings, not the building’s age, tell us how big this gets. Often it’s one flat with tired wire, a couple of shared hallway runs, a kitchen needing proper lines, or ungrounded receptacles swapped for three-prong ones. Those are contained jobs. If every unit still hangs off the original system, the owner gets two figures, the targeted fix and the full building, where the larger one includes new breakers, loads spread evenly between units and a panel upgrade if the old one is full. The owner makes the call. Tenants should first try resetting a kitchen or bath GFCI, which can shut off neighboring outlets.',
+        body: 'Meter readings, not the building’s age, tell us how big this gets. Often it’s one flat with tired wire, a couple of shared hallway runs, a kitchen needing proper lines, or ungrounded receptacles swapped for three-prong ones, and those are contained jobs. If every unit still hangs off the original system, the owner gets two figures, the targeted fix and the full building, where the larger one includes new breakers, loads spread evenly between units and a panel upgrade if the old one is full. The owner makes the call. Before anyone books us, tenants should try resetting a kitchen or bath GFCI, since a tripped one can shut off neighboring outlets.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Corryville',

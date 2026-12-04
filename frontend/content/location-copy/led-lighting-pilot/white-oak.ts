@@ -27,7 +27,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in White Oak',
-        body: 'LED took over because it skips the hot filament. Current crosses a semiconductor and light comes straight out, so the fixture stays cool, the meter turns slower and the bulb outlives the old kind by a long way. That counts most in a basement rec room or a garage shop where the lights run all evening. Try a spare bulb, the wall toggle and the breaker before booking. When that doesn’t fix it, we size up the space, suggest fixtures and where they hang, plan each connection, install them, check the light at the workbench and the stairs, and confirm code.',
+        body: 'LED took over because it skips the hot filament. Current crosses a semiconductor and light comes straight out, so the fixture stays cool, the meter turns slower and the bulb outlives the old kind by a long way. That counts most in a basement rec room or a garage shop where the lights run all evening. If one of yours has quit, try a spare bulb, the wall toggle and the breaker before booking. When that doesn’t fix it, we size up the space, suggest fixtures and where they hang, plan each connection, install them, check the light at the workbench and the stairs, and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in White Oak',
@@ -44,7 +44,7 @@ export const whiteOak: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of LED lighting in White Oak?',
-        a: 'The fixtures are the cheap part now. What we price is the labour and wiring, such as a garage circuit, a hidden cabinet run, new housings or dimmers that can’t handle LED. How many fixtures, which type and how tricky the install is set the flat number you see first. Financing is there for qualifying homeowners.',
+        a: 'We price the labor and wiring, because the fixtures are the cheap part now. That means things like a garage circuit, a hidden cabinet run, new housings or dimmers that can’t handle LED. How many fixtures, which type and how tricky the install is set the flat number you see first, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why does the old rotary dimmer make my LEDs buzz?',

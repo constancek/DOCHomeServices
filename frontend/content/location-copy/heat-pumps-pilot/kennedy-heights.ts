@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'About a third of Kennedy Heights homes, 32.0% in Census figures, heat with electricity, and 65.4% use gas. Roughly half the neighborhood is single-family houses; the rest is doubles, small buildings and apartment blocks. In the apartments, an electric heat pump or air handler is often the only heat. In the houses, 46.4% of them from before 1940, the heat pump usually rides alongside a gas furnace on ductwork added years later. We pin down the failure and agree the price with you first.',
+    'About a third of Kennedy Heights homes, 32.0% in Census figures, heat with electricity, and 65.4% use gas. The housing splits roughly in half between single-family houses and a mix of doubles, small buildings and apartment blocks, and the heat pump does a different job in each. In the apartments, an electric heat pump or air handler is often the only heat. In the houses, 46.4% of them from before 1940, the heat pump usually rides alongside a gas furnace on ductwork added years later. Whichever setup you have, we pin down the failure and agree the price with you first.',
   emergencyParagraph:
-    'NOAA’s normals put January lows near 23F at the CVG station. Lose the heat pump then in a top-floor apartment or an older hilltop house, and the baby, the elderly relative or the sick person gets cold first. We fix heat pumps, dual fuel systems and electric air handlers, often the same day, weekends included.',
+    'NOAA’s normals put January lows near 23F at the CVG station, and losing the heat pump then in a top-floor apartment or an older hilltop house means the baby, the elderly relative or the sick person gets cold first. We fix heat pumps, dual fuel systems and electric air handlers, often the same day, weekends included.',
   commonIntro:
     'Kennedy Heights calls split between dual fuel systems in pre-war houses and all-electric units in apartments and doubles. These four are the usual ones:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some Kennedy Heights no-heat calls end at the thermostat, so start there: it should read heat, not cool or off. Swap a clogged filter. In the breaker panel, the outdoor unit and the inside furnace or air handler each have a switch, and both belong on. Brush snow and leaves off the outside cabinet. Defrost sends up steam, leaves light frost and stops the fan for a moment, and that’s expected. If warm air comes back, you’re set. Call us when ice stays on the coil for hours, the emergency heat light won’t go out or the system won’t leave cooling. You see the problem and the price first.',
+        body: 'Some Kennedy Heights no-heat calls end at the thermostat, so start there and make sure it reads heat, not cool or off, then swap a clogged filter. In the breaker panel, the outdoor unit and the inside furnace or air handler each have a switch, and both belong on. Brush snow and leaves off the outside cabinet. Defrost sends up steam, leaves light frost and stops the fan for a moment, and that’s expected. If warm air comes back, you’re set. Call us when ice stays on the coil for hours, the emergency heat light won’t go out or the system won’t leave cooling, and you’ll see the problem and the price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Kennedy Heights?',
-        body: 'Read the outdoor unit’s label before you think about the house. Census data puts 46.4% of Kennedy Heights homes before 1940, but many heat pumps here went in decades later. A worn fan motor or a burnt contactor on a fairly young unit gets repaired. A refrigerant leak or a dead compressor on an old one is when replacing it makes sense, so we quote both and let you weigh them. A weakening heat pump shows up on the bill: with gas backup, the furnace runs more and the Duke Energy Ohio gas bill climbs; in an all-electric apartment, the electric bill does.',
+        body: 'Read the outdoor unit’s label before you think about the house. Census data puts 46.4% of homes in Kennedy Heights before 1940, but many heat pumps here went in decades later. A worn fan motor or a burnt contactor on a fairly young unit gets repaired. A refrigerant leak or a dead compressor on an old one is when replacing it makes sense, so we quote both and let you weigh them. You may notice the decline before any part fails, because a weakening heat pump shows up on the bill: with gas backup, the furnace runs more and the Duke Energy Ohio gas bill climbs, while in an all-electric apartment, the electric bill does.',
       },
     ],
     whyTitle: 'Why Kennedy Heights Homeowners and Landlords Call Us',
     whyParagraph:
-      'We repair dual fuel heat pumps in Kennedy Heights houses and the all-electric systems in its apartments and doubles. Every technician is licensed and background-checked, and our work comes with a make-it-right guarantee.',
+      'We repair dual fuel heat pumps in the houses of Kennedy Heights and the all-electric systems in its apartments and doubles. Every technician is licensed and background-checked, and our work comes with a make-it-right guarantee.',
     sharedFaqs: [
       {
         q: 'How much is a heat pump repair in Kennedy Heights?',

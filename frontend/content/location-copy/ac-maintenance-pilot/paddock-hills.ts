@@ -40,7 +40,7 @@ export const paddockHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Book AC Maintenance With Us',
     whyParagraph:
-      'Attic air handlers in period houses and whole floors of apartment units are both regular work for us. Licensed and insured technicians, background checks and drug tests for every employee, and if we don’t make it right, you don’t pay.',
+      'Attic air handlers in period houses and whole floors of apartment units are both regular work for us. The technicians who climb into those attics are licensed and insured, every employee passes background checks and drug tests, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will an AC tune-up cost in Paddock Hills?',

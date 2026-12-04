@@ -31,7 +31,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Addyston',
-        body: 'Screws that back out over years of spinning cause plenty of wobble, so snug up each blade and the hanger bracket first. The weights bagged with most fans even out the rest. A silent remote may just need batteries. Give the pull chain a full cycle, flip the wall switch up, and slide the reverse toggle on the motor when the season turns. Bring us in if the plaster hides a box never rated for a fan, if it needs new wiring or a switch, if the ceiling outreaches your ladder, or if the motor hums, runs hot or dims the lights. We hang recessed lighting and lighting fixtures too.',
+        body: 'Screws that back out over years of spinning cause plenty of wobble, so snug up each blade and the hanger bracket first, then clip on the weights bagged with most fans to even out what’s left. If the fan won’t respond, try the simple things first: a silent remote may just need batteries, the pull chain may need a full cycle, and the wall switch should be up. When the season turns, slide the reverse toggle on the motor. Bring us in if the plaster hides a box never rated for a fan, if it needs new wiring or a switch, if the ceiling outreaches your ladder, or if the motor hums, runs hot or dims the lights. We hang recessed lighting and lighting fixtures too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Addyston',
@@ -40,11 +40,11 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Addyston Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians open the box and check the wiring before any fan goes up, and say so when balancing the blades is the entire fix. Anchoring, wiring and balancing follow code, at a price you okay ahead of time.',
+      'Licensed electricians open the box and check the wiring before any fan goes up, and they say so when balancing the blades is the entire fix. When a fan does go up, the anchoring, wiring and balancing follow code, at a price you okay ahead of time.',
     sharedFaqs: [
       {
         q: 'How much does ceiling fan installation cost in Addyston?',
-        a: 'We quote a flat price once the electrician has looked inside the box. A fan-rated box already in place keeps it down. A swap to a braced box, a tall ceiling, fresh wiring, an added switch or a damp-rated porch model raises it. Landlords can get each unit priced separately. Qualifying homeowners can use financing.',
+        a: 'We quote a flat price once the electrician has looked inside the box. A fan-rated box already in place keeps it down, while a swap to a braced box, a tall ceiling, fresh wiring, an added switch or a damp-rated porch model raises it. Landlords can get each unit priced separately, and qualifying homeowners can use financing.',
       },
       {
         q: 'Can a fan hang safely from a tall or sloped ceiling in Addyston?',

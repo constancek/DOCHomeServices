@@ -31,7 +31,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Over-the-Rhine',
-        body: 'Every unit and every shared line gets a look before we recommend anything. When corrosion runs building-wide or leaks keep migrating between apartments, a full repipe gives the better long-term value. When one unit’s run is the only weak link, we repair that section alone and report back that the rest of the building is holding. A renovation with walls already open is the time to replace everything at once. The owner receives scope and price in writing after the inspection, and work waits for approval.',
+        body: 'Every unit and every shared line gets a look before we recommend anything, because the pattern of damage decides the job. When corrosion runs building-wide or leaks keep migrating between apartments, a full repipe gives the better long-term value. When one unit’s run is the only weak link, we repair that section alone and report back that the rest of the building is holding. Timing can tip the decision as well, and a renovation with walls already open is the time to replace everything at once. After the inspection, the owner receives scope and price in writing, and work waits for approval.',
       },
       {
         title: 'Living at Home During a Repipe in Over-the-Rhine',

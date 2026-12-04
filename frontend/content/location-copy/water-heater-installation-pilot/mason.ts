@@ -4,7 +4,7 @@ export const mason: LocationServiceCopy = {
   localParagraph:
     'The heaters we pull out in Mason are usually the first or second in a house from the 1990s or 2000s. Census figures show 52% of homes here were built between 1990 and 2009, so most jobs are a like-for-like change in a garage or an unfinished corner of the basement. Townhomes are tighter, with the heater behind a narrow closet door. When a bad thermocouple or burned-out element is the whole problem, we’ll point you to a repair. A new tank gets a flat quote you okay first.',
   emergencyParagraph:
-    'Tank dripping: turn the handle on its cold line, then its gas cock or breaker. Any whiff of gas: everybody out, lights untouched, no relighting, then ring the gas utility from the lawn. A carbon monoxide detector going off clears the house first. Infants, grandparents and sick family suffer most. Dead tanks are mostly swapped same day, weekends too.',
+    'If the tank is dripping, turn the handle on its cold line, then its gas cock or breaker. At any whiff of gas, get everybody out without touching lights or relighting anything, then ring the gas utility from the lawn, and clear the house the same way when a carbon monoxide detector goes off. Infants, grandparents and sick family suffer most without hot water, so we swap most dead tanks the same day, weekends too.',
   commonIntro:
     'Most replacements in Mason start with one of these four signs, usually on a tank that came with the house:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Mason',
-        body: 'Fresh tanks recover quicker than ones half full of sediment, which keeps the later showers on a school morning hot, and the outlet temperature stops drifting. In Mason, plenty of lower levels were finished after the heater went in, and a weeping tank down there ruins carpet and drywall quietly. The swap brings a new shutoff, a new pressure relief valve and new supply connectors, which removes the parts most likely to fail next. And capacity gets matched to your family today, not the builder’s guess.',
+        body: 'Fresh tanks recover quicker than ones half full of sediment, which keeps the later showers on a school morning hot, and the outlet temperature stops drifting. Timing counts in Mason too, where plenty of lower levels were finished after the heater went in, and a weeping tank down there ruins carpet and drywall quietly. The swap brings a new shutoff, a new pressure relief valve and new supply connectors, which removes the parts most likely to fail next. It is also the moment to match capacity to your family today, not the builder’s guess.',
       },
       {
         title: 'Choosing the Right New Water Heater in Mason',
@@ -42,7 +42,7 @@ export const mason: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Water Heater Installation',
     whyParagraph:
-      'We swap out builder tanks in subdivisions and townhome closets across Mason, measure before we quote, and leave the old heater on our truck, not your curb. Licensed, insured technicians, family owned since 1993.',
+      'We swap out builder tanks in subdivisions and townhome closets across Mason, measure before we quote, and leave the old heater on our truck, not your curb. Our technicians are licensed and insured, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What will a replacement water heater run me in Mason?',
@@ -50,7 +50,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'Is a builder-original tank in Mason worth fixing, or is it time for a new one?',
-        a: 'Keep it if the heater is only a few years in and a single component quit; that’s a repair. A tank weeping through its shell, rust-brown hot water, a string of service calls, or a family that has grown past its output all mean a new one. Plenty of heaters in Mason are builder originals.',
+        a: 'It depends on the heater’s age and how it’s failing, and plenty of heaters in Mason are builder originals. Keep it if the heater is only a few years in and a single component quit; that’s a repair. A tank weeping through its shell, rust-brown hot water, a string of service calls, or a family that has grown past its output all mean it’s time for a new one.',
       },
       {
         q: 'What size water heater does my house in Mason need?',

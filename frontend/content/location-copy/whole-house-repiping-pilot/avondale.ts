@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Between Reading Road and Burnet Avenue, Avondale is mostly rental property, roughly three homes in four by Census count, with plenty of three- and four-flat buildings. More than four in ten units date to 1939 or before. That vintage of galvanized steel rusts shut from the inside, so a whole stack of apartments loses pressure together. We write this for owners and landlords; renters should take a leak or tinted water to management. We trace each run first, then hand the owner a firm figure to sign.',
+    'Between Reading Road and Burnet Avenue, Avondale is mostly rental property, roughly three homes in four by Census count, with plenty of three- and four-flat buildings. More than four in ten units date to 1939 or before. That vintage of galvanized steel rusts shut from the inside, so a whole stack of apartments loses pressure together. Because the fix covers the whole building, we write this for owners and landlords; renters should take a leak or tinted water to management. We trace each run first, then hand the owner a firm figure to sign.',
   commonIntro:
     'Owners of the older flats and houses in this part of Cincinnati usually hear about one of these four first.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Avondale',
-        body: 'Tenants in Avondale can stay put while we work. We move through one apartment at a time, coordinated with the owner, and tape a notice up before any shutoff. The water drops out only for the short spell it takes to connect each new line. Most jobs take a few days to a week depending on home size, with bigger blocks on the long end. Hallways and units get swept before we go.',
+        body: 'Tenants in Avondale can stay put while we work. We move through one apartment at a time, coordinated with the owner, and tape a notice up before any shutoff, so the water drops out only for the short spell it takes to connect each new line. Most jobs take a few days to a week depending on home size, with bigger blocks on the long end, and hallways and units get swept before we go.',
       },
     ],
     whyTitle: 'Why Building Owners and Tenants in Avondale Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How do you arrive at a price for repiping in Avondale?',
-        a: 'Square footage, how many sinks, tubs and toilets the water reaches, and the owner’s pick between PEX and copper drive it. Nobody gets a number over the phone. Once we have walked the building, the owner receives a figure on paper to accept first, and financing is an option.',
+        a: 'Square footage, how many sinks, tubs and toilets the water reaches, and the owner’s pick between PEX and copper drive it. Because those details only show up in person, nobody gets a number over the phone. Once we have walked the building, the owner receives a figure on paper to accept first, and financing is an option.',
       },
     ],
   },

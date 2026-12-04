@@ -31,11 +31,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Dent',
-        body: 'A wide bay with one fixture in the center leaves both walls dim, and that’s exactly where the shelves and the bench usually live. Fixtures spread across the ceiling get even light into each stall. A typical garage on these streets juggles two cars, a gym corner and storage, so we put light over each use instead of the empty middle. Good light across the slab also keeps people from catching a foot on a dumbbell, a cord or the step into the mudroom. Allow a few hours for most installs.',
+        body: 'A wide bay with one fixture in the center leaves both walls dim, and that’s exactly where the shelves and the bench usually live. Fixtures spread across the ceiling get even light into each stall. A typical garage on these streets juggles two cars, a gym corner and storage, so we put light over each use instead of the empty middle. Good light across the slab also keeps people from catching a foot on a dumbbell, a cord or the step into the mudroom. Spreading the fixtures out doesn’t stretch the job much, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Dent',
-        body: 'Weatherproof fixtures over the overhead doors and motion sensors on the walk make pulling in and reaching the door simpler at night. When a garage circuit can’t keep pace with a gym plus tools, we add a new one and quote it before starting, and extra receptacles can share that visit and permit. In Green Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where required.',
+        body: 'Weatherproof fixtures over the overhead doors and motion sensors on the walk make pulling in and reaching the door simpler at night. Inside, a garage circuit sometimes can’t keep pace with a gym plus tools, and then we add a new one and quote it before starting, with extra receptacles sharing that visit and permit. In Green Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Garage Lighting',

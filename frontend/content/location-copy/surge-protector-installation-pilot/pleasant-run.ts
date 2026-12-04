@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run is mostly houses from the 1960s and 1970s, and Census figures date the typical one to 1974. Close to nine in ten are detached single-family houses, and plenty have traded the original furnace and condenser for a heat pump or modern central air, which is the equipment a surge hurts most. Roughly half the households here heat on electricity. We open the panel first. If strips at the outlets are enough, you’ll hear it from us, and the price is settled before anything gets installed.',
+    'Pleasant Run is mostly houses from the 1960s and 1970s, and Census figures date the typical one to 1974. Close to nine in ten are detached single-family houses, and plenty have traded the original furnace and condenser for a heat pump or modern central air, which is the equipment a surge hurts most. Roughly half the households here heat on electricity, so that heating gear is part of what needs guarding. We open the panel first, and if strips at the outlets are enough, you’ll hear it from us; either way, the price is settled before anything gets installed.',
   commonIntro:
     'Owners in Pleasant Run tend to phone us about surge protection after noticing one of these four things.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Pleasant Run',
-        body: 'A renter in Pleasant Run, or anyone whose worry list is a TV and a laptop, would waste money on a panel device, and we’ll tell you so. It’s a different call in a house running a heat pump or central air, a furnace with a control board, newer appliances and a closet of Wi-Fi gear, where the panel unit covers circuits that strips never touch, with strips kept on the delicate pieces. Rule two things out first. Frequent flicker or tripping can be loose wiring or a tired panel instead of surges, and we check for that first. A strip that once absorbed a heavy surge may be spent.',
+        body: 'A renter in Pleasant Run, or anyone whose worry list is a TV and a laptop, would waste money on a panel device, and we’ll tell you so. It’s a different call in a house running a heat pump or central air, a furnace with a control board, newer appliances and a closet of Wi-Fi gear, where the panel unit covers circuits that strips never touch, with strips kept on the delicate pieces. Two things are worth ruling out before you buy anything. Frequent flicker or tripping can be loose wiring or a tired panel instead of surges, and we check for that first, and a strip that once absorbed a heavy surge may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Pleasant Run',
@@ -40,7 +40,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Surge Protection',
     whyParagraph:
-      'Before quoting, our licensed electricians look inside your panel and explain in everyday words what the device can stop and what slips past it. The work is done to code, at a flat price you’ve signed off on beforehand.',
+      'Before quoting, our licensed electricians look inside your panel and explain in everyday words what a surge protector can stop and what slips past it, so you know what you are paying for. Once you’ve signed off on the flat price, the device goes in to code at exactly that figure.',
     sharedFaqs: [
       {
         q: 'What decides the cost of surge protection for a house in Pleasant Run?',

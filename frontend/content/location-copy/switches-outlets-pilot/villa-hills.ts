@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Villa Hills was mostly built between the 1960s and the 1990s. Census figures give a median of 1981, with about four in five houses detached and owner-occupied. Forty-some years of plugs going in and out wear an outlet loose until a charger falls out, and the original toggles start to crackle. Bathrooms nobody has touched since the house was new may lack GFCI protection. We meter the device and its circuit, look over the breaker box, tell you if a tripped breaker explains it, and fix a price before starting.',
+    'Villa Hills was mostly built between the 1960s and the 1990s, and Census figures give a median of 1981, with about four in five houses detached and owner-occupied. That means forty-some years of plugs going in and out, enough to wear an outlet loose until a charger falls out and to make the original toggles crackle. Bathrooms nobody has touched since the house was new may lack GFCI protection. We meter the device and its circuit, look over the breaker box, tell you if a tripped breaker explains it, and fix a price before starting.',
   emergencyParagraph:
     'In Villa Hills, a switch that throws a spark, an outlet gone brown or warm, a burning smell, or a shock off a lamp means calling us now. Kill that breaker only with dry hands and dry footing. Fire or smoke means getting the family out first and calling 911. Most get a same-day visit, weekends included.',
   commonIntro: 'Here’s what wears out first in houses from the 1960s to the 1990s in Villa Hills.',
@@ -28,11 +28,11 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Villa Hills',
-        body: 'Code calls for GFCI protection at kitchen counters, in bathrooms, garages and basements, and on outdoor outlets. The device keeps comparing the current that leaves with the current that comes home. If the two drift apart, it treats the difference as leakage, possibly through someone, and opens the circuit. Water is never what it senses; water is only the easiest path for that leakage. In Villa Hills, we tend to find gaps where a lower level was finished after the house went up, and out on the back patio. A USB outlet at the desk ends the search for a spare charging brick.',
+        body: 'Code calls for GFCI protection at kitchen counters, in bathrooms, garages and basements, and on outdoor outlets. The device keeps comparing the current that leaves with the current that comes home. If the two drift apart, it treats the difference as leakage, possibly through someone, and opens the circuit. Water is never what it senses; water is only the easiest path for that leakage. In Villa Hills, we tend to find gaps where a lower level was finished after the house went up, and out on the back patio. Not every outlet upgrade is about safety, and a USB outlet at the desk simply ends the search for a spare charging brick.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Villa Hills',
-        body: 'When one outlet quits in Villa Hills, start with the GFCIs. A tripped one in the garage, a bath or out on the patio can black out outlets in rooms that look unrelated, so press every reset you can find. Then check the breaker box for one that’s off or halfway. Try each wall switch in the room as well, because an outlet wired to a switch looks dead when the switch is down. A smart switch or a USB outlet is an upgrade, not a fix. A device that runs warm, hums, browns or sparks, or a breaker that won’t stay on, needs us.',
+        body: 'When one outlet quits in Villa Hills, start with the GFCIs. A tripped one in the garage, a bath or out on the patio can black out outlets in rooms that look unrelated, so press every reset you can find. Then check the breaker box for one that’s off or halfway. Try each wall switch in the room as well, because an outlet wired to a switch looks dead when the switch is down. If one of those brings it back, the outlet was fine, and a smart switch or a USB outlet would be an upgrade rather than a fix. A device that runs warm, hums, browns or sparks, or a breaker that won’t stay on, needs us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Villa Hills',

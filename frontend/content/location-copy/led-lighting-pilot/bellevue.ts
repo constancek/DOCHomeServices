@@ -27,11 +27,11 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Bellevue',
-        body: 'In a house in Bellevue, filament lamps threw off more heat than light. An LED skips the glowing wire: current crosses a tiny semiconductor chip and it shines, so the globe stays cool, the meter turns slower and lamp changes on a tall stairwell ceiling become rare. If one light quits, put in a new lamp and look at its wall switch and the breaker. When a parlor or bedroom just feels gloomy, our electrician studies how you use it, picks fixtures and spots for them, maps every connection, mounts and wires it all, checks the brightness and makes sure it passes code.',
+        body: 'In a house in Bellevue, filament lamps threw off more heat than light. An LED skips the glowing wire: current crosses a tiny semiconductor chip and it shines, so the globe stays cool, the meter turns slower and lamp changes on a tall stairwell ceiling become rare. If one light quits, put in a new lamp and look at its wall switch and the breaker before calling. A parlor or bedroom that just feels gloomy is a bigger job, so our electrician studies how you use it, picks fixtures and spots for them, maps every connection, mounts and wires it all, checks the brightness and makes sure it passes code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Bellevue',
-        body: 'Old dimmers in Bellevue were sized for a filament load many times heavier than any LED, which is why they whine or set new lamps flickering. Replacing one with a dimmer rated for LED is quick work, not some deep fault. Houses this old often hide brittle cloth cable and loose boxes, so whatever we open gets brought to today’s code. Under-cabinet strips and recessed housings need fresh cable, and a slim kitchen loaded with new light can earn its own circuit. Campbell County takes in electrical permits for Bellevue, and we file one where needed. Wiring costs get your signature first.',
+        body: 'Old dimmers in Bellevue were sized for a filament load many times heavier than any LED, which is why they whine or set new lamps flickering. Replacing one with a dimmer rated for LED is quick work, not some deep fault. Houses this old often hide brittle cloth cable and loose boxes, so whatever we open gets brought to today’s code. Under-cabinet strips and recessed housings need fresh cable, and a slim kitchen loaded with new light can earn its own circuit. Campbell County takes in electrical permits for Bellevue, and we file one where needed, with the wiring costs signed by you before any of it starts.',
       },
       {
         title: 'LED Color Temperature by Room in Bellevue',

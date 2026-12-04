@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Landlords book a big slice of our repiping in Forest Park, since Census figures show close to half of households rent and roughly one home in four sits inside a larger apartment building. Its planned single-family streets filled in through the 1960s and 1970s, putting the median house at 1969, so a complete replacement there tends to follow chronic drips or brittle plastic tubing rather than sheer age. Renters should report leaks to whoever manages the property. Owners get our survey plus a paper figure first.',
+    'Landlords book a big slice of our repiping in Forest Park, since Census figures show close to half of households rent and roughly one home in four sits inside a larger apartment building. Its planned single-family streets filled in through the 1960s and 1970s, putting the median house at 1969, so a complete replacement there tends to follow chronic drips or brittle plastic tubing rather than sheer age. Renters who spot a leak should report it to whoever manages the property, and owners get our survey plus a paper figure before any work.',
   commonIntro:
     'Whether it is a house on the planned streets or a unit in a larger building, owners in Forest Park usually reach us over one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const forestPark: LocationServiceCopy = {
     },
     {
       q: 'Should I repipe a rental between tenants in Forest Park?',
-      a: 'Turnover is often ideal timing. A vacant unit lets crews move quicker without working around anyone, and whoever signs next moves in with fresh supply instead of an inherited drip. Our plumber surveys first, then gives you a scope and figure on paper for approval.',
+      a: 'Turnover is often ideal timing. A vacant unit lets crews move quicker without working around anyone, and whoever signs next moves in with fresh supply instead of an inherited drip. Before any of that, our plumber surveys the unit, then gives you a scope and figure on paper for approval.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Forest Park',
-        body: 'In Forest Park, the best case for replacing supply lines is fewer drips and fewer frantic calls. Badly scaled steel is uncommon among houses finished here during the 1960s and 1970s. Networks patched over and over, or still carrying aging polybutylene, keep failing somewhere new. Replacing all of it with PEX or copper ends that. Flow steadies because fresh runs get sized around the fixtures in each house, and any tint clears out. Landlords end up with cheaper upkeep and easier leasing, while sellers gain an upgrade that inspectors write down favorably.',
+        body: 'In Forest Park, the best case for replacing supply lines is fewer drips and fewer frantic calls. Badly scaled steel is uncommon among houses finished here during the 1960s and 1970s, so the trouble usually comes from networks patched over and over, or still carrying aging polybutylene, that keep failing somewhere new. Replacing all of it with PEX or copper ends that cycle. Flow steadies because fresh runs get sized around the fixtures in each house, and any tint in the water clears out. Landlords end up with cheaper upkeep and easier leasing, while sellers gain an upgrade that inspectors write down favorably.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Forest Park',
@@ -35,7 +35,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Forest Park',
-        body: 'Families and renters both stay. Crews tackle one area at a time while faucets keep working, apart from quick breaks to join fresh sections. Single houses need a few days to a week depending on home size. For occupied rentals, shutoff times get agreed with owners or managers, everyone hears about progress, and debris goes out daily. We pull the permit where code requires one.',
+        body: 'Families and renters both stay in place through the work. Crews tackle one area at a time while faucets keep working, apart from quick breaks to join fresh sections, and single houses need a few days to a week depending on home size. In occupied rentals we agree shutoff times with owners or managers, keep everyone posted on progress and take debris out daily. We pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'How much does a repipe cost for a house or rental in Forest Park?',
-        a: 'Property size, fixture count and PEX versus copper set it. After surveying, we put a figure on paper, and work starts once you approve. Repiping varies too much for honest phone quotes. Financing exists for owners who want it.',
+        a: 'Property size, fixture count and the choice of PEX versus copper set the price, and those vary too much from one house or rental to the next for an honest phone quote. So we survey first, put a figure on paper, and start work once you approve it. Owners who want to spread the cost can use financing.',
       },
     ],
   },

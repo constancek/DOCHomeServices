@@ -27,11 +27,11 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Maineville',
-        body: 'In Maineville, newer houses often have open floor plans, and the fan has to match the space. A great room needs a wider blade span, and a vaulted or very tall ceiling needs a down rod so the blades sit where the air is needed. Standard-height bedrooms are fine with a smaller fan. Covered patios take a weather-rated model. Where a bonus room or bedroom has only a ceiling light, choose a fan with one built in. A higher airflow rating moves more air, which helps upstairs rooms over the garage.',
+        body: 'In Maineville, newer houses often have open floor plans, and the fan has to match the space. A great room needs a wider blade span, and a vaulted or very tall ceiling needs a down rod so the blades sit where the air is needed. Standard-height bedrooms are fine with a smaller fan, while covered patios take a weather-rated model. Where a bonus room or bedroom has only a ceiling light, choose a fan with one built in so the room keeps its light. For upstairs rooms over the garage, look for a higher airflow rating, since it moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Maineville',
-        body: 'Builder fans in subdivisions from the 2000s mostly loosen up rather than fail, and that part is yours. Stop the fan and take a screwdriver to each blade arm and the bracket. The weights in the carton sort out a lingering rock. Swap the remote’s battery before blaming the receiver, make sure the chain and wall switch agree, and slide the motor’s direction tab for the season. Call us for a light box with no fan rating, a fresh circuit or switch, anything at the peak of a vaulted ceiling, or a hum, hot smell or lights that blink. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Builder fans in subdivisions from the 2000s mostly loosen up rather than fail, and that part is yours to handle. Stop the fan and take a screwdriver to each blade arm and the bracket, and if a rock lingers, the weights in the carton will sort it out. Swap the remote’s battery before blaming the receiver, make sure the chain and wall switch agree, and slide the motor’s direction tab for the season. Where we come in is a light box with no fan rating, a fresh circuit or switch, anything at the peak of a vaulted ceiling, or a hum, hot smell or lights that blink. Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Maineville',
@@ -40,7 +40,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Ceiling Fans',
     whyParagraph:
-      'A newer house can still have the wrong box, so a licensed electrician checks it and the wiring first. When rebalancing is enough, we say so. Anything new is anchored, wired and balanced to code, priced before we begin.',
+      'A newer house can still have the wrong box, so a licensed electrician checks it and the wiring first. When rebalancing is enough, we say so, and when something new is needed, it is anchored, wired and balanced to code and priced before we begin.',
     sharedFaqs: [
       {
         q: 'What should I budget for a ceiling fan installation in Maineville?',

@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'Bridgetown is post-war Green Township: 40% of the houses went up between 1940 and 1959, the median is 1962 in Census figures, and close to nine in ten are owner-occupied. Gas is the common fuel. A 1950s basement here usually takes a tankless heater fine once two things are done: a heavier gas pipe run from the meter, and a flue through a side wall, since the furnace’s chimney is off limits. The basement wall is the usual home for it. You see the flat price before we start.',
   emergencyParagraph:
-    'Should the heater or its fittings leak, close the cold-water valve below, then the gas cock or breaker. Gas smell: go, with no switches touched and nothing relit, and call the gas utility from outdoors. Carbon monoxide alarm: everyone out. Little ones, older relatives and anyone ill shouldn’t wait on hot water; same day on most calls, weekends too.',
+    'A leak at the heater or its fittings means closing the cold-water valve below, then the gas cock or breaker. If gas is what you smell, go outside without touching a switch or relighting anything, and ring the gas utility from there. A carbon monoxide alarm sends everyone out of the house. Little ones, older relatives and anyone ill shouldn’t be left waiting on hot water, and most calls see us that same day, weekends too.',
   commonIntro:
     'Most tankless questions from Bridgetown come down to one of these:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Bridgetown',
-        body: 'A tankless heater warms water only in the moment it passes through, so a busy morning won’t drain a reservoir, and it takes wall space rather than floor. In a post-war house in Bridgetown the job is mostly supply: a larger gas pipe to the heater and a fresh flue route. We also ask how many showers and machines you run together. We pull the permit where one is needed. Financing is available, with a credit decision on the spot. For a couple with a tank that still works, another tank is the better buy.',
+        body: 'Because a tankless heater warms water only as it flows through, a busy morning has no reservoir to drain, and the unit hangs on a wall instead of sitting on the floor. In a post-war house in Bridgetown, most of the work is supply, meaning a larger gas pipe to the heater and a new flue route, and we size the unit by asking how many showers and machines you run at once. Where a permit is needed, we pull it. Financing comes with a credit decision on the spot. A couple whose tank still works will do better buying another tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Bridgetown, and When You Don’t Need It',
-        body: 'Check the easy stuff before you book. The gas cock handle should point along the pipe, meaning open, and the breaker should be on. Gas models still plug in, so a tripped GFCI or a power cut leaves them dark. A clogged cold inlet screen needs nothing more than a rinse. A tap barely opened may not trigger the burner, and a short cold burst between uses is normal. We’re needed for repeating codes, wandering temperature, mid-shower shutoffs, a burner that won’t light, scale or water at the valves. We judge the heater, quote both ways, and you pick.',
+        body: 'Run through the easy checks before booking. An open gas cock has its handle pointing along the pipe, and the breaker should be on. Gas models still plug in, so a tripped GFCI or a power cut leaves them dark as well. A clogged cold inlet screen only needs a rinse. A tap opened just slightly may not trigger the burner, and a short cold burst between uses is normal. Repeating codes, wandering temperature, mid-shower shutoffs, a burner that won’t light, scale or water at the valves are where we come in, and after judging the heater we quote it both ways and you pick.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Bridgetown',
-        body: 'Book a descale once a year. Through the isolation valves we circulate a descaler around the exchanger, dissolving mineral crust that builds up in any unit over time. We also wash the cold inlet screen, look over the flue and condensate tubing on gas models, and read the output temperature at a tap. Basement heaters in Bridgetown are usually simple to reach.',
+        body: 'A descale belongs on the calendar once a year, because mineral crust forms inside every unit over time. We circulate descaler through the isolation valves and around the exchanger until the crust dissolves, then wash the cold inlet screen, check the flue and condensate tubing on gas models and read the output temperature at a tap. In Bridgetown, basement heaters are usually simple to reach.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Bridgetown is mostly owner-occupied post-war houses, and we know their basements, gas pipes and brick chimneys well. Family owned since 1993, licensed and insured technicians, and no overtime fees on any call.',
+      'Most houses in Bridgetown are post-war and lived in by their owners, and we know those basements, gas pipes and brick chimneys well. The company has stayed in the family since 1993, every technician is licensed and insured, and no call ever carries an overtime fee.',
     sharedFaqs: [
       {
         q: 'How much does it cost to go tankless in Bridgetown?',
-        a: 'A flat figure, approved before work. Fuel, any upsized gas pipe, new flue or panel upgrade, and the mounting spot decide it. In a post-war basement the flue and gas pipe usually move the number most, and we list each one separately so you can see it.',
+        a: 'A flat figure, which you approve before work starts. It rests on the fuel, any upsized gas pipe, a new flue or panel upgrade, and where the heater mounts. In a post-war basement, the flue and gas pipe tend to move the number most, and each appears as its own line so you can see it.',
       },
       {
         q: 'Tankless or a new tank: which should I get?',

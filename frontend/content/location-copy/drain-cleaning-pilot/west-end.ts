@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'In the West End, the drains we open mostly belong to Italianate rowhouses and apartment blocks, where a party-wall neighbor’s clog can surface in your basement. Close to nine households in ten rent, and roughly two homes in five date to 1939 or earlier, many still draining through cast iron into a building sewer that runs out beneath the sidewalk. This page is written for owners, landlords and associations, and tenants should take a clog to management. The owner okays our price before any cable goes in.',
   emergencyParagraph:
-    'Sewage on a cellar floor or in a ground-floor tub can sicken small children and anyone with a weak immune system, and plaster soaks it up more with every hour. Ask the whole building to stop using water. MSD wants backups reported within 48 hours, and our crew normally has the line open by evening, Saturdays and Sundays too.',
+    'Sewage on a cellar floor or in a ground-floor tub can sicken small children and anyone with a weak immune system, and plaster soaks it up more with every hour, so ask the whole building to stop using water until it is cleared. MSD wants backups reported within 48 hours, and our crew normally has the line open by evening, Saturdays and Sundays too.',
   commonIntro:
     'Rowhouses and apartment blocks share far more plumbing than a detached house does. Owners and tenants tend to spot these signs first in the West End.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in the West End',
-        body: 'We assess first. In a nineteenth-century building that usually means a camera through the building sewer to see where the blockage is and what it’s made of. A snake clears a plug in one spot, like a single tub. Hydro jetting, which is high-pressure water, scrapes grease and old crust from cast-iron mains and puts a stop to repeat clogs. If a clog keeps coming back, the camera shows whether it’s roots or a broken, sagging pipe, and a break means a repair. We finish by running every drain we worked on and leaving the owner tips and an optional yearly cleaning.',
+        body: 'We assess first, and in a nineteenth-century building that usually means a camera through the building sewer to see where the blockage is and what it’s made of. What the camera shows sets the tool. A snake clears a plug in one spot, like a single tub, while hydro jetting, which is high-pressure water, scrapes grease and old crust from cast-iron mains and puts a stop to repeat clogs. If a clog keeps coming back, the camera shows whether it’s roots or a broken, sagging pipe, and a break means a repair. We finish by running every drain we worked on and leaving the owner tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in the West End',
-        body: 'Chemical openers clear only a small channel and pass the rest of the clog to the next unit down the line. They corrode pipe, and the cast iron in buildings older than 1940 takes it hardest. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale it leaves gives hair and soap something to cling to. Professional cleaning removes that buildup.',
+        body: 'Chemical openers clear only a small channel and pass the rest of the clog to the next unit down the line. They also corrode pipe, and the cast iron in buildings older than 1940 takes it hardest. Hard water makes the clog itself worse: Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale it leaves gives hair and soap something to cling to. Professional cleaning removes that buildup from the pipe wall instead of punching a hole through it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in the West End Choose Us for Drain Cleaning',
@@ -54,7 +54,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'Why does a drain plug up again soon after it’s cleared?',
-        a: 'Usually grease, hair, soap and food stayed stuck to the pipe walls. In an older building sewer, roots or a broken, sagging section can be the cause instead. A camera shows which, so the owner knows whether to clean deeper or repair.',
+        a: 'Usually because grease, hair, soap and food stayed stuck to the pipe walls, leaving the next clog something to build on. In an older building sewer, roots or a broken, sagging section can be the cause instead. A camera shows which, so the owner knows whether to clean deeper or repair.',
       },
     ],
   },

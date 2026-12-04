@@ -33,7 +33,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Millville',
-        body: 'Around Millville, storms account for the bulk of the mast calls we take. A limb settling onto the service line strains the house end far more than the pole, which is planted much deeper. Wind repeated over a season does it too. The danger is a lean that splits the roof boot or works the line clamp loose, letting water inside and leaving the utility unwilling to reconnect. On your side, storm damage runs through your homeowner’s policy, not the utility. After branches come down, stroll down the driveway, turn around and check the pipe stands vertical with its cap snug to the wall.',
+        body: 'Around Millville, storms account for the bulk of the mast calls we take. A limb settling onto the service line strains the house end far more than the pole, which is planted much deeper, and wind repeated over a season can do the same damage slowly. The danger is a lean that splits the roof boot or works the line clamp loose, letting water inside and leaving the utility unwilling to reconnect. Because that damage sits on your side, it runs through your homeowner’s policy, not the utility. After branches come down, stroll down the driveway, turn around and check the pipe stands vertical with its cap snug to the wall.',
       },
       {
         title: 'The Utility’s Side and Yours in Millville',

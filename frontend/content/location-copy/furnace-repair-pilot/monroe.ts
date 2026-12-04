@@ -29,16 +29,16 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A builder-grade furnace in a Monroe subdivision often stops for a reason you can fix in the hallway. Thermostat on heat, fresh batteries. Breaker on, and the power switch by the furnace too. A gray filter swapped for a clean one. The front panel pressed home, since a loose door trips a safety switch that keeps many furnaces dark. Heat again means no service call needed. Book us when it clicks and never lights, the inducer rattles, or the rooms stay cool. Smell gas? Out of the house, no switches, then the gas company from your driveway. We inspect, explain, take your yes on the price and test.',
+        body: 'A builder-grade furnace in a Monroe subdivision often stops for a reason you can fix in the hallway. Set the thermostat to heat and give it fresh batteries. Check that the breaker is on, and the power switch by the furnace too. Swap a gray filter for a clean one, and press the front panel home, since a loose door trips a safety switch that keeps many furnaces dark. If heat comes back, no service call is needed. Book us when the furnace clicks and never lights, the inducer rattles, or the rooms stay cool. If you smell gas, get out of the house without touching any switches and call the gas company from your driveway. On a repair visit we inspect, explain what we found, take your yes on the price and test the furnace afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Monroe?',
-        body: 'Plenty of Monroe furnaces arrived with the house, yet the closing date on your mortgage won’t decide this. The furnace will. Putting a new igniter, flame sensor or inducer motor into a clean, sound unit is a good use of money. A cracked heat exchanger is not a repair job: it can push carbon monoxide through the vents, so we shut the furnace off and quote a replacement. A carbon monoxide alarm means clear the house, then phone. Any replacement permit, we take care of. A gas bill that rises while the weather stays flat usually means longer run times to hold the thermostat setting.',
+        body: 'Plenty of Monroe furnaces arrived with the house, yet the closing date on your mortgage won’t decide this. The furnace will. Putting a new igniter, flame sensor or inducer motor into a clean, sound unit is a good use of money. A cracked heat exchanger is not a repair job: it can push carbon monoxide through the vents, so we shut the furnace off and quote a replacement, and we take care of any permit that replacement needs. If a carbon monoxide alarm sounds, clear the house first, then phone. Watch the gas bill too, because one that rises while the weather stays flat usually means longer run times to hold the thermostat setting.',
       },
     ],
     whyTitle: 'Why Monroe Homeowners Call Us',
     whyParagraph:
-      'Many Monroe furnaces date from the same building years, and we know the faults they share. A licensed, background-checked technician diagnoses yours, and you approve a flat-rate price first. If the repair isn’t right, you don’t pay.',
+      'Many furnaces in Monroe date from the same building years, so we know the faults they share. A licensed, background-checked technician diagnoses yours with that in mind, and you approve a flat-rate price before any work. If the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Monroe?',

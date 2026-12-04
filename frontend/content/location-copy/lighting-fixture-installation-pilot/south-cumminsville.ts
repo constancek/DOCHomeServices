@@ -35,7 +35,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in South Cumminsville',
-        body: 'Compared with the incandescent globes they replace, LED fixtures throw clean light for a fraction of the power, hardly warm up, and keep going for years, so the lighting bill drifts down over time. Kitchens here do better with a ceiling light plus a strip or mini pendants above the counter. Hang a dining fixture over the table itself, and let a parlor or a long hallway borrow light from two or three sources.',
+        body: 'Compared with the incandescent globes they replace, LED fixtures throw clean light for a fraction of the power, hardly warm up, and keep going for years, so the lighting bill drifts down over time. Where they go matters as much as what they are. Kitchens here do better with a ceiling light plus a strip or mini pendants above the counter, a dining fixture belongs over the table itself, and a parlor or a long hallway can borrow light from two or three sources.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Light Fixtures',

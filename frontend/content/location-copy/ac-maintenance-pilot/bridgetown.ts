@@ -40,7 +40,7 @@ export const bridgetown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bridgetown Book AC Maintenance With Us',
     whyParagraph:
-      'Central air added to 1950s and 1960s houses makes up most of our spring work in Bridgetown. Licensed, insured technicians, staff screened with background checks and drug tests, and a price fixed before anyone picks up a tool.',
+      'Central air added to 1950s and 1960s houses makes up most of our spring work in Bridgetown. Our technicians are licensed and insured, our staff are screened with background checks and drug tests, and the price is fixed before anyone picks up a tool.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for AC maintenance in Bridgetown?',

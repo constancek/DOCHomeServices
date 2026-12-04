@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, Census figures show just over half the homes along and off Montgomery Road and Ridge Avenue went up before 1940, and two-family houses turn up on plenty of blocks. Builders back then planned for a lamp and a radio per room. Today a spare bedroom turned office asks one tired receptacle to feed a printer, a monitor and two chargers, and the odd ungrounded device survives. We start by testing receptacle, circuit and panel, tell you if a reset sorts it, and agree the price before work.',
+    'In Pleasant Ridge, Census figures show just over half the homes along and off Montgomery Road and Ridge Avenue went up before 1940, and two-family houses turn up on plenty of blocks. Builders back then planned for a lamp and a radio per room. Today a spare bedroom turned office asks one tired receptacle to feed a printer, a monitor and two chargers, sometimes through an ungrounded device left over from those early years. We start by testing receptacle, circuit and panel, tell you if a reset sorts it, and agree the price before work.',
   emergencyParagraph:
     'Don’t sit on a warm switch, a scorched or smoking receptacle, a burnt smell, a shock, a melted plug, or a breaker that trips the second it’s reset. Most of those get a same-day visit, weekends included. Switch the circuit off only if you’re dry and touching nothing hot. For smoke or fire, leave and call 911.',
   commonIntro:
@@ -33,16 +33,16 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Pleasant Ridge',
-        body: 'Before booking us, spend a minute on the usual suspects. Somewhere in a bath, the basement, the garage or out back there may be a GFCI with its button popped, quietly cutting off receptacles elsewhere, so press it in. Over at the panel, a handle parked in the middle gives away a tripped breaker. Some rooms put a receptacle on the wall switch by the door, so flip that too. Power back means no electrician needed. A USB receptacle or smart switch adds convenience and fixes nothing. Warmth, buzzing, scorching, sparks, or a breaker that trips again straight after reset, and it’s our turn.',
+        body: 'Before booking us, spend a minute on the usual suspects. Somewhere in a bath, the basement, the garage or out back there may be a GFCI with its button popped, quietly cutting off receptacles elsewhere, so press it in. Over at the panel, a handle parked in the middle gives away a tripped breaker. Some rooms put a receptacle on the wall switch by the door, so flip that too. If power comes back, no electrician is needed, and a USB receptacle or smart switch adds convenience but fixes nothing. Warmth, buzzing, scorching, sparks, or a breaker that trips again straight after reset means it’s our turn.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Pleasant Ridge',
-        body: 'Extra receptacles start with testing the panel and the wiring behind them. If either can’t take the new load, we explain why and price it beside the outlet job, through Electrical Panel Replacement or Home Rewiring, and you pick. Work is to code. Inside city limits, IBI inspects it where a permit is required; near the Norwood, Golf Manor or Amberley Village lines, we confirm the jurisdiction first.',
+        body: 'Extra receptacles start with testing the panel and the wiring behind them. If either can’t take the new load, we explain why and price the fix beside the outlet job, through Electrical Panel Replacement or Home Rewiring, and you pick. Whatever you choose is done to code. Inside city limits, IBI inspects it where a permit is required, and near the Norwood, Golf Manor or Amberley Village lines, we confirm the jurisdiction first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Switches and Outlets',
     whyParagraph:
-      'Licensed electricians check the receptacle, the circuit and the panel ahead of any quote. A reset or one replacement gets called what it is. Each device leaves wired, grounded and up to code, at the cost you approved.',
+      'Licensed electricians check the receptacle, the circuit and the panel ahead of any quote, and when a reset or one replacement is all it takes, we call it what it is. Each device leaves wired, grounded and up to code, at the cost you approved.',
     sharedFaqs: [
       {
         q: 'How much should I budget for outlet work in Pleasant Ridge?',
@@ -54,7 +54,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'Should I replace outlets myself in an older house in Pleasant Ridge?',
-        a: 'We’d advise against it. In houses from before 1940, the box may lack a ground, the wire may be brittle, and two-families sometimes carry circuits that cross between units. A licensed electrician traces all that and fits the right device to code.',
+        a: 'We’d advise against it. In houses from before 1940, the box may lack a ground, the wire may be brittle, and two-families sometimes carry circuits that cross between units, so an outlet that looks simple can hide any of those. A licensed electrician traces all that and fits the right device to code.',
       },
     ],
   },

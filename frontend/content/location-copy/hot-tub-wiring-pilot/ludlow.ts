@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow is an old river town, and the age of its houses drives most spa jobs. Census figures put the median at 1938, with about six in ten homes built before 1940, mostly detached. A hot tub needs its own 240-volt GFCI breaker, and an original panel that old seldom has the room, so we sort that first. The newer houses usually pass easily. Every quote starts with comparing your panel to the spa’s spec sheet, and the number comes before any digging.',
+    'Ludlow is an old river town, and the age of its houses drives most spa jobs. Census figures put the median at 1938, with about six in ten homes built before 1940, mostly detached. A hot tub needs its own 240-volt GFCI breaker, and an original panel that old seldom has the room, so we sort that first, while the newer houses usually pass easily. Every quote starts with comparing your panel to the spa’s spec sheet, and the number comes before any digging.',
   commonIntro:
     'In Ludlow, most spa wiring calls come down to one of these four.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Ludlow',
-        body: 'Behind most houses in Ludlow, the spa sits on a rear deck or patio. Outdoor-rated conduit and fittings keep river-valley damp and winter freezes away from the wire. The shutoff stays in view of the tub without crowding it, and every piece of metal around the spa is bonded. If yours sat in high water, we check the equipment before it runs again.',
+        body: 'Behind most houses in Ludlow, the spa sits on a rear deck or patio, out in the weather all year. We run outdoor-rated conduit and fittings so river-valley damp and winter freezes stay away from the wire. The shutoff goes where it’s in view of the tub without crowding it, and every piece of metal around the spa is bonded. If yours sat in high water, we check the equipment before it runs again.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Hot Tub Wiring',

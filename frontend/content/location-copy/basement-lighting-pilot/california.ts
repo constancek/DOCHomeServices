@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Basement lighting in California has to handle damp before it can look good. This corner of Cincinnati sits where the Little Miami joins the Ohio, and Census figures put its median house at 1968, so most homes along Kellogg Avenue are mid-century single houses with full lower levels, many paneled into family rooms later and still running on the first lighting line. Owners occupy almost every home. We judge the walls, ceiling and that line, then you approve one price.',
+    'Basement lighting in California has to handle damp before it can look good. This corner of Cincinnati sits where the Little Miami joins the Ohio, and Census figures put its median house at 1968, so most homes along Kellogg Avenue are mid-century single houses with full lower levels, many paneled into family rooms later and still running on the first lighting line. Owners occupy almost every home, so the person living with that basement is usually the one deciding on it. We judge the walls, ceiling and that line, then you approve one price.',
   commonIntro:
     'Families on Eldorado Avenue and the streets near the river usually ask about one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in California',
-        body: 'Lower levels in California often split into a family room at one end and a workshop, laundry or storage zone at the other, and layered light serves both halves. Flush fixtures spread general brightness overhead, one focused lamp sits above a workbench or folding counter, and LED tape along shelves keeps bins easy to find. Soft accent light near a TV makes the finished side inviting on a long evening, and a dimmer lets it fade for movies. Exposed joists speed wiring, drywall slows it, and most installs are done within a day.',
+        body: 'Lower levels in California often split into a family room at one end and a workshop, laundry or storage zone at the other, and layered light serves both halves. Flush fixtures spread general brightness overhead, one focused lamp sits above a workbench or folding counter, and LED tape along shelves keeps bins easy to find. Soft accent light near a TV makes the finished side inviting on a long evening, and a dimmer lets it fade for movies. How long the wiring takes depends on the ceiling: exposed joists speed it, drywall slows it, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in California',
@@ -48,7 +48,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'How long will our basement lighting install take?',
-        a: 'Most installs are done within a day. Fixture totals and layout adjust that. Bare joists wire quickly, while a paneled or drywalled ceiling means fishing cable overhead or cutting small access holes, which adds time.',
+        a: 'Most installs are done within a day, with fixture totals and layout adjusting that. The ceiling makes the biggest difference: bare joists wire quickly, while a paneled or drywalled ceiling means fishing cable overhead or cutting small access holes, which adds time.',
       },
       {
         q: 'Does better basement lighting add value to a home in California?',

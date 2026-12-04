@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'In the West End, outdoor lighting mostly means the face of a rowhouse or townhouse and the few steps between it and the sidewalk. Census figures show most homes are rented and a big share went up before 1940, Italianate rowhouses in Betts-Longworth among them, alongside newer townhouses. So we see stoop lamps on old wiring, shared front walks and rear doors onto dark parking pads. Apartment owners look after their own grounds. We look it over with you, meter the circuit and give a flat figure before any drilling.',
+    'In the West End, outdoor lighting mostly means the face of a rowhouse or townhouse and the few steps between it and the sidewalk. Census figures show most homes are rented and a big share went up before 1940, Italianate rowhouses in Betts-Longworth among them, alongside newer townhouses. That mix gives us stoop lamps on old wiring, shared front walks and rear doors onto dark parking pads, while apartment owners look after their own grounds. Whichever it is, we look it over with you, meter the circuit and give a flat figure before any drilling.',
   commonIntro:
     'Calls here come from rowhouses, townhouses and small buildings that sit tight to the street, and four problems lead.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in the West End',
-        body: 'In the West End, the work mostly hangs on brick, which means line-voltage stoop and entry lamps, a sconce over the rear door and a motion-sensing flood watching the parking pad. Where a townhouse has a strip of front garden or a small back yard, a 12-volt transformer can run low-voltage path or step lights. Every outdoor fixture must be wet-location rated, because an indoor fixture fastened outside corrodes or shorts within a season or two. We put in LED. If an entry lamp quits, try the bulb, the switch and the breaker, then look at any timer or photocell that may be mis-set.',
+        body: 'In the West End, the work mostly hangs on brick, which means line-voltage stoop and entry lamps, a sconce over the rear door and a motion-sensing flood watching the parking pad. Where a townhouse has a strip of front garden or a small back yard, a 12-volt transformer can run low-voltage path or step lights. Every outdoor fixture must be wet-location rated, because an indoor fixture fastened outside corrodes or shorts within a season or two, and the lamps we put in are LED. If an entry lamp quits, try the bulb, the switch and the breaker, then look at any timer or photocell that may be mis-set.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in the West End',
-        body: 'On a block of rowhouses, the lamp at one door is seen by every neighbor, so placement counts. We start on the sidewalk and follow the route to the door and around back, marking steps and corners. Fixtures are shielded so the light falls on the stoop and walk, not into the window next door. Good entry light improves visibility and helps deter unwanted activity. In Betts-Longworth, a new fixture on the street side of a house may need the district’s review, so we check with the city first. Most jobs end within one day.',
+        body: 'On a block of rowhouses, the lamp at one door is seen by every neighbor, so placement counts. We start on the sidewalk and follow the route to the door and around back, marking steps and corners. Fixtures are shielded so the light falls on the stoop and walk, not into the window next door. Good entry light improves visibility and helps deter unwanted activity. In Betts-Longworth, a new fixture on the street side of a house may need the district’s review, so we check with the city first, and once that is settled, most jobs end within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in the West End',

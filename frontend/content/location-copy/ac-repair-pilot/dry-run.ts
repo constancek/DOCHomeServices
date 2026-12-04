@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Dry Run is the newest housing on our Anderson Township routes, so most AC repairs here are about the equipment, not old ductwork. Census figures put about a quarter of homes at 2000 or later and most of the rest in the 1980s and 1990s, which means many houses are still on their first or second air conditioner. Nearly every home is a detached house lived in by its owner, and the bigger ones often run two systems. We test, name the fault and agree the price before we start.',
   emergencyParagraph:
-    'A larger two-story Dry Run house can heat up fast on the second floor once the AC stops, and that is hard on older owners and small children. The National Weather Service puts the yearly average at 21 days reaching 90 degrees. We repair central air, heat pumps and zoned systems, most often the same day, Saturdays and Sundays included.',
+    'A larger two-story house in Dry Run can heat up fast on the second floor once the AC stops, which is hard on older owners and small children, and the National Weather Service puts the yearly average at 21 days reaching 90 degrees. When a system quits on one of those days, we repair central air, heat pumps and zoned systems, most often the same day, Saturdays and Sundays included.',
   commonIntro:
     'Dry Run homes mostly date from the 1980s onward, so the problems are less about old ducts and more about aging original equipment. What we fix most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'In a Dry Run house with two systems, first work out which one has the problem. Change the filter on that unit, check the thermostat for that floor is on cool, and reset the matching breaker once. If cold air comes back, you have saved yourself a visit. If the attic unit is dripping, the outdoor fan won’t spin, or the system runs all day and the house still sits several degrees over the setting, call us. We check both systems if needed, explain what failed, and give you a flat price to approve first. Then we measure the air to confirm it cools.',
+        body: 'In a house in Dry Run with two systems, first work out which one has the problem. Change the filter on that unit, check the thermostat for that floor is on cool, and reset the matching breaker once. If cold air comes back, you have saved yourself a visit. If the attic unit is dripping, the outdoor fan won’t spin, or the system runs all day and the house still sits several degrees over the setting, call us. We check both systems if needed, explain what failed, and give you a flat price to approve first. Then we measure the air to confirm it cools.',
       },
       {
         title: 'Repair or Replace Your AC in Dry Run?',
-        body: 'Dry Run houses are newer than most, but a 1988 house with its original condenser has a very old system. The equipment label settles it. Equipment under about ten years old with one failed part is a repair. Once a unit nears 15 and the compressor or coil goes, replacing it usually costs less over time, and with two systems you can replace one without the other. We handle the permit. Until then, compare your summer electric bills year to year: a steady climb with the same settings often means a system losing refrigerant or running with a dirty coil.',
+        body: 'Houses in Dry Run are newer than most, but a 1988 house with its original condenser has a very old system, and the equipment label settles which you have. Equipment under about ten years old with one failed part is a repair. Once a unit nears 15 and the compressor or coil goes, replacing it usually costs less over time, and with two systems you can replace one without the other. We handle the permit if it comes to that. Until then, compare your summer electric bills year to year, because a steady climb with the same settings often means a system losing refrigerant or running with a dirty coil.',
       },
     ],
     whyTitle: 'Why Dry Run Homeowners Call Us',

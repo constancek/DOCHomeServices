@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'Heating repair in Millvale is mostly electric and mostly for rental owners. Census figures for the neighborhood’s main blocks show about 65% of homes heat with electricity and 91% are rented. About a third of residents live in CMHA public housing, and those residents should report heat problems to CMHA management rather than hire anyone. Our Millvale work is for private landlords, managers and the few owner-occupants, often on electric furnaces in townhomes and small apartment buildings. We find the fault and price it for the owner first.',
+    'Heating repair in Millvale is mostly electric and mostly for rental owners, with Census figures for the neighborhood’s main blocks showing about 65% of homes heat with electricity and 91% are rented. About a third of residents live in CMHA public housing, and those residents should report heat problems to CMHA management rather than hire anyone. Our work in Millvale is for private landlords, managers and the few owner-occupants, often on electric furnaces in townhomes and small apartment buildings. We find the fault and price it for the owner first.',
   emergencyParagraph:
-    'NOAA normals for CVG count about 100 nights a year at or below freezing, and an electric furnace that quits on one of them leaves a Millvale townhome cold fast. Babies, older family members and anyone sick are most at risk, and pipes can freeze. Owners and managers can book same-day repair on most calls, on weekends as well.',
+    'NOAA normals for CVG count about 100 nights a year at or below freezing, and an electric furnace that quits on one of them leaves a townhome in Millvale cold fast. Babies, older family members and anyone sick are most at risk, and pipes can freeze as the rooms cool. Owners and managers can book same-day repair on most calls, on weekends as well.',
   commonIntro:
     'Most Millvale heat is electric, in rented townhomes and apartment buildings. These are the furnace faults owners and managers call us about most:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Why is my Millvale furnace blowing cold air?',
-        a: 'Most Millvale heat is electric, so a tripped breaker or a burned heating element is the usual cause. Check that the thermostat is set to heat, not fan. A heat pump can blow cool for a few minutes while it defrosts. If cold air keeps coming, tell your landlord or manager what you checked.',
+        a: 'Usually a tripped breaker or a burned heating element, since most heat in Millvale is electric. Start by checking that the thermostat is set to heat, not fan, and keep in mind that a heat pump can blow cool for a few minutes while it defrosts. If cold air keeps coming after that, tell your landlord or manager what you checked.',
       },
     ],
   },

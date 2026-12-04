@@ -31,7 +31,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A household with allergies or asthma gets the most from it, and so does one with a musty lower level, pets, dust that won’t stay gone, or a tightly sealed house that feels stale. Dry winter air is a good reason as well. Don’t buy anything if a clogged filter is the problem; put a new one in and see. One stuffy room may only need a portable unit. When mold is growing from an active leak, repair the leak before adding equipment. Between visits, keep a clean filter in, run the bathroom and range hood fans, and leave vents uncovered.',
+        body: 'A household with allergies or asthma gets the most from it, and so does one with a musty lower level, pets, dust that won’t stay gone, or a tightly sealed house that feels stale, with dry winter air a good reason as well. Don’t buy anything if a clogged filter is the problem; put a new one in and see. One stuffy room may only need a portable unit, and when mold is growing from an active leak, repair the leak before adding equipment. Whatever you end up with, keep a clean filter in between visits, run the bathroom and range hood fans, and leave vents uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Turpin Hills',
@@ -52,7 +52,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'How often do I need to change my HVAC filter?',
-        a: 'Swap it out when it looks dirty. Pets, a busy household and long seasons of heating or cooling get it there sooner. Slide it out now and then to look; grey and clogged means a new one, and still white means it can stay.',
+        a: 'Swap it out when it looks dirty, which comes sooner with pets, a busy household and long seasons of heating or cooling. The easy way to know is to slide it out now and then and look: gray and clogged means a new one, and still white means it can stay.',
       },
     ],
   },

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Just over half a square mile, Golf Manor is packed with postwar housing, and much of it still runs on the single ceiling fixture each room got when it was built. Census figures place the typical home at 1954, and about half the units sit in duplexes or small buildings of three and four flats, and half the households rent. That means toggle switches, filament-era dimmers and kitchens lit from one spot. We pull the cover plates, test what is there and quote a flat figure before any work.',
+    'Just over half a square mile, Golf Manor is packed with postwar housing, and much of it still runs on the single ceiling fixture each room got when it was built. Census figures place the typical home at 1954, about half the units sit in duplexes or small buildings of three and four flats, and half the households rent. In houses of that age that have kept their original lighting, you tend to find toggle switches, filament-era dimmers and kitchens lit from one spot. We pull the cover plates, test what is there and quote a flat figure before any work.',
   commonIntro:
     'Duplexes, four-flats and postwar houses make up most of Golf Manor, and these LED jobs come from them again and again.',
   localFaqs: [
     {
       q: 'I rent in Golf Manor, so who books new LED lighting?',
-      a: 'The owner of the building does. ORC 5321.04 (A)(4) makes Ohio landlords keep the electrical fixtures they provide safe and in working order, so new fittings, dimmers or cabinet strips need their go-ahead. A tenant can still change a spent bulb. We wire lights, and leases stay between you and the landlord.',
+      a: 'The owner of the building does. ORC 5321.04 (A)(4) makes Ohio landlords keep the electrical fixtures they provide safe and in working order, so new fittings, dimmers or cabinet strips need their go-ahead. Changing a spent bulb is still something a tenant can do on their own. Once the landlord calls, we wire the lights, and anything about the lease stays between you and them.',
     },
     {
       q: 'Can a basement in Golf Manor get better light without new wiring?',
@@ -27,7 +27,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Golf Manor',
-        body: 'Postwar rooms in Golf Manor were wired for one ceiling fixture, and LED is the cheapest way to get more out of it or add a second. A diode lights because current crosses a semiconductor that glows on its own, rather than heating a wire until it shines. Little of the power turns into warmth, so the lamp draws less and keeps going for years, which counts in a basement or kitchen left lit through the evening. We go through the room with you, choose fittings and spots, plan the wiring, mount and connect them, check the brightness and confirm code. A dead lamp may just want a fresh bulb.',
+        body: 'Postwar rooms in Golf Manor were wired for one ceiling fixture, and LED is the cheapest way to get more out of it or add a second. A diode lights because current crosses a semiconductor that glows on its own, rather than heating a wire until it shines. Little of the power turns into warmth, so the lamp draws less and keeps going for years, which counts in a basement or kitchen left lit through the evening. We go through the room with you, choose fittings and spots, plan the wiring, mount and connect them, check the brightness and confirm code. If a lamp goes dark later, try a fresh bulb before anything else, since that may be all it wants.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Golf Manor',
@@ -35,7 +35,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Golf Manor',
-        body: 'Bedrooms and living rooms in the small houses of Golf Manor feel right under amber light around 2700K. Kitchens and baths look tidier at 3000K, crisp without glare. Above the counter, a high-CRI lamp keeps lettuce green and toast golden rather than grey. A dimmer earns its keep in a front room that hosts both the evening news and a late card game.',
+        body: 'Bedrooms and living rooms in the small houses of Golf Manor feel right under amber light around 2700K. Kitchens and baths look tidier at 3000K, crisp without glare, and above the counter a high-CRI lamp keeps lettuce green and toast golden rather than gray. A dimmer earns its keep in a front room that hosts both the evening news and a late card game.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Golf Manor Choose Us for LED Lighting',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Most yards in Newport are skinny city lots tucked behind brick houses, so good lighting there means a handful of fixtures put exactly where they count. Census figures put the median home at 1947, and close to half were standing by 1939, which brings stone stoops, brick walks, old fences and a shade tree leaning over the side passage. Renters outnumber owners in the city, so the landlord makes the decision. We stand in the yard with you, mark where each light earns its place and quote one flat price.',
+    'Most yards in Newport are skinny city lots tucked behind brick houses, so good lighting there means a handful of fixtures put exactly where they count. Census figures put the median home at 1947, and close to half were standing by 1939, which brings stone stoops, brick walks, old fences and a shade tree leaning over the side passage. Renters outnumber owners in the city, so on many of these lots the landlord makes the call on outdoor lighting. Whoever decides, we stand in the yard with you, mark where each light earns its place and quote one flat price.',
   commonIntro:
     'Behind the brick houses of Newport, yards are narrow and neighbors sit close, and these are the four things owners there bring up first.',
   localFaqs: [
     {
       q: 'Will the city review yard lights on a house in East Row?',
-      a: 'Lights staked low in a yard sit well back from the facade. Mounting a fixture on the street side of a house in East Row, Buena Vista or York Street is a different case and may need a Certificate of Appropriateness, so we check with the Historic Preservation office before that piece is fitted.',
+      a: 'Usually not for lights staked low in a yard, since they sit well back from the facade. Mounting a fixture on the street side of a house in East Row, Buena Vista or York Street is a different case and may need a Certificate of Appropriateness, so we check with the Historic Preservation office before that piece is fitted.',
     },
     {
       q: 'Can a tenant arrange for the yard to be lit in Newport?',
@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Newport',
-        body: 'On lots this tight, fewer and smaller fixtures do the work. A step light set into each riser of the stoop, a low path head along the gangway, one wall-mounted fixture on the brick and a single spotlight pitched up the old tree usually beat a row of cheap stakes. We install LED heads only, so current draw stays tiny, the light holds steady to the last fixture, and no bulb ever needs fishing out of the mulch. A photocell starts them at dusk, a timer ends the evening, and dimming keeps the glow off the neighbor’s curtains. If it goes dark, try the GFCI outlet and breaker.',
+        body: 'On lots this tight, fewer and smaller fixtures do the work. A step light set into each riser of the stoop, a low path head along the gangway, one wall-mounted fixture on the brick and a single spotlight pitched up the old tree usually beat a row of cheap stakes. We install LED heads only, so current draw stays tiny, the light holds steady to the last fixture, and no bulb ever needs fishing out of the mulch. A photocell starts them at dusk, a timer ends the evening, and dimming keeps the glow off the neighbor’s curtains. If the yard ever goes dark, the GFCI outlet and the breaker are the first two things to check.',
       },
       {
         title: 'Landscape Lighting Design in Newport',
@@ -35,7 +35,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Newport',
-        body: 'What you pay depends on head count and the length of wire, and on most lots in Newport, the wire rarely goes far. Systems here hang off a 12-volt transformer,, with burial-rated cable and every joint crimped and sealed against the clay. The transformer goes on a GFCI outlet high on a post, with room to add more. Line-voltage fixtures or a new circuit need a permit from the City of Newport Building Department, which we pull.',
+        body: 'What you pay depends on head count and the length of wire, and on most lots in Newport, the wire rarely goes far. Systems here hang off a 12-volt transformer, with burial-rated cable and every joint crimped and sealed against the clay, so the low-voltage runs hold up underground. The transformer goes on a GFCI outlet high on a post, with room to add more fixtures later. Line-voltage fixtures or a new circuit are a different matter and need a permit from the City of Newport Building Department, which we pull.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Landscape Lighting',

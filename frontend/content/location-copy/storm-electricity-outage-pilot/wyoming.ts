@@ -29,11 +29,11 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Wyoming',
-        body: 'Standing in a cold front hall in Wyoming, you watch the porch lamps opposite blink on while yours stay dead. Almost every time, the cause lies on your own equipment. The utility keeps the poles, the overhead or buried line to the lot and the meter, and everything from the weatherhead and mast down through the meter enclosure to the breaker panel is the homeowner’s. Few owners expect that. Line crews mend their part, quit at the meter and leave a sagging enclosure unpowered. The city names Inspection Bureau, Inc. (IBI) for electrical permits, so we photograph, rebuild, file with IBI, get inspected and arrange reconnection.',
+        body: 'Standing in a cold front hall in Wyoming, you watch the porch lamps opposite blink on while yours stay dead. Almost every time, the cause lies on your own equipment. The utility keeps the poles, the overhead or buried line to the lot and the meter, and everything from the weatherhead and mast down through the meter enclosure to the breaker panel is the homeowner’s. Few owners expect that. Line crews mend their part, quit at the meter and leave a sagging enclosure unpowered, and bringing it back takes a permit. The city names Inspection Bureau, Inc. (IBI) for electrical permits, so we photograph the damage, rebuild, file with IBI, get inspected and arrange reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Wyoming',
-        body: 'Whatever is lying across your lawn or the sidewalk in Wyoming, if it looks like wire, assume it could stop a heart. Back away, get kids and the dog inside, and don’t touch the limb on it. Fallen lines are for 911 and the utility to sort out before any electrician arrives. Generators earn their keep outdoors, far from doors and windows, with cords run straight to the fridge. Patched into a household outlet or the breaker box with no transfer switch, one can backfeed the street and kill a lineworker. A main that kicks off twice is done for now. Report mast or meter trouble before raking.',
+        body: 'Whatever is lying across your lawn or the sidewalk in Wyoming, if it looks like wire, assume it could stop a heart. Back away, get kids and the dog inside, and don’t touch the limb on it. Fallen lines are for 911 and the utility to sort out before any electrician arrives. Generators earn their keep outdoors, far from doors and windows, with cords run straight to the fridge. Patched into a household outlet or the breaker box with no transfer switch, one can backfeed the street and kill a lineworker. Inside, a main that kicks off twice is done for now, so leave it off, and if the mast or meter took damage, report it before you start raking.',
       },
       {
         title: 'Surge Damage After a Storm in Wyoming',
@@ -46,11 +46,11 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Wyoming still dark when the street has power back?',
-        a: 'Restoration crews stop where the meter sits, because past it the equipment is yours. With the enclosure hanging off clapboard or the mast leaning over the gutter, there’s nothing they can safely energise. Power returns once a licensed electrician has rebuilt it and the inspector has looked it over.',
+        a: 'Restoration crews stop where the meter sits, because past it the equipment is yours. With the enclosure hanging off clapboard or the mast leaning over the gutter, there’s nothing they can safely energize, so your house in Wyoming stays dark while the street comes back. Power returns once a licensed electrician has rebuilt it and the inspector has looked it over.',
       },
       {
         q: 'What will my insurer ask for after storm damage in Wyoming?',
-        a: 'Expect a request for photographs showing the bent mast or loose enclosure untouched, plus a bill that breaks out parts and labour. Storm damage on the homeowner’s side is a claim against your own policy and nothing to do with the utility. Pictures are the first thing we take. Financing is open to qualifying homeowners.',
+        a: 'Expect a request for photographs showing the bent mast or loose enclosure untouched, plus a bill that breaks out parts and labor. Storm damage on the homeowner’s side is a claim against your own policy and nothing to do with the utility, so those photos carry weight, and we take them before we touch anything. Financing is open to qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician get to Wyoming after a big storm?',

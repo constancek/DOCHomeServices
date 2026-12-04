@@ -4,7 +4,7 @@ export const owensville: LocationServiceCopy = {
   localParagraph:
     'Owensville is a small village in Stonelick Township whose housing is younger than visitors expect. Census figures put the median year built at 1974, with about half the homes from the 1960s and 1970s and very few older than 1940. Here a mini-split usually conditions a garage conversion, a sunroom or an addition, or it sits in an apartment where the landlord books the repair. Electricity heats most homes, so the head may be carrying winter duty too. We find the fault, then quote it, before starting.',
   emergencyParagraph:
-    'Village summers run to a normal July high of 86F, by the National Weather Service’s numbers, enough to make a bedroom or apartment with a failed mini-split rough on older relatives, babies and anyone ill. If water pours from the head or a breaker trips a second time, leave it off. Same-day visits cover most calls, weekends too.',
+    'Village summers run to a normal July high of 86F, by the National Weather Service’s numbers, enough to make a bedroom or apartment with a failed mini-split rough on older relatives, babies and anyone ill. If water pours from the head or a breaker trips a second time, leave the unit off rather than resetting it again, and call us: same-day visits cover most calls, weekends too.',
   commonIntro:
     'Around Owensville, add-on rooms and apartments built since the 1960s account for most ductless calls, and these four faults lead:',
   localFaqs: [
@@ -38,11 +38,11 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents in Owensville Choose Us for Mini-Split Repair',
     whyParagraph:
-      'The village is a mix of 1970s houses, add-on rooms and small apartment buildings, and we work on the ductless systems in all of them. Expect a licensed, insured technician, usually that day, and a flat price you approve.',
+      'The village is a mix of 1970s houses, add-on rooms and small apartment buildings, and we work on the ductless systems in all of them. Whichever one you live in, expect a licensed, insured technician, usually that day, and a flat price you approve before the repair starts.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for mini-split repair in Owensville?',
-        a: 'Whatever broke decides it. A technician pulls the code off the head, confirms the cause, then prices the part and the labor of getting to both units as one flat figure. Flushing a slow drain hose costs a fraction of a fan motor. You say yes before work starts, and Saturdays cost the same as Tuesdays.',
+        a: 'Whatever broke decides it, so a slow drain hose that just needs flushing costs a fraction of a fan motor. A technician pulls the code off the head, confirms the cause, then prices the part and the labor of getting to both units as one flat figure. You say yes before work starts, and Saturdays cost the same as Tuesdays.',
       },
       {
         q: 'Is it worth repairing an older mini-split in Owensville?',

@@ -37,7 +37,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Pendleton',
-        body: 'Draw a line where the drop conductors bolt onto the facade. Pole side, meters included, is the utility’s. Building side, meaning the mast, weatherhead, riser, entrance cable and meter box, belongs to whoever owns the property. A shutoff by the utility comes first, then our electricians, who need a single day on most jobs, then Inspection Bureau, Inc. (IBI) checking the work for the city, and last the utility’s turn-on. Our permit filing happens at booking.',
+        body: 'Draw a line where the drop conductors bolt onto the facade. Everything on the pole side, meters included, is the utility’s, and everything on the building side, meaning the mast, weatherhead, riser, entrance cable and meter box, belongs to whoever owns the property. That line also sets the order of a repair. A shutoff by the utility comes first, then our electricians, who need a single day on most jobs, then Inspection Bureau, Inc. (IBI) checking the work for the city, and last the utility’s turn-on. We file the permit at booking so each step is ready for the next.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of mast repair worked out in Pendleton?',
-        a: 'Owners receive a single flat figure once our electrician has been over the service entrance. Patching a sound mast undercuts a full rebuild, while the cable and flashing lengths to renew, and the permit, push it around further. We wait for approval before touching anything. Qualifying homeowners can finance.',
+        a: 'Owners receive a single flat figure once our electrician has been over the service entrance. Patching a sound mast costs less than a full rebuild, and the lengths of cable and flashing to renew, plus the permit, move the number further. We wait for approval before touching anything, and qualifying homeowners can finance the work.',
       },
       {
         q: 'How long will a building in Pendleton be without power?',

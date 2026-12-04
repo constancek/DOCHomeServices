@@ -31,11 +31,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'An older house earns new equipment when somebody living there has allergies or asthma, when the basement smells of mildew, or when winter heat leaves knuckles cracked and dry. Dust that is back within a day of dusting is another sign. It’s money wasted on a clogged filter, because a replacement may fix the lot. Mold from water seeping through a foundation wall needs the seepage stopped before anything else. A single stuffy room may only want a portable unit. Owners can help between visits by changing the filter once it’s dirty, running the bathroom fan and keeping the returns uncovered.',
+        body: 'An older house earns new equipment when somebody living there has allergies or asthma, when the basement smells of mildew, when winter heat leaves knuckles cracked and dry, or when dust is back within a day of dusting. Before spending on that last one, check the filter, since a clogged one wastes the money and a replacement may fix the lot. Mold from water seeping through a foundation wall is a different case, and the seepage needs stopping before anything else. A single stuffy room may only want a portable unit. Between visits, owners can help by changing the filter once it’s dirty, running the bathroom fan and keeping the returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Melbourne',
-        body: 'Melbourne sits right on the Ohio River, where August air hangs heavy and the house turns parched after the heat has run a few weeks. A dehumidifier on the HVAC system handles the muggy season and the basement, while a humidifier gives back moisture through the cold months. A whole-home purifier or media filter scrubs the air everywhere the ducts go, eliminating airborne bacteria and mold spores along the way.',
+        body: 'Melbourne sits right on the Ohio River, where August air hangs heavy and the house turns parched after the heat has run a few weeks, so the air needs opposite kinds of help as the seasons turn. A dehumidifier on the HVAC system handles the muggy season and the basement, while a humidifier gives back moisture through the cold months. A whole-home purifier or media filter scrubs the air everywhere the ducts go, eliminating airborne bacteria and mold spores along the way.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'How often does the furnace filter need changing?',
-        a: 'Whenever it looks grey and clogged. Look at it more often if you keep pets or the system is working hard through a cold snap or a hot spell. If it starts clogging much faster than it used to, mention it to us, because more dust is probably getting into the ducts.',
+        a: 'Whenever it looks gray and clogged. Check it more often if you keep pets or the system is working hard through a cold snap or a hot spell, since both load the filter faster. If it starts clogging much faster than it used to, mention it to us, because more dust is probably getting into the ducts.',
       },
     ],
   },

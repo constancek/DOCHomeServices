@@ -31,7 +31,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Elsmere',
-        body: 'Climbing is our part of the deal, so your family keeps both feet on the driveway while it’s cold out. A crew lead visits for the consultation and estimate, the design gets your approval, and then the install happens, and most homes are a single day. Clips are seated tight enough to stay put through winter storms. The normal first freeze lands around October 25, per the National Weather Service. Ice on the shingles ends roof work, and the calendar fills from November, so getting your name down early pays.',
+        body: 'Climbing is our part of the deal, so your family keeps both feet on the driveway while it’s cold out. It starts when a crew lead visits for the consultation and estimate, and once the design gets your approval, the install happens, with most homes done in a single day. Clips are seated tight enough to stay put through winter storms, so the lights stay where we hung them. Timing is the part to plan around, because the normal first freeze lands around October 25, per the National Weather Service, and ice on the shingles ends roof work. The calendar fills from November, so getting your name down early pays.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Elsmere',

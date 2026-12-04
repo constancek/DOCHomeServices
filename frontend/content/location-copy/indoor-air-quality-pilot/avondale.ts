@@ -31,11 +31,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth adding in a unit where a child has asthma, the basement below smells of mildew, a cat sheds, dust is back in days or winter air dries everyone out. It isn’t worth it when the filter hasn’t been changed in ages, because a new one may end the complaint. A single airless bedroom may be better served by a portable unit. Mold from a dripping pipe or roof needs that leak repaired first. Tenants can keep vents and returns clear and run kitchen and bath fans, and owners should change dirty filters on a schedule.',
+        body: 'Equipment is worth adding in a unit where a child has asthma, the basement below smells of mildew, a cat sheds, dust is back in days or winter air dries everyone out. It isn’t worth it when the filter hasn’t been changed in ages, because a new one may end the complaint, and a single airless bedroom may be better served by a portable unit. Where mold comes from a dripping pipe or roof, that leak needs repairing before anything else. Day to day, tenants can keep vents and returns clear and run kitchen and bath fans, while owners should change dirty filters on a schedule.',
       },
       {
         title: 'Humidity and Filtration for Homes in Avondale',
-        body: 'Cincinnati summers are humid, and winters turn dry once the heat runs. Under the two- and three-family houses here, a dehumidifier wired into the furnace and AC pulls out the summer damp that feeds mold and mildew. A humidifier helps through the dry months, especially in units with electric heat. Filtration at the air handler cleans each room on the ducts and removes germs and pet dander.',
+        body: 'Cincinnati summers are humid, and winters turn dry once the heat runs, so the air in a house here needs help in both directions. Under the two- and three-family houses in Avondale, a dehumidifier wired into the furnace and AC pulls out the summer damp that feeds mold and mildew. Through the dry months a humidifier puts moisture back, especially in units with electric heat. All year, filtration at the air handler cleans each room on the ducts and removes germs and pet dander.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Avondale Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How often should filters be changed in a rental?',
-        a: 'Whenever they look dirty. Units with pets, or with heat and AC running hard, need a look more often. Most leases spell out whether the tenant or owner swaps them. In a building, checking every unit on the same visit makes the missed ones easy to spot.',
+        a: 'Whenever they look dirty, which comes sooner in units with pets or where the heat and AC run hard. Most leases spell out whether the tenant or the owner swaps them, so check yours before buying a filter. For an owner with a whole building, checking every unit on the same visit makes the missed ones easy to spot.',
       },
     ],
   },

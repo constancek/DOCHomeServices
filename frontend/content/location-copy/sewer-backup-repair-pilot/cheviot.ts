@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'Cheviot sits high on the west side with no river running through it, so a sewer backing up here usually points at the lateral, not floodwater. Census figures date the median house to 1946, and close to half the housing predates 1940, so expect clay or cast-iron seams roots can squeeze into, plus a floor drain sitting lower than any toilet. About one home in eight is half of a two-unit house, two households on one pipe. You sign off on a written flat price before anyone cuts into anything.',
   emergencyParagraph:
-    'Anything bubbling up through a basement drain in Cheviot is raw sewage, so close that cellar door on kids and pets. Upstairs, toilets, showers and the washer all wait. If it is still climbing and the main water valve is reachable dry, turn it off. A plumber reaches most backups in Cheviot on the day you ring, weekends included.',
+    'Anything bubbling up through a basement drain in Cheviot is raw sewage, so close that cellar door on kids and pets. Upstairs, toilets, showers and the washer all wait, since whatever goes down them ends up in the basement too. If it is still climbing and the main water valve is reachable dry, turn it off. A plumber reaches most backups in Cheviot on the day you ring, weekends included.',
   commonIntro:
     'Four warnings tend to show up in Cheviot before a lateral shuts for good, and the older doubles give them earliest.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Cheviot',
-        body: 'Snaking drills a hole through a root mat but leaves the anchor gripping its seam, so in Cheviot that line chokes again on roughly its old calendar. Grease left on the walls and a belly still holding sludge behave alike. Owners here who have paid for that tunnel more than once were buying a diagnosis nobody performed. One camera run names what is really down there.',
+        body: 'Snaking drills a hole through a root mat but leaves the anchor gripping its seam, so in Cheviot that line chokes again on roughly its old calendar, and grease left on the walls or a belly still holding sludge brings the same result. Owners here who have paid for that tunnel more than once were buying a diagnosis nobody performed. One camera run names what is really down there and points the repair at it.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Cheviot Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is coming up right now in Cheviot, so what should I do first?',
-        a: 'Turn off everything that drains, washer and dishwasher included, and tell the household not to flush. Children and animals keep off the soaked floor. Should the level keep rising with the main valve reachable dry, give it a turn. A plumber typically gets to your door that same day.',
+        a: 'Turn off everything that drains, washer and dishwasher included, and tell the household not to flush. Keep children and animals off the soaked floor while you do it. Should the level keep rising and the main valve can be reached without stepping in the water, give it a turn. A plumber typically gets to your door that same day.',
       },
       {
         q: 'What will I pay for a sewer backup repair in Cheviot?',

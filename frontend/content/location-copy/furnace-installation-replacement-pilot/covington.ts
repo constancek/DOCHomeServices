@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Much of the housing in Covington is pre-war: Census figures date 44% of homes to 1939 or earlier. Most replacements here happen in a basement down an old stair, and plenty of those furnaces still vent up a masonry chimney. Going high-efficiency swaps that for PVC through a wall, plus a spot to drain condensate. Gas heats 59.3% of homes, with electric heat in most of the rest. In rented units the owner makes the call. You’ll have the price before work, and a repair if that’s enough.',
+    'Much of the housing in Covington is pre-war: Census figures date 44% of homes to 1939 or earlier. Most replacements here happen in a basement down an old stair, and plenty of those furnaces still vent up a masonry chimney, so going high-efficiency swaps that chimney for PVC through a wall, plus a spot to drain condensate. Gas heats 59.3% of homes, with electric heat in most of the rest, and we quote whichever fuel the house uses. In rented units the owner makes the call. You’ll have the price before work, and a repair if that’s enough.',
   emergencyParagraph:
-    'Covington sees around 100 freezing nights a year, and no infant, grandparent or sick relative should spend one without heat. If you smell gas, walk out without touching switches or the pilot, and call the gas company outside. A carbon monoxide alarm empties the building. A cracked heat exchanger retires that furnace. Most calls get a same-day swap, weekends too.',
+    'Covington sees around 100 freezing nights a year, and no infant, grandparent or sick relative should spend one without heat. If you smell gas, walk out without touching switches or the pilot, and call the gas company outside. A carbon monoxide alarm empties the building, and if the cause turns out to be a cracked heat exchanger, that furnace is retired. Most calls get a same-day swap, weekends too.',
   commonIntro:
     'From cellars under 19th-century houses to apartment closets across Covington, these usually lead to a replacement quote:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Covington',
-        body: 'Copying the old furnace’s nameplate is how houses end up with oversized equipment. We work out what each floor of a tall old house gives up to the cold and size to that; too much furnace cycles hard and leaves cold corners. Houses with gas generally keep it, and if a fresh gas line or meter has to go in, we work it out with Duke Energy Kentucky. Without gas, it’s an electric furnace. Radiators stay on a boiler; retrofitting ducts through those walls rarely makes sense. Flue, ducts and gas piping get checked, the permit gets pulled, and we cart off the old furnace.',
+        body: 'Copying the old furnace’s nameplate is how houses end up with oversized equipment, so we work out what each floor of a tall old house gives up to the cold and size to that, because too much furnace cycles hard and leaves cold corners. The fuel follows what the house already has. Houses with gas generally keep it, and if a fresh gas line or meter has to go in, we work it out with Duke Energy Kentucky, while a house without gas gets an electric furnace. Homes heated by radiators stay on a boiler, since retrofitting ducts through those walls rarely makes sense. Whatever goes in, the flue, ducts and gas piping get checked, the permit gets pulled, and we cart off the old furnace.',
       },
       {
         title: 'Financing a New Furnace in Covington',
@@ -46,7 +46,7 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a new furnace cost in Covington?',
-        a: 'It’s one flat number you approve before we start. Fuel type, how much heat the house or apartment needs, venting changes, duct repairs and the haul in all count, and a cramped cellar stair in an old rowhouse adds labor a utility room doesn’t. Financing is available.',
+        a: 'It’s one flat number you approve before we start. Fuel type, how much heat the house or apartment needs, venting changes, duct repairs and the haul in all count, and a cramped cellar stair in an old rowhouse adds labor a utility room doesn’t. Whatever the figure comes to, financing is available.',
       },
       {
         q: 'When should a furnace in Covington be replaced instead of repaired?',

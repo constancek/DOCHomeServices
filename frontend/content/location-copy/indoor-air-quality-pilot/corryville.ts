@@ -31,11 +31,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Landlords get their money back in fewer complaints when tenants mention wheezing or allergies, bathroom mildew returns after every bleach job, the cellar of a converted house smells sour, pets are allowed, or a sealed unit feels airless. They waste it when filters across the property just haven’t been swapped, because fresh ones may silence the complaints. A single close bedroom might only want a portable cleaner. Mold from a dripping pipe or roof stays until that leak is repaired. Gas odors and carbon monoxide alarms are emergencies first. Maintenance staff can help by changing filters, reviving dead fans and keeping returns clear.',
+        body: 'Landlords get their money back in fewer complaints when tenants mention wheezing or allergies, bathroom mildew returns after every bleach job, the cellar of a converted house smells sour, pets are allowed, or a sealed unit feels airless. They waste it when filters across the property just haven’t been swapped, because fresh ones may silence the complaints on their own, and a single close bedroom might only want a portable cleaner. Some problems need a repair before any air equipment can help: mold from a dripping pipe or roof stays until that leak is repaired, and gas odors and carbon monoxide alarms are emergencies first. Between our visits, maintenance staff can help by changing filters, reviving dead fans and keeping returns clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Corryville',
-        body: 'July uptown feels like breathing through a wet sponge, then electric heat in a sealed unit wrings the moisture out by February. Duct-mounted dehumidifiers cope with the sticky stretch and with basements in the converted houses. A humidifier at the air handler fights the winter dryness. Whole-home purifiers and media filters treat each room on the system, eliminating pet dander and airborne germs before the next tenant moves in.',
+        body: 'July uptown feels like breathing through a wet sponge, then electric heat in a sealed unit wrings the moisture out by February, so the air needs help in both directions. Duct-mounted dehumidifiers cope with the sticky stretch and with basements in the converted houses, while a humidifier at the air handler fights the winter dryness. On top of that, whole-home purifiers and media filters treat each room on the system, eliminating pet dander and airborne germs before the next tenant moves in.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Corryville Choose Us for Indoor Air Quality',

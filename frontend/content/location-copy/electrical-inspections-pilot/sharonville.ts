@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Sharonville’s housing is mostly 1960s to 1990s, with a median build year of 1974 by Census figures, and plenty of it is in apartment buildings. Over a third of homes heat with electricity, which leans hard on older panels. The city puts at least a fifth of properties in the FEMA floodplain, so after high water we check basements and panels before power goes back on. Every inspection ends in a written report, priced repairs and your decision.',
+    'Sharonville’s housing is mostly 1960s to 1990s, with a median build year of 1974 by Census figures, and plenty of it is in apartment buildings. Over a third of homes heat with electricity, which leans hard on older panels, so load is one of the first things we look at. Flooding is the other local concern: the city puts at least a fifth of properties in the FEMA floodplain, so after high water we check basements and panels before power goes back on. Every inspection ends in a written report, priced repairs and your decision.',
   commonIntro:
     'Sharonville inspections cover single homes, condos, apartment buildings and mobile homes, and the findings change with each. These come up most:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Sharonville?',
-        body: 'The findings set the plan, not the house’s age. Most 1970s and 1980s Sharonville homes need repairs rather than rewiring: a loose connection, a breaker that’s worn out, GFCI protection added where water is near. A panel that’s full, corroded from a past flood or too small for electric heat plus central air gets priced for replacement. Rewiring only enters the quote when older wiring runs through much of the house, and then you see it next to the cheaper spot fixes. You keep the report and choose who does the work.',
+        body: 'The findings set the plan, not the house’s age. Most homes in Sharonville from the 1970s and 1980s need repairs rather than rewiring, such as a loose connection, a breaker that’s worn out, or GFCI protection added where water is near. A panel that’s full, corroded from a past flood or too small for electric heat plus central air gets priced for replacement. Rewiring only enters the quote when older wiring runs through much of the house, and then you see it next to the cheaper spot fixes. Either way, you keep the report and choose who does the work.',
       },
     ],
     whyTitle: 'Why Sharonville Homeowners and Landlords Call Us',
     whyParagraph:
-      'With close to half of Sharonville households renting, inspections for rental units come up often. Every technician is licensed, insured, background-checked and drug-tested, and repairs start only after you approve the price.',
+      'With close to half of Sharonville households renting, inspections for rental units come up often, and owners and landlords get technicians who are licensed, insured, background-checked and drug-tested. Any repair the inspection calls for starts only after you approve the price.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Sharonville?',

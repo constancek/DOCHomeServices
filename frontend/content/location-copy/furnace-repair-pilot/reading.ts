@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Most Reading furnaces burn gas, 70.8% of homes by Census figures, and in houses from the 1940s and 1950s the furnace is usually down in the basement. That location matters here. The city says Mill Creek flooding has troubled Reading since its founding, and revised FEMA maps put many homes in the 100-year floodplain, so a basement furnace can end up sitting in water. Plenty of homes are rented, too, which brings the landlord into the decision. We locate the problem, explain it and price it before touching a part.',
+    'Most furnaces in Reading burn gas, 70.8% of homes by Census figures, and in houses from the 1940s and 1950s the furnace is usually down in the basement. That location matters here. The city says Mill Creek flooding has troubled Reading since its founding, and revised FEMA maps put many homes in the 100-year floodplain, so a basement furnace can end up sitting in water. Plenty of homes are rented, too, which brings the landlord into the decision. We locate the problem, explain it and price it before touching a part.',
   emergencyParagraph:
     'January nights at the CVG weather station average a low of about 23F, according to NOAA, and a house without heat cools fast. Babies, older relatives and anyone ill feel it first, and long cold spells can freeze pipes. We repair gas furnaces and electric heat in Reading, usually the same day you call, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Rule out the simple stuff first. The thermostat should read heat, with fresh batteries in it. The furnace’s wall switch should be up and its breaker on. A filter you can’t see light through needs changing, and the front panel must be latched, because many furnaces won’t fire with it loose. Warm air again means no technician. A gas smell is never a check: leave the switches alone, don’t relight anything, and call the gas company once you’re outside. If the carbon monoxide alarm goes off, everyone gets out first. For short cycling or cool air, we find the cause, price it for your approval and test the heat afterward.',
+        body: 'Rule out the simple stuff first. The thermostat should read heat, with fresh batteries in it, and the furnace’s wall switch should be up with its breaker on. A filter you can’t see light through needs changing, and the front panel must be latched, because many furnaces won’t fire with it loose. If warm air comes back after those checks, no technician is needed. A gas smell is never something to check yourself: leave the switches alone, don’t relight anything, and call the gas company once you’re outside. If the carbon monoxide alarm goes off, everyone gets out first. For short cycling or cool air, we find the cause, price it for your approval and test the heat afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Reading?',
@@ -46,7 +46,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'Is my old Reading furnace worth repairing?',
-        a: 'Often, if the heat exchanger is sound and only one part failed. Many Reading houses are far older than the furnace in them. When the heat exchanger is cracked, or the furnace keeps failing, we price a replacement next to the repair and let you choose with both numbers in hand.',
+        a: 'Often, if the heat exchanger is sound and only one part failed. Many houses in Reading are far older than the furnace in them, so it’s the furnace’s condition that counts. When the heat exchanger is cracked, or the furnace keeps failing, we price a replacement next to the repair and let you choose with both numbers in hand.',
       },
       {
         q: 'Why does my Reading furnace blow cold air?',

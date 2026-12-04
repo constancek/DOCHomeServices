@@ -4,13 +4,13 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'Most furnace replacements in Lakeside Park are basement jobs in houses built around 1964, the Census median, and 17.5% of homes here go back to 1939 or earlier. In those prewar houses the flue usually runs into a brick chimney, so a high-efficiency unit means plastic vent pipe out the side of the house plus a drain line for its condensate. Gas heats 57.5% of households, and most keep it. Your figure is settled up front, and we’ll tell you plainly when fixing the old one makes more sense.',
   emergencyParagraph:
-    'January lows near 23F hit babies, grandparents and sick family hardest when a furnace dies. If you smell gas, step outside without touching a switch or pilot and phone the gas company. When the CO alarm sounds, everybody leaves. A cracked heat exchanger stays off. Stocked models usually go in that day, weekends too, or we explain today’s options.',
+    'January lows near 23F hit babies, grandparents and sick family hardest when a furnace dies. If you smell gas, step outside without touching a switch or pilot and phone the gas company, and when the CO alarm sounds, everybody leaves. A furnace with a cracked heat exchanger stays off. Stocked models usually go in that day, weekends too, or we explain today’s options.',
   commonIntro:
     'Under the 1950s and 1960s houses along Lakeside Park’s side streets, a worn-out furnace tends to give itself away like this:',
   localFaqs: [
     {
       q: 'Who issues the permit for a replacement furnace in Lakeside Park?',
-      a: 'The state says a furnace swap needs a permit. Lakeside Park sits on the list Planning and Development Services of Kenton County inspects for heating work, so that’s our filing. We submit it with the job, book the county inspector, and you’re spared the paperwork and the phone tag with Covington.',
+      a: 'Kenton County issues it, through Planning and Development Services. The state requires a permit for a furnace swap, and Lakeside Park sits on the list that office inspects for heating work, so that’s where we file. We submit it with the job, book the county inspector, and you’re spared the paperwork and the phone tag with Covington.',
     },
     {
       q: 'Will a new furnace fit down the basement stairs in an older house in Lakeside Park?',
@@ -33,7 +33,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Lakeside Park',
-        body: 'The old nameplate tells us little, since it may never have matched your house. We calculate the heat your walls, windows and attic give up on a hard Cincinnati night and pick a capacity from that. Oversized units cycle on and off constantly and leave the far bedrooms cool. Houses on gas almost always stay on gas; all-electric homes stay electric. A house warmed by a boiler and radiators needs boiler work instead, because a furnace would mean installing ducts from scratch. Before quoting we inspect the flue, gas piping and supply runs. We file the permit, and the old furnace leaves on our truck. Expect quieter, more even warmth.',
+        body: 'The old nameplate tells us little, since it may never have matched your house. We calculate the heat your walls, windows and attic give up on a hard Cincinnati night and pick a capacity from that, because oversized units cycle on and off constantly and leave the far bedrooms cool. Houses on gas almost always stay on gas, and all-electric homes stay electric. A house warmed by a boiler and radiators needs boiler work instead, because a furnace would mean installing ducts from scratch. Before quoting we inspect the flue, gas piping and supply runs, then we file the permit, and the old furnace leaves on our truck. What you should notice afterward is quieter, more even warmth.',
       },
       {
         title: 'Financing a New Furnace in Lakeside Park',
@@ -42,7 +42,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Furnace Installation',
     whyParagraph:
-      'Since 1993 our family business has been carrying furnaces down basement stairs in Lakeside Park and lining old chimneys. Every installer holds a license and insurance and has cleared a background check and drug screen. No overtime charges, ever.',
+      'Since 1993 our family business has been carrying furnaces down basement stairs in Lakeside Park and lining old chimneys. Every installer holds a license and insurance and has cleared a background check and drug screen, and the price they quote never carries an overtime charge.',
     sharedFaqs: [
       {
         q: 'How much does a new furnace cost in Lakeside Park?',
@@ -50,7 +50,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my furnace in Lakeside Park?',
-        a: 'Repair a younger furnace that lost one part. Replace when the heat exchanger has cracked, breakdowns keep coming, parts are gone, or the cold rooms never improve. Our technician prices each route during that one visit, and you choose with both figures on paper.',
+        a: 'Repair a younger furnace that lost one part, and replace when the heat exchanger has cracked, breakdowns keep coming, parts are gone, or the cold rooms never improve. You won’t have to judge that alone, because our technician prices each route during that one visit, and you choose with both figures on paper.',
       },
       {
         q: 'Can you replace a furnace the same day in Lakeside Park?',

@@ -31,11 +31,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Winton Hills',
-        body: 'Owners can fix plenty themselves. Switch the fan off and tighten every blade screw and the bracket screws, and if it still sways, the clip and weights from the balancing kit packed with most fans usually fix it. A dead remote often just needs a fresh battery. Check the pull chain isn’t on its off setting and the wall switch is on. The little slide on the motor housing reverses it for winter or summer. Call an electrician to mount a fan on a box not rated for one, to run new wiring or add a switch, or when a fan hums, gives off heat or dims the lights.',
+        body: 'Owners can fix plenty themselves. Switch the fan off and tighten every blade screw and the bracket screws, and if it still sways, the clip and weights from the balancing kit packed with most fans usually fix it. A dead remote often just needs a fresh battery, and if the fan won’t start, check the pull chain isn’t on its off setting and the wall switch is on. While you’re up there, the little slide on the motor housing reverses it for winter or summer. Call an electrician to mount a fan on a box not rated for one, to run new wiring or add a switch, or when a fan hums, gives off heat or dims the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Winton Hills',
-        body: 'Heat in the older two-story buildings around Winton Hills tends to rise and sit upstairs. Over the cold months, set the fan to spin in reverse at its slowest speed. It draws heated air down from the ceiling, spreads it more evenly between floors, and gives the furnace or heat pump a little less to do. Hung and wired properly, the same fan is safe to use all year for the people living under it.',
+        body: 'Heat in the older two-story buildings around Winton Hills tends to rise and sit upstairs, and a ceiling fan can push it back down. Over the cold months, set the fan to spin in reverse at its slowest speed, which draws heated air down from the ceiling, spreads it more evenly between floors and gives the furnace or heat pump a little less to do. Hung and wired properly, the same fan is safe to use all year for the people living under it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Winton Hills Choose Us for Ceiling Fans',

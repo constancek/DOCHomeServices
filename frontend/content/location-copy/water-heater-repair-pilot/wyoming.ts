@@ -4,7 +4,7 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'Most water heater calls in Wyoming come from a basement, not a closet. Census figures show 89.1% of homes here are detached houses, and the median one was built in 1954, so the tank usually sits beside the furnace on an older flue, next to a shutoff that may not have been touched since the last tank went in. The Victorian houses in the Village area tend to have the tightest basements to work in. We find what failed, quote the repair and start once you say yes.',
   emergencyParagraph:
-    'Leaks first: close the shutoff on the cold line feeding the tank, then cut its gas or power. Gas odor: out, no switches, no relighting, call the gas company from the yard. A carbon monoxide detector sounding empties the house first. Babies and elderly parents can’t wait; most calls get a same-day visit, weekends too.',
+    'Deal with a leak first by closing the shutoff on the cold line feeding the tank, then cutting its gas or power. If you smell gas, get out without touching switches or relighting anything, and call the gas company from the yard. A carbon monoxide detector sounding empties the house first. Babies and elderly parents can’t wait long without hot water, and most calls get a same-day visit, weekends too.',
   commonIntro:
     'Water heater calls in Wyoming are mostly gas tanks in the basements of post-war houses. These come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Wyoming calls end on the phone. A morning of showers one after another drains a basement tank, and it needs time to recover. A dial bumped while someone moved boxes, a gas cock turned sideways, or a pilot snuffed by a draft can all look like a broken heater. With no gas odor, follow the lighting steps printed on the tank. Book us when water collects on the slab, the hot side runs brown or smells of sulfur, the tank pops and rumbles, or the pilot quits within a day. We test, explain, price it for your okay and run the taps after.',
+        body: 'Plenty of calls from Wyoming end on the phone, because what looks like a broken heater often isn’t one. A morning of showers one after another drains a basement tank, and it needs time to recover. A dial bumped while someone moved boxes, a gas cock turned sideways, or a pilot snuffed by a draft can all fake a failure too, and with no gas odor, you can follow the lighting steps printed on the tank. Book us when water collects on the slab, the hot side runs brown or smells of sulfur, the tank pops and rumbles, or the pilot quits within a day. We test, explain, price it for your okay and run the taps after.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Wyoming?',
@@ -46,7 +46,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Wyoming?',
-        a: 'Fix it when a single part failed and the tank stays dry. The label on the side gives the install date; the age of your house doesn’t. Once water seeps from the tank body, a new heater is the answer. In every other case we write up both prices for you.',
+        a: 'Fix it when a single part failed and the tank stays dry. Once water seeps from the tank body, a new heater is the answer. For anything in between, the label on the side gives the install date, which tells you far more than the age of your house, and in every other case we write up both prices for you.',
       },
       {
         q: 'Why does my hot water run out fast, or not come at all?',

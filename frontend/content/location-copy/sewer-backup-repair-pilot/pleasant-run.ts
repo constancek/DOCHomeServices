@@ -46,7 +46,7 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage just came up through my basement drain in Pleasant Run, so what now?',
-        a: 'Turn off every faucet and stop flushing, then keep children and pets on another floor. Close the main water valve if the level is still climbing and you can reach it on dry footing. Rugs, drywall and subfloor that drank sewage can’t be saved by washing and need to come out. Most calls here see a plumber the same day.',
+        a: 'Turn off every faucet and stop flushing, then keep children and pets on another floor. If the level is still climbing and you can reach the main water valve on dry footing, close it. Most calls here see a plumber the same day, and while you wait, don’t count on washing anything porous: rugs, drywall and subfloor that drank sewage can’t be saved that way and need to come out.',
       },
       {
         q: 'How do you work out what a sewer repair costs in Pleasant Run?',

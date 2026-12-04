@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Auburn',
-        body: 'Behind plaster on this hill, a ceiling box frequently has nothing to ground a fixture to, which narrows what can hang there safely. Wall switch boxes of that vintage seldom include a neutral conductor, and connected switches need one to stay powered. We correct both, and it is far smarter to learn of them before buying fixtures. Each job runs the same way. We study how the room is used, map the wiring, install and then test. A room needing its own circuit or replacement cable gets a plain explanation and a price first. Permits we pull go to Inspection Bureau, Inc. (IBI), and work meets present code.',
+        body: 'Behind plaster on this hill, a ceiling box frequently has nothing to ground a fixture to, which narrows what can hang there safely. Wall switch boxes of that vintage seldom include a neutral conductor, and connected switches need one to stay powered. We correct both, and it is far smarter to learn of them before buying fixtures. Every job follows the same order: we study how the room is used, map the wiring, install and then test. A room needing its own circuit or replacement cable gets a plain explanation and a price first, and the permits we pull go to Inspection Bureau, Inc. (IBI), with the work meeting present code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Auburn',
-        body: 'LED fixtures burn less electricity than incandescent bulbs and keep running far longer, which matters most on landings and halls in a house split into several flats, where lights glow for long stretches. Many older fixtures here still take wasteful old bulbs. Converting them trims upkeep for the owner, keeps stairs lit for tenants and lets a restored room keep its period look.',
+        body: 'LED fixtures burn less electricity than incandescent bulbs and keep running far longer, which matters most on landings and halls in a house split into several flats, where lights glow for long stretches. Many older fixtures here still take those wasteful old bulbs, so converting them pays off quickly in a building like that. The change trims upkeep for the owner and keeps stairs lit for tenants, and a restored room can keep its period look.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Indoor Lighting',

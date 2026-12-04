@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Taps that slow to a trickle all at once, or no water anywhere in the house, is an emergency we see often in Evanston, where seven homes in ten went up before 1940. Census figures put the median at 1938. Most homes are single houses on narrow lots, with doubles and apartments mixed in, including flats above the shops on Montgomery Road. Owners, landlords and tenants all call us, and tenants should reach their landlord first. We find the failure, stop any leak and agree one price before the repair.',
+    'Taps that slow to a trickle all at once, or no water anywhere in the house, is an emergency we see often in Evanston, where seven homes in ten went up before 1940 and Census figures put the median at 1938. Most homes are single houses on narrow lots, with doubles and apartments mixed in, including flats above the shops on Montgomery Road, so the person calling could be an owner, a landlord or a tenant. Tenants should reach their landlord first. Whoever calls, we find the failure, stop any leak and agree one price before the repair.',
   emergencyParagraph:
-    'A split line over a finished room, or sewage in a bathroom where children wash, gets worse every hour. Old pipe on an outer wall is most at risk below freezing. If you smell gas, get out and phone the gas company or 911. Most calls in Evanston get a plumber that day, weekends included.',
+    'A split line over a finished room, or sewage in a bathroom where children wash, gets worse every hour. Old pipe on an outer wall is most at risk once the temperature drops below freezing. A gas smell is a separate emergency, and if you notice one, get out and phone the gas company or 911. Most calls in Evanston get a plumber that day, weekends included.',
   commonIntro:
     'Pre-war houses on narrow lots make up most of the neighbourhood, and these four emergencies are the ones they produce most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Evanston',
-        body: 'Shut the main valve. In the pre-war houses, look on the street side of the house near the floor, where the service line comes in, and in apartment buildings the manager can turn off the riser. Tenants can close the valve under the leaking fixture. Keep off that fixture, move rugs and electronics clear and keep children away from sewage. We stay on the line and talk you through it.',
+        body: 'Shut the main valve first, since nothing else slows the water. In the pre-war houses, look on the street side of the house near the floor, where the service line comes in; in apartment buildings the manager can turn off the riser, and tenants can close the valve under the leaking fixture. Once the water stops, keep off that fixture, move rugs and electronics clear of the wet floor and keep children away from any sewage. We stay on the line and talk you through each step.',
       },
     ],
     whyTitle: 'Why Residents in Evanston Call Us for Emergency Plumbing',

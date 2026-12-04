@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'Lockland furnaces mostly burn gas and mostly sit in old houses. Census figures show 64.1% of homes heat with gas and close to half were built in 1939 or earlier, so the furnace is often a later replacement pushing air through ducts added long after the house went up. About a third use electric heat, so electric furnaces turn up as well. Many households rent, and then the landlord tends to make the call. We name the fault and the price, and work starts only after a yes.',
   emergencyParagraph:
-    'In Lockland the urgent call is a furnace that dies overnight. NOAA records show the CVG station averaging about 100 nights a year at or below freezing, and babies, older relatives and anyone ill take a cold house hardest. Leave the heat off long enough and pipes can freeze. Gas or electric, Lockland furnaces usually get a same-day visit.',
+    'In Lockland the urgent call is a furnace that dies overnight. NOAA records show the CVG station averaging about 100 nights a year at or below freezing, and on those nights babies, older relatives and anyone ill take a cold house hardest, while pipes can freeze if the heat stays off long enough. Gas or electric, a furnace in Lockland usually gets a same-day visit.',
   commonIntro:
     'Most Lockland heat calls involve gas furnaces in old village houses, plus a fair amount of electric heat. The repeat offenders:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A Lockland basement furnace often comes back after a few checks. Thermostat: heat mode, live batteries. Breaker and the switch by the furnace: both on. Pull a dirty filter and set the furnace door back snug; lots of furnaces sit dead with it loose. Heat back means no service call. If burners keep lighting and dropping out, or the breaker won’t stay set, call us. Smelling gas, touch no switches and relight nothing; get out and phone the gas company from the street. A sounding CO alarm means clear the house first. Then our tech finds the fault, quotes it for your approval and runs a full heat cycle.',
+        body: 'A basement furnace in Lockland often comes back after a few checks. Set the thermostat to heat and give it live batteries, then make sure the breaker and the switch by the furnace are both on. Pull a dirty filter and set the furnace door back snug, because lots of furnaces sit dead with it loose. Heat back means no service call. If the burners keep lighting and dropping out, or the breaker won’t stay set, call us. If you smell gas, touch no switches and relight nothing, but get out and phone the gas company from the street, and if a CO alarm sounds, clear the house first. Once it’s safe, our tech finds the fault, quotes it for your approval and runs a full heat cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Lockland?',
-        body: 'Look at the furnace instead of the house. A 1920s Lockland home might have a gas furnace installed a few winters back, and a failed igniter or inducer motor on it is a sensible fix. An older furnace needing a major part calls for a different talk, so you see repair and replacement priced together. A cracked heat exchanger lets carbon monoxide into the house, which makes it a safety question, not a cost one, and we won’t patch it. Lockland replacements need a permit, and we handle it. A furnace running longer each winter tends to show up on the gas bill well before it quits.',
+        body: 'Look at the furnace instead of the house. A home in Lockland from the 1920s might have a gas furnace installed a few winters back, and a failed igniter or inducer motor on it is a sensible fix. An older furnace needing a major part calls for a different talk, so you see repair and replacement priced together. A cracked heat exchanger lets carbon monoxide into the house, which makes it a safety question, not a cost one, and we won’t patch it. Replacements in Lockland need a permit, and we handle it. To catch a struggling furnace early, watch the gas bill, since one running longer each winter tends to show up there well before it quits.',
       },
     ],
     whyTitle: 'Why Lockland Homeowners and Landlords Call Us',
     whyParagraph:
-      'Lockland furnaces often sit in old basements beneath rented homes. Our licensed technicians have passed background checks and drug tests, and whoever pays signs off on a flat-rate price first, with no overtime fees.',
+      'Furnaces in Lockland often sit in old basements beneath rented homes, so the person who pays isn’t always the one living upstairs. Our licensed technicians have passed background checks and drug tests, and whoever pays signs off on a flat-rate price first, with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Lockland?',

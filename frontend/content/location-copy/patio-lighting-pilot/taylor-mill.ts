@@ -27,7 +27,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Taylor Mill',
-        body: 'Raised decks pair well with riser lights on each stair, under-rail strips along the edge and post-cap lights on corner posts. A ground-level slab does better with wet-rated sconces plus café strands overhead, and those strands clip onto a tensioned steel messenger so their cords carry no weight. Beneath a roofed deck or porch, damp-rated fixtures are correct. A downlight aimed at the grill makes evening cooking far easier. If an outdoor outlet stops giving power, push its GFCI reset button, check the breaker, and examine the strand for a cracked socket.',
+        body: 'Raised decks pair well with riser lights on each stair, under-rail strips along the edge and post-cap lights on corner posts. A ground-level slab does better with wet-rated sconces plus café strands overhead, and those strands clip onto a tensioned steel messenger so their cords carry no weight. Beneath a roofed deck or porch, damp-rated fixtures are correct, and wherever the grill sits, a downlight aimed at it makes evening cooking far easier. Once everything is up, the checks for an outdoor outlet that stops giving power are simple: push its GFCI reset button, check the breaker, and examine the strand for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Taylor Mill',
@@ -35,7 +35,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Taylor Mill',
-        body: 'If the deck lacks an outlet, fresh wiring leaves the panel through a soffit, the rim joist or under some turf, and that cost comes to you first. Lights can share a switch by the back door. GFCI covers each circuit, every splice is sealed in a weatherproof box, and NOAA’s January low near 23°F is the reason tape never substitutes. We pull the permit where one is needed.',
+        body: 'If the deck lacks an outlet, fresh wiring leaves the panel through a soffit, the rim joist or under some turf, and you see that cost first. Once it’s run, the lights can share a switch by the back door. GFCI covers each circuit and every splice is sealed in a weatherproof box, because NOAA’s January low near 23°F is the reason tape never substitutes. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'How do you connect patio lights to power safely in Taylor Mill?',
-        a: 'GFCI shuts an outdoor circuit down once moisture lets current escape its path. Fixtures out in the rain carry a wet rating, and those beneath solid roofing carry a damp one. Café strands ride a steel messenger with strain relief instead of hanging from their own leads.',
+        a: 'Each outdoor circuit runs through GFCI protection, which shuts it down once moisture lets current escape its path. The fixtures are matched to where they hang: those out in the rain carry a wet rating, and those beneath solid roofing carry a damp one. Café strands ride a steel messenger with strain relief instead of hanging from their own leads, so the wires never carry the weight.',
       },
     ],
   },

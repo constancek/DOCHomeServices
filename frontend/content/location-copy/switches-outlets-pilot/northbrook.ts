@@ -29,7 +29,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Northbrook',
-        body: 'In Northbrook, most GFCI work is a basement, a garage or an outdoor receptacle on a house from the 1960s or 70s. Code wants protection there, plus in kitchens and bathrooms. The device keeps checking that the current it sends out matches what returns. If some has vanished, it is taking another route, maybe through someone holding a faulty drill, so the GFCI cuts power at once. It doesn’t detect water. Water is only the commonest way current gets loose. USB receptacles are a simple add at a kitchen desk or a teenager’s bedside.',
+        body: 'In Northbrook, most GFCI work is a basement, a garage or an outdoor receptacle on a house from the 1960s or 70s, since code wants protection in those spots as well as in kitchens and bathrooms. The device keeps checking that the current it sends out matches what returns. If some has vanished, it is taking another route, maybe through someone holding a faulty drill, so the GFCI cuts power at once. It doesn’t actually detect water; water is only the commonest way current gets loose, which is why the damp rooms are the ones code names. While we’re swapping receptacles, USB versions are a simple add at a kitchen desk or a teenager’s bedside.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Northbrook',
@@ -37,7 +37,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Northbrook',
-        body: 'In Northbrook, nothing new gets wired in until the panel and the existing circuits are tested. Houses heated by electricity can be short on panel spaces, and if yours is, we say so plainly and quote Electrical Panel Replacement or Home Rewiring as a separate line next to the outlets. You make the call. The work follows code, and where a permit applies, IBI (Inspection Bureau, Inc.) does the review and the inspection.',
+        body: 'In Northbrook, nothing new gets wired in until the panel and the existing circuits are tested. Houses heated by electricity can be short on panel spaces, and if yours is, we say so plainly and quote Electrical Panel Replacement or Home Rewiring as a separate line next to the outlets, so you can make the call with both in front of you. Whatever you choose, the work follows code, and where a permit applies, IBI (Inspection Bureau, Inc.) does the review and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Switches and Outlets',
@@ -54,7 +54,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I just add an outlet myself in Northbrook?',
-        a: 'Adding one means tapping into an existing circuit, which has to have room for the extra load, a proper ground and wiring that meets code. Miss any of that and the new receptacle can overheat or shock someone. A licensed electrician checks the circuit and the panel first.',
+        a: 'Because adding one means tapping into an existing circuit, which has to have room for the extra load, a proper ground and wiring that meets code. Miss any of that and the new receptacle can overheat or shock someone, so a licensed electrician checks the circuit and the panel before adding anything.',
       },
     ],
   },

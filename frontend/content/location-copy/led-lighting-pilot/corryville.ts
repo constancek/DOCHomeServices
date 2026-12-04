@@ -27,11 +27,11 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Corryville',
-        body: 'Rental owners in Corryville usually go LED for fewer ladder trips and smaller bills in halls and stairwells. Light from an LED comes straight off a semiconductor as current passes through, with no filament heated up first, which was how old bulbs squandered most of their power as heat. So LED uses less electricity and keeps going far longer. If a single fitting goes out, try a spare bulb and check its switch and breaker. We tour the units and common areas, pick fittings and spots, plan connections, install, measure brightness by eye and confirm code.',
+        body: 'Rental owners in Corryville usually go LED for fewer ladder trips and smaller bills in halls and stairwells. Light from an LED comes straight off a semiconductor as current passes through, with no filament heated up first, and heating that filament was how old bulbs squandered most of their power. As a result, LED uses less electricity and keeps going far longer. The work starts with a tour of the units and common areas, then we pick fittings and spots, plan connections, install, measure brightness by eye and confirm code. Later on, if a single fitting goes out, try a spare bulb and check its switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Corryville',
-        body: 'Buzz and flicker after a change to LED nearly always trace back to an old dimmer sized for heavy filament loads. A dimmer designed for LED replaces it with little fuss. In pre-war houses, fittings, switches and cable often need updating to present code, and a basement or kitchen may need an added circuit. Renovated units with under-cabinet strips or recessed housings need fresh cable as well. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits within city limits, and owners approve each wiring cost ahead of time.',
+        body: 'Buzz and flicker after a change to LED nearly always trace back to an old dimmer sized for heavy filament loads, and a dimmer designed for LED replaces it with little fuss. Older wiring can need more than a new dimmer. In pre-war houses, fittings, switches and cable often need updating to present code, and a basement or kitchen may need an added circuit, while renovated units with under-cabinet strips or recessed housings need fresh cable as well. That wiring goes through the permit process: Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits within city limits, and owners approve each wiring cost ahead of time.',
       },
       {
         title: 'LED Color Temperature by Room in Corryville',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'In Addyston, a panel job tracks when the house was built. Census figures give 1965 as the median year, and a little under three in ten homes predate 1940, some still with a fuse box. Later houses often outgrew theirs when central air and an electric stove came in. Before quoting, we open the panel and look over each breaker, the cables running to it and the meter base. A bad breaker gets a repair price, and any new panel is priced before the old one comes out.',
+    'In Addyston, what a panel job involves tracks when the house was built. Census figures give 1965 as the median year, and a little under three in ten homes predate 1940, some still running on a fuse box, while later houses often outgrew their panels when central air and an electric stove came in. Because the age of the house only hints at the problem, we open the panel before quoting and look over each breaker, the cables running to it and the meter base. A bad breaker gets a repair price, and if the panel itself has to go, the new one is priced before the old one comes out.',
   emergencyParagraph:
-    'If a panel smells of hot plastic, crackles, throws a spark, wears brown marks or trips a breaker over and over, get us out quickly. Keep clear once river water gets in. Touch a breaker only with dry hands, never a hot one. If smoke shows, everyone goes outside before anyone dials 911. Most get a same-day visit, weekends too.',
+    'If a panel smells of hot plastic, crackles, throws a spark, wears brown marks or trips a breaker over and over, get us out quickly. Once river water gets in, keep clear of it altogether. If a breaker has to be touched, do it only with dry hands, and never touch one that feels hot. If smoke shows, everyone goes outside before anyone dials 911. Most of these calls get a same-day visit, weekends too.',
   commonIntro:
     'In the old company houses and the rental buildings by the river, a panel that has had enough usually shows one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Addyston',
-        body: 'A newer panel means an old house here can run central air, an electric stove and a dryer at the same time without the lights going out. It leaves spare spaces for later, like a heat pump or a car charger. Breakers take the place of fuses, so a trip means flipping a switch, not hunting for the right fuse. We write a label for every circuit on the door, which saves tenants and owners guessing. Fewer dead-outlet calls follow. And when the house goes up for sale, the buyer’s home inspector finds a current panel instead of a cellar fuse box.',
+        body: 'A newer panel means an old house here can run central air, an electric stove and a dryer at the same time without the lights going out, and it leaves spare spaces for later additions like a heat pump or a car charger. Breakers take the place of fuses, so a trip means flipping a switch rather than hunting for the right fuse. We also write a label for every circuit on the door, which saves tenants and owners guessing, and with clear labels and modern breakers, fewer dead-outlet calls follow. When the house goes up for sale, the buyer’s home inspector finds a current panel instead of a cellar fuse box.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Addyston',
-        body: 'What we find decides this, and the age of the house doesn’t. If a breaker has worn out, a wire has come loose and cooked its terminal, or one circuit has a fault, we fix that and leave the panel. We recommend a new one for a fuse box, a panel already full with circuits still needed, burn marks or melted parts, or a panel so old the parts are gone. You get a price for each route and decide. First, flip a tripped breaker back on to see if it stays, and reset the GFCI outlets in the kitchen, bath, basement and outdoors, since one can kill several others.',
+        body: 'What we find decides this, and the age of the house doesn’t. If a breaker has worn out, a wire has come loose and cooked its terminal, or one circuit has a fault, we fix that and leave the panel. We recommend a new one for a fuse box, a panel already full with circuits still needed, burn marks or melted parts, or a panel so old the parts are gone. You get a price for each route and decide. Before booking, flip a tripped breaker back on to see if it stays, and reset the GFCI outlets in the kitchen, bath, basement and outdoors, since one can kill several others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Addyston',
-        body: 'We work out the size with a room-by-room count of what the house runs, then add what’s planned, a heat pump or a car charger. A copy of the old panel would copy its limits. Worn meter bases and undersized service lines turn up in the older company houses, and fixing them widens the job; the quote lists that separately. The electric utility pulls and restores power on the day. Permit paperwork and the final inspection are on us.',
+        body: 'We work out the size with a room-by-room count of what the house runs, then add what’s planned, such as a heat pump or a car charger, because a copy of the old panel would copy its limits. Worn meter bases and undersized service lines turn up in the older company houses, and fixing them widens the job, so the quote lists that separately. On the day, the electric utility pulls and restores power, and the permit paperwork and final inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Electrical Panel Replacement',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Up the hill in East Price Hill, a typical plumbing ticket starts with a tenant reporting a toilet, a kitchen faucet or a tub spout. Census figures say nearly two in three homes are rented, and around two in five date from 1939 or earlier. A big share of the rest sits in 1960s apartment blocks, where one bathroom can leak into another. This page serves owners, landlords, associations and tenants who flag problems to management. We trace what broke, and the owner signs off on a flat price.',
+    'Up the hill in East Price Hill, a typical plumbing ticket starts with a tenant reporting a toilet, a kitchen faucet or a tub spout. Census figures say nearly two in three homes are rented, and around two in five date from 1939 or earlier. A big share of the rest sits in 1960s apartment blocks, where one bathroom can leak into another. This page serves owners, landlords, associations and tenants who flag problems to management, and the process is the same for all of them: we trace what broke, and the owner signs off on a flat price.',
   emergencyParagraph:
-    'Should a supply hose burst or a toilet overflow upstairs, the apartment beneath catches it, and damage spreads as long as it runs. Turn the stop behind the toilet, or the building main. Older tenants can slip on wet tile. Freezing nights can split lines along exterior walls. Same-day help covers most repairs, weekends included.',
+    'Should a supply hose burst or a toilet overflow upstairs, the apartment beneath catches it, and the damage spreads as long as the water runs, so turn the stop behind the toilet or close the building main. Wet tile is a slipping hazard for older tenants, and on freezing nights lines along exterior walls can split as well. Same-day help covers most repairs, weekends included.',
   commonIntro:
     'Rentals stacked one above another in East Price Hill mean these warnings rarely stay in a single apartment.',
   localFaqs: [
@@ -14,11 +14,11 @@ export const eastPriceHill: LocationServiceCopy = {
     },
     {
       q: 'How do you trace a ceiling drip back to the right unit in East Price Hill?',
-      a: 'Water rarely drops straight down. It rides joists and lines first. We inspect the bathrooms and kitchens overhead, confirm which fixture or seal is feeding the stain and repair it at that spot, then report to the owner whether neighbouring apartments face the same risk.',
+      a: 'Water rarely drops straight down, because it rides joists and lines first. So we inspect the bathrooms and kitchens overhead, confirm which fixture or seal is feeding the stain and repair it at that spot, then report to the owner whether neighboring apartments face the same risk.',
     },
     {
       q: 'In an older house up here in East Price Hill, why does every faucet run weak?',
-      a: 'Check one thing first. If only a single faucet slows, its aerator is probably packed with grit. When all of them fade, the line feeding a pre-1940 house has often narrowed inside. That job is larger, so we explain it and quote before starting.',
+      a: 'Usually the supply line has narrowed, but check one thing first. If only a single faucet runs slow, its aerator is probably packed with grit, and the problem stops at that one tap. When every faucet fades together, the trouble sits upstream, because the line feeding a pre-1940 house has often narrowed inside over the years. That job is larger, so we explain what we found and quote before starting.',
     },
   ],
   overrides: {
@@ -41,7 +41,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in East Price Hill',
-        body: 'Landlords save money when a repair sticks. A gritty aerator explains one slow kitchen tap; a choked supply explains a whole slow house. A bathroom drain that keeps choking may hide a packed trap or a snag further along. We sort out which, even out pressure across units and offer scheduled checkups, so the same apartment does not report the same complaint next season.',
+        body: 'Landlords save money when a repair sticks, and that starts with finding the right cause. A gritty aerator explains one slow kitchen tap, while a choked supply explains a whole slow house. A bathroom drain that keeps choking may hide a packed trap or a snag further along. We sort out which, even out pressure across units and offer scheduled checkups, so the same apartment does not report the same complaint next season.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in East Price Hill Choose Us for Plumbing Repair',

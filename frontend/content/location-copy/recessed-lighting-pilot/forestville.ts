@@ -16,7 +16,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'I rent or own a condo in Forestville. Who approves recessed lights?',
-      a: 'If you rent, the ceiling belongs to your landlord, who approves the job and schedules us; swapping a dead bulb is fine either way. Under Ohio’s ORC 5321.04 (A)(4), a landlord must maintain supplied electrical fixtures in safe working shape. Your lease stays a matter between the two of you. Condo owners usually clear ceiling work with their association.',
+      a: 'If you rent, the ceiling belongs to your landlord, who approves the job and schedules us, though swapping a dead bulb is fine either way. Under Ohio’s ORC 5321.04 (A)(4), a landlord must maintain supplied electrical fixtures in safe working shape, and your lease stays a matter between the two of you. If you own the condo, you’d usually clear ceiling work with your association before we start.',
     },
   ],
   overrides: {
@@ -31,15 +31,15 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Forestville',
-        body: 'A center fixture over an island leaves the cook’s hands in shadow every time they lean in. Planning, not a pile of extra cans, is what fixes that. We study the room, the ceiling and the routes people take through it, then place lights over the island, the counter run, the seating and the walkway. Gaps set too wide produce dark stretches; cans packed tight wash everything out. Housing selection, wiring, installation and a brightness test follow, along with our recommended fixture count. If a light you own now flickers, check the bulb and whether the dimmer is rated for LED before anything else.',
+        body: 'A center fixture over an island leaves the cook’s hands in shadow every time they lean in, and planning, not a pile of extra cans, is what fixes that. We study the room, the ceiling and the routes people take through it, then place lights over the island, the counter run, the seating and the walkway. Gaps set too wide produce dark stretches, while cans packed tight wash everything out. Housing selection, wiring, installation and a brightness test follow, along with our recommended fixture count. Separately, if a light you own now flickers, check the bulb and whether the dimmer is rated for LED before anything else.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Forestville',
-        body: 'Over the top floor of most newer houses in Forestville sits an attic with insulation, and any can in contact with it needs an IC rating. Ceilings between condo or townhouse units, and those under a room above the garage, are often fire-rated and get a plan before they’re cut. Electric heat shows up in plenty of homes here, so we test the circuit’s load or run a new one, and we keep existing wiring protected. Where a kitchen sits under a second floor, we work between joists through careful openings. A remodel with the ceiling down is far simpler.',
+        body: 'Over the top floor of most newer houses in Forestville sits an attic with insulation, and any can in contact with it needs an IC rating. Ceilings between condo or townhouse units, and those under a room above the garage, are often fire-rated and get a plan before they’re cut. Electric heat shows up in plenty of homes here, so we test the circuit’s load or run a new one, and we keep existing wiring protected. Where a kitchen sits under a second floor, we work between joists through careful openings, though a remodel with the ceiling already down is far simpler.',
       },
       {
         title: 'LED Recessed Lighting by Room in Forestville',
-        body: 'Over a kitchen island in Forestville, LED cans put clean, even light where knives and cutting boards are. A bathroom gets a damp-rated trim, a townhouse living room trades its floor lamps for a lit ceiling, and a finished lower level is bright corner to corner. Accent fixtures can light glass-front cabinets. LEDs last for years between changes and draw less power than incandescent bulbs.',
+        body: 'Over a kitchen island in Forestville, LED cans put clean, even light where knives and cutting boards are. Elsewhere they adapt to the room: a bathroom gets a damp-rated trim, a townhouse living room trades its floor lamps for a lit ceiling, a finished lower level is bright corner to corner, and accent fixtures can light glass-front cabinets. Wherever they go, the LEDs last for years between changes and draw less power than incandescent bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Recessed Lighting',

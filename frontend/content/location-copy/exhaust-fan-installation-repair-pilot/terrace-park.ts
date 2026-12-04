@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Owners, not landlords, call about fans in Terrace Park, because the village is almost entirely detached houses lived in by the people who own them. Census figures date the median house to 1954; over two in five come from the 1940s and 1950s, and around a quarter are older. Bathrooms of that age were designed around a window. Remodels add a tiled shower and wedge a fan overhead, sometimes with a duct that drifts off into the attic. We find where the air stops and agree the price first.',
+    'Owners, not landlords, call about fans in Terrace Park, because the village is almost entirely detached houses lived in by the people who own them. Census figures date the median house to 1954; over two in five come from the 1940s and 1950s, and around a quarter are older. Bathrooms of that age were designed around a window, so when a remodel adds a tiled shower, the fan gets wedged in overhead, sometimes with a duct that drifts off into the attic instead of reaching outside. We find where the air stops and agree the price first.',
   commonIntro:
     'In the 1940s and 1950s houses and the older homes on the streets around Elm and Miami Avenues, these four signs bring the most calls.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Terrace Park',
-        body: 'Searing, boiling and baking all send moisture, heat and grease aloft, and over months it leaves a tacky coat on cupboard faces, tile and the ceiling. Quite a few older kitchens in the village were updated with a range fan that only recirculates. We repair kitchen exhaust fans, replace any that have died and duct them outdoors, which keeps the kitchen more comfortable during a big meal and its surfaces easier to clean.',
+        body: 'Searing, boiling and baking all send moisture, heat and grease aloft, and over months it leaves a tacky coat on cupboard faces, tile and the ceiling. Quite a few older kitchens in the village were updated with a range fan that only recirculates, so the grease and steam pass through a screen and settle right back into the room. We repair kitchen exhaust fans, replace any that have died and duct them outdoors, which keeps the kitchen more comfortable during a big meal and its surfaces easier to clean.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Exhaust Fans',
     whyParagraph:
-      'First our licensed electricians measure the fan’s pull and see where its duct exits. A sound fan gets repaired rather than replaced, and a replacement is wired and vented to code for a number you okay ahead of time.',
+      'First our licensed electricians measure the fan’s pull and see where its duct exits, since those two checks show whether the fan or the venting is at fault. A sound fan gets repaired rather than replaced, and a replacement is wired and vented to code for a number you okay ahead of time.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Terrace Park?',

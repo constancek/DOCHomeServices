@@ -35,7 +35,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Melbourne',
-        body: 'When the porch circuit is already full and there’s no outlet out there, we add a fresh one, usually up through the porch soffit or beneath a sliver of turf. You see that cost first. A switch inside the front door can run it all. Each new run sits on GFCI with sealed boxes, since NOAA puts the January low near 23°F. We pull the permit where one is needed.',
+        body: 'When the porch circuit is already full and there’s no outlet out there, we add a fresh one, usually up through the porch soffit or beneath a sliver of turf, and you see that cost first. A switch inside the front door can then run it all. Because NOAA puts the January low near 23°F, each new run sits on GFCI with sealed boxes, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'Will lighting the patio dig up my yard in Melbourne?',
-        a: 'Very little, if at all. We wrap most of these up in a single day. Getting a brand-new circuit outside might mean opening the porch soffit or cutting a thin line of turf and laying it back, and you hear which before we start. Hanging lamps on power already outside is quiet.',
+        a: 'Very little, if at all, and we wrap most of these up in a single day. Hanging lamps on power already outside is quiet work. Getting a brand-new circuit outside is the bigger job, and it might mean opening the porch soffit or cutting a thin line of turf and laying it back; you hear which before we start.',
       },
       {
         q: 'How are porch lights near the river kept safe in Melbourne?',

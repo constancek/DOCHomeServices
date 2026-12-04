@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'Westwood is the biggest neighborhood in Cincinnati, and the bulk of its housing dates from the postwar decades, 1940 through 1979. Census counts show 65.7% of households renting and 44.5% of units in buildings of five or more units, so landlords and managers book most ductless repairs here. In the older houses the head usually cools a top floor or an addition, and in apartment buildings one condenser may run a single head or several. We find the fault, explain it and agree the price first.',
   emergencyParagraph:
-    'A top-floor apartment stays hot overnight when temperatures hit 90F, which the National Weather Service says happens about 21 days a year. If its head fails beside an older tenant, a baby or anyone ill, report it at once. Most calls get a technician that day, weekends included. If water spills toward the unit below, kill its breaker.',
+    'A top-floor apartment stays hot overnight when temperatures hit 90F, which the National Weather Service says happens about 21 days a year. If its head fails beside an older tenant, a baby or anyone ill, report it at once, and if water spills toward the unit below, kill its breaker. Most calls get a technician that day, weekends included.',
   commonIntro:
     'Across Westwood, the same ductless faults turn up in postwar houses and in big apartment blocks alike.',
   localFaqs: [
@@ -38,7 +38,7 @@ export const westwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Westwood Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We handle single heads in houses and whole apartment buildings for managers. Every technician holds a license and insurance and has passed a background check and drug screen, the owner approves a fixed price before work, with no weekend markup.',
+      'We handle single heads in houses and whole apartment buildings for managers. Every technician holds a license and insurance and has passed a background check and drug screen, and the owner approves a fixed price before work, with no weekend markup.',
     sharedFaqs: [
       {
         q: 'What does mini-split repair cost in Westwood?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Sedamsville is a river neighbourhood of old worker cottages on the flats below the Price Hill slope. Nearly three homes in four were built in 1939 or earlier, by Census figures, and about two households in three rent, so many laterals we camera are as old as the cottages, with clay or cast-iron joints that roots exploit and a cellar floor drain as the low point. Sometimes the fault is in the public sewer instead. Owners get a written flat price to approve before we cut anything.',
+    'Sedamsville is a river neighborhood of old worker cottages on the flats below the Price Hill slope. Nearly three homes in four were built in 1939 or earlier, by Census figures, and about two households in three rent, so many laterals we camera are as old as the cottages, with clay or cast-iron joints that roots exploit and a cellar floor drain as the low point. The camera also catches the times when the fault sits in the public sewer instead of the lateral. Whatever it shows, owners get a written flat price to approve before we cut anything.',
   emergencyParagraph:
-    'Sewage on a cellar floor is contaminated, so children and pets belong elsewhere. A second household in the house should stop draining too. Shut the main valve if it keeps rising and you can reach it without wading. MSD wants backups reported within 48 hours. Most calls get a plumber the same day, weekends included.',
+    'Sewage on a cellar floor is contaminated, so children and pets belong elsewhere, and if a second household shares the house, they should stop draining too. Shut the main valve if it keeps rising and you can reach it without wading. Keep in mind that MSD wants backups reported within 48 hours. Most calls get a plumber the same day, weekends included.',
   commonIntro:
     'A lateral as old as the house tends to announce itself before it closes, and here is how that looks in Sedamsville.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const sedamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer work invites more unnecessary excavation than anything else in plumbing. Our licensed plumbers play back the footage, show whose side the defect is on, split replacement from clearing and fix the flat rate first.',
+      'Sewer work invites more unnecessary excavation than anything else in plumbing, so our licensed plumbers make the case with the camera before anyone digs. They play back the footage, show whose side the defect is on and separate what needs replacing from what only needs clearing, then fix the flat rate first.',
     sharedFaqs: [
       {
         q: 'Sewage is in the cellar in Sedamsville, so what comes first?',

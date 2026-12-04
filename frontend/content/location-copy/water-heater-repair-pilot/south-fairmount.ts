@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'South Fairmount water heater repairs mostly happen in pre-war basements. Census figures date 72.6% of the neighborhood’s homes to 1939 or earlier, and roughly half are detached houses, where the tank stands by an old flue and gate valves that stick. Another 18.0% are in complexes of 50 units or more, where a closet heater per apartment is typical. Gas is the usual fuel here. We pin down the failed part, and you see the quote before work begins.',
+    'Most of our water heater repairs in South Fairmount happen in pre-war basements. Census figures date 72.6% of the neighborhood’s homes to 1939 or earlier, and roughly half are detached houses, where the tank stands by an old flue and gate valves that stick. Another 18.0% are in complexes of 50 units or more, where a closet heater per apartment is typical. In both, gas is the usual fuel. We pin down the failed part, and you see the quote before work begins.',
   emergencyParagraph:
-    'Water running from a South Fairmount heater: shut the cold line at the handle above the tank, then the gas or the breaker. A gas odor means out of the house with switches untouched, then phone the utility outside. With a CO alarm, people out first. Infants and older neighbors suffer quickest; we usually come that day, weekends too.',
+    'If water is running from a heater in South Fairmount, shut the cold line at the handle above the tank, then turn off the gas or the breaker. A gas odor means everyone leaves the house with switches untouched and phones the utility from outside, and a CO alarm means people go out first. Infants and older neighbors suffer quickest in any of these, and we usually come that day, weekends too.',
   commonIntro:
     'In South Fairmount most heaters are gas tanks below pre-1940 houses, with smaller closet units in the big apartment complexes. Here’s what breaks most often:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southFairmount: LocationServiceCopy = {
     },
     {
       q: 'I rent in South Fairmount. Who has to fix my water heater?',
-      a: 'Your landlord. ORC 5321.04 (A)(6) requires Ohio landlords to supply reasonable amounts of hot water, and (A)(4) to keep supplied appliances working safely. Tell them in writing. We fix water heaters, not leases. In larger buildings, one big shared heater is management’s call.',
+      a: 'Your landlord. ORC 5321.04 (A)(6) requires Ohio landlords to supply reasonable amounts of hot water, and (A)(4) to keep supplied appliances working safely, so tell them in writing. In larger buildings with one big shared heater, the repair is management’s call. We fix water heaters, not leases.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in South Fairmount?',
-        body: 'Read the heater’s label for its install date; a house built in 1925 may have a tank put in a few years ago. A failed thermocouple, gas valve, element, thermostat, relief valve, anode rod or dip tube is a repair. A tank leaking from the body is beyond repair and has to be replaced. We quote both and you choose. A new heater in an old South Fairmount basement usually also needs a sound shutoff valve and a vent connector that seals, and the city permit, which we handle. We won’t push tankless.',
+        body: 'Read the heater’s label for its install date, because a house built in 1925 may have a tank put in a few years ago. A failed thermocouple, gas valve, element, thermostat, relief valve, anode rod or dip tube is a repair, but a tank leaking from the body is beyond repair and has to be replaced. We quote both and you choose. If it does come to a new heater in an old South Fairmount basement, it usually also needs a sound shutoff valve and a vent connector that seals, plus the city permit, which we handle. We won’t push tankless.',
       },
     ],
     whyTitle: 'Why South Fairmount Residents Call Us',
@@ -46,11 +46,11 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace a water heater in South Fairmount?',
-        a: 'Repair it when one part has gone and the tank is sound. Replace it when the tank leaks from its body or keeps failing. The house’s age doesn’t tell you much here, since the tank is almost always younger than the walls. Check the label; we quote both options.',
+        a: 'Repair it when one part has gone and the tank is sound. Replace it when the tank leaks from its body or keeps failing. The house’s age doesn’t tell you much here, since the tank is almost always younger than the walls, so the label on the heater is the better guide, and we quote both options.',
       },
       {
         q: 'Why is the hot water running out early in my South Fairmount house?',
-        a: 'Sediment is a common reason: it settles on the bottom, takes up space and keeps the burner from heating well. A broken dip tube lets cold water mix in at the top. On electric tanks, one failed element cuts the supply. With no hot water at all, check the pilot and breaker.',
+        a: 'Sediment is a common reason: it settles on the bottom, takes up space and keeps the burner from heating well, so the tank holds less hot water than it should. A broken dip tube shortens the supply in a different way, letting cold water mix in at the top, and on electric tanks one failed element cuts the supply. If there’s no hot water at all rather than too little, check the pilot and the breaker first.',
       },
     ],
   },

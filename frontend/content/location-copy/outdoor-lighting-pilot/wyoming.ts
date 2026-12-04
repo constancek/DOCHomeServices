@@ -31,11 +31,11 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Wyoming',
-        body: 'Near the Village area, porch steps come first, then a soft wash across the facade and those old trees for curb appeal. Fixtures stay low and hooded, so treads glow without throwing glare onto the street. Up in the Wyoming Hills, owners usually want the driveway, the front walk and the back patio usable after sundown. Brightening doors and dim corners improves visibility and helps deter unwanted activity. We walk the grounds together, agree on placement and fine-tune brightness after dark. Most projects finish inside one day.',
+        body: 'Near the Village area, porch steps come first, then a soft wash across the facade and those old trees for curb appeal. Fixtures stay low and hooded, so treads glow without throwing glare onto the street. Up in the Wyoming Hills the priorities shift, and owners usually want the driveway, the front walk and the back patio usable after sundown, with doors and dim corners brightened to improve visibility and help deter unwanted activity. In either part of town, we walk the grounds together, agree on placement and fine-tune brightness after dark, and most projects finish inside one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Wyoming',
-        body: 'Cable outside must endure rain, snow and around 100 freezing nights each year, per NOAA normals. On older houses we load-test the porch circuit before adding anything, then install outdoor-rated cable, sealed splices, GFCI protection and a dedicated circuit if needed. Electrical permits in the city go through Inspection Bureau Incorporated, and we pull one where the work requires it. Trenching and indoor switches get priced first.',
+        body: 'Cable outside must endure rain, snow and around 100 freezing nights each year, per NOAA normals. On older houses in Wyoming, we load-test the porch circuit before adding anything, then install outdoor-rated cable, sealed splices, GFCI protection and a dedicated circuit if the test shows one is needed. Electrical permits in the city go through Inspection Bureau Incorporated, and we pull one where the work requires it. Any trenching across the yard and any indoor switches are priced along with the rest before we start.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Outdoor Lighting',

@@ -4,7 +4,7 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'In Mack, pipe repair usually means a bad fitting or valve, not tired pipe. Census figures give a median build year of 1981, and more than nine in ten homes are detached and owner-occupied, so the copper or plastic of that era has years left. The usual culprits are a sweated joint that lets go, a stop valve that seizes after years untouched and a line in an exterior wall that ices up on the ridge. You see a written flat price before any drywall comes out.',
   emergencyParagraph:
-    'Turn off the main valve the moment a line splits, or water keeps flooding walls and floors. Soaked drywall and carpet breed mold fast, which is hardest on asthmatic family members. A January night near 23°F can freeze plumbing inside an exterior wall. A burst line in Mack usually gets a plumber the same day, weekends counted.',
+    'Turn off the main valve the moment a line splits, or water keeps flooding walls and floors. Soaked drywall and carpet breed mold fast, which is hardest on asthmatic family members, so the sooner the water stops the less there is to tear out. Winter makes splits more likely, because a January night near 23°F can freeze plumbing inside an exterior wall. A burst line in Mack usually gets a plumber the same day, weekends counted.',
   commonIntro:
     'In the mostly 1980s and 1990s houses up on the ridge in Mack, these clues usually lead to a pipe call.',
   localFaqs: [
@@ -46,11 +46,11 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Will you need to replumb my whole house in Mack?',
-        a: 'Almost never. In a house from the 1980s or 1990s, one leak seldom means the rest of the pipe is failing. We check the pipe around the leak and repair that spot. A new run is for pipe pitted or cracked along its length, and you see the proof first.',
+        a: 'Almost never. In a house from the 1980s or 1990s, one leak seldom means the rest of the pipe is failing, so we check the pipe around the leak and repair that spot. A new run is only for pipe pitted or cracked along its length, and you see the proof before deciding.',
       },
       {
         q: 'What does fixing a leaky pipe in Mack usually involve?',
-        a: 'We pinpoint the drip with acoustic gear, cut a small access hole and show you the failed fitting or length. You approve a flat price. We replace the part, restore the water, watch the joint for beads of moisture and patch the hole neatly.',
+        a: 'We pinpoint the drip with acoustic gear, cut a small access hole and show you the failed fitting or length, then give you a flat price to approve. Once you do, we replace the part, restore the water, watch the joint for beads of moisture and patch the hole neatly.',
       },
       {
         q: 'Is a caustic clog remover safe to pour into the drains of a house in Mack?',

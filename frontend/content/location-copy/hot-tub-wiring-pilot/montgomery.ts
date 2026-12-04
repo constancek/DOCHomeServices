@@ -35,7 +35,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Montgomery',
-        body: 'Most tubs in the city sit on a rear patio or deck behind a single-family house, through sticky Julys and icy Januarys. Gasketed boxes, in-use covers and sealed PVC keep water off every termination. The cutoff mounts where a bather can see it but can’t reach it, the rails and frame join a common bond, and an inspector signs off before anyone soaks.',
+        body: 'Most tubs in the city sit on a rear patio or deck behind a single-family house, out through sticky Julys and icy Januarys, so the wiring has to stand up to both. Gasketed boxes, in-use covers and sealed PVC keep water off every termination. The cutoff mounts where a bather can see it but can’t reach it, the rails and frame join a common bond, and an inspector signs off before anyone soaks.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Hot Tub Wiring',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'Chandeliers lead our fixture work in Glendale, and in a house of this age the plaster hides what truly carries one. By Census counts, the typical house in the village was finished by 1938, over half are pre-1940, and Italianate and Second Empire houses line the historic district. Old ceilings like these tend to hide undersized boxes and ungrounded runs. Owners live in nearly all of them. We study the box and wiring before quoting, and the figure is fixed before anything is lowered.',
+    'Chandeliers lead our fixture work in Glendale, and in a house of this age the plaster hides what truly carries one. By Census counts, the typical house in the village was finished by 1938, over half are pre-1940, and Italianate and Second Empire houses line the historic district. Old ceilings like these tend to hide undersized boxes and ungrounded runs. Owners live in nearly all of them, and before quoting any of them we study the box and wiring, with the figure fixed before anything is lowered.',
   commonIntro:
     'In Glendale, these four make up most of our fixture work.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const glendale: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Glendale. Can I get a light fixture replaced?',
-      a: 'Your landlord approves the swap and arranges our visit. Under Ohio Revised Code section 5321.04(A)(4), a landlord must keep supplied fixtures safe and in service. We hang lights, not leases. Bulbs stay yours to change.',
+      a: 'Your landlord approves the swap and arranges our visit, because under Ohio Revised Code section 5321.04(A)(4), a landlord must keep supplied fixtures safe and in service. We hang lights, not leases, so the request goes through the owner, though bulbs stay yours to change.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Glendale',
-        body: 'Ceilings in Glendale can conceal a century of rewiring, so we work slowly when an old fixture is lowered. If one has gone dark, borrow a bulb from a lamp you trust, flick the switch, glance at the panel for a tripped breaker, and read the dimmer for an LED rating. Once the old piece is down, we judge the box, its anchoring, how brittle the insulation is and whether a ground was ever run. Whatever falls short gets brought to code, then the new fixture is fixed in place, connected and lit to show it works.',
+        body: 'Ceilings in Glendale can conceal a century of rewiring, so we work slowly when an old fixture is lowered. If a light has simply gone dark, a few checks may solve it: borrow a bulb from a lamp you trust, flick the switch, glance at the panel for a tripped breaker, and read the dimmer for an LED rating. When we do take an old piece down, we judge the box, its anchoring, how brittle the insulation is and whether a ground was ever run. Whatever falls short gets brought to code, then the new fixture is fixed in place, connected and lit to show it works.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Glendale',

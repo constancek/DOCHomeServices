@@ -27,7 +27,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Williamsburg',
-        body: 'In Williamsburg, taking down a tired fixture from an older house usually shows us how the ceiling was wired decades ago. If the light simply died, check the bulb, the wall switch and the breaker, and be sure the dimmer is meant for LED bulbs. With it down, we look at the box, how the old insulation is holding up, since it can crumble with age, and whether there’s a ground at all. We put anything below code right, then mount the new fixture, wire it and switch it on to test.',
+        body: 'In Williamsburg, taking down a tired fixture from an older house usually shows us how the ceiling was wired decades ago. If the light simply died, rule out the easy causes first: check the bulb, the wall switch and the breaker, and be sure the dimmer is meant for LED bulbs. Once the old fixture is down, we look at the box, at how the old insulation is holding up, since it can crumble with age, and at whether there’s a ground at all. We put anything below code right, then mount the new fixture, wire it and switch it on to test.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Williamsburg',
@@ -48,7 +48,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'How long will my light fixture installation take?',
-        a: 'Usually one visit. The length depends on how many fixtures and connections are involved. An older house can stretch it when a box has to be set into plaster or a ground has to be run, and we’ll flag that when we give you the price.',
+        a: 'Usually one visit, with the length depending on how many fixtures and connections are involved. An older house can stretch it when a box has to be set into plaster or a ground has to be run, and we’ll flag that when we give you the price.',
       },
       {
         q: 'Can I use LED bulbs in my older light fixtures?',

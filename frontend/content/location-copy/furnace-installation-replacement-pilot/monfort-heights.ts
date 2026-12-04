@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Ages run wide in Monfort Heights. Census figures place 23.4% of homes at 2000 or later and roughly one in ten before 1940. The newer houses are usually a clean swap, the plastic vent often already through the wall. Older ones keep the furnace in the basement, maybe exhausting up a masonry chimney, so a high-efficiency unit there needs new vent pipe and a condensate drain. Apartment furnaces sit in closets; owners decide on those. We fix the price first and say so when a repair beats replacing.',
+    'Ages run wide in Monfort Heights. Census figures place 23.4% of homes at 2000 or later and roughly one in ten before 1940, and the furnace job changes with the age of the house. The newer houses are usually a clean swap, the plastic vent often already through the wall. Older ones keep the furnace in the basement, maybe exhausting up a masonry chimney, so a high-efficiency unit there needs new vent pipe and a condensate drain. Apartment furnaces sit in closets, and the owners decide on those. We fix the price first and say so when a repair beats replacing.',
   emergencyParagraph:
-    'Roughly 100 nights a year drop to freezing or colder, NOAA says. If you smell gas, go out the door and dial the gas company without touching a switch or relighting. A shrieking CO detector empties the house first. Infants and elderly parents suffer soonest. Stocked furnaces are usually swapped same day, weekends too; otherwise you hear what’s possible today.',
+    'Roughly 100 nights a year drop to freezing or colder, NOAA says, so a furnace that quits leaves the house cooling fast. If you smell gas, go out the door and dial the gas company without touching a switch or relighting anything, and if a CO detector shrieks, empty the house first. Infants and elderly parents suffer soonest. Stocked furnaces are usually swapped same day, weekends too; otherwise you hear what’s possible today.',
   commonIntro:
     'From prewar basements to apartment closets to houses built this century, here is what a furnace on its way out looks like in Monfort Heights:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const monfortHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Monfort Heights Choose Us for Furnace Installation',
     whyParagraph:
-      'Basements, closets and new-build utility rooms: we work in all of them around Monfort Heights. A family business since 1993, with licensed, insured technicians, each one background-checked and drug-tested. You sign off on a flat price beforehand.',
+      'We work in basements, closets and new-build utility rooms all around Monfort Heights, so whatever space your furnace sits in is familiar ground. We have been a family business since 1993, and our licensed, insured technicians are each background-checked and drug-tested. You sign off on a flat price beforehand.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Monfort Heights?',
-        a: 'One flat figure, which you approve before we lift a tool. Fuel, the capacity your house calls for, any vent rework, duct changes and the route to the furnace all shift it. Closet installs and basement installs price differently. Financing is available for either.',
+        a: 'You get one flat figure, which you approve before we lift a tool. Fuel, the capacity your house calls for, any vent rework, duct changes and the route to the furnace all shift it, which is why closet installs and basement installs price differently. Financing is available for either.',
       },
       {
         q: 'Should an older furnace be fixed or replaced in Monfort Heights?',

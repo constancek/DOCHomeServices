@@ -40,7 +40,7 @@ export const villaHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Families in Villa Hills Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Water and a heavy load make a spa safety work in our book. In Villa Hills, our licensed electricians start at the breaker panel, then install the ground-fault circuit, cutoff and bonding to code for a price agreed up front.',
+      'Water beside a heavy electrical load makes a spa a safety job in our book. In Villa Hills, our licensed electricians start at the breaker panel, then install the ground-fault circuit, cutoff and bonding to code for a price agreed up front.',
     sharedFaqs: [
       {
         q: 'What goes into the price of hot tub wiring in Villa Hills?',

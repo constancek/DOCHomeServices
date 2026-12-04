@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Building in Landen peaked in the 1980s and 1990s, so the tanks we pull out sit in houses, condos and townhomes of that era: a utility closet off the hall, a garage wall or a basement corner. By Census figures, 88.4% of homes here heat with electricity, which is why the technician checks what fuel your heater uses, and whether gas reaches the house at all, before pricing anything. A burned-out element or a tripped breaker isn’t a reason to buy a heater, and we’ll say so.',
+    'Building in Landen peaked in the 1980s and 1990s, so the tanks we pull out sit in houses, condos and townhomes of that era, tucked in a utility closet off the hall, on a garage wall or in a basement corner. By Census figures, 88.4% of homes here heat with electricity, which is why the technician checks what fuel your heater uses, and whether gas reaches the house at all, before pricing anything. That same look sometimes turns up a smaller problem: a burned-out element or a tripped breaker isn’t a reason to buy a heater, and we’ll say so.',
   emergencyParagraph:
-    'Drips from the tank mean turning the cold supply off where it enters the top, then the breaker or gas valve. Smelling gas: leave, no switches, no relighting, gas company called from the parking lot. A carbon monoxide alarm clears the house first. Toddlers, grandparents and anyone ill need hot water quickest. Most replacements are same day, weekends included.',
+    'If the tank drips, turn the cold supply off where it enters the top, then the breaker or gas valve. If you smell gas, leave without touching switches or relighting anything, and call the gas company from the parking lot. A carbon monoxide alarm means clearing the house first. Toddlers, grandparents and anyone ill need hot water back quickest, and most replacements are same day, weekends included.',
   commonIntro:
     'Replacements in Landen are mostly tanks in 1980s and 1990s houses, condos and townhomes. These signs usually mean the heater is done:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const landen: LocationServiceCopy = {
     },
     {
       q: 'Who replaces a water heater in a rented condo in Landen?',
-      a: 'The unit’s owner. Under ORC 5321.04, an Ohio landlord is responsible for reasonable hot water and for keeping the appliances that came with the rental safe and working. Put the request to the owner in writing. We install water heaters, not leases, and take the booking from whoever owns the condo.',
+      a: 'The unit’s owner does. Under ORC 5321.04, an Ohio landlord is responsible for reasonable hot water and for keeping the appliances that came with the rental safe and working, so a failed heater in a rented condo in Landen is the owner’s to replace. Put the request to the owner in writing so there is a record of it. We install water heaters, not leases, so we take the booking from whoever owns the condo.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Landen',
-        body: 'Most houses in Landen went up between 1980 and 1999, and whatever tank sits in them now, a new one pays off in daily use. Hot water comes back quicker after the dishwasher and a round of showers, and the temperature stops sagging. Shutoff and relief valves are swapped, the water connectors are new, and gas models get their flue refitted. Where a heater shares a wall or ceiling with the next unit, as in many condos and townhomes, a fresh tank sharply cuts the odds of a leak reaching the neighbor. Sizing follows the people living there now.',
+        body: 'Most houses in Landen went up between 1980 and 1999, and whatever tank sits in them now, a new one pays off in daily use. Hot water comes back quicker after the dishwasher and a round of showers, and the temperature stops sagging. Shutoff and relief valves are swapped, the water connectors are new, and gas models get their flue refitted. Where a heater shares a wall or ceiling with the next unit, as in many condos and townhomes, a fresh tank sharply cuts the odds of a leak reaching the neighbor. The new tank is sized for the people living there now, not for whoever was there when the old one went in.',
       },
       {
         title: 'Choosing the Right New Water Heater in Landen',
-        body: 'Size follows the household: how many live there, how many bathrooms, and the hour hot water gets hammered. A tank picked decades ago tells you little about today. Since most homes here heat with electricity, look at what your current heater runs on; we keep that fuel unless gas is at the house and you’d like to change. Gas models get a vent and gas-line inspection. Tankless can be discussed, never required. Where a permit applies it comes from the Warren County Health District, and the old heater leaves with us.',
+        body: 'Size follows the household: how many live there, how many bathrooms, and the hour hot water gets hammered. A tank picked decades ago tells you little about today, since the people and fixtures it was sized for may be long gone. Fuel comes next. Most homes here heat with electricity, so look at what your current heater runs on; we keep that fuel unless gas is at the house and you’d like to change, and gas models get a vent and gas-line inspection. Tankless can be discussed, but it’s never required. Where a permit applies it comes from the Warren County Health District, and once the new heater is in, the old one leaves with us.',
       },
       {
         title: 'Financing a New Water Heater in Landen',
@@ -46,7 +46,7 @@ export const landen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in houses, condos and townhomes across Landen, and we plan around small closets, HOA rules and finished floors. Licensed, insured, background-checked technicians, a flat price approved first, and a family company since 1993.',
+      'We work in houses, condos and townhomes across Landen, and we plan around small closets, HOA rules and finished floors. The technicians doing that work are licensed, insured and background-checked, you approve a flat price first, and we have been a family company since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Landen?',
@@ -54,7 +54,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace an older water heater in Landen?',
-        a: 'Fix a younger heater that lost one element or a thermostat. Lean toward a new one if the tank itself is leaking, the hot water has gone rusty, you’re paying for service every few months or the family has grown past what it holds. Both options get priced.',
+        a: 'Fix a younger heater that lost one element or a thermostat. Lean toward a new one if the tank itself is leaking, the hot water has gone rusty, you’re paying for service every few months or the family has grown past what it holds. Either way, we price both options so you can weigh the repair against the new tank.',
       },
       {
         q: 'My house in Landen has a bigger family now. What size water heater do we need?',

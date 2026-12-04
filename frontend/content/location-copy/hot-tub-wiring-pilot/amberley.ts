@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Almost every house in Amberley is owner-occupied and detached, and Census figures date the typical one to 1959. Sixty-odd years of central air, kitchen remodels and finished basements have filled a lot of those panels. So with a spa, the first job is finding out whether a free slot and enough headroom exist. If they don’t, we sort that out before any trenching. Then the tub gets its own 240-volt GFCI circuit, a shutoff and bonding, all quoted in writing.',
+    'Almost every house in Amberley is owner-occupied and detached, and Census figures date the typical one to 1959. Sixty-odd years of central air, kitchen remodels and finished basements have filled a lot of those panels, so with a spa, the first job is finding out whether a free slot and enough headroom exist. If they don’t, we sort that out before any trenching. Then the tub gets its own 240-volt GFCI circuit, a shutoff and bonding, all quoted in writing.',
   commonIntro:
     'On the quiet residential streets across the village, these are the usual reasons people ask us about wiring a spa.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Amberley',
-        body: 'In the village, spas mostly end up on a rear terrace or patio. Out there the wiring lives through rain, snowmelt, hard freezes and July heat, which is why we use wet-location boxes, gasketed covers and conduit built for the outdoors. You’ll be able to see the shutoff from the tub, though it stays clear of the water, and the frame plus any nearby metal gets bonded. We pull the permit and meet the inspector on site.',
+        body: 'In the village, spas mostly end up on a rear terrace or patio. Out there the wiring lives through rain, snowmelt, hard freezes and July heat, so we use wet-location boxes, gasketed covers and conduit built for the outdoors. You’ll be able to see the shutoff from the tub, though it stays clear of the water, and the frame plus any nearby metal gets bonded. We pull the permit and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Families in Amberley Choose Us for Hot Tub Wiring',

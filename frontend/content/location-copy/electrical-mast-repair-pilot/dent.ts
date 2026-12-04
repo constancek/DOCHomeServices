@@ -54,7 +54,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'Is storm damage the usual reason a mast fails?',
-        a: 'On masts as young as most in Dent, it nearly always is. A branch on the wires puts its weight on your mast instead of the pole, and gusts loosen it over time. When the roof seal shifts, rain gets in and the utility waits for the repair to reconnect. Storm damage on your side is for your insurance.',
+        a: 'On masts as young as most in Dent, it nearly always is. A branch on the wires puts its weight on your mast instead of the pole, and gusts loosen it over time. Once the roof seal shifts, rain gets in, and the utility waits for the repair before it will reconnect. Because the damage is on your side, the claim goes to your insurance.',
       },
     ],
   },

@@ -33,11 +33,11 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Crestview Hills',
-        body: 'Wind and falling limbs cause most of the mast repairs we do in Crestview Hills. A branch resting on the overhead wires yanks at the pipe on your house, while the pole, built for that pull, barely notices. Gusts do the same thing more slowly. Trouble starts once the hole in the roof or the bracket holding the wires loosens, since rain finds its way in and the utility can refuse to reconnect. Storm damage on your side gets settled with your insurer, not the power company. After limbs come down, glance up from the driveway. You want the pipe plumb, its cap snug and the meter can flat.',
+        body: 'Wind and falling limbs cause most of the mast repairs we do in Crestview Hills. A branch resting on the overhead wires yanks at the pipe on your house, while the pole, built for that pull, barely notices, and gusts do the same thing more slowly. Trouble starts once the hole in the roof or the bracket holding the wires loosens, since rain finds its way in and the utility can refuse to reconnect. Storm damage on your side gets settled with your insurer, not the power company, so it pays to catch it early. After limbs come down, glance up from the driveway: you want the pipe plumb, its cap snug and the meter can flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Crestview Hills',
-        body: 'From the pole up to the bracket on your house, the line is the utility’s, and so is the meter itself. The mast, its cap, the riser, the cable inside and the meter can are yours. Power gets cut by the utility first. We finish our part in a single day, the inspector comes through, and only after that sign-off does the utility switch you back on. We file for both the permit and the inspection when you book.',
+        body: 'From the pole up to the bracket on your house, the line is the utility’s, and so is the meter itself. The mast, its cap, the riser, the cable inside and the meter can are yours. Because ownership splits that way, the work runs in a set order: the utility cuts power first, we finish our part in a single day, the inspector comes through, and only after that sign-off does the utility switch you back on. We file for both the permit and the inspection when you book, so that sequence is lined up from the start.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Crestview Hills Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Can wind alone bend the mast on a newer house?',
-        a: 'It can, given enough gusts over enough seasons, and a falling branch does it in a second. Either way the overhead wires pull on your mast, not on the pole. Once the roof seal loosens, rain gets inside, and that’s the point where the utility holds off on reconnecting.',
+        a: 'It can, given enough gusts over enough seasons, and a falling branch does the same in a second. In both cases the force comes through the overhead wires, which pull on your mast rather than on the pole. A bent mast also tends to loosen the seal where it passes through the roof, and once that happens rain gets inside, which is the point where the utility holds off on reconnecting.',
       },
     ],
   },

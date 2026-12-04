@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'Along Water Street and Wells Street in Moscow, a meter that’s been pulled or sealed means the house stays dark until our licensed electrician has mended the homeowner’s half of the service and an inspector has put a signature on it. Census figures date most of the village’s roughly one hundred homes to before 1940. Wiring that old tends to hide a heat-browned socket, a first-generation panel or ground connections nobody has looked at in generations. You get a fixed figure on paper once we’ve found the fault.',
   emergencyParagraph:
-    'Electric heat warms most houses in Moscow, so when the service dies the rooms go cold, the sump pump quits and costs mount. Give a meter box sagging off the siding a wide berth. Treat a fallen wire as live and phone 911, then the utility. Our electricians reach most of these calls that same day, weekends too.',
+    'Electric heat warms most houses in Moscow, so when the service dies the rooms go cold, the sump pump quits and costs mount. While you wait, give a meter box sagging off the siding a wide berth, and treat any fallen wire as live: phone 911, then the utility. Our electricians reach most of these calls that same day, weekends too.',
   commonIntro:
     'From the riverfront to the back lanes of Moscow, a service usually goes dead for one of these reasons:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Moscow',
-        body: 'On a pre-war house in Moscow, we start at the weatherhead and work down through the mast, the cable on the wall, the meter base and the panel to the ground rod and bonding. The inspector judges all of it. What turns up decides whether this is a socket job or a new service, and which permit we file. Grounding gets corrected to today’s rules even when it wasn’t the complaint. We ask for the inspection on the day we schedule the repair. When the meter is set again, breakers go back one after another, each is labelled, and you get a page of notes, rewire warnings included.',
+        body: 'On a pre-war house in Moscow, we start at the weatherhead and work down through the mast, the cable on the wall, the meter base and the panel to the ground rod and bonding, since the inspector judges all of it. What turns up decides whether this is a socket job or a new service, and which permit we file. Grounding gets corrected to today’s rules even when it wasn’t the complaint. To keep the wait short, we ask for the inspection on the day we schedule the repair. When the meter is set again, breakers go back one after another, each is labeled, and you get a page of notes, rewire warnings included.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Moscow',
@@ -37,7 +37,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Moscow',
-        body: 'A house in Moscow that sat shut for a long while gets a slower look before power goes back, since wiring that old can be a long way from today’s rules. Sometimes a quick inspection clears it. Sometimes it becomes a new panel, and you hear which once we’ve looked. Putting the same tired equipment back means paying for labour, permit and inspection again, at the same cost as a modern, correctly sized service, so both get priced.',
+        body: 'A house in Moscow that sat shut for a long while gets a slower look before power goes back, since wiring that old can be a long way from today’s rules. Sometimes a quick inspection clears it, and sometimes it becomes a new panel; you hear which once we’ve looked. Putting the same tired equipment back means paying for labor, permit and inspection again, at the same cost as a modern, correctly sized service, so we price both and let you compare.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for reconnecting a house in Moscow?',
-        a: 'By what broke. A browned socket is a short job; a full new service for a pre-war house is a long one. Once we’ve traced the fault you get a fixed figure on paper, with anything the utility charges listed apart from ours. Homeowners who qualify can pay through financing.',
+        a: 'It is set by what broke. A browned socket is a short job, while a full new service for a pre-war house is a long one, so we trace the fault before naming any number. Once we have, you get a fixed figure on paper, with anything the utility charges listed apart from ours, and homeowners who qualify can pay through financing.',
       },
       {
         q: 'How many days does a reconnect usually take in Moscow?',
@@ -54,7 +54,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'Could I reset the meter myself in Moscow?',
-        a: 'No. The meter and its seal are the utility’s, and Ohio law makes interfering with them a crime. The service was cut over a fault as well, so forcing it back would put current through equipment the crew wouldn’t energise. Repair, then inspection, then the utility reconnects.',
+        a: 'No. The meter and its seal are the utility’s, and Ohio law makes interfering with them a crime. The service was also cut over a fault, so forcing it back would put current through equipment the crew wouldn’t energize. The way back runs in order: repair, then inspection, then the utility reconnects.',
       },
     ],
   },

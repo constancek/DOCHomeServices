@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville, founded as Madison in 1809 and part of Cincinnati since 1911, holds two very different housing stocks. Census figures show nearly half its homes date from before 1940, mostly on the older streets, where steel supply rusting from within drives most repipes. The newer side leans toward large apartment buildings and recent houses that seldom need one. About half of homes are rented, so landlords make many of these decisions, and tenants should report trouble to management. Owners get an inspection and a written figure to approve.',
+    'Madisonville, founded as Madison in 1809 and part of Cincinnati since 1911, holds two very different housing stocks. Census figures show nearly half its homes date from before 1940, mostly on the older streets, where steel supply rusting from within drives most repipes. The newer side leans toward large apartment buildings and recent houses that seldom need one. About half of homes are rented, so landlords make many of these decisions, and tenants should report trouble to management. Whoever owns the house gets an inspection first and a written figure to approve before any pipe comes out.',
   commonIntro:
     'Across the older houses and rental buildings of Madisonville, these symptoms come up again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Madisonville',
-        body: 'On the older streets of Madisonville, a repipe pays off in flow and color. Galvanized that has corroded for most of a century cuts pressure at every fixture and stains the water, and new PEX or copper sized to the house fixes both. The new lines are made for the long term. Owners who have chased one leak after another stop paying for repairs. Landlords end up with fewer tenant calls and a stronger rental listing, and anyone selling an older house here gains property value buyers can see.',
+        body: 'On the older streets of Madisonville, a repipe pays off in flow and color. Galvanized that has corroded for most of a century cuts pressure at every fixture and stains the water, and new PEX or copper sized to the house fixes both. Because the new lines are made for the long term, owners who have chased one leak after another stop paying for repairs. Landlords end up with fewer tenant calls and a stronger rental listing, and anyone selling an older house here gains property value buyers can see.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Madisonville',
@@ -52,7 +52,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'What does repiping cost in Madisonville?',
-        a: 'The size of the house or building, its fixture count and PEX versus copper set the figure. We won’t guess by phone. After our plumber walks the place, the owner gets the number in writing and decides. Financing is offered.',
+        a: 'The size of the house or building, its fixture count and PEX versus copper set the figure, so we won’t guess by phone. After our plumber walks the place, the owner gets the number in writing and decides, and financing is offered.',
       },
     ],
   },

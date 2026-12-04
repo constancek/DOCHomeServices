@@ -35,7 +35,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in New Miami',
-        body: 'Swapping to LED fixtures cuts the power a room draws and stretches the time between bulb changes, which suits a kitchen, den or garage lit most of the evening. Many houses in the village still carry their original fixtures with wasteful old bulbs. Converting them to LED gives brighter, steadier rooms, lighter upkeep for owners and landlords, and fewer climbs onto a step stool.',
+        body: 'Many houses in the village still carry their original fixtures with wasteful old bulbs. Swapping to LED fixtures cuts the power a room draws and stretches the time between bulb changes, which suits a kitchen, den or garage lit most of the evening. The converted rooms come out brighter and steadier, owners and landlords get lighter upkeep, and there are fewer climbs onto a step stool.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Indoor Lighting',
@@ -48,11 +48,11 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'What lighting should go in each room of my house?',
-        a: 'Think about what each room hosts on a normal evening. Cooking needs crisp light right at the counter. A front room feels best with gentle overall light and something brighter near a chair or picture. Garages and basements need light spread evenly with no gloomy patches. We turn that into a custom layout for your house.',
+        a: 'Think about what each room hosts on a normal evening. Cooking needs crisp light right at the counter, while a front room feels best with gentle overall light and something brighter near a chair or picture. Garages and basements need light spread evenly with no gloomy patches. We turn those needs into a custom layout for your house.',
       },
       {
         q: 'Do older houses in New Miami have wiring that limits new lights?',
-        a: 'Some do. Ceiling boxes in houses built around the steel mill years may have nothing to ground a fixture to, and wall switch boxes may be missing their neutral wire. Both get sorted out. Since that changes what you can buy, we open those boxes before you pick any fixtures.',
+        a: 'Some do. Ceiling boxes in houses built around the steel mill years may have nothing to ground a fixture to, and wall switch boxes may be missing the neutral wire that some smart switches rely on. We sort out both, but since what we find changes what you can buy, we open those boxes before you pick any fixtures.',
       },
     ],
   },

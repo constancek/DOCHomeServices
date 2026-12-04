@@ -29,11 +29,11 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three checks come first: the filter, the thermostat and the breaker. If a new filter or a reset breaker gets cold air flowing, you don’t need a service call. Call us when the breaker trips a second time or ice forms on the copper line outside. Renters in South Lebanon’s apartment buildings should report it to the landlord or management first. Our technician tests both sides of the system and gives you a flat price to approve before starting. We run the system afterward and check the air at the vents.',
+        body: 'Three checks come first: the filter, the thermostat and the breaker. If a new filter or a reset breaker gets cold air flowing, you don’t need a service call. Call us when the breaker trips a second time or ice forms on the copper line outside, because those point to a fault a reset won’t clear. Renters in South Lebanon’s apartment buildings should report it to the landlord or management first. Once we’re booked, our technician tests both sides of the system and gives you a flat price to approve before starting, and after the repair we run the system and check the air at the vents.',
       },
       {
         title: 'Repair or Replace Your AC in South Lebanon?',
-        body: 'Go by the date on the outdoor unit, not the house. Most South Lebanon subdivision systems went in with the house, so a lot of them are now in their second decade. A failed capacitor or contactor on one of those is a quick fix and worth doing. A dead compressor or a coil that has leaked more than once usually points to replacement, and we handle the permit for that. Before it gets there, the bill tells you. A heat pump with low refrigerant or a clogged outdoor coil runs longer every afternoon, so an electric bill that climbs in an ordinary month is worth a look.',
+        body: 'Go by the date on the outdoor unit, not the house. Most systems in the subdivisions of South Lebanon went in with the house, so a lot of them are now in their second decade. A failed capacitor or contactor on one of those is a quick fix and worth doing. A dead compressor or a coil that has leaked more than once usually points to replacement, and we handle the permit for that. Before it gets that far, your bill gives an early warning: a heat pump with low refrigerant or a clogged outdoor coil runs longer every afternoon, so an electric bill that climbs in an ordinary month is worth a look.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners Call Us',
@@ -46,11 +46,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing my South Lebanon AC?',
-        a: 'Usually, if the system is still fairly young and a single part failed. Plenty of South Lebanon units are now old enough that a compressor failure tips the math toward replacing. We give you the repair price and a replacement price on the same visit, and you decide.',
+        a: 'Usually, if the system is still fairly young and a single part failed. Plenty of units in South Lebanon are now old enough that a compressor failure tips the math toward replacing, so we give you the repair price and a replacement price on the same visit, and you decide.',
       },
       {
         q: 'Why is my South Lebanon AC blowing warm air?',
-        a: 'Check that the thermostat says cool and the breaker hasn’t tripped. If the outdoor fan won’t spin, a weak capacitor is the usual culprit. Many homes here have heat pumps, and one stuck in heating mode blows warm in July. Low refrigerant does it as well, and that needs our gauges.',
+        a: 'Start by checking that the thermostat says cool and the breaker hasn’t tripped. If the outdoor fan won’t spin, a weak capacitor is the usual culprit. Many homes here have heat pumps, and one stuck in heating mode blows warm air even in July. Low refrigerant can cause it as well, and confirming that takes our gauges.',
       },
     ],
   },

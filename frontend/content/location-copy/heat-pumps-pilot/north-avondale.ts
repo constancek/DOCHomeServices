@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Gas heats most North Avondale houses, so a heat pump here is usually the second half of a dual fuel system in a house built before 1940. Census figures put gas at 58.9% and electricity at 30.8%. Roughly a third of units are in apartment buildings, and there an electric air handler can be all the heat a tenant has. Older houses also bring long duct runs that a newer heat pump has to push air through. We track down the fault and set the price before work.',
+    'Gas heats most houses in North Avondale, with Census figures putting gas at 58.9% and electricity at 30.8%, so a heat pump here is usually the second half of a dual fuel system in a house built before 1940. Roughly a third of units are in apartment buildings, though, and there an electric air handler can be all the heat a tenant has. Older houses also bring long duct runs that a newer heat pump has to push air through. In either setting we track down the fault and set the price before work.',
   emergencyParagraph:
-    'NOAA normals give CVG a January low around 23F. When a North Avondale heat pump stops on a night like that, the people who suffer first are babies, elderly parents and anyone sick, especially in an apartment with no furnace to fall back on. Most repairs happen the day you call, and we work weekends at no extra charge.',
+    'NOAA normals give CVG a January low around 23F. When a heat pump in North Avondale stops on a night that cold, the people who suffer first are babies, elderly parents and anyone sick, especially in an apartment with no furnace to fall back on. Speed matters for them, so most repairs happen the day you call, and we work weekends at no extra charge.',
   commonIntro:
     'Here the work divides between large pre-1940 houses with a heat pump beside the furnace and apartments heated by electricity alone. These four problems are the usual ones:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A North Avondale heat pump that seems dead is sometimes just set wrong. Check the thermostat is on heat; cool or off shuts it down. Hold the filter to a lamp, and if no light comes through, replace it. There are two breakers to look at, one for the outdoor unit and one for the air handler, so flip any that tripped. Brush snow and leaves off the outdoor coil. A defrost cycle throws off steam and light frost, and the fan can go still briefly. Warm air again means no visit. Ice that won’t melt off, or an emergency heat light that stays lit, is our job.',
+        body: 'A heat pump in North Avondale that seems dead is sometimes just set wrong. Check that the thermostat is on heat, since cool or off shuts it down. Hold the filter to a lamp, and if no light comes through, replace it. There are two breakers to look at, one for the outdoor unit and one for the air handler, so flip any that tripped, and brush snow and leaves off the outdoor coil. A defrost cycle throws off steam and light frost, and the fan can go still briefly, which is normal. Warm air again means no visit. Ice that won’t melt off, or an emergency heat light that stays lit, is our job.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in North Avondale?',
-        body: 'Decide on the heat pump, not on a house that has stood since before 1940. The install date is on the outdoor unit’s label. On a younger unit, a bad contactor or a failed defrost sensor is a repair. On an older one, a compressor failure or a leak that returns means we price replacement alongside the repair. Duke Energy Ohio supplies both gas and power here, so in a dual fuel house a struggling heat pump shows as gas use creeping up, and in an all-electric apartment as a higher electric bill.',
+        body: 'Decide on the heat pump, not on a house that has stood since before 1940, and start by reading the install date on the outdoor unit’s label. On a younger unit, a bad contactor or a failed defrost sensor is a repair. On an older one, a compressor failure or a leak that returns means we price replacement alongside the repair. Your bills can also show when a heat pump is slipping. Duke Energy Ohio supplies both gas and power here, so in a dual fuel house a struggling heat pump shows as gas use creeping up, and in an all-electric apartment as a higher electric bill.',
       },
     ],
     whyTitle: 'Why North Avondale Residents and Landlords Call Us',

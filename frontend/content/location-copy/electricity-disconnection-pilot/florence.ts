@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, a tag or door hanger from the utility usually means power stays off until a licensed electrician repairs the owner’s equipment, often with an inspector’s approval as well. The typical home here dates from about 1972, per Census figures, and roughly half of households rent, a lot of them in apartment and condo buildings. Sockets and panels from that era have done long service. We diagnose before anything else, and you see the price in writing first.',
+    'In Florence, a tag or door hanger from the utility usually means power stays off until a licensed electrician repairs the owner’s equipment, often with an inspector’s approval as well. The typical home here dates from about 1972, per Census figures, and roughly half of households rent, a lot of them in apartment and condo buildings. Sockets and panels from that era have done long service, so worn equipment is often behind the tag. We diagnose before anything else, and you see the price in writing first.',
   emergencyParagraph:
-    'Inside a disconnected house in Florence, nothing that heats, cools or pumps water is running, and damage builds. A meter box that has peeled away from the wall is dangerous to stand near. For a downed wire, phone 911 first, then Duke Energy Kentucky or Owen Electric, depending on the street. Expect someone that day on most calls, weekends included.',
+    'Inside a disconnected house in Florence, nothing that heats, cools or pumps water is running, and damage builds while it sits. Outside, a meter box that has peeled away from the wall is dangerous to stand near, so keep clear of it. For a downed wire, phone 911 first, then Duke Energy Kentucky or Owen Electric, depending on the street. Expect someone from us that day on most calls, weekends included.',
   commonIntro:
     'Across older subdivisions and the many apartment and condo buildings in Florence, a cut service usually traces to one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Florence',
-        body: 'Utilities tag a service for things like a dangerous panel, grounding that isn’t there, bare conductors or work done without a permit. The tag is an order and stays in force. Tidying up around the problem won’t shift it, since only a proper fix by a licensed electrician and an inspector’s approval do. If the meter has been pulled or locked, don’t touch it. Kentucky law makes tampering with utility meters a criminal offence, and on a service cut for a fault, it would feed current back into equipment condemned for good reason.',
+        body: 'Utilities tag a service for things like a dangerous panel, grounding that isn’t there, bare conductors or work done without a permit. The tag is an order and stays in force, and tidying up around the problem won’t shift it, since only a proper fix by a licensed electrician and an inspector’s approval do. If the meter has been pulled or locked, don’t touch it. Kentucky law makes tampering with utility meters a criminal offense, and on a service cut for a fault, it would feed current back into equipment condemned for good reason.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Florence',
-        body: 'Lots of rentals sit empty between tenants in Florence, and some houses go dark for a while after a sale. A service left off that long gets slower, more careful treatment before we energise it. A brief inspection settles some. For others it’s a new panel, which you hear about once we’ve looked. The quote sets a straight refit beside a modern, correctly sized service, because labour and inspection stay the same.',
+        body: 'Lots of rentals sit empty between tenants in Florence, and some houses go dark for a while after a sale. A service left off that long gets slower, more careful treatment before we energize it. For some, a brief inspection settles it, and for others it’s a new panel, which you hear about once we’ve looked. The quote sets a straight refit beside a modern, correctly sized service, because the labor and inspection stay the same either way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Disconnection Repair',

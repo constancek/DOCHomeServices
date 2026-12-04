@@ -35,7 +35,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Groesbeck',
-        body: 'Lots of decks here have nothing powered past the back door, so we pull a new circuit through the rim joist, up a soffit or under a sliver of sod, and quote that run first. One switch inside the kitchen can command everything outside. Each circuit gets GFCI protection, with splices boxed against weather, never taped. Colerain Township electrical permits go through Inspection Bureau, Inc. (IBI), and we pull one wherever the job requires it.',
+        body: 'Lots of decks here have nothing powered past the back door, so we pull a new circuit through the rim joist, up a soffit or under a sliver of sod, and quote that run first. Once it’s in, one switch inside the kitchen can command everything outside. Each circuit gets GFCI protection, with splices boxed against weather, never taped. Colerain Township electrical permits go through Inspection Bureau, Inc. (IBI), and we pull one wherever the job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Patio Lighting',

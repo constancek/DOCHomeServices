@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'When a building in Downtown Cincinnati stays dark after a storm, the fault is almost always on equipment the owner or association holds. By Census figures, most homes here sit in towers of fifty units or more and most households rent; the stock splits between pre-war buildings and ones completed since 2010. The pre-war share more often still has original service cable and aged panels, so a storm can do more than it first appears. Owners get our photographs and a fixed price before anything is touched.',
   emergencyParagraph:
-    'A dark building means residents without heat or air conditioning, and a basement sump that stops while rain is still falling. Spot a line down near the entrance and the first calls are 911 and Duke Energy Ohio. Our diary fills fast the morning after, yet most calls still get an electrician before the day is done, weekends too.',
+    'A dark building means residents without heat or air conditioning, and a basement sump that stops while rain is still falling. If you spot a line down near the entrance, the first calls are 911 and Duke Energy Ohio, and then us. Our schedule fills fast the morning after, yet most calls still get an electrician before the day is done, weekends too.',
   commonIntro:
     'Downtown Cincinnati is mostly large residential buildings, old and new, and these are the storm repairs owners and associations bring us:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Downtown Cincinnati',
-        body: 'From a dark unit you can often see the next tower lit up, and when that happens in Downtown Cincinnati, the fault is on equipment the building’s owner holds. The utility owns the poles or underground line feeding the building and the meter, while the service equipment, the meter boxes and the panels belong to the owner, which surprises a lot of people. Utility crews go as far as the meter and no further, and they refuse to energise damaged gear. We photograph the damage, repair it and pull the permit. Then Inspection Bureau, Inc. (IBI), the city’s electrical inspector, checks the work before the reconnect.',
+        body: 'From a dark unit you can often see the next tower lit up, and when that happens in Downtown Cincinnati, the fault is on equipment the building’s owner holds. The utility owns the poles or underground line feeding the building and the meter, while the service equipment, the meter boxes and the panels belong to the owner, which surprises a lot of people. Utility crews go as far as the meter and no further, and they refuse to energize damaged gear, so the unit stays dark until that gear is fixed. We photograph the damage, repair it and pull the permit. Then Inspection Bureau, Inc. (IBI), the city’s electrical inspector, checks the work before the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Downtown Cincinnati',

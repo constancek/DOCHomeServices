@@ -35,11 +35,11 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in White Oak',
-        body: 'We size the job from what the tester and a look inside the boxes show, and the build date only hints. Grounding outlets on fresh cable in a few rooms, cutting out two or three runs that failed, or splitting the kitchen onto its own circuits is partial work. Should original wiring sit behind every wall, or aluminum or knob-and-tube keep appearing as we open boxes, we lay a whole-house quote beside the smaller one, with new breakers, circuits evened out and a larger panel where yours is maxed. You decide. Before you phone, press reset on any GFCI that’s popped and see whether the breaker stays on.',
+        body: 'We size the job from what the tester and a look inside the boxes show, and the build date only hints. Grounding outlets on fresh cable in a few rooms, cutting out two or three runs that failed, or splitting the kitchen onto its own circuits is partial work. Should original wiring sit behind every wall, or aluminum or knob-and-tube keep appearing as we open boxes, we lay a whole-house quote beside the smaller one, with new breakers, circuits evened out and a larger panel where yours is maxed, and the choice between them is yours. One thing to try before you phone: press reset on any GFCI that’s popped and see whether the breaker stays on, since either can make sound wiring look dead.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in White Oak',
-        body: 'Most households carry on at home here while we rewire. We break the house into sections and give warning before the power drops. The scope we hand you pinpoints each opening in a wall or ceiling. Inspection Bureau, Inc. (IBI) handles electrical permits for unincorporated Hamilton County, so we apply with them and stand with their inspector at the final.',
+        body: 'Most households carry on at home here while we rewire, because we break the house into sections and give warning before the power drops. The scope we hand you pinpoints each opening in a wall or ceiling, so you know ahead of time where the work will show. Inspection Bureau, Inc. (IBI) handles electrical permits for unincorporated Hamilton County, so we apply with them and stand with their inspector at the final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Home Rewiring',

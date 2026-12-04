@@ -8,7 +8,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Lower Price Hill and the cellar is pitch dark. Can I hire you?',
-      a: 'Your landlord or manager has to book it. Under Ohio’s ORC 5321.04 (A)(4), electrical fixtures a landlord puts in must stay safe and usable, so send the request in writing and keep a copy. Swapping a bulb is fine. Anything new needs the owner’s sign-off, since we wire buildings and don’t referee leases.',
+      a: 'Your landlord or manager has to book it. Under Ohio’s ORC 5321.04 (A)(4), electrical fixtures a landlord puts in must stay safe and usable, so send the request in writing and keep a copy. You can still swap a bulb yourself, but anything new in that cellar needs the owner’s sign-off, since we wire buildings and don’t referee leases.',
     },
     {
       q: 'Who handles the electrical permit for basement lighting in Lower Price Hill?',
@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Lower Price Hill',
-        body: 'In the oldest cellars in Lower Price Hill, anything dangling from the ceiling ends up getting hit by a forehead or a laundry basket. Shallow recessed units tucked between the beams, or low-profile LED fittings fastened to the joists, keep the clearance and carry light beyond the foot of the stairs. LED holds its brightness without fading, costs less to run than the bulbs it retires and adds hardly any warmth to a cellar where the air sits still. We ask how the space gets used, measure beam heights, mark fixture spots, run the cable, mount, test and inspect against code.',
+        body: 'In the oldest cellars in Lower Price Hill, anything dangling from the ceiling ends up getting hit by a forehead or a laundry basket, so the fixtures have to stay tight to the framing. Shallow recessed units tucked between the beams, or low-profile LED fittings fastened to the joists, keep the clearance and carry light beyond the foot of the stairs. LED suits a cellar for other reasons too: it holds its brightness without fading, costs less to run than the bulbs it retires and adds hardly any warmth where the air sits still. The job starts with how you use the space, and then we measure beam heights, mark fixture spots, run the cable, mount, test and inspect against code.',
       },
       {
         title: 'Basement Lighting Layouts in Lower Price Hill',

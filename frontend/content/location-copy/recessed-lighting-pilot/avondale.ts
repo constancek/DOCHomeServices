@@ -31,11 +31,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Avondale',
-        body: 'Where units stack, the ceiling between them may be built as a fire separation, and cutting it without a plan breaks that protection, so we use rated enclosures or route elsewhere. Top-floor units under an attic need IC-rated cans wherever insulation touches them. About half of homes here heat with electricity, which already loads many unit panels, so new lights usually get a fresh circuit or a careful load tally first. Old wiring in the walls stays protected. A unit gutted between leases goes quickly; finished plaster in an occupied apartment means small openings, drop cloths and a clean exit.',
+        body: 'Where units stack, the ceiling between them may be built as a fire separation, and cutting it without a plan breaks that protection, so we use rated enclosures or route elsewhere. Top-floor units under an attic need IC-rated cans wherever insulation touches them. About half of homes here heat with electricity, which already loads many unit panels, so new lights usually get a fresh circuit or a careful load tally first, and the old wiring in the walls stays protected instead of being asked to carry more. The pace depends on the unit: one gutted between leases goes quickly, while finished plaster in an occupied apartment means small openings, drop cloths and a clean exit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Avondale',
-        body: 'For owners, LED recessed lights mean fewer bulb calls and units that show brighter when they’re listed. Apartment kitchens get even light along the counters. Bathrooms take damp-rated housings over the tub. Common hallways and stairwells gain steady light without low fixtures that tenants bump into. In the houses, a living room that depended on lamps gets a clean, lit ceiling.',
+        body: 'For owners, LED recessed lights mean fewer bulb calls and units that show brighter when they’re listed, and the gains carry from room to room. Inside the apartments, kitchens get even light along the counters and bathrooms take damp-rated housings over the tub. Out in the common hallways and stairwells, tenants gain steady light without low fixtures to bump into. In the houses, the change is easiest to see in a living room that depended on lamps, which ends up with a clean, lit ceiling.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you quote recessed lighting for a building in Avondale?',
-        a: 'We draw a layout per unit or room and quote one flat figure. The count of cans, how we get into the ceiling and the amount of new wire set it, and a unit opened up between tenants costs less. Financing is offered to qualifying homeowners, and the work waits for your yes.',
+        a: 'We draw a layout per unit or room and quote one flat figure. That figure comes from the count of cans, how we get into the ceiling and the amount of new wire, which is why a unit opened up between tenants costs less. Financing is offered to qualifying homeowners, and the work waits for your yes.',
       },
       {
         q: 'Can you put recessed lights in an apartment bathroom in Avondale?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Cleves is mostly owner-occupied single-family houses, and the decade yours was built decides what the air needs. Census figures put the median home at 1972. About one house in four dates to 1939 or earlier; those leak drafts and keep wet basements, while houses built since 2000 seal tight and trap stale air and fumes. A basement that took water when the Great Miami flooded Route 50 is where we look first. We test, quote a flat price, and say so when a filter is the whole fix.',
+    'Cleves is mostly owner-occupied single-family houses, and the decade yours was built decides what the air needs. Census figures put the median home at 1972, but about one house in four dates to 1939 or earlier, and those leak drafts and keep wet basements, while houses built since 2000 have the reverse trouble, sealing tight and trapping stale air and fumes. If your basement took water when the Great Miami flooded Route 50, that is where we look first. In any of them, we test, quote a flat price, and say so when a filter is the whole fix.',
   commonIntro:
     'Between the older streets near the village center and the newer houses farther out, we hear these four most.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It pays off for households living with asthma or allergies, a basement that has flooded before, a dog or cat on the furniture, or a sealed newer house where the air feels heavy by evening. It doesn’t pay when the filter is overdue, since replacing that may end the problem. A guest room that feels close might only need a portable air cleaner. If mold traces back to a leak, the leak is fixed before anything else. Carbon monoxide alarms and gas odors are emergencies to call about straight away. Fresh filters, exhaust fans that actually run and uncovered vents help between visits.',
+        body: 'It pays off for households living with asthma or allergies, a basement that has flooded before, a dog or cat on the furniture, or a sealed newer house where the air feels heavy by evening. It doesn’t pay when the filter is overdue, since replacing that may end the problem, and a guest room that feels close might only need a portable air cleaner. If mold traces back to a leak, the leak is fixed before anything else. Carbon monoxide alarms and gas odors are a separate matter, emergencies to call about straight away. Between visits, fresh filters, exhaust fans that actually run and uncovered vents all help.',
       },
       {
         title: 'Humidity and Filtration for Homes in Cleves',
-        body: 'River-valley summers here turn basements damp, and the heating season dries the air until wood floors gap and noses crack. A dehumidifier on the ductwork deals with the wet months; a humidifier on the furnace or air handler deals with the dry ones. For allergies, a whole-home purifier or media filter cleans the air in every room on the duct system and helps clear out mold spores and germs.',
+        body: 'River-valley summers here turn basements damp, and the heating season dries the air until wood floors gap and noses crack, so the fix comes in two halves. A dehumidifier on the ductwork deals with the wet months, and a humidifier on the furnace or air handler deals with the dry ones. For allergies, a whole-home purifier or media filter cleans the air in every room on the duct system and helps clear out mold spores and germs.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We know the gap between a 1930s house near the village center and a sealed 2000s build out past it. Licensed, insured technicians, background-checked and drug-tested staff, and prices you approve before work.',
+      'We know the gap between a 1930s house near the village center and a sealed 2000s build out past it. Our technicians are licensed and insured, all staff are background-checked and drug-tested, and you approve the price before work.',
     sharedFaqs: [
       {
         q: 'What will indoor air quality equipment cost for a house in Cleves?',
@@ -52,7 +52,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'When should the filter in my furnace be changed?',
-        a: 'When it looks grey and clogged, change it. Pets, a family member with allergies or a stretch of heavy use in July or January means checking more often. In a house that took floodwater, look at it sooner too, since the system may have pulled in damp, dirty air.',
+        a: 'Change it when it looks gray and clogged. Pets, a family member with allergies or a stretch of heavy use in July or January means checking more often. In a house that took floodwater, look at it sooner too, since the system may have pulled in damp, dirty air.',
       },
     ],
   },

@@ -40,7 +40,7 @@ export const southCumminsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Exhaust Fans',
     whyParagraph:
-      'Your electrician is licensed and won’t give advice until the airflow’s been checked and the vent traced. Repairing your fan wins when it’s sensible. A new fan goes in wired and vented to code, priced and agreed before work begins.',
+      'Your electrician is licensed and won’t give advice until the airflow’s been checked and the vent traced. When repairing your fan is the sensible answer, that’s what we recommend. When a new fan wins, it goes in wired and vented to code, priced and agreed before work begins.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan work cost in South Cumminsville?',

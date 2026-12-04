@@ -31,7 +31,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Crestview Hills',
-        body: 'In Crestview Hills, poured basements give recessed housings enough depth to disappear into the ceiling, which keeps a lower level feeling roomy. Spread on a grid, they light a den edge to edge without a dome fixture hanging in the middle. Inside them we use LED, because it holds its brightness, draws less from the meter than older bulbs and stays cool in a room with small windows. Our order of work starts with what the room is for and moves through ceiling height, marking each spot, wiring, mounting and a final test against code. A dead light deserves a fresh bulb and a breaker check first.',
+        body: 'In Crestview Hills, poured basements give recessed housings enough depth to disappear into the ceiling, which keeps a lower level feeling roomy. Spread on a grid, they light a den edge to edge without a dome fixture hanging in the middle. Inside them we use LED, because it holds its brightness, draws less from the meter than older bulbs and stays cool in a room with small windows. Our order of work starts with what the room is for and moves through ceiling height, marking each spot, wiring, mounting and a final test against code. Once the cans are in, a dead light deserves a fresh bulb and a breaker check before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Crestview Hills',
@@ -52,7 +52,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Will the basement lighting install take more than a day in Crestview Hills?',
-        a: 'Usually not, since most installs are done within a day. Bare joists move fastest, and drywall slows us a little because we work through small openings or cut and patch. A new circuit adds time, and the quote flags it.',
+        a: 'Usually not, since most installs are done within a day. How the ceiling is finished makes the difference: bare joists move fastest, and drywall slows us a little because we work through small openings or cut and patch. A new circuit adds time too, and the quote flags it so you know ahead.',
       },
       {
         q: 'Does better lighting help sell a townhouse or house in Crestview Hills?',

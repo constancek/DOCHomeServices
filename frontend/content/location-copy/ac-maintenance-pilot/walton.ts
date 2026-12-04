@@ -31,11 +31,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Walton has two kinds of house, and the advice fits both. Spend the money if nobody can say when the AC was last serviced, if you closed on the place this year, if a damp patch has appeared near the furnace, or if the condenser has started to buzz. Rooms at the back of an old-town house going stuffy is another good reason. Save it if we were out last spring and nothing has changed. Warm air or frosted lines mean AC Repair; a system we’ve already written off means AC Installation & Replacement. Filters, weeding round the condenser and open registers are yours between visits. Yearly does it.',
+        body: 'Walton has two kinds of house, and the advice fits both. Spend the money if nobody can say when the AC was last serviced, if you closed on the place this year, if a damp patch has appeared near the furnace, or if the condenser has started to buzz. Rooms at the back of an old-town house going stuffy is another good reason. Save it if we were out last spring and nothing has changed. If the system is blowing warm air or the lines have frosted, that’s a job for AC Repair, and a system we’ve already written off belongs with AC Installation & Replacement. Between visits, filters, weeding round the condenser and keeping registers open are yours, and once a year is the right rhythm for the visit itself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Walton',
-        body: 'Walton leans electric. Census figures show 59.3% of homes heat that way, which takes in electric furnaces and baseboard along with heat pumps, so we see plenty of heat pumps here. Straight central air rests all winter and only needs us each spring. A heat pump never rests; it gets a spring visit for cooling and an autumn one for heating, when the reversing valve and defrost board are tested. Our Heat Pumps page covers heating repairs.',
+        body: 'Walton leans electric. Census figures show 59.3% of homes heat that way, which takes in electric furnaces and baseboard along with heat pumps, so we see plenty of heat pumps here, and they need more of our time than plain central air. Straight central air rests all winter and only needs us each spring. A heat pump never rests, so it gets a spring visit for cooling and an autumn one for heating, when the reversing valve and defrost board are tested. Our Heat Pumps page covers heating repairs.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'Which parts of AC care can I handle myself?',
-        a: 'Fitting a fresh filter once the old one turns grey is yours, and so is pulling weeds and grass from around the outdoor unit, keeping registers and returns open and replacing thermostat batteries when the screen fades. The condenser panels, the refrigerant lines and the fins are ours to handle.',
+        a: 'You can handle the simple upkeep: fit a fresh filter once the old one turns gray, pull weeds and grass from around the outdoor unit, keep registers and returns open, and replace thermostat batteries when the screen fades. Those jobs keep air moving through the system. The condenser panels, the refrigerant lines and the fins are ours to handle, because opening them means working around live wiring and refrigerant.',
       },
     ],
   },

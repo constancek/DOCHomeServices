@@ -8,7 +8,7 @@ export const hamilton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in Hamilton with a musty basement. What should I do?',
-      a: 'Tell the landlord in writing, with a note on where the smell is worst. Under Ohio’s ORC 5321.04 (A)(2), an owner has to keep a rental fit and habitable, and moisture or mold that won’t go away is covered. When the owner books us, we test and price a fix. We fix air, not leases.',
+      a: 'Tell the landlord in writing, with a note on where the smell is worst. Under Ohio’s ORC 5321.04 (A)(2), an owner has to keep a rental fit and habitable, and moisture or mold that won’t go away is covered. We fix air, not leases, so once the owner books us, we test and price a fix.',
     },
     {
       q: 'Do the historic district rules apply to air quality equipment in Hamilton?',
@@ -31,11 +31,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'The money is well spent when allergies or asthma live in the house, when the basement’s mustiness drifts upstairs, when pets shed, or when heating-season air snaps with static. Dust that resettles within days is one more sign. It’s money wasted on a filter that just needs replacing, or on one stuffy room that a portable unit could look after. Where a leak is feeding mold, the leak is the first repair. A gas smell or carbon monoxide alarm belongs in the emergency column, not on an air quality schedule. Between visits, run the bath fan and leave the returns uncovered.',
+        body: 'The money is well spent when allergies or asthma live in the house, when the basement’s mustiness drifts upstairs, when pets shed, or when heating-season air snaps with static, and dust that resettles within days is one more sign. It’s money wasted on a filter that just needs replacing, or on one stuffy room that a portable unit could look after. Some problems also come before any air equipment: where a leak is feeding mold, the leak is the first repair, and a gas smell or carbon monoxide alarm belongs in the emergency column, not on an air quality schedule. Between visits, run the bath fan and leave the returns uncovered so the air keeps moving.',
       },
       {
         title: 'Humidity and Filtration for Homes in Hamilton',
-        body: 'Along the Great Miami, summers are humid and basements soak up that moisture, then winter heat dries the house. A dehumidifier on the HVAC system handles the wet months, and a humidifier on the same system eases dry rooms once the furnace starts. A whole-home purifier or media filter reaches every room on the ducts, clearing germs, mold spores and the lingering odors older houses tend to hold.',
+        body: 'Along the Great Miami, summers are humid and basements soak up that moisture, then winter heat dries the house, so the air swings from wet to dry across the year. A dehumidifier on the HVAC system handles the wet months, and a humidifier on the same system eases dry rooms once the furnace starts. For what the air carries, a whole-home purifier or media filter reaches every room on the ducts, clearing germs, mold spores and the lingering odors older houses tend to hold.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Indoor Air Quality',

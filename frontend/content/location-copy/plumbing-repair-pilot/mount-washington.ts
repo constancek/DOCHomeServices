@@ -4,7 +4,7 @@ export const mountWashington: LocationServiceCopy = {
   localParagraph:
     'Under the old Art Deco water tower on Beechmont Avenue, plumbing repair in Mount Washington is mostly post-war work. Only about one in nine homes here predates 1940 by Census count, and most went up from the 1940s through the 1970s, so the usual call is a worn toilet, a weeping shower valve or a tired kitchen tap. More than half are detached houses, and two in five homes are rented, many in apartment buildings. We work out the cause, and you sign off on one fixed price first.',
   emergencyParagraph:
-    'A toilet spilling over or a washer hose bursting can run water into the room or apartment underneath, and each hour adds to the damage in Mount Washington. Shut the main valve and walk older relatives around the puddle. Past October 25, the National Weather Service’s usual first freeze, outside-wall pipes can freeze. Most repairs are same-day, weekends included.',
+    'A toilet spilling over or a washer hose bursting can run water into the room or apartment underneath, and each hour adds to the damage in Mount Washington, so shut the main valve first and walk older relatives around the puddle. Cold weather raises the stakes, because past October 25, the National Weather Service’s usual first freeze, outside-wall pipes can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'In the post-war houses and apartment buildings off Beechmont Avenue in Mount Washington, these come up most.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Mount Washington',
-        body: 'Water here tends to show itself late, as a brown ring under a bathroom or a floor that dips beside the toilet. A worn wax ring, a loose slip joint or a pinhole in a copper branch can seep for months and waste tens of thousands of gallons on the way. We locate the source behind drywall or above the ceiling, cut only what the job needs, repair it and pressure-test it. In apartment buildings, the owner also hears from us whether the unit below took water.',
+        body: 'Water here tends to show itself late, as a brown ring under a bathroom or a floor that dips beside the toilet. By then a worn wax ring, a loose slip joint or a pinhole in a copper branch may have been seeping for months and wasted tens of thousands of gallons on the way. We locate the source behind drywall or above the ceiling, cut only what the job needs, repair it and pressure-test it before closing up. In apartment buildings a leak like that rarely stays in one unit, so the owner also hears from us whether the unit below took water.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Washington',
-        body: 'When one faucet in a post-war house loses its push in Mount Washington, rinse the aerator first. When every tap in a house or unit runs thin, the line feeding it is the likely cause. A bath sink that clogs again soon after clearing has hair and soap packed in the trap or a snag further down. We sort out which, balance pressure where a shower swings hot and cold, and fix the cause so the repair stays fixed.',
+        body: 'When one faucet loses its push in a post-war house in Mount Washington, rinse the aerator first, since grit there is the usual cause. When every tap in a house or unit runs thin, the line feeding it is the likely culprit instead. A bath sink that clogs again soon after clearing has hair and soap packed in the trap or a snag further down. We sort out which problem you have, balance pressure where a shower swings hot and cold, and fix the cause so the repair stays fixed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Plumbing Repair',

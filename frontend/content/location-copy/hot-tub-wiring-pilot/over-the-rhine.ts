@@ -35,7 +35,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Over-the-Rhine',
-        body: 'Courtyards and rear decks in Over-the-Rhine are tight, so the conduit path and shutoff take planning. We use outdoor-rated fittings that shrug off moisture and frost, set the shutoff where the bather can see it without crowding the tub, and bond the metal nearby. Conduit stays clear of shared walkways. Inspection Bureau, Inc. (IBI) inspects the finished work for the city before anyone fills the tub.',
+        body: 'Courtyards and rear decks in Over-the-Rhine are tight, so the conduit path and shutoff take planning. We route the conduit clear of shared walkways, use outdoor-rated fittings that shrug off moisture and frost, set the shutoff where the bather can see it without crowding the tub, and bond the metal nearby. Once it’s done, Inspection Bureau, Inc. (IBI) inspects the finished work for the city before anyone fills the tub.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Over-the-Rhine Choose Us for Hot Tub Wiring',

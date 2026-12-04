@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'Walnut Hills is a hilltop of apartment buildings fanning out from Peebles’ Corner, and most of our drain calls here come from them. Six in ten homes are in buildings of five units or more, nearly half the housing dates to 1939 or earlier, and close to four households in five rent, by Census figures. Old cast-iron stacks carry every floor’s waste down one column. This page is for owners, landlords and associations, while tenants report to management. The owner approves our price before work starts.',
   emergencyParagraph:
-    'Once an old building’s main stops up, sewage can climb out of the basement floor drain or the lowest tub. Small children and anyone with a weakened immune system should stay away from it. Ask everyone upstairs to stop running water. MSD expects backups reported within 48 hours, and we usually clear it the same day, weekends too.',
+    'Once an old building’s main stops up, sewage can climb out of the basement floor drain or the lowest tub. Small children and anyone with a weakened immune system should stay away from it, and everyone upstairs should stop running water, since every drop heads for that same blocked main. MSD expects backups reported within 48 hours, and we usually clear it the same day, weekends too.',
   commonIntro:
     'Century-old walk-ups and newer apartment towers stand side by side in Walnut Hills, and both show these signs.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Walnut Hills',
-        body: 'We start by locating the blockage, and in a tall building that often means feeding a camera down the stack or main to see where it is. A snake takes care of a clog in one spot. Hydro jetting, which is water at high pressure, scrapes grease and a century of crust off the inside of a main and deals with clogs that keep coming back. A repeat clog can also mean roots or a cracked, sagging section, and the camera tells us, because damage calls for a repair. We finish by running each drain and leaving the building tips and an optional yearly schedule.',
+        body: 'We start by locating the blockage, and in a tall building that often means feeding a camera down the stack or main to see where it is. What we find decides the tool: a snake takes care of a clog in one spot, while hydro jetting, which is water at high pressure, scrapes grease and a century of crust off the inside of a main and deals with clogs that keep coming back. A repeat clog can also mean roots or a cracked, sagging section, and the camera tells us, because damage calls for a repair rather than another cleaning. We finish by running each drain and leaving the building tips and an optional yearly schedule.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Walnut Hills',
-        body: 'Chemical openers burn a thin channel through a clog and leave the rest, and in a shared stack that leftover slides down to the next apartment. Over time they corrode pipe, and the cast iron in a pre-war building takes that damage first. Keep them out of the drains. Proper cleaning pulls the buildup itself out and leaves nothing caustic sitting in the stack.',
+        body: 'Chemical openers burn a thin channel through a clog and leave the rest, and in a shared stack that leftover slides down to the next apartment. Over time they also corrode pipe, and the cast iron in a pre-war building takes that damage first, so keep them out of the drains altogether. Proper cleaning pulls the buildup itself out and leaves nothing caustic sitting in the stack.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Walnut Hills Choose Us for Drain Cleaning',
@@ -50,7 +50,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'How often should a pre-war apartment building have its drains cleaned?',
-        a: 'About once a year is a sound baseline. Older buildings, big households and stacks that have plugged before need it more often. Cleaning the main on a schedule costs less than a backup that spills into several apartments at once.',
+        a: 'About once a year is a sound baseline, with older buildings, big households and stacks that have plugged before needing it more often. The schedule earns its keep, since cleaning the main on a schedule costs less than a backup that spills into several apartments at once.',
       },
       {
         q: 'Why does the drain in my apartment keep clogging?',

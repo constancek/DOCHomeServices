@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Census figures show just over half the houses in Bromley were built before 1940, so a basement fuse box or a tiny first panel still turns up. River water reaches some of those basements in a bad year, and a box that has been wet is one we replace rather than trust. Houses from the 1960s and 1970s often can’t fit central air beside an electric range. Our electrician goes through the panel, breakers, feed and meter base, says when a fix is enough, and sets the price first.',
+    'Census figures show just over half the houses in Bromley were built before 1940, so a basement fuse box or a tiny first panel still turns up. River water reaches some of those basements in a bad year, and a box that has been wet is one we replace rather than trust. Newer houses have their own limit, since those from the 1960s and 1970s often can’t fit central air beside an electric range. Our electrician goes through the panel, breakers, feed and meter base, says when a fix is enough, and sets the price first.',
   emergencyParagraph:
-    'Call the same day if the box smells of burning, hums, is hot, sparks or looks scorched, or a breaker flies off again after a reset, weekends included. Don’t touch a panel that water has reached. Only switch the breaker off with dry hands and a cool cover. If smoke or fire appears, get everyone out and call 911.',
+    'Call the same day, weekends included, if the box smells of burning, hums, is hot, sparks or looks scorched, or a breaker flies off again after a reset. Don’t touch a panel that water has reached, and only switch the breaker off with dry hands and a cool cover. If smoke or fire appears, get everyone out and call 911.',
   commonIntro:
     'Bromley is a small river city of mostly pre-war houses, and these panel problems come up again and again:',
   localFaqs: [
     {
       q: 'Our basement flooded in Bromley and water reached the panel. Does it need replacing?',
-      a: 'In most cases, yes. The bus bars and breakers inside a panel that sat in water can corrode and fail later, even once they look dry. In April 2025 the mayor estimated 20 to 30 basements flooded here. Keep that box off until we’ve tested it, and we’ll price a repair or a replacement.',
+      a: 'In most cases, yes. The bus bars and breakers inside a panel that sat in water can corrode and fail later, even once they look dry. The concern is a local one, since in April 2025 the mayor estimated 20 to 30 basements flooded here. Keep that box off until we’ve tested it, and we’ll price a repair or a replacement.',
     },
     {
       q: 'Who handles the meter when a panel is replaced in Bromley?',
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Bromley',
-        body: 'A house wired for lamps and a radio can run modern loads on a new panel. Central air, an electric range and a car charger each get their own breaker, and the lights stop sagging when the compressor kicks in. Fuses are gone, breakers reset with a flip, and every circuit is named on the door. About three in four houses in Bromley are owner-occupied. When one is sold, the buyer’s home inspector heads down to the basement panel early, and a new box with spare room keeps that part of the report brief.',
+        body: 'A house wired for lamps and a radio can run modern loads on a new panel. Central air, an electric range and a car charger each get their own breaker, and the lights stop sagging when the compressor kicks in. Fuses are gone, breakers reset with a flip, and every circuit is named on the door. That pays off at sale time too. About three in four houses in Bromley are owner-occupied, and when one is sold, the buyer’s home inspector heads down to the basement panel early, so a new box with spare room keeps that part of the report brief.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Bromley',
@@ -37,7 +37,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Bromley',
-        body: 'We plan the new panel’s capacity from today’s appliances plus what’s on the way, maybe a heat pump or a charger, and pay no attention to what the old box was rated for. Worn service wires or a tired meter base add to the work, explained before you approve. The permit and inspection are ours to handle, and power returns once the inspector passes it.',
+        body: 'We plan the new panel’s capacity from today’s appliances plus what’s on the way, maybe a heat pump or a charger, and pay no attention to what the old box was rated for. While the panel is open in Bromley, we also check the service wires and meter base, and if either is worn, the extra work is explained before you approve. The permit and inspection are ours to handle, and power returns once the inspector passes it.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Electrical Panel Replacement',

@@ -46,7 +46,7 @@ export const cuf: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tips the balance between patching and repiping in CUF?',
-        a: 'Whatever we see beyond the drip. Clean pipe on either side of one failed joint gets a splice. Galvanized rusted almost shut, or cast iron with cracks running along it, gets a new run, since leaks would keep surfacing. Owners receive both numbers in writing and choose.',
+        a: 'It comes down to whatever we see beyond the drip. Clean pipe on either side of one failed joint gets a splice, while galvanized rusted almost shut, or cast iron with cracks running along it, gets a new run, since leaks would keep surfacing. Owners receive both numbers in writing and choose.',
       },
       {
         q: 'How is a leaking pipe fixed in a multi-unit building in CUF?',

@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Only 4.9% of homes in Newtonsville heat with natural gas, by Census figures, while 54.2% use electricity and 16.2% burn fuel oil. That shapes the job more than anything, since your new furnace will nearly always run on the same electric or oil supply as the old one. Most houses here were built from the 1960s through the 1990s, so the furnace sits in a basement or utility room with venting already set. The quote is fixed before we start, and a repair gets quoted instead when it makes sense.',
   emergencyParagraph:
-    'Newtonsville sees about 100 nights a year at or below freezing (NOAA), and a baby or sick person can’t wait out a dead furnace. If you smell gas, leave without touching a switch and call the gas company. A carbon monoxide alarm means everyone gets out. Most go in the same day, weekends too, or we explain the plan.',
+    'Newtonsville sees about 100 nights a year at or below freezing (NOAA), and a baby or sick person can’t wait out a dead furnace on one of them. If you smell gas, leave without touching a switch and call the gas company, and if a carbon monoxide alarm sounds, everyone gets out. When the furnace does need replacing, most go in the same day, weekends too, and when one can’t, we explain the plan.',
   commonIntro:
     'Across Wayne Township, where electric and oil heat far outnumber gas, these are the moments people start shopping for a replacement:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Newtonsville',
-        body: 'We calculate the heat your particular house sheds during a Cincinnati winter and pick the size from that, never from the plate on the old cabinet. Too much furnace means short on-off runs and uneven rooms. Here, the fuel usually stays electric or oil to match the house. Homes heated with a boiler and radiators get a boiler quote, because a furnace would need a whole duct system added. Before the install we look at wiring, ducts and any flue, we take care of the permit, and the old furnace leaves with our crew. Heat pumps come up only if you raise them.',
+        body: 'We calculate the heat your particular house sheds during a Cincinnati winter and pick the size from that, never from the plate on the old cabinet, because too much furnace means short on-off runs and uneven rooms. Here, the fuel usually stays electric or oil to match the house. Homes heated with a boiler and radiators get a boiler quote, since a furnace would need a whole duct system added. Before the install we look at wiring, ducts and any flue, we take care of the permit, and the old furnace leaves with our crew. Heat pumps come up only if you raise them.',
       },
       {
         title: 'Financing a New Furnace in Newtonsville',
-        body: 'Financing makes a surprise furnace manageable in Newtonsville. Apply, get an instant credit decision once approved, and pay the balance down early whenever you like with no penalty. It works the same for an oil, electric or gas furnace. Your flat-rate price is set and signed off before work begins, so you finance a known number, and the house doesn’t sit cold while you rebuild savings.',
+        body: 'Financing makes a surprise furnace manageable in Newtonsville. You apply, get an instant credit decision once approved, and can pay the balance down early whenever you like with no penalty, and it works the same whether the furnace is oil, electric or gas. Because your flat-rate price is set and signed off before work begins, you finance a known number, and the house doesn’t sit cold while you rebuild savings.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Furnace Installation',
     whyParagraph:
-      'Most of what we install around Wayne Township runs on electricity or oil, sized to the house in front of us. Licensed, insured, background-checked and drug-tested technicians, family owned since 1993, and no overtime fees on weekends.',
+      'Most of what we install around Wayne Township runs on electricity or oil, sized to the house in front of us. The technicians doing it are licensed, insured, background-checked and drug-tested, the company has been family owned since 1993, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does a furnace replacement cost in Newtonsville?',
@@ -50,7 +50,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my furnace in Newtonsville?',
-        a: 'One failed part on a newer furnace: repair. A cracked heat exchanger, repeat faults, unavailable parts or a house that never heats evenly: replace. On older oil furnaces, whether the part still exists often decides it for you. We write up both prices and you pick.',
+        a: 'Repair it when one part has failed on a newer furnace. Replace it when the heat exchanger is cracked, the faults keep repeating, parts are no longer made or the house has never heated evenly. On older oil furnaces, whether the part still exists often decides it for you. We write up both prices and you pick.',
       },
       {
         q: 'How quickly can a new furnace go in at a home in Newtonsville?',

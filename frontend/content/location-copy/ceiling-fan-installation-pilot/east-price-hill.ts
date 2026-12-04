@@ -31,16 +31,16 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in East Price Hill',
-        body: 'Plenty of wobble in East Price Hill is down to screws. Work round every blade iron and the hanger bracket, then stick on the weights from the balance kit sold with most fans. Remotes die quietly, so swap the battery before blaming the motor. Pull chains get left on the off click, and wall switches get bumped, so look at both. The direction slider sits on the motor housing. Leave the globe-box swap, new wire, a new switch, anything up a stairwell, and a fan that hums, smells hot or makes lamps flicker to a licensed electrician. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Plenty of wobble in East Price Hill is down to screws. Work round every blade iron and the hanger bracket, then stick on the weights from the balance kit sold with most fans. If the fan won’t respond at all, check the simple things first: remotes die quietly, so swap the battery before blaming the motor, and pull chains get left on the off click while wall switches get bumped, so look at both. If it spins the wrong way for the season, the direction slider sits on the motor housing. Leave the globe-box swap, new wire, a new switch, anything up a stairwell, and a fan that hums, smells hot or makes lamps flicker to a licensed electrician. Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in East Price Hill',
-        body: 'Rooms in the pre-war doubles here have drafty windows, so a winter evening means warm air up top and a chill at ankle height. Flip the slider to its winter setting and keep the speed low. The blades lift air at the center and roll the warm layer down the walls, so nobody feels a breeze, the room feels even, and the furnace has less to make up. A fan hung on solid support is safe whichever way it turns.',
+        body: 'Rooms in the pre-war doubles here have drafty windows, so a winter evening means warm air up top and a chill at ankle height. A ceiling fan evens that out if you flip the slider to its winter setting and keep the speed low. The blades lift air at the center and roll the warm layer down the walls, so nobody feels a breeze, the room feels even, and the furnace has less to make up. A fan hung on solid support is safe whichever way it turns.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Ceiling Fans',
     whyParagraph:
-      'Old plaster gives a fan nothing to grip. A licensed electrician looks behind the canopy and traces the wiring, tells you when balancing is all it takes, and anchors and wires the fan to code for the price you saw.',
+      'Old plaster gives a fan nothing to grip, so a licensed electrician looks behind the canopy and traces the wiring before anything goes up. We tell you when balancing is all it takes, and otherwise anchor and wire the fan to code for the price you saw.',
     sharedFaqs: [
       {
         q: 'What does a ceiling fan install cost in East Price Hill?',

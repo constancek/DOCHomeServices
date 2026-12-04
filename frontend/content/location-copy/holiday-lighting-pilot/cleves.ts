@@ -31,11 +31,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Cleves',
-        body: 'A low roof still puts somebody on a ladder over frosty gutters, and in this village that somebody is our crew, never a family member. The order runs visit and quote, then a design you sign off, then installation, which wraps up in a single day at most homes. Each clip is pressed home to stay put through wind and wet snow. NOAA normals give the Cincinnati area about 100 nights a year at or below freezing, so we try to hang everything before ice settles on the shingles, and our calendar fills from November.',
+        body: 'A low roof still puts somebody on a ladder over frosty gutters, and in this village that somebody is our crew, never a family member. The order runs visit and quote, then a design you sign off, then installation, which wraps up in a single day at most homes, with each clip pressed home to stay put through wind and wet snow. Timing matters as much as fastening: NOAA normals give the Cincinnati area about 100 nights a year at or below freezing, so we try to hang everything before ice settles on the shingles, and our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Cleves',
-        body: 'A roofline, a hedge of shrubs and a lit driveway together can swamp one outdoor circuit in a hurry, so we split the draw, guard every outside run with GFCI and use weather-rated connectors. If a GFCI trips, tap its reset and check the panel breaker. Unplug any set whose socket is cracked. We tend the lights through the season, and the takedown date is chosen during your booking call.',
+        body: 'A roofline, a hedge of shrubs and a lit driveway together can swamp one outdoor circuit in a hurry, so we split the draw, guard every outside run with GFCI and use weather-rated connectors. If a GFCI does trip, tap its reset and check the panel breaker, and unplug any set whose socket is cracked rather than leaving it on the line. We tend the lights through the season, and the takedown date is chosen during your booking call.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of a holiday display at a house in Cleves?',
-        a: 'The size of the house, how much of it the plan covers and the materials needed. A ranch roofline with a lit driveway prices out differently from eaves alone. We drive out, walk the property and quote a flat number before any clip touches a gutter.',
+        a: 'It comes down to the size of the house, how much of it the plan covers and the materials needed, so a ranch roofline with a lit driveway prices out differently from eaves alone. We drive out, walk the property and quote a flat number before any clip touches a gutter.',
       },
       {
         q: 'How quickly can it go up, and when do I need to book in Cleves?',

@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'Fort Wright is hill country with clay underfoot, and the city attorney has said slides are common across Northern Kentucky. A slope that creeps can snap a lateral or tug a joint open, which is a different job from clearing a clog. The median house dates to 1974 by Census figures, and about two in three homes are detached, many with long runs where roots and sags develop. Sometimes the plug sits in the SD1 main, and the camera shows that too. You okay a firm written figure first.',
   emergencyParagraph:
-    'Raw sewage is coming into the house, so keep children and pets out of that room. Hold off on toilets, showers and laundry until the line runs again. If the water keeps rising and the supply valve is safe to get to, turn it off. A plumber usually makes it to Fort Wright that same day, weekends included.',
+    'Raw sewage is coming into the house, so keep children and pets out of that room until it is cleaned. Every flush, shower or load of laundry sends more water down the same blocked line, so hold off on all of them until the line runs again. If the water keeps rising and the supply valve is safe to get to, turn it off to stop feeding the backup. A plumber usually makes it to Fort Wright that same day, weekends included.',
   commonIntro:
     'On the hillside lots of Fort Wright, a sewer line in trouble usually shows itself in one of these ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Fort Wright',
-        body: 'A cable can punch through a plug, but it can’t pull a separated joint back together or lift a sag level. The pipe keeps snagging debris and closes again on about the same calendar. Owners in Fort Wright who have hired the same snaking more than once are paying for a guess no one checked. Filming the line shows what is truly wrong.',
+        body: 'A cable can punch through a plug, but it can’t pull a separated joint back together or lift a sag level, so the pipe keeps snagging debris and closes again on about the same calendar. Owners in Fort Wright who have hired the same snaking more than once are paying for a guess no one checked. Filming the line shows what is truly wrong and points the repair at the actual fault.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Sewer Backup Repair',

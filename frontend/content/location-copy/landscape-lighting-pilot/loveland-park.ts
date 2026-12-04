@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Under the canopy in Loveland Park, a low-voltage system with tree uplights and path lights is what most owners want. The community started in the 1920s as narrow wooded lots along the Little Miami, given away with newspaper subscriptions, and Loveland Castle went up on two of them. Census figures put the median home at 1990, so those old cottages now share the streets with newer houses on open lawns. We pace the lot with you, mark where each light belongs and settle the price up front.',
+    'Under the canopy in Loveland Park, a low-voltage system with tree uplights and path lights is what most owners want, and those trees go back to how the place began. The community started in the 1920s as narrow wooded lots along the Little Miami, given away with newspaper subscriptions, and Loveland Castle went up on two of them. Census figures put the median home at 1990, so those old cottages now share the streets with newer houses on open lawns, and a shaded lot needs a different plan from an open one. We pace the lot with you, mark where each light belongs and settle the price up front.',
   commonIntro:
     'Old wooded river lots and newer houses on open lawns make for four requests we hear again and again in Loveland Park:',
   localFaqs: [

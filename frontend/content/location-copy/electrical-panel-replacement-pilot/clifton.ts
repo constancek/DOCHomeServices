@@ -29,20 +29,20 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Clifton',
-        body: 'In Clifton, a new panel is what lets a century-old house live like a modern one. Tenants and families can run central air, an electric range, a heat pump and a car charger without the evening ritual of resetting breakers. The fuses go. Each apartment’s circuits get their own clearly marked spaces, so maintenance can kill power to one kitchen without guessing. Where units share one tired panel, splitting them stops one tenant’s space heater from darkening a neighbor’s lights. Owners who sell find the buyer’s home inspector spends less time on the electrical page when the panel is current.',
+        body: 'In Clifton, a new panel is what lets a century-old house live like a modern one. Tenants and families can run central air, an electric range, a heat pump and a car charger without the evening ritual of resetting breakers. The old fuses go, and each apartment’s circuits get their own clearly marked spaces, so maintenance can kill power to one kitchen without guessing. Where units share one tired panel, splitting them stops one tenant’s space heater from darkening a neighbor’s lights. The benefit carries through to a sale too, since the buyer’s home inspector spends less time on the electrical page when the panel is current.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Clifton',
-        body: 'A house in Clifton from 1910 can still have a panel worth keeping, so we decide after opening it. Repairs cover a single dead breaker, a lug that’s darkened from heat, or one circuit that keeps failing. Replacement makes sense for fuses, a panel with no room for the circuits a building needs, burned or melted parts, or equipment nobody makes breakers for. The owner sees the repair and replacement figures side by side. Before calling, push the tripped breaker hard to off and back on, and find any GFCI that has tripped, since one in a bath or basement can cut outlets in other rooms.',
+        body: 'A house in Clifton from 1910 can still have a panel worth keeping, so we decide after opening it. Repairs cover a single dead breaker, a lug that’s darkened from heat, or one circuit that keeps failing. Replacement makes sense for fuses, a panel with no room for the circuits a building needs, burned or melted parts, or equipment nobody makes breakers for. The owner sees the repair and replacement figures side by side. A dead circuit isn’t always the panel, though, so before calling, push the tripped breaker hard to off and back on, and find any GFCI that has tripped, since one in a bath or basement can cut outlets in other rooms.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Clifton',
-        body: 'For a building with several apartments, we work out each unit’s load and the building’s total, then size from there rather than from the old labels. Older meter bases and the service entrance sometimes have to be redone along with the panel, and that shows on the quote. Duke Energy Ohio owns the meters and the line in and does the shutoff. Our office takes care of the city permit.',
+        body: 'For a building with several apartments, we work out each unit’s load and the building’s total, then size from there rather than from the old labels. Older meter bases and the service entrance sometimes have to be redone along with the panel, and when they do, that shows on the quote. Duke Energy Ohio owns the meters and the line in and does the shutoff, and our office takes care of the city permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We’ve opened plenty of century-old panels in the big houses and walk-ups of Clifton. Owners get licensed, insured technicians who pass background checks, a flat price before work, and a family company since 1993.',
+      'We’ve opened plenty of century-old panels in the big houses and walk-ups of Clifton. Owners get licensed, insured technicians who pass background checks and a flat price before work, from a family company running since 1993.',
     sharedFaqs: [
       {
         q: 'How is the price of a panel replacement set in Clifton?',

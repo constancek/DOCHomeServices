@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in the Villages of Roll Hill',
-        body: 'LED fixtures cut down on the bulb-swap tickets that eat maintenance time across hundreds of units, since they run cool and burn for years. A unit kitchen does best with a bright, wide ceiling fixture over the counters. Stairwells and entries need steady light so nobody misses a step, and a living room benefits from a fixture that spreads light into the corners.',
+        body: 'LED fixtures cut down on the bulb-swap tickets that eat maintenance time across hundreds of units, since they run cool and burn for years. Beyond the bulbs, each room calls for its own kind of fixture. A unit kitchen does best with a bright, wide ceiling fixture over the counters, stairwells and entries need steady light so nobody misses a step, and a living room benefits from a fixture that spreads light into the corners.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Light Fixtures',

@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'Census figures show 53.4% of the houses in Glendale were built in 1939 or earlier, many of them Italianate or Second Empire. None were designed for central air. Where it was added later, ducts usually climb through closets to an attic air handler that feeds the bedrooms. Some houses never got any, and those need ductwork worked through plaster walls or a ductless system. The price is fixed and approved before work, and if a repair is all it takes, we’ll say that.',
   emergencyParagraph:
-    'About 21 days a year top 90F by National Weather Service records, and a big old house with tall ceilings holds that heat upstairs once the AC quits. Grandparents, babies and anyone with heart or breathing trouble are most at risk. We can usually replace the same day when the right unit is on hand, weekends included.',
+    'About 21 days a year top 90F by National Weather Service records, and a big old house with tall ceilings holds that heat upstairs once the AC quits, which puts grandparents, babies and anyone with heart or breathing trouble most at risk. When the right unit is on hand, we can usually replace it the same day, weekends included.',
   commonIntro:
     'In Glendale, cooling added to old houses tends to fail in familiar ways, and these are the signs it’s time for a new system:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Glendale',
-        body: 'Sizing starts with a load calculation for this house, with its tall windows, plaster walls and attic, rather than the size of whatever unit came before. A unit that’s too big cools in bursts and leaves the air damp. Ducts are the real work in an old house, so we look at where they can run and whether the returns are big enough. The condenser has to match the indoor coil and the furnace it shares, and its spot outside gets cleared with the village where needed. Ductless heads fit rooms that ducts can’t reach. We pull any permit needed and take the old unit and refrigerant away.',
+        body: 'Sizing starts with a load calculation for this house, with its tall windows, plaster walls and attic, rather than the size of whatever unit came before, because a unit that’s too big cools in bursts and leaves the air damp. Ducts are the real work in an old house, so we look at where they can run and whether the returns are big enough, and where ducts can’t reach a room, ductless heads fit instead. Outside, the condenser has to match the indoor coil and the furnace it shares, and its spot gets cleared with the village where needed. We pull any permit needed and take the old unit and refrigerant away.',
       },
       {
         title: 'Financing a New AC in Glendale',
@@ -46,7 +46,7 @@ export const glendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does central air cost in an older house in Glendale?',
-        a: 'We give one flat price after walking the house, and you approve it before work starts. A replacement on existing ducts is the simpler job. A first install, with ducts routed through plaster or a ductless system, costs more. Capacity, the system type, electrical work and access to the attic all count. Financing is available.',
+        a: 'We give one flat price after walking the house, and you approve it before work starts. The biggest difference is whether ducts are already there. A replacement on existing ducts is the simpler job, while a first install, with ducts routed through plaster or a ductless system, costs more. Capacity, the system type, electrical work and access to the attic all count too. Financing is available.',
       },
       {
         q: 'Should we repair or replace the AC in our house in Glendale?',

@@ -31,16 +31,16 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth the appointment: a tank that heats well but has gone years without a drain, a recently bought house whose seller kept no records, or a burner that has begun to pop. A tank above finished space raises the stakes, since catching a weep early saves the carpet. Not worth the appointment: a shell already leaking, because that tank must be replaced and no rinse will stop it, or hot water with a rusty tint, or a heater obviously at the end. We’ll say plainly to save the money. Owners who like doing things themselves can let a little water off between our visits.',
+        body: 'The appointment is worth it for a tank that heats well but has gone years without a drain, a recently bought house whose seller kept no records, or a burner that has begun to pop. A tank above finished space raises the stakes, since catching a weep early saves the carpet. It isn’t worth it for a shell already leaking, because that tank must be replaced and no rinse will stop it, or for hot water with a rusty tint, or a heater obviously at the end, and we’ll say plainly to save the money. Owners who like doing things themselves can let a little water off between our visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Terrace Park',
-        body: 'A storage tank is drained, rinsed and has its anode pulled for a look. A tankless model is descaled: cleaning solution loops through its heat exchanger under a small pump, and the inlet screen gets rinsed. Gas reaches most houses in Terrace Park, so burner and vent checks are standard; an electric heater gets its elements and thermostats tested instead. Tankless can come up when this tank retires, and the call is yours.',
+        body: 'A storage tank is drained, rinsed and has its anode pulled for a look, while a tankless model is descaled, with cleaning solution looped through its heat exchanger under a small pump and the inlet screen rinsed. Gas reaches most houses in Terrace Park, so burner and vent checks are standard; an electric heater gets its elements and thermostats tested instead. If you have a tank now, tankless can come up when it retires, and the call is yours.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Book Water Heater Maintenance With Us',
     whyParagraph:
-      'We mostly work on basement heaters in owner-occupied houses here, many built in the 1940s or 1950s. Licensed and insured, family owned since 1993, and if we fall short, we make it right or you don’t pay.',
+      'We mostly work on basement heaters in owner-occupied houses here, many built in the 1940s or 1950s. We’re licensed and insured, family owned since 1993, and if we fall short, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will a water heater service cost in Terrace Park?',

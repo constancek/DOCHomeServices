@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park homes split close to evenly between gas and electric heat. Census figures show 46.2% heat with electricity, a share that includes electric furnaces and baseboard, and 52.8% with gas. Most homes date from the 1960s and 1970s, and 45.2% of households rent, many in apartment buildings. That means all-electric apartments on one side and dual fuel houses on the other, and the fault looks different in each. We find it and price it before any work.',
+    'Forest Park homes split close to evenly between gas and electric heat. Census figures show 46.2% heat with electricity, a share that includes electric furnaces and baseboard, and 52.8% with gas. Most homes date from the 1960s and 1970s, and 45.2% of households rent, many in apartment buildings, so a heat pump call here can mean an all-electric apartment or a dual fuel house, and the fault looks different in each. We find it and price it before any work.',
   emergencyParagraph:
     'On an average January night the Cincinnati airport bottoms out near 23F, per NOAA normals. In Forest Park, a dead heat pump at that temperature turns a bedroom cold fast, which hits infants, elderly parents and sick family members hardest. Our crews repair heat pumps and their electric strips, often the day you call, Saturday or Sunday included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const forestPark: LocationServiceCopy = {
     },
     {
       q: 'I rent in Forest Park and my heat pump keeps failing. What should I do?',
-      a: 'Tell your landlord or the manager in writing each time it fails, and keep copies. Under ORC 5321.04, an Ohio landlord must keep any heating equipment they supply in good and safe working order. The city also has a rental registration program. We fix heat pumps, not leases, and take calls from owners and managers.',
+      a: 'Tell your landlord or the manager in writing each time it fails, and keep copies. Under ORC 5321.04, an Ohio landlord must keep any heating equipment they supply in good and safe working order, and the city of Forest Park also keeps a rental registration program. We fix heat pumps, not leases, and take calls from owners and managers.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Check that the thermostat is set to heat and not cool. Pull the filter and replace it if it’s matted with dust. Your panel should show a breaker for the condenser outside and a second for the air handler; reset whichever tripped, and if it trips again, stop there. Clear plowed snow or drifted leaves off the outdoor unit. Light frost, a puff of steam and the fan going quiet for a few minutes are normal defrost. Heat back on means no call needed; tenants should still report it. Call us when the coil stays iced or the emergency heat light stays lit; we price the fix first.',
+        body: 'Start by checking that the thermostat is set to heat and not cool. Pull the filter and replace it if it’s matted with dust. Your panel should show a breaker for the condenser outside and a second for the air handler; reset whichever tripped, and if it trips again, stop there. Outside, clear plowed snow or drifted leaves off the unit. Don’t mistake defrost for a fault, since light frost, a puff of steam and the fan going quiet for a few minutes are normal. Heat back on means no call needed, though tenants should still report it. Call us when the coil stays iced or the emergency heat light stays lit; we price the fix first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Forest Park?',
-        body: 'Judge the heat pump, not the 1960s or 1970s house around it. Forest Park outdoor units can be decades newer than the houses beside them, and a broken fan blade or a scorched wire on one of those is a straightforward fix. On an aging unit, a coil that leaks or a compressor that buzzes without starting deserves two quotes side by side, repair and replacement, and we write both. In the all-electric apartments, an electric bill that spikes during a mild stretch tells you the backup strips are covering for the heat pump.',
+        body: 'Judge the heat pump, not the 1960s or 1970s house around it. Outdoor units in Forest Park can be decades newer than the houses beside them, and a broken fan blade or a scorched wire on one of those is a straightforward fix. On an aging unit, a coil that leaks or a compressor that buzzes without starting deserves two quotes side by side, repair and replacement, and we write both. The all-electric apartments offer one more clue to watch for, since an electric bill that spikes during a mild stretch tells you the backup strips are covering for the heat pump.',
       },
     ],
     whyTitle: 'Why Forest Park Residents and Landlords Call Us',
@@ -50,7 +50,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'Why does my Forest Park heat pump blow cool air in winter?',
-        a: 'Partly by design. Heat pump air leaves the register lukewarm compared with furnace air, so your palm reads it as cool, and that’s fine. Forest Park dual fuel houses should hand the coldest days to the gas furnace. Cold air paired with an iced-up or silent outdoor unit is a breakdown, so call.',
+        a: 'Partly by design. Heat pump air leaves the register lukewarm compared with furnace air, so your palm reads it as cool, and that’s fine. In dual fuel houses in Forest Park, the coldest days should go to the gas furnace instead. Cold air paired with an iced-up or silent outdoor unit is a breakdown, so call.',
       },
     ],
   },

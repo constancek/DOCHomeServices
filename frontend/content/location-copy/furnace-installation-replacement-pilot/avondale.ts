@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Between the Zoo and Reading Road, most furnaces we replace in Avondale heat one floor of a three- or four-family building, which is where 24.5% of homes are, by Census counts. Some 76.1% are rented, so the owner orders the work. Heat splits almost evenly, with 49.6% on electric, heat pumps included, and 46.7% on gas. The pre-1940 houses usually keep the furnace downstairs, piped into a chimney a condensing model gives up for a wall vent. Owners approve a set price first, or a repair where it suffices.',
   emergencyParagraph:
-    'About 100 nights a year reach freezing (NOAA normals), and a cold flat endangers babies, seniors and the sick first. If the flat smells of gas, leave with your hands off switches and pilots and call the gas company outdoors. A CO alarm clears the flat. Most dead or tagged furnaces get swapped that day, weekends included, when stocked.',
+    'About 100 nights a year reach freezing (NOAA normals), and a cold flat endangers babies, seniors and the sick first. If the flat smells of gas, leave with your hands off switches and pilots and call the gas company outdoors, and if a CO alarm sounds, everyone clears out the same way. When the furnace is simply dead or tagged, most get swapped that day, weekends included, when stocked.',
   commonIntro:
     'In the two- and four-family houses off Burnet Avenue and the older single homes nearby, these usually mean the furnace has run its course:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Avondale, and When a Repair Will Do',
-        body: 'Owners of three- and four-family buildings often assume every furnace needs replacing once one goes. Usually not. A newer furnace with a burnt-out igniter, a dirty flame sensor, a failed blower motor, a bad board or a stuck pressure switch is a repair, and that’s what we quote. A crack in the heat exchanger, which can leak carbon monoxide, means the unit stays off and comes out. Repeated breakdowns, discontinued parts and apartments that never warm despite fixes also point to new. Replacing between tenants or before the cold beats a midwinter call. You get both prices.',
+        body: 'Owners of three- and four-family buildings often assume every furnace needs replacing once one goes, and usually that isn’t so. A newer furnace with a burnt-out igniter, a dirty flame sensor, a failed blower motor, a bad board or a stuck pressure switch is a repair, and that’s what we quote. A crack in the heat exchanger is different, since it can leak carbon monoxide, so the unit stays off and comes out. Repeated breakdowns, discontinued parts and apartments that never warm despite fixes also point to new. When replacement is coming anyway, doing it between tenants or before the cold beats a midwinter call, and either way you get both prices.',
       },
       {
         title: 'Choosing the Right New Furnace in Avondale',
-        body: 'A flat tucked under the roof bleeds heat faster than the one beneath it, so every unit gets its own heat-loss figures for a Cincinnati January. The old furnace’s stamped capacity doesn’t count; too large a replacement short-cycles and corners stay chilly. Units on gas go back on gas; electric units keep electric heat unless gas already runs to them. Buildings warmed by radiators keep their boiler, since a furnace would need new ducts. A heat pump backed by gas fits a few units, mentioned once. Flues, gas piping and ducts get inspected, we file with the city, and the old furnace goes with us.',
+        body: 'A flat tucked under the roof bleeds heat faster than the one beneath it, so every unit gets its own heat-loss figures for a Cincinnati January. The old furnace’s stamped capacity doesn’t count, because too large a replacement short-cycles and leaves corners chilly. Units on gas go back on gas, and electric units keep electric heat unless gas already runs to them. Buildings warmed by radiators keep their boiler, since a furnace would need new ducts, and a heat pump backed by gas fits a few units, which we’ll mention once where it does. Flues, gas piping and ducts get inspected, we file with the city, and the old furnace goes with us.',
       },
       {
         title: 'Financing a New Furnace in Avondale',
@@ -42,7 +42,7 @@ export const avondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Furnace Installation',
     whyParagraph:
-      'Multi-family houses with a furnace on every floor are regular work for us here. Technicians are licensed, insured, background-checked and drug-tested, and owners approve a flat price before any work starts.',
+      'Multi-family houses with a furnace on every floor are regular work for us here, so we’re used to sorting out which unit heats which floor before we quote. Our technicians are licensed, insured, background-checked and drug-tested, and owners approve a flat price before any work starts.',
     sharedFaqs: [
       {
         q: 'How much will a new furnace cost in Avondale?',
@@ -50,7 +50,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Is it time to repair or replace a furnace in Avondale?',
-        a: 'A 1920s building can hold a perfectly good furnace. Fairly new equipment missing one working part gets repaired. A split heat exchanger, breakdown after breakdown, parts no supplier carries or rooms that refuse to warm call for new. The owner receives both quotes and decides.',
+        a: 'It depends on the furnace, not the building, since a 1920s building can hold a perfectly good furnace. Fairly new equipment missing one working part gets repaired. A split heat exchanger, breakdown after breakdown, parts no supplier carries or rooms that refuse to warm call for new. Whichever way it leans, the owner receives both quotes and decides.',
       },
       {
         q: 'Can a furnace be replaced the same day in Avondale?',

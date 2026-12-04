@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Census figures show nearly half the homes in Dayton date from 1939 or earlier. A bathroom that old was planned around a window, and the fan came along later, often with a duct that quits in the attic or between wall studs. Close to a fifth of the city’s homes were built from 2000 on; they have fans, but small ones are common. We find out where your fan’s air actually goes and quote it before any plaster comes down.',
+    'Census figures show nearly half the homes in Dayton date from 1939 or earlier. A bathroom that old was planned around a window, and the fan came along later, often with a duct that quits in the attic or between wall studs. Newer homes have their own version of the problem: close to a fifth of the city’s homes were built from 2000 on, and while they have fans, small ones are common. In either kind of house, we find out where your fan’s air actually goes and quote it before any plaster comes down.',
   commonIntro:
     'From the older blocks near Sixth Avenue to the buildings put up since 2000, the same few fan problems turn up for homeowners and landlords in Dayton.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Dayton',
-        body: 'Damp air that dead-ends in an attic or between studs doesn’t go anywhere useful. It sinks into insulation, swells the framing and grows mold without anyone noticing. Older houses in Dayton often got a fan that way, years after the bathroom was built. We take the duct to a hooded cap outdoors and tape every seam. Upstairs baths usually leave through the roof; a downstairs bath in a two-story house travels between the floor joists to a side or back wall. We choose a spot clear of windows and gutters, and off the street face when possible.',
+        body: 'Damp air that dead-ends in an attic or between studs doesn’t go anywhere useful. It sinks into insulation, swells the framing and grows mold without anyone noticing. Older houses in Dayton often got a fan vented that way, added years after the bathroom was built. We fix it by taking the duct to a hooded cap outdoors and taping every seam. Upstairs baths usually leave through the roof; a downstairs bath in a two-story house travels between the floor joists to a side or back wall. We choose a spot clear of windows and gutters, and off the street face when possible.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Dayton',
@@ -40,7 +40,7 @@ export const daytonKy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Exhaust Fans',
     whyParagraph:
-      'In Dayton, a licensed electrician measures the fan’s pull and finds the end of its duct before we suggest anything. Repairable fans stay. New ones go in wired and vented to code, at a price agreed beforehand.',
+      'In Dayton, a licensed electrician measures the fan’s pull and finds the end of its duct before we suggest anything, so a repairable fan stays in place, and a new one goes in wired and vented to code at a price agreed beforehand.',
     sharedFaqs: [
       {
         q: 'What does a bathroom fan repair cost in Dayton?',

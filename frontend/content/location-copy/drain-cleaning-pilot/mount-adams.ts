@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Up on the hill in Mount Adams, a stopped drain usually traces to one cast-iron stack serving a double or a small walk-up, its inner wall furred with kitchen fat and bathroom hair. Census figures set the typical build year at 1938, and roughly two of every three homes are rented, so a stoppage on the third floor can surface in the flat beneath. Building owners, landlords and associations hire us, while tenants alert management. Nobody owes anything until they have seen and accepted our flat price.',
   emergencyParagraph:
-    'In Mount Adams, wastewater welling out of a cellar drain or a ground-floor tub carries germs that hit infants and anyone with a fragile immune system hardest, and drywall drinks more of it each hour. Hold every flush. The Metropolitan Sewer District wants backups reported inside 48 hours, and we open most lines that same day, weekends included.',
+    'In Mount Adams, wastewater welling out of a cellar drain or a ground-floor tub carries germs that hit infants and anyone with a fragile immune system hardest, and drywall drinks more of it each hour. Hold every flush until the line is open, since each one adds to the backup. The Metropolitan Sewer District wants backups reported inside 48 hours, and we open most lines that same day, weekends included.',
   commonIntro:
     'In the doubles and stacked flats clinging to the slope in Mount Adams, these four signals mean a drain wants professional cleaning.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mount Adams',
-        body: 'Pour-in drain openers bore a slim hole through a stoppage and leave the rest glued to the pipe. In a stack shared by several flats, that liquid then settles at the low point and keeps eating iron that has already served close to a century. Mechanical cleaning lifts the buildup out entirely, so nothing caustic lingers to work on the stack.',
+        body: 'Pour-in drain openers bore a slim hole through a stoppage and leave the rest glued to the pipe, so the clog soon returns. In a stack shared by several apartments the harm goes further, because that liquid settles at the low point and keeps eating iron that has already served close to a century. Mechanical cleaning lifts the buildup out entirely, so the line opens fully and nothing caustic lingers to work on the stack.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Adams Choose Us for Drain Cleaning',

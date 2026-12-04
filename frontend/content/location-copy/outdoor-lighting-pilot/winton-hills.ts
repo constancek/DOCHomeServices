@@ -31,11 +31,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Winton Hills',
-        body: 'On a rental, the light belongs wherever tenants actually walk. Each entrance gets its own lamp, the steps and the rear path get covered, and a motion head watches the side gap so nobody returns to a pitch-black walkway. Lighting at entry points and darker areas improves visibility and helps deter unwanted activity. Every head tilts down, keeping glare off the house next door. The owner walks the lot with us, we settle placement together, then aim it after sundown. Most projects finish in one day.',
+        body: 'On a rental, the light belongs wherever tenants actually walk. Each entrance gets its own lamp, the steps and the rear path get covered, and a motion head watches the side gap so nobody returns to a pitch-black walkway, since lighting at entry points and darker areas improves visibility and helps deter unwanted activity. Every head tilts down, keeping glare off the house next door. The owner walks the lot with us and we settle placement together, then aim the heads after sundown. Most projects finish in one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Winton Hills',
-        body: 'Postwar doubles often feed both units from a single panel, so we measure the spare capacity before hanging more lamps and add a dedicated circuit when it runs short. Cable is outdoor-rated, splices are sealed against January lows near 23°F, per NOAA normals, and GFCI guards anything rain can reach. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file where required. Pricing comes first.',
+        body: 'Postwar doubles often feed both units from a single panel, so we measure the spare capacity before hanging more lamps and add a dedicated circuit when it runs short. Cable is outdoor-rated, splices are sealed against January lows near 23°F, per NOAA normals, and GFCI guards anything rain can reach. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file where required, with the price for all of it set before any work begins.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Winton Hills Choose Us for Outdoor Lighting',

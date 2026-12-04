@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'In Bridgetown, relighting mostly means houses put up in the decades after the war, off Bridgetown Road and the streets around it. Census figures set the median home at 1962, and roughly four in five homes are detached houses, almost all lived in by the owners. Houses of that generation usually rely on one overhead fixture per room, a corridor that never gets bright and a kitchen lit from a single point. We take down the fixture, let you see the wiring and quote before touching anything.',
+    'In Bridgetown, relighting mostly means houses put up in the decades after the war, off Bridgetown Road and the streets around it. Census figures set the median home at 1962, and roughly four in five homes are detached houses, almost all lived in by the owners. Houses of that generation usually rely on one overhead fixture per room, which leaves a corridor that never gets bright and a kitchen lit from a single point. Adding light to rooms like that starts at the existing fixture: we take it down, let you see the wiring and quote before touching anything.',
   commonIntro:
     'Across this part of Green Township, post-war houses rarely got a real lighting plan. Owners in Bridgetown tend to call about these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Bridgetown',
-        body: 'Post-war houses here mostly came with one overhead light per room, so our plan works through each space in turn. Kitchens get worktop and sink lighting, often a line of recessed cans along the counters. The front room gets general light plus accent light on a mantel, a picture wall or a reading chair. Bedrooms and baths get fixtures with the look you want, and any rec room, laundry or garage gets even coverage without black corners. Before ringing us about a dead light, try a fresh bulb, flip the switch and look in the panel for a tripped breaker.',
+        body: 'Post-war houses here mostly came with one overhead light per room, so our plan works through each space in turn. Kitchens get worktop and sink lighting, often a line of recessed cans along the counters. The front room gets general light plus accent light on a mantel, a picture wall or a reading chair. Bedrooms and baths get fixtures with the look you want, and any rec room, laundry or garage gets even coverage without black corners. A dark fixture isn’t always a wiring fault, so before ringing us, try a fresh bulb, flip the switch and look in the panel for a tripped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Bridgetown',
-        body: 'Plenty of post-war houses on these Green Township streets got ceiling cable with no safety ground, which keeps some fixtures off until one is added. Behind the wall plates, the neutral leg is usually absent too, so many Wi-Fi switches go back to the store. We sort out both, preferably while the new fixtures are still a shortlist. We hear how each room is lived in, draw the wiring, mount and test. If a room wants fresh cable or a dedicated circuit, its reason and price come before any work. Inspection Bureau, Inc. (IBI) issues electrical permits out here, and we take one out whenever a job requires it.',
+        body: 'Plenty of post-war houses on these Green Township streets got ceiling cable with no safety ground, which keeps some fixtures off until one is added. Behind the wall plates, the neutral leg is usually absent too, so many Wi-Fi switches go back to the store. We sort out both, preferably while the new fixtures are still a shortlist, so nothing gets bought that the wiring can’t run. After that we hear how each room is lived in, draw the wiring, mount and test. If a room wants fresh cable or a dedicated circuit, its reason and price come before any work. Inspection Bureau, Inc. (IBI) issues electrical permits out here, and we take one out whenever a job requires it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Bridgetown',

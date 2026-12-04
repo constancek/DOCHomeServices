@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who fixes an apartment that keeps losing power in East Westwood?',
-      a: 'The owner or management company. Put it in writing, keep a copy, and let them book us. Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping supplied electrical fixtures safe and working. We don’t take sides on leases; we test the circuits and report to whoever hired us.',
+      a: 'The owner or management company. Ohio’s ORC 5321.04 (A)(4) makes landlords responsible for keeping supplied electrical fixtures safe and working, so put the problem in writing, keep a copy, and let them book us. We don’t take sides on leases; we test the circuits and report what we find to whoever hired us.',
     },
     {
       q: 'Does an owner have to rewire every unit at once in East Westwood?',
@@ -31,7 +31,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in East Westwood',
-        body: 'Testing, unit by unit, sets the size of the job. A couple of failing runs, new kitchen lines, or grounding the two-slot outlets is limited work, and plenty of units need nothing more. Where original cable still runs the whole building, or aluminum or cloth wire keeps appearing, the owner also gets a full-building price with breakers replaced, loads evened out and a larger panel if the present one can’t take more circuits. Before calling, have the tenant press the reset on any tripped GFCI and check whether the breaker stays on.',
+        body: 'Before anyone calls, have the tenant press the reset on any tripped GFCI and check whether the breaker stays on, since a tripped device can pass for a wiring fault. After that, testing, unit by unit, sets the size of the job. A couple of failing runs, new kitchen lines, or grounding the two-slot outlets is limited work, and plenty of units need nothing more. Where original cable still runs the whole building, or aluminum or cloth wire keeps appearing, the owner also gets a full-building price with breakers replaced, loads evened out and a larger panel if the present one can’t take more circuits.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in East Westwood',

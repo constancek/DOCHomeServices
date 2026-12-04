@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Most emergency calls we take in Wetherington are about worn equipment rather than old pipe, like a tank water heater that rusts through and spills, or a braided hookup under a sink that lets go while nobody is home. Building around the golf club began in the early 1990s, and the Census median sits at 1998, so original tanks and valves are reaching the point where they quit together. Nearly every house is owner-lived. We contain the water, then you sign off on one flat number before any repair.',
+    'Most emergency calls we take in Wetherington are about worn equipment rather than old pipe, like a tank water heater that rusts through and spills, or a braided hookup under a sink that lets go while nobody is home. Building around the golf club began in the early 1990s, and the Census median sits at 1998, so original tanks and valves are reaching the point where they quit together. With nearly every house owner-lived, the call usually comes from the family standing in the water, and we contain it first, then you sign off on one flat number before any repair.',
   emergencyParagraph:
-    'Water working down through a finished ceiling spreads further each hour, and sewage near small children is a health risk from the first minute. A normal winter here brings about 100 freezing nights by NOAA’s count, and a line chilled against an outside wall can split. Most calls from Wetherington get a plumber that same day, Sundays too.',
+    'Water working down through a finished ceiling spreads further each hour, and sewage near small children is a health risk from the first minute. Cold weather brings its own calls, since a normal winter here brings about 100 freezing nights by NOAA’s count and a line chilled against an outside wall can split. Most calls from Wetherington get a plumber that same day, Sundays too.',
   commonIntro:
     'Owner-lived houses around the club, built from the 1990s on, tend to throw these four.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wetherington: LocationServiceCopy = {
     },
     {
       q: 'Which pipes freeze first in a newer house in Wetherington?',
-      a: 'Lines that run through an exterior wall, over a garage or out to a hose bib take the cold first, even in a house built in the 1990s. When one splits, we open the wall only where the break is, swap the damaged length and show you how to keep that spot warmer next January.',
+      a: 'Lines that run through an exterior wall, over a garage or out to a hose bib take the cold first, even in a house built in the 1990s, because they sit outside the heated part of the house. When one splits, we open the wall only where the break is, swap the damaged length and show you how to keep that spot warmer next January so it doesn’t happen again.',
     },
   ],
   overrides: {

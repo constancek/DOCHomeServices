@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'In Miamitown, whole-home surge protection is mostly an owner’s call. By Census figures, four out of five homes here are rented, most of them in buildings of five or more units, and the median dates to 1973, alongside a group of pre-1940 houses close to the Great Miami. Electricity heats most units, so a single surge can reach heaters across a whole building. Tenants can cover their own gear with plug-in strips. Owners get a panel check first, a straight answer on strips, and a set price.',
+    'In Miamitown, whole-home surge protection is mostly an owner’s call. By Census figures, four out of five homes here are rented, most of them in buildings of five or more units, and the median dates to 1973, alongside a group of pre-1940 houses close to the Great Miami. Electricity heats most units, so a single surge can reach heaters across a whole building, and a device at the panel is the owner’s way to cover all of them. Tenants can still protect their own gear with plug-in strips. Owners get a panel check first, a straight answer on strips, and a set price.',
   commonIntro:
     'With apartment buildings off Harrison Pike and older houses near Front Street, residents and owners report these signs.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Miamitown',
-        body: 'Each panel needs room for the device and the right position. A crowded or failing one gets fixed first, which can mean Electrical Panel Replacement, and the owner chooses. Installation meets code and the maker’s instructions, with a test after. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here. Ohio landlords must keep supplied electrical fixtures in good and safe working order under ORC 5321.04 (A)(4). We install surge protection, not leases.',
+        body: 'Each panel needs room for the device and the right position, so a crowded or failing one gets fixed first, which can mean Electrical Panel Replacement, and the owner chooses. Installation meets code and the maker’s instructions, with a test after, and Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here. For rentals, Ohio landlords must keep supplied electrical fixtures in good and safe working order under ORC 5321.04 (A)(4), so the owner arranges the work. We install surge protection, not leases.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'Will a panel surge protector save every appliance in an apartment?',
-        a: 'No. It catches the surge that comes in on the building’s service and would otherwise hit every unit. A spike from a heat pump compressor starting on the same circuit is harder for it, and cable or internet lines run outside its reach. Tenants’ strips still matter.',
+        a: 'No. It catches the surge that comes in on the building’s service and would otherwise hit every unit. A spike from a heat pump compressor starting on the same circuit is harder for it to stop, and cable or internet lines run outside its reach entirely, so tenants’ strips still matter in an apartment in Miamitown.',
       },
       {
         q: 'Can a landlord install a whole-home surge protector without an electrician?',

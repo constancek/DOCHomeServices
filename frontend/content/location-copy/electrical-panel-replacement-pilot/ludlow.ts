@@ -4,13 +4,13 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Three in five homes in Ludlow were built in 1939 or earlier, Census figures show. In houses that age, the original fuses or a modest panel put in a generation later often end up carrying central air, a dryer and a full kitchen they were never meant for. Our first step is opening the panel and checking the breakers, the conductors feeding them and the meter base. When one breaker or a loose lug is the fault, that’s the fix. Otherwise you agree the price before the panel comes out.',
   emergencyParagraph:
-    'If the Ohio has pushed water up to the panel, stay away from it. Call for a burnt smell, heat, buzzing, sparks, scorch marks, or a breaker that won’t hold after a reset. Switch that breaker off only if you’re dry and clear of heat. Smoke or fire means leave and call 911. Weekends included, most calls are same day.',
+    'If the Ohio has pushed water up to the panel, stay away from it. Otherwise, call us for a burnt smell, heat, buzzing, sparks, scorch marks, or a breaker that won’t hold after a reset, and switch that breaker off only if you’re dry and clear of heat. Smoke or fire means leave and call 911. Most calls are same day, weekends included.',
   commonIntro:
     'Most panels we open in Ludlow sit in basements of houses built before 1940, and they tend to show one of these:',
   localFaqs: [
     {
       q: 'Water got into our basement in Ludlow. Does the panel need replacing?',
-      a: 'Not always, but don’t turn anything back on until it’s checked. River water and silt corrode breakers and the bus bars, and the damage can hide. In April 2025, low-lying parts of the north end were under water. We inspect everything that got wet and price a repair or replacement.',
+      a: 'Not always, but don’t turn anything back on until it’s checked. River water and silt corrode breakers and the bus bars, and the damage can hide. Low-lying parts of the north end were under water in April 2025, and a panel that sat in water like that needs a full look before it carries power again. We inspect everything that got wet and price a repair or replacement.',
     },
     {
       q: 'Does a panel change need historic approval in Ludlow?',
@@ -29,7 +29,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Ludlow',
-        body: 'In Ludlow, the plain benefit is room. A panel built for present loads lets a house from the 1920s run central air, an electric dryer and a modern kitchen at once, or take a car charger later, without the lights blinking. Where fuses are still in service, breakers take their place, and nobody keeps spare fuses in a coffee can anymore. Every circuit gets written up on the door, so nobody guesses which breaker feeds the upstairs bath. Buyers notice. A home inspector looks at the panel in any sale, and a new one leaves little to haggle over.',
+        body: 'In Ludlow, the plain benefit is room. A panel built for present loads lets a house from the 1920s run central air, an electric dryer and a modern kitchen at once, or take a car charger later, without the lights blinking. Where fuses are still in service, breakers take their place, and nobody keeps spare fuses in a coffee can anymore. Every circuit gets written up on the door, so nobody guesses which breaker feeds the upstairs bath. That pays off when you sell, because a home inspector looks at the panel in any sale, and a new one leaves buyers little to haggle over.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Ludlow',
@@ -37,7 +37,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Ludlow',
-        body: 'Sizing starts with the house’s load today and whatever you’re planning, a charger or an addition say, rather than with the old panel’s size. A worn meter base or service line adds to the job, and we tell you before you commit. Duke Energy Kentucky disconnects power for the changeover and reconnects it once we’re done. The meter itself belongs to the utility, and our work runs from the meter base inward. Permit and inspection are on us.',
+        body: 'Sizing starts with the house’s load today and whatever you’re planning, a charger or an addition say, rather than with the old panel’s size. A worn meter base or service line adds to the job, and we tell you before you commit. On changeover day, Duke Energy Kentucky disconnects power and reconnects it once we’re done; the meter itself belongs to the utility, and our work runs from the meter base inward. The permit and inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I replace my own panel in Ludlow?',
-        a: 'Throwing your main breaker off still leaves current on the incoming conductors, since only the utility’s crew can stop what arrives through the meter. The swap also comes with a permit and an inspector’s sign-off. Hire someone licensed for it. Our office books that crew and files every form.',
+        a: 'Throwing your main breaker off still leaves current on the incoming conductors, since only the utility’s crew can stop what arrives through the meter. On top of that danger, the swap comes with a permit and an inspector’s sign-off, so hire someone licensed for it. Our office books that utility crew and files every form.',
       },
     ],
   },

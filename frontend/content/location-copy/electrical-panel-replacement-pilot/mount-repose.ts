@@ -33,15 +33,15 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Mount Repose',
-        body: 'More than eight in ten houses in Mount Repose are lived in by the people who own them, and those owners keep adding equipment. A new panel gives central air, an electric range, an EV charger, a hot tub or a heat pump breakers of their own, so the dryer stops cutting out when the air conditioner cycles. Any surviving fuses are retired. Labels go beside every breaker in plain words. Buyers ask about the electrical, and their home inspector photographs the panel, so a recent, inspected replacement is an easy line for them to read.',
+        body: 'More than eight in ten houses in Mount Repose are lived in by the people who own them, and those owners keep adding equipment. A new panel gives central air, an electric range, an EV charger, a hot tub or a heat pump breakers of their own, so the dryer stops cutting out when the air conditioner cycles. Along the way, any surviving fuses are retired and labels go beside every breaker in plain words. That pays off when you sell, because buyers ask about the electrical and their home inspector photographs the panel, so a recent, inspected replacement is an easy line for them to read.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mount Repose',
-        body: 'We let the test decide, not the house’s age. A failed breaker, a loose or overheated connection, or one faulty circuit is a repair, and the box stays in the wall. A fuse panel, a panel with no space for the circuits your plans call for, scorching, heat damage, or a model with no breakers left on the market means a replacement. Both prices come in writing and the choice is yours. Start by resetting the tripped breaker to see if it stays on. Then press reset on GFCI outlets near the sinks, in the garage and on the deck, because one tripped GFCI can kill several others.',
+        body: 'We let the test decide, not the house’s age. A failed breaker, a loose or overheated connection, or one faulty circuit is a repair, and the box stays in the wall. A fuse panel, a panel with no space for the circuits your plans call for, scorching, heat damage, or a model with no breakers left on the market means a replacement. Both prices come in writing and the choice is yours. Before you call, reset the tripped breaker to see if it stays on, then press reset on GFCI outlets near the sinks, in the garage and on the deck, because one tripped GFCI can kill several others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mount Repose',
-        body: 'Sizing comes from a load calculation of what the house uses today plus what’s planned, like a heat pump taking over from an oil furnace or a charger in the garage, never from the rating on the old panel. A tired meter base or a light service line adds to the scope. The utility disconnects and reconnects, and the county inspector signs off at the end.',
+        body: 'Sizing comes from a load calculation of what the house uses today plus what’s planned, like a heat pump taking over from an oil furnace or a charger in the garage, never from the rating on the old panel. That calculation can also show the job reaching past the panel, since a tired meter base or a light service line adds to the scope. Once the work is set, the utility disconnects and reconnects, and the county inspector signs off at the end.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Electrical Panel Replacement',

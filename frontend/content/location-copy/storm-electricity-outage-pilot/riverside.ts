@@ -33,7 +33,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Riverside',
-        body: 'Treat a wire lying across River Road, the rail line or a yard in Riverside as live. Keep far off, have the kids and the dog come in, and let any limb on it stay put; 911 and the utility should hear before an electrician. A generator earns its keep outdoors, nowhere near an open window, feeding the fridge by extension cord. Never connect it to the house wiring unless a transfer switch is installed, because power flowing out past the meter can kill a lineworker up a pole on US-50. If the main breaker clicks off again, stop. Report meter or mast damage early, then pick up branches.',
+        body: 'Treat a wire lying across River Road, the rail line or a yard in Riverside as live. Keep far off, have the kids and the dog come in, and let any limb on it stay put; 911 and the utility should hear before an electrician. If you run a generator while you wait, it earns its keep outdoors, nowhere near an open window, feeding the fridge by extension cord. Never connect it to the house wiring unless a transfer switch is installed, because power flowing out past the meter can kill a lineworker up a pole on US-50. If the main breaker clicks off again, stop resetting it. Report meter or mast damage early, then pick up branches.',
       },
       {
         title: 'Surge Damage After a Storm in Riverside',
@@ -42,7 +42,7 @@ export const riverside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Riverside Call Us After a Storm',
     whyParagraph:
-      'A storm-dark home or apartment building along River Road in Riverside is emergency work for our licensed electricians. Damage is photographed for the insurer, the mast, meter base or entrance cable rebuilt, the inspector met, and the price settled first.',
+      'A storm-dark home or apartment building along River Road in Riverside is emergency work for our licensed electricians. We photograph the damage for the insurer, rebuild the mast, meter base or entrance cable, meet the inspector, and settle the price with you before any of it starts.',
     sharedFaqs: [
       {
         q: 'Power is back along our street in Riverside, so why is our home still out?',
@@ -50,7 +50,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'What does an insurance adjuster expect from us after storm damage in Riverside?',
-        a: 'An adjuster usually wants pictures from before any repair and an invoice itemised line by line. Damage on the homeowner’s side belongs with your insurer, not the utility. We take those pictures as soon as we’re on site, and qualifying homeowners can use financing for the work.',
+        a: 'An adjuster usually wants pictures from before any repair and an invoice itemized line by line. Since damage on the homeowner’s side belongs with your insurer, not the utility, that record is what backs your claim, so we take those pictures as soon as we’re on site. Qualifying homeowners can also use financing for the work.',
       },
       {
         q: 'How soon after a storm can an electrician get to Riverside?',

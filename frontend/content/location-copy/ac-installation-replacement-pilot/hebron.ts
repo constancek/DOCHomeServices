@@ -33,11 +33,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Hebron',
-        body: 'Builders often chose equipment by square footage. We size the new system from the heat the house actually gains in a Cincinnati summer, room by room. An oversized AC short-cycles and leaves the air damp. The outdoor unit is matched to the indoor coil and the furnace or air handler, and ducts are checked for leaks, especially the runs to rooms over a garage. In an all-electric house, a heat pump is the usual like-for-like choice. We handle the county permit, set the pad level and recover the old refrigerant before hauling the unit away.',
+        body: 'Builders often chose equipment by square footage, but we size the new system from the heat the house actually gains in a Cincinnati summer, room by room. Getting the size right matters, because an oversized AC short-cycles and leaves the air damp. The outdoor unit is matched to the indoor coil and the furnace or air handler, and ducts are checked for leaks, especially the runs to rooms over a garage. In an all-electric house, a heat pump is the usual like-for-like choice. We handle the county permit, set the pad level and recover the old refrigerant before hauling the unit away.',
       },
       {
         title: 'Financing a New AC in Hebron',
-        body: 'A builder system rarely dies at a convenient moment. Our financing decides on credit instantly, and an approved balance can be paid down early without any charge. You approve the flat-rate price before we start, so a system that dies in a hot spell gets replaced now, without waiting on savings. That counts for heat pumps too, which in many houses here carry the heating in winter.',
+        body: 'A builder system rarely dies at a convenient moment, and when it goes in a hot spell, saving up for the replacement leaves the house warm for weeks. You approve the flat-rate price before we start, and our financing decides on credit instantly, so the system gets replaced now. An approved balance can be paid down early without any charge. That counts for heat pumps too, which in many houses here carry the heating in winter.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for AC Installation',
@@ -46,15 +46,15 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a new AC or heat pump cost in Hebron?',
-        a: 'You’ll see a flat, written figure ahead of any work. What changes it is how much cooling the house needs, heat pump or straight AC, how leaky the ducts are, any panel work, access, and whether an old system is coming out. Overtime isn’t charged, and financing is available.',
+        a: 'You’ll see a flat, written figure ahead of any work. That figure moves with how much cooling the house needs, heat pump or straight AC, how leaky the ducts are, any panel work, access, and whether an old system is coming out. Overtime isn’t charged, and financing is available.',
       },
       {
         q: 'In Hebron, is my AC still worth repairing?',
-        a: 'If it’s in good shape and one part failed, yes. A dead compressor, a leaking coil, repeat breakdowns or parts that are no longer made make replacement the better choice. Because a heat pump also heats, a failing one costs you in two seasons. We price both.',
+        a: 'If it’s in good shape and one part failed, yes. A dead compressor, a leaking coil, repeat breakdowns or parts that are no longer made make replacement the better choice. With a heat pump the math tilts faster, because it heats as well as cools, so a failing one costs you in two seasons instead of one. We price both so you can weigh them.',
       },
       {
         q: 'How fast can a new AC be installed in Hebron?',
-        a: 'Often, yes. A matching system sitting in our warehouse can usually be swapped in after your call and wrapped up by evening. Houses that need ductwork added take more time. Should the equipment need ordering, we lay out at the first visit what can be done meanwhile and the date it arrives.',
+        a: 'Often the same day. A matching system sitting in our warehouse can usually be swapped in after your call and wrapped up by evening, while houses that need ductwork added take more time. Should the equipment need ordering, we lay out at the first visit what can be done meanwhile and the date it arrives.',
       },
     ],
   },

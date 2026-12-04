@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'This page serves owners and landlords in Lower Price Hill, plus renters. The neighborhood sits in the valley at the foot of Price Hill, and Census figures give a median build year of 1938, with some houses dating to the 1850s. Corroding steel supply is likely anywhere it was never replaced. Over eight in ten homes are rented, many in two-family and small multi-unit buildings, so the owner makes the decision. Renters should tell management about leaks or rust. Owners get our inspection, then a price on paper.',
+    'This page serves owners and landlords in Lower Price Hill, plus renters. The neighborhood sits in the valley at the foot of Price Hill, and Census figures give a median build year of 1938, with some houses dating to the 1850s, so corroding steel supply is likely anywhere it was never replaced. Over eight in ten homes are rented, many in two-family and small multi-unit buildings, which puts the decision with the owner. Renters should tell management about leaks or rust, and owners get our inspection, then a price on paper.',
   commonIntro:
     'Owners of the old houses and small rental buildings in Lower Price Hill usually hear about the trouble in these forms.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Can you repipe a two-family house in Lower Price Hill with both units occupied?',
-      a: 'Yes. We take one unit at a time, keep the second household supplied while we join lines in the first, and warn everyone before each shutoff. The owner signs one estimate for the whole building, so the scope holds steady from start to finish.',
+      a: 'Yes. We take one unit at a time, keep the second household supplied while we join lines in the first, and warn everyone before each shutoff so nobody is caught mid-shower. The owner signs one estimate for the whole building, so the scope holds steady from start to finish.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Lower Price Hill',
-        body: 'Renters stay put. We work one room or one unit at a time and keep water available as much as possible, cutting it briefly while new lines connect. A typical repipe takes a few days to a week depending on home size. Owners get updates at each stage, tenants get advance notice of every shutoff, and each finished area is cleared before we move along.',
+        body: 'Renters stay put during the job, because we work one room or one unit at a time and keep water available as much as possible, cutting it only briefly while new lines connect. A typical repipe takes a few days to a week depending on home size. Owners get updates at each stage, tenants get advance notice of every shutoff, and each finished area is cleared before we move along.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Lower Price Hill Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What determines the cost of repiping in Lower Price Hill?',
-        a: 'Building size, the count of fixtures and units, and the chosen material set it. We give no phone quotes. After we inspect, the owner gets a written estimate to approve before any work. Financing is available for owners who prefer to spread out payment.',
+        a: 'Building size, the count of fixtures and units, and the chosen material set it, which is why we give no phone quotes. After we inspect, the owner gets a written estimate to approve before any work, and financing is available for owners who prefer to spread out payment.',
       },
     ],
   },

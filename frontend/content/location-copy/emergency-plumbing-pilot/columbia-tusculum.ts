@@ -4,7 +4,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
     'Storms set the pace for emergencies in Columbia-Tusculum. The neighborhood climbs from the flats where the Little Miami empties into the Ohio up into the Tusculum hills, and its lowest pocket has taken sewer backups and overland flooding together during a flash flood. By Census count about four in ten homes predate 1940, nearly all detached and mostly owner-occupied, so original supply pipe and cast-iron drains still surface. The water gets stopped first, and you sign off on a flat price before repair.',
   emergencyParagraph:
-    'If a storm drives sewage up a drain where children play, or a pipe gives out over a finished room, the harm compounds hourly. NOAA normals set about 100 freezing nights a year here. If you smell gas, leave and reach the gas utility or 911 from outdoors. A plumber gets to most of Columbia-Tusculum that day, Sundays too.',
+    'If a storm drives sewage up a drain where children play, or a pipe gives out over a finished room, the harm compounds hourly, and with NOAA normals setting about 100 freezing nights a year here, burst pipes are a regular winter risk. If you smell gas, leave and reach the gas utility or 911 from outdoors. A plumber gets to most of Columbia-Tusculum that day, Sundays too.',
   commonIntro:
     'From the flats to the hilltops, these are the calls we get most in Columbia-Tusculum.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Columbia-Tusculum',
-        body: 'Storm backups are what set this neighborhood apart. In a flash flood the sewer can fill to the brim and shove wastewater up through the lowest drain, tub or toilet, which is exactly what houses in the low pocket have lived through. We clear what can be cleared, stop the flow and lay out the permanent repair. Other calls cover toilets running over, clusters of drains backing up, a heater leaking or out of hot water, and pressure suddenly falling away. Heaters can be repaired or replaced the same day. Safety comes first, the lasting fix second.',
+        body: 'Storm backups are what set this neighborhood apart. In a flash flood the sewer can fill to the brim and shove wastewater up through the lowest drain, tub or toilet, which is exactly what houses in the low pocket have lived through. We clear what can be cleared, stop the flow and lay out the permanent repair. Other calls cover toilets running over, clusters of drains backing up, a heater leaking or out of hot water, and pressure suddenly falling away, and a heater can be repaired or replaced the same day. On every one of these calls, safety comes first and the lasting fix second.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Columbia-Tusculum',
-        body: 'Close the main water valve, generally found where the service line enters the house. If sewage is climbing, use no fixtures whatsoever, since each flush feeds it. Hold children and pets well back, and never wade through standing water near outlets or appliances. Carry belongings upstairs if there’s time. A plumber will be on the way while we talk it through with you.',
+        body: 'While a plumber is on the way, we talk you through the first steps on the phone. Close the main water valve, generally found where the service line enters the house. If sewage is climbing, use no fixtures whatsoever, since each flush feeds it. Hold children and pets well back, and never wade through standing water near outlets or appliances. If there’s time, carry belongings upstairs, out of reach of the water.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Call Us for Emergency Plumbing',

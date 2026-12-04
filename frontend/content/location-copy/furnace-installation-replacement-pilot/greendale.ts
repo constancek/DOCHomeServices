@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'In Greendale, nearly every furnace we replace burns gas. Census figures show 87.4% of homes heat with it, and the median house dates from 1958, so the furnace usually sits downstairs on ducts cut for an earlier unit, sharing a brick flue with the water heater. A high-efficiency model needs its own PVC vent out the wall and a drain, and the chimney may then need a liner for the water heater. We hand you the price before starting and tell you if a repair will do.',
   emergencyParagraph:
-    'January lows near 23F are too cold for infants, aging parents or anyone ill. With a gas odor, step outside without touching switches and phone the gas company. A carbon monoxide alarm sends everybody outside. A dead furnace or cracked heat exchanger gets swapped same day on most calls when stocked, weekends too. Otherwise we’ll say what today brings.',
+    'January lows near 23F are too cold for infants, aging parents or anyone ill to wait out. If you smell gas, step outside without touching switches and phone the gas company, and if a carbon monoxide alarm sounds, everybody goes outside. A dead furnace or cracked heat exchanger gets swapped same day on most calls when stocked, weekends too, and otherwise we’ll say what today brings.',
   commonIntro:
     'Greendale is mostly 1940s to 1970s houses on gas, and these signs say the furnace is due:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greendale: LocationServiceCopy = {
     },
     {
       q: 'What should I do with a furnace that got wet in a flood in Greendale?',
-      a: 'Leave it off. Once water has touched the gas valve, burners or control board, the safe answer is a new furnace. Greendale’s own permit form asks about flood plain parcels, so some lots here do take water. When we install the replacement, we can raise it on a stand above the floor.',
+      a: 'Leave it off. Once water has touched the gas valve, burners or control board, the safe answer is a new furnace. Some lots here do take water, which is why Greendale’s own permit form asks about flood plain parcels, so when we install the replacement, we can raise it on a stand above the floor.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Greendale, and When a Repair Will Do',
-        body: 'A house from 1958 can easily hold a furnace bought during the last decade, so we judge the equipment. One tired part on a younger furnace, say an igniter, flame sensor, pressure switch, blower motor or control board, means a repair, and that’s our recommendation. A heat exchanger that has cracked can leak carbon monoxide; that furnace stays shut down and gets replaced. Service calls every winter, parts nobody stocks and back bedrooms that won’t warm also tip things toward new. Some owners on Ridge Avenue and elsewhere replace in autumn instead of chancing January. Both quotes go on the table.',
+        body: 'A house from 1958 can easily hold a furnace bought during the last decade, so we judge the equipment, not the house. One tired part on a younger furnace, say an igniter, flame sensor, pressure switch, blower motor or control board, means a repair, and that’s our recommendation. A cracked heat exchanger is a different matter, because it can leak carbon monoxide; that furnace stays shut down and gets replaced. Service calls every winter, parts nobody stocks and back bedrooms that won’t warm also tip things toward new, even when nothing is dangerous. Some owners on Ridge Avenue and elsewhere replace in autumn instead of chancing a breakdown in January. Whichever way it leans, both quotes go on the table.',
       },
       {
         title: 'Choosing the Right New Furnace in Greendale',

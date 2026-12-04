@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Most North Avondale AC calls are in big old houses that were built for heat alone. Census figures put 64.8% of homes here before 1940, and gas heats most of them, so central air is usually a coil stacked on the furnace, fed by ducts nobody planned for cooling, and the top floors fall behind first. A good share of homes sit in larger apartment buildings, where staff make the call. Replacements go through Cincinnati’s Buildings & Inspections department. We name the fault and quote it before touching anything.',
+    'Most AC calls in North Avondale come from big old houses that were built for heat alone. Census figures put 64.8% of homes here before 1940, and gas heats most of them, so central air is usually a coil stacked on the furnace, fed by ducts nobody planned for cooling, which is why the top floors fall behind first. A good share of homes sit in larger apartment buildings, and there the building staff make the call. When a system needs replacing, the work goes through Cincinnati’s Buildings & Inspections department. Whatever the setup, we name the fault and quote it before touching anything.',
   emergencyParagraph:
-    'The National Weather Service counts roughly 21 Cincinnati days a year reaching 90 degrees. Third floors in North Avondale’s big pre-1940 houses hold that heat, and people in its large apartment buildings depend on staff to report an outage. We fix furnace coils, heat pumps and apartment air handlers, typically on the day you reach us, Saturday and Sunday too.',
+    'The National Weather Service counts roughly 21 Cincinnati days a year reaching 90 degrees. On those days the third floors in North Avondale’s big pre-1940 houses hold that heat, while people in its large apartment buildings depend on staff to report an outage before anyone comes. Whichever you live in, we fix furnace coils, heat pumps and apartment air handlers, typically on the day you reach us, Saturday and Sunday too.',
   commonIntro:
     'Most North Avondale homes predate 1940, and a sizable share sit in larger apartment buildings. These AC faults come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northAvondale: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in North Avondale. Can I call you about the AC?',
-      a: 'Report it to building management or your landlord first, in writing. Ohio law (ORC 5321.04) requires landlords to keep the appliances they supply in good and safe working order. In the bigger buildings, staff usually book us and let us in. We fix air conditioners, not leases, and the owner approves the price.',
+      a: 'Report it to building management or your landlord first, in writing, because Ohio law (ORC 5321.04) requires landlords to keep the appliances they supply in good and safe working order. In the bigger buildings, staff usually book us and let us in, so the request runs through them. We fix air conditioners, not leases, and the owner approves the price.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of warm-house complaints end before anyone drives over. Slide in a new filter, confirm the thermostat says cool, and flip a tripped breaker back on one time. Cold air coming back means you can skip the appointment. In a tall North Avondale house, also open the upstairs registers, because closing too many chokes airflow across the coil and can freeze it. Book a technician once frost coats the outdoor copper line, or the condenser buzzes with a motionless fan blade. We locate the cause, show it to you and quote a flat figure. Nothing proceeds without your yes, and we read the vent temperature when finished.',
+        body: 'Plenty of warm-house complaints end before anyone drives over. Slide in a new filter, confirm the thermostat says cool, and flip a tripped breaker back on one time, and if cold air comes back, you can skip the appointment. In a tall house in North Avondale, also open the upstairs registers, because closing too many chokes airflow across the coil and can freeze it. Book a technician once frost coats the outdoor copper line, or the condenser buzzes with a motionless fan blade. On that visit we locate the cause, show it to you and quote a flat figure, nothing proceeds without your yes, and we read the vent temperature when finished to confirm the cooling is back.',
       },
       {
         title: 'Repair or Replace the AC in a Pre-1940 Home in North Avondale?',
-        body: 'Your condenser is probably decades younger than your house, so judge it on its own label. Younger than about 12 years, a lone bad capacitor or fan motor is worth fixing. Past that age, a locked-up compressor or a coil leaking refrigerant usually tips the math toward new equipment. Pre-1940 homes deserve a duct measurement before anyone picks a tonnage, since many runs were sized for a furnace with no cooling in mind. Inside the historic district, agree on condenser placement with the city before buying. Meanwhile, a dirty outdoor coil stretches each cycle, and Duke Energy Ohio charges for every extra minute.',
+        body: 'Your condenser is probably decades younger than your house, so judge it on its own label. Younger than about 12 years, a lone bad capacitor or fan motor is worth fixing. Past that age, a locked-up compressor or a coil leaking refrigerant usually tips the math toward new equipment. Pre-1940 homes deserve a duct measurement before anyone picks a tonnage, since many runs were sized for a furnace with no cooling in mind. Inside the historic district, agree on condenser placement with the city before buying. Whichever way you go, keep the outdoor coil clean in the meantime: a dirty one stretches each cycle, and Duke Energy Ohio charges for every extra minute.',
       },
     ],
     whyTitle: 'Why North Avondale Homeowners Call Us',
@@ -46,7 +46,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'Is it better to fix or replace an aging AC in North Avondale?',
-        a: 'Keep a younger unit when a single component quits. Retire it once the compressor dies or service calls pile up each summer. In a pre-1940 house, get the ducts measured so the replacement isn’t oversized, and inside the historic district, we clear placement with the city before ordering a condenser.',
+        a: 'Keep a younger unit when a single component quits, since one part costs far less than a new system. Retire it once the compressor dies or service calls pile up each summer. If you do replace it in a pre-1940 house, get the ducts measured so the replacement isn’t oversized, and inside the historic district, we clear placement with the city before ordering a condenser.',
       },
       {
         q: 'What makes a North Avondale AC blow warm air?',

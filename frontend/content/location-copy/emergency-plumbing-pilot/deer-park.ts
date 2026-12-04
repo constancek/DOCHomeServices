@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Deer Park has older houses than most suburbs around it, and its emergencies show it: a threaded joint that rusts clean through, a shutoff that won’t turn, or taps that simply go quiet. Census numbers date the middle house to 1947, nearly a third went up before 1940, and roughly three quarters are owner-lived. Original galvanized supply and cast-iron waste lines survive in some of them. Our crew stops the flow, traces the culprit and writes down one price for you to approve.',
   emergencyParagraph:
-    'Raw sewage seeping toward where your kids play, or a ruptured line soaking a finished room, grows costlier by the hour. Tired outer-wall pipe gives way below freezing. If you smell gas, herd everyone outdoors and ring the gas utility or 911 from the yard. Most addresses here get a plumber before dark, weekends too.',
+    'Raw sewage seeping toward where your kids play, or a ruptured line soaking a finished room, grows costlier by the hour, and tired pipe in an outer wall is the kind that gives way below freezing. If you smell gas, herd everyone outdoors and ring the gas utility or 911 from the yard. Most addresses in Deer Park get a plumber before dark, weekends too.',
   commonIntro:
     'Deer Park is mostly detached houses from the 1940s and 1950s, many older still, and these four emergencies keep turning up in them:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Deer Park',
-        body: 'Cast-iron waste pipe from the 1940s scales up inside and eventually cracks, which is how sewage ends up in a bathtub. We auger the line open, and if it has clogged before, we feed a camera down to see the break. When the kitchen sink, tub and toilet all back up together, the trouble is the main, so give every fixture a rest. Heaters seeping at the base or gone cold get fixed, swapped or newly fitted, tank or tankless, the same visit when we can. Runaway toilets and house-wide pressure loss follow that order too, damage stopped, then a proper repair.',
+        body: 'Cast-iron waste pipe from the 1940s scales up inside and eventually cracks, which is how sewage ends up in a bathtub. We auger the line open, and if it has clogged before, we feed a camera down to see the break. When the kitchen sink, tub and toilet all back up together, the trouble is the main, so give every fixture a rest until it’s cleared. Heaters seeping at the base or gone cold get fixed, swapped or newly fitted, tank or tankless, the same visit when we can. Runaway toilets and house-wide pressure loss are handled in the same order as everything else, damage stopped first, then a proper repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Deer Park',
-        body: 'In most houses in Deer Park, look for the main valve beside the meter, where the supply pipe pokes through the foundation. If an old gate valve refuses to move, don’t lean on it, and close the little valve feeding the leaking fixture instead. Nobody flushes or runs a tap. Get boxes and rugs onto higher ground, and keep kids and pets away from anything that backed up. We can coach you over the phone.',
+        body: 'In most houses in Deer Park, the main valve sits beside the meter, where the supply pipe pokes through the foundation. If an old gate valve there refuses to move, don’t lean on it; close the little valve feeding the leaking fixture instead. Until the water is off, nobody flushes or runs a tap. While you wait, get boxes and rugs onto higher ground and keep kids and pets away from anything that backed up, and we can coach you through each step over the phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Call Us for Emergency Plumbing',

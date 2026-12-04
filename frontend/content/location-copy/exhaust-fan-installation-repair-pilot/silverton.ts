@@ -8,7 +8,7 @@ export const silverton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who repairs a broken bathroom fan in a rented unit in Silverton?',
-      a: 'That falls to the landlord, so send the owner a written note. Under ORC 5321.04, an Ohio landlord answers for supplied fixtures, the bathroom fan too, staying in good and safe working order. Lease terms aren’t ours to settle, but the fan is, once the owner sets up the visit.',
+      a: 'The landlord handles it, so send the owner a written note describing the problem. Under ORC 5321.04, an Ohio landlord is responsible for keeping the fixtures they supplied, the bathroom fan included, in good and safe working order, and a written note gives you both a record of the request. Lease terms aren’t ours to settle, but the fan is, and we repair it once the owner sets up the visit.',
     },
     {
       q: 'On a narrow lot in Silverton, can a bathroom fan vent out the side wall?',
@@ -35,12 +35,12 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Silverton',
-        body: 'One pot of chili can fog a compact kitchen with steam, heat and grease, and in the older houses in Silverton that greasy film lands on cabinet tops within the week. Plenty of these kitchens never got a fan that vents outside. We repair kitchen exhaust fans, replace burned-out ones and send the air outdoors. A kitchen that breathes is cooler to cook in and easier to wipe down, in a house or an apartment.',
+        body: 'One pot of chili can fog a compact kitchen with steam, heat and grease, and in the older houses in Silverton that greasy film lands on cabinet tops within the week, often because the kitchen never got a fan that vents outside. We repair kitchen exhaust fans, replace burned-out ones and send the air outdoors where it belongs. A kitchen that breathes is cooler to cook in and easier to wipe down, in a house or an apartment.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Exhaust Fans',
     whyParagraph:
-      'The licensed electrician who shows up tests the draw and traces the vent before saying a word about fixes. Saving your fan is plan A. New fans are wired and vented to code, at a price settled up front.',
+      'The licensed electrician who shows up tests the draw and traces the vent before saying a word about fixes, because the first aim is saving the fan you have. When a new one is needed, it is wired and vented to code at a price settled up front.',
     sharedFaqs: [
       {
         q: 'How is exhaust fan work priced in Silverton?',

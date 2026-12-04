@@ -35,7 +35,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Bromley',
-        body: 'In Bromley, nearly every lot ends up on low voltage, with a 12-volt transformer turning house current into something safe to bury in a riverbank garden. Heads at full household voltage mean bigger electrical work, and an added circuit usually needs a permit, which we arrange where it applies. Heads and footage decide the bill. On ground this close to the Ohio, watertight splices and soil-rated cable matter most, with the transformer on a GFCI outlet set high.',
+        body: 'In Bromley, nearly every lot ends up on low voltage, with a 12-volt transformer turning house current into something safe to bury in a riverbank garden. Heads at full household voltage mean bigger electrical work, and an added circuit usually needs a permit, which we arrange where it applies. On either system, the bill comes down to how many heads go in and how much footage the cable runs. On ground this close to the Ohio, keeping water out matters most, so splices are watertight, the cable is soil-rated and the transformer sits high on a GFCI outlet.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'What helps landscape lighting survive winter and wet ground in Bromley?',
-        a: 'The region logs roughly 100 freezing nights a year (NOAA), and soil near the Ohio stays damp. A twist-on connector corrodes fast in that ground. We use sealed splices, burial-rated cable and a transformer with spare capacity, mounted where snow and standing water can’t reach it.',
+        a: 'The region logs roughly 100 freezing nights a year (NOAA), and soil near the Ohio stays damp, which is hard on any buried connection. A twist-on connector corrodes fast in that ground, so we use sealed splices and burial-rated cable instead, with a transformer that has spare capacity, mounted where snow and standing water can’t reach it.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'A typical Fort Mitchell heating call is a gas furnace in a house built between the 1940s and the 1970s, and Census figures say that era covers more than half the city. A furnace in a house that age is almost never the original, so we go by the furnace’s own date, not the house’s. Electric heat runs in 36.8% of homes, which brings electric furnaces and heat pumps into the mix, especially in apartments. We test, track down the fault and quote the repair before we touch it.',
+    'A typical heating call in Fort Mitchell is a gas furnace in a house built between the 1940s and the 1970s, and Census figures say that era covers more than half the city. A furnace in a house that age is almost never the original, so we go by the furnace’s own date, not the house’s. Electric heat runs in 36.8% of homes, which brings electric furnaces and heat pumps into the mix, especially in apartments. Whatever the equipment, we test, track down the fault and quote the repair before we touch it.',
   emergencyParagraph:
-    'Heat failures land hardest on babies, elderly relatives and anyone ill in the house. NOAA records at CVG log roughly 100 nights a year where the low reaches 32 degrees, and an unheated house invites frozen pipes. Fort Mitchell calls for gas furnaces, electric furnaces and heat pumps usually get a same-day visit, weekends included.',
+    'Heat failures land hardest on babies, elderly relatives and anyone ill in the house. NOAA records at CVG log roughly 100 nights a year where the low reaches 32 degrees, and on those nights an unheated house also invites frozen pipes. Calls in Fort Mitchell for gas furnaces, electric furnaces and heat pumps usually get a same-day visit, weekends included.',
   commonIntro:
     'Fort Mitchell is a mix of mid-century houses and apartment buildings, mostly on gas heat with plenty of electric. These are the furnace calls we get most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Go through the easy list before calling. Thermostat set to heat and holding fresh batteries, furnace switch flipped up, breaker reset, filter replaced if dusty, and the furnace door pushed snug, because a loose door can keep the burner from firing. If that fixes it, save the service call. Fort Mitchell tenants should let the landlord know first, since owners usually decide on repairs; leases aren’t our department, furnaces are. A gas odor means getting out with switches untouched and ringing the gas utility from the sidewalk. If the carbon monoxide alarm sounds, clear the house of people first.',
+        body: 'Go through the easy list before calling. Make sure the thermostat is set to heat and has fresh batteries, the furnace switch is flipped up, the breaker is reset, the filter is replaced if dusty, and the furnace door is pushed snug, because a loose door can keep the burner from firing. If that fixes it, save the service call. Tenants in Fort Mitchell should let the landlord know first, since owners usually decide on repairs; leases aren’t our department, furnaces are. A gas odor means getting out with switches untouched and ringing the gas utility from the sidewalk, and if the carbon monoxide alarm sounds, clear the house of people first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Fort Mitchell?',
-        body: 'The furnace’s own date matters, not the deed’s. A 1960 Fort Mitchell ranch might be onto its third furnace, and when that unit is fairly young, a worn igniter, bad pressure switch or failed blower motor deserves the money. A cracked heat exchanger ends that discussion: carbon monoxide can seep from the crack into bedrooms and living rooms, so the furnace gets switched off and we price a replacement, permit filing included. On electric heat, a Duke Energy Kentucky statement climbing while the weather holds steady usually means backup heat kicks on too often.',
+        body: 'The furnace’s own date matters, not the deed’s. A 1960 ranch in Fort Mitchell might be onto its third furnace, and when that unit is fairly young, a worn igniter, bad pressure switch or failed blower motor deserves the money. A cracked heat exchanger ends that discussion: carbon monoxide can seep from the crack into bedrooms and living rooms, so the furnace gets switched off and we price a replacement, permit filing included. Homes on electric heat give a different warning, where a Duke Energy Kentucky statement climbing while the weather holds steady usually means backup heat kicks on too often.',
       },
     ],
     whyTitle: 'Why Fort Mitchell Homeowners and Landlords Call Us for Heating',
@@ -42,7 +42,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Fort Mitchell?',
-        a: 'It turns on the part, and testing tells us which. Swapping an igniter is quick. A failed blower motor or heat pump fault takes longer. The flat price arrives before work starts, and a Saturday night call is priced like a Wednesday afternoon.',
+        a: 'It turns on the part, and testing tells us which one failed. Swapping an igniter is quick, while a failed blower motor or heat pump fault takes longer. Either way the flat price arrives before work starts, and a Saturday night call is priced like a Wednesday afternoon.',
       },
       {
         q: 'Is my Fort Mitchell furnace worth repairing?',
@@ -50,7 +50,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Why is my Fort Mitchell furnace blowing cold air?',
-        a: 'Look at the thermostat: heat mode, and the fan on auto instead of on. A dust-choked filter lets a gas furnace run hot until its limit switch cuts the flame, while the blower carries on circulating room air. With a heat pump, a sticking reversing valve or low refrigerant is the usual cause.',
+        a: 'Start with the thermostat: it should be on heat, with the fan on auto instead of on, since a fan set to on keeps moving room air between cycles. If that’s right, a dust-choked filter is the next suspect, because it lets a gas furnace run hot until its limit switch cuts the flame while the blower carries on circulating room air. With a heat pump, a sticking reversing valve or low refrigerant is the usual cause.',
       },
     ],
   },

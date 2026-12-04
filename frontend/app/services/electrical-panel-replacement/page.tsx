@@ -93,26 +93,29 @@ export default function ElectricalPanelReplacementPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Panel replacement across {site.serviceArea} is mostly about age and load. Most panels last
             25 to 40 years, and some houses still run on fuses or on a breaker panel sized before
-            central air and EV chargers. We check the amperage, the wiring feeding each breaker and
-            whether the meter base needs work too, since that changes the scope. Some only need a new
-            breaker or a tightened connection, and we will say so. The quote is written and fixed before
-            the old panel comes out.
+            central air and EV chargers, so the panel is often older and smaller than what the house
+            now asks of it. To size the job, we check the amperage, the wiring feeding each breaker and
+            whether the meter base needs work too, since that changes the scope. That same check
+            sometimes shows the panel itself is fine: some only need a new breaker or a tightened
+            connection, and we will say so. When a replacement is the answer, the quote is written and
+            fixed before the old panel comes out.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Electrical Panel Replacement
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Your electrical panel is the heart of your home’s electrical system. It distributes power to
-            every circuit and protects your home when something goes wrong. When a panel is outdated or
-            undersized, it can no longer keep up.
+            Your electrical panel is the heart of your home’s electrical system: it distributes
+            power to every circuit and protects your home when something goes wrong. When a
+            panel is outdated or undersized, it can no longer keep up with what the house asks
+            of it.
           </p>
         </MainWithSidebar>
       </section>
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/panel-signs.webp)' }} role="img" aria-label="Open electrical breaker panel" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/panel-signs.webp)' }} role="img" aria-label="Open electrical breaker panel" />
           <div>
             <h2 className="section-title">
               Signs Your Electrical Panel Needs Replacing
@@ -130,8 +133,9 @@ export default function ElectricalPanelReplacementPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              If you’re seeing any of these signs, don’t wait for things to get worse. Replacing your
-              panel sooner rather than later can save you from bigger headaches down the road.
+              If you’re seeing any of these signs, don’t wait for things to get worse. Overheating
+              wires and overloaded circuits do not settle down on their own, so replacing your panel sooner
+              rather than later can save you from bigger headaches down the road.
             </p>
             <p className="mt-3 text-sm font-bold uppercase tracking-wide text-white">
               Your Local &amp; Trusted Electrical Panel Service Pros
@@ -147,22 +151,27 @@ export default function ElectricalPanelReplacementPage() {
               Benefits of an Electrical Panel Upgrade
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              An upgrade comes with real advantages. If your home still relies on an outdated panel or an
-              old fuse box, switching to a new electrical panel improves both safety and performance.
+              An upgrade comes with real advantages for the whole house, since every circuit
+              runs through the panel. If your home still relies on an outdated panel or an old
+              fuse box, switching to a new electrical panel improves both safety and
+              performance.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              First, an upgrade makes sure your home can safely handle the increased electrical load of
-              modern appliances. Many older homes weren’t built to support today’s energy needs. Upgrading
-              lets you add new appliances and devices without worrying about tripping breakers or
-              overloading circuits.
+              First, an upgrade makes sure your home can safely handle the increased electrical
+              load of modern appliances. Many older homes weren’t built to support today’s
+              energy needs, so their panels run close to the limit once a modern kitchen,
+              laundry and electronics are all drawing at the same time. Upgrading gives you the
+              headroom to add new appliances and devices without worrying about tripping
+              breakers or overloading circuits.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              Second, a new panel can increase the value of your home and is a selling point for buyers.
-              When your electrical system is safer, you’ll also experience fewer problems down the line,
-              saving you time and money on repairs.
+              Second, a new panel pays off beyond daily use. It can increase the value of your
+              home and gives buyers one less thing to worry about, so it works as a selling point.
+              Because the electrical system is safer, you’ll also run into fewer problems while you
+              live there, saving you time and money on repairs.
             </p>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Electrician reviewing a panel upgrade plan" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Electrician reviewing a panel upgrade plan" />
         </div>
       </section>
 
@@ -184,20 +193,24 @@ export default function ElectricalPanelReplacementPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Electrical Panel Replacement in {site.serviceArea}</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Living in {site.serviceArea} means you’ve got access to expert electrical services right in
-            your area. Whether you need a panel replacement or an upgrade, {site.name} is ready to help.
+            Living in {site.serviceArea} means a licensed electrician is close by when your
+            panel starts giving trouble. Whether the panel needs replacing outright or an
+            upgrade to carry more circuits, {site.name} is ready to look at what you have and
+            tell you which job it is.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We specialize in helping homeowners upgrade their breaker panels with minimal disruption to
-            daily life. Our technicians are skilled, friendly, and focused on making the process as smooth
-            as possible for you and your family.
+            We help homeowners upgrade their breaker panels with minimal disruption to daily
+            life. The technicians who do the work are skilled and friendly, and they aim to make
+            the process as smooth as possible for you and your family while the new panel goes
+            in.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">Electrical Panel Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            If a full replacement isn’t necessary, panel repair may be the right option. Often, smaller
-            issues can be resolved without replacing the entire panel. Replacing individual breakers,
-            fixing wiring, or addressing a specific fault might be enough to restore your system.
+            If a full replacement isn’t necessary, panel repair may be the right option. A panel that
+            is the right size for the house but has one worn breaker, a damaged wire or a specific
+            fault doesn’t need to come out of the wall. Replacing the individual breaker, fixing the
+            wiring or addressing that one fault is often enough to restore your system.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             When your power is out or your breakers keep tripping, you want things fixed fast. We inspect
@@ -226,20 +239,22 @@ export default function ElectricalPanelReplacementPage() {
 
           <h2 className="mt-12 section-title text-brand-700">Upgrade Your Electrical Panel Today</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Scheduling a panel upgrade across {site.serviceArea} has never been easier. An upgraded panel
-            gives you peace of mind that your electrical system is safe, efficient, and ready for today’s
-            technology.
+            Scheduling a panel upgrade across {site.serviceArea} starts with one call. A new
+            panel takes the worry out of the old one, the tripping breakers and the warm cover,
+            and leaves you with an electrical system that is safe and efficient, with room for
+            today’s technology.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We guide you through the entire process, from the initial consultation to the final
-            installation, making sure everything runs smoothly.
+            After that call, we guide you through the entire process, from the initial consultation
+            where we size the panel to the final installation and inspection, making
+            sure everything runs smoothly.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Panel Replacement</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A new panel should be sized to what your home actually draws, not just matched to the
-            old one. {site.name} electricians pull the permit, the work passes final inspection, and
-            you approve an upfront price before anything starts.
+            old one, because the old one is often the reason breakers keep tripping. {site.name} electricians handle the paperwork that goes with that sizing: we pull the permit, the
+            work passes final inspection, and you approve an upfront price before anything starts.
           </p>
 
         </div>
@@ -265,8 +280,8 @@ export default function ElectricalPanelReplacementPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Panel Replacement Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Worried about an aging panel? {site.name} replaces and repairs electrical panels across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If an aging panel has you worried, {site.name} replaces and repairs electrical panels across{' '}
+              {site.serviceArea}. Call now or request an estimate and we will tell you which of the two your panel needs.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

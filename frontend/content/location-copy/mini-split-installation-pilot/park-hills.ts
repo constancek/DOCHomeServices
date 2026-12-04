@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Developers started on Park Hills in 1926, beside Devou Park, and the typical house dates from 1953, going by Census figures. Some 31.4% predate 1940. Those prewar and postwar homes tend toward plaster, low attics and stairways that leave nowhere to hide a duct, which is exactly the gap a ductless head fills. Houses from the 2000s bring us bonus rooms over garages. Apartment owners make their own call. Expect a written figure ahead of any drilling, and an honest no if ductless won’t help.',
+    'Developers started on Park Hills in 1926, beside Devou Park, and the typical house dates from 1953, going by Census figures, with some 31.4% predating 1940. Those prewar and postwar homes tend toward plaster, low attics and stairways that leave nowhere to hide a duct, which is exactly the gap a ductless head fills. Houses from the 2000s bring us a different job, usually bonus rooms over garages. In apartments, the owner makes the call. Expect a written figure ahead of any drilling, and an honest no if ductless won’t help.',
   commonIntro:
     'Around the older streets and newer builds of Park Hills, ductless quotes usually trace back to one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Park Hills',
-        body: 'Count the rooms first. A lone bedroom gets a single-zone system, meaning one wall head and one condenser; three bedrooms can hang off a single condenser as multi-zone. Each room is sized for the heat it soaks up through a Cincinnati summer, and an oversized head runs in spurts that leave the air damp. We set heads high where curtains won’t smother them. On a sloping lot in Park Hills, a wall bracket often beats a poured pad. A small hole and a painted cover handle the line set and drain. Each system needs its own circuit, and if the service needs upgrading, Duke Energy Kentucky gets involved.',
+        body: 'Count the rooms first. A lone bedroom gets a single-zone system, meaning one wall head and one condenser, while three bedrooms can hang off a single condenser as multi-zone. Each room is sized for the heat it soaks up through a Cincinnati summer, because an oversized head runs in spurts that leave the air damp. We set heads high where curtains won’t smother them, and outside, on a sloping lot in Park Hills, a wall bracket for the condenser often beats a poured pad. Between the two, a small hole and a painted cover handle the line set and drain. Each system needs its own circuit, and if the service needs upgrading, Duke Energy Kentucky gets involved.',
       },
       {
         title: 'Financing a Mini-Split in Park Hills',
@@ -44,7 +44,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you put a price on a mini-split in Park Hills?',
-        a: 'We look the house over and give one flat rate, which you okay before any work. A single head for one bedroom is the lightest job; each extra zone, a long line run across a sloped yard, new wiring or a bracket instead of a pad adds to it. Financing is offered.',
+        a: 'We look the house over and give one flat rate, which you okay before any work. A single head for one bedroom is the lightest job, and each extra zone, a long line run across a sloped yard, new wiring or a bracket instead of a pad adds to it. If that total is more than you want to pay at once, financing is offered.',
       },
       {
         q: 'How many days should I set aside for a mini-split install in Park Hills?',

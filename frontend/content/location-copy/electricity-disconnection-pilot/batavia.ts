@@ -33,11 +33,11 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Batavia',
-        body: 'In Batavia, a service picks up a red tag when someone finds a dangerous panel, no grounding to speak of, live conductors exposed, or wiring that failed inspection or went in unpermitted. That tag is an instruction, not paperwork. A quick clean-up won’t remove it; a licensed fix of the cause plus the inspector’s approval will. Whatever the utility hung on your door is worth keeping, because the reason usually appears on it. A locked or missing meter is off limits. Ohio makes interfering with utility metering a criminal offence, and power sent through that socket would reach equipment already judged unsafe.',
+        body: 'In Batavia, a service picks up a red tag when someone finds a dangerous panel, no grounding to speak of, live conductors exposed, or wiring that failed inspection or went in unpermitted. That tag is an instruction, not paperwork, and a quick clean-up won’t remove it; a licensed fix of the cause plus the inspector’s approval will. Whatever the utility hung on your door is worth keeping, because the reason usually appears on it and tells us where to start. If the meter has been locked or pulled, that socket is off limits. Ohio makes interfering with utility metering a criminal offense, and power sent through that socket would reach equipment already judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Batavia',
-        body: 'Houses left empty through a sale, and apartments waiting for the next lease, get a slower check in Batavia before power is requested, since older panels and their grounding tend to fall short of current code. The result may be a quick inspection or a new panel, which we confirm once we’ve seen it. Restoring the original setup involves the same labour, permit and inspection as a correctly sized modern service, so the quote lists both.',
+        body: 'Houses left empty through a sale, and apartments waiting for the next lease, get a slower check in Batavia before power is requested, since older panels and their grounding tend to fall short of current code. The result may be a quick inspection or a new panel, which we confirm once we’ve seen it. If it is a panel, restoring the original setup involves the same labor, permit and inspection as a correctly sized modern service, so the quote lists both side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Disconnection Repair',

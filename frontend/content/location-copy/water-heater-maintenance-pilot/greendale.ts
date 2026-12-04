@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For most owners in Greendale the case is simple: the heater still works, nobody remembers the last time it was drained, and a yearly visit catches the flue and valve wear that old basements hide. It also suits a house you just bought or a heater that has begun to pop. It doesn’t suit a tank wet from a pinhole in its shell; that’s a new heater, and no flush closes a hole. Rusty hot water or a clearly worn-out unit, likewise: save the fee for its replacement. Handy owners can run a bucket off the drain between visits.',
+        body: 'For most owners in Greendale the case is simple: the heater still works, nobody remembers the last time it was drained, and a yearly visit catches the flue and valve wear that old basements hide. It also suits a house you just bought or a heater that has begun to pop. It doesn’t suit a tank wet from a pinhole in its shell, because no flush closes a hole and that’s a new heater. The same goes for rusty hot water or a clearly worn-out unit, where the fee is better saved for its replacement. Between visits, handy owners can run a bucket off the drain.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Greendale',
@@ -40,11 +40,11 @@ export const greendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Greendale Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Basement gas heaters in mid-century houses are most of our work in Greendale, and we know where they wear first. Licensed and insured technicians, background checked and drug tested, and a flat price you approve before work.',
+      'Basement gas heaters in mid-century houses are most of our work in Greendale, and we know where they wear first. Our technicians are licensed and insured, background checked and drug tested, and you approve a flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does a water heater service cost in Greendale?',
-        a: 'A flat rate, quoted before any work. It’s set by tank or tankless, gas or electric, and access. A basement heater at the bottom of a narrow stair with boxes stacked around it takes longer than an open one. No overtime fees, and worn parts are priced separately.',
+        a: 'You get a flat rate, quoted before any work. It’s set by whether the heater is tank or tankless, gas or electric, and how easy it is to reach: a basement heater at the bottom of a narrow stair with boxes stacked around it takes longer than an open one. There are no overtime fees, and any worn parts we find are priced separately.',
       },
       {
         q: 'How often should a water heater in Greendale be serviced?',

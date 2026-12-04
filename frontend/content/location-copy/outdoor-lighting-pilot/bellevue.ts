@@ -31,7 +31,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Bellevue',
-        body: 'On a prewar house, nearly every lamp we hang is line-voltage, screwed into masonry or clapboard and spliced into household wiring. Porch ceiling globes, a pair of lanterns flanking the front door, a lamp above the rear steps and a motion head beside the alley gate are typical. Where a front strip or back yard allows, ground-level lamps along the steps can draw from a 12-volt transformer. Anything we hang outside wears a wet-location label, because hallway fittings rot through within a season or two, and we use LED to trim running cost. When one goes dark, replace the bulb, check its switch and breaker, then reset the GFCI.',
+        body: 'On a prewar house, nearly every lamp we hang is line-voltage, screwed into masonry or clapboard and spliced into household wiring. Porch ceiling globes, a pair of lanterns flanking the front door, a lamp above the rear steps and a motion head beside the alley gate are typical. Where a front strip or back yard allows, ground-level lamps along the steps can draw from a 12-volt transformer. Anything we hang outside wears a wet-location label, because hallway fittings rot through within a season or two, and we use LED to trim running cost. If one of them goes dark later, replace the bulb, check its switch and breaker, then reset the GFCI before deciding the fixture itself has failed.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Bellevue',

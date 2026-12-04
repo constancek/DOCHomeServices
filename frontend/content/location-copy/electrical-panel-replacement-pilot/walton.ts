@@ -29,20 +29,20 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Walton',
-        body: 'For the older houses in Walton, a new panel swaps fuses for breakers and adds circuits that were never there, so a kitchen can run a microwave and a toaster without blowing anything. For the newer ones, it makes room for a charger, a hot tub or a garage shop without the main tripping. Most homes in town heat with electricity, and a panel that keeps up with that load in January means fewer problems later. Every circuit gets a label. Buyers notice too, since their home inspector routinely opens the panel.',
+        body: 'For the older houses in Walton, a new panel swaps fuses for breakers and adds circuits that were never there, so a kitchen can run a microwave and a toaster without blowing anything. For the newer ones, it makes room for a charger, a hot tub or a garage shop without the main tripping. Most homes in town heat with electricity, and a panel that keeps up with that load in January means fewer problems later. Every circuit gets a label, which buyers notice too, since their home inspector routinely opens the panel.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Walton',
-        body: 'Old town or new subdivision, the decision comes from what we see behind the cover. Repairs cover a breaker that’s given out, a terminal that loosened and cooked, or one circuit with a fault, and the panel keeps working. Replacement covers fuse boxes, panels with no room for another circuit, heat damage and scorching, and boxes whose parts went out of production. Both get priced so you can decide. Before calling, cycle the tripped breaker off and on and see whether it holds, and look for a GFCI outlet that has popped in the garage, a bath, the kitchen or outside, because one trip there can take down several outlets.',
+        body: 'Old town or new subdivision, the decision comes from what we see behind the cover. Repairs cover a breaker that’s given out, a terminal that loosened and cooked, or one circuit with a fault, and the panel keeps working. Replacement covers fuse boxes, panels with no room for another circuit, heat damage and scorching, and boxes whose parts went out of production. Both get priced so you can decide. Some outages need neither, so before calling, cycle the tripped breaker off and on and see whether it holds, and look for a GFCI outlet that has popped in the garage, a bath, the kitchen or outside, because one trip there can take down several outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Walton',
-        body: 'Whatever the age of the house, the new panel is sized around today’s load and the next thing on your list, whether that’s a heat pump, a charger or an addition, instead of the size of the old one. A tired meter base or a service line that can’t carry more becomes part of the scope. Your street decides which electric utility cuts and restores power for the swap. We handle the permit and the inspection.',
+        body: 'Whatever the age of the house, the new panel is sized around today’s load and the next thing on your list, whether that’s a heat pump, a charger or an addition, instead of the size of the old one. If the meter base is tired or the service line can’t carry that load, it becomes part of the scope too. Your street decides which electric utility cuts and restores power for the swap, and we handle the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We replace fuse boxes in the old town of Walton and add capacity for chargers in the newer subdivisions. Licensed, insured electricians do the work, the flat price comes first, and we’ve been family owned since 1993.',
+      'We replace fuse boxes in the old town of Walton and add capacity for chargers in the newer subdivisions, and the same licensed, insured electricians handle both. The flat price comes first, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is a new electrical panel in Walton?',

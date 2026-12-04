@@ -40,7 +40,7 @@ export const williamsburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'In Williamsburg, a spa is safety work to us, since the tub sets water beside a big load. Our licensed electricians start at the panel, put in the GFCI line, disconnect and bonding to code at a figure agreed beforehand.',
+      'In Williamsburg, a spa is safety work to us, since the tub sets water beside a big load. Our licensed electricians start at the panel, then put in the GFCI line, disconnect and bonding to code at a figure agreed beforehand.',
     sharedFaqs: [
       {
         q: 'How is hot tub wiring priced in Williamsburg?',

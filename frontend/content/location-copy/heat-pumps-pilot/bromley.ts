@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley heat pump work mostly means older houses near the Ohio River. Census figures show 51.7% of homes were built before 1940, and 25.2% heat with electricity, a number that counts electric furnaces and baseboard alongside heat pumps. Gas heats most of the rest, so many heat pumps here run with a furnace backup down in the basement. Those basements are the weak spot in a flood year. We find the failed part and price it before any work begins.',
+    'Heat pump work in Bromley mostly means older houses near the Ohio River. Census figures show 51.7% of homes were built before 1940, and 25.2% heat with electricity, a number that counts electric furnaces and baseboard alongside heat pumps. Gas heats most of the rest, so many heat pumps here run with a furnace backup down in the basement, and in a flood year those basements are the weak spot. We find the failed part and price it before any work begins.',
   emergencyParagraph:
-    'A Bromley house without heat is a real risk for babies, older relatives and anyone ill, and NOAA normals put roughly 100 nights a year at or under freezing at the Cincinnati airport. We repair heat pumps and dual fuel systems in town, typically the same day, and take Saturday and Sunday calls too.',
+    'A house in Bromley without heat is a real risk for babies, older relatives and anyone ill, and NOAA normals put roughly 100 nights a year at or under freezing at the Cincinnati airport. We repair heat pumps and dual fuel systems in town, typically the same day, and take Saturday and Sunday calls too.',
   commonIntro:
     'Bromley calls tend to involve heat pumps paired with gas furnaces in pre-war houses, and equipment that sat in or near flood water. These four come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bromley: LocationServiceCopy = {
     },
     {
       q: 'My basement flooded in Bromley. Can I turn the heat pump back on?',
-      a: 'Not until it’s been checked. If the air handler, furnace or outdoor unit sat in water, wiring and controls can short when power returns. In April 2025 the mayor estimated 20 to 30 Bromley basements flooded. Keep the breakers off and have us inspect it first.',
+      a: 'Not until it’s been checked. If the air handler, furnace or outdoor unit sat in water, wiring and controls can short when power returns. Flooding is no rare event here, either: in April 2025 the mayor estimated 20 to 30 basements in Bromley flooded. Keep the breakers off and have us inspect it first, so a wet control board doesn’t turn into a bigger repair.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try the Bromley homeowner checks first. A thermostat on cool or off gives no heat, so put it on heat. Pull a dirty filter and fit a new one. Look in the panel for two breakers, one for the outdoor unit and one for the furnace or air handler downstairs, and reset either if tripped. Get snow or leaves off the unit in the yard. Frost, a puff of steam and a fan that halts briefly come with defrost. Warm again? No visit needed. Phone when the coil keeps icing, the auxiliary light never clears, or the fan blade won’t move. Leave flooded equipment switched off.',
+        body: 'Try the homeowner checks in Bromley first. A thermostat on cool or off gives no heat, so put it on heat, then pull a dirty filter and fit a new one. In the panel, look for two breakers, one for the outdoor unit and one for the furnace or air handler downstairs, and reset either if it has tripped. Get snow or leaves off the unit in the yard. Frost, a puff of steam and a fan that halts briefly come with defrost and are not a fault. If the house warms up again after those steps, no visit is needed. Phone when the coil keeps icing, the auxiliary light never clears, or the fan blade won’t move, and leave flooded equipment switched off.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Bromley?',

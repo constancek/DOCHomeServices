@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Crescent Springs',
-        body: 'Most houses here already have line-voltage lamps on the walls, so part of a job may be trading the stock door and garage fixtures for wet-listed LED lanterns, or adding a motion flood around the side. An indoor fixture mounted outside won’t make it past a season or two, so the listing matters. The real gains come in the yard, where path lights, deck step lights and uplights on ornamental trees run on a 12-volt transformer. If an installed lamp quits, check the bulb, the switch and the timer or photocell.',
+        body: 'Most houses here already have line-voltage lamps on the walls, so part of a job may be trading the stock door and garage fixtures for wet-listed LED lanterns, or adding a motion flood around the side. The listing matters because an indoor fixture mounted outside won’t make it past a season or two. The real gains come out in the yard, where path lights, deck step lights and uplights on ornamental trees run on a 12-volt transformer. If an installed lamp quits later, check the bulb, the switch and the timer or photocell before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Crescent Springs',

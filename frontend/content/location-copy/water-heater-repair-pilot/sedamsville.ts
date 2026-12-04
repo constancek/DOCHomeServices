@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'A cold tap in Sedamsville usually traces to a heater in the basement corner of an old house. Census figures put 72.8% of homes here before 1940, and those basements bring aging flue pipe, steep stairs and shutoff valves nobody has turned in years, so we check the venting and valves along with the tank. About 65% of homes are rented, which means the landlord usually approves the job. We find what failed and give you the price before we start.',
   emergencyParagraph:
-    'Turn the cold-water handle over the tank, then shut the heater’s gas or breaker. Notice gas in the basement and you head out, flip nothing, and phone the gas company from the sidewalk. When a carbon monoxide alarm sounds, people leave first. Babies, older relatives and anyone ill have it hardest. Same day on most calls, weekends included.',
+    'Start by turning the cold-water handle over the tank, then shut off the heater’s gas or its breaker. If you notice gas in the basement, head out instead, flip nothing on the way, and phone the gas company from the sidewalk. When a carbon monoxide alarm sounds, people leave first, because babies, older relatives and anyone ill have it hardest. Once everyone is safe, we reach most calls the same day, weekends included.',
   commonIntro:
     'In Sedamsville the heater mostly sits in the basement of a 19th or early 20th century cottage. These calls come up most:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const sedamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Sedamsville?',
-        a: 'Two things set it: which part failed, and whether the heater burns gas or runs on electricity. Swapping a thermocouple is quick. Elements and thermostats on an electric tank take longer, and freeing a seized cottage-basement valve adds time. After diagnosis you get one flat rate, and nothing starts until you agree.',
+        a: 'Two things set it: which part failed, and whether the heater burns gas or runs on electricity. Swapping a thermocouple is quick, while elements and thermostats on an electric tank take longer, and freeing a seized cottage-basement valve adds time on either kind. After diagnosis you get one flat rate, and nothing starts until you agree.',
       },
       {
         q: 'Should I repair or replace an old water heater in Sedamsville?',

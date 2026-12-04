@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'In Highland Heights, apartment buildings of five or more units hold close to half of all homes, so one plugged lateral can send sewage into a string of apartments. The median home dates to 1985 by Census figures, and over a third are rented. Pipe laid between the 1960s and the 1990s more often chokes on grease or a sunken run than on roots. Owners, landlords and tenants can all use this page, and tenants should alert management first. The written price comes before any work.',
+    'In Highland Heights, apartment buildings of five or more units hold close to half of all homes, so one plugged lateral can send sewage into a string of apartments. The median home dates to 1985 by Census figures, and over a third are rented. Pipe laid between the 1960s and the 1990s more often chokes on grease or a sunken run than on roots, which changes how we clear it. Owners, landlords and tenants can all use this page, though tenants should alert management first, since the written price comes to the owner before any work.',
   emergencyParagraph:
     'Sewage seeping into a ground-floor apartment or basement spreads germs, so toddlers and pets are kept well back. Shut the taps and alert the other units, since each drain in the building feeds the same lateral. If the level keeps creeping while the valve is handy, close it. Our plumbers reach most backup calls the same day, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Highland Heights',
-        body: 'A camera snakes through the cleanout while the building owner watches the feed beside our plumber. Grease is stripped away by a jetter, roots are cut by a cable, and the lens then glides back over the stretch the blockage had hidden. When the pipe has broken, the owner sees a flat figure in writing before the ground is touched. A run that keeps its shape is often a lining job, while a crushed or parted length gets swapped. We say whose side of the boundary holds the fault and record the finished lateral, with stills the owner files away for the building.',
+        body: 'A camera snakes through the cleanout while the building owner watches the feed beside our plumber. Grease is stripped away by a jetter, roots are cut by a cable, and the lens then glides back over the stretch the blockage had hidden. If that pass shows broken pipe, the fix depends on how bad it is: a run that keeps its shape is often a lining job, while a crushed or parted length gets swapped, and in both cases the owner sees a flat figure in writing before the ground is touched. We say whose side of the boundary holds the fault and record the finished lateral, with stills the owner files away for the building.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Highland Heights',
@@ -46,7 +46,7 @@ export const highlandHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right now if sewage backs up in Highland Heights?',
-        a: 'Get children and pets clear, shut every tap, warn every unit on the hall and call management. As long as the level is creeping and the valve sits in easy reach, close it. Carpet, drywall or subfloor that drank in sewage is contaminated and comes out rather than being cleaned.',
+        a: 'Get children and pets clear, then shut every tap so nothing more goes down the line, warn every unit on the hall and call management. As long as the level is creeping and the valve sits in easy reach, close it. Whatever the water touched needs handling too: carpet, drywall or subfloor that drank in sewage is contaminated and comes out rather than being cleaned.',
       },
       {
         q: 'How much does it cost to fix a sewer backup in Highland Heights?',

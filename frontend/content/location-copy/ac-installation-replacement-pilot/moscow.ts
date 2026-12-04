@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'In Moscow, most homes predate 1940, Census figures show, so central air arrived long after the houses did, if it arrived at all. Some still have no ducts, which means running new ones or fitting a ductless system. Where ducts were added, they tend to be long runs to an attic or basement unit, with the condenser tight against the house on a small lot. A firm price comes before the work starts, and we’ll tell you if repairing the old unit is enough.',
   emergencyParagraph:
-    'July normally peaks around 86F, by National Weather Service records, and the worst days endanger older relatives, babies and anyone who struggles to breathe once the AC dies. Burning smells or a breaker that won’t stay on mean the system stays off. We swap most units that day if the right one is in our warehouse, weekends included.',
+    'July normally peaks around 86F, by National Weather Service records, and the worst days endanger older relatives, babies and anyone who struggles to breathe once the AC dies. If you smell burning or a breaker won’t stay on, keep the system off until we see it. We swap most units that day if the right one is in our warehouse, weekends included.',
   commonIntro:
     'Most houses in Moscow are old homes on small river lots, and these are the signs that point to a new AC:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const moscow: LocationServiceCopy = {
     },
     {
       q: 'Our AC was under water when the Ohio River flooded. Can we keep it?',
-      a: 'Don’t run it until it’s checked. Water inside a condenser or air handler can wreck the motor and controls even if the unit hums to life. The National Weather Service expects much of Moscow to be under water near 63 feet at the Meldahl Dam gauge, so we can raise the new unit where the lot allows.',
+      a: 'Don’t run it until it’s checked. Water inside a condenser or air handler can wreck the motor and controls even if the unit hums to life. The river can rise that far again, since the National Weather Service expects much of Moscow to be under water near 63 feet at the Meldahl Dam gauge, so if the unit has to be replaced, we can raise the new one where the lot allows.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Moscow',
-        body: 'Capacity is calculated from the summer heat your house takes on, not read off the old unit’s plate. Too much of it and the system cycles on and off, leaving the air damp. Many old houses here need ducts added or rebuilt; where they can’t fit, a ductless system with a head in each main room does the work. Electric and oil heat are both common, so a heat pump deserves a price. The outdoor unit is matched to the indoor coil and set level, a circuit goes in if needed, and the old equipment leaves with us.',
+        body: 'Capacity is calculated from the summer heat your house takes on, not read off the old unit’s plate, because too much of it makes the system cycle on and off and leaves the air damp. Many old houses here need ducts added or rebuilt, and where they can’t fit, a ductless system with a head in each main room does the work. Electric and oil heat are both common in town, so a heat pump that handles the heating as well deserves a price beside the AC. Whichever way the system goes, the outdoor unit is matched to the indoor coil and set level, a circuit goes in if needed, and the old equipment leaves with us.',
       },
       {
         title: 'Financing a New AC in Moscow',
-        body: 'You can finance a replacement or a first central air install. Approval comes with an instant credit decision, and paying early costs no penalty. The flat price is approved before any work, so the house isn’t left hot while you save up for it. The financing stretches to cover ductwork when an older house is getting it for the first time.',
+        body: 'You can finance a replacement or a first central air install in Moscow, with an instant credit decision on approval and no penalty for paying early. Because the flat price is approved before any work, the house isn’t left hot while you save up for it. When an older house is getting ductwork for the first time, the financing stretches to cover that as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does central air cost for an older house in Moscow?',
-        a: 'Expect one flat price before work. It depends on how much cooling the house needs, ducted or ductless, what shape any ducts are in, electrical work and access. Adding central air for the first time costs more than swapping an existing system. Financing is offered.',
+        a: 'Expect one flat price before work. It depends on how much cooling the house needs, whether you go ducted or ductless, what shape any ducts are in, electrical work and access. Adding central air for the first time costs more than swapping an existing system, and financing is offered on either.',
       },
       {
         q: 'Should we repair or replace the AC in our house in Moscow?',

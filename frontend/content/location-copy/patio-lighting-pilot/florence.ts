@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Behind most houses in Florence sits a deck or slab with one bulb by the slider and darkness past it, and the job turns on how close a receptacle is to the chairs. The median home in the city went up in 1972, according to the Census, many of them ranches and split-levels from the 1960s and 1970s. Apartments and condos are common too, so this page speaks to house and townhouse owners and to associations. We find the power, then price it before any sod lifts.',
+    'Behind most houses in Florence sits a deck or slab with one bulb by the slider and darkness past it, and the job turns on how close a receptacle is to the chairs. The median home in the city went up in 1972, according to the Census, many of them ranches and split-levels from the 1960s and 1970s. Apartments and condos are common too, so this page speaks to house and townhouse owners and to associations alike. Whichever you are, we find the power first, then price it before any sod lifts.',
   commonIntro:
     'Split-level decks and association patios make up most of what we light in Florence. These four requests turn up again and again.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const florence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Florence Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who ask how you cook and sit out there before choosing a fixture. Each new run goes behind a GFCI on outdoor-rated wire, each fixture suits its spot, and the price is agreed first.',
+      'Our licensed electricians ask how you cook and sit out there before choosing a fixture. Each new run goes behind a GFCI on outdoor-rated wire, each fixture suits its spot, and the price is agreed first.',
     sharedFaqs: [
       {
         q: 'What sets the cost of deck lighting in Florence?',

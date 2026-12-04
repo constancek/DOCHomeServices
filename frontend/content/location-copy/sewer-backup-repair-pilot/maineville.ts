@@ -29,7 +29,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Maineville',
-        body: 'Grease leads in Maineville because the houses are young and the kitchens busy. Fat cools inside the pipe and builds a skin that thickens until a holiday meal or a marathon laundry day shuts it. A bellied run is the next suspect, often where fill soil settled beneath a newer line, so water pools and solids collect. Roots matter mostly in the scattering of older houses. Sometimes the obstruction sits in the public main, and we tell you before you pay for anything. Every cause has a different cure, so we look with the camera before recommending one.',
+        body: 'Grease leads in Maineville because the houses are young and the kitchens busy. Fat cools inside the pipe and builds a skin that thickens until a holiday meal or a marathon laundry day shuts it. A bellied run is the next suspect, often where fill soil settled beneath a newer line, so water pools and solids collect in the low spot. Roots matter mostly in the scattering of older houses. Now and then the obstruction sits in the public main instead of your line, and we tell you before you pay for anything. Grease, a sag and roots each have a different cure, so we look with the camera before recommending one.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Maineville',

@@ -27,20 +27,20 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Linwood',
-        body: 'We empty the tank through its drain and keep flushing until the sediment stops coming. Every tank collects a mineral bed from the water; the burner fires through that bed, which is where the crackling and short hot water start. Next the anode rod, which corrodes so the tank wall stays intact, gets pulled, and a spent one gets priced. We test the relief valve and see where its pipe ends. On the gas tanks that occupy most cellars here, burner, pilot, vent connector and gas union all get a look; electric units, elements and thermostats. Shutoff and supply connections too. Fixes are priced first.',
+        body: 'We empty the tank through its drain and keep flushing until the sediment stops coming. Every tank collects a mineral bed from the water, and the burner fires through that bed, which is where the crackling and short hot water start. Next the anode rod, which corrodes so the tank wall stays intact, gets pulled, and a spent one gets priced. We test the relief valve and see where its pipe ends. On the gas tanks that occupy most cellars here, the burner, pilot, vent connector and gas union all get a look, and on electric units, the elements and thermostats. The shutoff and supply connections are checked too, and any fix is priced first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth paying for: a tank that works yet has never seen a flush, a heater inherited at closing with zero paperwork, crackling only weeks old, and a double where upstairs and downstairs get done in one trip. Not worth paying for: a tank whose shell leaks, since only replacement cures that, plus rust-colored hot water or a heater that is visibly finished. In those cases we’ll point that money toward its replacement. A handy owner can bleed off a few buckets in between. Our advice: one visit a year.',
+        body: 'A service is worth paying for on a tank that works yet has never seen a flush, a heater inherited at closing with zero paperwork, crackling only weeks old, and a double where upstairs and downstairs get done in one trip. It isn’t worth paying for on a tank whose shell leaks, since only replacement cures that, and the same goes for rust-colored hot water or a heater that is visibly finished. In those cases we’ll point that money toward its replacement. Between visits, a handy owner can bleed off a few buckets, and our advice is one visit a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Linwood',
-        body: 'In Linwood the typical visit is a gas tank: rinse, anode, then burner and venting. An electric tank gets its elements and thermostats tested. A tankless heater needs descaling, a cleaning solution looped through its heat exchanger, plus a cleaned inlet filter. When an old tank is close to replacement, tankless is one option we can talk through, and the choice stays yours.',
+        body: 'In Linwood the typical visit is a gas tank, where we rinse it, check the anode, then go over the burner and venting. An electric tank gets its elements and thermostats tested instead, while a tankless heater needs descaling, a cleaning solution looped through its heat exchanger, plus a cleaned inlet filter. When an old tank is close to replacement, tankless is one option we can talk through, and the choice stays yours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar gas tanks under pre-war houses, and twin heaters in doubles, keep us busy in Linwood. Technicians are licensed and insured, every employee passes background checks and drug tests, and the flat price is yours to approve first.',
+      'Cellar gas tanks under pre-war houses and twin heaters in doubles keep us busy in Linwood, so our technicians know both setups well. They are licensed and insured, every employee passes background checks and drug tests, and the flat price is yours to approve first.',
     sharedFaqs: [
       {
         q: 'What does servicing a water heater in Linwood cost?',
@@ -48,7 +48,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'How often does a gas tank need a service?',
-        a: 'Once a year, as a rule. If it starts crackling, popping or rumbling before then, bring us in early; sediment is building. Tanks in old houses that have gone years unflushed often need two drains on the first visit before the water runs clean.',
+        a: 'Once a year, as a rule, and sooner if the tank tells you it needs it. Crackling, popping or rumbling before the year is up means sediment is building on the bottom, so bring us in early. Tanks in old houses that have gone years unflushed carry the most of it, and they often need two drains on the first visit before the water runs clean.',
       },
       {
         q: 'Can I flush my own water heater in Linwood?',

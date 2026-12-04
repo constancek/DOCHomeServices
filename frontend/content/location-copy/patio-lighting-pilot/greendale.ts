@@ -27,7 +27,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Greendale',
-        body: 'Covered porches here open up plenty of choices. A flush ceiling fixture or small recessed downlights can spread even light across the floor, and damp ratings fit that sheltered spot. On an uncovered slab, anything rain reaches must carry a wet rating. Strings along a porch beam or across a patio look sharp when a support cable bears the load, with strain relief anchoring both ends. Riser lights help where porches step down toward the yard, and an accent lamp can pick out a flower bed. If a porch light quits, try its switch, any GFCI reset and the breaker.',
+        body: 'Covered porches here open up plenty of choices. A flush ceiling fixture or small recessed downlights can spread even light across the floor, and damp ratings fit that sheltered spot. An uncovered slab is stricter, because anything rain reaches must carry a wet rating. Strings along a porch beam or across a patio look sharp when a support cable bears the load, with strain relief anchoring both ends. Where porches step down toward the yard, riser lights help, and an accent lamp can pick out a flower bed beyond them. Later on, a porch light that quits is often a simple fix, so try its switch, any GFCI reset and the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Greendale',
@@ -35,7 +35,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Greendale',
-        body: 'When an old porch circuit is already full, or no receptacle sits near the slab, we bring a new circuit out through the porch ceiling or a soffit, lifting sod only where cable crosses the yard. An indoor switch can run everything. GFCI protection guards every circuit, and connections stay sealed in weatherproof boxes rather than tape. We handle the permit wherever the job calls for one, and you hear its cost first.',
+        body: 'When an old porch circuit is already full, or no receptacle sits near the slab, we bring a new circuit out through the porch ceiling or a soffit, lifting sod only where cable crosses the yard, and an indoor switch can then run everything. GFCI protection guards every circuit, and connections stay sealed in weatherproof boxes rather than tape. We handle the permit wherever the job calls for one, and you hear its cost first.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Patio Lighting',

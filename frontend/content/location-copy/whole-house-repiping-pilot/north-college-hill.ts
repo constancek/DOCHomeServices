@@ -35,7 +35,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in North College Hill',
-        body: 'Nobody has to pack a suitcase. Crews tackle one room’s piping, reconnect it, then move along, so taps elsewhere keep flowing and outages last only as long as each tie-in. Plan on a few days to a week depending on home size. Tenants get a heads-up through the owner before any shutoff, and floors are swept and drop cloths lifted before we leave each afternoon.',
+        body: 'Nobody has to pack a suitcase. Crews tackle one room’s piping, reconnect it, then move along, so taps elsewhere keep flowing and outages last only as long as each tie-in. Done that way, the whole job runs a few days to a week depending on home size. Tenants get a heads-up through the owner before any shutoff, and floors are swept and drop cloths lifted before we leave each afternoon.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Repiping',

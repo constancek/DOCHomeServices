@@ -31,7 +31,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Forestville',
-        body: 'Owners here usually have reasonable lighting already and want it better. That can mean retrofitting old cans, running accent tape along a cabinet top or built-in shelves, or adding bars beneath the kitchen uppers. LED suits all three because it stays cool and lasts much longer, a real relief for a high can over the stairwell that’s awkward to reach. Its chip emits light directly from current, so very little energy turns into heat. We review how you use the room, choose fixture types and spots, route the cable, mount everything, judge the brightness with you and confirm the work meets code.',
+        body: 'Owners here usually have reasonable lighting already and want it better. That can mean retrofitting old cans, running accent tape along a cabinet top or built-in shelves, or adding bars beneath the kitchen uppers. LED suits all three because its chip emits light directly from current, so very little energy turns into heat, and it lasts much longer, a real relief for a high can over the stairwell that’s awkward to reach. On the job, we review how you use the room, choose fixture types and spots, route the cable, mount everything, judge the brightness with you and confirm the work meets code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Forestville',
@@ -56,7 +56,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'What LED color temperature works in a kitchen and a bedroom?',
-        a: 'Kitchens and baths around Forestville do well near 3000K, and kitchen lamps with good color rendering keep food from looking grey. Bedrooms and living rooms want a softer, warmer tone, ideally on a dimmer. Keep bluish cool light for the garage or a workshop.',
+        a: 'Kitchens and baths around Forestville do well near 3000K, and kitchen lamps with good color rendering keep food from looking gray. Bedrooms and living rooms want a softer, warmer tone, ideally on a dimmer. Keep bluish cool light for the garage or a workshop.',
       },
     ],
   },

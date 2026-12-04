@@ -9,7 +9,7 @@ export const mountAiry: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Mount Airy has a dead outlet. Should I call you or the office?',
-      a: 'Call the office first. Managed buildings send their own work orders, and Ohio’s ORC 5321.04 (A)(4) puts the duty on the landlord to keep the wiring and fixtures they provide in good and safe working order. A tripped GFCI in your bathroom is worth a press before you report it. We fix outlets, not leases.',
+      a: 'Call the office first. Managed buildings send their own work orders, and Ohio’s ORC 5321.04 (A)(4) puts the duty on the landlord to keep the wiring and fixtures they provide in good and safe working order. Before you report it, press the reset on any tripped GFCI in your bathroom, since a tripped one can leave other outlets dead too. We fix outlets, not leases.',
     },
     {
       q: 'Why won’t plugs stay put in the outlets of my house in Mount Airy?',
@@ -28,7 +28,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Mount Airy',
-        body: 'Many 1960s bathrooms near Colerain Avenue still have a plain receptacle beside the sink, put in before GFCI protection was routine. Current code wants GFCIs in kitchens, bathrooms, garages, basements and outdoors. The device keeps comparing what goes out on one conductor with what returns on the other, and a gap between the two means current is escaping, possibly through a person, so it shuts off almost at once. Moisture isn’t what it detects, only the leak that moisture invites. USB receptacles are about comfort, handy by a couch in Mount Airy where phones end up charging.',
+        body: 'Many 1960s bathrooms near Colerain Avenue still have a plain receptacle beside the sink, put in before GFCI protection was routine. Current code wants GFCIs in kitchens, bathrooms, garages, basements and outdoors. The device keeps comparing what goes out on one conductor with what returns on the other, and a gap between the two means current is escaping, possibly through a person, so it shuts off almost at once. Moisture isn’t what it detects, only the leak that moisture invites. USB receptacles are a different matter, chosen for comfort rather than protection, and they’re handy by a couch in Mount Airy where phones end up charging.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mount Airy',
@@ -45,11 +45,11 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set a price for outlet work in Mount Airy?',
-        a: 'We meter first, then hand over a single figure for you or the owner to sign off. More devices, GFCI or USB versions, and any circuit or panel changes nudge it up. Landlords refitting a whole apartment building can spread the bill through financing.',
+        a: 'We meter the circuit first, then hand over a single figure for you or the owner to sign off before any work starts. That figure climbs with more devices, with GFCI or USB versions in place of standard outlets, and with any circuit or panel changes the readings call for. Landlords refitting a whole apartment building can spread the bill through financing.',
       },
       {
         q: 'What exactly makes a GFCI outlet trip?',
-        a: 'A GFCI trips on imbalance. Whatever current goes out on the hot side should come back on the neutral side, and a shortfall means some is slipping away, possibly through a person touching a bad appliance. Water isn’t what it watches; the leak is.',
+        a: 'A GFCI trips on imbalance, not on water. Whatever current goes out on the hot side should come back on the neutral side, and a shortfall means some is slipping away, possibly through a person touching a bad appliance. That missing current, not moisture, is what makes it cut out.',
       },
       {
         q: 'Can I swap a worn outlet myself in my house in Mount Airy?',

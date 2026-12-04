@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Every home Census figures count in Evendale is a single-family house, and most were built between 1980 and 1999. Houses from that stretch usually have bathroom fans, but many are the builder’s original units, too small for the larger primary baths of the time and starting to wear. A smaller group of 1960s and 1970s homes have fans older still. Nearly everyone here owns their house. We check how much air the fan pulls and where the duct ends, then price the job before touching the ceiling.',
+    'Every home Census figures count in Evendale is a single-family house, and most were built between 1980 and 1999. Houses from that stretch usually have bathroom fans, but many are the builder’s original units, too small for the larger primary baths of the time and starting to wear. A smaller group of 1960s and 1970s homes have fans older still. Nearly everyone here owns their house, so the choice between repairing a fan and upgrading it sits with you. We check how much air the fan pulls and where the duct ends, then price the job before touching the ceiling.',
   commonIntro:
     'Owners of the 1980s and 1990s houses that fill most of Evendale tend to call about these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Evendale',
-        body: 'A duct that ends in the attic just relocates the moisture. It wets the insulation, beads up on the roof sheathing when the weather turns cold, and can lead to mold and rotting framing. In newer houses, a frequent cause is a duct that slipped off the fan or the roof cap over the years. We reconnect or replace it, run it to a proper exterior vent and seal every joint. A bathroom in a finished lower level vents out through the rim joist instead.',
+        body: 'A duct that ends in the attic just relocates the moisture. It wets the insulation, beads up on the roof sheathing when the weather turns cold, and can lead to mold and rotting framing. Newer houses aren’t immune, and in them a frequent cause is a duct that slipped off the fan or the roof cap over the years. We reconnect or replace it, run it to a proper exterior vent and seal every joint. Where the bathroom is in a finished lower level, the duct vents out through the rim joist instead.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Evendale',

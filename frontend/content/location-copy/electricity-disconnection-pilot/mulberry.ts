@@ -4,7 +4,7 @@ export const mulberry: LocationServiceCopy = {
   localParagraph:
     'In Mulberry, a disconnected condo or townhouse often shares a meter bank with the units beside it, and power comes back once a licensed electrician repairs the damaged section and an inspector approves it. Census figures put the median home at 1988, and roughly six in ten homes are condos, townhouses or apartments rather than detached houses. With housing this young, cuts mostly follow storm or impact damage or a failed inspection on recent work, not worn-out gear. Diagnosis comes first, then the price in writing.',
   emergencyParagraph:
-    'With the service dead, a townhouse or condo loses heat or cooling and its sump pump stops. A meter bank or box pulling away from the building is a spot to keep everyone clear of. A line down near the units means 911 and Duke Energy Ohio first. Same-day electricians cover most disconnection calls, weekends included.',
+    'With the service dead, a townhouse or condo loses heat or cooling and its sump pump stops. Keep everyone clear of a meter bank or box pulling away from the building, and if a line is down near the units, call 911 and Duke Energy Ohio first. Same-day electricians cover most disconnection calls, weekends included.',
   commonIntro:
     'Most homes in Mulberry are newer than 1980, many of them condos and townhouses, and a cut there usually traces to one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Mulberry',
-        body: 'With your unit already dark, we check the full service before deciding anything. A condo building means the meter bank, the feeders to each unit and every affected panel, plus the mast and weatherhead if there is one. A detached house means the run from weatherhead to ground rod. Those findings set the repair and the permit. Whatever failed is fixed, and grounding and bonding come up to current code. The county inspection goes on the calendar with the work. Once the meter is back in, circuits are energised one by one, and a written note covers anything worth watching.',
+        body: 'With your unit already dark, we check the full service before deciding anything. A condo building means the meter bank, the feeders to each unit and every affected panel, plus the mast and weatherhead if there is one. A detached house means the run from weatherhead to ground rod. What we find along that path sets the repair and the permit. Whatever failed is fixed, grounding and bonding come up to current code, and the county inspection goes on the calendar along with the work. Once the meter is back in, circuits are energized one by one, and a written note covers anything worth watching.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Mulberry',
-        body: 'Tags on young buildings like these usually trace to a car or a storm hitting the service, a recent job that failed inspection, or conductors left exposed, and only now and then to a bad panel. Whatever the cause, the tag forbids energising until a licensed electrician puts it right and an inspector signs. Meters and the line are the utility’s. The meter bank or box, the mast and the panels belong to the unit owners or the association, depending on the condo documents. Keep the tag or door hanger, since it usually names the reason. A locked meter stays locked, and Ohio law makes tampering a crime.',
+        body: 'Tags on young buildings like these usually trace to a car or a storm hitting the service, a recent job that failed inspection, or conductors left exposed, and only now and then to a bad panel. Whatever the cause, the tag forbids energizing until a licensed electrician puts it right and an inspector signs. Meters and the line are the utility’s, while the meter bank or box, the mast and the panels belong to the unit owners or the association, depending on the condo documents. Keep the tag or door hanger, since it usually names the reason. A locked meter stays locked, and Ohio law makes tampering a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mulberry',
-        body: 'Units between tenants and houses that sat empty after a sale both get a check before power returns. On equipment this young a brief inspection is often enough, though a panel occasionally has to go, and you hear which after we look. Where a rebuild is happening anyway, putting back the same gear costs about the same in labour, permit and inspection as a properly sized upgrade, so both numbers go to you.',
+        body: 'Units between tenants and houses that sat empty after a sale both get a check before power returns. On equipment this young a brief inspection is often enough, though a panel occasionally has to go, and you hear which after we look. Where a rebuild is happening anyway, putting back the same gear costs about the same in labor, permit and inspection as a properly sized upgrade, so we give you both numbers to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Mulberry Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'Can I turn the power back on myself in Mulberry?',
-        a: 'Please leave it. The lock is the utility’s, and Ohio treats tampering with meters as a crime. On a shared bank, forcing one unit back on can put the neighbours’ units at risk as well, since the fault is still there. We fix it and arrange the reconnect.',
+        a: 'Please leave it. The lock is the utility’s, and Ohio treats tampering with meters as a crime. On a shared bank there is a second risk: the fault is still there, so forcing one unit back on can put the neighbors’ units in danger as well. We fix the fault and arrange the reconnect.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'South Cumminsville is a small neighborhood of mostly owner-occupied houses, and its housing comes in two very different ages. In Census figures for the blocks around Dreman Avenue and Elmore Street, close to half the homes went up before 1940, while about one in six were built in 2010 or later. The old houses got ductless heads afterward for hot upstairs rooms. The newer ones sometimes came with a head already in a bonus room. Either way, we diagnose it and agree a fixed price with you first.',
   emergencyParagraph:
-    'Summer heat is the risk, and the National Weather Service logs about 21 days a year at 90F or more. An infant or a grandparent shouldn’t spend that in a shut-up bedroom with a dead head. A head dribbling onto the floor or giving off a hot-wire smell needs its breaker off. We usually arrive that same day, weekends too.',
+    'Summer heat is the risk, and the National Weather Service logs about 21 days a year at 90F or more. An infant or a grandparent shouldn’t spend days like that in a shut-up bedroom with a dead head. If a head is dribbling onto the floor or giving off a hot-wire smell, switch its breaker off before anything else. We usually arrive that same day, weekends too.',
   commonIntro:
     'Here our ductless work divides between pre-war houses with heads added upstairs and the newer homes put up since 2010. The usual calls:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const southCumminsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We work on ductless systems in century-old houses and brand-new ones in the same neighborhood. The technician is licensed and drug-tested, the flat price is agreed first, and weekend calls carry no overtime fees.',
+      'We work on ductless systems in century-old houses and brand-new ones in the same neighborhood, so the technician who comes has seen both. That technician is licensed and drug-tested, the flat price is agreed before work starts, and weekend calls carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a mini-split in South Cumminsville?',
@@ -50,7 +50,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Why is my mini-split leaking water or blowing air that isn’t cool?',
-        a: 'Water under the head usually means its drain line has clogged or the screens are matted. Lukewarm output might be a mode mix-up, those matted screens, a refrigerant leak or a failed component. If frost is forming along the lines, shut the system down and phone us before using it again.',
+        a: 'Water under the head usually means its drain line has clogged or the screens are matted. Air that comes out lukewarm might be a mode mix-up, those same matted screens, a refrigerant leak or a failed component, and we test to find out which. If frost is forming along the lines, shut the system down and phone us before using it again.',
       },
     ],
   },

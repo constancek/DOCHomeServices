@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Wyoming has mostly older houses. Census figures show nearly all of them went up before 1980, with a median of 1954. Houses like these have basements that turn damp in summer and ductwork from an earlier furnace that moves dust through every room, while the drafty upper floors dry out in winter. So dehumidifiers, humidifiers and better filtration are the usual fixes. We test before suggesting anything, price it flat before work starts, and tell you when a new filter is enough.',
+    'Wyoming has mostly older houses. Census figures show nearly all of them went up before 1980, with a median of 1954. Houses that age have basements that turn damp in summer and ductwork from an earlier furnace that moves dust through every room, while the drafty upper floors dry out in winter. Those three problems line up with the usual fixes, which are dehumidifiers, humidifiers and better filtration. We test before suggesting anything, price it flat before work starts, and tell you when a new filter is enough.',
   commonIntro:
     'In the older houses that fill most streets in Wyoming, the air problems we get called about look like this:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Wyoming',
-        body: 'Wyoming gets the same humid summers and dry heating seasons as the rest of the Ohio Valley, and an older house feels both more. A dehumidifier on the system handles the damp basement months; a humidifier on the gas furnace handles the dry ones. A whole-home purifier or media filter on the same ductwork removes airborne germs and dust in every room it serves.',
+        body: 'Wyoming gets the same humid summers and dry heating seasons as the rest of the Ohio Valley, and an older house feels both more. Each season has its own fix on the ductwork you already have. A dehumidifier on the system handles the damp basement months, and a humidifier on the gas furnace handles the dry ones. Added to the same ductwork, a whole-home purifier or media filter removes airborne germs and dust in every room it serves.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Wyoming, most of our air quality calls come from houses built before 1960, with gas heat and a basement that sweats. The company has been family owned since 1993, and if we don’t make it right, you don’t pay.',
+      'In Wyoming, most of our air quality calls come from houses built before 1960, with gas heat and a basement that sweats. We’ve been family owned since 1993, and we stand behind the work: if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does an air quality fix cost in Wyoming?',

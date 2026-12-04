@@ -35,7 +35,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Indian Hill',
-        body: 'Lighting an entire property demands real electrical planning, so we portion the display over several circuits and no breaker gives out. GFCI sits on each outdoor run, and every connection is weather-rated. When part of the scene goes dark, reset the GFCI, and pull any strand showing a cracked socket or a warm plug. Our crew returns for upkeep while the lights are up, and the removal date is fixed at booking.',
+        body: 'Lighting an entire property demands real electrical planning, so we portion the display over several circuits and no breaker gives out. Each outdoor run sits on a GFCI, and every connection is weather-rated. If part of the scene still goes dark, reset the GFCI, and pull any strand showing a cracked socket or a warm plug. Our crew returns for upkeep while the lights are up, and the removal date is fixed at booking, so the display comes down when you planned.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         q: 'Why have a pro hang the holiday lights in Indian Hill?',
-        a: 'Nobody in your family has to scale a dormer in December. Circuit planning and GFCI coverage come built into the design. And once the holidays pass, the lights disappear from the roof and the trees without anyone lifting a finger. On a large property, that adds up to a lot of ladder hours avoided.',
+        a: 'Because nobody in your family has to scale a dormer in December. Circuit planning and GFCI coverage come built into the design, and once the holidays pass, the lights disappear from the roof and the trees without anyone lifting a finger. On a large property, those climbs up and back down add up to a lot of ladder hours avoided.',
       },
     ],
   },

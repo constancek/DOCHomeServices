@@ -4,7 +4,7 @@ export const campWashington: LocationServiceCopy = {
   localParagraph:
     'Many sewer pipes in Camp Washington have been buried since before 1940, giving rust and roots nearly a century to work. Census figures place close to nine in ten homes in that era. Roughly four in five households rent, and many live in doubles and small buildings that may drain several units through one pipe. This page serves owners and landlords, and tenants too, who should report trouble to their landlord. We film first and settle a written price with the owner before digging.',
   emergencyParagraph:
-    'Waste from a broken pipe can cover a whole building’s basement floor, and small children or anyone with low immunity should keep clear. Ask everyone upstairs to stop running water. Inside city limits, MSD wants a sewer backup reported within 48 hours. Camp Washington is close to our routes, and a plumber reaches most calls the same day, weekends included.',
+    'Waste from a broken pipe can cover a whole building’s basement floor, and small children or anyone with low immunity should keep clear. Ask everyone upstairs to stop running water, since every flush and drain adds to what reaches the basement. Inside city limits, MSD wants a sewer backup reported within 48 hours. Camp Washington is close to our routes, and a plumber reaches most calls the same day, weekends included.',
   commonIntro:
     'Across old houses and small apartment buildings in Camp Washington, a failing sewer pipe tends to show these signs.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Camp Washington',
-        body: 'In Camp Washington, so much housing went up before 1940 that age is the leading cause. Cast iron from that era rusts inward, its walls roughen and thin, and scale catches tissue and fat until flow stops. Old clay seams let roots in and slowly widen. Over many decades the ground near the Mill Creek can settle enough to sag a length or pull a seam apart, and a weakened run may cave in. Heavy use from several units speeds everything up. Filming shows which cause you face before we price a repair.',
+        body: 'In Camp Washington, so much housing went up before 1940 that age is the leading cause. Cast iron from that era rusts inward, its walls roughen and thin, and scale catches tissue and fat until flow stops. Old clay seams let roots in and slowly widen. The ground plays a part too: over many decades the soil near the Mill Creek can settle enough to sag a length or pull a seam apart, and a weakened run may cave in. Heavy use from several units speeds everything up. Filming shows which cause you face before we price a repair.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Camp Washington',
-        body: 'A single failed seam or one rusted length can usually be cut out and replaced, with ground opened only there. When cast iron or clay is failing along most of its run, a whole new pipe is the better use of money. Where footage shows the pipe qualifies, we replace or line it without a trench, sparing walk and yard, though a caved-in run still needs digging. Owners get written prices for each route before work begins, and we film the pipe when we finish. Permits go through the City’s Department of Buildings & Inspections.',
+        body: 'A single failed seam or one rusted length can usually be cut out and replaced, with ground opened only there. When cast iron or clay is failing along most of its run, a whole new pipe is a better use of money than patching. Where footage shows the pipe qualifies, we replace or line it without a trench, sparing walk and yard, though a caved-in run still needs digging. Whichever route fits, owners get written prices for each before work begins, the permit goes through the City’s Department of Buildings & Inspections, and we film the pipe when we finish.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Camp Washington',
-        body: 'For buildings this old, filming every couple of years is reasonable, and wise before buying a property here or after a second backup. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, and many original pipes in Camp Washington are older than both. Regular cleanouts clear grease, soap and debris, which matters more when several units share one pipe.',
+        body: 'For buildings this old, filming every couple of years is reasonable, and wise before buying a property here or after a second backup. The pipe’s age is the reason: clay often lasts 50 to 60 years and cast iron 50 to 75 years, and many original pipes in Camp Washington are older than both. Between camera checks, regular cleanouts clear grease, soap and debris, which matters more when several units share one pipe.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Camp Washington Choose Us for Sewer Repair',

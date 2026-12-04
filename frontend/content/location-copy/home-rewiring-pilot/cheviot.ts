@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Most of the rewiring we do in Cheviot is in an old frame house. Of the 3,893 homes the Census counts here, 1,746 date from 1939 or earlier. A place that age can still be carrying knob-and-tube behind the lath, and nothing in it is grounded. The houses that went up after the war usually have copper that’s fine but only a handful of circuits. We meter every circuit before quoting. If yours checks out, we say so. Otherwise the job and its flat price are written down up front.',
+    'Most of the rewiring we do in Cheviot is in an old frame house. Of the 3,893 homes the Census counts here, 1,746 date from 1939 or earlier. A place that age can still be carrying knob-and-tube behind the lath, and nothing in it is grounded. The houses that went up after the war usually have copper that’s fine but only a handful of circuits. Since either can be true behind the same plaster, we meter every circuit before quoting. If yours checks out, we say so; otherwise the job and its flat price are written down up front.',
   commonIntro:
     'In the pre-war houses and two-families of Cheviot, wiring that has reached its limit usually shows itself in one of these ways:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Cheviot',
-        body: 'What the meter shows matters more than the year on the deed. Sometimes only the back bedroom is on old wire, or the kitchen wants two new circuits, or the owner just wants grounded outlets where the two-prong ones are. Those stay small. If original wire still feeds both floors, you get two prices side by side, one for the rooms that failed and one for the whole house with a rebalanced panel or a new one if it’s full. Before you ring us, look for a GFCI outlet that has tripped in the bathroom or basement and push its reset button.',
+        body: 'What the meter shows matters more than the year on the deed. Sometimes only the back bedroom is on old wire, or the kitchen wants two new circuits, or the owner just wants grounded outlets where the two-prong ones are, and those jobs stay small. If original wire still feeds both floors, you get two prices side by side, one for the rooms that failed and one for the whole house with a rebalanced panel, or a new one if it’s full. Before you ring us about a dead outlet, though, look for a GFCI outlet that has tripped in the bathroom or basement and push its reset button.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Cheviot',
@@ -48,7 +48,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         q: 'Do we have to move out while our house in Cheviot is rewired?',
-        a: 'Almost never. We take the house a floor at a time, so the rest keeps power. You hear ahead of time when a circuit goes down. In a two-family, we schedule each unit separately so tenants are not left in the dark.',
+        a: 'Almost never. We take the house a floor at a time, so the rest keeps power, and you hear ahead of time whenever a circuit is about to go down. In a two-family, we schedule each unit separately so tenants are not left in the dark.',
       },
       {
         q: 'Why shouldn’t I rewire part of my house myself?',

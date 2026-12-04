@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Withamsville, the unincorporated part of Union Township along Ohio Pike, has two distinct generations of sewer pipe. Census figures show about three in ten homes built between 1940 and 1959, when clay and cast iron were standard, and about four in ten from the last two decades of the century, when plastic took over. Old pipe suffers roots and rust, while newer pipe more often sags or separates at a fitting. Owners and landlords see the scope video and agree to a written price before excavation.',
   emergencyParagraph:
-    'Should a sewer line rupture in Withamsville, sewage can surface on a basement or ground-floor level. Keep young children and anyone with a compromised immune system clear of it, and ask the household, or the whole building, to stop using water. In most cases our plumber arrives that same day, including Saturdays and Sundays.',
+    'Should a sewer line rupture in Withamsville, sewage can surface on a basement or ground-floor level, and that is a health problem as much as a mess. Keep young children and anyone with a compromised immune system clear of it, and ask the household, or the whole building, to stop using water so nothing more backs up. In most cases our plumber arrives that same day, including Saturdays and Sundays.',
   commonIntro:
     'Between the post-war houses and the apartment buildings of Withamsville, these warning signs turn up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Withamsville',
-        body: 'In Withamsville, which failure shows up mostly depends on the building’s age. Houses from the 1940s and 1950s are where we find root-split clay hubs and cast iron rusted rough inside. Housing from the 1980s and 1990s runs on plastic that never corrodes, so the usual faults there are a dip where the soil underneath settled or a fitting that has worked loose. Apartment buildings pushing many units’ grease and wipes into one pipe clog it faster. An old line can also collapse, which demands an immediate stop on water use. We scope first, since each of these takes a different repair.',
+        body: 'In Withamsville, which failure shows up mostly depends on the building’s age. Houses from the 1940s and 1950s are where we find root-split clay hubs and cast iron rusted rough inside. Housing from the 1980s and 1990s runs on plastic that never corrodes, so the usual faults there are a dip where the soil underneath settled or a fitting that has worked loose. How a line is used matters too: apartment buildings pushing many units’ grease and wipes into one pipe clog it faster than a single household would. At the far end, an old line can collapse outright, and that demands an immediate stop on water use. Because each of these takes a different repair, we scope the line first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Withamsville',

@@ -31,7 +31,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Crestview Hills',
-        body: 'Roughly one home in four in Crestview Hills is rented, and if your valuables come down to a TV, a laptop and a console, a couple of quality power strips are probably all you need. The breaker-box unit is the better fit where a heat pump, an air handler, newer kitchen machines and a crowd of connected devices hang off one service, and the strips keep guarding the delicate stuff behind it. Lights that waver or a breaker that won’t behave may be a loose lug or a tired panel, so we rule that out first. A strip that soaked a big hit years back may be doing nothing now.',
+        body: 'Roughly one home in four in Crestview Hills is rented, and if your valuables come down to a TV, a laptop and a console, a couple of quality power strips are probably all you need, though a strip that soaked a big hit years back may be doing nothing now. The breaker-box unit is the better fit where a heat pump, an air handler, newer kitchen machines and a crowd of connected devices hang off one service, and the strips keep guarding the delicate stuff behind it. Lights that waver or a breaker that won’t behave may point to a loose lug or a tired panel rather than surges, so we rule that out first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Crestview Hills',

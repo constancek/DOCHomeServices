@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Census figures put 52.5% of homes in Finneytown in the 1940s and 1950s, and 88.9% are detached houses. A new water heater there usually means a basement install beside the furnace, a shared flue to check, and shutoff valves that have been in place a long time. Most of these basements are open enough to work in without much trouble. If it turns out your tank needs a thermostat or element rather than replacing, we’ll say that, and the price comes first.',
   emergencyParagraph:
-    'Leaking tank, first steps: twist the cold inlet shut, then close the gas cock or trip the heater’s breaker. Any gas odor sends everyone outdoors, switches untouched, to phone the gas utility. A sounding carbon monoxide alarm does too. Babies, grandparents and anyone ill feel a cold tap first; we fit most new tanks that day, weekends included.',
+    'If the tank is leaking, twist the cold inlet shut first, then close the gas cock or trip the heater’s breaker. Any gas odor sends everyone outdoors, with switches left untouched, to phone the gas utility, and a sounding carbon monoxide alarm means the same. Babies, grandparents and anyone ill feel a cold tap first, and for them the wait matters, so we fit most new tanks that day, weekends included.',
   commonIntro:
     'In Finneytown, these are the signs a tank has gone past repair:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Finneytown',
-        body: 'Work from the people and bathrooms, and from your heaviest hot water hour, not from the number printed on the old label. Gas service is common in Finneytown, and we match the fuel already in the house. Before quoting we inspect the gas line and venting, including how the new heater ties into a flue it may share with the furnace. Hamilton County handles the plumbing permit, and we pull it. We cart the old tank off. A tankless heater can be quoted if you ask, but we won’t push one.',
+        body: 'Work from the people and bathrooms, and from your heaviest hot water hour, not from the number printed on the old label. Gas service is common in Finneytown, and we match the fuel already in the house, so before quoting we inspect the gas line and venting, including how the new heater ties into a flue it may share with the furnace. Hamilton County handles the plumbing permit, which we pull, and we cart the old tank off once the new one is in. A tankless heater can be quoted if you ask, but we won’t push one.',
       },
       {
         title: 'Financing a New Water Heater in Finneytown',
@@ -42,7 +42,7 @@ export const finneytown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the basements of Springfield Township and the old flues that run through them. Licensed and insured technicians, drug-tested and background-checked, one flat price approved before work, and a family-owned company since 1993.',
+      'We know the basements of Springfield Township and the old flues that run through them. Our technicians are licensed and insured, drug-tested and background-checked, and you approve one flat price before work from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What will a new water heater cost in Finneytown?',

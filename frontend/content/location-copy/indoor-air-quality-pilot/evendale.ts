@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Evendale',
-        body: 'Humid Ohio Valley summers find their way into the basement of a tight house and stay. A dehumidifier on the HVAC system draws that moisture down across the house and keeps mold and mildew from settling in. Months of gas heat leave the air parched, which a humidifier on the furnace corrects. A purifier or media filter at the furnace pulls dust, dander and odors out of every room the ductwork reaches.',
+        body: 'Humid Ohio Valley summers find their way into the basement of a tight house and stay. A dehumidifier on the HVAC system draws that moisture down across the house and keeps mold and mildew from settling in. Winter brings the opposite problem, since months of gas heat leave the air parched, and a humidifier on the furnace corrects it. All year, a purifier or media filter at the furnace pulls dust, dander and odors out of every room the ductwork reaches.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Indoor Air Quality',

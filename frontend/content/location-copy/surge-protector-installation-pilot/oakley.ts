@@ -31,11 +31,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Oakley',
-        body: 'Renting in one of the newer buildings and guarding a TV and a desktop is a job for good strips, not for us, and we’ll tell a renter that on the phone. Owners face a different choice when the house runs a heat pump or central air, a gas furnace, a fridge and washer with electronic controls, and a mesh router feeding cameras and speakers; strips then become the backup layer. Odd flicker or a breaker that won’t settle may also trace to wiring or the panel itself, which we test before recommending any protector. Any strip that once absorbed a big hit could be finished.',
+        body: 'Renting in one of the newer buildings and guarding a TV and a desktop is a job for good strips, not for us, and we’ll tell a renter that on the phone. Owners face a different choice when the house runs a heat pump or central air, a gas furnace, a fridge and washer with electronic controls, and a mesh router feeding cameras and speakers; strips then become the backup layer behind a protector at the panel. Odd flicker or a breaker that won’t settle may also trace to wiring or the panel itself, which we test before recommending any protector. Whichever layer you rely on, a strip that once absorbed a big hit could be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Oakley',
-        body: 'We start by opening the panel to confirm a free space in a position the device can use. When the panel is already full or showing its age, it gets fixed first, through Electrical Panel Replacement if you want it, never without your say. Code and the maker’s installation sheet govern the work. In Oakley, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we handle the paperwork and the inspection where one applies.',
+        body: 'We start by opening the panel to confirm there’s a free space in a position the device can use. If the panel is already full or showing its age, it gets fixed first, through Electrical Panel Replacement if you want it, and never without your say. From there the install follows code and the maker’s installation sheet. In Oakley, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we handle the paperwork and the inspection where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Oakley Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const oakley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does whole-home surge protection cost in Oakley?',
-        a: 'We give a flat rate once the panel has been checked. The panel’s configuration and the device’s location drive the price, with any code work included in the quote. Qualifying homeowners can use financing, and you approve the figure before installation starts.',
+        a: 'We give a flat rate once the panel has been checked, because the panel’s configuration and where the device goes drive the price. Any code work is included in that quote, you approve the figure before installation starts, and qualifying homeowners can use financing.',
       },
       {
         q: 'Will a whole-home surge protector save all my electronics?',

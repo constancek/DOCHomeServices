@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Most repipes in Villa Hills are about untangling a supply system that has turned into a patchwork after decades of one-off fixes. Census figures put the median build year at 1981, with nearly half the houses from the 1960s and 1970s, when some still went in with galvanized runs. Later repairs spliced in copper, and some houses carry polybutylene that splits at its fittings. Eight in ten homes are detached. We map every run first and put a priced scope in front of you before work starts.',
+    'Most repipes in Villa Hills are about untangling a supply system that has turned into a patchwork after decades of one-off fixes. Census figures put the median build year at 1981, with nearly half the houses from the 1960s and 1970s, when some still went in with galvanized runs. Later repairs spliced in copper, and some houses carry polybutylene that splits at its fittings. With eight in ten homes detached, each house tends to carry its own mix of all three, so we map every run first and put a priced scope in front of you before work starts.',
   commonIntro:
     'In the houses of Villa Hills, a patched-together supply system usually shows its age like this.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Villa Hills',
-        body: 'You keep living in the house. We go one area at a time, shut the water off only briefly when a new section has to be joined and give you warning before each break. A repipe here takes a few days to a week depending on home size. We arrive when promised, tell you each evening what comes next and clean as we go. We pull the permit where code requires one.',
+        body: 'You keep living in the house while we work. We go one area at a time, shut the water off only briefly when a new section has to be joined and give you warning before each break. Depending on home size, a repipe here takes a few days to a week, and through it we arrive when promised, tell you each evening what comes next and clean as we go. We pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Repiping',

@@ -27,7 +27,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Wetherington',
-        body: 'Open floor plans are the main puzzle in Wetherington, because one big room may hold the kitchen, the eating area and the sofa, and each wants different light. We give the counters and island focused task light, often recessed lights or pendants, so prep work never happens in shadow. The sitting area gets a gentle general layer plus accent light on a mantel, shelving or artwork. Bedrooms and baths get fixtures that suit their finishes. In the basement or garage we spread light so no corner stays black. If one fixture goes dark, test it with a bulb you know works and check the panel.',
+        body: 'Open floor plans are the main puzzle in Wetherington, because one big room may hold the kitchen, the eating area and the sofa, and each wants different light. We give the counters and island focused task light, often recessed lights or pendants, so prep work never happens in shadow. The sitting area gets a gentle general layer plus accent light on a mantel, shelving or artwork. Bedrooms and baths get fixtures that suit their finishes, and in the basement or garage we spread light so no corner stays black. If one fixture goes dark later, test it with a bulb you know works and check the panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Wetherington',
@@ -48,7 +48,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'How do you plan lighting for an open kitchen and great room?',
-        a: 'We split the space by what happens in each part. Counters and the island get strong task light, the seating area gets a softer layer with an accent or two, and the dining table gets a fixture of its own. Basements and garages get even coverage, and every room keeps its own style.',
+        a: 'We split the space by what happens in each part. Counters and the island get strong task light, the seating area gets a softer layer with an accent or two, and the dining table gets a fixture of its own. The same thinking carries through the rest of the house, so basements and garages get even coverage, and every room keeps its own style.',
       },
       {
         q: 'Can a house built in the last few decades still have wiring surprises?',

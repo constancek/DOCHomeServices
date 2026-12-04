@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, most of our basement lighting work turns a plain utility cellar into a room people want to sit in. Ground was broken for the planned village in 1923, Census figures put the median house at 1945, and over six in ten predate 1950. Below those houses you usually find plaster or bare joists overhead, the laundry, a workbench and switches older than the owners. Detached houses, attached homes and small apartment buildings all mix here. We study the ceiling and the circuit before naming a price.',
+    'In Mariemont, most of our basement lighting work turns a plain utility cellar into a room people want to sit in. Ground was broken for the planned village in 1923, Census figures put the median house at 1945, and over six in ten predate 1950. Below those houses you usually find plaster or bare joists overhead, the laundry, a workbench and switches older than the owners. Detached houses, attached homes and small apartment buildings all mix here. Since the ceiling and the circuit decide most of the work, we study both before naming a price.',
   commonIntro:
     'In Mariemont, homeowners usually call about basement lighting for one of these:',
   localFaqs: [

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'In Sayler Park, half the homes went up in 1939 or earlier, according to Census figures, and about six in ten are lived in by their owners. Many prewar houses have had their service enlarged, but some still carry a small original one with no spare capacity for a 240-volt line. The postwar houses among them tend to have crammed panels. We open the panel and total the load before any figure is mentioned, tell you if the trickle cord suits you, and fix the price before a wire moves.',
+    'In Sayler Park, half the homes went up in 1939 or earlier, according to Census figures, and about six in ten are lived in by their owners. Many prewar houses have had their service enlarged, but some still carry a small original one with no spare capacity for a 240-volt line, and the postwar houses among them tend to have crammed panels. Since the age of a house doesn’t settle which case you have, we open the panel and total the load before any figure is mentioned, tell you if the trickle cord suits you, and fix the price before a wire moves.',
   commonIntro:
     'In the city’s westernmost neighborhood, these four situations bring us most of our charger calls.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Sayler Park',
-        body: 'With a Level 2 unit, the car recharges overnight while the house is quiet. It fills the battery at a much quicker pace than an ordinary receptacle, so the car spends less of its life tethered and each charge stretches further. You stop circling for a free public station or waiting for someone else’s car to finish. Plugging in at home generally costs less than paying at those stations, and plenty of utilities knock the price down for off-peak use. Getting the breaker size, conductor gauge and grounding right keeps a prewar house from overheating under the new load. Buyers are starting to ask about chargers on house tours, too.',
+        body: 'With a Level 2 unit, the car recharges overnight while the house is quiet. It fills the battery at a much quicker pace than an ordinary receptacle, so the car spends less of its life tethered and each charge stretches further, and you stop circling for a free public station or waiting for someone else’s car to finish. Plugging in at home generally costs less than paying at those stations, and plenty of utilities knock the price down for off-peak use. The wiring has to suit the house, though, and getting the breaker size, conductor gauge and grounding right keeps a prewar house from overheating under the new load. Buyers are starting to ask about chargers on house tours, too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Sayler Park',
-        body: 'The slow cord is enough for some households. Someone who works from home or drives little, and parks within reach of a solid outlet, may never need more than that 120-volt trickle, which recovers only a few miles each hour, and we’ll be honest about it. Once the driving gets daily and long, or a second electric car turns up, Level 2 on a 240-volt line of its own is the fix. Find out whether that outlet’s breaker feeds other rooms, and if the cord needs an extension to reach, or the receptacle wobbles or feels warm, stop using it. Curbside parking usually makes home charging a non-starter.',
+        body: 'The slow cord is enough for some households. Someone who works from home or drives little, and parks within reach of a solid outlet, may never need more than that 120-volt trickle, even though it recovers only a few miles each hour, and we’ll be honest about it. Before leaning on it, find out whether that outlet’s breaker feeds other rooms, and stop using it if the cord needs an extension to reach or the receptacle wobbles or feels warm. Once the driving gets daily and long, or a second electric car turns up, Level 2 on a 240-volt line of its own is the fix. Where you park matters too, since curbside parking usually makes home charging a non-starter.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Sayler Park',

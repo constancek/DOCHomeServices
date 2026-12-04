@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Roughly three households in four rent in Lincoln Heights, Census counts show, so a charger request there usually begins with the landlord or property manager. The median home dates to 1973, and breaker panels from the 1960s and 1970s tend to be full of circuits. Close to half of homes heat with electricity, which eats into the service’s spare room. We start by opening the panel and working out the load, we’ll say if a Level 1 cord covers your driving, and the price is fixed before anything is wired.',
+    'Roughly three households in four rent in Lincoln Heights, Census counts show, so a charger request there usually begins with the landlord or property manager. The building is the next question. The median home dates to 1973, breaker panels from the 1960s and 1970s tend to be full of circuits, and close to half of homes heat with electricity, which eats into the service’s spare room. So we start by opening the panel and working out the load, we’ll say if a Level 1 cord covers your driving, and the price is fixed before anything is wired.',
   commonIntro:
     'Most households in Lincoln Heights rent, so these situations come to us from owners, landlords and tenants alike.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Lincoln Heights',
-        body: 'A Level 2 unit brings the battery back far quicker than a household socket, so every charge carries you further and the car is idle less often. Plug in overnight at a house in Lincoln Heights and the morning starts with a full battery, with no hunt for a public station or line. Power bought at home usually costs less than a public station, and off-peak rates from many utilities make it cheaper still. Correct breaker size, solid wiring and good grounding keep a crowded 1970s panel from overheating. Landlords and sellers should know buyers are starting to want one.',
+        body: 'A Level 2 unit brings the battery back far quicker than a household socket, so every charge carries you further and the car is idle less often. Plug in overnight at a house in Lincoln Heights and the morning starts with a full battery, with no hunt for a public station or line. Power bought at home usually costs less than a public station, and off-peak rates from many utilities make it cheaper still. Correct breaker size, solid wiring and good grounding keep a crowded 1970s panel from overheating under that nightly load. The charger also counts when a house changes hands, so landlords and sellers should know buyers are starting to want one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Lincoln Heights',
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Lincoln Heights',
-        body: 'In Lincoln Heights, the load calculation decides whether a panel can take a charger; the build year doesn’t. With room, a dedicated circuit goes in. Without it, the owner gets separate prices for load management and for a panel or service upgrade, then picks. We take out the permit and book the inspection, and on a rental the owner signs off on every step.',
+        body: 'In Lincoln Heights, the load calculation decides whether a panel can take a charger; the build year doesn’t. If the panel has room, a dedicated circuit goes in. If it doesn’t, the owner gets separate prices for load management and for a panel or service upgrade, then picks. Either way, we take out the permit and book the inspection, and on a rental the owner signs off on every step.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lincoln Heights Choose Us for EV Charger Installation',

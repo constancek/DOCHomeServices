@@ -14,7 +14,7 @@ export const norwood: LocationServiceCopy = {
     },
     {
       q: 'I own a four-family in Norwood. Should my tenants call you about a damaged mast?',
-      a: 'They should report it to you, and you book the work. ORC 5321.04 requires Ohio landlords to keep the electrical systems they supply in good and safe working order. We repair masts, not leases. One mast can feed a whole building, so we plan the shutoff with you and every unit hears when the power drops.',
+      a: 'They should report it to you, and you book the work. ORC 5321.04 requires Ohio landlords to keep the electrical systems they supply in good and safe working order, so the mast is yours to arrange, while lease matters stay between you and your tenants. Because one mast can feed a whole building, we plan the shutoff with you and every unit hears when the power drops.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Norwood',
-        body: 'Where the overhead conductors clamp onto the building is the dividing line. The utility’s responsibility covers the span back to the pole, and the meter. Owners in Norwood are responsible for the rest, meaning mast, weatherhead, riser, entrance cable and meter box. The order runs utility shutoff, our repair (one working day for most jobs), inspection and utility turn-on. Filing the permit at booking keeps that chain moving.',
+        body: 'Where the overhead conductors clamp onto the building is the dividing line between what the utility owns and what you own. The utility’s responsibility covers the span back to the pole, plus the meter, while owners in Norwood are responsible for the rest, meaning mast, weatherhead, riser, entrance cable and meter box. A repair runs in a set order: utility shutoff, our repair (one working day for most jobs), inspection and utility turn-on. Because each step waits on the one before it, filing the permit at booking keeps that chain moving.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Mast Repair',

@@ -14,7 +14,7 @@ export const avondale: LocationServiceCopy = {
     },
     {
       q: 'Who inspects storm repairs to a meter or mast in Avondale?',
-      a: 'Because the neighbourhood belongs to the City of Cincinnati, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections there. Urgent repairs may begin before the application goes in, yet it must still be filed and passed, or Duke will not power the building back up. Our office takes care of both steps.',
+      a: 'Because the neighborhood belongs to the City of Cincinnati, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections there. Urgent repairs may begin before the application goes in, yet it must still be filed and passed, or Duke will not power the building back up. Our office takes care of both steps, so the paperwork never holds up your reconnection.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Avondale',
-        body: 'Streetlights are on along Reading Road and your building is still black. Duke Energy Ohio owns the poles, the service wires and the meters, but the enclosures, riser, weatherhead, conductors and panels belong to the owner. Duke puts its own equipment back and goes no further, leaving damaged gear off because its crew can’t safely tie into it. Before the meters go back, a licensed electrician must repair the damage and an inspector must approve it. We picture the damage, rebuild what broke and arrange the inspection, then send Duke what it needs for the reconnect.',
+        body: 'Streetlights are on along Reading Road and your building is still black, and the reason usually comes down to who owns what. Duke Energy Ohio owns the poles, the service wires and the meters, but the enclosures, riser, weatherhead, conductors and panels belong to the owner. Duke puts its own equipment back and goes no further, leaving damaged gear off because its crew can’t safely tie into it, so before the meters go back, a licensed electrician must repair the damage and an inspector must approve it. We picture the damage, rebuild what broke and arrange the inspection, then send Duke what it needs for the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Avondale',
-        body: 'City lots are tight, so a wire that drops can end up over a stoop or a shared walkway. Consider it energised and keep tenants, children and dogs well clear. Limbs caught on a line are the crews’ problem, and the calls go to 911 and Duke before any electrician. A portable generator sits out in the yard, far from open windows, with cords running indoors to the fridge or a lamp; wired into a socket or panel without a transfer switch, it sends current back toward the crew. Leave a main that trips twice switched off. Tell us about meter damage before anyone sweeps up.',
+        body: 'City lots are tight, so a wire that drops can end up over a stoop or a shared walkway. Consider it energized and keep tenants, children and dogs well clear. Limbs caught on a line are the crews’ problem, so the calls go to 911 and Duke before any electrician. If you run a portable generator, it sits out in the yard, far from open windows, with cords running indoors to the fridge or a lamp, because wired into a socket or panel without a transfer switch it sends current back toward the crew. Leave a main that trips twice switched off, and tell us about meter damage before anyone sweeps up, so we see it as it is.',
       },
       {
         title: 'Surge Damage After a Storm in Avondale',
@@ -42,7 +42,7 @@ export const avondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Avondale Call Us After a Storm',
     whyParagraph:
-      'Buildings left powerless by wind jump our queue. Licensed electricians document every failure for the claim, rebuild the riser, meter row or conductors, take the IBI inspector through the work and fix the owner’s price beforehand.',
+      'Buildings left powerless by wind jump our queue. Our licensed electricians document every failure for the claim, rebuild the riser, meter row or conductors, and take the IBI inspector through the work, with the owner’s price fixed beforehand.',
     sharedFaqs: [
       {
         q: 'Why is my building in Avondale still off when the block has power?',
@@ -50,7 +50,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Which documents will an insurer want after storm damage in Avondale?',
-        a: 'Expect to send photos showing the broken parts in place, plus our itemised bill for materials and labour. Both arrive once the work wraps up. Damage on the owner’s equipment is claimed on the building’s policy, never with Duke, and the adjuster rules on it. Qualifying homeowners may finance.',
+        a: 'Expect to send photos showing the broken parts in place, plus our itemized bill for materials and labor, and we hand you both once the work wraps up. Damage on the owner’s equipment is claimed on the building’s policy, never with Duke, and the adjuster rules on it. Qualifying homeowners may also finance the repair rather than pay it all at once.',
       },
       {
         q: 'How soon can you get to Avondale after a storm?',

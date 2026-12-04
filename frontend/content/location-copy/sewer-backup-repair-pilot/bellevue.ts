@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Across the Ohio from Mount Adams sits Bellevue, with some of the oldest housing on the Kentucky bank. Nearly two in three homes went up in 1939 or before, by Census figures, and over eight in ten predate 1960. Laterals of that vintage are clay or cast iron, and roots find their seams. Sewage from a blocked line usually shows first at the basement floor drain. The camera tells whether the plug is yours or in the public sewer, and you approve the price in writing before we start.',
+    'Across the Ohio from Mount Adams sits Bellevue, with some of the oldest housing on the Kentucky bank: nearly two in three homes went up in 1939 or before, by Census figures, and over eight in ten predate 1960. Laterals of that vintage are clay or cast iron, and roots find their seams, so when one blocks, sewage usually shows first at the basement floor drain. The camera then tells whether the plug is yours or in the public sewer, and you approve the price in writing before we start.',
   emergencyParagraph:
     'Sewage spreading across a basement in Bellevue is a germ hazard, so youngsters and pets belong on the floors above. Nobody in the building, the upstairs flats included, flushes or runs a tap. If the level keeps rising and you can reach the main valve without wading, close it. Most calls get a plumber to Bellevue that day, weekends too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Bellevue',
-        body: 'A cable shaves a channel through the roots and leaves them holding fast in the seam, so they fill back in and the line shuts on the same calendar. Owners in Bellevue who have paid to snake one old lateral more than once were paying for a diagnosis nobody made. A camera trip shows the open seam, crack or sag behind it all.',
+        body: 'A cable shaves a channel through the roots but leaves them holding fast in the seam, so they fill back in and the line shuts again on the same calendar. Owners in Bellevue who have paid to snake one old lateral more than once were really paying, each time, for a diagnosis nobody made. A camera trip breaks that cycle by showing the open seam, crack or sag behind it all, so the repair goes where the roots get in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do if sewage starts coming up in a house in Bellevue?',
-        a: 'Keep kids and pets well back and stop every flush and faucet, upstairs flats included. If water keeps coming and the main valve is a dry step away, close it. Sewage-soaked carpet, drywall or subfloor is porous and contaminated, so out it goes. Then ring us.',
+        a: 'Keep kids and pets well back and stop every flush and faucet, upstairs flats included, since all of it drains toward the same blockage. If water keeps coming and the main valve is a dry step away, close it. Sewage-soaked carpet, drywall or subfloor is porous and contaminated, so out it goes. Once the flow has stopped, ring us.',
       },
       {
         q: 'How much does sewer backup repair cost in Bellevue?',

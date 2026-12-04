@@ -31,16 +31,16 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Hyde Park?',
-        body: 'It depends on what’s behind the walls, not on the year the house went up. A 1938 Hyde Park house might already be mostly rewired and need only repairs: a loose connection, a tired breaker, GFCI protection added by the sinks. A panel that’s too small for the house you live in now gets replaced. If cloth or knob-and-tube wire still feeds much of the house, we price a rewire next to spot repairs and plan it around your plaster and trim. You keep the report and can hire anyone. We pull the permit and arrange the inspection.',
+        body: 'It depends on what’s behind the walls, not on the year the house went up. A 1938 Hyde Park house might already be mostly rewired and need only repairs: a loose connection, a tired breaker, GFCI protection added by the sinks. A panel that’s too small for the house you live in now gets replaced. If cloth or knob-and-tube wire still feeds much of the house, we price a rewire next to spot repairs and plan it around your plaster and trim. Whatever the report recommends, it’s yours to keep and you can hire anyone for the work, and if that’s us, we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Hyde Park Homeowners Call Us',
     whyParagraph:
-      'Hyde Park owners often have years of remodels layered on old wiring, and we sort out which is which. Our electricians are licensed and insured, background-checked and drug-tested. Family owned since 1993.',
+      'Hyde Park owners often have years of remodels layered on old wiring, and we sort out which is which. The electricians doing that work are licensed and insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Hyde Park?',
-        a: 'You get a flat rate before we start. A three-floor house with a finished basement takes longer than a small bungalow, and a pre-sale inspection covers more than a check before installing a car charger. Financing is available if repairs follow.',
+        a: 'You get a flat rate before we start. A three-floor house with a finished basement takes longer than a small bungalow, and a pre-sale inspection covers more than a check before installing a car charger, so both the house and the reason for the visit set the figure. If repairs follow, financing is available.',
       },
       {
         q: 'What does the inspection cover?',

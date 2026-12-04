@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is mostly mid-century and mostly rented: Census figures show 65.7% of homes are rented and 44.5% are in buildings of five or more units. Inside an apartment, a tankless switch is the owner’s project, and an electric heater can want more panel capacity than an older building’s service offers. Houses along Harrison and Montana Avenues mostly date from the 1950s and 1960s, with a basement wall to hang one on and a vent run separately from the furnace flue. Price fixed before any work.',
+    'Westwood is mostly mid-century and mostly rented; Census figures show 65.7% of homes are rented and 44.5% are in buildings of five or more units. Inside an apartment, the owner takes on a tankless switch, and an electric heater can want more panel capacity than an older building’s service offers. Houses along Harrison and Montana Avenues mostly date from the 1950s and 1960s, with a basement wall to hang one on and a vent run separately from the furnace flue. We fix the price before any work.',
   emergencyParagraph:
-    'Water at the heater: close its cold-water valve, then gas or breaker, and in an apartment, tell management. Gas smell: leave, switches untouched, call the gas company from the sidewalk. Carbon monoxide alarm: the building empties first. No hot water is urgent where babies, older tenants or anyone ill live. Same day on most calls, weekends included.',
+    'Water at the heater means closing its cold-water valve, then the gas or breaker, and in an apartment, telling management. Smell gas and you leave, switches untouched, and call the gas company from the sidewalk. The building empties first when a carbon monoxide alarm sounds. Where babies, older tenants or anyone ill live, no hot water is urgent, and most calls are reached the same day, weekends included.',
   commonIntro:
     'For tankless units in Westwood, these are the calls we get most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westwood: LocationServiceCopy = {
     },
     {
       q: 'Can you replace tankless units across an apartment building in Westwood?',
-      a: 'Yes. We look at each unit’s gas or electric supply, venting and panel capacity, then price the building unit by unit so you can do the worst first. Financing is available for multi-unit work, with an instant credit decision on approval and no prepayment penalties.',
+      a: 'Yes. We look at each unit’s gas or electric supply, venting and panel capacity, then price the building unit by unit so you can do the worst first. Multi-unit work can be financed, with an instant credit decision on approval and no prepayment penalties.',
     },
   ],
   overrides: {
@@ -29,20 +29,20 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Westwood',
-        body: 'No stored tankful: the heater warms water while it flows, keeping up between tenants’ showers, and hanging it on a wall frees closet floor. Fit turns on fixtures used at once and on supply: gas pipe size and venting for gas models, panel room for electric ones. In a house off Harrison Avenue from the 1950s or 1960s, the vent typically leaves through a basement wall. We pull the permit where one is needed. For a single working tank in a small apartment, a new tank is often the better buy, and we say so.',
+        body: 'With no stored tankful, the heater warms water while it flows and keeps up between tenants’ showers, and hanging it on a wall frees closet floor. Fit turns on the fixtures used at once and on supply, which means gas pipe size and venting for gas models and panel room for electric ones. In a house off Harrison Avenue from the 1950s or 1960s, the vent typically leaves through a basement wall. Where a permit is needed, we pull it. A new tank is often the better buy for a single working tank in a small apartment, and we say so.',
       },
       {
         title: 'Tankless Water Heater Repair in Westwood, and When You Don’t Need It',
-        body: 'Cheap causes come first, for tenants and owners alike. Was the yellow gas handle closed, or an electric model’s breaker tripped? A gas heater runs its board on house current, so a popped GFCI or a blackout along Harrison Avenue stops it. When flow drops, wash the intake screen. A faucet barely opened may not ask enough of the burner, and a quick cold slug between tenants’ showers is ordinary. We’re needed for codes that keep coming back, seesawing water, mid-shower shutoffs, flame faults, scale, or water at the heater. Repair or replace goes by that heater; the owner sees both prices and decides.',
+        body: 'Cheap causes come first, for tenants and owners alike. Look at whether the yellow gas handle got closed or an electric model’s breaker tripped. A gas heater runs its board on house current, so a popped GFCI or a blackout along Harrison Avenue stops it. Wash the intake screen when flow drops. A faucet barely opened may not ask enough of the burner, and a quick cold slug between tenants’ showers is ordinary. Call us for codes that keep coming back, seesawing water, mid-shower shutoffs, flame faults, scale, or water at the heater. Repair or replace is judged on that heater, and the owner sees both prices before deciding.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Westwood',
-        body: 'Every unit should be descaled yearly: cleaning solution circulates through the heat exchanger from the service valves and lifts the minerals water leaves behind. The intake screen is washed, venting and condensate lines on gas units are checked, and heat and flow are tested. Owners along Montana or Harrison with many units can book a whole building in one round.',
+        body: 'Every unit should be descaled yearly, with cleaning solution circulating through the heat exchanger from the service valves to lift the minerals water leaves behind. We also wash the intake screen, check venting and condensate lines on gas units, and test heat and flow. Owners along Montana or Harrison with many units can book a whole building in one round.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Westwood Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'In Westwood, most of our tankless calls come from building owners and managers, with mid-century houses making up the rest. Background checks and drug tests on every employee, licensed and insured, and flat prices approved before work.',
+      'In Westwood, most of our tankless calls come from building owners and managers, with mid-century houses making up the rest. We run background checks and drug tests on every employee, carry licenses and insurance, and get flat prices approved before work.',
     sharedFaqs: [
       {
         q: 'How is tankless work priced in Westwood?',
@@ -54,7 +54,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'How often do tankless units need service?',
-        a: 'Yearly, for descaling. Between visits, handy maintenance staff can close the service valves and wash the intake screen. The descaling flush, vent checks and anything on the gas side are ours, so the unit is tested afterward.',
+        a: 'Yearly, for descaling. Handy maintenance staff can close the service valves and wash the intake screen between visits. We handle the descaling flush, the vent checks and anything on the gas side, so the unit gets tested afterward.',
       },
     ],
   },

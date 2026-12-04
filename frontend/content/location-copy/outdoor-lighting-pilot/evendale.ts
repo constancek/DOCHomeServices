@@ -27,7 +27,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Evendale',
-        body: 'On lots this size, a 12-volt transformer carries most of the load, powering path lights along the walk, uplights into mature trees, well lights among the shrubs and step lights on the deck. On the house, line-voltage fixtures take the place of stock lanterns and add motion lights at the side and rear. Each one needs a wet-location rating, because indoor hardware used outdoors survives only a season or two. LED holds running costs down. When an old kit goes out, start with the GFCI outlet it plugs into and the timer.',
+        body: 'On lots this size, a 12-volt transformer carries most of the load, powering path lights along the walk, uplights into mature trees, well lights among the shrubs and step lights on the deck. On the house, line-voltage fixtures take the place of stock lanterns and add motion lights at the side and rear. Each one needs a wet-location rating, because indoor hardware used outdoors survives only a season or two, and LED holds running costs down. When an old kit goes out, start with the GFCI outlet it plugs into and the timer before assuming the fixtures are finished.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Evendale',
@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Evendale',
-        body: 'Buried cable here sits through about 100 nights a year at or below freezing, per NOAA. We use outdoor-rated cable, seal every splice, and add GFCI protection and a dedicated circuit if the load needs it. The Weather Service gauges Mill Creek right in the village, so if floodwater reaches your yard lighting, leave it off until we test it. The Inspection Bureau, Inc. handles electrical permits here, and we file where one applies.',
+        body: 'Buried cable here sits through about 100 nights a year at or below freezing, per NOAA, so we use outdoor-rated cable, seal every splice, and add GFCI protection and a dedicated circuit if the load needs it. Floodwater is a risk as well, because the Weather Service gauges Mill Creek right in the village, and if it reaches your yard lighting, leave the lights off until we test them. The Inspection Bureau, Inc. handles electrical permits here, and we file where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Outdoor Lighting',

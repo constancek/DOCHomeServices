@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Lockland',
-        body: 'In Lockland, switching a garage to LED buys far more light for the electricity than the old socket, and a good LED outlasts a stack of bulbs, so the stepladder stays on its hook. NOAA’s 1991 to 2020 normals give CVG a January low near 23°F, and below its rating a cheap LED may blink or stay dark, so unheated garages here get cold-rated shop lights or sealed utility fixtures. We aim for roughly 4000K, crisp but not icy blue. A dead light deserves a fresh bulb and a switch and breaker check first. We plan from how the space gets used, then wire, place, install and test to code.',
+        body: 'In Lockland, switching a garage to LED buys far more light for the electricity than the old socket, and a good LED outlasts a stack of bulbs, so the stepladder stays on its hook. Cold is the catch. NOAA’s 1991 to 2020 normals give CVG a January low near 23°F, and below its rating a cheap LED may blink or stay dark, so unheated garages here get cold-rated shop lights or sealed utility fixtures. For color, we aim for roughly 4000K, crisp but not icy blue. If an existing light has died, a fresh bulb and a switch and breaker check come first. For new lighting, we plan from how the space gets used, then wire, place, install and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in Lockland',

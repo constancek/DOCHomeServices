@@ -28,15 +28,15 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Crestview Hills',
-        body: 'A GFCI tallies the current heading out on the hot side against what makes it home on the neutral. The instant those totals split, it assumes the missing part is crossing someone’s body and drops power. Water doesn’t enter into it directly, although a splash by the sink is the classic reason for that split. Code asks for this protection in a bathroom, the kitchen, the garage, an unfinished basement and every outdoor spot. A 1980s townhome in Crestview Hills may cover some of those yet skip the patio or a finished lower level. USB receptacles earn their place on a nightstand or a home-office wall.',
+        body: 'A GFCI tallies the current heading out on the hot side against what makes it home on the neutral. The instant those totals split, it assumes the missing part is crossing someone’s body and drops power. Water doesn’t enter into it directly, although a splash by the sink is the classic reason for that split. Code asks for this protection in a bathroom, the kitchen, the garage, an unfinished basement and every outdoor spot, and a 1980s townhome in Crestview Hills may cover some of those yet skip the patio or a finished lower level. While those get sorted, USB receptacles are worth a thought too, since they earn their place on a nightstand or a home-office wall.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Crestview Hills',
-        body: 'Three quick looks can save you our visit. First, hunt down any GFCI in a bathroom, the garage or on the patio and push its button, because one tripped device can kill receptacles two rooms away. Second, open the panel door and look for a handle resting in the middle or flipped over. Third, try the wall switches by the doorway, since a 1980s bedroom often has half a receptacle on one. A USB port or app-controlled switch adds comfort; it fixes nothing that’s broken. Heat at the plate, a buzz, brown marks or sparking, or a breaker that won’t hold after one try, is ours to handle.',
+        body: 'Three quick looks can save you our visit. First, hunt down any GFCI in a bathroom, the garage or on the patio and push its button, because one tripped device can kill receptacles two rooms away. Second, open the panel door and look for a handle resting in the middle or flipped over. Third, try the wall switches by the doorway, since a 1980s bedroom often has half a receptacle on one. Upgrades are a separate matter, because a USB port or app-controlled switch adds comfort but fixes nothing that’s broken. Heat at the plate, a buzz, brown marks or sparking, or a breaker that won’t hold after one try, is ours to handle.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Crestview Hills',
-        body: 'In Crestview Hills, extra receptacles or a dedicated desk circuit begin with a look inside your panel and the cable behind it. Condo panels are sometimes packed tight, and when yours has nowhere to land a new breaker, the estimate lists Electrical Panel Replacement beside the outlet work. Damaged or undersized cable is handled the same way, under Home Rewiring. You pick. Installation follows code, and if the job needs a permit, we file it and schedule the inspector.',
+        body: 'In Crestview Hills, extra receptacles or a dedicated desk circuit begin with a look inside your panel and the cable behind it. Condo panels are sometimes packed tight, and when yours has nowhere to land a new breaker, the estimate lists Electrical Panel Replacement beside the outlet work. Damaged or undersized cable is handled the same way, listed under Home Rewiring, and you pick which options go ahead. Installation follows code, and if the job needs a permit, we file it and schedule the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Switches and Outlets',
@@ -45,11 +45,11 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price outlet and switch work in Crestview Hills?',
-        a: 'Testing happens before any number. After that you see one flat figure, and nothing starts until you sign off. What moves it is the device count, any GFCI or USB units in the mix, and whether the condo panel or the cable behind it needs attention. Financing can spread a bigger job out.',
+        a: 'We test before giving any number, then you see one flat figure, and nothing starts until you sign off. What moves it is the device count, any GFCI or USB units in the mix, and whether the condo panel or the cable behind it needs attention. If that adds up to a bigger job, financing can spread it out.',
       },
       {
         q: 'Why is the outlet by my kitchen sink a different kind?',
-        a: 'That’s probably a GFCI. It balances what leaves through the hot slot with what returns, and when even a little goes astray, maybe through a hand on a wet faucet, it shuts the circuit down. It never detects water. It detects the leak water tends to cause.',
+        a: 'That’s probably a GFCI. It balances what leaves through the hot slot with what returns, and when even a little goes astray, maybe through a hand on a wet faucet, it shuts the circuit down. It never detects water itself; it detects the leak water tends to cause, which is why it sits beside the sink.',
       },
       {
         q: 'Could I just swap a worn receptacle in my townhome myself?',

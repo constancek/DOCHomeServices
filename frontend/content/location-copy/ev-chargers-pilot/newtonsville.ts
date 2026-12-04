@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Newtonsville, in Wayne Township, is about nine in ten single detached houses, and a similar share are owner-occupied, per Census figures. Owners deciding for themselves keeps a charger project uncomplicated. Most houses rose between the 1960s and the 1990s, and the older ones frequently carry panels with every slot spoken for. Over half heat with electricity, too. We look over the panel and tally the load first, say when the trunk cord covers your mileage, and quote one price ahead of any work.',
+    'Newtonsville, in Wayne Township, is about nine in ten single detached houses, and a similar share are owner-occupied, per Census figures. Owners deciding for themselves keeps a charger project uncomplicated. Most houses rose between the 1960s and the 1990s, and the older ones frequently carry panels with every slot spoken for, while over half heat with electricity, which already puts a heavy load on the panel a charger joins. We look over the panel and tally the load first, say when the trunk cord covers your mileage, and quote one price ahead of any work.',
   commonIntro:
     'Owner-occupied houses from the 1960s onward account for most charger work we take on around Newtonsville.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Newtonsville',
-        body: 'Time is what home charging mostly buys back out here. Level 2 gear brings a battery up dramatically faster than a wall receptacle, so the car greets you ready at dawn and detours to public stations disappear. Plugging in at your own place tends to cost less than public plugs, and many utilities sell off-peak power cheaper, so ask yours what it offers. Professional installation pairs the right breaker with the right conductor and a proper ground, and nothing overheats on a panel already feeding electric heat. A charger can also sweeten things when you sell a house in Newtonsville.',
+        body: 'Time is what home charging mostly buys back out here. Level 2 gear brings a battery up dramatically faster than a wall receptacle, so the car greets you ready at dawn and detours to public stations disappear. It tends to save money as well, since plugging in at your own place costs less than public plugs, and many utilities sell off-peak power cheaper, so ask yours what it offers. Getting there safely depends on the install. Professional work pairs the right breaker with the right conductor and a proper ground, so nothing overheats on a panel already feeding electric heat. A charger can also sweeten things when you sell a house in Newtonsville.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Newtonsville',
-        body: 'Level 2 isn’t for everyone. Light daily mileage, plus a car parked beside a dependable receptacle, often means the 120-volt cord packed with the vehicle is enough, and we’ll be honest if that’s your situation. Check whether that receptacle sits on its own breaker. Don’t lengthen the cord with an extension, and skip any old receptacle that wobbles or warms. Long commutes or two EVs usually justify Level 2 on its own 240-volt circuit. If the car can only park along the road, a home charger generally won’t work.',
+        body: 'Level 2 isn’t for everyone. Light daily mileage, plus a car parked beside a dependable receptacle, often means the 120-volt cord packed with the vehicle is enough, and we’ll be honest if that’s your situation. If you go that route, check whether that receptacle sits on its own breaker, don’t lengthen the cord with an extension, and skip any old receptacle that wobbles or warms, since the cord pulls current through it for hours at a time. Long commutes or two EVs are a different story and usually justify Level 2 on its own 240-volt circuit. Whatever you choose, if the car can only park along the road, a home charger generally won’t work.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Newtonsville',
-        body: 'We judge capacity by load calculation, never by the year of construction. Spare room earns a dedicated circuit. A full panel gets two prices laid next to each other, one for a load-management device and one for a bigger panel or a service upgrade, and you pick. Clermont County Building Inspection issues permits across Wayne Township, and we pull ours and book the final inspection.',
+        body: 'We judge capacity by load calculation, never by the year of construction. If the panel has spare room, the charger gets a dedicated circuit. A full panel gets two prices laid next to each other, one for a load-management device and one for a bigger panel or a service upgrade, and you pick. Clermont County Building Inspection issues permits across Wayne Township, and we pull ours and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a home EV charger in Newtonsville?',
-        a: 'A single flat rate follows our look at the panel. Your charger pick, the wire’s journey to where you park, and any panel repair shape it. You approve before we start, and financing is there if wanted.',
+        a: 'You get a single flat rate once we’ve looked at the panel. It is shaped by the charger you pick, how far the wire has to travel to where you park, and any panel repair the visit turns up. You approve that figure before we start, and financing is there if you want it.',
       },
       {
         q: 'How long does it take to put in an EV charger in Newtonsville?',

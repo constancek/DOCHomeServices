@@ -52,7 +52,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'How do you keep landscape lights from failing in winter in Covington?',
-        a: 'Seal every joint, because a twist-on connector left in wet soil corrodes quickly and the fixtures then fail in sequence. We also use direct-burial cable and give the transformer headroom and a mounting spot the snow can’t reach. By NOAA figures, CVG runs through about 100 freezing nights a year.',
+        a: 'Seal every joint, because a twist-on connector left in wet soil corrodes quickly and the fixtures then fail in sequence. With CVG running through about 100 freezing nights a year by NOAA figures, we also use direct-burial cable and give the transformer headroom and a mounting spot the snow can’t reach.',
       },
     ],
   },

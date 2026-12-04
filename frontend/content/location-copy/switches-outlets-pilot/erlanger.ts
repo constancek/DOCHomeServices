@@ -4,7 +4,7 @@ export const erlanger: LocationServiceCopy = {
   localParagraph:
     'About half the homes in Erlanger were built between 1950 and 1979, by Census count, and kitchens of that era were planned around a toaster and a percolator. Counters now run on strips, bedrooms borrow power through extension cords, and some older houses keep ungrounded receptacles. Builds from the 1990s onward, plus recent remodels, tend to want GFCI protection where code asks, USB charging or one more circuit. We put a tester on receptacle, circuit and panel, admit when a reset was the cure, and lock the price before starting.',
   emergencyParagraph:
-    'Phone us in Erlanger over a charred, smoking or crackling receptacle, a switch plate too warm to touch, the smell of melting insulation, a shock, or a breaker that refuses to reset. Throw that breaker only when standing dry and safe. Smoke or flames mean getting outside and dialing 911. Even on weekends, most calls see us that day.',
+    'Phone us in Erlanger over a charred, smoking or crackling receptacle, a switch plate too warm to touch, the smell of melting insulation, a shock, or a breaker that refuses to reset. If you need to throw that breaker, do it only when standing dry and safe, and if smoke or flames appear, get outside and dial 911 instead. Even on weekends, most calls see us that day.',
   commonIntro: 'Among the ranches and apartment buildings of Erlanger, these four lead our list.',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Erlanger',
-        body: 'Erlanger has a lot of 1950s and 60s bathrooms and kitchens wired before GFCIs became routine, and code now wants them in kitchens, baths, garages, basements and outdoors. Each GFCI keeps a running tally of current sent to the appliance and current returned. A shortfall suggests a person has become part of the circuit, and the receptacle trips quickly. Moisture by itself means nothing to it, though damp rooms are where those shortfalls usually start. A USB receptacle at the nightstand or counter does away with charging bricks, a comfort feature only.',
+        body: 'Erlanger has a lot of 1950s and 60s bathrooms and kitchens wired before GFCIs became routine, and code now wants them in kitchens, baths, garages, basements and outdoors. The reason lies in how a GFCI works: it keeps a running tally of current sent to the appliance and current returned, and a shortfall suggests a person has become part of the circuit, so the receptacle trips quickly. Moisture by itself means nothing to it, though damp rooms are where those shortfalls usually start, which is why those rooms are on the list. While receptacles are being replaced, a USB receptacle at the nightstand or counter can do away with charging bricks, though that one is a comfort feature only.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Erlanger',
-        body: 'Plenty of callers in Erlanger, once shown where to look, fix it themselves. One GFCI, maybe in the bath, the garage or on the patio, often protects receptacles in other rooms, so a single trip can kill several; find it and press reset. Next, scan the breakers for one sitting crooked. A switch by the door may also control a lamp outlet. Upgrading to USB or a smart switch is about features, not fixes. Warmth, a buzz, scorch marks, sparks, or a breaker that trips again after resetting are where an electrician takes over.',
+        body: 'Plenty of callers in Erlanger, once shown where to look, fix it themselves. Start with the GFCIs, because one in the bath, the garage or on the patio often protects receptacles in other rooms, so a single trip can kill several, and finding it and pressing reset brings them all back. If that doesn’t do it, scan the breakers for one sitting crooked, then check whether a switch by the door controls a lamp outlet that only seems dead. Upgrading to USB or a smart switch is about features, not fixes, so it won’t cure a dead outlet. Warmth, a buzz, scorch marks, sparks, or a breaker that trips again after resetting point to a fault behind the wall, and that is where an electrician takes over.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Erlanger',
-        body: 'For a house in Erlanger, extra receptacles come after we’ve load-checked the panel and traced the cable that would feed them. Where a mid-century panel is full, or old wire isn’t fit for more, you get a straight explanation plus a separate figure for Electrical Panel Replacement or Home Rewiring. It’s your decision. Every device meets code, and permitted work gets filed and inspected through us.',
+        body: 'For a house in Erlanger, extra receptacles come after we’ve load-checked the panel and traced the cable that would feed them. Where a mid-century panel is full, or old wire isn’t fit for more, you get a straight explanation plus a separate figure for Electrical Panel Replacement or Home Rewiring, and whether to take that on is your decision. Whichever way you go, every device we fit meets code, and permitted work gets filed and inspected through us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Switches and Outlets',

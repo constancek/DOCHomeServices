@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow’s houses run old. Per Census figures, 60.5% were built in 1939 or earlier and the median year built is 1938, so tall plaster walls and cramped attics with no room for a duct trunk are common. One small hole through an outside wall is all a ductless head needs. Newer homes tend to want cooling for an addition or a finished basement. Owners make the call on the 23.9% that are rented. You get the flat price first, and we’ll tell you if a mini-split is the wrong move.',
+    'Ludlow’s houses run old. Per Census figures, 60.5% were built in 1939 or earlier and the median year built is 1938, so tall plaster walls and cramped attics with no room for a duct trunk are common. That is where ductless fits, because one small hole through an outside wall is all a head needs. Newer homes tend to want cooling for an addition or a finished basement. On the 23.9% of homes that are rented, owners make the call. You get the flat price first, and we’ll tell you if a mini-split is the wrong move.',
   commonIntro:
     'Among the Victorian and early-1900s houses that make up so much of Ludlow, four problems account for most of our ductless estimates:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Ludlow',
-        body: 'In a tall house with plaster walls, we usually start with the attic bedrooms. A single-zone setup gives one room its own head and outdoor unit; multi-zone strings two or three heads to one outdoor unit so the whole top floor cools together. Each room is figured on its own, because an oversized head clicks off before the room dries out. On a tight lot or in the low north end, the outdoor unit goes up on a wall bracket. A small capped penetration carries the lines and drain. Older panels may need work for the new circuit, and Duke Energy Kentucky steps in only for a service upgrade.',
+        body: 'In a tall house with plaster walls, we usually start with the attic bedrooms. A single-zone setup gives one room its own head and outdoor unit, while multi-zone strings two or three heads to one outdoor unit so the whole top floor cools together. Each room is figured on its own, because an oversized head clicks off before the room dries out. On a tight lot or in the low north end, the outdoor unit goes up on a wall bracket, and a small capped penetration carries the lines and drain through the wall. The new circuit is the last piece: older panels may need work to take it, and Duke Energy Kentucky steps in only for a service upgrade.',
       },
       {
         title: 'Financing a Mini-Split in Ludlow',
@@ -44,7 +44,7 @@ export const ludlow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Tall old houses on both banks of the Ohio are familiar ground, and so is the Kenton County permit process. Technicians are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'Tall old houses on both banks of the Ohio are familiar ground for our crews, and so is the Kenton County permit process for a mini-split install in Ludlow. Technicians are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is a mini-split installation in Ludlow?',

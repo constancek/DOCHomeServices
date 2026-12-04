@@ -16,7 +16,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Fort Mitchell, can I ask for a mini-split?',
-      a: 'A tenant can ask, but the owner decides, because the equipment goes on their building and their electrical service. Put the request in writing and keep a copy. If the landlord agrees, they book the visit and approve the price with us. We install mini-splits, not leases.',
+      a: 'A tenant can ask, but the owner decides, because the equipment goes on their building and their electrical service. Put the request in writing and keep a copy, so there is a record of what you asked for. If the landlord agrees, they book the visit and approve the price with us, since the lease terms are between the two of you and our part is the install.',
     },
   ],
   overrides: {
@@ -35,11 +35,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Fort Mitchell',
-        body: 'Most older houses here end up with multi-zone, an outdoor unit feeding a head in each upstairs bedroom, while a lone sunroom gets single-zone, one head and one outdoor unit. Rooms are sized one at a time from the heat they pick up in a Cincinnati summer; too big a head shuts off early and the air stays sticky. Plaster walls mean we choose mounting spots carefully, high and clear of drapes, and route lines with minimal patching. Tight side yards get a wall bracket instead of a pad. Every system has its own circuit, and the permit goes through PDS.',
+        body: 'Most older houses here end up with multi-zone, an outdoor unit feeding a head in each upstairs bedroom, while a lone sunroom gets single-zone, one head and one outdoor unit. Rooms are sized one at a time from the heat they pick up in a Cincinnati summer; too big a head shuts off early and the air stays sticky. Plaster walls mean we choose mounting spots carefully, high and clear of drapes, and route lines with minimal patching. Tight side yards get a wall bracket for the outdoor unit instead of a pad, and every system gets its own circuit, with the permit going through PDS.',
       },
       {
         title: 'Financing a Mini-Split in Fort Mitchell',
-        body: 'Ductless installs in Fort Mitchell can go on a payment plan. Submitting an application produces an instant credit decision, and any early payoff is free of penalties. Because you approve the flat-rate number before a drill comes out, the loan equals the quote. A landlord cooling a whole small apartment building, or several rental houses along Dixie Highway, can finance them as one job.',
+        body: 'Ductless installs in Fort Mitchell can go on a payment plan. Submitting an application produces an instant credit decision, and any early payoff is free of penalties. Since you approve the flat-rate number before a drill comes out, the loan equals the quote, with no gap to cover later. A landlord cooling a whole small apartment building, or several rental houses along Dixie Highway, can finance them as one job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Mini-Split Installation',

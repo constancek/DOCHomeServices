@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'About four in ten homes in East Price Hill were built before 1940, Census figures show, and a large group of the rest went up in the 1960s. The older houses can still have fuses or a cramped basement panel. The 1960s ones often have a panel planned before air conditioning was usual. Close to two in three homes are rented. We inspect the panel, breakers, feed wiring and meter base, tell you if one breaker sorts it out, and lock the price in before removal.',
+    'About four in ten homes in East Price Hill were built before 1940, Census figures show, and a large group of the rest went up in the 1960s. The older houses can still have fuses or a cramped basement panel, while the 1960s ones often have a panel planned before air conditioning was usual. Close to two in three homes are rented, so many of these panels belong to landlords. We inspect the panel, breakers, feed wiring and meter base, tell you if one breaker sorts it out, and lock the price in before removal.',
   emergencyParagraph:
-    'When a ceiling leak drips onto the panel, leave it alone and phone us. Treat a scorched smell, a buzzing or hot cover, and a breaker that keeps snapping off the same way. Touch a breaker only where the floor is dry. With smoke or flames, get out and dial 911. Most visits happen the same day, weekends too.',
+    'When a ceiling leak drips onto the panel, leave it alone and phone us. A scorched smell, a buzzing or hot cover, or a breaker that keeps snapping off deserves the same call, and if you have to touch a breaker, do it only where the floor is dry. With smoke or flames, get out and dial 911 instead. Most visits happen the same day, weekends too.',
   commonIntro:
     'From the brick doubles off Warsaw Avenue to the bigger apartment buildings, here is what tends to lead to a new panel in East Price Hill:',
   localFaqs: [
     {
       q: 'My apartment in East Price Hill keeps losing power. Who do I call?',
-      a: 'Start with your landlord or building manager, in writing. Ohio’s ORC 5321.04 (A)(4) puts the duty to keep supplied electrical fixtures in good and safe working order on the landlord, so the owner arranges the work. We replace panels, not leases. We schedule with whoever owns the building and give tenants notice of the shutoff.',
+      a: 'Start with your landlord or building manager, in writing. Ohio’s ORC 5321.04 (A)(4) puts the duty to keep supplied electrical fixtures in good and safe working order on the landlord, so the owner arranges the work. We replace panels, not leases, which means we schedule with whoever owns the building and give tenants notice of the shutoff.',
     },
     {
       q: 'Does the Warsaw Avenue historic district affect a panel job in East Price Hill?',
@@ -33,11 +33,11 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in East Price Hill',
-        body: 'What we find matters more than the year the building went up. A breaker that won’t hold a load, a connection blackened by heat, or one bad run of wire is fixed in the box you have. Fuses, a panel with no slot for the unit’s next circuit, heat damage, or gear so dated nobody carries parts means a new panel. The owner sees both prices and picks. First, try the tripped breaker once more. Then find the GFCI outlets, the ones with test and reset buttons near sinks, in basements and outdoors, because a single tripped GFCI can take a string of outlets down with it.',
+        body: 'What we find matters more than the year the building went up. A breaker that won’t hold a load, a connection blackened by heat, or one bad run of wire is fixed in the box you have. Fuses, a panel with no slot for the unit’s next circuit, heat damage, or gear so dated nobody carries parts means a new panel. The owner sees both prices and picks. Before anyone books that visit, try the tripped breaker once more, then find the GFCI outlets, the ones with test and reset buttons near sinks, in basements and outdoors, because a single tripped GFCI can take a string of outlets down with it.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in East Price Hill',
-        body: 'We work out capacity from what the home or unit runs today plus anything planned, a heat pump for instance, instead of reading it off the old panel. A worn meter base, or a tired line from the pole, widens the scope, and you hear that before approving. Duke Energy Ohio pulls its meter for the changeover and puts it back after. Within the city, IBI inspects electrical permits, and the filing is ours.',
+        body: 'We work out capacity from what the home or unit runs today plus anything planned, a heat pump for instance, instead of reading it off the old panel. If a worn meter base or a tired line from the pole widens the scope, you hear that before approving. On the day of the work, Duke Energy Ohio pulls its meter for the changeover and puts it back after. Within the city, IBI inspects electrical permits, and the filing is ours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Electrical Panel Replacement',

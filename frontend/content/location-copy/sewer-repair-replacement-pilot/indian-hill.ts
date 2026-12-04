@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'In Indian Hill, the lateral under a given lawn could be almost any age, because building here spread across the whole century. Census figures put roughly a third of homes before 1960 and over a fifth after 2000, and almost every one is a detached, owner-occupied house. Older pipe leans toward clay or cast iron weakened by roots and rust, while newer pipe leans toward plastic, where trouble is a dip or a loose fitting. Our scope settles which, and a set price is agreed before anyone breaks ground.',
   emergencyParagraph:
-    'If sewage is pooling on the basement floor, the line has given out. Little children and anyone with a compromised immune system should stay away from that space, and the household should hold off on showers, laundry and flushing. Most calls in Indian Hill see a plumber at the door the same day, weekends no exception.',
+    'If sewage is pooling on the basement floor, the line has given out. Little children and anyone with a compromised immune system should stay away from that space, and the household should hold off on showers, laundry and flushing, since water sent down any drain ends up on that floor. Most calls in Indian Hill see a plumber at the door the same day, weekends no exception.',
   commonIntro:
     'Whatever decade the house dates from, these are the clues that the building sewer itself, not a branch drain, is in trouble.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Indian Hill',
-        body: 'Before closing on any house in Indian Hill, a scope reveals what no listing sheet mentions. Older homes merit another look every couple of years, and a repeat backup always calls for one. Clay normally serves 50 to 60 years and cast iron 50 to 75 years, so a lateral laid before 1960 may be at the end of its run. Cleanouts between visits keep grease and debris moving.',
+        body: 'Before closing on any house in Indian Hill, a scope reveals what no listing sheet mentions. After that, older homes merit another look every couple of years, and a repeat backup always calls for one. Pipe age is the reason, since clay normally serves 50 to 60 years and cast iron 50 to 75 years, so a lateral laid before 1960 may be at the end of its run. Between those visits, cleanouts keep grease and debris moving.',
       },
     ],
     whyTitle: 'Why Owners in Indian Hill Choose Us for Sewer Repair',

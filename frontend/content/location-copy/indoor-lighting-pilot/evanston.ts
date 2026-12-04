@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family house in Evanston, so can the lighting be improved?',
-      a: 'Take it up with whoever owns the building, since any rewiring or fixture change is theirs to approve and book. Section 5321.04 (A)(4) of the Ohio Revised Code obliges an Ohio landlord to maintain furnished electrical fixtures in good and safe working order. Interpreting your lease falls outside an electrician’s work.',
+      a: 'Take it up with whoever owns the building, since any rewiring or fixture change is theirs to approve and book, and Section 5321.04 (A)(4) of the Ohio Revised Code obliges an Ohio landlord to maintain furnished electrical fixtures in good and safe working order. Once the owner brings us in, the lighting can be improved, though interpreting your lease falls outside an electrician’s work.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Evanston',
-        body: 'When Evanston was still Idlewood, houses got a single ceiling light per room, long before anyone cooked at an island or watched films in the front parlor. Our plans go room by room for that reason. Kitchens pick up recessed cans aimed at the counters. Parlors get a quiet overhead glow plus a few accent lights picking out a mantel or built-in bookcase. Bedrooms and baths receive fixtures that respect the woodwork and trim. Basement stairs and corners get enough even light to lose their gloom. A dead lamp sometimes only needs a fresh bulb or a reset breaker, so try those.',
+        body: 'When Evanston was still Idlewood, houses got a single ceiling light per room, long before anyone cooked at an island or watched films in the front parlor, and that history is why our plans go room by room. Kitchens pick up recessed cans aimed at the counters, while parlors get a quiet overhead glow plus a few accent lights picking out a mantel or built-in bookcase. Bedrooms and baths receive fixtures that respect the woodwork and trim, and basement stairs and corners get enough even light to lose their gloom. Before calling about a dead lamp, try a fresh bulb or a reset breaker, since that is sometimes all it needs.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Evanston',
-        body: 'Pre-war ceiling boxes in Evanston often carry no bare ground, so certain metal fixtures are off the table until that changes. Behind most wall switches sits no neutral, which leaves a smart switch blank and unresponsive. Electricians correct both routinely, and doing it before you buy saves returns. Our sequence is simple. We learn how the room is lived in, map the circuits, hang the lights and prove them. Rooms needing a fresh circuit or rewiring get a plain explanation and a dollar figure in advance. Splices conform to current code, and city electrical permits, reviewed by Inspection Bureau, Inc. (IBI), are filed by us.',
+        body: 'Pre-war ceiling boxes in Evanston often carry no bare ground, so certain metal fixtures are off the table until that changes, and behind most wall switches sits no neutral, which leaves a smart switch blank and unresponsive. Electricians correct both routinely, and finding them before you buy saves returns, so opening the boxes is where our work starts. We learn how the room is lived in, map the circuits, hang the lights and prove them. Rooms needing a fresh circuit or rewiring get a plain explanation and a dollar figure in advance. Splices conform to current code, and city electrical permits, reviewed by Inspection Bureau, Inc. (IBI), are filed by us.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Evanston',
@@ -44,7 +44,7 @@ export const evanston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor lighting installation cost in Evanston?',
-        a: 'Four things move the number. They are the fixtures you love, how tired the old boxes are, whether rewiring or a new circuit is needed and how many rooms join the plan. After seeing the house we write one flat price, and you decide. Financing exists for homeowners who qualify.',
+        a: 'The number moves with the fixtures you love, how tired the old boxes are, whether rewiring or a new circuit is needed and how many rooms join the plan. Since the boxes and wiring can only be judged in person, we write one flat price after seeing the house, and the decision is yours. Financing exists for homeowners who qualify.',
       },
       {
         q: 'What lighting suits the rooms of a pre-war house in Evanston?',

@@ -29,15 +29,15 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Indian Hill',
-        body: 'Big houses carry big loads, and a new panel gives them room. Separate cooling zones, a large kitchen, a heat pump, a hot tub and a charger for each car can all sit on their own breakers without knocking each other out. Wherever fuses linger, breakers replace them. Each circuit gets named on the new door, which matters when runs snake through additions and are hard to trace. Buyers here and the inspectors they hire look closely at the panel, and a current, well-marked one gives them less to flag. Fewer callbacks follow.',
+        body: 'Big houses carry big loads, and a new panel gives them room. Separate cooling zones, a large kitchen, a heat pump, a hot tub and a charger for each car can all sit on their own breakers without knocking each other out, and wherever fuses linger, breakers replace them. Each circuit gets named on the new door, which matters when runs snake through additions and are hard to trace. Buyers here and the inspectors they hire look closely at the panel, and a current, well-marked one gives them less to flag, so fewer callbacks follow.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Indian Hill',
-        body: 'An older house here doesn’t automatically need a new panel, since plenty have been updated already. If we find one breaker that quit, a connection that ran hot or a single misbehaving circuit, we repair it and leave the panel alone. We advise replacing fuse boxes, panels lacking space for the circuits the house now needs, anything charred or heat-damaged, and panels whose parts are no longer sold. You see both prices before choosing. Try two things first. Reset the breaker and watch whether it holds, then hunt for a tripped GFCI in the kitchen, a bath, the garage or outside, since one can shut off several outlets.',
+        body: 'An older house here doesn’t automatically need a new panel, since plenty have been updated already. Before calling, try two things: reset the breaker and watch whether it holds, then hunt for a tripped GFCI in the kitchen, a bath, the garage or outside, since one can shut off several outlets. If the problem stays and we find one breaker that quit, a connection that ran hot or a single misbehaving circuit, we repair it and leave the panel alone. We advise replacing fuse boxes, panels lacking space for the circuits the house now needs, anything charred or heat-damaged, and panels whose parts are no longer sold. You see both prices before choosing.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Indian Hill',
-        body: 'A house this size gets a panel matched to its real load, both now and after planned work like a charger, a heat pump or a new wing. Copying the old panel’s size can leave you short. If the meter base or service line needs work to deliver more capacity, the scope grows and we explain why. The electric utility handles the disconnect and reconnect, while permits and the final inspection are ours.',
+        body: 'A house this size gets a panel matched to its real load, both now and after planned work like a charger, a heat pump or a new wing, because copying the old panel’s size can leave you short. If the meter base or service line needs work to deliver more capacity, the scope grows and we explain why. The electric utility handles the disconnect and reconnect, while the permits and the final inspection are ours to arrange.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of a new panel set in Indian Hill?',
-        a: 'It’s a flat rate, quoted after the check and approved by you before work. Four things move it, which are the panel, the size of service the house calls for, any meter base replacement and the permit. A second panel or a long feeder out to a garage adds to it.',
+        a: 'It’s a flat rate, quoted after the check and approved by you before work. The figure moves with the panel itself, the size of service the house calls for, any meter base replacement and the permit. On a larger property, a second panel or a long feeder out to a garage adds to it.',
       },
       {
         q: 'What tells me my panel in Indian Hill is due for replacement?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'On the slope west of Mill Creek, Millvale is mostly renters, by Census counts close to nine households in ten, and about a third of residents live in the housing authority’s 1950s townhomes, many recently renovated. Fans there go up only through management. Private owners along Beekman Street face one deciding question, which is whether the box overhead was ever meant for a fan. Usually it held a dome light. Our electrician opens it first, says if tightening settles things, and prices it while that light still hangs.',
+    'On the slope west of Mill Creek, Millvale is mostly renters, by Census counts close to nine households in ten, and about a third of residents live in the housing authority’s 1950s townhomes, many recently renovated. Fans there go up only through management. Private owners along Beekman Street face one deciding question, which is whether the box overhead was ever meant for a fan, since it usually held a dome light. Our electrician opens it first, says if tightening settles things, and prices the job while that light still hangs.',
   commonIntro:
     'Across the townhome courts and small apartment buildings along Beekman Street in Millvale, these four come up most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Millvale',
-        body: 'Rooms in the townhomes and apartments here are modest, so a fan of moderate span usually fits, and a wide one only earns its place in a bigger living room. A low ceiling calls for a flush mount that keeps blades away from raised hands, and a taller one takes a down rod. A covered stoop needs a weather-rated model. In a bedroom with one overhead fixture, a fan with its own light keeps the room bright. A stronger airflow rating moves more air. Owners fitting several units can standardize on one sensible fan, which also simplifies spare parts.',
+        body: 'Rooms in the townhomes and apartments here are modest, so a fan of moderate span usually fits, and a wide one only earns its place in a bigger living room. A low ceiling calls for a flush mount that keeps blades away from raised hands, and a taller one takes a down rod. Out on a covered stoop the fan needs a weather-rated model. In a bedroom with one overhead fixture, a fan with its own light keeps the room bright, and a stronger airflow rating moves more air. Owners fitting several units can standardize on one sensible fan, which also simplifies spare parts.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Millvale',
@@ -35,12 +35,12 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Millvale',
-        body: 'In a two-story townhome, heat climbs the stairs and gathers at the ceilings, leaving the ground floor cooler. Run the fan clockwise on low through winter to bring that warmth back down without a draft. The rooms feel more even, and the heating, often electric here, runs a little less. A fan that’s anchored and balanced right is safe turning either way.',
+        body: 'In a two-story townhome, heat climbs the stairs and gathers at the ceilings, leaving the ground floor cooler. Running the fan clockwise on low through winter brings that warmth back down without a draft, so the rooms feel more even and the heating, often electric here, runs a little less. A fan that’s anchored and balanced right is safe turning either way.',
       },
     ],
     whyTitle: 'Why Property Owners in Millvale Choose Us for Ceiling Fans',
     whyParagraph:
-      'Landlords get a licensed electrician who checks each ceiling box first. When clip weights will cure a wobble, we tell you. Otherwise every fan is anchored, wired to code and steadied for a figure you signed off on.',
+      'Landlords get a licensed electrician who checks each ceiling box first, because a wobble isn’t always a mounting problem. When clip weights will cure it, we tell you, and otherwise every fan is anchored, wired to code and steadied for a figure you signed off on.',
     sharedFaqs: [
       {
         q: 'How much does a fan installation cost for a rental unit in Millvale?',

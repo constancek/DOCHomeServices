@@ -29,20 +29,20 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Kennedy Heights',
-        body: 'In much of Kennedy Heights, a new panel is what finally lets an old house carry modern appliances. Cooling, an electric range, a heat pump or a car charger can each get a dedicated circuit, and lamps stop dipping when the compressor starts. Fuses come out and breakers go in. Every circuit gets a label, and in a double each unit’s panel is marked so tenant and owner find the right breaker quickly. Buyers and their inspectors always check the panel, and a current one shortens the repair list. A run of later service calls is less likely too.',
+        body: 'In much of Kennedy Heights, a new panel is what finally lets an old house carry modern appliances. Cooling, an electric range, a heat pump or a car charger can each get a dedicated circuit, and lamps stop dipping when the compressor starts. Fuses come out and breakers go in. Every circuit gets a label, and in a double each unit’s panel is marked so tenant and owner find the right breaker quickly. Once it’s in, a run of later service calls is less likely, and when the house sells, the buyers and their inspectors, who always check the panel, find a shorter repair list.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Kennedy Heights',
-        body: 'What’s inside the panel decides this, not the year the house was built. A breaker that’s worn, a lug that loosened or browned, or a lone faulty circuit is a repair, and everything else stays. A fuse box, a panel already full with circuits the house still wants, charring, or a model with no parts left to buy is a replacement. Both prices land in front of you. First, though, push the tripped breaker all the way to off and back to see if it holds. The GFCI outlets near the sinks, in the garage and outdoors deserve a look too, since one tripped GFCI can darken several.',
+        body: 'What’s inside the panel decides this, not the year the house was built. A breaker that’s worn, a lug that loosened or browned, or a lone faulty circuit is a repair, and everything else stays. A fuse box, a panel already full with circuits the house still wants, charring, or a model with no parts left to buy is a replacement, and both prices land in front of you. Before calling, though, push the tripped breaker all the way to off and back to see if it holds, and look at the GFCI outlets near the sinks, in the garage and outdoors, since one tripped GFCI can darken several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Kennedy Heights',
-        body: 'Size comes from what the house draws today and what you want to add, a heat pump for example, and not from whatever the old panel’s label said. Each half of a double is figured separately. An upgraded meter base or service line is sometimes part of it, which changes the scope. Duke Energy Ohio cuts power for the swap and restores it afterward. Inspection Bureau, Inc. (IBI) handles the permit, and we schedule its final.',
+        body: 'Size comes from what the house draws today and what you want to add, a heat pump for example, and not from whatever the old panel’s label said, and each half of a double is figured separately. Sometimes an upgraded meter base or service line becomes part of the job, which changes the scope. For the swap itself, Duke Energy Ohio cuts power and restores it afterward, while Inspection Bureau, Inc. (IBI) handles the permit and we schedule its final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Two fuse boxes in one basement and a panel per apartment are routine for us. Our electricians are licensed and insured, and every one has passed a background check and drug test. We’ve been family owned since 1993.',
+      'Two fuse boxes in one basement and a panel per apartment are routine for us. The electricians who work on them are licensed and insured, every one has passed a background check and drug test, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price panel replacement in Kennedy Heights?',
@@ -50,7 +50,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean a panel in Kennedy Heights should be replaced?',
-        a: 'Breakers that keep tripping, lights that flicker when the air or the range kicks on, a burning odor near the panel, scorching and a cover that hums or runs warm. In a prewar house, an original fuse box is reason enough to have it looked at.',
+        a: 'Breakers that keep tripping are the most common sign, along with lights that flicker when the air or the range kicks on, a burning odor near the panel, scorching, and a cover that hums or runs warm. Each of those points to a panel straining under its load or a connection heating up. In a prewar house, an original fuse box is reason enough to have it looked at.',
       },
       {
         q: 'Can a landlord or owner do the panel swap without an electrician?',

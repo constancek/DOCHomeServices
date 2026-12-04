@@ -27,7 +27,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Pleasant Run',
-        body: 'Around Colerain Township, most garages we rewire end up with LED shop-style strips across the ceiling. They throw bright light while drawing far less power than old tubes, stay cool, and last so long the stepladder hardly leaves its hook. When an attached bay never gets heat, choose fixtures certified for cold starts, because certain LEDs blink or refuse to light below their rating, and CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals). About 4000K reads crisp without bluish glare. We ask how you use the space, check the layout and existing wiring, place and mount fixtures, then test against code.',
+        body: 'Around Colerain Township, most garages we rewire end up with LED shop-style strips across the ceiling. They throw bright light while drawing far less power than old tubes, stay cool, and last so long the stepladder hardly leaves its hook. When an attached bay never gets heat, choose fixtures certified for cold starts, because certain LEDs blink or refuse to light below their rating, and CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals). Color matters as much as brightness, and about 4000K reads crisp without bluish glare. The job starts with how you use the space: we ask, check the layout and existing wiring, place and mount fixtures, then test against code.',
       },
       {
         title: 'Garage Lighting Layouts in Pleasant Run',
@@ -35,7 +35,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Pleasant Run',
-        body: 'Outdoors, a sealed fixture above the overhead door and a sensor lamp near the front walk make the driveway easier after sunset. Garage lamps in 1970s ranches frequently share a breaker with other rooms, so a bay packed with tools may need a dedicated circuit, quoted beforehand. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits across unincorporated Hamilton County, and we file whatever permit applies.',
+        body: 'Outdoors, a sealed fixture above the overhead door and a sensor lamp near the front walk make the driveway easier after sunset. Inside, garage lamps in 1970s ranches frequently share a breaker with other rooms, so a bay packed with tools may need a dedicated circuit, which we quote beforehand. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits across unincorporated Hamilton County, and we file whatever permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Garage Lighting',

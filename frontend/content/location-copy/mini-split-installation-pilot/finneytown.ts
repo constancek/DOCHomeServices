@@ -31,11 +31,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Finneytown',
-        body: 'A porch or a family room addition usually gets single-zone, a lone wall head piped to its own condenser. Two or three trouble rooms can run off one multi-zone condenser instead. We load-size each room for a Cincinnati July, since too large a head short-cycles and leaves moisture in the air. The head mounts near the ceiling with clear space in front, and the condenser sits on a level pad beside the house. Copper and the drain leave through one small hole under a cover. Older 1950s panels sometimes need room made for the dedicated circuit each system requires.',
+        body: 'A porch or a family room addition usually gets single-zone, a lone wall head piped to its own condenser, while two or three trouble rooms can run off one multi-zone condenser instead. Either way we load-size each room for a Cincinnati July, since too large a head short-cycles and leaves moisture in the air. The head mounts near the ceiling with clear space in front, the condenser sits on a level pad beside the house, and the copper and drain between them leave through one small hole under a cover. Power is the last check, because older 1950s panels sometimes need room made for the dedicated circuit each system requires.',
       },
       {
         title: 'Financing a Mini-Split in Finneytown',
-        body: 'Owners in Finneytown can pay for a mini-split over time. Applying brings an instant credit decision, and clearing the balance early never draws a penalty. You get our flat-rate price and give your yes before anyone picks up a drill, so the financed total is set from day one and that porch can be usable again by this coming summer.',
+        body: 'Owners in Finneytown can pay for a mini-split over time, and applying brings an instant credit decision, so you know where you stand before the work is even scheduled. Clearing the balance early never draws a penalty, which leaves room to pay it off faster if that suits you. You get our flat-rate price and give your yes before anyone picks up a drill, so the financed total is set from day one and that porch can be usable again by this coming summer.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Mini-Split Installation',
@@ -48,7 +48,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'How many days does a mini-split install take in Finneytown?',
-        a: 'One working day handles most single-zone installs. Multi-zone systems add time for each head’s copper and drain. A basement finished with a drywall ceiling slows the routing a little compared with an open one. You’ll know the expected schedule when you get the price.',
+        a: 'One working day handles most single-zone installs, and multi-zone systems add time for each head’s copper and drain. Where the lines run matters as well, since a basement finished with a drywall ceiling slows the routing a little compared with an open one. You’ll know the expected schedule when you get the price.',
       },
       {
         q: 'Do mini-splits work for heating in Finneytown?',

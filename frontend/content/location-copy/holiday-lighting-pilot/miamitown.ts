@@ -27,15 +27,15 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Miamitown',
-        body: 'A building with several units looks sharpest under one plain scheme across its entire front, so we usually begin with the street-side roofline and the main entry. Owners can then bring in the front trees, the foundation shrubs or the walk to the door. On the older houses by the river, a steep gable and the porch carry the look on their own. Classic white or multi-color is the owner’s call. Lines stay straight with even gaps, and our commercial-grade lights outlast retail strands, which often give up before the new year.',
+        body: 'A building with several units looks sharpest under one plain scheme across its entire front, so we usually begin with the street-side roofline and the main entry, and owners can then bring in the front trees, the foundation shrubs or the walk to the door. On the older houses by the river, a steep gable and the porch carry the look on their own. Classic white or multi-color is the owner’s call. Whichever they pick, lines stay straight with even gaps, and our commercial-grade lights outlast retail strands, which often give up before the new year.',
       },
       {
         title: 'Safe Holiday Light Installation in Miamitown',
-        body: 'Propping ladders against a building in the cold is the hazardous part, and our crew does it so no owner, manager or tenant has to. Work goes in order, with an on-site consultation and estimate, a design you approve, then the install. Most homes are a single day, and a larger building can take a bit longer. Every attachment is fixed firmly enough to last the season. Ice on the roof stops safe work, and NOAA puts the January low near 23°F, so booking early helps. Our calendar fills from November.',
+        body: 'Propping ladders against a building in the cold is the hazardous part, and our crew does it so no owner, manager or tenant has to. Work goes in order, with an on-site consultation and estimate, a design you approve, then the install, which takes a single day at most homes and a bit longer on a larger building. Every attachment is fixed firmly enough to last the season. Ice on the roof stops safe work, and NOAA puts the January low near 23°F, so booking early helps, especially since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Miamitown',
-        body: 'Apartment buildings often share a handful of outside outlets, so we split the load between circuits and keep GFCI protection on every outdoor run. Weather-rated connections handle the wet. If part of the display quits, press reset on the GFCI and check the breaker, and unplug a strand with a cracked socket. We handle in-season fixes, and the takedown is set when the install is booked.',
+        body: 'Apartment buildings often share a handful of outside outlets, so we split the load between circuits and keep GFCI protection on every outdoor run, with weather-rated connections to handle the wet. If part of the display quits anyway, press reset on the GFCI, check the breaker and unplug any strand with a cracked socket. Anything past that is an in-season fix we handle, and the takedown is set when the install is booked.',
       },
     ],
     whyTitle: 'Why Owners in Miamitown Choose Us for Holiday Lighting',

@@ -27,11 +27,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in California',
-        body: 'In older houses in California, filament bulbs turn most of the power they draw into heat, which is why a garage work lamp runs hot to the touch and keeps burning out. Diodes emit light as current crosses a semiconductor chip, so they draw far less from the meter, stay cool and outlast the old bulbs by a wide margin. A spare bulb, a glance at the breaker and the wall switch handle simple outages. A real upgrade starts with how each space gets used. We propose fittings and spots, map safe wiring, add ceiling, cabinet or tape lights where they earn their keep, then judge brightness against code.',
+        body: 'In older houses in California, filament bulbs turn most of the power they draw into heat, which is why a garage work lamp runs hot to the touch and keeps burning out. Diodes emit light as current crosses a semiconductor chip, so they draw far less from the meter, stay cool and outlast the old bulbs by a wide margin. When a fixture simply goes dark, a spare bulb, a glance at the breaker and the wall switch handle most outages. A real upgrade is a bigger job, and it starts with how each space gets used. We propose fittings and spots, map safe wiring, add ceiling, cabinet or tape lights where they earn their keep, then judge brightness against code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in California',
-        body: 'Toggles and rotary dimmers from the 1960s still turn up here. Those dimmers were engineered to throttle heavy filament loads, and diodes draw too little for them to grip, so lamps shiver until an LED-rated control replaces it, a modest swap. Garages and hobby rooms often need fresh cable, and a space running saws and lights together may earn a dedicated circuit. Kitchen cabinet strips and family-room ceiling housings need new feeds too, all to current code. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. The wiring figure waits for your yes.',
+        body: 'Toggles and rotary dimmers from the 1960s still turn up here. Those dimmers were engineered to throttle heavy filament loads, and diodes draw too little for them to grip, so lamps shiver until an LED-rated control replaces the old one, a modest swap. Bigger changes call for new wiring. Garages and hobby rooms often need fresh cable, a space running saws and lights together may earn a dedicated circuit, and kitchen cabinet strips and family-room ceiling housings need new feeds too, all run to current code. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects those electrical permits, and the wiring figure waits for your yes before any of it starts.',
       },
       {
         title: 'LED Color Temperature by Room in California',
@@ -44,7 +44,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED work cost for a house in California?',
-        a: 'Diode fittings sell cheaply now, so labor and cable drive the total, such as garage runs, cabinet strips, ceiling housings, a dedicated circuit or new dimmers. A flat quote comes first, shaped by fitting count, how awkward the ceilings are and the style picked. Qualifying homeowners may finance.',
+        a: 'Diode fittings sell cheaply now, so labor and cable drive the total, whether that means garage runs, cabinet strips, ceiling housings, a dedicated circuit or new dimmers. You get a flat quote before any work, shaped by how many fittings you want, how awkward the ceilings are to work in and the style you pick. Qualifying homeowners may finance the job.',
       },
       {
         q: 'Why do diode bulbs shiver on my old rotary dimmer?',

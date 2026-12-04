@@ -4,13 +4,13 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'Power on a red-tagged service in Mount Auburn stays off until a licensed electrician has corrected the hazard and the inspector has come back to approve it. Census figures show more than half the homes on this hill were built by 1939, and two of three are rented, many of them Italianate or Second Empire houses carved into flats. Services of that vintage can still carry a first-generation panel, untouched grounding and a meter socket browned by heat. The diagnosis and a written price come first.',
   emergencyParagraph:
-    'With the power cut, an old brick house loses its heat, its cooling and its sump pump together, and the damage adds up daily. Stand well back from a meter box sagging off the wall. Wire lying on the ground means ringing 911 and Duke Energy Ohio first. An electrician usually reaches these calls the same day, weekends too.',
+    'With the power cut, an old brick house loses its heat, its cooling and its sump pump together, and the damage adds up daily. Stand well back from a meter box sagging off the wall, and if wire is lying on the ground, ring 911 and Duke Energy Ohio first. An electrician usually reaches these calls the same day, weekends too.',
   commonIntro:
     'The cuts we see on this hill, in old houses turned into flats and in newer apartment blocks, mostly come from these:',
   localFaqs: [
     {
       q: 'Does moving a meter on a historic house in Mount Auburn need city approval?',
-      a: 'Possibly. Inside the Prospect Hill local district, exterior alterations go before the Historic Conservation Board, and a meter or mast shifted on a street-facing wall could need a certificate of appropriateness. We raise it with the city before drawing up the job. Inspection Bureau, Inc. (IBI) handles the electrical permit and its inspection.',
+      a: 'Possibly. Inside the Prospect Hill local district, exterior alterations go before the Historic Conservation Board, and a meter or mast shifted on a street-facing wall could need a certificate of appropriateness, so we raise it with the city before drawing up the job. Inspection Bureau, Inc. (IBI) handles the electrical permit and its inspection separately.',
     },
     {
       q: 'My flat in Mount Auburn has no power after a notice went up. What should I do?',
@@ -29,15 +29,15 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Mount Auburn',
-        body: 'In a house divided into flats, a cut often darkens every unit, so the whole service gets checked before we choose a fix. We test from the weatherhead and mast through the entrance cable, the meter sockets, each panel and the grounding, which tells us whether the job is a mast, a meter bank or a panel, and how far the permit reaches. The repair includes bringing grounding and bonding to current code, since inspectors look at them on any service job. We book the inspection alongside the work. When the meter is reset, power returns one flat at a time, and anything worth watching goes in writing.',
+        body: 'In a house divided into flats, a cut often darkens every unit, so the whole service gets checked before we choose a fix. We test from the weatherhead and mast through the entrance cable, the meter sockets, each panel and the grounding, which tells us whether the job is a mast, a meter bank or a panel, and how far the permit reaches. Because inspectors look at grounding and bonding on any service job, the repair includes bringing both to current code, and we book the inspection alongside the work. When the meter is reset, power returns one flat at a time, and anything worth watching goes in writing.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Mount Auburn',
-        body: 'Red tags here usually follow an unsafe panel, missing grounding, exposed conductors or a socket that burned, often found during other work on an old house. The tag is a formal instruction, and patching the worst of it doesn’t lift it. Correction by a licensed electrician and approval by an inspector do. The utility owns the drop and the meter, but the meter box is the owner’s, which catches nearly everybody out. Keep any tag or note, because it usually names the reason. A meter that has been locked stays as found, since Ohio law makes tampering a crime.',
+        body: 'Red tags here usually follow an unsafe panel, missing grounding, exposed conductors or a socket that burned, often found during other work on an old house. The tag is a formal instruction, and patching the worst of it doesn’t lift it, while correction by a licensed electrician and approval by an inspector do. The utility owns the drop and the meter, but the meter box is the owner’s, a split that surprises nearly everybody. Keep any tag or note, because it usually names the reason. A meter that has been locked stays as found, since Ohio law makes tampering a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Auburn',
-        body: 'Rehabs on this hill can drag on, and a house that stood dark through one, or through a slow sale, gets extra care before we energise, because its panel and grounding may trail code badly. Sometimes a brief check clears it. Sometimes the panel must go, which you hear after we look. Old gear put back carries the same labour and inspection as a new service sized for the house, so the owner sees two figures.',
+        body: 'Rehabs on this hill can drag on, and a house that stood dark through one, or through a slow sale, gets extra care before we energize it, because its panel and grounding may trail code badly. Sometimes a brief check clears it, and sometimes the panel must go, which you hear after we look. Putting old gear back carries the same labor and inspection as a new service sized for the house, so the owner sees two figures to compare.',
       },
     ],
     whyTitle: 'Why Building Owners and Residents in Mount Auburn Choose Us for Disconnection Repair',

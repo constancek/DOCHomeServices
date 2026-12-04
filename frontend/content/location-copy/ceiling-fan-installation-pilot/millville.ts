@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Millville is a small village of freestanding houses off US 27, and Census counts put about half of them before 1960, with roughly one in four older than 1940. Bedrooms from those decades got a single ceiling light on a thin box, which a fan spinning all evening slowly shakes loose. Lots of rooms never had a fan. Our electrician looks at that box ahead of anything else, admits it when a wobble is only loose screws, and settles a price before the old light is unscrewed.',
+    'Millville is a small village of freestanding houses off US 27, and Census counts put about half of them before 1960, with roughly one in four older than 1940. Bedrooms from those decades got a single ceiling light on a thin box, which a fan spinning all evening slowly shakes loose, and lots of those rooms never had a fan to begin with. Our electrician looks at that box ahead of anything else, admits it when a wobble is only loose screws, and settles a price before the old light is unscrewed.',
   commonIntro:
     'In the mid-century houses off Ross Hanover Road in Millville, these are the fan complaints that reach us most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Millville',
-        body: 'Most rooms here are the size of a mid-century bedroom or living room, where a well-matched fan beats the largest one in the aisle. Go modest on blade span in bedrooms and wider in a family room or addition. Low ceilings want a flush mount, high ones a down rod. Porch fans must be weather-rated. If a room’s only overhead fixture is its light, a fan with a light of its own keeps the room working after dark. Read the airflow rating on the carton, since a higher number there means more air moved through the room.',
+        body: 'Most rooms here are the size of a mid-century bedroom or living room, where a well-matched fan beats the largest one in the aisle, so go modest on blade span in bedrooms and wider in a family room or addition. Low ceilings want a flush mount and high ones a down rod, and porch fans must be weather-rated. If a room’s only overhead fixture is its light, a fan with a light of its own keeps the room working after dark. Before you buy, read the airflow rating on the carton, since a higher number there means more air moved through the room.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Millville',
-        body: 'Owners around Millville can sort out some fan trouble alone. Firm up every blade screw and the hanger, then press the carton’s balancing weights onto whichever blade droops. A quiet remote often revives with fresh batteries. Glance at the pull chain notch and the wall toggle, and nudge the reversing slide on the housing once frost arrives. Leave us the jobs that involve a thin lamp box, any new cable or switch, a lofty ceiling, or a motor that drones, runs hot or makes bulbs blink. We can add recessed lighting or a new light fixture during that visit.',
+        body: 'Owners around Millville can sort out some fan trouble alone. Firm up every blade screw and the hanger, then press the carton’s balancing weights onto whichever blade droops. A quiet remote often revives with fresh batteries. Glance at the pull chain notch and the wall toggle, and nudge the reversing slide on the housing once frost arrives. Leave us the jobs that involve a thin lamp box, any new cable or switch, a lofty ceiling, or a motor that drones, runs hot or makes bulbs blink, and if you’d like recessed lighting or a new light fixture, we can add it during that same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Millville',
@@ -48,7 +48,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Can a fan be hung safely on a cathedral ceiling?',
-        a: 'Yes, given a rod long enough to clear the slope, an angled canopy, and a brace between rafters that carries the fan’s weight and constant spin. Our crew works from a steady scaffold or tall ladder. Most fans we find drooping from high ceilings had been screwed into an ordinary lamp box.',
+        a: 'Yes, given a rod long enough to clear the slope, an angled canopy, and a brace between rafters that carries the fan’s weight and constant spin. Our crew sets it from a steady scaffold or tall ladder. The brace is the part people skip, and most fans we find drooping from high ceilings had been screwed into an ordinary lamp box.',
       },
       {
         q: 'What does it mean when a ceiling fan clicks?',

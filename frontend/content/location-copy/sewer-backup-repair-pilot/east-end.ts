@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'On the riverfront strip of the East End, sewage pushing out of a floor drain usually means the lateral has closed, and the lowest hole in the house is where it surfaces. Census numbers put the typical house here at 1938, an age when laterals were laid in clay or cast iron with joints roots exploit. The newer Riverside Drive houses lean toward grease. Our camera settles whether the clog is yours or the city main’s, and you sign off on a written flat figure before a wrench comes out.',
+    'On the riverfront strip of the East End, sewage pushing out of a floor drain usually means the lateral has closed, and the lowest hole in the house is where it surfaces. Census numbers put the typical house here at 1938, an age when laterals were laid in clay or cast iron with joints roots exploit, while the newer Riverside Drive houses lean toward grease. Our camera settles whether the clog is yours or the city main’s, and you sign off on a written flat figure before a wrench comes out.',
   emergencyParagraph:
     'Basement sewage carries germs, so kids and pets stay upstairs. Quit flushing and running the washer, because whatever goes down ends up on that floor. Should the level keep climbing, shut the house water valve if it is safe to reach. MSD expects a report inside 48 hours. We usually have someone there that day, Saturdays and Sundays too.',
   commonIntro:

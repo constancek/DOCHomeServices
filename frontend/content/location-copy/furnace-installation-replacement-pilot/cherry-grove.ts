@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'In Cherry Grove, the first question on a new furnace is gas or electric. Census figures put 78.1% of houses here in the 1960s and 1970s, nearly all owner-occupied, and heat is split almost evenly: 50.1% gas, with nearly all the rest electric, which covers heat pumps and baseboard as well as electric furnaces. Most furnaces sit downstairs with ducts already run, so swaps are usually straightforward. We quote flat before starting and tell you plainly if a repair will do.',
   emergencyParagraph:
-    'Cherry Grove gets about 100 freezing nights a year (NOAA normals), so a cold house can’t hold out. When you smell gas, get out and call the gas company, leaving the switches and pilot alone. With a carbon monoxide alarm going, everyone leaves first. Children and older relatives suffer soonest. We do same-day swaps on most calls, weekends too.',
+    'Cherry Grove gets about 100 freezing nights a year (NOAA normals), so a cold house can’t hold out for long, and children and older relatives suffer soonest. When you smell gas, get out and call the gas company, leaving the switches and pilot alone, and if a carbon monoxide alarm is going, everyone leaves before anything else. Once the house is safe, we do same-day swaps on most calls, weekends too.',
   commonIntro:
     'With gas and electric houses side by side in Cherry Grove, these are the signs we see before most replacements:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Cherry Grove',
-        body: 'We work out how much heat your house loses on a cold Cincinnati night and size the furnace from that; the old label is no guide, and an oversized unit cycles too often and heats unevenly. Gas houses get gas furnaces and electric houses get electric ones, unless you want to change and gas reaches your street. A heat pump with gas backup gets a single mention where it fits. Before we quote, the venting, the gas or electrical supply and the ducts get checked. We file a permit when the work needs one and haul the old furnace out.',
+        body: 'We work out how much heat your house loses on a cold Cincinnati night and size the furnace from that. The old label is no guide, because an oversized unit cycles too often and heats unevenly. Gas houses get gas furnaces and electric houses get electric ones, unless you want to change and gas reaches your street; where it fits, a heat pump with gas backup gets a single mention. Before we quote, we check the venting, the gas or electrical supply and the ducts, so the price reflects what the house will actually need. We also file a permit when the work needs one and haul the old furnace out.',
       },
       {
         title: 'Financing a New Furnace in Cherry Grove',
@@ -42,7 +42,7 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Furnace Installation',
     whyParagraph:
-      'Electric elements, gas burners, 1960s basements: we work on all of it in Cherry Grove and the rest of Anderson Township. Family owned since 1993, and every technician is licensed, insured, background-checked and drug-tested.',
+      'Whether the furnace runs on electric elements or gas burners, and whether it sits in a 1960s basement or somewhere newer, we work on it in Cherry Grove and the rest of Anderson Township. We have been family owned since 1993, and every technician we send is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much will a new furnace run me in Cherry Grove?',
@@ -54,7 +54,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Can you have a new furnace running in Cherry Grove by tonight?',
-        a: 'Most of the time, weekends included, as long as a gas or electric furnace in your size is in our stock. Most replacements are done in a day. Should yours be unavailable, you’ll know that same visit, along with what we can still do for you.',
+        a: 'Most of the time, yes, weekends included, as long as we have a gas or electric furnace in your size in stock. Most replacements are done in a day, which is what makes a same-night furnace possible. If your size isn’t available, you’ll know during that same visit, along with what we can still do for you in the meantime.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'In Montgomery, the 1970s were the big building decade, behind 34.6% of homes by Census count, and 68.2% heat with gas. The furnace we replace is nearly always in a basement with a working flue and ducts, so the new one trades places with the old. Moving up to high-efficiency adds plastic vent pipe out a wall and a condensate drain, and a water heater left on the old flue gets checked for a liner. The price is settled with you first, and a repair is suggested whenever it fits.',
+    'In Montgomery, the 1970s were the big building decade, behind 34.6% of homes by Census count, and 68.2% heat with gas. The furnace we replace is nearly always in a basement with a working flue and ducts, so the new one trades places with the old. The job grows a little if you move up to high-efficiency, which adds plastic vent pipe out a wall and a condensate drain, and a water heater left on the old flue then gets checked for a liner. Whichever route you take, the price is settled with you first, and a repair is suggested whenever it fits.',
   emergencyParagraph:
-    'January lows sit near 23F, per NOAA, which newborns and frail parents can’t wait out. If you notice a gas odor, leave without touching a switch and call the gas company outside. A carbon monoxide alarm means everyone goes out. A furnace red-tagged for a cracked heat exchanger stays off. Most calls get a same-day install, weekends included.',
+    'January lows sit near 23F, per NOAA, which newborns and frail parents can’t wait out, so most calls get a same-day install, weekends included. If you notice a gas odor, leave without touching a switch and call the gas company from outside, and if a carbon monoxide alarm sounds, everyone goes out. A furnace red-tagged for a cracked heat exchanger stays off.',
   commonIntro:
     'In Montgomery, most furnaces we swap out are in family homes from the 1970s and 1980s, and the warning signs look like this:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Montgomery',
-        body: 'Financing is available on any furnace we install. The credit decision is instant and an early payoff costs nothing extra. Because the flat-rate price is agreed before work begins, a furnace that quits during a cold week can be replaced right away and paid for over time. Bring it up while we write the quote; applying doesn’t push back the installation day.',
+        body: 'Financing is available on any furnace we install, with an instant credit decision and nothing extra for an early payoff. Because the flat-rate price is agreed before work begins, a furnace that quits during a cold week can be replaced right away and paid for over time. Bring it up while we write the quote, since applying doesn’t push back the installation day.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Furnace Installation',
@@ -50,7 +50,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an aging furnace in Montgomery?',
-        a: 'If the furnace is fairly young and one component died, a control board or flame sensor say, repair makes sense. A cracked heat exchanger, recurring breakdowns, no parts or bedrooms that stay cold through repairs mean replacing it. We write up both.',
+        a: 'If the furnace is fairly young and one component died, a control board or flame sensor say, repair makes sense. A cracked heat exchanger, recurring breakdowns, no parts or bedrooms that stay cold through repairs mean replacing it is the better spend. Since plenty of furnaces sit somewhere between those two pictures, we write up both options so you can weigh them side by side.',
       },
       {
         q: 'Can you replace my furnace in Montgomery on the same day?',

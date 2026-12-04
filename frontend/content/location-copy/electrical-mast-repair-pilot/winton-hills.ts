@@ -4,13 +4,13 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Nearly every household in Winton Hills rents, by Census figures, and most homes belong to the Cincinnati Metropolitan Housing Authority at Winton Terrace and Findlater Gardens. Repairs in those buildings run through CMHA’s work orders, not through tenants calling an electrician. Our mast work here is for the owners of the neighborhood’s smaller share of houses, two-families and private rentals, many of them from the 1950s or earlier. For them, we check the whole entrance from weatherhead to meter and give the owner a set price before we begin.',
   emergencyParagraph:
-    'Sparks dancing at the weatherhead, a mast knocked crooked by a falling limb or half a home suddenly without lights means act now. Anyone who sees a wire down should keep well clear and call the utility, because it can still carry current. Property owners get us same day on most calls, weekends included.',
+    'Sparks dancing at the weatherhead, a mast knocked crooked by a falling limb or half a home suddenly without lights all mean act now. If a wire is down, keep well clear and call the utility, because it can still carry current. For the repair on the house side, property owners get us the same day on most calls, weekends included.',
   commonIntro:
     'Owners of houses and private rentals in Winton Hills should keep an eye out for these.',
   localFaqs: [
     {
       q: 'I live at Winton Terrace or Findlater Gardens. Can I hire you for a mast problem?',
-      a: 'No, those buildings belong to CMHA, and repairs go through its work order system or your property manager. Report flickering lights, a leaning mast or sparks right away. If a wire is down or sparking outside, keep everyone back and call the utility, then let management know what you saw.',
+      a: 'No. Those buildings belong to CMHA, and mast repairs go through its work order system or your property manager. Report flickering lights, a leaning mast or sparks to them right away so the problem gets on their list. If a wire is down or sparking outside, keep everyone back and call the utility first, then let management know what you saw.',
     },
     {
       q: 'I rent a house in Winton Hills from a private landlord. Who fixes the mast?',
@@ -33,11 +33,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Winton Hills',
-        body: 'Weather is the top reason a mast ends up on our list. Drop a branch on the overhead wire and the tug travels to the house, because poles are planted to take it and masts aren’t. Gusty weeks loosen those joints in slow motion. Trouble starts once the bend cracks the roof seal or wrenches the drop’s anchor, since water seeps in and the power company keeps the house off. Owners take house-side storm damage to their own insurer, never the utility. Once the wind dies down, a glance up from the sidewalk confirms whether the pipe is straight, the weatherhead tucked in and the meter box square.',
+        body: 'Weather is the top reason a mast ends up on our list. Drop a branch on the overhead wire and the tug travels to the house, because poles are planted to take it and masts aren’t. Gusty weeks loosen those joints in slow motion. Trouble starts once the bend cracks the roof seal or wrenches the drop’s anchor, since water seeps in and the power company keeps the house off. All of that sits on the house side, so owners take the storm damage to their own insurer, never the utility. Once the wind dies down, a glance up from the sidewalk confirms whether the pipe is straight, the weatherhead tucked in and the meter box square.',
       },
       {
         title: 'The Utility’s Side and Yours in Winton Hills',
-        body: 'Duke Energy Ohio’s responsibility covers its wire from the pole to the house connection, plus the meter. From that point on, the building’s owner holds the mast, weatherhead, riser, entrance cable and meter box. Service is cut, our crew does the repair in a single day as a rule, Inspection Bureau, Inc. (IBI) checks it for the city, and the lights return. IBI gets our filing the day the owner books.',
+        body: 'Duke Energy Ohio’s responsibility covers its wire from the pole to the house connection, plus the meter. From that point on, the building’s owner holds the mast, weatherhead, riser, entrance cable and meter box, and that is the part we repair. We file with Inspection Bureau, Inc. (IBI) the day the owner books. On repair day the service is cut, our crew does the work in a single day as a rule, IBI checks it for the city, and the lights return.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Winton Hills Choose Us for Mast Repair',

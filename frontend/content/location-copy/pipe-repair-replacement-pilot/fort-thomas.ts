@@ -4,7 +4,7 @@ export const fortThomas: LocationServiceCopy = {
   localParagraph:
     'In Fort Thomas, pipe work often begins with steel water lines and iron drains, because a lot of the housing is old. Going by Census figures, about six in ten homes predate 1960, roughly a third date from 1939 or earlier, and the median year is 1955. Houses of that age were usually plumbed with materials that corrode from within. Most are single detached houses, so the owner makes the call. You see the fault and a firm figure on paper before we cut or dig.',
   emergencyParagraph:
-    'In Fort Thomas, a ruptured line in an older house drenches plaster and the room underneath until the main valve is turned. Sodden plaster breeds mold, hard on anyone with asthma. Around 23 degrees on a January night, exterior-wall pipe gives way. Bursts usually get one of our plumbers that same day, Saturdays and Sundays too.',
+    'In Fort Thomas, a ruptured line in an older house drenches plaster and the room underneath until the main valve is turned, and sodden plaster breeds mold, which is hard on anyone with asthma. Cold is the usual trigger, since exterior-wall pipe gives way around 23 degrees on a January night. Bursts usually get one of our plumbers that same day, Saturdays and Sundays too.',
   commonIntro:
     'Older and mid-century houses in Fort Thomas usually signal pipe trouble in one of these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Fort Thomas',
-        body: 'Age and material explain most pipe damage in Fort Thomas. Steel water lines rust inward until pressure sags and a threaded fitting finally weeps. Iron drains crust over and crack along their underside, so drains slow and odors creep in. A line in an exterior wall, or in a crawl space where a house has one, freezes in a deep cold spell. Roots work into old drain joints. Worn stops and couplings drip, and store-bought drain chemicals hasten the decay of old metal. Because each cause takes a different repair, we identify it before we quote.',
+        body: 'Age and material explain most pipe damage in Fort Thomas. Steel water lines rust inward until pressure sags and a threaded fitting finally weeps, while iron drains crust over and crack along their underside, so drains slow and odors creep in. Where a pipe runs matters too, since a line in an exterior wall, or in a crawl space where a house has one, freezes in a deep cold spell, and roots work into old drain joints. Small parts wear out as well, with stops and couplings starting to drip, and store-bought drain chemicals hasten the decay of old metal. Because each cause takes a different repair, we identify it before we quote.',
       },
       {
         title: 'Pipe Repair or Replacement in Fort Thomas',

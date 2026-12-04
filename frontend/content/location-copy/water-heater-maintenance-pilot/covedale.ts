@@ -31,7 +31,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Covedale',
-        body: 'Each visit begins with draining and rinsing out the mineral silt resting on the tank floor. Next we pull the anode, a rod that corrodes ahead of the steel on purpose, and quote a replacement if it’s spent. We trip the relief lever and follow its discharge line to be sure it ends where it should. Gas heaters get burner, pilot, draft hood and gas cock looked over; electric heaters get elements and thermostats metered. Basements on the city side tend to have older drain fittings, so we treat those gently. Every fix gets a price before we touch it.',
+        body: 'Each visit begins with draining and rinsing out the mineral silt resting on the tank floor. Next we pull the anode, a rod that corrodes ahead of the steel on purpose, and quote a replacement if it’s spent. We trip the relief lever and follow its discharge line to be sure it ends where it should. Gas heaters get burner, pilot, draft hood and gas cock looked over; electric heaters get elements and thermostats metered. Basements on the city side tend to have older drain fittings, so when we drain those tanks we work the fittings gently. Every fix gets a price before we touch it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -39,7 +39,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Covedale',
-        body: 'Gas heat dominates in Covedale, so a typical call pairs the drain-and-anode routine with a look at burner and draft. Electric tanks get drained too, then their elements and thermostats are metered. A tankless unit is descaled, meaning a cleaning solution cycles through its heat exchanger, and its inlet screen is rinsed. Weighing tankless for later is fine; we’ll discuss it when the tank is due.',
+        body: 'Gas heat dominates in Covedale, so a typical call pairs the drain-and-anode routine with a look at burner and draft. Electric tanks get drained too, then their elements and thermostats are metered. A tankless unit is descaled, meaning a cleaning solution cycles through its heat exchanger, and its inlet screen is rinsed. If you’re weighing tankless for later, that’s fine, and we’ll talk it through when the tank is due.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'Is a yearly water heater service really needed?',
-        a: 'Yearly is what we advise, and for a tank never drained, the first visit counts most. Popping or rumbling between appointments is simply worth an earlier look. Tankless units are descaled on that same twelve-month cycle.',
+        a: 'Yearly is what we advise, and for a tank never drained, the first visit counts most because it clears out years of buildup at once. Popping or rumbling between appointments is worth an earlier look. Tankless units are descaled on that same twelve-month cycle.',
       },
       {
         q: 'Should I drain my own tank in Covedale?',

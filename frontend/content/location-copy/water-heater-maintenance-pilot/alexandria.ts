@@ -27,20 +27,20 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Alexandria',
-        body: 'Sediment out first. In any tank, minerals from the water pack down on the bottom, so the burner or elements heat through a layer of them, and that’s where popping and cut-short showers come from. Once it’s flushed, we pull the anode, a rod designed to rust so the tank wall can’t, and quote one if little remains. We open the relief valve by hand, let it snap shut, and check the pipe it drains into. On gas, burner, pilot, flue and gas connection; on electric, elements and thermostats. Shutoff and supply lines come last. Nothing gets replaced in Alexandria until you agree.',
+        body: 'Sediment comes out first. In any tank, minerals from the water pack down on the bottom, so the burner or elements heat through a layer of them, and that’s where popping and cut-short showers come from. Once it’s flushed, we pull the anode, a rod designed to rust so the tank wall can’t, and quote one if little remains. We open the relief valve by hand, let it snap shut, and check the pipe it drains into. On gas tanks we look over the burner, pilot, flue and gas connection, and on electric tanks the elements and thermostats. The shutoff and supply lines come last, and nothing gets replaced in Alexandria until you agree.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a visit when the heater in your house in Alexandria still works and nobody has drained it, when you moved in without any records, when popping just started, or when you keep a rental or two. Don’t bother when the tank is seeping through its own body; no flush will rescue a heater in that state. Rust in the hot water, or a tank plainly worn out, earns the same advice: bank the money for the replacement. Between our visits, a handy owner can bleed off a bucket at the bottom valve. Our advice is a service every year.',
+        body: 'Book a visit when the heater in your house in Alexandria still works and nobody has drained it, when you moved in without any records, when popping just started, or when you keep a rental or two. Don’t bother when the tank is seeping through its own body; no flush will rescue a heater in that state. Rust in the hot water, or a tank plainly worn out, earns the same advice: bank the money for the replacement. For a tank worth keeping, our advice is a service every year, and between our visits a handy owner can bleed off a bucket at the bottom valve.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Alexandria',
-        body: 'Homes in Alexandria heat with gas or electricity in close to equal shares, so we carry parts for both. A tank is flushed and its anode inspected. Tankless means descaling: we circulate a cleaning solution through the heat exchanger, then clean the inlet screen. Gas gets burner and flue checks, electric gets element and wiring tests. Tankless is a fair question when a tank nears replacement, asked once.',
+        body: 'Homes in Alexandria heat with gas or electricity in close to equal shares, so we carry parts for both. On a tank, the visit means a flush and an anode inspection, while tankless means descaling: we circulate a cleaning solution through the heat exchanger, then clean the inlet screen. The fuel adds its own checks, burner and flue on gas and element and wiring tests on electric. When a tank nears replacement, we raise tankless as a fair question, asked once.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In Alexandria we mostly service heaters in the basements and garages of detached houses. Since 1993 we’ve been family owned; our technicians hold licenses and insurance and have cleared background checks and drug tests; you approve the price first.',
+      'In Alexandria we mostly service heaters in the basements and garages of detached houses, and we’ve done it as a family-owned company since 1993. Our technicians hold licenses and insurance and have cleared background checks and drug tests, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'What will water heater maintenance cost me in Alexandria?',
@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'Does a water heater in Alexandria really need a yearly visit?',
-        a: 'Our advice is every year, tanks and tankless units alike. If you hear popping or rumbling before the year is out, call early rather than wait. That noise means sediment is piling up on the bottom.',
+        a: 'Yes, our advice is a visit every year, for tanks and tankless units alike. Popping or rumbling from the heater means sediment is piling up on the bottom, so if you hear that noise before the year is out, call early rather than wait for the yearly visit.',
       },
       {
         q: 'Is it fine to flush the water heater on my own in Alexandria?',

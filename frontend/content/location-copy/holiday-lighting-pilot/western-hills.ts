@@ -35,7 +35,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Western Hills',
-        body: 'Outlining a full ranch roof takes plenty of bulbs, so the load gets divided between circuits before anything is switched on. Every outdoor run is GFCI-protected and spliced with weather-rated connectors. When the lights go dark, reset the GFCI outlet and look at the breaker panel. We swap out any stretch that fails mid-season, and the takedown is dated the day you sign up.',
+        body: 'Outlining a full ranch roof takes plenty of bulbs, so the load gets divided between circuits before anything is switched on. Every outdoor run is GFCI-protected and spliced with weather-rated connectors. If the lights go dark, reset the GFCI outlet and look at the breaker panel, and if that doesn’t bring them back, we swap out any stretch that fails mid-season. The takedown is dated the day you sign up.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Holiday Lighting',

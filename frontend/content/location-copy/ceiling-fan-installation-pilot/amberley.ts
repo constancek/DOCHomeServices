@@ -27,11 +27,11 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Amberley',
-        body: 'Bedrooms from the 1950s are modest, and a compact fan sits better in them than a big one. Family rooms added on in later decades usually have more floor, so go broader there and look for a stronger airflow rating. A flat ceiling of ordinary height takes a flush or standard mount, and a down rod is only for a raised or sloped one. Rooms lit by one overhead fixture can keep that light by choosing a fan that has one built in. Screened porches and back patios get a weather-rated model.',
+        body: 'Room size should guide the fan. Bedrooms from the 1950s are modest, and a compact fan sits better in them than a big one, while family rooms added on in later decades usually have more floor, so go broader there and look for a stronger airflow rating. A flat ceiling of ordinary height takes a flush or standard mount, and a down rod is only for a raised or sloped one. If a room is lit by one overhead fixture, you can keep that light by choosing a fan that has one built in. Outside, moisture becomes the concern, so screened porches and back patios get a weather-rated model.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Amberley',
-        body: 'Plenty of fan grief ends without a service call. Work a screwdriver around the blade screws and the hanger bracket, and try the stick-on weights from the kit that most fans come with. A silent remote usually wants a battery. Look at the pull chain, since it may be parked on off, and at the wall switch. Turn the direction switch with the seasons. Anything past that is electrician work, meaning a box with no fan rating, new wiring or an added switch, a high or sloped ceiling, and a fan that hums, runs hot or makes the lights flicker. We also handle lighting fixtures and recessed lighting.',
+        body: 'Plenty of fan grief ends without a service call. A wobble often traces back to loose hardware, so work a screwdriver around the blade screws and the hanger bracket, then try the stick-on weights from the kit most fans come with. A silent remote usually wants a battery, and a fan that won’t start may simply have its pull chain parked on off or its wall switch down. Turn the direction switch with the seasons. Anything past that is electrician work, meaning a box with no fan rating, new wiring or an added switch, a high or sloped ceiling, or a fan that hums, runs hot or makes the lights flicker. Along with fans, we also handle lighting fixtures and recessed lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Amberley',

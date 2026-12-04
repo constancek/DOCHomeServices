@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is two neighborhoods in one for surge work. On the streets around Whetsel Avenue, most houses predate 1940 and their panels tend to be tight or full. Toward Red Bank Road, much was built after 2000, a lot of it apartments packed with central air and board-run appliances. By Census figures, about half of households rent, so the landlord often decides. Opening the panel shows where a protector can go, we say when strips will do, and the price is set before work.',
+    'Madisonville is two neighborhoods in one for surge work. On the streets around Whetsel Avenue, most houses predate 1940 and their panels tend to be tight or full. Toward Red Bank Road, much was built after 2000, a lot of it apartments packed with central air and board-run appliances. By Census figures, about half of households rent, so the landlord often decides. On either side, opening the panel shows where a protector can go, we say when strips will do, and the price is set before work.',
   commonIntro:
     'From century-old houses near Whetsel Avenue to new apartment buildings in Madisonville, these are the signs people mention most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Madisonville',
-        body: 'The surges that matter rarely make the evening news. Grid switching and appliances in the building starting and stopping send small spikes down the wiring, and over time those quietly wreck the electronics in heating, cooling and kitchen equipment. Mounted at the panel, a protector routes the excess to ground before it fans out through the house. Whether it’s an older house in Madisonville that gained central air in a renovation or a newer home full of devices, that shields the HVAC system and appliances, backs up smart home systems, lowers the risk of a spike-driven fire and keeps electronics working longer. Storms feel less threatening.',
+        body: 'The surges that matter rarely make the evening news. Grid switching and appliances in the building starting and stopping send small spikes down the wiring, and over time those quietly wreck the electronics in heating, cooling and kitchen equipment. Mounted at the panel, a protector routes the excess to ground before it fans out through the house. That works the same in an older house in Madisonville that gained central air in a renovation as in a newer home full of devices: it shields the HVAC system and appliances, backs up smart home systems, lowers the risk of a spike-driven fire and keeps electronics working longer. With that protection in place, storms feel less threatening.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Madisonville',
-        body: 'A tenant on Red Bank Road with a game console and a laptop is better served by two good strips than by anything we’d sell. The math changes for an owner whose house or building carries central air, a furnace, new kitchen appliances and a stack of smart devices, and there a panel unit makes sense. Owners should rule out the simpler causes first. A light that flickers all the time or a breaker that keeps letting go often points to a loose connection or a worn panel, and we look there first. An old strip that caught a heavy surge may be dead inside.',
+        body: 'A tenant on Red Bank Road with a game console and a laptop is better served by two good strips than by anything we’d sell. The math changes for an owner whose house or building carries central air, a furnace, new kitchen appliances and a stack of smart devices, and there a panel unit makes sense. Even then, owners should rule out the simpler causes first, because a light that flickers all the time or a breaker that keeps letting go often points to a loose connection or a worn panel, and we look there first. Existing strips deserve a look too, since an old one that caught a heavy surge may be dead inside.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Madisonville',

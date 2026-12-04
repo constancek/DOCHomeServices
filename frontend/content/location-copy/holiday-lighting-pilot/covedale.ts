@@ -31,16 +31,16 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Covedale',
-        body: 'Even a low fifties roof means a ladder against frosty gutters, and that climb is ours, not your family’s. First comes a look at the house and a quote, then a design you approve, then hanging day, and a single day suits most homes. Clips are pressed in to hold through wind and snow. NOAA normals tally about 100 nights a year at or below freezing around Cincinnati, and icy shingles stop roof work cold, so earlier is better. Bookings fill from November, and we would rather finish before the deep cold.',
+        body: 'Even a low fifties roof means a ladder against frosty gutters, and that climb is ours, not your family’s. It starts with a look at the house and a quote, then a design you approve, then hanging day, and a single day suits most homes. Clips are pressed in to hold through wind and snow. Timing matters too, because NOAA normals tally about 100 nights a year at or below freezing around Cincinnati, and icy shingles stop roof work cold, so earlier is better. Bookings fill from November, and we would rather finish before the deep cold.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Covedale',
-        body: 'Roof, shrubs, a tree and the driveway lit together can overwhelm one exterior outlet, so the draw gets shared among circuits. Each outside run sits behind GFCI with connectors rated for weather. If an outlet trips, reset it and look at the breaker first. We keep watch over the lights through the season, and the takedown date is locked in with the install.',
+        body: 'Roof, shrubs, a tree and the driveway lit together can overwhelm one exterior outlet, so the draw gets shared among circuits, and each outside run sits behind GFCI with connectors rated for weather. If an outlet trips anyway, reset it and look at the breaker first. We keep watch over the lights through the season, and since the takedown date is locked in with the install, nobody has to call to get them down.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Holiday Lighting',
     whyParagraph:
-      'Licensed, insured crews fit each display to the house and its yard, on either side of the city line, set commercial-grade sets firmly and share the draw so breakers hold. You okay the price first, and January removal is scheduled.',
+      'Licensed, insured crews fit each display to the house and its yard, on either side of the city line. They set commercial-grade sets firmly and share the draw across circuits so breakers hold. You okay the price first, and January removal goes on the schedule at the same time.',
     sharedFaqs: [
       {
         q: 'What does holiday lighting installation cost in Covedale?',
@@ -48,11 +48,11 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'How long does installation take, and when should I book in Covedale?',
-        a: 'Most homes take a single day. Book early, as November dates get claimed first. The removal is written into the schedule along with the install, so the lights come down after the holidays without anybody remembering to phone.',
+        a: 'Most homes take a single day. Book early, as November dates get claimed first and the calendar fills from there. The removal is written into the schedule along with the install, so the lights come down after the holidays without anybody remembering to phone.',
       },
       {
         q: 'Is it worth hiring a pro for holiday lights in Covedale?',
-        a: 'Nobody in the family climbs a ladder in December, and the display is off the house in January without anyone giving it a thought. We also plan circuits along with the look, so the draw is split and outdoor runs sit behind GFCI.',
+        a: 'Yes, because nobody in the family climbs a ladder in December, and the display comes off the house in January without anyone giving it a thought. We also plan circuits along with the look, so the draw is split and outdoor runs sit behind GFCI.',
       },
     ],
   },

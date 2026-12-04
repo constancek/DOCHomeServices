@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'The housing is old in Evanston, with a median build year of 1938 and about seven in ten homes predating 1940, Census figures show. That age is why threaded steel rusting shut from the inside drives most repipe calls here, showing up as brown water and flow that fades at every faucet. Detached houses dominate, alongside a solid share of doubles and rentals where owners decide on replacement. Ownership runs higher in some parts of the neighborhood than others. We trace the plumbing and write a figure before anything starts.',
+    'The housing is old in Evanston, with a median build year of 1938 and about seven in ten homes predating 1940, Census figures show. That age is why threaded steel rusting shut from the inside drives most repipe calls here, showing up as brown water and flow that fades at every faucet. Detached houses dominate, alongside a solid share of doubles and rentals where owners decide on replacement, and ownership runs higher in some parts of the neighborhood than others. Whoever makes the call, we trace the plumbing and write a figure before anything starts.',
   commonIntro:
     'Pre-war houses in Evanston usually reveal failing supply pipe through one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Evanston',
-        body: 'For a pre-war house in Evanston, new supply pipe returns two things old steel took away, clear water and a real stream. Galvanized rusts inside, which tints the water and narrows the bore until each fixture runs weak. Fresh PEX or copper designed around the house fixes both and stops leaks popping up in new rooms. Owners of doubles and rentals field fewer tenant calls. The new lines are made for long service and add value whenever the house sells. Old steel leaves with us, so nothing piles up in the yard.',
+        body: 'For a pre-war house in Evanston, new supply pipe returns two things old steel took away, clear water and a real stream. Galvanized rusts inside, which tints the water and narrows the bore until each fixture runs weak. Fresh PEX or copper designed around the house fixes both and stops leaks popping up in new rooms, which is why owners of doubles and rentals field fewer tenant calls once it is in. The new lines are made for long service and add value whenever the house sells. The old steel leaves with us when the job ends, so nothing piles up in the yard.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Evanston',
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Evanston',
-        body: 'Nobody needs to move out. Crews replace pipe room by room, keep water on as much as possible and limit shutoffs to quick tie-ins. Expect a few days to a week depending on home size, and in a double we coordinate with both households so each knows when water stops. Floors get swept as we go, and the old steel leaves with the crew at the end of each day.',
+        body: 'Nobody needs to move out while the pipe is replaced. Crews work room by room, keep water on as much as possible and limit shutoffs to quick tie-ins. Expect a few days to a week depending on home size, and in a double we coordinate with both households so each knows when water stops. The house stays livable through it: floors get swept as we go, and the old steel leaves with the crew at the end of each day.',
       },
     ],
     whyTitle: 'Why Homeowners in Evanston Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'How is a repipe priced in Evanston?',
-        a: 'House size, the number of fixtures and PEX or copper set the figure. We won’t guess by phone. Following the walkthrough you receive a written number to approve before work starts, and financing is available for owners who want it.',
+        a: 'House size, the number of fixtures and the choice of PEX or copper set the figure, and since none of that can be judged over the phone, we won’t guess there. Following the walkthrough you receive a written number to approve before work starts, and financing is available for owners who want it.',
       },
     ],
   },

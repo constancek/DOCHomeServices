@@ -44,7 +44,7 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is basement lighting priced in Amberley?',
-        a: 'Fixture count, room layout, the ceiling type, whether open joists, tile grid or drywall, and any added circuit decide it. After seeing your basement, we offer one flat rate, and work begins only once you approve. Qualifying homeowners may finance.',
+        a: 'The price comes down to fixture count, room layout, the ceiling type, whether open joists, tile grid or drywall, and any added circuit. After seeing your basement, we offer one flat rate, and work begins only once you approve it. Qualifying homeowners may finance.',
       },
       {
         q: 'How long will a basement lighting install take in Amberley?',

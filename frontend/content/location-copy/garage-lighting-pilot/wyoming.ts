@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Turning a garage into a workshop in Wyoming usually means several bright fixtures where one old bulb used to hang. By Census count the typical home dates to 1954, and more went up in the 1950s than in any other decade. Victorian and early-1900s houses around the Village lean toward a freestanding garage behind the house on an old feed, while ranches up in the Wyoming Hills lean toward a one-car garage on the side with a fixture by the opener. We check use and circuit, then quote.',
+    'Turning a garage into a workshop in Wyoming usually means several bright fixtures where one old bulb used to hang. By Census count the typical home dates to 1954, and more went up in the 1950s than in any other decade. Victorian and early-1900s houses around the Village lean toward a freestanding garage behind the house on an old feed, while ranches up in the Wyoming Hills lean toward a one-car garage on the side with a fixture by the opener. Whichever you have, we check how you plan to use the space and what the circuit can carry, then quote.',
   commonIntro:
     'Owners from the Village streets to the Wyoming Hills usually ask about garage lighting after one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Wyoming',
-        body: 'Shop fixtures with LEDs are the standard pick for a workshop garage in Wyoming, joined by utility lights above the shelving and a ceiling-mounted unit near the door. Strong light from less electricity, little heat and rare replacement all matter in a room full of sawdust. A January night at CVG drops near 23°F on average by NOAA 1991 to 2020 normals, and a freestanding garage gets every bit as cold, so cold-rated fixtures go up. Color stays near 4000K. Each job begins with how you use the garage, then wiring, placement, install and testing.',
+        body: 'Shop fixtures with LEDs are the standard pick for a workshop garage in Wyoming, joined by utility lights above the shelving and a ceiling-mounted unit near the door. Strong light from less electricity, little heat and rare replacement all matter in a room full of sawdust. A January night at CVG drops near 23°F on average by NOAA 1991 to 2020 normals, and a freestanding garage gets every bit as cold, so cold-rated fixtures go up, with color kept near 4000K. Each job begins with how you use the garage, then wiring, placement, install and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Wyoming',
-        body: 'Woodworking, bike repair or a rowing machine all want light from more than one direction, which a center fixture can’t supply. Spreading several across the ceiling lights the bench, the tool wall and the parking space evenly, and the narrow detached garages behind older houses in Wyoming usually take a row down the middle plus one over the bench. With the shadows gone, blades, cords and the step into the house are plain to see, so trips and slips drop off. Plan on a few hours for most installs.',
+        body: 'Woodworking, bike repair or a rowing machine all want light from more than one direction, which a center fixture can’t supply. Spreading several across the ceiling lights the bench, the tool wall and the parking space evenly, and the narrow detached garages behind older houses in Wyoming usually take a row down the middle plus one over the bench. With the shadows gone, blades, cords and the step into the house are plain to see, so trips and slips drop off. Getting there doesn’t take long either, since most installs need only a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Wyoming',
-        body: 'Outdoors, weatherproof fixtures over the overhead door and along the drive or front walk ease the trip home after dark, and motion sensors keep them from burning till morning. A workshop can swamp the lone aging circuit that so many older garages share with the house, so a dedicated one goes in where needed, priced first, with tool outlets fitted on that visit to spare a second trip and permit.',
+        body: 'Outdoors, weatherproof fixtures over the overhead door and along the drive or front walk ease the trip home after dark, and motion sensors keep them from burning till morning. Inside, a workshop can swamp the lone aging circuit that so many older garages share with the house, so a dedicated one goes in where needed, priced first, with tool outlets fitted on that visit to spare a second trip and permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does garage lighting installation cost in Wyoming?',
-        a: 'Fixtures, positions, wiring and any new circuit or tool outlets set the figure. Running power to a freestanding garage on an old feed takes more labor than an attached one. One fixed price comes first, and homeowners who qualify can finance it.',
+        a: 'The figure depends on the fixtures, where they go, the wiring and any new circuit or tool outlets. Where the garage sits matters as well, since running power to a freestanding garage on an old feed takes more labor than wiring an attached one. One fixed price comes first, and homeowners who qualify can finance it.',
       },
       {
         q: 'How long does it take to install garage lighting in Wyoming?',

@@ -27,15 +27,15 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Wetherington',
-        body: 'Shop-style and flat panel LEDs are our usual choice for garages in Wetherington. Each gives bright, even light for less electricity than the fluorescent or incandescent fixtures it replaces, stays cool and holds up a long while before the stepladder comes out. An attached garage with no heat still goes cold, and NOAA normals show about 100 nights a year at or below freezing here, so we choose cold-rated units that light instantly. Around 4000K gives a crisp, neutral look. The visit runs from how you use the garage, to the wiring already there, to placement, the install and a test to electrical safety standards.',
+        body: 'Shop-style and flat panel LEDs are our usual choice for garages in Wetherington. Each gives bright, even light for less electricity than the fluorescent or incandescent fixtures it replaces, stays cool and holds up a long while before the stepladder comes out. An attached garage with no heat still goes cold, and NOAA normals show about 100 nights a year at or below freezing here, so we choose cold-rated units that light instantly, and around 4000K gives a crisp, neutral look. Each visit starts with how you use the garage, moves through the wiring already there, placement and the install, and ends with a test to electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Wetherington',
-        body: 'Putting a hotter bulb in the center socket does nothing for the shadow you cast on the workbench. Spreading fixtures over the ceiling does, since each surface catches light from several directions at once. In the larger garages in Wetherington, we usually zone the ceiling, so the parking bays, a bench or gym corner and the storage wall each get coverage of their own. Lighting the step into the house helps when you come in carrying groceries, and tools or cords left on the floor are easy to spot. Expect a few hours for most installs.',
+        body: 'Putting a hotter bulb in the center socket does nothing for the shadow you cast on the workbench. Spreading fixtures over the ceiling does, since each surface catches light from several directions at once. In the larger garages in Wetherington, we usually zone the ceiling, so the parking bays, a bench or gym corner and the storage wall each get coverage of their own. Lighting the step into the house helps when you come in carrying groceries, and tools or cords left on the floor are easy to spot. The work itself takes a few hours for most installs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Wetherington',
-        body: 'Fixtures over the overhead door and along the drive make pulling in after dark simple and light the path to the front walk. We fit weatherproof housings, motion-sensing if you like. When a gym, a spare freezer or power tools push the shared garage circuit too far, we run a new one, add tool outlets during that trip to spare a second visit and permit, and give you the cost up front. We pull any permit needed.',
+        body: 'Fixtures over the overhead door and along the drive make pulling in after dark simple and light the path to the front walk, and we fit them in weatherproof housings, motion-sensing if you like. When a gym, a spare freezer or power tools push the shared garage circuit too far, we run a new one and add tool outlets during that trip, which spares a second visit and permit. You get the cost up front, and we pull any permit needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Garage Lighting',

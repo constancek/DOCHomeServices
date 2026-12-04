@@ -27,20 +27,20 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Bethel',
-        body: 'We open the drain, empty the heater and flush the sediment until it stops coming. That sediment is minerals the water gives up when heated; it gathers underneath, the flame or elements have to drive heat through it, and the result is grumbling and a shorter run of hot water. Then the anode rod is drawn out, the part made to wear thin ahead of the steel, and if it’s spent you get a quote. The relief valve is test-lifted and its discharge tube checked, along with the shutoff and supply hookups. Closet pans get a look too. Nothing new goes in without approval.',
+        body: 'We open the drain, empty the heater and flush the sediment until it stops coming. That sediment is minerals the water gives up when heated; it gathers underneath, the flame or elements have to drive heat through it, and the result is grumbling and a shorter run of hot water. Then the anode rod is drawn out, the part made to wear thin ahead of the steel, and if it’s spent you get a quote. The relief valve is test-lifted and its discharge tube checked, along with the shutoff and supply hookups, and where the heater sits in a closet we check its pan as well. Nothing new goes in without approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly visit makes sense for a heater that still works but has never been drained, a property bought with no history on its tank, grumbling that’s just started, or a building where several heaters need tracking. It makes no sense for a tank seeping from its body; that’s replacement, and a flush won’t help. Rusty water from the hot side, or a heater visibly at the end, gets the same answer: hold the money for its replacement. A handy owner can drain a bucket through the spigot between visits. Once a year is what we advise.',
+        body: 'A yearly visit makes sense for a heater that still works but has never been drained, a property bought with no history on its tank, grumbling that’s just started, or a building where several heaters need tracking. It makes no sense for a tank seeping from its body; that’s replacement, and a flush won’t help. Rusty water from the hot side, or a heater visibly at the end, gets the same answer: hold the money for its replacement. A handy owner can drain a bucket through the spigot between visits, and for the professional service itself, once a year is what we advise.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Bethel',
-        body: 'Storage heaters get flushed and their anodes checked. Tankless heaters get descaled: a cleaning solution circulates through the heat exchanger, then the inlet filter is cleaned out. Gas service is common in Bethel, so burner, pilot and venting checks are routine on many calls; electric tanks get element and thermostat tests. When a closet heater is due for replacing, tankless can be mentioned once and left there.',
+        body: 'Storage heaters get flushed and their anodes checked, while tankless heaters get descaled: a cleaning solution circulates through the heat exchanger, then the inlet filter is cleaned out. What else we test depends on the fuel. Gas service is common in Bethel, so burner, pilot and venting checks are routine on many calls, and electric tanks get element and thermostat tests. When a closet heater is due for replacing, tankless can be mentioned once and left there.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Bethel Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Small apartment buildings mean one visit in Bethel often covers several closet heaters at once. Background checks and drug tests on every technician, no overtime fees, and a flat price you agree to first.',
+      'Small apartment buildings mean one visit in Bethel often covers several closet heaters at once. Every technician who comes has passed a background check and drug test, there are no overtime fees, and you agree to a flat price first.',
     sharedFaqs: [
       {
         q: 'How is a water heater service priced in Bethel?',

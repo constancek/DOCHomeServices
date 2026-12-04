@@ -27,11 +27,11 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Lakeside Park',
-        body: 'Level 2 refills the pack quickly compared with a household receptacle, so you get more driving out of each session and spend less of your week waiting. Around Lakeside Park, that looks like plugging in after work and pulling out next morning on a full battery, with no public charger to hunt down or queue for. Charging at home is usually kinder on the wallet than public stations, and many utilities price off-peak hours lower. Our electricians match the breaker and grounded wiring to the charger, which keeps a mid-century panel from overheating. Buyers are beginning to count a charging station as a selling point.',
+        body: 'Level 2 refills the pack quickly compared with a household receptacle, so you get more driving out of each session and spend less of your week waiting. Around Lakeside Park, that looks like plugging in after work and pulling out next morning on a full battery, with no public charger to hunt down or queue for. Charging at home is usually kinder on the wallet than public stations, and many utilities price off-peak hours lower. Our electricians match the breaker and grounded wiring to the charger, which keeps a mid-century panel from overheating. The charger can pay you back again when you sell, since buyers are beginning to count a charging station as a selling point.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Lakeside Park',
-        body: 'Short-distance drivers who park near a working outlet can often manage on the Level 1 cord supplied with the car. That cord runs off a standard 120-volt receptacle and recovers just a handful of miles an hour, fine for very light daily use, and we’ll tell you if that’s you. Daily commuters, long drives and two-EV households are better served by a Level 2 charger on a 240-volt circuit of its own. First check that the cord’s outlet feeds nothing else, and don’t run the cord through an extension or plug it into an old, loose or warm receptacle.',
+        body: 'Short-distance drivers who park near a working outlet can often manage on the Level 1 cord supplied with the car. That cord runs off a standard 120-volt receptacle and recovers just a handful of miles an hour, fine for very light daily use, and we’ll tell you if that’s you. Daily commuters, long drives and two-EV households are better served by a Level 2 charger on a 240-volt circuit of its own. For anyone staying on the cord, first check that its outlet feeds nothing else, and don’t run the cord through an extension or plug it into an old, loose or warm receptacle.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Lakeside Park',
@@ -44,11 +44,11 @@ export const lakesidePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an EV charger installation cost in Lakeside Park?',
-        a: 'A fair number needs a look at the panel first, and after that you get one flat rate. It turns on the charger, the length of wire to your parking spot and any panel work. Financing is available, and nothing begins until you approve.',
+        a: 'You get one flat rate, though a fair number of homes need a look at the panel before we can set it. That rate turns on the charger, the length of wire run to your parking spot and any panel work the charger calls for. Financing is available, and nothing begins until you approve the price.',
       },
       {
         q: 'How long is the job to install an EV charger in Lakeside Park?',
-        a: 'Several hours handles a typical install here. Upgrading the panel or service pushes that out. Before work starts we walk you through the timeline, including when the power drops and how long it stays off.',
+        a: 'Several hours handles a typical install here, though upgrading the panel or service pushes that out. Before work starts we walk you through the timeline, including when the power drops and how long it stays off, so you can plan the day around it.',
       },
       {
         q: 'Can I install an EV charger on my own in Lakeside Park?',

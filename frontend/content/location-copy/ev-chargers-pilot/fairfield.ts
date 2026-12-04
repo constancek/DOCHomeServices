@@ -27,15 +27,15 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Fairfield',
-        body: 'With a charger at home in Fairfield, the car is full when you head out and nobody queues at a public plug. Level 2 refills far faster than a wall receptacle, so one evening on it covers a lot more driving and the car sits idle less. Power off your own meter tends to undercut station prices, and some utilities bill late-night use at a lower rate, which lets you pick when the car pulls. Sizing breaker, conductor and ground correctly keeps the run cool, and that matters beside an electric furnace. Buyers have begun asking whether a house includes one.',
+        body: 'With a charger at home in Fairfield, the car is full when you head out and nobody queues at a public plug. Level 2 refills far faster than a wall receptacle, so one evening on it covers a lot more driving and the car sits idle less. Power off your own meter tends to undercut station prices, and some utilities bill late-night use at a lower rate, which lets you pick when the car pulls. Sizing breaker, conductor and ground correctly keeps the run cool, and that matters in a house where an electric furnace draws from the same panel. A charger wired this way also adds to the house itself, since buyers have begun asking whether a house includes one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Fairfield',
-        body: 'A good share of drivers can skip us entirely. Local errands and a car resting by a sound receptacle can get by on the portable cord at 120 volts, slowly, and we’ll say so before selling anything. Level 2 belongs on its own 240-volt run and earns it with long commutes, high mileage or two EVs. Before calling, learn what else shares the cord’s receptacle, since a freezer on that circuit is a common snag. Leave extension cords and worn or warm receptacles out of it altogether. A car kept at the curb usually can’t be reached by a home charger.',
+        body: 'A good share of drivers can skip us entirely. Local errands and a car resting by a sound receptacle can get by on the portable cord at 120 volts, slowly, and we’ll say so before selling anything. Level 2 belongs on its own 240-volt run and earns it with long commutes, high mileage or two EVs. Whichever way you lean, learn what else shares the cord’s receptacle before calling, since a freezer on that circuit is a common snag, and leave extension cords and worn or warm receptacles out of it altogether. Where the car sleeps matters as well: one kept at the curb usually can’t be reached by a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Fairfield',
-        body: 'A load calculation settles it, regardless of when the house went up. Spare capacity earns a circuit just for the car. A shortfall earns two quotes, one for a load manager and one for more panel or service, and you choose. In Fairfield, the City of Fairfield Building and Zoning Division issues electrical permits and wants the contractor registered locally. We file it and walk the inspector through.',
+        body: 'A load calculation settles it, regardless of when the house went up, because it measures what the panel actually carries today. If there is spare capacity, the car earns a circuit just for itself. If there is a shortfall, you get two quotes, one for a load manager and one for more panel or service, and you choose between them. Either path needs a permit, which the City of Fairfield Building and Zoning Division issues, and the division wants the contractor registered locally, so we file it and walk the inspector through.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of a charger install in Fairfield?',
-        a: 'Three things move the flat quote, which comes after the panel check. Those three are your charger pick, the wire’s journey to your parking spot, and any panel work. Nothing starts until you approve the number, and financing is available.',
+        a: 'Three things move the flat quote, which comes after the panel check: your charger pick, the wire’s journey to your parking spot, and any panel work. Nothing starts until you approve the number, and financing is available.',
       },
       {
         q: 'How long does a Level 2 install take in Fairfield?',

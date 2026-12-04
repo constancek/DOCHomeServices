@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Wilder',
-        body: 'Inside a multi-unit building in Wilder, failing supply lines never stay a one-apartment problem. Water from an upstairs drip finds the ceiling below, and every fix means closing valves on neighbors too. New copper or PEX, sized for the whole building, breaks that chain and keeps flow even when the morning rush has every shower running. It is made to last far longer than the polybutylene it often replaces. A detached house gets the same gains in miniature, with no more repeat drips, clearer water and a stronger shower. Owners who lease out units also see the building’s value rise.',
+        body: 'Inside a multi-unit building in Wilder, failing supply lines never stay a one-apartment problem. Water from an upstairs drip finds the ceiling below, and every fix means closing valves on neighbors too. New copper or PEX, sized for the whole building, breaks that chain and keeps flow even when the morning rush has every shower running, and it is made to last far longer than the polybutylene it often replaces. A detached house gets the same gains in miniature, with no more repeat drips, clearer water and a stronger shower, while owners who lease out units also see the building’s value rise.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Wilder',
-        body: 'Choosing starts at the main shutoff and ends at the farthest faucet, with our plumber tracing everything between and reading whatever drip reports owners or tenants have kept. A lone branch going bad, with healthy tubing around it, calls for a spot repair. Drips cropping up in unit after unit, thick corrosion, or polybutylene anywhere make a full replacement the wiser spend over the years. Turning over a vacant unit, or adding a bath to a house, is a good window. The owner sees a priced scope before anything starts, and we pull the permit where code requires one.',
+        body: 'Choosing starts at the main shutoff and ends at the farthest faucet, with our plumber tracing everything between and reading whatever drip reports owners or tenants have kept. A lone branch going bad, with healthy tubing around it, calls for a spot repair. Drips cropping up in unit after unit, thick corrosion, or polybutylene anywhere make a full replacement the wiser spend over the years. If you’re heading that way, turning over a vacant unit or adding a bath to a house is a good window for the work. The owner sees a priced scope before anything starts, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Wilder',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'What drives what you charge to repipe in Wilder?',
-        a: 'The size of the house or building, the count of sinks, tubs and appliances drawing water, and copper versus PEX. Phone guesses help nobody. Once the lines are traced, the owner gets a priced scope to approve before any work, and homeowners can ask about financing.',
+        a: 'The size of the house or building, the count of sinks, tubs and appliances drawing water, and copper versus PEX. Those only become clear on site, so phone guesses help nobody. Once the lines are traced, the owner gets a priced scope to approve before any work, and homeowners can ask about financing.',
       },
     ],
   },

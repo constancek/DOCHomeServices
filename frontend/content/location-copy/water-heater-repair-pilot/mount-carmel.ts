@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'Most Mount Carmel water heater calls are in houses from the 1940s to the 1970s, where the tank stands in the basement on venting and shutoff valves that may be as old as the house. Census figures show 60.1% of homes went up in those decades. A quarter of homes are in apartment buildings, and close to 40% of households rent, so we hear from landlords as often as owners. We find the fault, explain it, and give you the price before any work starts.',
   emergencyParagraph:
-    'Stop a leaking tank at the handle above it, then close the gas cock or trip the breaker. Notice gas and go outdoors, leaving light switches alone, before phoning the utility. A sounding CO alarm means the household steps out. Without hot water, infants, older relatives and anyone sick have it worst. Same-day visits on most calls, weekends too.',
+    'Stop a leaking tank at the handle above it, then close the gas cock or trip the breaker. If you notice gas, go outdoors, leaving light switches alone, before phoning the utility, and if a CO alarm sounds, the whole household steps out. A heater that simply quits is less dangerous but still hard on a family, since infants, older relatives and anyone sick have it worst without hot water. We make same-day visits on most calls, weekends too.',
   commonIntro:
     'Mount Carmel calls are mostly basement tanks in mid-century houses, plus heaters in apartment buildings. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy fixes first. When everyone showers in a row the tank empties, and it will come back once it reheats. A bumped dial gives lukewarm water. For electric heaters, the breaker needs to be on. For gas, the gas valve must be open; relight the pilot from the label only if there’s no gas smell. We’re needed for a puddle under the tank, hot water that smells of rotten eggs, or scorch marks near the burner. A relief valve that keeps discharging also needs us. We inspect it, explain the problem, price it before work, and test it once fixed.',
+        body: 'Rule out the easy fixes first. When everyone showers in a row the tank empties, and it will come back once it reheats, while a bumped dial gives lukewarm water. On an electric heater, the breaker needs to be on. On gas, the gas valve must be open, and relight the pilot from the label only if there’s no gas smell. We’re needed for a puddle under the tank, hot water that smells of rotten eggs, scorch marks near the burner, or a relief valve that keeps discharging. We inspect it, explain the problem, price it before work, and test it once fixed.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mount Carmel?',
-        body: 'Ignore the year on the deed and read the sticker on the heater. A Mount Carmel ranch from 1955 has likely been through several tanks already. Worn thermocouples, control valves, elements and thermostats are fixed on the visit, as are side relief valves, anode rods and dip tubes. Rust coming through the steel shell is the end, and a new heater gets quoted beside the fix. Mid-century basements bring one more check: we look at the vent connector and the old shutoff before quoting, so the price doesn’t change halfway. Plumbing permits here come from Clermont County Public Health, and our office files any the job needs.',
+        body: 'Ignore the year on the deed and read the sticker on the heater, because a ranch in Mount Carmel built in 1955 has likely been through several tanks already. Worn thermocouples, control valves, elements and thermostats are fixed on the visit, as are side relief valves, anode rods and dip tubes. Rust coming through the steel shell is the end, and a new heater gets quoted beside the fix. Mid-century basements bring one more check: we look at the vent connector and the old shutoff before quoting, so the price doesn’t change halfway. Plumbing permits here come from Clermont County Public Health, and our office files any the job needs.',
       },
     ],
     whyTitle: 'Why Mount Carmel Homeowners and Landlords Call Us',

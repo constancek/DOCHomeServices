@@ -35,7 +35,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Sharonville',
-        body: 'Dimmers from the split-level era expect the heavy draw of filament floods, so LEDs leave them buzzing or flickering. A dimmer rated for LED, fitted in a short visit, sorts that with nothing hidden to chase. Cabinet bars need a power feed tucked behind the uppers, and fresh ceiling cans need cable fished through the joists. A kitchen or finished lower level gaining several new lights may need its own circuit, and worn switches get renewed to current code. Electrical permits come from the City of Sharonville, and we pull one where the job needs it. You approve any wiring cost first.',
+        body: 'Dimmers from the split-level era expect the heavy draw of filament floods, so LEDs leave them buzzing or flickering. A dimmer rated for LED, fitted in a short visit, sorts that with nothing hidden to chase. Other upgrades take more wiring, since cabinet bars need a power feed tucked behind the uppers, and fresh ceiling cans need cable fished through the joists. A kitchen or finished lower level gaining several new lights may need its own circuit, and worn switches get renewed to current code along the way. Electrical permits come from the City of Sharonville, and we pull one where the job needs it, with any wiring cost approved by you first.',
       },
       {
         title: 'LED Color Temperature by Room in Sharonville',
@@ -48,7 +48,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I budget for LED lighting in Sharonville?',
-        a: 'The fixtures are cheap now, so the budget is mostly labour and wiring, for example retrofit trims, new ceiling cans, cabinet bars, a fresh circuit or a dimmer change. How many fixtures, how hard the install is and the type of light set the flat figure we quote first. Financing is available to qualifying homeowners.',
+        a: 'The fixtures are cheap now, so the budget is mostly labor and wiring, for example retrofit trims, new ceiling cans, cabinet bars, a fresh circuit or a dimmer change. How many fixtures, how hard the install is and the type of light set the flat figure we quote first, and financing is available to qualifying homeowners.',
       },
       {
         q: 'Why do the cans in my family room flicker since I put in LED bulbs?',

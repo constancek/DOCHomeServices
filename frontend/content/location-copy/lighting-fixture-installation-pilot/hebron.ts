@@ -27,7 +27,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Hebron',
-        body: 'A fixture from the 2000s can already look tired, and builder lights are often the first thing new owners want gone. If one won’t come on, test it with a bulb you trust, flip the switch and look in the panel for a tripped breaker. A dimmer controlling LED bulbs must be rated for LED. As the old fixture comes down, our electrician checks that the box is screwed to framing rather than hanging loose, that the push-in connections are tight and that the ground is attached. Anything short of code gets fixed, then the replacement goes up level and gets tested.',
+        body: 'A fixture from the 2000s can already look tired, and builder lights are often the first thing new owners want gone. If one simply won’t come on, test it with a bulb you trust, flip the switch and look in the panel for a tripped breaker, keeping in mind that a dimmer controlling LED bulbs must be rated for LED. When we swap it, our electrician checks as the old fixture comes down that the box is screwed to framing rather than hanging loose, that the push-in connections are tight and that the ground is attached. Anything short of code gets fixed, then the replacement goes up level and gets tested.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Hebron',
@@ -35,7 +35,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Hebron',
-        body: 'LED fixtures put out bright, even light, draw little electricity, run cool and can go years without a bulb, handy in a foyer that needs a tall ladder. Big open kitchens work best with a ceiling fixture for the room and pendants above the island. Dining tables want a pool of light, and family rooms are easier on the eyes with lamps alongside the overhead fixture.',
+        body: 'LED fixtures put out bright, even light, draw little electricity, run cool and can go years without a bulb, which is handy in a foyer that needs a tall ladder. Where they go depends on the room. Big open kitchens work best with a ceiling fixture for the room and pendants above the island, dining tables want a pool of light, and family rooms are easier on the eyes with lamps alongside the overhead fixture.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'Are LED fixtures the right pick for a subdivision house?',
-        a: 'For nearly every room, yes. LED bulbs keep a steady light, use less electricity, outlast the older kinds by a wide margin and give off little heat, so stairwell and foyer lights rarely need a ladder trip. Most fixtures on the market are built for LED, and we pair the dimmers.',
+        a: 'For nearly every room, yes. LED bulbs keep a steady light, use less electricity, outlast the older kinds by a wide margin and give off little heat, so stairwell and foyer lights rarely need a ladder trip. Most fixtures on the market are built for LED, and where a light sits on a dimmer, we pair it with one that suits the new fixture.',
       },
     ],
   },

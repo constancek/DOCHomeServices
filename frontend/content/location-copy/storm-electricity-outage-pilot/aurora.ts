@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora has plenty of old river-town housing, with close to four in ten homes built before 1940, a median of 1952, and a good number of two- to four-unit buildings, Census figures show. That mix shapes storm work here. An aging riser, worn conductors and an early panel often give way as a group when a falling limb drags the drop. If yours is the one house left dark once the city lights up, the fault sits on equipment you own. We picture it all and fix the cost beforehand.',
   emergencyParagraph:
-    'A storm that takes out the service at a house in Aurora will shut off heating or cooling and stall the sump. A wire on the ground means calling 911 and your utility before us. The next morning is our heaviest, yet most homes still get an electrician that day, Saturdays and Sundays included.',
+    'A storm that takes out the service at a house in Aurora will shut off heating or cooling and stall the sump. If a wire is on the ground, your first calls go to 911 and your utility, and ours comes after. The morning after a storm is our heaviest, yet most homes still get an electrician that day, Saturdays and Sundays included.',
   commonIntro:
     'Through the older houses and small apartment buildings of Aurora, storm damage tends to show up in these ways:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const aurora: LocationServiceCopy = {
     },
     {
       q: 'Is it harder to restore power to a two-family house after a storm in Aurora?',
-      a: 'Often a little. Both units usually draw from one entrance, so a single wrench on the drop can hurt two sets of equipment. Each meter and panel gets photographed and priced on one quote. Tenants should let the landlord know about the damage, since the owner books the work.',
+      a: 'Often a little, because both units usually draw from one entrance, so a single wrench on the drop can hurt two sets of equipment. We photograph each meter and panel and price the whole repair on one quote. Since the owner books the work, tenants should let the landlord know about the damage first.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Aurora',
-        body: 'Think of every loose cable as hot and shepherd the household and pets inside. A bough sitting on a line waits for the crew, and the phone calls run 911 first, your utility second, an electrician after. Portable generators work outside, away from doors, with a heavy cord to each appliance. Linked to a socket or the breaker box without a transfer switch, a generator pushes electricity onto the street wires and can kill the person repairing them. One trip of the main is enough; leave it off. Get the meter on our list early.',
+        body: 'Think of every loose cable as hot and shepherd the household and pets inside. A bough sitting on a line waits for the crew, and the phone calls run 911 first, your utility second, an electrician after. If you use a portable generator, it works outside, away from doors, with a heavy cord to each appliance, because linked to a socket or the breaker box without a transfer switch, it pushes electricity onto the street wires and can kill the person repairing them. One trip of the main is enough, so leave it off, and get the meter on our list early if it took damage.',
       },
       {
         title: 'Surge Damage After a Storm in Aurora',
@@ -50,7 +50,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'What should I give my insurance company after storm damage in Aurora?',
-        a: 'Give the adjuster before-and-after photographs of the riser, socket or cable, plus our bill naming each component. Our electrician supplies both. A claim for broken equipment on the owner’s side is filed with your homeowner’s carrier, not the power company, and the adjuster settles the amount. Homeowners who qualify can finance.',
+        a: 'Give the adjuster before-and-after photographs of the riser, socket or cable, plus our bill naming each component, and our electrician supplies both. File the claim for broken equipment on the owner’s side with your homeowner’s carrier, not the power company, and the adjuster settles the amount. Homeowners who qualify can finance.',
       },
       {
         q: 'How soon can an electrician reach Aurora after a bad storm?',

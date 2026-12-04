@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Kitchens drive a lot of the rewiring we do in College Hill. Census figures count 1,659 of 4,692 homes in the core of the neighborhood from 1939 or earlier, and another 1,708 from the 1940s to the 1960s. The early houses may still carry knob-and-tube with no ground. The mid-century ones usually have decent copper but too few circuits to run a dishwasher, microwave and air conditioner at once. We test before quoting, admit it when nothing needs replacing, and write up the job and its price first.',
+    'Kitchens drive a lot of the rewiring we do in College Hill. Census figures count 1,659 of 4,692 homes in the core of the neighborhood from 1939 or earlier, and another 1,708 from the 1940s to the 1960s. Each era brings its own problem: the early houses may still carry knob-and-tube with no ground, while the mid-century ones usually have decent copper but too few circuits to run a dishwasher, microwave and air conditioner at once. We test before quoting, admit it when nothing needs replacing, and write up the job and its price first.',
   commonIntro:
     'Between the early 1900s houses and the mid-century homes of College Hill, these are the signs we hear about most:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in College Hill',
-        body: 'A mid-century house with good copper often needs only new kitchen lines, one room redone or grounded outlets where two-prong ones are. That’s partial work, and testing is what proves it. If original wire runs through the whole house, or we find knob-and-tube on each floor, the quote shows a full rewire beside the partial, with fresh breakers, a balanced load and a panel upgrade where the panel can’t take more circuits. You pick. First, reset any GFCI that has tripped. An old fuse box over healthy wire may need only a panel swap.',
+        body: 'A mid-century house with good copper often needs only new kitchen lines, one room redone or grounded outlets where two-prong ones are. That’s partial work, and testing is what proves it. If original wire runs through the whole house, or we find knob-and-tube on each floor, the quote shows a full rewire beside the partial, with fresh breakers, a balanced load and a panel upgrade where the panel can’t take more circuits, and you pick. The same testing can shrink the job, since an old fuse box over healthy wire may need only a panel swap. Before calling about a dead outlet, though, reset any GFCI that has tripped.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in College Hill',
-        body: 'Hardly anyone moves out for this. Our crew opens up one room, finishes it and closes it before going on, and the kitchen is kept running as much as we can manage. You are told before any breaker goes off. Planned openings in walls and ceilings are listed on the signed sheet. At city addresses, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, and we file with them and walk the inspector through.',
+        body: 'Hardly anyone moves out for this, because our crew opens up one room, finishes it and closes it before going on, and the kitchen is kept running as much as we can manage. You are told before any breaker goes off, and the planned openings in walls and ceilings are listed on the sheet you sign, so no wall gets opened that you haven’t seen on paper. At city addresses, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, and we file with them and walk the inspector through.',
       },
     ],
     whyTitle: 'Why Homeowners in College Hill Choose Us for Home Rewiring',

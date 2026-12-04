@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Heat pump work in Fort Mitchell splits between mid-century houses off Dixie Highway and the apartment buildings that hold about a quarter of the city’s homes. Census figures show 36.8% of homes heat with electricity and 59.1% with gas, so plenty of houses pair a heat pump with a gas furnace that takes over on the coldest nights. Power here comes from Duke Energy Kentucky. We track down which half of the system failed and give you a price before any part comes off.',
+    'Heat pump work in Fort Mitchell splits between mid-century houses off Dixie Highway and the apartment buildings that hold about a quarter of the city’s homes. Census figures show 36.8% of homes heat with electricity and 59.1% with gas, so plenty of houses pair a heat pump with a gas furnace that takes over on the coldest nights. With Duke Energy Kentucky power running the heat pump and gas carrying the backup, a fault can sit on either side, so we track down which half of the system failed and give you a price before any part comes off.',
   emergencyParagraph:
-    'CVG, the Northern Kentucky weather station, averages January lows near 23F under NOAA’s normals. Without heat at that temperature, a Fort Mitchell house or apartment turns hard on infants, grandparents and anyone recovering from illness. Our technicians fix heat pumps, indoor air handlers and dual fuel systems, most often the same day you reach us, Saturday and Sunday included.',
+    'CVG, the Northern Kentucky weather station, averages January lows near 23F under NOAA’s normals, and without heat at that temperature, a house or apartment in Fort Mitchell turns hard on infants, grandparents and anyone recovering from illness. Our technicians fix heat pumps, indoor air handlers and dual fuel systems, most often the same day you reach us, Saturday and Sunday included.',
   commonIntro:
     'Fort Mitchell calls come from owner-occupied houses built between the 1940s and 1970s and from rented apartments. These four show up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Rule out the simple stuff before you phone. The thermostat display has to say heat. Pull the filter; if light won’t pass through it, fit a fresh one. Fort Mitchell systems run on a pair of breakers, outdoor condenser and indoor air handler, and both belong in the on position. Sweep drifted snow or leaves off the outdoor cabinet. A defrost cycle throws steam, leaves thin frost and stops the fan briefly; that’s expected. Rooms warming back up means you can cancel us. Phone when ice keeps building, the auxiliary heat light stays lit, or the outside fan won’t spin.',
+        body: 'Rule out the simple stuff before you phone. The thermostat display has to say heat, and the filter should let light pass through it; if it won’t, fit a fresh one. Fort Mitchell systems run on a pair of breakers, one for the outdoor condenser and one for the indoor air handler, and both belong in the on position. Outside, sweep drifted snow or leaves off the cabinet. A defrost cycle throws steam, leaves thin frost and stops the fan briefly, which is expected. If the rooms warm back up after these checks, you can cancel us. Phone when ice keeps building, the auxiliary heat light stays lit, or the outside fan won’t spin.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Fort Mitchell?',
@@ -38,7 +38,7 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fort Mitchell Homeowners and Landlords Call Us',
     whyParagraph:
-      'From Fort Mitchell houses to its apartment buildings, we repair heat pumps and the dual fuel systems paired with gas furnaces. Licensed, insured technicians pass background checks and drug tests, and we’ve been family owned since 1993.',
+      'From houses in Fort Mitchell to its apartment buildings, we repair heat pumps and the dual fuel systems that pair them with gas furnaces. Our licensed, insured technicians pass background checks and drug tests, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Fort Mitchell?',
@@ -50,7 +50,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Why does my Fort Mitchell heat pump blow cool air in winter?',
-        a: 'Partly expected. Heat pump air is warm rather than hot, so a Fort Mitchell register can feel cool to anyone used to gas heat. Plainly cold air, with the outdoor unit glazed in ice or stalled, points to a failure. Confirm the thermostat is on heat, then phone us.',
+        a: 'Partly, that is expected. Heat pump air is warm rather than hot, so a register in Fort Mitchell can feel cool to anyone used to gas heat. Plainly cold air, with the outdoor unit glazed in ice or stalled, points to a failure. Confirm the thermostat is on heat, and if the air is still cold, phone us.',
       },
     ],
   },

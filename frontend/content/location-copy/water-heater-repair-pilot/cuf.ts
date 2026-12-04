@@ -4,13 +4,13 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'In CUF a water heater call is usually a rental call. Census figures show 84.5% of occupied homes here are rented, from pre-1940 houses in Fairview and western Clifton Heights to 1970s apartment blocks. In the old houses the tank sits in a basement corner on old venting, often serving both halves of a double or a three- or four-unit building; in the apartment buildings it’s a closet heater per unit. We figure out what failed and quote the owner a price before work starts.',
   emergencyParagraph:
-    'Leak at a CUF tank: turn the handle on the cold pipe feeding it, then close the gas or flip its breaker. Any gas odor in the building means get out, leave switches alone and call the utility from the street. If a CO detector goes off, roommates go outside first. We usually come the same day, weekends included.',
+    'For a leaking tank in CUF, turn the handle on the cold pipe feeding it, then close the gas or flip its breaker. Any gas odor in the building means getting out, leaving switches alone and calling the utility from the street, and if a CO detector goes off, roommates go outside first. We usually come the same day, weekends included.',
   commonIntro:
     'CUF water heaters run from basement gas tanks in old doubles and multi-unit houses to electric units in apartment closets. These are the problems we see most:',
   localFaqs: [
     {
       q: 'My CUF rental has no hot water. Can I call you directly?',
-      a: 'Send your landlord a written request first. Ohio’s landlord law, ORC 5321.04, puts this on the owner: (A)(6) covers a reasonable supply of hot water and (A)(4) covers keeping provided appliances safe and working. We fix water heaters, not leases, so the property manager books us.',
+      a: 'Send your landlord a written request first, because Ohio puts this repair on the owner. Under ORC 5321.04, (A)(6) covers a reasonable supply of hot water and (A)(4) covers keeping provided appliances safe and working. We fix water heaters, not leases, so the property manager books us.',
     },
     {
       q: 'Does a water heater replacement in CUF need a permit?',
@@ -33,12 +33,12 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in CUF?',
-        body: 'The house might date from 1925, but check the heater’s label for its own install date. A thermocouple, gas valve, heating element, thermostat, relief valve, anode rod or dip tube can be swapped on the visit. A tank seeping from its shell is finished and gets replaced. We quote both options to the owner, who decides. With one tank serving several units, sizing matters at replacement time, and we’ll say so plainly. Replacements need a City of Cincinnati permit, which we handle. Tankless gets a mention only if the owner wants one.',
+        body: 'The house might date from 1925, but the heater’s label gives its own install date, and that’s the age that counts. A thermocouple, gas valve, heating element, thermostat, relief valve, anode rod or dip tube can be swapped on the visit, while a tank seeping from its shell is finished and gets replaced. We quote both options to the owner, who decides. Where one tank serves several units, sizing matters at replacement time, and we’ll say plainly if the current size falls short. Replacements need a City of Cincinnati permit, which we handle, and tankless gets a mention only if the owner wants one.',
       },
     ],
     whyTitle: 'Why CUF Landlords Call Us',
     whyParagraph:
-      'Most CUF homes are rentals, and owners need a water heater fixed without a week of tenant complaints. We send licensed, background-checked technicians, usually the same day, with the flat rate approved first.',
+      'Most homes in CUF are rentals, and owners need a water heater fixed without a week of tenant complaints. So we send licensed, background-checked technicians, usually the same day, with the flat rate approved first.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in CUF?',
@@ -46,7 +46,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Is an old water heater in a CUF rental worth repairing?',
-        a: 'If one part failed and the tank holds water, repair is usually the call. If the shell leaks or it breaks every few months, replace it. Go by the label date, not the house. We put both prices in front of the owner so the decision is theirs.',
+        a: 'If one part failed and the tank still holds water, repair is usually the call. If the shell leaks or the heater breaks every few months, replace it. Go by the date on the label rather than the age of the house, because the heater can be far younger or older than the building around it. We put both prices in front of the owner so the decision is theirs.',
       },
       {
         q: 'Why does the hot water run out so fast in my CUF house?',

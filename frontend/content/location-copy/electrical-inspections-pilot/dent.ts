@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Most Dent homes are recent enough that the wiring is usually sound. Census figures put the median house at 1995, and more than four in ten went up in 2000 or later. People here book us for a reason: selling or buying, finishing a basement, adding an EV charger or hot tub, or swapping an electric furnace for a heat pump, which matters in a place where about four in ten homes heat with electricity. We check the panel has room and write it up, prices included.',
+    'Most homes in Dent are recent enough that the wiring is usually sound. Census figures put the median house at 1995, and more than four in ten went up in 2000 or later. People here book us for a reason: selling or buying, finishing a basement, adding an EV charger or hot tub, or swapping an electric furnace for a heat pump, which matters in a place where about four in ten homes heat with electricity. We check the panel has room and write it up, prices included.',
   commonIntro:
     'Dent is mostly newer houses, townhomes and condo buildings, so findings lean toward capacity and add-ons. These are common:',
   localFaqs: [
@@ -16,7 +16,7 @@ export const dent: LocationServiceCopy = {
     },
     {
       q: 'I rent a condo in Dent. Who arranges an inspection?',
-      a: 'The condo’s owner, who rents it to you. Section 5321.04 (A)(4) of the Ohio Revised Code makes that owner answer for the wiring and fixtures that came with the unit. A short email describing the fault, with a date, is enough to start. We inspect wiring, not leases, so your landlord sets up the visit.',
+      a: 'The condo’s owner, who rents it to you, arranges it. Section 5321.04 (A)(4) of the Ohio Revised Code makes that owner answer for the wiring and fixtures that came with the unit, and a short email describing the fault, with a date, is enough to start. We inspect wiring rather than settle leases, so your landlord sets up the visit.',
     },
   ],
   overrides: {
@@ -40,7 +40,7 @@ export const dent: LocationServiceCopy = {
     ],
     whyTitle: 'Why Dent Homeowners Call Us',
     whyParagraph:
-      'Most Dent owners call before a project, not after a problem, and we tell you honestly when a house needs nothing. Our electricians are licensed and insured, background-checked and drug-tested, and the price comes first.',
+      'Most Dent owners call before a project, not after a problem, and we tell you honestly when a house needs nothing. The electricians who do that check are licensed and insured, background-checked and drug-tested, and you see the price before they start.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Dent?',
@@ -48,7 +48,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'What do you check?',
-        a: 'In a Dent house we usually spend the most time on capacity: how loaded the panel is and what’s left for a new circuit. We also test breakers, the ground and bonding, receptacle protection, any wiring left exposed, and power to the smoke alarms. A buyer, lender or insurer asking for paperwork gets the written report.',
+        a: 'In a house in Dent we usually spend the most time on capacity: how loaded the panel is and what’s left for a new circuit. Around that, we test breakers, the ground and bonding, receptacle protection, any wiring left exposed, and power to the smoke alarms. A buyer, lender or insurer asking for paperwork gets the written report.',
       },
       {
         q: 'If you find something, must I hire you?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Fixtures that chew through bulbs are what most often turn owners toward LED in Kennedy Heights. By Census figures the typical home dates from 1944 and close to half came before 1940, so ceiling globes from that era, incandescent dimmers and tired switches are common on streets like Davenant and Kennedy Avenue. Two-family houses and small apartment buildings mix in with the singles. Before any work, we open the boxes, look at each fixture and dimmer and settle the price with you.',
+    'Fixtures that chew through bulbs are what most often turn owners toward LED in Kennedy Heights. By Census figures the typical home dates from 1944 and close to half came before 1940, so ceiling globes from that era, incandescent dimmers and tired switches are common on streets like Davenant and Kennedy Avenue, in the two-family houses and small apartment buildings as much as in the singles. Because any of those parts can be behind a bulb that keeps dying, we open the boxes and look at each fixture and dimmer before any work, then settle the price with you.',
   commonIntro:
     'Much of the housing predates the war in Kennedy Heights, and its lighting was wired around incandescent bulbs.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Kennedy Heights',
-        body: 'In Kennedy Heights, the switch to LED usually begins in rooms that feel gloomy or keep swallowing bulbs. LEDs run longer and cooler because a semiconductor emits light directly, whereas the older lamps heated a filament and shed most of their power as warmth. Strong candidates include a shadowy basement, a kitchen short on counter light and a hall lit by one aging globe. We look over the room, suggest fixtures and where to mount them, lay out the wiring, install, judge how evenly the light falls and confirm it passes code. Swapping in a known-good bulb and checking the breaker comes first.',
+        body: 'In Kennedy Heights, the switch to LED usually begins in rooms that feel gloomy or keep swallowing bulbs. LEDs run longer and cooler because a semiconductor emits light directly, whereas the older lamps heated a filament and shed most of their power as warmth. Strong candidates include a shadowy basement, a kitchen short on counter light and a hall lit by one aging globe. Before anything else, swap in a known-good bulb and check the breaker. If the room still needs help, we look it over, suggest fixtures and where to mount them, lay out the wiring, install, judge how evenly the light falls and confirm it passes code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Kennedy Heights',
-        body: 'Dimmers come first on any wiring check in Kennedy Heights. One built for incandescent loads expects far more current than LEDs take, so the new lamps buzz or waver, and changing to an LED-rated control is an easy repair once explained. Brittle switches, shallow boxes and conductors in houses older than 1940 sometimes get brought to present code before anything new hangs. Recessed housings and under-cabinet runs are wiring jobs, and a kitchen or basement gaining several lights may need a fresh circuit. Inspection Bureau, Inc. reviews electrical permits for the city, and we file one wherever required. The wiring price is agreed first.',
+        body: 'Dimmers come first on any wiring check in Kennedy Heights. One built for incandescent loads expects far more current than LEDs take, so the new lamps buzz or waver, and changing to an LED-rated control is an easy repair once explained. The rest of the wiring gets a look too: brittle switches, shallow boxes and conductors in houses older than 1940 sometimes get brought to present code before anything new hangs. New fixtures go further, since recessed housings and under-cabinet runs are wiring jobs, and a kitchen or basement gaining several lights may need a fresh circuit. Inspection Bureau, Inc. reviews electrical permits for the city, and we file one wherever required. The wiring price is agreed before any of it starts.',
       },
       {
         title: 'LED Color Temperature by Room in Kennedy Heights',
-        body: 'Warm LED near 2700K flatters the parlors and bedrooms of older houses in Kennedy Heights and looks at home inside vintage glass shades. Kitchens and bathrooms do better at 3000K. Above a cutting board, a high-CRI lamp keeps vegetables bright instead of washed-out grey. Fit an LED-rated dimmer wherever a room needs strong light for chores and a softer glow later.',
+        body: 'Warm LED near 2700K flatters the parlors and bedrooms of older houses in Kennedy Heights and looks at home inside vintage glass shades. Kitchens and bathrooms do better a step cooler at 3000K, where clear light matters more than mood, and above a cutting board a high-CRI lamp keeps vegetables bright instead of washed-out gray. Wherever a room needs strong light for chores and a softer glow later, fit an LED-rated dimmer so one fixture handles both.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for LED Lighting',

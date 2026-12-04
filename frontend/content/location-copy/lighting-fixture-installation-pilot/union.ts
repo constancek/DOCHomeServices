@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'In Union, the call is usually about the kitchen island: two or three pendants where the builder left a single drum light, or a foyer chandelier swapped once the kids are grown. Census numbers date the typical house here to 2007. Grounded copper runs to most ceilings, yet the plastic box a framing crew nailed up was sized for that drum light. So the box gets inspected first, and your quote is written down while the old light still hangs.',
+    'In Union, the call is usually about the kitchen island: two or three pendants where the builder left a single drum light, or a foyer chandelier swapped once the kids are grown. Census numbers date the typical house here to 2007, so grounded copper runs to most ceilings, yet the plastic box a framing crew nailed up was sized for that drum light. The box gets inspected first, then, and your quote is written down while the old light still hangs.',
   commonIntro:
     'Homeowners in Union tend to ring us about one of these four.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Union',
-        body: 'Most fixtures we take down in Union are the brushed-nickel builder packages that came with the house. If one has gone dark, a fresh bulb, a glance at the switch and a look at the panel can save confusion, and older dimmers often flicker with LED bulbs, so a newer LED dimmer may be all it needs. Once the builder fixture is off, we look over the box, the copper ground and each splice, and fix anything below code. Your new piece goes up level and tight, then gets switched on and off while you watch.',
+        body: 'Most fixtures we take down in Union are the brushed-nickel builder packages that came with the house. When one of them has gone dark, a fresh bulb, a glance at the switch and a look at the panel can save confusion, and if it flickers instead, an older dimmer struggling with LED bulbs is often the cause, so a newer LED dimmer may be all it needs. When the builder fixture does come off, we look over the box, the copper ground and each splice, and fix anything below code before the new piece goes on. Your new fixture goes up level and tight, then gets switched on and off while you watch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Union',
@@ -35,7 +35,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Union',
-        body: 'Nearly everything sold now is built around LED, which stays cool, sips power and seldom needs a ladder trip. Open floor plans reward layers, with recessed cans over the work zone, pendants above the island and a dimmable fixture over the breakfast table. A family room off the kitchen looks warmer with a couple of sconces than with one bright flush mount.',
+        body: 'Nearly everything sold now is built around LED, which stays cool, sips power and seldom needs a ladder trip, so you can put light in more places without the bill climbing. Open floor plans make good use of that, because they reward layers: recessed cans over the work zone, pendants above the island and a dimmable fixture over the breakfast table. The same thinking carries into a family room off the kitchen, which looks warmer with a couple of sconces than with one bright flush mount.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'Should I switch to LED fixtures in my house in Union?',
-        a: 'For a newer house it is the easy choice. LED fixtures give even, flicker-free light, draw a fraction of the power older bulbs did, and stay cool to the touch. You will seldom climb up to change one, which matters in a tall foyer.',
+        a: 'For a newer house it is the easy choice. LED fixtures give even, flicker-free light, draw a fraction of the power older bulbs did, and stay cool to the touch. They also last long enough that you will seldom climb up to change one, which matters in a tall foyer.',
       },
     ],
   },

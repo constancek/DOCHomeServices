@@ -10,7 +10,7 @@ export const fortThomas: LocationServiceCopy = {
   localFaqs: [
       {
         q: 'Why does sewage come up the tub in an older house in Fort Thomas?',
-        a: 'Usually because the main drain is blocked downstream by scale inside old cast iron, roots or a crack. Water from every fixture then surfaces at the lowest opening. Stop running water, keep children away and call us; we clear the line and camera it to show you what caused it.',
+        a: 'Usually because the main drain is blocked downstream, by scale inside old cast iron, by roots or by a crack. Once the main is stopped, water from every fixture has nowhere to go and surfaces at the lowest opening, which is often the tub. Stop running water, keep children away and call us; we clear the line and camera it to show you what caused it.',
       },
       {
         q: 'Will a plumber come the same day for an emergency in Fort Thomas?',
@@ -37,7 +37,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Fort Thomas',
-        body: 'Shut the main valve, normally found where service pipe enters beside the meter in older houses here. With sewage surfacing, halt every sink, tub, toilet, washer and dishwasher, because each one empties into that same choked line. Bar children and pets from the mess. A gas smell means leaving the house immediately and phoning the gas utility or 911 from the sidewalk. Our dispatcher can stay on the line meanwhile.',
+        body: 'Start by shutting the main valve, which in older houses here is normally found beside the meter where the service pipe enters. If sewage is surfacing, stop using every sink, tub, toilet, washer and dishwasher, because each one empties into that same choked line, and keep children and pets away from the mess. If you smell gas, leave the house immediately and phone the gas utility or 911 from the sidewalk. Our dispatcher can stay on the line with you in the meantime.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Call Us for Emergency Plumbing',

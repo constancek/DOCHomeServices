@@ -35,12 +35,12 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Lookout',
-        body: 'East Side summers are as muggy as anywhere in the Ohio Valley, and heated winter air goes bone dry. Basements in Mount Lookout that took on water benefit most from a dehumidifier tied into the return trunk, which helps keep mold and mildew away. A humidifier at the furnace eases static and dry skin through winter. A purifier at the air handler or a thick pleated filter cleans every room the ducts serve and strips out lingering odors.',
+        body: 'East Side summers are as muggy as anywhere in the Ohio Valley, and heated winter air goes bone dry, so the fix depends on the season. Basements in Mount Lookout that took on water benefit most from a dehumidifier tied into the return trunk, which helps keep mold and mildew away. In winter, a humidifier at the furnace eases static and dry skin. Year round, a purifier at the air handler or a thick pleated filter cleans every room the ducts serve and strips out lingering odors.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Older houses whose basements have flooded make up a big share of our work in Mount Lookout. Family owned since 1993, we send licensed, insured technicians and agree every flat price before starting.',
+      'Older houses whose basements have flooded make up a big share of our work in Mount Lookout, because a damp lower floor is where the air trouble in these houses tends to start. Family owned since 1993, we send licensed, insured technicians and agree every flat price before starting.',
     sharedFaqs: [
       {
         q: 'How is a basement dehumidifier or purifier priced in Mount Lookout?',

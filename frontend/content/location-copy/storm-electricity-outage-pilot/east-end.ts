@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'When the lights along Eastern Avenue come back after a storm and your house in the East End stays dark, the break is almost always on equipment you own. More than half the homes here were built before 1940, Census figures show, and many still have a mast through the roof, original entrance cable and an older panel, so a storm can do more than the obvious damage. Newer houses on Riverside Drive still catch limbs on the drop. We photograph it all and agree the price first.',
+    'When the lights along Eastern Avenue come back after a storm and your house in the East End stays dark, the break is almost always on equipment you own. More than half the homes here were built before 1940, Census figures show, and many still have a mast through the roof, original entrance cable and an older panel, so a storm can do more than the obvious damage. Newer houses on Riverside Drive still catch limbs on the drop. Whatever the storm hit, we photograph it all and agree the price with you before the repair starts.',
   emergencyParagraph:
-    'In the East End, storm outages shut off the furnace or the air conditioner and leave a basement sump pump idle at the worst moment, with rain still getting in. Dial 911, then Duke Energy Ohio, about a wire that’s down. Electricians are swamped by the next morning, and we still get out to most callers here before nightfall.',
+    'In the East End, storm outages shut off the furnace or the air conditioner and leave a basement sump pump idle at the worst moment, with rain still getting in. If a wire is down, dial 911, then Duke Energy Ohio, before anything else. Electricians are swamped by the next morning, yet we still get out to most callers here before nightfall.',
   commonIntro:
     'Prewar cottages, rowhouses and newer condos by the river share the same weak points when a storm drags on the service. These are the repairs we make most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in the East End',
-        body: 'Picture the porch lights coming on all down your block while your own rooms sit black. That tells us the storm broke something you own, not the utility. Duke Energy Ohio answers for its poles, its line up to your wall and the meter. From the box upward, mast and weatherhead too, plus the panel indoors, the gear belongs to you, and that box surprises most owners. Linemen quit at the meter and leave a damaged box dead. We photograph it, fix it, pull the permit through Inspections Bureau, Inc. (IBI), walk the inspector round and set up the reconnect.',
+        body: 'Picture the porch lights coming on all down your block while your own rooms sit black. That tells us the storm broke something you own, not the utility. Duke Energy Ohio answers for its poles, its line up to your wall and the meter. From the box upward, mast and weatherhead too, plus the panel indoors, the gear belongs to you, and that box surprises most owners. It matters because linemen quit at the meter and leave a damaged box dead until someone repairs it. We photograph it, fix it, pull the permit through Inspections Bureau, Inc. (IBI), walk the inspector round and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in the East End',
-        body: 'You can’t see current, so a wire on the ground gets a very wide berth. Kids and dogs come indoors, and a limb draped over a line is left right where it landed. Ring 911 and the utility first. A portable generator runs on open ground, nowhere near a door or window, each appliance on its own extension cord. Feed it into a wall socket or the panel without a transfer switch and it pushes current out onto the street, which can kill the lineman fixing it. If the main breaker drops again after one reset, it stays down. Report the meter or mast, and the branches can wait.',
+        body: 'You can’t see current, so a wire on the ground gets a very wide berth. Kids and dogs come indoors, and a limb draped over a line is left right where it landed. Ring 911 and the utility first. If you run a portable generator, set it on open ground, nowhere near a door or window, with each appliance on its own extension cord. Feed it into a wall socket or the panel without a transfer switch and it pushes current out onto the street, which can kill the lineman fixing it. If the main breaker drops again after one reset, leave it down. When you call us, report damage to the meter or mast first, since the branches can wait.',
       },
       {
         title: 'Surge Damage After a Storm in the East End',

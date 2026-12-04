@@ -35,7 +35,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Forestville',
-        body: 'We size it and settle the flat price before any trench. Low-voltage setups drop power through a 12-volt transformer, and on deep lots we give it spare capacity and hang it on a GFCI outlet above drifting snow. Lamps on household current or a new circuit are licensed work, with electrical permits through Inspection Bureau, Inc. (IBI), and we arrange that where required. Every joint is sealed and buried.',
+        body: 'We size it and settle the flat price before any trench is dug. Low-voltage setups drop power through a 12-volt transformer, and on deep lots, where the cable runs are long, we give it spare capacity and hang it on a GFCI outlet above drifting snow. Lamps on household current or a new circuit are a different matter, since that is licensed work with electrical permits through Inspection Bureau, Inc. (IBI), and we arrange that where required. On either kind of system, every joint is sealed and buried.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'What helps landscape lighting get through winter in Forestville?',
-        a: 'Sealed joints, burial-rated cable and a transformer with headroom make the difference. CVG sees about 100 nights a year at or below freezing (NOAA), and water inside a twist-on cap freezes and corrodes it. We also hang the transformer high enough that shoveled snow stays off it.',
+        a: 'Sealed joints, burial-rated cable and a transformer with headroom make the difference. CVG sees about 100 nights a year at or below freezing (NOAA), and water that gets inside a twist-on cap freezes there and corrodes the connection, which is why the joints need sealing. We also hang the transformer high enough that shoveled snow stays off it.',
       },
     ],
   },

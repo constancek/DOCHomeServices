@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'The 1950s were the busiest building decade in Madeira, and Census figures put 50.8% of homes before 1960. Builders then planned around a gas furnace, so cooling arrived later, typically as a coil stacked on that furnace feeding ducts sized for warm air. We size up that ductwork before quoting anything. The minority of newer houses are mostly straight swaps. Your price is settled before the job starts, and we’ll tell you when a repair covers it.',
+    'The 1950s were the busiest building decade in Madeira, and Census figures put 50.8% of homes before 1960. Builders then planned around a gas furnace, so cooling arrived later, typically as a coil stacked on that furnace feeding ducts sized for warm air. Because those ducts were laid out for heat rather than cold air, we size them up before quoting anything. The minority of newer houses are mostly straight swaps. In either kind of house your price is settled before the job starts, and we’ll tell you when a repair covers it.',
   emergencyParagraph:
     'Grandparents, babies and anyone ill or with weak lungs handle a hot spell worst, and the National Weather Service tallies around 21 days a year at 90F or more. If one of them is home in Madeira and the AC has died, mention it on the call. Same-day replacement is the usual outcome with the unit in stock, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Madeira',
-        body: 'Capacity comes from a heat-gain calculation on your house over a Cincinnati summer. Too much of it and the system short-cycles, leaves cool and warm pockets and never dries the air. Ductwork in houses this age is measured and leak-tested before anything is ordered. The condenser is paired with the coil and the gas furnace that shares its ducts, set on a level pad and fed by its own circuit. Owners here usually notice steadier, quieter cooling afterward. The old unit rides away with us, refrigerant recovered.',
+        body: 'Capacity comes from a heat-gain calculation on your house over a Cincinnati summer, because too much of it makes the system short-cycle, leave cool and warm pockets and never dry the air. Ductwork in houses this age is measured and leak-tested before anything is ordered. The condenser is paired with the coil and the gas furnace that shares its ducts, set on a level pad and fed by its own circuit. With those pieces matched, owners here usually notice steadier, quieter cooling afterward. The old unit rides away with us, refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Madeira',

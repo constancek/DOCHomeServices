@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Erlanger',
-        body: 'Entry and security lights are line-voltage, screwed to the house and fed from a household circuit, which covers a new stoop fixture, a lamp over the side door and motion heads aimed down the drive. Yard lighting runs low-voltage off a 12-volt transformer, with path lights along the walk and a handful of uplights in the beds. Anything outdoors must be wet-location rated. We use LED, which cuts energy use over the long haul. When a motion light acts up, check its sensor dial and any timer before deciding the fixture itself has failed.',
+        body: 'In Erlanger, outdoor lighting at a house splits into two kinds of wiring. Entry and security lights are line-voltage, screwed to the house and fed from a household circuit, which covers a new stoop fixture, a lamp over the side door and motion heads aimed down the drive. Yard lighting runs low-voltage off a 12-volt transformer, with path lights along the walk and a handful of uplights in the beds. Either way, anything mounted outdoors must be wet-location rated so rain and frost stay out of the socket, and we fit LED, which cuts energy use over the long haul for lights that may burn every night. When a motion light acts up, check its sensor dial and any timer before deciding the fixture itself has failed, since a dial nudged out of place can make a good fixture look broken.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Erlanger',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Erlanger',
-        body: 'NOAA records near 100 freezing nights a year at the nearby airport station, and outdoor wiring has to come through each one. We use outdoor-rated cable in sealed boxes behind GFCI protection, plus a dedicated circuit when the load calls for it. Transformer and runs are sized so every lamp glows evenly. Trenching and any new indoor switch get priced first, and we handle the permit where one applies.',
+        body: 'NOAA records near 100 freezing nights a year at the nearby airport station, and outdoor wiring in Erlanger has to come through each one. For that reason we use outdoor-rated cable in sealed boxes behind GFCI protection, plus a dedicated circuit when the load calls for it. Transformer and runs are sized so every lamp glows evenly, from the first to the last. Trenching and any new indoor switch get priced before we start, and we handle the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Outdoor Lighting',

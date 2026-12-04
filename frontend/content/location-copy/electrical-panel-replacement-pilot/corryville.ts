@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Nearly every panel job in Corryville is booked by an owner or manager. Census figures show 1,824 of 1,968 occupied homes here are rented, in old houses and in big apartment blocks built since 2000. The 756 homes from 1939 or earlier may still run on fuses or a small original panel, often carved up for units long after it went in. We open the panel, test the breakers, trace the feed and look at the meter base, then price the repair or the new panel up front.',
   emergencyParagraph:
-    'In Corryville, treat a hot, buzzing, sparking or scorched panel as a same-day job, weekends included, plus one that smells burnt or won’t hold a breaker after a reset. If water from upstairs reaches a panel, don’t touch it. Throw the breaker only if nothing is wet or warm. With smoke or fire, clear the building and dial 911.',
+    'In Corryville, treat a panel that is hot, buzzing, sparking or scorched as a same-day job, weekends included, and the same goes for one that smells burnt or won’t hold a breaker after a reset. If water from upstairs reaches a panel, don’t touch it, and throw the breaker only if nothing is wet or warm. With smoke or fire, clear the building and dial 911.',
   commonIntro:
     'Across the rental houses and apartment buildings of Corryville, managers usually hear about these first:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Corryville',
-        body: 'For a landlord in Corryville, the payoff is fewer late-night calls about dead outlets. A new panel gives each unit room for what tenants run now, from electric heat and window air to a microwave and a laptop on every desk, without breakers dropping. Breakers replace fuses for good. Every circuit is labeled by unit and room, which saves time the next time maintenance needs one shut off. When a building changes hands, the buyer’s home inspector looks at the panels, and current ones keep that conversation short.',
+        body: 'For a landlord in Corryville, the payoff is fewer late-night calls about dead outlets. A new panel gives each unit room for what tenants run now, from electric heat and window air to a microwave and a laptop on every desk, without breakers dropping, and breakers replace fuses for good. Every circuit is labeled by unit and room, which saves time the next time maintenance needs one shut off. When a building changes hands, the buyer’s home inspector looks at the panels, and current ones keep that conversation short.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Corryville',
-        body: 'In Corryville, owners often expect the worst, but the panel decides. A breaker that’s worn out, a lug that has overheated and loosened, or one circuit acting up in one apartment is a repair. Fuses, a panel with no space to give a unit its own circuits, melted or blackened parts, or a model no supplier carries is a replacement. You see the repair price beside the new-panel price. A tenant can push a tripped breaker firmly back on and press reset on a GFCI in the kitchen or bath, since one can darken outlets elsewhere in the unit.',
+        body: 'In Corryville, owners often expect the worst, but the panel decides. A breaker that’s worn out, a lug that has overheated and loosened, or one circuit acting up in one apartment is a repair. Fuses, a panel with no space to give a unit its own circuits, melted or blackened parts, or a model no supplier carries is a replacement. You see the repair price beside the new-panel price. Before anyone calls, a tenant can push a tripped breaker firmly back on and press reset on a GFCI in the kitchen or bath, since one tripped GFCI can darken outlets elsewhere in the unit.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Corryville',
-        body: 'Panels are sized unit by unit to what each apartment draws now, and for the building as a whole, rather than matched to what was there. Where the meter bank or service line needs work, the scope and the quote change. Duke Energy Ohio owns the meters and service line and handles the disconnect and reconnect, and the city permit is ours to pull.',
+        body: 'Panels are sized unit by unit to what each apartment draws now, and for the building as a whole, rather than matched to whatever was there before. If the meter bank or service line needs work too, the scope and the quote change to take it in. Duke Energy Ohio owns the meters and service line and handles the disconnect and reconnect, while the city permit is ours to pull.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Corryville Choose Us for Electrical Panel Replacement',

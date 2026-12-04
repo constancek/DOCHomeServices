@@ -39,8 +39,8 @@ const process = [
 
 const faqs = [
   { q: 'What types of indoor lighting installations do you offer?', a: 'We install recessed lighting, LED lighting, basement lighting, garage lighting, and many types of lighting fixture installations throughout the home.' },
-  { q: 'Can I get custom lighting designs for my home?', a: 'Yes. Our electricians can help design lighting layouts that improve brightness and match the style of each room.' },
-  { q: 'How do I choose the right lighting for each room?', a: 'Our electricians help you select lighting based on the function of each space. Kitchens may need brighter task lighting, while living rooms often benefit from layered lighting that combines ambient and accent fixtures.' },
+  { q: 'Can I get custom lighting designs for my home?', a: 'Yes. Our electricians can design a lighting layout room by room, placing fixtures where they improve brightness and choosing styles that match the look of each room.' },
+  { q: 'How do I choose the right lighting for each room?', a: 'Our electricians help you select lighting based on what each space is used for. Kitchens may need brighter task lighting over the counters where the work happens, while living rooms often benefit from layered lighting that combines ambient and accent fixtures, so one room can be bright for company and dim for a quiet evening.' },
   { q: 'Do you offer energy-efficient lighting options?', a: 'Yes. LED lighting installation is one of the most common upgrades because it provides strong illumination while using less energy.' },
   { q: 'Can you install lighting in older homes?', a: 'Yes, and older homes come with two specific surprises. Many ceiling boxes have no ground wire, which limits which fixtures can be installed until that is addressed. And most switch boxes have no neutral, which is what stops a lot of smart switches working. Both are solvable, but they are worth finding out about before you buy fixtures.' },
   { q: 'Do you offer lighting for specific rooms like kitchens or bathrooms?', a: 'Yes. We install lighting systems for kitchens, bathrooms, basements, garages, and other indoor spaces.' },
@@ -99,19 +99,21 @@ export default function IndoorLightingPage() {
             Local Indoor Lighting Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Indoor lighting across {site.serviceArea} often depends on the age of the wiring behind
-            the ceiling. In older homes many ceiling boxes have no ground wire, which limits which
-            fixtures can go up, and most switch boxes have no neutral, which stops a lot of smart
-            switches working. Both are fixable, and better found before you buy fixtures. Changing a
-            bulb is yours to do. For wiring work, we open the box, show you what is there and price
-            it before anything changes.
+            Indoor lighting across {site.serviceArea} often depends on the age of the wiring
+            behind the ceiling. In older homes many ceiling boxes have no ground wire, which
+            limits which fixtures can go up, and most switch boxes have no neutral, which stops
+            a lot of smart switches working. Both are fixable, and both are better found before
+            you buy fixtures the box can’t take. Changing a bulb is yours to do, but wiring work
+            is ours: we open the box, show you what is there and price it before anything
+            changes.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Indoor Lighting Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Indoor lighting affects how your home looks and how comfortable it feels. Good lighting
+            Indoor lighting affects how your home looks and how comfortable it feels, because the
+            same room can seem cramped under one dim fixture and open under good light. Good lighting
             improves visibility, highlights design features, and makes everyday activities easier.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -138,9 +140,10 @@ export default function IndoorLightingPage() {
             , our team installs safe and reliable systems designed for long-term performance.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Lighting should support how you live. From kitchens and living spaces to garages and
-            basements, our indoor lighting installation services help homeowners create brighter, more
-            functional interiors.
+            Lighting should support how you live, which means the right light in the rooms you
+            actually use. From kitchens and living spaces to garages and basements, our indoor
+            lighting installation services help homeowners create brighter, more functional
+            interiors.
           </p>
         </MainWithSidebar>
       </section>
@@ -149,7 +152,7 @@ export default function IndoorLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/indoor-signs.webp)' }}
             role="img"
             aria-label="Bright, well-lit living room interior"
@@ -159,9 +162,11 @@ export default function IndoorLightingPage() {
               Signs You Need New Indoor Lights
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Lighting problems often appear as homes age or rooms change function. Poor lighting can
-              make everyday tasks more difficult and can also affect the comfort of a room. You may
-              benefit from professional indoor light installation if you notice:
+              Lighting problems often appear as homes age or rooms change function, since
+              fixtures placed for one use rarely suit the next. Poor lighting makes everyday
+              tasks more difficult, from chopping vegetables to reading a label, and it also
+              changes how comfortable a room feels to sit in. You may benefit from professional
+              indoor light installation if you notice:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {signs.map((s) => (
@@ -172,8 +177,8 @@ export default function IndoorLightingPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Upgrading lighting improves visibility and helps your home feel more comfortable and
-              functional.
+              Any one of these is a sign the lighting no longer matches the room, and upgrading it
+              improves visibility and helps your home feel more comfortable and functional.
             </p>
             <p className="mt-3 text-sm font-bold uppercase tracking-wide text-white">
               Your Local &amp; Trusted Indoor Lighting Service Pros
@@ -208,7 +213,7 @@ export default function IndoorLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning an indoor lighting layout"
@@ -239,8 +244,10 @@ export default function IndoorLightingPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Types of Lights We Install</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Homes require different lighting depending on how each room is used. Our electricians install
-            a wide range of indoor lighting systems designed to improve comfort and visibility.
+            Homes require different lighting depending on how each room is used, since a kitchen
+            counter, a hallway and a reading chair each need light in a different place. Our
+            electricians install indoor lighting of many kinds, laid out room by room to improve
+            comfort and visibility.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">
@@ -249,13 +256,16 @@ export default function IndoorLightingPage() {
             </Link>
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            LED lighting has become one of the most popular upgrades for modern homes. LED bulbs use less
-            electricity and last significantly longer than traditional lighting.
+            LED lighting has become one of the most popular upgrades for modern homes, largely
+            because LED bulbs use less electricity and last significantly longer than
+            traditional lighting, which means lower bills and far fewer trips up a ladder to
+            change a bulb.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            LED installation can improve brightness while reducing long-term energy costs. These lights
-            work well in kitchens, living rooms, bedrooms, and other areas where consistent lighting is
-            important.
+            Those savings come without giving up light, since an LED installation can improve
+            brightness while reducing long-term energy costs. That steady output is why these lights
+            work well in kitchens, living rooms, bedrooms, and other areas where you want consistent
+            lighting every time you flip the switch.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">
@@ -264,12 +274,13 @@ export default function IndoorLightingPage() {
             </Link>
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Basement lighting plays an important role in safety and usability. Many basements have
-            limited natural light, which can make them feel dark or uninviting.
+            Basement lighting matters for safety and usability, because many basements have limited
+            natural light and the fixtures are doing all the work. Without enough of them, the space
+            feels dark or uninviting and the stairs and corners get harder to see.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Our basement lighting solutions provide bright, balanced illumination for finished basements,
-            storage areas, home gyms, and workshops.
+            We plan basement lighting around what the space is used for, so it provides bright, balanced
+            illumination for finished basements, storage areas, home gyms, and workshops alike.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">
@@ -278,12 +289,13 @@ export default function IndoorLightingPage() {
             </Link>
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A well-lit garage makes daily tasks easier and improves safety. Many garages have outdated or
-            insufficient lighting that leaves shadows and dark corners.
+            A well-lit garage makes daily tasks easier and improves safety, yet many garages still have
+            outdated or insufficient lighting that leaves shadows and dark corners right where you park
+            and work.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Our garage lighting installation services include installing durable fixtures that provide
-            bright, even lighting throughout the space.
+            To fix that, our garage lighting installation services use durable fixtures that spread
+            bright, even lighting throughout the space instead of one pool of light in the middle.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">
@@ -292,21 +304,24 @@ export default function IndoorLightingPage() {
             </Link>
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Recessed lighting installation is a popular choice for kitchens, hallways, and living rooms.
-            These fixtures sit flush with the ceiling and provide clean, modern illumination.
+            Recessed lighting installation is a popular choice for kitchens, hallways, and
+            living rooms, because the fixtures sit flush with the ceiling and provide clean,
+            modern illumination without anything hanging into the room.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Recessed lights distribute light evenly and help eliminate shadows in open living areas.
+            Spread across a ceiling, recessed lights distribute light evenly, which helps eliminate
+            shadows in open living areas where a single fixture would leave dark edges.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Energy-Efficient Lighting Options</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Energy efficiency is an important part of modern lighting design. Many homeowners upgrade to
-            LED lighting to reduce electricity use while improving brightness.
+            Energy efficiency is an important part of modern lighting design, and LED lighting
+            is how many homeowners get there, cutting electricity use while improving
+            brightness.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Energy-efficient lighting systems provide reliable illumination and help reduce long-term
-            maintenance.
+            The benefit goes beyond the bill, because energy-efficient lighting systems provide
+            reliable illumination and help reduce long-term maintenance as well.
           </p>
 
           {/* Why us */}
@@ -348,8 +363,9 @@ export default function IndoorLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Indoor Lighting Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready for brighter, more functional interiors? {site.name} installs indoor lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              {site.name} installs indoor lighting across {site.serviceArea}, giving each room
+              brighter, more functional light for the way you use it. Call now or request an
+              estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

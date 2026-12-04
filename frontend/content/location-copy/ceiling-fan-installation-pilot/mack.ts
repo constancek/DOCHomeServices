@@ -31,11 +31,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mack',
-        body: 'Not every fan problem in Mack needs us. Take a screwdriver to each blade iron and the ceiling bracket, then work through the carton’s balancing kit until the wobble settles. Put new batteries in a remote that has gone deaf. Check the pull chain and whether a wall switch got flipped off, and use the reversing tab on the motor at the change of season. We should take over for a lamp box that can’t carry a fan, new wire or a new switch, a vaulted family room, or a motor that hums, runs hot or makes bulbs flicker. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Not every fan problem in Mack needs us. For a wobble, take a screwdriver to each blade iron and the ceiling bracket, then work through the carton’s balancing kit until it settles. A remote that has gone deaf usually wants new batteries, and a fan that won’t start may just have its pull chain or a wall switch off. Use the reversing tab on the motor at the change of season. We should take over for a lamp box that can’t carry a fan, new wire or a new switch, a vaulted family room, or a motor that hums, runs hot or makes bulbs flicker. The same visit can take in other ceiling work, since Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mack',
-        body: 'More than a quarter of houses in Mack heat with electricity, and in any of them, warm air pools against a sloped family-room ceiling. Reverse the fan and keep it slow. The blades ease that heat back down the walls, so the couch stops feeling cooler than the loft, and the heat pump or furnace cycles less. A securely mounted fan handles both directions.',
+        body: 'More than a quarter of houses in Mack heat with electricity, and in any of them, warm air pools against a sloped family-room ceiling. Reversing the fan and keeping it slow fixes that, because the blades ease the heat back down the walls, so the couch stops feeling cooler than the loft and the heat pump or furnace cycles less. A securely mounted fan handles both directions.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Ceiling Fans',

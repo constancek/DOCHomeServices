@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Ludlow is a strong boiler town because the houses are old. Census figures put 60.5% of homes as built in 1939 or earlier, Victorian and early-1900s houses, and plenty of them still heat with radiators. Boilers here often run alongside piping and radiators far older than the boiler itself, so a fault can sit in either. We test the boiler and the system, tell you which part failed, and price it before we start.',
   emergencyParagraph:
-    'Ludlow winters bring about 100 nights a year at or below freezing (NOAA normals, CVG), and a boiler failure on one of them is hardest on babies, older relatives and anyone ill. Radiator pipes in an older house can freeze if the cold hangs on. Most no-heat calls get a technician the same day, weekends included.',
+    'Winters in Ludlow bring about 100 nights a year at or below freezing (NOAA normals, CVG), and a boiler failure on one of them is hardest on babies, older relatives and anyone ill. If the cold hangs on, radiator pipes in an older house can freeze as well, so a dead boiler shouldn’t wait. Most no-heat calls get a technician the same day, weekends included.',
   commonIntro:
     'Ludlow boiler calls mostly come from century-old houses, two-families and attached homes. What we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Before booking a Ludlow boiler visit, run through the basics. The thermostat should be on heat and set above the room temperature, and the boiler’s switch should be on. Feel each radiator: cold on top and warm below means air, which a radiator key lets out. On a hot water system, look at the gauge afterward and add water if pressure is low. If the house warms up, there is no need to call. We should come when the pressure won’t hold, a valve drips, the boiler shows an error code and locks out, or the flame burns yellow. Carbon monoxide alarm sounding: everyone out, then 911.',
+        body: 'Before booking a Ludlow boiler visit, run through the basics. The thermostat should be on heat and set above the room temperature, and the boiler’s switch should be on. Then feel each radiator: cold on top and warm below means air, which a radiator key lets out. On a hot water system, look at the gauge afterward and add water if pressure is low. If the house warms up, there is no need to call. We should come when the pressure won’t hold, a valve drips, the boiler shows an error code and locks out, or the flame burns yellow. If a carbon monoxide alarm sounds, get everyone out of the house first, then call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Ludlow?',
-        body: 'A Ludlow house built in 1900 may be on its third boiler, so read the label on yours for the install date rather than going by the house. Circulators, relief valves, igniters and expansion tanks are routine repairs. A leaking heat exchanger or cast-iron section, or a boiler that has needed work each winter, is the point where we price a new boiler next to fixing the old one. Keep a sound boiler on a yearly service before the heating season: about 60 to 90 minutes to test pressure and safety controls, check the expansion tank, burner and flue, look for leaks and bleed the radiators.',
+        body: 'A house in Ludlow built in 1900 may be on its third boiler, so read the label on yours for the install date rather than going by the house. Circulators, relief valves, igniters and expansion tanks are routine repairs. A leaking heat exchanger or cast-iron section, or a boiler that has needed work each winter, is the point where we price a new boiler next to fixing the old one. A boiler that is still sound is worth keeping on a yearly service before the heating season: about 60 to 90 minutes to test pressure and safety controls, check the expansion tank, burner and flue, look for leaks and bleed the radiators.',
       },
     ],
     whyTitle: 'Why Ludlow Homeowners Call Us',

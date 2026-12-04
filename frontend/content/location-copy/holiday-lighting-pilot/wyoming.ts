@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'In Wyoming, holiday lighting depends on which side of the city you are on. Near the Village area, Victorian and early 1900s houses stand tall, with steep roofs, wide front porches and steps up from the sidewalk. In the Wyoming Hills, post-war ranches and mid-century houses have long, low eaves, foundation shrubs and driveways. Census figures put the median house at 1954, and nearly all are owner-occupied single-family homes. Before anyone climbs, we circle the house, find every outdoor receptacle and settle the design price.',
+    'In Wyoming, holiday lighting depends on which side of the city you are on. Near the Village area, Victorian and early 1900s houses stand tall, with steep roofs, wide front porches and steps up from the sidewalk, which means more ladder work. In the Wyoming Hills, post-war ranches and mid-century houses have long, low eaves, foundation shrubs and driveways that suit a clean roofline run. Census figures put the median house at 1954, and nearly all are owner-occupied single-family homes. Whichever kind you have, before anyone climbs we circle the house, find every outdoor receptacle and settle the design price.',
   commonIntro:
     'Almost every house here is single-family and owner-occupied, and these are the reasons owners in Wyoming call us each fall.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Wyoming',
-        body: 'Nobody in the family belongs on a tall, steep roof in December, so every ladder and roof in Wyoming is ours to handle. We visit, write up an estimate, agree the design and then install, one day’s work at most homes. Each clip is seated to hold through sleet and gusty nights. A roof with frost on it is off limits, and the airport station logs about 100 nights a year at or below freezing, per NOAA, so reserve early. November is when our calendar fills.',
+        body: 'Nobody in the family belongs on a tall, steep roof in December, so every ladder and roof in Wyoming is ours to handle. We visit, write up an estimate, agree the design and then install, which is one day’s work at most homes, with each clip seated to hold through sleet and gusty nights. Frost has the final say on scheduling, because a roof with frost on it is off limits, and the airport station logs about 100 nights a year at or below freezing, per NOAA. November is when our calendar fills, so reserve early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Wyoming',

@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'In Lower Price Hill, one blocked sewer often floods several households at once. Census figures date close to two-thirds of the housing to 1939 or before, mostly rowhouses, doubles and three- and four-unit buildings that drain several units through one clay or cast-iron lateral. Now and then the clog turns out to be in the public sewer, which the camera settles. Over eight in ten households rent, so this page is written for owners and landlords, with tenants reporting to management. The owner signs the written price before any work.',
   emergencyParagraph:
-    'Sewage in a cellar carries germs, so youngsters and pets stay upstairs and every unit holds off on water. If it’s rising and the main valve is safe to get to, close it. MSD, the Metropolitan Sewer District, asks for backups to be reported within 48 hours, so phone early. A plumber usually gets there that day, weekends too.',
+    'Sewage in a cellar carries germs, so youngsters and pets stay upstairs and every unit holds off on water until it’s cleared. If it’s still rising and the main valve is safe to get to, close it. MSD, the Metropolitan Sewer District, asks for backups to be reported within 48 hours, so phone early, and a plumber usually gets there that day, weekends too.',
   commonIntro:
     'Because units in Lower Price Hill so often share one way out, a sewer problem tends to show up next door as well as at home.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Why does one blockage reach several units in a building in Lower Price Hill?',
-      a: 'The units drain into one shared pipe to the street. A clog past the last tie-in stops everything upstream, and the lowest opening, usually the cellar floor drain, overflows before anyone upstairs notices. Unclogging one sink does nothing. The camera locates the spot in the shared line.',
+      a: 'The units drain into one shared pipe to the street. A clog past the last tie-in stops everything upstream, and the lowest opening, usually the cellar floor drain, overflows before anyone upstairs notices. Because the blockage sits in that shared run, unclogging one sink does nothing, so the camera goes into the shared line to locate the spot.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Lower Price Hill',
-        body: 'Age drives most backups in Lower Price Hill. Laterals laid in the nineteenth and early twentieth century tend to be clay or cast iron, and roots wedge a bit deeper into their joints every year. Pipe that old also splits, and a section can fold in on itself where no cable will get through. Several kitchens pouring fat into one line coat it faster than a single family would. Some backups start in the public sewer, not in the building’s pipe, and an owner shouldn’t pay to dig for someone else’s fault. Each cause has its own fix, so the camera looks before anyone recommends a repair.',
+        body: 'Age drives most backups in Lower Price Hill. Laterals laid in the nineteenth and early twentieth century tend to be clay or cast iron, and roots wedge a bit deeper into their joints every year. Pipe that old also splits, and a section can fold in on itself where no cable will get through. Shared lines add grease to the mix, since several kitchens pouring fat into one line coat it faster than a single family would. Not every backup is the building’s fault, though: some start in the public sewer, and an owner shouldn’t pay to dig for someone else’s problem. Each cause has its own fix, so the camera looks before anyone recommends a repair.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Lower Price Hill',
@@ -54,7 +54,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Will the ground behind my building in Lower Price Hill be dug up?',
-        a: 'Not necessarily. Where the lateral has cracked but kept its round, a liner often spares the ground. Where a piece has caved or parted, that piece is renewed, and the permit, when code requires one, is ours to pull. Which applies comes out of the footage.',
+        a: 'Not necessarily. Where the lateral has cracked but kept its round shape, a liner often spares the ground behind the building. Where a piece has caved or pulled apart, that piece is renewed, and the permit, when code requires one, is ours to pull. Which of the two applies comes out of the camera footage of your line.',
       },
     ],
   },

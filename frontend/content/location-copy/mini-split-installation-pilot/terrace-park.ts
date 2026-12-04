@@ -31,11 +31,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Terrace Park',
-        body: 'For one bedroom or the attic office in Terrace Park, a single-zone system does it, one head and one condenser. A whole 1950s second floor takes multi-zone, several heads on one condenser. Sizing happens one room at a time against a Cincinnati July, since a head with more capacity than the room needs cycles on and off and leaves it clammy. The condenser usually goes on a pad behind or beside the house. One small hole is all the wall gives up, with the lines and drain run outside in a cover. Power comes from a new circuit for each system, and older panels sometimes need work first.',
+        body: 'For one bedroom or the attic office in Terrace Park, a single-zone system does it, with one head and one condenser, while a whole 1950s second floor takes multi-zone, several heads on one condenser. Either way, sizing happens one room at a time against a Cincinnati July, since a head with more capacity than the room needs cycles on and off and leaves it clammy. Outside, the condenser usually goes on a pad behind or beside the house, and the wall gives up only one small hole, with the lines and drain run along the outside in a cover. Each system gets power from its own new circuit, and older panels sometimes need work before that circuit can go in.',
       },
       {
         title: 'Financing a Mini-Split in Terrace Park',
-        body: 'You can finance a mini-split in Terrace Park. The application brings an instant credit decision, and paying ahead of schedule costs nothing extra. The flat price is approved before we start, so you’re financing a figure you already agreed to. Plenty of owners use it to do the whole second floor at once rather than adding one room each summer for years.',
+        body: 'You can finance a mini-split in Terrace Park. The flat price is approved before we start, so you’re financing a figure you already agreed to, and the application brings an instant credit decision. Paying ahead of schedule costs nothing extra. Plenty of owners use financing to do the whole second floor at once rather than adding one room each summer for years.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Mini-Split Installation',

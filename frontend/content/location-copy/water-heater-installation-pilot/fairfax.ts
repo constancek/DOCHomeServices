@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 46.5% of homes in Fairfax went up before 1940, so a new water heater usually goes into an old basement with original flue pipe, older gas line and shutoffs that may not close. We replace those where they need it as part of the install. In Lower Fairfax, basements along Little Duck Creek have flooded, most recently in July 2026, and a gas tank that sat in floodwater should be replaced, not relit. If yours only needs a part, we’ll say so before quoting.',
+    'Census figures show 46.5% of homes in Fairfax went up before 1940, so a new water heater usually goes into an old basement with original flue pipe, older gas line and shutoffs that may not close, and we replace those where they need it as part of the install. Water is the other risk in those basements. In Lower Fairfax, basements along Little Duck Creek have flooded, most recently in July 2026, and a gas tank that sat in floodwater should be replaced, not relit. If yours only needs a part, we’ll say so before quoting.',
   emergencyParagraph:
-    'A tank spilling water: twist the cold supply closed, then turn the gas cock or flip the breaker. Gas odor: out the door, switches left alone, the gas utility rung from the yard. Carbon monoxide alarm: nobody stays inside. Infants and sick relatives can’t go long without hot water; most new tanks go in that day, weekends included.',
+    'If the tank is spilling water, twist the cold supply closed, then turn the gas cock or flip the breaker. If you smell gas, get out the door, leave the switches alone and ring the gas utility from the yard. If a carbon monoxide alarm sounds, nobody stays inside. Infants and sick relatives can’t go long without hot water, and most new tanks go in that day, weekends included.',
   commonIntro:
     'In the older basements around Fairfax, these are the signs the tank itself is finished:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Fairfax',
-        body: 'Houses in Fairfax from the 1920s and 1930s often have a water heater that’s the youngest thing in the basement and still the weakest link. Swapping it brings new shutoff and relief valves, fresh supply connections, and a vent inspected for rust and pitch. The new tank reheats quicker between showers and holds its temperature better than one choked with sediment. Where the basement is finished or full of stored boxes, cutting the leak risk is worth a lot. And it gets sized to whoever lives there today.',
+        body: 'Houses in Fairfax from the 1920s and 1930s often have a water heater that’s the youngest thing in the basement and still the weakest link. Swapping it brings new shutoff and relief valves, fresh supply connections, and a vent inspected for rust and pitch. The new tank reheats quicker between showers and holds its temperature better than one choked with sediment, and it gets sized to whoever lives there today rather than whoever lived there when the old one went in. Where the basement is finished or full of stored boxes, cutting the risk of a leaking tank is worth a lot on its own.',
       },
       {
         title: 'Choosing the Right New Water Heater in Fairfax',

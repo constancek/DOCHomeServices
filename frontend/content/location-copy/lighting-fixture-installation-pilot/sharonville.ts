@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'In Sharonville, plenty of colonials from the 1980s and 1990s open into a two-story foyer, and changing the chandelier up there is a job we do often. Like any fixture, it rests on three questions: what the box can bear, whether a grounding wire is in place, and whether power already reaches that point. Census data gives a median home of 1974, and about three in ten homes are in apartment complexes. Builder boxes are usually workable. You hear the figure once the box is open.',
+    'In Sharonville, plenty of colonials from the 1980s and 1990s open into a two-story foyer, and changing the chandelier up there is a job we do often. Census data gives a median home of 1974, and about three in ten homes are in apartment complexes. Like any fixture, a chandelier rests on three questions: what the box can bear, whether a grounding wire is in place, and whether power already reaches that point. Builder boxes are usually workable, and you hear the figure once the box is open.',
   commonIntro:
     'From the older streets near Reading Road to the subdivisions toward the Butler County line, these are the usual requests.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Sharonville',
-        body: 'An LED fixture lights brightly while drawing little, stays cool, and can go most of a decade without a new bulb, which suits a foyer you would rather not climb to. Big open kitchens look best in layers, with recessed light overall and pendants above the island. The dining piece belongs over the table, the family room benefits from a dimmable evening layer, and a long landing wants even light throughout.',
+        body: 'An LED fixture lights brightly while drawing little, stays cool, and can go most of a decade without a new bulb, which suits a foyer you would rather not climb to. The rest of the house is about placing that light well. Big open kitchens look best in layers, with recessed light overall and pendants above the island, while the dining piece belongs over the table. The family room benefits from a dimmable evening layer, and a long landing wants even light throughout.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Light Fixtures',
@@ -56,7 +56,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'Is it worth switching to LED fixtures in a newer house?',
-        a: 'Usually. Today’s fixtures are built around LED, which gives steady light on little power, runs cool and lasts for years, so a light high over the stairs rarely needs attention. Over time it trims what you spend to light the house.',
+        a: 'Usually, yes. Today’s fixtures are built around LED, which gives steady light on little power, runs cool and lasts for years, so a light high over the stairs rarely needs attention. Over time that efficiency trims what you spend to light the house.',
       },
     ],
   },

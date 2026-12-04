@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Terrace Park is a village of owner-occupied single houses, so we nearly always work for the person living there. Census figures put the median home at 1954, and about two in three were built before 1960, so original fixtures, stubborn stop valves and supply lines that have narrowed with age crop up often. Parts of the village still drain to drywells or septic systems instead of a public sewer, which can change why a drain runs slow. We find the cause and quote one price before starting.',
   emergencyParagraph:
-    'A supply tube that bursts under a vanity or a toilet that overflows upstairs can soak the ceiling below fast, and the damage builds every hour. Wet floors can bring down an older relative. Turn the main valve off. Pipes in outside walls can freeze once the weather falls below freezing. Most repairs happen that day, weekends included.',
+    'A supply tube that bursts under a vanity or a toilet that overflows upstairs can soak the ceiling below fast, and the damage builds every hour, so turn the main valve off first. Keep an eye on anyone older in the house while the floor is wet, since wet floors can bring down an older relative. Once the weather falls below freezing, pipes in outside walls can freeze too. Most repairs happen that day, weekends included.',
   commonIntro:
     'Most homes in Terrace Park are mid-century houses, and these are the warnings that prompt their owners to phone us.',
   localFaqs: [

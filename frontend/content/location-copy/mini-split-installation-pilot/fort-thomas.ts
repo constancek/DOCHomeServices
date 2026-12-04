@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 32.1% of houses in Fort Thomas to 1939 or earlier and put the median at 1955, so a lot of these homes stood for decades before anyone thought about ducted cooling. When central air came later, it often runs out of push by the second floor or the attic room, and some houses skipped ducts entirely. A wall-hung ductless head handles that without cutting into plaster. Rental owners make the call for tenants. A fixed price comes first, and if ductless isn’t the answer, you’ll hear it.',
+    'Census figures date 32.1% of houses in Fort Thomas to 1939 or earlier and put the median at 1955, so a lot of these homes stood for decades before anyone thought about ducted cooling. When central air came later, it often runs out of push by the second floor or the attic room, and some houses skipped ducts entirely. A wall-hung ductless head handles that without cutting into plaster. In rentals, the owner makes the call for tenants. Whoever decides, a fixed price comes first, and if ductless isn’t the answer, you’ll hear it.',
   commonIntro:
     'In the older and mid-century houses that line the streets of Fort Thomas, these are the rooms that tend to lead to a ductless install:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Fort Thomas',
-        body: 'Attic bedrooms and porches usually take single-zone, one head piped to its own condenser. A full upstairs often works better multi-zone, a head per bedroom. The city’s permit forms ask for each room’s heat gain, so we calculate it before choosing equipment, which also keeps heads from being oversized; an oversized head shuts off before the humidity comes out. Heads hang near the ceiling on an outside wall. Condensers sit on a level pad, or a wall bracket where the yard slopes. Every system gets a dedicated circuit, and older panels sometimes need upgrading first.',
+        body: 'Attic bedrooms and porches usually take single-zone, one head piped to its own condenser, while a full upstairs often works better multi-zone, with a head per bedroom. The city’s permit forms ask for each room’s heat gain, so we calculate it before choosing equipment, which also keeps heads from being oversized; an oversized head shuts off before the humidity comes out. Once the sizes are set, the heads hang near the ceiling on an outside wall, and the condensers sit on a level pad, or on a wall bracket where the yard slopes. Every system gets a dedicated circuit, and older panels sometimes need upgrading first to carry it.',
       },
       {
         title: 'Financing a Mini-Split in Fort Thomas',
@@ -40,11 +40,11 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Room-by-room heat-gain figures, plaster walls and sloped yards are routine for us in Fort Thomas. Each technician is licensed, insured, background-checked and drug-tested. We’ve been family owned since 1993, and we make it right or you don’t pay.',
+      'Room-by-room heat-gain figures, plaster walls and sloped yards are routine for us in Fort Thomas, and every technician who handles them is licensed, insured, background-checked and drug-tested. We’ve been family owned since 1993, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a ductless system cost to install in Fort Thomas?',
-        a: 'You get one flat rate after we look at the rooms, and work starts only when you approve. Head count, zone count, how far copper runs to the condenser, a new circuit or panel upgrade, and mounting on level ground versus a slope set the figure. Financing is available.',
+        a: 'You get one flat rate after we look at the rooms, and work starts only when you approve. Head count, zone count, how far copper runs to the condenser, a new circuit or panel upgrade, and mounting on level ground versus a slope set the figure. If that figure is more than you want to pay at once, financing is available.',
       },
       {
         q: 'How long will my mini-split install take in Fort Thomas?',

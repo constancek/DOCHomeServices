@@ -48,7 +48,7 @@ const faqs = [
   { q: 'Do you work with all AC brands?', a: 'Yes. We repair central air conditioners, heat pumps and ductless mini-splits from all major brands.' },
   { q: 'What causes an AC unit to stop cooling?', a: 'The usual causes are low refrigerant, a frozen coil, a failed compressor or capacitor, a thermostat problem, or a dirty filter choking airflow. We diagnose the exact cause rather than guessing.' },
   { q: 'How can I tell if my AC has a refrigerant leak?', a: 'Weak cooling, ice on the refrigerant lines, a hissing sound, or rising energy bills can all point to a leak. Refrigerant is regulated, so a licensed technician should confirm and repair it.' },
-  { q: 'Why is my AC making strange sounds?', a: 'Buzzing or clicking often means an electrical issue; grinding or squealing points to a motor or bearing; rattling usually means a loose part or debris. Any new noise is worth a look before it becomes a bigger repair.' },
+  { q: 'Why is my AC making strange sounds?', a: 'The kind of sound usually points to the cause. Buzzing or clicking often means an electrical issue, grinding or squealing points to a motor or bearing, and rattling usually means a loose part or debris inside the unit. Any new noise is worth a look before it becomes a bigger repair.' },
 ];
 
 const serviceSchema = {
@@ -115,9 +115,10 @@ export default function ACRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A dead AC is urgent when someone in the house is at risk from the heat: an older relative,
-            a baby or a heat advisory outside. The National Weather Service counts about 21 days a year
-            at 90 degrees or higher in Cincinnati. Technicians are out every day, weekends included,
-            and most calls are handled the same day.
+            a baby or a heat advisory outside. Those days come around more often than people expect,
+            since the National Weather Service counts about 21 days a year at 90 degrees or higher in
+            Cincinnati. For that reason technicians are out every day, weekends included, and most
+            calls are handled the same day.
           </p>
         </MainWithSidebar>
       </section>
@@ -126,7 +127,7 @@ export default function ACRepairPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/ac-repair.webp)' }}
             role="img"
             aria-label="Air conditioner being repaired"
@@ -162,14 +163,15 @@ export default function ACRepairPage() {
               Our AC Repair Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Every repair follows the same four steps. We inspect the system and find the cause. We
-              explain it and give you the price before any work starts. Once you approve, we repair it
-              with the right parts, then test it and stay until it’s cooling properly.
+              Every repair follows the same four steps. We start by inspecting the system to find the
+              cause, then explain what we found and give you the price before any work starts. Once
+              you approve it, we repair the system with the right parts, and the last step is testing
+              it and staying until it’s cooling properly.
             </p>
 
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician explaining an AC repair to a homeowner"
@@ -220,10 +222,11 @@ export default function ACRepairPage() {
           {/* Repair or replace */}
           <h2 className="mt-12 section-title text-brand-700">Repair or Replace Your AC System?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Repair first when the system is otherwise sound. Most failures, like a capacitor, contactor
-            or fan motor, are one-part fixes. Replacement makes sense when the same system keeps
-            failing, needs a compressor, or no longer cools the house. We’ll tell you which one you’re
-            looking at and why.
+            Repair first when the system is otherwise sound, because most failures, like a capacitor,
+            contactor or fan motor, are one-part fixes that put the rest of a healthy system back to
+            work. The math changes when the same system keeps failing, needs a compressor, or no
+            longer cools the house, and that is when replacement makes sense. We’ll tell you which of
+            those situations you’re looking at and why.
           </p>
 
 

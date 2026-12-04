@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'In Erlanger, housing grew fast in the post-war decades, so the plumbing we open up tends to belong to that era. Census numbers give a median build year of 1976, and nearly six in ten homes predate 1980. The earliest may still be fed by threaded steel, while later ones mostly want a single valve or coupling swapped. Roughly three households in ten rent, some in apartment blocks where one leak lands on the next unit. Renters should go to their manager. Owners sign off on a written figure first.',
+    'In Erlanger, housing grew fast in the post-war decades, so the plumbing we open up tends to belong to that era. Census numbers give a median build year of 1976, and nearly six in ten homes predate 1980. The earliest may still be fed by threaded steel, while later ones mostly want a single valve or coupling swapped. Roughly three households in ten rent, some in apartment blocks where one leak lands on the next unit, and those renters should go to their manager first. Owners sign off on a written figure before we start.',
   emergencyParagraph:
-    'Should a line let go inside a wall in Erlanger, the leak won’t slow until the house shutoff is turned, so know where it is in advance. Lingering damp breeds mold, toughest on family members with asthma. Exterior-wall pipe can crack during a prolonged freeze. Most such calls see a licensed plumber within the day, weekends too.',
+    'Should a line let go inside a wall in Erlanger, the leak won’t slow until the house shutoff is turned, so know where it is in advance. The longer the damp lingers, the more mold it breeds, and that is toughest on family members with asthma. Pipe along exterior walls can crack during a prolonged freeze. Most such calls see a licensed plumber within the day, weekends too.',
   commonIntro:
     'Across the mid-century houses and apartment buildings of Erlanger, these are the usual signs of a failing pipe:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Erlanger',
-        body: 'In Erlanger, a house’s age points to the likely cause. The oldest houses can still have steel water lines that rust shut and iron drains that corrode at the joints. Houses from the 1960s and 1970s more often lose a shutoff, a fitting or a washer hose. Pipes in exterior walls can freeze in a hard cold, and in apartment buildings, leaks between units often come from worn supply tubes under sinks. Chemical drain cleaners speed up wear on old drains. We confirm the cause before choosing a repair.',
+        body: 'In Erlanger, a house’s age points to the likely cause. The oldest houses can still have steel water lines that rust shut and iron drains that corrode at the joints, and chemical drain cleaners speed up that wear on old drains. Houses from the 1960s and 1970s more often lose a shutoff, a fitting or a washer hose. Pipes in exterior walls can freeze in a hard cold, and in apartment buildings, leaks between units often come from worn supply tubes under sinks. With that many possible sources, we confirm the cause before choosing a repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Erlanger',
@@ -42,7 +42,7 @@ export const erlanger: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Pipe Repair',
     whyParagraph:
-      'Before cutting, a licensed plumber hunts down the source, explains whether a splice or a fresh run is the smarter fix, and puts a fixed figure in writing. Burst lines usually see us that same day.',
+      'Before cutting, a licensed plumber hunts down the source, explains whether a splice or a fresh run is the smarter fix, and puts a fixed figure in writing so the cost is settled first. When a line has burst, we usually get there that same day.',
     sharedFaqs: [
       {
         q: 'How do you decide whether to repair or replace a pipe in Erlanger?',
@@ -54,7 +54,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'Is it risky to pour caustic drain opener into an older drain line?',
-        a: 'Yes, and older metal drains take it worst. The caustic liquid pools at low bends and keeps chewing on iron or steel long after the clog breaks loose, so a sluggish drain can turn into a seeping one. For homes from the post-war years, we would rather run a cable and then a camera.',
+        a: 'Yes, and older metal drains take it worst. The caustic liquid pools at low bends and keeps chewing on iron or steel long after the clog breaks loose, so a sluggish drain can turn into a seeping one. For homes from the post-war years, we would rather clear the line with a cable and then run a camera through it, which opens the drain without eating at the metal and shows what caused the slowdown.',
       },
     ],
   },

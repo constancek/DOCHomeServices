@@ -31,11 +31,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Kenwood',
-        body: 'Around Kenwood, the old rec rooms now pull duty as offices, TV dens and spare bedrooms, which is why a layered plan pays off. Recessed LED gives even general light. A media wall gets soft accent light, the desk gets task light aimed to keep reflections off the screen, and LED along built-in shelving fills out the edges. The laundry and storage end gets plain, bright coverage. Working above a drop ceiling goes quickly because the tiles simply lift out, and most installs are done within a day.',
+        body: 'Around Kenwood, the old rec rooms now pull duty as offices, TV dens and spare bedrooms, which is why a layered plan pays off. Recessed LED gives even general light across the room, and the other layers follow what each corner is used for: a media wall gets soft accent light, the desk gets task light aimed to keep reflections off the screen, and LED along built-in shelving fills out the edges. The laundry and storage end gets plain, bright coverage. Working above a drop ceiling goes quickly because the tiles simply lift out, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Kenwood',
-        body: 'Where moisture shows up in a basement, the fixtures get a damp rating and the circuit may need GFCI protection. Many of these lower levels still run off the lighting circuit the house was built with, and a full new layout can overload it. We check the panel, add a circuit where the load needs one and explain the cost first. Electrical permits go through Inspection Bureau, Inc. (IBI), and we pull one where it applies.',
+        body: 'Moisture and load are the two things we check in a basement here. Where moisture shows up, the fixtures get a damp rating and the circuit may need GFCI protection. Load matters because many of these lower levels still run off the lighting circuit the house was built with, and a full new layout can overload it. So we check the panel, add a circuit where the load needs one and explain the cost first. Electrical permits go through Inspection Bureau, Inc. (IBI), and we pull one where it applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Basement Lighting',

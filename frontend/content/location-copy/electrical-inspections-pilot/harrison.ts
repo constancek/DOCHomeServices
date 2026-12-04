@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison is one of the newer towns we cover, and that shapes the visit. Census figures show 42.4% of its homes were built in 2000 or later, and 64.5% heat with electricity, so the panel is often doing a lot of work already. Wiring in those houses is usually sound. People book us before a sale or purchase, before adding a charger or hot tub, or after the river has been in the basement. We check everything and give you a price before any repair.',
+    'Harrison is one of the newer towns we cover, and that shapes the visit. Census figures show 42.4% of its homes were built in 2000 or later, and 64.5% heat with electricity, so the panel is often doing a lot of work already even though the wiring in those houses is usually sound. Most people book us at a turning point: before a sale or purchase, before adding a charger or hot tub, or after the river has been in the basement. We check everything and give you a price before any repair.',
   commonIntro:
     'Most Harrison homes are newer and heated by electricity, so the findings lean toward capacity and protection more than old wiring:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Harrison homes never need an electrician to look. A GFCI outlet that tripped can kill power to other outlets in the bathroom, garage or yard; reset it and move on. A breaker that trips once and holds is normal. If the house was built in the last 20 years and the buyer’s inspector found nothing, save your money. Call us for flicker across several circuits, a warm outlet, extension cords serving as permanent wiring, or any wiring that was under water. Before a big new load, we confirm the panel can take it.',
+        body: 'Plenty of homes in Harrison never need an electrician to look. A GFCI outlet that tripped can kill power to other outlets in the bathroom, garage or yard, so reset it and move on, and a breaker that trips once and holds is normal. If the house was built in the last 20 years and the buyer’s inspector found nothing, save your money. Call us for flicker across several circuits, a warm outlet, extension cords serving as permanent wiring, or any wiring that was under water, and before a big new load, we confirm the panel can take it.',
       },
       {
         title: 'Inspection, Repair or Rewire in Harrison?',
-        body: 'In a newer Harrison home, rewiring almost never comes up; the inspection usually points to smaller fixes. Loose connections, a breaker that has weakened and missing GFCIs are repairs. A panel carrying electric heat, a dryer and a range with no space for more is when we price a panel replacement. In the handful of pre-war houses, cloth or knob-and-tube wiring gets a rewire quote beside spot repairs. Wiring that sat in floodwater is replaced, not dried out. The report is yours, and you pick who does the work.',
+        body: 'In a newer home in Harrison, rewiring almost never comes up; the inspection usually points to smaller fixes. Loose connections, a breaker that has weakened and missing GFCIs are repairs. A panel carrying electric heat, a dryer and a range with no space for more is when we price a panel replacement. Age changes the picture in the handful of pre-war houses, where cloth or knob-and-tube wiring gets a rewire quote beside spot repairs, and wiring that sat in floodwater is replaced, not dried out. Whatever turns up, the report is yours, and you pick who does the work.',
       },
     ],
     whyTitle: 'Why Harrison Homeowners Call Us',

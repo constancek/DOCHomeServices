@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, plenty of fixture calls come from people done squinting under incandescent globes and ready for LED fixtures that brighten a whole room. The ceiling box, a ground wire and whether the spot already has a light decide how simple that is. Census figures set the middle home in this river city at 1952, with nearly two in five raised before 1940, often under plaster with worn boxes and no ground. Duplexes and fourplexes are common. We quote after opening the box, before anything is unhooked.',
+    'In Aurora, plenty of fixture calls come from people done squinting under incandescent globes and ready for LED fixtures that brighten a whole room. How simple that is depends on the ceiling box, a ground wire and whether the spot already has a light. Census figures set the middle home in this river city at 1952, with nearly two in five raised before 1940, often under plaster with worn boxes and no ground, and duplexes and fourplexes are common. With so much hidden behind the canopy, we quote after opening the box, before anything is unhooked.',
   commonIntro:
     'From the hillside streets to the riverfront, Aurora keeps us busy with these four.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Aurora',
-        body: 'Modern fixtures mostly run LED bulbs, giving strong, even light with less electricity, longer bulb life and far less heat. For a kitchen in Aurora, pair overhead light with task light at the counter or island. Hang the dining fixture centered over the table, combine ambient and accent sources in the living room, and light a long hall or stair well enough that no step sits in shadow.',
+        body: 'Modern fixtures mostly run LED bulbs, which give strong, even light on less electricity, last longer and run far cooler. Each room then calls for its own mix of that light. For a kitchen in Aurora, pair overhead light with task light at the counter or island. Hang the dining fixture centered over the table, combine ambient and accent sources in the living room, and light a long hall or stair well enough that no step sits in shadow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Light Fixtures',

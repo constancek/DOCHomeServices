@@ -10,7 +10,7 @@ export const hartwell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Hartwell has flickering lights and a bent mast outside. Who fixes it?',
-      a: 'The building’s owner or manager does, so put it to them in writing. Ohio’s landlord law, ORC 5321.04, holds the owner to keeping supplied electrical systems in good and safe working order, and a damaged mast falls under that. We fix masts, not leases. If an association runs the exterior, it may have to approve the work.',
+      a: 'The building’s owner or manager fixes it, so put it to them in writing. Ohio’s landlord law, ORC 5321.04, holds the owner to keeping supplied electrical systems in good and safe working order, and a damaged mast falls under that. We fix masts rather than settle leases, and if an association runs the exterior, it may have to approve the work before we start.',
     },
     {
       q: 'Can a leak at the mast reach the panel in an older house in Hartwell?',
@@ -33,7 +33,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Hartwell',
-        body: 'Weather starts most of this work. The overhead wires are fastened at the pole and at your mast, and when a limb lands on them, it’s your end that bends. A season of strong wind tugs it over slowly. When the mast leans, the roof boot cracks and the wire hook pulls loose, so rain runs in and Duke keeps the power off until it’s fixed. Storm damage on the owner’s side is a question for the owner’s insurance, not the utility’s. Once limbs have come down, stand on the sidewalk and make sure the pipe is plumb, the weatherhead is tight and the meter box hasn’t tipped.',
+        body: 'Weather starts most of this work. The overhead wires are fastened at the pole and at your mast, and when a limb lands on them, it’s your end that bends, while a season of strong wind tugs it over slowly. When the mast leans, the roof boot cracks and the wire hook pulls loose, so rain runs in and Duke keeps the power off until it’s fixed. Because that damage is on the owner’s side, it’s a question for the owner’s insurance, not the utility’s. Once limbs have come down, stand on the sidewalk and make sure the pipe is plumb, the weatherhead is tight and the meter box hasn’t tipped.',
       },
       {
         title: 'The Utility’s Side and Yours in Hartwell',
@@ -46,7 +46,7 @@ export const hartwell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does mast repair cost for an owner in Hartwell?',
-        a: 'Owners get one flat figure once we’ve looked over the service entrance. Resealing a weatherhead costs far less than a new mast with fresh cable, and the flashing, the length of cable and the permit all shift it. Nothing starts without the owner’s okay, and qualifying homeowners can finance.',
+        a: 'Owners get one flat figure once we’ve looked over the service entrance. The scope swings the price most, since resealing a weatherhead costs far less than a new mast with fresh cable, and the flashing, the length of cable and the permit all shift it further. Nothing starts without the owner’s okay, and qualifying homeowners can finance.',
       },
       {
         q: 'How long does mast work in Hartwell usually take?',

@@ -27,20 +27,20 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Edgewood',
-        body: 'A Level 2 unit outpaces a wall receptacle by a wide margin, so each overnight session restores more range and the car waits on the charger less. You choose the hours, which matters when your utility charges less off-peak, and home charging usually comes in cheaper than public stations anyway. Professional wiring brings a correctly rated breaker, proper conductors and solid grounding, so nothing runs hot and the rest of the house isn’t strained. In a household with two EVs, it also ends arguments over who charges first. Buyers increasingly look for one when touring houses.',
+        body: 'A Level 2 unit outpaces a wall receptacle by a wide margin, so each overnight session restores more range and the car waits on the charger less. You choose the hours, which matters when your utility charges less off-peak, and home charging usually comes in cheaper than public stations anyway. Professional wiring brings a correctly rated breaker, proper conductors and solid grounding, so nothing runs hot and the rest of the house isn’t strained. In a household with two EVs, it also ends arguments over who charges first. The value outlasts your own car, too, since buyers increasingly look for one when touring houses.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Edgewood',
-        body: 'Low-mileage owners may be fine without us. Parked by a dependable receptacle, the portable unit included with most EVs draws household 120-volt current and creeps along, yet for errands close to home that can be enough. Lengthy commutes, or that second car, are what normally justify Level 2 wired on a separate 240-volt line. Ahead of any call, see whether that receptacle shares its breaker with other rooms. Avoid extension cords entirely, and quit using any outlet that’s old, loose or warm. If the car stays on the street, a home charger rarely makes sense.',
+        body: 'Low-mileage owners may be fine without us. Parked by a dependable receptacle, the portable unit included with most EVs draws household 120-volt current and creeps along, yet for errands close to home that can be enough. Lengthy commutes, or that second car, are what normally justify Level 2 wired on a separate 240-volt line. Ahead of any call, see whether that receptacle shares its breaker with other rooms, avoid extension cords entirely, and quit using any outlet that’s old, loose or warm. If the car stays on the street, a home charger rarely makes sense.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Edgewood',
-        body: 'Capacity comes from arithmetic, not from the year on the deed. A panel with margin simply gains one more breaker, feeding the charger alone through a fresh run of cable. One without margin gets two quotes, load management and a panel or service upgrade, and you decide. We pull the permit for you and line up the final inspection afterward.',
+        body: 'Capacity comes from arithmetic, not from the year on the deed, so we total the load on the panel before saying what it can take. A panel with margin simply gains one more breaker, feeding the charger alone through a fresh run of cable. A panel without margin gets two quotes, one for load management and one for a panel or service upgrade, and you decide between them. Either way, we pull the permit for you and line up the final inspection once the work is done.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for EV Charger Installation',
     whyParagraph:
-      'Panel first, load calculation second, quote third. That’s our order. Our licensed electricians will say flatly if you need more capacity or just smarter load control, then finish to code at the agreed figure.',
+      'Panel first, load calculation second, quote third: that’s our order. Our licensed electricians will say flatly if you need more capacity or just smarter load control, then finish to code at the agreed figure.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for an EV charger installation in Edgewood?',

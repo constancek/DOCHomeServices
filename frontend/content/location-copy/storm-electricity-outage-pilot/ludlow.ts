@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Lightning is the storm damage people in Ludlow tend to underestimate, since a strike near the line can wreck a furnace board or a television along with the service. The houses make it worse. Census figures show roughly three in five were built in 1939 or earlier, many attached or two-family, so roof masts, old entrance cable and tired panels are common, and damage rarely stops at the first broken part. Before work begins we photograph the damage and you sign off on a price.',
+    'Lightning is the storm damage people in Ludlow tend to underestimate, since a strike near the line can wreck a furnace board or a television along with the service. The age of the houses makes it worse. Census figures show roughly three in five were built in 1939 or earlier, many attached or two-family, so roof masts, old entrance cable and tired panels are common, and damage rarely stops at the first broken part. Before work begins we photograph all of it, and you sign off on a price.',
   emergencyParagraph:
-    'In Ludlow, a storm outage takes the furnace or air conditioner and the sump pump down together, often in the rain. Downed wires go to 911 and Duke Energy Kentucky ahead of any electrician. The day after a big storm is busy, though we still reach most houses in Ludlow on the day of the call, weekends too.',
+    'In Ludlow, a storm outage takes the furnace or air conditioner and the sump pump down together, often in the rain. If a wire came down with it, that goes to 911 and Duke Energy Kentucky ahead of any electrician. The day after a big storm is busy, though we still reach most houses in Ludlow on the day of the call, weekends too.',
   commonIntro:
     'Ludlow is mostly older houses, many of them sharing a wall, and the storm work we do there follows from that:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Ludlow',
-        body: 'Any wire that has dropped onto a yard or street in Ludlow should be read as live. Kids and pets are kept in, no one tugs it free of a branch, and 911 and the power company hear about it before an electrician does. A generator works outdoors, a fair way from windows and doors, with appliances plugged into its own sockets, because backfeeding a panel without a transfer switch can energise the line and kill a lineworker. A main that trips a second time gets left alone. Then ring us about the meter while the limbs wait.',
+        body: 'Any wire that has dropped onto a yard or street in Ludlow should be read as live. Keep kids and pets in, let no one tug it free of a branch, and make sure 911 and the power company hear about it before an electrician does. If you need a generator while the power is out, it works outdoors, a fair way from windows and doors, with appliances plugged into its own sockets, because backfeeding a panel without a transfer switch can energize the line and kill a lineworker. A main that trips a second time gets left alone. Once the street side is reported, ring us about the meter while the limbs wait.',
       },
       {
         title: 'Surge Damage After a Storm in Ludlow',
@@ -42,15 +42,15 @@ export const ludlow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ludlow Call Us After a Storm',
     whyParagraph:
-      'In Ludlow, our crew answers a storm outage the way it would any emergency. A licensed electrician takes the adjuster’s photos first, rebuilds the broken mast, meter base or entrance cable, sees the inspection through and prices it beforehand.',
+      'In Ludlow, our crew answers a storm outage the way it would any emergency. A licensed electrician takes the adjuster’s photos first, then rebuilds the broken mast, meter base or entrance cable and sees the inspection through, all at a price set beforehand.',
     sharedFaqs: [
       {
         q: 'Why is my house still dark in Ludlow when the rest of the street has power?',
-        a: 'Line crews restore their own network as far as each meter. A box hanging off your wall or a mast bent over past that point is unsafe to energise, so the house waits for a licensed electrician to rebuild the damage and the inspector to pass it.',
+        a: 'Line crews restore their own network as far as each meter. A box hanging off your wall or a mast bent over sits past that point, on your side, and it is unsafe to energize, so the house waits for a licensed electrician to rebuild the damage and the inspector to pass it.',
       },
       {
         q: 'What does an insurance adjuster need after storm damage in Ludlow?',
-        a: 'Pictures and paperwork, mainly. Because the damage is on the homeowner’s equipment, the claim goes to your own insurer and not to the utility. We photograph before touching anything and write an invoice listing every part and repair separately, and qualifying homeowners can finance the job.',
+        a: 'Pictures and paperwork, mainly. Because the damage is on the homeowner’s equipment, the claim goes to your own insurer and not to the utility. We photograph before touching anything and write an invoice listing every part and repair separately, which gives the adjuster a clear record of what failed. For whatever the claim leaves, qualifying homeowners can finance the job.',
       },
       {
         q: 'How soon after a storm can you get to Ludlow?',

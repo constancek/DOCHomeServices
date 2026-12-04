@@ -27,15 +27,15 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Winton Hills',
-        body: 'If you live in Winton Terrace or Findlater Gardens, the way to better light runs through a work order, naming the fixture that keeps failing or the room that’s too dim. Residents can still put in a fresh bulb. For owners of the private houses and doubles, LED earns its keep on stairs and in basements and kitchens that burn light for hours, since current through a semiconductor makes light without a glowing filament and the lamp lasts far longer. Try a new bulb, the switch and the breaker first. After that we look over the rooms, propose fixtures and spots, plan the feeds, install, test and confirm code.',
+        body: 'If you live in Winton Terrace or Findlater Gardens, the way to better light runs through a work order, naming the fixture that keeps failing or the room that’s too dim, though residents can still put in a fresh bulb. For owners of the private houses and doubles, LED earns its keep on stairs and in basements and kitchens that burn light for hours, since current through a semiconductor makes light without a glowing filament and the lamp lasts far longer. When a light fails, try a new bulb, the switch and the breaker first. If the room still needs work, we look it over, propose fixtures and spots, plan the feeds, install, test and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Winton Hills',
-        body: 'Half of the housing in Winton Hills dates from before the mid-1950s, so most switches and dimmers were picked for incandescent globes. A dimmer sized for that heavy load buzzes or sets LEDs blinking, and an LED-rated replacement is a minor swap. Worn fixtures, toggles or wiring get brought to current code where the new lights demand it, and a basement or kitchen can call for a fresh circuit or a concealed cabinet run. City electrical permits go to Inspection Bureau, Inc. (IBI) for review and inspection. Nothing is wired until the owner signs off on the price.',
+        body: 'Half of the housing in Winton Hills dates from before the mid-1950s, so most switches and dimmers were picked for incandescent globes. A dimmer sized for that heavy load buzzes or sets LEDs blinking, and an LED-rated replacement is a minor swap that cures it. Worn fixtures, toggles or wiring get brought to current code where the new lights demand it, and a basement or kitchen can call for a fresh circuit or a concealed cabinet run. Where that work needs a permit, it goes to Inspection Bureau, Inc. (IBI), which reviews and inspects city electrical permits. Nothing is wired until the owner signs off on the price.',
       },
       {
         title: 'LED Color Temperature by Room in Winton Hills',
-        body: 'For a landlord, one color temperature chosen per room type keeps every unit matching, and tenants know which bulb to buy. Warm light near 2700K suits bedrooms and the front room. Kitchens look better at 3000K with a high-CRI lamp so groceries keep their real color. A storage basement can run cooler. Dimmers make sense in a living room, not on a stairway.',
+        body: 'For a landlord, choosing one color temperature per room type keeps every unit matching, and tenants know which bulb to buy when one burns out. Warm light near 2700K suits bedrooms and the front room, while kitchens look better at 3000K with a high-CRI lamp so groceries keep their real color. A storage basement can run cooler, since it is lit for finding boxes rather than sitting. Dimmers follow the same thinking about how a room gets used: they make sense in a living room, not on a stairway.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Winton Hills Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set LED prices for property owners in Winton Hills?',
-        a: 'You get a flat figure up front. The fixtures barely move the price now, while labour and wiring do, meaning new housings, cabinet runs, a fresh circuit or dimmers that won’t work with LED. Fixture count, lighting type and how awkward the install is decide it. Qualifying homeowners can finance.',
+        a: 'You get a flat figure up front. The fixtures barely move the price now, while labor and wiring do, meaning new housings, cabinet runs, a fresh circuit or dimmers that won’t work with LED. Fixture count, lighting type and how awkward the install is decide it. Qualifying homeowners can finance.',
       },
       {
         q: 'Why are LEDs blinking in an older unit or house?',

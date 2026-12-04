@@ -8,7 +8,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will the old ceiling box hold a fan in a house in Spring Grove Village?',
-      a: 'Often it won’t. A box set when these houses were new was meant for a light, and a fan is heavier and moves constantly. We check, and if it lacks a fan rating we brace a new one to the joists. City electrical permits run through Inspection Bureau, Inc. (IBI); where one is required, we pull it.',
+      a: 'Often it won’t. A box set when these houses were new was meant for a light, and a fan is heavier and moves constantly. We check, and if it lacks a fan rating we brace a new one to the joists. If that work needs a permit, we pull it, with city electrical permits running through Inspection Bureau, Inc. (IBI).',
     },
     {
       q: 'Can a renter in Spring Grove Village have a fan replaced?',
@@ -27,7 +27,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Spring Grove Village',
-        body: 'Upstairs bedrooms in the 1930s houses of Spring Grove Village can be tight, while the front rooms downstairs often have taller ceilings, so buy for each room separately. A modest fan, flush to the ceiling if the ceiling is low, suits the small rooms. The tall front room will want a down rod and a broader blade sweep. Porch fans must carry a weather rating. Where the only light is the ceiling fixture, pick a fan with a built-in light, and lean toward a higher airflow number for a stuffy room.',
+        body: 'Upstairs bedrooms in the 1930s houses of Spring Grove Village can be tight, while the front rooms downstairs often have taller ceilings, so buy for each room separately rather than ordering one model for the whole house. A modest fan suits the small bedrooms, mounted flush to the ceiling where the ceiling is low. The tall front room is the opposite case and will want a down rod and a broader blade sweep to move air down to where people sit. Porch fans must carry a weather rating. In any room where the only light is the ceiling fixture, pick a fan with a built-in light, and lean toward a higher airflow number for a stuffy room.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Spring Grove Village',
@@ -35,12 +35,12 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Spring Grove Village',
-        body: 'In Spring Grove Village, drafty rooms in an older house lose their heat upward, so the ceiling stays warm while the floor is cold. In winter, reverse the blades with the switch on the housing and run the fan at its slowest. It draws cool air up and lets the warm air slide back down without blowing on anyone. The furnace gets a little help. A fan hung on a sound box is safe either way.',
+        body: 'In Spring Grove Village, drafty rooms in an older house lose their heat upward, so the ceiling stays warm while the floor is cold. A fan can push that heat back where you sit: in winter, reverse the blades with the switch on the housing and run the fan at its slowest. It draws cool air up and lets the warm air slide back down without blowing on anyone, which gives the furnace a little help. Whichever way it spins, a fan hung on a sound box is safe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Ceiling Fans',
     whyParagraph:
-      'Old houses mean old boxes, so our licensed electricians check the box and its wiring before hanging anything. Balancing-only jobs cost balancing only. A new fan is anchored, wired and balanced to code at an agreed price.',
+      'Old houses mean old boxes, so our licensed electricians check the box and its wiring before hanging anything. When a fan only needs balancing, you pay for balancing only, and a new fan is anchored, wired and balanced to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'What will a ceiling fan installation cost in Spring Grove Village?',

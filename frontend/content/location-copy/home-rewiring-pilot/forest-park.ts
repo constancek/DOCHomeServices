@@ -27,15 +27,15 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Forest Park',
-        body: 'New wiring gives a 1960s or 1970s house circuits for electric heat, laundry and a full kitchen at once, so outlets stop running hot. Replacing aluminum branch wire puts an end to terminals loosening and heating over time. Faulty wiring stands as a leading cause of house fires, and new insulation plus spare capacity brings that risk down. For a landlord, a unit wired to current code means a steadier system and stronger resale value. Owners also gain room for a modern heat pump, smart devices and new lighting without the panel straining.',
+        body: 'New wiring gives a 1960s or 1970s house circuits for electric heat, laundry and a full kitchen at once, so outlets stop running hot under the combined load. Where aluminum branch wire is replaced, the slow cycle of terminals loosening and heating over time comes to an end. Faulty wiring stands as a leading cause of house fires, and new insulation plus spare capacity brings that risk down. For a landlord, a unit wired to current code means a steadier system and stronger resale value, and any owner gains room for a modern heat pump, smart devices and new lighting without the panel straining.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Forest Park',
-        body: 'Our test results, not the year on the plat, decide how big the job is. Adding dedicated circuits to a kitchen, fixing a few failing runs or replacing ungrounded outlets with grounded ones is partial work. Where aluminum or worn original cable runs through most of the house, the whole-home price comes beside the partial, with breakers updated, circuits balanced and a panel upgrade if the current one can’t carry more. You choose. First, reset any tripped GFCI by a bath or garage, since it can cut other outlets. One dead receptacle usually means a bad receptacle.',
+        body: 'Our test results, not the year on the plat, decide how big the job is. Adding dedicated circuits to a kitchen, fixing a few failing runs or replacing ungrounded outlets with grounded ones is partial work. Where aluminum or worn original cable runs through most of the house, the whole-home price comes beside the partial, with breakers updated, circuits balanced and a panel upgrade if the current one can’t carry more, and you choose between them. Before you call, reset any tripped GFCI by a bath or garage, since it can cut other outlets, and keep in mind that one dead receptacle usually means a bad receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Forest Park',
-        body: 'Owners and tenants in Forest Park can normally keep living in place through the rewire. Rooms are done one after another, every outage gets announced ahead, and the written scope shows where we’ll open walls or ceilings. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for the city. We file for the permit and are there for the final.',
+        body: 'Owners and tenants in Forest Park can normally keep living in place through the rewire. Rooms are done one after another, every outage gets announced ahead, and the written scope shows where we’ll open walls or ceilings, so nobody is surprised by a hole in a room they’re using. For the city, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we file for the permit with them and are there for the final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Home Rewiring',

@@ -12,7 +12,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'Can older houses near Main Street in Walton take LED?',
-      a: 'Some are, and some need work first. A house from before 1960 may have filament-era dimmers, worn switches or fixtures with dry, cracked wire. We bring anything we touch to current code, fit dimmers rated for LED and price the wiring before starting. Warm diode bulbs look right in period fixtures.',
+      a: 'Some can as they are, and some need work first. A house from before 1960 may have filament-era dimmers, worn switches or fixtures with dry, cracked wire. We bring anything we touch to current code, fit dimmers rated for LED and price the wiring before starting. Once that’s done, warm diode bulbs look right in period fixtures.',
     },
     {
       q: 'Can a tenant in Walton get the lights changed to LED?',
@@ -31,11 +31,11 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Walton',
-        body: 'In Walton, switching to LED usually starts with a room that never had the right light for what happens in it, like a garage too gloomy for repairs or counters stuck in shadow. We study the space and how it’s used, choose fittings and spots for them, plan the connections, install, then check light levels and confirm code. A diode produces light at a semiconductor junction, not by heating a filament, so much less energy is wasted as heat and replacements come far less often. When one fitting goes dark, a new bulb and the breaker are the first things to try.',
+        body: 'In Walton, switching to LED usually starts with a room that never had the right light for what happens in it, like a garage too gloomy for repairs or counters stuck in shadow. We study the space and how it’s used, choose fittings and spots for them, plan the connections, install, then check light levels and confirm code. Those fittings are LED because a diode produces light at a semiconductor junction, not by heating a filament, so much less energy is wasted as heat and replacements come far less often. If one fitting goes dark later on, a new bulb and the breaker are the first things to try.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Walton',
-        body: 'For the post-2000 houses in Walton, wiring is mostly new runs. Strips under the cabinets need a feed and a switch, ceiling cans need cable above the drywall, and a busy garage may earn its own circuit. Near Main Street, the dimmer causes most trouble. Controls designed for filament bulbs expect a heavier draw, so diodes on them hum or shimmer, and a dimmer rated for LED is a quick swap. Tired fixtures, switches and cable are brought up to current code. Any permit the job needs, we pull, and the wiring price waits for your yes.',
+        body: 'For the post-2000 houses in Walton, LED work mostly means new runs. Strips under the cabinets need a feed and a switch, ceiling cans need cable above the drywall, and a busy garage may earn its own circuit. Near Main Street the trouble is different, and it is usually the dimmer. Controls designed for filament bulbs expect a heavier draw, so diodes on them hum or shimmer, and a dimmer rated for LED is a quick swap. Tired fixtures, switches and cable are brought up to current code. Any permit the job needs, we pull, and the wiring price waits for your yes.',
       },
       {
         title: 'LED Color Temperature by Room in Walton',
@@ -48,7 +48,7 @@ export const walton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED installation cost for a house in Walton?',
-        a: 'Lamps and fittings are inexpensive now, so the quote covers mostly labour and wiring, meaning cans, cabinet strips, new circuits and dimmers due for replacement. You’ll have one flat number before work, shaped by how many fixtures, how involved the install is and the style of lighting. Qualifying homeowners can finance.',
+        a: 'Lamps and fittings are inexpensive now, so the quote covers mostly labor and wiring, meaning cans, cabinet strips, new circuits and dimmers due for replacement. You’ll have one flat number before work, shaped by how many fixtures, how involved the install is and the style of lighting, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do diode bulbs hum on the dimmers in an older house?',

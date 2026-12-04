@@ -12,7 +12,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'Why might a house near the edge of Pleasant Ridge need a different permit?',
-      a: 'Because the borders are close. Addresses near them may fall in Norwood, Golf Manor, Amberley Village or Columbia Township, each with its own permit office. We confirm the jurisdiction for your address and pull the permit in the right place, so you don’t have to sort it out.',
+      a: 'Because Pleasant Ridge sits close to several borders, an address near the edge may actually fall in Norwood, Golf Manor, Amberley Village or Columbia Township, and each of those has its own permit office. We confirm the jurisdiction for your address before filing and pull the permit in the right place, so you don’t have to sort it out.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'How long does an EV charger install take in Pleasant Ridge?',
-        a: 'Most homes take several hours. A new panel or service upgrade pushes that out, and the timeline comes before we start, so you know when the lights go off and when the charger should be live.',
+        a: 'Most homes take several hours. A new panel or service upgrade pushes that out, and either way you get the timeline before we start, so you know when the lights go off and when the charger should be live.',
       },
       {
         q: 'Is installing a Level 2 charger a do-it-yourself job in Pleasant Ridge?',

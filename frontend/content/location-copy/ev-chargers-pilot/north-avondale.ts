@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'North Avondale’s housing is old by any measure. Census figures put nearly two-thirds of it before 1940, and a big Queen Anne or Shingle-style house from that era may still draw on a service someone sized before anyone owned a clothes dryer. Fewer than half the homes stand alone, the rest being two-families and apartment blocks, so parking and ownership shape the answer. Our electricians total the load before quoting, admit it when the slow cord suffices, and fix the cost before work.',
+    'North Avondale’s housing is old by any measure. Census figures put nearly two-thirds of it before 1940, and a big Queen Anne or Shingle-style house from that era may still draw on a service someone sized before anyone owned a clothes dryer. Fewer than half the homes stand alone, the rest being two-families and apartment blocks, so parking and ownership shape the answer as much as the wiring does. Our electricians total the load before quoting, admit it when the slow cord suffices, and fix the cost before work.',
   commonIntro:
     'Big prewar houses, two-families and apartment blocks are behind most charger questions put to us in North Avondale.',
   localFaqs: [

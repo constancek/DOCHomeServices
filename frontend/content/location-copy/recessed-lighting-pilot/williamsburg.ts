@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'In Williamsburg, a request for recessed lights in an older house usually means plaster. The village was founded in 1796, and Census figures show more than a quarter of its homes went up in 1939 or earlier, against a median of 1961. So a block off Main Street can pair a lath-and-plaster house, planned around one ceiling light, with a 1960s ranch that has an open attic. Upstairs rooms in the old houses leave little headroom above. We chalk every opening and fix the cost first.',
+    'In Williamsburg, a request for recessed lights in an older house usually means plaster. The village was founded in 1796, and Census figures show more than a quarter of its homes went up in 1939 or earlier, against a median of 1961. So a block off Main Street can pair a lath-and-plaster house, planned around one ceiling light, with a 1960s ranch that has an open attic. Upstairs rooms in the old houses leave little headroom above the ceiling, so we chalk every opening and fix the cost first.',
   commonIntro:
     'Old plaster houses near the center, ranches and newer homes at the edges of the village all ask for something a little different.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Williamsburg from a landlord. Who arranges recessed lights?',
-      a: 'The landlord does, since the work opens the ceiling, and the owner books it with us. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for keeping the electrical fixtures they provide good and safe. We handle wiring, not rental agreements. Replacing a burned-out bulb is still up to you.',
+      a: 'The landlord does, since the work opens the ceiling, and the owner books it with us. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for keeping the electrical fixtures they provide good and safe, and that covers cans cut into the ceiling of a rented house in Williamsburg. We handle wiring, not rental agreements. Day-to-day upkeep is a different matter, and replacing a burned-out bulb is still up to you.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Williamsburg',
-        body: 'Old village houses were wired for one light in the middle of each room, so the corners fade and you cast a shadow onto the counter you’re working at. Placing cans with care fixes that. Too sparse and pools of dark sit between them; too dense and the room looks bleached. The goal is light on the stove, the reading chair and the stairs. We study the room and what’s above it, map each opening, pick a housing that suits plaster or drywall, wire and hang the lights, then test them. We tell you how many fixtures will balance the room, and mark it all before cutting.',
+        body: 'Old village houses were wired for one light in the middle of each room, so the corners fade and you cast a shadow onto the counter you’re working at. Placing cans with care fixes that, as long as the spacing is right: too sparse and pools of dark sit between them, too dense and the room looks bleached. The goal is light on the stove, the reading chair and the stairs. We study the room and what’s above it, tell you how many fixtures will balance it and mark each opening before cutting, then pick a housing that suits plaster or drywall, wire and hang the lights, and test them.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Williamsburg',
-        body: 'Most of the job happens out of sight. Where insulation fills the attic, we use housings that may sit buried in it. A ceiling meant to slow a fire gets a worked-out approach before anyone opens it. Under the upper floor of an old house, the cavity can be shallow, which narrows the housing choices. New cans generally need a fresh circuit, or at minimum a count of what the old one already powers, and we guard the original wiring we find. Bare joists in a remodel beat cutting finished plaster. We pull the permit where one is needed.',
+        body: 'Most of the job happens out of sight, above the ceiling. Where insulation fills the attic, we use housings that may sit buried in it, and a ceiling meant to slow a fire gets a worked-out approach before anyone opens it. Under the upper floor of an old house, the cavity can be shallow, which narrows the housing choices. Power needs planning too, because new cans generally need a fresh circuit, or at minimum a count of what the old one already powers, and we guard the original wiring we find. Bare joists in a remodel beat cutting finished plaster, so that is the easier moment to add cans. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Williamsburg',
-        body: 'In an old village kitchen, LED cans over the counters replace the lone fixture that left you chopping in your own shadow. A ranch den lights evenly without a lamp in every corner. Bathrooms get a damp-listed trim. Stairways and halls get light where feet land. The LEDs go years between changes and draw less power than the bulbs these houses were first wired for.',
+        body: 'In an old village kitchen, LED cans over the counters replace the lone fixture that left you chopping in your own shadow, and in a ranch den they light the room evenly without a lamp in every corner. Bathrooms get a damp-listed trim, and stairways and halls get light where feet land. In every room, the LEDs go years between changes and draw less power than the bulbs these houses were first wired for.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Recessed Lighting',

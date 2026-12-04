@@ -4,7 +4,7 @@ export const pendleton: LocationServiceCopy = {
   localParagraph:
     'Pendleton is a small pocket of Italianate town homes and old tenement buildings east of Over-the-Rhine, and Census figures date four of every five units to 1939 or earlier. Those rooms got a ceiling light and maybe one receptacle, so cords snake along the trim and a few ungrounded devices hang on. The newer condos, mostly built since 2010, ask for USB and GFCI updates instead. We check the device, the circuit and the panel, point out when a reset fixed it, and price it first.',
   emergencyParagraph:
-    'If a receptacle or switch turns hot, chars, sparks, smokes or smells like burning, or a plate shocks you, a plug melts or a breaker trips the moment it’s reset, call us. Most calls get a same-day visit, weekends too. Turn the circuit off only if you’re dry. Smoke or flame means get out and dial 911.',
+    'Call us if a receptacle or switch turns hot, chars, sparks, smokes or smells like burning, or if a plate shocks you, a plug melts or a breaker trips the moment it’s reset. While you wait, turn the circuit off only if you’re dry, and if there’s smoke or flame, get out and dial 911 instead. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'Behind the brick fronts of Pendleton, these four keep turning up:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Pendleton',
-        body: 'What a GFCI does is simple to say. It counts current leaving through the hot side and current returning through the neutral, and if those totals drift apart, the difference is going somewhere, perhaps through you, so it opens the circuit fast. It never senses water. Water is merely the commonest reason current wanders. Code expects GFCIs in kitchens, bathrooms, garages, basements and outdoors, and town homes in Pendleton that were last rewired decades ago often lack them at the sink or in the cellar. In the newer condos, owners like USB receptacles by the bed and the desk for phones and tablets.',
+        body: 'What a GFCI does is simple to say. It counts current leaving through the hot side and current returning through the neutral, and if those totals drift apart, the difference is going somewhere, perhaps through you, so it opens the circuit fast. It never senses water at all; water is merely the commonest reason current wanders. Code expects GFCIs in kitchens, bathrooms, garages, basements and outdoors, and town homes in Pendleton that were last rewired decades ago often lack them at the sink or in the cellar. The newer condos bring different requests, where owners like USB receptacles by the bed and the desk for phones and tablets.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Pendleton',
-        body: 'Try a few things before paying for a visit. Look for a GFCI in a bathroom, a cellar, a garage or outdoors, and push its reset, because one GFCI can supply outlets elsewhere in the unit. Open the breaker panel and look for anything tripped. Flip each wall switch in the room, since some receptacles are switched. If power returns, you don’t need us. A USB receptacle or smart switch is a convenience rather than a repair. Heat, buzzing, scorch marks, sparking, or a breaker that trips again after a reset need a licensed electrician, and in a rental the landlord arranges it.',
+        body: 'Try a few things before paying for a visit. Look for a GFCI in a bathroom, a cellar, a garage or outdoors, and push its reset, because one GFCI can supply outlets elsewhere in the unit. If that doesn’t bring the power back, open the breaker panel and look for anything tripped. Then flip each wall switch in the room, since some receptacles are switched and only look dead. If power returns, you don’t need us. Upgrades are a separate question, because a USB receptacle or smart switch is a convenience rather than a repair. Heat, buzzing, scorch marks, sparking, or a breaker that trips again after a reset point to a real fault and need a licensed electrician, and in a rental the landlord arranges it.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Pendleton',
-        body: 'Every outlet addition begins with a test of the panel and the cable feeding it. In a building this old, if the panel can’t take more or the wiring is too worn to extend, we say so and quote that work beside the outlet job, via Electrical Panel Replacement or Home Rewiring. The owner decides. Work meets code, with IBI inspecting for the city when a permit is required.',
+        body: 'Every outlet addition begins with a test of the panel and the cable feeding it, because a new outlet is only as sound as what supplies it. In a building this old, if the panel can’t take more or the wiring is too worn to extend, we say so and quote that work beside the outlet job, through Electrical Panel Replacement or Home Rewiring, and the owner decides. All of it meets code, with IBI inspecting for the city when a permit is required.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Choose Us for Switches and Outlets',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Bethel was platted back in 1798, and its housing runs from that old village grid to apartment blocks of a few units each. Census figures put the median at 1958, with 26.6% from before 1940, and renters live in 51.7% of homes. The oldest places went up long before ductwork, so cooling an upstairs means a wall-hung head fed through one small bore in the siding. In a rented unit, the owner signs. We name our figure before drilling, and we’ll steer you off ductless when it’s wrong.',
+    'Bethel was platted back in 1798, and its housing runs from that old village grid to apartment blocks of a few units each. Census figures put the median at 1958, with 26.6% from before 1940, and renters live in 51.7% of homes. The oldest places went up long before ductwork, so cooling an upstairs means a wall-hung head fed through one small bore in the siding, and in a rented unit the owner is the one who signs off on it. We name our figure before drilling, and we’ll steer you off ductless when it’s wrong.',
   commonIntro:
     'Around the village grid and the small apartment blocks of Bethel, here is what usually has someone phoning us about ductless cooling:',
   localFaqs: [
@@ -31,20 +31,20 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Bethel',
-        body: 'A lone bedroom pairs with its own condenser. Three bedrooms upstairs can hang off a shared condenser, each head with its own remote. Every room is load-figured separately against Cincinnati summers, because a head bigger than the room needs reaches its setting, stops, and leaves the air muggy. Indoors we hang heads up near the ceiling where drapes stay clear. Outside, the condenser rides a bracket or a leveled pad. Copper and a drain line exit through a small bore and hide under a cover. A breaker of its own powers each system, and Clermont County gets the permit filing.',
+        body: 'A lone bedroom pairs with its own condenser, while three bedrooms upstairs can hang off a shared condenser, each head with its own remote. Every room is load-figured separately against Cincinnati summers, because a head bigger than the room needs reaches its setting, stops, and leaves the air muggy. Indoors we hang heads up near the ceiling where drapes stay clear, and outside the condenser rides a bracket or a leveled pad. Between the two, copper and a drain line exit through a small bore and hide under a cover. A breaker of its own powers each system, and Clermont County gets the permit filing.',
       },
       {
         title: 'Financing a Mini-Split in Bethel',
-        body: 'If you’d rather pay over time in Bethel, you can apply for financing on a new ductless setup. Lending decisions arrive at once, and retiring the balance ahead of schedule brings no fee. Since you accept our fixed figure ahead of any drilling, what you borrow is exactly that figure. Someone with half a dozen apartments can fold every unit into one financed project.',
+        body: 'If you’d rather pay over time in Bethel, you can apply for financing on a new ductless setup. Lending decisions arrive at once, and retiring the balance ahead of schedule brings no fee. Since you accept our fixed figure ahead of any drilling, what you borrow is exactly that figure. Someone with half a dozen apartments can fold every unit into one financed project rather than handling each separately.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Room-by-room sizing comes before any quote, and our crews plan around tenants who are home during the job. Each tech is licensed and insured and has cleared background and drug screening. A family company since 1993.',
+      'Room-by-room sizing comes before any quote, and our crews plan around tenants who are home during the job. Each tech is licensed and insured and has cleared background and drug screening, and we have been a family company since 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Bethel?',
-        a: 'There’s no single answer until we’ve walked through. After that, you receive a fixed figure and approve it before anyone starts. Extra heads, a shared condenser, longer copper runs, breaker or panel changes and the mounting spot outside push it up or down. Financing can spread it out.',
+        a: 'There’s no single answer until we’ve walked through, because several things push the price up or down: extra heads, a shared condenser, longer copper runs, breaker or panel changes and the mounting spot outside. After the walkthrough you receive a fixed figure and approve it before anyone starts, and financing can spread it out.',
       },
       {
         q: 'How long will a mini-split install take in Bethel?',

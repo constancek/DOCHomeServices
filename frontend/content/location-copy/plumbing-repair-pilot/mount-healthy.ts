@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'In Mount Healthy, a city that began in 1817 as Mount Pleasant, plumbing repair reaches from pre-war houses to apartment complexes. Census figures put the median build year at 1956, and nearly three in ten homes predate 1940, so one call may be a worn-out toilet in a century-old house and the next a leaking stop in a complex. Half the homes are rented, so landlords and owners book, and tenants should report problems first. We find the cause and agree one fixed price before any work.',
   emergencyParagraph:
-    'If a supply line splits or a toilet spills over in Mount Healthy, water reaches the room below fast, and each hour means more drywall to replace. Shut the main and lend older relatives an arm. After October 25, the usual first freeze per the National Weather Service, outside-wall pipes can freeze. Most repairs are same-day, weekends included.',
+    'If a supply line splits or a toilet spills over in Mount Healthy, water reaches the room below fast, and each hour means more drywall to replace. Shut the main, and lend older relatives an arm across the wet floor. Cold weather brings a second risk: after October 25, the usual first freeze per the National Weather Service, pipes in outside walls can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'Across the older houses and rental units of Mount Healthy, landlords and owners call us about these most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Healthy',
-        body: 'When a single tap loses its push, unscrew the aerator and rinse the grit out first. Weak flow throughout an older house in Mount Healthy means the line supplying it is failing. A kitchen sink that backs up again within days has buildup in the trap or a blockage further along, and we find which. Landlords can also book preventive rounds that catch worn stops before a tenant calls.',
+        body: 'When a single tap loses its push, unscrew the aerator and rinse the grit out first, because that one fitting is usually the cause. Weak flow throughout an older house in Mount Healthy is different: it means the line supplying the whole house is failing. A kitchen sink that backs up again within days has buildup in the trap or a blockage further along, and we find which. Landlords can also book preventive rounds that catch worn stops before a tenant calls.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing repairs do you take on in Mount Healthy?',
-        a: 'A toilet that runs or rocks, a dripping tap, a tub or shower valve that quit, a slow kitchen drain, sagging or uneven pressure, a leak behind drywall, or a washer or dishwasher to connect. Landlords can line up several units in one trip. Sewer lines, burst pipes and repiping are booked as separate services.',
+        a: 'We take on a toilet that runs or rocks, a dripping tap, a tub or shower valve that quit, a slow kitchen drain, sagging or uneven pressure, a leak behind drywall, or a washer or dishwasher to connect. Landlords can line up several units in one trip. Sewer lines, burst pipes and repiping are booked as separate services.',
       },
       {
         q: 'How do you price a plumbing repair in Mount Healthy?',

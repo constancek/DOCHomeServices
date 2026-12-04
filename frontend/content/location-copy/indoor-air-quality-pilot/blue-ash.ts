@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Blue Ash',
-        body: 'Ohio Valley summers turn sticky and winters bone dry once the furnace runs, and in Blue Ash, a tightly built house feels both extremes. In summer a dehumidifier on the system does the drying, upstairs and in a lower level. When the heat is on, a humidifier on the same system adds moisture back. A whole-house air cleaner at the return catches dander, germs and lingering smells across every ducted room.',
+        body: 'Ohio Valley summers turn sticky and winters bone dry once the furnace runs, and in Blue Ash, a tightly built house feels both extremes. The fix works through the system you already have. In summer a dehumidifier on the system does the drying, upstairs and in a lower level, and when the heat is on, a humidifier on the same system adds moisture back. Alongside both, a whole-house air cleaner at the return catches dander, germs and lingering smells across every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'How often should the furnace filter be changed in Blue Ash?',
-        a: 'Whenever it looks loaded. Pets in the house and long runs of heat in January or cooling in July bring that day sooner. Slide it out under a light, and a gray, clogged sheet is due. During the visit we’ll point out where yours lives.',
+        a: 'Whenever it looks loaded, which comes sooner with pets in the house and long runs of heat in January or cooling in July. Slide it out under a light, and if you see a gray, clogged sheet, it’s due. During the visit we’ll point out where yours lives so checking it is easy.',
       },
     ],
   },

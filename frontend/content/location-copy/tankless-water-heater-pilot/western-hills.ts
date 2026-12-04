@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills crosses three jurisdictions, west side Cincinnati, Cheviot and Green Township, and two ZIPs, 45211 and 45238. By Census count the typical house went up around 1958 to 1962, so expect a postwar basement with the old tank near the furnace. A tankless swap there tends to mean upsizing the gas pipe from the meter and cutting a fresh wall vent, because that furnace flue can’t be shared. The pre-war streets near Cheviot bring narrower stairs. Your quote is fixed before anyone cuts pipe.',
+    'Western Hills crosses three jurisdictions, west side Cincinnati, Cheviot and Green Township, and two ZIPs, 45211 and 45238. By Census count the typical house went up around 1958 to 1962, so expect a postwar basement with the old tank near the furnace. A tankless swap there tends to mean upsizing the gas pipe from the meter and cutting a fresh wall vent, because that furnace flue can’t be shared. The pre-war streets near Cheviot add narrower stairs to carry everything down. Whichever part you live in, your quote is fixed before anyone cuts pipe.',
   emergencyParagraph:
-    'A dripping wall unit on the west side: cold inlet shut, then gas valve or breaker. Any gas smell sends everyone outside without touching a switch or flame, and the gas company is dialed from the yard. Carbon monoxide alarm: people out first. Babies, older parents and sick family can’t wait; we’re usually there the day you call, weekends included.',
+    'If a wall unit on the west side starts dripping, shut the cold inlet, then the gas valve or breaker. Any gas smell sends everyone outside without touching a switch or flame, and the gas company is dialed from the yard. When a carbon monoxide alarm sounds, people go out first. Babies, older parents and sick family can’t wait long without hot water, so we’re usually there the day you call, weekends included.',
   commonIntro:
     'Glenway, Cheviot or Green Township, the calls we get from Western Hills tend to be these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Western Hills',
-        body: 'A tankless heater fires only when hot water is drawn, so a third shower in a row doesn’t find the supply drained, and the box hangs on a wall with the basement floor left clear. Two questions settle it in a postwar house here: how many taps, showers and machines your family runs together, and how far the meter sits from where the unit would hang. We can finance it; approval brings an instant credit answer, and early payoff costs nothing extra. Two people with a healthy tank should stay put.',
+        body: 'A tankless heater fires only when hot water is drawn, so a third shower in a row doesn’t find the supply drained, and the box hangs on a wall with the basement floor left clear. Two questions settle whether it suits a postwar house here: how many taps, showers and machines your family runs together, and how far the meter sits from where the unit would hang. Two people with a healthy tank should stay put. For households where it fits, we can finance it; approval brings an instant credit answer, and early payoff costs nothing extra.',
       },
       {
         title: 'Tankless Water Heater Repair in Western Hills, and When You Don’t Need It',
-        body: 'Check that the gas handle by the unit is open and its circuit is on; even gas models need electricity, so a tripped GFCI or a power cut leaves them silent. The intake screen collects grit and rinses clean in a minute. Open the faucet properly, since a dribble may not register, and expect a short cold gap between back-to-back showers. Book us for codes that return after resetting, water drifting tepid, a heater dropping out mid-shower, failed ignition, scale or a weep at the fittings. Repair or replacement is judged on that unit; you see both prices.',
+        body: 'Before calling, check that the gas handle by the unit is open and its circuit is on; even gas models need electricity, so a tripped GFCI or a power cut leaves them silent. The intake screen collects grit too, and it rinses clean in a minute. Open the faucet properly, since a dribble may not register with the heater, and expect a short cold gap between back-to-back showers. If those checks don’t settle it, book us for codes that return after resetting, water drifting tepid, a heater dropping out mid-shower, failed ignition, scale or a weep at the fittings. Repair or replacement is judged on that unit alone, and you see both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Western Hills',
@@ -46,7 +46,7 @@ export const westernHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Western Hills?',
-        a: 'You’ll see one flat figure before we start. What moves it: gas or electric, any upgrade to the gas pipe, vent or panel, and the mounting spot. Hanging it near the meter on a basement wall usually costs less than a spot at the far end of the house.',
+        a: 'You’ll see one flat figure before we start. It moves with the fuel, gas or electric, with any upgrade to the gas pipe, vent or panel, and with the mounting spot. Hanging it near the meter on a basement wall usually costs less than a spot at the far end of the house, because the gas and vent runs stay short.',
       },
       {
         q: 'Is a tankless water heater right for my house in Western Hills?',
@@ -54,7 +54,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless water heater need maintenance?',
-        a: 'It does: one descale a year stops mineral crust building in the heat exchanger. Handy owners can unscrew and rinse the inlet screen in between. Pumping cleaner through the isolation valves and anything touching gas is our end of it.',
+        a: 'It does: one descale a year stops mineral crust building in the heat exchanger. Between those visits, handy owners can unscrew and rinse the inlet screen themselves, while pumping cleaner through the isolation valves and anything touching gas stays our end of it.',
       },
     ],
   },

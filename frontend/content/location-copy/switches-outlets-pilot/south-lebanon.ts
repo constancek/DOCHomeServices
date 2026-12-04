@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'South Lebanon is mostly new construction. Census figures give a median build year of 2007, so the wiring behind most walls is modern and grounded. Owners mostly want more of it, such as kitchen USB ports, protection for a self-finished basement or a line to the garage bench. The older streets near the river hold houses built when a room had one or two receptacles. We meter the outlet, its circuit and the panel, confess when a reset was the cure, and quote before starting.',
+    'South Lebanon is mostly new construction. Census figures give a median build year of 2007, so the wiring behind most walls is modern and grounded, and owners mostly want more of it, such as kitchen USB ports, protection for a self-finished basement or a line to the garage bench. The exception is the older streets near the river, which hold houses built when a room had one or two receptacles. Either way, we meter the outlet, its circuit and the panel, confess when a reset was the cure, and quote before starting.',
   emergencyParagraph:
     'A receptacle or switch that’s scorching, smoking, spitting sparks, hot or smelling burnt gets a same-day trip on most calls, Saturdays and Sundays included. Treat a shock, a welded plug or a breaker that won’t reset the same way. Shut it off at the panel only if you’re dry. If there’s smoke or flame, go outside and dial 911.',
   commonIntro:
@@ -29,7 +29,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in South Lebanon',
-        body: 'Ground-fault protection is required by code outside and in garages, basements, bathrooms and kitchens. In a house built since 2000, our GFCI work in South Lebanon tends to be about the later additions, such as a basement finished on weekends, a wet bar or a receptacle on the patio. The device keeps the hot and neutral currents in balance, and if a sliver of current slips out, maybe through someone holding a frayed cord, it opens the circuit almost instantly. It can’t detect water; water just tends to start the leak. USB ports by the island or a nightstand make charging tidier.',
+        body: 'Ground-fault protection is required by code outside and in garages, basements, bathrooms and kitchens. In a house built since 2000, our GFCI work in South Lebanon tends to be about the later additions, such as a basement finished on weekends, a wet bar or a receptacle on the patio. The device keeps the hot and neutral currents in balance, and if a sliver of current slips out, maybe through someone holding a frayed cord, it opens the circuit almost instantly. It can’t detect water; water just tends to start the leak. While we’re working on receptacles, USB ports by the island or a nightstand are an easy addition that makes charging tidier.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in South Lebanon',

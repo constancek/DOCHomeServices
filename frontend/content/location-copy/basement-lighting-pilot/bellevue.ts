@@ -8,7 +8,7 @@ export const bellevue: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My cellar in Bellevue has a low ceiling with pipes and beams. What lighting fits?',
-      a: 'Flush LED discs and shallow cans, set between beams and around drain lines. Nothing dangles to catch a forehead, and every bay gets its own pool of light, so shadows fade. We map placement around whatever runs overhead and give a figure before mounting anything.',
+      a: 'Flush LED discs and shallow cans fit best, set between beams and around drain lines. Nothing dangles to catch a forehead, and every bay gets its own pool of light, so shadows fade. We map placement around whatever runs overhead and give a figure before mounting anything.',
     },
     {
       q: 'Who issues electrical permits for basement lighting in Bellevue?',
@@ -31,15 +31,15 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Bellevue',
-        body: 'Around Bellevue, low cellars benefit most from flush fixtures. Cans recessed between beams leave headroom untouched and throw light broadly, with no bulky globe in the path. Where joists remain bare, slender LED fixtures screw right on. LED keeps output constant, runs cheaper than incandescent bulbs and barely warms a closed cellar. Before calling, swap in a new bulb, test the switch and breaker, and reset any tripped GFCI. Our visit starts from how you use the space, then covers placement, wiring, mounting and testing every fixture to code.',
+        body: 'Around Bellevue, low cellars benefit most from flush fixtures: cans recessed between beams leave headroom untouched and throw light broadly, with no bulky globe in the path. Where joists remain bare, slender LED fixtures screw right on. LED keeps output constant, runs cheaper than incandescent bulbs and barely warms a closed cellar. If an existing fixture goes dark, swap in a new bulb, test the switch and breaker, and reset any tripped GFCI before calling. When we come out, the visit starts from how you use the space, then covers placement, wiring, mounting and testing every fixture to code.',
       },
       {
         title: 'Basement Lighting Layouts in Bellevue',
-        body: 'In Bellevue, cellars mostly hold washers, storage and furnaces, with the occasional office or workshop squeezed into one end. So the layout simply follows those uses. Bright light covers the stairs and the path to the washer, LED tape runs along storage shelving, and a focused lamp sits over any desk or bench. Where part of a cellar has been finished, cans across that ceiling make it feel like a real room. Bare joists wire faster than drywall, and most installs are done within a day.',
+        body: 'In Bellevue, cellars mostly hold washers, storage and furnaces, with the occasional office or workshop squeezed into one end, and the lighting layout simply follows those uses. Bright light covers the stairs and the path to the washer, LED tape runs along storage shelving, and a focused lamp sits over any desk or bench. Where part of a cellar has been finished, cans across that ceiling make it feel like a real room. Timing depends mostly on the ceiling, since bare joists wire faster than drywall, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Bellevue',
-        body: 'Cellar walls under houses this old often draw moisture, so fixtures there carry a damp listing, and GFCI goes on the circuit when needed. Original basement wiring frequently shares one line with the furnace or laundry, and extra fixtures can overload it. We open the panel, add a run where the load requires and explain that added cost before starting.',
+        body: 'Cellar walls under houses this old often draw moisture, so fixtures there carry a damp listing, and GFCI goes on the circuit when needed. The wiring is the other concern: original basement wiring frequently shares one line with the furnace or laundry, and extra fixtures can overload it. So we open the panel, add a run where the load requires, and explain that added cost before starting.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'How long does a basement lighting install take in Bellevue?',
-        a: 'Most installs are done within a day. Bare joists in an unfinished cellar wire fastest. Drywall we must work above or open adds time, as do extra fixtures. Beams and drain lines take careful planning yet rarely add much.',
+        a: 'Most installs are done within a day. Bare joists in an unfinished cellar wire fastest, while drywall we must work above or open adds time, as do extra fixtures. Beams and drain lines take careful planning, yet they rarely add much to the day.',
       },
       {
         q: 'Will better basement lighting raise the value of my house in Bellevue?',

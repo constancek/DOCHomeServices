@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'In Terrace Park, step one is learning where your pipe ends up. Parts of the village still rely on drywells or septic systems instead of the public sewer. Census figures put the median home at 1954, with a quarter built before 1940, so a house here is likelier to have a clay or cast-iron lateral that rootlets and age have worked on. Nearly every home is a detached house occupied by its owner. We film the line, and you approve the quoted figure before any digging.',
+    'In Terrace Park, step one is learning where your pipe ends up, because parts of the village still rely on drywells or septic systems instead of the public sewer. Nearly every home is a detached house occupied by its owner, and Census figures put the median at 1954, with a quarter built before 1940, so a house here is likelier to have a clay or cast-iron lateral that rootlets and age have worked on. We film the line to see where it runs and what shape it’s in, and you approve the quoted figure before any digging.',
   emergencyParagraph:
-    'In Terrace Park, a failed lateral can send sewage up into the basement. Keep young kids and anybody with a suppressed immune system away, and stop using water until the pipe has been checked. A plumber can usually be there the same day, weekend or weekday.',
+    'In Terrace Park, a failed lateral can send sewage up into the basement, and what comes up carries germs. Keep young kids and anybody with a suppressed immune system away, and stop using water until the pipe has been checked so nothing more backs up. A plumber can usually be there the same day, weekend or weekday.',
   commonIntro:
     'On older laterals in Terrace Park, damage usually surfaces in one of these four ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Terrace Park',
-        body: 'Owners of houses from the Fifties or earlier do well to have the lateral filmed every couple of years, and buyers here should do it before signing. A backup that comes back twice earns a look too. Most clay laterals give 50 to 60 years of service and cast iron 50 to 75 years, which an original pipe in Terrace Park has usually passed. Cleanouts in between keep fat and soap off the pipe walls.',
+        body: 'Most clay laterals give 50 to 60 years of service and cast iron 50 to 75 years, which an original pipe in Terrace Park has usually passed. Owners of houses from the Fifties or earlier do well to have the lateral filmed every couple of years, buyers here should do it before signing, and a backup that comes back twice earns a look too. Cleanouts in between keep fat and soap off the pipe walls.',
       },
     ],
     whyTitle: 'Why Households in Terrace Park Choose Us for Sewer Repair',

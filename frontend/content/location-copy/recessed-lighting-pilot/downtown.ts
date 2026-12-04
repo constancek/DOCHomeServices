@@ -27,7 +27,7 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Downtown Cincinnati',
-        body: 'Many units here run deep from the windows, so the inner rooms go dark early in the evening. Before planning anything, try a new bulb and check the switch, your unit’s breaker and whether the dimmer is LED-compatible. When a room is still dim, we note where you cook, work and walk and send light there. Cans set too far apart leave shadowed stretches; too many bleach the space. We review the room and ceiling, map the placement and recommend a fixture count for owners to sign off.',
+        body: 'Many units here run deep from the windows, so the inner rooms go dark early in the evening. Before planning anything, try a new bulb and check the switch, your unit’s breaker and whether the dimmer is LED-compatible. When a room is still dim after that, we note where you cook, work and walk and send light there. Spacing is the balancing act, since cans set too far apart leave shadowed stretches and too many bleach the space. We review the room and ceiling, map the placement and recommend a fixture count for owners to sign off.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Downtown Cincinnati',
@@ -35,7 +35,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Downtown Cincinnati',
-        body: 'In a condo kitchen, LED downlights over the counters make cooking easier and the room look current. Bathrooms take damp-rated cans. A long interior hallway gets even light end to end. In a rental, LED means fewer bulb changes between tenants and less power for whoever pays the bill. Accent trims can wash an art wall, a brick wall or open shelving.',
+        body: 'In a condo kitchen, LED downlights over the counters make cooking easier and the room look current, and bathrooms take damp-rated cans for the same clean look. A long interior hallway gets even light from end to end instead of one bright spot. For rentals, LED means fewer bulb changes between tenants and less power for whoever pays the bill. Accent trims can also wash an art wall, a brick wall or open shelving.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Downtown Cincinnati Choose Us for Recessed Lighting',

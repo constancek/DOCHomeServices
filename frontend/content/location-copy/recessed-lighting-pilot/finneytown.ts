@@ -31,7 +31,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Finneytown',
-        body: 'A 1950s room with a single light in the center puts the sofa, the stove and the reading corner in partial shade. If an existing fixture flickers, a fresh bulb, the wall switch, the breaker and an LED-compatible dimmer are worth checking. For new downlights we study the room and the joists, then position every can over the places you actually stand or sit. Space them wide and dim bands open up between pools of light; pack them in and the room glares. Housing choice, wiring, mounting and a brightness test follow, and we’ll name the number of fixtures we’d use and why.',
+        body: 'A 1950s room with a single light in the center puts the sofa, the stove and the reading corner in partial shade. If that existing fixture also flickers, a fresh bulb, the wall switch, the breaker and an LED-compatible dimmer are worth checking first. For new downlights we study the room and the joists, then position every can over the places you actually stand or sit. Getting the spacing right is a balance, because cans set wide open dim bands between pools of light and cans packed in make the room glare. Housing choice, wiring, mounting and a brightness test follow, and we’ll name the number of fixtures we’d use and why.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Finneytown',
@@ -39,7 +39,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Finneytown',
-        body: 'In Finneytown, a finished basement takes LED downlights well because nothing hangs below a low ceiling. Kitchen cans lighting the counter front mean you’re no longer cooking in your own shadow. The bathroom gets a damp-rated fixture, and the hall between bedrooms is lit from end to end. LEDs go many years without a bulb change and use less electricity than the old incandescents.',
+        body: 'In Finneytown, a finished basement takes LED downlights well because nothing hangs below a low ceiling. Upstairs, kitchen cans lighting the counter front mean you’re no longer cooking in your own shadow, the bathroom gets a damp-rated fixture, and the hall between bedrooms is lit from end to end. In every one of those rooms, LEDs go many years without a bulb change and use less electricity than the old incandescents.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Recessed Lighting',

@@ -12,7 +12,7 @@ export const forestPark: LocationServiceCopy = {
     },
     {
       q: 'Who pays to repair broken lights in a rental in Forest Park?',
-      a: 'The owner. Ohio’s ORC 5321.04 (A)(4) leaves a landlord on the hook for keeping the electrical fixtures that came with the apartment in good and safe working order, so a tenant should flag a dead or flickering light by letter or email. Leases sit outside our trade. Forest Park also runs a rental registration program.',
+      a: 'The owner pays. Ohio’s ORC 5321.04 (A)(4) leaves a landlord on the hook for keeping the electrical fixtures that came with the apartment in good and safe working order, so a tenant should flag a dead or flickering light by letter or email. Forest Park also runs a rental registration program for landlords in the city, though leases themselves sit outside our trade.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Forest Park',
-        body: 'Forest Park has a lot of rooms still lit the way the original builder left them, and we relight them by job. Over a kitchen counter that means strong task light, from recessed lights or a fixture right above the cutting area. A living room calls for two layers, a quiet ambient light plus accent light that draws the eye to a wall, a bookshelf or a fireplace. Basements and garages want light that fills every corner. Bedrooms and baths get matching fixtures. For apartment owners, we lay out units and corridors so tenants see where they’re walking. When a light dies, swap its bulb and try the breaker.',
+        body: 'Forest Park has a lot of rooms still lit the way the original builder left them, and we relight them by job. Over a kitchen counter that means strong task light, from recessed lights or a fixture right above the cutting area. A living room calls for two layers, a quiet ambient light plus accent light that draws the eye to a wall, a bookshelf or a fireplace. Basements and garages want light that fills every corner, while bedrooms and baths get matching fixtures. For apartment owners, we lay out units and corridors so tenants see where they’re walking. If one of those lights dies later, swap its bulb and try the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Forest Park',
@@ -35,7 +35,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Forest Park',
-        body: 'Across Forest Park, a fair share of houses and apartment blocks still screw yesterday’s bulbs into yesterday’s fixtures. Moving to LED fixtures shrinks the electricity used and stretches the gap between replacements, ideal for a stairwell tenants rely on overnight or a den humming every evening. Property owners buy and climb for bulbs less often between leases. We pair each LED fixture with the look of the room it lights.',
+        body: 'Across Forest Park, a fair share of houses and apartment blocks still screw yesterday’s bulbs into yesterday’s fixtures. Moving to LED fixtures shrinks the electricity used and stretches the gap between replacements, ideal for a stairwell tenants rely on overnight or a den humming every evening, and it means property owners buy and climb for bulbs less often between leases. The fixture stays on view long after the bulb question is settled, so we pair each LED fixture with the look of the room it lights.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Indoor Lighting',

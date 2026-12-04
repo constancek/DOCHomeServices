@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright is mostly mid-century housing: Census figures put the median home at 1974, and 55.2% went up between 1940 and 1979. Those houses usually give the heater a basement corner or a utility room with elbow room, so the visit is mostly draining, valve work and a look at a flue that may be original. Apartment buildings hold 17.0% of homes, closet heaters one to a unit, scheduled by the owner. You sign off on the price first, and we’ll tell you if a tank isn’t worth it.',
+    'Fort Wright is mostly mid-century housing: Census figures put the median home at 1974, and 55.2% went up between 1940 and 1979. Those houses usually give the heater a basement corner or a utility room with elbow room, so the visit is mostly draining, valve work and a look at a flue that may be original. Apartment buildings hold 17.0% of homes, and there the heaters sit in closets, one to a unit, with the owner scheduling the visits. Either way, you sign off on the price first, and we’ll tell you if a tank isn’t worth it.',
   commonIntro:
     'In Fort Wright, a tank that still heats usually lands on our schedule for one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fortWright: LocationServiceCopy = {
     },
     {
       q: 'I’m a renter in Fort Wright. Can I book maintenance on the heater?',
-      a: 'The landlord or manager books it, since the heater is theirs. Report knocking or short hot water to them in writing. We service water heaters, not leases. Owners with a building of units often have every closet heater done in one visit, each with its own priced list.',
+      a: 'The landlord or manager books it, since the heater is theirs, so report knocking or short hot water to them in writing. Our job is servicing the water heater once they call, not settling the lease. Owners with a building of units often have every closet heater done in one visit, each with its own priced list.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good reasons to book in Fort Wright: the tank heats yet nobody can remember it being drained; you bought the house and the sellers left no records; crackling or rumbling began this month. An owner of an apartment building here can have every closet unit done on one trip. Bad reasons: a tank already weeping through its shell, which flushing can’t touch, so we’d quote a replacement; rust-tinted hot water, or a heater obviously spent, where your money belongs in the next tank. Our usual recommendation is one visit a year.',
+        body: 'Several situations in Fort Wright make a visit worth booking: the tank heats yet nobody can remember it being drained, you bought the house and the sellers left no records, or crackling or rumbling began this month. An owner of an apartment building here can have every closet unit done on one trip. Other situations call for something else. A tank already weeping through its shell is past what flushing can touch, so we’d quote a replacement, and with rust-tinted hot water or a heater obviously spent, your money belongs in the next tank. For a heater worth keeping, our usual recommendation is one visit a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Fort Wright',
-        body: 'Tanks in Fort Wright get the flush and the rod check. Tankless units get descaled, a cleaning solution pumped through the heat exchanger, and their inlet screen cleaned. Gas models also get burner and flue checks, electric ones an element and wiring test. Thinking about tankless for when a tank eventually fails? Ask during the visit, and you’ll get a straight answer, not a pitch.',
+        body: 'Tanks in Fort Wright get the flush and the rod check, while tankless units get descaled, with a cleaning solution pumped through the heat exchanger, and their inlet screen cleaned. Gas models also get burner and flue checks, and electric ones an element and wiring test. If you’re weighing tankless for when a tank eventually fails, ask during the visit, and you’ll get a straight answer, not a pitch.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Wright Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Our work in Fort Wright is mostly basement tanks under houses from the 1950s to the 1970s, plus apartment closet heaters. Licensed, insured technicians, background checks and drug tests on all staff, and no overtime fees on weekends.',
+      'Our work in Fort Wright is mostly basement tanks under houses from the 1950s to the 1970s, plus apartment closet heaters. Those jobs go to licensed, insured technicians, every staff member passes a background check and drug test, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Fort Wright?',

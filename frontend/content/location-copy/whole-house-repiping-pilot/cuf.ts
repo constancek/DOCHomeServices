@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Landlords schedule most replumbing in CUF, since better than eight households in ten rent. Census counts put more than four in ten units at 1939 or earlier, and among the old houses and two-families of Clifton Heights and Fairview, galvanized steel scales shut from within until upstairs faucets barely trickle. Owners and landlords are who this page serves; tenants should send drips or rusty water to management. After we walk the building, the owner signs off on an itemized figure.',
+    'Landlords schedule most replumbing in CUF, since better than eight households in ten rent. Census counts put more than four in ten units at 1939 or earlier, and among the old houses and two-families of Clifton Heights and Fairview, galvanized steel scales shut from within until upstairs faucets barely trickle. Because a repipe is a decision about the building itself, this page serves owners and landlords; tenants who notice drips or rusty water should send them to management. Once we walk the building, the owner signs off on an itemized figure before the work starts.',
   commonIntro:
     'In rental houses, two-families and small walk-ups across CUF, these clues say a building has outlasted its supply lines:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in CUF',
-        body: 'Residents usually stay put. Crews go flat by flat, keep water reaching the rest of the building and close a line only long enough to splice fresh pipe. A single house finishes well ahead of a building with several units, and the typical span is a few days to a week depending on home size. Owners receive progress notes, and hallways get swept nightly.',
+        body: 'Residents usually stay put while we work. Crews go flat by flat, keep water reaching the rest of the building and close a line only long enough to splice fresh pipe. How long it takes depends on home size: a single house finishes well ahead of a building with several units, and the typical span is a few days to a week. Throughout the job, owners receive progress notes, and hallways get swept nightly.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in CUF Choose Us for Repiping',
@@ -56,7 +56,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'How is a replumbing job priced for a building in CUF?',
-        a: 'Building size, the number of flats and fixtures, and PEX versus copper set it. No phone quotes. Once we have traced the system, the owner receives an itemized proposal to approve before anything starts, with financing available.',
+        a: 'Building size, the number of flats and fixtures, and PEX versus copper set it, which is why we don’t quote by phone. Once we have traced the system, the owner receives an itemized proposal to approve before anything starts, with financing available.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Northbrook',
-        body: 'In Northbrook, a tub mostly ends up on a poured patio or a wooden deck off the back door. Rain, snow and weeks of frozen ground reach those spots, which is why each fitting and conduit length we choose is listed for wet exposure. From the water you can see the disconnect, though it’s mounted clear of arm’s reach, the shell’s frame is bonded, and the inspection passes before heating starts.',
+        body: 'In Northbrook, a tub mostly ends up on a poured patio or a wooden deck off the back door. Rain, snow and weeks of frozen ground reach those spots, which is why each fitting and conduit length we choose is listed for wet exposure. The disconnect goes where you can see it from the water but mounted clear of arm’s reach, so nobody in the tub can touch it, and the shell’s frame is bonded. The inspection has to pass before the heater ever starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Hot Tub Wiring',

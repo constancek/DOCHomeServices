@@ -31,7 +31,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in St. Bernard',
-        body: 'Our tests set the job, not the year a house was built. Fixing a few runs, one room or one unit, adding dedicated kitchen lines, or replacing two-slot receptacles with grounded ones is partial work. When original cable fills the whole building, or knob-and-tube or aluminum shows up through it, we quote a whole-building rewire next to the partial. That version brings new breakers, an evened-out load, and a bigger panel if the current one has no spare room. The owner picks. A breaker that resets and stays on may only need watching.',
+        body: 'Our tests set the job, not the year a house was built. Fixing a few runs, one room or one unit, adding dedicated kitchen lines, or replacing two-slot receptacles with grounded ones is partial work. When original cable fills the whole building, or knob-and-tube or aluminum shows up through it, we quote a whole-building rewire next to the partial, and that version brings new breakers, an evened-out load, and a bigger panel if the current one has no spare room. With both prices in hand, the owner picks. At the small end, a breaker that resets and stays on may only need watching.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in St. Bernard',

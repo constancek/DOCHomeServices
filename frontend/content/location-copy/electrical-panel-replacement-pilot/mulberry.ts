@@ -33,11 +33,11 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Mulberry',
-        body: 'Electric heat is common in Mulberry, so panels already work hard every winter. Upgrading to a new box with more capacity lets central air, an electric range, an EV charger, a heat pump or a hot tub run without a breaker giving out when the heat strips engage. Any old fuses go. We label every breaker, which matters in condos where the panel hides in a hall closet and nobody remembers what feeds the bathroom. When a unit or house sells, the buyer’s inspector looks hard at the panel in an all-electric home, and a new, inspected one settles that question.',
+        body: 'Electric heat is common in Mulberry, so panels already work hard every winter. Upgrading to a new box with more capacity lets central air, an electric range, an EV charger, a heat pump or a hot tub run without a breaker giving out when the heat strips engage, and any old fuses go with the old box. We label every breaker, which matters in condos where the panel hides in a hall closet and nobody remembers what feeds the bathroom. When a unit or house sells, the buyer’s inspector looks hard at the panel in an all-electric home, and a new, inspected one settles that question.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mulberry',
-        body: 'Results from the check make the decision. In a house built since 1980, the fix may be small, such as a failed breaker, a loose or overheated connection, or one faulty circuit, and the panel stays. Fuses, a box without room for the circuits you need now, scorching or heat damage, or a discontinued panel with no breakers available means a replacement. We quote both ways and you choose. Before booking, see whether the tripped breaker resets and stays on, and push the reset button on GFCIs by the sinks, in the garage and outside, since one can knock out a string of outlets.',
+        body: 'Results from the check make the decision. In a house built since 1980, the fix may be small, such as a failed breaker, a loose or overheated connection, or one faulty circuit, and the panel stays. Fuses, a box without room for the circuits you need now, scorching or heat damage, or a discontinued panel with no breakers available means a replacement. Both options get a price and you choose. Two things are worth trying before booking in Mulberry: see whether the tripped breaker resets and stays on, and push the reset button on GFCIs by the sinks, in the garage and outside, since one can knock out a string of outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mulberry',

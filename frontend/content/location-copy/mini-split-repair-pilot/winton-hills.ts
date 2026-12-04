@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Of 2,540 occupied homes in Winton Hills, 2,464 are rented, by Census figures, and most are CMHA public housing, either Winton Terrace or Findlater Gardens. Residents there report a broken unit through a CMHA work order rather than calling us. Privately held houses and two-families, mostly built before 1960, are where we repair ductless systems, often in a bedroom or attic room the ducts never reached. The owner sees the diagnosis and signs off on a flat price first.',
+    'Of 2,540 occupied homes in Winton Hills, 2,464 are rented, by Census figures, and most are CMHA public housing, either Winton Terrace or Findlater Gardens. Residents there report a broken unit through a CMHA work order rather than calling us. Our ductless repair work here is in the privately held houses and two-families, mostly built before 1960, often in a bedroom or attic room the ducts never reached. The owner sees the diagnosis and signs off on a flat price before we start.',
   emergencyParagraph:
-    'Cincinnati’s July normal high runs 86F in National Weather Service records, and an upstairs bedroom in Winton Hills holds that heat without its head. Children and older relatives feel it worst. A ceiling taking on water, or a breaker that won’t stay set, means power off at the panel. Same-day visits are usual, weekends included.',
+    'Cincinnati’s July normal high runs 86F in National Weather Service records, and an upstairs bedroom in Winton Hills holds that heat once its head stops working. Children and older relatives feel it worst, so move them somewhere cooler while it’s out. If a ceiling is taking on water or a breaker won’t stay set, switch the power off at the panel. Same-day visits are usual, weekends included.',
   commonIntro:
     'In the privately owned houses and two-families of Winton Hills, ductless repair calls usually involve one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Tenants and owners in Winton Hills can rule out a few things themselves. Swap the remote batteries and move it off fan onto cool or heat. Both the panel breaker and the outdoor disconnect should be on. The filters behind the head’s front panel rinse in a sink and go back dry. Following an outage, kill the breaker briefly, then restore it. Any tenant still without cooling should tell the landlord in writing. Water out of the head, frost on the copper, a code that won’t clear or a musty smell is a job for us, booked by the owner. We quote first and test each head.',
+        body: 'Tenants and owners in Winton Hills can rule out a few things themselves. Swap the remote batteries and move it off fan onto cool or heat, then make sure both the panel breaker and the outdoor disconnect are on. The filters behind the head’s front panel rinse in a sink and go back dry, and following an outage, kill the breaker briefly, then restore it. Any tenant still without cooling after those checks should tell the landlord in writing. Water out of the head, frost on the copper, a code that won’t clear or a musty smell is a job for us, booked by the owner, and we quote first and test each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Winton Hills',
-        body: 'In Winton Hills, ductless equipment usually arrived long after the houses were built, so the condenser’s nameplate tells the owner more than the deed. Seeping flare nuts, fan motors, thermistors, choked drain pumps and grimy coils are fixes we make once the owner signs off. A seized compressor, a coil with a leak, a board nobody stocks, or a unit quitting every summer puts a replacement figure on the quote too. We price both and the owner picks. Several units means a separate quote for each, and new equipment is a Mini-Split Installation job.',
+        body: 'In Winton Hills, ductless equipment usually arrived long after the houses were built, so the condenser’s nameplate tells the owner more than the deed. Seeping flare nuts, fan motors, thermistors, choked drain pumps and grimy coils are fixes we make once the owner signs off. A seized compressor, a coil with a leak, a board nobody stocks, or a unit quitting every summer puts a replacement figure on the quote too. We price both so the owner can pick, and a building with several units gets a separate quote for each. If the choice is new equipment, that becomes a Mini-Split Installation job.',
       },
     ],
     whyTitle: 'Why Landlords in Winton Hills Choose Us for Mini-Split Repair',

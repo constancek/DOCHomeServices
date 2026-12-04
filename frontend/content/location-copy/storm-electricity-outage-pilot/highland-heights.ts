@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'The morning after a storm in Highland Heights, the queue for electricians builds by breakfast, so ring the moment the meter or mast looks wrong. One dark home among lit neighbours points to damage on gear you own, and Duke Energy Kentucky keeps you off until it’s fixed. Census figures date the median home to 1985, and close to half sit in buildings of five or more units, where storm damage often lands on a shared meter bank. Each job opens with photographs and a price you okay.',
+    'The morning after a storm in Highland Heights, the queue for electricians builds by breakfast, so ring the moment the meter or mast looks wrong. One dark home among lit neighbors points to damage on gear you own, and Duke Energy Kentucky keeps you off until it’s fixed. Census figures date the median home to 1985, and close to half sit in buildings of five or more units, where storm damage often lands on a shared meter bank. Each job opens with photographs and a price you okay.',
   emergencyParagraph:
-    'Electric heat dominates in the city, so a storm outage leaves a heat pump cold or an air conditioner dead, and the sump pump stalls while rain may still be falling. Wires on the ground belong to 911 and Duke Energy Kentucky first. Our calendar crowds up after storms, yet most calls still see us on the day, weekends included.',
+    'Electric heat dominates in the city, so a storm outage leaves a heat pump cold or an air conditioner dead, and the sump pump stalls while rain may still be falling. Before anything else, wires on the ground belong to 911 and Duke Energy Kentucky. Our calendar crowds up after storms, yet most calls still see us on the day, weekends included.',
   commonIntro:
     'Apartment and condo buildings stand beside 1980s and 1990s houses here, and storms leave these repairs behind in Highland Heights:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const highlandHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Highland Heights and it’s still dark after the storm. What should I do?',
-      a: 'Send the landlord a dated message and photos of the damage outside. The owner schedules this repair, not the tenant. When the landlord rings us, we photograph what broke, agree a price, fix it and take care of the inspection, so you have lights back as soon as it’s passed.',
+      a: 'Send the landlord a dated message with photos of the damage outside, because the owner schedules this repair, not the tenant. When the landlord rings us, we photograph what broke, agree a price, fix it and take care of the inspection, so you have lights back as soon as it’s passed.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Highland Heights',
-        body: 'Whatever cable has fallen, act as though it could still shock you and keep a long way off. The kids and the dog stay indoors, and any limb on it is left alone. The first numbers to dial are 911 and then Duke Energy Kentucky, since an electrician has no business being first at a fallen line. Portable generators work outside only, a long way from your windows and doors and the neighbours’, feeding appliances through their own cords and never a wall socket or the panel unless a transfer switch is fitted. Once the main breaker trips twice, leave it. Call us before the yard cleanup starts.',
+        body: 'Whatever cable has fallen, act as though it could still shock you and keep a long way off. The kids and the dog stay indoors, and any limb on it is left alone. The first numbers to dial are 911 and then Duke Energy Kentucky, since an electrician has no business being first at a fallen line. Portable generators work outside only, a long way from your windows and doors and the neighbors’, feeding appliances through their own cords and never a wall socket or the panel unless a transfer switch is fitted. Once the main breaker trips twice, leave it. Call us before the yard cleanup starts.',
       },
       {
         title: 'Surge Damage After a Storm in Highland Heights',
-        body: 'With electric heat so common, a lightning spike near the line tends to hit heat pump inverters and air handler boards hardest, then cooktops and TVs, and that bill can top the outage repair. The cheapest safeguard we install is a whole-home surge protector set in the panel. Put one in while the storm-damaged service is already open and being rebuilt.',
+        body: 'With electric heat so common, a lightning spike near the line tends to hit heat pump inverters and air handler boards hardest, then cooktops and TVs, and that bill can top the outage repair itself. The cheapest safeguard we install against it is a whole-home surge protector set in the panel, and the easiest time to add one is while the storm-damaged service is already open and being rebuilt.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Call Us After a Storm',
@@ -50,7 +50,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer want after storm damage in Highland Heights?',
-        a: 'Adjusters want pictures of the damage and a bill that lists each item. Damage on the owner’s equipment is your homeowner’s insurer’s matter rather than Duke’s. Our photos come first, before anything is moved, and the invoice lines up with them part by part. Financing is offered to qualifying homeowners.',
+        a: 'Adjusters want pictures of the damage and a bill that lists each item. Damage on the owner’s equipment is your homeowner’s insurer’s matter rather than Duke’s, so that is where the claim goes. We take our photos first, before anything is moved, and the invoice lines up with them part by part, which hands the adjuster both pieces already matched. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician get to Highland Heights after a storm?',

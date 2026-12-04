@@ -27,7 +27,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Park Hills',
-        body: 'Decks in Park Hills often stand tall over a falling yard, so the fixture choice starts at the rail. Lights tucked under the rail cap and recessed lights set flush in the boards keep the edge plain to see, and riser lights mark each stair. Café or hanging strings over the seating belong on a taut support wire with strain relief, so gusts tug the wire and spare the lamp cord. Under a porch roof a damp-rated lamp fits; anything in the rain needs wet. A spot on a tree adds depth past the rail. When a deck lamp quits, try the GFCI reset and the breaker.',
+        body: 'Decks in Park Hills often stand tall over a falling yard, so the fixture choice starts at the rail. Lights tucked under the rail cap and recessed lights set flush in the boards keep the edge plain to see, and riser lights mark each stair. Café or hanging strings over the seating belong on a taut support wire with strain relief, so gusts tug the wire and spare the lamp cord. Under a porch roof a damp-rated lamp fits, while anything sitting out in the rain needs a wet rating. A spot on a tree adds depth past the rail. When a deck lamp quits, try the GFCI reset and the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Park Hills',

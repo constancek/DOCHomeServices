@@ -8,7 +8,7 @@ export const bellevue: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does landscape lighting fall under historic district review in Bellevue?',
-      a: 'Most landscape fixtures sit low in the yard. The Fairfield Avenue and Taylor’s Daughters districts call for a Certificate of Appropriateness for most exterior changes, so a fixture on the street face of a house inside them may need review. We check with the city before ordering anything for those homes.',
+      a: 'It can for some homes. Most landscape fixtures sit low in the yard, but the Fairfield Avenue and Taylor’s Daughters districts call for a Certificate of Appropriateness for most exterior changes, so a fixture on the street face of a house inside them may need review. We check with the city before ordering anything for those homes.',
     },
     {
       q: 'Who takes the permit for landscape lighting in Bellevue?',
@@ -39,7 +39,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Bellevue',
-        body: 'Short cable distances on pre-war lots keep these quotes lean, since what we charge reflects how many heads go in and how much wire reaches them. Systems in Bellevue are almost always low-voltage, fed by a 12-volt step-down box at a GFCI plug. Wire made to lie bare underground meets waterproof gel splices, never twist caps that rust in damp beds. That box hangs above drift height, ready for roughly 100 freezing nights each year at CVG on NOAA counts.',
+        body: 'These quotes stay lean on pre-war lots, because what we charge reflects how many heads go in and how much wire it takes to reach them, and the cable runs here are short. Systems in Bellevue are almost always low-voltage, fed by a 12-volt step-down box plugged into a GFCI outlet. We lay wire made to sit bare underground and join it with waterproof gel splices, never twist caps that rust in damp beds. The box itself hangs above drift height, ready for the roughly 100 freezing nights each year that NOAA counts at CVG.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Choose Us for Landscape Lighting',
@@ -48,7 +48,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is landscape lighting priced for an old house in Bellevue?',
-        a: 'Two factors drive it, how many heads you want and how far wire must travel to reach them. Lot size counts for little, and a tight city yard means short runs. We measure on foot, settle one sum, and owners who qualify may spread payments through financing.',
+        a: 'Two factors drive it, which are how many heads you want and how far wire must travel to reach them. Lot size counts for little, and a tight city yard actually helps, because it means short runs. We measure on foot, settle one sum, and owners who qualify may spread payments through financing.',
       },
       {
         q: 'Do LED landscape lights make sense for a pre-war house in Bellevue?',
@@ -56,7 +56,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What makes landscape lighting hold up through winter in Bellevue?',
-        a: 'Soil-rated hardware and joints done right. Wire meant for direct contact with dirt, heads listed for wet locations and waterproof splices all ride out hard freezes. Failures trace to indoor connectors underground or transformers mounted low where snow banks. Ours mount high with headroom.',
+        a: 'Soil-rated hardware and joints done right. Wire meant for direct contact with dirt, heads listed for wet locations and waterproof splices all ride out hard freezes. The failures we see trace to indoor connectors buried underground or transformers mounted low where snow banks against them, so we mount ours high, with headroom above the drifts.',
       },
     ],
   },

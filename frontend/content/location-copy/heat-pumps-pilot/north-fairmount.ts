@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount heat pumps mostly serve pre-1940 houses whose heating has been changed more than once over the decades. Census figures show 26.8% of homes heat with electricity and 71.5% with gas, so we find all-electric heat pumps and dual fuel setups on the same hillside street. About half the homes are rented, which means we often report to an owner who isn’t there. We work out what failed, show whoever is home and send the price to whoever approves it before any work begins.',
+    'Heat pumps in North Fairmount mostly serve pre-1940 houses whose heating has been changed more than once over the decades. Census figures show 26.8% of homes heat with electricity and 71.5% with gas, so we find all-electric heat pumps and dual fuel setups on the same hillside street. About half the homes are rented, which means we often report to an owner who isn’t there, so we work out what failed, show whoever is home and send the price to whoever approves it before any work begins.',
   emergencyParagraph:
-    'January lows near 23F are normal for the Cincinnati area, per NOAA figures at CVG. When a North Fairmount house loses heat in that cold, small children, older people and anyone sick are at risk first. We repair heat pumps, air handlers, backup heat strips and the gas furnaces some systems lean on, most calls the same day, weekends included.',
+    'January lows near 23F are normal for the Cincinnati area, per NOAA figures at CVG. When a house in North Fairmount loses heat in that cold, small children, older people and anyone sick are at risk first. We repair heat pumps, air handlers, backup heat strips and the gas furnaces some systems lean on, most calls the same day, weekends included.',
   commonIntro:
     'North Fairmount is mostly older detached houses, split about evenly between owners and renters. These heat pump calls come up most:',
   localFaqs: [
     {
       q: 'I rent in North Fairmount and the heat pump isn’t keeping up. What are my rights?',
-      a: 'Cincinnati requires rentals where tenants can’t control the heat to stay at 70F or above once the weather turns cold, and Ohio law requires landlords to keep supplied heating in working order. Write to your landlord about the problem and keep a copy. The owner or manager can book us. We fix heat pumps, not leases.',
+      a: 'Cincinnati requires rentals where tenants can’t control the heat to stay at 70F or above once the weather turns cold, and Ohio law requires landlords to keep supplied heating in working order. Write to your landlord about the problem and keep a copy. The owner or manager can then book us to fix the heat pump, while anything about the lease stays between you and them.',
     },
     {
       q: 'Will a heat pump replacement in North Fairmount need a city permit?',
@@ -37,12 +37,12 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in North Fairmount?',
-        body: 'Look at the label on the heat pump, not the year the house went up. Plenty of North Fairmount houses are close to a century old with a heat pump far younger. A failed fan motor, capacitor or reversing valve solenoid is usually worth repairing. Compressor failure and refrigerant leaks that keep coming back are the big calls, and we price replacement next to repair so the owner can choose. If the outdoor unit has died, backup heat takes over and the electric bill shows it within a month. On a replacement, we take care of the permit. Financing is available.',
+        body: 'Look at the label on the heat pump, not the year the house went up, since plenty of North Fairmount houses are close to a century old with a heat pump far younger. A failed fan motor, capacitor or reversing valve solenoid is usually worth repairing. Compressor failure and refrigerant leaks that keep coming back are the big calls, and we price replacement next to repair so the owner can choose. A dead outdoor unit shouldn’t be left to sit, because backup heat takes over and the electric bill shows it within a month. If you go with a replacement, we take care of the permit, and financing is available.',
       },
     ],
     whyTitle: 'Why North Fairmount Owners and Landlords Call Us',
     whyParagraph:
-      'About half of North Fairmount’s homes are rented, so we explain the fault to the tenant on site and send the price to the owner for approval. Technicians are licensed, insured, background-checked and drug-tested. No overtime fees.',
+      'About half of North Fairmount’s homes are rented, so we explain the fault to the tenant on site and send the price to the owner for approval. The technicians doing that are licensed, insured, background-checked and drug-tested, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does it cost to repair a heat pump in North Fairmount?',

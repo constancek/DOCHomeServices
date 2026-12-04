@@ -27,7 +27,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Milford',
-        body: 'Fresh cabinets make a yellowed dome look worse, so plenty of remodels end with us in Milford. When a lamp suddenly goes dark, swap the bulb, flip the wall switch both ways, peek at the breaker, and confirm your dimmer says LED on its label. Once the canopy drops, we look at what the box is screwed into, how brittle that cloth or plastic insulation has become, and whether a bare copper ground waits inside. Code shortfalls get corrected right then. Your new piece is secured, connected, switched on and off several times, and the old one leaves with our crew.',
+        body: 'Fresh cabinets make a yellowed dome look worse, so plenty of remodels end with us in Milford. If a lamp suddenly goes dark instead, swap the bulb, flip the wall switch both ways, peek at the breaker, and confirm your dimmer says LED on its label before blaming the fixture. When it is time for a new one, we drop the canopy and look at what the box is screwed into, how brittle that cloth or plastic insulation has become, and whether a bare copper ground waits inside, and code shortfalls get corrected right then. Your new piece is secured, connected, switched on and off several times, and the old one leaves with our crew.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Milford',
@@ -35,7 +35,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Milford',
-        body: 'Today’s fixtures mostly run LED lamps, which sip power, stay cool near cabinets and outlast a whole lease or two. A remodelled kitchen in Milford usually wants ceiling light for the room plus pendants or under-cabinet strips for chopping. Dining tables get one centred piece. Family rooms read better layered, a ceiling fixture with sconces or lamps, and apartment corridors get enough fixtures that nobody walks toward a black end.',
+        body: 'Today’s fixtures mostly run LED lamps, which sip power, stay cool near cabinets and outlast a whole lease or two. What goes up depends on the room. A remodeled kitchen in Milford usually wants ceiling light for the room plus pendants or under-cabinet strips for chopping, while a dining table gets one centered piece. Family rooms read better layered, a ceiling fixture with sconces or lamps, and apartment corridors get enough fixtures that nobody walks toward a black end.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Light Fixtures',

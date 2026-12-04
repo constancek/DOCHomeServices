@@ -14,7 +14,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'Who handles permits for heat pump work in Dillonvale?',
-      a: 'Dillonvale sits in Sycamore Township, which reviews zoning before Hamilton County issues building permits. You don’t need to visit either office. When a replacement needs a permit, we handle it. A repair to your existing heat pump is priced on the visit and usually done then.',
+      a: 'Dillonvale sits in Sycamore Township, which reviews zoning before Hamilton County issues building permits, but you don’t need to visit either office, because when a replacement needs a permit, we handle it. A repair to your existing heat pump is simpler still: it is priced on the visit and usually done then.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Look at the thermostat mode first; cool or off makes a working system seem dead. Replace a clogged filter. Check two breakers, outdoor unit and indoor air handler; reset either one if it flipped. Shovel snow and rake leaves back from the condenser. Puffs of steam, a light frosting and a fan that rests a few minutes come from defrost, which is normal. If heat is back after that, skip the call. If ice sits on the coil for hours, the fan stays still or you hear grinding, we will find it, quote it and test the fix.',
+        body: 'Look at the thermostat mode first, since cool or off makes a working system seem dead, and replace a clogged filter. Then check two breakers, one for the outdoor unit and one for the indoor air handler, and reset either one if it flipped. Outside, shovel snow and rake leaves back from the condenser. Puffs of steam, a light frosting and a fan that rests a few minutes come from defrost, which is normal. If heat is back after that, skip the call. If ice sits on the coil for hours, the fan stays still or you hear grinding, we will find it, quote it and test the fix.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Dillonvale?',
-        body: 'Look at the heat pump, not the 1950s house. A Dillonvale heat pump may be far younger than the walls around it, and a bad contactor, capacitor or defrost control on a newer one is a repair. Refrigerant leaks and compressor failures are the expensive calls, and on an aging unit we price the repair and a replacement together. In a dual fuel home, a heat pump that gives up early shows up as a gas bill that rises more than the weather explains. Financing is available for replacements.',
+        body: 'Look at the heat pump, not the 1950s house. A heat pump in Dillonvale may be far younger than the walls around it, and a bad contactor, capacitor or defrost control on a newer one is a repair. Refrigerant leaks and compressor failures are the expensive calls, and on an aging unit we price the repair and a replacement together, with financing available if you choose replacement. In a dual fuel home, a heat pump that gives up early shows up as a gas bill that rises more than the weather explains.',
       },
     ],
     whyTitle: 'Why Dillonvale Homeowners Call Us',
@@ -42,7 +42,7 @@ export const dillonvale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Dillonvale?',
-        a: 'We can’t give a fair number until we know what broke. A capacitor or contactor is a quick swap. A refrigerant leak has to be traced and sealed before the system is recharged. After the diagnosis you get a flat-rate price, and we wait for your approval. There are no overtime fees.',
+        a: 'We can’t give a fair number until we know what broke, because the fixes vary so much. A capacitor or contactor is a quick swap, while a refrigerant leak has to be traced and sealed before the system is recharged. After the diagnosis you get a flat-rate price with no overtime fees, and we wait for your approval before any work.',
       },
       {
         q: 'Should I repair or replace my Dillonvale heat pump?',

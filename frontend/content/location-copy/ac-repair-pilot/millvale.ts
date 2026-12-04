@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'Most Millvale homes are rented, so the first question on a broken AC is who owns it. About a third of residents live in Cincinnati Metropolitan Housing Authority townhomes, and those repairs go through the authority, not us. Census figures show most homes here heat with electricity, so the usual equipment is a heat pump or electric air handler in a townhome or small apartment building. For private landlords and owners, we diagnose and price before starting.',
+    'Most Millvale homes are rented, so the first question on a broken AC is who owns it. About a third of residents live in Cincinnati Metropolitan Housing Authority townhomes, and those repairs go through the authority, not us. Census figures show most homes here heat with electricity, so outside those townhomes the usual equipment is still a heat pump or electric air handler, in a townhome or small apartment building. For private landlords and owners, we diagnose and price before starting.',
   emergencyParagraph:
-    'Cincinnati averages about 21 days a year at 90 degrees or hotter, according to the National Weather Service. When a Millvale heat pump quits, infants and older residents in upstairs townhome bedrooms feel it soonest. For landlords, we fix heat pumps, central air and air handlers the same day on most calls, weekends too.',
+    'Cincinnati averages about 21 days a year at 90 degrees or hotter, according to the National Weather Service, and on those days a dead system becomes a problem quickly. When a heat pump in Millvale quits, infants and older residents in upstairs townhome bedrooms feel it soonest. For landlords, we fix heat pumps, central air and air handlers the same day on most calls, weekends too.',
   commonIntro:
     'Millvale is mostly rented townhomes and small apartment buildings cooled and heated by electricity, which puts these AC faults near the top:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace the AC in a Rental in Millvale?',
-        body: 'For an owner, the condenser’s label date comes first. Younger than roughly 12 years with one dead component, fix it. An older unit whose compressor has seized or whose coil leaks usually costs more to keep alive than to swap. Millvale tilts that math because electric heat is so common: a heat pump here works most months of the year, so a tired one inflates Duke Energy Ohio charges through winter and summer alike, whether tenant or owner pays. Swapping the equipment takes a mechanical permit from the City of Cincinnati’s Buildings & Inspections department.',
+        body: 'For an owner, the condenser’s label date comes first. A unit younger than roughly 12 years with one dead component should be fixed, while an older unit whose compressor has seized or whose coil leaks usually costs more to keep alive than to swap. Millvale tilts that math because electric heat is so common: a heat pump here works most months of the year, so a tired one inflates Duke Energy Ohio charges through winter and summer alike, whether tenant or owner pays. When replacement wins, swapping the equipment takes a mechanical permit from the City of Cincinnati’s Buildings & Inspections department.',
       },
     ],
     whyTitle: 'Why Millvale Landlords and Property Managers Call Us',
     whyParagraph:
-      'Most Millvale homes near Beekman Street are rented. Residents hear plainly what broke, owners approve a flat-rate figure first, and every licensed technician we send has cleared a background check. Overtime never appears on the bill.',
+      'Most Millvale homes near Beekman Street are rented, so each repair has both a resident and an owner to answer to. Residents hear plainly what broke, owners approve a flat-rate figure first, and every licensed technician we send has cleared a background check. Overtime never appears on the bill.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost for a Millvale rental?',
-        a: 'We quote once the problem is found, because a plugged drain line and a burned-out compressor sit far apart. The owner or manager approves one flat figure before any work, and Saturday or Sunday visits cost no more. Landlords with more than one Millvale unit get a separate figure for each address.',
+        a: 'We quote once the problem is found, because a plugged drain line and a burned-out compressor sit far apart. The owner or manager approves one flat figure before any work, and Saturday or Sunday visits cost no more. Landlords with more than one unit in Millvale get a separate figure for each address.',
       },
       {
         q: 'Should a Millvale landlord fix or retire an aging heat pump?',
-        a: 'A heat pump under roughly 12 years old with a single worn part earns a repair. Once the compressor gives out, or the unit wants service every season, replacement is the better spend. That same heat pump also warms the townhome, so a winter breakdown leaves a tenant cold. Weigh that before patching an old one again.',
+        a: 'A heat pump under roughly 12 years old with a single worn part earns a repair. Once the compressor gives out, or the unit wants service every season, replacement is the better spend. Keep in mind that the same heat pump also warms the townhome, so a winter breakdown leaves a tenant cold, and that’s worth weighing before patching an old one again.',
       },
       {
         q: 'Why is the AC in my Millvale townhome blowing warm air?',

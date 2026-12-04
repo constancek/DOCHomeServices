@@ -54,7 +54,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'What does it cost to fix a sewer backup in Millville?',
-        a: 'It turns on whatever the camera uncovers and on whether your line wants clearing or a new length. Trimming roots from a 1950s lateral costs a good deal less than excavating a crushed run beneath a driveway. Phone guesses help nobody. Once the inspection is done you approve a flat written price, and qualifying homeowners can finance.',
+        a: 'It turns on whatever the camera uncovers and on whether your line wants clearing or a new length. Trimming roots from a 1950s lateral costs a good deal less than excavating a crushed run beneath a driveway, and that spread is why a guess over the phone helps nobody. Once the inspection is done you approve a flat written price, and qualifying homeowners can finance.',
       },
       {
         q: 'Will the yard in Millville need digging to fix the sewer?',

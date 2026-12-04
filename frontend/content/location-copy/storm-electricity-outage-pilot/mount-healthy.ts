@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'If your house in Mount Healthy is still dark after the rest of Perry Street lights up, roll the generator onto the driveway, keep it off the panel, and call us, because the fault is almost always on gear you own. Half the city’s homes were built by 1956, Census figures show, and about three in ten predate 1940. Those older places often keep an original roof mast and panel, so wind on the drop can hurt more than the kink you see. Pictures and a firm price come first.',
   emergencyParagraph:
-    'A blackout after a storm leaves the furnace or AC idle, and the sump sits useless just as groundwater rises under the floor. Tell 911 and Duke Energy Ohio about any fallen wire, and stay off it. The next morning swamps every electrician, yet most homes still see one of ours that day, Saturdays and Sundays as well.',
+    'A blackout after a storm leaves the furnace or AC idle, and the sump sits useless just as groundwater rises under the floor. If a wire has come down, stay off it and tell 911 and Duke Energy Ohio. The morning after a storm swamps every electrician, yet most homes still see one of ours that day, Saturdays and Sundays as well.',
   commonIntro:
     'Among the prewar houses, the postwar ranches and the apartment buildings around town, storm repairs usually fall into one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Mount Healthy',
-        body: 'Every wire lying on a lawn should be assumed to carry enough current to kill, so keep your distance and keep the kids inside. Limbs hanging on a line are for the utility to clear, and the first number you dial is 911. Park a generator in the open air, well clear of windows and doors, and run cords from it to the fridge. Hooked to an outlet or the panel with no transfer switch, it pushes power out to the street and can electrocute a lineworker. A main breaker that won’t stay on should be left off. Call in meter damage before raking up.',
+        body: 'Every wire lying on a lawn should be assumed to carry enough current to kill, so keep your distance and keep the kids inside. The first number you dial is 911, and limbs hanging on a line are for the utility to clear, not you. If you run a generator while you wait, park it in the open air, well clear of windows and doors, and run cords from it to the fridge. Hooked to an outlet or the panel with no transfer switch, it pushes power out to the street and can electrocute a lineworker. A main breaker that won’t stay on should be left off, and meter damage should be called in before anyone starts raking up.',
       },
       {
         title: 'Surge Damage After a Storm in Mount Healthy',
@@ -54,7 +54,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'How quickly can you reach Mount Healthy after a big storm?',
-        a: 'Ring us at first light. Half of Hamilton County is dialling the same morning, and we take jobs in the order they arrive. Even so, an electrician gets to most homes in the city that day, weekends too, and the rebuild rarely runs beyond a single day.',
+        a: 'Ring us at first light. Half of Hamilton County is dialing the same morning, and we take jobs in the order they arrive. Even with that queue, an electrician gets to most homes in the city that day, weekends too, and the rebuild rarely runs beyond a single day.',
       },
     ],
   },

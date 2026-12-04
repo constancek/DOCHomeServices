@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'Census figures show more than half the homes in Maineville were built in 2000 or later, and wiring that young is rarely the issue. A panel call here usually means a charger, a spa or a basement finish has met a box with no spaces left. More than half of homes heat with electricity, so the heating already takes a big bite of capacity. We open the panel, glance at the meter base, tell you when one extra circuit will do, and hold the price we quote.',
   emergencyParagraph:
-    'Treat a burning smell, a cover that’s hot or humming, black marks, sparks, or a breaker that won’t stay on as a call to make right away; most get a visit that day, weekends included. Throw the breaker only with dry hands on dry ground and nothing hot near you. Flames or smoke mean leave the house, then phone 911.',
+    'Treat a burning smell, a cover that’s hot or humming, black marks, sparks, or a breaker that won’t stay on as a call to make right away; most get a visit that day, weekends included. If you need to throw the breaker before we arrive, do it only with dry hands on dry ground and nothing hot near you, and if there are flames or smoke, leave the house, then phone 911.',
   commonIntro:
     'Most houses in Maineville are recent, so panel trouble here usually comes from new loads rather than old wiring:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Maineville',
-        body: 'Age is seldom the problem in houses this recent, so the opened panel decides. A breaker that died, a lug that backed off and ran hot, or one circuit with a fault gets repaired on the spot. A box too full for what you’re adding, char or heat damage, or a model whose parts have dried up calls for a new panel. Both prices land in front of you. Before calling, give a tripped breaker a firm push to off, then back on, and try the reset button on each GFCI outlet, garage and outdoor ones included, because one tripped GFCI can shut down a string of outlets.',
+        body: 'Age is seldom the problem in houses this recent, so the opened panel decides. A breaker that died, a lug that backed off and ran hot, or one circuit with a fault gets repaired on the spot. A new panel is for the box itself falling short: too full for what you’re adding, char or heat damage, or a model whose parts have dried up. Both prices land in front of you. Before calling, give a tripped breaker a firm push to off, then back on, and try the reset button on each GFCI outlet, garage and outdoor ones included, because one tripped GFCI can shut down a string of outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Maineville',
-        body: 'Panel size follows the house’s real load today, electric heat included, plus what you plan to add, not the old panel’s rating. If the meter base or service line also needs work, you’re looking at a larger job, itemized on the quote. Your power company handles the shutoff and the reconnection. Permits and the final inspection are filed and booked by us.',
+        body: 'Panel size follows the house’s real load today, electric heat included, plus what you plan to add, rather than the old panel’s rating. If the meter base or service line also needs work, you’re looking at a larger job, and each piece of it is itemized on the quote so nothing is lumped together. Your power company handles the shutoff and the reconnection, while we file the permits and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Electrical Panel Replacement',

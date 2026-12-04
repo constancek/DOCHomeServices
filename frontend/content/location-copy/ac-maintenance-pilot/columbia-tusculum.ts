@@ -31,7 +31,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking makes sense on a system nobody has paperwork for, a house you moved into over the winter, a pan with water in it, a new buzz from the yard, or a third floor that turns into an oven by June. Owners renting a house here can slot it between tenants. Don’t bother if someone tuned the system last spring and it keeps every floor comfortable. A dead AC or iced lines call for AC Repair. Where we’ve already advised replacement, the money is better kept for AC Installation & Replacement. We don’t work on window units.',
+        body: 'Booking makes sense on a system nobody has paperwork for, a house you moved into over the winter, a pan with water in it, a new buzz from the yard, or a third floor that turns into an oven by June. Owners renting a house here can slot the visit between tenants. Don’t bother if someone tuned the system last spring and it keeps every floor comfortable. Some problems need a different service: a dead AC or iced lines call for AC Repair, and where we’ve already advised replacement, the money is better kept for AC Installation & Replacement. We don’t work on window units.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Columbia-Tusculum',

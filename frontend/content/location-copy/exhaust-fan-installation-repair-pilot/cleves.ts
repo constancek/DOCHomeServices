@@ -52,7 +52,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Why is my bathroom in Cleves still damp after the fan runs?',
-        a: 'Nearly every case comes back to four causes. The fan is too small, it vents into the attic, dust has clogged it, or the motor has slowed. Each has its own fix, so we test the airflow and inspect the duct before recommending anything.',
+        a: 'Nearly every case comes back to one of four causes: the fan is too small, it vents into the attic, dust has clogged it, or the motor has slowed. Each has its own fix, so we test the airflow and inspect the duct before recommending anything.',
       },
     ],
   },

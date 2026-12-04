@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Behind a typical house in Owensville sits a slab patio or a wooden deck, reached through a sliding door that has one lone wall lamp beside it. Census numbers put the median house in the village at 1974, and half the houses went up from 1960 through 1979, back when builders gave the back of the house one light and perhaps one receptacle. Plenty are rentals. We walk the deck, trace where a feed could leave the house, and quote it before a single spade of sod moves.',
+    'Behind a typical house in Owensville sits a slab patio or a wooden deck, reached through a sliding door that has one lone wall lamp beside it. Census numbers put the median house in the village at 1974, and half the houses went up from 1960 through 1979, back when builders gave the back of the house one light and perhaps one receptacle. Plenty are rentals now, so the call may come from a landlord as often as an owner. Either one gets the same start: we walk the deck, trace where a feed could leave the house, and quote it before a single spade of sod moves.',
   commonIntro:
     'Out back of the 1960s and 1970s houses around Owensville, these four turn up again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Owensville',
-        body: 'A deck in Owensville can take several kinds of fixture at once. Recessed lights set flush in the boards and a strip tucked beneath the top rail keep footing clear, while small riser lights pick out each stair. Over the table, a run of string or hanging lamps rides a steel messenger cable with strain relief, so wind tugs the cable and leaves the lamp cord alone. A small spot can wash a maple or a flower bed. Lamps out in the weather want a wet-location label, and those under a solid roof want damp. When a string dies, push the GFCI reset and hunt for a cracked socket.',
+        body: 'A deck in Owensville can take several kinds of fixture at once. Recessed lights set flush in the boards and a strip tucked beneath the top rail keep footing clear, while small riser lights pick out each stair. Over the table, a run of string or hanging lamps rides a steel messenger cable with strain relief, so wind tugs the cable and leaves the lamp cord alone. A small spot can wash a maple or a flower bed. Lamps out in the weather want a wet-location label, and those under a solid roof want damp. If a string dies later on, push the GFCI reset and hunt for a cracked socket before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Owensville',

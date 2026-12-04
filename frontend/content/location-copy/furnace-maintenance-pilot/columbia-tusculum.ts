@@ -27,7 +27,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Columbia-Tusculum',
-        body: 'First the filter, replaced when it’s dusty. The blower comes out of its compartment far enough to check the motor and clean the wheel. We call for heat at the thermostat and watch each step of the start-up: inducer, igniter, burners lighting, flame settling. The pressure switch, limit switch and flame sensor each have to do their job, and loose wiring gets tightened. The heat exchanger is inspected for cracks. Older houses here usually vent into a chimney several furnaces have used, so the flue gets a slow look. One full heating cycle ends the visit, and repairs wait for your yes.',
+        body: 'The visit starts with the filter, which we replace when it’s dusty. The blower then comes out of its compartment far enough to check the motor and clean the wheel. Next we call for heat at the thermostat and watch each step of the start-up: inducer, igniter, burners lighting, flame settling. The pressure switch, limit switch and flame sensor each have to do their job, loose wiring gets tightened, and the heat exchanger is inspected for cracks. Older houses here usually vent into a chimney several furnaces have used, so the flue gets a slow look. One full heating cycle ends the visit, and repairs wait for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Columbia-Tusculum',
-        body: 'Gas heats most homes in Columbia-Tusculum, though electricity is common too, in a count that includes heat pumps. For gas, we work over the burners, igniter and flame sensor, leak-test the fitting, and look over the heat exchanger and the vent. An electric furnace has its elements and sequencers metered, its wiring inspected and its airflow confirmed. A single furnace takes about an hour.',
+        body: 'Gas heats most homes in Columbia-Tusculum, though electricity is common too, in a count that includes heat pumps, and the tune-up changes with the fuel. For gas, we work over the burners, igniter and flame sensor, leak-test the fitting, and look over the heat exchanger and the vent. An electric furnace has its elements and sequencers metered, its wiring inspected and its airflow confirmed. On either type, a single furnace takes about an hour.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Book Furnace Maintenance With Us',

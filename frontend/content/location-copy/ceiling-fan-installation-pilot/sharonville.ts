@@ -12,7 +12,7 @@ export const sharonville: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Sharonville. Can I have a fan put up?',
-      a: 'Check with the landlord, who approves the fan and schedules us. Under Ohio’s ORC 5321.04 (A)(4), a fan the landlord installed is the landlord’s to keep safe and running. We hang fans and stay clear of lease terms. A new remote battery or the winter switch on the motor housing is yours to handle.',
+      a: 'Yes, once the landlord agrees, since the landlord approves the fan and schedules us. Under Ohio’s ORC 5321.04 (A)(4), a fan the landlord installed is the landlord’s to keep safe and running afterward. We hang fans and stay clear of lease terms, and the small things, like a new remote battery or the winter switch on the motor housing, are yours to handle.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Sharonville',
-        body: 'A great room open to the upstairs in a 1990s house in Sharonville needs a long rod that brings the blades down where people sit, and broad blades to reach the far wall. Bedrooms in 1960s ranches and most apartment units have ordinary ceiling heights, so a compact fan hugging the ceiling suits them. A deck roof or screened porch takes a fan built to handle damp air. In a room with just one overhead light, pick a fan carrying its own light. A bigger airflow number on the carton means more breeze.',
+        body: 'A great room open to the upstairs in a 1990s house in Sharonville needs a long rod that brings the blades down where people sit, and broad blades to reach the far wall. Bedrooms in 1960s ranches and most apartment units have ordinary ceiling heights, so a compact fan hugging the ceiling suits them. A deck roof or screened porch takes a fan built to handle damp air. In a room with just one overhead light, pick a fan carrying its own light. Whatever the room, compare the airflow number on the carton, since a bigger figure means more breeze.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Sharonville',
-        body: 'In Sharonville, plenty of the fan calls we get could be settled without a visit. Shut off the breaker and snug each blade iron and the mounting bracket. A lingering rock usually goes away with the stick-on weights from the packet that shipped with the fan. Give a mute remote a battery before anything else, and check that the chain and wall toggle are both on. The direction slider rides on the motor housing. Call us instead for two-story ceilings, a box nobody rated for a fan, fresh wire or another switch, or a motor that hums, gives off heat you can smell or makes the lamps dip.',
+        body: 'In Sharonville, plenty of the fan calls we get could be settled without a visit. For a wobble, shut off the breaker and snug each blade iron and the mounting bracket, and if a lingering rock remains, the stick-on weights from the packet that shipped with the fan usually take care of it. Give a mute remote a battery before anything else, and check that the chain and wall toggle are both on. If the air seems to move the wrong way, the direction slider rides on the motor housing. Call us instead for two-story ceilings, a box nobody rated for a fan, fresh wire or another switch, or a motor that hums, gives off heat you can smell or makes the lamps dip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Sharonville',
@@ -40,7 +40,7 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians open the ceiling box and check its wire before mounting anything. A wobble that only needs weights gets weights. Anything more is anchored, wired and trued to code for a figure you signed off on.',
+      'Our licensed electricians open the ceiling box and check its wire before mounting anything, since that tells us what the fan can safely hang from. A wobble that only needs weights gets weights, and anything more is anchored, wired and trued to code for a figure you signed off on.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a ceiling fan in Sharonville?',

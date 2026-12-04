@@ -8,7 +8,7 @@ export const roselawn: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Roselawn has outlets that don’t work. What should I do?',
-      a: 'Write to your landlord or management about it and keep a copy. In Ohio, ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. They book the work, not the tenant. We rewire buildings, not leases.',
+      a: 'Write to your landlord or management about it and keep a copy. In Ohio, ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order, so dead outlets are theirs to fix, and they book the work rather than the tenant. We rewire buildings, not leases, so the call to us comes from them.',
     },
     {
       q: 'Does every 45237 address count as Roselawn for permits?',
@@ -31,20 +31,20 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Roselawn',
-        body: 'The test, not the building’s age, decides partial or whole. In Roselawn, partial often means dedicated circuits for one unit’s kitchen, replacing a few failed runs, or grounding the old two-prong outlets. If original or aluminum wiring turns up throughout, a full-building price goes beside the partial one, including fresh breakers, balanced circuits and a panel upgrade where the panel is out of room. The owner picks. Before calling, a tenant or super can look for a tripped GFCI in the kitchen or bath and see if a reset breaker stays on. A lone dead outlet is normally the outlet, a far smaller fix.',
+        body: 'The test, not the building’s age, decides partial or whole. In Roselawn, partial often means dedicated circuits for one unit’s kitchen, replacing a few failed runs, or grounding the old two-prong outlets. If original or aluminum wiring turns up throughout, a full-building price goes beside the partial one, including fresh breakers, balanced circuits and a panel upgrade where the panel is out of room, and the owner picks between them. Before anyone calls, a tenant or super can look for a tripped GFCI in the kitchen or bath and see if a reset breaker stays on, because a lone dead outlet is normally the outlet itself, a far smaller fix.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Roselawn',
-        body: 'In most cases tenants in Roselawn can stay in their apartments while the work goes on. We schedule unit by unit, room by room, and post notice ahead of each outage. The scope lists every wall and ceiling we’ll open. For Cincinnati addresses, Inspection Bureau, Inc. (IBI) reviews the electrical permit and inspects the finished job, and we arrange both. Some 45237 addresses lie in Reading or Amberley Village instead, so we confirm yours first.',
+        body: 'In most cases tenants in Roselawn can stay in their apartments while the work goes on, because we schedule unit by unit and room by room and post notice ahead of each outage. The scope lists every wall and ceiling we’ll open, so owners and tenants know what to expect. For Cincinnati addresses, Inspection Bureau, Inc. (IBI) reviews the electrical permit and inspects the finished job, and we arrange both. Some 45237 addresses lie in Reading or Amberley Village instead, so we confirm yours first.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Roselawn Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who know grounding and load balance in small apartment buildings do the work. Everything meets current code, tenants hear before each shutoff, and the owner approves scope and price up front.',
+      'Licensed electricians who know grounding and load balance in small apartment buildings do the work, and everything they install meets current code. Tenants hear before each shutoff, and the owner approves scope and price up front.',
     sharedFaqs: [
       {
         q: 'How much does rewiring an apartment building cost in Roselawn?',
-        a: 'After testing, the owner gets a flat rate. Building size, unit count, the number of circuits, how easily walls open and whether the panel needs updating all shape it. Nothing starts without approval, and financing can cover a single unit or the whole building.',
+        a: 'After testing, the owner gets a flat rate. It is shaped by the building size, the unit count, the number of circuits, how easily the walls open and whether the panel needs updating. Nothing starts without approval, and financing can cover a single unit or the whole building.',
       },
       {
         q: 'Can tenants stay home while you rewire a building in Roselawn?',
@@ -52,7 +52,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Why can’t a handyman rewire an apartment in Roselawn?',
-        a: 'The job means energized circuits and strict code. Done wrong, it brings shocks, fires, a failed inspection and trouble with insurers, and in a rental the tenants live with that risk. A licensed electrician understands grounding and load balance and takes out the permit.',
+        a: 'Because the job means energized circuits and strict code. Done wrong, it brings shocks, fires, a failed inspection and trouble with insurers, and in a rental the tenants are the ones living with that risk. A licensed electrician understands grounding and load balance and takes out the permit, so the work gets inspected.',
       },
     ],
   },

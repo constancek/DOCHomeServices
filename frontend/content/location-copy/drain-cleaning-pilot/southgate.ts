@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'A lot of apartment living is packed into Southgate, a small Campbell County city, so plenty of our drain work here is a shared stack where one kitchen’s grease ends up flooding someone else’s tub. Census figures place about two in five homes in buildings with five or more units, and about two in five households rent. The detached houses range from pre-war places with iron drains to builds of the 1980s and 1990s. Owners, landlords and associations book, renters go through management, and the price is fixed up front.',
   emergencyParagraph:
-    'Wastewater pooling around a basement drain or rising in a tub brings bacteria into the home, and infants, little kids and people with fragile immune systems take the brunt. Each hour lets it travel further into wallboard and flooring. In apartments, warn neighbors on your stack to hold off. We generally restore flow that day, weekend calls too.',
+    'Wastewater pooling around a basement drain or rising in a tub brings bacteria into the home, and infants, little kids and people with fragile immune systems take the brunt. Each hour lets it travel further into wallboard and flooring. In apartments, warn neighbors on your stack to hold off on water, since whatever they drain joins the same backup. We generally restore flow that day, weekend calls too.',
   commonIntro:
     'Between the apartment buildings and the older houses of Southgate, these are the warnings residents usually report.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Southgate',
-        body: 'The kitchen drain is the one we open most in Southgate. Cooking oil, crumbs and disposal sludge build up, and in an apartment building every kitchen on the stack adds to the same coating. Bathroom traps gather hair glued together with soap scum, and toilets give up once the line downstream shrinks. Slow drains on two floors at once mean the clog lives lower, in the stack or the building’s main line. Pulling the entire blockage brings back proper flow and gets rid of the trapped gunk that smells. On a lone shower, clean the strainer and give a plunger a few firm pumps.',
+        body: 'The kitchen drain is the one we open most in Southgate. Cooking oil, crumbs and disposal sludge build up, and in an apartment building every kitchen on the stack adds to the same coating. Bathroom traps gather hair glued together with soap scum, and toilets give up once the line downstream shrinks. Slow drains on two floors at once mean the clog lives lower, in the stack or the building’s main line. Pulling the entire blockage brings back proper flow and gets rid of the trapped gunk that smells. If only one shower is slow, clean the strainer and give a plunger a few firm pumps before you call.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Southgate',
@@ -37,7 +37,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Southgate',
-        body: 'Pouring a caustic opener down a shared stack burns a slim gap and leaves most of the clog for the next unit down. Repeated doses also chew at pipe, and the iron drains in the pre-war houses wear thin faster because of it. Mechanical cleaning takes the buildup off the walls, so the line stays open for many months longer.',
+        body: 'Pouring a caustic opener down a shared stack burns a slim gap through the clog and leaves most of it for the next unit down. Repeated doses also chew at the pipe itself, and the iron drains in the pre-war houses wear thin faster because of it. Mechanical cleaning works differently, taking the buildup off the walls so the line stays open for many months longer.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Southgate Choose Us for Drain Cleaning',

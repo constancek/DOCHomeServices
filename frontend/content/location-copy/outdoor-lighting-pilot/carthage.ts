@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage, the old village along Vine Street that hosts the Hamilton County Fair, more than two in three homes predate 1940, per Census figures. Many sit on narrow lots with a front porch, a back yard and sometimes a detached garage or alley gate lost in the dark. Around four households in ten rent, so landlords book a good share of our work, and exterior wiring this old is often worn. We test the circuit first, and you sign off on a price before any drilling or digging.',
+    'In Carthage, the old village along Vine Street that hosts the Hamilton County Fair, more than two in three homes predate 1940, per Census figures, and exterior wiring that old is often worn. Many sit on narrow lots with a front porch, a back yard and sometimes a detached garage or alley gate lost in the dark. Around four households in ten rent, so landlords book a good share of our work. Whoever books it, we test the circuit first, and you sign off on a price before any drilling or digging.',
   commonIntro:
     'Older single houses and doubles, whether owner-occupied or rented, account for most calls here, and the signs tend to look like this.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'The porch light at my rental in Carthage is broken. Who repairs it?',
-      a: 'If the landlord supplied the fixture, ORC 5321.04 (A)(4) makes Ohio landlords keep it safe and working. A tenant can still swap a bulb. Report the rest in writing and keep a dated copy. Leases aren’t our department, wiring is, so the landlord approves and schedules the repair.',
+      a: 'The landlord does, if they supplied the fixture, because ORC 5321.04 (A)(4) makes Ohio landlords keep it safe and working. A tenant can still swap a bulb, but report anything beyond that in writing and keep a dated copy. Leases aren’t our department, wiring is, so the landlord approves and schedules the repair.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Carthage',
-        body: 'Houses of this vintage usually start with line-voltage jobs on the building, such as the porch lantern, a lamp by each side or back door and a motion-sensing security light aimed over the rear yard. Farther from the house, low-voltage step and path markers wired to a transformer can guide you to a garage or gate without house wiring at every fixture. Everything carries a wet-location rating, because indoor fixtures fail outdoors, and LED throughout keeps electricity use low. When an outdoor light quits, it’s worth trying a new bulb, the switch, the breaker, a GFCI reset and the timer or photocell.',
+        body: 'Houses of this vintage usually start with line-voltage jobs on the building, such as the porch lantern, a lamp by each side or back door and a motion-sensing security light aimed over the rear yard. Farther from the house, low-voltage step and path markers wired to a transformer can guide you to a garage or gate without house wiring at every fixture. Everything carries a wet-location rating, because indoor fixtures fail outdoors, and LED throughout keeps electricity use low. If one of those outdoor lights quits later, it’s worth trying a new bulb, the switch, the breaker, a GFCI reset and the timer or photocell before calling.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Carthage',

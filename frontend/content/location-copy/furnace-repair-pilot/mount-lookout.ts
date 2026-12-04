@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'In Mount Lookout, a furnace call almost always means a gas unit squeezed into the basement of a prewar house. The median home here dates to 1938 by Census figures, so whatever furnace you own replaced at least one before it, and it often shares a cramped corner with old ductwork at the foot of narrow stairs. Gas heats 73.1% of homes, electricity most others. Many basements took water in the July 2026 flooding, which changes our first checks. You hear the diagnosis and the price before we start.',
+    'In Mount Lookout, a furnace call almost always means a gas unit squeezed into the basement of a prewar house. The median home here dates to 1938 by Census figures, so whatever furnace you own replaced at least one before it, and it often shares a cramped corner with old ductwork at the foot of narrow stairs. Gas heats 73.1% of homes and electricity most others. Many of those basements took water in the July 2026 flooding, so we look for flood damage to the furnace before anything else. You hear the diagnosis and the price before we start.',
   emergencyParagraph:
-    'January nights at CVG average about 23 degrees by NOAA normals, and an old Mount Lookout house loses heat fast once the burners stop. That hits babies, elderly parents and anyone ill hardest, and pipes along exterior walls can freeze. Most calls here see a technician at the door that day, Saturdays and Sundays too.',
+    'January nights at CVG average about 23 degrees by NOAA normals, and an old house in Mount Lookout loses heat fast once the burners stop. The cold hits babies, elderly parents and anyone ill hardest, and as the rooms cool, pipes along exterior walls can freeze. Because of that, most calls here see a technician at the door the same day, Saturdays and Sundays too.',
   commonIntro:
     'Mount Lookout furnaces are nearly all gas, tucked into the basements of prewar houses. Here’s what breaks most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Mount Lookout no-heat calls clear up before we arrive. The thermostat may have flipped to cool or run its batteries flat. In these basements the furnace power switch usually sits on a beam or the stair wall, and the breaker can trip after a storm. A filter caked with dust can shut things down, and the burner door has to sit tight or a safety switch keeps the furnace off. Fix one of those and heat returns? No visit needed. Smell gas: walk out, touch no switches, and call the gas company from the yard. With a CO alarm sounding, everyone leaves first. We diagnose, price, then retest.',
+        body: 'Plenty of Mount Lookout no-heat calls clear up before we arrive. The thermostat may have flipped to cool or run its batteries flat. In these basements the furnace power switch usually sits on a beam or the stair wall, and the breaker can trip after a storm. A filter caked with dust can shut things down, and the burner door has to sit tight or a safety switch keeps the furnace off. If fixing one of those brings the heat back, no visit is needed. If you smell gas, walk out, touch no switches, and call the gas company from the yard, and with a CO alarm sounding, everyone leaves first. When we do come out, we diagnose, price, then retest.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Lookout?',
-        body: 'Read the furnace label, not the house date. A 1938 house may be on a furnace installed only a few winters back, and a bad igniter, flame sensor or inducer on a unit that young is a straightforward fix. A cracked heat exchanger changes everything, because carbon monoxide can slip through it into the living space; we won’t leave that furnace running. One that spent hours underwater in July is often safer replaced than rebuilt. The City of Cincinnati Department of Buildings & Inspections issues the permit for a new unit, and we take care of it. A gas bill creeping up each winter is often the first hint.',
+        body: 'Read the furnace label, not the house date. A 1938 house may be on a furnace installed only a few winters back, and a bad igniter, flame sensor or inducer on a unit that young is a straightforward fix. A cracked heat exchanger changes everything, because carbon monoxide can slip through it into the living space, so we won’t leave that furnace running. One that spent hours underwater in July is often safer replaced than rebuilt. A gas bill creeping up each winter is often the first hint that a furnace is slipping. When a new unit is the answer, the City of Cincinnati Department of Buildings & Inspections issues the permit, and we take care of it.',
       },
     ],
     whyTitle: 'Why Mount Lookout Homeowners Call Us',
     whyParagraph:
-      'Prewar basements with low ceilings and patched ducts are normal work for us. Mount Lookout jobs get licensed, background-checked technicians, and a flat price you agree to before anything gets taken apart.',
+      'Prewar basements with low ceilings and patched ducts are normal work for us, so a cramped furnace corner doesn’t slow the repair. Mount Lookout jobs get licensed, background-checked technicians, and a flat price you agree to before anything gets taken apart.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Mount Lookout?',

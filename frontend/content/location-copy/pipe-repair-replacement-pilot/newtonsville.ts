@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Newtonsville has been part of Wayne Township since the village dissolved in 2019, and its houses are mostly from the 1960s through the 1990s. Census figures count about nine homes in ten as detached and owner-occupied, so the person calling us usually owns the pipes. Copper from those decades rarely wears through, which leaves soldered joints, worn stop valves and lines that freeze on a cold rural night as the usual faults. You get a fixed written price before we cut anything.',
   emergencyParagraph:
-    'Out in Wayne Township a split line can run a long while before anyone spots it, so shut the main at the first sound of running water. Wet subfloor grows mold, which hits asthma sufferers hardest. Around Cincinnati the January low averages about 23°F. Burst pipes in Newtonsville usually get our plumber that same day, Saturday or Sunday included.',
+    'Out in Wayne Township a split line can run a long while before anyone spots it, so shut the main at the first sound of running water. The longer it runs, the wetter the subfloor gets, and wet subfloor grows mold, which hits asthma sufferers hardest. Winter raises the odds of a split, with the January low around Cincinnati averaging about 23°F. Burst pipes in Newtonsville usually get our plumber that same day, Saturday or Sunday included.',
   commonIntro:
     'These four signs account for most pipe calls from owner-occupied houses around Newtonsville.',
   localFaqs: [

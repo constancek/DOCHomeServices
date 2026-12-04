@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'In St. Bernard, a fan job can mean a double, with the owner on one side and a tenant on the other. This village grew around P&G’s Ivorydale plant, and Census figures put its median house at 1955, with about one home in six in a two-unit building. Light boxes from that era were often set for a fixture, and plenty of rooms never had a fan. We look at the box first, say if a tightened mount or balanced blades will do, and quote before the fixture comes down.',
+    'In St. Bernard, a fan job can mean a double, with the owner on one side and a tenant on the other. This village grew around P&G’s Ivorydale plant, and Census figures put its median house at 1955, with about one home in six in a two-unit building. Light boxes from that era were often set to hold a fixture rather than a spinning fan, and plenty of rooms never had a fan at all. So we look at the box first, say if a tightened mount or balanced blades will do, and quote before the fixture comes down.',
   commonIntro:
     'Doubles, older single houses and a handful of apartment buildings account for the fan work we do in St. Bernard.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in St. Bernard',
-        body: 'Rooms in the older doubles and houses of St. Bernard are often on the small side, so a compact fan or a hugger that sits tight to the ceiling usually works best. Knock down a wall for an open first floor and you’ll want a bigger blade span. If one room has a taller ceiling than the rest, a down rod lowers the blades to where they help. Porch fans, front or back, need a weather rating. A room with one ceiling fixture should get a fan with a light, and a hot upstairs bedroom needs a strong airflow rating.',
+        body: 'Rooms in the older doubles and houses of St. Bernard are often on the small side, so a compact fan or a hugger that sits tight to the ceiling usually works best. The picture changes if you knock down a wall for an open first floor, because the bigger room wants a bigger blade span to move its air. If one room has a taller ceiling than the rest, a down rod lowers the blades to where they help. Porch fans, front or back, face damp outdoor air and need a weather rating. Inside, a room with only one ceiling fixture should get a fan with a light so it keeps its overhead light, and a hot upstairs bedroom needs a strong airflow rating to make a difference on summer nights.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in St. Bernard',
-        body: 'Not every fan complaint calls for an electrician. Tighten every screw holding a blade, and the ones on the bracket; they back out over time. The balancing kit that comes with most fans takes care of a mild wobble. Swap the remote’s battery, look at where the pull chain is set, and check the wall switch before assuming the motor is dead. Use the direction switch to match the season. We should handle a box with no fan rating, any new wiring or dedicated switch, a high ceiling, or a fan that hums, overheats or sets the lights flickering. Recessed lighting and new fixtures are ours too.',
+        body: 'Not every fan complaint calls for an electrician. A wobble often starts with loose hardware, so tighten every screw holding a blade and the ones on the bracket, since they back out over time, and if a mild wobble remains, the balancing kit that comes with most fans takes care of it. When a fan won’t run, swap the remote’s battery, look at where the pull chain is set, and check the wall switch before assuming the motor is dead. While you’re up there, use the direction switch to match the season. The jobs that do need us in St Bernard are a box with no fan rating, any new wiring or dedicated switch, a high ceiling, or a fan that hums, overheats or sets the lights flickering. Recessed lighting and new fixtures are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in St. Bernard',
-        body: 'Heat from the furnace in a double or an older house drifts upstairs and up to the ceilings, leaving the first floor chilly. Through the heating season, run the fan in reverse on low. It pulls cooler air up the middle and spills the warm air back down the walls without a draft. The rooms feel closer to the same temperature, and the furnace gets a breather. A securely hung fan handles both directions.',
+        body: 'Heat from the furnace in a double or an older house drifts upstairs and up to the ceilings, leaving the first floor chilly. Through the heating season, run the fan in reverse on low, so it pulls cooler air up the middle and spills the warm air back down the walls without a draft. The rooms feel closer to the same temperature, and the furnace gets a breather. A securely hung fan handles both directions, so the same fixture earns its place in summer too.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Ceiling Fans',

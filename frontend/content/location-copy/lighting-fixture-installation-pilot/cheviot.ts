@@ -27,15 +27,15 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Cheviot',
-        body: 'A worn-out fixture is often the cheapest facelift a room in Cheviot can get. When a light dies, start small. Put in a fresh bulb, flick the wall toggle, look at the panel for a tripped breaker, and if LED bulbs went onto an old dimmer, confirm that dimmer is LED-compatible. Once we drop the old canopy, we inspect three things, which are the box, the insulation on the conductors and the ground. Brittle or bare wire is put right to code. Then the new piece goes up snug, gets connected, and we flip it on and off at the switch with you.',
+        body: 'A worn-out fixture is often the cheapest facelift a room in Cheviot can get. When a light dies, though, start small before replacing anything: put in a fresh bulb, flick the wall toggle, look at the panel for a tripped breaker, and if LED bulbs went onto an old dimmer, confirm that dimmer is LED-compatible. If the fixture is coming out anyway, we drop the old canopy and inspect three things, which are the box, the insulation on the conductors and the ground. Brittle or bare wire is put right to code before anything new is attached. Then the new piece goes up snug and gets connected, and we flip it on and off at the switch with you.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Cheviot',
-        body: 'What holds a fixture up deserves as much attention as the splices. Our rule is simple. Anything heavy, chandeliers included, hangs from a box listed for that load, and any fixture with blades on it needs a box listed for fans. Plenty of ceilings across Cheviot were wired before grounding was standard, so a metal fixture may have to wait until a ground path is added. Putting light in a dark corner that never had any involves running fresh cable, maybe a new toggle by the door, and a permit in most places here. We file for it and book the inspection.',
+        body: 'What holds a fixture up deserves as much attention as the splices, and our rule for it is simple: anything heavy, chandeliers included, hangs from a box listed for that load, and any fixture with blades on it needs a box listed for fans. Plenty of ceilings across Cheviot were wired before grounding was standard, so a metal fixture may have to wait until a ground path is added. Putting light in a dark corner that never had any involves running fresh cable, maybe a new toggle by the door, and a permit in most places here. We file for it and book the inspection.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Cheviot',
-        body: 'Today’s fixtures mostly run LED bulbs, so the light stays even, the meter turns slower, the canopy stays cooler and the stepladder comes out rarely. Picture a dining room in Cheviot with a chandelier pooling light on the tablecloth and a lamp warming each corner. In the kitchen, pair the ceiling light with a small pendant above the sink, and give a long upstairs hall a second fixture near the top step.',
+        body: 'Today’s fixtures mostly run LED bulbs, so the light stays even, the meter turns slower, the canopy stays cooler and the stepladder comes out rarely. That leaves you free to think about where the light falls. Picture a dining room in Cheviot with a chandelier pooling light on the tablecloth and a lamp warming each corner. In the kitchen, pair the ceiling light with a small pendant above the sink, and give a long upstairs hall a second fixture near the top step so the stairs aren’t left in shadow.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Cheviot Choose Us for Light Fixtures',

@@ -27,11 +27,11 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Newtown',
-        body: 'Step one: power or gas off, hose on the drain cock, and the tank emptied until the grit stops coming. Minerals sink to the bottom of any heater, and that crust is what the flame or lower element fights through. Step two is the anode, a sacrificial rod that rusts so the steel shell can’t; if it’s down to bare core, you get a price for a fresh one. We lift the relief valve’s lever and follow its pipe. Burner, pilot, flue and gas fitting on gas units; elements plus thermostats on electric. Pre-1940 cellars get a gentle hand on old drain cocks. Your yes comes before any part.',
+        body: 'Step one is to shut off the power or gas, put a hose on the drain cock and empty the tank until the grit stops coming. Minerals sink to the bottom of any heater, and that crust is what the flame or lower element fights through. Step two is the anode, a sacrificial rod that rusts so the steel shell can’t; if it’s down to bare core, you get a price for a fresh one. We lift the relief valve’s lever and follow its pipe, then check burner, pilot, flue and gas fitting on gas units, or elements plus thermostats on electric ones. Pre-1940 cellars get a gentle hand on old drain cocks, and your yes comes before any part.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good reasons to book: a heater that runs fine yet has never been drained, a closing on a house with no service history attached, a fresh popping noise, or several rentals that can all be done in one trip around the village. Poor reasons: a shell that’s weeping water already, since no flush seals steel, and that’s replacement territory. Rust-tinted hot water, or a tank clearly near its last season, gets the same honest note from us: hold the money for its successor. Between our visits, a handy owner may bleed some water off the drain cock to carry loose grit out.',
+        body: 'A heater worth booking is one that runs fine yet has never been drained, one that came with a house at closing and no service history, one that has started a fresh popping noise, or several rentals that can all be done in one trip around the village. A shell that’s weeping water already is a poor reason, since no flush seals steel, and that’s replacement territory. Rust-tinted hot water, or a tank clearly near its last season, gets the same honest note from us: hold the money for its successor. Between our visits, a handy owner may bleed some water off the drain cock to carry loose grit out.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Newtown',

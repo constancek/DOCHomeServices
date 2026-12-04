@@ -4,13 +4,13 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'In Downtown Cincinnati, nearly everyone we fix plumbing for lives in an apartment. Census figures place over seven in ten homes in buildings of 50 or more units and close to nine in ten in renters’ hands, split between pre-1940 buildings and towers finished since 2010. Our customer is the owner or the property manager, and residents report problems to the front office. A seized shower cartridge, a toilet stuck refilling or water through a ceiling is the usual ticket. We diagnose, then management approves a set price.',
   emergencyParagraph:
-    'In a tower, one cracked angle stop or an overflowing bowl can drain into the apartments stacked beneath it, and each hour adds another ceiling. Have maintenance close the shutoff. Wet hallways can floor an older relative. After the first freeze, typically near October 25, exterior-wall pipes can freeze. Most calls get same-day help, weekends included.',
+    'In a tower, one cracked angle stop or an overflowing bowl can drain into the apartments stacked beneath it, and each hour adds another ceiling, so have maintenance close the shutoff right away. Wet hallways can floor an older relative. Cold brings its own risk, since after the first freeze, typically near October 25, exterior-wall pipes can freeze. Most calls get same-day help, weekends included.',
   commonIntro:
     'Pre-war buildings and new towers alike send these warnings to property managers in Downtown Cincinnati.',
   localFaqs: [
     {
       q: 'I rent in a tower in Downtown Cincinnati. Should I call a plumber myself?',
-      a: 'Send it to the leasing or management office, since the building owns the fixtures and books the work. In Ohio, ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied fixtures in working order. We handle the plumbing, not the lease. Meanwhile, the small valve behind the toilet stops an overflow.',
+      a: 'Send it to the leasing or management office, since the building owns the fixtures and books the work, and Ohio law backs that up, because ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied fixtures in working order. We handle the plumbing, not the lease. While you wait, the small valve behind the toilet stops an overflow.',
     },
     {
       q: 'How can water from another apartment end up in my ceiling in Downtown Cincinnati?',
@@ -37,7 +37,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Downtown Cincinnati',
-        body: 'If only one bathroom faucet in an apartment is weak, mineral grit in the aerator is the usual reason, so clean it before anything else. If a whole apartment or floor is weak, look at a valve or the branch line serving it. A kitchen sink that clogs repeatedly has a fouled trap or a partial blockage beyond it. We pick out which, level pressure from floor to floor and set up routine visits for managers.',
+        body: 'If only one bathroom faucet in an apartment is weak, mineral grit in the aerator is the usual reason, so clean it before anything else. If a whole apartment or floor is weak, the cause sits further back, at a valve or the branch line serving it. A kitchen sink that clogs repeatedly has a fouled trap or a partial blockage beyond it. We pick out which problem you have, level pressure from floor to floor, and set up routine visits for managers.',
       },
     ],
     whyTitle: 'Why Building Owners and Residents in Downtown Cincinnati Choose Us for Plumbing Repair',

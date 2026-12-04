@@ -31,7 +31,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Roselawn',
-        body: 'In Roselawn, spa hookups are a job we’d steer any owner or landlord away from, however handy. The work takes in changes at the panel, a dedicated GFCI breaker, a disconnect, bonding for the metal around the tub, proper grounding and a city inspection through Inspection Bureau, Inc. Bath water and 240 volts together leave no margin. Shortcuts end in nuisance trips, ruined pumps and heaters, fried control boards, or someone getting shocked. We bring correct breaker sizing, honest load math, a tested GFCI, separated neutral and hot wires, and solid ground connections.',
+        body: 'In Roselawn, spa hookups are a job we’d steer any owner or landlord away from doing themselves, however handy. The work takes in changes at the panel, a dedicated GFCI breaker, a disconnect, bonding for the metal around the tub, proper grounding and a city inspection through Inspection Bureau, Inc., and bath water and 240 volts together leave no margin on any of it. Shortcuts end in nuisance trips, ruined pumps and heaters, fried control boards, or someone getting shocked. Against that, we bring correct breaker sizing, honest load math, a tested GFCI, separated neutral and hot wires, and solid ground connections.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Roselawn',
@@ -40,7 +40,7 @@ export const roselawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Brick ranches, basement panels and landlord sign-offs are routine for our licensed electricians. They open your panel first, then put in the spa line, shutoff and bonding to code at the figure you approved, as safety work.',
+      'Brick ranches, basement panels and landlord sign-offs are routine for our licensed electricians. They open your panel first, then treat the spa line, shutoff and bonding as the safety work it is, installing all of it to code at the figure you approved.',
     sharedFaqs: [
       {
         q: 'How much should I budget for hot tub wiring in Roselawn?',
@@ -52,7 +52,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Is a panel upgrade needed for a hot tub in Roselawn?',
-        a: 'Sometimes. A sixty-year-old panel often has neither the space nor the capacity, while a replaced one may be fine. We inspect it, tell you what we found, and talk through every option with you before work begins.',
+        a: 'Sometimes, and the age of the panel usually decides it. A sixty-year-old panel often has neither the space nor the capacity for a spa circuit, while one that has already been replaced may be fine. We inspect it, tell you what we found, and talk through every option with you before work begins.',
       },
     ],
   },

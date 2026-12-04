@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Off Rose Hill and Clinton Springs in North Avondale, the big prewar houses often keep their garage down at the back fence, with one socket glowing off a cable the original owners strung. Proper light there needs new fixtures and often a sturdier feed. Census figures put the median build year at 1938, nearly two-thirds of homes predate 1940, and about a third are apartments. We look at how you use the garage, test what that old cable can carry and price it all first.',
+    'Off Rose Hill and Clinton Springs in North Avondale, the big prewar houses often keep their garage down at the back fence, with one socket glowing off a cable the original owners strung. Census figures bear that out, putting the median build year at 1938, with nearly two-thirds of homes predating 1940 and about a third of them apartments. Proper light in one of those garages needs new fixtures and often a sturdier feed, so we look at how you use the garage, test what that old cable can carry and price it all first.',
   commonIntro:
     'In North Avondale, these are the garages owners most often ask us to light.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in North Avondale',
-        body: 'Behind these older homes we mostly mount ceiling-style LED or shop fixtures where the lone socket used to be. They light far more of the room for much less electricity, hardly warm up and outlive that old bulb many times over. Few back-lot garages here have heat, and with January nights at CVG bottoming out around 23°F on average (NOAA normals), we only choose fixtures that start cold. A white close to 4000K keeps colors honest. We move from how the space gets used and the condition of the wiring to placement, install, testing and a final check against electrical standards.',
+        body: 'Behind these older homes we mostly mount ceiling-style LED or shop fixtures where the lone socket used to be. They light far more of the room for much less electricity, hardly warm up and outlive that old bulb many times over. Few back-lot garages here have heat, and with January nights at CVG bottoming out around 23°F on average (NOAA normals), we only choose fixtures that start cold. A white close to 4000K keeps colors honest. The work itself starts with how you use the space and the condition of the wiring, then moves through placement, install and testing, and ends with a final check against electrical standards.',
       },
       {
         title: 'Garage Lighting Layouts in North Avondale',
-        body: 'Prewar garages here tend to be narrow and deep, with storage shoved to the back. Even a hotter bulb by the door leaves that rear half in the dark. We stagger fixtures from the door to the back wall, lighting the car, the shelves and the potting bench until nothing hides. Stored tools and the cracked, uneven slab typical of an old garage become easy to see, which means fewer trips. Most of these jobs wrap up in a few hours, longer if the feed from the house needs work.',
+        body: 'Prewar garages here tend to be narrow and deep, with storage shoved to the back, so even a hotter bulb by the door leaves that rear half in the dark. We stagger fixtures from the door to the back wall instead, lighting the car, the shelves and the potting bench until nothing hides. Once lit, stored tools and the cracked, uneven slab typical of an old garage become easy to see, which means fewer trips. Most of these jobs wrap up in a few hours, longer if the feed from the house needs work.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in North Avondale',
@@ -48,11 +48,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'How long does garage lighting installation take in North Avondale?',
-        a: 'Most wrap up within a few hours. A garage by the back fence that needs a fresh feed takes longest, and a simple layout on sound wiring at the short end. We set out the plan on arrival, and qualifying homeowners can finance the work.',
+        a: 'Most wrap up within a few hours. A simple layout on sound wiring sits at the short end, while a garage by the back fence that needs a fresh feed takes longest. We set out the plan on arrival, and qualifying homeowners can finance the work.',
       },
       {
         q: 'Which garage lights suit an older house in North Avondale?',
-        a: 'Sealed LED shop or ceiling-mounted fixtures rated for cold starts, in a neutral white. They keep dust and damp out of an old brick garage, light at once in January and ask for little beyond a wipe of the lens now and then.',
+        a: 'We’d fit sealed LED shop or ceiling-mounted fixtures rated for cold starts, in a neutral white. They keep dust and damp out of an old brick garage, light at once in January and ask for little beyond a wipe of the lens now and then.',
       },
     ],
   },

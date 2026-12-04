@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, furnace maintenance splits between two eras of house. By Census figures, 17.5% of homes predate 1940, and the median one was finished in 1964. Those older basements usually hold a replacement furnace piped into a brick chimney meant for an earlier heater, so the flue, the draft and the heat exchanger get more of our time. Gas heats a majority of homes. You hear the figure before any tool comes out, and if yours needs nothing, we’ll say it.',
+    'In Lakeside Park, furnace maintenance splits between two eras of house. By Census figures, 17.5% of homes predate 1940, and the median one was finished in 1964. Gas heats a majority of homes, and those older basements usually hold a replacement furnace piped into a brick chimney meant for an earlier heater, so the flue, the draft and the heat exchanger get more of our time. You hear the figure before any tool comes out, and if yours needs nothing, we’ll say it.',
   commonIntro:
     'Here’s what tends to get an owner in Lakeside Park on the phone about a tune-up:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book us in Lakeside Park if the furnace’s history is blank, if you bought the place this year, or if it has picked up a squeal, a rattle, short run times or a scorched smell outlasting the first chilly week. Don’t book us for a furnace we went through last fall that still runs quietly. A furnace blowing cold is a Furnace Repair job. If we’ve already shown you a crack in the heat exchanger, spend that money on the replacement fund. Heat pump and boiler owners belong on those service pages. Your part, between yearly visits: a fresh filter when the old one looks dirty, open registers, thermostat batteries.',
+        body: 'Book us in Lakeside Park if the furnace’s history is blank, if you bought the place this year, or if it has picked up a squeal, a rattle, short run times or a scorched smell outlasting the first chilly week. Don’t book us for a furnace we went through last fall that still runs quietly. A furnace blowing cold is a Furnace Repair job. If we’ve already shown you a crack in the heat exchanger, spend that money on the replacement fund. Heat pump and boiler owners belong on those service pages. Between yearly visits, your part is a fresh filter when the old one looks dirty, open registers and fresh thermostat batteries.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Lakeside Park',
@@ -40,7 +40,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Book Furnace Maintenance With Us',
     whyParagraph:
-      'Lakeside Park is mostly owner-occupied houses, and our days are spent in basements where a newer furnace meets an old chimney. Every employee has passed background checks and drug tests; technicians carry licenses and insurance; you approve the flat price.',
+      'Lakeside Park is mostly owner-occupied houses, and our days are spent in basements where a newer furnace meets an old chimney. Every employee has passed background checks and drug tests, the technicians carry licenses and insurance, and you approve the flat price before work begins.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance run in Lakeside Park?',

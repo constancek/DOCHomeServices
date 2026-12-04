@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Lincoln Heights',
-        body: 'Most houses in the village need sound fixtures on the walls before anything else, starting with a dependable lamp beside each door and a sensor-triggered head watching the rear or side, all on line voltage. A low-voltage set fed from a 12-volt transformer can follow, running markers beside the walk and some accent lamps on the planting. Hardware that sees rain must be wet-listed, or it rusts out early. We fit LED, which draws less power. When a lamp quits, try a new bulb, check the switch and breaker, and push reset on a tripped GFCI receptacle.',
+        body: 'Most houses in the village need sound fixtures on the walls before anything else, starting with a dependable lamp beside each door and a sensor-triggered head watching the rear or side, all on line voltage. Once those are in, a low-voltage set fed from a 12-volt transformer can follow, running markers beside the walk and some accent lamps on the planting. Hardware that sees rain must be wet-listed, or it rusts out early, and we fit LED throughout because it draws less power. When a lamp quits later, try a new bulb, check the switch and breaker, and push reset on a tripped GFCI receptacle.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Lincoln Heights',
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Lincoln Heights',
-        body: 'NOAA puts the January low around 23°F, so anything wired outdoors must cope with freeze-thaw. Expect jacketed burial wire, gel-packed splices, GFCI on the feed and a separate circuit if the house line is already loaded, plus a transformer sized for even light. Trenching and any inside switch are priced first. A fixture full of water or a breaker that keeps tripping should stay off until it has been checked. Where a permit is needed, we secure it.',
+        body: 'NOAA puts the January low around 23°F, so anything wired outdoors must cope with freeze-thaw. Expect jacketed burial wire, gel-packed splices, GFCI on the feed and a separate circuit if the house line is already loaded, plus a transformer sized for even light, with the trenching and any inside switch priced before we start. Even with all that, a fixture full of water or a breaker that keeps tripping should stay off until it has been checked. Where a permit is needed, we secure it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Outdoor Lighting',
@@ -48,7 +48,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'How long will outdoor lighting installation take?',
-        a: 'Most projects are done within one day. New door lamps and a rear sensor light normally fit, whether or not tenants are home. Several rental houses at once, or work requiring added wiring, take longer, and we schedule around whoever lives there.',
+        a: 'Most projects are done within one day. New door lamps and a rear sensor light normally fit in that day, whether or not tenants are home. Several rental houses at once, or work requiring added wiring, take longer, and we schedule those around whoever lives there.',
       },
       {
         q: 'What separates low-voltage yard lights from line-voltage fixtures?',

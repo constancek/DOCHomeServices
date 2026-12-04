@@ -12,7 +12,7 @@ export const parkHills: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Park Hills, can I get new basement lights put in?',
-      a: 'Your landlord or property manager decides and books it. New fixtures, circuits or ceiling work need the owner’s approval. You can still change a bulb. If you own a townhouse with its own basement, you book with us directly and get a quote first.',
+      a: 'Your landlord or property manager decides and books it, because new fixtures, circuits or ceiling work need the owner’s approval. You can still change a bulb yourself. If you own a townhouse with its own basement, though, you make the call, book with us directly and get a quote first.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Park Hills',
-        body: 'Basements in Park Hills often mix a workout corner, a desk and storage, so layered light fits. Downlights spread the base brightness. A task light covers the desk, workbench or weight bench, an accent can frame a TV wall, and LED tape under shelving keeps the storage side readable. Placement clears the dark patches. In newer houses with bare joists, the cable goes in quickly. Older basements finished later, under drywall or tiles, take more time because we work above or open the ceiling. Most jobs finish within a day.',
+        body: 'Basements in Park Hills often mix a workout corner, a desk and storage, so layered light fits, with each layer doing a different job. Downlights spread the base brightness, placed to clear the dark patches. A task light covers the desk, workbench or weight bench, an accent can frame a TV wall, and LED tape under shelving keeps the storage side readable. In newer houses with bare joists, the cable goes in quickly, while older basements finished later, under drywall or tiles, take more time because we work above or open the ceiling. Most jobs finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Park Hills',
@@ -48,7 +48,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'How long does lighting a basement in Park Hills take?',
-        a: 'Usually a day. Most installs finish within a day, with the light count and the room’s shape setting the pace. A newer basement with bare joists goes faster than an older finished ceiling that we have to wire from above or open up.',
+        a: 'Usually a day, with the light count and the room’s shape setting the pace. A newer basement with bare joists goes faster than an older finished ceiling, because there we have to wire from above or open it up.',
       },
       {
         q: 'Will basement lighting raise what my home in Park Hills is worth?',

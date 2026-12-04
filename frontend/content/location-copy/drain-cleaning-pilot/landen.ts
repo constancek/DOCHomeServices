@@ -4,7 +4,7 @@ export const landen: LocationServiceCopy = {
   localParagraph:
     'In Landen, drain work mostly happens in houses and townhomes from the 1980s and 1990s spread around Landen Lake. Census figures show about seven in ten homes went up in those two decades, and roughly one in seven is a townhome or condo. Pipe that young seldom fails on its own, so the trouble is daily use, chiefly cooking fat in the kitchen run and hair in the upstairs baths. Attached units sometimes share a main. We trace the cause, and you okay a fixed price before work begins.',
   emergencyParagraph:
-    'A main that backs up into a lower-level bath or the tub leaves contaminated water that babies and anyone with a fragile immune system should stay well away from. Carpet pad and drywall soak in more of it hour by hour. Shut off all water use, and expect most of these cleared the same day, Saturday and Sunday included.',
+    'A main that backs up into a lower-level bath or the tub leaves contaminated water that babies and anyone with a fragile immune system should stay well away from. The longer it sits, the more of it the carpet pad and drywall soak in, so stop all water use in the house right away, since every flush or rinse upstairs adds to the backup. We clear most of these the same day, Saturday and Sunday included.',
   commonIntro:
     'Across the subdivisions and townhome rows of Landen, drain trouble usually shows up in these ways.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Landen',
-        body: 'In Landen, the kitchen line gets the most calls, because grease, food scraps and disposal waste coat it a little more with each meal. Upstairs bathrooms follow, with hair and soap scum gathering under the stopper and in the shower drain. Toilets clog on wipes and heavy paper. When fixtures on two floors start acting up at once, or a townhome drain backs up from next door, the main line is the place to look. Pulling hair from the strainer and a few strokes of a plunger is a good first try on one drain. Cleaning takes out the whole clog so flow comes back fully.',
+        body: 'In Landen, the kitchen line gets the most calls, because grease, food scraps and disposal waste coat it a little more with each meal. Upstairs bathrooms follow, with hair and soap scum gathering under the stopper and in the shower drain, and toilets clog on wipes and heavy paper. When fixtures on two floors start acting up at once, or a townhome drain backs up from next door, the main line is the place to look. Pulling hair from the strainer and a few strokes of a plunger is a good first try on one drain, though it often just moves the clog along; cleaning takes out the whole clog so flow comes back fully.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Landen',
-        body: 'Finding the cause comes first, and a camera goes in when a stoppage sits deep, keeps returning or slows fixtures on two floors. The cable deals with a lone plug near a fixture. Hydro jetting, a high-pressure water spray that strips the inside of the pipe, is how we clean out fat-glazed kitchen runs and mains that refill with sludge. Sewer pipe from the 1980s can still let roots in or sink into a belly, and the screen makes that obvious. Damaged pipe is a separate repair. Before leaving, we run the fixtures hard, pass along a few kitchen habits and offer an annual cleaning.',
+        body: 'Finding the cause comes first, and a camera goes in when a stoppage sits deep, keeps returning or slows fixtures on two floors. The cable deals with a lone plug near a fixture, while hydro jetting, a high-pressure water spray that strips the inside of the pipe, is how we clean out fat-glazed kitchen runs and mains that refill with sludge. The camera also catches what cleaning can’t fix: sewer pipe from the 1980s can still let roots in or sink into a belly, and the screen makes that obvious. Damaged pipe is a separate repair. Before leaving, we run the fixtures hard, pass along a few kitchen habits and offer an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Landen',

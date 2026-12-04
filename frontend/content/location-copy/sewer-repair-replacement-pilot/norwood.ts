@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'In Norwood, a lateral that has lasted as long as the house is the usual culprit. Census figures show two in three homes in this city went up in 1939 or earlier, so clay seams have loosened and cast iron has rusted thin for generations. About a quarter of homes sit in buildings of two to four units, where one pipe out may drain several flats, and slightly over half of households rent. Before we excavate anything, you watch the scope video and approve a fixed price on paper.',
+    'In Norwood, a lateral that has lasted as long as the house is the usual culprit. Census figures show two in three homes in this city went up in 1939 or earlier, so clay seams have loosened and cast iron has rusted thin for generations. About a quarter of homes sit in buildings of two to four units, where one pipe out may drain several flats, and slightly over half of households rent. Whether the owner lives upstairs or rents every flat, you watch the scope video and approve a fixed price on paper before we excavate anything.',
   emergencyParagraph:
     'Sewage welling out of a basement floor drain in Norwood means the main has given way. Steer small children, and anyone whose immunity is low, well clear of it, and ask the whole building to stop flushing and running taps. We have a plumber at most sewer calls in Norwood that same day, weekends no different.',
   commonIntro:
@@ -33,11 +33,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Norwood',
-        body: 'A lone bad seam or one rusted-out length usually means a spot repair, and the dig stays that size. Clay or cast iron giving out at several points tips the decision toward a new line. Where the existing pipe permits, we pull a replacement through it trenchless or reline it, leaving the lawn and drive mostly untouched, though a crushed stretch may still need opening. Each route arrives with its own written figure first. We pull the permit where code requires one, and the scope goes back through once the new section is in.',
+        body: 'A lone bad seam or one rusted-out length usually means a spot repair, and the dig stays that size. When clay or cast iron is giving out at several points, patching one spot only moves the next failure down the line, so the decision tips toward a new line. Where the existing pipe permits, we pull a replacement through it trenchless or reline it, leaving the lawn and drive mostly untouched, though a crushed stretch may still need opening. Whichever route fits, it arrives with its own written figure first so you can compare. We pull the permit where code requires one, and once the new section is in, the scope goes back through to confirm the work.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Norwood',
-        body: 'For older homes in Norwood, scoping the lateral every couple of years makes good sense, and buyers should do it before closing. If a backup returns within a season, that is another reason to look. A scheduled cleanout rods away grease, soap and root hair, keeping a pre-war line moving between inspections, and each old recording gives the next visit something to compare with.',
+        body: 'For older homes in Norwood, scoping the lateral every couple of years makes good sense, and buyers should do it before closing, as should anyone whose backup returns within a season. Between inspections, a scheduled cleanout rods away grease, soap and root hair and keeps a pre-war line moving, and each old recording gives the next visit something to compare with.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Norwood Choose Us for Sewer Repair',

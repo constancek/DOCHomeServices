@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is small and almost all detached houses, and 51.7% of them date to 1939 or earlier, by Census figures. That puts most furnaces in old basements near the river, vented into masonry chimneys, with ductwork drawn for a furnace long gone. Gas heats 64.4% of homes. A high-efficiency replacement needs a PVC vent through an outside wall and a drain for condensate, and a water heater still in the chimney may need a liner. Flat price first; if a repair beats replacing, we quote the repair.',
+    'Bromley is small and almost all detached houses, and 51.7% of them date to 1939 or earlier, by Census figures. That puts most furnaces in old basements near the river, vented into masonry chimneys, with ductwork drawn for a furnace long gone. Gas heats 64.4% of homes, and swapping one of those furnaces for a high-efficiency model changes the venting: it needs a PVC vent through an outside wall and a drain for condensate, and a water heater left alone in the chimney may need a liner. You get a flat price first, and if a repair beats replacing, we quote the repair.',
   emergencyParagraph:
-    'Bromley’s roughly 100 freezing nights a year (NOAA) hit infants, elders and the sick first. If you smell gas, get out without touching switches and call the gas company outside. If the CO alarm sounds, leave. A cracked heat exchanger keeps it off. Stocked furnaces go in same day on most calls, weekends too, or we explain that day.',
+    'Bromley’s roughly 100 freezing nights a year (NOAA) hit infants, elders and the sick first when the heat fails. If you smell gas, get out without touching switches and call the gas company from outside. If the CO alarm sounds, leave, and if we find a cracked heat exchanger, the furnace stays off. Stocked furnaces go in same day on most calls, weekends too, or we explain the plan that day.',
   commonIntro:
     'Down on the low ground by the Ohio in Bromley, most furnace replacements trace back to these:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'Should a furnace in Bromley be repaired or replaced?',
-        a: 'Repair a younger furnace with one failed part; we’ll tell you when that’s the case. Replace one with a cracked heat exchanger, constant breakdowns, parts that are out of production, or rooms the heat never reaches. We quote both ways, and you decide.',
+        a: 'Repair a younger furnace with one failed part, and we’ll tell you when that’s the case. Replacement makes more sense once there’s a cracked heat exchanger, constant breakdowns, parts that are out of production, or rooms the heat never reaches, because a repair won’t settle any of those for long. We quote both ways, and you decide.',
       },
       {
         q: 'Is same-day furnace replacement possible in Bromley?',

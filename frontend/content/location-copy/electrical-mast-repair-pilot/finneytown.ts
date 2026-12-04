@@ -32,11 +32,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Finneytown',
-        body: 'In Finneytown, storms bring most mast calls. A branch resting on the service drop hangs its weight on the house end, since the pole is planted deep, and the mast on a 1950s roof slowly folds toward the street. Gusts do it slowly. Once it tilts, the seal at the roof cracks open and the hook the drop hangs from pulls loose. Rain gets inside, and the utility keeps the power off. Take questions about storm damage on your side to your own insurer, not the utility. Afterward, check from the lawn that the pipe is upright, the weatherhead snug and the meter box untipped.',
+        body: 'In Finneytown, storms bring most mast calls. A branch resting on the service drop hangs its weight on the house end, since the pole is planted deep, and the mast on a 1950s roof slowly folds toward the street; strong gusts do the same over time. Once it tilts, the seal at the roof cracks open and the hook the drop hangs from pulls loose. Rain then gets inside, and the utility keeps the power off until the mast is put right. Questions about storm damage on your side go to your own insurer, not the utility. After a storm passes, check from the lawn that the pipe is upright, the weatherhead snug and the meter box untipped.',
       },
       {
         title: 'The Utility’s Side and Yours in Finneytown',
-        body: 'The utility’s ownership ends where its line from the pole meets your house, though the meter is theirs too. The steel pipe, the weatherhead, the riser, the cable on the wall and the meter box are yours. A job runs in a fixed order, with a disconnect, our day of work, the inspection and then the reconnect. Power can’t return early, so the permit gets filed when you book.',
+        body: 'The utility’s ownership ends where its line from the pole meets your house, though the meter is theirs too. The steel pipe, the weatherhead, the riser, the cable on the wall and the meter box all belong to you. A job runs in a fixed order, with a disconnect, our day of work, the inspection and then the reconnect, and because power can’t return early, the permit gets filed when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Mast Repair',
@@ -45,7 +45,7 @@ export const finneytown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price mast repair in Finneytown?',
-        a: 'The quote is a flat rate that comes after the inspection. A small repair and a whole new mast are priced very differently, and the amount of cable and flashing involved and the permit move it as well. Qualifying homeowners can spread the cost with financing. You approve it before any work.',
+        a: 'The quote is a flat rate that comes after the inspection, and you approve it before any work. A small repair and a whole new mast are priced very differently, and the amount of cable and flashing involved and the permit move it as well. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How many days does mast replacement take in Finneytown?',
@@ -53,7 +53,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'Do storms cause most service mast damage?',
-        a: 'They cause the bulk of it. When a branch weighs down the drop or a windy season keeps tugging on it, the mast gives way before the pole does. A leaning mast loosens the roof seal, lets rain down the conduit and has to be fixed before the power goes back on.',
+        a: 'They cause the bulk of it. When a branch weighs down the drop or a windy season keeps tugging on it, that strain pulls on the house end of the line, and the mast gives way before the pole does. Once it leans, the roof seal around it loosens and rain finds its way down the conduit, so a leaning mast has to be fixed before the power goes back on.',
       },
     ],
   },

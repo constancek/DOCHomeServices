@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'In East Price Hill, two eras sit block by block. Census figures give the older streets a 1938 median, and other pockets came later. Pre-war frame houses and doubles were laid out for a radio and a lamp, so bedrooms borrow power from the hall and a few receptacles never got a ground. The sixties apartments often lack GFCIs at kitchen counters and bathroom sinks. Renters fill six of ten homes, so owners approve most jobs. Testing comes first, honesty about resets second, and a written price third.',
+    'In East Price Hill, two eras sit block by block. Census figures give the older streets a 1938 median, and other pockets came later. Pre-war frame houses and doubles were laid out for a radio and a lamp, so bedrooms borrow power from the hall and a few receptacles never got a ground. The sixties apartments have a different gap, often lacking GFCIs at kitchen counters and bathroom sinks. Renters fill six of ten homes, so owners approve most jobs. Whoever books, testing comes first, then an honest word if a reset is all it needs, and a written price after that.',
   emergencyParagraph:
-    'Anywhere in East Price Hill, a receptacle turning brown, crackling or giving off heat, a plastic-burning smell, a zap from a plate, a plug stuck in a melted face, or a breaker refusing to stay set is same-day work. Throw that breaker if you can stay dry and clear. Smoke or flames mean everyone out, then 911. Weekends count too.',
+    'Anywhere in East Price Hill, a receptacle turning brown, crackling or giving off heat, a plastic-burning smell, a zap from a plate, a plug stuck in a melted face, or a breaker refusing to stay set is same-day work, weekends included. Throw that breaker if you can stay dry and clear while you do it, and if there is smoke or flame, get everyone out and then call 911.',
   commonIntro: 'Between the frame doubles and the sixties apartment buildings, these four come up most in East Price Hill.',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in East Price Hill',
-        body: 'Code lists five places for GFCIs, namely kitchens, bathrooms, garages, basements and outdoors. In East Price Hill, the gaps cluster in original bathrooms, basements under pre-war doubles, and the counters of sixties apartments. Here’s the mechanism. Current leaving on the hot conductor should match current returning on the neutral, and once a sensor inside sees them drift, it assumes a person may be the missing path and trips quickly. Wetness isn’t measured. Damp rooms just breed those leaks. USB receptacles help in a shared flat where everyone charges a phone at once, a comfort rather than a safeguard.',
+        body: 'Code lists five places for GFCIs, namely kitchens, bathrooms, garages, basements and outdoors. In East Price Hill, the gaps cluster in original bathrooms, basements under pre-war doubles, and the counters of sixties apartments. The device itself is simple. Current leaving on the hot conductor should match current returning on the neutral, and once a sensor inside sees them drift, it assumes a person may be the missing path and trips quickly. It doesn’t measure wetness at all; damp rooms simply breed those leaks, which is why code puts GFCIs there. USB receptacles help in a shared flat where everyone charges a phone at once, though they are a comfort rather than a safeguard.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in East Price Hill',
-        body: 'Tenants and owners in East Price Hill should try a short routine before calling. Go room to room looking for any GFCI with a raised center button, because it can switch off receptacles elsewhere, and press it. In the breaker box, a tripped handle usually rests between on and off, so push it fully off, then on, once. Some front rooms run a lamp outlet from the switch by the door. USB faces and smart switches are extras that don’t mend wiring. A warm plate, humming, brown marks, sparks, or a breaker that won’t survive a second reset mean hands off.',
+        body: 'Tenants and owners in East Price Hill should try a short routine before calling. Go room to room looking for any GFCI with a raised center button, because it can switch off receptacles elsewhere, and press it. In the breaker box, a tripped handle usually rests between on and off, so push it fully off, then on, once. If the dead outlet is in a front room, try the switch by the door, since some of those rooms run a lamp outlet from it. A USB face or a smart switch won’t mend the wiring behind it, so those extras wait until the fault is found. A warm plate, humming, brown marks, sparks, or a breaker that won’t survive a second reset mean hands off.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in East Price Hill',
-        body: 'Ahead of any new receptacle in East Price Hill, our electrician load-tests the panel and traces the plaster-buried runs. Where capacity is gone or the cable is the actual problem, you hear why, and Electrical Panel Replacement or Home Rewiring is quoted on a separate line for the owner to accept or skip. Code governs every device, and Inspection Bureau, Inc. (IBI) inspects permitted jobs for the city.',
+        body: 'Ahead of any new receptacle in East Price Hill, our electrician load-tests the panel and traces the plaster-buried runs, because a new outlet depends on what feeds it. Where capacity is gone or the cable is the actual problem, you hear why, and Electrical Panel Replacement or Home Rewiring is quoted on a separate line for the owner to accept or skip. Code governs every device, and Inspection Bureau, Inc. (IBI) inspects permitted jobs for the city.',
       },
     ],
     whyTitle: 'Why Tenants and Owners in East Price Hill Choose Us for Switches and Outlets',

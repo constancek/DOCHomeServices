@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Wyoming grew fastest in the 1950s, and Census figures put the median house at 1954, so most tankless jobs here start in a post-war basement. The unit hangs on the foundation wall, the gas supply is often enlarged back toward the meter, and a separate exhaust pipe goes out through the wall, because the furnace keeps the old chimney to itself. Victorians around the Village usually mean a longer exhaust run. Gas heat is the norm in Wyoming. You approve one flat figure before a fitting is cut.',
+    'Wyoming grew fastest in the 1950s, and Census figures put the median house at 1954, so most tankless jobs here start in a post-war basement. With gas heat the norm in Wyoming, the furnace keeps the old chimney to itself, so the unit hangs on the foundation wall with a separate exhaust pipe out through the wall, and the gas supply is often enlarged back toward the meter. Victorians around the Village usually mean a longer exhaust run. You approve one flat figure before a fitting is cut.',
   emergencyParagraph:
-    'Puddle under the unit: close the cold inlet shutoff beneath it, then the gas cock or breaker. Rotten-egg odor: walk out, switches untouched, nothing relit, and dial the gas company from the lawn. Carbon monoxide alarm sounding: household outside first. Newborns, frail parents and anyone sick feel lost hot water soonest. Most calls are same day, weekends too.',
+    'If there’s a puddle under the unit, close the cold inlet shutoff beneath it, then the gas cock or breaker. A rotten-egg odor means walking out with switches untouched and nothing relit, then dialing the gas company from the lawn. When a carbon monoxide alarm sounds, get the household outside first. Newborns, frail parents and anyone sick feel lost hot water soonest, which is why most calls are same day, weekends too.',
   commonIntro:
     'Calls from Wyoming tend to start one of four ways.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Post-war basements, Village houses and gas supplies that need enlarging: that’s our tankless work in Wyoming. Licensed and insured, background-checked crews, family owned since 1993, and the job is put right or you owe nothing.',
+      'Post-war basements, Village houses and gas supplies that need enlarging are the everyday run of our tankless work in Wyoming. Our crews are licensed, insured and background-checked, the company has been family owned since 1993, and the job is put right or you owe nothing.',
     sharedFaqs: [
       {
         q: 'What will a tankless water heater cost me in Wyoming?',
@@ -54,7 +54,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         q: 'Do tankless heaters need upkeep?',
-        a: 'Yes, a descaling visit each year. Someone handy can shut the isolation valves and wash out the inlet screen in between. Pumping the descaler through, and anything touching the burner, gas valve or exhaust, belongs with us.',
+        a: 'Yes, a descaling visit each year. In between, someone handy can shut the isolation valves and wash out the inlet screen, which catches grit before it reaches the heater. Pumping the descaler through the unit, and anything touching the burner, gas valve or exhaust, belongs with us.',
       },
     ],
   },

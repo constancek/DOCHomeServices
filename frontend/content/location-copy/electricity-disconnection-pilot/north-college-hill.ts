@@ -4,7 +4,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
     'Galbraith Road and the blocks around it are mostly postwar, Census figures show, with roughly half the houses built from 1940 through 1959 and a quarter older. That shapes a disconnection in North College Hill. The utility waits for a licensed electrician to correct the owner’s equipment and, usually, for an inspector’s approval, and a postwar panel with skimpy grounding gives that inspector more to write up. With so many rentals, the person approving our quote is often a landlord. We diagnose, then commit to a written figure.',
   emergencyParagraph:
-    'Once the meter is dead in North College Hill, furnace, air conditioner and sump pump drop out together, and grandparents or an infant feel it soonest. Keep clear of a meter box swinging loose on the wall. Report a fallen line to 911, then Duke Energy Ohio. Our electricians reach most calls that day, Saturdays and Sundays included.',
+    'Once the meter is dead in North College Hill, furnace, air conditioner and sump pump drop out together, and grandparents or an infant feel it soonest. While you wait, keep clear of a meter box swinging loose on the wall, and report a fallen line to 911, then Duke Energy Ohio. Our electricians reach most calls that day, Saturdays and Sundays included.',
   commonIntro:
     'Across the postwar streets and rental houses of North College Hill, we see these disconnections most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in North College Hill',
-        body: 'Because the house is already off, we survey the full service before saying anything about cost, from the weatherhead and riser down the entrance cable into the meter socket, then the breaker panel and its ground. That survey tells us whether you need mast work, a new socket or a new panel, and which permit fits. We file it and reserve an inspection while booking you, since the inspector’s calendar governs the wait. Grounding and bonding are corrected to current code. With the meter reinstalled, breakers are switched on singly, the panel is relabelled and we write down whatever deserves watching in a house this age.',
+        body: 'Because the house is already off, we survey the full service before saying anything about cost, from the weatherhead and riser down the entrance cable into the meter socket, then the breaker panel and its ground. That survey tells us whether you need mast work, a new socket or a new panel, and which permit fits. We file it and reserve an inspection while booking you, since the inspector’s calendar governs the wait. Grounding and bonding are corrected to current code. With the meter reinstalled, breakers are switched on one at a time, the panel is relabeled, and we write down whatever deserves watching in a house this age.',
       },
       {
         title: 'Red Tags and Utility Disconnects in North College Hill',
-        body: 'Owners here are regularly caught off guard by where the line falls. The utility owns its overhead wire and the meter; the enclosure holding that meter is yours, as are the riser, weatherhead, entrance cable and breaker panel. Tags on these postwar houses tend to cite a failing panel, no ground or exposed wiring, and every one of them means the power stays off. Cosmetic cleanup changes nothing. A licensed correction that passes inspection is what clears it. Keep the tag or door hanger somewhere safe. Never handle a pulled or locked meter, since Ohio law makes that tampering a crime.',
+        body: 'Owners here are regularly caught off guard by where the line falls. The utility owns its overhead wire and the meter; the enclosure holding that meter is yours, as are the riser, weatherhead, entrance cable and breaker panel. Tags on these postwar houses tend to cite a failing panel, no ground or exposed wiring, and every one of them means the power stays off. Cosmetic cleanup changes nothing, because only a licensed correction that passes inspection clears the tag. Until then, keep the tag or door hanger somewhere safe, since it shows what was cited, and never handle a pulled or locked meter, as Ohio law makes that tampering a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in North College Hill',
-        body: 'A rental sitting empty between leases, or an inherited postwar house nobody has lived in for a while, gets extra care before current returns, since its panel and ground may be far behind code. One clears a short inspection; the next needs a panel, and we tell you which once we’ve looked. Putting the original service back costs the same labour, permit and inspection as a correctly sized new one, so you see both prices.',
+        body: 'A rental sitting empty between leases, or an inherited postwar house nobody has lived in for a while, gets extra care before current returns, since its panel and ground may be far behind code. One house clears a short inspection while the next needs a panel, and we can only tell you which once we’ve looked. Putting the original service back costs the same labor, permit and inspection as a correctly sized new one, so we show you both prices side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Disconnection Repair',
     whyParagraph:
-      'A house that loses its service loses heat and the sump pump, so we move it to the top of the day. Our licensed electricians fix what the utility cited, file, meet the inspector and agree the number first.',
+      'A house that loses its service loses heat and the sump pump, so we move it to the top of the day. Our licensed electricians agree the number with you first, then fix what the utility cited, file the paperwork and meet the inspector so the power can come back on.',
     sharedFaqs: [
       {
         q: 'What does disconnection repair cost in North College Hill?',
@@ -54,7 +54,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Can I switch the power back on myself in North College Hill?',
-        a: 'No. The meter and any lock fitted to it are utility property, and Ohio makes tampering a criminal offence. The power was also cut because of a fault, so turning it on before the repair would feed equipment already found unsafe.',
+        a: 'No. The meter and any lock fitted to it are utility property, and Ohio makes tampering a criminal offense. The power was also cut because of a fault, so turning it on before the repair would feed equipment already found unsafe.',
       },
     ],
   },

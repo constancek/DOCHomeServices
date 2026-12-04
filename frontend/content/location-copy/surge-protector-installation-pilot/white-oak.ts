@@ -8,7 +8,7 @@ export const whiteOak: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'A thunderstorm fried our TV and garage opener in White Oak. Could a suppressor have stopped it?',
-      a: 'Probably, if the jolt came down the power lines, because that’s where a panel-mounted suppressor does its best work. If it travelled in on the cable feed, no. We look at what died and how the panel is set up, then tell you whether the panel, outlet strips or a mix is worth paying for.',
+      a: 'Probably, if the jolt came down the power lines, because that’s where a panel-mounted suppressor does its best work. If it traveled in on the cable feed, no. We look at what died and how the panel is set up, then tell you whether the panel, outlet strips or a mix is worth paying for.',
     },
     {
       q: 'Can a tenant ask the landlord for a suppressor in White Oak?',
@@ -27,15 +27,15 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in White Oak',
-        body: 'Big strikes are rare. The routine damage comes from minor spikes as the utility shifts loads and as motors in the house start and stop, and each one leaves a little wear on a control board. Plenty of houses in White Oak have been refitted piece by piece, so a panel from the 1960s may now power a variable-speed furnace, a condenser and a smart range. A suppressor at that panel bleeds the excess to ground before any branch circuit sees it, guarding the cooling gear, keeping appliances working for longer and cutting fire risk from spikes. Storm season feels less fraught.',
+        body: 'Big strikes are rare, and they are not what wears most equipment out. The routine damage comes from minor spikes as the utility shifts loads and as motors in the house start and stop, and each one leaves a little wear on a control board. Plenty of houses in White Oak have been refitted piece by piece, so a panel from the 1960s may now power a variable-speed furnace, a condenser and a smart range, all of them full of those boards. A suppressor at that panel bleeds the excess to ground before any branch circuit sees it, guarding the cooling gear, keeping appliances working for longer and cutting fire risk from spikes, which makes storm season feel less fraught.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in White Oak',
-        body: 'Renters and anyone protecting little more than a TV and a laptop usually get by on quality outlet strips, and we’ll tell you that before writing a quote. The panel suppressor earns its keep once the house holds central air, a furnace, electronic-control appliances and a good deal of networked equipment, and even then strips stay behind the screens. Two checks are worth doing first. Breakers that trip often, or lights that waver, in a house this age frequently trace to a wiring or panel fault, and we hunt for that before recommending protection. A strip that soaked up a major spike some years back may be doing nothing.',
+        body: 'Renters and anyone protecting little more than a TV and a laptop usually get by on quality outlet strips, and we’ll tell you that before writing a quote. The panel suppressor earns its keep once the house holds central air, a furnace, electronic-control appliances and a good deal of networked equipment, and even then strips stay behind the screens. Two checks are worth doing first. Breakers that trip often, or lights that waver, in a house this age frequently trace to a wiring or panel fault, and we hunt for that before recommending protection. The second check is the strips you already own, because one that soaked up a major spike some years back may be doing nothing.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in White Oak',
-        body: 'A suppressor needs a free slot and a sensible position inside the panel, and a 1960s panel may offer neither. If yours is jammed full or wearing out, that’s handled first, through Electrical Panel Replacement, and only with your go-ahead. We follow the electrical code and the maker’s instructions. White Oak sits in unincorporated Hamilton County, where Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we line that up when one applies.',
+        body: 'A suppressor needs a free slot and a sensible position inside the panel, and a 1960s panel may offer neither. If yours is jammed full or wearing out, that gets handled first, through Electrical Panel Replacement, and only with your go-ahead. With room in the panel, we install the suppressor to the electrical code and the maker’s instructions. White Oak sits in unincorporated Hamilton County, where Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we line that up when one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Surge Protection',

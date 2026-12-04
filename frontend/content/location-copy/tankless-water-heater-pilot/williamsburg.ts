@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'Williamsburg mixes old and middling: Census counts put 28.8% of homes before 1940, the median at 1961, and 37.6% of households renting. Plenty of houses in the village have gas, so a lot of what we fit here burns it. In the pre-war places near Main Street that tends to mean a fatter gas pipe to the new spot and a dedicated vent, because the unit can’t borrow the furnace’s chimney. In apartments the owner decides. We tally every piece and hand over one fixed figure first.',
   emergencyParagraph:
-    'Spray or a puddle at the unit: twist the cold valve underneath shut, then kill gas or power to it. Rotten-egg odor: walk out, flip nothing, relight nothing, dial the utility from the sidewalk. Carbon monoxide alarm: bodies out first. A cold tap with a newborn or frail parent at home counts too. Same day on most, weekends too.',
+    'If spray or a puddle appears at the unit, twist the cold valve underneath shut, then kill the gas or power to it. A rotten-egg odor means walk out, flip nothing, relight nothing and dial the utility from the sidewalk, and a carbon monoxide alarm means getting everyone out first. A cold tap counts as urgent too when a newborn or frail parent is at home. We come the same day on most calls, weekends too.',
   commonIntro:
     'In Williamsburg, a tankless visit usually starts from one of these four:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'The tankless heater in my rented place in Williamsburg keeps cutting out. Can I book you myself?',
-      a: 'Write to your landlord about it before anything else. Ohio’s ORC 5321.04, (A)(4) and (A)(6), leaves supplied appliances and a reasonable flow of hot water with the owner, and so is any choice to repair or go tankless. We install and fix tankless water heaters, not leases.',
+      a: 'Write to your landlord about it before anything else. Ohio’s ORC 5321.04, (A)(4) and (A)(6), leaves supplied appliances and a reasonable flow of hot water with the owner, and any choice to repair or go tankless sits with them as well. We install and fix tankless water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Williamsburg',
-        body: 'Nothing sits stored and cooling in a tankless heater. Cold water enters, the burner or element lights, and hot water leaves for as long as the tap stays open within its sizing. It bolts to a wall and gives back the floor where the tank stood. Whether your house in Williamsburg suits one rests on the busiest moment of your morning, the gas pipe feeding the spot, and a short way out for the vent. When the tank is fine, the household small, or cash says straight swap, we recommend the tank. Clermont County Public Health issues the plumbing permit, and we take care of it.',
+        body: 'Nothing sits stored and cooling in a tankless heater. Cold water enters, the burner or element lights, and hot water leaves for as long as the tap stays open within its sizing, and because the unit bolts to a wall it gives back the floor where the tank stood. Whether your house in Williamsburg suits one rests on the busiest moment of your morning, the gas pipe feeding the spot, and a short way out for the vent. When the tank is fine, the household small, or cash says straight swap, we recommend the tank instead. When tankless does fit, Clermont County Public Health issues the plumbing permit, and we take care of it.',
       },
       {
         title: 'Tankless Water Heater Repair in Williamsburg, and When You Don’t Need It',
-        body: 'Gas cock turned off, breaker down, or a GFCI popped: a gas model still needs wall power to spark. A fine mesh screen on the cold inlet clogs with grit and rinses out at the sink. Trickling a faucet may not register as demand, and that splash of cool water after someone else showered is ordinary. We should come for a code that returns, a temperature that hunts up and down, a shutdown halfway through a shower, no spark or a flame the sensor won’t see, scale in the exchanger, or seepage at the valves. You get two prices, fix and replace, for that unit.',
+        body: 'Start with the simple causes, because a tankless unit that stops may only have its gas cock turned off, a breaker down or a GFCI popped, and even a gas model still needs wall power to spark. The fine mesh screen on the cold inlet clogs with grit, and it rinses out at the sink. Trickling a faucet may not register as demand, and that splash of cool water after someone else showered is ordinary. We should come for a code that returns, a temperature that hunts up and down, a shutdown halfway through a shower, no spark or a flame the sensor won’t see, scale in the exchanger, or seepage at the valves, and for that unit you get two prices, one to fix and one to replace.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Williamsburg',
@@ -42,7 +42,7 @@ export const williamsburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our work in Williamsburg runs from old gas-heated houses to owners juggling several apartments. Family run since 1993, nobody here charges overtime, and if the job isn’t right we fix it or you owe nothing.',
+      'Our work in Williamsburg runs from old gas-heated houses to owners juggling several apartments, and we’ve been family run through all of it since 1993. Nobody here charges overtime, and if the job isn’t right we fix it or you owe nothing.',
     sharedFaqs: [
       {
         q: 'How is a tankless install priced in Williamsburg?',
@@ -54,7 +54,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'How much looking after does a tankless unit need?',
-        a: 'Plan on one descale a year so scale doesn’t clog the exchanger. If you’re comfortable shutting the isolation valves, rinsing the inlet screen yourself between visits is fine. Descaling, the burner and vent are for us.',
+        a: 'Plan on one descale a year so scale doesn’t clog the exchanger. Between those visits, if you’re comfortable shutting the isolation valves, rinsing the inlet screen yourself is fine. The descaling itself, along with the burner and vent, is for us.',
       },
     ],
   },

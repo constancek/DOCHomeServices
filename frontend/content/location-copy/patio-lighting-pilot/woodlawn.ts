@@ -12,7 +12,7 @@ export const woodlawn: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Woodlawn. Can I have lights put on my patio?',
-      a: 'Wired fixtures need the landlord’s say-so, and the landlord or manager books us. Let them know which part sits in the dark, the stairs or the bistro table say. Under ORC 5321.04 (A)(4), Ohio landlords must keep supplied fixtures safe and working; we handle wiring, never lease terms.',
+      a: 'Wired fixtures need the landlord’s say-so, and the landlord or manager books us. When you ask, tell them which part sits in the dark, such as the stairs or the bistro table, so the request is specific. Under ORC 5321.04 (A)(4), Ohio landlords must keep supplied fixtures safe and working, and we handle the wiring, never lease terms.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Woodlawn',
-        body: 'Under the balcony above, a ground-floor apartment patio stays sheltered, so a flush ceiling light or slim sconce listed for damp spots belongs there. Beyond the overhang, choose fixtures listed for wet spots. Behind a house, lights recessed into each stair riser and small units tucked beneath the top rail keep a deck safe underfoot without glare. Bulb strings ride a steel cable anchored with strain relief, never their own cord. When an outside outlet goes dead, press its GFCI button and look at the breaker before anything else.',
+        body: 'Under the balcony above, a ground-floor apartment patio stays sheltered, so a flush ceiling light or slim sconce listed for damp spots belongs there, while anything beyond the overhang should be listed for wet spots. Behind a house, lights recessed into each stair riser and small units tucked beneath the top rail keep a deck safe underfoot without glare. Bulb strings ride a steel cable anchored with strain relief, never their own cord, so their weight never hangs on the wiring. When an outside outlet goes dead, press its GFCI button and look at the breaker before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Woodlawn',
@@ -35,7 +35,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Woodlawn',
-        body: 'Newer houses here often have a lone outside outlet, seldom close to the chairs. For lights worked from an indoor switch, a fresh circuit climbs through the soffit, crosses a patio ceiling or slips beneath a strip of sod. GFCI guards each outdoor circuit and splices sit in gasketed boxes, since NOAA logs about 100 nights a year at or below freezing. We pull any needed permit, and the circuit is priced first.',
+        body: 'Newer houses here often have a lone outside outlet, seldom close to the chairs, so lights worked from an indoor switch need a fresh circuit that climbs through the soffit, crosses a patio ceiling or slips beneath a strip of sod. Outdoors that circuit has weather to face, with NOAA logging about 100 nights a year at or below freezing, so GFCI guards each outdoor circuit and splices sit in gasketed boxes. We pull any needed permit, and the circuit is priced first.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Woodlawn Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const woodlawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does patio lighting installation cost in Woodlawn?',
-        a: 'For a house, the bill follows the lights you pick, whether the builder’s outlet by the slider can feed them, how far a fresh line travels from the garage panel and whether a kitchen switch is wanted. Complexes add more doors and walks. Either way the owner signs off one flat quote, and qualifying homeowners may finance.',
+        a: 'For a house, the bill follows the lights you pick, whether the builder’s outlet by the slider can feed them, how far a fresh line travels from the garage panel and whether a kitchen switch is wanted. A complex has more doors and walks to light, so its quote grows with them. Either way the owner signs off one flat quote, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does it take to install patio lights in Woodlawn?',

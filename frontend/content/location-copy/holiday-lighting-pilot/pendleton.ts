@@ -31,11 +31,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Pendleton',
-        body: 'Going up a tall rowhouse front above a sidewalk in December takes proper ladders and a trained crew, which is what we send. Ice on a cornice or roof edge ends safe work for the season, so reserving early helps. The National Weather Service marks October 25 as the normal first freeze around Cincinnati, and openings grow scarce from November. Every job begins with a consultation at the building, followed by a design and price you approve. On install day, each clip is fastened to stand up to storms. Most homes are a single day.',
+        body: 'Going up a tall rowhouse front above a sidewalk in December takes proper ladders and a trained crew, which is what we send. Ice on a cornice or roof edge ends safe work for the season, and with the National Weather Service marking October 25 as the normal first freeze around Cincinnati, openings grow scarce from November, so reserving early helps. Every job begins with a consultation at the building, followed by a design and price you approve. On install day, each clip is fastened to stand up to storms, and most homes are finished in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Pendleton',
-        body: 'Old town homes often have only one outside outlet, so the load is split over more than one circuit before anything is hung. Outdoor runs sit behind GFCI protection with sealed, weather-rated plugs. A strand showing a cracked socket should be unplugged. If everything goes dark, hit the GFCI reset. We repair problems during the season, and your takedown is on the calendar from booking day.',
+        body: 'Old town homes often have only one outside outlet, so before anything is hung we split the load over more than one circuit. Outdoor runs sit behind GFCI protection with sealed, weather-rated plugs, and that is why the first thing to try when everything goes dark is the GFCI reset. A strand showing a cracked socket should be unplugged rather than left burning. We repair problems during the season, and your takedown is on the calendar from booking day.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Choose Us for Holiday Lighting',

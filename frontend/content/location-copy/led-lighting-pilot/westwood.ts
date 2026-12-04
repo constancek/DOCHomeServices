@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the city’s largest neighbourhood, stretching from Harrison Avenue to Werk Road, and its LED work divides between houses and apartment buildings. Census figures put roughly two in three homes in the rented column, with over four in ten inside buildings of five or more units, and most of the houses were framed between the 1940s and the 1970s. That era left murky basements, garages on a single socket and kitchens hanging off one ceiling fixture, usually with rotary dimmers. We open, test and price first.',
+    'Westwood is the city’s largest neighborhood, stretching from Harrison Avenue to Werk Road, and its LED work divides between houses and apartment buildings. Census figures put roughly two in three homes in the rented column, with over four in ten inside buildings of five or more units, and most of the houses were framed between the 1940s and the 1970s. That era left murky basements, garages on a single socket and kitchens hanging off one ceiling fixture, usually with rotary dimmers. Because no two of those setups are wired quite alike, we open, test and price first.',
   commonIntro:
     'Mid-century houses and plenty of apartment buildings share the hills here, and in Westwood, the LED calls we get reflect both.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Westwood',
-        body: 'In Westwood, LED earns its keep fastest wherever lamps burn into the night, which in apartment blocks means corridors, stairwells and lobbies, and in houses means the kitchen and family room. Diodes produce light inside a semiconductor chip rather than glowing a filament white-hot, so little power leaks away as heat, the meter turns slower and replacements become rare. A visit covers a look at the room or building, a proposal for fittings and spacing, wiring plans, installation, then a brightness test and a code check. A dark fitting deserves a fresh bulb and a peek at the switch and breaker first.',
+        body: 'In Westwood, LED earns its keep fastest wherever lamps burn into the night, which in apartment blocks means corridors, stairwells and lobbies, and in houses means the kitchen and family room. Diodes produce light inside a semiconductor chip rather than glowing a filament white-hot, so little power leaks away as heat, the meter turns slower and replacements become rare. A visit covers a look at the room or building, a proposal for fittings and spacing, wiring plans and installation, finished with a brightness test and a code check. A fitting that has simply gone dark deserves a fresh bulb and a peek at the switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Westwood',
@@ -39,7 +39,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Westwood',
-        body: 'For bedrooms and family rooms in Westwood, amber light near 2700K keeps evenings restful. A kitchen or bathroom reads better at 3000K, and a high-CRI lamp above the counter keeps a salad from going grey. Apartment corridors can sit a shade brighter so nobody misses a step. Blue-white light belongs on a basement bench or in the garage. Dimmers let a living room ease down once the dishes are done.',
+        body: 'For bedrooms and family rooms in Westwood, amber light near 2700K keeps evenings restful. A kitchen or bathroom reads better at 3000K, and a high-CRI lamp above the counter keeps a salad from going gray. Apartment corridors can sit a shade brighter so nobody misses a step, while the coolest blue-white light belongs on a basement bench or in the garage, where detail matters more than mood. Back in the living room, a dimmer lets the light ease down once the dishes are done.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for LED Lighting',
@@ -48,7 +48,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Westwood?',
-        a: 'Expect to pay mostly for skilled labour and the wiring, since fittings themselves cost little now. Cans, cabinet strips, a new circuit and dimmers that must go are where the hours sit. One fixed figure arrives before we begin, set by how many fittings, how awkward the install and the lighting style chosen, and qualifying homeowners may finance.',
+        a: 'Most of what you pay goes to skilled labor and the wiring, since the fixtures themselves cost little now. Cans, cabinet strips, a new circuit and dimmers that must be replaced are where the hours sit. Before we begin you get one fixed figure, set by how many fixtures there are, how awkward the install is and the lighting style chosen, and qualifying homeowners may finance it.',
       },
       {
         q: 'Why do my new diode bulbs flutter or hum?',

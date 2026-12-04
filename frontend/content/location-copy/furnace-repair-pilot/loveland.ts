@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Most furnaces we repair in Loveland are in houses built since 1980, and Census figures put gas heat at 56.1% of homes, with nearly all the rest on electricity. So the job is usually a gas furnace with its original parts wearing out, or an electric furnace or heat pump in one of the city’s apartment complexes or newer houses. The city covers parts of Hamilton, Clermont and Warren counties, but it handles its own permits. We track down the fault and quote it before work starts.',
+    'Most furnaces we repair in Loveland are in houses built since 1980, and Census figures put gas heat at 56.1% of homes, with nearly all the rest on electricity. So the job is usually a gas furnace with its original parts wearing out, or an electric furnace or heat pump in one of the city’s apartment complexes or newer houses. The city covers parts of Hamilton, Clermont and Warren counties but handles its own permits, so the county your street sits in doesn’t change who issues them. Wherever you are in town, we track down the fault and quote it before work starts.',
   emergencyParagraph:
-    'NOAA normals at CVG count about 100 nights a year at or below freezing around Loveland, so in some homes a furnace that quits after dark can’t sit until morning. Keep babies, older relatives and anyone ill warm; a long outage can freeze pipes. Gas or electric, most Loveland furnace calls get a technician the same day.',
+    'NOAA normals at CVG count about 100 nights a year at or below freezing around Loveland, so in some homes a furnace that quits after dark can’t sit until morning. Babies, older relatives and anyone ill need to stay warm in the meantime, and a long outage can freeze pipes as well. Gas or electric, most Loveland furnace calls get a technician the same day.',
   commonIntro:
     'Loveland heat calls mostly involve gas furnaces in 1980s and newer houses, plus electric heat in the apartment complexes. Most frequent:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy causes first. Thermostat: heat mode, working batteries. Panel: furnace breaker up, and the furnace’s own switch on too. Swap a filter that’s gone gray, and seat the furnace door until it latches, since plenty of models won’t fire with it ajar. Heat restored means no visit. If the unit cuts off partway through each cycle or keeps tripping its breaker, book us. With any whiff of gas, use no switch, don’t relight, walk out to the street and ring the gas company. When the CO detector sounds, clear the house first. We diagnose, price it for your okay and test the heat.',
+        body: 'Rule out the easy causes first. Make sure the thermostat is in heat mode with working batteries, then check the panel to see that the furnace breaker is up and the furnace’s own switch is on too. Swap a filter that’s gone gray, and seat the furnace door until it latches, since plenty of models won’t fire with it ajar. If the heat comes back, you don’t need a visit. If the unit cuts off partway through each cycle or keeps tripping its breaker, book us. With any whiff of gas, use no switch, don’t relight, walk out to the street and call the gas company, and when the CO detector sounds, clear the house first. On a repair visit we diagnose the fault, price it for your okay and test the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in Loveland?',
-        body: 'Let the furnace decide, not the house. Plenty of Loveland homes date from the 1980s and 1990s, yet the furnace may have been changed since, so we read the label instead of guessing. One bad part on a healthy furnace usually means repair. A cracked heat exchanger can let carbon monoxide into the rooms, so we won’t patch it. If floodwater reached the furnace in a low part of town, keep it off until we’ve looked. Inside city limits, Building and Zoning issues replacement permits. Watch for a gas bill climbing through an ordinary winter; that often means the furnace runs long.',
+        body: 'Let the furnace decide, not the house. Plenty of Loveland homes date from the 1980s and 1990s, yet the furnace may have been changed since, so we read the label instead of guessing. One bad part on a healthy furnace usually means repair. A cracked heat exchanger is the exception, because it can let carbon monoxide into the rooms, so we won’t patch it. Water is another reason to hold off: if floodwater reached the furnace in a low part of town, keep it off until we’ve looked. When replacement is the answer inside city limits, Building and Zoning issues the permit. Between visits, watch for a gas bill climbing through an ordinary winter, since that often means the furnace runs long.',
       },
     ],
     whyTitle: 'Why Loveland Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace the furnace in my Loveland home?',
-        a: 'Fix it when the furnace is in decent shape and a single part failed. Replace it when the heat exchanger has cracked or a big repair lands on a worn unit. You get both prices side by side. Landlords, note that Ohio’s ORC 5321.04 requires supplied heat to be kept in good and safe working order.',
+        a: 'Fix it when the furnace is in decent shape and a single part failed. Replace it when the heat exchanger has cracked or a big repair lands on a worn unit. You get both prices side by side to weigh. If you rent the house out, the choice has a legal side too, since Ohio’s ORC 5321.04 requires supplied heat to be kept in good and safe working order.',
       },
       {
         q: 'Why is my Loveland furnace blowing cold air?',

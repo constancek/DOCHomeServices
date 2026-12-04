@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Addyston',
-        body: 'For the two in five owners in Addyston, a charger is a lasting improvement that a later buyer may value, and for landlords it can make a rental stand out to EV drivers. A Level 2 unit on its own circuit puts range back far quicker than plugging into the wall, so a night at home covers tomorrow. Nobody has to drive out to a public charger and wait their turn. Charging at your own house is often cheaper than paying at a station, and many utilities have off-peak pricing worth asking about. Our installs get the breaker, wire gauge and grounding right, so nothing runs hot.',
+        body: 'For the two in five owners in Addyston, a charger is a lasting improvement that a later buyer may value, and for landlords it can make a rental stand out to EV drivers. Day to day, a Level 2 unit on its own circuit puts range back far quicker than plugging into the wall, so a night at home covers tomorrow and nobody has to drive out to a public charger and wait their turn. Charging at your own house is often cheaper than paying at a station too, and many utilities have off-peak pricing worth asking about. All of that rests on a sound install, and ours get the breaker, wire gauge and grounding right, so nothing runs hot.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Addyston',

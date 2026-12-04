@@ -48,7 +48,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'How long will a Level 2 install keep electricians at a house in Oakley?',
-        a: 'Most homes take several hours. A panel upgrade means a longer stay, and the timeline comes before we start. A second circuit for a second car gets explained up front, including when the power will be off.',
+        a: 'Most homes take several hours, and the timeline comes before we start. A panel upgrade means a longer stay, and if you want a second circuit for a second car, that gets explained up front too, including when the power will be off.',
       },
       {
         q: 'Could I wire a Level 2 charger at my house in Oakley on my own?',

@@ -8,7 +8,7 @@ export const paddockHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Paddock Hills. Can I schedule the furnace tune-up?',
-      a: 'The landlord or building manager schedules it, since the furnace is theirs. Inside Cincinnati, rentals where tenants don’t control the heat must reach at least 70F indoors after a full day of outdoor temperatures under 60F. We work on furnaces, not leases, so raise concerns with management in writing.',
+      a: 'The landlord or building manager schedules it, since the furnace is theirs. Heat problems are theirs to fix as well: inside Cincinnati, rentals where tenants don’t control the heat must reach at least 70F indoors after a full day of outdoor temperatures under 60F. We work on furnaces, not leases, so put any concerns to management in writing and let them book the visit.',
     },
     {
       q: 'Our Tudor in Paddock Hills has an old chimney. Does the furnace need anything extra?',
@@ -31,7 +31,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a Dutch Colonial bought without a service record, the visit pays. Same if the furnace has begun short cycling, picked up a new squeal or rattle, or keeps giving off hot-dust smells long after the cold set in. A landlord in Paddock Hills with a block of closet units can have every one done in one trip. Pass on it if a technician was out within the year and the furnace still behaves. No heat at all means Furnace Repair. A heat exchanger we’ve already found cracked calls for replacement money, not tune-up money. Boilers or heat pumps: see those services. Filter changes are yours between visits.',
+        body: 'For a Dutch Colonial bought without a service record, the visit pays. The same goes if the furnace has begun short cycling, picked up a new squeal or rattle, or keeps giving off hot-dust smells long after the cold set in. A landlord in Paddock Hills with a block of closet units can have every one done in one trip. Pass on it if a technician was out within the year and the furnace still behaves. No heat at all means Furnace Repair, and a heat exchanger we’ve already found cracked calls for replacement money, not tune-up money. If the house runs on a boiler or a heat pump, book those services instead. Filter changes are yours between visits.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Paddock Hills',
@@ -44,7 +44,7 @@ export const paddockHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Paddock Hills?',
-        a: 'You’ll have a flat figure before we start. Fuel and access move it: a steep basement stair, or a closet with a water heater crowded beside the furnace, takes longer. Repairs aren’t bundled in; each gets its own price for you to accept or pass on. Weekends don’t cost extra.',
+        a: 'You’ll have a flat figure before we start, and the things that move it are fuel and access: a steep basement stair, or a closet with a water heater crowded beside the furnace, takes longer to work in. Repairs aren’t bundled into that figure; each one gets its own price for you to accept or pass on, and booking on a weekend doesn’t add to any of it.',
       },
       {
         q: 'How often does a furnace need maintenance in Paddock Hills?',
@@ -52,7 +52,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Is there furnace upkeep I can do on my own?',
-        a: 'A little, and it helps. Hold the filter up to a light and replace it when the light stops coming through. Keep registers and return grilles clear, put new batteries in the thermostat each fall, and don’t stack boxes against the cabinet. Gas valve and burner door: leave those to us.',
+        a: 'A little, and it helps. Hold the filter up to a light and replace it when the light stops coming through. Keep registers and return grilles clear, put new batteries in the thermostat each fall, and don’t stack boxes against the cabinet. Leave the gas valve and burner door to us, since those parts handle the flame.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Ross is mostly 1960s and 70s housing, and Census figures show heat split between gas, electric and a sizable 14.8% on fuel oil. Those oil houses often have no gas pipe at all, so tankless means an electric model and a hard look at the panel. Gas houses from that era usually offer a basement or utility wall and an easy vent exit. In the 26.1% that are rented, the switch is the owner’s. You see the price before we start.',
   emergencyParagraph:
-    'Water sheeting down the wall below the unit: close its cold line, then the gas or breaker. A gas smell: out the front door, lights left alone, no relighting, the utility phoned from the lawn. Carbon monoxide alarm: same, people first. No hot water with an infant or unwell relative gets a same-day visit on most calls, weekends included.',
+    'If water is sheeting down the wall below the unit, close its cold line, then the gas or breaker. If you smell gas, go out the front door, leave the lights alone, don’t relight anything, and phone the utility from the lawn. A carbon monoxide alarm calls for the same exit, people first. No hot water in a house with an infant or unwell relative gets a same-day visit on most calls, weekends included.',
   commonIntro:
     'In Ross, the tankless calls we take usually look like one of these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Ross, and When You Don’t Need It',
-        body: 'Plenty of no-heat calls in Ross end at the panel or the gas cock. Gas models plug into the wall for their fan and spark, so a GFCI trip or outage silences them too. A gritty inlet strainer chokes flow; unscrew it and rinse. Dribbling a tap won’t always wake the burner, and a cold burst right after another shower is built in. Ring us if a code reappears, the temperature sags or seesaws, it quits mid-rinse, ignition or the flame rod fails, scale has formed, or a valve weeps. Our verdict rests on that unit, never the house’s age, with fix and replacement priced together.',
+        body: 'Plenty of no-heat calls in Ross end at the panel or the gas cock. Gas models plug into the wall for their fan and spark, so a GFCI trip or outage silences them too. Flow matters as well: a gritty inlet strainer chokes it, so unscrew it and rinse, and know that dribbling a tap won’t always wake the burner, while a cold burst right after another shower is built in. Ring us if a code reappears, the temperature sags or seesaws, it quits mid-rinse, ignition or the flame rod fails, scale has formed, or a valve weeps. Our verdict rests on that unit, never the house’s age, with fix and replacement priced together.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Ross',
@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a tankless water heater cost in Ross?',
-        a: 'One figure you approve before work. Fuel type, any gas pipe, vent or panel changes, and where it mounts drive it. An oil-heated house going electric may need panel work that a gas house doesn’t, and that shows as its own item.',
+        a: 'One figure you approve before work. It is driven by fuel type, any gas pipe, vent or panel changes, and where the unit mounts. An oil-heated house going electric may need panel work that a gas house doesn’t, and that shows as its own item.',
       },
       {
         q: 'Is a tankless water heater right for my house in Ross?',

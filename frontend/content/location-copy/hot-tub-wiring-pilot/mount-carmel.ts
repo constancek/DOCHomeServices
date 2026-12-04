@@ -31,7 +31,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Mount Carmel',
-        body: 'If you’re handy, we’d still keep you away from spa wiring in Mount Carmel. The work alters the panel, adds a dedicated GFCI circuit and a shutoff, and only holds up if bonding and grounding are exact, and Clermont County’s Permit Central inspects electrical work in unincorporated Union Township. Water and 240 volts in one place punish small errors. They show up as constant trips, a dead heater, pump or controller, or a shocked bather. We size the breaker from the spa’s data plate, work the load out on paper, trip-test the GFCI, keep each conductor on its proper terminal, and tighten every ground.',
+        body: 'If you’re handy, we’d still keep you away from spa wiring in Mount Carmel. The work alters the panel, adds a dedicated GFCI circuit and a shutoff, and only holds up if bonding and grounding are exact, and Clermont County’s Permit Central inspects electrical work in unincorporated Union Township. Water and 240 volts in one place punish small errors, and those errors show up as constant trips, a dead heater, pump or controller, or a shocked bather. To avoid them, we size the breaker from the spa’s data plate, work the load out on paper, trip-test the GFCI, keep each conductor on its proper terminal, and tighten every ground.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Mount Carmel',

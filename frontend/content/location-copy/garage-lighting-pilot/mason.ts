@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Mason',
-        body: 'Swapping the builder fixture for one brighter one rarely helps, because light from a single point still casts you onto the bench you are bent over. Spreading several fixtures across the ceiling lights each bay and each wall from more than one angle. We lay them out around the cars first, then the pegboard, the gym mat or the craft table, and finally the step up to the mudroom, where full grocery bags make people stumble. Cords, dumbbells and scooters show up before a foot finds them. A few hours covers most installs, longer when the layout needs extra runs of wire.',
+        body: 'Swapping the builder fixture for one brighter one rarely helps, because light from a single point still casts you onto the bench you are bent over. Spreading several fixtures across the ceiling lights each bay and each wall from more than one angle. We lay them out around the cars first, then the pegboard, the gym mat or the craft table, and finally the step up to the mudroom, where full grocery bags make people stumble. With light coming from several directions, cords, dumbbells and scooters show up before a foot finds them. A few hours covers most installs, longer when the layout needs extra runs of wire.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mason',
-        body: 'Over the overhead door and the front walk, weather-rated fixtures and motion-activated ones light the drive as you swing in and the path once you step out. A garage stocked with a freezer, a compressor and gym gear can outrun the circuit the builder ran. When it does, we spell out the cost of a new circuit before starting, and putting tool outlets in on that visit means one permit, not two. We pull permits where they apply.',
+        body: 'Over the overhead door and the front walk, weather-rated fixtures and motion-activated ones light the drive as you swing in and the path once you step out. Inside, a garage stocked with a freezer, a compressor and gym gear can outrun the circuit the builder ran. When it does, we spell out the cost of a new circuit before starting, and putting tool outlets in on that same visit means one permit, not two, since we pull permits where they apply.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Garage Lighting',

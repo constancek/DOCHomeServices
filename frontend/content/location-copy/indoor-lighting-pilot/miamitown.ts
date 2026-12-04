@@ -27,11 +27,11 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Miamitown',
-        body: 'Inside an apartment in Miamitown, the kitchen, the main room and the bedroom each want a different kind of light. Over the counters, task light from recessed lights or fixtures lets a tenant see the cutting board. The main room works better layered, with a general overhead source and accent light near the seating. Baths and bedrooms get fixtures that fit the space. Shared halls and stairwells need light spread evenly from door to door and step to step. When a fixture goes out, a tenant can try another bulb and flip the switch, then let the landlord know so the landlord can book a visit.',
+        body: 'Inside an apartment in Miamitown, the kitchen, the main room and the bedroom each want a different kind of light. Over the counters, task light from recessed lights or fixtures lets a tenant see the cutting board, while the main room works better layered, with a general overhead source and accent light near the seating. Baths and bedrooms get fixtures that fit the space. Outside the unit, shared halls and stairwells need light spread evenly from door to door and step to step so nobody misjudges a stair. When a fixture goes out, a tenant can try another bulb and flip the switch, and if that doesn’t bring it back, let the landlord know so the landlord can book a visit.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Miamitown',
-        body: 'Light boxes nobody ever grounded turn up in the older apartment buildings and pre-war houses in Miamitown, and they restrict which fixtures can hang there. Neutral-free switch boxes are just as common there, and smart switches sit dark in them. Owners can have both put right before a building’s worth of fixtures is ordered. If a hallway or unit needs a fresh circuit or rewiring, the reason and the cost come first. We plan from how residents use each space, then install, test and bring each connection to current code. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull one where it’s required.',
+        body: 'Light boxes nobody ever grounded turn up in the older apartment buildings and pre-war houses in Miamitown, and they restrict which fixtures can hang there. Neutral-free switch boxes are just as common, and smart switches sit dark in them because they have no neutral to draw power from. Owners can have both put right before a building’s worth of fixtures is ordered, so nothing arrives that the boxes can’t take. If a hallway or unit needs a fresh circuit or rewiring, the reason and the cost come first. We plan from how residents use each space, then install, test and bring each connection to current code. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull one where it’s required.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Miamitown',
@@ -52,7 +52,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'Will older buildings in Miamitown need rewiring for new fixtures?',
-        a: 'Some will. An ungrounded ceiling box limits which fixtures it can carry, and a switch box with no neutral rules out most smart switches. Both are fixable. Owners do best finding them out before buying fixtures by the case.',
+        a: 'Some will. An ungrounded ceiling box limits which fixtures it can carry, and a switch box with no neutral rules out most smart switches. Both are fixable, but each one changes what you can hang or install, so owners do best finding them out before buying fixtures by the case.',
       },
     ],
   },

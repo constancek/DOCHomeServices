@@ -4,7 +4,7 @@ export const golfManor: LocationServiceCopy = {
   localParagraph:
     'Golf Manor was laid out in the 1920s and mostly filled in after the war, with a median house from 1954 by Census figures. Half the homes are rented, and about a third of units sit in three- and four-unit buildings, so the person with the broken mini-split isn’t always the person who pays for it. Heads tend to hang in a bedroom or a finished attic, fed by copper strapped to an exterior wall. Before we fix anything, the owner gets a flat number for the fault we found.',
   emergencyParagraph:
-    'Going by National Weather Service records, about 21 afternoons a year pass 90F here, and a duplex bedroom cooled only by a dead head turns stuffy fast. That is hardest on a grandparent, an infant or someone with asthma. Leaking water or a scorched smell means cut the breaker. Most calls are seen the same day, Saturdays and Sundays too.',
+    'Going by National Weather Service records, about 21 afternoons a year pass 90F here, and a duplex bedroom cooled only by a dead head turns stuffy fast, which is hardest on a grandparent, an infant or someone with asthma. If the unit is leaking water or gives off a scorched smell, cut the breaker before you call. Most calls are seen the same day, Saturdays and Sundays too.',
   commonIntro:
     'In Golf Manor, the four ductless calls below are the ones we get most, mostly from duplex bedrooms and rented upper floors:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Golf Manor',
-        body: 'The call is about the mini-split, not the 1950s house around it. Weeping flare nuts, a tired fan motor, a failed thermistor, a gummed-up drain pump and a still-available control board all get repaired. A seized compressor, a coil leaking refrigerant, or the third visit in a season is the point where we write up a new system next to the fix. With multi-zone setups, one dead head on a worn system can settle it. The owner picks, and our Mini-Split Installation page explains the replacement side.',
+        body: 'The call is about the mini-split, not the 1950s house around it. Weeping flare nuts, a tired fan motor, a failed thermistor, a gummed-up drain pump and a still-available control board all get repaired. A seized compressor, a coil leaking refrigerant, or the third visit in a season is the point where we write up a new system next to the fix. With multi-zone setups, one dead head on a worn system can settle it. Either way the owner picks, and our Mini-Split Installation page explains the replacement side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Duplex owners like that our technician can meet the tenant, find the fault and send one flat price to the owner for a yes. Each tech is licensed, insured, background-checked and drug-tested.',
+      'In Golf Manor, duplex owners like that our technician can meet the tenant, find the fault and send one flat price to the owner for a yes before any repair starts. The tech handling it is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of a mini-split repair in Golf Manor?',

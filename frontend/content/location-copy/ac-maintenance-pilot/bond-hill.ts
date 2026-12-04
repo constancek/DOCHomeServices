@@ -31,7 +31,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for the visit when nobody kept receipts for the AC, the deed is fresh, the drain has spilled, some new noise has turned up, or the top floor stays stuffy. Owners of a double get both systems looked at on one trip. Pass on it if last year’s check went fine and nothing has changed since. An AC that won’t cool, or one with ice on the copper, belongs with AC Repair instead. If we’ve told you a system is worn out, bank the money for its replacement. Window units aren’t ours to service. Between visits, swap dirty filters and pull vines away from the yard unit.',
+        body: 'Pay for the visit when nobody kept receipts for the AC, the deed is fresh, the drain has spilled, some new noise has turned up, or the top floor stays stuffy. Owners of a double get both systems looked at on one trip. Pass on it if last year’s check went fine and nothing has changed since. An AC that won’t cool, or one with ice on the copper, goes to AC Repair instead, and if we’ve told you a system is worn out, bank the money for its replacement. Window units aren’t ours to service. Between visits, swap dirty filters and pull vines away from the yard unit.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Bond Hill',

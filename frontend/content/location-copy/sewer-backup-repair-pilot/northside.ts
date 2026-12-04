@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'In Northside, most sewer calls we take come down to roots working into an old lateral. Census figures date more than half the housing here to 1939 or earlier, with a further third from 1940 through 1979, and pipe joints from those decades leave roots plenty of openings. Upper Hamilton Avenue skews newer. Roughly four households in ten rent. Sometimes the clog sits past your lot in the city’s pipe, and our camera settles that. You sign off on one fixed figure before any pipe gets touched.',
+    'In Northside, most sewer calls we take come down to roots working into an old lateral. Census figures date more than half the housing here to 1939 or earlier, with a further third from 1940 through 1979, and the pipe joints laid in those decades leave roots plenty of openings, though homes along upper Hamilton Avenue skew newer. Roughly four households in ten rent, so the call may come from a tenant or an owner. Sometimes the clog sits past your lot in the city’s pipe, and our camera settles whose stretch it is. You sign off on one fixed figure before any pipe gets touched.',
   emergencyParagraph:
-    'Treat anything coming up from that floor drain as raw sewage. Keep kids and pets clear, and nobody flushes, showers or runs laundry. If it keeps rising and the main water valve is easy to get to, shut it. Report it to MSD within 48 hours. Here in Northside, we usually arrive the same day, weekends too.',
+    'Treat anything coming up from that floor drain as raw sewage. Keep kids and pets clear, and make sure nobody flushes, showers or runs laundry, since all of it drains to the same blocked line. If it keeps rising and the main water valve is easy to get to, shut it. Once things are under control, report it to MSD within 48 hours. Here in Northside, we usually arrive the same day, weekends too.',
   commonIntro:
     'Because a whole house empties into one pipe, trouble in that pipe shows up at several fixtures in Northside, usually in one of these ways.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const northside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners of Older Houses in Northside Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer jobs are where people get talked into the biggest holes in their yards. We play you the footage, point out whose side the break is on, keep clearing apart from replacing and agree the number first. Licensed plumbers only.',
+      'Sewer jobs are where people get talked into the biggest holes in their yards, so we show our work. We play you the footage, point out whose side the break is on, keep clearing apart from replacing and agree the number first. Only licensed plumbers do the work.',
     sharedFaqs: [
       {
         q: 'Sewage is coming up right now in Northside. What do I do first?',
-        a: 'Stop using water anywhere in the house, which means no flushing, showers, laundry or dishwasher. Keep kids and animals out of the basement, and close the house valve if the level climbs and you can reach it without wading. Phone MSD about it, then us. Soaked carpet or drywall gets torn out, since washing won’t make it safe.',
+        a: 'Stop using water anywhere in the house, which means no flushing, showers, laundry or dishwasher. Keep kids and animals out of the basement, and close the house valve if the level climbs and you can reach it without wading. Phone MSD about it, then us. Once the water is down, soaked carpet or drywall gets torn out, since washing won’t make it safe.',
       },
       {
         q: 'What will I pay for sewer backup repair in Northside?',

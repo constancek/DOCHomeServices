@@ -27,7 +27,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in South Lebanon',
-        body: 'Most families here drive a fair bit, and a Level 2 unit keeps pace in a way a household outlet can’t. You plug in after dinner and leave with a full battery, without detouring to a public station or waiting your turn. Charging from home generally costs less than those stations, and many utilities have lower off-peak rates for overnight use. A professional install matters for safety, since the right breaker, wire gauge and grounding stop overheating and strain on the system. In a subdivision where neighbours compare features, a working charger also helps when the house eventually sells.',
+        body: 'Most families here drive a fair bit, and a Level 2 unit keeps pace in a way a household outlet can’t. You plug in after dinner and leave with a full battery, without detouring to a public station or waiting your turn. Charging from home generally costs less than those stations, and many utilities have lower off-peak rates for overnight use. A professional install matters for safety, since the right breaker, wire gauge and grounding stop overheating and strain on the system. In a subdivision where neighbors compare features, a working charger also helps when the house eventually sells.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in South Lebanon',
@@ -44,7 +44,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an EV charger installation cost in South Lebanon?',
-        a: 'After the panel check we give a single flat rate. It moves with the charger model, the distance from the panel to where you park, and any panel work required. A newer house with a short run is usually the simplest case. Financing is available if it helps.',
+        a: 'After the panel check we give a single flat rate, which moves with the charger model, the distance from the panel to where you park, and any panel work required. A newer house with a short run is usually the simplest case, and financing is available if it helps.',
       },
       {
         q: 'How long will an EV charger install take in South Lebanon?',

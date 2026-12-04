@@ -35,7 +35,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in CUF',
-        body: 'Gas edges out electricity as a heating fuel here, by Census figures, but the electric share is big, and in an apartment building it can mean a heat pump; the figure also covers baseboard and electric furnaces. A heat pump has no off-season, so it is seen twice a year, spring for cooling and fall for heating, with the reversing valve and defrost control tested. A cooling-only system is seen each spring.',
+        body: 'Gas edges out electricity as a heating fuel here, by Census figures, but the electric share is big, and in an apartment building it can mean a heat pump, though the figure also covers baseboard and electric furnaces. A heat pump has no off-season, so it is seen twice a year, in spring for cooling and in fall for heating, when the reversing valve and defrost control are tested. A cooling-only system needs just the spring visit.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Book AC Maintenance With Us',

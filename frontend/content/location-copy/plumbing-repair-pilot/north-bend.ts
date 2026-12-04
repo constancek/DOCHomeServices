@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'Plumbing repair in North Bend is mostly about fixtures, fittings and pressure, since the Census dates the typical house to 1991 and puts about a third at 2000 or later. Those newer houses tend to have shower valves out of balance, fittings that crept loose or washer lines put in hastily. Nearly three in ten homes predate 1940, though, and they bring worn toilets and dripping taps instead. You hear the cause and agree a set price before we begin.',
   emergencyParagraph:
-    'A washer hose that lets go or a toilet that overflows upstairs can soak the floor and the room below, and the damage spreads hour by hour. Puddled tile trips up older family members, so close the main valve. In weather below freezing, pipes in outside walls can freeze and crack. Most are fixed that day, weekend or not.',
+    'A washer hose that lets go or a toilet that overflows upstairs can soak the floor and the room below, and the damage spreads hour by hour. Close the main valve first, and keep older family members off the puddled tile, which is easy to slip on. In weather below freezing, pipes in outside walls can freeze and crack as well. Most are fixed that day, weekend or not.',
   commonIntro:
     'In both the newer and older houses of North Bend, these are what people notice first:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in North Bend',
-        body: 'Drywall soaks up a slow leak before it shows, so water in a newer house can hide inside a wall for a long while. A loose connection behind a dishwasher or a failed tub drain seal can rot a subfloor while the room looks fine. Over months, one slow drip can run through tens of thousands of gallons. We track the source behind drywall, under a floor or above a ceiling, repair it and run the fixture. Early repair spares the framing and keeps mold out.',
+        body: 'Drywall soaks up a slow leak before it shows, so water in a newer house can hide inside a wall for a long while. A loose connection behind a dishwasher or a failed tub drain seal can rot a subfloor while the room looks fine, and over months one slow drip can run through tens of thousands of gallons. We track the source behind drywall, under a floor or above a ceiling, repair it and run the fixture to confirm it holds. Catching it early spares the framing and keeps mold out.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in North Bend',
@@ -42,7 +42,7 @@ export const northBend: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a valve, fixture or fitting gave way and show you before we start. You agree the price first. Most jobs in North Bend are finished in one trip, often on the day you call.',
+      'Our licensed plumbers work out why a valve, fixture or fitting gave way and show you before we start, and you agree the price first. Most jobs in North Bend are finished in one trip, often on the day you call.',
     sharedFaqs: [
       {
         q: 'What plumbing repairs do you handle in North Bend?',
@@ -50,7 +50,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'How much does plumbing repair cost in North Bend?',
-        a: 'That depends on your house and the work. We diagnose first and quote a set figure, and you approve it before anything starts. The figure holds if the job runs long, and weekend calls carry no overtime fees.',
+        a: 'We quote a set figure after diagnosing, because the price depends on your house and the work. You approve it before anything starts, the figure holds if the job runs long, and weekend calls carry no overtime fees.',
       },
       {
         q: 'Is toilet repair included in plumbing repair in North Bend?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is an electric-heat village, and that changes what we carry on the truck. Census figures show electricity heats most homes here, so the furnace is usually an electric unit or a heat pump with backup strips, and only a handful burn gas or fuel oil. About half the homes were built in the 1960s and 70s, some in small apartment buildings, and most households rent. We test the heating elements and blower, pin down the failure, and you see the price before a single screw comes out.',
+    'Owensville is an electric-heat village, and that changes what we carry on the truck. Census figures show electricity heats most homes here, so the furnace is usually an electric unit or a heat pump with backup strips, and only a handful burn gas or fuel oil. About half the homes were built in the 1960s and 70s, some in small apartment buildings, and most households rent. A repair visit here usually starts with testing the heating elements and blower; we pin down the failure, and you see the price before a single screw comes out.',
   emergencyParagraph:
-    'Freezing weather is routine here: NOAA counts close to 100 nights each year when the CVG weather station reads 32F or lower. If an Owensville furnace dies on one, get a baby, a grandparent or anyone sick somewhere warm. We fix electric, gas and oil furnaces and heat pumps, mostly the same day, weekends too.',
+    'Freezing weather is routine here: NOAA counts close to 100 nights each year when the CVG weather station reads 32F or lower. If a furnace in Owensville dies on one of those nights, get a baby, a grandparent or anyone sick somewhere warm first, then call us. We fix electric, gas and oil furnaces and heat pumps, mostly the same day, weekends too.',
   commonIntro:
     'In Owensville the no-heat call is usually electric, in a house or apartment from the 1960s or 70s. Here is what tends to fail:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Owensville no-heat calls get solved by the person living there. Set the thermostat to heat; a blank display means dead batteries. Electric furnaces pull heavy current and often have two breakers, so flip any tripped one fully off, then on. A cabinet toggle may have been bumped.Change a dust-caked filter and press the front cover until it clicks, since a loose cover keeps the unit off. Warm air again means no visit, and tenants should tell the owner. With the rare gas furnace, a gas odor means walk out, switches untouched, and ring the gas company once outside. A CO alarm means clear the house first.',
+        body: 'Plenty of no-heat calls in Owensville get solved by the person living there. Set the thermostat to heat, and if the display is blank, the batteries are dead. Electric furnaces pull heavy current and often have two breakers, so flip any tripped one fully off, then on, and check that the toggle on the cabinet hasn’t been bumped. Change a dust-caked filter and press the front cover until it clicks, since a loose cover keeps the unit off. Warm air again means no visit, and tenants should tell the owner. With the rare gas furnace, a gas odor means walking out with switches untouched and ringing the gas company once outside, and a CO alarm means clearing the house first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Owensville?',
-        body: 'Rate the equipment, not the address. Owensville houses mostly date from the 1960s and 70s, yet the electric furnace or heat pump in one may be a recent swap, and a fried element, sequencer or blower motor on a healthy cabinet earns a repair. Oil and gas furnaces have one exception to watch: a split heat exchanger lets carbon monoxide into the house, so we lock that furnace out instead of patching it. New equipment needs a county permit, which we handle. Before any of that, read the electric bill. Backup strips that never shut off make it jump during mild weeks.',
+        body: 'Rate the equipment, not the address. Houses in Owensville mostly date from the 1960s and 70s, yet the electric furnace or heat pump in one may be a recent swap, and a fried element, sequencer or blower motor on a healthy cabinet earns a repair. Oil and gas furnaces have one exception to watch: a split heat exchanger lets carbon monoxide into the house, so we lock that furnace out instead of patching it. If new equipment is the answer, it needs a county permit, which we handle. Before any of that, read the electric bill, because backup strips that never shut off make it jump during mild weeks.',
       },
     ],
     whyTitle: 'Why Owensville Landlords and Homeowners Call Us for Heating',

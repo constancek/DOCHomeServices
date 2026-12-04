@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park has two eras of housing. The little houses on the 1920s Enquirer lots by the river may carry cloth-sheathed wire or only a few circuits, which strain under the electric heat close to half the homes here use. Newer houses, the reason Census figures land the median at 1990, mostly need us for an addition, a basement finish or a single misbehaving circuit. Expect a test before any quote, an honest word if nothing needs doing, and a written scope and flat price before a wall is touched.',
+    'Loveland Park has two eras of housing. The little houses on the 1920s Enquirer lots by the river may carry cloth-sheathed wire or only a few circuits, which strain under the electric heat close to half the homes here use. Newer houses, the reason Census figures land the median at 1990, mostly need us for an addition, a basement finish or a single misbehaving circuit. Whichever kind you live in, we test before any quote, give an honest word if nothing needs doing, and put a written scope and flat price in front of you before a wall is touched.',
   commonIntro:
     'From the old river lots to the streets built since 1990, these are the faults we find in Loveland Park.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Loveland Park',
-        body: 'Test results set the scope here. On the newer streets that usually means one circuit, a basement, or kitchen lines of their own. In a river-lot cottage it could mean grounded outlets replacing the old two-slot ones. A full rewire only gets priced, always beside the partial, when the original cable fills the house or knob-and-tube or aluminum shows up throughout, and that price includes fresh breakers, balanced circuits and a panel upgrade if the old one is full. Pick whichever fits. Before calling, press reset on GFCI outlets, because one tripped unit can kill several others, and see if the breaker stays on.',
+        body: 'Test results set the scope here. On the newer streets that usually means one circuit, a basement, or kitchen lines of their own, while in a river-lot cottage it could mean grounded outlets replacing the old two-slot ones. A full rewire only gets priced, always beside the partial, when the original cable fills the house or knob-and-tube or aluminum shows up throughout, and that price includes fresh breakers, balanced circuits and a panel upgrade if the old one is full. With both figures in hand, pick whichever fits. Before calling at all, press reset on GFCI outlets, because one tripped unit can kill several others, and see if the breaker stays on.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Loveland Park',

@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'North Bend splits into two kinds of water heater job. Census figures show 32.6% of homes were built in 2000 or later; there the heater sits in a garage or laundry room and the swap is quick. Another 28.8% went up in 1939 or earlier, where we often renew the flue pipe and the gas cock while the tank is out. Townhouse closets are a third, tighter case. If a part is the real fault, you’ll hear that from us first.',
   emergencyParagraph:
-    'Water on the floor: shut the cold inlet on top, then the gas cock or the breaker. Gas in the air: everybody outdoors, no switches, no pilot, then ring the gas company. Carbon monoxide alarm: out of the house first. For a baby, an older parent or anyone ill, most new tanks go in same day, weekends included.',
+    'If there’s water on the floor, shut the cold inlet on top, then the gas cock or the breaker. If you smell gas, get everybody outdoors without touching switches or the pilot, then ring the gas company. If a carbon monoxide alarm goes off, get out of the house first. When there’s a baby, an older parent or anyone ill at home, waiting is hard, and most new tanks go in same day, weekends included.',
   commonIntro:
     'Across North Bend we change out tanks in old riverside cellars, newer garages and townhouse closets. The giveaways:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const northBend: LocationServiceCopy = {
     },
     {
       q: 'I’m renting in North Bend. Can I book the replacement myself?',
-      a: 'Write to the landlord first. Ohio’s landlord statute, ORC 5321.04, makes the owner keep supplied appliances working safely and keep reasonable hot water flowing, so the tank is theirs to replace. We install water heaters, not leases; the owner agrees the price, then we come out.',
+      a: 'Write to the landlord first rather than booking it yourself. Ohio’s landlord statute, ORC 5321.04, makes the owner keep supplied appliances working safely and keep reasonable hot water flowing, so the tank is theirs to replace. We install water heaters, not leases, which means the owner agrees the price and then we come out.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in North Bend',
-        body: 'Hot water that lasts through the busy part of the morning is the gain you notice, because a clean new tank heats back up faster than one packed with sediment. The ones you don’t see come with the install: a new shutoff, a new relief valve, new water and gas connectors, and the flue checked end to end. Up in a townhouse closet, a tank that won’t leak keeps water out of the ceiling below. Down in a pre-1940 cellar, it retires fittings that have been there for generations. Capacity gets matched to today’s household.',
+        body: 'Hot water that lasts through the busy part of the morning is the gain you notice, because a clean new tank heats back up faster than one packed with sediment. The ones you don’t see come with the install: a new shutoff, a new relief valve, new water and gas connectors, and the flue checked end to end. Up in a townhouse closet, a tank that won’t leak keeps water out of the ceiling below, and down in a pre-1940 cellar, it retires fittings that have been there for generations. In both, the new tank’s capacity gets matched to the household living there today rather than to the size of the old one.',
       },
       {
         title: 'Choosing the Right New Water Heater in North Bend',
-        body: 'The household sets the size. We find out how many people live there, which bathrooms run at the same time and when the rush is, and we don’t simply copy the old tank. Gas service is common in the village, so plenty of these installs are gas, though we stick with whatever fuel the house already uses. The flue and gas supply get looked over before any quote. Tankless is mentioned only where it truly fits the house. The old heater leaves on our truck when we’re done.',
+        body: 'The household sets the size, so we find out how many people live there, which bathrooms run at the same time and when the rush is, rather than simply copying the old tank. Gas service is common in North Bend, so plenty of these installs are gas, though we stick with whatever fuel the house already uses. Before any quote we look over the flue and gas supply, since the new heater has to vent and fire on them. Tankless comes up only where it truly fits the house. When we’re done, the old heater leaves on our truck.',
       },
       {
         title: 'Financing a New Water Heater in North Bend',
@@ -46,11 +46,11 @@ export const northBend: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Water Heater Installation',
     whyParagraph:
-      'North Bend has century-old cellars and brand-new garages a few streets apart, and we price each install on its own. Licensed, insured technicians who pass background checks and drug tests, flat pricing, family owned since 1993.',
+      'North Bend has century-old cellars and brand-new garages a few streets apart, and we price each install on its own. The work is done by licensed, insured technicians who pass background checks and drug tests, at a flat price, from a company family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in North Bend?',
-        a: 'One flat figure, named before we begin. The style of tank, its fuel, the flue work and how awkward the carry is all feed into it, so a garage swap in a newer house prices lower than an old cellar job. No overtime charge on Saturdays or Sundays.',
+        a: 'One flat figure, named before we begin. The style of tank, its fuel, the flue work and how awkward the carry is all feed into it, so a garage swap in a newer house prices lower than an old cellar job. Whichever it is, there’s no overtime charge on Saturdays or Sundays.',
       },
       {
         q: 'Is it worth repairing my old water heater in North Bend?',

@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Lincoln Heights',
-        body: 'In Lincoln Heights, switching to LED is mostly an owner’s decision about lamps that outlast tenancies and need fewer service visits. Halls and stairwells that never switch off in larger buildings, single-fixture kitchens, murky basements and bulbs that fail early are the usual triggers. LEDs use less power and stay cooler because a semiconductor gives off the light, whereas an incandescent bulb heated a filament and threw most of its energy away as heat. Our electrician reviews each space, chooses fixtures and placement, plans connections, installs, tests brightness and confirms code. When a light quits, try a new bulb and the breaker first.',
+        body: 'In Lincoln Heights, switching to LED is mostly an owner’s decision about lamps that outlast tenancies and need fewer service visits. Halls and stairwells that never switch off in larger buildings, single-fixture kitchens, murky basements and bulbs that fail early are the usual triggers. LEDs use less power and stay cooler because a semiconductor gives off the light, whereas an incandescent bulb heated a filament and threw most of its energy away as heat. Our electrician reviews each space, chooses fixtures and placement, plans connections, installs, tests brightness and confirms code. For a single light that quits, though, try a new bulb and the breaker before booking that work.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Lincoln Heights',
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Lincoln Heights',
-        body: 'In Lincoln Heights, kitchens and baths look clean at 3000K, and choosing high-CRI lamps above the worktop keeps dinner looking like dinner rather than something grey. Living rooms and bedrooms want warmer light. Hallways and stairs need even, steady light so each step is easy to judge, and a dimmer rated for LED suits a living room that serves several purposes.',
+        body: 'In Lincoln Heights, kitchens and baths look clean at 3000K, and choosing high-CRI lamps above the worktop keeps dinner looking like dinner rather than something gray. Living rooms and bedrooms want warmer light, and a dimmer rated for LED suits a living room that serves several purposes, so it can run bright for one and low for another. Hallways and stairs need even, steady light so each step is easy to judge.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lincoln Heights Choose Us for LED Lighting',

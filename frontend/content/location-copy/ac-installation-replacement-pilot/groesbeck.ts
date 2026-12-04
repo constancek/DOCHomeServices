@@ -4,7 +4,7 @@ export const groesbeck: LocationServiceCopy = {
   localParagraph:
     'In Groesbeck, Census figures show a median year built of 1970, so central air in many houses was hung off ductwork laid for the furnace, and the condenser ended up wherever the first installer chose. About a quarter of units are in apartment buildings, where the owner decides on replacement, and a few hundred are mobile homes needing equipment of their own. Houses built since 2000 are usually a clean swap. You get a fixed price before work, and a straight answer if repair is the smarter move.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or more around Cincinnati, and those are the days when a failed system threatens grandparents, newborns and anyone with asthma or illness. Keep it switched off if the breaker trips repeatedly or anything smells scorched. With the right unit on hand, replacement usually happens that day, including weekends.',
+    'The National Weather Service counts about 21 days a year at 90F or more around Cincinnati, and those are the days when a failed system threatens grandparents, newborns and anyone with asthma or illness. Until we arrive, keep the system switched off if the breaker trips repeatedly or anything smells scorched. With the right unit on hand, replacement usually happens that day, including weekends.',
   commonIntro:
     'Across Groesbeck, from postwar houses to apartment buildings and newer homes, these are the signs that point to replacing the air conditioner:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Groesbeck',
-        body: 'Load is worked out from the house’s own heat gain in a Cincinnati summer, not taken from the outgoing unit’s label. A system that’s too big runs in short spurts and leaves humidity behind. Two-level houses need the ductwork checked so both floors get their share of air, and every condenser is paired with the coil and furnace it serves. Mobile homes get equipment built for them, and a heat pump is worth weighing in homes that already heat with electricity. Permits are filed where required, and the old system and its refrigerant are taken away.',
+        body: 'Load is worked out from the house’s own heat gain in a Cincinnati summer, not taken from the outgoing unit’s label, since a system that’s too big runs in short spurts and leaves humidity behind. Two-level houses need the ductwork checked so both floors get their share of air, and every condenser is paired with the coil and furnace it serves. In Groesbeck, some homes call for different equipment, so mobile homes get units built for them, and a heat pump is worth weighing in homes that already heat with electricity. Permits are filed where required, and the old system and its refrigerant are taken away.',
       },
       {
         title: 'Financing a New AC in Groesbeck',

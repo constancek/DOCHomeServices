@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'In Avondale, home of the Cincinnati Zoo, landscape lighting serves house owners, landlords and the associations that manage shared grounds. Census numbers show about three of every four households renting and roughly four in ten homes built in 1939 or earlier, so the yards we light usually front older single and two-family houses off Reading Road and Burnet Avenue, with stone walls, worn steps and big street trees. Apartment residents go through management. We pace the property, sketch the layout and fix one figure first.',
+    'In Avondale, home of the Cincinnati Zoo, landscape lighting serves house owners, landlords and the associations that manage shared grounds. Census numbers show about three of every four households renting and roughly four in ten homes built in 1939 or earlier, so the yards we light usually front older single and two-family houses off Reading Road and Burnet Avenue, with stone walls, worn steps and big street trees. In apartment buildings, residents go through management to arrange the work. Whoever books, we pace the property, sketch the layout and fix one figure first.',
   commonIntro:
     'Along Reading Road, Burnet Avenue and the streets around them, older houses and shared grounds raise four requests most often.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Avondale',
-        body: 'Lit yards around Reading Road are mostly small fronts and side passages, so fixtures must be compact and tough. Path lights trace walks, step lights sit along stoops and entry stairs, and a spotlight or well light at a tree’s base lifts the canopy over the sidewalk. Wall-mounted washes bring out old stone or brick foundations. Every lamp is LED, drawing so little current that voltage sag never dims the far end. Photocells and timers keep it automatic, zones let shared paths outlast the beds, and motion suits a side passage. If a section dies, test the GFCI and the breaker.',
+        body: 'Lit yards around Reading Road are mostly small fronts and side passages, so fixtures must be compact and tough. Path lights trace walks, step lights sit along stoops and entry stairs, and a spotlight or well light at a tree’s base lifts the canopy over the sidewalk. Wall-mounted washes bring out old stone or brick foundations. Every lamp is LED, drawing so little current that voltage sag never dims the far end. Photocells and timers keep it automatic, zones let shared paths outlast the beds, and motion suits a side passage. If a section ever goes dark, test the GFCI and the breaker before anything else.',
       },
       {
         title: 'Landscape Lighting Design in Avondale',
-        body: 'On older city lots, a good layout lights what people walk on plus a couple of things worth seeing, then stops. Path and step light handle footing, accent light picks out a street tree or the house front, and shields keep glare out of windows next door and across the street. On association grounds, steady light along paths and entries makes the property easier and more secure to cross at night. It should look natural. We walk the site with the owner or manager and settle a figure, then bury the cable and test at dusk.',
+        body: 'On older city lots, a good layout lights what people walk on plus a couple of things worth seeing, then stops. Path and step light handle footing, accent light picks out a street tree or the house front, and shields keep glare out of windows next door and across the street. On association grounds, steady light along paths and entries makes the property easier and more secure to cross at night, and even there the aim is light that looks natural rather than floodlit. We walk the site with the owner or manager and settle a figure, then bury the cable and test at dusk.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Avondale',

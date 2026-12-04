@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'Walnut Hills has sewer pipe as old as anything we dig up, and the clay or cast-iron lateral behind a pre-war building is usually where a failure begins. By Census figures, close to half its housing predates 1940, and six units in ten are in buildings with five or more apartments, which may empty through a single lateral. Most households rent, so owners, landlords and tenants all read this page, and tenants should tell management first. Owners watch the video and approve a set price on paper before excavation.',
   emergencyParagraph:
-    'In Walnut Hills, wastewater rising into a shared basement endangers babies, toddlers and anyone with a fragile immune system, so keep them away. Tell everyone in the building to stop using water. MSD wants a city backup reported inside 48 hours. Our plumbers reach most such calls before the day is out, weekends too.',
+    'In Walnut Hills, wastewater rising into a shared basement endangers babies, toddlers and anyone with a fragile immune system, so keep them away from it, and tell everyone in the building to stop using water so the level stops climbing. MSD wants a city backup reported inside 48 hours, so make that call early as well. Our plumbers reach most such calls before the day is out, weekends too.',
   commonIntro:
     'Nineteenth-century houses and apartment blocks in Walnut Hills tend to reveal a failing sewer through these signs.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Walnut Hills',
-        body: 'A lone fractured bell or a single length packed with roots in Walnut Hills is usually patched where it sits. Once an old clay or iron lateral shows breaks at several places, renewing it outright tends to be the smarter money, and owners get both figures side by side. Where the line allows, a replacement can be drawn through its path, or a liner cured inside, so stoops and front walks stay untouched. A caved length may still mean a pit. The Department of Buildings & Inspections issues plumbing permits for the City of Cincinnati, and our camera rides the pipe again at the end.',
+        body: 'A lone fractured bell or a single length packed with roots in Walnut Hills is usually patched where it sits. Once an old clay or iron lateral shows breaks at several places, renewing it outright tends to be the smarter money, and owners get both figures side by side. Renewal doesn’t always mean digging, because where the line allows, a replacement can be drawn through its path, or a liner cured inside, so stoops and front walks stay untouched, though a caved length may still mean a pit. The Department of Buildings & Inspections issues plumbing permits for the City of Cincinnati, and once the work is done our camera rides the pipe again to confirm it.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Walnut Hills',
-        body: 'So much of the housing here predates 1940 that, in Walnut Hills, an older building merits a scope every couple of years, plus one before purchase or after any returning backup. Clay often holds up 50 to 60 years and cast iron 50 to 75 years, so an untouched original lateral has outlived both. Cleanouts clear the fat, soap and grit a busy shared pipe collects.',
+        body: 'In Walnut Hills, so much of the housing predates 1940 that an older building here merits a scope every couple of years, plus one before purchase or after any returning backup. Clay often holds up 50 to 60 years and cast iron 50 to 75 years, so an untouched original lateral has outlived both. Cleanouts clear the fat, soap and grit that a busy shared pipe collects in the years between scopes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Sewer Repair',
@@ -46,11 +46,11 @@ export const walnutHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which signs point to the main sewer in an older building in Walnut Hills?',
-        a: 'Backups in more than one fixture or more than one apartment at a time. A commode that gurgles as the washer empties, or water standing at the basement drain when nobody is running anything, both mean the problem lies downstream. In buildings this old, roots or a fractured clay seam are frequent culprits.',
+        a: 'The clearest sign is backups in more than one fixture or more than one apartment at a time. A commode that gurgles as the washer empties, or water standing at the basement drain when nobody is running anything, both mean the problem lies downstream in the shared line. In buildings this old, roots or a fractured clay seam are frequent culprits.',
       },
       {
         q: 'What sets the cost of sewer work on an older building in Walnut Hills?',
-        a: 'Cause and extent. Repairing one seam is a far smaller job than replacing a pre-war lateral, so we won’t guess by phone. After the scope, you receive a set price on paper and approve it before anything starts. Financing with a short application and flexible terms helps with the larger replacements.',
+        a: 'It comes down to the cause and the extent of the damage. Repairing one seam is a far smaller job than replacing a pre-war lateral, which is why we won’t guess by phone. Once the line is scoped, you receive a set price on paper and approve it before anything starts, and financing with a short application and flexible terms helps with the larger replacements.',
       },
       {
         q: 'Do tree roots really break old clay pipe in Walnut Hills?',

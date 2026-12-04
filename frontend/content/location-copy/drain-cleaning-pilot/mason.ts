@@ -4,13 +4,13 @@ export const mason: LocationServiceCopy = {
   localParagraph:
     'Around Mason, the drain we open most often is a kitchen line coated in cooking grease, and next come upstairs showers matted with hair. By Census counts, just over half of all houses here went up between 1990 and 2009, and the median one dates to 1996. Lines that young seldom give out under the yard, so the blockage usually sits a short way from the sink or tub. Before a cable touches your pipe, you see our flat price and decide.',
   emergencyParagraph:
-    'Raw sewage spreading across a finished lower level in Mason is urgent, because toddlers crawl there and anyone whose immune system is run down can get sick from it. Drywall and carpet pad wick it up hour by hour. Leave toilets and the washer idle. We clear most backups the day you call, Saturdays and Sundays too.',
+    'Raw sewage spreading across a finished lower level in Mason is urgent, because toddlers crawl there and anyone whose immune system is run down can get sick from it. Every hour it sits, drywall and carpet pad wick more of it up, so leave the toilets and the washer idle to keep from adding to it. We clear most backups the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Calls from the cul-de-sacs of Mason tend to fall into four groups:',
   localFaqs: [
     {
       q: 'What keeps plugging the kitchen sink at my place in Mason?',
-      a: 'Almost always it is fat. Pan drippings slide down warm, harden against the pipe, then trap coffee grounds and disposal grit behind them. Plunging punches a temporary gap. Hydro jetting peels the fat layer away entirely, which is why the sink then stays open for a long stretch.',
+      a: 'Almost always it is fat. Pan drippings slide down warm, harden against the pipe, then trap coffee grounds and disposal grit behind them. Plunging only punches a temporary gap through that buildup, while hydro jetting peels the fat layer away entirely, which is why the sink then stays open for a long stretch.',
     },
     {
       q: 'Can roots reach the sewer pipe of a subdivision house in Mason?',
@@ -29,7 +29,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mason',
-        body: 'Kitchen lines top the list in Mason. Bacon fat and gravy go down hot, set like wax inside the trap arm, and disposal grit packs into that coating until the basin stops emptying. Upstairs, long hair braids itself with soap residue below the tub stopper and the shower grate. When the kitchen, a bath and the basement toilet all turn sluggish on the same afternoon, look to the shared main heading out to the street. On one slow fixture, fish out the hair and give a plunger a go. Scrubbing the pipe clean, rather than punching through, buys a much longer stretch of easy flow.',
+        body: 'Kitchen lines top the list in Mason. Bacon fat and gravy go down hot, set like wax inside the trap arm, and disposal grit packs into that coating until the basin stops emptying. Upstairs, long hair braids itself with soap residue below the tub stopper and the shower grate. When the kitchen, a bath and the basement toilet all turn sluggish on the same afternoon, look to the shared main heading out to the street. If just one fixture is slow, fish out the hair and give a plunger a go first. When we do come, we scrub the pipe clean rather than punching through, which buys a much longer stretch of easy flow.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mason',
@@ -37,7 +37,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mason',
-        body: 'Supermarket drain liquids eat a pencil-wide tunnel through the clog and quit, leaving most of the gunk clinging to the pipe for the next dinner to snag on. They also pool in traps and slip joints and chew at them, and a house from the nineties is no exception. Our cable or water jet takes the coating off the whole bore. Keep a plunger by the sink and let the jug stay on the shelf.',
+        body: 'Supermarket drain liquids eat a pencil-wide tunnel through the clog and quit, leaving most of the gunk clinging to the pipe for the next dinner to snag on. They also pool in traps and slip joints and chew at them, and a house from the nineties is no exception. Our cable or water jet works differently, taking the coating off the whole bore instead of poking a hole through it. Keep a plunger by the sink and let the jug stay on the shelf.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Drain Cleaning',

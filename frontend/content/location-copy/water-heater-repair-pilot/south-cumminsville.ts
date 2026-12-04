@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'Around Dreman Avenue and Elmore Street, a cold shower usually traces back to one worn part on a basement tank in a detached house. Census figures show 45.5% of South Cumminsville homes went up in 1939 or earlier, which means cramped basements, a flue that has been rerouted over the years, and a supply shutoff that may be stuck solid. A smaller group of houses built since 2010 has younger heaters. Gas service is common here. We name the fault and its price before any wrench turns.',
+    'Around Dreman Avenue and Elmore Street, a cold shower usually traces back to one worn part on a basement tank in a detached house, and gas service is common here. Census figures show 45.5% of South Cumminsville homes went up in 1939 or earlier, which means cramped basements, a flue that has been rerouted over the years, and a supply shutoff that may be stuck solid. A smaller group of houses built since 2010 has younger heaters. Whatever the age of the house, we name the fault and its price before any wrench turns.',
   emergencyParagraph:
-    'When the tank drips onto concrete, turn off the cold supply above it, then its gas or breaker. Smell gas and you walk out, flip nothing and phone Duke Energy from the sidewalk. A carbon monoxide alarm sends everybody outdoors first. A newborn or a grandparent at home moves you up the list: same day on most calls, weekends included.',
+    'When the tank drips onto concrete, turn off the cold supply above it, then its gas or breaker. If you smell gas, walk out, flip nothing and phone Duke Energy from the sidewalk, and if a carbon monoxide alarm sounds, everybody goes outdoors first. A newborn or a grandparent at home moves you up the list, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'Most South Cumminsville calls are about tanks in the basements of older detached houses. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of cold taps sort themselves out. Two long showers back to back can drain the tank, and an hour usually brings the heat back. A dial knocked toward vacation mode while someone moved boxes is another favorite. Electric heaters go dead on a tripped breaker. Gas models go cold when the supply valve is shut or the pilot blows out; with no gas odor, follow the printed relight steps. Phone us about a wet floor under the heater, brown or sulfur-smelling water, knocking from built-up sediment, or a pilot that keeps dying. You hear the diagnosis and the price, approve it, and we confirm hot water before leaving.',
+        body: 'Plenty of cold taps sort themselves out. Two long showers back to back can drain the tank, and an hour usually brings the heat back. A dial knocked toward vacation mode while someone moved boxes is another favorite. Beyond that, the fuel matters: electric heaters go dead on a tripped breaker, while gas models go cold when the supply valve is shut or the pilot blows out, and with no gas odor you can follow the printed relight steps. Phone us about a wet floor under the heater, brown or sulfur-smelling water, knocking from built-up sediment, or a pilot that keeps dying. You hear the diagnosis and the price, approve it, and we confirm hot water before leaving.',
       },
       {
         title: 'Repair or Replace Your Water Heater in South Cumminsville?',
@@ -42,7 +42,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in South Cumminsville?',
-        a: 'Two things move it: which part died and whether the heater burns gas or runs on electricity. Swapping a pilot thermocouple is quick; a new burner control takes longer. Once diagnosed, you get one fixed number, nothing proceeds without your okay, and Saturday or Sunday visits cost no extra.',
+        a: 'The price turns on two things: which part died and whether the heater burns gas or runs on electricity. Swapping a pilot thermocouple on a gas heater is quick, while a new burner control takes longer, and that difference in labor shows in the figure. Once we’ve diagnosed it, you get one fixed number, nothing proceeds without your okay, and Saturday or Sunday visits cost no extra.',
       },
       {
         q: 'Is my old water heater worth repairing?',

@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'In Bridgetown, the typical AC we replace serves a postwar house with a gas furnace in the basement. Census figures put the median year built at 1962, with two in five homes from the 1940s and 1950s, so central air was often added to ductwork first laid out for heating, and the condenser went wherever the side yard had room. Nearly nine in ten homes are owner-occupied. Your flat price is settled before we disconnect anything, and if one repair will keep the old unit going, we tell you.',
   emergencyParagraph:
-    'West of Cheviot the thermometer still clears 90F on roughly 21 days each year, going by National Weather Service records. Losing cooling then endangers elderly parents, newborns and folks with weak lungs. If water starts spotting a ceiling beneath the indoor coil, flip the thermostat to off. Stocked condensers usually get swapped before nightfall, weekends included.',
+    'West of Cheviot the thermometer still clears 90F on roughly 21 days each year, going by National Weather Service records, and losing cooling on one of those days endangers elderly parents, newborns and folks with weak lungs. If water starts spotting a ceiling beneath the indoor coil, flip the thermostat to off so the system stops adding to it. When the condenser is in stock, it usually gets swapped before nightfall, weekends included.',
   commonIntro:
     'Across Bridgetown, most homes are houses from the 1940s through the 1970s, and these are the signs we see before a replacement:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Bridgetown',
-        body: 'Air conditioners rarely die on a convenient schedule, so spreading the cost is allowed. Credit gets decided instantly for approved applicants, and anyone who clears the balance sooner pays no fee for doing so. You initial the flat-rate quote first; installation follows, meaning the family isn’t stuck sweltering until the bank balance recovers. Mention it while we measure, and the paperwork gets handled alongside the estimate.',
+        body: 'Air conditioners rarely die on a convenient schedule, so spreading the cost is allowed. Credit gets decided instantly for approved applicants, and anyone who clears the balance sooner pays no fee for doing so. You initial the flat-rate quote first and installation follows, so the family isn’t stuck sweltering until the bank balance recovers. Mention it while we measure, and the paperwork gets handled alongside the estimate.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for AC Installation',
     whyParagraph:
-      'Bridgetown is mostly owner-occupied postwar housing, the kind of work we have done since our family started the company in 1993. Licensed, insured, drug-tested installers, a price agreed up front, no overtime, and a guarantee that it’s right.',
+      'Bridgetown is mostly owner-occupied postwar housing, the kind of work we have done since our family started the company in 1993. Our installers are licensed, insured and drug-tested, the price is agreed up front with no overtime, and we guarantee the job is right.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced for a house in Bridgetown?',
-        a: 'By the house more than the equipment. The cooling size it needs, the type of system, any duct repairs, electrical work and access to the basement and yard all go into one flat rate. A first install costs more than a replacement. Financing is available.',
+        a: 'By the house more than the equipment. The cooling size it needs, the type of system, any duct repairs, electrical work and access to the basement and yard all go into one flat rate, and a first install costs more than a replacement because more of that list applies. Either way, financing is available.',
       },
       {
         q: 'Should I repair or replace the AC in my house in Bridgetown?',

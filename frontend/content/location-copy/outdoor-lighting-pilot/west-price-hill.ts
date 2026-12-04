@@ -27,11 +27,11 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in West Price Hill',
-        body: 'Lots on the slopes of West Price Hill need two systems. Fastened to the house, line-voltage lamps light the porch, the side and rear doors and any motion-sensing flood watching a driveway or back path. Down the grade, a 12-volt transformer runs step and path lights that mark each change in level for far less running cost than household current. Every outdoor fixture needs a wet-location rating, since an indoor lamp corrodes or shorts within a season or two. All of it is LED. When the porch lamp is out, try a new bulb, the switch, the breaker and the photocell before anything else.',
+        body: 'Lots on the slopes of West Price Hill need two systems. Fastened to the house, line-voltage lamps light the porch, the side and rear doors and any motion-sensing flood watching a driveway or back path. Down the grade, a 12-volt transformer runs step and path lights that mark each change in level for far less running cost than household current. Both systems are LED, and every outdoor fixture needs a wet-location rating, since an indoor lamp corrodes or shorts within a season or two. If only the porch lamp is out, try a new bulb, the switch, the breaker and the photocell before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in West Price Hill',
-        body: 'On a hillside, every change in grade is a place to trip, so we light the climb before anything else. We climb with you from the curb to the porch, then go down the side yard and back to the patio, marking each tread, landing and turn. Step and path lights sit low and point down so they light the ground without glaring at whoever is coming up. A lit route means surer footing, helps deter unwanted activity at a dark back door and gives you the patio after sunset. Most jobs finish within one day.',
+        body: 'On a hillside, every change in grade is a place to trip, so we light the climb before anything else. We walk it with you from the curb to the porch, then go down the side yard and back to the patio, marking each tread, landing and turn. Step and path lights sit low and point down so they light the ground without glaring at whoever is coming up. A lit route means surer footing, helps deter unwanted activity at a dark back door and gives you the patio after sunset. Even with every tread and turn marked, most jobs finish within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in West Price Hill',
@@ -44,7 +44,7 @@ export const westPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to light a hillside lot in West Price Hill?',
-        a: 'Four things set it, namely how many fixtures and of what kind, house current versus low-voltage, how far power must climb from the panel, and how much cable goes into the slope, plus any new circuit. One flat price follows the walk, and nothing starts until you approve. Qualifying homeowners can finance the job.',
+        a: 'Four things set it, namely how many fixtures and of what kind, house current versus low-voltage, how far power must climb from the panel, and how much cable goes into the slope, plus any new circuit. We walk the lot first, then give one flat price, and nothing starts until you approve it. Qualifying homeowners can finance the job.',
       },
       {
         q: 'How long will a hillside lighting job in West Price Hill take?',

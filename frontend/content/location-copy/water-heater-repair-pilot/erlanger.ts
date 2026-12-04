@@ -4,7 +4,7 @@ export const erlanger: LocationServiceCopy = {
   localParagraph:
     'In Erlanger a water heater repair usually means a tank in the basement, garage or utility room of a house from the 1950s through the 1990s. Census figures put the median home at 1976, and 69.3% are owner-occupied, so most calls come from the owner standing next to the tank. Apartment buildings add closet heaters, one per unit, with less room to work. We test the heater, tell you what failed and quote a flat price before we start.',
   emergencyParagraph:
-    'Water on the floor around the heater: close the cold handle on its top pipe, then shut its gas or circuit. Any gas smell, get the family outside, switches and pilot untouched, and ring the gas company from the driveway. Carbon monoxide alarm: out first. Same-day service on most calls, weekends included; infants and elderly relatives shouldn’t wait.',
+    'If there’s water on the floor around the heater, close the cold handle on its top pipe, then shut its gas or circuit. If you smell gas, get the family outside without touching switches or the pilot, and ring the gas company from the driveway. If a carbon monoxide alarm goes off, get out first. We offer same-day service on most calls, weekends included, because infants and elderly relatives shouldn’t wait.',
   commonIntro:
     'Most water heater calls in Erlanger come from mid-century and 1970s houses, plus a share of apartments. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Before calling, take two minutes in the garage or basement. After a day of laundry and baths, an Erlanger tank sized for a smaller household just needs to catch up. Kids and storage bins have a way of turning dials. Electric heaters lose power when their double breaker trips. Gas heaters stop when the supply handle sits crosswise, or when the pilot blows out; if nothing smells off, the relighting steps are on the heater’s label. Hot water returning means skip the visit. A damp floor, brown or sulfur-smelling water, a pilot that won’t hold or scorching at the burner means book one. We diagnose and price first.',
+        body: 'Before calling, take two minutes in the garage or basement. After a day of laundry and baths, a tank in Erlanger sized for a smaller household may just need to catch up, and kids and storage bins have a way of turning dials. Electric heaters lose power when their double breaker trips, while gas heaters stop when the supply handle sits crosswise or the pilot blows out; if nothing smells off, the relighting steps are on the heater’s label. Hot water returning means skip the visit. A damp floor, brown or sulfur-smelling water, a pilot that won’t hold or scorching at the burner means book one, and we diagnose and price first.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Erlanger?',
-        body: 'Judge by the heater, not the house. A 1976 house in Erlanger can be on a much younger tank, and its label says when it went in. Thermocouples, control valves, elements, thermostats, relief valves, anodes and dip tubes are fixable on steel that still holds water. A tank weeping through its body needs replacing. We quote both options where both make sense, and you decide. Kentucky inspects plumbing at the state level, so we pull the permit where one is needed. If you want a tankless price for comparison, we’ll include one.',
+        body: 'Judge by the heater, not the house. A 1976 house in Erlanger can be on a much younger tank, and its label says when it went in. Thermocouples, control valves, elements, thermostats, relief valves, anodes and dip tubes are all fixable on steel that still holds water, but a tank weeping through its body needs replacing. Where both options make sense we quote both, add a tankless price for comparison if you want one, and you decide. Kentucky inspects plumbing at the state level, so we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Erlanger Homeowners Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Erlanger?',
-        a: 'Repair it when one part has quit and the tank isn’t leaking. The install date is printed on the label, which beats guessing. Water escaping through the tank body means a new heater. As long as a repair is still possible, you’ll see both prices side by side.',
+        a: 'Repair it when one part has quit and the tank isn’t leaking, and check the label before deciding, since the install date printed there beats guessing at the heater’s age. Water escaping through the tank body means a new heater. As long as a repair is still possible, you’ll see both prices side by side.',
       },
       {
         q: 'Why is my hot water running out fast or not coming at all?',

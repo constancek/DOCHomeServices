@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Crestview Hills leans toward townhomes and condos: Census figures count 26.3% of homes as attached units, and 56.9% of housing went up between 1980 and 1999. So the water heater often stands in a utility closet next to the furnace, in a space cut for the original tank. Most failures here are one part on a tank that still holds water. In the 26.2% of households that rent, the landlord books us. Either way, the price comes before the work.',
+    'Crestview Hills leans toward townhomes and condos: Census figures count 26.3% of homes as attached units, and 56.9% of housing went up between 1980 and 1999. So the water heater often stands in a utility closet next to the furnace, in a space cut for the original tank. Most failures here are one part on a tank that still holds water, which means the fix usually happens right there in the closet. In the 26.2% of households that rent, the landlord books us, and either way the price comes before the work.',
   emergencyParagraph:
-    'Townhome walls in Crestview Hills are shared, so move fast on a leak: cold inlet valve off, then the gas control or breaker. Gas smell: leave, no switches, no relighting, and ring the gas company from the lot. Carbon monoxide alarm: everybody outside first. Babies and grandparents can’t wait long. Same day on most calls, weekends too.',
+    'Townhome walls in Crestview Hills are shared, so move fast on a leak: turn the cold inlet valve off, then the gas control or breaker. If you smell gas, leave without touching switches or relighting anything, and ring the gas company from the lot. A carbon monoxide alarm means everybody goes outside first. Babies and grandparents can’t wait long, and we come the same day on most calls, weekends too.',
   commonIntro:
     'Crestview Hills water heater calls cluster in townhome utility closets and condos from the 1980s and 1990s. The ones we see most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const crestviewHills: LocationServiceCopy = {
     },
     {
       q: 'Does PDS inspect a water heater replacement in Crestview Hills?',
-      a: 'PDS handles building and HVAC permits for Crestview Hills, but plumbing inspections in Kentucky are run by the state, and water heaters sit on the plumbing side. So a state inspector checks the work. We pull the permit where one is needed; thermocouple or element repairs happen on the first visit.',
+      a: 'A state inspector checks it, not PDS. PDS handles building and HVAC permits for Crestview Hills, but plumbing inspections in Kentucky are run by the state, and water heaters sit on the plumbing side. When a replacement needs a permit, we pull it so the state inspector can look over the work. Thermocouple or element repairs, by contrast, happen on the first visit.',
     },
   ],
   overrides: {
@@ -33,12 +33,12 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Crestview Hills?',
-        body: 'Your townhome’s build date says little; the sticker on the Crestview Hills heater says when it went in. Parts we replace on the spot include thermocouples, gas controls, heating elements, thermostats and relief valves, plus anode rods and dip tubes. When the shell itself leaks, the heater is done and needs replacing. Otherwise we lay the repair price beside a replacement price and you choose. In a closet, the replacement has to fit the doorway and the vent run, so we measure first. We’ll quote tankless if asked, but a matching tank is usually the simpler swap. Permits as required.',
+        body: 'The build date of your townhome in Crestview Hills says little; the sticker on the heater says when it went in. Parts we replace on the spot include thermocouples, gas controls, heating elements, thermostats and relief valves, plus anode rods and dip tubes. When the shell itself leaks, the heater is done and needs replacing. Otherwise we lay the repair price beside a replacement price and you choose. In a closet, the replacement has to fit the doorway and the vent run, so we measure first. We’ll quote tankless if asked, but a matching tank is usually the simpler swap, and we pull permits as required.',
       },
     ],
     whyTitle: 'Why Crestview Hills Owners Call Us for Water Heater Repair',
     whyParagraph:
-      'Getting a tank out of a Crestview Hills utility closet without scraping the walls is routine work for us. Technicians are licensed, insured and drug-tested, and the flat-rate price is yours to approve first.',
+      'Getting a tank out of a utility closet in Crestview Hills without scraping the walls is routine work for us. The technicians who do it are licensed, insured and drug-tested, and the flat-rate price is yours to approve first.',
     sharedFaqs: [
       {
         q: 'How is water heater repair priced in Crestview Hills?',
@@ -46,11 +46,11 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Should my Crestview Hills townhome get a repaired heater or a new one?',
-        a: 'A dry tank with one dead part gets repaired. A tank leaking from its body gets replaced. Many heaters here are already second tanks, so trust the sticker over the deed. You see both prices before deciding.',
+        a: 'It depends on the tank, not the house. A dry tank with one dead part gets repaired, while a tank leaking from its body gets replaced. Many heaters here are already second tanks, so trust the sticker over the deed when judging age, and you see both prices before deciding.',
       },
       {
         q: 'Why is there little or no hot water in my Crestview Hills home?',
-        a: 'Nothing hot at all: check the breaker on electric or the pilot on gas. Hot water that fades quickly usually means a dead element, a snapped dip tube or a tank whose bottom is filling with sediment. Those need us.',
+        a: 'If nothing comes out hot at all, check the breaker on an electric heater or the pilot on a gas one. Hot water that fades quickly is a different problem, and it usually means a dead element, a snapped dip tube or a tank whose bottom is filling with sediment. Those need us.',
       },
     ],
   },

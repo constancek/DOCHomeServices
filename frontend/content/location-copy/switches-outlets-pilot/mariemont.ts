@@ -4,16 +4,16 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mariemont was laid out in the 1920s, and by Census count more than a third of its houses predate 1940, with another quarter from the 1940s. Those houses were wired for a few table lamps and an iron, so living rooms run on extension cords, kitchen counters come up short, and a few outlets still have two slots and no ground. We test the device, circuit and panel first. If a reset settles it, we’ll tell you, and you see a price before work.',
   emergencyParagraph:
-    'Ring us the same day for a sparking switch, a smoking or browned outlet, a plug fused into its socket, or a tingle from a cover plate. Kill that breaker if the panel is dry and clear. Smoke or flames mean everyone out and a 911 call. Most calls get seen same day, weekends included.',
+    'Ring us the same day for a sparking switch, a smoking or browned outlet, a plug fused into its socket, or a tingle from a cover plate. If the panel is dry and clear, kill that breaker, and if there’s smoke or flames, everyone gets out and calls 911. Most calls get seen same day, weekends included.',
   commonIntro: 'Across Mariemont, the houses from the Nolen plan tend to hand us these four:',
   localFaqs: [
     {
       q: 'Do I need village approval to add an outdoor outlet in Mariemont?',
-      a: 'It can depend on the street. Inside the village’s seven local historic districts, any exterior change needs a Certificate of Appropriateness from the Architectural Review Board, so we check with the village before mounting anything outside. The Inspection Bureau, Inc. does the electrical plan review and inspection when the work calls for a permit.',
+      a: 'It can depend on the street. Inside the village’s seven local historic districts, any exterior change needs a Certificate of Appropriateness from the Architectural Review Board, so we check with the village before mounting anything outside. That approval is separate from the electrical side, where the Inspection Bureau, Inc. does the plan review and inspection when the work calls for a permit.',
     },
     {
       q: 'Is it dangerous when an old light switch buzzes in Mariemont?',
-      a: 'Treat it as a warning. A hum from a switch usually comes from worn contacts inside or a screw that has backed off its wire, and both make heat. Leave it off until we look. If the plate is warm or the wall around it has discolored, call it urgent. We check the switch and the box before swapping anything.',
+      a: 'Treat it as a warning. A hum from a switch usually comes from worn contacts inside or a screw that has backed off its wire, and both make heat, so leave it off until we look. If the plate is warm or the wall around it has discolored, that heat is already building and the call is urgent. We check the switch and the box before swapping anything.',
     },
   ],
   overrides: {
@@ -32,7 +32,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mariemont',
-        body: 'Give a dead outlet a little detective work before booking. Hunt for a GFCI with a popped reset button, which may sit in a bathroom, the basement, the garage or outdoors and still control the dead one. Press it. Next, open the panel and look for a breaker out of line with the others. Flip nearby wall switches as well, since a switched outlet looks dead whenever its switch is off. If power returns, there’s no visit to pay for. Swapping in USB or smart devices adds comfort but repairs nothing. Heat, a buzz, scorching, sparks, or a breaker that won’t stay on are the point to stop and call.',
+        body: 'Give a dead outlet a little detective work before booking. Hunt for a GFCI with a popped reset button, which may sit in a bathroom, the basement, the garage or outdoors and still control the dead one. Press it. Next, open the panel and look for a breaker out of line with the others. Flip nearby wall switches as well, since a switched outlet looks dead whenever its switch is off. If power returns, there’s no visit to pay for. Swapping in USB or smart devices adds comfort, but it repairs nothing and won’t cure a fault. Heat, a buzz, scorching, sparks, or a breaker that won’t stay on are the point to stop and call.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mariemont',
@@ -45,7 +45,7 @@ export const mariemont: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to repair or add outlets in Mariemont?',
-        a: 'Testing comes before any figure. You then get one flat price and decide. Fixing a single outlet costs less than adding several, GFCI and USB devices cost more than standard ones, and tired wiring or a full panel adds to the job. We offer financing and never bill overtime for weekend calls.',
+        a: 'Testing comes before any figure, and after it you get one flat price and decide. Fixing a single outlet costs less than adding several, GFCI and USB devices cost more than standard ones, and tired wiring or a full panel adds to the job. We offer financing and never bill overtime for weekend calls.',
       },
       {
         q: 'How does a GFCI make an older bathroom safer in Mariemont?',

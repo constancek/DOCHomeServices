@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, patio lighting is mostly front porch work on old river houses, so we start by tracing whatever wire reaches that porch lamp. Census figures put the bulk of the village’s homes before 1940, and almost every one is a single house lived in by the family that owns it. Wiring from that age never planned for the yard, which leaves a lone porch fixture and no outlet. River damp wears lamps down too. We trace a route for power and quote it with the grass still intact.',
+    'In Moscow, patio lighting is mostly front porch work on old river houses, so we start by tracing whatever wire reaches that porch lamp. Census figures put the bulk of the village’s homes before 1940, and almost every one is a single house lived in by the family that owns it. Wiring from that age never planned for the yard, which leaves a lone porch fixture and no outlet, and the river damp wears that old lamp down over time as well. We trace a route for power and quote it with the grass still intact.',
   commonIntro:
     'Old porches and small yards near the river in Moscow tend to want one of these four kinds of light.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Moscow',
-        body: 'Porches along these village streets look right with a lantern hung from the beadboard, a sconce either side of the front door and a small light by the top stair, all listed for damp spots because the roof shelters them. A yard light standing in open rain needs a wet listing instead. For bistro bulbs over a back lot, we clip each bulb to a galvanized cable with end grips that keep the pull off the cord. A soft lamp on a tree keeps the yard edge visible. If a porch outlet goes quiet, push its GFCI reset button and check the breaker.',
+        body: 'Porches along these village streets look right with a lantern hung from the beadboard, a sconce either side of the front door and a small light by the top stair, all listed for damp spots because the roof shelters them. A yard light standing in open rain needs a wet listing instead. For bistro bulbs over a back lot, we clip each bulb to a galvanized cable with end grips that keep the pull off the cord. Farther out, a soft lamp on a tree keeps the yard edge visible after dark. If a porch outlet goes quiet, push its GFCI reset button and check the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Moscow',
@@ -35,7 +35,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Moscow',
-        body: 'Where the porch has no outlet, a new feed tends to climb through the porch ceiling or come along the soffit, and a yard light can ride under one slim cut in the sod. That line on the quote comes first. A switch by the front door can work it. GFCI sits ahead of every new feed, splices are closed inside gasketed boxes, and NOAA counts about 100 freezing nights a year. We pull the permit where one is needed.',
+        body: 'Where the porch has no outlet, a new feed tends to climb through the porch ceiling or come along the soffit, and a yard light can ride under one slim cut in the sod. That line on the quote comes first, and a switch by the front door can work the new lights. Because NOAA counts about 100 freezing nights a year, GFCI sits ahead of every new feed and splices are closed inside gasketed boxes. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Patio Lighting',
@@ -44,15 +44,15 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price porch and patio lighting in Moscow?',
-        a: 'The lamps you pick set part of it. The rest hangs on whether there is already an outdoor outlet near the chairs, how far the new feed runs from your panel and whether you want a wall switch indoors. Reusing a sound porch box keeps it lean. One flat price comes first, and qualifying homeowners may finance.',
+        a: 'The lamps you pick set part of it. The rest hangs on the wiring: whether there is already an outdoor outlet near the chairs, how far the new feed runs from your panel and whether you want a wall switch indoors. Reusing a sound porch box keeps the price lean, since less new cable goes in. One flat price comes first, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does lighting a porch or patio take in Moscow?',
-        a: 'Usually a single day. Getting a new feed outdoors could mean opening a panel of porch ceiling or the soffit, or slicing a narrow strip of sod and tucking it back down, and we tell you which ahead of time. If power already reaches the porch, hanging lamps is a quiet morning.',
+        a: 'Usually a single day. The time goes into getting a new feed outdoors, which could mean opening a panel of porch ceiling or the soffit, or slicing a narrow strip of sod and tucking it back down, and we tell you which ahead of time. If power already reaches the porch, hanging lamps is a quiet morning.',
       },
       {
         q: 'How are porch lights near the river kept safe in Moscow?',
-        a: 'A GFCI ahead of each outdoor feed kills the power if water ever starts a leakage path. Lamps under the porch roof are listed for damp spots, yard lamps for wet ones. Every splice lives inside a gasketed box, tape never does that job, and bistro bulbs hang from a cable rather than their cord.',
+        a: 'A GFCI ahead of each outdoor feed kills the power if water ever starts a leakage path. Each lamp is also matched to where it sits, so lamps under the porch roof are listed for damp spots and lamps out in the yard are listed for wet ones. Every splice lives inside a gasketed box rather than relying on tape, and bistro bulbs hang from a cable so their cord never carries the weight.',
       },
     ],
   },

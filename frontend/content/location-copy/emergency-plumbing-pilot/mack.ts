@@ -4,7 +4,7 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'Up on the ridge off Bridgetown Road, the plumbing that fails in Mack is rarely ancient. Census figures give a median build year of 1981, and roughly four in ten homes date from the 1980s or 1990s, so the trouble tends to be a tired tank, a brittle supply hose or a shutoff that seized years ago. Almost every home is a detached house its owner lives in. Our first job is halting the water, and the price you sign off on comes before any repair.',
   emergencyParagraph:
-    'Water pouring from a ruptured tank or a cracked line over a finished room keeps spreading while you wait, ruining drywall and flooring. Lines tucked into an outside wall can freeze and crack when it drops below freezing. Most Green Township calls in Mack get a plumber before the day is out, Saturdays and Sundays too.',
+    'Water pouring from a ruptured tank or a cracked line over a finished room keeps spreading while you wait, ruining drywall and flooring. Winter adds its own risk, since lines tucked into an outside wall can freeze and crack when it drops below freezing. Most Green Township calls in Mack get a plumber before the day is out, Saturdays and Sundays too.',
   commonIntro:
     'Detached family houses along the ridge in Mack, roughly half of them built since 1980, tend to send us out for these:',
   localFaqs: [

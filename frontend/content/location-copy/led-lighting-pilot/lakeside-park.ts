@@ -27,7 +27,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Lakeside Park',
-        body: 'For the mid-century houses of Lakeside Park, going LED usually solves rooms built with too little light. Garages and workshops, basements where you squint and kitchens short on counter light head the list, with bulb-hungry hall fixtures close behind. An LED makes light by pushing current across a semiconductor, while an incandescent bulb warmed a filament and lost most of its energy as heat, so less power is wasted and the lamps last far longer. We size up the space, suggest fixtures and spots, sketch the connections, install, test the brightness and confirm code. If a light quits, swap in another bulb and peek at the breaker.',
+        body: 'For the mid-century houses of Lakeside Park, going LED usually solves rooms built with too little light. Garages and workshops, basements where you squint and kitchens short on counter light head the list, with bulb-hungry hall fixtures close behind. An LED makes light by pushing current across a semiconductor, while an incandescent bulb warmed a filament and lost most of its energy as heat, so less power is wasted and the lamps last far longer. We size up the space, suggest fixtures and spots, sketch the connections, install, test the brightness and confirm code. If a light quits later, swap in another bulb and peek at the breaker before calling.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Lakeside Park',
@@ -35,7 +35,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Lakeside Park',
-        body: 'In Lakeside Park, living rooms and bedrooms look best in warm light close to 2700K. Garages and workshops are the place for 4000K and above, a cool tone that helps with close work but feels clinical in a living room. Kitchens want crisp, bright lamps with a high CRI so a roast looks appetising. An LED-rated dimmer earns its place in the dining room.',
+        body: 'In Lakeside Park, living rooms and bedrooms look best in warm light close to 2700K. Garages and workshops are the place for 4000K and above, a cool tone that helps with close work but feels clinical in a living room. Kitchens sit between the two and want crisp, bright lamps with a high CRI so a roast looks appetizing. In the dining room, where one setting rarely suits every meal, an LED-rated dimmer earns its place.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for LED Lighting',

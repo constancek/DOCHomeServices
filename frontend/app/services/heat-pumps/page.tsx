@@ -94,20 +94,24 @@ export default function HeatPumpsPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Heat pump service across {site.serviceArea} usually reflects a system that runs all
             year, heating in winter and cooling in summer, so wear shows up in both seasons.
-            Common faults are low refrigerant, a stuck reversing valve, an iced outdoor unit and
-            dirty coils. With January lows near 23°F at CVG (NOAA normals), many homes pair the
-            heat pump with a gas furnace in a dual-fuel setup. We work on mini-split and
-            traditional systems and tell you the cause and the cost before any repair begins.
+            The faults we find most are low refrigerant, a stuck reversing valve, an iced outdoor
+            unit and dirty coils, and the winter ones matter more here than you might expect.
+            With January lows near 23°F at CVG (NOAA normals), many homes pair the heat pump with
+            a gas furnace in a dual-fuel setup, so the furnace carries the coldest nights. We work
+            on mini-split and traditional systems alike and tell you the cause and the cost before
+            any repair begins.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Emergency Heat Pump Repair in {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A heat pump that stops heating puts infants and older relatives at risk first.
-            NOAA’s 1991-2020 normals count about 100 nights a year at or below freezing at CVG,
-            and an iced outdoor unit or a failed defrost can leave the house on backup heat or
-            none. Most heat pump calls are handled the same day, weekends included.
+            A heat pump that stops heating puts infants and older relatives at risk first, and
+            cold nights come often here: NOAA’s 1991-2020 normals count about 100 nights a year
+            at or below freezing at CVG. On those nights, an iced outdoor unit or a failed
+            defrost can leave the house on backup heat or none at all, and a home running on
+            backup alone cools off quickly. That is the reason most heat pump calls are handled
+            the same day, weekends included.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -116,11 +120,13 @@ export default function HeatPumpsPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             When your heat pump is not keeping your home comfortable, you need expert help fast.{' '}
             {site.name} focuses on heat pump repair and installation for homeowners across{' '}
-            {site.serviceArea}.
+            {site.serviceArea}, and most visits start with getting the system you already have
+            working again.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            And if repairs are not cost-effective, we help you with heat pump replacement and
-            installation to keep your home energy-efficient all year.
+            Some units reach the point where another repair costs more than it saves. When that
+            happens, we help you with heat pump replacement and installation instead, so your home
+            stays energy-efficient all year.
           </p>
 
           {/* Heat pump installation */}
@@ -131,12 +137,14 @@ export default function HeatPumpsPage() {
             investment across {site.serviceArea}.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            {site.name} installs mini-split heat pumps, high-efficiency systems, and traditional units
-            that fit your home’s needs.
+            Which kind fits depends on the house. {site.name} installs mini-split heat pumps,
+            high-efficiency systems and traditional units, and we match the type to how your home
+            is laid out and how you use it.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Our team handles everything (sizing, installation, and system testing) so you enjoy
-            reliable comfort and lower energy bills from day one.
+            Once the type is chosen, our team handles everything from sizing through installation
+            to system testing, because a correctly sized and tested unit is what gives you reliable
+            comfort and lower energy bills from day one.
           </p>
         </MainWithSidebar>
       </section>
@@ -145,7 +153,7 @@ export default function HeatPumpsPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/heat-pumps.webp)' }}
             role="img"
             aria-label="Outdoor heat pump unit"
@@ -189,14 +197,15 @@ export default function HeatPumpsPage() {
               correctly.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Any issues found are explained along with recommended adjustments or repairs. After
-              service is complete, the system is tested to confirm proper performance, and routine
-              maintenance tips may be provided to help improve efficiency and extend the life of your
-              heat pump.
+              Anything we find is explained along with the adjustments or repairs we recommend,
+              so you know what each one is for before deciding. After service is complete, the
+              system is tested to confirm proper performance, and we may pass along routine
+              maintenance tips that help improve efficiency and extend the life of your heat
+              pump.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing heat pump service with a homeowner"
@@ -242,8 +251,9 @@ export default function HeatPumpsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Our technicians walk you through the decision with honest advice to help you save money and
-            restore peace of mind.
+            Most systems fall somewhere between those two lines, so our technicians walk you
+            through the decision with honest advice about your unit’s age and repair history,
+            aiming for the choice that saves you money and stops the breakdowns.
           </p>
 
           {/* Financing */}
@@ -258,7 +268,7 @@ export default function HeatPumpsPage() {
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Heat Pump Services</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Heat pumps take specific know-how because one system does both the heating and the
-            cooling. {site.name} evaluates the whole system before recommending anything, then
+            cooling, and a fault in one mode often shows up in the other. {site.name} evaluates the whole system before recommending anything, then
             repairs or replaces it with energy use and long-term reliability in mind.
           </p>
 

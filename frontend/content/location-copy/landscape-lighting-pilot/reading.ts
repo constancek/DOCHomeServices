@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'For a house in Reading, the answer is usually low-voltage lighting run from one transformer, priced on how many heads you want and how much wire links them. Census figures put the median home at 1956 and roughly a quarter from before the war, which on the streets between Mill Creek and the Amberley Village line means modest lots, poured or stone front steps, foundation shrubs and a backyard tree that has outgrown the house. About four homes in ten are rented. We tour the lot, then fix a price.',
+    'For a house in Reading, the answer is usually low-voltage lighting run from one transformer, priced on how many heads you want and how much wire links them. Census figures put the median home at 1956, roughly a quarter from before the war and about four homes in ten rented. On the streets between Mill Creek and the Amberley Village line, that means modest lots, poured or stone front steps, foundation shrubs and a backyard tree that has outgrown the house. We tour the lot, then fix a price.',
   commonIntro:
     'From Benson Street out to the quieter blocks of Reading, owners raise these four lighting complaints most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Reading',
-        body: 'We price it before we pick parts. A 12-volt transformer runs almost every system in Reading, with household voltage kept for the odd yard. Burial-rated wire heavy enough for its length goes in, and each joint gets a gel-filled connector, because cheap twist-ons rot quickly in wet ground. The transformer keeps headroom on a ground-fault outlet, above the drifts. Line-voltage work or a new circuit usually needs a permit, and we pull the permit where one is needed.',
+        body: 'A 12-volt transformer runs almost every system in Reading, with household voltage kept for the odd yard, and we price the job before we pick parts. Burial-rated wire heavy enough for its length goes in, and each joint gets a gel-filled connector, because cheap twist-ons rot quickly in wet ground. The transformer keeps headroom and plugs into a ground-fault outlet set above the drifts. Line-voltage work or a new circuit usually needs a permit, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'How do you keep yard lighting working through winters in Reading?',
-        a: 'January nights bottom out near 23°F on average, per NOAA, and frost finds every weak joint. We use burial-rated wire, seal each splice in gel, give the transformer headroom and mount it where drifting snow can’t reach it.',
+        a: 'January nights bottom out near 23°F on average, per NOAA, and frost finds every weak joint, so the system is built to stand up to it. We use burial-rated wire, seal each splice in gel, give the transformer headroom and mount it where drifting snow can’t reach it.',
       },
     ],
   },

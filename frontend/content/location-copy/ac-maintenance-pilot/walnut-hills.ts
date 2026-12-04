@@ -31,20 +31,20 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Walnut Hills, the spring round is worth the owner’s money for apartments with no paper trail, a building with a new owner, a tenant who has reported a drip by the closet unit or a fresh rattle, and top floors near Peebles’ Corner that never catch up. A unit we went through last spring that runs quietly can wait a year. No cooling or frost on the copper means AC Repair, and if we’ve already written a unit off, hold the money for AC Installation & Replacement. We don’t service window units. Between visits, building staff keep filters fresh and condensers clear, and one visit a year covers it.',
+        body: 'In Walnut Hills, the spring round is worth the owner’s money for apartments with no paper trail, a building with a new owner, a tenant who has reported a drip by the closet unit or a fresh rattle, and top floors near Peebles’ Corner that never catch up. A unit we went through last spring that runs quietly can wait a year. Some calls belong to a different service: no cooling or frost on the copper means AC Repair, and if we’ve already written a unit off, hold the money for AC Installation & Replacement. Window units fall outside what we service. Between visits, building staff keep filters fresh and condensers clear, and one visit a year covers the rest.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Walnut Hills',
-        body: 'Census figures put electric heat in 63.2% of homes in Walnut Hills. That share mixes heat pumps with electric furnaces and baseboard, so it isn’t a heat pump count, but heat pumps fill plenty of our spring and fall days here. Cooling-only central air needs us each spring. A heat pump works both seasons, so it gets a fall visit as well, when the reversing valve and defrost controls are put through a test.',
+        body: 'Census figures put electric heat in 63.2% of homes in Walnut Hills. That share mixes heat pumps with electric furnaces and baseboard, so it isn’t a heat pump count, but heat pumps still fill plenty of our spring and fall days here. The two kinds of system need different calendars. Cooling-only central air needs us each spring, while a heat pump works both seasons, so it gets a fall visit as well, when the reversing valve and defrost controls are put through a test.',
       },
     ],
     whyTitle: 'Why Landlords in Walnut Hills Book AC Maintenance With Us',
     whyParagraph:
-      'In Walnut Hills, much of our AC work is closet and attic air handlers in old rentals. Our technicians are licensed and insured, every one background-checked and drug-tested, and owners approve flat prices first.',
+      'In Walnut Hills, much of our AC work is closet and attic air handlers in old rentals, where we work around tenants and answer to the owner. Our technicians are licensed and insured, every one background-checked and drug-tested, and owners approve flat prices before any work begins.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost for a building in Walnut Hills?',
-        a: 'Before we start, the owner has a per-apartment flat rate, and the whole building is quoted together. Central air or heat pump, and how awkward the attic, closet or roof is, move it. Each repair we turn up has its own price.',
+        a: 'The owner gets a per-apartment flat rate before we start, and the whole building is quoted together so the total is clear up front. That rate moves with whether each unit has central air or a heat pump, and with how awkward the attic, closet or roof is to reach. Any repair we turn up along the way gets its own price.',
       },
       {
         q: 'How often should a rental AC get a tune-up?',

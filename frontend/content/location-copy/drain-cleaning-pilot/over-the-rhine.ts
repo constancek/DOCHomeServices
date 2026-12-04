@@ -4,7 +4,7 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'In Over-the-Rhine, a clog rarely belongs to one apartment. The 19th-century walk-ups here were cut into flats long ago, and several kitchens and baths empty into a single iron stack, so grease from the third floor can stop the first. Census figures put about seven in ten homes before 1940 and about seven in ten households renting. We write this for owners, landlords and condo boards, and for tenants, who flag trouble to management. The owner approves a fixed price before any cable goes in.',
   emergencyParagraph:
-    'Sewage pushing up into a basement or a ground-floor tub is a germ hazard for babies, young kids and anyone whose immune system is weakened, and in a stacked building it wicks into walls and ceilings. Ask everyone above to stop flushing. MSD expects backups to be reported within 48 hours. Most are cleared the same day, weekends included.',
+    'Sewage pushing up into a basement or a ground-floor tub is a germ hazard for babies, young kids and anyone whose immune system is weakened, and in a stacked building it wicks into walls and ceilings, so ask everyone above to stop flushing. Report it promptly too, since MSD expects backups to be reported within 48 hours. Most are cleared the same day, weekends included.',
   commonIntro:
     'Shared stacks in old walk-ups give clogs in Over-the-Rhine a habit of traveling between units.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const overTheRhine: LocationServiceCopy = {
     },
     {
       q: 'If I rent in Over-the-Rhine, can I hire you directly for a clog?',
-      a: 'The owner or manager books and pays, so tell them first. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. We open drains and leave leases to the people who signed them, so we deal with the owner.',
+      a: 'The owner or manager books and pays, so tell them first. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order, which makes the clog theirs to have cleared. We open drains and leave leases to the people who signed them, so once you’ve reported it, we deal with the owner.',
     },
     {
       q: 'Do rehabbed buildings in Over-the-Rhine still have old drain pipe?',
@@ -33,7 +33,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Over-the-Rhine',
-        body: 'In a building of stacked flats, kitchen lines give out first, because every unit sends fat, scraps and disposal mash down the same pipe. Bath drains slow with hair and soap residue, and a toilet plug in one unit can back up into the neighbor’s. The main carries the whole building’s waste, so when complaints arrive from more than one floor, that’s the line we clear. Tenants can lift hair from a shower strainer and try a plunger. A full cleaning pulls buildup out of the stack, which means fewer tenant calls and no stale smell drifting through the stairwell.',
+        body: 'In a building of stacked flats, kitchen lines give out first, because every unit sends fat, scraps and disposal mash down the same pipe. Bath drains slow with hair and soap residue, and a toilet plug in one unit can back up into the neighbor’s. The main carries the whole building’s waste, so when complaints arrive from more than one floor, that’s the line we clear. Tenants can lift hair from a shower strainer and try a plunger, but a full cleaning is what pulls buildup out of the stack, which means fewer tenant calls and no stale smell drifting through the stairwell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Over-the-Rhine',
@@ -41,7 +41,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Over-the-Rhine',
-        body: 'Water here runs 126 to 140 mg/L hard, per Greater Cincinnati Water Works, and the scale left inside old iron stacks gives hair and soap a grip. A bottle of drain opener poured down one sink makes a narrow hole at most. The rest collects in a stack that serves every unit and keeps eating the pipe. We take the buildup out and leave nothing caustic in the lines.',
+        body: 'Water here runs 126 to 140 mg/L hard, per Greater Cincinnati Water Works, and the scale left inside old iron stacks gives hair and soap a grip. A bottle of drain opener poured down one sink makes a narrow hole at most, while the rest of the clog stays in a stack that serves every unit and the chemical keeps eating the pipe on its way down. We take the buildup out and leave nothing caustic in the lines.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Over-the-Rhine Choose Us for Drain Cleaning',

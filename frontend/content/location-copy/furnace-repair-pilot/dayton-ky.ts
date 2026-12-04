@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'Gas runs most furnaces in Dayton. Census figures show 62.7% of homes burning it, and close to half the houses date from 1939 or earlier, which puts the furnace in an old basement venting through a chimney or a later-added pipe. Houses built since 2000 carry newer equipment that tends to fail at the controls and sensors instead. Nearly half of households rent, so a landlord okays many of our repairs. You hear the diagnosis and the price before we pick up a wrench.',
   emergencyParagraph:
-    'Babies, older relatives and anyone fighting an illness feel a Dayton furnace failure first. At CVG, NOAA logs roughly 100 nights a year that reach freezing or colder, and pipes in an unheated house can freeze along the way. Gas and electric furnaces in Dayton houses and apartments get same-day repair on most calls, weekend days included.',
+    'Babies, older relatives and anyone fighting an illness feel it first when a furnace fails in Dayton. The cold sets in fast here: at CVG, NOAA logs roughly 100 nights a year that reach freezing or colder, and pipes in an unheated house can freeze along the way. Gas and electric furnaces in Dayton houses and apartments get same-day repair on most calls, weekend days included.',
   commonIntro:
     'Dayton heating is mostly gas furnaces in prewar basements, with newer systems in homes built since 2000. These problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Dayton no-heat calls end before we arrive, because the fix was simple. Make sure the thermostat reads heat and the batteries work. Check the furnace’s own power switch, then the breaker. Pull the filter and look at it. Push the furnace door shut until it seats, since lots of furnaces refuse to start with it ajar. Solved? Then skip the call. Renters, go to your landlord before anyone else. We’re the next step when heat stays off, the furnace keeps cycling, or burners bang on ignition. Any gas smell means no switches: get outside and phone the gas company there. Testing, explanation and price all come before work.',
+        body: 'Plenty of no-heat calls in Dayton end before we arrive, because the fix was simple. Make sure the thermostat reads heat and the batteries work. Check the furnace’s own power switch, then the breaker. Pull the filter and look at it. Push the furnace door shut until it seats, since lots of furnaces refuse to start with it ajar. If one of those brings the heat back, skip the call. Renters should go to their landlord before anyone else. We’re the next step when heat stays off, the furnace keeps cycling, or burners bang on ignition. If you smell gas, touch no switches, get outside and phone the gas company there. Testing, explanation and price all come before work.',
       },
       {
         title: 'Repair or Replace Your Furnace in Dayton?',
-        body: 'Size up the furnace, not the house around it. Many pre-1940 Dayton houses have a fairly recent furnace, and a failed igniter, pressure switch or blower on that one is a sensible repair. An older furnace at the end of its run that needs a major part is tougher. A cracked heat exchanger leaves no doubt: carbon monoxide can seep into the house through it, so we advise replacing. When a CO alarm sounds, getting everyone outside comes first. Until then, your gas bill is a good warning. Long burner cycles that never quite warm the rooms show up on it before you feel a difference.',
+        body: 'Size up the furnace, not the house around it. Many pre-1940 houses in Dayton have a fairly recent furnace, and a failed igniter, pressure switch or blower on that one is a sensible repair. An older furnace at the end of its run that needs a major part is tougher to justify. A cracked heat exchanger leaves no doubt: carbon monoxide can seep into the house through it, so we advise replacing, and when a CO alarm sounds, getting everyone outside comes first. Short of that, your gas bill gives a good early warning, because long burner cycles that never quite warm the rooms show up on it before you feel a difference.',
       },
     ],
     whyTitle: 'Why Dayton Homeowners and Landlords Call Us',
@@ -42,11 +42,11 @@ export const daytonKy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Dayton, KY?',
-        a: 'Any honest number waits for testing. Cleaning a flame sensor takes little time, while a blower motor wedged into a cramped prewar Dayton basement takes longer. After diagnosis you get a single flat-rate quote to approve, evenings and weekends carry no overtime, and a repair that isn’t right costs you nothing.',
+        a: 'Any honest number waits for testing, because the same symptom can mean very different jobs. Cleaning a flame sensor takes little time, while a blower motor wedged into a cramped prewar basement in Dayton takes longer. After diagnosis you get a single flat-rate quote to approve, evenings and weekends carry no overtime, and a repair that isn’t right costs you nothing.',
       },
       {
         q: 'Should I repair or replace my Dayton furnace?',
-        a: 'If the furnace is fairly new and one part failed, repair it. If it’s old and the fix is major, compare the repair price with a replacement, which we quote side by side. A cracked heat exchanger means replace, because it can leak carbon monoxide. Financing is available on replacements, and we handle the permit.',
+        a: 'If the furnace is fairly new and one part failed, repair it. If it’s old and the fix is major, compare the repair price with a replacement, which we quote side by side. A cracked heat exchanger means replace, because it can leak carbon monoxide. When replacement is the answer, financing is available and we handle the permit.',
       },
       {
         q: 'Why is my Dayton furnace blowing cold air?',

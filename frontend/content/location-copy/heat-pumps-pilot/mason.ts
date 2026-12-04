@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, a heat pump may share the job with a gas furnace that takes over on the coldest nights. Census figures show 60.3% of homes heat with gas and 36.6% with electricity, a share that covers electric furnaces as well as heat pumps. Over half the city’s homes went up between 1990 and 2009, so many builder-installed outdoor units are aging together. Townhouses put air handlers in tight closets. We find what failed and quote it before any work begins.',
+    'In Mason, a heat pump may share the job with a gas furnace that takes over on the coldest nights. Census figures show 60.3% of homes heat with gas and 36.6% with electricity, a share that covers electric furnaces as well as heat pumps. Age is the other factor: over half the city’s homes went up between 1990 and 2009, so many builder-installed outdoor units are aging together, and in townhouses the air handlers sit in tight closets. Whatever the setup, we find what failed and quote it before any work begins.',
   emergencyParagraph:
-    'Mason gets roughly 100 freezing nights a year, going by NOAA’s Cincinnati airport records. Lose heat on one and infants, elderly parents and sick family members feel it first. We fix heat pumps and the gas furnaces paired with them, usually the day you phone, Saturday and Sunday too.',
+    'Mason gets roughly 100 freezing nights a year, going by NOAA’s Cincinnati airport records, and losing heat on one of them hits infants, elderly parents and sick family members first. We fix heat pumps and the gas furnaces paired with them, usually the day you phone, Saturday and Sunday too.',
   commonIntro:
     'Mason heat pump trouble usually traces to 1990s and 2000s builder equipment, or to the handoff between the heat pump and its gas backup. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Confirm the thermostat says heat. A dusty filter gets swapped. In the panel, the outdoor unit and the indoor air handler each have a breaker; both belong in the on position. Kick away drifted snow and piled leaves from the outdoor unit. Vapor and a parked fan for a few minutes are a defrost; leave it be. If that brings the heat back, you can skip us. Call when ice keeps crusting the coil or a heat setting gives cool air. Gas smell by the furnace means leave, then call the gas company from outside. We diagnose and quote first.',
+        body: 'Before you call, confirm the thermostat says heat and swap a dusty filter. In the panel, the outdoor unit and the indoor air handler each have a breaker, and both belong in the on position. Outside, kick away drifted snow and piled leaves from the outdoor unit. If you see vapor and the fan parks for a few minutes, that is a defrost, so leave it be. If those checks bring the heat back, you can skip us. Call when ice keeps crusting the coil or a heat setting gives cool air, and if you smell gas by the furnace, leave, then call the gas company from outside. We diagnose and quote first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mason?',
-        body: 'Judge it by the heat pump’s own years, not the house’s. Builders across Mason set a lot of units between 1990 and 2009, and plenty of those are still the originals. On one of those, a leak in the refrigerant circuit or a compressor that has quit is when we write a replacement quote beside the repair quote. The same failure on a younger unit usually gets fixed. In an all-electric house, a Duke Energy bill that leaps in an ordinary month tells you the backup strips are doing the heat pump’s work.',
+        body: 'Judge it by the heat pump’s own years, not the house’s. Builders across Mason set a lot of units between 1990 and 2009, and plenty of those are still the originals. On one of those, a leak in the refrigerant circuit or a compressor that has quit is when we write a replacement quote beside the repair quote, while the same failure on a younger unit usually gets fixed. You may see the warning before anything quits: in an all-electric house, a Duke Energy bill that leaps in an ordinary month tells you the backup strips are doing the heat pump’s work.',
       },
     ],
     whyTitle: 'Why Mason Homeowners Call Us',

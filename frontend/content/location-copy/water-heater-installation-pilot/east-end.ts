@@ -4,13 +4,13 @@ export const eastEnd: LocationServiceCopy = {
   localParagraph:
     'The East End holds two housing stocks in one strip along the river. Census figures show 54.4% of homes predate 1940, mostly older houses with the heater in a basement corner, old venting and shutoff valves that haven’t turned in years. Much of the rest is newer, with 41.9% built since 1990, including condos and houses along Riverside Drive, where a new water heater is usually a straight swap in a utility room or garage. We tell you which job you have and price it first.',
   emergencyParagraph:
-    'A sprung leak: first the cold-water handle above the heater, second its gas valve or breaker. Gas in the air: leave, touch no switch, light nothing, phone the utility from down the block. Carbon monoxide alarms mean the house empties before questions. Babies, the elderly and anyone unwell cope worst. Same-day swaps on most calls, weekends included.',
+    'If a leak springs, turn the cold-water handle above the heater first, then its gas valve or breaker. If there’s gas in the air, leave, touch no switch, light nothing, and phone the utility from down the block. A carbon monoxide alarm means the house empties before any questions. Babies, the elderly and anyone unwell cope worst without hot water, and we do same-day swaps on most calls, weekends included.',
   commonIntro:
     'From old basements near Eastern Avenue to newer condos on Riverside Drive, these signs usually mean a new heater:',
   localFaqs: [
     {
       q: 'River water got into my basement in the East End. Is the water heater ruined?',
-      a: 'Don’t run it until it’s checked. The National Weather Service notes basement flooding in the East End at 55.5 feet on the Ohio River gauge. A gas heater whose burner or controls went under water should be replaced, not relit. We look it over and price a replacement if it’s needed.',
+      a: 'Don’t run it until it’s checked. River water in basements here is a known event, and the National Weather Service notes basement flooding in the East End at 55.5 feet on the Ohio River gauge. A gas heater whose burner or controls went under water should be replaced, not relit, since those parts can’t be trusted after a soaking. We look it over and price a replacement if it’s needed.',
     },
     {
       q: 'Who handles the permit for a new water heater in the East End?',
@@ -33,7 +33,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in the East End',
-        body: 'Base the size on headcount, bathrooms and that one hour when the whole house wants hot water; ignore what the old tank said. Gas service is common in the East End, and most gas homes go back on gas with the vent and gas line checked. A condo with an electric heater normally stays electric. Tankless is worth a conversation only where the gas line and venting suit it. In a basement that has flooded before, we talk about where the new heater should sit. A failed part sometimes means no new tank at all, and we’ll tell you. We haul the old one away.',
+        body: 'Base the size on headcount, bathrooms and that one hour when the whole house wants hot water; ignore what the old tank said. Fuel usually follows what the house already has. Gas service is common in the East End, and most gas homes go back on gas with the vent and gas line checked, while a condo with an electric heater normally stays electric. Tankless is worth a conversation only where the gas line and venting suit it. Placement matters too, so in a basement that has flooded before, we talk about where the new heater should sit. Sometimes the old heater only has a failed part, which means no new tank at all, and we’ll tell you. When a replacement does go in, we haul the old one away.',
       },
       {
         title: 'Financing a New Water Heater in the East End',
@@ -42,7 +42,7 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in the East End Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the difference between a basement swap under a pre-1940 house and a quick change in a Riverside Drive condo, and we price each one plainly. Licensed, insured and drug-tested technicians, and no overtime fees.',
+      'We know the difference between a basement swap under a pre-1940 house and a quick change in a Riverside Drive condo, and we price each one plainly. Whichever it turns out to be, the work goes to licensed, insured and drug-tested technicians, and the price carries no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does it cost to install a new water heater in the East End?',

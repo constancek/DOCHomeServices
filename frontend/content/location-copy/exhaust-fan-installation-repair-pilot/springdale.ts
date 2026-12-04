@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Plenty of bathroom fans in Springdale are as old as the houses they came with. The Census puts the city’s median home at 1971, and roughly half the homes date from the 1960s and 1970s. A fan that age has usually lost its pull, rattles in its metal can, and may never have been ducted beyond the attic. Renters fill two of every five homes, many of them townhouses and apartments. We check what the fan moves and where it lands, then quote a flat price first.',
+    'Plenty of bathroom fans in Springdale are as old as the houses they came with. The Census puts the city’s median home at 1971, and roughly half the homes date from the 1960s and 1970s. A fan that age has usually lost its pull, rattles in its metal can, and may never have been ducted beyond the attic. Renters fill two of every five homes, many of them townhouses and apartments, so the call may come through an owner or manager. In every case we check what the fan moves and where it lands, then quote a flat price first.',
   commonIntro:
     'In the split-levels, ranches and townhouses across Springdale, the call usually starts with one of these four.',
   localFaqs: [

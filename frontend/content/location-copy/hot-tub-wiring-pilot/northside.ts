@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'A spa needs a 240-volt line of its own, GFCI-protected, plus a shutoff you can see from the water and bonded metal around the shell. In Northside, the panel usually decides the rest. Census figures date more than half the homes to 1939 or earlier, and those panels tend to be packed. Upper Hamilton Avenue has more postwar houses with slots free. We read the spa’s spec sheet, hold the panel up against it, and hand you a price before a length of conduit is cut.',
+    'A spa needs a 240-volt line of its own, GFCI-protected, plus a shutoff you can see from the water and bonded metal around the shell. In Northside, the panel usually decides the rest. Census figures date more than half the homes to 1939 or earlier, and those panels tend to be packed, while Upper Hamilton Avenue has more postwar houses with slots free. Either way, we read the spa’s spec sheet, hold the panel up against it, and hand you a price before a length of conduit is cut.',
   commonIntro:
     'Around Northside, spa calls tend to start with one of these four.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Northside',
-        body: 'In Northside, most spas end up on a back patio or deck, and the wiring there sits through ice, July storms and wet leaves. We use fittings and conduit rated for outdoor weather, mount the shutoff where it’s visible from the tub yet a few steps back, and bond nearby metal. After the June 2019 flooding around Kirby and Virginia Avenues, our rule stands. Spa gear that sat in water stays off until we test it.',
+        body: 'In Northside, most spas end up on a back patio or deck, and the wiring there sits through ice, July storms and wet leaves. We use fittings and conduit rated for outdoor weather, mount the shutoff where it’s visible from the tub yet a few steps back, and bond nearby metal. Since the June 2019 flooding around Kirby and Virginia Avenues, we have held to one rule: spa gear that sat in water stays off until we test it.',
       },
     ],
     whyTitle: 'Why Spa Owners in Northside Choose Us for Hot Tub Wiring',
@@ -48,7 +48,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Can a hot tub hookup be done in one day in Northside?',
-        a: 'Usually, yes. A panel with room and a short trip to the patio wraps up fastest, while a packed panel or a tub out by the back fence adds time. Inspection Bureau, Inc. (IBI) reviews and inspects electrical work for the city, and we line that up for you.',
+        a: 'Usually, yes. A panel with room and a short trip to the patio wraps up fastest, while a packed panel or a tub out by the back fence adds time. The inspection follows the wiring, and since Inspection Bureau, Inc. (IBI) reviews and inspects electrical work for the city, we line that up with them for you.',
       },
       {
         q: 'Could adding a spa force a panel upgrade in Northside?',

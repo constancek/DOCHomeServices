@@ -4,7 +4,7 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'Over-the-Rhine was built before cooled rooms, and Census figures show 70.1% of its housing went up in 1939 or earlier, most of it in buildings of two or more units. So a mini-split here was fitted during a rehab, with the head high on a flat’s inside wall, the copper run up the back of the building, and the outdoor box on a roof, a bracket or a courtyard pad. Most flats are rented, so owners and managers call us. They approve our diagnosis and flat price before work.',
   emergencyParagraph:
-    'Summer here brings around 21 days of 90F or worse, according to the National Weather Service, and a top-floor flat with a dead mini-split can overheat fast, so babies, older neighbors and anyone ill suffer first. Water reaching the flat below, or a breaker that won’t stay up, means switch it off. Most calls see us that day, weekends included.',
+    'Summer here brings around 21 days of 90F or worse, according to the National Weather Service, and a top-floor flat with a dead mini-split can overheat fast, so babies, older neighbors and anyone ill suffer first. If water is reaching the flat below, or a breaker won’t stay up, switch the unit off and leave it off. Most calls see us that day, weekends included.',
   commonIntro:
     'Rehabbed flats and rowhouses make up most of our ductless work in Over-the-Rhine, and these four faults lead:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'In Over-the-Rhine, is a mini-split in a rehabbed flat worth repairing?',
-        a: 'Usually, if the system is young and one part failed. Once the compressor or a coil goes, parts stop being made, or the same unit keeps breaking, a replacement should be priced. On a multi-zone system with several tired heads, replacing tends to win. Owners get both numbers to compare.',
+        a: 'Usually, if the system is young and one part failed. The math changes once the compressor or a coil goes, parts stop being made, or the same unit keeps breaking, and then a replacement should be priced. On a multi-zone system with several tired heads, replacing tends to win. Owners get both numbers to compare.',
       },
       {
         q: 'Why is the mini-split in my flat dripping or blowing warm air?',

@@ -31,16 +31,16 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Madisonville',
-        body: 'Madisonville has houses that look tired and test fine, and newer ones that don’t, so the meter decides. A partial job might be a couple of bad runs, one bedroom, lines added for the kitchen, or ground brought to the old two-slot receptacles. If the original cloth or knob-and-tube cable turns up from cellar to attic, or aluminum does, the quote gains a second option for the whole house, with replacement breakers, a load spread evenly and a larger panel if the present one is crowded. You pick. Reset any GFCI that has tripped before you call, because one can kill power downstream, and give the breaker a single try.',
+        body: 'Madisonville has houses that look tired and test fine, and newer ones that don’t, so the meter decides. A partial job might be a couple of bad runs, one bedroom, lines added for the kitchen, or ground brought to the old two-slot receptacles. If the original cloth or knob-and-tube cable turns up from cellar to attic, or aluminum does, the quote gains a second option for the whole house, with replacement breakers, a load spread evenly and a larger panel if the present one is crowded, and you pick between them. Some dead circuits aren’t a wiring problem at all. Before you call, reset any GFCI that has tripped, because one can kill power downstream, and give the breaker a single try.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Madisonville',
-        body: 'Families and tenants keep living in the house while we work. The job moves room by room, and you, or the landlord for a rental, hear about shutoffs before they happen. The written scope names each wall and ceiling to be opened. Inside the city, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection. Parts of 45227 sit in Fairfax or Columbia Township instead, so we confirm your jurisdiction first.',
+        body: 'Families and tenants keep living in the house while we work. The job moves room by room, and you, or the landlord for a rental, hear about shutoffs before they happen. The written scope names each wall and ceiling to be opened. Permits depend on where the house sits: inside the city, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection, but parts of 45227 sit in Fairfax or Columbia Township instead, so we confirm your jurisdiction first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Home Rewiring',
     whyParagraph:
-      'From a prewar house near Bramble Avenue to a newer rental, our licensed electricians understand grounding and load balance. Work meets current code, with the scope and price approved before anything starts.',
+      'From a prewar house near Bramble Avenue to a newer rental, our licensed electricians understand the grounding and load balance each one needs, since old wiring and newer circuits go wrong in different ways. Work meets current code, with the scope and price approved before anything starts.',
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in Madisonville?',

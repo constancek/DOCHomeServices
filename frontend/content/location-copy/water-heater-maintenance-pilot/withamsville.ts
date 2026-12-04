@@ -8,7 +8,7 @@ export const withamsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Withamsville. Can I book maintenance on my water heater?',
-      a: 'Ask the property manager to, since the heater is theirs. Under Ohio law, ORC 5321.04 (A)(4) puts appliances the owner supplied on the owner to keep safe and working, and (A)(6) requires reasonable hot water. Leases are between the two of you; tanks are our part. A short email about popping noises gets it started.',
+      a: 'Ask the property manager to, since the heater is theirs. Under Ohio law, ORC 5321.04 (A)(4) puts appliances the owner supplied on the owner to keep safe and working, and (A)(6) requires reasonable hot water. Leases are between the two of you and tanks are our part, so a short email to the manager about popping noises gets it started.',
     },
     {
       q: 'Can you service every water heater in an apartment building in Withamsville?',
@@ -31,7 +31,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'The visit pays off on a heater that still runs but has never been drained, after a purchase that came without records, or right as crackling starts under the burner. Complex owners gain most, because a single trip handles each closet. Save your money if water already drips out of the steel itself; rinsing won’t seal that, and the heater has to go. Rust-colored hot taps, or a heater close to retirement, get the same answer from us: put that money toward the next one. A homeowner can open the drain and let out a little water between visits. Yearly is our usual recommendation.',
+        body: 'The visit pays off on a heater that still runs but has never been drained, after a purchase that came without records, or right as crackling starts under the burner. Complex owners gain most, because a single trip handles each closet. Save your money if water already drips out of the steel itself, since rinsing won’t seal that and the heater has to go. Rust-colored hot taps, or a heater close to retirement, get the same answer from us: put that money toward the next one. Otherwise, a homeowner can open the drain and let out a little water between visits, and yearly is our usual recommendation for the visit itself.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Withamsville',
@@ -40,11 +40,11 @@ export const withamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Hallway closet heaters in complexes and basement heaters in older houses both show up on our Withamsville schedule. Insured, licensed people who have passed background and drug screening, quoting one flat figure you sign off on.',
+      'Hallway closet heaters in complexes and basement heaters in older houses both show up on our Withamsville schedule. Whichever kind you have, the people servicing it are insured, licensed and have passed background and drug screening, and they quote one flat figure you sign off on.',
     sharedFaqs: [
       {
         q: 'How much does water heater maintenance cost in Withamsville?',
-        a: 'One flat number, given before we start. Whether it’s storage or tankless, which fuel it burns, and how much we have to move to reach it decide that number. A heater wedged behind a stacked laundry pair runs longer than one standing free in a basement. Weekend work costs the same.',
+        a: 'One flat number, given before we start. That number comes from whether it’s storage or tankless, which fuel it burns, and how much we have to move to reach it, so a heater wedged behind a stacked laundry pair runs longer than one standing free in a basement. Weekend work costs the same.',
       },
       {
         q: 'How often should a water heater in Withamsville be serviced?',

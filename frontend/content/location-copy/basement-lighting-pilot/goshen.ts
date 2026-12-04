@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Goshen',
-        body: 'In an older basement in Goshen, stooping-height beams leave room for little besides recessed or wafer fixtures, which ride inside the ceiling plane. They light the floor evenly and don’t hang down to make a low room lower. Over a workbench or a laundry sink, LED gives a hard, clear light that holds steady, draws less than incandescent bulbs and won’t heat a tight space. Every visit starts with what the room is for, then headroom, layout and spots, wire routes, mounting, a brightness check and a code check. When a light quits, try a new bulb, the switch and the breaker first.',
+        body: 'In an older basement in Goshen, stooping-height beams leave room for little besides recessed or wafer fixtures, which ride inside the ceiling plane. They light the floor evenly and don’t hang down to make a low room lower. Over a workbench or a laundry sink, LED gives a hard, clear light that holds steady, draws less than incandescent bulbs and won’t heat a tight space. Every visit starts with what the room is for, then headroom, layout and spots, wire routes, mounting, a brightness check and a code check. Later on, when a light quits, try a new bulb, the switch and the breaker first, and call us if none of those brings it back.',
       },
       {
         title: 'Basement Lighting Layouts in Goshen',
@@ -52,7 +52,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to light a basement in Goshen?',
-        a: 'Most installs are done within a day, though more fixtures or a busy layout stretch it. A poured township basement with open joists moves fastest. An older one with beams, or a finished ceiling we work above or open, needs more time.',
+        a: 'Most installs are done within a day, though more fixtures or a busy layout stretch it, and the basement itself makes a difference too. A poured township basement with open joists moves fastest, while an older one with beams, or a finished ceiling we work above or open, needs more time.',
       },
       {
         q: 'Does new basement lighting raise what a house in Goshen is worth?',

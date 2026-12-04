@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Furnace maintenance in Corryville is nearly all landlord work. By Census figures 92.7% of homes are rented, and the biggest share sits in buildings of 50 or more units, where a closet furnace or a central system serves each floor and the owner or manager books the visit. Electricity is the leading heating fuel, though it counts heat pumps and baseboard too. Older houses near Short Vine keep a gas furnace in the basement. Each price is fixed before work, and we’ll tell you when a unit needs nothing.',
+    'Furnace maintenance in Corryville is nearly all landlord work. By Census figures 92.7% of homes are rented, and the biggest share sits in buildings of 50 or more units, where a closet furnace or a central system serves each floor and the owner or manager books the visit. Electricity is the leading heating fuel, though that count takes in heat pumps and baseboard too, while the older houses near Short Vine keep a gas furnace in the basement. Whatever the system, each price is fixed before work, and we’ll tell you when a unit needs nothing.',
   commonIntro:
     'Around Short Vine and in the bigger buildings, managers in Corryville tend to book after hearing about:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Corryville',
-        body: 'Unit by unit, figure on about an hour apiece. The closet door comes off its track if needed, since clearances in these buildings are tight. Filter out, new filter in. Blower wheel cleaned, motor checked. Thermostat run through a call for heat, wire terminals snugged, and the limit switch, flame sensor and pressure switch each forced to prove themselves. Electric units get their elements and sequencers metered. Gas units add burners, igniter, flame, a crack hunt on the heat exchanger and a trace of the vent. Every furnace then finishes a full heating cycle. Anything failing is priced per unit, and nothing is swapped unapproved.',
+        body: 'Unit by unit, figure on about an hour apiece. The closet door comes off its track if needed, since clearances in these buildings are tight. We pull the old filter and slide a new one in, clean the blower wheel and check the motor. The thermostat is run through a call for heat, wire terminals are snugged, and the limit switch, flame sensor and pressure switch are each forced to prove themselves. Electric units get their elements and sequencers metered, while gas units add burners, igniter, flame, a crack hunt on the heat exchanger and a trace of the vent. Every furnace then finishes a full heating cycle. Anything failing is priced per unit, and nothing is swapped unapproved.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A fall round earns its keep for an owner whose units lack a service history, for a building that just sold, when residents complain of scorched-dust odor long after the first warm-up, when a closet begins to clank or whine, or when run times shrink. One coordinated day beats a winter of emergency tickets. Leave off any furnace that had a real service in the last year and runs fine. No heat in a unit means Furnace Repair. If we’ve already found a cracked heat exchanger in one, budget for its replacement instead. Heat pump and boiler units take different services.',
+        body: 'A fall round earns its keep for an owner whose units lack a service history, for a building that just sold, when residents complain of scorched-dust odor long after the first warm-up, when a closet begins to clank or whine, or when run times shrink, because one coordinated day beats a winter of emergency tickets. Leave off any furnace that had a real service in the last year and runs fine. Some units need something else entirely: no heat in a unit means Furnace Repair, and if we’ve already found a cracked heat exchanger in one, budget for its replacement instead. Heat pump and boiler units take different services too.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Corryville',
@@ -40,7 +40,7 @@ export const corryville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords in Corryville Book Furnace Maintenance With Us',
     whyParagraph:
-      'Our days in Corryville are mostly apartment closets and building schedules. Licensed, insured technicians, each background-checked and drug-tested, flat prices per unit that the owner approves first, and no overtime fees.',
+      'Our days in Corryville are mostly apartment closets and building schedules. The technicians who handle them are licensed, insured, background-checked and drug-tested, each unit gets a flat price the owner approves first, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price furnace maintenance for apartments in Corryville?',

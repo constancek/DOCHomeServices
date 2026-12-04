@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Run, most air quality calls come from ranches and split-levels of the 1960s and 1970s. Census figures put the median house at 1974, and roughly three in five went up between 1960 and 1979, so the ductwork has usually been pushing the same dust from room to room since the house was built. Homes built since 2000 seal tighter and trap cooking smells. We run the test before we suggest anything, quote a flat price after, and say so when a new filter is all it takes.',
+    'In Pleasant Run, most air quality calls come from ranches and split-levels of the 1960s and 1970s. Census figures put the median house at 1974, and roughly three in five went up between 1960 and 1979, so the ductwork has usually been pushing the same dust from room to room since the house was built. The newer homes, built since 2000, have the opposite issue: they seal tighter and trap cooking smells. In either kind of house, we run the test before we suggest anything, quote a flat price after, and say so when a new filter is all it takes.',
   commonIntro:
     'In the ranches and split-levels around Pleasant Run, these are the complaints that usually start the conversation:',
   localFaqs: [
     {
       q: 'Our house in Pleasant Run has electric heat. Does that change the air inside?',
-      a: 'It changes what we look for. Electric heat burns nothing, so there are no combustion fumes, but the air still dries out once the heat has run for a few weeks. Almost half the homes here heat with electricity. A humidifier on the air handler and a better filter are the usual fixes, and the test decides.',
+      a: 'It changes what we look for. Electric heat burns nothing, so there are no combustion fumes, but the air still dries out once the heat has run for a few weeks, and almost half the homes here heat that way. A humidifier on the air handler and a better filter are the usual fixes, and the test decides which your house needs.',
     },
     {
       q: 'Can you clean up the air in a 1970s house in Pleasant Run without new ducts?',
@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A purifier or dehumidifier earns its keep when a child wheezes at night, when the lower level of a split-level smells like a damp towel by July, or when a shedding dog lives on the couch. A grey film on the TV stand a day after dusting is another good reason, and so is static every time someone touches a doorknob in February. Don’t buy anything for a clogged filter; put a fresh one in and wait a week. A lone stuffy bedroom might only want a portable unit. Mold beneath a dripping pipe gets the pipe repaired first. Between visits, swap grey filters and run the bath fan.',
+        body: 'A purifier or dehumidifier earns its keep when a child wheezes at night, when the lower level of a split-level smells like a damp towel by July, or when a shedding dog lives on the couch. A gray film on the TV stand a day after dusting is another good reason, and so is static every time someone touches a doorknob in February. Before you buy anything, rule out a clogged filter by putting a fresh one in and waiting a week. A lone stuffy bedroom might only want a portable unit, and mold beneath a dripping pipe gets the pipe repaired first. Between visits, swap gray filters and run the bath fan.',
       },
       {
         title: 'Humidity and Filtration for Homes in Pleasant Run',
-        body: 'Houses here fight two seasons. July air in the Ohio Valley is heavy enough to fog a cold glass, and January heat bakes the moisture out of every room. A dehumidifier wired into the system dries the lower level in summer, and a humidifier on the furnace or air handler adds moisture back once heating starts. A whole-home purifier or media filter then sends cleaner air through the ducts, with far less pet dander.',
+        body: 'Houses here fight two seasons. July air in the Ohio Valley is heavy enough to fog a cold glass, and January heat bakes the moisture out of every room. Each season gets its own fix: a dehumidifier wired into the system dries the lower level in summer, and a humidifier on the furnace or air handler adds moisture back once heating starts. On top of both, a whole-home purifier or media filter sends cleaner air through the ducts in Pleasant Run, with far less pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Indoor Air Quality',

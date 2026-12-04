@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'West Chester is mostly 1970s to 1990s subdivisions, with the median home built in 1988 by Census figures. In those houses the heater sits in a basement or utility room, and the gas line to it was sized for a tank, so a tankless switch often means a bigger line run and a fresh vent out the rim joist. Some 1970s panels are short on room for an electric model. In the condo and apartment buildings, the switch is the owner’s call. The price is fixed before work begins.',
+    'West Chester is mostly 1970s to 1990s subdivisions, with the median home built in 1988 by Census figures. In those houses the heater sits in a basement or utility room, and the gas line to it was sized for a tank, so a tankless switch often means a bigger line run and a fresh vent out the rim joist. Going electric instead has its own catch, since some 1970s panels are short on room for an electric model. In the condo and apartment buildings, the switch is the owner’s call. Whichever route fits, the price is fixed before work begins.',
   emergencyParagraph:
-    'If the wall unit leaks, close the cold feed below it, then the gas cock or breaker. Natural gas odor: everyone out, no switches, the gas company phoned from the yard. When a carbon monoxide alarm sounds, nobody stays to investigate. An infant or ill relative with no hot water makes it urgent. Same day on most calls, weekends too.',
+    'If the wall unit leaks, close the cold feed below it, then the gas cock or breaker. If you smell natural gas, everyone gets out without touching a switch, and the gas company gets a call from the yard. When a carbon monoxide alarm sounds, nobody stays to investigate. Losing hot water is urgent with an infant or ill relative at home, so we come the same day on most calls, weekends too.',
   commonIntro:
     'Across West Chester, tankless work usually starts with one of these:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in West Chester',
-        body: 'A tankless heater keeps nothing in storage; it lights when a fixture opens and shuts down when it closes, so three showers in a row in a 1990s colonial don’t outpace it, and it frees the floor of the utility room. Fit is about peak use, how many fixtures run at one time, plus the gas pipe and exhaust route, or room in the panel for an electric unit. Heaters already near an outside wall make for a simple job. If a healthy tank serves two people, new gas pipe and exhaust buy little, and we’ll say keep the tank. Financing comes with an instant credit decision.',
+        body: 'A tankless heater keeps nothing in storage; it lights when a fixture opens and shuts down when it closes, so three showers in a row in a 1990s colonial don’t outpace it, and it frees the floor of the utility room. Fit is about peak use, how many fixtures run at one time, plus the gas pipe and exhaust route, or room in the panel for an electric unit. Heaters already near an outside wall make for a simple job. If a healthy tank serves two people, new gas pipe and exhaust buy little, and we’ll say keep the tank. When the switch does make sense, financing comes with an instant credit decision.',
       },
       {
         title: 'Tankless Water Heater Repair in West Chester, and When You Don’t Need It',
-        body: 'See whether someone bumped the gas lever to off or its breaker tripped. A gas tankless still draws household current, so a dead receptacle, a tripped GFCI or a Duke outage also leaves it idle. Grit packs the inlet screen; pull it and flush it. Low draw from one sink may not trigger the burner, and a cold pocket between two showers is by design. The calls that need a technician: a code that reappears, water drifting from hot to tepid, shutdowns partway through a shower, flame sensing or ignition faults, scale or a weep at a fitting. You see a repair and a replacement price.',
+        body: 'First see whether someone bumped the gas lever to off or its breaker tripped. A gas tankless still draws household current, so a dead receptacle, a tripped GFCI or a Duke outage also leaves it idle. Grit packs the inlet screen, so pull it and flush it. Low draw from one sink may not trigger the burner, and a cold pocket between two showers is by design. A technician is needed when a code reappears, the water drifts from hot to tepid, the unit shuts down partway through a shower, or you see flame sensing or ignition faults, scale or a weep at a fitting. For those, you see a repair and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in West Chester',
-        body: 'Each year, a pump hooked to the isolation valves pushes descaler round the heat exchanger, where minerals carried in the water collect in any tankless heater. The intake screen is scrubbed. On gas units we trace the exhaust pipe and condensate line for damage, and at the end we open a fixture and measure outlet temperature and flow. Basement units in West Chester usually have good working room.',
+        body: 'Each year, a pump hooked to the isolation valves pushes descaler round the heat exchanger, where minerals carried in the water collect in any tankless heater, and the intake screen gets scrubbed while the unit is open. On gas units we trace the exhaust pipe and condensate line for damage, and at the end we open a fixture and measure outlet temperature and flow. Basement units in West Chester usually have good working room, which keeps the visit simple.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We work in subdivisions across West Chester from the 1970s onward, where gas lines and vents often need rethinking for tankless. Licensed and insured, background-checked technicians, and upfront flat-rate pricing with no overtime fees.',
+      'We work in subdivisions across West Chester from the 1970s onward, where gas lines and vents often need rethinking for tankless. Our technicians are licensed, insured and background-checked, and the flat-rate price comes upfront with no overtime fees.',
     sharedFaqs: [
       {
         q: 'What sets the price of a tankless job in West Chester?',

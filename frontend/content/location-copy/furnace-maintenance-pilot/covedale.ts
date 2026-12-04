@@ -27,15 +27,15 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Covedale',
-        body: 'Give it about an hour in Covedale. We slide the filter out and fit a fresh one if it’s loaded. The blower motor gets a look and the wheel loses its coat of dust. A call for heat from the thermostat lets us watch the control board, and each wire terminal is snugged. Limit switch, flame sensor, pressure switch: each must trip on cue. Then ignition, burners catching, flame color. The heat exchanger is searched for cracks and the vent followed out, which on many city-side homes ends in old masonry. One full heating cycle closes things. Worn parts get priced, and nothing is swapped without your say-so.',
+        body: 'Give it about an hour in Covedale. We slide the filter out and fit a fresh one if it’s loaded, look over the blower motor and clean the coat of dust off the wheel. A call for heat from the thermostat lets us watch the control board, and each wire terminal is snugged. The limit switch, flame sensor and pressure switch each must trip on cue. Then we watch the ignition, the burners catching and the flame color. The heat exchanger is searched for cracks and the vent followed out, which on many city-side homes ends in old masonry. One full heating cycle closes things. Worn parts get priced, and nothing is swapped without your say-so.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it in Covedale when no paperwork exists for the furnace, when the house has a new owner, or when a new noise, short cycling, or burnt-dust smell lasting past the opening days of heat turns up. Don’t book it if we serviced the furnace less than a year ago and nothing has changed. Blowing cold or refusing to start means Furnace Repair. If an earlier visit turned up a cracked heat exchanger, keep the tune-up money for its replacement. Between visits, grey filters, covered registers and boxes stacked by the furnace are all yours to fix. One visit a year does it.',
+        body: 'Book it in Covedale when no paperwork exists for the furnace, when the house has a new owner, or when a new noise, short cycling, or a burnt-dust smell lasting past the opening days of heat turns up. Don’t book it if we serviced the furnace less than a year ago and nothing has changed, since one visit a year does it. A furnace blowing cold or refusing to start means Furnace Repair, and if an earlier visit turned up a cracked heat exchanger, keep the tune-up money for its replacement. Between visits, gray filters, covered registers and boxes stacked by the furnace are all yours to fix.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Covedale',
-        body: 'Gas heats most of Covedale, so the typical furnace here has a flame to tend: igniter and burners watched, flame sensor polished, gas line fitting leak-checked, heat exchanger and flue examined. Electric heat is the smaller group, and some of it is heat pumps, booked as their own service. On an electric furnace we meter the elements, test the sequencers and wiring, and measure the airflow.',
+        body: 'Gas heats most of Covedale, so the typical furnace here has a flame to tend. On those we watch the igniter and burners, polish the flame sensor, leak-check the gas line fitting and examine the heat exchanger and flue. Electric heat is the smaller group, and some of it is heat pumps, which are booked as their own service. On an electric furnace we meter the elements, test the sequencers and wiring, and measure the airflow.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Book Furnace Maintenance With Us',

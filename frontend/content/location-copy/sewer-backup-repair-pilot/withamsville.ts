@@ -33,11 +33,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Withamsville',
-        body: 'First the camera, fed through the cleanout so the owner can see inside the line. Roots usually come out with a cable cutter, grease with a jetter. The camera then rides the cleared pipe again hunting for cracks or a joint that has drifted apart. If the pipe has failed, a fixed price on paper comes before any ground is touched. A run that keeps its structure can often be lined; one that has fallen in or split is renewed. You hear whether the fault lies on your lot or out past it, and you keep the pictures and video of the finished work.',
+        body: 'First the camera goes in, fed through the cleanout so the owner can see inside the line. What it finds decides the tool: roots usually come out with a cable cutter, grease with a jetter. The camera then rides the cleared pipe again, hunting for cracks or a joint that has drifted apart. If the pipe itself has failed, a fixed price on paper comes before any ground is touched. A run that keeps its structure can often be lined; one that has fallen in or split is renewed. All along, you hear whether the fault lies on your lot or out past it, and once the work is finished you keep the pictures and video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Withamsville',
-        body: 'A snake slices a path through roots or grease, and the drains run for now. What caused the clog is still there, roots in the joint and grease on the walls, so the line closes up again at the same rate. In Withamsville, owners and landlords paying to snake one line repeatedly are paying for a diagnosis never made. The camera reveals what is really inside.',
+        body: 'A snake slices a path through roots or grease, and the drains run for now. What caused the clog is still there, roots in the joint and grease on the walls, so the line closes up again at the same rate. In Withamsville, owners and landlords paying to snake one line repeatedly are really paying for a diagnosis nobody made, and the camera is what reveals what is inside.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Sewer Backup Repair',

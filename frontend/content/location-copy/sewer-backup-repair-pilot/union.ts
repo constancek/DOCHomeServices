@@ -41,7 +41,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Union',
-        body: 'Running a snake through a grease plug in Union is like poking a straw through butter. Most of the fat stays on the wall, the opening closes again, and you’re back where you started after a similar stretch of time. Paying for that pass more than once means paying around the question nobody answered. One camera run shows the real cause.',
+        body: 'Running a snake through a grease plug in Union is like poking a straw through butter. Most of the fat stays on the wall, the opening closes again, and you’re back where you started after a similar stretch of time. Paying for that pass more than once means paying around a question nobody answered, which is what caused the plug, and one camera run shows that cause.',
       },
     ],
     whyTitle: 'Why Families in Union Choose Us for Sewer Backup Repair',

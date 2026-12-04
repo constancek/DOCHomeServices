@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Housing in Riverside runs from pre-1940 houses to apartment buildings beside River Road. Census figures date about a quarter of it to 1939 or earlier, where fuses or a tiny first panel can linger, and about half to 1970 through 1999. Electric heat warms about four in ten homes, and that’s where the later panels come up short. Six in ten units are rented. We open the panel and follow the feed to the meter base. Some only need one breaker, priced before anything comes out.',
+    'Housing in Riverside runs from pre-1940 houses to apartment buildings beside River Road. Census figures date about a quarter of it to 1939 or earlier, where fuses or a tiny first panel can linger, and about half to 1970 through 1999. Electric heat warms about four in ten homes, and that’s where the later panels come up short. Six in ten units are rented, so the owner usually approves the work. We open the panel and follow the feed to the meter base, and if all it needs is one breaker, that is what we price before anything comes out.',
   emergencyParagraph:
-    'Near the river, water is the first thing we ask about. If it reached the panel, stay back. A panel that crackles, runs hot, sparks or shows soot, or a breaker that pops straight back off, needs a same-day visit, weekends included. If everything is dry, switch that breaker off. For smoke or fire, get out and call 911.',
+    'Near the river, water is the first thing we ask about, and if it reached the panel, stay back from it. When everything is dry but the panel crackles, runs hot, sparks or shows soot, or a breaker pops straight back off, switch that breaker off and call for a same-day visit, weekends included. For smoke or fire, get out and call 911.',
   commonIntro:
     'Between the older houses and the apartment buildings in Riverside, these are the panel problems we’re called about most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'Who do I tell about flickering apartment lights in Riverside?',
-      a: 'Tell the landlord or building manager in writing and note the dates and which rooms flicker. Ohio law, ORC 5321.04, puts supplied electrical fixtures on the landlord to keep in good and safe working order. The owner or manager books the electrician. We replace panels, not leases, and a hot smell is worth reporting within the hour.',
+      a: 'Tell the landlord or building manager in writing and note the dates and which rooms flicker. Ohio law, ORC 5321.04, puts supplied electrical fixtures on the landlord to keep in good and safe working order, so the owner or manager books the electrician. We replace panels, not leases. If the flicker comes with a hot smell, don’t wait on a routine reply, because that is worth reporting within the hour.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Riverside',
-        body: 'In apartments here that heat with electricity, a new panel ends the winter pattern of the heat and the dryer knocking each other off. Older houses get breakers instead of fuses and enough spaces to give the kitchen and laundry their own circuits. There’s room for central air, an electric range or a charger for an electric car. Every circuit is labeled, which helps tenants and the landlord alike when something trips at night. And when a building here goes up for sale, the panel is one of the first things a buyer’s inspector opens.',
+        body: 'In apartments here that heat with electricity, a new panel ends the winter pattern of the heat and the dryer knocking each other off. Older houses get breakers instead of fuses and enough spaces to give the kitchen and laundry their own circuits, with room left for central air, an electric range or a charger for an electric car. Every circuit is labeled, which helps tenants and the landlord alike when something trips at night. The panel also matters at sale time, since it is one of the first things a buyer’s inspector opens when a building here goes on the market.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Riverside',
@@ -50,11 +50,11 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'What signs mean a panel in Riverside should be replaced?',
-        a: 'In the electrically heated apartments here, the first sign is often a breaker that gives out every cold evening, or lights that dip when the heat comes on. Scorching, a hot cover, a burnt smell, a buzz, a fuse box, or no space for a new circuit all mean it’s time to look.',
+        a: 'In the electrically heated apartments here, the first sign is often a breaker that gives out every cold evening, or lights that dip when the heat comes on, because the panel is straining under the heating load. Scorching, a hot cover, a burnt smell, a buzz, a fuse box, or no space for a new circuit all mean it’s time for us to look as well.',
       },
       {
         q: 'Why shouldn’t I swap out my own electrical panel?',
-        a: 'The cables arriving from the meter stay live with the main off, and only the utility can de-energize them. A mistake on those lines can kill. Replacing the panel also takes a permit and an inspection. A licensed electrician does it, and in a rental, the owner decides and books.',
+        a: 'The cables arriving from the meter stay live with the main off, and only the utility can de-energize them, so a mistake on those lines can kill. Replacing the panel also takes a permit and an inspection, which is why a licensed electrician does it. In a rental, the owner decides and books.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Two kinds of housing share Madisonville. Census figures show close to half its homes were standing by 1939, with brass faucets and toilet tanks that have been coaxed along for years, while roughly one in five belongs to apartment blocks added this century, where a loose fitting or a washer box is the weak spot. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, enough to crust cartridges and fill valves. Renters call their manager first. Owners hear the cause and a fixed figure before work.',
+    'Two kinds of housing share Madisonville. Census figures show close to half its homes were standing by 1939, with brass faucets and toilet tanks that have been coaxed along for years, while roughly one in five belongs to apartment blocks added this century, where a loose fitting or a washer box is the weak spot. Both kinds run on the same water, and Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, enough to crust cartridges and fill valves. How a repair starts depends on who you are: renters call their manager first, and owners hear the cause and a fixed figure before work.',
   emergencyParagraph:
-    'Upstairs flooding moves downward. A toilet spilling over or a burst feed line in a second-floor unit can bring the ceiling below down in patches, and the bill grows with each hour. Shut the house main, and get older relatives away from slippery tile. Below freezing, outside-wall lines can burst. In Madisonville, most visits happen the same day, weekends included.',
+    'Upstairs flooding moves downward, so a toilet spilling over or a burst feed line in a second-floor unit can bring the ceiling below down in patches, and the bill grows with each hour. Shut the house main right away, and get older relatives away from slippery tile while the water is dealt with. Cold weather adds its own risk, since outside-wall lines can burst below freezing. In Madisonville, most visits happen the same day, weekends included.',
   commonIntro:
     'Between the pre-war blocks and the newer apartments in Madisonville, here is what people describe when they call:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Madisonville',
-        body: 'Water that escapes in an upper unit tends to announce itself on the ceiling below, and in an older house it can creep inside a wall for a season before paint blisters. Left alone, that kind of leak can burn through tens of thousands of gallons. A plumber reads the stain, probes the drywall and ceiling with a moisture meter, checks the tub and toilet above, and opens only a small square where the source is. Then the seal, valve or joint is replaced and run under water. Owners and renters in Madisonville get a short note on what was wet, and an early fix keeps mold from spreading.',
+        body: 'Water that escapes in an upper unit tends to announce itself on the ceiling below, and in an older house it can creep inside a wall for a season before paint blisters, burning through tens of thousands of gallons if it’s left alone. To find it, a plumber reads the stain, probes the drywall and ceiling with a moisture meter, checks the tub and toilet above, and opens only a small square where the source is. The failed seal, valve or joint is then replaced and run under water to prove it holds. Owners and renters in Madisonville get a short note on what was wet, and fixing it early keeps mold from spreading.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Madisonville',
-        body: 'Scale clogs the screen at a faucet tip, and when only that faucet is weak, soaking the aerator in vinegar sorts it out. Every fixture weak at once means the water line into the house is narrowing. A tub that backs up again soon after clearing has a packed trap or a deeper blockage. We find the real one, balance pressure in units where showers swing, and set up a check-in visit so it stays fixed.',
+        body: 'Scale clogs the screen at a faucet tip, and when only that faucet is weak, soaking the aerator in vinegar sorts it out. When every fixture goes weak at once, the cause is bigger: the water line into the house is narrowing. Drains have their own pattern, and a tub that backs up again soon after clearing has a packed trap or a deeper blockage. We find the real cause, balance pressure in units where showers swing, and set up a check-in visit so it stays fixed.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Madisonville Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What counts as plumbing repair for a home in Madisonville?',
-        a: 'Running or clogged toilets, dripping faucets, worn tub and shower valves, slow sinks, uneven pressure, hidden leaks and hooking up washers and dishwashers. Scale and age drive most of it in the older houses, while fittings and connections drive it in the newer apartment buildings. One stop covers most jobs.',
+        a: 'It covers running or clogged toilets, dripping faucets, worn tub and shower valves, slow sinks, uneven pressure, hidden leaks and hooking up washers and dishwashers. Scale and age drive most of it in the older houses, while fittings and connections drive it in the newer apartment buildings, and one stop covers most jobs.',
       },
       {
         q: 'What will a plumbing repair cost in Madisonville?',
-        a: 'The cause sets it. After diagnosis you get one fixed figure, and nothing moves until you agree. A crusted cartridge is a small job and a leak behind a tiled wall is a bigger one. Landlords can approve each unit on its own, and Saturday or Sunday visits carry no overtime.',
+        a: 'The cause sets it. A crusted cartridge is a small job and a leak behind a tiled wall is a bigger one, so after diagnosis you get one fixed figure, and nothing moves until you agree. Landlords can approve each unit on its own, and Saturday or Sunday visits carry no overtime.',
       },
       {
         q: 'Can a scaled-up toilet in Madisonville be repaired?',

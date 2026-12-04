@@ -27,7 +27,7 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Downtown Cincinnati',
-        body: 'In the older buildings of Downtown Cincinnati, recessed housings slip between beams so a low basement ceiling stays clear for residents carrying boxes. A townhouse with a finished lower level gets the same benefit, with clean, even light and no fixture pushing the ceiling down. LED suits both, keeping its output steady, using less power than the old lamps and adding little heat to a closed masonry room. Every job runs from how the space is used through headroom checks, marking, wiring, mounting and a brightness test, and we confirm it meets code. If one goes dark, a new bulb and a breaker check come first.',
+        body: 'In the older buildings of Downtown Cincinnati, recessed housings slip between beams so a low basement ceiling stays clear for residents carrying boxes. A townhouse with a finished lower level gets the same benefit, with clean, even light and no fixture pushing the ceiling down. LED suits both, keeping its output steady, using less power than the old lamps and adding little heat to a closed masonry room. Every job runs from how the space is used through headroom checks, marking, wiring, mounting and a brightness test, and we confirm it meets code. Should one of those lights go dark later, a new bulb and a breaker check come first.',
       },
       {
         title: 'Basement Lighting Layouts in Downtown Cincinnati',

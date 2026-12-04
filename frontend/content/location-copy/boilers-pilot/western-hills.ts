@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Western Hills spans parts of Cincinnati, Cheviot and Green Township, and most homes here heat with forced air. Boilers turn up in the older houses: Census figures put 31.0% of homes in ZIP 45211 at 1939 or earlier, against 11.4% in 45238, where post-war houses are the norm. If your rooms have radiators or baseboard fed by pipes, we diagnose the boiler and price the repair before work. If they have ducts and vents, our furnace repair page is the better fit.',
   emergencyParagraph:
-    'Cincinnati sees about 100 nights a year at or below freezing, by NOAA normals. A boiler that fails on one of them leaves young children, older relatives and anyone sick at real risk, and radiator piping can suffer if the cold drags on. Most Western Hills calls get a same-day visit, weekends included.',
+    'Cincinnati sees about 100 nights a year at or below freezing, by NOAA normals, and a boiler that fails on one of them leaves young children, older relatives and anyone sick at real risk. Radiator piping can suffer too if the cold drags on, so most Western Hills calls get a same-day visit, weekends included.',
   commonIntro:
     'Boiler calls in Western Hills come from older single houses, two-families and a few apartment buildings. The usual ones:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Check a few things before booking. Radiators or baseboard that feel cool along the top are holding air; let it out at the bleed valve until water follows. On a hot water boiler, read the gauge afterwards and refill if it’s below its usual mark. The thermostat must be calling for heat and the boiler’s power switch on. Heat back on means you can skip the visit. Book us for pressure that drops again and again, drips at a valve or under the boiler, a yellow burner flame, kettling or knocking, or a zone that won’t warm. Any gas smell: get outside, then call the gas company or 911.',
+        body: 'Check a few things before booking. Radiators or baseboard that feel cool along the top are holding air, so let it out at the bleed valve until water follows. On a hot water boiler, read the gauge afterwards and refill if it’s below its usual mark, and make sure the thermostat is calling for heat and the boiler’s power switch is on. Heat back on means you can skip the visit. Book us for pressure that drops again and again, drips at a valve or under the boiler, a yellow burner flame, kettling or knocking, or a zone that won’t warm. If you smell gas at any point, get outside, then call the gas company or 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Western Hills?',
@@ -46,7 +46,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'Fix or replace my Western Hills boiler?',
-        a: 'Keep a boiler whose body is sound when only one part has failed. Leaks from the heat exchanger or vessel, or a breakdown three winters running, change the answer, and we lay a replacement price beside the repair price. Financing is available if you go with a new boiler.',
+        a: 'Keep a boiler whose body is sound when only one part has failed, because replacing that part puts it back in service. Leaks from the heat exchanger or vessel, or a breakdown three winters running, change the answer, and in those cases we lay a replacement price beside the repair price so you can compare. Financing is available if you go with a new boiler.',
       },
       {
         q: 'Why are my Western Hills radiators heating unevenly?',

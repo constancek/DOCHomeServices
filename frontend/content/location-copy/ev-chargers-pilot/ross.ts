@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Detached houses make up about eight in ten homes in Ross, and the median one dates from 1972, according to Census figures. Many panels that age ran out of slots years ago. About one home in seven still heats with fuel oil, and a later switch to a heat pump belongs in the panel plan now. Newer houses usually have space or can lean on load management. We open the panel, run the load numbers, tell you if plain 120-volt charging will serve, and price the job before wiring.',
+    'Detached houses make up about eight in ten homes in Ross, and the median one dates from 1972, according to Census figures. Many panels that age ran out of slots years ago, which is the first hurdle for a charger. About one home in seven still heats with fuel oil, and a later switch to a heat pump belongs in the panel plan now so the charger doesn’t take the room it would need. Newer houses usually have space or can lean on load management. We open the panel, run the load numbers, tell you if plain 120-volt charging will serve, and price the job before wiring.',
   commonIntro:
     'Out here, these four reasons come up most often when someone calls us from Ross.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Ross',
-        body: 'In a mostly rural township, a charger at home matters more than it would in town. Level 2 refills the battery at a far quicker clip than a household outlet, so each session carries you further and the car waits less. Start it after supper and you leave in the morning on a full battery, without driving off to find a public charger. Power at home usually beats public charging on price, and many utilities discount the overnight hours, so ask yours. We match breaker, wire and ground to the charger so the panel never strains. Buyers increasingly count a charger as a plus.',
+        body: 'In a mostly rural township, a charger at home matters more than it would in town. Level 2 refills the battery at a far quicker clip than a household outlet, so each session carries you further and the car waits less. Start it after supper and you leave in the morning on a full battery, without driving off to find a public charger. Power at home usually beats public charging on price, and many utilities discount the overnight hours, so ask yours. We match breaker, wire and ground to the charger so the panel never strains, and a charger installed that way counts in your favor later, since buyers increasingly see one as a plus.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Ross',
@@ -40,7 +40,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for EV Charger Installation',
     whyParagraph:
-      'First the panel cover comes off and our licensed electrician works out the load. Then you get a plain answer on upgrades or load management, an install that meets code, and a price that doesn’t move.',
+      'First the panel cover comes off and our licensed electrician works out the load, since that figure decides what the charger needs. Then you get a plain answer on upgrades or load management, an install that meets code, and a price that doesn’t move.',
     sharedFaqs: [
       {
         q: 'How much does it cost to install an EV charger in Ross?',
@@ -52,7 +52,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I install the charger circuit myself?',
-        a: 'A charger circuit needs the right breaker and wire size, a load calculation to confirm the panel can take it, and a permit with an inspection. That’s why it calls for a licensed electrician. A mistake can leave a circuit that runs hot every time you charge.',
+        a: 'Because a charger circuit needs the right breaker and wire size, a load calculation to confirm the panel can take it, and a permit with an inspection, it calls for a licensed electrician. Getting any of those wrong can leave a circuit that runs hot every time you charge.',
       },
     ],
   },

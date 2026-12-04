@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'More than a quarter of the houses in Hamilton were built in 1939 or earlier, Census figures show, and the median dates to 1956. Breaker boxes put in during those decades were never meant for today’s load, so the open space in yours shapes the quote. Nearly half of households rent, so owners decide, and plenty of those old houses now hold a newer air conditioner and furnace. Before quoting, an electrician looks inside your box, says when strips are enough, and fixes the price before starting.',
+    'More than a quarter of the houses in Hamilton were built in 1939 or earlier, Census figures show, and the median dates to 1956. Breaker boxes put in during those decades were never meant for today’s load, and plenty of those old houses now run a newer air conditioner and furnace off the same box, so the open space left in yours shapes the quote. Nearly half of households rent, which puts the decision with the owner. Before quoting, an electrician looks inside your box, says when strips are enough, and fixes the price before starting.',
   commonIntro:
     'These four signs, in pre-war houses and newer builds alike, are what lead most owners in Hamilton to ask about surge protection.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Hamilton',
-        body: 'Hamilton has plenty of renters, and most of them need nothing beyond the advice to buy two good strip protectors for the gear they care about. The same goes for an owner whose only electronics are one big screen and a laptop. Our panel device starts to earn its price when a house here runs central air, a gas furnace, electronic kitchen appliances and gadgets on the Wi-Fi, and the strips keep working at the desk. Repeated trips or flicker can be a slack connection or a box past its prime, which we test before suggesting anything. One hard jolt can leave a strip empty.',
+        body: 'Hamilton has plenty of renters, and most of them need nothing beyond the advice to buy two good strip protectors for the gear they care about. The same goes for an owner whose only electronics are one big screen and a laptop. Our panel device starts to earn its price when a house here runs central air, a gas furnace, electronic kitchen appliances and gadgets on the Wi-Fi, and the strips keep working at the desk, though one hard jolt can leave a strip empty. Repeated trips or flicker can be a slack connection or a box past its prime, which we test before suggesting anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Hamilton',
-        body: 'The device needs room in or beside the breaker box and has to land close to where the service enters. A box that is packed or deteriorating gets replaced first only if you choose to, and we price both so you can weigh them. The work follows code and the maker’s instructions. Electric permits inside the City of Hamilton are issued by the city itself and must be pulled before work starts, and we handle that and meet the inspector.',
+        body: 'The device needs room in or beside the breaker box and has to land close to where the service enters. A box that is packed or deteriorating gets replaced first only if you choose to, and we price both so you can weigh them. Either way, the work follows code and the maker’s instructions. Electric permits inside the City of Hamilton are issued by the city itself and must be pulled before work starts, and we handle that and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Surge Protection',

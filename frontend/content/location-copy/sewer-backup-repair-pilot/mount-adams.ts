@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Up on the hill above downtown, doubles, three- and four-flats and a few bigger blocks crowd the steep lots of Mount Adams, and two households in three rent. By Census figures the typical home here dates to 1938. A lateral that age is usually clay or cast iron, so roots get in at the joints, and in a double one choke stops both kitchens. Tenants should ring their manager. Our camera names the culprit, and you sign off a fixed figure before any wrench turns.',
+    'Up on the hill above downtown, doubles, three- and four-flats and a few bigger blocks crowd the steep lots of Mount Adams, and two households in three rent. By Census figures the typical home here dates to 1938. A lateral that age is usually clay or cast iron, so roots get in at the joints, and in a double one choke stops both kitchens. Tenants should ring their manager first, since the owner books the work. Our camera then names the culprit, and you sign off a fixed figure before any wrench turns.',
   emergencyParagraph:
-    'Sewage spreading across a cellar floor is full of bacteria, so shut the door on toddlers and the dog. Tell the flats upstairs to quit flushing and showering. If the level keeps creeping up and the valve is reachable dry, close it. MSD expects a report within 48 hours. Most calls see a plumber the same day, weekends too.',
+    'Sewage spreading across a cellar floor is full of bacteria, so shut the door on toddlers and the dog, and tell the flats upstairs to quit flushing and showering, since their water ends up in the same spot. If the level keeps creeping up and the valve is reachable while you stay dry, close it. Once things are under control, report the backup to MSD, which expects to hear within 48 hours. Most calls see a plumber the same day, weekends too.',
   commonIntro:
     'Sewer trouble in the doubles and small blocks of Mount Adams tends to surface in four ways.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const mountAdams: LocationServiceCopy = {
     ],
     whyTitle: 'Why Flat Owners and Landlords in Mount Adams Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer jobs are where people get sold needless trenches. Our licensed plumbers play you the footage, point to where your pipe ends and the city’s begins, keep the clearable apart from the replaceable, and fix the price up front.',
+      'Sewer jobs are where people get sold needless trenches, so we show our work. Our licensed plumbers play you the footage, point to where your pipe ends and the city’s begins, keep the clearable apart from the replaceable, and fix the price up front.',
     sharedFaqs: [
       {
         q: 'Sewage is coming up right now in Mount Adams. What do I do first?',

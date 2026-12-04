@@ -27,7 +27,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Winton Hills',
-        body: 'Garage upgrades in Winton Hills usually mean LED shop lights or ceiling-mounted utility fixtures. They’re cheaper to run than incandescent bulbs, stay cool and outlast them by enough that a landlord stops paying for bulb runs. Older back garages seldom have heat, and NOAA normals put close to 100 nights each year at or under freezing, so fixtures rated for cold starts go in. Color near 4000K keeps it clean. Each job begins with the garage’s purpose, then the existing wiring, placement, install and a test to electrical safety standards.',
+        body: 'Garage upgrades in Winton Hills usually mean LED shop lights or ceiling-mounted utility fixtures. They’re cheaper to run than incandescent bulbs, stay cool and outlast them by enough that a landlord stops paying for bulb runs. Older back garages seldom have heat, and NOAA normals put close to 100 nights each year at or under freezing, so fixtures rated for cold starts go in, with color near 4000K to keep the light clean. Each job begins with the garage’s purpose, then moves through the existing wiring, placement, install and a test to electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Winton Hills',
@@ -35,7 +35,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Winton Hills',
-        body: 'Weatherproof lights over the overhead door and along the path to the back steps make walking home after dark safer, and motion sensors leave them off until somebody’s there. Old garages often hang off a tired circuit shared with the house, and an overloaded one gets a new run, priced first. Tool outlets fitted then save another trip and permit. In the city, Inspection Bureau, Inc. (IBI) reviews electrical permits, which we file.',
+        body: 'Weatherproof lights over the overhead door and along the path to the back steps make walking home after dark safer, and motion sensors leave them off until somebody’s there. Old garages often hang off a tired circuit shared with the house, and an overloaded one gets a new run, priced first. If you want outlets for tools, adding them on that same run saves another trip and another permit. In the city, Inspection Bureau, Inc. (IBI) reviews electrical permits, which we file.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Winton Hills Choose Us for Garage Lighting',
@@ -48,7 +48,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'How long does a garage lighting job take for a landlord in Winton Hills?',
-        a: 'A few hours usually covers it. A back garage on an old feed, or a job needing a fresh circuit, takes longer. The owner hears the expected time with the quote, so tenants know when to leave the car on the street.',
+        a: 'A few hours usually covers it, though a back garage on an old feed, or a job needing a fresh circuit, takes longer. The owner hears the expected time with the quote and can pass it along, so tenants know when to leave the car on the street.',
       },
       {
         q: 'What garage lights last best in Winton Hills?',

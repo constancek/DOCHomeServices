@@ -31,11 +31,11 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Reading',
-        body: 'In Reading, small back yards reward a plan that keeps light off the neighbours’ windows. Over the grill or the table we aim a brighter, shielded fixture down at the work, around the seating we keep it low and warm, and porch steps get a gentle wash so nobody misjudges a riser after dark. We start by asking what the yard is for on a weekday evening, then suggest fixture types and positions, agree the plan, wire it to code and check the brightness on site. A patio lit this way stays in use well past sunset.',
+        body: 'In Reading, small back yards reward a plan that keeps light off the neighbors’ windows. Over the grill or the table we aim a brighter, shielded fixture down at the work, around the seating we keep it low and warm, and porch steps get a gentle wash so nobody misjudges a riser after dark. We start by asking what the yard is for on a weekday evening, then suggest fixture types and positions, agree the plan, wire it to code and check the brightness on site. A patio lit this way stays in use well past sunset.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Reading',
-        body: 'In Reading, houses from the 1940s and 1950s rarely got an outdoor receptacle, so a lit slab usually needs a separate circuit, fed out through the basement rim, a soffit or a slender trench beneath the sod, switched just inside the back door. GFCI protects every line we add, and splices stay inside gasketed boxes rather than tape. We sort out any permit the job calls for. You see the price on paper before anything starts.',
+        body: 'In Reading, houses from the 1940s and 1950s rarely got an outdoor receptacle, so a lit slab usually needs a separate circuit, fed out through the basement rim, a soffit or a slender trench beneath the sod, switched just inside the back door. GFCI protects every line we add, and splices stay inside gasketed boxes rather than tape. We sort out any permit the job calls for, and you see the price on paper before anything starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'How do you wire outdoor lights so they stay safe in Reading?',
-        a: 'A GFCI heads every outdoor circuit we run and trips as soon as current strays into water. Fixtures under the porch roof are damp-rated, those out in the rain wet-rated. Joints sit in sealed boxes and string lights ride a steel wire. NOAA counts about 100 nights a year at or below freezing, so parts are chosen to cope.',
+        a: 'A GFCI heads every outdoor circuit we run and trips as soon as current strays into water. Fixtures under the porch roof are damp-rated and those out in the rain are wet-rated, so each is matched to the water it will see. Joints sit in sealed boxes and string lights ride a steel wire. NOAA counts about 100 nights a year at or below freezing here, so parts are chosen to cope with the cold.',
       },
     ],
   },

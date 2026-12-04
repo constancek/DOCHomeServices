@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Millville is a village of older single-family houses, and Census figures put the median year built at 1958, with 23.4% from 1939 or earlier. Many of those houses were plastered and wired decades before anyone in the village had central air, so the second floor often has no ducts at all. A ductless head reaches it through one small opening instead of a chase torn through a closet. Renters ask the landlord. You get a fixed price up front, and if ductless is the wrong call, we’ll say it.',
+    'Millville is a village of older single-family houses, and Census figures put the median year built at 1958, with 23.4% from 1939 or earlier. Many of those houses were plastered and wired decades before anyone in the village had central air, so the second floor often has no ducts at all. A ductless head reaches it through one small opening instead of a chase torn through a closet. Renters should take the idea to the landlord, and owners get a fixed price up front, along with a straight answer if ductless is the wrong call.',
   commonIntro:
     'In the older houses of Millville, a ductless quote usually comes from one of these:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Millville, and Where It Doesn’t',
-        body: 'Ductless is the right tool in Millville for a 1950s house with ducts on the first floor only, for a house with none, for a porch someone enclosed, and for a bedroom where one person wants it colder. It’s the wrong tool if the central air works and one room lags because a register is closed or a filter is caked, and those checks come before any quote. Cooling a hobby room used a few weeks a summer costs far less with a window unit. When the central AC is the thing dying, AC Installation & Replacement could fix the whole house. We price every route.',
+        body: 'Ductless is the right tool in Millville for a 1950s house with ducts on the first floor only, for a house with none, for a porch someone enclosed, and for a bedroom where one person wants it colder. It’s the wrong tool if the central air works and one room lags because a register is closed or a filter is caked, so those checks come before any quote, and a hobby room used a few weeks a summer costs far less to cool with a window unit. When the central AC itself is the thing dying, AC Installation & Replacement could fix the whole house at once, and we price every route so you can compare them side by side.',
       },
       {
         title: 'Choosing the Right Mini-Split in Millville',
-        body: 'Expect one head and one condenser for a single room, or one multi-zone condenser serving a head in each of two or three bedrooms. Each room gets its own heat-gain figure, because a head sized too big drops the temperature and quits before it dries the air, leaving bedding damp. We hang heads high where curtains won’t interfere. After the March 2026 flood, condensers here go on raised pads or wall brackets, never down in a low corner of the yard. A dedicated breaker comes with every system, older panels sometimes need replacing first, and we pull the permit where one is needed.',
+        body: 'Expect one head and one condenser for a single room, or one multi-zone condenser serving a head in each of two or three bedrooms. Each room gets its own heat-gain figure, because a head sized too big drops the temperature and quits before it dries the air, leaving bedding damp. We hang heads high where curtains won’t interfere, and since the March 2026 flood, condensers here go on raised pads or wall brackets, never down in a low corner of the yard. A dedicated breaker comes with every system, older panels sometimes need replacing first, and we pull the permit where one is needed.',
       },
       {
         title: 'Financing a Mini-Split in Millville',
-        body: 'Ductless work in Millville can be financed. Credit decisions come back instantly once approved, and there’s no fee for paying ahead. The flat price is settled and signed before any work, so the balance you carry equals the quote. Owners who want the whole second floor done in one season, instead of a room each summer, can put every head and the condenser on one approval.',
+        body: 'Ductless work in Millville can be financed, with credit decisions that come back instantly once approved and no fee for paying ahead. Because the flat price is settled and signed before any work, the balance you carry equals the quote. That makes bigger plans simpler too: owners who want the whole second floor done in one season, instead of a room each summer, can put every head and the condenser on one approval.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We work on older village houses where the line route and the condenser height matter as much as the unit. Technicians are licensed and insured, each one background-checked and drug-tested, and the company has been family owned since 1993.',
+      'We work on older village houses in Millville, where the line route and the condenser height matter as much as the unit itself. The technicians doing that work are licensed and insured, each one background-checked and drug-tested, and the company behind them has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does it cost to put a mini-split in Millville?',

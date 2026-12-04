@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Roughly half of all homes in Mason date from 1990 through 2009, according to Census figures. A mast of that vintage seldom rusts through. What we usually find is a pipe tipped sideways because a falling limb snagged the overhead wires, or a weatherhead tugged clear of the siding. Caulk and flashing from those years have aged anyway. Close to one dwelling in five is a townhouse or condo. Our electrician walks the full service entrance, and you hold a firm price before anyone lifts a tool.',
+    'Roughly half of all homes in Mason date from 1990 through 2009, according to Census figures, and a mast of that vintage seldom rusts through. What we usually find instead is a pipe tipped sideways because a falling limb snagged the overhead wires, or a weatherhead tugged clear of the siding. Even where the metal is sound, the caulk and flashing from those years have aged and deserve a look of their own. Close to one dwelling in five is a townhouse or condo, and those get the same check. Our electrician walks the full service entrance, and you hold a firm price before anyone lifts a tool.',
   emergencyParagraph:
     'A branch that has torn the pipe off the siding, a cap throwing sparks or a house where half the outlets died needs help fast. Keep everybody well back from a wire in the grass and ring the utility, because it may still be energized. Most calls on your side of the hookup get a same-day visit, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Mason',
-        body: 'A young mast that’s still plumb usually just needs attention at its weak spots. We might swap a strap that’s worked loose, reseal the cap or redo the flashing around the roof hole. If the pipe has kinked, corroded or taken a beating in a storm, it comes out and a new one goes in. Conductors whose jacket has cracked or turned chalky get replaced, because patching them doesn’t hold. Before any replacement we open the breaker box and check the meter socket and cable, so the parts suit the house you actually have rather than a generic kit. Home rewiring gets discussed only if it’s worth it.',
+        body: 'A young mast that’s still plumb usually just needs attention at its weak spots. We might swap a strap that’s worked loose, reseal the cap or redo the flashing around the roof hole. If the pipe has kinked, corroded or taken a beating in a storm, it comes out and a new one goes in. Conductors whose jacket has cracked or turned chalky get replaced, because patching them doesn’t hold. Before any replacement we open the breaker box and check the meter socket and cable, so the parts suit the house you actually have rather than a generic kit. Home rewiring gets discussed only if that check shows it’s worth it.',
       },
       {
         title: 'Storm Damage to Service Masts in Mason',
@@ -37,7 +37,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Mason',
-        body: 'In Mason, Duke Energy Ohio’s ownership runs from its pole to the hook where its wires meet your house, along with the meter. Below that hook, the pipe, the cap, the riser, the conductors and the meter box are yours. Power gets cut by the utility first, our crew wraps up the electrical side within a single day, and an inspector passes the job before power returns. So the permit gets filed the moment you book.',
+        body: 'In Mason, Duke Energy Ohio’s ownership runs from its pole to the hook where its wires meet your house, along with the meter. Below that hook, the pipe, the cap, the riser, the conductors and the meter box are yours. The utility cuts power first, our crew wraps up the electrical side within a single day, and an inspector has to pass the job before power returns. Because that inspection decides when the lights come back, we file the permit the moment you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Mast Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Whatever reason is printed on the door hanger, a disconnection in Groesbeck gets fixed the same way. Your side of the meter is repaired by a licensed electrician, an inspector usually passes it, and then the meter goes back. Half the homes here were built by 1970, by Census figures, roughly one in three is rented and almost one in four sits in a larger apartment building. Plenty of postwar and 1960s houses keep their first panel. The price comes in writing after we check the service.',
+    'Whatever reason is printed on the door hanger, a disconnection in Groesbeck gets fixed the same way: a licensed electrician repairs your side of the meter, an inspector usually passes it, and then the meter goes back. The housing here shapes what that repair involves. Half the homes were built by 1970, by Census figures, roughly one in three is rented and almost one in four sits in a larger apartment building, and plenty of postwar and 1960s houses keep their first panel. So we check the service before the price goes to you in writing.',
   emergencyParagraph:
-    'In the houses and apartments of Groesbeck, losing the service means losing heat or air conditioning and the sump pump too. Don’t stand near a meter box dangling from the siding. A fallen line gets reported to 911 and Duke Energy Ohio first. Most calls like this get one of our electricians that same day, weekend or not.',
+    'In the houses and apartments of Groesbeck, losing the service means losing heat or air conditioning and the sump pump too. Until help arrives, don’t stand near a meter box dangling from the siding, and if a line has fallen, report it to 911 and Duke Energy Ohio first. Most calls like this get one of our electricians that same day, weekend or not.',
   commonIntro:
     'Across the mid-century houses, apartment buildings and mobile homes of Groesbeck, these are the usual causes:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Groesbeck',
-        body: 'Sitting in the dark, the last thing anyone needs is a guess, so the first step is diagnosis. Up top we check mast and weatherhead, then the conductors dropping to the socket, then base, panel, grounds and bonds, and the weak link tells us both repair and permit. In unincorporated Colerain Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we put in for it with the repair. The meter and line are the utility’s, and the box under the meter is yours. Once the meter is back, the house is energised a circuit at a time and anything odd gets noted.',
+        body: 'Sitting in the dark, the last thing anyone needs is a guess, so the first step is diagnosis. Up top we check mast and weatherhead, then the conductors dropping to the socket, then base, panel, grounds and bonds, and the weak link tells us both repair and permit. In unincorporated Colerain Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we put in for it with the repair. The meter and line are the utility’s, and the box under the meter is yours. Once the meter is back, the house is energized a circuit at a time and anything odd gets noted.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Groesbeck',
-        body: 'Around Groesbeck, tags go up when something is plainly unsafe, such as a failing panel, no ground at all or bare conductors by the meter. Treat one as a do-not-energise order that only a licensed electrician’s correction and an inspector’s approval can cancel. A quick cleanup of the worst bit won’t shift it. If the meter is locked or missing, don’t go near it. Ohio counts meddling with metering equipment as a criminal offence, and power restored that way runs straight into gear already found unsafe.',
+        body: 'Around Groesbeck, tags go up when something is plainly unsafe, such as a failing panel, no ground at all or bare conductors by the meter. Treat one as a do-not-energize order that only a licensed electrician’s correction and an inspector’s approval can cancel, and a quick cleanup of the worst bit won’t shift it. If the meter is locked or missing, don’t go near it. Ohio counts meddling with metering equipment as a criminal offense, and power restored that way runs straight into gear already found unsafe, the very hazard the tag was put there to stop.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Groesbeck',
-        body: 'Rentals waiting on tenants and houses waiting on buyers can sit dark here for months. A service idle that long is handled with extra caution before the meter returns. Some get through a short inspection, some call for a fresh panel, and you’ll know which after we look. Refitting the old equipment costs nearly the same labour, permit and inspection as a modern service of the right size, so both prices reach you.',
+        body: 'Rentals waiting on tenants and houses waiting on buyers can sit dark here for months, and a service idle that long is handled with extra caution before the meter returns. Some get through a short inspection while some call for a fresh panel, and you’ll know which after we look. Refitting the old equipment costs nearly the same in labor, permit and inspection as a modern service of the right size, so both prices reach you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Disconnection Repair',

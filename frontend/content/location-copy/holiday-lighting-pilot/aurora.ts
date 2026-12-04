@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, the Dearborn County river city platted in 1819, holiday lighting has to suit older housing. Census figures show a big share of houses here predate 1940, and many families live in two-family or small multi-unit buildings near Main Street. Those facades usually rise tall, with sharp roofs, porch columns and steps up from the sidewalk, and they sit tight to the next house. Roughly a third of households rent. Our crew studies the building, tries each exterior plug and quotes the design before climbing.',
+    'In Aurora, the Dearborn County river city platted in 1819, holiday lighting has to suit older housing. Census figures show a big share of houses here predate 1940, and many families live in two-family or small multi-unit buildings near Main Street. Those facades usually rise tall, with sharp roofs, porch columns and steps up from the sidewalk, and they sit tight to the next house. Roughly a third of households rent. Whoever books, our crew studies the building, tries each exterior plug and quotes the design before climbing.',
   commonIntro:
     'Around Aurora, tall older facades, deep porches and two-family buildings account for much of our holiday work. Here’s what brings owners to us:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Aurora',
-        body: 'Sharp roofs above a porch are awkward to reach and worse in the cold, so our crew handles every ladder and every step onto the shingles. It begins with a visit and estimate, then we plan the design with you and install after you approve the figure. Each anchor is set to hold through winter gusts and the snow behind them. We keep the lines true and the spacing even from end to end. The National Weather Service puts the usual first freeze near October 25, so reserve early, because November books up and ice ends climbing.',
+        body: 'Sharp roofs above a porch are awkward to reach and worse in the cold, so our crew handles every ladder and every step onto the shingles. It begins with a visit and estimate, then we plan the design with you and install after you approve the figure. Up top, each anchor is set to hold through winter gusts and the snow behind them, and we keep the lines true and the spacing even from end to end. Timing counts as much as technique. The National Weather Service puts the usual first freeze near October 25, so reserve early, because November books up and ice ends climbing.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Aurora',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a small village in Harlan Township, laid out in 1852 as New Columbia. Census figures put three in four homes at 1939 or earlier and nearly all of them before 1960, almost every one a detached house. Under houses that age the lateral is more often clay or cast iron, roots find the joints, and the basement floor drain is the lowest opening. About a third of homes are rented. A camera shows what is in your line before you approve a written price.',
+    'Pleasant Plain is a small village in Harlan Township, laid out in 1852 as New Columbia. Census figures put three in four homes at 1939 or earlier and nearly all of them before 1960, almost every one a detached house. Under houses that age the lateral is more often clay or cast iron, roots find the joints, and the basement floor drain is the lowest opening, so that is where a blocked line shows itself. About a third of homes are rented, so the person approving the work may be a landlord rather than the resident. Either way, a camera shows what is in your line before you approve a written price.',
   emergencyParagraph:
     'Sewage carries germs, so little ones and pets should wait in another part of the house. Nobody should flush, bathe, run laundry or wash dishes until it drains. If it keeps rising and you can get to the shutoff valve dry, close it. In Pleasant Plain, most backup calls get a plumber the same day, weekends included.',
   commonIntro:
@@ -42,7 +42,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'In Pleasant Plain, we would rather play you the footage than guess. Licensed plumbers tell you whose side of the lot line the trouble sits on, sort the must-replace from the can-clear and agree the price first.',
+      'In Pleasant Plain, we would rather play you the footage than guess. From what the camera shows, licensed plumbers tell you whose side of the lot line the trouble sits on and sort the must-replace from the can-clear, and the price is agreed before any of it begins.',
     sharedFaqs: [
       {
         q: 'Sewage is coming up in my house in Pleasant Plain. What should I do?',
@@ -50,7 +50,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'What does sewer backup repair cost in Pleasant Plain?',
-        a: 'It rests on what the camera finds. Cutting roots out of an old clay lateral is lighter work than replacing a fallen-in run under a driveway, and no phone call can tell the two apart. You approve one written figure before work starts, and homeowners who qualify can pay with financing.',
+        a: 'The price rests on what the camera finds. Cutting roots out of an old clay lateral is lighter work than replacing a fallen-in run under a driveway, and no phone call can tell the two apart, so the camera goes in first. Once we know which job it is, you approve one written figure before work starts, and homeowners who qualify can pay with financing.',
       },
       {
         q: 'Will the yard in Pleasant Plain need digging?',

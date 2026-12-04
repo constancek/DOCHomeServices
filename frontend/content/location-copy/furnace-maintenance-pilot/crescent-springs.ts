@@ -8,7 +8,7 @@ export const crescentSprings: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Crescent Springs. Can I book a furnace tune-up myself?',
-      a: 'The furnace belongs to your landlord, so the booking is theirs to make. Report anything odd, like a smell or a new noise, to the landlord or manager in writing. We service furnaces, not leases. Owners with several units can have them all done on one visit.',
+      a: 'The furnace belongs to your landlord, so the booking is theirs to make. What you can do is report anything odd, like a smell or a new noise, to the landlord or manager in writing so they know a visit is due. We service furnaces, not leases, and owners with several units can have them all done on one visit.',
     },
     {
       q: 'My home in Crescent Springs has a heat pump. Is furnace maintenance the right booking?',
@@ -27,11 +27,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Crescent Springs',
-        body: 'In Crescent Springs, closet furnaces leave little elbow room, so the order matters. Filter out and inspected, swapped if it’s caked. Blower assembly slid out, wheel brushed clean, motor amperage and capacitor checked. On gas units we fire the burners and watch the igniter and flame; on electric units the elements get metered. The high-limit gets proved, and on gas models the flame sensor and draft pressure switch. Wiring terminals, thermostat response and the heat exchanger, under a light for cracks, follow. Last, the vent pipe gets followed outside and the furnace runs a whole cycle. Repairs get quoted, and nothing is replaced until you decide.',
+        body: 'In Crescent Springs, closet furnaces leave little elbow room, so we work in a set order. The filter comes out first for inspection and gets swapped if it’s caked. Then the blower assembly slides out so we can brush the wheel clean and check motor amperage and the capacitor. On gas units we fire the burners and watch the igniter and flame; on electric units we meter the elements. We prove the high-limit, and on gas models the flame sensor and draft pressure switch, before moving on to wiring terminals, thermostat response and the heat exchanger, which we check under a light for cracks. Last, we follow the vent pipe outside and run the furnace through a whole cycle. Any repairs get quoted, and nothing is replaced until you decide.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Crescent Springs, a visit pays for itself on a furnace nobody has records for, in a unit or house you just bought, and across a landlord’s units before tenants switch the heat on. It also earns its keep when a whine, a rattle, a scorched-dust smell or a furnace that keeps cutting out early turns up. It’s a waste on a furnace we serviced within the last year that behaves. No heat at all: book Furnace Repair. A heat exchanger we’ve already found cracked: save toward the new furnace. Heat pump or boiler: use those services. Between yearly checkups, swap dirty filters, keep returns unblocked and replace thermostat batteries.',
+        body: 'In Crescent Springs, a visit pays for itself on a furnace nobody has records for, in a unit or house you just bought, and across a landlord’s units before tenants switch the heat on. It also earns its keep when a whine, a rattle, a scorched-dust smell or a furnace that keeps cutting out early turns up. It’s a waste on a furnace we serviced within the last year that behaves. If there’s no heat at all, book Furnace Repair, and if we’ve already found the heat exchanger cracked, save toward the new furnace. A heat pump or boiler has its own service to book. Between yearly checkups, swap dirty filters, keep returns unblocked and replace thermostat batteries.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Crescent Springs',
@@ -40,7 +40,7 @@ export const crescentSprings: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Book Furnace Maintenance With Us',
     whyParagraph:
-      'Our tune-up days in Crescent Springs are mostly closets: apartments and 1990s houses with a furnace in the utility room. Background checks and drug tests cover every employee; licensed, insured technicians quote a flat price first.',
+      'Our tune-up days in Crescent Springs are mostly spent in closets, in apartments and 1990s houses with the furnace tucked in the utility room. Every employee has passed a background check and drug test, and the licensed, insured technician who comes out quotes a flat price first.',
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Crescent Springs?',
@@ -48,7 +48,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'When should I schedule a furnace tune-up in Crescent Springs?',
-        a: 'Yearly, in the fall. The normal first freeze lands near October 25 by National Weather Service records. Landlords can line up every unit for the same week, which keeps the records in one place and the tenants informed.',
+        a: 'Yearly, in the fall, ahead of the normal first freeze, which lands near October 25 by National Weather Service records. Landlords can line up every unit for the same week, which keeps the records in one place and the tenants informed.',
       },
       {
         q: 'Is there furnace upkeep I can handle without a technician?',

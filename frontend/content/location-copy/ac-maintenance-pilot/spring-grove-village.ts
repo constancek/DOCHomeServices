@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Central air in Spring Grove Village was nearly always an afterthought. Census figures put the median home at 1938, so cooling was squeezed into houses built decades before anyone expected it, with ducts in tight chases, the air handler wedged in a basement corner and the condenser by the foundation along Winton Road or Derby Avenue. Renters hold 40.1% of homes, and their landlords schedule us. Every job starts with a flat quote, and a sound system gets told it’s sound.',
+    'Central air in Spring Grove Village was nearly always an afterthought. Census figures put the median home at 1938, so cooling was squeezed into houses built decades before anyone expected it, with ducts in tight chases, the air handler wedged in a basement corner and the condenser by the foundation along Winton Road or Derby Avenue. Renters hold 40.1% of homes, so their landlords are the ones who schedule us. Every job starts with a flat quote, and if a system is sound, we tell you so.',
   commonIntro:
     'Here’s what usually sends owners and landlords in Spring Grove Village to the phone.',
   localFaqs: [
     {
       q: 'Who books the AC tune-up when I rent in Spring Grove Village?',
-      a: 'Your landlord, where the cooling came with the lease. Give them a written note about the drip, noise or weak air. Under Ohio’s ORC 5321.04 (A)(4), a landlord who supplies air conditioning keeps it in good and safe working order. We service air conditioners, not leases.',
+      a: 'Your landlord, where the cooling came with the lease, because under Ohio’s ORC 5321.04 (A)(4), a landlord who supplies air conditioning keeps it in good and safe working order. Give them a written note about the drip, noise or weak air so the request is on record. We service air conditioners, not leases.',
     },
     {
       q: 'Can you reach an AC squeezed into an old basement in Spring Grove Village?',
@@ -31,7 +31,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a visit if the AC has no service record, you’ve recently bought, the drain backs up, a hum or rattle has appeared, or the top floor runs hot. Landlords with more than one unit gain the most. Hold off if it was serviced inside the last year and cools normally. Cooling that has stopped, or lines that have iced over, mean AC Repair. If we’ve already recommended replacing it, keep that money for the new one. Window units don’t need us. Owners can change filters, clear the ground around the condenser and keep returns open; the panels and refrigerant piping stay closed.',
+        body: 'Book a visit if the AC has no service record, you’ve recently bought, the drain backs up, a hum or rattle has appeared, or the top floor runs hot, and landlords with more than one unit gain the most from it. Hold off if it was serviced inside the last year and cools normally. Bigger problems belong to other services: cooling that has stopped, or lines that have iced over, mean AC Repair, and if we’ve already recommended replacing it, keep that money for the new one. Window units don’t need us. Between visits, owners can change filters, clear the ground around the condenser and keep returns open, while the panels and refrigerant piping stay closed.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Spring Grove Village',
@@ -48,7 +48,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'How often should I have my air conditioner serviced?',
-        a: 'Once a year, booked in spring. Getting in before the first hot spell means an easy appointment and a system checked before it works hardest. Heat pumps also run all winter, so they get a second look in autumn.',
+        a: 'Once a year, booked in spring. Getting in before the first hot spell means an easy appointment and a system checked before it works hardest. Heat pumps also run all winter, so they get a second look in the fall.',
       },
       {
         q: 'Can I do any AC upkeep between visits?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was laid out as a planned community in the 1970s, and its Census median year is 1990, with most homes going up in the two decades after. Panels from that stretch usually have a slot free. The catch is winter, since about half the homes run on electric heat, and a heat pump working hard in January leaves less margin. One home in four is a condo or townhome. We check the panel and the load, say if your cord suffices, and price it first.',
+    'Beckett Ridge was laid out as a planned community in the 1970s, and its Census median year is 1990, with most homes going up in the two decades after. Panels from that stretch usually have a slot free for a charger. The catch is winter, since about half the homes run on electric heat, and a heat pump working hard in January leaves less margin on that same panel. One home in four is a condo or townhome. We check the panel and the load, tell you if your cord suffices, and price the job first.',
   commonIntro:
     'Houses from the 1980s and 90s, plenty of electric heat and a share of condos make for a distinct mix of charger requests in Beckett Ridge, mostly these:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Beckett Ridge',
-        body: 'A panel from around 1990 isn’t automatically big enough in Beckett Ridge, once electric heat is counted, so we run the numbers. Headroom gives the charger a breaker and wire to itself, typically on a 40 to 60 amp breaker depending on the unit. A shortfall gives you two written prices, load management or a panel or service upgrade, to choose from. A permit and final inspection follow.',
+        body: 'Once electric heat is counted, a panel from around 1990 isn’t automatically big enough in Beckett Ridge, so we run the numbers. If there is headroom, the charger gets a breaker and wire to itself, typically on a 40 to 60 amp breaker depending on the unit. If there is a shortfall, you get two written prices, load management or a panel or service upgrade, to choose from. Whichever way it goes, a permit and final inspection follow.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for EV Charger Installation',

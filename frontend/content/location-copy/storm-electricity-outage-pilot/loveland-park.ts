@@ -29,11 +29,11 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Loveland Park',
-        body: 'You stand at the kitchen window, the houses along the road have their lamps on, and yours has nothing. That narrows it to equipment you own. The power company’s share covers the poles, the wire to your house and the meter. Your share is the weatherhead, the mast and its brackets, the meter box and the panel, and the meter box is the piece owners least expect. Its crews stop at the meter and keep a damaged service off. We photograph it, fix it and file with the Warren County Building Department or Inspection Bureau, Inc. (IBI), whichever covers your side of the county line, and line up the reconnect.',
+        body: 'You stand at the kitchen window, the houses along the road have their lamps on, and yours has nothing. That narrows it to equipment you own. The power company’s share covers the poles, the wire to your house and the meter, and its crews stop at the meter and keep a damaged service off. Your share is the weatherhead, the mast and its brackets, the meter box and the panel, and the meter box is the piece owners least expect. We photograph the damage, fix it and file with the Warren County Building Department or Inspection Bureau, Inc. (IBI), whichever covers your side of the county line, and line up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Loveland Park',
-        body: 'If a line is lying across your drive, behave as though it is live, because it may be. Children and pets stay indoors, nobody pulls the branch off it, and the first two phone calls go to 911 and the power company. Generators belong out on the lawn, well away from any window or door, with extension cords running to the fridge and lamps. Without a transfer switch, a generator hooked to the house can backfeed the street wire and kill the person repairing it. Leave a main that trips twice alone, and call us about the mast before the chainsaw.',
+        body: 'If a line is lying across your drive, behave as though it is live, because it may be. Keep children and pets indoors, let nobody pull the branch off it, and make your first two phone calls to 911 and the power company. While you wait, a generator belongs out on the lawn, well away from any window or door, with extension cords running to the fridge and lamps. Hooking it to the house is the real hazard: without a transfer switch, a generator connected to the house wiring can backfeed the street wire and kill the person repairing it. If your main trips twice, leave it alone, and call us about the mast before anyone starts the chainsaw on that branch.',
       },
       {
         title: 'Surge Damage After a Storm in Loveland Park',
@@ -50,11 +50,11 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does my insurer need for storm damage in Loveland Park?',
-        a: 'Your own insurer handles damage to the homeowner’s equipment, and the utility doesn’t. Expect the adjuster to ask for pictures taken before anything moved and an itemised bill. We provide both as part of the job, and qualifying homeowners can spread the cost with financing.',
+        a: 'Your own insurer handles damage to the homeowner’s equipment, and the utility doesn’t, so the claim goes to your policy. Expect the adjuster to ask for pictures taken before anything moved and an itemized bill, both of which we provide as part of the job, and qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How fast can an electrician reach Loveland Park after a storm?',
-        a: 'Calling early is what moves you up the list. Every house with a pulled mast rings the next morning, and inspection slots go quickly. We still get to most calls the same day, and the work itself rarely runs past a single day.',
+        a: 'Calling early is what moves you up the list. After a storm, every house with a pulled mast rings the next morning, and inspection slots go quickly. Even so, we get to most calls the same day, and the work itself rarely runs past a single day.',
       },
     ],
   },

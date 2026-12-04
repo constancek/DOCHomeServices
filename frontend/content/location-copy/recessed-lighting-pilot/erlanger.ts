@@ -27,15 +27,15 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Erlanger',
-        body: 'Once a remodel exposes the joists, dropping in a tidy grid feels easy. Most of the time it leaves the counters dim and the centre of the floor overlit. Cans too far apart open up gloomy gaps, and cans too close bleach the room. Our plan follows where you work and sit, then we review the framing, choose suitable housings, pull wire, install each can and test it. You get our view on how many fixtures will spread the light evenly. When an old fixture dims or flickers, start with its bulb and its dimmer.',
+        body: 'Once a remodel exposes the joists, dropping in a tidy grid feels easy, but most of the time it leaves the counters dim and the center of the floor overlit. The trouble is spacing, because cans too far apart open up gloomy gaps and cans too close bleach the room. Our plan follows where you work and sit instead, then we review the framing, choose suitable housings, pull wire, install each can and test it. Along the way you get our view on how many fixtures will spread the light evenly. For an existing fixture that dims or flickers, start with its bulb and its dimmer before anything else.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Erlanger',
-        body: 'An attic tops most houses here, and a housing pressed against its insulation must be approved for that contact. Fire-rated ceilings, as under a bonus room above a garage or between condo units, are left alone until a plan keeps them rated. Expect added cans to need a fresh circuit, or at least a check of the load on yours. We protect older wiring as new cable goes in. With the ceiling opened up, the work is far lighter than going through finished drywall, which means careful access and patching afterward. We pull the permit where one is needed.',
+        body: 'An attic tops most houses here, and a housing pressed against its insulation must be approved for that contact. Fire-rated ceilings, as under a bonus room above a garage or between condo units, are left alone until a plan keeps them rated. Expect added cans to need a fresh circuit, or at least a check of the load on yours, and we protect older wiring as the new cable goes in. Timing matters as well, because with the ceiling opened up the work is far lighter than going through finished drywall, which means careful access and patching afterward. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Erlanger',
-        body: 'In a remodeled kitchen, LED cans above counters and the island light the work and keep the ceiling uncluttered. Bathrooms get a moisture-rated can over the shower. A finished basement ends up evenly lit with nothing hanging. Swivel trims can pick out cabinets or shelves. LEDs run on less electricity than older bulbs and hold up for years, so replacements turn rare.',
+        body: 'In a remodeled kitchen, LED cans above counters and the island light the work and keep the ceiling uncluttered. The same idea carries through the rest of the house: bathrooms get a moisture-rated can over the shower, and a finished basement ends up evenly lit with nothing hanging. Where you want to show something off, swivel trims can pick out cabinets or shelves. Because LEDs run on less electricity than older bulbs and hold up for years, replacements turn rare once the cans are in.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const erlanger: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price cans during a remodel compared with a finished room?',
-        a: 'With the layout agreed, we give one set price. Fixture numbers, ceiling access and the cable run decide it. Working while the ceiling is open in a remodel is simpler and cheaper than cutting through finished drywall. Financing is available to qualifying homeowners.',
+        a: 'Working while the ceiling is open in a remodel is simpler and cheaper than cutting through finished drywall, and the price reflects that. In both cases, fixture numbers, ceiling access and the cable run decide it, and once the layout is agreed we give one set price. Financing is available to qualifying homeowners.',
       },
       {
         q: 'Can a recessed can be used inside a shower area?',

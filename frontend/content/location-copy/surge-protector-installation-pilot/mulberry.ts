@@ -31,7 +31,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mulberry',
-        body: 'Renters, and owners who just want a TV and a computer protected, may be fine with a couple of good strips, and we’ll say when that’s true. The whole-home unit earns its keep where there’s central air, electric heat, electronic appliances and plenty of connected equipment, while strips stay on the delicate gear. Look into two things first. Lights that flicker or breakers that trip often can be a bad connection or a faulty panel, and we hunt for that before quoting. An old strip that took a heavy surge may protect nothing now.',
+        body: 'Renters, and owners who just want a TV and a computer protected, may be fine with a couple of good strips, and we’ll say when that’s true. The whole-home unit earns its keep where there’s central air, electric heat, electronic appliances and plenty of connected equipment, while strips stay on the delicate gear. Two things are worth looking into first. Lights that flicker or breakers that trip often can be a bad connection or a faulty panel, which we hunt for before quoting, and an old strip that took a heavy surge may protect nothing now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mulberry',

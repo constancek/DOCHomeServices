@@ -35,7 +35,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in East Price Hill',
-        body: 'Electricity heats 36.6% of homes in East Price Hill, and heat pumps show up there, mainly in the 1960s apartment buildings, though gas furnaces paired with central air still outnumber them. A straight air conditioner gets one visit before summer. A heat pump never gets an off season, so it’s seen in spring and again in fall, when the reversing valve and defrost board get tested. Mini-split heads get their filters rinsed.',
+        body: 'Electricity heats 36.6% of homes in East Price Hill, and heat pumps show up there, mainly in the 1960s apartment buildings, though gas furnaces paired with central air still outnumber them. A straight air conditioner gets one visit before summer. A heat pump never gets an off season, so it’s seen in spring and again in fall, when the reversing valve and defrost board get tested. Where a building has mini-split heads, their filters get rinsed at the same visit.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Price Hill Book AC Maintenance With Us',

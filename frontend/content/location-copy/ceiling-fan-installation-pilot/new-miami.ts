@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Picture a 1950s bedroom in New Miami with one glass dome overhead. That dome is where most of our fan jobs here begin. By Census count, half the houses in the village were standing by 1960 and nearly all are detached, so the fixture boxes are old, small and meant for a lamp, not a spinning load. Roughly three households in eight rent. Before quoting, we unscrew the dome and look, mention it if the problem is only loose screws, and name the price ahead of any work.',
+    'Picture a 1950s bedroom in New Miami with one glass dome overhead. That dome is where most of our fan jobs here begin. By Census count, half the houses in the village were standing by 1960 and nearly all are detached, so the fixture boxes are old, small and meant for a lamp, not a spinning load. Roughly three households in eight rent, so the owner often makes the call on a new fan. Before quoting, we unscrew the dome and look, mention it if the problem is only loose screws, and name the price ahead of any work.',
   commonIntro:
     'Older detached houses, many from the 1950s and 1960s, bring us most of the ceiling fan work in New Miami.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'As a tenant, can I put up a ceiling fan in New Miami?',
-      a: 'Get the owner’s okay before anything goes up; the ceiling and the circuit are theirs, so they schedule us. Ohio’s ORC 5321.04 (A)(4) means a landlord who put a fan in has to keep it safe and in good working order. We hang fans, not leases. A tenant can always change the remote battery or flip the seasonal switch.',
+      a: 'Get the owner’s okay before anything goes up, since the ceiling and the circuit are theirs and they schedule us. Ohio’s ORC 5321.04 (A)(4) means a landlord who put a fan in has to keep it safe and in good working order. We hang fans, not leases, though a tenant can always change the remote battery or flip the seasonal switch.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in New Miami',
-        body: 'A screwdriver solves a lot of fan trouble. Snug every screw where the blade irons meet the motor and where the canopy meets the ceiling plate. If the sway stays, clip the weights from the balancing packet onto one blade until it settles. A remote that ignores you has a flat battery, and a fan that won’t start may have its chain or wall switch in the off spot. When the box was never made for a fan, a new switch or circuit is involved, the ceiling is tall, or the motor hums, feels hot or dims the lights, call us. We also fit recessed lighting and lighting fixtures.',
+        body: 'A screwdriver solves a lot of fan trouble. Snug every screw where the blade irons meet the motor and where the canopy meets the ceiling plate. If the sway stays, clip the weights from the balancing packet onto one blade until it settles. The controls are the next thing to rule out: a remote that ignores you has a flat battery, and a fan that won’t start may have its chain or wall switch in the off spot. Call us when the box was never made for a fan, when a new switch or circuit is involved, when the ceiling is tall, or when the motor hums, feels hot or dims the lights. Beyond fans, we also fit recessed lighting and lighting fixtures.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in New Miami',
-        body: 'Gas furnaces heat about four homes in five in New Miami, and each one sends its warmest air straight up. Reverse the fan with the switch on its housing and run it slow. The blades lift air in the middle of the room, and the warm layer up top rolls down the walls. A drafty back room or a chilly upstairs evens out, and the furnace cycles less. On a fan-rated box, it can run that way all season.',
+        body: 'Gas furnaces heat about four homes in five in New Miami, and each one sends its warmest air straight up to the ceiling, where nobody feels it. Reverse the fan with the switch on its housing and run it slow, so the blades lift air in the middle of the room and the warm layer up top rolls down the walls. A drafty back room or a chilly upstairs evens out, and the furnace cycles less. On a fan-rated box, it can run that way all season.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Ceiling Fans',
     whyParagraph:
-      'We’re licensed electricians who open up the box and check the wire behind it first. If a rebalance fixes things, you’ll hear that. If not, the fan goes up anchored, wired and balanced to code, priced beforehand.',
+      'We’re licensed electricians who open up the box and check the wire behind it first. If a rebalance fixes your fan, you’ll hear that from us. If not, the new fan goes up anchored, wired and balanced to code, at a price set beforehand.',
     sharedFaqs: [
       {
         q: 'What will it cost me to have a ceiling fan installed in New Miami?',

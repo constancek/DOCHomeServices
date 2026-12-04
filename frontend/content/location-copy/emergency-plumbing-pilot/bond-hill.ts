@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'In Bond Hill, the urgent calls we get most often involve old drain and supply lines in prewar houses and doubles, where trouble on one side reaches the neighbors. Going by Census figures, close to half the homes here were standing by 1939, and only about half are single detached houses, the rest being two-family and small multi-unit buildings. Four in ten or so are rented. Owners, landlords and tenants all reach us. We get the water or sewage stopped, then agree on a flat rate before repairing anything.',
+    'In Bond Hill, the urgent calls we get most often involve old drain and supply lines in prewar houses and doubles, where trouble on one side reaches the neighbors. Going by Census figures, close to half the homes here were standing by 1939, and only about half are single detached houses, the rest being two-family and small multi-unit buildings. Four in ten or so are rented, so owners, landlords and tenants all reach us. On every call we get the water or sewage stopped first, then agree on a flat rate before repairing anything.',
   emergencyParagraph:
-    'Sewage welling up in a child’s bathtub, or a split line pouring into the downstairs half of a double, worsens hourly. NOAA normals put about 100 freezing nights in a typical Cincinnati year, and prewar exterior walls give pipe little shelter from them. On most calls, weekends too, a plumber gets to Bond Hill on the day you phone.',
+    'Sewage welling up in a child’s bathtub, or a split line pouring into the downstairs half of a double, worsens hourly. Winter adds burst pipes to that list, since NOAA normals put about 100 freezing nights in a typical Cincinnati year and prewar exterior walls give pipe little shelter from them. On most calls, weekends too, a plumber gets to Bond Hill on the day you phone.',
   commonIntro:
     'Prewar houses and doubles shape what goes wrong in Bond Hill, and these four emergencies lead the list.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Bond Hill',
-        body: 'Old cast-iron drains are behind many of the other emergencies in Bond Hill. When one scales up or cracks, wastewater rises at the lowest opening, often a tub or shower in the lower unit of a double, and several fixtures stop draining at once. A tank heater can also give out, leaving a house of renters or a busy family without hot water, and we repair it, replace it or install a new tank or tankless unit the same day where we can. Taps that fall to a trickle across the house point to a failing supply. Safety and working fixtures come first, and the lasting repair follows.',
+        body: 'Old cast-iron drains are behind many of the other emergencies in Bond Hill. When one scales up or cracks, wastewater rises at the lowest opening, often a tub or shower in the lower unit of a double, and several fixtures stop draining at once. A tank heater can also give out, leaving a house of renters or a busy family without hot water, and we repair it, replace it or install a new tank or tankless unit the same day where we can. When taps fall to a trickle across the house, the supply itself is failing. In each case safety and working fixtures come first, and the lasting repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Bond Hill',

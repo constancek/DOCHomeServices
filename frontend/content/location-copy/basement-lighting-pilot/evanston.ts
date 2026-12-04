@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Turning an old cellar into a room people actually sit in is the usual basement lighting job in Evanston. Census counts date seven in ten homes here to 1939 or earlier, so a lot of these basements lie beneath narrow-lot houses and two-families, with squat clearance, heavy timbers, masonry that draws in damp and wiring from another era. About four in ten households rent. We look at what runs above the ceiling and which breaker the new lights would share, then agree a price.',
+    'Turning an old cellar into a room people actually sit in is the usual basement lighting job in Evanston. Census counts date seven in ten homes here to 1939 or earlier, so a lot of these basements lie beneath narrow-lot houses and two-families, with squat clearance, heavy timbers, masonry that draws in damp and wiring from another era. About four in ten households rent. Whether you live upstairs or manage the building, we look at what runs above the ceiling and which breaker the new lights would share, then agree a price.',
   commonIntro:
     'In the pre-war houses and two-families off Montgomery Road, owners tend to mention these first.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Evanston',
-        body: 'Low ceilings crossed by heavy timbers are exactly where recessed fixtures earn their keep. They live inside the ceiling instead of under it, so the room gives up no clearance, and set into the bays between timbers they light the floor evenly without bulky trim. LED is what makes them sensible in a closed cellar, holding steady output, running cheaper than old bulbs and putting out little heat. We work out what the room will be used for, then height and layout, where each light goes, the wiring route, mounting and a last code check. When one light stops, a new bulb and the wall switch get checked first.',
+        body: 'Low ceilings crossed by heavy timbers are exactly where recessed fixtures earn their keep. They live inside the ceiling instead of under it, so the room gives up no clearance, and set into the bays between timbers they light the floor evenly without bulky trim. LED is what makes them sensible in a closed cellar, holding steady output, running cheaper than old bulbs and putting out little heat. Planning begins with what the room will be used for, then moves to height and layout, where each light goes, the wiring route and mounting, with a last code check before we finish. If one light stops later on, a new bulb and the wall switch are the first things to check.',
       },
       {
         title: 'Basement Lighting Layouts in Evanston',
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Evanston',
-        body: 'Brick or stone that draws in moisture needs fixtures built for damp spots, and GFCI protection may belong on that circuit. In houses this old, cellar lights frequently piggyback on a worn line feeding the furnace and washer too, so the panel comes open first and the lighting gets a run of its own if that line is overloaded. For city addresses, Inspection Bureau, Inc. handles the electrical permit, which we file, quoting extras ahead of time.',
+        body: 'Brick or stone that draws in moisture needs fixtures built for damp spots, and GFCI protection may belong on that circuit. In houses this old, cellar lights frequently piggyback on a worn line that also feeds the furnace and washer, so the panel comes open first, and if that line is overloaded the lighting gets a run of its own. For city addresses, Inspection Bureau, Inc. handles the electrical permit; we file it and quote any extras ahead of time.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Evanston Choose Us for Basement Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'Census figures put about seven in ten homes in West Chester as single detached houses, mostly in subdivisions from the 1970s through the 1990s, which usually keeps a charger install simple. Those panels have often filled as finished basements and new kitchens took slots. Houses from 2000 on usually have room or can use load management. Our electrician opens the panel and totals the load before anything else, tells you if the cord in the trunk covers your driving, and fixes the price before wire is pulled.',
+    'Census figures put about seven in ten homes in West Chester as single detached houses, mostly in subdivisions from the 1970s through the 1990s, which usually keeps a charger install simple, though those panels have often filled as finished basements and new kitchens took slots. Houses from 2000 on usually have room or can use load management. Whatever the age, our electrician opens the panel and totals the load before anything else, tells you if the cord in the trunk covers your driving, and fixes the price before wire is pulled.',
   commonIntro:
     'These four situations account for most charger calls we take in West Chester.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in West Chester',
-        body: 'If your week is work and back with errands in between, a charger at home fits the routine. Level 2 restores range much faster than a household outlet, so more miles go on each charge and the car spends less time parked and waiting. You plug in at night and leave with a charged battery, skipping the public charger and the wait for a free stall. Home charging is usually cheaper than public stations, and many utilities offer lower off-peak rates. Breaker, wiring and grounding sized to the charger keep it from overheating, and buyers touring subdivisions are starting to expect one.',
+        body: 'If your week is work and back with errands in between, a charger at home fits the routine. Level 2 restores range much faster than a household outlet, so more miles go back on with each charge and the car spends less time parked and waiting: you plug in at night and leave with a charged battery, skipping the public charger and the wait for a free stall. Charging at home is usually cheaper than public stations too, and many utilities offer lower off-peak rates for those overnight hours. The breaker, wiring and grounding are sized to the charger to keep it from overheating, and buyers touring subdivisions are starting to expect one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in West Chester',
-        body: 'Working from home in West Chester and running a short loop of errands may never justify more than Level 1. That’s the trunk cord, plugged into a regular 120-volt receptacle near where you park, and it’s slow, but light use is fine with slow, so we’d tell you that instead of selling hardware. Two-EV households and I-75 commuters do better with Level 2, fed from a 240-volt breaker dedicated to it. Find out first whether that receptacle shares a breaker, and never route the cord through an extension cord or a receptacle that’s old, loose or warm. Cars kept at the curb usually rule out a home charger.',
+        body: 'Working from home in West Chester and running a short loop of errands may never justify more than Level 1. That’s the trunk cord, plugged into a regular 120-volt receptacle near where you park, and it’s slow, but light use is fine with slow, so we’d tell you that instead of selling hardware. Two-EV households and I-75 commuters do better with Level 2, fed from a 240-volt breaker dedicated to it. If you stay on Level 1, find out first whether that receptacle shares a breaker, and never route the cord through an extension cord or a receptacle that’s old, loose or warm. Parking matters too, since cars kept at the curb usually rule out a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in West Chester',
-        body: 'Totaling what the house already draws, on paper, decides the job more than its age does. Headroom gets the charger a circuit nobody shares, typically on a 40 to 60 amp breaker depending on the unit. Without it, you compare a load-management box that dials the charger down when the dryer and air conditioner run against more panel or service capacity. We file the permit and book the inspection, so you have nothing to submit.',
+        body: 'In West Chester, totaling on paper what the house already draws decides the job more than the age of the house does. If there’s headroom, the charger gets a circuit nobody shares, typically on a 40 to 60 amp breaker depending on the unit. Without it, you compare two routes: a load-management box that dials the charger down when the dryer and air conditioner run, or more panel or service capacity. Either way we file the permit and book the inspection, so you have nothing to submit.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'How long should I expect a charger install to take in West Chester?',
-        a: 'Plan on several hours for most installs, with the charger tested and running before we leave. A panel upgrade adds time, and you get that schedule before we start. Load management usually adds far less time than a full service change.',
+        a: 'Plan on several hours for most installs, with the charger tested and running before we leave. A panel upgrade adds time, and you get that schedule before we start. Where the panel is tight, load management is often the quicker route, since it usually adds far less time than a full service change.',
       },
       {
         q: 'Is a Level 2 charger a do-it-yourself job in West Chester?',

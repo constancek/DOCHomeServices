@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'For a sewer problem in North Bend, age and slope both matter. The village rises from the Ohio River into hillsides, and earth on a grade can creep far enough to crack or offset a lateral. Census figures give a median build year of 1991, so plenty of pipe is plastic, which tends to fail at a sag or a slipped coupling. Close to three homes in ten predate 1940 and may still have clay or iron. You watch the recording and okay a written flat price before excavation.',
+    'For a sewer problem in North Bend, age and slope both matter. The village rises from the Ohio River into hillsides, and earth on a grade can creep far enough to crack or offset a lateral. Census figures give a median build year of 1991, so plenty of pipe is plastic, which tends to fail at a sag or a slipped coupling, while the close to three homes in ten that predate 1940 may still have clay or iron. Whatever the pipe, you watch the recording and okay a written flat price before excavation.',
   emergencyParagraph:
     'Sewage on the basement floor from a burst lateral threatens infants, young kids and people with compromised immunity before anyone else, so keep them off that floor and stop using sinks, tubs and toilets. In North Bend, a plumber reaches most sewer calls the same day, weekends among them.',
   commonIntro:
@@ -37,7 +37,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in North Bend',
-        body: 'Owners of the older houses in North Bend should schedule a recorded inspection every couple of years and again after a repeat backup. Buyers benefit from one too. Clay typically serves 50 to 60 years and cast iron 50 to 75 years, with PVC outlasting both. Cleanouts in between remove grease, soap and sediment so the lateral keeps draining freely.',
+        body: 'Owners of the older houses in North Bend should schedule a recorded inspection every couple of years and again after a repeat backup, and buyers benefit from one too. The timing matters because pipe wears out: clay typically serves 50 to 60 years and cast iron 50 to 75 years, with PVC outlasting both. Between inspections, cleanouts remove grease, soap and sediment so the lateral keeps draining freely.',
       },
     ],
     whyTitle: 'Why Owners in North Bend Choose Us for Sewer Repair',

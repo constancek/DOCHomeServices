@@ -29,7 +29,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Monroe, and When a Repair Will Do',
-        body: 'A newer house doesn’t guarantee a newer AC, and an older house doesn’t mean a dead one, so we look at the unit. If one part failed on an otherwise sound system, the capacitor, the fan motor, the contactor or a fitting that’s leaking a little, it gets repaired, and we say that’s all it needs. A failed compressor, a leaking coil, breakdown after breakdown, parts out of production, or an upstairs that stays hot through repairs make replacement the better spend. Swapping it in spring beats losing it in July. You see both prices before choosing.',
+        body: 'A newer house doesn’t guarantee a newer AC, and an older house doesn’t mean a dead one, so we look at the unit itself. If one part failed on an otherwise sound system, the capacitor, the fan motor, the contactor or a fitting that’s leaking a little, it gets repaired, and we say that’s all it needs. A failed compressor, a leaking coil, breakdown after breakdown, parts out of production, or an upstairs that stays hot through repairs make replacement the better spend. When it does come to replacement, timing helps, because swapping it in spring beats losing it in July. You see both prices before choosing.',
       },
       {
         title: 'Choosing the Right New AC in Monroe',
@@ -50,7 +50,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'When is it better to replace than repair an AC in Monroe?',
-        a: 'Once the compressor or coil has failed, breakdowns keep coming, or the parts are out of production. If a newer unit lost one part, repair it. We price both so you can compare them on the spot and choose without pressure.',
+        a: 'Replace it once the compressor or coil has failed, breakdowns keep coming, or the parts are out of production. If a newer unit lost one part, repair it. We price both so you can compare them on the spot and choose without pressure.',
       },
       {
         q: 'Can you put in a new AC the same day in Monroe?',

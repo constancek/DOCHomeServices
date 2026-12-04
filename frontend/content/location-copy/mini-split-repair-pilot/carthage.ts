@@ -4,7 +4,7 @@ export const carthage: LocationServiceCopy = {
   localParagraph:
     'Carthage is mostly old houses. Census figures show 68.5% were built in 1939 or earlier, and gas heat is the norm, so cooling came along decades later. A mini-split here usually sits high on the wall of an upstairs bedroom or attic room that no duct reaches, with its copper run down the outside of the house to a small yard or the edge of a driveway. Many homes are rented, and those calls come from the owner. You hear what failed and what it costs before we fix anything.',
   emergencyParagraph:
-    'Count on about 21 days a year of 90F or worse, by National Weather Service records, and upstairs in a house this old a dead mini-split lets the heat pile up. Infants, grandparents and anyone ill feel that first. If you smell burning near the head, the breaker goes off. Most calls get a technician that same day, weekends too.',
+    'Count on about 21 days a year of 90F or worse, by National Weather Service records, and upstairs in a house this old a dead mini-split lets the heat pile up until infants, grandparents and anyone ill start to feel it. If you smell burning near the indoor head, switch its breaker off and leave it that way. Most calls get a technician that same day, weekends too.',
   commonIntro:
     'Most mini-splits in Carthage were added to cool the upstairs of an older house. These four problems come up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'None of these checks needs a screwdriver. Swap the remote’s batteries and make the display show cooling rather than the fan, which only stirs air. Make sure no one has tripped the breaker or pulled the disconnect at the condenser by the driveway. Unclip the front of the head, wash its screens in the sink, dry them and slide them back. Rake leaves away from the outdoor coil. After a power cut, wait with the breaker off for a while, then turn it on. A cool room again means no visit. Drips, frosted lines, a code light that stays on, or air that stays room-warm means call us.',
+        body: 'None of these checks needs a screwdriver. Swap the remote’s batteries and make the display show cooling rather than the fan, which only stirs air, then make sure no one has tripped the breaker or pulled the disconnect at the condenser by the driveway. Unclip the front of the head, wash its screens in the sink, dry them and slide them back, and rake leaves away from the outdoor coil. After a power cut, wait with the breaker off for a while before turning it on. If the room cools again, no visit is needed. Drips, frosted lines, a code light that stays on, or air that stays room-warm means call us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Carthage',
@@ -42,11 +42,11 @@ export const carthage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a mini-split repair in Carthage?',
-        a: 'Not until the fault is found. We read the code, pin down the cause, then the part and the climb up to the head or out to the condenser set a single flat rate. You okay it first, and Saturdays cost nothing extra.',
+        a: 'We can’t name a figure until the fault is found. We read the code and pin down the cause, and then the part and the climb up to the head or out to the condenser set a single flat rate. You okay it first, and Saturdays cost nothing extra.',
       },
       {
         q: 'When does replacing a mini-split make more sense than repairing it?',
-        a: 'When the compressor is gone, the coil leaks, the part is discontinued, or calls keep coming. One bad sensor or motor on a unit that otherwise runs well is a repair. Look for the install date on the condenser’s sticker, and we’ll quote both ways.',
+        a: 'Replacement makes more sense when the compressor is gone, the coil leaks, the part is discontinued, or the service calls keep coming. One bad sensor or motor on a unit that otherwise runs well is a repair. The install date on the condenser’s sticker shows how much life the system has already had, and we’ll quote both ways so you can weigh them side by side.',
       },
       {
         q: 'What makes a mini-split leak water or blow warm air?',

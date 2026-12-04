@@ -27,15 +27,15 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Covington',
-        body: 'A detached garage in Covington sits through winter with nothing to warm it. NOAA’s January normal low at CVG is about 23°F, and below their rating some LED fixtures flutter or never light. We hang cold-rated LED shop-style and ceiling fixtures, with utility lights at the bench, around 4000K for a clean white with no blue edge. They give more light per unit of electricity, stay cool and outlast old bulbs, which matters when the garage is a walk down the alley. The job runs from how you use it through layout, the existing line, placement, mounting and a test.',
+        body: 'A detached garage in Covington sits through winter with nothing to warm it. NOAA’s January normal low at CVG is about 23°F, and below their rating some LED fixtures flutter or never light. We hang cold-rated LED shop-style and ceiling fixtures, with utility lights at the bench, around 4000K for a clean white with no blue edge. They give more light per unit of electricity, stay cool and outlast old bulbs, which matters when the garage is a walk down the alley. Each job runs in the same order, from how you use the space through layout, a check of the existing line, placement, mounting and a final test.',
       },
       {
         title: 'Garage Lighting Layouts in Covington',
-        body: 'An old garage behind the house usually has one bulb hung over the middle, so whatever you’re doing happens in your shadow. Several fixtures across the ceiling fix that, with light over the car, the bench and the shelves. Garages in Covington get used for parking off a narrow alley, tool storage and small shops, and the layout follows. In a tight garage, fixtures sit where a car door or an open hatch won’t hit them. Lighting the floor and the side door shows the cords, tools and the threshold people trip on. Most installs take a few hours.',
+        body: 'An old garage behind the house usually has one bulb hung over the middle, so whatever you’re doing happens in your shadow. Several fixtures across the ceiling fix that, with light over the car, the bench and the shelves. Garages in Covington get used for parking off a narrow alley, tool storage and small shops, and the layout follows that use. In a tight garage, fixtures sit where a car door or an open hatch won’t hit them, and lighting the floor and the side door shows the cords, tools and the threshold people trip on. Most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Covington',
-        body: 'A weatherproof fixture above the garage door and a sensor light on the alley side light the alley, the drive and the path to the back door at night. One old line feeding the house and a garage full of tools may be overloaded, so we run a new circuit and set out the cost first, with tool outlets fitted on that trip to save a return visit and permit. We pull the permit where one is needed.',
+        body: 'A weatherproof fixture above the garage door and a sensor light on the alley side light the alley, the drive and the path to the back door at night. Power is the other question in Covington, because one old line feeding the house and a garage full of tools may be overloaded. In that case we run a new circuit and set out the cost first, fitting tool outlets on the same trip to save a return visit and permit, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Garage Lighting',

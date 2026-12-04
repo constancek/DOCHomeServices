@@ -4,13 +4,13 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'A single house in Ross, left without power once the road has its lights back, nearly always has storm damage somewhere between its weatherhead and its breakers, and those parts belong to the homeowner. By Census figures the median home here dates from 1972, and roughly eight in ten are single detached houses. Fewer have an original roof mast than older towns do, yet branches still come down across service wires, and lightning nearby still cooks furnace and heat pump boards. Photos and an agreed price come before any work.',
   emergencyParagraph:
-    'Lose power in Ross after a storm and the oil or gas furnace, the heat pump or AC all stop, and so does the sump pump, with rain still drumming on the roof. Report any wire on the ground to 911, then to your utility. Everyone rings next morning, yet most still see an electrician that day, weekends too.',
+    'Lose power in Ross after a storm and the oil or gas furnace, the heat pump or AC all stop, and so does the sump pump, with rain still drumming on the roof. If a wire is down on the ground, report it to 911, then to your utility. The phones get busy the next morning because everyone calls at once, yet most people still see an electrician that day, weekends too.',
   commonIntro:
     'Most homes here are detached houses from the 1960s and 1970s, and storm damage to them in Ross tends to take these forms:',
   localFaqs: [
     {
       q: 'After a storm repair in Ross, which power company turns the house back on?',
-      a: 'It varies by address. Butler Rural Electric Cooperative serves members across the township, while Duke Energy Ohio covers other parts of the area. Whichever serves you restores its own lines and re-energises the house once our repair has been finished and inspected, and we deal with them directly.',
+      a: 'It varies by address. Butler Rural Electric Cooperative serves members across the township, while Duke Energy Ohio covers other parts of the area. Whichever one serves you restores its own lines and re-energizes the house once our repair has been finished and inspected, and we deal with them directly so you aren’t relaying messages between us.',
     },
     {
       q: 'Half the house in Ross is dark after the storm. Should I keep resetting the breaker?',
@@ -37,7 +37,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Ross',
-        body: 'Fuel oil and electricity each heat a good share of homes in Ross, and when lightning lands near the line, the boards that run both kinds of system are exposed. A spike rides every plugged-in cord into furnace controls, heat pump inverters, ranges and televisions. The least expensive protection we install is a whole-home surge protector mounted at the panel, and it fits neatly into the visit when your service is rebuilt.',
+        body: 'Fuel oil and electricity each heat a good share of homes in Ross, and when lightning lands near the line, the boards that run both kinds of system are exposed. A spike rides every plugged-in cord into furnace controls, heat pump inverters, ranges and televisions. The least expensive protection we install is a whole-home surge protector mounted at the panel, which stops that spike before it spreads through the house, and it fits neatly into the visit when your service is rebuilt.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Call Us After a Storm',
@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'What will the insurance company ask for after storm damage in Ross?',
-        a: 'Adjusters usually ask for clear photos taken before anything is repaired and an invoice broken out item by item. Damage on your side of the meter is a claim on your own homeowner’s policy, separate from the utility. We take the photos as we pull into the driveway, and financing is open to qualifying homeowners.',
+        a: 'Adjusters usually ask for clear photos taken before anything is repaired and an invoice broken out item by item. Damage on your side of the meter is a claim on your own homeowner’s policy, separate from the utility. We take the photos as we pull into the driveway, so they exist before any repair starts. Financing is also open to qualifying homeowners.',
       },
       {
         q: 'How soon after a storm can you get out to Ross?',

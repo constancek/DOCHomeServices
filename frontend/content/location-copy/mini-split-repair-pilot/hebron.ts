@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'Hebron is a newer place, with a median house from 2002 and more than four homes in five built in 1990 or later, going by Census figures. Nearly every one is a detached house in a subdivision. So the mini-splits we get called to tend to hang in rooms the builder’s ductwork never kept up with, like a bonus room above the garage, a basement someone finished later or a sunroom. You get the diagnosis and one fixed price before any wrench turns.',
   emergencyParagraph:
-    'At CVG, about 3 miles from Hebron, the National Weather Service puts the July normal high at 86F. A room over a garage gets hotter once the head stops, and newborns, grandparents and anyone with asthma suffer first. Water dripping below or a scorched smell means flip the breaker off. We usually come the same day, weekends too.',
+    'At CVG, about 3 miles from Hebron, the National Weather Service puts the July normal high at 86F, and a room over a garage gets hotter than that once the head stops. Newborns, grandparents and anyone with asthma suffer first in that heat. If you see water dripping below the head or smell something scorched, flip the breaker off and leave it off. We usually come the same day, weekends too.',
   commonIntro:
     'In Hebron, ductless calls come mostly from rooms added on or over the garage in 1990s and 2000s houses. These come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Swap tired batteries in the remote and choose cool, heat or dry, because fan won’t ask the system to do anything. Look at the breaker panel, then the safety switch mounted near the condenser. Lift the head’s cover, ease out the filter screens, run them under the faucet and let them dry. Kick mulch, leaves or snow away from the condenser. After an outage, cut its breaker, wait a bit and turn it back on. If the room settles back, call off the visit. Water at the head, frost along the copper, a code that repeats or a rattle is our job, priced first and tested after.',
+        body: 'A few checks come before any booking. Swap tired batteries in the remote and choose cool, heat or dry, because fan won’t ask the system to do anything. Look at the breaker panel, then the safety switch mounted near the condenser. Lift the head’s cover, ease out the filter screens, run them under the faucet and let them dry, then kick mulch, leaves or snow away from the condenser. After an outage, cut its breaker, wait a bit and turn it back on. If the room settles back, call off the visit. Water at the head, frost along the copper, a code that repeats or a rattle is our job, priced first and tested after.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Hebron',

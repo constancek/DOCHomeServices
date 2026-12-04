@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Around the lake in Landen, houses are mostly too young for rusted steel, so replumbing here tends to follow repeated drips at fittings or an outdated material like polybutylene. Census figures put the median house at 1985, and nearly seven in ten went up between 1980 and 1999 in this Deerfield Township community. Most dwellings are single detached and owner-occupied, along with attached townhomes sharing a wall. We trace each run we can reach, explain what is failing and why, then you sign a written figure before work.',
+    'Around the lake in Landen, houses are mostly too young for rusted steel, so replumbing here tends to follow repeated drips at fittings or an outdated material like polybutylene. Census figures put the median house at 1985, and nearly seven in ten went up between 1980 and 1999 in this Deerfield Township community. Most dwellings are single detached and owner-occupied, along with attached townhomes sharing a wall. In either kind of home, we trace each run we can reach and explain what is failing and why, and then you sign a written figure before any work begins.',
   commonIntro:
     'Among the subdivisions and townhomes of this planned Warren County community, supply plumbing in Landen usually signals trouble in one of these ways.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Landen',
-        body: 'Staying home the whole time is no problem. Crews work room by room, keep faucets running through most of each day and cut supply briefly only while each fresh branch is connected. The job runs a few days to a week depending on home size. We update you as each stage wraps up, pull the permit where code requires one and leave every work area swept.',
+        body: 'Staying home the whole time is no problem, because crews work room by room, keep faucets running through most of each day and cut supply briefly only while each fresh branch is connected. Depending on home size, the job runs a few days to a week, and we update you as each stage wraps up. We also pull the permit where code requires one and leave every work area swept.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'How do you price replumbing a house in Landen?',
-        a: 'Square footage, how many sinks, tubs and appliances draw water, and copper versus PEX decide it. After a walkthrough, we provide a written estimate, and nothing starts until you approve. No phone quotes. Financing is available.',
+        a: 'Square footage, how many sinks, tubs and appliances draw water, and copper versus PEX decide the price. We don’t quote by phone. After a walkthrough, we provide a written estimate, nothing starts until you approve it, and financing is available for the job.',
       },
     ],
   },

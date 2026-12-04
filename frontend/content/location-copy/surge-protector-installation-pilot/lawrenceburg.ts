@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg has more new construction than its riverfront downtown lets on. Half its housing went up after 1983, a third of it since 2000, and over a third of homes sit in apartment buildings, Census figures show. Those newer places usually run on electric heat, central air and appliances steered by circuit boards, the exact things a surge cooks. The older houses may have a tight panel. Either way, our electrician reads the panel first, says so when strips will do, and quotes before touching anything.',
+    'Lawrenceburg has more new construction than its riverfront downtown lets on. Half its housing went up after 1983, a third of it since 2000, and over a third of homes sit in apartment buildings, Census figures show. Those newer places usually run on electric heat, central air and appliances steered by circuit boards, the exact things a surge cooks. The older houses bring a different concern, a panel that may be tight on space. Either way, our electrician reads the panel first, says so when strips will do, and quotes before touching anything.',
   commonIntro:
     'Owners and renters in Lawrenceburg tend to bring up one of these four.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Lawrenceburg',
-        body: 'Apartment renters, and anyone whose concern ends at a TV and a laptop, generally need nothing more than solid strips, and that’s what we’ll recommend. Protection at the panel suits a house or townhome where electric heat, cooling, smart appliances and a busy home network all share one service, with strips still guarding the delicate pieces. If lights flicker or breakers trip often, the problem may be wiring or the panel itself, and our electrician checks that before any protector is quoted. A strip that has eaten one large surge may be finished, even if its outlets still work.',
+        body: 'Apartment renters, and anyone whose concern ends at a TV and a laptop, generally need nothing more than solid strips, and that’s what we’ll recommend. Protection at the panel suits a house or townhome where electric heat, cooling, smart appliances and a busy home network all share one service, with strips still guarding the delicate pieces. If lights flicker or breakers trip often, the problem may be wiring or the panel itself, and our electrician checks that before any protector is quoted. Whatever the setup, take a look at the strips you already rely on, because one that has eaten a single large surge may be finished even if its outlets still work.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Lawrenceburg',
-        body: 'There has to be a free slot in the right part of the panel for the protector. A crowded or failing panel gets addressed first, through a replacement if that’s the honest answer, and you decide. Our electricians follow code and the maker’s instructions. Because the office that handles the permit can vary by address, we pull it ourselves and schedule the inspection where one applies.',
+        body: 'The protector needs a free slot in the right part of the panel. If the panel is crowded or failing, that gets addressed first, through a replacement if that’s the honest answer, and the decision is yours. Our electricians follow code and the maker’s instructions, and because the office that handles the permit can vary by address, we pull it ourselves and schedule the inspection where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Surge Protection',

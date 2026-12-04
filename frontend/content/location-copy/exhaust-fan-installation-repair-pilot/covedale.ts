@@ -8,7 +8,7 @@ export const covedale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you add an exhaust fan to a basement bathroom in Covedale?',
-      a: 'Yes. A basement bathroom tends to hold moisture longer than the rest of the house. We pick a fan sized to the room, run the duct along the joists to an outside wall above ground level and wire it to code. We look at the route and give you a flat price before starting.',
+      a: 'Yes. A basement bathroom tends to hold moisture longer than the rest of the house, so a fan there earns its keep. We pick a fan sized to the room, run the duct along the joists to an outside wall above ground level and wire it to code. Before starting, we look at the route and give you a flat price.',
     },
     {
       q: 'My house in Covedale is from the 1950s. Is the original fan worth keeping?',

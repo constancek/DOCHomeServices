@@ -12,7 +12,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'Will my townhouse association need to approve holiday lights in Burlington?',
-      a: 'Usually, because clips go on roof edges and gutters the association may maintain. Ask them first, and we will design inside whatever they allow. Apartment residents should speak to management. The takedown date is fixed on the same day the install is booked.',
+      a: 'Usually, because clips go on roof edges and gutters the association may maintain. Ask them first, and we will design inside whatever they allow; apartment residents should check with management the same way. Once you have the go-ahead and book the install, the takedown date gets fixed that same day, so everyone knows when the lights come down.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Burlington',
-        body: 'Steep peaks in cold weather are the riskiest part of the season, and that is the work we take off your family. It starts with a visit, then a drawn layout and a flat price for your approval, then the crew installs. Even with several peaks, most homes are done in a single day. Attachments are chosen to hold through wind and snow until we return for the takedown. Once the shingles ice over, roof work stops, and the first freeze around here normally comes near October 25, so an early booking is the safer bet. Our calendar fills from November.',
+        body: 'Steep peaks in cold weather are the riskiest part of the season, and that is the work we take off your family. It starts with a visit, then a drawn layout and a flat price for your approval, then the crew installs, and even with several peaks, most homes are done in a single day. Attachments are chosen to hold through wind and snow until we return for the takedown. Timing matters, because roof work stops once the shingles ice over and the first freeze around here normally comes near October 25, so an early booking is the safer bet, especially since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Burlington',
-        body: 'A big display can ask more of one exterior circuit than it should give, so the load is divided between circuits and every outside run sits behind GFCI. Connectors are weather-rated for snow and ice. If a section blinks out, push the GFCI reset and look at the breaker first. We take care of repairs through the season, and the takedown is scheduled at the moment the install is booked.',
+        body: 'A big display can ask more of one exterior circuit than it should give, so the load is divided between circuits and every outside run sits behind GFCI, with connectors weather-rated for snow and ice. If a section blinks out, push the GFCI reset and look at the breaker first, and if that doesn’t bring it back, we take care of repairs through the season. The takedown is scheduled at the moment the install is booked.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Holiday Lighting',

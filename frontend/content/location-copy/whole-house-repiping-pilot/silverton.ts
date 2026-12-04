@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton is a village of mid-century houses and fourplexes, and a repipe usually means retiring galvanized steel that has rusted narrow. Census figures put the median home at 1959, with roughly four in ten from the 1940s and 1950s. Close to six homes in ten are rented and about a quarter are in three- and four-unit buildings, so this page speaks to owners and landlords, and tenants should tell management about leaks. We survey every line, and the owner signs off on a written estimate.',
+    'Silverton is a village of mid-century houses and fourplexes, and a repipe usually means retiring galvanized steel that has rusted narrow. Census figures put the median home at 1959, with roughly four in ten from the 1940s and 1950s. Ownership shapes how the work gets booked: close to six homes in ten are rented and about a quarter are in three- and four-unit buildings, so this page speaks to owners and landlords, and tenants should tell management about leaks. We survey every line before quoting, and the owner signs off on a written estimate.',
   commonIntro:
     'In Silverton, mid-century houses and fourplexes give these warnings most often before a repipe.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Silverton',
-        body: 'Every fourplex and house in Silverton gets the same start, a survey of the full supply system unit by unit. If a single branch has gone bad and its neighbors are healthy, that branch is what we fix, and we explain the reasoning to the owner. When leaks keep popping up, corrosion has eaten deep or the building is galvanized from the meter onward, repiping the lot is the better long-term value. Vacant apartments, a kitchen redo or an addition open the walls and make it the moment to act. A written estimate comes before any work, and we pull the permit where code requires one.',
+        body: 'Every fourplex and house in Silverton gets the same start, a survey of the full supply system unit by unit. If a single branch has gone bad and its neighbors are healthy, that branch is what we fix, and we explain the reasoning to the owner. When leaks keep popping up, corrosion has eaten deep or the building is galvanized from the meter onward, repiping the lot is the better long-term value. Timing can tip the decision as well, since vacant apartments, a kitchen redo or an addition open the walls and make it the moment to act. A written estimate comes before any work, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Silverton',

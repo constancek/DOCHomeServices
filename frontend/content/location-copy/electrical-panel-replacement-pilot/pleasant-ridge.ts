@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Census figures put more than half the homes in Pleasant Ridge at 1939 or earlier and one in five in the next twenty years. Gas heats most, so panel strain comes from central air, electric dryers and ranges, and chargers. A pre-war house may still hide a fuse box in the basement. Postwar ones often have a modest panel with every slot spoken for. We inspect the panel, breakers, service wires and meter base first. Some need one breaker. Replacement is priced in writing first.',
+    'Census figures put more than half the homes in Pleasant Ridge at 1939 or earlier and one in five in the next twenty years. Gas heats most, so panel strain comes from central air, electric dryers and ranges, and chargers. A pre-war house may still hide a fuse box in the basement, while postwar ones often have a modest panel with every slot spoken for. We inspect the panel, breakers, service wires and meter base first, because some need only one breaker. When replacement is the answer, it is priced in writing first.',
   emergencyParagraph:
-    'Ring us that day if the panel smells burnt, sizzles, shows sparks or soot, or feels hot, or a breaker drops out each time you push it back. Keep away from a damp panel. Use a breaker only with dry hands on a cool box. If smoke appears, leave and dial 911. Same day on most calls, weekends included.',
+    'Ring us that day if the panel smells burnt, sizzles, shows sparks or soot, or feels hot, or if a breaker drops out each time you push it back. Keep away from a damp panel, and touch a breaker only with dry hands on a cool box. If smoke appears, leave and dial 911. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'Across the pre-war singles, two-family houses and postwar homes of Pleasant Ridge, these are the panel complaints that reach us:',
   localFaqs: [
@@ -29,28 +29,28 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Pleasant Ridge',
-        body: 'Most owners here want to add something. It might be central air in a house that never had it, an electric range, a charger in the driveway, a hot tub, or a heat pump to back up the gas furnace. A new panel gives each one a proper circuit, and the rest of the house keeps its power. Breakers retire any old fuses. Every circuit gets marked on the door. When a house here sells, the buyer’s home inspector photographs the panel for the report, and a new one keeps that page simple.',
+        body: 'Most owners here want to add something: central air in a house that never had it, an electric range, a charger in the driveway, a hot tub, or a heat pump to back up the gas furnace. A new panel gives each of those a proper circuit while the rest of the house keeps its power, and its breakers retire any old fuses still in service. We mark every circuit on the door, which pays off later as well. When a house here sells, the buyer’s home inspector photographs the panel for the report, and a new, labeled one keeps that page simple.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Pleasant Ridge',
-        body: 'Plenty of century-old houses on this ridge run fine on a panel that’s only a few decades old, so we look before we judge. If the trouble is one worn breaker, a cooked terminal or a lone bad circuit, the fix happens in the box you have. Fuses, a box with zero room for the circuits on your list, scorched or melted parts, or a discontinued model with no parts push us toward a new one. Two written prices, your call. Beforehand, try the tripped handle once, and press reset on any GFCI by a sink or an outside door.',
+        body: 'Plenty of century-old houses on this ridge run fine on a panel that’s only a few decades old, so we look before we judge. If the trouble is one worn breaker, a cooked terminal or a lone bad circuit, the fix happens in the box you have. Fuses, a box with zero room for the circuits on your list, scorched or melted parts, or a discontinued model with no parts push us toward a new one. Either way you get two written prices, and the call is yours. Before you book, try the tripped handle once, and press reset on any GFCI by a sink or an outside door.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Pleasant Ridge',
-        body: 'We add up the loads you run now, then the ones you’ve mentioned, maybe a driveway charger, a heat pump or a finished attic, and size from that sum, never from the old box’s rating. An aging meter base or service drop can widen the job. Duke Energy Ohio owns that equipment and pulls and restores power for the swap. We pull the permit and stay for the final inspection.',
+        body: 'We add up the loads you run now, then the ones you’ve mentioned, maybe a driveway charger, a heat pump or a finished attic, and size from that sum, never from the old box’s rating. The job can widen past the panel if the meter base or service drop is aging, and because Duke Energy Ohio owns that equipment, it pulls and restores power for the swap. On our side, we pull the permit and stay for the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We replace panels in houses and doubles along and off Montgomery Road and Ridge Avenue. Licensed, insured electricians, background checks on everyone, and a flat price you okay before we start.',
+      'We replace panels in houses and doubles along and off Montgomery Road and Ridge Avenue. Every job gets licensed, insured electricians who have all passed background checks, and a flat price you okay before we start.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a new panel in Pleasant Ridge?',
-        a: 'You’ll get one flat number once we’ve opened the panel. Behind it sit the panel, the size of service the house now calls for, any meter base change and the permit. In a two-family, each side is priced separately. You approve before work starts, with no overtime charges on weekends.',
+        a: 'You’ll get one flat number once we’ve opened the panel. That number covers the panel, the size of service the house now calls for, any meter base change and the permit, and in a two-family, each side is priced separately. You approve before work starts, with no overtime charges on weekends.',
       },
       {
         q: 'When is it time to replace a panel in Pleasant Ridge?',
-        a: 'It’s time when the same breaker keeps tripping, lights pulse as the compressor starts, you catch a burnt smell, fuses still guard the circuits, or the furnace and AC seem short on power. Here, it’s often central air bolted onto a pre-war house that pushes things over. The check confirms it.',
+        a: 'It’s time when the same breaker keeps tripping, lights pulse as the compressor starts, you catch a burnt smell, fuses still guard the circuits, or the furnace and AC seem short on power. In Pleasant Ridge, what most often pushes a panel over is central air bolted onto a pre-war house. A check of the panel confirms whether that is what’s happening in yours.',
       },
       {
         q: 'Is a panel swap safe for a homeowner in Pleasant Ridge to try?',

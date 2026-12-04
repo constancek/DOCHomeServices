@@ -40,7 +40,7 @@ export const northBend: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Ceiling Fans',
     whyParagraph:
-      'No fan in North Bend gets hung on a box our licensed electrician hasn’t opened and traced. If balancing will do, we say so. If not, the fan is anchored, wired and balanced to code for the agreed price.',
+      'No fan in North Bend gets hung on a box our licensed electrician hasn’t opened and traced, because the box decides whether the fan stays steady. If balancing will do, we say so. If not, the fan is anchored, wired and balanced to code for the agreed price.',
     sharedFaqs: [
       {
         q: 'What does a new ceiling fan cost to install in North Bend?',

@@ -10,7 +10,7 @@ export const hartwell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Hartwell is still dark after the storm. Can I book the repair myself?',
-      a: 'The owner has to. Under ORC 5321.04, Ohio puts wiring a landlord supplied in the landlord’s hands to keep safe and working. We repair storm damage and stay out of tenancy matters. Send a dated message to your landlord with pictures of the meter or mast, and in a managed building, go through the office.',
+      a: 'The owner has to, because under ORC 5321.04, Ohio puts wiring a landlord supplied in the landlord’s hands to keep safe and working. What helps most from your side is a dated message to your landlord with pictures of the meter or mast, and in a managed building, that goes through the office. We repair storm damage and stay out of tenancy matters.',
     },
     {
       q: 'We own an older two-family in Hartwell. Will a storm repair turn into a bigger job?',
@@ -33,7 +33,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Hartwell',
-        body: 'A wire down on the pavement or in the yard should be presumed energised. Stay back, shepherd youngsters and pets indoors, and leave branches tangled in it untouched. Ring 911 first, then Duke, since it isn’t an electrician’s job to start with. Whoever runs a portable generator, tenant or landlord, should set it outdoors, well off from the building’s openings, and cord each appliance to it. Tied into a socket or the breaker panel with no transfer switch, it sends power out along the line and can kill a lineworker. A main breaker that trips again stays off. Phone in the damage before the cleanup.',
+        body: 'A wire down on the pavement or in the yard should be presumed energized, so stay back, shepherd youngsters and pets indoors, and leave branches tangled in it untouched. Ring 911 first, then Duke, since a downed line isn’t an electrician’s job to start with. Whoever runs a portable generator, tenant or landlord, should set it outdoors, well off from the building’s openings, and cord each appliance to it, because a generator tied into a socket or the breaker panel with no transfer switch sends power out along the line and can kill a lineworker. A main breaker that trips again stays off, and you should phone in the damage before the cleanup starts.',
       },
       {
         title: 'Surge Damage After a Storm in Hartwell',
@@ -46,11 +46,11 @@ export const hartwell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is our building in Hartwell still dark when the street has power?',
-        a: 'Duke looks after equipment up to the meter, restores it, and moves on to the next street. Energising a meter enclosure ripped from the wall or a mast bent backwards would be dangerous, so the building waits for our licensed repair and the inspector’s approval before Duke returns.',
+        a: 'Duke looks after equipment up to the meter, restores it, and moves on to the next street. Energizing a meter enclosure ripped from the wall or a mast bent backwards would be dangerous, so a building with that kind of damage stays dark even after the street comes back. It waits for our licensed repair and the inspector’s approval before Duke returns.',
       },
       {
         q: 'What does an insurer need after storm damage to a property in Hartwell?',
-        a: 'An adjuster will want to see the damage in photographs and the work in an itemised invoice. Damage to an owner’s mast, meter box or panel goes to the owner’s insurer, with the utility left out. Our pictures are taken first, and the invoice names every component. Financing is available for qualifying homeowners.',
+        a: 'An adjuster will want photographs of the damage and an itemized invoice for the work. Damage to an owner’s mast, meter box or panel goes to the owner’s insurer, with the utility left out, so we take our pictures first and name every component on the invoice. Financing is available for qualifying homeowners.',
       },
       {
         q: 'How soon can you repair storm damage in Hartwell?',

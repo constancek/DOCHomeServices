@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Linwood',
-        body: 'With the wiring mapped, we think about each room’s daily use. Cooking surfaces get their own focused light, since a ceiling globe throws shade wherever you stand. Front rooms gain depth from a soft general source paired with accents on a mantel, a window wall or built-in shelving. Tight halls and steep stairs get light at each end. Bedrooms and baths receive fittings in keeping with an older house. The cellar gets broad, shadow-free coverage for washing and storage. Each half of a double gets a plan of its own. When something goes dark, swap the bulb and check the panel before anything more.',
+        body: 'With the wiring mapped, we think about how each room gets used day to day. Cooking surfaces get their own focused light, since a ceiling globe throws shade wherever you stand at the counter. Front rooms gain depth from a soft general source paired with accents on a mantel, a window wall or built-in shelving. Tight halls and steep stairs get light at each end, so nobody climbs into a shadow. Bedrooms and baths receive fittings in keeping with an older house, and the cellar gets broad, shadow-free coverage for washing and storage. In a double, each half gets a plan of its own, because each household uses its rooms differently. Afterward, if something goes dark, swap the bulb and check the panel before anything more.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Linwood',
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Can modern light fittings go into a pre-war house in Linwood?',
-        a: 'Usually, once its wiring is squared away. An aged ceiling box may lack any bond, and an aged switch leg may have no neutral, stalling app switches. Both have answers. Get a box opened before you shop, and the plan will suit what the walls really contain.',
+        a: 'Usually, once the wiring is squared away. An aged ceiling box may lack any bond, and an aged switch leg may have no neutral, which stalls app switches that need one to stay powered. Both problems have answers, but they change what you can buy, so in Linwood, get a box opened before you shop and the plan will suit what the walls really contain.',
       },
     ],
   },

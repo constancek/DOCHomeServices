@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, the federal government built a Greenbelt town in the late 1930s, and Census figures put the median house at 1955, so most garages belong to the postwar houses built for returning veterans and families after those first townhomes. Many are one-car, lit by a single overhead fixture, and plenty now hold tools, bikes or a rowing machine. About a third of homes are rented. We ask what the garage does for you, check its wiring and agree a price before starting.',
+    'In Greenhills, the federal government built a Greenbelt town in the late 1930s, and Census figures put the median house at 1955, so most garages belong to the postwar houses built for returning veterans and families after those first townhomes. Many are one-car, lit by a single overhead fixture, and plenty now hold tools, bikes or a rowing machine. About a third of homes are rented. Whoever calls, we ask what the garage does for you, check its wiring and agree a price before starting.',
   commonIntro: 'Homeowners in Greenhills usually bring us out for one of these four.',
   localFaqs: [
     {
@@ -26,7 +26,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Greenhills',
-        body: 'Inside the compact garages around Greenhills, LED shop lights or flush panels spread over the ceiling, plus a task light at the bench, outshine any single bulb. They use less power, stay cool and go years between swaps, handy when the stepladder lives wedged behind the car. Some LEDs refuse to light below their rated temperature, so an unheated garage gets cold-rated housings. Every job runs the same way, from how you use the space and the existing wiring through to fixture spots, install and a code test. Wipe the lenses occasionally, since garages collect dust.',
+        body: 'Inside the compact garages around Greenhills, LED shop lights or flush panels spread over the ceiling, plus a task light at the bench, outshine any single bulb. They use less power, stay cool and go years between swaps, which is handy when the stepladder lives wedged behind the car. Some LEDs refuse to light below their rated temperature, so an unheated garage gets cold-rated housings that start on a winter morning. Every job runs the same way: we look at how you use the space and what the existing wiring can carry, then pick fixture spots, install them and finish with a code test. Upkeep after that is light, but garages collect dust, so wipe the lenses occasionally to keep the output where it started.',
       },
       {
         title: 'Garage Lighting Layouts in Greenhills',
@@ -43,7 +43,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for garage lighting in Greenhills?',
-        a: 'Your bill turns on the fixtures picked, their number and mounting spots, the state of the old wire and any added circuit. We give one flat price before starting, overtime charges never apply, and financing is open to qualifying homeowners.',
+        a: 'Your bill turns on the fixtures you pick, how many there are and where they mount, along with the state of the old wire and whether an added circuit is needed. All of that goes into one flat price given before we start, overtime charges never apply, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long does garage lighting installation usually take?',

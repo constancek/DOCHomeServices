@@ -27,15 +27,15 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Batavia',
-        body: 'A roofed porch on an older village house takes a damp-rated ceiling fixture or two wall lanterns, sized to suit the trim. A slab or stoop with open sky overhead needs wet-rated pieces. For a back yard, string bulbs clip along a taut steel wire anchored to a post, so no strand dangles by its own cord. Where somebody added a wood deck later, under-rail strips beneath the cap and lights recessed into stair risers work nicely. A small spot can show off a maple or a flower bed. If anything outside quits, try its GFCI reset, flip the wall switch, check the breaker and look for one broken socket.',
+        body: 'A roofed porch on an older village house takes a damp-rated ceiling fixture or two wall lanterns, sized to suit the trim, while a slab or stoop with open sky overhead needs wet-rated pieces. For a back yard, string bulbs clip along a taut steel wire anchored to a post, so no strand dangles by its own cord. Where somebody added a wood deck later, under-rail strips beneath the cap and lights recessed into stair risers work nicely, and a small spot can show off a maple or a flower bed. If anything outside quits later on, try its GFCI reset, flip the wall switch, check the breaker and look for one broken socket before calling.',
       },
       {
         title: 'Patio Lighting Layouts in Batavia',
-        body: 'We sketch lighting in Batavia around three moments of a summer night. Cooking wants a crisp lamp right over the grill. Eating wants a warm hanging light or bulbs strung above the table. Sitting and talking afterward wants very little, just a gentle glow near the chairs. Edges of the slab and every porch step get a low wash so nobody trips. For a rental, a dependable fixture by the back door matters more than mood. We review the yard with you, place each fitting, wire it and check how it looks once evening falls.',
+        body: 'We sketch lighting in Batavia around three moments of a summer night. Cooking wants a crisp lamp right over the grill. Eating wants a warm hanging light or bulbs strung above the table. Sitting and talking afterward wants very little, just a gentle glow near the chairs. Edges of the slab and every porch step get a low wash so nobody trips on the way between those spots. For a rental, where tenants come and go after dark, a dependable fixture by the back door matters more than mood. We review the yard with you, place each fitting, wire it and check how it looks once evening falls.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Batavia',
-        body: 'Plenty of older houses in the village have no exterior receptacle, so new porch or patio lights usually get their own circuit, pulled through a wall cavity or soffit, or laid in a slit trench under the lawn. That price comes to you first. GFCI protection covers it, and joints go in gasketed boxes, never tape. Clermont County Building Inspection issues permits here, and we pull one whenever required.',
+        body: 'Plenty of older houses in the village have no exterior receptacle, so new porch or patio lights usually get their own circuit, pulled through a wall cavity or soffit, or laid in a slit trench under the lawn. Which route fits depends on the house, and that price comes to you first. The new circuit gets GFCI protection, and every joint goes in a gasketed box, never tape, so water stays off the connections. Clermont County Building Inspection issues permits here, and we pull one whenever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of patio lighting in Batavia?',
-        a: 'Start with the lamps themselves. Then comes the wiring question, meaning either a working outlet already on the back wall near your seating or a fresh line from the panel, and its length. Wanting the lights on a kitchen switch adds a bit too. You see a flat rate on paper beforehand, and qualifying homeowners can spread payments with financing.',
+        a: 'Start with the lamps themselves. Then comes the wiring question, meaning either a working outlet already on the back wall near your seating or a fresh line from the panel, and how far that line has to run, and wanting the lights on a kitchen switch adds a bit too. You see a flat rate on paper beforehand, and qualifying homeowners can spread payments with financing.',
       },
       {
         q: 'Will a patio lighting job tear up my yard in Batavia?',
@@ -52,7 +52,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'How do outdoor lights hold up through a Clermont County winter in Batavia?',
-        a: 'GFCI protection on each circuit we add shuts power off when moisture starts leaking current. NOAA lists the January low near 23°F, so joints sit in gasketed boxes and each fixture carries a wet or damp rating for its spot. String bulbs hang from wire with strain relief.',
+        a: 'They hold up because each circuit we add has GFCI protection, which shuts power off when moisture starts leaking current. NOAA lists the January low near 23°F, so we set every joint in a gasketed box and give each fixture a wet or damp rating suited to its spot. String bulbs hang from wire with strain relief, so the weight never rests on the sockets.',
       },
     ],
   },

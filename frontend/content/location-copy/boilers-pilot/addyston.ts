@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Addyston’s boilers are mostly in the old company houses from the village’s steel-mill years. Census figures put 28.9% of homes at 1939 or earlier, and the oldest streets, Main, Church and Sekitan, are lined with small houses built before 1930. Newer homes here mostly run forced air or electric heat. With 61.1% of households renting, landlords book many of our calls. We find the fault, give a flat price and start once it’s approved.',
+    'Addyston’s boilers are mostly in the old company houses from the village’s steel-mill years. Census figures put 28.9% of homes at 1939 or earlier, and the oldest streets, Main, Church and Sekitan, are lined with small houses built before 1930. Newer homes here mostly run forced air or electric heat, so boiler calls stay on those older streets. With 61.1% of households renting, landlords book many of our calls, and for whoever books, we find the fault, give a flat price and start once it’s approved.',
   emergencyParagraph:
-    'If an Addyston boiler quits while January lows run near 23F (NOAA normals, CVG station), babies, older relatives and anyone sick are most at risk. In a long freeze, radiator pipes in an unheated house can split. Most no-heat calls in the village get a technician the same day, weekends included.',
+    'If a boiler in Addyston quits while January lows run near 23F (NOAA normals, CVG station), babies, older relatives and anyone sick are most at risk from the cold. A long freeze adds property damage to the danger, since radiator pipes in an unheated house can split. For both reasons, most no-heat calls in the village get a technician the same day, weekends included.',
   commonIntro:
     'Addyston boiler calls come from the old company houses and from rental buildings on one boiler. The usual ones:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Try a few checks before calling us to Addyston. If a cast-iron radiator is hot near the floor but cool along its top, air is trapped there; turn the bleed screw until water spits. Then top up a hot water system whose gauge reads low. The thermostat should be on heat, the boiler switch still on. If the radiators warm, there’s nothing for us to do. Ring us if pressure slips again within days, water collects at the boiler, a lockout code shows, or the flame turns yellow. Gas smell: leave, keep hands off switches, and call the gas company or 911 once you’re outside.',
+        body: 'Try a few checks before calling us to Addyston. If a cast-iron radiator is hot near the floor but cool along its top, air is trapped there, so turn the bleed screw until water spits. Then top up a hot water system whose gauge reads low, and make sure the thermostat is on heat and the boiler switch is still on. If the radiators warm after that, there’s nothing for us to do. Ring us if pressure slips again within days, water collects at the boiler, a lockout code shows, or the flame turns yellow. If you smell gas, leave, keep hands off switches, and call the gas company or 911 once you’re outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Addyston?',
-        body: 'An Addyston house can be far older than the boiler in its basement, so read the install date on the boiler’s label before deciding anything. A boiler with a dry vessel gets a new pump, zone valve, igniter or expansion tank and keeps going. When a section, the vessel or the heat exchanger leaks, or we’re back every winter, you get a replacement price beside the repair price, and financing is available. A 60 to 90 minute service each fall looks at pressure, the expansion tank, safety controls, burner, venting and leaks, and bleeds each radiator. A landlord with several tenants on one boiler gains the most from it.',
+        body: 'A house in Addyston can be far older than the boiler in its basement, so read the install date on the boiler’s label before deciding anything. A boiler with a dry vessel gets a new pump, zone valve, igniter or expansion tank and keeps going. When a section, the vessel or the heat exchanger leaks, or we’re back every winter, the math changes, and you get a replacement price beside the repair price, with financing available. The fall service is what keeps a boiler in the first group: a 60 to 90 minute visit each fall looks at pressure, the expansion tank, safety controls, burner, venting and leaks, and bleeds each radiator. A landlord with several tenants on one boiler gains the most from it, since one failure leaves every unit cold.',
       },
     ],
     whyTitle: 'Why Addyston Homeowners and Landlords Call Us',
     whyParagraph:
-      'Addyston is a small village of old houses and rentals, and boiler know-how still matters there. Our technicians are licensed, insured, background-checked and drug-tested, and whoever pays approves the flat price before any work.',
+      'Addyston is a small village of old houses and rentals, where boiler know-how still matters and owners want to know who is coming through the door. Our technicians are licensed, insured, background-checked and drug-tested, and whoever pays for the visit approves the flat price before any work starts.',
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in Addyston?',

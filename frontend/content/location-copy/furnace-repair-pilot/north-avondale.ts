@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Most North Avondale furnace calls take us into a house that is older than anything else in the system. Census figures put 64.8% of homes at 1939 or earlier, so the furnace came much later and feeds ductwork that has been patched and rerouted for decades, which is why the top floor goes cold first. Gas heats most homes, supplied by Duke Energy Ohio. There are also plenty of apartment buildings, some with 50 or more units. We trace the fault and price it before touching anything.',
+    'Most North Avondale furnace calls take us into a house that is older than anything else in the system. Census figures put 64.8% of homes at 1939 or earlier, so the furnace came much later and feeds ductwork that has been patched and rerouted for decades, which is why the top floor goes cold first. Alongside the houses there are plenty of apartment buildings, some with 50 or more units, and gas heats most homes, supplied by Duke Energy Ohio. Whichever kind of building the furnace sits in, we trace the fault and price it before touching anything.',
   emergencyParagraph:
     'The Cincinnati airport station logs roughly 100 freezing nights a year, by NOAA normals. A drafty house or cold apartment on those nights is rough on infants, elderly neighbors and anyone recovering from illness, and unheated pipes can freeze. Gas, electric or heat pump, most North Avondale calls get a technician that day, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some no-heat calls in North Avondale end at the thermostat. Confirm it says heat and the display isn’t blank from dead batteries. Old basements often hide the furnace power switch on a joist or the stair wall, so find it and flip it on, and check the breaker panel too. A packed filter can shut the burners down; swap it, then latch the access door, because the furnace stays off until it closes. Heat back means no visit needed. If there’s a gas smell, leave first, leave every switch alone and call the gas company from the sidewalk. Otherwise we diagnose, explain, price it and confirm the heat.',
+        body: 'Some no-heat calls in North Avondale end at the thermostat, so confirm it says heat and the display isn’t blank from dead batteries. Old basements often hide the furnace power switch on a joist or the stair wall, so find it and flip it on, and check the breaker panel too. A packed filter can shut the burners down; swap it, then latch the access door, because the furnace stays off until it closes. If the heat comes back, no visit is needed. A gas smell overrides all of this: leave first, leave every switch alone and call the gas company from the sidewalk. Otherwise we diagnose, explain, price it and confirm the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in North Avondale?',
-        body: 'The furnace sets the answer, not the prewar house around it. Many North Avondale homes are well past their first furnace, so a unit a few winters old with a failed igniter or pressure switch should simply be fixed. A crack in the heat exchanger is where we stop, since carbon monoxide can pass through it into the rooms; we shut that unit down and price a new one. With a CO alarm going, get everyone onto the porch or street, then call. The city’s Department of Buildings & Inspections issues the mechanical permit, and we pull it. A gas bill rising in mild weather is an early warning.',
+        body: 'The furnace sets the answer, not the prewar house around it. Many North Avondale homes are well past their first furnace, so a unit a few winters old with a failed igniter or pressure switch should simply be fixed. A crack in the heat exchanger is where we stop, since carbon monoxide can pass through it into the rooms; we shut that unit down and price a new one. If a CO alarm is going, get everyone onto the porch or street before you call. A gas bill rising in mild weather is an early warning worth acting on before things reach that point. When replacement is the answer, the city’s Department of Buildings & Inspections issues the mechanical permit, and we pull it.',
       },
     ],
     whyTitle: 'Why North Avondale Homeowners and Landlords Call Us for Heating',

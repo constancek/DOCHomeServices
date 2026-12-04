@@ -8,7 +8,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I own a four-family building in East Price Hill. How often should the wiring be inspected?',
-      a: 'We suggest one when you buy, after a tenant reports a problem, and before adding laundry, air conditioning or a new kitchen. Under ORC 5321.04 (A)(4) you must keep supplied electrical fixtures in good and safe working order.',
+      a: 'We suggest one when you buy, after a tenant reports a problem, and before adding laundry, air conditioning or a new kitchen, since each of those leans on the existing wiring. Inspecting at those points also helps you meet your duty under ORC 5321.04 (A)(4), which says you must keep supplied electrical fixtures in good and safe working order.',
     },
     {
       q: 'Who signs off electrical work in East Price Hill?',
@@ -27,16 +27,16 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some outages are a reset, not a service call. A GFCI in the kitchen, bathroom, basement or outside can trip and cut power to outlets further down the line, so press each reset button. One breaker that trips, resets and holds is fine. A light that won’t come on may just need a bulb. You do need an inspection when a building has fuses, rooms full of two-prong outlets, cords used as permanent wiring, or flicker on several circuits, or when you’re buying an East Price Hill property that hasn’t had electrical work in years.',
+        body: 'Some outages are a reset, not a service call. A GFCI in the kitchen, bathroom, basement or outside can trip and cut power to outlets further down the line, so press each reset button first. One breaker that trips, resets and holds is fine, and a light that won’t come on may just need a bulb. You do need an inspection when a building has fuses, rooms full of two-prong outlets, cords used as permanent wiring, or flicker on several circuits, or when you’re buying a property in East Price Hill that hasn’t had electrical work in years.',
       },
       {
         title: 'Inspection, Repair or Rewire in East Price Hill?',
-        body: 'We go by the test results, not the year on the cornerstone. Loose terminals, a breaker that runs hot or a bathroom with no ground-fault protection get repaired. A panel too small for a unit, or one that’s failing, gets replaced. A building where knob-and-tube still feeds most rooms is when we lay out a rewire next to spot repairs, floor by floor if that suits a landlord. Permitted work goes through IBI for the city. The report is yours, and you don’t have to hire us for any of it.',
+        body: 'We go by the test results, not the year on the cornerstone. Loose terminals, a breaker that runs hot or a bathroom with no ground-fault protection get repaired. A panel too small for a unit, or one that’s failing, gets replaced. A building where knob-and-tube still feeds most rooms is when we lay out a rewire next to spot repairs, floor by floor if that suits a landlord. Any of that work needing a permit goes through IBI for the city. The report is yours, and you don’t have to hire us for any of it.',
       },
     ],
     whyTitle: 'Why East Price Hill Landlords and Residents Call Us',
     whyParagraph:
-      'Lots of our East Price Hill work is in buildings with three, four or more units, and we write reports a landlord can act on. Licensed, insured, background-checked electricians and a flat price up front.',
+      'Lots of our East Price Hill work is in buildings with three, four or more units, so we write inspection reports a landlord can act on. The work is done by licensed, insured, background-checked electricians, and the flat price is set up front.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in East Price Hill?',

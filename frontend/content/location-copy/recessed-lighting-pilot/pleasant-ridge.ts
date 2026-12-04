@@ -12,7 +12,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'Can I add recessed lights to the downstairs flat of my two-family in Pleasant Ridge?',
-      a: 'Yes, and as owner you book it; tenants upstairs or down still swap their own bulbs. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. Our part is wiring cans into a ceiling, while lease terms remain a matter for you and whoever rents from you.',
+      a: 'Yes, and as owner you book it, while tenants upstairs or down still swap their own bulbs. Ohio’s ORC 5321.04 (A)(4) already requires landlords to keep the electrical fixtures they supply in good and safe working order, so lighting in the flat is yours to decide on. Our part is wiring cans into a ceiling, while lease terms remain a matter for you and whoever rents from you.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Pleasant Ridge',
-        body: 'A fixture hung dead center throws you into your own shade at the stove and leaves the corners murky. Cans fix that only once somebody works out the spacing on paper. We sound out the plaster and joists, and pencil marks above the counters, the reading chair and the route to the table. Leave big stretches between cans and dark puddles form; jam them close and the room turns flat and glaring. You get our suggested count, a housing matched to that ceiling, then wiring, mounting and a full test. If an old light quits, try a fresh bulb, the switch and the breaker, and confirm the dimmer suits LED.',
+        body: 'A fixture hung dead center throws you into your own shade at the stove and leaves the corners murky. Cans fix that, but only once somebody works out the spacing on paper. We sound out the plaster and joists, then pencil marks above the counters, the reading chair and the route to the table. The spacing has to be right in both directions: leave big stretches between cans and dark puddles form, while jamming them close turns the room flat and glaring. You get our suggested count and a housing matched to that ceiling, followed by wiring, mounting and a full test. If an old light quits in the meantime, try a fresh bulb, the switch and the breaker, and confirm the dimmer suits LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Pleasant Ridge',
-        body: 'Wherever batts or loose fill will rest against a can, we use a housing listed for direct insulation contact, so nothing up there overheats. Two-families add another wrinkle, since the ceiling separating the flats may carry a fire rating, and nobody should saw through that without first deciding how the rating survives. Fresh cans generally want their own circuit, or at minimum a measured look at what the present one already feeds, and we shield the original cable while pulling new runs. Joists left bare during a kitchen or basement project make quick work. Finished plaster means small, tidy openings and slower going.',
+        body: 'Wherever batts or loose fill will rest against a can, we use a housing listed for direct insulation contact, so nothing up there overheats. Two-families add another wrinkle, since the ceiling separating the flats may carry a fire rating, and nobody should saw through that without first deciding how the rating survives. Fresh cans generally want their own circuit, or at minimum a measured look at what the present one already feeds, and we shield the original cable while pulling new runs. How fast all of this goes depends on the ceiling: joists left bare during a kitchen or basement project make quick work, while finished plaster means small, tidy openings and slower going.',
       },
       {
         title: 'LED Recessed Lighting by Room in Pleasant Ridge',
-        body: 'Over kitchen counters, LED cans lay down steady, shadow-free light, and a couple more can wash the cabinet doors or a bookcase. A bathroom takes damp-listed trims near the tub. Down in a finished basement, heads never meet a hanging fixture. Each LED pulls a small slice of an incandescent bulb’s draw and outlasts it by years, so climbing a ladder over a tall stairwell becomes a rare chore.',
+        body: 'Over kitchen counters, LED cans lay down steady, shadow-free light, and a couple more can wash the cabinet doors or a bookcase. Other rooms ask for something a little different: a bathroom takes damp-listed trims near the tub, and in a finished basement, recessed heads mean nobody ever meets a hanging fixture. Each LED pulls a small slice of an incandescent bulb’s draw and outlasts it by years, so climbing a ladder over a tall stairwell becomes a rare chore.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Recessed Lighting',

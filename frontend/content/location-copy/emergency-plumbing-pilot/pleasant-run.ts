@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run is a Colerain Township community built mostly for families, so a plumbing emergency here usually hits a busy household all at once, with no hot water before school or a split line flooding the laundry area. Close to six in ten homes went up during the 1960s and 1970s, almost all are detached houses and few are rented. Plumbing from that era has carried decades of wear. We stop the leak first, and the fixed price is yours to approve before repairs begin.',
+    'Pleasant Run is a Colerain Township community built mostly for families, so a plumbing emergency here usually hits a busy household all at once, with no hot water before school or a split line flooding the laundry area. Close to six in ten homes went up during the 1960s and 1970s, almost all are detached houses and few are rented, which means most of these calls come from owners whose plumbing from that era has carried decades of wear. We stop the leak first, and the fixed price is yours to approve before repairs begin.',
   emergencyParagraph:
-    'A ceiling dripping onto a finished room, or sewage bubbling from a floor drain near the kids’ play area, spreads further each hour. Under NOAA normals the area sees about 100 freezing nights, and a line through an exterior wall can rupture on any one. Most families in Pleasant Run get a plumber at the door that day, weekends too.',
+    'A ceiling dripping onto a finished room, or sewage bubbling from a floor drain near the kids’ play area, spreads further each hour. The odds climb in winter, when under NOAA normals the area sees about 100 freezing nights, and a line through an exterior wall can rupture on any one of them. Most families in Pleasant Run get a plumber at the door that day, weekends too.',
   commonIntro:
     'Owner-occupied family houses, most from the township’s big building decades and some much newer, account for nearly every call we take from Pleasant Run.',
   localFaqs: [

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Fairfield’s water heaters live mostly in 1960s to 1990s houses and in apartment complexes. Census figures show 26.0% of homes in buildings of five or more units, where the tank hides in a hall closet with barely room to kneel. Out in the subdivisions it’s a garage or basement tank that has served its time, or one component that quit. Duke Energy supplies gas in the city. We test, quote a flat price, and begin when you approve.',
+    'Fairfield’s water heaters live mostly in 1960s to 1990s houses and in apartment complexes. Census figures show 26.0% of homes in buildings of five or more units, where the tank hides in a hall closet with barely room to kneel. Out in the subdivisions it’s a garage or basement tank that has served its time, or one component that quit. Wherever the tank sits, and whether it burns the gas Duke Energy supplies in the city or runs on electric, we test, quote a flat price, and begin when you approve.',
   emergencyParagraph:
-    'When a Fairfield tank leaks, close the cold supply valve, then shut its gas cock or switch off its breaker. If anyone smells gas, everyone walks out without touching switches and calls the gas company from the curb. A carbon monoxide alarm means everybody out. Babies, grandparents and the sick can’t wait; most calls are same day, weekends too.',
+    'When a tank in Fairfield leaks, close the cold supply valve, then shut its gas cock or switch off its breaker so the heater stops working against the leak. If anyone smells gas, everyone walks out without touching switches and calls the gas company from the curb, and a carbon monoxide alarm means everybody out as well. Babies, grandparents and the sick can’t wait long for hot water, which is why most calls are same day, weekends too.',
   commonIntro:
     'Fairfield water heater calls come from apartment closets as well as 1960s to 1990s houses. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Fairfield owners and renters can sometimes spare themselves a visit. If three people just showered, the tank needs a while to heat a fresh batch. A control knob nudged toward vacation or low gives tepid water. Electric units stop when their breaker trips; gas units stop when the supply handle is closed. A pilot that blew out can be relit using the printed steps, unless you smell gas. If heat returns, you’re finished. Water on the floor, rust-colored or sulfur-smelling hot water, or scorching near the burner calls for us, and renters go to management first. We find it, explain it, quote it and recheck.',
+        body: 'Fairfield owners and renters can sometimes spare themselves a visit by checking a few things first. If three people just showered, the tank simply needs a while to heat a fresh batch, and a control knob nudged toward vacation or low gives tepid water. Electric units stop when their breaker trips, and gas units stop when the supply handle is closed. A pilot that blew out can be relit using the printed steps, unless you smell gas. If heat returns, you’re finished. Water on the floor, rust-colored or sulfur-smelling hot water, or scorching near the burner calls for us, and renters go to management first. We find it, explain it, quote it and recheck.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Fairfield?',
-        body: 'Read the heater’s rating plate rather than guessing from the year your Fairfield subdivision was laid out. A 1970s ranch may hold a tank swapped in recently. Gas controls, thermocouples, elements, thermostats and anode rods are parts, so they’re repairs. A tank seeping through its jacket from the inner shell is a replacement. We price both and leave the choice with you. Apartment closets limit the size and venting of a new tank, which we measure before quoting. We pull the permit where a replacement needs one and book the inspection.',
+        body: 'Read the heater’s rating plate rather than guessing from the year your subdivision in Fairfield was laid out, because a 1970s ranch may hold a tank swapped in recently. The plate and a test tell us which side of the line the fault falls on. Gas controls, thermocouples, elements, thermostats and anode rods are parts, so they’re repairs, while a tank seeping through its jacket from the inner shell is a replacement. We price both and leave the choice with you. If you go with a new tank, apartment closets limit its size and venting, so we measure before quoting, and we pull the permit where a replacement needs one and book the inspection.',
       },
     ],
     whyTitle: 'Why Fairfield Homeowners and Landlords Call Us',
@@ -46,11 +46,11 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Fairfield?',
-        a: 'Keep a tank that still holds water and has one bad part. Replace a tank whose body leaks. The date stamped on the heater says more than the age of the house it sits in. Fairfield owners get both prices to weigh.',
+        a: 'Keep a tank that still holds water and has one bad part, and replace a tank whose body leaks. To judge how old the heater is, the date stamped on it says more than the age of the house it sits in. Fairfield owners get both prices to weigh.',
       },
       {
         q: 'Why does my Fairfield water heater run out of hot water?',
-        a: 'A family taking turns in the shower can drain any tank. When it starts happening sooner than it used to, look to sediment, a broken dip tube or a failed lower element. A completely cold tap usually traces to the pilot, the gas control, a breaker or the upper element.',
+        a: 'A family taking turns in the shower can drain any tank, so some shortfall is normal. When it starts happening sooner than it used to, though, look to sediment, a broken dip tube or a failed lower element. A completely cold tap is a different problem, and it usually traces to the pilot, the gas control, a breaker or the upper element.',
       },
     ],
   },

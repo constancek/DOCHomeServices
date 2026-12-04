@@ -4,13 +4,13 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Census figures say about four in five houses in Cherry Grove were built between 1960 and 1979, nearly all of them single homes. A cut service here is often that original equipment giving out at last, a meter base working loose, or a 1970s panel that failed inspection after a remodel. Duke Energy Ohio holds the reconnect until a licensed electrician repairs what you own and an inspector usually approves it. You see our diagnosis and a written price first.',
   emergencyParagraph:
-    'In Cherry Grove, a dead service leaves the furnace or air conditioner off and the sump pump idle, which gets expensive. Keep back from a meter box bent away from the siding. With a line down, phone 911 and the utility before us. Most calls get an electrician that same day, weekend or weekday.',
+    'In Cherry Grove, a dead service leaves the furnace or air conditioner off and the sump pump idle, and the cost of that climbs the longer it lasts. Keep back from a meter box bent away from the siding, and with a line down, phone 911 and the utility before you phone us. Once that is handled, most calls get an electrician that same day, weekend or weekday.',
   commonIntro:
     'Nearly every house in Cherry Grove dates from the 1960s or 1970s, and the cut services we see there usually come from these:',
   localFaqs: [
     {
       q: 'Should I rebuild or upgrade the service on my house in Cherry Grove?',
-      a: 'On a 1970s house still running the panel it was built with, rebuilding it as it was means paying for labour, permit and inspection now and again before long. A properly sized modern service costs the same in those three. After the diagnosis we price both, side by side, so you can choose.',
+      a: 'On a 1970s house still running the panel it was built with, rebuilding it as it was means paying for labor, permit and inspection now and again before long, while a properly sized modern service costs the same in those three. After the diagnosis we price both, side by side, so you can choose.',
     },
     {
       q: 'Who inspects the work in Cherry Grove?',
@@ -33,11 +33,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Cherry Grove',
-        body: 'Ask most owners in this township who owns the meter box and they’ll guess the utility, but it’s theirs. The utility keeps the line and the meter, while the box, mast, weatherhead, riser and panel belong to the house. Once a red tag goes on that equipment, for an unsafe 1970s panel, a missing ground or bare conductors, the service stays dark. Neatening the visible problem won’t move it. A licensed electrician fixing the cause and an inspector signing off will. Hold onto the door hanger, which says why. Leave a locked meter for the utility, since Ohio treats tampering with it as a criminal offence.',
+        body: 'Ask most owners in this township who owns the meter box and they’ll guess the utility, but it’s theirs. The utility keeps the line and the meter, while the box, mast, weatherhead, riser and panel belong to the house. Once a red tag goes on that equipment, for an unsafe 1970s panel, a missing ground or bare conductors, the service stays dark, and neatening the visible problem won’t move it; a licensed electrician fixing the cause and an inspector signing off will. Hold onto the door hanger, which says why the tag went on. Leave a locked meter for the utility, since Ohio treats tampering with it as a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Cherry Grove',
-        body: 'Houses here sometimes stand empty after a sale or while an estate is settled, and a service off that long gets a careful restart. A short inspection may be all it needs. Other times the 1970s panel has to go, and we tell you which after looking, not halfway in. The labour, permit and inspection match whether we rebuild or upgrade, so you see both prices.',
+        body: 'Houses here sometimes stand empty after a sale or while an estate is settled, and a service off that long gets a careful restart. A short inspection may be all it needs, though other times the 1970s panel has to go, and we tell you which after looking, not halfway in. The labor, permit and inspection match whether we rebuild or upgrade, so you see both prices.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Can I break the meter lock myself in Cherry Grove?',
-        a: 'No. That lock is utility property, and Ohio makes tampering with metering equipment a criminal offence. Whatever got the service cut is also still in the equipment, so forcing power back sends it into the fault. If you run a portable generator meanwhile, keep it outdoors with appliances plugged straight in, never wired to the panel.',
+        a: 'No. That lock is utility property, and Ohio makes tampering with metering equipment a criminal offense. Whatever got the service cut is also still in the equipment, so forcing power back sends it straight into the fault. If you need power meanwhile from a portable generator, keep it outdoors with appliances plugged straight in, never wired to the panel.',
       },
     ],
   },

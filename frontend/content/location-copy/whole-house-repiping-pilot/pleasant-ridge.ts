@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Pleasant Ridge',
-        body: 'What owners in Pleasant Ridge usually want most is to stop calling a plumber every few months. Galvanized steel tends to fail in sequence, so fixing the leaky elbow under the sink just moves the next leak somewhere else. Replacing the supply lines breaks that chain and brings back flow in houses where rust has narrowed the pipe. Water that has picked up an amber tint clears too. We use copper or PEX sized to the house. Two-family landlords gain fewer tenant complaints and a rental that shows well.',
+        body: 'What owners in Pleasant Ridge usually want most is to stop calling a plumber every few months. Galvanized steel tends to fail in sequence, so fixing the leaky elbow under the sink just moves the next leak somewhere else. Replacing the supply lines breaks that chain and brings back flow in houses where rust has narrowed the pipe, and water that has picked up an amber tint clears too. The new lines are copper or PEX sized to the house, and for landlords with a two-family, the payoff also shows up as fewer tenant complaints and a rental that shows well.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Pleasant Ridge',
@@ -52,7 +52,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'How do you set the price for repiping in Pleasant Ridge?',
-        a: 'We look at how big the house is, the number of fixtures it serves and whether you want copper or PEX. There is no phone quote. You receive a written estimate after the inspection, and work begins only with your approval. Financing is available.',
+        a: 'We look at how big the house is, the number of fixtures it serves and whether you want copper or PEX. Those things have to be seen, so there is no phone quote; you receive a written estimate after the inspection, and work begins only with your approval. Financing is available.',
       },
     ],
   },

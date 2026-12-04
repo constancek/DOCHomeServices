@@ -29,11 +29,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Bond Hill',
-        body: 'Roots top the list in Bond Hill. Prewar clay was laid in short pieces with a seam every few steps, and roots that slipped into those seams generations ago keep fattening. Postwar cast iron adds rust, which crusts the bore until tissue and fat cling. Over the decades, settling earth can nudge a seam off true or create a dip where waste pools. Wipes and kitchen grease worsen each of these problems. Because the remedies differ, our camera always goes in before anyone names a price.',
+        body: 'Roots top the list in Bond Hill. Prewar clay was laid in short pieces with a seam every few steps, and roots that slipped into those seams generations ago keep fattening. Postwar cast iron has its own trouble in rust, which crusts the bore until tissue and fat cling. Over the decades, settling earth can also nudge a seam off true or create a dip where waste pools, and wipes and kitchen grease worsen each of these problems. A root-choked seam, a rusted bore and a sag each call for a different remedy, so our camera always goes in before anyone names a price.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Bond Hill',
-        body: 'A lone cracked seam or one root-packed piece of clay usually gets a section repair, with excavation confined to that spot. Clay broken in several places, or cast iron rusted along most of its length, is better replaced outright. If the recording marks the pipe as suitable, we replace or line it without trenching the lot, saving yard and walk, though a collapsed run may still need opening. Nothing gets dug until you approve a price on paper, and we record the pipe again when finished. Here, plumbing permits come through the City’s Department of Buildings & Inspections.',
+        body: 'A lone cracked seam or one root-packed piece of clay usually gets a section repair, with excavation confined to that spot. Clay broken in several places, or cast iron rusted along most of its length, is better replaced outright. If the recording marks the pipe as suitable, we replace or line it without trenching the lot, saving yard and walk, though a collapsed run may still need opening. Nothing gets dug until you approve a price on paper, and the plumbing permit for the work comes through the City’s Department of Buildings & Inspections. When we finish, we record the pipe again.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Bond Hill',

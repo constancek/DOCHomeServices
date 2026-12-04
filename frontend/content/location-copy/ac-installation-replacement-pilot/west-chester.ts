@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'The median house in West Chester was built in 1988, Census figures show, and the 1990s were the township’s biggest building decade. Most of those first condensers have since been replaced once, so a new AC usually goes onto ducts and a copper line set that have carried two systems, and we test both before trusting them again. Condos and townhomes often hide the air handler in a closet. You approve a flat price first, and a fix gets quoted when it’s enough.',
+    'The median house in West Chester was built in 1988, Census figures show, and the 1990s were the township’s biggest building decade. Most of those first condensers have since been replaced once, so a new AC usually goes onto ducts and a copper line set that have carried two systems, and we test both before trusting them again. In condos and townhomes the same check reaches the air handler, which often hides in a closet. You approve a flat price first, and when a fix is enough, that is what gets quoted.',
   emergencyParagraph:
-    'With a normal July high of 86F (National Weather Service), the upstairs of a two-story gets ugly fast once cooling quits. Move babies, older relatives and anyone ill or short of breath to the basement or a cooler house. A burning smell means leave it off. Stocked units are usually swapped that day, weekends included.',
+    'With a normal July high of 86F (National Weather Service), the upstairs of a two-story gets ugly fast once cooling quits. Move babies, older relatives and anyone ill or short of breath to the basement or a cooler house while you wait. If the unit gave off a burning smell, leave it off rather than trying to restart it. Stocked units are usually swapped that day, weekends included.',
   commonIntro:
     'Across the subdivisions and condo communities of West Chester, these are the signs we hear about before most replacements.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in West Chester',
-        body: 'The cooling comes back now and the bill can spread out. Financing on a new system comes with a credit decision the moment you’re approved, and paying ahead of schedule costs nothing. You sign the flat price before we start, so a unit that failed in a heat wave is replaced this week. Owners of a rental condo in the township can use the same arrangement.',
+        body: 'The cooling comes back now and the bill can spread out. Financing on a new system comes with a credit decision the moment you’re approved, and paying ahead of schedule costs nothing. Because you sign the flat price before we start, there is no waiting on paperwork, and a unit that failed in a heat wave is replaced this week. Owners of a rental condo in the township can use the same arrangement.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for AC Installation',

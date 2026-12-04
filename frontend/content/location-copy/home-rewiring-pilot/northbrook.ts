@@ -31,7 +31,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Northbrook',
-        body: 'Pricing follows what testing finds. Aluminum on just a few circuits means replacing those runs, a partial job, and the same goes for one room, kitchen lines or swapping two-slot receptacles for grounded ones. When aluminum or failing original cable is everywhere, the quote shows a whole-home rewire next to the partial, with breakers updated and loads spread evenly. That choice belongs to you. First, try the reset button on any GFCI in the kitchen, bath, garage or outdoors, and check whether the breaker stays up. An outlet that’s dead on its own usually means that one outlet failed, a much smaller fix.',
+        body: 'Pricing follows what testing finds. Aluminum on just a few circuits means replacing those runs, a partial job, and the same goes for one room, kitchen lines or swapping two-slot receptacles for grounded ones. When aluminum or failing original cable is everywhere, the quote shows a whole-home rewire next to the partial, with breakers updated and loads spread evenly, and that choice belongs to you. Before any of that, if power is out somewhere, try the reset button on any GFCI in the kitchen, bath, garage or outdoors, and check whether the breaker stays up. An outlet that’s dead on its own usually means that one outlet failed, a much smaller fix.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Northbrook',
@@ -48,11 +48,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'During a rewire, can we keep living in our house in Northbrook?',
-        a: 'Yes, and most families do. We work one area at a time, keep the heat and kitchen running where we can and warn you before any shutoff. A one-story house with basement or attic access usually needs fewer holes in finished walls.',
+        a: 'Yes, and most families do. We work one area at a time, keep the heat and kitchen running where we can and warn you before any shutoff. How much finished wall gets opened depends on the house, and a one-story house with basement or attic access usually needs fewer holes, since cable can come from above or below.',
       },
       {
         q: 'Why leave a rewire in Northbrook to a licensed electrician?',
-        a: 'Live cable and a strict code leave little room for trial and error, and aluminum connections call for specific materials and methods. A mistake can mean fire hazards, shocks, a failed inspection and an insurance dispute. Our electricians are licensed and trained in grounding and load balance. Resetting a breaker or GFCI yourself is fine.',
+        a: 'Live cable and a strict code leave little room for trial and error, and aluminum connections call for specific materials and methods. A mistake can mean fire hazards, shocks, a failed inspection and an insurance dispute. Our electricians are licensed and trained in grounding and load balance. The simple checks are different, and resetting a breaker or GFCI yourself is fine.',
       },
     ],
   },

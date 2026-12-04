@@ -8,7 +8,7 @@ export const withamsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I get a ceiling fan put in my apartment in Withamsville?',
-      a: 'Ask your landlord or manager first, since they approve the fixture and book us. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of landlord-supplied electrical fixtures, fans among them, on the landlord. We install fans and stay out of leases. A remote battery or the seasonal direction switch is yours to handle.',
+      a: 'Ask your landlord or manager first, since they approve the fixture and book us, and Ohio’s ORC 5321.04 (A)(4) puts the upkeep of landlord-supplied electrical fixtures, fans among them, on the landlord. Small things stay with you, such as a remote battery or the seasonal direction switch. We install the fan once the owner agrees and stay out of the lease itself.',
     },
     {
       q: 'Can you add a fan to a room in Withamsville that has no ceiling light?',
@@ -31,7 +31,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Withamsville',
-        body: 'In Withamsville, plenty of fan complaints end before we’re booked. Cut the power, then snug each blade iron and the plate it hangs from. A lingering wobble usually yields to the clip-on weights from the little balancing packet in the carton. When the remote goes quiet, swap its battery. A still fan may just have its chain on the off click or the door switch down. Reversing it for the season takes one flick of the slider above the blades. We take over for an unrated box, fresh wire, a new switch, a tall or sloped ceiling, or a fan that hums, smells scorched or dims the lights.',
+        body: 'In Withamsville, plenty of fan complaints end before we’re booked. Cut the power, then snug each blade iron and the plate it hangs from, and if a wobble lingers, it usually yields to the clip-on weights from the little balancing packet in the carton. Other complaints are just as simple: when the remote goes quiet, swap its battery, and a still fan may just have its chain on the off click or the door switch down. Reversing it for the season takes one flick of the slider above the blades. We take over for an unrated box, fresh wire, a new switch, a tall or sloped ceiling, or a fan that hums, smells scorched or dims the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Withamsville',
@@ -44,7 +44,7 @@ export const withamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a ceiling fan job priced in Withamsville?',
-        a: 'Expect one flat price, worked out once the box over your head is checked and agreed before a screw turns. Four things push it up or down, which are a box that must be replaced, a lofty ceiling, new wire or a new switch, and an outdoor-rated fan. Financing is offered to qualifying homeowners, handy alongside Lighting Fixture Installation.',
+        a: 'Expect one flat price, worked out once the box over your head is checked and agreed before a screw turns. Four things push it up or down: a box that must be replaced, a lofty ceiling, new wire or a new switch, and an outdoor-rated fan. Financing is offered to qualifying homeowners, which is handy when the fan goes in alongside Lighting Fixture Installation.',
       },
       {
         q: 'Is a vaulted ceiling safe for a ceiling fan?',

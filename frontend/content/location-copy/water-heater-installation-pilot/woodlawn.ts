@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Replacing a water heater in Woodlawn is mostly apartment work. Census figures show about half of homes sit in buildings of five or more units, and two-thirds of households rent, so the tank is often in a tight closet with a neighbor on the other side of the wall. The housing is fairly new, with a median build year of 1987, so connections are usually in decent shape. Owners get one flat price before we start, and a repair if that’s all it needs.',
+    'Replacing a water heater in Woodlawn is mostly apartment work. Census figures show about half of homes sit in buildings of five or more units, and two-thirds of households rent, so the tank is often in a tight closet with a neighbor on the other side of the wall. The housing is fairly new, with a median build year of 1987, so connections are usually in decent shape. Owners get one flat price before we start, and if a repair is all the heater needs, we repair it rather than replace it.',
   emergencyParagraph:
-    'Water under an apartment tank soon reaches the neighbors. Shut the inlet handle over the tank, kill breaker or gas, and alert management. Gas odor: leave, hands off switches and pilot, call the gas company outside. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill feel it most. Tanks are usually replaced that day, weekends too.',
+    'Water under an apartment tank soon reaches the neighbors, so shut the inlet handle over the tank, turn off the breaker or gas, and alert management. If you smell gas, leave, keep your hands off switches and the pilot, and call the gas company from outside. If a carbon monoxide alarm sounds, get everyone out, since babies, older relatives and anyone ill feel it most. Tanks are usually replaced that day, weekends too.',
   commonIntro:
     'In Woodlawn most tank replacements are in apartment closets, with some in houses. These signs come up most:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Woodlawn',
-        body: 'Size it to the people in the unit and their busiest hour, not the old label. Many homes here heat with electricity, and plenty of apartment heaters are electric too; we keep the fuel that’s already in place unless the owner asks to change it. In closets, we check clearance, the drain pan and how the old tank gets out without damaging walls or stairs. We handle the permit and haul away the old heater. Tankless can be priced on request. If an element or thermostat will do, we’ll say so first.',
+        body: 'Size it to the people in the unit and their busiest hour, not the old label. Many homes here heat with electricity, and plenty of apartment heaters are electric too, so we keep the fuel that’s already in place unless the owner asks to change it. A closet install takes extra care: we check clearance, the drain pan and how the old tank gets out without damaging walls or stairs. We handle the permit and haul away the old heater. Tankless can be priced on request, and if an element or thermostat will fix the problem instead, we’ll say so first.',
       },
       {
         title: 'Financing a New Water Heater in Woodlawn',
-        body: 'A new water heater in Woodlawn can be financed, with credit decided on the spot and nothing extra charged for early payoff. It suits a homeowner with one dead tank or a landlord working through several apartments in one building. The flat price is approved first, so tenants aren’t waiting on a budget meeting for hot water. Ask at the quote.',
+        body: 'A new water heater in Woodlawn can be financed, with credit decided on the spot and nothing extra charged for paying it off early. That works for a homeowner replacing one dead tank and for a landlord working through several apartments in one building. Because the flat price is approved before we start, tenants aren’t left waiting on a budget meeting for hot water. If financing would help, ask about it when we give you the quote.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace closet heaters in apartment buildings and basement or utility-room tanks in houses throughout Woodlawn. Licensed, drug-tested technicians, a flat price the owner approves, and same-day replacement on most calls.',
+      'We replace closet heaters in apartment buildings and basement or utility-room tanks in houses throughout Woodlawn. Our technicians are licensed and drug-tested, the owner approves a flat price before work starts, and most calls end with same-day replacement.',
     sharedFaqs: [
       {
         q: 'What does a water heater replacement cost in Woodlawn?',
-        a: 'The tank type, fuel, venting and access set it. Getting a tank out of a second-floor closet takes longer than a garage swap. We look at the setup, give the owner one flat rate, and start only after approval. No overtime fees on weekends.',
+        a: 'The tank type, fuel, venting and access set it, so getting a tank out of a second-floor closet takes longer than a garage swap. We look at the setup, give the owner one flat rate, and start only after approval, and that rate carries no overtime fees on weekends.',
       },
       {
         q: 'Should the water heater in my unit in Woodlawn be repaired or replaced?',
@@ -54,7 +54,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'What size water heater does an apartment in Woodlawn need?',
-        a: 'It comes down to the number of people, the bathrooms and the peak hour. A studio and a two-bedroom shared by roommates aren’t the same job. Closet space limits the choice too, so we size it to the unit and the household, not just the old tank.',
+        a: 'It comes down to the number of people, the bathrooms and the peak hour, when everyone wants hot water at once. A studio and a two-bedroom shared by roommates aren’t the same job, even if the old tanks look alike. Closet space limits the choice too, so we size the heater to the unit and the household rather than just matching the old tank.',
       },
     ],
   },

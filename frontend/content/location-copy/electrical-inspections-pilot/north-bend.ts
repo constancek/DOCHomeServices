@@ -31,11 +31,11 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Many North Bend calls we could skip start with a GFCI. Bathroom, garage and outdoor outlets are often chained to one of them, so when they all go quiet, hunt for the tripped one and press reset. A breaker that trips once and stays on after you reset it is fine. A newer house that passed the buyer’s home inspection usually needs nothing from us either. Do book for a fuse box, two-prong outlets in every room, cords standing in for wiring, or flicker on several circuits, and for an older house with a sale ahead.',
+        body: 'Many North Bend calls we could skip start with a GFCI. Bathroom, garage and outdoor outlets are often chained to one of them, so when they all go quiet at once, hunt for the tripped one and press reset before anything else. A breaker that trips once and stays on after you reset it is fine too, and a newer house that passed the buyer’s home inspection usually needs nothing from us either. The picture changes with a fuse box, two-prong outlets in every room, cords standing in for wiring, or flicker on several circuits, and those are worth booking, as is an older house with a sale ahead.',
       },
       {
         title: 'Inspection, Repair or Rewire in North Bend?',
-        body: 'Look at the findings, not the year on the deed. In the newer half of North Bend, the usual answer is a repair or two: a loose terminal, a breaker that no longer trips cleanly, a missing GFCI by the sink. A panel that is undersized or failing gets swapped. In the pre-war half, the question is whether cloth or knob-and-tube wiring still runs through most rooms; if it does, a rewire is quoted beside spot fixes. Our visit ends in a report. Permitted work gets a second, official inspection, arranged by us once the permit is pulled. You decide.',
+        body: 'Look at the findings, not the year on the deed. In the newer half of North Bend, the usual answer is a repair or two, such as a loose terminal, a breaker that no longer trips cleanly or a missing GFCI by the sink, while a panel that is undersized or failing gets swapped. In the pre-war half, the question is whether cloth or knob-and-tube wiring still runs through most rooms, and if it does, a rewire is quoted beside spot fixes. Either way our visit ends in a report, and the decision is yours. Any permitted work then gets a second, official inspection, which we arrange once the permit is pulled.',
       },
     ],
     whyTitle: 'Why North Bend Homeowners Call Us',

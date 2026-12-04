@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'Once the cul-de-sac lights up again and your house in Union is still black, look at your own equipment, because that’s nearly always where the storm did its harm, whether a meter box yanked off the siding or entrance cable flattened by a fallen limb. Census figures say four homes in five here were built since 2000, yet siding can’t stop a branch landing on the drop, and lightning nearby still fries furnace boards. We photograph the damage, then you approve a price before anyone picks up a tool.',
   emergencyParagraph:
-    'In Union, a storm outage shuts down the furnace or AC and leaves the sump pit filling, maybe mid-downpour. Any fallen wire is for 911 and Duke Energy Kentucky or Owen Electric, depending on the street, before us. Phones light up across Boone County next morning, yet most calls still get our electrician that day, weekends too.',
+    'In Union, a storm outage shuts down the furnace or AC and leaves the sump pit filling, maybe mid-downpour. Any fallen wire is for 911 and Duke Energy Kentucky or Owen Electric, depending on the street, to deal with before we step in. Phones light up across Boone County the next morning, yet most calls still get our electrician that day, weekends too.',
   commonIntro:
     'Brand-new siding and young panels still take a beating in storms, and these four repairs come up most in Union:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Union',
-        body: 'From your front step you can count the lit windows on the cul-de-sac, and yours aren’t among them. That pattern tells us the storm hit equipment belonging to you rather than to the utility. Here in Union, the mast, weatherhead, entrance cable, meter box and panel are all the homeowner’s responsibility. The utility puts its own lines right and then holds off, since nobody on a line crew will energise a mangled meter box or a mast folded over the roofline. Your service waits until we repair it and an inspector signs off. We photograph first, repair, arrange the inspection and give the utility the go-ahead to reconnect.',
+        body: 'From your front step you can count the lit windows on the cul-de-sac, and yours aren’t among them. That pattern tells us the storm hit equipment belonging to you rather than to the utility. Here in Union, the mast, weatherhead, entrance cable, meter box and panel are all the homeowner’s responsibility. The utility puts its own lines right and then holds off, since nobody on a line crew will energize a mangled meter box or a mast folded over the roofline, so your service waits until we repair it and an inspector signs off. We photograph first, repair, arrange the inspection and give the utility the go-ahead to reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Union',
@@ -42,7 +42,7 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Call Us After a Storm',
     whyParagraph:
-      'Storm-dark houses go straight into our emergency work, not the routine calendar. Licensed electricians shoot photos for the insurer, rebuild a mast, meter base or cable, stand with the inspector and fix a set price before starting.',
+      'Storm-dark houses go straight into our emergency work, not the routine calendar. Our licensed electricians shoot photos for the insurer, rebuild a mast, meter base or cable, stand with the inspector so power can go back on, and fix a set price before starting.',
     sharedFaqs: [
       {
         q: 'My neighbours in Union have power back, so why am I still dark?',

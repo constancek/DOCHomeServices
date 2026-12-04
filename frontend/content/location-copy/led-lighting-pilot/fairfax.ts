@@ -16,7 +16,7 @@ export const fairfax: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Fairfax. Can I have LED lights installed?',
-      a: 'Replacing a lamp is fine, but new fixtures, dimmers or strips under the cabinets belong to the owner, who approves and books them. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep the electrical fixtures they supply in good and safe working order. We install lights, not leases.',
+      a: 'Replacing a lamp is fine, but new fixtures, dimmers or strips under the cabinets belong to the owner, who approves and books them. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep the electrical fixtures they supply in good and safe working order. Once the owner books the work, we install the lights, and anything about the lease stays between you and them.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Fairfax',
-        body: 'Owners in the village usually reach out after a hall fixture has eaten its third bulb in a year, or once the living room still looks murky with every lamp lit. LED tackles both. Old bulbs made light by heating a thin filament until it glowed, wasting most of their power as warmth, while an LED chip turns current into light almost directly. Less heat reaches tired sockets, the electric bill falls in rooms lit all evening, and ladder trips get rare. Our visit studies the room, proposes fixtures and spots, maps wiring, then installs, checks brightness and verifies code. Try a fresh bulb and the breaker first.',
+        body: 'Owners in the village usually reach out after a hall fixture has eaten its third bulb in a year, or once the living room still looks murky with every lamp lit. LED tackles both. Old bulbs made light by heating a thin filament until it glowed, wasting most of their power as warmth, while an LED chip turns current into light almost directly. Less heat reaches tired sockets, the electric bill falls in rooms lit all evening, and ladder trips get rare. Our visit studies the room, proposes fixtures and spots, maps wiring, then installs, checks brightness and verifies code. If a single light has gone dark, try a fresh bulb and the breaker before booking.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Fairfax',
-        body: 'A humming rotary dimmer is what we meet most in prewar houses in Fairfax. It was made to throttle the heavy draw of incandescent bulbs, so an LED, which sips very little, gets uneven power and flickers or buzzes. A replacement dimmer rated for LED quiets it quickly, and nothing deeper is usually wrong. Shallow plaster boxes, loose toggles and cloth-insulated leads get brought to current code wherever we find them. Strips beneath kitchen cabinets, ceiling cans and a fresh circuit for a cellar or addition are the real wiring work. You okay that cost before we start, and we pull the permit where one is needed.',
+        body: 'A humming rotary dimmer is what we meet most in prewar houses in Fairfax. It was made to throttle the heavy draw of incandescent bulbs, so an LED, which sips very little, gets uneven power and flickers or buzzes. A replacement dimmer rated for LED quiets it quickly, and nothing deeper is usually wrong. Shallow plaster boxes, loose toggles and cloth-insulated leads get brought to current code wherever we find them along the way. The real wiring work is strips beneath kitchen cabinets, ceiling cans and a fresh circuit for a cellar or addition, and for those you okay the cost before we start, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Color Temperature by Room in Fairfax',
@@ -48,11 +48,11 @@ export const fairfax: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED light installation cost in Fairfax?',
-        a: 'LED fixtures have become cheap, so most of what you pay covers skilled time and wire. Ceiling cans, cabinet strips, a fresh circuit or rotary dimmers being replaced all add work, and plaster can add more. Fixture count, how fiddly the house is and the lighting style decide one flat figure, quoted first. Qualifying homeowners may finance.',
+        a: 'LED fixtures have become cheap, so most of what you pay covers skilled time and wire. Ceiling cans, cabinet strips, a fresh circuit or rotary dimmers being replaced all add work, and plaster can add more. Fixture count, how fiddly the house is and the lighting style decide one flat figure, quoted first, which qualifying homeowners may finance.',
       },
       {
         q: 'Why do my new LED bulbs buzz or flicker?',
-        a: 'An aging dimmer is usually behind it. It was built when every bulb pulled a far bigger load, so a frugal LED receives choppy power and pulses or hums. Swapping in a dimmer rated for LED settles it during a short visit. Prewar houses around the village show this more than any other LED complaint.',
+        a: 'An aging dimmer is usually behind it, and in the prewar houses around the village it is the LED complaint we hear more than any other. The old dimmer was built when every bulb pulled a far bigger load, so a frugal LED receives choppy power and pulses or hums. Swapping in a dimmer rated for LED settles it during a short visit.',
       },
       {
         q: 'What color temperature should each room in my house get?',

@@ -4,7 +4,7 @@ export const whiteOak: LocationServiceCopy = {
   localParagraph:
     'Split between Green and Colerain townships, White Oak has housing that is solidly mid-century, with a median of 1968. Houses of that age are on their second or third set of faucet cartridges and toilet guts, and original tub valves behind tile are starting to drip for good. About one in five units is in an apartment building, and roughly three in ten households rent, so landlords call us too. We find the worn part and give you a flat rate before we open anything.',
   emergencyParagraph:
-    'When a toilet floods or a sink supply line pops, water heads for the ceiling or subfloor below and keeps spreading each hour. Shut the main water valve, and walk older family members around the puddle. Pipes along outside walls are at risk after the October 25 first freeze. Most repairs happen the day you call, weekends included.',
+    'When a toilet floods or a sink supply line pops, water heads for the ceiling or subfloor below and keeps spreading each hour. Shut the main water valve first, then walk older family members around the puddle so nobody slips. In the colder months the risk moves to pipes along outside walls, which are exposed after the October 25 first freeze. Most repairs happen the day you call, weekends included.',
   commonIntro:
     'These four signs bring in most of our calls from the mid-century houses and apartments of White Oak.',
   localFaqs: [

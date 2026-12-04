@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Withamsville, an unincorporated slice of Union Township, gives us two distinct repipe jobs. Postwar houses, about three in ten built from 1940 to 1959, can still carry threaded steel narrowed until each faucet sputters. Apartment complexes hold roughly four in ten homes, and renters slightly outnumber owners, so landlords sign off on much of this work. The median home went up in 1980. Owners, landlords and tenants, who should tell management, can all use this page. Once the lines are traced, the owner okays a written price.',
+    'Withamsville, an unincorporated slice of Union Township, gives us two distinct repipe jobs. The median home went up in 1980, but postwar houses, about three in ten built from 1940 to 1959, can still carry threaded steel narrowed until each faucet sputters. Apartment complexes hold roughly four in ten homes, and renters slightly outnumber owners, so landlords sign off on much of this work. Owners, landlords and tenants can all use this page, with tenants passing word to management. Once the lines are traced, the owner okays a written price.',
   commonIntro:
     'In the mid-century houses and the apartment complexes of Withamsville, these complaints come up most:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Withamsville',
-        body: 'Nobody packs up and leaves. In a house the crew advances one room after another, and in a complex one apartment after another, with taps left on wherever possible and the main closed just long enough to splice in new tubing. Figure a few days to a week depending on home size for a house. Renters hear before any shutoff, owners get progress reports, and debris is cleared daily.',
+        body: 'Nobody has to pack up and leave. In a house the crew advances one room after another, and in a complex one apartment after another, with taps left on wherever possible and the main closed just long enough to splice in new tubing. For a house, figure a few days to a week depending on its size. Throughout the job, renters hear before any shutoff, owners get progress reports, and debris is cleared daily.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const withamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What warns that a home in Withamsville needs repiping?',
-        a: 'Drips that come back somewhere new, brown or yellow water, sputtering flow at every faucet, knocking walls and rust on visible lines. In a house from the 1940s or 1950s, two of those together generally mean the old steel is spent. We trace the system and tell you what turned up.',
+        a: 'The warning signs are drips that come back somewhere new, brown or yellow water, sputtering flow at every faucet, knocking walls and rust on visible lines. In a house from the 1940s or 1950s, two of those together generally mean the old steel is spent. We trace the whole system and tell you what turned up before you decide anything.',
       },
       {
         q: 'Will the water be shut off throughout a repipe in Withamsville?',
@@ -52,7 +52,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'What decides the price of repiping a house in Withamsville?',
-        a: 'Home size, the count of sinks, tubs and appliances on the supply, and copper versus PEX. A phone quote would be a guess, since tracing the lines shows the true scope. You receive a priced scope to approve before anything starts, and financing is available if it helps.',
+        a: 'Home size, the count of sinks, tubs and appliances on the supply, and copper versus PEX decide it. A phone quote would be a guess, since only tracing the lines shows the true scope, so you receive a priced scope to approve before anything starts, and financing is available if it helps.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in West Price Hill',
-        body: 'Most houses in West Price Hill have the cooling coil riding on the gas furnace, so the work starts in the basement. We replace a grey filter and put a light on the coil. Water poured into the condensate line should reach the floor drain, and the tray under the coil gets checked for rust. Outside, we hose the condenser coil, pull the weeds and see whether the pad has slid on the slope. Low refrigerant pressure means a leak, quoted on its own. We test the capacitor, contactor, wiring, blower and thermostat, measure airflow upstairs, run a cooling cycle and replace nothing without your yes.',
+        body: 'Most houses in West Price Hill have the cooling coil riding on the gas furnace, so the work starts in the basement, where we replace a gray filter and put a light on the coil. Water poured into the condensate line should reach the floor drain, and the tray under the coil gets checked for rust. Outside, we hose the condenser coil, pull the weeds and see whether the pad has slid on the slope. Low refrigerant pressure means a leak, which is quoted on its own. We also test the capacitor, contactor, wiring, blower and thermostat, measure airflow upstairs and run a cooling cycle, and we replace nothing without your yes.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',

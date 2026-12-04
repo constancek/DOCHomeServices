@@ -31,11 +31,11 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend on it when allergies or asthma are part of daily life, when the place smells musty or stale with the windows shut, or when pets and quick-returning dust have taken over. Dry heating-season air that leaves everyone with static is a fair reason too. Hold off when the filter hasn’t been changed in ages, because a new one might be the whole fix, and use a portable unit if just one room is stuffy. If mold is coming from a leak that hasn’t been fixed, that repair comes before anything we install. Day to day, a clean filter and running the bathroom fan do a lot.',
+        body: 'Spend on it when allergies or asthma are part of daily life, when the place smells musty or stale with the windows shut, or when pets and quick-returning dust have taken over; dry heating-season air that leaves everyone with static is a fair reason too. Hold off when the filter hasn’t been changed in ages, because a new one might be the whole fix, and use a portable unit if just one room is stuffy. If mold is coming from a leak that hasn’t been fixed, that repair comes before anything we install. Whatever you decide, a clean filter and running the bathroom fan do a lot day to day.',
       },
       {
         title: 'Humidity and Filtration for Homes in Summerside',
-        body: 'Western Clermont County gets the same Ohio Valley pattern as the rest of the region, muggy in July and dry once the furnace runs in winter. Dehumidifiers fitted to the HVAC system deal with the summer half and stop mildew in closets and lower levels. A furnace humidifier handles winter dryness. Whole-home purification or a media filter reaches every room on the ducts, trapping germs, pet dander and odors.',
+        body: 'Western Clermont County gets the same Ohio Valley pattern as the rest of the region, muggy in July and dry once the furnace runs in winter, so the fix comes in two halves. Dehumidifiers fitted to the HVAC system deal with the summer side and stop mildew in closets and lower levels, while a furnace humidifier handles winter dryness. Alongside both, whole-home purification or a media filter reaches every room on the ducts, trapping germs, pet dander and odors.',
       },
     ],
     whyTitle: 'Why Residents in Summerside Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How often should we replace our HVAC filter?',
-        a: 'Replace it once it looks dirty, which you can only tell by pulling it out. A pet in the house, lots of cooking or long runs of heating and cooling fill it faster. If the pleats have gone grey, it’s due; if they’re still light, leave it in.',
+        a: 'Replace it once it looks dirty, which you can only tell by pulling it out. A pet in the house, lots of cooking or long runs of heating and cooling fill it faster. If the pleats have gone gray, it’s due; if they’re still light, leave it in.',
       },
     ],
   },

@@ -31,16 +31,16 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Loveland',
-        body: 'In Loveland, plenty of fan complaints end with a screwdriver. Tighten the screws holding each blade iron, recheck the bracket, and stick on the little weights from whatever balancing kit came in the carton. A dead remote often just wants a fresh battery. Look at which speed the pull chain landed on and whether somebody bumped the wall switch. Seasons change with the slider on the motor housing. Leave us a box put in for a light, any new run of cable or extra switch, great-room heights, and motors that hum, smell scorched or make bulbs sag. Our crews handle Recessed Lighting and Lighting Fixture Installation as well.',
+        body: 'In Loveland, plenty of fan complaints end with a screwdriver. Tighten the screws holding each blade iron, recheck the bracket, and stick on the little weights from whatever balancing kit came in the carton. When the fan won’t answer at all, a dead remote often just wants a fresh battery, so check that along with which speed the pull chain landed on and whether somebody bumped the wall switch. Changing direction for the season takes only the slider on the motor housing. Leave us the jobs past that point: a box put in for a light, any new run of cable or extra switch, great-room heights, and motors that hum, smell scorched or make bulbs sag. Our crews handle Recessed Lighting and Lighting Fixture Installation as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Loveland',
-        body: 'Heat drifts up and gathers near the top of a great room, so people on the sofa below feel the chill while the landing stays warm. Flip the motor to its winter setting and keep it on low. The blades push that trapped heat down along the walls, the temperature evens out, and the furnace cycles less often. Bedrooms over the garage notice it as well. A securely anchored fan handles both directions year round.',
+        body: 'Heat drifts up and gathers near the top of a great room, so people on the sofa below feel the chill while the landing stays warm. Flipping the motor to its winter setting and keeping it on low fixes that, because the blades push the trapped heat down along the walls, the temperature evens out, and the furnace cycles less often. Bedrooms over the garage, which tend to run cold, notice it as well. Since the fan works in both directions year round, it needs to be securely anchored for either one.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Ceiling Fans',
     whyParagraph:
-      'Before a fan leaves its carton, our licensed electrician sees what your ceiling box is fastened to. If weights alone fix things, we’ll say so. Otherwise it’s anchored, wired to code and balanced for an agreed flat price.',
+      'Before a fan leaves its carton, our licensed electrician sees what your ceiling box is fastened to. If weights alone fix things, we’ll say so; otherwise the box gets anchored, and the fan is wired to code and balanced for an agreed flat price.',
     sharedFaqs: [
       {
         q: 'What sets the price of a ceiling fan job in Loveland?',

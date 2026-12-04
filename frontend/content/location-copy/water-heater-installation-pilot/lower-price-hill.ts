@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Lower Price Hill is mostly rented and mostly old, so replacing a water heater is usually the owner’s decision. Census figures show 82.7% of homes are rented and 64.9% date from 1939 or earlier. Many units sit in two- to four-unit buildings on State Avenue and West Eighth Street, often with a heater per unit, some down in basements on old flues and others wedged into upstairs closets. If one part will get a heater running again, we price that before talking replacement.',
   emergencyParagraph:
-    'Old floors let a leak travel. Turn the cold valve above the tank off, then the gas valve or breaker. Gas smell: get out, leave switches and pilots alone, call the gas company from the street. Carbon monoxide alarm: everybody outside first. Infants, older neighbors and anyone sick need hot water back quickest. Same-day replacement on most calls, weekends included.',
+    'Old floors let a leak travel, so turn the cold valve above the tank off first, then the gas valve or breaker. If you smell gas, get out, leave switches and pilots alone and call the gas company from the street. If the carbon monoxide alarm sounds, everybody goes outside first. Infants, older neighbors and anyone sick need hot water back quickest, and most calls get a same-day replacement, weekends included.',
   commonIntro:
     'Most heaters in Lower Price Hill serve a single unit in a small, old building. Signs one should be replaced:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Lower Price Hill',
-        body: 'Match each heater to its unit: how many tenants, how many bathrooms, and the morning crunch. Stick with the unit’s current fuel; converting a rental from electric to gas or the reverse means new piping or wiring. We look over the vent and gas supply, or the electrical circuit, before pricing. The City of Cincinnati Department of Buildings & Inspections issues the permit, and we take care of filing. Old tanks go out with us, not into the hallway. Tankless seldom fits these buildings, and we don’t push it.',
+        body: 'Match each heater to its unit: how many tenants, how many bathrooms, and the morning crunch when they all want hot water at once. Stick with the unit’s current fuel, because converting a rental from electric to gas or the reverse means new piping or wiring. Before pricing, we look over the vent and gas supply, or the electrical circuit, so the quote reflects what the unit actually has. The City of Cincinnati Department of Buildings & Inspections issues the permit, and we take care of filing it. When the job is done, old tanks go out with us, not into the hallway. Tankless seldom fits these buildings, and we don’t push it.',
       },
       {
         title: 'Financing a New Water Heater in Lower Price Hill',
-        body: 'Owners can finance a replacement heater, get an instant credit decision, and pay it off early with no penalty. Many landlords use it to replace tanks in several units at once rather than waiting for each one to quit on a tenant. Since the flat-rate price is approved before work begins, nobody in the building has to sit around waiting on a dead tank.',
+        body: 'Owners can finance a replacement heater, get an instant credit decision, and pay it off early with no penalty. Many landlords use that to replace tanks in several units at once rather than waiting for each one to quit on a tenant. And because the flat-rate price is approved before work begins, the install can go ahead without delay, so nobody in the building has to sit around waiting on a dead tank.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the old two- to four-unit buildings between State Avenue and the creek, basement flues and upstairs closets alike. Licensed, insured technicians, background checks for every employee, an owner-approved flat price, and no overtime fees.',
+      'We know the old two- to four-unit buildings between State Avenue and the creek, from the basement flues to the upstairs closets. Our technicians are licensed and insured, every employee passes a background check, and the owner approves a flat price with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you arrive at the price of a new heater for a unit?',

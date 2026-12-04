@@ -4,7 +4,7 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'Melbourne is a small river city of older houses; its median home dates to 1958, and about three in ten were standing before 1940, per Census figures. Many of those still exhaust the furnace up an old chimney, which a tankless heater can’t join, so it gets its own wall vent. Few homes here heat with utility gas, so an electric model is sometimes the realistic choice, and an older panel may need upgrading to carry one. We check both first, then give a set price.',
   emergencyParagraph:
-    'Water running off the heater or a fitting: close the cold valve under it, then gas or breaker. Gas smell: get out, leave every switch alone, don’t relight, call the gas company outdoors. Carbon monoxide alarm: family out first. A baby or a frail grandparent shouldn’t sit without hot water; most calls get a truck that day, weekends included.',
+    'If water is running off the heater or a fitting, close the cold valve under it, then the gas or breaker. If you smell gas, get out, leave every switch alone, don’t relight anything, and call the gas company from outdoors. A carbon monoxide alarm means the family gets out first. A baby or a frail grandparent shouldn’t sit without hot water, and most calls get a truck that day, weekends included.',
   commonIntro:
     'Along the river in Melbourne, a tankless call usually starts with one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Melbourne, and When You Don’t Need It',
-        body: 'Eliminate the easy culprits first. Breaker on, and for gas models, the valve open. Gas units need electricity too, so a tripped GFCI, an unplugged cord or a power cut along the river road leaves them cold. Find the screen where cold water enters, then rinse off any sediment. A barely opened tap may not trip the burner or elements, and a short cold spell between showers is ordinary. Phone us for codes that repeat, lukewarm or seesawing water, shutoffs mid-shower, ignition or flame sensor trouble, scale, or moisture around the unit. We weigh repair against replacement for that heater and price each.',
+        body: 'Eliminate the easy culprits first: the breaker should be on, and for gas models, the gas valve open. Gas units need electricity too, so a tripped GFCI, an unplugged cord or a power cut along the river road leaves them cold. If power isn’t the problem, find the screen where cold water enters and rinse off any sediment. A barely opened tap may not trip the burner or elements, and a short cold spell between showers is ordinary. Phone us for codes that repeat, lukewarm or seesawing water, shutoffs mid-shower, ignition or flame sensor trouble, scale, or moisture around the unit. We weigh repair against replacement for that heater and price each.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Melbourne',
@@ -42,7 +42,7 @@ export const melbourne: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Older riverside houses with mixed fuel setups are everyday work for our crews in Melbourne. Licensed and insured, family owned since 1993, and if a job falls short we make it right or you don’t pay.',
+      'Older riverside houses with mixed fuel setups are everyday work for our crews in Melbourne. We’re licensed and insured and have been family owned since 1993, and if a job falls short we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a tankless install in Melbourne?',
@@ -50,7 +50,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'Is tankless right for an older house like mine?',
-        a: 'It can be. We count fixtures used together and check the gas line and a vent path, or the electric panel. When the work required is big and the gain slight, or your current tank still does its job, a tank remains the better buy.',
+        a: 'It can be. To find out, we count fixtures used together and check the gas line and a vent path, or the electric panel. When the work required is big and the gain slight, or your current tank still does its job, a tank remains the better buy.',
       },
       {
         q: 'What maintenance does a tankless water heater need?',

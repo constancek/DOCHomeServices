@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Founded in 1817, Mount Healthy is old, but its typical house came after the war, and Census figures place the median year built at 1956. Close to three in ten went up before 1940, and those may still carry knob-and-tube or cloth wire with no ground behind their two-prong outlets. A 1950s or 1960s kitchen was seldom given enough circuits for today. Half the homes are rented. Testing is step one, a clean result gets reported honestly, and scope and flat price go on paper first.',
+    'Founded in 1817, Mount Healthy is old, but its typical house came after the war, and Census figures place the median year built at 1956. Close to three in ten went up before 1940, and those may still carry knob-and-tube or cloth wire with no ground behind their two-prong outlets. A 1950s or 1960s kitchen was seldom given enough circuits for today. Half the homes are rented, so the call may come from a landlord as often as from a family living there. Either way, testing is step one, a clean result gets reported honestly, and the scope and flat price go on paper first.',
   commonIntro:
     'Across the city, in its older houses and its post-war ones alike, these are the signs that usually start the conversation.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mount Healthy',
-        body: 'Rewiring strips out cable whose insulation has broken down and connections that have worked loose, cutting the fire risk in a house lived in for generations. Faulty wiring ranks with the leading causes of house fires. New circuits take more load without overheating, and grounded receptacles replace the two-prong kind common in the older houses around town. Everything meets current code, which counts when you sell or sign a new tenant. The whole system turns steadier and makes room for central air, a heat pump, new lighting and smart devices.',
+        body: 'Rewiring strips out cable whose insulation has broken down and connections that have worked loose, cutting the fire risk in a house lived in for generations, and that matters because faulty wiring ranks with the leading causes of house fires. The new circuits take more load without overheating, and grounded receptacles replace the two-prong kind common in the older houses around town. Everything meets current code, which counts when you sell or sign a new tenant. With the whole system steadier, there is room for central air, a heat pump, new lighting and smart devices.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Healthy',
-        body: 'An old house can surprise us in either direction, so our meter sets the scope. When trouble sits in a handful of runs, one bedroom, a kitchen begging for appliance lines, or a set of ungrounded receptacles, the fix stays partial. Should original cable fill the walls, or knob-and-tube appear room after room, you’ll see a whole-house figure next to the smaller one, covering new breakers, evened-out circuits and a larger panel when yours is full. Do a quick look first. One popped GFCI can silence receptacles in other rooms. And a fuse box wired to healthy cable may call for a new panel only.',
+        body: 'An old house can surprise us in either direction, so our meter sets the scope. When trouble sits in a handful of runs, one bedroom, a kitchen begging for appliance lines, or a set of ungrounded receptacles, the fix stays partial. Should original cable fill the walls, or knob-and-tube turn up room after room, you’ll see a whole-house figure next to the smaller one, covering new breakers, evened-out circuits and a larger panel when yours is full. Do a quick look of your own first, because one popped GFCI can silence receptacles in other rooms. And a fuse box wired to healthy cable may call for a new panel only, not a rewire.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Healthy',
@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will it cost to rewire my house in Mount Healthy?',
-        a: 'Pricing is flat, and it comes once testing wraps up. Bigger houses, extra circuits, stubborn wall and ceiling access, or a panel needing work raise the total. Alongside it sits a partial option, and neither begins without your go-ahead.',
+        a: 'Pricing is flat, and it comes once testing wraps up. Bigger houses, extra circuits, stubborn wall and ceiling access, or a panel needing work raise the total. Alongside that full price we give you a partial option to compare, and neither begins without your go-ahead.',
       },
       {
         q: 'Will my family need to move out during a rewire in Mount Healthy?',

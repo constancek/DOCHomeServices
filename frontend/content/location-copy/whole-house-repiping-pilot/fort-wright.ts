@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'In Fort Wright, repiping often grows out of a remodel. Once a kitchen or bath sits stripped to studs, owners ask whether the supply behind it should go as well. Census figures place the median house in 1974, with a fair number from the 1940s and 1950s, so older ones may still carry threaded steel while newer ones mainly need replacing after chronic drips or failing plastic tubing. Roughly seven in ten homes are owner-occupied. Our plumber surveys every run, then you approve a paper figure.',
+    'In Fort Wright, repiping often grows out of a remodel. Once a kitchen or bath sits stripped to studs, owners ask whether the supply behind it should go as well. Census figures place the median house in 1974, with a fair number from the 1940s and 1950s, so older ones may still carry threaded steel while newer ones mainly need replacing after chronic drips or failing plastic tubing. Roughly seven in ten homes are owner-occupied, so most of these calls come from the people who will live with the new pipe. Our plumber surveys every run, then you approve a paper figure.',
   commonIntro:
     'Among the mid-century and newer houses of this Kenton County city, owners usually reach us over one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fortWright: LocationServiceCopy = {
     },
     {
       q: 'Do houses from the 1970s in Fort Wright still need repiping?',
-      a: 'Some do, though rarely from rust. A house carrying polybutylene, or one patched after drip upon drip in scattered spots, frequently ends up cheaper over time with complete replacement than with another round of fixes. Our plumber names the tubing, reviews past drips and recommends what suits.',
+      a: 'Some do, though rarely from rust. A house carrying polybutylene, or one patched after drip upon drip in scattered spots, frequently ends up cheaper over time with complete replacement than with another round of fixes. To tell which case yours is, our plumber names the tubing, reviews past drips and recommends what suits.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Fort Wright',
-        body: 'Most owners stay put, even while a remodel and a repipe run side by side. Crews work one area at a time, keeping faucets running apart from short tie-in breaks. Replacement itself spans a few days to a week depending on home size. You hear about each stage as it starts, and every evening the work zone is swept and tools are stacked aside.',
+        body: 'Most owners stay put, even while a remodel and a repipe run side by side, because crews work one area at a time and the faucets keep running apart from short tie-in breaks. Replacement itself spans a few days to a week depending on home size. You hear about each stage as it starts, and every evening the work zone is swept and tools are stacked aside.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How do you price a repipe in Fort Wright?',
-        a: 'House size, fixture count and PEX versus copper decide it. After our survey you get a paper figure, and crews start only once you approve. Repiping varies too much to price fairly by phone. Financing is an option.',
+        a: 'House size, fixture count and PEX versus copper decide it, and repiping varies too much from house to house to price fairly by phone. After our survey you get a figure on paper, crews start only once you approve it, and financing is an option if you want it.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Fort Mitchell',
-        body: 'Whatever is screwed to the building runs at line voltage, so porch lanterns, the light over a side or back door, garage fixtures and motion floods. Whatever is staked in the ground runs low-voltage from a 12-volt transformer, so walk lights down to the sidewalk, step lights on porch or deck stairs and uplights for the big shade trees on the older streets. Fixtures bought for indoor use corrode on an outside wall within a season or two, so every one we install is labeled for wet locations. LED keeps the draw down. If a lantern quits, try a new bulb, the wall switch and the breaker first.',
+        body: 'Whatever is screwed to the building runs at line voltage, so porch lanterns, the light over a side or back door, garage fixtures and motion floods. Whatever is staked in the ground runs low-voltage from a 12-volt transformer, so walk lights down to the sidewalk, step lights on porch or deck stairs and uplights for the big shade trees on the older streets. Fixtures bought for indoor use corrode on an outside wall within a season or two, so every one we install is labeled for wet locations, and LED lamps keep the draw down on both kinds of circuit. If a lantern quits later, try a new bulb, the wall switch and the breaker first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Fort Mitchell',

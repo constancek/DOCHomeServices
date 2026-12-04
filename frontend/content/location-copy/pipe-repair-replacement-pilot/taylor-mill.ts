@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Taylor Mill, the Kenton County city wrapped by Covington on three sides, has two housing generations. The median house dates to 1975 by Census figures, but about three in ten went up in the postwar years, when galvanized feed pipe was standard, and roughly four in ten arrived late in the century, where joints and valves cause most leaks. Eight in ten homes are single detached houses, mostly lived in by their owners. We locate the leak, explain it and put a flat rate in writing before any cutting.',
   emergencyParagraph:
-    'Where a supply line runs through an exterior wall or a crawl space, a deep freeze can split it, and it gushes once it thaws until somebody closes the main. Do that first. NOAA normals put the January low in the region near 23°F. Most burst pipes in Taylor Mill get our plumber that same day, weekends included.',
+    'Where a supply line runs through an exterior wall or a crawl space, a deep freeze can split it, and once it thaws it gushes until somebody closes the main, so do that first. Those freezes are a regular risk, with NOAA normals putting the January low in the region near 23°F. Most burst pipes in Taylor Mill get our plumber that same day, weekends included.',
   commonIntro:
     'The postwar houses and the newer ones in Taylor Mill tend to show pipe damage in these four ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Taylor Mill',
-        body: 'Postwar and newer houses here break down in different ways. In the older group, galvanized feed pipe narrows with rust and weeps at the threads, while the iron drains of that era crack and snag debris. In houses from the 1980s and 1990s, the pipe is usually still sound and the weak points are solder joints, stop valves and fixture hoses. Lines inside an exterior wall, or in a crawl space where a house has one, can freeze. Supermarket drain openers are hard on old iron. Each of these takes different work, so we confirm the cause before we price it.',
+        body: 'Postwar and newer houses here break down in different ways. In the older group, galvanized feed pipe narrows with rust and weeps at the threads, while the iron drains of that era crack and snag debris. In houses from the 1980s and 1990s, the pipe is usually still sound and the weak points are solder joints, stop valves and fixture hoses. Either age can lose a line to freezing inside an exterior wall, or in a crawl space where a house has one. Supermarket drain openers add to the wear and are especially hard on old iron. Because each of these problems takes different work, we confirm the cause before we price it.',
       },
       {
         title: 'Pipe Repair or Replacement in Taylor Mill',
-        body: 'One weeping joint, a worn stop or a short bad length gets repaired, and healthy pipe stays where it is. Galvanized rusted through, or a drain that has split or caved in, gets replaced rather than patched again. A buried line can sometimes be renewed trenchless, depending on its route, which means less digging. In a postwar house where galvanized is failing room after room, a whole-house repipe may prove better value over time. The figure is written down before any cutting, and the new pipe is pressure tested before we leave.',
+        body: 'One weeping joint, a worn stop or a short bad length gets repaired, and healthy pipe stays where it is. Pipe that is past saving is a different case: galvanized rusted through, or a drain that has split or caved in, gets replaced rather than patched again. If the bad line is buried, it can sometimes be renewed trenchless, depending on its route, which means less digging in the yard. And in a postwar house in Taylor Mill where galvanized is failing room after room, a whole-house repipe may prove better value over time than chasing each leak. Whichever fits, the figure is written down before any cutting, and the new pipe is pressure tested before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Taylor Mill',

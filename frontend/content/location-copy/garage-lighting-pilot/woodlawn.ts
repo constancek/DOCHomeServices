@@ -8,7 +8,7 @@ export const woodlawn: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'How do I keep garage lights bright with all the dust in Woodlawn?',
-      a: 'Wipe the lenses down every so often, because a garage stirs up more dust than most rooms and the film dims the light. Integrated LED fixtures carry no bulb, so when one finally stops, we replace the unit. Sealed fixtures near the big door gather less grit.',
+      a: 'Wipe the lenses down every so often, because a garage stirs up more dust than most rooms and the film dims the light. Sealed fixtures near the big door gather less grit, so they are worth choosing for that spot. Integrated LED fixtures carry no bulb to swap, so when one finally stops, we replace the unit.',
     },
     {
       q: 'Who books new garage lights for a rented house in Woodlawn?',
@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Woodlawn',
-        body: 'For most garages in Woodlawn, flat LED panels go over the storage and shop-style fixtures over any bench. They give strong light from less electricity, hardly warm up and outlive incandescent bulbs, so nobody is up a ladder each season. A garage without heat needs fixtures rated to start cold, since NOAA normals tally close to 100 nights each year at or under freezing. Color around 4000K looks crisp. Dust and bumps come with garages, so we pick sealed, sturdy housings. We plan around how you use the space, check the wiring, then place, install and test.',
+        body: 'For most garages in Woodlawn, flat LED panels go over the storage and shop-style fixtures over any bench. They give strong light from less electricity, hardly warm up and outlive incandescent bulbs, so nobody is up a ladder each season. A garage without heat needs fixtures rated to start cold, since NOAA normals tally close to 100 nights each year at or under freezing. Color around 4000K looks crisp, and because dust and bumps come with garages, we pick sealed, sturdy housings. We plan around how you use the space, check the wiring, then place, install and test.',
       },
       {
         title: 'Garage Lighting Layouts in Woodlawn',
@@ -35,7 +35,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Woodlawn',
-        body: 'Outdoors, a weatherproof light above the overhead door and more down the drive make coming home after dark easier, with motion sensors so nobody leaves them burning. If the garage circuit is shared or overloaded, a dedicated one goes in at a price you see first, and outlets for tools join that visit so you skip a second trip and permit. Any permit needed, we pull.',
+        body: 'Outdoors, a weatherproof light above the overhead door and more down the drive make coming home after dark easier, with motion sensors so nobody leaves them burning. If the garage circuit is shared or overloaded, a dedicated one goes in at a price you see first, and outlets for tools join that visit so you skip a second trip and permit. We pull any permit the work needs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'Which garage lights work best in Woodlawn?',
-        a: 'LED panels or shop-style fixtures, cold-rated if the garage stays unheated. They stand up to dust, swings in temperature and the odd bump from a ladder. Integrated units only need a wipe now and then, and the whole fixture gets replaced once it fails.',
+        a: 'LED panels or shop-style fixtures work best, cold-rated if the garage stays unheated. They stand up to dust, swings in temperature and the odd bump from a ladder. Integrated units only need a wipe now and then, and the whole fixture gets replaced once it fails.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Newtown',
-        body: 'Nearly all new fixtures use LED, so the light stays even, the power draw falls, the fixture runs cool and bulbs last for ages. A vanity light should light your face from the front instead of casting shadows from above. Kitchens with an island do well with a ceiling fixture and pendants together. Living rooms want a ceiling light plus lamps, and the front steps need enough light to see them.',
+        body: 'Nearly all new fixtures use LED, so the light stays even, the power draw falls, the fixture runs cool and bulbs last for ages. Where each fixture goes matters as much as what’s in it. A vanity light should light your face from the front instead of casting shadows from above, and a kitchen with an island does well with a ceiling fixture and pendants working together. Living rooms want a ceiling light plus lamps, and outside, the front steps need enough light to see each one.',
       },
     ],
     whyTitle: 'Why Village Homeowners in Newtown Choose Us for Light Fixtures',

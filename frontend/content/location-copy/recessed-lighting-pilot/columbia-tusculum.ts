@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, much of our recessed lighting work lands mid-renovation, with an old house’s ceiling peeled back and fresh cable easy to pull. Columbia was settled in 1788, and the housing shows it. Census figures give the wider area a median build year of 1942, and nearly half its homes predate 1940, though newer houses have since climbed the Tusculum hillsides. Most residents own the detached house they live in. Open joists or finished plaster, we pencil each light onto the ceiling and agree the cost first.',
+    'In Columbia-Tusculum, much of our recessed lighting work lands mid-renovation, with an old house’s ceiling peeled back and fresh cable easy to pull. That makes sense given the age of the place. Columbia was settled in 1788, and the housing shows it: Census figures give the wider area a median build year of 1942, and nearly half its homes predate 1940, though newer houses have since climbed the Tusculum hillsides. Most residents own the detached house they live in, so the ceiling work is theirs to plan. With open joists or finished plaster alike, we pencil each light onto the ceiling and agree the cost first.',
   commonIntro:
     'Restored old houses on the low ground and newer homes up the hill both turn up on our list in Columbia-Tusculum.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Columbia-Tusculum',
-        body: 'Renovation is the ideal moment, since boxes, cable and housings all go in before anyone hangs new board. Finished plaster, by contrast, means fishing wire through tight bays from below. Under an attic, any can that touches insulation needs an insulation-contact rating, and a fire-rated ceiling stays closed until there’s a plan to preserve it. Expect a dedicated circuit or at minimum a load test, with old wiring protected throughout. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in this part of the city, and we file and schedule it.',
+        body: 'Renovation is the ideal moment, since boxes, cable and housings all go in before anyone hangs new board. Finished plaster, by contrast, means fishing wire through tight bays from below. Under an attic, any can that touches insulation needs an insulation-contact rating, and a fire-rated ceiling stays closed until there’s a plan to preserve it. Expect a dedicated circuit or at minimum a load test, with old wiring protected throughout. Where the work needs a permit, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in this part of the city, and we file and schedule it.',
       },
       {
         title: 'LED Recessed Lighting by Room in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, LED cans in a renovated kitchen light the island and the long run of counters evenly. Accent trims pick out brick or a bookcase. Bathrooms get a damp-rated fixture above the tub. A narrow hallway in a hillside home brightens from door to door. LEDs need less power than older bulbs and rarely need replacing, handy under tall old ceilings.',
+        body: 'In Columbia-Tusculum, the cans go where each room needs them. LED cans in a renovated kitchen light the island and the long run of counters evenly, accent trims pick out brick or a bookcase, and bathrooms get a damp-rated fixture above the tub. Even a narrow hallway in a hillside home brightens from door to door. LEDs need less power than older bulbs and rarely need replacing, which is handy under tall old ceilings where every bulb change means a ladder.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Recessed Lighting',

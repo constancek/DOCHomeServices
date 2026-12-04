@@ -31,7 +31,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A purifier, dehumidifier or ventilation upgrade makes sense for a family with asthma, allergy sufferers, indoor dogs or cats, a lower level that smells of mildew, or dust that’s back on the TV stand in two days. Cracked lips and shocks every winter count as well. Hold off if the only issue is a clogged filter, since replacing it might end the complaint. A single stuffy home office can get by with a portable unit. Water dripping somewhere behind mold means fixing that leak before calling us. A gas odor or carbon monoxide alarm is emergency territory. Swap dirty filters and run your exhaust fans meanwhile.',
+        body: 'A purifier, dehumidifier or ventilation upgrade makes sense for a family with asthma, allergy sufferers, indoor dogs or cats, a lower level that smells of mildew, or dust that’s back on the TV stand in two days. Cracked lips and shocks every winter count as well. Hold off if the only issue is a clogged filter, since replacing it might end the complaint, and a single stuffy home office can get by with a portable unit. Water dripping somewhere behind mold comes ahead of any equipment, so fix that leak before calling us, and a gas odor or carbon monoxide alarm is emergency territory. In the meantime, swap dirty filters and run your exhaust fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Loveland',
@@ -48,7 +48,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Which signs suggest the air in a house is unhealthy?',
-        a: 'Watch for itchy eyes and congestion that are worse inside, a flat or mildewy smell, and dust that settles again almost as soon as you clear it. Fog on the inside of windows means too much moisture. Shocks from door handles and dry skin in winter mean too little.',
+        a: 'Watch for itchy eyes and congestion that are worse inside, a flat or mildewy smell, and dust that settles again almost as soon as you clear it. Moisture gives signs at both extremes: fog on the inside of windows means too much of it, while shocks from door handles and dry skin in winter mean too little.',
       },
       {
         q: 'What’s the right time to swap the furnace filter?',

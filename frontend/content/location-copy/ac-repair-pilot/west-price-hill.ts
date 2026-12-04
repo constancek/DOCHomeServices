@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most West Price Hill AC calls are in houses built from the 1940s through the 1960s, with central air added later beside a gas furnace in the basement. Census figures put nearly half the homes in that window, and their ducts were often sized for heat alone, so upstairs rooms lag. About half the households rent, so a landlord often approves the work. A replacement needs a mechanical permit from Cincinnati Buildings & Inspections, which we pull. We find the fault and price it before starting.',
+    'Most AC calls in West Price Hill are in houses built from the 1940s through the 1960s, with central air added later beside a gas furnace in the basement. Census figures put nearly half the homes in that window, and their ducts were often sized for heat alone, so upstairs rooms lag. About half the households rent, so a landlord often approves the work, and if it comes to a replacement, that needs a mechanical permit from Cincinnati Buildings & Inspections, which we pull. Whatever the job, we find the fault and price it before starting.',
   emergencyParagraph:
-    'About 21 days a year reach 90 degrees in the Cincinnati area, according to the National Weather Service. In West Price Hill, tenants in hillside two-families and apartment buildings depend on a landlord when the cooling quits, and older residents feel it first. We repair central air and heat pumps, usually the same day, weekends included.',
+    'About 21 days a year reach 90 degrees in the Cincinnati area, according to the National Weather Service, and older residents feel those days first. In West Price Hill, tenants in hillside two-families and apartment buildings depend on a landlord when the cooling quits, and the owner’s call to us is what gets the air back on. We repair central air and heat pumps, usually the same day, weekends included.',
   commonIntro:
     'Most West Price Hill homes date from 1940 to 1969, and that era shapes the AC faults we find:',
   localFaqs: [
     {
       q: 'Does West Price Hill’s hillside terrain affect AC repair?',
-      a: 'It can. On a sloped lot, a condenser pad can settle or tip, which strains the refrigerant lines and the wiring. The U.S. Geological Survey says slides are widespread on the steeper hillsides around Cincinnati. We check that the pad is level whenever we work on the outdoor unit.',
+      a: 'It can. The U.S. Geological Survey says slides are widespread on the steeper hillsides around Cincinnati, and on a sloped lot a condenser pad can settle or tip, which strains the refrigerant lines and the wiring. So whenever we work on the outdoor unit, we check that the pad is level.',
     },
     {
       q: 'Are 1950s West Price Hill houses hard to fit with a new AC?',
@@ -29,11 +29,11 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some warm-house problems need no technician. Change a clogged filter, confirm the thermostat is on cool and reset a tripped breaker once, and you may be done. Renters, who make up just over half of West Price Hill households, should tell the landlord before booking anyone, since the owner holds the system and approves the work. Bring a technician in if the outdoor unit hums with its fan stopped or frost forms on the copper line. A second breaker trip is another reason. We find the cause, show it to you and quote a flat rate for approval, then measure cooling at the vents after the fix.',
+        body: 'Some warm-house problems need no technician. Change a clogged filter, confirm the thermostat is on cool and reset a tripped breaker once, and you may be done. Renters, who make up just over half of West Price Hill households, should tell the landlord before booking anyone, since the owner holds the system and approves the work. Bring a technician in if the outdoor unit hums with its fan stopped, frost forms on the copper line or the breaker trips a second time. We find the cause, show it to you and quote a flat rate for approval, then measure cooling at the vents after the fix.',
       },
       {
         title: 'Repair or Replace a 1950s AC in West Price Hill?',
-        body: 'The house may be from 1951, but the condenser on it probably isn’t, so read its label. A system under about 12 years old with one failed part is a repair. One that has lost its compressor, or still runs on R-22, is a replacement candidate: the EPA says R-22 hasn’t been made or imported in the US since 2020, so recharging an old unit gets expensive. On any replacement, have the ducts checked, because 1950s supply runs often can’t carry the airflow of a larger new unit. Meanwhile, hosing grime off the outdoor coil yourself trims the electric bill.',
+        body: 'The house may be from 1951, but the condenser on it probably isn’t, so read its label. A system under about 12 years old with one failed part is a repair. One that has lost its compressor, or still runs on R-22, is a replacement candidate: the EPA says R-22 hasn’t been made or imported in the US since 2020, so recharging an old unit gets expensive. On any replacement, have the ducts checked, because 1950s supply runs often can’t carry the airflow of a larger new unit. Whichever way you go, the outdoor coil rewards a little care, and hosing the grime off it yourself trims the electric bill.',
       },
     ],
     whyTitle: 'Why West Price Hill Homeowners Call Us',
@@ -50,7 +50,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Why is my West Price Hill AC blowing warm air?',
-        a: 'Check the breaker and filter first. If the outdoor fan isn’t turning, a failed capacitor is likely. If it is turning, suspect a refrigerant leak. On a hillside lot, also look at the line set where it enters the house, since a shifted pad can kink it and a kinked line leaves the vents blowing warm.',
+        a: 'Check the breaker and filter first, since either one can stop the cooling. If both are fine and the outdoor fan isn’t turning, a failed capacitor is the likely cause; if the fan is turning, suspect a refrigerant leak. On a hillside lot, also look at the line set where it enters the house, because a shifted pad can kink it, and a kinked line leaves the vents blowing warm.',
       },
     ],
   },

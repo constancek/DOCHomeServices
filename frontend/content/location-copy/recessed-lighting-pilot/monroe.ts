@@ -12,7 +12,7 @@ export const monroe: LocationServiceCopy = {
     },
     {
       q: 'Can downlights replace a builder dome fixture in Monroe?',
-      a: 'Yes, and we do it constantly. If the existing box sits where the new plan needs light, we reuse its spot; if not, we cap and cover it properly. Under the attic, every housing gets an insulation-contact listing because blown fill lies right on top.',
+      a: 'Yes, and we do it constantly. The new layout decides what happens to the old box: if it sits where the plan needs light, we reuse its spot, and if not, we cap and cover it properly. Above that ceiling, blown fill in the attic lies right on top of the fixtures, so every housing we put in carries an insulation-contact listing.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Monroe',
-        body: 'Builder packages tend to center one fixture per room, so corners stay dim and counters fall into shade. Lamp-dependent rooms, a gloomy island and a basement needing uniform light are what bring most calls. Gaps are where results are won or lost. Too sparse shows dusky bands; too dense bleaches everything flat. We look at framing and how your household uses each room, choose housings, then wire, mount and switch on every can to confirm it. You also get our recommended fixture count for each space.',
+        body: 'Builder packages tend to center one fixture per room, so corners stay dim and counters fall into shade, and lamp-dependent rooms, a gloomy island and a basement needing uniform light are what bring most calls. Fixing that comes down to spacing: too sparse shows dusky bands, and too dense bleaches everything flat. We look at framing and how your household uses each room, give you our recommended fixture count for each space and choose housings, then wire, mount and switch on every can to confirm it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Monroe',
@@ -35,16 +35,16 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Monroe',
-        body: 'Over kitchen counters and islands, LED cans give clean, even prep light. Finished basements feel taller and more open under them, and bathrooms get housings listed for steam. Accent cans above a hutch or a basement bar add depth to a family room in Monroe. LED fixtures run for years between changes and use far less electricity than the builder bulbs they retire.',
+        body: 'Over kitchen counters and islands, LED cans give clean, even prep light, and the same fixtures earn their place elsewhere: finished basements feel taller and more open under them, bathrooms get housings listed for steam, and accent cans above a hutch or a basement bar add depth to a family room in Monroe. Wherever they go, LED fixtures run for years between changes and use far less electricity than the builder bulbs they retire.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians check the trusses, the attic fill and the circuit before any opening. Every can is spaced for even coverage and wired to code, at a flat figure you approve first.',
+      'Licensed electricians check the trusses, the attic fill and the circuit before any opening is cut. After that, every can is spaced for even coverage and wired to code, at a flat figure you approve first.',
     sharedFaqs: [
       {
         q: 'What do recessed lights cost for a newer house in Monroe?',
-        a: 'Once the layout is drawn, you receive one flat figure. Can count, reach above the ceiling and wire runs to the panel set it, and bare basement joists cost less to wire than a painted ceiling. Financing is offered to qualifying homeowners.',
+        a: 'Once the layout is drawn, you receive one flat figure. Can count, reach above the ceiling and wire runs to the panel set it, so bare basement joists cost less to wire than a painted ceiling. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Are downlights safe in a bathroom in Monroe?',

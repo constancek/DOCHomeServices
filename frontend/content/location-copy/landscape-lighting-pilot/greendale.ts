@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Landscape lighting in Greendale tends to start with a tree. Census figures put the median home at 1958, and close to nine in ten are owner-occupied, so the usual yard is a mid-century lot with a lawn out front, shrubs at the foundation, a drive and a backyard canopy that closed in years ago. The town was laid out in 1852, so a few streets are much older. We go over the yard with you, choose the fixture spots and fix the price before any trench.',
+    'Landscape lighting in Greendale tends to start with a tree. Census figures put the median home at 1958, and close to nine in ten are owner-occupied, so the usual yard is a mid-century lot with a lawn out front, shrubs at the foundation, a drive and a backyard canopy that closed in years ago. The town itself was laid out in 1852, though, so a few streets are much older. We go over the yard with you, choose the fixture spots and fix the price before any trench.',
   commonIntro:
     'These are the spots in yards in Greendale that go dark first.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Greendale',
-        body: 'In Greendale, we lean on uplights under the mature trees, path lights along the front walk and step lights on porch and garden steps. A wall-mounted fixture or a well light in the bed can bring up the brick and the front door without glare. LED is the standard now, since its low draw ends the voltage drop that left old halogen lines dim at the far end. For control you can pick a photocell, a timer, motion on the side walk, smart control or dimmable zones. When lights stop, look at the timer, the GFCI outlet and for a cable cut by a shovel.',
+        body: 'In Greendale, we lean on uplights under the mature trees, path lights along the front walk and step lights on porch and garden steps. A wall-mounted fixture or a well light in the bed can bring up the brick and the front door without glare. LED is the standard now, since its low draw ends the voltage drop that left old halogen lines dim at the far end. For control you can pick a photocell, a timer, motion on the side walk, smart control or dimmable zones. If the lights stop working, the usual suspects are the timer, the GFCI outlet and a cable cut by a shovel, so check those first.',
       },
       {
         title: 'Landscape Lighting Design in Greendale',
@@ -35,7 +35,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Greendale',
-        body: 'You pay for fixtures and cable footage, quoted as one fixed number after we see the yard. A 12-volt transformer with headroom runs most systems in town, on a weatherproof GFCI outlet and mounted high enough that drifting snow stays below it. Cable is the kind rated to live underground, and every joint is sealed with gel. Some parcels in Greendale sit in a mapped flood area, so fixtures that were under water get tested before power goes back on.',
+        body: 'You pay for fixtures and cable footage, quoted as one fixed number after we see the yard. A 12-volt transformer with headroom runs most systems in town, on a weatherproof GFCI outlet and mounted high enough that drifting snow stays below it. Cable is the kind rated to live underground, and every joint is sealed with gel. High water gets planned for too, since some parcels in Greendale sit in a mapped flood area, and fixtures that were under water get tested before power goes back on.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Landscape Lighting',

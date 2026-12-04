@@ -10,7 +10,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Kennedy Heights and the radiators aren’t heating. What does the landlord owe me?',
-      a: 'Your landlord, where the landlord runs the heat. Kennedy Heights is a Cincinnati neighborhood, and the city requires those units to hold 70F once outdoor temperatures have stayed below 60F for a full day. Put the complaint on paper and keep a copy. We fix boilers, not leases; the owner books us.',
+      a: 'Your landlord does, where the landlord runs the heat. Kennedy Heights is a Cincinnati neighborhood, and the city requires those units to hold 70F once outdoor temperatures have stayed below 60F for a full day. Put the complaint on paper and keep a copy as your record. Our part is the boiler itself rather than the lease, so the owner is the one who books us to fix it.',
     },
     {
       q: 'Does my Kennedy Heights boiler need a state inspection?',
@@ -29,11 +29,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'On a big Kennedy Heights house the far rooms show trouble first. A radiator that’s warm near the floor but cool near its top is air-bound; loosen the bleed screw with a radiator key, then snug it once water appears. Check the boiler’s dial, and add water at the fill valve if a hot water system has fallen low. The thermostat should be calling for heat and the service switch on. If that does it, you’ve saved a visit. A dial that keeps sinking, seeping valves, a dead zone or a yellow burner flame needs us. If a carbon monoxide alarm sounds, everyone goes outside before anyone phones.',
+        body: 'On a big house in Kennedy Heights, the far rooms show trouble first. A radiator that’s warm near the floor but cool near its top is air-bound, so loosen the bleed screw with a radiator key and snug it once water appears. Next check the boiler’s dial, and add water at the fill valve if a hot water system has fallen low. The thermostat should be calling for heat and the service switch on. If that does it, you’ve saved a visit. A dial that keeps sinking, seeping valves, a dead zone or a yellow burner flame needs us. If a carbon monoxide alarm sounds, everyone goes outside before anyone phones.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Kennedy Heights?',
-        body: 'The boiler’s nameplate tells us more than the street does; Kennedy Heights has newer boilers in 1920s houses and worn ones in 1950s houses. A circulator, igniter, zone valve or expansion tank is a part, not a verdict. Seepage from a section, the vessel or the heat exchanger, or a boiler you’ve been nursing every winter, is when we price a new one next to the repair. Book the yearly tune-up for September or early October. In 60 to 90 minutes we bleed every radiator, look for seeps, check the flue, clean the burner, prove the safety controls and test pressure and the expansion tank.',
+        body: 'The boiler’s nameplate tells us more than the street does, since Kennedy Heights has newer boilers in 1920s houses and worn ones in 1950s houses. A circulator, igniter, zone valve or expansion tank is a part, not a verdict. Seepage from a section, the vessel or the heat exchanger, or a boiler you’ve been nursing every winter, is when we price a new one next to the repair. A yearly tune-up catches seeps and tired parts before they reach that point, and September or early October is the time to book it. In 60 to 90 minutes we bleed every radiator, look for seeps, check the flue, clean the burner, prove the safety controls and test pressure and the expansion tank.',
       },
     ],
     whyTitle: 'Why Kennedy Heights Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a boiler repair cost in Kennedy Heights?',
-        a: 'Kennedy Heights repairs run from a quick lockout reset to a cast-iron section that has started to seep, with pumps and zone valves in between. We pin down the fault first, then quote one flat-rate price, and nothing gets taken apart until you say go.',
+        a: 'Boiler repairs in Kennedy Heights run from a quick lockout reset to a cast-iron section that has started to seep, with pumps and zone valves in between. We pin down the fault first, then quote one flat-rate price, and nothing gets taken apart until you say go.',
       },
       {
         q: 'Should I repair or replace the boiler in my Kennedy Heights house?',

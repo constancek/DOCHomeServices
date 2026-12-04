@@ -8,7 +8,7 @@ export const hydePark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does new plumbing help me sell a house in Hyde Park?',
-      a: 'Generally, yes. Buyers touring a house from the 1930s or 1940s bring inspectors who flag original steel lines right away. Handing them paperwork for completed PEX or copper removes that bargaining chip. Higher resale value belongs on the list next to stronger flow and clear water.',
+      a: 'Generally, yes. Buyers touring a house from the 1930s or 1940s bring inspectors who flag original steel lines right away, and handing them paperwork for completed PEX or copper removes that bargaining chip. Higher resale value belongs on the list next to stronger flow and clear water.',
     },
     {
       q: 'Who is responsible for repiping an apartment building in Hyde Park?',
@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Hyde Park',
-        body: 'Owners in Hyde Park tend to phone once flow has dwindled at every faucet, not merely one. Steel installed generations back rusts inward, narrowing until a second-floor bath barely runs, and that same rust stains the water amber. Fresh PEX or copper, sized for the house, restores even flow fixture to fixture and clear water from the very first draw. It also ends the routine of patching one pinhole only to discover another. Anyone preparing to list the property gains a selling point instead of a line on the inspector’s report.',
+        body: 'Owners in Hyde Park tend to phone once flow has dwindled at every faucet, not merely one. Steel installed generations back rusts inward, narrowing until a second-floor bath barely runs, and that same rust stains the water amber. Fresh PEX or copper, sized for the house, restores even flow fixture to fixture and clear water from the very first draw. It also ends the routine of patching one pinhole only to discover another, and for anyone preparing to list the property, the new pipe becomes a selling point instead of a line on the inspector’s report.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Hyde Park',
@@ -44,7 +44,7 @@ export const hydePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which signs mean my house in Hyde Park needs replumbing?',
-        a: 'Drips coming back in separate rooms, amber or yellowish water, weak flow at every faucet, knocking inside walls and crusty orange scale on visible steel. Any single symptom might only call for a repair. Several piling up within a pre-war house usually point toward replacing everything.',
+        a: 'The usual signs are drips coming back in separate rooms, amber or yellowish water, weak flow at every faucet, knocking inside walls and crusty orange scale on visible steel. Any single symptom might only call for a repair. When several pile up within a pre-war house, though, they usually point toward replacing everything.',
       },
       {
         q: 'How long will the work last, and do we lose water throughout?',
@@ -52,7 +52,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'How do you figure the cost of repiping a house in Hyde Park?',
-        a: 'Square footage, the count of sinks, tubs and appliances, and PEX versus copper decide it. Following an inspection, you receive one written estimate to sign before anything starts. Phone quotes are not something we give. Financing is offered when that helps.',
+        a: 'Square footage, the count of sinks, tubs and appliances, and PEX versus copper decide it, which is why phone quotes are not something we give. Following an inspection, you receive one written estimate to sign before anything starts, and financing is offered when that helps.',
       },
     ],
   },

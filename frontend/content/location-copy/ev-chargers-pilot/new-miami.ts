@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'Can I rent a house in New Miami and still get a charger?',
-      a: 'Yes, once the owner agrees in writing, and then the owner books us. Roughly a third of the homes in the village, from Whitaker Avenue to Riverside Drive, are rentals, so it comes up often. Lease questions stay between you and the landlord. Meanwhile, a sound outlet and the Level 1 cord may carry light driving.',
+      a: 'Yes, once the owner agrees in writing, and then the owner books us. It comes up often, since roughly a third of the homes in the village, from Whitaker Avenue to Riverside Drive, are rentals. Lease questions stay between you and the landlord. While you wait on an answer, a sound outlet and the Level 1 cord may carry light driving.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in New Miami',
-        body: 'In New Miami, a driver logging few miles who parks near a sound outlet may never need Level 2, and we’ll say so rather than sell you one. The Level 1 cord in the car’s kit runs from 120 volts and restores range slowly, a few miles per hour. Someone commuting into Hamilton daily, or a house with two EVs, usually ends up on Level 2 with its own 240-volt circuit. Learn whether that outlet is the only thing on its breaker, and retire any extension cord or worn, wobbly or warm outlet from the job. A car kept at the curb seldom suits a home charger.',
+        body: 'In New Miami, a driver logging few miles who parks near a sound outlet may never need Level 2, and we’ll say so rather than sell you one. The Level 1 cord in the car’s kit runs from 120 volts and restores range slowly, a few miles per hour. If you go that route, learn whether that outlet is the only thing on its breaker, and retire any extension cord or worn, wobbly or warm outlet from the job. Someone commuting into Hamilton daily, or a house with two EVs, usually ends up on Level 2 with its own 240-volt circuit. On either level, a car kept at the curb seldom suits a home charger, since the cord has to reach it from the house.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in New Miami',
@@ -48,7 +48,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'How long does a charger installation take in New Miami?',
-        a: 'Several hours handles most houses here. A panel upgrade pushes it longer. The schedule comes with the quote before we begin, and the final inspection follows once the circuit has been finished and tested under load.',
+        a: 'Several hours handles most houses here, though a panel upgrade pushes it longer. The schedule comes with the quote before we begin, and the final inspection follows once the circuit has been finished and tested under load.',
       },
       {
         q: 'Can I put in a home EV charger myself in New Miami?',

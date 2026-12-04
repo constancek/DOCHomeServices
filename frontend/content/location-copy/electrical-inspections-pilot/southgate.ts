@@ -40,7 +40,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a Southgate electrical inspection cost?',
-        a: 'Two things set the price: how big the place is and why you need the report. A one-bedroom condo going on the market is a quicker job than a pre-war Southgate house ahead of a remodel, or a whole building of rental units. You get one flat number up front, and no overtime fees.',
+        a: 'Two things set the price: how big the place is and why you need the report. A one-bedroom condo going on the market is a quicker job than a pre-war house in Southgate ahead of a remodel, or a whole building of rental units. Whichever it is, you get one flat number up front, and no overtime fees.',
       },
       {
         q: 'What gets checked during an inspection?',

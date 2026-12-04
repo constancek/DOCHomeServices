@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Most Mount Adams AC calls are in older houses, doubles and small apartment buildings on a steep hill, and the slope decides where the outdoor unit ended up. Census figures put 50.2% of homes at 1939 or earlier, so central air came later, often as a cooling coil on a basement or closet gas furnace. Renters make up 66.1% of households, so tenants report a breakdown to the landlord and owners make the call. We find the cause first, then give you a price to approve.',
   emergencyParagraph:
-    'A hillside house in Mount Adams can hold heat in its top floor long after sunset, and older residents living alone feel it first. National Weather Service normals give the Cincinnati airport about 21 days a year at 90 or above. We repair furnace-coil systems and heat pumps, usually the same day, weekends included.',
+    'A hillside house in Mount Adams can hold heat in its top floor long after sunset, and older residents living alone feel it first, especially on the hottest days, since National Weather Service normals give the Cincinnati airport about 21 days a year at 90 or above. We repair furnace-coil systems and heat pumps, usually the same day, weekends included.',
   commonIntro:
     'Mount Adams cooling was fitted into houses and doubles that predate central air, often on sloping ground. The repairs that come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Mount Adams?',
-        body: 'The age of the AC matters more than the age of the house, and half the houses here predate 1940 while their equipment rarely does. Under about 12 years old with one failed part, repair it. Older with a dead compressor, or with a leaking coil on the furnace as well, replacement is usually the better spend. Permits here go through the city’s Department of Buildings & Inspections, and we confirm what a replacement needs before booking it. On a steep lot, a new condenser needs a pad that won’t shift. Until then, a dirty coil or low charge stretches compressor run time and raises the electric bill.',
+        body: 'The age of the AC matters more than the age of the house: half the houses here predate 1940, but their equipment rarely does. Under about 12 years old with one failed part, repair it. If it’s older with a dead compressor, or the coil on the furnace is leaking as well, replacement is usually the better spend. Permits here go through the city’s Department of Buildings & Inspections, and we confirm what a replacement needs before booking it, including a pad for the new condenser that won’t shift on a steep lot. While you weigh the choice, keep in mind that a dirty coil or low charge stretches compressor run time and raises the electric bill.',
       },
     ],
     whyTitle: 'Why Mount Adams Homeowners and Renters Call Us',
@@ -46,7 +46,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'Is an older Mount Adams AC worth fixing?',
-        a: 'Yes, if the unit is fairly young and one part failed. A dead compressor on an older unit usually means replacement. In a pre-1940 Mount Adams house the ducts went in later, so we check they can carry a new system before anyone swaps in a larger one.',
+        a: 'Yes, if the unit is fairly young and one part failed, but a dead compressor on an older unit usually means replacement. In a pre-1940 house in Mount Adams the ducts went in later, so if it comes to a new system, we check they can carry it before anyone swaps in a larger one.',
       },
       {
         q: 'Why is my Mount Adams AC blowing warm air?',

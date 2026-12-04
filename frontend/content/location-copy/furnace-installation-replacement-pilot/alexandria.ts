@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'Alexandria is mostly detached family houses, owner-occupied and built since the 1980s, with a Census median of 1994. In that kind of house a new furnace is often a like-for-like change, using the vent already there. Utility gas heats 44.1% of homes; electricity covers a bit more, counting heat pumps and baseboard. A few older homes still vent into a masonry chimney. We agree the price up front, and we’ll quote a repair if that fixes it.',
   emergencyParagraph:
-    'January’s normal low of about 23F, per the National Weather Service, is too cold for a newborn, frail parent or feverish child. If you smell gas, walk outside with your hands off every switch and call the gas company. A sounding carbon monoxide detector means the household leaves first. We replace same day on most calls when stocked, weekends included.',
+    'January’s normal low of about 23F, per the National Weather Service, is too cold for a newborn, frail parent or feverish child, so a furnace that quits in Alexandria needs attention fast. Safety still comes ahead of heat: if you smell gas, walk outside with your hands off every switch and call the gas company, and if a carbon monoxide detector sounds, the household leaves first. Once the house is safe, we replace same day on most calls when the furnace is stocked, weekends included.',
   commonIntro:
     'Across the subdivisions and older streets of Alexandria, these signs usually mean a new furnace is close:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const alexandria: LocationServiceCopy = {
     },
     {
       q: 'I don’t have gas service. Can I still get a gas furnace in Alexandria?',
-      a: 'Only after a gas line reaches the house, and about half of homes here use electric heat. A new line or meter gets arranged with the gas company first. Otherwise we’ll quote an electric furnace or a heat pump and size it with the same care.',
+      a: 'Only after a gas line reaches the house, which is a real question here, since about half of homes in Alexandria use electric heat. If you want gas, a new line or meter gets arranged with the gas company first. Otherwise we’ll quote an electric furnace or a heat pump and size it with the same care.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Alexandria, and When a Repair Will Do',
-        body: 'Not every tired furnace in Alexandria needs replacing. When the unit is fairly young and an igniter, a control board or a blower motor has failed, we repair it and say so on the quote. A cracked heat exchanger changes the answer: carbon monoxide can escape, so that furnace stays off and gets replaced. So does a furnace that breaks down over and over, one whose parts aren’t made anymore, or one that leaves the finished basement cold however often it’s fixed. Replacing in October beats an emergency in January for some homeowners. Both numbers come to you.',
+        body: 'Not every tired furnace in Alexandria needs replacing. When the unit is fairly young and an igniter, a control board or a blower motor has failed, we repair it and say so on the quote. A cracked heat exchanger changes the answer: carbon monoxide can escape, so that furnace stays off and gets replaced. So does a furnace that breaks down over and over, one whose parts aren’t made anymore, or one that leaves the finished basement cold however often it’s fixed. Once a furnace is heading that way, some homeowners would rather replace it in October than face an emergency in January, and both numbers come to you so you can decide.',
       },
       {
         title: 'Choosing the Right New Furnace in Alexandria',
-        body: 'We size it from the house: a room-by-room look at how much heat the place gives up in a Cincinnati winter, not the old furnace’s label. Go too big and the furnace short-cycles, warming some rooms and missing others. A house with gas service usually stays on gas; without a gas line, it’s electric. Dual fuel or a heat pump gets a mention, not a pitch. Venting, gas piping and ducts get looked at before pricing, the old unit leaves with us, and the Campbell County permit gets filed. Newer safety controls come with the furnace.',
+        body: 'We size it from the house: a room-by-room look at how much heat the place gives up in a Cincinnati winter, not the old furnace’s label. Getting that right matters, because a furnace that’s too big short-cycles, warming some rooms and missing others. On fuel, a house with gas service usually stays on gas, and without a gas line, it’s electric; dual fuel or a heat pump gets a mention, not a pitch. Before pricing we look at the venting, gas piping and ducts, and on install day the old unit leaves with us and the Campbell County permit gets filed. Newer safety controls come with the furnace.',
       },
       {
         title: 'Financing a New Furnace in Alexandria',
@@ -42,7 +42,7 @@ export const alexandria: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Furnace Installation',
     whyParagraph:
-      'Almost every home in Alexandria is owner-occupied, and owners want a straight answer on repair or replace. That’s what we give, with licensed, insured, background-checked technicians, a flat price first and no overtime. Family owned since 1993.',
+      'Almost every home in Alexandria is owner-occupied, and owners want a straight answer on repair or replace. That’s what our family company has given since 1993, with licensed, insured, background-checked technicians, a flat price first and no overtime.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a furnace replacement in Alexandria?',

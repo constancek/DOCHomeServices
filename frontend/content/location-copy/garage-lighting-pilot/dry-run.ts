@@ -27,11 +27,11 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Dry Run',
-        body: 'Garages in this part of Anderson Township were mostly wired in the eighties, nineties or later, so an LED shop fixture or flat panel can take the original light’s place, with more strung along that same run. LEDs beat old fluorescent tubes for the power they draw and seldom want replacing. Nobody heats these bays, and NOAA airport normals show roughly 100 freezing nights in a typical year, so we only hang cold-start models that skip the flicker. A 4000K tone keeps a bench looking crisp. We go over how the garage gets used and trace the cable, then mount and test each fixture to code.',
+        body: 'Garages in this part of Anderson Township were mostly wired in the eighties, nineties or later, so an LED shop fixture or flat panel can take the original light’s place, with more strung along that same run. LEDs beat old fluorescent tubes for the power they draw and seldom want replacing. Nobody heats these bays, and NOAA airport normals show roughly 100 freezing nights in a typical year, so we only hang cold-start models that skip the flicker, in a 4000K tone that keeps a bench looking crisp. We go over how the garage gets used and trace the cable, then mount and test each fixture to code.',
       },
       {
         title: 'Garage Lighting Layouts in Dry Run',
-        body: 'A brighter bulb in the opener won’t light a roomy garage, because it still sits behind you at the bench and leaves the walls dim. Several fixtures spread across the ceiling light the parking bays, the storage and the work area evenly. Garages in Dry Run often carry a workbench, sports gear and a second fridge as well as two cars, so we place light over each. Clear light on the floor keeps people from tripping on a bike or a cooler, and the step into the house gets its own light. Most installs take a few hours.',
+        body: 'A brighter bulb in the opener won’t light a roomy garage, because it still sits behind you at the bench and leaves the walls dim. Several fixtures spread across the ceiling light the parking bays, the storage and the work area evenly. Garages in Dry Run often carry a workbench, sports gear and a second fridge as well as two cars, so we place light over each. Clear light on the floor keeps people from tripping on a bike or a cooler, and the step into the house gets its own light for the same reason. Even with fixtures over every part of the garage, most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Dry Run',
@@ -52,7 +52,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'Which garage lights are best for an attached garage in Dry Run?',
-        a: 'LED shop-style or panel fixtures with a cold-start rating, spaced to cover the whole room. They light evenly, handle dust and seldom need replacing. Wipe the lenses now and then, and when an integrated unit finally fails, it gets swapped whole.',
+        a: 'LED shop-style or panel fixtures with a cold-start rating work best, spaced so they cover the whole room rather than leaving dim corners. They light evenly, handle dust and seldom need replacing, so upkeep stays light: wipe the lenses now and then, and when an integrated unit finally fails, it gets swapped whole.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'In Cheviot, upgrading basement light starts overhead, with whatever joists, beams or old drywall we find, then with the circuit feeding it. Census figures put 1,746 homes here at 1939 or earlier, and the median goes back to 1946. Down those stairs you tend to meet squat headroom, block or fieldstone that sweats in August, and porcelain sockets wired decades back. Plenty of the houses are two-families, so many share a cellar. Our electrician sizes up ceiling and wiring, then names a firm figure before touching anything.',
+    'In Cheviot, upgrading basement light starts overhead, with whatever joists, beams or old drywall we find, then with the circuit feeding it. Census figures put 1,746 homes here at 1939 or earlier, and the median goes back to 1946, so down those stairs you tend to meet squat headroom, block or fieldstone that sweats in August, and porcelain sockets wired decades back. Plenty of the houses are two-families, which means many share a cellar. Our electrician sizes up ceiling and wiring, then names a firm figure before touching anything.',
   commonIntro:
     'These four requests come up again and again under the pre-war houses around Harrison Avenue in Cheviot.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Cheviot',
-        body: 'Flush recessed cans suit the shallow cellars across Cheviot. Each one sits up inside the joist bay, so the ceiling keeps every inch it has, and light lands evenly from wall to wall. We put LED modules inside because their output holds steady, they draw a fraction of what an incandescent does, and they barely warm a closed room. First we ask what happens down there, laundry or a train set or a weight bench. Then we measure height, sketch placement, plan cable runs, mount, power up, judge brightness and check the work against code. A dead lamp may just need a fresh bulb or a pressed GFCI button.',
+        body: 'Flush recessed cans suit the shallow cellars across Cheviot. Each one sits up inside the joist bay, so the ceiling keeps every inch it has, and light lands evenly from wall to wall. We put LED modules inside because their output holds steady, they draw a fraction of what an incandescent does, and they barely warm a closed room. Placement depends on how the space gets used, so we first ask what happens down there, laundry or a train set or a weight bench. Then we measure height, sketch placement, plan cable runs, mount, power up, judge brightness and check the work against code. If a lamp goes dark later, it may just need a fresh bulb or a pressed GFCI button.',
       },
       {
         title: 'Basement Lighting Layouts in Cheviot',
-        body: 'In Cheviot, most cellars juggle laundry, storage and a hobby corner, so we stack the lighting in layers rather than hang one long row. Cans spaced across the ceiling handle general brightness. A focused lamp aims down at the workbench or the sewing table, a dimmable accent sits by the television if there is one, and a thin LED tape under the shelf lip lets you read box labels. Bare joists let cable slide straight through. Plaster or drywall above means fishing wire or cutting tidy openings, which takes longer. Most installs are done within a day.',
+        body: 'In Cheviot, most cellars juggle laundry, storage and a hobby corner, so we stack the lighting in layers rather than hang one long row. Cans spaced across the ceiling handle general brightness. A focused lamp aims down at the workbench or the sewing table, a dimmable accent sits by the television if there is one, and a thin LED tape under the shelf lip lets you read box labels. Bare joists let cable slide straight through, while plaster or drywall above means fishing wire or cutting tidy openings, which takes longer. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Cheviot',

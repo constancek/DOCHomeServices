@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Most Newtown furnaces burn natural gas, 70.2% of homes by Census figures, so the usual call is a gas furnace that won’t light or keeps shutting off. The village mixes 1980s and 1990s houses with an older core, where 21.6% of homes predate 1940 and the furnace is often a later replacement. Some streets near the Little Miami took river water in 2018, so a few basement furnaces there have been wet. We find what failed and settle the price with you before any work.',
+    'Most furnaces in Newtown burn natural gas, 70.2% of homes by Census figures, so the usual call is a gas furnace that won’t light or keeps shutting off. The village mixes 1980s and 1990s houses with an older core, where 21.6% of homes predate 1940 and the furnace is often a later replacement. Some streets near the Little Miami took river water in 2018, so a few basement furnaces there have been wet. We find what failed and settle the price with you before any work.',
   emergencyParagraph:
     'If the furnace stops on a January night, check on anyone at home who handles cold badly: babies, older family and anyone who’s ill. NOAA normals put January lows near 23 degrees, low enough to freeze pipes in a house left without heat. We fix gas furnaces, electric furnaces and heat pumps, usually the same day, weekends included.',
   commonIntro:
@@ -29,16 +29,16 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Many Newtown houses from the 1990s have high-efficiency gas furnaces, and those shut down over small things. Look at the thermostat for heat mode and a working display, the service switch beside the furnace, and the breaker. Slide out the filter; a dusty, matted one goes in the trash. Press the blower panel home so its interlock closes, and glance at the white condensate hose for a kink. Warm air again means you can cancel the visit. Gas smell is different: leave every switch alone, get everyone outdoors, and ring the gas company from the yard. For repeated lockouts or a loud blower, we diagnose, quote, fix and test.',
+        body: 'Many houses in Newtown from the 1990s have high-efficiency gas furnaces, and those shut down over small things, so a few checks come before a call. Look at the thermostat for heat mode and a working display, the service switch beside the furnace, and the breaker. Slide out the filter; a dusty, matted one goes in the trash. Press the blower panel home so its interlock closes, and glance at the white condensate hose for a kink. Warm air again means you can cancel the visit. Gas smell is different: leave every switch alone, get everyone outdoors, and ring the gas company from the yard. For repeated lockouts or a loud blower, we diagnose, quote, fix and test.',
       },
       {
         title: 'Repair or Replace Your Furnace in Newtown?',
-        body: 'Check the date on the furnace label, not the house. Plenty of 1990s Newtown homes are already on their second unit, and a worn igniter or noisy inducer on a young furnace is a fair repair. In the prewar village core, the furnace you have is never the one the house started with. A heat exchanger with a crack in it leaks carbon monoxide, so that unit stays off and we quote a new one. If the CO alarm sounds, everyone out, then phone. We pull any replacement permit. A gas bill outpacing the weather says the furnace is wearing down.',
+        body: 'Check the date on the furnace label, not the house. Plenty of 1990s Newtown homes are already on their second unit, and a worn igniter or noisy inducer on a young furnace is a fair repair. In the prewar village core, the furnace you have is never the one the house started with, so its own age is what counts there too. The exception is the heat exchanger: one with a crack in it leaks carbon monoxide, so that unit stays off and we quote a new one, and we pull any replacement permit. If the CO alarm sounds, everyone out, then phone. Short of a breakdown, a gas bill outpacing the weather says the furnace is wearing down.',
       },
     ],
     whyTitle: 'Why Newtown Homeowners Call Us for Furnace Repair',
     whyParagraph:
-      'Gas furnaces heat most Newtown homes and fill most of our work here. Our technicians are licensed, insured and drug-tested, you approve a flat price first, and we make it right or you don’t pay.',
+      'Gas furnaces heat most homes in Newtown, so they fill most of our work here. Our technicians are licensed, insured and drug-tested, you approve a flat price first, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is furnace repair in Newtown?',

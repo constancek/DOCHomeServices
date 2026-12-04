@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Three of every four homes in Avondale are rented, so most of our heat pump calls here come from landlords, property managers and tenants reporting a problem. Census figures show electricity edging out gas, 49.6% to 46.7%, which puts all-electric apartments on the same blocks as older houses with a heat pump beside a furnace. In the large managed buildings along Reading Road, tenants report to management and the owner books the repair. We price every job for the owner before work begins.',
   emergencyParagraph:
-    'January lows at the Cincinnati airport sit around 23F in NOAA normals. An all-electric Avondale apartment has nothing else to fall back on when the heat pump dies, so a home with a baby, an older relative or someone ill is the most urgent case. We fix heat pumps and electric air handlers, usually the same day, weekends too.',
+    'January lows at the Cincinnati airport sit around 23F in NOAA normals. An all-electric apartment in Avondale has nothing else to fall back on when the heat pump dies, so a home with a baby, an older relative or someone ill is the most urgent case. We fix heat pumps and electric air handlers, usually the same day, weekends too.',
   commonIntro:
     'Avondale heat pump calls come from apartment buildings, two-families and old houses, most of them rented. These four come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Anyone can rule out the easy causes. Heat is the only thermostat setting that warms an Avondale flat; cool or off leaves it cold. Swap a clogged filter if it’s yours to change. The system runs on two breakers, outdoor unit and air handler, so flip a tripped one back once. Shovel snow back from the outside cabinet. Frost, a puff of steam and a fan that idles for a few minutes are just defrost. If warmth comes back, skip the visit, but let management know. Report it when ice won’t clear off the coil, the emergency heat lamp stays lit or the fan sits still.',
+        body: 'Anyone can rule out the easy causes. Heat is the only thermostat setting that warms a flat in Avondale, since cool or off leaves it cold. Swap a clogged filter if it’s yours to change. The system runs on two breakers, one for the outdoor unit and one for the air handler, so flip a tripped one back once, and shovel snow back from the outside cabinet. Frost, a puff of steam and a fan that idles for a few minutes are just defrost. If warmth comes back, skip the visit, but let management know. Report it when ice won’t clear off the coil, the emergency heat lamp stays lit or the fan sits still.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Avondale?',
-        body: 'Judge it by the unit, since the house tells you little. Many homes in Avondale went up before 1940, but the heat pumps on them are often much younger, and a burned contactor or bad defrost board on a newer one is a quick repair. If an older system has a leaking coil or a failed compressor, the owner sees a repair price and a replacement price side by side. Inside city limits, Cincinnati’s Department of Buildings & Inspections issues the mechanical permit for a replacement, and we file it. When a Duke Energy Ohio bill climbs in a mild month, the backup strips are usually doing the heating.',
+        body: 'Judge it by the unit, since the house tells you little. Many homes in Avondale went up before 1940, but the heat pumps on them are often much younger, and a burned contactor or bad defrost board on a newer one is a quick repair. If an older system has a leaking coil or a failed compressor, the owner sees a repair price and a replacement price side by side. Inside city limits, Cincinnati’s Department of Buildings & Inspections issues the mechanical permit for a replacement, and we file it. The electric bill can help with the decision too: when a Duke Energy Ohio bill climbs in a mild month, the backup strips are usually doing the heating that the heat pump should be handling.',
       },
     ],
     whyTitle: 'Why Avondale Landlords and Tenants Call Us',
     whyParagraph:
-      'Most Avondale homes are rented, and we work for the owners and managers who pay for repairs and the tenants who live with them. Technicians pass background checks and drug tests, and prices are flat-rate.',
+      'Most homes in Avondale are rented, so we work for the owners and managers who pay for repairs and for the tenants who live with them. Our technicians pass background checks and drug tests, and prices are flat-rate.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Avondale?',

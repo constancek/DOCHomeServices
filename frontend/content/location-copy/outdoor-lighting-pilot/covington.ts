@@ -27,7 +27,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Covington',
-        body: 'On brick houses here, most of the work is mounted to the walls and wired at line voltage, such as a lantern by the stoop, a sconce over the rear door and a motion head aimed at the alley. Each one must be wet-listed, because a fixture made for indoors fails outside within a season or two. A small courtyard or rear yard can take a few path or step lights off a 12-volt transformer. We fit LED, which sips power and outlives the old bulbs. If something you already have goes dark, put in a new bulb and press reset on the outdoor GFCI outlet.',
+        body: 'On brick houses here, most of the work is mounted to the walls and wired at line voltage, such as a lantern by the stoop, a sconce over the rear door and a motion head aimed at the alley. Each one must be wet-listed, because a fixture made for indoors fails outside within a season or two. A small courtyard or rear yard can take a few path or step lights off a 12-volt transformer. We fit LED, which sips power and outlives the old bulbs. Before you call about a fixture you already have that’s gone dark, put in a new bulb and press reset on the outdoor GFCI outlet.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Covington',
@@ -48,7 +48,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'How much of a day does outdoor lighting in Covington take?',
-        a: 'Most projects are done within one day. A new stoop lantern plus a motion head over the back door goes quickly. A courtyard with path lights and a fresh circuit fills more of the visit, and bigger layouts can stretch past that. You hear the timing when you get the quote.',
+        a: 'Most projects are done within one day. A new stoop lantern plus a motion head over the back door goes quickly, while a courtyard with path lights and a fresh circuit fills more of the visit, and bigger layouts can stretch past that. You hear the timing when you get the quote.',
       },
       {
         q: 'Is low-voltage lighting worth it for a small courtyard in Covington?',

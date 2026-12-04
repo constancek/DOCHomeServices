@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, a plumbing fault on one floor is rarely contained to it. Census figures put seven of every ten homes here at 1939 or earlier, and nearly all of them share walls and floors with neighbors, so a toilet that won’t quit filling on the fourth floor becomes a brown halo on the third. Seven in ten households rent. This page is for owners and landlords, and for tenants, who should tell management fast. We locate the worn part, and the owner okays a fixed figure first.',
+    'In Over-the-Rhine, a plumbing fault on one floor is rarely contained to it. Census figures put seven of every ten homes here at 1939 or earlier, and nearly all of them share walls and floors with neighbors, so a toilet that won’t quit filling on the fourth floor becomes a brown halo on the third. Seven in ten households rent, so this page is for owners and landlords, and for tenants, who should tell management fast. We locate the worn part, and the owner okays a fixed figure first.',
   emergencyParagraph:
-    'One snapped supply tube or a spilling bowl high in a walk-up can drip through several apartments beneath it. Older neighbors can fall on wet stair treads. Close the apartment shutoff or the building main. Hard cold can freeze lines in exterior walls. Most get repaired that day, Saturday and Sunday too.',
+    'One snapped supply tube or a spilling bowl high in a walk-up can drip through several apartments beneath it, and older neighbors can fall on the wet stair treads it leaves. Close the apartment shutoff or the building main to stop it spreading. Hard cold can freeze lines in exterior walls and start the same chain of leaks. Most of these get repaired that day, Saturday and Sunday too.',
   commonIntro:
     'Almost every address in Over-the-Rhine holds several households, and these are the clues owners and managers spot first:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Over-the-Rhine',
-        body: 'Weak water at one sink in one apartment usually means a gritty aerator. Weak water across a whole floor means the branch feeding that floor is narrowing. A lavatory that clogs again within days might have a fouled trap or a blockage down the shared stack. Sorting those out, leveling pressure floor to floor and booking periodic checkups keep a building off our repeat list.',
+        body: 'In a building with several apartments, where the weak flow shows up tells you what’s wrong. Weak water at one sink in one apartment usually means a gritty aerator, while weak water across a whole floor means the branch feeding that floor is narrowing. A lavatory that clogs again within days might have a fouled trap or a blockage down the shared stack. Sorting those out, leveling pressure floor to floor and booking periodic checkups keep a building off our repeat list.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Choose Us for Plumbing Repair',

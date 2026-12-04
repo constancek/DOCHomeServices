@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Summerside, the Union Township community once called East Mount Carmel, built nearly all its housing from the 1960s through the 1990s, and Census figures put the median home at 1981. Most leaks we meet come from tired fittings, stop valves and hoses. Around a third of homes are in apartment buildings of five or more units and about a third of households rent, so leaks often cross from one unit into another. Tenants tell management, owners book us, and nobody pays until a written flat rate is approved.',
+    'Summerside, the Union Township community once called East Mount Carmel, built nearly all its housing from the 1960s through the 1990s, and Census figures put the median home at 1981. With houses of that age, most leaks we meet come from tired fittings, stop valves and hoses. Around a third of homes are in apartment buildings of five or more units and about a third of households rent, so leaks often cross from one unit into another. Tenants tell management, owners book us, and nobody pays until a written flat rate is approved.',
   emergencyParagraph:
     'A burst line in an upper unit drains straight into the ceiling below until the unit shutoff or the building main is closed, so know where both are. Wet drywall that sits invites mold, and asthmatic residents feel it most. A plumber from us usually reaches burst pipes in Summerside within the same day, including Saturday and Sunday.',
   commonIntro:

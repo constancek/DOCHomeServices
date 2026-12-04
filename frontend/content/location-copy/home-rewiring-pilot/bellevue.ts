@@ -31,11 +31,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Bellevue',
-        body: 'In Bellevue, we let the meter make the call, not the house’s age. Partial work means a short list, such as several bad runs, one bedroom, lines dedicated to the kitchen, or grounded receptacles in place of two-slot ones. When testing turns up knob-and-tube or untouched original cable in most rooms, you see two prices side by side, partial and whole-house, the larger one including new breakers, a balanced load and a panel upgrade if the old panel can’t take more circuits. Try the reset on any tripped GFCI before calling, because one can kill other outlets, and a fuse box over healthy cable may need only a new panel.',
+        body: 'In Bellevue, we let the meter make the call, not the house’s age. Partial work means a short list, such as several bad runs, one bedroom, lines dedicated to the kitchen, or grounded receptacles in place of two-slot ones. When testing turns up knob-and-tube or untouched original cable in most rooms, you see two prices side by side, partial and whole-house, the larger one including new breakers, a balanced load and a panel upgrade if the old panel can’t take more circuits. Testing can also shrink the job: a fuse box over healthy cable may need only a new panel. And before calling at all, try the reset on any tripped GFCI, because one can kill other outlets.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Bellevue',
-        body: 'For Bellevue, electrical permits go through Campbell County Planning, Zoning and Building Inspection, and we file there and arrange the inspection. Families nearly always stay in the house. We rewire a room at a time, tell you before the power drops, and the written scope lists where plaster and ceilings will be opened. In the Fairfield Avenue and Taylor’s Daughters local historic districts, outside changes require a Certificate of Appropriateness, so we check with the city first.',
+        body: 'For Bellevue, electrical permits go through Campbell County Planning, Zoning and Building Inspection, and we file there and arrange the inspection. Because families nearly always stay in the house while the work goes on, we rewire a room at a time, tell you before the power drops, and list in the written scope where plaster and ceilings will be opened. Outside work has one more step: in the Fairfield Avenue and Taylor’s Daughters local historic districts, exterior changes require a Certificate of Appropriateness, so we check with the city first.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to rewire an older house in Bellevue?',
-        a: 'One flat rate, after testing. Plaster in older houses slows down fishing new cable, so that counts, together with the home’s size, the circuit count and whether the panel must be updated. Partial jobs cost less, and when both make sense, you get both prices.',
+        a: 'One flat rate, after testing. Plaster in older houses slows down fishing new cable, so that counts toward it, together with the home’s size, the circuit count and whether the panel must be updated. A partial job costs less, and when both a partial and a full rewire make sense, you get both prices.',
       },
       {
         q: 'Can we live at home during a rewire in Bellevue?',

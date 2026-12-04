@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Plenty of Mount Adams homes have been renovated since the neighborhood began changing in the late 1960s, and the question is how far the electrical work went. Census figures put half the homes here at 1939 or earlier, and many older houses, doubles and small apartment buildings were updated room by room, so new circuits can sit beside old cloth wire on the same floor. We trace where the update stopped, test the panel and outlets. Then you get a written report with repairs priced first.',
+    'Plenty of Mount Adams homes have been renovated since the neighborhood began changing in the late 1960s, and the question is how far the electrical work went. Census figures put half the homes here at 1939 or earlier, and many older houses, doubles and small apartment buildings were updated room by room, so new circuits can sit beside old cloth wire on the same floor. We trace where the update stopped and test the panel and outlets, and then you get a written report with repairs priced first.',
   commonIntro:
     'Mount Adams renovations leave a familiar pattern, and these are the findings on most reports:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountAdams: LocationServiceCopy = {
     },
     {
       q: 'Who issues electrical permits in Mount Adams?',
-      a: 'Mount Adams is inside the City of Cincinnati, so permits come from the city’s Department of Buildings & Inspections. A panel change or new circuits need one. We pull the permit and arrange the inspection, and you don’t have to deal with the city yourself.',
+      a: 'Mount Adams is inside the City of Cincinnati, so permits come from the city’s Department of Buildings & Inspections, and a panel change or new circuits need one. We pull the permit and arrange the inspection, so you don’t have to deal with the city yourself.',
     },
     {
       q: 'I rent in Mount Adams and half my outlets don’t work. Who fixes it?',
@@ -31,7 +31,7 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'If a bathroom or kitchen outlet dies, look for a tripped GFCI before anything else; one reset button can bring back several outlets. A single breaker that trips, resets and holds doesn’t need a visit, and a dark fixture may just need a new bulb. A home with a full, permitted rewire and a clean buyer’s inspection rarely needs us. Book an inspection for fuses, rooms full of two-prong outlets, cords used as wiring, flicker on several circuits, or a Mount Adams purchase where nobody can say how much wiring was replaced.',
+        body: 'If a bathroom or kitchen outlet dies, look for a tripped GFCI before anything else, since one reset button can bring back several outlets. In the same spirit, a single breaker that trips, resets and holds doesn’t need a visit, and a dark fixture may just need a new bulb. A home with a full, permitted rewire and a clean buyer’s inspection rarely needs us either. The signs that do call for an inspection are fuses, rooms full of two-prong outlets, cords used as wiring, flicker on several circuits, or a Mount Adams purchase where nobody can say how much wiring was replaced.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Adams?',
@@ -40,15 +40,15 @@ export const mountAdams: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Adams Homeowners and Landlords Call Us',
     whyParagraph:
-      'For a Mount Adams owner, the useful question is what the last renovation left behind, and our report shows it room by room. Licensed, insured, background-checked electricians with a flat price you approve first.',
+      'For a Mount Adams owner, the useful question is what the last renovation left behind, and our report shows it room by room. The electricians writing it are licensed, insured and background-checked, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Mount Adams?',
-        a: 'A flat rate, quoted before we begin. A condo or small house costs less than a double or a small apartment building, and the reason matters as well, from a pre-closing check to a load review before adding an EV charger.',
+        a: 'A flat rate, quoted before we begin. Size sets part of it, since a condo or small house costs less than a double or a small apartment building, and the reason for the inspection matters as well, from a pre-closing check to a load review before adding an EV charger.',
       },
       {
         q: 'What’s covered in a Mount Adams electrical inspection?',
-        a: 'Your panel, breakers or fuses, grounding and bonding, outlets, GFCI and AFCI protection, all visible wiring and smoke alarm power. In renovated homes we pay extra attention to the places where new circuits were joined to older ones.',
+        a: 'We cover your panel, breakers or fuses, grounding and bonding, outlets, GFCI and AFCI protection, all visible wiring and smoke alarm power. In renovated homes we pay extra attention to the places where new circuits were joined to older ones, since that is where two eras of wiring meet.',
       },
       {
         q: 'If you find problems, do I need to hire you to fix them?',

@@ -31,7 +31,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for one when the AC came with the house and nobody passed along a receipt, when you bought the place this year, when a damp patch has shown up under the air handler, when a new buzz starts at the condenser or when the upstairs of a split-level lags. Skip it when our tag from last spring is on the unit and it still cools the way it should. A system blowing warm or icing up belongs with AC Repair. If we’ve already said yours is near the end, put the visit money toward AC Installation & Replacement. Window units aren’t something we service.',
+        body: 'Pay for one when the AC came with the house and nobody passed along a receipt, when you bought the place this year, when a damp patch has shown up under the air handler, when a new buzz starts at the condenser or when the upstairs of a split-level lags. Skip it when our tag from last spring is on the unit and it still cools the way it should. A system blowing warm or icing up goes to AC Repair instead, and if we’ve already said yours is near the end, put the visit money toward AC Installation & Replacement. Window units aren’t something we service.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Pleasant Run',
@@ -40,7 +40,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Book AC Maintenance With Us',
     whyParagraph:
-      'Most of our work in Pleasant Run is 1970s split-levels with a lawn-side condenser. Technicians are licensed and insured, all staff pass drug tests and background checks, and you agree the flat price first.',
+      'Most of our work in Pleasant Run is 1970s split-levels with a lawn-side condenser, so our technicians know those systems well. They are licensed and insured, all staff pass drug tests and background checks, and you agree the flat price before any maintenance starts.',
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in Pleasant Run?',
@@ -52,7 +52,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'What can I do myself between AC tune-ups?',
-        a: 'Grey filters, dead thermostat batteries and grass piled against the condenser are all yours to deal with, and so are blocked returns. The cabinet panels and the refrigerant lines are not; opening one or bending the other usually ends with a repair visit.',
+        a: 'Gray filters, dead thermostat batteries and grass piled against the condenser are all yours to deal with, and so are blocked returns. The cabinet panels and the refrigerant lines are not, because opening one or bending the other usually ends with a repair visit.',
       },
     ],
   },

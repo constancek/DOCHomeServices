@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Kenwood has a postwar housing stock, and that shapes most lighting requests we get from it. Census figures put the median build year at 1967, with nearly half of homes finished from 1960 through 1979. Houses from those decades are often ranches or split-levels with a windowless center hall and a kitchen served by one overhead dome. Many other units are condos and apartments, where associations and landlords look after shared stairwells. We take down a canopy, show you the splices and agree a figure before any change.',
+    'Kenwood has a postwar housing stock, and that shapes most lighting requests we get from it. Census figures put the median build year at 1967, with nearly half of homes finished from 1960 through 1979. Houses from those decades are often ranches or split-levels with a windowless center hall and a kitchen served by one overhead dome. Many other units are condos and apartments, where associations and landlords look after shared stairwells. Whichever kind of home you live in, the first visit starts the same way: we take down a canopy, show you the splices and agree a figure before any change.',
   commonIntro:
     'Whether it’s a ranch, a split-level or a condo, homes around Kenwood tend to produce a familiar short list of lighting gripes. Here they are.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Kenwood',
-        body: 'Single-story and split-level layouts reward a room-by-room approach. Counters, sink and range get concentrated light rather than relying on a center dome. Family rooms pick up depth from a broad overhead wash plus accents across a fireplace or built-in shelving. That long, windowless corridor gets recessed fittings down its length in place of one lonely globe. Lower levels and garages get an even spread for hobbies and storage. Bedrooms and baths receive fittings suited to their scale. Condos follow the same logic on a smaller footprint, often with lower ceilings that favor flush fittings.',
+        body: 'Single-story and split-level layouts reward a room-by-room approach. In the kitchen, counters, sink and range get concentrated light rather than relying on a center dome, while family rooms pick up depth from a broad overhead wash plus accents across a fireplace or built-in shelving. That long, windowless corridor gets recessed fittings down its length in place of one lonely globe. Lower levels and garages get an even spread for hobbies and storage, and bedrooms and baths receive fittings suited to their scale. Condos follow the same logic on a smaller footprint, often with lower ceilings that favor flush fittings.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Kenwood',
@@ -35,16 +35,16 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Kenwood',
-        body: 'Original fittings in many postwar houses here still take wasteful bulbs. LED fittings pull less electricity and keep going longer, a good match for a kitchen used nightly, a hall light left burning or a condo stairwell that never switches off. Longer-lived fittings also trim upkeep for associations tending shared spaces, and leave owners chasing fewer dead bulbs up a stepladder.',
+        body: 'Original fittings in many postwar houses here still take wasteful bulbs, and swapping them is where the savings start. LED fittings pull less electricity and keep going longer, a good match for a kitchen used nightly, a hall light left burning or a condo stairwell that never switches off. That longer life also trims upkeep for associations tending shared spaces, and leaves owners chasing fewer dead bulbs up a stepladder.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Kenwood Choose Us for Indoor Lighting',
     whyParagraph:
-      'Our licensed electricians test each ceiling box for a bond before sketching a plan. Light then gets matched to your household’s habits, every splice is finished to today’s code, and you approve a fixed figure ahead of time.',
+      'Before sketching a plan, our licensed electricians test each ceiling box for a bond, so the layout starts from wiring we have checked. Light then gets matched to your household’s habits, every splice is finished to today’s code, and you approve a fixed figure ahead of time.',
     sharedFaqs: [
       {
         q: 'What drives the cost of indoor lighting work in Kenwood?',
-        a: 'Your fittings, the shape the boxes are in, whether a room wants its own circuit or rewiring, and how many rooms you’d like covered. We walk through first and then name one fixed figure, which you accept before work begins. Payment plans exist for homeowners who qualify.',
+        a: 'The cost comes down to your fittings, the shape the boxes are in, whether a room wants its own circuit or rewiring, and how many rooms you’d like covered. Since those vary from house to house, we walk through first and then name one fixed figure, which you accept before work begins. Payment plans exist for homeowners who qualify.',
       },
       {
         q: 'How should each room of a ranch house be lit?',

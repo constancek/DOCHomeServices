@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Four in five households in Miamitown rent, and most live in apartment buildings, so water escaping from one unit usually turns up in the ceiling of the one beneath. Census figures place the median home at 1973, yet nearly a third of the housing dates from before 1940, with threaded steel supply and iron drains to match. This page serves owners and landlords, and tenants too, who should tell management about any leak. We find the source, and the owner okays a written price before anything is opened.',
   emergencyParagraph:
-    'A burst line in an upstairs flat sends water through the ceiling below until somebody kills the supply. In Miamitown, plenty of residents live by themselves and many are older, so knock on a neighbor’s door if water shows up. Mold that follows is roughest on asthmatic lungs. Most burst pipes see a plumber the same day, weekends included.',
+    'A burst line in an upstairs flat sends water through the ceiling below until somebody kills the supply. In Miamitown, plenty of residents live by themselves and many are older, so if water shows up, knock on a neighbor’s door rather than waiting it out. The mold that follows a soaking is roughest on asthmatic lungs, one more reason to move quickly, and most burst pipes see a plumber the same day, weekends included.',
   commonIntro:
     'From the apartment blocks to the pre-1940 houses, pipe damage in Miamitown tends to announce itself like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Miamitown',
-        body: 'Building age sets the cause. Pre-1940 houses carry threaded steel supply that clogs with rust from within and iron drains that thin along the bottom. In blocks from the 1960s through the 1990s, the faults are usually stop valves worn at the stem, slip joints under sinks that have worked loose and fittings tired from decades of use. A stack shared by several flats clogs and seeps once grease or wipes from one unit reach it. Exterior walls can freeze. Caustic drain products poured by a tenant wear down older pipe. Each one needs its own fix.',
+        body: 'Building age sets the cause in Miamitown. Pre-1940 houses carry threaded steel supply that clogs with rust from within and iron drains that thin along the bottom. In blocks from the 1960s through the 1990s, the faults are usually stop valves worn at the stem, slip joints under sinks that have worked loose and fittings tired from decades of use. Shared plumbing adds its own trouble, because a stack serving several flats clogs and seeps once grease or wipes from one unit reach it. Beyond age, exterior walls can freeze, and caustic drain products poured by a tenant wear down older pipe. Each of these needs its own fix, so we name the cause before the repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Miamitown',
-        body: 'In an apartment block, most fixes stay inside one unit, whether that’s a failed stop valve, a cracked fitting or a short length of drain, and the neighbors never notice. When threaded steel supply is failing in several flats, re-running those lines costs the owner less than a steady stream of patch visits. Trenchless methods can suit a buried line if the layout allows. Re-piping the whole building only pays when failure is widespread. The owner sees a written price before any cut, and we test the repair before water returns to everyone.',
+        body: 'In an apartment block, most fixes stay inside one unit, whether that’s a failed stop valve, a cracked fitting or a short length of drain, and the neighbors never notice. The math changes when threaded steel supply is failing in several flats, because re-running those lines costs the owner less than a steady stream of patch visits. For a buried line, trenchless methods can suit if the layout allows. Re-piping the whole building only pays when failure is widespread. Whatever the scope, the owner sees a written price before any cut, and we test the repair before water returns to everyone.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Miamitown',

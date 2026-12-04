@@ -12,7 +12,7 @@ export const bethel: LocationServiceCopy = {
     },
     {
       q: 'Does my landlord in Bethel have to fix the ceiling fan?',
-      a: 'If the landlord supplied it, generally yes. Under ORC 5321.04 (A)(4), an Ohio landlord has to maintain the electrical fixtures that came with the unit, a fan included, so they work and are safe. A new fan needs the owner’s approval and the owner arranges our visit. We hang fans, not leases. Remote batteries are on you.',
+      a: 'If the landlord supplied it, generally yes. Under ORC 5321.04 (A)(4), an Ohio landlord has to maintain the electrical fixtures that came with the unit, a fan included, so they work and are safe. A new fan needs the owner’s approval, and the owner arranges our visit, since we hang fans, not leases. Remote batteries are on you.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Bethel',
-        body: 'Come winter, slide the small switch on the motor housing so the fan turns the other way at low speed. The warm air that collects up by the ceiling gets nudged back down without a draft on anyone. In an older village house with drafty rooms, that evens out the cold corners and eases the load on whatever heats the house. A fan hung and wired properly runs safely all year.',
+        body: 'Come winter, slide the small switch on the motor housing so the fan turns the other way at low speed. The warm air that collects up by the ceiling gets nudged back down without a draft on anyone. In an older village house with drafty rooms, that evens out the cold corners and eases the load on whatever heats the house. The switch only earns its keep on a fan that was hung and wired properly, and one installed that way runs safely all year.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does ceiling fan installation cost in Bethel?',
-        a: 'You get one flat figure after we see what is in the ceiling. A box that already carries a fan rating keeps it simple. Height adds to it, as do a fresh cable run, an added wall control or a porch model built for damp air. Qualifying homeowners can finance, handy when lights or switches join the job.',
+        a: 'You get one flat figure after we see what is in the ceiling. A box that already carries a fan rating keeps it simple, while height, a fresh cable run, an added wall control or a porch model built for damp air each add to it. Qualifying homeowners can finance, which is handy when lights or switches join the job.',
       },
       {
         q: 'Is a ceiling fan safe on a sloped ceiling in Bethel?',
@@ -52,7 +52,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'Why does my ceiling fan hum or click?',
-        a: 'Three things cause most of it. Screws at the bracket back off over time, a blade sits heavier than the rest, or the bearings inside the motor start to go. Tightening and rebalancing solve the first two. A failing motor means a new fan, and you hear that from us straight.',
+        a: 'Three things cause most of it: screws at the bracket back off over time, a blade sits heavier than the rest, or the bearings inside the motor start to go. Tightening and rebalancing solve the first two. A failing motor means a new fan, and you hear that from us straight.',
       },
     ],
   },

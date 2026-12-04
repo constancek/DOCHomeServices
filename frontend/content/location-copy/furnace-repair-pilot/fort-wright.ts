@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright furnace calls mostly involve gas units in houses built from the 1940s to the 1970s, more than half the city by Census figures. Gas heats 65.3% of homes and electricity nearly all the others, so the van carries parts for both. A 1962 ranch has usually replaced its first furnace at least once, so the unit may be far younger than the house. About three in ten households rent, many in duplexes or small apartment buildings. Testing comes first, then a price you agree to.',
+    'Fort Wright furnace calls mostly involve gas units in houses built from the 1940s to the 1970s, more than half the city by Census figures. Gas heats 65.3% of homes and electricity nearly all the others, so the van carries parts for both. A 1962 ranch has usually replaced its first furnace at least once, so the unit may be far younger than the house. About three in ten households rent, many in duplexes or small apartment buildings, where the landlord usually books the visit. Whoever calls, testing comes first, then a price you agree to.',
   emergencyParagraph:
-    'A dead furnace is most serious with a newborn, an older relative or someone sick. CVG averages about 100 nights a year that drop to 32F or lower, by NOAA normals, and water lines on outside walls can freeze in an unheated house. Fort Wright gas, electric and heat pump calls are mostly answered the same day, weekends included.',
+    'A dead furnace is most serious with a newborn, an older relative or someone sick in the house. CVG averages about 100 nights a year that drop to 32F or lower, by NOAA normals, and water lines on outside walls can freeze in an unheated house. Gas, electric and heat pump calls in Fort Wright are mostly answered the same day, weekends included.',
   commonIntro:
     'Fort Wright is mostly mid-century houses on gas heat, with duplexes and apartments in the mix. These furnace problems come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'The thermostat should read heat, with batteries that still work. Check the furnace power switch and its breaker. A dusty, clogged filter belongs in the trash, and the furnace door has to snap fully shut, since a safety switch behind it keeps many models off. If warm air returns, no technician is needed. Call when it clicks but won’t light, the blower hums without spinning, or the breaker trips repeatedly. Gas odor in the house: leave at once, flip nothing on or off, don’t try to light the furnace, and call the gas company from the yard. A carbon monoxide alarm sends everyone outside first.',
+        body: 'Start with the thermostat, which should read heat and have batteries that still work, then check the furnace power switch and its breaker. A dusty, clogged filter belongs in the trash, and the furnace door has to snap fully shut, since a safety switch behind it keeps many models off. If warm air returns after those checks, no technician is needed. Call when it clicks but won’t light, the blower hums without spinning, or the breaker trips repeatedly. If you smell gas in the house, leave at once, flip nothing on or off, don’t try to light the furnace, and call the gas company from the yard. A carbon monoxide alarm sends everyone outside first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Fort Wright?',
@@ -38,7 +38,7 @@ export const fortWright: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fort Wright Homeowners and Landlords Call Us',
     whyParagraph:
-      'Fort Wright owners and landlords hear what broke in plain language and agree a flat price before anything is touched. Each technician is licensed, insured and has passed a background check and drug test. Financing is there for replacements.',
+      'Fort Wright owners and landlords hear what broke in plain language and agree a flat price before anything is touched. Each technician is licensed, insured and has passed a background check and drug test, and when the answer is a new furnace rather than a repair, financing is there for the replacement.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Fort Wright?',
@@ -46,7 +46,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace my Fort Wright furnace?',
-        a: 'Repair makes sense when a single part has failed and the heat exchanger is solid. Read the date off the furnace itself, because most Fort Wright houses are older than what heats them. A cracked heat exchanger or a growing pile of repair bills tips it toward replacement, and we price both.',
+        a: 'Repair makes sense when a single part has failed and the heat exchanger is solid. Judge it by the age you read off the furnace itself rather than the age of the house, because most houses in Fort Wright are older than what heats them. A cracked heat exchanger or a growing pile of repair bills tips it toward replacement, and we price both.',
       },
       {
         q: 'Why is my Fort Wright furnace blowing cold air?',

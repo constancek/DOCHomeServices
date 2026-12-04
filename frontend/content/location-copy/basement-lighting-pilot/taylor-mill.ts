@@ -31,7 +31,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Taylor Mill',
-        body: 'Basements here often hold a gym, a TV area and a workbench in one space, so we light them in layers. Recessed fixtures give the base light. Accent light sets off the TV wall or a bar. Task light goes where hands work, over a bench, a desk or the laundry table. LED along storage shelving keeps the back end usable. Each zone can run on its own switch. An open joist ceiling in an unfinished basement is the quickest to wire, and most installs are done within a day.',
+        body: 'Basements here often hold a gym, a TV area and a workbench in one space, so we light them in layers. Recessed fixtures give the base light across the room, and accent light then sets off the TV wall or a bar. Task light goes where hands work, over a bench, a desk or the laundry table, while LED along storage shelving keeps the back end usable. Because each zone can run on its own switch, the workout corner can be lit while the bar stays dark. An open joist ceiling in an unfinished basement is the quickest to wire, since the cable runs in plain view, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Taylor Mill',

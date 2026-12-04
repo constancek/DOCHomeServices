@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'Census figures show 87.1% of homes in the West End are rented, so a new AC is usually the landlord’s decision. The housing runs from Italianate rowhouses, built long before central air existed, to apartment blocks and newer townhouses with ducts already sized for cooling. In the old rowhouses, ducts were squeezed into chases later or never added, which means ductless or new ductwork, and the condenser goes in a cramped rear yard. Owners get a firm price up front, plus a repair quote if that’s enough.',
   emergencyParagraph:
-    'Shared walls in a rowhouse hold heat, and the city averages about 21 days a year at 90F or higher (National Weather Service). An elderly neighbor, a newborn or anyone with heart or lung trouble shouldn’t sit that out. Water through plaster or a burning smell means the AC goes off. In-stock equipment usually goes in that afternoon, weekends too.',
+    'Shared walls in a rowhouse hold heat, and the city averages about 21 days a year at 90F or higher (National Weather Service), so a dead AC on one of those days builds up fast indoors. An elderly neighbor, a newborn or anyone with heart or lung trouble shouldn’t sit that out. If water is coming through plaster or you smell burning, turn the AC off and leave it off. In-stock equipment usually goes in that afternoon, weekends too.',
   commonIntro:
     'In the West End, these are what tenants report and owners call us about when an air conditioner is close to done.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in the West End, and When a Repair Will Do',
-        body: 'The equipment decides it, never the age of the brick. If a newer AC in a rehabbed rowhouse lost a capacitor, contactor or fan motor, or one fitting leaks, we fix it and tell the owner that’s enough. A compressor that has quit, a coil that leaks badly, a unit that fails every summer, or one whose parts aren’t made anymore turns a new system into the better spend. So does an upstairs flat that stays hot whatever gets fixed. Owners who replace in spring skip a July scramble with tenants. Each owner gets both quotes from one walk-through.',
+        body: 'The equipment decides it, never the age of the brick. If a newer AC in a rehabbed rowhouse lost a capacitor, contactor or fan motor, or one fitting leaks, we fix it and tell the owner that’s enough. The math changes with a compressor that has quit, a coil that leaks badly, a unit that fails every summer, or one whose parts aren’t made anymore, since each of those turns a new system into the better spend. So does an upstairs flat that stays hot whatever gets fixed. Owners who replace in spring skip a July scramble with tenants, and each owner gets both quotes from one walk-through.',
       },
       {
         title: 'Choosing the Right New AC in the West End',
@@ -42,7 +42,7 @@ export const westEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in the West End Choose Us for AC Installation',
     whyParagraph:
-      'Italianate rowhouses, walk-ups and newer townhouses are all routine installs for us in the West End. Licensed, insured, background-checked technicians, a flat price owners approve first, no overtime, and work that’s made right or free.',
+      'Italianate rowhouses, walk-ups and newer townhouses are all routine installs for us in the West End. Our technicians are licensed, insured and background-checked, owners approve a flat price first with no overtime, and the work is made right or it’s free.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace an AC in the West End?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Surge protection in Blue Ash is mostly about the equipment, not the age of the wiring. The Census gives a median year built of 1981, with more homes from the 1980s than any other decade, and houses that young usually carry central air, a later furnace, smart thermostats and kitchens run by circuit boards. Around a quarter of homes sit in larger apartment and condo buildings, where management decides. We still start inside the panel, say when outlet strips are plenty, and settle the price before anyone begins.',
+    'Surge protection in Blue Ash is mostly about the equipment, not the age of the wiring. The Census gives a median year built of 1981, with more homes from the 1980s than any other decade, and houses that young usually carry central air, a later furnace, smart thermostats and kitchens run by circuit boards, all of which a surge can reach. Around a quarter of homes sit in larger apartment and condo buildings, where management decides on panel work. Whatever the building, we still start inside the panel, say when outlet strips are plenty, and settle the price before anyone begins.',
   commonIntro:
     'Houses from the 1970s and 1980s, and the condos between them, tend to show surge trouble in a familiar way in Blue Ash.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Blue Ash',
-        body: 'Houses here hold plenty of what surges wreck, including control boards in the furnace and air conditioner, smart thermostats, cameras, electronic washers and dryers, and the home office. Mounted at the panel, the device bleeds excess voltage off to ground before it travels down the branch circuits. That shields the heating and cooling equipment, stretches the working life of the electronics, keeps smart home systems running and trims the odds of a power spike causing a fire. Lightning is the rare case. Grid switching and big appliances turning on and off cause far more, and the small hits add up over the years.',
+        body: 'Houses here hold plenty of what surges wreck, including control boards in the furnace and air conditioner, smart thermostats, cameras, electronic washers and dryers, and the home office. Mounted at the panel, the device bleeds excess voltage off to ground before it travels down the branch circuits. That shields the heating and cooling equipment, stretches the working life of the electronics, keeps smart home systems running and trims the odds of a power spike causing a fire. Few of those spikes come from lightning, which is the rare case; grid switching and big appliances turning on and off cause far more, and the small hits add up over the years.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Blue Ash',
-        body: 'Renters in the bigger apartment and condo buildings of Blue Ash, with a TV and a laptop to look after, are fine with a pair of quality strips and have no need to call. The panel unit fits the house whose furnace and central air both run on boards, whose laundry machines and fridge have touch controls, and whose Wi-Fi carries cameras, speakers and a home office. Strips stay at the desk and TV regardless. Flicker and nuisance trips can come from a loose lug or a tired breaker, not surges, and we check before selling you a protector. Strips that have eaten a big surge may no longer protect.',
+        body: 'Renters in the bigger apartment and condo buildings of Blue Ash, with a TV and a laptop to look after, are fine with a pair of quality strips and have no need to call. The panel unit fits the house whose furnace and central air both run on boards, whose laundry machines and fridge have touch controls, and whose Wi-Fi carries cameras, speakers and a home office, and even there the strips stay at the desk and TV. Keep in mind that strips which have eaten a big surge may no longer protect. Flicker and nuisance trips can come from a loose lug or a tired breaker rather than surges, so we check for those before selling you a protector.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Blue Ash',

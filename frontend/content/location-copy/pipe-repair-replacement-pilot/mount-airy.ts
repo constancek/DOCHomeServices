@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Two kinds of plumbing calls come out of Mount Airy. Census figures put the typical home at 1964 construction, with roughly six households in ten renting and some four in ten units stacked in buildings of five or more apartments. In those buildings, an upstairs drip becomes the downstairs tenant’s problem fast. The prewar houses, close to one in six, sometimes still run on threaded steel supply pipe. Residents should alert management, and owners see the defect and okay a flat written price before any cutting.',
+    'Two kinds of plumbing calls come out of Mount Airy, one from the apartment buildings and one from the older houses. Census figures put the typical home at 1964 construction, with roughly six households in ten renting and some four in ten units stacked in buildings of five or more apartments. In those buildings, an upstairs drip becomes the downstairs tenant’s problem fast. The prewar houses, close to one in six, are the other source, since they sometimes still run on threaded steel supply pipe. Residents should alert management, and owners see the defect and okay a flat written price before any cutting.',
   emergencyParagraph:
-    'A ruptured line on an upper floor sends water through ceiling after ceiling until the building’s main valve gets turned. Lingering dampness grows mold, which hits residents with asthma worst. Cincinnati’s January lows average close to 23 degrees, cold enough to split an outer-wall pipe. Most ruptures get a plumber from us that same day, weekend or not.',
+    'A ruptured line on an upper floor sends water through ceiling after ceiling until the building’s main valve gets turned, and the dampness it leaves behind grows mold, which hits residents with asthma worst. Cold makes a rupture more likely, since Cincinnati’s January lows average close to 23 degrees, enough to split an outer-wall pipe. Most ruptures get a plumber from us that same day, weekend or not.',
   commonIntro:
     'Across the apartment blocks and mid-century houses of Mount Airy, these four warnings keep turning up.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'How would I know if a prewar house in Mount Airy has steel water pipe?',
-      a: 'Find the line where it enters the basement wall. Gray metal joined with threaded couplings is galvanized steel, the kind that rusts closed over decades. Coppery pipe joined with soldered fittings is the newer material. Faint pressure upstairs or tea-tinted water first thing are typical galvanized complaints.',
+      a: 'Find the line where it enters the basement wall. Gray metal joined with threaded couplings is galvanized steel, the kind that rusts closed over decades, while coppery pipe joined with soldered fittings is the newer material. The symptoms usually back up what you see, because faint pressure upstairs or tea-tinted water first thing are typical galvanized complaints.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Mount Airy',
-        body: 'If one fitting or a seized valve is to blame, our plumber replaces that part and leaves the healthy pipe running. If the camera or a cut sample reveals galvanized or aging drain pipe that has split, sagged shut or corroded through, the whole damaged stretch is swapped instead. Under floors, trenchless approaches can spare some digging when the building’s layout permits. Repiping an entire structure only enters the conversation once failures show up everywhere. Owners receive a written number before work begins, and the new pipe is checked under running water before our crew packs up.',
+        body: 'If one fitting or a seized valve is to blame, our plumber replaces that part and leaves the healthy pipe running. The job grows only when the pipe itself has failed: if the camera or a cut sample reveals galvanized or aging drain pipe that has split, sagged shut or corroded through, the whole damaged stretch is swapped instead. Under floors, trenchless approaches can spare some digging when the building’s layout permits. Repiping an entire structure only enters the conversation once failures show up everywhere. Owners receive a written number before work begins, and the new pipe is checked under running water before our crew packs up.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Mount Airy',

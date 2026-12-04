@@ -14,7 +14,7 @@ export const eastWestwood: LocationServiceCopy = {
     },
     {
       q: 'Is the landlord responsible for a sewer backup in East Westwood?',
-      a: 'Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the plumbing fixtures they furnish good and safe, and the lease itself is outside our work. Send the landlord or manager a written report of the backup, and they book the repair and approve its price.',
+      a: 'The landlord carries that duty, since Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the plumbing fixtures they furnish good and safe. Send the landlord or manager a written report of the backup, and they book the repair and approve its price. The lease itself is outside our work.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in East Westwood',
-        body: 'Snaking forces a passage through the clog and leaves its cause behind, whether that is grease on the walls, roots at a joint or a dip in the pipe. Then the line plugs again on its usual cycle. Landlords in East Westwood who keep paying to snake one building line are covering a diagnosis nobody bothered to make. Camera video reveals what is in there.',
+        body: 'Snaking forces a passage through the clog and leaves its cause behind, whether that is grease on the walls, roots at a joint or a dip in the pipe, so the line plugs again on its usual cycle. Landlords in East Westwood who keep paying to snake one building line are covering a diagnosis nobody bothered to make. Camera video reveals what is in there, and once the cause is on screen, the fix can aim at it instead of the symptom.',
       },
     ],
     whyTitle: 'Why Landlords and Renters in East Westwood Choose Us for Sewer Backup Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'A new water heater in Covington often goes into a 19th-century basement. Census figures show 44.0% of homes here were built in 1939 or earlier, so the job can mean old gas piping, a tired vent connector, a seized shutoff and a steep stair to carry the tank down. Renters live in 48.2% of homes, and apartments tend to put a heater in each unit’s closet. Some tanks only need a part, and we’ll tell you when that’s so. You approve a flat price first.',
+    'A new water heater in Covington often goes into a 19th-century basement. Census figures show 44.0% of homes here were built in 1939 or earlier, so the job can mean old gas piping, a tired vent connector, a seized shutoff and a steep stair to carry the tank down. Renters live in 48.2% of homes, and apartments tend to put a heater in each unit’s closet. Not every call ends in a new tank, either: some only need a part, and we’ll tell you when that’s so. Whichever it is, you approve a flat price first.',
   emergencyParagraph:
-    'A tank pouring water can’t wait: close the cold valve on top, then the gas valve or breaker. Smell gas and walk out, skipping switches and the pilot, then call Duke Energy from the sidewalk. A carbon monoxide alarm empties the house first. Babies, older relatives and anyone ill come first; most tanks are replaced same day, weekends too.',
+    'A tank pouring water can’t wait, so close the cold valve on top, then the gas valve or breaker. If you smell gas, walk out, skipping switches and the pilot, and call Duke Energy from the sidewalk, and a carbon monoxide alarm empties the house before anything else. Babies, older relatives and anyone ill come first when the hot water is gone, and most tanks are replaced same day, weekends too.',
   commonIntro:
     'In Covington we replace tanks in old basements and in apartment closets. These are the signs that usually bring us out:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Covington',
-        body: 'We size from the household: headcount, bathrooms that run together and the time demand peaks. The fuel stays what the house already has, and gas service is common here. Flue and gas line get checked before we quote. In a Historic Preservation Overlay zone, any vent change on the outside of the building needs a Certificate of Appropriateness, so we talk to the city first. The permit is ours to handle where the job needs one, and the old tank leaves with us. Tankless is an option, rarely the first one.',
+        body: 'We size from the household: headcount, bathrooms that run together and the time demand peaks. The fuel stays what the house already has, and gas service is common here, so the flue and gas line get checked before we quote. If the house sits in a Historic Preservation Overlay zone, any vent change on the outside of the building needs a Certificate of Appropriateness, so we talk to the city first. Where the job needs a permit, that is ours to handle, and the old tank leaves with us. Tankless is an option we can price, though rarely the first one.',
       },
       {
         title: 'Financing a New Water Heater in Covington',
@@ -42,7 +42,7 @@ export const covington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in 19th-century basements and apartment closets all over Covington, and we plan the carry, the vent and the shutoff before we quote. Licensed, insured technicians and a satisfaction guarantee: we make it right, or you don’t pay.',
+      'We work in 19th-century basements and apartment closets all over Covington, and we plan the carry, the vent and the shutoff before we quote. Our technicians are licensed and insured, and our satisfaction guarantee is simple: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is water heater installation in Covington?',
@@ -54,7 +54,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What size water heater fits our house in Covington?',
-        a: 'Count heads, and count the bathrooms in use at the same moment. A one-person apartment needs far less than four people sharing two bathrooms before work. Your busiest hour of the week settles it, and that’s the question we ask on the visit.',
+        a: 'Count heads, and count the bathrooms in use at the same moment, because that overlap is what empties a tank. A one-person apartment needs far less than four people sharing two bathrooms before work. Your busiest hour of the week settles it, and that’s the question we ask on the visit.',
       },
     ],
   },

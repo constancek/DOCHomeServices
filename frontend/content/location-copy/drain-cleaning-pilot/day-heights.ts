@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Up the hill east of Milford, Day Heights is all detached houses, and most of our drain calls here trace back to the sewer lateral running from the house to the street. Census figures date the median home to 1969, and about half were built across the 1960s and 1970s. Yard trees that went in alongside those houses now have root systems big enough to find a lateral joint. Kitchens and baths clog the ordinary way too. We set a flat rate with you before feeding in a cable.',
+    'Up the hill east of Milford, Day Heights is all detached houses, and most of our drain calls here trace back to the sewer lateral running from the house to the street. Census figures date the median home to 1969, and about half were built across the 1960s and 1970s. Yard trees that went in alongside those houses now have root systems big enough to find a lateral joint, while kitchens and baths still clog the ordinary way, from grease and hair. Whichever it turns out to be, we set a flat rate with you before feeding in a cable.',
   emergencyParagraph:
-    'A plugged main sends sewage to the lowest drain in the house, often a floor drain or a downstairs shower. Keep little kids and anyone with a weak immune system out of that room. Drywall keeps soaking it up, so stop flushing and running the washer. Most of these clear the same day, weekends too.',
+    'A plugged main sends sewage to the lowest drain in the house, often a floor drain or a downstairs shower, so keep little kids and anyone with a weak immune system out of that room. Every flush and wash cycle pushes more water toward that drain, and nearby drywall keeps soaking it up, so stop flushing and running the washer until the line is clear. Most of these clear the same day, weekends too.',
   commonIntro:
     'About half the houses in Day Heights date from the 1960s and 1970s, so the main line is old enough to act up, and these four signs show it.',
   localFaqs: [

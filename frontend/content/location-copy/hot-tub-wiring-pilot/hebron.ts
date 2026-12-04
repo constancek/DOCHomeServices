@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is mostly newer subdivisions, and Census figures for the 41048 ZIP put the median house at 2002. A panel that age usually has space and headroom for a spa breaker, so the work turns on where the tub goes and how far the line has to run. The tub still needs its own 240-volt circuit behind a GFCI, plus a shutoff in sight and bonding. Nearly every home here is owner-occupied. The panel gets checked against the spa’s paperwork, and you see a price before any conduit goes in.',
+    'Hebron is mostly newer subdivisions where nearly every home is owner-occupied, and Census figures for the 41048 ZIP put the median house at 2002. A panel that age usually has space and headroom for a spa breaker, so the work turns on where the tub goes and how far the line has to run. Even with a roomy panel, the tub still needs its own 240-volt circuit behind a GFCI, plus a shutoff in sight and bonding. The panel gets checked against the spa’s paperwork, and you see a price before any conduit goes in.',
   commonIntro:
     'Across the subdivisions in Hebron, these are the reasons people call us about a spa.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Hebron',
-        body: 'In Hebron, a newer house and a handy owner still don’t make spa wiring a weekend project. The job opens the panel, adds a circuit with GFCI protection for the tub on its own, mounts a shutoff, bonds and grounds everything, and ends with an inspection, and it’s regulated tightly because a spa puts water right beside 240 volts. Errors trip breakers, wreck pumps, heaters and control boards, and can shock someone in the water. We get the breaker size, the load numbers, the GFCI, the bonding and the grounds right, so the tub runs safely for the long haul.',
+        body: 'In Hebron, a newer house and a handy owner still don’t make spa wiring a weekend project. The job opens the panel, adds a circuit with GFCI protection for the tub on its own, mounts a shutoff, bonds and grounds everything, and ends with an inspection. It’s regulated tightly because a spa puts water right beside 240 volts, and mistakes show up fast: they trip breakers, wreck pumps, heaters and control boards, and can shock someone in the water. We get the breaker size, the load numbers, the GFCI, the bonding and the grounds right, so the tub runs safely for the long haul.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Hebron',
-        body: 'Most spas here end up on a deck or patio out back, and some on a pad in the yard. Wet springs and icy winters are hard on outdoor wiring in Hebron, so every fitting and length of conduit we use is weather-rated. The disconnect gives you a view of the tub while standing back from it. Metal near the spa is bonded, and the install is inspected.',
+        body: 'Most spas here end up on a deck or patio out back, and some on a pad in the yard. Either way the wiring lives outdoors, and wet springs and icy winters are hard on it in Hebron, so every fitting and length of conduit we use is weather-rated. We place the disconnect where you can see the tub while standing back from it. Metal near the spa is bonded, and the finished install is inspected.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Hot Tub Wiring',

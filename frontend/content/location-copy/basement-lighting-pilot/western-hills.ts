@@ -12,7 +12,7 @@ export const westernHills: LocationServiceCopy = {
     },
     {
       q: 'My rental in Western Hills has bad basement lights. Whose job is the fix?',
-      a: 'It sits with the landlord. Under Ohio’s ORC 5321.04 (A)(4), any electrical fixture a landlord supplies has to stay safe and in working order. Leases are outside our trade, and wiring is our trade. Renters can screw in a replacement bulb, while new fixtures or circuit work need the owner to approve and book them.',
+      a: 'It sits with the landlord. Under Ohio’s ORC 5321.04 (A)(4), any electrical fixture a landlord supplies has to stay safe and in working order. Leases are outside our trade; the wiring is what we handle, once the owner calls us in. Renters can screw in a replacement bulb, but new fixtures or circuit work need the owner to approve and book them.',
     },
   ],
   overrides: {

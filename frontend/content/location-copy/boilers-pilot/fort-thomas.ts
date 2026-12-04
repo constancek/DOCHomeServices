@@ -33,7 +33,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Fort Thomas?',
-        body: 'Look at the boiler, not the year on the deed. The data plate shows when it was installed, and condition matters more than age. Replacing a pump, igniter, relief valve or expansion tank keeps a sound boiler going. If water is leaking from the vessel or heat exchanger, or the repairs keep stacking up each heating season, we quote a new boiler alongside the repair and you decide; financing is available. The best money spent on an older Fort Thomas boiler is a fall tune-up of 60 to 90 minutes, covering pressure, leaks, safety controls, burner, venting and the radiators.',
+        body: 'Look at the boiler, not the year on the deed. The data plate shows when it was installed, and condition matters more than age. Replacing a pump, igniter, relief valve or expansion tank keeps a sound boiler going. If water is leaking from the vessel or heat exchanger, or the repairs keep stacking up each heating season, we quote a new boiler alongside the repair and you decide, with financing available. For an older boiler in Fort Thomas, the best money spent is a fall tune-up of 60 to 90 minutes, covering pressure, leaks, safety controls, burner, venting and the radiators.',
       },
     ],
     whyTitle: 'Why Fort Thomas Homeowners Call Us',

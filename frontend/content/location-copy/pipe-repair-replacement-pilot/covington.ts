@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington sits where the Licking River meets the Ohio, and much of its housing predates the Second World War. Census figures show more than four in ten homes built in 1939 or earlier and about six in ten before 1960. That means iron soil stacks and threaded steel water lines are still in service in older cellars. Roughly half of households rent. Landlords and owners book repairs, and tenants should tell the landlord. No work starts until a flat written price is approved.',
+    'Covington sits where the Licking River meets the Ohio, and much of its housing predates the Second World War. Census figures show more than four in ten homes built in 1939 or earlier and about six in ten before 1960, which means iron soil stacks and threaded steel water lines are still in service in older cellars. Roughly half of households rent, so landlords and owners book repairs, and tenants should tell the landlord when they spot a problem. No work starts until a flat written price is approved.',
   emergencyParagraph:
-    'When a pipe ruptures, water follows gravity through floors and into whoever lives below until the main is shut. Damp walls grow mold, rough on anyone with asthma. With the January low averaging about 23°F, pipes inside the outer walls of older houses freeze first. In Covington, most burst pipes get a plumber the same day, weekends too.',
+    'When a pipe ruptures, water follows gravity through floors and into whoever lives below until the main is shut. Walls left damp grow mold, which is rough on anyone with asthma. With the January low averaging about 23°F, pipes inside the outer walls of older houses freeze first. In Covington, most burst pipes get a plumber the same day, weekends too.',
   commonIntro:
     'In the older houses and multi-family buildings of Covington, a failing pipe usually makes itself known in one of these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Covington',
-        body: 'In Covington, age and material account for most pipe damage. Iron drains in houses from before 1940 corrode along their lower half and at the hubs, and old building drains can crack where roots push through. Steel water pipe scales inward until pressure sags and threaded joints begin to seep. In buildings with several units, a worn stop or fitting in one apartment turns into a ceiling stain in another. Caustic drain openers hasten the wear on old metal. Each of these takes a different repair, so we identify the cause first.',
+        body: 'In Covington, age and material account for most pipe damage. Iron drains in houses from before 1940 corrode along their lower half and at the hubs, and old building drains can crack where roots push through. Caustic drain openers poured into those old lines hasten the wear on the metal. Steel water pipe has a different problem, scaling inward until pressure sags and threaded joints begin to seep. In buildings with several units, a worn stop or fitting in one apartment turns into a ceiling stain in another. Each of these takes a different repair, so we identify the cause first.',
       },
       {
         title: 'Pipe Repair or Replacement in Covington',

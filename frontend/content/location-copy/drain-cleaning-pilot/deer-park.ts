@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'In Deer Park, most drain calls take us down to a basement built in the 1940s or 1950s, where a cast-iron stack drops past the laundry tub to a floor drain and an aging lateral heads off under the front yard. Census figures show the typical home dates to 1947, and roughly four in five stand detached. Old iron hangs on to grease and hair, and that lateral is where roots get a foothold. We find the clog, and you agree the flat rate before any cable goes in.',
   emergencyParagraph:
-    'Treat a basement floor drain spewing sewage as a health problem first, and send toddlers and anybody whose immune system is run down upstairs. Shut down the washer and hold off on flushing. Every hour it pools, more creeps into drywall and baseboard. Most of these flow again the same day,, Saturdays and Sundays too.',
+    'Treat a basement floor drain spewing sewage as a health problem first, and send toddlers and anybody whose immune system is run down upstairs. Shut down the washer and hold off on flushing, since whatever goes down the drain comes back up there, and every hour it pools, more creeps into drywall and baseboard. Most of these flow again the same day, Saturdays and Sundays too.',
   commonIntro:
     'In Deer Park, the bulk of the housing dates from the 1940s and 1950s, and these are the drain signs those basements show us most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Deer Park',
-        body: 'In postwar houses around Deer Park, the kitchen line often travels a long way to reach the stack, and grease and disposal scraps settle along the whole run. Bathroom lines gather hair and soap scum, which cling to rough old cast iron far better than to modern pipe. Toilets jam on paper and on anything that shouldn’t be flushed. If the floor drain backs up while the kitchen sink empties, the main line is the problem. A proper cleaning strips the buildup away, so drains run at full speed and the next clog is a long way off. On a slow shower, pull the strainer and try a plunger first.',
+        body: 'In postwar houses around Deer Park, the kitchen line often travels a long way to reach the stack, and grease and disposal scraps settle along the whole run. Bathroom lines gather hair and soap scum, which cling to rough old cast iron far better than to modern pipe, and toilets jam on paper and on anything that shouldn’t be flushed. When the floor drain backs up while the kitchen sink empties, the trouble has moved past the branches into the main line. A proper cleaning strips the buildup away, so drains run at full speed and the next clog is a long way off. For a single slow shower, pull the strainer and try a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Deer Park',

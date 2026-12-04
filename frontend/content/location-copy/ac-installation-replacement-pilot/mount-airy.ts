@@ -4,7 +4,7 @@ export const mountAiry: LocationServiceCopy = {
   localParagraph:
     'Mount Airy is mostly post-war housing, with a median year of 1964 in Census figures and 43.2% of units from the 1960s and 1970s. Those houses and apartments mostly have ductwork, a slab out back and a circuit in place, so a replacement is usually a like-for-like exchange once we’ve tested the old ducts for leaks. Rentals make up 62.3% of homes, many in larger complexes, and there the property owner chooses. You approve a fixed figure first, and we’ll say so if a repair is enough.',
   emergencyParagraph:
-    'July’s normal high is 86F, per the National Weather Service, and a sealed-up apartment with no AC passes that by noon. Grandparents, babies and anyone sick feel it first. Water dripping from a ceiling means switch the system off. Most calls get a same-day swap when the unit is on our truck, weekends included.',
+    'July’s normal high is 86F, per the National Weather Service, and a sealed-up apartment with no AC passes that by noon, so grandparents, babies and anyone sick feel it first. While you wait for us, keep an eye on the ceiling, because water dripping from it means switch the system off. When the replacement unit is on our truck, most calls get a same-day swap, weekends included.',
   commonIntro:
     'Post-war houses and big complexes around Mount Airy Forest show these signs before an AC gives out:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mount Airy',
-        body: 'Equipment gets sized from a load calculation on your rooms, insulation and windows rather than whatever was stamped on the 1970s unit. Oversizing means quick on-off cycles, uneven rooms and air that feels clammy. Post-war duct runs get pressure-tested and sealed. Because electric heat is common here, the indoor side may be an air handler instead of a furnace, and the new condenser must match it. A heat pump is worth considering when one already heats the home. The City of Cincinnati Department of Buildings & Inspections issues the mechanical permit, which we handle, and the old unit leaves on our truck.',
+        body: 'Equipment gets sized from a load calculation on your rooms, insulation and windows rather than whatever was stamped on the 1970s unit, because oversizing means quick on-off cycles, uneven rooms and air that feels clammy. The post-war duct runs carrying that air get pressure-tested and sealed. Electric heat is common here, so the indoor side may be an air handler instead of a furnace, and the new condenser must match it; where a heat pump already heats the home, another one is worth considering. The City of Cincinnati Department of Buildings & Inspections issues the mechanical permit, which we handle, and the old unit leaves on our truck.',
       },
       {
         title: 'Financing a New AC in Mount Airy',
-        body: 'Spreading the cost is an option. Approval brings an instant credit decision, and there’s no fee for clearing the balance early. The fixed price is settled before the old condenser is unbolted, so a unit that died during a hot spell can be replaced this week. Owners replacing equipment across several buildings in Mount Airy can finance the whole program and schedule it building by building.',
+        body: 'Spreading the cost is an option, with an instant credit decision on approval and no fee for clearing the balance early. Because the fixed price is settled before the old condenser is unbolted, a unit that died during a hot spell can be replaced this week. Owners replacing equipment across several buildings in Mount Airy can finance the whole program and schedule it building by building.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Airy Choose Us for AC Installation',

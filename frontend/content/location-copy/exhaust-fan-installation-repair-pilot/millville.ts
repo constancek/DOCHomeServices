@@ -8,7 +8,7 @@ export const millville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our basement flooded in Millville. Is the bathroom fan down there safe to use?',
-      a: 'Leave it switched off until it’s been checked. Floodwater that reached the fan, its wiring or its switch can ruin the motor and corrode connections. Indian Creek put many basements in the village under water in March 2026. We inspect the fan, wiring and duct, then repair or replace it.',
+      a: 'Leave it switched off until it’s been checked. Indian Creek put many basements in the village under water in March 2026, and floodwater that reached a fan, its wiring or its switch can ruin the motor and corrode connections. Once we’ve inspected the fan, wiring and duct, we repair or replace it.',
     },
     {
       q: 'We live in Millville and our bathroom has only a window. Can a fan be added?',

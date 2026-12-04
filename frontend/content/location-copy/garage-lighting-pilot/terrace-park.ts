@@ -27,15 +27,15 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Terrace Park',
-        body: 'For woodshop garages we usually choose linkable LED shop strips, adding slim panels where ceilings are finished and a task lamp beside that bench. LEDs throw generous light on modest current, run nearly cool and rarely need swapping. Unheated garages call for cold-rated units, because NOAA’s 1991 to 2020 normals put CVG’s January low near 23°F, and some LEDs balk below their rating. Pick around 4000K for crisp, neutral light, free of blue tint. We begin with your hobby, examine that existing wiring, map placement, mount everything and test thoroughly.',
+        body: 'For woodshop garages in Terrace Park, we usually choose linkable LED shop strips, adding slim panels where ceilings are finished and a task lamp beside the bench. LEDs throw generous light on modest current, run nearly cool and rarely need swapping, which suits a space where you want to see the work clearly. Unheated garages call for cold-rated units, because NOAA’s 1991 to 2020 normals put CVG’s January low near 23°F, and some LEDs balk below their rating. For color, around 4000K gives crisp, neutral light free of blue tint. We begin with your hobby, examine the existing wiring, map placement, then mount everything and test thoroughly.',
       },
       {
         title: 'Garage Lighting Layouts in Terrace Park',
-        body: 'Postwar garages generally got one fixture over a parked car, which leaves anybody sanding or soldering working inside their own shadow. Fixtures spaced across that ceiling, one above your bench and others closer to each wall, wash every corner evenly. A garage in Terrace Park might shelter a car, a woodshop and gardening tools all together, so the plan follows how you move among them. Clear light makes saw blades, cords and that step into your kitchen obvious. Most jobs need a few hours, depending on fixtures and wiring.',
+        body: 'Postwar garages generally got one fixture over a parked car, which leaves anybody sanding or soldering working inside their own shadow. Spacing fixtures across that ceiling, with one above your bench and others closer to each wall, washes every corner evenly so no task sits in the dark. A garage in Terrace Park might shelter a car, a woodshop and gardening tools all together, so the plan follows how you move among them rather than where the old bulb happened to hang. With clear light throughout, saw blades, cords and that step into your kitchen become obvious before anyone trips or reaches wrong. Most jobs need a few hours, depending on the fixtures and wiring involved.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Terrace Park',
-        body: 'Sealed lamps beside your overhead door and motion sensors along the front walk make a driveway and entry easy to manage after sundown. Older garages often share one breaker with half that house, and table saws or air compressors overwhelm it. In that case we add a dedicated circuit, explaining its cost first. Adding tool receptacles then avoids another visit, and we handle any permit needed.',
+        body: 'Sealed lamps beside your overhead door and motion sensors along the front walk make a driveway and entry easy to manage after sundown. Before adding any of that, we look at what feeds the garage, because older garages often share one breaker with half the house, and a table saw or air compressor overwhelms it. In that case we add a dedicated circuit and explain its cost first. Putting tool receptacles on that new run at the same time avoids another visit, and we handle any permit the job needs.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of garage lighting in Terrace Park?',
-        a: 'Fixture quantity, layout, wiring distance and any dedicated circuit set it, and you see that flat figure before we start. Shop receptacles can join that same quote. Qualifying homeowners have financing available if spreading payments helps.',
+        a: 'Fixture quantity, layout, wiring distance and any dedicated circuit set it, and you see that flat figure before we start. Shop receptacles can join the same quote if you want them done on that visit, and qualifying homeowners have financing available if spreading payments helps.',
       },
       {
         q: 'How much time do new garage lights take in Terrace Park?',
@@ -52,7 +52,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'Which lights work best in a garage woodshop in Terrace Park?',
-        a: 'Shop-style LEDs spaced across your ceiling, cold-rated when that garage stays unheated, so they start reliably in January. A focused lamp above your bench helps with fine work, and sealed lenses keep sawdust out of diodes.',
+        a: 'Shop-style LEDs spaced across your ceiling light the whole floor evenly, and if that garage stays unheated they should be cold-rated so they start reliably in January. A focused lamp above your bench helps with fine work, and sealed lenses keep sawdust out of the diodes.',
       },
     ],
   },

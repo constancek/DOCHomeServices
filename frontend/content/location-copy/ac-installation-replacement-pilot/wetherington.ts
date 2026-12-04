@@ -4,7 +4,7 @@ export const wetherington: LocationServiceCopy = {
   localParagraph:
     'Most air conditioners in Wetherington can be replaced without touching the ductwork. Census figures put the median home at 1998 and count none older than 1980, so these houses went up with central air, a poured pad out back and a circuit run to it. The job is usually a swap of the condenser and indoor coil, sized and matched to the furnace you have. If your old unit only needs a part, we tell you, and either way the price is fixed before anyone starts.',
   emergencyParagraph:
-    'Butler County gets its share of the roughly 21 afternoons a year the National Weather Service logs at 90F and up. A house without cooling turns miserable upstairs first, hardest on grandparents, babies and anybody with weak lungs. If something smells burnt, keep the system off. Same-day installs happen on most calls when we stock your unit, weekends too.',
+    'Butler County gets its share of the roughly 21 afternoons a year the National Weather Service logs at 90F and up. A house without cooling on one of those days turns miserable upstairs first, which is hardest on grandparents, babies and anybody with weak lungs. If something smells burnt, keep the system off. When we stock your unit, same-day installs happen on most calls, weekends too.',
   commonIntro:
     'Around the golf club in Wetherington, owners usually notice one of these before deciding the original system has had its run:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Wetherington, and When a Repair Will Do',
-        body: 'Houses here are new enough that plenty of first systems are still worth keeping. Should a decent unit lose its capacitor, burn a contactor, stop spinning its outdoor fan or drip refrigerant from one flare nut, we fix that part and leave the rest alone. Different story once the compressor seizes, the evaporator coil itself leaks, the service log fills up, or the maker discontinued the model. Bedrooms over the garage that never cool after several repairs tell us the same. Plenty of owners would rather schedule a swap in April than gamble on July. We quote both routes side by side.',
+        body: 'Houses here are new enough that plenty of first systems are still worth keeping. Should a decent unit lose its capacitor, burn a contactor, stop spinning its outdoor fan or drip refrigerant from one flare nut, we fix that part and leave the rest alone. It is a different story once the compressor seizes, the evaporator coil itself leaks, the service log fills up, or the maker discontinued the model, and bedrooms over the garage that never cool after several repairs point the same way. Plenty of owners would rather schedule a swap in April than gamble on July, so we quote both routes side by side.',
       },
       {
         title: 'Choosing the Right New AC in Wetherington',
-        body: 'Rather than copy the old nameplate, we run a load calculation using your square footage, glass, insulation and which way the house faces. Pick too much capacity and the compressor quits each cycle before the air dries, which leaves rooms clammy. Your new condenser must pair with the indoor coil and the blower inside your furnace, and gas heats most houses in this neighborhood. Expect us to test duct joints for leakage, reset or replace the pad, and recover old refrigerant before hauling the unit off. Zoning and county paperwork is ours to handle. Heat pumps are available for anyone who asks.',
+        body: 'Rather than copy the old nameplate, we run a load calculation using your square footage, glass, insulation and which way the house faces. Size matters because too much capacity makes the compressor quit each cycle before the air dries, which leaves rooms clammy. The new condenser also has to pair with the indoor coil and the blower inside your furnace, and gas heats most houses in this neighborhood. On install day, expect us to test duct joints for leakage, reset or replace the pad, and recover old refrigerant before hauling the unit off. Zoning and county paperwork is ours to handle, and heat pumps are available for anyone who asks.',
       },
       {
         title: 'Financing a New AC in Wetherington',
-        body: 'Paying for central air all at once isn’t required. Our financing gives an instant credit decision when you apply and approval comes through, and there is never a fee for retiring the balance ahead of time. Because you sign off on a flat figure before installation, losing an AC mid heat wave means a new one this week, not a sweaty month of saving.',
+        body: 'Paying for central air all at once isn’t required. Our financing gives an instant credit decision when you apply, and there is never a fee for retiring the balance ahead of time. Because you sign off on a flat figure before installation, losing an AC mid heat wave means a new one this week, not a sweaty month of saving.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for AC Installation',
     whyParagraph:
-      'Almost every house in Wetherington is lived in by its owner, so we’re usually talking with the person who will live with the new system. Our licensed, insured technicians quote one flat price and charge no overtime.',
+      'Almost every house in Wetherington is lived in by its owner, so we’re usually talking with the person who will live with the new system for years. Our licensed, insured technicians quote that person one flat price and charge no overtime, so the number you plan around is the number you pay.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced for a house in Wetherington?',
@@ -54,7 +54,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'Could a new AC be installed in one day in Wetherington?',
-        a: 'Typically, yes, assuming your matched unit sits in our warehouse, and a standard swap fits within one workday. Homes needing fresh ductwork for a first system take extra time. Should we need to order equipment, you hear its arrival date that morning, plus whatever stopgap help we can give.',
+        a: 'Typically, yes, assuming your matched unit sits in our warehouse, since a standard swap fits within one workday. Homes needing fresh ductwork for a first system take extra time. Should we need to order equipment, you hear its arrival date that morning, plus whatever stopgap help we can give in the meantime.',
       },
     ],
   },

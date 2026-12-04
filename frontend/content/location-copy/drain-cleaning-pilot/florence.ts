@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, the clogged drain is as often in a condo or apartment as in a house. Over half of households rent, and four in ten units share drain pipes with neighbors. Census figures put the median home at 1972, with roughly two thirds built before 1980, so the older ranches tend to back up at the main line while newer units clog at the kitchen sink. Owners, landlords, associations and tenants reporting to management can all start here. The flat price gets your okay first.',
+    'In Florence, the clogged drain is as often in a condo or apartment as in a house. Over half of households rent, and four in ten units share drain pipes with neighbors. Census figures put the median home at 1972, with roughly two thirds built before 1980, so the older ranches tend to back up at the main line while newer units clog at the kitchen sink. Owners, landlords, associations and tenants reporting to management can all start here, and whoever books gives the flat price their okay before we begin.',
   emergencyParagraph:
-    'In Florence, sewage rising in a tub or a ground-floor unit spreads germs that young children and people with weakened immunity handle worst. Shut off the taps, stop flushing and warn anyone sharing that stack. Flooring and drywall absorb more the longer it lingers. We open most of these lines the same day, weekends included.',
+    'In Florence, sewage rising in a tub or a ground-floor unit spreads germs that young children and people with weakened immunity handle worst. Shut off the taps, stop flushing and warn anyone sharing that stack, since their drains feed the same line. Flooring and drywall absorb more the longer it lingers, so speed counts, and we open most of these lines the same day, weekends included.',
   commonIntro:
     'Ranch streets from the sixties and seventies sit beside apartment and condo blocks in Florence. Both send us the same few warnings.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const florence: LocationServiceCopy = {
     },
     {
       q: 'Why does my condo sink fill up when the unit next door runs its dishwasher in Florence?',
-      a: 'Neighboring condos often tie into one drain line. Grease collects just past the junction, so the neighbor’s dishwasher water has no exit but back up through your sink. The association or line owner arranges the cleaning, and jetting scrubs the shared stretch clean.',
+      a: 'Neighboring condos often tie into one drain line, and grease tends to collect just past the junction where the lines meet. When the neighbor’s dishwasher empties, that water has no exit except back up through your sink. Because the line is shared, the association or line owner arranges the cleaning, and jetting scrubs the shared stretch clean.',
     },
     {
       q: 'Do the older ranch houses in Florence get roots in the sewer pipe?',
@@ -33,11 +33,11 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Florence',
-        body: 'Kitchen sinks back up more than any other drain in Florence. Pan grease and disposal mush cool in the line and cling, layer after layer. Bathrooms are the hair department, where strands bind with soap until tub water sits around your ankles. A toilet can clog on its own, but it shouldn’t gurgle when the shower drains. Several slow drains in a ranch point to the main line, and in an apartment block they can point to a stack serving a whole column of units. Clearing all of it, not just a gap, is what keeps the next clog away longer.',
+        body: 'Kitchen sinks back up more than any other drain in Florence, because pan grease and disposal mush cool in the line and cling, layer after layer. Bathrooms are the hair department, where strands bind with soap until tub water sits around your ankles. A toilet can clog on its own, but it shouldn’t gurgle when the shower drains, since that points past the fixture. Several slow drains in a ranch point to the main line, and in an apartment block they can point to a stack serving a whole column of units. Wherever the clog sits, clearing all of it, not just a gap, is what keeps the next one away longer.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Florence',
-        body: 'Our first job is locating the clog. If it has come back before or sits deep in a shared line, the camera goes down. A snake breaks a plug lodged at one point. Hydro jetting, a high-pressure water wash, sweeps grease and old buildup off the pipe walls and is the tool for main lines and relapsing drains. A crack, a root mass or a sag on screen means repair, and you see what we see. We finish by running every fixture on the line, then leave prevention pointers and the offer of a yearly cleaning.',
+        body: 'Our first job is locating the clog, and if it has come back before or sits deep in a shared line, the camera goes down to find it. What we see decides the tool. A snake breaks a plug lodged at one point, while hydro jetting, a high-pressure water wash, sweeps grease and old buildup off the pipe walls and is the tool for main lines and relapsing drains. A crack, a root mass or a sag on screen means repair rather than cleaning, and you see what we see. We finish by running every fixture on the line, then leave prevention pointers and the offer of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Florence',
@@ -50,7 +50,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for drain cleaning in Florence?',
-        a: 'The price tracks the drain, the depth of the plug and the equipment, whether a snake, hydro jetting or a camera. A single tub costs less than a shared apartment stack. The owner sees and approves one flat rate first, and qualifying homeowners may finance it.',
+        a: 'The price tracks the drain, the depth of the plug and the equipment it takes, whether a snake, hydro jetting or a camera. A single tub costs less than a shared apartment stack, which carries the drains of several units and takes more work to clear. Either way, the owner sees and approves one flat rate before we start, and qualifying homeowners may finance it.',
       },
       {
         q: 'How often should drains get cleaned in a house or condo in Florence?',

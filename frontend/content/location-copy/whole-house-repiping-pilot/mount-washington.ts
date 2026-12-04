@@ -31,11 +31,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mount Washington',
-        body: 'A postwar house may have had runs replaced over the decades, so we sort original pipe from newer before suggesting anything. The inspection covers every line and whatever you’ve noticed. Galvanized still carrying most of the water, leaks that return, or heavy corrosion make a full repipe the stronger long-term buy. If only one run is failing, we fix that run. An addition or a kitchen redo opens walls, so repipe then. You approve a written estimate first, and we pull the permit where code requires one.',
+        body: 'A postwar house may have had runs replaced over the decades, so we sort original pipe from newer before suggesting anything. The inspection covers every line and whatever you’ve noticed. Galvanized still carrying most of the water, leaks that return, or heavy corrosion make a full repipe the stronger long-term buy, while a single failing run just gets that run fixed. Timing matters too, since an addition or a kitchen redo opens walls anyway and makes a natural moment to repipe. You approve a written estimate first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Mount Washington',
-        body: 'Nobody moves out. We go room by room, or a unit at a time in the larger buildings, and the water stays on apart from short breaks while new lines are tied in. A repipe takes a few days to a week depending on home size. You hear from us at each step, and the work area is swept before we go.',
+        body: 'Nobody moves out. We go room by room, or a unit at a time in the larger buildings, and the water stays on apart from short breaks while new lines are tied in. Depending on home size, a repipe takes a few days to a week, and you hear from us at each step along the way. Before we go, the work area is swept.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Repiping',

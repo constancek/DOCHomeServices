@@ -4,7 +4,7 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Census figures date seven in ten homes in Evanston to 1939 or earlier, and gas carries most of the heating load. Nobody planned for ductless cooling in houses that old, so the head we’re called to usually hangs in a converted attic, a rear sunroom or the top unit of a two-family. Lots here are small and narrow, which puts the condenser on a side wall or a sliver of yard near the alley. After we track down the failure, you see the cost and decide.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or hotter here. A dead head under the roof makes that bedroom unsafe for a baby, a grandparent or someone short of breath. If water soaks a plaster ceiling below, flip its breaker off. Our van usually arrives the day you ring, Saturday or Sunday too.',
+    'The National Weather Service counts about 21 days a year at 90F or hotter here, and on those days a dead head under the roof makes that bedroom unsafe for a baby, a grandparent or someone short of breath. A failed head can also drip, so if water soaks a plaster ceiling below, flip its breaker off before anything else. Our van usually arrives the day you ring, Saturday or Sunday too.',
   commonIntro:
     'Nearly all our ductless calls here are in pre-war houses where the system was added later. These four are the most common.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A remote with tired batteries, or one switched to fan, can pass for a dead system, so change the batteries and select cool, heat or dry. Your breaker box and the outdoor disconnect should both show on. Lift the indoor unit’s cover and slide out the filters, then wash them and let them dry on a towel. Keep the outdoor unit’s side clear of leaves. When the lights have flickered, shut the system off at the breaker, give it a moment and restore power. Should it run fine, you can cancel. If it drips, ices the lines, rattles, smells musty or keeps flashing, call us.',
+        body: 'A remote with tired batteries, or one switched to fan, can pass for a dead system, so change the batteries and select cool, heat or dry. Next, make sure your breaker box and the outdoor disconnect both show on. Dirty filters are the other usual suspect, so lift the indoor unit’s cover, slide them out, wash them and let them dry on a towel, and keep the outdoor unit’s side clear of leaves. When the lights have flickered, shut the system off at the breaker, give it a moment and restore power. Should it run fine, you can cancel. If it drips, ices the lines, rattles, smells musty or keeps flashing, call us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Evanston',

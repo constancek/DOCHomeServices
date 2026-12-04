@@ -31,11 +31,11 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buy equipment when someone at home has allergies or asthma, when the basement smells musty, when a tight house feels stale by evening, or when pets shed faster than you can vacuum. Static and dry skin in winter are reasons too. Skip it when the filter is clogged; a new one may solve everything. A portable unit can look after one stuffy room. Mold from a dripping pipe means calling about the leak before the air. Until we visit, change dirty filters, run kitchen and bath fans, and keep vents unblocked.',
+        body: 'Buy equipment when someone at home has allergies or asthma, when the basement smells musty, when a tight house feels stale by evening, or when pets shed faster than you can vacuum, and static and dry skin in winter are reasons too. Skip it when the filter is clogged, because a new one may solve everything, and a portable unit can look after one stuffy room. Mold from a dripping pipe means calling about the leak before the air. Until we visit, change dirty filters, run kitchen and bath fans, and keep vents unblocked.',
       },
       {
         title: 'Humidity and Filtration for Homes in North Bend',
-        body: 'Summers along this stretch of the Ohio Valley are humid, and winter heat dries indoor air out, so houses here can need moisture taken out and put back in. A dehumidifier on the HVAC system keeps a basement dry and helps stop mold and mildew. A humidifier adds moisture during heating season. A whole-home purifier or media filter clears germs and pet dander from every ducted room.',
+        body: 'Summers along this stretch of the Ohio Valley are humid, and winter heat dries indoor air out, so houses here can need moisture taken out in one season and put back in the next. In the humid months, a dehumidifier on the HVAC system keeps a basement dry and helps stop mold and mildew, and once heating season starts, a humidifier adds that moisture back. Working alongside both, a whole-home purifier or media filter clears germs and pet dander from every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Indoor Air Quality',

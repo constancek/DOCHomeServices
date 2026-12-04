@@ -27,16 +27,16 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some calls end before we arrive. When a bath, kitchen, garage or patio outlet goes dead, hunt down the GFCI that feeds it, which may be in another room, and push its reset. A breaker that resets and stays on needs nothing more. Check whether the dead outlet is switched, and try a fresh bulb. A newer West Chester house that passed the buyer’s home inspection cleanly doesn’t need us either. We’re worth booking for two-prong outlets, a fuse box, cords stapled up as house wiring, flicker in several rooms, or a big new load headed for an older panel.',
+        body: 'Some calls end before we arrive. When a bath, kitchen, garage or patio outlet goes dead, hunt down the GFCI that feeds it, which may be in another room, and push its reset. A breaker that resets and stays on needs nothing more. It’s also worth checking whether the dead outlet is switched and trying a fresh bulb. A newer house in West Chester that passed the buyer’s home inspection cleanly doesn’t need us either. We’re worth booking for two-prong outlets, a fuse box, cords stapled up as house wiring, flicker in several rooms, or a big new load headed for an older panel.',
       },
       {
         title: 'Inspection, Repair or Rewire in West Chester?',
-        body: 'The report decides it, not the year on the deed. A 1975 West Chester house with an updated panel may need only small repairs, such as a tightened connection, a replacement breaker or added GFCI outlets. A panel that’s undersized, corroded or full is a panel replacement, and that is the common finding before a heat pump or charger goes in. Rewiring is rare here; we price it only where old wiring runs through the house. Duke Energy owns the meter and the line to the house, and our work starts at the meter base. You decide what gets done.',
+        body: 'The report decides it, not the year on the deed. A 1975 West Chester house with an updated panel may need only small repairs, such as a tightened connection, a replacement breaker or added GFCI outlets. A panel that’s undersized, corroded or full is a panel replacement, and that is the common finding before a heat pump or charger goes in. Rewiring is rare here, so we price it only where old wiring runs through the house. Our work starts at the meter base, since Duke Energy owns the meter and the line to the house, and on our side of it, you decide what gets done.',
       },
     ],
     whyTitle: 'Why West Chester Homeowners Call Us',
     whyParagraph:
-      'West Chester owners tend to stay put and add on, so we inspect with the next project in mind. Licensed, insured technicians who pass background checks and drug tests, and a flat quote before any work.',
+      'Owners in West Chester tend to stay put and add on, so we inspect with the next project in mind. The technicians doing that work are licensed and insured and have passed background checks and drug tests, and you get a flat quote before any work.',
     sharedFaqs: [
       {
         q: 'What will an electrical inspection cost in West Chester?',

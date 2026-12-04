@@ -27,20 +27,20 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Madeira',
-        body: 'Whatever minerals the water drops inside a basement tank pack into a layer at the bottom; the burner or elements heat it before the water, and the crackle is what you hear. Draining and flushing breaks it up and carries it out. After that, out comes the anode rod; corroding on purpose is its job, and a spent one gets a price. The relief valve lever is lifted and its pipe followed. Gas heaters get burner, pilot, vent and gas connection checks; electric, elements and thermostats. Drain and shutoff valves in 1950s basements get special care. You approve any fix first.',
+        body: 'Whatever minerals the water drops inside a basement tank pack into a layer at the bottom, and the burner or elements heat that layer before the water, which is the crackle you hear. Draining and flushing breaks it up and carries it out. After that, out comes the anode rod, whose job is to corrode on purpose, and a spent one gets a price. We lift the relief valve lever and follow its pipe, then check the burner, pilot, vent and gas connection on a gas heater, or the elements and thermostats on an electric one. Drain and shutoff valves in 1950s basements get special care, and you approve any fix first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Homeowners in Madeira get value from a yearly service when the tank heats fine yet has never been flushed, when the house changed hands without any record of the heater, or when crackling has just begun. They get none from servicing a tank that leaks through its body; that heater has to be replaced, and draining won’t delay it. Rusty hot water, or a tank plainly near retirement, gets the same answer: we’d rather your money went toward the new one. Between visits, a handy homeowner can let a little water out of the drain valve. One service a year is our advice.',
+        body: 'Homeowners in Madeira get value from a yearly service when the tank heats fine yet has never been flushed, when the house changed hands without any record of the heater, or when crackling has just begun. They get none from servicing a tank that leaks through its body; that heater has to be replaced, and draining won’t delay it. Rusty hot water, or a tank plainly near retirement, gets the same answer: we’d rather your money went toward the new one. For a tank worth keeping, one service a year is our advice, and between visits a handy homeowner can let a little water out of the drain valve.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Madeira',
-        body: 'Gas service is common in Madeira, and a gas tank here gets drained, its anode looked at, and its burner and vent inspected. An electric tank gets the same drain followed by a meter on each element and thermostat. Tankless models need descaling instead: cleaning solution circulates through the heat exchanger, and the inlet filter is rinsed. Tankless gets a mention at replacement time, no more.',
+        body: 'Gas service is common in Madeira, so a typical visit means draining a gas tank, looking at its anode and inspecting the burner and vent. An electric tank gets the same drain, followed by a meter on each element and thermostat. Tankless models need descaling instead, with cleaning solution circulated through the heat exchanger and the inlet filter rinsed. As for switching to tankless, we mention it at replacement time, no more.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Gas tanks beside the furnace in 1950s basements are what we see most in Madeira. Licensed and insured technicians, each one background-checked and drug-tested, and a flat price agreed before work starts.',
+      'Gas tanks beside the furnace in 1950s basements are what we see most in Madeira, and our technicians know those setups well. Each one is licensed, insured, background-checked and drug-tested, and the flat price is agreed before work starts.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance in Madeira cost?',
@@ -48,7 +48,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater be maintained?',
-        a: 'Our advice is a yearly service. Crackling or rumbling that starts before then means grit is collecting at the bottom, so call early. The first visit on a tank that has never been drained can run a bit longer.',
+        a: 'Our advice is a yearly service. Crackling or rumbling that starts before then means grit is already collecting at the bottom of the tank, and that sound is a reason to call early instead of waiting for the date. The first visit on a tank that has never been drained can run a bit longer, since that grit has had more time to settle.',
       },
       {
         q: 'Can I flush the tank on my own?',

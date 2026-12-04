@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Census counts put the median year built in North Avondale at 1938, with 64.8% of units older than 1940. Queen Anne, Shingle and Prairie houses on Rose Hill and Clinton Springs can need two systems, the upper one hanging in an attic, its ductwork pushed through old closets long after the house was finished. Apartment buildings are a separate case, decided by whoever owns them. The quote is settled ahead of any work, and a cheaper fix gets named when it exists.',
+    'Census counts put the median year built in North Avondale at 1938, with 64.8% of units older than 1940. Queen Anne, Shingle and Prairie houses on Rose Hill and Clinton Springs can need two systems, the upper one hanging in an attic, its ductwork pushed through old closets long after the house was finished. Apartment buildings are a separate case, since whoever owns them makes the decision. In either kind of building, the quote is settled ahead of any work, and if a cheaper fix exists, we name it.',
   emergencyParagraph:
-    'Around 21 afternoons a year pass 90F here (National Weather Service), and an attic-level bedroom without cooling becomes a hazard for aging parents, babies and people with heart or lung illness. A water stain spreading below the air handler is your cue to shut the system down. Units we carry usually go in on the day you call, weekends included.',
+    'Around 21 afternoons a year pass 90F here (National Weather Service), and an attic-level bedroom without cooling becomes a hazard for aging parents, babies and people with heart or lung illness. If the trouble shows up as a water stain spreading below the air handler, shut the system down. Units we carry usually go in on the day you call, weekends included.',
   commonIntro:
     'In the big older houses and the apartment buildings of North Avondale, these are what usually lead to pricing a new system:',
   localFaqs: [
@@ -33,24 +33,24 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in North Avondale, and When a Repair Will Do',
-        body: 'A house from 1910 can have a perfectly good AC, so look at the equipment, not the architecture. If a newer system lost a capacitor, a contactor, a condenser fan motor or has a slow leak at a flare nut, that’s a repair, and we price it as one. A compressor that won’t start, a coil leaking through its tubes, a call every summer, obsolete parts, or a third floor that never cools are where a new system pays its way in comfort. Some owners would rather replace in spring than lose a week in July. We put both numbers on paper.',
+        body: 'A house from 1910 can have a perfectly good AC, so the decision rests on the equipment, not the architecture. If a newer system lost a capacitor, a contactor or a condenser fan motor, or has a slow leak at a flare nut, that’s a repair, and we price it as one. A new system starts to pay its way in comfort when the compressor won’t start, the coil is leaking through its tubes, the parts are obsolete, you’re calling us every summer, or the third floor never cools. Timing counts as well, since some owners would rather replace in spring than lose a week in July, so we put both numbers on paper and let you weigh them.',
       },
       {
         title: 'Choosing the Right New AC in North Avondale',
-        body: 'Big windows, deep porches and three stories mean each floor heats differently, so the load is worked out level by level for a Cincinnati summer and the nameplate on the old unit is ignored. Too much capacity cycles on and off in a rush and never dries the air. Accessible ducts get measured and sealed. Each condenser is paired with its own indoor coil and blower. Where ducts would mean tearing out original trim, ductless heads earn a mention. A big system can need its own circuit. We recover the refrigerant and remove the old equipment.',
+        body: 'Big windows, deep porches and three stories mean each floor heats differently, so the load is worked out level by level for a Cincinnati summer and the nameplate on the old unit is ignored, because too much capacity cycles on and off in a rush and never dries the air. Accessible ducts get measured and sealed, and each condenser is paired with its own indoor coil and blower. Where ducts would mean tearing out original trim, ductless heads earn a mention. A big system can need its own circuit, and once the new one is in, we recover the refrigerant and remove the old equipment.',
       },
       {
         title: 'Financing a New AC in North Avondale',
-        body: 'Two systems in one big house add up, and financing lets you spread it. The credit decision comes back immediately when you’re approved, and nobody charges you for finishing early. The flat price is approved first, so the install doesn’t wait on a savings plan. Landlords replacing condensers across an apartment building can cover the whole round with one application.',
+        body: 'Two systems in one big house add up, and financing lets you spread that cost. The credit decision comes back immediately when you’re approved, and nobody charges you for finishing early. Because the flat price is approved first, you know the exact amount you are financing, and the install doesn’t have to wait on a savings plan. Landlords replacing condensers across an apartment building can cover the whole round with one application.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for AC Installation',
     whyParagraph:
-      'Attic air handlers on third floors, closet duct chases and apartment rooftops in North Avondale are familiar work for us. Licensed, insured technicians, a flat price agreed first, no overtime fees on weekends, and a make-it-right guarantee.',
+      'Attic air handlers on third floors, closet duct chases and apartment rooftops in North Avondale are familiar work for us. Our technicians are licensed and insured, the flat price is agreed first, weekends carry no overtime fees, and the work comes with a make-it-right guarantee.',
     sharedFaqs: [
       {
         q: 'How do you price an AC replacement for a big house in North Avondale?',
-        a: 'Floor by floor. How much cooling each level needs, whether it’s one system or two, central or ductless, how much duct and electrical work the house needs, and how hard the attic is to reach. A first install costs more than a swap. You approve one flat price, and financing is available.',
+        a: 'Floor by floor. We look at how much cooling each level needs, whether it’s one system or two, central or ductless, how much duct and electrical work the house needs, and how hard the attic is to reach. A first install costs more than a swap, since there is no existing system to build on. You approve one flat price, and financing is available.',
       },
       {
         q: 'Is it better to repair or replace an AC in an older house here?',

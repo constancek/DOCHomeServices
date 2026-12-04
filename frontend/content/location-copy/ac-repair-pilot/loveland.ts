@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Most Loveland AC calls are on a system from the 1980s or later in a house up on the hills, since Census figures put the median home at 1985. Gas heats a little over half of homes and electricity most of the rest, so we work on coils sitting on gas furnaces and on plenty of heat pumps. A Loveland address isn’t always inside the city, which matters for a replacement permit. We find the fault and give you the price before any work starts.',
+    'Most AC calls in Loveland are on a system from the 1980s or later in a house up on the hills, since Census figures put the median home at 1985. Gas heats a little over half of homes and electricity most of the rest, so we work on coils sitting on gas furnaces and on plenty of heat pumps. An address in Loveland isn’t always inside the city, which matters if the repair turns into a replacement that needs a permit. Either way, we find the fault and give you the price before any work starts.',
   emergencyParagraph:
-    'Upper-floor apartments in Loveland’s larger buildings heat up first, and elderly residents and infants there need watching. Cincinnati normally gets about 21 days of 90-plus heat each year, according to the National Weather Service. Gas-furnace central air or heat pump, most of our Loveland repairs finish the same day, weekends included.',
+    'Upper-floor apartments in Loveland’s larger buildings heat up first, and elderly residents and infants there need watching on the hottest days, of which Cincinnati normally gets about 21 at 90-plus each year, according to the National Weather Service. Whether the system is central air with a gas furnace or a heat pump, most of our repairs in Loveland finish the same day, weekends included.',
   commonIntro:
     'Loveland’s housing is mostly 1980s or newer, spread over the hills on both sides of the Little Miami, plus a fair number of apartment buildings. Here’s what breaks most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three checks cost nothing. Swap the filter, put the thermostat on cool below the room’s reading, and see whether the panel shows a tripped breaker. Many Loveland homes have heat pumps, so make sure yours isn’t on emergency heat. Cold air again means keep your money. Book us when the outdoor fan sits idle, frost coats the copper line outside, or the upstairs never catches up. We look at the condenser and the indoor coil and explain the failure plainly. Work waits for your okay on the price, and we check vent temperatures with you at the end.',
+        body: 'Three checks cost nothing, so try them first: swap the filter, put the thermostat on cool below the room’s reading, and see whether the panel shows a tripped breaker. Many Loveland homes have heat pumps, so also make sure yours isn’t sitting on emergency heat. If cold air comes back, keep your money. Book us when the outdoor fan sits idle, frost coats the copper line outside, or the upstairs never catches up, because those point to a fault the simple checks won’t clear. We look at the condenser and the indoor coil and explain the failure plainly. Work waits for your okay on the price, and at the end we check vent temperatures with you.',
       },
       {
         title: 'Repair or Replace Your AC in Loveland?',
-        body: 'The nameplate on the condenser matters more than the deed. Plenty of 1980s Loveland houses have already retired their first system. If a younger unit lost one part, a fan motor for instance, repair it. If older equipment needs a compressor, or its coil has sprung another leak, replacement is the smarter money. Loveland Building & Zoning includes air conditioners on its residential permit application, and we handle that filing for homes inside city limits. Before most systems quit, the electric bill creeps up at the same thermostat setting, and that’s worth noticing.',
+        body: 'The nameplate on the condenser matters more than the deed, and plenty of Loveland houses from the 1980s have already retired their first system. If a younger unit lost one part, a fan motor for instance, repair it. If older equipment needs a compressor, or its coil has sprung another leak, replacement is the smarter money. Watch the electric bill as well, since before most systems quit it creeps up at the same thermostat setting. When replacement is the answer, Loveland Building & Zoning includes air conditioners on its residential permit application, and we handle that filing for homes inside city limits.',
       },
     ],
     whyTitle: 'Why Loveland Homeowners Call Us',
@@ -46,11 +46,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Is an older Loveland AC worth repairing?',
-        a: 'Usually, when one component failed and everything else checks out. Once the compressor fails or the same leak shows up summer after summer, spend the money on replacement. Many late-1980s and 1990s Loveland homes have equipment nearing that point, and we’ll say plainly where yours stands.',
+        a: 'Usually, when one component failed and everything else checks out. Once the compressor fails or the same leak shows up summer after summer, the money is better spent on replacement. Many homes in Loveland from the late 1980s and 1990s have equipment nearing that point, so we’ll say plainly where yours stands.',
       },
       {
         q: 'What makes a Loveland AC blow warm air?',
-        a: 'Look at the thermostat mode and the breaker before anything else. Then watch the condenser outside for a minute. A fan that never starts points to a motor or capacitor. A fan that turns while the vents blow warm usually means refrigerant has leaked out. We measure before we quote.',
+        a: 'Look at the thermostat mode and the breaker before anything else. Then watch the condenser outside for a minute, because what its fan does narrows things down. A fan that never starts points to a motor or capacitor, while a fan that turns as the vents blow warm usually means refrigerant has leaked out. We measure before we quote.',
       },
     ],
   },

@@ -4,17 +4,17 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'Half the house dark, or the whole thing cut off by the utility, gets fixed the same way in South Lebanon: a licensed electrician repairs the owner’s equipment and, usually, an inspector approves it before power is restored. About two in three homes here date from 2000 or later, per Census figures, so storm hits and failed checks on newer work are common causes. Older houses near the river carry original gear that gives an inspector more to look at. We price the fix in writing after diagnosis.',
   emergencyParagraph:
-    'Power loss here stops the heating or cooling and leaves the sump pump idle, a worry for basements on low ground near the Little Miami. Don’t go near a meter box dangling from the siding. If a line has come down, ring 911 and your utility first. Most calls in South Lebanon get an electrician that same day, weekends too.',
+    'Power loss here stops the heating or cooling and leaves the sump pump idle, a worry for basements on low ground near the Little Miami. While you wait, keep away from a meter box dangling from the siding, and if a line has come down, ring 911 and your utility first. Most calls in South Lebanon get an electrician that same day, weekends too.',
   commonIntro:
     'Newer subdivisions and the old streets near the river in South Lebanon see these four causes most:',
   localFaqs: [
     {
       q: 'Why does only half my house in South Lebanon have power?',
-      a: 'Homes take power on two legs, and when one fails, whether at the overhead drop or a lug inside the breaker box, roughly half the circuits die. Book it quickly. Anything with a motor or electronic board, the furnace blower and washer included, can be harmed by the uneven supply.',
+      a: 'Homes take power on two legs, and when one fails, whether at the overhead drop or a lug inside the breaker box, roughly half the circuits die. Book the repair quickly, because anything with a motor or electronic board, the furnace blower and washer included, can be harmed by the uneven supply.',
     },
     {
       q: 'Can a panel that flooded in South Lebanon be turned back on?',
-      a: 'Not as it stands. When the river backs into basements along South Main, South High or King Avenue, a breaker box that sat in water is finished as far as energising goes. We replace what the water touched, see it through permit and inspection, then the utility restores the service.',
+      a: 'Not as it stands. When the river backs into basements along South Main, South High or King Avenue, a breaker box that sat in water is finished as far as energizing goes. We replace what the water touched and see it through permit and inspection, and then the utility restores the service.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in South Lebanon',
-        body: 'Tags go on for concrete reasons, usually a breaker box that isn’t safe, a missing ground or conductors left bare. Whoever placed it meant that the service stays dead until a licensed electrician has fixed the cause and an inspector agrees. A quick tidy-up of the obvious hazard won’t change that. Any tag, note or hanger left at the house is worth keeping, because it normally names the problem. The meter box, riser and panel are the homeowner’s to repair, but the meter lock is not yours to touch. Breaking it is a crime in Ohio, and it would feed a known fault.',
+        body: 'Tags go on for concrete reasons, usually a breaker box that isn’t safe, a missing ground or conductors left bare. Whoever placed it meant that the service stays dead until a licensed electrician has fixed the cause and an inspector agrees, so a quick tidy-up of the obvious hazard won’t change that. Any tag, note or hanger left at the house is worth keeping, because it normally names the problem. The meter box, riser and panel are the homeowner’s to repair, but the meter lock is not yours to touch: breaking it is a crime in Ohio, and putting power back would feed a known fault.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in South Lebanon',
-        body: 'An older place near the town centre that went unoccupied after a sale needs a more careful look than a newer house before anyone turns it on, since its panel and grounding may be well short of current code. A short inspection settles some, a new panel others, and you hear which once we’ve looked. A like-for-like refit carries the same labour and permit cost as a properly sized modern service, so both go on the quote.',
+        body: 'An older place near the town center that went unoccupied after a sale needs a more careful look than a newer house before anyone turns it on, since its panel and grounding may be well short of current code. For some houses a short inspection settles it, and for others the answer is a new panel, and you hear which once we’ve looked. Because a like-for-like refit carries the same labor and permit cost as a properly sized modern service, both go on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Disconnection Repair',

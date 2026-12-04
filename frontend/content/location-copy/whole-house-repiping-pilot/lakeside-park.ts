@@ -44,7 +44,7 @@ export const lakesidePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs show my house in Lakeside Park needs new pipes?',
-        a: 'Drips appearing in separate rooms, amber or yellowish water, weak flow at every faucet, knocking pipes and rust on visible lines. One symptom could mean a single repair. Several together, especially in a house older than 1960, usually mean the whole network is finished.',
+        a: 'Several signs showing up together point to new pipes: drips appearing in separate rooms, amber or yellowish water, weak flow at every faucet, knocking pipes and rust on visible lines. One symptom on its own could mean a single repair. When several appear at once, especially in a house older than 1960, they usually mean the whole network is finished rather than one bad spot.',
       },
       {
         q: 'How long does replumbing take, and will we have water meanwhile?',

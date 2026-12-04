@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Northside, and Where It Doesn’t',
-        body: 'Ductless pays off in Northside where cold air has no path in. Picture a radiator house with zero ductwork, an attic finished into a bedroom, a bump-out kitchen, or a home office somebody likes colder than the hallway. Skip it if central air already runs and one bedroom trails behind. A shut register upstairs, a filter gone gray or a duct that’s slipped loose explains plenty of those, and we look there before quoting. Spare rooms that see guests twice a summer do fine with a window unit. When the central AC itself is giving out, ask us to quote AC Installation & Replacement alongside. You choose.',
+        body: 'Ductless pays off in Northside in rooms where cold air has no path in: a radiator house with zero ductwork, an attic finished into a bedroom, a bump-out kitchen, or a home office somebody likes colder than the hallway. It makes less sense when central air already runs and one bedroom trails behind, and you can skip it there, because a shut register upstairs, a filter gone gray or a duct that’s slipped loose explains plenty of those cases, and we look there before quoting. Spare rooms that see guests twice a summer do fine with a window unit. If the central AC itself is giving out, ask us to quote AC Installation & Replacement alongside the mini split so you can set the two side by side and choose.',
       },
       {
         title: 'Choosing the Right Mini-Split in Northside',
@@ -44,7 +44,7 @@ export const northside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a ductless system priced in Northside?',
-        a: 'We walk the rooms, then hand you a single flat rate that you okay before work begins. Head count, one zone versus several, how far refrigerant lines travel, any new circuit or panel upgrade, and whether the condenser sits on a pad or a bracket all shape it. Financing is offered.',
+        a: 'We walk the rooms, then hand you a single flat rate that you okay before work begins. That number is shaped by the head count, one zone versus several, how far the refrigerant lines travel, any new circuit or panel upgrade, and whether the condenser sits on a pad or a bracket. If you’d rather spread the cost out, financing is offered.',
       },
       {
         q: 'How many days will a ductless install take in Northside?',

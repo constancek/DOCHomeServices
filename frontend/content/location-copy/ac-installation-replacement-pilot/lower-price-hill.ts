@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'In Lower Price Hill, a new AC is nearly always the landlord’s purchase, since Census figures show 82.7% of homes are rented. Most buildings down here went up in 1939 or earlier, plenty of them split into two to four flats, and none were drawn for central air. Some got ducts later through closets and floor cavities; others still have none, and a ductless system often beats cutting new runs through plaster. Owners get one fixed figure before work, plus a plain answer when a repair would do.',
   emergencyParagraph:
-    'Heat builds in a top-floor flat on West Eighth, and it hits older neighbors, infants and anyone ill or short of breath. Cincinnati sees about 21 days a year at 90F or more, per the National Weather Service. If water drips from the unit upstairs, switch it off. Most calls end in a same-day replacement when stock allows, weekends too.',
+    'Heat builds in a top-floor flat on West Eighth, and it hits older neighbors, infants and anyone ill or short of breath hardest; Cincinnati sees about 21 days a year at 90F or more, per the National Weather Service. If water drips from the unit upstairs, switch it off before it soaks the ceiling below. Most calls end in a same-day replacement when stock allows, weekends too.',
   commonIntro:
     'Old multi-family buildings and rented row houses make up most of Lower Price Hill, and these are the problems owners and tenants bring us.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Lower Price Hill',
-        body: 'Each new AC gets sized to the flat or house it serves, using a heat-gain figure for a Cincinnati summer, not the sticker on the old unit. Too big, and it switches on and off and leaves rooms damp. In buildings this old we check any ducts closely and look at the wiring, because a new circuit or panel work comes up often. Where ducts won’t fit, ductless heads go in without tearing open plaster. Every condenser needs a level pad and breathing room, and the old one leaves with its refrigerant recovered.',
+        body: 'Each new AC gets sized to the flat or house it serves, using a heat-gain figure for a Cincinnati summer rather than the sticker on the old unit, because a system that’s too big switches on and off and leaves rooms damp. In buildings this old we check any ducts closely and look at the wiring, since a new circuit or panel work comes up often. Where ducts won’t fit, ductless heads go in without tearing open plaster. Outside, every condenser needs a level pad and breathing room, and the old one leaves with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Lower Price Hill',
-        body: 'One flat or an entire building can go on financing. You hear yes or no on credit instantly once approved, and clearing the balance early never draws a penalty. The owner signs the flat-rate price before any work, so tenants aren’t left sweltering in Lower Price Hill while money gets arranged. Replacing several units under one plan also beats paying for them one breakdown at a time.',
+        body: 'One flat or an entire building can go on financing, and you hear yes or no on credit instantly. Clearing the balance early never draws a penalty. In Lower Price Hill, the owner signs the flat-rate price before any work, so tenants aren’t left sweltering while money gets arranged. For a building, replacing several units under one plan also beats paying for them one breakdown at a time.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for AC Installation',
@@ -54,7 +54,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Can a dead AC in Lower Price Hill be replaced the same day?',
-        a: 'Often, yes. With the matching unit in stock, most swaps are finished inside a day. First-time ductless heads in an old flat need longer. If we have to order equipment, the owner hears before we leave what we can set up for the tenants until it comes.',
+        a: 'Often, yes. With the matching unit in stock, most swaps are finished inside a day. First-time ductless heads in an old flat need longer, because the heads and line sets have to be planned into rooms that never had them. If we have to order equipment, the owner hears before we leave what we can set up for the tenants until it comes.',
       },
     ],
   },

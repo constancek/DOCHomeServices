@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 88.9% of homes in Camp Washington to 1939 or earlier, and almost four in five are rented, so most AC replacements we do here are for owners of doubles, small walk-ups and converted factory lofts. In the older houses, cooling arrived long after construction, leaving narrow duct chases, attic air handlers and condensers squeezed between buildings. The landlord picks the system. Prices are agreed in writing beforehand, and a cheaper repair gets offered when it will hold.',
+    'Census figures date 88.9% of homes in Camp Washington to 1939 or earlier, and almost four in five are rented, so most AC replacements we do here are for owners of doubles, small walk-ups and converted factory lofts. In the older houses, cooling arrived long after construction, leaving narrow duct chases, attic air handlers and condensers squeezed between buildings. The landlord picks the system, prices are agreed in writing beforehand, and a cheaper repair gets offered when it will hold.',
   emergencyParagraph:
-    'Upper flats under old roofs bake on the roughly 21 days a year that reach 90F or more, a National Weather Service average. Elderly tenants, babies and anyone short of breath are in danger. Water dripping from a ceiling under an air handler means switch it off at the thermostat. Stocked units are usually swapped the same day, weekends included.',
+    'Upper flats under old roofs bake on the roughly 21 days a year that reach 90F or more, a National Weather Service average, and elderly tenants, babies and anyone short of breath are in danger on those days. If water drips from a ceiling under an air handler, switch the system off at the thermostat to stop it. Stocked units are usually swapped the same day, weekends included.',
   commonIntro:
     'With pre-war houses, doubles and lofts packed along the Mill Creek valley, these signs mean an apartment or house in Camp Washington is due for a new AC:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Camp Washington, and When a Repair Will Do',
-        body: 'A building can be over a hundred years old while the condenser behind it is barely broken in, so we judge the AC by its record. A recent unit with one bad part, like a capacitor, contactor, fan motor or a small leak at a fitting, gets a repair, and owners hear that from us first. A dead compressor, refrigerant leaking out of the coil, call after call each summer, or discontinued parts are reasons to price a replacement. Tenants still complaining of hot rooms after repairs is another. Landlords often prefer to replace in spring, before tenants call in July. You see both quotes.',
+        body: 'A building can be over a hundred years old while the condenser behind it is barely broken in, so we judge the AC by its record. A recent unit with one bad part, like a capacitor, contactor, fan motor or a small leak at a fitting, gets a repair, and owners hear that from us first. A dead compressor, refrigerant leaking out of the coil, call after call each summer, or discontinued parts are reasons to price a replacement, and so are tenants still complaining of hot rooms after repairs. Landlords often prefer to replace in spring, before tenants call in July, so you see both quotes.',
       },
       {
         title: 'Choosing the Right New AC in Camp Washington',
@@ -37,16 +37,16 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Camp Washington',
-        body: 'Owners can finance replacements, which helps when several condensers in one building fail around the same summer. Credit decisions come instantly upon approval, and nothing is charged for paying the balance off early. You approve the flat-rate price before work starts, so tenants aren’t left sweating while the owner lines up the money. One building or several units can go on the same financing.',
+        body: 'Owners in Camp Washington can finance replacements, which helps when several condensers in one building fail around the same summer. Credit decisions come instantly upon approval, and nothing is charged for paying the balance off early. Because you approve the flat-rate price before work starts, tenants aren’t left sweating while the owner lines up the money, and one building or several units can go on the same financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for AC Installation',
     whyParagraph:
-      'Tight lots, attic air handlers and pre-war walls are routine work for us. We have been family owned since 1993, our installers are licensed, insured, background-checked and drug-tested, and every job is guaranteed or the owner pays nothing.',
+      'Tight lots, attic air handlers and pre-war walls are routine work for us in Camp Washington. We have been family owned since 1993, our installers are licensed, insured, background-checked and drug-tested, and every job is guaranteed or the owner pays nothing.',
     sharedFaqs: [
       {
         q: 'What does a new AC cost for a building in Camp Washington?',
-        a: 'Each apartment’s cooling load sets the starting point. Then come equipment choice, the shape old ducts are in or whether ductless suits better, any rewiring, and how awkward the attic or side space is. Swaps run cheaper than first installs. Owners get one flat rate per unit, and financing can carry it.',
+        a: 'Each apartment’s cooling load sets the starting point, and the rest builds from there: equipment choice, the shape old ducts are in or whether ductless suits better, any rewiring, and how awkward the attic or side space is to work in. Swapping out an existing system runs cheaper than a first install. Owners get one flat rate per unit, and financing can carry it.',
       },
       {
         q: 'Should the old AC in a rental in Camp Washington be repaired or replaced?',

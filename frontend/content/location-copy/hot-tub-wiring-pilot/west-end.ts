@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'Nearly nine in ten homes in the West End are rented, Census figures show, and plenty are rowhouses or date from 1939 or earlier. Where an owner has a courtyard or rear yard, a hot tub takes its own 240-volt run with GFCI protection, a kill switch visible from the tub yet beyond its reach, and bonded metal. Panels in these older buildings often lack room to spare, so that’s settled first. The owner sees a price built from the panel and the tub’s spec before conduit is fastened.',
+    'Nearly nine in ten homes in the West End are rented, Census figures show, and plenty are rowhouses or date from 1939 or earlier. Where an owner has a courtyard or rear yard, a hot tub takes its own 240-volt run with GFCI protection, a kill switch visible from the tub yet beyond its reach, and bonded metal. All of that has to come from the panel, and panels in these older buildings often lack room to spare, so that’s settled first. The owner sees a price built from the panel and the tub’s spec before conduit is fastened.',
   commonIntro:
     'Around Betts-Longworth, Dayton Street and the blocks near TQL Stadium, these four questions come up most from owners in the West End:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in the West End',
-        body: 'In the West End, tubs usually go in a narrow rear yard, a brick courtyard or on a back deck. Outdoors, every run of conduit and every fitting is rated for the weather, which keeps rain, snowmelt and humid summers out. The kill switch goes where the tub is in plain sight, but out of reach from it. Bonding ties together the metal near the spa, and the city’s inspector signs off before it’s filled.',
+        body: 'In the West End, tubs usually go in a narrow rear yard, a brick courtyard or on a back deck, all of them outdoors, so every run of conduit and every fitting is rated for the weather to keep rain, snowmelt and humid summers out. The kill switch goes where the tub is in plain sight, but out of reach from it. Bonding ties together the metal near the spa, and the city’s inspector signs off before the tub is filled.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in the West End Choose Us for Hot Tub Wiring',
@@ -44,7 +44,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is hot tub wiring priced for a rowhouse in the West End?',
-        a: 'As one fixed figure, set once we’ve seen the panel. Its free spaces and spare capacity, how far the tub sits from it, and whether it needs upgrading first all shape the number. The owner approves it before work, and qualifying homeowners can finance.',
+        a: 'As one fixed figure, set once we’ve seen the panel, because the panel shapes most of the number: its free spaces and spare capacity, how far the tub sits from it, and whether it needs upgrading first. The owner approves that figure before work starts, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long will it take to wire a hot tub in the West End?',

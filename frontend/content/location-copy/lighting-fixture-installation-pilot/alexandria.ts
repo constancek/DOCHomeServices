@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Island pendants, a foyer chandelier over the stairs, or a swap for the builder-grade dome in a bedroom make up most of our fixture work in Alexandria, and what governs each is the ceiling box, the ground, and whether the location exists yet. Houses skew young. Census data gives a 1994 median, with roughly a third built since 2000, nearly all detached and owned, so boxes are usually grounded and reachable from an attic. Before the old fixture drops, we confirm the box and wiring and lock in your price.',
+    'Island pendants, a foyer chandelier over the stairs, or a swap for the builder-grade dome in a bedroom make up most of our fixture work in Alexandria, and what governs each is the ceiling box, the ground, and whether the location exists yet. The houses here skew young, as Census data gives a 1994 median, with roughly a third built since 2000, nearly all detached and owned, so boxes are usually grounded and reachable from an attic. Even so, before the old fixture drops, we confirm the box and wiring and lock in your price.',
   commonIntro:
     'Across the hills of Alexandria, we get asked for these four most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Alexandria',
-        body: 'In Alexandria, builder-grade domes and light bars are still the first thing many owners want gone, and trading them out freshens a room quickly. If one quits first, put in a fresh bulb, flip the switch both ways, peek at the breaker panel, and make sure any dimmer controlling it says it works with LED. Once the old piece is off, we check that the box is anchored, that the splices are sound and that a ground conductor is present. Newer homes usually pass. If something doesn’t, we fix it to code before the new fixture is hung, connected and tried at the wall.',
+        body: 'In Alexandria, builder-grade domes and light bars are still the first thing many owners want gone, and trading them out freshens a room quickly. If one quits before you get to it, put in a fresh bulb, flip the switch both ways, peek at the breaker panel, and make sure any dimmer controlling it says it works with LED. When we do the swap, we check once the old piece is off that the box is anchored, the splices are sound and a ground conductor is present. Newer homes usually pass, and if something doesn’t, we fix it to code before the new fixture is hung, connected and tried at the wall.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Alexandria',
@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'Will installing island pendants and a foyer light take more than a day?',
-        a: 'It rarely does. Most installs are finished in one visit, and the time depends on the count of fixtures and connections. A single bathroom bar is quick. Pendants needing new cable plus a foyer chandelier on a fresh box use more of that visit, and we lay out the plan beforehand.',
+        a: 'It rarely does. Most installs are finished in one visit, and how much of that visit a job takes depends on the count of fixtures and connections. A single bathroom bar is quick, while island pendants that need new cable plus a foyer chandelier on a fresh box use more of the day, so we lay out the plan beforehand and you know what the visit will cover.',
       },
       {
         q: 'Do LED fixtures make sense in a house built in the 1990s?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Up on the plateau around Hyde Park Square, a new water heater usually replaces a worn tank in the basement of an owner-occupied house. Census figures show 51.6% of homes here date from 1939 or earlier, and 58.3% are lived in by their owners. In those older basements, the install tends to include a new flue connector, new shutoffs and a close look at the gas line. The apartment buildings get closet swaps instead. If the tank only needs a thermocouple or relief valve, we repair it.',
+    'Up on the plateau around Hyde Park Square, a new water heater usually replaces a worn tank in the basement of an owner-occupied house. Census figures show 51.6% of homes here date from 1939 or earlier, and 58.3% are lived in by their owners. Basements that old rarely take a straight swap, so the install tends to include a new flue connector, new shutoffs and a close look at the gas line. The apartment buildings are a different job, where the heater sits in a closet and gets swapped there. Not every tank needs replacing, either: if it only needs a thermocouple or relief valve, we repair it.',
   emergencyParagraph:
-    'Water escaping the tank: shut the cold-water valve on top, then the gas or breaker. If you catch a gas smell, get outside without touching switches or relighting anything, and phone Duke Energy. A carbon monoxide alarm means everyone out first. Babies, aging parents and anyone ill feel a cold tap most. Same-day replacement on most calls, weekends included.',
+    'If water is escaping the tank, shut the cold-water valve on top, then the gas or breaker. If you catch a gas smell, get outside without touching switches or relighting anything and phone Duke Energy, and if a carbon monoxide alarm sounds, everyone goes out first. A cold tap is felt most by babies, aging parents and anyone ill, so we do same-day replacement on most calls, weekends included.',
   commonIntro:
     'Most of what we replace in Hyde Park are basement tanks in older houses their owners live in. These signs come up first:',
   localFaqs: [
     {
       q: 'Who takes care of the permit for a new water heater in Hyde Park?',
-      a: 'We do. Hyde Park lies inside the City of Cincinnati, so the Department of Buildings & Inspections covers the plumbing permit. We file it and book the inspection. No trip to an office, no forms for you, and the work gets signed off.',
+      a: 'We do. Hyde Park lies inside the City of Cincinnati, so the Department of Buildings & Inspections covers the plumbing permit. We file it and book the inspection, so there is no trip to an office and no form for you, and the work gets signed off.',
     },
     {
       q: 'I rent an apartment in Hyde Park. How long can my landlord leave me without hot water?',
@@ -37,12 +37,12 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Hyde Park',
-        body: 'You can finance a new heater and pay it over time. The credit decision is immediate, and there’s no penalty for finishing early. You approve the flat-rate price before anyone starts, so a tank that dies the week relatives arrive can be replaced at once. Owners of a rental unit or two can put more than one heater on the same plan.',
+        body: 'You can finance a new heater and pay it over time. The credit decision is immediate, and there’s no penalty for finishing early. Because you approve the flat-rate price before anyone starts, the amount is settled up front, so a tank that dies the week relatives arrive can be replaced at once instead of waiting. Owners of a rental unit or two can put more than one heater on the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Hyde Park Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the older basements of Hyde Park and plan around finished rooms and narrow stairs. Licensed, background-checked technicians, one flat price you approve, and same-day replacement on most calls.',
+      'We know the older basements of Hyde Park and plan each swap around finished rooms and narrow stairs before the new tank comes down. Our technicians are licensed and background-checked, you approve one flat price before work begins, and most calls end with a same-day replacement.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a water heater in Hyde Park?',

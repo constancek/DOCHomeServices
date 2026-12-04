@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Out in Goshen Township, the clog is usually what went down the drain rather than the pipe failing, because Census figures date the typical house to 1983 and more than half are from 1980 on. The exception is the old village core at the State Route 28 crossroads, with prewar houses and roots in aging laterals. Over four households in five own their place, and roughly one home in seven is a manufactured home plumbed beneath the floor. You see the price and say yes before we begin.',
+    'Out in Goshen Township, the clog is usually what went down the drain rather than the pipe failing, because Census figures date the typical house to 1983 and more than half are from 1980 on. The exception is the old village core at the State Route 28 crossroads, where prewar houses have roots working into aging laterals. Over four households in five own their place, and roughly one home in seven is a manufactured home plumbed beneath the floor. Whichever kind of house the backup is in, you see the price and say yes before we begin.',
   emergencyParagraph:
-    'Once sewage starts pooling in a tub or on the basement floor, it’s a germ problem, and young children and people with fragile health are most at risk. Run no water, not even a flush, until it’s open. Carpet and drywall absorb more with time. We reach most of these the same day, weekend calls included.',
+    'Once sewage starts pooling in a tub or on the basement floor, it’s a germ problem, and young children and people with fragile health are most at risk. Run no water, not even a flush, until the line is open, because more water only adds to the spill, and carpet and drywall absorb more the longer it sits. We reach most of these the same day, weekend calls included.',
   commonIntro:
     'Between the subdivisions off Route 48 and the older lots near the crossroads, these are the complaints we hear.',
   localFaqs: [
@@ -41,7 +41,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Goshen',
-        body: 'A jug of chemical opener clears a narrow path and leaves the rest of the grease or hair hugging the pipe, so the sink slows down again. What pools in the trap keeps chewing on the pipe, hardest on the aging lines in the village’s older houses. Proper cleaning hauls the buildup out, all the way from the trap to the building drain.',
+        body: 'A jug of chemical opener clears a narrow path and leaves the rest of the grease or hair hugging the pipe, so the sink slows down again. The chemical does its own harm as well, because whatever pools in the trap keeps chewing on the pipe, hardest on the aging lines in the village’s older houses. Proper cleaning hauls the buildup out instead, all the way from the trap to the building drain.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Drain Cleaning',

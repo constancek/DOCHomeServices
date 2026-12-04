@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'Melbourne is a small river city of older, owner-occupied houses. Census figures put 30.5% of homes at 1939 or earlier and the median at 1958, and show most heating with electricity. That points to a heater in a basement corner, often electric, with old wiring or venting beside it and a drain valve nobody has turned in years. Since nearly every house here is lived in by its owner, the decisions are yours. We name the price before starting, and we’ll tell you if a tank isn’t worth a service.',
+    'Melbourne is a small river city of older, owner-occupied houses. Census figures put 30.5% of homes at 1939 or earlier and the median at 1958, and they show most homes heating with electricity. In practice that points to a heater tucked in a basement corner, often electric, with old wiring or venting beside it and a drain valve nobody has turned in years, which is exactly the kind of tank a service is meant for. Because nearly every house here is lived in by its owner, the decisions about that heater are yours, so we name the price before starting and tell you if a tank isn’t worth a service.',
   commonIntro:
     'Older basements along the river in Melbourne give owners a few reasons to book before anything breaks:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Melbourne',
-        body: 'Electric heat is the norm in Melbourne, so many visits begin with both elements and thermostats; gas units get burner, pilot, flue and gas connection instead. Then the bottom of the tank. Minerals from the water lie there, the lower element or burner heats through them, and you hear rumbling and lose hot water early. We drain that out. The anode, a sacrificial rod worn away so the tank wall lasts, is checked and priced if spent. We lift the relief valve and trace its pipe. In older basements in Melbourne, the drain valve and shutoff get extra care. Repairs wait for your okay.',
+        body: 'Electric heat is the norm in Melbourne, so many visits begin with both elements and thermostats; gas units get burner, pilot, flue and gas connection instead. Next comes the bottom of the tank, where minerals from the water settle. The lower element or burner has to heat through that layer, so you hear rumbling and lose hot water early, and we drain it out. The anode, a sacrificial rod worn away so the tank wall lasts, is checked and priced if spent. We lift the relief valve and trace its pipe, and in older basements in Melbourne the drain valve and shutoff get extra care. Repairs wait for your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Melbourne',
-        body: 'Tank heaters are flushed and their anodes checked. Tankless units are descaled, a cleaning solution circulated through the heat exchanger, and the screen on the inlet cleaned. Electric models get elements and wiring tested; gas models, the burner, flame and flue. When you call, we ask what fuel you have so the right parts ride along. Tankless is an option if you replace someday, not a need.',
+        body: 'Tank heaters are flushed and their anodes checked. Tankless units are descaled, with a cleaning solution circulated through the heat exchanger, and the screen on the inlet is cleaned. On electric models we test the elements and wiring, and on gas models the burner, flame and flue. Because the work differs that much, we ask what fuel you have when you call, so the right parts ride along. If you replace the heater someday, tankless is an option to consider, not a need.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Book Water Heater Maintenance With Us',

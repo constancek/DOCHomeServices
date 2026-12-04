@@ -27,11 +27,11 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mount Airy',
-        body: 'Electric or gas, the visit follows one checklist in Mount Airy. The filter: replaced when it’s matted. The blower: wheel cleaned, motor checked for bearing noise. Thermostat, control board and wire terminals: tested and snugged. Safety devices: the limit on every furnace, plus pressure switch and flame sensor on gas. Gas units then get the igniter and burners watched through a start, the flame judged, the heat exchanger searched for cracks and the vent traced outdoors. Electric units get their elements and sequencers metered instead. A whole heat cycle runs last. Repairs come priced, and nothing is swapped without your say.',
+        body: 'Electric or gas, the visit follows one checklist in Mount Airy. We replace the filter when it’s matted, clean the blower wheel and listen to the motor for bearing noise, then test and snug the thermostat, control board and wire terminals. Safety devices come next: the limit on every furnace, plus the pressure switch and flame sensor on gas. Gas units then get the igniter and burners watched through a start, the flame judged, the heat exchanger searched for cracks and the vent traced outdoors, while electric units get their elements and sequencers metered instead. A whole heat cycle runs last. Repairs come priced, and nothing is swapped without your say.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book in Mount Airy if the furnace has no service record you can find, if you’ve just taken over a house or building, if a burnt-dust smell sticks around after the heat has run several days, or if a rattle, squeal or early shutoff has just begun. A manager with furnaces in every apartment gets the most from a single round. Hold off if it was serviced last fall and works properly. Already blowing cold means Furnace Repair, not maintenance. A known crack in the heat exchanger means saving for replacement. Heat pumps and boilers are covered by their own services.',
+        body: 'Book in Mount Airy if the furnace has no service record you can find, if you’ve just taken over a house or building, if a burnt-dust smell sticks around after the heat has run several days, or if a rattle, squeal or early shutoff has just begun. A manager with furnaces in every apartment gets the most from a single round. Hold off if it was serviced last fall and works properly. A furnace already blowing cold needs Furnace Repair rather than maintenance, and a known crack in the heat exchanger means saving for replacement. Heat pumps and boilers are covered by their own services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mount Airy',
@@ -40,7 +40,7 @@ export const mountAiry: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Managers in Mount Airy Book Furnace Maintenance With Us',
     whyParagraph:
-      'We work here in apartment buildings and 1960s houses alike, and we explain what we find in plain words. Technicians are licensed, insured, background-checked and drug-tested. Flat prices are approved first, and we make it right or you don’t pay.',
+      'We work here in apartment buildings and 1960s houses alike, and we explain what we find in plain words. The technicians doing that explaining are licensed, insured, background-checked and drug-tested, flat prices are approved first, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is the price of a tune-up worked out in Mount Airy?',
@@ -52,7 +52,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'What should I leave alone on my furnace?',
-        a: 'The burner compartment and the gas valve, always. What you can do: swap a filter that’s gone gray, keep registers and returns open, replace the thermostat batteries and keep the space around the furnace clear. On an electric furnace, leave the panel on; the wiring inside carries full voltage.',
+        a: 'The burner compartment and the gas valve, always. You can safely swap a filter that’s gone gray, keep registers and returns open, replace the thermostat batteries and keep the space around the furnace clear. On an electric furnace, leave the panel on, because the wiring inside carries full voltage.',
       },
     ],
   },

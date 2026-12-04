@@ -12,7 +12,7 @@ export const bridgetown: LocationServiceCopy = {
     },
     {
       q: 'What kind of LED works best in a garage workshop?',
-      a: 'Cool, bright LED fixtures mounted to spread light evenly over the bench and the car, so you aren’t working in your own shadow. Garages on houses in Bridgetown often have one ceiling socket on the door opener circuit, so we check what that circuit already carries before adding more.',
+      a: 'Cool, bright LED fixtures work best, mounted to spread light evenly over the bench and the car so you aren’t working in your own shadow. Adding them takes a look at the wiring first, because garages on houses in Bridgetown often have one ceiling socket on the door opener circuit, and we check what that circuit already carries before adding more.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Bridgetown',
-        body: 'A lot of mid-century lighting in Bridgetown was never planned for how people use the rooms now. LED lets us fix that cheaply to run, since it turns most of its power into light instead of heat, lasts far longer than filament bulbs and keeps an even brightness. If one light has quit, check the bulb, the switch and the breaker before anything else. For a real upgrade, we go room by room, suggest LED fixtures and their spacing, plan the wiring, install them, then test the light levels and make sure the work meets code.',
+        body: 'A lot of mid-century lighting in Bridgetown was never planned for how people use the rooms now. LED lets us fix that cheaply to run, since it turns most of its power into light instead of heat, lasts far longer than filament bulbs and keeps an even brightness. A single dead light is usually a smaller matter, so check the bulb, the switch and the breaker before anything else. For a real upgrade, we go room by room, suggest LED fixtures and their spacing, plan the wiring, install them, then test the light levels and make sure the work meets code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Bridgetown',

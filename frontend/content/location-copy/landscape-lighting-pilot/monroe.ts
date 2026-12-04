@@ -27,7 +27,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Monroe',
-        body: 'Post-2000 lots call for a different mix of heads than older ones. Low path lamps along the walk and driveway, spotlights washing the facade and well lights sunk into the beds give the yard shape while trees are still thin. We give sapling uplights adjustable aim so the beam can rise with the canopy. Every head is LED, which barely draws, so the lamp at the far end of a long cable across an open lot matches the nearest one. Motion sensing suits the garage side, and a photocell, timer, zones and dimming cover the rest.',
+        body: 'Post-2000 lots call for a different mix of heads than older ones. Low path lamps along the walk and driveway, spotlights washing the facade and well lights sunk into the beds give the yard shape while trees are still thin, and we give sapling uplights adjustable aim so the beam can rise with the canopy. Every head is LED, which barely draws, so the lamp at the far end of a long cable across an open lot matches the nearest one. For switching, motion sensing suits the garage side, and a photocell, timer, zones and dimming cover the rest.',
       },
       {
         title: 'Landscape Lighting Design in Monroe',
@@ -35,7 +35,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Monroe',
-        body: 'On open post-2000 lots, the bill tracks how many heads you want and the wire strung between them; lawn width barely nudges it. Expect low-voltage power off a 12-volt transformer sized with room to spare, fed by a GFCI receptacle and mounted where winter drifts never reach. Wire made for direct burial, heavy enough for each stretch, goes underground with every joint sealed. Line-voltage heads or a new circuit may need a permit, which we file if required.',
+        body: 'On open post-2000 lots, the bill tracks how many heads you want and the wire strung between them; lawn width barely nudges it. Power comes at low voltage off a 12-volt transformer sized with room to spare, fed by a GFCI receptacle and mounted where winter drifts never reach. From that transformer, wire made for direct burial, heavy enough for each stretch, goes underground with every joint sealed. Line-voltage heads or a new circuit may need a permit, which we file if required.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost for a home in Monroe?',
-        a: 'Lamp count and cable footage decide it, not lawn size. A wide lot with a tidy plan can come in below what people guess. We tour it together, sketch it and give one flat figure up front, and qualifying homeowners can use financing.',
+        a: 'Lamp count and cable footage decide it, not lawn size, so a wide lot with a tidy plan can come in below what people guess. We tour the yard together, sketch where each lamp goes and give one flat figure up front, and qualifying homeowners can use financing.',
       },
       {
         q: 'Is it worth paying more for LED landscape lights?',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'What makes landscape lighting last through winter in Monroe?',
-        a: 'January nights at CVG average a low near 23°F in NOAA’s normals, and frozen soggy ground is where cheap connectors give out. We use sealed watertight joints, burial-rated cable, wet-location heads and a transformer hung high enough to clear the snow.',
+        a: 'January nights at CVG average a low near 23°F in NOAA’s normals, and frozen soggy ground is where cheap connectors give out, letting water in until a run goes dark. To hold up through that, we use sealed watertight joints, burial-rated cable, wet-location heads and a transformer hung high enough to clear the snow.',
       },
     ],
   },

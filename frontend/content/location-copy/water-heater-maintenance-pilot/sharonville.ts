@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Plan on two kinds of job in Sharonville. Census figures show 42.9% of households renting and 30.7% of units in buildings of five or more, where each apartment tends to have its own closet heater on a drain pan and the landlord books the visit. The detached houses, about half the stock, mostly date from the 1960s to the 1990s, and their tanks get a plain flush, anode check and valve test. We price it first, and we’ll tell you when a tank isn’t worth it.',
+    'Plan on two kinds of job in Sharonville. Census figures show 42.9% of households renting and 30.7% of units in buildings of five or more, where each apartment tends to have its own closet heater on a drain pan and the landlord books the visit. The other kind is the detached house, about half the stock, mostly dating from the 1960s to the 1990s, where the tank gets a plain flush, anode check and valve test. Either way we price it first, and we’ll tell you when a tank isn’t worth it.',
   commonIntro:
     'Tanks in houses and in apartment closets in Sharonville give the same few warnings:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Sharonville',
-        body: 'In an apartment closet in Sharonville, we start under the tank: the pan, then the supply lines, since that’s where trouble in a tight space shows first. Then the drain valve takes a hose, and the tank runs out its grit, the minerals the water dropped. Out comes the anode, the rod that rusts so the tank won’t; bare wire means a quote for a new one. A test lift on the relief valve, a look along its pipe. Gas units: burner, pilot, venting, gas connection. Electric units: elements and thermostats. Fixes get quoted first, and nothing changes without a yes.',
+        body: 'In an apartment closet in Sharonville, we start under the tank with the pan and then the supply lines, since that’s where trouble in a tight space shows first. Then the drain valve takes a hose, and the tank runs out its grit, the minerals the water dropped. Out comes the anode, the rod that rusts so the tank won’t, and bare wire means a quote for a new one. We give the relief valve a test lift and look along its pipe. On gas units we check the burner, pilot, venting and gas connection, and on electric units the elements and thermostats. Fixes get quoted first, and nothing changes without a yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In Sharonville we spend as much time in apartment closets as in basements. Technicians are licensed, insured and background-checked, flat prices are approved first, and weekend visits cost the same as weekdays.',
+      'In Sharonville we spend as much time in apartment closets as in basements, and the same licensed, insured and background-checked technicians handle both. Flat prices are approved before any work starts, and weekend visits cost the same as weekdays.',
     sharedFaqs: [
       {
         q: 'How do you price tank servicing in Sharonville?',

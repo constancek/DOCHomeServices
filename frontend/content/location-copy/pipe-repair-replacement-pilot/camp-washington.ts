@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Down in the Mill Creek valley, the housing of Camp Washington is old enough that most pipe calls involve original material. Census figures show nearly nine in ten homes predate 1940, and around four in five households rent, in doubles, small walk-up buildings and converted loft apartments. Shared cast-iron stacks and threaded steel risers serve several units at once. Owners and landlords book the work, and tenants pass leaks to management. Before any wall is opened, the owner sees the fault and approves a written flat rate.',
+    'Down in the Mill Creek valley, the housing of Camp Washington is old enough that most pipe calls involve original material. Census figures show nearly nine in ten homes predate 1940, and around four in five households rent, in doubles, small walk-up buildings and converted loft apartments. Shared cast-iron stacks and threaded steel risers serve several units at once, so one failing pipe can reach more than one household. Owners and landlords book the work, and tenants pass leaks to management. Before any wall is opened, the owner sees the fault and approves a written flat rate.',
   emergencyParagraph:
-    'Water from a burst riser keeps falling through every floor beneath it until the main is shut, and renters should learn from the manager where that valve sits. Wet plaster and drywall breed mold, toughest on anyone with asthma. Our plumbers reach most burst pipes that same day in Camp Washington, Saturdays and Sundays included.',
+    'Water from a burst riser keeps falling through every floor beneath it until the main is shut, so renters should learn from the manager where that valve sits before they need it. The longer it runs, the more plaster and drywall soak up, and wet walls breed mold that is toughest on anyone with asthma. Our plumbers reach most burst pipes that same day in Camp Washington, Saturdays and Sundays included.',
   commonIntro:
     'In the walk-ups, doubles and old houses of Camp Washington, failing pipe usually announces itself like this.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Camp Washington',
-        body: 'A weeping hub, a seized stop or a short corroded nipple is cut out and replaced, and sound pipe either side is kept. If the steel risers are narrowed from cellar to top floor, or the camera finds a stack split along most of its height, renewing that run costs less than answering the next leak call. Trenchless methods can cut digging under a cellar floor where the layout allows. A whole-building repipe is reserved for failure everywhere. Owners see a written price before work begins, and every repair is pressure-tested.',
+        body: 'A weeping hub, a seized stop or a short corroded nipple is cut out and replaced, and sound pipe either side is kept. If the steel risers are narrowed from cellar to top floor, or the camera finds a stack split along most of its height, renewing that run costs less than answering the next leak call. Where the layout allows, trenchless methods can cut digging under a cellar floor, and a whole-building repipe is reserved for failure everywhere. At every scale, owners see a written price before work begins, and every repair is pressure-tested.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Camp Washington',
@@ -46,7 +46,7 @@ export const campWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you decide whether to repair or replace pipes in Camp Washington?',
-        a: 'We judge it by material and spread. A later copper branch with one bad sweat joint is a repair. Steel risers narrowed floor to floor, or a cast-iron stack the camera shows cracked in places, call for replacing that run. Owners get both prices side by side before committing.',
+        a: 'We judge it by the pipe material and how far the damage has spread. A later copper branch with one bad sweat joint is a repair, because the rest of that run is sound. Steel risers narrowed from floor to floor, or a cast-iron stack the camera shows cracked in places, call for replacing that run, since patching one spot leaves the next one waiting. Owners get both prices side by side before committing.',
       },
       {
         q: 'How is a leaky pipe repaired in an apartment building in Camp Washington?',

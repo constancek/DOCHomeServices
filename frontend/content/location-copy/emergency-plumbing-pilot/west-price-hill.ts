@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'West Price Hill was Delhi Township land until the city took it in, and its houses give us two kinds of emergency. Census figures date more than a third of homes to before 1940 and nearly half to the three decades after, so a call here usually means aged steel supply pipe giving out or an old drain clogging solid. Owners and renters share the streets almost evenly. Our plumber shuts things down, finds what failed and names a flat price you sign off on before repairs.',
   emergencyParagraph:
-    'If an upstairs bath is raining through the dining room ceiling, or sewage is welling up where kids play, the damage grows by the hour. On a windy hillside, about 100 freezing nights a year find any pipe along an outside wall. Most callers get a plumber that same day, Sundays too.',
+    'If an upstairs bath is raining through the dining room ceiling, or sewage is welling up where kids play, the damage grows by the hour. Winter adds its own risk on a windy hillside, where about 100 freezing nights a year find any pipe along an outside wall. Whatever the cause, most callers get a plumber that same day, Sundays too.',
   commonIntro:
     'Across West Price Hill, prewar houses and two-family homes hand us these four plumbing emergencies again and again.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westPriceHill: LocationServiceCopy = {
     },
     {
       q: 'I live in one half of a two-family house in West Price Hill. Who books the plumber?',
-      a: 'Let your landlord know right away. If water is spreading, shut the valve at that fixture, or the main if you can reach it. Owners usually book us and okay the price. Under ORC 5321.04, Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. We fix plumbing, not leases.',
+      a: 'Let your landlord know right away, since owners usually book us and okay the price. If water is spreading, shut the valve at that fixture, or the main if you can reach it. Under ORC 5321.04, Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. We fix plumbing, not leases.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in West Price Hill',
-        body: 'Get to the main shutoff and close it. Prewar houses usually keep it near the spot where the service pipe enters, and an old valve may need a firm hand. Nobody should run a fixture on the leaking line. Pull belongings up off the soaked floor and keep small children and pets out of any sewage. If you smell gas, get out before anything else and call the gas utility or 911 from the sidewalk. We talk you through it.',
+        body: 'Get to the main shutoff and close it. Prewar houses usually keep it near the spot where the service pipe enters, and an old valve there may need a firm hand to turn. Until the water is off, nobody should run a fixture on the leaking line. Then pull belongings up off the soaked floor and keep small children and pets out of any sewage. If you smell gas at any point, get out before anything else and call the gas utility or 911 from the sidewalk. We talk you through each of these steps on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Call Us for Emergency Plumbing',

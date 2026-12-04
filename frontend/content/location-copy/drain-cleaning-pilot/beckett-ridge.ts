@@ -4,7 +4,7 @@ export const beckettRidge: LocationServiceCopy = {
   localParagraph:
     'In Beckett Ridge, a planned community begun in the 1970s on Beckett family farmland, Census figures put about six in ten homes between 1980 and 1999. In houses that age, drain calls are mostly kitchen grease and bathroom hair rather than worn-out pipe. About one in four homes is a townhome or condo, where attached units can share a drain line, so a neighbor’s clog can surface in your sink. More than eight in ten households own. You approve a flat rate before the cable goes in.',
   emergencyParagraph:
-    'Sewage rising into a lower-level shower or floor drain is a health risk, hardest on newborns, small kids and anybody with a weakened immune system. Finished lower levels soak it into carpet and drywall fast. Hold the flushing, washer and dishwasher until it clears. Most backups in Beckett Ridge are cleared the same day, weekends too.',
+    'Sewage rising into a lower-level shower or floor drain is a health risk, hardest on newborns, small kids and anybody with a weakened immune system. A finished lower level soaks it into carpet and drywall fast, so hold the flushing, washer and dishwasher until it clears rather than adding to the flow. Most backups in Beckett Ridge are cleared the same day, weekends too.',
   commonIntro:
     'Across the houses, townhomes and condos of Beckett Ridge in West Chester Township, these signs bring most of our drain calls.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Beckett Ridge',
-        body: 'In the houses of Beckett Ridge, kitchen drains back up more than any others, because the sink, disposal and dishwasher all empty into one short run that fills with grease and scraps. Bathrooms come after, as hair and soap thicken inside tubs and showers. Once the lower-level toilet, tub and floor drain slow together, the clog has moved to the main line leaving the house, or to a line shared by a row of townhomes. Clearing it completely brings the flow back, ends the smell and puts off the next clog. A strainer cleaning and a plunger are worth a try first.',
+        body: 'In the houses of Beckett Ridge, kitchen drains back up more than any others, because the sink, disposal and dishwasher all empty into one short run that fills with grease and scraps. Bathrooms come after, as hair and soap thicken inside tubs and showers, and for a single slow tub or shower, a strainer cleaning and a plunger are worth a try first. Once the lower-level toilet, tub and floor drain slow together, the clog has moved to the main line leaving the house, or to a line shared by a row of townhomes. Clearing it completely brings the flow back, ends the smell and puts off the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Beckett Ridge',

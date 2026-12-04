@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Highland Heights',
-        body: 'Flat 1980s ceiling domes and frosted 1990s globes are what usually comes down in Highland Heights, and their replacements make a bedroom or condo feel years newer. Should one go dark, screw in a bulb from a working lamp, flick its switch a couple of times and open the panel to spot a tripped breaker. Dimmers feeding LED bulbs need LED ratings. With the old dome off, our electrician tugs the box to see if it’s anchored, looks over each wire nut for scorching and confirms a ground. We repair code faults, then fasten, splice and test the new one.',
+        body: 'Flat 1980s ceiling domes and frosted 1990s globes are what usually comes down in Highland Heights, and their replacements make a bedroom or condo feel years newer. Should one go dark first, screw in a bulb from a working lamp, flick its switch a couple of times and open the panel to spot a tripped breaker, and if a dimmer feeds LED bulbs, check that it carries an LED rating. Once the old dome is off, our electrician tugs the box to see if it’s anchored, looks over each wire nut for scorching and confirms a ground. We repair code faults, then fasten, splice and test the new one.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Highland Heights',
@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Highland Heights',
-        body: 'Fixtures built for LED give an even light, sip electricity, barely warm up and seldom need a bulb, which saves landlords trips between semesters. In a galley condo kitchen, one ceiling fixture plus pendants over the bar covers both cooking and eating. Dining nooks need light aimed down at the table, and living rooms feel better when a ceiling light and a couple of lamps share the work.',
+        body: 'Fixtures built for LED give an even light, sip electricity, barely warm up and seldom need a bulb, which saves landlords trips between semesters. Placement matters as much as the fixture itself. In a galley condo kitchen, one ceiling fixture plus pendants over the bar covers both cooking and eating, while dining nooks need light aimed down at the table. Living rooms feel better when a ceiling light and a couple of lamps share the work.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const highlandHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price worked out for a light fixture in Highland Heights?',
-        a: 'We give a single flat number after looking inside the box. A heavy chandelier costs more than a plain dome, and so does replacing a builder box, adding a ground or running cable to a new location. Financing lets qualifying homeowners spread out a several-room project.',
+        a: 'We give a single flat number after looking inside the box, since what’s in there shapes the work. A heavy chandelier costs more than a plain dome, and so does replacing a builder box, adding a ground or running cable to a new location. For a project that covers several rooms, financing lets qualifying homeowners spread out the cost.',
       },
       {
         q: 'Will a condo full of new light fixtures take more than a day?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Pipe repair in Dillonvale usually comes back to the age of one subdivision. Dillon Builders put up the first houses here in the 1940s, the median home dates from 1956, and Census figures show nearly three in four were built in the forties and fifties. Plumbing from that era often means galvanized supply pipe narrowing with rust and older drain lines wearing thin. Nine in ten homes are detached houses, mostly owner-occupied. You see the problem and approve the flat rate in writing before we open anything.',
+    'Pipe repair in Dillonvale usually comes back to the age of one subdivision. Dillon Builders put up the first houses here in the 1940s, the median home dates from 1956, and Census figures show nearly three in four were built in the forties and fifties. Nine in ten homes are detached houses, mostly owner-occupied, so most of that original plumbing is still the owner’s to deal with. From that era, it often means galvanized supply pipe narrowing with rust and older drain lines wearing thin. Before we open anything, you see the problem and approve the flat rate in writing.',
   emergencyParagraph:
-    'A pipe that splits in a basement or wall keeps pouring until the main shutoff is closed, so close it before anything else. Wet drywall and flooring breed mold, and it is hardest on anyone with asthma. Lines along outside walls freeze in a long cold spell. Our plumbers reach most burst pipes the same day in Dillonvale, weekends included.',
+    'A pipe that splits in a basement or wall keeps pouring until the main shutoff is closed, so close it before anything else. The longer the water sits, the more the wet drywall and flooring breed mold, which is hardest on anyone with asthma. Lines along outside walls are the ones that freeze in a long cold spell. Our plumbers reach most burst pipes the same day in Dillonvale, weekends included.',
   commonIntro:
     'In the postwar houses that make up most of Dillonvale, pipe trouble tends to look like this.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Dillonvale',
-        body: 'In Dillonvale, the likeliest cause is age, since most of the houses went up in the same postwar years. Galvanized supply pipe from that time corrodes inside until threads thin and joints start weeping. Older drain lines scale up and rust along the bottom, which shows as slow drains and clogs that return. Roots can work into an old drain line where it leaves the house. Lines on outside walls can freeze when a January night drops to about 23°F, and store-bought drain cleaner wears old pipe faster. Rust, cracking and frost damage call for different fixes, so we pin down which one you have before quoting.',
+        body: 'In Dillonvale, the likeliest cause is age, since most of the houses went up in the same postwar years. Galvanized supply pipe from that time corrodes inside until threads thin and joints start weeping, while older drain lines scale up and rust along the bottom, which shows as slow drains and clogs that return. Where an old drain line leaves the house, roots can work into it. Weather and habits add to the wear: lines on outside walls can freeze when a January night drops to about 23°F, and store-bought drain cleaner wears old pipe faster. Rust, cracking and frost damage call for different fixes, so we pin down which one you have before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Dillonvale',
-        body: 'A single leaking joint or short corroded piece gets cut out and replaced with new pipe. When the galvanized is rusted narrow along a whole run, replacing that run is usually smarter than patching the next joint and the one after it. Drain sections that are cracked or collapsed are replaced too, trenchless where the layout allows. If most of the original supply pipe is failing, a whole-house repipe is often the better long-term value. You approve a written price before any cutting, and the work is tested before we leave.',
+        body: 'A single leaking joint or short corroded piece gets cut out and replaced with new pipe. The math changes when the galvanized is rusted narrow along a whole run, because then replacing that run is usually smarter than patching the next joint and the one after it. Drain sections that are cracked or collapsed are replaced too, trenchless where the layout allows. And if most of the original supply pipe is failing, a whole-house repipe is often the better long-term value than chasing one repair after another. Whatever the scope turns out to be, you approve a written price before any cutting, and the work is tested before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Dillonvale',

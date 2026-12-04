@@ -27,7 +27,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Montgomery',
-        body: 'Retiring a dated fixture brings a room forward faster than nearly anything, and in Montgomery, that usually means a brass chandelier or frosted dome installed during the 1970s. When a light stops, try another bulb, test its switch and that breaker, and make sure your dimmer is labelled for LED. After lowering the old fixture, we inspect the box, its fastening, the cable and the ground. Anything not meeting code is updated, and your new fixture is mounted, connected and tested at the wall switch before we go.',
+        body: 'Retiring a dated fixture brings a room forward faster than nearly anything, and in Montgomery, that usually means a brass chandelier or frosted dome installed during the 1970s. If a light has simply stopped, try another bulb, test its switch and that breaker, and make sure your dimmer is labeled for LED. Once we take the job and lower the old fixture, we inspect the box, its fastening, the cable and the ground. Anything not meeting code is updated, and your new fixture is mounted, connected and tested at the wall switch before we go.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Montgomery',
@@ -35,16 +35,16 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Montgomery',
-        body: 'LED-ready fixtures throw strong, even light on little power, and their lamps stay cool and keep going for years. Dining rooms need a fixture sized and centred to light the whole table. Kitchens combine ceiling light with pendants above an island or counter. A living room with one overhead light gains sconces or lamps, and front halls get enough light for stairs and the door.',
+        body: 'LED-ready fixtures throw strong, even light on little power, and their lamps stay cool and keep going for years, so the real choice is what each room needs. Dining rooms need a fixture sized and centered to light the whole table, while kitchens combine ceiling light with pendants above an island or counter. A living room with one overhead light gains sconces or lamps, and front halls get enough light for the stairs and the door.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Light Fixtures',
     whyParagraph:
-      'Fifty-year-old ceilings need a proper look before anything goes up. Our licensed electricians open each box, test ground and cable, mount on rated hardware, wire per code and finish at your approved price.',
+      'Fifty-year-old ceilings need a proper look before anything goes up, since the boxes and cable above them have aged too. Our licensed electricians open each box, test ground and cable, mount on rated hardware, wire per code and finish at your approved price.',
     sharedFaqs: [
       {
         q: 'How do you price chandelier and fixture installs in Montgomery?',
-        a: 'One flat figure follows our look inside that box. Weight, style, a box needing replacement, a missing ground and whether the location is existing or new shape it. Financing is open to qualifying homeowners updating several rooms in one go.',
+        a: 'One flat figure, given after we look inside the ceiling box. The fixture’s weight and style, whether that box needs replacing, a missing ground and whether the location is existing or new all shape the number. If you’re updating several rooms in one go, financing is open to qualifying homeowners so the whole project can be done at once.',
       },
       {
         q: 'Can a dining chandelier and hall sconces be done the same visit?',

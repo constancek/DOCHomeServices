@@ -31,11 +31,11 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in North Bend',
-        body: 'The year a house was built doesn’t set the scope. Testing does. Most jobs in North Bend are partial, like a couple of bad runs, a single room, new lines for a kitchen or grounded outlets where two-slot ones sit now. Original cable through a whole older house, or knob-and-tube found everywhere, is when the quote shows a whole-home rewire too. You pick. Check the easy things first by pushing reset on GFCIs in the kitchen, bath, garage and outside, since one can kill power to others. One dead outlet is usually just a worn outlet.',
+        body: 'The year a house was built doesn’t set the scope; testing does. Most jobs in North Bend are partial, like a couple of bad runs, a single room, new lines for a kitchen or grounded outlets where two-slot ones sit now. When original cable runs through a whole older house, or knob-and-tube turns up everywhere, the quote shows a whole-home rewire too, and you pick between them. Before calling about a dead outlet, check the easy things first by pushing reset on GFCIs in the kitchen, bath, garage and outside, since one can kill power to others. If it is still out after that, one dead outlet is usually just a worn outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in North Bend',
-        body: 'Most people carry on living there while we work. The crew handles one area at a time, gives notice before any shutoff and marks in the written scope each wall and ceiling it will open. We take care of the permit and the final inspection, and the job isn’t closed out until the inspector passes it. Daily routines barely change.',
+        body: 'Most people carry on living there while we work, and daily routines barely change, because the crew handles one area at a time, gives notice before any shutoff and marks in the written scope each wall and ceiling it will open. We take care of the permit and the final inspection, and the job isn’t closed out until the inspector passes it.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Home Rewiring',

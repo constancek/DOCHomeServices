@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'A vanity bar over the bathroom mirror is the job we’re handed most often in Mount Healthy, and it hinges on what box sits behind the old light, whether it’s grounded and whether the light is moving. Census counts show close to three in ten of its 2,987 homes date from before 1940, with a median of 1956. That mix means plaster and ungrounded two-wire runs in some houses and plain post-war boxes in others. Half the homes are rented. We price it once the box is open.',
+    'A vanity bar over the bathroom mirror is the job we’re handed most often in Mount Healthy, and it hinges on what box sits behind the old light, whether it’s grounded and whether the light is moving. Census counts show close to three in ten of its 2,987 homes date from before 1940, with a median of 1956. That mix means plaster and ungrounded two-wire runs in some houses and plain post-war boxes in others. Half the homes are rented, so an owner often approves the work, and either way we price it once the box is open.',
   commonIntro:
     'Around Perry Street and the rest of Mount Healthy, four light fixture jobs come up again and again.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountHealthy: LocationServiceCopy = {
     },
     {
       q: 'Half the homes in Mount Healthy are rented. Who replaces a broken light in mine?',
-      a: 'Your landlord, under Ohio’s ORC 5321.04 (A)(4), which makes owners responsible for the electrical fixtures that come with a rental staying sound and safe. Whoever owns or manages the building phones us and approves the swap. Lease quarrels sit outside our trade. Changing bulbs remains yours.',
+      a: 'Your landlord, under Ohio’s ORC 5321.04 (A)(4), which makes owners responsible for keeping the electrical fixtures that come with a rental sound and safe. So whoever owns or manages the building phones us and approves the swap. Any quarrel over the lease sits outside our trade, and changing bulbs remains yours.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Healthy',
-        body: 'Nearly every fixture on the market now takes LED bulbs, with steady light, a small electric draw, little heat and long life. In a narrow 1950s bathroom, a vanity bar across the mirror lights your face where a single ceiling globe throws shadows. Kitchens want overhead light plus task light at the counter, and a dining fixture should be aimed at the table, not the walls.',
+        body: 'Nearly every fixture on the market now takes LED bulbs, which give steady light with a small electric draw, little heat and long life. Where the fixture goes matters as much as the bulb. In a narrow 1950s bathroom, a vanity bar across the mirror lights your face where a single ceiling globe throws shadows. Kitchens want overhead light plus task light at the counter, and a dining fixture should be aimed at the table, not the walls.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Mount Healthy Choose Us for Light Fixtures',

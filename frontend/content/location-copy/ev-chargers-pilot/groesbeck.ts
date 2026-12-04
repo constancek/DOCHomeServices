@@ -12,7 +12,7 @@ export const groesbeck: LocationServiceCopy = {
     },
     {
       q: 'Can I set my charger in Groesbeck to run only at night?',
-      a: 'Controlling when you charge is one of the best reasons to have a charger at home, and we help you choose a unit that fits your driving and charging habits. Many utilities offer lower off-peak rates, so ask yours what applies. Overnight charging also keeps the car off the panel while the house is busy.',
+      a: 'Yes, and controlling when you charge is one of the best reasons to have a charger at home, so we help you choose a unit that fits your driving and charging habits. Many utilities offer lower off-peak rates, so ask yours what applies. Overnight charging also keeps the car off the panel while the house is busy.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Groesbeck',
-        body: 'Some households in Groesbeck do fine on Level 1, the cord packed in with the car. It runs off a normal 120-volt receptacle and gives back only a few miles each hour, but for light driving with the car parked by a solid outlet, keep it, because you don’t need us. First confirm that receptacle has a circuit to itself. Don’t add an extension cord, and don’t use an outlet that is old, loose or warm. A daily commute or a second EV is where Level 2 on a 240-volt line of its own pays off. A car left on the street can’t use a home charger.',
+        body: 'Some households in Groesbeck do fine on Level 1, the cord packed in with the car. It runs off a normal 120-volt receptacle and gives back only a few miles each hour, but for light driving with the car parked by a solid outlet, keep it, because you don’t need us. Before relying on it, confirm that receptacle has a circuit to itself, and skip the extension cord and any outlet that is old, loose or warm, since the cord pulls steady current for hours. A daily commute or a second EV is where Level 2 on a 240-volt line of its own pays off. Either option assumes the car parks at the house, because a car left on the street can’t use a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Groesbeck',
@@ -52,7 +52,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I put in an EV charger without an electrician in Groesbeck?',
-        a: 'You could buy one, but wiring it is another matter. Breaker and wire sizing, a load calculation for the whole house, and a permit with an IBI inspection all come with the job. A licensed electrician covers each of those and leaves the work on record.',
+        a: 'You could buy one, but wiring it is another matter, and that part is where the electrician comes in. The job includes sizing the breaker and wire, running a load calculation for the whole house, and pulling a permit that ends with an IBI inspection. A licensed electrician covers each of those steps and leaves the work on record.',
       },
     ],
   },

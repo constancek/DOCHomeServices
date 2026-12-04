@@ -27,11 +27,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Dayton',
-        body: 'Under a porch roof, the rain stays off, so damp-listed fixtures fit. Posts, rails and anything out in the yard need a wet listing. On the old porches in Dayton, matching ceiling fixtures or a lantern on each side of the door suit the facade better than a floodlight. Decks on the newer houses take strips under the rail and lights set into the stair risers. Bulb strands across a back yard should ride a cable tied off at the house and a post, which supplies the strain relief. If a porch light quits, try the switch and breaker first.',
+        body: 'Under a porch roof the rain stays off, so damp-listed fixtures fit there, while posts, rails and anything out in the yard need a wet listing. Style matters as much as the listing on the old porches in Dayton, where matching ceiling fixtures or a lantern on each side of the door suit the facade better than a floodlight. Decks on the newer houses take strips under the rail and lights set into the stair risers. Bulb strands across a back yard should ride a cable tied off at the house and a post, which supplies the strain relief. If a porch light quits later on, try the switch and breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Dayton',
-        body: 'A porch on the older blocks in Dayton is for sitting and watching the street, so it gets warm, low light that doesn’t blind the neighbors. Back yards and decks do the cooking and eating, which calls for a bright fixture over the grill and an even wash across the table. Porch steps and deck stairs come first in any plan. We talk through how the space gets used, propose fixtures and spots, connect everything to code and confirm it after dark. Most patio installs take a single day.',
+        body: 'A porch on the older blocks in Dayton is for sitting and watching the street, so it gets warm, low light that doesn’t blind the neighbors. Back yards and decks do the cooking and eating, which calls for a bright fixture over the grill and an even wash across the table. In both places, porch steps and deck stairs come first in any plan, since a missed step after dark is the likeliest fall. We talk through how the space gets used, propose fixtures and spots, connect everything to code and confirm it after dark. Most patio installs take a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Dayton',

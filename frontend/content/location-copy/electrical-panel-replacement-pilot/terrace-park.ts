@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'About two-thirds of homes in Terrace Park were built before 1960, and about a quarter by 1939, Census figures show. A panel from those years may be a fuse box or a small breaker box sized for lights, a refrigerator and not much else. Adding central air, an electric range or a charger strains it. We open it, test the breakers, follow the feed and look over the meter socket. If one breaker is the problem, that’s our quote. You approve a fixed price first.',
+    'About two-thirds of homes in Terrace Park were built before 1960, and about a quarter by 1939, Census figures show. A panel from those years may be a fuse box or a small breaker box sized for lights, a refrigerator and not much else, so adding central air, an electric range or a charger strains it. We open it, test the breakers, follow the feed and look over the meter socket, and if one breaker turns out to be the problem, that’s what we quote. Either way, you approve a fixed price first.',
   emergencyParagraph:
-    'In Terrace Park, call us today about a scorched-plastic smell, a spark, a hot or blackened cover, or a breaker that pops again on reset. Water in the panel or a hot box means hands off the breakers. For smoke, phone 911 from the yard. Most calls get a same-day visit, Sundays too.',
+    'In Terrace Park, call us today about a scorched-plastic smell, a spark, a hot or blackened cover, or a breaker that pops again on reset, since each one points to heat building inside the panel. If there is water in the panel or the box feels hot, keep your hands off the breakers, and if you see smoke, phone 911 from the yard. Most calls get a same-day visit, Sundays too.',
   commonIntro:
     'Nearly every house in Terrace Park is a single-family home, most built before 1960, and their panels tend to give themselves away like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Terrace Park',
-        body: 'Houses here from the 1940s and 1950s were wired long before central air, electric ranges, chargers and spas. A new panel hands each of those its own breaker, so running two at once stops shutting down a bedroom. Any fuses still in service are retired, and a legible directory goes inside the door. Selling in Terrace Park, you can expect the buyer’s inspector to pull the cover early. A modern panel gives them nothing to write about, and in a house this age that can head off a round of price talk.',
+        body: 'Houses here from the 1940s and 1950s were wired long before central air, electric ranges, chargers and spas. A new panel hands each of those its own breaker, so running two at once stops shutting down a bedroom. Any fuses still in service are retired, and a legible directory goes inside the door so you know which breaker feeds what. That matters again when you sell in Terrace Park, because the buyer’s inspector can be expected to pull the cover early. A modern panel gives them nothing to write about, and in a house this age that can head off a round of price talk.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Terrace Park',

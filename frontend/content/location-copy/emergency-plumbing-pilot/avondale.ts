@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale is a renter’s neighborhood, about three households in four by Census figures, with many living in three- and four-unit buildings or the big apartment blocks along Reading Road. Roughly four in ten units went up in 1939 or earlier. So an emergency here usually means a shared stack flooding someone’s ground-floor bathroom, or a riser leaking through ceilings. This page serves owners and landlords, plus tenants, who should alert management right away. Our plumber halts the damage, then the owner approves a flat price.',
+    'Avondale is a renter’s neighborhood, about three households in four by Census figures, with many living in three- and four-unit buildings or the big apartment blocks along Reading Road, and roughly four in ten units went up in 1939 or earlier. In buildings that old and that shared, an emergency usually means a shared stack flooding someone’s ground-floor bathroom, or a riser leaking through ceilings. This page serves owners and landlords, plus tenants, who should alert management right away. Our plumber halts the damage first, then the owner approves a flat price for the repair.',
   emergencyParagraph:
-    'Sewage welling up in a ground-floor apartment where kids sleep, or water sheeting through a ceiling onto beds and outlets, multiplies the damage every hour. Cincinnati sees about 100 freezing nights a year in NOAA normals, and old risers along exterior walls crack in those spells. Most calls in Avondale get a plumber that same day, weekends included.',
+    'Sewage welling up in a ground-floor apartment where kids sleep, or water sheeting through a ceiling onto beds and outlets, multiplies the damage every hour. Winter adds burst pipes to the list: Cincinnati sees about 100 freezing nights a year in NOAA normals, and old risers along exterior walls crack in those spells. Most calls in Avondale get a plumber that same day, weekends included.',
   commonIntro:
     'From Reading Road over to Burnet Avenue, older doubles, three-families and large apartment buildings in Avondale tend to throw these emergencies:',
   localFaqs: [

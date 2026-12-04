@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the biggest neighborhood in Cincinnati, and two-thirds of its homes, 65.7% by Census figures, are rented. The most common building holds 10 to 19 apartments, so much of our spring work here is a landlord’s list, door after door. The houses lean mid-century, built mostly between the 1950s and 1970s, and central air was retrofitted with a condenser jammed into a side yard. Owners hear a flat figure before anything starts, and an apartment that’s fine gets marked fine.',
+    'Westwood is the biggest neighborhood in Cincinnati, and two-thirds of its homes, 65.7% by Census figures, are rented. The most common building holds 10 to 19 apartments, so much of our spring work here is a landlord’s list, door after door. The houses lean mid-century, built mostly between the 1950s and 1970s, and central air came later as a retrofit, with a condenser jammed into a side yard. On every list, owners hear a flat figure before anything starts, and an apartment that’s fine gets marked fine.',
   commonIntro:
     'In Westwood, a spring booking usually follows one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Westwood',
-        body: 'In Westwood, a house usually has its cooling coil on the basement furnace, and an apartment often has its air handler behind a hall closet door. A filter that’s grey gets replaced. We look the coil over, pour water down the condensate line to prove it drains, and check the tray beneath, which in an upper unit is all that stands between a clog and the ceiling below. Outdoors, the condenser coil is washed. A low refrigerant reading means a leak, quoted as a repair, and no part goes in unapproved. Capacitor, contactor and wiring are metered, blower and thermostat tested, and the system cools for a full cycle.',
+        body: 'In Westwood, a house usually has its cooling coil on the basement furnace, and an apartment often has its air handler behind a hall closet door. Either way, a filter that’s gray gets replaced. We look the coil over, pour water down the condensate line to prove it drains, and check the tray beneath, which in an upper unit is all that stands between a clog and the ceiling below. Outdoors, the condenser coil is washed. A low refrigerant reading means a leak, quoted as a repair, and no part goes in unapproved. We meter the capacitor, contactor and wiring, test the blower and thermostat, and let the system cool for a full cycle.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Westwood has plenty of buildings where nobody can say when the AC was last serviced, and those are where a spring round pays off. So does a building that just changed hands, a tenant mentioning water by the closet, or one end of an apartment that won’t cool. Skip it for a system we saw within the past year that still behaves. Warm air or ice on the lines is an AC Repair job, and a system we’ve marked for replacement is better left while the money goes to AC Installation & Replacement. Between visits, swap grey filters and keep the condensers clear. Yearly is plenty.',
+        body: 'Westwood has plenty of buildings where nobody can say when the AC was last serviced, and those are where a spring round pays off. The same goes for a building that just changed hands, a tenant mentioning water by the closet, or one end of an apartment that won’t cool. Skip it for a system we saw within the past year that still behaves. Some problems are past a tune-up: warm air or ice on the lines is an AC Repair job, and a system we’ve marked for replacement is better left while the money goes to AC Installation & Replacement. Between visits, swap grey filters and keep the condensers clear, and once a year is plenty.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Westwood',
@@ -44,7 +44,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced in Westwood?',
-        a: 'We price per house or per apartment, as a flat figure you see before we start, and a whole building can go on one quote. Heat pump or central air, and whether we’re in a basement, a closet or a tight side yard, moves it. Repairs we turn up get their own line.',
+        a: 'We price per house or per apartment, as a flat figure you see before we start, and a whole building can go on one quote. Whether you have a heat pump or central air moves it, and so does whether we’re working in a basement, a closet or a tight side yard. Repairs we turn up get their own line.',
       },
       {
         q: 'How often should an AC in Westwood get a tune-up?',

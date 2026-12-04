@@ -8,7 +8,7 @@ export const forestPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who pays to fix the bathroom fan in a rental in Forest Park?',
-      a: 'When the landlord put the fan in, Ohio’s ORC 5321.04 makes keeping it safe and working the landlord’s job. Send the complaint in writing, and the owner or the complex manager then books the visit and approves our price. We repair the fan itself and stay out of lease disputes.',
+      a: 'The landlord does when the landlord put the fan in, because Ohio’s ORC 5321.04 makes keeping it safe and working the landlord’s job. Send the complaint in writing so there is a record, and the owner or the complex manager then books the visit and approves our price. We repair the fan itself and stay out of lease disputes.',
     },
     {
       q: 'Is a noisy bathroom fan a safety problem in Forest Park?',
@@ -52,7 +52,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'What keeps a bathroom fan from clearing moisture in Forest Park?',
-        a: 'Four problems explain almost every case. The fan may be too weak for the bathroom, aimed into the attic, choked by dust in the duct or running on a tired motor. We check them one by one before suggesting a fix, so the money goes to the right repair.',
+        a: 'Four problems explain almost every case: the fan may be too weak for the bathroom, aimed into the attic, choked by dust in the duct or running on a tired motor. We check them one by one before suggesting a fix, so the money goes to the right repair.',
       },
     ],
   },

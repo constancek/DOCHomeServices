@@ -27,15 +27,15 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Fort Wright',
-        body: 'For a house going on the market, updated wiring turns inspection findings into a clean report and adds resale value. Replacing aluminum branch wire stops the loosening and heat at terminals over time. Wiring faults count among the leading causes of house fires, and new insulation with enough circuits keeps runs from overheating. Owners staying put get a steadier system that meets current code and can carry a heat pump, a bigger range and an EV charger in the garage. It also leaves capacity for smart devices and new lighting.',
+        body: 'For a house going on the market, updated wiring turns inspection findings into a clean report and adds resale value. It also fixes the hazards behind those findings: replacing aluminum branch wire stops the loosening and heat at terminals over time, and since wiring faults count among the leading causes of house fires, new insulation with enough circuits keeps runs from overheating. Owners staying put get a steadier system that meets current code and can carry a heat pump, a bigger range and an EV charger in the garage, with capacity left over for smart devices and new lighting.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Fort Wright',
-        body: 'Our test results set the job, whatever age the listing gives the house. Mending a few weak runs, giving a remodeled kitchen its own lines, or trading two-prong outlets for grounded ones is partial work. Should aluminum or worn first-generation cable show up through most rooms, a whole-home number arrives beside the partial, with fresh breakers, evened loads and a larger panel where the current one can’t take more. Your decision. Before we come, reset any GFCI by a sink or in the garage, since one can cut others.',
+        body: 'Our test results set the job, whatever age the listing gives the house. Mending a few weak runs, giving a remodeled kitchen its own lines, or trading two-prong outlets for grounded ones is partial work. Should aluminum or worn first-generation cable show up through most rooms, a whole-home number arrives beside the partial, with fresh breakers, evened loads and a larger panel where the current one can’t take more. The choice between them is yours. Before we come, reset any GFCI by a sink or in the garage, since one tripped device can cut power to others.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Fort Wright',
-        body: 'Even with a sale coming up, owners generally stay home through a rewire in Fort Wright. Rooms get done in order, outages are announced in advance, and the written scope notes each opening in a wall or ceiling. We pull the permit and set up the final inspection. If a new service is part of it, Duke Energy Kentucky owns the meter and service line.',
+        body: 'Even with a sale coming up, owners generally stay home through a rewire in Fort Wright. Rooms get done in order, outages are announced in advance, and the written scope notes each opening in a wall or ceiling, so you know what to expect before the crew arrives. We pull the permit and set up the final inspection. If a new service is part of the job, keep in mind that Duke Energy Kentucky owns the meter and service line.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const fortWright: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of rewiring a house in Fort Wright?',
-        a: 'Four things, all looked at while testing. We weigh square footage, the circuit count, how easily wire can be fished from attic or basement, and any panel update. Out of that comes one flat rate, written down, which you okay first.',
+        a: 'Four things, all looked at while testing: square footage, the circuit count, how easily wire can be fished from attic or basement, and any panel update. We weigh those together, and out of that comes one flat rate, written down, which you okay first.',
       },
       {
         q: 'Can we keep living in the house during a rewire in Fort Wright?',

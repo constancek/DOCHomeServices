@@ -29,11 +29,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Cold across the top of a radiator means air; a quarter turn of the bleed valve with a radiator key lets it out, and you close it when water follows. Check the boiler’s pressure gauge afterwards, since a hot water system may need a refill. Set the thermostat to heat and confirm the service switch by the boiler is on. A building on a service contract: the manager calls that company first. If any of this restores heat, we aren’t needed. We are when pressure won’t hold, there’s a leak, the system bangs or kettles, or a floor stays cold. With a carbon monoxide alarm, everyone gets out first.',
+        body: 'Cold across the top of a radiator means air; a quarter turn of the bleed valve with a radiator key lets it out, and you close it when water follows. Check the boiler’s pressure gauge afterwards, since a hot water system may need a refill. Set the thermostat to heat and confirm the service switch by the boiler is on. In a building on a service contract, the manager calls that company first. If any of this restores heat, we aren’t needed. We are when pressure won’t hold, there’s a leak, the system bangs or kettles, or a floor stays cold. With a carbon monoxide alarm, everyone gets out first.',
       },
       {
         title: 'Boiler Maintenance or Replacement in North Avondale?',
-        body: 'An old North Avondale house can have a boiler put in long after it was built, and the label says when. On a sound boiler, a circulator, igniter, zone valve or expansion tank is a part we replace and move on. If a cast-iron section or the heat exchanger weeps, or the boiler has broken down several winters in a row, we quote replacement too, and you compare the two. Owners of buildings with many units on one boiler get the most from a pre-season service of 60 to 90 minutes: testing controls, setting pressure, checking the tank, burner and flue, and bleeding radiators.',
+        body: 'An old house in North Avondale can have a boiler put in long after it was built, and the label says when, so that is what we go by. On a sound boiler, a circulator, igniter, zone valve or expansion tank is a part we replace and move on. If a cast-iron section or the heat exchanger weeps, or the boiler has broken down several winters in a row, we quote replacement too, and you compare the two. Owners of buildings with many units on one boiler get the most from a pre-season service of 60 to 90 minutes: testing controls, setting pressure, checking the tank, burner and flue, and bleeding radiators.',
       },
     ],
     whyTitle: 'Why North Avondale Residents and Landlords Call Us',

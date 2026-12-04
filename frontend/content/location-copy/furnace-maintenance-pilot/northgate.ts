@@ -12,7 +12,7 @@ export const northgate: LocationServiceCopy = {
     },
     {
       q: 'I rent my house in Northgate to a tenant. Do I need to book the furnace tune-up?',
-      a: 'Yes; it’s your furnace. Ohio’s ORC 5321.04 puts the heat a landlord supplies on the landlord. We service furnaces, not leases. Pick a fall day, let the tenant know, and you’ll get our notes plus a separate price for anything that needs fixing.',
+      a: 'Yes; it’s your furnace. Ohio’s ORC 5321.04 puts the heat a landlord supplies on the landlord, and since we service furnaces, not leases, the booking comes from you. Pick a fall day, let the tenant know, and you’ll get our notes plus a separate price for anything that needs fixing.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book maintenance in Northgate for a furnace whose history is a blank, a house you recently got keys to, or a furnace with a new quirk: dust burning off long after the first chilly days, a rattle or squeal that wasn’t there last winter, run times getting shorter. Hold off if it was serviced inside the last year and acts normal. A furnace that won’t heat is a Furnace Repair job. When a cracked heat exchanger has already been found, steer the money to a replacement. A house on a heat pump needs heat pump service. Clean filters and open registers are on you; yearly visits are on us.',
+        body: 'Book maintenance in Northgate for a furnace whose history is a blank, a house you recently got keys to, or a furnace with a new quirk, such as dust burning off long after the first chilly days, a rattle or squeal that wasn’t there last winter, or run times getting shorter. Hold off if it was serviced inside the last year and acts normal. Some problems belong with a different service: a furnace that won’t heat is a Furnace Repair job, and when a cracked heat exchanger has already been found, steer the money to a replacement. A house on a heat pump needs heat pump service instead. The rest is shared, with clean filters and open registers on you and yearly visits on us.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Northgate',
@@ -52,7 +52,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'What furnace care can I handle on my own?',
-        a: 'Your part is small: a new filter when the old one is grey, registers and the return grille left uncovered, thermostat batteries replaced, and nothing stacked against the furnace. Gas valves, burner compartments and the energized panels inside an electric furnace are a technician’s territory.',
+        a: 'Your part is small: a new filter when the old one is gray, registers and the return grille left uncovered, thermostat batteries replaced, and nothing stacked against the furnace. Gas valves, burner compartments and the energized panels inside an electric furnace carry gas or live current, so those are a technician’s territory.',
       },
     ],
   },

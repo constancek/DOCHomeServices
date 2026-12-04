@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, the housing is mostly 1960s and 1970s neighborhoods with later subdivisions, and Census figures give a median year built of 1978. A furnace swap here is usually direct: the basement or utility room is already vented and the ductwork mostly needs a check. Electricity heats 53.4% of homes, more than gas at 41.5%. About a quarter of homes are in apartment buildings, where the landlord decides. You get a firm price before work, or a repair quote if that’s all it takes.',
+    'In Fairfield, the housing is mostly 1960s and 1970s neighborhoods with later subdivisions, and Census figures give a median year built of 1978. A furnace swap here is usually direct: the basement or utility room is already vented and the ductwork mostly needs a check. Fuel splits more than people expect, with electricity heating 53.4% of homes, more than gas at 41.5%. About a quarter of homes are in apartment buildings, where the landlord decides on the replacement. Wherever your home falls, you get a firm price before work, or a repair quote if that’s all it takes.',
   emergencyParagraph:
-    'Fairfield gets roughly 100 nights a year at or under freezing (NOAA), and a cold house endangers babies, frail elders and the sick. If there’s gas in the air, leave without touching a switch and call the gas company. When the carbon monoxide alarm sounds, everybody gets out. We usually replace the furnace that day, weekends included, if it’s stocked.',
+    'Fairfield gets roughly 100 nights a year at or under freezing (NOAA), and a cold house endangers babies, frail elders and the sick. Safety still comes before the furnace: if there’s gas in the air, leave without touching a switch and call the gas company, and when the carbon monoxide alarm sounds, everybody gets out. If the furnace is stocked, we usually replace it that day, weekends included.',
   commonIntro:
     'Ranches, split-levels, condos and apartments all turn up in Fairfield, and these are the replacement signs we see across them:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Fairfield, and When a Repair Will Do',
-        body: 'We judge the equipment, not the subdivision. When a newer furnace has one bad component, say a draft inducer, igniter, limit switch or board, we repair it and tell you so before anyone mentions a new one. A heat exchanger with a crack is the clear exception: carbon monoxide can escape, the furnace is locked out, and replacing it is the safe path. A replacement also beats paying for the fourth repair, chasing a discontinued part, or living with a split-level that never evens out. Some owners just prefer a fall install over a midwinter scramble. You see two prices.',
+        body: 'We judge the equipment, not the subdivision. When a newer furnace has one bad component, say a draft inducer, igniter, limit switch or board, we repair it and tell you so before anyone mentions a new one. A heat exchanger with a crack is the clear exception: carbon monoxide can escape, the furnace is locked out, and replacing it is the safe path. A replacement also beats paying for the fourth repair, chasing a discontinued part, or living with a split-level that never evens out. Some owners just prefer a fall install over a midwinter scramble, and whichever way you lean, you see two prices.',
       },
       {
         title: 'Choosing the Right New Furnace in Fairfield',
@@ -46,15 +46,15 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of a new furnace in Fairfield?',
-        a: 'Start with the fuel, gas or electric. Add the heating capacity the house calls for, venting, any ductwork and how hard the furnace is to reach; a condo closet and an open basement price differently. City permits are handled by us. You approve the flat rate before work, and financing is there if useful.',
+        a: 'Start with the fuel, gas or electric, then add the heating capacity the house calls for, venting, any ductwork and how hard the furnace is to reach; a condo closet and an open basement price differently. The city permit is part of the job, and we handle it for you. You approve the flat rate before work begins, and financing is there if it helps.',
       },
       {
         q: 'Is a repair or a new furnace the better call for a home in Fairfield?',
-        a: 'Repair makes sense on a younger furnace with a single failed part. Replacement makes sense with a cracked heat exchanger, repeat breakdowns, parts nobody makes, or rooms that never even out. Landlords see both prices and choose; homeowners do the same. Nobody gets pushed toward the bigger number.',
+        a: 'Repair makes sense on a younger furnace with a single failed part, while replacement makes sense with a cracked heat exchanger, repeat breakdowns, parts nobody makes, or rooms that never even out. Whichever side your furnace falls on, landlords and homeowners alike see both prices and choose, and nobody gets pushed toward the bigger number.',
       },
       {
         q: 'Can you replace a furnace the same day in Fairfield?',
-        a: 'On most calls the new furnace goes in that same day, Saturdays and Sundays as well, when it’s in our stock. Most replacements are done in a day. If the model is out, you get a plan for the meantime and an install date before we leave.',
+        a: 'On most calls the new furnace goes in that same day, Saturdays and Sundays as well, when it’s in our stock, since most replacements take a single day of work. If the model is out, you get a plan for the meantime and an install date before we leave.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville was settled by families from Maine and became a village in 1850, but its garages are mostly young. Census figures put the median house at 2004, so the typical garage is a roomy attached one, wired with the house and lit by a lone ceiling fixture and the bulb in the opener. That’s fine for two cars. It falls apart once a treadmill, a craft table or a wall of bins moves in. We look at how yours is used and its circuit, then quote a flat price.',
+    'Maineville was settled by families from Maine and became a village in 1850, but its garages are mostly young. Census figures put the median house at 2004, so the typical garage is a roomy attached one, wired with the house and lit by a lone ceiling fixture and the bulb in the opener. That’s fine for two cars, but it falls apart once a treadmill, a craft table or a wall of bins moves in and needs real light. We look at how yours is used and its circuit, then quote a flat price.',
   commonIntro:
     'Off State Route 48 and Foster Maineville Road, these are the garage lighting gripes we hear most in Maineville.',
   localFaqs: [

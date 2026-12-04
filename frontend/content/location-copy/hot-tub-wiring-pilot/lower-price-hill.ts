@@ -35,7 +35,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Lower Price Hill',
-        body: 'Behind a rowhouse in Lower Price Hill, the tub usually sits tight to the back wall or up on a rear deck. Conduit and fittings rated for outdoor use keep rain, ice and summer storms out of the wire. The shutoff has to be visible from the spa while standing clear of it, and the metal near the tub gets bonded. Nobody uses it until the inspector has passed it.',
+        body: 'Behind a rowhouse in Lower Price Hill, the tub usually sits tight to the back wall or up on a rear deck, so the wire feeding it has to stand up to the weather back there. Conduit and fittings rated for outdoor use keep rain, ice and summer storms out of it. The shutoff has to be visible from the spa while standing clear of it, so someone can kill power without reaching over water, and the metal near the tub gets bonded. Nobody uses the tub until the inspector has passed it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lower Price Hill Choose Us for Hot Tub Wiring',

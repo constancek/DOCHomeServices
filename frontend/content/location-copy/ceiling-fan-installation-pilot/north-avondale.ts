@@ -35,7 +35,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in North Avondale',
-        body: 'In North Avondale, owners fix plenty with one screwdriver. Snug the blade screws and the bracket hiding under the canopy, and if the wobble hangs on, stick a balancing weight from the kit to the low blade. A remote that ignores you probably wants a battery. Check that nobody left the pull chain on off or flipped the wall switch, and push the direction toggle over each spring and autumn. Old boxes without a fan rating, fresh wiring or a new switch, parlor-height ceilings, and a fan humming, smelling hot or flickering the lights all come to us. Recessed Lighting and Lighting Fixture Installation are also ours.',
+        body: 'In North Avondale, owners fix plenty with one screwdriver. Snug the blade screws and the bracket hiding under the canopy, and if the wobble hangs on, stick a balancing weight from the kit to the low blade. A remote that ignores you probably wants a battery. Check that nobody left the pull chain on off or flipped the wall switch, and push the direction toggle over each spring and autumn. Old boxes without a fan rating, fresh wiring or a new switch, parlor-height ceilings, and a fan humming, smelling hot or flickering the lights all come to us, along with any Recessed Lighting and Lighting Fixture Installation work you have in mind.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in North Avondale',

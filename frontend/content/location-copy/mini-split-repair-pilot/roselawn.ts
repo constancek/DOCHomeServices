@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'A ductless repair in Roselawn is as likely to be in a fourplex as in a house. Census figures show close to two in three homes rented, almost a third sit in buildings of three or four units, and the median home dates from the early 1960s. Owners often added a head to a top-floor unit or a converted attic the old ducts never cooled. We diagnose it, tell the owner or tenant plainly what broke, and agree a flat price before work begins.',
   emergencyParagraph:
-    'About 21 days a year reach 90F around Cincinnati, per the National Weather Service, and heat collects fast under a fourplex roof. A grandparent or a toddler sleeping up there can’t wait long. If the head soaks the ceiling below or something smells burnt, flip its breaker off. We usually arrive the same day, weekends too.',
+    'About 21 days a year reach 90F around Cincinnati, per the National Weather Service, and heat collects fast under a fourplex roof, so a top-floor unit with a stopped mini split warms up quickly. A grandparent or a toddler sleeping up there can’t wait long for the repair. If the head soaks the ceiling below or something smells burnt, flip its breaker off before you call. We usually arrive the same day, weekends too.',
   commonIntro:
     'Most ductless calls here start in small apartment buildings and the mid-century houses around Reading Road. Here’s what we fix most often:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'If I rent in Roselawn, who arranges the mini-split repair?',
-      a: 'Your landlord or the building’s manager. Send them a dated note describing the fault. When an Ohio owner provides the cooling, ORC 5321.04 obliges them to maintain it so it works safely. We fix mini-splits, not leases, so the booking and the price approval come from the owner.',
+      a: 'Your landlord or the building’s manager. Send them a dated note describing the fault, which gives you a record. When an Ohio owner provides the cooling, ORC 5321.04 obliges them to maintain it so it works safely. We fix mini-splits, not leases, so the booking and the price approval come from the owner.',
     },
   ],
   overrides: {

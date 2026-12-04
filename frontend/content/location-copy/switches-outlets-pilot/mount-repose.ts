@@ -28,7 +28,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Mount Repose',
-        body: 'In Mount Repose, most GFCI work happens in garages, basements, on patios and in kitchens or baths from the 1960s and 1970s. Code lists five places for them, the kitchen, the bathrooms, the garage, the basement and anywhere outdoors. Inside, a GFCI compares the current on the hot wire with the current on the neutral. If the neutral comes up short, that missing share is leaking, maybe through someone barefoot on a wet garage slab, and the device cuts out right away. Moisture isn’t what it senses; the leak is. A USB receptacle is a comfort upgrade at a kitchen island or bedside, where chargers otherwise crowd the plugs.',
+        body: 'In Mount Repose, most GFCI work happens in garages, basements, on patios and in kitchens or baths from the 1960s and 1970s. Code lists five places for them: the kitchen, the bathrooms, the garage, the basement and anywhere outdoors. Inside, a GFCI compares the current on the hot wire with the current on the neutral. If the neutral comes up short, that missing share is leaking, maybe through someone barefoot on a wet garage slab, and the device cuts out right away. It isn’t sensing moisture at all, only the leak. Outlet work isn’t all about safety, though, and a USB receptacle is a comfort upgrade at a kitchen island or bedside, where chargers otherwise crowd the plugs.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mount Repose',
@@ -45,7 +45,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price worked out for outlet jobs in Mount Repose?',
-        a: 'You approve a single flat figure, written after testing, before any work starts. It grows with the number of receptacles and switches, with GFCI or USB versions, and with a new circuit or panel changes. Financing is there for a garage or workshop that’s getting a circuit of its own.',
+        a: 'You approve a single flat figure, written after testing, before any work starts. It grows with the number of receptacles and switches, with GFCI or USB versions, and with a new circuit or panel changes. When a garage or workshop is getting a circuit of its own, financing is there to spread that cost.',
       },
       {
         q: 'Does a GFCI outlet detect water?',

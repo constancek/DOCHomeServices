@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'On the old Dry Ridge, now Mack, sewer backups mostly come from kitchen fat or a settled dip in a house’s lateral, rarely from roots in ancient clay. Census figures put the median build at 1981, and almost every home is detached and lived in by its owner, so each line serves one family’s sinks and washer. Mid-century houses often run long laterals beneath big trees. Occasionally the camera finds the blockage in the public sewer. Our price goes on paper, and you approve it before a tool comes out.',
+    'On the old Dry Ridge, now Mack, sewer backups mostly come from kitchen fat or a settled dip in a house’s lateral, rarely from roots in ancient clay. Census figures put the median build at 1981, and almost every home is detached and lived in by its owner, so each line serves one family’s sinks and washer. The mid-century houses are the exception to watch, since they often run long laterals beneath big trees. Occasionally the camera finds the blockage in the public sewer instead of your line. Either way, our price goes on paper, and you approve it before a tool comes out.',
   emergencyParagraph:
-    'Once sewage is rising through a floor drain or tub, treat the room as contaminated and off limits for children and pets. Hold every flush, shower, dishwasher cycle and wash load. Close the main if it keeps creeping up and you can reach the valve safely. In Mack, a plumber is usually at the door that day, weekends too.',
+    'Once sewage is rising through a floor drain or tub, treat the room as contaminated and off limits for children and pets. Hold every flush, shower, dishwasher cycle and wash load, since any water you send down adds to the backup. Close the main if it keeps creeping up and you can reach the valve safely. In Mack, a plumber is usually at the door that day, weekends too.',
   commonIntro:
     'Most houses in Mack date from the 1970s through the 1990s, and in them these signs usually point past one drain to the main line.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mack',
-        body: 'Fat leads in the newer half of Mack. It plasters the inside of the pipe meal by meal until one busy day seals it. A bellied run is the next most common, because water pools in the low spot and everything passing through snags there. Older mid-century houses bring tree roots into play, and an aging line can crack. Every so often the blockage is off your lot entirely, in the public main, and you hear that before paying for anything. Since the fix differs for each cause, the camera goes in ahead of everything else.',
+        body: 'In the newer half of Mack, fat is the leading cause. It plasters the inside of the pipe meal by meal until one busy day seals it. A bellied run is the next most common, because water pools in the low spot and everything passing through snags there. The older mid-century houses add tree roots to the list, and an aging line there can also crack. Every so often the blockage is off your lot entirely, in the public main, and you hear that before paying for anything. Since the fix differs for each cause, the camera goes in ahead of everything else.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mack',
@@ -46,7 +46,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is rising in my basement in Mack, so what happens first?',
-        a: 'Turn off every tap, toilet and appliance, send children and pets to another room and close the main valve if the water is still climbing and the valve is easy to get to. Then call. Carpet, drywall or subfloor that soaked up sewage counts as contaminated and has to be torn out, not salvaged.',
+        a: 'Turn off every tap, toilet and appliance so nothing adds to the backup, send children and pets to another room and close the main valve if the water is still climbing and the valve is easy to get to. Then call. Once the line is clear, carpet, drywall or subfloor that soaked up sewage counts as contaminated and has to be torn out, not salvaged.',
       },
       {
         q: 'What should I expect to pay for sewer backup repair in Mack?',

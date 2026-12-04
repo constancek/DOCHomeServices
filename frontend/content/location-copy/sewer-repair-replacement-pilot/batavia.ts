@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'By Census count the typical home in Batavia, the county seat, dates to 1955, and roughly a third were up by 1939, which is why our camera so often meets clay or corroded iron here. About four in ten households rent, often in apartment blocks draining into one lateral. Clermont County Water and Sewer District owns the street main, and each owner owns the pipe running to it. You get the recording and a signed flat price ahead of any excavation.',
   emergencyParagraph:
-    'Once sewage reaches the basement of a house in Batavia, keep infants, small kids and anyone with a weakened immune system out of it before anything else. Taps, tubs and toilets should rest until the lateral is open again. Licensed plumbers on our team reach most sewer calls that same day, Saturdays and Sundays too.',
+    'Once sewage reaches the basement of a house in Batavia, keep infants, small kids and anyone with a weakened immune system out of it before anything else. Every drain in the house feeds that same lateral, so taps, tubs and toilets should rest until it is open again. Licensed plumbers on our team reach most sewer calls that same day, Saturdays and Sundays too.',
   commonIntro:
     'Under the older village homes and apartment buildings of Batavia, a failing lateral usually gives one of these signals:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'What will a sewer lateral repair cost in Batavia?',
-        a: 'Price tracks what broke and how much pipe has to change, from a short patch to a full new lateral. Our plumber scopes first and writes down a single flat figure. Work waits on your signature, and financing comes through a quick application.',
+        a: 'The price tracks what broke and how much pipe has to change, anywhere from a short patch to a full new lateral. Our plumber scopes the line first, so the number rests on what the camera shows, and then writes down a single flat figure. Work waits on your signature, and if you’d rather spread the cost out, financing comes through a quick application.',
       },
       {
         q: 'Are roots alone enough to break a clay sewer pipe in Batavia?',

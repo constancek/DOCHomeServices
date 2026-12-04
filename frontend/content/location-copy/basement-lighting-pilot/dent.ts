@@ -27,7 +27,7 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Dent',
-        body: 'In Dent, most poured basements leave enough depth above the drywall for recessed housings to disappear, keeping the ceiling flat. Laid out in a grid, they light a rec space or a home gym wall to wall, without the hot spots a single fixture throws. Inside each housing goes LED, which keeps its output level, draws less than the old bulbs did and adds hardly any warmth to a closed-up lower level. Our process runs from asking about the room’s purpose to checking headroom, marking locations, wiring, mounting, a brightness test and a code check. A dark fixture deserves a fresh bulb and a peek at the breaker first.',
+        body: 'In Dent, most poured basements leave enough depth above the drywall for recessed housings to disappear, keeping the ceiling flat. Laid out in a grid, they light a rec space or a home gym wall to wall, without the hot spots a single fixture throws. Inside each housing goes LED, which keeps its output level, draws less than the old bulbs did and adds hardly any warmth to a closed-up lower level. A new layout runs from asking about the room’s purpose to checking headroom, marking locations, wiring, mounting, a brightness test and a code check. If a fixture already down there has gone dark, it deserves a fresh bulb and a peek at the breaker before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Dent',

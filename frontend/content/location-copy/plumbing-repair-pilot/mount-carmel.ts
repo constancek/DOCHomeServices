@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'For families in Mount Carmel, plumbing repair usually means a toilet that won’t stop filling, a tap dripping into the night or a shower that has lost its push. Three in five houses in this Union Township community date from 1940 to 1979, with a median year of 1973 by Census count, so plenty still run on their first stop valves and flush parts. Two in three homes are detached, and a quarter of units sit in apartment buildings. We name what wore out and quote one price first.',
   emergencyParagraph:
-    'Picture a burst laundry hose upstairs in Mount Carmel, with water pooling through the ceiling below and costing more each hour. Shut the main valve and keep grandparents off the slippery floor. After October 25, the National Weather Service’s usual first freeze, pipes in outside walls can freeze. Most repairs are same-day, weekends included.',
+    'Picture a burst laundry hose upstairs in Mount Carmel, with water pooling through the ceiling below and costing more each hour. Shut the main valve first and keep grandparents off the slippery floor while it drains. Cold brings its own risk after October 25, the National Weather Service’s usual first freeze, when pipes in outside walls can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'In the 1950s to 1970s houses of Mount Carmel, families most often call about one of these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Mount Carmel',
-        body: 'Flush valves, flappers and faucet cartridges from the 1970s have outlived their rubber, so toilets and taps lead the list in Mount Carmel. Shower valves of that era lose pressure or drip from the head long after the handle is off. Houses and apartments built since the 1980s bring a different set of calls, like a pressure imbalance between bathrooms, a fitting that was never fully tight or a dishwasher line weeping into the cabinet floor. Slow tub drains in busy family bathrooms come up too. We carry the usual parts, finish most jobs on one trip and show you the worn piece.',
+        body: 'Flush valves, flappers and faucet cartridges from the 1970s have outlived their rubber, so toilets and taps lead the list in Mount Carmel. Shower valves of that era lose pressure or drip from the head long after the handle is off. Houses and apartments built since the 1980s bring a different set of calls, like a pressure imbalance between bathrooms, a fitting that was never fully tight or a dishwasher line weeping into the cabinet floor. Busy family bathrooms in both kinds of home add slow tub drains to the list. We carry the usual parts, finish most jobs on one trip and show you the worn piece.',
       },
       {
         title: 'Plumbing Leak Repair in Mount Carmel',
@@ -42,7 +42,7 @@ export const mountCarmel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who tell you why a toilet or tap failed before fixing it. Families here sign off on one fixed price first, the van shows up the same day and most repairs wrap up in a single trip.',
+      'Our licensed plumbers tell you why a toilet or tap failed before fixing it. Families here sign off on one fixed price first, the van shows up the same day and most repairs wrap up in a single trip.',
     sharedFaqs: [
       {
         q: 'What kinds of problems does plumbing repair cover in Mount Carmel?',

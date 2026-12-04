@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'Most West End heat pump calls come from rental property, since 87.1% of homes here are rented, according to Census figures. Heat is close to an even split: 44.3% of homes use electricity, which includes electric furnaces and baseboard, and 47.9% use gas. The housing ranges from Italianate rowhouses in Betts-Longworth to apartment buildings and newer townhouses, so a heat pump here may be fitted into a 19th-century shell or a recent build. We find the fault and quote it to whoever pays before work starts.',
   emergencyParagraph:
-    'NOAA’s CVG normals show about 100 nights a year at or below freezing. In a West End rowhouse or apartment, a heat pump that quits on one of those nights hits babies, older residents and anyone who is sick hardest. We repair heat pumps and the air handlers inside, usually the same day, weekends included.',
+    'NOAA’s CVG normals show about 100 nights a year at or below freezing. When a heat pump quits on one of those nights in a rowhouse or apartment in the West End, babies, older residents and anyone who is sick feel it hardest. We repair heat pumps and the air handlers inside, usually the same day, weekends included.',
   commonIntro:
     'West End heat pump work splits between old rowhouses, apartment buildings and townhouses built in recent decades. These four problems come up most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Before anyone books a visit, check the thermostat. It has to be on heat; cool or off leaves the heat pump idle. Change the filter if it’s gray with dust. The outdoor unit and the indoor air handler each sit on a breaker, and both should be on. Pull snow or trash away from the outdoor unit. Steam, a little frost and the fan stopping for a few minutes are the unit defrosting. When heat comes back, you don’t need us. When the coil stays frozen or the emergency heat light stays on, tenants should report it and owners can call. We price repairs first.',
+        body: 'Before anyone books a visit, check the thermostat, because it has to be on heat; cool or off leaves the heat pump idle. Change the filter if it’s gray with dust. The outdoor unit and the indoor air handler each sit on a breaker, and both should be on, and any snow or trash should be pulled away from the outdoor unit. Steam, a little frost and the fan stopping for a few minutes are the unit defrosting, not a fault. When heat comes back, you don’t need us. When the coil stays frozen or the emergency heat light stays on, tenants should report it and owners can call, and we price repairs first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in the West End?',
-        body: 'Base the call on the equipment, since an 1800s West End rowhouse can hold a heat pump installed a few winters ago. On a younger unit, a scorched contactor or a failed defrost board is fixed and the system goes back to work. When an older unit’s compressor dies or its refrigerant has to be topped up every season, owners should look at a replacement figure next to the repair figure. With an all-electric apartment, a Duke Energy Ohio bill that leaps in mild weather usually points to the heat strips doing the heating. Financing can cover the larger job.',
+        body: 'Base the call on the equipment, since an 1800s West End rowhouse can hold a heat pump installed a few winters ago. On a younger unit, a scorched contactor or a failed defrost board is fixed and the system goes back to work. When an older unit’s compressor dies or its refrigerant has to be topped up every season, owners should look at a replacement figure next to the repair figure, and financing can cover the larger job if they go that way. The power bill can flag trouble too: in an all-electric apartment, a Duke Energy Ohio bill that leaps in mild weather usually points to the heat strips doing the heating.',
       },
     ],
     whyTitle: 'Why West End Landlords and Residents Call Us',

@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'Who inspects permitted electrical work in Mack?',
-      a: 'Mack lies in unincorporated Green Township, and Inspection Bureau, Inc. (IBI) issues the electrical permits and does the official checks. Their inspector only looks at permitted work. We look at the whole house. Where an upgrade needs a permit, our office files it and schedules IBI.',
+      a: 'Mack lies in unincorporated Green Township, and Inspection Bureau, Inc. (IBI) issues the electrical permits and does the official checks. Their inspector only looks at permitted work, while our inspection covers the whole house. Where an upgrade needs a permit, our office files it and schedules IBI.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Mack?',
-        body: 'In a Mack house, rewiring almost never makes the list. The test results decide everything else. A backed-off lug, a weak breaker, or a garage receptacle with no GFCI protection is a repair. A box that’s full, failing or too small to add a charger means a new panel, and now and then a bigger service. Duke Energy owns the meter and the drop from the pole; our work begins at the meter base. Read the findings and choose who does the work, us or another licensed electrician.',
+        body: 'In a Mack house, rewiring almost never makes the list, and the test results decide everything else. A backed-off lug, a weak breaker, or a garage receptacle with no GFCI protection is a repair. A box that’s full, failing or too small to add a charger means a new panel, and now and then a bigger service. Any of that work stops at the meter base, because Duke Energy owns the meter and the drop from the pole. Read the findings and choose who does the work, us or another licensed electrician.',
       },
     ],
     whyTitle: 'Why Mack Homeowners Call Us',
@@ -44,11 +44,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'What will you look at during the inspection?',
-        a: 'The panel and its breakers, grounding and bonding, outlets and switches throughout, GFCI and AFCI coverage, visible cable in the basement, garage and attic, and smoke alarm power. For Mack homes planning a big addition, we also work out how much spare capacity the service has.',
+        a: 'We look at the panel and its breakers, grounding and bonding, outlets and switches throughout, GFCI and AFCI coverage, visible cable in the basement, garage and attic, and smoke alarm power. For homes in Mack planning a big addition, we also work out how much spare capacity the service has.',
       },
       {
         q: 'Can I use another electrician for the repairs?',
-        a: 'Yes. You own the findings, and they’re written so any licensed electrician can price from them. We’ll quote the repairs too if you’d like, with no pressure to accept, and Mack owners often do compare.',
+        a: 'Yes. You own the findings, and they’re written so any licensed electrician can price from them. We’ll quote the repairs too if you’d like, with no pressure to accept, and owners in Mack often do compare.',
       },
     ],
   },

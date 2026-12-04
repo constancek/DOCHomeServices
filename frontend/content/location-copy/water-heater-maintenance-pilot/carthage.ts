@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage the median home was built in 1938, and Census figures place 68.5% of homes before 1940. For a tank service that means a cellar corner, a flue connector into an old chimney, a drain cock that may crumble at the first turn and gas pipe worth tracing back to the meter. Renters hold 43.4% of homes, a share of them in doubles off Vine Street. The price is fixed before any wrench turns, and a tank not worth the money gets that verdict instead.',
+    'In Carthage the median home was built in 1938, and Census figures place 68.5% of homes before 1940. For a tank service that means a cellar corner, a flue connector into an old chimney, a drain cock that may crumble at the first turn and gas pipe worth tracing back to the meter. Renters hold 43.4% of homes, a share of them in doubles off Vine Street. Whether the owner lives there or rents it out, the price is fixed before any wrench turns, and a tank not worth the money gets that verdict instead.',
   commonIntro:
     'Pre-war cellars in Carthage keep tanks out of sight and out of mind. Book a service when you notice:',
   localFaqs: [
     {
       q: 'The heater in my cellar in Carthage has never been drained. Is it safe to flush?',
-      a: 'Most of the time. The risk is the drain cock: on a tank this old it can snap or refuse to reseat, so we test it gently before committing. If it looks unsafe we quote a new one and you decide. We also need a route for the hose to a floor drain or out a window.',
+      a: 'Most of the time, yes. The risk is the drain cock rather than the tank: on a heater this old it can snap or refuse to reseat once opened, so we test it gently before committing to the flush. If it looks unsafe, we quote a new one and you decide whether to go ahead. The water also needs somewhere to go, so we need a route for the hose to a floor drain or out a window.',
     },
     {
       q: 'I rent out a double in Carthage. Where does Ohio law put the water heaters?',
@@ -40,11 +40,11 @@ export const carthage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellars under houses from the 1930s and earlier are most of our maintenance work in Carthage, and old valves get a careful hand. Licensed, insured technicians, drug-tested and background-checked, and your approval on price first.',
+      'Cellars under houses from the 1930s and earlier are most of our maintenance work in Carthage, and old valves there get a careful hand. Our technicians are licensed, insured, drug-tested and background-checked, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'How much is a water heater tune-up in Carthage?',
-        a: 'Flat rate, quoted on the spot before anything starts. A tank costs less to service than a tankless unit, and fuel and access move it from there. A heater down a narrow cellar stair behind the furnace takes longer than one in a ground-floor laundry. No overtime charges, and nothing happens until you agree.',
+        a: 'It’s a flat rate, quoted on the spot before anything starts. A tank costs less to service than a tankless unit, and fuel and access move it from there, so a heater down a narrow cellar stair behind the furnace takes longer than one in a ground-floor laundry. There are no overtime charges, and nothing happens until you agree.',
       },
       {
         q: 'How often should a water heater in an older house in Carthage be serviced?',

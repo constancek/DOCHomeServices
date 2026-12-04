@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In the county seat, the housing runs old: Census figures show 33.7% of homes in the village of Batavia went up in 1939 or earlier. So a typical install means a gas tank in a basement corner, a flue that has served several heaters, an old gas cock, and a steep stair for the carry. Of the homes, 41.6% are rented, and landlords book many of these jobs, sometimes for small buildings with one tank per unit. If yours only needs a part, we’ll say so.',
+    'In the county seat, the housing runs old: Census figures show 33.7% of homes in the village of Batavia went up in 1939 or earlier. A typical install there means a gas tank in a basement corner, a flue that has served several heaters, an old gas cock, and a steep stair for the carry, and each of those shapes how the new tank goes in. Of the homes, 41.6% are rented, so landlords book many of these jobs, sometimes for small buildings with one tank per unit. Not every call ends in a new tank, though, and if yours only needs a part, we’ll say so.',
   emergencyParagraph:
-    'Water running from the heater: twist the cold valve on top shut, then the gas cock or breaker. Gas odor: everybody leaves, nobody touches a switch or pilot, and the gas company is called from outdoors. A carbon monoxide alarm sends everybody out first. Infants, aging parents and anyone sick struggle most. Most replacements happen the same day, weekends too.',
+    'If water is running from the heater, twist the cold valve on top shut, then the gas cock or breaker. If you smell gas, everybody leaves, nobody touches a switch or pilot, and the gas company is called from outdoors, and a carbon monoxide alarm likewise sends everybody out first. Infants, aging parents and anyone sick struggle most without hot water, so most replacements happen the same day, weekends too.',
   commonIntro:
     'Most heaters we replace in Batavia sit in the basement of a house built before 1960. These are the signs it’s time:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Batavia',
-        body: 'Size the heater to the people in the house and the bathrooms they use, not to what the last owner happened to buy. Gas service is common in Batavia, and where a house has it, a gas tank is the usual match; in the old basements we check the flue and test the gas piping before connecting anything. Electric houses stay electric unless you want a gas line run. We file the permit where one is needed, carry the new heater down, and take the old one away. Tankless is possible but rarely an easy fit in a pre-war basement.',
+        body: 'Size the heater to the people in the house and the bathrooms they use, not to what the last owner happened to buy. Gas service is common in Batavia, and where a house has it, a gas tank is the usual match; tankless is possible but rarely an easy fit in a pre-war basement. In those old basements we check the flue and test the gas piping before connecting anything. Electric houses stay electric unless you want a gas line run. Whichever fuel it is, we file the permit where one is needed, carry the new heater down, and take the old one away.',
       },
       {
         title: 'Financing a New Water Heater in Batavia',
@@ -42,7 +42,7 @@ export const batavia: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Water Heater Installation',
     whyParagraph:
-      'We carry new tanks into century-old basements in the county seat and swap closet units in its small apartment buildings. Licensed, insured, drug-tested technicians and a guarantee: we make it right, or you don’t pay.',
+      'We carry new tanks into century-old basements in the county seat and swap closet units in its small apartment buildings. Whichever job it is, the work is done by licensed, insured, drug-tested technicians and backed by a guarantee: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a water heater replacement priced in Batavia?',

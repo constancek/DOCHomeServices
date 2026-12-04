@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Every home Census figures count in Evendale is a detached single-family house, and the median one dates from 1982. More than half went up between 1980 and 1999, mostly with ducts in place, so a replacement usually comes down to a new outdoor unit paired with the coil on a gas furnace. Houses from the 1960s and 1970s sometimes want duct sealing or a bigger return first. One fixed figure comes first, along with any repair that would do.',
   emergencyParagraph:
-    'A summer with about 21 days at 90F or more, by National Weather Service counts, is rough on babies, older relatives and anyone whose health or breathing is fragile once the AC stops. Smell burning, and the system stays off. From stock, a same-day replacement is normal, weekends included; when the unit isn’t on hand, we explain what we’ll do.',
+    'A summer with about 21 days at 90F or more, by National Weather Service counts, is rough on babies, older relatives and anyone whose health or breathing is fragile once the AC stops. If you smell burning, keep the system off until we get there. When the unit is in stock, a same-day replacement is normal, weekends included; when it isn’t on hand, we explain what we’ll do in the meantime.',
   commonIntro:
     'In houses built from the 1960s through the 1990s, these are the signs we look for before recommending a new AC.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Evendale',
-        body: 'Additions, finished basements and newer windows all change the heat a house takes on during a Cincinnati July, so the capacity gets recalculated for the house you live in now, with the old nameplate set aside. Too big a unit hits the setpoint, quits, and leaves the air muggy and the far rooms warm. Ducts get pressure-tested, the condenser is paired with the coil sitting on your gas furnace, and the slab is leveled with open space around it. Replacing the furnace at the same time makes a heat pump worth one look. The old unit’s refrigerant is recovered before it leaves.',
+        body: 'Additions, finished basements and newer windows all change the heat a house takes on during a Cincinnati July, so the capacity gets recalculated for the house you live in now, with the old nameplate set aside. Too big a unit hits the setpoint, quits, and leaves the air muggy and the far rooms warm. Ducts get pressure-tested, the condenser is paired with the coil sitting on your gas furnace, and the slab is leveled with open space around it. If the furnace is due for replacement at the same time, a heat pump is worth one look, since one system could then handle both heating and cooling. Before the old unit leaves, its refrigerant is recovered.',
       },
       {
         title: 'Financing a New AC in Evendale',

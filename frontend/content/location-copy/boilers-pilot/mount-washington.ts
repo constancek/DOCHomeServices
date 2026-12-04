@@ -4,13 +4,13 @@ export const mountWashington: LocationServiceCopy = {
   localParagraph:
     'Mount Washington is mostly post-war housing, so a boiler here is the exception. Census figures put just 11.4% of homes on the hill at 1939 or earlier, and most of the houses that followed went up with ductwork. Radiators show up in that older slice and in some apartment buildings. A home with floor or wall registers belongs on our furnace repair page. A home on radiators gets a technician who traces the failure and quotes it before picking up a tool.',
   emergencyParagraph:
-    'NOAA normals for CVG count roughly 100 nights a year at 32F or below. Lose the boiler on one in Mount Washington and the people who suffer first are infants, elderly parents and anyone already sick. A long cold snap can also freeze the water sitting in radiator piping. Most no-heat calls get a same-day visit, Saturdays and Sundays too.',
+    'NOAA normals for CVG count roughly 100 nights a year at 32F or below, and losing the boiler on one of them in Mount Washington hits infants, elderly parents and anyone already sick first. A long cold snap can also freeze the water sitting in radiator piping, so most no-heat calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'In Mount Washington, boiler work is mostly in the pre-war houses and older apartment buildings. These are the calls we get:',
   localFaqs: [
     {
       q: 'How do I know if my Mount Washington home has a boiler or a furnace?',
-      a: 'Check what sits in the rooms. Cast-iron radiators, or baseboard fed by hot water piping, point to a boiler. Registers in the floor or wall that push out warm air point to a furnace or heat pump, the setup in most Mount Washington houses. Mention which one when booking so the right technician shows up.',
+      a: 'Check what sits in the rooms. Cast-iron radiators, or baseboard fed by hot water piping, point to a boiler. Registers in the floor or wall that push out warm air point to a furnace or heat pump, which is the setup in most houses in Mount Washington. Mention which one you have when booking so the right technician shows up.',
     },
     {
       q: 'My Mount Washington apartment building has one boiler and my unit is cold. Who fixes it?',
@@ -29,20 +29,20 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Many cold-radiator calls here need no technician. Open the bleeder on any radiator whose upper half stays cool and let it hiss until it spits water. On a hot water system, refill if the gauge reads under normal after that. Set the thermostat to heat and confirm the boiler switch is on. Renters: if the building’s boiler has a service contract with another firm, that firm comes first. Warm again means no visit. Call us for pressure that won’t hold, drips at a valve, a yellow flame or a floor that stays cold. Gas smell or a carbon monoxide alarm: everyone out, then call from outside.',
+        body: 'Many cold-radiator calls here need no technician. Open the bleeder on any radiator whose upper half stays cool and let it hiss until it spits water, and on a hot water system, refill if the gauge reads under normal after that. Then set the thermostat to heat and confirm the boiler switch is on. If you rent and the building’s boiler has a service contract with another firm, that firm comes first. Warm again means no visit. Call us for pressure that won’t hold, drips at a valve, a yellow flame or a floor that stays cold. If you smell gas or a carbon monoxide alarm sounds, get everyone out first, then call from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Mount Washington?',
-        body: 'On a Mount Washington boiler, the nameplate’s install year tells you more than the deed does. When a circulator, zone valve, igniter or expansion tank gives out on an otherwise healthy boiler, we fix that part. Leaks from the vessel or heat exchanger, or a no-heat call every January, are when you also get a replacement figure to compare. Plan the annual tune-up for early fall; it takes 60 to 90 minutes and covers pressure, leaks, the expansion tank, safety limits, burner and flue, plus bleeding every radiator. If your home has ducts and a furnace instead, as most here do, book furnace maintenance.',
+        body: 'On a Mount Washington boiler, the nameplate’s install year tells you more than the deed does, because the equipment is often younger or older than the house. When a circulator, zone valve, igniter or expansion tank gives out on an otherwise healthy boiler, we fix that part. Leaks from the vessel or heat exchanger, or a no-heat call every January, are different: that is when you also get a replacement figure to compare against the repair. To keep a boiler in the healthy group, plan the annual tune-up for early fall; it takes 60 to 90 minutes and covers pressure, leaks, the expansion tank, safety limits, burner and flue, plus bleeding every radiator. If your home has ducts and a furnace instead, as most here do, book furnace maintenance.',
       },
     ],
     whyTitle: 'Why Mount Washington Residents Call Us',
     whyParagraph:
-      'Most Mount Washington homes heat with ducts, and if your call is really a furnace job we say so on the phone. Our technicians are licensed, insured, background-checked and drug-tested, and nothing starts until you approve the flat rate.',
+      'Most homes in Mount Washington heat with ducts, and if your call is really a furnace job we say so on the phone. Our technicians are licensed, insured, background-checked and drug-tested, and nothing starts until you approve the flat rate.',
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in Mount Washington?',
-        a: 'By the job, not the hour. Once the technician knows the cause, you get one flat-rate figure for that repair, with no overtime fee on a weekend call. Air in the system is cheap to clear; a failed heat exchanger is not. You approve before work starts.',
+        a: 'By the job, not the hour. Once the technician knows the cause, you get one flat-rate figure for that repair, and the cause is what moves it: air in the system is cheap to clear, while a failed heat exchanger is not. There’s no overtime fee on a weekend call, and you approve before work starts.',
       },
       {
         q: 'When should a Mount Washington boiler be replaced instead of fixed?',

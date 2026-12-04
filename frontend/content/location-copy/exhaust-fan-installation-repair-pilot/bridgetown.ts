@@ -40,7 +40,7 @@ export const bridgetown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician from our team checks the airflow and follows the duct before suggesting anything. The fan you own gets repaired when that’s the better call. A new one is wired and vented to code at an approved price.',
+      'A licensed electrician from our team checks the airflow and follows the duct before suggesting anything, because that shows whether the fan you own is worth fixing. When repair is the better call, that’s what we do, and when it isn’t, a new one is wired and vented to code at an approved price.',
     sharedFaqs: [
       {
         q: 'How much will a new bathroom fan cost in Bridgetown?',

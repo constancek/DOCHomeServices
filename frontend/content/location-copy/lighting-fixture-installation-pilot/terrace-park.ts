@@ -27,7 +27,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Terrace Park',
-        body: 'In Terrace Park, swapping a dated light is the finishing touch most remodels are missing. If a fixture has gone dark, test it with a new bulb, flip the switch and check the panel for a tripped breaker. A dimmer on it should be a version meant for LED bulbs. Once the old light is lowered, we check the box, test the splices and confirm whether a ground is present, updating anything that misses code. The new fixture is screwed firmly in place, wired cleanly and switched on before we gather our drop cloths.',
+        body: 'In Terrace Park, swapping a dated light is the finishing touch most remodels are missing. If what you have is a fixture that has gone dark rather than one that has gone out of style, test it with a new bulb, flip the switch and check the panel for a tripped breaker, and make sure any dimmer on it is a version meant for LED bulbs. Once the old light is lowered, we check the box, test the splices and confirm whether a ground is present, updating anything that misses code. The new fixture is screwed firmly in place, wired cleanly and switched on before we gather our drop cloths.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Terrace Park',
@@ -35,7 +35,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Terrace Park',
-        body: 'Shops now stock fixtures meant for LED bulbs, and those bulbs shine cleanly, sip current, keep cool beside old plaster and go ages between changes. In Terrace Park, a remodelled kitchen reads best with general ceiling light plus pendants over the island where the prep happens. Dining fixtures should light the table, and living rooms feel finished with soft ambient light and a lamp or sconce for accent.',
+        body: 'Shops now stock fixtures meant for LED bulbs, and those bulbs shine cleanly, sip current, keep cool beside old plaster and go ages between changes. Which fixture goes where depends on the room. In Terrace Park, a remodeled kitchen reads best with general ceiling light plus pendants over the island where the prep happens, dining fixtures should light the table, and living rooms feel finished with soft ambient light and a lamp or sconce for accent.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Light Fixtures',

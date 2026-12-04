@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was laid out as a planned village in the 1920s, and much of its housing is that old. Census figures put the median year built at 1945, with 36.8% from 1939 or earlier and 26.3% more from the 1940s. Plaster walls and tight attics make ducts for central air hard to add, while a ductless head needs just one small hole in a rear wall. In apartments and rented houses, owners decide. We set a flat price before work starts and will say so if ductless isn’t right.',
+    'Mariemont was laid out as a planned village in the 1920s, and much of its housing is that old. Census figures put the median year built at 1945, with 36.8% from 1939 or earlier and 26.3% more from the 1940s. Plaster walls and tight attics make ducts for central air hard to add, while a ductless head needs just one small hole in a rear wall. In apartments and rented houses, the owner makes that call. Either way, we set a flat price before work starts and will say so if ductless isn’t right.',
   commonIntro:
     'Among the Tudor Revival, Colonial and Greek Revival houses and the small apartment buildings of the planned village, four requests come up most in Mariemont:',
   localFaqs: [
@@ -39,12 +39,12 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Mariemont',
-        body: 'Financing is available for a mini-split in Mariemont, with an instant credit decision on approval and no penalty for paying early. You sign off on the flat-rate price first, so the financed amount is settled. Owners of the small apartment buildings in the village can finance several units at once, and homeowners can cool the upstairs now and add the sunroom later as a second job.',
+        body: 'Financing is available for a mini-split in Mariemont, with an instant credit decision on approval and no penalty for paying early. You sign off on the flat-rate price first, so the financed amount is settled before work. The terms fit different kinds of jobs: owners of the small apartment buildings in the village can finance several units at once, and homeowners can cool the upstairs now and add the sunroom later as a second job.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster, old framing and historic review are normal days for us east of Cincinnati. Our licensed, insured crew is screened with background checks and drug tests, our family has run the company since 1993, and you get flat pricing.',
+      'Plaster, old framing and historic review are normal days for us east of Cincinnati. The crew that handles them is licensed and insured, screened with background checks and drug tests, and works for a company our family has run since 1993, and you get flat pricing.',
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Mariemont?',

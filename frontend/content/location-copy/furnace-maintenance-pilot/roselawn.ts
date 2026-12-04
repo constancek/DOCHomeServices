@@ -31,11 +31,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one in Roselawn when nobody can say who last serviced the furnace, when the house or the building is newly yours, when scorched-dust air keeps coming after several days of heat, or when a rattle, squeal or cut-short cycle is new. A landlord with a furnace per unit gets the most from one fall round. Pass if it had a tune-up last year and runs fine. No heat at all is a job for Furnace Repair. Where we’ve already found a cracked heat exchanger, start saving toward a replacement. Homes heated by a heat pump or boiler should book those services.',
+        body: 'Book one in Roselawn when nobody can say who last serviced the furnace, when the house or the building is newly yours, when scorched-dust air keeps coming after several days of heat, or when a rattle, squeal or cut-short cycle is new. A landlord with a furnace per unit gets the most from one fall round. A tune-up doesn’t fit every situation, though. Pass if it had a tune-up last year and runs fine, and treat no heat at all as a job for Furnace Repair. Where we’ve already found a cracked heat exchanger, start saving toward a replacement, and homes heated by a heat pump or boiler should book those services instead.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Roselawn',
-        body: 'Gas is the main fuel for homes in Roselawn. On those furnaces we go over the burners and igniter, test the flame sensor, check the gas connection for leaks, and inspect the heat exchanger and vent pipe. Electric heat, about a third of homes, includes heat pumps and baseboard. An electric furnace gets its elements, sequencers and wiring tested, and its airflow checked, since a clogged filter in a tight closet starves the elements of air.',
+        body: 'Gas is the main fuel for homes in Roselawn, and on those furnaces we go over the burners and igniter, test the flame sensor, check the gas connection for leaks, and inspect the heat exchanger and vent pipe. Electric heat, in about a third of homes, takes in heat pumps and baseboard as well as electric furnaces. An electric furnace gets its elements, sequencers and wiring tested, and its airflow checked, since a clogged filter in a tight closet starves the elements of air.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Roselawn Book Furnace Maintenance With Us',

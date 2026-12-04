@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'In Turpin Hills, close to half the houses were finished between 1960 and 1979 and roughly a third between 1980 and 1999, Census figures show. A 1960s or 1970s box was planned before central air and electric ranges were the norm. Owners of later houses call when an EV charger, heat pump or hot tub is on the way. We open the panel, test the breakers, trace the feed and look at the meter socket. A cheaper fix gets named when it’s enough, and the price is fixed first.',
+    'In Turpin Hills, close to half the houses were finished between 1960 and 1979 and roughly a third between 1980 and 1999, Census figures show. A 1960s or 1970s box was planned before central air and electric ranges were the norm, so those panels often run out of room first. Owners of later houses tend to call when an EV charger, heat pump or hot tub is on the way. Either way, we open the panel, test the breakers, trace the feed and look at the meter socket. A cheaper fix gets named when it’s enough, and the price is fixed first.',
   emergencyParagraph:
-    'An odor like melting insulation at the panel, sparks, a hot cover, soot marks, or a breaker that refuses to stay on are same-day calls. Water in the box means hands off. Throw a breaker only with dry hands and a cool box. For smoke, call 911 from the driveway. We can usually be there that day, weekends included.',
+    'An odor like melting insulation at the panel, sparks, a hot cover, soot marks, or a breaker that refuses to stay on are same-day calls. If there’s water in the box, keep your hands off it, and throw a breaker only with dry hands and a cool box. If you see smoke, call 911 from the driveway. We can usually be there that day, weekends included.',
   commonIntro:
     'Turpin Hills was mostly built between the 1960s and the 1990s, and the panels there usually show their age in these ways:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Turpin Hills',
-        body: 'Since these houses went up, owners in Turpin Hills have added air conditioning, ranges, second refrigerators and now chargers and heat pumps. A fresh panel gives each heavy appliance its own breaker, and one appliance starting no longer knocks out another. In a house from 1977, those original breakers have seen a lot of trips. The worn originals come out, and a typed directory goes inside the door so nobody guesses later. When you list the house, the buyer’s inspector will open the panel, and a newer one with open spaces gives them nothing to bargain with.',
+        body: 'Since these houses went up, owners in Turpin Hills have added air conditioning, ranges, second refrigerators and now chargers and heat pumps. In a house from 1977, the original breakers have seen a lot of trips carrying all that. A fresh panel gives each heavy appliance its own breaker, so one appliance starting no longer knocks out another, and the worn originals come out. A typed directory goes inside the door so nobody guesses later. When you list the house, the buyer’s inspector will open the panel, and a newer one with open spaces gives them nothing to bargain with.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Turpin Hills',
-        body: 'Our testing sets the answer in Turpin Hills, not the build date. If a breaker has gone weak, a terminal screw has loosened and browned, or one circuit has a short, we fix that piece and leave the panel. We quote a new one when every space is used and you need more, when heat has scorched the bus, when nobody sells breakers for that model, or in the odd older house still on fuses. You get both prices and the choice. Before calling, cycle a tripped breaker. A popped GFCI in a bathroom or garage can also cut outlets two rooms away, so press those reset buttons too.',
+        body: 'Our testing sets the answer in Turpin Hills, not the build date. If a breaker has gone weak, a terminal screw has loosened and browned, or one circuit has a short, we fix that piece and leave the panel in place. A new panel only makes sense when the box itself is the limit: every space is used and you need more, heat has scorched the bus, nobody sells breakers for that model, or the odd older house is still on fuses. In those cases we quote one, and you get both prices and the choice. Before calling, cycle a tripped breaker. A popped GFCI in a bathroom or garage can also cut outlets two rooms away, so press those reset buttons too.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Turpin Hills',
-        body: 'Capacity is picked for the way the house runs now plus the heat pump, charger or addition you have in mind, not for whatever number was on the old main. Sometimes the meter socket or the cable from the pole needs replacing as well, which widens the job and appears on the quote. The utility’s crew pulls and resets the meter so the swap can happen. The permit and the final visit from the inspector stay with us.',
+        body: 'Capacity is picked for the way the house runs now plus the heat pump, charger or addition you have in mind, not for whatever number was on the old main. Sometimes the meter socket or the cable from the pole needs replacing as well, which widens the job and appears on the quote. Two outside steps round it out: the utility’s crew pulls and resets the meter so the swap can happen, and the permit and the final visit from the inspector stay with us.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Garages, finished basements and utility closets in Anderson Township houses from the 1960s through the 1990s are where we spend our days. Technicians are licensed, insured and background-checked, quotes are flat, and Saturdays carry no overtime.',
+      'Garages, finished basements and utility closets in houses from the 1960s through the 1990s across Anderson Township are where we spend our days. Our technicians are licensed, insured and background-checked, quotes are flat, and Saturdays carry no overtime.',
     sharedFaqs: [
       {
         q: 'How is a panel replacement priced in Turpin Hills?',

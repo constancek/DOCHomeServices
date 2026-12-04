@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'In Bond Hill, headroom decides most basement lighting jobs before anything else. Census figures give medians of 1942 and 1945 for the two halves of the neighbourhood, and a big share of homes date from before 1940, which means short ceilings crossed by beams, block or rubble walls that wick in damp and a handful of bare bulbs nailed up decades back. Roughly half the stock is single houses, the rest largely doubles. We size up the ceiling, test the old circuit and fix a price beforehand.',
+    'In Bond Hill, headroom decides most basement lighting jobs before anything else. Census figures give medians of 1942 and 1945 for the two halves of the neighborhood, and a big share of homes date from before 1940, which means short ceilings crossed by beams, block or rubble walls that wick in damp and a handful of bare bulbs nailed up decades back. Roughly half the stock is single houses, the rest largely doubles. Because those ceilings and circuits vary so much, we size up the ceiling, test the old circuit and fix a price beforehand.',
   commonIntro:
     'Owners of the older houses and two-family homes off Reading Road bring up these four most often.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Bond Hill',
-        body: 'Pre-war foundations here often let moisture in, so damp-rated fixtures go up, with GFCI protection wherever the circuit needs it. Plenty of these houses run everything downstairs off one aging line, and new lights can overload it. We review the panel, run a new circuit when needed and quote it first. Inspection Bureau, Inc. (IBI) handles city electrical permits and inspections; we pull permits whenever required.',
+        body: 'Pre-war foundations here often let moisture in, so damp-rated fixtures go up, with GFCI protection wherever the circuit needs it. Power is the other concern, because plenty of these houses run everything downstairs off one aging line, and new lights can overload it. We review the panel, run a new circuit when needed and quote it first. Permits follow city rules, with Inspection Bureau, Inc. (IBI) handling city electrical permits and inspections, and we pull permits whenever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Basement Lighting',
@@ -48,11 +48,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'How long does basement lighting take to install?',
-        a: 'Most installs are done within a day. Fixture numbers and room shape fine-tune that. Older lower levels with exposed joists wire quickly; once drywall covers the ceiling, cable travels above it or through small cut openings, which adds time.',
+        a: 'Most installs are done within a day, with the fixture count and the shape of the room fine-tuning that. Older lower levels with exposed joists wire quickly, but once drywall covers the ceiling, cable has to travel above it or through small cut openings, which adds time.',
       },
       {
         q: 'Is basement lighting worth it for resale in Bond Hill?',
-        a: 'Lighting won’t shift an appraisal much by itself. A bright finished lower level does register with buyers as real living space instead of storage. If yours is unfinished, spend on light that makes the room pleasant now.',
+        a: 'Lighting won’t shift an appraisal much by itself, but a bright finished lower level does register with buyers as real living space instead of storage, and that impression is where good lighting earns its keep. If yours is unfinished, spend on light that makes the room pleasant to use now rather than lighting for a buyer you haven’t met.',
       },
     ],
   },

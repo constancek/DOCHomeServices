@@ -27,7 +27,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Glendale',
-        body: 'Inside a garage in Glendale, our usual pick is LED shop fixtures or surface-mounted panels, plus a task lamp above the bench or potting table. CVG logs roughly 100 nights a year at or below freezing in NOAA’s normals, and a detached garage has no heat at all, so only cold-start models go up. LEDs are generous with light, frugal with power and cool to the touch, and they last long enough that ladder trips become rare. A dust film builds quickly, so wipe the lenses occasionally. We begin with how you use the space and its wiring, then plan, mount, test and confirm code.',
+        body: 'Inside a garage in Glendale, our usual pick is LED shop fixtures or surface-mounted panels, plus a task lamp above the bench or potting table. CVG logs roughly 100 nights a year at or below freezing in NOAA’s normals, and a detached garage has no heat at all, so only cold-start models go up. LEDs are generous with light, frugal with power and cool to the touch, and they last long enough that ladder trips become rare. About the only upkeep is wiping the lenses occasionally, since a dust film builds quickly in a garage. We begin with how you use the space and its wiring, then plan, mount, test and confirm code.',
       },
       {
         title: 'Garage Lighting Layouts in Glendale',

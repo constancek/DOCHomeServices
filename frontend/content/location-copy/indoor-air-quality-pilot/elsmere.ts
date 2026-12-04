@@ -31,11 +31,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Air quality equipment is money well spent when hay fever or asthma runs through the household, when pets shed on every couch, or when a basement smells musty. Dust that’s back quickly and dry winter air full of static are good reasons too, and so is stale air in a tight newer house. It isn’t when the filter is simply full, since a new one may clear things up. For one stuffy room, a portable unit is often enough. Mold from a leaking roof or pipe needs that leak repaired before anything else. Run kitchen and bath fans and keep returns clear.',
+        body: 'Air quality equipment is money well spent when hay fever or asthma runs through the household, when pets shed on every couch, or when a basement smells musty. Dust that’s back quickly and dry winter air full of static are good reasons too, and so is stale air in a tight newer house. It isn’t when the filter is simply full, since a new one may clear things up. For one stuffy room, a portable unit is often enough. Mold from a leaking roof or pipe needs that leak repaired before anything else. Whatever you decide, running kitchen and bath fans and keeping returns clear helps any system do its job.',
       },
       {
         title: 'Humidity and Filtration for Homes in Elsmere',
-        body: 'Kenton County summers arrive soggy with Ohio Valley humidity, and the heat that follows in winter wrings the air dry. Hooking a dehumidifier into the ductwork stops a basement from going musty and keeps mildew off stored boxes. Pairing the furnace or air handler with a humidifier softens the winter dryness. A purifier at the air handler strips dander and stale odors from each room on the ducts, rather than one room at a time.',
+        body: 'Kenton County summers arrive soggy with Ohio Valley humidity, and the heat that follows in winter wrings the air dry, so the house needs help in both directions. Hooking a dehumidifier into the ductwork stops a basement from going musty and keeps mildew off stored boxes, while pairing the furnace or air handler with a humidifier softens the winter dryness. Clean air is the third piece: a purifier at the air handler strips dander and stale odors from each room on the ducts, rather than one room at a time.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Indoor Air Quality',

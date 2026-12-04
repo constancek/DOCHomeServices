@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Cleves runs on its own village water plant, and the tanks it feeds fail in the usual places: a thermocouple that no longer holds the pilot, a worn gas control, a burned element. Census figures date the median house to 1972, but 26.0% are older than 1940, and those basements hold the harder jobs. Flue pipe joints rust there, and the valve on the cold line can be stuck fast with age. Before any wrench turns, you hear what broke and what the fix costs.',
   emergencyParagraph:
-    'Tank dumping water into a Cleves basement: turn the handle on its cold line, then gas cock or breaker. Gas odor: walk out, switches untouched, and ring the gas company from the yard. CO detector sounding: people out first. Infants, grandparents and anyone sick feel it quickest. Most callers here get a truck the same day, weekends too.',
+    'If the tank is dumping water into your basement in Cleves, turn the handle on its cold line, then shut the gas cock or the breaker. If you smell gas, walk out without touching switches and ring the gas company from the yard. When a CO detector sounds, get people out first, since infants, grandparents and anyone sick feel it quickest. Most callers here get a truck the same day, weekends too.',
   commonIntro:
     'Cleves splits between pre-war basements near Miami Avenue and houses put up since 1980 on the edges of the village. Here’s what we get called for:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of mornings without hot water in Cleves end without us. Three showers in a row will drain most tanks, so wait. The dial on the gas control gets nudged by laundry baskets. Electric tanks go cold when their breaker trips. A gas pilot can blow out; with no gas smell, follow the lighting steps printed on the tank’s sticker, and make sure the gas cock lies in line with the pipe. Phone us for a wet floor, brown or sulfur-smelling hot water, a relief valve that has let go more than once, or a pilot that refuses to stay on. You get the cause and a price first.',
+        body: 'Plenty of mornings without hot water in Cleves end without us, because the cause is often simple. Three showers in a row will drain most tanks, so give it time to recover. The dial on the gas control gets nudged by laundry baskets, and electric tanks go cold when their breaker trips. A gas pilot can blow out too; with no gas smell, follow the lighting steps printed on the tank’s sticker, and make sure the gas cock lies in line with the pipe. Phone us for a wet floor, brown or sulfur-smelling hot water, a relief valve that has let go more than once, or a pilot that refuses to stay on. You get the cause and a price first.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Cleves?',
-        body: 'Ignore the age of the house and read the sticker on the tank, which gives its install date. Some houses in Cleves older than 1940 have heaters only a few winters old. Swappable parts include the thermocouple, gas control, elements, thermostats, relief valve, anode rod and dip tube. A tank seeping through its own steel is finished, since nobody can patch it. We quote both routes and you pick. After floodwater along Route 50, leave a soaked heater off until it’s inspected. Permits, where needed, are ours to pull.',
+        body: 'Ignore the age of the house and read the sticker on the tank, which gives its install date, because some houses in Cleves older than 1940 have heaters only a few winters old. On a tank with life left, swappable parts include the thermocouple, gas control, elements, thermostats, relief valve, anode rod and dip tube. A tank seeping through its own steel is finished, since nobody can patch it. When it could go either way, we quote both routes and you pick. After floodwater along Route 50, leave a soaked heater off until it’s inspected. Permits, where needed, are ours to pull.',
       },
     ],
     whyTitle: 'Why Cleves Homeowners Call Us for Water Heater Repair',

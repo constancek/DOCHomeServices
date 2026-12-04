@@ -8,7 +8,7 @@ export const walnutHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Walnut Hills. Can I get a charger put in?',
-      a: 'Not until your landlord says yes in writing, and then the landlord or building manager is who books us. Put the request in writing, mentioning where you park. Shared lots and garages are entirely the owner’s call. We wire chargers and stay out of leases, so the quote goes to the owner.',
+      a: 'Not until your landlord says yes in writing. Put the request to them in writing, mentioning where you park, and once they agree, the landlord or building manager is who books us. Shared lots and garages are entirely the owner’s call. We wire chargers and stay out of leases, so the quote goes to the owner.',
     },
     {
       q: 'Does an old house in Walnut Hills have room for a Level 2 charger?',
@@ -39,7 +39,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Walnut Hills',
-        body: 'People expect bad news in a building this old, and sometimes they’re wrong; adding up the load is how we find out. Headroom earns the charger a separate line, typically on a 40 to 60 amp breaker depending on the unit. No headroom, and the owner compares a device that holds charging back while the building is busy against more service capacity. City electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we arrange it.',
+        body: 'People expect bad news in a building this old, and sometimes they’re wrong, so we add up the load before saying anything. If there is headroom, the charger gets a separate line, typically on a 40 to 60 amp breaker depending on the unit. If there isn’t, the owner compares two routes: a device that holds charging back while the building is busy, or more service capacity. City electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we arrange it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Walnut Hills Choose Us for EV Charger Installation',

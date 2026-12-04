@@ -31,7 +31,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Villa Hills',
-        body: 'Finished basements in Villa Hills tend to wear three hats as family room, office and storage, so we light them in layers rather than with one row of fixtures. Recessed lights spread general light over the seating area. A dimmable accent run sits behind the television or over the bar, and a task light hangs above the desk or the hobby table. LED tape along bookshelves reaches the corners, and the furnace and storage side keeps simple fixtures on a separate switch. Lifting tiles is faster than cutting drywall, and a typical relight here is finished within a day.',
+        body: 'Finished basements in Villa Hills tend to wear three hats as family room, office and storage, so we light them in layers rather than with one row of fixtures. Recessed lights spread general light over the seating area. A dimmable accent run sits behind the television or over the bar, and a task light hangs above the desk or the hobby table. LED tape along bookshelves reaches the corners, and the furnace and storage side keeps simple fixtures on a separate switch. How long all that takes depends on the ceiling, since lifting tiles is faster than cutting drywall, and a typical relight here is finished within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Villa Hills',

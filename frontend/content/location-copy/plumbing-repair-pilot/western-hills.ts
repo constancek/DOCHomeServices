@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Western Hills is a west side name rather than a city, stretching over parts of Cincinnati, Cheviot and Green Township, and its plumbing is largely mid-century. Census figures for the two ZIP codes that cover it put the median house at 1958 and 1962, and the 1950s added more homes than any other decade. So we meet a lot of original shower valves, tub spouts and toilets, and water pressure that has slipped over the years. We figure out what failed, then give you a fixed price.',
   emergencyParagraph:
-    'Once a toilet overflows or an upstairs supply line gives way, water reaches the ceiling below and spreads further every hour. Close the main and guide older relatives away from wet tile. After the first freeze, usually close to October 25, pipes in outside walls can freeze. We get to most of these the same day, weekends too.',
+    'Once a toilet overflows or an upstairs supply line gives way, water reaches the ceiling below and spreads further every hour, so close the main and guide older relatives away from wet tile. Cold weather adds its own risk: after the first freeze, usually close to October 25, pipes in outside walls can freeze. We get to most of these the same day, weekends too.',
   commonIntro:
     'Throughout the mid-century houses of Western Hills, these symptoms come up again and again.',
   localFaqs: [
@@ -37,16 +37,16 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Western Hills',
-        body: 'Low flow at one faucet usually means grit in the aerator, so rinse that first. Low flow at every tap suggests the supply line into the house is failing, and we test it. A trap clog clears fast, but a drain that keeps backing up has a deeper blockage. We fix whichever it is, balance pressure between floors and offer preventive checkups, so the repair lasts.',
+        body: 'Low flow at one faucet usually means grit in the aerator, so rinse that first. Low flow at every tap suggests the supply line into the house is failing, and we test it to be sure. Drains can be sorted in a similar way, because a trap clog clears fast, but a drain that keeps backing up has a deeper blockage. Whichever it is, we fix it, balance pressure between floors and offer preventive checkups so the repair lasts.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who ask why a valve or fixture wore out, put the answer in plain words, and agree a price with you before they start. Most repairs take one trip, usually on the day you call.',
+      'Our licensed plumbers ask why a valve or fixture wore out, put the answer in plain words, and agree a price with you before they start. Most repairs take one trip, usually on the day you call.',
     sharedFaqs: [
       {
         q: 'What does a plumbing repair visit cover in Western Hills?',
-        a: 'Toilets and sinks, shower and tub fixtures, pressure trouble, slow or clogged drains, and connecting dishwashers and washing machines. In the mid-century houses here, much of it means replacing original valves and faucets that have stopped sealing after sixty-odd years of use.',
+        a: 'It covers toilets and sinks, shower and tub fixtures, pressure trouble, slow or clogged drains, and connecting dishwashers and washing machines. In the mid-century houses here, much of it means replacing original valves and faucets that have stopped sealing after sixty-odd years of use.',
       },
       {
         q: 'How do you set prices for plumbing repair in Western Hills?',

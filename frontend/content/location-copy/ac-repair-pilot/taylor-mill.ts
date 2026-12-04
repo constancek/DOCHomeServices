@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Most Taylor Mill AC calls come from owners of detached houses, and the first thing we sort out is what kind of system you have. Census figures put 41.5% of homes on gas heat and 40.5% on electricity, so a condenser beside a gas furnace is about as common here as a heat pump that also carries your winter heat. The typical house went up in 1975, so the cooling equipment has usually been replaced at least once. We find the fault and price it before any work starts.',
+    'Most of our AC calls in Taylor Mill come from owners of detached houses, and the first thing we sort out is what kind of system you have. Census figures put 41.5% of homes on gas heat and 40.5% on electricity, so a condenser beside a gas furnace is about as common here as a heat pump that also carries your winter heat. The typical house went up in 1975, so the cooling equipment has usually been replaced at least once. We find the fault and price it before any work starts.',
   emergencyParagraph:
-    'Upstairs bedrooms in a shut Taylor Mill house heat fastest, so look in on older relatives and anybody with heart or breathing trouble when the cooling quits. The National Weather Service logs about 21 days each year of 90 or more in the Cincinnati area. Same-day repair is the norm on most central air and heat pump calls, weekends included.',
+    'When the cooling quits, upstairs bedrooms in a shut Taylor Mill house heat fastest, so look in on older relatives and anybody with heart or breathing trouble. Those hot spells come around often, since the National Weather Service logs about 21 days each year of 90 or more in the Cincinnati area. Same-day repair is the norm on most central air and heat pump calls, weekends included.',
   commonIntro:
     'Taylor Mill is mostly owner-occupied houses from the postwar years and the 1980s and 1990s, heated by gas or electricity in close to equal measure. What we fix most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three things cost nothing to try in a Taylor Mill house. Swap in a new filter. Lower the cooling setpoint until it sits a few degrees beneath what the room reads now. Then find the AC breaker in the panel and reset it once. Heat pump owners can also confirm nobody switched it to emergency heat. Cold air inside five minutes means no appointment. Our turn comes when the condenser hums yet its blade never spins, or the breaker refuses to hold. We check both units, show you what failed, and work only after you okay the price. Before leaving, we compare supply and return air with you.',
+        body: 'Three things cost nothing to try in a house in Taylor Mill. Swap in a new filter, lower the cooling setpoint until it sits a few degrees beneath what the room reads now, then find the AC breaker in the panel and reset it once. Heat pump owners can also confirm nobody switched it to emergency heat. If cold air comes within five minutes, no appointment is needed. Our turn comes when the condenser hums yet its blade never spins, or the breaker refuses to hold. We check both units, show you what failed and work only after you okay the price, and before leaving, we compare supply and return air with you.',
       },
       {
         title: 'Repair or Replace Your AC in Taylor Mill?',
-        body: 'Find the manufacture date on the condenser’s plate; the house’s age is a poor guide. A 1950s Taylor Mill house has almost surely replaced its air conditioner, while a 1990s one could still run its first. Young equipment with one bad part earns a repair. Aging equipment whose compressor has seized, or whose coil keeps bleeding refrigerant, rarely does, and a heat pump also carries your winter heat, so weigh that before patching. For a replacement, Planning and Development Services of Kenton County (PDS) issues the Kentucky permit, and we pull it. A summer electric bill climbing while your routine hasn’t changed often means a leak.',
+        body: 'Find the manufacture date on the condenser’s plate, because the house’s age is a poor guide: a 1950s house in Taylor Mill has almost surely replaced its air conditioner, while a 1990s one could still run its first. Young equipment with one bad part earns a repair. Aging equipment whose compressor has seized, or whose coil keeps bleeding refrigerant, rarely does, and since a heat pump also carries your winter heat, weigh that before patching. A summer electric bill climbing while your routine hasn’t changed often means a leak. For a replacement, Planning and Development Services of Kenton County (PDS) issues the Kentucky permit, and we pull it.',
       },
     ],
     whyTitle: 'Why Taylor Mill Homeowners Call Us',
@@ -46,11 +46,11 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the AC in my Taylor Mill house?',
-        a: 'Go by the equipment’s age and condition. One failed part on a healthy system is a repair. A worn compressor, a coil that keeps leaking, or a heat pump needing work every season points to replacement. A Taylor Mill house built in the 1980s or 1990s may still run its first condenser, so read the date on its label.',
+        a: 'Go by the equipment’s age and condition. One failed part on a healthy system is a repair, while a worn compressor, a coil that keeps leaking or a heat pump needing work every season points to replacement. A house in Taylor Mill built in the 1980s or 1990s may still run its first condenser, so read the date on its label before deciding.',
       },
       {
         q: 'Why is my Taylor Mill AC blowing warm air?',
-        a: 'Start inside: the thermostat should read cool, the filter should be clean, and the breaker should be on. Then step outside. A motionless condenser fan suggests a dead motor or capacitor. A fan turning while the vents blow warm usually means refrigerant is short. In Taylor Mill houses on electric heat, a heat pump left heating can also cause it.',
+        a: 'Start inside: the thermostat should read cool, the filter should be clean and the breaker should be on. If all three check out, step outside and look at the condenser. A motionless fan there suggests a dead motor or capacitor, while a fan turning as the vents blow warm usually means refrigerant is short. In houses in Taylor Mill that run on electric heat, a heat pump left heating can also cause it.',
       },
     ],
   },

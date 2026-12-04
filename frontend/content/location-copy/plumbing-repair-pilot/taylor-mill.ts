@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'In Taylor Mill, plumbing repair splits between two generations of house. Census figures show about three homes in ten went up in the twenty years after 1940, and about four in ten during the twenty years after 1980. The older group carries dated fixtures and stops that seize, while the younger group is now wearing through its builder toilets, shower cartridges and laundry valves. Roughly eight homes in ten stand detached. We diagnose the failure and settle on a single price with you before work starts.',
+    'In Taylor Mill, plumbing repair splits between two generations of house. Census figures show about three homes in ten went up in the twenty years after 1940, and about four in ten during the twenty years after 1980. The older group carries dated fixtures and stops that seize, while the younger group is now wearing through its builder toilets, shower cartridges and laundry valves. Roughly eight homes in ten stand detached, so the repair usually serves one household, and we diagnose the failure and settle on a single price with you before work starts.',
   emergencyParagraph:
-    'A cracked toilet tank or a broken supply tube can flood through to the ceiling below, and each hour widens the stain. Wet tile is a hazard for older relatives, so close the main. Lines in outside walls can freeze after October 25, the National Weather Service’s normal first freeze. Our crews reach most homes that day, weekends included.',
+    'A cracked toilet tank or a broken supply tube can flood through to the ceiling below, and each hour widens the stain, so close the main right away; wet tile is also a hazard for older relatives. The risk grows once the weather turns, since lines in outside walls can freeze after October 25, the National Weather Service’s normal first freeze. Our crews reach most homes that day, weekends included.',
   commonIntro:
     'Taylor Mill has postwar houses and newer ones from the 1980s and 1990s, and these warnings turn up in both.',
   localFaqs: [
@@ -33,20 +33,20 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Taylor Mill',
-        body: 'Leaks in a detached house around Taylor Mill can go unseen for a long while. A toilet flange, a tub drain or a supply tube behind drywall drips into the framing, and the first hint is a ceiling stain or a floor that flexes underfoot. A leak like that can waste tens of thousands of gallons. We track down the source in the wall or ceiling with detection tools, open just that spot, repair the fixture or line and check it under use. An early find keeps mold out of the house.',
+        body: 'Leaks in a detached house around Taylor Mill can go unseen for a long while. A toilet flange, a tub drain or a supply tube behind drywall drips into the framing, and the first hint is a ceiling stain or a floor that flexes underfoot. By then a leak like that can have wasted tens of thousands of gallons, and the sooner it’s found, the better the chance of keeping mold out of the house. We track down the source in the wall or ceiling with detection tools, open just that spot, repair the fixture or line and check it under use.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Taylor Mill',
-        body: 'A lone faucet that runs weak generally has a clogged aerator, which a quick rinse clears. Every faucet running weak points at the line feeding the house, which we test. A drain that keeps plugging may have a trap that traps debris or a fault further along. We work out which, balance pressure where showers lurch between hot and cold, and offer check-up visits, so a fix stays fixed.',
+        body: 'A lone faucet that runs weak generally has a clogged aerator, which a quick rinse clears. When every faucet runs weak, the problem sits in the line feeding the house, and we test that. A drain that keeps plugging may have a trap that catches debris or a fault further along, and we work out which before clearing it. Where showers lurch between hot and cold, we balance the pressure, and our check-up visits help a fix stay fixed.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who find out why a fixture failed before fixing it, explain it in everyday words and settle the price first. Most homeowners in Taylor Mill have the repair finished that day.',
+      'Our licensed plumbers find out why a fixture failed before fixing it, explain it in everyday words and settle the price first, and most homeowners in Taylor Mill have the repair finished that day.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair include for a house in Taylor Mill?',
-        a: 'Toilets that run, basins and faucets that leak, tub and shower trim, weak or wavering pressure, sluggish drains and appliance connections. Tracking hidden leaks belongs here too. Burst lines, sewer laterals and repiping are separate services, and we can price them if the trouble runs deeper.',
+        a: 'It covers toilets that run, basins and faucets that leak, tub and shower trim, weak or wavering pressure, sluggish drains and appliance connections, along with tracking down hidden leaks. Burst lines, sewer laterals and repiping are separate services, and if the trouble turns out to run deeper than a fixture, we can price those for you too.',
       },
       {
         q: 'How do you work out the cost of a plumbing repair in Taylor Mill?',

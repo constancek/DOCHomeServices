@@ -31,11 +31,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Lincoln Heights',
-        body: 'Even a single-level roof puts somebody on a frosty ladder, and our installers volunteer so nobody in the household does. We visit to see the house and rough out a layout, the owner signs off on the scheme and its quote, and the hanging follows, a single day at most homes. Every fastener is pressed firm to hang on through sleet and wind. January lows near 23°F at CVG, per NOAA, glaze roofs and gutters with ice, and our November slots go quickly, so arrange it well ahead.',
+        body: 'Even a single-level roof puts somebody on a frosty ladder, and our installers volunteer so nobody in the household does. We visit to see the house and rough out a layout, the owner signs off on the scheme and its quote, and the hanging follows, a single day at most homes. Every fastener is pressed firm to hang on through sleet and wind, since January lows near 23°F at CVG, per NOAA, glaze roofs and gutters with ice. Our November slots go quickly, so arrange it well ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Lincoln Heights',
-        body: 'Houses built in the 1960s and 1970s seldom have many exterior receptacles, so the draw gets spread over separate circuits and breakers stay on. GFCI guards each outdoor run, and plugs are weather-rated. If everything goes dark, push the GFCI reset button before anything else. A plug that looks melted or feels hot should be pulled right away. Our crew handles repairs mid-season, and removal is reserved at booking.',
+        body: 'Houses built in the 1960s and 1970s seldom have many exterior receptacles, so we spread the draw over separate circuits and the breakers stay on. Each outdoor run sits behind a GFCI, and plugs are weather-rated. That GFCI is also the first thing to check if everything goes dark, so push its reset button before anything else. A plug that looks melted or feels hot should be pulled right away, and our crew handles repairs mid-season, with removal reserved at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro for holiday lights in Lincoln Heights?',
-        a: 'Neither the owner’s family nor the tenant ends up on a ladder in December. Circuits and GFCI coverage are planned within the layout. After New Year the lights come down without anyone organizing it. Landlords also get a single quote and one planning visit.',
+        a: 'Hiring us means neither the owner’s family nor the tenant ends up on a ladder in December. Circuits and GFCI coverage are planned within the layout, and after New Year the lights come down without anyone organizing it. Landlords also get a single quote and one planning visit.',
       },
     ],
   },

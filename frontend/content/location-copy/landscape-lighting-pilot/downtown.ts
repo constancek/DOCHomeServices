@@ -40,7 +40,7 @@ export const downtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Associations in Downtown Cincinnati Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians plan courtyard and entry lighting with your board or manager, seal every connection on direct-burial cable and size the transformer with room to add more. The full price is approved before work.',
+      'Our licensed electricians plan courtyard and entry lighting with your board or manager, seal every connection on direct-burial cable and size the transformer with room to add more later. The full price is approved before work begins.',
     sharedFaqs: [
       {
         q: 'How is courtyard and landscape lighting priced in Downtown Cincinnati?',

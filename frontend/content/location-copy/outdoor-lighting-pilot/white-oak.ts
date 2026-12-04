@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, the typical request concerns the back of a split-level or ranch, where somebody poured a slab or built a deck long after the original contractor screwed one bare bulb beside the kitchen door. Census figures put the median home at 1968, on streets divided between Green and Colerain townships. Out front sits a single stoop fixture, with a driveway running past the side wall into darkness. Roughly three in ten households rent. We pace the lot, probe the circuit and settle a price before any hole appears.',
+    'In White Oak, the typical request concerns the back of a split-level or ranch, where somebody poured a slab or built a deck long after the original contractor screwed one bare bulb beside the kitchen door. Census figures put the median home at 1968, on streets divided between Green and Colerain townships, and roughly three in ten households rent. The front of those houses tends to be just as underlit, with a single stoop fixture and a driveway running past the side wall into darkness. We pace the lot, probe the circuit and settle a price before any hole appears.',
   commonIntro:
     'Houses from the 1950s through the 1970s here got one bulb per door, so complaints from owners repeat themselves.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in White Oak',
-        body: 'Anything bolted to the siding or brick, from the stoop lantern and rear door light to a garage-corner flood or a motion sensor head, draws household current through the same panel as the kitchen. Garden fixtures form a separate system, a buried low-voltage run off a 12-volt transformer serving walk markers, patio step lights and accent heads aimed at a tree or the facade. All of it must carry a wet-location rating, since a hallway fixture rusts quickly exposed to Ohio sleet. LED is our default. If an aging stoop lantern quits, look at the bulb, the wall switch, the breaker and the photocell first.',
+        body: 'Anything bolted to the siding or brick, from the stoop lantern and rear door light to a garage-corner flood or a motion sensor head, draws household current through the same panel as the kitchen. Garden fixtures form a separate system, a buried low-voltage run off a 12-volt transformer serving walk markers, patio step lights and accent heads aimed at a tree or the facade. All of it must carry a wet-location rating, since a hallway fixture rusts quickly exposed to Ohio sleet, and LED is our default for both systems. When an aging stoop lantern quits, the bulb, the wall switch, the breaker and the photocell are the first things to look at.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in White Oak',
-        body: 'On mid-century lots here, the backyard often sees the most family use and gets the poorest light. Patio and deck fixtures sit low so nobody squints at dinner, the steps down from the kitchen door get their own glow, and a few markers lead out toward the shed. Out front, the stoop and the walk take priority, then a gentle wash across the facade for curb appeal. Brightening the side door and shadowy corners improves visibility and helps deter unwanted activity. Aiming gets finalized on a second look after sunset. Most jobs here finish within one day.',
+        body: 'On mid-century lots here, the backyard often sees the most family use and gets the poorest light. Patio and deck fixtures sit low so nobody squints at dinner, the steps down from the kitchen door get their own glow, and a few markers lead out toward the shed. Out front, the stoop and the walk take priority, then a gentle wash across the facade for curb appeal. Brightening the side door and shadowy corners improves visibility and helps deter unwanted activity. Most jobs here finish within one day, and the aiming gets finalized on a second look after sunset, when you can see where the light really falls.',
       },
       {
         title: 'Outdoor Wiring and Circuits in White Oak',
-        body: 'Buried conductors must survive rain, snow and January lows near 23°F, per NOAA normals, then thaw and refreeze. We install outdoor-rated cable in sealed boxes behind GFCI protection, adding a dedicated circuit only if the load warrants it. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where the job requires it. Trenching and indoor switching get priced first.',
+        body: 'Buried conductors must survive rain, snow and January lows near 23°F, per NOAA normals, then thaw and refreeze through the rest of the winter. To stand up to that, we install outdoor-rated cable in sealed boxes behind GFCI protection, adding a dedicated circuit only if the load warrants it. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where the job requires it. The trenching and the indoor switching both get priced before any digging starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Outdoor Lighting',

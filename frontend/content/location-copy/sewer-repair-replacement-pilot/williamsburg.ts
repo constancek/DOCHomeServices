@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg is an old village on the East Fork of the Little Miami, and its sewer trouble usually starts in aging clay or cast-iron laterals. Census figures show nearly three in ten houses here went up before 1940, with the median at 1961. Close to four in ten households rent, so a good share of these calls come from landlords. The village runs its own water and sewer system. Nothing gets dug until you have watched the scope recording and okayed a fixed price on paper.',
+    'Williamsburg is an old village on the East Fork of the Little Miami with its own water and sewer system, and the sewer trouble we see here usually starts in aging clay or cast-iron laterals. Census figures show nearly three in ten houses went up before 1940, with the median at 1961, so plenty of those laterals have been in the ground a long time. Close to four in ten households rent, which means a good share of these calls come from landlords. Nothing gets dug until you have watched the scope recording and okayed a fixed price on paper.',
   emergencyParagraph:
     'If a collapsed lateral floods a basement in Williamsburg with sewage, close that door and keep small kids and anyone with a fragile immune system on the floors above. Skip the shower, the dishwasher and flushing until the pipe is open again. We can typically get a plumber there the same day, weekend calls included.',
   commonIntro:
@@ -41,7 +41,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Williamsburg',
-        body: 'Original laterals under houses in Williamsburg are worth a scope every couple of years, and so is a look before you close on a purchase or when a backup comes back. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, which puts any pre-war pipe nobody has replaced well past due. Periodic cleanouts rinse out grease, soap scum and grit so an old line keeps moving.',
+        body: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, which puts any pre-war lateral in Williamsburg that nobody has replaced well past due. Original laterals are therefore worth a scope every couple of years, and so is a look before you close on a purchase or when a backup comes back. Between scopes, periodic cleanouts rinse out grease, soap scum and grit so an old line keeps moving.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Williamsburg Choose Us for Sewer Repair',
@@ -58,7 +58,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'How do roots get into an old clay sewer line in Williamsburg?',
-        a: 'Through the hubs. Clay was laid in short pieces, and each joint loosens as the decades pass. Fine roots hunting moisture slip in, thicken and eventually crack the clay, sometimes until it collapses. When a lateral needs root cutting over and over, a damaged piece is usually there to mend.',
+        a: 'Through the hubs. Clay was laid in short pieces, and each joint loosens as the decades pass, leaving a gap that fine roots hunting moisture can slip into. Once inside they thicken and eventually crack the clay, sometimes until the pipe collapses. When a lateral needs root cutting over and over, a damaged piece is usually there to mend, and that piece is what keeps letting the roots back in.',
       },
     ],
   },

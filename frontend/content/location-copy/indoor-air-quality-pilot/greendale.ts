@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A household with allergies or asthma, a basement with that wet-concrete smell, or winter air that leaves lips cracked makes a good case for equipment. Pets and dust that is back within the week add to it. A choked filter makes no case; swap it and wait. One stuffy room may only need a portable unit, and a leaking pipe behind the mold gets fixed before we treat the air. Gas smells and carbon monoxide alarms are emergencies, not air quality appointments. Running the bath fan through every shower helps too, and so does keeping rugs off the floor registers.',
+        body: 'A household with allergies or asthma, a basement with that wet-concrete smell, or winter air that leaves lips cracked makes a good case for equipment. Pets and dust that is back within the week add to it. A choked filter makes no case; swap it and wait. One stuffy room may only need a portable unit, and a leaking pipe behind the mold gets fixed before we treat the air. Gas smells and carbon monoxide alarms are emergencies, not air quality appointments. Whatever equipment you end up with, running the bath fan through every shower helps, and so does keeping rugs off the floor registers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Greendale',
@@ -48,7 +48,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'What tells you the air inside a house needs attention?',
-        a: 'Allergies that act up mostly indoors, a stale or musty smell, dust that is back days after you clean, water beading on the inside of windows and staticky air through the heating season. A basement smell that reaches the bedrooms is a strong hint.',
+        a: 'The common signs are allergies that act up mostly indoors, a stale or musty smell, dust that is back days after you clean, water beading on the inside of windows and staticky air through the heating season. A basement smell that reaches the bedrooms is a strong hint, because it shows that air is traveling through the house.',
       },
       {
         q: 'When should I replace the filter on my furnace?',

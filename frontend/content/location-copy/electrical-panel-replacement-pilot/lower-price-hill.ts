@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'In Lower Price Hill, the person ordering a panel is usually an owner, not the occupant. Census figures show about four in five homes are rented and nearly two in three were built in 1939 or earlier, many as doubles and three- or four-unit buildings. Expect fuses and cramped early panels. Close to half of homes heat with electricity, which works those panels hard. We open each one, test the meter bases, and say so when a single breaker is the culprit. Prices are fixed before anything is disconnected.',
+    'In Lower Price Hill, the person ordering a panel is usually an owner, not the occupant. Census figures show about four in five homes are rented and nearly two in three were built in 1939 or earlier, many as doubles and three- or four-unit buildings, so expect fuses and cramped early panels. Close to half of homes heat with electricity, which works those panels hard. We open each one and test the meter bases, and we say so when a single breaker is the culprit. Prices are fixed before anything is disconnected.',
   emergencyParagraph:
     'A tenant who smells burning at the panel, feels heat, sees scorch marks or sparks, or has a breaker that pops back off should tell the owner and call us; on most calls someone arrives that day, weekends included. Touch that breaker only when standing dry, away from anything hot. With smoke or fire, clear the building and call 911.',
   commonIntro:
@@ -37,7 +37,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Lower Price Hill',
-        body: 'Each unit’s panel is sized to what that apartment pulls now, electric heat counted, and to anything the owner plans to add, never to the box coming out. Tired meter bases or a worn service line change the scope; we price that part on its own line. Duke Energy Ohio cuts and restores the power. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we schedule that.',
+        body: 'Each unit’s panel is sized to what that apartment pulls now, electric heat counted, and to anything the owner plans to add, never to the box coming out. If the meter bases are tired or the service line is worn, the scope grows, and we price that part on its own line so the owner sees it separately. Duke Energy Ohio cuts and restores the power around the swap. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we schedule that inspection.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for Electrical Panel Replacement',

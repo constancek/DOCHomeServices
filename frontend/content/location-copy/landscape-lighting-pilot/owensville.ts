@@ -31,7 +31,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Owensville',
-        body: 'An open lot in Owensville has room to spread fixtures out. Markers line the driveway and the walk, a pair of spots or a small flood brightens the front of the house, flush well lights sit in the turf beneath the big tree so the mower rolls over them, and a step light handles the porch. Everything we fit is LED, so voltage loss down a long run never starves the far end. Switching can be a photocell, a timer, smart home control, motion at the drive or zones for front and back. When a section dies, hunt for a mower nick in the cable or a tripped GFCI.',
+        body: 'An open lot in Owensville has room to spread fixtures out. Markers line the driveway and the walk, a pair of spots or a small flood brightens the front of the house, flush well lights sit in the turf beneath the big tree so the mower rolls over them, and a step light handles the porch. Everything we fit is LED, so voltage loss down a long run never starves the far end. Switching can be a photocell, a timer, smart home control, motion at the drive or zones for front and back. If one section ever goes dark, the usual culprits are a mower nick in the cable or a tripped GFCI, so check those first.',
       },
       {
         title: 'Landscape Lighting Design in Owensville',
@@ -39,7 +39,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Owensville',
-        body: 'In Owensville, a 12-volt transformer runs almost every system we build, because it costs pennies to operate and handles the long runs a wide lot needs. Line-voltage means full household voltage and licensed work. Our cable is direct-burial and matched to the distance, and every joint is sealed, since twist-ons buried in damp ground corrode. The transformer gets headroom and a GFCI outlet, hung high enough to stay above drifted snow.',
+        body: 'In Owensville, a 12-volt transformer runs almost every system we build, because it costs pennies to operate and handles the long runs a wide lot needs, while line-voltage lighting means full household voltage and licensed work. On our low-voltage systems, the cable is direct-burial and matched to the distance, and every joint is sealed, since twist-ons buried in damp ground corrode. The transformer gets headroom and a GFCI outlet, hung high enough to stay above drifted snow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Landscape Lighting',

@@ -31,7 +31,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Ask for a tune-up when the AC has no paper trail, the house has just changed hands, water has appeared by the indoor unit, a new noise has started, or the upper rooms of an old house have fallen behind the rest. Landlords can group several units on one visit. Leave it a year if the system was serviced last season and cools normally. An AC that stopped cooling or iced over needs AC Repair, and one we have already said is done points to AC Installation & Replacement. Window units are fine on their own. Between visits, swap out a dirty filter and keep leaves off the condenser.',
+        body: 'Ask for a tune-up when the AC has no paper trail, the house has just changed hands, water has appeared by the indoor unit, a new noise has started, or the upper rooms of an old house have fallen behind the rest. Landlords can group several units on one visit. If the system was serviced last season and cools normally, leave it a year. A tune-up also isn’t the right visit for every problem: an AC that stopped cooling or iced over needs AC Repair, and one we have already said is done points to AC Installation & Replacement. Window units are fine on their own. Between visits, swap out a dirty filter and keep leaves off the condenser.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Dayton',

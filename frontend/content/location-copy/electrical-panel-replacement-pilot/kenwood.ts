@@ -29,7 +29,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Kenwood',
-        body: 'Most houses in Kenwood were built for a lighter electrical load than they carry now. A new panel lets you add cooling, an electric range, a heat pump or a car charger without trips when two run at once. If a fuse box is still around, breakers replace it. Each circuit is labeled, which helps in a condo where the panel hides in a hall closet and nobody remembers what goes where. Buyers and their home inspectors open the panel on nearly every sale, and a current one with a clean directory raises fewer questions. It also heads off service calls later.',
+        body: 'Most houses in Kenwood were built for a lighter electrical load than they carry now. A new panel lets you add cooling, an electric range, a heat pump or a car charger without trips when two run at once, and if a fuse box is still around, breakers replace it in the same job. Each circuit is labeled as we go, which helps in a condo where the panel hides in a hall closet and nobody remembers what goes where. That clean directory pays off again at sale time, because buyers and their home inspectors open the panel on nearly every sale, and a current one raises fewer questions. A labeled, up-to-date panel also heads off service calls later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Kenwood',
@@ -46,7 +46,7 @@ export const kenwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new panel in Kenwood?',
-        a: 'Four things set it. They are the panel, how much service the house needs, any meter base replacement and the permit. We see all of that during the check and quote one flat rate for you to approve. A condo panel in a tight closet takes extra care, and that’s built in.',
+        a: 'The price rests on four things, which are the panel, how much service the house needs, any meter base replacement and the permit. We see all of that during the check and quote one flat rate for you to approve. A condo panel in a tight closet takes extra care, and that care is built into the same rate.',
       },
       {
         q: 'How do I know my panel in Kenwood needs replacing?',

@@ -27,11 +27,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Alexandria',
-        body: 'On a subdivision house with several gables, the roofline carries the show. We trace every peak plus the eaves beneath it, frame the front windows if they suit, and wrap the saplings and shrubs planted along the foundation. Lit garland and a wreath at the entry tie the facade together, and edging the driveway guides guests up from the street. Choose warm white or a multi-color mix, and tell us what deserves the spotlight. On a broad facade, crooked runs and uneven gaps show from the cul-de-sac, so our lines stay true. Commercial-grade sets hold their color long after bargain strands go pale.',
+        body: 'On a subdivision house with several gables, the roofline carries the show. We trace every peak plus the eaves beneath it, frame the front windows if they suit, and wrap the saplings and shrubs planted along the foundation. Lit garland and a wreath at the entry tie the facade together, and edging the driveway guides guests up from the street. You choose warm white or a multi-color mix and tell us what deserves the spotlight. On a broad facade, crooked runs and uneven gaps show from the cul-de-sac, so we keep our lines true, and we hang commercial-grade sets because they hold their color long after bargain strands go pale.',
       },
       {
         title: 'Safe Holiday Light Installation in Alexandria',
-        body: 'Tall facades over sloping lawns are exactly the climbing a family ought to hand off. It begins with a visit to the house, then a drawn plan and a price, then installation once you say yes. Each clip and fastener is anchored to ride out ice and winter wind. Straight runs and even spacing are the standard on every gable. NOAA counts roughly 100 nights a year at or below freezing at the Boone County airport, and icy shingles end safe roof work, so reserve a slot in early fall. November fills fast.',
+        body: 'Tall facades over sloping lawns are exactly the climbing a family ought to hand off. The job begins with a visit to the house, then a drawn plan and a price, then installation once you say yes. Each clip and fastener is anchored to ride out ice and winter wind, and every gable gets straight runs and even spacing. With NOAA counting roughly 100 nights a year at or below freezing at the Boone County airport, and icy shingles ending safe roof work, the time to reserve a slot is early fall, since November fills fast.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Alexandria',
@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'When should I reserve holiday lights in Alexandria, and how long is the visit?',
-        a: 'A single day handles most homes. Reserve during early fall, because November slots disappear and frozen shingles stop safe work for the year. We pencil in removal during that same call, so January needs no thought from you.',
+        a: 'Reserve during early fall, because November slots disappear and frozen shingles stop safe work for the year. The visit itself is short, since a single day handles most homes, and we pencil in removal during that same call so January needs no thought from you.',
       },
       {
         q: 'What does hiring a pro for holiday lighting get me in Alexandria?',

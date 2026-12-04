@@ -4,7 +4,7 @@ export const southFairmount: LocationServiceCopy = {
   localParagraph:
     'Duke Energy Ohio won’t restore a cut service in South Fairmount until a licensed electrician has fixed what the homeowner owns and an inspector, in most cases, has approved the job. On these streets the trouble is often a meter socket that has cooked itself. The typical house here dates from 1938 by Census figures, and nearly three in four from 1939 or earlier, so sockets have carried load for generations and the ground behind them seldom meets present rules. You okay a written price after diagnosis.',
   emergencyParagraph:
-    'No current means the furnace or AC sits idle and nothing empties the sump pit, which makes each day dearer. Children and pets should stay back from a meter box sagging off the brick. Downed wires go to 911 and the utility before anyone else. On most calls we reach homes in South Fairmount that day, Saturday or Sunday included.',
+    'No current means the furnace or AC sits idle and nothing empties the sump pit, so each day without power costs more. Children and pets should stay back from a meter box sagging off the brick, and downed wires go to 911 and the utility before anyone else. On most calls we reach homes in South Fairmount that day, Saturday or Sunday included.',
   commonIntro:
     'Brick houses and two-families in South Fairmount tend to go dark for one of four reasons:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in South Fairmount',
-        body: 'An old house or two-family in South Fairmount that has stood unlit for a long spell needs more caution than one switched off last week, since equipment this age can trail current code badly. A quick look clears some. Other times the panel is finished, and you’ll know which once we’ve seen it. Labour, permit and inspection are one bill whether we restore the old setup or fit a right-sized modern service, so both prices are on paper.',
+        body: 'An old house or two-family in South Fairmount that has stood unlit for a long spell needs more caution than one switched off last week, since equipment this age can trail current code badly. Sometimes a quick look clears it; other times the panel is finished, and you’ll know which once we’ve seen it. Either way, labor, permit and inspection come as one bill, whether we restore the old setup or fit a right-sized modern service, so both prices are on paper.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Disconnection Repair',

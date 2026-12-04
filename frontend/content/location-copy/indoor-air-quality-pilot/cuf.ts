@@ -8,7 +8,7 @@ export const cuf: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'There’s mold on my bathroom ceiling in a rental in CUF. What do I do?',
-      a: 'Put it in writing to your landlord, with photos and the date you first saw it. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping the premises fit and habitable, and damp falls under that. We fix air, not leases. Growth on the ceiling may also need Mold Prevention & Remediation.',
+      a: 'Put it in writing to your landlord, with photos and the date you first saw it, so there’s a record of when the problem started. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping the premises fit and habitable, and damp falls under that. We fix air, not leases, so the landlord is the one to book us. Growth on the ceiling may also need Mold Prevention & Remediation alongside any work on the air.',
     },
     {
       q: 'Can one visit cover every flat in a converted house in CUF?',
@@ -35,12 +35,12 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in CUF',
-        body: 'Around Cincinnati, July air is heavy and heated February air is dry, and these old flats feel both. A dehumidifier mounted on the heating and cooling keeps a damp cellar in check, which helps stop mold and mildew before they start. A humidifier on the furnace eases the dry months. A purifier or media filter at the air handler cleans the air in every flat it serves and knocks down airborne bacteria.',
+        body: 'Around Cincinnati, July air is heavy and heated February air is dry, and these old flats feel both. For the muggy months, a dehumidifier mounted on the heating and cooling keeps a damp cellar in check, which helps stop mold and mildew before they start, while a humidifier on the furnace eases the dry months. Year round, a purifier or media filter at the air handler cleans the air in every flat it serves and knocks down airborne bacteria.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Owners and managers of converted houses and 1970s apartment blocks make up most of our air quality jobs in CUF. Our technicians are licensed, insured, background-checked and drug-tested, and every priced item needs a yes.',
+      'Owners and managers of converted houses and 1970s apartment blocks make up most of our air quality jobs in CUF. The technicians who walk into those buildings are licensed, insured, background-checked and drug-tested, and every priced item needs a yes before work starts.',
     sharedFaqs: [
       {
         q: 'How do you price air quality work for a rental owner in CUF?',

@@ -4,7 +4,7 @@ export const beckettRidge: LocationServiceCopy = {
   localParagraph:
     'Beckett Ridge was begun in the 1970s, but Census figures show most homes here went up in the 1980s and 90s, so many systems are on a second condenser and a few still run the first. Nearly half the homes heat with electricity, which here usually means a heat pump doing double duty. About one unit in four is a townhome or condo, with condensers packed close and air handlers tucked in closets or attics. We find the fault and give you the price before we touch anything.',
   emergencyParagraph:
-    'When the AC fails on a hot afternoon, the people most at risk in Beckett Ridge are older residents and anyone sleeping in an upstairs townhome bedroom. The National Weather Service counts about 21 days a year at 90 degrees or more around here. We repair heat pumps and central air the same day on most calls, weekends included.',
+    'When the AC fails on a hot afternoon, the people most at risk in Beckett Ridge are older residents and anyone sleeping in an upstairs townhome bedroom. Those afternoons are no rarity either, since the National Weather Service counts about 21 days a year at 90 degrees or more around here. We repair heat pumps and central air the same day on most calls, weekends included.',
   commonIntro:
     'Beckett Ridge homes are mostly 1980s and 90s builds, many with heat pumps. These are the problems we fix most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Beckett Ridge?',
-        body: 'Decide by the equipment’s age. A Beckett Ridge house from 1988 may be on its second outdoor unit, and a recent one with a single bad part is an easy repair. An original heat pump with a failed compressor is a different story, because it has run through decades of summers and winters. Replacing it means a zoning certificate and a county permit, and we take care of both. Watch your Duke Energy Ohio bill too. A heat pump short on refrigerant runs longer and leans on its electric backup heat, so a bill that rises while the weather holds steady is worth a call.',
+        body: 'Decide by the equipment’s age. A Beckett Ridge house from 1988 may already be on its second outdoor unit, and if that unit is fairly recent with a single bad part, it is an easy repair. An original heat pump with a failed compressor is a different story, because it has run through decades of summers and winters, and that is where the repair or replace question gets serious. Replacing it means a zoning certificate and a county permit, and we take care of both. While you weigh it, watch your Duke Energy Ohio bill. A heat pump short on refrigerant runs longer and leans on its electric backup heat, so a bill that rises while the weather holds steady is a sign the system is struggling and worth a call.',
       },
     ],
     whyTitle: 'Why Beckett Ridge Homeowners Call Us',
     whyParagraph:
-      'Most Beckett Ridge homes are owner-occupied houses and townhomes from the 1980s and 90s, and we know their heat pumps and gas systems. Licensed, background-checked technicians price the job before starting, and if it isn’t right, you don’t pay.',
+      'Most homes in Beckett Ridge are owner-occupied houses and townhomes from the 1980s and 90s, and we know their heat pumps and gas systems. Our licensed, background-checked technicians price the job before starting, and if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Beckett Ridge?',
@@ -50,7 +50,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'Why is my AC blowing warm air in Beckett Ridge?',
-        a: 'Set the thermostat to cool and swap out a dirty filter. On a heat pump, a stuck reversing valve can send warm air in summer. A condenser fan that won’t spin often points to the capacitor, and low refrigerant shows up as weak, barely cool air. Those last faults need a technician.',
+        a: 'Rule out the easy causes first by setting the thermostat to cool and swapping out a dirty filter. If the air stays warm, the equipment is the next place to look: on a heat pump, a stuck reversing valve can send warm air in summer, a condenser fan that won’t spin often points to the capacitor, and low refrigerant shows up as weak, barely cool air. Those last faults need a technician.',
       },
     ],
   },

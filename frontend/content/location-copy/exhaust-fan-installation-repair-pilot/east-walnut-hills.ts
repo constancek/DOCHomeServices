@@ -44,7 +44,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Residents in East Walnut Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'In East Walnut Hills, we send a licensed electrician to test the pull and find where the duct stops before forming an opinion. Repairing your fan is weighed first. Replacements go in wired and vented to code, priced up front.',
+      'In East Walnut Hills, we send a licensed electrician to test the pull and find where the duct stops before forming an opinion. Repairing the fan you have is weighed first, and when a replacement makes more sense, it goes in wired and vented to code, priced up front.',
     sharedFaqs: [
       {
         q: 'How is a bathroom fan job priced in East Walnut Hills?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Walnut Hills has some of the oldest housing on the east side, with 48.3% of units dating from 1939 or before, according to Census figures, long before anyone threaded ducts through plaster and lath. Ductless lets a rowhouse or a walk-up flat get cooling without opening those walls. Renters fill 78.6% of homes here, many in big apartment buildings, so the landlord decides. Owners approve one fixed number ahead of the drill, and if ductless won’t serve the building, we say it.',
+    'Walnut Hills has some of the oldest housing on the east side, with 48.3% of units dating from 1939 or before, according to Census figures, long before anyone threaded ducts through plaster and lath. Ductless suits that housing, because it lets a rowhouse or a walk-up flat get cooling without opening those walls. Renters fill 78.6% of homes here, many in big apartment buildings, so the landlord decides. Owners approve one fixed number ahead of the drill, and if ductless won’t serve the building, we say it.',
   commonIntro:
     'Between the rowhouses on Gilbert and the walk-ups near Peebles’ Corner, these are the calls we get in Walnut Hills:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Walnut Hills',
-        body: 'Ductless in Walnut Hills can be financed. Credit answers come back on the spot, and paying ahead of schedule brings no penalty. The fixed price gets the owner’s signature before anyone drills. A landlord doing every flat in one building, or a few units spread across Walnut Hills and the neighborhoods next door, can carry them all on one approval.',
+        body: 'Ductless in Walnut Hills can be financed, with credit answers that come back on the spot and no penalty for paying ahead of schedule. The fixed price gets the owner’s signature before anyone drills, and one signature can cover a whole project, so a landlord doing every flat in one building, or a few units spread across Walnut Hills and the neighborhoods next door, can carry them all on one approval.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Walnut Hills Choose Us for Mini-Split Installation',

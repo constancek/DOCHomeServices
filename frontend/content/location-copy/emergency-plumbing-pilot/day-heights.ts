@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'In a neighborhood made up entirely of detached family houses like Day Heights, an emergency usually means one household, one failed part and water in the wrong room. Census figures date the typical home to 1969, with about three in four built between 1940 and 1979, so original pipe joints, valves and heater hookups are well worn by now. More than eight in ten families own their house. We shut off the supply, find what gave way and name a fixed price before any work starts.',
+    'In a neighborhood made up entirely of detached family houses like Day Heights, an emergency usually means one household, one failed part and water in the wrong room. Census figures date the typical home to 1969, with about three in four built between 1940 and 1979, so original pipe joints, valves and heater hookups are well worn by now. With more than eight in ten families owning their house, the person who calls is usually the one deciding on the repair, so we shut off the supply, find what gave way and name a fixed price before any work starts.',
   emergencyParagraph:
-    'A tank letting go over a finished floor, or sewage pushing into the kids’ bathtub, does more harm each hour. Outside-wall pipe can split below freezing. If you smell gas, leave the house and call the gas utility or 911 once you’re out. Most calls get a plumber to the door that day, weekends too.',
+    'A tank letting go over a finished floor, or sewage pushing into the kids’ bathtub, does more harm each hour it goes on, and once the weather drops below freezing, outside-wall pipe can split as well. If you smell gas, leave the house and call the gas utility or 911 once you’re out. Most calls get a plumber to the door that day, weekends too.',
   commonIntro:
     'Day Heights is all detached houses, most built from the 1940s through the 1970s, and their plumbing emergencies run to a familiar four:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Day Heights',
-        body: 'Houses in Day Heights usually have the main valve on the wall the supply pipe enters, frequently close to the laundry hookups. Crank it shut. Give the sinks, toilets and showers a rest, drag furniture and rugs away from the puddle and keep the kids and the dog well clear of anything that came up a drain. Crack a downstairs faucet so the lines empty. Our dispatcher can coach you through every step.',
+        body: 'Houses in Day Heights usually have the main valve on the wall the supply pipe enters, frequently close to the laundry hookups, so crank it shut there. Then crack a downstairs faucet so the lines empty, and give the sinks, toilets and showers a rest. Drag furniture and rugs away from the puddle and keep the kids and the dog well clear of anything that came up a drain. Our dispatcher can coach you through every step.',
       },
     ],
     whyTitle: 'Why Families in Day Heights Call Us for Emergency Plumbing',

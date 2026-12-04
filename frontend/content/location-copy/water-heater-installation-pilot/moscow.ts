@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'Replacing a water heater in Moscow usually means a basement in an old house. Census figures show most homes here predate 1940, so the tank tends to sit in a low corner, reached by narrow stairs, piped to shutoff valves that may not close anymore. Few homes in the village have natural gas, so the new tank is usually electric, like the old one. If yours only needs a new element or thermostat, we’ll say so and skip the sale. Either way, you approve a flat price first.',
   emergencyParagraph:
-    'Tank leaking: turn the cold-pipe handle above it, then the breaker or gas cock. Gas odor: out the door, lights and pilot left alone, ring the gas company from the street. Carbon monoxide alarm: people out first. Babies, grandparents and the sick suffer most without hot water, so we swap most tanks in Moscow the day you call, weekends too.',
+    'If the tank is leaking, turn the cold-pipe handle above it, then the breaker or gas cock. If you smell gas, go out the door, leave the lights and pilot alone, and ring the gas company from the street. A carbon monoxide alarm means people out first. Babies, grandparents and the sick suffer most without hot water, so we swap most tanks in Moscow the day you call, weekends too.',
   commonIntro:
     'Most replacements in Moscow start with an old basement tank in a house built long before 1940. These are the signs that it’s time:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Moscow',
-        body: 'A new tank gives an old house in Moscow fresh shutoff and relief valves, which matters when the old ones have rusted in a damp basement. New connections replace fittings that may be decades old. Recovery is faster, so the second shower runs warm, and the temperature holds steadier through the day. We size it to the people living there now, not to whoever bought the last one. Lower leak risk counts most in a basement that already fights river water. And after a flood, a new heater means the controls and elements were never under water.',
+        body: 'A new tank gives an old house in Moscow fresh shutoff and relief valves, which matters when the old ones have rusted in a damp basement, and new connections replace fittings that may be decades old. Day to day, recovery is faster, so the second shower runs warm, and the temperature holds steadier. We size it to the people living there now, not to whoever bought the last one. The lower leak risk counts most in a basement that already fights river water, and after a flood, a new heater means the controls and elements were never under water.',
       },
       {
         title: 'Choosing the Right New Water Heater in Moscow',
-        body: 'Forget the sticker on the old tank and tell us who lives in the house, how many bathrooms you have, and when the showers stack up. With natural gas so scarce in the village, most river houses here stay electric; we confirm the circuit can carry the new heater. Where a gas line does exist, we test it and look over the flue. We pull the plumbing permit, walk the new tank down those old stairs, and cart the dead one off. Tankless rarely makes sense in Moscow. And if a part will save yours, we’ll tell you.',
+        body: 'Forget the sticker on the old tank and tell us who lives in the house, how many bathrooms you have, and when the showers stack up. Then there’s the fuel. With natural gas so scarce in the village, most river houses here stay electric, and we confirm the circuit can carry the new heater; where a gas line does exist, we test it and look over the flue. We pull the plumbing permit, walk the new tank down those old stairs, and cart the dead one off. Tankless rarely makes sense in Moscow. And if a part will save yours, we’ll tell you.',
       },
       {
         title: 'Financing a New Water Heater in Moscow',
-        body: 'You can finance the new tank, with an instant credit decision when you’re approved and no prepayment penalties. A flat-rate price gets your okay before any work begins, so a heater that quit on Saturday doesn’t have to wait for payday. Pay it off early whenever you like. We go through the options at the kitchen table, and the decision stays yours.',
+        body: 'You can finance the new tank, with an instant credit decision when you’re approved and no prepayment penalties, so you can pay it off early whenever you like. A flat-rate price gets your okay before any work begins, which means a heater that quit on Saturday doesn’t have to wait for payday. We go through the options at the kitchen table, and the decision stays yours.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in old basements along the river and know what a flood leaves behind. Licensed, insured, background-checked technicians, a flat price approved first, and a family company that has been at it since 1993.',
+      'We work in old basements along the river and know what a flood leaves behind. Our technicians are licensed, insured and background-checked, the flat price is approved before work starts, and the company is a family business that has been at it since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the price of a new water heater in Moscow?',

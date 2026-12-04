@@ -27,11 +27,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Millville',
-        body: 'The heater gets emptied and flushed until what comes out runs clear. Underneath, minerals that water sheds when heated have been piling up, and the flame or elements have been heating through that pile; the popping is the giveaway. Next the anode rod is unscrewed, a deliberately corrodible rod that keeps rust off the tank, and if little remains we quote one. The relief valve gets opened briefly to prove it works and its discharge pipe inspected. Gas units get burner, pilot, flue and fitting checks; electric units have elements and thermostats tested. A tired basement spigot gets checked first. Nothing is fitted without your yes.',
+        body: 'The heater gets emptied and flushed until what comes out runs clear. Underneath, minerals that water sheds when heated have been piling up, and the flame or elements have been heating through that pile, which is what the popping is telling you. Next the anode rod is unscrewed, a deliberately corrodible rod that keeps rust off the tank, and if little remains we quote one. The relief valve gets opened briefly to prove it works, and its discharge pipe is inspected. Gas units get burner, pilot, flue and fitting checks, while electric units have elements and thermostats tested. A tired basement spigot gets checked first, and nothing is fitted without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a visit when the heater still runs but has never been flushed, when the house came to you with no history on it, or when popping has only now appeared. Owning a rental or two in the village is another reason. Don’t bother when the tank body itself drips; the cure is a new heater, not a flush. Hot water stained with rust, or a heater obviously worn out, gets the same advice from us: save the fee toward its replacement. Letting a little water out of the spigot between visits is fine if you’re handy. Annual service is what we normally advise.',
+        body: 'Book a visit when the heater still runs but has never been flushed, when the house came to you with no history on it, or when popping has only now appeared. Owning a rental or two in the village is another good reason to keep a schedule. A flush won’t help every heater, though. Don’t bother when the tank body itself drips; the cure is a new heater, not a flush. Hot water stained with rust, or a heater obviously worn out, gets the same advice from us: save the fee toward its replacement. Between visits, letting a little water out of the spigot is fine if you’re handy, and annual service is what we normally advise.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Millville',
@@ -40,7 +40,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most heaters we see in Millville sit in the basement of a house from the 1950s or earlier. Licensed and insured technicians, background checks on everyone we employ, a flat price agreed first, and weekend visits without overtime charges.',
+      'Most heaters we see in Millville sit in the basement of a house from the 1950s or earlier. Our technicians are licensed and insured, everyone we employ passes a background check, the flat price is agreed first, and weekend visits carry no overtime charges.',
     sharedFaqs: [
       {
         q: 'How much does a heater service cost in Millville?',
@@ -48,7 +48,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater be serviced in Millville?',
-        a: 'Once a year, as a rule. If the tank begins to pop or rumble in between, have it looked at sooner; minerals are settling at the bottom, and a flush clears them before the layer thickens.',
+        a: 'Once a year, as a rule. If the tank begins to pop or rumble in between, have it looked at sooner, because that sound means minerals are settling at the bottom, and a flush clears them before the layer thickens.',
       },
       {
         q: 'Can I empty the heater myself?',

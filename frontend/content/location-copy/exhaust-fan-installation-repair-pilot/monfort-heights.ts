@@ -27,7 +27,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Monfort Heights',
-        body: 'In Monfort Heights, the unit over your tub might date from the 1950s or have gone in with last spring’s remodel, which is why the house’s build year doesn’t steer us. Three questions about the fan do, namely its age, the draw it still manages and the spot where its duct comes out. A sound, outdoor-vented housing with a tired motor, a wobbly connection or a flaky switch earns a repair. An elderly or undersized fan, or one blowing into the attic, gets swapped for a unit sized to the room. Airflow, venting, safety and cost get talked through before you pick.',
+        body: 'In Monfort Heights, the unit over your tub might date from the 1950s or have gone in with last spring’s remodel, which is why the house’s build year doesn’t steer us. What does is the fan itself: its age, the draw it still manages and the spot where its duct comes out. A sound, outdoor-vented housing with a tired motor, a wobbly connection or a flaky switch earns a repair, since the housing and duct are still doing their job. An elderly or undersized fan, or one blowing into the attic, gets swapped for a unit sized to the room. Before you pick either route, we talk through airflow, venting, safety and cost with you.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Monfort Heights',
@@ -35,12 +35,12 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Monfort Heights',
-        body: 'Cooking sends steam, heat and grease into the kitchen, and without a fan that vents outside, it settles on cabinets, counters and the ceiling. In older kitchens in Monfort Heights, the fan may be weak or missing altogether. We fix tired kitchen exhaust fans, install new ones where needed and vent them outdoors. Good ventilation makes cooking more comfortable and keeps the kitchen cleaner.',
+        body: 'Cooking sends steam, heat and grease into the kitchen, and without a fan that vents outside, it settles on cabinets, counters and the ceiling. In older kitchens in Monfort Heights, the fan may be weak or missing altogether, so that film keeps building. We fix tired kitchen exhaust fans, install new ones where needed and vent them outdoors, which pulls the heat out of the room while you cook and leaves far less grease on the cabinets to wipe away.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Exhaust Fans',
     whyParagraph:
-      'You get a licensed electrician who looks at draw and duct before anything else. Your existing fan stays when a repair will do. Any new one is installed to code, with the price agreed ahead of time.',
+      'You get a licensed electrician who looks at draw and duct before anything else, since those show whether the fan or the vent is at fault. Your existing fan stays when a repair will do, and any new one is installed to code, with the price agreed ahead of time.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan repair or installation cost in Monfort Heights?',

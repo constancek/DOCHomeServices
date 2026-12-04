@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'In Covedale, the usual culprit is a long sewer lateral from the postwar building boom with roots growing into it. On the Green Township side, off Cleves Warsaw Pike, Census figures put the median home at 1959, about a third went up during the 1950s, and almost every one is a detached house its owner lives in. Toward Glenway Avenue, inside the city, the houses are older and more often drain through cast iron. You okay one fixed price before our cable goes in.',
+    'In Covedale, the usual culprit is a long sewer lateral from the postwar building boom with roots growing into it. On the Green Township side, off Cleves Warsaw Pike, Census figures put the median home at 1959, about a third went up during the 1950s, and almost every one is a detached house its owner lives in. Toward Glenway Avenue, inside the city, the houses are older and more often drain through cast iron. Whichever side of that line your house sits on, you okay one fixed price before our cable goes in.',
   emergencyParagraph:
     'A root-blocked main in Covedale usually announces itself with sewage welling up at the lowest drain in the basement. Keep everyone out of it, little kids and people with fragile immune systems most of all, and stop water use upstairs, since each flush pushes more into the drywall. We clear most of these the same day, weekend calls too.',
   commonIntro:
@@ -10,11 +10,11 @@ export const covedale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why does the main line in my mid-century house in Covedale keep backing up?',
-      a: 'Laterals from that era run a good distance under lawns where trees have been growing for generations, and the roots push into the joints, then catch paper and grease. A camera confirms it. Jetting cuts the roots out, and a cracked or sunken run gets priced as a separate repair.',
+      a: 'Laterals from that era run a good distance under lawns where trees have been growing for generations, and the roots push into the joints, then catch paper and grease until the line backs up. A camera confirms that is what’s happening. Jetting cuts the roots out, and if the camera also shows a cracked or sunken run, that gets priced as a separate repair.',
     },
     {
       q: 'I rent a house in Covedale. Who books the drain cleaning?',
-      a: 'Whoever owns the house sets up the visit. Email or text them which sink, tub or toilet is backing up, so there’s a record. ORC 5321.04 (A)(4) is the Ohio rule that keeps supplied plumbing fixtures in good and safe working order on the landlord’s side of the ledger. We open pipes and stay out of rental agreements.',
+      a: 'Whoever owns the house sets up the visit, because ORC 5321.04 (A)(4) is the Ohio rule that puts keeping supplied plumbing fixtures in good and safe working order on the landlord’s side of the ledger. Email or text them which sink, tub or toilet is backing up, so there’s a record of when you reported it. We open pipes and stay out of rental agreements.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Covedale',
-        body: 'Kitchen sinks see the heaviest use in most houses in Covedale, and cooking fat, rice and disposal pulp are what jam them. Tubs and lavatories slow as hair tangles with soap film in the trap. A toilet might plug alone, or it might be the first to show a main narrowed by roots. That main crosses the yard carrying every fixture, so when tub, toilet and floor drain lag together, it’s the one to check. A plunger and a cleaned strainer are fair first tries on one drain. We scrape the pipe back to its full bore, which keeps the next blockage at bay longer.',
+        body: 'Kitchen sinks see the heaviest use in most houses in Covedale, and cooking fat, rice and disposal pulp are what jam them. Tubs and lavatories slow as hair tangles with soap film in the trap. A toilet might plug alone, or it might be the first to show a main narrowed by roots. That main crosses the yard carrying every fixture, so when tub, toilet and floor drain lag together, it’s the one to check. On a single slow drain, a plunger and a cleaned strainer are fair first tries. When the job comes to us, we scrape the pipe back to its full bore instead of just opening a gap through the clog, which keeps the next blockage at bay longer.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Covedale',

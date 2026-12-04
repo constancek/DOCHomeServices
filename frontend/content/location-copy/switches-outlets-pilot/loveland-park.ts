@@ -28,15 +28,15 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Loveland Park',
-        body: 'A GFCI works like a set of scales for electricity. One pan holds what leaves the outlet, the other what returns, and if they tip out of balance because some current has found another route, perhaps through a person, the power shuts off fast. Water itself isn’t what tips them; water is only the usual route. Code sets GFCI protection for kitchens, baths, garages, basements and the outside of the house, and many pre-1960 houses in Loveland Park still lack it on the porch and in the basement. A USB outlet is a small comfort at a kitchen desk or nightstand.',
+        body: 'A GFCI works like a set of scales for electricity. One pan holds what leaves the outlet, the other what returns, and if they tip out of balance because some current has found another route, perhaps through a person, the power shuts off fast. Water itself isn’t what tips them; water is only the usual route. Code sets GFCI protection for kitchens, baths, garages, basements and the outside of the house, and many pre-1960 houses in Loveland Park still lack it on the porch and in the basement. Where a kitchen desk or nightstand could use one, a USB outlet can go in on the same trip as a small comfort.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Loveland Park',
-        body: 'Before you ring us about a dead outlet, go looking for its GFCI. In Loveland Park, that may be in the garage, a bathroom, the basement or outside, and a press of its reset button often brings the outlet back. If not, open the breaker panel and look for a breaker off or stuck in the middle. See whether a wall switch controls that outlet. Fixing it one of those ways means you don’t need us. A USB outlet or smart switch is extra convenience, not a repair. Call an electrician for an outlet or switch that’s warm, scorched, buzzing or sparking, or a breaker that won’t stay on.',
+        body: 'Before you ring us about a dead outlet, go looking for its GFCI. In Loveland Park, that may be in the garage, a bathroom, the basement or outside, and a press of its reset button often brings the outlet back. If it doesn’t, open the breaker panel and look for a breaker off or stuck in the middle, and check whether a wall switch controls that outlet. Fixing it one of those ways means you don’t need us. Swapping in a USB outlet or smart switch is extra convenience, not a repair. An outlet or switch that’s warm, scorched, buzzing or sparking, or a breaker that won’t stay on, is another matter, and that’s when to call an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Loveland Park',
-        body: 'Older lot houses in Loveland Park may have a breaker box out of spare spaces or cable too dated for a modern kitchen. We test both before adding outlets. When either is the bottleneck, Electrical Panel Replacement or Home Rewiring gets its own price next to the outlet job so you can weigh it. Devices are installed to code, and the permit and inspection go through the right county office when one is required.',
+        body: 'Older lot houses in Loveland Park may have a breaker box out of spare spaces or cable too dated for a modern kitchen, and either one limits how many outlets can safely go in. We test both before adding any. When one of them turns out to be the bottleneck, Electrical Panel Replacement or Home Rewiring gets its own price next to the outlet job, so you can weigh the two side by side. Whatever you choose, devices are installed to code, and when a permit and inspection are required they go through the right county office.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Switches and Outlets',
@@ -45,11 +45,11 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of outlet and switch work in Loveland Park?',
-        a: 'Testing comes first, and then you’re given a flat price to accept or decline before any wall gets opened. Device count, GFCI or USB choices, and any wiring or panel work raise or lower it. The job can be financed, and no visit carries an overtime charge.',
+        a: 'Device count, GFCI or USB choices, and any wiring or panel work raise or lower it, which is why testing comes first. After that you’re given a flat price to accept or decline before any wall gets opened. The job can be financed, and no visit carries an overtime charge.',
       },
       {
         q: 'How does a GFCI tell when something is wrong?',
-        a: 'It measures the current heading out and the current returning on the same circuit. Those should match, so when they don’t, the GFCI assumes current is leaking through something it shouldn’t, possibly a person, and cuts the power. It isn’t a water sensor. Wet garages and patios in Loveland Park are just where leaks happen most.',
+        a: 'It measures the current heading out and the current returning on the same circuit. Those should match, so when they don’t, the GFCI assumes current is leaking through something it shouldn’t, possibly a person, and cuts the power. It isn’t a water sensor, though water is what usually gives current that stray path, which is why wet garages and patios in Loveland Park are where leaks happen most.',
       },
       {
         q: 'Why shouldn’t I wire a new outlet myself in Loveland Park?',

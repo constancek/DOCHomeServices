@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg’s housing is newer than the riverfront downtown implies. Census counts place the median home at 1983, roughly a third went up after 2000, and over a third of units sit in buildings with five or more. A recent house generally has spare room or can lean on load management, while anything from before 1940 may still carry its small first service. Panel check and load calculation happen first, you hear when a Level 1 cord suffices, and the job is priced before any wiring starts.',
+    'Lawrenceburg’s housing is newer than the riverfront downtown implies. Census counts place the median home at 1983, roughly a third went up after 2000, and over a third of units sit in buildings with five or more. That spread shapes what a charger needs. A recent house generally has spare room or can lean on load management, while anything from before 1940 may still carry its small first service. In either case the panel check and load calculation happen first, you hear when a Level 1 cord suffices, and the job is priced before any wiring starts.',
   commonIntro:
     'With newer houses, townhomes, apartments and an older core by the river in Lawrenceburg, these are the situations we see.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Lawrenceburg',
-        body: 'On Level 2 the battery fills much sooner than on a regular receptacle, so each session puts more driving back and the car spends less time off the road. Plug in at home in Lawrenceburg in the evening and it’s ready by morning, with no wait at a public stall. Charging where you live usually costs less than paying at public chargers, and many utilities set lower off-peak rates, so ask yours. A correctly sized breaker and properly grounded wire stop overheating and spare the panel. Buyers are starting to look for a charger as well.',
+        body: 'On Level 2 the battery fills much sooner than on a regular receptacle, so each session puts more driving back and the car spends less time off the road. Plug in at home in Lawrenceburg in the evening and it’s ready by morning, with no wait at a public stall. Charging where you live usually costs less than paying at public chargers, and since many utilities set lower off-peak rates, ask yours about them. All of that rests on a correctly sized breaker and properly grounded wire, which stop overheating and spare the panel. A charger also matters at resale, as buyers are starting to look for one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Lawrenceburg',
@@ -35,7 +35,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Lawrenceburg',
-        body: 'The load calculation decides whether your panel can take a charger, not whether the house is old or new. With room, a dedicated circuit is all it takes. Without it, there are two routes, load management or a bigger panel or service, and a service change brings in Lawrenceburg Municipal Utilities. We price both and you pick. The permit and inspection are ours to arrange, and for a historic property we check with the city first.',
+        body: 'The load calculation decides whether your panel can take a charger, not whether the house is old or new. If the panel has room, a dedicated circuit is all it takes. If it doesn’t, there are two routes, load management or a bigger panel or service, and a service change brings Lawrenceburg Municipal Utilities into the job. We price both routes and you pick. The permit and inspection are ours to arrange, and for a historic property we check with the city first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const lawrenceburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for an EV charger in Lawrenceburg?',
-        a: 'The panel check comes first, then a flat rate in writing. That figure depends on the charger model, the distance between your panel and where the car parks, and any work the panel needs. Financing is on offer, and you sign off before we start.',
+        a: 'The panel check comes first, then a flat rate in writing that depends on the charger model, the distance between your panel and where the car parks, and any work the panel needs. You sign off before we start, and financing is on offer if you want it.',
       },
       {
         q: 'How long does an EV charger install usually take in Lawrenceburg?',

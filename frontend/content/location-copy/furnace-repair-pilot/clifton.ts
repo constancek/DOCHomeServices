@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Most Clifton heat comes from gas furnaces in big old houses and apartment buildings. By Census figures, 62.2% of homes went up in 1939 or earlier, so every furnace here is far younger than the walls around it, and its own age is what counts. Nearly two households in three rent, which puts an owner or manager in charge of approving the work. About 31.4% of homes run on electric heat. We pin down the fault and settle the price with whoever pays before work begins.',
+    'Most heat in Clifton comes from gas furnaces in big old houses and apartment buildings, though about 31.4% of homes run on electric heat. By Census figures, 62.2% of homes went up in 1939 or earlier, so every furnace here is far younger than the walls around it, and its own age is what counts. Nearly two households in three rent, which puts an owner or manager in charge of approving the work, so we pin down the fault and settle the price with whoever pays before work begins.',
   emergencyParagraph:
-    'Cincinnati logs roughly 100 freezing nights a year, per NOAA. Lose a Clifton furnace on one of those and the residents in danger soonest are infants, the elderly and anyone unwell; leave a big old building cold long enough and its plumbing may freeze. Gas or electric, we generally fix it the same day, Saturday or Sunday included.',
+    'Cincinnati logs roughly 100 freezing nights a year, per NOAA. If a furnace in Clifton quits on one of those nights, the residents in danger soonest are infants, the elderly and anyone unwell, and a big old building left cold long enough may see its plumbing freeze. Gas or electric, we generally fix it the same day, Saturday or Sunday included.',
   commonIntro:
     'Clifton heating calls come from gas furnaces in prewar houses and from the systems in its many rental buildings. These problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const clifton: LocationServiceCopy = {
     },
     {
       q: 'Can you work on the furnaces in my Clifton rental building?',
-      a: 'Yes. More than a third of Clifton homes sit in buildings of 10 or more units, and we repair heating for owners and managers. If you’re a tenant, report the problem to management first, since they arrange the visit. We explain the fault to whoever approves the price before we touch it.',
+      a: 'Yes. More than a third of homes in Clifton sit in buildings of 10 or more units, and we repair heating for owners and managers. If you’re a tenant, report the problem to management first, since they arrange the visit. We explain the fault to whoever approves the price before we touch it.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Clifton tenants should tell management before anything else. Owners can check the basics: thermostat on heat with live batteries, the furnace switch on, the breaker untripped, a clean filter, and the furnace door pushed shut so its safety switch closes, since many units won’t run otherwise. If that restores heat, you can skip us. Call when the furnace locks out after failed tries, short cycles, or bangs on startup. Smell gas? Don’t touch switches or relight anything; get outside, then phone the gas company. We inspect, explain the fault, and price it before any work.',
+        body: 'Clifton tenants should tell management before anything else. Owners can check the basics: thermostat on heat with live batteries, the furnace switch on, the breaker untripped, a clean filter, and the furnace door pushed shut so its safety switch closes, since many units won’t run otherwise. If that restores heat, you can skip us. Call when the furnace locks out after failed tries, short cycles, or bangs on startup, because none of those clear with a reset. A gas smell is a different situation: don’t touch switches or relight anything, get outside, then phone the gas company. Once we’re there, we inspect, explain the fault, and price it before any work.',
       },
       {
         title: 'Repair or Replace Your Furnace in Clifton?',
@@ -42,7 +42,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Clifton?',
-        a: 'Clifton furnace prices depend on the culprit, and we test to find it. Igniters are a modest repair; draft inducers and control boards cost more. Whoever is footing the bill sees one flat-rate number and okays it before we start, and a midnight or Sunday visit is priced like a Wednesday afternoon.',
+        a: 'Furnace repair prices in Clifton depend on the culprit, and we test to find it. Igniters are a modest repair, while draft inducers and control boards cost more. Whoever is footing the bill sees one flat-rate number and okays it before we start, and a midnight or Sunday visit is priced like a Wednesday afternoon.',
       },
       {
         q: 'Should I repair or replace a furnace in a Clifton house?',

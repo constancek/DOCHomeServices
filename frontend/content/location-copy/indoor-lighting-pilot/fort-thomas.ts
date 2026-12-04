@@ -27,20 +27,20 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Fort Thomas',
-        body: 'Rooms in Fort Thomas were mostly lit from one box in the middle of the ceiling. We start instead from what you do in each room. Counters where you chop and read recipes want strong task light, so we add recessed lights or a fixture right over the prep space. A living room is nicer in layers, a gentle wash from above with accent light picking out the mantel. Bathrooms want crisp light at the mirror, and bedrooms want it softer. A finished basement wants light spread from wall to wall. When something goes dark, put in a fresh bulb and check the wall switch and the breaker panel.',
+        body: 'Rooms in Fort Thomas were mostly lit from one box in the middle of the ceiling, which leaves work surfaces in shadow. We start instead from what you do in each room. Counters where you chop and read recipes want strong task light, so we add recessed lights or a fixture right over the prep space. A living room is nicer in layers, with a gentle wash from above and accent light picking out the mantel. Bathrooms want crisp light at the mirror and bedrooms something softer, while a finished basement wants light spread from wall to wall. If something goes dark later, put in a fresh bulb and check the wall switch and the breaker panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Fort Thomas',
-        body: 'A house here from before 1940 often has a ceiling box with no bare copper ground, and that shortens the list of fixtures we’re willing to hang on it. Its switches were usually wired with just the hot leg passing through, so there’s no neutral for a smart switch to draw on. Neither one is a dead end. Both cost less to sort out when you know about them before the fixtures arrive. We look at the room, map out the wiring, then install, test and leave every splice to the code in force today. A new circuit, if the room needs one, is explained and priced before we begin.',
+        body: 'A house here from before 1940 often has a ceiling box with no bare copper ground, and that shortens the list of fixtures we’re willing to hang on it. Its switches were usually wired with just the hot leg passing through, so there’s no neutral for a smart switch to draw on. Neither one is a dead end, but both cost less to sort out when you know about them before the fixtures arrive. We look at the room, map out the wiring, then install, test and leave every splice to the code in force today. A new circuit, if the room needs one, is explained and priced before we begin.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Fort Thomas',
-        body: 'A lot of houses in Fort Thomas still carry fixtures a previous owner put up, burning old bulbs that turn a good share of their power into heat. An LED fixture draws less electricity and outlasts those bulbs by a long way, which counts in a kitchen or family room lit all evening. Under a tall plaster ceiling, fewer replacements also means fewer climbs up the stepladder. We pick LED fixtures in a style the house can wear.',
+        body: 'A lot of houses in Fort Thomas still carry fixtures a previous owner put up, burning old bulbs that turn a good share of their power into heat. An LED fixture draws less electricity and outlasts those bulbs by a long way, which counts in a kitchen or family room lit all evening. Under a tall plaster ceiling, fewer replacements also means fewer climbs up the stepladder. When we swap the old ones out, we pick LED fixtures in a style the house can wear.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Indoor Lighting',
     whyParagraph:
-      'In Fort Thomas, older houses lack a ground at the ceiling often enough that our licensed electricians check for one before anything is planned. Each room is then lit for its use, wired to today’s code and priced up front.',
+      'In Fort Thomas, older houses lack a ground at the ceiling often enough that our licensed electricians check for one before anything is planned, since it decides which fixtures can go up. Each room is then lit for its use, wired to today’s code and priced up front.',
     sharedFaqs: [
       {
         q: 'What sets the price of indoor lighting work in Fort Thomas?',

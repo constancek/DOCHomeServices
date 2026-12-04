@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'In Amelia, most furnace swaps are simple. Census figures show a median year built of 1995, so venting and ductwork are usually in place, and electricity heats 60.8% of homes, meaning many jobs replace an electric furnace or a heat pump air handler. Plenty of households rent, from apartment complexes to houses. Amelia is no longer a village, so each address falls in Pierce or Batavia Township. You get the flat price first, and a plain word from us when a repair is the smarter spend.',
+    'In Amelia, most furnace swaps are simple. Census figures show a median year built of 1995, so venting and ductwork are usually in place, and electricity heats 60.8% of homes, meaning many jobs replace an electric furnace or a heat pump air handler. Plenty of households rent, from apartment complexes to houses, so we work with landlords as often as with owners who live in the house. Amelia is no longer a village, so each address falls in Pierce or Batavia Township. Whoever calls, you get the flat price first, and a plain word from us when a repair is the smarter spend.',
   emergencyParagraph:
-    'Amelia’s January low averages near 23F (National Weather Service). We typically swap a dead furnace that same day, weekend or weekday, if the matching unit is in stock. If you smell gas, get outside without flipping anything and phone the gas company. When a carbon monoxide alarm goes off, everyone leaves, since newborns and grandparents are most at risk.',
+    'Amelia’s January low averages near 23F (National Weather Service), so a house without heat cools fast. We typically swap a dead furnace that same day, weekend or weekday, if the matching unit is in stock. If you smell gas, get outside without flipping anything and phone the gas company. When a carbon monoxide alarm goes off, everyone leaves, since newborns and grandparents are most at risk.',
   commonIntro:
     'Most furnaces in Amelia are in houses and apartments built since the 1980s. These are the signs that usually point to replacement:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const amelia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a furnace in Amelia?',
-        a: 'One flat rate, set before we start. The fuel, gas or electric, moves it first; then the size the home needs, the vent, duct changes and the route to the furnace. Newer homes here tend to be the simpler jobs. Financing is available.',
+        a: 'You get one flat rate, set before we start. The fuel, gas or electric, moves it first, and after that come the size the home needs, the vent, any duct changes and the route to the furnace. Newer homes here tend to be the simpler jobs on those counts. Financing is available if you would rather spread the cost.',
       },
       {
         q: 'When is it worth repairing a furnace in Amelia?',

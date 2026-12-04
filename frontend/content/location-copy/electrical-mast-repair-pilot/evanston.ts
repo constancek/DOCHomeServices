@@ -4,7 +4,7 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Seven homes in ten across Evanston were standing by 1939, going by the Census, most of them houses and two-families on small, narrow lots. That age matters up at the roofline, where the pipe commonly pokes through the shingles and the flashing and cable around it have been weathering for generations. Owners hold most of the houses, while renters fill many two-families and the apartments near Xavier. Whoever owns the place, we trace the service from weatherhead down to breakers and agree a cost first.',
   emergencyParagraph:
-    'Crackling at the weatherhead, a pipe flopped sideways after a limb came down or half the rooms gone dark means you call us now. Stand well back from any wire on the ground and alert Duke Energy Ohio, since it may still be live. Our crew normally turns up that very day for the house end, Saturday and Sunday alike.',
+    'Crackling at the weatherhead, a pipe flopped sideways after a limb came down or half the rooms gone dark means you should call us now. Until we get there, stand well back from any wire on the ground and alert Duke Energy Ohio, since it may still be live. Our crew normally turns up that very day to repair the house end, Saturday and Sunday alike.',
   commonIntro:
     'Among the prewar houses and two-families of Evanston, these are what people usually notice first.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Evanston',
-        body: 'Sound pipe plus one failed detail equals a repair. Typical culprits are a strap that has worked loose, a weatherhead whose seal has dried out and flashing that has let go at the shingles. Once the pipe is bent, scaled with rust or taken down by a branch, it’s replacement time. Insulation that’s cracked or chalky means new entrance cable, every single time. Houses in Evanston are old enough that we always check the panel and meter socket before planning, because the new mast has to suit what’s really there. When the wiring behind them is just as old, we’ll talk about home rewiring.',
+        body: 'When the pipe itself is sound and one detail has failed, we repair it. Typical culprits are a strap that has worked loose, a weatherhead whose seal has dried out and flashing that has let go at the shingles. Once the pipe is bent, scaled with rust or taken down by a branch, it’s replacement time, and insulation that’s cracked or chalky means new entrance cable, every single time. Houses in Evanston are old enough that we always check the panel and meter socket before planning, because the new mast has to suit what’s really there. When the wiring behind them is just as old, we’ll talk about home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in Evanston',
@@ -37,7 +37,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Evanston',
-        body: 'Duke owns the meter and the overhead line from the pole to the point where it ties into your house. Weatherhead, pipe, riser, entrance cable and meter box are the owner’s. Duke switches the service off, we complete our part in a single day, Inspection Bureau, Inc. (IBI) checks the work, and power goes back on after it passes. We put the permit in when you book.',
+        body: 'Duke owns the meter and the overhead line from the pole to the point where it ties into your house, and everything past that, the weatherhead, pipe, riser, entrance cable and meter box, is the owner’s. Because both sides are involved, the repair runs in a set order: Duke switches the service off, we complete our part in a single day, Inspection Bureau, Inc. (IBI) checks the work, and power goes back on after it passes. We put the permit in when you book, so the inspection isn’t left waiting on paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Mast Repair',

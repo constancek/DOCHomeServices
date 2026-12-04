@@ -4,13 +4,13 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Once the utility has cut a service in Lincoln Heights, it stays dead until a licensed electrician repairs the owner’s equipment and, in most cases, an inspector clears the work. Census figures count roughly three in four homes here as rented, with a third of units in buildings of five or more, so the call usually comes from a landlord or manager. Much of the housing dates from the 1960s and 1970s, when panels were sized for far lighter loads. We diagnose, then the owner approves a written price.',
   emergencyParagraph:
-    'Cut off at the meter, a rental loses its furnace or air conditioner and whatever sump pump guards the basement, and losses stack up daily. Keep your distance from a meter box ripped off its mounting. Whoever spots a line down rings 911 and the utility. Most calls in Lincoln Heights get an electrician the same day, weekends included.',
+    'Cut off at the meter, a rental loses its furnace or air conditioner and whatever sump pump guards the basement, and the losses stack up daily. Until the electrician arrives, keep your distance from a meter box ripped off its mounting, and whoever spots a line down should ring 911 and the utility. Most calls in Lincoln Heights get an electrician the same day, weekends included.',
   commonIntro:
     'In the rental houses and small apartment buildings of Lincoln Heights, cut services we repair mostly start with one of these:',
   localFaqs: [
     {
       q: 'Who fixes a rental in Lincoln Heights after the utility cuts power over a fault?',
-      a: 'The owner does. Tenants should put the problem to the landlord in a dated letter or message and hold a copy. ORC 5321.04 makes Ohio landlords answerable for the wiring and fixtures they provide. Residents of managed complexes go to the office instead. We restore service, and lease disputes stay between tenant and owner.',
+      a: 'The owner does. ORC 5321.04 makes Ohio landlords answerable for the wiring and fixtures they provide, so tenants should put the problem to the landlord in a dated letter or message and hold a copy. Residents of managed complexes take that same note to the office instead. We restore service, and lease disputes stay between tenant and owner.',
     },
     {
       q: 'Can you repair several units on one meter bank in Lincoln Heights at once?',
@@ -37,7 +37,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Lincoln Heights',
-        body: 'A unit sitting vacant between leases, or a house left empty after a sale, gets a slower and closer check before power returns, because older panels and grounding often trail today’s code. Some clear after a brief look and others need a panel swap. As our time and the permit run about level either way, owners get two quotes, one to rebuild and one for a modern, correctly sized service.',
+        body: 'A unit sitting vacant between leases, or a house left empty after a sale, gets a slower and closer check before power returns, because older panels and grounding often trail today’s code. Some clear after a brief look and others need a panel swap. Since our time and the permit run about level either way, owners get two quotes, one to rebuild the old service and one for a modern, correctly sized service.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lincoln Heights Choose Us for Disconnection Repair',

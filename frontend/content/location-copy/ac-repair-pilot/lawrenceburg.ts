@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg AC calls are split between apartments and houses, and the equipment follows. Census figures show 36.7% of homes are in buildings with five or more units, so many systems are heat pumps with an air handler packed into a closet. Most homes here heat with electricity rather than gas, which means the same outdoor unit often carries the winter too. Only a small share of houses predate 1940, despite the old downtown. We find what failed and price it before any work begins.',
+    'AC calls in Lawrenceburg are split between apartments and houses, and the equipment follows. Census figures show 36.7% of homes are in buildings with five or more units, so many systems are heat pumps with an air handler packed into a closet. Most homes here heat with electricity rather than gas, which means the same outdoor unit often carries the winter too. Despite the old downtown, only a small share of houses predate 1940. Apartment or house, we find what failed and price it before any work begins.',
   emergencyParagraph:
     'Upper-floor apartments and closed-up rooms get hot fastest when the cooling quits, and older tenants feel it first. The National Weather Service records about 22 days a year at 90 degrees or above at CVG, the closest station. We fix central air and heat pumps in Indiana as well as Ohio, same day on most calls, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start with the filter and the breaker. Closet air handlers in Lawrenceburg apartments choke fast on a dirty filter, and a fresh one often fixes weak airflow without us. If the breaker trips once and stays on after a reset, watch it. Call when it trips again or water shows up around the closet. Tenants should report it to the landlord first. Our technician inspects the indoor and outdoor sides, tells you what failed and gets a flat price approved before starting, then tests the cooling after the repair.',
+        body: 'Start with the filter and the breaker. Closet air handlers in apartments in Lawrenceburg choke fast on a dirty filter, and a fresh one often fixes weak airflow without us. If the breaker trips once and stays on after a reset, keep an eye on it, and call when it trips again or water shows up around the closet. Tenants should report it to the landlord first. Our technician then inspects the indoor and outdoor sides, tells you what failed and gets a flat price approved before starting, and tests the cooling after the repair.',
       },
       {
         title: 'Repair or Replace Your AC in Lawrenceburg?',
@@ -38,7 +38,7 @@ export const lawrenceburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lawrenceburg Residents and Landlords Call Us',
     whyParagraph:
-      'We repair the heat pumps and closet air handlers that fill Lawrenceburg apartments and newer homes. Owners and landlords approve a flat price before work starts, with no overtime fees, and every technician is licensed and insured.',
+      'We repair the heat pumps and closet air handlers that fill apartments and newer homes in Lawrenceburg. Owners and landlords approve a flat price before work starts, with no overtime fees, and every technician who arrives is licensed and insured.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Lawrenceburg?',
@@ -50,7 +50,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'Why is my Lawrenceburg AC blowing warm air?',
-        a: 'First make sure the thermostat is set to cool and the breaker is on. Then check the filter, because a clogged one can freeze the coil until airflow nearly stops. If those are fine, look at the outdoor fan. When it won’t spin, a capacitor has likely failed. Low refrigerant needs a technician.',
+        a: 'First make sure the thermostat is set to cool and the breaker is on. Then check the filter, because a clogged one can freeze the coil until airflow nearly stops. If those are fine, look at the outdoor fan: when it won’t spin, a capacitor has likely failed and the unit can’t shed its heat. Low refrigerant can also send warm air through the vents, and that needs a technician.',
       },
     ],
   },

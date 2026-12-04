@@ -37,7 +37,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Healthy',
-        body: 'Most houses in this small city went up before Eisenhower left office, so a scope every couple of years is a good habit, with an extra one before you buy and another after a backup repeats. Clay tends to give 50 to 60 years and cast iron 50 to 75 years, and plenty of laterals here have used that up. Cleanouts knock loose fat, soap and silt so old pipe keeps flowing.',
+        body: 'Most houses in this small city went up before Eisenhower left office, so a scope every couple of years is a good habit, with an extra one before you buy and another after a backup repeats. Clay tends to give 50 to 60 years and cast iron 50 to 75 years, and plenty of laterals here have used that up. Between scopes, cleanouts knock loose fat, soap and silt so the old pipe keeps flowing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Sewer Repair',

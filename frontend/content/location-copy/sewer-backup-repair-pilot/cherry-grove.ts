@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'In Cherry Grove, the first hint of a sewer backup is often a toilet that burbles while the washer empties, and filming reveals what is narrowing the lateral. Census figures date nearly four in five homes in this Anderson Township community to between 1960 and 1979, and almost all are owner-occupied detached houses. Laterals from that era tend to stretch a long way under grown trees, so roots and sunken joints top our list. Our plumber hands you a fixed written price, and nothing is cut until you agree.',
   emergencyParagraph:
-    'A backup throws contaminated water onto the basement floor, which means kids, dogs and cats should wait upstairs. Leave every fixture in the house unused for now. When the puddle keeps deepening and you can walk to the main valve on dry concrete, turn it. We usually have a licensed plumber in Cherry Grove that same day, weekends included.',
+    'A backup throws contaminated water onto the basement floor, so kids, dogs and cats should wait upstairs. Leave every fixture in the house unused for now, since anything that drains will only add to the puddle. If the puddle keeps deepening and you can walk to the main valve on dry concrete, turn it. We usually have a licensed plumber in Cherry Grove that same day, weekends included.',
   commonIntro:
     'Detached houses from the sixties and seventies in Cherry Grove usually show one of these warnings before a lateral closes.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Cherry Grove',
-        body: 'Before any clearing, our plumber pushes a camera from the cleanout toward the street while you look on. Whatever the picture reveals picks the tool, a bladed cable for root masses or a water jetter for fatty buildup. Then the camera makes the trip a second time to confirm the old pipe past the clog is intact. A failed pipe means a signed fixed price lands in your hands ahead of excavation. If the lateral is cracked but round, lining it from inside often works, whereas a caved or parted length must be swapped. Our footage shows which side of the boundary owns the fault, and copies stay with you.',
+        body: 'Before any clearing, our plumber pushes a camera from the cleanout toward the street while you look on. Whatever the picture reveals picks the tool, a bladed cable for root masses or a water jetter for fatty buildup. Once the line is clear, the camera makes the trip a second time to confirm the old pipe past the clog is intact. If the pipe has failed, a signed fixed price lands in your hands ahead of excavation. A lateral that is cracked but round can often be lined from inside, whereas a caved or parted length must be swapped. Our footage also shows which side of the boundary owns the fault, and copies stay with you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Cherry Grove',
-        body: 'Cabling slices through root growth but leaves its base fixed in the joint, and it can’t lift a dip that holds water. The lateral therefore chokes again on the same schedule. Owners in Cherry Grove who have hired that service several times for one pipe were mostly buying a diagnosis nobody bothered to make. One filmed look reveals the real culprit.',
+        body: 'Cabling slices through root growth but leaves its base fixed in the joint, and it can’t lift a dip that holds water, so the lateral chokes again on the same schedule. Owners in Cherry Grove who have hired that service several times for one pipe were mostly buying a diagnosis nobody bothered to make, when one filmed look would have revealed the real culprit.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Sewer Backup Repair',

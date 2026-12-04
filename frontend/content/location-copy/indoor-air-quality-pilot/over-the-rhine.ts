@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, the person who decides on air equipment is usually the building owner. Census figures show 2,340 of the 3,343 occupied homes are rented, and most units date from 1939 or earlier. Walls that old breathe in drafts, cellars stay cool and damp, and gut-rehabbed flats with sealed windows can hold stale air for days. Tenants raise problems with the landlord. Owners get readings first, a fixed price before work, and an honest word if a new filter solves it.',
+    'In Over-the-Rhine, the person who decides on air equipment is usually the building owner. Census figures show 2,340 of the 3,343 occupied homes are rented, and most units date from 1939 or earlier. Walls that old breathe in drafts, cellars stay cool and damp, and gut-rehabbed flats with sealed windows can hold stale air for days. Because the owner makes the call, tenants raise problems with the landlord, and owners get readings first, a fixed price before work, and an honest word if a new filter solves it.',
   commonIntro:
     'Rowhouses, walk-ups and rehabbed lofts send us these four complaints more than any others in Over-the-Rhine.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth buying when a tenant wheezes, when a cellar sends up a musty smell, when winter heat dries the air until lips split, when a sealed rehab feels airless, or when pets shed through the building. It’s not worth buying for a choked filter, which a fresh one may cure. One close bedroom can get by with a portable machine. A roof or pipe leak behind the mold gets repaired before anything else. Gas you can smell, or a carbon monoxide alarm, means an emergency call, not an appointment. Owners and tenants alike can run the exhaust fans and keep registers uncovered.',
+        body: 'Equipment is worth buying when a tenant wheezes, when a cellar sends up a musty smell, when winter heat dries the air until lips split, when a sealed rehab feels airless, or when pets shed through the building. It’s not worth buying for a choked filter, which a fresh one may cure, and one close bedroom can get by with a portable machine. Some problems come before any equipment at all: a roof or pipe leak behind the mold gets repaired first, and gas you can smell, or a carbon monoxide alarm, means an emergency call, not an appointment. Day to day, owners and tenants alike can run the exhaust fans and keep registers uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Over-the-Rhine',
-        body: 'Ohio Valley summers turn sticky and heated winters turn parched, and old city buildings take both hard. A dehumidifier tied into the system stops a damp cellar from feeding musty air to the floors above. A humidifier fitted for the heating season takes the edge off winter dryness. Where a unit has ductwork, a whole-home purifier or media filter clears germs and stale odors from every room on the system.',
+        body: 'Ohio Valley summers turn sticky and heated winters turn parched, and old city buildings take both hard, so each season gets its own fix. In summer, a dehumidifier tied into the system stops a damp cellar from feeding musty air to the floors above, and in winter a humidifier fitted for the heating season takes the edge off the dryness. Where a unit has ductwork, a whole-home purifier or media filter clears germs and stale odors from every room on the system.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Over-the-Rhine Choose Us for Indoor Air Quality',

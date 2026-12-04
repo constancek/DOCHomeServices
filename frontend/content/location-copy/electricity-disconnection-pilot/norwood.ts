@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Once a fault gets the meter pulled at a house in Norwood, it stays out until our licensed electrician has put the owner’s equipment right and, most of the time, an inspector has passed the work. Norwood was a railroad suburb, then a factory town, and Census figures put two-thirds of its homes before 1940, with a quarter in two- to four-unit buildings. Houses that old may still carry a first panel, thin grounding or a socket worn by generations of load. We diagnose, then price it in writing.',
   emergencyParagraph:
-    'Without power, both halves of a two-family lose heat or cooling and the sump pump stops, so each cold or wet day costs more. Leave a meter box that has peeled off the wall well alone. Call 911 and Duke Energy Ohio first about any line that’s come down. We usually have an electrician there the same day, weekends included.',
+    'Without power, both halves of a two-family lose heat or cooling and the sump pump stops, so each cold or wet day costs more. A couple of hazards come before the repair, though: leave a meter box that has peeled off the wall well alone, and call 911 and Duke Energy Ohio first about any line that’s come down. Once that’s done, we usually have an electrician there the same day, weekends included.',
   commonIntro:
     'Across the old two-families and frame houses that fill Norwood, we keep running into the same causes:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Norwood',
-        body: 'In Norwood, the tags we’re handed tend to name a dangerous panel, no grounding, live parts left uncovered or wiring that never saw a permit. The utility hangs that tag for a reason, and painting over or patching what you can see won’t talk it off. It comes off once the cause is corrected by a licensed electrician and the work is passed by an inspector. Leave the tag or hanger in place for us to read, since it generally explains the cut. Keep away from a pulled or locked meter. Under Ohio law meter tampering is criminal, and doing it would push power back into a service already refused.',
+        body: 'In Norwood, the tags we’re handed tend to name a dangerous panel, no grounding, live parts left uncovered or wiring that never saw a permit. The utility hangs that tag for a reason, and painting over or patching what you can see won’t talk it off. It comes off once the cause is corrected by a licensed electrician and the work is passed by an inspector. Leave the tag or hanger in place for us to read, since it generally explains the cut. Whatever it says, keep away from a pulled or locked meter, because under Ohio law meter tampering is criminal, and doing it would push power back into a service already refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Norwood',
-        body: 'Rentals make up just over half the homes in Norwood, and a unit left dark between tenants gets extra care before we energise it, because the panel or ground in a house this age may trail today’s code. One look tells us whether a short inspection clears it or a new panel is due. Refitting old equipment costs no less in labour, permit and inspection than fitting a right-sized new service, so we price them side by side.',
+        body: 'Rentals make up just over half the homes in Norwood, and a unit left dark between tenants gets extra care before we energize it, because the panel or ground in a house this age may trail today’s code. One look tells us whether a short inspection clears it or a new panel is due. Refitting old equipment costs no less in labor, permit and inspection than fitting a right-sized new service, so we price them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Disconnection Repair',

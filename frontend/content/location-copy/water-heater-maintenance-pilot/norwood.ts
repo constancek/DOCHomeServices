@@ -27,7 +27,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Norwood',
-        body: 'Sediment first. Minerals carried in by the water harden into a crust on the tank floor; the burner or elements have to drive heat through that crust, so you hear rumbling and run short of hot water. A drain and flush takes it out. Next comes the anode rod, which rusts so the tank wall can stay sound; once used up, it gets priced for replacement. The relief valve gets tripped and its discharge pipe checked. Gas tanks: burner, pilot, flue, gas connection. Electric: elements and thermostats. In basements this old we test the shutoff valve too. Work beyond that is quoted first.',
+        body: 'Sediment comes first. Minerals carried in by the water harden into a crust on the tank floor, and the burner or elements have to drive heat through that crust, so you hear rumbling and run short of hot water. A drain and flush takes it out. Next comes the anode rod, which rusts so the tank wall can stay sound; once used up, it gets priced for replacement. The relief valve gets tripped and its discharge pipe checked. On gas tanks we check the burner, pilot, flue and gas connection, and on electric ones the elements and thermostats. In basements this old we test the shutoff valve too, and any work beyond that is quoted first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,20 +35,20 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Norwood',
-        body: 'Gas or electric, every tank in Norwood gets drained and has its anode looked at. A gas tank adds the burner, pilot and flue to that list; an electric one, a meter test on its elements and thermostats. Tankless heaters are descaled instead, with cleaning solution run through the heat exchanger, and the inlet filter cleaned. Tankless may not suit a cramped old basement, and we won’t try to sell you one.',
+        body: 'Gas or electric, every tank in Norwood gets drained and has its anode looked at. A gas tank adds the burner, pilot and flue to that list, and an electric one gets a meter test on its elements and thermostats. Tankless heaters are descaled instead, with cleaning solution run through the heat exchanger, and the inlet filter cleaned. If you ask about switching, we’ll be straight that tankless may not suit a cramped old basement, and we won’t try to sell you one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Basements holding one heater per unit are routine for us in Norwood. Licensed and insured technicians who have passed background checks and drug tests, a price you approve before work, and no overtime fees.',
+      'Basements holding one heater per unit are routine for us in Norwood. The technicians who service them are licensed and insured and have passed background checks and drug tests, you approve the price before work, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Norwood?',
-        a: 'You get a flat rate per heater before we begin. Tank or tankless, which fuel, and the squeeze to reach it set the figure; three tanks crowded into one old basement take more time than a single heater with open floor around it. Parts beyond the service are quoted on their own, and you pick.',
+        a: 'You get a flat rate per heater before we begin, and three things set the figure: tank or tankless, which fuel it burns, and how tight the squeeze is to reach it. Three tanks crowded into one old basement take more time than a single heater with open floor around it, and the rate reflects that. Any parts needed beyond the service are quoted on their own, and you pick whether to go ahead.',
       },
       {
         q: 'How often should a water heater get maintenance?',
-        a: 'We advise a yearly visit. Rumbling or popping that starts earlier means grit is building on the tank floor, so it’s worth a look sooner. With one tank per unit, servicing the whole basement on one visit keeps every date the same.',
+        a: 'We advise a yearly visit. Rumbling or popping that starts earlier means grit is building on the tank floor, so it’s worth a look sooner. In a building in Norwood with one tank per unit, servicing the whole basement on one visit keeps every date the same.',
       },
       {
         q: 'Is flushing a water heater a do-it-yourself job?',

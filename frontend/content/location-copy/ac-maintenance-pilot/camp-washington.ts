@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Nearly every AC tune-up in Camp Washington is booked by a landlord, because by Census figures about four in five homes here are rented and 88.9% were built in 1939 or earlier. Cooling reached those houses and doubles generations after the plaster dried. Ducts were squeezed through walls, blowers parked in attics or basement corners, and condensers jammed onto narrow side lots. Every owner sees a flat price before we start, and a system that needs nothing is reported as fine.',
+    'Nearly every AC tune-up in Camp Washington is booked by a landlord, because by Census figures about four in five homes here are rented and 88.9% were built in 1939 or earlier. Cooling reached those houses and doubles generations after the plaster dried, and it had to be fitted in wherever it would go: ducts were squeezed through walls, blowers parked in attics or basement corners, and condensers jammed onto narrow side lots. Every owner sees a flat price before we start on those tight installs, and a system that needs nothing is reported as fine.',
   commonIntro:
     'For landlords with old houses and small buildings, these are the usual cues for a spring round in Camp Washington:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Camp Washington',
-        body: 'Gas heats most homes in Camp Washington, so a gas furnace and central air on shared ducts is the usual pairing, needing a spring check each year. Roughly a third of homes heat with electricity, so heat pumps turn up as well. Those both heat and cool, so they get looked at in spring and again before winter, when the reversing valve and defrost controls are tested.',
+        body: 'Gas heats most homes in Camp Washington, so the usual setup is a gas furnace paired with central air on shared ducts, and that pairing needs a spring check each year before the cooling season. Roughly a third of homes heat with electricity, though, so heat pumps turn up here as well. Because a heat pump both heats and cools, it works through every season and gets two visits: one in spring and another before winter, when the reversing valve and defrost controls are tested.',
       },
     ],
     whyTitle: 'Why Landlords in Camp Washington Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'How often should rental air conditioners be serviced?',
-        a: 'Once a year, in spring, before the hot stretch and before tenants start calling. Heat pumps also heat, so they need a fall visit too. Doing every unit in one week keeps the building on a single schedule.',
+        a: 'Once a year, in spring, before the hot stretch and before tenants start calling. Heat pumps also heat, so they need a fall visit too. For an owner with several units, booking every one of them in the same week keeps the whole building on a single schedule instead of a scatter of dates.',
       },
       {
         q: 'What can our maintenance staff handle between AC visits?',

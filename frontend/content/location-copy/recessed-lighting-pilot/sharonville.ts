@@ -31,15 +31,15 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Sharonville',
-        body: 'Open kitchens and family rooms in Sharonville are too big for one fixture to cover, so the perimeter counters and the far wall stay dim. Try a new bulb, then check the switch, the breaker and whether the dimmer is LED-compatible. If it is still too dark, we review the room and its ceiling, plan where light should land, pick the housing for that ceiling, then wire, install and test. Spacing decides the look. Gaps between lights leave shadow patches, and too many lights crowd the room with glare. We recommend a count that evens the space out.',
+        body: 'Open kitchens and family rooms in Sharonville are too big for one fixture to cover, so the perimeter counters and the far wall stay dim. Before calling, try a new bulb, then check the switch, the breaker and whether the dimmer is LED-compatible. If it is still too dark, the room needs more light rather than a fix, so we review the room and its ceiling, plan where light should land, pick the housing for that ceiling, then wire, install and test. Spacing decides the look, because gaps between lights leave shadow patches and too many lights crowd the room with glare, so we recommend a count that evens the space out.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Sharonville',
-        body: 'Most houses in Sharonville have an insulated attic over the top floor, so each housing we set under it carries approval for direct contact with insulation. In condos and stacked units a ceiling may be fire-rated, and that gets a plan before anything is cut. New lights generally want a circuit of their own, or a measured look at what the existing one already runs, and the wiring already in the ceiling stays protected. An open basement ceiling is the simplest job. Finished drywall takes careful openings and sometimes more cable, which goes into the price.',
+        body: 'Most houses in Sharonville have an insulated attic over the top floor, so each housing we set under it carries approval for direct contact with insulation. In condos and stacked units a ceiling may be fire-rated, and that gets a plan before anything is cut. New lights generally want a circuit of their own, or a measured look at what the existing one already runs, and the wiring already in the ceiling stays protected. How much work the ceiling itself takes varies: an open basement ceiling is the simplest job, while finished drywall takes careful openings and sometimes more cable, which goes into the price.',
       },
       {
         title: 'LED Recessed Lighting by Room in Sharonville',
-        body: 'Open floor plans across Sharonville are where LED downlights shine brightest. Along a kitchen perimeter they reach the counters that an island pendant misses. Down in a finished basement, a low ceiling stays free of anything dangling. Bathrooms get a damp-rated model, and glass-front cabinets in a condo can show off a small accent light. LEDs stretch years between replacements and pull less electricity than the bulbs they retire.',
+        body: 'Open floor plans across Sharonville are where LED downlights shine brightest, because a spread of them covers ground that one fixture can’t. Along a kitchen perimeter they reach the counters that an island pendant misses, and down in a finished basement a low ceiling stays free of anything dangling. Bathrooms get a damp-rated model, and glass-front cabinets in a condo can show off a small accent light. Wherever they go, LEDs stretch years between replacements and pull less electricity than the bulbs they retire.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost in Sharonville?',
-        a: 'Three variables drive it, namely the number of housings, whether we reach the ceiling from an attic, a bare basement or neither, and the cable runs involved. Bare basement joists keep the bill smaller than a finished kitchen. After the layout is sketched, a flat rate follows, with financing open to qualifying homeowners.',
+        a: 'Three variables drive it, namely the number of housings, whether we reach the ceiling from an attic, a bare basement or neither, and the cable runs involved. Access makes a real difference, which is why bare basement joists keep the bill smaller than a finished kitchen. After the layout is sketched, a flat rate follows, with financing open to qualifying homeowners.',
       },
       {
         q: 'Are there recessed lights designed for bathrooms?',

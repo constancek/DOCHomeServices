@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Downtown Cincinnati is mostly high-rise living, so a plumbing failure here tends to start in one unit and finish in several. Census counts show roughly seven in ten homes inside buildings of fifty or more units and close to nine in ten rented, split between older buildings and recent towers. This page serves owners, managers and tenants, and tenants should alert management at once and close the fixture valve if water spreads. We stop the flow first and agree the price with the owner.',
+    'Downtown Cincinnati is mostly high-rise living, so a plumbing failure here tends to start in one unit and finish in several. Census counts show roughly seven in ten homes inside buildings of fifty or more units and close to nine in ten rented, split between older buildings and recent towers. This page is for owners, managers and tenants alike, and a tenant’s first moves are to alert management at once and close the fixture valve if water spreads. When we arrive, we stop the flow first and agree the price with the owner.',
   emergencyParagraph:
-    'A line that bursts above an occupied unit, or sewage surging into a child’s bathtub, puts more of the building at risk each hour. Exterior-wall pipe in older buildings splits below freezing. If you smell gas, leave and call the gas utility or 911 from the sidewalk. We reach most buildings here within the day, weekends too.',
+    'A line that bursts above an occupied unit, or sewage surging into a child’s bathtub, puts more of the building at risk each hour, and in winter, exterior-wall pipe in older buildings splits once the temperature drops below freezing. If you smell gas, leave and call the gas utility or 911 from the sidewalk. We reach most buildings here within the day, weekends too.',
   commonIntro:
     'Towers and older walk-ups share these four emergencies in Downtown Cincinnati, and none of them respects the floor line:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Downtown Cincinnati',
-        body: 'Sewage surging into a tub or shower on a low floor usually means a stoppage in a shared stack, so everyone above should hold off draining water until it is cleared. We open the stack and run a camera to learn what lodged there. An in-unit heater that leaks or quits gets repaired, replaced or newly installed that day when possible, tank or tankless. Toilets stuck running and pressure fading across a whole floor come next. We protect the building and the units below first, then complete the permanent repair.',
+        body: 'Sewage surging into a tub or shower on a low floor usually means a stoppage in a shared stack, so everyone above should hold off draining water until it is cleared while we open the stack and run a camera to learn what lodged there. An in-unit heater that leaks or quits gets repaired, replaced or newly installed that day when possible, tank or tankless, and toilets stuck running and pressure fading across a whole floor come next in line. On every one of these calls, we protect the building and the units below first, then complete the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Downtown Cincinnati',

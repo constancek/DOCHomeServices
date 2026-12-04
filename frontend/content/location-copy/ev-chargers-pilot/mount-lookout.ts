@@ -12,7 +12,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'Does a 1930s house in Mount Lookout have room for Level 2?',
-      a: 'It might. Some older services were upgraded over the decades and some weren’t, so the build year won’t tell us. A load calculation will. With capacity, the charger gets a circuit of its own. Without it, we price load management and a service upgrade for you to weigh up.',
+      a: 'It might. Some older services were upgraded over the decades and some weren’t, so the build year won’t tell us, but a load calculation will. If there is capacity, the charger gets a circuit of its own. Without it, we price load management and a service upgrade for you to weigh up.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mount Lookout',
-        body: 'Level 2 puts charge back far faster than a household outlet, so an evening on it covers more errands and the car seldom sits waiting. Connect after dinner and it’s ready by breakfast, with no drive to a public station and no queue behind strangers. Paying for electricity at your own meter often beats public charging prices, and plenty of utilities shave the cost of off-peak hours, so ask yours. Correct breaker sizing, wire and grounding from a professional install stop overheating in a house whose wiring may date from the 1930s. Buyers touring the owner-occupied streets around the Square increasingly expect to find a charger.',
+        body: 'Level 2 puts charge back far faster than a household outlet, so an evening on it covers more errands and the car seldom sits waiting. Connect after dinner and it’s ready by breakfast, with no drive to a public station and no queue behind strangers. Paying for electricity at your own meter often beats public charging prices, and plenty of utilities shave the cost of off-peak hours, so ask yours. Correct breaker sizing, wire and grounding from a professional install stop overheating in a house whose wiring may date from the 1930s. The charger also counts when you sell, since buyers touring the owner-occupied streets around the Square increasingly expect to find one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mount Lookout',
-        body: 'Start with the miles. Someone in Mount Lookout who drives to the Square, with a sound outlet near the car, can often live on the Level 1 cord in the box, and we’ll say so. That cord sips 120 volts and returns only a handful of miles for each hour on it. Commuting across town, weekend trips or a second EV tip the scales toward Level 2 on a 240-volt circuit by itself. Next, look at the outlet. It should have its breaker to itself, with no extension cord and nothing loose, old or warm at the plug. A car parked at the curb rarely suits a home charger.',
+        body: 'Start with the miles. Someone in Mount Lookout who drives to the Square, with a sound outlet near the car, can often live on the Level 1 cord in the box, and we’ll say so. That cord sips 120 volts and returns only a handful of miles for each hour on it. Commuting across town, weekend trips or a second EV tip the scales toward Level 2 on a 240-volt circuit by itself. Next, look at the outlet you’d be relying on: it should have its breaker to itself, with no extension cord and nothing loose, old or warm at the plug. Parking matters too, since a car parked at the curb rarely suits a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Lookout',

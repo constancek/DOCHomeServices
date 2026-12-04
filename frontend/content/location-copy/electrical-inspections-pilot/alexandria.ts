@@ -36,7 +36,7 @@ export const alexandria: LocationServiceCopy = {
     ],
     whyTitle: 'Why Alexandria Homeowners Call Us',
     whyParagraph:
-      'More than nine in ten Alexandria homes are owner-occupied, and owners want a straight answer before they spend money. We’re family owned since 1993, licensed and insured, and every price is agreed before work starts.',
+      'More than nine in ten Alexandria homes are owner-occupied, and owners want a straight answer before they spend money. That is how we work as a family-owned company since 1993, licensed and insured, with every price agreed before work starts.',
     sharedFaqs: [
       {
         q: 'What does an Alexandria electrical inspection cost?',

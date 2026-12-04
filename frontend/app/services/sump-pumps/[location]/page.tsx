@@ -37,7 +37,7 @@ const config: ServiceLocationConfig = {
     },
   ],
   relatedCards: [
-    { slug: 'leak-repair', title: 'Leak Repair' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
     { slug: 'sewer-repair-replacement', title: 'Sewer Repair & Replacement' },
     { slug: 'plumbing-repair', title: 'Plumbing Repair' },
     { slug: 'drain-cleaning', title: 'Drain Cleaning' },
@@ -79,7 +79,7 @@ const config: ServiceLocationConfig = {
   ],
   related: [
     { label: 'Sump Pumps (overview)', href: '/services/sump-pumps' },
-    { label: 'Leak Repair', href: '/services/leak-repair' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
     { label: 'Sewer Repair & Replacement', href: '/services/sewer-repair-replacement' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
     { label: 'Drain Cleaning', href: '/services/drain-cleaning' },

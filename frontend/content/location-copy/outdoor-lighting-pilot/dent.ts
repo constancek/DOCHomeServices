@@ -31,11 +31,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Dent',
-        body: 'Lots in a newer subdivision start almost empty of light, which makes planning easy. We begin with routes people walk, like the sidewalk to the stoop and the driveway apron, then wash the facade and the saplings for curb appeal. Every fixture gets aimed so the beam lands evenly, never dazzling a visitor and never spilling through a neighbor’s blinds a few yards away. Deck and patio brightness gets tuned for sitting out on summer evenings. We stroll the property with you, sketch the plan, mount and trial everything, then dial in brightness.',
+        body: 'Lots in a newer subdivision start almost empty of light, which makes planning easy. We begin with routes people walk, like the sidewalk to the stoop and the driveway apron, then wash the facade and the saplings for curb appeal. Every fixture gets aimed so the beam lands evenly, never dazzling a visitor and never spilling through a neighbor’s blinds a few yards away, and deck and patio brightness gets tuned for sitting out on summer evenings. On the day, we stroll the property with you, sketch the plan, mount and trial everything, then dial in brightness.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Dent',
-        body: 'Direct-burial cable, gel-packed splices and GFCI protection let a yard system survive close to 100 freezing nights in a typical year, going by NOAA normals. The transformer gets matched to the load so the last marker glows like the first. A dedicated circuit and an inside switch are priced first where needed. Inspection Bureau, Inc. reviews electrical permits in Green Township, and we pull the permit where one is needed.',
+        body: 'Direct-burial cable, gel-packed splices and GFCI protection let a yard system survive close to 100 freezing nights in a typical year, going by NOAA normals. The transformer gets matched to the load so the last marker glows like the first. Where the system needs a dedicated circuit and an inside switch, those are priced first. Inspection Bureau, Inc. reviews electrical permits in Green Township, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Dent Choose Us for Outdoor Lighting',

@@ -27,11 +27,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Edgewood',
-        body: 'In Edgewood, there’s usually room to work around the furnace, so the visit is all checks. A loaded filter is replaced. The blower assembly comes out so its wheel can be cleaned and its motor spun for drag. A thermostat heat call starts the sequence; we tug each wire terminal on the board. Then three trip tests: the high-limit, the flame sensor, the pressure switch. On gas, burner flame color and the igniter get a look, the heat exchanger gets a flashlight and mirror for cracks, and the flue gets traced up through the house. A full cycle wraps it. Any repair waits on a quote and your nod.',
+        body: 'In Edgewood, there’s usually room to work around the furnace, so the visit is all checks. A loaded filter is replaced, and the blower assembly comes out so its wheel can be cleaned and its motor spun for drag. A thermostat heat call then starts the sequence while we tug each wire terminal on the board. Three trip tests follow, on the high-limit, the flame sensor and the pressure switch, since those are what shut the furnace down when something goes wrong. On gas, burner flame color and the igniter get a look, the heat exchanger gets a flashlight and mirror for cracks, and the flue gets traced up through the house. A full cycle wraps it, and any repair waits on a quote and your nod.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book the visit in Edgewood if the furnace came with the house and no paperwork, if you’re in your first heating season there, or if there’s a new noise (squeal, knock), shorter run times, or a dusty-hot smell lingering past the opening week of heat. Pass on it if we were out last October and the furnace has been quiet and steady since. Stopped heating entirely: that’s Furnace Repair. Heat exchanger already diagnosed as cracked: put the tune-up money aside for the new furnace. Boilers and heat pumps: separate services. Your job between annual visits is a clean filter and registers kept open.',
+        body: 'Book the visit in Edgewood if the furnace came with the house and no paperwork, if you’re in your first heating season there, or if there’s a new noise such as a squeal or knock, shorter run times, or a dusty-hot smell lingering past the opening week of heat. Pass on it if we were out last October and the furnace has been quiet and steady since. A furnace that has stopped heating entirely needs Furnace Repair instead, and if the heat exchanger has already been diagnosed as cracked, put the tune-up money aside for the new furnace. Boilers and heat pumps are separate services. Between annual visits, your job is a clean filter and registers kept open.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Edgewood',
@@ -44,7 +44,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Edgewood?',
-        a: 'One flat number, said out loud before a panel comes off. Gas or electric and the reach to the furnace decide it, and an open basement in Edgewood is the easy end of the scale. Worn parts are quoted one at a time for your yes. The Comfort Club bundles a yearly furnace and AC tune-up.',
+        a: 'One flat number, said out loud before a panel comes off. Gas or electric and the reach to the furnace decide it, and an open basement in Edgewood is the easy end of the scale. Worn parts are quoted one at a time for your yes. If you’d rather not book it fresh each year, the Comfort Club bundles a yearly furnace and AC tune-up.',
       },
       {
         q: 'When is the best time to book furnace maintenance in Edgewood?',

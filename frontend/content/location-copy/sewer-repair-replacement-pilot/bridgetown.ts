@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'In Bridgetown, sewer pipe mostly went in alongside the mid-century houses, and age drives the trouble. Census figures place the median house at 1962, about four in ten built between 1940 and 1959, so clay and cast iron have carried decades of root pressure and wear. Close to nine in ten homes are owner-occupied, and any buyer here gains from a camera look before closing. You watch the footage, then agree a set written price before the lawn is touched.',
   emergencyParagraph:
-    'Should the main pipe break, sewage may rise onto the basement floor, carrying germs that hit young children and people with lowered immunity hardest. Keep them clear, and put off laundry and flushing until the pipe runs again. For most sewer emergencies in Bridgetown, a plumber arrives that same day, Saturdays and Sundays included.',
+    'Should the main pipe break, sewage may rise onto the basement floor, and it carries germs that hit young children and people with lowered immunity hardest, so keep them out of the basement. Put off laundry and flushing until the pipe runs again, since every drain you use sends more water toward that floor. For most sewer emergencies in Bridgetown, a plumber arrives that same day, Saturdays and Sundays included.',
   commonIntro:
     'Mid-century sewer pipe in Bridgetown usually gives fair warning, and these warnings come up most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Bridgetown',
-        body: 'Most houses in Bridgetown are old enough for a camera pass every couple of years, along with one before a purchase and after any repeat backup. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, and plenty of original pipe here has reached that point. A cleanout between visits clears soap, grease and early root growth before they block flow.',
+        body: 'Clay often lasts 50 to 60 years and cast iron 50 to 75 years, and plenty of original pipe in Bridgetown has reached that point. With pipe that age underground, most houses here are due for a camera pass every couple of years, along with one before a purchase and after any repeat backup. Between those visits, a cleanout clears soap, grease and early root growth before they block flow.',
       },
     ],
     whyTitle: 'Why Homebuyers and Owners in Bridgetown Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'What will a sewer pipe repair run on a house in Bridgetown?',
-        a: 'Nobody can say honestly by phone, since cause and scope set the figure, whether a short section or an entire new pipe. Footage answers both. You then receive one set price in writing to accept before work, and financing needs only a short application.',
+        a: 'Nobody can say honestly by phone, since cause and scope set the figure, whether that turns out to be a short section or an entire new pipe. A camera run down the line answers both questions. You then receive one set price in writing to accept before work, and financing needs only a short application.',
       },
       {
         q: 'Can roots break the sewer pipe under a yard in Bridgetown?',

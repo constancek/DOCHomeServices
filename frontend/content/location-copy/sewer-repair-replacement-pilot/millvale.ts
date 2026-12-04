@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'In Millvale, a failed sewer line is nearly always reported by management rather than a homeowner. Census figures show roughly nine in ten households renting, and a large part of the neighborhood is public-housing townhomes from the 1950s, many renovated recently. A fresh interior doesn’t guarantee a new lateral under the grass, so original clay or cast iron may still carry the waste. This page is for property managers, owners and residents, who report trouble to management. Owners review the footage and approve a written flat rate before excavation.',
   emergencyParagraph:
-    'Sewage across a townhome floor is a health hazard, so steer small children and anyone with lowered immunity well away from it. Residents should alert management at once. Since Millvale lies inside the City of Cincinnati, MSD wants a sewer backup reported within 48 hours. Our plumbers reach most sewer calls the same day, Saturdays and Sundays included.',
+    'Sewage across a townhome floor is a health hazard, so steer small children and anyone with lowered immunity well away from it. Residents should alert management at once, because the backup has to be reported quickly: Millvale lies inside the City of Cincinnati, and MSD wants a sewer backup reported within 48 hours. Our plumbers reach most sewer calls the same day, Saturdays and Sundays included.',
   commonIntro:
     'In the townhome rows and apartment buildings of Millvale, a failing line usually reaches management through complaints like these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Millvale',
-        body: 'The townhomes here went up in the 1950s, so their original pipes are old enough for roots to work into clay joints and for cast iron to rust from within. Millvale sits on the western slope of the Mill Creek valley, and on a grade a line that settles unevenly may crack or sink into a belly that holds sewage. Pipes serving several units also gather grease and paper faster than one household’s line would. The worst outcome is a collapse. Each cause takes its own repair, so the camera runs before any plan is drawn up for management.',
+        body: 'The townhomes here went up in the 1950s, so their original pipes are old enough for roots to work into clay joints and for cast iron to rust from within. Millvale sits on the western slope of the Mill Creek valley, and on a grade a line that settles unevenly may crack or sink into a belly that holds sewage. Pipes serving several units also gather grease and paper faster than one household’s line would. Left alone, any of these can end in the worst outcome, a collapse. Because each cause takes its own repair, the camera runs before any plan is drawn up for management.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Millvale',
@@ -41,16 +41,16 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Millvale',
-        body: 'When several units share one pipe, scoping it on a regular schedule finds roots and sags before residents do, and it’s worth doing after any repeat backup or before a property changes hands. Clay generally holds up for 50 to 60 years and cast iron 50 to 75 years, so lines dating from the 1950s merit a look. Planned cleanouts stop grease and soap from hardening inside.',
+        body: 'When several units share one pipe, scoping it on a regular schedule finds roots and sags before residents do, and it’s worth doing after any repeat backup or before a property changes hands. Clay generally holds up for 50 to 60 years and cast iron 50 to 75 years, so lines dating from the 1950s merit a look. Between scopes, planned cleanouts stop grease and soap from hardening inside.',
       },
     ],
     whyTitle: 'Why Property Managers and Residents in Millvale Choose Us for Sewer Repair',
     whyParagraph:
-      'We scope the line before pricing, give management the recording and say which side of the property line the damage falls on. Licensed plumbers plan to city code and camera-check the result.',
+      'We scope the line before pricing, give management the recording and say which side of the property line the damage falls on, so the building knows what it is paying for. Licensed plumbers then plan the repair to city code and camera-check the result when it is done.',
     sharedFaqs: [
       {
         q: 'How does management know the main sewer line is the problem in Millvale?',
-        a: 'Multiple complaints at once. When several units report slow drains, toilets that gurgle while a washer empties or water at a floor drain, the shared pipe is blocked. A single slow sink in a single unit points to that fixture instead.',
+        a: 'Complaints arriving at once are the giveaway. When several units report slow drains, toilets that gurgle while a washer empties or water at a floor drain, the shared pipe is blocked, since every one of those fixtures empties into it. A single slow sink in a single unit points to that fixture instead.',
       },
       {
         q: 'How is sewer repair priced for townhomes in Millvale?',

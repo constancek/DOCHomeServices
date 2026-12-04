@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Emergency plumbing in Indian Hill can mean anything from a corroded prewar line to a failed heater in a house finished last decade, because the housing here spans every era. The typical home dates from 1974, about one in nine went up before 1940, and almost all are owner-occupied detached houses, according to Census figures. So the caller is nearly always the owner. Our plumber shuts the flow down first, and nothing gets repaired until you have accepted a fixed price.',
+    'Emergency plumbing in Indian Hill can mean anything from a corroded prewar line to a failed heater in a house finished last decade, because the housing here spans every era. The typical home dates from 1974, about one in nine went up before 1940, and almost all are owner-occupied detached houses, according to Census figures, which means the person calling us is nearly always the owner. Whatever the age of the house, our plumber shuts the flow down first, and nothing gets repaired until you have accepted a fixed price.',
   emergencyParagraph:
-    'Water running out of a split line over a finished room spreads further into floors, trim and wiring the longer nobody catches it. Pipe in an outside wall can crack when the weather stays below freezing. Most calls get a licensed plumber out that same day, weekends and Sundays included.',
+    'Water running out of a split line over a finished room spreads further into floors, trim and wiring the longer nobody catches it. Winter makes those splits likelier, since pipe in an outside wall can crack when the weather stays below freezing. Whatever caused it, most calls get a licensed plumber out that same day, weekends and Sundays included.',
   commonIntro:
     'With houses built across nearly a century, these four calls come up most around Indian Hill:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Indian Hill',
-        body: 'A tank that starts leaking across a finished floor ranks among the calls we see most from Indian Hill. We repair it where that makes sense or put in a replacement, tank or tankless, the same day when possible. A drain that backs up into a tub or shower, or several fixtures stopping at once, points to a blocked main, which we clear and inspect with a camera if it keeps happening. Toilets that overflow or never stop running get fixed too. Safety first, then the lasting repair.',
+        body: 'A tank that starts leaking across a finished floor ranks among the calls we see most from Indian Hill. We repair it where that makes sense or put in a replacement, tank or tankless, the same day when possible. A drain that backs up into a tub or shower, or several fixtures stopping at once, points to a blocked main, which we clear and inspect with a camera if it keeps happening. Toilets that overflow or never stop running get fixed too. On every one of these calls we make the house safe first, then do the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Indian Hill',

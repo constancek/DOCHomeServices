@@ -4,7 +4,7 @@ export const amberley: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Amberley Village is a detached, owner-lived house from the postwar building boom, and the plumbing reflects that. Census figures put the median house at 1959, with four in ten from 1940 to 1959 and another third from the sixties and seventies. Houses of that vintage were often plumbed in galvanized steel that has spent decades scaling shut, or in early copper that is now pitting at the elbows. We show you the failing spot and settle a written price before opening anything.',
   emergencyParagraph:
-    'If a pipe splits overhead, the main shutoff is your first stop, since water will keep sheeting down the walls until it’s closed. Mold can follow, hardest on asthma sufferers. Amberley’s cold, with a January low around 23°F, freezes lines tucked in outside walls. Most burst lines in Amberley get one of our plumbers that day, weekends as well.',
+    'If a pipe splits overhead, the main shutoff is your first stop, since water will keep sheeting down the walls until it’s closed, and mold can follow, which is hardest on asthma sufferers. Winter adds to the risk, because a January low around 23°F freezes lines tucked in outside walls. In Amberley, most burst lines get one of our plumbers that day, weekends as well.',
   commonIntro:
     'Mid-century houses in Amberley Village usually tip us off to failing pipe through one of these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Amberley',
-        body: 'Age is behind most failures we see in Amberley. Postwar galvanized supply pipe gathers scale on the inside until flow fades and pinholes open at the threaded joints. Early copper can pit where hard turns meet fast water. Cast-iron drains laid in the same years corrode along the bottom, snag debris, and may admit roots through a cracked hub. Stop valves and faucet supplies wear out whatever they connect to. Caustic drain cleaner can push a weak line over the edge. Because each cause takes a different fix, confirming which one is at play comes before any quote.',
+        body: 'Age is behind most failures we see in Amberley. Postwar galvanized supply pipe gathers scale on the inside until flow fades and pinholes open at the threaded joints, and early copper can pit where hard turns meet fast water. Cast-iron drains laid in the same years corrode along the bottom, snag debris, and may admit roots through a cracked hub. Smaller parts give out as well, since stop valves and faucet supplies wear out whatever they connect to, and caustic drain cleaner can push a weak line over the edge. Because each cause takes a different fix, confirming which one is at play comes before any quote.',
       },
       {
         title: 'Pipe Repair or Replacement in Amberley',

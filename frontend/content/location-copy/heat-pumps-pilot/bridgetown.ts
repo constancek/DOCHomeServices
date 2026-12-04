@@ -10,7 +10,7 @@ export const bridgetown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who handles the permit for a heat pump replacement in Bridgetown?',
-      a: 'Bridgetown is unincorporated Green Township, so there’s no village or city building office. Hamilton County handles building permits for the township. We sort out the paperwork a replacement needs and take care of it. Repairing the heat pump you already have is simply priced and done on the visit.',
+      a: 'Hamilton County handles the building permits, because Bridgetown is unincorporated Green Township and has no village or city building office of its own. We sort out the paperwork a replacement needs and take care of it. If you’re only repairing the heat pump you already have, that is simply priced and done on the visit.',
     },
     {
       q: 'My Bridgetown furnace runs all the time but the heat pump outside is quiet. Is that a problem?',
@@ -29,11 +29,11 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Bridgetown calls are solved at the thermostat: if it says cool or off, the heat pump just sits there, so move it to heat. A gray filter gets replaced. Your panel has a breaker for the furnace and one for the unit in the yard; flip back whichever tripped. Sweep snow and leaves off that outdoor unit. On raw, wet days it gives off steam, grows a little frost and rests its fan a few minutes while it defrosts. None of that is a fault. Warm air returning means you can skip us. Phone when ice stays packed in the coil or the furnace won’t step in.',
+        body: 'Plenty of Bridgetown calls are solved at the thermostat: if it says cool or off, the heat pump just sits there, so move it to heat. Next, replace the filter if it has gone gray, then check the panel, which has a breaker for the furnace and one for the unit in the yard, and flip back whichever tripped. Sweep snow and leaves off that outdoor unit while you’re out there. On raw, wet days it gives off steam, grows a little frost and rests its fan a few minutes while it defrosts, and none of that is a fault. If warm air returns after those steps, you can skip us. Phone when ice stays packed in the coil or the furnace won’t step in.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Bridgetown?',
-        body: 'The year the house went up matters less than the year the heat pump did. A lot of 1950s Bridgetown houses got theirs decades later, so a fairly young unit often sits beside an old house. When that younger unit throws a fan motor or a defrost board, fixing it is money well spent. When an aging one has leaked out its refrigerant or the compressor has quit, you get a repair price and a replacement price together. With the furnace behind it, a struggling heat pump tends to show up on the gas bill before you feel it. We handle any replacement permit.',
+        body: 'The year the house went up matters less than the year the heat pump did. A lot of 1950s Bridgetown houses got theirs decades later, so a fairly young unit often sits beside an old house. When that younger unit throws a fan motor or a defrost board, fixing it is money well spent. When an aging one has leaked out its refrigerant or the compressor has quit, you get a repair price and a replacement price together. Watch the gas bill in the meantime: with the furnace behind it, a struggling heat pump hands more of the work to the furnace, so it tends to show up there before you feel it. We handle any replacement permit.',
       },
     ],
     whyTitle: 'Why Bridgetown Homeowners Call Us',
@@ -42,11 +42,11 @@ export const bridgetown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Bridgetown?',
-        a: 'The number comes after the diagnosis, and it’s one flat rate you approve first. A loose wire or a failed contactor is the cheap end; a reversing valve stuck in place or a refrigerant leak is the costly end. No overtime on weekend calls, and financing covers larger jobs.',
+        a: 'The number comes after the diagnosis, as one flat rate you approve first. A loose wire or a failed contactor sits at the cheap end, while a reversing valve stuck in place or a refrigerant leak sits at the costly end. Weekend calls carry no overtime, and financing is there to cover the larger jobs.',
       },
       {
         q: 'Should I repair or replace my Bridgetown heat pump?',
-        a: 'Look at the install date on the outdoor unit. Recent, with a single failed part? Fix it. Older, with a dead compressor or refrigerant that keeps disappearing? We write up replacement next to the repair, and you pick.',
+        a: 'Look at the install date on the outdoor unit first. If it’s recent and a single part has failed, fix it. If it’s older, with a dead compressor or refrigerant that keeps disappearing, we write up replacement next to the repair, and you pick.',
       },
       {
         q: 'Why does my Bridgetown heat pump feel cool in winter?',

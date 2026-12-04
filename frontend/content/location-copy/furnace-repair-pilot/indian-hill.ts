@@ -38,11 +38,11 @@ export const indianHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Indian Hill Homeowners Call Us',
     whyParagraph:
-      'Almost every Indian Hill home is a detached house its owner lives in, and we treat each furnace on its own terms. Our technicians are licensed and background-checked, and you approve a flat-rate price before work starts.',
+      'Nearly every house in Indian Hill stands on its own and is lived in by the person who owns it, so we judge each furnace by what we find. Every technician we send holds a license and has cleared a background check, and nothing starts until you sign off on a flat-rate price.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Indian Hill?',
-        a: 'The cost follows the fault, so we diagnose first. A new igniter is a modest job, and a failed inducer motor or control board costs more. Either way, you see one flat-rate price and approve it before we start, and calling on a weekend doesn’t raise it.',
+        a: 'What you pay depends on what broke, which is why the diagnosis comes before any number. Swapping an igniter is a modest job, while an inducer motor or control board that has failed runs higher. Whichever it turns out to be, we hand you a single flat-rate price to approve before any work, and a weekend call costs no more.',
       },
       {
         q: 'Should I repair or replace the furnace in my Indian Hill home?',

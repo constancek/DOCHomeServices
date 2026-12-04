@@ -31,7 +31,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Amberley',
-        body: 'Slide and rotary dimmers from the 1950s and 60s were built to tame a filament load many times what LEDs draw. Hook LEDs to one and it whines or the lamps waver. Swapping in a dimmer rated for LED cures it, light work and no mystery. Builder toggles, ceiling pans and the cable feeding them may need bringing to present code before new fixtures go up. Recessed housings and cabinet strips take fresh cable, and a remodeled kitchen often earns its own circuit. We pull the permit where one is needed and price the wiring for your approval first.',
+        body: 'Slide and rotary dimmers from the 1950s and 60s were built to tame a filament load many times what LEDs draw. Hook LEDs to one and it whines or the lamps waver. Swapping in a dimmer rated for LED cures it, light work and no mystery. The dimmer is rarely the only old part, though: builder toggles, ceiling pans and the cable feeding them may need bringing to present code before new fixtures go up. Recessed housings and cabinet strips take fresh cable, and a remodeled kitchen often earns its own circuit. We pull the permit where one is needed and price the wiring for your approval first.',
       },
       {
         title: 'LED Color Temperature by Room in Amberley',

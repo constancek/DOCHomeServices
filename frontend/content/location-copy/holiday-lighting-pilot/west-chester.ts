@@ -31,16 +31,16 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in West Chester',
-        body: 'Cold ladders and frosty shingles are the hazard in holiday lighting, and our crew carries all of that risk. Your part is a consultation at the house, where we settle the design and a flat price. Install day follows, and most homes are a single day. Clips are fitted to the gutter or shingle and set to hold through a January storm. The National Weather Service gives October 25 as the normal first freeze, and ice ends safe roof work, so book early. Our calendar fills quickly from November.',
+        body: 'Cold ladders and frosty shingles are the hazard in holiday lighting, and our crew carries all of that risk. Your part is a consultation at the house, where we settle the design and a flat price, and install day follows, a single day at most homes. Clips are fitted to the gutter or shingle and set to hold through a January storm. The weather decides when we can climb, though, since the National Weather Service gives October 25 as the normal first freeze and ice ends safe roof work, so book early, as our calendar fills quickly from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in West Chester',
-        body: 'A garage receptacle can only carry so much, so the display is split across separate circuits and nothing trips at dusk. Each outdoor run sits on GFCI protection, and every joint uses a weather-rated connector. If the lights quit after a rainy evening, press the GFCI reset before anything else. We come back during the season if a stretch fails, and your takedown is dated when you book.',
+        body: 'A garage receptacle can only carry so much, so the display is split across separate circuits and nothing trips at dusk. Each outdoor run sits on GFCI protection, and every joint uses a weather-rated connector to keep water out. Rain can still trip a GFCI, so if the lights quit after a wet evening, press the GFCI reset before anything else. If a stretch fails anyway, we come back during the season to fix it, and your takedown is dated when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Holiday Lighting',
     whyParagraph:
-      'Each display is drawn up around your roofline, shrub bed and driveway. Licensed, insured crews mount commercial-grade sets firmly and balance the circuits. A flat price is approved before we start, and removal goes on the schedule at booking.',
+      'Each display is drawn up around your roofline, shrub bed and driveway, and then our licensed, insured crews mount commercial-grade sets firmly and balance the circuits so the design stays lit. A flat price is approved before we start, and removal goes on the schedule at booking.',
     sharedFaqs: [
       {
         q: 'How is holiday lighting priced for a subdivision house in West Chester?',

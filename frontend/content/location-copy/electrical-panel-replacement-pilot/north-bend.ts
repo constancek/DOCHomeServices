@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'North Bend has two kinds of houses. About three in ten are older places near the river from before 1940, and some still run on fuses or a small original panel. A third were built in 2000 or later, per the Census, and those owners want space for a car charger, a heat pump or a hot tub. We start at the meter base and work in through the feeders and breakers, say when a repair will do, and give a set price before the old panel comes out.',
   emergencyParagraph:
-    'Phone us that day if the panel gives off a burning smell, sparks, buzzes, looks scorched or feels hot, or a breaker refuses to stay on. If river water reached the box, keep away. Flip the breaker off only from a dry spot, without touching anything warm. With smoke, get everyone outside and ring 911. Weekends work the same way.',
+    'Phone us that day if the panel gives off a burning smell, sparks, buzzes, looks scorched or feels hot, or if a breaker refuses to stay on. If river water reached the box, keep away from it entirely. Otherwise, flip the breaker off only from a dry spot, without touching anything warm. If there’s smoke, get everyone outside and ring 911. Weekends work the same way.',
   commonIntro:
     'Down by the river and up the hill among the newer homes and townhouses, these panel problems turn up again and again in North Bend:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in North Bend',
-        body: 'We size the panel to what the house pulls today and what’s planned, such as a charger or an addition, never to the old one’s rating. Trouble at the meter base or in the line from the pole widens the job, and you see that on paper first. The electric utility owns the meter and line, so its crew cuts and restores power for the swap. We file the permit and meet the inspector.',
+        body: 'We size the panel to what the house pulls today and what’s planned, such as a charger or an addition, never to the old one’s rating. If we find trouble at the meter base or in the line from the pole, the job widens, and you see that on paper first. The electric utility owns the meter and line, so its crew cuts and restores power for the swap, while we handle the panel itself, file the permit and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'What signs mean my panel in North Bend is due for replacement?',
-        a: 'Fuses, trips most weeks, lights sagging when a big appliance kicks on, a hot plastic smell or scorch marks. In the newer houses here, it’s more often a full box with no space for a charger circuit. One breaker that keeps tripping while the rest behave is usually a repair.',
+        a: 'The usual signs are fuses still in the box, trips most weeks, lights sagging when a big appliance kicks on, a hot plastic smell or scorch marks. In the newer houses here, the reason is more often a full box with no space for a charger circuit. One breaker that keeps tripping while the rest behave is a different story, and that is usually a repair rather than a new panel.',
       },
       {
         q: 'Why shouldn’t I replace a panel myself in North Bend?',

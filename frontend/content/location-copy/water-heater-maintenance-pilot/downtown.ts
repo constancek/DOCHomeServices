@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Downtown Cincinnati is almost all large apartment and condo buildings. Census figures count 71.6% of homes in buildings with 50 units or more, and renters in 87.3%. That makes most of our maintenance here a tank in a unit closet sitting in a pan, or one big heater the whole building shares. Most units heat with electricity, and many closet tanks are electric too. Condo owners book their own tank; renters go through the office. Price comes before work, and we’ll be plain when a heater isn’t worth the visit.',
+    'Downtown Cincinnati is almost all large apartment and condo buildings: Census figures count 71.6% of homes in buildings with 50 units or more, and renters in 87.3%. That makes most of our maintenance here a tank in a unit closet sitting in a pan, or one big heater the whole building shares. Most units heat with electricity, and many closet tanks are electric too. Who books depends on who owns the tank, so condo owners book their own and renters go through the office. Either way the price comes before work, and we’ll be plain when a heater isn’t worth the visit.',
   commonIntro:
     'A heater shut away in a unit closet gets little attention until it acts up. Signs it’s due:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const downtown: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Downtown Cincinnati. Can I book water heater maintenance?',
-      a: 'No, the management office books it. Ohio’s ORC 5321.04 says a landlord must keep the appliances it supplies safe and working, (A)(4), and supply reasonable hot water, (A)(6). We look after heaters; the lease is between you and the building. Tell the office in writing when hot water runs short or the closet starts banging.',
+      a: 'No, the management office books it. Ohio’s ORC 5321.04 says a landlord must keep the appliances it supplies safe and working, (A)(4), and supply reasonable hot water, (A)(6). So tell the office in writing when hot water runs short or the closet starts banging, and they can bring us in. We look after heaters; the lease is between you and the building.',
     },
   ],
   overrides: {
@@ -27,28 +27,28 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Downtown Cincinnati',
-        body: 'The hose goes from the tank’s drain to the nearest floor drain or pan line, and we flush until the water runs free of grit. That grit is mineral matter from the supply, and once it coats the bottom, the elements or burner heat through it, so you get popping and a hot shower that ends early. The anode, a rod placed there to corrode instead of the tank, is checked, and a spent one priced. The T&P valve is tested and its discharge line followed. Electric: elements and thermostats metered. Gas: burner, pilot, vent, gas connection. Pan, pan drain and supply lines are checked. You okay any repair.',
+        body: 'The hose goes from the tank’s drain to the nearest floor drain or pan line, and we flush until the water runs free of grit. That grit is mineral matter from the supply, and once it coats the bottom, the elements or burner heat through it, so you get popping and a hot shower that ends early. Next we check the anode, a rod placed there to corrode instead of the tank, and price a new one if it is spent. The T&P valve is tested and its discharge line followed to where it ends. On an electric heater we meter the elements and thermostats, and on a gas heater we look over the burner, pilot, vent and gas connection. The pan, pan drain and supply lines are checked last, and you okay any repair before we make it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Downtown, the visit makes sense when a unit tank has run for years with no flush, when you bought the condo and the seller had no service history, when popping or rumbling has just shown up, or when a manager wants a whole floor done at once. It makes no sense for a tank whose body is already leaking. In a tower that’s a replacement to schedule now, not a flush. Rust-tinted hot water or a heater at the end of the line gets the same honest answer: spend on the new one. Owners with a nearby drain can let off a pail between visits. We recommend it yearly.',
+        body: 'Downtown, the visit makes sense when a unit tank has run for years with no flush, when you bought the condo and the seller had no service history, when popping or rumbling has just shown up, or when a manager wants a whole floor done at once. It makes no sense for a tank whose body is already leaking, because in a tower that’s a replacement to schedule now, not a flush. Rust-tinted hot water or a heater at the end of the line gets the same honest answer: spend on the new one. Between our visits, owners with a nearby drain can let off a pail, and we recommend a full service yearly.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Downtown Cincinnati',
-        body: 'In units that heat with electricity, the tank is usually electric as well, so each element gets metered after the flush and the anode inspection. A gas tank gets its burner and vent examined instead. Tankless heaters, where a unit has one, are descaled: cleaning solution circulates through the heat exchanger for a while, then the inlet filter is rinsed. Big shared heaters are planned with management. At replacement, tankless can free closet space.',
+        body: 'In units that heat with electricity, the tank is usually electric as well, so each element gets metered after the flush and the anode inspection, while a gas tank gets its burner and vent examined instead. Tankless heaters, where a unit has one, are descaled: cleaning solution circulates through the heat exchanger for a while, then the inlet filter is rinsed. Big shared heaters serve many units at once, so that work is planned with management. When a tank does reach replacement, going tankless can free closet space.',
       },
     ],
     whyTitle: 'Why Condo Owners and Managers in Downtown Cincinnati Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Closet tanks in condo towers and converted older buildings, plus shared heaters that managers plan around, keep us busy in Downtown Cincinnati. Licensed, insured, background-checked technicians, and a flat price approved first.',
+      'Closet tanks in condo towers and converted older buildings, plus shared heaters that managers plan around, keep us busy in Downtown Cincinnati. The technicians who handle them are licensed, insured and background-checked, and a flat price is approved before any work.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Downtown Cincinnati?',
-        a: 'One flat figure, quoted before work. It depends on the kind of heater and fuel, and on logistics: a closet tucked behind stacked laundry on an upper floor, with the service elevator reserved ahead, is slower than an open utility room. You approve the number first.',
+        a: 'It’s one flat figure, quoted before work, and it depends on the kind of heater and fuel as well as on logistics. A closet tucked behind stacked laundry on an upper floor, with the service elevator reserved ahead, takes longer than an open utility room, and the quote reflects that. You approve the number first.',
       },
       {
         q: 'How often should a condo’s water heater get serviced?',
-        a: 'Yearly. Popping or rumbling earlier than that means grit on the bottom, worth a visit right then. Building managers can set every unit on one annual date so residents get one notice and the elevator is reserved once.',
+        a: 'Yearly. If popping or rumbling starts earlier than that, it means grit is building on the bottom, and it’s worth a visit right then. Building managers can set every unit on one annual date so residents get one notice and the elevator is reserved once.',
       },
       {
         q: 'Can I flush the water heater in my unit myself?',

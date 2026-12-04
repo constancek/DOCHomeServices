@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run is mostly detached houses from the 1960s and 1970s. The Census Bureau dates the median home to 1974 and counts none older than 1940, and nearly nine in ten are lived in by their owners. Outlet calls here seldom mean ancient wiring. They mean a 1970s kitchen with two counter receptacles, a garage nobody gave GFCI protection, or a den that wants USB charging. We check the receptacle, its circuit and your panel, admit it when a reset was the cure, and fix a price before starting.',
+    'Pleasant Run is mostly detached houses from the 1960s and 1970s. The Census Bureau dates the median home to 1974 and counts none older than 1940, and nearly nine in ten are lived in by their owners. Because of that, outlet calls here seldom mean ancient wiring. They tend to mean a 1970s kitchen with two counter receptacles, a garage nobody gave GFCI protection, or a den that wants USB charging. We check the receptacle, its circuit and your panel, admit it when a reset was the cure, and fix a price before starting any work beyond that.',
   emergencyParagraph:
     'We offer same-day help on most calls, weekends too, for a receptacle gone hot or brown, a sparking or smoking switch, a burning odor, a plug welded in place, a shock, or a breaker that trips again after reset. Kill that circuit only if the panel is dry and safe. Smoke or flame means leaving and phoning 911.',
   commonIntro: 'Here’s what we’re usually called about in Pleasant Run:',
@@ -28,7 +28,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Pleasant Run',
-        body: 'Picture two meters inside every GFCI, one on the current heading out and one on the current heading home. If the readings part ways, current has slipped onto another path, sometimes a person’s body, and the device opens the circuit in a hurry. Water doesn’t trip it directly; wet hands and damp cords are simply how most leaks get started. The code list covers garages, kitchens, bathrooms, basements and outdoor receptacles. Around Pleasant Run, we most often add it to attached garages, unfinished basements and the patio outlet. USB receptacles earn a spot by the bed or a kitchen desk where phones charge overnight.',
+        body: 'Picture two meters inside every GFCI, one on the current heading out and one on the current heading home. If the readings part ways, current has slipped onto another path, sometimes a person’s body, and the device opens the circuit in a hurry. Water doesn’t trip it directly; wet hands and damp cords are simply how most leaks get started. The code list covers garages, kitchens, bathrooms, basements and outdoor receptacles. Around Pleasant Run, we most often add GFCI protection to attached garages, unfinished basements and the patio outlet. While we have the covers off, USB receptacles earn a spot by the bed or a kitchen desk where phones charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Pleasant Run',
@@ -36,7 +36,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Pleasant Run',
-        body: 'For any house in Pleasant Run, adding circuits starts with testing the panel and the wiring it feeds. A full panel or a circuit already working too hard gets pointed out, priced on the same sheet as the outlets, and left for you to decide; Electrical Panel Replacement and Home Rewiring describe those jobs. Everything is installed to code, and Inspection Bureau, Inc. (IBI) inspects the work wherever a permit applies.',
+        body: 'For any house in Pleasant Run, adding circuits starts with testing the panel and the wiring it feeds, because new outlets are only as sound as the circuit behind them. If the panel is full or a circuit is already working too hard, we point it out and price that fix on the same sheet as the outlets, and the decision stays with you; Electrical Panel Replacement and Home Rewiring describe those jobs. Everything is installed to code, and Inspection Bureau, Inc. (IBI) inspects the work wherever a permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Switches and Outlets',

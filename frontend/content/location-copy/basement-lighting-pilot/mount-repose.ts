@@ -27,7 +27,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mount Repose',
-        body: 'In Mount Repose, even a basement with good headroom looks better with recessed fixtures, which tuck into the ceiling, keep sightlines tidy and light the room without bulky globes. We use LED trims for brightness that holds year after year, lower running cost than older bulbs and little added heat below grade. With joists exposed, housings go up before the drywall does. Our steps run in order. We ask how you’ll use the room, check layout and height, decide placement and cable paths, then install, test the brightness and confirm code.',
+        body: 'In Mount Repose, even a basement with good headroom looks better with recessed fixtures, which tuck into the ceiling, keep sightlines tidy and light the room without bulky globes. We use LED trims for brightness that holds year after year, lower running cost than older bulbs and little added heat below grade. Timing matters with these, because while the joists are exposed the housings go up before the drywall does, which beats cutting into a finished ceiling later. The job follows a set order. We ask how you’ll use the room, check layout and height, decide placement and cable paths, then install, test the brightness and confirm code.',
       },
       {
         title: 'Basement Lighting Layouts in Mount Repose',
@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mount Repose',
-        body: 'Poured and block foundations still breathe ground moisture, so fixtures near them carry a damp rating and the circuit may need GFCI protection. Houses from the 1980s on often have spare breaker spaces, but basement lights tacked onto a shared circuit may need their own. A house on oil heat may also have an old burner circuit we keep separate. We look over the panel first and spell out any extra cost before starting.',
+        body: 'Poured and block foundations still breathe ground moisture, so fixtures near them carry a damp rating and the circuit may need GFCI protection. Houses from the 1980s on often have spare breaker spaces, but basement lights tacked onto a shared circuit may need their own, and a house on oil heat may also have an old burner circuit we keep separate. So we look over the panel first and spell out any extra cost before starting.',
       },
     ],
     whyTitle: 'Why Families in Mount Repose Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to light a basement in Mount Repose?',
-        a: 'We price by the fixture, adjusted for layout, for bare framing versus drywall and for any new circuit the panel needs. Exposed joists keep it lower. The total is flat and agreed before we begin, and qualifying homeowners can spread it out with financing.',
+        a: 'We price by the fixture, then adjust for layout, for bare framing versus drywall and for any new circuit the panel needs, and exposed joists keep the total lower since the lights mount straight to them. That total is flat and agreed before we begin, and qualifying homeowners can spread it out with financing.',
       },
       {
         q: 'How quickly can basement lighting go in at a house in Mount Repose?',

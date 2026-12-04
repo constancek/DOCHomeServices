@@ -31,16 +31,16 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Fort Wright',
-        body: 'Owners in Fort Wright can work through the easy stuff before booking. Go over the blade and bracket screws, even out the blades using the kit tucked in most fan cartons, put a fresh cell in the remote, and look at both the chain and the wall switch. The direction slider on the motor is yours to flip. Bring a licensed electrician in for a box with no fan rating, wiring or a switch that has to be added, a sloped or high ceiling, and any fan that hums, smells hot or sets the lights flickering. Recessed Lighting can go in on the same trip.',
+        body: 'Owners in Fort Wright can work through the easy stuff before booking. Go over the blade and bracket screws, even out the blades using the kit tucked in most fan cartons, put a fresh cell in the remote, and look at both the chain and the wall switch. The direction slider on the motor is yours to flip. Bring a licensed electrician in for a box with no fan rating, wiring or a switch that has to be added, a sloped or high ceiling, and any fan that hums, smells hot or sets the lights flickering. Since that visit already puts an electrician on the ceiling, Recessed Lighting can go in on the same trip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Fort Wright',
-        body: 'In Fort Wright, a sloped family room traps warm air at its peak while the lower rooms of the house stay cool. Through winter, set the fan to reverse and keep it slow. Heat moves from the ceiling back down to the chairs, the temperature steadies, and the furnace eases off a little. Properly hung, the fan is safe through both seasons.',
+        body: 'In Fort Wright, a sloped family room traps warm air at its peak while the lower rooms of the house stay cool. A ceiling fan can send that heat back where people sit if, through winter, you set it to reverse and keep it slow. Heat moves from the ceiling back down to the chairs, the temperature steadies, and the furnace eases off a little. Properly hung, the fan is safe through both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Ceiling Fans',
     whyParagraph:
-      'A fan outweighs a light and never stops moving while it runs. In Fort Wright, a licensed electrician checks the box and wiring first, says when rebalancing will do, and hangs the fan to code at an agreed price.',
+      'A fan outweighs a light and never stops moving while it runs, so the box and wiring holding it carry more strain. In Fort Wright, a licensed electrician checks both first, says when rebalancing will do, and hangs the fan to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'How much does it cost to hang a ceiling fan in Fort Wright?',

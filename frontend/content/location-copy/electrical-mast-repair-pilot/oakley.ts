@@ -33,11 +33,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Oakley',
-        body: 'Bad weather causes more mast calls in Oakley than anything else. When a heavy branch settles onto the drop, the pole shrugs it off, so the mast absorbs the strain and bows. Hard wind works on a mast the same way across many storms. After enough bending, the roof boot or drop clamp loosens, rain gets an opening, and the utility declines to reconnect until a repair is made. Damage on your side of the connection goes through homeowner’s insurance, not the utility. Once branches stop falling, a look up from the driveway tells you if the pipe is still plumb.',
+        body: 'Bad weather causes more mast calls in Oakley than anything else. When a heavy branch settles onto the drop, the pole shrugs it off, so the mast absorbs the strain and bows, and hard wind works on a mast the same way across many storms. After enough bending, the roof boot or drop clamp loosens, rain gets an opening, and the utility declines to reconnect until a repair is made. Because that damage sits on your side of the connection, it goes through homeowner’s insurance, not the utility. Once branches stop falling, a look up from the driveway tells you if the pipe is still plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Oakley',
-        body: 'Start at the attachment point where the overhead wires end at the house. Everything toward the pole belongs to the utility, and so does the meter. The mast, weatherhead, riser, entrance cable and meter box are yours. The utility kills the service, we generally finish in a single day, Inspection Bureau, Inc. (IBI) inspects for the city and only then is power restored, so our permit goes in at booking.',
+        body: 'Start at the attachment point where the overhead wires end at the house. Everything toward the pole belongs to the utility, and so does the meter, while the mast, weatherhead, riser, entrance cable and meter box are yours. Because the work sits on your side, the order is fixed: the utility kills the service, we generally finish in a single day, Inspection Bureau, Inc. (IBI) inspects for the city and only then is power restored, so our permit goes in at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Choose Us for Mast Repair',

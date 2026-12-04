@@ -28,7 +28,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in South Cumminsville',
-        body: 'Inside a GFCI, a small sensor keeps comparing the current going out to an appliance with the current coming back. If the return runs short, current is leaking another way, maybe through someone at the sink, and the device shuts off quickly. Water starts most of those leaks, but current is what it watches. Code requires GFCIs in kitchens, bathrooms, basements, garages and outside. Around South Cumminsville, the pre-war houses are where they’re usually missing, from the basement laundry tub to the original kitchen counter. USB receptacles are a simple add in either kind of house, wherever phones and tablets charge.',
+        body: 'Inside a GFCI, a small sensor keeps comparing the current going out to an appliance with the current coming back. If the return runs short, current is leaking another way, maybe through someone at the sink, and the device shuts off quickly. Water starts most of those leaks, but current is what it watches. Code requires GFCIs in kitchens, bathrooms, basements, garages and outside. Around South Cumminsville, the pre-war houses are where they’re usually missing, from the basement laundry tub to the original kitchen counter. While we’re at those outlets in either kind of house, USB receptacles are a simple add wherever phones and tablets charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in South Cumminsville',
@@ -36,12 +36,12 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in South Cumminsville',
-        body: 'Before any receptacle is added to an older house in South Cumminsville, the panel and wiring get tested. Short capacity or wire too old to extend safely gets explained and priced alongside the outlets; Home Rewiring and Electrical Panel Replacement cover those jobs. The decision is yours. Installs meet code, and Inspection Bureau, Inc. (IBI) inspects city electrical work where a permit is required.',
+        body: 'Before any receptacle is added to an older house in South Cumminsville, the panel and wiring get tested. If capacity is short or the wire is too old to extend safely, we explain it and price the fix alongside the outlets, through Home Rewiring or Electrical Panel Replacement, and the decision is yours. Installs meet code, and Inspection Bureau, Inc. (IBI) inspects city electrical work where a permit is required.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Switches and Outlets',
     whyParagraph:
-      'Old house or new, a licensed electrician meters the outlet, follows the circuit and checks the panel before any price. If a reset or one device fixes it, you hear it, and every device is grounded to code as approved.',
+      'Old house or new, a licensed electrician meters the outlet, follows the circuit and checks the panel before any price, so the quote covers the real problem. If a reset or one device fixes it, you hear it, and every device is grounded to code as approved.',
     sharedFaqs: [
       {
         q: 'How much will outlet work cost in South Cumminsville?',

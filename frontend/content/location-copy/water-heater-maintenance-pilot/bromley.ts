@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is small, 389 homes by Census figures, and 51.7% of them were standing by 1939. Almost every one is a detached house, so the heater lives in a basement close to the river, beside old venting and a gas line, with a drain valve that may have sat untouched for years; we work it gently before flushing. Gas is common in town. Newer houses go faster. Either way you hear the price before we begin, and if the tank isn’t worth a service, we’ll tell you.',
+    'Bromley is small, 389 homes by Census figures, and 51.7% of them were standing by 1939. Almost every one is a detached house, and with gas common in town, the heater usually lives in a basement close to the river, beside old venting and a gas line, with a drain valve that may have sat untouched for years, so we work it gently before flushing. Newer houses go faster. Either way you hear the price before we begin, and if the tank isn’t worth a service, we’ll tell you.',
   commonIntro:
     'These usually bring us to a working water heater in Bromley:',
   localFaqs: [
     {
       q: 'Floodwater got into our basement in Bromley. What do we do about the water heater?',
-      a: 'Book it as a repair. If the water touched the burner, gas valve or controls, keep it unlit until a technician has opened it up, and be ready for a replacement. The mayor put the April 2025 count at 20 to 30 flooded basements in Bromley. A heater that stayed dry can get a normal service once things settle.',
+      a: 'Book it as a repair. If the water touched the burner, gas valve or controls, keep it unlit until a technician has opened it up, and be ready for a replacement. You won’t be the only one: the mayor put the April 2025 count at 20 to 30 flooded basements in Bromley. A heater that stayed dry can get a normal service once things settle.',
     },
     {
       q: 'I rent a house in Bromley. Who books the water heater service?',
-      a: 'Your landlord does, since they own the tank. Write to them if it’s rumbling or the hot water is short. We service water heaters, not leases, and we book with the owner. Someone who owns two or three houses in town can have every tank seen on the same trip.',
+      a: 'Your landlord does, since they own the tank. If it’s rumbling or the hot water runs short, write to them and say so, because we service water heaters, not leases, and we book with the owner. A landlord who owns two or three houses in town can have every tank seen on the same trip.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A service pays for a tank that heats fine yet has never been drained, for a house bought without a scrap of paperwork, or for a heater where crackling has only just begun. Landlords with a house or two in Bromley can cover both tanks on one trip. It doesn’t pay for a tank weeping through its shell: that one is done, flush or not, and we’d price a replacement. Rusty hot water, or a heater clearly at its end, gets the same honest steer toward saving for the new one. We book most tanks once a year.',
+        body: 'A service pays for a tank that heats fine yet has never been drained, for a house bought without a scrap of paperwork, or for a heater where crackling has only just begun. We book most tanks once a year, and landlords with a house or two in Bromley can cover both tanks on one trip. It doesn’t pay for a tank weeping through its shell: that one is done, flush or not, and we’d price a replacement. Rusty hot water, or a heater clearly at its end, gets the same honest steer toward saving for the new one.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Bromley',
-        body: 'A tank in Bromley gets drained, flushed and its anode checked. Tankless heaters are descaled by circulating a cleaning solution through the heat exchanger, and their inlet filter is rinsed. Gas service is common here, so burner and vent checks are routine; an electric unit has its elements and wiring tested instead. Tankless is one idea for later, mentioned once and left with you.',
+        body: 'A tank in Bromley gets drained and flushed, and its anode is checked. Tankless heaters get a different routine: we descale them by circulating a cleaning solution through the heat exchanger and rinse their inlet filter. Fuel shapes the rest of the visit. Gas service is common here, so burner and vent checks are routine, while an electric unit has its elements and wiring tested instead. If you’re on a tank, tankless is one idea for later, mentioned once and left with you.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Bromley is a small city of older houses near the river, and their basement tanks are what we service there. Licensed and insured technicians, background checks and drug tests on every employee, and the price approved first.',
+      'Bromley is a small city of older houses near the river, and the basement tanks in those houses are what we service there. Every technician is licensed and insured, every employee passes background checks and drug tests, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'How much does water heater maintenance cost in Bromley?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'South Lebanon is a young town, plumbing-wise. Census figures peg the median home at 2007, and roughly two of every three were framed after 2000, so our calls skew toward a crimp joint seeping in a vanity, a shower that scalds the moment a toilet refills, or a laundry valve dribbling onto vinyl. The old core along the Little Miami adds houses whose faucets have simply given up. Around three in four homes are detached and owner-lived. You get the diagnosis and a locked price before we begin.',
+    'South Lebanon is a young town, plumbing-wise. Census figures peg the median home at 2007, and roughly two of every three were framed after 2000, so our calls skew toward a crimp joint seeping in a vanity, a shower that scalds the moment a toilet refills, or a laundry valve dribbling onto vinyl. The old core along the Little Miami adds houses whose faucets have simply given up. Around three in four homes are detached and owner-lived, so we usually work directly with the person living there, and you get the diagnosis and a locked price before we begin.',
   emergencyParagraph:
-    'If a laundry hose blows or an upstairs toilet keeps pouring, the subfloor drinks it and the drywall below starts to bulge, with more ruin each hour. Older parents can go down hard on wet tile. Kill the main. The National Weather Service marks October 25 as the usual first freeze. Most jobs get done that day, weekends too.',
+    'If a laundry hose blows or an upstairs toilet keeps pouring, the subfloor drinks it and the drywall below starts to bulge, with more ruin each hour, and older parents can go down hard on wet tile. Kill the main first. Frozen lines join the list once cold weather settles in, and the National Weather Service marks October 25 as the usual first freeze. Most jobs get done that day, weekends too.',
   commonIntro:
     'With so much built this century in South Lebanon, the trouble usually starts at a joint, a valve or a hookup, and shows up like this.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const southLebanon: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who figure out why a joint or valve let go, explain it before touching anything and lock the price first. In South Lebanon, most visits end that afternoon, with the fix proven dry.',
+      'Our licensed plumbers figure out why a joint or valve let go, explain it before touching anything and lock the price first. In South Lebanon, most visits end that afternoon, with the fix proven dry.',
     sharedFaqs: [
       {
         q: 'What sort of work counts as plumbing repair in South Lebanon?',
@@ -50,7 +50,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'How do plumbing repair prices work in South Lebanon?',
-        a: 'We diagnose first, then give one locked price set by your house and the fix. You okay it before a tool comes out. A single bad joint gets a price to match, and the figure stays put however long the job runs.',
+        a: 'We diagnose first, then give one locked price set by your house and the fix, and you okay it before a tool comes out. A single bad joint gets a price to match its size, and the figure stays put however long the job runs.',
       },
       {
         q: 'Are toilets part of plumbing repair in South Lebanon?',

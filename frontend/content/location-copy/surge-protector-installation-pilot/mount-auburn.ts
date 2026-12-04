@@ -35,7 +35,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mount Auburn',
-        body: 'The device wants a free slot and a short run to the main lugs, which crowded panels in old houses here don’t always have. When the box is packed or failing, Electrical Panel Replacement gets its own price and you decide. Installation follows the electrical code and the manufacturer’s directions. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for city addresses, and we arrange that part.',
+        body: 'The device wants a free slot and a short run to the main lugs, which crowded panels in old houses here don’t always have. When the box is packed or failing, Electrical Panel Replacement gets its own price alongside the protector, and you decide whether to do both. Either way, installation follows the electrical code and the manufacturer’s directions. For city addresses, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we arrange that part with them.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Mount Auburn Choose Us for Surge Protection',

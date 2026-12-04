@@ -4,7 +4,7 @@ export const campWashington: LocationServiceCopy = {
   localParagraph:
     'Nearly every water heater we install in Camp Washington goes into an old building. Census figures show 88.9% of units here were built in 1939 or earlier, and none were reported from 1980 on, so the tank sits in a basement with an old flue, old gas piping and a stair that wasn’t built for appliances. Of occupied homes, 79.4% are rented, often in two-family houses or small apartment buildings with a heater per unit. We price the whole job, removal included, before we start.',
   emergencyParagraph:
-    'Water leaving the tank: spin the cold-side valve closed, then its gas handle or breaker. Gas smell in the basement: go out without touching a switch or flame and phone the utility from the sidewalk. A sounding carbon monoxide detector sends everybody outdoors first. Little ones and older or ailing people struggle most. Same-day tank swaps are normal, weekends included.',
+    'If water is leaving the tank, spin the cold-side valve closed, then turn its gas handle or switch off its breaker. If you smell gas in the basement, go out without touching a switch or flame and phone the utility from the sidewalk. A sounding carbon monoxide detector sends everybody outdoors first. Little ones and older or ailing people struggle most without hot water, so same-day tank swaps are normal for us, weekends included.',
   commonIntro:
     'In the pre-1940 houses and small apartment buildings of Camp Washington, these signs usually mean the tank is done:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const campWashington: LocationServiceCopy = {
     },
     {
       q: 'Our basement in Camp Washington took on water. Does the heater need replacing?',
-      a: 'If water reached the burner or controls, don’t run it; a gas heater that sat in water needs replacing, not a restart. Report a backup caused by the public sewer to the Metropolitan Sewer District within 48 hours. We check the heater, price a new one if needed, and pull the City of Cincinnati permit.',
+      a: 'If water reached the burner or controls, don’t run it, because a gas heater that sat in water needs replacing, not a restart. If the backup came from the public sewer, report it to the Metropolitan Sewer District within 48 hours. We then check the heater, price a new one if it\'s needed, and pull the City of Cincinnati permit for the install.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Camp Washington',
-        body: 'Choose the size from the people and baths on that tank, since an old label only tells you what someone guessed years ago. Gas service is common in Camp Washington, and a basement heater on gas usually stays on gas after we check the flue and the gas line. If the old chimney or flue can’t vent a new heater safely, we tell you and include the fix in the price. Tankless rarely suits these basements. When a part will do, such as a thermocouple or gas valve, we repair it instead. We carry the old tank out.',
+        body: 'Choose the size from the people and baths on that tank, since an old label only tells you what someone guessed years ago. Gas service is common in Camp Washington, and a basement heater on gas usually stays on gas after we check the flue and the gas line. If the old chimney or flue can’t vent a new heater safely, we tell you and include the fix in the price. Tankless rarely suits these basements. When a part will do, such as a thermocouple or gas valve, we repair it instead of replacing the heater, and when a new one does go in, we carry the old tank out.',
       },
       {
         title: 'Financing a New Water Heater in Camp Washington',

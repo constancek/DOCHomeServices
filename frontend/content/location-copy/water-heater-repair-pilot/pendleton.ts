@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Water heater repair in Pendleton mostly means old buildings. Census figures show 80.4% of homes went up in 1939 or earlier, and most sit in rowhouses, doubles and small apartment buildings, so the heater is often wedged into a basement corner or a unit closet with aging vent pipe and stiff shutoff valves. The handful of new condos built since 2010 call us for a failed part instead. Census figures also show 61.1% of homes are rented. We locate the problem and price it before touching anything.',
+    'Water heater repair in Pendleton mostly means old buildings. Census figures show 80.4% of homes went up in 1939 or earlier, and most sit in rowhouses, doubles and small apartment buildings, so the heater is often wedged into a basement corner or a unit closet with aging vent pipe and stiff shutoff valves. The handful of new condos built since 2010 call us for a failed part instead. Census figures also show 61.1% of homes are rented, so many of these calls come from landlords with tenants waiting on hot water. Whoever calls, we locate the problem and price it before touching anything.',
   emergencyParagraph:
-    'In Pendleton, a leaking tank gets its cold inlet valve closed first, then its gas or breaker. If you smell gas, go outside, relight nothing and call the utility. A CO alarm means get everyone out. Babies, older relatives and anyone sick feel a no-hot-water day fast, and we come the same day on most calls, weekends included.',
+    'In Pendleton, a leaking tank gets its cold inlet valve closed first, then its gas or breaker. If you smell gas, go outside, relight nothing and call the utility, and if a CO alarm sounds, get everyone out. Babies, older relatives and anyone sick feel a no-hot-water day fast, which is why we come the same day on most calls, weekends included.',
   commonIntro:
     'Pendleton water heaters range from tanks squeezed into pre-1940 rowhouse basements to small electric units in new condos. These come up most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const pendleton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pendleton Landlords and Residents Call Us',
     whyParagraph:
-      'Pendleton buildings put water heaters in tight, old spaces, and we work in them all the time. Licensed, drug-tested technicians, flat-rate prices the owner approves first and no overtime fees on weekends.',
+      'Buildings in Pendleton put water heaters in tight, old spaces, and we work in them all the time. The technicians who come out are licensed and drug-tested, the owner approves a flat-rate price first, and weekends carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is water heater repair in Pendleton?',

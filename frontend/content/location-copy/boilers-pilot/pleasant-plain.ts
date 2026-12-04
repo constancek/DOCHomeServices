@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In Pleasant Plain, a few minutes in the basement can settle it. A radiator cool on top but warm below has air inside; a radiator key lets it out. On hot water heat, check the dial after and refill if it dropped. Turn the thermostat to heat, flip the boiler switch on, and on an oil boiler see that the tank isn’t empty. Warm house again means no visit. We’re needed for pressure that won’t stay up, a puddle by the boiler or a valve, banging or kettling, a lockout code, or a zone that never warms. If the carbon monoxide alarm sounds, get everyone outside before calling anyone.',
+        body: 'In Pleasant Plain, a few minutes in the basement can settle it. A radiator cool on top but warm below has air inside, and a radiator key lets it out; on hot water heat, check the pressure dial afterward and refill if it dropped. Then turn the thermostat to heat, flip the boiler switch on, and on an oil boiler see that the tank isn’t empty. A warm house again means no visit. We’re needed for pressure that won’t stay up, a puddle by the boiler or a valve, banging or kettling, a lockout code, or a zone that never warms. If the carbon monoxide alarm sounds, get everyone outside before calling anyone.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Pleasant Plain?',
@@ -38,7 +38,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Plain Homeowners Call Us',
     whyParagraph:
-      'Most Pleasant Plain homes are owner-occupied, and nearly all of them went up before 1960. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat-rate price before any work begins.',
+      'Most homes in Pleasant Plain are owner-occupied, and nearly all of them went up before 1960, so the owner is usually the one we meet at the door. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat-rate price before any work begins.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Pleasant Plain?',

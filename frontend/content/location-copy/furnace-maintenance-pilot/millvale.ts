@@ -27,11 +27,11 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Millvale',
-        body: 'In the townhomes here, the furnace usually stands in a tight utility closet, so we line up access with the tenant before the day. With the panel off, we check the filter and drop in a new one if it’s caked, clean the blower wheel and listen to the motor bearings, and test the thermostat wiring back to the control board. The high-limit switch gets tested on every unit. Electric furnaces get each element and sequencer metered. Gas units add flame, igniter, flame rod, inducer pressure switch, heat exchanger and flue. Each runs one complete heat call before we close it up. Owners see repair prices first.',
+        body: 'In the townhomes here, the furnace usually stands in a tight utility closet, so we line up access with the tenant before the day. With the panel off, we check the filter and drop in a new one if it’s caked, clean the blower wheel and listen to the motor bearings, and test the thermostat wiring back to the control board. The high-limit switch gets tested on every unit. After that the checks depend on the fuel: electric furnaces get each element and sequencer metered, while gas units add flame, igniter, flame rod, inducer pressure switch, heat exchanger and flue. Each runs one complete heat call before we close it up, and owners see repair prices first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners and managers get value from a fall round when nobody has a record of the last service, when a building has just been bought, or when tenants report a hot-dust smell that hasn’t faded, a new rattle or squeal, or heat that clicks on and off in short bursts. It’s poor value on a unit serviced within the year that runs fine. One that’s quit heating needs Furnace Repair; one with a known cracked heat exchanger needs replacing more than a tune-up. Plenty of electric heat in Millvale is really a heat pump, which needs heat pump service. Tenants help by keeping vents uncovered and reporting filthy filters.',
+        body: 'Owners and managers get value from a fall round when nobody has a record of the last service, when a building has just been bought, or when tenants report a hot-dust smell that hasn’t faded, a new rattle or squeal, or heat that clicks on and off in short bursts. On a unit serviced within the year that runs fine, it’s poor value. Some furnaces need something other than a tune-up: one that’s quit heating needs Furnace Repair, and one with a known cracked heat exchanger needs replacing. Plenty of electric heat in Millvale is really a heat pump, which calls for heat pump service instead. Between visits, tenants help by keeping vents uncovered and reporting filthy filters.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Millvale',
@@ -44,7 +44,7 @@ export const millvale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price furnace maintenance for several units in Millvale?',
-        a: 'Each furnace gets a flat price, and a block of units goes on a single quote before anyone picks up a tool. Fuel and how the closet opens up set the number. Anything broken we find is priced unit by unit and waits for the owner’s yes.',
+        a: 'Each furnace gets a flat price, and a block of units goes on a single quote before anyone picks up a tool. What sets the number for each unit is its fuel and how easily the closet opens up for the technician to work. Anything broken we find along the way is priced unit by unit and waits for the owner’s yes before it gets fixed.',
       },
       {
         q: 'How often should rental furnaces in Millvale be serviced?',
@@ -52,7 +52,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'What can tenants and owners do between furnace visits?',
-        a: 'Tenants: keep beds and couches off the floor vents, put fresh batteries in the thermostat and tell management when a filter looks black. Owners: change filters that are dirty and keep the utility closet empty of storage. The burner panel and the gas valve are for a technician, never a tenant or handyman.',
+        a: 'Tenants can keep beds and couches off the floor vents, put fresh batteries in the thermostat and tell management when a filter looks black. Owners should change filters that are dirty and keep the utility closet empty of storage so the unit stays easy to reach. Anything beyond that, including the burner panel and the gas valve, is for a technician, never a tenant or handyman.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'St. Bernard was built up around the Ivorydale plant, and the houses show it. Census figures put the median home at 1955, with 32.6% built before 1940 and 17.6% of units in two-family buildings. So many installs are in doubles, where two condensers have to fit on one lot, or in older houses with ducts fitted long after the plaster. The postwar houses usually have ductwork worth reusing. You get a flat price up front, and you’ll hear it if a repair is the smarter move.',
   emergencyParagraph:
-    'Elderly neighbors, toddlers and people with lung or heart problems struggle first when a house holds heat. Cincinnati’s normal July high is 86F, the National Weather Service reports. If the indoor unit leaks through a ceiling, shut it off at the thermostat. A failed system can usually be replaced the day you call with the equipment in stock, weekends included.',
+    'Elderly neighbors, toddlers and people with lung or heart problems struggle first when a house holds heat, and Cincinnati’s normal July high is 86F, the National Weather Service reports. If the indoor unit leaks through a ceiling, shut it off at the thermostat so the water stops while you wait. When the equipment is in stock, a failed system can usually be replaced the day you call, weekends included.',
   commonIntro:
     'In St. Bernard, doubles, apartments and older houses give a few familiar signs before the AC is past saving.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in St. Bernard, and When a Repair Will Do',
-        body: 'Forget the age of the house for a minute and look at the AC. A reasonably new unit with a single failure, like a bulged capacitor, a fan motor that hums without turning, a contactor that sticks or a small leak at a brazed joint, is cheaper to repair, and we’ll quote that. Once the compressor has shorted, or the coil leaks so often that refilling it is a habit, a new system is the better spend. Stacked-up repair bills, scarce parts and a top floor that never cools say the same. Owners here sometimes replace in spring rather than wait on July. We price both.',
+        body: 'Forget the age of the house for a minute and look at the AC. A reasonably new unit with a single failure, like a bulged capacitor, a fan motor that hums without turning, a contactor that sticks or a small leak at a brazed joint, is cheaper to repair, and we’ll quote that. Once the compressor has shorted, or the coil leaks so often that refilling it is a habit, a new system is the better spend. Stacked-up repair bills, scarce parts and a top floor that never cools say the same. Owners here sometimes replace in spring rather than wait on July, and in every case we price both.',
       },
       {
         title: 'Choosing the Right New AC in St. Bernard',
@@ -42,11 +42,11 @@ export const stBernard: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for AC Installation',
     whyParagraph:
-      'Doubles with two systems, older houses with retrofitted ducts and small apartment buildings make up much of what we install in St. Bernard. Technicians are licensed, insured and drug-tested, and the flat price comes before any panel comes off.',
+      'Doubles with two systems, older houses with retrofitted ducts and small apartment buildings make up much of what we install in St. Bernard, so our technicians arrive knowing those layouts. They are licensed, insured and drug-tested, and the flat price comes before any panel comes off.',
     sharedFaqs: [
       {
         q: 'How do you price a new AC in St. Bernard?',
-        a: 'Sizing comes first, then the equipment you pick, the condition of the ducts, any new wiring and how cramped the basement or side yard is. Retrofitting ducts into a pre-1940 house costs more than swapping a postwar system. You get one flat number to approve, and financing is there.',
+        a: 'Sizing comes first, then the equipment you pick, the condition of the ducts, any new wiring and how cramped the basement or side yard is. Retrofitting ducts into a pre-1940 house costs more than swapping a postwar system. You get one flat number to approve, and financing is there if you’d rather spread it out.',
       },
       {
         q: 'Should I replace or repair the AC in my house in St. Bernard?',

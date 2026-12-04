@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'People have lived in Sedamsville since 1795, and the houses are old to match, with a 1938 median by Census figures and 72.8% standing since 1939 or earlier, mostly modest worker cottages on the flats and up the slope. Houses like those went up without ducts, and plaster and tight attics make adding them a big job. A wall-mounted head brings cooling in without that. Renters occupy 65.1% of homes, so the owner usually decides. You’ll know the price before work, and we’ll say if a mini-split isn’t right.',
+    'People have lived in Sedamsville since 1795, and the houses are old to match, with a 1938 median by Census figures and 72.8% standing since 1939 or earlier, mostly modest worker cottages on the flats and up the slope. Houses like those went up without ducts, and plaster and tight attics make adding them a big job, while a wall-mounted head brings cooling in without that work. Renters occupy 65.1% of homes, so the owner usually decides, and whoever it is will know the price before work, along with a plain word if a mini-split isn’t right.',
   commonIntro:
     'On Steiner, Delhi and Fairbanks Avenues and the streets between, these are the usual reasons for a ductless call in Sedamsville:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Sedamsville',
-        body: 'One bedroom calls for a single-zone setup. Cooling both floors usually means multi-zone, with a head in each room drawing on a shared condenser. Every room is sized to the heat it soaks up in July, since a head that’s too strong cools in quick bursts and leaves a clammy room. Heads go up near the ceiling, clear of curtains. Steep, narrow lots tend to put the condenser on a bracket. A single small hole takes the copper, the system gets a breaker of its own, and an old panel may need work first. We file the mechanical permit with the City of Cincinnati Department of Buildings & Inspections.',
+        body: 'One bedroom calls for a single-zone setup, while cooling both floors usually means multi-zone, with a head in each room drawing on a shared condenser. Every room is sized to the heat it soaks up in July, since a head that’s too strong cools in quick bursts and leaves a clammy room. Heads go up near the ceiling, clear of curtains, and on steep, narrow lots the condenser tends to go on a bracket. A single small hole takes the copper, the system gets a breaker of its own, and an old panel may need work first. We file the mechanical permit with the City of Cincinnati Department of Buildings & Inspections.',
       },
       {
         title: 'Financing a Mini-Split in Sedamsville',
@@ -40,7 +40,7 @@ export const sedamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Narrow stairs, old plaster and lots carved into the hillside are everyday work for our crews, who schedule around tenants. Installers are licensed, insured, drug screened and background checked, and owners approve a flat price first.',
+      'Narrow stairs, old plaster and lots carved into the hillside are everyday work for our crews in Sedamsville, and they schedule each job around the tenants. Installers are licensed, insured, drug screened and background checked, and owners approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does ductless cost for a cottage in Sedamsville?',
@@ -52,7 +52,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Will a ductless unit heat a cottage in Sedamsville?',
-        a: 'Yes, since it’s a heat pump at heart. Most homes in Sedamsville heat with gas, and owners generally keep that furnace or boiler for the deepest cold, using the heads through spring and autumn and in rooms the old heat never reached.',
+        a: 'Yes, since it’s a heat pump at heart and makes heat as readily as it cools. Most homes in Sedamsville heat with gas, though, and owners generally keep that furnace or boiler for the deepest cold, using the heads through spring and fall and in rooms the old heat never reached.',
       },
     ],
   },

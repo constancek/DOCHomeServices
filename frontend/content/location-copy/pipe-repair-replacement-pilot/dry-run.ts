@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'In Dry Run, an Anderson Township suburb, pipe repair rarely involves worn-out pipe. Census figures put the median home at 1986, and owners occupy almost every one. Copper and PEX in houses that young usually have decades ahead, so failures start at a crimp fitting, a stop valve, a braided supply hose or a spigot line that froze. If a lower level has been finished, a slow leak can hide behind its drywall. You see the cause and approve a written flat price before we cut.',
   emergencyParagraph:
-    'Water from a split line in Dry Run keeps running into walls and ceilings until the main valve is off. Drywall that stays damp grows mold, hardest on anyone with asthma. Lines along exterior walls split during a long freeze. Most burst-pipe calls from Dry Run get a plumber the same day, Saturdays and Sundays too.',
+    'In Dry Run, lines along exterior walls split during a long freeze, and water from a split line keeps running into walls and ceilings until the main valve is off. Drywall that stays damp grows mold, which is hardest on anyone with asthma. Most burst-pipe calls get a plumber the same day, Saturdays and Sundays too.',
   commonIntro:
     'In the newer houses of Dry Run, pipe damage tends to show itself in these four ways.',
   localFaqs: [

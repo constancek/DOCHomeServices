@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Nearly three in ten homes in Hamilton, 27.4% by Census figures, were standing by 1939, and the 19th-century houses of German Village, Dayton Lane and Rossville are older again. Running ducts through their plaster means tearing walls apart. A ductless head goes in through one small hole instead. Of the city’s homes, 45.7% are rented, and with those the owner signs off. We fix a price before any drilling, and if a mini-split is a poor fit for your house, you’ll hear that before you spend a cent.',
+    'Nearly three in ten homes in Hamilton, 27.4% by Census figures, were standing by 1939, and the 19th-century houses of German Village, Dayton Lane and Rossville are older again. Running ducts through their plaster means tearing walls apart, while a ductless head goes in through one small hole instead. Of the city’s homes, 45.7% are rented, and with those the owner signs off. We fix a price before any drilling, and if a mini-split is a poor fit for your house, you’ll hear that before you spend a cent.',
   commonIntro:
     'From the historic districts near downtown to the postwar streets farther out, these are the rooms that start most ductless jobs in Hamilton:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Hamilton, and Where It Doesn’t',
-        body: 'Ductless earns its place in Hamilton’s older houses with no ducts, and in third floors, attic bedrooms and back additions the furnace ducts skipped. A room that needs a different temperature is another good use. We turn some jobs down. Where central air works and only one room is warm, we measure airflow at its register and check the filter and duct run before quoting, since those fixes cost far less. A sewing room or guest room used now and then can keep its window unit. A central AC on its last legs may be better handled by AC Installation & Replacement. Each path gets its own number.',
+        body: 'Ductless earns its place in Hamilton’s older houses with no ducts, and in third floors, attic bedrooms and back additions the furnace ducts skipped. A room that needs a different temperature from the rest of the house is another good use. We turn some jobs down, though. Where central air works and only one room is warm, we measure airflow at its register and check the filter and duct run before quoting, since those fixes cost far less. A sewing room or guest room used now and then can keep its window unit, and a central AC on its last legs may be better handled by AC Installation & Replacement. Whichever path fits, each gets its own number.',
       },
       {
         title: 'Choosing the Right Mini-Split in Hamilton',
-        body: 'A lone third-floor bedroom calls for single-zone: a wall unit inside, a compressor outside. Cooling a whole floor of an old house in Hamilton with no ducts is multi-zone, several wall units tied to one outdoor compressor. Each room is sized against its own heat gain on a Cincinnati summer afternoon; oversize it and the unit short-cycles, leaving the room damp. Wall units mount high where shelves and drapes can’t block them. In the historic areas we look for a rear or side spot for the outdoor unit, on a pad or bracket. A small covered hole takes the line set and drain, and a new circuit powers it.',
+        body: 'A lone third-floor bedroom calls for single-zone: a wall unit inside and a compressor outside. Cooling a whole floor of an old house in Hamilton with no ducts is multi-zone work, with several wall units tied to one outdoor compressor. Either way, each room is sized against its own heat gain on a Cincinnati summer afternoon, because an oversized unit short-cycles and leaves the room damp. Wall units mount high where shelves and drapes can’t block them. In the historic areas we look for a rear or side spot for the outdoor unit, on a pad or bracket, and a small covered hole carries the line set and drain out to it, with a new circuit to power it.',
       },
       {
         title: 'Financing a Mini-Split in Hamilton',
@@ -44,7 +44,7 @@ export const hamilton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Rental Owners in Hamilton Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster walls, historic review and city permits shape how we plan ductless work in Hamilton. Each technician we send is licensed and insured and has cleared a background check and drug screen. We’re a family company, started in 1993.',
+      'Plaster walls, historic review and city permits shape how we plan ductless work in Hamilton. The technician carrying out that plan is licensed and insured and has cleared a background check and drug screen, and we’re a family company, started in 1993.',
     sharedFaqs: [
       {
         q: 'What decides the price of a mini-split in Hamilton?',
@@ -52,7 +52,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Can ductless go into an old house in Hamilton in a single day?',
-        a: 'For one room, usually yes. Each extra head adds its own route for lines and drain, and old plaster and framing can slow the hunt for a clean path, so multi-zone runs longer. In a historic area, the city’s review happens before we start. The quote lists your dates.',
+        a: 'For one room, usually yes. Multi-zone runs longer, because each extra head adds its own route for lines and drain, and old plaster and framing can slow the hunt for a clean path. In a historic area, the city’s review happens before we start, and the quote lists your dates with that review built in.',
       },
       {
         q: 'Will a mini-split heat my home in Hamilton in winter?',

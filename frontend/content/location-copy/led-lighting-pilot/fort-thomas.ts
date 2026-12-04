@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Around Fort Thomas, a humming wall dimmer is usually what gets the LED conversation started. Census figures date the middle house in town to 1955, and roughly a third predate 1940, so plenty of rooms off Fort Thomas Avenue still carry rotary dimmers, toggle switches and ceiling fixtures chosen with incandescent bulbs in mind. Wiring behind them can be tired. Seven in ten homes are owner-lived, mostly detached. Before quoting, we open a switch box or two, look at each fixture and settle the flat number with you.',
+    'Around Fort Thomas, a humming wall dimmer is usually what gets the LED conversation started. Census figures date the middle house in town to 1955, and roughly a third predate 1940, so plenty of rooms off Fort Thomas Avenue still carry rotary dimmers, toggle switches and ceiling fixtures chosen with incandescent bulbs in mind, often with tired wiring behind them. Seven in ten homes are owner-lived, mostly detached, so the person asking is usually the one deciding. Before quoting, we open a switch box or two, look at each fixture and settle the flat number with you.',
   commonIntro:
     'Behind the front doors of Fort Thomas, these are what usually push owners toward LED:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Fort Thomas',
-        body: 'Most owners in these hillside neighborhoods go room by room, often after one bedroom fixture has cooked its third bulb or the basement stairs have become a nuisance. Old bulbs glowed because a filament got white hot, and that heat is what wore them out. An LED chip turns current into light without that heat, so a hard-to-reach stairwell fixture can go years untouched and the electric bill from Duke Energy Kentucky eases in rooms that stay on all evening. Our visit walks the room, picks fixtures and spots, maps the wiring, then installs, checks brightness and verifies code. A dead light deserves a fresh bulb and a breaker check.',
+        body: 'Most owners in these hillside neighborhoods go room by room, often after one bedroom fixture has cooked its third bulb or the basement stairs have become a nuisance. Old bulbs glowed because a filament got white hot, and that heat is what wore them out. An LED chip turns current into light without that heat, so a hard-to-reach stairwell fixture can go years untouched and the electric bill from Duke Energy Kentucky eases in rooms that stay on all evening. Our visit walks the room, picks fixtures and spots, maps the wiring, then installs, checks brightness and verifies code. If a light simply goes dead in the meantime, a fresh bulb and a breaker check come first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Fort Thomas',

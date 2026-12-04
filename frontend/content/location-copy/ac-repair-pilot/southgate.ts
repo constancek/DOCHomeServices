@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'In Southgate, an AC repair is about as likely to be in an apartment as in a house. Census figures put 41.0% of homes in buildings with five or more apartments, and more than half heat with electricity, so the equipment we open most is a heat pump or an electric air handler. The housing runs from prewar houses with cooling added later to buildings from the 1980s and 1990s. Before work begins, you hear the problem and a set price.',
   emergencyParagraph:
-    'Southgate renters often depend on a landlord when the cooling dies, and upper-floor units with older residents or small children suffer most during that delay. Per the National Weather Service, Cincinnati reaches 90 degrees or warmer on roughly 21 days a year. Southgate heat pumps and central air usually get fixed the day you call, weekends too.',
+    'Southgate renters often depend on a landlord when the cooling dies, and upper-floor units with older residents or small children suffer most during that delay. Those waits land on hot days often enough, since per the National Weather Service, Cincinnati reaches 90 degrees or warmer on roughly 21 days a year. Heat pumps and central air in Southgate usually get fixed the day you call, weekends too.',
   commonIntro:
     'Southgate is split between apartments and houses, and more than half its homes heat with electricity. What we repair most:',
   localFaqs: [
@@ -38,11 +38,11 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Southgate Residents and Landlords Call Us',
     whyParagraph:
-      'Southgate owners and property managers see one flat price before anything starts, and tenants hear what broke. Every technician is licensed and insured and has passed a background check and drug test. If a repair fails, you don’t pay.',
+      'Owners and property managers in Southgate see one flat price before anything starts, and tenants hear what broke. Every technician is licensed and insured and has passed a background check and drug test, and if a repair fails, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is AC repair in Southgate?',
-        a: 'The price waits on the diagnosis. Clearing an air handler drain is brief work, and a compressor on an aging heat pump is a big one. Whoever owns the unit approves a single fixed price first, and evening or weekend calls cost no more. Larger Southgate repairs can be financed.',
+        a: 'The price waits on the diagnosis, since clearing an air handler drain is brief work and a compressor on an aging heat pump is a big one. Whoever owns the unit approves a single fixed price first, and evening or weekend calls cost no more. If a repair in Southgate lands on the larger end, it can be financed.',
       },
       {
         q: 'Should I repair or replace an older heat pump in Southgate?',
@@ -50,7 +50,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Why is my Southgate AC blowing warm air?',
-        a: 'Start with the thermostat mode, because a heat pump left on heat or emergency heat is doing its job by blowing warm. After that, a clean filter and a live breaker. If the condenser fan sits still, or turns while every vent stays warm, the parts and refrigerant charge need a licensed technician’s testing.',
+        a: 'Start with the thermostat mode, because a heat pump left on heat or emergency heat is doing its job by blowing warm. After that, make sure the filter is clean and the breaker is live. If the condenser fan sits still, or turns while every vent stays warm, the parts and refrigerant charge need a licensed technician’s testing.',
       },
     ],
   },

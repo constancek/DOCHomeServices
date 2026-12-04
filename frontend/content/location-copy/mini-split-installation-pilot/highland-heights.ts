@@ -31,11 +31,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Highland Heights',
-        body: 'One apartment or one bedroom is a single-zone job, one wall unit and its own outdoor compressor. A two-story condo or a house with several hot rooms can run multi-zone, several wall units off one compressor. We size each room for the heat it picks up on a Cincinnati July afternoon, because an oversized unit shuts down before the air dries. Wall units mount high, away from bookshelves and curtains. The compressor goes on a pad or a wall bracket, and in an apartment building the owner has a say in where. One small covered hole carries the lines and drain, and each system gets a circuit to itself.',
+        body: 'One apartment or one bedroom is a single-zone job, one wall unit and its own outdoor compressor. A two-story condo or a house with several hot rooms can run multi-zone, several wall units off one compressor. We size each room for the heat it picks up on a Cincinnati July afternoon, because an oversized unit shuts down before the air dries. Wall units then mount high, away from bookshelves and curtains, while the compressor goes on a pad or a wall bracket, and in an apartment building the owner has a say in where. Between the two, one small covered hole carries the lines and drain, and each system gets a circuit to itself.',
       },
       {
         title: 'Financing a Mini-Split in Highland Heights',
-        body: 'Owners in Highland Heights can finance a mini-split, one condo or a whole building of apartments. The credit answer arrives right when you apply, and settling up ahead of schedule costs nothing. The flat-rate price is approved before anyone drills, so the financed sum is settled from the start. A landlord trading window units for ductless across several apartments can carry all of them on a single application.',
+        body: 'Owners in Highland Heights can finance a mini-split, whether for one condo or a whole building of apartments. The credit answer arrives right when you apply, and settling up ahead of schedule costs nothing. Because the flat-rate price is approved before anyone drills, the financed sum is settled from the start, and a landlord trading window units for ductless across several apartments can carry all of them on a single application.',
       },
     ],
     whyTitle: 'Why Condo Owners and Landlords in Highland Heights Choose Us for Mini-Split Installation',

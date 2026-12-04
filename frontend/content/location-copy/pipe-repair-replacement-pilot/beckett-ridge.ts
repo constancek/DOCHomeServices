@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was begun in the 1970s as a planned community around its golf course, and most of it went up in the eighties and nineties. Census figures put the median home at 1990, and about one unit in four is a townhome, condo or apartment sharing walls with neighbors. In houses that age, the pipe is seldom worn out, so we chase loose couplings, leaky stops and lines that froze. Most owners live in their homes. We show you the fault and fix a written price before opening drywall.',
+    'Beckett Ridge was begun in the 1970s as a planned community around its golf course, and most of it went up in the eighties and nineties. Census figures put the median home at 1990, and about one unit in four is a townhome, condo or apartment sharing walls with neighbors. In houses that age, the pipe is seldom worn out, so we chase loose couplings, leaky stops and lines that froze. Since most owners live in their homes, we show you the fault directly and fix a written price before opening drywall.',
   emergencyParagraph:
-    'If a supply line ruptures, closing the main stops the flood. In a townhome, water can cross next door, and wet drywall breeds mold, hardest on asthma sufferers. A January night near the 23°F average low can split a line run along an outside wall. Most burst pipes in Beckett Ridge get our plumber that day, weekends too.',
+    'If a supply line ruptures, closing the main stops the flood. In a townhome the water can cross next door, and wet drywall breeds mold, which is hardest on asthma sufferers. Cold is the usual trigger here, since a January night near the 23°F average low can split a line run along an outside wall. Most burst pipes in Beckett Ridge get our plumber that day, weekends too.',
   commonIntro:
     'Houses and townhomes from the eighties and nineties around Beckett Ridge tend to show failing pipe in these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Beckett Ridge',
-        body: 'Most homes in Beckett Ridge date from the eighties and nineties, so the tubing itself is rarely the problem. Failures happen at the edges. Couplings creep, angle stops start to weep, and supply hoses to toilets, faucets and appliances wear out on their own schedule. Lines routed through an exterior wall or across a garage ceiling can freeze and crack during a bitter night. In townhomes, a leak behind a shared wall may surface in the neighbor’s unit first. Harsh drain cleaner can weaken a drain that is already strained. We identify the true cause before settling on a repair.',
+        body: 'Most homes in Beckett Ridge date from the eighties and nineties, so the tubing itself is rarely the problem. Failures happen at the edges instead: couplings creep, angle stops start to weep, and supply hoses to toilets, faucets and appliances wear out on their own schedule. Placement causes some of it, since lines routed through an exterior wall or across a garage ceiling can freeze and crack during a bitter night, and in townhomes a leak behind a shared wall may surface in the neighbor’s unit first. Habits play a part too, because harsh drain cleaner can weaken a drain that is already strained. With that many possible sources, we identify the true cause before settling on a repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Beckett Ridge',

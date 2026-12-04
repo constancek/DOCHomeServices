@@ -35,7 +35,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Madeira',
-        body: 'A spa in Madeira tends to go on a back patio or a low deck behind the house. Wet-location conduit and fittings hold off rain, frost and summer storms through the year. The disconnect needs to sit in the bather’s sight line without being reachable from the water, and a bonding wire links the nearby metal. Steady use waits on the inspector’s sign-off, which we arrange.',
+        body: 'A spa in Madeira tends to go on a back patio or a low deck behind the house, out in the weather, so wet-location conduit and fittings hold off rain, frost and summer storms through the year. The disconnect needs to sit in the bather’s sight line without being reachable from the water, and a bonding wire links the nearby metal. Once everything is in, steady use waits on the inspector’s sign-off, which we arrange.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Hot Tub Wiring',
@@ -48,7 +48,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'Can spa wiring in Madeira be done in one day?',
-        a: 'Most installs, yes. Panel work, or a tub placed well back from the house, stretches the schedule. The timing is printed on the quote, so the spa delivery and the inspection can be planned without any guesswork on your end.',
+        a: 'Most installs, yes. Panel work, or a tub placed well back from the house, stretches the schedule past a day. Either way the timing is printed on the quote, so the spa delivery and the inspection can be planned without any guesswork on your end.',
       },
       {
         q: 'Will an older house in Madeira need a new panel for a hot tub?',

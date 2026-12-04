@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, relighting a house nearly always means working around old plaster and older wiring. Census figures place the median home in the village at 1939 or earlier, and 906 of its 1,023 homes are detached houses. Rooms in houses of that age were often given one fixture each and nothing more. The ceiling boxes tend to lack a ground and the switch boxes a neutral. Before we change a thing, we open the box, walk you through what we see and put a price on it.',
+    'In Glendale, relighting a house nearly always means working around old plaster and older wiring. Census figures place the median home in the village at 1939 or earlier, and 906 of its 1,023 homes are detached houses. Rooms in houses of that age were often given one fixture each and nothing more, and the ceiling boxes tend to lack a ground and the switch boxes a neutral, which limits what can go up. Before we change a thing, we open the box, walk you through what we see and put a price on it.',
   commonIntro:
     'In Glendale, our lighting calls come from people living in houses whose light was laid out generations ago. They usually mention one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Glendale',
-        body: 'One aging fixture almost never lights a room well, so we think about what each room has to do. The kitchen wants bright task light where food gets prepared, usually recessed lights or a fixture hung over the counter. A living room or dining room looks its best layered, with a quiet general light plus accent light on a mantel, built-in shelves or paintings. Staircases need light reaching every tread. The bathroom wants clean light at the mirror, and the basement wants coverage out to its walls. If a light quits on you, a new bulb and a check of the switch and breaker come first.',
+        body: 'One aging fixture almost never lights a room well, so we think about what each room has to do. The kitchen wants bright task light where food gets prepared, usually recessed lights or a fixture hung over the counter. A living room or dining room looks its best layered, with a quiet general light plus accent light on a mantel, built-in shelves or paintings. Staircases need light reaching every tread, the bathroom wants clean light at the mirror, and the basement wants coverage out to its walls. When an existing light quits on you, though, a new bulb and a check of the switch and breaker come first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Glendale',

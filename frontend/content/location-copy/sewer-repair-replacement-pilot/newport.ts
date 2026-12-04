@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Across the river in Newport, sewer repair is mostly a story of very old pipe. Census counts show close to half the housing standing since 1939 or earlier, and laterals of that age are usually clay or cast iron that roots and corrosion have worked at for a century. Renters fill a slight majority of homes, and many live in buildings of two to four units where every flat empties into one lateral. Owners see the video and sign a written flat price before digging, and tenants tell the landlord.',
+    'Across the river in Newport, sewer repair is mostly a story of very old pipe. Census counts show close to half the housing standing since 1939 or earlier, and laterals of that age are usually clay or cast iron that roots and corrosion have worked at for a century. Renters fill a slight majority of homes, and many live in buildings of two to four units where every flat empties into one lateral, so one failure reaches several households at once. Owners see the video and sign a written flat price before digging, and tenants who notice trouble should tell the landlord.',
   emergencyParagraph:
-    'When a lateral fails beneath a building of flats, sewage can reach a basement shared by several households. Infants, young children and anyone with weakened immunity should stay out of it, and every unit should hold off on water. Most sewer calls in Newport get a plumber over the bridge the same day, weekends no exception.',
+    'When a lateral fails beneath a building of flats, sewage can reach a basement shared by several households. Infants, young children and anyone with weakened immunity should stay out of it, and every unit should hold off on water so nothing more drains toward the backup. Most sewer calls in Newport get a plumber over the bridge the same day, weekends no exception.',
   commonIntro:
     'Old houses and small apartment buildings in Newport usually reveal a failing lateral through one of these four signs.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Newport',
-        body: 'Roots and sheer age cause most of what we uncover in Newport. Clay laterals of that era are made of short pieces, and roots have spent a century working into the joints, swelling inside until the pipe cracks. Cast iron rusts from within until the bottom wears thin or a piece gives way. Under old houses, a run that settled long ago can sag and keep waste sitting in the low point. Fats and wipes from several households pile onto one pipe. The remedy depends on which of these the video shows, so we inspect before we quote.',
+        body: 'Roots and sheer age cause most of what we uncover in Newport. Clay laterals of that era are made of short pieces, and roots have spent a century working into the joints, swelling inside until the pipe cracks. Cast iron rusts from within until the bottom wears thin or a piece gives way. Under old houses, a run that settled long ago can sag and keep waste sitting in the low point, and where several households share one pipe, their fats and wipes pile onto whatever weakness is already there. The remedy depends on which of these the video shows, so we inspect before we quote.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Newport',
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Newport',
-        body: 'If you’re buying one of the older houses in Newport, get the lateral inspected on video first, since a bad line is costly to learn about after closing. Owners of older homes should repeat it every couple of years and after any recurring backup. Clay normally lasts 50 to 60 years and cast iron 50 to 75 years, with PVC far outliving both. Routine cleanouts keep grease and soap from accumulating.',
+        body: 'If you’re buying one of the older houses in Newport, get the lateral inspected on video first, since a bad line is costly to learn about after closing. Once you own an older home, repeat it every couple of years and after any recurring backup, because age is working against the pipe: clay normally lasts 50 to 60 years and cast iron 50 to 75 years, with PVC far outliving both. In between, routine cleanouts keep grease and soap from accumulating.',
       },
     ],
     whyTitle: 'Why Building Owners in Newport Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'How do you price sewer work on an older house in Newport?',
-        a: 'From what the video reveals. Fixing one joint costs far less than replacing the whole lateral, so nobody can quote fairly by phone. After the inspection you receive a written flat price to approve before work starts, and financing with a quick application is available.',
+        a: 'We price it from what the camera video reveals, because fixing one joint costs far less than replacing the whole lateral, and nobody can quote fairly by phone without knowing which it is. After the inspection you receive a written flat price to approve before work starts, and financing with a quick application is available if you want it.',
       },
       {
         q: 'Do roots actually crack clay sewer pipe in Newport?',

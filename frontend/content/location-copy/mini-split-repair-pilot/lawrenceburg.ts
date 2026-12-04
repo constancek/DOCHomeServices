@@ -4,7 +4,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
     'Behind the levee, Lawrenceburg has two kinds of ductless job. Census figures show 34.8% of homes were built in 2000 or later and 36.7% sit in buildings of five or more units, so many heads hang in newer apartments and townhome lofts. Another 15.6% predate 1940, and in those older houses near downtown a head often cools the only rooms that never had ducts. Renters make up 41.6% of households, and their landlords book us. The cause and a fixed price reach you before we start.',
   emergencyParagraph:
-    'Upstairs apartments heat up in a hurry in Lawrenceburg, and Weather Service records show about 21 days a year at 90F or more. Seniors, babies and anyone with breathing trouble suffer most. Water spilling into a ceiling, or a burning odor, means that breaker stays off. Most calls see a technician same day, Saturdays and Sundays too.',
+    'Upstairs apartments heat up in a hurry in Lawrenceburg, and Weather Service records show about 21 days a year at 90F or more, which falls hardest on seniors, babies and anyone with breathing trouble. If a failed mini-split is spilling water into a ceiling or giving off a burning odor, that breaker stays off until the technician gets there. Most calls see a technician same day, Saturdays and Sundays too.',
   commonIntro:
     'Newer apartments and older downtown houses both carry ductless systems here. These four problems come up most.',
   localFaqs: [

@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'Mount Healthy is a separate city north of Cincinnati, and a service there that failed inspection, or turns out to have been wired with no permit, stays dark until a licensed electrician corrects it and an inspector signs off. Census figures put the median house at 1956, with about half the homes rented. Panels and grounding from the 1950s often trail present code, so one failed item can turn into several. Our findings and a written price reach you before anything is touched.',
   emergencyParagraph:
-    'A disconnected house goes cold or hot within a day, and the basement sump stays off, so the costs pile up. Children and pets belong indoors, nowhere near a meter box that has come away from the wall. Downed wire calls for 911 first, then Duke Energy Ohio. Same-day electricians cover most of these calls, Saturdays and Sundays too.',
+    'A disconnected house goes cold or hot within a day, and the basement sump stays off, so the costs pile up the longer it waits. Keep children and pets indoors, nowhere near a meter box that has come away from the wall. If a wire is down, call 911 first, then Duke Energy Ohio. After that, our same-day electricians cover most of these calls, Saturdays and Sundays too.',
   commonIntro:
     'Among the mid-century houses, rentals and mobile homes of Mount Healthy, a cut service most often follows one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Mount Healthy',
-        body: 'A failed inspection is a frequent reason for a tag here, alongside unsafe panels, absent grounding and bare conductors. The tag means nobody energises that service, and sweeping up the scorched bits won’t change it. A licensed correction and an inspector’s signature will. The utility’s equipment ends at the drop and the meter, and from the meter enclosure inward everything belongs to the owner, mast and panel included. Show us whatever hanger or note was left, since the reason is usually on it. A locked meter is for the utility to open, and tampering with one is a criminal act in Ohio.',
+        body: 'A failed inspection is a frequent reason for a tag here, alongside unsafe panels, absent grounding and bare conductors. The tag means nobody energizes that service, and sweeping up the scorched bits won’t change it, though a licensed correction and an inspector’s signature will. Who fixes what follows the meter: the utility’s equipment ends at the drop and the meter, and from the meter enclosure inward everything belongs to the owner, mast and panel included. Show us whatever hanger or note was left, since the reason is usually on it. If the meter itself is locked, that’s for the utility to open, and tampering with one is a criminal act in Ohio.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Healthy',
-        body: 'Rentals between tenants and houses waiting on a buyer can sit dead a long while, and those get checked with care before power returns, more so where the panel is original. A short inspection settles some. Others need a new panel, and we’ll say so once we’ve looked. Since labour, permitting and inspection cost about the same either way, you see a refit price and a correctly sized new service on the same page.',
+        body: 'Rentals between tenants and houses waiting on a buyer can sit dead a long while, and those get checked with care before power returns, more so where the panel is original. A short inspection settles some of them. Others need a new panel, and we’ll say so once we’ve looked. Since labor, permitting and inspection cost about the same either way, you see a refit price and a correctly sized new service on the same page and can choose with both in front of you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Disconnection Repair',

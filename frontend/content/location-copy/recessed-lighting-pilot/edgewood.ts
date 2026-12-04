@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Most top-floor ceilings across this Kenton County city sit under an attic thick with insulation, and that alone narrows which housings qualify. Census figures give a 1976 median, with more than half the houses built during the 1960s and 1970s, and almost all are detached homes lived in by their owners. Ranches, split-levels and two-stories from those decades usually have drywall, a reachable attic hatch and a basement finished long after closing day. Positions get pencilled overhead and you approve one figure first.',
+    'Most top-floor ceilings across this Kenton County city sit under an attic thick with insulation, and that alone narrows which housings qualify. Census figures give a 1976 median, with more than half the houses built during the 1960s and 1970s, and almost all are detached homes lived in by their owners. Ranches, split-levels and two-stories from those decades usually have drywall, a reachable attic hatch and a basement finished long after closing day, all of which shapes where the cans can go. Before cutting, we pencil each position on the ceiling, and you approve one figure first.',
   commonIntro:
     'Ranches, split-levels and two-stories from the 1960s and 1970s give us these four jobs most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Edgewood',
-        body: 'Light should land where life happens, on the kitchen counters, the family room sofa and the floor along a hall. Spread the cans wide and stripes of dimness show up between them, and pack them in and the room goes flat. We walk the room, note which way the joists run, mark positions, select housings, then wire, hang and check how bright each can reads. We tell you how many fixtures we would use and why. If one of your current lights stays dark, a new bulb and a glance at the breaker come first.',
+        body: 'Light should land where life happens, on the kitchen counters, the family room sofa and the floor along a hall. Spread the cans wide and stripes of dimness show up between them, and pack them in and the room goes flat. We walk the room, note which way the joists run, mark positions, select housings, then wire, hang and check how bright each can reads. We tell you how many fixtures we would use and why. If the trouble is one of your current lights staying dark rather than a room that needs more, a new bulb and a glance at the breaker come first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Edgewood',
@@ -35,16 +35,16 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Edgewood',
-        body: 'A finished lower level keeps its headroom with LED cans tucked flush into the ceiling. In the kitchen they replace that old fluorescent box with light that reaches the counters. A wet-listed can goes near the shower, and adjustable trims can graze a fireplace or cabinets. LED lamps use far less electricity than incandescents and run for years before needing a swap.',
+        body: 'A finished lower level keeps its headroom with LED cans tucked flush into the ceiling. In the kitchen they replace that old fluorescent box with light that reaches the counters. Other rooms have their own uses: a wet-listed can goes near the shower, and adjustable trims can graze a fireplace or cabinets. Wherever they go, LED lamps use far less electricity than incandescents and run for years before needing a swap.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Recessed Lighting',
     whyParagraph:
-      'Before a hole is cut, licensed electricians check the attic and how loaded the circuit already is. They space the cans to light the room evenly, wire them to code and stick to the price you agreed.',
+      'Before a hole is cut, licensed electricians check the attic and how loaded the circuit already is. With that known, they space the cans to light the room evenly, wire them to code and stick to the price you agreed.',
     sharedFaqs: [
       {
         q: 'What sets the price of cans in a 1970s ranch or split-level?',
-        a: 'We tally the fixtures, how easy the cavity is to reach and the cable involved. Setting cans into a basement before drywall costs less labor than cutting into finished board. Once you like the layout, we quote a flat rate, and qualifying homeowners can spread the cost with financing.',
+        a: 'We tally the fixtures, how easy the cavity is to reach and the cable involved, and timing makes a difference too: setting cans into a basement before drywall costs less labor than cutting into finished board. Once you like the layout, we quote a flat rate, and qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'Is a can above the tub allowed in a hall bathroom?',

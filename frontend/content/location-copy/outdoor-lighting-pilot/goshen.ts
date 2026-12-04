@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Around Goshen, outdoor lighting means two different jobs. Near the crossroads where State Routes 28, 48 and 132 meet, the houses mostly date from the 1950s or earlier and often have one porch fixture on aging wire. Across the wider township, Census figures put the median house at 1983, and many newer places got builder lanterns by the doors and garage and nothing past them. Mobile homes are common out there too. Before any trench or drill hole, we walk the property and set the price.',
+    'Around Goshen, outdoor lighting means two different jobs. Near the crossroads where State Routes 28, 48 and 132 meet, the houses mostly date from the 1950s or earlier and often have one porch fixture running on aging wire. Across the wider township, Census figures put the median house at 1983, and many newer places got builder lanterns by the doors and garage and nothing past them, and mobile homes are common out there too. Because aging wire in town and bare yards out in the township call for such different work, we walk the property before any trench or drill hole and set the price then.',
   commonIntro:
     'Through Goshen Township, calls divide between unlit driveways on newer lots and worn porch fixtures near the old center. These four come up most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Goshen',
-        body: 'Every property in the township sorts the same way. On the building, a porch fixture, a side-door light and lanterns flanking the garage run on household current, and a motion-activated head can watch the drive. Out on the ground, path lights, step lights and tree uplights draw low voltage from a 12-volt transformer. Anything that weather reaches has to carry a wet-location rating, because an indoor-rated light outside rusts and dies within a season or two. We fit LED everywhere. When a light goes out, try the bulb, the switch, the breaker and the timer or photocell, then reset any tripped GFCI outlet.',
+        body: 'Every property in the township sorts the same way. On the building, a porch fixture, a side-door light and lanterns flanking the garage run on household current, and a motion-activated head can watch the drive. Out on the ground, path lights, step lights and tree uplights draw low voltage from a 12-volt transformer. Anything that weather reaches has to carry a wet-location rating, because an indoor-rated light outside rusts and dies within a season or two. We fit LED everywhere. If a light goes out later, run through a few checks before calling: try the bulb, the switch, the breaker and the timer or photocell, then reset any tripped GFCI outlet.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Goshen',
-        body: 'Newer houses in the township tend to come with foundation beds, young trees and a deck out back, while the older homes near the center look onto the road from a porch. The layout follows how your family actually moves. Path lights bring visitors from the drive to the door, a soft glow on the facade adds curb appeal, and deck lights let an evening outside run past sunset. Spacing beats brightness, since gaps leave black patches and badly aimed fixtures glare. Lit entries and corners help deter unwanted activity. We plan it on site with you, and most projects are done within one day.',
+        body: 'Newer houses in the township tend to come with foundation beds, young trees and a deck out back, while the older homes near the center look onto the road from a porch. Either way, the layout follows how your family actually moves. Path lights bring visitors from the drive to the door, a soft glow on the facade adds curb appeal, and deck lights let an evening outside run past sunset. Spacing matters more than brightness, since gaps leave black patches and badly aimed fixtures glare, and well lit entries and corners also help deter unwanted activity. We plan it on site with you, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Goshen',
-        body: 'Buried cable in Clermont County sits through rain, snow and January nights near 23°F, according to NOAA normals, so splices get sealed, wire is outdoor-rated and every run has GFCI protection. A dedicated circuit, a long trench across the yard or an inside switch goes on the quote before we dig. We size the transformer so each light comes up even. Clermont County Building Inspection issues permits in the township, and we pull the permit where one is needed.',
+        body: 'Buried cable in Clermont County sits through rain, snow and January nights near 23°F, according to NOAA normals, so we seal every splice, use outdoor-rated wire and put GFCI protection on every run. We also size the transformer so each light down the line comes up even. Anything bigger, such as a dedicated circuit, a long trench across the yard or an inside switch, goes on the quote before we dig. Clermont County Building Inspection issues permits in the township, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Outdoor Lighting',

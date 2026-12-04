@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park, first divided into wooded lots in the 1920s, has more than half its houses dating from 1980 or later, Census figures show. What sets it apart is heating, because close to half the homes run on electric heat, which leaves less room in a panel than gas would. Some early lot houses have modest services. The first visit is a panel check and load calculation, plus a straight word if the cord is enough, and the price is fixed before we start.',
+    'Loveland Park, first divided into wooded lots in the 1920s, has more than half its houses dating from 1980 or later, Census figures show. What sets it apart is heating, because close to half the homes run on electric heat, which leaves less room in a panel than gas would, and some of the early lot houses also have modest services. With panel room that tight, the first visit is a panel check and load calculation, plus a straight word if the cord is enough, and the price is fixed before we start.',
   commonIntro:
     'From the original river lots to the newer streets on the Warren County side, here is what usually prompts a charger visit in Loveland Park:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Loveland Park',
-        body: 'In Loveland Park, most households own a detached house, so a wall charger is a fixture worth getting right. Level 2 moves energy into the battery much faster than an everyday outlet, which means extra range per session and less waiting around. Overnight charging leaves the car topped off at dawn, and nobody has to go looking for a public plug. Charging at home often beats public stations on price, and plenty of utilities knock the rate down after hours. A careful install matches breaker, wire and ground to the unit so nothing runs hot, and buyers are beginning to expect it.',
+        body: 'In Loveland Park, most households own a detached house, so a wall charger is a fixture worth getting right. Level 2 moves energy into the battery much faster than an everyday outlet, which means extra range per session and less waiting around. Plugging in overnight leaves the car topped off at dawn without anyone hunting for a public plug, and charging at home often beats public stations on price, since plenty of utilities knock the rate down after hours. A careful install matches breaker, wire and ground to the unit so nothing runs hot, and it counts later too, because buyers are beginning to expect one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Loveland Park',
-        body: 'Some households here can skip the install. A light driver whose car rests near a sound outlet may be fine with the cord from the car, which draws 120 volts and adds only a few miles for each hour connected. Commutes, daily mileage or a second EV are where a 240-volt Level 2 circuit earns its keep. In the meantime, check what else shares the cord’s outlet, never splice in an extension cord, and stop using any receptacle that has worked loose or warms up. Street parking usually rules out a home unit.',
+        body: 'Some households here can skip the install. A light driver whose car rests near a sound outlet may be fine with the cord from the car, which draws 120 volts and adds only a few miles for each hour connected. Commutes, daily mileage or a second EV are where a 240-volt Level 2 circuit earns its keep. If you are charging from the cord for now, check what else shares its outlet, never splice in an extension cord, and stop using any receptacle that has worked loose or warms up. Where the car sleeps matters too, and street parking usually rules out a home unit.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Loveland Park',

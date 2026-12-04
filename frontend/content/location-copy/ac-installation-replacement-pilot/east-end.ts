@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Rowhouses and doubles along Eastern Avenue went up long before anyone cooled a house with ducts, and Census figures put 54.4% of the housing here before 1940. A new system there means threading supply runs through closets to the top floor and fitting a condenser onto a lot barely wider than the house. Newer houses on Riverside Drive are easier, with pad, ducts and wiring in place. The price is fixed before anyone picks up a tool, and if a cheaper fix will carry the old unit, we’ll say so.',
+    'Rowhouses and doubles along Eastern Avenue went up long before anyone cooled a house with ducts, and Census figures put 54.4% of the housing here before 1940. A new system in one of those means threading supply runs through closets to the top floor and fitting a condenser onto a lot barely wider than the house. Newer houses on Riverside Drive are easier, with pad, ducts and wiring already in place. Old or new, the price is fixed before anyone picks up a tool, and if a cheaper fix will carry the old unit, we’ll say so.',
   emergencyParagraph:
-    'Heat builds fast in a top-floor bedroom, and grandparents, infants and anyone sick or wheezy suffer first. The National Weather Service counts around 21 days a year reaching 90F. If it smells scorched, keep the AC off. Most failed systems get swapped before nightfall when a matching unit is on the shelf, weekends too; otherwise we spell out a stopgap.',
+    'Heat builds fast in a top-floor bedroom, and grandparents, infants and anyone sick or wheezy suffer first, on the roughly 21 days a year the National Weather Service counts reaching 90F. If the system smells scorched, keep it off. When a matching unit is on the shelf, most failed systems get swapped before nightfall, weekends too; otherwise we spell out a stopgap.',
   commonIntro:
     'On both the old and the new stretches of the neighborhood, these are what tip owners toward replacing.',
   localFaqs: [

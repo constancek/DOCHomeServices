@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Cherry Grove splits almost down the middle on heat: Census figures show 50.1% of homes on gas and 45.0% on electricity, a high electric share for this area, so a heat pump or electric furnace is as likely a job as a gas burner. Most houses were built in the 1960s and 1970s, but the equipment inside may be on its second or third round. Nearly every home is a single-family house lived in by its owner. We find the fault and price it before touching anything.',
   emergencyParagraph:
-    'By NOAA normals for CVG, Cherry Grove gets roughly 100 nights a year at freezing or colder. An overnight heating failure is roughest on babies, aging parents and anyone ill, and pipes are at risk if it drags on. Gas furnace or electric heat, we sort out most Cherry Grove calls the day they come in, weekends included.',
+    'By NOAA normals for CVG, Cherry Grove gets roughly 100 nights a year at freezing or colder. An overnight heating failure on one of those nights is roughest on babies, aging parents and anyone ill, and pipes are at risk if it drags on. Gas furnace or electric heat, we sort out most calls here the day they come in, weekends included.',
   commonIntro:
     'Cherry Grove calls are an even mix of gas furnaces and electric heat in 1960s and 1970s houses. These problems come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'You can fix several things yourself. Thermostat on heat, batteries working. The furnace switch, which looks like an ordinary light switch, flipped on, and the breaker not tripped. A filter you can see light through; if not, change it. The furnace door shut firmly, since many models won’t start while it’s ajar. Heat back means no visit. Call when a heat pump runs without stopping and the rooms stay cool, or the furnace keeps shutting down. Gas smell or a CO alarm: get out, leave every switch alone, and call the gas company from outside. We explain the fault and price it first.',
+        body: 'You can fix several things yourself. Make sure the thermostat is set to heat and its batteries work, that the furnace switch, which looks like an ordinary light switch, is flipped on, and that the breaker hasn’t tripped. Hold the filter up to a light; if you can’t see through it, change it. Then shut the furnace door firmly, since many models won’t start while it’s ajar. If the heat comes back, there’s no visit to book. Call when a heat pump runs without stopping and the rooms stay cool, or the furnace keeps shutting down. If you smell gas or a CO alarm sounds, get out, leave every switch alone, and call the gas company from outside. For everything else, we explain the fault and price it first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Cherry Grove?',
-        body: 'Go by the date on the equipment, not the house. A 1970s Cherry Grove house might have a furnace that went in a few winters ago, and that one is worth a repair when an igniter or blower capacitor fails. A cracked heat exchanger on a gas furnace isn’t a cost question; it’s a carbon monoxide risk, and we shut that furnace off. On electric heat, an older heat pump with a failed compressor is often where repair stops making sense. If you replace, we handle any permit. Watch the Duke Energy Ohio bill in winter, because a heat pump stuck on its backup strips shows up there first.',
+        body: 'Go by the date on the equipment, not the house. A house in Cherry Grove from the 1970s might have a furnace that went in a few winters ago, and that one is worth a repair when an igniter or blower capacitor fails. A cracked heat exchanger on a gas furnace isn’t a cost question; it’s a carbon monoxide risk, and we shut that furnace off. On electric heat, an older heat pump with a failed compressor is often where repair stops making sense, and if you replace, we handle any permit. Until then, watch the Duke Energy Ohio bill in winter, because a heat pump stuck on its backup strips shows up there first.',
       },
     ],
     whyTitle: 'Why Cherry Grove Homeowners Call Us for Heating Repair',
     whyParagraph:
-      'Cherry Grove is almost all owner-occupied single-family homes, close to half of them on electric heat. Our licensed, insured technicians fix gas and electric systems alike, and you see a flat-rate price before anything is done.',
+      'Cherry Grove is almost all owner-occupied single-family homes, close to half of them on electric heat, so our licensed, insured technicians fix gas and electric systems alike. Whichever you have, you see a flat-rate price before anything is done.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a furnace in Cherry Grove?',

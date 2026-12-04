@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Edgewood were built between 1960 and 1979, Census figures show, and nearly all are owner-occupied single-family homes. Their panels were sized for the house as it stood then, and many are now full. Close to half the homes heat with electricity, a big load in winter. Owners often call before adding a car charger or finishing a basement. We check the panel, its breakers and feed, and the meter base, tell you if a repair will do, and agree the price before anything comes out.',
+    'Most houses in Edgewood were built between 1960 and 1979, Census figures show, and nearly all are owner-occupied single-family homes. Their panels were sized for the house as it stood then, and many are now full. Close to half the homes heat with electricity, which puts a big load on those panels in winter, and owners often call before adding a car charger or finishing a basement. We check the panel, its breakers and feed, and the meter base, tell you if a repair will do, and agree the price before anything comes out.',
   emergencyParagraph:
-    'A panel that smells of burning, runs hot, hums or sparks should be seen today, as should a stubborn breaker. If a basement leak has soaked it, nobody touches it. Only switch power off where the floor is dry. Smoke or flames mean everyone leaves and dials 911. We’re out the same day on most calls, weekends included.',
+    'A panel that smells of burning, runs hot, hums or sparks should be seen today, and so should a stubborn breaker. If a basement leak has soaked it, nobody touches it, and power should only be switched off where the floor is dry. Smoke or flames mean everyone leaves and dials 911. We’re out the same day on most calls, weekends included.',
   commonIntro:
     'In the 1960s and 1970s houses across Edgewood, these are the signs owners usually call about:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Edgewood',
-        body: 'Plenty of panels here need just one part. A breaker that won’t latch, a lug that has loosened and cooked its wire, or one faulty circuit gets fixed, and the rest stays. A new panel makes sense when every space is used and you need more, when there’s char on the bus, when the house still runs fuses, or when the model can’t be supplied with parts. Both numbers go on the quote. First, give the tripped breaker another try. Then check the test-and-reset outlets in the kitchen, baths, garage and outside, because a popped one can switch off ordinary outlets elsewhere.',
+        body: 'Plenty of panels here need just one part. A breaker that won’t latch, a lug that has loosened and cooked its wire, or one faulty circuit gets fixed, and the rest stays. A new panel makes sense when every space is used and you need more, when there’s char on the bus, when the house still runs fuses, or when the model can’t be supplied with parts. Both numbers go on the quote. Before you call, though, give the tripped breaker another try, then check the test-and-reset outlets in the kitchen, baths, garage and outside, because a popped one can switch off ordinary outlets elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Edgewood',
@@ -46,7 +46,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to replace an electrical panel in Edgewood?',
-        a: 'We open the panel, then name one flat rate. The new panel, the level of service the house should carry, any meter base swap and the permit all feed into it. A straight basement change runs less than one that adds service for a charger. Work starts after your yes.',
+        a: 'We open the panel first, then name one flat rate built from what we find: the new panel, the level of service the house should carry, any meter base swap and the permit. A straight basement change runs less than one that adds service for a charger, and work starts only after your yes.',
       },
       {
         q: 'What signs mean a panel in Edgewood should be replaced?',

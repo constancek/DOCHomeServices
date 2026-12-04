@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'East Price Hill has two kinds of housing, and the tune-up differs between them. About 40% of homes, by Census figures, date from 1939 or earlier: basement furnaces venting into old chimneys, often on their second or third replacement, so venting and the heat exchanger come first. The other big group dates from the 1960s, along with plenty of apartment buildings where a landlord books every unit. Most homes heat with gas. You get a price before anything starts, and we’ll say if a furnace needs nothing.',
+    'East Price Hill has two kinds of housing, and the tune-up differs between them. About 40% of homes, by Census figures, date from 1939 or earlier, with basement furnaces venting into old chimneys and often on their second or third replacement, so in those houses venting and the heat exchanger come first. The other big group dates from the 1960s, along with plenty of apartment buildings where a landlord books every unit. Across both, most homes heat with gas. You get a price before anything starts, and we’ll say if a furnace needs nothing.',
   commonIntro: 'Owners of old houses and apartment buildings in East Price Hill tend to call us about:',
   localFaqs: [
     {
@@ -39,7 +39,7 @@ export const eastPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Book Furnace Maintenance With Us',
     whyParagraph:
-      'Pre-war basements and 1960s apartment buildings are the two jobs we know best in East Price Hill. Our licensed, insured technicians pass background checks and drug tests, and no overtime fees ever land on the bill.',
+      'Pre-war basements and 1960s apartment buildings are the two jobs we know best in East Price Hill, and in either one the technician at your door is someone we have vetted: licensed, insured, background-checked and drug-tested, with no overtime fees ever landing on the bill.',
     sharedFaqs: [
       {
         q: 'What decides the price of a furnace tune-up in East Price Hill?',
@@ -51,7 +51,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Is there furnace maintenance I can do without a technician?',
-        a: 'A fair amount. Swap the filter once it looks dusty, keep registers and the return grille uncovered, and put new batteries in the thermostat when its display goes faint. Paint cans and boxes don’t belong next to a furnace. Burner compartment and gas valve: ours only.',
+        a: 'A fair amount. Swap the filter once it looks dusty, keep registers and the return grille uncovered, and put new batteries in the thermostat when its display goes faint. Keep paint cans and boxes away from the furnace too. The burner compartment and gas valve are a different matter, and those stay with our technicians.',
       },
     ],
   },

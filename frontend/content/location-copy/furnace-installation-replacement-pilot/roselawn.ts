@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'In Roselawn, most housing dates from the 1960s and 1970s, and Census figures show close to two in three homes are rented, many in three- and four-unit buildings. So plenty of furnaces sit in apartment closets or shared basements, and replacing one is the owner’s decision. Single-family houses usually get a straight swap with venting already run. Gas heats under six in ten homes; the electric share also counts heat pumps and baseboard. The price is set before work, and we’ll say so if a repair is all it needs.',
+    'In Roselawn, most housing dates from the 1960s and 1970s, and Census figures show close to two in three homes are rented, many in three- and four-unit buildings. So plenty of furnaces sit in apartment closets or shared basements, and replacing one is the owner’s decision. Single-family houses usually get a straight swap with venting already run. Fuel varies more than people expect: gas heats under six in ten homes, and the electric share also counts heat pumps and baseboard, so not every replacement here is a gas furnace. The price is set before work, and we’ll say so if a repair is all it needs.',
   emergencyParagraph:
-    'A newborn, an elderly parent or a sick roommate shouldn’t face a 23F January night unheated. If gas is in the air, leave the building without touching a light switch, then phone the gas company. Clear everyone out if the CO alarm sounds. A cracked heat exchanger keeps it off. Most stocked calls get a furnace that day, weekends included.',
+    'A newborn, an elderly parent or a sick roommate shouldn’t face a 23F January night unheated. If gas is in the air, though, leave the building without touching a light switch before anything else, then phone the gas company, and clear everyone out if the CO alarm sounds. A cracked heat exchanger keeps the furnace switched off. Most stocked calls get a furnace that day, weekends included.',
   commonIntro:
     'Between the fourplexes and the houses along Reading Road, these are the signs that usually mean a furnace in Roselawn has reached replacement:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Roselawn',
-        body: 'Every apartment and house is sized from its own heat loss during a Cincinnati freeze; the old unit’s nameplate isn’t the guide. Oversize a furnace and it short-cycles, and tenants in the far bedroom feel it first. Gas units go back to gas, and an electric apartment with no gas line keeps electric. A building on boiler-fed radiators needs a boiler, not a furnace. Before quoting, we look at the vent, the gas line and the ducts; after approval, we pull the city mechanical permit and haul the old furnace off. Heat pumps come up once where they suit, and the payoff is even heat.',
+        body: 'Every apartment and house is sized from its own heat loss during a Cincinnati freeze, not from the old unit’s nameplate. Oversize a furnace and it short-cycles, and tenants in the far bedroom feel it first. The fuel stays as it is: gas units go back to gas, an electric apartment with no gas line keeps electric, and a building on boiler-fed radiators needs a boiler, not a furnace. Before quoting, we look at the vent, the gas line and the ducts, and after approval, we pull the city mechanical permit and haul the old furnace off. Where a heat pump suits, we bring it up once, and the payoff is even heat.',
       },
       {
         title: 'Financing a New Furnace in Roselawn',
-        body: 'New furnaces can be financed, and the credit decision is instant once you’re approved. Paying the balance off early brings no penalty. The flat-rate price gets your approval before a single wire is disconnected, so a furnace that quits halfway through a cold snap doesn’t sit waiting on savings. Landlords in Roselawn with several apartments to re-equip can finance every furnace the same way.',
+        body: 'New furnaces can be financed, with an instant credit decision once you’re approved and no penalty for paying the balance off early. Because the flat-rate price gets your approval before a single wire is disconnected, a furnace that quits halfway through a cold snap doesn’t have to sit waiting on savings. Landlords in Roselawn with several apartments to re-equip can finance every furnace the same way.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Roselawn Choose Us for Furnace Installation',
     whyParagraph:
-      'We work with owners of fourplexes and houses across Roselawn, quote one flat price before work, and never charge overtime on weekends. Family owned since 1993; technicians are licensed, insured, background-checked and drug-tested.',
+      'We work with owners of fourplexes and houses across Roselawn, quoting one flat price before work and never charging overtime on weekends. We’ve been family owned since 1993, and every technician we send is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What will a new furnace cost in Roselawn?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a pocket village of 448 homes inside the split lanes of I-75, and its housing is old: Census figures put 64.7% at 1939 or earlier, and 53.5% are rented. Most heaters we service here sit in a cellar under a pre-war house, alongside venting, gas pipe and a drain spigot of no particular age. Landlords decide when the work happens. You get our flat quote before we start, and a plain answer if a tank isn’t worth the visit.',
+    'Arlington Heights is a pocket village of 448 homes inside the split lanes of I-75, and its housing is old: Census figures put 64.7% at 1939 or earlier, and 53.5% are rented. Most heaters we service here sit in a cellar under a pre-war house, alongside venting, gas pipe and a drain spigot of no particular age. With more than half the homes rented, it’s usually the landlord who decides when the work happens. Whoever books, you get our flat quote before we start, and a plain answer if a tank isn’t worth the visit.',
   commonIntro:
     'Landlords and owners in Arlington Heights usually ring us after one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord, a yearly service on a working tank that has never been flushed is a lot easier to schedule than a no-hot-water call from a tenant on a Sunday. It also pays right after buying a building with no history, or once a tank begins to rumble. It’s wasted on a heater with water seeping from its shell, which is due for replacement, and on one giving rust-tinged water or nearly worn out; we’ll say to put that money toward the new tank. A handy owner can let a bucket run from the spigot between visits. One visit a year is the rhythm we suggest.',
+        body: 'For a landlord, a yearly service on a working tank that has never been flushed is a lot easier to schedule than a no-hot-water call from a tenant on a Sunday. The same visit pays right after buying a building with no history, or once a tank begins to rumble. Some heaters are past the point where it helps, though. It’s wasted on a heater with water seeping from its shell, which is due for replacement, and on one giving rust-tinged water or nearly worn out, and in those cases we’ll say to put that money toward the new tank. Between visits, a handy owner can let a bucket run from the spigot, and one visit a year is the rhythm we suggest.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Arlington Heights',
-        body: 'Tanks in Arlington Heights get the drain, rinse and anode check. Tankless units are descaled instead, with cleaning solution pushed through the heat exchanger, and the inlet screen washed. Gas service is common in the village, and a good share of homes heat with electricity, so we come ready for burners and elements alike. Tankless is a choice to weigh at replacement, nothing we’d push.',
+        body: 'Tanks in Arlington Heights get the drain, rinse and anode check, while tankless units are descaled instead, with cleaning solution pushed through the heat exchanger and the inlet screen washed. Gas service is common in the village, and a good share of homes heat with electricity, so we come ready for burners and elements alike. Tankless is a choice to weigh at replacement, nothing we’d push.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Arlington Heights Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a water heater service cost in Arlington Heights?',
-        a: 'A flat figure, given before we begin. It shifts with tank or tankless, the fuel, and access; carrying gear down a steep old cellar stair takes longer than working in a ground-floor closet. Landlords with more than one unit see a price for each tank before approving.',
+        a: 'You get a flat figure, given before we begin. It shifts with tank or tankless, the fuel, and access, since carrying gear down a steep old cellar stair takes longer than working in a ground-floor closet. Landlords with more than one unit see a price for each tank before approving.',
       },
       {
         q: 'How often does a tank need flushing?',

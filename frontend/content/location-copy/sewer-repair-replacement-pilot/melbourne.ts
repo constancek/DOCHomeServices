@@ -33,7 +33,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Melbourne',
-        body: 'Should the camera turn up a lone cracked joint or one stretch packed with roots, a targeted fix at that spot normally does it. If the clay or cast iron is failing in several places along the run, a new line costs less over the long haul than patching break after break. When the old pipe is suitable, we can draw new pipe through it or reline it, leaving the lawn and front walk largely untouched. Caved-in sections are dug. You’ll have both routes and a flat written price to choose from, the required permit is ours to pull, and a closing camera pass confirms the result.',
+        body: 'Should the camera turn up a lone cracked joint or one stretch packed with roots, a targeted fix at that spot normally does it. If the clay or cast iron is failing in several places along the run, a new line costs less over the long haul than patching break after break. When the old pipe is suitable, we can draw new pipe through it or reline it, leaving the lawn and front walk largely untouched, though caved-in sections still have to be dug. You’ll have both routes and a flat written price to choose from, the required permit is ours to pull, and a closing camera pass confirms the result.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Melbourne',
@@ -54,7 +54,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'How do tree roots end up breaking a sewer line in Melbourne?',
-        a: 'They start small. A hair-fine root enters a loose clay joint, feeds on the moisture and thickens season after season until the pipe splits or a shard falls inward. Meanwhile it snags waste. On lines this old, spotting roots early on camera often means a far smaller job.',
+        a: 'They start small. A hair-fine root enters a loose clay joint, feeds on the moisture and thickens season after season until the pipe splits or a shard falls inward, and all the while the root snags waste passing through the line. On lines this old, spotting roots early on camera often means a far smaller job.',
       },
     ],
   },

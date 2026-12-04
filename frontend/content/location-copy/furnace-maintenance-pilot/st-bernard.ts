@@ -8,7 +8,7 @@ export const stBernard: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I own a double in St. Bernard. What do Ohio rules say about heat?',
-      a: 'Ohio’s landlord law, ORC 5321.04, puts reasonable heat and a working furnace on the landlord’s list. Tenants report a problem to you; you book the visit. Leases are your side of it; we stick to the furnaces, and both units can go on one fall trip and one quote.',
+      a: 'Ohio’s landlord law, ORC 5321.04, puts reasonable heat and a working furnace on the landlord’s list, so as the owner of the double, that duty is yours. Tenants report a problem to you, and you book the visit. The lease terms are your side of it and we stick to the furnaces, which means both units can go on one fall trip and one quote.',
     },
     {
       q: 'If my furnace came with the house in St. Bernard, should I book a check?',
@@ -27,20 +27,20 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in St. Bernard',
-        body: 'Every furnace in the village gets one routine. We check the filter and fit a new one if it’s clogged. The blower comes next: motor looked over, wheel cleaned. Thermostat and control wiring are tested and connections snugged, then the safeties checked, from flame sensor to pressure switch to high limit. With the burners lit we watch the igniter and judge the flame color. The heat exchanger is examined for cracks, and the vent pipe followed into the chimney, which in a mid-century basement may be the one it was built with. A complete heat cycle ends it. Repairs are quoted first and wait for your yes.',
+        body: 'Every furnace in the village gets one routine. We check the filter and fit a new one if it’s clogged. The blower comes next: motor looked over, wheel cleaned. Thermostat and control wiring are tested and connections snugged, then the safeties checked, from flame sensor to pressure switch to high limit. With the burners lit we watch the igniter and judge the flame color. The heat exchanger is examined for cracks, and the vent pipe followed into the chimney, which in a mid-century basement may be the one it was built with. We end with a complete heat cycle, and any repairs are quoted first and wait for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In the village, book one for a furnace nobody has serviced since you’ve owned it, a house bought this year, a scorched smell that keeps returning after the first days of heat, or a new noise or shortened cycle. Owners of doubles should book both furnaces on the same trip. Don’t bother with a furnace that had a tune-up last year and runs normally. One that has stopped heating needs Furnace Repair. If we’ve already found its heat exchanger cracked, put the money into a replacement instead. A heat pump or boiler should get its own service. Once a year is enough for most furnaces.',
+        body: 'In the village, book one for a furnace nobody has serviced since you’ve owned it, a house bought this year, a scorched smell that keeps returning after the first days of heat, or a new noise or shortened cycle, and owners of doubles should book both furnaces on the same trip. Don’t bother with a furnace that had a tune-up last year and runs normally. A tune-up won’t help one that has stopped heating, which needs Furnace Repair, and if we’ve already found its heat exchanger cracked, put the money into a replacement instead. A heat pump or boiler should get its own service, and for most furnaces once a year is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in St. Bernard',
-        body: 'Gas is the fuel in about seven homes in ten across St. Bernard. A gas furnace has its burners, igniter and flame sensor checked, the gas fitting tested for leaks, and the heat exchanger and vent inspected. Electric heat accounts for most of the rest, a figure that also counts heat pumps and baseboard heaters. An electric furnace gets elements, sequencers and wiring tested, plus an airflow check.',
+        body: 'Gas is the fuel in about seven homes in ten across St. Bernard, so most tune-ups here are on gas furnaces, which have their burners, igniter and flame sensor checked, the gas fitting tested for leaks, and the heat exchanger and vent inspected. Electric heat accounts for most of the rest, a figure that also counts heat pumps and baseboard heaters, and an electric furnace gets its elements, sequencers and wiring tested, plus an airflow check.',
       },
     ],
     whyTitle: 'Why Homeowners in St. Bernard Book Furnace Maintenance With Us',
     whyParagraph:
-      'Basements from the 1950s and two-family houses make up most of what we see in the village. Each technician carries a license and insurance and has passed background and drug checks. A flat price comes first; financing is available.',
+      'Basements from the 1950s and two-family houses make up most of what we see in the village, and every technician we send into them carries a license and insurance and has passed background and drug checks. A flat price comes first, and financing is available.',
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in St. Bernard?',

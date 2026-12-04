@@ -4,7 +4,7 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median home in Turpin Hills at 1977, and 89.5% are detached houses, most from the 1960s through the 1990s. Many were built ducted for central air, so a replacement usually reuses the ductwork, pad and wiring after a leak test. The oldest houses took cooling on later through longer, tighter runs. Gas heat is the rule, so the new condenser almost always pairs with a furnace coil. The price is set before work starts, and we’ll say if a repair is enough.',
   emergencyParagraph:
-    'A house that won’t cool is hazardous for aging parents, newborns and anyone with heart or lung trouble. July in Cincinnati peaks around 86F, the National Weather Service says. A scorched smell or a breaker that won’t reset means the AC stays off. Weekends included, failed systems are usually replaced the same day if we stock the unit.',
+    'A house that won’t cool is hazardous for aging parents, newborns and anyone with heart or lung trouble, and July in Cincinnati peaks around 86F, the National Weather Service says. If you notice a scorched smell or a breaker that won’t reset, the AC stays off until it has been looked at. When we stock the unit, failed systems are usually replaced the same day, weekends included.',
   commonIntro:
     'In the houses of Turpin Hills, these are the signs that a new AC is closer than another repair.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Turpin Hills',
-        body: 'Pulling the size off the old unit repeats whatever mistake was made last time, so we calculate the heat the house gains instead. A system with too much capacity runs in quick spurts and leaves the bedrooms sticky. Ducts from the 1970s and 1980s get pressure-tested. The new condenser has to match the evaporator coil on top of the gas furnace, and it goes on a level pad well clear of shrubs. We confirm the breaker and wire size suit it. Some owners price a heat pump too. The permit is pulled where one is needed, and the old refrigerant is reclaimed.',
+        body: 'Pulling the size off the old unit repeats whatever mistake was made last time, so we calculate the heat the house gains instead, because a system with too much capacity runs in quick spurts and leaves the bedrooms sticky. Ducts from the 1970s and 1980s get pressure-tested along the way. The new condenser has to match the evaporator coil on top of the gas furnace, and it goes on a level pad well clear of shrubs, with the breaker and wire size confirmed to suit it. Some owners price a heat pump too. The permit is pulled where one is needed, and the old refrigerant is reclaimed when the old unit comes out.',
       },
       {
         title: 'Financing a New AC in Turpin Hills',
-        body: 'Most families on these hills didn’t plan on buying an air conditioner this year, which is why financing exists. You’ll get an instant credit decision when approved, and an early payoff adds nothing. The quote is flat and signed first, so a condenser that gives up in mid-July gets swapped without delay. Planning a spring changeout instead works the same way.',
+        body: 'Most families on these hills didn’t plan on buying an air conditioner this year, which is why financing exists. You’ll get an instant credit decision when approved, and an early payoff adds nothing. Because the quote is flat and signed first, a condenser that gives up in mid-July gets swapped without delay, and a planned spring changeout works the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for AC Installation',

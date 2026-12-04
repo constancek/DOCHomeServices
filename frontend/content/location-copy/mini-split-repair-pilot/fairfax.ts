@@ -29,16 +29,16 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'In Fairfax, fresh batteries solve a fair number of no-cool calls. Glance at the remote’s screen, since the fan symbol means air moves but nothing cools; switch it to cool, heat or dry. Inside the panel and in the grey pull-out box on the siding, both switches must be on. Hinge open the indoor head and lift out its mesh screens to rinse. Should the power have flickered, leaving the breaker off briefly lets the electronics reboot. When that works, keep your money. Dripping, frosted copper, a flashing light that won’t quit or a silent outdoor fan is ours to fix, quoted first and tested after.',
+        body: 'In Fairfax, fresh batteries in the remote solve a fair number of no-cool calls. While you have it in hand, glance at the screen, since the fan symbol means air moves but nothing cools; switch it to cool, heat or dry. Next, both switches must be on, the one inside the panel and the one in the gray pull-out box on the siding. Then hinge open the indoor head and lift out its mesh screens to rinse. Should the power have flickered, leaving the breaker off briefly lets the electronics reboot. When any of that works, keep your money. Dripping, frosted copper, a flashing light that won’t quit or a silent outdoor fan is ours to fix, quoted first and tested after.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Fairfax',
-        body: 'The equipment’s age counts, and the house’s doesn’t. In Fairfax, a 1920s house can carry a ductless system put in a few summers back, and swapping a sensor, a fan motor or a condensate pump on it makes sense, as does resealing a flare joint that weeps refrigerant. The sums change when the compressor has died or the indoor coil itself leaks. They also change when one head quits on a multi-zone setup whose other heads are worn out. In those cases you see a replacement quote next to the repair quote, and the decision stays with you. Our Mini-Split Installation page covers new systems.',
+        body: 'The equipment’s age counts, and the house’s doesn’t. In Fairfax, a 1920s house can carry a ductless system put in a few summers back, and on a system that young, swapping a sensor, a fan motor or a condensate pump makes sense, as does resealing a flare joint that weeps refrigerant. The sums change when the compressor has died or the indoor coil itself leaks, and again when one head quits on a multi-zone setup whose other heads are worn out. In those cases you see a replacement quote next to the repair quote, and the decision stays with you. If replacement wins, our Mini-Split Installation page covers new systems.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Most of our ductless jobs in the village involve pre-war attics, additions and exposed line runs. Technicians carry licenses and insurance, a weekend visit is billed like a weekday one, and if the repair isn’t right, you owe nothing.',
+      'Most of our ductless jobs in the village involve pre-war attics, additions and exposed line runs, and the technicians who handle them carry licenses and insurance. A weekend visit is billed like a weekday one, and if the repair isn’t right, you owe nothing.',
     sharedFaqs: [
       {
         q: 'How is mini-split repair priced in Fairfax?',
@@ -46,7 +46,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'In Fairfax, when is it worth fixing a mini-split instead of replacing it?',
-        a: 'If the unit is only a few summers old and a single part broke, like a sensor or a flare fitting, fix it. A dead compressor, a leaking coil or a third breakdown in as many years is when we write up a replacement beside the repair. The sticker on the condenser tells you when it went in.',
+        a: 'If the unit is only a few summers old and a single part broke, like a sensor or a flare fitting, fix it. A dead compressor, a leaking coil or a third breakdown in as many years is when we write up a replacement beside the repair. If you aren’t sure how old the system is, the sticker on the condenser tells you when it went in.',
       },
       {
         q: 'Why would a mini-split drip on the floor or blow warm air in Fairfax?',

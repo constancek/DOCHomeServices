@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'In Lincoln Heights, nearly three in four homes are rented, so most outlet work starts with a tenant’s report. Census figures put the median house at 1973, and much of the village went up in the 1960s and 70s, when a bedroom got two receptacles and a kitchen had little more. Few bathrooms then had GFCI protection. Our electrician meters the receptacle and traces the circuit to the panel, and if resetting a GFCI was the only fix, the owner hears that, with the price set before any work.',
   emergencyParagraph:
-    'In Lincoln Heights, tenants should alert the manager, and most calls get a same-day visit, weekends included, when a receptacle is hot or sparking, a plug has melted, a plate gave a shock or a breaker trips after every reset. From a dry spot, shut that circuit off; with smoke or fire, get everyone out and dial 911.',
+    'When a receptacle is hot or sparking, a plug has melted, a plate gave a shock or a breaker trips after every reset, shut that circuit off from a dry spot, and with smoke or fire, get everyone out and dial 911. Tenants in Lincoln Heights should then alert the manager, and most of these calls get a same-day visit, weekends included.',
   commonIntro: 'In Lincoln Heights, tenants and owners call us most often about these four:',
   localFaqs: [
     {
@@ -32,7 +32,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Lincoln Heights',
-        body: 'Every GFCI looks for current that goes out and never comes home. If the return wire carries less than the hot wire, the missing share may be flowing through a person at a sink, and the receptacle shuts off almost at once. It doesn’t sense water; wet hands and floors just make the leak likelier. Code asks for GFCIs in bathrooms, at kitchen counters, in garages and basements and at outdoor spots. Apartments and houses in Lincoln Heights from the 1960s and 70s may have none in the kitchen or bath, and owners can add them one unit at a time. USB receptacles let tenants charge phones without adapters.',
+        body: 'Every GFCI looks for current that goes out and never comes home. If the return wire carries less than the hot wire, the missing share may be flowing through a person at a sink, and the receptacle shuts off almost at once. It doesn’t sense water; wet hands and floors just make the leak likelier. Code asks for GFCIs in bathrooms, at kitchen counters, in garages and basements and at outdoor spots. Apartments and houses in Lincoln Heights from the 1960s and 70s may have none in the kitchen or bath, and owners can add them one unit at a time. While those receptacles are being swapped, USB receptacles are another option, letting tenants charge phones without adapters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Lincoln Heights',
@@ -49,7 +49,7 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does outlet repair cost for a rental in Lincoln Heights?',
-        a: 'The owner receives a flat rate after testing and approves it before work. Device count, GFCI or USB in place of standard receptacles, and any circuit or panel work all affect it. Financing is open to owners, and overtime is never added.',
+        a: 'The owner receives a flat rate once we have tested the outlets, and approves it before any work starts. That figure depends on how many devices need attention, whether GFCI or USB units go in place of standard receptacles, and whether any circuit or panel work turns up. Financing is open to owners, and overtime is never added to the price.',
       },
       {
         q: 'How does a GFCI keep tenants safe?',

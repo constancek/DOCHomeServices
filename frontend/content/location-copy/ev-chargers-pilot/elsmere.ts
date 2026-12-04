@@ -31,11 +31,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Elsmere',
-        body: 'You may not need us at all. Drivers who stay local and park right by a dependable receptacle can lean on the portable cord bundled with the car, which sips ordinary 120-volt power and adds range slowly, a few miles for each hour plugged in. Regular commuting, highway driving or two EVs typically point toward Level 2 on a dedicated 240-volt feed. Learn first whether that receptacle shares a breaker with lights or other rooms. Keep extension cords out of the picture, and abandon outlets that feel loose, look old or turn warm. Street-parked cars seldom suit a home charger.',
+        body: 'You may not need us at all. Drivers who stay local and park right by a dependable receptacle can lean on the portable cord bundled with the car, which sips ordinary 120-volt power and adds range slowly, a few miles for each hour plugged in. If you go that route, learn first whether that receptacle shares a breaker with lights or other rooms, keep extension cords out of the picture, and abandon outlets that feel loose, look old or turn warm. Regular commuting, highway driving or two EVs typically point toward Level 2 on a dedicated 240-volt feed instead. Street-parked cars, on the other hand, seldom suit a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Elsmere',
-        body: 'The house’s age won’t settle it; the load calculation will. When capacity exists, the charger gets a new breaker and its own run of cable. When it doesn’t, two quotes land in front of you, one for load management and one for a panel or service upgrade, and the call is yours. We obtain the permit and book the final inspection.',
+        body: 'The house’s age won’t settle it; the load calculation will. When the panel has capacity to spare, the charger gets a new breaker and its own run of cable. When it doesn’t, two quotes land in front of you, one for load management and one for a panel or service upgrade, and the call is yours. Whichever route you pick, we obtain the permit and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for EV Charger Installation',

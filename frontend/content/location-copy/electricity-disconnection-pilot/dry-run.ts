@@ -29,15 +29,15 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Dry Run',
-        body: 'Storm hits rarely stop at the obvious break, so we test the full run from the weatherhead and mast through the entrance cable and meter base to the panel and the grounding. That shows whether a new socket is enough, or the mast or panel has to go, and which permit to file. We replace what failed, reseal the roof penetration if we’ve been up there and bring grounding and bonding to current code. The inspection is requested with the repair. When the meter goes back, we power each circuit separately and label the panel.',
+        body: 'Storm hits rarely stop at the obvious break, so we test the full run from the weatherhead and mast through the entrance cable and meter base to the panel and the grounding. That shows whether a new socket is enough, or the mast or panel has to go, and which permit to file. We replace what failed, reseal the roof penetration if we’ve been up there and bring grounding and bonding to current code, and the inspection is requested with the repair so neither waits on the other. When the meter goes back, we power each circuit separately and label the panel.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Dry Run',
-        body: 'Even on newer houses, a utility will red-tag a service in Dry Run for exposed conductors after storm damage, a burned socket, missing grounding or an unsafe panel. The tag means the power stays off for a stated reason. Pushing a bent mast back up or taping a cable won’t clear it. A licensed electrician has to correct the cause and the inspector has to approve the work. If the crew left a tag or door hanger, keep it, as it saves time in diagnosis. Don’t touch a pulled or locked meter. Tampering with utility metering is a criminal offence in Ohio.',
+        body: 'Even on newer houses, a utility will red-tag a service in Dry Run for exposed conductors after storm damage, a burned socket, missing grounding or an unsafe panel. The tag means the power stays off for a stated reason, and pushing a bent mast back up or taping a cable won’t clear it. A licensed electrician has to correct the cause and the inspector has to approve the work. If the crew left a tag or door hanger, keep it, as it saves time in diagnosis. Leave a pulled or locked meter alone, because tampering with utility metering is a criminal offense in Ohio.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Dry Run',
-        body: 'A house that sat unoccupied between a sale and a move-in may need its service checked before power returns. If you’ve added big loads since the house was built, a storm repair is a sensible moment to decide. Labour, permit and inspection cost the same whether we rebuild the original service or fit a properly sized modern one, so we quote both.',
+        body: 'A house that sat unoccupied between a sale and a move-in may need its service checked before power returns. A storm repair raises a second question: if you’ve added big loads since the house was built, it’s a sensible moment to decide whether the old service still fits. Labor, permit and inspection cost the same whether we rebuild the original service or fit a properly sized modern one, so we quote both.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'Can I reconnect the meter myself after a storm in Dry Run?',
-        a: 'No. A pulled or locked meter is the utility’s equipment, and tampering with it is a criminal offence in Ohio. After storm damage it is also dangerous, because the parts it would feed may be cracked, bent or exposed. The repair and the inspection come first.',
+        a: 'No. A pulled or locked meter is the utility’s equipment, and tampering with it is a criminal offense in Ohio. After storm damage it is also dangerous, because the parts it would feed may be cracked, bent or exposed, and putting power back into them could start a fire or shock someone. The repair and the inspection come first, and only after that does the meter go back in.',
       },
     ],
   },

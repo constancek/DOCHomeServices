@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'St. Bernard is a village of mid-century houses and doubles that grew up around Ivorydale: by Census count the median home dates to 1955, and 17.6% of homes are in two-unit buildings. A tankless unit in one of these basements usually gets its own vent, because the furnace chimney is off limits, and sometimes a larger gas pipe from the meter. In a double each side normally gets its own unit, decided by the owner. The quote comes before the work.',
   emergencyParagraph:
-    'Spraying water at the wall unit: shut the cold inlet beneath it, then its gas or circuit. A whiff of gas: walk out, lights and pilot untouched, phone the utility from the curb. A carbon monoxide detector sounding: people leave first. Infants, grandparents and the ill feel it fastest; most calls get a technician that day, weekends too.',
+    'When water sprays at the wall unit, shut the cold inlet beneath it, then its gas or circuit. At a whiff of gas, walk out with lights and pilot untouched and phone the utility from the curb. People leave first once a carbon monoxide detector sounds. Infants, grandparents and the ill feel it fastest, and most calls get a technician that day, weekends too.',
   commonIntro:
     'Across the houses and doubles of St. Bernard, tankless calls usually come from one of these:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in St. Bernard',
-        body: 'Heating water as it flows means no waiting for a tank to recover between baths, and because the unit hangs on a basement wall, it sits higher if water ever gets in. Fit depends on how many fixtures your household uses together and on the gas pipe and venting, or the panel for an electric model. Financing is available; approval brings an instant credit decision, and you can pay early without penalty. A working tank serving one or two people is the better buy, and so is a straight tank swap when money is tight.',
+        body: 'Heating water as it flows means no waiting for a tank to recover between baths, and since the unit hangs on a basement wall, it sits higher if water ever gets in. Fit depends on how many fixtures your household uses together and on the gas pipe and venting, or on the panel for an electric model. Financing is available; approval brings an instant credit decision, and paying early carries no penalty. A working tank serving one or two people is the better buy, and so is a straight tank swap when money is tight.',
       },
       {
         title: 'Tankless Water Heater Repair in St. Bernard, and When You Don’t Need It',
-        body: 'Before booking, try the free fixes: open the gas cock, reset the breaker. These units plug into the wall even when they burn gas, so a tripped GFCI or an outage will leave yours cold. Flush grit from the inlet screen. Run the faucet harder, since a dribble won’t trip the flow sensor, and treat a cold blip between showers as normal. It’s our job when a code keeps reappearing, the shower drifts tepid or swings, it quits mid-rinse, it can’t light, it scales up, or a valve weeps. You get two prices, mend or replace.',
+        body: 'Before booking, try the free fixes, which means opening the gas cock and resetting the breaker. These units plug into the wall even when they burn gas, so a tripped GFCI or an outage will leave yours cold. Flush grit from the inlet screen. Run the faucet harder, because a dribble won’t trip the flow sensor, and count a cold blip between showers as normal. The job is ours when a code keeps reappearing, the shower drifts tepid or swings, the heater quits mid-rinse, can’t light or scales up, or a valve weeps. You then get two prices, one to mend it and one to replace it.',
       },
       {
         title: 'Tankless Water Heater Maintenance in St. Bernard',
-        body: 'Every tankless heat exchanger gathers scale from minerals in the water. Each year we push a descaler through it from the isolation valves, rinse the inlet screen, check the flue and condensate drain on gas models and test flow and heat. Owners of doubles can have both sides done in one trip. A unit that’s ever been under water gets its controls checked as well.',
+        body: 'Minerals in the water leave scale in every tankless heat exchanger. Each year we push a descaler through it from the isolation valves, rinse the inlet screen, check the flue and condensate drain on gas models, and test flow and heat. Owners of doubles can have both sides done in one trip, and any unit that has ever been under water gets its controls checked too.',
       },
     ],
     whyTitle: 'Why Homeowners in St. Bernard Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We know the village’s housing: 1950s basements, doubles and the newer county permit route. Licensed and insured, background checks and drug tests on every employee, and we make it right, or you don’t pay.',
+      'We know the village’s housing, from 1950s basements and doubles to the newer county permit route. Every employee clears background checks and drug tests, we carry licenses and insurance, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a tankless water heater priced in St. Bernard?',

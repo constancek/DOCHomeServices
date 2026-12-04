@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Cherry Grove is a single house, almost all owner-occupied, and Census figures put the typical one at 1971, with most built in the 1960s and 70s. Those bathrooms usually got a fan, but it was a small, noisy one by today’s standards, and many have reached the end of their motor. Some were ducted only into the attic. A loud or weak original fan is the usual call here. We check the airflow and duct first and quote before cutting anything.',
+    'Nearly every home in Cherry Grove is a single house, almost all owner-occupied, and Census figures put the typical one at 1971, with most built in the 1960s and 70s. Those bathrooms usually got a fan, but it was a small, noisy one by today’s standards, many have reached the end of their motor, and some were ducted only into the attic. So a loud or weak original fan is the usual call here, and before cutting anything we check the airflow and the duct, then quote.',
   commonIntro:
     'Along the streets off Beechmont Avenue in Cherry Grove, these are the signs that usually bring a call:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Cherry Grove',
-        body: 'Steam, heat and grease rise from the stove every time you cook, and the grease leaves a film on the cabinets and the ceiling above them. Many kitchens from the 1970s have a fan that only recirculates. We repair and replace kitchen exhaust fans in Cherry Grove and vent them outdoors, which makes cooking more comfortable and keeps the cabinets cleaner.',
+        body: 'Steam, heat and grease rise from the stove every time you cook, and the grease leaves a film on the cabinets and the ceiling above them. Many kitchens from the 1970s still have a fan that only recirculates, which passes that air through a filter and sends it back into the room, so the film keeps building. We repair and replace kitchen exhaust fans in Cherry Grove and vent them outdoors, which makes cooking more comfortable and keeps the cabinets cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Exhaust Fans',

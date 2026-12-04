@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Sayler Park',
-        body: 'In Sayler Park, pre-war houses reward a whole-house plan more than a string of one-off fixture swaps. Counters and the sink deserve strong light falling right where your hands are. A parlor or front room feels finished with a gentle fixture overhead plus a glow across the mantel or a bookcase. Halls take recessed lights that sit flush with the plaster. Bedrooms and baths get fixtures true to the age of the house, and the basement gets light reaching its far walls. When a light dies, a spare bulb, the wall switch and the breaker are the easy first checks.',
+        body: 'In Sayler Park, pre-war houses reward a whole-house plan more than a string of one-off fixture swaps. Counters and the sink deserve strong light falling right where your hands are. A parlor or front room feels finished with a gentle fixture overhead plus a glow across the mantel or a bookcase. Halls take recessed lights that sit flush with the plaster. Bedrooms and baths get fixtures true to the age of the house, and the basement gets light reaching its far walls. Once the plan is in, upkeep stays simple, and when a light dies, a spare bulb, the wall switch and the breaker are the easy first checks.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Sayler Park',

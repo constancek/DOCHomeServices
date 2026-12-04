@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'The Villages of Roll Hill is almost entirely rental: Census figures show 86.4% of homes rented, most in the garden apartments and townhomes renovated between 2010 and 2012. That makes tankless decisions here the property manager’s, not the tenant’s. For management, the questions are practical: room on a closet or utility wall, a vent route out of each unit, and for electric units, enough panel capacity. Any job we take on is priced and approved before work starts.',
   emergencyParagraph:
-    'Water leaking from an apartment’s heater: close the cold handle beneath it, cut the breaker or gas, and phone management. Smell gas and leave, no switches, no relighting, and call the gas company from the parking lot. Carbon monoxide alarm: household out. Babies, grandparents and the ill need hot water most. Same-day for managers on most calls, weekends too.',
+    'If water leaks from an apartment’s heater, close the cold handle beneath it, cut the breaker or gas, and phone management. If you smell gas, leave without touching switches or relighting anything and call the gas company from the parking lot, and if the carbon monoxide alarm sounds, the household goes out. Babies, grandparents and the ill need hot water most, so managers get same-day service on most calls, weekends too.',
   commonIntro:
     'In the Villages of Roll Hill, tankless calls come from management and usually involve one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in the Villages of Roll Hill',
-        body: 'Because a tankless heater only fires while a faucet runs, it can’t be emptied by one long shower, and it hangs on a wall, freeing a cramped apartment closet. For management, switching depends on how many fixtures each apartment runs at once, how supply pipe and exhaust would reach every unit, or whether panels can feed electric models. The City of Cincinnati Department of Buildings & Inspections issues the permits, and we pull them. With small units and tanks still working, replacing tanks as they fail usually costs less, and we’ll say that. Financing comes with an instant credit decision.',
+        body: 'Because a tankless heater only fires while a faucet runs, it can’t be emptied by one long shower, and it hangs on a wall, freeing a cramped apartment closet. For management, whether to switch depends on how many fixtures each apartment runs at once, how supply pipe and exhaust would reach every unit, and whether the panels can feed electric models. Those answers don’t always favor tankless: with small units and tanks still working, replacing tanks as they fail usually costs less, and we’ll say that. When switching does make sense, the City of Cincinnati Department of Buildings & Inspections issues the permits, we pull them, and financing comes with an instant credit decision.',
       },
       {
         title: 'Tankless Water Heater Repair in the Villages of Roll Hill, and When You Don’t Need It',
-        body: 'Some calls can be settled by maintenance staff. An electric heater goes dead when its breaker trips; a gas heater also needs power, so a tripped GFCI or a site-wide outage stops it, and so does a gas handle turned crosswise. Staff can rinse the screen on the cold-water inlet. A faucet barely on may not start heating, and a short cold gap between showers back to back is normal. Management should book us for fault codes that return, water that swings or stays tepid, heaters quitting mid-shower, ignition or flame sensor faults, scale, or leaks at the fittings. Each heater gets a repair and a replacement price.',
+        body: 'Some calls can be settled by maintenance staff. An electric heater goes dead when its breaker trips, and a gas heater also needs power, so a tripped GFCI or a site-wide outage stops it, as does a gas handle turned crosswise. Staff can also rinse the screen on the cold-water inlet. Not every complaint is a fault, either: a faucet barely on may not start heating, and a short cold gap between showers back to back is normal. Management should book us for fault codes that return, water that swings or stays tepid, heaters quitting mid-shower, ignition or flame sensor faults, scale, or leaks at the fittings. Each heater gets a repair and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in the Villages of Roll Hill',
-        body: 'Across a complex, yearly descaling keeps scale from building in each heat exchanger; minerals in the water collect in every unit. We flush a cleaning solution through the service valves, clean the inlet filter, test flow and outlet temperature, and check venting and condensate drains on gas models. Managers get a unit-by-unit record afterward, so repairs can be scheduled by urgency.',
+        body: 'Minerals in the water collect in every unit across a complex, so yearly descaling is what keeps scale from building in each heat exchanger. We flush a cleaning solution through the service valves, clean the inlet filter, test flow and outlet temperature, and check venting and condensate drains on gas models. Managers get a unit-by-unit record afterward, so repairs can be scheduled by urgency.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Tankless Water Heaters',
@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is tankless work priced for a complex in the Villages of Roll Hill?',
-        a: 'Per unit at a flat rate, approved by management before work begins, and a block of units can be quoted together. Gas or electric, whether gas lines, vents or panels need work, and where each unit mounts set the price. Repairs are priced by the fault.',
+        a: 'Per unit at a flat rate, approved by management before work begins, and a block of units can be quoted together. Gas or electric, whether gas lines, vents or panels need work, and where each unit mounts set the price. Repairs work differently and are priced by the fault once we’ve found it.',
       },
       {
         q: 'Are tankless water heaters right for apartments?',

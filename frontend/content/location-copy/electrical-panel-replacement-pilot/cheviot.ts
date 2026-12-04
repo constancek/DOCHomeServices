@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'Plenty of basements in Cheviot still hold the fuse box or small panel the house came with. The Census counts 1,746 of the city’s 3,893 homes as built in 1939 or earlier, with the median at 1946. Houses built from the 1950s through the 1970s got panels that filled up before anyone wanted central air. We open the cover, test each breaker, follow the feed back to the meter base and tell you if a single part is the problem. You approve the price before anything is unbolted.',
   emergencyParagraph:
-    'Phone us when the panel gives off a burnt odor, hums, sparks or shows black marks, or when a breaker refuses to stay on. Leave a wet panel untouched. Kill that breaker only if you’re dry and nothing feels hot. If you see smoke or flame, leave and phone 911. Most visits happen same day, weekends too.',
+    'Phone us when the panel gives off a burnt odor, hums, sparks or shows black marks, or when a breaker refuses to stay on, and most visits happen same day, weekends too. While you wait, leave a wet panel untouched, and kill that breaker only if you’re dry and nothing feels hot. If you see smoke or flame, leave the house and phone 911.',
   commonIntro:
     'Cheviot has a lot of pre-war houses and two-families, and these are the panel complaints we hear from them:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Cheviot',
-        body: 'The main gain in Cheviot is headroom. A house built for a radio and an icebox can take central air, an electric range or a car charger once the panel has spaces and capacity for them, and the two big appliances stop fighting over one circuit. Fuses disappear, so a fault is fixed by pushing a handle back instead of a trip to the hardware store. We write a clear directory inside the door. Sellers benefit as well, since a buyer’s home inspector notes the panel early and a modern one gets a short line.',
+        body: 'The main gain in Cheviot is headroom. A house built for a radio and an icebox can take central air, an electric range or a car charger once the panel has spaces and capacity for them, and the two big appliances stop fighting over one circuit. Fuses disappear, so a fault is fixed by pushing a handle back instead of a trip to the hardware store, and the clear directory we write inside the door shows which handle to push. Sellers benefit as well, since a buyer’s home inspector notes the panel early and a modern one gets a short line.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Cheviot',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'In West Chester, houses mostly need targeted circuit work rather than a full rewire. Census figures show nearly two in three were built between 1970 and 1999. Many have now passed 30 years on original wiring, the point where a review earns its keep, and some 1970s houses may have aluminum branch wiring. Remodeled kitchens and electric heat often outgrow the first set of circuits. We test before recommending, say so when nothing’s wrong, and the scope and a flat-rate number arrive in writing before drywall is cut.',
+    'In West Chester, houses mostly need targeted circuit work rather than a full rewire. Census figures show nearly two in three were built between 1970 and 1999, so many have now passed 30 years on original wiring, the point where a review earns its keep, and some 1970s houses may have aluminum branch wiring. Remodeled kitchens and electric heat often outgrow the first set of circuits as well. We test before recommending, say so when nothing’s wrong, and the scope and a flat-rate number arrive in writing before drywall is cut.',
   commonIntro:
     'Across the subdivisions, condos and townhomes of West Chester, these are the warning signs owners mention most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in West Chester',
-        body: 'Houses here get scoped from readings, not the county record. Most calls end as partial work, whether that’s appliance lines for a remodeled kitchen, a few runs that test bad, a finished basement, or grounded receptacles replacing two-prong ones. Aluminum branch wiring throughout, or first-generation wire in every room, earns a whole-home figure printed next to the partial one, covering new breakers, balanced loads and, only if the existing box is full, a panel upgrade. Your call. Press the reset on GFCI receptacles in the kitchen, baths, garage and patio before phoning, since one trip can kill others. A lone dead outlet is usually only that outlet.',
+        body: 'Houses here get scoped from readings, not the county record. Most calls end as partial work, whether that’s appliance lines for a remodeled kitchen, a few runs that test bad, a finished basement, or grounded receptacles replacing two-prong ones. Aluminum branch wiring throughout, or first-generation wire in every room, earns a whole-home figure printed next to the partial one, covering new breakers, balanced loads and, only if the existing box is full, a panel upgrade, and the choice between them is yours. Before phoning, press the reset on GFCI receptacles in the kitchen, baths, garage and patio, since one trip can kill others, and keep in mind that a lone dead outlet is usually only that outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in West Chester',
-        body: 'Expect to keep living at home. Our crew takes one zone of the house at a time, gives warning before each shutoff, and the written scope names every wall or ceiling to be opened. In the township, Butler County Building and Zoning enforces the electrical code, and we handle the permit filing and its inspection. Duke Energy Ohio owns the meter if a new service is part of the job.',
+        body: 'Expect to keep living at home. Our crew takes one zone of the house at a time, gives warning before each shutoff, and the written scope names every wall or ceiling to be opened. In the township, Butler County Building and Zoning enforces the electrical code, and we handle the permit filing and its inspection. If a new service is part of the job, the meter itself belongs to Duke Energy Ohio.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Home Rewiring',

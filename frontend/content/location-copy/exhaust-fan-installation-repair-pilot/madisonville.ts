@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'In Madisonville, exhaust fan work depends a lot on the street. Around Whetsel and Bramble Avenues, most houses predate 1940, and their bathrooms often got a fan long after the fact, sometimes blowing into the attic. Toward Madison and Red Bank Roads, much of the housing is newer apartments and townhouses whose fans can be undersized for the room. Census figures show about half of homes are rented. We trace the airflow and price the job before cutting into a ceiling.',
+    'In Madisonville, exhaust fan work depends a lot on the street. Around Whetsel and Bramble Avenues, most houses predate 1940, and their bathrooms often got a fan long after the fact, sometimes one blowing into the attic. Toward Madison and Red Bank Roads, much of the housing is newer apartments and townhouses whose fans can be undersized for the room. Census figures show about half of homes are rented, so the owner is often the one who books us. Whichever kind of building yours is, we trace the airflow and price the job before cutting into a ceiling.',
   commonIntro:
     'From the prewar houses off Whetsel Avenue to the newer buildings by Madison Road, these four signs come up most in Madisonville.',
   localFaqs: [

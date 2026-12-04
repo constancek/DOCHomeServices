@@ -4,7 +4,7 @@ export const coldSpring: LocationServiceCopy = {
   localParagraph:
     'Most air conditioners we replace in Cold Spring sit beside houses built since the 1990s, so the job is usually cleaner than in older river towns. Census figures put the median year built at 1999, and 47.5% of homes went up in 2000 or later. The pad, refrigerant lines and disconnect are normally in place, and the new system bolts into what’s there. Another 23.8% are attached townhouses or condos, where condensers sit close together. The price is fixed before work, and a simple repair gets suggested first.',
   emergencyParagraph:
-    'Heat builds fastest upstairs, and older parents, newborns and anyone ill or with lung trouble are most at risk. About 21 days a year reach 90F, per the National Weather Service. A breaker that trips again after resetting should stay off. Most dead systems are swapped that day when a matching unit is available, weekends included.',
+    'Heat builds fastest upstairs, and older parents, newborns and anyone ill or with lung trouble feel it first, which matters on the roughly 21 days a year that reach 90F, per the National Weather Service. If the breaker trips again after you reset it, leave it off rather than forcing the system. Most dead systems are swapped that day when a matching unit is available, weekends included.',
   commonIntro:
     'Houses in Cold Spring are mostly newer, so these are the signs that the original builder-grade AC has reached its end:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Cold Spring',
-        body: 'Builders often set the original size by square footage, so we run a proper load calculation for your house, its windows and its sun. An oversized system short-cycles, leaves the air damp and the bonus room warm. Ducts get checked for leaks at the joints. The outdoor unit is matched to the indoor coil and furnace or air handler. With 49.6% of homes heating with electricity, many houses here already have a heat pump, and replacing it with another is often the simplest choice. We take the old unit away and handle the Kentucky permit.',
+        body: 'Builders often set the original size by square footage, so we run a proper load calculation for your house, its windows and its sun. Getting it right matters, since an oversized system short-cycles, leaves the air damp and the bonus room warm. Ducts get checked for leaks at the joints, and the outdoor unit is matched to the indoor coil and furnace or air handler. With 49.6% of homes heating with electricity, many houses here already have a heat pump, and replacing it with another is often the simplest choice. We take the old unit away and handle the Kentucky permit.',
       },
       {
         title: 'Financing a New AC in Cold Spring',
@@ -42,7 +42,7 @@ export const coldSpring: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for AC Installation',
     whyParagraph:
-      'We replace a lot of original equipment in newer subdivisions and townhouse rows along Alexandria Pike. Licensed and insured technicians, upfront flat-rate pricing, no overtime fees and a promise that we make it right or you don’t pay.',
+      'We replace a lot of original equipment in newer subdivisions and townhouse rows along Alexandria Pike. Our technicians are licensed and insured, pricing is flat and upfront with no overtime fees, and we promise to make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a new AC cost in Cold Spring?',

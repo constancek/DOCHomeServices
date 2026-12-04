@@ -31,7 +31,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Adding equipment pays off for a child or adult with asthma or allergies, a basement that smells like a cellar, winter static that stings at every doorknob, a dog or cat shedding into the returns, or dust back on the furniture within days. It doesn’t pay off for a filter so packed it barely breathes; change it and wait a week. A single stuffy attic bedroom can make do with a portable machine. A dripping pipe behind mold gets fixed first, and a gas odor or CO alarm belongs in the emergency section above, not here. Between visits, swap filters and run exhaust fans.',
+        body: 'Adding equipment pays off for a child or adult with asthma or allergies, a basement that smells like a cellar, winter static that stings at every doorknob, a dog or cat shedding into the returns, or dust back on the furniture within days. It doesn’t pay off for a filter so packed it barely breathes; change it and wait a week before judging the air. A single stuffy attic bedroom can make do with a portable machine. Some problems come before any equipment: a dripping pipe behind mold gets fixed first, and a gas odor or CO alarm belongs in the emergency section above, not here. Between visits, swap filters and run exhaust fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Hyde Park',

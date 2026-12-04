@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, our first question about any cellar is how much water it takes on, because Indian Creek runs right past Ross-Hanover Road. Census figures put the middle house in this Butler County village at 1958, with over half built before 1960, and almost all are detached. Expect low joists, a porcelain socket or two, block or stone walls and wiring patched over decades. About a quarter of homes are rented. We size up ceiling, dampness and circuit, then name one flat figure.',
+    'In Millville, our first question about any cellar is how much water it takes on, because Indian Creek runs right past Ross-Hanover Road. Census figures put the middle house in this Butler County village at 1958, with over half built before 1960, and almost all are detached. In houses that age, expect low joists, a porcelain socket or two, block or stone walls and wiring patched over decades, and each of those shapes the lighting plan. About a quarter of homes are rented. We size up the ceiling, the dampness and the circuit, then name one flat figure.',
   commonIntro:
     'Cellars around this little village west of Hamilton tend to bring us one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const millville: LocationServiceCopy = {
     },
     {
       q: 'Renting a house in Millville, may I ask my landlord for brighter basement lights?',
-      a: 'Ask away, though your landlord decides and books us. Added fixtures, circuits or ceiling work need their approval, while changing bulbs stays yours. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good, safe working order. We wire cellars, we don’t interpret leases.',
+      a: 'Ask away, though your landlord decides and books us. Added fixtures, circuits or ceiling work need their approval, while changing bulbs stays yours, because Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good, safe working order. We wire cellars, we don’t interpret leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Millville',
-        body: 'Ceilings under older houses in Millville sit low, and recessed housings fit them well. Trims stay flush, nothing dangles near anyone’s scalp, and light covers that floor evenly rather than in puddles. LED inside each housing gives steady output, draws far less power than incandescent and stays cool in a closed cellar. We start with what you do down there, then measure clearance, sketch positions, plan cable routes, mount, check brightness and confirm code compliance. If one lamp quits, look at its bulb, switch and any tripped GFCI before calling.',
+        body: 'Ceilings under older houses in Millville sit low, and recessed housings fit them well: trims stay flush, nothing dangles near anyone’s scalp, and light covers the floor evenly rather than in puddles. LED inside each housing gives steady output, draws far less power than incandescent and stays cool in a closed cellar. We start with what you do down there, then measure clearance, sketch positions, plan cable routes, mount, check brightness and confirm code compliance. Once the lights are in, if one lamp quits, look at its bulb, its switch and any tripped GFCI before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Millville',
@@ -52,7 +52,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Will new basement lighting raise the sale price of a house in Millville?',
-        a: 'Appraisers barely shift for lighting by itself. Buyers touring a bright finished cellar see living area rather than a storage hole, and that impression counts. In an unfinished cellar, spend on light that serves your projects, not some future listing.',
+        a: 'Appraisers barely shift for lighting by itself, but buyers touring a bright finished cellar see living area rather than a storage hole, and that impression counts. If your cellar is unfinished, spend on light that serves your projects now, not some future listing.',
       },
     ],
   },

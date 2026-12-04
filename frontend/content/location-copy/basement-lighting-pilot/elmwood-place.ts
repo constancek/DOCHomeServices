@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Plenty of basements in Elmwood Place are lit the way they were generations ago, with bare bulbs in porcelain sockets nailed to the joists. The village was laid out in 1875, and Census counts place close to two in three homes before 1940, which means low headroom, block or stone walls and tired wiring. About three in five households rent, so landlords often make the call. Before pricing, we study the joists and trace the circuit back to the panel.',
+    'Plenty of basements in Elmwood Place are lit the way they were generations ago, with bare bulbs in porcelain sockets nailed to the joists. That fits the age of the village, which was laid out in 1875, and Census counts place close to two in three homes before 1940, which means low headroom, block or stone walls and tired wiring. About three in five households rent, so landlords often make the call on upgrades. Before pricing, we study the joists and trace the circuit back to the panel, since both shape where new lights can go.',
   commonIntro:
     'Owners and landlords of the old houses and two-families around Vine Street mention these most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in the village, can I book basement lighting work directly?',
-      a: 'Swap a burnt-out bulb whenever you like. An added fixture, fresh circuit or ceiling hole goes through the owner, who approves and books it. Under Ohio’s ORC 5321.04 (A)(4), it falls to landlords to keep the electrical fixtures they supply safe and working. Leases aren’t our trade, wiring is.',
+      a: 'Swap a burnt-out bulb whenever you like, but an added fixture, fresh circuit or ceiling hole goes through the owner, who approves and books it. Ohio law sets that split, since under ORC 5321.04 (A)(4) it falls to landlords to keep the electrical fixtures they supply safe and working. Leases aren’t our trade, wiring is, so the owner’s approval is where the job starts.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Elmwood Place',
-        body: 'For an unfinished basement in Elmwood Place, joist-mounted LED fixtures usually change the most. They come on instantly, hold their output, draw far less electricity than old incandescent bulbs and stay cool in a closed room. If the space gets finished later, recessed fixtures set flush into the new ceiling keep a low room from feeling lower and spread light without bulky hardware. Whichever route, we begin with the room’s purpose, then layout and height, fixture spots, cable paths, installation and a full test to code. A bulb that won’t light may simply need replacing before anything else.',
+        body: 'For an unfinished basement in Elmwood Place, joist-mounted LED fixtures usually change the most. They come on instantly, hold their output, draw far less electricity than old incandescent bulbs and stay cool in a closed room. If the space gets finished later, recessed fixtures set flush into the new ceiling keep a low room from feeling lower and spread light without bulky hardware. Whichever route, we begin with the room’s purpose, then layout and height, fixture spots, cable paths, installation and a full test to code. Before any of that, check the simple thing, because a bulb that won’t light may only need replacing.',
       },
       {
         title: 'Basement Lighting Layouts in Elmwood Place',

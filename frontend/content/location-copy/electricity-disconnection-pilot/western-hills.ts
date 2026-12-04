@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'When power is cut at a two-family off Glenway Avenue or a house near Ferguson Road, it comes back once the owner’s side of the service is repaired by a licensed electrician and usually passed by an inspector. Western Hills is spread across parts of Cincinnati, Cheviot and Green Township, and Census figures for its two ZIP codes give median build years of 1958 and 1962. Sockets that old tend to scorch, and grounding from that era rarely satisfies today’s code. We quote in writing after finding the cause.',
+    'When power is cut at a two-family off Glenway Avenue or a house near Ferguson Road, it comes back once a licensed electrician repairs the owner’s side of the service and, usually, an inspector passes the work. Western Hills is spread across parts of Cincinnati, Cheviot and Green Township, and Census figures for its two ZIP codes give median build years of 1958 and 1962. Sockets that old tend to scorch, and grounding from that era rarely satisfies today’s code, so both get a close look while we diagnose. We quote in writing after finding the cause.',
   emergencyParagraph:
     'Without electricity, the furnace blower, the air conditioner and the basement sump all sit idle, so cold or water gets ahead of you. Give a meter can dangling off the siding a wide berth. If a wire lies across the yard, ring 911 and Duke Energy Ohio, then us. Same-day visits cover most of these calls, Saturdays and Sundays too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Western Hills',
-        body: 'When a house in Western Hills has sat idle between owners or renters, its service gets inspected before we energise it. Sometimes a brief check clears it. Sometimes the panel must go, and we say which after looking, not mid-job. Since labour, permit and inspection run about equal for a refit or a correctly sized new service, both prices go on paper side by side.',
+        body: 'When a house in Western Hills has sat idle between owners or renters, its service gets inspected before we energize it. Sometimes a brief check clears it and sometimes the panel must go, and we say which after looking, not mid-job. Since labor, permit and inspection run about equal for a refit or a correctly sized new service, both prices go on paper side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Disconnection Repair',

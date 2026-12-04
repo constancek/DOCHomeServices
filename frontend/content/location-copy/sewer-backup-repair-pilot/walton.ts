@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Spread across southern Boone County and a sliver of Kenton County, Walton holds two eras of housing. Census figures count about one home in five from before 1960, where clay or iron joints let roots in, and more than half from 2000 on, where kitchen grease is the likelier plug. Roughly one household in four rents. Sometimes the jam is in the public main, not your lateral. The camera shows which, and you agree to a firm written price first.',
+    'Spread across southern Boone County and a sliver of Kenton County, Walton holds two eras of housing, and each tends to back up for its own reason. Census figures count about one home in five from before 1960, where clay or iron joints let roots in, and more than half from 2000 on, where kitchen grease is the likelier plug. Roughly one household in four rents. Sometimes the jam sits in the public main rather than your lateral, and the camera shows which before you agree to a firm written price.',
   emergencyParagraph:
     'Anything pushing up through a drain in Walton is sewage and full of bacteria, so keep children and pets away. Shut off the dishwasher, laundry and every faucet, since more water makes the overflow bigger. If it’s still climbing and the shutoff is easy to reach, turn it. Most calls get a plumber the same day, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Walton',
-        body: 'Two housing eras mean two main sewer problems in Walton. In the older houses, roots working into a clay or cast-iron joint cause most backups, and pipe that old can also split or cave. In the homes built since 2000, cooking grease is the likelier cause, thickening over years until a busy day shuts the line, and a settled low spot can trap solids the same way. Occasionally the public main is the blockage. Different causes need different fixes, which is why the camera always goes first.',
+        body: 'Two housing eras mean two main sewer problems in Walton. In the older houses, roots working into a clay or cast-iron joint cause most backups, and pipe that old can also split or cave. In the homes built since 2000, cooking grease is the likelier cause, thickening over years until a busy day shuts the line, and a settled low spot can trap solids the same way. Occasionally the public main is the blockage rather than anything on your lot. Different causes need different fixes, which is why the camera always goes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Walton',

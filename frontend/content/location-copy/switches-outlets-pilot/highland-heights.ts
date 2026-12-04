@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Close to half the homes in Highland Heights are in buildings with five or more units, many near Northern Kentucky University, and Census figures place the median build at 1985. Apartment receptacles get worn slack by daily plugging, shared bedrooms pile strip upon strip, and wall switches develop a buzz. Houses built from the 1960s into the 1990s may be missing GFCI where current code expects it. A licensed electrician meters the device, circuit and panel, admits when one reset did it, and fixes the figure before work.',
+    'Close to half the homes in Highland Heights are in buildings with five or more units, many near Northern Kentucky University, and Census figures place the median build at 1985. That mix wears on switches and outlets in its own way: apartment receptacles get worn slack by daily plugging, shared bedrooms pile strip upon strip, and wall switches develop a buzz. Houses built from the 1960s into the 1990s may also be missing GFCI where current code expects it. A licensed electrician meters the device, circuit and panel to find which one is at fault, admits when one reset did it, and fixes the figure before work.',
   emergencyParagraph:
-    'Some faults can’t sit until the weekday. A hot faceplate, a blackened slot, crackling, sparks, a zap from a switch or appliance, a melted-in plug, or a breaker that won’t latch gets a same-day visit on most calls, weekends included. Only touch the circuit if you’re dry. With smoke or fire, leave, then dial 911.',
+    'Some faults can’t sit until the weekday. A hot faceplate, a blackened slot, crackling, sparks, a zap from a switch or appliance, a melted-in plug, or a breaker that won’t latch gets a same-day visit on most calls, weekends included. Until we arrive, only touch the circuit if you’re dry, and if there is smoke or fire, leave the house, then dial 911.',
   commonIntro:
     'Between the apartment buildings near campus and the houses on the side streets of Highland Heights, these four come up most:',
   localFaqs: [
     {
       q: 'I rent near NKU in Highland Heights. Who fixes a sparking outlet?',
-      a: 'The landlord or the manager does, so stop using that receptacle and send them a written report. Inside a managed complex, the office schedules the electrician. Tenants can reset a GFCI or a breaker without waiting. Leases stay between you and the owner; we handle the wiring and agree the price with whoever owns the unit.',
+      a: 'The landlord or the manager does, so stop using that receptacle and send them a written report. Inside a managed complex, the office schedules the electrician. While you wait, you can reset a GFCI or a breaker yourself, but the sparking outlet stays out of use until it’s repaired. Leases stay between you and the owner; we handle the wiring and agree the price with whoever owns the unit.',
     },
     {
       q: 'Why does my light switch buzz in my condo in Highland Heights?',
@@ -33,16 +33,16 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Highland Heights',
-        body: 'Many dead receptacles in apartments and condos come back after a GFCI reset in the bath, kitchen, garage or on a balcony, because one trip can silence several rooms. Press each reset button you can find. Then open the breaker panel and check for a handle out of line. Living rooms here regularly put one receptacle on a wall switch, so try that too. When power returns, there’s nothing for us to do. A smart switch or USB plate is an upgrade, not a repair. Warmth, buzzing, scorch marks, sparking, or a breaker that won’t hold after one reset call for a licensed electrician.',
+        body: 'Many dead receptacles in apartments and condos come back after a GFCI reset in the bath, kitchen, garage or on a balcony, because one trip can silence several rooms. So press each reset button you can find, then open the breaker panel and check for a handle out of line. Living rooms here regularly put one receptacle on a wall switch, so try that too. When power returns, there’s nothing for us to do. A smart switch or USB plate is an upgrade, not a repair for a dead outlet. Warmth, buzzing, scorch marks, sparking, or a breaker that won’t hold after one reset are a different matter, and they call for a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Highland Heights',
-        body: 'Condo and townhouse panels are often packed already, so we check spare capacity and the state of the wiring ahead of any new receptacle. If either is lacking, Electrical Panel Replacement or Home Rewiring gets its own price sitting next to the outlet quote, and the owner chooses. Code covers every device. When the work needs a permit, we file it and line up the inspector.',
+        body: 'Condo and townhouse panels are often packed already, so we check spare capacity and the state of the wiring ahead of any new receptacle. If either is lacking, Electrical Panel Replacement or Home Rewiring gets its own price sitting next to the outlet quote, and the owner chooses. Whichever way it goes, every device goes in to code, and when the work needs a permit, we file it and line up the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Switches and Outlets',
     whyParagraph:
-      'Every job begins with a licensed electrician testing the receptacle, circuit and panel. You’ll be told when a reset or one fresh device ends the problem. Grounding and wiring meet code, and the agreed figure holds.',
+      'Every job begins with a licensed electrician testing the receptacle, circuit and panel, and if a reset or one fresh device ends the problem, you’ll be told. Whatever we do install, the grounding and wiring meet code, and the agreed figure holds.',
     sharedFaqs: [
       {
         q: 'How much do outlet repairs cost in Highland Heights?',

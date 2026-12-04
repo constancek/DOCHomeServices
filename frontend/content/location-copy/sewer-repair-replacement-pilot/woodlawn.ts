@@ -37,7 +37,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Woodlawn',
-        body: 'For a home purchase in Woodlawn, or a backup that refuses to stay gone, book a scope. The minority of older houses here earn one every couple of years. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, while modern PVC outlives both comfortably. Large apartment buildings gain the most from cleanouts on a schedule, since grease, soap scum and grit pile up fastest there.',
+        body: 'For a home purchase in Woodlawn, or a backup that refuses to stay gone, book a scope. The older houses here, though they are the minority, earn one every couple of years, because their pipe is nearing its age limit: clay lines often last 50 to 60 years and cast iron 50 to 75 years, while modern PVC outlives both comfortably. Large apartment buildings gain the most from cleanouts on a schedule, since grease, soap scum and grit pile up fastest where many kitchens share a line.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Woodlawn Choose Us for Sewer Repair',

@@ -55,7 +55,7 @@ const repairReplace = [
 const faqs = [
   { q: 'How often should a boiler be serviced?', a: 'Once a year, ideally before heating season. The visit usually takes 60 to 90 minutes and covers water pressure, leaks, safety controls, the circulator pump, and bleeding air from the radiators.' },
   { q: 'How long does a boiler last?', a: 'With regular maintenance, most boilers last 15 to 25 years, which is longer than a typical furnace.' },
-  { q: 'Why is my boiler pressure low?', a: 'Low pressure usually means water is leaving the closed loop, often through a small leak, a weeping relief valve, or after radiators were bled. Topping it up is a short-term fix. If the pressure keeps dropping, the leak needs to be found.' },
+  { q: 'Why is my boiler pressure low?', a: 'Low pressure usually means water is leaving the closed loop, often through a small leak, a weeping relief valve, or after radiators were bled. Topping it up brings the gauge back for a while, but it is only a short-term fix, and if the pressure keeps dropping, the leak needs to be found.' },
   { q: 'Why are some radiators cold when the boiler is running?', a: 'Trapped air is the most common cause, especially when a radiator is cold at the top. Bleeding it with a radiator key often fixes it. If bleeding doesn’t help, the problem may be a stuck valve, a weak circulator pump, or low system pressure.' },
   { q: 'Can I replace a boiler with a furnace?', a: 'You can, but a furnace needs ductwork, and most boiler homes don’t have it. Adding ducts is a large job, so replacing a boiler with a new, high-efficiency boiler is usually simpler and keeps the radiant comfort you already have.' },
 ];
@@ -112,20 +112,22 @@ export default function BoilersPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Boiler service across {site.serviceArea} usually means a house or rental building heated
-            through radiators, baseboards or tubing under the floor. Most faults come down to pressure
-            or water flow: a weak circulator pump, a weeping relief valve, a waterlogged expansion tank,
-            a stuck zone valve or a failed igniter. We work on hot water, steam, gas and oil boilers,
-            find the fault first and give you the price before any work starts.
+            through radiators, baseboards or tubing under the floor. Since every one of those moves heat
+            through water or steam, most faults come down to pressure or water flow: a weak circulator
+            pump, a weeping relief valve, a waterlogged expansion tank, a stuck zone valve or a failed
+            igniter. We work on hot water, steam, gas and oil boilers, and on each one we find the fault
+            first and give you the price before any work starts.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Emergency Boiler Repair in {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            No heat is an emergency with a baby or an older relative at home. NOAA’s climate normals put
-            Cincinnati at about 100 nights a year at or below freezing, and city rentals with
+            No heat is an emergency with a baby or an older relative at home, and the local winters leave
+            little room to wait: NOAA’s climate normals put Cincinnati at about 100 nights a year at or
+            below freezing. Renters have a rule on their side as well, since city rentals with
             landlord-controlled heat must stay at 70°F or more once it stays below 60°F outside for 24
-            hours. Most no-heat calls are handled the same day, weekends included.
+            hours. When a boiler quits, most no-heat calls are handled the same day, weekends included.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">Boilers We Service</h2>
@@ -146,10 +148,11 @@ export default function BoilersPage() {
           <h2 className="mt-10 section-title text-brand-700">Boiler Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Cold radiators, a pressure gauge that keeps falling, a boiler locked out on an error
-            code, or water on the floor. Our technicians find the cause first, then fix it. Most
-            boiler repairs come down to a specific part, like a circulator pump, a pressure relief
-            valve, an expansion tank, a zone valve, or an igniter, and we tell you the price before
-            we start.
+            code, or water on the floor all point to a fault our technicians can track down, and
+            they find the cause before they fix anything. Most boiler repairs come down to a
+            specific part, like a circulator pump, a pressure relief valve, an expansion tank, a
+            zone valve, or an igniter, so once that part is named we tell you the price before we
+            start.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             No heat on a cold night is an emergency, and we treat it that way. Boiler no-heat calls
@@ -162,16 +165,18 @@ export default function BoilersPage() {
 
           <h2 className="mt-10 section-title text-brand-700">Boiler Maintenance</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Boilers reward regular care. One professional service a year, usually 60 to 90 minutes,
-            keeps the system efficient and catches small leaks and weak parts before they become a
-            no-heat call in January. Book it in early fall, before the first cold week.
+            Boilers reward regular care, and one professional service a year, usually 60 to 90
+            minutes, keeps the system efficient while catching small leaks and weak parts before they
+            become a no-heat call in January. The best time to book it is early fall, before the first
+            cold week puts the boiler to work.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">Boiler Replacement</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A well-maintained boiler lasts 15 to 25 years. When yours reaches the end, a modern
-            high-efficiency boiler runs around 90% efficient, so more of the gas you pay for turns
-            into heat. We size the new boiler to your home’s actual heat loss, not just the label on
+            A well-maintained boiler lasts 15 to 25 years, and when yours reaches the end, the
+            replacement can waste less fuel: a modern high-efficiency boiler runs around 90%
+            efficient, so more of the gas you pay for turns into heat. That efficiency depends on a
+            good fit, so we size the new boiler to your home’s actual heat loss, not just the label on
             the old one, and install it with the venting, piping, and controls it needs.
           </p>
         </MainWithSidebar>
@@ -181,7 +186,7 @@ export default function BoilersPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/boilers.webp)' }}
             role="img"
             aria-label="Cast iron radiator under a window in an older home"
@@ -240,7 +245,7 @@ export default function BoilersPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Repair or Replace?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Most boiler problems are repairs. A quick guide:
+            Most boiler problems are repairs, and this quick guide shows where the line usually falls:
           </p>
           <ul className="mt-4 space-y-2.5">
             {repairReplace.map((r) => (
@@ -272,7 +277,7 @@ export default function BoilersPage() {
 
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Boiler Service</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A boiler that quits in winter gets a technician the same day, 7 days a week. You approve a flat-rate price before we start, and financing is there when replacement beats another repair.
+            A boiler that quits in winter gets a technician the same day, 7 days a week, and the work runs on a flat-rate price you approve before we start. If that visit shows replacement beats another repair, financing is there to spread the cost.
           </p>
 
         </div>
@@ -305,7 +310,8 @@ export default function BoilersPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Boiler Service Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Repair, an annual tune-up, or a replacement quote. Call now or request an estimate.
+              We handle boiler repair, annual tune-ups and replacement quotes, so call now or request
+              an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

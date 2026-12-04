@@ -51,7 +51,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'Is a new panel needed for a hot tub in Lawrenceburg?',
-        a: 'In a house built since 2000, less often. In an older one it comes up more, because the panel may have no slot or headroom for the spa breaker, and that gets fixed first. Either way, we inspect it and explain the options and prices before work begins.',
+        a: 'Less often in a house built since 2000. In an older one it comes up more, because the panel may have no slot or headroom for the spa breaker, and that gets fixed before the hot tub is wired. Either way, we inspect the panel and explain the options and prices before work begins.',
       },
     ],
   },

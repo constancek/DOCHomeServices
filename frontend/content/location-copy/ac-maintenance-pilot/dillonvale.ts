@@ -27,15 +27,15 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Dillonvale',
-        body: 'Since the coil in most of these houses rides on top of the furnace, we start in the basement. A loaded filter is pulled and replaced, the coil face is looked over, the condensate tube is cleared, and the pan is checked for rust or standing water. In the yard, the condenser fins are washed and anything growing into the cabinet is cut back. A meter goes across the capacitor and contactor, the electrical connections are inspected, and blower, airflow and thermostat are each proved. Gauges then read the charge; a low charge is a leak, quoted separately. A complete cooling run comes last. You approve repairs first.',
+        body: 'Since the coil in most of these houses rides on top of the furnace, we start in the basement. A loaded filter is pulled and replaced, the coil face is looked over, the condensate tube is cleared, and the pan is checked for rust or standing water. Out in the yard, the condenser fins are washed and anything growing into the cabinet is cut back. A meter goes across the capacitor and contactor, the electrical connections are inspected, and blower, airflow and thermostat are each proved. Gauges then read the charge; a low charge is a leak, quoted separately. A complete cooling run comes last, and any repair those checks point to waits until you approve it.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a house that’s just changed owners, an AC with no service record, a drip near the furnace, or a new hum at the condenser, a spring tune-up is money well spent. It’s money wasted on a system a technician went through last spring that still keeps the house cool. If the vents blow warm or frost covers the copper, book AC Repair. If we’ve already told you the equipment is finished, AC Installation & Replacement is the better use of the money. Window units never need a technician. Between visits, homeowners can change a dirty filter, trim growth back from the condenser and keep returns unblocked.',
+        body: 'For a house that’s just changed owners, an AC with no service record, a drip near the furnace, or a new hum at the condenser, a spring tune-up is money well spent. On a system a technician went through last spring that still keeps the house cool, it’s money wasted. Some symptoms call for a different service altogether: if the vents blow warm or frost covers the copper, book AC Repair, and if we’ve already told you the equipment is finished, AC Installation & Replacement is the better use of the money. Window units never need a technician. Between visits, homeowners can change a dirty filter, trim growth back from the condenser and keep returns unblocked.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Dillonvale',
-        body: 'Gas heats the large majority of houses in Dillonvale, by Census figures, and the AC in those houses rides on the gas furnace and sleeps through winter, so spring is its only visit. The few homes running a heat pump book twice a year, in spring for the cooling side and in fall for the heating side, when we also test the reversing valve and defrost controls. Ductless mini-splits get their indoor heads and filters cleaned.',
+        body: 'Gas heats the large majority of houses in Dillonvale, by Census figures, and the AC in those houses rides on the gas furnace and sleeps through winter, so spring is its only visit. The few homes running a heat pump book twice a year, in spring for the cooling side and in fall for the heating side, when we also test the reversing valve and defrost controls. Where a house has ductless mini-splits, the visit also covers cleaning their indoor heads and filters.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'What parts of AC care are safe to do myself?',
-        a: 'Replacing a dirty filter, clearing leaves and clippings from around the condenser, keeping vents and returns open and replacing the thermostat batteries are all fine. Opening the outdoor unit, touching refrigerant lines or straightening the coil fins should be left to a technician.',
+        a: 'Replacing a dirty filter, clearing leaves and clippings from around the condenser, keeping vents and returns open and replacing the thermostat batteries are all fine for you to handle, since none of them puts you near live parts or the sealed system. Opening the outdoor unit, touching refrigerant lines or straightening the coil fins is different, because those fins bend easily and the lines hold refrigerant under pressure, so leave that work to a technician.',
       },
     ],
   },

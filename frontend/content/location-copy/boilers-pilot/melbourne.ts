@@ -29,11 +29,11 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Before booking, make sure the thermostat is set to heat and turned above room temperature, and that the boiler’s switch hasn’t been knocked off. Bleed radiators that are warm low and cold high. On a hot water boiler, read the gauge after bleeding and refill if it is low. Heat back on means no visit needed. We should look when the gauge keeps dropping, the flame is yellow instead of blue, the boiler bangs or kettles, or it locks out and won’t reset. If a carbon monoxide alarm goes off, get everyone out of the house, then call 911.',
+        body: 'Before booking, make sure the thermostat is set to heat and turned above room temperature, and that the boiler’s switch hasn’t been knocked off. Bleed radiators that are warm low and cold high, and on a hot water boiler, read the gauge after bleeding and refill if it is low. If the heat comes back after those steps, you don’t need a visit. We should look when the gauge keeps dropping, the flame is yellow instead of blue, the boiler bangs or kettles, or it locks out and won’t reset. If a carbon monoxide alarm goes off, get everyone out of the house, then call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Melbourne?',
-        body: 'Read the label on the boiler itself; an old house can have a much newer boiler, and that date is the one that counts. Worn pumps, sticking valves, failed igniters and waterlogged expansion tanks are all repairs. A leak from the vessel, a section or the heat exchanger, or a boiler that has needed fixing every winter, is when we add a replacement price to the quote. A yearly service before October, about 60 to 90 minutes, checks pressure, controls, the burner, the vent and the expansion tank, and looks for leaks.',
+        body: 'Read the label on the boiler itself; an old house can have a much newer boiler, and that date is the one that counts. Beyond age, the kind of failure decides the rest. Worn pumps, sticking valves, failed igniters and waterlogged expansion tanks are all repairs. A leak from the vessel, a section or the heat exchanger, or a boiler that has needed fixing every winter, is when we add a replacement price to the quote. To catch trouble before it gets that far, a yearly service before October, about 60 to 90 minutes, checks pressure, controls, the burner, the vent and the expansion tank, and looks for leaks.',
       },
     ],
     whyTitle: 'Why Melbourne Homeowners Call Us',

@@ -52,7 +52,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'What lights suit a mid-century garage in Finneytown?',
-        a: 'Cold-rated LED shop fixtures in a shade near 4000K suit it, looking clean without turning blue. They tolerate the dust and temperature swings a garage hands out. A wipe of the lenses every so often keeps them bright for years.',
+        a: 'Cold-rated LED shop fixtures in a shade near 4000K suit it, because that color looks clean without turning blue. They also tolerate the dust and temperature swings a garage hands out, and a wipe of the lenses every so often keeps them bright for years.',
       },
     ],
   },

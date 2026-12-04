@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in Mount Auburn tends to mean a lofty front porch or a slim rear yard behind an Italianate or Greek Revival house, many long since carved into apartments. Census figures put the median home at 1938 in the older parts, and renters hold 1,772 of 2,650 homes. So we work for owners, landlords and associations, plus newer townhouses with compact decks. Porch wiring from that era seldom reaches an outdoor receptacle. We inspect the porch or yard, find a route for power and price it before any work.',
+    'Patio lighting in Mount Auburn tends to mean a lofty front porch or a slim rear yard behind an Italianate or Greek Revival house, many long since carved into apartments. Census figures put the median home at 1938 in the older parts, and renters hold 1,772 of 2,650 homes, so we work for owners, landlords and associations, plus newer townhouses with compact decks. On the older houses, porch wiring from that era seldom reaches an outdoor receptacle, so power has to be brought out. We inspect the porch or yard, find a route for it and price the work before starting.',
   commonIntro:
     'Tall porches and skinny back yards account for most of the patio lighting calls we take in Mount Auburn. These four repeat constantly.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Auburn',
-        body: 'Victorian-era houses on this hill were never wired for the yard, so a new line climbs through the porch ceiling, a soffit or the basement wall, with a switch indoors. GFCI protection guards it, and connections are made up inside weatherproof boxes. NOAA’s January low near 23°F is cold enough to crack tape. You see the price of that run before anything opens. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
+        body: 'Victorian-era houses on this hill were never wired for the yard, so a new line climbs through the porch ceiling, a soffit or the basement wall, with a switch indoors. GFCI protection guards it, and connections are made up inside weatherproof boxes, since NOAA’s January low near 23°F is cold enough to crack tape. You see the price of that run before anything opens. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Patio Lighting',
@@ -56,7 +56,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'How do you wire porch lights safely in Mount Auburn?',
-        a: 'A GFCI device on each outdoor line shuts it off once moisture forms a leakage path. Fixtures under the porch roof are listed for damp locations, and those out in the yard for wet ones. Splices are sealed into weatherproof boxes, and café strings ride a steel messenger cable with strain relief.',
+        a: 'Every outdoor line gets a GFCI device, which shuts the circuit off once moisture forms a leakage path. The fixtures are matched to where they hang, with damp-location listings under the porch roof and wet-location listings out in the yard, where rain reaches them directly. Splices are sealed into weatherproof boxes so water never gets to a connection, and café strings ride a steel messenger cable with strain relief, so the wire never carries its own weight.',
       },
     ],
   },

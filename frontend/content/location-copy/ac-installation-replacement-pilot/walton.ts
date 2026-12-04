@@ -29,7 +29,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Walton, and When a Repair Will Do',
-        body: 'The machine decides this, not the street it sits on. When a younger unit has lost a run capacitor, a contactor or the outdoor fan motor, or a flare joint is weeping refrigerant, we repair it and tell you plainly that’s enough. Once the compressor has burned out, the coil has started leaking, the service tickets pile up, or the distributor stops making the parts, money spent on repairs mostly goes nowhere. Bedrooms over the garage that stay warm no matter what we fix say the same thing. April is an easier month to replace than July. Both figures sit on one sheet.',
+        body: 'The machine decides this, not the street it sits on. When a younger unit has lost a run capacitor, a contactor or the outdoor fan motor, or a flare joint is weeping refrigerant, we repair it and tell you plainly that’s enough. Once the compressor has burned out, the coil has started leaking, the service tickets pile up, or the distributor stops making the parts, money spent on repairs mostly goes nowhere. Bedrooms over the garage that stay warm no matter what we fix say the same thing. If those signs are showing, replacing in April is easier than waiting for July, and both figures sit on one sheet so you can compare them.',
       },
       {
         title: 'Choosing the Right New AC in Walton',
@@ -42,7 +42,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for AC Installation',
     whyParagraph:
-      'First-owner heat pumps in newer subdivisions and old houses near Main Street with no ducts are both regular work for us in Walton. Licensed, insured technicians, a flat price before work, no overtime, and family ownership since 1993.',
+      'First-owner heat pumps in newer subdivisions and old houses near Main Street with no ducts are both regular work for us in Walton. Either way, you get licensed, insured technicians, a flat price before work and no overtime, from a company that has been family-owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of a new AC in Walton?',

@@ -31,11 +31,11 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a building owner, filtration or a dehumidifier pays its way where tenants have asthma or allergies, where lower floors stay clammy, where several units keep cats or dogs, or where dust settles back days after cleaning. It doesn’t pay when the filter is long overdue, since a fresh one may do it. Mold from a dripping pipe or roof needs that leak repaired first. A single stuffy unit might only need a portable purifier. Tenants can help by running the bath and range fans, keeping vents unblocked, and telling the manager about a filthy filter or a dead fan.',
+        body: 'For a building owner, filtration or a dehumidifier pays its way where tenants have asthma or allergies, where lower floors stay clammy, where several units keep cats or dogs, or where dust settles back days after cleaning. It doesn’t pay when the filter is long overdue, since a fresh one may do it, and a single stuffy unit might only need a portable purifier. Mold from a dripping pipe or roof is a separate case, because that leak needs to be repaired first or the mold keeps coming back. Tenants can help between visits by running the bath and range fans, keeping vents unblocked, and telling the manager about a filthy filter or a dead fan.',
       },
       {
         title: 'Humidity and Filtration for Homes in Miamitown',
-        body: 'The Great Miami valley holds sticky air all summer, and apartments go bone dry once the heat runs through winter. A dehumidifier on the system keeps damp lower units in check and helps stop mold and mildew. A humidifier eases dry heating-season air for the people living there. A whole-home purifier or media filter treats each room the ducts reach, pulling pet dander and dust out between units.',
+        body: 'The Great Miami valley holds sticky air all summer, and apartments go bone dry once the heat runs through winter, so the right equipment depends on the season you’re fighting. A dehumidifier on the system keeps damp lower units in check through the humid months and helps stop mold and mildew, while a humidifier eases dry heating-season air for the people living there. Alongside either one, a whole-home purifier or media filter treats each room the ducts reach, pulling pet dander and dust out between units.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'How often should the filter be changed in a rental unit?',
-        a: 'Whenever it looks dirty. Units with pets, or systems running hard through a hot or cold stretch, need it checked sooner. In rentals the owner or manager usually looks after filters, so a tenant who spots a grey, clogged one should report it rather than wait for the next visit.',
+        a: 'Whenever it looks dirty, and sooner in units with pets or systems running hard through a hot or cold stretch. In rentals the owner or manager usually looks after filters, so a tenant who spots a gray, clogged one should report it rather than wait for the next visit.',
       },
     ],
   },

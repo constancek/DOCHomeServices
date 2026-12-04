@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow is an old river town, and its mini-splits tend to be retrofits. By Census figures, 60.5% of the houses went up in 1939 or earlier, so a ductless head usually cools an attic bedroom, a back kitchen addition or a second floor the furnace ducts barely reach. Lines get routed down a side wall to a condenser on a bracket or a strip of yard beside the next house. 76.1% are owner-occupied. You hear the diagnosis and the flat price before we start.',
+    'Ludlow is an old river town, and its mini-splits tend to be retrofits. By Census figures, 60.5% of the houses went up in 1939 or earlier, so a ductless head usually cools an attic bedroom, a back kitchen addition or a second floor the furnace ducts barely reach. Lines get routed down a side wall to a condenser on a bracket or a strip of yard beside the next house. With 76.1% of homes owner-occupied, the person approving the work is usually the one living with the system, and you hear the diagnosis and the flat price before we start.',
   emergencyParagraph:
-    'An attic bedroom bakes on the area’s roughly 21 days a year above 90F, a National Weather Service count. Grandparents, small children and anyone ill can’t ride that out. Turn the unit off at its breaker if water is running out of the head or something smells scorched. We’re there the same day for most calls, weekends included.',
+    'An attic bedroom bakes on the area’s roughly 21 days a year above 90F, a National Weather Service count, and grandparents, small children and anyone ill can’t ride that out. If water is running out of the head or something smells scorched, turn the unit off at its breaker. We’re there the same day for most calls, weekends included.',
   commonIntro:
     'In Ludlow, most ductless repairs are in pre-war houses where one or two heads were added upstairs. These four turn up again and again.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Ludlow',
-        body: 'Ask how old the system is, not the house. Ludlow has plenty of Victorian homes with ductless units hung in the last decade, and a sensor, a fan motor, a cracked flare joint or a slime-clogged drain on one of those is a repair worth doing. A compressor that won’t start, a coil leaking refrigerant, a control board you can’t buy any more, or the same head failing summer after summer is when we write up a replacement too. You get both prices. Kentucky requires a permit for a replacement, and Planning and Development Services of Kenton County issues it.',
+        body: 'Ask how old the system is, not the house. Ludlow has plenty of Victorian homes with ductless units hung in the last decade, and a sensor, a fan motor, a cracked flare joint or a slime-clogged drain on one of those is a repair worth doing. A compressor that won’t start, a coil leaking refrigerant, a control board you can’t buy any more, or the same head failing summer after summer is when we write up a replacement too, so you get both prices. If you replace, Kentucky requires a permit, and Planning and Development Services of Kenton County issues it.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Mini-Split Repair',

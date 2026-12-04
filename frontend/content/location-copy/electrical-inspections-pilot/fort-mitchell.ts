@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Fort Mitchell inspections split between older houses and a lot of apartments. The city has four National Register historic districts, with homes there going back to the 1890s through the 1930s, and Census figures put 16.4% of all homes before 1940. Those can still have two-prong outlets or cloth-covered wiring. Most of the rest date from 1940 to 1979, with panels that are often small for today’s loads, and 41.7% of homes are rented. We check the system and quote fixes first.',
+    'Fort Mitchell inspections split between older houses and a lot of apartments, with 41.7% of homes rented. The city has four National Register historic districts, with homes there going back to the 1890s through the 1930s, and Census figures put 16.4% of all homes before 1940; those can still have two-prong outlets or cloth-covered wiring. Most of the rest date from 1940 to 1979, with panels that are often small for today’s loads. Whatever the age, we check the system and quote fixes first.',
   commonIntro:
     'With early 1900s houses, mid-century homes and many apartment buildings, Fort Mitchell gives us a varied list of findings:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A few things look like problems but aren’t. If outlets in a bathroom, kitchen, garage or outside go dead, a GFCI has probably tripped; one can cut several outlets, and the reset button brings them back. A breaker that trips once and then holds is fine. So is a switch that only controls a lamp outlet. We should see it when there is a fuse box, two-prong outlets in most rooms, cords used as permanent wiring, or flicker on several circuits. An older Fort Mitchell house going on the market with no recent electrical work is a common booking.',
+        body: 'A few things look like problems but aren’t. If outlets in a bathroom, kitchen, garage or outside go dead, a GFCI has probably tripped; one can cut several outlets, and the reset button brings them back. A breaker that trips once and then holds is fine, and so is a switch that only controls a lamp outlet. Other signs do need us: a fuse box, two-prong outlets in most rooms, cords used as permanent wiring, or flicker on several circuits. An older house in Fort Mitchell going on the market with no recent electrical work is a common booking too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Fort Mitchell?',
@@ -36,7 +36,7 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fort Mitchell Homeowners and Landlords Call Us',
     whyParagraph:
-      'Fort Mitchell is close to an even split of owners and renters, so we work for homeowners and building owners alike. Our electricians are licensed, insured, background-checked and drug-tested, and price work first.',
+      'Fort Mitchell is close to an even split of owners and renters, so we work for homeowners and building owners alike. Whoever hires us gets electricians who are licensed, insured, background-checked and drug-tested, and who price the work first.',
     sharedFaqs: [
       {
         q: 'How much is an inspection for a Fort Mitchell home or apartment building?',

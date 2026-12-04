@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'In Loveland, housing skews newer than downtown suggests. Census figures give a median year built of 1985, and 5.4% of houses predate 1940, so ductless work here is mostly about single rooms. Think finished basements, sunrooms, space over the garage and additions the original equipment was never sized to serve. A handful of older houses near the river may have no ducts. For the 25.4% of homes that are rented, owners decide. The price is set up front, and we’ll steer you off ductless when it doesn’t fit.',
+    'In Loveland, housing skews newer than downtown suggests. Census figures give a median year built of 1985, and 5.4% of houses predate 1940, so ductless work here is mostly about single rooms the original equipment was never sized to serve: finished basements, sunrooms, space over the garage and additions. A handful of older houses near the river may have no ducts at all. For the 25.4% of homes that are rented, owners decide. Wherever it goes, the price is set up front, and we’ll steer you off ductless when it doesn’t fit.',
   commonIntro:
     'Up in the hillside subdivisions and down near the old riverfront downtown, these four complaints start most ductless conversations in Loveland:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Loveland, and Where It Doesn’t',
-        body: 'A ductless head makes sense in Loveland where the ducts give out, so the room over the garage, a finished lower level, a sunroom or an addition, plus the odd downtown house with none at all. Sometimes the reason is just one person who sleeps cooler. Many warm rooms don’t need it, though. With central air running, the register, filter and duct to that room get checked first, since fixing those is far cheaper. Rooms used only a few weeks a summer manage on a window unit. And if the main system is failing, AC Installation & Replacement could be the smarter purchase. You see both prices.',
+        body: 'A ductless head makes sense in Loveland where the ducts give out, such as the room over the garage, a finished lower level, a sunroom or an addition, plus the odd downtown house with none at all. Sometimes the reason is just one person who sleeps cooler. Many warm rooms don’t need it, though. With central air running, the register, filter and duct to that room get checked first, since fixing those is far cheaper, and rooms used only a few weeks a summer manage on a window unit. If the main system is failing, AC Installation & Replacement could be the smarter purchase. You see both prices.',
       },
       {
         title: 'Choosing the Right Mini-Split in Loveland',
-        body: 'Pick the layout by room count. Single-zone hooks one indoor head to one condenser; a finished basement and a garage bonus room often split one multi-zone condenser. We work out each room’s cooling load separately, since an oversize head shuts off before it dries the air. Heads mount up high, away from bookcases and tall furniture. Piping and the condensate drain share one small wall penetration, and the condenser rests on a pad or wall bracket. Expect a dedicated circuit, and possibly panel work. Condo owners should confirm with the association where a condenser is allowed.',
+        body: 'Pick the layout by room count. Single-zone hooks one indoor head to one condenser, while a finished basement and a garage bonus room often split one multi-zone condenser. Whichever layout fits, we work out each room’s cooling load separately, since an oversize head shuts off before it dries the air. The heads mount up high, away from bookcases and tall furniture, and their piping and condensate drain share one small wall penetration on the way out to a condenser resting on a pad or wall bracket. Expect a dedicated circuit for it, and possibly panel work. Condo owners should confirm with the association where a condenser is allowed before the plan is set.',
       },
       {
         title: 'Financing a Mini-Split in Loveland',

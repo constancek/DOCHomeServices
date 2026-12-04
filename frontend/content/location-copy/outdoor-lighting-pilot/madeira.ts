@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'Madeira has been a city since 1959, right as its busiest building decade wound down, and Census figures show more homes here from the 1950s than from any other decade. So most streets hold owner-occupied houses with a single stoop light, a driveway running beside the house and a patio poured years later, often on circuits older than the patio itself. Old trees out front go black at night. We walk the property, test the circuit and quote before any digging.',
+    'Madeira has been a city since 1959, right as its busiest building decade wound down, and Census figures show more homes here from the 1950s than from any other decade. So most streets hold owner-occupied houses with a single stoop light, a driveway running beside the house and a patio poured years later, often on circuits older than the patio itself, while the old trees out front go black at night. We walk the property, test the circuit and quote before any digging.',
   commonIntro:
     'Fifties houses, later patios and long side driveways shape most outdoor lighting work in Madeira. Four signs come up constantly.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Madeira',
-        body: 'Work here divides into two kinds. Anything screwed to siding or brick, from the stoop sconce and side-door light to garage lamps and a motion head watching the drive, is line-voltage. Low-voltage pieces, meaning path stakes, step lights and uplights for old trees and beds, run from a 12-volt transformer out in the yard. Every fixture has a wet-location rating, because an indoor light exposed to winters here fails in a season or two. We fit LED, which costs little to run. When a light quits, try a fresh bulb, the switch and the breaker, and see whether the timer or photocell has drifted.',
+        body: 'Work here divides into two kinds. Anything screwed to siding or brick, from the stoop sconce and side-door light to garage lamps and a motion head watching the drive, is line-voltage. The low-voltage pieces, meaning path stakes, step lights and uplights for old trees and beds, run from a 12-volt transformer out in the yard. Both kinds carry a wet-location rating, because an indoor light exposed to winters here fails in a season or two. We fit LED, which costs little to run. If one of those lights quits later, try a fresh bulb, the switch and the breaker first, and see whether the timer or photocell has drifted.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Madeira',
-        body: 'In Madeira, the usual lot puts a short front walk and stoop beside a long driveway, with a patio behind. We light the stoop and walk evenly so guests never step into shadow, mark the drive along its edges, and give the patio enough light for evening use without glare off the back wall. An uplight on a big old tree gives the front depth. You end up with surer steps, clearer entries and a house that holds its own from the street. We walk it together first, and most projects are done within one day.',
+        body: 'In Madeira, the usual lot puts a short front walk and stoop beside a long driveway, with a patio behind. We light the stoop and walk evenly so guests never step into shadow, mark the drive along its edges, and give the patio enough light for evening use without glare off the back wall. An uplight on a big old tree gives the front depth. You end up with surer steps, clearer entries and a house that holds its own from the street. Before any of it goes in, we walk the lot together, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Madeira',
-        body: 'Yards here still get January lows near 23°F by NOAA normals, plus sleet and spring downpours. So we run outdoor-rated cable, seal each joint, add GFCI protection and pull a dedicated circuit when a 1950s house circuit can’t take the new load. Trenching and any new indoor switch get priced before we start. New circuits and wired fixtures usually need a permit, and we pull it wherever one is needed.',
+        body: 'Yards here still get January lows near 23°F by NOAA normals, plus sleet and spring downpours, and outdoor wiring has to survive all of it. We run outdoor-rated cable, seal each joint, add GFCI protection and pull a dedicated circuit when a 1950s house circuit can’t take the new load. Trenching and any new indoor switch get priced before we start, and because new circuits and wired fixtures usually need a permit, we pull it wherever one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Outdoor Lighting',

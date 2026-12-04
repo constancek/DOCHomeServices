@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Clifton keeps us busy in two kinds of building, the apartment block where one tenant’s drip turns into a neighbor’s ceiling stain, and the roomy old house whose toilets and tub valves have been worked thin. By 1939, about three in five homes here already stood, and the median dates to 1938. Renters fill close to two in three of them. Owners and landlords call us, while tenants go to management. When the failed part is found, you agree a set price.',
+    'Clifton keeps us busy in two kinds of building, the apartment block where one tenant’s drip turns into a neighbor’s ceiling stain, and the roomy old house whose toilets and tub valves have been worked thin. By 1939, about three in five homes here already stood, and the median dates to 1938. Renters fill close to two in three of them, so who calls depends on the building: owners and landlords book us, while tenants go to management first. Once the failed part is found, you agree a set price.',
   emergencyParagraph:
-    'Say a supply line cracks, or a toilet spills over, on an upper floor of an apartment building in Clifton. The ceiling of the flat underneath catches that water, and each hour it keeps coming the repair grows. Shut the main. Wet floors can bring down an older relative. We fix most of these that day, weekends too.',
+    'Say a supply line cracks, or a toilet spills over, on an upper floor of an apartment building in Clifton. The ceiling of the flat underneath catches that water, and each hour it keeps coming the repair grows, so shut the main as soon as you can. Keep people off the wet floors as well, since they can bring down an older relative. We fix most of these that day, weekends too.',
   commonIntro:
     'Across the big houses and apartment blocks of Clifton, these four bring us in most.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Clifton',
-        body: 'In Clifton, one weak faucet usually means scale and grit packed into the aerator, so clean that first. When every tap in an old house weakens together, the supply line is likely failing. A basin that clogs again a week after clearing has a bad trap or a blockage deeper down. We pin down which, even out pressure where it swings, and the fix stays fixed.',
+        body: 'In Clifton, one weak faucet usually means scale and grit packed into the aerator, so clean that first. When every tap in an old house weakens together, the trouble is upstream and the supply line is likely failing. A basin that clogs again a week after clearing points somewhere else, to a bad trap or a blockage deeper down. We pin down which of these it is, even out pressure where it swings, and the fix stays fixed.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Clifton Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a fixture failed, whether in one house or across a building, and talk it through before starting. The price is set first, and most repairs finish in one visit, often that same day.',
+      'Our licensed plumbers work out why a fixture failed, whether in one house or across a building, and talk it through with you before starting. The price is set first, and most repairs finish in one visit, often that same day.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair include in Clifton?',

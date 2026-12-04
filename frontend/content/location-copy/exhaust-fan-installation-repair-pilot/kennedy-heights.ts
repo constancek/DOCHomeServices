@@ -12,7 +12,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'My rental in Kennedy Heights has a broken bathroom fan. Who fixes it?',
-      a: 'The owner does, if the fan came with the unit. Send a dated note or email saying it’s broken. Ohio’s ORC 5321.04 obliges an owner to keep supplied fixtures safe and in repair. Lease arguments are for you and the landlord to settle; once they phone us, we quote them and fix the fan.',
+      a: 'The owner does, if the fan came with the unit. Send a dated note or email saying it’s broken, because Ohio’s ORC 5321.04 obliges an owner to keep supplied fixtures safe and in repair. Lease arguments are for you and the landlord to settle, and once they phone us, we quote them and fix the fan.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Kennedy Heights',
-        body: 'A 1920s house can hide a five-year-old fan, and a 1960s apartment can still have its first one, so we size up the fan in your ceiling. If it’s young, screwed tight to the joist and venting outside, the fix is a motor, a switch or a reconnected wire, and the bill stays small. If it’s tired, undersized for a tub-and-shower bathroom or wired in with a duct to nowhere, a new fan matched to the room makes more sense. Steam clears before it beads on the paint, which keeps mildew from taking hold. Airflow, venting, safety and cost settle the choice.',
+        body: 'A 1920s house can hide a five-year-old fan, and a 1960s apartment can still have its first one, so we size up the fan in your ceiling rather than the age of the building. If it’s young, screwed tight to the joist and venting outside, the fix is a motor, a switch or a reconnected wire, and the bill stays small. If it’s tired, undersized for a tub-and-shower bathroom or wired in with a duct to nowhere, a new fan matched to the room makes more sense, because a fan with the right pull clears steam before it beads on the paint, and that keeps mildew from taking hold. Airflow, venting, safety and cost settle the choice, and we go through each one with you before you decide.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Kennedy Heights',
-        body: 'An attic or a wall pocket is not outdoors, even if the fan blows hard. Whatever water the shower made lands in the insulation and the studs, and that damp wood is where mold and rot begin. In the old houses and two-families here, we regularly open a ceiling and find the duct ending a short reach from the grille. We carry it on to a roof or wall cap and tape every seam. When a first-floor bathroom has a lived-in unit above it, the duct usually heads out sideways through the rim of the house.',
+        body: 'An attic or a wall pocket is not outdoors, even if the fan blows hard. Whatever water the shower made lands in the insulation and the studs, and that damp wood is where mold and rot begin. In the old houses and two-families here, we regularly open a ceiling and find the duct ending a short reach from the grille, so we carry it on to a roof or wall cap and tape every seam. The route depends on what sits above: when a first-floor bathroom has a lived-in unit over it, the duct usually heads out sideways through the rim of the house.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Kennedy Heights',
-        body: 'Every meal adds steam, heat and grease to the kitchen air, and a fan that doesn’t vent outdoors leaves it on the cabinets and the ceiling. In a two-family, smells from one kitchen can drift upstairs. We repair and replace kitchen exhaust fans and duct them outside, which keeps the kitchen more comfortable and the surfaces easier to keep clean.',
+        body: 'Every meal adds steam, heat and grease to the kitchen air, and a fan that doesn’t vent outdoors leaves it on the cabinets and the ceiling. In a two-family, that unvented air doesn’t stay put either, and smells from one kitchen can drift upstairs. We repair and replace kitchen exhaust fans and duct them outside, which keeps the kitchen more comfortable and the surfaces easier to keep clean.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Exhaust Fans',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for an exhaust fan in Kennedy Heights?',
-        a: 'That depends on the house, so we look before we quote. After following the duct and testing the pull, we write one flat figure for your okay. Getting wire to the spot, the length of new duct, the fan itself and the shape of the outside cap drive it. Qualifying homeowners may finance.',
+        a: 'That depends on the house, so we look before we quote. Getting wire to the spot, the length of new duct, the fan itself and the shape of the outside cap drive the price, so after following the duct and testing the pull, we write one flat figure for your okay. Qualifying homeowners may finance.',
       },
       {
         q: 'Can an exhaust fan job in Kennedy Heights be done in one visit?',

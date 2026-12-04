@@ -31,7 +31,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Lower Price Hill',
-        body: 'Most buildings on these blocks are older than the war, so the boxes in the plaster outrank any fixture catalogue. An old ceiling box often has no ground wire, which limits what can hang from it, and an old wall switch seldom has a neutral behind it, which keeps many smart switches from working. Both can be fixed, and an owner spares real trouble by finding out before ordering fixtures for a whole building. Where a unit needs a new circuit or updated wiring, we explain it and price it first. Electrical permits in the city run through Inspection Bureau, Inc. (IBI), and we pull one where it’s needed.',
+        body: 'Most buildings on these blocks are older than the war, so the boxes buried in their plaster outrank any fixture catalog. An old ceiling box often has no ground wire, which limits what can hang from it, and an old wall switch seldom has a neutral behind it, which keeps many smart switches from working. Neither problem is hard to correct, but an owner about to order fixtures for a whole building spares real trouble by knowing about them first. If a unit turns out to need a new circuit or updated wiring, we explain why and put a price on it before touching anything. Electrical permits in the city run through Inspection Bureau, Inc. (IBI), and we pull one where it’s needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Lower Price Hill',
@@ -44,7 +44,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of lighting a building in Lower Price Hill?',
-        a: 'On a building with several units, the fixtures matter, the boxes matter once they’re opened, a fresh circuit or rewiring adds to it, and so does the tally of rooms, units and halls. We walk the building, then the owner gets a flat rate to approve before work starts. Financing is available for qualifying homeowners.',
+        a: 'On a building with several units, the price is built from the fixtures chosen, the state of each box once it’s opened, any fresh circuit or rewiring that turns up, and the tally of rooms, units and halls. Because those can only be counted on site, we walk the building before quoting, and the owner then approves a flat rate ahead of any work. Financing is available for qualifying homeowners.',
       },
       {
         q: 'How do you plan lighting room by room in an old rowhouse?',
@@ -52,7 +52,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What do owners find behind the plaster in Lower Price Hill?',
-        a: 'Usually a pair of things. Ceiling boxes were often never grounded, and wall switches often have no neutral at the back. Both are solvable. Learning that before buying fixtures for every unit is far cheaper, so we open a few boxes and report what’s there first.',
+        a: 'Usually it comes down to ceiling boxes that were never grounded and wall switches with no neutral at the back. Both are solvable, yet each one rules certain fixtures and smart switches in or out, and an owner who learns that before buying for every unit in the building saves a lot. So we open a few boxes and report what’s there first.',
       },
     ],
   },

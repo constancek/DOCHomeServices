@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the homes in Lockland, 47.9% by Census figures, went up before 1940, and the median dates to 1944. In those houses a tankless unit usually means new gas pipe sized for it and a dedicated vent, because the furnace still uses the old brick chimney and the two can’t share. A stone or block basement wall gives a solid mount. Electric units can outgrow a small old panel. Rentals, about 43% of homes, are the owner’s decision. We agree the price before starting.',
+    'Nearly half the homes in Lockland, 47.9% by Census figures, went up before 1940, and the median dates to 1944. Putting a tankless unit in one of those houses usually means new gas pipe sized for it and a dedicated vent, because the furnace still uses the old brick chimney and the two can’t share. A stone or block basement wall holds the unit firmly, though an electric model can outgrow a small old panel. Rentals make up about 43% of homes, and there the owner makes the call. We agree the price before starting.',
   emergencyParagraph:
-    'Water seeping at the wall unit: close the cold valve below it, then its gas cock or breaker. If you smell gas in the basement, go up the stairs and outside, switches left alone, then call the gas company. A sounding CO alarm empties the house. Infants and the elderly come first; same day on most calls, weekends too.',
+    'Water seeping at the wall unit calls for closing the cold valve below it, then its gas cock or breaker. Smell gas in the basement and you go up the stairs and outside, leaving switches alone, before calling the gas company. A sounding CO alarm empties the house. Homes with infants or elderly people come first, and we reach most calls the same day, weekends too.',
   commonIntro:
     'In the older houses of Lockland, tankless work usually starts like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Lockland',
-        body: 'With no tank to empty, a tankless heater keeps heating for as long as water flows, then goes quiet. In an older basement in Lockland it also clears floor space. Whether the switch pays depends on three things: how many fixtures you run together, whether the gas pipe and a new vent route work out, or whether an electric panel has room. If the old house needs a long new gas line and vent for a small household, a new tank is the better buy, and we’ll say so. Financing is available, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'With no tank to empty, a tankless heater keeps heating as long as water flows and goes quiet when it stops. In an older basement in Lockland, it clears floor space too. Three things decide whether the switch pays, starting with how many fixtures you run together, then whether the gas pipe and a new vent route work out, or whether an electric panel has room. When an old house would need a long new gas line and vent to serve a small household, a new tank is the better buy, and we’ll tell you so. Otherwise, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Lockland, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const lockland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lockland Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old chimneys, stone foundations and undersized gas pipe are normal work for us in Lockland. A family business since 1993, licensed and insured, with background-checked and drug-tested technicians and no overtime fees.',
+      'Old chimneys, stone foundations and undersized gas pipe are normal work for us in Lockland. We’re a family business going back to 1993, licensed and insured, the technicians we send have passed background checks and drug tests, and we charge no overtime fees.',
     sharedFaqs: [
       {
         q: 'How is tankless installation priced in Lockland?',
@@ -54,7 +54,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless heater need servicing every year?',
-        a: 'Yes. Descaling once a year keeps mineral buildup from causing codes and weak heat. If you’re handy, rinse the inlet screen between visits. The descale flush and anything involving the burner or gas line are for a technician.',
+        a: 'Yes. A once-a-year descale keeps mineral buildup from causing codes and weak heat. Rinsing the inlet screen between visits is a fair job for a handy owner, while the descale flush and any work on the burner or gas line belong to a technician.',
       },
     ],
   },

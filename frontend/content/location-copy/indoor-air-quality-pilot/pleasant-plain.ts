@@ -31,11 +31,11 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a house with an asthmatic child or a hay fever sufferer, a cellar that smells like old potatoes, winter heat that leaves static on the blankets, or a dog tracking in dust faster than anyone sweeps, the money is well spent. Hold onto it when a choked filter is the real story, since a replacement may settle things. A purifier on wheels can cover a single stuffy room. If a roof or pipe drips onto the mold, that drip gets fixed before any air work. Gas odors and carbon monoxide alarms are emergencies, never air quality work. Meanwhile, change dirty filters and let the bath fan run after showers.',
+        body: 'For a house with an asthmatic child or a hay fever sufferer, a cellar that smells like old potatoes, winter heat that leaves static on the blankets, or a dog tracking in dust faster than anyone sweeps, the money is well spent. Hold onto it when a choked filter is the real story, since a replacement may settle things, and a purifier on wheels can cover a single stuffy room. If a roof or pipe drips onto the mold, that drip gets fixed before any air work. Gas odors and carbon monoxide alarms are emergencies, never air quality work. Until we visit, change dirty filters and let the bath fan run after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Pleasant Plain',
-        body: 'Village summers here carry the Ohio Valley’s heavy humidity, and winter heat wrings the air dry. A dehumidifier tied into the ductwork keeps an old cellar from going musty between May and September. A humidifier mounted on the furnace or heat pump puts moisture back when the heat is running. A media filter or whole-home purifier at the blower catches pet dander and allergens before they reach the bedrooms.',
+        body: 'Village summers here carry the Ohio Valley’s heavy humidity, and winter heat wrings the air dry, so an older house in Pleasant Plain needs help in both directions. Between May and September, a dehumidifier tied into the ductwork keeps an old cellar from going musty, and once the heat is running, a humidifier mounted on the furnace or heat pump puts moisture back. A media filter or whole-home purifier at the blower catches pet dander and allergens before they reach the bedrooms.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Indoor Air Quality',

@@ -48,7 +48,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How long does a bath fan replacement take in North College Hill?',
-        a: 'Swapping into the existing hole on a duct worth keeping tends to fill a couple of hours. Starting from a bare ceiling, with a fresh duct and a new opening to the outside, eats a bigger part of the day. Expect the timing to appear on the quote.',
+        a: 'Swapping a new fan into the existing hole, on a duct worth keeping, tends to fill a couple of hours. Starting from a bare ceiling takes longer, since cutting a fresh duct run and a new opening to the outside eats a bigger part of the day. Either way, the expected timing appears on the quote so you can plan around it.',
       },
       {
         q: 'Why does my bathroom stay foggy with the fan on in North College Hill?',

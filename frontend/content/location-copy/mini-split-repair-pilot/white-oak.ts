@@ -4,7 +4,7 @@ export const whiteOak: LocationServiceCopy = {
   localParagraph:
     'By Census figures, two-thirds of the housing in White Oak was built from 1940 through 1979, and the median year is 1968. Ductless units arrived decades later in those houses, so we find them in back family-room additions, closed-in porches and basements the original ductwork skipped, with copper dropping down an exterior wall to the condenser. Roughly three in ten households rent, and their landlords book the repair. You hear what broke and the flat price before we start on it.',
   emergencyParagraph:
-    'The National Weather Service logs about 21 days a year at 90F or hotter, and a closed-in porch in White Oak heats when its head fails. Grandparents and anyone with asthma take it hardest. Water through a basement ceiling or an electrical smell means switching off at the panel. We get to most calls the same day, weekends too.',
+    'The National Weather Service logs about 21 days a year at 90F or hotter, and on those days a closed-in porch in White Oak heats quickly when its head fails, which grandparents and anyone with asthma take hardest. If water comes through a basement ceiling or you notice an electrical smell, switch the unit off at the panel. We get to most calls the same day, weekends too.',
   commonIntro:
     'Add-on ductless systems in the mid-century houses of White Oak tend to fail in these ways:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in White Oak',
-        body: 'A ductless unit in White Oak is usually decades newer than the house it hangs in, so its own nameplate tells you more than the year the house went up. Seeping flare joints, worn fan motors, failed sensors, choked drain lines and dust-caked coils are everyday repairs. Replacement enters the picture when the compressor dies, the coil itself leaks, the board is discontinued, or the system needs attention every season. On a multi-zone setup with one dead head and an old condenser, we price fixing the head against replacing everything. You choose, and new equipment goes through Mini-Split Installation.',
+        body: 'A ductless unit in White Oak is usually decades newer than the house it hangs in, so its own nameplate tells you more than the year the house went up. Seeping flare joints, worn fan motors, failed sensors, choked drain lines and dust-caked coils are everyday repairs. Replacement enters the picture when the compressor dies, the coil itself leaks, the board is discontinued, or the system needs attention every season. On a multi-zone setup with one dead head and an old condenser, we price fixing the head against replacing everything so the two numbers sit side by side. You choose, and if it’s new equipment, that work goes through Mini-Split Installation.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Mid-century houses make up most of White Oak, and we know where add-on ductless systems in them give out. Each technician carries a license, insurance and a clean background check, and we make it right or you don’t pay.',
+      'Mid-century houses make up most of White Oak, and we know where the ductless systems added to them tend to give out. The technician who comes to fix yours carries a license, insurance and a clean background check, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will a mini-split repair cost me in White Oak?',

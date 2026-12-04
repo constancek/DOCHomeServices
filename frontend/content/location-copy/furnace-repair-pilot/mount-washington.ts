@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington is mostly post-war housing, and furnace repair here follows that. Census figures show 60.8% of homes on gas and 35.8% on electric heat, and 40.6% of households rent, many in apartment buildings. So we work for homeowners with gas furnaces in 1950s basements and for landlords with electric furnaces in apartment units. Duke Energy Ohio supplies both the gas and the power. We work out what’s wrong and give a firm price before work starts.',
+    'Mount Washington is mostly post-war housing, and furnace repair here follows that. Census figures show 60.8% of homes on gas and 35.8% on electric heat, with Duke Energy Ohio supplying both the gas and the power, and 40.6% of households rent, many in apartment buildings. So we work for homeowners with gas furnaces in 1950s basements and for landlords with electric furnaces in apartment units. We work out what’s wrong and give a firm price before work starts.',
   emergencyParagraph:
-    'When the heat goes out, check first on babies, older neighbors and anyone ill. NOAA normals put Cincinnati-area January lows around 23 degrees, cold enough to put pipes at risk in an empty, unheated unit. We repair furnaces across Mount Washington the same day on most calls, weekends included.',
+    'When the heat goes out, check first on babies, older neighbors and anyone ill. The house comes next, since NOAA normals put Cincinnati-area January lows around 23 degrees, cold enough to put pipes at risk in an empty, unheated unit. We repair furnaces across Mount Washington the same day on most calls, weekends included.',
   commonIntro:
     'Mount Washington mixes 1940s and 1950s houses with apartment buildings, so furnace calls vary. These come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Start with the thermostat: heat mode, working batteries. Then the furnace switch, which looks like a light switch on or near the unit, and the breaker. Swap a dirty filter and press the access door closed until it latches, because many furnaces won’t fire with it ajar. If that fixes it, you’re done. If it doesn’t, or the furnace keeps restarting, call us. If you smell gas, leave the switches alone, don’t relight anything, and call the gas company once you’re outside. A carbon monoxide alarm means everyone out, then call. The technician finds the cause, prices it for your approval and checks the heat before leaving.',
+        body: 'Start with the thermostat, making sure it’s set to heat and the batteries work. Then check the furnace switch, which looks like a light switch on or near the unit, and the breaker. Swap a dirty filter and press the access door closed until it latches, because many furnaces won’t fire with it ajar. If that fixes it, you’re done, but if it doesn’t, or the furnace keeps restarting, call us. If you smell gas, leave the switches alone, don’t relight anything, and call the gas company once you’re outside, and if a carbon monoxide alarm sounds, get everyone out and then call. Once we arrive, the technician finds the cause, prices it for your approval and checks the heat before leaving.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Washington?',
@@ -38,7 +38,7 @@ export const mountWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Washington Homeowners and Landlords Call Us',
     whyParagraph:
-      'Mount Washington calls come from owners in older houses and landlords with apartments to keep warm. Both get a licensed, drug-tested technician, a clear explanation and a flat price approved before work starts.',
+      'Calls in Mount Washington come from owners in older houses and landlords with apartments to keep warm. Both get a licensed, drug-tested technician, a clear explanation and a flat price approved before work starts.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Mount Washington?',

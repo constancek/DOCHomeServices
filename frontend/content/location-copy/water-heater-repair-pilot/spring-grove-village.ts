@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'A Spring Grove Village water heater call is most often a basement tank in an old single-family house with one part gone. Census figures put the median home here at 1938, and nothing has been built since 2010, so tanks often sit on old flue connections with stiff shutoff valves above them. About four in ten homes are rented, many in doubles and small apartment buildings. Gas service is common. We trace the fault and price the repair before starting.',
+    'A Spring Grove Village water heater call is most often a basement tank in an old single-family house with one part gone. Census figures put the median home here at 1938, and nothing has been built since 2010, so tanks often sit on old flue connections with stiff shutoff valves above them. Gas service is common, and with it those aging flue connections. About four in ten homes are rented, many in doubles and small apartment buildings. We trace the fault and price the repair before starting.',
   emergencyParagraph:
-    'For a leak, shut the inlet valve on the cold pipe at its top and cut the fuel, gas or electric. Gas smell: leave, keep hands off switches, and ring Duke Energy from the curb. Carbon monoxide alarm: everyone outside first. Infants and the elderly suffer first without hot water, so most calls get a same-day visit, weekends included.',
+    'For a leak, shut the inlet valve on the cold pipe at its top and cut the fuel, gas or electric. If you smell gas, leave without touching switches and ring Duke Energy from the curb, and if a carbon monoxide alarm sounds, get everyone outside first. Infants and the elderly suffer first without hot water, so most calls get a same-day visit, weekends included.',
   commonIntro:
     'Spring Grove Village heaters are mostly basement tanks in houses from before 1940. The four calls we get most:',
   localFaqs: [
     {
       q: 'Do I need a permit to replace a water heater in Spring Grove Village?',
-      a: 'Yes. The neighbourhood is in the City of Cincinnati, where replacement plumbing needs a permit and inspections from the Department of Buildings & Inspections, done by an Ohio-licensed plumber. Repairing your current heater doesn’t. When it’s a replacement, we pull the permit and book the inspection.',
+      a: 'Yes. The neighborhood is in the City of Cincinnati, where replacement plumbing needs a permit and inspections from the Department of Buildings & Inspections, done by an Ohio-licensed plumber. Repairing your current heater doesn’t need one, so the permit only comes into play for a replacement, and then we pull it and book the inspection.',
     },
     {
       q: 'I rent half of a double in Spring Grove Village and have no hot water. What now?',
@@ -33,12 +33,12 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Spring Grove Village?',
-        body: 'Spring Grove Village houses center on 1938, but the heater in the basement went in whenever the last one failed, and its sticker says when. Worn controls and sensors get swapped one at a time: the pilot sensor, the burner control, an element, the pressure valve, the anode, the inlet tube. Corrosion through the steel shell is the end of that tank, and only a new heater fixes it. On a close call, we write both numbers down and the choice is yours. The city’s Buildings & Inspections office permits new tanks here, and filing it is part of our job.',
+        body: 'Houses in Spring Grove Village center on 1938, but the heater in the basement went in whenever the last one failed, and its sticker says when. Worn controls and sensors get swapped one at a time: the pilot sensor, the burner control, an element, the pressure valve, the anode, the inlet tube. Corrosion through the steel shell is different, because that is the end of the tank, and only a new heater fixes it. On a close call, we write both numbers down and the choice is yours. If you go with a new tank, the city’s Buildings & Inspections office permits it here, and filing that is part of our job.',
       },
     ],
     whyTitle: 'Why Spring Grove Village Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Most Spring Grove Village houses predate 1940, and their basements are where we work. Licensed technicians with background checks come the same day on most calls, and the flat-rate price is yours to approve first.',
+      'Most Spring Grove Village houses predate 1940, and their basements are where we do the work. Licensed technicians with background checks come down those stairs the same day on most calls, and you approve the flat-rate price first.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Spring Grove Village?',
@@ -46,7 +46,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater?',
-        a: 'Keep it if the steel tank is dry and one piece wore out. Let it go when the shell is seeping, or when you keep calling about the same heater. The sticker tells you its install year. Whenever it’s a genuine toss-up, we lay out both prices and you choose.',
+        a: 'Keep it if the steel tank is dry and one piece wore out. Let it go when the shell is seeping, or when you keep calling about the same heater. The sticker tells you its install year, which helps when the answer isn’t obvious, and whenever it’s a genuine toss-up, we lay out both prices and you choose.',
       },
       {
         q: 'Why do I run out of hot water fast, or get none?',

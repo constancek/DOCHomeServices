@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union is mostly new construction, and that shapes ceiling fan work here. Census figures put the median build year at 2007, with four houses in five finished after 2000. Those floor plans favor two-story family rooms, where a fan hangs from a down rod, and covered back porches calling for a weather-rated model. Builder boxes sometimes carry only a light. We confirm what is up there, say when tightening the canopy will settle a wobble, and quote before the old fixture leaves the ceiling.',
+    'Union is mostly new construction, and that shapes ceiling fan work here. Census figures put the median build year at 2007, with four houses in five finished after 2000. Those floor plans favor two-story family rooms, where a fan hangs from a down rod, and covered back porches that call for a weather-rated model. The catch is overhead, because builder boxes sometimes carry only a light. So we confirm what is up there first, say when tightening the canopy will settle a wobble, and quote before the old fixture leaves the ceiling.',
   commonIntro:
     'Across the newer neighborhoods of Union, these four fan complaints come in again and again.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Union',
-        body: 'In a newer house, a wobble often means screws loosened as the framing settled. Tighten each blade holder and the canopy bracket, then use the clip-on weights included with most fans to even things out. Replace the remote battery, check the pull chain setting and the wall switch. The direction toggle on the housing handles seasons. Leave it to a licensed electrician if the box was never rated for a fan, if wiring or a switch has to be added, if the fan hangs over a two-story room, or if it hums, runs hot or dims lights. We install recessed lighting and lighting fixtures as well.',
+        body: 'In a newer house, a wobble often means screws loosened as the framing settled, so start by tightening each blade holder and the canopy bracket, then use the clip-on weights included with most fans to even things out. If the fan won’t respond, replace the remote battery and check the pull chain setting and the wall switch; the direction toggle on the housing is what handles the seasons. Some problems are past a homeowner fix. Leave it to a licensed electrician if the box was never rated for a fan, if wiring or a switch has to be added, if the fan hangs over a two-story room, or if it hums, runs hot or dims lights. We install recessed lighting and lighting fixtures as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Union',
-        body: 'Heat climbs. In a two-story family room, furnace or heat pump air ends up hovering near the ceiling while everyone sits below it. Reverse the blades, set the lowest speed, and the fan gently pushes that pocket of warmth down the walls and back to floor level. You feel a steadier room, and the heating system cycles with less strain. Properly secured, the fan is safe spinning either way.',
+        body: 'Heat climbs, so in a two-story family room in Union, the air from the furnace or heat pump ends up hovering near the ceiling while everyone sits below it. Reverse the blades and set the lowest speed, and the fan gently pushes that pocket of warmth down the walls and back to floor level. You feel a steadier room, and the heating system cycles with less strain. Properly secured, the fan is safe spinning either way.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Ceiling Fans',

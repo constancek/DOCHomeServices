@@ -27,7 +27,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Lawrenceburg',
-        body: 'House, townhouse or apartment, each room gets lit according to its job. A kitchen gets concentrated light along the worktops and above the sink. A sitting room gets tiers, broad overhead light for moving around plus accents on a feature wall or shelving. Corridors and stair towers get steady light, landing to landing. Bedrooms and baths receive fittings that suit their size. Cellars and garages get an even spread for storage or a workbench. Where a condo has a low ceiling, recessed fittings keep the space feeling open. Before calling, a new bulb and a glance at the breaker are worth a try.',
+        body: 'House, townhouse or apartment, each room gets lit according to its job. A kitchen gets concentrated light along the worktops and above the sink, while a sitting room gets tiers, broad overhead light for moving around plus accents on a feature wall or shelving. Corridors and stair towers get steady light from landing to landing, and bedrooms and baths receive fittings that suit their size. Cellars and garages get an even spread for storage or a workbench, and where a condo has a low ceiling, recessed fittings keep the space feeling open. Before calling about a light that has quit, a new bulb and a glance at the breaker are worth a try.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Lawrenceburg',
@@ -52,7 +52,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'Do older houses in Lawrenceburg have lighting quirks?',
-        a: 'There are two usual ones. A ceiling box may lack grounding, and a switch leg may arrive without its neutral, so many app switches fail. Each one has an answer. Get a box opened before you buy, so you choose fittings the house can carry.',
+        a: 'There are two usual ones. A ceiling box may lack grounding, and a switch leg may arrive without its neutral, which is why many app switches fail. Each has an answer, but it helps to know which one you have, so get a box opened before you buy and choose fittings the house can carry.',
       },
     ],
   },

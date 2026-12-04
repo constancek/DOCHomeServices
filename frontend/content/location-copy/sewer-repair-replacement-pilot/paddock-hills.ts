@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Sewer work in Paddock Hills tends to fall into two camps. Census figures for the area place about four in ten homes at 1939 or earlier, including the Tudor Revival, Dutch Colonial Revival and bungalow houses the neighborhood is known for, where an original clay lateral may have spent decades letting roots in. Roughly as many date from 1960 to 1979, and close to seven in ten households rent. We scope the line and put a fixed price in writing before anyone digs.',
   emergencyParagraph:
-    'When raw sewage wells up through a basement drain in Paddock Hills, act fast. Toddlers and anyone whose immunity is weak belong well away from it, and the taps should stay off. MSD asks that backups inside Cincinnati city limits be reported within 48 hours. Most sewer calls in Paddock Hills get our plumber that same day, weekends included.',
+    'When raw sewage wells up through a basement drain in Paddock Hills, act fast. Keep toddlers and anyone whose immunity is weak well away from it, and leave the taps off so the drain has no more water to push back up. MSD asks that backups inside Cincinnati city limits be reported within 48 hours. Most sewer calls in Paddock Hills get our plumber that same day, weekends included.',
   commonIntro:
     'Older revival-style houses and apartment buildings in Paddock Hills tend to show sewer trouble in these ways.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How do you price a sewer repair in Paddock Hills?',
-        a: 'Whatever the scope reveals sets it. The cause, and the choice between a spot repair and a new lateral, decide the figure, so we never price it by phone. You receive a fixed number on paper to approve before we begin, and larger jobs can be financed through a quick application with flexible terms.',
+        a: 'Whatever the scope reveals sets it. The cause, and the choice between a spot repair and a new lateral, decide the figure, and neither can be judged without the camera, so we never price it by phone. You receive a fixed number on paper to approve before we begin, and larger jobs can be financed through a quick application with flexible terms.',
       },
       {
         q: 'Do roots break the clay laterals under older houses in Paddock Hills?',

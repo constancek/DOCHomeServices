@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'The usual request we hear in Loveland is a finished lower level that somehow still feels murky. Most houses sit up on the hills above the Little Miami, and Census figures put the median one at 1985, with well over half built since 1980. Those basements were often drywalled by a builder or a weekend crew who added a handful of cans wherever the joists allowed. About a quarter of homes are rented. We inspect the ceiling and the circuit behind it, then quote one fixed figure.',
+    'The usual request we hear in Loveland is a finished lower level that somehow still feels murky. Most houses sit up on the hills above the Little Miami, and Census figures put the median one at 1985, with well over half built since 1980. Those basements were often drywalled by a builder or a weekend crew who added a handful of cans wherever the joists allowed. About a quarter of homes are rented, so some of these calls come from landlords, and for owner or landlord alike we inspect the ceiling and the circuit behind it, then quote one fixed figure.',
   commonIntro:
     'In Loveland, these are the usual reasons owners ask about basement lighting:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Loveland',
-        body: 'Any corner that gets damp takes fixtures rated for it, and the circuit gets GFCI protection where needed. A lower level finished on one shared branch circuit often has little room left, so we look over the panel, add capacity if the load calls for it and tell you that cost first. Downtown sits low by the river and has flooded before, so fixtures that sat in water get tested before power is restored.',
+        body: 'Any corner of the basement that gets damp takes fixtures rated for it, and the circuit gets GFCI protection where needed. Capacity matters too, because a lower level finished on one shared branch circuit often has little room left, so we look over the panel, add capacity if the load calls for it and tell you that cost first. Water is the other concern in Loveland: downtown sits low by the river and has flooded before, so fixtures that sat in water get tested before power is restored.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How long does basement lighting installation take in Loveland?',
-        a: 'We finish most jobs the day we arrive. A long list of fixtures or a complicated room adds hours. Open framing is the fast version, because cable follows the joists, while drywall overhead has to be worked through access holes or opened up and closed again.',
+        a: 'We finish most jobs the day we arrive, though a long list of fixtures or a complicated room adds hours. Open framing is the fast version, because cable follows the joists, while drywall overhead has to be worked through access holes or opened up and closed again.',
       },
       {
         q: 'Is better basement lighting worth it for resale in Loveland?',

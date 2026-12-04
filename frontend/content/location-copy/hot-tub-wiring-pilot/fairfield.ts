@@ -27,7 +27,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Fairfield',
-        body: 'In Fairfield, how much work a spa takes comes down to the breaker box. Most houses in the city date from 1960 on, and boxes from the 1970s and 1980s more often have headroom, though central air, an electric range and electric heat can use it up. Heat runs on electricity in a lot of homes here. We read the service rating, total the household load, pick a breaker from the spa maker’s figures and confirm an open slot. If the box falls short, Electrical Panel Replacement shows up on the same quote, and you hear each route before we start.',
+        body: 'In Fairfield, how much work a spa takes comes down to the breaker box. Most houses in the city date from 1960 on, and boxes from the 1970s and 1980s more often have headroom, though central air, an electric range and electric heat can use it up, and heat runs on electricity in a lot of homes here. We read the service rating, total the household load, pick a breaker from the spa maker’s figures and confirm an open slot. If the box falls short, Electrical Panel Replacement shows up on the same quote, and you hear each route before we start.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Fairfield',
@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Fairfield',
-        body: 'In Fairfield, a spa spends winter under snow and summer in thunderstorms, and its wiring has to take both. Weather-rated conduit and sealed fittings keep moisture out, the shutoff sits in plain view of the tub but a safe step back, and the frame and rails get bonded. Low ground along the Great Miami River and Pleasant Run Creek can flood, so never power up spa gear that sat under water until it’s been tested.',
+        body: 'In Fairfield, a spa spends winter under snow and summer in thunderstorms, and its wiring has to take both. Weather-rated conduit and sealed fittings keep moisture out, the shutoff sits in plain view of the tub but a safe step back, and the frame and rails get bonded. Storms bring one more risk on low ground along the Great Miami River and Pleasant Run Creek, which can flood, so spa gear that sat under water should never be powered up until it’s been tested.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Hot Tub Wiring',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Most Union homes went up after 2000, so many still run the system the builder installed. Census figures show 41.8% of homes heat with electricity and 56.5% with gas, so you’ll find all-electric heat pump systems and dual fuel setups with a gas furnace in the same subdivision. Power comes from Duke Energy Kentucky or Owen Electric, depending on the street. We diagnose the system you have and give you a firm price before anything is replaced.',
+    'Most Union homes went up after 2000, so many still run the system the builder installed. Census figures show 41.8% of homes heat with electricity and 56.5% with gas, so you’ll find all-electric heat pump systems and dual fuel setups with a gas furnace in the same subdivision. Even the utility varies, since power comes from Duke Energy Kentucky or Owen Electric depending on the street. Whatever the mix, we diagnose the system you have and give you a firm price before anything is replaced.',
   emergencyParagraph:
     'Freezing nights come about 100 times a year at CVG, according to NOAA. A Union family with an infant, an aging parent or someone recovering from illness shouldn’t sit through one of them with a dead heat pump. Most of our heat pump and air handler repairs here happen the day you call, and weekends are no exception.',
   commonIntro:
@@ -33,11 +33,11 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'The thermostat belongs on heat. A dusty filter goes in the trash and a clean one goes in. Your panel should show separate breakers for the condenser and the air handler; reset whichever has tripped. Free the outdoor cabinet from snow, ice crust or blown leaves. When a heat pump defrosts it can hiss, steam, carry a light frost and stop its fan for a few minutes, all by design. Warm air again means you don’t need us. Ice that never melts off, an emergency heat lamp that stays bright, or a system locked in cooling mode needs a technician, and you’ll see the price before we begin.',
+        body: 'The thermostat belongs on heat, and a dusty filter should go in the trash with a clean one in its place. Your panel should show separate breakers for the condenser and the air handler, so reset whichever has tripped, then free the outdoor cabinet from snow, ice crust or blown leaves. Defrost can fool people: when a heat pump defrosts it can hiss, steam, carry a light frost and stop its fan for a few minutes, all by design. Warm air again means you don’t need us. Ice that never melts off, an emergency heat lamp that stays bright, or a system locked in cooling mode needs a technician, and you’ll see the price before we begin.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Union?',
-        body: 'Judge the unit, not the street. In Union many houses may still run their first heat pump, so read the label date before deciding anything. A failed fan motor, contactor or control board is a normal repair at almost any age. A dead compressor or a refrigerant leak in an older coil is where we show you a replacement price next to the repair. If the electric bill climbs in an ordinary month, the backup heat strips are probably carrying the load. We handle the permit on any replacement.',
+        body: 'Judge the unit, not the street. In Union many houses may still run their first heat pump, so read the label date before deciding anything. A failed fan motor, contactor or control board is a normal repair at almost any age, while a dead compressor or a refrigerant leak in an older coil is where we show you a replacement price next to the repair. The electric bill can tip you off early: if it climbs in an ordinary month, the backup heat strips are probably carrying the load. We handle the permit on any replacement.',
       },
     ],
     whyTitle: 'Why Union Homeowners and Landlords Call Us',

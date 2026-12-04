@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park was laid out as a planned community, and its first houses opened in 1956, so most drains here are middle-aged. Census figures show nearly six in ten homes went up between 1960 and 1979. Their laterals now run beneath trees the original buyers planted, and decades of cooking have coated the kitchen lines. Roughly a quarter of homes are in apartment buildings on shared stacks, and close to half of households rent. Tenants report to management. Owners, landlords and associations approve a flat price before we start.',
+    'Forest Park was laid out as a planned community, and its first houses opened in 1956, so most drains here are middle-aged. Census figures show nearly six in ten homes went up between 1960 and 1979. Their laterals now run beneath trees the original buyers planted, and decades of cooking have coated the kitchen lines. Roughly a quarter of homes are in apartment buildings on shared stacks, and close to half of households rent, so tenants report problems to management, while owners, landlords and associations approve a flat price before we start.',
   emergencyParagraph:
     'Sewage surfacing in a basement, a tub or a first-floor apartment needs clearing fast. Its germs are hardest on little children and anyone whose immune system is compromised. Until the line is open, don’t flush or run water, because flooring and drywall keep pulling it in. Most of these are cleared the same day, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Forest Park',
-        body: 'Every job begins with an assessment, and a recurring or puzzling clog gets a camera before any tool goes in. A snake breaks up a single blockage. Hydro jetting drives water at high pressure across the pipe wall, so grease and buildup come off main lines, shared stacks and drains that keep relapsing. Roots or a broken, sagging lateral appear on screen, and that part becomes repair work. When the flow is back, we test every drain we worked on, pass along a few habits that keep lines clear and offer a yearly cleaning.',
+        body: 'Every job begins with an assessment, and a recurring or puzzling clog gets a camera before any tool goes in. A snake breaks up a single blockage. Hydro jetting drives water at high pressure across the pipe wall, so grease and buildup come off main lines, shared stacks and drains that keep relapsing. If roots or a broken, sagging lateral appear on screen, cleaning alone won’t hold, and that part becomes repair work. When the flow is back, we test every drain we worked on, pass along a few habits that keep lines clear and offer a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Forest Park',

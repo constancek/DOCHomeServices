@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington has old housing, and most of its sewer backups trace back to that. Census counts set the median house at 1947, with better than four in ten put up before 1940, so expect roots working into clay or cast-iron seams and a basement floor drain sitting lowest of all. Roughly one home in six belongs to a two-to-four-unit building, several households leaning on one pipe. SD1 owns the public sewer, and our camera settles whose side holds the clog. Your flat price gets written down first.',
+    'Covington has old housing, and most of its sewer backups trace back to that. Census counts set the median house at 1947, with better than four in ten put up before 1940, so expect roots working into clay or cast-iron seams and a basement floor drain sitting lowest of all. Roughly one home in six belongs to a two-to-four-unit building, where several households lean on one pipe. SD1 owns the public sewer, so our camera settles whose side holds the clog, and your flat price gets written down first.',
   emergencyParagraph:
-    'Once sewage reaches a basement floor in Covington, treat it as contaminated. Kids and pets stay out, and every toilet, sink and washing machine in the building goes idle. Still rising, with the main valve safely within reach, means you close it. We put a plumber at most backups around Covington on the same day, Saturdays and Sundays included.',
+    'Once sewage reaches a basement floor in Covington, treat it as contaminated, which means kids and pets stay out and every toilet, sink and washing machine in the building goes idle so no more water heads down the line. If the level is still rising and the main valve is safely within reach, close it. We put a plumber at most backups around Covington on the same day, Saturdays and Sundays included.',
   commonIntro:
     'Old houses and divided buildings in Covington tend to signal trouble one of four ways before the line to the street gives out.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Covington',
-        body: 'In Covington, our first move is a camera through the cleanout, with you watching the screen beside the plumber. Roots yield to a cutting cable; grease and heavy buildup to a jetter. Then the camera rides back in to inspect the walls beyond where the clog sat. A pipe that has truly failed gets its flat rate written up before anybody breaks ground. Old pipe that is cracked yet still structurally sound can often take a liner, and a collapsed or separated run gets replaced. You hear which side of the property line holds the fault, and the video and photos are yours.',
+        body: 'In Covington, our first move is a camera through the cleanout, with you watching the screen beside the plumber. What it shows decides the tool, since roots yield to a cutting cable while grease and heavy buildup yield to a jetter. Once the line is open, the camera rides back in to inspect the walls beyond where the clog sat. If that pass shows a pipe that has truly failed, its flat rate is written up before anybody breaks ground. Old pipe that is cracked yet still structurally sound can often take a liner, and a collapsed or separated run gets replaced. You hear which side of the property line holds the fault, and the video and photos are yours.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Covington',
@@ -50,7 +50,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What does sewer backup repair cost in Covington?',
-        a: 'Cause and fix decide it. Cutting roots from one aging seam is far lighter than digging out a collapsed run beneath a walk or driveway. A phone number that balloons at the door isn’t how we quote. After the camera, a written flat rate waits for your okay, and qualifying homeowners can finance.',
+        a: 'Cause and fix decide it. Cutting roots from one aging seam is far lighter than digging out a collapsed run beneath a walk or driveway, so a number given over the phone would only be a guess that balloons at the door, and that isn’t how we quote. After the camera, a written flat rate waits for your okay, and qualifying homeowners can finance.',
       },
       {
         q: 'Will fixing the sewer line in Covington mean digging up the yard?',

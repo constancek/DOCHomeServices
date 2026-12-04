@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Most Amelia homes are new enough that the wiring is usually sound, so people book inspections for a sale, a purchase or something big going in. Census figures put the median home at 1995, with 43.1% built since 2000. Electricity heats 60.8% of homes, which means a heat pump and its backup heat strips already lean on the panel before an EV charger or hot tub joins them. We check what your panel can carry and price any work before it starts.',
+    'Most homes in Amelia are new enough that the wiring is usually sound, so people book inspections for a sale, a purchase or something big going in. Census figures put the median home at 1995, with 43.1% built since 2000. The bigger question is load, since electricity heats 60.8% of homes, which means a heat pump and its backup heat strips already lean on the panel before an EV charger or hot tub joins them. We check what your panel can carry and price any work before it starts.',
   commonIntro:
     'Amelia is mostly newer houses, with apartment buildings and some manufactured homes in the mix. The problems we see most:',
   localFaqs: [
@@ -27,16 +27,16 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A house built after 2000 often needs nothing from us. When the buyer’s home inspector came up empty, the wiring is likely fine. Garage or bath outlets gone dead usually point to a GFCI tripped in another room, so try every reset button. A breaker that dropped once and then held is no cause for alarm. Book us before a charger, hot tub or second heat pump goes in, when lights flicker in several rooms, when cords are filling in for wiring, or when one of Amelia’s 1960s or 1970s houses is going up for sale.',
+        body: 'A house built after 2000 often needs nothing from us, and when the buyer’s home inspector came up empty, the wiring is likely fine. A few things look worse than they are. Garage or bath outlets gone dead usually point to a GFCI tripped in another room, so try every reset button, and a breaker that dropped once and then held is no cause for alarm. Book us before a charger, hot tub or second heat pump goes in, when lights flicker in several rooms, when cords are filling in for wiring, or when one of Amelia’s 1960s or 1970s houses is going up for sale.',
       },
       {
         title: 'Inspection, Repair or Rewire in Amelia?',
-        body: 'The findings decide. In newer Amelia homes, most are repairs: a loose connection, a breaker that no longer trips, a GFCI that tests bad. If the panel can’t carry what you want to add, we quote a panel replacement and explain why. Rewiring only comes up in older houses with old wiring through most rooms, and we show that price next to spot repairs. You get the report and make the call; hiring us for the work is optional. We look after any permit the job requires.',
+        body: 'The findings decide what comes next. In newer Amelia homes, most are repairs: a loose connection, a breaker that no longer trips, a GFCI that tests bad. If the panel can’t carry what you want to add, we quote a panel replacement and explain why. Rewiring only comes up in older houses with old wiring through most rooms, and even then we show that price next to spot repairs. You get the report and make the call; hiring us for the work is optional. If you do, we look after any permit the job requires.',
       },
     ],
     whyTitle: 'Why Amelia Homeowners Call Us',
     whyParagraph:
-      'Most Amelia calls are about fitting new equipment onto a panel that already runs the heat. Our electricians are licensed, insured, background-checked and drug-tested, and you agree to a flat price before work starts.',
+      'Most calls in Amelia are about fitting new equipment onto a panel that already runs the heat. Our electricians are licensed, insured, background-checked and drug-tested, and you agree to a flat price before work starts.',
     sharedFaqs: [
       {
         q: 'What does an Amelia electrical inspection cost?',

@@ -12,7 +12,7 @@ export const withamsville: LocationServiceCopy = {
     },
     {
       q: 'Who handles a broken bathroom fan in an apartment in Withamsville?',
-      a: 'The landlord or management office does. Ohio’s ORC 5321.04 says landlords must maintain what they supply in good and safe working order, and in an apartment that covers the bathroom fan. Send your request in writing. Lease questions sit outside our trade, so the owner is the one who books us and signs off on cost.',
+      a: 'The landlord or management office handles it. Ohio’s ORC 5321.04 says landlords must maintain what they supply in good and safe working order, and in an apartment that covers the bathroom fan. Send your request in writing so there\'s a dated record of it. Lease questions sit outside our trade, so the owner is the one who books us and signs off on cost.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Withamsville',
-        body: 'In Withamsville, the fan’s own history decides it, meaning its age, how much it moves and where it vents, more than the year the building went up. In the apartment complexes, worn motors, loose wires and switches that act up are common and usually simple to fix, provided the housing is firm and the duct leaves the building. The postwar houses more often have a fan too small for the room or one blowing into the attic, and a correctly sized fan vented outside is money better spent. It clears the steam, keeps mildew down and ends the repeat visits. Safety and cost round out our advice.',
+        body: 'In Withamsville, the fan’s own history decides it, meaning its age, how much it moves and where it vents, more than the year the building went up. In the apartment complexes, worn motors, loose wires and switches that act up are common and usually simple to fix, provided the housing is firm and the duct leaves the building. The postwar houses more often have a fan too small for the room or one blowing into the attic, and a correctly sized fan vented outside is money better spent. It clears the steam, keeps mildew down and ends the repeat visits. Whichever way it goes, our advice weighs safety and cost alongside the fan’s history.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Withamsville',

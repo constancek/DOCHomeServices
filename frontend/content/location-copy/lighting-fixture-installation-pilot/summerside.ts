@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Trading original fixtures for LED ones is the job we do most in Summerside, and the houses between Route 32 and I-275 make it a tidy one. By Census count the median home dates from 1981, and nearly all went up from the 1960s through the 1990s, so ceiling boxes usually have a ground and sit in drywall. About a third of homes are in condo or apartment buildings, with townhouses common too. Boxes from that era weren’t always meant for weight, so we check first and quote.',
+    'Trading original fixtures for LED ones is the job we do most in Summerside, and the houses between Route 32 and I-275 make it a tidy one. By Census count the median home dates from 1981, and nearly all went up from the 1960s through the 1990s, so ceiling boxes usually have a ground and sit in drywall. About a third of homes are in condo or apartment buildings, with townhouses common too. That said, boxes from that era weren’t always meant for weight, so we check first and quote.',
   commonIntro:
     'For light fixtures in Summerside, the calls usually start with one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const summerside: LocationServiceCopy = {
     },
     {
       q: 'Can you add lights over a kitchen island in Summerside?',
-      a: 'Yes. Kitchens from the 1980s and 1990s here often have one lonely fixture in the center of the ceiling. We run cable to fresh boxes over the island, give the pendants their own switch and hang them evenly. Clermont County Building Inspection reviews electrical work for Union Township, and we handle that permit.',
+      a: 'Yes. Kitchens from the 1980s and 1990s here often have one lonely fixture in the center of the ceiling, well away from where people actually work. We run cable to fresh boxes over the island, give the pendants their own switch and hang them evenly. Clermont County Building Inspection reviews electrical work for Union Township, and we handle that permit, so the inspection stays off your list.',
     },
     {
       q: 'Can I replace a light fixture if I rent in Summerside?',
@@ -31,7 +31,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Summerside',
-        body: 'In Summerside, retiring the brass and frosted glass a house came with updates it faster than almost anything else. If a light goes dead first, try a fresh bulb, cycle the switch and look for a tripped breaker in the panel. A dimmer controlling it must be built for LED bulbs or it may buzz. With the old fixture off, we look over the box, the splices and the ground connection and bring anything short of code up to date. Then the new piece is secured, wired and tested at the switch, and we haul away the old one if you like.',
+        body: 'In Summerside, retiring the brass and frosted glass a house came with updates it faster than almost anything else. If the old light has simply gone dead, try a fresh bulb, cycle the switch and look for a tripped breaker in the panel before writing it off, and keep in mind that a dimmer controlling the new one must be built for LED bulbs or it may buzz. With the old fixture off, we look over the box, the splices and the ground connection and bring anything short of code up to date. Then the new piece is secured, wired and tested at the switch, and we haul away the old one if you like.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Summerside',
@@ -39,7 +39,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Summerside',
-        body: 'Fixtures on the market now are made for LED bulbs, which shine evenly, run on less power, stay cool and rarely burn out. In a condo or townhouse in Summerside, the shared kitchen and living space works best in layers, with ceiling light for the room, pendants over the counter and gentler light by the sofa. Dining fixtures should light the table, not the chairs.',
+        body: 'Fixtures on the market now are made for LED bulbs, which shine evenly, run on less power, stay cool and rarely burn out. In a condo or townhouse in Summerside, the shared kitchen and living space works best in layers, with ceiling light for the room, pendants over the counter and gentler light by the sofa. Where that space includes a dining table, its fixture should light the table, not the chairs.',
       },
     ],
     whyTitle: 'Why Homeowners in Summerside Choose Us for Light Fixtures',

@@ -31,11 +31,11 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Woodlawn',
-        body: 'Our first look is above the drywall. Beneath an insulated attic, we only fit housings designed to be buried in that insulation. Between stacked apartments, the ceiling may be built to slow a fire, and it gets a worked-out approach before anyone opens it. More cans generally call for a dedicated circuit, or at minimum a tally of everything the present one runs, and we keep the old wiring protected. Newer drywall gives cleaner access than plaster, and a vacant unit with bare joists is quickest of all. We pull the permit where one is needed.',
+        body: 'Our first look is above the drywall, because what sits up there decides which housings we can use. Beneath an insulated attic, we only fit housings designed to be buried in that insulation. Between stacked apartments, the ceiling may be built to slow a fire, so it gets a worked-out approach before anyone opens it. More cans generally call for a dedicated circuit, or at minimum a tally of everything the present one runs, and we keep the old wiring protected along the way. Access changes the job too, because newer drywall gives cleaner access than plaster, and a vacant unit with bare joists is quickest of all. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Woodlawn',
-        body: 'In Woodlawn, LED cans over kitchen counters give steady, glare-free light for cooking. In a townhouse family room they retire the corner lamps. Bathrooms take a damp-listed trim. Under-cabinet and accent lights can share the circuit plan. For owners with several units, LEDs that go years between changes mean fewer maintenance tickets, and they pull less power than the old bulbs.',
+        body: 'In Woodlawn, LED cans over kitchen counters give steady, glare-free light for cooking, and in a townhouse family room the same cans let you retire the corner lamps. Bathrooms take a damp-listed trim made to handle shower moisture, and under-cabinet and accent lights can share the circuit plan we draw up for the cans. For owners with several units, LEDs that go years between changes mean fewer maintenance tickets, and they pull less power than the old bulbs did.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to put a recessed light over an apartment bathtub?',
-        a: 'Yes, as long as the housing and trim are listed for damp or wet spots and we seal them in correctly. Many apartment bathrooms here have just one vanity light, and a sealed can above the tub makes the whole room brighter and easier to clean.',
+        a: 'Yes, as long as the housing and trim are listed for damp or wet spots and we seal them in correctly. It’s worth doing because many apartment bathrooms here have just one vanity light, which leaves the tub in shadow, and a sealed can above it makes the whole room brighter and easier to clean.',
       },
       {
         q: 'Will recessed lights help a property in Woodlawn rent or sell?',

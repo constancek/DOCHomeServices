@@ -31,7 +31,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some dead outlets fix themselves with a button. Kitchens, baths, garages and outdoor outlets often hang off one GFCI, so find the tripped one and reset it. A single breaker that trips, resets and stays on is not an inspection job either, and neither is a dead bulb or a lamp outlet run off a wall switch. Book one if the house has two-prong outlets in most rooms, an old fuse box, or extension cords running as permanent wiring. A sale or purchase of a prewar Milford house with no recent electrical work is reason enough too.',
+        body: 'Some dead outlets fix themselves with a button. Kitchens, baths, garages and outdoor outlets often hang off one GFCI, so find the tripped one and reset it. A single breaker that trips, resets and stays on is not an inspection job either, and neither is a dead bulb or a lamp outlet run off a wall switch. An inspection is worth booking when the house has two-prong outlets in most rooms, an old fuse box, or extension cords running as permanent wiring, and the sale or purchase of a prewar house in Milford with no recent electrical work is reason enough too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Milford?',

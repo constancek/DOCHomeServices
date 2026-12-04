@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'A den or a movie room downstairs is the project we wire most in Fort Thomas, and what sits overhead sets the plan. Census figures put the median house at 1955, with about a third standing before 1940, so we meet both squat cellars with beams and block walls and full 1950s basements tiled over decades later and still on the original run. Owners live in most of these detached houses. We lift a tile or two, test the circuit and give you a set price.',
+    'A den or a movie room downstairs is the project we wire most in Fort Thomas, and what sits overhead sets the plan. Census figures put the median house at 1955, with about a third standing before 1940, so we meet both squat cellars with beams and block walls and full 1950s basements that were tiled over decades later but still run on the original circuit. Since owners live in most of these detached houses, we plan it with the person who will use the room: we lift a tile or two, test the circuit and give you a set price.',
   commonIntro:
     'In the pre-war cellars and 1950s basements across Fort Thomas, owners usually start with one of these four.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Fort Thomas',
-        body: 'A basement in Fort Thomas often fits a den, a workshop and the laundry under one ceiling, each wanting different light. Recessed cans cover the den, an accent light frames the TV or a small bar, and the workbench gets bright task light right where your hands work. LED strip under the shelves keeps the storage wall readable, and the washer and dryer corner gets plain, generous cover of its own. Tiles and bare joists wire quickly, and drywall means fishing above it or small openings. Most installs are done within a day.',
+        body: 'A basement in Fort Thomas often fits a den, a workshop and the laundry under one ceiling, each wanting different light. Recessed cans cover the den, an accent light frames the TV or a small bar, and the workbench gets bright task light right where your hands work. LED strip under the shelves keeps the storage wall readable, and the washer and dryer corner gets plain, generous cover of its own. How fast it goes depends on the ceiling: tiles and bare joists wire quickly, while drywall means fishing above it or cutting small openings, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Fort Thomas',
-        body: 'Older block walls can let moisture through, so fixtures near them are damp-rated and some runs get GFCI protection. When one old breaker feeds the entire basement, we open the panel and add capacity, with that cost given first. The city’s General Services Department issues electrical permits in Fort Thomas, with a state electrical inspector handling the inspection, and we file it whenever one applies.',
+        body: 'Older block walls can let moisture through, so fixtures near them are damp-rated and some runs get GFCI protection. Capacity is the other thing an older basement can lack: when one old breaker feeds the entire basement, we open the panel and add capacity, and you see that cost first. The paperwork follows the job, with the city’s General Services Department issuing electrical permits in Fort Thomas and a state electrical inspector handling the inspection, and we file it whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Basement Lighting',

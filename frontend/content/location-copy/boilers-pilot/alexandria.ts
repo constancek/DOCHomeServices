@@ -29,16 +29,16 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls can end before we arrive. Turn the thermostat to heat and above the current temperature. Find the boiler’s on and off switch, often on the wall or at the top of the basement stairs, and make sure it’s on. Bleed any radiator that is cool at the top, and if the gauge on a hot water boiler then reads low, add water to bring it back up. Working heat means you don’t need us. Book a visit when one zone stays cold, the boiler kettles or bangs, there’s water around its base, or pressure falls again within a few days.',
+        body: 'Plenty of no-heat calls can end before we arrive. Start by turning the thermostat to heat and above the current temperature, then find the boiler’s on and off switch, often on the wall or at the top of the basement stairs, and make sure it’s on. Next, bleed any radiator that is cool at the top, and if the gauge on a hot water boiler then reads low, add water to bring it back up. Working heat means you don’t need us. Book a visit when one zone stays cold, the boiler kettles or bangs, there’s water around its base, or pressure falls again within a few days.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Alexandria?',
-        body: 'The year on the boiler label tells us more than the year your house went up. A boiler with a sound vessel is worth repairing: pumps, valves, igniters and expansion tanks all wear and get replaced. Once the vessel or heat exchanger leaks, or you’ve had a repair each of the past few winters, we price a new boiler as well and let you choose. A yearly check before cold weather takes 60 to 90 minutes and covers pressure, the expansion tank, safety controls, burner, venting, a leak check and bleeding.',
+        body: 'The year on the boiler label tells us more than the year your house went up. A boiler with a sound vessel is worth repairing: pumps, valves, igniters and expansion tanks all wear and get replaced. Once the vessel or heat exchanger leaks, or you’ve had a repair each of the past few winters, we price a new boiler as well and let you choose. Keeping a sound boiler on the repairable side is what the yearly check before cold weather is for, and it takes 60 to 90 minutes and covers pressure, the expansion tank, safety controls, burner, venting, a leak check and bleeding.',
       },
     ],
     whyTitle: 'Why Alexandria Homeowners Call Us',
     whyParagraph:
-      'Nearly every Alexandria home is owner-occupied, so we explain the fault to the person paying for it. The technician is licensed and insured, has passed background and drug checks, and quotes a flat price first.',
+      'Nearly every home in Alexandria is owner-occupied, so we explain the fault to the person paying for it. The technician is licensed and insured, has passed background and drug checks, and quotes a flat price first.',
     sharedFaqs: [
       {
         q: 'What will my Alexandria boiler repair cost?',
@@ -46,7 +46,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace an older boiler in Alexandria?',
-        a: 'Repair, when the vessel is intact and the fault is a part. Replace, when the vessel or heat exchanger has started to leak or the boiler fails every heating season. We give you both numbers so the decision is yours, and financing is there if you need it.',
+        a: 'Repair it when the vessel is intact and the fault is a part. Replace it when the vessel or heat exchanger has started to leak or the boiler fails every heating season. We give you both numbers so the decision is yours, and financing is there if you need it.',
       },
       {
         q: 'Why is one radiator cold in my Alexandria home?',

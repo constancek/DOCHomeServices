@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'Millville is a village of older houses, more than half of them standing before 1960, according to Census figures. None were built for central air, so ductless heads here usually went into a hot upstairs bedroom, a glassed-in porch or a basement finished later. Half the homes heat with electricity, and some owners run the head through winter as well. The copper and the drain line usually drop down the siding to a condenser on the ground nearby. We trace the fault and quote it before starting.',
   emergencyParagraph:
-    'With an 86F July normal high from the National Weather Service, an upstairs room in an older house in Millville can turn stifling when its head dies. Grandparents, a newborn or someone with asthma or COPD shouldn’t sleep there. Cut the breaker if the head pours water or smells of scorch. Most calls, weekends too, get a same-day visit.',
+    'With an 86F July normal high from the National Weather Service, an upstairs room in an older house in Millville can turn stifling when its head dies, too hot for grandparents, a newborn or someone with asthma or COPD to sleep in. If the head pours water or smells of scorch, cut the breaker. Most calls, weekends too, get a same-day visit.',
   commonIntro:
     'Ductless repairs in Millville are mostly in houses from the 1950s and earlier, where the system was added years later. These come up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'On older houses in Millville, the fix is sometimes in your own hands. Swap the remote’s batteries and look for the snowflake, sun or droplet symbol on its screen, since the fan symbol blows air. Find the breaker marked for the system, then the pull-out switch in the gray box by the condenser. Rake clippings, leaves or drifted snow off the outdoor unit. Lift the head’s front cover, slide out the mesh screens and rinse them, then let them air-dry. Still getting room-temperature air, drips, frost on the copper or a flashing code means it’s our job. We find the cause, quote it and run the system with you.',
+        body: 'On older houses in Millville, the fix is sometimes in your own hands. Swap the remote’s batteries and look for the snowflake, sun or droplet symbol on its screen, since the fan symbol only blows air. Find the breaker marked for the system, then the pull-out switch in the gray box by the condenser. Rake clippings, leaves or drifted snow off the outdoor unit. Lift the head’s front cover, slide out the mesh screens and rinse them, then let them air-dry. If you are still getting room-temperature air, drips, frost on the copper or a flashing code after all that, it’s our job. We find the cause, quote it and run the system with you.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Millville',
@@ -38,7 +38,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Millville has many older houses cooled room by room, and we repair those ductless systems. Expect a licensed, insured technician, a flat price you approve first, and our promise that we make it right, or you don’t pay.',
+      'Millville has many older houses cooled room by room, and keeping those ductless systems running is the work we do. Each repair comes with a licensed, insured technician, a flat price you approve first, and our promise that we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for mini-split repair in Millville?',
@@ -50,7 +50,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'My mini-split is dripping or blowing warm air. What causes that?',
-        a: 'Inside drips nearly always trace to the condensate line, either clogged or pitched wrong, or to filthy filters that let the coil frost and then shed water. Room-temperature air usually starts at the remote’s mode or those same filters. When neither explains it, lost refrigerant or a failed component does. Frost on the lines means switch off.',
+        a: 'Inside drips nearly always trace to the condensate line, either clogged or pitched wrong, or to filthy filters that let the coil frost and then shed water as it thaws. Room-temperature air usually starts at the remote’s mode setting or those same dirty filters. When neither explains it, lost refrigerant or a failed component is the likely cause, and if you see frost on the lines, switch the unit off.',
       },
     ],
   },

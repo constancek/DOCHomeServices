@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Just downstream of Covington on the Ohio, Ludlow is a river town of old houses. Census figures give a median build year of 1938, and about six in ten homes were up by 1939, Victorian ones among them. Many are attached and share a wall with the next family, while close to a quarter of households rent. Whatever broke, we stem the water first and settle a flat price with you before touching the repair.',
+    'Just downstream of Covington on the Ohio, Ludlow is a river town of old houses. Census figures give a median build year of 1938, and about six in ten homes were up by 1939, Victorian ones among them. Many are attached and share a wall with the next family, and close to a quarter of households rent, so a burst line in one home can quickly become the neighbor’s or the landlord’s problem too. Whatever broke, we stem the water first and settle a flat price with you before touching the repair.',
   emergencyParagraph:
     'Raw sewage on a floor toddlers crawl across, or a cracked line raining onto a finished room, worsens as it runs, and through a shared wall it becomes the neighbor’s mess. Brittle supply pipe hugging an outside wall can burst once the thermometer slips below freezing. Most streets in Ludlow see a plumber the day you phone, weekends too.',
   commonIntro:

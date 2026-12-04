@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Heat pumps are a smaller part of the picture in California. Census figures show 76.9% of homes on gas, 12.9% on electricity and 9.3% on propane, and the electric figure also includes furnaces and baseboard. Where we do find a heat pump, it’s usually backed by a gas or propane furnace in a mid-century single-family house. Low ground near the Little Miami and the Ohio means flood water can reach basement equipment. We find the fault and price the fix before any work.',
+    'Heat pumps are a smaller part of the picture in California. Census figures show 76.9% of homes on gas, 12.9% on electricity and 9.3% on propane, and the electric figure also includes furnaces and baseboard. Where we do find a heat pump, it’s usually backed by a gas or propane furnace in a mid-century single-family house. Location matters here as well, because low ground near the Little Miami and the Ohio means flood water can reach basement equipment. Whatever the setup, we find the fault and price the fix before any work.',
   emergencyParagraph:
     'January nights at the Cincinnati airport average lows near 23F, per NOAA normals. When a California house loses heat in that cold, babies, older relatives and anyone sick feel it first. We repair heat pumps and their furnace backups, with most calls handled the same day and weekend visits available.',
   commonIntro:
@@ -29,11 +29,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try the simple things before calling. Make sure the thermostat says heat. Fit a clean filter. Check the breaker for the outdoor unit and the one for the indoor furnace or air handler. Clear leaves, snow and ice away from the outdoor unit’s sides. When it defrosts you’ll see steam and some frost, and the fan may stop for a few minutes; leave it be. If the heat comes back, you don’t need us. Call when the ice never clears, the unit won’t switch out of cooling, or there’s a grinding noise outside. If you smell gas or propane, leave the house and call from outside.',
+        body: 'Try the simple things before calling. Make sure the thermostat says heat, fit a clean filter and check both breakers, the one for the outdoor unit and the one for the indoor furnace or air handler. Outside, clear leaves, snow and ice away from the unit’s sides so it can pull air. During defrost you’ll see steam and some frost, and the fan may stop for a few minutes; that is normal, so leave it be. If the heat comes back, you don’t need us. Call when the ice never clears, the unit won’t switch out of cooling, or there’s a grinding noise outside. If you smell gas or propane, leave the house and call from outside.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in California?',
-        body: 'Weigh it on the heat pump itself, not on when the house was built. California’s houses are mostly mid-century, but the heat pump outside may be far newer, and a bad fan motor or defrost control on it is worth fixing. A refrigerant leak or a failed compressor on an older unit is when we price replacement next to repair. Flood exposure matters too; equipment that sat in water may not be worth saving. Since the furnace covers for a weak heat pump, a gas or propane bill climbing in an ordinary month is often the first clue.',
+        body: 'Weigh it on the heat pump itself, not on when the house was built. California’s houses are mostly mid-century, but the heat pump outside may be far newer, and a bad fan motor or defrost control on it is worth fixing. A refrigerant leak or a failed compressor on an older unit is when we price replacement next to repair. Flood exposure can tip that call too, since equipment that sat in water may not be worth saving. Because the furnace covers for a weak heat pump, a gas or propane bill climbing in an ordinary month is often the first clue that it’s failing.',
       },
     ],
     whyTitle: 'Why California Homeowners Call Us',
@@ -46,11 +46,11 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my California heat pump?',
-        a: 'Look at the unit, not the house. A young heat pump with one bad part is usually a repair. If it’s older and the compressor has failed, the refrigerant keeps leaking or it’s been under water, we quote replacement too and you pick. Financing is available.',
+        a: 'Look at the unit, not the house. A young heat pump with one bad part is usually a repair. If it’s older and the compressor has failed, the refrigerant keeps leaking or it’s been under water, we quote replacement too and you pick between the two prices, with financing available either way.',
       },
       {
         q: 'Why does my California heat pump blow cool air in winter?',
-        a: 'Compared with a gas or propane furnace, heat pump air feels mild, which is normal. Cold air is not. If the outdoor unit is frozen over or not running, or the furnace backup never kicks in, something has failed and we should look at it.',
+        a: 'Some coolness is normal, because heat pump air feels mild compared with a gas or propane furnace. Cold air is not. If the outdoor unit is frozen over or not running, or the furnace backup never kicks in, something has failed and we should look at it.',
       },
     ],
   },

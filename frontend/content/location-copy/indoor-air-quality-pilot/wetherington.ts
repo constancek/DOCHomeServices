@@ -31,7 +31,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a family in Wetherington with someone who sneezes or wheezes indoors, a shedding retriever or a tight house that never airs out, filtration or ventilation tends to make a real difference to breathing. Spend nothing yet if the filter slot holds a gray mat of dust; replace that and give the house a week. A bedroom that feels close can usually be fixed with a portable purifier. Mold from a dripping pipe means calling a plumber before us. Smelling gas or hearing a carbon monoxide alarm calls for the emergency steps, not an appointment. Run the range hood and the bath fan after showers.',
+        body: 'For a family in Wetherington with someone who sneezes or wheezes indoors, a shedding retriever or a tight house that never airs out, filtration or ventilation tends to make a real difference to breathing. Before spending anything, look at the filter slot: if it holds a gray mat of dust, spend nothing yet, replace it and give the house a week. A single bedroom that feels close can usually be fixed with a portable purifier. Mold from a dripping pipe starts with the leak, so that means calling a plumber before us. Smelling gas or hearing a carbon monoxide alarm calls for the emergency steps, not an appointment. Day to day, run the range hood while cooking and the bath fan after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Wetherington',

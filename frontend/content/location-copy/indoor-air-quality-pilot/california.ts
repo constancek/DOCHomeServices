@@ -35,7 +35,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in California',
-        body: 'Summer by the river is heavy and damp, winter with the furnace running is dry, and houses in California get both ends of the Ohio Valley year. A dehumidifier fitted to the system dries the lower level and the rooms above it, while a humidifier on the same system adds moisture back in the cold months. A whole-house air cleaner at the return takes mold spores and odors out of every ducted room.',
+        body: 'Summer by the river is heavy and damp, winter with the furnace running is dry, and houses in California get both ends of the Ohio Valley year. Equipment fitted to the system handles each season: a dehumidifier dries the lower level and the rooms above it, while a humidifier on the same system adds moisture back in the cold months. Year round, a whole-house air cleaner at the return takes mold spores and odors out of every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Indoor Air Quality',

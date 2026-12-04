@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'South Cumminsville, around Dreman Avenue and Elmore Street, is mostly detached houses with owners living in them. Census figures for the area show close to half built in 1939 or earlier, alongside a newer cluster from 2010 on. The old houses had cooling bolted on long after the fact, ducts squeezed through closets and attics and a condenser in a small yard. The new ones were built with it. Either way, the price is set before we begin, and we’ll tell you when a system needs nothing.',
+    'South Cumminsville, around Dreman Avenue and Elmore Street, is mostly detached houses with owners living in them. Census figures for the area show close to half built in 1939 or earlier, alongside a newer cluster from 2010 on. The old houses had cooling bolted on long after the fact, with ducts squeezed through closets and attics and a condenser in a small yard, while the new ones were built with it. Either way, the price is set before we begin, and we’ll tell you when a system needs nothing.',
   commonIntro:
     'Owners in South Cumminsville tend to call for a spring visit once they notice something like this.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for a system with no history, a house you’ve just bought, a stain under an attic air handler, an overflowing drain, a new buzz from the yard, or bedrooms that never catch up. Don’t bother if we tuned the AC within the past year and it still behaves. When the system has stopped cooling, or ice has formed, that is AC Repair work. If we’ve already told you it is finished, the money goes further toward AC Installation & Replacement. We leave window units alone. Between visits, keep a clean filter in and rake the leaves away from the condenser. Plan on yearly service.',
+        body: 'Book one for a system with no history, a house you’ve just bought, a stain under an attic air handler, an overflowing drain, a new buzz from the yard, or bedrooms that never catch up. Don’t bother if we tuned the AC within the past year and it still behaves. A tune-up is also the wrong visit once the system has stopped cooling or ice has formed, because that is AC Repair work, and if we’ve already told you it is finished, the money goes further toward AC Installation & Replacement. We leave window units alone. Between yearly visits, keep a clean filter in and rake the leaves away from the condenser.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in South Cumminsville',

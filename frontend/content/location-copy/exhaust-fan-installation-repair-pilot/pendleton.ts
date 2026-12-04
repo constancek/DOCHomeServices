@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'In Pendleton, most bathroom fan trouble comes from age. Census figures put 558 of the 694 homes at 1939 or earlier, and most of the rest went up after 2010. The older rowhouses and multi-unit buildings often had bathrooms fitted in later, with a fan that ends in a wall or an attic space. The newer units have fans that may be too small for the room. Most households rent. Before any plaster comes down, our electrician checks the airflow and sets the price.',
+    'In Pendleton, most bathroom fan trouble comes from age. Census figures put 558 of the 694 homes at 1939 or earlier, and most of the rest went up after 2010. The older rowhouses and multi-unit buildings often had bathrooms fitted in later, with a fan that ends in a wall or an attic space, while the newer units have fans that may be too small for the room. Most households rent, so the owner usually books the work, and before any plaster comes down, our electrician checks the airflow and sets the price.',
   commonIntro:
     'In the rowhouses and older flats between Liberty and Sycamore, these signs bring most of our calls:',
   localFaqs: [
@@ -31,20 +31,20 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Pendleton',
-        body: 'Venting into a wall cavity or the space above a ceiling just moves the steam somewhere hidden. It soaks into insulation, old wood framing and plaster, and mold grows there. In Pendleton, a top-floor bathroom can often vent through the roof. Lower bathrooms in rowhouses with shared side walls usually need a duct run between joists to the front or rear wall. We take the shortest sealed route to an exterior cap with a damper, and in a condo the association may need to approve a new vent first.',
+        body: 'Venting into a wall cavity or the space above a ceiling just moves the steam somewhere hidden. It soaks into insulation, old wood framing and plaster, and mold grows there. The fix is a route to outside air. In Pendleton, that route depends on the floor, since a top-floor bathroom can often vent through the roof, while lower bathrooms in rowhouses with shared side walls usually need a duct run between joists to the front or rear wall. We take the shortest sealed route to an exterior cap with a damper, and in a condo the association may need to approve a new vent first.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Pendleton',
-        body: 'Cooking steam, heat and grease rise and settle on cabinets, and in the compact kitchens of older flats in Pendleton, there’s little room for it to disperse. We repair kitchen exhaust fans that have slowed down, replace the ones beyond repair and duct them to the outside. Moving that air out makes cooking more comfortable and leaves cleaner surfaces behind.',
+        body: 'Cooking steam, heat and grease rise and settle on cabinets, and in the compact kitchens of older flats in Pendleton, there’s little room for them to disperse. We repair kitchen exhaust fans that have slowed down, replace the ones beyond repair and duct them to the outside, so that air truly leaves the building. Moving it out makes cooking more comfortable and leaves cleaner surfaces behind.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before advising, a licensed electrician clocks the fan’s draw and finds where its duct ends. Keeping your fan comes first if a repair will do. Otherwise, a new one goes in wired and vented to code at an agreed price.',
+      'Before advising, a licensed electrician clocks the fan’s draw and finds where its duct ends, because those two checks show whether the fan is worth saving. Keeping your fan comes first if a repair will do. Otherwise, a new one goes in wired and vented to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'How do you set the price for exhaust fan work in Pendleton?',
-        a: 'The price is a flat figure, given after we’ve traced the airflow. Old plaster can make the wiring harder to reach, and the duct route, the fan you choose and any exterior vent repair also count. You approve it before we start, and qualifying homeowners can finance.',
+        a: 'The price is a flat figure, given after we’ve traced the airflow, and several things go into it: old plaster that makes the wiring harder to reach, the duct route, the fan you choose and any exterior vent repair. You approve it before we start, and qualifying homeowners can finance.',
       },
       {
         q: 'How long does a bathroom fan replacement take in Pendleton?',

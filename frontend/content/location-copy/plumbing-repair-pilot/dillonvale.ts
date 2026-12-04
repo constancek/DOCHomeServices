@@ -4,7 +4,7 @@ export const dillonvale: LocationServiceCopy = {
   localParagraph:
     'In Dillonvale, the plumbing ages in step, because the neighborhood started as a 1940s subdivision built by Dillon Builders and Census figures put the median house at 1956. Bathroom after bathroom shares the same layout and the same troubles, with tub valves that drip, toilet tanks full of brittle parts and faucets whose stems are hard to match. Nine in ten homes are detached houses, and roughly one in seven is rented. We find the worn piece and quote a flat price for your go-ahead.',
   emergencyParagraph:
-    'A popped supply line or a toilet brimming over sends water through the floor into whatever room sits underneath, and every hour the damage spreads. Shut the main valve. Older family members can slip on the wet floor. Pipes inside exterior walls can freeze on nights below freezing. Same-day work is the rule on most calls, weekends included.',
+    'A popped supply line or a toilet brimming over sends water through the floor into whatever room sits underneath, and every hour the damage spreads, so shut the main valve first. Mind the wet floor as well, since older family members can slip on it. In winter, pipes inside exterior walls can freeze on nights below freezing. Same-day work is the rule on most calls, weekends included.',
   commonIntro:
     'Most houses here went up within a few years of each other, so these signs show up in Dillonvale in much the same order.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Dillonvale',
-        body: 'Leaks in these houses like to hide behind the tub wall or under the bathroom floor, where they stay out of sight until a stain blooms on the ceiling below or the floor near the toilet goes spongy. Unchecked, that can waste tens of thousands of gallons of water. Rather than open a whole wall, we use leak detection to pinpoint the spot in the wall, floor or ceiling, cut one small opening and replace the failed seal, valve or joint. A water test follows, and catching it early stops rot and mold.',
+        body: 'Leaks in these houses like to hide behind the tub wall or under the bathroom floor, where they stay out of sight until a stain blooms on the ceiling below or the floor near the toilet goes spongy. Unchecked, that can waste tens of thousands of gallons of water. Rather than open a whole wall, we use leak detection to pinpoint the spot in the wall, floor or ceiling, cut one small opening and replace the failed seal, valve or joint. A water test follows to prove the repair holds, and catching the leak at this stage stops rot and mold before they settle into the framing.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Dillonvale',
-        body: 'When a single faucet slows down, check its aerator screen for grit before anything else. When every faucet in a 1950s house slows at once, the supply line has likely narrowed, and that needs its own repair. A sink that won’t stay clear has an aging trap or a deeper clog. Pinning that down means the fix holds. We can also balance uneven pressure and book periodic checkups.',
+        body: 'When a single faucet slows down, check its aerator screen for grit before anything else. When every faucet in a 1950s house slows at once, the trouble is bigger: the supply line has likely narrowed, and that needs its own repair. A sink that won’t stay clear works the same way, pointing to an aging trap or a deeper clog, and pinning down which one means the fix holds. While we’re there, we can also balance uneven pressure and book periodic checkups.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Plumbing Repair',

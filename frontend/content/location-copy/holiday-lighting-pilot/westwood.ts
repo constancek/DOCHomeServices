@@ -31,16 +31,16 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Westwood',
-        body: 'Ladders against cold gutters and boots on frosted shingles are where the risk lives, so our crew keeps that work. We start by walking the property and pricing the design with you, and install day follows, a single day at most homes. Every hook and clip suits the surface it grips, so January gusts can’t strip a run loose. The National Weather Service puts the normal first freeze around October 25, and an iced roof is off limits, so grab a date before November fills up. Because NOAA’s normal January low sits near 23°F, our connectors are cold-rated.',
+        body: 'Ladders against cold gutters and boots on frosted shingles are where the risk lives, so our crew keeps that work. We start by walking the property and pricing the design with you, and install day follows, a single day at most homes. Every hook and clip suits the surface it grips, so January gusts can’t strip a run loose, and because NOAA’s normal January low sits near 23°F, our connectors are cold-rated. The same cold limits when we can go up, since the National Weather Service puts the normal first freeze around October 25 and an iced roof is off limits, so grab a date before November fills up.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Westwood',
-        body: 'Splitting the display between circuits keeps the porch receptacle from cutting out mid-evening. Every outdoor run is GFCI-protected, and each joint gets a weather-rated connector. If a plug runs warm or a socket has cracked, unplug that strand and give us a call. A missing or worn exterior receptacle can be swapped at the same visit, with the price set first. The takedown is booked with the install.',
+        body: 'Splitting the display between circuits keeps the porch receptacle from cutting out mid-evening, and every outdoor run is GFCI-protected, with a weather-rated connector at each joint. If a plug runs warm or a socket has cracked during the season, unplug that strand and give us a call. A missing or worn exterior receptacle can be swapped at the same visit as the install, with the price set first. When the season ends, the takedown is already on the calendar, because we book it with the install.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Holiday Lighting',
     whyParagraph:
-      'Long mid-century eaves or an old front porch, the plan fits the house. Licensed, insured crews fasten commercial-grade sets securely and balance the circuits. The flat price comes first, and the takedown date comes with it.',
+      'Whether the house has long mid-century eaves or an old front porch, the plan fits it. Our licensed, insured crews fasten commercial-grade sets securely and balance the circuits, and the flat price comes first, with the takedown date set alongside it.',
     sharedFaqs: [
       {
         q: 'How is holiday lighting priced for a house in Westwood?',

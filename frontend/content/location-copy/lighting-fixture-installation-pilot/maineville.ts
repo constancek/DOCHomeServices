@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Families from Maine settled this corner of Hamilton Township, yet almost everything standing in the village today is young. The middle house in Maineville was finished in 2004, and more than half went up after 2000. So the call is rarely about bad wiring. It is about the bare-bones lights the builder left, a single foyer lantern two stories up, one box over an island that needs three pendants. Those ceilings are grounded, but the boxes were cheap. We confirm what they’ll carry, then price it.',
+    'Families from Maine settled this corner of Hamilton Township, yet almost everything standing in the village today is young. The middle house in Maineville was finished in 2004, and more than half went up after 2000. So the call is rarely about bad wiring. It is about the bare-bones lights the builder left, a single foyer lantern two stories up, one box over an island that needs three pendants. Those ceilings are grounded, but the boxes were cheap, so we confirm what they’ll carry before we price the job.',
   commonIntro:
     'Off State Route 48 and in the subdivisions around it, these four lighting upgrades top the list for owners in Maineville.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const maineville: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Maineville, may I replace a light fixture?',
-      a: 'Clear it with your landlord, who books us. ORC 5321.04(A)(4) puts Ohio landlords in charge of keeping supplied electrical fixtures in good and safe working order. We install lights and steer clear of lease questions. Changing your own bulbs never needs approval.',
+      a: 'Clear it with your landlord, who books us. ORC 5321.04(A)(4) puts Ohio landlords in charge of keeping supplied electrical fixtures in good and safe working order, so a fixture swap is their decision. We install lights and steer clear of lease questions, and changing your own bulbs never needs approval.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Maineville',
-        body: 'A house from 2004 isn’t old, but its contractor-pack fixtures can make it feel dated, and replacing them goes fast. If one stops working, check the bulb, the switch and the panel, and make sure any dimmer is LED-compatible. When we lower a fixture in Maineville, we still look over the box, the screws holding it, the wire nuts and the ground connection, because that’s where trouble hides. Anything off gets fixed to code. Then the new light is mounted, connected and checked with its switch before the ladder comes down.',
+        body: 'A house from 2004 isn’t old, but its contractor-pack fixtures can make it feel dated, and replacing them goes fast. Even so, when we lower a fixture in Maineville, we look over the box, the screws holding it, the wire nuts and the ground connection, because that’s where trouble hides, and anything off gets fixed to code. Then the new light is mounted, connected and checked with its switch before the ladder comes down. If an existing fixture simply stops working, check the bulb, the switch and the panel first, and make sure any dimmer is LED-compatible.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Maineville',
@@ -39,7 +39,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Maineville',
-        body: 'LED bulbs come standard in most fixtures and deliver crisp, even light on modest electricity, run cool and rarely need replacing, which suits a lantern hung two stories up. Open kitchens look best with overhead light plus pendants along the island. Breakfast nooks want a fixture over the table, and family rooms benefit from layered light, a ceiling fixture plus sconces.',
+        body: 'LED bulbs come standard in most fixtures and deliver crisp, even light on modest electricity, run cool and rarely need replacing, which suits a lantern hung two stories up. Each room below calls for its own layout. Open kitchens look best with overhead light plus pendants along the island, breakfast nooks want a fixture over the table, and family rooms benefit from layered light, a ceiling fixture plus sconces.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Light Fixtures',

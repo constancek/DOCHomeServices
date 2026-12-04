@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Lower Price Hill',
-        body: 'For a building owner in Lower Price Hill, a charger is a feature that sets a unit apart. Level 2 pushes energy into a battery much faster than a wall plug, so tenants gain more range per session and spend less time waiting. The car fills overnight and leaves ready, with no trek to a public station. Home charging tends to cost less than public plugs, and many utilities lower the rate off-peak. Getting breaker size, conductors and grounding right in an old building keeps the circuit from cooking, and future buyers are starting to look for chargers.',
+        body: 'For a building owner in Lower Price Hill, a charger is a feature that sets a unit apart. Level 2 pushes energy into a battery much faster than a wall plug, so tenants gain more range per session and spend less time waiting, and the car fills overnight and leaves ready, with no trek to a public station. Cost works in their favor too, since home charging tends to cost less than public plugs, and many utilities lower the rate off-peak. On the owner’s side, getting breaker size, conductors and grounding right in an old building keeps the circuit from cooking, and the work carries forward, because future buyers are starting to look for chargers.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Lower Price Hill',
@@ -35,12 +35,12 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Lower Price Hill',
-        body: 'An old building can still have room, so the load calculation decides, not the year. With capacity to spare, the charger gets its own breaker sized for the unit. Without it, the owner compares a load-management quote with a service upgrade quote and chooses. Inside Cincinnati, Inspection Bureau, Inc. reviews and inspects electrical work, and we file and meet the inspector.',
+        body: 'An old building can still have room, so the load calculation decides, not the year. With capacity to spare, the charger gets its own breaker sized for the unit. Without it, the owner compares a load-management quote with a service upgrade quote and chooses. Whichever route the owner picks, the work needs sign-off: inside Cincinnati, Inspection Bureau, Inc. reviews and inspects electrical work, and we file and meet the inspector.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for EV Charger Installation',
     whyParagraph:
-      'Owners hear it straight from licensed electricians who have opened the panel and tallied the building’s load first. If an upgrade or load control is needed, you’ll know why, and the code-compliant work comes in at the approved figure.',
+      'Owners hear it straight from licensed electricians who have opened the panel and tallied the building’s load before saying anything. If an upgrade or load control is needed, you’ll know the reason for it, and the code-compliant work then comes in at the figure you approved.',
     sharedFaqs: [
       {
         q: 'What does a charger installation cost in Lower Price Hill?',
@@ -52,7 +52,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Can a landlord wire a charger in Lower Price Hill without an electrician?',
-        a: 'Not safely. Breaker and wire have to suit the charger, the load numbers have to clear, and the job needs a permit and an inspection. A licensed electrician covers each step, and an undersized wire buried in an old wall can overheat where nobody sees it.',
+        a: 'Not safely. Breaker and wire have to suit the charger, the load numbers have to clear, and the job needs a permit and an inspection. A licensed electrician covers each of those steps, and skipping them is where the danger hides, because an undersized wire buried in an old wall can overheat where nobody sees it.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Kenwood',
-        body: 'Outdoor-rated lamps by the garage door and along the walk make an evening arrival easier, and sensor models switch on as you turn in. Many older garages here share one circuit with bedrooms or the kitchen, so if it’s overloaded, we run a dedicated one and price it beforehand. Tool receptacles done in the same trip save another visit and permit. We file permits where needed, and IBI inspects electrical work in the township.',
+        body: 'Outdoor-rated lamps by the garage door and along the walk make an evening arrival easier, and sensor models switch on as you turn in. Inside, many older garages here share one circuit with bedrooms or the kitchen, so if new lighting would overload it, we run a dedicated one and price it beforehand. Adding tool receptacles in the same trip saves another visit and another permit. We file permits where needed, and IBI inspects electrical work in the township.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Which lights should I choose for my garage in Kenwood?',
-        a: 'LED shop fixtures suit most garages here, and where there’s no heat they ought to be cold-rated. A colour near 4000K reads crisp without the bluish tint higher numbers bring, which works for parking the car and for projects alike.',
+        a: 'LED shop fixtures suit most garages here, and where the garage has no heat they ought to be cold-rated so they keep working through winter. For the light itself, a color near 4000K reads crisp without the bluish tint higher numbers bring, which works for parking the car and for projects alike.',
       },
     ],
   },

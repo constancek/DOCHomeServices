@@ -31,7 +31,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Arlington Heights',
-        body: 'Pre-war lots reward putting light only where it works. Steps and walk come first, for footing. Then a soft accent on the tree or the front gable lets the house show after dark without spilling into the neighbor’s side yard. Every beam is shielded and aimed low, away from windows. Lit entries and side passages also make the place feel more secure. Planning happens standing in the yard with you and the figure gets fixed on the spot, and afterward we bury the cable and check each lamp once it’s dark.',
+        body: 'Pre-war lots reward putting light only where it works. Steps and walk come first, for footing, and then a soft accent on the tree or the front gable lets the house show after dark without spilling into the neighbor’s side yard. To keep it that way, every beam is shielded and aimed low, away from windows. Lit entries and side passages also make the place feel more secure. Planning happens standing in the yard with you and the figure gets fixed on the spot, and afterward we bury the cable and check each lamp once it’s dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Arlington Heights',

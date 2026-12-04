@@ -10,7 +10,7 @@ export const northbrook: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'In Northbrook, our heat pump won’t start after a lightning storm, so what happened?',
-      a: 'A strike close to the line often takes out the inverter or the control board, and the outdoor unit can look spotless while refusing to run. We test the panel and the incoming service before blaming the unit, because a damaged breaker can fake the same symptom. A whole-home surge protector guards against the next one.',
+      a: 'A strike close to the line often takes out the inverter or the control board, and the outdoor unit can look spotless while refusing to run. We test the panel and the incoming service before blaming the unit, because a damaged breaker can fake the same symptom. Once the repair is made, a whole-home surge protector guards against the next strike.',
     },
     {
       q: 'I live in an apartment complex in Northbrook that lost power, so who books the repair?',
@@ -29,11 +29,11 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Northbrook',
-        body: 'Through your silent living room window in Northbrook, the neighbour’s air conditioner is humming again, a sure sign the storm damaged property of yours. Duke Energy keeps the poles, the drop wire and the meter, sorts those out and pulls away. Weatherhead, mast, strapping, meter box and panel are homeowner property, and people never believe the box is on their list. Linemen won’t energise a ripped box or a mast bent double. We photograph every inch, carry out the repair, file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Colerain Township, then arrange for the reconnect.',
+        body: 'Through your silent living room window in Northbrook, the neighbor’s air conditioner is humming again, a sure sign the storm damaged property of yours. Duke Energy keeps the poles, the drop wire and the meter, sorts those out and pulls away. The weatherhead, mast, strapping, meter box and panel are homeowner property, and people never believe the box is on their list. It matters because linemen won’t energize a ripped box or a mast bent double. We photograph every inch, carry out the repair, file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Colerain Township, then arrange for the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Northbrook',
-        body: 'In Northbrook, a cable stretched over a lawn, a driveway or an apartment parking lot deserves to be treated as energised, however lifeless it seems. Stay a long way off, herd the kids and the pets inside, and let limbs tangled in it stay put. Get 911 and the utility on the line before any electrician. A portable generator stays outdoors, nowhere near windows or doors, feeding appliances through cords. Backfeeding an outlet or the panel without a transfer switch can kill a lineworker. When a main breaker trips once more after one reset, quit. Get us looking at the meter or mast before you rake.',
+        body: 'In Northbrook, a cable stretched over a lawn, a driveway or an apartment parking lot deserves to be treated as energized, however lifeless it seems. Stay a long way off, herd the kids and the pets inside, and leave any limbs tangled in it where they are. Get 911 and the utility on the line before any electrician. If you run a portable generator, it stays outdoors, nowhere near windows or doors, feeding appliances through cords, because backfeeding an outlet or the panel without a transfer switch can kill a lineworker. When a main breaker trips once more after one reset, stop resetting it. Get us looking at the meter or mast before you rake up the storm debris.',
       },
       {
         title: 'Surge Damage After a Storm in Northbrook',
@@ -42,15 +42,15 @@ export const northbrook: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Northbrook Call Us After a Storm',
     whyParagraph:
-      'In Northbrook, a house the storm has blacked out jumps to the top of our emergency work. Licensed electricians take adjuster-ready photos, rebuild the mast, meter base or entrance cable, meet the inspector and confirm the price beforehand.',
+      'In Northbrook, a house the storm has blacked out jumps to the top of our emergency work. Licensed electricians confirm the price beforehand, take adjuster-ready photos for your claim, rebuild the mast, meter base or entrance cable, and then meet the inspector.',
     sharedFaqs: [
       {
         q: 'Why is my house in Northbrook still without power when the street is lit?',
-        a: 'Crews restore the utility’s side, and their work ends where your meter begins. A box wrenched away or a mast bowed over is customer gear they decline to energise, which leaves the house dark until a licensed electrician rebuilds it and an inspector clears it.',
+        a: 'Crews restore the utility’s side, and their work ends where your meter begins. A box wrenched away or a mast bowed over is customer gear they decline to energize, which leaves the house dark until a licensed electrician rebuilds it and an inspector clears it.',
       },
       {
         q: 'What does an insurer need from me after storm damage in Northbrook?',
-        a: 'Adjusters typically ask for dated pictures taken before cleanup and a bill itemised by component. Storm damage beyond the meter on your side is a homeowner policy claim, and the utility doesn’t enter into it. We photograph as soon as we pull up and spell out each line. Qualifying homeowners can finance the work.',
+        a: 'Adjusters typically ask for dated pictures taken before cleanup and a bill itemized by component. Storm damage beyond the meter on your side is a homeowner policy claim, and the utility doesn’t enter into it. To cover both requests, we photograph as soon as we pull up and spell out each line on the bill. Qualifying homeowners can finance the work.',
       },
       {
         q: 'How soon can an electrician get to Northbrook after a storm?',

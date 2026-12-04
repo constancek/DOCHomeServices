@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'In Walton, outdoor lighting follows the line between old town and new. Census figures put a smaller group of homes before 1960, mostly around Main Street, and more than half after 2000 in the subdivisions. Old houses here usually have a porch lamp on aging wiring and steps up from the sidewalk. Newer ones got builder lanterns by the doors and garage and a deep yard of mulch beds that nobody lit. We pace the lot with you, meter the circuit and settle a price before any digging.',
+    'In Walton, outdoor lighting follows the line between old town and new. Census figures put a smaller group of homes before 1960, mostly around Main Street, and more than half after 2000 in the subdivisions. The old houses usually have a porch lamp on aging wiring and steps up from the sidewalk, while the newer ones got builder lanterns by the doors and garage and a deep yard of mulch beds that nobody lit. Since the two need different work, we pace the lot with you, meter the circuit and settle a price before any digging.',
   commonIntro:
     'Walton is part old town, part new subdivision, and each half sends us its own kind of lighting call.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Walton',
-        body: 'Lanterns fastened to houses in Walton run on line voltage and light the porch, the entry, the garage front and any motion-sensing flood guarding a side door or the back of the lot. The yard side runs off a 12-volt transformer to path lights, uplights at tree trunks and well lights sunk into mulch, which suits the wider subdivision lots. Each fixture outdoors needs a wet-location rating, since an indoor one rusts or shorts within a season or two. Every lamp we fit is LED. When a lantern goes out, try a new bulb, the switch, the breaker and any GFCI first.',
+        body: 'Lanterns fastened to houses in Walton run on line voltage and light the porch, the entry, the garage front and any motion-sensing flood guarding a side door or the back of the lot. The yard side runs off a 12-volt transformer to path lights, uplights at tree trunks and well lights sunk into mulch, which suits the wider subdivision lots. Each fixture outdoors needs a wet-location rating, since an indoor one rusts or shorts within a season or two, and every lamp we fit is LED. When a lantern does go out, try a new bulb, the switch, the breaker and any GFCI first, because the fault is often one of those rather than the fixture.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Walton',
@@ -35,7 +35,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Walton',
-        body: 'Boone County winters bring about 100 nights a year at or below freezing in NOAA normals, plus rain and snow, so our cable is outdoor-rated, every splice is sealed and every circuit gets GFCI protection. Transformer and load are matched so the lanterns all glow alike. Old porch wiring is opened up before we tie in, and new circuits, buried cable and indoor switches are priced first. Any permit the job needs, we handle.',
+        body: 'Winters in Boone County bring about 100 nights a year at or below freezing in NOAA normals, plus rain and snow, so our cable is outdoor-rated, every splice is sealed and every circuit gets GFCI protection. Transformer and load are matched so the lanterns all glow alike from the first to the last. Where we tie into old porch wiring, we open it up first, and new circuits, buried cable and indoor switches are priced before work starts. Any permit the job needs, we handle.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Outdoor Lighting',

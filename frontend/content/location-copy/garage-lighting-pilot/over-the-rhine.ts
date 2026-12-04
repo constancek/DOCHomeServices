@@ -27,7 +27,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Over-the-Rhine',
-        body: 'In Over-the-Rhine, owners choose LED garage lights mostly to cut down on maintenance calls, since the fixtures run far longer than old bulbs, sip electricity and stay cool. A single townhouse garage takes ceiling-mounted or panel fixtures, and shared parking takes utility or shop-style units sized to the room. Unheated garages here follow the weather, and NOAA gives a January normal low near 23°F at CVG, so we stick to fixtures rated to fire up in that cold. The sequence never changes, with use first, then layout and wiring, placement, installation and a full test.',
+        body: 'In Over-the-Rhine, owners choose LED garage lights mostly to cut down on maintenance calls, since the fixtures run far longer than old bulbs, sip electricity and stay cool. A single townhouse garage takes ceiling-mounted or panel fixtures, and shared parking takes utility or shop-style units sized to the room. Unheated garages here follow the weather, and NOAA gives a January normal low near 23°F at CVG, so we stick to fixtures rated to fire up in that cold. Whatever the garage, the job runs in the same order: we settle how the space is used, then plan the layout and wiring, set placement, install and finish with a full test.',
       },
       {
         title: 'Garage Lighting Layouts in Over-the-Rhine',

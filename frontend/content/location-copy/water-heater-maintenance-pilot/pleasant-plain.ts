@@ -12,7 +12,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'I rent in Pleasant Plain. Who arranges maintenance on the heater?',
-      a: 'The owner of the house does, since the heater is theirs. In Ohio, ORC 5321.04 says a landlord keeps the appliances they supply in good and safe working order, (A)(4), and provides reasonable hot water, (A)(6). Tell them about problems in writing. We service water heaters, not leases.',
+      a: 'The owner of the house does, since the heater is theirs. In Ohio, ORC 5321.04 says a landlord keeps the appliances they supply in good and safe working order, (A)(4), and provides reasonable hot water, (A)(6), so tell them about problems in writing to put the request on record. We service water heaters, not leases, which means the owner is the one who books the visit.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In a village this small, it’s often one landlord with a rental or two, or an owner who has never had the heater drained, and both are good reasons to book. So is a house you’ve just taken on with no history, or popping that’s new this year. A tank weeping through its steel isn’t; it needs replacing, and no flush seals it. Nor is one putting rusty water into the taps, or one plainly at the end; we’d say keep the fee for the replacement. Draining a bucket from the bottom valve between visits is fine if you’re handy.',
+        body: 'In a village this small, it’s often one landlord with a rental or two, or an owner who has never had the heater drained, and both are good reasons to book. So is a house you’ve just taken on with no history, or popping that’s new this year. A tank weeping through its steel is not a reason, because it needs replacing and no flush seals it. The same goes for one putting rusty water into the taps, or one plainly at the end; we’d say keep the fee for the replacement. Between visits, draining a bucket from the bottom valve is fine if you’re handy.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Pleasant Plain',
-        body: 'With so little piped gas in Pleasant Plain, most visits are on electric tanks: drain, anode check, element and thermostat tests. Any gas tank gets burner and venting checks in their place. A tankless heater is descaled, with a cleaning solution run through its heat exchanger, and its inlet filter cleaned. We’d raise tankless only if a tank needed replacing, and only once.',
+        body: 'With so little piped gas in Pleasant Plain, most visits are on electric tanks, which get a drain, an anode check, and element and thermostat tests. Any gas tank gets burner and venting checks in place of the electrical tests. A tankless heater is descaled, with a cleaning solution run through its heat exchanger, and its inlet filter cleaned. We’d raise tankless only if a tank needed replacing, and only once.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Plain Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Old houses with plumbing added decades after they were built make up most of Pleasant Plain, and we take our time with them. Licensed and insured, background checks and drug tests on everyone, and a flat price first.',
+      'Most of Pleasant Plain is old houses with plumbing added decades after they were built, and we take our time with them, working out how the lines were added before we touch the water heater. Everyone who comes out is licensed and insured, background-checked and drug-tested, and you get a flat price first.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Pleasant Plain?',

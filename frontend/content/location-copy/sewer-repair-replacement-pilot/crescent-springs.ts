@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'In Crescent Springs, sewer work usually means correcting a newer line that sagged rather than replacing an ancient one that rotted. Census figures put the median home at 1993, with only a small share older than 1960, so plastic pipe that fails at a dip or a badly set joint is the usual story. About half the homes sit in buildings of five or more units and about four in ten households rent, so we write for owners and landlords, while tenants should bring a backup to management.',
   emergencyParagraph:
-    'Sewage rising onto a lower floor in Crescent Springs calls for quick action, and small children and anyone with a weak immune system should be kept well away. Stop flushing and running water. In an apartment building, alert management immediately. Our plumbers usually get to sewer calls here on the day they come in, weekends included.',
+    'Sewage rising onto a lower floor in Crescent Springs calls for quick action, and small children and anyone with a weak immune system should be kept well away. Stop flushing and running water, since whatever goes down the drain adds to the backup, and in an apartment building alert management immediately so the other units stop too. Our plumbers usually get to sewer calls here on the day they come in, weekends included.',
   commonIntro:
     'Apartment buildings and newer houses around Crescent Springs tend to flag a failing lateral in one of these ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Crescent Springs',
-        body: 'Before buying a house or a building here, have the lateral filmed, because a sag can hide behind drains that seem fine. Film it again after a backup that returns, and every couple of years in the older houses. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, while PVC goes well beyond. Cleanouts clear grease and soap before they settle at a low spot.',
+        body: 'Before buying a house or a building here, have the lateral filmed, because a sag can hide behind drains that seem fine. Film it again after a backup that returns, and every couple of years in the older houses, where the pipe material sets the clock: clay often lasts 50 to 60 years and cast iron 50 to 75 years, while PVC goes well beyond. Between camera visits, cleanouts clear grease and soap before they settle at a low spot.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Sewer Repair',

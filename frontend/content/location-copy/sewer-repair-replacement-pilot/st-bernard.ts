@@ -33,7 +33,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in St. Bernard',
-        body: 'Age explains most of it in St. Bernard. Pre-war clay laterals have short joints that rootlets push through and slowly pry open, and iron from that period corrodes until its walls flake and snag waste. Houses from the Fifties have had generations of the same wear. The village grew on low Mill Creek floodplain, where earth can settle, leaving a belly in the pipe or a joint knocked out of true. Grease and wipes then lodge at those weak points, and eventually a length may cave. Because each cause takes its own fix, we film first.',
+        body: 'Age explains most of it in St. Bernard. Pre-war clay laterals were laid in short joints, and over the years rootlets push through those joints and slowly pry them open, while iron pipe from the same period corrodes until its walls flake and snag waste. Houses from the Fifties are not far behind, because their lines have had generations of the same wear. The ground plays a part too: the village grew on low Mill Creek floodplain, where earth can settle under a line, leaving a belly in the pipe or a joint knocked out of true. Grease and wipes then lodge at those weak points, the buildup grows, and eventually a length may cave. Because each of these causes takes its own fix, we film the line first and choose the repair from what the camera shows.',
       },
       {
         title: 'Sewer Line Repair or Replacement in St. Bernard',
@@ -41,7 +41,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in St. Bernard',
-        body: 'With a third of the houses predating 1940, filming older laterals every couple of years is sensible here. It also pays before buying a house or double, and after any backup that returns. The working life of clay is often 50 to 60 years, and of cast iron 50 to 75 years. Cleanouts between visits shift fat and soap before they narrow the bore.',
+        body: 'With a third of the houses predating 1940, filming older laterals every couple of years is sensible here, and it also pays before buying a house or double, and after any backup that returns. Those older lines are near their limits, since the working life of clay is often 50 to 60 years, and of cast iron 50 to 75 years. Between camera visits, cleanouts shift fat and soap before they narrow the bore.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in St. Bernard Choose Us for Sewer Repair',

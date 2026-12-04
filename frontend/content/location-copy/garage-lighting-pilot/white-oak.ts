@@ -27,7 +27,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in White Oak',
-        body: 'Cold decides the fixture before anything else does for garages in White Oak. NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F, and an LED rated for warmer starts will stutter or stay dark at that point, so unheated garages here get cold-rated shop-style, panel or utility units. Those draw less electricity than the old tubes, barely warm up and rarely need a ladder brought out. We set color near 4000K. When a light quits, swap the bulb and look at the switch and breaker first. Our visit runs from how you use the space to wiring, placement, install and a test.',
+        body: 'Cold decides the fixture before anything else does for garages in White Oak. NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F, and an LED rated for warmer starts will stutter or stay dark at that point, so unheated garages here get cold-rated shop-style, panel or utility units. Those draw less electricity than the old tubes, barely warm up and rarely need a ladder brought out, and we set their color near 4000K. Our visit runs from how you use the space to wiring, placement, install and a test. Later on, if a light quits, swap the bulb and look at the switch and breaker first.',
       },
       {
         title: 'Garage Lighting Layouts in White Oak',
@@ -35,7 +35,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in White Oak',
-        body: 'Outside, a fixture beside the overhead door and another over the drive make backing out at night less of a guess, and weatherproof units can carry motion sensors. A garage in a mid-century house frequently rides on an old circuit shared with bedrooms, and when that circuit is maxed we run a dedicated one and spell out the price beforehand. Tool outlets fitted during that trip spare a return visit and separate permit, filed through Inspection Bureau, Inc. (IBI).',
+        body: 'Outside, a fixture beside the overhead door and another over the drive make backing out at night less of a guess, and weatherproof units can carry motion sensors. The wiring is where it gets harder: a garage in a mid-century house frequently rides on an old circuit shared with bedrooms, and when that circuit is maxed we run a dedicated one and spell out the price beforehand. Tool outlets fitted during that trip spare a return visit and separate permit, which we file through Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Which garage fixtures stand up to life in White Oak?',
-        a: 'Shop-style LEDs cope with sawdust, cold nights, hot afternoons and the occasional knock from a rake. If the garage has no heat, we stick to cold-rated models. Integrated units leave no bulb to buy, so dust the lens when it dulls and swap the entire fixture once it gives out.',
+        a: 'Shop-style LEDs cope with sawdust, cold nights, hot afternoons and the occasional knock from a rake, which covers most of what a garage puts a light through in White Oak. If the garage has no heat, we stick to cold-rated models built for those winter mornings. Most of these are integrated units with no bulb to buy, so upkeep comes down to dusting the lens when it dulls and swapping the entire fixture once it finally gives out.',
       },
     ],
   },

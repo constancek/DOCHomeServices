@@ -4,7 +4,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
     'Once Duke Energy Ohio has red tagged a service in Spring Grove Village, the lights stay off until a licensed electrician corrects the cause and, usually, an inspector signs the work. What surprises most owners is that the utility owns the line and the meter, yet the box the meter plugs into is theirs, as are the mast and the panel. The typical house here was built in 1938, by Census figures, so first-generation panels and poor grounding are common. We write the price down before work.',
   emergencyParagraph:
-    'With the electricity off, the furnace or air conditioning stops and the sump pump sits idle, so a long outage turns expensive. Keep clear of a meter box tearing off the siding. A wire down is a matter for 911 and the utility first. Most calls in Spring Grove Village get an electrician that day, weekends too.',
+    'With the electricity off, the furnace or air conditioning stops and the sump pump sits idle, so a long outage turns expensive quickly. While you wait, keep clear of a meter box tearing off the siding, and leave any downed wire to 911 and the utility first. Most calls in Spring Grove Village get an electrician that day, weekends too.',
   commonIntro:
     'Among the pre-war houses and doubles of Spring Grove Village, most dead services trace back to one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Spring Grove Village',
-        body: 'Our electrician walks the service the way the power travels, from the drop, riser and service head through the entrance cable and meter socket to the panel and the ground. The break in that path says if this is riser work, a socket swap or a panel replacement, and which permit applies. The job includes bonding and grounding brought to today’s code, because the inspector looks at both whatever the tag said. Electrical inspections for Cincinnati neighborhoods go through Inspection Bureau, Inc. (IBI), and we book theirs alongside the work. When the meter is refitted, breakers come on one by one and are labelled, and anything worrying goes on paper.',
+        body: 'Our electrician walks the service the way the power travels, from the drop, riser and service head through the entrance cable and meter socket to the panel and the ground. The break in that path says if this is riser work, a socket swap or a panel replacement, and which permit applies. The job includes bonding and grounding brought to today’s code, because the inspector looks at both whatever the tag said. Electrical inspections for Cincinnati neighborhoods go through Inspection Bureau, Inc. (IBI), and we book theirs alongside the work. When the meter is refitted, breakers come on one by one and are labeled, and anything worrying goes on paper.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Spring Grove Village',
-        body: 'A red tag carries a single instruction, that the service must not be energised. It goes up for a reason, typically a panel judged dangerous, a ground nobody installed or bare conductors, and waiting won’t make it go away. Dressing up the surface won’t either. The fault must be fixed by our licensed electrician and the fix approved by an inspector. Keep the tag for us. Leave a locked or removed meter just as you found it, since Ohio counts any tampering with utility meters as a crime, and on a service cut for a fault it would feed power into equipment already condemned.',
+        body: 'A red tag carries a single instruction, that the service must not be energized. It goes up for a reason, typically a panel judged dangerous, a ground nobody installed or bare conductors, and neither waiting nor dressing up the surface will make it go away. The tag comes down only after our licensed electrician fixes the fault and an inspector approves the fix, so keep it for us to see. Leave a locked or removed meter just as you found it, since Ohio counts any tampering with utility meters as a crime, and on a service cut for a fault it would feed power into equipment already condemned.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Spring Grove Village',
-        body: 'Houses here that have sat without power for a good while, whether inherited or between tenants, get more care before they’re switched on. One brief inspection might clear the service, or the visit might end with a new panel, and you hear which after we’ve looked. Refitting the original gear runs up the same labour, permit and inspection bill as a correctly sized modern service, so both quotes are on the table.',
+        body: 'Houses here that have sat without power for a good while, whether inherited or between tenants, get more care before they’re switched on. One brief inspection might clear the service, or the visit might end with a new panel, and you hear which after we’ve looked. Since refitting the original gear runs up the same labor, permit and inspection bill as a correctly sized modern service, both quotes go on the table.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Disconnection Repair',

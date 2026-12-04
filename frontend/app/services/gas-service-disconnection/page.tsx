@@ -178,7 +178,7 @@ export default function GasServiceDisconnectionPage() {
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/gas-disconnection-meter.webp)' }} role="img" aria-label="Plumber disconnecting a gas meter with a wrench" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/gas-disconnection-meter.webp)' }} role="img" aria-label="Plumber disconnecting a gas meter with a wrench" />
           <div>
             <h2 className="section-title">
               Why Your Gas Was Shut Off
@@ -220,7 +220,7 @@ export default function GasServiceDisconnectionPage() {
               ))}
             </ul>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/gas-disconnection-gauge.webp)' }} role="img" aria-label="Pressure gauge on gas piping during a pressure test" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/gas-disconnection-gauge.webp)' }} role="img" aria-label="Pressure gauge on gas piping during a pressure test" />
         </div>
       </section>
 
@@ -330,7 +330,7 @@ export default function GasServiceDisconnectionPage() {
 
           <p className="mt-6 text-[17px] leading-relaxed text-ink/75">
             Related work we often end up doing on the same visit:{' '}
-            <Link href="/services/leak-detection" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
+            <Link href="/services/leak-detection-repair" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               leak detection
             </Link>
             ,{' '}

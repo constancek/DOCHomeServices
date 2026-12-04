@@ -40,7 +40,7 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician checks airflow and the duct’s end first. Where repair keeps your fan working well, we recommend it. Otherwise the new fan is wired and vented to code, priced before work starts.',
+      'A licensed electrician checks airflow and the duct’s end first, because those show whether the fan or the vent is at fault. Where repair keeps your fan working well, we recommend it. Otherwise the new fan is wired and vented to code, priced before work starts.',
     sharedFaqs: [
       {
         q: 'What does a bathroom fan replacement cost in Union?',

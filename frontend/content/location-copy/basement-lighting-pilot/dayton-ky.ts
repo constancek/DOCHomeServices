@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Dayton is an Ohio River city, and close to half its homes date from 1939 or earlier by Census count, so the opening question in most basements here is how wet the stone gets. Those cellars run low under heavy beams, often with a pull-chain bulb or two hanging off a joist. Since 2000, newer houses brought taller poured basements. More than four in ten homes are rented. We size up the ceiling, trace the circuit and put a price in writing.',
+    'Dayton is an Ohio River city, and close to half its homes date from 1939 or earlier by Census count, so the opening question in most basements here is how wet the stone gets. Those cellars run low under heavy beams, often with a pull-chain bulb or two hanging off a joist, while the houses built since 2000 brought taller poured basements. More than four in ten homes are rented, so the owner often makes the call. Whichever basement you have, we size up the ceiling, trace the circuit and put a price in writing.',
   commonIntro:
     'Owners and landlords in Dayton call about these four more than anything else.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Dayton',
-        body: 'In the low, beamed cellars around Dayton, recessed lighting tucks between the timbers so the ceiling never feels closer than it already is. A run of them spreads light into corners a single bulb never reached. We put LED in them because it keeps its output steady, takes less from the electric bill than the bulbs it replaces and runs cool next to a stone wall. Every visit begins with what you do down there, then we check headroom, mark the spots, run the wiring, mount, test brightness and confirm the job meets code. When one light quits, start with a new bulb and the breaker.',
+        body: 'In the low, beamed cellars around Dayton, recessed lighting tucks between the timbers so the ceiling never feels closer than it already is. A run of them spreads light into corners a single bulb never reached. We put LED in them because it keeps its output steady, takes less from the electric bill than the bulbs it replaces and runs cool next to a stone wall. Every visit begins with what you do down there, then we check headroom, mark the spots, run the wiring, mount, test brightness and confirm the job meets code. Later on, if one light quits, start with a new bulb and the breaker.',
       },
       {
         title: 'Basement Lighting Layouts in Dayton',
-        body: 'Basements in Dayton tend to be part laundry, part storage and part workshop, and each part wants its own light. LED fixtures over the washer and along the canning shelves replace the lone bulb, and a focused light lands on the workbench vise. Where the front room is finished as a den or a TV room, recessed lights take over the ceiling with an accent light near the screen. Bare joists are quick to wire, a finished ceiling takes more care, and most installs are done within a day.',
+        body: 'Basements in Dayton tend to be part laundry, part storage and part workshop, and each part wants its own light. LED fixtures over the washer and along the canning shelves replace the lone bulb, and a focused light lands on the workbench vise. Where the front room is finished as a den or a TV room, recessed lights take over the ceiling with an accent light near the screen. How long the wiring takes depends on the ceiling, since bare joists are quick to wire and a finished ceiling takes more care, but most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Dayton',

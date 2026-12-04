@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison is young for this area: the median home was built in 1992, and 42.4% since 2000, per Census figures. Those builds give a tankless heater a garage or mechanical-room wall and an easy run outside. Fuel is the real question. Electricity heats most homes in the city, so plenty have no gas pipe near the heater, and an electric tankless model can outgrow the panel. Apartments are common as well, where owners decide. You get the flat price before anything is drilled.',
+    'Harrison is young for this area: the median home was built in 1992, and 42.4% since 2000, per Census figures. Those builds give a tankless heater a garage or mechanical-room wall and an easy run outside. Fuel is the real question. Electricity heats most homes in the city, so plenty have no gas pipe near the heater, and an electric tankless model can outgrow the panel. In the apartments, which are common as well, the owner makes that call. Whoever decides, you get the flat price before anything is drilled.',
   emergencyParagraph:
-    'Leaking heater: turn the cold valve under it, then shut the gas or flip its breaker. Gas smell: get out without switching anything or relighting, and call the gas company from a neighbor’s yard. Carbon monoxide alarm: clear the house. Toddlers, older folks and anyone sick feel a hot water outage first. Same day for most calls, weekends included.',
+    'If the heater is leaking, turn the cold valve under it, then shut the gas or flip its breaker. If you smell gas, get out without switching anything or relighting, and call the gas company from a neighbor’s yard. If the carbon monoxide alarm goes off, clear the house. Toddlers, older folks and anyone sick feel a hot water outage first, so we come the same day for most calls, weekends included.',
   commonIntro:
     'In the newer subdivisions and apartments of Harrison, these are what usually bring us out:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Harrison',
-        body: 'No stored water means nothing to run out of: a tankless heater warms what passes through, so a full family can shower in a row, and the cabinet frees floor space by going on the wall. Here the choice often turns on fuel. An electric model leans on panel capacity, while a gas model needs pipe and a vent path that many all-electric houses in Harrison lack. Count the taps you run at once too. Hamilton County Public Health handles plumbing permits here, and we file. Financing offers instant credit decisions on approval and no penalty for paying early. A couple with a working tank should usually keep it.',
+        body: 'No stored water means nothing to run out of: a tankless heater warms what passes through, so a full family can shower in a row, and the cabinet frees floor space by going on the wall. Here the choice often turns on fuel. An electric model leans on panel capacity, while a gas model needs pipe and a vent path that many all-electric houses in Harrison lack. The number of taps you run at once matters as well, because that sets how much the unit has to heat at one time. Hamilton County Public Health handles plumbing permits here, and we file. If you go ahead, financing offers instant credit decisions on approval and no penalty for paying early. A couple with a working tank should usually keep it.',
       },
       {
         title: 'Tankless Water Heater Repair in Harrison, and When You Don’t Need It',
-        body: 'Start with power and fuel. Electric units sit on their own breakers, so check those. Gas units need an open gas valve and house current, so a tripped GFCI or an outage leaves them dark. Rinse the inlet screen if debris has built up. A barely opened faucet may not trigger the heater, and a short cool spell between showers is normal. Call us for recurring codes, lukewarm or swinging temperature, shutdowns mid-shower, igniter, flame sensor or element failures, scale, or water at the fittings. The heater’s condition, not the house, decides repair or replacement.',
+        body: 'Start with power and fuel. Electric units sit on their own breakers, so check those first. Gas units need both an open gas valve and house current, which means a tripped GFCI or an outage leaves them dark too. If debris has built up, rinse the inlet screen. Some symptoms are simply how a tankless heater behaves: a barely opened faucet may not trigger it, and a short cool spell between showers is normal. Call us for recurring codes, lukewarm or swinging temperature, shutdowns mid-shower, igniter, flame sensor or element failures, scale, or water at the fittings. Whether we repair or replace depends on the heater’s condition, not the house.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Harrison',
-        body: 'Annual service means descaling: a pump on the isolation valves circulates cleaner through the exchanger, clearing the minerals any water leaves behind. We clean the inlet screen and test flow and outlet heat. Gas heaters get their flue and condensate line inspected. Electric heaters, a regular sight in all-electric houses around Harrison, get elements and wiring terminals checked and tightened.',
+        body: 'Annual service centers on descaling: a pump on the isolation valves circulates cleaner through the exchanger, clearing the minerals any water leaves behind. With that done, we clean the inlet screen and test flow and outlet heat. The rest depends on fuel. Gas heaters get their flue and condensate line inspected, while electric heaters, a regular sight in all-electric houses around Harrison, get elements and wiring terminals checked and tightened.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Electric and gas tankless heaters in Harrison are routine for us, with the panel check that all-electric houses need. Family owned since 1993, licensed and insured, and we make it right or you don’t pay.',
+      'Electric and gas tankless heaters in Harrison are routine for us, along with the panel check that all-electric houses need. We’ve been family owned since 1993, we’re licensed and insured, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is tankless work priced in Harrison?',
-        a: 'Through a flat figure agreed before we begin. Electric or gas comes first; then whether the panel, gas pipe or flue needs upgrading and where the heater hangs. A repair is priced from the part that failed. Nothing gets billed that you didn’t okay first, and no overtime is added.',
+        a: 'It’s set as a flat figure agreed before we begin. For an install, the first question is electric or gas; after that, the price depends on whether the panel, gas pipe or flue needs upgrading and on where the heater hangs. A repair is priced from the part that failed instead. Either way, nothing gets billed that you didn’t okay first, and no overtime is added.',
       },
       {
         q: 'Is a tankless water heater a good fit for my house in Harrison?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage calls usually start with a tank that won’t quit hissing, a spout that keeps weeping or an upstairs bath where the water has gone thin. Most houses here date from 1938 or so by Census figures, and roughly two in three were up by 1939, which means fixtures and service lines that have been working for generations. Around three in five homes stand alone, and doubles and apartment blocks fill in between. We name the culprit, and you approve a fixed price first.',
+    'Plumbing calls in Carthage usually start with a tank that won’t quit hissing, a spout that keeps weeping or an upstairs bath where the water has gone thin. Most houses here date from 1938 or so by Census figures, and roughly two in three were up by 1939, which means fixtures and service lines that have been working for generations. Around three in five homes stand alone, and doubles and apartment blocks fill in between. Whatever the building, we name the culprit, and you approve a fixed price first.',
   emergencyParagraph:
-    'An overflowing toilet or a split supply tube drains straight into the plaster underneath, and the stain grows by the hour. Turn the main off and steady elderly relatives on wet boards. After the first freeze, near October 25 by National Weather Service reckoning, lines inside exterior walls can freeze. Most callers here see a plumber that day.',
+    'An overflowing toilet or a split supply tube drains straight into the plaster underneath, and the stain grows by the hour. Turn the main off first, and steady elderly relatives as they cross wet boards. Cold weather causes trouble of its own, because after the first freeze, near October 25 by National Weather Service reckoning, lines inside exterior walls can freeze. Whichever it is, most callers here see a plumber that day.',
   commonIntro:
     'Across the pre-war singles and doubles of Carthage, owners phone us about these warning signs.',
   localFaqs: [
@@ -37,16 +37,16 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Carthage',
-        body: 'When only the bathroom basin runs thin, scale in its aerator is the usual suspect, and we clear that first. When every faucet in the house runs thin, we test the line coming in before suggesting anything bigger. A tub that keeps backing up might want its trap emptied, or the blockage might be further down. Sorting which saves you paying for the same fix twice.',
+        body: 'When only the bathroom basin runs thin, scale in its aerator is the usual suspect, and we clear that first. When every faucet in the house runs thin, we test the line coming in before suggesting anything bigger. A tub that keeps backing up might want its trap emptied, or the blockage might be further down the line, and sorting out which one it is saves you paying for the same fix twice.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Plumbing Repair',
     whyParagraph:
-      'Houses this old reward patience. Our licensed plumbers trace why a valve or fixture gave up, explain it in plain words, agree the price with you before starting, and most jobs are finished that same afternoon.',
+      'Houses this old reward patience, so our licensed plumbers trace why a valve or fixture gave up and explain it in plain words. They agree the price with you before starting, and most jobs are finished that same afternoon.',
     sharedFaqs: [
       {
         q: 'What plumbing faults do your plumbers fix in Carthage?',
-        a: 'Toilets that hiss or clog, faucets that weep, basins and tubs that drain slowly, sagging pressure, old tub and shower sets, hidden seeps and laundry or dishwasher hookups. In the pre-war houses here, crusted tank and faucet parts are behind a large share of what we replace.',
+        a: 'We fix toilets that hiss or clog, faucets that weep, basins and tubs that drain slowly, sagging pressure, old tub and shower sets, hidden seeps and laundry or dishwasher hookups. In the pre-war houses here, crusted tank and faucet parts are behind a large share of what we replace.',
       },
       {
         q: 'How is a plumbing repair priced in Carthage?',

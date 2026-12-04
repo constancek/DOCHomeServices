@@ -27,7 +27,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Sharonville',
-        body: 'LED shop-style strips and panels suit the roomier double bays around Sharonville, mounted over each parking stall and above the work area. They shine brightly on far less power than older bulbs, stay cool and seldom need swapping, which matters beneath a tall garage ceiling. An unheated bay sees roughly 100 nights yearly at or under freezing at CVG, per NOAA normals, so fixtures certified for cold starts are the sensible pick. Near 4000K reads like clean daylight. Grit tracks in off the driveway, so we choose sealed lenses. We plan from your routine and the existing wiring, then mount and test.',
+        body: 'LED shop-style strips and panels suit the roomier double bays around Sharonville, mounted over each parking stall and above the work area. They shine brightly on far less power than older bulbs, stay cool and seldom need swapping, which matters beneath a tall garage ceiling. An unheated bay sees roughly 100 nights yearly at or under freezing at CVG, per NOAA normals, so fixtures certified for cold starts are the sensible pick. For color, a temperature near 4000K reads like clean daylight over a workbench. Grit tracks in off the driveway and settles on everything, so we choose sealed lenses that keep it out. We plan from your routine and the existing wiring, then mount and test.',
       },
       {
         title: 'Garage Lighting Layouts in Sharonville',
@@ -35,7 +35,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Sharonville',
-        body: 'Sealed fixtures beside the overhead doors and a sensor lamp above the driveway make parking and the walk inside easier after sunset. If a gym or shop has overloaded the garage circuit, we add a dedicated one, quote it first and install receptacles during that trip. Parts of the city lie in the Mill Creek floodplain, so wiring or fixtures that sat underwater get checked before power returns.',
+        body: 'Sealed fixtures beside the overhead doors and a sensor lamp above the driveway make parking and the walk inside easier after sunset. If a gym or shop has overloaded the garage circuit, we add a dedicated one, quote it first and install receptacles during that trip. Some garages need one more step: parts of the city lie in the Mill Creek floodplain, so wiring or fixtures that sat underwater get checked before power returns.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Garage Lighting',

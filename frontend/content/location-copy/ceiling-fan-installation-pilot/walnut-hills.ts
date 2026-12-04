@@ -27,11 +27,11 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Walnut Hills',
-        body: 'In Walnut Hills, ceiling heights swing from lofty Victorian parlors to ordinary flats in newer towers, so the fan has to suit the room. Lofty rooms need a down rod that lowers the blades into the living space, while a low ceiling in a modern unit takes a flush mount. Bigger rooms want a broader sweep and a stronger airflow rating. If a bedroom’s only light comes from one overhead fixture, pick a fan with its own light so the room stays usable at night. Rear porches and roofed balconies need a weather-rated model.',
+        body: 'In Walnut Hills, ceiling heights swing from lofty Victorian parlors to ordinary flats in newer towers, so the fan has to suit the room it hangs in. A lofty parlor needs a down rod that lowers the blades into the living space where people actually sit, while a low ceiling in a modern unit takes a flush mount that keeps the blades clear of heads. Room size matters next, because a bigger room wants a broader sweep and a stronger airflow rating to reach its far corners. If a bedroom’s only light comes from one overhead fixture, pick a fan with its own light so the room stays usable at night. Rear porches and roofed balconies are the last case, since damp outdoor air is hard on an indoor fan, and they need a weather-rated model.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Walnut Hills',
-        body: 'Several fixes take nothing more than a screwdriver and a steady stepladder. Tighten every blade mount and the canopy bracket, apply the stick-on weights from the balancing kit most fans include, swap the remote’s battery, and check both the pull chain and the wall switch. Seasonal spin is just the toggle on the housing. A licensed electrician should take it from there when the old box was made for a light, new wiring or a switch is needed, the ceiling soars, or the fan hums, smells scorched or flickers lights. Renters ask the landlord first. We also install recessed lighting and lighting fixtures.',
+        body: 'Several fixes take nothing more than a screwdriver and a steady stepladder. Tighten every blade mount and the canopy bracket, apply the stick-on weights from the balancing kit most fans include, swap the remote’s battery, and check both the pull chain and the wall switch. Changing the seasonal spin is just the toggle on the housing. A licensed electrician should take it from there when the old box was made for a light, new wiring or a switch is needed, the ceiling soars, or the fan hums, smells scorched or flickers lights. Renters should ask the landlord before that work is booked. If the room needs more light than a fan kit gives, we also install recessed lighting and lighting fixtures.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Walnut Hills',
@@ -52,7 +52,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why would a fan get noisy in an older apartment in Walnut Hills?',
-        a: 'Most often the mount has loosened in old plaster or the blades have drifted out of balance. A worn motor gives a steady hum or grind instead. We resecure and rebalance first. When the motor is failing, we tell the owner straight and replace the fan.',
+        a: 'Most often the mount has loosened in old plaster or the blades have drifted out of balance, and either one makes the fan wobble and rattle as it turns. A worn motor sounds different, a steady hum or grind instead. We resecure and rebalance first, since that cures the common causes, and when the motor is the part failing we tell the owner straight and replace the fan.',
       },
     ],
   },

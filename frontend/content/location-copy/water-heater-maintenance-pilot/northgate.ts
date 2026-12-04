@@ -31,16 +31,16 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it for a tank that works and has never been flushed, a house you just bought without a service record, popping that has only just started, or a rental with more than one heater. Don’t book it when water is coming from the tank body; that heater is beyond service, and flushing won’t stop the leak. If the hot water comes out rusty or the tank is about used up, we’ll say plainly that you should keep the money for a new one. Between yearly visits, a handy owner can draw a little off the valve to see what comes out.',
+        body: 'Book it for a tank that works and has never been flushed, a house you just bought without a service record, popping that has only just started, or a rental with more than one heater. Don’t book it when water is coming from the tank body; that heater is beyond service, and flushing won’t stop the leak. If the hot water comes out rusty or the tank is about used up, we’ll say plainly that you should keep the money for a new one. Between yearly visits, a handy owner can draw a little off the valve to see what comes out, and that gives a rough picture of how the tank is holding up until we’re back.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Northgate',
-        body: 'A tank is flushed and gets its anode looked at. A tankless heater is descaled, with a cleaning solution circulated through its heat exchanger, and its inlet filter cleaned. In Northgate the split between electric and gas homes is close to even, so we carry the meter for one and the combustion checks for the other. Tankless comes up as an option if you ask, never as a pitch.',
+        body: 'Maintenance depends on which heater you have. A tank is flushed and gets its anode looked at, while a tankless heater is descaled, with a cleaning solution circulated through its heat exchanger, and its inlet filter cleaned. In Northgate the split between electric and gas homes is close to even, so we carry the meter for one and the combustion checks for the other and use whichever your heater needs. Tankless comes up as an option only if you ask, never as a pitch during the visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northgate Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Electric and gas tanks in 1960s and 1970s houses are what we usually find in Northgate. Licensed, insured, background-checked technicians, a flat price you see first, and no overtime for a Saturday or Sunday visit.',
+      'Electric and gas tanks in 1960s and 1970s houses are what we usually find in Northgate. The technicians who service them are licensed, insured and background-checked, you see a flat price first, and a Saturday or Sunday visit carries no overtime.',
     sharedFaqs: [
       {
         q: 'How is a water heater service priced in Northgate?',

@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'On Mount Adams, sewer calls mostly come from laterals nearly as old as the houses they serve. Half the homes here were standing by 1939, per Census figures, so clay and cast iron still carry waste downhill from many of them, split by roots and thinned by rust. Two-family buildings and small apartment houses outnumber single homes, and about two in three units are rented, so owners and landlords hire us while tenants alert management. You watch the recording and okay a written price first.',
   emergencyParagraph:
-    'Sewage pushing up from a failed line usually appears first at a basement floor opening. Keep toddlers, and anyone whose immune system is fragile, well clear, and hold off on flushing. Inside the City of Cincinnati, MSD wants a backup reported within 48 hours. Most sewer emergencies get a plumber from us that same day, weekend or not.',
+    'Sewage pushing up from a failed line usually appears first at a basement floor opening, so keep toddlers, and anyone whose immune system is fragile, well clear of it and hold off on flushing until the line is open. Inside the City of Cincinnati, MSD wants a backup reported within 48 hours. Most sewer emergencies get a plumber from us that same day, weekend or not.',
   commonIntro:
     'On this hill, an old lateral nearly always tips its hand through one of the following:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Mount Adams',
-        body: 'Footage from that camera run shows the break and how far it reaches. A single fractured seam, or one length choked by roots, generally gets cut out and replaced alone. Cast iron rotted in several spots, or clay that keeps caving in, points toward a full new lateral, and we set out both paths so you choose. If the pipe permits it, a new line is pulled through trenchless or the old one gets relined, sparing yards and gardens. A collapsed section may still need a pit. Prices arrive in writing before excavation, Buildings & Inspections issues the plumbing permit, and a closing camera pass checks the work.',
+        body: 'Footage from that camera run shows the break and how far it reaches, and that decides the repair. A single fractured seam, or one length choked by roots, generally gets cut out and replaced alone. Cast iron rotted in several spots, or clay that keeps caving in, points toward a full new lateral, and we set out both paths so you choose. Where the pipe permits it, a new line is pulled through trenchless or the old one gets relined, sparing yards and gardens, though a collapsed section may still need a pit. Prices arrive in writing before excavation, Buildings & Inspections issues the plumbing permit, and a closing camera pass checks the work.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Adams',
@@ -46,7 +46,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which signs point to the main sewer line on Mount Adams?',
-        a: 'Problems showing up in more than one place. A basement shower filling when someone flushes upstairs, or a toilet burbling while the washer pumps out, means the clog sits past every branch. In a two-family building, both units often notice it together, which rules out any single fixture.',
+        a: 'The telltale sign is problems showing up in more than one place. A basement shower filling when someone flushes upstairs, or a toilet burbling while the washer pumps out, means the clog sits past every branch. In a two-family building, both units often notice it together, which rules out any single fixture.',
       },
       {
         q: 'What decides the cost of sewer repair on Mount Adams?',

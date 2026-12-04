@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'In Mount Washington, most houses went up after World War II; only about one in nine predates 1940, by Census figures. Many of those postwar houses have ducts sized for a smaller footprint, so the addition, the finished basement or the enclosed porch built later is the room that never cools. A ductless head handles that room by itself. About four in ten homes are rented, and those owners decide. The price is set flat before we start, and if the real issue is airflow, we’ll tell you.',
+    'In Mount Washington, most houses went up after World War II; only about one in nine predates 1940, by Census figures. Many of those postwar houses have ducts sized for a smaller footprint, so the addition, the finished basement or the enclosed porch built later is the room that never cools. A ductless head handles that room by itself. About four in ten homes are rented, and in those the owner makes the decision. The price is set flat before we start, and if the real issue is airflow, we’ll tell you.',
   commonIntro:
     'In the postwar houses and apartment buildings of Mount Washington, these are the spots where owners ask us about ductless:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Mount Washington',
-        body: 'Owners in Mount Washington can spread the cost of a ductless system through financing, and the instant credit decision means no waiting around. Paying the balance down early brings no penalty. The flat-rate price is agreed before installation, so nothing gets added afterward. Landlords here putting mini-splits into several units, or into a small apartment building, can finance the whole job at once.',
+        body: 'Owners in Mount Washington can spread the cost of a ductless system through financing, and the instant credit decision means no waiting around. Paying the balance down early brings no penalty, and because the flat-rate price is agreed before installation, nothing gets added afterward. That makes it practical for landlords here putting mini-splits into several units, or into a small apartment building, to finance the whole job at once.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Mini-Split Installation',

@@ -10,7 +10,7 @@ export const taylorMill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do I need a permit to replace a mini-split in Taylor Mill?',
-      a: 'Replacing one does. In Kentucky, swapping out a condensing unit or heat pump takes a permit, and for Taylor Mill, the state’s listed HVAC inspector is Planning and Development Services of Kenton County. A repair, such as a new fan motor, needs nothing. We file for replacements ourselves.',
+      a: 'Replacing one does. In Kentucky, swapping out a condensing unit or heat pump takes a permit, and the state’s listed HVAC inspector for Taylor Mill is Planning and Development Services of Kenton County. A repair, such as a new fan motor, needs no permit at all, so only a full replacement brings the county in, and when it does we file that paperwork ourselves.',
     },
     {
       q: 'Why does my mini-split blow cool air in heat mode in Taylor Mill?',
@@ -42,7 +42,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a mini-split repair cost me in Taylor Mill?',
-        a: 'What broke and where it sits decide the price. A condenser bolted high on a wall bracket takes more setup than one on a pad by the patio. We read the error code, quote one flat rate, and wait for your yes. Weekend visits carry no overtime fees either.',
+        a: 'What broke and where it sits decide the price. A condenser bolted high on a wall bracket takes more setup than one on a pad by the patio, so the same part can cost more to reach. We read the error code, quote one flat rate, and wait for your yes, and that rate holds on a weekend too, with no overtime fees.',
       },
       {
         q: 'Should I replace or repair a mini-split in Taylor Mill?',

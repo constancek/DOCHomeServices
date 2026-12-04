@@ -12,7 +12,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'I’m renting a house in Mount Carmel. Can a surge protector be added?',
-      a: 'Yes, once the owner agrees, because the panel is theirs. Your landlord approves it and books us. Ohio’s ORC 5321.04 (A)(4) puts electrical fixtures the landlord supplied on the landlord to keep safe, and we stay out of the lease itself. Strips for your own TV and computer are entirely up to you.',
+      a: 'Yes, once the owner agrees, because the panel is theirs, so your landlord approves it and books us. Ohio’s ORC 5321.04 (A)(4) puts electrical fixtures the landlord supplied on the landlord to keep safe, and we stay out of the lease itself. Strips for your own TV and computer are a separate matter and entirely up to you.',
     },
   ],
   overrides: {

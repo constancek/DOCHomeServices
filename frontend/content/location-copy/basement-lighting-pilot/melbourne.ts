@@ -31,11 +31,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Melbourne',
-        body: 'In Melbourne, most cellars combine a washer, a workbench and shelves of canning jars, so the lighting gets built in tiers. Recessed cans give a general base overhead. A focused fixture hangs above the bench vise and folding counter, while LED tape under shelving makes jar labels readable. Anyone turning a corner into a den can add softer accent light there. Bare joists, still typical in these older houses, speed the wiring. Drywall or ceiling tile means working overhead or opening a section. We finish most installs within a day.',
+        body: 'In Melbourne, most cellars combine a washer, a workbench and shelves of canning jars, so the lighting gets built in tiers. Recessed cans give a general base overhead, a focused fixture hangs above the bench vise and folding counter, and LED tape under shelving makes jar labels readable. Anyone turning a corner into a den can add softer accent light there. How the ceiling is finished changes the work: bare joists, still typical in these older houses, speed the wiring, while drywall or ceiling tile means working overhead or opening a section. Either way, we finish most installs within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Melbourne',
-        body: 'Fieldstone and block cellars in Melbourne can stay damp, so we choose damp-rated fixtures there and add GFCI protection wherever that circuit needs it. Plenty of these houses still feed the furnace, washer and basement lights from one aging run. We examine the panel, add a fresh circuit if that run is overloaded and quote the cost before starting. Any permit the job requires, we file.',
+        body: 'Fieldstone and block cellars in Melbourne can stay damp, so we choose damp-rated fixtures there and add GFCI protection wherever that circuit needs it. Plenty of these houses also still feed the furnace, washer and basement lights from one aging run, and new lights would add to that load. We examine the panel, add a fresh circuit if that run is overloaded and quote the cost before starting, and we file any permit the job requires.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const melbourne: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives basement lighting prices for a house in Melbourne?',
-        a: 'Fixture count, layout, bare joists versus a covered ceiling, and whether that old circuit can carry more or a new one is required. Those add up to one flat figure you approve before work. Qualifying homeowners can use financing.',
+        a: 'The price comes from fixture count, layout, bare joists versus a covered ceiling, and whether that old circuit can carry more or a new one is required. Those add up to one flat figure you approve before work, and qualifying homeowners can use financing to pay it.',
       },
       {
         q: 'How quickly can you light an older basement in Melbourne?',

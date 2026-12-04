@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Nearly half of Lincoln Heights heats with electricity: Census figures show 47.4%, against 52.6% on gas. That makes heat pumps and electric air handlers common in the village, especially in its apartment buildings. Most homes are rented, so most calls come from landlords and property managers, with tenants reporting the problem to them. Much of the housing dates from the 1960s and 1970s. We find the fault and price it for the owner before repairs begin.',
+    'Nearly half of Lincoln Heights heats with electricity: Census figures show 47.4%, against 52.6% on gas. That makes heat pumps and electric air handlers common in the village, especially in its apartment buildings, and much of the housing dates from the 1960s and 1970s. Most homes are rented, so most calls come from landlords and property managers after tenants report the problem to them, and we find the fault and price it for the owner before repairs begin.',
   emergencyParagraph:
     'January in Lincoln Heights brings lows around 23F, by NOAA’s CVG normals. If an apartment heat pump quits in that weather, babies, older neighbors and sick residents are in trouble first. Owners and managers can usually get us out the same day, weekends included, for heat pumps and electric air handlers.',
   commonIntro:
@@ -29,7 +29,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Tenants and owners in Lincoln Heights can rule out the easy causes together. The thermostat has to say heat. A filter caked with dust gets replaced. Two breakers feed the system, outdoor unit and indoor air handler, and a tripped one gets reset. Snow and leaves come away from the outside cabinet. Defrost is normal: a little steam, light frost, the fan quiet for a moment. Once warmth returns, no repair is needed. When the coil stays frozen, the emergency heat light won’t switch off or the outside fan stays still, tenants report it and owners call us. We diagnose, and the owner signs off on the price.',
+        body: 'Tenants and owners in Lincoln Heights can rule out the easy causes together. The thermostat has to say heat, and a filter caked with dust gets replaced. Two breakers feed the system, one for the outdoor unit and one for the indoor air handler, and a tripped one gets reset, while snow and leaves come away from the outside cabinet. Don’t mistake defrost for a fault: a little steam, light frost and the fan quiet for a moment are normal. Once warmth returns, no repair is needed. When the coil stays frozen, the emergency heat light won’t switch off or the outside fan stays still, tenants report it and owners call us, and after we diagnose, the owner signs off on the price.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Lincoln Heights?',
@@ -38,7 +38,7 @@ export const lincolnHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lincoln Heights Landlords and Residents Call Us',
     whyParagraph:
-      'Most Lincoln Heights homes are rentals, and many run on electric heat. We repair those heat pumps for owners and managers, with licensed, background-checked technicians and flat prices approved before work.',
+      'Most Lincoln Heights homes are rentals, and many run on electric heat, so owners and managers are the ones who call us. We repair those heat pumps with licensed, background-checked technicians and flat prices approved before work.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Lincoln Heights?',

@@ -31,7 +31,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in North Bend',
-        body: 'Setting a ladder on a tilted yard is risky in July and far worse on frozen turf, so we bring levelers and do every climb ourselves. NOAA normals put the January low near 23°F, and once the shingles ice over, roof work waits, which makes early booking the smart move. Openings vanish through November. The visit covers a walkthrough and estimate, then you approve the design, then we hang it with fasteners chosen for wind and winter storms. Most homes need only a single day.',
+        body: 'Setting a ladder on a tilted yard is risky in July and far worse on frozen turf, so we bring levelers and do every climb ourselves. NOAA normals put the January low near 23°F, and once the shingles ice over, roof work waits, while openings vanish through November, so booking early is the smart move. The visit covers a walkthrough and estimate, then you approve the design, then we hang it with fasteners chosen for wind and winter storms. Most homes need only a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in North Bend',

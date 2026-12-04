@@ -33,11 +33,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Lincoln Heights',
-        body: 'Video from the shared line shows the owner whether one stretch or the entire lateral is at fault. A lone break or rooted coupling is normally mended in place. An outlet rusted or split in several spots is better renewed, because every fresh failure lands on all the tenants at once. If the old bore can carry it, new pipe is threaded through or the inside lined, so lawns and parking lots skip the trench. A caved-in stretch might still be dug. The owner signs off on the written figure first, we pull the permit where code requires one, and one more camera pass proves the job.',
+        body: 'Video from the shared line shows the owner whether one stretch or the entire lateral is at fault. A lone break or rooted coupling is normally mended in place. An outlet rusted or split in several spots is better renewed, because every fresh failure lands on all the tenants at once. If the old bore can carry it, new pipe is threaded through or the inside lined, so lawns and parking lots skip the trench, though a caved-in stretch might still have to be dug. The owner signs off on the written figure first, we pull the permit where code requires one, and one more camera pass proves the job.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Lincoln Heights',
-        body: 'Buildings from the 1960s and 1970s deserve a camera visit on a regular cycle, and one is the first move after a backup that keeps coming back or before buying property in the village. Clay often lasts 50 to 60 years and cast iron 50 to 75 years. In shared outlets, routine cleanouts strip grease, soap and grit and keep waste moving.',
+        body: 'Buildings from the 1960s and 1970s deserve a camera visit on a regular cycle, and one is the first move after a backup that keeps coming back or before buying property in the village. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, so lines from those decades are well into that span and worth watching. Routine cleanouts in shared outlets strip grease, soap and grit between visits and keep waste moving.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lincoln Heights Choose Us for Sewer Repair',

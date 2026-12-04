@@ -31,11 +31,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Elsmere',
-        body: 'Every recommendation follows a walkthrough of the whole system. Frequent leaks, heavy corrosion, or outdated material make full replacement better value than yet another patch. When a single branch is failing, we fix that branch and leave sound pipe alone. Anyone planning a remodel or addition should repipe while framing stands open. Houses here span so many decades that two neighbors can get opposite advice, and that is normal. We show you photos of what we found so the reasoning is plain, and scope and figure arrive in writing for your approval.',
+        body: 'Every recommendation follows a walkthrough of the whole system. Frequent leaks, heavy corrosion or outdated material make full replacement better value than yet another patch, but when a single branch is failing, we fix that branch and leave sound pipe alone. Anyone planning a remodel or addition should repipe while the framing stands open. Houses here span so many decades that two neighbors can get opposite advice, and that is normal. We show you photos of what we found so the reasoning is plain, and the scope and figure arrive in writing for your approval.',
       },
       {
         title: 'Living at Home During a Repipe in Elsmere',
-        body: 'Most families stay home throughout. Crews go room by room, keep water available wherever possible, and cut it only briefly while new lines connect. Allow a few days to a week depending on home size. Pets and kids can keep their routines, since we close off the room we are working in. You hear what is next at each stage, and work areas get swept daily.',
+        body: 'Most families stay home throughout the repipe. Crews go room by room, keep water available wherever possible, and cut it only briefly while new lines connect, so the house never sits dry for long. Allow a few days to a week depending on home size. Because we close off the room we are working in, pets and kids can keep their routines, and you hear what is next at each stage, with work areas swept daily.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'What is the cost of repiping a house in Elsmere?',
-        a: 'It follows house size, the number of fixtures and PEX versus copper. Phone guesses are unreliable, so we look first. After the walkthrough you get a written figure to approve before work starts, and financing is offered.',
+        a: 'The cost follows house size, the number of fixtures and PEX versus copper, and those vary enough from house to house that phone guesses are unreliable, so we look first. After the walkthrough you get a written figure to approve before work starts, and financing is offered.',
       },
     ],
   },

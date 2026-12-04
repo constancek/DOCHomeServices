@@ -27,11 +27,11 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Independence',
-        body: 'Open floor plans glow at noon and go flat after sunset, since one fitting ends up juggling three jobs. We separate those jobs. Worktops and the island get focused light of their own. The family room gets tiers, an even overhead wash plus accents on a mantel or built-ins. A finished basement gets uniform coverage so its far end never feels like a cave, and the garage gets matching treatment. Bedrooms and baths receive fittings chosen for looks as much as output. Whenever something goes out, try a fresh bulb and peek at the breaker panel before anything else.',
+        body: 'Open floor plans glow at noon and go flat after sunset, since one fixture ends up juggling three jobs. We separate those jobs, giving worktops and the island focused light of their own and the family room tiers, an even overhead wash plus accents on a mantel or built-ins. A finished basement gets uniform coverage so its far end never feels like a cave, and the garage gets matching treatment. Bedrooms and baths receive fixtures chosen for looks as much as output. Once it is all in, upkeep is simple: whenever something goes out, try a fresh bulb and peek at the breaker panel before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Independence',
-        body: 'Most of Independence is newer, but its mid-century houses and the handful of older homes can still hide the two classic problems. Without a bonding conductor, a ceiling box limits which fittings can hang. Without a neutral, a wall switch box leaves app-driven switches dark. Each has a remedy, and knowing which applies before you shop saves a return trip. If some room needs a dedicated circuit or rewiring, you hear why, plus its cost, at the outset. We then lay out, mount and test everything, with every splice finished to today’s code, and take out a permit whenever one applies.',
+        body: 'Most of Independence is newer, but its mid-century houses and the handful of older homes can still hide the two classic problems. A ceiling box without a bonding conductor limits which fittings can hang from it, and a wall switch box without a neutral leaves app-driven switches dark. Each has a remedy, and knowing which one applies before you shop saves a return trip. If a room turns out to need a dedicated circuit or rewiring, you hear why, along with its cost, at the outset. Once that is settled, we lay out, mount and test everything, with every splice finished to today’s code, and take out a permit whenever one applies.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Independence',
@@ -44,15 +44,15 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor lighting installation cost in Independence?',
-        a: 'Your chosen fittings account for some of it. Beyond those, cost hinges on any box upgrades, whether a dedicated circuit or rewiring comes into play, and how many rooms you include. After a walkthrough you receive one fixed figure to approve, and homeowners who qualify can spread payments.',
+        a: 'Part of it is the fittings you choose. Beyond those, cost hinges on any box upgrades, whether a dedicated circuit or rewiring comes into play, and how many rooms you include, so the number comes after a walkthrough rather than before. You then receive one fixed figure to approve, and homeowners who qualify can spread payments.',
       },
       {
         q: 'How do I pick the right lighting for each room?',
-        a: 'Picture the room in use. Cooking calls for crisp light on worktops. Unwinding in a family room calls for an overall glow you can soften. A cellar or garage calls for an even spread reaching every corner. We turn those needs into a bespoke plan, room by room.',
+        a: 'Start by picturing the room in use. Cooking calls for crisp light on worktops, unwinding in a family room calls for an overall glow you can soften, and a cellar or garage needs an even spread reaching every corner. We turn those needs into a bespoke plan, room by room.',
       },
       {
         q: 'Does an older house in Independence need special lighting work?',
-        a: 'Occasionally. Aging ceiling boxes may offer no bond, and aging switch boxes may skip the neutral, stalling many app switches. Each has a fix. Have us open one box before you buy anything, so your plan reflects what’s truly inside those walls.',
+        a: 'Occasionally. Aging ceiling boxes may offer no bond, and aging switch boxes may skip the neutral, which stalls many app switches. Each of those has a fix, but the fix changes what you should buy. Have us open one box before you buy anything, so your plan reflects what’s truly inside those walls.',
       },
     ],
   },

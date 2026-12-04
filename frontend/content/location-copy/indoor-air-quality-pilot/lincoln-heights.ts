@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'In Lincoln Heights, about three in four households rent, Census figures show, so indoor air work usually starts with an owner or manager. The median home was built in 1973. Buildings from that decade tend to have closet furnaces or air handlers, worn bath fans and filters left in too long, and the single-family houses here run similar systems. Tenants report problems in writing, and owners book the test. We price each fix before work and say so if a filter will do.',
+    'In Lincoln Heights, about three in four households rent, Census figures show, so indoor air work usually starts with an owner or manager. The median home was built in 1973, and buildings from that decade tend to have closet furnaces or air handlers, worn bath fans and filters left in too long; the single-family houses here run similar systems. When the air feels off, tenants report problems in writing and owners book the test. We price each fix before work and say so if a filter will do.',
   commonIntro:
     'In Lincoln Heights, these are the air problems tenants and owners raise most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Lincoln Heights',
-        body: 'Where an owner has several units, we test them one by one. Each reading covers dust and particles, humidity and visible moisture, with a close look at bathrooms and window frames. Then come the filter, the bath and kitchen fans, the ducts and the furnace or air handler, which in 1970s buildings often stands in a hall closet. The fix depends on the numbers, sometimes a media filter or purifier, sometimes a dehumidifier, often just a bath fan that actually moves air. Owners see a price for each item and approve it before installation.',
+        body: 'Where an owner has several units, we test them one by one, since two apartments under the same roof can read very differently. Each reading covers dust and particles, humidity and visible moisture, with a close look at bathrooms and window frames where damp shows first. After the rooms we move to the equipment: the filter, the bath and kitchen fans, the ducts and the furnace or air handler, which in 1970s buildings often stands in a hall closet. The fix follows that unit’s numbers. Sometimes it is a media filter or purifier, sometimes a dehumidifier, and often just a bath fan that actually moves air. Owners see a price for each item and approve it before installation.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment pays its way when a tenant has allergies or asthma, rooms stay musty or damp, winter air turns harsh and dry, stale air never clears, pets live in the unit, or dust is back soon after cleaning. It doesn’t when the filter is clogged; a new one may be enough. One stuffy bedroom might only need a portable unit. Mold coming from a leaking pipe or roof waits for that repair. A gas smell or carbon monoxide alarm is an emergency call. Tenants help by running fans, keeping vents clear and telling the owner when a filter looks gray.',
+        body: 'Equipment pays its way when a tenant has allergies or asthma, rooms stay musty or damp, winter air turns harsh and dry, stale air never clears, pets live in the unit, or dust is back soon after cleaning. It doesn’t when the filter is clogged, because a new one may be enough, and one stuffy bedroom might only need a portable unit. Mold coming from a leaking pipe or roof waits until that repair is made, and a gas smell or carbon monoxide alarm is an emergency call rather than an air quality visit. Day to day, tenants help by running fans, keeping vents clear and telling the owner when a filter looks gray.',
       },
       {
         title: 'Humidity and Filtration for Homes in Lincoln Heights',
-        body: 'Apartments here feel the Ohio Valley’s swing fast, damp and sticky in summer, dry once the heat comes on. A dehumidifier tied into the HVAC system stops damp air from feeding mold in bathrooms and closets. A humidifier on the system makes winter air easier on people with breathing trouble. A whole-home purifier or media filter cleans each room the unit’s ducts reach, taking out germs and pet dander.',
+        body: 'Apartments here feel the Ohio Valley’s swing fast, damp and sticky in summer, dry once the heat comes on. Equipment added to the HVAC system evens that out: a dehumidifier stops damp summer air from feeding mold in bathrooms and closets, and a humidifier makes winter air easier on people with breathing trouble. Beyond moisture, a whole-home purifier or media filter cleans each room the unit’s ducts reach, taking out germs and pet dander.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lincoln Heights Choose Us for Indoor Air Quality',

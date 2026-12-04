@@ -35,12 +35,12 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in New Miami',
-        body: 'A compact kitchen in a 1950s or 1960s house has nowhere to hide the steam, heat and grease from supper, so the cabinets and the wall behind the range wear it. We revive kitchen exhaust fans that have faded, replace the ones beyond help, and send their air out through a wall or roof. Cooking gets more bearable, and a quick wipe takes care of the counters.',
+        body: 'A compact kitchen in a 1950s or 1960s house has nowhere to hide the steam, heat and grease from supper, so the cabinets and the wall behind the range wear it. We revive kitchen exhaust fans that have faded, replace the ones beyond help, and send their air out through a wall or roof, so the grease leaves with the steam instead of settling on those cabinets. Cooking gets more bearable, and a quick wipe takes care of the counters.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Exhaust Fans',
     whyParagraph:
-      'First, a licensed electrician learns where your air ends up. Saving the fan you own wins whenever it’s the wiser route. A replacement, when needed, is wired and vented to code at a price fixed ahead of time.',
+      'First, a licensed electrician learns where your air ends up, because that shows whether the fan is worth keeping. Saving the fan you own wins whenever it’s the wiser route, and a replacement, when needed, is wired and vented to code at a price fixed ahead of time.',
     sharedFaqs: [
       {
         q: 'How much does an exhaust fan cost to fix in New Miami?',

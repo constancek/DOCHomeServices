@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Founded as a railroad suburb, Bond Hill has many houses that still carry the steel supply and cast-iron drains they were built with. Census figures place close to half the homes before 1940 and most of the rest before 1960, with doubles and small multi-family buildings among the single houses. Just under half of households rent, and tenants call the owner first. You see what failed and a written flat rate before any plaster comes off.',
   emergencyParagraph:
-    'When a supply line splits, it floods joists and plaster until the main is closed, so shut that first. In a double, one side’s burst can reach the other side’s ceiling. Damp plaster grows mold, hardest on anyone with asthma. Our plumbers reach most burst pipes the same day in Bond Hill, weekends included.',
+    'When a supply line splits, it floods joists and plaster until the main is closed, so shut that first. In a double, one side’s burst can reach the other side’s ceiling, and the damp plaster it leaves behind grows mold, which is hardest on anyone with asthma. Our plumbers reach most burst pipes the same day in Bond Hill, weekends included.',
   commonIntro:
     'Old pipe in Bond Hill usually gives warning first, in one of these forms.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Bond Hill',
-        body: 'Two materials account for most failures in Bond Hill. Threaded galvanized supply narrows with rust, the pressure sags, the water browns, and finally a thread lets go. Cast-iron stacks scale inside, then crack or rot along the bottom where waste sits, so drains slow and smell sour. Doubles and small apartment buildings put two or more households on the same joints and valves, which wear sooner. A run on an outside wall can split in a deep freeze. Caustic drain openers poured into old cast iron only hasten the rot. Different causes call for different repairs, so we identify yours first.',
+        body: 'Two materials account for most failures in Bond Hill. Threaded galvanized supply narrows with rust, the pressure sags, the water browns, and finally a thread lets go. Cast-iron stacks scale inside, then crack or rot along the bottom where waste sits, so drains slow and smell sour. A few local conditions speed that wear along: doubles and small apartment buildings put two or more households on the same joints and valves, a run on an outside wall can split in a deep freeze, and caustic drain openers poured into old cast iron only hasten the rot. Different causes call for different repairs, so we identify yours first.',
       },
       {
         title: 'Pipe Repair or Replacement in Bond Hill',
@@ -46,7 +46,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'When is it time to replace old pipe instead of repairing it in Bond Hill?',
-        a: 'When the damage is everywhere rather than in one spot. Copper put in during a later remodel usually needs one joint redone. Original steel supply narrowed throughout, or cast iron split in several places, is a replacement job for that run. You see the camera footage and both prices before choosing.',
+        a: 'When the damage is everywhere rather than in one spot. Copper put in during a later remodel usually needs only one joint redone, because the rest of that pipe is still sound. Original steel supply that has narrowed throughout, or cast iron split in several places, is a replacement job for that run, since patching one section leaves the rest to fail next. You see the camera footage and both prices before choosing.',
       },
       {
         q: 'How much plaster comes off for a leaky pipe repair in Bond Hill?',

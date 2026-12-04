@@ -4,7 +4,7 @@ export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
     'Most Elmwood Place AC repairs are in old houses and duplexes that someone rents out. Census figures put 62.3% of homes here before 1940, so central air was added long after the house went up, often with a cooling coil sitting on a gas furnace. Of those homes, 62.9% are rented, which means the landlord usually books and approves the repair while the tenant lets us in. We find what failed and give the owner a price before any work starts.',
   emergencyParagraph:
-    'Upstairs flats and prewar houses in Elmwood Place trap heat as soon as the cooling stops, which hits elderly tenants and children hardest. The National Weather Service puts Cincinnati at roughly 21 days a year topping 90 degrees. Landlords and owners can get heat pumps and central air fixed by us, most often the same day, weekends included.',
+    'Upstairs flats and prewar houses in Elmwood Place trap heat as soon as the cooling stops, which hits elderly tenants and children hardest, and the National Weather Service puts Cincinnati at roughly 21 days a year topping 90 degrees. On those days, landlords and owners can get heat pumps and central air fixed by us, most often the same day, weekends included.',
   commonIntro:
     'Most Elmwood Place homes predate 1940 and most are rented, often in two- to four-unit buildings. The calls we take most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Tenants can rule out the cheap causes before anyone is called. Where the lease permits, fit a new filter and make sure the thermostat reads cool. Your unit’s breaker is the last check. Once cold air flows again, you’re done. If it stays warm, or water pools near the indoor unit, tell the landlord, who usually arranges the repair. Owners who call us directly get the same visit: a full inspection, a clear account of what failed, then one flat price, with no work until it’s approved. We confirm the vent air is cold before leaving.',
+        body: 'Tenants can rule out the cheap causes before anyone is called. Where the lease permits, fit a new filter and make sure the thermostat reads cool, then check your unit’s breaker last. If cold air flows again after those steps, you’re done. If it stays warm, or water pools near the indoor unit, the problem is past what a tenant can sort out, so tell the landlord, who usually arranges the repair. Owners who call us directly get the same visit: a full inspection, a clear account of what failed, then one flat price, with no work until it’s approved. Before leaving, we confirm the vent air is cold.',
       },
       {
         title: 'Repair or Replace Your AC in Elmwood Place?',
-        body: 'Most Elmwood Place houses predate 1940, which tells you nothing about the air conditioner bolted on later. The condenser’s label does. A younger system missing one working part is worth the repair. Once an older compressor dies or the indoor coil leaks, new equipment usually makes more sense. Duplex owners should read the other unit’s label too: two systems installed together tend to wear out close together. The replacement permit is ours to handle. Until then, a struggling system costs money every month in extra run time and a bigger electric bill.',
+        body: 'Most Elmwood Place houses predate 1940, which tells you nothing about the air conditioner bolted on later; the condenser’s label does. A younger system missing one working part is worth the repair, but once an older compressor dies or the indoor coil leaks, new equipment usually makes more sense. Duplex owners should read the other unit’s label too, because two systems installed together tend to wear out close together. If replacement is the call, the permit is ours to handle. Putting the decision off has its own cost, since a struggling system costs money every month in extra run time and a bigger electric bill.',
       },
     ],
     whyTitle: 'Why Elmwood Place Landlords and Tenants Call Us',

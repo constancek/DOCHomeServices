@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills has two kinds of install. The Dutch Colonial, Tudor and bungalow houses are the older stock: Census figures put 41.8% of homes in the area before 1940, and those tanks sit in basements with old venting, old shutoffs and a stair to manage. The apartment buildings near Reading Road, where 69.3% of households rent, keep a tank in each unit’s closet or one heater for the building. Both get a flat price up front, and a repair instead when a repair will do.',
   emergencyParagraph:
-    'Water from the tank: close its cold inlet, then turn off the gas or breaker. Gas smell: walk out, leave every switch and the pilot alone, and call the gas company from the yard. Carbon monoxide alarm: everyone out. Babies and the sick feel a cold tap first. Most tanks get swapped the same day, weekends too.',
+    'Water leaking from the tank means closing its cold inlet and then turning off the gas or breaker. If there’s a gas smell, walk out of the house, leave every switch and the pilot alone, and call the gas company from the yard. A carbon monoxide alarm empties the house. Since babies and the sick feel a cold tap first, we swap most tanks the same day, weekends too.',
   commonIntro:
     'From the old houses to the bigger apartment buildings in Paddock Hills, these are the signs we see:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Paddock Hills',
-        body: 'The first thing people notice is recovery: the tank is hot again soon after the last shower. Temperature stays steadier, too. In an older Dutch Colonial or bungalow, the install replaces the tired parts around the tank, with new shutoff and relief valves, new supply connections and a vent run that fits the heater properly. A fresh tank sharply cuts the chance of a leak, which counts in a finished basement and even more in an upstairs apartment closet. And we size it to the household that lives there now.',
+        body: 'Recovery is what people in Paddock Hills notice first, with the tank hot again soon after the last shower and the temperature holding steadier. In an older Dutch Colonial or bungalow, the install also renews the tired parts around the tank, with new shutoff and relief valves, new supply connections and a vent run that fits the heater properly. A fresh tank sharply cuts the chance of a leak, which counts in a finished basement and counts even more in an upstairs apartment closet, and we size it to the household living there now.',
       },
       {
         title: 'Choosing the Right New Water Heater in Paddock Hills',
-        body: 'The household sets the size: people, bathrooms and the hour that uses the most hot water. The old tank doesn’t. Stay with the fuel already in the home; in Paddock Hills some homes run on gas and some on electricity, and either works. On gas we inspect the piping and the flue before pricing, because an old chimney may want a liner or new connector. Permits come from the City of Cincinnati Department of Buildings & Inspections and we handle them. The old tank goes with us. A few houses suit tankless; ask and we’ll give you a straight answer.',
+        body: 'Size comes from the household, meaning people, bathrooms and the hour that uses the most hot water, and not from the old tank. Keep whatever fuel the home already has, because some homes in Paddock Hills run on gas and some on electricity, and either works fine. With gas, we inspect the piping and the flue before pricing, since an old chimney may want a liner or a new connector. We handle the permit from the City of Cincinnati Department of Buildings & Inspections and take the old tank away. A few houses suit tankless, and if you ask, you’ll get a straight answer.',
       },
       {
         title: 'Financing a New Water Heater in Paddock Hills',
-        body: 'Financing is on offer: the credit decision is instant on approval, and early payoff carries no penalty. With the flat-rate price signed off before work starts, nobody has to put up with cold showers while saving. Landlords swapping several apartment heaters can use it too, and it can cover vent or gas line work an older house sometimes needs along with the heater.',
+        body: 'Financing is on offer, and the credit decision comes back instantly on approval, with no penalty for an early payoff. Since you sign off on the flat-rate price before work starts, nobody in the house has to put up with cold showers while saving. Landlords swapping several apartment heaters can use it as well, and it stretches to cover the vent or gas line work that an older house sometimes needs alongside the heater.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Water Heater Installation',
     whyParagraph:
-      'We install in century-old basements and in apartment closets across Paddock Hills. Licensed, insured technicians who pass background checks, a flat price approved before the work, and same-day replacement on most calls.',
+      'Across Paddock Hills, we install in century-old basements and in apartment closets. In either spot the technicians are licensed, insured and background-checked, the flat price is approved before the work, and most calls end with the tank replaced the same day.',
     sharedFaqs: [
       {
         q: 'How much will a new water heater cost in Paddock Hills?',
@@ -54,7 +54,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How do I know what size water heater a home in Paddock Hills needs?',
-        a: 'Count the people and bathrooms, then think about the hour when most hot water gets used. That decides it. A couple in a bungalow needs far less than a family of five. We go through it at the quote.',
+        a: 'Count the people and bathrooms, then think about the hour of the day when the most hot water gets drawn, because the tank has to cover that rush. A couple in a bungalow needs far less than a family of five. At the quote we work through those numbers with you.',
       },
     ],
   },

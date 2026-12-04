@@ -31,6 +31,46 @@
       "source": "/contact/",
       "destination": "/about/",
       "permanent": true
+    },
+    {
+      "source": "/services/leak-detection",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/:town",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/:town/",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/:town",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/:town/",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
     }
   ]
 }

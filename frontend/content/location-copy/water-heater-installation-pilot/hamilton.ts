@@ -4,7 +4,7 @@ export const hamilton: LocationServiceCopy = {
   localParagraph:
     'Putting in a water heater in Hamilton usually starts at the top of a steep cellar stair. Census figures show 57.7% of the city’s homes went up before 1960, so the old tank tends to share a corner with aging flue pipe, an older gas line and shutoffs that haven’t closed in years. And 45.7% of households rent, which puts plenty of installs in duplexes and apartment closets. When a part would fix the old one, we tell you. Otherwise you get one fixed figure up front.',
   emergencyParagraph:
-    'Water spreading from the tank: shut the handle on the cold pipe overhead, then the gas cock or breaker. A gas smell: leave, touch nothing electrical, relight nothing, and reach the city’s gas utility from the sidewalk. A carbon monoxide alarm: people out first. Infants, grandparents and the sick take it hardest; most tanks are swapped that day, weekends too.',
+    'If water is spreading from the tank, shut the handle on the cold pipe overhead, then the gas cock or breaker. If you smell gas, leave, touch nothing electrical, relight nothing, and reach the city’s gas utility from the sidewalk; if a carbon monoxide alarm sounds, get people out first. Infants, grandparents and the sick take the loss of hot water hardest, so most tanks are swapped that day, weekends too.',
   commonIntro:
     'In Hamilton, most replacements are gas tanks in pre-1960 basements, plus closet heaters in duplexes and apartments. These signs mean it’s time:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Hamilton',
-        body: 'Gas service is common across Hamilton, so lots of houses keep a gas heater; we pressure-test the line and check the draft on every gas install, and the breaker and wiring on electric ones. Sizing runs off headcount, the number of bathrooms and when the house fills up in the morning. We pull the city permit, and the old tank goes out on our dolly. Tankless suits only some homes here, and we’ll raise it only if yours is one. First, though, we check whether a thermocouple or gas valve would do the job for far less.',
+        body: 'Gas service is common across Hamilton, so lots of houses keep a gas heater. Before replacing one, we check whether a thermocouple or gas valve would do the job for far less. When a new heater is the answer, sizing runs off headcount, the number of bathrooms and when the house fills up in the morning. On every gas install we pressure-test the line and check the draft, and on electric ones we check the breaker and wiring. We pull the city permit, and the old tank goes out on our dolly. Tankless suits only some homes here, and we’ll raise it only if yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Hamilton',
-        body: 'An owner with one house and a landlord replacing heaters in several Hamilton duplexes can both finance. You get an instant credit decision once approved, and early payoff carries no penalty. The fixed figure is agreed before a single fitting comes loose, so nobody spends days on cold showers while the money is worked out. Ask the technician about it at the quote.',
+        body: 'An owner with one house and a landlord replacing heaters in several duplexes in Hamilton can both finance. Approved applicants get an instant credit decision, and early payoff carries no penalty. The fixed figure is agreed before a single fitting comes loose, so nobody spends days on cold showers while the money is worked out, and the technician can go over financing with you at the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Water Heater Installation',

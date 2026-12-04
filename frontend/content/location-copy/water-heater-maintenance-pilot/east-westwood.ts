@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 75.9% of homes in East Westwood are rented, with the median building from 1958. That makes most of our work here landlord work. Apartment buildings account for 39.7% of units, often with a closet heater in each flat sitting over a drain pan, and owners tend to book a whole building at once. The 1950s houses usually keep a basement tank whose drain and venting deserve attention. Every owner sees the price before we begin, and we’ll say so when a tank isn’t worth servicing.',
+    'Census figures show 75.9% of homes in East Westwood are rented, with the median building from 1958, so most of our work here is for landlords. Apartment buildings account for 39.7% of units, often with a closet heater in each flat sitting over a drain pan, and owners tend to book a whole building at once rather than going flat by flat. The 1950s houses are a different job, because they usually keep a basement tank whose drain and venting deserve attention. Whichever kind you own, you see the price before we begin, and we’ll say so when a tank isn’t worth servicing.',
   commonIntro:
     'Owners and landlords in East Westwood tend to call after one of these:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in East Westwood',
-        body: 'Each heater is emptied through its drain and rinsed till the outflow looks like tap water. Grit forms because minerals fall out of the water and pile up underneath; electric elements or a gas flame must cook through that pile, which is the hissing, the popping and early cold. Out comes the anode next, a rod whose job is rusting so the shell needn’t, and a worn-out one gets a quoted swap. We flip the relief valve’s lever and follow its discharge pipe. Electric: elements and thermostats tested. Gas: burner, pilot, venting, gas connection. Closet units add the pan and shutoff. No part goes in until the owner agrees.',
+        body: 'Each heater is emptied through its drain and rinsed till the outflow looks like tap water. Grit forms because minerals fall out of the water and pile up underneath, and electric elements or a gas flame must cook through that pile, which is where the hissing, the popping and early cold come from. Out comes the anode next, a rod whose job is rusting so the shell needn’t, and a worn-out one gets a quoted swap. We flip the relief valve’s lever and follow its discharge pipe. On electric heaters we test the elements and thermostats, and on gas units the burner, pilot, venting and gas connection. Closet units also get the pan and shutoff checked. No part goes in until the owner agrees.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'It pays for a landlord with a building of closet tanks, a working heater that has never been drained, a house just purchased with no tank history, and popping that has only started. It doesn’t pay when water seeps from the tank body. That tank needs replacing, and no flush stops a shell leak. Rusty hot water or a heater at the end of its run earns the same advice: point the money at a new one. Handy owners can drain a few buckets between visits. Plan on a yearly service, building by building if you own several.',
+        body: 'Maintenance pays off for a landlord in East Westwood with a building of closet tanks, for a working heater that has never been drained, for a house just purchased with no tank history, and for popping that has only started, since each of those points to sediment a flush can clear. It doesn’t pay when water seeps from the tank body. That tank needs replacing, because no flush stops a shell leak. Rusty hot water or a heater at the end of its run earns the same advice: point the money at a new one rather than a service. Handy owners can drain a few buckets between visits to keep sediment down, but plan on a yearly service all the same, building by building if you own several.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in East Westwood',
-        body: 'Tank heaters get the flush and anode look. A tankless unit gets descaled, cleaning solution pumped through its heat exchanger, plus a washed inlet filter. Electric heat is common in East Westwood, and electric water heaters get elements and wiring tested; gas units get burner and venting checks. Tankless only enters the conversation if you ask about it when a tank is due for replacement.',
+        body: 'Tank heaters get the flush and an anode check. A tankless unit gets descaled instead, with cleaning solution pumped through its heat exchanger, and its inlet filter washed. The fuel decides the rest of the visit. Electric heat is common in East Westwood, so many visits include testing the elements and wiring of an electric water heater, while gas units get burner and venting checks. Tankless only enters the conversation if you ask about it when a tank is due for replacement.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Westwood Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In East Westwood our days go to closet heaters stacked through apartment buildings and basement tanks below 1950s houses. Every technician is licensed, insured, background-checked and drug-tested, and owners approve a flat price first.',
+      'In East Westwood our days go to closet heaters stacked through apartment buildings and basement tanks below 1950s houses, and the technicians doing that work are licensed, insured, background-checked and drug-tested. Owners approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in East Westwood?',

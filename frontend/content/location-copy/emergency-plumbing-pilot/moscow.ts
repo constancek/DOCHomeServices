@@ -33,11 +33,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Moscow',
-        body: 'High water is the other emergency in Moscow. When the Ohio climbs high enough to flood much of the village, drains can back up and a water heater can end up standing in floodwater, and it should stay off until we check it. We repair it, replace it or install a new tank the same day when we can. Old cast-iron drains crack or clog and send wastewater up the lowest fixture, and a toilet that will not stop running over gets the same quick response. We restore safety first, then make the lasting repair.',
+        body: 'High water is the other emergency in Moscow. When the Ohio climbs high enough to flood much of the village, drains can back up and a water heater can end up standing in floodwater, and it should stay off until we check it. We repair it, replace it or install a new tank the same day when we can. Not every emergency comes from the river, though: old cast-iron drains crack or clog and send wastewater up the lowest fixture, and a toilet that will not stop running over gets the same quick response. Either way, we restore safety first, then make the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Moscow',
-        body: 'Close the main water valve first. In old houses it is usually where the service pipe comes through the wall, near the meter. A single problem fixture can be closed at its own stop instead. Leave backed-up drains alone, and keep kids and pets out of sewage and floodwater. If there is any smell of gas, leave the house and phone the gas utility or 911 once you are clear. We stay on the line meanwhile.',
+        body: 'Close the main water valve first. In old houses it is usually where the service pipe comes through the wall, near the meter, though a single problem fixture can be closed at its own stop instead. Leave backed-up drains alone, and keep kids and pets out of sewage and floodwater. If there is any smell of gas, leave the house and phone the gas utility or 911 once you are clear. While you work through these steps, we stay on the line with you.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Call Us for Emergency Plumbing',

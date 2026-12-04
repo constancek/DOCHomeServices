@@ -27,7 +27,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Over-the-Rhine',
-        body: 'Rehabs from a decade or two back left a lot of builder-grade fixtures in Over-the-Rhine, and pulling them is a fast way to make a unit feel current. With the old piece down, we see how the box is held, how the conductors have aged, and whether a ground runs to it. Code gaps get closed, then the new fixture is anchored, connected and tried at its switch. For a light that won’t come on, try a different bulb, the wall switch and the breaker, and confirm a dimmer is built for LED bulbs.',
+        body: 'Rehabs from a decade or two back left a lot of builder-grade fixtures in Over-the-Rhine, and pulling them is a fast way to make a unit feel current. With the old piece down, we see how the box is held, how the conductors have aged, and whether a ground runs to it. Code gaps get closed, then the new fixture is anchored, connected and tried at its switch. If the trouble is a light that won’t come on rather than an outdated one, try a different bulb, the wall switch and the breaker first, and confirm a dimmer is built for LED bulbs.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Over-the-Rhine',
@@ -35,7 +35,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Over-the-Rhine',
-        body: 'LED bulbs now suit most fixtures, putting out even light on modest electricity, running cool and lasting long enough that a landlord with several units feels it. A small apartment kitchen works with one ceiling light plus a pendant over the counter for chopping. Sconces up a long stair hall erase the shadowy patches a single overhead light leaves behind.',
+        body: 'LED bulbs now suit most fixtures, putting out even light on modest electricity, running cool and lasting long enough that a landlord with several units feels it in fewer trips up the ladder. Where the fixtures go matters just as much in these apartments. A small kitchen works with one ceiling light plus a pendant over the counter for chopping, and sconces up a long stair hall erase the shadowy patches a single overhead light leaves behind.',
       },
     ],
     whyTitle: 'Why Building Owners and Landlords in Over-the-Rhine Choose Us for Light Fixtures',

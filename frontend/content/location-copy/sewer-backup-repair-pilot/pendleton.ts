@@ -4,13 +4,13 @@ export const pendleton: LocationServiceCopy = {
   localParagraph:
     'In Pendleton, the small triangle between Liberty, Sycamore and Reading Road, sewer backups usually start in a lateral laid generations ago. Census figures put eight homes in ten at 1939 or earlier, with almost nothing built again until recent years, and more than three in four homes share a building with other units. So one cracked or root-filled line under a rowhouse or tenement can back up several households. You approve a written price after the camera, before work begins.',
   emergencyParagraph:
-    'Treat whatever is coming up as sewage, and keep children and pets well clear. Tell every household on that line to stop using water. If it’s still rising and the water valve can be reached safely, shut it. MSD needs to be told within 48 hours. We usually have someone there the same day in Pendleton, weekends included.',
+    'Treat whatever is coming up as sewage, and keep children and pets well clear of it. Tell every household on that line to stop using water, since anything they drain adds to what’s rising. If it’s still coming up and the water valve can be reached safely, shut it. MSD needs to be told within 48 hours, and we usually have someone there the same day in Pendleton, weekends included.',
   commonIntro:
     'Old pipe and shared buildings shape how a sewer problem shows itself in Pendleton. These four signs come up most.',
   localFaqs: [
     {
       q: 'I rent in Pendleton and the basement drain is backing up. What do I do?',
-      a: 'Let your landlord or building manager know in writing, attach a photo, and keep the taps off. ORC 5321.04 (A)(4) holds Ohio landlords to keeping the plumbing fixtures they supply safe and working. A lease dispute isn’t ours to settle; the pipe is. So the owner books the visit and okays the price.',
+      a: 'Let your landlord or building manager know in writing, attach a photo, and keep the taps off so the drain doesn’t back up further. ORC 5321.04 (A)(4) holds Ohio landlords to keeping the plumbing fixtures they supply safe and working, so the owner books the visit and okays the price. A lease dispute isn’t ours to settle; the pipe is.',
     },
     {
       q: 'Why does the cellar drain overflow first in a rowhouse in Pendleton?',
@@ -46,7 +46,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should we do right away if sewage is coming up in Pendleton?',
-        a: 'Get word to every flat on the line to hold off on water. Keep kids and animals out of the cellar, and turn off the main valve if the level is rising and you can reach it dry. Tell MSD, then phone us. Sewage-soaked carpet or drywall has to be torn out.',
+        a: 'Get word to every flat on the line to hold off on water. Keep kids and animals out of the cellar, and turn off the main valve if the level is rising and you can reach it dry. Tell MSD, then phone us. Don’t try to save carpet or drywall the sewage has soaked, because it has to be torn out.',
       },
       {
         q: 'How much does a sewer repair cost in Pendleton?',

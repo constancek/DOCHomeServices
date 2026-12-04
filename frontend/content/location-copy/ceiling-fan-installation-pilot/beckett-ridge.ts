@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'The planned community of Beckett Ridge, laid out in the 1970s around a golf course, filled in mostly through the 1980s and 90s, per Census figures. Builders then favored two-story great rooms, cathedral bedroom ceilings and wooden decks, so fan jobs here hinge on height and on damp-rated outdoor models. Roughly a quarter of homes are condos or townhouses. We look in the box first, tell you if snugging or balancing does it, and settle the price before the old fixture is unhooked.',
+    'The planned community of Beckett Ridge, laid out in the 1970s around a golf course, filled in mostly through the 1980s and 90s, per Census figures. Builders then favored two-story great rooms, cathedral bedroom ceilings and wooden decks, so fan jobs here hinge on height and on damp-rated outdoor models. Roughly a quarter of homes are condos or townhouses, where a fan job starts the same way as in a house: we look in the box first, tell you if snugging or balancing does it, and settle the price before the old fixture is unhooked.',
   commonIntro:
     'Tall family rooms, sloped bedroom ceilings and decks behind the houses produce most of these four fan signs in Beckett Ridge.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Beckett Ridge',
-        body: 'Before calling us, take a screwdriver to it. Every blade screw and the bolts holding the motor to its bracket loosen with years of spinning; tighten them, then press on the weights from the balancing bag if a sway remains. Fresh remote batteries, a turn through the pull chain, the wall switch and the direction slider round out the owner’s list. Anything up a cathedral or two-story ceiling belongs to us, since reaching it safely takes staging, as do an unrated box, new cable or switches, and a motor that hums, runs hot or makes lights blink. Recessed Lighting is ours too.',
+        body: 'Before calling us, take a screwdriver to it. Every blade screw and the bolts holding the motor to its bracket loosen with years of spinning, so tighten them, then press on the weights from the balancing bag if a sway remains. Fresh remote batteries, a turn through the pull chain, the wall switch and the direction slider round out the owner’s list. Anything up a cathedral or two-story ceiling belongs to us, since reaching it safely takes staging, as do an unrated box, new cable or switches, and a motor that hums, runs hot or makes lights blink. Recessed Lighting work is ours as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Beckett Ridge',
@@ -44,7 +44,7 @@ export const beckettRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan job in Beckett Ridge?',
-        a: 'We look at the box and the ceiling height, then quote one flat rate. Swapping in a fan-rated box, working on a two-story or sloped ceiling, running new wire or a switch, and choosing a deck-rated fan each push it up. Qualifying homeowners can finance, which helps when recessed lights go in on the same visit.',
+        a: 'We look at the box and the ceiling height first, then quote one flat rate. Swapping in a fan-rated box, working on a two-story or sloped ceiling, running new wire or a switch, and choosing a deck-rated fan each push it up. Qualifying homeowners can finance, which helps when recessed lights go in on the same visit.',
       },
       {
         q: 'Can a fan be hung safely on a vaulted ceiling?',

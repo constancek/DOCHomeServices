@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Up on the bluff over the Ohio, Villa Hills was built mostly in two stretches, one starting in the late 1960s and one running through the 1990s. Census figures give a 1981 median build year, which makes the typical plumbing middle-aged, with water heaters, valves and supply lines that have put in long service and tend to fail suddenly. Most homes are detached, and owners live in most of them. Our plumber closes off the water, pins down the failure and agrees a flat price before the repair.',
   emergencyParagraph:
-    'A tank bursting in a utility room beside a finished family room, or waste backing up into a tub where small children bathe, does more harm every hour. Hilltop houses catch the wind, and about 100 freezing nights a year can split a line in an outside wall. We reach most homes up the hill the same day, weekends included.',
+    'A tank bursting in a utility room beside a finished family room, or waste backing up into a tub where small children bathe, does more harm every hour. Winter brings its own emergencies, because hilltop houses catch the wind and about 100 freezing nights a year can split a line in an outside wall. In Villa Hills, we reach most homes up the hill the same day, weekends included.',
   commonIntro:
     'On the hilltop streets of Villa Hills, houses from the late 1960s to the 1990s call us for these four plumbing emergencies most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Villa Hills',
-        body: 'Shut the main. Look for it on the pipe that brings water into the house, generally near the heater. Nobody should use the fixtures tied to the leak. Pull rugs back, carry electronics somewhere dry and keep little ones and animals away from anything that backed up. A gas smell means getting out first and phoning the gas utility or 911 from outside. A plumber can coach you on the phone.',
+        body: 'Shut the main first. Look for it on the pipe that brings water into the house, generally near the heater. Once it’s closed, nobody should use the fixtures tied to the leak, since that only sends more water toward the break. Pull rugs back, carry electronics somewhere dry and keep little ones and animals away from anything that backed up. A gas smell changes the order: get out first and phone the gas utility or 911 from outside. While you wait, a plumber can coach you on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Call Us for Emergency Plumbing',

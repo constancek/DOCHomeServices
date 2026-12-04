@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'Norwood’s housing is far older than Hamilton County’s as a whole, and its wiring shows it. Census figures put 66.5% of the city’s homes at 1939 or earlier, against 25.4% countywide, and 26.5% of homes sit in two- to four-unit buildings. So a Norwood inspection often means fuse boxes, ungrounded outlets, cloth-covered wire and separate panels per unit that were updated at different times. We check the full system, give you a written report, and quote each repair before anything is done.',
+    'Norwood’s housing is far older than Hamilton County’s as a whole, and its wiring shows it. Census figures put 66.5% of the city’s homes at 1939 or earlier, against 25.4% countywide, and 26.5% of homes sit in two- to four-unit buildings. So an inspection in Norwood often means fuse boxes, ungrounded outlets, cloth-covered wire and separate panels per unit that were updated at different times. We check the full system, give you a written report, and quote each repair before anything is done.',
   commonIntro:
     'In Norwood’s two-families and pre-war single homes, the same problems come up again and again:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const norwood: LocationServiceCopy = {
     },
     {
       q: 'Does Norwood require an electrical inspection before I sell?',
-      a: 'No law in Ohio requires one to sell a house. Booking one anyway means the wiring questions on a pre-war Norwood house get answered early. If a buyer, lender or insurer asks for a written report, you’ll have one, and you’ll know about any repairs before they come up in a negotiation.',
+      a: 'No law in Ohio requires one to sell a house. Booking one anyway means the wiring questions on a pre-war house in Norwood get answered early. If a buyer, lender or insurer asks for a written report, you’ll have one, and you’ll know about any repairs before they come up in a negotiation.',
     },
   ],
   overrides: {
@@ -36,7 +36,7 @@ export const norwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Norwood Homeowners and Landlords Call Us',
     whyParagraph:
-      '52.5% of Norwood homes are rented, many in doubles with two panels to check. We send licensed, insured electricians who have passed background checks and drug tests, and we’ve been family owned since 1993.',
+      '52.5% of Norwood homes are rented, many in doubles with two panels to check, so owners need electricians they can send into occupied units. Ours are licensed and insured and have passed background checks and drug tests, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Norwood?',

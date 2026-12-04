@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'In Evendale, a storm’s biggest cost is often the surge, with the furnace board and other electronics ruined while the meter and mast look untouched. The typical home in the village was built in 1982, Census figures show, and they are all detached houses, so whatever breaks from the meter box inward is the owner’s to fix. A limb can still land on the service drop of a newer house. We photograph the damage and settle the price before anything starts.',
+    'In Evendale, a storm’s biggest cost is often the surge, with the furnace board and other electronics ruined while the meter and mast look untouched. The typical home in the village was built in 1982, Census figures show, and they are all detached houses, so whatever breaks from the meter box inward is the owner’s to fix. Newer construction doesn’t rule out physical damage either, because a limb can still land on the service drop of a newer house. Whatever the storm did, we photograph the damage and settle the price before anything starts.',
   emergencyParagraph:
     'When a storm knocks the power out in Evendale, the furnace or air conditioner quits and the sump pump follows, usually mid-storm. Leave a fallen line to 911 and Duke Energy Ohio, and nobody should walk anywhere near it. The morning after gets booked solid, though we still reach most houses in the village by evening, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Evendale',
-        body: 'The street is lit again and your house isn’t, which almost always means storm damage to something you own. Duke Energy Ohio takes care of the poles, the line running in and the meter. You take care of everything after it, the meter box, mast, weatherhead and panel, and the box is the item owners least expect. The crew brings its line back and leaves damaged equipment unplugged. We photograph it, repair it, take the electrical permit out through The Inspection Bureau, Inc., meet the inspector and line up the reconnect.',
+        body: 'The street is lit again and your house isn’t, which almost always means storm damage to something you own. Duke Energy Ohio takes care of the poles, the line running in and the meter. You take care of everything after it, the meter box, mast, weatherhead and panel, and the box is the item owners least expect. So when the crew brings its line back, it leaves damaged equipment on your side unplugged. Our job starts there. We photograph it, repair it, take the electrical permit out through The Inspection Bureau, Inc., meet the inspector and line up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Evendale',
@@ -37,7 +37,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Evendale',
-        body: 'Lightning near the line forces a spike into the house, and a newer home here has plenty of electronics for it to find. The furnace board, a heat pump’s inverter, the oven and the TVs usually go first. A whole-home surge protector at the panel is the least expensive protection we sell, and a storm repair to the service is the natural moment to fit one.',
+        body: 'Lightning near the line forces a spike into the house, and a newer home here has plenty of electronics for it to find. The furnace board, a heat pump’s inverter, the oven and the TVs usually go first. A whole-home surge protector at the panel is the least expensive protection we sell against that kind of spike, and since a storm repair already has us working on the service, that is the natural moment to fit one.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Call Us After a Storm',
@@ -54,7 +54,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'How soon can you get to Evendale after a storm?',
-        a: 'Phone before anyone clears the yard. Half the region rings on the morning after, and we visit in the order calls land. Most houses in the village still see us that day, weekends included, and the repair itself typically fits in a single day.',
+        a: 'Most houses in the village still see us that same day, weekends included. Half the region rings on the morning after a storm and we visit in the order calls land, so phone before anyone clears the yard. The repair itself typically fits in a single day.',
       },
     ],
   },

@@ -12,7 +12,7 @@ export const westEnd: LocationServiceCopy = {
     },
     {
       q: 'My rented townhouse in the West End has a rumbling heater. Who calls you?',
-      a: 'The landlord or property manager does. Write down when the rumbling happens and send it to them. That sound is usually grit packed on the bottom of the tank, and flushing clears it. If the complex shares one big heater, servicing it is management’s job. Leaks or a gas smell are urgent: report those immediately.',
+      a: 'The landlord or property manager does, so write down when the rumbling happens and send it to them. That sound is usually grit packed on the bottom of the tank, and a flush clears it. If the complex shares one big heater, servicing it falls to management anyway. Leaks or a gas smell are a different matter and urgent, so report those immediately.',
     },
   ],
   overrides: {
@@ -27,20 +27,20 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in the West End',
-        body: 'Cellar or closet, the visit starts by emptying the tank and flushing until the grit stops coming. That grit is minerals from the city water, settled into a layer the burner or elements have to heat through, which makes a tank bang and shortens the hot water. Then the anode gets pulled and judged; it’s the rod that rusts on the tank’s behalf, and a spent one gets a price. The pressure-relief valve is opened and its pipe traced. On gas, we check the flame, pilot, flue and gas cock; on electric, each element and its thermostat. Old rowhouse shutoffs get tried, closet pans inspected. You approve repairs first.',
+        body: 'Cellar or closet, the visit starts by emptying the tank and flushing until the grit stops coming. That grit is minerals from the city water, settled into a layer the burner or elements have to heat through, which makes a tank bang and shortens the hot water. Next the anode gets pulled and judged; it’s the rod that rusts on the tank’s behalf, and a spent one gets a price. We open the pressure-relief valve and trace its pipe, then check the flame, pilot, flue and gas cock on a gas heater, or each element and its thermostat on an electric one. Old rowhouse shutoffs get tried and closet pans inspected, and you approve any repair first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In the West End the visit pays off for landlords most of all: a row of rentals whose heaters nobody has drained, a building bought with no paperwork, a tenant reporting new popping. It also suits an owner-occupied rowhouse with a working tank and no service history. It doesn’t suit a tank with water coming through the shell; no flush stops that, and the heater needs replacing. Rust-colored hot water, or a heater plainly near its end, gets the same advice: save the money for a new one. A handy owner can drain off a bucket between our visits. We suggest servicing yearly.',
+        body: 'In the West End the visit pays off for landlords most of all, whether that’s a row of rentals whose heaters nobody has drained, a building bought with no paperwork or a tenant reporting new popping. It also suits an owner-occupied rowhouse with a working tank and no service history. It doesn’t suit a tank with water coming through the shell, because no flush stops that and the heater needs replacing. Rust-colored hot water, or a heater plainly near its end, gets the same advice: save the money for a new one. For tanks worth keeping, a handy owner can drain off a bucket between our visits, and we suggest servicing yearly.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in the West End',
-        body: 'Heat in the West End splits nearly evenly between gas and electric, so both kinds of tank come up. Gas tanks get the burner, pilot and venting looked at after the flush and anode check; electric tanks get their elements and thermostats tested. A tankless heater is descaled, meaning a cleaning solution is pumped through the heat exchanger, and its inlet screen rinsed. When a cellar tank finally gives out, tankless is one choice among several.',
+        body: 'Heat in the West End splits nearly evenly between gas and electric, so both kinds of tank come up. Gas tanks get the burner, pilot and venting looked at after the flush and anode check; electric tanks get their elements and thermostats tested. A tankless heater is descaled, meaning a cleaning solution is pumped through the heat exchanger, and its inlet screen rinsed. When a cellar tank finally gives out and service can’t help, tankless is one choice among several for the replacement.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in the West End Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Rowhouse cellars near Betts-Longworth and closet heaters in newer townhouses are most of what we service in the West End. Licensed, insured technicians, all background-checked and drug-tested, and a flat price you agree to first.',
+      'Rowhouse cellars near Betts-Longworth and closet heaters in newer townhouses are most of what we service in the West End. Both get licensed, insured technicians, all background-checked and drug-tested, and a flat price you agree to first.',
     sharedFaqs: [
       {
         q: 'What will a water heater service cost in the West End?',

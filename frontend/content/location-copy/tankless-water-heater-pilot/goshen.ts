@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'The old center of Goshen, around SR 28, is older than people expect: Census figures show 35.1% of homes there predate 1940, and nearly a quarter heat with fuel oil, so not every house has a gas line to tap. Without gas, the choice is an electric tankless unit, which often needs panel work in an older house. With gas, plan on a new vent and usually a bigger supply line. Out in the wider township, newer houses are simpler. The quote is fixed before work begins.',
+    'The old center of Goshen, around SR 28, is older than people expect: Census figures show 35.1% of homes there predate 1940, and nearly a quarter heat with fuel oil, so not every house has a gas line to tap. That splits the tankless choice in two. Without gas, the answer is an electric tankless unit, which often needs panel work in an older house; with gas, plan on a new vent and usually a bigger supply line. Out in the wider township, newer houses are simpler on both counts, and whichever applies to yours, the quote is fixed before work begins.',
   emergencyParagraph:
-    'Unit leaking: shut the cold valve under it, then fuel or breaker. A gas smell sends everyone outside, no switch touched, nothing relit; call the utility from the yard. Carbon monoxide alarm: clear the house. No hot water is hardest on infants, grandparents and the sick. We usually arrive the same day, weekends too.',
+    'If the unit is leaking, shut the cold valve under it, then the fuel or breaker. A gas smell sends everyone outside, with no switch touched and nothing relit, and you call the utility from the yard. If a carbon monoxide alarm sounds, clear the house. No hot water is hardest on infants, grandparents and the sick, and in Goshen we usually arrive the same day, weekends too.',
   commonIntro:
     'Tankless calls around Goshen usually come from one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Goshen',
-        body: 'In the old center of Goshen, a house heated by oil may have no gas service at all, which narrows the choice to an electric tankless model and puts the breaker box in charge. Where gas is there, the job is a dedicated flue through the wall and, often, a heavier fuel line. Either way the unit heats water as it’s drawn and mounts on a wall. Size follows how many taps and appliances run together. Clermont County Public Health issues the plumbing permit; we file it. One or two people with a working tank should keep it.',
+        body: 'In the old center of Goshen, a house heated by oil may have no gas service at all, which narrows the choice to an electric tankless model and puts the breaker box in charge of what’s possible. Where gas is there, the job is a dedicated flue through the wall and, often, a heavier fuel line. Either way the unit heats water as it’s drawn and mounts on a wall, and its size follows how many taps and appliances run together. Clermont County Public Health issues the plumbing permit, which we file. For one or two people with a working tank, though, keeping that tank is the better call.',
       },
       {
         title: 'Tankless Water Heater Repair in Goshen, and When You Don’t Need It',
-        body: 'Look at the fuel valve and the breaker first. A gas model still draws house current for its board and igniter, so a GFCI trip or a power flicker leaves it dark. Cold water enters through a little screen that clogs with grit; rinse it. A tap opened a sliver may not register as demand, and a cold few seconds when one shower follows another is normal. Fault codes that return, temperature that won’t settle, a unit quitting partway through a shower, ignition or flame sensor faults, scale, or a drip at the unit are ours. We quote both a fix and a replacement.',
+        body: 'Look at the fuel valve and the breaker first. Even a gas model draws house current for its board and igniter, so a GFCI trip or a power flicker leaves it dark. Next, rinse the little screen where cold water enters, since grit clogs it. Some things that feel like faults are not: a tap opened a sliver may not register as demand, and a cold few seconds when one shower follows another is normal. Fault codes that return, temperature that won’t settle, a unit quitting partway through a shower, ignition or flame sensor faults, scale, or a drip at the unit are ours, and we quote both a fix and a replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Goshen',
@@ -42,11 +42,11 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Older houses on oil or electric heat, plus newer homes across the township, make up our tankless work in Goshen. Flat-rate pricing approved first, licensed and insured technicians, and we make it right, or you don’t pay.',
+      'Our tankless work in Goshen splits between older houses on oil or electric heat and newer homes across the township. In both, you approve a flat-rate price first, the technicians are licensed and insured, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Goshen?',
-        a: 'Expect one fixed quote to sign off before work. Fuel type, any change to the gas line, flue or breaker box, and where it hangs make the number. With no gas in an older house, panel work is usually the big line. Financing is available, with an instant credit decision on approval.',
+        a: 'You get one fixed quote to sign off before work, and the number depends on the fuel type, any change to the gas line, flue or breaker box, and where the heater hangs. In an older house with no gas, an electric unit usually needs panel work, and that tends to be the big line. Financing is available if you would rather spread it out, with an instant credit decision on approval.',
       },
       {
         q: 'Would a tankless water heater make sense for my home in Goshen?',

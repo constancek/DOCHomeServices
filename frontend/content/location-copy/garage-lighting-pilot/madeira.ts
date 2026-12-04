@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'In Madeira, the 1950s were the biggest building decade by Census figures, and the garages from that boom tend to be attached one-car or two-car units with a single ceiling light by the opener. They made sense when the garage held a sedan. Now they hold bikes, the mower and a workbench, and the light quits halfway across. Almost every home is a detached house its owner lives in. We check how you use the garage and its circuit, then price it.',
+    'In Madeira, the 1950s were the biggest building decade by Census figures, and the garages from that boom tend to be attached one-car or two-car units with a single ceiling light by the opener. That made sense when the garage held a sedan. Now it holds bikes, the mower and a workbench, and the light quits halfway across. Almost every home is a detached house its owner lives in, so the person calling us is usually the one working out there. We check how you use the garage and what its circuit can carry, then price it.',
   commonIntro:
     'Owners in Madeira usually call us after running into one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Madeira',
-        body: 'Swapping a mid-century garage over to LED buys you more light from less electricity, almost no heat and years between replacements, so nobody balances on a stepladder over the car every winter. Cold-rated matters in an unheated garage in Madeira, where NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F and an underrated LED can flicker or sit dark. Shop-style, flat panel or utility fixtures all work here at about 4000K. A light that quits gets a new bulb and a switch and breaker check first. We study the layout and wiring, then hang, connect and test to code.',
+        body: 'Swapping a mid-century garage over to LED buys you more light from less electricity, almost no heat and years between replacements, so nobody balances on a stepladder over the car every winter. In an unheated garage in Madeira, the fixtures need to be cold-rated, because NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F, and an underrated LED can flicker or sit dark in that cold. Shop-style, flat panel or utility fixtures all work here at about 4000K. We study the layout and wiring, then hang, connect and test to code. If a light quits later, it gets a new bulb and a switch and breaker check first.',
       },
       {
         title: 'Garage Lighting Layouts in Madeira',
-        body: 'A one-car garage needs light along the walls, not just over the hood of the car. We spread several fixtures across the ceiling so the bench, the shelving and the door to the house all get even light, and the middle fixture stops throwing your shadow on whatever you’re working on. Many garages in Madeira also hold the mower, the bikes and the holiday bins, so we light the corners where those live. Clear light cuts trips over stored gear and tools. Most installs take a few hours.',
+        body: 'A one-car garage needs light along the walls, not just over the hood of the car. We spread several fixtures across the ceiling so the bench, the shelving and the door to the house all get even light, and the middle fixture stops throwing your shadow on whatever you’re working on. Many garages in Madeira also hold the mower, the bikes and the holiday bins, so we light the corners where those live, and that clear light cuts trips over stored gear and tools. Most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Madeira',

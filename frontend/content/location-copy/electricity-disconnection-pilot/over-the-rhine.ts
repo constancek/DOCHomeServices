@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, a disconnection might darken one flat or a whole building on a shared meter bank, and either way the order is fixed. Our licensed electrician repairs what the owner owns, an inspector nearly always signs it, and then the utility reconnects. Census figures put seven homes in ten at 1939 or earlier and more than eight in ten in buildings with at least two units, so first-generation panels and sockets that ran hot for decades are no surprise. The written price comes after the diagnosis.',
+    'In Over-the-Rhine, a disconnection might darken one flat or a whole building on a shared meter bank. Census figures put seven homes in ten at 1939 or earlier and more than eight in ten in buildings with at least two units, so first-generation panels and sockets that ran hot for decades are no surprise when we open things up. Whatever the size of the outage, the order of the work is fixed. Our licensed electrician repairs what the owner owns, an inspector nearly always signs it, and then the utility reconnects. The written price comes after the diagnosis.',
   emergencyParagraph:
     'One dead service can leave every flat in a building without heat or cooling, and the cellar sump pump stops at the same moment. Keep well back from any meter box hanging off the brick. A downed line means 911 first, then Duke Energy Ohio. In Over-the-Rhine, we reach most calls the same day, Saturdays and Sundays too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Over-the-Rhine',
-        body: 'Long-idle buildings in Over-the-Rhine, whether emptied for a rehab or waiting on tenants, get a cautious restart, since panels and grounding from that era can be far adrift of code. Sometimes a short check is enough, sometimes new panels are due, and the owner is told which before work begins. Refitting old equipment carries the same labour, permit and inspection as a right-sized modern service, so the owner sees both figures.',
+        body: 'Long-idle buildings in Over-the-Rhine, whether emptied for a rehab or waiting on tenants, get a cautious restart, since panels and grounding from that era can be far adrift of code. Sometimes a short check is enough and sometimes new panels are due, and the owner is told which before work begins. When it comes down to a choice, refitting old equipment carries the same labor, permit and inspection as a right-sized modern service, so the owner sees both figures side by side.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Choose Us for Disconnection Repair',

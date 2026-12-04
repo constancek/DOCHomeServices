@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Monfort Heights has a spread of housing, from postwar ranches to recent subdivisions. Census figures put the median year built at 1975, and about four in five homes are lived in by their owners. The older ones are drafty, with basements that run damp and ducts that push dust around. The newer, tighter ones trap stale air and cooking smells, so ventilation comes up more there. Expect a test before any recommendation, a flat price before work, and a straight answer if replacing the filter is enough.',
+    'Monfort Heights has a spread of housing, from postwar ranches to recent subdivisions. Census figures put the median year built at 1975, and about four in five homes are lived in by their owners. The older ones are drafty, with basements that run damp and ducts that push dust around. The newer, tighter ones trap stale air and cooking smells, so ventilation comes up more there. Because the two kinds of house go wrong in opposite ways, expect a test before any recommendation, a flat price before work, and a straight answer if replacing the filter is enough.',
   commonIntro:
     'Owners in Monfort Heights tend to call us about one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Along North Bend Road, the houses that benefit most hold someone with allergies or asthma, a retriever that sheds year-round, a basement with that unmistakable mildew smell, or winter air so dry the kids get shocked by every doorknob. A newer house that smells stale by evening qualifies too. A clogged filter doesn’t justify anything; replace it and see if the problem goes away. If water is getting in, the leak gets fixed before the dehumidifier. One stuffy room may only need a portable unit. Between visits, change dirty filters, run exhaust fans and keep furniture off the registers.',
+        body: 'Along North Bend Road, the houses that benefit most hold someone with allergies or asthma, a retriever that sheds year-round, a basement with that unmistakable mildew smell, or winter air so dry the kids get shocked by every doorknob. A newer house that smells stale by evening qualifies too. Before any equipment, replace a clogged filter and see if the problem goes away, since a dirty filter alone doesn’t justify anything. If water is getting in, the leak gets fixed before the dehumidifier, and one stuffy room may only need a portable unit. Between visits, change dirty filters, run exhaust fans and keep furniture off the registers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Monfort Heights',
-        body: 'West side summers are sticky, and houses dry out once the furnace has run a few weeks. A dehumidifier on the system handles damp basements and muggy stretches, and a humidifier on the furnace eases the dry heating season. A whole-home purifier or media filter cleans the air in every room the ducts serve, removing dust, pet dander and mold spores before they settle.',
+        body: 'West side summers are sticky, and houses dry out once the furnace has run a few weeks, so the air swings between too damp and too dry over the year. A dehumidifier on the system handles damp basements and muggy stretches, and a humidifier on the furnace eases the dry heating season. Humidity is only part of it, though: a whole-home purifier or media filter cleans the air in every room the ducts serve, removing dust, pet dander and mold spores before they settle.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'What are common signs of poor indoor air?',
-        a: 'Allergies that are worse indoors top the list, followed by a stale or musty smell and dust that’s back soon after cleaning. Condensation on windows and dry, scratchy winter air are signs too. In older houses here it’s usually the basement smell; in newer ones, the sweating windows.',
+        a: 'Allergies that are worse indoors top the list, followed by a stale or musty smell and dust that’s back soon after cleaning. Condensation on windows and dry, scratchy winter air are signs too. Which one shows up tends to follow the age of the house: in older houses here it’s usually the basement smell, and in newer ones, the sweating windows.',
       },
       {
         q: 'How often do I need to change my furnace filter?',

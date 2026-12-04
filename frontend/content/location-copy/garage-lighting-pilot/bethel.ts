@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Off Main Street and Plane Street, plenty of lots in Bethel run back to a detached garage, and the light inside is often one bare bulb hung from a rafter on wire someone ran from the house generations back. Census figures date the median home in Bethel to 1958, and roughly a quarter predate 1940. Renters fill about half the homes, mostly in small apartment blocks with no garage. Before quoting, we ask what happens in your garage and test that old feed, then name a firm price.',
+    'Off Main Street and Plane Street, plenty of lots in Bethel run back to a detached garage, and the light inside is often one bare bulb hung from a rafter on wire someone ran from the house generations back. Census figures date the median home in Bethel to 1958, and roughly a quarter predate 1940. Renters fill about half the homes, mostly in small apartment blocks with no garage, so most garage jobs here are for owners of those older detached houses. Before quoting, we ask what happens in your garage and test that old feed, then name a firm price.',
   commonIntro:
     'Most calls from Bethel about garage light trace back to something on this short list.',
   localFaqs: [

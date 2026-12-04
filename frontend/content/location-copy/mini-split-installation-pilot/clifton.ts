@@ -35,7 +35,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Clifton',
-        body: 'In a large house in Clifton, the second and third floors often go multi-zone, with a head in each bedroom and one condenser behind the house. A single attic room or one apartment usually needs only single-zone, its own head and condenser. Loads are calculated room by room for a Cincinnati summer; when a head is oversized it satisfies the thermostat before the moisture is out, and the room feels clammy. We mount heads up by the ceiling where bookshelves and drapes won’t block them, and a wall bracket suits a cramped side yard. A dedicated circuit is required, and Duke Energy is only called for a service upgrade.',
+        body: 'In a large house in Clifton, the second and third floors often go multi-zone, with a head in each bedroom and one condenser behind the house. A single attic room or one apartment usually needs only single-zone, its own head and condenser. Loads are calculated room by room for a Cincinnati summer, because when a head is oversized it satisfies the thermostat before the moisture is out, and the room feels clammy. Placement matters as much as size, so we mount heads up by the ceiling where bookshelves and drapes won’t block them, and a wall bracket suits a cramped side yard. A dedicated circuit is required, and Duke Energy is only called for a service upgrade.',
       },
       {
         title: 'Financing a Mini-Split in Clifton',
@@ -44,7 +44,7 @@ export const clifton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We know how to route line sets in plaster-wall houses and brick buildings without wrecking them, and we schedule rental work around tenants. Licensed, insured, background-checked and drug-tested technicians, family owned since 1993.',
+      'We know how to route line sets in plaster-wall houses and brick buildings without wrecking them, and we schedule rental work around tenants. Our technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Clifton?',

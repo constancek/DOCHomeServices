@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, the call we get most is a toilet worn out by a busy family. Census figures date just over half the homes here to 1939 or earlier, so plenty of bathrooms still use fixtures installed generations back. Single houses make up about half, while two-families and small apartment buildings account for much of the remainder, and close to half of households rent. Taps drip, tubs drain slowly and upstairs seepage stains downstairs ceilings. We identify the worn piece and quote one flat price before starting.',
+    'In Pleasant Ridge, the call we get most is a toilet worn out by a busy family. Census figures date just over half the homes here to 1939 or earlier, so plenty of bathrooms still use fixtures installed generations back. Single houses make up about half, while two-families and small apartment buildings account for much of the remainder, and close to half of households rent. In fixtures that old and that busy, taps drip, tubs drain slowly and upstairs seepage stains downstairs ceilings. We identify the worn piece and quote one flat price before starting.',
   emergencyParagraph:
-    'A toilet overflowing during the school-morning rush or a supply tube splitting under a vanity can flood the bathroom and drip into the room below, spreading by the hour. Older relatives slip on wet tile. Close the main. Lines inside outer walls can freeze in a deep cold snap. Most are fixed the same day, weekends included.',
+    'A toilet overflowing during the school-morning rush or a supply tube splitting under a vanity can flood the bathroom and drip into the room below, spreading by the hour, and older relatives slip on the wet tile. Close the main first. In a deep cold snap the risk shifts to lines inside outer walls, which can freeze. Most are fixed the same day, weekends included.',
   commonIntro:
     'Pleasant Ridge, centered on Montgomery Road and Ridge Avenue, is full of busy family houses and two-families, and these clues bring people to us:',
   localFaqs: [
@@ -37,20 +37,20 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Pleasant Ridge',
-        body: 'Low flow at only one faucet usually traces to a clogged aerator. Low flow throughout a prewar house points to the line bringing water in. A tub that chokes every few weeks may have a trap issue or a blockage farther down, and we determine which. Combined with balanced pressure and periodic checkups, that keeps a repair holding in a house that gets this much daily use.',
+        body: 'Low flow at only one faucet usually traces to a clogged aerator, while low flow throughout a prewar house points to the line bringing water in. A tub that chokes every few weeks may have a trap issue or a blockage farther down, and we determine which before clearing it. Fixing the real cause, along with balanced pressure and periodic checkups, is what keeps a repair holding in a house that gets this much daily use.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who hunt for the reason a fixture keeps breaking, explain it without jargon and set one flat price before work. Most repairs in Pleasant Ridge are completed during one visit, usually that same day.',
+      'Our licensed plumbers hunt for the reason a fixture keeps breaking, explain it without jargon and set one flat price before work. Most repairs in Pleasant Ridge are completed during one visit, usually that same day.',
     sharedFaqs: [
       {
         q: 'What kinds of problems does plumbing repair cover in Pleasant Ridge?',
-        a: 'Tanks that run, seep or clog, dripping taps, tired shower and tub valves, slow lavatories, pressure that sags or wobbles, leaks concealed in walls and connections for dishwashers or laundry machines. Sewer line work and repiping are separate services, and you’ll hear right away if that’s what turns up.',
+        a: 'It covers tanks that run, seep or clog, dripping taps, tired shower and tub valves, slow lavatories, pressure that sags or wobbles, leaks concealed in walls and connections for dishwashers or laundry machines. Sewer line work and repiping are separate services, and if either turns up while we’re working, you’ll hear right away.',
       },
       {
         q: 'How is the cost of a plumbing repair set in Pleasant Ridge?',
-        a: 'By your home and the labor. We diagnose first, then quote one flat figure. Rebuilding a toilet in a single house and chasing water between floors of a two-family cost different amounts. Work begins only after you approve, and the price holds from then on.',
+        a: 'Your home and the labor it takes set it. We diagnose first, then quote one flat figure, because rebuilding a toilet in a single house and chasing water between floors of a two-family cost different amounts. Work begins only after you approve, and the price holds from then on.',
       },
       {
         q: 'Does plumbing repair include toilet work in Pleasant Ridge?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Between the last two censuses, the population went from 5,379 to 7,416 in Union, and the plumbing problems here are the ones young houses have. Around four in five homes date from after 2000, so worn-out fixtures are rare. Instead we find compression nuts that were never snugged, shower valves that run scalding then cold, washer hoses that have split and toilets in busy family houses that won’t shut off. Most homes are owner-occupied. You get a fixed price once we’ve found the cause.',
+    'Between the last two censuses, the population went from 5,379 to 7,416 in Union, and the plumbing problems here are the ones young houses have. Around four in five homes date from after 2000, so worn-out fixtures are rare. Instead we find compression nuts that were never snugged, shower valves that run scalding then cold, washer hoses that have split and toilets in busy family houses that won’t shut off. Most homes are owner-occupied, so it is usually the household itself that calls, and you get a fixed price once we’ve found the cause.',
   emergencyParagraph:
-    'A loose line under an upstairs vanity, or a toilet running over, will soak the drywall ceiling below and keep spreading by the hour. Shut the main and keep older relatives off the slick floor. Pipes in outside walls can freeze after the usual first freeze near October 25. Most repairs get done that same day, weekends too.',
+    'A loose line under an upstairs vanity, or a toilet running over, will soak the drywall ceiling below and keep spreading by the hour, so shut the main first and keep older relatives off the slick floor. Cold adds its own risk, since pipes in outside walls can freeze after the usual first freeze near October 25. Most repairs get done that same day, weekends too.',
   commonIntro:
     'Out in the newer neighborhoods of Union, nearly every plumbing call starts with one of these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Union',
-        body: 'In houses this young, the trouble is rarely age. It is usually something from the build that shows itself years on. A nut under a vanity backs off, a shower valve went in without a working balance, or the washer was connected with a rubber hose that has since cracked. Toilets in houses full of kids wear their flappers and fill valves out first. Those parts travel with us, so most repairs finish in a single visit. Before we leave, we explain what failed and how to stop a repeat, then run the fixture and tidy up.',
+        body: 'In houses this young, the trouble is rarely age. It is usually something from the build that shows itself years on: a nut under a vanity backs off, a shower valve went in without a working balance, or the washer was connected with a rubber hose that has since cracked. Daily use takes its toll too, and toilets in houses full of kids wear out their flappers and fill valves first. Since those parts travel with us, most repairs finish in a single visit. Before we leave, we explain what failed and how to stop a repeat, then run the fixture and tidy up.',
       },
       {
         title: 'Plumbing Leak Repair in Union',
@@ -50,7 +50,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'How does plumbing repair pricing work in Union?',
-        a: 'Before we begin, you get one price based on the house and the job. We find the cause and explain it, then you decide. If you’d rather not go ahead, we touch nothing, and if the job runs longer than we planned, the price stays put.',
+        a: 'You get one price before we begin, based on the house and the job. We find the cause first and explain it, so the price you decide on matches the actual problem. If you’d rather not go ahead, we touch nothing, and if the job runs longer than we planned, the price stays put.',
       },
       {
         q: 'Do you repair running or leaking toilets in Union?',

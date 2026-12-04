@@ -4,7 +4,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'In Pleasant Ridge, a worn original lateral sits behind most sewer repairs we see. By Census count, just over half the housing on this ridge predates 1940, and another fifth arrived between 1940 and 1959, so clay bells and cast-iron hubs under these yards have taken decades of root pressure and rust. Detached houses make up about half, two-families are plentiful, and around four households in ten rent. Our plumber scopes the lateral first, and nothing gets excavated until you sign a fixed written price.',
   emergencyParagraph:
-    'If a lateral breaks in Pleasant Ridge and sewage spreads over the basement floor, children and anyone with a fragile immune system should stay upstairs, and the household should hold off on showers, laundry and flushing. MSD expects City of Cincinnati residents to log a backup inside 48 hours. On most calls our plumbers arrive that same day, Saturdays included.',
+    'If a lateral breaks in Pleasant Ridge and sewage spreads over the basement floor, children and anyone with a fragile immune system should stay upstairs, and the household should hold off on showers, laundry and flushing so no more water heads down the broken line. Report it promptly too, since MSD expects City of Cincinnati residents to log a backup inside 48 hours. On most calls our plumbers arrive that same day, Saturdays included.',
   commonIntro:
     'Across the pre-war houses and two-families on this ridge, a lateral nearing its end tends to announce itself like this.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Pleasant Ridge',
-        body: 'On this ridge, a house older than 1960 earns a scope every couple of years, and the same goes for a purchase or a lateral that has backed up twice. Between visits, a booked cleanout rods grease and debris out of the pipe, and in a two-family it protects both flats in one trip. Hold on to each recording so changes stand out.',
+        body: 'On this ridge, a house older than 1960 earns a scope every couple of years, and the same goes for a purchase or a lateral that has backed up twice. Between visits, a booked cleanout rods grease and debris out of the pipe, and in a two-family it protects both flats in one trip. Hold on to each recording, because setting one scope beside the last is how changes in the pipe stand out.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Pleasant Ridge Choose Us for Sewer Repair',
@@ -46,7 +46,7 @@ export const pleasantRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs mean the lateral is failing in Pleasant Ridge?',
-        a: 'Symptoms that travel. A toilet chuckling while laundry drains, grey water seeping up through the basement floor drain or the whole house draining sluggishly at once all trace back to the lateral rather than a single fixture. In a two-family, both households tend to spot it within days of each other.',
+        a: 'The giveaway is symptoms that travel from one fixture to another. A toilet chuckling while laundry drains, gray water seeping up through the basement floor drain or the whole house draining sluggishly at once all trace back to the lateral rather than a single fixture. In a two-family, both households tend to spot it within days of each other.',
       },
       {
         q: 'How is a sewer repair priced in Pleasant Ridge?',

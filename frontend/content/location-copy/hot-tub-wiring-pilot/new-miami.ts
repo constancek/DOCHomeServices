@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in New Miami',
-        body: 'In New Miami, nearly nine in ten homes predate 1980, so the panels we find are often packed, or have a blank with little reserve behind it. That box sets the scope. Most heat with gas, which helps, but ranges, dryers, window units and later additions have often eaten into it. We tally the service load, add the spa to a load calculation, read the breaker size off the manufacturer’s sheet and look for an opening. If either comes up short, the fix goes on the same quote, sometimes as Electrical Panel Replacement. You see the options before anything is touched.',
+        body: 'In New Miami, nearly nine in ten homes predate 1980, so the panels we find are often packed, or have a blank with little reserve behind it, and that box sets the scope of a spa job. Gas heat in most homes helps, but ranges, dryers, window units and later additions have often eaten into what capacity is left. We tally the service load, add the spa to a load calculation, read the breaker size off the manufacturer’s sheet and look for an opening in the panel. If either the capacity or the space comes up short, the fix goes on the same quote, sometimes as Electrical Panel Replacement, and you see the options before anything is touched.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in New Miami',

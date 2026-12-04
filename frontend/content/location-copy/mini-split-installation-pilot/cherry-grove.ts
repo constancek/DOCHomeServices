@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Cherry Grove was built in one long burst. Census figures show 78.1% of its houses went up between 1960 and 1979, with a median year built of 1971, and 98.8% are detached single-family homes. So the work here is rarely a whole house. The calls are for a family room added later, a lower level finished after move-in, or the bedroom over the garage. You get a firm price before any drilling, and we’ll tell you if the ducts just need attention.',
+    'Cherry Grove was built in one long burst. Census figures show 78.1% of its houses went up between 1960 and 1979, with a median year built of 1971, and 98.8% are detached single-family homes. So the work here is rarely a whole house; the calls are for a family room added later, a lower level finished after move-in, or the bedroom over the garage, the rooms the original system never reached well. You get a firm price before any drilling, and we’ll tell you if the ducts just need attention.',
   commonIntro:
     'In the 1960s and 1970s houses off Beechmont Avenue in Cherry Grove, these are the rooms that tend to end up with a ductless head:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Cherry Grove',
-        body: 'An addition or sunroom is usually single-zone, one head and one condenser. A sunroom plus a lower-level office can share one condenser as a multi-zone pair. Sizing is done per room against Cincinnati summer heat; a head with too much capacity hits its setting, stops, and leaves the room humid. Heads mount up high on a solid wall with clear air in front. The condenser sits on a level pad near the room, and the copper lines and drain leave through a small hole behind a cover. A dedicated breaker circuit feeds it, with panel work only if your panel is full.',
+        body: 'An addition or sunroom is usually single-zone, one head and one condenser, while a sunroom plus a lower-level office can share one condenser as a multi-zone pair. Either way, sizing is done per room against Cincinnati summer heat, because a head with too much capacity hits its setting, stops, and leaves the room humid. Each head mounts up high on a solid wall with clear air in front, and the condenser sits on a level pad near the room, so the copper lines and drain only have to leave through a small hole behind a cover. A dedicated breaker circuit feeds the system, with panel work only if your panel is full.',
       },
       {
         title: 'Financing a Mini-Split in Cherry Grove',
@@ -40,7 +40,7 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Ducts first, equipment second, and you hear our reasoning before you see a price. The people who show up are licensed, insured and screened with background and drug checks. One family has owned us since 1993.',
+      'We look at the ducts first and the equipment second, and you hear our reasoning before you see a price. The people who show up are licensed, insured and screened with background and drug checks, and one family has owned us since 1993.',
     sharedFaqs: [
       {
         q: 'What drives the cost of a mini-split in Cherry Grove?',

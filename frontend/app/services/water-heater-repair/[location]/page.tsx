@@ -34,7 +34,7 @@ const config: ServiceLocationConfig = {
     { slug: 'water-heater-installation', title: 'Water Heater Installation' },
     { slug: 'water-heater-maintenance', title: 'Water Heater Maintenance' },
     { slug: 'tankless-water-heater', title: 'Tankless Water Heater' },
-    { slug: 'leak-repair', title: 'Leak Repair' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   ],
   band1Image: '/services/water-heater-installation.webp',
   band1Heading: 'Signs Your {neighborhood} Water Heater Needs Repair',
@@ -84,7 +84,7 @@ const config: ServiceLocationConfig = {
     { label: 'Water Heater Installation', href: '/services/water-heater-installation' },
     { label: 'Water Heater Maintenance', href: '/services/water-heater-maintenance' },
     { label: 'Tankless Water Heater', href: '/services/tankless-water-heater' },
-    { label: 'Leak Repair', href: '/services/leak-repair' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
   ],
 };
 

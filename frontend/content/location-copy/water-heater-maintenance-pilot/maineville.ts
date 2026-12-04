@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville was incorporated in 1850, but most houses here are far younger: Census figures date 54.5% to 2000 or later and much of the rest to the 1980s and 1990s. That makes service mostly a clean drain, rod check and relief valve test in a garage or utility room. Apartment buildings add closet heaters standing over pans, booked by the landlord. Both gas and electric heaters are common. You hear the flat price before we begin, and if a tank isn’t worth the visit, we’ll tell you.',
+    'Maineville was incorporated in 1850, but most houses here are far younger: Census figures date 54.5% to 2000 or later and much of the rest to the 1980s and 1990s. That makes service mostly a clean drain, rod check and relief valve test in a garage or utility room. Apartment buildings add closet heaters standing over pans, booked by the landlord. Both gas and electric heaters are common in either setting, and you hear the flat price before we begin; if a tank isn’t worth the visit, we’ll tell you.',
   commonIntro:
     'Service calls in Maineville usually begin with one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Maineville',
-        body: 'Most of the visit is the drain. Minerals carried in by the supply water settle out on the tank’s floor, and as that layer grows, the burner or element heats it first and your water second, which you notice as popping or showers that cool early. Afterward we check the anode, the rod built to corrode so the shell doesn’t, quoting a new one if it’s spent. The relief valve gets tripped briefly and its line inspected. Gas tanks get burner, pilot, vent and gas line checks; electric tanks get elements and thermostats. Apartment closet pans get a look too. Nothing is swapped without a yes.',
+        body: 'Most of the visit is the drain. Minerals carried in by the supply water settle out on the tank’s floor, and as that layer grows, the burner or element heats it first and your water second, which you notice as popping or showers that cool early. Once the tank is flushed we check the anode, the rod built to corrode so the shell doesn’t, and quote a new one if it’s spent. The relief valve gets tripped briefly and its line inspected. The rest depends on the fuel, with burner, pilot, vent and gas line checks on a gas tank and elements and thermostats on an electric one, and in apartments we look at the closet pans too. Nothing is swapped without a yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A visit is worthwhile for a working heater that has never been drained, which covers plenty of houses in Maineville from the 2000s, and for a home bought without records. It’s also worthwhile once popping starts, or for a landlord with several units to do together. It isn’t worthwhile for a tank seeping from its body; that one gets replaced. If hot water arrives rusty or the unit is worn out, we’ll tell you that money is better kept for its replacement. Handy owners can run a little water off the bottom between visits.',
+        body: 'A visit is worthwhile for a working heater that has never been drained, which covers plenty of houses in Maineville from the 2000s, and for a home bought without records. It’s also worthwhile once popping starts, or for a landlord with several units to do together. It isn’t worthwhile for a tank seeping from its body, because that one gets replaced, and if hot water arrives rusty or the unit is worn out, we’ll tell you that money is better kept for its replacement. Between visits, handy owners can run a little water off the bottom.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Maineville',
@@ -40,7 +40,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Maineville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Garage tanks in the newer subdivisions and closet units in apartment buildings both land on our list in Maineville. Licensed, insured, background checked and drug tested, with one flat price you approve.',
+      'Garage tanks in the newer subdivisions and closet units in apartment buildings both land on our list in Maineville. Whichever kind you have, the technician who services it is licensed, insured, background checked and drug tested, and works from one flat price you approve.',
     sharedFaqs: [
       {
         q: 'Is there a set price for a tune-up on our heater in Maineville?',

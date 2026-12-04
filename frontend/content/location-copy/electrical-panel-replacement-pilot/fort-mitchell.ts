@@ -10,7 +10,7 @@ export const fortMitchell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do the historic districts limit panel work in Fort Mitchell?',
-      a: 'Fort Mitchell’s four districts are National Register listings, which by themselves put no limits on a private owner. Most of a panel swap happens in the basement anyway. If the meter base outside has to move, we ask the city first, before anything is touched.',
+      a: 'Not by themselves. Fort Mitchell’s four districts are National Register listings, which put no limits on a private owner, and most of a panel swap happens in the basement anyway. If the meter base outside has to move, we ask the city first, before anything is touched.',
     },
     {
       q: 'I rent an apartment in Fort Mitchell and the lights keep flickering. What should I do?',
@@ -29,11 +29,11 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Fort Mitchell',
-        body: 'Houses from the 1910s through the 1930s in Fort Mitchell were wired for lamps and a radio, and the 1960s apartments for a lighter load than a tenant brings now. A new panel lets the owner add a car charger or central air without a nightly trip to the basement to reset breakers. Fuses go, and breakers take their place. Each circuit is named on the door, so an owner with several units can track a complaint to one breaker. Buyers of a historic house tend to ask early about the panel, and a new one ends that conversation.',
+        body: 'Houses from the 1910s through the 1930s in Fort Mitchell were wired for lamps and a radio, and the 1960s apartments for a lighter load than a tenant brings now. A new panel swaps the fuses for breakers and lets the owner add a car charger or central air without a nightly trip to the basement to reset breakers. Each circuit is named on the door, so an owner with several units can track a complaint to one breaker. Buyers of a historic house tend to ask early about the panel, and a new one ends that conversation.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Fort Mitchell',
-        body: 'Here the decision rests on testing, not on the year a house was built. If we find one breaker that’s given out, a lug gone loose or discolored, or one shorted circuit, the fix stops there. Old fuses, a crowded box with no slot for the circuits the house now wants, scorch on the bus, or a discontinued make with no parts are replacement cases. Owners get two prices and choose. Before you book, snap the tripped breaker fully off and back on, then press reset on the GFCI outlets near sinks and outdoors, since one of them can cut others.',
+        body: 'Here the decision rests on testing, not on the year a house was built. If we find one breaker that’s given out, a lug gone loose or discolored, or one shorted circuit, the fix stops there. Replacement comes into it when the problem is the whole panel: old fuses, a crowded box with no slot for the circuits the house now wants, scorch on the bus, or a discontinued make with no parts. Owners get two prices and choose. Before you book, snap the tripped breaker fully off and back on, then press reset on the GFCI outlets near sinks and outdoors, since one of them can cut others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Fort Mitchell',
@@ -54,7 +54,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Why isn’t panel replacement a DIY job in Fort Mitchell?',
-        a: 'It means working inches from live high-voltage parts, having the utility disconnect the service, and passing a permit and inspection. A licensed electrician should do it. Tenants should never try, and owners do better paying once for work that passes.',
+        a: 'Because it means working inches from live high-voltage parts, having the utility disconnect the service, and passing a permit and inspection, panel replacement belongs with a licensed electrician. A slip at any of those steps either puts someone in danger or fails the inspection. Tenants should never try it, and owners do better paying once for work that passes than paying again to have it redone.',
       },
     ],
   },

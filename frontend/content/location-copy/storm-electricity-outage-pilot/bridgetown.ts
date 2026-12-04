@@ -4,13 +4,13 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'When the side streets off Bridgetown Road light up and your house stays dark, the storm has nearly always broken something the homeowner owns. That is most people here, since nine in ten homes are owner-occupied, and Census figures put the median build at 1962, with four in ten from the 1940s and 1950s. Houses that age often still have the original mast, entrance cable and panel, so one torn-off piece usually means others took strain. We photograph it and give you a price before any work.',
   emergencyParagraph:
-    'A house in Bridgetown without power after a storm has no furnace or AC running and an idle sump pump in a soaked yard. A line down is a call for 911 and Duke Energy, so stay well back. By breakfast half the west side is phoning, yet most still see an electrician that day, Saturdays and Sundays too.',
+    'A house in Bridgetown without power after a storm has no furnace or AC running, and the sump pump sits idle while the yard stays soaked. If a line is down, keep well back and call 911 and Duke Energy, since that wire is theirs to make safe. Calls pile up quickly after a storm, and by breakfast half the west side is phoning, yet most still see an electrician that day, Saturdays and Sundays too.',
   commonIntro:
     'Bridgetown is mostly mid-century single-family houses, and storm calls there usually involve one of these:',
   localFaqs: [
     {
       q: 'Who inspects storm repairs in Bridgetown, since it isn’t a city?',
-      a: 'Bridgetown is part of unincorporated Green Township and has no building department of its own, so Inspection Bureau, Inc. (IBI) handles the electrical permit and inspection. We file and schedule it. Emergency work can start while that’s pending, but the utility won’t energise anything until it passes.',
+      a: 'Bridgetown is part of unincorporated Green Township and has no building department of its own, so Inspection Bureau, Inc. (IBI) handles the electrical permit and inspection, and we file and schedule it. Emergency work can start while that’s pending, but the utility won’t energize anything until it passes.',
     },
     {
       q: 'Can I run the fridge off a generator in Bridgetown while I wait for the repair?',
@@ -29,7 +29,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Bridgetown',
-        body: 'Your neighbour’s garage door opens on its own power while yours in Bridgetown still has to be lifted by hand. That usually means the utility has put back its poles, the service line and the meter, and its job is done. The weatherhead, the mast, the box the meter plugs into and the panel all belong to the homeowner, and the box is what catches people out. With the box torn off the siding or the mast pushed over, a crew can’t hook up, so the house stays off. We document it, rebuild what’s broken, get the inspector in and send the utility what it needs to reset the meter.',
+        body: 'Your neighbor’s garage door opens on its own power while yours in Bridgetown still has to be lifted by hand. That usually means the utility has put back its poles, the service line and the meter, and its job is done. The weatherhead, the mast, the box the meter plugs into and the panel all belong to the homeowner, and the box is what catches people out. With the box torn off the siding or the mast pushed over, a crew can’t hook up, so the house stays off. We document it, rebuild what’s broken, get the inspector in and send the utility what it needs to reset the meter.',
       },
       {
         title: 'Storm Safety Before the Repair in Bridgetown',
@@ -37,7 +37,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Bridgetown',
-        body: 'Three in four homes in Bridgetown heat with gas, so a nearby lightning hit most often leaves a furnace that won’t fire because its circuit board is fried, and a range or TV can go the same way. That repair can cost more than the outage. Nothing we install protects more for less than a surge protector wired into the breaker panel, and fitting it while the service is apart saves a second visit.',
+        body: 'Three in four homes in Bridgetown heat with gas, so a nearby lightning hit most often leaves a furnace that won’t fire because its circuit board is fried, and a range or TV can go the same way, at a repair cost that can top the outage itself. Nothing we install protects more for less than a surge protector wired into the breaker panel, and fitting it while the service is apart saves a second visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Call Us After a Storm',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Sedamsville is nineteenth-century worker cottages and two-family houses, stacked between River Road and the slope up toward Price Hill. By Census figures about seven in ten homes date from 1939 or earlier, and nearly two-thirds are rented. Hardly any were built for ducts, so where central air exists it was threaded through closets and attics, and plenty of homes cool with ductless heads or window units. Landlords book most of our visits. They see the cost before we begin, and a system that needs nothing is left that way.',
+    'Sedamsville is nineteenth-century worker cottages and two-family houses, stacked between River Road and the slope up toward Price Hill. By Census figures about seven in ten homes date from 1939 or earlier, and nearly two-thirds are rented. Hardly any were built for ducts, so where central air exists it was threaded through closets and attics, and plenty of homes cool with ductless heads or window units. With so many homes rented, landlords book most of our visits, and they see the cost before we begin; a system that needs nothing is left that way.',
   commonIntro:
     'Landlords and owners in Sedamsville tend to book a spring visit after running into one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord with several cottages, doing every system in one spring trip is the efficient way. It also pays on a unit with no paperwork, a building just bought, an air handler leaking into its closet, a ductless head that drips down the wall, or a new rattle outside. It’s wasted on an AC we serviced inside the past year that still runs normally. No cooling or ice on the lines points to AC Repair. Where we’ve said a unit should go, the money belongs with AC Installation & Replacement. Window units aren’t something we service. Plan on one visit a year.',
+        body: 'For a landlord with several cottages, doing every system in one spring trip is the efficient way. A visit also pays on a unit with no paperwork, a building just bought, an air handler leaking into its closet, a ductless head that drips down the wall, or a new rattle outside. It’s wasted on an AC we serviced inside the past year that still runs normally. Maintenance isn’t the answer to every problem either: no cooling or ice on the lines points to AC Repair, and where we’ve said a unit should go, the money belongs with AC Installation & Replacement. Window units aren’t something we service. For the systems we do look after, plan on one visit a year.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Sedamsville',

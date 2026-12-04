@@ -27,15 +27,15 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Elsmere',
-        body: 'The listing on a fixture matters more than its looks on many patios in Elsmere, because so many sit half under a roof. Anything beneath solid cover needs a damp-location rating, and anything weather can reach needs a wet-location rating. Under the cover, ceiling fixtures and wall lanterns do most of the work. On an open slab or deck, bistro strings hold their shape when a guy cable and strain relief bear the load, and flush deck lights or under-rail strips keep a deck usable after dark. When a patio receptacle quits, try its GFCI reset, check the breaker and look for a broken socket.',
+        body: 'The listing on a fixture matters more than its looks on many patios in Elsmere, because so many sit half under a roof. Anything beneath solid cover needs a damp-location rating, and anything weather can reach needs a wet-location rating. Under the cover, ceiling fixtures and wall lanterns do most of the work. On an open slab or deck, bistro strings hold their shape when a guy cable and strain relief bear the load, and flush deck lights or under-rail strips keep a deck usable after dark. If a patio receptacle quits later on, try its GFCI reset, check the breaker and look for a broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Elsmere',
-        body: 'Layout follows what happens on the patio. A grill or serving cart gets a bright, aimed light, the chairs get a softer one, and the step down and patio edge get a low glow so nobody stumbles off the slab. Under a covered patio, a ceiling fixture on a dimmer can do the job of several smaller lights. We go over how you use the space, recommend fixture styles and positions, mount outdoor-listed hardware and check the brightness once it’s dark. The yard beyond could link with landscape lighting someday. Most patio projects in Elsmere are finished in a single day.',
+        body: 'Layout follows what happens on the patio. A grill or serving cart gets a bright, aimed light, the chairs get a softer one, and the step down and patio edge get a low glow so nobody stumbles off the slab. Under a covered patio, a ceiling fixture on a dimmer can do the job of several smaller lights. We go over how you use the space, recommend fixture styles and positions, mount outdoor-listed hardware and check the brightness once it’s dark. Looking past the patio, the yard beyond could link with landscape lighting someday. Most patio projects in Elsmere are finished in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Elsmere',
-        body: 'Our first look is for a working exterior receptacle beside the chairs. Without one, or for lights on a switch inside, we run a circuit through the patio ceiling, a soffit or under a ribbon of sod. GFCI goes on each run, and splices sit in weatherproof boxes rather than tape, because CVG averages about 100 nights a year at or below freezing. That cost comes before anything else, and we pull the permit where needed.',
+        body: 'Our first look is for a working exterior receptacle beside the chairs. Without one, or for lights on a switch inside, we run a circuit through the patio ceiling, a soffit or under a ribbon of sod. GFCI goes on each run, and splices sit in weatherproof boxes rather than tape, because CVG averages about 100 nights a year at or below freezing. You see what that circuit costs before anything else happens, and we pull the permit where needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Patio Lighting',

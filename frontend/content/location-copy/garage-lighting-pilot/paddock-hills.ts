@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Behind a Tudor Revival, Dutch Colonial or bungalow house in Paddock Hills, the garage often has shelving you search by phone torch and a solitary bulb near the door. Spreading light across the ceiling fixes that. Census figures for the surrounding blocks show about two homes in five from before 1940 and a big share from the 1960s and 1970s, and the garages belong to the houses, not the apartment buildings nearby. We learn your use, test the circuit, and give a firm price.',
+    'Behind a Tudor Revival, Dutch Colonial or bungalow house in Paddock Hills, the garage often has shelving you search by phone flashlight and a solitary bulb near the door, and spreading light across the ceiling fixes that. Census figures for the surrounding blocks show about two homes in five from before 1940 and a big share from the 1960s and 1970s, and the garages belong to the houses, not the apartment buildings nearby. We learn how you use the garage, test the circuit, and give a firm price.',
   commonIntro:
     'House owners off Paddock Road and its side streets most often describe these garages.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Paddock Hills',
-        body: 'In Paddock Hills, LED garage lights suit the older garages. Drawing less power than the original bulbs, they suit a modest cable from the house, and their long life means fewer ladder climbs. Parking gets ceiling-mounted fixtures, the bench gets a shop-style light, and the shelves get utility fixtures. NOAA normals show about 100 nights a year at or below freezing, and a detached garage goes cold on all of them, so each fixture we buy is rated for a cold start. Garages make dust quickly, and wiping the lenses once in a while keeps them bright.',
+        body: 'In Paddock Hills, LED lights suit the older garages well. They draw less power than the original bulbs, so a modest cable from the house can carry them, and their long life means fewer ladder climbs. Each part of the garage gets its own kind of fixture: parking gets ceiling-mounted fixtures, the bench gets a shop-style light, and the shelves get utility fixtures. NOAA normals show about 100 nights a year at or below freezing, and a detached garage goes cold on all of them, so each fixture we buy is rated for a cold start. Garages make dust quickly, and wiping the lenses once in a while keeps them bright.',
       },
       {
         title: 'Garage Lighting Layouts in Paddock Hills',
@@ -44,7 +44,7 @@ export const paddockHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of garage lighting in Paddock Hills?',
-        a: 'Four things, the number of fixtures, the layout, how much wire must travel back to a garage behind the house, and whether a new circuit goes in. Those become one fixed quote before work begins. Homeowners who qualify can use financing.',
+        a: 'It comes down to the number of fixtures, the layout, how much wire must travel back to a garage behind the house, and whether a new circuit goes in. Those four things become one fixed quote before work begins, and homeowners who qualify can use financing to pay it.',
       },
       {
         q: 'How long will garage lighting take to install in Paddock Hills?',

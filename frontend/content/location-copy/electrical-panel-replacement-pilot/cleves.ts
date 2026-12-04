@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Houses in Cleves were built across a long stretch, so the panels vary. Census figures put the village median at 1972; roughly one house in four predates 1940 and one in five went up after 1999. The pre-war ones can still have fuses. The 1970s ones tend to be full before central air and a range are both on. Newer ones mostly call about a charger or spa. We start by testing breakers and the meter base, say so if one part is the fault, and settle the price first.',
+    'Houses in Cleves were built across a long stretch, so the panels we open vary as much as the houses do. Census figures put the village median at 1972; roughly one house in four predates 1940 and one in five went up after 1999. The pre-war houses can still have fuses, while the 1970s ones tend to run out of room once central air and a range are both on. Owners of the newer houses mostly call when they add a charger or spa. Whatever the age, we start by testing breakers and the meter base, tell you if one part is the fault, and settle the price before any work.',
   emergencyParagraph:
-    'A scorched, humming or hot panel gets a same-day visit in Cleves, weekends included, as does one that sparks, smells burnt or drops a breaker after you reset it. Stay clear of a panel touched by floodwater. Flip that breaker only with dry hands and nothing hot nearby. Smoke or flames mean everyone leaves and someone phones 911.',
+    'A scorched, humming or hot panel gets a same-day visit in Cleves, weekends included, as does one that sparks, smells burnt or drops a breaker after you reset it. Stay clear of a panel touched by floodwater, and flip that breaker only with dry hands and nothing hot nearby. Smoke or flames mean everyone leaves and someone phones 911.',
   commonIntro:
     'From pre-war houses to ones built in the last twenty years, these are the signs we see most in Cleves:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Cleves',
-        body: 'Capacity gets worked out from today’s appliances and the ones on your list, like a spa or a garage charger, rather than read off the old box. The electric utility owns the meter and the wires to the house; our work begins at the meter base, and a worn base adds to the scope. The utility handles the shutoff and the turn-on. Permit paperwork is ours.',
+        body: 'Capacity gets worked out from today’s appliances and the ones on your list, like a spa or a garage charger, rather than read off the old box. Outside, the electric utility owns the meter and the wires to the house, and our work begins at the meter base, so a worn base adds to the scope. The utility also handles the shutoff and the turn-on, while the permit paperwork is ours.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I swap the panel myself in Cleves?',
-        a: 'Panel work means live, high-voltage parts, a disconnect only the utility can do, and a permit with an inspection at the end. It belongs with a licensed electrician. We set up the disconnect and the inspection so the job is finished and signed off.',
+        a: 'Because panel work means live, high-voltage parts, a disconnect only the utility can do, and a permit with an inspection at the end, it belongs with a licensed electrician. Those steps have to happen in the right order for the new panel to be safe, so we set up the utility disconnect and the inspection ourselves, and the job ends finished and signed off.',
       },
     ],
   },

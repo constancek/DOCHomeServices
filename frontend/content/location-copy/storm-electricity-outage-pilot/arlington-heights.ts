@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'One unlit porch in an otherwise bright village is the classic storm call in Arlington Heights, and the house is usually old. Its median home went up in 1938, and slightly more renters than owners live here, Census figures show. Homes from that decade tend to bring power in through a pipe rising past the eaves, feeding original conductors and a well-worn panel, so a bough landing on the overhead wire seldom harms just one piece. We record each break on camera and lock in a price first.',
+    'One unlit porch in an otherwise bright village is the classic storm call in Arlington Heights, and the house behind it is usually old. Census figures show the median home here went up in 1938 and that slightly more renters than owners live in the village. Homes from that decade tend to bring power in through a pipe rising past the eaves, feeding original conductors and a well-worn panel, so when a bough lands on the overhead wire the damage seldom stops at one piece. We record each break on camera so the owner sees what failed, and we lock in a price before any repair starts.',
   emergencyParagraph:
-    'When high wind kills the service at a house in Arlington Heights, the furnace, the cooling and the basement sump all fall silent. A cable sprawled over grass or pavement is a matter for 911 and the utility before us. Our board fills the next morning, though most callers still get an electrician by evening, weekends no exception.',
+    'When high wind kills the service at a house in Arlington Heights, the furnace, the cooling and the basement sump all fall silent at once. A cable sprawled over grass or pavement is a matter for 911 and the utility before it becomes one for us. After a storm our board fills by the next morning, though most callers still get an electrician by evening, weekends no exception.',
   commonIntro:
     'With pre-war houses and small rental buildings packed tightly inside Arlington Heights, storm jobs here mostly turn out to be one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Arlington Heights',
-        body: 'Your street is lit again and you are still reading by flashlight. Almost certainly the storm hurt something fastened to your own walls, and that hardware, weatherhead, roof pipe, conductors, meter can and panel, belongs to whoever owns the house. Utility crews mend their wires yet refuse to energise a crooked pipe or a can half torn away, so your power sits waiting for a licensed electrician. Our tech photographs everything, makes the repair, files paperwork and books the inspector. With the inspection passed, the utility hooks you back up and we wake the house one breaker at a time.',
+        body: 'Your street is lit again and you are still reading by flashlight. Almost certainly the storm hurt something fastened to your own walls, and that hardware, the weatherhead, roof pipe, conductors, meter can and panel, belongs to whoever owns the house. Utility crews mend their wires but refuse to energize a crooked pipe or a can half torn away, so your power sits waiting for a licensed electrician. Our tech photographs everything, makes the repair, files paperwork and books the inspector. With the inspection passed, the utility hooks you back up and we wake the house one breaker at a time.',
       },
       {
         title: 'Storm Safety Before the Repair in Arlington Heights',
-        body: 'Lots here are narrow, so a wire that comes down may stretch into the yard next door. Act as though it is carrying power, stay well off, and keep little ones and animals in the house. A limb hanging on a line stays exactly where it fell while somebody rings 911 and then the utility, and only after that an electrician. Generators need fresh air outdoors, with extension cords reaching the fridge and a lamp; plugging one into a wall socket or the breaker box without a transfer switch can electrocute a lineworker. Quit flipping a main that won’t stay on. Book the meter repair before tidying branches.',
+        body: 'Lots here are narrow, so a wire that comes down may stretch into the yard next door. Act as though it is carrying power, stay well off, and keep little ones and animals in the house. A limb hanging on a line stays exactly where it fell while somebody rings 911 and then the utility, and only after that an electrician. If you run a generator, it needs fresh air outdoors, with extension cords reaching the fridge and a lamp; plugging one into a wall socket or the breaker box without a transfer switch can electrocute a lineworker. Inside, quit flipping a main that won’t stay on, because it keeps tripping for a reason. Once cleanup begins, book the meter repair before tidying branches.',
       },
       {
         title: 'Surge Damage After a Storm in Arlington Heights',
@@ -50,11 +50,11 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'Which documents should I send my insurer for storm damage in Arlington Heights?',
-        a: 'Send clear photographs taken while the wreckage was still in place, along with our itemised bill listing parts and labour. Both arrive with the finished job. Damage to the owner’s equipment is claimed against your homeowner’s policy, never the utility, and your adjuster makes the ruling. Qualifying owners may finance with us.',
+        a: 'Send clear photographs taken while the wreckage was still in place, along with our itemized bill listing parts and labor, and both arrive with the finished job. Damage to the owner’s equipment is claimed against your homeowner’s policy, never the utility, and your adjuster makes the ruling. Qualifying owners may finance with us.',
       },
       {
         q: 'How quickly can you come to Arlington Heights after a storm hits?',
-        a: 'Ring the moment you see the meter or roof pipe damaged. Requests flood in together after a bad night of weather and get booked strictly by arrival. Most callers still see an electrician that day, weekends no exception, and finishing the work takes no more than a single day in most cases.',
+        a: 'Call the moment you see the meter or roof pipe damaged, because requests flood in together after a bad night of weather and get booked strictly in the order they arrive. Even so, most callers still see an electrician that day, weekends no exception, and in most cases the work is finished within a single day.',
       },
     ],
   },

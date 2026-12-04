@@ -35,12 +35,12 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mariemont',
-        body: 'On village-sized lots in Mariemont, runs tend to be short, and the cost is the fixture count plus the wire to reach them. A 12-volt transformer is the norm here. We give it headroom, plug it into a GFCI outlet and hang it above the drifts. Wire is burial-rated and sized to each run, joints sealed. The Inspection Bureau, Inc. inspects electrical work in the village, and for line-voltage or a new circuit we pull the permit.',
+        body: 'On village-sized lots in Mariemont, runs tend to be short, and the cost is the fixture count plus the wire to reach them. A 12-volt transformer is the norm here, and we give it headroom, plug it into a GFCI outlet and hang it above the drifts. From the transformer out, the wire is burial-rated and sized to each run, with every joint sealed. The Inspection Bureau, Inc. inspects electrical work in the village, and for line-voltage or a new circuit we pull the permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians who respect a Nolen plan lay out each light with you. Joints are sealed, wire is burial-rated, the transformer has room to grow, and the flat figure is agreed before digging.',
+      'Licensed electricians who respect a Nolen plan lay out each light with you, then build it to last outdoors. Joints are sealed, wire is burial-rated, the transformer has room to grow, and the flat figure is agreed before digging.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Mariemont?',

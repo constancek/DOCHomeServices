@@ -27,15 +27,15 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Bromley',
-        body: 'Plenty of rooms in Bromley have spent decades on a single ceiling bulb, and owners want real overhead light at last. Where the cans go matters more than how many. Leave wide gaps and you walk through pools of dark between them; jam them together and every surface looks bleached. We light the counter where you cut bread, the chair by the window, the stairs. First we look over the room and the old framing, then sketch the layout, match a housing to the ceiling, wire, mount each light and test it. A dimmer that flickers with LED bulbs may need replacing with one made for LED.',
+        body: 'Plenty of rooms in Bromley have spent decades on a single ceiling bulb, and owners want real overhead light at last. Where the cans go matters more than how many. Leave wide gaps and you walk through pools of dark between them; jam them together and every surface looks bleached. We light the counter where you cut bread, the chair by the window, the stairs. First we look over the room and the old framing, then sketch the layout, match a housing to the ceiling, wire, mount each light and test it. If you plan to dim them, an old dimmer that flickers with LED bulbs may need replacing with one made for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Bromley',
-        body: 'Prewar plaster in Bromley can sit under loose insulation, a cramped gap below the roof or a tangle of add-on cable from past owners. Insulation touching a housing means one rated for that contact. If a ceiling is fire-rated, we keep it that way with a planned approach before any opening. Plan on a new circuit from the panel, or a load check at minimum, while the wiring already there stays protected. Basements stripped to the joists after high water are the easy case. Where plaster stays, we cut small and brace the lath. We pull the permit where one is needed.',
+        body: 'Prewar plaster in Bromley can sit under loose insulation, a cramped gap below the roof or a tangle of add-on cable from past owners, and each of those shapes the install. Insulation touching a housing means using one rated for that contact. If a ceiling is fire-rated, we keep it that way with a planned approach before any opening. On the electrical side, plan on a new circuit from the panel, or a load check at minimum, while the wiring already there stays protected. Basements stripped to the joists after high water are the easy case, since the framing is open. Where plaster stays, we cut small and brace the lath. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Bromley',
-        body: 'LED recessed lights brighten a prewar kitchen right where you prepare food. In a bathroom we use fixtures made for damp spaces. A basement that takes river water now and then is better served by damp-rated fixtures too. A narrow stair or hallway gets light along its whole length. They also burn for years on less electricity than the old incandescents in these houses.',
+        body: 'LED recessed lights brighten a prewar kitchen right where you prepare food, and the rest of the house gets fixtures matched to each room. In a bathroom we use fixtures made for damp spaces, and a basement that takes river water now and then is better served by damp-rated fixtures too. A narrow stair or hallway gets light along its whole length. Wherever they go, they burn for years on less electricity than the old incandescents in these houses.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Recessed Lighting',

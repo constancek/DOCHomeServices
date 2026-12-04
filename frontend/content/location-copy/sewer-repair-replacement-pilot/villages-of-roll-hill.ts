@@ -33,11 +33,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in the Villages of Roll Hill',
-        body: 'If the scope finds one split seam or one root-filled length, a targeted repair usually handles it while neighboring buildings keep flowing. Rust or cracks running the length of a line point toward replacement, and managers receive both choices in writing. When the pipe qualifies, we replace it trenchless or reline it, keeping lawns and footpaths between the buildings open to residents. A caved-in section can still require excavation. Plumbing permits in the City of Cincinnati come from the Department of Buildings & Inspections, and the scope confirms the result.',
+        body: 'If the scope finds one split seam or one root-filled length, a targeted repair usually handles it while neighboring buildings keep flowing. Rust or cracks running the length of a line point toward replacement instead, and managers receive both choices in writing so they can weigh them. When the pipe qualifies, we replace it trenchless or reline it, keeping lawns and footpaths between the buildings open to residents, though a caved-in section can still require excavation. Whichever method fits, plumbing permits in the City of Cincinnati come from the Department of Buildings & Inspections, and a final pass with the scope confirms the result.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in the Villages of Roll Hill',
-        body: 'On a property this large, scoping the main lines every couple of years makes sense, along with a check after any repeat backup in one building. Old clay frequently runs 50 to 60 years and cast iron 50 to 75 years before trouble, and newer PVC outlives both. Planned cleanouts flush grease, soap and grit out of shared pipe before tenants notice anything.',
+        body: 'On a property this large, scoping the main lines every couple of years makes sense, along with a check after any repeat backup in one building. The pipe material sets the clock: old clay frequently runs 50 to 60 years and cast iron 50 to 75 years before trouble, while newer PVC outlives both. Between scopes, planned cleanouts flush grease, soap and grit out of shared pipe before tenants notice anything.',
       },
     ],
     whyTitle: 'Why Managers and Residents in the Villages of Roll Hill Choose Us for Sewer Repair',

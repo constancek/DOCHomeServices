@@ -31,7 +31,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Turpin Hills',
-        body: 'Pointing a fan at the attic keeps every bit of that shower vapor indoors, where it saturates insulation, wets the roof framing and gives mold a foothold. Upstairs bathrooms in the two-story houses here sit under the attic, so the duct runs up to a sealed roof cap. In a ranch, every bathroom has the attic above it. First-floor powder rooms and finished basement baths need a wall exit instead. Each seam gets sealed, a damper keeps winter drafts from sneaking back in, and we confirm from the yard that air leaves at the cap.',
+        body: 'Pointing a fan at the attic keeps every bit of that shower vapor indoors, where it saturates insulation, wets the roof framing and gives mold a foothold. Upstairs bathrooms in the two-story houses here sit under the attic, so the duct runs up to a sealed roof cap, and in a ranch the same goes for every bathroom, since each has the attic above it. First-floor powder rooms and finished basement baths need a wall exit instead. Each seam gets sealed, a damper keeps winter drafts from sneaking back in, and we confirm from the yard that air leaves at the cap.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Turpin Hills',

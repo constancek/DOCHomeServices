@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain is a village of old houses: Census figures show 76.1% were built in 1939 or earlier. A replacement here usually means a cellar or basement corner reached by narrow steps, with the new tank tied into shutoffs and piping that have outlasted several heaters. Very few homes in the village heat with gas, so the technician reads your heater’s label and matches what it runs on. If all it needs is an element or a reset breaker, that’s what you’ll pay for, not a tank.',
   emergencyParagraph:
-    'If the heater is pouring water, shut the cold-feed valve on top, then its breaker or gas. Any gas smell sends you outside: leave switches and pilot be, call the gas company from the road. A carbon monoxide alarm: nobody stays in. Babies and ailing elders need hot water back soonest. Same-day replacement on most calls, weekends included.',
+    'If the heater is pouring water, shut the cold-feed valve on top, then its breaker or gas. Any gas smell sends you outside, leaving switches and the pilot alone, to call the gas company from the road. When a carbon monoxide alarm sounds, nobody stays in. Babies and ailing elders need hot water back soonest, so we offer same-day replacement on most calls, weekends included.',
   commonIntro:
     'Most houses in Pleasant Plain went up before 1940, and that shapes these replacement calls:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'Who should call about the water heater in a rented house in Pleasant Plain?',
-      a: 'The landlord. Ohio’s ORC 5321.04 obliges the owner to keep the plumbing and appliances they provide safe and in working order, and to make sure the house has running water and reasonable hot water. Tell them in writing. We install water heaters, not leases; the owner books us and okays the cost.',
+      a: 'The landlord. Ohio’s ORC 5321.04 obliges the owner to keep the plumbing and appliances they provide safe and in working order, and to make sure the house has running water and reasonable hot water. Tell them in writing, so the request is on record. From there the owner books us and okays the cost, and any lease question stays between the two of you.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Pleasant Plain',
-        body: 'In a house from before 1940, the water heater swap is the time to renew everything touching it. You get a shutoff that really stops the water, a fresh relief valve and new connectors joined to the old pipes, and gas units get their vent checked. The new tank warms back up faster and holds steady from the first bath to the last dishwashing. Less leak risk counts for a lot in a stone or brick cellar full of stored things, or in an upstairs closet above plaster. And we pick a size for whoever lives there now.',
+        body: 'In a house from before 1940, the water heater swap is the time to renew everything touching it. You get a shutoff that really stops the water, a fresh relief valve and new connectors joined to the old pipes, and gas units get their vent checked. The new tank warms back up faster and holds steady from the first bath to the last dishwashing. Less leak risk counts for a lot in a stone or brick cellar full of stored things, or in an upstairs closet above plaster. Size gets the same thought, so we pick one for whoever lives there now rather than copying the old tank.',
       },
       {
         title: 'Choosing the Right New Water Heater in Pleasant Plain',
@@ -37,7 +37,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Pleasant Plain',
-        body: 'You can spread the cost of a new water heater in Pleasant Plain over time. Financing carries an instant credit decision once approved and no penalty for an early payoff. Because the flat-rate price is settled before any work, a tank that failed this morning can be gone by tonight. Owners of a rental house in the village can use the same financing for that heater.',
+        body: 'You can spread the cost of a new water heater in Pleasant Plain over time, with financing that carries an instant credit decision once approved and no penalty for an early payoff. Because the flat-rate price is also settled before any work, nothing holds the job up, and a tank that failed this morning can be gone by tonight. Owners of a rental house in the village can use the same financing for that heater.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Plain Choose Us for Water Heater Installation',

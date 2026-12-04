@@ -27,7 +27,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Avondale',
-        body: 'Owners in Avondale who have finished a lower level get the cleanest result from recessed cans. Housings sit inside the ceiling, a short room keeps every bit of height, and light spreads evenly instead of leaving gaps between sockets. In unfinished laundry and storage cellars, LED fixtures mounted to joists change the most. They stay bright, run cheaper than incandescent bulbs, outlast them by years and add hardly any heat. A visit walks through use, layout and height, placement, safe cable runs, mounting, a brightness test and code.',
+        body: 'Owners in Avondale who have finished a lower level get the cleanest result from recessed cans. The housings sit inside the ceiling, so a short room keeps every bit of its height, and the light spreads evenly instead of leaving gaps between sockets. Unfinished laundry and storage cellars are different, and there LED fixtures mounted to the joists change the most: they stay bright, run cheaper than incandescent bulbs, outlast them by years and add hardly any heat. Whichever kind of basement you have, the visit walks through how you use it, the layout and ceiling height, placement, safe cable runs and mounting, then ends with a brightness test and a code check.',
       },
       {
         title: 'Basement Lighting Layouts in Avondale',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Does basement lighting add value to a property in Avondale?',
-        a: 'By itself, lighting rarely shifts an appraisal. A finished basement with good light reads to buyers as living area rather than storage. In rentals and bare cellars, better light makes laundry trips and storage safer, and tenants notice that.',
+        a: 'By itself, lighting rarely shifts an appraisal, but it changes how a space reads. A finished basement with good light comes across to buyers as living area rather than storage. In rentals and bare cellars, better light makes laundry trips and storage safer, and tenants notice that.',
       },
     ],
   },

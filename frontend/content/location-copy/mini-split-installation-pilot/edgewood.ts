@@ -40,7 +40,7 @@ export const edgewood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Most of our ductless work in Edgewood is bonus rooms, basements and sunrooms. Our technicians carry a license and insurance and get background-checked and drug-screened, the business has stayed in one family since 1993, and overtime fees don’t exist here.',
+      'Most of our ductless work in Edgewood is bonus rooms, basements and sunrooms, and every one of those jobs gets the same crew standards. Our technicians carry a license and insurance and get background-checked and drug-screened, the business has stayed in one family since 1993, and overtime fees don’t exist here.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost me in Edgewood?',

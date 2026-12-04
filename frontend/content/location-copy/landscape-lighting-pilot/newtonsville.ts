@@ -44,7 +44,7 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the price of landscape lighting in Newtonsville?',
-        a: 'Fixture count and wire length, in that order. Acreage alone doesn’t move the number, though a long drive adds wire. Because the layout is the price, we pace the property first and then quote one flat rate, with financing for qualifying homeowners.',
+        a: 'Fixture count and wire length drive it, in that order. Acreage alone doesn’t move the number, though a long drive adds wire. Because the layout is the price, we pace the property first and then quote one flat rate, with financing for qualifying homeowners.',
       },
       {
         q: 'Is LED the right choice for a long run in Newtonsville?',

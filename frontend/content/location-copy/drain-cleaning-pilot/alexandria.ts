@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'In Alexandria, most clogs we clear are kitchen and bathroom clogs in young houses, not failing pipe. Census figures put the median home at 1994, with more than a third finished after 2000 and only about one in ten older than 1960. Nearly nine in ten are detached houses, and over nine in ten are owner-occupied, so you are usually the one deciding. A few older streets near the center still have laterals roots can find. You approve the flat price before we start.',
   emergencyParagraph:
-    'A sewer backup into a basement or a bathtub in Alexandria is a real health problem, worst for newborns, small children and people with weak immune defenses. Carpet and finished basement walls soak it up quickly. Stop running the dishwasher and washer and avoid flushing. Most of these get cleared the same day, and weekends are no exception.',
+    'A sewer backup into a basement or a bathtub in Alexandria is a real health problem, worst for newborns, small children and people with weak immune defenses, and it spreads fast because carpet and finished basement walls soak it up quickly. While you wait, stop running the dishwasher and washer and avoid flushing, so no more water heads into the blocked line. Most of these get cleared the same day, and weekends are no exception.',
   commonIntro:
     'Out in the subdivisions off Alexandria Pike and on the older blocks near the center of town, these are the drain signs that come up.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Alexandria',
-        body: 'In the newer subdivisions of Alexandria, kitchen sinks lead our list. Grease, starch and disposal waste meet in one short run under the counter and stick. Family bathrooms come next, where hair and soap coat the inside of tub and shower drains a bit more each week. A toilet that clogs alone tends to be its own story. Slow water or gurgling at several fixtures at the same time points further down, to the main line that leaves the house. Cleaning the buildup out, rather than poking through it, restores the flow and means fewer clogs. Try the shower strainer and a plunger first.',
+        body: 'In the newer subdivisions of Alexandria, kitchen sinks lead our list, because grease, starch and disposal waste meet in one short run under the counter and stick. Family bathrooms come next, where hair and soap coat the inside of tub and shower drains a bit more each week, and the shower strainer and a plunger are worth trying there first. A toilet that clogs alone tends to be its own story. Slow water or gurgling at several fixtures at the same time points further down, to the main line that leaves the house. Cleaning the buildup out, rather than poking through it, restores the flow and means fewer clogs.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Alexandria',
@@ -37,7 +37,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Alexandria',
-        body: 'The jugs of chemical drain cleaner in the store burn a thin opening and leave the clog mostly intact, so the sink is slow again soon. While they sit, they eat at pipe and joints, newer plastic lines included. We clear the clog and the film behind it with a cable or water, and nothing harsh stays in your pipes. In Alexandria, that is why the jug stays at the store.',
+        body: 'The jugs of chemical drain cleaner in the store burn a thin opening and leave the clog mostly intact, so the sink is slow again soon, and while they sit in the line they eat at pipe and joints, newer plastic lines included. We clear the clog and the film behind it with a cable or water instead, and nothing harsh stays in your pipes. In Alexandria, that is why the jug stays at the store.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Drain Cleaning',

@@ -4,7 +4,7 @@ export const landen: LocationServiceCopy = {
   localParagraph:
     'In Landen, sewer trouble usually traces to how a fairly young line was set rather than to old age. Census figures show most homes were built between 1980 and 1999, when plastic lateral was the norm, and with plastic the problem tends to be a sag that collects solids or a fitting set slightly off true. The 1970s houses may still have older pipe that roots can reach, and attached homes may share an outlet. You watch the scope and approve a price before anything is dug.',
   emergencyParagraph:
-    'When a failed lateral pushes sewage onto the floor of a basement or lower level, keep infants, young kids and anyone with a frail immune system out of there, and stop using water for now. Most sewer calls in Landen get a plumber on site the same day, weekends too.',
+    'When a failed lateral pushes sewage onto the floor of a basement or lower level, keep infants, young kids and anyone with a frail immune system out of there. Stop using water for now as well, because whatever goes down a drain comes back up on that floor. Most sewer calls in Landen get a plumber on site the same day, weekends too.',
   commonIntro:
     'In a Deerfield Township community built largely in the 1980s and 1990s, these clues point to the building sewer.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Landen',
-        body: 'Scoping the lateral before buying a house in Landen is a sound move, since a belly never shows during a walkthrough. After a repeat backup it’s the first step, and older homes benefit from a periodic look. For the 1970s houses, the video also screens for roots. Regular cleanouts flush grease, soap and grit before they settle into a low point.',
+        body: 'Scoping the lateral before buying a house in Landen is a sound move, since a belly never shows during a walkthrough. After a repeat backup, the camera is the first step, and older homes benefit from a periodic look as well. For the 1970s houses, the video also screens for roots. Between scopes, regular cleanouts flush grease, soap and grit before they settle into a low point and start the next backup.',
       },
     ],
     whyTitle: 'Why Owners of Homes in Landen Choose Us for Sewer Repair',

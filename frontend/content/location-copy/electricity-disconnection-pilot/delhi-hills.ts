@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is almost entirely detached houses, with a median year built of 1971 by Census figures, and many still run the panel and meter socket they were wired with. That shapes every reconnect here. Once the utility has cut a house off, or it has stood empty for ages, the power waits for a licensed electrician to repair the homeowner’s equipment, and usually for an inspector to approve it. Our first step is opening the panel and testing the ground. A written price follows before anything changes.',
   emergencyParagraph:
-    'On a hillside lot, a dead meter means no furnace, no air conditioning and an idle sump pump while rain runs toward the basement. Don’t walk up to a meter box that has come loose. A wire on the ground means 911, then the utility. Most disconnection calls get an electrician the same day, weekends included.',
+    'On a hillside lot, a dead meter means no furnace, no air conditioning and an idle sump pump while rain runs toward the basement. Even so, don’t walk up to a meter box that has come loose, and if a wire is on the ground, call 911 first, then the utility. Most disconnection calls get an electrician the same day, weekends included.',
   commonIntro:
     'On the 1960s and 1970s houses that cover most streets in Delhi Hills, a service usually stays dark because of one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Delhi Hills',
-        body: 'For houses in Delhi Hills, tags mostly come from a worn panel, bare wiring at the service, no proper ground or a meter socket that has been overheating. The utility hangs it as a refusal to energise, and nobody should brush it off as paperwork. Sweeping up the damage won’t remove it. A licensed electrician has to correct the cause, and then an inspector has to approve the job, before it lifts. Keep the note or hanger in a safe place, because the reason on it tells us where to start. Leave any meter lock untouched. Breaking one is a criminal offence in Ohio.',
+        body: 'For houses in Delhi Hills, tags mostly come from a worn panel, bare wiring at the service, no proper ground or a meter socket that has been overheating. The utility hangs it as a refusal to energize, and nobody should brush it off as paperwork, because sweeping up the damage won’t remove it. Before it lifts, a licensed electrician has to correct the cause, and then an inspector has to approve the job. Keep the note or hanger in a safe place, because the reason on it tells us where to start. Leave any meter lock untouched, since breaking one is a criminal offense in Ohio.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Delhi Hills',
-        body: 'A house kept in the family for decades often reaches us with its first panel still in the basement. Rebuilding that panel as it was and fitting a properly sized modern one carry the same labour, permit and inspection. Do the old one again and you may pay that whole set a second time before long, so the quote lists both options with their prices.',
+        body: 'A house kept in the family for decades often reaches us with its first panel still in the basement. Rebuilding that panel as it was and fitting a properly sized modern one carry the same labor, permit and inspection, so the work costs much the same either way. Do the old one again and you may pay that whole set a second time before long, which is why the quote lists both options with their prices.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Is it legal to reconnect my own meter in Delhi Hills?',
-        a: 'No. Only the utility may remove its lock, and Ohio law calls tampering with a meter a criminal offence. A service shut off over a fault would also carry current straight back into wiring already judged unsafe. The repair and its inspection must come first.',
+        a: 'No. Only the utility may remove its lock, and Ohio law calls tampering with a meter a criminal offense. A service shut off over a fault would also carry current straight back into wiring already judged unsafe, so the repair and its inspection must come first.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'In Northgate, most houses went up in the 1960s and 1970s, by Census figures, and more than four in five are single houses around Colerain Avenue and Springdale Road. A bedroom or dining room light from that time hangs on a box meant for a fixture, so a fan bolted to it starts swaying. About half the homes heat with electricity. We check the box first, say plainly if a tighter mount fixes it, and price the job up front.',
+    'In Northgate, most houses went up in the 1960s and 1970s, by Census figures, and more than four in five are single houses around Colerain Avenue and Springdale Road. A bedroom or dining room light from that time hangs on a box meant for a fixture, so a fan bolted to it starts swaying. About half the homes heat with electricity, and a fan that runs through winter as well as summer puts that box under even more strain. We check the box first, say plainly if a tighter mount fixes it, and price the job up front.',
   commonIntro:
     'Single houses from the 1960s and 70s, many heated by electricity, bring in most of the fan work we do in Northgate.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Northgate',
-        body: 'Think about how big the room is and where you sit in it. A wide blade span is for a large family room or a living area opened up to the kitchen, and a bedroom in a house from the 60s or 70s does better with something smaller. Where the ceiling is flat and low, mount the fan flush. Save the down rod for a room with a raised or sloped ceiling. Out on a covered patio, buy a weather-rated model. If the room’s only light is on the ceiling, get a fan that includes one. Go for a higher airflow rating when you want stronger air movement.',
+        body: 'Think about how big the room is and where you sit in it. A wide blade span is for a large family room or a living area opened up to the kitchen, while a bedroom in a house from the 60s or 70s does better with something smaller. Where the ceiling is flat and low, mount the fan flush, and save the down rod for a room with a raised or sloped ceiling. Out on a covered patio, buy a weather-rated model. If the room’s only light is on the ceiling, get a fan that includes one, and go for a higher airflow rating when you want stronger air movement.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Northgate',
-        body: 'Some fixes are yours. Firm up the screws on each blade and on the ceiling bracket, and if a sway lingers, the sticky weights in the fan’s balancing kit usually end it. A quiet remote tends to want a new battery. Make sure the pull chain isn’t on off and the wall switch isn’t down, and nudge the direction slider at each change of season. The box itself is another matter. Swapping one that isn’t fan-rated, adding wire or a switch, reaching a sloped ceiling, or chasing a hum, a hot smell or flickering lights needs a licensed electrician. We also handle Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Some fixes are yours. Firm up the screws on each blade and on the ceiling bracket, and if a sway lingers, the sticky weights in the fan’s balancing kit usually end it. A quiet remote tends to want a new battery. Make sure the pull chain isn’t on off and the wall switch isn’t down, and nudge the direction slider at each change of season. The box itself is another matter. Swapping one that isn’t fan-rated, adding wire or a switch, reaching a sloped ceiling, or chasing a hum, a hot smell or flickering lights needs a licensed electrician, and ours also handle Recessed Lighting and Lighting Fixture Installation when the room needs more than a fan.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Northgate',
@@ -48,7 +48,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Can a fan go on a vaulted or high ceiling in Northgate?',
-        a: 'Yes. It needs the correct down rod for the height, a box anchored for that height and the fan’s weight, and proper ladders and gear for the install. We bring what the room needs. Hung like that, the fan is steady and quiet.',
+        a: 'Yes. It needs the correct down rod for the height, a box anchored for that height and the fan’s weight, and proper ladders and gear for the install, and we bring whatever the room calls for. Hung that way, the fan runs steady and quiet.',
       },
       {
         q: 'Why is my ceiling fan clicking or wobbling?',

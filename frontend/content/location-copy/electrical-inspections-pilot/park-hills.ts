@@ -27,7 +27,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some Park Hills problems are solved with one button. The GFCI outlets in the kitchen, bath, garage and outside can each switch off outlets in other rooms when they trip, so find the one that tripped and reset it. A breaker that trips once and then holds is behaving normally, and a bulb or wall switch may be all that’s wrong. We should look when there’s a fuse box, ungrounded outlets in most rooms, flicker on more than one circuit, or cords run as permanent wiring. A pre-1960 house with a sale, purchase or heat pump coming is also worth booking.',
+        body: 'Some electrical problems in Park Hills are solved with one button. The GFCI outlets in the kitchen, bath, garage and outside can each switch off outlets in other rooms when they trip, so find the one that tripped and reset it. A breaker that trips once and then holds is behaving normally, and a bulb or wall switch may be all that’s wrong. We should look when there’s a fuse box, ungrounded outlets in most rooms, flicker on more than one circuit, or cords run as permanent wiring. A pre-1960 house with a sale, purchase or heat pump coming is also worth booking.',
       },
       {
         title: 'Inspection, Repair or Rewire in Park Hills?',

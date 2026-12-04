@@ -31,7 +31,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Bond Hill',
-        body: 'An old fixture that blinks or stays dark isn’t always the fixture’s fault. Screw in a fresh bulb, click the wall switch a few times and look over the breakers, and check that any dimmer is LED-rated. If it really has to go, we lower the old one and look at the box, the cloth or rubber jacket on the conductors and whether a ground exists at all. In Bond Hill, most of the work is right there. Shortfalls against code are fixed, the replacement is drawn snug to the box, and we try it on its switch.',
+        body: 'An old fixture that blinks or stays dark isn’t always the fixture’s fault. Screw in a fresh bulb, click the wall switch a few times and look over the breakers, and check that any dimmer is LED-rated. If it really has to go, we lower the old one and look at the box, the cloth or rubber jacket on the conductors and whether a ground exists at all, because in Bond Hill that is where most of the work turns out to be. Shortfalls against code are fixed, the replacement is drawn snug to the box, and we try it on its switch before we call it finished.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Bond Hill',
@@ -39,7 +39,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Bond Hill',
-        body: 'Going to LED fixtures brings brighter, steadier light for less electricity, with fewer ladder trips for bulbs and less heat near old plaster. Older rooms in Bond Hill were often built around one center light. A dining room is better with light over the table, a kitchen with task light at the counters, and a living room with a ceiling fixture plus a lamp or sconce for depth.',
+        body: 'Going to LED fixtures brings brighter, steadier light for less electricity, with fewer ladder trips for bulbs and less heat near old plaster. It’s also a chance to fix the layout, because older rooms in Bond Hill were often built around one center light. A dining room is better with light over the table, a kitchen with task light at the counters, and a living room with a ceiling fixture plus a lamp or sconce for depth.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Light Fixtures',

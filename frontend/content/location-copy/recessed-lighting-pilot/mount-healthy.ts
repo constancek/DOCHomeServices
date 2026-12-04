@@ -12,7 +12,7 @@ export const mountHealthy: LocationServiceCopy = {
     },
     {
       q: 'I rent a house with a dark kitchen. Can I get recessed lights in Mount Healthy?',
-      a: 'Talk to the landlord, because the owner has to approve opening the ceiling and books us. Ohio’s ORC 5321.04 (A)(4) puts owners on the hook for keeping the electrical fixtures they furnish safe and in order. We wire lights and stay out of leases. Replacing a burnt-out bulb is still fine.',
+      a: 'Talk to the landlord, because the owner has to approve opening the ceiling and books us. Ohio’s ORC 5321.04 (A)(4) puts owners on the hook for keeping the electrical fixtures they furnish safe and in order. We wire lights and stay out of leases, though replacing a burnt-out bulb yourself is still fine.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mount Healthy',
-        body: 'Lopsided light is what people describe. One glare spot sits under the old fixture, the corners stay murky, and whoever cooks blocks the only source. Begin with a replacement bulb, the toggle, the breaker and an LED-ready dimmer in place of an old one. If the room still comes up short, we review how it is used and how the ceiling is framed, draft placement, and propose a can count. Wide gaps leave gloomy patches and crowding washes everything flat, so we point light at the counters, the table and the path across.',
+        body: 'Lopsided light is what people describe: one glare spot sits under the old fixture, the corners stay murky, and whoever cooks blocks the only source. Begin with the simple checks, a replacement bulb, the toggle, the breaker and an LED-ready dimmer in place of an old one. If the room still comes up short, we review how it is used and how the ceiling is framed, draft placement, and propose a can count. Spacing matters, because wide gaps leave gloomy patches and crowding washes everything flat, so we point light at the counters, the table and the path across.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Healthy',
-        body: 'Whatever is overhead picks the housing. Below attic insulation, each one must carry an insulation-contact rating. On older plaster, we cut patiently and fish cable through walls that were never meant to take it. A ceiling under a bedroom or next to the garage may be fire-rated, so it gets planned rather than just cut. New cans generally want a circuit of their own, or a load check at the least, and the original wiring stays protected throughout. A ceiling already stripped for remodeling is simple, and finished plaster needs gentle access. We pull the permit where one is needed.',
+        body: 'Whatever is overhead picks the housing. Below attic insulation, each one must carry an insulation-contact rating so it can sit buried safely. Older plaster asks for patience instead: we cut slowly and fish cable through walls that were never meant to take it. A ceiling under a bedroom or next to the garage may be fire-rated, so it gets planned rather than just cut. The wiring needs the same thought, since new cans generally want a circuit of their own, or a load check at the least, and the original wiring stays protected throughout. A ceiling already stripped for remodeling makes all of this simple, while finished plaster needs gentle access. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Healthy',
-        body: 'LED cans pay off in the rooms that get daily use. Above kitchen counters they give even light for chopping, a bath gets a trim listed for damp spots, and a finished basement looks noticeably brighter. Next to incandescents they draw little power and keep shining for many years, so bulb swaps turn into a rare errand. A hallway between bedrooms stops being the darkest stretch of the house.',
+        body: 'LED cans pay off in the rooms that get daily use. Above kitchen counters they give even light for chopping, a bath gets a trim listed for damp spots, a finished basement looks noticeably brighter, and a hallway between bedrooms stops being the darkest stretch of the house. Next to incandescents they draw little power and keep shining for many years, so bulb swaps turn into a rare errand.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Recessed Lighting',

@@ -27,15 +27,15 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Union',
-        body: 'In Union, our checklist starts small. A clogged filter comes out and a fresh one goes in. The condenser outside gets its fins rinsed from the inside out, and we pull back mulch and clippings. We open the coil housing on the furnace, run water through the drain to prove it flows and look in the pan for rust. Gauges go on to read the refrigerant; a low reading means a leak somewhere, and that repair is quoted by itself. We meter the capacitor, check the contactor and wiring, then test the blower and thermostat while it cools the house. You say yes before any part goes in.',
+        body: 'In Union, our checklist starts small, with the clogged filter coming out and a fresh one going in. Outside, the condenser gets its fins rinsed from the inside out, and we pull back mulch and clippings. Back indoors, we open the coil housing on the furnace, run water through the drain to prove it flows and look in the pan for rust. Gauges then go on to read the refrigerant; a low reading means a leak somewhere, and that repair is quoted by itself. We meter the capacitor, check the contactor and wiring, then test the blower and thermostat while it cools the house. You say yes before any part goes in.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for a tune-up in Union when the AC has no service history, when you’ve just closed on the house, or when you spot water near the furnace, hear a new buzz or feel the upstairs lag behind. Don’t pay for one if we were there within the past year and nothing has changed. A unit blowing warm, or one with frost on its lines, needs our AC Repair team instead. If we have already priced its replacement, save the money for AC Installation & Replacement. Between visits, change grey filters, keep mower clippings off the condenser and leave vents open. Yearly is enough.',
+        body: 'Pay for a tune-up in Union when the AC has no service history, when you’ve just closed on the house, or when you spot water near the furnace, hear a new buzz or feel the upstairs lag behind. Don’t pay for one if we were there within the past year and nothing has changed. A unit blowing warm, or one with frost on its lines, needs our AC Repair team instead. If we have already priced its replacement, save the money for AC Installation & Replacement. Between visits, change gray filters, keep mower clippings off the condenser and leave vents open. Yearly is enough.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Union',
-        body: 'In Union, Census figures count 41.8% of homes heating with electricity. Electric furnaces sit inside that share too, yet it still makes heat pumps a common sight. A straight air conditioner sits idle from fall to spring, so spring is its one appointment. A heat pump never gets the winter off, which is why it gets a spring look for cooling and an autumn look for heating, including the valve that flips modes and the board that runs defrost.',
+        body: 'In Union, Census figures count 41.8% of homes heating with electricity, and while electric furnaces sit inside that share too, it still makes heat pumps a common sight. That changes the maintenance schedule. A straight air conditioner sits idle from fall to spring, so spring is its one appointment, but a heat pump never gets the winter off, so it gets a spring look for cooling and an autumn look for heating, including the valve that flips modes and the board that runs defrost.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'Which AC jobs can I safely do myself?',
-        a: 'Swap the filter once it looks grey, clear grass and shrubs from around the outdoor unit, keep registers and returns uncovered, and put fresh batteries in the thermostat. The condenser’s panels, its copper refrigerant lines and the thin coil fins are for us; bent fins and opened panels cause more trouble than they fix.',
+        a: 'Swap the filter once it looks gray, clear grass and shrubs from around the outdoor unit, keep registers and returns uncovered, and put fresh batteries in the thermostat. The condenser’s panels, its copper refrigerant lines and the thin coil fins are for us, because bent fins and opened panels cause more trouble than they fix.',
       },
     ],
   },

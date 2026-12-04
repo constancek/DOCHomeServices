@@ -31,11 +31,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Finneytown',
-        body: 'Owners in Finneytown can settle plenty before booking us. Work round each blade iron and the ceiling bracket, hang the clip weights from the fan’s own balancing kit, pop a new battery in the remote, and make sure neither the pull chain nor the wall switch sits on off. The slider above the blades handles summer and winter. A licensed electrician should take over when the old box was never rated for a fan, when a new switch or cable run is needed, on a tall ceiling, or when the motor hums, smells hot or dims the lights. We also fit Recessed Lighting for dim rooms.',
+        body: 'Owners in Finneytown can settle plenty before booking us. If the fan wobbles, work round each blade iron and the ceiling bracket, then hang the clip weights from the fan’s own balancing kit. If it won’t start, pop a new battery in the remote and make sure neither the pull chain nor the wall switch sits on off. The slider above the blades handles summer and winter. A licensed electrician should take over when the old box was never rated for a fan, when a new switch or cable run is needed, on a tall ceiling, or when the motor hums, smells hot or dims the lights. For rooms that stay dim even with the fan light on, we also fit Recessed Lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Finneytown',
-        body: 'In Finneytown, furnace heat in a mid-century house drifts up and sits against the ceiling, leaving cold floors behind. Set the fan to turn clockwise once the heat comes on and run it slow. The gentle draft nudges that warm air down the walls, the room evens out, and the furnace starts less often. Anchored and balanced, the same fan is safe from August to February.',
+        body: 'In Finneytown, furnace heat in a mid-century house drifts up and sits against the ceiling, leaving cold floors behind. Set the fan to turn clockwise once the heat comes on and run it slow. The gentle draft nudges that warm air down the walls, the room evens out, and the furnace starts less often. Since the fan now works through two seasons, we anchor and balance it so the same fan is safe from August to February.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Ceiling Fans',

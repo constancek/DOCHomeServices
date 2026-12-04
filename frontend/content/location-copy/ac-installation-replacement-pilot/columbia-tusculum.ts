@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia was settled in 1788, a month ahead of Losantiville, and the oldest houses on the hillside streets were framed generations before air conditioning existed. Census numbers for the neighborhood show 39.1% of homes from before 1940 and 19.6% from 2000 onward. In the older ones, ductwork had to be snaked through closets later, and the condenser perches on a sloping lot or a slim side yard. Newer homes are usually an easy exchange. We commit to a flat figure before starting, and we’ll point out when fixing beats replacing.',
+    'Columbia was settled in 1788, a month ahead of Losantiville, and the oldest houses on the hillside streets were framed generations before air conditioning existed. Census numbers for the neighborhood show 39.1% of homes from before 1940 and 19.6% from 2000 onward. In the older ones, ductwork had to be snaked through closets later, and the condenser perches on a sloping lot or a slim side yard, so the install takes some planning. The newer homes from 2000 on are usually an easy exchange. Whichever kind you own, we commit to a flat figure before starting, and we’ll point out when fixing beats replacing.',
   emergencyParagraph:
-    'Without cooling, elderly relatives, infants and anybody unwell or with breathing trouble feel it first. The National Weather Service lists 86F as the July normal high. A breaker that won’t hold, or water leaking through a ceiling from the indoor unit, means turning the system off. If we have the matching unit, replacement normally happens that day, weekends included.',
+    'Without cooling, elderly relatives, infants and anybody unwell or with breathing trouble feel it first, and the National Weather Service lists 86F as the July normal high. Some failures call for shutting down: a breaker that won’t hold, or water leaking through a ceiling from the indoor unit, means turning the system off. If we have the matching unit, replacement normally happens that day, weekends included.',
   commonIntro:
     'Hillside houses from the 1800s and homes built since 2000 both tend to show these warnings before needing a new air conditioner:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Columbia-Tusculum',
-        body: 'Financing is available on a new air conditioner, and an instant credit decision comes with approval. No prepayment penalty applies if you finish paying sooner. Since you sign a flat price before we begin, a unit that quits mid-July can be replaced without delay. Weighing ductless heads for a house with no ductwork is fine too, because the same financing can cover that layout.',
+        body: 'Financing is available on a new air conditioner, with an instant credit decision on approval and no prepayment penalty if you finish paying sooner. Since you sign a flat price before we begin, a unit that quits mid-July can be replaced without delay. The same financing can cover ductless heads, so weighing that layout for a house with no ductwork is fine too.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for AC Installation',
     whyParagraph:
-      'Sloping yards, historic exteriors and basements near Delta Avenue are familiar territory for our crews. Licensed, insured technicians quote a flat price you approve first, nobody pays overtime, and we make it right or you don’t pay.',
+      'Sloping yards, historic exteriors and basements near Delta Avenue are familiar territory for our crews, and the licensed, insured technicians who know them quote a flat price you approve first. Nobody pays overtime, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a new AC cost in Columbia-Tusculum?',

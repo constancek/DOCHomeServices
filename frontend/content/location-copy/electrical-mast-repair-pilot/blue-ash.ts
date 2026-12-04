@@ -29,7 +29,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Blue Ash',
-        body: 'For houses this young, a whole new mast is the exception. Usually a single piece has let go, such as a strap that pulled free, a weatherhead whose seal dried out or a strip of roof flashing that lifted, and we fix that piece. When the pipe itself is bowed, corroded or crushed by a storm, it’s replaced, and any cable with cracked or chalky insulation goes too. Ahead of a replacement in Blue Ash, we check the panel, meter socket and cable, so the new parts fit what is really there. We mention home rewiring only when it would help.',
+        body: 'For houses this young, a whole new mast is the exception. Usually a single piece has let go, such as a strap that pulled free, a weatherhead whose seal dried out or a strip of roof flashing that lifted, and we fix that piece. When the pipe itself is bowed, corroded or crushed by a storm, it’s replaced, and any cable with cracked or chalky insulation goes with it. Ahead of a replacement in Blue Ash, we check the panel, meter socket and cable so the new parts fit what is really there, and if that check points to wiring trouble inside the house, we mention home rewiring, though only when it would help.',
       },
       {
         title: 'Storm Damage to Service Masts in Blue Ash',
@@ -46,7 +46,7 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will mast repair run in Blue Ash?',
-        a: 'That depends on what the inspection turns up, and you’ll get it as one flat rate. A loose strap or a reseal costs little next to a new pipe with fresh cable and flashing, and the permit is built into the number. Approve it and we start. Qualifying homeowners can finance.',
+        a: 'That depends on what the inspection turns up, and you’ll get it as one flat rate with the permit built into the number. A loose strap or a reseal costs little next to a new pipe with fresh cable and flashing. Once you approve the figure we start, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does mast work in Blue Ash take?',

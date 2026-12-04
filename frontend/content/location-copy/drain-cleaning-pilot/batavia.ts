@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'Batavia has been the Clermont County seat since 1824, and its drains show the age of the village around the courthouse. Census figures date the typical house to 1955, with a third older than 1940, so we often meet cast-iron stacks, a floor drain set into the basement slab and an aging lateral out to the Clermont County Water and Sewer District main. A quarter of village units are apartments and four in ten households rent. Before our cable touches the pipe, the owner signs off on one flat price.',
   emergencyParagraph:
-    'If sewage comes up a floor drain or into the tub, treat it as a health hazard, above all for toddlers, infants and anybody with a weakened immune system. Wet drywall and carpet get worse by the hour, so leave toilets, washer and dishwasher alone. We clear most backups in Batavia on the day you call, weekends included.',
+    'If sewage comes up a floor drain or into the tub, treat it as a health hazard, above all for toddlers, infants and anybody with a weakened immune system. Wet drywall and carpet get worse by the hour, and every flush or wash cycle sends more water up, so leave toilets, washer and dishwasher alone. We clear most backups in Batavia on the day you call, weekends included.',
   commonIntro:
     'Around the courthouse blocks and the East Fork side of Batavia, the drain trouble we get called for usually looks like one of these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Batavia',
-        body: 'In Batavia, the kitchen line is our most frequent stop. Bacon fat, rice and coffee grounds cool inside the pipe, and a disposal grafted onto an old village sink feeds it more. In the bathroom, long hair and bar soap knit together just below tub and shower strainers. When the tub, toilet and slab drain all back up together, the blockage sits in the main line that carries the whole house to the street. Cleaning the full width of the pipe, not just a hole, keeps it open longer and takes the sewer smell with it. Pulling hair from a strainer and a few plunger strokes are worth trying first.',
+        body: 'In Batavia, the kitchen line is our most frequent stop. Bacon fat, rice and coffee grounds cool inside the pipe, and a disposal grafted onto an old village sink feeds it more. In the bathroom, long hair and bar soap knit together just below tub and shower strainers. When the tub, toilet and slab drain all back up together, the blockage sits in the main line that carries the whole house to the street. Cleaning the full width of the pipe, not just a hole, keeps it open longer and takes the sewer smell with it. For a single slow tub or sink, pulling hair from the strainer and a few plunger strokes are worth trying first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Batavia',
@@ -37,7 +37,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Batavia',
-        body: 'A bottle of drain opener from the hardware aisle bores a pencil-thin tunnel and leaves the rest of the clog hanging on the pipe. Then it lingers, pitting the metal, and the cast-iron lines in the older village houses are the ones that suffer. In Batavia, we would rather pull the whole blockage out with a cable or water and leave nothing caustic behind.',
+        body: 'A bottle of drain opener from the hardware aisle bores a pencil-thin tunnel and leaves the rest of the clog hanging on the pipe. Then the chemical lingers, pitting the metal, and the cast-iron lines in the older village houses are the ones that suffer most from it. In Batavia, we would rather pull the whole blockage out with a cable or water and leave nothing caustic sitting in the iron.',
       },
     ],
     whyTitle: 'Why Homeowners in Batavia Choose Us for Drain Cleaning',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'A California heating call is usually a gas furnace in the basement of a single-family house from the 1950s or 1960s. Census figures put utility gas at 76.9% of homes, and 9.3% heat with propane, which is a real share for a city neighborhood and means a furnace set up for a tank rather than a gas main. Nearly nine in ten homes are owner-occupied, so the person who calls is usually the one who decides. We find the fault and price it before work starts.',
+    'A heating call in California is usually a gas furnace in the basement of a single-family house from the 1950s or 1960s. Census figures put utility gas at 76.9% of homes, and 9.3% heat with propane, which is a real share for a city neighborhood and means a furnace set up for a tank rather than a gas main. Nearly nine in ten homes are owner-occupied, so the person who calls is usually the one who decides. We find the fault and price it before work starts.',
   emergencyParagraph:
     'By NOAA normals for the Cincinnati airport station, California’s January nights bottom out near 23F. A house with no furnace at those temperatures puts an infant, an elderly parent or someone getting over an illness at risk, and pipes can freeze if it goes on. We usually get California heat running again the day you phone, weekends included.',
   commonIntro:
@@ -29,16 +29,16 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Most of what stops a furnace here costs nothing to check. Thermostat on heat, batteries fresh. The switch mounted beside the furnace turned on, the breaker not tripped, the filter not clogged. Then shove the furnace door fully closed; plenty of models won’t fire with it ajar. If warm air returns, you can skip the visit. Get us out when the furnace lights and drops out, clicks without catching, or trips the breaker again. A gas smell or a CO alarm means everyone outside, no switches, no relighting, and a call from the yard. We find it, explain it, quote it for your OK, and run the heat afterward.',
+        body: 'Most of what stops a furnace here costs nothing to check. Start with the thermostat set to heat with fresh batteries, then make sure the switch mounted beside the furnace is on, the breaker isn’t tripped and the filter isn’t clogged. Last, shove the furnace door fully closed, since plenty of models won’t fire with it ajar. If warm air returns, you can skip the visit. Get us out when the furnace lights and drops out, clicks without catching, or trips the breaker again. A gas smell or a CO alarm is a different matter: everyone goes outside, nobody touches switches or relights anything, and you call from the yard. We find the fault, explain it, quote it for your OK, and run the heat afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in California?',
-        body: 'Ignore the house’s age and read the furnace’s data plate. In a 1960s California home, the unit downstairs could be a few years old or could have been running since the 1990s. Igniters, flame sensors and inducer motors are everyday repairs. A cracked heat exchanger lets carbon monoxide escape, so we shut that furnace down and the talk turns to replacing it. A new furnace here needs a permit from the City of Cincinnati Department of Buildings & Inspections, and we handle the filing. Before a furnace fails outright, longer and longer run times tend to show up on the gas bill.',
+        body: 'Ignore the house’s age and read the furnace’s data plate, because in a 1960s home in California, the unit downstairs could be a few years old or could have been running since the 1990s. Igniters, flame sensors and inducer motors are everyday repairs. A cracked heat exchanger is different: it lets carbon monoxide escape, so we shut that furnace down and the talk turns to replacing it. A new furnace here needs a permit from the City of Cincinnati Department of Buildings & Inspections, and we handle the filing. Trouble often shows before a furnace fails outright, as longer and longer run times tend to show up on the gas bill.',
       },
     ],
     whyTitle: 'Why California Homeowners Call Us for Furnace Repair',
     whyParagraph:
-      'California is mostly owner-occupied houses, so we explain each repair to the person paying for it. Our technicians are licensed and insured, pass background checks and drug tests, and quote a flat rate before starting.',
+      'California is mostly owner-occupied houses, so we explain each repair to the person paying for it and quote a flat rate before starting. The technicians doing that explaining are licensed and insured and have passed background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in California?',

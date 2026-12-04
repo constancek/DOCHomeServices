@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'In Lower Price Hill, ceiling work mostly happens in rentals, often while a unit sits empty for rehab. Census figures put the median building at 1938, and most homes here are rented, many inside two-family houses or three- and four-unit buildings near State Avenue and West Eighth. Those ceilings tend to be old plaster, sometimes with a fire separation between units and very little cavity above. Gutted units are the easy version. Every job starts with can spots marked and a flat price agreed.',
+    'In Lower Price Hill, ceiling work mostly happens in rentals, often while a unit sits empty for rehab. Census figures put the median building at 1938, and most homes here are rented, many inside two-family houses or three- and four-unit buildings near State Avenue and West Eighth. Those ceilings tend to be old plaster, sometimes with a fire separation between units and very little cavity above, which makes fitting cans slow work. A unit gutted to the joists is the easy version, since the ceiling is open anyway. Every job starts with can spots marked and a flat price agreed.',
   commonIntro:
     'In Lower Price Hill, owners rehabbing older buildings ask us for these four jobs most:',
   localFaqs: [
@@ -31,15 +31,15 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Lower Price Hill',
-        body: 'Landlords in Lower Price Hill tend to call after listing photos come out murky or tenants report a kitchen or staircase they can’t see in. Rule out the easy causes with a new bulb, the switch, the breaker and an LED-compatible dimmer. Then we walk the unit, inspect the ceiling, plan the layout, choose a housing for that cavity, run wire, set the lights and test them. Narrow rooms show bad spacing fast, with stripes of shadow when cans are far apart and flat glare when they’re crowded. We give the owner a fixture count for each room.',
+        body: 'Landlords in Lower Price Hill tend to call after listing photos come out murky or tenants report a kitchen or staircase they can’t see in. Before booking, rule out the easy causes with a new bulb, the switch, the breaker and an LED-compatible dimmer. If the room is still dark, we walk the unit, inspect the ceiling, plan the layout, choose a housing for that cavity, run wire, set the lights and test them. Layout matters most in narrow rooms, which show bad spacing fast, with stripes of shadow when cans are far apart and flat glare when they’re crowded, so we give the owner a fixture count for each room.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Lower Price Hill',
-        body: 'Buildings in Lower Price Hill have stood since the 1800s in many cases, and the ceilings show their age. Plaster has to be scored and cut so cracks stop at the opening. Between units, the ceiling may be fire-rated, and we plan any cut to keep that separation. Under the roof, a can touching insulation needs an IC rating. More lights usually call for a fresh circuit or a load calculation on the old one, and we guard the original wiring. Gutted units are simplest, finished plaster needs careful access, and the permit is included.',
+        body: 'Buildings in Lower Price Hill have stood since the 1800s in many cases, and the ceilings show their age. Plaster has to be scored and cut so cracks stop at the opening instead of running across the room. Between units, the ceiling may be fire-rated, and we plan any cut to keep that separation intact. Up under the roof, a can touching insulation needs an IC rating. The wiring needs as much thought as the ceiling: more lights usually call for a fresh circuit or a load calculation on the old one, and we guard the original wiring while we work. Gutted units are simplest, finished plaster needs careful access, and the permit is included either way.',
       },
       {
         title: 'LED Recessed Lighting by Room in Lower Price Hill',
-        body: 'For rentals in Lower Price Hill, LED cans mean fewer texts about dead bulbs, because they last many years and draw far less power. In a tight kitchen, they light the counter rather than the floor. On a stair, every tread is visible. Baths get a damp-listed trim. A narrow attached house feels wider once light spreads evenly across the ceiling.',
+        body: 'For rentals in Lower Price Hill, LED cans mean fewer texts about dead bulbs, because they last many years and draw far less power. They also suit the way these houses are laid out. In a tight kitchen they light the counter rather than the floor, on a stair every tread is visible, and baths get a damp-listed trim. Once light spreads evenly across the ceiling, a narrow attached house feels wider.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lower Price Hill Choose Us for Recessed Lighting',

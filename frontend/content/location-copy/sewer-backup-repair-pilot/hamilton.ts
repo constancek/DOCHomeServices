@@ -4,7 +4,7 @@ export const hamilton: LocationServiceCopy = {
   localParagraph:
     'Hamilton is a river city with a lot of old housing, and that drives most of the sewer backups we see there. Census figures put the median home at 1956, with more than a quarter built in 1939 or earlier, so many basements still drain through original clay or cast-iron laterals. Close to half the homes are rented, so landlords and tenants read this too. Past your lot line the city’s own utility handles wastewater, and the camera tells you whose side is blocked. You approve the written price first.',
   emergencyParagraph:
-    'A flooded basement in Hamilton holds contaminated sewage, so youngsters and pets wait upstairs. Nothing should drain, since every flush resurfaces at the floor drain. With the water still climbing and the valve reachable on dry ground, shut it off. Our plumbers get to most backup calls the same day, Saturdays and Sundays too.',
+    'A flooded basement in Hamilton holds contaminated sewage, so youngsters and pets wait upstairs. Nothing in the house should drain either, since every flush resurfaces at the floor drain. If the water is still climbing and you can reach the valve from dry ground, shut it off. Our plumbers get to most backup calls the same day, Saturdays and Sundays too.',
   commonIntro:
     'In the older houses and rentals of Hamilton, a sewer line in trouble tends to give a few clear warnings.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Hamilton',
-        body: 'Our plumber feeds a camera into the cleanout while you follow along on the monitor. Roots are trimmed with a cable machine, grease and silt are flushed out by a jetter, and the camera then makes a return trip to inspect the walls the clog was hiding. Failed pipe means a written flat price before any digging. Intact pipe can frequently be relined, and a crushed or parted piece is replaced. We show which side of your boundary the fault occupies and hand over video and photos, which landlords use when a unit changes tenants.',
+        body: 'Our plumber feeds a camera into the cleanout while you follow along on the monitor. Roots are trimmed with a cable machine, grease and silt are flushed out by a jetter, and the camera then makes a return trip to inspect the walls the clog was hiding. That second look decides the repair: intact pipe can frequently be relined, a crushed or parted piece is replaced, and failed pipe gets a written flat price before any digging. We show which side of your boundary the fault occupies and hand over video and photos, which landlords use when a unit changes tenants.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Hamilton',
-        body: 'A snake punches through a clog and leaves whatever caused it in place, be it roots, a grease crust or a sag. The lateral tightens up again at its old pace. Landlords in Hamilton who book a snaking after every tenant complaint are paying for a diagnosis nobody bothered to make. Running the camera once shows what lives in that pipe and breaks the cycle.',
+        body: 'A snake punches through a clog and leaves whatever caused it in place, be it roots, a grease crust or a sag, so the lateral tightens up again at its old pace. Landlords in Hamilton who book a snaking after every tenant complaint are paying again and again for a diagnosis nobody bothered to make. Running the camera once shows what lives in that pipe and breaks the cycle.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Sewer Backup Repair',
@@ -54,7 +54,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Is digging always needed to fix a sewer line in Hamilton?',
-        a: 'No. A lateral whose walls are still solid can often take a liner from inside, sparing the lawn. A caved or parted section gets excavated and renewed. The footage shows which case you have, and the written price is settled before any crew starts.',
+        a: 'No. A lateral whose walls are still solid can often take a liner from inside, sparing the lawn. A caved or parted section is different, because a liner has nothing sound to form against there, so that stretch gets excavated and renewed. The camera footage shows which case you have, and the written price is settled before any crew starts.',
       },
     ],
   },

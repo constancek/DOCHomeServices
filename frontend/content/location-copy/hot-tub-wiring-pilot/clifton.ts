@@ -40,7 +40,7 @@ export const clifton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Rental Owners in Clifton Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'An old house with a new spa calls for care. Our licensed electricians look at the panel first, then wire the dedicated GFCI circuit, the disconnect and the bonding to code, with the price fixed beforehand.',
+      'An old house with a new spa calls for care, since the panel has to have room before anything else happens. Our licensed electricians look at it first, then wire the dedicated GFCI circuit, the disconnect and the bonding to code, with the price fixed beforehand.',
     sharedFaqs: [
       {
         q: 'How do you price hot tub wiring in Clifton?',
@@ -52,7 +52,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'Do older houses in Clifton need a new panel for a spa?',
-        a: 'Some do, not all. Once the numbers are worked, we know. If the spa breaker won’t fit or there’s no room for it, we explain what can be done and put a price on each route before work begins, and you pick.',
+        a: 'Some do, not all, and we know which once the load numbers are worked out for your house. If the spa breaker won’t fit or there’s no room for it, we explain what can be done and put a price on each route before work begins, and you pick.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'For indoor lighting in Lakeside Park, the rooms that need the most help are usually the ones families sit in every evening. Census figures put the median home at 1964, and about one home in six dates from 1939 or earlier, so most houses here are mid-century with a few much older ones mixed in. Those living rooms and kitchens were often built around one overhead light. Older boxes may lack a ground. We open the box, explain what we see and price the job before anything changes.',
+    'For indoor lighting in Lakeside Park, the rooms that need the most help are usually the ones families sit in every evening. Census figures put the median home at 1964, and about one home in six dates from 1939 or earlier, so most houses here are mid-century with a few much older ones mixed in. Those living rooms and kitchens were often built around one overhead light, and in the older houses the box behind it may lack a ground. We open the box, explain what we see and price the job before anything changes.',
   commonIntro:
     'In Lakeside Park, most lighting calls come from settled single-family houses where the rooms work fine but the light never caught up. These signs come up most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Lakeside Park',
-        body: 'Rooms where you spend your evenings deserve the closest attention. In a den or living room we build tiers, a broad source overhead, accents on whatever you’d like noticed, and gentler light for reading or watching television. Worktops, sink and range get focused light directly above. Halls and baths get fittings that light faces and floors without glare. Bedrooms get fittings that match their style. Cellars and garages get uniform coverage so nothing hides in a corner. Recessed and surface LED fittings each go where they suit. Should a light die, swap the bulb and check the breaker before anything further.',
+        body: 'Rooms where you spend your evenings deserve the closest attention. In a den or living room we build tiers: a broad source overhead, accents on whatever you’d like noticed, and gentler light for reading or watching television. Every other room gets light shaped to its work. Worktops, sink and range get focused light directly above, halls and baths get fittings that light faces and floors without glare, bedrooms get fittings that match their style, and cellars and garages get uniform coverage so nothing hides in a corner. Recessed and surface LED fittings each go where they suit. Once it’s all in, a light that dies is usually down to the bulb or the breaker, so check both before anything further.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Lakeside Park',
@@ -39,7 +39,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Lakeside Park',
-        body: 'Many older fittings in houses here still take wasteful bulbs. LED fittings pull less electricity and keep going longer, so they suit the den, kitchen and cellar that glow from supper until bedtime. Fewer burnt-out bulbs also means less upkeep over the years. We match each LED fitting to the character of its room instead of handing you a carton of identical lights.',
+        body: 'Many older fittings in houses here still take wasteful bulbs, and in rooms that stay lit for hours, that waste adds up. LED fittings pull less electricity and keep going longer, so they suit the den, kitchen and cellar that glow from supper until bedtime, and fewer burnt-out bulbs means less upkeep over the years. Saving power doesn’t mean every room has to look alike, so we match each LED fitting to the character of its room instead of handing you a carton of identical lights.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Indoor Lighting',

@@ -27,15 +27,15 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in California',
-        body: 'Down by the river, we handle a house as one project and begin in whichever room hosts your evenings. Kitchens get light aimed onto the prep surfaces and the sink, with recessed cans spaced so the ceiling glows evenly. A den or front room gets an overhead source for general light and a second, softer source for accent over a bookcase or armchair. Bedrooms and baths get fixtures picked for their looks, stairs get light on every tread, and the lower level and garage get broad, steady coverage. If one fixture goes out, a new bulb, the wall switch and the breaker are the first three things to try.',
+        body: 'Down by the river, we handle a house as one project and begin in whichever room hosts your evenings. Kitchens get light aimed onto the prep surfaces and the sink, with recessed cans spaced so the ceiling glows evenly. A den or front room gets an overhead source for general light and a second, softer source for accent over a bookcase or armchair. Bedrooms and baths get fixtures picked for their looks, stairs get light on every tread, and the lower level and garage get broad, steady coverage. Once it’s all in, if a single fixture goes out, a new bulb, the wall switch and the breaker are the first three things to try.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in California',
-        body: 'Plenty of houses here carry metal ceiling boxes with no bare copper safety ground, and some fixtures shouldn’t go on those until one is added. Behind the wall plate the neutral conductor is often missing too, and Wi-Fi switches refuse to wake up without it. Neither is a dead end, and both are best discovered while your fixtures are still on a wish list. We start with your habits in the room, then plan, install and test. New cable or a fresh circuit gets explained and priced ahead. Inspection Bureau, Inc. (IBI) inspects electrical permits in the city, and we pull them as the work requires.',
+        body: 'Plenty of houses here carry metal ceiling boxes with no bare copper safety ground, and some fixtures shouldn’t go on those until one is added. Behind the wall plate the neutral conductor is often missing too, and Wi-Fi switches refuse to wake up without it. Neither is a dead end, and both are best discovered while your fixtures are still on a wish list. So every job starts with your habits in the room before we plan, install and test, and any new cable or fresh circuit gets explained and priced ahead. Where the work needs a permit, we pull it, and Inspection Bureau, Inc. (IBI) inspects electrical permits in the city.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in California',
-        body: 'Original domes in older houses here frequently still hold incandescent bulbs. LED fixtures draw less power and outlast them, so they earn their keep in a kitchen or den lit all evening. They also cut upkeep in a lower level or garage where somebody always forgets to flip the switch off. We can convert room by room or plan the entire house together.',
+        body: 'Original domes in older houses here frequently still hold incandescent bulbs, and replacing them is where LED pays off. LED fixtures draw less power and outlast those bulbs, so they earn their keep in a kitchen or den lit all evening. They also cut upkeep in a lower level or garage where somebody always forgets to flip the switch off, because a lamp left burning there wears out far more slowly. We can convert room by room or plan the entire house together.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Indoor Lighting',

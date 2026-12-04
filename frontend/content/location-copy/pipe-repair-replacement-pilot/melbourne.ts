@@ -4,7 +4,7 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'In Melbourne, most leaks come from metal that has simply run out of years. Census figures put the median house in this small Campbell County river city at 1958, and close to a third were standing by 1939, so threaded galvanized lines and iron soil stacks are still carrying water in a good many of them. Nearly all homes are detached and lived in by their owners. We hunt down the leak, point out the spent section and hand you a firm written price before any cutting.',
   emergencyParagraph:
-    'When tired galvanized finally gives way, water keeps pouring into joists and plaster until the main valve gets closed, so learn where yours sits now. Pipe tucked in an exterior wall can freeze once January lows drift toward 23°F. Mold may follow, worst for anyone with asthma. Across Melbourne, most burst pipes see a plumber the same day, weekends included.',
+    'When tired galvanized finally gives way, water keeps pouring into joists and plaster until the main valve gets closed, so learn where yours sits now. Cold brings the same risk to pipe tucked in an exterior wall, which can freeze once January lows drift toward 23°F. If the water sits, mold may follow, worst for anyone with asthma. Across Melbourne, most burst pipes see a plumber the same day, weekends included.',
   commonIntro:
     'Older houses in Melbourne tend to give warning before a pipe fails outright, and these are the signs we hear about most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Melbourne',
-        body: 'Two things wear out plumbing in Melbourne, the years and the metal. Houses put up before 1960 frequently keep their threaded galvanized steel lines, which crust over inside until flow chokes, pressure sags and pinholes break out at the joints. Iron soil stacks in the prewar houses rot along their lower wall where wastewater lies, and a crack there seeps quietly into the plaster. Exterior walls freeze in a hard winter. Years of caustic drain products hurry old metal along. Each failure gets its own repair, so we identify it before pricing.',
+        body: 'Two things wear out plumbing in Melbourne, the years and the metal. Houses put up before 1960 frequently keep their threaded galvanized steel lines, which crust over inside until flow chokes, pressure sags and pinholes break out at the joints. Iron soil stacks in the prewar houses rot along their lower wall where wastewater lies, and a crack there seeps quietly into the plaster. Weather and habits add to the wear: exterior walls freeze in a hard winter, and years of caustic drain products hurry old metal along. Because each failure gets its own repair, we identify which one you have before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Melbourne',

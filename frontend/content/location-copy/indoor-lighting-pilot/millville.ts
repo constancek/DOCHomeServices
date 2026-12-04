@@ -27,7 +27,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Millville',
-        body: 'In a house in Millville, we take the rooms one by one, starting where your family spends the most time. Counters and the sink call for task light, and recessed lights or strips under the cabinets beat any brighter ceiling bulb. The living room wants light from above mixed with a lamp or sconce by the armchair. The hallway wants enough brightness that it stops feeling like a gap between rooms. Bedrooms and baths get fixtures suited to them, and the basement gets light reaching every wall. When a light dies, swap the bulb, flip the switch and look at the breaker before anything else.',
+        body: 'In a house in Millville, we take the rooms one by one, starting where your family spends the most time. Counters and the sink call for task light, and recessed lights or strips under the cabinets beat any brighter ceiling bulb. The living room wants light from above mixed with a lamp or sconce by the armchair, and the hallway wants enough brightness that it stops feeling like a gap between rooms. Bedrooms and baths get fixtures suited to them, and the basement gets light reaching every wall. If one existing light dies along the way, swap the bulb, flip the switch and look at the breaker before anything else, since a dark fixture is not always a wiring job.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Millville',

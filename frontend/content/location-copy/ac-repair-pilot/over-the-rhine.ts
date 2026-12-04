@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Most Over-the-Rhine cooling calls come from apartments, not houses. Census figures date 70.1% of homes here to 1939 or earlier, so the refrigerant lines and ducts were threaded through brick walls long after the buildings went up, and leaks can hide inside them. Most homes sit in buildings with two or more units, and 70.0% of households rent, so the person with the warm bedroom is rarely the one who signs off. We trace the fault and price it before starting.',
+    'Most cooling calls in Over-the-Rhine come from apartments, not houses. Census figures date 70.1% of homes here to 1939 or earlier, so the refrigerant lines and ducts were threaded through brick walls long after the buildings went up, and leaks can hide inside them. Most homes sit in buildings with two or more units, and 70.0% of households rent, so the person with the warm bedroom is rarely the one who signs off. We trace the fault and price it before starting.',
   emergencyParagraph:
-    'When a system quits in an Over-the-Rhine walk-up, the top-floor flat heats first, and older tenants up there feel it soonest. The National Weather Service averages 21 days a year at 90 degrees or more at the Cincinnati airport. We repair split systems and heat pumps in these buildings, and reach most no-cool calls the same day, weekends included.',
+    'When a system quits in an Over-the-Rhine walk-up, the top-floor flat heats first, and older tenants up there feel it soonest. Those hot stretches come often, with the National Weather Service averaging 21 days a year at 90 degrees or more at the Cincinnati airport. We repair split systems and heat pumps in these buildings, and reach most no-cool calls the same day, weekends included.',
   commonIntro:
     'Cooling in Over-the-Rhine was added to 19th-century brick buildings one floor at a time, and nearly half the homes heat with electricity. The repairs that come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Over-the-Rhine?',
-        body: 'Date the equipment, not the building. A 19th-century building can house a condenser that’s two years old, and a failed capacitor or fan motor on that one is a repair. A unit past about 12 years with a dead compressor is usually a replacement, and that needs a mechanical permit from the city’s Department of Buildings & Inspections. Inside the Over-the-Rhine Historic District we check with the Urban Conservator before an outdoor unit changes position. Short of replacing anything, a dirty outdoor coil or a slow refrigerant leak keeps the compressor running longer, and the electric meter shows it before the rooms feel warm.',
+        body: 'Date the equipment, not the building. A 19th-century building can house a condenser that’s two years old, and a failed capacitor or fan motor on that one is a repair. A unit past about 12 years with a dead compressor is usually a replacement, which needs a mechanical permit from the city’s Department of Buildings & Inspections, and inside the Over-the-Rhine Historic District we check with the Urban Conservator before an outdoor unit changes position. Smaller faults cost you as well: a dirty outdoor coil or a slow refrigerant leak keeps the compressor running longer, and the electric meter shows it before the rooms feel warm.',
       },
     ],
     whyTitle: 'Why Over-the-Rhine Renters and Landlords Call Us',

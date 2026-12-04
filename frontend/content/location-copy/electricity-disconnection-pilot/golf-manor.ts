@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Whatever cut the power in Golf Manor, Duke Energy Ohio waits on two things before it reconnects, a repair to the equipment you own and, most of the time, an inspector’s approval. The village filled in after the war, the median home here went up in 1954 by Census figures, and roughly half its homes are rentals, a lot of them in two-family and fourplex buildings. Expect old panels, dated grounding and a row of meters on one wall. Our written figure comes once we’ve found the fault.',
+    'Whatever cut the power in Golf Manor, Duke Energy Ohio waits on two things before it reconnects: a repair to the equipment you own and, most of the time, an inspector’s approval. The village filled in after the war, the median home here went up in 1954 by Census figures, and roughly half its homes are rentals, a lot of them in two-family and fourplex buildings. Buildings like that tend to have old panels, dated grounding and a row of meters on one wall, so we look over the whole setup, and our written figure comes once we’ve found the fault.',
   emergencyParagraph:
-    'Once the service dies in Golf Manor, a house loses its furnace or cooling and its sump pump in one go. Treat a meter box sagging off the siding as off limits. Ring 911 for a fallen wire, and the utility right after. We reach most of these calls the day you phone, weekends too.',
+    'Once the service dies in Golf Manor, a house loses its furnace or cooling and its sump pump in one go, so these calls can’t sit long. Until we get there, treat a meter box sagging off the siding as off limits, since it may still be live. Ring 911 for a fallen wire, and the utility right after. We reach most of these calls the day you phone, weekends too.',
   commonIntro:
     'From two-family buildings to the single houses beside them, these are the reasons that come up behind a cut service in Golf Manor:',
   localFaqs: [
@@ -41,7 +41,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Golf Manor',
-        body: 'Between tenants, one side of a two-family can stay dark for a good while. When it does, we check it more slowly before asking for the meter, especially behind a panel from the 1950s. Some get by on a brief inspection and some need a panel, and we say which once we’ve looked. Putting back the old gear costs nearly what a right-sized new service does in labour, permit and inspection, so both quotes land on your table.',
+        body: 'Between tenants, one side of a two-family can stay dark for a good while, and when it does, we check it more slowly before asking for the meter, especially behind a panel from the 1950s. Some get by on a brief inspection and some need a panel, and we say which once we’ve looked. If it turns out to be the panel, putting back the old gear costs nearly what a right-sized new service does in labor, permit and inspection, so both quotes land on your table.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'If the meter was pulled in Golf Manor, can I reinstall it?',
-        a: 'Please don’t. Ohio law makes it a criminal offence to tamper with utility metering, and the lock and meter belong to the utility. The cut happened because of a fault besides, so forcing power back before we repair it and an inspector passes it lights up equipment somebody already decided wasn’t safe.',
+        a: 'Please don’t. Ohio law makes it a criminal offense to tamper with utility metering, and the lock and meter belong to the utility. The cut also happened because of a fault, so forcing power back before we repair it and an inspector passes it lights up equipment somebody already decided wasn’t safe.',
       },
     ],
   },

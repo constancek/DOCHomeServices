@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Newport sits across the Ohio from downtown, and the call we get most there is water raining through a ceiling from the flat upstairs. A Census median of 1947 tells you how old the housing is, close to three homes in ten are in larger apartment buildings and renters occupy a bit over half the households. Owners, landlords and tenants all use this page. Renters should tell the manager straight off and close the fixture valve if it is within reach. We stop the water, then price the repair.',
+    'Newport sits across the Ohio from downtown, and the call we get most there is water raining through a ceiling from the flat upstairs. The buildings account for much of that, since a Census median of 1947 tells you how old they are, close to three homes in ten are in larger apartment buildings, and renters occupy a bit over half the households, so one failed pipe often reaches more than one home. Owners, landlords and tenants all use this page. Renters should tell the manager straight off and close the fixture valve if it is within reach. We stop the water first, then price the repair.',
   emergencyParagraph:
-    'If sewage surfaces in a ground-floor flat where little ones play, or a line splits above a finished room, damage grows by the hour. NOAA normals list about 100 freezing nights a year here, and pipe in the outer walls of the oldest buildings feels them first. Most calls get a plumber that same day, Sundays too.',
+    'If sewage surfaces in a ground-floor apartment where little ones play, or a line splits above a finished room, damage grows by the hour, so call as soon as you see it. Cold adds its own risk here: NOAA normals list about 100 freezing nights a year, and pipe in the outer walls of the oldest buildings feels them first. Whatever the cause, most calls get a plumber that same day, Sundays too.',
   commonIntro:
     'Behind the floodwall, older doubles and apartment blocks hand us these four emergencies more than any other kind.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Newport',
-        body: 'Close the main if it is within reach, or the small valve beneath whatever is leaking if you are in a flat. Renters should phone the landlord or manager as they do it. Leave backed-up drains and toilets unused, and keep kids and dogs away from wastewater. A gas smell outranks everything, so head outside and ring the gas utility or 911 from the pavement. Our dispatcher talks you through the rest.',
+        body: 'Close the main if it is within reach, or the small valve beneath whatever is leaking if you are in a flat, and if you rent, phone the landlord or manager while you do it. Once the water is stopped, leave backed-up drains and toilets unused, since anything sent down them comes back up, and keep kids and dogs away from wastewater. A gas smell outranks everything, so head outside and ring the gas utility or 911 from the pavement. For everything else, our dispatcher talks you through the rest on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners, Landlords and Tenants in Newport Call Us for Emergency Plumbing',

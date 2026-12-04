@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'The day after a storm in North College Hill, whoever phones about a bent mast or a ripped meter box first is first in line, and a house still dark once the block is back almost always has that kind of owner-side damage. Half of the city’s homes were built between 1940 and 1959, Census figures show, and another quarter are older, so roof masts, early entrance cable and tired panels are common. That lets a storm reach past the obvious break. Photos and an agreed price come before work.',
+    'The day after a storm in North College Hill, whoever phones about a bent mast or a ripped meter box first is first in line, and a house still dark once the block is back almost always has that kind of owner-side damage. Half of the city’s homes were built between 1940 and 1959, Census figures show, and another quarter are older, so roof masts, early entrance cable and tired panels are common, and a storm can reach past the obvious break into those older parts. Photos and an agreed price come before work.',
   emergencyParagraph:
     'Storm-cut power leaves a home in North College Hill with a cold furnace or silent AC and a sump that can’t pump, maybe with showers still passing over. Fallen wires are for 911 and Duke Energy Ohio to handle first. Requests pour in the following morning, yet most homes still have us on site that day, weekends no exception.',
   commonIntro:
@@ -29,7 +29,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in North College Hill',
-        body: 'Lamps glow behind the curtains up and down your street in North College Hill, and your own rooms stay black. Chances are the fault sits on gear you own. Duke Energy Ohio looks after the poles, the overhead or buried line reaching your house and the meter, and once those are working its trucks leave. Above and behind the meter, the weatherhead, the mast with its clamps, the box and the panel are the homeowner’s, and the box shocks almost everyone. A torn box stays switched off. We photograph it, rebuild it, take out the permit, book an inspector and organise the reconnect.',
+        body: 'Lamps glow behind the curtains up and down your street in North College Hill, and your own rooms stay black, which usually means the fault sits on gear you own. Duke Energy Ohio looks after the poles, the overhead or buried line reaching your house and the meter, and once those are working its trucks leave. Above and behind the meter, the weatherhead, the mast with its clamps, the box and the panel are the homeowner’s, and the box shocks almost everyone. A torn box stays switched off until it’s fixed, so we photograph it, rebuild it, take out the permit, book an inspector and organize the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in North College Hill',
@@ -50,11 +50,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How do I deal with my insurer after storm damage in North College Hill?',
-        a: 'Expect the adjuster to request photos taken before anybody cleaned up and a bill itemised by part. Anything broken on the homeowner’s side of the meter goes on your own policy claim, and the utility has no part in it. We shoot pictures first and list every component. Qualifying homeowners may finance the work.',
+        a: 'Expect the adjuster to ask for photos taken before anybody cleaned up and a bill itemized by part. Anything broken on the homeowner’s side of the meter goes on your own policy claim, and the utility has no part in it. We shoot pictures first and list every component so the claim has what the adjuster asks for, and for the share you carry yourself, qualifying homeowners may finance the work.',
       },
       {
         q: 'How soon can you come out to North College Hill after a storm?',
-        a: 'Call as soon as the mast sags or the meter swings loose. On the morning after a storm it seems the whole north side dials at once, and inspectors take bookings strictly in turn. Most of our calls still get a visit that day, weekends included, and the repair is nearly always finished within a single day.',
+        a: 'Call as soon as the mast sags or the meter swings loose, because on the morning after a storm it seems the whole north side dials at once, and inspectors take bookings strictly in turn. Even with that rush, most of our calls still get a visit that day, weekends included, and the repair is nearly always finished within a single day.',
       },
     ],
   },

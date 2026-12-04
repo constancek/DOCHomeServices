@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'Who is responsible for a broken light fixture in a rental in Carthage?',
-      a: 'The owner, for any fixture that came with the place. Under Ohio’s ORC 5321.04(A)(4), whoever rents out a unit must keep the electrical fixtures in it safe and working, so make the request on paper or by email. Bulbs are a tenant job. Fixture repairs are the landlord’s to order. Leases are their business; lights are ours.',
+      a: 'The owner, for any fixture that came with the place. Under Ohio’s ORC 5321.04(A)(4), whoever rents out a unit must keep the electrical fixtures in it safe and working, so make the request on paper or by email. Bulbs are a tenant job, while fixture repairs are the landlord’s to order. Leases are their business; lights are ours.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Carthage',
-        body: 'Retiring a dated globe is among the fastest ways to lift a room in an old house on a street like Seymour Avenue or North Bend Road. When one goes dark, a spent bulb, a flipped switch or a tripped breaker is often the whole story, and a dimmer left over from incandescent days should be traded for an LED-rated one. Lowering a 1930s fixture, we study the box, the conductor insulation, which often crumbles near the ceiling, and whether a ground was ever run. Code misses get corrected, the new fixture is pulled tight to the plaster, and we flip the switch to prove it.',
+        body: 'Retiring a dated globe is among the fastest ways to lift a room in an old house on a street like Seymour Avenue or North Bend Road. Not every dark fixture needs replacing, though: when one goes out, a spent bulb, a flipped switch or a tripped breaker is often the whole story, and a dimmer left over from incandescent days should be traded for an LED-rated one. When we do lower a 1930s fixture, we study the box, the conductor insulation, which often crumbles near the ceiling, and whether a ground was ever run. Code misses get corrected, the new fixture is pulled tight to the plaster, and we flip the switch to prove it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Carthage',
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Carthage',
-        body: 'An LED fixture lights a room brightly and evenly while using less electricity, running cooler and rarely needing a bulb, so lighting costs fall year by year. Rooms first built around one ceiling globe benefit from more thought. Kitchens gain task light over the counters, dining rooms a fixture above the table, and living rooms ceiling light blended with lamps.',
+        body: 'An LED fixture lights a room brightly and evenly while using less electricity, running cooler and rarely needing a bulb, so lighting costs fall year by year. Rooms first built around one ceiling globe benefit from more thought than a straight swap, because each part of the room has its own job. Kitchens gain task light over the counters, dining rooms a fixture above the table, and living rooms ceiling light blended with lamps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Can I use LED bulbs in an old light fixture?',
-        a: 'Often, yes, though most fixtures sold today are built around LED, which shines steadily, uses less electricity, stays cool and seldom burns out. Replacing the fixture also lets us check the box and wiring behind it. Any dimmer must be LED-rated.',
+        a: 'Often, yes, and an LED bulb shines steadily, uses less electricity, stays cool and seldom burns out. Most fixtures sold today are built around LED anyway, and replacing the fixture also lets us check the box and wiring behind it. Whichever way you go, any dimmer must be LED-rated.',
       },
     ],
   },

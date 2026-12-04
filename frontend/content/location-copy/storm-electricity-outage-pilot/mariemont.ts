@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'A storm that leaves one house dark in Mariemont while its neighbours light up has nearly always damaged something on the owner’s side of the meter. John Nolen laid out the village in the 1920s, and Census figures say half of the homes here were standing by 1945, with most built before 1980. Those older houses tend to keep a roof mast, the original entrance cable and an aging panel, so the damage spreads past the broken piece. Every job gets photographed and priced before work.',
+    'A storm that leaves one house dark in Mariemont while its neighbors light up has nearly always damaged something on the owner’s side of the meter. John Nolen laid out the village in the 1920s, and Census figures say half of the homes here were standing by 1945, with most built before 1980. Those older houses tend to keep a roof mast, the original entrance cable and an aging panel, so the damage spreads past the broken piece, and every job gets photographed and priced before work starts.',
   emergencyParagraph:
-    'When the lines go down in a storm in Mariemont, the furnace or air conditioning and the sump pump stop together, sometimes mid-rain. A wire across Wooster Pike is reported to 911 and Duke Energy Ohio before anyone rings us. The next morning gets busy, though most homes in Mariemont still get an electrician that day, weekends included.',
+    'When the lines go down in a storm in Mariemont, the furnace or air conditioning and the sump pump stop together, sometimes mid-rain. A wire across Wooster Pike gets reported to 911 and Duke Energy Ohio before anyone rings us, since nobody should go near it until the utility has dealt with it. The morning after gets busy for us, though most homes in Mariemont still get an electrician that day, weekends included.',
   commonIntro:
     'The village is mostly houses built between the 1920s and the 1950s, with some small apartment buildings, and the storm damage we repair here looks like this:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Mariemont',
-        body: 'The neighbours’ lamps are on, your rooms are dark, and flipping the main does nothing. That puts the fault on equipment you own. The utility owns the poles, the service line and the meter, and the weatherhead, the mast and its fittings, the meter box and the panel are yours, with the box surprising nearly every owner. The utility brings its side back and stops at the meter, leaving damaged equipment off. We photograph it, repair it, and file with The Inspection Bureau, Inc., which inspects electrical work for the village, before arranging the reconnect.',
+        body: 'The neighbors’ lamps are on, your rooms are dark, and flipping the main does nothing, which puts the fault on equipment you own. The utility owns the poles, the service line and the meter, while the weatherhead, the mast and its fittings, the meter box and the panel are yours; the box is the one that surprises nearly every owner. The utility brings its side back and stops at the meter, leaving damaged equipment off until it is repaired. We photograph it, repair it, and file with The Inspection Bureau, Inc., which inspects electrical work for the village, before arranging the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Mariemont',
-        body: 'A fallen wire stays off-limits until the power company has dealt with it, however lifeless it looks lying on the lawn. Kids and the family dog wait inside, the branch that dragged it down is left alone, and 911 gets the first call, the utility the second. A portable generator goes out on the drive or the grass, away from windows, each appliance on a cord of its own. Wiring one into the house without a transfer switch can push current up to the pole and kill the person working there. Stop resetting a main that drops twice. Then book the mast repair, before anyone rakes.',
+        body: 'A fallen wire stays off-limits until the power company has dealt with it, however lifeless it looks lying on the lawn. Kids and the family dog wait inside, the branch that dragged it down is left alone, and 911 gets the first call, the utility the second. If you run a portable generator meanwhile, it goes out on the drive or the grass, away from windows, with each appliance on a cord of its own, because wiring one into the house without a transfer switch can push current up to the pole and kill the person working there. Stop resetting a main that drops twice. Then book the mast repair, before anyone rakes.',
       },
       {
         title: 'Surge Damage After a Storm in Mariemont',
-        body: 'Inside the house, lightning near the line often costs more than the outage. Current rides in on every plugged cord and takes out whatever has electronics, which in an updated 1940s house means the furnace board, the heat pump inverter, the oven controls and the TV. Rebuilding your service is the right moment for a whole-home surge protector beside the panel, and nothing we install protects for less.',
+        body: 'Inside the house, lightning near the line often costs more than the outage itself. Current rides in on every plugged cord and takes out whatever has electronics, which in an updated 1940s house means the furnace board, the heat pump inverter, the oven controls and the TV. Since your service is being rebuilt anyway, it\'s the right moment to add a whole-home surge protector beside the panel, and nothing we install protects that list of equipment for less.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Call Us After a Storm',
@@ -50,7 +50,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer want after storm damage in Mariemont?',
-        a: 'The claim goes to your own homeowner’s insurer, since the damage sits on your side of the meter rather than the utility’s. Adjusters generally want before photos and a bill with materials and labour listed apart. Our electrician photographs on arrival and writes the bill that way, and qualifying homeowners can use financing.',
+        a: 'The claim goes to your own homeowner’s insurer, since the damage sits on your side of the meter rather than the utility’s. Adjusters generally want before photos and a bill with materials and labor listed apart. Our electrician photographs on arrival and writes the bill that way, and qualifying homeowners can use financing.',
       },
       {
         q: 'How soon can you repair storm damage in Mariemont?',

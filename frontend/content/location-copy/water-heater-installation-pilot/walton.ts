@@ -4,17 +4,17 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton gives us two kinds of water heater jobs. According to Census figures, 55.3% of homes went up in 2000 or later, and those tend to be a garage or basement swap with a modern vent. Another 20.0% predate 1960, mostly in the old town near Main Street, where the tank hides in a basement corner with aging flue pipe, stiff valves and steep steps to carry it down. We look over the whole setup before pricing, and if a part fixes yours, we say so.',
   emergencyParagraph:
-    'A leaking tank gets its cold-water valve closed on top, then its gas or breaker off. A gas smell gets everyone outside, no switches, no relighting, the gas company called from the yard. A carbon monoxide alarm gets the house emptied. Babies, grandparents and the sick feel a cold tap first; most tanks are replaced same day, weekends included.',
+    'A leaking tank needs its cold-water valve closed on top, then its gas or breaker turned off. If you smell gas, get everyone outside without touching switches or relighting anything, and call the gas company from the yard; a carbon monoxide alarm also means emptying the house. Babies, grandparents and the sick feel a cold tap first, and most tanks are replaced same day, weekends included.',
   commonIntro:
     'From the old town to the newer streets in Walton, these are the signs we see most:',
   localFaqs: [
     {
       q: 'I rent a duplex in Walton. Who replaces the water heater?',
-      a: 'Your landlord does. Report the problem to them in writing, and they book the replacement. In a duplex each side often has its own tank, so only yours may need changing. If both sides share one heater, that’s the owner’s call too. We install water heaters, not leases.',
+      a: 'Your landlord does. Report the problem to them in writing, and they book the replacement. In a duplex each side often has its own tank, so only yours may need changing, and if both sides share one heater, that’s the owner’s call too. We install water heaters, not leases.',
     },
     {
       q: 'Does an old-town house in Walton make the install harder?',
-      a: 'Usually the access and the parts around the tank do. Basements near Main Street can have tight stairs, old gas fittings and flue pipe that needs replacing. We check all of that before quoting. Kentucky’s state plumbing inspector covers the plumbing side, and we pull the permit where one is needed.',
+      a: 'Usually the access and the parts around the tank do, more than the heater itself. Basements near Main Street can have tight stairs, old gas fittings and flue pipe that needs replacing, and each of those adds work to the swap. We check all of that before quoting, so the price already reflects it. On the paperwork side, Kentucky’s state plumbing inspector covers the plumbing, and we pull the permit where one is needed.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Walton',
-        body: 'Begin with the people, not the old label. How many of you shower before work, and how many bathrooms run at once, tells us the size. The house keeps its fuel, gas or electric, and on gas we inspect the flue and supply line first. Older basements sometimes need new vent pipe; that goes in the quote, not on a surprise bill. Tankless fits a few houses in Walton and we won’t push it. We pull the permit where needed and haul the old tank away.',
+        body: 'Begin with the people, not the old label: how many of you shower before work, and how many bathrooms run at once, tells us the size. The house keeps its fuel, gas or electric, and on gas we inspect the flue and supply line first, since older basements sometimes need new vent pipe; if yours does, that goes in the quote, not on a surprise bill. Tankless fits a few houses in Walton, and we won’t push it on the rest. We pull the permit where needed and haul the old tank away.',
       },
       {
         title: 'Financing a New Water Heater in Walton',
@@ -46,7 +46,7 @@ export const walton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Walton?',
-        a: 'By the tank, the fuel, the venting and the access. A basement in the old town with tight stairs and old vent pipe is more work than a garage in a newer house. We look first and quote a single flat price, then wait for your yes. No overtime on weekends.',
+        a: 'By the tank, the fuel, the venting and the access. A basement in the old town with tight stairs and old vent pipe is more work than a garage in a newer house. We look first and quote a single flat price, then wait for your yes, and weekend work carries no overtime.',
       },
       {
         q: 'Repair or replace my water heater in Walton?',

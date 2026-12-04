@@ -27,20 +27,20 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Cherry Grove',
-        body: 'Our first step is fitting light to each room’s purpose, and then we treat the house as a single job. Kitchens want worktop light over the counters, often recessed cans replacing the lone fixture from the original build. A family room does best in layers, with general light from overhead and accent light washing a wall or bookshelf. Bedrooms and baths get fixtures with the look you prefer. Lower levels and garages need steady coverage with no black corners near the stairs or workbench. If a fixture quits without warning, try a fresh bulb, flip its wall switch and check the panel for a tripped breaker.',
+        body: 'Our first step is fitting light to each room’s purpose, and then we treat the house as a single job. Kitchens want worktop light over the counters, often recessed cans replacing the lone fixture from the original build. A family room does best in layers, with general light from overhead and accent light washing a wall or bookshelf. Bedrooms and baths get fixtures with the look you prefer. Lower levels and garages need steady coverage with no black corners near the stairs or workbench. Once the new layout is in, a fixture that quits without warning usually has a simple cause, so try a fresh bulb, flip its wall switch and check the panel for a tripped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Cherry Grove',
-        body: 'Houses from these decades occasionally have ceiling boxes without a grounding wire, which restricts which fixtures can hang there. Their switch boxes often skip the neutral, so many app-controlled switches won’t run without changes. Both are curable, and both are better caught before buying fixtures. We find out how you use each room, plan the wiring, install and test. Any room needing new cable or a dedicated circuit gets the reason and price laid out before work begins. In Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull one whenever the work needs it.',
+        body: 'Houses from these decades occasionally have ceiling boxes without a grounding wire, which restricts which fixtures can hang there. Their switch boxes often skip the neutral as well, so many app-controlled switches won’t run without changes. Both are curable, and both are better caught before you buy fixtures. We find out how you use each room, plan the wiring, install and test. Any room needing new cable or a dedicated circuit gets the reason and price laid out before work begins. In Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull one whenever the work needs it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Cherry Grove',
-        body: 'Plenty of houses here still keep original fixtures holding incandescent bulbs. LED fixtures draw less power and outlast them, so they belong in rooms that stay lit all evening, namely the kitchen, the family room and any finished lower level. They also trim long-term upkeep, with fewer bulbs to replace over stairwells or other awkward ceilings. We can convert one room or lay out the entire house.',
+        body: 'Plenty of houses here still keep their original fixtures with incandescent bulbs in them. LED fixtures draw less power and last far longer, which makes the biggest difference in the rooms that stay lit all evening: the kitchen, the family room and any finished lower level. Longer life also trims upkeep over the years, because there are fewer bulbs to replace over stairwells or other awkward ceilings where a ladder is a nuisance. We can convert one room to start or lay out lighting for the entire house.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Indoor Lighting',
     whyParagraph:
-      'Licensed electricians confirm your ceiling boxes carry a grounding wire before you choose fixtures. We place light around how your family uses each room, wire it to today’s code and quote the price before starting.',
+      'Before you choose fixtures, our licensed electricians confirm your ceiling boxes carry a grounding wire, since that decides what can safely hang there. We then place light around how your family uses each room, wire it to today’s code and quote the price before starting.',
     sharedFaqs: [
       {
         q: 'How much is indoor lighting installation for houses in Cherry Grove?',

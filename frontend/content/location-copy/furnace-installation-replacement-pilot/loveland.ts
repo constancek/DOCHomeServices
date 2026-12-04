@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Most homes in Loveland are newer than the downtown suggests. Census figures put the median year built at 1985, and few houses predate 1940, so a replacement here is usually a swap in a basement or utility room with the venting already in place. Gas heats 56.1% of homes, and electricity, which includes heat pumps, covers most of the rest. In the apartment buildings the furnace sits in a closet and the owner makes the call. The price comes first, and if a repair will do, you’ll hear it.',
   emergencyParagraph:
-    'An infant or grandparent shouldn’t sit through Loveland’s January lows near 23F (NOAA) without heat. At any gas odor, leave the switches alone and call the gas company from the curb. A CO alarm means emptying the house first. We don’t restart a cracked heat exchanger. Most calls get a stocked furnace that day, weekends too, or we explain.',
+    'An infant or grandparent shouldn’t sit through Loveland’s January lows near 23F (NOAA) without heat, but safety still comes before warmth. At any gas odor, leave the switches alone and call the gas company from the curb, and if a CO alarm sounds, empty the house first. We won’t restart a furnace with a cracked heat exchanger. Most calls get a stocked furnace that day, weekends too, or we explain why not.',
   commonIntro:
     'Across the hills and the downtown streets of Loveland, these are the usual reasons people price a new furnace:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Loveland, and When a Repair Will Do',
-        body: 'Plenty of houses around Loveland are from the 1980s, but the furnace decides, not the build year. When a fairly new unit loses one piece, an igniter or control board for instance, you get a repair quote, not a sales pitch. A cracked heat exchanger is different: it can let carbon monoxide into the rooms, so that furnace stays off and gets replaced. The same holds for one that’s failing every few weeks, waiting on discontinued parts, or leaving the lower level cold after each fix. Booking it in early fall beats a January breakdown for many owners. We price both.',
+        body: 'Plenty of houses around Loveland are from the 1980s, but the furnace decides, not the build year. When a fairly new unit loses one piece, an igniter or control board for instance, you get a repair quote, not a sales pitch. A cracked heat exchanger is different: it can let carbon monoxide into the rooms, so that furnace stays off and gets replaced. The same holds for one that’s failing every few weeks, waiting on discontinued parts, or leaving the lower level cold after each fix. If replacement is coming anyway, booking it in early fall beats a January breakdown for many owners. Either way, we price both.',
       },
       {
         title: 'Choosing the Right New Furnace in Loveland',

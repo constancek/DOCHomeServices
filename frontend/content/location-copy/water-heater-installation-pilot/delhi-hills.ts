@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills sits on a bluff above the Ohio River, and Census figures put its median home at 1971, with 98.2% of houses detached. For a new water heater, that usually means a tank in a lower level with room to maneuver, and a straight swap. Plenty of these houses run gas and plenty are all-electric; we put back whichever fuel yours uses. If a thermocouple or element would get the old one going, we’ll say so, and you approve the price first.',
   emergencyParagraph:
-    'Water coming from the tank: turn the cold inlet handle, then close the gas cock or cut its circuit. Gas smell: leave, stay off light switches, ring the gas utility. A carbon monoxide alarm puts everyone outside first. With a newborn, a grandparent or someone sick in the house, we fit most new tanks that day, weekends too.',
+    'If water is coming from the tank, turn the cold inlet handle, then close the gas cock or cut its circuit. If you smell gas, leave, stay off the light switches and ring the gas utility once you’re out. A carbon monoxide alarm puts everyone outside before anything else. With a newborn, a grandparent or someone sick in the house, losing hot water is hard to wait out, and we fit most new tanks that day, weekends too.',
   commonIntro:
     'These are the signs we see most in Delhi Hills that a tank is due for replacement, not another part:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Delhi Hills',
-        body: 'Begin with who lives there, not the old label: the head count, the bathrooms in use on a busy morning, and whether laundry overlaps with showers. Next, the fuel. Census figures split heating here roughly down the middle between gas and electricity, so we confirm what your house runs on and fit the same type. Gas jobs get the flue and supply line inspected before any price. Hamilton County Public Health issues the plumbing permit, which we file. The old tank goes in our truck. Tankless can be priced on request, never pushed.',
+        body: 'Begin with who lives there, not the old label: the head count, the bathrooms in use on a busy morning, and whether laundry overlaps with showers. Once the size is settled, the next question is fuel. Census figures split heating here roughly down the middle between gas and electricity, so we confirm what your house runs on and fit the same type, and on gas jobs the flue and supply line get inspected before any price. Hamilton County Public Health issues the plumbing permit, which we file, and the old tank goes in our truck. Tankless can be priced on request, but we never push it.',
       },
       {
         title: 'Financing a New Water Heater in Delhi Hills',
-        body: 'A dead tank above a finished lower level shouldn’t sit while you save. Paying over time is offered on any new water heater, with an instant credit decision once you qualify and no charge for settling early. You sign off on our flat-rate figure before the work, then decide how you’d like to pay. The install itself doesn’t wait on any of it.',
+        body: 'A dead tank above a finished lower level shouldn’t sit while you save. Paying over time is offered on any new water heater, with an instant credit decision once you qualify and no charge for settling early. You sign off on our flat-rate figure before the work, then decide how you’d like to pay, and the install itself doesn’t wait on any of it, so the finished room below isn’t left exposed while the paperwork goes through.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Water Heater Installation',

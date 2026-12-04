@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Turpin Hills is mostly 1960s to 1990s houses, and about 74% heat with gas, per Census figures. That makes a typical call a gas furnace in a basement or utility room, either a replacement put in somewhere along the way or the original from a 1980s or 1990s build that is now in its later years. Most of the remaining homes heat with electricity. Almost all are detached, owner-occupied houses. We test the furnace, find what failed, and give you the price first.',
+    'Turpin Hills is mostly 1960s to 1990s houses, and about 74% heat with gas, per Census figures. That makes a typical call a gas furnace in a basement or utility room, either a replacement put in somewhere along the way or the original from a 1980s or 1990s build that is now in its later years. Most of the remaining homes heat with electricity, and almost all are detached, owner-occupied houses, so the person who calls is usually the one deciding on the repair. Whichever furnace we find, we test it, find what failed, and give you the price first.',
   emergencyParagraph:
     'No heat is hardest on a baby, an older relative or anyone who is sick. In January, NOAA normals at CVG put the overnight low around 23F, and in a house with no heat, pipes along outside walls become a worry. We repair gas and electric furnaces, and most no-heat calls are handled on the day you call, weekends included.',
   commonIntro:
@@ -33,12 +33,12 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Turpin Hills?',
-        body: 'Look at the furnace, not when the house was built. Many Turpin Hills houses from the 1970s have already replaced their first furnace, and a repair to a sound unit, like a new inducer motor or circuit board, is usually money well spent. A cracked heat exchanger changes the decision, since it can leak carbon monoxide, and we won’t leave that running. Replacement needs a permit, and we handle it. Your gas bill is a useful early warning: a furnace that runs longer to hold the same temperature, with no change in the weather, is losing ground.',
+        body: 'Look at the furnace, not when the house was built. Many Turpin Hills houses from the 1970s have already replaced their first furnace, and a repair to a sound unit, like a new inducer motor or circuit board, is usually money well spent. A cracked heat exchanger changes the decision, since it can leak carbon monoxide, and we won’t leave that running; if it comes to replacement, that needs a permit, and we handle it. Between visits, your gas bill is a useful early warning: a furnace that runs longer to hold the same temperature, with no change in the weather, is losing ground.',
       },
     ],
     whyTitle: 'Why Turpin Hills Homeowners Call Us',
     whyParagraph:
-      'We know Turpin Hills houses: gas furnaces from the 1970s through today, in basements and utility rooms on detached lots. Every technician passes a background check and drug test, and no work starts until you approve the price.',
+      'We know the houses in Turpin Hills: gas furnaces from the 1970s through today, in basements and utility rooms on detached lots. Every technician passes a background check and drug test, and no work starts until you approve the price.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Turpin Hills?',

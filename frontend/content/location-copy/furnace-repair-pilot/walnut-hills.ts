@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'In Walnut Hills the furnace is more often electric than gas. Census figures show 63.2% of homes heat with electricity, and most housing here is apartments, many in buildings of five units or more. The older houses are very old: nearly half the housing went up in 1939 or earlier, so furnaces sit in tight basements fed by ducts added long after the house was built. Duke Energy Ohio supplies both gas and power here. We find the fault and price it before anything comes apart.',
+    'In Walnut Hills the furnace is more often electric than gas. Census figures show 63.2% of homes heat with electricity, and most housing here is apartments, many in buildings of five units or more. The older houses are very old: nearly half the housing went up in 1939 or earlier, so furnaces sit in tight basements fed by ducts added long after the house was built. Duke Energy Ohio supplies both gas and power here, so whichever fuel your furnace runs on, the utility side is the same company. We find the fault and price it before anything comes apart.',
   emergencyParagraph:
-    'A dead furnace in Walnut Hills hits hardest in upper-floor apartments and drafty pre-war houses, especially with a baby or an older resident at home. NOAA counts about 100 nights a year at or below freezing at CVG. We repair electric and gas furnaces and reach most calls the same day, weekends included.',
+    'A dead furnace in Walnut Hills hits hardest in upper-floor apartments and drafty pre-war houses, especially with a baby or an older resident at home, and it rarely waits for mild weather: NOAA counts about 100 nights a year at or below freezing at CVG. When the heat goes out on one of those nights, we repair electric and gas furnaces and reach most calls the same day, weekends included.',
   commonIntro:
     'Walnut Hills heating ranges from electric furnaces in apartment buildings to gas furnaces in pre-1940 basements. These problems come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Check a few things first. The thermostat should be on heat, with working batteries. The furnace’s power switch, on the unit or the wall beside it, should be up; a tripped breaker gets one reset. Swap a dusty filter and latch the furnace panel, because a gap keeps many units from starting. Warm air again means no visit; renters still tell the landlord. Call when the breaker keeps tripping or the furnace runs and the rooms stay cold. With a gas smell, flip nothing and call from outside. A carbon monoxide alarm means everyone out first. We diagnose and price before any repair.',
+        body: 'Check a few things before you call. The thermostat should be set to heat and have working batteries, and the furnace’s power switch, on the unit or the wall beside it, should be up. A tripped breaker gets one reset. Swap a dusty filter and latch the furnace panel firmly, because a gap there keeps many units from starting. If warm air comes back, that means no visit, though renters should still tell the landlord what happened. Call us when the breaker keeps tripping or the furnace runs while the rooms stay cold. Two situations skip the checklist entirely: with a gas smell, flip nothing and call from outside, and when a carbon monoxide alarm sounds, everyone gets out first. Whatever the cause turns out to be, we diagnose and price it before any repair.',
       },
       {
         title: 'Repair or Replace Your Furnace in Walnut Hills?',
@@ -42,7 +42,7 @@ export const walnutHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Walnut Hills?',
-        a: 'Not until it’s diagnosed. Swapping a burned-out element in an apartment’s electric furnace is a short job. Freeing a gas furnace in a cramped pre-war basement and replacing its inducer motor takes longer. Owners and landlords get one flat price to approve first, and there are no overtime fees.',
+        a: 'There’s no set figure until it’s diagnosed, because the same cold house can mean very different jobs. Swapping a burned-out element in an apartment’s electric furnace is a short job, while freeing a gas furnace in a cramped pre-war basement and replacing its inducer motor takes longer. Once we know which it is, owners and landlords get one flat price to approve first, and there are no overtime fees.',
       },
       {
         q: 'Is an old furnace in Walnut Hills worth repairing?',
@@ -50,7 +50,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why is my Walnut Hills furnace blowing cold air?',
-        a: 'Start with the thermostat mode and the filter. In an electric furnace, cold air usually means an element or the relay feeding it has failed. In a gas furnace, the burners may be lighting and cutting out because of a dirty flame sensor. Renters should report it rather than open panels.',
+        a: 'Start with the thermostat mode and the filter, since either one can cause it. If both check out, the cause depends on the type of furnace. In an electric furnace, cold air usually means an element or the relay feeding it has failed. In a gas furnace, the burners may be lighting and cutting out because of a dirty flame sensor. Renters should report it rather than open panels.',
       },
     ],
   },

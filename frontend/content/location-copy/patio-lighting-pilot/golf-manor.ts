@@ -27,7 +27,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Golf Manor',
-        body: 'Yards in this village run small, so a handful of well-placed fixtures carries a long way. Strings across a short yard look tidy when a support cable holds them and strain relief keeps each bulb from tugging its wiring. The kitchen-door wall lamp can become one that aims light down across the table. A step light helps wherever a slab drops toward grass. Under a solid porch roof, choose damp-rated fixtures, and out in rain, choose wet-rated ones. If an outdoor lamp goes dark, press the GFCI reset and glance at the breaker.',
+        body: 'Yards in this village run small, so a handful of well-placed fixtures carries a long way. Strings across a short yard look tidy when a support cable holds them and strain relief keeps each bulb from tugging its wiring. Closer to the house, the kitchen-door wall lamp can become one that aims light down across the table, and a step light helps wherever a slab drops toward grass. Match each fixture to where it hangs, with damp-rated ones under a solid porch roof and wet-rated ones out in the rain. If an outdoor lamp goes dark later, press the GFCI reset and glance at the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Golf Manor',

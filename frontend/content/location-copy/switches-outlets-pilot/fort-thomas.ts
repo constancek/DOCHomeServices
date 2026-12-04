@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'In Fort Thomas, about a third of houses went up before 1940, and Census figures put the median at 1955. Houses that age were wired when a family owned a radio and a toaster, so bedrooms and kitchens now run on cords and strips, receptacles wear loose, and some are still the two-slot ungrounded kind. Each visit starts with testing at the outlet, the circuit and the panel; if the breaker just needed resetting, we’ll say it, and no work starts before you’ve agreed the price.',
+    'In Fort Thomas, about a third of houses went up before 1940, and Census figures put the median at 1955. Houses that age were wired when a family owned a radio and a toaster, not today’s load of devices, so bedrooms and kitchens now run on cords and strips, receptacles wear loose, and some are still the two-slot ungrounded kind. To find what’s actually wrong, each visit starts with testing at the outlet, the circuit and the panel. If the breaker just needed resetting, we’ll say it, and no work starts before you’ve agreed the price.',
   emergencyParagraph:
     'In Fort Thomas, a receptacle or switch that’s scorched, throwing sparks, smoking or hot brings an electrician the same day on most calls, weekends too; so do a jolt from a plate, a soft plug and a breaker that won’t latch. Kill the circuit only if nothing nearby is wet or hot. With fire or smoke, leave and dial 911.',
   commonIntro: 'In Fort Thomas, the calls we take most look like this:',
@@ -32,11 +32,11 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Fort Thomas',
-        body: 'Begin with whatever GFCI the dead receptacle hangs off. It could be in a bathroom, the basement, the garage or on the porch, and once tripped it can silence plugs rooms away, so push reset till it clicks. Then open the panel and hunt for a breaker resting off. In a lot of the prewar houses in Fort Thomas, a wall switch controls a receptacle, so flick those as well. Power back means nothing to book. A USB receptacle or smart switch adds ease but doesn’t repair anything. Warmth, buzzing, scorching or sparks, or a breaker that won’t hold after a reset, call for an electrician.',
+        body: 'Begin with whatever GFCI the dead receptacle hangs off. It could be in a bathroom, the basement, the garage or on the porch, and once tripped it can silence plugs rooms away, so push reset till it clicks. Then open the panel and hunt for a breaker resting off. In a lot of the prewar houses in Fort Thomas, a wall switch controls a receptacle, so flick those as well. If the power comes back, there’s nothing to book. Swapping in a USB receptacle or smart switch adds ease but doesn’t repair a dead circuit, so warmth, buzzing, scorching or sparks, or a breaker that won’t hold after a reset, still call for an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Fort Thomas',
-        body: 'A prewar house in Fort Thomas may have a panel with every slot taken or wiring that shouldn’t carry another load, so both get metered before receptacles are added. If either falls short, Electrical Panel Replacement or Home Rewiring is priced on its own line next to the receptacle work, and you choose. Work meets code. Here, the city’s General Services Department issues electrical permits and a state electrical inspector inspects, and we arrange both where required.',
+        body: 'A prewar house in Fort Thomas may have a panel with every slot taken or wiring that shouldn’t carry another load, so both get metered before receptacles are added. If either falls short, Electrical Panel Replacement or Home Rewiring is priced on its own line next to the receptacle work, and you choose whether to take it on. Whichever way you go, the work meets code: the city’s General Services Department issues electrical permits, a state electrical inspector does the inspection, and we arrange both where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Switches and Outlets',
@@ -49,7 +49,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'How does a GFCI tell when someone is getting shocked?',
-        a: 'It doesn’t feel the person; it notices a gap. Current going out should equal current coming back, and when some is missing, it may be travelling through someone’s body. The GFCI then cuts the power fast. Water is only the most common reason the gap appears.',
+        a: 'It doesn’t feel the person; it notices a gap. Current going out should equal current coming back, and when some is missing, it may be traveling through someone’s body, so the GFCI cuts the power fast. Water is only the most common reason the gap appears.',
       },
       {
         q: 'Can a handy homeowner replace their own outlets?',

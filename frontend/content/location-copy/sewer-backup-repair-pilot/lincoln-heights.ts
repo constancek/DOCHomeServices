@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Nearly three in four households in Lincoln Heights rent, Census figures show, and about a third of homes are in buildings of five or more units, so one clogged outlet here can strand a whole building. We wrote this for owners, landlords and property managers, and tenants should report the trouble to management. The typical home dates from 1973, an age when cooking grease and slumped pipe rival roots as the cause. Our camera finds the clog, and the owner signs off on a quoted figure beforehand.',
   emergencyParagraph:
-    'What comes up during a backup is sewage, so children and pets need to be out of that apartment or room. Every household on the outlet should stop using water. Someone who can safely reach the building shutoff should close it while the level is climbing. Most backup calls in Lincoln Heights get a plumber the same day, weekends included.',
+    'What comes up during a backup is sewage, so children and pets need to be out of that apartment or room. Every household on the outlet should stop using water, because each flush or shower adds to what is rising. Someone who can safely reach the building shutoff should close it while the level is climbing. Most backup calls in Lincoln Heights get a plumber the same day, weekends included.',
   commonIntro:
     'Lincoln Heights is mostly rental housing, and building sewers there usually signal trouble like this.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Lincoln Heights',
-        body: 'An owner or manager stands at the monitor with us while the camera threads in from the cleanout. Whatever it finds decides the tool, a cable for roots and a jetter for the grease a building produces. Then the lens rides through again to confirm the outlet beyond is whole. Pipe that has failed gets a quoted figure on paper before a spade comes out. Round, intact pipe can usually be relined, and a fallen or parted run is renewed. You see whose ground the fault is under, and the stills and video go into your files.',
+        body: 'An owner or manager stands at the monitor with us while the camera threads in from the cleanout. Whatever it finds decides the tool, a cable for roots and a jetter for the grease a building produces, and then the lens rides through again to confirm the outlet beyond is whole. If the pipe has failed, the footage also shows which repair fits: round, intact pipe can usually be relined, while a fallen or parted run is renewed, and either way you get a quoted figure on paper before a spade comes out. You see whose ground the fault is under, and the stills and video go into your files.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Lincoln Heights',
-        body: 'Snaking opens a slot through the clog and leaves the cause in place, the grease still caking the walls and the sag still pooling. The building outlet then shuts again about when it did before. Owners in Lincoln Heights who have snaked one building outlet more than once are usually paying for a diagnosis nobody made. A camera shows what is truly there.',
+        body: 'Snaking opens a slot through the clog and leaves the cause in place, the grease still caking the walls and the sag still pooling, so the building outlet shuts again about when it did before. Owners in Lincoln Heights who have snaked one building outlet more than once are usually paying for a diagnosis nobody made, and a camera shows what is truly there.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lincoln Heights Choose Us for Sewer Backup Repair',

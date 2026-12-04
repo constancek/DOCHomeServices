@@ -35,7 +35,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Florence',
-        body: 'Close to half of the homes in Florence run on electric heat, and a tall ceiling keeps some of what you pay for parked out of reach. Once the cold sets in, set the blades turning in reverse and pick the slowest speed. The warm air comes down the walls without a draft, the chilly corners catch up, and the heating system runs a little less. A properly hung fan stays safe in summer and winter alike.',
+        body: 'Close to half of the homes in Florence run on electric heat, and a tall ceiling keeps some of what you pay for parked out of reach. Once the cold sets in, set the blades turning in reverse and pick the slowest speed. The warm air comes down the walls without a draft, the chilly corners catch up, and the heating system runs a little less. Running a fan year round only works if it’s hung properly, and one that is stays safe in summer and winter alike.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Florence Choose Us for Ceiling Fans',

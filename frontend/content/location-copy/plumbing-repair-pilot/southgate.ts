@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'In Southgate, our plumbing calls land about evenly between standalone houses and multi-unit buildings. Census figures count roughly four homes in ten inside buildings of five or more units, and about the same share of households renting, so one unit’s drip often lands on the next unit’s ceiling. Houses here span pre-war through the 1990s, with the midpoint at 1968, and fixtures from each decade give out differently. Owners, landlords and associations hire us, while tenants go through management. We diagnose and settle a firm price before work.',
   emergencyParagraph:
-    'A blown toilet feed or a tank spilling over upstairs pours into the apartment underneath, and the soaked area spreads by the hour. A slippery floor can put an elderly parent in the hospital. Shut the unit valve. Below freezing, lines along exterior walls may freeze. Most work wraps up that day, Saturdays and Sundays as well.',
+    'A blown toilet feed or a tank spilling over upstairs pours into the apartment underneath, and the soaked area spreads by the hour, while the slippery floor it leaves can put an elderly parent in the hospital. Shut the unit valve first. In weather below freezing, lines along exterior walls may freeze as well. Most work wraps up that day, Saturdays and Sundays included.',
   commonIntro:
     'Between old houses and newer apartment blocks in Southgate, these four warnings start most of our jobs.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Southgate',
-        body: 'In the apartment blocks of Southgate, fixtures see hard use, since tenant follows tenant, so landlords phone us about toilets that never stop filling, kitchen faucets that drip and tub spouts that have quit diverting. The pre-war houses carry dated fixtures and stops that freeze up right when you need to turn them. Houses from the 1980s and 1990s bring shower valves that cannot hold a steady mix and appliance hookups gone loose. Most of these finish in one trip with stock off the van. We spell out what broke and how to head off a repeat.',
+        body: 'In the apartment blocks of Southgate, fixtures see hard use, since tenant follows tenant, so landlords phone us about toilets that never stop filling, kitchen faucets that drip and tub spouts that have quit diverting. The pre-war houses carry dated fixtures and stops that freeze up right when you need to turn them. Houses from the 1980s and 1990s bring shower valves that cannot hold a steady mix and appliance hookups gone loose. Most of these finish in one trip with stock off the van, and before we leave we spell out what broke and how to head off a repeat.',
       },
       {
         title: 'Plumbing Leak Repair in Southgate',
-        body: 'Hidden leaks show up two ways here. In an apartment, whoever lives below spots the ring first while the drip lives upstairs. In a house, a seep can run inside the drywall for months until a floor goes spongy. Either way, a leak left alone can waste tens of thousands of gallons. We trace it back to its start, in a wall cavity or over a ceiling, mend the fixture or line, then put it under normal use to be sure. Acting early keeps mold from settling in.',
+        body: 'Hidden leaks show up two ways here. In an apartment, whoever lives below spots the ring first while the drip lives upstairs, and in a house a seep can run inside the drywall for months until a floor goes spongy. Either way, a leak left alone can waste tens of thousands of gallons, and the longer framing stays wet, the better the odds that mold settles in, so acting early matters. We trace it back to its start, in a wall cavity or over a ceiling, mend the fixture or line, then put it under normal use to be sure the repair holds.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Southgate',
-        body: 'Rinse the aerator on any lone faucet that runs weak. When the whole house or unit runs weak, suspect the feed line and let us test it. A sink that blocks up every few weeks might have a worn trap, or the snag sits further down the run. We nail down which, steady pressure that jumps around and set up check-up visits for landlords holding several units.',
+        body: 'Rinse the aerator on any lone faucet that runs weak. When the whole house or unit runs weak, the feed line is the likely suspect, and that one we test for you. A sink that blocks up every few weeks might have a worn trap, or the snag sits further down the run. We nail down which it is, steady pressure that jumps around, and for landlords holding several units, set up check-up visits.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing faults do your plumbers fix in Southgate?',
-        a: 'Toilets, basins, faucets, tub and shower valves, pressure that drops or jumps, sluggish drains and appliance hookups, whether in a house or a rented unit. Hidden leaks too. Bigger work like a burst run or the sewer lateral falls under other services we also offer.',
+        a: 'We fix toilets, basins, faucets, tub and shower valves, pressure that drops or jumps, sluggish drains, appliance hookups and hidden leaks, whether in a house or a rented unit. Bigger work like a burst run or the sewer lateral falls under other services we also offer.',
       },
       {
         q: 'What does a plumbing repair run in Southgate?',

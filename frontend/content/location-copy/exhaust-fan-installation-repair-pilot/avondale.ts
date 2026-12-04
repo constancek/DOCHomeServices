@@ -35,12 +35,12 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Avondale',
-        body: 'Every stir-fry and pot of soup releases steam, heat and grease, and in a rental kitchen in Avondale without a working fan, that film coats cabinets, walls and ceilings from one lease to the next. We repair or replace kitchen exhaust fans for owners and duct them outdoors. A kitchen that vents properly is more comfortable for tenants, keeps surfaces cleaner and makes the turnover clean-up shorter.',
+        body: 'Every stir-fry and pot of soup releases steam, heat and grease, and in a rental kitchen in Avondale without a working fan, that film coats cabinets, walls and ceilings from one lease to the next. For owners, we repair or replace kitchen exhaust fans and duct them outdoors, so the grease leaves with the air instead of settling on the room. A kitchen that vents properly is more comfortable for tenants, keeps surfaces cleaner and makes the turnover clean-up shorter.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians begin each visit by clocking the fan’s draw and tracking its duct to the end. Keepers get fixed. Replacements are wired and vented to code, with the owner okaying the price before any work.',
+      'Licensed electricians begin each visit by clocking the fan’s draw and tracking its duct to the end. A fan worth keeping gets fixed, and a replacement is wired and vented to code, with the owner okaying the price before any work.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan work cost in Avondale?',

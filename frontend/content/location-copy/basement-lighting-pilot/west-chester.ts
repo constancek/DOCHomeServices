@@ -31,7 +31,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in West Chester',
-        body: 'A basement here often holds a movie corner, a desk and a workout space at once, and each wants different light. A recessed grid overhead is the base layer. A dimmable accent run beside the screen cuts glare for movie nights, a task light is aimed at the keyboard, and the workout corner is lit bright and flat so nothing dangles near a swinging arm. LED along shelves picks up the corners, and the mechanical room gets its own switch. Lifting tiles goes faster than opening drywall, and one day normally covers it.',
+        body: 'A basement here often holds a movie corner, a desk and a workout space at once, and each wants different light. A recessed grid overhead is the base layer. A dimmable accent run beside the screen cuts glare for movie nights, a task light is aimed at the keyboard, and the workout corner is lit bright and flat so nothing dangles near a swinging arm. LED along shelves picks up the corners, and the mechanical room gets its own switch. Lifting tiles goes faster than opening drywall, though one day normally covers it either way.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in West Chester',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Census figures put nearly half the housing in Walnut Hills at 1939 or earlier, and renters live in close to four homes in five, many in buildings of 50 units or more. Walk-up breaker boxes from that time were small, and many have no empty slots left, which limits where a protector can mount. Rehabbed flats and the newer buildings carry more of what surges ruin, heat pumps and smart thermostats among them. We open the box, say when strips are enough, and fix the price before anything starts.',
+    'Census figures put nearly half the housing in Walnut Hills at 1939 or earlier, and renters live in close to four homes in five, many in buildings of 50 units or more. Walk-up breaker boxes from that time were small, and many have no empty slots left, which limits where a protector can mount. Rehabbed apartments and the newer buildings carry more of what surges ruin, heat pumps and smart thermostats among them. We open the box, say when strips are enough, and fix the price before anything starts.',
   commonIntro:
     'Between the old walk-ups and the newer buildings of Walnut Hills, these are the signs that start the conversation.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Walnut Hills',
-        body: 'For most renters in Walnut Hills, the electronics worth guarding are a TV, a laptop and the router, and a pair of real surge strips covers them. We’ll tell you so rather than pitch hardware. A landlord with heat pumps, electric ranges and board-run appliances in every flat is where the breaker-box protector earns its cost, and the tenants keep their strips for the screens. Do two quick checks first. Lights that flutter and breakers that trip a lot can come from a loose lug or a tired box, which we hunt for before quoting. A strip that took one big surge may be protecting nothing now.',
+        body: 'For most renters in Walnut Hills, the electronics worth guarding are a TV, a laptop and the router, and a pair of real surge strips covers them. We’ll tell you so rather than pitch hardware. The breaker-box protector earns its cost for a landlord with heat pumps, electric ranges and board-run appliances in every flat, and the tenants keep their strips for the screens. Before buying either, do two quick checks. Lights that flutter and breakers that trip a lot can come from a loose lug or a tired box rather than surges, and we hunt for those before quoting. Then look at any strip that took one big surge, because it may be protecting nothing now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Walnut Hills',
@@ -40,7 +40,7 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Walnut Hills Choose Us for Surge Protection',
     whyParagraph:
-      'Landlords get licensed electricians who open the breaker box before quoting, admit what a panel protector can’t catch, and wire it to code. Every price is flat and settled before anyone climbs the stairs.',
+      'Landlords get licensed electricians who open the breaker box before quoting, admit what a panel protector can’t catch, and wire it to code. Because we look first, every price is flat and settled before anyone climbs the stairs.',
     sharedFaqs: [
       {
         q: 'What goes into the price of surge protection in Walnut Hills?',

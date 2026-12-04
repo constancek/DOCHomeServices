@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills water heater calls split two ways. The Tudor Revival, Dutch Colonial and bungalow houses keep their tanks in basements, often on older venting and valves. The larger apartment buildings, which make up much of the housing here, tuck heaters into closets or run one big unit for the building. Census figures show 41.8% of homes predate 1940 and 69.3% are rented, so a landlord or manager books many of our visits. We pin down the fault and price it before work begins.',
   emergencyParagraph:
-    'If water runs from the tank, turn the cold-water valve on top off, then the gas valve or breaker. A gas smell means leaving, switches untouched, and calling the gas company from outdoors. A carbon monoxide alarm sends everyone out first. Most calls get a same-day visit, weekends included, with babies, older relatives and anyone ill first.',
+    'If water runs from the tank, turn the cold-water valve on top off, then the gas valve or breaker. If you smell gas, leave without touching switches and call the gas company from outdoors, and if a carbon monoxide alarm sounds, get everyone out first. Most calls get a same-day visit, weekends included, and homes with babies, older relatives or anyone ill come first.',
   commonIntro:
     'Paddock Hills has pre-war basement tanks in its houses and closet heaters in its apartment buildings. Four problems we see often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'You may not need us. After a few showers the tank just needs time to recover. Check whether the dial was nudged lower. Electric heaters stop with the breaker off, and gas heaters stop with the gas shutoff closed or the pilot out; relight from the printed steps only if there’s no gas odor. Apartment renters should report the rest to the landlord. We come for water pooling at the base, crackling from scale, brown water, or a pressure valve that keeps venting. After testing we explain the fault, quote it, and once you approve, fix it and confirm.',
+        body: 'You may not need us. After a few showers the tank just needs time to recover, and a dial nudged lower will also cut the hot water short, so check both first. Electric heaters stop with the breaker off, and gas heaters stop with the gas shutoff closed or the pilot out; relight from the printed steps only if there’s no gas odor. Apartment renters should report anything beyond that to the landlord. We come for water pooling at the base, crackling from scale, brown water, or a pressure valve that keeps venting. After testing we explain the fault and quote it, and once you approve, we fix it and confirm the repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Paddock Hills?',
@@ -46,7 +46,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'When should a Paddock Hills water heater be replaced instead of repaired?',
-        a: 'Once the tank itself leaks, or when one heater keeps needing work. A single failed component on a dry tank is normally worth fixing. The sticker shows the install year. Before you decide, we show you what each route costs.',
+        a: 'Once the tank itself leaks, or when one heater keeps needing work. A single failed component on a dry tank is normally worth fixing, and the sticker showing the install year helps with the closer calls. Before you decide, we show you what each route costs.',
       },
       {
         q: 'Why does my hot water run out fast, or not show up at all?',

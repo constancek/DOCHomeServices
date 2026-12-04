@@ -31,11 +31,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Northbrook',
-        body: 'Even a single-level roof means moving the ladder over and over in the cold, and our crew makes every one of those moves. Get on the list early. The National Weather Service gives October 25 as the normal first freeze, November dates go fast, and we won’t work a roof with ice on it. It starts with a consultation and estimate on site, moves to a design you sign off on, then the install, with each fastener set for winter storms. Most homes in Northbrook take a single day.',
+        body: 'Even a single-level roof means moving the ladder over and over in the cold, and our crew makes every one of those moves. The process starts with a consultation and estimate on site, moves to a design you sign off on, then the install, with each fastener set for winter storms, and most homes in Northbrook take a single day. Get on the list early, though: the National Weather Service gives October 25 as the normal first freeze, November dates go fast, and we won’t work a roof with ice on it.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Northbrook',
-        body: 'An eave, beds and a lit driveway together can ask more than one outdoor circuit should carry, so we split them and the display stays on. Exterior runs get GFCI protection and weather-rated connectors. Unplug any set with a cracked socket or a plug that feels warm to the touch. If something fails mid-season we return to fix it, and the takedown is locked in the day you book.',
+        body: 'An eave, beds and a lit driveway together can ask more than one outdoor circuit should carry, so we split them and the display stays on. Exterior runs get GFCI protection and weather-rated connectors, and you can help between visits by unplugging any set with a cracked socket or a plug that feels warm to the touch. If something fails mid-season we return to fix it, and the takedown is locked in the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Holiday Lighting',

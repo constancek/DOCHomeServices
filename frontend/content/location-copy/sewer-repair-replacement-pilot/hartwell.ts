@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell, which began as a railroad stop, was a village by 1876 and joined Cincinnati in 1912, so plenty of its laterals went in long before anyone here had heard of PVC. By Census count, a third of its housing dates from 1939 or earlier. Close to two of every three households rent, and a big apartment block can push dozens of kitchens into one outlet pipe. Tenants tell the landlord or manager, and owners get the camera recording and a fixed written figure before a shovel moves.',
+    'Hartwell, which began as a railroad stop, was a village by 1876 and joined Cincinnati in 1912, so plenty of its laterals went in long before anyone here had heard of PVC. By Census count, a third of its housing dates from 1939 or earlier. Close to two of every three households rent, and a big apartment block can push dozens of kitchens into one outlet pipe, so a single blockage there reaches a lot of people. With that many renters, the reporting path matters: tenants tell the landlord or manager, and owners get the camera recording and a fixed written figure before a shovel moves.',
   emergencyParagraph:
-    'Sewage spreading across a basement floor in Hartwell, or seeping into a ground-floor flat, is a health hazard first. Toddlers, babies and anyone whose immunity is low should stay well clear, and the building should pause laundry. MSD wants backups reported inside 48 hours. A plumber can usually be at the door that same day, Saturday and Sunday too.',
+    'Sewage spreading across a basement floor in Hartwell, or seeping into a ground-floor flat, is a health hazard first. Toddlers, babies and anyone whose immunity is low should stay well clear, and the building should pause laundry so no more water heads into the line. MSD wants backups reported inside 48 hours, and a plumber can usually be at the door that same day, Saturday and Sunday too.',
   commonIntro:
     'Four warnings we keep running into around Hartwell, in pre-war houses and big rental buildings alike.',
   localFaqs: [

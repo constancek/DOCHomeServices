@@ -35,12 +35,12 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Delhi Hills',
-        body: 'A 1970s kitchen gains the most, with LED downlights over the counters and sink. A finished lower level picks up a clean ceiling and even light for a TV room or workbench. Bathrooms take damp-rated cans. Accent trims can pick out cabinets or a fireplace wall. LED uses less power than the old bulbs, and changing one becomes a rare chore.',
+        body: 'A 1970s kitchen gains the most, with LED downlights over the counters and sink. A finished lower level picks up a clean ceiling and even light for a TV room or workbench, bathrooms take damp-rated cans, and accent trims can pick out cabinets or a fireplace wall. Wherever they go, the LEDs use less power than the old bulbs, and changing one becomes a rare chore.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Recessed Lighting',
     whyParagraph:
-      'Before we cut, a licensed electrician is up in your attic checking insulation and joists and testing the circuit. Cans go where they light the room evenly, the wiring passes code, and the flat price is settled up front.',
+      'Before we cut, a licensed electrician is up in your attic checking insulation and joists and testing the circuit, so the plan rests on what is really above your ceiling. That way the cans go where they light the room evenly, the wiring passes code, and the flat price is settled up front.',
     sharedFaqs: [
       {
         q: 'What will recessed lighting cost in Delhi Hills?',
@@ -48,7 +48,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Is a bathroom a safe spot for recessed lights in Delhi Hills?',
-        a: 'Yes, with damp-rated cans installed so moisture never reaches the housing. A bathroom under the attic makes the cable run simple. Above a shower, the trim has to be rated for that location, and that’s what we use.',
+        a: 'Yes, with damp-rated cans installed so moisture never reaches the housing. The wiring is usually easy too, since a bathroom under the attic makes the cable run simple. The one spot that asks for more is directly above a shower, where the trim has to be rated for that location, and that’s the trim we use.',
       },
       {
         q: 'Is recessed lighting worth it for resale in Delhi Hills?',

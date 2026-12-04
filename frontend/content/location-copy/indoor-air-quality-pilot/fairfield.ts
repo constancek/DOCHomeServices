@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a split-level where someone uses an inhaler, where the basement near the creek smells of wet cardboard, where winter heat cracks lips, or where cats outnumber people, the equipment is worth the money. A packed filter is a different story; a new one costs little and may end the problem. If only the back bedroom feels close, a portable unit can handle it. A leak that’s still dripping has to be stopped before any mold work. Carbon monoxide alarms and gas smells are for 911 or the gas company, not us. Day to day, run the bath fan and keep furniture off the returns.',
+        body: 'In a split-level where someone uses an inhaler, where the basement near the creek smells of wet cardboard, where winter heat cracks lips, or where cats outnumber people, the equipment is worth the money. A packed filter is a different story, because a new one costs little and may end the problem by itself, and if only the back bedroom feels close, a portable unit can handle it. A leak that’s still dripping has to be stopped before any mold work makes sense. Carbon monoxide alarms and gas smells are for 911 or the gas company, not us. Day to day, running the bath fan and keeping furniture off the returns keeps the air in those rooms moving.',
       },
       {
         title: 'Humidity and Filtration for Homes in Fairfield',
@@ -52,7 +52,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'How often does the HVAC filter need changing?',
-        a: 'Whenever it looks dirty. Pets, a busy heating season or long stretches of air conditioning fill it quicker, and an electric system that runs the blower a lot does too. Pull it out and look; if it’s grey and matted, it’s time.',
+        a: 'Change it whenever it looks dirty, since the schedule depends on how your house uses it. Pets, a busy heating season or long stretches of air conditioning fill it quicker, and an electric system that runs the blower a lot does too, because more air through the filter means more dust caught. Pull it out and look; if it’s gray and matted, it’s time for a new one.',
       },
     ],
   },

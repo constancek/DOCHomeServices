@@ -39,7 +39,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Sayler Park',
-        body: 'We give the price first, then pick parts. A 12-volt transformer runs almost every system here, and household voltage is licensed-electrician work for the rare lot. The wire is rated for burial and sized up for its distance, and every joint is gel-sealed, because twist-ons sitting in damp ground corrode quickly. The transformer keeps headroom on a ground-fault outlet, mounted clear of drifting snow. Permits for line-voltage or a new circuit go through Inspection Bureau, Inc. (IBI).',
+        body: 'We give the price first, then pick parts. A 12-volt transformer runs almost every system here, and the rare lot that needs household voltage gets a licensed electrician. Every piece of a low-voltage run is chosen for the ground it sits in: the wire is rated for burial and sized up for its distance, and every joint is gel-sealed, because twist-ons sitting in damp ground corrode quickly. The transformer plugs into a ground-fault outlet with headroom to spare, mounted clear of drifting snow. Where the job calls for line voltage or a new circuit, the permit goes through Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Landscape Lighting',

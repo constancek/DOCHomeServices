@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Census figures show close to three in four households renting in Lincoln Heights, so a hot tub is usually the owner’s decision. The median house went up in 1973, and nearly half date from 1960 through 1979. Breaker boxes from then often have a blank but thin reserve, and that gets settled before the spa line. The tub then takes a dedicated 240-volt GFCI circuit, a shutoff, bonding and an inspector’s visit. We compare the panel with the spa maker’s wiring requirements and give the owner a price up front.',
+    'Census figures show close to three in four households renting in Lincoln Heights, so a hot tub is usually the owner’s decision. The median house went up in 1973, and nearly half date from 1960 through 1979, and breaker boxes from then often have a blank but thin reserve, so capacity gets settled before the spa line goes in. The tub then takes a dedicated 240-volt GFCI circuit, a shutoff, bonding and an inspector’s visit. We compare the panel with the spa maker’s wiring requirements and give the owner a price up front.',
   commonIntro: 'Owners and landlords in Lincoln Heights usually reach us over one of these.',
   localFaqs: [
     {
@@ -26,7 +26,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Lincoln Heights',
-        body: 'In Lincoln Heights, close to half the homes run electric heat, which means many panels already work hard through the winter before any spa arrives. The panel decides how big the job gets. We list every heavy load it serves, measure that against the service, read the spa’s nameplate for its breaker size and look for an empty space. When the sums don’t clear, Electrical Panel Replacement goes on the quote beside the spa circuit, and every option is written out for the owner before work starts.',
+        body: 'In Lincoln Heights, close to half the homes run electric heat, which means many panels already work hard through the winter before any spa arrives, and so the panel decides how big the job gets. We list every heavy load it serves, measure that against the service, read the spa’s nameplate for its breaker size and look for an empty space. When the sums don’t clear, Electrical Panel Replacement goes on the quote beside the spa circuit, and every option is written out for the owner before work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Lincoln Heights',
@@ -34,7 +34,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Lincoln Heights',
-        body: 'In Lincoln Heights, most spas land on a back patio or in the small yard behind a house or townhouse. Every outdoor box, fitting and length of conduit carries a wet-location rating, so frost, rain and sticky summers stay out. You’ll see the shutoff from the tub, though a bather can’t reach it, the metal near the shell is bonded, and an inspector passes it before anyone gets in.',
+        body: 'In Lincoln Heights, most spas land on a back patio or in the small yard behind a house or townhouse, which leaves the wiring out in the weather all year. Every outdoor box, fitting and length of conduit carries a wet-location rating, so frost, rain and sticky summers stay out. The shutoff sits where you can see it from the tub but a bather can’t reach it, the metal near the shell is bonded, and an inspector passes the work before anyone gets in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Hot Tub Wiring',

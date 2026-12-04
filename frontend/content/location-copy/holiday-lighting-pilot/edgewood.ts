@@ -31,16 +31,16 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Edgewood',
-        body: 'The ladders, the roof and the high branches are our job, so nobody in your family has to brave them in the cold. It begins with an on-site consultation and estimate, the design follows, and then the install, and most homes are a single day, trees and all. Clips and ties are snugged to hold through winter storms. NOAA puts the January low at about 23°F, and once ice coats the roof, going up there stops being safe. Since the calendar fills from November, reserve your date early.',
+        body: 'The ladders, the roof and the high branches are our job, so nobody in your family has to brave them in the cold. It begins with an on-site consultation and estimate, the design follows, and then the install, which takes a single day for most homes, trees and all. Clips and ties are snugged to hold through winter storms, and the weather here is the reason: NOAA puts the January low at about 23°F, and once ice coats the roof, going up there stops being safe. Because the calendar fills from November, reserve your date early so the lights go up before the ice does.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Edgewood',
-        body: 'A lit roofline, a couple of glowing trees and an edged drive can ask more of one outdoor circuit than it should give, so we share the load among several. Each outdoor run has GFCI protection, and the plugs and joints are rated for rain and frost. Any strand that fails mid-season gets fixed on a return trip. Takedown is set the day you book, so it never falls to you.',
+        body: 'A lit roofline, a couple of glowing trees and an edged drive can ask more of one outdoor circuit than it should give, so we share the load among several. Each outdoor run has GFCI protection, and the plugs and joints are rated for rain and frost, since the display has to sit outside through the cold months. If a strand still fails mid-season, we fix it on a return trip. Takedown is set the day you book, so getting it all down never falls to you.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Holiday Lighting',
     whyParagraph:
-      'Our licensed, insured crews design for the whole lot, trees included. They secure commercial-grade lights firmly, spread the power so no outlet gives out, quote a flat price up front and book the removal with the install.',
+      'Our licensed, insured crews design for the whole lot, trees included. They secure commercial-grade lights firmly and spread the power so no outlet gives out, and you get a flat price up front, with the removal booked at the same time as the install.',
     sharedFaqs: [
       {
         q: 'How are holiday lights priced for a house and yard in Edgewood?',

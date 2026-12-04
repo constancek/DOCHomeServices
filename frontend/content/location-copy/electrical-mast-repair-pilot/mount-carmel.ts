@@ -37,7 +37,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Mount Carmel',
-        body: 'Overhead wires from the pole to their clamp on your house, along with the meter, belong to the utility. Your share begins at the cap and runs down the riser and conductors to the meter box. First the utility cuts power, then our electricians work, usually finishing in a single day. The county inspects next, and power returns once it passes. Filing at booking keeps that moving.',
+        body: 'The overhead wires from the pole to their clamp on your house, along with the meter, belong to the utility. Your share begins at the cap and runs down the riser and conductors to the meter box, and that is the part our electricians repair. The utility cuts power first, then we do the work, usually finishing in a single day. The county inspects next and power returns once the work passes, so we file the permit when you book to keep each step moving.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Mast Repair',

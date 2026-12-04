@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Most boiler calls in Sedamsville are in the old worker cottages and doubles along River Road and up the hill toward Price Hill. Census figures show 72.8% of homes here were built in 1939 or earlier, and houses from that era were piped for radiators long before anyone ran ductwork. That means cast-iron radiators, old circulator pumps and pressure that drifts. We trace the problem, tell you what failed and what it costs, and only then pick up a wrench.',
   emergencyParagraph:
-    'A Sedamsville house with no heat gets cold fast when the National Weather Service normal low for January sits near 23F. That is hard on babies, older relatives and anyone who is sick, and a long outage can put radiator pipes at risk. We take most boiler calls the same day, Saturdays and Sundays too.',
+    'A Sedamsville house with no heat gets cold fast when the National Weather Service normal low for January sits near 23F, and that cold is hard on babies, older relatives and anyone who is sick. A long outage can also put radiator pipes at risk. We take most boiler calls the same day, Saturdays and Sundays too.',
   commonIntro:
     'Sedamsville calls come from small houses, two-families and a few larger apartment buildings. The problems we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Any radiator that’s cold up high and warm down low has trapped air; take a radiator key and let it hiss until a little water follows. Then glance at the boiler’s gauge, and if a hot water system has dropped below its usual reading, refill to that mark. Thermostat on heat, boiler switch on. Heat coming back means the problem is solved without us. Low pressure again a few days later, a damp floor under the boiler, a yellow flame, a lockout or one floor of a two-family left cold all need a technician. With a gas smell, walk out, leave switches untouched, and ring the gas company outside.',
+        body: 'Any radiator that’s cold up high and warm down low has trapped air, so take a radiator key and let it hiss until a little water follows. Then glance at the boiler’s gauge, and if a hot water system has dropped below its usual reading, refill to that mark. Make sure the thermostat is on heat and the boiler switch is on. If heat comes back, the problem is solved without us. Low pressure again a few days later, a damp floor under the boiler, a yellow flame, a lockout or one floor of a two-family left cold all need a technician. With a gas smell, walk out, leave switches untouched, and ring the gas company outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Sedamsville?',
-        body: 'A Sedamsville cottage from the 1930s may be on a much newer boiler, so the install date stamped on the plate matters more than the deed. Most failures on a watertight boiler are parts: a circulator that stopped turning, a zone valve stuck shut, a worn igniter, an expansion tank gone waterlogged. A vessel or cast-iron section that leaks, a cracked heat exchanger, or a repair call every heating season is a different call, and we write up replacement alongside. A fall tune-up takes an hour to an hour and a half and covers pressure, tank, leaks, controls, burner, venting and bleeding.',
+        body: 'A cottage from the 1930s in Sedamsville may be on a much newer boiler, so the install date stamped on the plate matters more than the deed. Most failures on a watertight boiler are parts: a circulator that stopped turning, a zone valve stuck shut, a worn igniter, an expansion tank gone waterlogged. A vessel or cast-iron section that leaks, a cracked heat exchanger, or a repair call every heating season is a different call, and we write up replacement alongside. A fall tune-up, which takes an hour to an hour and a half, covers pressure, tank, leaks, controls, burner, venting and bleeding.',
       },
     ],
     whyTitle: 'Why Sedamsville Homeowners and Landlords Call Us',

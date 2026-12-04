@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'Reading is an inner-ring city north of Cincinnati where the median home dates from 1956 and nearly a quarter predate 1940, according to Census figures. That means original tub valves, basement laundry spigots and toilet tanks that have done several decades of duty, along with feeble flow from every tap in the oldest streets. About four in ten homes are rented, so landlords call us as often as owners, and tenants go through the landlord. Whoever books the visit, we show the cause and agree a set price first.',
   emergencyParagraph:
-    'A burst washer hose in the basement or an overflowing toilet upstairs soaks floors and ceilings, and it gets worse by the hour. Shut the main off first. Older relatives slip on wet basement stairs. From about October 25, the usual first freeze, pipes in outside walls can freeze. Most homes get a plumber that same day, weekends too.',
+    'A burst washer hose in the basement or an overflowing toilet upstairs soaks floors and ceilings, and it gets worse by the hour, so shut the main off first. Keep older relatives off the wet basement stairs, where they can slip. From about October 25, the usual first freeze, pipes in outside walls can freeze as well. Most homes get a plumber that same day, weekends too.',
   commonIntro:
     'Owners and renters in Reading usually notice one of these before they call.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Reading',
-        body: 'A single weak faucet in Reading usually needs its aerator unscrewed and rinsed, and that is the first step. Weak flow at every tap in an older house points to a supply line that has narrowed inside, which no aerator cleaning will cure. A clog that keeps returning may be a dirty trap or a blockage further down. We find which before working, and a preventive visit catches small faults early.',
+        body: 'A single weak faucet in Reading usually needs its aerator unscrewed and rinsed, so that is the first step. When the flow is weak at every tap in an older house, the cause is a supply line that has narrowed inside, and no aerator cleaning will cure that. A clog that keeps returning needs the same kind of sorting, since it may be a dirty trap or a blockage further down the line. We find which one it is before working, and a preventive visit catches small faults like these early.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Plumbing Repair',
     whyParagraph:
-      'Our licensed plumbers trace the reason behind a drip before they reach for parts. In Reading, owners and landlords hear the cause and sign off on one set price, and most repairs finish the day we arrive.',
+      'Our licensed plumbers trace the reason behind a drip before they reach for parts. In Reading, owners and landlords hear the cause first and then sign off on one set price, and most repairs finish the day we arrive.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs count as repairs for a house in Reading?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Kennedy Heights water heater repair is mostly a basement job in an older house. Census figures show 46.4% of homes went up in 1939 or earlier, and 57.1% are owner-occupied, so the person calling is usually the owner standing next to a tank in a corner of an old basement. Those basements tend to have older flue pipes and shutoff valves, and we check both. Two-family houses add a second heater. We find the fault and give you a price before we start.',
+    'Water heater repair in Kennedy Heights is mostly a basement job in an older house. Census figures show 46.4% of homes went up in 1939 or earlier, and 57.1% are owner-occupied, so the person calling is usually the owner standing next to a tank in a corner of an old basement. Those basements tend to have older flue pipes and shutoff valves, and we check both, along with the second heater in a two-family house. We find the fault and give you a price before we start.',
   emergencyParagraph:
-    'For a leak, shut the cold valve feeding the tank, then the gas cock or breaker. A gas odor means everyone out, no switches, and a gas company call from the curb. A carbon monoxide alarm: clear the house first. Kennedy Heights calls mostly get a same-day visit, weekends included, which matters for infants and anyone sick.',
+    'For a leak, shut the cold valve feeding the tank, then the gas cock or breaker. A gas odor means everyone out, no switches, and a call to the gas company from the curb, and if a carbon monoxide alarm sounds, clear the house first. Kennedy Heights calls mostly get a same-day visit, weekends included, which matters when there are infants or anyone sick at home.',
   commonIntro:
     'Kennedy Heights water heaters mostly sit in basements of pre-1940 and 1940s houses, plus some in doubles and small buildings. These come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Kennedy Heights?',
-        body: 'Base it on the water heater, not the 1920s house above it. The sticker shows when it went in. A worn thermocouple, thermostat, anode rod, element, gas control, dip tube or relief valve gets repaired. A tank leaking through its own shell gets replaced, since steel can’t be patched. When we replace one in a Kennedy Heights basement, we also check the vent connection and the shutoff, because the new heater depends on both. We price the repair and the replacement, explain the difference, and you decide which way to go.',
+        body: 'Base it on the water heater, not the 1920s house above it, and the sticker shows when it went in. A worn thermocouple, thermostat, anode rod, element, gas control, dip tube or relief valve gets repaired. A tank leaking through its own shell gets replaced, since steel can’t be patched. When we replace one in a basement in Kennedy Heights, we also check the vent connection and the shutoff, because the new heater depends on both. We price the repair and the replacement, explain the difference, and you decide which way to go.',
       },
     ],
     whyTitle: 'Why Kennedy Heights Homeowners Call Us',
     whyParagraph:
-      'Older Kennedy Heights basements need someone who checks the vent and valve, not just the tank. Our licensed technicians do, they pass background checks and drug tests, and you approve the flat price first.',
+      'Older basements in Kennedy Heights need someone who checks the vent and valve, not just the tank. Our licensed technicians do exactly that, they pass background checks and drug tests, and you approve the flat price before the work begins.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a water heater in Kennedy Heights?',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Kennedy Heights water heater?',
-        a: 'Fix it if the shell is dry and one part has failed. Replace it if water is coming through the tank itself. The house’s age isn’t the test; plenty of old Kennedy Heights houses have newer tanks. You get both prices to compare.',
+        a: 'Fix it if the shell is dry and only one part has failed, since a single part is a far smaller job than a whole tank. Replace it if water is coming through the tank itself, because a leaking tank can’t be patched. The house’s age isn’t the test here; plenty of old Kennedy Heights houses have newer tanks, so we judge the heater in front of us. You get both prices to compare before you decide.',
       },
       {
         q: 'Why is my hot water lukewarm, short, or missing?',

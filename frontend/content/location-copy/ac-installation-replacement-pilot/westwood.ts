@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is Cincinnati’s largest neighborhood, and Census figures show 65.7% of its homes are rented, with most of the housing built between 1940 and 1979. In the apartment buildings, replacing an AC is the owner’s call, and the job often means a closet air handler and a row of condensers out back. The single homes are mostly mid-century, with central air added later through basement ducts. Older houses without ducts may need a ductless system. Owners get a flat price first, and we say so when a repair covers it.',
+    'Westwood is Cincinnati’s largest neighborhood, and Census figures show 65.7% of its homes are rented, with most of the housing built between 1940 and 1979. In the apartment buildings, replacing an AC is the owner’s call, and the job often means a closet air handler and a row of condensers out back. The single homes are mostly mid-century, with central air added later through basement ducts, while older houses without ducts may need a ductless system instead. Owners get a flat price first, and we say so when a repair covers it.',
   emergencyParagraph:
-    'A top-floor apartment with no cooling heats up fast on a July afternoon, when the normal high is 86F (National Weather Service). Tell management at once if an older tenant, an infant or someone with asthma lives there. Ceiling drips mean the thermostat goes off. If we carry the unit, it’s replaced that afternoon, Saturdays and Sundays too.',
+    'A top-floor apartment with no cooling heats up fast on a July afternoon, when the normal high is 86F (National Weather Service), so tell management at once if an older tenant, an infant or someone with asthma lives there. If water is dripping from the ceiling, turn the thermostat off so the system stops adding to it. When we carry the unit, it’s replaced that afternoon, Saturdays and Sundays too.',
   commonIntro:
     'In Westwood, between its apartment buildings and its mid-century houses, these signs usually mean a new AC is the better buy.',
   localFaqs: [
     {
       q: 'I rent an apartment in Westwood. Who replaces a broken AC?',
-      a: 'Whoever owns the building. Email or write to the landlord or management company, describe the problem, and keep what you sent. Ohio’s landlord law, ORC 5321.04, requires a supplied air conditioner to be kept in good and safe working order. Leases aren’t our department; the owner hires us, and we deal with them on the replacement.',
+      a: 'Whoever owns the building is responsible for replacing it. Ohio’s landlord law, ORC 5321.04, requires a supplied air conditioner to be kept in good and safe working order, so email or write to the landlord or management company, describe the problem, and keep a copy of what you sent. Leases aren’t our department; the owner hires us, and we deal with them directly on the replacement.',
     },
     {
       q: 'Can you replace air conditioners in several apartments at once in Westwood?',
@@ -29,7 +29,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Westwood, and When a Repair Will Do',
-        body: 'Ask what’s wrong with this unit, not how old the building is. A closet system from a recent upgrade that lost a capacitor, a contactor, its blower or fan motor, or that has one weeping joint, gets fixed, and the owner hears that it’s the right move. A shot compressor, a coil leaking in several places, a unit that has failed three summers running, or parts that can’t be sourced make a new system the better buy. Apartments where tenants still swelter after repairs belong in that group. Replacing in spring keeps July calls down. Both prices arrive together.',
+        body: 'Ask what’s wrong with this unit, not how old the building is. A closet system from a recent upgrade that lost a capacitor, a contactor, its blower or fan motor, or that has one weeping joint, gets fixed, and the owner hears that it’s the right move. A shot compressor, a coil leaking in several places, a unit that has failed three summers running, or parts that can’t be sourced make a new system the better buy, and apartments where tenants still swelter after repairs belong in that group too. Owners who replace in spring keep their July calls down, and either way both prices arrive together so the choice is theirs.',
       },
       {
         title: 'Choosing the Right New AC in Westwood',
@@ -42,11 +42,11 @@ export const westwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Westwood Choose Us for AC Installation',
     whyParagraph:
-      'Apartment closets, rows of condensers behind buildings and mid-century basements are regular work for us in Westwood. Our technicians are licensed, insured and background-checked, owners approve a flat price first, weekends cost no overtime, and we make it right.',
+      'Apartment closets, rows of condensers behind buildings and mid-century basements are regular work for us in Westwood. Our technicians are licensed, insured and background-checked. Owners approve a flat price first, weekend visits cost no overtime, and if something isn’t right, we make it right.',
     sharedFaqs: [
       {
         q: 'How much does a new AC cost for an apartment or house in Westwood?',
-        a: 'Each job gets a single flat figure before we start. Capacity, AC or heat pump, how the ducts test, any wiring work, and whether we’re in a closet, a basement or a crowded back lot set it. A first install runs higher than a swap. Multi-unit quotes come on one sheet, and owners can finance.',
+        a: 'Each job gets a single flat figure before we start. Capacity, AC or heat pump, how the ducts test, any wiring work, and whether we’re in a closet, a basement or a crowded back lot set it, and a first install runs higher than a swap. For owners with several units, the quotes come on one sheet, and financing is available.',
       },
       {
         q: 'Should a landlord fix or replace an AC in Westwood?',

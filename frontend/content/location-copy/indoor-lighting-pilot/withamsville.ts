@@ -27,7 +27,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Withamsville',
-        body: 'Since a home in Withamsville might be a post-war house, a newer one or an apartment, we start by asking what each room is for. Counters get task light aimed where hands are busy, and in a newer house recessed lights often neaten a kitchen or a long hall. A living room comes together when a background layer from the ceiling meets accent light on a wall, a shelf or a painting. Baths and bedrooms get fixtures that suit them, and basements and garages get light pushed into every corner. Landlords get units that are cheap to maintain. If a light dies, try a new bulb and the breaker.',
+        body: 'Since a home in Withamsville might be a post-war house, a newer one or an apartment, we start by asking what each room is for. Counters get task light aimed where hands are busy, and in a newer house recessed lights often neaten a kitchen or a long hall. A living room comes together when a background layer from the ceiling meets accent light on a wall, a shelf or a painting. Baths and bedrooms get fixtures that suit them, basements and garages get light pushed into every corner, and landlords get units that are cheap to maintain. When a light dies, try a new bulb and check the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Withamsville',

@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Nearly every household in Winton Hills rents, by Census figures, and most homes belong to the Cincinnati Metropolitan Housing Authority at Winton Terrace and Findlater Gardens. Winton Terrace was built in 1940 and 1941 as rows of two-story brick townhouses with basements, so neighboring units share drain lines and one kitchen’s grease can surface in the next basement. Public housing residents report clogs by work order. For private owners and landlords here, our plumber finds the cause and gets your approval on a fixed price before work starts.',
   emergencyParagraph:
-    'Sewage coming up through a basement floor drain in Winton Hills is a danger to small children and anyone with a weakened immune system, and drywall and flooring keep soaking it in. Stop flushing and report it. The Metropolitan Sewer District asks that backups be reported within 48 hours. We get most lines running the same day, weekends too.',
+    'Sewage coming up through a basement floor drain in Winton Hills is a danger to small children and anyone with a weakened immune system, and drywall and flooring keep soaking it in the longer it sits. Stop flushing and report it, since the Metropolitan Sewer District asks that backups be reported within 48 hours. Then call us, because we get most lines running the same day, weekends too.',
   commonIntro:
     'Brick townhouse rows, two-family houses and apartment buildings make up Winton Hills, and drain trouble here usually shows itself in one of these ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wintonHills: LocationServiceCopy = {
     },
     {
       q: 'Who books drain cleaning if I rent from a private landlord in Winton Hills?',
-      a: 'Your landlord or manager does, so tell them about the clog. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. Leases are their business with you, drains are ours, and the owner approves the price before we begin.',
+      a: 'Your landlord or manager does, so tell them about the clog. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order, so the owner is the one who calls us in. The lease stays between you and them, and our part starts once the owner approves the price for clearing the drain.',
     },
     {
       q: 'Why does my townhouse basement drain back up when the neighbors do laundry?',
@@ -33,7 +33,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Winton Hills',
-        body: 'Across Winton Hills, kitchen sinks clog mostly on cooking grease that hardens in the pipe and the food scraps that stick to it. Bathroom drains collect hair matted with soap film, and toilets choke on wipes. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that leaves inside older cast-iron drains gives soap and hair a rough surface to grab. When neighboring units slow together, the shared main is the likely culprit. A single slow sink calls for a cleared strainer and a plunger first. Full cleaning returns full flow and puts the next clog much further off.',
+        body: 'Across Winton Hills, kitchen sinks clog mostly on cooking grease that hardens in the pipe and the food scraps that stick to it. Bathroom drains collect hair matted with soap film, and toilets choke on wipes. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that leaves inside older cast-iron drains gives soap and hair a rough surface to grab. When neighboring units slow together, the shared main is the likely culprit, while a single slow sink calls for a cleared strainer and a plunger first. When a drain does need a full cleaning, that returns full flow and puts the next clog much further off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Winton Hills',
@@ -50,7 +50,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the price of drain cleaning in Winton Hills?',
-        a: 'The fixture that is stopped, how deep the blockage sits and whether we need the cable, the jetter or the camera all shape it. A main shared by a row of units is bigger work than one sink. Owners approve a fixed price first, and qualifying homeowners can use financing.',
+        a: 'The fixture that is stopped, how deep the blockage sits and whether we need the cable, the jetter or the camera all shape it. Size matters too, since a main shared by a row of units is bigger work than one sink. Owners approve a fixed price before we start, and qualifying homeowners can use financing.',
       },
       {
         q: 'How often should rental buildings in Winton Hills get their drains cleaned?',

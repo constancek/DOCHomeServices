@@ -4,7 +4,7 @@ export const bellevue: LocationServiceCopy = {
   localParagraph:
     'Bellevue has some of the oldest housing we work in. Census figures put the median home at 1938, with 63.7% built in 1939 or earlier, and most are owner-occupied single houses. For a water heater that means a tank in a low, narrow basement, often reached by steep stairs, connected to venting and shutoff valves that have been patched over many decades. Getting an old tank out and a new one in can take planning. We diagnose first and agree the price with you before we start.',
   emergencyParagraph:
-    'Water coming out of the heater can’t wait: close the cold valve on top, then shut its gas or breaker. Smelling gas, leave, skip the light switches and pilot, and call Duke Energy Kentucky from outside. A carbon monoxide alarm means everyone out. Most calls get a same-day visit, weekends included; babies and older relatives shouldn’t wait.',
+    'Water coming out of the heater can’t wait: close the cold valve on top, then shut off its gas or breaker. If you smell gas, leave the house, don’t touch the light switches or the pilot, and call Duke Energy Kentucky from outside. If a carbon monoxide alarm sounds, get everyone out. Most calls get a same-day visit, weekends included, and with babies or older relatives at home, nobody should wait.',
   commonIntro:
     'Nearly every water heater call in Bellevue is a gas or electric tank in a pre-war basement. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Down a narrow Bellevue stairway, a few looks can save the trip. A long run of laundry and baths leaves an old tank empty for a while, and it catches up by itself. Someone carrying boxes past it may have turned the dial. Electric tanks sometimes just lose their circuit in the panel. Gas tanks can have the supply handle crosswise, or a pilot out; with no odor, the lighting steps are printed on the side. We should come when the slab under it stays wet, hot water runs brown or sulfur-smelling, or the tank thumps and rumbles. You hear the cause and the flat price before we start.',
+        body: 'Down a narrow stairway in Bellevue, a few looks can save the trip. A long run of laundry and baths leaves an old tank empty for a while, and it catches up by itself. Someone carrying boxes past it may have turned the dial. Electric tanks sometimes just lose their circuit in the panel, and gas tanks can have the supply handle crosswise or a pilot out; if there is no odor, the lighting steps are printed on the side. We should come when the slab under it stays wet, hot water runs brown or sulfur-smelling, or the tank thumps and rumbles, and you hear the cause and the flat price before we start.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Bellevue?',
-        body: 'Judge by the water heater, not the house. A home in Bellevue built in the 1930s might have a tank that’s only a few years old, and its label shows when it went in. A failed thermocouple, gas valve, element, thermostat, relief valve, anode rod or dip tube can be repaired. Once the tank body leaks, it needs replacing, and in a tight basement we plan the swap before we quote. We price repair and replacement together where both are real options. The state handles plumbing inspections in Kentucky, and we pull the permit where one is needed.',
+        body: 'Judge by the water heater, not the house. A home in Bellevue built in the 1930s might have a tank that’s only a few years old, and the label on it shows when it went in. On a tank like that, a failed thermocouple, gas valve, element, thermostat, relief valve, anode rod or dip tube can be repaired and the heater put back to work. Once the tank body itself leaks, no part will save it and it needs replacing, so in a tight basement we plan the swap before we quote. Where repair and replacement are both real options, we price them together so you can compare them side by side. The state handles plumbing inspections in Kentucky, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Bellevue Homeowners Call Us for Water Heater Repair',

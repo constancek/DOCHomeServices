@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Most AC repairs in Lincoln Heights are booked by a landlord or property manager, because Census figures show 73.6% of occupied homes are rented, many of them in apartment buildings. Nearly half the homes heat with electricity, so heat pumps and electric furnaces with outdoor condensers are common, and a heat pump fault takes the winter heat with it. Tenants should report a failure to the owner, who hears what we found and approves a fixed price before any work.',
   emergencyParagraph:
-    'A tenant in a Lincoln Heights apartment waits on the owner once the cooling stops, and elderly residents and children bear the heat first. Cincinnati’s normals from the National Weather Service show 21 days of 90 or above in a typical year. For landlords and owners, we fix heat pumps and split systems, often same day, weekends too.',
+    'A tenant in an apartment in Lincoln Heights waits on the owner once the cooling stops, and elderly residents and children bear the heat first. That wait counts for more than it sounds, since Cincinnati’s normals from the National Weather Service show 21 days of 90 or above in a typical year. For landlords and owners, we fix heat pumps and split systems, often same day, weekends too.',
   commonIntro:
     'Lincoln Heights is mostly rentals from the 1960s and 1970s, and nearly half run on electric heat. The calls owners and tenants raise most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Lincoln Heights?',
-        body: 'The equipment nameplate settles this for a Lincoln Heights rental, not the year the building went up. Heat pumps carry the heating load in winter and the cooling in summer, so they wear out sooner than a unit that only cools. Repair a system with life left in it and one failed part. Replace an old one after a compressor failure or a second refrigerant leak. We handle the permit for any replacement. Until then, a weak heat pump stays on for longer stretches, and the extra electricity lands on whoever pays utilities.',
+        body: 'The equipment nameplate settles this for a Lincoln Heights rental, not the year the building went up. Heat pumps carry the heating load in winter and the cooling in summer, so they wear out sooner than a unit that only cools. A system with life left in it and one failed part is worth repairing, while an old one should be replaced after a compressor failure or a second refrigerant leak, and we handle the permit for any replacement. Putting the decision off has a cost too, since a weak heat pump stays on for longer stretches and the extra electricity lands on whoever pays utilities.',
       },
     ],
     whyTitle: 'Why Lincoln Heights Landlords Call Us',

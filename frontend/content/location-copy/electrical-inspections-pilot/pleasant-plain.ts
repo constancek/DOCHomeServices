@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a village of old houses, and that shapes every inspection we do here. Census figures count 76.1% of its homes as built in 1939 or earlier. Houses that age can still have cloth-covered or knob-and-tube wiring in the walls, ungrounded two-prong outlets, and fuse boxes or small panels added decades ago. With almost no piped gas, many homes heat with electricity, a heavy load for an old service. We trace it all, write it up, and price any fix before work.',
+    'Pleasant Plain is a village of old houses, and that shapes every inspection we do here. Census figures count 76.1% of its homes as built in 1939 or earlier. Houses that age can still have cloth-covered or knob-and-tube wiring in the walls, ungrounded two-prong outlets, and fuse boxes or small panels added decades ago. Heating adds to the strain: with almost no piped gas, many homes heat with electricity, a heavy load for an old service. We trace it all, write it up, and price any fix before work.',
   commonIntro:
     'Nearly every Pleasant Plain house predates 1960, so most of what we find comes from wiring that has been extended and patched over generations:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every scare means an inspection. If a kitchen or bath outlet quits, look for a GFCI that tripped and reset it. A breaker that trips once and holds is usually too many things running at once. Swap a dead bulb and try the wall switch before calling anyone. Book us if your house has an old fuse box, ungrounded outlets throughout, extension cords standing in for wiring, or flickering on more than one circuit. In a village where most homes were built before 1940, buying or selling one is reason enough.',
+        body: 'Not every scare means an inspection, and a few checks sort out the small stuff. If a kitchen or bath outlet quits, look for a GFCI that tripped and reset it. A breaker that trips once and holds usually means too many things were running at once, and a dark fixture may only need a new bulb and a try at the wall switch before you call anyone. Book us if your house has an old fuse box, ungrounded outlets throughout, extension cords standing in for wiring, or flickering on more than one circuit. In a village where most homes were built before 1940, buying or selling one is reason enough.',
       },
       {
         title: 'Inspection, Repair or Rewire in Pleasant Plain?',
-        body: 'An old Pleasant Plain house raises the question, and the inspection settles it. Any house can have a loose splice, a worn breaker or a bath outlet without GFCI protection; those get fixed. Screw-in fuses, or a small panel straining under electric heat, call for a new panel. Where cloth-jacketed or knob-and-tube runs still serve most rooms, you see a rewire price beside a targeted-repair price and choose. The report stays with you, and any electrician can work from it. If the job needs a permit, we pull it and the official inspector signs off separately.',
+        body: 'An old Pleasant Plain house raises the question, and the inspection settles it by sorting what we find by how big the fix is. Any house can have a loose splice, a worn breaker or a bath outlet without GFCI protection, and those simply get fixed. Screw-in fuses, or a small panel straining under electric heat, call for a new panel. Where cloth-jacketed or knob-and-tube runs still serve most rooms, you see a rewire price beside a targeted-repair price and choose. The report stays with you, and any electrician can work from it. If the job needs a permit, we pull it, and the official inspector signs off separately.',
       },
     ],
     whyTitle: 'Why Pleasant Plain Homeowners and Landlords Call Us',
     whyParagraph:
-      'Pleasant Plain is tiny, with about a third of its homes rented, and almost all of them old. Our licensed, insured electricians are background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'Pleasant Plain is tiny, with about a third of its homes rented, and almost all of them old, so we inspect for owners and landlords alike. Our licensed, insured electricians are background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much will an electrical inspection cost in Pleasant Plain?',
-        a: 'We give you a flat rate for your Pleasant Plain house before starting. House size and the reason for the inspection set it. Repairs come as separate quotes, and you approve each one before we touch it.',
+        a: 'We give you a flat rate for your Pleasant Plain house before starting, set by the house size and the reason for the inspection. Any repairs we find come as separate quotes, and you approve each one before we touch it.',
       },
       {
         q: 'What does the inspection cover in an older Pleasant Plain home?',
-        a: 'Fuse box or breaker panel and every fuse or breaker in it, grounding and bonding, receptacles and whether any are truly grounded, GFCI and AFCI coverage, wiring visible in the cellar and attic, and smoke alarm power. In houses of this age we hunt specifically for live knob-and-tube.',
+        a: 'We look at the fuse box or breaker panel and every fuse or breaker in it, grounding and bonding, the receptacles and whether any are truly grounded, GFCI and AFCI coverage, wiring visible in the cellar and attic, and smoke alarm power. In houses of this age we also hunt specifically for live knob-and-tube.',
       },
       {
         q: 'Must I use you for the repairs on the report?',

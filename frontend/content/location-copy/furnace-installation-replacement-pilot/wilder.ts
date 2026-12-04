@@ -4,7 +4,7 @@ export const wilder: LocationServiceCopy = {
   localParagraph:
     'Most homes in Wilder are condos and townhomes from the 1980s and 1990s. Census figures put 59.1% in buildings of five or more units, yet 80.8% are owner-occupied, so the furnace is usually yours even in a big building. It tends to sit in a closet or utility room with venting already run. Electricity heats 62.4% of homes, a share that includes heat pumps, so we check what’s actually installed first. Your price is set before work, and if a repair is all it needs, we’ll say so.',
   emergencyParagraph:
-    'Lows around 23F in January cool a condo quickly, and babies, older owners or anyone sick feel it first. If you smell gas, leave without touching switches and phone the gas company outside. A carbon monoxide alarm means everybody leaves. A cracked exchanger keeps the furnace off. When we carry your size, the swap usually happens that day, weekends included.',
+    'Lows around 23F in January cool a condo quickly, and babies, older owners or anyone sick feel it first. If you smell gas, leave without touching switches and phone the gas company from outside, and if a carbon monoxide alarm sounds, everybody leaves. A cracked exchanger means the furnace stays off until it is replaced. When we carry your size, the swap usually happens that day, weekends included.',
   commonIntro:
     'In the condos and townhomes along Licking Pike and up the hill in Wilder, these are the usual reasons for a new furnace:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Wilder',
-        body: 'An interior condo shares warm walls with neighbors and needs far less heat than an end townhome, so we work out the load for your unit on a Cincinnati winter night rather than matching the old label. An oversized furnace short-cycles and leaves rooms uneven. Electric stays electric where there’s no gas, and gas stays gas. A heat pump comes up once if your setup suits it. Closet clearances, venting, wiring and ducts get checked, we file the Campbell County permit, and the old unit goes with us.',
+        body: 'An interior condo shares warm walls with neighbors and needs far less heat than an end townhome, so we work out the load for your unit on a Cincinnati winter night rather than matching the old label. Sizing matters because an oversized furnace short-cycles and leaves rooms uneven. The fuel stays as it is: electric stays electric where there’s no gas, and gas stays gas, though a heat pump comes up once if your setup suits it. Before the new unit goes in, closet clearances, venting, wiring and ducts get checked. We file the Campbell County permit, and the old unit goes with us when we leave.',
       },
       {
         title: 'Financing a New Furnace in Wilder',
@@ -46,7 +46,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a new furnace in a condo in Wilder?',
-        a: 'One flat figure after we see the closet. Fuel, the capacity your rooms need, the vent route, duct changes and how much room there is to work all shape it; a snug closet takes more fitting than an open utility room. Financing is available, and weekend jobs carry no overtime.',
+        a: 'You get one flat figure after we see the closet. The fuel, the capacity your rooms need, the vent route, any duct changes and how much room there is to work all shape it, and a snug closet takes more fitting than an open utility room. Financing is available, and weekend jobs carry no overtime.',
       },
       {
         q: 'Should I repair or replace my furnace in Wilder?',

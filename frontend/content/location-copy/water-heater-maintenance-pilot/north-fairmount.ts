@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is nearly all single-family houses. Census figures put 63.9% at 1939 or earlier, so on these hillside lots the tank usually sits in a basement with older venting, a gas line we’ll inspect and a drain valve that hasn’t budged in a while. Half the houses are rented, and owners of one or two houses book many of our visits. Rinse, anode and relief valve are the core of it. You’ll know the flat rate first, and if the tank isn’t worth it, we’ll tell you.',
+    'North Fairmount is nearly all single-family houses, and most are old: Census figures put 63.9% at 1939 or earlier. On these hillside lots the tank usually sits in a basement with older venting, a gas line we’ll inspect and a drain valve that hasn’t budged in a while. Half the houses are rented, and owners of one or two houses book many of our visits. Whoever books, the core of the service is the same rinse, anode and relief valve work. You’ll know the flat rate first, and if the tank isn’t worth it, we’ll tell you.',
   commonIntro:
     'On these older hillside streets, a request for service usually starts with one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in North Fairmount',
-        body: 'Our technician runs a hose from the base of the tank to the floor drain, drains it and rinses until the water clears. The reason: water leaves minerals behind when it’s heated, they gather under the burner, and a crusted bottom knocks and shortens showers. The anode, a sacrificial rod that corrodes ahead of the tank steel, gets pulled and judged; a spent one is quoted before anything is swapped. The relief valve is opened by hand and its discharge line followed to its end. Gas units: burner, pilot, flue and gas connection. Electric: elements and thermostats. Shutoff and supply lines on every visit. Approval comes before any repair.',
+        body: 'Our technician runs a hose from the base of the tank to the floor drain, drains it and rinses until the water clears. The reason is that water leaves minerals behind when it’s heated, they gather under the burner, and a crusted bottom knocks and shortens showers. The anode, a sacrificial rod that corrodes ahead of the tank steel, gets pulled and judged, and a spent one is quoted before anything is swapped. The relief valve is opened by hand and its discharge line followed to its end. On gas units we check the burner, pilot, flue and gas connection; on electric ones, the elements and thermostats. The shutoff and supply lines get looked at on every visit, and approval comes before any repair.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'On these hillside streets, a service makes sense for a working tank that’s never had its sediment drained, which is typical in basements this old. Add a purchase with no paperwork, the first knocking, and each rental you own. It makes no sense for a tank leaking through its steel, because only a new heater fixes that. When hot water turns rusty or the heater is near the end of its run, we’ll tell you to save toward replacing it. Between visits, an owner with a hose can empty a bucket from the drain. We suggest annual service.',
+        body: 'On these hillside streets, a service makes sense for a working tank that’s never had its sediment drained, which is typical in basements this old. It also makes sense after a purchase with no paperwork, at the first knocking, and for each rental you own. It makes no sense for a tank leaking through its steel, because only a new heater fixes that, and when hot water turns rusty or the heater is near the end of its run, we’ll tell you to save toward replacing it. For tanks worth keeping, we suggest annual service, and between visits an owner with a hose can empty a bucket from the drain.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in North Fairmount',
-        body: 'Tank heaters on the hill get drained, rinsed and an anode check. Tankless heaters need a different routine: descaling, where a cleaning solution is pumped through the heat exchanger, and a cleaned inlet filter. With gas service common in North Fairmount, burner and vent checks fill most visits, and electric models get their elements and thermostats tested. We only bring up tankless if the tank is ready to be replaced.',
+        body: 'Tank heaters on the hill are drained, rinsed and given an anode check, while tankless heaters need a different routine: descaling, where a cleaning solution is pumped through the heat exchanger, and a cleaned inlet filter. With gas service common in North Fairmount, burner and vent checks fill most visits, and electric models get their elements and thermostats tested instead. We only bring up tankless if the tank is ready to be replaced.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a water heater service priced in North Fairmount?',
-        a: 'One flat price, quoted at the house and agreed before work. It turns on tank or tankless, the fuel, and access. A basement you reach by a steep outside stair takes more time than a utility room off the kitchen. Weekend visits carry no extra charge.',
+        a: 'One flat price, quoted at the house and agreed before work. It turns on tank or tankless, the fuel and the access, since a basement you reach by a steep outside stair takes more time than a utility room off the kitchen. Weekend visits carry no extra charge.',
       },
       {
         q: 'How often should I have a water heater serviced?',

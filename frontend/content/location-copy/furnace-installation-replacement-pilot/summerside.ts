@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Summerside was mostly built from the 1960s to the 1990s, with about a third of homes in apartment buildings; Census figures put 35% rented. Houses and townhomes there tend to have the furnace in a basement or utility room, vent already run, so the new one slots into the same spot. Apartments use closet units or a building system, and the owner decides on replacing them. Gas heats 59.1% of homes. Price first; a repair, if that’s all it takes.',
+    'Summerside was mostly built from the 1960s to the 1990s, with about a third of homes in apartment buildings; Census figures put 35% rented. Houses and townhomes there tend to have the furnace in a basement or utility room with the vent already run, so the new one slots into the same spot. Apartments use closet units or a building system, and the owner decides on replacing them. Gas heats 59.1% of homes. The price is on the table before any of that work, and a furnace that only needs a repair gets the repair.',
   emergencyParagraph:
-    'National Weather Service normals put January nights near 23F, too cold for an infant or elderly relative left without heat. Should you catch a whiff of gas, get out before touching any switch and ring the gas company. A carbon monoxide alarm means nobody stays inside. We usually swap in a stocked furnace the same day, weekends too.',
+    'National Weather Service normals put January nights near 23F, too cold for an infant or elderly relative left without heat. A whiff of gas changes the order of things, so get out before touching any switch and ring the gas company, and treat a carbon monoxide alarm the same way, with nobody staying inside. With a stocked furnace, we usually swap it in the same day, weekends too.',
   commonIntro:
     'In the 1970s and 1980s houses, townhomes and apartments around Summerside, these are the signs a furnace is finished:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Summerside',
-        body: 'Paying for a furnace in Summerside can be spread out: approval brings an immediate credit decision, and no penalty applies if you pay early. The flat price is agreed before work, so a furnace that quits in a cold snap gets replaced now rather than after months of saving. Owners of townhomes or a block of apartments can replace several furnaces this way at once.',
+        body: 'Paying for a furnace in Summerside can be spread out, with an immediate credit decision on approval and no penalty for paying early. The flat price is settled before work, so when a furnace quits in a cold snap it can be replaced now instead of after months of saving. Owners of townhomes or a block of apartments can put several furnaces through this way at once.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Summerside Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const summerside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will it cost to replace a furnace in Summerside?',
-        a: 'One flat rate, given before work. It follows the fuel, the size the home needs, the venting, the ductwork and the access, so a cramped townhouse closet is priced differently from an open basement. In a rental, the owner gets the quote and approves it. Financing is available.',
+        a: 'One flat rate, given before work. The fuel, the size the home needs, the venting, the ductwork and the access all feed into it, so a cramped townhouse closet is priced differently from an open basement. In a rental, the quote goes to the owner for approval, and financing is available.',
       },
       {
         q: 'When does an older furnace in Summerside need replacing?',
@@ -54,7 +54,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How fast can a furnace be replaced in Summerside?',
-        a: 'Most calls see the new furnace in that day, provided the model you need is in stock; most replacements are done in a day. When it has to be ordered, we tell you at the visit and walk through what can safely be done to keep the home livable until it arrives.',
+        a: 'Most calls see the new furnace in that day, as long as the model you need is in stock, and most replacements are finished within the day. If yours has to be ordered, you hear that at the visit, along with what can safely be done to keep the home livable until it arrives.',
       },
     ],
   },

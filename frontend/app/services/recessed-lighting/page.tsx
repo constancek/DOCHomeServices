@@ -114,21 +114,24 @@ export default function RecessedLightingPage() {
             Local Recessed Lighting Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Recessed lighting across {site.serviceArea} is mostly about what sits above the ceiling.
-            Each housing has to be rated for contact with any insulation above it, and a fire-rated
-            ceiling can’t be cut into without a plan. New lights usually mean a new circuit or a
-            load check, and a permit in most jurisdictions here. Cans set too far apart leave
-            shadows between them. A new trim or bulb is yours to do. For new holes, we mark the
-            layout and agree the price before cutting.
+            Recessed lighting across {site.serviceArea} is mostly about what sits above the
+            ceiling. Each housing has to be rated for contact with any insulation above it, and
+            a fire-rated ceiling can’t be cut into without a plan. Once the ceiling checks out,
+            the lights still need power, and new ones usually mean a new circuit or a load check,
+            along with a permit in most jurisdictions here. Where each can goes matters as much
+            as how it is wired, because cans set too far apart leave shadows between them. A new
+            trim or bulb is yours to do, but when a job calls for new holes, we mark that layout
+            on the ceiling and agree the price before cutting.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Recessed Lighting Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Recessed lighting is an easy way to brighten your home. The fixtures sit inside the ceiling,
-            which keeps the room looking clean and modern. They provide strong lighting without large or
-            hanging fixtures.
+            Recessed lighting is an easy way to brighten your home, because the fixtures sit
+            inside the ceiling instead of hanging from it. That keeps the room looking clean and
+            modern while still giving strong light, with no large or hanging fixtures in the
+            way.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             {site.name} provides recessed lighting installation for homeowners across {site.serviceArea}.
@@ -139,8 +142,10 @@ export default function RecessedLightingPage() {
             in kitchens, hallways, living rooms, and basements.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Many homeowners upgrade to recessed lighting when replacing older ceiling fixtures. The
-            lights spread evenly across the room and help eliminate shadows.
+            Many homeowners upgrade to recessed lighting when replacing older ceiling fixtures,
+            because one fixture in the middle of the ceiling leaves the corners and counters in
+            its own shadow. Several recessed lights spread evenly across the room instead, which
+            helps eliminate those shadows.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Whether you want to install recessed lights in a new room or replace outdated fixtures, our
@@ -153,7 +158,7 @@ export default function RecessedLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/recessed-signs.webp)' }}
             role="img"
             aria-label="Kitchen with recessed ceiling downlights"
@@ -194,8 +199,9 @@ export default function RecessedLightingPage() {
               Our Recessed Lighting Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Installing recessed lighting requires planning and careful electrical work. Proper spacing
-              helps distribute light evenly across the room. Our installation process includes:
+              Installing recessed lighting requires planning and careful electrical work, and much of
+              that planning goes into spacing, since lights set at the right distance apart distribute
+              light evenly across the room. Our installation process includes:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {process.map((p) => (
@@ -210,7 +216,7 @@ export default function RecessedLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a recessed lighting layout"
@@ -241,23 +247,26 @@ export default function RecessedLightingPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Cost to Install Recessed Lighting</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            The cost to install recessed lighting depends on several factors. The number of fixtures,
-            ceiling access, and electrical wiring all affect the final price.
+            The cost to install recessed lighting depends on several factors, and the main three are
+            the number of fixtures, how easy the ceiling is to get into and how much electrical wiring
+            has to be run to reach them, since each one changes the final price.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Installing recessed lights during a renovation is often easier because ceilings may already
-            be open. Adding fixtures to a finished ceiling may require additional electrical work. During
-            your consultation, our electricians evaluate the room and recommend the number of fixtures
-            needed for balanced lighting.
+            Ceiling access is where timing comes in. Installing recessed lights during a renovation is
+            often easier because ceilings may already be open, while adding fixtures to a finished
+            ceiling may require additional electrical work to fish wire between the joists. Either way,
+            during your consultation our electricians evaluate the room and recommend the number of
+            fixtures needed for balanced lighting, which is the figure the price is built on.
           </p>
 
           {/* Pro vs DIY */}
           <h2 className="mt-12 section-title text-brand-700">Why You Need Professional Installation and Not DIY</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Some homeowners attempt to install recessed lights on their own. However, recessed lighting
-            requires electrical wiring and changes to the ceiling. Professional electricians understand
-            how to install recessed lighting safely. They protect existing wiring and make sure each
-            fixture is secure. Working with expert electricians helps ensure:
+            Some homeowners attempt to install recessed lights on their own, but the job
+            involves electrical wiring as well as cutting into and changing the ceiling.
+            Professional electricians know how to handle both safely: they protect the existing
+            wiring above the ceiling and make sure each fixture is held securely in place.
+            Working with expert electricians helps ensure:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {proEnsures.map((p) => (
@@ -293,7 +302,9 @@ export default function RecessedLightingPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Recessed Lighting Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Recessed lights look simple from below, but the real work is in the ceiling: running new wiring and spacing the cans so the room lights evenly. Swapping a trim or a bulb is yours to do.
+            Recessed lights look simple from below, but the real work is in the ceiling: running
+            new wiring and spacing the cans so the room lights evenly. That part is ours, while
+            swapping a trim or a bulb afterward is yours to do.
           </p>
 
         </div>
@@ -327,8 +338,9 @@ export default function RecessedLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Recessed Lighting Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready for cleaner, brighter ceilings? {site.name} installs recessed lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If your ceilings need cleaner, brighter light, {site.name} installs recessed
+              lighting across {site.serviceArea}. Call now or request an estimate to get your
+              rooms on the schedule.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

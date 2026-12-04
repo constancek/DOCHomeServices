@@ -27,11 +27,11 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mount Repose',
-        body: 'Builders in the 1970s and 1980s planned around incandescent bulbs, and those spent most of their energy warming the room. LED does away with the filament. A semiconductor gives off light the moment current crosses it, which trims electricity use, keeps fixtures cool and means far fewer lamp changes, and the gain is largest in rooms burning all evening. Our electrician reviews each room and its use, suggests fixtures and spots, plans the connections, then installs recessed lights, strip lighting or new fixtures, checks brightness and confirms code. Should a light go out, try a spare bulb and look at the switch and breaker.',
+        body: 'Builders in the 1970s and 1980s planned around incandescent bulbs, and those spent most of their energy warming the room. LED does away with the filament: a semiconductor gives off light the moment current crosses it, which trims electricity use, keeps fixtures cool and means far fewer lamp changes, and the gain is largest in rooms burning all evening. To put that to work in a house of that age, our electrician reviews each room and its use, suggests fixtures and spots, and plans the connections. Then we install recessed lights, strip lighting or new fixtures, check brightness and confirm code. If one of the new lights goes out later, try a spare bulb and look at the switch and breaker before calling.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Repose',
-        body: 'Dimmers from 1978 were built for heavy incandescent draw, so LEDs hooked to them often whine or waver. Fitting a dimmer rated for LED puts that right in short order. Bigger upgrades mean wiring. Recessed cans in a family room ceiling need fresh runs, cabinet lights need a feed hidden behind the boxes, and aging fixtures or switches can be updated while we’re there. A room asking more than its circuit allows gets a separate one. Each connection meets present code, and nothing gets wired before you’ve approved the figure.',
+        body: 'Dimmers from 1978 were built for heavy incandescent draw, so LEDs hooked to them often whine or waver, and fitting a dimmer rated for LED puts that right in short order. Bigger upgrades mean wiring, since recessed cans in a family room ceiling need fresh runs, cabinet lights need a feed hidden behind the boxes, and aging fixtures or switches can be updated while we’re there. A room asking more than its circuit allows gets a separate one. Each connection meets present code, and nothing gets wired before you’ve approved the figure.',
       },
       {
         title: 'LED Color Temperature by Room in Mount Repose',
@@ -44,7 +44,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Mount Repose?',
-        a: 'LED fixtures are affordable now, so labour and wire drive the figure. Recessed housings, cabinet feeds, a fresh circuit and replacement dimmers raise it most. You receive a flat quote before work, based on the count of lights, how involved the house makes it and the style you settle on. Qualifying homeowners can finance.',
+        a: 'LED fixtures are affordable now, so labor and wire drive the figure, with recessed housings, cabinet feeds, a fresh circuit and replacement dimmers raising it most. You receive a flat quote before work, based on the count of lights, how involved the house makes it and the style you settle on, and qualifying homeowners can finance.',
       },
       {
         q: 'Why are my LED lights buzzing or flickering in Mount Repose?',

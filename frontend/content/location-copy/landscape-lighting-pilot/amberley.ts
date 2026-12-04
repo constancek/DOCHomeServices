@@ -27,7 +27,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Amberley',
-        body: 'Grown-in lots around the village lean on uplights and narrow spotlights, since the trees are the largest things on the property. Well lights hide in the foundation plantings, low path lights trace the driveway edge and front walk, and a wall-mounted wash or small flood can graze brick or stone on the house. Everything we set is LED, which pulls so little current that a long run back to the rear trees stays even. Timers and photocells run the schedule, separate zones split trees from paths, and dimming lets you soften the canopy. If everything goes dark at once, look at the timer, the GFCI and the breaker.',
+        body: 'Grown-in lots around the village lean on uplights and narrow spotlights, since the trees are the largest things on the property. Well lights hide in the foundation plantings, low path lights trace the driveway edge and front walk, and a wall-mounted wash or small flood can graze brick or stone on the house. Everything we set is LED, which pulls so little current that a long run back to the rear trees stays even. Timers and photocells run the schedule, separate zones split trees from paths, and dimming lets you soften the canopy. Because the whole system runs through those controls, if everything goes dark at once, look at the timer, the GFCI and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Amberley',
@@ -48,7 +48,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'Is it smart to swap old halogen landscape lights for LED in Amberley?',
-        a: 'Usually. Halogen pulls enough current that voltage sags along the cable, which explains the amber, dim lamps at the end of an old run. LED needs so little that the sag disappears, and nobody is digging through mulch for dead bulbs anymore.',
+        a: 'Usually, yes. Halogen pulls enough current that voltage sags along the cable, which explains the amber, dim lamps at the end of an old run. LED needs so little current that the sag disappears and the last lamp on the run burns as bright as the first, and because LED lamps last far longer, nobody is digging through mulch for dead bulbs anymore.',
       },
       {
         q: 'What lets landscape lighting outlast winter in Amberley?',

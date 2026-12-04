@@ -28,7 +28,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Day Heights',
-        body: 'Half the houses here went up between 1960 and 1979, before code pushed ground-fault protection into as many rooms as it reaches today, which covers the kitchen counter, every bathroom, the garage, the basement and outdoor receptacles. Inside, a GFCI keeps score of the current sent out and the current that returns. A shortfall means some has slipped onto another path, quite possibly a person, so it opens the circuit in a hurry. Damp is the usual culprit, though the device never senses moisture itself. In Day Heights, USB receptacles fit a kitchen desk or a bedroom where tablets charge overnight.',
+        body: 'Half the houses here went up between 1960 and 1979, before code pushed ground-fault protection into as many rooms as it reaches today, which covers the kitchen counter, every bathroom, the garage, the basement and outdoor receptacles. Inside, a GFCI keeps score of the current sent out and the current that returns. A shortfall means some has slipped onto another path, quite possibly a person, so it opens the circuit in a hurry. Damp is the usual culprit, though the device never senses moisture itself. While we’re updating receptacles in a house in Day Heights, USB versions can go in too, at a kitchen desk or in a bedroom where tablets charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Day Heights',

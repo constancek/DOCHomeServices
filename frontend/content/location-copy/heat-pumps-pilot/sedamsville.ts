@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Most Sedamsville homes heat with gas, so a heat pump here is usually a later addition working beside a furnace in a small 19th or early 20th century cottage. Census figures show 29.6% of homes heating with electricity, a number that also covers baseboard and electric furnaces. With 72.8% of the housing built before 1940, ducts were fitted after the fact, and an older electrical panel can limit what a new outdoor unit is able to draw. We find the failed part and give you a price first.',
   emergencyParagraph:
-    'Around 100 nights a year sit at or below freezing at the Cincinnati airport, according to NOAA normals. That’s risky for babies, older relatives and anyone ill in a Sedamsville cottage or apartment when the heat pump stops. We repair heat pumps and dual fuel systems along River Road and up the hillside, same day on most calls, weekends included.',
+    'Around 100 nights a year sit at or below freezing at the Cincinnati airport, according to NOAA normals. When the heat pump stops on one of those nights, a cottage or apartment in Sedamsville turns risky for babies, older relatives and anyone ill. We repair heat pumps and dual fuel systems along River Road and up the hillside, same day on most calls, weekends included.',
   commonIntro:
     'Sedamsville calls come from worker cottages, two-family houses and small apartment buildings, many of them rented. These four come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'First, rule out the simple causes. The thermostat must be set to heat. Replace a dirty filter. Find the outdoor unit’s breaker and the one for the furnace or air handler, and reset a tripped one once. Clear snow or leaves from around the outdoor unit. Steam, light frost and a fan that stops for a few minutes during defrost are expected. If heat returns, you don’t need us. Call when ice won’t clear, the unit stays in cooling, the outdoor fan grinds, or a breaker keeps tripping. Renters should tell the landlord before anything else. We test, explain, get the price approved, repair and test again.',
+        body: 'Before calling, rule out the simple causes. Make sure the thermostat is set to heat and replace a dirty filter. Find the breaker for the outdoor unit and the one for the furnace or air handler, and reset a tripped one once. Clear snow or leaves from around the outdoor unit as well. Steam, light frost and a fan that stops for a few minutes during defrost are expected, so those alone aren’t a fault. If heat returns, you don’t need us. Call when ice won’t clear, the unit stays in cooling, the outdoor fan grinds, or a breaker keeps tripping, and renters should tell the landlord before anything else. On the visit, we test, explain what we found, get the price approved, repair and test again.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Sedamsville?',
-        body: 'Decide by the heat pump, not by the cottage it serves. Most Sedamsville homes are far older than any heat pump, so the date on the outdoor unit’s label is what counts. A failed capacitor, fan motor or defrost board is a repair on a sound unit. An older heat pump with a dead compressor or a leak that returns is where we compare repair and replacement prices. Replacement needs a city mechanical permit, which we pull, and sometimes panel work too. A weak heat pump shows up as the furnace running more and a bigger Duke Energy gas bill.',
+        body: 'Decide by the heat pump, not by the cottage it serves. Most homes in Sedamsville are far older than any heat pump, so the date on the outdoor unit’s label is what counts. A failed capacitor, fan motor or defrost board is a repair on a sound unit. An older heat pump with a dead compressor or a leak that returns is where we compare repair and replacement prices. One sign that yours is slipping is the furnace running more and a bigger Duke Energy gas bill. Replacement needs a city mechanical permit, which we pull, and sometimes panel work too.',
       },
     ],
     whyTitle: 'Why Sedamsville Homeowners and Landlords Call Us',
     whyParagraph:
-      'Sedamsville is mostly rented, older housing, so we work with owners and tenants on heat pumps squeezed into houses built long before central heat and air. Licensed, background-checked technicians and a price approved before work.',
+      'Sedamsville is mostly rented, older housing, so we work with owners and tenants on heat pumps squeezed into houses built long before central heat and air. The technicians doing that work are licensed and background-checked, and the price is approved before work starts.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Sedamsville?',

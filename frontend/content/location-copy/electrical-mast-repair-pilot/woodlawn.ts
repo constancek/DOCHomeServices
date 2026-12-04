@@ -4,7 +4,7 @@ export const woodlawn: LocationServiceCopy = {
   localParagraph:
     'Woodlawn is newer than its 1876 platting suggests. Census figures put the median home at 1987, about half of all units sit in buildings of five or more, and two households in three rent. So the person booking a mast job here is usually a landlord or property manager, often for a building where one entrance feeds several meters. Our electricians go through the entrance from top to bottom and set the price with the owner before the first bolt turns.',
   emergencyParagraph:
-    'Sparks at the weatherhead, a mast hauled off the building by a branch or a unit with half its circuits dead needs attention today. Nobody should go near a wire lying on the ground; call the utility from a safe distance, since it may be live. We take the owner’s side same day on most calls, weekends included.',
+    'Sparks at the weatherhead, a mast hauled off the building by a branch or a unit with half its circuits dead all need attention today. Nobody should go near a wire lying on the ground, since it may be live, so call the utility from a safe distance. We take the owner’s side of the service the same day on most calls, weekends included.',
   commonIntro:
     'Landlords, managers and homeowners in Woodlawn usually see one of these first.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Woodlawn',
-        body: 'In Woodlawn, Duke Energy Ohio is answerable for its wire up to the building attachment, and for the meters. Down from there, mast, weatherhead, riser, entrance cable and meter boxes all fall to the property owner. Power gets cut, our crew finishes inside a single day most times, an inspector passes it, and power comes back on. Owners who book with us have the permit filed and inspection requested that same day.',
+        body: 'In Woodlawn, Duke Energy Ohio is answerable for its wire up to the building attachment, and for the meters. From there down, the mast, weatherhead, riser, entrance cable and meter boxes all fall to the property owner, and that is the part we repair. Power gets cut first, our crew finishes inside a single day most times, an inspector passes the work, and then power comes back on. Owners who book with us have the permit filed and the inspection requested that same day, so the inspector’s visit isn’t waiting on paperwork.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const woodlawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does service mast repair cost for owners in Woodlawn?',
-        a: 'Owners see one flat number after our walk-through of the entrance. A reseal or new strap is a far smaller bill than a full mast, and how much conductor and flashing we renew, plus the permit, also counts. Meter banks mean more to check. We start once the owner agrees, and qualifying homeowners may finance.',
+        a: 'Owners see one flat number after our walk-through of the entrance. A reseal or new strap is a far smaller bill than a full mast, and how much conductor and flashing we renew, plus the permit, also counts, as does a meter bank, which means more to check. We start once the owner agrees, and qualifying homeowners may finance.',
       },
       {
         q: 'How long are tenants in Woodlawn without power during the work?',

@@ -40,7 +40,7 @@ export const newRichmond: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We plan each install around the house in front of us, from a new bonus room to a river house with plaster walls. Each technician is licensed, insured and has cleared a background check and drug screen.',
+      'We plan each install around the house in front of us, from a new bonus room to a river house with plaster walls, and the technician doing that work is licensed, insured and has cleared a background check and drug screen.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost to install in New Richmond?',
@@ -52,7 +52,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Can a mini-split heat my house in New Richmond in winter?',
-        a: 'Yes. Ductless units are heat pumps, so the heads run in reverse once the weather turns cold. Census numbers show electricity already heats over half the homes in the village. There, the heads can carry much of the winter while the current system stays in place for the bitterest nights.',
+        a: 'Yes. Ductless units are heat pumps, so the heads run in reverse once the weather turns cold. Census numbers show electricity already heats over half the homes in the village, and in those houses the heads can carry much of the winter while the current system stays in place for the bitterest nights.',
       },
     ],
   },

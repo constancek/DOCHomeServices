@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'By Census figures, the median house in Union was built in 2007, and four in five went up after 2000, most of them owner-occupied. Walls wired that recently seldom hide old ungrounded outlets, so the work here is adding, not rescuing. A finished basement ends up with a sectional, a TV and a treadmill sharing one duplex outlet. We look at what else rides that circuit and how full the breaker box is, mention it if a GFCI reset was the cure, and you okay a fixed number first.',
   emergencyParagraph:
-    'In Union, some calls jump the queue. A plate too hot to hold, black marks at the slots, a fused charger, or a tingle from a lamp switch all count. Flip that breaker off if the floor by the panel is dry. Smoke means everybody outside and 911 from the driveway. Most get a same-day visit, weekends included.',
+    'In Union, some calls jump the queue: a plate too hot to hold, black marks at the slots, a fused charger, or a tingle from a lamp switch. If the floor by the panel is dry, flip that breaker off while you wait. Smoke is a different level of danger, so get everybody outside and call 911 from the driveway. Most of these get a same-day visit, weekends included.',
   commonIntro: 'Owners of newer houses ring us about one of these four in Union.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Union',
-        body: 'Inside a GFCI is a small sensor that weighs the current on the hot side against the current on the neutral. Those should match. When they don’t, the shortfall has found another way to ground, and a person standing on a wet floor is one such way, so the device opens the circuit fast. It never detects water itself. Code calls for that protection at kitchen counters, in bathrooms, garages and basements, and outside. In houses built after 2000 in Union, the gaps we find are a basement finished later, a deck outlet a previous owner added, and the garage. USB outlets earn their place on kitchen islands and nightstands.',
+        body: 'Inside a GFCI is a small sensor that weighs the current on the hot side against the current on the neutral, and those two should match. When they don’t, the shortfall has found another way to ground, and a person standing on a wet floor is one such way, so the device opens the circuit fast. It never detects water itself. Code calls for that protection at kitchen counters, in bathrooms, garages and basements, and outside. In houses built after 2000 in Union, the gaps we find are a basement finished later, a deck outlet a previous owner added, and the garage. While outlets are being updated, USB outlets earn their place on kitchen islands and nightstands.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Union',
@@ -36,7 +36,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Union',
-        body: 'Even a house from the 2000s gets its panel and circuit tested before we add anything. A hot tub or a workshop can fill a breaker box. If there’s no room, or the circuit already carries more than it should, we put that on the quote beside the outlets, as a new circuit or an Electrical Panel Replacement, and you decide. We wire to code, and if the job needs a permit, we file it and book the inspector.',
+        body: 'Even a house from the 2000s gets its panel and circuit tested before we add anything, since a hot tub or a workshop can fill a breaker box. If there’s no room, or the circuit already carries more than it should, we put that on the quote beside the outlets, as a new circuit or an Electrical Panel Replacement, and you decide which way to go. We wire to code, and if the job needs a permit, we file it and book the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Switches and Outlets',

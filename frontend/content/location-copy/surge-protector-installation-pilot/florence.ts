@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Census figures show just over half of households in Florence rent, and about four in ten homes sit in buildings with two or more units. Houses date to a median of 1972, and nearly half the homes heat with electricity. Tenants are often best served by a good power strip. Owners of 1960s and 1970s houses may have a crowded breaker box, which decides where a surge unit fits. We open it before quoting, say when a strip is enough, and fix the price first.',
+    'Census figures show just over half of households in Florence rent, and about four in ten homes sit in buildings with two or more units. Houses date to a median of 1972, and nearly half the homes heat with electricity. For tenants, a good power strip is often the best answer. Owners of 1960s and 1970s houses may have a crowded breaker box, and how full it is decides where a surge unit fits. We open it before quoting, say when a strip is enough, and fix the price first.',
   commonIntro:
     'Across the apartments, condos and houses in Florence, these are the warnings that a home could use surge protection.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Florence',
-        body: 'Owners in Florence get the most from a panel unit when the house runs on electric heat. A heat pump, an electric furnace and a kitchen of touch-control appliances all take a beating from the routine surges that come off the grid or from big motors starting and stopping, with lightning adding the odd big one. A unit at the breaker box catches the overvoltage where power first divides and drains it to ground. The heating system is spared, the electronics keep going longer, and the risk of a spike starting a fire drops. Storm season stops being a worry.',
+        body: 'Owners in Florence get the most from a panel unit when the house runs on electric heat. A heat pump, an electric furnace and a kitchen of touch-control appliances all take a beating from the routine surges that come off the grid or from big motors starting and stopping, with lightning adding the odd big one. A unit at the breaker box catches the overvoltage where power first divides and drains it to ground before it reaches any of them. The heating system is spared, the electronics keep going longer, and the risk of a spike starting a fire drops, which takes most of the worry out of storm season.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Florence',
-        body: 'Since many people in Florence rent, the honest answer for a lot of callers is a couple of quality power strips and no electrician. A lease usually rules out panel work anyway. A house with a heat pump or central air, a furnace, touch-control appliances and a stack of connected gadgets is where the panel unit pays off, and the strips stay behind the TV and computer as a backstop. Breakers that drop often or lights that blink may come from a loose connection or a tired panel, so we test for those first. A strip that already took one heavy jolt may protect nothing now.',
+        body: 'Since many people in Florence rent, the honest answer for a lot of callers is a couple of quality power strips and no electrician, and a lease usually rules out panel work anyway. Check the strips you already own, because one that took a heavy jolt may protect nothing now. A house with a heat pump or central air, a furnace, touch-control appliances and a stack of connected gadgets is where the panel unit pays off, and the strips stay behind the TV and computer as a backstop. If breakers drop often or lights blink, that may come from a loose connection or a tired panel, so we test for those first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Florence',

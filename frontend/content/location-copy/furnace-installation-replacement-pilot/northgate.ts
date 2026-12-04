@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'In Northgate, more homes heat with electricity than with gas: 50.3% against 45.2%, by Census figures, and the electric share takes in heat pumps and baseboard as well as electric furnaces. Most houses were built in the 1960s and 1970s, so the furnace or air handler sits in a basement or utility room and the swap is usually direct. An electric furnace needs no flue at all. Before anything is unhooked, you have the price, and if one part is the fix, that’s what we quote.',
   emergencyParagraph:
-    'January lows near 23F in Northgate are hard on babies and older relatives. If you notice a gas odor, skip the switches and ring the gas company from outside. When the carbon monoxide alarm sounds, everyone leaves. We never restart a cracked heat exchanger. If your size is in, most calls end with a new furnace that day, weekends too.',
+    'January lows near 23F in Northgate are hard on babies and older relatives, so a dead furnace is urgent. If you notice a gas odor, skip the switches and ring the gas company from outside, and when the carbon monoxide alarm sounds, everyone leaves. We never restart a cracked heat exchanger, and if your size is in, most calls end with a new furnace that day, weekends too.',
   commonIntro:
     'In Northgate, most houses were built between 1960 and 1979, and these are the signs that usually mean replacing the furnace:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Northgate, and When a Repair Will Do',
-        body: 'Newer furnace, one part gone, a pressure switch or a control board: that’s a repair, and the quote will say repair. A new furnace earns its price once the heat exchanger cracks, since carbon monoxide can escape and the furnace can’t be run again; after breakdown upon breakdown; once parts stop being made; or when a back bedroom stays cold however often it’s been fixed. In the electric houses that make up half of Northgate, a burned-out heating element is often a repair too. Some owners here replace in autumn rather than gamble on January. Both prices go in front of you.',
+        body: 'On a newer furnace where one part has gone, such as a pressure switch or a control board, the fix is a repair, and the quote will say repair. A new furnace earns its price in a few situations: once the heat exchanger cracks, since carbon monoxide can escape and the furnace can’t be run again; after breakdown upon breakdown; once parts stop being made; or when a back bedroom stays cold however often it’s been fixed. In the electric houses that make up half of Northgate, a burned-out heating element is often a repair too rather than a reason to replace. Some owners here replace in autumn rather than gamble on January, and whichever way you lean, both prices go in front of you.',
       },
       {
         title: 'Choosing the Right New Furnace in Northgate',
-        body: 'Electric or gas, the new furnace is sized from the heat the house loses on a Cincinnati winter night, not from what the old plate claims. Go too big and it cycles in short bursts while rooms drift warm and cool. A house with gas keeps gas. A house without a line stays electric, as a new electric furnace or a heat pump, and that’s about half the jobs in Northgate. A heat pump with a gas furnace behind it gets one sentence where gas exists. We check wiring or gas pipe, venting and ducts, pull the permit where one is needed, and cart off the old unit.',
+        body: 'Electric or gas, the new furnace is sized from the heat the house loses on a Cincinnati winter night, not from what the old plate claims, because a unit that’s too big cycles in short bursts while rooms drift warm and cool. Fuel follows the house. A house with gas keeps gas, and a house without a line stays electric, as a new electric furnace or a heat pump, which is about half the jobs in Northgate. Where gas exists, a heat pump with a gas furnace behind it gets a mention too. Either way, we check wiring or gas pipe, venting and ducts, pull the permit where one is needed, and cart off the old unit.',
       },
       {
         title: 'Financing a New Furnace in Northgate',
@@ -54,7 +54,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Can you get a new furnace in on the same day in Northgate?',
-        a: 'If our warehouse has the furnace your house needs, most calls end with it installed that day; the work itself seldom runs longer than a day. If it doesn’t, we tell you on the visit, leave an unsafe furnace off, and give you the first open date.',
+        a: 'If our warehouse has the furnace your house needs, most calls end with it installed that day, since the work itself seldom runs longer than a day. If it doesn’t, we tell you on the visit, leave an unsafe furnace off, and give you the first open date.',
       },
     ],
   },

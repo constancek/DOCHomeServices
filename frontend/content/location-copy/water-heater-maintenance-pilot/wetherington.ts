@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Wetherington was built from the early 1990s on, around its club’s course, and Census figures put 41.1% of homes at 2000 or later. No pre-war cellars to contend with: a typical visit is a drain, a sediment rinse, an anode inspection and a relief valve check on a basement or garage heater. Gas service is common here, so burners and venting get a look too. If the tank came with the house and nobody has emptied it, that’s the visit to book. The quote comes first.',
+    'Wetherington was built from the early 1990s on, around its club’s course, and Census figures put 41.1% of homes at 2000 or later. With no pre-war cellars to contend with, a typical visit is a drain, a sediment rinse, an anode inspection and a relief valve check on a basement or garage heater. Gas service is common here, so burners and venting get a look too. If the tank came with the house and nobody has emptied it since, that’s the visit to book, and the quote comes first.',
   commonIntro:
     'Even in the newer houses of Wetherington, a working heater gives a few signs it’s due:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Wetherington',
-        body: 'Gas service is common in Wetherington, so many visits cover burners, pilots and flues; electric heaters get their elements and thermostats tested instead. Storage tanks get rinsed and their anodes inspected. Tankless units are descaled by circulating a cleaning solution through the heat exchanger, and the inlet filter is cleared. Should you replace a tank down the road, tankless is a fair option to weigh.',
+        body: 'Gas service is common in Wetherington, so many visits cover burners, pilots and flues, while electric heaters get their elements and thermostats tested instead. Whichever fuel you have, storage tanks get rinsed and their anodes inspected. Tankless units skip the rinse; we descale them by circulating a cleaning solution through the heat exchanger, and the inlet filter is cleared. Should you replace a tank down the road, tankless is a fair option to weigh.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'Can we rinse the tank ourselves between visits?',
-        a: 'Yes, if you’re handy: releasing some water from the drain valve is fine. What we’d keep for a technician is a drain valve that may not reseal, the gas burner and flue, and the relief valve test, since an old valve can stick and drip afterwards.',
+        a: 'Yes, if you’re handy: releasing some water from the drain valve is fine. What we’d leave for a technician is a drain valve that may not reseal, the gas burner and flue, and the relief valve test, since an old valve can stick and drip afterward.',
       },
     ],
   },

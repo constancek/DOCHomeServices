@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Most CUF inspections are booked by landlords, since Census figures show about 85% of homes here are rented. The housing splits two ways. Older houses in Fairview and western Clifton Heights, most from before 1940, can still have cloth or knob-and-tube wiring and ungrounded outlets. Larger buildings from the 1970s tend to have small unit panels feeding electric heat. We inspect one unit or a whole building, write up what we find, and price the fixes before work starts.',
+    'Most inspections in CUF are booked by landlords, since Census figures show about 85% of homes here are rented. The housing splits two ways. Older houses in Fairview and western Clifton Heights, most from before 1940, can still have cloth or knob-and-tube wiring and ungrounded outlets, while larger buildings from the 1970s tend to have small unit panels feeding electric heat. We inspect one unit or a whole building, write up what we find, and price the fixes before work starts.',
   commonIntro:
     'Between CUF’s old houses split into flats and its larger apartment buildings, these are the faults we find most:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Tenants and owners can often sort the small stuff. A bathroom or kitchen outlet that dies may sit downstream of a tripped GFCI, sometimes in another room, so press reset on each one you can find. A single breaker that trips once and resets is normal. A lamp that won’t light may be plugged into a switched outlet. Bring us in for fuses, two-prong outlets across a unit, extension cords serving as permanent wiring, flicker on more than one circuit, or before you buy or sell a CUF rental property.',
+        body: 'Tenants and owners can often sort the small stuff. A bathroom or kitchen outlet that dies may sit downstream of a tripped GFCI, sometimes in another room, so press reset on each one you can find. A single breaker that trips once and resets is normal, and a lamp that won’t light may simply be plugged into a switched outlet. Bring us in for fuses, two-prong outlets across a unit, extension cords serving as permanent wiring, or flicker on more than one circuit. An inspection also makes sense before you buy or sell a CUF rental property.',
       },
       {
         title: 'Inspection, Repair or Rewire in CUF?',
@@ -36,11 +36,11 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why CUF Landlords and Residents Call Us',
     whyParagraph:
-      'In CUF the person calling is usually a landlord with several units and tight turnover dates. We work to that schedule, report unit by unit, and quote a flat price first. Licensed and insured technicians.',
+      'In CUF the person calling is usually a landlord with several units and tight turnover dates. We work to that schedule, report unit by unit and quote a flat price first, and the inspections are carried out by licensed and insured technicians.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost for a CUF rental?',
-        a: 'A flat price, given before the visit. Unit count, floor space and the reason all feed into it: one studio at turnover is quick, while a house cut into five flats before a sale takes much longer. No overtime fees on top.',
+        a: 'You pay a flat price, given before the visit. Unit count, floor space and the reason all feed into it, since one studio at turnover is quick while a house cut into five flats before a sale takes much longer, and no overtime fees go on top.',
       },
       {
         q: 'What does your CUF inspection include?',

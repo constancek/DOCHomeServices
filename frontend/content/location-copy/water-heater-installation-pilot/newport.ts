@@ -4,7 +4,7 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Over half of homes in Newport are rented, 52.3% by Census figures, so a water heater replacement is often a landlord’s project. Apartments put heaters in tight closets, usually one per unit, where a leak can reach the floor below. In the houses, 46.5% of which went up in 1939 or earlier, the tank lives in a basement with old venting, old valves and a narrow stair. Sometimes a thermocouple or element is all it needs, and we’ll tell you. Every job is priced flat before work.',
   emergencyParagraph:
-    'A tank spilling onto the floor, or through it to the unit below, can’t wait: shut the cold valve up top, then the gas or breaker. Gas smell: outside, no switches, pilot alone, gas company called from the street. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill come first; most swaps happen same day, weekends too.',
+    'A tank spilling onto the floor, or through it to the unit below, can’t wait, so shut the cold valve up top and then the gas or breaker. Should you smell gas, head outside without touching a switch or the pilot, then ring the gas company from the street. When a carbon monoxide alarm sounds, the whole household goes out. We put babies, older relatives and anyone ill first, and most swaps are done the same day, weekends too.',
   commonIntro:
     'Newport jobs split between apartment closets and basements in pre-1940 houses. These signs usually mean the tank is finished:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Newport',
-        body: 'We size by people, bathrooms and the morning rush, not by the last tank. Apartments stay electric or gas as they are; we match what’s already piped or wired in. Before quoting we check the flue, the gas line and whether the closet door still shuts with a new tank inside. Building permits go through the city’s Building Department, and a state inspector covers plumbing; we pull what the job needs. The old tank leaves with us. Tankless suits a few spaces, and we won’t push it.',
+        body: 'We size by people, bathrooms and the morning rush, not by whatever tank was there before. Apartments keep the fuel they have, electric or gas, matched to what’s already piped or wired in. Before quoting we check the flue and the gas line, and we make sure the closet door will still shut with a new tank inside. Building permits go through the city’s Building Department while a state inspector covers the plumbing, and we pull whatever the job calls for. The old tank rides away with us. A few spaces suit tankless, and we won’t push it on the others.',
       },
       {
         title: 'Financing a New Water Heater in Newport',
-        body: 'Owners can finance a new water heater in Newport. Approval brings an instant credit decision, and early payoff is never penalized. The flat-rate price is approved before work, so a tenant without hot water isn’t waiting on the owner’s budget meeting. Landlords replacing tanks in several units can finance the batch together and schedule the swaps around the people living there.',
+        body: 'Owners can finance a new water heater in Newport. Approval comes with an instant credit decision, and paying early never costs a penalty. The flat-rate price gets approved before work, which means a tenant with cold taps isn’t stuck waiting on the owner’s budget meeting. A landlord replacing tanks in several units can finance the whole batch together and time the swaps around the people living there.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Newport Choose Us for Water Heater Installation',
     whyParagraph:
-      'We swap closet tanks in apartment buildings and basement heaters in houses from before 1940 across Newport. Background-checked, drug-tested technicians, upfront flat-rate pricing and no overtime fees on a weekend replacement.',
+      'Across Newport, we swap closet tanks in apartment buildings and basement heaters in houses from before 1940. The technicians are background-checked and drug-tested, the flat-rate price comes upfront, and replacing a tank on a weekend adds no overtime fee.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Newport?',

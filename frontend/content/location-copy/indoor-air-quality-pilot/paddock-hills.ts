@@ -27,15 +27,15 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Paddock Hills',
-        body: 'Testing comes ahead of any suggestion. The technician measures fine particles in the air, takes humidity readings, and inspects basement walls and window frames for damp. We open up the filter cabinet and look along the ducts to the furnace, heat pump or air handler. In the period houses, that usually turns up a gas furnace with leaky duct joints. In the apartments, it’s more often electric heat and an air handler tucked in a closet. Recommendations follow the readings. Every price comes before the work, and nothing is installed until you agree.',
+        body: 'Testing comes ahead of any suggestion. The technician measures fine particles in the air, takes humidity readings, and inspects basement walls and window frames for damp. Then we open up the filter cabinet and look along the ducts to the furnace, heat pump or air handler, since the system that moves the air shapes what we find. In the period houses, that usually turns up a gas furnace with leaky duct joints, while in the apartments it’s more often electric heat and an air handler tucked in a closet. Our recommendations follow those readings, every price comes before the work, and nothing is installed until you agree.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth adding for an asthmatic child, an allergy sufferer, a basement that smells of mildew, winter air that crackles with static, an apartment that feels stuffy by nightfall, or pets whose hair coats the registers. Hold off when the trouble is a filter caked with dust, and try a clean one first. A portable unit may be all one stuffy room needs. If water is getting in and feeding mold, stop the leak before anything else. A gas smell or carbon monoxide alarm is an emergency, not a booking. Keep registers and returns clear of rugs and run the bath fan.',
+        body: 'Equipment is worth adding for an asthmatic child, an allergy sufferer, a basement that smells of mildew, winter air that crackles with static, an apartment that feels stuffy by nightfall, or pets whose hair coats the registers. Hold off when the trouble is a filter caked with dust, and try a clean one first; a portable unit may also be all one stuffy room needs. If water is getting in and feeding mold, stop the leak before anything else. A gas smell or carbon monoxide alarm is an emergency, not a booking. Day to day, keep registers and returns clear of rugs and run the bath fan.',
       },
       {
         title: 'Humidity and Filtration for Homes in Paddock Hills',
-        body: 'Summers here are heavy with Ohio Valley humidity, and heated winters leave the air thin and dry. A dehumidifier on the system keeps a period basement from smelling of mildew. A humidifier at the furnace or air handler eases winter dryness. A media filter or whole-home purifier in the ductwork pulls germs and pet dander out of the air in every room the system serves.',
+        body: 'Summers here are heavy with Ohio Valley humidity, and heated winters leave the air thin and dry, so the house needs help in both directions. In the warm months, a dehumidifier on the system keeps a period basement from smelling of mildew. Once the heat is running, a humidifier at the furnace or air handler eases winter dryness. Year round, a media filter or whole-home purifier in the ductwork pulls germs and pet dander out of the air in every room the system serves.',
       },
     ],
     whyTitle: 'Why Landlords and House Owners in Paddock Hills Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How often should our air filter be swapped?',
-        a: 'Swap it once it’s visibly dirty. A full household, a shedding pet and weeks of steady heating or cooling all clog it sooner. Slide it out and look, because a gray, matted filter is spent, and the dust may ease without any visit from us.',
+        a: 'Swap it once it’s visibly dirty, which may come sooner than the package says, since a full household, a shedding pet and weeks of steady heating or cooling all clog it faster. Slide it out and look, because a gray, matted filter is spent, and the dust may ease without any visit from us.',
       },
     ],
   },

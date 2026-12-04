@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'For most houses in Dillonvale, landscape lighting is a modest low-voltage layout that lights the front lawn, the foundation plantings and a shade tree planted when the street was new. The area started as a 1940s subdivision, and Census figures put the median home at 1956, and nearly all of them are single houses. Yards tend to follow one pattern, with a drive on one side, a walk to the stoop and grown-in trees out back. We walk yours, mark each fixture spot and price it flat before work begins.',
+    'For most houses in Dillonvale, landscape lighting is a modest low-voltage layout that lights the front lawn, the foundation plantings and a shade tree planted when the street was new. The area started as a 1940s subdivision, Census figures put the median home at 1956, and nearly all of the homes are single houses, so yards tend to follow one pattern, with a drive on one side, a walk to the stoop and grown-in trees out back. A shared pattern still leaves every yard with its own trees and slopes, so we walk yours, mark each fixture spot and price it flat before work begins.',
   commonIntro:
     'Dillonvale is a 1940s and 1950s subdivision next to Deer Park, and its lawns and old shade trees shape most of our landscape lighting work there. Owners usually mention one of these:',
   localFaqs: [

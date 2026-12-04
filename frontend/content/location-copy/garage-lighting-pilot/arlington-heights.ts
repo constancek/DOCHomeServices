@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Interstate lanes wrap around Arlington Heights, and inside them sit mostly prewar houses with a Census median of 1938. A garage here is often a detached one at the back of the lot, lit by one bulb on a line someone ran from the house long ago, with nothing lighting the path between. More than half the homes are rented. We start with what the garage is used for and what feeds it, and agree a price before work.',
+    'Interstate lanes wrap around Arlington Heights, and inside them sit mostly prewar houses with a Census median of 1938. A garage here is often a detached one at the back of the lot, lit by one bulb on a line someone ran from the house long ago, with nothing lighting the path between. More than half the homes are rented, which often puts the decision with the owner. Whoever books, we start with what the garage is used for and what feeds it, and agree a price before work.',
   commonIntro:
     'Owners and landlords on streets like Elliott Avenue in Arlington Heights usually call after one of these.',
   localFaqs: [
     {
       q: 'Can new lights run off the old line to a detached garage in Arlington Heights?',
-      a: 'Sometimes. We trace that cable from the house, look at its condition and the breaker it lands on, and only then add fixtures. Lines strung out to prewar garages were often meant for a single bulb, so if yours can’t take the load we quote a new feed first.',
+      a: 'Sometimes. Lines strung out to prewar garages were often meant for a single bulb, so we trace that cable from the house, look at its condition and the breaker it lands on, and only then add fixtures. If yours can’t take the load, we quote a new feed first.',
     },
     {
       q: 'Who handles garage lighting at a rented house in Arlington Heights?',
@@ -27,7 +27,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Arlington Heights',
-        body: 'Out behind the house, the garage in Arlington Heights is as cold as the yard, and by NOAA normals CVG drops to freezing or below on about 100 nights each year. So every LED we mount in one carries a cold rating. Shop-style and utility LEDs deliver more light than the old incandescent for less electricity, stay cool and seldom need replacing. Aim for a color near 4000K, crisp without a blue edge. If the light goes out, a fresh bulb, the wall switch, the breaker and any tripped GFCI are the first things to try. Our plan covers your uses, the feed, placement, mounting and a code test.',
+        body: 'Out behind the house, the garage in Arlington Heights is as cold as the yard, and by NOAA normals CVG drops to freezing or below on about 100 nights each year. So every LED we mount in one carries a cold rating. Shop-style and utility LEDs deliver more light than the old incandescent for less electricity, stay cool and seldom need replacing. Aim for a color near 4000K, crisp without a blue edge. If the light goes out, a fresh bulb, the wall switch, the breaker and any tripped GFCI are the first things to try. When we take on the job, our plan covers your uses, the feed, placement, mounting and a code test.',
       },
       {
         title: 'Garage Lighting Layouts in Arlington Heights',
@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Arlington Heights',
-        body: 'Put a weatherproof lamp above the garage door and a motion sensor covering the path to the kitchen steps, and that short walk stops being guesswork after sunset. A prewar garage typically borrows one tired circuit from the house, and added fixtures can tip it into overload. Then a new circuit goes in, quoted before work, and tool outlets can join that visit to save a second permit. We pull the permit where one is needed.',
+        body: 'Put a weatherproof lamp above the garage door and a motion sensor covering the path to the kitchen steps, and that short walk stops being guesswork after sunset. The catch in Arlington Heights is the wiring behind it: a prewar garage typically borrows one tired circuit from the house, and added fixtures can tip it into overload. When that happens, a new circuit goes in, quoted before work, and tool outlets can join the same visit so you avoid a second permit. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Garage Lighting',

@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Loveland’s housing peaked in the 1980s and 1990s, which Census figures put at 39.0% of homes, so the tank we’re replacing is often the one the builder set on the basement slab or in the garage. Those jobs have elbow room. Apartments are the other big group: 26.7% of homes are in buildings of five or more units, and there the heater hides in a utility closet. When an element or gas valve is all that failed, we repair it and leave the tank where it is.',
   emergencyParagraph:
-    'With water pooling under the tank, close the cold line valve over it, then the gas or breaker. Smell gas: leave, hands off switches and pilot, call the gas company once outside. A sounding carbon monoxide alarm means everyone out first. Little kids, older relatives and anyone ill need hot water back; most installs happen same day, weekends included.',
+    'With water pooling under the tank, close the cold line valve over it, then shut off the gas or the breaker. If you smell gas, leave with your hands off the switches and pilot and call the gas company once you’re outside, and if a carbon monoxide alarm sounds, everyone goes out first. Little kids, older relatives and anyone ill need hot water back, so most installs happen the same day, weekends included.',
   commonIntro:
     'On the hills around Loveland we mostly replace builder tanks in 1980s and 1990s houses, plus closet heaters in apartment buildings. The usual signs:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Loveland',
-        body: 'Lots of lower levels in Loveland were finished years after the house went up, with the original heater left behind a door at the edge of the carpet. Swapping it before it fails keeps water off that flooring. A new tank also recovers sooner, so a full house on a school morning doesn’t run dry, and the tap holds a steadier temperature. During the install, the shutoff, relief valve and supply lines are all renewed and the flue is checked. In an apartment closet, a tank sized to the unit ends the cold-shower complaints.',
+        body: 'Lots of lower levels in Loveland were finished years after the house went up, with the original heater left behind a door at the edge of the carpet, so swapping it before it fails keeps water off that flooring. A new tank also recovers sooner, so a full house on a school morning doesn’t run dry, and the tap holds a steadier temperature. During the install, the shutoff, relief valve and supply lines are all renewed and the flue is checked. Apartments gain in a different way: in a closet, a tank sized to the unit ends the cold-shower complaints.',
       },
       {
         title: 'Choosing the Right New Water Heater in Loveland',
-        body: 'Capacity comes from your household and its rush hour, never from whatever size the builder picked. Gas is common in Loveland and electric isn’t rare, so we keep the fuel already piped or wired to the heater. A gas install gets the flue and supply line inspected before we name a price. Tankless fits a handful of homes, and we’ll tell you honestly if yours is one. Inside the downtown historic district, we check with the city first. The permit, the old tank’s removal and cleanup are all included.',
+        body: 'Capacity comes from your household and its rush hour, never from whatever size the builder picked. Fuel follows what’s already there: gas is common in Loveland and electric isn’t rare, so we keep the fuel already piped or wired to the heater, and a gas install gets the flue and supply line inspected before we name a price. Tankless fits a handful of homes, and we’ll tell you honestly if yours is one. Homes inside the downtown historic district add a step, since we check with the city first. Whatever goes in, the permit, the old tank’s removal and cleanup are all included.',
       },
       {
         title: 'Financing a New Water Heater in Loveland',
@@ -42,11 +42,11 @@ export const loveland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Water Heater Installation',
     whyParagraph:
-      'Loveland spans three counties, and we sort out which office covers your address before the permit goes in. Licensed, insured, background-checked technicians, flat pricing agreed up front, and a family business since 1993.',
+      'Loveland spans three counties, and we sort out which office covers your address before the permit goes in. Our technicians are licensed, insured and background-checked, the flat price is agreed up front, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Loveland?',
-        a: 'As a single flat number given ahead of time. Tank style, gas versus electric, the vent work and how reachable the heater is all count. An open garage beats a cramped apartment closet for labor. You okay the number before we lift a wrench, and Sundays cost the same.',
+        a: 'It’s priced as a single flat number given ahead of time. Tank style, gas versus electric, the vent work and how reachable the heater is all count toward it, and an open garage takes less labor than a cramped apartment closet. You okay the number before we lift a wrench, and Sundays cost the same as any other day.',
       },
       {
         q: 'Repair or replace a water heater in Loveland?',

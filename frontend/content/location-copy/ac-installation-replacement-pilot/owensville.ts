@@ -4,7 +4,7 @@ export const owensville: LocationServiceCopy = {
   localParagraph:
     'Owensville is a small village in Stonelick Township, and most of its houses went up between the 1940s and 1990s; Census figures put the median year built at 1974. Houses that age already have ducts, a pad and a condenser circuit, so a new AC is usually a matched swap. Most homes here heat with electricity, so heat pumps turn up often. Many households rent, and the owner makes that call. A flat price comes first, and if a part will fix it, you hear that.',
   emergencyParagraph:
-    'Ninety-degree afternoons, about 21 of them a year by National Weather Service counts, weigh hardest on grandparents, babies and anyone unwell. Cut the power if you smell something scorching, if a breaker trips twice, or if a ceiling starts dripping. A stocked replacement normally goes in the day you call, Saturdays and Sundays too; otherwise we say what’s doable.',
+    'Ninety-degree afternoons, about 21 of them a year by National Weather Service counts, weigh hardest on grandparents, babies and anyone unwell. If the system fails, cut its power if you smell something scorching, if a breaker trips twice, or if a ceiling starts dripping. A stocked replacement normally goes in the day you call, Saturdays and Sundays too, and when it isn’t in stock, we say what’s doable.',
   commonIntro:
     'Most systems we replace in the village sit beside 1960s and 1970s houses or small apartment blocks. Here’s what we tend to find:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Owensville, and When a Repair Will Do',
-        body: 'By now most houses here are on their second or third air conditioner, so whatever sits on the pad today is what we judge. If a younger unit has lost one part, maybe a run capacitor, a contactor, the fan motor or a joint seeping oil, it gets fixed, with a price and a straight word that it’s enough. A failed compressor, a coil bleeding refrigerant, the same breakdown every July, parts nobody stocks, or bedrooms that stay warm through every service call tip things toward replacing. Some owners schedule it in April to dodge a midsummer failure. You get both prices.',
+        body: 'By now most houses here are on their second or third air conditioner, so whatever sits on the pad today is what we judge. If a younger unit has lost one part, maybe a run capacitor, a contactor, the fan motor or a joint seeping oil, it gets fixed, with a price and a straight word that it’s enough. A failed compressor, a coil bleeding refrigerant, the same breakdown every July, parts nobody stocks, or bedrooms that stay warm through every service call tip things toward replacing, and some owners schedule that replacement in April to dodge a midsummer failure. Whichever way it leans, you get both prices.',
       },
       {
         title: 'Choosing the Right New AC in Owensville',
@@ -42,7 +42,7 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for AC Installation',
     whyParagraph:
-      'Matched swaps, heat pumps in all-electric houses and apartment units make up most of our work in Owensville. Licensed, insured, drug-tested technicians, upfront flat pricing, and if the job isn’t right, you don’t pay.',
+      'Matched swaps, heat pumps in all-electric houses and apartment units make up most of our work in Owensville. Our technicians are licensed, insured and drug-tested, the flat price is set upfront, and if the job isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will a new AC cost in Owensville?',

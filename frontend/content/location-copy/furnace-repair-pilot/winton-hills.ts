@@ -33,7 +33,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Winton Hills?',
-        body: 'For a private owner, the furnace’s own date matters more than the building’s, which in Winton Hills often goes back to the 1940s or 1950s. A sound furnace with a bad igniter, element or blower motor is worth repairing. A gas furnace with a cracked heat exchanger is not, because it can leak carbon monoxide into a tenant’s home, so we shut it off and quote a replacement. Keep carbon monoxide alarms near sleeping rooms; if one sounds, everyone gets out first. Replacement work in the city goes through Cincinnati Buildings & Inspections, and we handle the permit.',
+        body: 'For a private owner, the furnace’s own date matters more than the building’s, which in Winton Hills often goes back to the 1940s or 1950s. A sound furnace with a bad igniter, element or blower motor is worth repairing. A gas furnace with a cracked heat exchanger is not, because it can leak carbon monoxide into a tenant’s home, so we shut it off and quote a replacement. That same risk is the reason to keep carbon monoxide alarms near sleeping rooms, and if one sounds, everyone gets out first. Replacement work in the city goes through Cincinnati Buildings & Inspections, and we handle the permit.',
       },
     ],
     whyTitle: 'Why Winton Hills Landlords Call Us',
@@ -42,7 +42,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost for a Winton Hills rental?',
-        a: 'We price after testing, because replacing a heating element is a far smaller job than replacing a gas valve or blower. The owner gets one flat price and approves it before work starts. Owners with more than one Winton Hills property get a separate price for each address.',
+        a: 'We price after testing, because replacing a heating element is a far smaller job than replacing a gas valve or blower. The owner gets one flat price and approves it before work starts. Owners with more than one property in Winton Hills get a separate price for each address.',
       },
       {
         q: 'Should a Winton Hills landlord repair or replace a failing furnace?',

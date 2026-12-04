@@ -12,7 +12,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'What if the Great Miami River or a flash flood reaches my yard lights in Ross?',
-      a: 'The river forms the southeast edge of Ross, and flash flooding hit the township in March 2026. If water covered your heads, joints or transformer, leave the system off and have it checked before anyone switches it back on. We use wet-location parts to give it the best odds.',
+      a: 'If water covered your heads, joints or transformer, leave the system off and have it checked before anyone switches it back on. That’s a real possibility here, since the river forms the southeast edge of Ross and flash flooding hit the township in March 2026. We build with wet-location parts to give the system the best odds.',
     },
     {
       q: 'Can I add yard lights to a house I rent in Ross?',
@@ -39,7 +39,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Ross',
-        body: 'You hear the price before the parts list. Most houses in Ross run low-voltage from a 12-volt transformer, and household voltage is saved for special cases. A long run needs burial-rated wire thick enough for the distance and sealed, gel-filled joints in place of cheap twist-ons. The transformer keeps headroom on a ground-fault outlet, above the drifts. Line-voltage heads or a new circuit usually need a permit, and we pull the permit where one is needed.',
+        body: 'Most houses in Ross run low-voltage from a 12-volt transformer, with household voltage saved for special cases. A long run needs burial-rated wire thick enough for the distance and sealed, gel-filled joints in place of cheap twist-ons, and the transformer keeps headroom on a ground-fault outlet, above the drifts. Line-voltage heads or a new circuit usually need a permit, and we pull the permit where one is needed. Whatever the layout, you hear the price before we draw up the parts list.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Landscape Lighting',
@@ -56,7 +56,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'What keeps yard lighting going through winters in Ross?',
-        a: 'We gel-seal each joint rather than trusting twist-ons, bury wire rated for the ground and fit a transformer with headroom, hung away from drifts. January lows average about 23°F, per NOAA, and bargain parts rarely see many of those nights through.',
+        a: 'We gel-seal each joint rather than trusting twist-ons, bury wire rated for the ground and fit a transformer with headroom, hung away from drifts. Those choices matter because January lows average about 23°F, per NOAA, and bargain parts rarely see many of those nights through.',
       },
     ],
   },

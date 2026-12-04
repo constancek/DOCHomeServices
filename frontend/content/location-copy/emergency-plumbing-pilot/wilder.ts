@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Stacked living sets the pattern in Wilder. When a shared drain stack clogs, whatever an upstairs neighbor flushes resurfaces in the unit below, so one plug can foul two homes. Roughly six in ten addresses sit in large multi-unit buildings, the Census puts the median at 1992, and owners outnumber renters about four to one. We wrote this for unit owners, landlords and property managers, and for tenants. Our plumber clears or shuts off the overflow, then the owner okays a flat price ahead of the repair.',
+    'Stacked living sets the pattern in Wilder. When a shared drain stack clogs, whatever an upstairs neighbor flushes resurfaces in the unit below, so one plug can foul two homes. Roughly six in ten addresses sit in large multi-unit buildings, the Census puts the median at 1992, and owners outnumber renters about four to one, which is why this page speaks to unit owners, landlords and property managers as well as tenants. Our plumber clears or shuts off the overflow first, then the owner okays a flat price ahead of the repair.',
   emergencyParagraph:
-    'Sewage welling up in a lower unit’s tub, or water pouring through a ceiling from the apartment above, wrecks two homes and worsens hourly. Exterior-wall pipe can crack below freezing. Anyone who smells gas should go outside first, then call 911 or the gas utility. Most calls from Wilder see a plumber that day, weekends too.',
+    'Sewage welling up in a lower unit’s tub, or water pouring through a ceiling from the apartment above, wrecks two homes and worsens hourly. Cold snaps bring their own version of that, since exterior-wall pipe can crack below freezing. Anyone who smells gas should go outside first, then call 911 or the gas utility. Most calls from Wilder see a plumber that day, weekends too.',
   commonIntro:
     'Stacked units make up most of the housing in Wilder, which puts these four at the top.',
   localFaqs: [
     {
       q: 'What should I do when water drips from the unit above me in Wilder?',
-      a: 'Bang on the upstairs door or ring the building manager so someone closes the water off up there, and pull belongings out of the drip line. Switch off ceiling lights over the wet spot. We find which fixture or pipe failed, fix it and inspect your side for damage.',
+      a: 'Bang on the upstairs door or ring the building manager so someone closes the water off up there, then pull belongings out of the drip line and switch off ceiling lights over the wet spot, since water and live fixtures don’t mix. Once we arrive, we find which fixture or pipe failed, fix it and inspect your side for damage.',
     },
     {
       q: 'I rent an apartment in Wilder. Can I call you when the plumbing fails?',
@@ -33,11 +33,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Wilder',
-        body: 'When many households share one stack, a blockage shows itself as sewage rising in whichever unit sits lowest, and plunging that unit’s tub won’t help. The stack itself has to be cleared, and we follow up with a camera inspection if it plugs again. Water heaters squeezed into apartment closets give out as well, flooding hallways or seeping next door. We fix them, or fit a new tank or tankless heater that same day when we can. A toilet running nonstop or a building-wide drop in pressure gets the same quick visit. We make things safe and usable before starting the permanent repair.',
+        body: 'When many households share one stack, a blockage shows itself as sewage rising in whichever unit sits lowest, and plunging that unit’s tub won’t help because the clog is in the shared line. The stack itself has to be cleared, and we follow up with a camera inspection if it plugs again. Water heaters squeezed into apartment closets give out too, flooding hallways or seeping into the unit next door. We repair them, or fit a new tank or tankless heater that same day when we can. A toilet running nonstop or a building-wide drop in pressure gets the same quick visit. In every case we make things safe and usable first, then start the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Wilder',
-        body: 'Turn the closest valve you can get to, whether it sits behind the toilet, beneath the sink or on the water heater feed. If water keeps coming, ask the building manager to shut the main for your unit or the whole building. Stop flushing, stop running taps and tell the neighbor downstairs. Keep kids and pets well away from sewage. We’ll coach you on the phone until the plumber knocks.',
+        body: 'Turn the closest valve you can get to, whether it sits behind the toilet, beneath the sink or on the water heater feed. If water keeps coming after that, ask the building manager to shut the main for your unit or the whole building. While you wait, stop flushing and running taps, and tell the neighbor downstairs, since the water may already be heading their way. If sewage is involved, keep kids and pets well away from it. We’ll coach you on the phone until the plumber knocks.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Wilder Call Us for Emergency Plumbing',

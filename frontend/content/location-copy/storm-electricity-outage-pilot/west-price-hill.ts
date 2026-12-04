@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'When a storm leaves half the rooms working and half dead in West Price Hill, the usual suspects are a service that has dropped one leg or a panel hurt on the inside. Census figures show over a third of homes here were standing by 1939 and close to half went up from 1940 through 1969, and half are rented. Original cable and aging panels on this hillside let storm damage burrow further than it seems. Every visit starts with photographs, and the price is settled before work.',
+    'When a storm leaves half the rooms working and half dead in West Price Hill, the usual suspects are a service that has dropped one leg or a panel hurt on the inside. Census figures show over a third of homes here were standing by 1939 and close to half went up from 1940 through 1969, and on this hillside the original cable and aging panels in those houses let storm damage burrow further than it seems. Half the homes are rented. Whoever calls, every visit starts with photographs, and the price is settled before work.',
   emergencyParagraph:
-    'In West Price Hill, a dark house after a storm is a cold or sweltering one, and the sump pump sits useless, sometimes mid-downpour. Phone 911 and Duke Energy Ohio about any wire hanging low or lying down first. By morning the lines are jammed, yet one of our electricians still gets to most calls that day, weekends too.',
+    'In West Price Hill, a dark house after a storm is a cold or sweltering one, and the sump pump sits useless, sometimes mid-downpour. Before anything else, phone 911 and Duke Energy Ohio about any wire hanging low or lying down. By morning the lines are jammed, yet one of our electricians still gets to most calls that day, weekends too.',
   commonIntro:
     'Houses on the hill in West Price Hill, from pre-1940 to the 1960s, usually need one of these:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const westPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Call Us After a Storm',
     whyParagraph:
-      'Owner or landlord, our licensed electricians treat a storm-dark home in West Price Hill as urgent. Insurer photos, a mended mast, meter base or entrance cable, us beside the inspector and an agreed price are part of every job.',
+      'Owner or landlord, our licensed electricians treat a storm-dark home in West Price Hill as urgent. Every job includes photos for your insurer, a mended mast, meter base or entrance cable, one of us beside the inspector, and a price agreed before work.',
     sharedFaqs: [
       {
         q: 'Why is my house in West Price Hill still without power when the street has it?',
-        a: 'Line crews on the hill fix the utility’s lines and down tools at the meter. A meter box the storm wrenched loose, or a mast it bent, can’t be safely energised, so the house waits in the dark until a licensed electrician repairs the damage and the job passes inspection.',
+        a: 'Line crews on the hill fix the utility’s lines and down tools at the meter. Past that point the equipment is yours, and a meter box the storm wrenched loose, or a mast it bent, can’t be safely energized. The house waits in the dark until a licensed electrician repairs the damage and the job passes inspection.',
       },
       {
         q: 'What paperwork does an insurer want after storm damage in West Price Hill?',

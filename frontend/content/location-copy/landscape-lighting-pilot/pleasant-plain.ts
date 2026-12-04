@@ -31,11 +31,11 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Pleasant Plain',
-        body: 'In Pleasant Plain, the best design lets the old trees and the old house do the talking. Accent light climbs the trunks, the canopy and the front wall, path light follows the routes people really walk, and feature light catches a stone foundation or an old wall. Out here the nights are properly dark, so a small amount of light carries a long way, and we keep it soft and pointed away from the road and next door. The walk gets safer and visitors find the house. You approve the plan and the figure, then we install, hide the cable and test.',
+        body: 'In Pleasant Plain, the best design lets the old trees and the old house do the talking. Accent light climbs the trunks, the canopy and the front wall, path light follows the routes people really walk, and feature light catches a stone foundation or an old wall. Because the nights out here are properly dark, a small amount of light carries a long way, so we keep it soft and pointed away from the road and next door. Done that way, the walk gets safer and visitors find the house without the yard glaring at anyone. You approve the plan and the figure, then we install, hide the cable and test.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Pleasant Plain',
-        body: 'Nearly every system we install in Pleasant Plain runs on a 12-volt transformer. It’s safe, frugal and fine on a long run, provided the direct-burial cable is matched to the distance and each joint is sealed against damp ground. Line-voltage means household voltage and licensed work. The transformer gets headroom and a GFCI outlet, mounted where drifts from a country winter can’t bury it.',
+        body: 'Nearly every system we install in Pleasant Plain runs on a 12-volt transformer. It’s safe, frugal and fine on a long run, provided the direct-burial cable is matched to the distance and each joint is sealed against damp ground. Line-voltage is the other option, and it means household voltage and licensed work. Either way, the transformer gets headroom and a GFCI outlet, mounted where drifts from a country winter can’t bury it.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Landscape Lighting',

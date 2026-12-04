@@ -12,7 +12,7 @@ export const bellevue: LocationServiceCopy = {
     },
     {
       q: 'Do I need historic approval for a surge protector in Bellevue?',
-      a: 'A panel device goes inside, so it rarely touches the exterior. Bellevue’s Fairfield Avenue and Taylor’s Daughters districts review most exterior changes. If any part of the job would affect the outside of a house in either district, we check with the city before starting.',
+      a: 'Rarely, because a panel device goes inside, so it seldom touches the exterior. Bellevue’s Fairfield Avenue and Taylor’s Daughters districts review most exterior changes, so if any part of the job would affect the outside of a house in either district, we check with the city before starting.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Bellevue',
-        body: 'Storms over the river get noticed, but the steadier threat is ordinary. Utility switching and big motors firing up push quick jolts down the lines over and over, and the electronics inside a furnace, a condenser or a dishwasher erode a little each time. Mounted at the panel, where power first fans out to every circuit, the device bleeds those jolts into the earth. In an older house in Bellevue where the equipment is the expensive part, that keeps new heating and cooling running, makes a spike-started fire less likely, and lets electronics last. You worry less when thunder rolls in.',
+        body: 'Storms over the river get noticed, but the steadier threat is ordinary. Utility switching and big motors firing up push quick jolts down the lines over and over, and the electronics inside a furnace, a condenser or a dishwasher erode a little each time. Mounted at the panel, where power first fans out to every circuit, the device bleeds those jolts into the earth before they reach any of that equipment. In an older house in Bellevue where the equipment is the expensive part, that keeps new heating and cooling running, makes a spike-started fire less likely and lets electronics last, so thunder rolling in over the river becomes less of a worry.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Bellevue',
-        body: 'Tenants, and owners whose prized electronics are one television and one desktop, usually do fine with sturdy outlet strips, and we tell them so. Panel work in a rental needs the landlord’s say-so anyway. The whole-home unit suits a place running central air, a gas furnace, a fridge and washer with control boards, and a houseful of smart gadgets, with strips still on the desk. Notice the pattern before you call. In prewar wiring, frequent tripping and flicker usually point to a loose splice or a tired breaker box rather than surges, and we chase that down first. Any strip that has soaked up one major jolt may be spent.',
+        body: 'Tenants, and owners whose prized electronics come down to one television and one desktop, usually do fine with sturdy outlet strips, and we tell them so. In a rental, panel work needs the landlord’s say-so anyway. The whole-home unit makes sense for a place running central air, a gas furnace, a fridge and washer with control boards and a houseful of smart gadgets, with strips still kept on the desk. Before you call, notice the pattern of what’s happening, because in prewar wiring frequent tripping and flicker usually point to a loose splice or a tired breaker box rather than surges, and we chase that down first. Keep in mind too that any strip that has soaked up one major jolt may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Bellevue',
-        body: 'The protector needs room and a close spot beside the main breaker, which older basement panels may lack. A panel that is full or failing should be replaced first, covered on our Electrical Panel Replacement page, and you decide. We install to code and per the maker’s guidelines. Campbell County takes Bellevue’s electrical permits, so we file there and arrange the inspection.',
+        body: 'The protector needs room and a close spot beside the main breaker, which older basement panels may lack. If the panel is full or failing, it should be replaced first, as covered on our Electrical Panel Replacement page, and that choice stays with you. Either way, we install to code and per the maker’s guidelines. Campbell County takes Bellevue’s electrical permits, so we file there and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a surge protector in Bellevue?',
-        a: 'Mostly your panel. Its arrangement, and the spot the protector must occupy, drive the number, so we inspect before quoting. The flat figure you sign is the figure you pay. Qualifying homeowners may finance it, including anyone who is also swapping out an aging breaker box.',
+        a: 'Mostly your panel. Its arrangement and the spot the protector must occupy drive the number, so we inspect the panel before quoting anything. The flat figure you sign is the figure you pay, and qualifying homeowners in Bellevue may finance it, including anyone who is swapping out an aging breaker box at the same time.',
       },
       {
         q: 'Does a surge protector at the panel protect everything I plug in?',

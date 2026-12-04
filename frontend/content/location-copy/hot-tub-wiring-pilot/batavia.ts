@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia is the old county seat, and Census figures put the typical house at 1955, with about a third built before 1940. Many of those older houses have a breaker box with no spare position or headroom for a spa, so the panel gets handled first. Houses from the 1960s and 70s are more likely to have room, and then the job is about where the tub goes. With plenty of homes rented, owners make the call. We price it in writing before any trenching.',
+    'Batavia is the old county seat, and Census figures put the typical house at 1955, with about a third built before 1940. Many of those older houses have a breaker box with no spare position or headroom for a spa, so the panel gets handled first. Houses from the 1960s and 70s are more likely to have room, and then the job is mostly about where the tub goes and how the cable reaches it. With plenty of homes rented, owners make the call, and we price it in writing before any trenching.',
   commonIntro:
     'Around the courthouse and out toward the East Fork, these are what usually bring a spa wiring call.',
   localFaqs: [

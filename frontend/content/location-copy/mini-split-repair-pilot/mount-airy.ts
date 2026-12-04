@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'In Mount Airy, Census figures show 43.2% of the housing went up between 1960 and 1979, and 62.3% of homes are rented. In the apartment buildings, a wall head that quits is a matter for the landlord or the management office. In the houses, a ductless unit tends to cool a finished lower level, a sunroom or a back bedroom that the furnace ducts starve of air. Our tech names the broken part, and the cost of fixing it, before reaching for a screwdriver.',
+    'In Mount Airy, Census figures show 43.2% of the housing went up between 1960 and 1979, and 62.3% of homes are rented, so who calls us depends on the building. In the apartment buildings, a wall head that quits is a matter for the landlord or the management office. In the houses, a ductless unit tends to cool a finished lower level, a sunroom or a back bedroom that the furnace ducts starve of air. Either way, our tech names the broken part, and the cost of fixing it, before reaching for a screwdriver.',
   emergencyParagraph:
-    'July’s normal high is 86F by National Weather Service figures, and a top-floor apartment with its head out gets hotter. Ring us for an infant, a grandparent or anyone short of breath sleeping up there. Most calls get seen that day, weekends too. A wet wall or a hot-wire smell means shut it down.',
+    'July’s normal high is 86F by National Weather Service figures, and a top-floor apartment with its head out gets hotter than that. If an infant, a grandparent or anyone short of breath sleeps up there, ring us, and most calls get seen that day, weekends too. Until we arrive, a wet wall or a hot-wire smell means shut the unit down.',
   commonIntro:
     'Apartments and houses from the 1960s and 1970s account for most of the ductless work we do in Mount Airy.',
   localFaqs: [
     {
       q: 'Who pays to fix a broken mini-split when I rent in Mount Airy?',
-      a: 'Whoever supplied it. If the mini-split was there when you moved in, Ohio’s landlord law, ORC 5321.04, puts its upkeep on the owner, who must keep supplied air conditioning in good and safe working order. Email or write the request, and keep it. We fix mini-splits, not leases, and a building manager can book us.',
+      a: 'Whoever supplied it pays. If the mini-split was there when you moved in, Ohio’s landlord law, ORC 5321.04, puts its upkeep on the owner, who must keep supplied air conditioning in good and safe working order. Email or write the request, and keep a copy. A building manager can then book us, and we handle the repair while the lease stays between you and the owner.',
     },
     {
       q: 'Can a mini-split heat a house in Mount Airy through the winter?',
-      a: 'Most ductless systems are heat pumps, so they warm a room as well as cool it. Census figures show that electricity heats about half the homes in Mount Airy. If your head blows cool in heat mode, look at the remote first. After that, a grimy coil or a failed sensor is a common find.',
+      a: 'Yes. Most ductless systems are heat pumps, so they warm a room as well as cool it, and that matters in Mount Airy, where Census figures show electricity heats about half the homes. If your head blows cool in heat mode, look at the remote first, since a wrong setting is the easiest fix. After that, a grimy coil or a failed sensor is a common find.',
     },
   ],
   overrides: {

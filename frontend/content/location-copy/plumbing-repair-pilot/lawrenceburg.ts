@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'In Lawrenceburg, plumbing work divides between apartment buildings and houses. Over a third of homes sit in buildings with five or more units, two households in five rent, and Census counts put the median home at 1983. Roughly a third of the stock is from 2000 or later, while about one home in six predates 1940. Owners, landlords and property managers book us here, and tenants should send leaks to management first. We find the failed part and agree a firm price before any work.',
+    'In Lawrenceburg, plumbing work divides between apartment buildings and houses. Over a third of homes sit in buildings with five or more units, two households in five rent, and Census counts put the median home at 1983, with roughly a third of the stock from 2000 or later and about one home in six from before 1940. With that many rentals, owners, landlords and property managers are the ones who book us here, and tenants should send leaks to management first. Whatever the building, we find the failed part and agree a firm price before any work.',
   emergencyParagraph:
-    'A burst supply line or an overflowing toilet upstairs can pour water through the ceiling beneath, and the harm grows every hour. Shut off the main and steer older relatives away from wet floors. Per National Weather Service records, the first freeze lands near October 25, exposing pipes in exterior walls. Most repairs are same-day, weekends included.',
+    'A burst supply line or an overflowing toilet upstairs can pour water through the ceiling beneath, and the harm grows every hour, so shut off the main and steer older relatives away from wet floors. The risk climbs after the first freeze, which lands near October 25 per National Weather Service records and leaves pipes in exterior walls exposed. Most repairs are same-day, weekends included.',
   commonIntro:
     'Among the apartment buildings, attached homes and houses of Lawrenceburg, these warning signs come up most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Lawrenceburg',
-        body: 'Within an apartment building, a leak typically shows itself first in the unit beneath, as a ceiling stain or water dripping near a light. Toilet wax rings, tub drains and supply joints inside walls are the usual sources. Ignored, it can waste tens of thousands of gallons and spread into more than one apartment. We locate the source before opening anything, testing the fixtures and lines above the damage, then repair it and leave the space clean. Prompt repair keeps damage, and mold, from reaching the next unit.',
+        body: 'Within an apartment building, a leak typically shows itself first in the unit beneath, as a ceiling stain or water dripping near a light. Toilet wax rings, tub drains and supply joints inside walls are the usual sources, and because they sit out of sight, a leak left ignored can waste tens of thousands of gallons and spread into more than one apartment. We locate the source before opening anything, testing the fixtures and lines above the damage, then repair it and leave the space clean. Fixing it promptly keeps the damage, and mold, from reaching the next unit.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Lawrenceburg',
-        body: 'When only one faucet runs thin, clean its aerator first. When every fixture in a unit or house is weak, look to the supply line or a valve. A drain clogging again soon after clearing may have a trap issue or a deeper blockage. We find the real cause, balance pressure where needed and offer preventive visits, so landlords see fewer repeat calls.',
+        body: 'When only one faucet runs thin, clean its aerator first. When every fixture in a unit or house is weak, the cause is more likely the supply line or a valve. A drain that clogs again soon after clearing may have a trap issue or a deeper blockage. In each case we find the real cause rather than the symptom, balance pressure where needed and offer preventive visits, so landlords see fewer repeat calls.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Plumbing Repair',

@@ -31,11 +31,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Pendleton',
-        body: 'Carriage houses and rear garages in Pendleton run narrow and tall, with dark corners a central fixture never reaches. We line several fixtures down the ceiling and add one on a wall where that helps, so the car, the racks and a work table all sit in even light. A brighter single fixture would only sharpen the shadow you cast. Better light means fewer stumbles over boxes and fewer mirrors clipped on a post. Typical installs take a few hours, depending on how many fixtures and how much wiring.',
+        body: 'Carriage houses and rear garages in Pendleton run narrow and tall, with dark corners a central fixture never reaches. Rather than one brighter fixture, which would only sharpen the shadow you cast over whatever you’re doing, we line several fixtures down the ceiling and add one on a wall where that helps, so the car, the racks and a work table all sit in even light. That even light means fewer stumbles over boxes and fewer mirrors clipped on a post when you pull in. Typical installs take a few hours, with the time depending on how many fixtures go up and how much wiring they need.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Pendleton',
-        body: 'Over a carriage house door we mount a rain-tight fixture, and along the rear walk sensor lights carry you from the car to the house at night. Some buildings here feed the garage from an already busy circuit, so where it is overloaded we run a dedicated one and add outlets in the same visit, sparing a second permit. Inspection Bureau, Inc. (IBI) inspects city electrical permits, and we pull one where required.',
+        body: 'Over a carriage house door we mount a rain-tight fixture, and along the rear walk sensor lights carry you from the car to the house at night. New lights add load, and some buildings here feed the garage from an already busy circuit, so where it is overloaded we run a dedicated one and add outlets in the same visit, which spares a second permit. That permit matters in Pendleton because Inspection Bureau, Inc. (IBI) inspects city electrical permits, and we pull one wherever the work requires it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Garage Lighting',

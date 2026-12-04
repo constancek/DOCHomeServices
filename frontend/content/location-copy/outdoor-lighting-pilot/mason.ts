@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Most requests from the subdivisions off Tylersville and Mason-Montgomery roads come down to what the builder skipped. The median house dates from 1996, per Census counts, so a typical lot has twin coach lanterns at the front door and a pair over the overhead door, while the walk, the mulch beds and the maturing trees out back sit unlit. Townhome rows add common ground an association controls. We pace the property with you, see what the existing circuit can carry, and agree a figure before shovels or drills come out.',
+    'Most requests from the subdivisions off Tylersville and Mason-Montgomery roads come down to what the builder skipped. The median house dates from 1996, per Census counts, so a typical lot has twin coach lanterns at the front door and a pair over the overhead door, while the walk, the mulch beds and the maturing trees out back sit unlit. Townhome rows add common ground an association controls. We pace the property with you, see what the existing circuit can carry, and agree on a figure before shovels or drills come out.',
   commonIntro:
     'Years after the builders left, plenty of lots in Mason still have only the lanterns they came with. Here is what owners tell us.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mason',
-        body: 'A house in Mason takes lighting in two flavours. Line-voltage hardware fastens to the building, which covers entry lanterns, a sconce at the side door and motion or security heads over the back yard. Low-voltage gear lives in the beds and lawn on a 12-volt transformer, from walkway markers to tree uplights and stair lights on a deck. Any fixture rain touches must carry a wet-location rating, since indoor hardware gives out outdoors in a season or two. LED lamps go in everywhere. If a lantern goes dark, swap its bulb, check the switch and breaker, then the exterior GFCI reset, the timer and the photocell.',
+        body: 'A house in Mason takes lighting in two flavors. Line-voltage hardware fastens to the building, which covers entry lanterns, a sconce at the side door and motion or security heads over the back yard. Low-voltage gear lives in the beds and lawn on a 12-volt transformer, from walkway markers to tree uplights and stair lights on a deck. Both kinds need the right listing, and any fixture rain touches must carry a wet-location rating, since indoor hardware gives out outdoors in a season or two. LED lamps go in everywhere. If a lantern goes dark later, swap its bulb, check the switch and breaker, then the exterior GFCI reset, the timer and the photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mason',
-        body: 'Subdivision lots in this city tend to share a layout of beds facing the street, a drive leading to the garage and a patio behind, so the plan follows how your family moves through those. We trace the walk, the drive edge, the side gate and the patio together, and decide where each pool of light belongs. Fixtures sit where the walk glows evenly, no beam lands in a neighbour’s bedroom, and no dark stretch opens between beds. Done properly, steps get safer, doors are lit enough to help deter unwanted activity, and the front elevation finally shows after dark. Each fixture is tested and dimmed to suit.',
+        body: 'Subdivision lots in this city tend to share a layout of beds facing the street, a drive leading to the garage and a patio behind, so the plan follows how your family moves through those. We trace the walk, the drive edge, the side gate and the patio together, and decide where each pool of light belongs. Fixtures sit where the walk glows evenly, no beam lands in a neighbor’s bedroom, and no dark stretch opens between beds. Done properly, steps get safer, doors are lit enough to help deter unwanted activity, and the front elevation finally shows after dark. Each fixture is tested and dimmed to suit.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Mason',

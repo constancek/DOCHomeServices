@@ -31,7 +31,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A spring check makes sense in Cherry Grove when the paperwork is missing, the house is newly yours, a little water keeps appearing near the indoor unit, a squeal or buzz has started, or the lower level lags the main floor. It makes less sense if a technician went over the system last year and it still cools as it should. If it has already stopped cooling, or the lines are frosted, that’s a job for AC Repair. Where we’ve said replacement is due, save the money for the new system. Window units don’t need us. Filters, a tidy condenser and thermostat batteries are the owner’s part.',
+        body: 'A spring check makes sense in Cherry Grove when the paperwork is missing, the house is newly yours, a little water keeps appearing near the indoor unit, a squeal or buzz has started, or the lower level lags the main floor. It makes less sense if a technician went over the system last year and it still cools as it should. If it has already stopped cooling, or the lines are frosted, that’s a job for AC Repair. Where we’ve said replacement is due, save the money for the new system. Window units don’t need us. Between visits, filters, a tidy condenser and thermostat batteries are the owner’s part.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Cherry Grove',
@@ -40,7 +40,7 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Book AC Maintenance With Us',
     whyParagraph:
-      'Heat pumps and central air in houses from the 1960s and 1970s fill most of our maintenance days in Cherry Grove. Our technicians carry licenses and insurance, staff are background-checked and drug-tested, and prices are fixed first.',
+      'Heat pumps and central air in houses from the 1960s and 1970s fill most of our maintenance days in Cherry Grove. The technicians doing that work carry licenses and insurance, every staff member is background-checked and drug-tested, and the price is fixed before the tune-up starts.',
     sharedFaqs: [
       {
         q: 'What do you charge for AC maintenance in Cherry Grove?',
@@ -52,7 +52,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How can I look after my AC between visits?',
-        a: 'Change a grimy filter, rake clippings and mulch away from the condenser, don’t park furniture over the vents and returns, and fit fresh thermostat batteries. Panels on the condenser and the refrigerant lines stay shut and untouched until a technician arrives.',
+        a: 'Change a grimy filter, rake clippings and mulch away from the condenser, keep furniture off the vents and returns, and fit fresh thermostat batteries. Each of those keeps air moving freely in the months between visits. The panels on the condenser and the refrigerant lines are a different matter, and they stay shut and untouched until a technician arrives.',
       },
     ],
   },

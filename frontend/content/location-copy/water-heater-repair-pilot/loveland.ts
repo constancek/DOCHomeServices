@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'In Loveland we mostly find a single failed part on a heater still worth keeping. Census figures put the median home at 1985 and 26.7% of housing in buildings of five units or more, which means a lot of tanks tucked into apartment closets, often one per unit, hard to reach and slow to drain. A mailing address that says Loveland isn’t always the city itself, so we check which permit rules cover your street. The flat price is settled before we begin.',
   emergencyParagraph:
-    'Leaks first: shut the valve on the cold pipe above the tank, then its gas cock or breaker. Gas odor: walk outside, switches alone, and call the gas company from the parking lot. CO alarm: everybody out. Infants, aging parents and anyone ill are hit first. Most calls in Loveland are reached the same day, weekends included.',
+    'If it’s leaking, shut the valve on the cold pipe above the tank first, then its gas cock or breaker. If you smell gas, walk outside, leave the switches alone, and call the gas company from the parking lot. When a CO alarm sounds, everybody gets out, since infants, aging parents and anyone ill are hit first. Most calls in Loveland are reached the same day, weekends included.',
   commonIntro:
     'Calls across Loveland range from closet tanks in apartment buildings to basement heaters on the hills above the Little Miami. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'A cold shower in Loveland isn’t always a breakdown. If the household just ran several showers, the tank needs a while to catch up. The temperature knob may have been turned down by someone reaching past it. Electric heaters stop when their breaker trips in the panel. For gas, the valve handle should run parallel with the pipe, and a dead pilot can be relit from the steps on the tank’s label, as long as nothing smells of gas. Book us for pooling water, rusty or sulfur-smelling hot water, a relief valve that keeps opening, or popping from inside. We name the fault and the cost before starting.',
+        body: 'A cold shower in Loveland isn’t always a breakdown. If the household just ran several showers, the tank needs a while to catch up, and the temperature knob may have been turned down by someone reaching past it. Power and fuel are the next checks: electric heaters stop when their breaker trips in the panel, and for gas, the valve handle should run parallel with the pipe, and a dead pilot can be relit from the steps on the tank’s label, as long as nothing smells of gas. Book us for pooling water, rusty or sulfur-smelling hot water, a relief valve that keeps opening, or popping from inside. We name the fault and the cost before starting.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Loveland?',
-        body: 'The building’s age won’t settle it; the tank’s sticker will. An apartment in Loveland built in the 1970s can hold a heater installed last year. Elements, thermostats, a thermocouple, the dip tube or the anode rod are on-the-spot repairs. A shell leaking from its own seams can’t be saved, so that heater gets replaced. You get the repair and the replacement priced together and make the call. Loveland contracts with Hamilton County Public Health for plumbing permits, and we file where one is needed. After a repair, we run a hot tap to prove it works.',
+        body: 'The building’s age won’t settle it; the tank’s sticker will, since an apartment in Loveland built in the 1970s can hold a heater installed last year. Elements, thermostats, a thermocouple, the dip tube or the anode rod are on-the-spot repairs. A shell leaking from its own seams can’t be saved, so that heater gets replaced. Either way, you get the repair and the replacement priced together and make the call yourself. Loveland contracts with Hamilton County Public Health for plumbing permits, and we file where one is needed. After a repair, we run a hot tap to prove it works.',
       },
     ],
     whyTitle: 'Why Loveland Residents Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace a water heater in Loveland?',
-        a: 'Repair, when the tank is sound and one piece has failed. Replace, when the shell is weeping water. The sticker shows the install year, which helps you weigh it. We hand you both numbers at once and the decision stays with you.',
+        a: 'Repair, when the tank is sound and one piece has failed. Replace, when the shell itself is weeping water. The sticker shows the install year, which helps you weigh the cost of a repair against the tank’s age. We hand you both numbers at once, and the decision stays with you.',
       },
       {
         q: 'Why don’t I have enough hot water?',

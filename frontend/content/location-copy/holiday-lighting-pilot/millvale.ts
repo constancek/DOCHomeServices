@@ -27,11 +27,11 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Millvale',
-        body: 'A townhome row reads best when each unit gets identical treatment, so for owners and managers we trace every roofline in one color and hold the spacing steady from door to door. A detached house can take more, such as lit windows, a front tree, a wreath with garland at the entry and the steps from the street. Businesses on Beekman tend to want the storefront and sign outlined. White or multi-color is your choice. Commercial-grade lights go up because retail strands fade or die early, and a row with dark gaps looks worse than an unlit one.',
+        body: 'A townhome row reads best when each unit gets identical treatment, so for owners and managers we trace every roofline in one color and hold the spacing steady from door to door. A detached house can take more, such as lit windows, a front tree, a wreath with garland at the entry and the steps from the street. Businesses on Beekman tend to want the storefront and sign outlined. Whatever the building, white or multi-color is your choice, but the strands themselves are commercial-grade, because retail strands fade or die early, and a row with dark gaps looks worse than an unlit one.',
       },
       {
         title: 'Safe Holiday Light Installation in Millvale',
-        body: 'Setting a ladder on the valley slope above Beekman in freezing weather is our crew’s job, never a manager’s or a tenant’s. We start with a visit to look the buildings over and write an estimate, follow with a design for approval and then hang it, and a single house usually takes one working day. Clips are pressed firmly onto gutters and shingle edges so they ride out the season. NOAA tallies roughly 100 freezing nights a year at CVG, and an iced roof halts safe work, so reserve a slot before November fills it.',
+        body: 'Setting a ladder on the valley slope above Beekman in freezing weather is our crew’s job, never a manager’s or a tenant’s. We start with a visit to look the buildings over and write an estimate, follow with a design for approval and then hang it, and a single house usually takes one working day. On hanging day the clips are pressed firmly onto gutters and shingle edges so the strands ride out the season. Weather is what limits the calendar: NOAA tallies roughly 100 freezing nights a year at CVG, and an iced roof halts safe work, so reserve a slot before November fills it.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Millvale',

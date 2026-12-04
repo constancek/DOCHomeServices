@@ -31,11 +31,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'The equipment is worth buying for a household with allergies or asthma, a basement that smells of damp, a dog or cat, dust that’s back the day after cleaning, or skin and lips that crack through the heating season. A new house that feels stuffy with the windows shut is another good case. It’s not worth buying when a filthy filter is the cause; replace that first. One close bedroom can get by with a portable unit, and mold from a leak waits until the leak is fixed. Keep the returns clear and run the bath fans in the meantime.',
+        body: 'The equipment is worth buying for a household with allergies or asthma, a basement that smells of damp, a dog or cat, dust that’s back the day after cleaning, or skin and lips that crack through the heating season, and a new house that feels stuffy with the windows shut is another good case. It’s not worth buying when a filthy filter is the cause, so replace that first. One close bedroom can get by with a portable unit, and mold from a leak waits until the leak is fixed. In the meantime, keep the returns clear and run the bath fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Walton',
-        body: 'Humid summers and dry heated winters are normal across the Ohio Valley, and Walton is no exception. With electric heat in most homes here, long winter run times leave the air parched, so a humidifier on the system earns its place. A dehumidifier handles damp basements in the old houses. For the whole house, a purifier or media filter at the air handler cuts down allergens and dander everywhere the ducts go.',
+        body: 'Humid summers and dry heated winters are normal across the Ohio Valley, and Walton is no exception, so the air inside a house here swings between too wet and too dry over a year. With electric heat in most homes, long winter run times leave the air parched, which is where a humidifier on the system earns its place. The old houses bring the opposite problem below grade, where a dehumidifier handles damp basements. For the whole house, a purifier or media filter at the air handler cuts down allergens and dander everywhere the ducts go.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Indoor Air Quality',

@@ -35,12 +35,12 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mariemont',
-        body: 'Gas heats 78.2% of homes in Mariemont, so most houses run central air off a gas furnace, and that air conditioner sees us once a year, every spring. Fewer homes heat with electricity, 19.1%, so heat pumps are less common. One that does turn up gets a second visit each fall for its reversing valve and defrost controls. Ductless heads get their filters cleaned.',
+        body: 'Gas heats 78.2% of homes in Mariemont, so most houses run central air off a gas furnace, and that air conditioner sees us once a year, every spring. Fewer homes heat with electricity, 19.1%, so heat pumps are less common, but one that does turn up gets a second visit each fall for its reversing valve and defrost controls. Where a house has ductless heads, their filters get cleaned too.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Book AC Maintenance With Us',
     whyParagraph:
-      'We know the attics, closets and hedged back gardens of the older houses in Mariemont. Every technician is licensed, insured, background-checked and drug-tested, and you agree a flat price before any work begins.',
+      'We know the attics, closets and hedged back yards of the older houses in Mariemont, so tight spots don’t slow the visit. Every technician is licensed, insured, background-checked and drug-tested, and you agree to a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Mariemont?',

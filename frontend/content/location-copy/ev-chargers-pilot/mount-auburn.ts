@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'A home charger in Mount Auburn is usually doable, though an old house and a new building get different plans. Census figures count 1,771 of 3,128 units built in 1939 or earlier, and a service that age may have little headroom for 240 volts. The 655 units built after 2010 generally have room or can use load management. With two in three homes rented, the owner says yes or no. We study the panel and load before quoting, mention it when Level 1 covers you, and settle the price beforehand.',
+    'A home charger in Mount Auburn is usually doable, though an old house and a new building get different plans. Census figures count 1,771 of 3,128 units built in 1939 or earlier, and a service that age may have little headroom left for a 240 volt circuit. The 655 units built after 2010 generally have room, or can use load management to share what they have. Because two in three homes here are rented, the owner is the one who says yes or no. Either way, we study the panel and load before quoting, mention it when Level 1 covers you, and settle the price beforehand.',
   commonIntro:
     'Italianate houses cut into flats sit a few doors from brand-new apartment blocks, and these are the reasons owners and residents ask us about charging.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mount Auburn',
-        body: 'Level 2 beats the outlet in the wall by a wide margin, so each charge buys more miles and the car spends less of its life tethered. Set it for overnight and it’s ready when you head down the hill, with no circling the blocks for a public plug or idling in line. Power from your own meter costs less than public charging, and many utilities bill off-peak hours at a cheaper rate, so ask. Where most houses predate 1940, having a professional size the breaker, wire and ground keeps the new circuit from overheating or straining old equipment. Renters and buyers increasingly notice whether one comes with the property.',
+        body: 'Level 2 beats the outlet in the wall by a wide margin, so each charge buys more miles and the car spends less of its life tethered. Set it for overnight and it’s ready when you head down the hill, with no circling the blocks for a public plug or idling in line. Power from your own meter costs less than public charging, and many utilities bill off-peak hours at a cheaper rate, so ask. Where most houses predate 1940, having a professional size the breaker, wire and ground keeps the new circuit from overheating or straining old equipment. That matters beyond your own driveway too, since renters and buyers increasingly notice whether one comes with the property.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mount Auburn',
-        body: 'Lots of light drivers in Mount Auburn can stay with the Level 1 cord the car arrived with, provided a sound outlet sits close to where they park, and we’ll point that out. That cord feeds from a plain household 120-volt outlet and gains back just a few miles each hour. A long commute, steady daily mileage or two EVs sharing one address usually justify Level 2 on a separate 240-volt line. Confirm the cord’s outlet isn’t splitting a breaker with half the floor, and keep extension cords and old, loose or warm outlets away from it. Cars that live at the curb rarely suit a home charger.',
+        body: 'Lots of light drivers in Mount Auburn can stay with the Level 1 cord the car arrived with, provided a sound outlet sits close to where they park, and we’ll point that out. That cord feeds from a plain household 120-volt outlet and gains back just a few miles each hour, which covers short trips but falls behind once the driving adds up. A long commute, steady daily mileage or two EVs sharing one address usually justify Level 2 on a separate 240-volt line. If you stay on the cord, confirm its outlet isn’t splitting a breaker with half the floor, and keep extension cords and old, loose or warm outlets away from it. Cars that live at the curb rarely suit a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Auburn',
@@ -44,7 +44,7 @@ export const mountAuburn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a charger installation in Mount Auburn?',
-        a: 'Expect a single flat rate once we’ve seen the panel. It shifts with the charger you choose, the length of run between panel and parking spot, and any work the panel needs. Plaster walls in older houses can lengthen that route. Financing is available, and you sign off before we begin.',
+        a: 'Expect a single flat rate once we’ve seen the panel. It shifts with the charger you choose, the length of run between panel and parking spot, and any work the panel needs, and in older houses the plaster walls can lengthen that route. Financing is available, and you sign off before we begin.',
       },
       {
         q: 'How much time should a charger install take in Mount Auburn?',

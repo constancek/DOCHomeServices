@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'South Lebanon has grown fast: about two-thirds of its homes went up in 2000 or later, per Census figures, with a median of 2007. Those subdivision builds usually leave a clear garage wall for a tankless heater and a straight shot outside for its exhaust pipe. Down by the river along South Main and South High, the older basements are slower going, with aging gas pipe and sometimes a flood history to plan around. Most streets have gas. Your quote is fixed before we begin.',
+    'South Lebanon has grown fast; about two-thirds of its homes went up in 2000 or later, per Census figures, with a median of 2007. Those subdivision builds usually leave a clear garage wall for a tankless heater and a straight shot outside for its exhaust pipe. Down by the river along South Main and South High, the older basements are slower going, with aging gas pipe and sometimes a flood history to plan around. Most streets have gas, and your quote is fixed before we begin.',
   emergencyParagraph:
-    'Wall unit weeping water: turn the cold valve below it, then shut its fuel or power. Smell gas: everyone leaves, nobody touches a switch, gas company called from the sidewalk. A carbon monoxide alarm: evacuate. Losing hot water hits a newborn, a frail parent or anyone ill hardest; same day on most calls, weekends included.',
+    'If the wall unit is weeping water, turn the cold valve below it, then shut its fuel or power. Smelling gas means everyone leaves, no one touches a switch, and the gas company is called from the sidewalk. Evacuate for a carbon monoxide alarm. A newborn, a frail parent or anyone ill is hit hardest by losing hot water, and we come the same day on most calls, weekends included.',
   commonIntro:
     'Around South Lebanon, these four situations bring most of our tankless calls:',
   localFaqs: [
     {
       q: 'Our basement near the Little Miami in South Lebanon took on water. Is the tankless unit safe to run?',
-      a: 'Not if the water got to it. The National Weather Service lists basement flooding for riverfront homes on South Main, South High and King Avenue when the river crests high. Leave gas and power off to a soaked heater until we inspect it. Usually it’s a replacement, and hanging the new one higher up the wall is worth doing.',
+      a: 'Not if the water got to it. The National Weather Service lists basement flooding for riverfront homes on South Main, South High and King Avenue when the river crests high. Keep gas and power off to a soaked heater until we inspect it. It usually ends up a replacement, and the new one is worth hanging higher up the wall.',
     },
     {
       q: 'I rent in South Lebanon and the tankless heater keeps cutting out. Whose job is that?',
@@ -29,11 +29,11 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in South Lebanon',
-        body: 'Rather than store a tankful, a tankless heater lights its burner the moment a faucet opens and shuts down when it closes, so a long run of showers won’t drain it. It hangs on a wall. Fit comes down to your heaviest overlap of showers, dishwasher and laundry, plus the gas pipe and exhaust path, or panel room for an electric model. In a river basement, we mount high. For a couple whose tank still works, a like-for-like tank is cheaper, and we’ll say it. We pull any permit required. Financing comes with a credit answer on the spot and no penalty for early payoff.',
+        body: 'Rather than store a tankful, a tankless heater lights its burner the moment a faucet opens and shuts down when it closes, so a long run of showers won’t drain it. The unit hangs on a wall. Fit depends on your heaviest overlap of showers, dishwasher and laundry, plus the gas pipe and exhaust path, or panel room for an electric model. In a river basement, we mount it high. A like-for-like tank costs less for a couple whose tank still works, and we’ll say it. We pull any permit required, and financing brings a credit answer on the spot with no penalty for early payoff.',
       },
       {
         title: 'Tankless Water Heater Repair in South Lebanon, and When You Don’t Need It',
-        body: 'Try the quick checks before booking. Is the gas cock open and the breaker up? Even gas models plug into the wall, so a tripped GFCI leaves them dark. Grit can clog the screen on the cold inlet; unscrew it and rinse. Barely opening a faucet may not move enough water to light the burner, and a short cold pocket between two showers is just how these heaters behave. We’re the call for a code that won’t clear, tepid or seesawing temperatures, a mid-shower shutdown, flame-sensor trouble, scale, drips at fittings, or any heater that sat in floodwater. We assess the unit, quote fixing versus replacing, and you pick.',
+        body: 'Try the quick checks before booking. The gas cock should be open and the breaker up, and since even gas models plug into the wall, a tripped GFCI leaves them dark. Grit can clog the screen on the cold inlet, so unscrew it and rinse. Barely opening a faucet may not move enough water to light the burner, and a short cold pocket between two showers is just how these heaters behave. Call us for a code that won’t clear, tepid or seesawing temperatures, a mid-shower shutdown, flame-sensor trouble, scale, drips at fittings, or any heater that sat in floodwater. We assess the unit, quote fixing against replacing, and you pick.',
       },
       {
         title: 'Tankless Water Heater Maintenance in South Lebanon',

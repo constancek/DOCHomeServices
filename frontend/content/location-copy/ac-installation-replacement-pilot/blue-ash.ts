@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'Expect an uncomplicated exchange for most AC jobs in Blue Ash. Half the housing stock is younger than 1981, the Census median, and builders were busiest during the 1980s, so supply trunks, a poured slab and a separate condenser breaker usually wait in place. Our task becomes fitting fresh equipment onto bones that already function. Over a quarter of homes sit in apartment buildings, where management chooses. We name the price before any tools come out, and if your system only needs a part, you hear that.',
   emergencyParagraph:
-    'Roughly 21 summer days a year reach 90F or worse around here, according to the National Weather Service. Older parents, newborns and people with asthma or a weak heart feel a dead system soonest. Shut the AC off if water starts staining a ceiling below it. Same-day swaps are normal when the unit is in our warehouse, weekends included.',
+    'Roughly 21 summer days a year reach 90F or worse around here, according to the National Weather Service, and on those days older parents, newborns and people with asthma or a weak heart feel a dead system soonest. If water starts staining a ceiling below the AC, shut it off until we get there. When the unit is in our warehouse, same-day swaps are normal, weekends included.',
   commonIntro:
     'In Blue Ash, houses from the 1970s and 1980s tend to wear out their first or second system in similar ways. These are the ones we hear about:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Blue Ash, and When a Repair Will Do',
-        body: 'Plenty of systems here are on their second round, so the house’s age tells you less than the equipment’s history. A newer AC that lost one capacitor, contactor or fan motor, or developed a pinhole leak at a fitting, gets fixed, and our technician says that out loud. A compressor that has failed, a refrigerant leak inside the coil, the third service call in two summers, or parts the factory stopped making all lean toward replacement. Uneven rooms that never improve after repairs belong on that list. Spring installs beat July emergencies. We quote both paths.',
+        body: 'Plenty of systems here are on their second round, so the house’s age tells you less than the equipment’s history. A newer AC that lost one capacitor, contactor or fan motor, or developed a pinhole leak at a fitting, gets fixed, and our technician says that out loud. A compressor that has failed, a refrigerant leak inside the coil, the third service call in two summers, or parts the factory stopped making all lean toward replacement, and uneven rooms that never improve after repairs belong on that list too. We quote both paths, and if replacement is where it’s heading, a spring install beats a July emergency.',
       },
       {
         title: 'Choosing the Right New AC in Blue Ash',
-        body: 'Capacity is calculated from this house, its square footage, glass, insulation and how the sun hits it in a Cincinnati July, not lifted off the nameplate of the old condenser. Oversize it and the system short cycles, leaving rooms sticky and uneven. We test the ducts for leaks and size, then pair the outdoor unit with the right coil and furnace or air handler. Electric heat is common in the city, so a heat pump is worth a sentence in the quote. A new AC also runs quieter and dries the air better. We haul off the old one properly.',
+        body: 'Capacity is calculated from this house, its square footage, glass, insulation and how the sun hits it in a Cincinnati July, not lifted off the nameplate of the old condenser. Oversize it and the system short cycles, leaving rooms sticky and uneven. We test the ducts for leaks and size, then pair the outdoor unit with the right coil and furnace or air handler. Because electric heat is common in the city, the quote also covers whether a heat pump makes sense. Whichever you choose, the new system runs quieter and dries the air better, and we haul off the old one properly.',
       },
       {
         title: 'Financing a New AC in Blue Ash',
-        body: 'Nobody needs to hand over the whole cost of a replacement at once. Applying gets you a yes or no on credit instantly, and approved buyers who retire the balance ahead of schedule owe no extra fee. Your signature lands on the flat-rate sheet before any refrigerant is recovered, so cool air returns this week rather than after a summer of saving. Investors holding several condos around Blue Ash can bundle them.',
+        body: 'Nobody needs to hand over the whole cost of a replacement at once. Applying gets you a yes or no on credit instantly, and approved buyers who retire the balance ahead of schedule owe no extra fee. Your signature lands on the flat-rate sheet before any refrigerant is recovered, so cool air returns this week rather than after a summer of saving. Investors holding several condos around Blue Ash can use the same terms and bundle those units together.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for AC Installation',

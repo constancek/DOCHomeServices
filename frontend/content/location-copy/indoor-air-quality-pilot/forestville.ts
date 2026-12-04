@@ -12,7 +12,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'I rent in a large complex in Forestville. Can I book an air test?',
-      a: 'Talk to management first, in writing, about mold, damp or an exhaust fan that’s stopped working. Ohio’s ORC 5321.04 (A)(2) says a landlord must keep a rental fit and habitable, and persistent moisture or mold falls under it. In a large complex the office arranges any test. We fix air, not leases.',
+      a: 'Talk to management first, in writing, about mold, damp or an exhaust fan that’s stopped working, so there is a record of what you reported. Ohio’s ORC 5321.04 (A)(2) says a landlord must keep a rental fit and habitable, and persistent moisture or mold falls under it. In a large complex the office controls the building, so it arranges any test. We fix air, not leases.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is a good spend in a tight two-story that still smells of last night’s fish in the morning, or with a teenager who has seasonal allergies, a basement that goes musty each spring, knuckles that crack by midwinter, or a couple of dogs. It’s a bad spend when the filter is just old; replace that first. One close room can usually get by with a plug-in purifier. Mold fed by a leak keeps coming back until the leak is repaired. Call 911 or the gas company, not us, for a gas smell or carbon monoxide alarm. Run the range hood and bath fans, and keep the returns open.',
+        body: 'Equipment is a good spend in a tight two-story that still smells of last night’s fish in the morning, or with a teenager who has seasonal allergies, a basement that goes musty each spring, knuckles that crack by midwinter, or a couple of dogs. It’s a bad spend when the filter is just old, so replace that first, and one close room can usually get by with a plug-in purifier. Mold fed by a leak keeps coming back until the leak is repaired, whatever equipment runs. Call 911 or the gas company, not us, for a gas smell or carbon monoxide alarm. Day to day, run the range hood and bath fans, and keep the returns open so air keeps moving through the house.',
       },
       {
         title: 'Humidity and Filtration for Homes in Forestville',
-        body: 'Humid summers and furnace-dried winters hit tight houses harder, since the same stale air circulates for days. A dehumidifier on the HVAC system keeps summer moisture and basement damp down. A humidifier on the system brings dry winter air back to comfortable. A whole-home purifier or media filter cleans every ducted room and clears out lingering cooking smells and pet odors.',
+        body: 'Humid summers and furnace-dried winters hit tight houses harder, since the same stale air circulates for days. Each season gets its own fix on the HVAC system: a dehumidifier keeps summer moisture and basement damp down, and a humidifier brings dry winter air back to comfortable. And because that stale air keeps cycling through the same ducts, a whole-home purifier or media filter cleans every ducted room and clears out lingering cooking smells and pet odors.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Indoor Air Quality',

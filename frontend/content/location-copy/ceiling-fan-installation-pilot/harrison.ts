@@ -31,7 +31,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Harrison',
-        body: 'Within stepladder reach, you can do a fair amount. Go round with a screwdriver until each blade and the ceiling bracket feel solid, then stick on the weights packed with the fan. A fresh cell often revives a dead remote. Make sure the chain hasn’t been pulled to off and the wall switch is up, and slide the direction toggle when summer turns to winter. Anything on a vaulted or two-story ceiling is ours. So is a box that isn’t fan-rated, any new wiring or switch, and a fan that hums, runs hot or makes the lights flicker. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Within stepladder reach, you can do a fair amount yourself. Go round with a screwdriver until each blade and the ceiling bracket feel solid, then stick on the weights packed with the fan if it still wobbles. A fresh cell often revives a dead remote, and before blaming the motor, make sure the chain hasn’t been pulled to off and the wall switch is up. Slide the direction toggle when summer turns to winter. Past that point the work is ours: anything on a vaulted or two-story ceiling, a box that isn’t fan-rated, any new wiring or switch, and a fan that hums, runs hot or makes the lights flicker. Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Harrison',
@@ -44,7 +44,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a ceiling fan installation in Harrison?',
-        a: 'Once our electrician has eyes on the box, you get one flat rate. If the builder already put in a fan-rated box, the job stays lean. Height under a vaulted ceiling, wiring or a switch the room never had, and a damp-rated patio fan each push it up. Qualifying homeowners can finance it.',
+        a: 'You get one flat rate once our electrician has eyes on the box. If the builder already put in a fan-rated box, the job stays lean, while height under a vaulted ceiling, wiring or a switch the room never had, and a damp-rated patio fan each push it up. Qualifying homeowners can finance it.',
       },
       {
         q: 'Are fans on tall vaulted ceilings in the newer houses safe?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage was a village of its own until Cincinnati annexed it in 1911, and the housing shows it. By Census figures, 68.5% of homes went up in 1939 or earlier, and the median year built is 1938. Houses that old were built before central air, and ducts added later often do a poor job upstairs. A mini-split reaches those bedrooms through the outside wall. With 43.4% of homes rented, plenty of jobs come from landlords. The quote comes first, and so does an honest no.',
+    'Carthage was a village of its own until Cincinnati annexed it in 1911, and the housing shows it. By Census figures, 68.5% of homes went up in 1939 or earlier, and the median year built is 1938. Houses that old were built before central air, and ducts added later often do a poor job upstairs, which is where a mini-split helps: it reaches those bedrooms through the outside wall. With 43.4% of homes rented, plenty of jobs come from landlords. Whoever calls, the quote comes first, and so does an honest no.',
   commonIntro:
     'In the older houses, doubles and apartment buildings around Vine Street in Carthage, these are the jobs that most often lead to a ductless system:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Carthage',
-        body: 'We usually set up single-zone for one problem room and multi-zone when several upstairs bedrooms share a condenser. Load is figured room by room for a Cincinnati July, since an oversized head shuts down early and the room ends up clammy. The indoor head mounts near the ceiling on a wall with nothing in front of it. The outdoor unit takes a pad in the back yard or a bracket where the side yard is tight. A covered line set and drain run through one small hole, a fresh circuit powers it, and the city mechanical permit is filed by us.',
+        body: 'We usually set up single-zone for one problem room and multi-zone when several upstairs bedrooms share a condenser. Load is figured room by room for a Cincinnati July, since an oversized head shuts down early and the room ends up clammy. Inside, the head mounts near the ceiling on a wall with nothing in front of it, and outside, the unit takes a pad in the back yard or a bracket where the side yard is tight. Between the two, a covered line set and drain run through one small hole, a fresh circuit powers the system, and the city mechanical permit is filed by us.',
       },
       {
         title: 'Financing a Mini-Split in Carthage',
@@ -40,11 +40,11 @@ export const carthage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We trace the ducts you have before pitching anything new, and we keep noise down around tenants. Every tech carries a license and insurance and has passed screening for background and drugs. A family business since 1993.',
+      'We trace the ducts you have before pitching anything new, and we keep noise down around tenants. Every tech carries a license and insurance and has passed screening for background and drugs, and the business has stayed in the family since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the price of a mini-split in Carthage?',
-        a: 'Mostly how many rooms you’re cooling. Once we’ve walked through, we name one fixed price, and nothing happens until you say yes. Extra heads, a multi-zone condenser, long copper runs down the siding, breaker or panel upgrades and a bracket instead of a pad all add to it. Financing is offered.',
+        a: 'Mostly how many rooms you’re cooling. Extra heads, a multi-zone condenser, long copper runs down the siding, breaker or panel upgrades and a bracket instead of a pad all add to it. Once we’ve walked through, we name one fixed price, nothing happens until you say yes, and financing is offered.',
       },
       {
         q: 'How long does a mini-split installation take in Carthage?',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Will a mini-split heat my upstairs in Carthage in winter?',
-        a: 'It will. Running in reverse, the ductless head pulls warmth from outside air, since it’s a heat pump. Because gas heats the large majority of homes here, most owners leave the furnace for deep cold while the heads warm those upstairs bedrooms.',
+        a: 'It will. The ductless head is a heat pump, so running in reverse it pulls warmth from outside air. Because gas heats the large majority of homes here, most owners leave the furnace for deep cold while the heads warm those upstairs bedrooms.',
       },
     ],
   },

@@ -40,11 +40,11 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Old frame houses and sloped yards are routine for our licensed electricians. They open your panel first, then wire the spa line, shutoff and bonding to code at a set price. Water by heavy current is safety work.',
+      'Old frame houses and sloped yards are routine for our licensed electricians. Because a spa puts water next to heavy current, they open your panel first, then wire the spa line, shutoff and bonding to code at a set price.',
     sharedFaqs: [
       {
         q: 'How much does it cost to wire a hot tub in Sayler Park?',
-        a: 'One flat figure, quoted after we’ve been inside the panel. What drives it is the panel’s leftover room and capacity, how far conduit has to climb or cross the yard to reach the tub, and whether a new panel is needed first. Qualifying homeowners can pay over time with financing.',
+        a: 'It’s one flat figure, quoted after we’ve been inside the panel. What drives it is the panel’s leftover room and capacity, how far conduit has to climb or cross the yard to reach the tub, and whether a new panel is needed first. Qualifying homeowners can pay over time with financing.',
       },
       {
         q: 'How long is a hot tub wiring job in Sayler Park?',

@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'If the house is cold, check a few things before booking. Make sure the thermostat is in heat mode and set above room temperature, and that nobody has switched the boiler off. A radiator cold along its top needs bleeding; after that, a hot water system reading low on the gauge can be refilled. Should the heat return, you’re done and owe us nothing. Send for us if the boiler keeps losing pressure, leaks at a valve or the base, kettles, shows a yellow flame or stops on an error. With a gas smell or a carbon monoxide alarm, everybody leaves first; call the gas company or 911 from outside.',
+        body: 'If the house is cold, check a few things before booking. Make sure the thermostat is in heat mode and set above room temperature, and that nobody has switched the boiler off. A radiator cold along its top needs bleeding, and once that’s done, a hot water system reading low on the gauge can be refilled. Should the heat return, you’re done and owe us nothing. Send for us if the boiler keeps losing pressure, leaks at a valve or the base, kettles, shows a yellow flame or stops on an error, since those go past what bleeding and refilling can fix. With a gas smell or a carbon monoxide alarm, everybody leaves first and calls the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Mount Healthy?',

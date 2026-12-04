@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Winton Hills is rented: Census figures put renters at 97.0%, and most of those homes are CMHA units at Winton Terrace and Findlater Gardens. If you live there, a water heater problem goes to the housing authority as a work order; you can’t book us, and switching to tankless is their decision. Private owners of the doubles and small buildings nearby can. In 1950s units a tankless install often means a new vent and more gas or panel capacity. Owners get the price before work.',
+    'Nearly every home in Winton Hills is rented: Census figures put renters at 97.0%, and most of those homes are CMHA units at Winton Terrace and Findlater Gardens. If you live there, a water heater problem goes to the housing authority as a work order; you can’t book us, and switching to tankless is their decision. Private owners of the doubles and small buildings nearby can book us directly. In 1950s units a tankless install often means a new vent and more gas or panel capacity, and owners get the price before work.',
   emergencyParagraph:
-    'Water from the unit or its connections: close the cold valve beneath, then gas or breaker. Gas smell: get out, no switches or relighting, call the gas utility from the sidewalk. CO detector sounding: everyone out. Infants, grandparents and the sick suffer first without hot water, so tenants should report it to CMHA. Owners: same day, weekends too.',
+    'If water is coming from the unit or its connections, close the cold valve beneath it, then shut off the gas or the breaker. If you smell gas, get out without touching switches or relighting anything, and call the gas utility from the sidewalk. When a CO detector sounds, everyone leaves. Infants, grandparents and the sick suffer first without hot water, so tenants should report it to CMHA right away. Owners can usually have us the same day, weekends too.',
   commonIntro:
     'For tenants and private rental owners in Winton Hills, these situations come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Winton Hills, and When You Don’t Need It',
-        body: 'Tenants: report the problem to management in writing; these checks are for owners and their maintenance staff. Confirm the gas valve and breaker are on. A gas unit needs power as well, so look for a tripped outlet or GFCI, or a power cut. Rinse a clogged inlet filter. Turn the tap up, since a weak stream may not fire the unit, and accept a brief burst of cold between uses. Call us when a fault code returns, water goes lukewarm or see-saws, the unit cuts out mid-shower, it won’t ignite, scale builds up, or a valve drips. We price repair and replacement by the unit.',
+        body: 'If you rent, report the problem to management in writing, because these checks are for owners and their maintenance staff. Start by confirming the gas valve and breaker are on, and remember that a gas unit needs power as well, so look for a tripped outlet or GFCI, or a power cut. Rinse a clogged inlet filter. Turn the tap up, since a weak stream may not fire the unit, and accept a brief burst of cold between uses. Call us when a fault code returns, water goes lukewarm or see-saws, the unit cuts out mid-shower, it won’t ignite, scale builds up, or a valve drips, and we price repair and replacement for that unit.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Winton Hills',
-        body: 'For owners, a yearly visit keeps a rental unit running. We push a descaling solution around the heat exchanger from its isolation valves, because minerals build up in every unit. The inlet screen gets washed, gas models get their venting and condensate line looked over, and a faucet test confirms flow and heat. One visit can cover several units in a building.',
+        body: 'For owners, a yearly visit keeps a rental unit running. Minerals build up in every unit, so we push a descaling solution around the heat exchanger from its isolation valves. The inlet screen gets washed, gas models get their venting and condensate line looked over, and a faucet test confirms flow and heat before we leave. One visit can cover several units in a building.',
       },
     ],
     whyTitle: 'Why Landlords in Winton Hills Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We’re straight with tenants about who to call and with owners about whether tankless pays in a rental. Licensed and insured, background checks and drug tests on every employee, and prices approved first.',
+      'We’re straight with tenants about who to call and with owners about whether tankless pays in a rental. Everyone on the job is licensed and insured, every employee has passed a background check and drug test, and prices are approved before work starts.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work on a rental in Winton Hills?',

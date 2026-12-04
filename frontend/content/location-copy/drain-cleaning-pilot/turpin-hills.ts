@@ -29,11 +29,11 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Turpin Hills',
-        body: 'Kitchen drains are the most common call in these houses, because fat, scraps and disposal mash have been coating them since the day the family moved in. Bathroom lines gather hair knotted with soap scum, and a toilet clogs either by itself or because the pipe downstream is shrinking. A gurgling lower-level toilet with several drains slow at once means the main line, the pipe every fixture empties into, is blocked. Clearing all of it brings back full flow, removes the source of the smell and leaves less for the next clog to grab. For one slow shower, clean the strainer and try a plunger first.',
+        body: 'Kitchen drains are the most common call in these houses, because fat, scraps and disposal mash have been coating them since the day the family moved in. Bathroom lines gather hair knotted with soap scum, and a toilet clogs either by itself or because the pipe downstream is shrinking. When a lower-level toilet gurgles and several drains slow at once, the blockage is in the main line, the pipe every fixture empties into. Clearing the lines brings back full flow, removes the source of the smell and leaves less for the next clog to grab. A single slow shower is a smaller job, so clean the strainer and try a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Turpin Hills',
-        body: 'We look at the line first, and main lines and clogs that keep coming back get a camera sent through. A snake handles a plug in one place, such as a single sink or toilet. Hydro jetting drives high-pressure water along the pipe and scours grease and root growth from the walls, which suits subdivision kitchen lines and laterals that keep narrowing. A broken or bellied section on the screen means a repair, and you see the picture with us. We wrap up by flow-testing every drain, then leave prevention tips and the option of a yearly cleaning.',
+        body: 'We look at the line first, and main lines and clogs that keep coming back get a camera sent through. The footage decides the tool. A snake handles a plug in one place, such as a single sink or toilet. Hydro jetting drives high-pressure water along the pipe and scours grease and root growth from the walls, which suits subdivision kitchen lines and laterals that keep narrowing. A broken or bellied section on the screen means a repair, and you see the picture with us. We wrap up by flow-testing every drain, then leave prevention tips and the option of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Turpin Hills',

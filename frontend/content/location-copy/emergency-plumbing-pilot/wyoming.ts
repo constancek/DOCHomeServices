@@ -4,7 +4,7 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'Wyoming’s costliest plumbing emergency is a supply line that cracks during a deep freeze and lets go above a finished room. Census numbers place the median house at 1954, the 1950s were the city’s busiest building decade, and roughly a quarter of homes predate 1940. Nearly all are owner-occupied, freestanding houses, and steel or patched supply pipe inside them can rust thin for years before failing in a single night. Our plumber shuts the water, finds the failed length and quotes a flat rate you approve before work begins.',
   emergencyParagraph:
-    'A split pipe soaking the plaster over a living room, or sewage climbing a tub where kids bathe, does more harm every hour. Cincinnati-area NOAA normals show about 100 freezing nights each winter, and supply line hugging an outside wall of an older house cracks first. Most calls from Wyoming see a plumber that same day, Sundays too.',
+    'A split pipe soaking the plaster over a living room, or sewage climbing a tub where kids bathe, does more harm every hour it goes on. Winter adds to the risk, since Cincinnati-area NOAA normals show about 100 freezing nights each winter, and a supply line hugging an outside wall of an older house cracks first. Most calls from Wyoming see a plumber that same day, Sundays too.',
   commonIntro:
     'Mid-century and prewar houses, almost all lived in by their owners, account for most of these four.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Wyoming',
-        body: 'The main shutoff in an older house here is generally near the floor on the wall the service line comes through, frequently beside the water heater, so close it. Then drain the system from the lowest faucet, hold off on flushing and drag rugs and chairs away from the water. Keep kids and pets back from sewage. If gas is in the air, leave the house before calling 911 or the gas utility. We coach you by phone.',
+        body: 'Close the main shutoff first. In an older house here it is generally near the floor on the wall the service line comes through, frequently beside the water heater. Then drain the system from the lowest faucet, hold off on flushing and drag rugs and chairs away from the water. Keep kids and pets back from sewage. If gas is in the air, leave the house before calling 911 or the gas utility. Through all of it, we coach you by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Call Us for Emergency Plumbing',

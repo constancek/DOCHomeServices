@@ -14,7 +14,7 @@ export const independence: LocationServiceCopy = {
     },
     {
       q: 'Can I use a generator in Independence while I wait for the repair?',
-      a: 'Yes, with two conditions. It has to sit outdoors, far enough from the house that exhaust can’t drift in, with appliances plugged into it on cords. And it must never be tied into a wall socket or the panel unless a transfer switch is fitted, because that energises the utility line. We can quote a transfer switch while we’re there.',
+      a: 'Yes, with two conditions. It has to sit outdoors, far enough from the house that exhaust can’t drift in, with appliances plugged into it on cords. And it must never be tied into a wall socket or the panel unless a transfer switch is fitted, because that energizes the utility line. We can quote a transfer switch while we’re there.',
     },
     {
       q: 'I rent a house in Independence and the storm left it dark, so what should I do?',
@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Independence',
-        body: 'Your neighbours’ garage doors are rumbling open and their kitchens are bright, and you’re in a drawer looking for batteries. When the outage is yours alone, the storm has almost certainly hurt something the homeowner owns. Utility crews fix the poles and wires, and their responsibility runs out at your meter. They will not energise a meter base hauled off the siding or a mast bent out of line, so your power waits on a licensed repair and a passed inspection. We look after the lot, from photos and the repair to the permit, the inspection slot and the reconnect paperwork.',
+        body: 'Your neighbors’ garage doors are rumbling open and their kitchens are bright, and you’re in a drawer looking for batteries. When the outage is yours alone, the storm has almost certainly hurt something the homeowner owns. Utility crews fix the poles and wires, and their responsibility runs out at your meter. They will not energize a meter base hauled off the siding or a mast bent out of line, so your power waits on a licensed repair and a passed inspection. We look after the lot, from photos and the repair to the permit, the inspection slot and the reconnect paperwork.',
       },
       {
         title: 'Storm Safety Before the Repair in Independence',
@@ -54,7 +54,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'What does my insurance company need after storm damage in Independence?',
-        a: 'An adjuster wants proof, meaning photos of the damage taken before anything was cleared and a bill that breaks out each part and task. We give you both. Storm harm on the homeowner’s side of the service is a question for your own insurer, not the utility, and your policy settles the outcome. Qualifying homeowners can finance.',
+        a: 'An adjuster wants proof, meaning photos of the damage taken before anything was cleared and a bill that breaks out each part and task, and we give you both. Storm harm on the homeowner’s side of the service is a question for your own insurer, not the utility, and your policy settles the outcome. For whatever the policy doesn’t pay, qualifying homeowners can finance.',
       },
       {
         q: 'How fast can you get out to Independence after a big storm?',

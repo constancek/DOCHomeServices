@@ -35,7 +35,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in East Walnut Hills',
-        body: 'Each layout starts from what happens there after dinner. Porch owners here often read or eat outside, so a crisp light over the table pairs with a lower glow above the swing. A courtyard has people passing through with groceries, so walks and stair treads need steady light, with a warmer pool where residents linger. We walk the space with you, mark where each fixture belongs, fit outdoor-rated parts and judge the result after sunset. Garden beds beside the porch could join a landscape lighting plan someday. Most patio jobs like these finish in a single day.',
+        body: 'Each layout starts from what happens there after dinner. Porch owners here often read or eat outside, so a crisp light over the table pairs with a lower glow above the swing. A courtyard has people passing through with groceries, so walks and stair treads need steady light, with a warmer pool where residents linger. We walk the space with you, mark where each fixture belongs, fit outdoor-rated parts and judge the result after sunset. Most patio jobs like these finish in a single day, and if the garden beds beside the porch start to look dark next to the lit patio, they could join a landscape lighting plan someday.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in East Walnut Hills',

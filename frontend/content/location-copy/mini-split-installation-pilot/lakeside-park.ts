@@ -31,11 +31,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Lakeside Park',
-        body: 'Picking the system starts with counting rooms. One room means single-zone, an indoor head paired with its own outdoor unit, and a basement and a sunroom together can share an outdoor unit as multi-zone. Each room’s cooling load is figured on its own, because a head that’s too big cycles off early and the air stays muggy. Heads mount high, clear of curtains. Outside, the unit rests on a level pad or wall bracket, and the line set passes through a small covered hole. Each system needs its own circuit, and a full panel may mean a service upgrade arranged with Duke Energy Kentucky.',
+        body: 'Picking the system starts with counting rooms. One room means single-zone, an indoor head paired with its own outdoor unit, while a basement and a sunroom together can share an outdoor unit as multi-zone. Each room’s cooling load is figured on its own, because a head that’s too big cycles off early and the air stays muggy. Once sized, the heads mount high, clear of curtains, and outside the unit rests on a level pad or wall bracket, with the line set passing through a small covered hole. Each system needs its own circuit, and a full panel may mean a service upgrade arranged with Duke Energy Kentucky.',
       },
       {
         title: 'Financing a Mini-Split in Lakeside Park',
-        body: 'Payments can be spread out on a mini-split in Lakeside Park. The credit decision comes back right away on approval, and settling early never adds a penalty. We agree the flat price before any drilling, so you finance exactly what’s quoted. Doing the basement this year and the sunroom next year works too, with each one financed separately if that suits your budget better.',
+        body: 'Payments can be spread out on a mini-split in Lakeside Park, with a credit decision that comes back right away on approval and no penalty for settling early. We agree the flat price before any drilling, so you finance exactly what’s quoted. Doing the basement this year and the sunroom next year works too, with each one financed separately if that suits your budget better.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Mini-Split Installation',
@@ -48,7 +48,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'How long does a mini-split take to install in Lakeside Park?',
-        a: 'Most single-zone jobs here take a day. Multi-zone runs longer, particularly when line sets have to reach a basement and an upper floor in the same house. Plaster in the older homes slows us a little on purpose. You’ll have the schedule before you sign.',
+        a: 'Most single-zone jobs here take a day. Multi-zone runs longer, particularly when line sets have to reach a basement and an upper floor in the same house. In the older homes we also slow down on purpose wherever the lines pass through plaster, which takes a gentler hand than drywall. You’ll have the schedule before you sign.',
       },
       {
         q: 'Can a mini-split heat a room in Lakeside Park through winter?',

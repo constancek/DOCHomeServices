@@ -37,7 +37,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Reading',
-        body: 'Older houses in Reading should have the lateral scoped every couple of years, and buyers should ask for a scope before closing. Any backup that repeats is a reason too. Clay generally holds up 50 to 60 years and cast iron 50 to 75 years, and many laterals here are older than that. Between scopes, a cleanout scrubs soap, grease and grit off the pipe wall.',
+        body: 'Clay generally holds up 50 to 60 years and cast iron 50 to 75 years, and many laterals in Reading are older than that, so older houses here should have the lateral scoped every couple of years. Buyers should ask for a scope before closing, and any backup that repeats is a reason to book one as well. Between scopes, a cleanout scrubs soap, grease and grit off the pipe wall.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Sewer Repair',

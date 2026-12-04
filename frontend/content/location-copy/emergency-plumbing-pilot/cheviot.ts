@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'In Cheviot, the pipe that fails tonight has usually been in the wall since before the war. Nearly half the city’s houses were standing by 1939, Census counts show, and hardly any are newer than 1980, so supply runs and drain stacks have worn thin together. Two-families and a few big apartment buildings break up the rows of detached houses, and renters make up close to half the households. Our plumber stops the flow, then you sign off on a flat price before any repair.',
   emergencyParagraph:
-    'Water pouring through a ceiling over a finished room, or sewage pooling where kids play, spreads by the hour. Expect about 100 freezing nights a year here, NOAA normals say. If you smell gas, leave and dial the gas utility or 911 from the yard. A plumber reaches Cheviot that same day on most calls, Sundays as well.',
+    'Water pouring through a ceiling over a finished room, or sewage pooling where kids play, spreads by the hour, and winter adds frozen pipes to the list, with about 100 freezing nights a year here by NOAA normals. If you smell gas, leave and dial the gas utility or 911 from the yard. A plumber reaches Cheviot that same day on most calls, Sundays as well.',
   commonIntro:
     'In Cheviot, pre-war houses, two-families and apartment buildings throw these emergencies most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const cheviot: LocationServiceCopy = {
     },
     {
       q: 'Why do pipes give out with no warning in older houses in Cheviot?',
-      a: 'Galvanized steel rusts outward from its bore, so the outside can look fine until the day a threaded joint lets go. Close to half the houses in Cheviot were built by 1939. Water that runs brown at the first tap of the day, or a shower that weakens month after month, deserves a look before that joint opens.',
+      a: 'Galvanized steel rusts outward from its bore, so the outside can look fine until the day a threaded joint lets go. In Cheviot, where close to half the houses were built by 1939, plenty of homes are old enough for that to be a live concern. Water that runs brown at the first tap of the day, or a shower that weakens month after month, deserves a look before that joint opens.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Cheviot',
-        body: 'The city stands on high ground with no river running through it, so water damage here nearly always starts indoors. In pre-1950 homes, galvanized supply lines rust shut from within until a nipple or elbow splits, often behind plaster where nobody notices until a ceiling sags. A pipe tucked in an exterior wall may also freeze and crack in a long hard freeze. Left alone, a burst pipe pours out hundreds of gallons of water a day, soaking joists, wiring and floors. We cut the supply, open only as much wall as the repair needs and replace the bad section. Then we run every tap.',
+        body: 'The city stands on high ground with no river running through it, so water damage here nearly always starts indoors. In pre-1950 homes, galvanized supply lines rust shut from within until a nipple or elbow splits, often behind plaster where nobody notices until a ceiling sags. A pipe tucked in an exterior wall may also freeze and crack in a long hard freeze. Left alone, a burst pipe pours out hundreds of gallons of water a day, soaking joists, wiring and floors. We cut the supply, open only as much wall as the repair needs and replace the bad section, then run every tap to check the repair holds.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Cheviot',
@@ -37,7 +37,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Cheviot',
-        body: 'Close the main shutoff. Pre-war houses in Cheviot tend to keep it near the floor by the meter, right where the service pipe comes into the house. Tenants in apartments or two-families can turn the little valve feeding the leaking sink or toilet, then ring the landlord. Don’t flush or run any water. Keep kids and pets well back from sewage and out of puddles near anything plugged in. Phone us and we’ll go through it with you.',
+        body: 'Close the main shutoff first. Pre-war houses in Cheviot tend to keep it near the floor by the meter, right where the service pipe comes into the house. Tenants in apartments or two-families can turn the little valve feeding the leaking sink or toilet instead, then ring the landlord. Until the leak is handled, don’t flush or run any water, and keep kids and pets well back from sewage and out of puddles near anything plugged in. Phone us and we’ll go through the rest with you.',
       },
     ],
     whyTitle: 'Why Owners, Landlords and Tenants in Cheviot Call Us for Emergency Plumbing',

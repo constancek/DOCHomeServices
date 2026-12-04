@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'Can an owner of a two-family near Xavier light both units at once?',
-      a: 'Yes, and the owner arranges it. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order. We install lights, not leases. A tenant may change a bulb, but opening a ceiling needs the owner’s sign-off.',
+      a: 'Yes, and the owner arranges it. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, so lighting both units in one visit is the owner’s call to make. A tenant may change a bulb, but opening a ceiling needs the owner’s sign-off, and leases are a matter between owner and tenant rather than something we handle.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Evanston',
-        body: 'With a lone fixture in the middle of an old kitchen, your body casts a shadow across the counter. Recessed lights only cure it when they sit over the work instead of in a tidy grid. Spaced too wide, they leave dark pockets, and spaced too tight, they make the room feel flat. We begin with your routine, inspect the plaster and joists, map positions, pick housings, run wire, install each light and test it. Expect our advice on how many fixtures the room calls for. If an existing light goes out, start with a new bulb and the breaker.',
+        body: 'With a lone fixture in the middle of an old kitchen, your body casts a shadow across the counter, and recessed lights only cure that when they sit over the work instead of in a tidy grid. Spacing counts as well, since cans set too wide leave dark pockets and cans set too tight make the room feel flat, so expect our advice on how many fixtures the room calls for. We begin with your routine, inspect the plaster and joists, map positions, pick housings, run wire, install each light and test it. If an existing light goes out later, start with a new bulb and the breaker.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Evanston',
@@ -35,12 +35,12 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Evanston',
-        body: 'Above pre-war kitchen counters, LED cans put brightness right on the cutting board. A moisture-rated fixture keeps a bathroom well lit over the shower. Through a hallway or up a staircase, they light each step. Swivel trims can wash built-ins or a dining room wall. LEDs need less electricity than old bulbs and hold up for years, so high plaster ceilings rarely need a ladder.',
+        body: 'Recessed LED cans earn their place room by room. Above pre-war kitchen counters they put brightness right on the cutting board, and in a bathroom a moisture-rated fixture keeps the space well lit over the shower. Through a hallway or up a staircase they light each step, and swivel trims can wash built-ins or a dining room wall. Because LEDs need less electricity than old bulbs and hold up for years, high plaster ceilings rarely need a ladder.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians who check the plaster, the depth above it and the circuit before cutting. They set the lights out so the room glows evenly, wire them to code and settle the price beforehand.',
+      'Our licensed electricians check the plaster, the depth above it and the circuit before cutting. Then they set the lights out so the room glows evenly, wire them to code and settle the price beforehand.',
     sharedFaqs: [
       {
         q: 'What goes into the price of cans for an older house in Evanston?',

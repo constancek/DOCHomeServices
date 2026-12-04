@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'North Bend is a small village of mostly newer houses, and Census figures give a median build of 1991. Outlet calls in those usually mean adding something, like a GFCI in the garage, USB ports in a kitchen or office, or a workshop circuit. More than a quarter of homes predate 1940, though, and those were wired for far fewer plugs, so cords and strips pick up the slack. Our electrician checks the receptacle, its wiring and the panel, says when a reset fixes it, and prices it before work.',
   emergencyParagraph:
-    'Hot, scorched or sparking receptacles in North Bend, a switch giving off a burnt smell, a jolt from a plate, or a breaker that slaps off again after a reset all warrant a call that day. Throw that breaker only if you’re dry. Should anything smolder, get out and phone 911. Most calls are same day, weekends too.',
+    'In North Bend, a receptacle that’s hot, scorched or sparking, a switch with a burnt smell, a jolt off a plate, or a breaker that slaps off again after a reset needs a call that day, and we get to most of them that day, weekends too. Throw that breaker only if you’re standing dry, and if anything smolders, get out and phone 911.',
   commonIntro:
     'In newer subdivisions and older houses alike, these come up most often in North Bend.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northBend: LocationServiceCopy = {
     },
     {
       q: 'Can you add outlets in a condo or townhouse in North Bend?',
-      a: 'Yes. About one home in six here is attached housing. Inside your unit, outlets can be added or upgraded, though shared walls and exterior receptacles may need the association to sign off first. Before anything goes in, we meter your panel and the circuit so the new outlets have room.',
+      a: 'Yes. About one home in six here is attached housing, and in those units the outlets inside your own walls can be added or upgraded. Shared walls and exterior receptacles may need the association to sign off first. Before anything goes in, our electrician meters your panel and the circuit to be sure the new outlets have room.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in North Bend',
-        body: 'A GFCI is easy to explain. It counts current leaving on one wire and coming home on the other, and if some never arrives, it shuts off fast, because that missing current may be passing through a person. Water alone doesn’t set it off; water just tends to open the path. Code asks for GFCIs in bathrooms, kitchens, garages, basements and at outdoor receptacles. In North Bend, a 1990s house can still lack one on the deck or in a finished basement, and a pre-1940 house may have none. USB outlets save hunting for a charger.',
+        body: 'A GFCI is simple to explain. It counts current going out on one wire and coming back on the other, and when some never arrives, it shuts off fast, because the missing current may be passing through a person. Water by itself won’t set it off; it just tends to open that path. Code calls for GFCIs in bathrooms, kitchens, garages, basements and at outdoor receptacles. In North Bend, even a 1990s house can be missing one on the deck or in a finished basement, and a pre-1940 house may have none. A couple of USB outlets in the mix save hunting for a charger.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in North Bend',
-        body: 'In North Bend, a reset button settles a lot of outlet calls before we’re needed. Go around the bathrooms, the garage, the basement and the outdoor receptacles and push in any GFCI that has popped, since one can cut power to a room it doesn’t sit in. Then look over the panel for a breaker handle out of line. Work the wall switches, because one may run that outlet. Fitting USB ports or a smart switch is a comfort upgrade and won’t repair anything. Warmth, humming, char marks or sparks, or a breaker that won’t stay on after a reset, is where you stop and call us.',
+        body: 'In North Bend, plenty of outlet calls end with a reset button before we’re needed. Walk the bathrooms, the garage, the basement and the outdoor receptacles and press in any GFCI that has popped, because one can cut power to a room it doesn’t sit in. Next, check the panel for a breaker handle out of line, and try the wall switches, since one may be running that outlet. A USB port or smart switch is a comfort upgrade and repairs nothing. Stop and call us at warmth, humming, char marks or sparks, or a breaker that won’t stay on after a reset.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in North Bend',
@@ -42,11 +42,11 @@ export const northBend: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Switches and Outlets',
     whyParagraph:
-      'Before pricing anything in North Bend, a licensed electrician meters the outlet, its circuit and the panel and tells you if a reset or one new receptacle covers it. Each device is grounded to code, priced up front.',
+      'In North Bend, nothing gets priced until a licensed electrician has metered the outlet, its circuit and the panel and told you whether a reset or one new receptacle covers it. Every device goes in grounded to code, with the price given up front.',
     sharedFaqs: [
       {
         q: 'What decides the price of outlet work in North Bend?',
-        a: 'You’ll see a flat rate after testing and okay it before any work. Device count pushes it up or down, and so do GFCI or USB models and any wiring or panel repair the test finds. Bigger jobs can be financed.',
+        a: 'After testing you see a flat rate, and nothing starts until you okay it. Device count pushes it up or down, as do GFCI or USB models and any wiring or panel repair the test finds. Financing is there for bigger jobs.',
       },
       {
         q: 'How does a GFCI know something is wrong?',

@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'In Bridgetown, the typical drain job is a post-war house on its own lot, with a sewer lateral that crosses the front yard before it reaches the street. Census figures put the median house at 1962 and show about nine in ten homes owner-occupied, so whoever calls usually owns every foot of it. Shade trees that have grown up beside those houses send roots after the joints. Kitchen grease and shower hair cover most of the rest. The flat rate is yours to approve before any cable goes in.',
   emergencyParagraph:
-    'Sewage seeping up in a basement in Bridgetown should keep young children and anyone with a weak immune system well away. Hold off on flushing, showers and the washer until the line is open. Paneling, drywall and carpet pull in more the longer it sits. Most backups get cleared the same day, weekends included.',
+    'Sewage seeping up in a basement in Bridgetown should keep young children and anyone with a weak immune system well away. Hold off on flushing, showers and the washer until the line is open, since whatever goes down the drain only adds to what surfaces, and paneling, drywall and carpet pull in more the longer it sits. Most backups get cleared the same day, weekends included.',
   commonIntro:
     'Along Bridgetown Road and the post-war side streets around it, these are the signs that usually bring us out:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Bridgetown',
-        body: 'Most houses in this part of Green Township date from the 1940s through the 1970s, and their drains clog in three spots. Under the kitchen sink, fat, scraps and disposal mush build a sticky lining. In the bathroom, hair and soap scum gather faster than anywhere else. Out under the yard, the main line carries it all, and beneath old shade trees it is where roots get in. Several drains going slow together means the main. For one sluggish shower, lift the strainer, pull the hair and work a plunger. Our cleaning takes out the full blockage, so water runs at full speed again and keeps doing it.',
+        body: 'Most houses in this part of Green Township date from the 1940s through the 1970s, and their drains clog in three spots. Under the kitchen sink, fat, scraps and disposal mush build a sticky lining. In the bathroom, hair and soap scum gather faster than anywhere else. Out under the yard, the main line carries it all, and beneath old shade trees it is where roots get in. When several drains go slow together, the blockage is in that main. For one sluggish shower, lift the strainer, pull the hair and work a plunger. Our cleaning takes out the full blockage, so water runs at full speed again and keeps doing it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Bridgetown',

@@ -4,7 +4,7 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'Once the village has its lights back and your place is still out, drag any generator into the yard, run it on extension cords only, and ring us, because in New Miami, the fault nearly always sits on hardware the owner is answerable for. The median home here dates from 1960, Census figures show, and almost all are single detached houses. Plenty keep the mast, cable and panel they started with, so one jerk on the drop travels further than the visible kink. Pictures and the price come first.',
   emergencyParagraph:
-    'A dark house means the gas furnace won’t light, the air conditioner stays off and the sump pit fills while runoff is still crossing the yard. Spot a line down near Riverside Drive or Whitaker Avenue and dial 911 and Duke Energy Ohio before us. Storm mornings get jammed, yet most village homes see our electrician that day, weekends included.',
+    'A dark house means the gas furnace won’t light, the air conditioner stays off and the sump pit fills while runoff is still crossing the yard. If you spot a line down near Riverside Drive or Whitaker Avenue, dial 911 and Duke Energy Ohio first, ahead of any call to us. Storm mornings get jammed, yet most village homes still see our electrician that day, weekends included.',
   commonIntro:
     'On the postwar single houses that make up nearly the whole village, the storm damage we get called for usually looks like this:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const newMiami: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Call Us After a Storm',
     whyParagraph:
-      'Licensed electricians who drop other jobs for a house left dark by a storm. We photograph every bit of damage for your insurer, rebuild the mast, meter box or cable, meet the inspector, and quote before we begin.',
+      'Our licensed electricians drop other jobs for a house left dark by a storm. We photograph every bit of damage for your insurer, rebuild the mast, meter box or cable, meet the inspector, and quote before we begin.',
     sharedFaqs: [
       {
         q: 'Why is my house in New Miami still dark when the neighbours have power?',
@@ -50,7 +50,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'What should I give my insurer after storm damage in New Miami?',
-        a: 'Adjusters lean on snapshots taken before cleanup and an invoice listing each part and task. You get both from us. Your homeowner policy handles a storm-wrecked mast or meter box, the utility doesn’t, and the adjuster settles the amount. Financing through us is open to qualifying homeowners.',
+        a: 'Adjusters lean on snapshots taken before cleanup and an invoice listing each part and task, and you get both from us. A storm-wrecked mast or meter box falls under your homeowner policy rather than the utility, and the adjuster settles the amount. Financing through us is open to qualifying homeowners.',
       },
       {
         q: 'How soon can an electrician come to New Miami after a storm?',

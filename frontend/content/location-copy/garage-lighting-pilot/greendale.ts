@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'In Greendale, a typical garage job begins at a 1950s house up the hill from Lawrenceburg, where one fixture by the door opener leaves the far fender in gloom. Census figures put the median house at 1958, with a fair number older, so some garages stand alone at the back of the lot. Almost every home is a detached house its owner lives in. The fix usually means several lights spread overhead. We find out what the garage is for, test its circuit and settle the price first.',
+    'In Greendale, a typical garage job begins at a 1950s house up the hill from Lawrenceburg, where one fixture by the door opener leaves the far fender in gloom. Census figures put the median house at 1958, with a fair number older, so some garages stand alone at the back of the lot, and almost every home is a detached house its owner lives in. One light can’t reach every corner of those garages, so the fix usually means several spread overhead. We find out what the garage is for, test its circuit and settle the price first.',
   commonIntro: 'Owners in Greendale usually spot one of these before picking up the phone.',
   localFaqs: [
     {
@@ -26,7 +26,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Greendale',
-        body: 'We usually outfit garages in Greendale with LED shop lights or flush ceiling panels, a task light above the bench and a sensor light where you walk in carrying groceries. LEDs throw plenty of light, sip less power than older bulbs, barely warm up and outlast them by a wide margin. An unheated garage needs housings rated to start in the cold, and the January normal low sits near 23°F at CVG under NOAA’s 1991 to 2020 normals. We plan around your use of the space and whatever wiring already runs through those walls.',
+        body: 'We usually outfit garages in Greendale with LED shop lights or flush ceiling panels, a task light above the bench and a sensor light where you walk in carrying groceries. LEDs throw plenty of light, sip less power than older bulbs, barely warm up and outlast them by a wide margin. Because the January normal low sits near 23°F at CVG under NOAA’s 1991 to 2020 normals, an unheated garage needs housings rated to start in the cold. Every layout is planned around how you use the space and whatever wiring already runs through those walls.',
       },
       {
         title: 'Garage Lighting Layouts in Greendale',

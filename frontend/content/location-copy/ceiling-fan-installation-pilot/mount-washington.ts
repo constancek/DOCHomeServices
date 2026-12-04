@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, only about one home in nine across Mount Washington was built before 1940, and most went up after the war. In those postwar houses each bedroom tends to have a single ceiling light on a box meant only for it, and many living rooms were built with no ceiling fixture. Roughly two in five homes are rented. We look at the box before anything else, admit it when snugging the old fan is enough, and set the price while the light still hangs.',
+    'By Census figures, only about one home in nine across Mount Washington was built before 1940, and most went up after the war. In those postwar houses each bedroom tends to have a single ceiling light on a box meant only for it, and many living rooms were built with no ceiling fixture. Roughly two in five homes are rented, so the person booking may be a landlord. Either way, we look at the box before anything else, admit it when snugging the old fan is enough, and set the price while the light still hangs.',
   commonIntro:
     'Postwar houses, along with a fair number of apartments, bring in most of our fan work in Mount Washington.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mount Washington',
-        body: 'Postwar bedrooms here are modest, so a compact fan on a tight mount is the safe pick. A living room that runs into the dining area needs broader blades to reach both ends. Houses from the 1980s and 90s sometimes have a vaulted great room, and there a longer rod brings the blades down. If the bedroom’s only light is the one coming down, choose a fan with a light. Porches and patios need a weather-rated fan, and a higher airflow rating pushes more air.',
+        body: 'Postwar bedrooms here are modest, so a compact fan on a tight mount is the safe pick, while a living room that runs into the dining area needs broader blades to reach both ends. Houses from the 1980s and 90s sometimes have a vaulted great room, and there a longer rod brings the blades down to where people sit. Light matters as much as size: if the bedroom’s only light is the one coming down from the ceiling, choose a fan with a light. Out on porches and patios you need a weather-rated fan, and a higher airflow rating pushes more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Washington',
-        body: 'Owners in Mount Washington can handle the first round. If it sways, snug the screws at each blade and the bracket, then clip the weight from the fan’s parts bag onto whichever blade steadies it. When a remote goes quiet, try a new battery, and check the chain and wall switch. The slider by the motor sets winter or summer. We take over for a box without a fan rating, new cable or a switch, a tall ceiling, and a fan that hums, smells hot or makes lamps dim. Renters ask the landlord to book. We also install recessed lighting and fixtures.',
+        body: 'Owners in Mount Washington can handle the first round. If it sways, snug the screws at each blade and the bracket, then clip the weight from the fan’s parts bag onto whichever blade steadies it. When a remote goes quiet, try a new battery and check the chain and wall switch, and keep in mind that the slider by the motor sets winter or summer. We take over for a box without a fan rating, new cable or a switch, a tall ceiling, and a fan that hums, smells hot or makes lamps dim. Renters should ask the landlord to book that work, and the same visit can cover recessed lighting and fixtures, which we install too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Washington',
-        body: 'About six in ten homes in Mount Washington heat with gas, and the warm air from the registers ends up against the ceiling and up the stairs while a back bedroom or the lower level stays cool. Through the cold months, reverse the fans and keep them slow. Air rises through the blades, then spills back down along the walls, so the rooms come closer together and the furnace gets some rest. On a fan-rated box that’s safe all winter.',
+        body: 'About six in ten homes in Mount Washington heat with gas, and the warm air from the registers ends up against the ceiling and up the stairs while a back bedroom or the lower level stays cool. Reversing the fans and keeping them slow through the cold months evens that out: air rises through the blades, then spills back down along the walls, so the rooms come closer together and the furnace gets some rest. On a fan-rated box, that’s safe all winter.',
       },
     ],
     whyTitle: 'Why Residents in Mount Washington Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you charge for ceiling fan installation in Mount Washington?',
-        a: 'Expect one flat figure, given after the box is open. Swapping a box that can’t take a fan raises it, and so do a high ceiling, a run of new cable or a switch, and a porch model. Qualifying homeowners may finance, a help when new lights join the job.',
+        a: 'Expect one flat figure, given after the box is open, since what sits behind the canopy decides most of it. Swapping a box that can’t take a fan raises the price, and so do a high ceiling, a run of new cable or a switch, and a porch model. Qualifying homeowners may finance, which helps when new lights join the job.',
       },
       {
         q: 'Can a fan be installed safely on a high ceiling in Mount Washington?',

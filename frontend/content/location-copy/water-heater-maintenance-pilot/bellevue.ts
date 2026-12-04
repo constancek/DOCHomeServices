@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue’s median home dates to 1938, and 63.7% of its housing was built in 1939 or earlier, per Census figures. That makes most services here a cellar job: a flue connector to examine, a drain fitting that may not have budged in years and gas piping we check by eye. Renters are 29.9% of households, and for them the landlord does the booking. We set a flat figure before any work, and we’ll say plainly when a heater isn’t worth the money.',
+    'Bellevue’s median home dates to 1938, and 63.7% of its housing was built in 1939 or earlier, per Census figures. That makes most services here a cellar job: a flue connector to examine, a drain fitting that may not have budged in years and gas piping we check by eye. Renters are 29.9% of households, and in those homes the landlord does the booking. Whoever books, we set a flat figure before any work, and we’ll say plainly when a heater isn’t worth the money.',
   commonIntro:
     'These are what usually get a heater in Bellevue on our schedule:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking is sensible when the heater works but has never been drained, when you’ve moved into one of the pre-war houses here without any records, or when popping or rumbling has just begun. It isn’t sensible on a shell already leaking, which needs replacing however clean it gets, or a tank with rusty hot water or nearly worn out; we’ll tell you to keep the money for a new heater. Between visits, a handy owner can draw a bucket off the bottom. We recommend a yearly visit.',
+        body: 'Booking is sensible when the heater works but has never been drained, when you’ve moved into one of the pre-war houses here without any records, or when popping or rumbling has just begun. It isn’t sensible on a shell already leaking, which needs replacing however clean it gets, or a tank with rusty hot water or nearly worn out; we’ll tell you to keep the money for a new heater. For a healthy tank we recommend a yearly visit, and between visits a handy owner can draw a bucket off the bottom.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Bellevue',
-        body: 'Gas heat is the norm in Bellevue. On a gas tank we drain, pull the anode, then inspect burner and flue; on an electric tank the elements and thermostats get tested instead. For a tankless unit, we flush a descaling solution around its heat exchanger and wash the inlet filter. We’ll mention tankless once when a tank is due, and leave it there.',
+        body: 'Gas heat is the norm in Bellevue, so most maintenance visits there start at a gas tank: we drain it, pull the anode, then inspect the burner and flue. On an electric tank the elements and thermostats get tested instead. A tankless unit gets a descaling solution flushed around its heat exchanger and its inlet filter washed. When a tank is due, we’ll mention tankless once and leave it there.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar heaters under houses from before 1940 are the core of our work in Bellevue. Each technician carries a license and insurance and has cleared background and drug screening, and the flat figure comes first, no weekend overtime.',
+      'Cellar heaters under houses from before 1940 are the core of our work in Bellevue. Each technician carries a license and insurance and has cleared background and drug screening, and the flat figure comes first, with no overtime added on weekends.',
     sharedFaqs: [
       {
         q: 'How is heater maintenance priced in Bellevue?',

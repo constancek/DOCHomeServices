@@ -4,7 +4,7 @@ export const crestviewHills: LocationServiceCopy = {
   localParagraph:
     'A leak seldom stays private in Crestview Hills. Census figures show about a quarter of homes here are attached condos and townhomes, and another fifth sit in buildings of five or more units, so a cracked fitting can be dripping into a neighbor’s drywall before you spot it. Most of the plumbing went in during the 1980s and 1990s, old enough for original valves and heater hookups to start letting go. We close off the water first, then put a fixed figure in front of you before any repair.',
   emergencyParagraph:
-    'Water coming through a ceiling into the unit below, or sewage backing into a tub the kids use, costs two households more every hour. Exterior-wall pipe can crack below freezing. If you smell gas, get outside before you phone the gas company or 911. On most jobs a plumber is with you the day you call, Sundays too.',
+    'Water coming through a ceiling into the unit below, or sewage backing into a tub the kids use, costs two households more every hour it runs. Cold weather brings its own risk, since pipe in an exterior wall can crack below freezing. If you smell gas, get outside before you phone the gas company or 911. On most jobs a plumber is with you the day you call, Sundays too.',
   commonIntro:
     'Townhomes, condos and detached houses from the 1980s and 1990s share most of the trouble in Crestview Hills, and four calls stand out:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Crestview Hills',
-        body: 'Know where the main shutoff is before trouble starts. In a condo or townhome, look beside the water heater or where the line comes through the wall, and in a detached house, where the supply enters. Turn it clockwise until it stops. Leave the toilets and sinks alone, carry rugs and electronics clear and keep children and pets back from any sewage. Warn the neighbor below or beside you. We stay on the phone while you work.',
+        body: 'Know where the main shutoff is before trouble starts. In a condo or townhome, look beside the water heater or where the line comes through the wall, and in a detached house, where the supply enters. Turn it clockwise until it stops. Leave the toilets and sinks alone, carry rugs and electronics clear and keep children and pets back from any sewage. If you share walls, warn the neighbor below or beside you, since the water may already be heading their way. We stay on the phone while you work.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crestview Hills Call Us for Emergency Plumbing',
     whyParagraph:
-      'A licensed, background-checked plumber picks up seven days a week and usually reaches you that day. We stop the leak, quote one fixed figure with no weekend premium and repair what failed rather than patching it.',
+      'A licensed, background-checked plumber picks up seven days a week and usually reaches you that day. Once there, we stop the leak first, quote one fixed figure with no weekend premium and repair what failed rather than patching it.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems count as an emergency in Crestview Hills?',

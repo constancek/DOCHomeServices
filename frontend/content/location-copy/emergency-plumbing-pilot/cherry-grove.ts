@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'In Cherry Grove, nearly every emergency call is to an owner-occupied house from the 1960s or 1970s, and at that age the trouble tends to be a main drain that clogs, a tank heater leaking, or a supply line in a cold exterior wall. The Census counts close to eight in ten homes from those two decades and almost every one a detached house. With so many built together, neighbors tend to hit the same failures. We stop the damage, then name a flat price for you to accept.',
+    'In Cherry Grove, nearly every emergency call is to an owner-occupied house from the 1960s or 1970s. The Census counts close to eight in ten homes from those two decades and almost every one a detached house, and at that age the trouble tends to be a main drain that clogs, a tank heater leaking, or a supply line in a cold exterior wall. With so many built together, neighbors tend to hit the same failures. We stop the damage, then name a flat price for you to accept.',
   emergencyParagraph:
-    'Raw sewage rising in the kids’ bathtub, or a supply line spraying behind drywall in a finished family room, costs more each hour. NOAA normals tally about 100 freezing nights in an average Cincinnati year, and an exterior-wall line in a 1970s house is exposed to every one. Most of Cherry Grove gets a plumber that day, weekends included.',
+    'Raw sewage rising in the kids’ bathtub, or a supply line spraying behind drywall in a finished family room, costs more each hour it runs. Cold makes the second one likely here: NOAA normals tally about 100 freezing nights in an average Cincinnati year, and an exterior-wall line in a 1970s house is exposed to every one. Most of Cherry Grove gets a plumber that day, weekends included.',
   commonIntro:
     'In Cherry Grove, streets of 1960s and 1970s houses, nearly all owner-occupied, send us these four emergency calls above all.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Cherry Grove',
-        body: 'After burst pipes, a blocked main is what we see next in Cherry Grove. Drain lines laid around 1970 snag roots, scale and paper at their joints, and once the main closes up, sewage climbs out of the lowest tub or shower while the sinks stop draining. Water heaters like to quit on the weekend the whole family is home, and our plumber repairs it, swaps it out or puts in a tank or tankless unit before the day ends. We get things safe and usable first, then do the lasting repair.',
+        body: 'After burst pipes, a blocked main is what we see next in Cherry Grove. Drain lines laid around 1970 snag roots, scale and paper at their joints, and once the main closes up, sewage climbs out of the lowest tub or shower while the sinks stop draining. A dead water heater is a different kind of trouble, since they like to quit on the weekend the whole family is home, and our plumber repairs it, swaps it out or puts in a tank or tankless unit before the day ends. Whichever problem brought us, we get things safe and usable first, then do the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Cherry Grove',
-        body: 'Most houses here put the main shutoff where the water service comes in, often a few steps from the heater. Crank it closed. While the main drain is backed up, leave every sink, toilet and washer idle, and keep the kids and pets clear of sewage. If you smell gas, clear out of the house and phone the gas utility or 911 from the driveway. We coach you by phone in the meantime.',
+        body: 'Most houses here put the main shutoff where the water service comes in, often a few steps from the heater, so crank that valve closed first. While the main drain is backed up, leave every sink, toilet and washer idle, and keep the kids and pets clear of sewage. If you smell gas, clear out of the house and phone the gas utility or 911 from the driveway. We coach you by phone in the meantime.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Call Us for Emergency Plumbing',

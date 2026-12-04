@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, many fans hang where a glass bowl light used to be. Census figures put the median house at 1968, and roughly two in three went up between the 1940s and the 70s, when bedroom ceilings often got a shallow pancake box screwed to one joist. That box was sized for a light, so a fan on it loosens, and we fix that with a hanger bar between joists. Around three households in ten rent. We look first, admit when tightening alone will do, and quote before work.',
+    'In White Oak, many fans hang where a glass bowl light used to be. Census figures put the median house at 1968, and roughly two in three went up between the 1940s and the 70s, when bedroom ceilings often got a shallow pancake box screwed to one joist. That box was sized for a light, so a fan on it loosens, and we fix that with a hanger bar between joists. Around three households in ten rent, so the call sometimes comes from a landlord, but the visit runs the same way: we look first, admit when tightening alone will do, and quote before work.',
   commonIntro:
     'Fans hung decades ago in White Oak, and the light boxes above them, account for most of what we see:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const whiteOak: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in White Oak. Can I have you hang a fan?',
-      a: 'Your landlord has to agree first, and the owner or manager is the one who books us. Under Ohio’s ORC 5321.04 (A)(4), a fan the landlord supplied is an electrical fixture they must keep in good and safe working order. We hang fans, not leases. A new remote battery you can handle on your own.',
+      a: 'Your landlord has to agree first, and the owner or manager is the one who books us. Under Ohio’s ORC 5321.04 (A)(4), a fan the landlord supplied is an electrical fixture they must keep in good and safe working order, so the work goes through them. We hang fans, not leases. Small things, like a new remote battery, you can handle on your own.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in White Oak',
-        body: 'Most rooms in White Oak have flat ceilings at ordinary height, which makes the choice simpler than in a newer house. Size the fan to the floor. A 1950s bedroom gets a compact model, and a hugger mounted tight to the ceiling keeps tall teenagers from ducking. A family room big enough for a sectional takes a wider blade span. Keep the only ceiling light in a room by choosing a fan with a light kit. A back patio under a roof needs a weather-rated fan. Between two similar fans, the one with the higher airflow rating will feel stronger.',
+        body: 'Most rooms in White Oak have flat ceilings at ordinary height, which makes the choice simpler than in a newer house: size the fan to the floor. A 1950s bedroom gets a compact model, and a hugger mounted tight to the ceiling keeps tall teenagers from ducking. A family room big enough for a sectional takes a wider blade span. If the fan replaces the only ceiling light in a room, choose one with a light kit so you keep it. A back patio under a roof needs a weather-rated fan. Between two similar fans, the one with the higher airflow rating will feel stronger.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in White Oak',

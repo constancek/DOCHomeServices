@@ -31,7 +31,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Walton',
-        body: 'Every room of a house in Walton does a different job, and its lighting ought to match. A kitchen needs light where the knife meets the cutting board, from recessed cans over the counters or a pendant over the island. A family room is easier to live in with layers, a general glow overhead plus accent light on a wall or bookcase. Bedrooms and baths get fixtures suited to how they’re finished, and basements and garages get light spread evenly to the walls. When something goes dark, put in a fresh bulb, flip the switch and check for a tripped breaker.',
+        body: 'Every room of a house in Walton does a different job, and its lighting ought to match. A kitchen needs light where the knife meets the cutting board, from recessed cans over the counters or a pendant over the island. A family room is easier to live in with layers, a general glow overhead plus accent light on a wall or bookcase. Bedrooms and baths get fixtures suited to how they’re finished, and basements and garages get light spread evenly to the walls. Whichever room it is, when something goes dark, put in a fresh bulb, flip the switch and check for a tripped breaker before assuming the fixture has failed.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Walton',

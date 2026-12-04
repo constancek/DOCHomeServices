@@ -12,7 +12,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'Should a landlord put a surge protector on every unit in Riverside?',
-      a: 'Each panel needs its own device, because it covers only the circuits that panel feeds. It pays where units run central air or electric heat with control boards. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases.',
+      a: 'Each panel needs its own device, because it covers only the circuits that panel feeds, so the decision runs unit by unit. It pays where units run central air or electric heat with control boards. On the owner’s side, Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install the surge protection and leave the leases to you.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Riverside',
-        body: 'For an owner in Riverside, a panel device earns the most where electric heat or central air is in the picture, because a surge can fry that equipment’s controls and leave a unit with no heat. Surges come from lightning, from the grid and from big appliances cycling on and off, and most are small ones that wear electronics down quietly. Stopping them at the panel, ahead of every circuit, keeps excess voltage off the HVAC system, helps appliances and connected equipment hold up longer, and reduces the fire risk that comes with power spikes. Storm nights also get calmer.',
+        body: 'For an owner in Riverside, a panel device earns the most where electric heat or central air is in the picture, because a surge can fry that equipment’s controls and leave a unit with no heat. Surges come from lightning, from the grid and from big appliances cycling on and off, and most are small ones that wear electronics down quietly. Stopping them at the panel, ahead of every circuit, keeps excess voltage off the HVAC system, helps appliances and connected equipment hold up longer, and reduces the fire risk that comes with power spikes, which makes storm nights calmer too.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Riverside',
-        body: 'For most tenants in Riverside, this page ends with two quality strips, carried to the next apartment when you move. That covers a TV, a laptop and a router. Where an owner has central air, a furnace or electric heat, appliances that think with circuit boards and lots of connected gadgets, a panel unit covers wiring the strips never see, and the strips stay put on the fragile pieces. Check two things first. Frequent tripping or flicker can mean a loose splice or a tired panel, not surges, and we find that out before selling a device. A strip that has swallowed a big surge may be protecting nothing.',
+        body: 'For most tenants in Riverside, this page ends with two quality strips, carried to the next apartment when you move, and that covers a TV, a laptop and a router. Where an owner has central air, a furnace or electric heat, appliances that think with circuit boards and lots of connected gadgets, a panel unit covers wiring the strips never see, and the strips stay put on the fragile pieces. Before buying anything, check two things. Frequent tripping or flicker can mean a loose splice or a tired panel, not surges, and we find that out before selling a device. Also, a strip that has swallowed a big surge may be protecting nothing, even though it still powers what’s plugged in.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Riverside',
-        body: 'Before the device goes in, we need an empty slot in the panel and a location close to the main. A panel with no room, or one that’s worn out, comes first, possibly through an electrical panel replacement, though you decide. The work follows code and the maker’s installation guidelines. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and the permit paperwork is ours to handle.',
+        body: 'Before the device goes in, we need an empty slot in the panel and a location close to the main. If the panel has no room or is worn out, that comes first, possibly through an electrical panel replacement, though the choice is yours. The install itself follows code and the maker’s installation guidelines. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and the permit paperwork is ours to handle.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Riverside Choose Us for Surge Protection',

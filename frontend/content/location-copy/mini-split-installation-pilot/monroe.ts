@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'Monroe has grown fast. Census figures date the typical house to 2001 and 53.3% of homes to 2000 onward. Whole-house ductless jobs are rare here. What we see is one stubborn room, like the bonus room over the garage, a basement finished after closing, a sunroom or an upstairs office facing west. Most homes are owner-occupied, so the call is yours. The flat price comes first, and if rebalancing the ducts would fix it, you’ll hear that before anything else.',
+    'Monroe has grown fast. Census figures date the typical house to 2001 and 53.3% of homes to 2000 onward, and in houses that new, whole-house ductless jobs are rare. What we see instead is one stubborn room, like the bonus room over the garage, a basement finished after closing, a sunroom or an upstairs office facing west. Most homes are owner-occupied, so the call is yours. The flat price comes first, and if rebalancing the ducts would fix it, you’ll hear that before anything else.',
   commonIntro:
     'In the newer subdivisions and the older town core of Monroe, ductless calls tend to come from one of these:',
   localFaqs: [
@@ -48,7 +48,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to add a mini-split in Monroe?',
-        a: 'One room is usually a one-day install. Multi-zone runs longer. Open attics and unfinished basement ceilings in newer houses make routing simpler, which shortens the job. The schedule is written on the quote, so you can plan around it.',
+        a: 'One room is usually a one-day install, while multi-zone runs longer because there are more line sets to route. In newer houses, open attics and unfinished basement ceilings make that routing simpler, which shortens the job. The schedule is written on the quote, so you can plan around it.',
       },
       {
         q: 'Will a mini-split heat a bonus room in Monroe in winter?',

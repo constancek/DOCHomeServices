@@ -4,7 +4,7 @@ export const newtown: LocationServiceCopy = {
   localParagraph:
     'Newtown is a small village on the Little Miami surrounded by Anderson Township, and its housing comes in two vintages. Census figures put the median house at 1989, yet roughly one in five predates 1940, and those older places can still hide galvanized feed pipe and cast-iron waste lines. Newer houses fail at crimps, valves and freeze-prone spigots instead. More than a third of households rent, so owners, landlords and tenants all call us. Nothing gets cut until you approve a fixed written quote.',
   emergencyParagraph:
-    'Shut the main the moment you see water spraying, because a split line keeps feeding the leak until the supply is off. Damp walls left for days sprout mold, and people with asthma feel that first. In Newtown, burst pipes usually get one of our plumbers that same day, Saturdays and Sundays too. Cincinnati’s average January low sits near 23°F.',
+    'Shut the main the moment you see water spraying, because a split line keeps feeding the leak until the supply is off. Damp walls left for days sprout mold, and people with asthma feel that first. Cincinnati’s average January low sits near 23°F, cold enough to split a pipe, and in Newtown, burst pipes usually get one of our plumbers that same day, Saturdays and Sundays too.',
   commonIntro:
     'In Newtown, old village houses and newer builds give away a failing pipe differently, but these four signs cover most calls.',
   localFaqs: [

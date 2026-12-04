@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Houses and small apartment buildings in Roselawn date mostly from the postwar decades, with Census figures landing the median at 1961 or 1962 depending on which half of the neighborhood you’re in. Fourplexes and three-flats make up close to a third of homes, and their bathroom fans are often original equipment, small for the job and tired. The prewar houses sometimes have no fan, or one blowing at the rafters. Renters outnumber owners here, so landlords tend to book. Expect a traced airflow and a quoted price first.',
+    'Houses and small apartment buildings in Roselawn date mostly from the postwar decades, with Census figures landing the median at 1961 or 1962 depending on which half of the neighborhood you’re in. Fourplexes and three-flats make up close to a third of homes, and their bathroom fans are often original equipment, small for the job and tired. The prewar houses sometimes have no fan, or one blowing at the rafters. Renters outnumber owners here, so landlords tend to book the work. Whoever calls, we trace the airflow and quote a price before anything changes.',
   commonIntro:
     'Along Reading Road and the side streets near Section Road, these are the four problems Roselawn calls us about most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'Can you put a fan in a bathroom in Roselawn that never had one?',
-      a: 'Yes. Older houses here often relied on a window. We choose a fan sized for the room, cut a neat opening between the joists, run duct out to a roof or wall cap and wire it to code, then make sure it pulls air and runs quietly before we leave.',
+      a: 'Yes. Older houses here often relied on an opening window instead, and a fan does that job without letting the cold in. We choose a fan sized for the room, cut a neat opening between the joists, run duct out to a roof or wall cap and wire it to code, then make sure it pulls air and runs quietly before we leave.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Roselawn',
-        body: 'Moisture that stops at an attic or a wall cavity hasn’t gone anywhere. It saturates insulation, wets the framing and lets mold settle in. In the fourplexes and three-flats of Roselawn, upstairs bathrooms usually get a taped duct over the attic joists to a roof cap, while downstairs ones need a channel between the ceiling joists out to an exterior wall. Older houses here often hide a surprise, a fan somebody added decades ago with its duct lying loose and connected to nothing. We attach the duct firmly at both ends and verify air exits outside.',
+        body: 'Moisture that stops at an attic or a wall cavity hasn’t gone anywhere. It saturates insulation, wets the framing and lets mold settle in. In the fourplexes and three-flats of Roselawn, upstairs bathrooms usually get a taped duct over the attic joists to a roof cap, while downstairs ones need a channel between the ceiling joists out to an exterior wall. Older houses here often hide a surprise, a fan somebody added decades ago with its duct lying loose and connected to nothing, which dumps the moist air straight into the attic. We attach the duct firmly at both ends and verify air exits outside.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Roselawn',
-        body: 'Simmering and frying release steam, heat and a fine haze of grease that drifts onto cabinets and the wall behind the range. Many apartment kitchens in Roselawn are compact, so that sticky film appears quickly. We repair kitchen exhaust fans, put in new ones when the old units are spent and duct the air outdoors. Cooking feels cooler, and wiping down surfaces gets easier for owners and tenants.',
+        body: 'Simmering and frying release steam, heat and a fine haze of grease that drifts onto cabinets and the wall behind the range. Many apartment kitchens in Roselawn are compact, so that sticky film appears quickly. A working kitchen exhaust fan carries it out before it settles, so we repair the fans worth saving, put in new ones when the old units are spent and duct the air outdoors. With the steam and grease leaving the room, cooking feels cooler, and wiping down surfaces gets easier for owners and tenants.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Roselawn Choose Us for Exhaust Fans',

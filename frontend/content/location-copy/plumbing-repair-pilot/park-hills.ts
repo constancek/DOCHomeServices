@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Starting in the late 1920s, Park Hills was laid out next to Devou Park, and Census figures put its median home at 1953. That leaves many mid-century bathrooms whose taps, tub valves and porcelain tanks are well past their original innards. Around one home in five has been built since 2000, and calls from those lean toward a connector that worked loose, a shower that can’t hold its temperature or a seeping dishwasher line. Two of three households own. We spot the culprit; you approve a set price.',
+    'Starting in the late 1920s, Park Hills was laid out next to Devou Park, and Census figures put its median home at 1953. That leaves many mid-century bathrooms whose taps, tub valves and porcelain tanks are well past their original innards. Around one home in five has been built since 2000, and calls from those lean toward a connector that worked loose, a shower that can’t hold its temperature or a seeping dishwasher line. Two of three households own their homes, so most calls come straight from the person living with the drip. We spot the culprit, and you approve a set price.',
   emergencyParagraph:
-    'If a toilet feed bursts or a laundry hose blows on an upper floor, water soaks the carpet and rains through the ceiling beneath, getting worse by the hour. Grandparents slip on wet floors. Shut the main right away. Pipes along outside walls can freeze in a hard frost. Most get fixed that same day, weekends too.',
+    'If a toilet feed bursts or a laundry hose blows on an upper floor, water soaks the carpet and rains through the ceiling beneath, getting worse by the hour, and those wet floors are where grandparents slip. Shut the main right away. Pipes along outside walls can freeze in a hard frost and do the same damage. Most of these get fixed that same day, weekends too.',
   commonIntro:
     'In Park Hills, mid-century houses and recent construction give different warnings, and these are the ones we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Park Hills',
-        body: 'With most houses dating from the twenties through the fifties, our days here go to toilets and lavatories with worn innards and tub or shower trim that manufacturers stopped supporting long ago. Whatever can be rebuilt gets rebuilt, and whatever can’t gets replaced. Newer homes and apartments present their own problems, such as unbalanced pressure, connections set poorly during construction and appliance hookups dripping at the valve. Flappers, fill valves, cartridges and supply lines ride on the van, which lets most jobs wrap in one trip, and we explain the failure.',
+        body: 'With most houses dating from the twenties through the fifties, our days here go to toilets and lavatories with worn innards and tub or shower trim that manufacturers stopped supporting long ago. Whatever can be rebuilt gets rebuilt, and whatever can’t gets replaced. Newer homes and apartments present their own problems, such as unbalanced pressure, connections set poorly during construction and appliance hookups dripping at the valve. Because flappers, fill valves, cartridges and supply lines ride on the van, most jobs wrap in one trip, and before we leave we explain the failure so you know what gave out.',
       },
       {
         title: 'Plumbing Leak Repair in Park Hills',
@@ -37,7 +37,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Park Hills',
-        body: 'A single faucet running weak almost always has a dirty aerator. Weak flow at every tap in an older house signals a narrowing supply line or a valve not fully open. A clog that keeps returning may be lodged in the trap or deeper in the drain. Sorting out which, balancing pressure in newer homes and offering periodic checkups is how a repair stays done.',
+        body: 'A single faucet running weak almost always has a dirty aerator, while weak flow at every tap in an older house signals a narrowing supply line or a valve not fully open. A clog that keeps returning may be lodged in the trap or deeper in the drain. We sort out which of these it is before fixing anything, balance pressure in newer homes and offer periodic checkups, and that is how a repair stays done.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Plumbing Repair',
@@ -54,7 +54,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'Are toilets covered by a plumbing visit in Park Hills?',
-        a: 'It does. Running tanks, leaking bases and clogs are everyday work, and flappers, fill valves and wax rings get changed then and there. Cracked porcelain or a toilet that keeps failing is better replaced, and we can install the new one on that visit.',
+        a: 'They are. Running tanks, leaking bases and clogs are everyday work, and flappers, fill valves and wax rings get changed then and there. Cracked porcelain or a toilet that keeps failing is better replaced, and we can install the new one on that visit.',
       },
     ],
   },

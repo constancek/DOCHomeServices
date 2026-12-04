@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'West End AC calls run from Italianate rowhouses built before 1940 to apartment buildings from the 1960s and 1970s, sometimes on the same block. In the old rowhouses, cooling went in later and the top floor runs hottest. Census figures show 87.1% of homes here are rented, so the owner or manager usually approves the repair, and we explain the fault to the tenant too. Betts-Longworth is a local historic district, so we check with the city before a condenser moves. We price the fix before work starts.',
+    'AC calls in the West End run from Italianate rowhouses built before 1940 to apartment buildings from the 1960s and 1970s, sometimes on the same block. In the old rowhouses, cooling went in later and the top floor runs hottest. Census figures show 87.1% of homes here are rented, so the owner or manager usually approves the repair, and we explain the fault to the tenant too. Betts-Longworth is a local historic district, so we check with the city before a condenser moves. Whoever is paying, we price the fix before work starts.',
   emergencyParagraph:
     'Heat builds fastest in the West End’s upper-floor apartments, and older or sick tenants there can’t simply wait it out. The National Weather Service puts the Cincinnati area at about 21 days a year of 90 degrees or higher. We repair central air and heat pumps in townhouses and apartments, mostly on the day you reach us, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in the West End?',
-        body: 'Go by the nameplate on the condenser, not the building. West End buildings range from the 1930s to the 1990s, so a 1970s apartment can hold a two-year-old heat pump and a rowhouse can hold a unit from the last century. When the equipment is under a dozen years old and only a capacitor or fan motor has quit, fix it. When it is old and the compressor has seized, replace it, which needs a city mechanical permit; window units don’t. Ducts squeezed into a pre-war rowhouse may limit how big the new system can be. Meanwhile, a dirty outdoor coil raises the Duke Energy Ohio bill.',
+        body: 'Go by the nameplate on the condenser, not the building. West End buildings range from the 1930s to the 1990s, so a 1970s apartment can hold a two-year-old heat pump and a rowhouse can hold a unit from the last century. When the equipment is under a dozen years old and only a capacitor or fan motor has quit, fix it. When it is old and the compressor has seized, replace it, which needs a city mechanical permit, though window units don’t. Ducts squeezed into a pre-war rowhouse may limit how big the new system can be. Whichever way you go, keep the outdoor coil clean meanwhile, since a dirty one raises the Duke Energy Ohio bill.',
       },
     ],
     whyTitle: 'Why West End Tenants and Landlords Call Us',
@@ -50,7 +50,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'Why does my West End AC blow warm air?',
-        a: 'Start with the breaker and the filter. Past those, we usually find a dead capacitor or refrigerant lost through a leak. Many West End homes heat with electricity, so plenty of them run heat pumps, and a reversing valve stuck on heat sends warm air out in August.',
+        a: 'Start with the breaker and the filter. Past those, we usually find a dead capacitor or refrigerant lost through a leak. Many homes in the West End heat with electricity, so plenty of them run heat pumps, and a reversing valve stuck on heat sends warm air out in August.',
       },
     ],
   },

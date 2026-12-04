@@ -31,11 +31,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Montgomery',
-        body: 'Honesty first, because some drivers here don’t need us. Light mileage and a healthy outlet beside the car can be covered by the 120-volt cord, which charges at a crawl but does charge. Long interstate commutes, or a couple of EVs under one roof, are the real case for Level 2 on a circuit run just for it at 240 volts. Look into two things beforehand. Find out what else is wired to that outlet’s breaker, and never route the cord through an extension cord or into a receptacle that’s cracked, loose or warm. A car that spends nights on the street seldom suits a home charger.',
+        body: 'Honesty first, because some drivers here don’t need us. Light mileage and a healthy outlet beside the car can be covered by the 120-volt cord, which charges at a crawl but does charge. Long interstate commutes, or a couple of EVs under one roof, are the real case for Level 2 on a circuit run just for it at 240 volts. If you stay with the cord, look into two things first: find out what else is wired to that outlet’s breaker, and never route the cord through an extension cord or into a receptacle that’s cracked, loose or warm. Where the car sleeps matters as well, since a car that spends nights on the street seldom suits a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Montgomery',
-        body: 'The decade a house went up hints at the answer, though only the load calculation gives it. Spare capacity earns the charger a dedicated circuit. Too little brings two quotes, load management or a panel or service upgrade, and you pick between them. Building permits come from the city’s Community Development Department, and an agency the city contracts inspects electrical work. We file the paperwork and book the visit.',
+        body: 'The decade a house went up hints at whether the panel can take a charger, though only the load calculation gives the answer. If it shows spare capacity, the charger gets a dedicated circuit. If there is too little, you get two quotes, one for load management and one for a panel or service upgrade, and you pick between them. On the paperwork side, building permits come from the city’s Community Development Department, and an agency the city contracts inspects electrical work. We file the paperwork and book the visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for EV Charger Installation',
@@ -44,11 +44,11 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of an EV charger in Montgomery?',
-        a: 'Three things, folded into one flat figure once we’ve opened the panel, namely the charger, the length of the run from the panel out to your car, and whatever the panel itself requires. A crowded 1970s panel usually moves the total most. Financing is available, and an approved quote doesn’t change.',
+        a: 'Three things, folded into one flat figure once we’ve opened the panel, namely the charger, the length of the run from the panel out to your car, and whatever the panel itself requires. A crowded 1970s panel usually moves the total most. Once you approve the quote it doesn’t change, and financing is available if you’d rather spread it out.',
       },
       {
         q: 'How long does a Level 2 install take in Montgomery?',
-        a: 'Several hours for most houses. Panel or service work lengthens the job. Before anything begins, you hear the timeline, the window when power will be off and when the charger goes live, so you can plan the day around it.',
+        a: 'Several hours for most houses, though panel or service work lengthens the job. Before anything begins, you hear the timeline, the window when power will be off and when the charger goes live, so you can plan the day around it.',
       },
       {
         q: 'Can a handy homeowner install a charger in Montgomery?',

@@ -35,12 +35,12 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Lawrenceburg',
-        body: 'Gas and electric heaters are both common in Lawrenceburg. Tanks of either kind get drained and their anode checked, then fuel tests: burner and flue, or elements and thermostats. Tankless heaters are descaled with a cleaning fluid pumped around the heat exchanger, and the screen on the cold inlet is rinsed. In a cramped apartment closet, a tankless unit sometimes makes sense at replacement time; we mention it, nothing more.',
+        body: 'Gas and electric heaters are both common in Lawrenceburg, and the visit follows the same order for either kind of tank: we drain it, check the anode, then test the parts that heat the water, which means the burner and flue on gas and the elements and thermostats on electric. Tankless heaters get a different treatment, with a cleaning fluid pumped around the heat exchanger to descale it and the screen on the cold inlet rinsed clear. In a cramped apartment closet, a tankless unit sometimes makes sense at replacement time; we mention it, nothing more.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lawrenceburg Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Apartment closets, townhouse tanks and older downtown basements make up our work in Lawrenceburg. Licensed and insured technicians, each background checked and drug tested, and a flat price agreed before anything starts.',
+      'Apartment closets, townhouse tanks and older downtown basements make up our work in Lawrenceburg. Every technician is licensed and insured, background checked and drug tested, and a flat price is agreed before anything starts.',
     sharedFaqs: [
       {
         q: 'How much does water heater maintenance cost in Lawrenceburg?',

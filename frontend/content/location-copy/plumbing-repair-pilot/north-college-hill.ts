@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'In North College Hill, plumbing repair usually means a toilet that runs on, a faucet that won’t quit dripping or flow that has thinned out in every room. The Census puts the typical house at 1952, with about half built in the 1940s and 1950s, so fixtures and supply lines from that era are wearing out together. Four in five homes are detached houses and more than four in ten are rented. You hear the cause and a set price first.',
+    'In North College Hill, plumbing repair usually means a toilet that runs on, a faucet that won’t quit dripping or flow that has thinned out in every room. The Census puts the typical house at 1952, with about half built in the 1940s and 1950s, so fixtures and supply lines from that era are wearing out together. Four in five homes are detached houses and more than four in ten are rented, so the call may come from a landlord as often as from an owner living there. Either way, you hear the cause and a set price first.',
   emergencyParagraph:
-    'When a toilet floods over or a supply line splits, water heads for the floor and the room below, and every hour widens the mess. Keep older relatives out of the wet room and close the main valve. After the first freeze, near October 25, lines in outside walls can freeze. Most get done that same day, Saturdays too.',
+    'When a toilet floods over or a supply line splits, water heads for the floor and the room below, and every hour widens the mess, so close the main valve and keep older relatives out of the wet room. Cold weather adds its own risk: after the first freeze, near October 25, lines in outside walls can freeze. Most of these calls get done that same day, Saturdays too.',
   commonIntro:
     'In the mid-century houses of North College Hill, these four come up most:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in North College Hill',
-        body: 'A gummed-up aerator is the usual reason one faucet runs thin, and cleaning it clears things up. Thin flow everywhere points to a failing line or valve that feeds the whole house, common enough in mid-century houses. A drain that keeps choking may hold its clog at the trap or further down the line. Knowing which keeps the fix from failing, and checkup visits catch worn parts in older houses before they leak.',
+        body: 'A gummed-up aerator is the usual reason one faucet runs thin, and cleaning it clears things up. Thin flow everywhere is a different problem, pointing to a failing line or valve that feeds the whole house, which is common enough in mid-century houses. A drain that keeps choking may hold its clog at the trap or further down the line. Knowing which it is keeps the fix from failing, and checkup visits catch worn parts in older houses before they leak.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Plumbing Repair',
     whyParagraph:
-      'Plumbers with a license who dig for the reason a fixture or line quit, tell you what they found before starting and name the price up front. Most jobs in North College Hill are done in one trip.',
+      'Our licensed plumbers dig for the reason a fixture or line quit, tell you what they found before starting and name the price up front. Most jobs in North College Hill are done in one trip.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover in North College Hill?',
-        a: 'Worn toilet parts, dripping kitchen and bath faucets, old tub and shower trim, low pressure through the house, slow drains, hidden leaks and appliance hookups for landlords. In these mid-century houses, worn fixture parts and thin flow come up most. Sewer lines and full repipes are separate services.',
+        a: 'It covers worn toilet parts, dripping kitchen and bath faucets, old tub and shower trim, low pressure through the house, slow drains, hidden leaks and appliance hookups for landlords. In these mid-century houses, worn fixture parts and thin flow come up most, since both build over decades of daily use. Sewer lines and full repipes are handled as separate services.',
       },
       {
         q: 'How do you price plumbing repair in North College Hill?',

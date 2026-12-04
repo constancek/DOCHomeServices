@@ -40,7 +40,7 @@ export const newtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians measure the pull and follow the vent run first. A fan that can be saved gets saved. Anything new is wired and ducted to code, for a figure you sign off on ahead of time.',
+      'Our licensed electricians measure the pull and follow the vent run before deciding anything, so the fix matches what is actually wrong. A fan that can be saved gets saved, and anything new is wired and ducted to code for a figure you sign off on ahead of time.',
     sharedFaqs: [
       {
         q: 'What decides the price of a bathroom fan job in Newtown?',

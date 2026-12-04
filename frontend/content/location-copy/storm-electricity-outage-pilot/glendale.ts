@@ -33,7 +33,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Glendale',
-        body: 'Assume any wire across a lawn or lying in the road is live, and keep everyone off it. Branches tangled in it stay put while 911 and the utility are called, and an electrician comes later. A generator belongs outside on open ground, away from any door or window, with the refrigerator and a lamp or two on cords. If it’s wired into a socket or the panel without a transfer switch, it feeds current back out along the street and can kill a lineworker. After one failed reset of the main breaker, leave it alone. Let us know about the mast before the cleanup starts.',
+        body: 'Treat any wire across a lawn or lying in the road as live, and keep everyone off it. Branches tangled in it stay where they are while you phone 911 and the utility, and an electrician follows later. A generator runs outside on open ground, away from any door or window, with cords to the refrigerator and a lamp or two. Wired into a socket or the panel without a transfer switch, it sends current back out along the street and can kill a lineworker. Give the main breaker one reset, and if that fails, leave it. Tell us about any mast damage before the cleanup starts.',
       },
       {
         title: 'Surge Damage After a Storm in Glendale',
@@ -54,7 +54,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How quickly can an electrician reach Glendale after a storm?',
-        a: 'Sooner is better. After a big storm, phones ring all along Springfield Pike by morning, and electricians and inspectors work down the list. Most households who reach us still see an electrician before dark, weekends as well, and the repair itself rarely runs past a single day.',
+        a: 'Sooner is better. By the morning after a big storm, phones ring all along Springfield Pike and electricians and inspectors start working down the list, so an early call keeps you near the top of it. Most households who reach us still see an electrician before dark, weekends as well, and the repair itself rarely runs past a single day.',
       },
     ],
   },

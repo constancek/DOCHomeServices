@@ -12,7 +12,7 @@ export const northgate: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Northgate. Who books new LED lights?',
-      a: 'Book it through the landlord or the management office, who also has to approve any new fixture or dimmer. Ohio’s landlord law, ORC 5321.04 (A)(4), says owners must keep supplied electrical fixtures in good and safe working order, so a fixture that fails is theirs to have fixed. Bulbs you can change. We install lights, not leases.',
+      a: 'Book it through the landlord or the management office, who also has to approve any new fixture or dimmer. Ohio’s landlord law, ORC 5321.04 (A)(4), says owners must keep supplied electrical fixtures in good and safe working order, so a fixture that fails is theirs to have fixed. Bulbs are the part you can change yourself. We install lights, not leases, so the owner’s call is what puts us on the schedule.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Northgate',
-        body: 'Incandescent bulbs glow because a filament gets hot. LED works another way, with current running through a semiconductor that emits light directly, so hardly any power is wasted as heat. The lamps draw less, outlast the old kind by a wide margin and need replacing far less often. For a house in Northgate, we start in the rooms that feel dim, suggest fixtures and where they belong, plan the connections, fit everything, check the brightness and confirm it meets code. Many owners also like being able to tune brightness and colour per room. If one light dies, try a bulb you trust and look at the switch.',
+        body: 'Incandescent bulbs glow because a filament gets hot. LED works another way, with current running through a semiconductor that emits light directly, so hardly any power is wasted as heat, and the lamps draw less, outlast the old kind by a wide margin and need replacing far less often. For a house in Northgate, we start in the rooms that feel dim, suggest fixtures and where they belong, plan the connections, fit everything, check the brightness and confirm it meets code. Many owners also like being able to tune brightness and color per room. If a single light dies, try a bulb you trust and look at the switch.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Northgate',
-        body: 'Dimmers from the 1960s and 1970s were built to handle heavy incandescent loads, and LED draws so little that they hum or flicker. Swapping in a dimmer made for LED solves it, a modest change rather than a hidden fault. Bigger wiring jobs here include recessed housings in a living room ceiling, an under-cabinet run beside the stove, and a new circuit when a room is already loaded. Older switches and fixtures may need bringing up to code as well. In Colerain Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where needed. You agree the wiring price first.',
+        body: 'Dimmers from the 1960s and 1970s were built to handle heavy incandescent loads, and LED draws so little that they hum or flicker. Swapping in a dimmer made for LED solves it, a modest change rather than a hidden fault. The bigger wiring jobs we do here go further: recessed housings in a living room ceiling, an under-cabinet run beside the stove, or a new circuit when a room is already loaded, and older switches and fixtures may need bringing up to code along the way. You agree the wiring price first. In Colerain Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where needed.',
       },
       {
         title: 'LED Color Temperature by Room in Northgate',
-        body: 'Near 2700K you get the warm light that makes a living room or bedroom feel lived in rather than lit like a shop. Kitchens and bathrooms tend to suit 3000K. Choose high-CRI lamps for the kitchen, since they keep a salad green instead of grey. Dimmers earn their keep in a lower-level family room used for films, and in a dining room off the kitchen.',
+        body: 'Near 2700K you get the warm light that makes a living room or bedroom feel lived in rather than lit like a shop, while kitchens and bathrooms tend to suit 3000K. In the kitchen, choose high-CRI lamps, since they keep a salad green instead of gray. Dimmers earn their keep in a lower-level family room used for films, and in a dining room off the kitchen.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for LED Lighting',

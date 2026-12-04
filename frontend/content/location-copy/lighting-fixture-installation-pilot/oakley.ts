@@ -27,7 +27,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Oakley',
-        body: 'Remodels in Oakley often stop at the cabinets and leave a yellowed ceiling fixture dating the whole kitchen. Trading it out finishes the room quickly. With the old one off, we judge the box for depth and how firmly it’s anchored, read the insulation on the wiring, and meter for a ground. Anything outside code is set right first, then the new fixture is secured, connected and run through its switch. If a light quits beforehand, try a spare bulb, flip the switch and peek at the breaker, and make sure any dimmer is listed for LED.',
+        body: 'Remodels in Oakley often stop at the cabinets and leave a yellowed ceiling fixture dating the whole kitchen, and trading it out is a quick way to finish the room. With the old one off, we judge the box for depth and how firmly it’s anchored, read the insulation on the wiring, and meter for a ground. Anything outside code is set right first, then the new fixture is secured, connected and run through its switch. If a light quits before we get there, try a spare bulb, flip the switch and peek at the breaker, and make sure any dimmer is listed for LED.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Oakley',
@@ -52,7 +52,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Why do people pick LED light fixtures for a remodel?',
-        a: 'Nearly all current fixtures take LED bulbs anyway. They light evenly, use less electricity, need replacing far less often and keep the fixture cooler. Changing out old fixtures is one of the simplest ways to make a home’s lighting more efficient.',
+        a: 'Nearly all current fixtures take LED bulbs anyway, and the reasons people choose them are practical: they light evenly, use less electricity, need replacing far less often and keep the fixture cooler. During a remodel, changing out old fixtures is one of the simplest ways to make a home’s lighting more efficient.',
       },
     ],
   },

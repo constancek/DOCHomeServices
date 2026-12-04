@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg was founded in 1796, and more than a quarter of the village’s houses, 28.8% by Census count, were standing by 1940. Nobody built those frames with ductless heads in mind, so the mini-splits we repair here hang in upstairs bedrooms, attic conversions and back additions, with copper strapped to the siding and condensers squeezed beside the foundation. Renters hold 37.6% of homes and should flag a failure with the landlord. Whoever owns the unit hears our diagnosis and a flat figure before we lift a panel.',
+    'Williamsburg was founded in 1796, and more than a quarter of the village’s houses, 28.8% by Census count, were standing by 1940. Nobody built those frames with ductless heads in mind, so the mini-splits we repair here hang in upstairs bedrooms, attic conversions and back additions, with copper strapped to the siding and condensers squeezed beside the foundation. Many of those units are in rentals, since renters hold 37.6% of homes, and a tenant should flag a failure with the landlord. Whoever owns the unit hears our diagnosis and a flat figure before we lift a panel.',
   emergencyParagraph:
-    'National Weather Service normals put the July high at 86F, and once the head stops, a converted attic in Williamsburg gets far hotter. Grandparents and newborns struggle first. Should the head spill water or a breaker refuse to hold, cut power at the panel. We reach most of these calls the same day, weekends included.',
+    'National Weather Service normals put the July high at 86F, and once the head stops, a converted attic in Williamsburg gets far hotter, which grandparents and newborns struggle with first. Should the head spill water or a breaker refuse to hold, cut power at the panel so the unit can’t do more harm while you wait. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'From pre-war rooms near Main Street to newer builds outside the old core, these ductless failures keep coming up in Williamsburg:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Williamsburg',
-        body: 'Go by the condenser’s nameplate in Williamsburg, because a ductless unit hanging in a pre-war bedroom may be only a few seasons old. Seeping flare nuts, a tired blower or outdoor fan motor, a dead thermistor, a sluggish condensate pump and a dusty coil all count as repairs. A seized compressor, a pinhole leak in the coil, a board the maker stopped supplying, or a system that fails every summer shifts the talk to a new unit, and we write up both numbers. Swap paperwork is ours to file. Mini-Split Installation handles the new system if that’s your pick.',
+        body: 'Go by the condenser’s nameplate in Williamsburg, because a ductless unit hanging in a pre-war bedroom may be only a few seasons old. Seeping flare nuts, a tired blower or outdoor fan motor, a dead thermistor, a sluggish condensate pump and a dusty coil all count as repairs. A seized compressor, a pinhole leak in the coil, a board the maker stopped supplying, or a system that fails every summer shifts the talk to a new unit, and we write up both numbers. If you choose the swap, the paperwork is ours to file, and Mini-Split Installation handles the new system.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Williamsburg Choose Us for Mini-Split Repair',

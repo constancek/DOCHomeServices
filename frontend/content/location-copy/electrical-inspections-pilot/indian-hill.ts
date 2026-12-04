@@ -8,7 +8,7 @@ export const indianHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who inspects permitted electrical work at an Indian Hill address?',
-      a: 'We pull the permit and arrange the inspection, so you don’t have to chase it. That official sign-off covers the specific job. Our inspection is different: a safety check of the whole house with a written report, useful before you sell or add on.',
+      a: 'We pull the permit and arrange the inspection, so you don’t have to chase it. That official sign-off covers only the specific job that was permitted. Our own inspection is different: a safety check of the whole house with a written report, useful before you sell or add on.',
     },
     {
       q: 'Our Indian Hill house has additions from different decades. Does that matter?',
@@ -16,7 +16,7 @@ export const indianHill: LocationServiceCopy = {
     },
     {
       q: 'I rent out an Indian Hill house. What do I owe the tenant on the electrical side?',
-      a: 'Ohio law (ORC 5321.04(A)(4)) says landlords must keep the electrical fixtures they supply in good and safe working order. An inspection between tenants gives you a written record of the condition. We inspect wiring, not leases, so questions about the lease itself go to your attorney.',
+      a: 'Ohio law (ORC 5321.04(A)(4)) says landlords must keep the electrical fixtures they supply in good and safe working order. An inspection between tenants gives you a written record of the condition the wiring was in when the next lease began, which helps if a question comes up later. We inspect wiring, not leases, so questions about the lease itself go to your attorney.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A dead outlet in a bathroom or garage is usually a GFCI that tripped somewhere else on the circuit; find it and press reset before calling anyone. A breaker that trips once and holds is normally an overload, and a single flickering lamp is usually the bulb or the lamp switch. If the buyer’s home inspector found nothing in a house built since 2000, you may not need us at all. Book an inspection for a pre-1960 Indian Hill house with no recent electrical work, flickering across several rooms, an old fuse box, or plans for an EV charger or hot tub.',
+        body: 'A dead outlet in a bathroom or garage is usually a GFCI that tripped somewhere else on the circuit, so find it and press reset before calling anyone. A breaker that trips once and holds is normally an overload, and a single flickering lamp is usually the bulb or the lamp switch. If the buyer’s home inspector found nothing in a house built since 2000, you may not need us at all. The picture changes for a pre-1960 house in Indian Hill with no recent electrical work, flickering across several rooms, an old fuse box, or plans for an EV charger or hot tub, and those are the times to book an inspection.',
       },
       {
         title: 'Inspection, Repair or Rewire in Indian Hill?',
@@ -40,7 +40,7 @@ export const indianHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Indian Hill Homeowners Call Us',
     whyParagraph:
-      'Almost every Indian Hill home is a single house its owner lives in, and the houses range from pre-war to brand new. Licensed, insured technicians who pass background checks and drug tests do the work, at prices you approve first.',
+      'Almost every Indian Hill home is a single house its owner lives in, and the houses range from pre-war to brand new, so the inspection has to suit whatever wiring era we find. Licensed, insured technicians who pass background checks and drug tests do that work, at prices you approve first.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost for an Indian Hill house?',

@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'Census figures show more than four in five homes in Linwood were standing by 1939, which makes the typical backup here a story about roots prying apart an elderly clay or cast-iron lateral. Nearly a third of homes are two-family houses, upstairs and downstairs sharing one outlet, and over half the households rent. Overflow surfaces at the basement floor drain, the lowest point. A camera run tells us whether the culprit lives on your property or in the public sewer, and the number you sign comes first.',
   emergencyParagraph:
-    'Anything welling out of the basement floor drain is raw sewage, so herd children and pets upstairs. Both flats should stop using water. Should the level keep rising, close the house valve if you can do it safely. MSD expects to hear about the backup within 48 hours. A plumber from us usually comes that day, weekends as well.',
+    'Anything welling out of the basement floor drain is raw sewage, so herd children and pets upstairs and have both flats stop using water. Should the level keep rising, close the house valve if you can do it safely. MSD expects to hear about the backup within 48 hours, and a plumber from us usually comes that day, weekends as well.',
   commonIntro:
     'Pre-war doubles and single houses in Linwood tend to give away a failing sewer through signs like these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Linwood',
-        body: 'In Linwood, roots are behind most of what we pull from a sewer. Houses built before the war more often drain through short lengths of clay or cast iron, and every seam between lengths is a doorway for a hair root that later swells into a mat. Age also lets that pipe crack, sink or fold flat, and a flattened length never reopens for a cable. A double sends two kitchens of fat down one outlet. Sometimes the plug sits beyond the lot, in the public sewer. Each of those needs its own fix, so a camera sees it before anyone clears anything.',
+        body: 'In Linwood, roots are behind most of what we pull from a sewer. Houses built before the war more often drain through short lengths of clay or cast iron, and every seam between lengths is a doorway for a hair root that later swells into a mat. Age also lets that pipe crack, sink or fold flat, and a flattened length never reopens for a cable. Doubles add another cause, since one sends two kitchens of fat down a single outlet, and sometimes the plug sits beyond the lot, in the public sewer. Each of those needs its own fix, so a camera sees it before anyone clears anything.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Linwood',
@@ -46,7 +46,7 @@ export const linwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Old sewer lines draw big dig quotes in Linwood. Our licensed plumbers sit you before the footage, point to whose side of the lot line the fault lies, part clearing from replacing and write the number first.',
+      'Old sewer lines draw big dig quotes in Linwood, so our licensed plumbers sit you in front of the footage first. We point to whose side of the lot line the fault lies on, separate what can be cleared from what needs replacing, and write the number down before work.',
     sharedFaqs: [
       {
         q: 'What comes first when sewage starts coming into a basement in Linwood?',

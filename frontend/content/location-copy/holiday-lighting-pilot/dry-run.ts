@@ -8,7 +8,7 @@ export const dryRun: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will your crew come back in January to remove our display in Dry Run?',
-      a: 'Yes. Removal goes on the schedule at the moment you book the install, so January arrives with a date already set. A frozen gable is no place for anyone in your household. Our crew unclips each run, coils it up and leaves gutters, shingles and siding the way they looked in October.',
+      a: 'Yes. Removal goes on the schedule at the moment you book the install, so January arrives with a date already set and nobody in your household has to climb a frozen gable. Our crew unclips each run, coils it up and leaves gutters, shingles and siding the way they looked in October.',
     },
     {
       q: 'Does warm white or colored light look better on a big gabled house in Dry Run?',
@@ -27,11 +27,11 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Dry Run',
-        body: 'Houses from the 1980s onward usually give a design plenty of edges, and ours start from the architecture rather than a stock pattern. Peaks, rakes and eaves get outlined first. Then come tall front windows, any porch posts, the shrubs by the foundation, a front tree or two and the driveway border. Even gaps on every roof plane stop one gable from looking heavier than its neighbor. You settle on warm white or color and pick the focal point. A lit wreath or garland can dress the front door. Our commercial-grade sets replace the retail kind, which often dim by Christmas week.',
+        body: 'Houses from the 1980s onward usually give a design plenty of edges, and ours start from the architecture rather than a stock pattern. Peaks, rakes and eaves get outlined first, then the tall front windows, any porch posts, the shrubs by the foundation, a front tree or two and the driveway border. Even gaps on every roof plane stop one gable from looking heavier than its neighbor. Within that frame, you settle on warm white or color and pick the focal point, and a lit wreath or garland can dress the front door. Our commercial-grade sets replace the retail kind, which often dim by Christmas week.',
       },
       {
         title: 'Safe Holiday Light Installation in Dry Run',
-        body: 'Height is what makes this risky, so the climbing belongs to us. First comes a walk around the house to study roof planes, gutters and power, followed by a drawn plan and a price for your approval, and only after that the hanging. A typical house here takes one working day. Clips grip gutters and shingle edges firmly enough to ride out a winter storm, and nothing gets nailed or drilled. Roofs turn unsafe under ice, and the first freeze normally shows up near October 25, per the National Weather Service. So we suggest reserving a date in early fall, since November openings go quickly.',
+        body: 'Height is what makes this risky, so the climbing belongs to us. First comes a walk around the house to study roof planes, gutters and power, followed by a drawn plan and a price for your approval, and only after that the hanging. A typical house here takes one working day. Clips grip gutters and shingle edges firmly enough to ride out a winter storm, and nothing gets nailed or drilled. Roofs turn unsafe under ice, and the first freeze normally shows up near October 25, per the National Weather Service, so we suggest reserving a date in early fall, because November openings go quickly.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Dry Run',
@@ -44,7 +44,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of holiday lights on a house in Dry Run?',
-        a: 'Three things drive it, namely how large the house is, how elaborate the plan gets and which materials it calls for. Stacked gables plus a lit driveway and several trees cost more than one plain eave. After a walk around, you get one flat figure, and work starts only once you agree to it.',
+        a: 'Price rises with the size of the house, how elaborate the plan gets and which materials it calls for, so stacked gables plus a lit driveway and several trees cost more than one plain eave. After a walk around the house, you get one flat figure, and work starts only once you agree to it.',
       },
       {
         q: 'How soon should we reserve an install date in Dry Run?',

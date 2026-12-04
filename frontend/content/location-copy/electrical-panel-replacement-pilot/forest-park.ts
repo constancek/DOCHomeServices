@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'The first families moved into Forest Park in 1956, and Census figures put the median home at 1969, so most panels here were chosen for a 1960s kitchen. Nearly half the homes now heat with electricity, and close to half of households rent. That combination leaves many panels with no spare room. Our electrician tests the breakers, follows the feeders and checks the meter base before quoting. If a loose terminal is the culprit, we fix that. The price is agreed first.',
+    'The first families moved into Forest Park in 1956, and Census figures put the median home at 1969, so most panels here were chosen for a 1960s kitchen. Nearly half the homes now heat with electricity, and close to half of households rent, a combination that leaves many panels with no spare room. Our electrician tests the breakers, follows the feeders and checks the meter base before quoting, because sometimes the culprit is a loose terminal rather than the panel, and then we fix that. Either way, the price is agreed first.',
   emergencyParagraph:
-    'Heat through the cover, sparks, scorch marks, a burnt smell or a breaker that flips off again at once need us that day. If a leak upstairs sends water into the panel, stay away. Throw a breaker only if nothing you’d touch is wet or warm, and leave and call 911 for smoke. Same-day visits cover most calls, weekends included.',
+    'Heat through the cover, sparks, scorch marks, a burnt smell or a breaker that flips off again at once need us that day. If a leak upstairs sends water into the panel, stay away from it, and throw a breaker only if nothing you’d touch is wet or warm. For smoke, leave and call 911. Same-day visits cover most calls, weekends included.',
   commonIntro:
     'The 1960s houses and apartment complexes of Forest Park tend to give us these warnings:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Forest Park',
-        body: 'Forest Park is young enough that many panels just need one part, and testing settles it. A single breaker that quit, a lug gone loose or cooked, or one shorted circuit is a repair job. We call for a new panel when we find fuses, a box that’s out of slots while the house wants more, burn marks, or a make with no parts left. Owners get two written prices and the choice. Ask the tenant to snap the tripped breaker fully off and on again, and to press reset on GFCI outlets by the sinks, in the garage and on the patio, since one can cut several.',
+        body: 'Forest Park is young enough that many panels just need one part, and testing settles it. A single breaker that quit, a lug gone loose or cooked, or one shorted circuit is a repair job. We call for a new panel when we find fuses, a box that’s out of slots while the house wants more, burn marks, or a make with no parts left. Owners get two written prices and the choice. Before we come out, a tenant can rule out the simple causes: ask them to snap the tripped breaker fully off and on again, and to press reset on GFCI outlets by the sinks, in the garage and on the patio, since one can cut several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Forest Park',
-        body: 'Our electrician totals what the house pulls on a cold evening with the electric heat running, adds anything planned such as a charger, and picks a panel for that load, not a copy of the old one. If the meter base or the drop from the pole is in poor shape, the scope expands, and you’ll know first. Duke Energy Ohio owns the meter and the line and handles the power cut. The permit and inspection are on us.',
+        body: 'Our electrician totals what the house pulls on a cold evening with the electric heat running, adds anything planned such as a charger, and picks a panel for that load, not a copy of the old one. The scope can also reach past the panel: if the meter base or the drop from the pole is in poor shape, it expands, and you’ll know first. Duke Energy Ohio owns the meter and the line and handles the power cut, while the permit and inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Electrical Panel Replacement',

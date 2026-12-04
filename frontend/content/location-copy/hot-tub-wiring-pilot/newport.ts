@@ -44,11 +44,11 @@ export const newport: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Water sitting beside a big electrical draw is a safety job, and our licensed crew treats it as one. They open your panel before planning, then run, bond and protect the spa line to code at an agreed figure.',
+      'Water sitting beside a big electrical draw is a safety job, and our licensed crew treats it as one, opening your panel before any plan is made. Once they know what it can carry, they run, bond and protect the spa line to code at an agreed figure.',
     sharedFaqs: [
       {
         q: 'What does it cost to wire a hot tub in Newport?',
-        a: 'You get one fixed figure once we’ve opened the breaker box. A crowded or small box raises it, so does a long run from a front basement to the back of a deep lot, and so does any panel swap needed first. Qualifying homeowners may finance it.',
+        a: 'You get one fixed figure once we’ve opened the breaker box and seen what it holds. A crowded or small box raises it, as does a long run from a front basement to the back of a deep lot or any panel swap needed first. If the total is more than you want to pay at once, qualifying homeowners may finance it.',
       },
       {
         q: 'How long will hot tub wiring take at my house in Newport?',

@@ -37,7 +37,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Independence',
-        body: 'Because a sag never shows during a walkthrough, scoping the lateral before buying a house is money well spent. For the older houses, a check every few years is sensible, as is one after any repeat backup. Clay typically gives 50 to 60 years and cast iron 50 to 75 years. Periodic cleanouts flush away grease and soap residue before it gathers in a low spot.',
+        body: 'Because a sag never shows during a walkthrough, scoping the lateral before buying a house is money well spent. Pipe material sets the pace after that: clay typically gives 50 to 60 years and cast iron 50 to 75 years, so for the older houses a check every few years is sensible, as is one after any repeat backup. Periodic cleanouts in between flush away grease and soap residue before it gathers in a low spot.',
       },
     ],
     whyTitle: 'Why Families in Independence Choose Us for Sewer Repair',

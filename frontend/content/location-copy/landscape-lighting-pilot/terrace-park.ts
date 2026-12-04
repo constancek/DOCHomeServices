@@ -27,15 +27,15 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Terrace Park',
-        body: 'Postwar yards in the village usually call for a mix. Well lights and spotlights take the trees, path lamps mark the walk and the edge of the drive, step lights handle stone stairs, and small wall fixtures can wash a chimney or a stone face. All of it is LED, which pulls so little current that a lamp at the back of the lot glows as evenly as one by the door. Owners here mostly pair a dusk sensor with a shutoff timer and add zones and dimming so trees and paths can be set apart. An app or motion sensor is there too.',
+        body: 'Postwar yards in Terrace Park usually call for a mix. Well lights and spotlights take the trees, path lamps mark the walk and the edge of the drive, step lights handle stone stairs, and small wall fixtures can wash a chimney or a stone face. All of it is LED, which pulls so little current that a lamp at the back of the lot glows as evenly as one by the door. For control, owners here mostly pair a dusk sensor with a shutoff timer and add zones and dimming so trees and paths can be set apart, and an app or motion sensor is available for anyone who wants one.',
       },
       {
         title: 'Landscape Lighting Design in Terrace Park',
-        body: 'On a mature lot, good design is mostly holding back. We layer a wash on the trees and the house front, path light from the drive to the door, and feature light on stonework or beds, all at levels closer to moonlight than a ballfield. Nothing glares and nothing pools too bright. Done well, the walks are safer, doors and dim corners are lit, the house looks its best from the street and the back yard stays usable after sunset. A licensed electrician walks it, chooses weather-rated fixtures, sets them firmly, hides the cable and tests every zone.',
+        body: 'On a mature lot, good design is mostly holding back. We layer a wash on the trees and the house front, path light from the drive to the door, and feature light on stonework or beds, all at levels closer to moonlight than a ballfield, so nothing glares and nothing pools too bright. Done well, that restraint still does the practical work: the walks are safer, doors and dim corners are lit, the house looks its best from the street and the back yard stays usable after sunset. A licensed electrician walks the lot, chooses weather-rated fixtures, sets them firmly, hides the cable and tests every zone.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Terrace Park',
-        body: 'Fixture count and cable length across the lot set the price. Most systems in Terrace Park run on a 12-volt transformer. We match burial-rated cable to each run and seal every joint, since twist-on caps sitting in damp river-valley soil corrode within a season or two. The transformer gets headroom and a GFCI outlet clear of drifting snow, and we pull the permit where one is needed.',
+        body: 'Fixture count and cable length across the lot set the price. Most systems in Terrace Park run on a 12-volt transformer, and from there the care goes into the wiring: we match burial-rated cable to each run and seal every joint, since twist-on caps sitting in damp river-valley soil corrode within a season or two. The transformer gets headroom and a GFCI outlet clear of drifting snow, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does yard lighting cost for a house in Terrace Park?',
-        a: 'Two things move the figure in Terrace Park, how many lamps you want and how far cable must travel to reach them. A big lot with a few uplit trees near the porch can cost less than a small one lit to the back fence. We price it flat after the walk, and financing is open to qualifying homeowners.',
+        a: 'Two things move the figure in Terrace Park, how many lamps you want and how far cable must travel to reach them. Lot size matters less than people expect, so a big lot with a few uplit trees near the porch can cost less than a small one lit to the back fence. We price it flat after the walk, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Is LED the right choice for yard lights in Terrace Park?',

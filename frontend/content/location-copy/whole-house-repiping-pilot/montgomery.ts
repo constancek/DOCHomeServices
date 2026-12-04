@@ -31,11 +31,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Montgomery',
-        body: 'A full look at the plumbing always comes first. When one run has failed and the rest is in good condition, our plumber repairs that run and tells you the system has life left. When drips keep appearing in different spots, corrosion is heavy, or outdated material still runs through most of the house, replacing everything is the better value. Renovations and additions are the right time for that change. Each job starts with a priced scope you sign, and we pull the permit where code requires one.',
+        body: 'A full look at the plumbing always comes first, because it decides whether you need one repair or a whole new system. When one run has failed and the rest is in good condition, our plumber repairs that run and tells you the system has life left. When drips keep appearing in different spots, corrosion is heavy, or outdated material still runs through most of the house, replacing everything is the better value. If you are already planning a renovation or an addition in Montgomery, that is the right time to make the change, while walls are open anyway. Either way, each job starts with a priced scope you sign, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Montgomery',
-        body: 'You keep living in the house. The crew handles one area at a time, keeps water on as much as possible and schedules brief shutoffs while new lines connect. A house with several bathrooms leans toward the longer end of a few days to a week depending on home size. We update you before each step and leave every work area clean.',
+        body: 'You keep living in the house while we work. The crew handles one area at a time and keeps water on as much as possible, scheduling brief shutoffs only while new lines connect. How long the whole job runs depends on home size, from a few days to a week, and a house with several bathrooms leans toward the longer end. Before each step we update you on what comes next, and we leave every work area clean when we finish with it.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'How do you figure the cost of repiping in Montgomery?',
-        a: 'House size, the number of fixtures and appliances, and copper versus PEX. We don’t quote over the phone. You receive the figure in writing after the inspection and approve it before any work begins. Financing is available.',
+        a: 'House size, the number of fixtures and appliances, and the choice of copper or PEX set the cost. Because those only become clear once we walk the house, we don’t quote over the phone. You receive the figure in writing after the inspection and approve it before any work begins, and financing is available if you’d rather spread the payments out.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'Most Burlington heating repairs start with electric heat, not a gas burner. Census figures show 60.1% of homes here heat with electricity and 29.2% with gas, so we spend a lot of time on heat pumps and electric furnaces, where the fault tends to be a heat strip or a sequencer. Most houses went up after 1980, and many sit in apartment complexes, where maintenance often handles the first call. We test the system, find what failed and give you the price before any work starts.',
   emergencyParagraph:
-    'Boone County sees about 100 freezing nights a year, by NOAA normals for CVG, the airport station inside the county. Without heat on one of those nights, worry first about a baby, an aging relative or someone who’s ill; a long outage can also put pipes at risk. Electric or gas, most Burlington calls get fixed that day, weekends too.',
+    'Boone County sees about 100 freezing nights a year, by NOAA normals for CVG, the airport station inside the county. Without heat on one of those nights, worry first about a baby, an aging relative or someone who’s ill, and keep in mind that a long outage can also put pipes at risk. Electric or gas, most calls in Burlington get fixed that day, weekends too.',
   commonIntro:
     'Most Burlington heating calls involve electric heat in houses and apartments built after 1980. These are the ones we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Rule out the simple stuff first. Thermostat on heat with good batteries; the breaker and the switch on or near the furnace both on; a fresh filter if the old one is gray; the furnace door pressed tight, since a loose one stops many units. Heat back means you can skip us. Book a visit when the breaker trips a second time, the heat pump runs all day and the rooms stay cool, or a gas furnace lights and quits repeatedly. Gas smell or a beeping CO alarm: everyone out, no switches, call the gas company from the yard. We name the fault and its price before work.',
+        body: 'Rule out the simple stuff first. Make sure the thermostat is on heat with good batteries, that the breaker and the switch on or near the furnace are both on, and that the filter is fresh if the old one has gone gray. Press the furnace door tight as well, since a loose one stops many units. If the heat comes back, you can skip us. Book a visit when the breaker trips a second time, the heat pump runs all day and the rooms stay cool, or a gas furnace lights and quits repeatedly. If you smell gas or a CO alarm is beeping, get everyone out without touching switches and call the gas company from the yard. For everything else, we name the fault and its price before work.',
       },
       {
         title: 'Repair or Replace Your Furnace in Burlington?',
-        body: 'Decide on the equipment rather than the house. Burlington homes from the late 1990s might still have the heat pump they were built with, or a third one, so the date plate comes first. Replacing a failed sequencer or blower motor usually pays. A gas furnace with a cracked heat exchanger is another story, since carbon monoxide can get out through it; safety settles that one before money does. We pull the permit on any replacement. Meanwhile, your bill is an early warning: when a heat pump keeps calling on its backup strips, the Duke Energy Kentucky or Owen Electric statement jumps, depending on your street.',
+        body: 'Decide on the equipment rather than the house. Homes in Burlington from the late 1990s might still have the heat pump they were built with, or a third one, so the date plate comes first. Replacing a failed sequencer or blower motor usually pays. A gas furnace with a cracked heat exchanger is another story, since carbon monoxide can get out through it; safety settles that one before money does, and on any replacement we pull the permit. Before it gets that far, your bill gives an early warning: when a heat pump keeps calling on its backup strips, the Duke Energy Kentucky or Owen Electric statement jumps, depending on your street.',
       },
     ],
     whyTitle: 'Why Burlington Homeowners Call Us for Heating Repair',

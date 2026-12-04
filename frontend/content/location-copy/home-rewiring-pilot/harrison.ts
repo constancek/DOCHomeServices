@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Most of Harrison is young housing. Census figures put the median year built at 1992, with a big share finished since 2000, so a whole-house rewire is rarely the answer here. Newer houses usually need circuits for a finished basement or kitchen remodel, or a fix for one run that keeps dropping out. The few older houses may need more. We put a meter on the circuits first, tell you when they’re healthy, and settle the scope and flat price on paper before opening drywall.',
+    'Most of Harrison is young housing. Census figures put the median year built at 1992, with a big share finished since 2000, so a whole-house rewire is rarely the answer here. Newer houses usually need circuits added for a finished basement or kitchen remodel, or a fix for one run that keeps dropping out, while the few older houses may need more. Either way, we put a meter on the circuits first and tell you when they’re healthy, then settle the scope and flat price on paper before opening drywall.',
   commonIntro:
     'Across the newer subdivisions and older streets of Harrison, wiring that’s failing or overloaded usually looks like this:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Harrison',
-        body: 'We let the readings pick the size of the job, not the build date. In a house this young, the usual work is narrow, like one stubborn run, a single room, fresh lines for a remodeled kitchen or grounded receptacles where two-prong ones remain. Whole-house rewiring enters the conversation only if we find failing cable everywhere, and then the two prices sit side by side, the larger one including updated breakers, a load shared out evenly and a bigger panel if yours is full. Before you book, poke the reset on any GFCI in the garage, a bathroom or outdoors. A lone dead outlet usually just needs a new outlet.',
+        body: 'We let the readings pick the size of the job, not the build date. In a house this young, the usual work is narrow, like one stubborn run, a single room, fresh lines for a remodeled kitchen or grounded receptacles where two-prong ones remain. Whole-house rewiring enters the conversation only if we find failing cable everywhere, and then the two prices sit side by side, the larger one including updated breakers, a load shared out evenly and a bigger panel if yours is full. If the trouble is a dead outlet rather than old wire, poke the reset on any GFCI in the garage, a bathroom or outdoors before you book, since a lone dead outlet usually just needs a new outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Harrison',
-        body: 'Nobody needs to pack a bag for this. You choose which rooms we start with, we tell you before cutting power, and the agreement spells out any drywall we’ll open. In the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, so we file with IBI and are on hand for the final visit. Your kitchen is never left dark overnight.',
+        body: 'Nobody needs to pack a bag for this. You choose which rooms we start with, we tell you before cutting power, and the agreement spells out any drywall we’ll open. Each day is planned so your kitchen is never left dark overnight. In the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, so we file with IBI and are on hand for the final visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Home Rewiring',

@@ -37,7 +37,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Lawrenceburg',
-        body: 'A snake drills a narrow path through silt, grease or roots and leaves the bulk behind, packed on the walls or lodged in a seam, so the line closes again at its familiar pace. Landlords and owners in Lawrenceburg who keep paying for another snaking on one line are really paying for a diagnosis nobody made. A camera shows what is down there.',
+        body: 'A snake drills a narrow path through silt, grease or roots and leaves the bulk behind, packed on the walls or lodged in a seam, so the line closes again at its familiar pace. Landlords and owners in Lawrenceburg who keep paying for another snaking on one line are really paying for a diagnosis nobody made. A camera breaks that cycle, because it shows what is down there and what the line actually needs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Sewer Backup Repair',

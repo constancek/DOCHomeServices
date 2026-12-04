@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does surge protection cost for a house in Mount Healthy?',
-        a: 'It’s a flat rate given after we see the panel. The setup of the box, where the device needs to go and any repair the panel needs first decide it. You approve the number before work begins, and financing can be arranged for qualifying homeowners.',
+        a: 'It’s a flat rate given after we see the panel, because the setup of the box, where the device needs to go and any repair the panel needs first all decide it. You approve the number before work begins, and financing can be arranged for qualifying homeowners.',
       },
       {
         q: 'Would a whole-home surge protector protect everything I plug in?',

@@ -27,7 +27,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Covington',
-        body: 'Recessed trims are often the answer in the old cellars in Covington, since they tuck up between joists and hand back the headroom a hanging fixture steals. Set in each bay of a beam-broken ceiling, they spread light evenly with nothing bulky overhead. LED goes inside for consistent output, a lower running cost than older bulbs, far longer service and almost no added heat. We work from what the cellar is used for, check layout and height, plan spacing and cable, mount, test and confirm code. A dark fixture may just want a fresh bulb or a GFCI reset.',
+        body: 'Recessed trims are often the answer in the old cellars in Covington, since they tuck up between joists and hand back the headroom a hanging fixture steals. Set in each bay of a beam-broken ceiling, they spread light evenly with nothing bulky overhead. LED goes inside for consistent output, a lower running cost than older bulbs, far longer service and almost no added heat. We work from what the cellar is used for, check layout and height, plan spacing and cable, mount, test and confirm code. If it’s an existing fixture that has gone dark, try a fresh bulb or a GFCI reset first, since that may be all it wants.',
       },
       {
         title: 'Basement Lighting Layouts in Covington',
@@ -35,7 +35,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Covington',
-        body: 'Sanitation District No. 1 runs ten flood pump stations behind the floodwall in Covington, yet any basement light or cable that has sat in water still gets tested before power returns. Weeping cellars get damp-location hardware and GFCI devices where needed. Old circuits shared with the furnace and laundry often need relief, so we check the panel, add capacity and give that cost first. Permits get pulled wherever one applies.',
+        body: 'Sanitation District No. 1 runs ten flood pump stations behind the floodwall in Covington, yet any basement light or cable that has sat in water still gets tested before power returns. Cellars that weep without a flood get damp-location hardware and GFCI devices where needed. Old circuits shared with the furnace and laundry often need relief as well, so we check the panel, add capacity and give that cost first, and permits get pulled wherever one applies.',
       },
     ],
     whyTitle: 'Why Rowhouse Owners and Landlords in Covington Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price cellar lighting in Covington?',
-        a: 'How many fixtures go in, their layout, exposed joists or a finished ceiling, and any new circuit shape the figure. After seeing the cellar, we quote one flat rate for you to approve, with no overtime surcharge. Qualifying homeowners can arrange financing.',
+        a: 'The figure depends on how many fixtures go in, their layout, whether the joists are exposed or the ceiling is finished, and any new circuit. After seeing the cellar, we quote one flat rate for you to approve, with no overtime surcharge. Qualifying homeowners can arrange financing.',
       },
       {
         q: 'How long does it take to light a cellar in Covington?',

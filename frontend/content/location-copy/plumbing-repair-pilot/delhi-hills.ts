@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is owner country, with more than nine in ten homes lived in by the people who own them and almost every one a detached house. Census figures put the typical house at 1971, and close to half went up in the 1960s and 1970s. Most plumbing repair here is fixture work after fifty-odd years of family use, from toilets whose guts have quit to cartridges grinding in the kitchen faucet. We find the failed part and you approve a flat price first.',
   emergencyParagraph:
-    'If the washer hose lets go or a toilet fills over the rim, water spreads across the floor and through to the room underneath, growing by the hour. Turn the main valve off. Wet vinyl and tile catch older relatives off guard. Pipes in exterior walls are exposed once temperatures dip below freezing. Most visits are same-day, weekends included.',
+    'If the washer hose lets go or a toilet fills over the rim, water spreads across the floor and through to the room underneath, and the damage grows by the hour, so turn the main valve off first. Watch your footing on the way, because wet vinyl and tile catch older relatives off guard. In cold snaps the danger moves to pipes in exterior walls, which are exposed once temperatures dip below freezing. Most visits are same-day, weekends included.',
   commonIntro:
     'After half a century of school mornings and laundry days, houses in Delhi Hills tend to show these signs.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Delhi Hills',
-        body: 'In a single-family house a slow drip can go a long time without anyone noticing. A weeping shower valve or a sweating toilet supply feeds water into the wall or the subfloor, and the first sign might be a loose tile or a faint stain downstairs. A leak left running can waste tens of thousands of gallons of water. Leak detection lets us find the source behind drywall, under a floor or in a ceiling and open only a small patch. Then we fix it and make sure the spot is drying, which keeps mold from starting.',
+        body: 'In a single-family house a slow drip can go a long time without anyone noticing. A weeping shower valve or a sweating toilet supply feeds water into the wall or the subfloor, and the first sign might be a loose tile or a faint stain downstairs, while all that time a leak left running can waste tens of thousands of gallons of water. Leak detection lets us find the source behind drywall, under a floor or in a ceiling and open only a small patch. Then we fix it and make sure the spot is drying, which keeps mold from starting.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Delhi Hills',
-        body: 'A single faucet losing pressure usually has a choked aerator, and rinsing it is the first move. Pressure dropping all over the house points to a valve or the incoming line, a heavier job. If the bathroom sink clogs over and over, the trap is fouled or the blockage sits further in. We identify which, set the upstairs shower to keep pace and offer regular check visits.',
+        body: 'A single faucet losing pressure usually has a choked aerator, and rinsing it is the first move. Pressure dropping all over the house points to a valve or the incoming line, which is a heavier job. If the bathroom sink clogs over and over, the trap is fouled or the blockage sits further in. In each case we identify which it is, set the upstairs shower to keep pace, and offer regular check visits so the problem doesn’t creep back.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Plumbing Repair',

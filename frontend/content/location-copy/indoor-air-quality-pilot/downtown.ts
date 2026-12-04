@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Census figures show nearly nine in ten homes in Downtown Cincinnati are rented, most of them apartments in large buildings, so a manager or owner usually makes the equipment call. The stock splits between prewar buildings and towers finished since 2010. The old ones can be drafty, and the new ones are sealed tight enough that stale air stays put. Electric heat is the norm, which dries winter air. We test first, quote a fixed price before work, and say so when a filter change will do.',
+    'Census figures show nearly nine in ten homes in Downtown Cincinnati are rented, most of them apartments in large buildings, so a manager or owner usually makes the equipment call. The stock splits between prewar buildings and towers finished since 2010, and the two have opposite problems: the old ones can be drafty, and the new ones are sealed tight enough that stale air stays put. Electric heat is the norm, which dries winter air in both. We test first, quote a fixed price before work, and say so when a filter change will do.',
   commonIntro:
     'Residents, condo owners and managers bring us these problems most in Downtown Cincinnati:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spending makes sense where a resident lives with allergies or asthma, where a dog or cat shares a small apartment, where a sealed unit feels close, or where dust keeps coming back. Electric heat that leaves the air parched is another reason. Spending makes no sense when a clogged filter is the fault and a new one clears it. A countertop air cleaner may handle one stuffy bedroom. If water is still coming through the ceiling from the unit above, building maintenance stops it before anyone treats mold. Residents help by running the kitchen and bath fans and keeping supply vents clear.',
+        body: 'Spending on air quality makes sense where a resident lives with allergies or asthma, where a dog or cat shares a small apartment, where a sealed unit feels close, or where dust keeps coming back, and electric heat that leaves the air parched is another reason. It makes no sense when a clogged filter is the fault and a new one clears it, and a countertop air cleaner may handle one stuffy bedroom. Leaks come before any of this: if water is still coming through the ceiling from the unit above, building maintenance stops it before anyone treats mold. After that, residents help by running the kitchen and bath fans and keeping supply vents clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Downtown Cincinnati',
-        body: 'River-city summers are muggy and heated winters are dry, and a sealed apartment keeps both. A dehumidifier tied into the unit’s air handler eases summer dampness and keeps mold and mildew from taking hold. A humidifier on the same equipment restores moisture once the heat runs. A media cabinet or purifier on the air handler cleans every room on the unit’s ducts and strips out lingering odors.',
+        body: 'River-city summers are muggy and heated winters are dry, and a sealed apartment holds onto both. Equipment tied into the unit’s air handler can answer each season: a dehumidifier eases summer dampness and keeps mold and mildew from taking hold, and a humidifier on the same equipment restores moisture once the heat runs. Adding a media cabinet or purifier to the air handler then cleans every room on the unit’s ducts and strips out lingering odors.',
       },
     ],
     whyTitle: 'Why Residents and Building Owners in Downtown Cincinnati Choose Us for Indoor Air Quality',
@@ -44,7 +44,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is indoor air quality work priced in Downtown Cincinnati?',
-        a: 'After the test, each fix gets a flat rate. The equipment and the air handler or heat pump it connects to decide the price, and access in the building can matter too. The owner or manager approves it before work starts, and there are no overtime fees.',
+        a: 'After the test, each fix gets a flat rate, set by the equipment and the air handler or heat pump it connects to, and sometimes by access in the building, since a hard-to-reach unit takes longer to work on. The owner or manager approves that rate before work starts, and there are no overtime fees added to it.',
       },
       {
         q: 'What are the signs of poor air in a city apartment?',
@@ -52,7 +52,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'How often should the filter in an apartment unit be changed?',
-        a: 'Change it when it looks dirty. In many buildings maintenance staff handle it, so ask your manager who’s responsible. Pets, a full household and long stretches of heating or cooling clog it faster. A filter that’s gone grey is overdue.',
+        a: 'Change it when it looks dirty, and a filter that’s gone gray is overdue. Pets, a full household and long stretches of heating or cooling clog it faster than usual. In many buildings maintenance staff handle the change, so ask your manager who’s responsible for yours.',
       },
     ],
   },

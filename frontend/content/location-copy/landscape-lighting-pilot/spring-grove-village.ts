@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Around Spring Grove Village, yard lighting mostly means showing off what a century-old lot already has: a towering tree, a stone foundation, a front walk that has gone unlit since it was poured. Census figures put the median home at 1938, and most are detached houses on streets like Winton, Epworth and McMakin, where yards hold more old trees and porch steps than open grass. Many are rented, and the owners book this. An electrician walks it with you, sketches the plan and names a fixed price first.',
+    'Around Spring Grove Village, yard lighting mostly means showing off what a century-old lot already has: a towering tree, a stone foundation, a front walk that has gone unlit since it was poured. Census figures put the median home at 1938, and most are detached houses on streets like Winton, Epworth and McMakin, where yards hold more old trees and porch steps than open grass. Many are rented, so it is usually the owner who books this work, and an electrician walks it with you, sketches the plan and names a fixed price first.',
   commonIntro:
     'On the old streets near Spring Grove Cemetery, the reasons people ask us about yard lighting are usually these.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Spring Grove Village',
-        body: 'Cable footage and lamp count make the quote. Nearly every house off Winton Road can stay on a 12-volt transformer. We pick burial cable thick enough for the longest run, seal each joint in the Mill Creek valley damp, and give the transformer headroom on a GFCI outlet above the snow line. IBI reviews line-voltage fixtures or a new circuit, and we pull the permit where one is needed.',
+        body: 'Cable footage and lamp count make the quote. Nearly every house off Winton Road can stay on a 12-volt transformer, which keeps the yard wiring low voltage. We pick burial cable thick enough for the longest run so the far lamps stay bright, seal each joint against the Mill Creek valley damp, and give the transformer headroom on a GFCI outlet above the snow line. Line-voltage fixtures or a new circuit go to IBI for review, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Landscape Lighting',
     whyParagraph:
-      'A licensed electrician plans the light around your trees and stonework, seals each joint on burial-rated cable and gives the transformer headroom for later. You agree the fixed price before any work begins.',
+      'A licensed electrician plans the light around your trees and stonework, then seals each joint on burial-rated cable and gives the transformer headroom for fixtures you might add later. You agree the fixed price before any of that work begins.',
     sharedFaqs: [
       {
         q: 'What does yard lighting cost for a house in Spring Grove Village?',

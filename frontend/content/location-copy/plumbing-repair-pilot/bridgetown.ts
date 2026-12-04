@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'Along Bridgetown Road and the streets off it, plumbing repair is mostly a full household wearing out its tanks, taps and drains at once. Census figures put the median house at 1962, and two in five went up between 1940 and 1959, so plenty of bathrooms still carry mid-century tubs, valves and stops. Nearly nine in ten homes are owner-occupied, most of them single houses that get hard daily use. Our plumber pins down the worn part, and you approve a fixed figure before work begins.',
   emergencyParagraph:
-    'When a toilet spills over upstairs or a supply tube cracks under the kitchen sink, water heads for the ceiling below, and each hour adds to the bill. Close the main and keep grandparents off slick floors. Most calls across Green Township get a plumber that day, and a major leak jumps the queue.',
+    'When a toilet spills over upstairs or a supply tube cracks under the kitchen sink, water heads for the ceiling below, and each hour adds to the bill. Closing the main stops that spread, and while you wait, keep grandparents off the slick floors. Most calls across Green Township get a plumber that day, and a major leak jumps the queue.',
   commonIntro:
     'In the mid-century houses of Bridgetown, busy families ring us about these most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bridgetown: LocationServiceCopy = {
     },
     {
       q: 'Is it time to replace the original tub valve in my house in Bridgetown?',
-      a: 'If it drips with the handle off, can’t hold a steady temperature or has no parts left, yes. Plenty of houses here went up in the 1950s and still have their first valve. If a new cartridge solves it, you hear that first and get the cheaper figure.',
+      a: 'Yes, if it drips with the handle off, can’t hold a steady temperature or has no parts left. Plenty of houses here went up in the 1950s and still have their first valve, so wear like that is common. When a new cartridge would solve it instead, you hear that first and get the cheaper figure.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Bridgetown',
-        body: 'A lone thin tap usually has grit in its aerator, so that gets cleared first. If pressure fell everywhere, the water service into the house is the likelier reason. A kitchen basin that backs up monthly may have a packed trap or a blockage further along, and we sort out which. A yearly look catches a weeping valve before it becomes a ceiling stain, so one stop does the job.',
+        body: 'Low pressure points to different causes depending on where it shows up. A lone thin tap usually has grit in its aerator, so that gets cleared first, but if pressure fell everywhere, the water service into the house is the likelier reason. Drains sort out the same way: a kitchen basin that backs up monthly may have a packed trap or a blockage further along the line, and we find which before clearing it. A yearly look catches a weeping valve before it becomes a ceiling stain, so one stop does the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Plumbing Repair',
     whyParagraph:
-      'Families on the west side want a fix done once. Our licensed plumbers dig out why it quit, explain it before starting, name a fixed figure, keep stock parts aboard and usually arrive that day.',
+      'Families on the west side want a fix done once. That’s why our licensed plumbers dig out why it quit and explain it before starting, then name a fixed figure, and because they keep stock parts aboard, they usually arrive and finish that day.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you take on in Bridgetown?',

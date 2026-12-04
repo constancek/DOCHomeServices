@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run splits down the middle on heating fuel, so before anything else we ask whether your house burns gas or runs electric. Census figures put 49.2% of homes on gas and 47.0% on electricity, and a few still burn fuel oil. Most Pleasant Run houses went up between 1960 and 1979, which means the duct runs in the basement are often older than the furnace attached to them. We trace the fault, show it to you and settle the price before any work.',
+    'Pleasant Run splits down the middle on heating fuel, so before anything else we ask whether your house burns gas or runs electric. Census figures put 49.2% of homes on gas and 47.0% on electricity, and a few still burn fuel oil. The age of the house counts as much as the fuel: most houses in Pleasant Run went up between 1960 and 1979, which means the duct runs in the basement are often older than the furnace attached to them. Whatever the setup, we trace the fault, show it to you and settle the price before any work.',
   emergencyParagraph:
-    'Pleasant Run sees about 100 nights a year at or below freezing, by NOAA records, and on those nights a dead furnace hits babies, older relatives and anyone sick hardest. Renters: under ORC 5321.04, working heat is the landlord’s job, and we fix furnaces, not leases. Most Pleasant Run calls get a same-day visit, weekends included.',
+    'Pleasant Run sees about 100 nights a year at or below freezing, by NOAA records, and on those nights a dead furnace hits babies, older relatives and anyone sick hardest. If you rent, working heat is the landlord’s job under ORC 5321.04, and we fix furnaces, not leases. Most calls here get a same-day visit, weekends included.',
   commonIntro:
     'Pleasant Run calls come mostly from 1960s and 1970s houses, about half heated by gas and half by electricity. What breaks most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before booking, walk the Pleasant Run checklist we’d run anyway. Thermostat: heat mode, fresh batteries. Furnace switch: on. Breaker panel: nothing tripped. Filter: swapped if it’s gray and matted. Furnace door: latched, because plenty of models stay dead while it sits loose. If the heat returns, the visit is unnecessary. Gas odor is another matter: don’t operate any switch or try relighting, walk out, and ring the gas company once you’re clear of the house. A carbon monoxide alarm sends everyone outdoors before any phone call. Past that list, our technician diagnoses, prices the fix for your sign-off and runs a heating cycle to prove it.',
+        body: 'Before booking, walk the Pleasant Run checklist we’d run anyway. Set the thermostat to heat and give it fresh batteries, make sure the furnace switch is on, and check the breaker panel for anything tripped. Swap the filter if it’s gray and matted, and confirm the furnace door is latched, because plenty of models stay dead while it sits loose. If the heat returns, the visit is unnecessary. A gas odor is another matter: don’t operate any switch or try relighting, walk out, and ring the gas company once you’re clear of the house. If a carbon monoxide alarm sounds, everyone goes outdoors before any phone call. Past that list, our technician diagnoses, prices the fix for your sign-off and runs a heating cycle to prove it.',
       },
       {
         title: 'Repair or Replace Your Furnace in Pleasant Run?',
@@ -38,11 +38,11 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Run Homeowners Call Us',
     whyParagraph:
-      'Pleasant Run is mostly owner-occupied detached houses, and roughly every other one runs on electric heat instead of gas. We fix both kinds. Technicians are licensed and background-checked, and nothing starts until you approve the flat-rate price.',
+      'Pleasant Run is mostly owner-occupied detached houses, and roughly every other one runs on electric heat instead of gas, so we fix both kinds. The technicians who come out are licensed and background-checked, and nothing starts until you approve the flat-rate price.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Pleasant Run?',
-        a: 'Testing comes first, since the cost follows the part. Cleaning a flame sensor on a Pleasant Run gas furnace takes little time; a blower motor or heat pump fault takes more. Your flat price is approved before the work, and evening or weekend visits are billed exactly like weekday ones.',
+        a: 'Testing comes first, since the cost follows the part that failed. On a gas furnace in Pleasant Run, cleaning a flame sensor takes little time, while a blower motor or heat pump fault takes more. Once we know which it is, your flat price is approved before the work, and evening or weekend visits are billed exactly like weekday ones.',
       },
       {
         q: 'Should I repair or replace my Pleasant Run furnace?',

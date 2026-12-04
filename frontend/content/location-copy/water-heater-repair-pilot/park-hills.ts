@@ -4,7 +4,7 @@ export const parkHills: LocationServiceCopy = {
   localParagraph:
     'A no-hot-water call in Park Hills can put us in the basement of a 1920s house near Devou Park or in a cramped apartment closet. Census figures put the median home at 1953 and 30.1% of housing in buildings of five units or more. The older houses bring old flue pipe and cold-line valves, which we look at before the heater. Apartments often have a tank per unit with little room to work. Either way, you approve a flat price before any repair.',
   emergencyParagraph:
-    'For a leak in Park Hills, close the tank’s cold inlet valve, then the gas or breaker. A gas smell means leave, switches untouched, and phone the gas company from outside. When the CO alarm sounds, get everyone out. A baby, an older relative or someone sick at home makes it urgent. Most calls here are same day, weekends included.',
+    'For a leak in Park Hills, close the tank’s cold inlet valve, then the gas or breaker. A gas smell means you leave with the switches untouched and phone the gas company from outside, and when the CO alarm sounds, everyone gets out. A baby, an older relative or someone sick at home makes a failed water heater urgent, and most calls here are same day, weekends included.',
   commonIntro:
     'Park Hills mixes 1920s to 1950s houses with apartment buildings, and the heaters differ in each. These are the usual calls:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Park Hills?',
-        body: 'The tank’s sticker matters more than the building’s age. A 1950s apartment block in Park Hills may have heaters put in last year, while a 1920s house may still run an old one. Thermocouples, gas controls, elements, thermostats, relief valves, anode rods and dip tubes are repairs. When water comes through the shell, the heater gets replaced. Both prices go to the owner, who decides. Kentucky’s plumbing inspections are a state job, and we take care of the permit. A shared heater for a whole building is management’s call, and we work with them on it.',
+        body: 'The tank’s sticker matters more than the building’s age. A 1950s apartment block in Park Hills may have heaters put in last year, while a 1920s house may still run an old one. Whatever the age, failed thermocouples, gas controls, elements, thermostats, relief valves, anode rods and dip tubes are repairs, but once water comes through the shell, the heater gets replaced. Both prices go to the owner, who decides. For a replacement, Kentucky’s plumbing inspections are a state job, and we take care of the permit. A shared heater for a whole building is management’s call, and we work with them on it.',
       },
     ],
     whyTitle: 'Why Park Hills Residents and Landlords Call Us for Water Heater Repair',
@@ -46,11 +46,11 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older water heater in Park Hills?',
-        a: 'Usually, if the tank still holds water and only one part failed. If the tank itself leaks, it’s done. Read the sticker for the install date instead of guessing from the house. We price both ways and you choose.',
+        a: 'Usually, if the tank still holds water and only one part failed. If the tank itself leaks, it’s done, and no repair will change that. To judge its age, read the sticker for the install date instead of guessing from the house. We price both ways and you choose.',
       },
       {
         q: 'Why does the hot water run out, or not come at all?',
-        a: 'A tank full of sediment or a broken dip tube makes it run out early, and a dead element does the same on electric heaters. If no hot water comes, check the breaker, or the pilot and gas valve. Apartment tanks empty quickly when showers stack up.',
+        a: 'A tank full of sediment or a broken dip tube makes it run out early, and a dead element does the same on electric heaters, while apartment tanks can also empty quickly simply because showers stack up. If no hot water comes at all, check the breaker, or the pilot and gas valve.',
       },
     ],
   },

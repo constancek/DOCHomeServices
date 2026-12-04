@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'In Elmwood Place, outdoor lighting work tends to begin in the slot between two houses. Streets here were laid out in 1875, and Census figures put roughly three homes in five before 1940, squeezed onto narrow lots with a porch light in front, a side walk to the back and often a shed or garage behind. Plenty of those fixtures are original, still on old circuits. Most households rent, so landlords phone us often. We look the lot over and test the circuit before quoting any drilling or trenching.',
+    'In Elmwood Place, outdoor lighting work tends to begin in the slot between two houses. Streets here were laid out in 1875, and Census figures put roughly three homes in five before 1940, squeezed onto narrow lots with a porch light in front, a side walk to the back and often a shed or garage behind. Plenty of those fixtures are original, still on old circuits, and because most households rent, it’s often a landlord who phones us about them. We look the lot over and test the circuit before quoting any drilling or trenching.',
   commonIntro:
     'This village packs old houses onto tight lots, and that pattern drives nearly every outdoor lighting call. Four signs come up most.',
   localFaqs: [
     {
       q: 'Who pays to fix the outside lights on a rental in Elmwood Place?',
-      a: 'The landlord pays, for fixtures that came with the unit. ORC 5321.04 (A)(4) puts Ohio landlords on the hook to keep electrical fixtures they supply in good and safe working order. A renter may put in a new bulb, but new fixtures need the owner’s go-ahead. Leases are not our trade, so owners book us.',
+      a: 'The landlord pays, for fixtures that came with the unit, because ORC 5321.04 (A)(4) puts Ohio landlords on the hook to keep electrical fixtures they supply in good and safe working order. A renter may put in a new bulb, but new fixtures need the owner’s go-ahead. Leases are not our trade, so it’s the owners who book us for the repair.',
     },
     {
       q: 'Does outdoor lighting work in Elmwood Place need a permit?',
@@ -35,7 +35,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Elmwood Place',
-        body: 'Outdoor wiring in the village has to survive January lows near 23°F, per NOAA, plus the freeze-thaw that works poor joints loose. We pull outdoor-rated cable, seal every box, and add GFCI protection and a dedicated circuit where needed. Trenching and any indoor switch get priced first. FEMA flood maps include Mill Creek flooding here, so if water ever reaches a fixture or buried cable, keep it off until we test it.',
+        body: 'Outdoor wiring in the village has to survive January lows near 23°F, per NOAA, plus the freeze-thaw that works poor joints loose. We pull outdoor-rated cable, seal every box, and add GFCI protection and a dedicated circuit where needed. Trenching and any indoor switch get priced first. Mill Creek brings a second risk, since FEMA flood maps include Mill Creek flooding here, so if water ever reaches a fixture or buried cable, keep it off until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Outdoor Lighting',

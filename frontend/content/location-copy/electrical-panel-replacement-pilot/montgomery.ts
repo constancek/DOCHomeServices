@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'In Montgomery, most panel calls come from houses of the 1960s and 1970s. Census figures put the median home at 1976, and the 1970s alone produced about a third of the housing. Boxes from that era were sized for lighter loads, so central air, an electric range, a finished basement and now a car charger can leave them full and tripping. Our electrician tests the breakers, feeders and meter socket, says so when a repair will do, and agrees the price before the old box comes out.',
   emergencyParagraph:
-    'Book us that day for a burning odor, a warm door, buzzing, arcing, browned spots, or a breaker that snaps off whenever it’s reset. If a leak drips onto the panel, keep your hands off. Cut a breaker only if you’re dry and it’s cool. For smoke or fire, leave and dial 911. Most calls are same day, weekends included.',
+    'Book us that day for a burning odor, a warm door, buzzing, arcing, browned spots, or a breaker that snaps off whenever it’s reset. If a leak drips onto the panel, keep your hands off it, and cut a breaker only if you’re dry and the panel is cool. If there is smoke or fire, leave and dial 911. For everything else on that list, most calls are same day, weekends included.',
   commonIntro:
     'In the 1960s and 1970s houses that fill much of Montgomery, these are the warnings owners notice:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const montgomery: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Montgomery, can I book a panel replacement?',
-      a: 'Not directly, since the panel is the owner’s. Report the trouble to your landlord in a dated note. Under ORC 5321.04 (A)(4), Ohio landlords keep supplied electrical fixtures in good and safe working order. We replace panels, not leases, and quote whoever owns the house.',
+      a: 'Not directly, since the panel belongs to the owner. Report the trouble to your landlord in a dated note so there’s a record of when you raised it. Under ORC 5321.04 (A)(4), Ohio landlords keep supplied electrical fixtures in good and safe working order, so arranging the repair falls to them. We replace panels, not leases, and quote whoever owns the house.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Montgomery',
-        body: 'In a 1970s house, the trouble is often one bad part. A breaker that quit, a lug that heated and discolored, or one circuit with a fault is repaired, and the box stays on the wall. A panel with no free spaces for the circuits you need, heat damage or scorching, parts long out of production, or fuses still in use is when we replace it. Testing decides, not the year the house was finished. You get both prices. First, snap any tripped handle off and back on, and find the GFCI outlets near sinks, in the garage and outdoors, because one tripped GFCI can kill others.',
+        body: 'In a 1970s house, the trouble is often one bad part. A breaker that quit, a lug that heated and discolored, or one circuit with a fault is repaired, and the box stays on the wall. We replace the panel when it has no free spaces for the circuits you need, shows heat damage or scorching, depends on parts long out of production, or still runs on fuses. Testing decides, not the year the house was finished, and you get both prices. Before you call, snap any tripped handle off and back on, and find the GFCI outlets near sinks, in the garage and outdoors, because one tripped GFCI can kill others and make a healthy panel look like the problem.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Montgomery',
-        body: 'Capacity is set from what the household runs now and what’s planned, never lifted off the old door label. A worn meter base or tired service wiring widens the scope, and you’ll see it priced as its own line. Duke Energy pulls the meter for the changeover and reinstalls it afterward. Our work runs from the meter base inward. The permit and final inspection are on us.',
+        body: 'Capacity is set from what the household runs now and what’s planned, never lifted off the old door label. If the meter base is worn or the service wiring is tired, the scope widens, and you’ll see that priced as its own line. For the changeover, Duke Energy pulls the meter and reinstalls it afterward, while our work runs from the meter base inward. The permit and final inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in Montgomery?',
-        a: 'Testing comes first, then one flat figure. The panel chosen, the service your house needs, meter base work if any, and the permit all move it. A straight box swap prices below one that also adds service. Work waits on your written yes.',
+        a: 'You get one flat figure, and testing comes first so that figure fits your house. The panel chosen, the service your house needs, any meter base work and the permit all move it, and a straight box swap prices below one that also adds service. Work waits on your written yes.',
       },
       {
         q: 'What signs mean a panel in Montgomery needs replacing?',

@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'Alexandria is mostly detached houses with their owners living in them, and the typical one dates to 1994, by Census figures. For a tankless unit that’s good news: a basement or garage wall to hang it on, a gas line we can extend without opening finished rooms, and an outside wall close by for a new vent. The handful of older places near the downtown can take more planning. Electric units depend on panel space, which we check on the first visit. You approve one price before work starts.',
   emergencyParagraph:
-    'Dripping under the wall unit: spin its cold shutoff closed, then gas or breaker. Any whiff of gas: leave, skip lights and pilot, phone the gas company from the yard. Carbon monoxide alarm: family out first. Babies and frail or sick relatives notice a cold tap soonest; most calls in Alexandria get covered that day, weekends included.',
+    'If the wall unit is dripping, spin its cold shutoff closed, then turn off the gas or breaker. At any whiff of gas, leave the house, skip the lights and pilot, and phone the gas company from the yard. A carbon monoxide alarm means getting the family out first. Babies and frail or sick relatives notice a cold tap soonest, and most calls in Alexandria get covered that day, weekends included.',
   commonIntro:
     'Around Alexandria, these are the jobs that usually start a tankless conversation:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const alexandria: LocationServiceCopy = {
     },
     {
       q: 'Is a tankless swap in Alexandria inspected?',
-      a: 'It is. Plumbing inspections in Kentucky are done by the state, and a state inspector covers Campbell County. We file for the job and set up the inspection. It’s included in the flat quote rather than billed later.',
+      a: 'It is. Plumbing inspections in Kentucky are done by the state, and a state inspector covers Campbell County, so a tankless swap gets checked like any other plumbing job there. We file for the job and set up the inspection ourselves, and the cost is included in the flat quote rather than billed later.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Alexandria, and When You Don’t Need It',
-        body: 'Free checks first. Is the gas cock turned on, and is the breaker where it should be? Even a gas model wants electricity, so hunt for a popped GFCI, a cord pulled from the outlet, or a Duke or Owen outage on your road. Grit can plug the cold inlet screen; wash it off. A tap opened a hair may not wake the burner, and a short cold slug when one shower follows another is expected. Book us once a code keeps coming back, the outlet heat wanders, the heater stops mid-shower, ignition or flame sensing fails, scale builds, or the valves weep. Both repair and replacement get a price.',
+        body: 'Start with the checks that cost nothing. Make sure the gas cock is turned on and the breaker is where it should be. Even a gas model wants electricity, so hunt for a popped GFCI, a cord pulled from the outlet, or a Duke or Owen outage on your road. Grit can plug the cold inlet screen, so wash it off. A tap opened a hair may not wake the burner, and a short cold slug when one shower follows another is expected. Book us once a code keeps coming back, the outlet heat wanders, the heater stops mid-shower, ignition or flame sensing fails, scale builds, or the valves weep, and both repair and replacement get a price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Alexandria',
@@ -42,7 +42,7 @@ export const alexandria: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Alexandria is close to home for us, and most of what we see is 1990s houses with roomy basements. Background-checked, drug-tested technicians, no overtime fees, and family ownership since 1993.',
+      'Alexandria is close to home for us, and most of what we see is 1990s houses with roomy basements. Our technicians are background-checked and drug-tested, we charge no overtime fees, and the company has been family-owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a tankless job cost in Alexandria?',

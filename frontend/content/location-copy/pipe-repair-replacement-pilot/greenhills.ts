@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'The federal government built Greenhills as a Greenbelt town between 1935 and 1938, and its planners left out basements entirely. Plumbing in those original row units threads through crawl spaces or sits above cement first floors finished in tile, so a slow drip can wander a long way unseen. Census figures date the median home to 1955, from the veterans’ houses that followed, and roughly a third of households rent. You get a look at the damage and a firm written number before we touch anything.',
   emergencyParagraph:
-    'Under a house with no basement, a ruptured line can flood the crawl space for hours before anyone hears it, so shut the main valve first. Cincinnati-area January lows hover around 23 degrees. The damp left behind grows mold that bothers asthmatic family members most. Expect one of our plumbers in Greenhills that same day, Saturdays and Sundays too.',
+    'Under a house with no basement, a ruptured line can flood the crawl space for hours before anyone hears it, so shut the main valve first. Cold snaps raise the risk, with Cincinnati-area January lows hovering around 23 degrees, and the damp left behind grows mold that bothers asthmatic family members most. Expect one of our plumbers in Greenhills that same day, Saturdays and Sundays too.',
   commonIntro:
     'With no basements and a mix of row townhomes, apartments and postwar houses, pipe trouble in Greenhills tends to show up in these ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'I rent in Greenhills and a pipe is leaking. What should I do?',
-      a: 'Turn the little valve behind the toilet or under the sink, or the main if water is spreading, then send your landlord a dated note with photos. Keeping supplied plumbing sound is the owner’s responsibility under Ohio law. We handle pipes and leave lease questions to the two of you, so the owner books us.',
+      a: 'Shut the little valve behind the toilet or under the sink, or the main if water is spreading, and then send your landlord a dated note with photos so there is a record of when you reported it. Under Ohio law, keeping supplied plumbing sound is the owner’s responsibility, so the owner is the one who books us. We handle the pipes and leave lease questions to the two of you.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Greenhills',
-        body: 'In Greenhills, the layout matters as much as the age. Without basements, pipes that would sit in plain view elsewhere run through crawl spaces, where cold air can freeze a supply line on a hard night. Houses from the 1940s and 1950s may still have galvanized supply pipe rusting from the inside, and the oldest units from the late 1930s can have cast-iron drains corroded after decades of service. Worn valves and joints add slow leaks. Store-bought drain cleaners poured into old pipe can make the damage worse. We pin down which of these is at work before choosing a repair.',
+        body: 'In Greenhills, the layout matters as much as the age. Without basements, pipes that would sit in plain view elsewhere run through crawl spaces, where cold air can freeze a supply line on a hard night. Houses from the 1940s and 1950s may still have galvanized supply pipe rusting from the inside, and the oldest units from the late 1930s can have cast-iron drains corroded after decades of service. Worn valves and joints add slow leaks on top of that. Some damage is self-inflicted, too, since store-bought drain cleaners poured into old pipe can make it worse. With that many possible causes, we pin down which of these is at work before choosing a repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Greenhills',
@@ -37,7 +37,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Greenhills',
-        body: 'With no basement to look in, a leak in Greenhills often hides in the crawl space or under the floor. Leak detection traces it to the source, perhaps a worn valve behind the toilet or a fitting inside an upstairs wall. We repair just that part. Finding it first means no torn-up floors or walls in places where the leak never was.',
+        body: 'With no basement to look in, a leak in Greenhills often hides in the crawl space or under the floor. Leak detection traces it to the source, perhaps a worn valve behind the toilet or a fitting inside an upstairs wall, and we repair just that part. Finding it first means no torn-up floors or walls in places where the leak never was.',
       },
     ],
     whyTitle: 'Why Townhome Owners and Landlords in Greenhills Choose Us for Pipe Repair',

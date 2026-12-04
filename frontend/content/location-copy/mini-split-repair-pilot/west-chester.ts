@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'West Chester is mostly subdivision housing from the 1970s, 1980s and 1990s, and the Census median for when homes went up is 1988, and the 1990s were the busiest building decade. Builders ran ductwork to suit the rooms on the blueprint, so a mini-split typically arrived later for a finished basement, a four-season room or the space above the garage. Condo and townhome owners add a scattering of heads on brackets and shared pads. We work out what broke, quote a fixed figure, and wait for your okay.',
+    'West Chester is mostly subdivision housing from the 1970s, 1980s and 1990s, with a Census median build year of 1988 and the 1990s as the busiest building decade. Builders ran ductwork to suit the rooms on the blueprint, so a mini-split typically arrived later for a finished basement, a four-season room or the space above the garage. Condo and townhome owners add a scattering of heads on brackets and shared pads. We work out what broke, quote a fixed figure, and wait for your okay.',
   emergencyParagraph:
-    'A four-season room bakes first on 90F days, which the National Weather Service says come about 21 times a year. Should the head quit in the room of an older parent, a newborn or anyone ill, we arrive that day on most calls, weekends included. Water running from the head into a ceiling below means switch its breaker off.',
+    'A four-season room bakes first on 90F days, which the National Weather Service says come about 21 times a year. If water is running from the head into a ceiling below, switch its breaker off right away. Should the head quit in the room of an older parent, a newborn or anyone ill, we arrive that day on most calls, weekends included.',
   commonIntro:
     'Most heads here cool a room the central system can’t keep up with, and the failures fall into a few familiar types.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'Why does my mini-split blow warm air or drip in West Chester?',
-        a: 'For water, the condensate drain is usually clogged, or dusty screens iced the coil and it overflowed as it thawed. Warm air is usually the mode or clogged screens, and past those, a leak or a dead part. Copper lines coated in frost mean switch the system off and call us.',
+        a: 'If it drips, the condensate drain is usually clogged, or dusty screens iced the coil and it overflowed as it thawed. Warm air usually comes down to the mode setting or clogged screens, and past those, a leak or a dead part. If the copper lines are coated in frost, switch the system off and call us.',
       },
     ],
   },

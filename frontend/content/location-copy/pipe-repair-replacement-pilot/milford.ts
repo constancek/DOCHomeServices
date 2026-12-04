@@ -4,7 +4,7 @@ export const milford: LocationServiceCopy = {
   localParagraph:
     'In Milford, plumbing falls into two camps. Census figures date the middle home in this Clermont County city to 1968, and close to one dwelling in five was standing by 1939, so rusting galvanized feeds and iron drains share the town with later copper. Half the households rent, and a third of dwellings are in apartment blocks, where water from one flat finds its way into the next one down. We pin the fault and the owner signs off on a written flat figure before any saw comes out.',
   emergencyParagraph:
-    'Once a feed line ruptures inside a wall, it gushes until somebody spins the main shut, and in a stacked apartment block the tenant downstairs usually spots it first. Sodden plaster and drywall invite mold, rough on asthmatic lungs. Our plumbers reach most ruptured pipes in Milford on the day you call, Saturdays and Sundays too.',
+    'Once a feed line ruptures inside a wall, it gushes until somebody spins the main shut, and in a stacked apartment block the tenant downstairs usually spots it first. The longer it runs, the more plaster and drywall soak up, and sodden walls invite mold that is rough on asthmatic lungs. Our plumbers reach most ruptured pipes in Milford on the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Between Milford’s oldest houses and its apartment complexes, pipe trouble tends to surface like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Milford',
-        body: 'Age writes most repair tickets in Milford. Galvanized steel installed before the 1960s scales up inside until the bore pinches shut, then weeps at its threads. Old iron drain pipe thins along its floor and eventually splits. Copper in the 1960s and 1970s houses mostly holds, though sweated joints and stop valves give up sooner. Apartment blocks put several households on one drain stack, so one tenant’s grease becomes everyone’s clog. Exterior walls freeze, and caustic drain openers chew at old metal. A camera or leak detection names the culprit before we quote, since each one gets a different remedy.',
+        body: 'Age writes most repair tickets in Milford. Galvanized steel installed before the 1960s scales up inside until the bore pinches shut, then weeps at its threads, and old iron drain pipe thins along its floor until it eventually splits. Copper in the 1960s and 1970s houses mostly holds, though sweated joints and stop valves give up sooner. Shared plumbing adds its own trouble: apartment blocks put several households on one drain stack, so one tenant’s grease becomes everyone’s clog. On top of that, exterior walls freeze, and caustic drain openers chew at old metal. With that many possible causes, a camera or leak detection names the culprit before we quote, since each one gets a different remedy.',
       },
       {
         title: 'Pipe Repair or Replacement in Milford',

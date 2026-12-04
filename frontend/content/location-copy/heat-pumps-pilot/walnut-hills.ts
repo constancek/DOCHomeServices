@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'Electric heat is the norm in Walnut Hills, which makes heat pumps a regular part of the work here. Census figures show 63.2% of homes heat with electricity, counting heat pumps alongside electric furnaces and baseboard. About a quarter of homes sit in large apartment buildings, so many calls come through property managers. At the other end, close to half of all homes here predate 1940, and any heat pump in them was a later retrofit. We figure out what failed and quote it before the repair begins.',
   emergencyParagraph:
-    'In an old Walnut Hills rowhouse or a corner apartment, a heat pump that stops on a January night lets the rooms cool fast. NOAA’s normal January low at CVG is about 23F. That’s hardest on babies, older neighbors and anyone sick. We repair heat pumps and electric air handlers, and most calls are handled the same day, weekends included.',
+    'In an old rowhouse in Walnut Hills or a corner apartment, a heat pump that stops on a January night lets the rooms cool fast, and NOAA’s normal January low at CVG is about 23F. That cold is hardest on babies, older neighbors and anyone sick. We repair heat pumps and electric air handlers, and most calls are handled the same day, weekends included.',
   commonIntro:
     'Walnut Hills heat pump calls split between apartment buildings, many of them large, and older houses and doubles. The four problems we run into most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'First, set the thermostat to heat; cool or off does nothing. Dust caked on the filter starves the system of air, so put in a new one. Your panel should show a breaker for the outside unit and one for the air handler, both switched on. If the outside unit is reachable, shovel the snow off it. A defrosting unit gives off steam, wears light frost and stops its fan for a short spell. Warm air back means no visit, though renters should still tell the landlord. Coil ice that lingers, or an auxiliary heat light stuck on, means call or report it. We price before we repair.',
+        body: 'Start by setting the thermostat to heat, since cool or off does nothing. Dust caked on the filter starves the system of air, so put in a new one. Your panel should show a breaker for the outside unit and one for the air handler, and both should be switched on. If the outside unit is reachable, shovel the snow off it, and don’t worry if it gives off steam, wears light frost and stops its fan for a short spell, because that is a defrost. If warm air comes back, no visit is needed, though renters should still tell the landlord. Coil ice that lingers, or an auxiliary heat light stuck on, means call us or report it, and we price before we repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Walnut Hills?',

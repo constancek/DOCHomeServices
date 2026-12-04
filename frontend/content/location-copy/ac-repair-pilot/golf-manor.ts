@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'A Golf Manor AC repair often starts with who approves it. Census figures show 50.4% of the village’s homes are rented, and 45.8% of units sit in two- to four-unit buildings, so the owner usually signs off while the tenant waits in a warm apartment. Most houses here went up in the 1940s and 1950s and heat with gas, so a coil on a basement furnace is the common setup. We find the failure and quote it to whoever approves the work before anything starts.',
+    'An AC repair in Golf Manor often starts with who approves it. Census figures show 50.4% of the village’s homes are rented, and 45.8% of units sit in two- to four-unit buildings, so the owner usually signs off while the tenant waits in a warm apartment. The equipment is more predictable. Most houses here went up in the 1940s and 1950s and heat with gas, so a coil on a basement furnace is the common setup. We find the failure and quote it to whoever approves the work before anything starts.',
   emergencyParagraph:
-    'When the condenser serving a Golf Manor apartment dies, the tenant inside is stuck until the owner approves a fix. That wait is hardest on elderly residents and young children during the 21 or so 90-degree days a typical year brings, by National Weather Service counts. Our technicians fix split systems and heat pumps, generally the same day, including weekends.',
+    'When the condenser serving an apartment in Golf Manor dies, the tenant inside is stuck until the owner approves a fix. That wait is hardest on elderly residents and young children during the 21 or so 90-degree days a typical year brings, by National Weather Service counts. Our technicians fix split systems and heat pumps, generally the same day, including weekends.',
   commonIntro:
     'Golf Manor mixes postwar single houses with small two- to four-unit buildings, many of them rented, and these AC faults come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Golf Manor?',
-        body: 'These buildings mostly date from the 1940s and 1950s, but condensers get swapped, so read the manufacture date on the outdoor unit’s plate. Fix it if the system is mid-life and one component quit. Replace it once a worn system loses its compressor; at that age, sinking money into it rarely pays. Owners of a fourplex can stagger or bundle replacements instead of buying under pressure each July. Golf Manor’s village permit list includes heating and cooling replacements, and we take care of the paperwork. Before a unit dies, its Duke Energy Ohio usage creeps up as a leak or grimy coil stretches every cycle.',
+        body: 'These buildings mostly date from the 1940s and 1950s, but condensers get swapped, so read the manufacture date on the outdoor unit’s plate. Fix it if the system is mid-life and one component quit. Replace it once a worn system loses its compressor, because at that age sinking money into it rarely pays. You can often see the end coming, since before a unit dies its Duke Energy Ohio usage creeps up as a leak or grimy coil stretches every cycle, and owners of a fourplex can use that warning to stagger or bundle replacements instead of buying under pressure each July. Golf Manor’s village permit list includes heating and cooling replacements, and we take care of the paperwork.',
       },
     ],
     whyTitle: 'Why Golf Manor Landlords and Homeowners Call Us',
@@ -50,7 +50,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'Why does my Golf Manor AC blow warm air?',
-        a: 'Check the thermostat mode first. Plenty of Golf Manor homes heat with electricity, and a heat pump left in heating or auxiliary mode pushes warm air because it’s told to. Next try a new filter and reset the breaker. Past those, the outdoor unit needs a technician’s meter.',
+        a: 'Check the thermostat mode first. Plenty of homes in Golf Manor heat with electricity, and a heat pump left in heating or auxiliary mode pushes warm air because it’s told to. If the mode is right, try a new filter and reset the breaker. Past those, the outdoor unit needs a technician’s meter.',
       },
     ],
   },

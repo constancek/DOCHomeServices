@@ -52,7 +52,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'How do yard lights hold up to winter in North Avondale?',
-        a: 'NOAA counts about 100 nights a year at or below freezing at CVG, so how the system is put together decides it. Twist-on connectors in wet soil corrode within a season or two. Burial-rated cable, sealed joints and a transformer mounted above the drifts hold up.',
+        a: 'NOAA counts about 100 nights a year at or below freezing at CVG, so how the system is put together decides how well it lasts. Twist-on connectors in wet soil corrode within a season or two, and the lights on that run start failing. Burial-rated cable, sealed joints and a transformer mounted above the drifts hold up through those freezes.',
       },
     ],
   },

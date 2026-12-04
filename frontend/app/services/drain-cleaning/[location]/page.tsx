@@ -39,7 +39,7 @@ const config: ServiceLocationConfig = {
   relatedCards: [
     { slug: 'drains', title: 'Drain Services' },
     { slug: 'sewer-repair-replacement', title: 'Sewer Repair & Replacement' },
-    { slug: 'leak-detection', title: 'Leak Detection' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
     { slug: 'emergency-plumbing', title: 'Emergency Plumbing' },
   ],
   band1Image: '/services/drain-cleaning.webp',
@@ -87,7 +87,7 @@ const config: ServiceLocationConfig = {
   related: [
     { label: 'Drain Services (overview)', href: '/services/drains' },
     { label: 'Sewer Repair & Replacement', href: '/services/sewer-repair-replacement' },
-    { label: 'Leak Detection', href: '/services/leak-detection' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
     { label: 'Emergency Plumbing', href: '/services/emergency-plumbing' },
   ],
 };

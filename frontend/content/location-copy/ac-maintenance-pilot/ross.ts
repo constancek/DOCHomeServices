@@ -31,11 +31,11 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A spring visit earns its keep on an AC nobody has serviced, a house you’ve just moved into, or a system showing something new, whether that’s water near the indoor unit, a drain backing up, a squeal at startup or one end of the house running warm. It earns nothing on a unit we saw last spring that still runs right. An AC that has stopped cooling, or carries ice, needs AC Repair. If we’ve said yours is near the end, keep the money for AC Installation & Replacement. Window units don’t need us. Between visits, swap dirty filters and keep the garden off the condenser. Yearly is plenty.',
+        body: 'A spring visit earns its keep on an AC nobody has serviced, a house you’ve just moved into, or a system showing something new, whether that’s water near the indoor unit, a drain backing up, a squeal at startup or one end of the house running warm. It earns nothing on a unit we saw last spring that still runs right. Some problems are past what a tune-up can fix: an AC that has stopped cooling, or carries ice, needs AC Repair, and if we’ve said yours is near the end, keep the money for AC Installation & Replacement. Window units don’t need us. Between visits, swap dirty filters and keep the garden off the condenser, and a yearly check is plenty.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Ross',
-        body: 'Electric heat is about as common as gas in Ross, so heat pumps are a regular sight. Since a heat pump works winter and summer, it needs two visits, a spring one for cooling and an autumn one for the reversing valve and defrost controls. Central air hooked to a gas or oil furnace cools in summer only, and the spring visit covers it. Ductless heads get clean filters.',
+        body: 'Electric heat is about as common as gas in Ross, so heat pumps are a regular sight. Since a heat pump works winter and summer, it needs two visits, a spring one for cooling and an autumn one for the reversing valve and defrost controls. Central air hooked to a gas or oil furnace cools in summer only, and the spring visit covers it. If you have ductless heads, they get clean filters at the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Book AC Maintenance With Us',
@@ -44,7 +44,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price an AC tune-up in Ross?',
-        a: 'With one flat rate, stated before work begins. What kind of system you have and how easily we can get to the condenser and the indoor unit set it. Any repair we find is priced on its own, and you decide whether it goes ahead.',
+        a: 'We charge one flat rate for an AC tune-up in Ross, and you hear it before work begins. The figure depends on what kind of system you have and how easily we can get to the condenser and the indoor unit. If the tune-up turns up a repair, that repair is priced on its own, and you decide whether it goes ahead.',
       },
       {
         q: 'How often does a central air conditioner need servicing?',

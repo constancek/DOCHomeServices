@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Half the houses in Ross were built in the 1960s and 1970s, Census figures show, and the median dates from 1972. Kitchens then got few circuits, and a share of those houses may carry aluminum branch wiring. One home in seven still burns fuel oil, and trading it for a heat pump means adding circuits the house never had. Newer places tend to call about an addition. We test first, tell you if it’s sound, and write down the scope and flat price before a wall is opened.',
+    'Half the houses in Ross were built in the 1960s and 1970s, Census figures show, and the median dates from 1972. Kitchens then got few circuits, and a share of those houses may carry aluminum branch wiring. Heating changes bring their own wiring needs: one home in seven still burns fuel oil, and trading it for a heat pump means adding circuits the house never had. Owners of newer places tend to call about an addition instead. Whatever the reason, we test first, tell you if it’s sound, and write down the scope and flat price before a wall is opened.',
   commonIntro:
     'Ross has plenty of houses from the 1960s and 1970s, and owners usually call about one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Ross',
-        body: 'Here the strongest case for rewiring is heating. A house leaving fuel oil for a heat pump needs dedicated circuits, and new wiring supplies them without starving the rest of the house. Rewiring also strips out worn insulation and loose connections, the kind of faults behind many electrical fires, and faulty wiring is a leading cause of house fires. Aluminum branch wire, if testing finds any, goes in favor of copper. The house finishes at current code, with room for bigger appliances and smart devices, a steadier supply and better appeal when it’s listed for sale.',
+        body: 'Here the strongest case for rewiring is heating. A house leaving fuel oil for a heat pump needs dedicated circuits, and new wiring supplies them without starving the rest of the house. The same work strips out worn insulation and loose connections, the kind of faults behind many electrical fires, and faulty wiring is a leading cause of house fires. If testing finds aluminum branch wire, it goes in favor of copper. The house finishes at current code, with room for bigger appliances and smart devices, a steadier supply and better appeal when it’s listed for sale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Ross',
-        body: 'Test readings set the scope. Most houses in Ross need only partial work, such as a dedicated heat pump circuit, a few bad runs, or grounding for any remaining two-prong outlets. Where aluminum or original wire shows up house-wide, a whole-home quote sits beside the partial one, with breakers replaced, loads balanced, and the panel upgraded if it has no room for the new circuits. Either is your choice. Before booking, press reset on GFCIs in the kitchen, bath, garage and outside, as one trip can drop several outlets. A fuse box over healthy wiring might need just a new panel.',
+        body: 'Test readings set the scope. Most houses in Ross need only partial work, such as a dedicated heat pump circuit, a few bad runs, or grounding for any remaining two-prong outlets. Where aluminum or original wire shows up house-wide, a whole-home quote sits beside the partial one, with breakers replaced, loads balanced, and the panel upgraded if it has no room for the new circuits, and the choice between them is yours. Not every symptom points to rewiring, though. Before booking, press reset on GFCIs in the kitchen, bath, garage and outside, as one trip can drop several outlets, and a fuse box over healthy wiring might need just a new panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Ross',

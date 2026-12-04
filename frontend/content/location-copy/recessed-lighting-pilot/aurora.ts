@@ -35,7 +35,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Aurora',
-        body: 'Once a kitchen is remodeled, LED cans lay even light along the counters, with accent lights over cabinets if you like. A dining room swaps its heavy fixture for a smooth ceiling. Basements brighten with nothing hanging low, and a shower gets a damp-location trim. Because LEDs go years between changes, they suit the tall ceilings in older houses near the river, where a ladder is a chore.',
+        body: 'Once a kitchen is remodeled, LED cans lay even light along the counters, with accent lights over cabinets if you like. In a dining room they let you swap a heavy fixture for a smooth ceiling, basements brighten with nothing hanging low, and a shower gets a damp-location trim. Because LEDs go years between changes, they also suit the tall ceilings in older houses near the river, where a ladder is a chore.',
       },
     ],
     whyTitle: 'Why Homeowners in Aurora Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const aurora: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of recessed lighting set for a house in Aurora?',
-        a: 'We lay out the lights, then quote a flat figure. Can count, how we reach the ceiling and how much new wiring runs decide it. A renovation with the joists bare costs less than cutting into finished plaster in a house near downtown. Homeowners who qualify can finance, and nothing begins before you say yes.',
+        a: 'We lay out the lights first, then quote a flat figure. Can count, how we reach the ceiling and how much new wiring runs decide it, so a renovation with the joists bare costs less than cutting into finished plaster in a house near downtown. Homeowners who qualify can finance, and nothing begins before you say yes.',
       },
       {
         q: 'Is it safe to put recessed lights over a tub in Aurora?',

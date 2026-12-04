@@ -4,13 +4,13 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'Roselawn has a lot of three- and four-family buildings, and that shapes the plumbing calls we get there. Close to two in three households rent, and Census figures place about three in ten homes in buildings of that size, so a cracked wax ring on the second floor is usually the downstairs tenant’s discovery. Most of the stock dates from around 1961, with a fifth older than 1940. Landlords and owners hire us, renters report to them, and the price is agreed before any tools come out.',
   emergencyParagraph:
-    'When a toilet overflows or a feed line breaks on an upper floor, the unit beneath takes the water, and the stain spreads while it runs. Shut the closest valve. Elderly neighbors slip on wet tile. Past roughly October 25, lines in outer walls can freeze. A plumber usually reaches you that day, Saturdays and Sundays included.',
+    'When a toilet overflows or a feed line breaks on an upper floor, the unit beneath takes the water, and the stain spreads while it runs. Shut the closest valve right away, and watch elderly neighbors on the wet tile, where they slip easily. Past roughly October 25, lines in outer walls can freeze as well. A plumber usually reaches you that day, Saturdays and Sundays included.',
   commonIntro:
     'In the small apartment buildings of Roselawn, these are what tenants and owners notice first.',
   localFaqs: [
     {
       q: 'In Roselawn, what makes faucets grow a white crust and start dripping?',
-      a: 'Scale from the city supply. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and over the years it coats cartridges and fill valves until their seals stop closing. We swap the crusted parts. If you rent, let your landlord know, since the owner books us.',
+      a: 'Scale from the city supply causes both. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and over the years those minerals coat cartridges and fill valves until their seals can no longer close, which is when the dripping starts. We swap the crusted parts for clean ones. If you rent, let your landlord know about the drip, since the owner is the one who books us.',
     },
     {
       q: 'Does a landlord in Roselawn have to fix a toilet that leaks at the base?',

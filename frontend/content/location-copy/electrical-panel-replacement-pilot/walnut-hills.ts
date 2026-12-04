@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'In Walnut Hills, close to half the housing dates from 1939 or before, and nearly four households in five rent, by Census figures. Owners of the old houses still find a fuse box behind the basement stairs. Managers of the apartment blocks find unit panels never sized for electric heat, a range and laundry. We look at the panel, every breaker, the wires landing on them and the meter base. If one breaker or a loose lug is the whole story, that’s the job, priced before anything is unhooked.',
   emergencyParagraph:
-    'Heat or scorching on the panel, a smell of burning near it, or a breaker that flips back the instant it’s pushed on justifies calling us today, weekend or not. Nobody touches a panel the unit above has leaked into. Shut a breaker off only when all is dry and cool. Once smoke appears, empty the building and dial 911.',
+    'Heat or scorching on the panel, a smell of burning near it, or a breaker that flips back the instant it’s pushed on justifies calling us today, weekend or not. If the unit above has leaked into the panel, nobody touches it, and shut a breaker off only when everything around it is dry and cool. Once smoke appears, empty the building and dial 911.',
   commonIntro:
     'Most homes in Walnut Hills heat with electricity, and many sit in older apartment buildings, so panels here carry heavy winter loads. Owners and tenants tend to notice these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Walnut Hills',
-        body: 'In Walnut Hills, a new panel lets an older building feed electric heat, a range, a washer and air conditioning in each apartment without breakers giving up in the first cold week. The pre-1940 houses swap fuses for breakers, so nobody keeps a box of spares by the stairs. Labels go on every circuit, and a tenant can find the right one without a maintenance visit. Repeat complaints from the same unit drop off. Anyone buying the building later will have an inspector pull that cover, and a modern panel gives them nothing to flag.',
+        body: 'In Walnut Hills, a new panel lets an older building feed electric heat, a range, a washer and air conditioning in each apartment without breakers giving up in the first cold week. The pre-1940 houses swap fuses for breakers, so nobody keeps a box of spares by the stairs. Labels go on every circuit, so a tenant can find the right one without a maintenance visit, and the repeat complaints from the same unit drop off. Anyone buying the building later will have an inspector pull that cover, and a modern panel gives them nothing to flag.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Walnut Hills',
-        body: 'Age of the building tells us little. A breaker that’s quit, a lug that’s worked itself loose and cooked the insulation, or one circuit with a nicked wire are fixes, and the panel stays on the wall. We call for a new one if we find fuses, a box with every slot spoken for, a bus bar that’s scorched, or a make nobody stocks parts for. Both prices go to the owner. A tenant can try two things first: flip the tripped breaker off then on, and look for a GFCI outlet that’s popped in the kitchen, bath or basement, since one of those can kill outlets elsewhere.',
+        body: 'The age of the building tells us little about whether a panel needs replacing. A breaker that’s quit, a lug that’s worked itself loose and cooked the insulation, or one circuit with a nicked wire are fixes, and the panel stays on the wall. We call for a new one if we find fuses, a box with every slot spoken for, a bus bar that’s scorched, or a make nobody stocks parts for. Either way, both prices go to the owner, who makes the call. Before reaching the owner, a tenant can try two things: flip the tripped breaker off then on, and look for a GFCI outlet that’s popped in the kitchen, bath or basement, since one of those can kill outlets elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Walnut Hills',

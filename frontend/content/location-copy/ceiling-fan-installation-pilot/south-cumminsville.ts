@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in South Cumminsville',
-        body: 'In South Cumminsville, some fan complaints never need us. Switch the breaker off, then work a screwdriver around the blade irons and the ceiling bracket. If the sway hangs on, clip the balancing weights from the fan’s box onto one blade at a time until it calms. A remote that ignores you needs batteries. A dead fan may just be off at the chain or wall. The reverse slider sits on the motor body. Hand it to a licensed electrician for any box not rated for a fan, new wiring or a new switch, a high ceiling, or a fan that hums, smells hot or makes the lamps flicker.',
+        body: 'In South Cumminsville, some fan complaints never need us. For a wobble, switch the breaker off, then work a screwdriver around the blade irons and the ceiling bracket to snug them up. If the sway hangs on, clip the balancing weights from the fan’s box onto one blade at a time until it calms. Other faults are just as simple to rule out: a remote that ignores you needs batteries, a dead fan may just be off at the chain or wall, and the reverse slider sits on the motor body. Hand it to a licensed electrician for any box not rated for a fan, new wiring or a new switch, a high ceiling, or a fan that hums, smells hot or makes the lamps flicker.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in South Cumminsville',
@@ -40,7 +40,7 @@ export const southCumminsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician checks the box and wire before anything goes up. If a wobble only wants weights, you’ll hear that. Otherwise we fasten it to framing, wire it to code and balance it at the price you okayed.',
+      'A licensed electrician checks the box and wire before anything goes up, and if a wobble only wants weights, you’ll hear that. Otherwise we fasten it to framing, wire it to code and balance it at the price you okayed.',
     sharedFaqs: [
       {
         q: 'How much is a ceiling fan installation in South Cumminsville?',

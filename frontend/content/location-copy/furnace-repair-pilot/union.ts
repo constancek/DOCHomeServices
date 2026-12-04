@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Most Union furnaces are the ones the builder installed. Census figures date 80.1% of homes here to 2000 or later, so plenty of original equipment has reached the stage where igniters, inducer motors and flame sensors wear out. A little over half of Union heats with gas and most of the remainder with electricity, so our days are split between gas furnaces and electric air handlers. We test the system, name the failed part and quote it before picking up a tool.',
+    'Most furnaces in Union are the ones the builder installed. Census figures date 80.1% of homes here to 2000 or later, so plenty of original equipment has reached the stage where igniters, inducer motors and flame sensors wear out. A little over half of Union heats with gas and most of the remainder with electricity, so our days are split between gas furnaces and electric air handlers. We test the system, name the failed part and quote it before picking up a tool.',
   emergencyParagraph:
-    'A Union house that loses heat becomes urgent fast if someone inside is a baby, an aging parent or unwell. NOAA’s normal January low at CVG sits around 23F, and a few cold days can threaten the water lines. Gas and electric furnaces get a technician the same day on most calls, Saturdays and Sundays as well.',
+    'A Union house that loses heat becomes urgent fast if someone inside is a baby, an aging parent or unwell, and the cold works on the plumbing too: NOAA’s normal January low at CVG sits around 23F, and a few cold days can threaten the water lines. Gas and electric furnaces get a technician the same day on most calls, Saturdays and Sundays as well.',
   commonIntro:
     'Union furnaces are mostly builder-installed systems in subdivisions that went up after 2000, gas and all-electric alike. These are the calls we get most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const union: LocationServiceCopy = {
     },
     {
       q: 'My Union house is all electric. What usually fails when the heat stops?',
-      a: 'Census figures show 41.8% of Union homes heat with electricity. In an electric furnace the common faults are a burned-out heating element or the relay that switches it on, and a blower motor that won’t start comes next. On a heat pump, the backup heat strips tend to fail on the coldest nights.',
+      a: 'Usually a burned-out heating element or the relay that switches it on, with a blower motor that won’t start coming next. Those are the electric furnace faults we see most, and electric heat is common here, since Census figures show 41.8% of Union homes heat with electricity. On a heat pump, the backup heat strips tend to fail on the coldest nights.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Begin with the thermostat, set to heat with new batteries. Then check four things at the furnace: its service switch is on, the breaker is up, the filter is clean and the access door is latched tight, since a loose door keeps most models off. Heat restored? No visit needed. Book us when the burners light and fade, the blower moves cold air, or the breaker won’t stay set. With a gas smell, leave every switch alone, get out and call the gas company from the street. Our technician tests, explains what broke, waits for your okay on price and runs a complete heat cycle afterward.',
+        body: 'Begin with the thermostat, set to heat with new batteries. Then check four things at the furnace: its service switch is on, the breaker is up, the filter is clean and the access door is latched tight, since a loose door keeps most models off. If the heat comes back after that, no visit is needed. Book us when the burners light and fade, the blower moves cold air, or the breaker won’t stay set. If you smell gas, leave every switch alone, get out and call the gas company from the street. Our technician tests, explains what broke, waits for your okay on price and runs a complete heat cycle afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Union?',
@@ -46,7 +46,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Union furnace?',
-        a: 'Read the label on the furnace, not the date on the deed. Most Union furnaces are original to houses from the 2000s, so one failed part is usually worth fixing. A cracked heat exchanger is a safety problem rather than a budget one, and that furnace should go. You get both prices on one page.',
+        a: 'Read the label on the furnace, not the date on the deed. Most furnaces in Union are original to houses from the 2000s, so one failed part is usually worth fixing. A cracked heat exchanger is a safety problem rather than a budget one, and that furnace should go. You get both prices on one page.',
       },
       {
         q: 'Why is my Union furnace blowing cold air?',

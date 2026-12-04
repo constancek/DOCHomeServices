@@ -31,11 +31,11 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Erlanger',
-        body: 'Whatever the meter says sets the size of the job. Two or three failing runs, a kitchen that needs its lines split, a room addition, or grounded receptacles in place of the old two-slot ones adds up to contained work. Original cable in every room, or aluminum on most circuits, brings a second quote for the whole house, with new breakers, the load evened out and a panel upgrade only when the current box is full. The choice is yours. Try the reset on a tripped GFCI and see if the breaker holds before calling. A fuse box over healthy wire may just need a new panel.',
+        body: 'Whatever the meter says sets the size of the job. Two or three failing runs, a kitchen that needs its lines split, a room addition, or grounded receptacles in place of the old two-slot ones adds up to contained work. Original cable in every room, or aluminum on most circuits, brings a second quote for the whole house, with new breakers, the load evened out and a panel upgrade only when the current box is full, and the choice between the two is yours. Before calling, try the reset on a tripped GFCI and see if the breaker holds. If you have a fuse box over healthy wire, it may just need a new panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Erlanger',
-        body: 'Hardly any family moves out for this. We break the house into a few rooms at a stretch and tell you the day before each area loses power. Every wall and ceiling opening is listed on the signed scope. We pull the permit and book the final inspection, and on jobs that need a new service, Duke Energy Kentucky takes care of the meter and the line in from the street.',
+        body: 'Hardly any family moves out for this, because we break the house into a few rooms at a stretch and tell you the day before each area loses power. Every wall and ceiling opening is listed on the signed scope, so you know where the cuts will be. We pull the permit and book the final inspection, and on jobs that need a new service, Duke Energy Kentucky takes care of the meter and the line in from the street.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Home Rewiring',

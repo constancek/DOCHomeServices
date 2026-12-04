@@ -27,7 +27,7 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in East Price Hill',
-        body: 'Porch roofs cover most of the sitting space in East Price Hill. A fixture tucked beneath that roof only has to carry a damp-location label, while one mounted past the drip edge must be wet-location listed. Flush ceiling globes and wall lanterns sit comfortably on the old porches. Out back, café strings look tidy once a tensioned messenger cable takes their weight, with strain relief clamped at both ends. Riser lights steady the climb from sidewalk to door, and an accent beam can pick out a stone retaining wall. When a porch outlet dies, first try its GFCI reset button, then glance at the breaker.',
+        body: 'Porch roofs cover most of the sitting space in East Price Hill, and that roof decides which fixtures you can use. A fixture tucked beneath it only has to carry a damp-location label, while one mounted past the drip edge must be wet-location listed. Flush ceiling globes and wall lanterns sit comfortably on the old porches. Out back, café strings look tidy once a tensioned messenger cable takes their weight, with strain relief clamped at both ends. Riser lights steady the climb from sidewalk to door, and an accent beam can pick out a stone retaining wall. If a porch outlet dies along the way, first try its GFCI reset button, then glance at the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in East Price Hill',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In Batavia, a gloomy upstairs hall lit by one old fixture at the far end is a typical reason to phone us, and the fix depends on the box, the ground and whether added lights need new spots. Census figures give a 1955 median, with about one in three houses older than 1940, and those older ones lean toward plaster, shallow boxes and no ground. Postwar houses tend to have a lone light per room. Your price comes before the old fixture is detached.',
+    'In Batavia, a gloomy upstairs hall lit by one old fixture at the far end is a typical reason to phone us, and the fix depends on the box, the ground and whether added lights need new spots. Census figures give a 1955 median, with about one in three houses older than 1940, and those older ones lean toward plaster, shallow boxes and no ground. Postwar houses tend to have a lone light per room, so brightening a space there often means new locations. Whatever we find, your price comes before the old fixture is detached.',
   commonIntro:
     'In the old village streets of Batavia, these four fixture jobs top our list.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const batavia: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Batavia. Who arranges a new light?',
-      a: 'Arranging it falls to your landlord, who must agree to any fixture change. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they supply safe and serviceable. We’re electricians, not lease referees, so tell the owner when a fixture fails. Changing a bulb remains yours.',
+      a: 'Arranging it falls to your landlord, who must agree to any fixture change, because ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they supply safe and serviceable. Changing a bulb remains yours. We’re electricians, not lease referees, so when a fixture fails, tell the owner and they can book us.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Batavia',
-        body: 'A fixture holds only as well as the box behind it. Chandeliers and other weighty pieces need a box rated to that load, while a fan-equipped light needs a box rated for fans. Original boxes in the village’s older houses often can’t do either, and the ceiling may have no ground, which must be corrected before some fixtures are hung. Lighting a new spot requires new cable, possibly a new switch, and in most nearby places a permit. In the village that goes through Clermont County Building Inspection, and we submit it.',
+        body: 'A fixture holds only as well as the box behind it. Chandeliers and other weighty pieces need a box rated to that load, while a fan-equipped light needs a box rated for fans. Original boxes in the village’s older houses often can’t do either, and the ceiling may have no ground, which must be corrected before some fixtures are hung. Putting a light where none hung before is a bigger job, because it requires new cable, possibly a new switch, and in most nearby places a permit. In the village that permit goes through Clermont County Building Inspection, and we submit it.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Batavia',
-        body: 'LED fixtures put out even light on less electricity, stay cool and need fresh bulbs only rarely, which keeps a stairwell or upstairs hall lit with little upkeep. Kitchens in the village do well with a ceiling light plus a pendant or task light at the counter. A dining table wants light from above, a living room wants layers, and a long hall wants fixtures spaced so no dark patch remains.',
+        body: 'LED fixtures put out even light on less electricity, stay cool and need fresh bulbs only rarely, which keeps a stairwell or upstairs hall lit with little upkeep. Where they go depends on the room. Kitchens in the village do well with a ceiling light plus a pendant or task light at the counter, where the cooking actually happens. A dining table wants light from above, a living room wants layers, and a long hall wants fixtures spaced so no dark patch remains between them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Light Fixtures',

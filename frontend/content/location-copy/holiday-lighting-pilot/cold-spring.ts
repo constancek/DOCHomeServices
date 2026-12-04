@@ -31,11 +31,11 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Cold Spring',
-        body: 'Tall gables in freezing weather are the part nobody in the family should take on, so our crew does. It runs visit and quote, design approval, then the hang, with every clip set to hold through winter storms, and most homes along the Pike need a single day. Townhouse rows can be scheduled together if neighbors want matching dates. The National Weather Service puts the normal first freeze around October 25, and our calendar fills from November, so an early booking gets the display up before frost and ice glaze the shingles.',
+        body: 'Tall gables in freezing weather are the part nobody in the family should take on, so our crew does it. The work runs visit and quote, design approval, then the hang, with every clip set to hold through winter storms, and most homes along the Pike need a single day. Townhouse rows can be scheduled together if neighbors want matching dates. Timing matters as much as the hang itself: the National Weather Service puts the normal first freeze around October 25, and our calendar fills from November, so an early booking gets the display up before frost and ice glaze the shingles.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Cold Spring',
-        body: 'A house with a run of lit gables can ask more of one outdoor circuit than it should give, so the load is divided and each outdoor run gets GFCI and weather-rated connectors. If an outlet trips, press its reset and look at the breaker. Feel a warm plug and pull it straight away. Upkeep through the season is ours, and the takedown is set the day you book.',
+        body: 'A house with a run of lit gables can ask more of one outdoor circuit than it should give, so we divide the load, and each outdoor run gets GFCI and weather-rated connectors. If an outlet trips during the season, press its reset and look at the breaker, and if a plug feels warm, pull it straight away. Beyond those quick checks, upkeep through the season is ours, and the takedown is set the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const coldSpring: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of holiday lights in Cold Spring?',
-        a: 'House size, design coverage and materials. A front with several gables and lit young trees costs more than a single roofline. We walk the property, then give you a flat figure to approve before anything is clipped to the gutters.',
+        a: 'House size, design coverage and materials set the price. A front with several gables and lit young trees takes more lights and more ladder time than a single roofline, so it costs more. We walk the property first, then give you a flat figure to approve before anything is clipped to the gutters.',
       },
       {
         q: 'When should I call to book holiday lights in Cold Spring?',

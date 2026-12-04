@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Wilder is mostly apartment buildings, so a sewer backup here usually reaches more than one door. Census data shows about six in ten homes in buildings of five or more units, and the median one dates to 1992. In buildings that age, grease from many kitchens and sagging runs cause more trouble than root-filled clay joints. This page serves owners and landlords; renters should alert the manager. The camera also shows whether the public main failed instead. A written flat price is approved before the pipe is touched.',
+    'Wilder is mostly apartment buildings, so a sewer backup here usually reaches more than one door. Census data shows about six in ten homes in buildings of five or more units, and the median one dates to 1992. In buildings that age, grease from many kitchens and sagging runs cause more trouble than root-filled clay joints. This page serves owners and landlords, and renters should alert the manager. Once we are on site, the camera also shows whether the public main failed instead of the building’s line, and a written flat price is approved before the pipe is touched.',
   emergencyParagraph:
-    'Sewage rising from a drain carries disease, so keep children and pets away. In a building in Wilder, ask everyone on the stack to stop running water, because it all exits at the lowest fixture. Close the main valve if it’s climbing and safely reachable. Most backup calls get a plumber the same day, weekend calls included.',
+    'Sewage rising from a drain carries disease, so keep children and pets away from it. In a building in Wilder, ask everyone on the stack to stop running water, because all of it exits at the lowest fixture and adds to the backup. If the level keeps climbing and the main valve is safely reachable, close it. After that, call us, since most backup calls get a plumber the same day, weekend calls included.',
   commonIntro:
     'Apartment buildings and newer houses in Wilder usually signal a failing sewer line in these ways.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Wilder',
-        body: 'Our plumber sets up at the cleanout with a camera, and the owner or building manager can follow along on the screen. A jetter usually handles grease and packed waste; a cutting cable handles roots and hard obstructions. With the line flowing, a second pass confirms the pipe past the blockage is intact. A failed section means a written flat price before excavation. Pipe in sound shape can often be lined, whereas a collapsed or separated length is swapped. You get photographs, the recorded footage and a plain answer about which side of the property line holds the fault.',
+        body: 'Our plumber sets up at the cleanout with a camera, and the owner or building manager can follow along on the screen. What shows up decides the tool: a jetter usually handles grease and packed waste, and a cutting cable handles roots and hard obstructions. With the line flowing, a second pass confirms the pipe past the blockage is intact. If a section has failed, you get a written flat price before excavation; pipe in sound shape can often be lined, whereas a collapsed or separated length is swapped. You get photographs, the recorded footage and a plain answer about which side of the property line holds the fault.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Wilder',
-        body: 'Snaking drills a narrow path through fat or roots, and the drains in the building work again for a while. Nothing removed the grease film, the root or the sag, so the same backup returns on the same clock. Owners in Wilder who keep paying to snake one line are paying for the diagnosis that never happened. A camera inspection names what is actually there.',
+        body: 'Snaking drills a narrow path through fat or roots, and the drains in the building work again for a while. Nothing removed the grease film, the root or the sag, though, so the same backup returns on the same clock. Owners in Wilder who keep paying to snake one line are paying for the diagnosis that never happened, and a camera inspection supplies it by naming what is actually there.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Wilder Choose Us for Sewer Backup Repair',

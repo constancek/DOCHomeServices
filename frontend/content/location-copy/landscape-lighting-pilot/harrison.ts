@@ -27,7 +27,7 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Harrison',
-        body: 'On the newer lots, the usual mix is low walk fixtures from the drive to the door, a couple of well lights in the mulch to wash the siding, and a small uplight at each young tree. LED keeps current so low that the last fixture on a line burns as bright as the nearest, and buried bulbs stop being a spring chore. A dusk sensor turns it on, a clock or app turns it off, and motion at the side gate or dimmable zones can be added. If it quits, reset the GFCI, check the breaker and walk the bed edges for a cable an edger caught.',
+        body: 'On the newer lots, the usual mix is low walk fixtures from the drive to the door, a couple of well lights in the mulch to wash the siding, and a small uplight at each young tree. LED keeps current so low that the last fixture on a line burns as bright as the nearest, and buried bulbs stop being a spring chore. Running it takes no effort, since a dusk sensor turns it on, a clock or app turns it off, and motion at the side gate or dimmable zones can be added. If it ever quits, reset the GFCI, check the breaker and walk the bed edges for a cable an edger caught.',
       },
       {
         title: 'Landscape Lighting Design in Harrison',
@@ -35,7 +35,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Harrison',
-        body: 'Cost tracks fixtures and cable footage, and you get it as one fixed figure. A 12-volt transformer runs most systems here, mounted where shoveled snow won’t bank against it, plugged into a weatherproof ground-fault outlet and sized with headroom. We bury cable rated for it and seal every joint with gel. After the Whitewater River flood in August 2026, any fixture or joint that sat in floodwater gets tested before power goes back on.',
+        body: 'Cost tracks fixtures and cable footage, and you get it as one fixed figure. Most systems here run on a 12-volt transformer, which we mount where shoveled snow won’t bank against it, plug into a weatherproof ground-fault outlet and size with headroom. Along the runs, we bury cable rated for it and seal every joint with gel. After the Whitewater River flood in August 2026, any fixture or joint that sat in floodwater also gets tested before power goes back on.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'What helps a landscape lighting system last through winter in Harrison?',
-        a: 'Gel-sealed joints do the heavy lifting, since a twist-on connector in wet ground corrodes and the lights go out one by one from the far end. We add cable rated for burial and a transformer with headroom mounted above the drift. NOAA logs about 100 nights a year at or below freezing at the airport.',
+        a: 'Gel-sealed joints do the heavy lifting, since a twist-on connector in wet ground corrodes and the lights go out one by one from the far end. Winters here are hard on buried gear, with NOAA logging about 100 nights a year at or below freezing at the airport, so we also use cable rated for burial and a transformer with headroom mounted above the drift.',
       },
     ],
   },

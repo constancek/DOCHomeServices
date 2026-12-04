@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'In Bethel, the first question on most AC calls is who owns the system, because Census figures show 51.7% of homes are rented. Many of those are in small apartment buildings, where each unit usually has its own condenser and a closet air handler. The houses lean older, with a median home built in 1958, so central air was often added later. If you rent, tell your landlord first. We find the fault and price it before work starts, for owners and landlords alike.',
   emergencyParagraph:
-    'Bethel’s upstairs apartments are where a dead AC hurts most, especially for a tenant waiting on a landlord. Cincinnati sees about 21 days a year at 90 degrees or more, by National Weather Service counts. Owners can book central air or heat pump repair for the same day on most calls, Saturday and Sunday too.',
+    'Upstairs apartments in Bethel are where a dead AC hurts most, especially for a tenant waiting on a landlord, and hot spells are common enough to matter: Cincinnati sees about 21 days a year at 90 degrees or more, by National Weather Service counts. Owners can book central air or heat pump repair for the same day on most calls, Saturday and Sunday too.',
   commonIntro:
     'More than half of Bethel rents, in older houses and small apartment buildings. These are the AC problems we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Do the free checks before anyone comes out: replace the filter, check the thermostat batteries and reset the breaker. If cold air returns, you don’t need us. Tenants in Bethel should report the problem to the landlord, who usually books the repair. Call us when the breaker trips again or water drips from the closet where the air handler sits. We check the indoor and outdoor units and explain the fault. Nothing starts until the flat-rate price is approved, and after the repair we confirm the air at the vents is cold.',
+        body: 'Do the free checks before anyone comes out: replace the filter, check the thermostat batteries and reset the breaker. If cold air returns, you don’t need us. Tenants in Bethel whose checks don’t help should report the problem to the landlord, who usually books the repair. Call us when the breaker trips again or water drips from the closet where the air handler sits. We check the indoor and outdoor units and explain the fault, and nothing starts until the flat-rate price is approved. After the repair, we confirm the air at the vents is cold.',
       },
       {
         title: 'Repair or Replace Your AC in Bethel?',
-        body: 'Decide on the age of the unit, not the building. A Bethel house from the 1950s can have a condenser put in last decade, and a new capacitor or fan motor keeps it going. An old system with a dead compressor is usually better replaced. Clermont County Building Inspection issues the replacement permit, and we file it. Before that point, the Duke Energy Ohio bill gives early notice: a jump during mild weather usually means a dirty coil or a slow leak is keeping the compressor on longer than it should.',
+        body: 'Decide on the age of the unit, not the building. A house in Bethel from the 1950s can have a condenser put in last decade, and a new capacitor or fan motor keeps it going, while an old system with a dead compressor is usually better replaced. If replacement wins, Clermont County Building Inspection issues the permit, and we file it. Long before either point, the Duke Energy Ohio bill gives early notice: a jump during mild weather usually means a dirty coil or a slow leak is keeping the compressor on longer than it should.',
       },
     ],
     whyTitle: 'Why Bethel Landlords and Homeowners Call Us',

@@ -52,7 +52,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Which parts of AC upkeep can I do myself?',
-        a: 'Change a filter that has gone grey, rake leaves and clippings off the condenser pad, make sure nothing is parked over a return grille, and replace the thermostat batteries. Leave the condenser’s side panels shut and the copper lines alone; those belong to us.',
+        a: 'Change a filter that has gone gray, rake leaves and clippings off the condenser pad, make sure nothing is parked over a return grille, and replace the thermostat batteries. Leave the condenser’s side panels shut and the copper lines alone; those belong to us.',
       },
     ],
   },

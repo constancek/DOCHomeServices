@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Close to half of Cheviot’s houses date from before 1940, by Census figures, and the median is 1946. In those rooms the light hangs from a shallow box nailed into lath, sized for a glass globe and nothing heavier. Hang a spinning fan there and it loosens over a summer or two. Many upstairs bedrooms never had a fan. Our electrician opens that box before quoting, says plainly when a wobble only needs the blades evened out, and fixes the price while the old light is still hanging.',
+    'Close to half of Cheviot’s houses date from before 1940, by Census figures, and the median is 1946. In those rooms the light hangs from a shallow box nailed into lath, sized for a glass globe and nothing heavier, and a spinning fan hung there loosens over a summer or two. Many upstairs bedrooms never had a fan at all, so their boxes have never carried one. Our electrician opens that box before quoting, says plainly when a wobble only needs the blades evened out, and fixes the price while the old light is still hanging.',
   commonIntro:
     'In Cheviot, most of what we see traces back to early-1900s rooms and the fixtures hung in them decades ago.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const cheviot: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family in Cheviot. Can I hang my own fan?',
-      a: 'Not without the owner’s say-so, because the fan ties into their wiring and their ceiling, and they schedule the electrician. In Ohio, ORC 5321.04 (A)(4) holds landlords responsible for keeping fixtures they supplied, a fan among them, safe and working. We hang fans, not leases. A dead remote battery is yours to swap.',
+      a: 'Not without the owner’s say-so, because the fan ties into their wiring and their ceiling, and they schedule the electrician. In Ohio, ORC 5321.04 (A)(4) holds landlords responsible for keeping fixtures they supplied, a fan among them, safe and working. We hang fans, not leases. The small upkeep is still yours, though, such as swapping a dead remote battery.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Cheviot',
-        body: 'The early-1900s bedrooms in Cheviot tend to be small, and short blades suit them better than a big fan that crowds the bed. The 1950s and 60s houses here often have broader living rooms, which take longer blades. A low bungalow ceiling wants the fan hugging the plaster on a flush mount, while a stairwell or tall room takes a down rod. Front porches need a fan built for damp air. Where the room has one overhead light and nothing else, buy a fan with a light kit, and pick one that moves more air for a west-facing room that bakes in July.',
+        body: 'The early-1900s bedrooms in Cheviot tend to be small, and short blades suit them better than a big fan that crowds the bed, while the 1950s and 60s houses here often have broader living rooms, which take longer blades. Ceiling height decides the mount. A low bungalow ceiling wants the fan hugging the plaster on a flush mount, while a stairwell or tall room takes a down rod. Front porches need a fan built for damp air. Where the room has one overhead light and nothing else, buy a fan with a light kit, and pick one that moves more air for a west-facing room that bakes in July.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Cheviot',
-        body: 'Plenty of fan trouble in Cheviot can be sorted from a stepladder. Snug up each blade screw and the canopy bracket, then stick the clip-on weights from the fan’s carton to whichever blade sags until the shake fades. Swap the remote’s battery, cycle the pull chain and check the wall switch. Flip the motor’s slide as the seasons turn. Leave it to a licensed electrician if the old box was built only for a light, if the room needs a new circuit or switch, or if the fan hums, runs hot or makes the lights flicker. Ask about recessed lighting while we’re up there.',
+        body: 'Plenty of fan trouble in Cheviot can be sorted from a stepladder. Snug up each blade screw and the canopy bracket, then stick the clip-on weights from the fan’s carton to whichever blade sags until the shake fades. If the fan won’t respond, swap the remote’s battery, cycle the pull chain and check the wall switch, and as the seasons turn, flip the motor’s slide so it spins the right way. Leave it to a licensed electrician if the old box was built only for a light, if the room needs a new circuit or switch, or if the fan hums, runs hot or makes the lights flicker. Since we’ll already be up at the ceiling for that work, ask about recessed lighting while we’re there.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Cheviot',
@@ -40,7 +40,7 @@ export const cheviot: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians open the old box before hanging anything, since a fan outweighs a light and never sits still. They say when a rebalance will do, then mount and wire to code at a set price.',
+      'Our licensed electricians open the old box before hanging anything, since a fan outweighs a light and never sits still. If a wobbly fan only needs a rebalance, they say so; otherwise they mount and wire the new one to code at a set price.',
     sharedFaqs: [
       {
         q: 'What will a new ceiling fan cost me in Cheviot?',

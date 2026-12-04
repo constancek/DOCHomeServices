@@ -31,11 +31,11 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Evanston',
-        body: 'Cold ladders and steep shingles are where holiday lighting turns hazardous, and on these houses that work belongs to our crew, not your family. The sequence is a consultation and estimate, then a design you approve, then the install. Each run is set straight, with matching gaps between the bulbs. Each attachment is set to stay fixed through winter storms. NOAA puts the normal January low near 23°F, and we stop working on roofs once ice forms, which is part of why the calendar fills from November. Book ahead to keep your preferred date.',
+        body: 'Cold ladders and steep shingles are where holiday lighting turns hazardous, and on these houses that work belongs to our crew, not your family. The sequence is a consultation and estimate, then a design you approve, then the install, where each run is set straight with matching gaps between the bulbs and each attachment is fixed to stay put through winter storms. NOAA puts the normal January low near 23°F, and we stop working on roofs once ice forms, which is part of why the calendar fills from November. Book ahead to keep your preferred date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Evanston',
-        body: 'Houses from before 1940 seldom have outdoor power laid out for a display, so we spread it over separate circuits and give each outdoor run GFCI protection. A missing or worn outdoor receptacle can be swapped during the same visit, priced first. Joints are rated for snow and ice, mid-season fixes come with the service, and the takedown is scheduled at booking.',
+        body: 'Houses in Evanston from before 1940 seldom have outdoor power laid out for a display, so we spread the load over separate circuits and give each outdoor run GFCI protection. If a missing or worn outdoor receptacle is in the way, it can be swapped during the same visit, priced first. Every joint is rated for snow and ice, mid-season fixes come with the service, and the takedown is scheduled when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Businesses in Evanston Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'When is the right time to book holiday lights in Evanston?',
-        a: 'Sooner rather than later. The calendar fills from November, and icy shingles bring roof work to a halt. Most homes are a single day. We schedule the takedown during the same booking, so the January removal happens without a reminder from you.',
+        a: 'Sooner rather than later, because the calendar fills from November and icy shingles bring roof work to a halt. Most homes take a single day once their turn comes. We schedule the takedown during the same booking, so the January removal happens without a reminder from you.',
       },
       {
         q: 'What does a professional crew do for holiday lights in Evanston that I can’t?',

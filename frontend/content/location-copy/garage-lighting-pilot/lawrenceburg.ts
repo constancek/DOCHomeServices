@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Garage lighting in Lawrenceburg often begins out front, where the driveway and overhead door go black once the headlights shut off, and then moves inside to a ceiling with one fixture for everything. Census figures put the median home at 1983, and the city mixes apartment blocks, townhouses and houses, so garages come with the houses and townhouses. Lots near the old downtown can still have a freestanding garage. We check what yours is used for and what circuit feeds it, then agree a price.',
+    'Garage lighting in Lawrenceburg often begins out front, where the driveway and overhead door go black once the headlights shut off, and then moves inside to a ceiling with one fixture for everything. Census figures put the median home at 1983, and the city mixes apartment blocks, townhouses and houses, with garages coming attached to the houses and townhouses, while lots near the old downtown can still have a freestanding one. Because the setup varies that much from street to street, we check what yours is used for and which circuit feeds it, then agree a price.',
   commonIntro:
     'For owners in Lawrenceburg, these are the usual signs the garage lighting needs work.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Lawrenceburg',
-        body: 'Pushing a hotter bulb into the middle socket just hardens the shadows. Spread several fixtures across the ceiling and they light the bench, the storage and the corners from different sides, so your own outline stops covering the work. A townhouse garage usually gets a line of lights down its length. In a two-car garage at a house, we split coverage between the parking bay and the workbench or hobby side. Tools, hoses and the step into the house become easier to see. Most installs take a few hours.',
+        body: 'Pushing a hotter bulb into the middle socket just hardens the shadows. Spread several fixtures across the ceiling and they light the bench, the storage and the corners from different sides, so your own outline stops covering the work. A townhouse garage usually gets a line of lights down its length, while in a two-car garage at a house, we split coverage between the parking bay and the workbench or hobby side. Either layout makes tools, hoses and the step into the house easier to see, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Lawrenceburg',
-        body: 'Outdoor-rated fixtures above the door, beside the drive and along the walk make parking and getting inside easier after dark, and sensor models light as you arrive. Street-facing fixtures on older houses downtown may come under the city’s preservation commission, so we check with the city first. An overloaded garage circuit gets a dedicated replacement, priced beforehand, and tool receptacles can go in on that visit.',
+        body: 'Outdoor-rated fixtures above the door, beside the drive and along the walk make parking and getting inside easier after dark, and sensor models light as you arrive. On older houses downtown, street-facing fixtures may come under the city’s preservation commission, so we check with the city first. Inside the garage, an overloaded circuit gets a dedicated replacement, priced beforehand, and tool receptacles can go in on that visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const lawrenceburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of garage lighting worked out in Lawrenceburg?',
-        a: 'Fixture count, layout, the existing wiring and any dedicated circuit set it. You see a flat rate before work begins, and qualifying homeowners can use financing. Where a permit applies to the job, we pull it.',
+        a: 'Fixture count, layout, the existing wiring and any dedicated circuit set it, and you see the result as a flat rate before work begins. Qualifying homeowners can use financing, and where a permit applies to the job, we pull it.',
       },
       {
         q: 'How long does it take to put in new garage lights?',

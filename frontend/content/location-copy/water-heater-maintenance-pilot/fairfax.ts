@@ -31,20 +31,20 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one if the tank works but nobody can remember it ever being drained, if you’ve just bought an older house on either side of Little Duck Creek, or if the crackling is brand new. Hold off if the tank is seeping through its shell: flushing won’t patch that, and the money is better spent on the replacement. The same holds for rusty hot water or a heater at the end of its useful life; we’ll say so plainly. Handy owners can bleed a pail from the spigot between our visits. One service a year is enough for most.',
+        body: 'Book one if the tank works but nobody can remember it ever being drained, if you’ve just bought an older house on either side of Little Duck Creek, or if the crackling is brand new. Hold off if the tank is seeping through its shell: flushing won’t patch that, and the money is better spent on the replacement. The same holds for rusty hot water or a heater at the end of its useful life; we’ll say so plainly. Between our visits, handy owners can bleed a pail from the spigot to keep sediment moving, and for most tanks one service a year is enough.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Fairfax',
-        body: 'A tank in Fairfax gets the drain, the flush and the anode check. Tankless models get descaled instead: we circulate a cleaning solution through the heat exchanger, then clear the screen at the water inlet. With gas service common in the village, burner and vent checks are standard; electric heaters get element and thermostat tests. Tankless can come up once, when the old tank retires.',
+        body: 'A tank in Fairfax gets the drain, the flush and the anode check. Tankless models get descaled instead: we circulate a cleaning solution through the heat exchanger, then clear the screen at the water inlet. Fuel decides the rest of the visit, and with gas service common in the village, burner and vent checks are standard, while electric heaters get element and thermostat tests. Tankless is something we raise only once, when the old tank retires.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of our water heater calls in Fairfax are in pre-war basements, often right next to an old flue. Licensed and insured techs who have passed background checks and drug tests, and a fixed price you approve before we start.',
+      'Most of our water heater calls in Fairfax are in pre-war basements, often right next to an old flue. The techs who handle them are licensed and insured and have passed background checks and drug tests, and you approve a fixed price before we start.',
     sharedFaqs: [
       {
         q: 'How much is a water heater service in Fairfax?',
-        a: 'You hear a single flat rate before work. Storage tank versus tankless, which fuel, and how awkward the spot is set it. A heater jammed behind the furnace under a low ceiling takes longer than one in open floor space. You approve first; weekend visits cost the same.',
+        a: 'You hear a single flat rate before work, and three things set it: storage tank versus tankless, which fuel, and how awkward the spot is. A heater jammed behind the furnace under a low ceiling takes longer to reach and drain than one in open floor space, and the price reflects that. You approve first, and weekend visits cost the same.',
       },
       {
         q: 'How often does a tank in Fairfax need flushing?',

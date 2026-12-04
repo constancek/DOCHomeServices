@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Plumbing repair in Highland Heights often means water dripping into the flat downstairs, a tank that hisses all night or a shower handle that spins without closing. Nearly half the homes sit in larger apartment buildings, and Census figures put the median home at 1985, so worn trim and loosened fittings outnumber aging pipe. More than a third of homes are rented, so we work for owners, landlords and associations, and tenants tell management. Our plumber pins down the failed piece, and you accept one set price before anything starts.',
   emergencyParagraph:
-    'Where apartments stack, a split supply tube or a brimming toilet can seep through to the neighbour below, and every hour enlarges the stain. Close the fixture stop or the main, and keep elderly relatives off damp floors. When the weather turns below freezing, lines in outer walls can freeze. Most calls get fixed that same day, weekends included.',
+    'Where apartments stack, a split supply tube or a brimming toilet can seep through to the neighbor below, and every hour enlarges the stain. Close the fixture stop or the main to halt the flow, and keep elderly relatives off damp floors. Cold snaps bring their own trouble, since lines in outer walls can freeze once the weather turns below freezing. Most calls get fixed that same day, weekends included.',
   commonIntro:
     'Across the apartment buildings and houses of Highland Heights, these clues usually mean something needs fixing.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Highland Heights',
-        body: 'When one faucet weakens, its spout screen is usually clogged, and a cleaning brings the flow back. When everything in the flat weakens, look at the supply line or a valve feeding it. A drain that plugs again quickly might need its trap cleared or hide a deeper problem. We find out which, adjust pressure and schedule checkups, so the repair stays done.',
+        body: 'When one faucet weakens, its spout screen is usually clogged, and a cleaning brings the flow back. When every tap in the flat weakens together, the trouble sits further back, in the supply line or a valve feeding it. A drain that plugs again soon after clearing might only need its trap cleaned out, or it might be hiding a deeper problem down the line. We find out which it is, adjust the pressure and schedule checkups, so the repair stays done.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Highland Heights Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'How is plumbing repair priced in Highland Heights?',
-        a: 'We find the cause, then quote one fixed figure built from the home and the labour. The owner or manager signs off before anything gets opened up or swapped. Renewing a ballcock runs far below reaching a leak hidden behind a tiled wall.',
+        a: 'We find the cause, then quote one fixed figure built from the home and the labor, which is why renewing a ballcock runs far below reaching a leak hidden behind a tiled wall. The owner or manager signs off on that figure before anything gets opened up or swapped.',
       },
       {
         q: 'Do you fix toilets in apartments and houses in Highland Heights?',

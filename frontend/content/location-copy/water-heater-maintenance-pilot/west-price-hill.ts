@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Detached houses built before 1970 make up most of West Price Hill. By Census figures, 48.1% of homes went up between 1940 and 1969, and in a house of that age the heater is usually downstairs by the furnace, sharing the corner with a flue connector, a drain spigot and a gas line we look over. Pre-war houses add older piping. Roughly half of households rent, so landlords book many of our calls. You get the figure up front, and if a tank isn’t worth servicing, we’ll say it.',
+    'Detached houses built before 1970 make up most of West Price Hill. By Census figures, 48.1% of homes went up between 1940 and 1969, and in a house of that age the heater is usually downstairs by the furnace, sharing the corner with a flue connector, a drain spigot and a gas line we look over. Pre-war houses add older piping to that list, so the visit there takes in the pipes around the tank as well. Roughly half of households rent, which is why landlords book many of our calls. Owner or landlord, you get the figure up front, and if a tank isn’t worth servicing, we’ll say it.',
   commonIntro:
     'Along Glenway Avenue and the streets off it, most heaters in West Price Hill are still running when the owner calls. The usual reasons:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in West Price Hill',
-        body: 'The first job is draining the heater and running water through until the grit is gone. Minerals from the supply sink and settle in a layer at the bottom; the burner or elements must heat through it, and you notice that as rumbling and a shower that turns cool sooner. The anode, a rod that corrodes so the steel shell doesn’t, gets examined, and a worn one gets priced. Next, the T&P valve: we lift it and see where its pipe drains. Gas: burner flame, pilot, vent, gas piping. Electric: elements and thermostats. Old shutoffs in these basements get a test turn. Repairs wait for your yes.',
+        body: 'The first job is draining the heater and running water through until the grit is gone. Minerals from the supply sink and settle in a layer at the bottom, and the burner or elements must heat through it, which you notice as rumbling and a shower that turns cool sooner. The anode, a rod that corrodes so the steel shell doesn’t, gets examined, and a worn one gets priced. Next comes the T&P valve: we lift it and see where its pipe drains. On a gas heater we look at the burner flame, pilot, vent and gas piping, and on an electric one the elements and thermostats. Old shutoffs in these basements get a test turn too. Repairs wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In West Price Hill, the visit is a good idea for a heater that still runs but has never been drained, for a house you’ve closed on with no service papers, when rumbling started this season, and for a landlord juggling heaters in several doubles. It isn’t a good idea if water is coming through the tank’s body. That heater needs replacing, and a flush won’t fix it. Rusty hot water or an obviously worn-out heater gets the same answer: put that money toward the new one. A handy owner can run a bucket or two off between visits. We usually suggest a yearly service.',
+        body: 'In West Price Hill, the visit is a good idea for a heater that still runs but has never been drained, for a house you’ve closed on with no service papers, when rumbling started this season, and for a landlord juggling heaters in several doubles. It isn’t a good idea if water is coming through the tank’s body. That heater needs replacing, and a flush won’t fix it. Rusty hot water or an obviously worn-out heater gets the same answer: put that money toward the new one. Between our visits, which we usually suggest yearly, a handy owner can run a bucket or two off the tank.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in West Price Hill',

@@ -31,7 +31,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Madisonville',
-        body: 'Basements here might be a woodshop, a laundry, a TV den or a mix, and each zone deserves its own kind of light. Layering does that. Recessed trims give an even base overhead, focused task fittings go over the bench, the desk or the folding counter, low accent lights set off a media corner, and LED strips along the shelving show what’s stored. Unfinished basements with bare joists wire up quickly, and drywall or tile means fishing cable above or opening a strip. Almost every job is finished the same day.',
+        body: 'Basements here might be a woodshop, a laundry, a TV den or a mix, and each zone deserves its own kind of light. Layering does that. Recessed trims give an even base overhead, focused task fittings go over the bench, the desk or the folding counter, low accent lights set off a media corner, and LED strips along the shelving show what’s stored. How long the wiring takes depends on the ceiling: unfinished basements with bare joists wire up quickly, while drywall or tile means fishing cable above or opening a strip. Either way, almost every job is finished the same day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Madisonville',
@@ -52,7 +52,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Does better basement lighting add value to a house in Madisonville?',
-        a: 'Appraisers give fixtures alone little credit. Buyers walking a finished lower level, though, respond when it feels like a lived-in room instead of a storage cave, and lighting does most of that. Under an older house with a raw cellar, buy the lights for your own daily use.',
+        a: 'A little, but mostly through how the room feels. Appraisers give fixtures alone little credit, yet buyers walking a finished lower level respond when it feels like a lived-in room instead of a storage cave, and lighting does most of that work. Under an older house with a raw cellar, the value is in your own daily use, so buy the lights for that.',
       },
     ],
   },

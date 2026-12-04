@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston is mostly pre-war houses, and pipe repair here follows from that. Census figures put the median home at 1938, with about seven in ten built before 1940, so original iron stacks and steel water lines turn up in many of them. Most homes are single-family, with a fair number of two-family houses and some apartment buildings. Tenants report leaks to the landlord, who books the work. Once we find the failure, you approve a written price before we open a wall.',
+    'Evanston is mostly pre-war houses, and pipe repair here follows from that. Census figures put the median home at 1938, with about seven in ten built before 1940, so original iron stacks and steel water lines turn up in many of them. Most homes are single-family, with a fair number of two-family houses and some apartment buildings, where tenants report leaks to the landlord, who books the work. Once we find the failure, you approve a written price before we open a wall.',
   emergencyParagraph:
-    'Inside an old plaster wall in Evanston, a burst line sends water down through the floors to the basement until the main valve is shut. Plaster that stays wet breeds mold, worst for anyone with asthma. When the January low dips to about 23°F, pipe along an exterior wall can freeze. Same-day help reaches most burst pipes, weekends as well.',
+    'Inside an old plaster wall in Evanston, a burst line sends water down through the floors to the basement until the main valve is shut, and plaster that stays wet breeds mold, worst for anyone with asthma. The danger peaks when the January low dips to about 23°F, because pipe running along an exterior wall can freeze. Same-day help reaches most burst pipes, weekends as well.',
   commonIntro:
     'In Evanston, old houses tend to warn you about a failing pipe in a few familiar ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Evanston',
-        body: 'In Evanston, most of the pipe damage we see comes from age. Steel water pipe in pre-war houses rusts from inside, narrowing until pressure drops and the threaded joints weep. Iron drain stacks corrode and crack, sometimes inside a wall where nobody sees it until a ceiling stains. Pipes in exterior walls of older houses can freeze in a deep cold. Chemical drain cleaners speed up corrosion in old drains. Each cause has its own fix, so we confirm which one you have before pricing the job.',
+        body: 'In Evanston, most of the pipe damage we see comes from age. Steel water pipe in pre-war houses rusts from inside, narrowing until pressure drops and the threaded joints weep. Iron drain stacks corrode and crack too, sometimes inside a wall where nobody sees it until a ceiling stains. Cold brings its own trouble, since pipes in exterior walls of older houses can freeze in a deep cold, and chemical drain cleaners speed up the corrosion already under way in old drains. Each cause has its own fix, so we confirm which one you have before pricing the job.',
       },
       {
         title: 'Pipe Repair or Replacement in Evanston',

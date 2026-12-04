@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Nearly every house in Edgewood is a detached, owner-occupied home, and Census figures date 53% of them to the 1960s and 1970s. So a new furnace here usually drops into a basement or utility room where the flue already exists, though ducts laid out around a 1970s furnace sometimes need a reworked plenum or a bigger return. Gas heats 50.8% of homes and electricity, heat pumps included, most of the rest. You see the figure before anything is unhooked, and we’ll point out when a part would carry you instead.',
   emergencyParagraph:
-    'About 100 nights a year freeze here, too cold for a newborn, a parent home from St. Elizabeth or anyone sick. If you notice gas, leave without flipping a switch and phone the gas company. A CO alarm clears the house. A cracked heat exchanger stays dark. Matching units on our shelves usually go in that day, weekends included.',
+    'About 100 nights a year freeze here, too cold for a newborn, a parent home from St. Elizabeth or anyone sick to wait out a dead furnace. Some failures are dangerous as well as cold: if you notice gas, leave without flipping a switch and phone the gas company, a CO alarm means everyone clears the house, and a furnace with a cracked heat exchanger stays shut off. Matching units on our shelves usually go in that day, weekends included.',
   commonIntro:
     'The 1960s and 1970s houses lining most streets in Edgewood tend to announce a worn-out furnace like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Edgewood, and When a Repair Will Do',
-        body: 'Lots of homeowners here already swapped out the original furnace years back, so a 1972 house may hold a fairly young unit. When that younger furnace has a single bad component, say the hot surface igniter or the inducer’s pressure switch, we replace the part and leave the rest alone. A new furnace makes sense once the heat exchanger is split, because exhaust and carbon monoxide can reach the living space, and the unit must not run. It also makes sense when service calls stack up, parts are discontinued, or the addition stays cold regardless. Some families schedule it in fall. Two quotes, your choice.',
+        body: 'Lots of homeowners here already swapped out the original furnace years back, so a 1972 house may hold a fairly young unit. When that younger furnace has a single bad component, say the hot surface igniter or the inducer’s pressure switch, we replace the part and leave the rest alone. A new furnace makes sense once the heat exchanger is split, because exhaust and carbon monoxide can reach the living space, and the unit must not run. It also makes sense when service calls stack up, parts are discontinued, or the addition stays cold regardless. Some families schedule the replacement in fall rather than wait for a breakdown. Either way you get two quotes, and the choice is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Edgewood',
@@ -37,7 +37,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Edgewood',
-        body: 'Families in Edgewood can spread the cost of a replacement furnace through our financing. Approval is decided on the spot, and settling the balance ahead of schedule costs nothing extra. Because you sign off on one fixed figure before we unhook the old furnace, a breakdown in a cold spell gets handled right then. It suits households keeping cash aside for tuition or a roof.',
+        body: 'Families in Edgewood can spread the cost of a replacement furnace through our financing, which suits households keeping cash aside for tuition or a roof. Approval is decided on the spot, and settling the balance ahead of schedule costs nothing extra. Because you sign off on one fixed figure before we unhook the old furnace, a breakdown in a cold spell gets handled right then instead of waiting on savings.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a new furnace in Edgewood?',
-        a: 'A single flat figure, written after a walk-through of the house and approved before work. Gas or electric, the capacity the rooms call for, the venting, duct changes and how easy the basement is to work in all move it. Financing is there if spreading it out helps.',
+        a: 'You get a single flat figure, written after a walk-through of the house and approved before work. Gas or electric, the capacity the rooms call for, the venting, duct changes and how easy the basement is to work in all move it. Financing is there if spreading it out helps.',
       },
       {
         q: 'How do I know whether to repair or replace my furnace in Edgewood?',

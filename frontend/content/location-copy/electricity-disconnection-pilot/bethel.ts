@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Once Duke Energy Ohio hangs a notice on the door and pulls the meter, the reconnect waits on a licensed electrician fixing the equipment you own and, usually, an inspector passing that fix. Renters outnumber owners in Bethel, and the village has a fair number of small apartment buildings. Census figures give the median home a build year of 1958, so a lot of village panels and meter sockets date from about then. Expect a diagnosis first, then a price on paper before anyone picks up a tool.',
   emergencyParagraph:
-    'A cut service means no furnace, no air conditioning and no sump pump, and that bill grows by the day. A meter box pulled loose from the siding is one to walk around, not touch. A downed wire means 911 and the utility before anything else. In Bethel, we reach most disconnection calls the same day, weekends included.',
+    'A cut service in Bethel means no furnace, no air conditioning and no sump pump, and that bill grows by the day. Even so, treat a meter box pulled loose from the siding as one to walk around, not touch, and if a wire is down, call 911 and the utility before anything else. We reach most disconnection calls here the same day, weekends included.',
   commonIntro:
     'Village houses from the 1950s and the small apartment blocks around Bethel tend to lose service for reasons like these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Bethel',
-        body: 'By the time most Tate Township owners call, the meter is gone and the house is quiet. Our first job is the why. We start at the weatherhead, walk the mast and the cable down the siding, pull the meter socket cover, then open the panel and put a meter on each ground and bond. Those readings choose the repair, be it mast, socket or full panel, and the permit with it. Grounding and bonding get updated to today’s code because an inspector opens that panel. That visit is requested alongside ours. After the reconnect, circuits return singly, labelled, with a written list of concerns.',
+        body: 'By the time most Tate Township owners call, the meter is gone and the house is quiet, so our first job is finding out why. We start at the weatherhead, walk the mast and the cable down the siding, pull the meter socket cover, then open the panel and put a meter on each ground and bond. Those readings choose the repair, be it mast, socket or full panel, and the permit that goes with it. Because an inspector opens that panel, grounding and bonding get updated to today’s code, and we request that inspection alongside our own visit. After the reconnect, circuits return one at a time, labeled, with a written list of concerns.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Bethel',
-        body: 'Tags on the village services we see tend to cite a panel nobody would call safe, bare conductors, or a ground that isn’t doing its job. None of them is a paperwork formality. Fixing what shows on the surface leaves the tag hanging; correcting the real cause, then getting an inspector’s signature, takes it down. Keep whatever was left on the door, because the reason is usually written there. If the meter is locked or missing, it stays that way until the utility acts. Ohio treats meddling with a utility meter as a criminal offence, and forced power would land right back on the fault.',
+        body: 'Tags on the village services we see tend to cite a panel nobody would call safe, bare conductors, or a ground that isn’t doing its job, and none of them is a paperwork formality. Fixing only what shows on the surface leaves the tag hanging; correcting the real cause, then getting an inspector’s signature, is what takes it down. Keep whatever was left on the door, because the reason is usually written there and it tells us where to start. If the meter is locked or missing, it stays that way until the utility acts. Ohio treats meddling with a utility meter as a criminal offense, and power forced back on would land right back on the fault.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Bethel',
-        body: 'Bethel has plenty of rentals, and a unit that turns over slowly, or a village house waiting on a buyer, can have its service shut off for a long stretch. The old panel and ground then get a closer look. Sometimes one quick inspection clears it; sometimes it leads to a new panel, and we tell you which afterward. Fitting the same service costs the same labour, permit and inspection as a correctly sized new one, so we quote both.',
+        body: 'Bethel has plenty of rentals, and a unit that turns over slowly, or a village house waiting on a buyer, can have its service shut off for a long stretch. After a gap like that, the old panel and ground get a closer look before the power goes back on. Sometimes one quick inspection clears it; sometimes it leads to a new panel, and we tell you which afterward. Refitting the same service costs the same labor, permit and inspection as a correctly sized new one, so we quote both.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'How many days could a house in Bethel be without power?',
-        a: 'Our wiring work tends to fit inside a single day. What drags is the inspection, set by the building department’s calendar and not by us. Asking for it on the day you hire us rather than the day we finish is the habit that saves the most waiting.',
+        a: 'Our wiring work tends to fit inside a single day, so the inspection decides how long you wait, and it runs on the building department’s calendar, not ours. Asking for it on the day you hire us rather than the day we finish is the habit that saves the most waiting.',
       },
       {
         q: 'Could I reinstall the meter myself to get the lights back in Bethel?',

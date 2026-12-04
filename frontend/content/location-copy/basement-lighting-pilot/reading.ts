@@ -8,7 +8,7 @@ export const reading: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Mill Creek water got into our basement in Reading. When can the lights come back on?',
-      a: 'Only after someone has looked at every box and fixture the water touched. The city has fought Mill Creek flooding since its founding, and revised FEMA maps put many homes here in the 100-year floodplain. Soaked wiring gets tested or replaced, priced before we start, and anything new goes in damp-rated.',
+      a: 'Only after someone has looked at every box and fixture the water touched. Flooding is a familiar risk here, since the city has fought Mill Creek since its founding, and revised FEMA maps put many homes in the 100-year floodplain. Soaked wiring gets tested or replaced, priced before we start, and anything new goes in damp-rated.',
     },
     {
       q: 'In a rental in Reading, does the tenant or the landlord book new basement lighting?',

@@ -4,7 +4,7 @@ export const clifton: LocationServiceCopy = {
   localParagraph:
     'Clifton’s housing is old and largely rented, and both facts change a ductless repair. Census figures date 62.2% of homes to 1939 or earlier, and 63.4% of households rent. In the big old houses off Ludlow Avenue, the wall units we see usually cool a third floor or a sunroom the original ducts skipped. Condensers end up in cramped side yards or on brackets. For apartment buildings, the owner or manager makes the call. Either way, we track down the fault and quote it flat before fixing anything.',
   emergencyParagraph:
-    'In Clifton, heat parks on the top floor. On the 21 days a year Wilmington’s National Weather Service office averages at 90F or more, a dead wall unit threatens an older tenant, a baby or anyone with lung trouble. Water through the ceiling or a burning odor means cut the breaker. Same-day help reaches most calls, weekends included.',
+    'In Clifton, heat parks on the top floor, so losing a wall unit up there hurts most. On the 21 days a year Wilmington’s National Weather Service office averages at 90F or more, a dead one threatens an older tenant, a baby or anyone with lung trouble. If water comes through the ceiling or you smell burning, cut the breaker. Same-day help reaches most calls, weekends included.',
   commonIntro:
     'In Clifton, ductless work splits between third floors in big old houses and apartments where owners added cooling a unit at a time. Here’s what we fix most.',
   localFaqs: [

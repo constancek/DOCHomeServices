@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Housing in North Bend is younger than most people guess. Census figures give a median of 1991, with roughly a third built after 2000, so the breaker box often still has open slots. Then the job hinges on where the tub lands on a slope and how far the line must travel. A spa needs a 240-volt circuit of its own on a GFCI, a shutoff in sight but back from the water, and bonding. Before trenching, we match your panel to the spa’s spec sheet and agree a price.',
+    'Housing in North Bend is younger than most people guess. Census figures give a median of 1991, with roughly a third built after 2000, so the breaker box often still has open slots. With room in the panel, the job hinges on where the tub lands on a slope and how far the line must travel. A spa needs a 240-volt circuit of its own on a GFCI, a shutoff in sight but back from the water, and bonding. Before trenching, we match your panel to the spa’s spec sheet and agree a price.',
   commonIntro:
     'On the hillside streets above the river and in the townhouse rows, these four bring most owners in North Bend to us.',
   localFaqs: [
     {
       q: 'Can I add a hot tub to a townhouse or condo in North Bend?',
-      a: 'About one home in six here is attached, and in most of those the association has to approve a tub first. Bring us the written approval, and we’ll look at your unit’s panel, plan the run to the patio and quote it. Shared walls and common ground get extra care.',
+      a: 'About one home in six here is attached, and in most of those the association has to approve a tub first. Once you have that approval in writing, bring it to us and we’ll look at your unit’s panel, plan the run to the patio and quote it. Shared walls and common ground get extra care during the work.',
     },
     {
       q: 'What changes when the yard in North Bend is on a slope?',
@@ -31,7 +31,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in North Bend',
-        body: 'How much work a spa takes in North Bend is decided at the breaker box. Many of the newer houses here have capacity to spare, but we never assume it. The electrician tallies the existing service load, runs a full load calculation, picks the breaker the spa maker specifies, and confirms there’s physical room for it. Older homes in the village are likelier to come up short. Then an Electrical Panel Replacement is quoted right next to the tub wiring, and you hear what each route involves before we start.',
+        body: 'How much work a spa takes in North Bend is decided at the breaker box. Many of the newer houses here have capacity to spare, but we never assume it. The electrician tallies the existing service load, runs a full load calculation, picks the breaker the spa maker specifies, and confirms there’s physical room for it. Older homes in the village are likelier to come up short, and when one does, an Electrical Panel Replacement is quoted right next to the tub wiring, so you hear what each route involves before we start.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in North Bend',
@@ -39,16 +39,16 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in North Bend',
-        body: 'Around North Bend, yards climb from the river toward the hills, so a tub may sit on a deck built out over a slope. Exposed conduit there faces rain, freeze and thaw, and wind, so we use weather-rated runs and fittings throughout. You’ll be able to see the shutoff from the tub, though it sits back out of reach, and the nearby metal gets bonded. An inspector signs off before the first soak.',
+        body: 'Around North Bend, yards climb from the river toward the hills, so a tub may sit on a deck built out over a slope. Exposed conduit in that spot faces rain, freeze and thaw, and wind, which is why we use weather-rated runs and fittings throughout. The shutoff goes where you can see it from the tub but sits back out of reach, and the nearby metal gets bonded. An inspector then signs off before the first soak.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Every spa hookup is safety work to our licensed electricians. The panel gets checked before anything else, then the GFCI circuit, shutoff and bonding go in to code, priced and agreed ahead of time.',
+      'Every spa hookup is safety work to our licensed electricians, because water and power sit so close together. The panel gets checked before anything else, then the GFCI circuit, shutoff and bonding go in to code, all priced and agreed ahead of time.',
     sharedFaqs: [
       {
         q: 'How do you price hot tub wiring in North Bend?',
-        a: 'Once we’ve seen the breaker box, you get one flat figure. Three things drive it, which are the room and capacity left in the panel, the trench or conduit distance out to the tub, and whether the panel itself needs replacing. Financing is offered to qualifying homeowners.',
+        a: 'Once we’ve seen the breaker box, you get one flat figure. It comes down to three things: the room and capacity left in the panel, the trench or conduit distance out to the tub, and whether the panel itself needs replacing. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Can hot tub wiring be done in a day in North Bend?',

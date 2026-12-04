@@ -12,7 +12,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'Can a ductless unit cool a family-room wing without new ductwork in Amberley?',
-      a: 'That’s its strongest use. The wall unit hangs up near the ceiling, copper lines exit through one modest opening to a condenser outdoors, and neither the finished ceiling nor the existing trunk line gets touched. Our tech also opens the panel, because each system needs its own breaker.',
+      a: 'That’s its strongest use. The wall unit hangs up near the ceiling, copper lines exit through one modest opening to a condenser outdoors, and neither the finished ceiling nor the existing trunk line gets touched. The one thing the job does need from the house is power, so our tech also opens the panel, because each system needs its own breaker.',
     },
   ],
   overrides: {
@@ -27,24 +27,24 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Amberley, and Where It Doesn’t',
-        body: 'Ductless fits best in Amberley when a room lies beyond what the original ducts were drawn for, such as a sunroom, a later wing or a lower level finished well after construction, or when someone wants a separate thermostat for one room. It won’t always be right. Where central air performs and just one room lags, our tech inspects for a closed grille, a clogged filter or a disconnected run before quoting equipment. A hobby room used only on a few July weekends can keep its window shaker. If the central system is failing outright, AC Installation & Replacement may serve better. Both options get priced together.',
+        body: 'Ductless fits best in Amberley when a room lies beyond what the original ducts were drawn for, such as a sunroom, a later wing or a lower level finished well after construction, or when someone wants a separate thermostat for one room. It won’t always be the right answer, though. Where central air performs and just one room lags, our tech inspects for a closed grille, a clogged filter or a disconnected run before quoting equipment. A hobby room used only on a few July weekends can keep its window shaker, and if the central system is failing outright, AC Installation & Replacement may serve better. Whichever route fits, both options get priced together.',
       },
       {
         title: 'Choosing the Right Mini-Split in Amberley',
-        body: 'For a single sunroom or wing, one wall unit tied to one condenser is typical; for the lower level plus a bedroom, multi-zone lets several wall units share a larger condenser. Each room’s load is figured separately from the heat it collects in July, and a sunroom with floor-to-ceiling glass collects plenty. Oversize a unit and it cycles off before drying the air. Wall units mount near the ceiling, the condenser rests on a level pad away from street view, and copper lines travel inside a paintable cover. Every system takes its own breaker.',
+        body: 'For a single sunroom or wing, one wall unit tied to one condenser is typical; for the lower level plus a bedroom, multi-zone lets several wall units share a larger condenser. In both setups each room’s load is figured separately from the heat it collects in July, and a sunroom with floor-to-ceiling glass collects plenty. Getting that number right matters, because an oversized unit cycles off before drying the air. Wall units mount near the ceiling, the condenser rests on a level pad away from street view, and copper lines travel inside a paintable cover. Every system takes its own breaker.',
       },
       {
         title: 'Financing a Mini-Split in Amberley',
-        body: 'Ductless projects in Amberley can be financed. Approved applicants receive an immediate credit answer, and paying off ahead of schedule adds nothing. Our fixed price is agreed before any drilling, so the amount financed matches the quote exactly. Some owners use it to do the sunroom and the lower level together rather than one this year and the other next summer.',
+        body: 'Ductless projects in Amberley can be financed, and approved applicants receive an immediate credit answer, with nothing added if you pay the balance off ahead of schedule. Because our fixed price is agreed before any drilling, the amount financed matches the quote exactly. That lets some owners do the sunroom and the lower level together rather than one this year and the other next summer.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Our crews fit ductless wall units into postwar houses around Cincinnati, and drop cloths go down before any drill comes out. We’re a family company dating to 1993, every tech is licensed and insured, and overtime fees don’t exist here.',
+      'Our crews fit ductless wall units into postwar houses around Cincinnati, and drop cloths go down before any drill comes out. That care comes from a family company dating to 1993, where every tech is licensed and insured and overtime fees don’t exist.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a ductless system in Amberley?',
-        a: 'We walk the rooms first and then give you one flat figure, which you approve before anything begins. How many wall units, one zone or several, copper line length, whether the panel needs a new breaker, and how the condenser mounts all shape it. Financing is available.',
+        a: 'We walk the rooms first, because the price depends on what the house needs: how many wall units, one zone or several, copper line length, whether the panel needs a new breaker, and how the condenser mounts. From that walk you get one flat figure, which you approve before anything begins, and financing is available.',
       },
       {
         q: 'How much time does a ductless install take in Amberley?',

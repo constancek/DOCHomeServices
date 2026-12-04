@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 56.6% of homes in Mount Auburn were built in 1939 or earlier, many of them Italianate and Second Empire houses later carved into flats. Cooling arrived decades afterward, routed through chases and closets to an attic air handler, with the condenser jammed into a slim side yard. Buildings from 2010 on are far easier swaps. Most units are rented, so the property owner decides. We fix the price before starting and will point you to a repair when that’s the smarter move.',
+    'Census figures show 56.6% of homes in Mount Auburn were built in 1939 or earlier, many of them Italianate and Second Empire houses later carved into flats. Cooling arrived decades afterward, routed through chases and closets to an attic air handler, with the condenser jammed into a slim side yard, and each of those tight spots shapes how a replacement goes. Buildings from 2010 on are far easier swaps. Because most units are rented, the property owner makes the call, and we fix the price before starting and will point you to a repair when that’s the smarter move.',
   emergencyParagraph:
-    'About 21 days a year reach 90F or more by National Weather Service averages, and attic heat floods the top flat when the AC dies. Elderly neighbors, babies and anyone asthmatic suffer most. Water leaking through plaster from the air handler means shut it down. When we have the unit, most calls get it replaced that day, weekends too.',
+    'About 21 days a year reach 90F or more by National Weather Service averages, and attic heat floods the top flat when the AC dies, which hits elderly neighbors, babies and anyone asthmatic hardest. If water is leaking through plaster from the air handler, shut the system down to stop the damage. When we have the unit, most calls get it replaced that day, weekends too.',
   commonIntro:
     'Victorian houses split into apartments sit beside new buildings here, and these are the signs that an AC in Mount Auburn is finished:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Mount Auburn',
-        body: 'Owners don’t have to fund a new system up front. Approved applicants get a credit answer on the spot, and retiring the balance early triggers no fee. The fixed price is accepted before anything is dismantled, so a condenser that quit mid-heat wave isn’t left sitting dead. Landlords with several converted flats in Mount Auburn can bundle every unit into one financed project and do the whole building at once.',
+        body: 'Owners don’t have to fund a new system up front. Approved applicants get a credit answer on the spot, and retiring the balance early triggers no fee. Because the fixed price is accepted before anything is dismantled, a condenser that quit mid-heat wave isn’t left sitting dead while the money gets arranged. Landlords with several converted flats in Mount Auburn can bundle every unit into one financed project and do the whole building at once.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Auburn Choose Us for AC Installation',
     whyParagraph:
-      'Attic air handlers in subdivided houses and condensers squeezed into slim yards make up a lot of our work in Mount Auburn. Technicians are licensed and drug-tested, prices are fixed before work, and installs are guaranteed.',
+      'Attic air handlers in subdivided houses and condensers squeezed into slim yards make up a lot of our work in Mount Auburn. Whatever the setup, technicians are licensed and drug-tested, prices are fixed before work, and installs are guaranteed.',
     sharedFaqs: [
       {
         q: 'What does replacing an AC cost in an older building in Mount Auburn?',

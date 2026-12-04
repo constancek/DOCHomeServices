@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'A New Miami no-hot-water call usually ends at a basement tank under a house from around 1960, the village’s median year built, or earlier. Census figures show 37.3% of homes are rented, nearly all of them single houses, so a landlord often owns the heater. Houses here outlast several tanks, and the gate valve and flue pipe are frequently original, so we look at those too. You hear what broke and see a flat price before we lift a wrench.',
+    'A no-hot-water call in New Miami usually ends at a basement tank under a house from around 1960, the village’s median year built, or earlier. Census figures show 37.3% of homes are rented, nearly all of them single houses, so a landlord often owns the heater. Houses here outlast several tanks, and the gate valve and flue pipe are frequently original, so we look at those too. You hear what broke and see a flat price before we lift a wrench.',
   emergencyParagraph:
-    'Water on the floor: close the cold supply above the tank, then its gas cock or breaker. If the house smells of gas, flip nothing, get out and ring the gas company. A carbon monoxide alarm sends everyone outside first. Infants, elderly parents and sick people feel a cold tap most. We’re usually there same day, weekends too.',
+    'If there’s water on the floor, close the cold supply above the tank, then its gas cock or breaker. If the house smells of gas, flip nothing, get out and ring the gas company, and a carbon monoxide alarm sends everyone outside first in the same way. Infants, elderly parents and sick people feel a cold tap most, so we treat those homes as urgent and are usually there same day, weekends too.',
   commonIntro:
     'Older single houses fill New Miami, most put up before 1980, and plenty run on gas. Here’s what we get called for:',
   localFaqs: [

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Mason were built after 1990, and Census figures put the middle of its housing at 1996, and about seven in ten stand alone. A builder panel from that era tends to have a slot or two open, and where it doesn’t, a load-management device can share what’s there. Over a third of homes heat with electricity, and a heat pump counts against the same service. We size that up first, say so if your plug-in cord is plenty, and quote before a single cable moves.',
+    'Most homes in Mason were built after 1990, with Census figures putting the middle of its housing at 1996, and about seven in ten stand alone. A builder panel from that era tends to have a slot or two open, and where it doesn’t, a load-management device can share what’s there. Heating figures in as well, because over a third of homes heat with electricity, and a heat pump counts against the same service as the charger. We size that up first, say so if your plug-in cord is plenty, and quote before a single cable moves.',
   commonIntro:
     'Calls about chargers from around Tylersville Road and Kings Island usually begin with one of these four.',
   localFaqs: [
     {
       q: 'Can a 1990s builder panel carry a Level 2 charger in Mason?',
-      a: 'Many are, though we never assume it. We tally the charger alongside what the house already pulls, with the heat pump, range and dryer among it. If it passes, the charger gets a circuit to itself. If it falls short, you see a load-management price next to an upgrade price on one sheet.',
+      a: 'Many can, though we never assume it. We tally the charger alongside what the house already pulls, with the heat pump, range and dryer among it. If the panel passes, the charger gets a circuit to itself, and if it falls short, you see a load-management price next to an upgrade price on one sheet.',
     },
     {
       q: 'Can two EVs share charging at one house in Mason?',
@@ -31,7 +31,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mason',
-        body: 'Plenty of drivers here never need us. Short trips to school and the store, plus a sound outlet near where the car sits, and the slow 120-volt cord in the trunk keeps up fine. We’ll say that straight. Long I-71 days, or two EVs under one roof, are where Level 2 on a dedicated 240-volt line makes sense. Two quick checks help before you ring us. Find out whether that outlet shares its circuit with anything else, and keep the cord away from extension cords and from any receptacle that’s loose, old or warm. A car kept at the curb rarely suits a home charger.',
+        body: 'Plenty of drivers here never need us, and we’ll say that straight. Short trips to school and the store, plus a sound outlet near where the car sits, and the slow 120-volt cord in the trunk keeps up fine. Level 2 on a dedicated 240-volt line makes sense for long I-71 days, or two EVs under one roof. If you are relying on the cord, two quick checks help before you ring us: find out whether that outlet shares its circuit with anything else, and keep the cord away from extension cords and from any receptacle that’s loose, old or warm. A car kept at the curb rarely suits a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mason',

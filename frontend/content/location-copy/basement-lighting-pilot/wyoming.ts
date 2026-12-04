@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'In Wyoming, the job usually starts under one of two ceilings. The 1950s were the city’s biggest building decade by Census count, with a 1954 median, so post-war ranches in the Wyoming Hills often hide a 1960s or 1970s rec room under acoustic tile, wired off the original circuit. About a quarter of homes are older than 1940, and below those Victorian and early-1900s houses the ceiling is low, crossed by beams and lit by a few bare bulbs. We read the ceiling and circuit, then quote first.',
+    'In Wyoming, the job usually starts under one of two ceilings. The 1950s were the city’s biggest building decade by Census count, with a 1954 median, so post-war ranches in the Wyoming Hills often hide a 1960s or 1970s rec room under acoustic tile, wired off the original circuit. About a quarter of homes are older than 1940, and below those Victorian and early-1900s houses the ceiling is low, crossed by beams and lit by a few bare bulbs. Since each ceiling hides different wiring, we read the ceiling and the circuit before we quote.',
   commonIntro:
     'From the older streets near the center of town to the ranch houses up in the Wyoming Hills, these are the basement lighting calls we get most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Wyoming',
-        body: 'Plenty of basements here became rec rooms decades ago and now juggle a media corner, a home office and the laundry, so layering makes sense. Cans across the ceiling give a soft, even base. Accent light grazes a bookcase or frames the television, a task light sits over the desk or the workbench, and LED under shelving makes the storage end usable. Tile grids and bare joists wire quickly, while finished plaster or drywall means working above it or opening a section. Most installs are done within a day.',
+        body: 'Plenty of basements here became rec rooms decades ago and now juggle a media corner, a home office and the laundry, so layering makes sense. Cans across the ceiling give a soft, even base. Accent light grazes a bookcase or frames the television, a task light sits over the desk or the workbench, and LED under shelving makes the storage end usable. The ceiling sets the pace of the wiring: tile grids and bare joists wire quickly, while finished plaster or drywall means working above it or opening a section. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Wyoming',

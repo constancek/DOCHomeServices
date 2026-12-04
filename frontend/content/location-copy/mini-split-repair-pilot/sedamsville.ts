@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Sedamsville was settled in 1795, and its housing shows its age. Census counts put nearly three in four homes before 1940, mostly small worker cottages and doubles, and about 65% are rented. Many of those cottages never had ductwork, so a wall-mounted head is often the only cooling in the house, fed by a line set that climbs the outside wall on a hillside lot. We pinpoint the broken part, quote it flat and get a yes before we unscrew anything.',
   emergencyParagraph:
-    'A cottage cooled by one ductless head has no backup, and the National Weather Service records about 21 days a year at 90F or hotter. Older tenants and infants are most at risk. Water through a ceiling, a scorched smell or a breaker that won’t reset means cut its power. Most calls are seen the same day, weekends included.',
+    'A cottage cooled by one ductless head has no backup, and the National Weather Service records about 21 days a year at 90F or hotter, which is when older tenants and infants are most at risk. If you see water through a ceiling, smell scorching or have a breaker that won’t reset, cut the unit’s power. Most calls are seen the same day, weekends included.',
   commonIntro:
     'Ductless work in Sedamsville means pre-war cottages, rented doubles and a few larger apartment buildings. These calls come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Sedamsville',
-        body: 'An 1890s cottage might hold a ductless unit installed last spring, so the house’s age says nothing about the system. What we usually find here can be fixed, such as a seized fan motor, a sensor that reads wrong, a flare nut that weeps refrigerant, a backed-up drain or a grimy coil. A compressor that has quit, a coil leaking from inside, an out-of-production board or a tired multi-zone system losing heads one by one is when we write a replacement quote too. The owner picks. A replacement here means a City of Cincinnati mechanical permit, and we apply for it.',
+        body: 'An 1890s cottage might hold a ductless unit installed last spring, so the house’s age says nothing about the system. What we usually find here can be fixed, such as a seized fan motor, a sensor that reads wrong, a flare nut that weeps refrigerant, a backed-up drain or a grimy coil. A compressor that has quit, a coil leaking from inside, an out-of-production board or a tired multi-zone system losing heads one by one is when we write a replacement quote too, and the owner picks between the two. A replacement here means a City of Cincinnati mechanical permit, and we apply for it.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Sedamsville Choose Us for Mini-Split Repair',

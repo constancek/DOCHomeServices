@@ -33,7 +33,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Mount Repose',
-        body: 'Being newer doesn’t spare a house from storms. A branch dropping onto the lines yanks on your riser while the pole barely notices, because the pole is engineered to take loads the riser never was. Weeks of gusts bend it the same way, only slower. Once that bend opens the boot at the shingles or drags the wire clamp, water starts running inside and the utility won’t restore a wet entrance. Repairs on your side are a home insurance question rather than a utility one. When things calm down, glance up from the driveway to see the riser upright, the cap pinned to the wall and the meter can square.',
+        body: 'Being newer doesn’t spare a house from storms. A branch dropping onto the lines yanks on your riser while the pole barely notices, because the pole is engineered to take loads the riser never was, and weeks of gusts bend it the same way, only slower. Once that bend opens the boot at the shingles or drags the wire clamp, water starts running inside, and the utility won’t restore a wet entrance. Since the riser sits on your side, repairs to it are a home insurance question rather than a utility one. When things calm down, glance up from the driveway to see the riser upright, the cap pinned to the wall and the meter can square.',
       },
       {
         title: 'The Utility’s Side and Yours in Mount Repose',

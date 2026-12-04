@@ -12,7 +12,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'Floodwater got into our basement in Harrison in August 2026. Is a tune-up enough for the furnace?',
-      a: 'Not if water reached it. A furnace that stood in water needs a repair visit before anyone turns it on, since floodwater ruins controls, gas valves and blower motors. News reports had the Whitewater cresting at 22.9 ft against a 20 ft flood stage that month. If the water stayed below the furnace, a normal tune-up is fine.',
+      a: 'Not if water reached it. A furnace that stood in water needs a repair visit before anyone turns it on, since floodwater ruins controls, gas valves and blower motors, and that month news reports had the Whitewater cresting at 22.9 ft against a 20 ft flood stage. If the water in your basement stayed below the furnace, a normal tune-up is fine.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money if the furnace has no known service, if you just took over the house, if a burnt-dust odor still drifts up after the first few heating days, if a rattle or squeal is new, if run times have gone short, or if you’re a landlord with several units. Keep the money if the furnace had its service within the past year and works normally. A furnace that won’t heat is a job for Furnace Repair. Once we’ve found a cracked heat exchanger, spend toward a replacement. With a heat pump or boiler, book that service instead. Filters and vents are yours. Once yearly suits most homes.',
+        body: 'Spend the money if the furnace has no known service, if you just took over the house, if a burnt-dust odor still drifts up after the first few heating days, if a rattle or squeal is new, if run times have gone short, or if you’re a landlord with several units. Keep the money if the furnace had its service within the past year and works normally. Some situations call for a different booking: a furnace that won’t heat is a job for Furnace Repair, a cracked heat exchanger, once we’ve found one, means spending toward a replacement, and a heat pump or boiler gets its own service instead. Between visits, filters and vents are yours, and once yearly suits most homes.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Harrison',

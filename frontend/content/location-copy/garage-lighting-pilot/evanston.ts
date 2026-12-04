@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Picture the usual setup in Evanston, a garage tucked at the rear of a skinny lot behind a prewar house, lit by one bare bulb on wire strung out from the house decades back. We trade that for several fixtures. Roughly seven in ten homes went up by 1939, Census figures show, which explains why so many garages here are freestanding or face an alley, and why some lots never got one. Before quoting, we learn the garage’s job and trace its circuit.',
+    'Picture the usual setup in Evanston: a garage tucked at the rear of a skinny lot behind a prewar house, lit by one bare bulb on wire strung out from the house decades back. Roughly seven in ten homes went up by 1939, Census figures show, which explains why so many garages here are freestanding or face an alley, and why some lots never got one. We trade that single bulb for several fixtures, and before quoting, we learn the garage’s job and trace its circuit.',
   commonIntro:
     'Between Montgomery Road and the side streets of Evanston, these are the garages we hear about most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Evanston',
-        body: 'Even a strong bulb hung in the middle of a detached garage throws your shadow across the bench and leaves the back wall in the dark. Spreading fixtures across the ceiling lights the car, the storage and the workspace evenly, so a cord or a tool on the floor gets noticed before anyone trips. Narrow garages behind older houses call for lights fitted between the rafters and clear of the shelving, planned around where the door and bench sit. Most installs take a few hours, depending on fixture count and wiring.',
+        body: 'Even a strong bulb hung in the middle of a detached garage throws your shadow across the bench and leaves the back wall in the dark. Spreading fixtures across the ceiling lights the car, the storage and the workspace evenly, so a cord or a tool on the floor gets noticed before anyone trips. The narrow garages behind older houses need that spread planned carefully, with lights fitted between the rafters, clear of the shelving and placed around where the door and bench sit. How long the job runs depends on the fixture count and the wiring, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Evanston',

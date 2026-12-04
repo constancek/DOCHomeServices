@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'In Landen, most fan work happens in houses from one era. Census figures show more than two in three were built between 1980 and 1999, around the lake and its subdivisions. Builders then liked vaulted family rooms, and a fan up there needs a rod sized to the pitch. Decks want a damp-rated model. The bedrooms often got a plain fixture box that was never meant to carry a fan. We test yours, say so if a rebalance is all it takes, and quote before the fixture comes off.',
+    'In Landen, most fan work happens in houses from one era. Census figures show more than two in three were built between 1980 and 1999, around the lake and its subdivisions. Builders then liked vaulted family rooms, and a fan up there needs a rod sized to the pitch. Out on the decks, a damp-rated model is the right choice, and back inside, the bedrooms often got a plain fixture box that was never meant to carry a fan. We test yours, say so if a rebalance is all it takes, and quote before the fixture comes off.',
   commonIntro:
     'Tall great rooms and outdoor decks show up again and again in our fan calls from Landen.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Landen',
-        body: 'With the power off at the wall, turn every blade screw and the bracket screws until they’re snug; if one blade still dips, the balancing kit from the carton fixes that. A remote that quit may just need a battery. Look at the pull chain and wall switch before you suspect the motor, and slide the reversing switch each spring and fall. Hire us when the box has no fan rating, the fan needs new cable or a switch, the ceiling is vaulted, or it hums, smells hot or makes lights flicker. Recessed Lighting and Lighting Fixture Installation are part of our work too.',
+        body: 'With the power off at the wall, turn every blade screw and the bracket screws until they’re snug; if one blade still dips, the balancing kit from the carton fixes that. A remote that quit may just need a battery. Look at the pull chain and wall switch before you suspect the motor, and slide the reversing switch each spring and fall. Hire us when the box has no fan rating, the fan needs new cable or a switch, the ceiling is vaulted, or it hums, smells hot or makes lights flicker. Beyond fans, our electricians also handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Landen',
-        body: 'Electric heat is the rule in Landen, used in close to nine of every ten homes, and its warm air rises like any other. Under a vaulted ceiling it collects at the peak. Through the cold months, reverse the blades and run them slowly so that heat drifts back to the couch level and the room evens out. The heat pump or electric furnace gets a bit of a rest. A well-anchored fan can run in every season.',
+        body: 'Electric heat is the rule in Landen, used in close to nine of every ten homes, and its warm air rises like any other, collecting at the peak under a vaulted ceiling. Through the cold months, reverse the blades and run them slowly so that heat drifts back down to couch level and the room evens out, which gives the heat pump or electric furnace a bit of a rest. With that winter setting, a well-anchored fan can run in every season.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Ceiling Fans',
@@ -48,7 +48,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Can a ceiling fan hang safely from a sloped great room ceiling?',
-        a: 'Yes. The slope decides the hardware. An angled canopy lets the motor hang plumb, a rod of the right length keeps the blade tips off the ceiling, and the box above gets screwed to a rafter or brace rated to carry it. We bring ladders tall enough that nobody overreaches, and it’s all priced up front.',
+        a: 'Yes, and the slope decides which hardware we use. An angled canopy lets the motor hang plumb, a rod of the right length keeps the blade tips off the ceiling, and the box above gets screwed to a rafter or brace rated to carry the fan. Great room ceilings run tall, so we bring ladders that let nobody overreach, and the whole job is priced up front.',
       },
       {
         q: 'Why does a ceiling fan start humming or ticking?',

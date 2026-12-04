@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Up on the bluff in Villa Hills, plenty of our drain work starts outside the house, in the lateral out to the street. Census figures put the median house at 1981, and close to half went up during the 1960s and 1970s, so many of those laterals now run beneath oaks and maples that have had decades to spread. About four in five homes stand on their own lot. Roots find the joints and the main slows a bit more each spring. You approve our quote before we begin.',
+    'Up on the bluff in Villa Hills, plenty of our drain work starts outside the house, in the lateral out to the street. Census figures put the median house at 1981, close to half went up during the 1960s and 1970s, and about four in five homes stand on their own lot. Many of those laterals now run beneath oaks and maples that have had decades to spread, and the roots find the joints, so the main slows a bit more each spring. Before we run anything down that line, you approve our quote.',
   emergencyParagraph:
-    'When a choked main forces sewage out through the floor drain or a lower tub, keep young children and anybody with a fragile immune system clear of it. Every hour the mess sits, paneling and flooring soak up more. Stop flushing. Our plumbers have most of these open in Villa Hills before nightfall, including on weekends.',
+    'When a choked main forces sewage out through the floor drain or a lower tub, stop flushing and keep young children and anybody with a fragile immune system clear of it. Every hour the mess sits, paneling and flooring soak up more, so our plumbers have most of these open in Villa Hills before nightfall, including on weekends.',
   commonIntro:
     'The 1960s through the 1990s built most of the houses in Villa Hills, and the drains inside them tend to give out in a handful of familiar ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Villa Hills',
-        body: 'Chemical openers punch a small hole through a clog and leave most of it in place, so the drain bogs down again soon. In a house from the 1960s or 1970s, they also sit against older pipe and fittings and wear them thin. Roots in the lateral don’t even notice them. Keep the bottle in the garage. Our cleaning takes the buildup out completely and leaves nothing harsh behind.',
+        body: 'Chemical openers punch a small hole through a clog and leave most of it in place, so the drain bogs down again soon. In a house from the 1960s or 1970s, they also sit against older pipe and fittings and wear them thin, and roots in the lateral don’t even notice them. Keep the bottle in the garage and let our cleaning take the buildup out completely, leaving nothing harsh behind.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Drain Cleaning',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'After a storm, a few homeowners in Walton are still feeding a generator after the neighbours’ lamps came back, and the cause is usually gear they own, a meter box hauled off the siding or a mast shoved out of plumb. Census numbers show the town split between old and new, about one home in five predating 1960 and more than half finished since 2000. Older places near South Main Street can hide tired cable behind the break. Each job begins with photos and a price you okay.',
+    'After a storm, a few homeowners in Walton are still feeding a generator after the neighbors’ lamps came back, and the cause is usually gear they own, such as a meter box hauled off the siding or a mast shoved out of plumb. Which gear fails often depends on the age of the house, and Census numbers show the town split between old and new, with about one home in five predating 1960 and more than half finished since 2000. Older places near South Main Street can hide tired cable behind the break, so the damage may run past what shows outside. Each job begins with photos and a price you okay.',
   emergencyParagraph:
     'When the lights go after a storm in Walton, so do the furnace or the AC and the sump. Ring 911 and Owen Electric or Duke Energy Kentucky, depending on the street, about any wire on the ground first. The phones get busy overnight, but our electricians still turn up at most addresses that day, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Walton',
-        body: 'Whatever a downed wire looks like, act as though it could kill. Keep a long way off, call children and animals inside, and leave the branch on it. 911 and the utility hear from you first. Park the generator in the yard, away from windows and doors, with cords running to the appliances, never into an outlet or the panel without a transfer switch, which backfeeds the line toward lineworkers. If the main trips again after a single reset, give up on it, because each reset drives fault current through gear that may already be hurt. Then phone us about the meter or mast before the clean-up.',
+        body: 'Whatever a downed wire looks like, act as though it could kill. Keep a long way off, call children and animals inside, and leave the branch on it, then make 911 and the utility your first calls. If you need a generator, park it in the yard, away from windows and doors, with cords running to the appliances, never into an outlet or the panel without a transfer switch, which backfeeds the line toward lineworkers. If the main trips again after a single reset, give up on it, because each reset drives fault current through gear that may already be hurt. Then phone us about the meter or mast before the clean-up.',
       },
       {
         title: 'Surge Damage After a Storm in Walton',
@@ -46,7 +46,7 @@ export const walton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is the street lit but my house in Walton still off?',
-        a: 'The utility’s crews stop work at the meter once their own lines are live. Your meter box or mast, if the storm pulled or bent it, is customer equipment they can’t safely energise, so it stays off until a licensed electrician repairs it and the inspection is passed.',
+        a: 'The utility’s crews stop work at the meter once their own lines are live. Your meter box or mast, if the storm pulled or bent it, is customer equipment they can’t safely energize, so it stays off until a licensed electrician repairs it and the inspection is passed.',
       },
       {
         q: 'What will an adjuster ask me for after storm damage in Walton?',

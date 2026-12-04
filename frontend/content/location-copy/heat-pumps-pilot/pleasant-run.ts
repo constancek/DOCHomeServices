@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Gas and electric heat are nearly tied in Pleasant Run, so one call is a standalone heat pump and the next is a heat pump working with a gas furnace. Census figures put gas at 49.2% of homes and electricity at 47.0%, and the electric side includes baseboard and electric furnaces as well. Since the bulk of the houses date from the 1960s and 1970s, the heat pump in the yard is rarely original; go by its label. We name the fault and its price before starting.',
   emergencyParagraph:
-    'NOAA normals count roughly 100 nights a year at 32F or below at the Cincinnati airport. Many Pleasant Run homes heat with electricity, so a heat pump failure overnight hits babies, older relatives and people who are ill hardest. We fix heat pumps and the heat strips behind them, same day on most calls, weekends too.',
+    'NOAA normals count roughly 100 nights a year at 32F or below at the Cincinnati airport. Many Pleasant Run homes heat with electricity, so when a heat pump fails on one of those nights, babies, older relatives and people who are ill feel the cold hardest. We fix heat pumps and the heat strips that back them up, same day on most calls, weekends too.',
   commonIntro:
     'Most of what we see in Pleasant Run is 1960s and 1970s housing, with a newer pocket built after 2000. Four calls stand out:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Run Homeowners Call Us',
     whyParagraph:
-      'Most Pleasant Run homes are owner-occupied, and owners want a straight answer on repair or replace. Licensed, background-checked technicians, a flat-rate price you approve first, and financing if you decide to replace.',
+      'Most Pleasant Run homes are owner-occupied, and owners want a straight answer on repair or replace. Our licensed, background-checked technicians give you one, with a flat-rate price you approve first and financing if you decide to replace.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Pleasant Run?',
@@ -54,7 +54,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'Why is my Pleasant Run heat pump blowing cool air?',
-        a: 'In a dual fuel Pleasant Run house, the vents feel cooler when the gas furnace shuts off and the heat pump takes back over, since a heat pump delivers warm air rather than hot. That’s expected. Cold vents plus a frozen or silent outside unit, or a lit auxiliary heat light, mean a fault.',
+        a: 'In a dual fuel house in Pleasant Run, the vents feel cooler when the gas furnace shuts off and the heat pump takes back over, since a heat pump delivers warm air rather than hot. That change is expected and doesn’t mean anything is wrong. A fault shows up differently: cold vents paired with a frozen or silent outside unit, or a lit auxiliary heat light.',
       },
     ],
   },

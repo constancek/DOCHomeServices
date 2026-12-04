@@ -8,7 +8,7 @@ export const williamsburg: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Williamsburg. Who should book the heater service?',
-      a: 'The building owner. Send the request in writing. Ohio’s landlord law, ORC 5321.04, covers this in two places: (A)(4) on keeping supplied appliances fit and safe, (A)(6) on reasonable hot water. We service water heaters, not leases. If a single big heater serves the whole building, that’s up to management.',
+      a: 'The building owner should book it, so send the request in writing. Ohio’s landlord law, ORC 5321.04, covers this in two places: (A)(4) on keeping supplied appliances fit and safe, and (A)(6) on reasonable hot water. The same holds when a single big heater serves the whole building, since that equipment is up to management. We service water heaters, not leases.',
     },
     {
       q: 'I own several rentals around Williamsburg. Could you do them together?',
@@ -35,12 +35,12 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Williamsburg',
-        body: 'Storage tanks get the drain and anode work. Tankless heaters are descaled, a cleaning solution circulated through the heat exchanger and flushed out, and their inlet strainer is rinsed. Gas service is common in Williamsburg, so the burner and flue are often part of it; electric heaters get element and thermostat readings. Tankless belongs in a replacement conversation, if at all, and only if you raise it.',
+        body: 'Storage tanks get the drain and anode work. Tankless heaters are descaled instead, with a cleaning solution circulated through the heat exchanger and flushed out, and their inlet strainer is rinsed. Gas service is common in Williamsburg, so the burner and flue are often part of the visit, while electric heaters get element and thermostat readings. If you have a tank now, tankless belongs in a replacement conversation, if at all, and only if you raise it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Older cellars and small apartment buildings fill much of our calendar in Williamsburg. The company has been family owned since 1993, every technician is licensed and insured, and the flat price is yours to approve first.',
+      'Older cellars and small apartment buildings fill much of our calendar in Williamsburg, and every one of them gets a technician who is licensed and insured. The company has been family owned since 1993, and on each job the flat price is yours to approve first.',
     sharedFaqs: [
       {
         q: 'What does it cost to service a water heater in Williamsburg?',

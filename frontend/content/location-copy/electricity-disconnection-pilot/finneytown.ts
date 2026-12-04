@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Finneytown is mostly 1950s houses, and when the utility cuts one off, it stays dark until a licensed electrician repairs the owner’s side of the service and, on most jobs, an inspector approves the fix. Census figures date more than half the homes to the years 1940 to 1959, nearly every one a detached house, so plenty are still on the panel and meter socket the builder put in. An inspector has more to pick through on gear that old. Our price follows the diagnosis, in writing.',
   emergencyParagraph:
-    'In Finneytown, a cut service leaves the furnace cold, the air conditioner silent and the sump pump doing nothing. If the meter box has ripped loose from the siding, keep your distance. Any wire lying on a yard or street gets a 911 call, then one to Duke Energy Ohio. Weekend or weekday, most calls see an electrician that day.',
+    'In Finneytown, a cut service leaves the furnace cold, the air conditioner silent and the sump pump doing nothing, so the house starts losing ground the moment the power drops. If the meter box has ripped loose from the siding, keep your distance from it, and if any wire is lying on a yard or street, call 911 first and Duke Energy Ohio second. Weekend or weekday, most calls see an electrician that day.',
   commonIntro:
     'In the mostly 1950s houses around Finneytown, disconnections tend to start with one of these:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Finneytown',
-        body: 'People expect the utility to own everything on the outside wall. It owns two things, the overhead line and the meter. The socket box, the mast, the weatherhead, the cable down the wall and the panel all belong to whoever owns the house, which is why the bill for fixing them does too. Once a red tag goes on, nobody energises that equipment, however neat it looks after a cleanup. The tag comes off after a licensed electrician corrects the real fault and an inspector agrees. Keep the slip the utility left. Leave any meter lock as it is, because Ohio counts tampering with metering as a crime.',
+        body: 'People expect the utility to own everything on the outside wall, but it owns only two things, the overhead line and the meter. The socket box, the mast, the weatherhead, the cable down the wall and the panel all belong to whoever owns the house, which is why the bill for fixing them does too. Once a red tag goes on, nobody energizes that equipment, however neat it looks after a cleanup, and the tag comes off only after a licensed electrician corrects the real fault and an inspector agrees. Keep the slip the utility left. Leave any meter lock as it is, because Ohio counts tampering with metering as a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Finneytown',
-        body: 'Estates and slow sales leave some houses empty for a good while in Finneytown, and the utility may want the service looked over before it comes back. A quick inspection is enough for some. Others turn out to need a new panel, which we only say after looking. Since labour, permit and inspection cost the same whether we refit the old gear or fit a correctly sized new service, the written quote carries both numbers.',
+        body: 'Estates and slow sales leave some houses empty for a good while in Finneytown, and the utility may want the service looked over before it comes back. For some houses a quick inspection is enough, while others turn out to need a new panel, which we only say after looking. Since labor, permit and inspection cost the same whether we refit the old gear or fit a correctly sized new service, the written quote carries both numbers so you can compare them.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Disconnection Repair',
     whyParagraph:
-      'A dead service in winter means a cold furnace and a sump pump that can’t run, so these calls go first. Licensed electricians do the repair, file the permit, meet the inspector and agree a price with you up front.',
+      'A dead service in winter means a cold furnace and a sump pump that can’t run, so these calls go first. Our licensed electricians do the repair, file the permit and meet the inspector, and they settle the price with you up front.',
     sharedFaqs: [
       {
         q: 'How is disconnection repair priced in Finneytown?',

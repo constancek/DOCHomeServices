@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Sayler Park was Home City until 1911, and about half of its homes went up in 1939 or earlier, by Census figures. Wedged between steep hills and Route 50, the neighborhood is mostly detached houses, and their basements tend to be low, crossed by beams, walled in stone or block that holds damp, and lit by a few bare sockets on old wiring. Close to four homes in ten are rented. What sets the job is that ceiling and the circuit feeding it, so we check both and then quote.',
+    'Sayler Park was Home City until 1911, and about half of its homes went up in 1939 or earlier, by Census figures. Wedged between steep hills and Route 50, the neighborhood is mostly detached houses, close to four in ten of them rented. Their basements tend to be low and crossed by beams, walled in stone or block that holds damp, and lit by a few bare sockets on old wiring. Since that low ceiling and the circuit feeding it decide what the lighting job takes, we check both and then quote.',
   commonIntro:
     'Below the hills on the city’s far west edge, owners in Sayler Park call us about these.',
   localFaqs: [
     {
       q: 'Our basement in Sayler Park has stone walls and beams overhead. Which lights suit it?',
-      a: 'Flush fixtures listed for damp locations, set between the beams. Stone foundations hold moisture, so the rating matters, and the circuit may need GFCI protection. A hanging shade under a low beam just gets knocked. We plan each light around the beams and give you a price before any work starts.',
+      a: 'Flush fixtures listed for damp locations, set between the beams, suit it best. Stone foundations hold moisture, so the rating matters, and the circuit may need GFCI protection. A hanging shade under a low beam just gets knocked, which is why we plan each light around the beams and give you a price before any work starts.',
     },
     {
       q: 'Who arranges new basement lights for a rented house in Sayler Park?',
-      a: 'The landlord. Anything new, whether a fixture, a circuit or ceiling work, waits on the owner’s okay, while the tenant is still free to swap a burnt-out bulb. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. Lease questions stay with you.',
+      a: 'The landlord. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order, so anything new, whether a fixture, a circuit or ceiling work, waits on the owner’s okay. The tenant is still free to swap a burnt-out bulb. Lease questions stay with you.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Sayler Park',
-        body: 'Where beams break up a low cellar ceiling, as they do in many houses in Sayler Park, flush fixtures carry the load. Recessed housings or thin LED discs tuck between the joists, scatter light evenly and give up none of the headroom. LED holds its output steadily, needs less electricity than old bulbs and puts out little heat in a closed room, which suits a recessed plan. Each visit starts with how you use the space, then we check layout and height, pick spots, plan safe cable runs, install, test and confirm code. Before you call, try a fresh bulb and press reset on any tripped GFCI.',
+        body: 'Where beams break up a low cellar ceiling, as they do in many houses in Sayler Park, flush fixtures carry the load. Recessed housings or thin LED discs tuck between the joists, scatter light evenly and give up none of the headroom. LED holds its output steadily, needs less electricity than old bulbs and puts out little heat in a closed room, which suits a recessed plan. Each visit starts with how you use the space; then we check the layout and ceiling height, pick spots, plan safe cable runs, install, test and confirm the work meets code. If an existing basement light has simply gone dark, try a fresh bulb and press reset on any tripped GFCI before you call.',
       },
       {
         title: 'Basement Lighting Layouts in Sayler Park',
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Sayler Park',
-        body: 'Stone and block foundations often take on damp, so every fixture should be stamped for damp spots, and a GFCI breaker may have to sit on that line. Older houses here often run the cellar off one old circuit, which new lights can push too far. We open the panel, add a circuit where needed and explain the cost first. Inspection Bureau, Inc. (IBI) reviews and inspects Cincinnati electrical permits, and we pull one where the work needs it.',
+        body: 'Stone and block foundations often take on damp, so every fixture should be stamped for damp spots, and a GFCI breaker may have to sit on that line. The circuit itself is the other worry, since older houses here often run the cellar off one old circuit, which new lights can push too far. We open the panel, add a circuit where needed and explain the cost first, and because Inspection Bureau, Inc. (IBI) reviews and inspects Cincinnati electrical permits, we pull one with them where the work needs it.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Basement Lighting',

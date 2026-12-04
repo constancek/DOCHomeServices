@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Off Beechmont and Five Mile, most outdoor lighting in Forestville is yard work, since the houses already have builder carriage lights by the front door and garage and darkness past them. The median home dates to 1981 by Census count, and the 1980s and 1990s were the busiest building years, so lots run larger, with mulched beds, grown-in trees and a deck off the kitchen. Over a third of households rent. Nothing gets trenched until we have toured the yard with you, tested the circuit and agreed a flat price.',
+    'Off Beechmont and Five Mile, most outdoor lighting in Forestville is yard work, since the houses already have builder carriage lights by the front door and garage and darkness past them. The median home dates to 1981 by Census count, and the 1980s and 1990s were the busiest building years, so lots run larger, with mulched beds, grown-in trees and a deck off the kitchen. Over a third of households rent, and on those properties the owner signs off on the plan. Nothing gets trenched until we have toured the yard with you, tested the circuit and agreed a flat price.',
   commonIntro:
     'Anderson Township houses from the 1980s and 1990s make up most of our outdoor lighting calls in Forestville, and these four show up again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Forestville',
-        body: 'The builder carriage lights on a newer house are line-voltage and easy to upgrade, along with garage lights and motion floods at the back corners. The bigger change here usually happens in the yard, where a 12-volt transformer feeds walk lights to the front door, uplights in the trees, well lights set into the beds and step lights on the deck. Rain wrecks anything rated only for indoors within a season or so, which is why each fixture we hang is labeled for wet locations. LED keeps the draw low. When one light dies, look at the bulb, the timer or photocell and the GFCI first.',
+        body: 'The builder carriage lights on a newer house are line-voltage and easy to upgrade, along with garage lights and motion floods at the back corners. The bigger change here usually happens in the yard, where a 12-volt transformer feeds walk lights to the front door, uplights in the trees, well lights set into the beds and step lights on the deck. Rain wrecks anything rated only for indoors within a season or so, which is why each fixture we hang is labeled for wet locations, and each runs on LED to keep the draw low. When one light dies, look at the bulb, the timer or photocell and the GFCI first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Forestville',
@@ -44,7 +44,7 @@ export const forestville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of outdoor lighting in Forestville?',
-        a: 'Three things drive it. First is the fixture count and style, and whether those lights live on the house at line voltage or among the beds at low voltage. Second is distance, meaning how far cable travels, how much goes underground and whether a new circuit is needed. You see a flat rate first, with financing for qualifying homeowners.',
+        a: 'Two things drive it. First is the fixture count and style, and whether those lights live on the house at line voltage or among the beds at low voltage. Second is distance, meaning how far cable travels, how much goes underground and whether a new circuit is needed. You see a flat rate first, with financing for qualifying homeowners.',
       },
       {
         q: 'How long does an outdoor lighting installation in Forestville take?',

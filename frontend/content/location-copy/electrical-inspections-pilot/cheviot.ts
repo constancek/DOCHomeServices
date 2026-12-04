@@ -12,7 +12,7 @@ export const cheviot: LocationServiceCopy = {
     },
     {
       q: 'I rent in Cheviot and an outlet sparks. Who should call you?',
-      a: 'Flip off the breaker feeding that outlet, then tell your landlord in writing. Under Ohio Revised Code 5321.04 (A)(4), landlords must keep the electrical fixtures they provide in good and safe working order. Booking us is the owner’s or manager’s job. We inspect wiring, not leases.',
+      a: 'Flip off the breaker feeding that outlet, then tell your landlord in writing. Under Ohio Revised Code 5321.04 (A)(4), landlords must keep the electrical fixtures they provide in good and safe working order, so the repair is the owner’s to arrange and booking us is the owner’s or manager’s job. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Cheviot?',
-        body: 'The findings drive this, not the year the house went up. Lots of 1920s houses in Cheviot were updated along the way, and they may need nothing bigger than a breaker, a few tightened terminals or some GFCI receptacles. A panel that is crammed full, running hot or undersized gets swapped. Where cloth or knob-and-tube cable still carries most rooms, we put a rewire quote beside the targeted repairs. Duke Energy Ohio looks after the meter; our side starts at the meter base. Either way the report stays with you.',
+        body: 'The findings drive this, not the year the house went up. Lots of 1920s houses in Cheviot were updated along the way, and they may need nothing bigger than a breaker, a few tightened terminals or some GFCI receptacles. A panel that is crammed full, running hot or undersized gets swapped. Where cloth or knob-and-tube cable still carries most rooms, we put a rewire quote beside the targeted repairs so you can compare them. None of that work touches the meter, which Duke Energy Ohio looks after; our side starts at the meter base. Whichever route you take, the report stays with you.',
       },
     ],
     whyTitle: 'Why Cheviot Homeowners and Landlords Call Us',
@@ -40,7 +40,7 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is an electrical inspection in Cheviot priced?',
-        a: 'You get a flat figure up front. House size and purpose set it, so a two-family being listed needs more checking than a small single home about to get a dryer circuit. No overtime fees, and financing covers repairs if you want it.',
+        a: 'You get a flat figure up front. House size and purpose set it, so a two-family being listed needs more checking than a small single home about to get a dryer circuit. There are no overtime fees on top of that figure, and financing covers any repairs if you want it.',
       },
       {
         q: 'What will the inspection check?',

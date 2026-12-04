@@ -27,24 +27,24 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Avondale',
-        body: 'Common halls and stairs in older buildings around Avondale stay lit almost nonstop, and that is where LED earns its keep. Current crossing a semiconductor chip makes the light, with no glowing filament, so little energy leaves as heat, the meter slows and lamps go years between changes. Inside a flat, check the lamp, the switch and the breaker whenever one light stops. For a unit or corridor that feels dim, our electrician reviews the layout, proposes fixtures and spacing, maps connections, installs, judges the brightness and confirms code.',
+        body: 'Common halls and stairs in older buildings around Avondale stay lit almost nonstop, and that is where LED earns its keep. Current crossing a semiconductor chip makes the light, with no glowing filament, so little energy leaves as heat, the meter slows and lamps go years between changes. When a single light stops inside a flat, check the lamp, the switch and the breaker first. For a unit or corridor that feels dim overall, our electrician reviews the layout, proposes fixtures and spacing, maps connections, installs, judges the brightness and confirms code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Avondale',
-        body: 'Knob dimmers from the filament years were built for a heavier load, so LEDs on them growl or pulse. A dimmer rated for LED fixes that, quick work rather than a hidden fault. Pre-war buildings here may also need boxes, switches or brittle cable brought to present code before anything new is hung, and a flat kitchen or basement laundry gaining light might want its own circuit. Inside the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull one where needed. Wiring costs get your sign-off first.',
+        body: 'Knob dimmers from the filament years were built for a heavier load, so LEDs on them growl or pulse. A dimmer rated for LED fixes that, and it is quick work rather than a hidden fault. Pre-war buildings here may also need boxes, switches or brittle cable brought to present code before anything new is hung, and a flat kitchen or basement laundry gaining light might want its own circuit. Inside the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull one where needed. Any of that wiring work is priced for your sign-off first.',
       },
       {
         title: 'LED Color Temperature by Room in Avondale',
-        body: 'In a flat in Avondale, bedrooms and front rooms settle down under 2700K lamps. A kitchen wants crisper light, ideally with high color rendering so greens on the cutting board look fresh, not grey. Corridors and stairwells need even, steady light above all, so every tread is visible, and a dimmer helps in a living room used late into the night.',
+        body: 'In a flat in Avondale, bedrooms and front rooms settle down under 2700K lamps. A kitchen wants crisper light, ideally with high color rendering so greens on the cutting board look fresh, not gray. Corridors and stairwells need even, steady light above all, so every tread is visible, and in a living room used late into the night, a dimmer lets you bring the level down.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Avondale Choose Us for LED Lighting',
     whyParagraph:
-      'Owners and managers in Avondale get licensed electricians who test fixtures, dimmers and feeds before pricing, swap controls that fight LED and run recessed or cabinet cable to code. Flat figures come before work.',
+      'Owners and managers in Avondale get licensed electricians who test fixtures, dimmers and feeds before pricing. They swap controls that fight LED and run recessed or cabinet cable to code, and the flat figure comes before any work.',
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Avondale?',
-        a: 'Lamps and fixtures are cheap now, so a quote covers mostly labor and cable. Recessed housings, cabinet strips, a fresh circuit and knob dimmers that won’t run LED are the common items. Fixture count, lighting style and how involved the building is set one flat figure upfront. Financing suits qualifying homeowners.',
+        a: 'Lamps and fixtures are cheap now, so a quote covers mostly labor and cable. The common items are recessed housings, cabinet strips, a fresh circuit and swapping out knob dimmers that won’t run LED. Fixture count, lighting style and how involved the building is set one flat figure upfront, and financing suits qualifying homeowners who want to spread that figure out.',
       },
       {
         q: 'Why do new LEDs buzz or flicker in older buildings in Avondale?',

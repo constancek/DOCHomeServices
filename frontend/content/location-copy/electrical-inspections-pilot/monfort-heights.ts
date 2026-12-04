@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Monfort Heights has houses from nearly every decade of the last century and this one, and the inspection changes with them. Census figures show a median of 1975, yet 10.0% of homes predate 1940 and 23.4% went up in 2000 or later. In the prewar houses we look for ungrounded receptacles and fuse boxes. Newer subdivisions usually check out fine and get booked for a sale or a big appliance. Apartment buildings add landlords to the mix. Fixes are priced before work starts.',
+    'Monfort Heights has houses from nearly every decade of the last century and this one, and the inspection changes with them. Census figures show a median of 1975, yet 10.0% of homes predate 1940 and 23.4% went up in 2000 or later. In the prewar houses we look for ungrounded receptacles and fuse boxes, while the newer subdivisions usually check out fine and get booked ahead of a sale or a big appliance. Apartment buildings add landlords to the mix, and whoever books, fixes are priced before work starts.',
   commonIntro:
     'Monfort Heights mixes prewar houses, newer subdivisions and apartment buildings, so findings vary. The usual ones:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const monfortHeights: LocationServiceCopy = {
     },
     {
       q: 'Who does the permit inspection for electrical work in Monfort Heights?',
-      a: 'The area is unincorporated Green Township, where Inspection Bureau, Inc. (IBI) issues electrical permits and inspects permitted jobs. Their check is limited to that work. Ours covers the entire house and comes with findings on paper. Where a fix needs a permit, we apply and book IBI.',
+      a: 'Inspection Bureau, Inc. (IBI) does. The area is unincorporated Green Township, where IBI issues electrical permits and inspects permitted jobs, but their check is limited to that work. Ours covers the entire house and comes with findings on paper, and where a fix needs a permit, we apply and book IBI.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Rule out the simple stuff before booking. Reset any tripped GFCI receptacle in the kitchen, baths, garage or outdoors, since one can take down several others. A breaker that tripped once and then held, a burned-out bulb, or a lamp outlet on a wall switch is not a wiring fault. A newer Monfort Heights house that a home inspector passed usually doesn’t need us. Book when the home has fuses or two-slot outlets, lights flicker in several rooms, or a sale, purchase or heat pump is on the calendar.',
+        body: 'Rule out the simple stuff before booking. Reset any tripped GFCI receptacle in the kitchen, baths, garage or outdoors, since one can take down several others. A breaker that tripped once and then held, a burned-out bulb, or a lamp outlet on a wall switch is not a wiring fault. A newer house in Monfort Heights that a home inspector passed usually doesn’t need us. Book when the home has fuses or two-slot outlets, lights flicker in several rooms, or a sale, purchase or heat pump is on the calendar.',
       },
       {
         title: 'Inspection, Repair or Rewire in Monfort Heights?',
-        body: 'Go by what turns up, not by the house’s age alone. In most Monfort Heights homes the findings are repairs: a loose connection, a breaker on its way out, receptacles missing GFCI protection. A panel too small to run electric heat plus central air, or one that’s simply worn out, gets replaced. Rewiring only comes up when cloth or knob-and-tube cable runs through much of an older house, and then we quote it next to the smaller fixes so you can weigh both. The report is yours, and you pick who does the work.',
+        body: 'Go by what turns up, not by the house’s age alone. In most homes in Monfort Heights the findings are repairs: a loose connection, a breaker on its way out, receptacles missing GFCI protection. A panel too small to run electric heat plus central air, or one that’s simply worn out, gets replaced. Rewiring only comes up when cloth or knob-and-tube cable runs through much of an older house, and then we quote it next to the smaller fixes so you can weigh both. The report is yours, and you pick who does the work.',
       },
     ],
     whyTitle: 'Why Monfort Heights Residents Call Us',

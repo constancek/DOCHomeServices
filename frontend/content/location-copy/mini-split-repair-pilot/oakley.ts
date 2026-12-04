@@ -29,16 +29,16 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Swap the remote’s batteries, since they fade without warning, and make sure the mode isn’t stuck on fan. A tripped breaker in the panel, or a disconnect someone yanked at the side of the house, will shut the whole thing down. Under the head’s front flap sit mesh filters; give them a rinse and a full dry. Following a power cut, a breaker left off for a little while often resets the board. Dripping, frosted copper, a rattle or musty odor from the head, or an outdoor fan that won’t move are our department. We find the fault, quote it and check every room.',
+        body: 'Swap the remote’s batteries, since they fade without warning, and make sure the mode isn’t stuck on fan. A tripped breaker in the panel, or a disconnect someone yanked at the side of the house, will shut the whole thing down, so check both. Under the head’s front flap sit mesh filters; give them a rinse and a full dry before they go back. Following a power cut, leaving the breaker off for a little while often resets the board. Past those checks, dripping, frosted copper, a rattle or musty odor from the head, or an outdoor fan that won’t move are our department, and we find the fault, quote it and check every room.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Oakley',
-        body: 'The bungalow may be close to a century old, and the mini-split in its attic probably isn’t, so its sticker is what to read. Oil at a flare nut, a fan motor starting to whine, a dusty coil or a drain pump clogged with slime are repairs on a younger system. When the compressor has quit, refrigerant keeps leaking from the coil, the part is out of production or the breakdowns keep coming, a replacement price goes next to the repair price. Units that stood in the July floodwater may join them. You choose. Inside Cincinnati, we pull the mechanical permit from the Department of Buildings & Inspections.',
+        body: 'The bungalow may be close to a century old, and the mini-split in its attic probably isn’t, so its sticker is what to read. Oil at a flare nut, a fan motor starting to whine, a dusty coil or a drain pump clogged with slime are repairs on a younger system. When the compressor has quit, refrigerant keeps leaking from the coil, the part is out of production or the breakdowns keep coming, a replacement price goes next to the repair price, and units that stood in the July floodwater may join them. Either way, you choose. Inside Cincinnati, we pull the mechanical permit from the Department of Buildings & Inspections.',
       },
     ],
     whyTitle: 'Why Residents in Oakley Choose Us for Mini-Split Repair',
     whyParagraph:
-      'In Oakley, 1930s bungalows share streets with newer apartment buildings, and we fix ductless systems in both. Our technicians are licensed and background-checked, weekends cost no more, and the flat rate gets your okay before any work.',
+      'In Oakley, 1930s bungalows share streets with newer apartment buildings, and we fix ductless systems in both. The technicians who come out are licensed and background-checked, weekends cost no more than weekdays, and you okay the flat rate before any work starts.',
     sharedFaqs: [
       {
         q: 'What decides the price of a mini-split repair in Oakley?',
@@ -50,7 +50,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Why is my mini-split dripping inside or blowing air that isn’t cold?',
-        a: 'Most indoor drips come from a plugged drain line or pump, or from screens so dusty the coil freezes, then thaws onto the wall. For air that isn’t cold, check the remote’s mode and wash the screens. Still warm after that points to a refrigerant leak or a failed part. With ice on the copper, turn it off.',
+        a: 'Most indoor drips come from a plugged drain line or pump, or from screens so dusty the coil freezes and then thaws onto the wall. Air that isn’t cold starts with the same screens: check the remote’s mode and wash them. If it still blows warm after that, a refrigerant leak or a failed part is the likely cause. If ice has formed on the copper lines, turn the unit off.',
       },
     ],
   },

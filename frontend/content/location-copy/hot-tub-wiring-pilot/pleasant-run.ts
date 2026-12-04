@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Pleasant Run',
-        body: 'Around Pleasant Run, handy owners build decks and finish rec rooms, yet spa wiring is a job we’d steer anyone away from. It involves opening the panel, adding a dedicated GFCI breaker, mounting a disconnect, bonding the metal near the tub and passing an inspection. Water sitting next to 240 volts is the exact hazard those code rules target. Get it wrong and you see nuisance trips, ruined pumps, heaters and control boards, and current where people sit. Our electricians get breaker sizing, the load math, the GFCI, grounding and bonding right the first time.',
+        body: 'Around Pleasant Run, handy owners build decks and finish rec rooms, yet spa wiring is a job we’d steer anyone away from doing themselves. It involves opening the panel, adding a dedicated GFCI breaker, mounting a disconnect, bonding the metal near the tub and passing an inspection, and each step has a reason behind it: water sitting next to 240 volts is the exact hazard those code rules target. Get any of it wrong and you see nuisance trips, ruined pumps, heaters and control boards, or current where people sit. Our electricians get breaker sizing, the load math, the GFCI, grounding and bonding right the first time, so the tub passes inspection and stays safe to use.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Pleasant Run',
-        body: 'Around Pleasant Run, spas mostly sit on a concrete patio or a wood deck, taking rain, ice and July sun. Our fittings and conduit are rated for outdoor use, so moisture stays out in every season. You can see the disconnect from the tub, though it stands a safe step away. Every metal part near the spa gets bonded, and Inspection Bureau, Inc. signs off on the work.',
+        body: 'Around Pleasant Run, spas mostly sit on a concrete patio or a wood deck, taking rain, ice and July sun. Our fittings and conduit are rated for outdoor use, so moisture stays out in every season. The disconnect is placed where you can see it from the tub, though it stands a safe step away, and every metal part near the spa gets bonded before Inspection Bureau, Inc. signs off on the work.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Hot Tub Wiring',

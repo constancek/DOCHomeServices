@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'In Highland Heights, close to half the homes sit in buildings of five or more units, so plenty of panel calls come from owners and managers. Census figures put the median home at 1985, and about two in three homes heat with electricity, which leans hard on a panel through January. Houses from the 1960s and 1970s often have boxes too cramped for a condenser plus an electric stove. We test the breakers, feeders and meter base, say so when one breaker solves it, and quote before starting.',
   emergencyParagraph:
-    'A burnt smell, a crackling or hot box, black marks, sparks, or a breaker that trips again right away is a call to make now. If water has dripped on the panel, don’t touch it. Kill the breaker only from dry footing. Smoke means leave and phone 911. We come the same day on most calls, Saturdays and Sundays included.',
+    'A burnt smell, a crackling or hot box, black marks, sparks, or a breaker that trips again right away is a call to make now. If water has dripped on the panel, don’t touch it, and kill the breaker only from dry footing. If there’s smoke, leave and phone 911. We come the same day on most calls, Saturdays and Sundays included.',
   commonIntro:
     'From apartment buildings to split-levels in Highland Heights, these signs lead owners and managers to call.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Highland Heights',
-        body: 'Electric heat dominates in Highland Heights, so a panel with headroom keeps baseboards, the stove and the dryer from fighting each other on the coldest nights. Older houses from the 1960s and 1970s get space for a condenser, a heat pump or a garage charger. Building owners get a printed circuit directory in every unit, which means fewer trips when a tenant loses a bedroom outlet. Any leftover fuses go. On a sale, the buyer’s inspector looks at each panel, and current ones keep that section brief.',
+        body: 'Electric heat dominates in Highland Heights, so a panel with headroom keeps baseboards, the stove and the dryer from fighting each other on the coldest nights. Older houses from the 1960s and 1970s also get space for a condenser, a heat pump or a garage charger, and any leftover fuses come out in the swap. Building owners get a printed circuit directory in every unit, which means fewer trips when a tenant loses a bedroom outlet. On a sale, the buyer’s inspector looks at each panel, and current ones keep that section of the report brief.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Highland Heights',
-        body: 'Age alone tells us little, so we let the inspection decide. A breaker past its prime, a lug that loosened and cooked, or a single faulty heat circuit is a repair, and the existing box stays. Fuses, a panel with no room for what the unit needs, burn or heat marks on the bus, or a line of breakers no supplier carries means a replacement. You get both numbers and choose. Before booking, cycle the tripped breaker fully off and on, and test the GFCI buttons in the bathroom and kitchen and on the balcony.',
+        body: 'Age alone tells us little, so we let the inspection decide. A breaker past its prime, a lug that loosened and cooked, or a single faulty heat circuit is a repair, and the existing box stays. Fuses, a panel with no room for what the unit needs, burn or heat marks on the bus, or a line of breakers no supplier carries means a replacement. You get both numbers and choose between them. Some trips turn out simpler than they look, so before booking, cycle the tripped breaker fully off and on, and test the GFCI buttons in the bathroom and kitchen and on the balcony.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Highland Heights',
-        body: 'We size each panel from a load count that includes the electric heat and anything an owner plans to add, rather than mirroring the box being removed. A damaged meter base or service line adds to the scope, and that shows up in the quote. Duke Energy Kentucky disconnects and reconnects the power for the swap. Permit and inspection are part of our job.',
+        body: 'We size each panel from a load count that includes the electric heat and anything an owner plans to add, rather than mirroring the box being removed. If the meter base or service line is damaged, that adds to the scope and shows up in the quote. For the swap itself, Duke Energy Kentucky disconnects and reconnects the power, while the permit and inspection are part of our job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Electrical Panel Replacement',

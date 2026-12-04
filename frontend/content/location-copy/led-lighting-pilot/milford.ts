@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Milford',
-        body: 'A kitchen in an older house in Milford may have its ceiling light, outlets and switch hanging off one circuit, so new under-cabinet runs or recessed housings sometimes call for a dedicated circuit. Dimmers sized for incandescent bulbs, a much heavier load, buzz or flicker once LED goes in, and an LED-compatible dimmer is a small change that fixes it. Tired fixtures, switches or wiring get updated where the new lights need it. For city addresses, National Inspection Corporation (NIC) administers electrical permits, and we pull the permit where one is needed. Wiring is priced and approved before work.',
+        body: 'A kitchen in an older house in Milford may have its ceiling light, outlets and switch hanging off one circuit, so new under-cabinet runs or recessed housings sometimes call for a dedicated circuit. The dimmer matters too, since dimmers sized for incandescent bulbs, a much heavier load, buzz or flicker once LED goes in, and an LED-compatible dimmer is a small change that fixes it. Where the new lights need it, tired fixtures, switches or wiring get updated along the way. For city addresses, National Inspection Corporation (NIC) administers electrical permits, and we pull the permit where one is needed, with all of the wiring priced and approved by you before work begins.',
       },
       {
         title: 'LED Color Temperature by Room in Milford',
-        body: 'Over a counter in Milford, 3000K paired with a high-CRI lamp shows onions, steak and wood grain in their real colors instead of grey. Family rooms and bedrooms want warmer light, softened further by a dimmer rated for LED. Garages and basement workbenches can go to 4000K or above, a cool white that is great for detail and much too harsh beside a sofa.',
+        body: 'Color temperature should follow what each room is for. Over a counter in Milford, 3000K paired with a high-CRI lamp shows onions, steak and wood grain in their real colors instead of gray. Family rooms and bedrooms want warmer light for the evening, softened further by a dimmer rated for LED. Garages and basement workbenches can go to 4000K or above, a cool white that is great for detail and much too harsh beside a sofa.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the cost of LED lighting in Milford?',
-        a: 'By the labor and wiring, since the fixtures themselves are cheap these days. Recessed housings, under-cabinet runs, an added circuit or dimmers that have to change for LED make up most of it, together with fixture count, lighting type and how awkward the install is. The flat rate comes first, and qualifying homeowners can use financing.',
+        a: 'By the labor and wiring, since the fixtures themselves are cheap these days. Recessed housings, under-cabinet runs, an added circuit or dimmers that have to change for LED make up most of it, together with fixture count, lighting type and how awkward the install is. All of that goes into one flat rate you see before we start, and qualifying homeowners can use financing.',
       },
       {
         q: 'Why have my new LED bulbs started flickering in an older house in Milford?',

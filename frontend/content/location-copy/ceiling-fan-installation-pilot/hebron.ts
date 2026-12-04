@@ -27,15 +27,15 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Hebron',
-        body: 'Great rooms in the 2000s houses are large and tall, so pick a broad blade span and a rod long enough to put the fan down in the room rather than up in the peak. A bedroom with a standard ceiling takes a hugger mount, and a home office or nursery a smaller span. The covered porch needs a weather-rated fan. Read the airflow rating on the box, since a higher one moves more air. When the bedroom fan doubles as the only light, choose a model with a light kit so you don’t have to add a fixture later.',
+        body: 'Great rooms in the 2000s houses are large and tall, so pick a broad blade span and a rod long enough to put the fan down in the room rather than up in the peak. Smaller rooms call for the opposite: a bedroom with a standard ceiling takes a hugger mount, and a home office or nursery a smaller span. The covered porch needs a weather-rated fan. Whatever the room, read the airflow rating on the box, since a higher one moves more air. When the bedroom fan doubles as the only light, choose a model with a light kit so you don’t have to add a fixture later.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Hebron',
-        body: 'Some of this is yours. Snug the screws through each blade and the bracket, then add the self-stick weights from the fan’s balancing packet. Try a fresh battery when the remote goes quiet, and check the chain and wall switch before you suspect the motor. Turn the direction slider over each spring and fall. Anything up in a two-story great room is our job, and so are boxes not rated for fans, new wiring or switches, and a fan that hums, smells hot or flickers the lights. Recessed Lighting is ours too.',
+        body: 'Some of this is yours. If the fan wobbles, snug the screws through each blade and the bracket, then add the self-stick weights from the fan’s balancing packet. When the remote goes quiet, try a fresh battery, and check the chain and wall switch before you suspect the motor. The direction slider is yours to turn over each spring and fall. Anything up in a two-story great room is our job, and so are boxes not rated for fans, new wiring or switches, and a fan that hums, smells hot or flickers the lights. Recessed Lighting is ours too, for rooms that need light beyond what the fan gives.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Hebron',
-        body: 'In a two-story great room, warm air rises to the peak and the sofa sits in the cool layer below. Flip the fan to reverse once the heat comes on and keep it slow, and it rolls that warmth down the walls. About a third of homes here heat with electricity, and whether yours has a heat pump or a gas furnace, it gets a little break. A properly balanced fan is safe in any season.',
+        body: 'In a two-story great room, warm air rises to the peak and the sofa sits in the cool layer below. Flip the fan to reverse once the heat comes on and keep it slow, and it rolls that warmth down the walls to where you sit. About a third of homes here heat with electricity, and whether yours has a heat pump or a gas furnace, it gets a little break. A properly balanced fan is safe in any season.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should a ceiling fan installation cost in Hebron?',
-        a: 'You get a flat rate once we’ve checked the box. A fan-rated box under a standard ceiling is the simple case. Two-story height, fresh wiring or a new switch, and an outdoor-rated porch model each add work, and the quote shows it. Qualifying homeowners can finance it, useful when the fan comes with new lighting.',
+        a: 'You get a flat rate once we’ve checked the box. A fan-rated box under a standard ceiling is the simple case, and the price climbs from there: two-story height, fresh wiring or a new switch, and an outdoor-rated porch model each add work, and the quote shows it. Qualifying homeowners can finance it, useful when the fan comes with new lighting.',
       },
       {
         q: 'Is a fan in a two-story great room safe once it’s up?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Moisture comes first in Withamsville, because how wet a basement gets decides what rating every fixture down there needs. Census figures show two building booms, the 1940s and 1950s and then the 1980s and 1990s, giving a 1980 median. Postwar houses often have block basements finished years later on the original lighting circuit; the later ones have poured walls with bare joists or a quick builder finish. Roughly half of homes are rented. We check walls, ceiling and circuit, then quote a flat price.',
+    'Moisture comes first in Withamsville, because how wet a basement gets decides what rating every fixture down there needs. Census figures show two building booms, the 1940s and 1950s and then the 1980s and 1990s, giving a 1980 median, and each era left a different kind of basement. Postwar houses often have block basements finished years later on the original lighting circuit; the later ones have poured walls with bare joists or a quick builder finish. Roughly half of homes are rented, so the person approving the work is often an owner rather than whoever uses the basement. We check walls, ceiling and circuit, then quote a flat price.',
   commonIntro:
     'These are the four requests we hear most from homeowners and landlords around Ohio Pike in Withamsville.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const withamsville: LocationServiceCopy = {
     },
     {
       q: 'I own a rental duplex in Withamsville. What am I responsible for in the basement?',
-      a: 'Any light fixture you supplied. In Ohio, ORC 5321.04 (A)(4) has the landlord keep provided electrical fixtures safe and working. Lease disputes are outside our trade; wiring is in it. Tenants can swap bulbs, while new fixtures or circuits wait for your approval and your call to schedule.',
+      a: 'You’re responsible for any light fixture you supplied, since in Ohio, ORC 5321.04 (A)(4) has the landlord keep provided electrical fixtures safe and working. Tenants can swap bulbs, while new fixtures or circuits wait for your approval and your call to schedule. Our trade is the wiring, so lease disputes stay outside what we handle.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Withamsville',
-        body: 'Finished basements in Withamsville often lose headroom to ductwork and soffits, and a bulky fixture eats the rest. Recessed housings slide up into the drywall, keep the ceiling plane clean and spread light without glare spots. LED is the right partner for them, since its brightness stays even, it draws less from the meter than older bulbs, it seldom needs replacing and it gives off very little warmth in a closed room. A job runs from how the room gets used to layout and clearance, can placement, wiring, install, a brightness test and a code check. If one light goes out, press reset on any tripped GFCI first.',
+        body: 'Finished basements in Withamsville often lose headroom to ductwork and soffits, and a bulky fixture eats the rest. Recessed housings slide up into the drywall, keep the ceiling plane clean and spread light without glare spots. LED is the right partner for them, since its brightness stays even, it draws less from the meter than older bulbs, it seldom needs replacing and it gives off very little warmth in a closed room. Each job runs in order from how the room gets used to layout and clearance, can placement, wiring, install, a brightness test and a code check. Once the lights are in, if one goes out, press reset on any tripped GFCI first.',
       },
       {
         title: 'Basement Lighting Layouts in Withamsville',
-        body: 'Lots of basements here pair a family room with a laundry or utility side, so the plan is layered. Recessed cans cover the living end evenly, a few adjustable accents pick out the television or a game table, and a focused task light hangs over a desk or craft bench. LED tape under shelving brightens the storage wall, and the utility side gets a sturdy fixture of its own. Bare joists in an unfinished basement wire faster than drywall or a drop ceiling we must work above or open. Most installs are done within a day.',
+        body: 'Lots of basements here pair a family room with a laundry or utility side, so the plan is layered. Recessed cans cover the living end evenly, a few adjustable accents pick out the television or a game table, and a focused task light hangs over a desk or craft bench. LED tape under shelving brightens the storage wall, and the utility side gets a sturdy fixture of its own. How long it takes depends on the ceiling, since bare joists in an unfinished basement wire faster than drywall or a drop ceiling we must work above or open, but most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Withamsville',

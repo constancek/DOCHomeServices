@@ -18,7 +18,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     },
     {
       q: 'Would my homeowners policy pay for a sewer backup in Arlington Heights?',
-      a: 'Only when it includes a sewer or water backup endorsement, a rider that plenty of standard policies leave off. Read the fine print now, while the basement is dry. We photograph and video the cause, so the owner has records to file with.',
+      a: 'Only when it includes a sewer or water backup endorsement, a rider that plenty of standard policies leave off. Read the fine print now, while the basement is dry, because learning about a missing rider after the water comes up is too late. If a claim does come, we photograph and video the cause, so the owner has records to file with.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Arlington Heights',
-        body: 'Roots are the headline cause in Arlington Heights. With most houses dating from before 1940, laterals are clay or cast iron, and a root needs only a seam the width of a hair. Iron that old also scales and cracks inside until a section caves in. Where soil has settled, a sag forms, holds water and gathers waste. In the doubles and small multi-unit buildings, several kitchens add grease to one line. Now and then the public main is the culprit. Each cause has its own repair, so the camera comes first.',
+        body: 'Roots are the headline cause in Arlington Heights. With most houses dating from before 1940, laterals are clay or cast iron, and a root needs only a seam the width of a hair. Iron that old also scales and cracks inside until a section caves in. Where soil has settled, a sag forms, holds water and gathers waste. In the doubles and small multi-unit buildings, several kitchens add grease to one line, and now and then the public main turns out to be the culprit instead. Each cause has its own repair, so the camera comes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Arlington Heights',
-        body: 'Through the cleanout we feed a camera, and the picture on our screen is the one you see. A cutting cable frees the roots, a jetter rinses off what they leave, and the camera then rolls over the old pipe behind the blockage a second time. If clay or iron has truly given out, you get a written flat-rate price before a spade touches soil. Pipe that still keeps its shape can often be lined, and a parted or collapsed length is replaced. You hear which side of the property line the defect lies on and get the stills and recording.',
+        body: 'Through the cleanout we feed a camera, and the picture on our screen is the one you see. A cutting cable frees the roots, a jetter rinses off what they leave, and the camera then rolls over the old pipe behind the blockage a second time to judge its condition. Pipe that still keeps its shape can often be lined, while a parted or collapsed length is replaced, and if clay or iron has truly given out, you get a written flat-rate price before a spade touches soil. Either way you hear which side of the property line the defect lies on and get the stills and recording.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Arlington Heights',
@@ -54,7 +54,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'What will it cost to fix a sewer backup in Arlington Heights?',
-        a: 'That rests on the cause. Cutting roots from a sound clay lateral is small next to replacing a collapsed iron section. Any phone figure would change once we saw the line, so we camera it and give a written flat rate for approval before work. Qualifying homeowners can finance.',
+        a: 'That rests on the cause, since cutting roots from a sound clay lateral is small next to replacing a collapsed iron section. Any phone figure would change once we saw the line, so we camera it first and give a written flat rate for approval before work. If the answer turns out to be the bigger job, qualifying homeowners can finance.',
       },
       {
         q: 'Does sewer repair in Arlington Heights mean digging up the yard?',

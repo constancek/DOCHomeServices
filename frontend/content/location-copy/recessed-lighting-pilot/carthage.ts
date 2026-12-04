@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Around Carthage, most recessed lights we put in go into houses older than anyone living there. Census figures show 757 of the 1,105 homes in the neighborhood were built in 1939 or earlier, and 672 are single detached houses off Vine Street. In those houses the ceilings are often plaster, the top floor may have only a crawl space above, and most rooms were wired for one light in the middle. We set the layout and the price before cutting.',
+    'Around Carthage, most recessed lights we put in go into houses older than anyone living there. Census figures show 757 of the 1,105 homes in the neighborhood were built in 1939 or earlier, and 672 are single detached houses off Vine Street. In those houses the ceilings are often plaster, the top floor may have only a crawl space above, and most rooms were wired for one light in the middle. Each of those things affects where the cans can sit and how cable reaches them, so we set the layout and the price before cutting.',
   commonIntro:
     'Carthage is mostly prewar houses and doubles, with plenty of renters. These four recessed lighting jobs come up most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Carthage',
-        body: 'People here usually call about a kitchen that’s dark at the counters, a living room lit by one fixture and two lamps, or a dated light they’d rather replace with a clean ceiling. A planned layout is what makes recessed lighting work. Too much space between lights leaves dark zones, and too little leaves the room washed out. Light belongs over the stove and sink, beside the armchair and down the stairs. Our visit starts with the room and its plaster, then the layout, a housing chosen for that ceiling, the wiring, the install and a brightness check. You’ll know how many fixtures the room calls for before we cut.',
+        body: 'People here usually call about a kitchen that’s dark at the counters, a living room lit by one fixture and two lamps, or a dated light they’d rather replace with a clean ceiling. In each case a planned layout is what makes recessed lighting work, because too much space between lights leaves dark zones and too little leaves the room washed out. Light belongs over the stove and sink, beside the armchair and down the stairs. Our visit starts with the room and its plaster, then moves to the layout, a housing chosen for that ceiling, the wiring, the install and a brightness check, and you’ll know how many fixtures the room calls for before we cut.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Carthage',
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Carthage',
-        body: 'A 1920s kitchen in Carthage gets strong, even light across the counters from a short run of LED cans. Damp-rated fixtures go in the bathroom. A basement that sat dim and unused turns into a workshop or laundry room you can actually see in. Stairs and halls get light from top to bottom. The fixtures run for years before needing attention and use less power than incandescent bulbs.',
+        body: 'A 1920s kitchen in Carthage gets strong, even light across the counters from a short run of LED cans, and the same fixtures help the rest of the house. Damp-rated ones go in the bathroom, and a basement that sat dim and unused turns into a workshop or laundry room you can actually see in. Stairs and halls get light from top to bottom. Once in, the fixtures run for years before needing attention and use less power than incandescent bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const carthage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of recessed lights in Carthage?',
-        a: 'The layout comes first, and then a flat rate. That figure follows the fixture count, how hard the ceiling is to get into and how much cable the job takes. Old plaster that must stay intact asks more of us than a room already opened for a renovation. Qualifying homeowners can finance.',
+        a: 'We draw up the layout first, then give a flat rate that follows the fixture count, how hard the ceiling is to get into and how much cable the job takes. Old plaster that must stay intact asks more of us than a room already opened for a renovation, and that difference shows in the figure. Qualifying homeowners can finance the total.',
       },
       {
         q: 'Can recessed lights be put in an old bathroom ceiling?',

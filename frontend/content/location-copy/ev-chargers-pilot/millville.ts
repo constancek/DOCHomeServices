@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Nearly nine in ten homes in Millville are detached houses, and more than half went up before 1960, Census figures show. Services that old can be small, with little slack for a 240-volt circuit, and half the village heats with electricity besides. A panel that sat in water when Indian Creek flooded basements in March 2026 gets inspected before anything new goes on it. We read the panel and work the load math, tell you if Level 1 will do, and quote before a wire goes in.',
+    'Nearly nine in ten homes in Millville are detached houses, and more than half went up before 1960, Census figures show. Services that old can be small, with little slack for a 240-volt circuit, and half the village heats with electricity besides, which eats into whatever room is left. Floodwater adds one more check, since any panel that sat in water when Indian Creek flooded basements in March 2026 gets inspected before anything new goes on it. With that settled, we read the panel and work the load math, tell you if Level 1 will do, and quote before a wire goes in.',
   commonIntro:
     'Older detached houses fill the village, and charger calls from Millville tend to start with one of these four.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Millville',
-        body: 'Plenty of people in this village can skip us. With a short daily round trip and a working outlet within reach of the car, the 120-volt cord in the cargo bay keeps pace, unhurried but adequate. Commuting toward Cincinnati, or two EVs at the house, is the point where Level 2 on a dedicated 240-volt line earns its place. Two checks come first. Confirm nothing else in the house hangs off that outlet’s circuit, and keep the cord away from extension cords and any tired receptacle that feels loose or warm. Curb parking usually rules out a home charger.',
+        body: 'Plenty of people in this village can skip us. With a short daily round trip and a working outlet within reach of the car, the 120-volt cord in the cargo bay keeps pace, unhurried but adequate. Level 2 on a dedicated 240-volt line earns its place once you’re commuting toward Cincinnati or there are two EVs at the house. If you stay on the cord, two checks come first: confirm nothing else in the house hangs off that outlet’s circuit, and keep the cord away from extension cords and any tired receptacle that feels loose or warm. Curb parking usually rules out a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Millville',
-        body: 'A house’s age alone settles nothing here. We set the charger against the electric heat and every other load in a written calculation, and only then do we know. Spare capacity gets the charger a dedicated line. No spare capacity gets you two prices, load management beside a panel or service upgrade, and the pick is yours. The permit and the inspection are ours to handle from start to finish.',
+        body: 'A house’s age alone settles nothing here. We set the charger against the electric heat and every other load in a written calculation, and only then do we know where you stand. If there’s spare capacity, the charger gets a dedicated line. If there isn’t, you get two prices, load management beside a panel or service upgrade, and the pick is yours. Whichever way it goes, the permit and the inspection are ours to handle from start to finish.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'How long is the install for a Level 2 charger in Millville?',
-        a: 'Several hours on a typical house here. A full or worn panel replaced first makes the day longer. The schedule comes to you before work begins, covering when the power is cut and when the car can charge again.',
+        a: 'Several hours on a typical house here. If a full or worn panel has to be replaced before the charger goes in, the day runs longer. Either way, the schedule comes to you before work begins, covering when the power is cut and when the car can charge again.',
       },
       {
         q: 'Could I put in an EV charger myself at my house in Millville?',

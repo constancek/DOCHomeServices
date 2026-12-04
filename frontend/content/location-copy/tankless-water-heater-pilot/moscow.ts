@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'Most homes in Moscow predate 1940, per Census figures, and few of them heat with natural gas; electricity and fuel oil do most of that work. So a tankless unit here is usually electric, and the panel decides it: an old service may lack the capacity a whole-house electric unit draws. A basement wall often works for mounting, but on low riverside ground we hang it high. We look at the panel and the water lines, then price it before any work starts.',
   emergencyParagraph:
-    'Dripping unit: shut the cold supply under it, then its breaker or gas cock. Gas smell: walk out, leave switches alone, no relighting, phone the gas company outside. Carbon monoxide alarm: clear the house first. Infants, frail parents and anyone sick shouldn’t go without hot water, so most calls get a same-day visit, Saturdays and Sundays too.',
+    'If the unit is dripping, shut the cold supply under it, then its breaker or gas cock. If you smell gas, walk out, leave switches alone, don’t relight anything and phone the gas company from outside. If a carbon monoxide alarm sounds, clear the house first. Infants, frail parents and anyone sick shouldn’t go without hot water, so most calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'Most tankless jobs we get in Moscow begin with something on this list:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Moscow',
-        body: 'Water gets heated only while a tap is open, in a compact box fixed to the wall, so the hot supply holds up through back-to-back baths instead of fading. In Moscow the honest question is electrical. With gas rare in the village, nearly every switch we price is an electric model, and it needs a stout service and heavy circuits of its own. Count the showers, washer and sinks your household runs together; that sets the size. A retired couple whose tank still works will usually spend less keeping it, and we’ll tell them so. Financing comes with a quick credit answer and no charge for early payoff.',
+        body: 'Water gets heated only while a tap is open, in a compact box fixed to the wall, so the hot supply holds up through back-to-back baths instead of fading. In Moscow the honest question is electrical. With gas rare in the village, nearly every switch we price is an electric model, and it needs a stout service and heavy circuits of its own. The size comes from how your household uses water, so count the showers, washer and sinks that run together. A retired couple whose tank still works will usually spend less keeping it, and we’ll tell them so. For those who do switch, financing comes with a quick credit answer and no charge for early payoff.',
       },
       {
         title: 'Tankless Water Heater Repair in Moscow, and When You Don’t Need It',
@@ -41,12 +41,12 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Moscow',
-        body: 'A yearly visit pushes descaler through the isolation valves and around the heat exchanger, taking out the mineral crust any tankless model collects. We wash the intake screen, then open a tap to confirm flow and steady heat. On electric units we tighten and test the high-current connections; gas units get their vent run and condensate line looked over. If river water reached it, that check comes before any restart.',
+        body: 'A yearly visit pushes descaler through the isolation valves and around the heat exchanger, taking out the mineral crust any tankless model collects. We wash the intake screen, then open a tap to confirm flow and steady heat. On electric units we tighten and test the high-current connections, while gas units get their vent run and condensate line looked over. And if river water ever reached the heater, that check comes before any restart.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old houses on river ground, mostly with electric heat, make up our tankless work in Moscow. Family owned since 1993, licensed and insured, and you approve a flat price before any work starts.',
+      'Old houses on river ground, mostly with electric heat, make up our tankless work in Moscow. We’ve been family owned since 1993, our technicians are licensed and insured, and you approve a flat price before any work starts.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Moscow?',

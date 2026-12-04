@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Up Reading Road between Section and Summit, brick ranches and Cape Cods share blocks with three- and four-family buildings in Roselawn, and two in three homes are rented. That makes patio lighting a job for house owners and for landlords lighting a shared back lot or courtyard. Census figures put the median home in the early 1960s. Expect a kitchen slab with one porch fixture, or a courtyard with a lone wall lamp. We trace a feed from the panel and fix the price before any turf is cut.',
+    'Up Reading Road between Section and Summit, brick ranches and Cape Cods share blocks with three- and four-family buildings in Roselawn, and two in three homes are rented. That makes patio lighting a job for house owners and for landlords lighting a shared back lot or courtyard. With Census figures putting the median home in the early 1960s, what we usually find is a kitchen slab with one porch fixture, or a courtyard with a lone wall lamp. We trace a feed from the panel out to the new lights and fix the price before any turf is cut.',
   commonIntro:
     'In Roselawn, mid-century houses sit beside three- and four-unit apartment buildings, and these four patio lighting jobs are what we hear about most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Roselawn',
-        body: 'Behind a house in Roselawn, the layout usually comes down to two zones. A brighter, shielded lamp covers the grill or table, and a softer one covers the chairs, with steps and the slab edge lit low so nobody misses a drop. For a multi-family building, every entrance and the path between them get even light first, and the shared seating stays comfortable. We look at how people use the space after work, suggest fixtures and positions, and agree everything before ordering. The yard stays in use long after sunset.',
+        body: 'Behind a house in Roselawn, the layout usually comes down to two zones. A brighter, shielded lamp covers the grill or table, and a softer one covers the chairs, with steps and the slab edge lit low so nobody misses a drop. A multi-family building flips the priorities: every entrance and the path between them get even light first, and the shared seating stays comfortable. In both cases we look at how people use the space after work, suggest fixtures and positions, and agree everything before ordering, so the yard stays in use long after sunset.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Roselawn',
@@ -52,7 +52,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'How do you keep patio and courtyard lights safe in Roselawn?',
-        a: 'A GFCI sits at the start of each outdoor circuit we install and trips once current wanders into moisture. Open-air fixtures carry a wet-location label and ones under a roof a damp-location label. Joints live in sealed boxes and strings hang from steel wire. NOAA counts about 100 nights a year at or below freezing, so the parts suit frost.',
+        a: 'A GFCI sits at the start of each outdoor circuit we install and trips once current wanders into moisture. The fixtures are rated for where they hang, with a wet-location label on open-air ones and a damp-location label on those under a roof. Joints live in sealed boxes and strings hang from steel wire. Because NOAA counts about 100 nights a year at or below freezing, the parts we choose suit frost as well.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const miamitown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant renting a townhouse in Miamitown get new basement lights installed?',
-      a: 'Only through your landlord, who approves new fixtures, circuits or ceiling work and books us. Swapping a bulb is still yours. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good, safe working order. We hang lights, we don’t referee leases.',
+      a: 'Only through your landlord, because new fixtures, circuits or ceiling work need the owner’s approval, and the owner is the one who books us. Swapping a bulb is still yours to handle. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they supply in good, safe working order, so a request for better basement lighting goes to them first. We hang lights, we don’t referee leases.',
     },
     {
       q: 'After river water got into our basement in Miamitown, when can its lights come back on?',
@@ -27,7 +27,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Miamitown',
-        body: 'For finished cellars in Miamitown, recessed housings are usually the tidiest answer. They sit flush, so a low room keeps its headroom, and light spreads across it evenly. LED suits that layout and suits rentals especially, holding brightness steady, drawing far less power and outlasting incandescent, which cuts down on tenant complaints about dead bulbs. We ask how people use the room, measure clearance, mark positions, plan cable routes, mount, check output and confirm code. Since one tripped GFCI elsewhere downstairs can darken these lights, press its reset button before anything else.',
+        body: 'For finished cellars in Miamitown, recessed housings are usually the tidiest answer. They sit flush, so a low room keeps its headroom, and light spreads across it evenly. LED suits that layout and suits rentals especially, holding brightness steady, drawing far less power and outlasting incandescent, which cuts down on tenant complaints about dead bulbs. We ask how people use the room, then measure clearance, mark positions, plan cable routes, mount, check output and confirm code. Once they’re in, if these lights ever go dark, press the reset on any GFCI elsewhere downstairs before anything else, because one tripped outlet can cut them out.',
       },
       {
         title: 'Basement Lighting Layouts in Miamitown',
@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Miamitown',
-        body: 'Cellars near the river in Miamitown can hold dampness, so fixtures there carry a damp rating and that circuit may get GFCI protection. Older buildings often hang basement lights off the laundry circuit, which more fixtures can overload. We examine the panel, add capacity where warranted and explain pricing first. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file whatever the job requires.',
+        body: 'Cellars near the river in Miamitown can hold dampness, so fixtures there carry a damp rating and that circuit may get GFCI protection. Load is the other concern. Older buildings often hang basement lights off the laundry circuit, and adding fixtures to it can overload it, so we examine the panel, add capacity where warranted and explain the pricing before any of that starts. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file whatever the job requires.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Miamitown Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'Does upgraded basement lighting raise what a property in Miamitown is worth?',
-        a: 'Appraisals barely react to lighting alone. Prospective buyers and renters, however, treat a bright finished cellar as livable space instead of a junk room. For an unfinished cellar, spend on light that helps people do laundry and find things.',
+        a: 'Appraisals barely react to lighting alone. Prospective buyers and renters, however, treat a bright finished cellar as livable space instead of a junk room, so good light still helps when the house goes on the market or up for rent. For an unfinished cellar, spend on light that helps people do laundry and find things, since that is how the space actually gets used.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'In St. Bernard a water heater call is usually a basement tank in a house or one side of a double. Census figures put the median home at 1955, and 17.6% of homes are in two-unit buildings, so a single address can have two heaters on separate lines. Older houses here often have dated venting and shutoff valves. St. Bernard is its own village, not part of Cincinnati, which changes who handles permits. We find what failed and price it before we start.',
+    'In St. Bernard a water heater call is usually a basement tank in a house or one side of a double. Census figures put the median home at 1955, and 17.6% of homes are in two-unit buildings, so a single address can have two heaters on separate lines. Houses of that age often have dated venting and shutoff valves, which we look at along with the heater. Permits work differently here too, since St. Bernard is its own village, not part of Cincinnati. Whatever the setup, we find what failed and price it before we start.',
   emergencyParagraph:
-    'Leaking tank: turn the cold inlet handle above the heater off, then the gas valve or breaker. Smell gas and you leave without flipping switches, calling the gas company from outside. Clear everyone out first if a carbon monoxide alarm sounds. St. Bernard calls are mostly same day, weekends included; infants, grandparents and sick residents feel it first.',
+    'If the tank is leaking, turn off the cold inlet handle above the heater, then the gas valve or breaker. If you smell gas, leave without flipping switches and call the gas company from outside, and if a carbon monoxide alarm sounds, clear everyone out first. Most calls in St. Bernard are handled the same day, weekends included, which matters most for infants, grandparents and sick residents, who feel it first.',
   commonIntro:
     'St. Bernard water heaters are mostly in basements of houses and doubles, with some in apartment buildings. These are the usual calls:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'I rent half a double in St. Bernard. Who fixes the water heater?',
-      a: 'Your landlord. ORC 5321.04 puts hot water in reasonable amounts, and supplied appliances in safe working order, on the Ohio landlord. Put it in writing. We fix water heaters, not leases, though your landlord can send us to look.',
+      a: 'Your landlord, because ORC 5321.04 puts hot water in reasonable amounts, and supplied appliances in safe working order, on the Ohio landlord. Put the problem in writing so there’s a record. We fix water heaters, not leases, though your landlord can send us to look.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'In a St. Bernard double, first make sure you’re looking at your own heater. Then check the easy things. Showers one after another drain a tank; give it time. See that the dial hasn’t been turned down, the breaker for an electric heater is on, and the gas cock is open. If a gas pilot is out and nothing smells of gas, relight it using the sticker. We’re needed when water collects under the tank, hot water comes out orange or smells of rotten eggs, the relief valve discharges again, or the pilot won’t hold. We diagnose, quote and test.',
+        body: 'In a double in St. Bernard, first make sure you’re looking at your own heater, then check the easy things. Showers one after another drain a tank, so give it time to recover. See that the dial hasn’t been turned down, the breaker for an electric heater is on, and the gas cock is open. If a gas pilot is out and nothing smells of gas, relight it using the sticker. We’re needed when water collects under the tank, hot water comes out orange or smells of rotten eggs, the relief valve discharges again, or the pilot won’t hold, and on those calls we diagnose, quote and test.',
       },
       {
         title: 'Repair or Replace Your Water Heater in St. Bernard?',
-        body: 'Judge the water heater by its own sticker, not by the 1955 house. Anode rods, thermostats, gas controls, dip tubes, thermocouples, elements and relief valves can all be swapped. A tank leaking through its shell is finished. A heater that sat in floodwater depends on what got wet, and we’ll say so straight. In St. Bernard doubles, the two tanks seldom share an age, so each gets its own price. Tankless fits some basements, though we won’t push it. Repair and replacement go on the quote together, and you choose.',
+        body: 'Judge the water heater by its own sticker, not by the 1955 house. Anode rods, thermostats, gas controls, dip tubes, thermocouples, elements and relief valves can all be swapped, but a tank leaking through its shell is finished. A heater that sat in floodwater depends on what got wet, and we’ll say so straight. In St. Bernard doubles, the two tanks seldom share an age, so each gets its own price. Tankless fits some basements, though we won’t push it. Repair and replacement go on the quote together, and you choose.',
       },
     ],
     whyTitle: 'Why St. Bernard Homeowners Call Us',

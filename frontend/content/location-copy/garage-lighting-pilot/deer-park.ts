@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Deer Park',
-        body: 'Our usual move is retiring the old socket for LED shop fixtures or flat panels, which throw far more light per unit of electricity and rarely need servicing. A detached garage at the back of the lot holds the chill, and NOAA airport normals list about 100 freezing nights a year, so whatever we hang carries a cold-start rating. For lifting or bench work, 4000K gives a bright, neutral tone. The visit begins with how you actually use the garage and what wiring is already in place. After that we set out the fixtures, mount them, test them and make sure they pass code.',
+        body: 'Our usual move is retiring the old socket for LED shop fixtures or flat panels, which throw far more light per unit of electricity and rarely need servicing. A detached garage at the back of the lot holds the chill, and NOAA airport normals list about 100 freezing nights a year, so whatever we hang carries a cold-start rating. For lifting or bench work, 4000K gives a bright, neutral tone. The visit begins with how you actually use the garage and what wiring is already in place, and from there we set out the fixtures, mount them, test them and make sure they pass code.',
       },
       {
         title: 'Garage Lighting Layouts in Deer Park',
-        body: 'A hotter bulb in the same socket only hardens the shadow. Fixtures spaced across the ceiling spread light evenly over the slab, which is what a barbell or a parked car needs. When one half of the garage is a gym and the other holds the mower and the garden gear, we light both sides plus the aisle between, so nobody catches a toe on a plate or a rake. The back door step gets its own fixture. Plan on a few hours for most installs, depending on how many fixtures go up and whether the old line to the garage stays.',
+        body: 'A hotter bulb in the same socket only hardens the shadow. Fixtures spaced across the ceiling spread light evenly over the slab, which is what a barbell or a parked car needs. When one half of the garage is a gym and the other holds the mower and the garden gear, we light both sides plus the aisle between, so nobody catches a toe on a plate or a rake, and the back door step gets its own fixture as well. Most installs take a few hours, depending on how many fixtures go up and whether the old line to the garage stays.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Deer Park',
@@ -52,7 +52,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'Which lights suit a cold back-lot garage in Deer Park?',
-        a: 'Cold-rated LED shop or panel fixtures, because few garages here are heated. They cover the floor evenly, stay cool and tolerate dust. Give the lenses a wipe now and then, and when an integrated fixture eventually fails, swap the whole unit.',
+        a: 'Cold-rated LED shop or panel fixtures suit it best, because few garages here are heated. They cover the floor evenly, stay cool and tolerate the dust a back-lot garage collects, so upkeep is light: give the lenses a wipe now and then, and when an integrated fixture eventually fails, swap the whole unit rather than hunting for a bulb.',
       },
     ],
   },

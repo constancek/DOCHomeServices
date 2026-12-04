@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Platted in 1868 as a railroad suburb, Hartwell has rental buildings where most repipe decisions get made today. Census numbers for the neighborhood show close to two thirds of households renting, with a median construction date of 1949. Galvanized steel that old, if nobody swapped it out, is often rusting shut from within. Owners and landlords are who we write for here. Renters, tell your manager about drips or tea-colored water so the owner can book us. A priced plan reaches the owner before anything is cut.',
+    'Platted in 1868 as a railroad suburb, Hartwell has rental buildings where most repipe decisions get made today. Census numbers for the neighborhood show close to two thirds of households renting, with a median construction date of 1949, and galvanized steel that old, if nobody swapped it out, is often rusting shut from within. Owners and landlords are who we write for here, so renters should tell their manager about drips or tea-colored water and let the owner book us. A priced plan reaches the owner before anything is cut.',
   commonIntro:
     'Old galvanized in rentals and owner-occupied houses across Hartwell usually announces itself through one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Hartwell',
-        body: 'A landlord in Hartwell usually calls after the fourth or fifth drip complaint of the year, and stopping that string is the biggest gain from a repipe. Galvanized put in before or just after the war keeps scaling inside, so a patch on one riser simply moves trouble to another. New PEX or copper, chosen and sized for that particular building, gives an upstairs tenant the same flow as the ground floor and runs clear from the tap. Apartments with modern lines lease faster and appraise better. Someone living in their own house gains those same improvements over the long haul.',
+        body: 'A landlord in Hartwell usually calls after the fourth or fifth drip complaint of the year, and stopping that string is the biggest gain from a repipe. Galvanized put in before or just after the war keeps scaling inside, so a patch on one riser simply moves trouble to another. New PEX or copper, chosen and sized for that particular building, gives an upstairs tenant the same flow as the ground floor and runs clear from the tap. That shows up on the books as well, since apartments with modern lines lease faster and appraise better, and someone living in their own house gains those same improvements over the long haul.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Hartwell',
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Hartwell',
-        body: 'Nobody has to move out. In a single house the crew handles one room before going to the next, and in an apartment building we finish one unit at a time. Water keeps flowing except for brief pauses while a new section is connected. Expect a few days to a week depending on home size. Every household hears ahead of a pause, and each finished area gets swept before we leave it.',
+        body: 'Nobody has to move out. In a single house the crew handles one room before going to the next, and in an apartment building we finish one unit at a time, so the job runs a few days to a week depending on home size. Water keeps flowing except for brief pauses while a new section is connected, every household hears ahead of a pause, and each finished area gets swept before we leave it.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Hartwell Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'How is a repipe priced for a house or apartment building in Hartwell?',
-        a: 'Square footage, how many sinks, tubs and toilets need supply, and PEX versus copper drive the number. After our visit the owner gets that number on paper and decides before we begin. Owners who would like to spread out payments can ask about financing.',
+        a: 'The number comes from the square footage, how many sinks, tubs and toilets need supply, and whether the new lines are PEX or copper. We measure all of that during our visit, and afterward the owner gets the number on paper and decides before we begin. Owners who would like to spread out payments can ask about financing.',
       },
     ],
   },

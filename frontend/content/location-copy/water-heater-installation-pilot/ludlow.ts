@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Age drives nearly every water heater job in Ludlow. By Census figures, 60.5% of homes here date from 1939 or earlier, so the tank usually sits in a stone or brick cellar at the bottom of a steep, narrow stair, venting into a chimney that has served several heaters already. The shutoff above it may not close. We plan the carry, the vent and the valves before we price it. Attached rowhouses are tighter. A bad thermocouple or relief valve is a repair, and we’ll say so.',
+    'Age drives nearly every water heater job in Ludlow. By Census figures, 60.5% of homes here date from 1939 or earlier, so the tank usually sits in a stone or brick cellar at the bottom of a steep, narrow stair, venting into a chimney that has served several heaters already. The shutoff above it may not close either. We plan the carry, the vent and the valves before we price it, and attached rowhouses take extra planning because the space is tighter still. Not every call ends in a new tank: a bad thermocouple or relief valve is a repair, and we’ll say so.',
   emergencyParagraph:
-    'Tank leaking: turn the cold-water valve above it, then the gas valve or breaker. Gas smell: out the door, switches and pilot left alone, the gas company called from outside. Carbon monoxide alarm: the house empties first. Babies, older relatives and anyone ill feel cold taps soonest; most replacements are same day, weekends included.',
+    'If the tank is leaking, turn the cold-water valve above it, then shut the gas valve or breaker. If you smell gas, get out the door, leave switches and the pilot alone and call the gas company from outside. If a carbon monoxide alarm sounds, the house empties first. Cold taps hit babies, older relatives and anyone ill hardest, which is why we move quickly, and most replacements are same day, weekends included.',
   commonIntro:
     'In Ludlow the heater coming out is usually in a pre-1940 cellar, and now and then one that has stood in river water. What we look for:',
   localFaqs: [
@@ -37,20 +37,20 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Ludlow',
-        body: 'We don’t copy the old tank’s capacity. We ask who showers when and how many bathrooms you have, and size from that. Gas service is common in Ludlow, and we stay with the fuel the house already uses. Old chimney vents often need a liner or new pipe, so on gas we check the vent and gas line before quoting. Tankless suits a few homes and rarely an old cellar. Kentucky’s state plumbing inspector signs off, which we arrange, and the old tank goes up the stairs with us.',
+        body: 'We don’t copy the old tank’s capacity; instead we ask who showers when and how many bathrooms you have, and size from that. Gas service is common in Ludlow, and we stay with the fuel the house already uses. On gas, that means checking the vent and gas line before quoting, since old chimney vents often need a liner or new pipe. Tankless suits a few homes and rarely an old cellar. When the work is done, Kentucky’s state plumbing inspector signs off, which we arrange, and the old tank goes up the stairs with us.',
       },
       {
         title: 'Financing a New Water Heater in Ludlow',
-        body: 'A dead tank in an old cellar shouldn’t wait for a better month, and financing means it won’t. Approval comes with an instant credit decision, and paying it off ahead of time costs no penalty. The flat-rate price is agreed before we start, so nothing changes once the old heater is out. Owners of a few rental houses around Ludlow use it as well.',
+        body: 'A dead tank in an old cellar shouldn’t have to wait for a better month, and financing means it won’t. Approval comes with an instant credit decision, and paying the balance off ahead of time costs no penalty. The flat-rate price is agreed before we start, so the figure you financed doesn’t change once the old heater is out. Owners of a few rental houses around Ludlow use the same financing when one of their tanks gives out.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Water Heater Installation',
     whyParagraph:
-      'We’ve carried new tanks down narrow cellar stairs all over Ludlow and know the old chimney vents they tie into. Licensed, insured, drug-tested technicians, flat prices you approve, and family owned since 1993.',
+      'We’ve carried new tanks down narrow cellar stairs all over Ludlow and know the old chimney vents they tie into. The technicians doing that work are licensed, insured and drug-tested, you approve a flat price before they start, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does water heater installation cost in Ludlow?',
-        a: 'One flat rate, named before work. Tank type, fuel, venting and access set it, and in Ludlow access usually means a steep cellar stair. If the chimney vent needs a liner or new pipe, that’s written into the quote. You approve first; weekends carry no overtime.',
+        a: 'One flat rate, named before work. Tank type, fuel, venting and access set it, and in Ludlow access usually means a steep cellar stair. If the chimney vent needs a liner or new pipe, that’s written into the quote along with the heater itself. You approve the price first, and weekend work carries no overtime.',
       },
       {
         q: 'My water heater in Ludlow is old. Repair or replace?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Most Hartwell heat pump calls come from renters and the people who own their buildings. Census figures for the area show about two in three homes are rented, with large apartment buildings, two-families and older houses mixed together. Gas heats 60.1% of homes and electricity 31.6%, so apartments often run an electric heat pump while the houses use gas, sometimes with a heat pump added as dual fuel. Duke Energy Ohio supplies both. We find the failed part and price it for the owner before the repair.',
+    'Most heat pump calls in Hartwell come from renters and the people who own their buildings. Census figures for the area show about two in three homes are rented, with large apartment buildings, two-families and older houses mixed together. Gas heats 60.1% of homes and electricity 31.6%, both supplied by Duke Energy Ohio, so apartments often run an electric heat pump while the houses use gas, sometimes with a heat pump added as dual fuel. We find the failed part and price it for the owner before the repair.',
   emergencyParagraph:
     'At CVG, NOAA records roughly 100 nights a year that drop to freezing or lower. When a Hartwell apartment or house goes without heat on one of those nights, infants, elderly neighbors and sick residents suffer most. We repair heat pumps and the air handlers inside each unit, and reach most calls the same day, weekends included.',
   commonIntro:
@@ -29,20 +29,20 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A Hartwell tenant needs no tools here. Set the thermostat to heat. If the filter is yours to change, fit a clean one. In your unit’s breaker box, look for the air handler circuit and the outdoor unit circuit. A puff of steam, some light frost and a fan that goes still for a minute or two are defrost, not damage. Warm air again means nothing’s broken. Still cold? Let the landlord know in writing. Owners and managers, call us when the outdoor coil stays iced, the emergency heat light is on, or the outside fan won’t spin. We inspect, explain what failed and price it before any work.',
+        body: 'A Hartwell tenant needs no tools for these checks. Set the thermostat to heat, and if the filter is yours to change, fit a clean one. Then look in your unit’s breaker box for the air handler circuit and the outdoor unit circuit. A puff of steam, some light frost and a fan that goes still for a minute or two are defrost, not damage, and warm air coming back afterward means nothing’s broken. If the place stays cold, let the landlord know in writing. Owners and managers should call us when the outdoor coil stays iced, the emergency heat light is on, or the outside fan won’t spin, and we inspect, explain what failed and price it before any work.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Hartwell?',
-        body: 'Judge each heat pump on its own. In a Hartwell apartment building, units installed in different years sit side by side, so we read the label on the one that failed. A failed contactor, fan motor or defrost board on a sound unit is a repair. A refrigerant leak or a compressor failure is where we give the owner both prices. For tenants, the Duke Energy bill is often the first warning: a big jump in an ordinary winter month means the backup strips are doing the heating. Financing is available for owners replacing several units.',
+        body: 'Judge each heat pump on its own. In an apartment building in Hartwell, units installed in different years sit side by side, so we read the label on the one that failed. A failed contactor, fan motor or defrost board on a sound unit is a repair, while a refrigerant leak or a compressor failure is where we give the owner both prices. Tenants often see the warning before anyone else, on the Duke Energy bill: a big jump in an ordinary winter month means the backup strips are doing the heating. When several units reach that point, financing is available for owners replacing them.',
       },
     ],
     whyTitle: 'Why Hartwell Landlords and Residents Call Us',
     whyParagraph:
-      'Hartwell is mostly rentals, so we work with owners and managers as much as residents, and every price is approved before work. Our technicians are licensed, insured, background-checked and drug-tested.',
+      'Hartwell is mostly rentals, so we work with owners and managers as much as residents, and every price is approved by whoever is paying before work starts. The technicians we send into those homes are licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Hartwell?',
-        a: 'We diagnose first, and the fault sets the price. A new capacitor at the outside unit goes in fast. Tracking a refrigerant leak through an apartment building’s line set takes longer. The owner approves a flat-rate price up front, with no overtime fees on weekends.',
+        a: 'The fault sets the price, so we diagnose first. A new capacitor at the outside unit goes in fast, while tracking a refrigerant leak through an apartment building’s line set in Hartwell takes longer. Whichever it turns out to be, the owner approves a flat-rate price up front, with no overtime fees on weekends.',
       },
       {
         q: 'Is it worth repairing the heat pumps in my Hartwell rental building?',

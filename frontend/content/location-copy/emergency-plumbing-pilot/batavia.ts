@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'Batavia is the Clermont County seat, and its village houses show their years, with about a third dating from 1939 or earlier and a median of 1955, by Census figures. Roughly four households in ten rent, several inside buildings of five or more units. Emergencies here often begin underground, when an old cast-iron main chokes and the toilet, tub and kitchen sink all back up together. Our plumber stops the backup first, and you approve one flat price before repairs.',
   emergencyParagraph:
-    'Raw sewage spreading toward where children play, or a cracked line dripping onto a finished room, gets more destructive each hour. NOAA normals list about 100 freezing nights a year for the Cincinnati area, and galvanized supply hugging an outer wall can rupture on one. Most calls in Batavia get a plumber that same day, weekends included.',
+    'Raw sewage spreading toward where children play, or a cracked line dripping onto a finished room, gets more destructive each hour. In winter the cold cracks lines as well, since NOAA normals list about 100 freezing nights a year for the Cincinnati area, and galvanized supply hugging an outer wall can rupture on one. Most calls in Batavia get a plumber that same day, weekends included.',
   commonIntro:
     'Older village houses and apartment buildings near the East Fork in Batavia usually run into one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Batavia',
-        body: 'Drains cause much of the trouble in Batavia. Cast iron leaving an older house can scale nearly shut, and then every fixture backs up together, with sewage climbing through the lowest tub. Apartment buildings add a twist, since one choked stack floods whoever lives downstairs. A tank weeping from underneath gets repaired or replaced that day, tank or tankless. Toilets that run without stopping and sudden pressure loss across a house count as well. Restoring safety and basic use comes first, then the permanent repair.',
+        body: 'Drains cause much of the trouble in Batavia. Cast iron leaving an older house can scale nearly shut, and then every fixture backs up together, with sewage climbing through the lowest tub. Apartment buildings add a twist, since one choked stack floods whoever lives downstairs. Water heaters are the other big call, and a tank weeping from underneath gets repaired or replaced that day, tank or tankless. Toilets that run without stopping and sudden pressure loss across a house count as emergencies too. On each of these calls, restoring safety and basic use comes first, then the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Batavia',
-        body: 'Close the main water valve straight away. Around Batavia, older houses usually keep it where the service line enters, often near the water heater, while apartment renters can shut the fixture valve and call management. Once a drain backs up, stop running every faucet and flushing every toilet. Keep children and pets clear of sewage. If gas reaches your nose, leave and call 911 or the gas utility from outside. We stay on the line meanwhile.',
+        body: 'Close the main water valve straight away. Around Batavia, older houses usually keep it where the service line enters, often near the water heater, while apartment renters can shut the fixture valve and call management. Once a drain backs up, stop running every faucet and flushing every toilet, since that water has nowhere to go but up, and keep children and pets clear of the sewage. If gas reaches your nose, leave and call 911 or the gas utility from outside. We stay on the line with you meanwhile.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'What should I do when a pipe bursts in an older house in Batavia?',
-        a: 'Shut the main valve, then open a faucet downstairs so remaining water drains away. Stay off fixtures on that line, keep power away from soaked outlets and ceilings, and lift belongings off the floor. Tenants should alert management. Then call us, and a plumber talks you through it.',
+        a: 'Shut the main valve, then open a faucet downstairs so the water left in the pipes drains away. Stay off fixtures on that line, keep power away from soaked outlets and ceilings, and lift belongings off the floor. If you rent, alert management as well. Then call us, and a plumber talks you through what comes next.',
       },
       {
         q: 'Does an emergency plumber cost more on weekends in Batavia?',

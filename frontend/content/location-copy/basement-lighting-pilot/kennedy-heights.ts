@@ -27,7 +27,7 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Kennedy Heights',
-        body: 'When a basement in Kennedy Heights gets finished, flush recessed fixtures are usually the right call, since they keep a modest ceiling clear and push light into corners a bare bulb leaves black. LED is the sensible fill for those fixtures. It stays evenly bright, runs cheaper than the incandescent bulbs it replaces and adds little heat to a closed room, and it suits a recessed grid. Our steps are to learn how the room will be used, check its layout and headroom, plan where each light goes and how it’s fed, then mount and test to code. One dead light may just want a bulb.',
+        body: 'When a basement in Kennedy Heights gets finished, flush recessed fixtures are usually the right call, since they keep a modest ceiling clear and push light into corners a bare bulb leaves black. LED is the sensible fill for those fixtures. It stays evenly bright, runs cheaper than the incandescent bulbs it replaces and adds little heat to a closed room, and it suits a recessed grid. Our steps are to learn how the room will be used, check its layout and headroom, plan where each light goes and how it’s fed, then mount and test to code. If a single light in a basement that’s already lit goes dark, though, it may just want a bulb.',
       },
       {
         title: 'Basement Lighting Layouts in Kennedy Heights',
@@ -35,7 +35,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Kennedy Heights',
-        body: 'Walls in a 1940s basement often pick up some damp, so fixtures near them need a damp rating and the circuit may need GFCI protection. Stacking lights onto that one shared circuit can push it past its limit. We look at the panel, run a separate circuit if the load calls for it and explain the cost first. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull one where required.',
+        body: 'Walls in a 1940s basement often pick up some damp, so fixtures near them need a damp rating and the circuit may need GFCI protection. The lights down there often hang off one shared circuit, and stacking more onto it can push it past its limit. We look at the panel, run a separate circuit if the load calls for it and explain the cost first. Where a permit is required we pull one, and Inspection Bureau, Inc. (IBI) reviews and inspects the work.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Basement Lighting',

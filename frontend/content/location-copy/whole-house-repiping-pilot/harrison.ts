@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison, on the Indiana line, is mostly younger housing, so replacing all the supply pipe here is uncommon and nearly always has an obvious trigger. Census numbers place the median construction date at 1992, with over four in ten homes finished in 2000 or later. Places that young seldom need it unless polybutylene is giving out at its fittings or drips keep returning. Steel pipe hangs on in the older minority of houses. Our plumber checks each run, and you approve a price on paper before we begin.',
+    'Harrison, on the Indiana line, is mostly younger housing, so replacing all the supply pipe here is uncommon and nearly always has an obvious trigger. Census numbers place the median construction date at 1992, with over four in ten homes finished in 2000 or later. Places that young seldom need it unless polybutylene is giving out at its fittings or drips keep returning. The other case is the older minority of houses where steel pipe still hangs on. Our plumber checks each run, and you approve a price on paper before we begin.',
   commonIntro:
     'Old or new, a house in Harrison usually shows one of these before new supply pipe makes sense.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Harrison',
-        body: 'Living at home through the work is normal. We complete one room before moving to the next, keep service on wherever possible and cut it only for short spells while fresh lines are joined. Plan on a few days to a week depending on home size. We explain each stage before it starts and sweep every room once it is done.',
+        body: 'Living at home through the work is normal. We complete one room before moving to the next, keep service on wherever possible and cut it only for short spells while fresh lines are joined. Depending on home size the whole job runs a few days to a week, and we explain each stage before it starts and sweep every room once it is done.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Repiping',

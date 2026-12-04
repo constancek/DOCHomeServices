@@ -8,7 +8,7 @@ export const mountCarmel: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will recessed lights fit around the ductwork as we finish a basement in Mount Carmel?',
-      a: 'Almost always. We map the trunk lines, the beam and any soffit you plan to box in, then set cans in the open bays so the grid still looks even from the couch. If a duct steals the perfect spot, we nudge the pattern instead of leaving a gloomy corner. Before drywall is the time.',
+      a: 'Almost always. We map the trunk lines, the beam and any soffit you plan to box in, then set cans in the open bays so the grid still looks even from the couch. If a duct steals the perfect spot, we nudge the pattern instead of leaving a gloomy corner. All of that is easiest while the framing is open, so before drywall is the time.',
     },
     {
       q: 'Which office handles the electrical permit for cans in Mount Carmel?',
@@ -39,16 +39,16 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Carmel',
-        body: 'LED cans suit the rooms families here lean on. A finished lower level feels taller under them, the kitchen gets glare-free light on the counters, and a bath takes a damp-rated trim beside the shower. They sip power compared with old incandescents and keep shining for many years, so ladder trips become rare. Family rooms come across brighter and roomier.',
+        body: 'LED cans suit the rooms families here lean on most. A finished lower level feels taller under them, the kitchen gets glare-free light on the counters, and a bath takes a damp-rated trim beside the shower, while family rooms come across brighter and roomier. Because they sip power compared with old incandescents and keep shining for many years, ladder trips become rare.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Recessed Lighting',
     whyParagraph:
-      'Ahead of any cut, our licensed electricians check the attic fill, the ductwork and the panel. Cans get spaced for balanced light and wired to code, and a flat figure is yours to approve before we begin.',
+      'Ahead of any cut, our licensed electricians check the attic fill, the ductwork and the panel, so each can lands where the ceiling allows. The cans get spaced for balanced light and wired to code, and you approve a flat figure before we begin.',
     sharedFaqs: [
       {
         q: 'What should we expect to pay for recessed lighting in Mount Carmel?',
-        a: 'Once the grid is planned, you get one fixed number. Can count, access to the joists or attic and the amount of new cable decide it, and an unfinished basement normally comes in below a drywalled room. Homeowners who qualify can finance it, and Saturday work carries no overtime charge.',
+        a: 'You get one fixed number once the grid is planned. What decides it is the can count, how easily we can reach the joists or attic, and how much new cable has to run, which is why an unfinished basement normally comes in below a drywalled room. Homeowners who qualify can finance it, and if a Saturday suits you better, that work carries no overtime charge.',
       },
       {
         q: 'Can a bathroom in Mount Carmel take recessed lights over the shower?',

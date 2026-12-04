@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'Glendale was laid out in the railroad era, and a lot of its housing predates the Second World War. Census figures show more than half of homes were built in 1939 or earlier, and nearly nine in ten are detached houses. Below them you find cast-iron drains, a floor drain in the basement and a long lateral that old trees have been rooting toward for generations. Kitchen lines carry decades of grease. About one in six households rents. We look, explain what’s blocked and set a flat rate before work.',
+    'Glendale was laid out in the railroad era, and a lot of its housing predates the Second World War. Census figures show more than half of homes were built in 1939 or earlier, and nearly nine in ten are detached houses. Below them you find cast-iron drains, a floor drain in the basement and a long lateral that old trees have been rooting toward for generations, while the kitchen lines carry decades of grease. About one in six households rents, and owner or renter, the process is the same: we look, explain what’s blocked and set a flat rate before work.',
   emergencyParagraph:
     'Sewage coming up through a basement floor drain or a first-floor tub in Glendale is a hazard, sharpest for small children and anyone with a compromised immune system. Use no water and flush nothing until the line is open, because standing sewage keeps working into drywall and floors. Most backups get cleared the same day, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Glendale',
-        body: 'Across Glendale, kitchen lines clog from grease and food scraps, with the disposal feeding the problem. Bathroom drains gather hair and soap, and the rough walls of old cast iron make them slow sooner. A lone toilet clog is usually just the toilet. When toilets, tubs and the basement floor drain all back up together, the main line is blocked. Pick the hair off the strainer and give a single slow drain a few plunges. A full cleaning brings back the whole flow and costs far less than an emergency once the line seals shut.',
+        body: 'Across Glendale, kitchen lines clog from grease and food scraps, with the disposal feeding the problem. Bathroom drains gather hair and soap, and the rough walls of old cast iron make them slow sooner. A lone toilet clog is usually just the toilet, but when toilets, tubs and the basement floor drain all back up together, the main line is blocked. For a single slow drain, pick the hair off the strainer and give it a few plunges. When that doesn’t hold, a full cleaning brings back the whole flow and costs far less than an emergency once the line seals shut.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Glendale',
@@ -41,12 +41,12 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Glendale',
-        body: 'Chemical drain cleaners bought at a store open a slender channel and leave the rest of the clog stuck fast, so the drain bogs down again. They corrode metal as well, and that matters in a village where most houses are older. We cable or jet the buildup out instead, leaving nothing harsh in your pipes. The pipe ends up clean along its whole length.',
+        body: 'Chemical drain cleaners bought at a store open a slender channel and leave the rest of the clog stuck fast, so the drain bogs down again. They corrode metal as well, and that matters in a village where most houses are older and the pipe has less wall to lose. We cable or jet the buildup out instead, which cleans the pipe along its whole length and leaves nothing harsh sitting inside it.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Drain Cleaning',
     whyParagraph:
-      'Our licensed plumbers send a camera down first and work from what it shows. They clear the entire clog, reach most calls the same day and give you a flat rate to approve before starting.',
+      'Our licensed plumbers send a camera down first and work from what it shows, so the entire clog comes out. They reach most calls the same day and give you a flat rate to approve before starting.',
     sharedFaqs: [
       {
         q: 'What does drain cleaning cost for an older house in Glendale?',

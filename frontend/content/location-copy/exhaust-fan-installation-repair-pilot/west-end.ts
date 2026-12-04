@@ -40,7 +40,7 @@ export const westEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in the West End Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before any quote, our licensed electricians test the fan’s draw and find the true end of the duct. Fans worth saving get repaired. The rest are replaced and vented outdoors to code, at a price agreed up front.',
+      'Before any quote, our licensed electricians test the fan’s draw and find the true end of the duct, which tells them whether the fan is worth saving. Those get repaired, and the rest are replaced and vented outdoors to code, at a price agreed up front.',
     sharedFaqs: [
       {
         q: 'How is a bathroom fan job priced in the West End?',

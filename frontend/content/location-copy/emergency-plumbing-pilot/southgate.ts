@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Emergency plumbing in Southgate is split almost evenly between detached houses and apartment buildings. Census figures put roughly four in ten homes in buildings of five units or more, so a choked stack or a split line upstairs usually reaches a neighbour first. Most of the houses date from before 1940 or from the 1980s and 1990s, with fewer in between. Owners, landlords and tenants all ring us, and tenants should alert management and shut the fixture valve. Damage gets stopped first, then the price is agreed.',
+    'Emergency plumbing in Southgate is split almost evenly between detached houses and apartment buildings. Census figures put roughly four in ten homes in buildings of five units or more, so a choked stack or a split line upstairs usually reaches a neighbor first. Most of the houses date from before 1940 or from the 1980s and 1990s, with fewer in between. Owners, landlords and tenants all ring us, and a tenant facing spreading water should alert management and shut the fixture valve while we’re on the way. In every case, damage gets stopped first, then the price is agreed.',
   emergencyParagraph:
-    'Sewage welling up in a ground-floor tub, or a supply line letting go above somebody’s bedroom ceiling, grows worse with every hour and puts small children and the people downstairs at risk. Exposed pipe in the older houses cracks once the weather drops below freezing. Most calls in Southgate get a plumber that same day, Sundays as well.',
+    'Sewage welling up in a ground-floor tub, or a supply line letting go above somebody’s bedroom ceiling, grows worse with every hour and puts small children and the people downstairs at risk. Winter adds its own trouble, since exposed pipe in the older houses cracks once the weather drops below freezing. Most calls in Southgate get a plumber that same day, Sundays as well.',
   commonIntro:
     'Stacked apartments and houses of two very different eras throw up these four emergencies most often in Southgate.',
   localFaqs: [
@@ -33,20 +33,20 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Southgate',
-        body: 'Shared drain stacks make backups the headline risk in the larger buildings here, because a blockage below can force sewage into a ground-floor tub while upstairs neighbours keep showering. In the houses, the call is more likely a toilet running over, several drains gurgling at once or a tank leaking across the floor, which we repair or replace, an emergency installation included, the same day when we can. A whole building suddenly losing pressure gets a fast visit as well. Safe, working plumbing comes first and the permanent repair follows, priced before we begin.',
+        body: 'Shared drain stacks make backups the headline risk in the larger buildings here, because a blockage below can force sewage into a ground-floor tub while upstairs neighbors keep showering. In the houses, the call is more likely a toilet running over, several drains gurgling at once or a tank leaking across the floor, which we repair or replace, an emergency installation included, the same day when we can. A whole building suddenly losing pressure gets a fast visit as well, since every unit loses water at once. Safe, working plumbing comes first and the permanent repair follows, priced before we begin.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Southgate',
-        body: 'Close the main if it is within reach. Apartment mains here often hide behind a locked utility door, so twist the oval handle behind the toilet or beneath the basin and phone the manager. Hold off flushing anything that bubbles back, and steer youngsters and pets away from sewage. Lift rugs and chargers off a wet floor. Anyone who smells gas should walk out before phoning the gas utility or 911.',
+        body: 'Close the main if it is within reach. Apartment mains here often hide behind a locked utility door, so if you can’t get to yours, twist the oval handle behind the toilet or beneath the basin and phone the manager. Hold off flushing anything that bubbles back, and steer youngsters and pets away from sewage. Lift rugs and chargers off a wet floor so the water ruins less. Anyone who smells gas should walk out before phoning the gas utility or 911.',
       },
     ],
     whyTitle: 'Why Owners, Landlords and Tenants in Southgate Call Us for Emergency Plumbing',
     whyParagraph:
-      'Our plumbers hold licences, pass background checks and pick up seven days a week, reaching most buildings here the same day. They halt the leak, set a flat figure before any repair, add no Sunday premium and cure the fault.',
+      'Our plumbers hold licenses, pass background checks and pick up seven days a week, reaching most buildings here the same day. Once there, they halt the leak, set a flat figure before any repair, with no Sunday premium, and then cure the fault.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in Southgate?',
-        a: 'Call it an emergency once water or sewage starts harming the building, its occupants or the flat underneath. Picture a line that has blown, sewage welling out of a tub, a heater draining across the laundry floor or taps gone dry building-wide. Renters ought to alert management as soon as it begins.',
+        a: 'Call it an emergency once water or sewage starts harming the building, its occupants or the flat underneath. Picture a line that has blown, sewage welling out of a tub, a heater draining across the laundry floor or taps gone dry building-wide. In a rented building that damage can spread to the neighbors below within the hour, so renters ought to alert management as soon as it begins.',
       },
       {
         q: 'What should I do when a pipe bursts in Southgate?',
@@ -54,7 +54,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Is an evening or weekend plumbing call more expensive in Southgate?',
-        a: 'No. Our flat rate does not move with the calendar, and evenings, Saturdays and Sundays carry no overtime surcharge. For a rental, the owner or manager approves the figure before work begins, and nothing is tacked on afterwards.',
+        a: 'No. Our flat rate does not move with the calendar, and evenings, Saturdays and Sundays carry no overtime surcharge. For a rental, the owner or manager approves the figure before work begins, and nothing is tacked on afterward.',
       },
     ],
   },

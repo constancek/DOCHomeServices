@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Every home in Day Heights is a detached house, and Census figures put the median at 1969. A panel from those years was wired when a house ran a range, a fridge and a window unit, so adding central air, an electric dryer or a garage shop can leave it maxed out. A few owners burn oil and want a heat pump. We open the panel, test the breakers and look at the meter base. If one breaker cures it, you’ll know, and the quote is settled first.',
+    'Every home in Day Heights is a detached house, and Census figures put the median at 1969. A panel from those years was wired when a house ran a range, a fridge and a window unit, so adding central air, an electric dryer or a garage shop can leave it maxed out, and the few owners who burn oil and want a heat pump face the same limit. We open the panel, test the breakers and look at the meter base. If one breaker cures it, you’ll know, and the quote is settled first.',
   emergencyParagraph:
-    'Phone us if the panel smells hot, crackles, has blackened spots or feels warm, or if a breaker snaps off again as you reset it. Stay back from a panel that’s wet. Shut the breaker only when you’re standing dry. With smoke or fire, get out and dial 911. Most calls get a visit that day, weekends included.',
+    'Phone us if the panel smells hot, crackles, has blackened spots or feels warm, or if a breaker snaps off again as you reset it. Stay back from a panel that’s wet, and shut the breaker only when you’re standing dry. If there’s smoke or fire, get out and dial 911. Most calls get a visit that day, weekends included.',
   commonIntro:
     'Across the 1960s and 1970s houses of Day Heights, a panel that’s ready to go usually shows one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Day Heights',
-        body: 'Most panels here went in with the house, when the heaviest load was a range and a window unit. A new one has the capacity to run central air, an electric dryer, a heat pump or a car charger at once without a breaker letting go. The labels go on fresh, which beats squinting at faded pencil notes on the door. It counts when you sell, too. Inspectors working for buyers linger over a 1960s panel in Day Heights, and a current one ends that conversation and keeps electrical trouble away later.',
+        body: 'Most panels here went in with the house, when the heaviest load was a range and a window unit. A new one has the capacity to run central air, an electric dryer, a heat pump or a car charger at once without a breaker letting go, and its labels go on fresh, which beats squinting at faded pencil notes on the door. The upgrade counts when you sell, too. Inspectors working for buyers linger over a 1960s panel in Day Heights, and a current one ends that conversation and keeps electrical trouble away later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Day Heights',
@@ -41,12 +41,12 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Day Heights',
-        body: 'We total what the house pulls now and add anything planned, such as a heat pump in place of the oil furnace, then size from that number instead of from the old box. A meter base or service line too small for the new panel becomes part of the scope. Duke Energy Ohio pulls and resets the meter. The county permit, with its rough and final inspections, is ours to handle.',
+        body: 'We total what the house pulls now and add anything planned, such as a heat pump in place of the oil furnace, then size from that number instead of from the old box. A meter base or service line too small for the new panel becomes part of the scope. On the day of the swap, Duke Energy Ohio pulls and resets the meter, while the county permit, with its rough and final inspections, is ours to handle.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Houses from the 1960s and 1970s fill Day Heights and the rest of Miami Township, and their panels keep us busy. Family owned since 1993, with licensed, insured electricians and one flat price before the work.',
+      'Houses from the 1960s and 1970s fill Day Heights and the rest of Miami Township, and their panels keep us busy. We’ve been family owned since 1993, our electricians are licensed and insured, and you get one flat price before the work.',
     sharedFaqs: [
       {
         q: 'How is a new panel priced in Day Heights?',

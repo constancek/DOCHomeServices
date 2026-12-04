@@ -35,7 +35,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in New Richmond',
-        body: 'Families here generally stay put. Plumbers finish a single room’s lines, bring water back, then shift to the next, so interruptions last only through each splice. A typical repipe takes a few days to a week depending on home size. Expect a call or text before every stage, so you always know which room is next, and sawdust gets vacuumed before the van pulls away.',
+        body: 'Families here generally stay put during a repipe, because plumbers finish a single room’s lines, bring water back, then shift to the next, so interruptions last only through each splice. A typical repipe takes a few days to a week depending on home size, and you can expect a call or text before every stage so you always know which room is next. Sawdust gets vacuumed before the van pulls away.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'How is repiping priced for a house in New Richmond?',
-        a: 'Price tracks square footage, how many sinks, tubs and appliances use water, and your choice of PEX or copper. Phone quotes are something we skip. Following the inspection you receive a written figure to approve first, and financing is offered if that eases things.',
+        a: 'Price tracks square footage, how many sinks, tubs and appliances use water, and your choice of PEX or copper. We need to see those in person, so we skip phone quotes; following the inspection you receive a written figure to approve first, and financing is offered if that eases things.',
       },
     ],
   },

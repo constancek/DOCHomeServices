@@ -27,7 +27,7 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Mount Adams',
-        body: 'Garages on this hill tend to be small, so we lean toward slim shop-style LED strips or a low-profile panel that clears the door track, plus a task light at the bench. LEDs pull far less power than the porcelain-socket bulbs they replace, barely warm up, and outlive them so thoroughly that ladder trips become rare. We set colour at about 4000K, crisp like a workshop and free of that icy blue tint. Cold-rated housings go into any garage nobody heats. Our order of work runs from how the space is used, to tracing existing wire, to marking positions, mounting, connecting and proving every fixture against electrical safety standards.',
+        body: 'Garages on this hill tend to be small, so we lean toward slim shop-style LED strips or a low-profile panel that clears the door track, plus a task light at the bench. LEDs pull far less power than the porcelain-socket bulbs they replace, barely warm up, and outlive them so thoroughly that ladder trips become rare. We set color at about 4000K, crisp like a workshop and free of that icy blue tint, and cold-rated housings go into any garage nobody heats. Our order of work runs from how the space is used, to tracing existing wire, to marking positions, mounting, connecting and proving every fixture against electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Mount Adams',
@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Adams',
-        body: 'Outside, we fit a sealed, weather-rated fixture above the door and a motion sensor light where the walk meets the street, so steep drives and stairs stop being a guess after sunset. When a garage borrows a tired circuit from the house, or overloads it, we run a dedicated one and price it upfront. Adding tool outlets during that trip avoids another permit. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file ours wherever needed.',
+        body: 'Outside, we fit a sealed, weather-rated fixture above the door and a motion sensor light where the walk meets the street, so steep drives and stairs stop being a guess after sunset. When a garage borrows a tired circuit from the house, or overloads it, we run a dedicated one and price it upfront, and adding tool outlets during that same trip avoids another permit. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file ours wherever needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Garage Lighting',
@@ -48,7 +48,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'How long will installing garage lights take on a hillside lot?',
-        a: 'Most installs wrap up within a few hours. Fixtures swapped onto wiring that’s already sound go quickest. Running a fresh feed up or down a slope to a detached garage stretches the day, and we say which case yours is when you get the quote.',
+        a: 'Most installs wrap up within a few hours, and how long yours takes depends on the wiring. Fixtures swapped onto wiring that’s already sound go quickest, while running a fresh feed up or down a slope to a detached garage stretches the job across more of the day. We say which case yours is when you get the quote.',
       },
       {
         q: 'Which garage fixtures cope with winter in Mount Adams?',

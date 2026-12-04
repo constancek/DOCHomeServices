@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Since so much of Harrison is recent construction, the plumbing calls we get there rarely involve worn-out pipe. Instead it is a crimp ring that crept loose, one bath starving while another showers or a dishwasher tied in by somebody in a hurry. Census figures put the median build year at 1992, with more than two in five homes finished after 2000. About three in four are owner occupied, and apartment buildings fill much of the rest. We trace the fault and hand you a set price to accept first.',
+    'Since so much of Harrison is recent construction, the plumbing calls we get there rarely involve worn-out pipe. Census figures put the median build year at 1992, with more than two in five homes finished after 2000. About three in four are owner occupied, and apartment buildings fill much of the rest. In houses that new, the call is more often a crimp ring that crept loose, one bath starving while another showers or a dishwasher tied in by somebody in a hurry. We trace the fault and hand you a set price to accept first.',
   emergencyParagraph:
-    'A ruptured laundry hose or an upstairs bowl brimming over will push through subflooring and mark the drywall underneath, and each hour enlarges the mess. Close the main and keep elderly relatives away from puddles. Even newer walls can freeze a line on bitter nights below freezing. We sort out most of these same day, Saturdays and Sundays as well.',
+    'A ruptured laundry hose or an upstairs bowl brimming over will push through subflooring and mark the drywall underneath, and each hour enlarges the mess, so close the main and keep elderly relatives away from puddles. Bitter nights below freezing bring breaks of their own, since even newer walls can freeze a line. We sort out most of these same day, Saturdays and Sundays as well.',
   commonIntro:
     'Across newer subdivisions and apartment buildings in Harrison, these clues usually lead to a service call.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Harrison',
-        body: 'If a lone faucet has lost its push, debris in the spout screen is the usual reason, and a quick clean sorts it. If all of them have lost it, the issue sits in the supply line or a valve feeding the home. Recurring clogs may be at the trap or deeper in. We pin down which, rebalance pressure and arrange checkups, so the fix stays put.',
+        body: 'If a lone faucet has lost its push, debris in the spout screen is the usual reason, and a quick clean sorts it. If all of them have lost it, the issue sits in the supply line or a valve feeding the home. Clogs follow the same logic, since one that keeps coming back may sit at the trap or deeper in the line. Either way we pin down which it is, rebalance pressure and arrange checkups, so the fix stays put.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What kind of work is plumbing repair in Harrison?',
-        a: 'Toilets and basins, tub and shower trim, pressure complaints, sluggish drains and appliance connections. In a newer home that frequently means redoing how something was first installed. If we uncover a larger pipe or sewer issue, we explain it and quote it on its own.',
+        a: 'It covers toilets and basins, tub and shower trim, pressure complaints, sluggish drains and appliance connections. In a newer home that frequently means redoing how something was first installed, because the original hookup is where the fault began. If we uncover a larger pipe or sewer issue along the way, we explain it and quote it on its own.',
       },
       {
         q: 'How do you price a plumbing repair in Harrison?',

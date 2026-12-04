@@ -12,7 +12,7 @@ export const walnutHills: LocationServiceCopy = {
     },
     {
       q: 'I rent in Walnut Hills. Who replaces the light fixtures?',
-      a: 'The owner or property manager decides and books it, since the fixture belongs to the building. Swapping a bulb is fine for you to do. Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order. We hang lights, not leases, so email or call your landlord first.',
+      a: 'The owner or property manager decides and books it, since the fixture belongs to the building. Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order, so a dead or broken fixture is theirs to fix. Swapping a bulb is fine for you to do in the meantime. We hang lights, not leases, so email or call your landlord first.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Walnut Hills',
-        body: 'With plaster that old, the support behind a fixture matters more than its looks. A chandelier or other weighty piece needs a box or brace rated to hold it, and anything with blades needs a fan-rated box. Many ceilings built before 1940 have no ground conductor, and that has to be solved before certain fixtures can go up. Adding a light where none has been means fishing new cable through lath, a switch and a permit, reviewed and inspected inside Cincinnati by Inspection Bureau, Inc. (IBI).',
+        body: 'With plaster that old, the support behind a fixture matters more than its looks. A chandelier or other weighty piece needs a box or brace rated to hold it, and anything with blades needs a fan-rated box, since a light-duty box in old plaster isn’t built for that weight or motion. Many ceilings built before 1940 also have no ground conductor, and that has to be solved before certain fixtures can go up. Adding a light where none has been is a bigger job again: it means fishing new cable through lath, adding a switch and pulling a permit, which inside Cincinnati is reviewed and inspected by Inspection Bureau, Inc. (IBI).',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Walnut Hills',
@@ -40,11 +40,11 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians check how the box is anchored, test for a ground and inspect brittle old wire before a fixture goes up. Each light is supported properly and wired to code, at a price agreed first.',
+      'Before a fixture goes up, licensed electricians check how the box is anchored, test for a ground and inspect brittle old wire, since any one of those can make a new light unsafe. Each light is supported properly and wired to code, at a price agreed first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to hang a light fixture in Walnut Hills?',
-        a: 'A flat quote follows a look inside the ceiling. A heavy chandelier, a lath-mounted box that needs replacing, a missing ground or a spot with no wiring yet all raise it. Owners redoing several rooms or a whole building can use financing if they qualify.',
+        a: 'A flat quote follows a look inside the ceiling, because what we find there sets the work. A heavy chandelier, a lath-mounted box that needs replacing, a missing ground or a spot with no wiring yet all raise it. Owners redoing several rooms or a whole building, where those items add up, can use financing if they qualify.',
       },
       {
         q: 'How long does a light fixture installation usually take?',

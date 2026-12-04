@@ -37,7 +37,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Milford?',
-        body: 'Start with the install year on the boiler’s label; a 1930s house can easily have a much younger boiler. A worn pump, valve, igniter or expansion tank gets swapped, and a boiler with life left keeps running. If water is coming from a section, the vessel or the heat exchanger, or the boiler breaks down every winter, we write up a new-boiler price next to the repair. Have it serviced each year before the cold arrives. The visit runs about 60 to 90 minutes: pressure, expansion tank, safety controls, burner and venting, a look for leaks, and every radiator bled. Landlords avoid the January no-heat call that way.',
+        body: 'Start with the install year on the boiler’s label; a 1930s house can easily have a much younger boiler. A worn pump, valve, igniter or expansion tank gets swapped, and a boiler with life left keeps running. If water is coming from a section, the vessel or the heat exchanger, or the boiler breaks down every winter, we write up a new-boiler price next to the repair. Whichever way that goes, have the boiler serviced each year before the cold arrives. The visit runs about 60 to 90 minutes and covers pressure, expansion tank, safety controls, burner and venting, a look for leaks, and every radiator bled. That yearly visit is how landlords avoid the January no-heat call.',
       },
     ],
     whyTitle: 'Why Milford Homeowners and Landlords Call Us',

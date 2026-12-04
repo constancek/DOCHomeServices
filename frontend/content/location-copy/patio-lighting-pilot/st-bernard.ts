@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Around Ivorydale and toward Tower Avenue, the porch is the patio for most people in St. Bernard, and the first question is whether power reaches it besides the old ceiling bulb. Census figures date the typical house to 1955, roughly one in three predates 1940, and doubles are common, so two families often split one porch roof and one strip of yard. Plenty of these are rentals. We stand on the porch, trace a feed back to the panel and hand over a firm number before anything gets cut.',
+    'Around Ivorydale and toward Tower Avenue, the porch is the patio for most people in St. Bernard, and the first question is whether power reaches it besides the old ceiling bulb. Census figures date the typical house to 1955, roughly one in three predates 1940, and doubles are common, so two families often split one porch roof and one strip of yard, and plenty of these are rentals. Whoever owns it, we stand on the porch, trace a feed back to the panel and hand over a firm number before anything gets cut.',
   commonIntro:
     'Doubles and older single houses in St. Bernard keep sending us the same four porch and yard complaints.',
   localFaqs: [
     {
       q: 'We own a double in St. Bernard. Can each side get its own porch lights?',
-      a: 'It can, and that’s usually the tidier answer. We feed each half from that unit’s own panel, so neither tenant pays for the neighbour’s bulbs. Under the shared roof each side gets a damp-rated fixture, plus a GFCI outlet behind a bubble cover if someone wants café strings along the railing.',
+      a: 'It can, and that’s usually the tidier answer. We feed each half from that unit’s own panel, so neither tenant pays for the neighbor’s bulbs. Under the shared roof each side gets a damp-rated fixture, plus a GFCI outlet behind a bubble cover if someone wants café strings along the railing.',
     },
     {
       q: 'I rent one half of a double in St. Bernard. Who arranges porch wiring?',
@@ -27,15 +27,15 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in St. Bernard',
-        body: 'Since a solid roof covers nearly every front porch on these blocks, damp-rated gear is fine there: a flush ceiling light, maybe a lantern beside each door of a double. The stoop stairs take small riser lights so nobody misjudges the last step onto Washington Avenue concrete. Out back, yards are tight, and a single run of café strings or two pendant lanterns beats a cluster of poles. Those strings clip to a tensioned steel messenger wire, so the cord never bears load. Uncovered fixtures need the wet rating. When an outdoor outlet goes quiet, push its GFCI reset button, then glance at the breaker and the bulb sockets.',
+        body: 'Since a solid roof covers nearly every front porch on these blocks, damp-rated gear is fine there: a flush ceiling light, maybe a lantern beside each door of a double. The stoop stairs take small riser lights so nobody misjudges the last step onto Washington Avenue concrete. Out back, yards are tight, and a single run of café strings or two pendant lanterns beats a cluster of poles. Those strings clip to a tensioned steel messenger wire, so the cord never bears load, and any fixture left uncovered needs the wet rating. Later on, if an outdoor outlet goes quiet, push its GFCI reset button, then glance at the breaker and the bulb sockets.',
       },
       {
         title: 'Patio Lighting Layouts in St. Bernard',
-        body: 'Front porch evenings and back yard suppers want different light, so we sketch each separately. Whoever grills or deals cards gets the stronger fixture; the glider and rocking chairs get a dimmer, warmer level, and each riser and slab edge gets marked. On a double, both halves should look matched from the street. We ask how your household uses the space first, propose fixtures and spots, wire everything with outdoor-rated parts to code, then stand outside with you after sunset to judge brightness. Most patio installs are done in a single day.',
+        body: 'Front porch evenings and back yard suppers want different light, so we sketch each separately. Whoever grills or deals cards gets the stronger fixture; the glider and rocking chairs get a dimmer, warmer level, and each riser and slab edge gets marked. On a double, both halves should look matched from the street. We ask how your household uses the space first, propose fixtures and spots, wire everything with outdoor-rated parts to code, then stand outside with you after sunset to judge brightness, and most patio installs wrap up in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in St. Bernard',
-        body: 'No outlet out there means fresh wiring from the panel, usually fished across the porch ceiling or tucked behind the soffit board, and that run is priced before any drilling. An inside wall switch by the front door rides along cheaply. GFCI guards every outdoor circuit, splices live in gasketed weatherproof boxes, and NOAA’s January low near 23°F is why tape never counts as a splice. We pull the permit where one is needed.',
+        body: 'No outlet out there means fresh wiring from the panel, usually fished across the porch ceiling or tucked behind the soffit board, and that run is priced before any drilling. While we’re running it, an inside wall switch by the front door rides along cheaply. Outside, GFCI guards every outdoor circuit and splices live in gasketed weatherproof boxes, since NOAA’s January low near 23°F is why tape never counts as a splice. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'How do porch and patio lights stay safe outdoors in St. Bernard?',
-        a: 'GFCI protection trips any outdoor circuit once dampness begins leaking current somewhere it shouldn’t. Porch-roof fixtures carry a damp rating; yard ones carry a wet rating. Every splice sits inside a weatherproof box, and strings hang off a steel messenger with strain relief instead of their own cord.',
+        a: 'GFCI protection trips any outdoor circuit once dampness begins leaking current somewhere it shouldn’t. The fixtures are matched to where they hang, so porch-roof fixtures carry a damp rating and yard ones carry a wet rating. Every splice sits inside a weatherproof box, and strings hang off a steel messenger with strain relief instead of their own cord.',
       },
     ],
   },

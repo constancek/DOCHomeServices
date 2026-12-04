@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'In Western Hills, the LED work we do lands mostly in houses from the 1950s and early 1960s. Census figures for ZIP codes 45211 and 45238 give medians of 1958 and 1962, with the 1950s the peak building decade in 45238 and about six in ten homes there standing detached. Around Glenway Avenue and Ferguson Road, houses of that vintage typically light the kitchen from one ceiling fixture, leave the basement dim and run rotary dimmers built for filament lamps. We test, then agree a price.',
+    'In Western Hills, the LED work we do lands mostly in houses from the 1950s and early 1960s. Census figures for ZIP codes 45211 and 45238 give medians of 1958 and 1962, with the 1950s the peak building decade in 45238 and about six in ten homes there standing detached. Around Glenway Avenue and Ferguson Road, houses of that vintage typically light the kitchen from one ceiling fixture, leave the basement dim and run rotary dimmers built for filament lamps. Before any LED goes in, we test what’s there, then agree a price with you.',
   commonIntro:
     'Whether the address is in the city, Cheviot or Green Township, the mid-century houses share the same lighting gaps across Western Hills.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Western Hills',
-        body: 'In Western Hills, switching to LED often means changing lighting that hasn’t moved since the first owners. Hall bulbs fail, the basement stays murky and the living room has bright spots and dark corners. We review the room, propose LED fittings and placement, plan safe connections, install, check brightness and confirm code. LED stands for light-emitting diode, a semiconductor that turns current straight into light instead of heating a filament, which is why it runs cool and draws less power. Ladder trips for bulb changes become rare. For a single dead light, try a fresh bulb and make sure any dimmer on it is rated for LED.',
+        body: 'In Western Hills, switching to LED often means changing lighting that hasn’t moved since the first owners, and the signs are familiar: hall bulbs fail, the basement stays murky and the living room has bright spots and dark corners. We review the room, propose LED fittings and placement, plan safe connections, install, check brightness and confirm code. LED stands for light-emitting diode, a semiconductor that turns current straight into light instead of heating a filament, which is why it runs cool, draws less power and makes ladder trips for bulb changes rare. If only a single light has died, try a fresh bulb first and make sure any dimmer on it is rated for LED.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Western Hills',
@@ -39,7 +39,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Western Hills',
-        body: 'Living rooms and bedrooms in Western Hills feel right in amber light near 2700K, close to the bulbs these houses had when new. A kitchen wants something crisper, and a high-CRI lamp keeps food from looking grey on the plate. Cold light belongs in a garage or basement workshop, not the den. Dimmers make sense in the living and dining rooms.',
+        body: 'Living rooms and bedrooms in Western Hills feel right in amber light near 2700K, close to the bulbs these houses had when new. A kitchen wants something crisper, and a high-CRI lamp keeps food from looking gray on the plate. Cold light belongs in a garage or basement workshop, not the den, and in the living and dining rooms, where the mood shifts through the evening, dimmers make sense.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for LED Lighting',
@@ -48,7 +48,7 @@ export const westernHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the cost of LED lighting in Western Hills?',
-        a: 'Fittings cost little these days, so you’re paying chiefly for labour and wiring, which covers cans, cabinet strips, new circuits and replacement dimmers. One flat figure comes before work, weighted by how many fittings, how much fuss the install takes and the lighting style, and qualifying homeowners can spread the cost with financing.',
+        a: 'Fittings cost little these days, so you’re paying chiefly for labor and wiring, which covers cans, cabinet strips, new circuits and replacement dimmers. Before work you get one flat figure, weighted by how many fittings, how much fuss the install takes and the lighting style, and qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'Why do diode bulbs waver on my old dimmer switch?',

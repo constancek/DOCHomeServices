@@ -8,7 +8,7 @@ export const addyston: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is there room for a hot tub behind the small company-era houses in Addyston?',
-      a: 'Usually there is, on a patio a few steps from the back door. A short hop from the house keeps conduit cheap. What decides the price in a house that age is the panel, so we open the cover, count what’s free and tally the load first.',
+      a: 'Usually there is, on a patio a few steps from the back door, and that short hop from the house keeps the conduit cheap. In a house that age the run is rarely what decides the price; the panel is, so we open the cover, count what’s free and tally the load before quoting.',
     },
     {
       q: 'As a renter in Addyston, how do I get a spa hooked up?',
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Addyston',
-        body: 'With hot tub wiring in Addyston, the panel sets the scope. Open the cover in one of the older houses near the river and you often find every slot used, sometimes with circuits doubled up. We tally what the house already draws, work out whether a heater and pumps fit on top, and choose the spa breaker from the tub maker’s spec sheet. When the panel can’t take it, we quote that work on the same sheet as the spa job, and our Electrical Panel Replacement page explains it. Houses built from the 1960s on usually have more room. You hear the choices and the price before anything changes.',
+        body: 'With hot tub wiring in Addyston, the panel sets the scope. Open the cover in one of the older houses near the river and you often find every slot used, sometimes with circuits doubled up, while houses built from the 1960s on usually have more room. In both, we tally what the house already draws, work out whether a heater and pumps fit on top, and choose the spa breaker from the tub maker’s spec sheet. When the panel can’t take it, we quote that work on the same sheet as the spa job, and our Electrical Panel Replacement page explains it. You hear the choices and the price before anything changes.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Addyston',
@@ -35,7 +35,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Addyston',
-        body: 'Outside, the spa wiring in Addyston sits through humid summers, wet springs and freezing nights. We use outdoor-rated boxes, sealed fittings and conduit that stays put, set the shutoff where you can see the tub without standing over it, and bond the frame and any metal close by. The Ohio River floods here, so any spa equipment that has been under water stays off until we test it. We file for the permit and meet the inspector.',
+        body: 'Outside, the spa wiring in Addyston sits through humid summers, wet springs and freezing nights, so we build it for that weather. We use outdoor-rated boxes, sealed fittings and conduit that stays put, set the shutoff where you can see the tub without standing over it, and bond the frame and any metal close by. Rising water is the other risk: the Ohio River floods here, so any spa equipment that has been under water stays off until we test it. We also file for the permit and meet the inspector.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Addyston Choose Us for Hot Tub Wiring',

@@ -35,7 +35,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Spring Grove Village',
-        body: 'Owners and tenants stay in the house. Work moves room by room, the water stays on as much as possible, and the main goes off only briefly while each new section is tied in. Expect a few days to a week depending on home size. We describe each step before it starts, keep to the schedule we gave and sweep up as we go.',
+        body: 'Owners and tenants in Spring Grove Village stay in the house while we repipe. Work moves room by room so the water stays on as much as possible, and the main goes off only briefly while each new section is tied in. Depending on home size, expect a few days to a week, and we describe each step before it starts, keep to the schedule we gave and sweep up as we go.',
       },
     ],
     whyTitle: 'Why Owners of Prewar Houses in Spring Grove Village Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'How do you figure the cost of a whole-house repipe in Spring Grove Village?',
-        a: 'From the size of the house, how many fixtures it has and whether it gets PEX or copper. We don’t do phone quotes, because the system has to be seen first. You get the estimate in writing after the inspection, and work starts only with your approval. Financing is available.',
+        a: 'From the size of the house, how many fixtures it has and whether it gets PEX or copper. We don’t do phone quotes, because the system has to be seen first. You get the estimate in writing after the inspection, work starts only with your approval, and financing is available on that written figure for owners who want it.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'After a storm in Elsmere, the houses that get repaired first are the ones that called first, because every electrician’s list fills the same morning. The typical home here dates from 1970, Census figures show, with houses from nearly every decade since the 1930s, so damage ranges from a worn panel and original entrance cable to a newer mast pulled over by a limb. Report the meter or mast before clearing the yard. We photograph the damage and set the price before work.',
+    'After a storm in Elsmere, the houses that get repaired first are the ones that called first, because every electrician’s list fills the same morning. The typical home here dates from 1970, Census figures show, with houses from nearly every decade since the 1930s, so damage ranges from a worn panel and original entrance cable to a newer mast pulled over by a limb. Since the lists fill that fast, report the meter or mast damage before clearing the yard. We photograph the damage and set the price before work.',
   emergencyParagraph:
-    'Once a storm cuts power in Elsmere, the furnace, the air conditioner and the sump pump go quiet together, often in the rain. Anything on the ground that might be a line is for 911 and your utility to deal with. Calls flood in the next morning, yet we still reach most houses that day, weekends included.',
+    'Once a storm cuts power in Elsmere, the furnace, the air conditioner and the sump pump go quiet together, often while it’s still raining, which is when a basement needs that pump most. Before anyone steps outside to look, remember that anything on the ground that might be a line is for 911 and your utility to deal with. Calls flood in the next morning, yet we still reach most houses that day, weekends included.',
   commonIntro:
     'Houses here run from prewar to brand new, and the storm work we see spans every one of them:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Elsmere',
-        body: 'Treat every wire that comes down as live, since you can’t tell from looking. Children and the dog wait inside, grown-ups keep a long way off, and branches lying across it stay there. Your opening calls go to 911 and the utility. Run any portable generator outside, away from doors and windows, with the fridge or freezer plugged directly into it. Wired into the panel or a wall outlet with no transfer switch, a generator can backfeed the line and kill a lineworker. After two trips of the main breaker, stop flipping it. Call us about the mast or meter, then deal with the branches.',
+        body: 'Treat every wire that comes down as live, since you can’t tell from looking. Keep children and the dog inside, keep grown-ups a long way off, and leave any branches lying across the wire where they are. Your opening calls go to 911 and the utility. While the power stays off, run any portable generator outside, away from doors and windows, with the fridge or freezer plugged directly into it. A generator wired into the panel or a wall outlet with no transfer switch can backfeed the line and kill a lineworker out on it. Inside the house, once the main breaker has tripped twice, stop flipping it and leave it off. Call us about the mast or meter, then deal with the branches.',
       },
       {
         title: 'Surge Damage After a Storm in Elsmere',
@@ -46,15 +46,15 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my house in Elsmere have no power when the neighbours do?',
-        a: 'Your utility’s crews restore their own lines and leave anything broken on your side for an electrician. A pulled-off meter box or a kinked mast won’t be energised, so the house sits dark until a licensed electrician has rebuilt it and an inspector has okayed the job.',
+        a: 'Your utility’s crews restore their own lines and leave anything broken on your side for an electrician. A pulled-off meter box or a kinked mast won’t be energized while it is damaged, so the house sits dark until a licensed electrician has rebuilt it and an inspector has okayed the job.',
       },
       {
         q: 'What does my insurance company need for storm damage in Elsmere?',
-        a: 'Adjusters generally ask for photos from before anything was fixed and an invoice broken into items. Damage to equipment on the homeowner’s side goes to whoever insures the house, and the utility won’t contribute. Those photos are the first thing we take, the repair is itemised, and qualifying homeowners can use financing.',
+        a: 'Adjusters generally ask for photos from before anything was fixed and an invoice broken into items. Damage to equipment on the homeowner’s side goes to whoever insures the house, since the utility won’t contribute, so those photos are the first thing we take and the repair is itemized on the bill. Qualifying homeowners in Elsmere can also use financing.',
       },
       {
         q: 'How soon can you come out to Elsmere after a storm?',
-        a: 'Mostly on when you ring. The whole area phones in that same morning, so the first callers get the first visits, and even so most houses here see an electrician that day, weekends included. Once we’re on site, the repair normally wraps up in a single day.',
+        a: 'It depends mostly on when you ring. The whole area phones in that same morning, so the first callers get the first visits, and even so most houses here see an electrician that day, weekends included. Once we’re on site, the repair normally wraps up in a single day.',
       },
     ],
   },

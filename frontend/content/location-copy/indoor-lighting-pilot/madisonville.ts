@@ -27,7 +27,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Madisonville',
-        body: 'Pre-war or brand new, a house in Madisonville gets planned as a whole, starting with what each room is really for. Counter task light is the big win in the kitchen. The living room wants layers, a general light across the room with accent light on a wall, a shelf or the reading spot by the window. Recessed lights suit hallways and open rooms in the newer houses, while a carefully placed fixture can carry a room in a pre-war one. Bedrooms, baths and basements each get a layout fitted to their style and their use. When a light dies, try a fresh bulb and check the breaker first.',
+        body: 'Pre-war or brand new, a house in Madisonville gets planned as a whole, starting with what each room is really for. Counter task light is the big win in the kitchen. The living room wants layers, a general light across the room with accent light on a wall, a shelf or the reading spot by the window. Recessed lights suit hallways and open rooms in the newer houses, while a carefully placed fixture can carry a room in a pre-war one. Bedrooms, baths and basements each get a layout fitted to their style and their use. And if a light dies after all that planning, try a fresh bulb and check the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Madisonville',
@@ -44,7 +44,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Madisonville?',
-        a: 'Picture the bill as a stack. At the bottom sit the fixtures, then whatever the opened boxes reveal, then any fresh circuit or rewiring, and on top the count of rooms or units. We tour the place, then a flat rate lands in front of you to approve before we start. Qualifying homeowners can finance it.',
+        a: 'Picture the bill as a stack. At the bottom sit the fixtures, then whatever the opened boxes reveal, then any fresh circuit or rewiring, and on top the count of rooms or units. We tour the place to see every layer, then a flat rate lands in front of you to approve before we start, and qualifying homeowners can finance it rather than pay all at once.',
       },
       {
         q: 'Old house or new, how should each room in Madisonville be lit?',

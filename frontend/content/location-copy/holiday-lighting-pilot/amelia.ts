@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Around Amelia, now split between Pierce and Batavia townships, holiday lighting means two kinds of client. One is the owner of a newer subdivision house with a big gabled front. The other is a condo association or an apartment owner. Census figures show a large share of homes here went up after 2000, and many households rent. Recent builds tend to have a tall peak above the garage, mulched beds and saplings. Our crew tours the house, finds each exterior plug and quotes the plan before anyone climbs.',
+    'Around Amelia, now split between Pierce and Batavia townships, holiday lighting means two kinds of client: the owner of a newer subdivision house with a big gabled front, and a condo association or an apartment owner. That mix follows the housing, since Census figures show a large share of homes here went up after 2000 and many households rent. Those recent builds tend to have a tall peak above the garage, mulched beds and saplings, and the display is planned around them. Before anyone climbs, our crew tours the house, finds each exterior plug and quotes the plan.',
   commonIntro:
     'In Amelia, most holiday jobs land on recent subdivision houses and on townhouse rows. The usual reasons people ring us:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Amelia',
-        body: 'Around Amelia, newer houses let the gables do most of the talking. Each peak and the eave below it get crisp, unbroken runs, then we add the front windows, the porch posts and the beds beside the walk. Saplings can be wound trunk to tip, and a door wreath with lit garland frames the entry. Along a townhouse row, color and spacing stay identical from the first unit to the last. Pick warm white or a multi-color mix and decide where the eye lands first. Commercial-grade sets keep their glow through New Year, while bargain strands often dim before Christmas.',
+        body: 'Around Amelia, newer houses let the gables do most of the talking. Each peak and the eave below it get crisp, unbroken runs, then we add the front windows, the porch posts and the beds beside the walk. Saplings can be wound trunk to tip, and a door wreath with lit garland frames the entry. Along a townhouse row, color and spacing stay identical from the first unit to the last so the row reads as one display. Your part is picking warm white or a multi-color mix and deciding where the eye lands first, and ours is choosing sets that last: commercial-grade sets keep their glow through New Year, while bargain strands often dim before Christmas.',
       },
       {
         title: 'Safe Holiday Light Installation in Amelia',
@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Amelia',
-        body: 'A big display can ask more of one exterior circuit than it wants to give, even on a recent build. We share the draw across circuits, guard each exterior run with GFCI and seal joints against the freeze-thaw swing. NOAA puts the January low near 23°F, cold enough to split cheap plugs. If anything fails in December, we return, and removal is booked with the hanging.',
+        body: 'A big display can ask more of one exterior circuit than it wants to give, even on a recent build, so we share the draw across circuits, guard each exterior run with GFCI and seal joints against the freeze-thaw swing. That sealing earns its keep, since NOAA puts the January low near 23°F, cold enough to split cheap plugs. If anything fails in December, we return to fix it, and removal is booked at the same time as the hanging.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Amelia Choose Us for Holiday Lighting',

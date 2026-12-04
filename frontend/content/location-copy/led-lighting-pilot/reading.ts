@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, the first LED complaint is usually a dining room dimmer that hums, or bulbs that shimmer on it, because someone fitted it for filament lamps back in the 1950s or 1960s. Census figures set the city’s median home at 1956, with nearly a quarter older than 1940, so push-button switches, glass ceiling bowls and tired wiring turn up often. About four in ten homes are rented. We pull the cover plates, test the dimmers and splices, and agree a flat figure before work.',
+    'In Reading, the first LED complaint is usually a dining room dimmer that hums, or bulbs that shimmer on it, because someone fitted it for filament lamps back in the 1950s or 1960s. Census figures set the city’s median home at 1956, with nearly a quarter older than 1940, so push-button switches, glass ceiling bowls and tired wiring turn up often. About four in ten homes are rented, and whether the owner or the occupant calls, we pull the cover plates, test the dimmers and splices, and agree a flat figure before work.',
   commonIntro:
     'Homes in Reading run from 1920s frame houses near Benson Street to postwar ranches and apartment blocks, and these four lighting faults show up in all of them.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Reading',
-        body: 'Owners in Reading call when a room looks dated, feels dim or goes through bulbs too fast. LED fixes that because a small chip gives off light directly when current crosses it, without a thin wire heated to a glow, so it stays cool, pulls less power and outlasts the old lamps many times over. That matters most in a kitchen or family room lit every evening. We look at how you use the room, suggest fixtures and where to put them, plan safe hookups, mount them, measure the light by eye and confirm code. Check that a dead lamp isn’t just a spent bulb or a tripped breaker first.',
+        body: 'Owners in Reading call when a room looks dated, feels dim or goes through bulbs too fast. LED fixes that because a small chip gives off light directly when current crosses it, without a thin wire heated to a glow, so it stays cool, pulls less power and outlasts the old lamps many times over. That matters most in a kitchen or family room lit every evening. We look at how you use the room, suggest fixtures and where to put them, plan safe hookups, mount them, measure the light by eye and confirm code. Before you book, though, check that a dead lamp isn’t just a spent bulb or a tripped breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Reading',
@@ -39,16 +39,16 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Reading',
-        body: 'Living rooms and bedrooms in Reading’s older houses keep their familiar feel at about 2700K, a soft, warm white. Kitchens and bathrooms look cleaner at 3000K. Over the counters, a high-CRI lamp keeps a ripe tomato red rather than dull brown. A chandelier on a dimmer rated for LED gives a dining room bright light for dinner and a low glow afterward.',
+        body: 'Living rooms and bedrooms in Reading’s older houses keep their familiar feel at about 2700K, a soft, warm white. Kitchens and bathrooms look cleaner a step cooler at 3000K, and over the counters the color rendering matters as much as the tone: a high-CRI lamp keeps a ripe tomato red rather than dull brown. In the dining room, a chandelier on a dimmer rated for LED handles both needs, bright light for dinner and a low glow afterward.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians who pull the cover plates and test old dimmers and splices first, fit LED-rated controls and wire cans and cabinet strips to code. Owners and landlords agree one flat figure before we begin.',
+      'Our licensed electricians pull the cover plates and test old dimmers and splices first, then fit LED-rated controls and wire cans and cabinet strips to code. Owners and landlords agree one flat figure before we begin.',
     sharedFaqs: [
       {
         q: 'What does it cost to put in LED lighting in Reading?',
-        a: 'Hardware is the small part, since LED fixtures are cheap now. Labour and wiring make up most of it, whether that’s ceiling cans, cabinet strips, a new circuit or a dimmer swap. Fixture count, how hard the install is and the type of light set the flat figure we quote first. Qualifying homeowners can finance.',
+        a: 'Hardware is the small part, since LED fixtures are cheap now. Labor and wiring make up most of the cost, whether that’s ceiling cans, cabinet strips, a new circuit or a dimmer swap. Fixture count, how hard the install is and the type of light set the flat figure we quote first, and qualifying homeowners can finance it.',
       },
       {
         q: 'In Reading, why does the old dimmer in my house make LED bulbs shimmer?',
@@ -56,7 +56,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'How do I choose a color temperature for rooms in Reading?',
-        a: 'Pick roughly 2700K for living rooms and bedrooms and 3000K for kitchens and baths. Light at 4000K or cooler belongs over a garage bench, not a sofa. Kitchens need crisp, bright light with good colour rendering, while a living room wants something softer.',
+        a: 'Pick roughly 2700K for living rooms and bedrooms and 3000K for kitchens and baths. Kitchens need that crisp, bright light with good color rendering, while a living room wants something softer. Light at 4000K or cooler belongs over a garage bench, not a sofa.',
       },
     ],
   },

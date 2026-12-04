@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'In the Villages of Roll Hill, furnace maintenance is booked by management, not by residents. It’s essentially one complex of garden apartments and townhomes, mostly Section 8 housing, overhauled in a renovation from 2010 to 2012. Census figures show 86.4% of homes rented and 52.2% heating with gas, so a typical round is many closet furnaces in a row. Residents should report heat concerns to the management office. For managers, the price per unit is set before work starts, and we say so when a furnace needs nothing.',
+    'In the Villages of Roll Hill, furnace maintenance is booked by management, not by residents. It’s essentially one complex of garden apartments and townhomes, mostly Section 8 housing, overhauled in a renovation from 2010 to 2012. Census figures show 86.4% of homes rented and 52.2% heating with gas, so a typical round is many closet furnaces in a row. Residents who notice a heat problem should report it to the management office, which schedules us. For managers, the price per unit is set before work starts, and we say so when a furnace needs nothing.',
   commonIntro:
     'These usually lead management in the Villages of Roll Hill to book a round of furnace visits:',
   localFaqs: [
     {
       q: 'I live in the Villages of Roll Hill. Can I book a furnace tune-up for my apartment?',
-      a: 'No. The furnace belongs to the property, so management arranges its upkeep. Report a burning smell, a new noise or a clogged-looking filter to the office, in writing if you can. Within Cincinnati, rentals where tenants don’t control their heat must reach 70F inside after a full day under 60F outdoors. We service furnaces, not leases.',
+      a: 'No. The furnace belongs to the property, so management arranges its upkeep. Report a burning smell, a new noise or a clogged-looking filter to the office, in writing if you can. The city sets a floor on heat as well: within Cincinnati, rentals where tenants don’t control their heat must reach 70F inside after a full day under 60F outdoors. We service furnaces, not leases.',
     },
     {
       q: 'Does a furnace in a renovated apartment in the Villages of Roll Hill still need yearly maintenance?',
@@ -44,7 +44,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced for a complex like the Villages of Roll Hill?',
-        a: 'Per furnace at a flat rate, with the whole round on one quote before work starts. Gas or electric and access to each closet set the rate. Anything we find needing repair is priced unit by unit, and management decides what goes ahead.',
+        a: 'Per furnace at a flat rate, with the whole round on one quote before work starts. The rate for each unit depends on whether it burns gas or runs on electricity and how easy its closet is to reach. Anything we find needing repair is priced unit by unit, and management decides what goes ahead.',
       },
       {
         q: 'How often should apartment furnaces be serviced, and when?',
@@ -52,7 +52,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'What can residents do to help their furnace between visits?',
-        a: 'Keep furniture and curtains off the vents and return grille, keep the furnace closet free of storage, and change thermostat batteries if the thermostat is yours to manage. Tell management about a dirty filter. Never open the burner compartment or touch the gas valve.',
+        a: 'Keep furniture and curtains off the vents and return grille so air can move, keep the furnace closet free of storage, and change thermostat batteries if the thermostat is yours to manage. If the filter looks dirty, tell management so they can have it changed. Never open the burner compartment or touch the gas valve, since those stay with the technician.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'Threaded steel water pipe drives a good part of the plumbing work in Mount Healthy, mostly in houses that predate the sixties. Census figures set the median construction year at 1956, and close to three homes in ten were standing before 1940, an era when galvanized lines were the default. Half the households rent, so landlords tend to book repairs while tenants report what they see. Our plumber shows you the fault and a written flat price, and nothing gets cut until you agree.',
   emergencyParagraph:
-    'If a supply line bursts, water spreads through plaster and flooring until the main valve gets closed. Mold can grow in what stays damp, and people with asthma react most. Area January lows average near 23 degrees, enough to split an outside-wall pipe. Most bursts here see our plumber that same day, weekends too.',
+    'If a supply line bursts, water spreads through plaster and flooring until the main valve gets closed, and mold can grow in whatever stays damp, which people with asthma react to most. Area January lows average near 23 degrees, cold enough to split a pipe in an outside wall. Most bursts here see our plumber that same day, weekends too.',
   commonIntro:
     'Older single-family houses and rentals in Mount Healthy usually show pipe trouble through one of these four signals.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mount Healthy',
-        body: 'For houses built between the twenties and the fifties, rusting galvanized steel is the first thing our plumber looks for. Scale builds inside the pipe, the passage narrows and the threads at every joint wear thin until they drip. Iron drain lines in those same houses corrode along the bottom and eventually crack. Newer homes have their own wear points, mostly shutoff valves and joints. Lines in exterior walls or unheated rooms may freeze. Caustic drain products hasten the breakdown of aging drain pipe. Each cause takes its own repair, so we pin it down before pricing.',
+        body: 'For houses built between the twenties and the fifties, rusting galvanized steel is the first thing our plumber looks for. Scale builds inside the pipe, the passage narrows and the threads at every joint wear thin until they drip. Iron drain lines in those same houses corrode along the bottom and eventually crack, and caustic drain products hasten that breakdown in aging drain pipe. Newer homes have their own wear points, mostly shutoff valves and joints, and in a house of any age, lines in exterior walls or unheated rooms may freeze. Each cause takes its own repair, so we pin it down before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Mount Healthy',

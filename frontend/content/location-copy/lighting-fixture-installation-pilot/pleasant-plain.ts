@@ -27,7 +27,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Pleasant Plain',
-        body: 'Houses in this village are old enough that a dated fixture may hang from a box and wiring older still. Once it’s down, we see what holds the box, how stiff the old insulation has become, and whether a ground was ever brought in. Anything below today’s code is put right before the replacement is lifted, anchored, spliced in and flicked on for you. If a light goes dark before we arrive, a spare bulb, the wall toggle and the breaker handle are worth trying, and LED bulbs behave best on an LED-rated dimmer.',
+        body: 'Houses in this village are old enough that a dated fixture may hang from a box and wiring older still. Once it’s down, we see what holds the box, how stiff the old insulation has become, and whether a ground was ever brought in. Anything below today’s code is put right before the replacement is lifted, anchored, spliced in and flicked on for you. If a light goes dark before we arrive, a spare bulb, the wall toggle and the breaker handle are worth trying first, and if it sits on a dimmer, LED bulbs behave best on an LED-rated one.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Pleasant Plain',
@@ -35,7 +35,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Pleasant Plain',
-        body: 'LED is now standard in practically every new fixture, and it delivers clear, unwavering light for little electricity, keeps cool against old plaster and outlives the bulbs it replaces many times over. In a pre-war kitchen, one ceiling fixture for general light plus another above the sink makes the counters usable. The dining table gets its chandelier, and the parlour does best when overhead light and lamps share the work.',
+        body: 'LED is now standard in practically every new fixture, and it delivers clear, unwavering light for little electricity, keeps cool against old plaster and outlives the bulbs it replaces many times over. What changes from house to house is placement. In a pre-war kitchen, one ceiling fixture for general light plus another above the sink makes the counters usable, the dining table gets its chandelier, and the parlor does best when overhead light and lamps share the work.',
       },
     ],
     whyTitle: 'Why Village Homeowners in Pleasant Plain Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new light fixture cost in Pleasant Plain?',
-        a: 'Expect a single flat number after we’ve looked inside the box. A weighty or ornate piece, a box beyond saving, no ground conductor, and a brand-new spot rather than a swap are what move it. Qualifying homeowners can finance a bigger job, such as lighting the parlour, dining room and hall together.',
+        a: 'Expect a single flat number after we’ve looked inside the box. A weighty or ornate piece, a box beyond saving, no ground conductor, and a brand-new spot rather than a swap are what move it. Qualifying homeowners can finance a bigger job, such as lighting the parlor, dining room and hall together.',
       },
       {
         q: 'How long will a ceiling light in an old house take to install?',

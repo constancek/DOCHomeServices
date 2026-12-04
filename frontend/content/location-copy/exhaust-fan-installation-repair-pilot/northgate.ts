@@ -40,7 +40,7 @@ export const northgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Exhaust Fans',
     whyParagraph:
-      'Nobody recommends anything until our licensed electricians have measured the pull and found the duct’s far end. A fan with life left gets mended. A new one is wired and vented to code for a figure you’ve okayed.',
+      'Nobody recommends anything until our licensed electricians have measured the pull and found the duct’s far end. With that known, a fan with life left gets mended, and a new one is wired and vented to code for a figure you’ve okayed.',
     sharedFaqs: [
       {
         q: 'How do you put a price on a bath fan job in Northgate?',
@@ -48,7 +48,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'How long is a typical bath fan job in Northgate?',
-        a: 'Dropping a new fan into the hole the old one left, onto a duct that holds up, tends to wrap in a couple of hours. Giving a never-vented fan its first real duct and an outside cap eats more of the day. The quote states how long.',
+        a: 'Dropping a new fan into the hole the old one left, onto a duct that holds up, tends to wrap in a couple of hours. Giving a never-vented fan its first real duct and an outside cap eats more of the day, and the quote states how long your job should take.',
       },
       {
         q: 'Why won’t my bathroom fan clear the steam in Northgate?',

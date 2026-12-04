@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union had 233 residents in 1970 and 7,416 by the 2020 census, so almost every garage here came with a builder’s package light, one fixture beside the opener rail. Census figures date the median house to 2007. Stand at a bench under that lone fixture and your head blocks it. The fix is more fixtures, spaced over the bays and the bench, on a circuit that can carry them. We see how the garage gets used, check that circuit, and you hear a flat price before a wire moves.',
+    'Union had 233 residents in 1970 and 7,416 by the 2020 census, and Census figures date the median house to 2007, so almost every garage here came with a builder’s package light, one fixture beside the opener rail. Stand at a bench under that lone fixture and your head blocks it. The fix is more fixtures, spaced over the bays and the bench, on a circuit that can carry them. We see how the garage gets used, check that circuit, and you hear a flat price before a wire moves.',
   commonIntro:
     'Garages off Mount Zion Road and Old Union Road tend to show the same four problems.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Union',
-        body: 'At CVG the January normal low is about 23°F (NOAA normals), and by sunrise an unheated garage here drifts close to that. That rules out bargain drivers, so we hang cold-rated LED shop fixtures, or slim panels where the ceiling is flat and low. LEDs draw less electricity than the old incandescent and seldom need swapping, which matters on a tall ceiling over a parked car. If one goes dark, start with a fresh bulb, flip the wall switch, and look for a tripped breaker. Our process runs from how the garage is used to layout, wiring and fixture choice, then the install and a final test against code.',
+        body: 'At CVG the January normal low is about 23°F (NOAA normals), and by sunrise an unheated garage here drifts close to that. That cold rules out bargain drivers, so we hang cold-rated LED shop fixtures, or slim panels where the ceiling is flat and low. LEDs also draw less electricity than the old incandescent and seldom need swapping, which matters on a tall ceiling over a parked car. Our process runs from how the garage is used to layout, wiring and fixture choice, then the install and a final test against code. If one of the lights goes dark later, start with a fresh bulb, flip the wall switch, and look for a tripped breaker.',
       },
       {
         title: 'Garage Lighting Layouts in Union',
@@ -35,7 +35,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Union',
-        body: 'Out front, a weather-rated sconce on each side of the overhead door and a motion light aimed down the drive make the walk from car to porch easy to see. Inside, a second freezer and a compressor can push the garage circuit past what it was built for. When a fresh circuit is the answer, you get its cost up front. Tool receptacles added during that visit mean one trip and one permit, which we pull where required.',
+        body: 'Out front, a weather-rated sconce on each side of the overhead door and a motion light aimed down the drive make the walk from car to porch easy to see. Inside is a different problem, because a second freezer and a compressor can push the garage circuit past what it was built for. When a fresh circuit is the answer, you get its cost up front, and any tool receptacles added during that same visit mean one trip and one permit, which we pull where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Garage Lighting',

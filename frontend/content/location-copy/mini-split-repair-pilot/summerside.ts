@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Summerside is a 1960s-to-1990s place, with a median build year of 1981 by Census figures and very few houses added since. Its ductless heads mostly serve a finished lower level, a sunroom or a bonus room that the original furnace and AC left uncomfortable, and many have run long enough to start wearing out parts. Another 34.5% of units sit in apartment buildings, where management books repairs. We figure out what failed and quote it before any panel comes off.',
+    'Summerside is a 1960s-to-1990s place, with a median build year of 1981 by Census figures and very few houses added since. Its ductless heads mostly serve a finished lower level, a sunroom or a bonus room that the original furnace and AC left uncomfortable, and many have run long enough to start wearing out parts. Beyond those houses, 34.5% of units sit in apartment buildings, where management books the repairs. In either case we figure out what failed and quote it before any panel comes off.',
   emergencyParagraph:
-    'In Summerside, upstairs apartments and sunrooms cook first when a head quits on one of the roughly 21 days a year the National Weather Service averages at 90F or more. Elderly neighbors, newborns and anyone sick handle it worst. Leave a breaker off if it pops again after one reset. Same-day visits cover most calls, weekends too.',
+    'In Summerside, upstairs apartments and sunrooms cook first when a head quits on one of the roughly 21 days a year the National Weather Service averages at 90F or more, and elderly neighbors, newborns and anyone sick handle that heat worst. If the breaker pops again after one reset, leave it off and call. Same-day visits cover most calls, weekends too.',
   commonIntro:
     'In Summerside, ductless calls come from houses built between the 1960s and 1990s and from apartment buildings. These four turn up most.',
   localFaqs: [

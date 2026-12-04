@@ -10,7 +10,7 @@ export const hartwell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Hartwell and the AC has quit. What should I do?',
-      a: 'Send a dated note or email to the landlord or building office and keep your copy. Under Ohio’s ORC 5321.04, air conditioning a landlord supplies has to be kept in good and safe working order. In managed buildings, management schedules the work. We install air conditioners, not leases, so replacement waits on the owner’s approval.',
+      a: 'Send a dated note or email to the landlord or building office and keep your copy, because Ohio law puts the upkeep on them: under ORC 5321.04, air conditioning a landlord supplies has to be kept in good and safe working order. In managed buildings, management schedules the work. We install air conditioners, not leases, so replacement waits on the owner’s approval.',
     },
     {
       q: 'Which office permits a new AC in Hartwell?',

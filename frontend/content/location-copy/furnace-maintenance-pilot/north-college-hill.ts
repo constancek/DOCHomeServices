@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'In North College Hill, most homes are detached houses built before 1960, and 43.6% are rented by Census figures, so landlords book a good share of our fall visits. Gas heats 72.1% of homes. Expect a gas furnace in the basement, likely the house’s second or third, on a flue older than it is. That venting and the heat exchanger are where we look hardest. Your price is set before we start, and if the furnace needs nothing, you’ll hear it.',
+    'In North College Hill, most homes are detached houses built before 1960, and 43.6% are rented by Census figures, so landlords book a good share of our fall visits. Gas heats 72.1% of homes, so expect a gas furnace in the basement, likely the house’s second or third, on a flue older than it is. That venting and the heat exchanger are where we look hardest, since that is where an older setup shows its age. Your price is set before we start, and if the furnace needs nothing, you’ll hear it.',
   commonIntro:
     'Mid-century houses, many of them rentals, account for most of our furnace tune-ups in North College Hill. Owners usually book after:',
   localFaqs: [
     {
       q: 'I’m a tenant in North College Hill. Can I schedule maintenance on my furnace?',
-      a: 'That request goes to your landlord, since the furnace is the owner’s equipment. Under ORC 5321.04, Ohio landlords must keep the heating they supply in good and safe working order. We service furnaces, not leases. Put noise or smell complaints to the owner in writing, and if you smell gas, get out first.',
+      a: 'That request goes to your landlord, since the furnace is the owner’s equipment, and under ORC 5321.04, Ohio landlords must keep the heating they supply in good and safe working order. We service furnaces, not leases, so the booking comes from the owner. Put noise or smell complaints to the owner in writing, and if you smell gas, get out first.',
     },
     {
       q: 'I own several rentals in North College Hill. Can you do all the furnaces in one trip?',
@@ -27,15 +27,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in North College Hill',
-        body: 'In North College Hill, a mid-century basement usually means a furnace replaced at least once, still tied to older venting, so we treat the flue pipe and chimney connection as part of the job, not an extra. The rest runs in order. Filter: swapped if loaded. Blower: wheel cleaned, motor checked. Thermostat: tested for a clean start and stop. Wiring tightened, and the high limit, flame sensor and pressure switch each proven. Burners lit, igniter and flame watched, heat exchanger looked over for cracks. A complete cycle wraps up about an hour. Repair quotes go to whoever owns the furnace, and work waits for a yes.',
+        body: 'In North College Hill, a mid-century basement usually means a furnace replaced at least once, still tied to older venting, so we treat the flue pipe and chimney connection as part of the job, not an extra. The rest runs in order. We swap the filter if it’s loaded, clean the blower wheel and check the motor, and test the thermostat for a clean start and stop. Wiring gets tightened, and the high limit, flame sensor and pressure switch are each proven. Then the burners are lit, the igniter and flame watched, and the heat exchanger looked over for cracks. A complete cycle wraps up the visit in about an hour. Repair quotes go to whoever owns the furnace, and work waits for a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'The best case for a tune-up here is a rental house nobody has records for: one fall visit and a written note per furnace. It also pays for a furnace that came with the house, a scorched smell from the vents that lingers for a week, a fresh squeal from the blower, or burners that quit before the room warms. It’s wasted on a furnace we went through a year ago that still heats evenly. No heat at all means a repair visit. After we’ve shown you a cracked heat exchanger, save for the new furnace. Radiator and heat pump homes have their own services.',
+        body: 'The best case for a tune-up here is a rental house nobody has records for, where one fall visit leaves a written note per furnace. It also pays for a furnace that came with the house, a scorched smell from the vents that lingers for a week, a fresh squeal from the blower, or burners that quit before the room warms. It’s wasted on a furnace we went through a year ago that still heats evenly. Other situations call for something else: no heat at all means a repair visit, and after we’ve shown you a cracked heat exchanger, the money is better saved for the new furnace. Radiator and heat pump homes have their own services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in North College Hill',
-        body: 'Most homes in North College Hill run gas furnaces, so most of the hour goes into the burner compartment. We watch the igniter light the burners, read the flame, clean or test the flame sensor, leak-check the gas line at the furnace, then inspect the heat exchanger and where the vent meets the flue. Electric heat covers fewer homes, some by heat pump. On a true electric furnace, elements, sequencers and wiring are metered and airflow confirmed.',
+        body: 'Most homes in North College Hill run gas furnaces, so most of the hour goes into the burner compartment. We watch the igniter light the burners, read the flame, clean or test the flame sensor, leak-check the gas line at the furnace, then inspect the heat exchanger and where the vent meets the flue. Electric heat covers fewer homes, some of them by heat pump, and a true electric furnace gets its own check, with elements, sequencers and wiring metered and airflow confirmed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Book Furnace Maintenance With Us',
@@ -48,7 +48,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How often should a furnace get serviced, and what time of year?',
-        a: 'Annually, each fall. The National Weather Service lists the normal first freeze around October 25, so book before it. For rentals, that leaves time to finish repairs before tenants depend on the heat every night.',
+        a: 'Once a year, in the fall. The National Weather Service lists the normal first freeze around October 25, so book before that date and the furnace is checked ahead of the first cold night. For rentals, the early slot also leaves time to finish repairs before tenants depend on the heat every night.',
       },
       {
         q: 'What furnace care can owners or tenants do between visits?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'For a house in Cleves, the work around a tankless install depends mostly on its age. Census figures put the median home here at 1972, and 26.0% went up before 1940. Those pre-war cellars usually need a fresh vent run outdoors, since the furnace keeps the old flue, plus heavier gas pipe to the wall where the unit hangs. Electric heat is nearly as common as gas in the village, and older panels may lack room for an electric model. Quote first, then work.',
+    'For a house in Cleves, the work around a tankless install depends mostly on its age. Census figures put the median home here at 1972, and 26.0% went up before 1940. Those pre-war cellars usually need a fresh vent run outdoors, since the furnace keeps the old flue, plus heavier gas pipe to the wall where the unit hangs. Electric heat is nearly as common as gas in the village, and older panels may lack room for an electric model. We sort out which of these your house needs and quote it before any work starts.',
   emergencyParagraph:
-    'A leak at the fittings: cold valve below the heater off, then gas valve or breaker. Gas odor: walk everyone out, switches and pilots untouched, and ring the utility from the sidewalk. Carbon monoxide alarm: people out before anyone looks. A baby, grandparent or sick child at home makes it urgent; same day on most calls, weekends included.',
+    'For a leak at the fittings, turn off the cold valve below the heater, then the gas valve or breaker. If you smell gas, walk everyone out with switches and pilots untouched and ring the utility from the sidewalk, and on a carbon monoxide alarm, get people out before anyone looks. A baby, grandparent or sick child at home makes it urgent, and we come the same day on most calls, weekends included.',
   commonIntro:
     'Around Cleves, people usually phone us about a tankless unit for one of these reasons:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Cleves',
-        body: 'On a Saturday in Cleves, two showers and a washer can pull hot water together. A tankless heater warms water only while it moves through, so the supply holds where a tank gives out, and the box mounts on a wall. Fit depends on that peak demand, on whether gas pipe and a vent route can reach the spot, or on panel room for an electric model, which matters in a village with so much electric heat. We pull the permit where one is needed. Financing brings an instant credit decision once approved, and early payoff costs nothing extra. Two people with a healthy tank should keep it.',
+        body: 'On a Saturday in Cleves, two showers and a washer can pull hot water together. A tankless heater warms water only while it moves through, so the supply holds where a tank gives out, and the box mounts on a wall. Fit depends on that peak demand, on whether gas pipe and a vent route can reach the spot, or on panel room for an electric model, which matters in a village with so much electric heat. Two people with a healthy tank should keep it. Where tankless does suit the house, we pull the permit where one is needed, and financing brings an instant credit decision once approved, with early payoff costing nothing extra.',
       },
       {
         title: 'Tankless Water Heater Repair in Cleves, and When You Don’t Need It',
-        body: 'Plenty of cold-tap calls in Cleves are solved at the unit before we drive out. Confirm its gas valve sits open and its breaker hasn’t flipped. Even gas models draw electricity, so a GFCI that popped or a neighborhood outage silences one. Unscrew the inlet screen and rinse grit away. A faucet barely cracked may never trip the flow sensor, and a few seconds of cool water between showers is expected. Book a visit for codes that keep returning, heat that drifts or stays tepid, mid-shower shutdowns, igniter or flame-sensor failures, scale, or seepage at fittings. The heater’s own condition sets repair versus replacement, and both get priced.',
+        body: 'Plenty of cold-tap calls in Cleves are solved at the unit before we drive out. Confirm its gas valve sits open and its breaker hasn’t flipped, since even gas models draw electricity and a GFCI that popped or a neighborhood outage silences one. Unscrew the inlet screen and rinse the grit away. A faucet barely cracked may never trip the flow sensor, and a few seconds of cool water between showers is expected. Book a visit for codes that keep returning, heat that drifts or stays tepid, mid-shower shutdowns, igniter or flame-sensor failures, scale, or seepage at fittings. The heater’s own condition sets repair versus replacement, and both get priced.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Cleves',
-        body: 'Yearly upkeep in Cleves begins by hooking a small pump to the service valves and circulating descaler through the heat exchanger; minerals carried in any water supply coat its passages over time. We wash the inlet screen next. Gas units get a look at vent joints and the condensate line, electric ones at elements and terminals. Last, a tap runs to confirm flow and steady heat.',
+        body: 'Yearly upkeep in Cleves begins by hooking a small pump to the service valves and circulating descaler through the heat exchanger, because minerals carried in any water supply coat its passages over time. With the scale cleared, we wash the inlet screen. Gas units then get a look at vent joints and the condensate line, and electric ones at elements and terminals. Last, a tap runs to confirm flow and steady heat.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'From 1930s cellars to garages in newer subdivisions, Cleves keeps our tankless crews busy. Licensed, insured and family owned since 1993, we settle a flat price with you first, then start.',
+      'From 1930s cellars to garages in newer subdivisions, Cleves keeps our tankless crews busy, and each of those installs is handled the same way. We are licensed, insured and family owned since 1993, and we settle a flat price with you first, then start.',
     sharedFaqs: [
       {
         q: 'How is a tankless job priced in Cleves?',
@@ -54,7 +54,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless water heater need maintenance?',
-        a: 'Once a year it needs descaling. Handy owners can close the isolation valves and wash the inlet screen in between. Pumping descaler through the exchanger and opening anything on the gas side is our part, finished by running a tap to confirm the heat.',
+        a: 'Once a year it needs descaling. Handy owners can close the isolation valves and wash the inlet screen in between visits. Pumping descaler through the exchanger and opening anything on the gas side is our part, and we finish by running a tap to confirm the heat.',
       },
     ],
   },

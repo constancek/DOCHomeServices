@@ -33,11 +33,11 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Groesbeck',
-        body: 'What bends a mast is nearly always a storm. The overhead wires run from the pole to a bracket on your house, and a limb landing on them pulls hardest at your end. Steady wind does it over a season. A tilted mast opens the seal around the roof boot and loosens that bracket, so water runs in and the utility can’t turn the power back on. That repair is a matter for your house insurance, not Duke. After a big blow, stand at the end of the driveway and check that the mast is upright, the weatherhead tight and the meter box flat.',
+        body: 'What bends a mast is nearly always a storm. The overhead wires run from the pole to a bracket on your house, and a limb landing on them pulls hardest at your end, while steady wind can do the same over a season. A tilted mast opens the seal around the roof boot and loosens that bracket, so water runs in and the utility can’t turn the power back on. That repair is a matter for your house insurance, not Duke. After a big blow, stand at the end of the driveway and check that the mast is upright, the weatherhead tight and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Groesbeck',
-        body: 'Your part of the service is the pipe, the weatherhead, the riser with its entrance cable, and the meter box. Duke Energy Ohio keeps the wires from the pole and the meter. Duke disconnects, our electricians are normally done in a single day, Inspection Bureau, Inc. (IBI) checks the work for unincorporated Hamilton County, and Duke switches the power on again. Filing the permit at booking means nothing sits waiting.',
+        body: 'Your part of the service is the pipe, the weatherhead, the riser with its entrance cable, and the meter box, while Duke Energy Ohio keeps the wires from the pole and the meter. Because both sides are involved, the job runs in order: Duke disconnects, our electricians are normally done in a single day, Inspection Bureau, Inc. (IBI) checks the work for unincorporated Hamilton County, and Duke switches the power on again. We file the permit at booking, so nothing sits waiting between those steps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Mast Repair',

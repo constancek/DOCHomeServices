@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'Nearly every tune-up we do in the West End is booked by a landlord; Census figures show 87.1% of homes here are rented. Buildings range from Italianate rowhouses, put up generations before home cooling, to apartment blocks from the 1960s on. Rowhouses got their AC late, with the air handler wedged into an attic or closet, duct runs threaded through tight floors and a condenser on a scrap of back lot or the roof. Owners approve a flat price first, and a unit that needs nothing is called fine.',
+    'Nearly every tune-up we do in the West End is booked by a landlord; Census figures show 87.1% of homes here are rented. Buildings range from Italianate rowhouses, put up generations before home cooling, to apartment blocks from the 1960s on. Because the rowhouses got their AC late, the air handler is often wedged into an attic or closet, duct runs thread through tight floors and the condenser sits on a scrap of back lot or the roof, so reaching each part takes more care. Owners approve a flat price first, and a unit that needs nothing is called fine.',
   commonIntro:
     'For landlords in the West End, a spring round usually begins after one of these turns up.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in the West End',
-        body: 'In the West End, a rowhouse air handler is usually up in the attic or behind a closet door, and that’s where we start. A grey filter is replaced and the coil checked for dust and corrosion. We push water through the condensate line and make sure the tray below stays dry, since an overflow in a rowhouse comes straight through the ceiling. On the back lot or the roof, the condenser gets its coil rinsed. Gauges show whether the refrigerant holds; a low reading means a leak, priced as a repair. The capacitor, contactor, wiring, blower and thermostat are tested before a full cooling run. Owners approve every part.',
+        body: 'In the West End, a rowhouse air handler is usually up in the attic or behind a closet door, and that’s where we start. A gray filter is replaced and the coil checked for dust and corrosion. We push water through the condensate line and make sure the tray below stays dry, since an overflow in a rowhouse comes straight through the ceiling. Out on the back lot or the roof, the condenser gets its coil rinsed. Gauges show whether the refrigerant holds; a low reading means a leak, priced as a repair. The capacitor, contactor, wiring, blower and thermostat are tested before a full cooling run, and owners approve every part.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in the West End',
-        body: 'In the West End, heating splits close to evenly, with Census figures at 47.9% gas and 44.3% electricity. That electric figure covers heat pumps plus electric furnaces and baseboard, so a round here mixes both kinds of system. A straight air conditioner only works summers and needs one spring check. A heat pump earns two a year, the second in autumn, when the valve that reverses it and the defrost board get tested.',
+        body: 'In the West End, heating splits close to evenly, with Census figures at 47.9% gas and 44.3% electricity. That electric figure covers heat pumps plus electric furnaces and baseboard, so a maintenance round here mixes both kinds of system, and the two keep different schedules. A straight air conditioner only works summers and needs one spring check. A heat pump works in both seasons and earns two visits a year, the second in autumn, when the valve that reverses it and the defrost board get tested.',
       },
     ],
     whyTitle: 'Why Landlords in the West End Book AC Maintenance With Us',

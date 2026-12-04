@@ -27,7 +27,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Pendleton',
-        body: 'In Pendleton, each fixture has to earn its spot. Step lights mark the stoop, low markers follow a gangway, a wall fixture covers the rear door and one narrow spot or flush well light lifts a tree out of a garden bed. Everything is LED, and an LED draws so little current that the last fixture on the line holds full brightness. A photocell or timer handles most buildings, while smart home control or motion in the gangway suits owners who want more. If the whole system goes dark, start with the GFCI and the breaker.',
+        body: 'In Pendleton, each fixture has to earn its spot. Step lights mark the stoop, low markers follow a gangway, a wall fixture covers the rear door and one narrow spot or flush well light lifts a tree out of a garden bed. Everything is LED, and an LED draws so little current that the last fixture on the line holds full brightness. A photocell or timer handles most buildings, while smart home control or motion in the gangway suits owners who want more. If the whole system ever goes dark at once, start with the GFCI and the breaker, since either one cuts every fixture on the line together.',
       },
       {
         title: 'Landscape Lighting Design in Pendleton',
@@ -40,7 +40,7 @@ export const pendleton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Landscape Lighting',
     whyParagraph:
-      'We plan lighting for stoops, gangways and little rear gardens in Pendleton with you, and licensed electricians install it. They seal each joint, use direct-burial cable, give the transformer headroom and fix the figure first.',
+      'We plan lighting for stoops, gangways and little rear gardens in Pendleton with you, and licensed electricians install it to hold up outdoors. They seal each joint, use direct-burial cable and give the transformer headroom, and the figure is fixed before any of that work starts.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost for a small space in Pendleton?',

@@ -13,7 +13,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'Can you add counter outlets to an older kitchen in Milford?',
-      a: 'Yes. A kitchen laid out in the 1950s or 1960s rarely matches how people cook now, and the counter often has no GFCI at all. We check whether the panel can take a fresh circuit, place receptacles where the appliances actually sit, and protect them the way code requires.',
+      a: 'Yes. A kitchen laid out in the 1950s or 1960s rarely matches how people cook now, and the counter often has no GFCI at all. Before adding anything, we check whether the panel can take a fresh circuit, then place receptacles where the appliances actually sit and protect them the way code requires.',
     },
   ],
   overrides: {
@@ -32,11 +32,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Milford',
-        body: 'In Milford, plenty of the dead receptacles we hear about come back with one press of a button. Hunt down every GFCI, in the bath, the basement, the garage and on the porch, because a tripped one can silence a bedroom on the far side of the house. Next, scan the breaker panel for a handle sitting out of step. Then flip the switch by the doorway, which may control that receptacle. Power back means you can skip us. A smart switch or USB outlet is an upgrade, not a fix. Warmth, humming, char marks, sparks, or a breaker that won’t stay put belong to an electrician.',
+        body: 'In Milford, plenty of the dead receptacles we hear about come back with one press of a button. Hunt down every GFCI, in the bath, the basement, the garage and on the porch, because a tripped one can silence a bedroom on the far side of the house. Next, scan the breaker panel for a handle sitting out of step, then flip the switch by the doorway, which may control that receptacle. Power back means you can skip us, and a smart switch or USB outlet added then is an upgrade, not a fix. Warmth, humming, char marks, sparks, or a breaker that won’t stay put belong to an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Milford',
-        body: 'A new receptacle in Milford is only as good as what feeds it, so the panel and the cable get tested before we add any. If capacity is missing or the wire is past its useful life, that shows up as an Electrical Panel Replacement or Home Rewiring line, and you choose. Code governs all of it. The city has National Inspection Corporation (NIC) run its electrical permits, and any job needing one goes through NIC with us filing it.',
+        body: 'A new receptacle in Milford is only as good as what feeds it, so the panel and the cable get tested before we add any. If capacity is missing or the wire is past its useful life, that shows up as an Electrical Panel Replacement or Home Rewiring line, and you choose. Whichever way you go, the work is done to code and permitted: the city has National Inspection Corporation (NIC) run its electrical permits, and any job needing one goes through NIC with us filing it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Switches and Outlets',

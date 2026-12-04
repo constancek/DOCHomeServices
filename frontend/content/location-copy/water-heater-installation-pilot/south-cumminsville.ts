@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'Owners of older detached houses make most of the calls we get about replacing a water heater in South Cumminsville. Census figures put 45.5% of homes around Dreman Avenue and Elmore Street before 1940, which usually means a tank in a back corner of the basement, an old gas line, a flue nobody has looked at in years and a narrow stair down. The houses added since 2010 tend to be a plain swap. When a thermocouple or element is the only thing wrong, we say a repair will do.',
   emergencyParagraph:
-    'Escaping water: turn the handle on the cold pipe into the tank’s top, then kill the gas or breaker. Gas odor: get outdoors, touch no lights, leave the pilot alone, ring the gas company from the curb. Carbon monoxide alarm sounding: everybody out. Infants and grandparents can’t wait long for hot water. Most tanks get replaced same day, weekends too.',
+    'If water is escaping, turn the handle on the cold pipe into the tank’s top, then shut off the gas or the breaker. If you smell gas, get outdoors without touching any lights, leave the pilot alone and ring the gas company from the curb. If a carbon monoxide alarm is sounding, everybody goes out. Infants and grandparents can’t wait long for hot water, so most tanks get replaced the same day, weekends too.',
   commonIntro:
     'When an owner in South Cumminsville is ready for a new tank, it’s usually because of one of these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in South Cumminsville',
-        body: 'Count the people and the bathrooms, then think about the stretch of the evening when everyone wants hot water; that decides the size, whatever the old tank says. Plenty of homes in South Cumminsville have gas service, so most owners keep gas and electric homes keep electric. Old flues in pre-war basements sometimes need a new liner or connector, so we inspect the flue and the gas piping first. The City of Cincinnati’s Department of Buildings & Inspections issues the permit, which we take out for you. The old tank leaves on our truck. A tankless unit suits a few houses, and we’ll say so if yours is one.',
+        body: 'Count the people and the bathrooms, then think about the stretch of the evening when everyone wants hot water; that peak decides the size, whatever the old tank says. Fuel usually stays the same: plenty of homes in South Cumminsville have gas service, so most owners keep gas, and electric homes keep electric. Gas brings one more check in older houses, because old flues in pre-war basements sometimes need a new liner or connector, so we inspect the flue and the gas piping first. The City of Cincinnati’s Department of Buildings & Inspections issues the permit, which we take out for you, and the old tank leaves on our truck. A tankless unit suits a few houses, and we’ll say so if yours is one.',
       },
       {
         title: 'Financing a New Water Heater in South Cumminsville',

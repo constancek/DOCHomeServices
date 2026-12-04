@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Down in South Fairmount, a typical plumbing call is a commode that hums all night, a kitchen tap that won’t stop ticking, or a tea-colored blotch spreading under a neighbor’s tub. Census figures place the middle house at 1938, and about seven of every ten predate 1940, so shutoffs and fixtures have been patched by owner after owner. Near six households in ten rent, plenty of them in big apartment blocks. We track down the culprit, quote a set price, and hold off until you sign off.',
+    'Down in South Fairmount, a typical plumbing call is a commode that hums all night, a kitchen tap that won’t stop ticking, or a tea-colored blotch spreading under a neighbor’s tub. Census figures place the middle house at 1938, and about seven of every ten predate 1940, so shutoffs and fixtures have been patched by owner after owner. Near six households in ten rent, plenty of them in big apartment blocks, which is how one unit’s leak becomes the blotch under someone else’s tub. We track down the culprit, quote a set price, and hold off until you sign off.',
   emergencyParagraph:
-    'Once a sink riser pops or a commode spills over upstairs, the water drops straight into the apartment beneath, and each hour widens the soaked patch. A slick hallway is how a grandmother breaks a hip. Crank the main closed. In a deep cold spell, lines inside exterior walls can freeze. Usually we arrive that day, Saturday or Sunday included.',
+    'Once a sink riser pops or a commode spills over upstairs, the water drops straight into the apartment beneath, and each hour widens the soaked patch. Crank the main closed right away, because the water also slicks the hallway, and a slick hallway is how a grandmother breaks a hip. In a deep cold spell, lines inside exterior walls can freeze. Usually we arrive that day, Saturday or Sunday included.',
   commonIntro:
     'Across the century-old frame houses and tall apartment blocks of South Fairmount, these four warnings start most of our visits.',
   localFaqs: [
@@ -33,16 +33,16 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in South Fairmount',
-        body: 'Water in these old buildings wanders. Drips from a flattened wax gasket or a loose tub waste travel along joists and surface a room over, or a floor down in somebody else’s kitchen. By that point it has often trickled for weeks, and a hidden leak can waste tens of thousands of gallons. We follow it back through plaster or ceiling board, open the smallest hole that does the job, mend the fitting or line, and trial it before closing up. Early work keeps mold out of the cavities.',
+        body: 'Water in these old buildings wanders before it shows itself. A drip from a flattened wax gasket or a loose tub waste travels along the joists and surfaces a room over, or a floor down in somebody else’s kitchen, so by the time anyone sees a stain it has often trickled for weeks, and a hidden leak left that long can waste tens of thousands of gallons. We follow it back through the plaster or ceiling board to where it starts, open the smallest hole that does the job, mend the fitting or line, and trial it with water running before we close up. Catching it early also keeps mold out of the cavities that stayed wet all that time.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in South Fairmount',
-        body: 'Should one tap alone run feeble, twist off its aerator and flush the grit out. Should every tap in the house run feeble, the feed line itself is likely choking, and no aerator fixes that. A basin that blocks again within the month may have a tired trap, or the snag sits further along. We work out which, so our fix stays fixed.',
+        body: 'Should one tap alone run feeble, twist off its aerator and flush the grit out, since that small screen catches whatever the pipes shed. Should every tap in the house run feeble, the trouble sits upstream: the feed line itself is likely choking, and no aerator fixes that. Drains follow the same logic. A basin that blocks again within the month may have a tired trap, or the snag sits further along the line. We work out which, so our fix stays fixed.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in South Fairmount Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who hunt for why a fitting gave out before touching it, lay it out for you or your landlord, and agree a set price first. Around South Fairmount, most fixes land that day, in a single stop.',
+      'Our licensed plumbers hunt for why a fitting gave out before touching it, lay it out for you or your landlord, and agree a set price first. Around South Fairmount, most fixes land that day, in a single stop.',
     sharedFaqs: [
       {
         q: 'What falls under plumbing repair in South Fairmount?',

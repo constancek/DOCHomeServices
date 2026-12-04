@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'A generator humming in the driveway is often the first thing we see on a storm call in Amelia, and it tells us the house has been dark a while. Damage is usually at the meter enclosure or the riser, which the homeowner owns. Housing here is mostly recent, with a median build of 1995, and roughly four in ten households rent, many in apartment complexes, Census figures show. Newer wiring still loses a meter box to a falling limb. We photograph it and quote a fixed price first.',
+    'A generator humming in the driveway is often the first thing we see on a storm call in Amelia, and it tells us the house has been dark a while. Damage is usually at the meter enclosure or the riser, which the homeowner owns. Housing here is mostly recent, with a median build of 1995, and roughly four in ten households rent, many in apartment complexes, Census figures show. Newer wiring doesn’t save a meter box from a falling limb, though, so when one comes down we photograph it and quote a fixed price first.',
   emergencyParagraph:
-    'After a storm, a home in Amelia with no electricity has no heat pump, furnace, cooling or sump pump, sometimes mid-downpour. Report a fallen line to 911 and Duke Energy Ohio before anyone else. Mornings after a storm book solid, though most calls still get an electrician that day, weekends included.',
+    'After a storm, a home in Amelia with no electricity has no heat pump, furnace, cooling or sump pump, sometimes in the middle of a downpour when the sump matters most. If a line is down, report it to 911 and Duke Energy Ohio before calling anyone else. The mornings after a storm book solid, though most calls still get an electrician that day, weekends included.',
   commonIntro:
     'In the subdivisions, townhouses and apartment complexes around Amelia, these are the storm repairs that keep coming up:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Amelia',
-        body: 'Every window on the cul-de-sac is glowing and yours is the one still dark. Duke Energy Ohio has the poles, the overhead wire coming to your wall and the meter itself. The metal can holding that meter is yours, with the riser, weatherhead, conductors and panel, and owning the can surprises nearly everybody. Duke’s crew puts its own side right and goes home. A can swinging off its screws or a riser kinked sideways gets left without power. We picture it, rebuild it and get the county inspector out, and after a pass the meter is plugged back in.',
+        body: 'Every window on the cul-de-sac is glowing and yours is the one still dark, and the reason usually comes down to who owns what. Duke Energy Ohio has the poles, the overhead wire coming to your wall and the meter itself. The metal can holding that meter is yours, along with the riser, weatherhead, conductors and panel, and owning the can surprises nearly everybody. Duke’s crew puts its own side right and goes home, so a can swinging off its screws or a riser kinked sideways gets left without power. We picture it, rebuild it and get the county inspector out, and once it passes, the meter is plugged back in.',
       },
       {
         title: 'Storm Safety Before the Repair in Amelia',
-        body: 'Assume a fallen wire is energised and give it plenty of room. Children and pets stay indoors until the utility clears it, and branches tangled in a line stay put, because 911 and Duke handle downed lines before an electrician ever should. While you wait, a portable generator works outdoors only, well away from doors and windows, feeding appliances through their own cords. Never plug it into a wall outlet or the panel unless a transfer switch is fitted; backfeed can kill a lineworker. If the main trips again, stop resetting it. Call about meter damage first and rake the yard afterwards.',
+        body: 'Assume a fallen wire is energized and give it plenty of room. Children and pets stay indoors until the utility clears it, and branches tangled in a line stay put, because 911 and Duke handle downed lines before an electrician ever should. While you wait, a portable generator works outdoors only, well away from doors and windows, feeding appliances through their own cords. Never plug it into a wall outlet or the panel unless a transfer switch is fitted, because that backfeed can kill a lineworker. Once power returns, a main that trips again is telling you something is wrong, so stop resetting it. If the storm damaged the meter, call us about that first and rake the yard afterwards, since the repair and the reconnection matter more than the cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Amelia',
@@ -50,7 +50,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'What do I need for the insurance claim after storm damage in Amelia?',
-        a: 'Snapshots showing the wreckage untouched, then a bill that spells out every item we replaced. We hand over both when the job wraps up. Anything broken on the house side is filed with your own carrier rather than Duke, and the adjuster settles it. Owners who qualify can pay through our financing.',
+        a: 'You need snapshots showing the wreckage untouched, then a bill that spells out every item we replaced, and we hand over both when the job wraps up. Anything broken on the house side is filed with your own carrier rather than Duke, and the adjuster settles it. Owners who qualify can pay through our financing.',
       },
       {
         q: 'How soon after a storm can an electrician come out to Amelia?',

@@ -257,7 +257,7 @@ export default function LocationServicePage({
       {/* Band 1: common problems (photo left) — localized lead */}
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: `url(${config.band1Image})` }} role="img" aria-label={`${config.serviceName} in ${loc.neighborhood}`} />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: `url(${config.band1Image})` }} role="img" aria-label={`${config.serviceName} in ${loc.neighborhood}`} />
           <div>
             <h2 className="section-title">{fill(config.band1Heading)}</h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">{copy.commonIntro}</p>

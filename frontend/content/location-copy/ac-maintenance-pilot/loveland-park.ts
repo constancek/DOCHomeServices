@@ -31,7 +31,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one when the system has no service history, when you’ve just moved in, or when there’s water near the indoor unit or a drain that backs up. A rattle or squeal that wasn’t there last summer is a good reason, and so are rooms that never quite cool. Skip it if we serviced the AC within the past year and it runs normally. A unit that has stopped cooling or iced up needs AC Repair, not a tune-up. Once we’ve said a system needs replacing, AC Installation & Replacement is the better use of your money. Yearly is the usual advice.',
+        body: 'Book one when the system has no service history, when you’ve just moved in, or when there’s water near the indoor unit or a drain that backs up. A rattle or squeal that wasn’t there last summer is a good reason too, and so are rooms that never quite cool, because both point to wear a visit can catch. Skip it if we serviced the AC within the past year and it runs normally. Some problems are past a tune-up altogether: a unit that has stopped cooling or iced up needs AC Repair, and once we’ve said a system needs replacing, AC Installation & Replacement is the better use of your money. For everything else, yearly is the usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Loveland Park',

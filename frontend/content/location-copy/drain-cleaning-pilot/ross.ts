@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Around Ross, our usual drain visit is a kitchen sink glazed with cooking fat or a shower narrowed by hair and soap, plus the occasional main line pushing water across a basement. Census figures give a median build year of 1972, and about four homes in five are detached houses, each running its own pipe to the public sewer that the Butler County Water and Sewer Department looks after. We diagnose, quote one fixed price and start only once you agree.',
   emergencyParagraph:
-    'Sewage creeping into a basement or welling up in a tub puts toddlers, babies and anybody with a compromised immune system at risk, and drywall and carpet keep soaking it in. Hold off on flushing and on running the washer or dishwasher. Most backups in Ross are cleared the same day we get the call, weekends included.',
+    'Sewage creeping into a basement or welling up in a tub puts toddlers, babies and anybody with a compromised immune system at risk, and drywall and carpet keep soaking it in. Until it’s cleared, hold off on flushing and on running the washer or dishwasher, since anything you drain only adds to what comes up. Most backups in Ross are cleared the same day we get the call, weekends included.',
   commonIntro:
     'Ross is mainly 1960s and 1970s houses in Butler County, with a handful of duplexes and small apartment buildings. Drain calls here usually start with one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Ross',
-        body: 'In houses built around 1972, kitchen pipes give out first, because decades of bacon grease, potato peels and disposal mush coat their walls. Bathroom drains fill fastest with hair and soap scum, worst in a shower that a whole family shares before school. Pull the strainer, clear it and try a plunger to start. If kitchen, tub and floor drain all slow together, the blockage sits further along, in the main line serving everything. Clearing it completely brings back full flow, banishes the odor and removes the residue where the next jam would begin.',
+        body: 'In houses built around 1972, kitchen pipes give out first, because decades of bacon grease, potato peels and disposal mush coat their walls. Bathroom drains fill fastest with hair and soap scum, worst in a shower that a whole family shares before school. For a single slow drain, pull the strainer, clear it and try a plunger to start. If kitchen, tub and floor drain all slow together, though, the blockage sits further along, in the main line serving everything, where a plunger can’t reach. Clearing that line completely brings back full flow, banishes the odor and removes the residue where the next jam would begin.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Ross',
-        body: 'We assess before touching a tool, and a camera goes in when the clog is deep or keeps returning. One localized plug calls for a cable snake. Hydro jetting, essentially high-pressure water, scours grease and stubborn residue off pipe walls in kitchen runs and mains. A relapsing clog can mean roots or a damaged, sagging pipe, and the footage shows you which. Damage is a repair, and we will say so plainly. Before leaving, we run water through every fixture, pass along a few habits that help and offer optional yearly cleaning.',
+        body: 'We assess before touching a tool, and a camera goes in when the clog is deep or keeps returning. The method then follows what we find. One localized plug calls for a cable snake, while hydro jetting, essentially high-pressure water, scours grease and stubborn residue off pipe walls in kitchen runs and mains. A relapsing clog can mean roots or a damaged, sagging pipe, and the footage shows you which. Cleaning won’t fix damage, so if the pipe needs a repair, we will say so plainly. Before leaving, we run water through every fixture, pass along a few habits that help and offer optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Ross',

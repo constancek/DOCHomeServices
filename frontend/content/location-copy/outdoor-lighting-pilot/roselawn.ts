@@ -31,11 +31,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Roselawn',
-        body: 'Planning begins with how people actually move. At a house, that means driveway, stoop and patio. At an apartment building, it means the route from the curb or parking spaces to every door. We space fixtures so the light overlaps, keep lenses below eye level, and avoid black patches between pools. Lighting the entries and dim corners of a building helps deter unwanted activity, and lit beds plus a lit front make a block look tended. Most jobs like these wrap up within one day.',
+        body: 'Planning begins with how people actually move. At a house, that means driveway, stoop and patio, and at an apartment building, it means the route from the curb or parking spaces to every door. Along those paths we space fixtures so the light overlaps, keep lenses below eye level, and avoid black patches between pools. The payoff reaches past sure footing, because lighting the entries and dim corners of a building helps deter unwanted activity, and lit beds plus a lit front make a block look tended. Most jobs like these wrap up within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Roselawn',
-        body: 'Wiring outdoors faces roughly 100 nights a year at or below freezing, according to NOAA. Our runs use outdoor-rated cable, sealed splices and GFCI protection, and a dedicated circuit goes in when a building’s load needs it. Trenching and any switch added indoors are priced before work. Roselawn sits inside Cincinnati, where IBI (Inspection Bureau, Inc.) handles electrical permits and inspections, and we file the permit when one applies.',
+        body: 'Wiring outdoors faces roughly 100 nights a year at or below freezing, according to NOAA, so our runs use outdoor-rated cable, sealed splices and GFCI protection, with a dedicated circuit added when a building’s load needs it. Trenching and any switch added indoors are priced before work. Roselawn sits inside Cincinnati, where IBI (Inspection Bureau, Inc.) handles electrical permits and inspections, and we file the permit when one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Outdoor Lighting',

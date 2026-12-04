@@ -4,7 +4,7 @@ export const kenwood: LocationServiceCopy = {
   localParagraph:
     'In Kenwood, most sewer calls involve a lateral laid during the postwar building boom. Census figures put the median home at 1967, with nearly three in four built from the 1940s through the 1970s, so plenty of clay and cast iron remains under these lawns, worked on by roots and settling. Almost a quarter of homes are in larger apartment complexes, where many units drain through one outlet. Owners, landlords and property managers review the scope video and approve the price before excavation.',
   emergencyParagraph:
-    'A ruptured main can cover a basement floor in sewage quickly. Keep infants, young children and anyone with a fragile immune system out of the area, and don’t flush, shower or run the dishwasher until it’s cleared. Most sewer calls in Kenwood get a plumber on site the day they come in, Saturdays and Sundays included.',
+    'A ruptured main can cover a basement floor in sewage quickly, and that water carries germs. Keep infants, young children and anyone with a fragile immune system out of the area, and don’t flush, shower or run the dishwasher until it’s cleared, since every drain you use adds to the pool. Most sewer calls in Kenwood get a plumber on site the day they come in, Saturdays and Sundays included.',
   commonIntro:
     'In the 1960s houses and apartment complexes of Kenwood, these clues point to the main sewer rather than a lone fixture.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Kenwood',
-        body: 'In Kenwood, roots top the list. Postwar clay laterals have a joint at every short length, and roots that slip through gradually pry those joints until the pipe cracks or drops out of alignment. Cast iron from the same years builds internal scale that traps paper and grease into recurring clogs. Ground that has shifted under a run can leave a low belly holding water. In a complex, one blockage in the shared outlet backs up the lowest apartments first. Each cause has its own remedy, so the scope comes before any price.',
+        body: 'In Kenwood, roots top the list. Postwar clay laterals have a joint at every short length, and roots that slip through gradually pry those joints until the pipe cracks or drops out of alignment. Cast iron from the same years fails differently, building internal scale that traps paper and grease into recurring clogs. Ground that has shifted under a run can also leave a low belly holding water. In a complex the stakes rise, because one blockage in the shared outlet backs up the lowest apartments first. Each cause has its own remedy, so the scope comes before any price.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Kenwood',
@@ -37,7 +37,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Kenwood',
-        body: 'For a house from the 1960s, scoping on a two-year rhythm is reasonable, and it’s a smart step before buying or after any backup that returns. Clay normally gives 50 to 60 years and cast iron 50 to 75 years, so an original lateral from that decade is entering that window. Routine cleanouts strip the grease and soap that coat shared apartment lines.',
+        body: 'For a house from the 1960s, scoping on a two-year rhythm is reasonable, and it’s a smart step before buying or after any backup that returns. An original lateral from that decade is entering the window where pipe wears out, since clay normally gives 50 to 60 years and cast iron 50 to 75 years. Routine cleanouts strip the grease and soap that coat shared apartment lines and keep them flowing until the next scope.',
       },
     ],
     whyTitle: 'Why Owners and Property Managers in Kenwood Choose Us for Sewer Repair',

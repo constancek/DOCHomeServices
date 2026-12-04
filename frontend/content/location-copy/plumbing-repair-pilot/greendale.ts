@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'Showers that jolt hot whenever a toilet refills, tanks that whisper all evening and kitchen spouts with a slow drip fill most of our schedule in Greendale. Census figures place the typical house at 1958, with over half built before 1960, so original valves still hide in a lot of bathroom walls. Close to nine in ten households own their place, mostly a detached house. Our plumber isolates the part that let go, and you okay a single price before tools come out.',
   emergencyParagraph:
-    'A cracked toilet supply or an overflowing bowl upstairs will rain through the ceiling below, and damage compounds by the hour. Shut the main valve, since a puddled floor can topple an older relative. After the October 25 first freeze, lines tucked into exterior walls may burst. Most repairs happen same day, weekends included.',
+    'A cracked toilet supply or an overflowing bowl upstairs will rain through the ceiling below, and the damage compounds by the hour, so shut the main valve right away. Keep people off the wet floor too, since a puddle can topple an older relative. Once the October 25 first freeze has passed, lines tucked into exterior walls may burst as well. Most repairs happen same day, weekends included.',
   commonIntro:
     'Mid-century houses make up most of Greendale, and these are the complaints their owners bring us most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greendale: LocationServiceCopy = {
     },
     {
       q: 'Can you hook up a new dishwasher or washing machine in Greendale?',
-      a: 'Gladly. Kitchens and laundry corners laid out around the late fifties rarely planned for current machines. We bring proper supply and drain connections to them, add a shutoff valve if none exists and watch through a full fill and drain before calling it done.',
+      a: 'Gladly. Kitchens and laundry corners laid out around the late fifties rarely planned for current machines, so we bring proper supply and drain connections to them and add a shutoff valve if none exists. Then we watch the machine through a full fill and drain before calling it done.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Greendale',
-        body: 'Seepage hiding in a wall cavity or beneath bathroom tile can carry on unnoticed for a whole season and quietly pour away tens of thousands of gallons. Usually the giveaway is blistered paint, a lifted floor tile or a ring forming beneath a tub. We follow that trail back through drywall or ceiling to the joint responsible, cut in only at that spot, put it right and pressure-test it. Catching it early keeps neighbouring studs, joists and subfloor sound and stops mold before it settles in.',
+        body: 'Seepage hiding in a wall cavity or beneath bathroom tile can carry on unnoticed for a whole season and quietly pour away tens of thousands of gallons. Usually the giveaway is blistered paint, a lifted floor tile or a ring forming beneath a tub. We follow that trail back through drywall or ceiling to the joint responsible, cut in only at that spot, put it right and pressure-test it. Catching it early keeps neighboring studs, joists and subfloor sound and stops mold before it settles in.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Greendale',
@@ -46,7 +46,7 @@ export const greendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a plumbing repair visit in Greendale include?',
-        a: 'Toilets, basins, tub and shower trim, low pressure, lazy drains and appliance connections all qualify. First comes the diagnosis, then the explanation, then the fix, then a test run. Anything larger, such as a buried line or sewer fault, gets its own separate quote if we spot it.',
+        a: 'It covers toilets, basins, tub and shower trim, low pressure, lazy drains and appliance connections. First comes the diagnosis, then the explanation, then the fix, then a test run. If we spot anything larger, such as a buried line or sewer fault, it gets its own separate quote.',
       },
       {
         q: 'How do you work out the price of a plumbing repair in Greendale?',

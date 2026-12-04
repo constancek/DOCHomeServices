@@ -37,7 +37,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Greendale',
-        body: 'The city’s own electric department serves Greendale, and it disconnects the house before a mast repair and reconnects it afterward. What’s on the house is yours, from the weatherhead and pipe down the riser and cable to the meter box. Our part usually wraps up in a single day, and the inspection has to pass before the department restores power. We file the permit and set up that inspection when you book.',
+        body: 'The city’s own electric department serves Greendale, and it disconnects the house before a mast repair and reconnects it afterward. Everything on the house between those two steps is yours, from the weatherhead and pipe down the riser and cable to the meter box, and that is the part we repair. Our work usually wraps up in a single day, but the inspection has to pass before the department restores power, so we file the permit and set up that inspection when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Mast Repair',

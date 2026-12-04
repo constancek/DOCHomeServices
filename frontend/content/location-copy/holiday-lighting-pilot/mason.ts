@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Mason, up by Kings Island, filled out fast in the 1990s and 2000s, and Census figures put the typical house at 1996, so a holiday job here usually starts with a tall front of stacked gables over a wide garage. Mulched beds edge the walk and the yard trees are young. Townhomes are common in the city too, and those owners need the association’s blessing before anything clips to a shared gutter. First we tour the outside, test every exterior receptacle and write up the cost of the design.',
+    'Mason, up by Kings Island, filled out fast in the 1990s and 2000s, and Census figures put the typical house at 1996, so a holiday job here usually starts with a tall front of stacked gables over a wide garage, with mulched beds edging the walk and young trees in the yard. Townhomes are common in the city too, and those owners need the association’s blessing before anything clips to a shared gutter. Whatever the house, the first visit is a tour of the outside, a test of every exterior receptacle and a written cost for the design.',
   commonIntro:
     'Subdivision fronts with high peaks drive most of the calls we take from Mason. The reasons people give tend to look like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mason',
-        body: 'A tall gable in December is the risky part of any display, so no one in your household climbs. Mason sits on rolling ground, and a sloped side yard can make a ladder hard to plant beside a high peak. Our process runs from a walk-around and written estimate, to a design you sign off on, to the hang itself, and most homes are a single day. Each clip bites hard enough to stay put until removal. The National Weather Service lists the usual first freeze near October 25, and once ice glazes the shingles roof work stops being safe, so early bookings get the best dates. November fills fast.',
+        body: 'A tall gable in December is the risky part of any display, so no one in your household climbs. Mason sits on rolling ground, and a sloped side yard can make a ladder hard to plant beside a high peak, which is the work our crew takes on instead. The process runs from a walk-around and written estimate, to a design you sign off on, to the hang itself, and most homes are done in a single day, with each clip biting hard enough to stay put until removal. The National Weather Service lists the usual first freeze near October 25, and once ice glazes the shingles roof work stops being safe, so early bookings get the best dates before November fills.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mason',
-        body: 'A display this size can outrun one circuit, so we spread it across several and keep it clear of the ones the house already leans on. Every outside run sits on GFCI protection with weatherproof connectors. Should one side go dark, hit the reset on the GFCI, glance at the breaker and unplug any strand with a split socket. In-season repairs are part of the job, and the takedown is on the books from the day you hire us.',
+        body: 'A display this size can outrun one circuit, so we spread it across several and keep it clear of the ones the house already leans on. Every outside run sits on GFCI protection with weatherproof connectors, which also makes the GFCI the first thing to check if one side goes dark: hit its reset, glance at the breaker and unplug any strand with a split socket. Anything beyond that falls under in-season repairs, which are part of the job, and the takedown is on the books from the day you hire us.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Holiday Lighting',
@@ -48,11 +48,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'How many days does a holiday install take in Mason?',
-        a: 'For most homes it is a single day. Get on the list early, because our November calendar fills and a frozen roof halts work. Your takedown date is chosen in the same conversation, so January takes care of itself.',
+        a: 'For most homes it is a single day. Get on the list early, though, because our November calendar fills and a frozen roof halts work. Your takedown date is chosen in the same conversation, so January takes care of itself.',
       },
       {
         q: 'What is the point of paying installers for holiday lights in Mason?',
-        a: 'December stays ladder-free for your family. Load and GFCI planning happen along with the layout, so the outlet by the garage holds up, and come January the whole thing is gone without you lifting a finger.',
+        a: 'So December stays ladder-free for your family. Load and GFCI planning happen along with the layout, so the outlet by the garage holds up all season, and come January the whole thing is gone without you lifting a finger.',
       },
     ],
   },

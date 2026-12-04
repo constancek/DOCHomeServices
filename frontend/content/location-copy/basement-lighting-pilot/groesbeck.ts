@@ -27,7 +27,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Groesbeck',
-        body: 'For a basement office, gym or TV room in Groesbeck, recessed fixtures usually form the base layer. Set up into the ceiling, they light without hot spots and leave a drop grid or a low ceiling free of anything bulky. Fitted with LED, they keep an even brightness, sip electricity next to the old bulbs and stay cool through a sweaty workout. Planning starts with how the space gets used, then the headroom, the spots, the wire runs and the install, finishing with a brightness test and a code check. Swap in a new bulb and press reset on any tripped GFCI before anything else.',
+        body: 'For a basement office, gym or TV room in Groesbeck, recessed fixtures usually form the base layer. Set up into the ceiling, they light without hot spots and leave a drop grid or a low ceiling free of anything bulky. Fitted with LED, they keep an even brightness, sip electricity next to the old bulbs and stay cool through a sweaty workout. Planning starts with how the space gets used, then the headroom, the spots, the wire runs and the install, finishing with a brightness test and a code check. If an existing basement light has quit, swap in a new bulb and press reset on any tripped GFCI before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Groesbeck',

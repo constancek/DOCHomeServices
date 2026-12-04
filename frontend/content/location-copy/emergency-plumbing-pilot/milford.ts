@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'When the Little Miami rises or an old drain lets go, Milford calls us about wastewater where it should never be. Close to a fifth of homes date from 1939 or earlier and the median is 1968, Census figures show, so cast-iron and galvanized line from those years can still be in service. Detached houses and large apartment buildings make up most of the housing, and about half of households rent. We contain the water or sewage first, then the owner agrees to a fixed price.',
+    'When the Little Miami rises or an old drain lets go, Milford calls us about wastewater where it should never be. Close to a fifth of homes date from 1939 or earlier and the median is 1968, Census figures show, so cast-iron and galvanized line from those years can still be in service. Detached houses and large apartment buildings make up most of the housing, and with about half of households renting, many of those calls come through an owner. We contain the water or sewage first, then the owner agrees to a fixed price for the repair.',
   emergencyParagraph:
-    'Sewage spreading over a floor where kids play, or a broken line dripping into a finished room from above, gets worse with each passing hour. NOAA counts about 100 freezing nights in a typical Cincinnati year, plenty to split pipe against an outside wall. Milford gets a plumber the same day on most calls, Saturdays and Sundays as well.',
+    'Sewage spreading over a floor where kids play, or a broken line dripping into a finished room from above, gets worse with each passing hour. Freezing weather causes its own breaks, and NOAA counts about 100 freezing nights in a typical Cincinnati year, plenty to split pipe against an outside wall. When either happens, Milford gets a plumber the same day on most calls, Saturdays and Sundays as well.',
   commonIntro:
     'Between the old houses near Main Street and the larger apartment buildings, these four calls come in most from Milford.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'What should renters do about a plumbing emergency in Milford?',
-      a: 'Tenants make up about half of the households here. Phone your landlord or manager the minute water shows up, and close the stop under the toilet or sink if it keeps spreading. The owner books the visit and okays the price, and our plumber handles the rest.',
+      a: 'Phone your landlord or manager the minute water shows up, and close the stop under the toilet or sink if it keeps spreading. Tenants make up about half of the households here, and for each of them the owner books the visit and okays the price, and our plumber handles the rest.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Milford',
-        body: 'Sewage is what Milford calls about most after a burst. Old cast-iron drains crack or choke with roots and scale, and when the Little Miami floods the low ground off Main Street, drains there can back up too. In apartment buildings, we stop a backup at the stack before it reaches more units. A toilet that will not stop, several fixtures backing up at once, or a heater dripping from its tank all get the same treatment, safety first and the permanent repair right after. Water heaters we repair, replace or install new that same day when possible, tank or tankless.',
+        body: 'Sewage is what Milford calls about most after a burst. Old cast-iron drains crack or choke with roots and scale, and when the Little Miami floods the low ground off Main Street, drains there can back up too. In apartment buildings, we stop a backup at the stack before it reaches more units. A toilet that will not stop, several fixtures backing up at once, or a heater dripping from its tank all get the same treatment, safety first and the permanent repair right after. When the dripping heater is the problem, we repair, replace or install a new one that same day when possible, tank or tankless.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Milford',

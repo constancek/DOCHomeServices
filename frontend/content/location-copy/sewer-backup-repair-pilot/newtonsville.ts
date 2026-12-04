@@ -29,11 +29,11 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Newtonsville',
-        body: 'Around Newtonsville, most houses went up during the latter half of last century, so grease tops our suspect list. Decades of frying and dishwashing glaze the bore until one heavy laundry day plugs it. Roots from yard trees push into aging joints, while a dip where pipe has settled gathers solids till it seals. On the oldest houses, cracked or crumbled sections turn up too. Should the stoppage lie beyond your pipe inside the county main, footage proves it. Different culprits demand different remedies, which is why our camera always looks before anyone picks up a tool.',
+        body: 'Around Newtonsville, most houses went up during the latter half of last century, so grease tops our suspect list. Decades of frying and dishwashing glaze the bore until one heavy laundry day plugs it. Age brings other culprits. Roots from yard trees push into aging joints, a dip where pipe has settled gathers solids till it seals, and on the oldest houses cracked or crumbled sections turn up. Sometimes the fault isn’t in your pipe at all, and if the stoppage lies beyond it inside the county main, footage proves it. Different culprits demand different remedies, so our camera always looks before anyone picks up a tool.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Newtonsville',
-        body: 'Each visit opens with our camera entering the cleanout while you study the monitor beside us. Footage picks the tool, a cutting cable for roots and packed debris or a jetter for grease. Afterward, a second camera trip verifies intact pipe past the stoppage. When pipe itself has failed, a written flat-rate quote arrives before excavation. Structurally solid runs frequently accept a liner, whereas crumbled or separated stretches get swapped. We identify which side of the boundary owns the defect and record the finished run.',
+        body: 'Each visit opens with our camera entering the cleanout while you study the monitor beside us, because the footage picks the tool: a cutting cable for roots and packed debris, or a jetter for grease. Afterward, a second camera trip verifies intact pipe past the stoppage. When the pipe itself has failed, a written flat-rate quote arrives before any excavation, and what it covers depends on the damage, since structurally solid runs frequently accept a liner while crumbled or separated stretches get swapped. We also identify which side of the boundary owns the defect and record the finished run.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Newtonsville',
@@ -50,7 +50,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'What drives the bill for sewer backup repair around Newtonsville?',
-        a: 'Cause comes first, plus whether pipe needs clearing or replacing. Jetting grease from a run is modest work compared with replacing crumbled pipe under a driveway. Phone quotes that change on arrival aren’t our style. After inspecting, we write one flat figure for approval, and qualifying homeowners may finance.',
+        a: 'The cause comes first, plus whether pipe needs clearing or replacing: jetting grease from a run is modest work compared with replacing crumbled pipe under a driveway. Because those two jobs are so far apart, we don’t give phone quotes that change on arrival. After inspecting, we write one flat figure for approval, and qualifying homeowners may finance.',
       },
       {
         q: 'Is excavation always needed for sewer repair near Newtonsville?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Founded as West Union and renamed Groesbeck in 1857, this corner of Colerain Township is older than it looks, but most of its houses and apartments along Galbraith Road date from the postwar decades. Census counts put the median build year at 1970, with a newer pocket from after 2000. Remodelled kitchens with fresh islands are a natural place for pendants. About a third of homes are rented. Our electrician checks the box and feed, and you sign off on one flat price first.',
+    'Founded as West Union and renamed Groesbeck in 1857, this corner of Colerain Township is older than it looks, but most of its houses and apartments along Galbraith Road date from the postwar decades. Census counts put the median build year at 1970, with a newer pocket from after 2000. Where those kitchens have been remodeled with fresh islands, pendants are a natural fit over the new counter. About a third of homes are rented, so the owner may be the one approving the work. Either way, our electrician checks the box and feed, and you sign off on one flat price first.',
   commonIntro:
     'From Galbraith Road to the Farbach-Werner preserve, most requests we get in Groesbeck are one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const groesbeck: LocationServiceCopy = {
     },
     {
       q: 'My Galbraith Road apartment has a broken light. Who arranges the repair?',
-      a: 'Your property manager handles it. Section 5321.04(A)(4) of the Ohio Revised Code makes a landlord answerable for any light fixture he provides staying safe and usable. We stay out of lease questions, so email or write to the office about it. Screwing in a new bulb meanwhile is up to you.',
+      a: 'Your property manager handles it. Section 5321.04(A)(4) of the Ohio Revised Code makes a landlord answerable for keeping any light fixture they provide safe and usable, so email or write to the office about it. We stay out of lease questions. Screwing in a new bulb in the meantime is up to you.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Groesbeck',
-        body: 'LED-ready fixtures cast strong, even light, use little power, barely get warm and almost never need a bulb change. An island kitchen does best with ceiling light for the room and pendants for prep. Split-levels need a fixture on each short flight of stairs, and a family room is easier to live in when overhead light and lamps share the work.',
+        body: 'LED-ready fixtures cast strong, even light, use little power, barely get warm and almost never need a bulb change, and where they go depends on the room. An island kitchen does best with ceiling light for the room and pendants for prep. Split-levels need a fixture on each short flight of stairs so no step sits in shadow, and a family room is easier to live in when overhead light and lamps share the work.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Light Fixtures',
@@ -44,11 +44,11 @@ export const groesbeck: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a light fixture job priced in Groesbeck?',
-        a: 'You hear one flat number after we’ve looked inside the box. A heavy or ornate fixture prices higher than a simple dome, and the figure climbs if the box must be upgraded, a ground added or cable run somewhere new. Relighting a whole split-level can be financed for qualifying homeowners.',
+        a: 'You hear one flat number after we’ve looked inside the box, since what’s in there shapes the job. A heavy or ornate fixture prices higher than a simple dome, and the figure climbs if the box must be upgraded, a ground added or cable run somewhere new. For a bigger project, such as relighting a whole split-level, qualifying homeowners can finance.',
       },
       {
         q: 'How long are you at the house for a new set of fixtures?',
-        a: 'Most jobs finish in one visit. The time depends on how many fixtures and splices are involved. A single swap on a solid box is quick. Island pendants on new cable, or every fixture on one floor, take longer, and the quote spells that out.',
+        a: 'Most jobs finish in one visit, with the time set by how many fixtures and splices are involved. A single swap on a solid box is quick, while island pendants on new cable, or every fixture on one floor, take longer, and the quote spells that out before we start.',
       },
       {
         q: 'Are LED fixtures a good idea in a house from around 1970?',

@@ -4,13 +4,13 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Cleves homes are roughly half gas, half electric, so our trucks carry parts for both. Census figures show gas at 48.6% and electricity at 43.3%: a gas furnace on one street, an electric furnace or heat pump around the corner. Most houses are single-family and owner-occupied, and they range from before 1940 to the last few years, so the furnace’s own age tells us more than the neighborhood does. We diagnose first and quote before a single part comes off the truck.',
   emergencyParagraph:
-    'A Cleves January night drops to about 23 degrees on average, by NOAA normals for the region. With the furnace dead at that temperature, the house sheds heat fast; infants, grandparents and anyone sick feel it soonest, and plumbing can freeze. Most gas and electric repairs here get finished the day you phone, weekends too.',
+    'A January night in Cleves drops to about 23 degrees on average, by NOAA normals for the region. With the furnace dead at that temperature, the house sheds heat fast; infants, grandparents and anyone sick feel it soonest, and plumbing can freeze. Most gas and electric repairs here get finished the day you phone, weekends too.',
   commonIntro:
     'Cleves heating calls split between gas furnaces and electric heat, in houses from nearly every decade. These repairs show up most:',
   localFaqs: [
     {
       q: 'My Cleves furnace sat in floodwater. Can I turn it back on?',
-      a: 'No. Don’t run a furnace or air handler that was under water, even once it looks dry, because water damages the gas valve and the controls and they can fail in unsafe ways. The National Weather Service lists flooding along Route 50 in Cleves when the Great Miami runs high. We inspect it before the heat goes back on.',
+      a: 'No. Don’t run a furnace or air handler that was under water, even once it looks dry, because water damages the gas valve and the controls and they can fail in unsafe ways. The risk is real here, since the National Weather Service lists flooding along Route 50 in Cleves when the Great Miami runs high. We inspect the equipment before the heat goes back on.',
     },
     {
       q: 'I rent in Cleves and the heat is out. Who pays for the repair?',
@@ -29,7 +29,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Five things to check before you book. A blank thermostat usually needs batteries, and it should be set to heat. The switch on or beside the furnace has to be on, and the breaker can’t be tripped. A clean filter goes in, and the furnace door gets pressed shut, since most units stay idle while it sits loose. If heat comes back, no visit is needed. Call when the furnace keeps cycling on and off, or an electric furnace blows room-temperature air. Smell gas and you should leave switches alone, go outside and call the gas company from there. Our visit: test, explain, quote, recheck.',
+        body: 'There are five things to check before you book. A blank thermostat usually needs batteries, and it should be set to heat. The switch on or beside the furnace has to be on, and the breaker can’t be tripped. A clean filter goes in, and the furnace door gets pressed shut, since most units stay idle while it sits loose. If heat comes back, no visit is needed. Call when the furnace keeps cycling on and off, or an electric furnace blows room-temperature air. If you smell gas, leave switches alone, go outside and call the gas company from there. When we come, we test the furnace, explain what we find, quote the repair and recheck everything once it’s done.',
       },
       {
         title: 'Repair or Replace Your Furnace in Cleves?',
@@ -50,7 +50,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Why is my Cleves furnace blowing cold air?',
-        a: 'First the thermostat: heat, not fan. Then the filter. On gas, a dirty flame sensor or dead igniter often leaves the blower running with no flame. On electric, a tripped breaker or burned-out element does the same. A heat pump blows cool air for a few minutes during defrost, and that’s normal.',
+        a: 'Start with the thermostat and make sure it’s set to heat, not fan, then check the filter. On a gas furnace, a dirty flame sensor or dead igniter often leaves the blower running with no flame to warm the air. On electric heat, a tripped breaker or burned-out element does the same thing. A heat pump blows cool air for a few minutes during defrost, and that’s normal.',
       },
     ],
   },

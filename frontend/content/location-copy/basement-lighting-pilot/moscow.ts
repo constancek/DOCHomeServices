@@ -27,15 +27,15 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Moscow',
-        body: 'Beamed ceilings turn up in most old cellars around Moscow, and recessed housings suit them because trims sit flush and leave headroom alone. Brightness then spreads across that floor evenly rather than radiating from one bare socket. LED inside each housing works well in a closed, damp room, holding output steady, drawing modest power and staying cool. We start with how you use the cellar, then check clearance and layout, settle positions and cable routes, mount, test and confirm code compliance. When a lamp goes dark, try another bulb, its switch and any tripped GFCI.',
+        body: 'Beamed ceilings turn up in most old cellars around Moscow, and recessed housings suit them because trims sit flush and leave headroom alone. Brightness then spreads across that floor evenly rather than radiating from one bare socket. LED inside each housing works well in a closed, damp room, holding output steady, drawing modest power and staying cool. We start with how you use the cellar, then check clearance and layout, settle positions and cable routes, mount, test and confirm code compliance. Later on, if a lamp goes dark, try another bulb, its switch and any tripped GFCI before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Moscow',
-        body: 'Cellars in this river village mostly handle laundry, storage and odd repair jobs, so the lighting follows those chores. Recessed or surface LED fixtures overhead supply general brightness. Focused task light sits above the washer and any bench, and LED tape along shelving or walls makes stored canning jars and tools easy to spot. Finishing one corner as a den invites softer accent light. Bare joists wire quickly, and drywall means working above it or opening patches. Most of these installs wrap up within one day.',
+        body: 'Cellars in this river village mostly handle laundry, storage and odd repair jobs, so the lighting follows those chores. Recessed or surface LED fixtures overhead supply general brightness. Focused task light sits above the washer and any bench, and LED tape along shelving or walls makes stored canning jars and tools easy to spot. Finishing one corner as a den invites softer accent light there. The ceiling sets the pace of the job: bare joists wire quickly, while drywall means working above it or opening patches. Even so, most of these installs wrap up within one day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Moscow',
-        body: 'Cellars close to the Ohio in Moscow call for damp-rated fixtures, and that circuit may need GFCI protection. Many older houses here feed basement lights from one aging run shared with the furnace and laundry, so piling on fixtures risks overload. We open the panel, add a fresh circuit if warranted and explain pricing beforehand. Any permit required, we handle.',
+        body: 'Cellars close to the Ohio in Moscow call for damp-rated fixtures, and that circuit may need GFCI protection. Capacity is the other concern, since many older houses here feed basement lights from one aging run shared with the furnace and laundry, and piling on fixtures risks overload. We open the panel, add a fresh circuit if warranted and explain pricing beforehand, and we handle any permit the work requires.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Basement Lighting',

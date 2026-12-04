@@ -27,15 +27,15 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Downtown Cincinnati',
-        body: 'Units here run from lofty rooms in older buildings to compact layouts in new towers, so each one gets its own room-by-room plan. A galley or island kitchen wants concentrated light over the work surface, from pendants, cabinet strips or recessed cans. The living area reads best layered, broad overhead light plus accent on art or shelving. Bedrooms and baths get fixtures proportioned to the ceiling. For associations and owners, corridors and lobbies need uniform coverage without dim stretches. When something goes out, try a fresh bulb and the switch, then check the breaker panel inside the unit.',
+        body: 'Units here run from lofty rooms in older buildings to compact layouts in new towers, so each one gets its own room-by-room plan. A galley or island kitchen wants concentrated light over the work surface, from pendants, cabinet strips or recessed cans. The living area reads best layered, with broad overhead light plus accent on art or shelving, and bedrooms and baths get fixtures proportioned to the ceiling. For associations and owners, corridors and lobbies need uniform coverage without dim stretches. Before calling about a fixture that goes out, try a fresh bulb and the switch, then check the breaker panel inside the unit.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Downtown Cincinnati',
-        body: 'Older buildings in the city center can conceal ceiling boxes with no grounding wire, and that restricts what may be hung. Switch boxes there may have no neutral run, so touch or app wall switches won’t stay powered. Each problem gets corrected, ideally while those pendants you like are still in an online cart. Our sequence goes from your routine in the room, to wiring routed around the building’s structure, to mounting and testing. Should a unit want a dedicated circuit or newer cable, you learn why and its price first. Inspection Bureau, Inc. handles electrical permits in the city, and we pull the permit where one is needed.',
+        body: 'Older buildings in the city center can conceal ceiling boxes with no grounding wire, which restricts what may be hung, and switch boxes with no neutral run, so touch or app wall switches won’t stay powered. Each problem gets corrected, ideally while those pendants you like are still in an online cart rather than already delivered. Beyond those fixes, our sequence goes from your routine in the room, to wiring routed around the building’s structure, to mounting and testing. Should a unit want a dedicated circuit or newer cable, you learn why and its price first. Inspection Bureau, Inc. handles electrical permits in the city, and we pull the permit where one is needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Downtown Cincinnati',
-        body: 'Lobby, stairwell and corridor lights in a large building rarely get switched off. LED fixtures use much less electricity than older bulbs and run far longer before failing, so owners replace fewer lamps and spend less on upkeep. Inside a condo, LED fixtures also suit a kitchen and living area that stay lit through the evening. We pick fixtures that match the building’s character.',
+        body: 'Lobby, stairwell and corridor lights in a large building rarely get switched off. LED fixtures use much less electricity than older bulbs and run far longer before failing, so owners replace fewer lamps and spend less on upkeep. Inside a condo, LED fixtures also suit a kitchen and living area that stay lit through the evening, and whether it’s a corridor or a condo, we pick fixtures that match the building’s character.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Downtown Cincinnati Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price indoor lighting work in Downtown Cincinnati?',
-        a: 'By the fixtures, the condition of the boxes, whether a dedicated circuit or new wiring is involved, and how many rooms or common areas are included. Owners, landlords and associations receive a single fixed quote ahead of time, and homeowners who qualify can use financing.',
+        a: 'We price it by the fixtures, the condition of the boxes, whether a dedicated circuit or new wiring is involved, and how many rooms or common areas are included. Owners, landlords and associations receive a single fixed quote ahead of time, and homeowners who qualify can use financing.',
       },
       {
         q: 'How should lighting be chosen for a condo or apartment?',

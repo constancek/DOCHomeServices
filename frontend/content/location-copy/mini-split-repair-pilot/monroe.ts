@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Monroe is mostly newer houses, more than half of them from 2000 or later according to Census figures, so a mini-split here rarely carries the whole house. Owners usually added one for space the central system was never sized for, like a bonus room, a basement finished years after closing, a sunroom or a garage workshop. Those add-on units have now run long enough for blower motors, sensors and condensate pumps to give out. We read the code, find the failure and quote a flat price before anything is touched.',
   emergencyParagraph:
-    'The National Weather Service gives 86F as the July normal high, and a bonus room in Monroe heats well past it once its head stops. A newborn, a grandparent or someone with asthma shouldn’t sleep there. Water on the floor or a scorched smell means the breaker goes off. Weekend or weekday, most calls are seen that day.',
+    'The National Weather Service gives 86F as the July normal high, and a bonus room in Monroe heats well past it once its head stops, too hot for a newborn, a grandparent or someone with asthma to sleep in. If you see water on the floor or smell something scorched, switch the breaker off and leave it off. Weekend or weekday, most calls are seen that day.',
   commonIntro:
     'Most mini-split calls in Monroe are for add-on systems in houses built since 2000. These are the four we see most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners in Monroe can rule out several causes before we drive over. Fresh batteries in the handheld remote come first, and its screen should show cool, heat or dry, not the fan icon. The system’s breaker should be on, and so should the fused pull-out by the condenser. The mesh screens behind the head’s front cover rinse clean under a faucet, and they need to dry fully. Move anything stacked against the outdoor unit. If it runs right again, cancel. A leak, iced copper, a blinking light that returns or a condenser fan that won’t move gets a visit, a diagnosis, a quote and a test.',
+        body: 'Owners in Monroe can rule out several causes before we drive over. Start with fresh batteries in the handheld remote, and check that its screen shows cool, heat or dry, not the fan icon. Next, the system’s breaker should be on, and so should the fused pull-out by the condenser. The mesh screens behind the head’s front cover rinse clean under a faucet, as long as they dry fully before going back in, and anything stacked against the outdoor unit should be moved out of its way. If the system runs right again after that, cancel the visit. A leak, iced copper, a blinking light that returns or a condenser fan that won’t move is a different matter, and gets a visit, a diagnosis, a quote and a test.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Monroe',

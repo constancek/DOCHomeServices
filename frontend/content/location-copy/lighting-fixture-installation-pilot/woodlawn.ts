@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Woodlawn',
-        body: 'Newer houses and apartments around Woodlawn, for the most part, came with plain domes and vanity bars a builder bought by the case, and replacing one makes a room look current fast. Should one go dark, start with a different bulb, then the wall switch, then the breaker, and confirm the dimmer is labeled for LED. After the old fixture is down, we check the box, each splice and the ground. Anything that misses code gets fixed, and the replacement is pulled snug to the ceiling, hooked up and tested at the switch.',
+        body: 'Newer houses and apartments around Woodlawn, for the most part, came with plain domes and vanity bars a builder bought by the case, and replacing one makes a room look current fast. If a fixture goes dark in the meantime, start with a different bulb, then the wall switch, then the breaker, and confirm the dimmer is labeled for LED. When we do the swap, we check the box, each splice and the ground once the old fixture is down, and anything that misses code gets fixed. The replacement is then pulled snug to the ceiling, hooked up and tested at the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Woodlawn',
@@ -40,7 +40,7 @@ export const woodlawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for Light Fixtures',
     whyParagraph:
-      'In apartment blocks and single houses, a licensed electrician opens each box, tests for a ground and traces the circuit before we hang anything. Every fixture rides on a rated box, is wired to code and costs what we quoted.',
+      'In apartment blocks and single houses, a licensed electrician opens each box, tests for a ground and traces the circuit before we hang anything, since what’s behind the canopy decides what can go up. Every fixture rides on a rated box, is wired to code and costs what we quoted.',
     sharedFaqs: [
       {
         q: 'How is light fixture work priced in Woodlawn?',

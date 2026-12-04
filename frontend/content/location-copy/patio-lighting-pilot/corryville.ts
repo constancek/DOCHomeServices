@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Corryville',
-        body: 'Back yards in Corryville are tiny, so a canopy of string lights often does more than anything else, provided a messenger wire, with strain relief at both ends, holds them up and the cord hangs slack. A narrow porch can take a damp-rated ceiling fixture or a slim wall sconce under its roof. Open courtyards and rooftops call for wet-rated gear, with low step lights at the edges and stairs. Planters and brick walls can hold a small accent light. When something quits, reset the GFCI by the back door, flip the switch and breaker, and scan the string for a broken socket.',
+        body: 'Back yards in Corryville are tiny, so a canopy of string lights often does more than anything else, provided a messenger wire, with strain relief at both ends, holds them up and the cord hangs slack. A narrow porch can take a damp-rated ceiling fixture or a slim wall sconce under its roof. Open courtyards and rooftops call for wet-rated gear, with low step lights at the edges and stairs. Planters and brick walls can hold a small accent light. If any part of that setup quits later, a few checks come first: reset the GFCI by the back door, flip the switch and breaker, and scan the string for a broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Corryville',
@@ -35,7 +35,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Corryville',
-        body: 'In Corryville, the old houses rarely have an outlet outside. Without one, or for a switch inside the kitchen, fresh cable climbs from the cellar through the foundation or crosses the porch ceiling, occasionally burrowing beneath the brick pavers. Every new run starts at a GFCI, and splices close in weatherproof housings, never in tape. The cost is spelled out first. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we pull one where needed.',
+        body: 'In Corryville, the old houses rarely have an outlet outside. Without one, or for a switch inside the kitchen, fresh cable climbs from the cellar through the foundation or crosses the porch ceiling, occasionally burrowing beneath the brick pavers. However it gets there, every new run starts at a GFCI, and splices close in weatherproof housings, never in tape. The cost is spelled out first. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we pull one where needed.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Corryville Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'How long does patio lighting take on a house in Corryville?',
-        a: 'Most patio installs take just a single day. Hanging fittings on a working outdoor feed is quiet. Fresh wiring might mean opening a patch of porch ceiling or peeling back some sod in the yard, and you’ll hear that before we begin.',
+        a: 'Most patio installs take just a single day. Where a working outdoor feed is already there, hanging the fittings is quiet work. Fresh wiring makes for a busier day, since it might mean opening a patch of porch ceiling or peeling back some sod in the yard, and you’ll hear that before we begin.',
       },
       {
         q: 'How do outdoor lights in Corryville stay safe in bad weather?',

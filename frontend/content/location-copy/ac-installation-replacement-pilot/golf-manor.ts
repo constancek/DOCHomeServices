@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'In Golf Manor, most houses date from 1940 to 1959, with 1954 the median in Census figures. Central air came to them second, threaded through ductwork meant for a furnace. Roughly half of all units here are rented, many in small multi-family buildings, so the landlord signs off on a new system. Sometimes we find a house with no ductwork, and the options narrow to adding it or ductless heads. You see our figure before we lift a tool, and an honest word if fixing beats replacing.',
+    'In Golf Manor, most houses date from 1940 to 1959, with 1954 the median in Census figures, and central air came to them second, threaded through ductwork meant for a furnace. Roughly half of all units here are rented, many in small multi-family buildings, so the landlord signs off on a new system. Now and then we find a house with no ductwork at all, and then the options narrow to adding it or ductless heads. You see our figure before we lift a tool, and an honest word if fixing beats replacing.',
   emergencyParagraph:
-    'Cincinnati logs about 21 days a year at 90F or hotter (National Weather Service), and those afternoons are hardest on grandparents, infants and anyone sick or short of breath. A burnt smell or a breaker that flips twice means switch it off. With a matching unit on our shelf, the swap usually happens that day, weekends too.',
+    'Cincinnati logs about 21 days a year at 90F or hotter (National Weather Service), and those afternoons are hardest on grandparents, infants and anyone sick or short of breath. If you notice a burnt smell or a breaker that flips twice, switch the system off rather than keep resetting it. With a matching unit on our shelf, the swap usually happens that day, weekends too.',
   commonIntro:
     'For the 1950s houses and small rentals of Golf Manor, these are what tip the balance toward a new air conditioner:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Golf Manor',
-        body: 'Nobody plans for a condenser to die in August. Our financing gives an instant credit decision on approval and charges no penalty if you clear the balance ahead of schedule. Because you sign off on the flat-rate price first, the install can go ahead now and the cost spreads out afterward. A landlord with both sides of a duplex, or a whole four-family building, can put every unit on one plan.',
+        body: 'Nobody plans for a condenser to die in August, and financing keeps that from becoming a scramble. Because you sign off on the flat-rate price first, the install can go ahead now and the cost spreads out afterward. Our financing gives an instant credit decision on approval and charges no penalty if you clear the balance ahead of schedule. A landlord with both sides of a duplex, or a whole four-family building, can put every unit on one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for AC Installation',

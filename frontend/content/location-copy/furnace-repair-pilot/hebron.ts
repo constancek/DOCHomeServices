@@ -29,11 +29,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run through a short list before booking. Thermostat on heat, with fresh batteries if the display looks faint. The shutoff by the furnace, which looks like a light switch, flipped on, and no tripped breaker. A new filter, and the blower panel pushed fully home, since a crooked panel trips the door switch and the furnace won’t fire. With heat back, you’re done without us. Any smell of gas: get out of the house, leave switches alone, don’t relight anything, and phone the gas company from the yard or a neighbor’s porch. A carbon monoxide alarm going off means everyone outside first, then the calls.',
+        body: 'Run through a short list before booking. Make sure the thermostat is set to heat, with fresh batteries if the display looks faint. Check that the shutoff by the furnace, which looks like a light switch, is flipped on, and that no breaker has tripped. Put in a new filter and push the blower panel fully home, since a crooked panel trips the door switch and the furnace won’t fire. If the heat comes back, you’re done without us. If you smell gas at any point, get out of the house, leave switches alone, don’t relight anything, and phone the gas company from the yard or a neighbor’s porch. When a carbon monoxide alarm goes off, everyone goes outside first, and the calls come after.',
       },
       {
         title: 'Repair or Replace Your Furnace in Hebron?',
-        body: 'Start with the furnace’s label. Many Hebron homes still have the builder’s original furnace, while others have already had theirs swapped, so the date on the cabinet matters more than the closing papers. Replacing an igniter, inducer or flame sensor pays off on a cabinet that’s otherwise in good shape. A crack in the heat exchanger takes the choice away, because carbon monoxide can get into the house through it. All-electric homes get an early warning on the Duke Energy Kentucky or Owen Electric bill, depending on which serves your lot: big jumps during mild weeks usually mean backup heat is running too much.',
+        body: 'Start with the furnace’s label, because the date on the cabinet matters more than the closing papers. Many Hebron homes still have the builder’s original furnace, while others have already had theirs swapped. On a cabinet that’s otherwise in good shape, replacing an igniter, inducer or flame sensor pays off. A crack in the heat exchanger takes the choice away, because carbon monoxide can get into the house through it. All-electric homes have no cabinet date to read first, but they get an early warning on the Duke Energy Kentucky or Owen Electric bill, depending on which serves your lot: big jumps during mild weeks usually mean backup heat is running too much.',
       },
     ],
     whyTitle: 'Why Hebron Homeowners Call Us for Heating Repair',
@@ -50,7 +50,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'Why is my Hebron furnace blowing cold air?',
-        a: 'Make sure the thermostat fan says auto, then look at the filter. Burners that light and drop out in seconds usually mean a dirty flame sensor. High-efficiency furnaces also shut down when their condensate drain backs up. A heat pump blowing cool air for a short while is just defrosting, and that’s normal.',
+        a: 'Start by making sure the thermostat fan says auto, then look at the filter. If the burners light and drop out in seconds, a dirty flame sensor is usually the reason, and high-efficiency furnaces will also shut down when their condensate drain backs up. On a heat pump, cool air for a short while is just the defrost cycle, and that’s normal.',
       },
     ],
   },

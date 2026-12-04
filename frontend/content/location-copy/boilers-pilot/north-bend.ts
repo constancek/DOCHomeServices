@@ -42,7 +42,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in North Bend?',
-        a: 'By the fault, not by the hour. Clearing an airlock or replacing a pressure relief valve is small work; a cracked section on an older boiler is a big one. We diagnose, give you a flat-rate price, and start only when you approve. No overtime fees on weekend calls, and financing is available.',
+        a: 'By the fault, not by the hour. Clearing an airlock or replacing a pressure relief valve is small work; a cracked section on an older boiler is a big one. We diagnose, give you a flat-rate price, and start only when you approve. Weekend calls carry no overtime fees, and financing is available when the repair is a large one.',
       },
       {
         q: 'Repair or replace: what is right for my North Bend boiler?',
@@ -50,7 +50,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'Why are a few radiators cold in my North Bend house?',
-        a: 'Most often it is air at the top of the radiator, which a radiator key lets out. After bleeding, check the pressure on the boiler. If the cold radiators are all on one zone, the zone valve may be stuck. A radiator that stays cold after all that needs us to check its valve.',
+        a: 'Most often it is air at the top of the radiator, which a radiator key lets out. Letting that air go can lower the system pressure, so check the gauge on the boiler after bleeding. If the cold radiators are all on one zone, the zone valve may be stuck, and a single radiator that stays cold after all that needs us to check its valve.',
       },
     ],
   },

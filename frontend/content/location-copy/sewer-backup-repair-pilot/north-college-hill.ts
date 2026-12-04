@@ -4,7 +4,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
     'In North College Hill, sewer calls center on postwar houses, since half the city’s housing went up between 1940 and 1959. Census figures also show four households in five living in standalone houses, and a home of that era often has a lengthy lateral passing beneath backyard trees. So we check for roots and loosened joints before anything else, with grease a close runner-up. Over four in ten homes are rented, which puts landlords on many of these calls. A signed flat rate comes before any digging, cutting or jetting.',
   emergencyParagraph:
-    'Backed-up wastewater is a germ hazard, so steer children and pets well clear of that basement. Get the household to quit flushing, and switch off the washer and dishwasher. Close the main valve when the level keeps rising and the valve is dry to reach. Most backup calls see a plumber that same day, Saturdays and Sundays included.',
+    'Backed-up wastewater is a germ hazard, so steer children and pets well clear of that basement. Anything that drains adds to what comes up, so get the household to quit flushing, and switch off the washer and dishwasher. If the level keeps rising and you can reach the main valve without stepping into the water, close it. Most backup calls see a plumber that same day, Saturdays and Sundays included.',
   commonIntro:
     'Throughout the freestanding postwar houses of North College Hill, a sewer pipe nearing a full stop usually announces itself through one of these four clues.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northCollegeHill: LocationServiceCopy = {
     },
     {
       q: 'Renting a house in North College Hill, who sorts out sewer backups?',
-      a: 'Your landlord, after receiving written notice from you. ORC 5321.04 (A)(4) obligates Ohio landlords to keep supplied plumbing fixtures in good and safe working order. Leases stay between you two; the pipe is our concern, so its price goes to the owner while scheduling goes through you.',
+      a: 'Your landlord does, after receiving written notice from you. ORC 5321.04 (A)(4) obligates Ohio landlords to keep supplied plumbing fixtures in good and safe working order. The lease stays between the two of you and the pipe is our concern, so the price goes to the owner while the scheduling goes through you.',
     },
     {
       q: 'Might homeowners insurance cover a sewage cleanup in North College Hill?',
@@ -41,7 +41,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in North College Hill',
-        body: 'A cable slices a slim channel through roots or grease, then withdraws. Everything surrounding that channel remains, and any belly keeps holding water, so blockages rebuild on their old timetable. Landlords and homeowners in North College Hill who have paid for snaking on one pipe again and again have purchased return visits rather than a diagnosis. Footage reveals what actually sits inside.',
+        body: 'A cable slices a slim channel through roots or grease, then withdraws, and everything surrounding that channel remains. Any belly in the pipe keeps holding water too, so blockages rebuild on their old timetable. Landlords and homeowners in North College Hill who have paid for snaking on one pipe again and again have bought return visits rather than a diagnosis, and only camera footage reveals what actually sits inside and why it keeps coming back.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const northCollegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage just backed up in North College Hill, so what now?',
-        a: 'Steer children and pets clear, since that water carries germs, and stop every fixture across the house. If it keeps rising and the main valve sits within dry reach, close it, then ring us. Carpet, drywall or subfloor that absorbed sewage needs tearing out.',
+        a: 'Keep children and pets away, since that water carries germs, and stop using every fixture in the house so nothing more goes down the drain. If the water keeps rising and the main valve sits where you can reach it without stepping in, close it, then call us. Any carpet, drywall or subfloor that soaked up sewage will need tearing out, so plan on that once the cleanup starts.',
       },
       {
         q: 'What does sewer backup repair usually run in North College Hill?',

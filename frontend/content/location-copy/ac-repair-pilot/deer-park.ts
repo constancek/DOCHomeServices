@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Most Deer Park AC calls come from owners of older detached houses with cooling added to a gas furnace. The median house went up in 1947, and Census figures show 77.2% predate 1960, so the ducts were usually sized for heat and the upstairs rooms often run warm. Owners live in most of these homes, so you usually make the repair call yourself. Before any part is replaced, we pinpoint what failed and you sign off on the cost.',
   emergencyParagraph:
-    'Lose cooling in a 1940s Deer Park house and the second floor turns into the hottest part of the home by mid-afternoon, which hits seniors and children hardest. Expect about 21 days a year topping 90, per the National Weather Service. Central air or heat pump, we usually get there the day you phone, including Saturday and Sunday.',
+    'Lose cooling in a 1940s Deer Park house and the second floor turns into the hottest part of the home by mid-afternoon, which hits seniors and children hardest. That happens often enough here, with about 21 days a year topping 90, per the National Weather Service. Central air or heat pump, we usually get there the day you phone, including Saturday and Sunday.',
   commonIntro:
     'Deer Park is mostly 1940s and 1950s houses heated by gas, with cooling coils retrofitted onto the furnaces. We see these faults most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'Can I cool a 1940s Deer Park house evenly?',
-      a: 'Usually closer than you have now. Most Deer Park houses went up before 1960 with ducts sized for heat, so upstairs rooms run warm. Open the upstairs registers fully and keep interior doors open first, which costs nothing. If that fails, we measure airflow and check the coil before suggesting bigger changes.',
+      a: 'Usually you can get closer than you have now. Most houses in Deer Park went up before 1960 with ducts sized for heat, so upstairs rooms run warm in summer. Start with the free fixes: open the upstairs registers fully and keep interior doors open. If that fails, we measure airflow and check the coil before suggesting bigger changes.',
     },
   ],
   overrides: {
@@ -29,16 +29,16 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Deer Park cooling complaints are solved for free. A clogged filter, a thermostat bumped to heat, and a tripped breaker cause a lot of them; when the house begins to cool, you can cancel us. Basements here bring one extra suspect: a plugged condensate drain, which leaves a puddle near the furnace and can switch cooling off. Book a visit if the breaker keeps tripping or the condenser fan sits dead. We inspect the furnace coil and outdoor unit, then talk you through what’s wrong, and no repair happens before you okay the quote. We test the result before leaving.',
+        body: 'Plenty of cooling complaints in Deer Park are solved for free. A clogged filter, a thermostat bumped to heat, and a tripped breaker cause a lot of them; when the house begins to cool, you can cancel us. Basements here bring one extra suspect: a plugged condensate drain, which leaves a puddle near the furnace and can switch cooling off. If the breaker keeps tripping or the condenser fan sits dead, book a visit. We inspect the furnace coil and outdoor unit, then talk you through what’s wrong, and no repair happens before you okay the quote. Once it is fixed, we test the result before leaving.',
       },
       {
         title: 'Repair or Replace Your AC in Deer Park?',
-        body: 'Deer Park houses are old; their air conditioners usually aren’t, so the outdoor unit’s label is your guide. A younger unit with one worn part should be repaired. An older unit with a compressor failure or a coil that keeps leaking is usually worth replacing, and the new one should be sized to what 1940s ducts can move. We handle the permit as part of any replacement. The bill tells you something too: if your Duke Energy Ohio summer charges climb year over year with the same thermostat setting, the system is working harder than it should.',
+        body: 'Houses in Deer Park are old, but their air conditioners usually aren’t, so the outdoor unit’s label is your guide. A younger unit with one worn part should be repaired. An older unit with a compressor failure or a coil that keeps leaking is usually worth replacing, and the new one should be sized to what 1940s ducts can move, with the permit handled by us as part of the replacement. Your bill can point the same way before anything fails: if your Duke Energy Ohio summer charges climb year over year with the same thermostat setting, the system is working harder than it should.',
       },
     ],
     whyTitle: 'Why Deer Park Homeowners Call Us',
     whyParagraph:
-      'Most Deer Park households own their homes and pay their own repair bills. We tell them straight whether an older system is still worth fixing. Our satisfaction guarantee: we make it right, or you don’t pay.',
+      'Most households in Deer Park own their homes and pay their own repair bills, so we tell them straight whether an older system is still worth fixing before they spend on it. Our satisfaction guarantee backs that up: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Deer Park?',
@@ -46,7 +46,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Deer Park AC?',
-        a: 'Base it on the equipment. A newer system with one failed part gets repaired. An older one with a dead compressor usually gets replaced, and financing is available if the timing is bad. In Deer Park’s older houses, size the new unit to the existing ducts rather than copying the old unit’s tonnage.',
+        a: 'Base it on the equipment. A newer system with one failed part gets repaired, while an older one with a dead compressor usually gets replaced, and financing is available if the timing is bad. If you do replace in one of Deer Park’s older houses, size the new unit to the existing ducts rather than copying the old unit’s tonnage.',
       },
       {
         q: 'Why does my Deer Park AC blow warm air?',

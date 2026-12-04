@@ -12,7 +12,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'In Pleasant Ridge, I rent half a two-family. Can the garage lights be improved?',
-      a: 'Ask the owner, who has to approve and book added fixtures, circuits or outside lamps. ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied electrical fixtures in good and safe working order, so report a failed one in writing. A bulb you can change yourself. Lease talk stays between you and the owner.',
+      a: 'Ask the owner, who has to approve and book added fixtures, circuits or outside lamps. ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied electrical fixtures in good and safe working order, so report a failed one in writing. A tenant is free to change a bulb, and anything about the lease stays between you and the owner.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Pleasant Ridge',
-        body: 'In Pleasant Ridge, LEDs make up almost all of our garage installs. They deliver bright light on a light draw, which suits an old feed running back to a detached garage, and they outlive the tubes and bulbs they replace by a long way. Storage walls take utility fixtures, the bench takes a shop-style unit, and the parking bay takes a slim ceiling panel. NOAA normals count about 100 nights a year at or below freezing, and an unheated garage feels them, so each fixture we choose starts in the cold. We plan around your use, the layout and the wiring already there.',
+        body: 'In Pleasant Ridge, LEDs make up almost all of our garage installs. They deliver bright light on a light draw, which suits an old feed running back to a detached garage, and they outlive the tubes and bulbs they replace by a long way. Storage walls take utility fixtures, the bench takes a shop-style unit, and the parking bay takes a slim ceiling panel. Each fixture we choose also has to start in the cold, because NOAA normals count about 100 nights a year at or below freezing, and an unheated garage feels every one of them. Beyond that, we plan around your use, the layout and the wiring already there.',
       },
       {
         title: 'Garage Lighting Layouts in Pleasant Ridge',
@@ -35,7 +35,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Pleasant Ridge',
-        body: 'Above the garage door goes a rain-sealed fixture, and sensor lamps along the drive and front path light the way home. Garages that share one aging circuit with the house give out once a freezer or power tools join in, so we add a dedicated circuit and outlets in the same trip, needing only one permit. Inspection Bureau, Inc. (IBI) handles electrical permits inside city limits, and we pull one where required.',
+        body: 'Above the garage door goes a rain-sealed fixture, and sensor lamps along the drive and front path light the way home. Inside, garages that share one aging circuit with the house give out once a freezer or power tools join in, so we add a dedicated circuit and outlets in the same trip, which keeps the whole job under one permit. Inspection Bureau, Inc. (IBI) handles electrical permits inside city limits, and we pull one where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Ridge Choose Us for Garage Lighting',
@@ -48,11 +48,11 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install garage lights in Pleasant Ridge?',
-        a: 'Plan on a few hours for most garages. An attached one off a healthy circuit wraps up soonest, while a detached garage waiting on a fresh run from the house fills more of the day. Timing arrives alongside the quote, giving you a chance to shift boxes away from the ceiling.',
+        a: 'Plan on a few hours for most garages. An attached one off a healthy circuit wraps up soonest, while a detached garage waiting on a fresh run from the house fills more of the day. We give you the timing along with the quote, so there is a chance beforehand to shift stored boxes away from the ceiling where we’ll be working.',
       },
       {
         q: 'Which garage fixtures stand up to winter in Pleasant Ridge?',
-        a: 'Cold-rated LED shop units, which snap on promptly through January. Our usual colour is 4000K, crisp like a workshop and free of any bluish tint. Integrated LEDs carry no separate bulb, so the day one finally gives out, we replace that entire fixture in one go.',
+        a: 'Cold-rated LED shop units hold up best, since they snap on promptly through January. Our usual color is 4000K, crisp like a workshop and free of any bluish tint. Integrated LEDs carry no separate bulb, so the day one finally gives out, we replace that entire fixture in one go.',
       },
     ],
   },

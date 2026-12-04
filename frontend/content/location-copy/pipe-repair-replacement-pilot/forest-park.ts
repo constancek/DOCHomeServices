@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park saw its first homes open in 1956, and a large share of the plumbing here is roughly the same age and wearing out together. The Census places the median home at 1969, and nearly half of households rent. At this age it’s usually the joints, shutoffs and older iron drains that quit, not the copper itself. This page serves owners, landlords and tenants, and tenants should report leaks to the landlord. We find the failure and commit to a written figure before cutting.',
+    'Forest Park saw its first homes open in 1956, and a large share of the plumbing here is roughly the same age and wearing out together. The Census places the median home at 1969. At this age it’s usually the joints, shutoffs and older iron drains that quit, not the copper itself, which is why we look at fittings and valves before blaming a whole line. Nearly half of households rent, so this page serves owners, landlords and tenants alike, and tenants should report leaks to the landlord. Whoever calls us, we find the failure and commit to a written figure before cutting.',
   emergencyParagraph:
-    'When a pipe lets go, water floods through floors and ceilings until the main is closed, reaching neighbors in an apartment block. Damp framing left alone grows mold, which is hardest on people with asthma. Pipes in exterior walls are the usual freeze casualties. In Forest Park, most bursts get one of our plumbers the same day, weekends included.',
+    'When a pipe lets go, water floods through floors and ceilings until the main is closed, and in an apartment block it reaches the neighbors too. Damp framing left alone grows mold, which is hardest on people with asthma. In winter, pipes in exterior walls are the usual freeze casualties. In Forest Park, most bursts get one of our plumbers the same day, weekends included.',
   commonIntro:
     'Across Forest Park, failing pipe in houses and apartment buildings usually gives one of these warnings.',
   localFaqs: [

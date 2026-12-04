@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Most patio lighting we do in Evanston is for a slim grass lot behind a house built before 1940, or for the front porch of that same house. Census figures put the median home here at 1938. On lots this narrow, festoon bulbs from the eaves to the back fence plus a door lantern can light the whole yard. Wiring from that era almost never left the walls, so outdoor receptacles are rare. We survey the lot, pick an exit point for the cable and quote before digging.',
+    'Most patio lighting we do in Evanston is for a slim grass lot behind a house built before 1940, or for the front porch of that same house. Census figures put the median home here at 1938. On lots this narrow, festoon bulbs from the eaves to the back fence plus a door lantern can light the whole yard. Power is the catch, because wiring from that era almost never left the walls, so outdoor receptacles are rare. We survey the lot, pick an exit point for the cable and quote before digging.',
   commonIntro:
     'On the slim lots and old front porches of Evanston, these four requests reach us most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Evanston',
-        body: 'Front porches on the older houses in Evanston are mostly roofed, so a pendant or wall lantern up there needs only a damp-location rating. Out on the grass lot, everything exposed to rain must carry a wet-location rating. Festoon bulbs suit long, slim yards best when a tensioned steel line holds them and strain relief anchors each end. Riser lights help at the porch steps and the kitchen stoop, and a gentle uplight on a tree or flower bed adds depth without spilling into next door’s windows. When a porch receptacle goes dead, press its GFCI reset and glance at the breaker.',
+        body: 'Front porches on the older houses in Evanston are mostly roofed, so a pendant or wall lantern up there needs only a damp-location rating. Out on the grass lot, everything exposed to rain must carry a wet-location rating. Festoon bulbs suit long, slim yards best when a tensioned steel line holds them and strain relief anchors each end. Riser lights help at the porch steps and the kitchen stoop, and a gentle uplight on a tree or flower bed adds depth without spilling into next door’s windows. Should a porch receptacle go dead, press its GFCI reset and glance at the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Evanston',
-        body: 'A narrow lot lights well when the plan runs front to back. A brighter lantern by the kitchen door handles the grill, festoon bulbs spread a mellow light over the table, and a low riser light marks the stoop. On the porch, a pendant above the chairs on its own switch lets you sit outside without the door lamp in your eyes. We hear how you use the yard, sketch where each fixture goes, wire it safely and test it in the dark. The flower beds could join a landscape lighting plan another year. Most slim lot projects wrap up in a single day.',
+        body: 'A narrow lot lights well when the plan runs front to back. A brighter lantern by the kitchen door handles the grill, festoon bulbs spread a mellow light over the table, and a low riser light marks the stoop. On the porch, a pendant above the chairs on its own switch lets you sit outside without the door lamp in your eyes. We hear how you use the yard, sketch where each fixture goes, wire it safely and test it in the dark. Most projects on a slim lot wrap up in a single day, and the flower beds could join a landscape lighting plan another year.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Evanston',
-        body: 'Nearly every older house here needs a dedicated circuit before the yard gets a receptacle or a switch indoors. It leaves through the rear wall, the porch ceiling, a soffit or a shallow cut in the grass. GFCI heads each circuit and splices live in weatherproof boxes, never in tape, as CVG logs about 100 freezing nights a year. You hear that cost first, and we file with Inspection Bureau, Inc. (IBI) where a permit applies.',
+        body: 'Nearly every older house here needs a dedicated circuit before the yard gets a receptacle or a switch indoors, and that circuit leaves through the rear wall, the porch ceiling, a soffit or a shallow cut in the grass. GFCI heads each circuit, and because CVG logs about 100 freezing nights a year, splices live in weatherproof boxes, never in tape. You hear that cost first, and we file with Inspection Bureau, Inc. (IBI) where a permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Patio Lighting',

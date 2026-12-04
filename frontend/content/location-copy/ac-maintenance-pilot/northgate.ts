@@ -35,12 +35,12 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Northgate',
-        body: 'The electric share here takes in heat pumps, electric furnaces and baseboard heat together, but it points to plenty of heat pumps. Those run year-round and need a spring visit for cooling and a fall visit for heating, with the reversing valve and defrost controls checked. Homes with central air on a gas furnace only need us in spring. Ductless mini-splits get their indoor heads cleaned.',
+        body: 'The electric share here takes in heat pumps, electric furnaces and baseboard heat together, but it points to plenty of heat pumps. Because those run year-round, they need a spring visit for cooling and a fall visit for heating, with the reversing valve and defrost controls checked. Homes with central air on a gas furnace only need us in spring, and for ductless mini-splits the visit includes cleaning the indoor heads.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Book AC Maintenance With Us',
     whyParagraph:
-      'Heat pumps on 1960s and 1970s houses are the core of our spring work in Northgate. Licensed and insured technicians, a background check and drug test for every employee, and a set price before any work.',
+      'Heat pumps on 1960s and 1970s houses are the core of our spring work in Northgate, and the technicians who tune them are licensed and insured. Every employee has passed a background check and a drug test, and you get a set price before any work starts on your system.',
     sharedFaqs: [
       {
         q: 'What will I pay for AC maintenance in Northgate?',

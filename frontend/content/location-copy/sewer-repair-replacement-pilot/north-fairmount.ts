@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'On this hill above the Mill Creek, a sewer repair usually traces to a lateral older than anyone living in the house. Median construction here is 1938, and almost two in three dwellings went up by 1939, so the pipe leaving a typical basement is clay or cast iron whose joints roots and rust have been testing since before the war. Ground on a hillside creeps, too. Roughly half of households rent. Before a shovel moves, you watch the recording and sign off on one written flat price.',
+    'On this hill above the Mill Creek, a sewer repair usually traces to a lateral older than anyone living in the house. Median construction here is 1938, and almost two in three dwellings went up by 1939, so the pipe leaving a typical basement is clay or cast iron whose joints roots and rust have been testing since before the war, and ground on a hillside creeps on top of that. Roughly half of households rent, so the person deciding may be a landlord or the family living there, and either way, before a shovel moves, you watch the recording and sign off on one written flat price.',
   emergencyParagraph:
     'Sewage pooling on a basement floor endangers toddlers, babies and anybody fighting off a weakened immune response first, so keep them upstairs and stop flushing or running the taps. MSD expects City of Cincinnati households to phone in a backup within 48 hours. On this hill a plumber reaches most sewer calls the day you ring, Saturdays and Sundays too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const northFairmount: LocationServiceCopy = {
     },
     {
       q: 'As a renter in North Fairmount, how do I get the sewer line fixed?',
-      a: 'Put it in writing to whoever owns the place. Ohio’s ORC 5321.04 obliges landlords to keep the plumbing fixtures they furnish in good and safe working order, so the owner hires and pays the plumber. We mend sewer laterals, not rental agreements, and book a visit once the owner signs the estimate.',
+      a: 'Put it in writing to whoever owns the place. Ohio’s ORC 5321.04 obliges landlords to keep the plumbing fixtures they furnish in good and safe working order, so the owner hires and pays the plumber. Once the owner signs the estimate, we book the visit and mend the sewer lateral; the rental agreement stays between the two of you.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in North Fairmount',
-        body: 'When footage shows one split hub or a lone root mass, that length is cut out and replaced. Rust along the run, recurring cave-ins or clay failing hub after hub make a new lateral the wiser money. Should the pipe qualify, fresh line is pulled along the old path or a liner goes inside it, and the yard stays as it is. A dropped section may still call for a pit. The City of Cincinnati Department of Buildings & Inspections issues the plumbing permit, which we file. No digging happens until you sign, and a fresh scope closes out the job.',
+        body: 'When footage shows one split hub or a lone root mass, that length is cut out and replaced. Rust along the run, recurring cave-ins or clay failing hub after hub make a new lateral the wiser money. If the pipe qualifies, that new lateral can go in without a trench, either as fresh line pulled along the old path or as a liner inside it, and the yard stays as it is, though a dropped section may still call for a pit. The City of Cincinnati Department of Buildings & Inspections issues the plumbing permit, which we file. No digging happens until you sign, and a fresh scope closes out the job.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in North Fairmount',
-        body: 'For a pre-war house, scoping the sewer every couple of years catches a cracked hub while it is still a small job. Do it before you close on a purchase, too, and after any backup that repeats. Expect roughly 50 to 60 years from clay and 50 to 75 years from cast iron, with PVC outlasting both. A periodic cleanout scours off grease, soap film and silt.',
+        body: 'For a pre-war house, scoping the sewer every couple of years catches a cracked hub while it is still a small job, and the same look makes sense before you close on a purchase and after any backup that repeats. The pipe’s age is the reason: expect roughly 50 to 60 years from clay and 50 to 75 years from cast iron, with PVC outlasting both. Between scopes, a periodic cleanout scours off grease, soap film and silt.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in North Fairmount Choose Us for Sewer Repair',

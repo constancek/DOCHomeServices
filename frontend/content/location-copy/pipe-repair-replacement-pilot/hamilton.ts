@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Hamilton has some of the oldest working plumbing we see in the region. Over a quarter of the city’s housing predates 1940, per Census figures, so a 19th-century cast-iron stack or galvanized risers feeding an upstairs bath still turn up regularly, and the median house dates to 1956. Close to half of households rent, so landlords make many of our calls, while tenants report leaks to them. A choked supply line and a split stack call for different work, and you approve a written price before either starts.',
+    'Hamilton has some of the oldest working plumbing we see in the region. Over a quarter of the city’s housing predates 1940, per Census figures, and the median house dates to 1956, so a 19th-century cast-iron stack or galvanized risers feeding an upstairs bath still turn up regularly. Close to half of households rent, which means landlords make many of our calls while tenants report leaks to them. Whoever calls, we first pin down what failed, because a choked supply line and a split stack call for different work, and you approve a written price before either starts.',
   emergencyParagraph:
-    'When an old supply line splits, water can run through two floors before the main is turned off, so learn where that valve sits. Mold growing afterward troubles people with asthma most. Pipes in exterior walls are especially exposed during a hard January. Most bursts in Hamilton get one of our plumbers that same day, including weekends.',
+    'When an old supply line splits, water can run through two floors before the main is turned off, so learn where that valve sits. The harm outlasts the leak, since mold growing afterward troubles people with asthma most. Pipes in exterior walls are especially exposed during a hard January. Most bursts in Hamilton get one of our plumbers that same day, including weekends.',
   commonIntro:
     'Century-old houses and rental flats in Hamilton usually give one of these warnings before a pipe fails completely.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Hamilton',
-        body: 'Old age drives most damage in Hamilton. Cast-iron stacks original to pre-1940 houses corrode inside and split along seams or at hub joints. Galvanized supply pipe from the 1920s through the 1950s rusts inward, constricts and finally weeps at its threads. Old drain lines gather buildup, and roots sometimes slip in where the drain exits the house. Supply lines along exterior walls of older houses can freeze during a cold snap. Caustic drain openers accelerate the decay in pipe already compromised. Because each problem has its own repair, we pin it down before quoting.',
+        body: 'Old age drives most damage in Hamilton, and it shows up differently in each kind of pipe. Cast-iron stacks original to pre-1940 houses corrode inside and split along seams or at hub joints, while galvanized supply pipe from the 1920s through the 1950s rusts inward, constricts and finally weeps at its threads. Old drain lines gather buildup, and roots sometimes slip in where the drain exits the house. Cold brings its own trouble, since supply lines along exterior walls of older houses can freeze during a cold snap, and caustic drain openers accelerate the decay in pipe already compromised. Because each problem has its own repair, we pin it down before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Hamilton',
@@ -46,7 +46,7 @@ export const hamilton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you choose between repairing and replacing old pipe in Hamilton?',
-        a: 'We look beyond the leak itself. A camera reveals the inside of a drain line, and flow at several fixtures tells us how much the supply pipe has narrowed. Sound pipe around one fault gets repaired. Pipe that is corroded throughout gets replaced, and both options come priced.',
+        a: 'We look beyond the leak itself to the condition of the pipe around it. A camera reveals the inside of a drain line, and flow at several fixtures tells us how much the supply pipe has narrowed. If the pipe around one fault is sound, it gets repaired, and if it is corroded throughout, it gets replaced, with both options priced for you.',
       },
       {
         q: 'What does fixing a hidden leak involve in an older house in Hamilton?',

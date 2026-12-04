@@ -10,7 +10,7 @@ export const mountHealthy: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who pays for AC repair in a Mount Healthy rental?',
-      a: 'Usually the owner. Ohio’s ORC 5321.04 says that when a landlord provides air conditioning, it must be kept in good and safe working order. We’re HVAC people, not lawyers, so treat that as a starting point. Send the owner a dated note describing the problem. When they bring us in, tenant and owner both hear what broke.',
+      a: 'Usually the owner. Ohio’s ORC 5321.04 says that when a landlord provides air conditioning, it must be kept in good and safe working order, though we’re HVAC people, not lawyers, so treat that as a starting point. Send the owner a dated note describing the problem, and when they bring us in, tenant and owner both hear what broke.',
     },
     {
       q: 'Can you fix the AC in a Mount Healthy apartment building?',
@@ -33,12 +33,12 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Mount Healthy?',
-        body: 'The building may be from 1956, but the sticker on the equipment decides this. One failed fan motor or contactor on an otherwise sound heat pump is usually a fix. Lose the compressor or reversing valve on an older one and replacement tends to make more sense, because that same unit keeps the apartment warm in January. Landlords with several units get a separate figure for each system, so replacements can be spread out. We check the permit rules before any replacement and take care of the permit when one applies. A struggling system also stretches its run times, which you’ll spot on the Duke Energy Ohio bill in July.',
+        body: 'The building may be from 1956, but the sticker on the equipment decides this. One failed fan motor or contactor on an otherwise sound heat pump is usually a fix. Lose the compressor or reversing valve on an older one and replacement tends to make more sense, because that same unit keeps the apartment warm in January. A struggling system also stretches its run times, which you’ll spot on the Duke Energy Ohio bill in July. Landlords with several units get a separate figure for each system, so replacements can be spread out. We check the permit rules before any replacement and take care of the permit when one applies.',
       },
     ],
     whyTitle: 'Why Mount Healthy Landlords and Residents Call Us',
     whyParagraph:
-      'Mount Healthy landlords get the fault described clearly and one flat price to accept, and tenants hear the explanation in plain words. Staff are background-checked and drug-tested, and if we don’t get it right, the bill is zero.',
+      'Landlords in Mount Healthy get the fault described clearly and one flat price to accept, and tenants hear the explanation in plain words. Staff are background-checked and drug-tested, and if we don’t get it right, the bill is zero.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Mount Healthy?',
@@ -50,7 +50,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Why does my Mount Healthy AC blow warm air?',
-        a: 'Plenty of homes here have electric heat, so first confirm the thermostat hasn’t landed on heat or emergency heat. Next, a clogged filter or tripped breaker. If warm air keeps coming, a refrigerant shortage or a stalled outdoor fan is likely, and that’s where we take over.',
+        a: 'Plenty of homes here have electric heat, so first confirm the thermostat hasn’t landed on heat or emergency heat. If the setting is right, look for a clogged filter or a tripped breaker. When warm air keeps coming after that, a refrigerant shortage or a stalled outdoor fan is likely, and that’s where we take over.',
       },
     ],
   },

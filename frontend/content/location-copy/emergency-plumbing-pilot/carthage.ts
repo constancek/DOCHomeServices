@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage, most of our urgent calls come from prewar houses, where an aging supply line along an outside wall finally gives up in a cold snap. Census counts show nearly seven in ten homes going back to 1939 or earlier, and a little over four in ten rented, plenty of them in doubles or mid-size apartment buildings. Owners, landlords and tenants all reach us. The first thing our plumber does is shut the water, and the repair follows a flat price you approve.',
+    'In Carthage, most of our urgent calls come from prewar houses, where an aging supply line along an outside wall finally gives up in a cold snap. Census counts show nearly seven in ten homes going back to 1939 or earlier, and a little over four in ten rented, plenty of them in doubles or mid-size apartment buildings, so the call might come from an owner, a landlord or a tenant. Whoever rings, the first thing our plumber does is shut the water, and the repair follows a flat price you approve.',
   emergencyParagraph:
-    'A split line soaking the nursery floor, or sewage burbling from a tub in the downstairs half of a double, gets worse with every hour. NOAA normals give Cincinnati about 100 freezing nights a year, and pipe inside prewar walls has little insulation against them. Most of Carthage sees us on the day it calls, Saturdays and Sundays included.',
+    'A split line soaking the nursery floor, or sewage burbling from a tub in the downstairs half of a double, gets worse with every hour. Cold makes those breaks more likely here, since NOAA normals give Cincinnati about 100 freezing nights a year and pipe inside prewar walls has little insulation against them. Most of Carthage sees us on the day it calls, Saturdays and Sundays included.',
   commonIntro:
     'Prewar houses, doubles and a fair number of rentals shape the emergencies we see in Carthage, led by these four.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Carthage',
-        body: 'Drain trouble ranks second in Carthage. Cast iron laid generations ago grows a crust inside and opens hairline cracks, and one day a wad of paper or grease catches on it. Wastewater then surfaces wherever the drain sits lowest, a bathtub, a shower pan, a toilet bowl, which in a double usually means the downstairs household. Trouble at several fixtures together points at the main. Tank heaters also quit here, and our plumber repairs them, replaces them or fits a new tank or tankless model before the day is out. Pressure vanishing at every tap also calls for speed. We make it safe before starting the permanent fix.',
+        body: 'Drain trouble ranks second in Carthage. Cast iron laid generations ago grows a crust inside and opens hairline cracks, and one day a wad of paper or grease catches on it. Wastewater then surfaces wherever the drain sits lowest, a bathtub, a shower pan, a toilet bowl, which in a double usually means the downstairs household. Trouble at several fixtures together points at the main. Tank heaters also quit here, and our plumber repairs them, replaces them or fits a new tank or tankless model before the day is out. Pressure vanishing at every tap calls for the same speed. Whatever the emergency, we make it safe first and then start the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Carthage',
-        body: 'Close the house off at the main, which normally sits wherever the service line enters, turning it until it stops. If you rent, the valve below the sink or behind the toilet will stop a fixture leak while you text the landlord. Give backed-up drains a rest and keep little ones and pets away from sewage. If you smell gas, walk out and dial the gas utility or 911 from the yard. Somebody here stays on the call with you.',
+        body: 'Close the house off at the main, which normally sits wherever the service line enters, turning it until it stops. If you rent, the valve below the sink or behind the toilet will stop a fixture leak while you text the landlord. Once the water is off, give backed-up drains a rest so nothing more goes down them, and keep little ones and pets away from any sewage. A gas smell changes the plan: walk out and dial the gas utility or 911 from the yard. Whatever is going on, somebody here stays on the call with you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Call Us for Emergency Plumbing',

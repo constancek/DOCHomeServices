@@ -12,7 +12,7 @@ export const springGroveVillage: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a double in Spring Grove Village. Can I request a tune-up?',
-      a: 'Ask away, though the booking is your landlord’s to make. Ohio law, ORC 5321.04 (A)(4) and (A)(6), has landlords keep supplied appliances in good and safe working order and furnish reasonable hot water. Mention popping or short showers in a dated note. Heaters are our trade; the lease is between you two.',
+      a: 'Ask away, though the booking is your landlord’s to make, because Ohio law, ORC 5321.04 (A)(4) and (A)(6), has landlords keep supplied appliances in good and safe working order and furnish reasonable hot water. Mention popping or short showers in a dated note so the owner has a record of the problem. Heaters are our trade, and the lease is between you two.',
     },
   ],
   overrides: {
@@ -27,20 +27,20 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Spring Grove Village',
-        body: 'Draining and rinsing is the bulk of it. Minerals in the supply drop out and heap on the tank bottom; the burner warms that heap before it warms your water, so you hear rumbling and run short. We draw out the anode, a rod that wears away so the steel shell is spared, and quote a replacement if it’s gone. The temperature and pressure relief valve is tested by hand, its outlet pipe traced to its end. Gas tanks on these old basement slabs get burner, pilot, vent connector and gas cock inspected; electric, elements and thermostats. Supply lines and the shutoff, too. Repairs need your approval.',
+        body: 'Draining and rinsing is the bulk of it. Minerals in the supply drop out and heap on the tank bottom, and the burner warms that heap before it warms your water, so you hear rumbling and run short. We draw out the anode, a rod that wears away so the steel shell is spared, and quote a replacement if it’s gone. The temperature and pressure relief valve is tested by hand, and its outlet pipe is traced to its end. On gas tanks sitting on these old basement slabs we inspect the burner, pilot, vent connector and gas cock, while on electric tanks we test the elements and thermostats. The supply lines and the shutoff get checked too, and any repair needs your approval first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Value shows up on a heater still doing its job that has never been rinsed, on a newly bought house here whose tank has no history, in the first weeks of rumbling, and on a double or small building with several tanks to keep up. Value disappears once a tank seeps through its body; that’s a replacement. Rust-tinted hot water, or a heater that’s clearly spent, gets us telling you to save the visit money for the new one. A handy owner can draw off a few buckets between services. Book once per year.',
+        body: 'A maintenance visit pays off on a heater still doing its job that has never been rinsed, on a newly bought house here whose tank has no history, in the first weeks of rumbling, and on a double or small building with several tanks to keep up. It stops paying off once a tank seeps through its body, because that’s a replacement. The same goes for rust-tinted hot water or a heater that’s clearly spent, where we’ll tell you to save the visit money for the new one. Between services a handy owner can draw off a few buckets, and the visit itself belongs on the calendar once per year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Spring Grove Village',
-        body: 'Tank units in Spring Grove Village get the rinse and anode check. The occasional tankless model gets descaled: a cleaning solution is pumped round its heat exchanger, then the inlet screen is washed. Gas is common in the neighborhood, so burner and venting checks feature on most visits; electric units have elements and wiring tested. Tankless may suit a later upgrade, if it matches how your household draws hot water.',
+        body: 'Tank units in Spring Grove Village get the rinse and anode check, while the occasional tankless model gets descaled instead, with a cleaning solution pumped round its heat exchanger and the inlet screen washed afterward. Because gas is common in the neighborhood, burner and venting checks feature on most visits, and electric units have their elements and wiring tested. If you’re weighing a later upgrade, tankless may suit, provided it matches how your household draws hot water.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Gas tanks on basement slabs under pre-1940 houses are the bulk of what we service in Spring Grove Village. Licensed, insured, background-checked and drug-tested technicians, and a flat price you approve before any tool comes out.',
+      'Gas tanks on basement slabs under pre-1940 houses are the bulk of what we service in Spring Grove Village. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price before any tool comes out.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Spring Grove Village?',

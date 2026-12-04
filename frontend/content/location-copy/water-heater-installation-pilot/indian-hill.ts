@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'Water heater installation in Indian Hill covers a wide spread of houses. Census figures show 11.5% were built before 1940 and 22.2% since 2000, so one job is an old basement with tight stairs and aging gas piping, and the next is a newer utility room with space to work. Nearly every home here is a detached house its owner lives in. If your heater only needs a thermocouple or a relief valve, we repair it and say so. You approve the installed price before we start.',
   emergencyParagraph:
-    'Water under the tank: turn off the cold supply valve at the top, then the gas or the breaker. Any gas smell: walk out, no switches, no relight, and call the gas company from the lawn. Carbon monoxide alarm: everyone out first. Babies, older relatives and anyone unwell matter most. Same-day replacement on most calls, weekends included.',
+    'If there’s water under the tank, turn off the cold supply valve at the top, then the gas or the breaker. If you smell gas, walk out without touching switches or relighting anything, and call the gas company from the lawn. If a carbon monoxide alarm goes off, get everyone out first, starting with babies, older relatives and anyone unwell. Most calls get a same-day replacement, weekends included.',
   commonIntro:
     'Houses in Indian Hill range from prewar to brand new, and the water heater usually shows which. These signs mean it’s time for a new one:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Indian Hill',
-        body: 'Size the water heater to the household and the number of bathrooms, not to what was there before. A house that has gained a bathroom or a soaking tub since the last install may need more capacity, or a second unit near the far end of the house. Gas heat is common here, so many owners stay with gas; electric houses usually stay electric. We check the gas line, vent and electrical supply before quoting, handle the paperwork, and take the old tank away. Tankless suits some homes, and we’ll tell you honestly whether yours is one.',
+        body: 'Size the water heater to the household and the number of bathrooms, not to what was there before. A house that has gained a bathroom or a soaking tub since the last install may need more capacity, or a second unit near the far end of the house. Gas heat is common here, so many owners stay with gas, and electric houses usually stay electric. We check the gas line, vent and electrical supply before quoting, handle the paperwork, and take the old tank away. Tankless suits some homes, and that same check tells us honestly whether yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Indian Hill',

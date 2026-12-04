@@ -33,11 +33,11 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in East Walnut Hills',
-        body: 'Storms bring in most of the mast calls we get from East Walnut Hills. A limb across the overhead drop loads its weight onto your mast, since the pole is the sturdier end. Long spells of gusting wind do the same over weeks. The real risk is a bend big enough to crack open the roof penetration or tug loose the drop attachment, letting water inside and holding up the reconnect. Damage to the homeowner’s side is a claim on your own insurance, not the utility’s. When a storm clears, step out to the driveway and see whether the pipe stands true and the meter box sits flush.',
+        body: 'Storms bring in most of the mast calls we get from East Walnut Hills. A limb across the overhead drop loads its weight onto your mast, since the pole is the sturdier end, and long spells of gusting wind do the same more slowly over weeks. The real risk is a bend big enough to crack open the roof penetration or tug loose the drop attachment, which lets water inside and holds up the reconnect. Because that damage sits on the homeowner’s side, it’s a claim on your own insurance, not the utility’s. When a storm clears, step out to the driveway and see whether the pipe stands true and the meter box sits flush, which is the quickest way to catch a bend.',
       },
       {
         title: 'The Utility’s Side and Yours in East Walnut Hills',
-        body: 'The utility holds the meter and the line running from the pole to its attachment point on your house. Below that point, the weatherhead, pipe, riser, entrance cable and meter box all belong to the owner. The sequence never changes. Power is cut, we complete the electrical side in a single day, Inspection Bureau, Inc. (IBI) inspects it, and the line is reconnected. Our team files the permit as soon as the job is booked.',
+        body: 'The utility holds the meter and the line running from the pole to its attachment point on your house, and everything below that point, the weatherhead, pipe, riser, entrance cable and meter box, belongs to the owner. Because the repair sits on your side of that line, the sequence never changes. Power is cut, we complete the electrical side in a single day, Inspection Bureau, Inc. (IBI) inspects it, and only then is the line reconnected. Our team files the permit as soon as the job is booked, so the inspection can follow right behind the work.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for Mast Repair',

@@ -31,11 +31,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in the Villages of Roll Hill',
-        body: 'For a resident with a TV, a laptop and a phone, a solid surge strip is the right answer, and we won’t pretend otherwise. Whether to add protectors at the panels is a management decision, and it makes sense where the buildings run central air, furnaces and board-controlled appliances the owner would have to replace. Residents’ strips stay in use either way. Two checks come before buying anything. Flicker and frequent breaker trips can point to a wiring or panel fault, which we look for first. A strip that has already absorbed a big surge may quietly have stopped working.',
+        body: 'For a resident with a TV, a laptop and a phone, a solid surge strip is the right answer, and we won’t pretend otherwise. Whether to add protectors at the panels is a management decision, and it makes sense where the buildings run central air, furnaces and board-controlled appliances the owner would have to replace. Residents’ strips stay in use either way, so panel work adds to what residents already have rather than replacing it. Before anyone buys anything, two checks come first. Flicker and frequent breaker trips can point to a wiring or panel fault, which we look for first, and a strip that has already absorbed a big surge may quietly have stopped working.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in the Villages of Roll Hill',
-        body: 'We walk the buildings with management and open the panels before quoting, since each protector needs a free space and a spot near the breakers. A crowded or failing panel is dealt with first, through Electrical Panel Replacement where needed, at management’s choice. Work follows the maker’s instructions and the electrical code. In the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file where one applies.',
+        body: 'We walk the buildings with management and open the panels before quoting, since each protector needs a free space and a spot near the breakers. A crowded or failing panel is dealt with first, through Electrical Panel Replacement where needed, at management’s choice. The installation itself follows the maker’s instructions and the electrical code, and because Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in the city, we file with them where one applies.',
       },
     ],
     whyTitle: 'Why Residents and Property Managers in the Villages of Roll Hill Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Would protectors at the panels look after residents’ electronics in the Villages of Roll Hill?',
-        a: 'They’d help with part of it. Surges that come in on the building’s service, from utility switching or a lightning strike close by, are what a panel protector stops best, and those can wreck appliances in several units at once. A motor starting inside an apartment or a spike on the cable line slips past more easily, so strips stay.',
+        a: 'They’d help with part of it. Surges that come in on the building’s service, from utility switching or a lightning strike close by, are what a panel protector stops best, and those can wreck appliances in several units at once. A motor starting inside an apartment or a spike on the cable line slips past more easily, so residents should keep their plug-in strips as a second layer.',
       },
       {
         q: 'Could our maintenance team mount surge protectors in the Villages of Roll Hill?',

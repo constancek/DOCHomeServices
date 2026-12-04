@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Close to nine of every ten homes in Summerside were built between 1960 and 1999, Census figures show, and about a third of units are in apartment buildings. A panel from the 1960s or 1970s can be tight for central air, an electric range and today’s appliances. The 1980s and 1990s houses need room for a charger, a heat pump or a hot tub. We look over the meter base, the panel, each breaker and its feed. Sometimes a repair is enough; either way, the price comes first.',
+    'Close to nine of every ten homes in Summerside were built between 1960 and 1999, Census figures show, and about a third of units are in apartment buildings. That spread brings two kinds of panel trouble. A panel from the 1960s or 1970s can be tight for central air, an electric range and today’s appliances, while the 1980s and 1990s houses need room for a charger, a heat pump or a hot tub. Either way we start by looking over the meter base, the panel, each breaker and its feed. Sometimes a repair is enough, and whichever it turns out to be, the price comes first.',
   emergencyParagraph:
-    'Sparks, a burnt-wire smell, a breaker that snaps straight back off, or a panel cover that’s scorched, buzzing or hot all call for a technician today. Leave a wet panel untouched. Touch a breaker only with dry hands and a cool panel. If you see smoke, go outside and dial 911. We’re there same day on most calls, weekends included.',
+    'Sparks, a burnt-wire smell, a breaker that snaps straight back off, or a panel cover that’s scorched, buzzing or hot all call for a technician today. If the panel is wet, leave it untouched, and touch a breaker only when your hands are dry and the panel is cool. If you see smoke, go outside and dial 911. We’re there the same day on most calls, weekends included.',
   commonIntro:
     'Across houses, condos and apartments in Summerside, panel trouble usually starts with one of these:',
   localFaqs: [

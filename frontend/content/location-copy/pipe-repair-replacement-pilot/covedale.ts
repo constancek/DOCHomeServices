@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale is an unincorporated community in Green Township, and its housing is mostly postwar. Census figures put the median home at 1959, with about a third built in the 1950s alone and nearly all of them detached houses, about nine in ten lived in by their owners. That era usually means threaded galvanized steel carrying the water, and that steel is the usual first failure. Before we cut, you see the failing pipe and approve a flat price on paper.',
   emergencyParagraph:
-    'A pipe that splits in a basement or exterior wall pours water until somebody turns the main off. The mold that follows is hardest on anyone with asthma. A long cold spell freezes lines running along foundation walls and out to hose bibs. Most burst pipes in Covedale get a plumber the same day, weekend calls included.',
+    'A pipe that splits in a basement or exterior wall pours water until somebody turns the main off, and the mold that follows is hardest on anyone with asthma. In a long cold spell, the lines running along foundation walls and out to hose bibs are the ones that freeze and split. Most burst pipes in Covedale get a plumber the same day, weekend calls included.',
   commonIntro:
     'In the postwar houses that make up most of Covedale, and in its handful of older ones, pipe trouble usually looks like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Covedale',
-        body: 'Galvanized supply pipe from the 1940s through the 1960s causes more of the trouble in Covedale than anything else. It rusts from the inside, so flow fades over years before a threaded joint finally lets go. The smaller group of older houses adds iron drains that thin at the joints and building drains that can crack where roots work in. When January lows sit near their 23°F average, lines along foundation walls and out to hose bibs freeze and split. Caustic drain openers wear thin iron faster. We confirm which cause you have before anything is quoted.',
+        body: 'Galvanized supply pipe from the 1940s through the 1960s causes more of the trouble in Covedale than anything else. It rusts from the inside, so flow fades over years before a threaded joint finally lets go. The smaller group of older houses adds iron drains that thin at the joints and building drains that can crack where roots work in. When January lows sit near their 23°F average, lines along foundation walls and out to hose bibs freeze and split. Chemistry adds to the wear too, because caustic drain openers eat through thin iron faster. With that many possible causes, we confirm which one you have before anything is quoted.',
       },
       {
         title: 'Pipe Repair or Replacement in Covedale',
@@ -54,7 +54,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'How many years does pipe in a mid-century house in Covedale usually give?',
-        a: 'Galvanized is the short-lived one. Cast iron drain lines commonly reach 50 to 75 years, clay around 50 to 60 years and copper often 50 to 80 years, whereas older galvanized falls well short and PVC may beat all of them. Original 1950s steel water pipe deserves a look now.',
+        a: 'It depends on the material, and galvanized is the short-lived one. Cast iron drain lines commonly reach 50 to 75 years, clay around 50 to 60 years and copper often 50 to 80 years, whereas older galvanized falls well short and PVC may beat all of them. A house in Covedale still running its original 1950s steel water pipe has had it longer than galvanized usually lasts, so that pipe deserves a look now.',
       },
     ],
   },

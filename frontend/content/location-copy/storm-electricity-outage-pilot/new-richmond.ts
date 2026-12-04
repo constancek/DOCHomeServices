@@ -4,7 +4,7 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'A generator rattling on the patio in New Richmond while every window next door glows usually tells you the storm broke something on your own side of the meter, and nobody reconnects it until a licensed electrician has fixed it. Half the homes here went up after 1985, Census figures show, and those mostly lose a mast to a limb or a control board to a spike. The older one in eight often keeps a roof mast and its first cable. We take pictures and quote before touching anything.',
   emergencyParagraph:
-    'In New Richmond, a storm that kills the service also stops the furnace or air conditioner and the sump, right when the yard is waterlogged. Wires on the ground are 911’s job first, then the utility’s. Expect us to be swamped the next morning, though most village households still get an electrician by evening, weekends included.',
+    'In New Richmond, a storm that kills the service also stops the furnace or air conditioner and the sump, right when the yard is waterlogged. Wires on the ground are 911’s job first, then the utility’s, and only once they are safe can we start on your side of the meter. Expect us to be swamped the next morning, though most village households still get an electrician by evening, weekends included.',
   commonIntro:
     'When a storm rolls through New Richmond, brand new houses and older village streets break in similar ways, and these four turn up again and again:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in New Richmond',
-        body: 'Picture the family across the road watching television in New Richmond while your own switches click and nothing happens. Almost always, the trouble sits on hardware you paid for. Duke Energy Ohio keeps the poles, the wire running to your house and the meter, and the linemen’s job ends right there. From the weatherhead down, the pipe, its clamps, the meter box and the panel all count as yours, and that box is the piece people refuse to believe. Linemen who find it hanging off the wall won’t re-energise it. We photograph the mess, rebuild it, book the inspector and get the reconnect scheduled.',
+        body: 'Picture the family across the road watching television in New Richmond while your own switches click and nothing happens. Almost always, the trouble sits on hardware you paid for. Duke Energy Ohio keeps the poles, the wire running to your house and the meter, and the linemen’s job ends right there. From the weatherhead down, the pipe, its clamps, the meter box and the panel all count as yours, and that box is the piece people refuse to believe. Linemen who find it hanging off the wall won’t re-energize it, so the repair falls to the owner. We photograph the mess, rebuild it, book the inspector and get the reconnect scheduled.',
       },
       {
         title: 'Storm Safety Before the Repair in New Richmond',
@@ -50,7 +50,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'What do insurance adjusters ask for after storm damage in New Richmond?',
-        a: 'Adjusters generally want dated pictures of the break and an invoice broken out line by line. Anything damaged past the meter is a claim on your homeowner’s policy, because the utility won’t pay for your equipment. We photograph before the first tool comes out. Qualifying homeowners can also finance the work.',
+        a: 'Adjusters generally want dated pictures of the break and an invoice broken out line by line. Anything damaged past the meter is a claim on your homeowner’s policy, because the utility won’t pay for your equipment, so we photograph before the first tool comes out. Qualifying homeowners can also finance the work.',
       },
       {
         q: 'How soon after a storm can an electrician get to New Richmond?',

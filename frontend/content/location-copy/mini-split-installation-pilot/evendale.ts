@@ -31,16 +31,16 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Evendale',
-        body: 'In Evendale, picking a system starts with how many rooms need help. A lone sunroom or office takes single-zone, one wall head wired and piped to its own condenser. Basement plus addition calls for multi-zone, both heads feeding one condenser. Glass changes the math, since a sunroom picks up far more Cincinnati summer heat than a basement of the same size, and a head sized too big for either short-cycles and leaves the air humid. We hang heads high and clear of furniture, set the condenser on a level pad, run a dedicated circuit and file the mechanical permit with the village.',
+        body: 'In Evendale, picking a system starts with how many rooms need help. A lone sunroom or office takes single-zone, one wall head wired and piped to its own condenser, while a basement plus an addition calls for multi-zone, both heads feeding one condenser. Sizing each head comes next, and glass changes the math, since a sunroom picks up far more Cincinnati summer heat than a basement of the same size, and a head sized too big for either short-cycles and leaves the air humid. Once the sizes are set, we hang heads high and clear of furniture, set the condenser on a level pad, run a dedicated circuit and file the mechanical permit with the village.',
       },
       {
         title: 'Financing a Mini-Split in Evendale',
-        body: 'Paying for a mini-split over time is an option in Evendale. The credit decision is instant on approval, and an early payoff costs nothing. Since the flat price is signed before any drilling, the loan never grows past the quote. Some owners start with the sunroom and add a basement head a year or two later, and each stage can be quoted and financed separately.',
+        body: 'Paying for a mini-split over time is an option in Evendale, and the terms are simple: the credit decision is instant on approval, and an early payoff costs nothing. Since the flat price is signed before any drilling, the loan never grows past the quote. Financing also makes it easy to build the system in stages. Some owners start with the sunroom and add a basement head a year or two later, and each stage can be quoted and financed separately.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Our technicians, each licensed, insured, background-checked and drug-tested, spend most of their ductless time in Evendale on sunrooms, basements and additions. The business has stayed in one family since 1993, and if something isn’t right, you don’t pay.',
+      'Our technicians, each licensed, insured, background-checked and drug-tested, spend most of their ductless time in Evendale on sunrooms, basements and additions. The business has stayed in one family since 1993, and we back that work in plain terms: if something isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Evendale?',

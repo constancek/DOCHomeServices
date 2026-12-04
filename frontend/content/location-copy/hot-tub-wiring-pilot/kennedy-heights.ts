@@ -34,7 +34,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Kennedy Heights',
-        body: 'Kennedy Heights sits on high ground above the Little Miami valley, and many yards fall away behind the house, so a spa often lands on a deck or a patio cut into the slope. Conduit and fittings are weather-rated for rain and freeze-thaw, and runs across the grade get sleeved. The shutoff goes in view of the spa but out of reach, the metal around the shell is bonded, and an inspector checks the lot.',
+        body: 'Kennedy Heights sits on high ground above the Little Miami valley, and many yards fall away behind the house, so a spa often lands on a deck or a patio cut into the slope. Out on that exposed slope, conduit and fittings are weather-rated for rain and freeze-thaw, and runs across the grade get sleeved. The shutoff goes in view of the spa but out of reach, the metal around the shell is bonded, and an inspector checks the lot.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Hot Tub Wiring',
@@ -43,7 +43,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for hot tub wiring in Kennedy Heights?',
-        a: 'You won’t get a guess from us. Once the panel is open we give one figure, and work waits for your yes. Free slots and headroom, how far the tub sits from the panel and whether an older box must be replaced decide it. Financing exists for qualifying homeowners.',
+        a: 'You won’t get a guess from us, because the price depends on what the panel shows. Free slots and headroom, how far the tub sits from the panel and whether an older box must be replaced decide it. Once the panel is open we give one figure, and work waits for your yes. Financing exists for qualifying homeowners who would rather spread the cost.',
       },
       {
         q: 'How quickly can a hot tub be wired in Kennedy Heights?',

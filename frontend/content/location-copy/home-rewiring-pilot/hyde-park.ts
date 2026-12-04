@@ -27,20 +27,20 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Hyde Park',
-        body: 'A rewire pulls out the brittle insulation and loose connections that build heat behind the plaster of an older house in Hyde Park, and faulty wiring ranks among the leading causes of house fires. On a house built before 1940, new runs also bring a ground to each outlet, which knob-and-tube never had. You get circuits sized for central air, a heat pump or an induction range, and space on the panel for smart switches and new light fixtures without tripping breakers. The finished work meets today’s code, and that shows up at resale.',
+        body: 'A rewire pulls out the brittle insulation and loose connections that build heat behind the plaster of an older house in Hyde Park, which matters because faulty wiring ranks among the leading causes of house fires. On a house built before 1940, new runs also bring a ground to each outlet, which knob-and-tube never had. With the old wire gone, you get circuits sized for central air, a heat pump or an induction range, and space on the panel for smart switches and new light fixtures without tripping breakers. The finished work meets today’s code, and that shows up at resale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Hyde Park',
-        body: 'Testing settles this, not the age on the deed. Work stays partial when the trouble is a few runs, one room or a kitchen that wants separate circuits for its appliances. Original wire found from basement to attic gets a whole-home price set beside the partial one, and the choice is yours; that version includes new breakers, balanced circuits and a panel upgrade if the old panel can’t carry what’s added. Check one thing before calling us. A GFCI outlet that has tripped in a bath, kitchen, garage or outdoors can shut off outlets elsewhere, and one dead outlet on its own is usually a bad outlet.',
+        body: 'Testing settles this, not the age on the deed. When the trouble is a few runs, one room or a kitchen that wants separate circuits for its appliances, the work stays partial. When we find original wire from basement to attic, you get a whole-home price set beside the partial one, and the choice is yours; the whole-home version includes new breakers, balanced circuits and a panel upgrade if the old panel can’t carry what’s added. Before calling us, check one thing. A GFCI outlet that has tripped in a bath, kitchen, garage or outdoors can shut off outlets elsewhere, and one dead outlet on its own is usually a bad outlet rather than bad wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Hyde Park',
-        body: 'Nearly every family stays home while we rewire a house in Hyde Park. The house gets done in sections, and you hear from us before any part of it loses power. Our written scope marks every wall and ceiling we expect to open. For city addresses, electrical permits and inspections are handled by Inspection Bureau, Inc. (IBI), and getting that permit and passing the final are on us.',
+        body: 'Nearly every family stays home while we rewire a house in Hyde Park. The house gets done in sections, and you hear from us before any part of it loses power, so you can plan around each shutoff. Our written scope marks every wall and ceiling we expect to open, which keeps the disruption from coming as a surprise. For city addresses, electrical permits and inspections are handled by Inspection Bureau, Inc. (IBI), and getting that permit and passing the final are on us.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Hyde Park Choose Us for Home Rewiring',
     whyParagraph:
-      'Pre-war wiring calls for electricians who understand grounding and load balance, and ours are licensed. Each rewire is brought to current code, and the scope and a set price are yours to approve before we begin.',
+      'Pre-war wiring calls for electricians who understand grounding and load balance, and ours are licensed to do that work. Each rewire is brought to current code, and the scope and a set price are yours to approve before we begin.',
     sharedFaqs: [
       {
         q: 'How is the cost of a rewire worked out in Hyde Park?',

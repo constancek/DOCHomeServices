@@ -29,7 +29,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in West Price Hill',
-        body: 'Roots come first in West Price Hill, because pre-war clay has given them decades to find each bell, slip in and split the pipe. Cast iron from that era rusts inward until a crust narrows the bore and catches waste. Where the ground is steep, the hillside itself shifts, and a lateral that moves or settles splits at a joint or sags into a belly. Fat and wipes stack clogs on top, and any of these can end in collapse. Each gets fixed its own way, so the scope goes in before we recommend anything.',
+        body: 'Roots come first in West Price Hill, because pre-war clay has given them decades to find each bell, slip in and split the pipe. Cast iron from that era rusts inward until a crust narrows the bore and catches waste. Where the ground is steep, the hillside itself shifts, and a lateral that moves or settles splits at a joint or sags into a belly. Fat and wipes stack clogs on top of whichever of those the pipe already has, and any of these can end in collapse. Because each gets fixed its own way, the scope goes in before we recommend anything.',
       },
       {
         title: 'Sewer Line Repair or Replacement in West Price Hill',
@@ -37,7 +37,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in West Price Hill',
-        body: 'With most housing here older than 1970, a scope every couple of years is fair for an older home in West Price Hill, plus one before buying or after a returning backup. Clay often manages 50 to 60 years and cast iron 50 to 75 years, and PVC goes longer than either. Rodding and cleanouts flush fat, soap and grit and stretch the working life of an old lateral.',
+        body: 'With most housing here older than 1970, a scope every couple of years is fair for an older home in West Price Hill, plus one before buying or after a backup that keeps returning. Those older laterals are getting on in years: clay often manages 50 to 60 years and cast iron 50 to 75 years, while PVC goes longer than either. Between scopes, rodding and cleanouts flush out fat, soap and grit, which stretches the working life of an old lateral.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Sewer Repair',

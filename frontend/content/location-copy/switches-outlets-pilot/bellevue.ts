@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Census figures date close to two in three houses in Bellevue to before 1940, and nearly all the rest to before 1960. About seven in ten are owner-occupied. A parlor wired back then expected a lamp or two, so we find cords threaded under rugs, receptacles too slack to grip, and switches humming behind the plate, sometimes in boxes with no ground. Our electrician meters the outlet, its circuit and the panel, tells you straight when a reset was the answer, and names a price before work.',
+    'Census figures date close to two in three houses in Bellevue to before 1940, and nearly all the rest to before 1960. About seven in ten are owner-occupied, so most calls come from the people who live with that old wiring themselves. A parlor wired back then expected a lamp or two, so we find cords threaded under rugs, receptacles too slack to grip, and switches humming behind the plate, sometimes in boxes with no ground. Our electrician meters the outlet, its circuit and the panel, tells you straight when a reset was the answer, and names a price before work.',
   emergencyParagraph:
-    'Don’t wait in Bellevue if a faceplate is scorched or hot, a switch sparks, a plug has melted in, or someone got shocked. Kill that circuit only while standing on a dry floor. Any smoke means the household heads outside and someone rings 911. We reach most calls the same day, weekends included.',
+    'Don’t wait in Bellevue if a faceplate is scorched or hot, a switch sparks, a plug has melted in, or someone got shocked. You can kill that circuit, but only while standing on a dry floor, and any smoke means the household heads outside and someone rings 911. We reach most calls the same day, weekends included.',
   commonIntro:
     'Across the prewar streets that fill most of Bellevue, these four problems bring the most calls.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Bellevue',
-        body: 'Kitchens and baths in Bellevue were mostly built generations before anyone sold a GFCI, and remodels didn’t always catch up. Inside each one, a sensor weighs the current sent down the hot wire against what comes home on the neutral. Any difference has gone astray, possibly into a person’s hand, and the device snaps the power off. Dampness never registers on its own; it simply causes most of those leaks. Code names kitchens, bathrooms, basements, garages and exterior walls. Bedrooms and the spot beside the sofa are where a USB receptacle saves hunting for a charger.',
+        body: 'Kitchens and baths in Bellevue were mostly built generations before anyone sold a GFCI, and remodels didn’t always catch up. Inside each one, a sensor weighs the current sent down the hot wire against what comes home on the neutral. Any difference has gone astray, possibly into a person’s hand, and the device snaps the power off. Dampness never registers on its own; it simply causes most of those leaks. Code names kitchens, bathrooms, basements, garages and exterior walls for this protection. Outside those rooms a different upgrade pays off, and bedrooms and the spot beside the sofa are where a USB receptacle saves hunting for a charger.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Bellevue',
-        body: 'An outlet that went quiet in an older house in Bellevue may only be waiting on a GFCI somewhere else. Look in the bathroom, the basement, the garage or on the porch, and press any reset that popped. Then open the panel and hunt for a breaker standing apart from its neighbors. Flip the room’s wall switches as well, since one may feed that outlet. USB ports and smart switches make life easier without fixing anything. A faceplate that’s warm, buzzing or scorched, a sparking switch, or a breaker that won’t hold after a reset needs us.',
+        body: 'An outlet that went quiet in an older house in Bellevue may only be waiting on a GFCI somewhere else. Look in the bathroom, the basement, the garage or on the porch, and press any reset that popped. If that does nothing, open the panel and hunt for a breaker standing apart from its neighbors, and flip the room’s wall switches as well, since one may feed that outlet. Upgrades like USB ports and smart switches make life easier, but they won’t bring a dead outlet back. A faceplate that’s warm, buzzing or scorched, a sparking switch, or a breaker that won’t hold after a reset is beyond what a reset can cure, and that needs us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Bellevue',
-        body: 'Prewar wiring and panels in Bellevue get a load test before new receptacles hang on them. Where the panel has nothing left to give, Electrical Panel Replacement appears as its own line. Where the old runs fail, Home Rewiring does. Both sit beside the outlet quote, and the decision is yours. Every connection meets code, and Campbell County’s permit and inspection, where required, are handled by us.',
+        body: 'Prewar wiring and panels in Bellevue get a load test before new receptacles hang on them, because the test shows whether the old system can carry more. Where the panel has nothing left to give, Electrical Panel Replacement appears as its own line, and where the old runs fail, Home Rewiring does. Both sit beside the outlet quote, and the decision is yours. Every connection meets code, and we handle Campbell County’s permit and inspection where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Switches and Outlets',

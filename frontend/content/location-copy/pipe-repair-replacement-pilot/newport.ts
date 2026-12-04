@@ -29,7 +29,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Newport',
-        body: 'In Newport, most damage comes down to pipe that has outlived its era. Houses from before 1940 carry galvanized risers that crust up inside until the top floor loses pressure and the threads start weeping, plus cast-iron stacks that rot at the hubs. Converting a house into flats added kitchens and baths onto those same old lines, which loads them harder than they were ever meant to carry. Caustic openers poured into a slow sink speed up the rot. An uninsulated pipe in a back wall can freeze too. Different culprit, different fix, so we confirm before quoting.',
+        body: 'In Newport, most damage comes down to pipe that has outlived its era. Houses from before 1940 carry galvanized risers that crust up inside until the top floor loses pressure and the threads start weeping, along with cast-iron stacks that rot at the hubs. Converting a house into flats added kitchens and baths onto those same old lines, which loads them harder than they were ever meant to carry. Habits inside the house add to the wear: caustic openers poured into a slow sink speed up the rot, and an uninsulated pipe in a back wall can freeze. Each of those culprits calls for a different fix, so we confirm which one we’re dealing with before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Newport',

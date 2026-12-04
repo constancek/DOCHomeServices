@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'A basement nobody uses after dark is the LED project we hear about most in Kenwood. The middle Census year for homes is 1967, and close to half went up in the two decades after 1960, when a basement, garage or kitchen tended to get one ceiling light and a toggle. Rotary dimmers from those years still hang on many walls. Roughly one home in five is a condo or apartment, where association rules can apply. We look over the fixtures, controls and wiring and quote before work starts.',
+    'A basement nobody uses after dark is the LED project we hear about most in Kenwood. The middle Census year for homes is 1967, and close to half went up in the two decades after 1960, when a basement, garage or kitchen tended to get one ceiling light and a toggle. Rotary dimmers from those years still hang on many walls. Roughly one home in five is a condo or apartment, where association rules can apply. Whatever the home, we look over the fixtures, those controls and the wiring and quote before work starts.',
   commonIntro:
     'Most of the houses in Kenwood are from the decades after the war, and their lighting plans show their age.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Kenwood',
-        body: 'In Kenwood, going LED mostly means rescuing rooms that were never lit well in the first place. A mid-century kitchen with a single fixture, a basement you avoid at night and a garage you can barely see across are the usual projects. LEDs suit them because a semiconductor gives off the light itself, with no filament heated to glowing, so they draw less electricity, stay cooler and need replacing far less often. We go through the layout, suggest fixtures and positions, plan the hookups, install, check brightness and confirm code compliance. If a light stops, a different bulb and a look at the breaker are the first things to try.',
+        body: 'In Kenwood, going LED mostly means rescuing rooms that were never lit well in the first place, such as a mid-century kitchen with a single fixture, a basement you avoid at night or a garage you can barely see across. LEDs suit those rooms because a semiconductor gives off the light itself, with no filament heated to glowing, so they draw less electricity, stay cooler and need replacing far less often. On a visit we go through the layout, suggest fixtures and positions, plan the hookups, install, check brightness and confirm code compliance. If a light simply stops, a different bulb and a look at the breaker are the first things to try.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Kenwood',
@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Kenwood',
-        body: 'For kitchens and bathrooms in Kenwood, 3000K gives clean, bright light, and a high-CRI lamp keeps a fruit bowl from looking dull. Family rooms and bedrooms want warmer light. A basement workshop or garage can go to 4000K and above, which reads cool and fits there far better than in a living room. LED-rated dimmers help rooms that do more than one job.',
+        body: 'For kitchens and bathrooms in Kenwood, 3000K gives clean, bright light, and a high-CRI lamp keeps a fruit bowl from looking dull. Family rooms and bedrooms, where people wind down, want warmer light than that. At the other end, a basement workshop or garage can go to 4000K and above, which reads cool and fits there far better than in a living room. For rooms that do more than one job, LED-rated dimmers let the same fixtures shift between task light and evening light.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Kenwood Choose Us for LED Lighting',

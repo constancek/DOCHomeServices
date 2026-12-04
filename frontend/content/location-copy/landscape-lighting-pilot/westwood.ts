@@ -27,7 +27,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Westwood',
-        body: 'Postwar lots in Westwood usually want an uplight or two below the big street tree, short path heads beside the front walk and side drive, and one step light where the back stoop drops to the grass. Every head we hang is LED. It sips current, so a run out to the garage at the back of a deep lot stays as bright at its end as at its start. A dusk sensor and clock run the schedule, separate circuits let walks outlast the tree lights, and a motion sensor can lift the entry brighter when someone pulls in.',
+        body: 'Postwar lots in Westwood usually want an uplight or two below the big street tree, short path heads beside the front walk and side drive, and one step light where the back stoop drops to the grass. Every head we hang is LED, and because LEDs sip current, a run out to the garage at the back of a deep lot stays as bright at its end as at its start. For control, a dusk sensor and clock run the schedule, separate circuits let walks outlast the tree lights, and a motion sensor can lift the entry brighter when someone pulls in.',
       },
       {
         title: 'Landscape Lighting Design in Westwood',
@@ -35,7 +35,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Westwood',
-        body: 'Your quote follows two counts, heads and cable footage, so it is set after the walk. In Westwood, most systems step down to 12 volts at the transformer. We bury cable rated to go straight in the soil and close every joint with a gel-filled connector, because bare twist-ons rot in damp ground. The transformer gets headroom for more lights, a GFCI receptacle and a mount up high, well above the plow line. A line-voltage circuit goes through IBI.',
+        body: 'Your quote follows two counts, heads and cable footage, so it is set after the walk. In Westwood, most systems step down to 12 volts at the transformer, and the cable we bury is rated to go straight in the soil, with every joint closed in a gel-filled connector, because bare twist-ons rot in damp ground. The transformer itself gets headroom for more lights, a GFCI receptacle and a mount up high, well above the plow line. A line-voltage circuit is different work, and it goes through IBI.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Landscape Lighting',

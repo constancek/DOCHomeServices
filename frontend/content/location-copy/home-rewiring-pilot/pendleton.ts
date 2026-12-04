@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Census figures count four of every five homes in Pendleton as pre-1940, and almost nothing was added from 1940 until 2010. The rowhouses and tenements may still have knob-and-tube or cloth-jacketed conductors without a ground, patched by a string of owners. Buildings from 2010 on rarely need more than one added circuit or a fix to a circuit that keeps failing. Each job opens with a test, healthy wiring gets a clean report, and scope and flat price are signed before any wall is cut.',
+    'Census figures count four of every five homes in Pendleton as pre-1940, and almost nothing was added from 1940 until 2010, so the housing is either very old or very new. The rowhouses and tenements may still have knob-and-tube or cloth-jacketed conductors without a ground, patched by a string of owners. Buildings from 2010 on rarely need more than one added circuit or a fix to a circuit that keeps failing. Whichever kind you own, each job opens with a test, healthy wiring gets a clean report, and scope and flat price are signed before any wall is cut.',
   commonIntro:
     'In the rowhouses and older apartment buildings of Pendleton, these signs tend to bring us in.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Pendleton',
-        body: 'Whether a building gets partial or whole-home work comes down to the test results. Failing runs in one unit, a single room, a kitchen that lacks dedicated circuits, or two-slot receptacles changed to grounded ones are partial jobs. Where knob-and-tube or first-generation wire runs building-wide, the whole-home price goes next to the partial, including new breakers, rebalanced circuits and a panel upgrade where the old panel has no room. The choice is the owner’s. Before calling, check for a popped GFCI and try the breaker once. An outlet that has died on its own is most often a worn device.',
+        body: 'Whether a building gets partial or whole-home work comes down to the test results. Failing runs in one unit, a single room, a kitchen that lacks dedicated circuits, or two-slot receptacles changed to grounded ones are partial jobs. Where knob-and-tube or first-generation wire runs building-wide, the whole-home price goes next to the partial, including new breakers, rebalanced circuits and a panel upgrade where the old panel has no room, and the choice between them is the owner’s. Before calling, check for a popped GFCI and try the breaker once, since an outlet that has died on its own is most often a worn device.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Pendleton',
-        body: 'Owners and tenants nearly always stay while the building is done unit after unit. Notice of each outage goes out ahead, through the owner when tenants are involved, and the signed scope lists every wall and ceiling to be opened. Pendleton is inside the City of Cincinnati, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. We pull it and meet the inspector on site.',
+        body: 'Owners and tenants nearly always stay while the building is done unit after unit. Notice of each outage goes out ahead, through the owner when tenants are involved, and the signed scope lists every wall and ceiling to be opened. The permit is handled just as openly: Pendleton is inside the City of Cincinnati, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we pull it and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Pendleton Choose Us for Home Rewiring',

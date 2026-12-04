@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, most of our basement work turns a lower level with a row of ceiling boxes down the middle into one lit on purpose. Census figures put the median home at 1972, so the typical split-level or ranch here sits on poured or block walls, was finished somewhere along the way with a handful of fixtures, and still runs them off its first circuit. Close to half the city lives in apartments and condos; basements come with the houses and townhouses. We look overhead, test the circuit and quote.',
+    'In Florence, most of our basement work turns a lower level with a row of ceiling boxes down the middle into one lit on purpose. Census figures put the median home at 1972, so the typical split-level or ranch here sits on poured or block walls, was finished somewhere along the way with a handful of fixtures, and still runs them off its first circuit. Close to half the city lives in apartments and condos, so the basements we see come with the houses and townhouses. In each one, we look overhead, test the circuit and quote.',
   commonIntro:
     'Under the split-levels and ranches of Florence, the calls we take usually begin with one of these four.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Florence',
-        body: 'Downstairs in a ranch or split-level here, one side usually becomes the den and the other keeps the laundry, the water heater and the storage shelves. We light each side for its job. The den gets recessed cans for general light, an accent light framing the TV or a wet bar, and a task light over a desk or sewing table. The laundry side gets plain, strong cover, with LED strip along the shelving so the bins are readable. Bare joists wire up fast; a hung ceiling means fishing or small openings. Most installs are done within a day.',
+        body: 'Downstairs in a ranch or split-level here, one side usually becomes the den and the other keeps the laundry, the water heater and the storage shelves, so we light each side for its job. The den gets recessed cans for general light, an accent light framing the TV or a wet bar, and a task light over a desk or sewing table. The laundry side gets plain, strong cover, with LED strip along the shelving so the bins are readable. How long the wiring takes depends on the ceiling: bare joists wire up fast, while a hung ceiling means fishing wire or cutting small openings. Either way, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Florence',

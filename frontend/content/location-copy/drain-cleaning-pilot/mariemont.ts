@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, which broke ground in 1923 as a planned village for Mary Emery, a drain call usually lands in a house from its first few decades, with an iron stack, a basement floor drain and a lateral running under street trees as old as the plan. The median home dates from 1945, and well over a third predate 1940. Rowhouses and small apartment buildings off Wooster Pike share stacks, so one unit’s clog can show up next door. You okay a firm price before we start.',
+    'In Mariemont, which broke ground in 1923 as a planned village for Mary Emery, the median home dates from 1945, and well over a third predate 1940. A drain call here usually lands in a house from those first few decades, with an iron stack, a basement floor drain and a lateral running under street trees as old as the plan. Rowhouses and small apartment buildings off Wooster Pike share stacks, so one unit’s clog can show up next door before anyone knows where it started. Whichever house the trouble is in, you okay a firm price before we start.',
   emergencyParagraph:
-    'Sewage creeping out of a basement floor drain is dangerous for infants, small children and anyone whose immune system can’t fend off infection well. The longer it pools, the more plaster, drywall and floors take in. Don’t flush or start laundry until the pipe is open. In Mariemont, we clear most backups the same day, Saturdays and Sundays too.',
+    'Sewage creeping out of a basement floor drain is dangerous for infants, small children and anyone whose immune system can’t fend off infection well, and the longer it pools, the more plaster, drywall and floors take in. Hold off on flushing or starting laundry until the pipe is open, because that water has nowhere to go but back out the same drain. In Mariemont, we clear most backups the same day, Saturdays and Sundays too.',
   commonIntro:
     'Among the early houses, attached rows and small apartment buildings of Mariemont, a struggling drain usually reveals itself like this.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mariemont',
-        body: 'We work out the cause first, and on a house sewer or a clog that keeps returning, the camera goes in. A cable auger takes care of a plug at a single fixture, like one toilet or basin. The jetter fires pressurized water around the pipe, stripping grease, roots and crust from old walls, and it is what we use on sewers and stubborn repeats. If the camera spots a cracked or sunken run of an old lateral, that needs a repair, and we show you what it found. Then every fixture runs while we watch, and you keep a few tips and an optional annual cleaning.',
+        body: 'We work out the cause first, and on a house sewer or a clog that keeps returning, the camera goes in. A cable auger takes care of a plug at a single fixture, like one toilet or basin. The jetter fires pressurized water around the pipe, stripping grease, roots and crust from old walls, and it is what we use on sewers and stubborn repeats. If the camera spots a cracked or sunken run of an old lateral, that needs a repair rather than a cleaning, and we show you what it found. Before we leave, every fixture runs while we watch, and you keep a few tips for keeping the lines clear along with the option of an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mariemont',

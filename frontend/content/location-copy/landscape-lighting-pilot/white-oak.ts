@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, yard lighting usually means bringing a mid-century lot to life after dark. Census figures put the median house at 1968, and roughly seven in ten homes are single detached, so a typical job covers a front walk, foundation shrubs, a driveway and back-yard shade trees with decades of growth. Hardly any got more than a porch fixture. Complexes on the Colerain and Green Township sides light their grounds through owners and managers. We walk the lot, plot the fixtures and settle a fixed price before digging.',
+    'In White Oak, yard lighting usually means bringing a mid-century lot to life after dark. Census figures put the median house at 1968, and roughly seven in ten homes are single detached, so a typical job covers a front walk, foundation shrubs, a driveway and back-yard shade trees with decades of growth, on lots where hardly any house got more than a porch fixture. The complexes on the Colerain and Green Township sides are a different case, lighting their grounds through owners and managers. Either way, we walk the lot, plot the fixtures and settle a fixed price before digging.',
   commonIntro:
     'On both sides of the township line in White Oak, these are the four things that start the conversation.',
   localFaqs: [

@@ -33,11 +33,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Mount Washington',
-        body: 'The video shows how much lateral is worth keeping. Damage at one seam or one root-clotted length means we dig small and swap that piece. Offsets all the way down the slope, iron rusted thin in many places, or repeat collapses make a full new lateral the better buy, and you see both options. Wherever the old pipe can guide one, the new line goes in trenchless or the old one is relined, so the hillside yard stays mostly intact. A caved-in spot can still mean a pit. Your price comes in writing first, Buildings & Inspections issues the plumbing permit, and we rerun the camera afterward.',
+        body: 'The video shows how much lateral is worth keeping. Damage at one seam or one root-clotted length means we dig small and swap that piece. Offsets all the way down the slope, iron rusted thin in many places, or repeat collapses make a full new lateral the better buy, and you see both options. Wherever the old pipe can guide one, the new line goes in trenchless or the old one is relined, so the hillside yard stays mostly intact, although a caved-in spot can still mean digging a pit to reach it. Your price comes in writing first, Buildings & Inspections issues the plumbing permit, and we rerun the camera afterward to show you the finished line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Washington',
-        body: 'Since the 1939 water tower went up on Beechmont, most houses here have been built, and their laterals are aging together. Scope a postwar house every couple of years, before you buy one, and after any backup that repeats. Clay often serves 50 to 60 years and cast iron 50 to 75 years. A cleanout every so often clears fat, soap and grit from the bore.',
+        body: 'Most houses here have been built since the 1939 water tower went up on Beechmont, so their laterals are aging together. That makes a scope worth doing on a postwar house every couple of years, before you buy one, and after any backup that repeats. Clay often serves 50 to 60 years and cast iron 50 to 75 years, and a cleanout every so often helps either one along by clearing fat, soap and grit from the bore.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Sewer Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Fort Wright at 1974, with most of the rest built from 1960 through 1999. About two in three are detached houses, and close to three households in ten rent. A lot of these homes have since had a kitchen redone or a new furnace and air conditioner put in, which adds circuit boards. A 1970s breaker box may be full, so we look first. When a power strip would cover you, we say that, and the price is set first.',
+    'Census figures put the median house in Fort Wright at 1974, with most of the rest built from 1960 through 1999. About two in three are detached houses, and close to three households in ten rent. A lot of these homes have since had a kitchen redone or a new furnace and air conditioner put in, which adds circuit boards worth protecting, but the 1970s breaker box they feed from may be full, so we look first. When a power strip would cover you, we say that, and the price is set first.',
   commonIntro:
     'Updated houses from the 1960s through the 1990s in Fort Wright tend to signal surge trouble like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Fort Wright',
-        body: 'Tenants in Fort Wright, and owners whose prized electronics amount to one television and a home office, usually do fine with quality plug-in strips, and we will tell you that first. Where we do recommend the panel unit is the house that has picked up central air, a newer furnace, touch-panel kitchen appliances and a router feeding the Wi-Fi gadgets. Leave your strips plugged in there too. Blinking lights or a breaker that drops over and over can trace back to a loose connection or an aging box, not surges, and we sort that out first. Strips wear out silently after a heavy hit.',
+        body: 'Tenants in Fort Wright, and owners whose prized electronics amount to one television and a home office, usually do fine with quality plug-in strips, and we will tell you that first. Where we do recommend the panel unit is the house that has picked up central air, a newer furnace, touch-panel kitchen appliances and a router feeding the Wi-Fi gadgets, and even there your strips stay plugged in as a second layer. Keep an eye on their age, because strips wear out silently after a heavy hit. Before any of this, we rule out the other cause of trouble: blinking lights or a breaker that drops over and over can trace back to a loose connection or an aging box rather than surges, and we sort that out first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Fort Wright',
-        body: 'Before mounting anything, we confirm your box has a free slot and a sensible spot close to the incoming service. A panel that’s packed or failing may need Electrical Panel Replacement first, and only if you want it. The work meets code and follows the maker’s instructions. We take out whatever permit the job needs and book the inspection, so there’s nothing for you to chase.',
+        body: 'Before mounting anything, we confirm your box has a free slot and a sensible spot close to the incoming service. A panel that’s packed or failing may need Electrical Panel Replacement first, though only if you want it. Once there’s room, the work meets code and follows the maker’s instructions, and we take out whatever permit the job needs and book the inspection, so there’s nothing for you to chase.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Surge Protection',

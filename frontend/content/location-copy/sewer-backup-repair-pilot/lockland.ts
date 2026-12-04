@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'When sewage burps up through a basement floor drain in Lockland, the usual culprit is roots inside an aging clay or cast-iron lateral. Nearly half the village’s houses were standing by 1939, Census figures show, and that floor drain sits lowest in each one. Around four in ten households here rent, and some buildings put five or more units on one outlet pipe. Sometimes the camera traces the clog to the public sewer. Our plumber writes the price down, and nothing gets cut until you sign it.',
+    'When sewage burps up through a basement floor drain in Lockland, the usual culprit is roots inside an aging clay or cast-iron lateral. Nearly half the village’s houses were standing by 1939, Census figures show, and that floor drain sits lowest in each one. Around four in ten households here rent, and some buildings put five or more units on one outlet pipe. Before anyone digs, the camera shows where the blockage really sits, and sometimes it traces the clog past the house to the public sewer. Our plumber writes the price down, and nothing gets cut until you sign it.',
   emergencyParagraph:
     'Sewage across the basement floor counts as a biohazard, so youngsters and the dog belong upstairs. Hold every flush, bath and wash load, because all of it heads for the pipe that’s plugged. When it’s still inching higher and you can get at the water shutoff, turn it. A plumber usually reaches you in Lockland that day, weekends included.',
   commonIntro:

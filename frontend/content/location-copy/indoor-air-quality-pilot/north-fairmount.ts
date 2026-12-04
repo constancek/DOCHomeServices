@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'On the hillside above the Mill Creek, North Fairmount is a neighborhood of single houses, close to two-thirds of them prewar by Census figures, with a median year built of 1938. Air leaks in around old sash windows, basements cut into the slope stay damp, and ductwork squeezed in decades later carries that dust and dampness upstairs. Half the homes are rented, so tenants flag problems and owners choose equipment. Readings come before the quote, and if the fix turns out to be a filter, we tell you.',
+    'On the hillside above the Mill Creek, North Fairmount is a neighborhood of single houses, close to two-thirds of them prewar by Census figures, with a median year built of 1938. Air leaks in around old sash windows, basements cut into the slope stay damp, and ductwork squeezed in decades later carries that dust and dampness upstairs. Half the homes are rented, so tenants are usually the ones who flag problems while owners choose the equipment. Whoever calls, readings come before the quote, and if the fix turns out to be a filter, we tell you.',
   commonIntro:
     'Owners and renters on the hillside in North Fairmount tend to spot one of these first:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const northFairmount: LocationServiceCopy = {
     },
     {
       q: 'Does a hillside lot make a basement damper in North Fairmount?',
-      a: 'Sometimes, if rainwater heads downhill toward the foundation and soaks into the wall on the high side, though lots differ. Our humidity readings show how bad it is. A system dehumidifier deals with wet air. Water seeping through masonry is a gutter, grading or wall job before it’s ours.',
+      a: 'Sometimes, if rainwater heads downhill toward the foundation and soaks into the wall on the high side, though lots differ. Our humidity readings show how bad it is. What we can treat is the air, and a system dehumidifier deals with that. Water seeping through masonry is a gutter, grading or wall job before it’s ours.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend on equipment if somebody at home lives with allergies or asthma, if the basement never loses that musty smell, or if January air leaves your hands split and sore. Dogs, cats and dust that reappears overnight also justify it. Hold off if the filter is caked gray; swap it and give the house a week. A portable unit on a dresser can fix a single stuffy bedroom. Mold from a roof drip or a pipe means that leak is the first job. Run the bath fan through every shower, and keep sofas off the vents.',
+        body: 'Equipment is worth the spend if somebody at home lives with allergies or asthma, if the basement never loses that musty smell, or if January air leaves your hands split and sore. Dogs, cats and dust that reappears overnight make the case too. If the filter is caked gray, hold off: swap it and give the house a week, since that filter may be the whole problem. A single stuffy bedroom can often be fixed with a portable unit on a dresser, and mold from a roof drip or a pipe means the leak is the first job, because the mold keeps coming back until the water stops. Day to day, run the bath fan through every shower and keep sofas off the vents.',
       },
       {
         title: 'Humidity and Filtration for Homes in North Fairmount',
-        body: 'This part of the Ohio Valley swings from sticky summers to bone-dry heated winters, and an old house on a hill feels each swing. A dehumidifier wired into the HVAC system pulls water out of basement air in summer and helps stop mold and mildew. A humidifier reverses the job once the furnace is running. A whole-home purifier or media filter strips germs and stale odors out of every room on the ducts.',
+        body: 'This part of the Ohio Valley swings from sticky summers to bone-dry heated winters, and an old house on a hill feels each swing. Equipment on the HVAC system can answer both ends. A dehumidifier wired in pulls water out of basement air in summer and helps stop mold and mildew, and a humidifier reverses the job once the furnace is running. A whole-home purifier or media filter strips germs and stale odors out of every room on the ducts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Indoor Air Quality',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for air quality work in North Fairmount?',
-        a: 'A flat rate per fix, set once the readings are in. The piece of equipment and the furnace or air handler it hooks into drive the figure, and a cramped hillside basement can add install work. You okay the number before a single screw goes in, with no overtime on top.',
+        a: 'You pay a flat rate per fix, set once the readings are in. The piece of equipment and the furnace or air handler it hooks into drive the figure, and a cramped hillside basement can add install work. You okay the number before a single screw goes in, and nothing for overtime gets added on top.',
       },
       {
         q: 'Which symptoms suggest the air in a house is poor?',

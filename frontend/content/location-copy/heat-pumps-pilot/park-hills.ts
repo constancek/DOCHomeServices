@@ -4,7 +4,7 @@ export const parkHills: LocationServiceCopy = {
   localParagraph:
     'In Park Hills, most heat pumps work alongside a gas furnace, but a sizable share of homes run on electricity alone. Census figures show 69.2% of homes heat with gas and 30.8% with electricity, and about a third of the housing is in apartment and condo buildings. So one call is a dual fuel house from the 1920s through the 1950s, and the next is an all-electric condo built since 2000. We work out which system you have, find the fault and price it before starting.',
   emergencyParagraph:
-    'NOAA normals for CVG count roughly 100 nights each year when the thermometer reaches 32F or lower. In a Park Hills home with a dead heat pump, those nights put infants, elderly parents and sick family members in trouble. Our technicians fix the heat pump, its strip heat or its partner furnace, mostly the same day, weekends too.',
+    'NOAA normals for CVG count roughly 100 nights each year when the thermometer reaches 32F or lower. On those nights, a home in Park Hills with a dead heat pump puts infants, elderly parents and sick family members in trouble. Our technicians fix the heat pump, its strip heat or its partner furnace, mostly the same day, weekends too.',
   commonIntro:
     'Park Hills is mostly owner-occupied houses from the 1920s through the 1950s, plus a good number of condos and apartments. These four heat pump calls come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Check these first. Make sure the thermostat reads heat. Hold the filter up to a window; no light through it means it’s due. Your panel has a breaker for the outdoor unit and another for the indoor side, so flip back any that tripped. Streets near Devou Park drop a lot of leaves, and a buried outdoor coil can’t pull heat from the air, so clear it. A defrost cycle gives off steam, frosts lightly and idles the fan for a bit. Heat back on means you’re done. A coil that stays frozen, a backup light that never clears or a grinding noise is our cue.',
+        body: 'A few checks come first. Make sure the thermostat reads heat, then hold the filter up to a window, since no light through it means it’s due. Your panel has a breaker for the outdoor unit and another for the indoor side, so flip back any that tripped. Streets near Devou Park drop a lot of leaves, and a buried outdoor coil can’t pull heat from the air, so clear it. Don’t mistake a defrost cycle for a fault: it gives off steam, frosts lightly and idles the fan for a bit. If the heat comes back on, you’re done. A coil that stays frozen, a backup light that never clears or a grinding noise is our cue.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Park Hills?',
-        body: 'Decide on the heat pump, not the house. Park Hills houses from the 1930s often had a heat pump added much later, and newer condos have equipment that may still be young. A failed fan motor, contactor or defrost control is a repair. A dead compressor or a recurring refrigerant leak is where we put replacement and repair prices side by side. A struggling heat pump shows on the Duke Energy Kentucky bill when backup strips do the heating, or on the gas bill in a dual fuel house. On a replacement, we handle the permit.',
+        body: 'Decide on the heat pump, not the house. Houses in Park Hills from the 1930s often had a heat pump added much later, and newer condos have equipment that may still be young. A failed fan motor, contactor or defrost control is a repair, while a dead compressor or a recurring refrigerant leak is where we put replacement and repair prices side by side. Your bills can warn you first: a struggling heat pump shows on the Duke Energy Kentucky bill when backup strips do the heating, or on the gas bill in a dual fuel house. On a replacement, we handle the permit.',
       },
     ],
     whyTitle: 'Why Park Hills Homeowners Call Us',
     whyParagraph:
-      'We repair the dual fuel systems in Park Hills’ older houses and the all-electric heat pumps in its condos and apartments. Technicians are licensed, insured, background-checked and drug-tested. Financing is available.',
+      'We repair the dual fuel systems in Park Hills’ older houses and the all-electric heat pumps in its condos and apartments, and the technicians who come out to either one are licensed, insured, background-checked and drug-tested. Financing is available for the work.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Park Hills?',

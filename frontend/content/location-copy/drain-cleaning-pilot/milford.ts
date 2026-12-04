@@ -29,7 +29,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Milford',
-        body: 'In the older houses of Milford, clogs gather in the main line, where roots and decades of crust narrow the one pipe every fixture shares. A toilet, tub and floor drain all slowing at once points straight to it. Apartment kitchens choke on fat, scraps and disposal sludge, and in a large complex that grease piles up inside the common riser. Bathrooms anywhere fill with knotted hair and soap film. On a single slow shower, pop the strainer, pull the hair and work a plunger. Cleaning the whole pipe brings back full flow and carries off the debris that makes drains smell.',
+        body: 'In the older houses of Milford, clogs gather in the main line, where roots and decades of crust narrow the one pipe every fixture shares, so a toilet, tub and floor drain all slowing at once points straight to it. Apartment kitchens have a different problem: they choke on fat, scraps and disposal sludge, and in a large complex that grease piles up inside the common riser. Bathrooms anywhere fill with knotted hair and soap film. When only a single shower is slow, pop the strainer, pull the hair and work a plunger. For anything deeper, cleaning the whole pipe brings back full flow and carries off the debris that makes drains smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Milford',
@@ -37,12 +37,12 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Milford',
-        body: 'Drain chemicals sold in stores clear only a slim channel, and the clog soon closes around it. In the old cast-iron lines common near Main Street, that liquid rests on the pipe and wears it down. We take the buildup out instead, opening the line from wall to wall and leaving nothing harsh behind. A plunger is the better first move than a bottle.',
+        body: 'Drain chemicals sold in stores clear only a slim channel, and the clog soon closes around it. Worse, in the old cast-iron lines common near Main Street, that liquid rests on the pipe and wears it down. We take the buildup out instead, opening the line from wall to wall and leaving nothing harsh behind. Until we get there, a plunger is a better first move than a bottle.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Drain Cleaning',
     whyParagraph:
-      'Before choosing a method, our licensed plumbers look inside the line on camera, then take out the entire clog. Most calls around Milford are wrapped up the same day, and the flat rate is fixed before anyone starts.',
+      'Before choosing a method, our licensed plumbers look inside the line on camera, so they can take out the entire clog rather than just punch a hole through it. Most calls around Milford are wrapped up the same day, and the flat rate is fixed before anyone starts.',
     sharedFaqs: [
       {
         q: 'What does it cost to clean a drain in Milford?',
@@ -54,7 +54,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'What causes a drain in Milford to clog over and over?',
-        a: 'Mostly residue, meaning grease, hair, soap and food that coat the pipe and catch the next load. It may also be roots or a broken, sagging line, which turns up more often in the older houses near the river. Camera footage settles it.',
+        a: 'Mostly residue, meaning grease, hair, soap and food that coat the pipe and catch the next load, so the clog keeps rebuilding in the same spot. It may also be roots or a broken, sagging line, which turns up more often in the older houses near the river. Those causes call for different fixes, and camera footage settles which one you have.',
       },
     ],
   },

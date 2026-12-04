@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'In Lakeside Park, a small city of owner-occupied single houses, plumbing repair mostly means a fixture tired out by decades of daily use. Census counts put the median house at 1964, and about one in six dates to 1939 or earlier. So we meet chattering faucet cartridges in mid-century baths and a weak trickle at every tap in the oldest houses. We trace the failure, quote a firm price and wait for your yes.',
   emergencyParagraph:
-    'An overflowing toilet or a burst supply line upstairs can drive water through the ceiling below, and each hour piles on damage. Shut the main and guide older relatives around any wet floor. The National Weather Service dates the typical first freeze to about October 25, after which outside-wall piping is exposed. Most fixes are same-day, weekends included.',
+    'An overflowing toilet or a burst supply line upstairs can drive water through the ceiling below, and each hour piles on damage, so shut the main first and guide older relatives around any wet floor. Winter piping is the other worry, since the National Weather Service dates the typical first freeze to about October 25, and after that, piping on outside walls is exposed. Most fixes are same-day, weekends included.',
   commonIntro:
     'Across the mid-century houses of Lakeside Park, these warning signs come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Lakeside Park',
-        body: 'Toilets and faucets make up the bulk of our plumbing repair in Lakeside Park. Fifties and sixties houses frequently keep their original stop valves and faucet bodies, whose inner parts wear thin with age. The oldest houses add dated fixtures and sluggish drains to that list. Tub and shower valves that swing too hot or too cold show up regularly, as do fresh connections for dishwashers and washers. We stock the common parts, wrap up most repairs during one visit and explain what failed and how to stop it recurring.',
+        body: 'Toilets and faucets make up the bulk of our plumbing repair in Lakeside Park, largely because fifties and sixties houses frequently keep their original stop valves and faucet bodies, whose inner parts wear thin with age. The oldest houses add dated fixtures and sluggish drains to that list. Beyond those, tub and shower valves that swing too hot or too cold show up regularly, as do fresh connections for dishwashers and washers. We stock the common parts, so most repairs wrap up during one visit, and we explain what failed and how to stop it recurring.',
       },
       {
         title: 'Plumbing Leak Repair in Lakeside Park',
@@ -37,7 +37,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Lakeside Park',
-        body: 'A lone feeble faucet usually just needs its aerator cleaned. Poor flow everywhere implicates the supply line or a valve. A drain that stops up soon after clearing may have a trap issue or a blockage deeper in the line. We identify the real cause, balance pressure among fixtures and offer preventive visits, since repairs aimed at the root hold up.',
+        body: 'A lone feeble faucet usually just needs its aerator cleaned. When flow is poor everywhere, the trouble sits upstream in the supply line or a valve. A drain that stops up soon after clearing points somewhere else again, to a trap issue or a blockage deeper in the line. In each case we identify the real cause rather than the symptom, balance pressure among fixtures and offer preventive visits, since repairs aimed at the root hold up.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Plumbing Repair',

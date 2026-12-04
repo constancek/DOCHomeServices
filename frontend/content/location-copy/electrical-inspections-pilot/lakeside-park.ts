@@ -27,16 +27,16 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Lose power to a bathroom outlet? Press reset on the GFCIs around the house first, since one protected outlet can sit upstream of several. If a breaker drops once and holds when you flip it back, you overloaded it; no visit needed. Swap the bulb before suspecting the fixture. Book us for a house still on fuses, rooms full of two-prong outlets, flicker that shows up on more than one circuit, cords tacked along baseboards, or a Lakeside Park sale, purchase or EV charger on the calendar. We test the system and leave you a written report.',
+        body: 'If a bathroom outlet loses power, press reset on the GFCIs around the house first, since one protected outlet can sit upstream of several. If a breaker drops once and holds when you flip it back, you overloaded it; no visit needed. Likewise, swap the bulb before suspecting the fixture. The signs that do call for us are different: a house still on fuses, rooms full of two-prong outlets, flicker that shows up on more than one circuit, cords tacked along baseboards, or a Lakeside Park sale, purchase or EV charger on the calendar. In those cases, book us, and we test the system and leave you a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Lakeside Park?',
-        body: 'The test results settle it, not the build year. Tightening a loose terminal, swapping a breaker that has worn out, or adding GFCI protection counts as repair work, and most Lakeside Park houses need only a few items like that. A panel with no room left, or one showing heat damage, gets replaced. Rewiring only enters the conversation when cloth or knob-and-tube runs through most rooms, and even then you see that price next to the cost of fixing the worst runs. You keep the report and choose who does the work. When a permit applies, we pull the permit and arrange the inspection.',
+        body: 'The test results settle it, not the build year. Tightening a loose terminal, swapping a breaker that has worn out, or adding GFCI protection counts as repair work, and most houses in Lakeside Park need only a few items like that. A panel with no room left, or one showing heat damage, gets replaced. Rewiring only enters the conversation when cloth or knob-and-tube runs through most rooms, and even then you see that price next to the cost of fixing the worst runs. You keep the report and choose who does the work, and when a permit applies, we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Lakeside Park Homeowners Call Us',
     whyParagraph:
-      'More than four in five Lakeside Park homes are lived in by the people who own them. We send licensed, insured electricians who passed a background check and drug test, from a family firm running since 1993.',
+      'More than four in five Lakeside Park homes are lived in by the people who own them, and the electricians we send to those owners are licensed, insured and have passed a background check and drug test. We’re a family firm, running since 1993.',
     sharedFaqs: [
       {
         q: 'What do you charge for a Lakeside Park electrical inspection?',
@@ -44,11 +44,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'What does an inspection cover in a Lakeside Park house?',
-        a: 'Inside the panel, each breaker or fuse and the main. Then the ground and bond connections, receptacles with their GFCI or AFCI protection, exposed cable in the basement, attic and garage, and whether smoke alarms are on house power. All of it lands in your written report.',
+        a: 'It starts inside the panel, with each breaker or fuse and the main. From there we check the ground and bond connections, receptacles with their GFCI or AFCI protection, exposed cable in the basement, attic and garage, and whether smoke alarms are on house power. All of it lands in your written report.',
       },
       {
         q: 'If the report lists repairs, are you the only ones who can do them?',
-        a: 'No. You own the report, and any licensed electrician may quote from it. Should you pick us, every item carries a flat price agreed before the work, and nothing happens without your yes. Financing can cover a panel or other bigger jobs.',
+        a: 'No. You own the report, and any licensed electrician may quote from it. Should you pick us, every item carries a flat price agreed before the work, and nothing happens without your yes. If the list includes a panel or another bigger job, financing can spread that cost.',
       },
     ],
   },

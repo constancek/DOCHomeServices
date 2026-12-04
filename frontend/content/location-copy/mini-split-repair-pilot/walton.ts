@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton has two housing stocks, and a mini-split call looks different in each. One home in five predates 1960, mostly in the old town along Main Street, where a ductless head tends to cool an upstairs bedroom or a back room the furnace ducts barely touch. By Census count, 55.3% of homes are from 2000 or later, and there the head usually sits in a bonus room or a finished lower level. We find the failure first, quote a fixed figure, and touch nothing until you agree.',
   emergencyParagraph:
-    'On the 21 or so days a year the National Weather Service logs at 90F or more, old upstairs rooms near Main Street heat fast. If the head serving a baby, an aging parent or anyone ill quits, we’re there that day on most calls, weekends too. Shut it off if the head pours water or the breaker keeps tripping.',
+    'On the 21 or so days a year the National Weather Service logs at 90F or more, old upstairs rooms near Main Street heat fast. If the head serving a baby, an aging parent or anyone ill quits on one of those days, we’re there that day on most calls, weekends too. Until we arrive, shut it off if the head pours water or the breaker keeps tripping.',
   commonIntro:
     'Calls here split between old-town houses near Main Street and the newer subdivisions, and the faults overlap more than you’d think.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'What should I try when my mini-split stops after a power cut in Walton?',
-      a: 'Turn the system’s breaker off, give it a moment, and turn it back on, which clears a confused control board more often than not. Check the outdoor disconnect as well. Owen Electric or Duke Energy Kentucky handles the outage itself, depending on your street. A code that sticks around is ours.',
+      a: 'Turn the system’s breaker off, give it a moment, and turn it back on, which clears a confused control board more often than not. Check the outdoor disconnect as well, because the condenser has its own switch there. The outage itself belongs to Owen Electric or Duke Energy Kentucky, depending on your street, but if the power is back and a code sticks around after the reset, that one is ours.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Walton',
-        body: 'The system decides this, not the age of the house. A head on the wall of a 1940s house near Main Street may be newer than one in a 2005 subdivision. Seeping fittings at the head, a fan motor on its way out, a bad sensor, a stuck drain pump and a dirty coil are things we price and fix. A compressor that’s failed, a leak inside the coil, frequent repeat calls or a discontinued control board is when we quote a new system too, and Mini-Split Installation has the details. You compare both and choose.',
+        body: 'The system decides this, not the age of the house, since a head on the wall of a 1940s house near Main Street may be newer than one in a 2005 subdivision. Seeping fittings at the head, a fan motor on its way out, a bad sensor, a stuck drain pump and a dirty coil are things we price and fix. Bigger failures change the math, and a compressor that’s failed, a leak inside the coil, frequent repeat calls or a discontinued control board is when we quote a new system too, with the details on Mini-Split Installation. With both prices in hand, you compare and choose.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Mini-Split Repair',

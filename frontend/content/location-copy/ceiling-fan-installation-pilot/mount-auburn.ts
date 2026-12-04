@@ -12,7 +12,7 @@ export const mountAuburn: LocationServiceCopy = {
     },
     {
       q: 'I rent a flat in Mount Auburn and want a ceiling fan. What do I do?',
-      a: 'Ask the landlord in writing, because a fan is a change to their building and they or their manager book the job. Ohio’s ORC 5321.04 (A)(4) also makes a landlord keep a fan they installed safe and working. We handle fans, not leases. Meanwhile, you can still change the remote battery yourself.',
+      a: 'Ask the landlord in writing, because a fan is a change to their building and they or their manager book the job. Ohio’s ORC 5321.04 (A)(4) also makes a landlord keep a fan they installed safe and working, so once it is up, its upkeep falls to them as well. We handle fans, not leases, though changing the remote battery is still yours to do.',
     },
     {
       q: 'Can I add a porch fan to a house in Prospect Hill?',
@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mount Auburn',
-        body: 'Rooms in Mount Auburn run from tall Victorian parlors to compact new-build bedrooms, and the fan should suit whichever you have. A big parlor needs a wide blade sweep, and a high ceiling there often calls for a down rod so the air actually reaches you. A small modern bedroom with a standard ceiling does better with a compact flush-mount fan. Pick a model with a light kit where the old fixture was the room’s only light. On a front or back porch, buy weather-rated. Higher airflow ratings push more air at each setting.',
+        body: 'Rooms in Mount Auburn run from tall Victorian parlors to compact new-build bedrooms, and the fan should suit whichever you have. A big parlor needs a wide blade sweep, and a high ceiling there often calls for a down rod so the air actually reaches you, while a small modern bedroom with a standard ceiling does better with a compact flush-mount fan. Where the old fixture was the room’s only light, pick a model with a light kit so the swap doesn’t leave you in the dark. On a front or back porch, buy a weather-rated fan, since an indoor model isn’t built for damp air. Whatever the room, compare airflow ratings as well, because a higher rating pushes more air at each setting.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Auburn',
-        body: 'Several fixes are yours to try. Tighten each blade and the canopy bracket, balance the blades with the kit packed in the box, put new batteries in the remote, and check that the chain and wall switch are where they should be. Seasonal direction is a small slide switch you can change in a second. We should take over when the box isn’t fan-rated, when new wiring or a switch is involved, when the ceiling is high, or when the fan hums, runs hot or flickers the lights. Renters pass those to the landlord. Recessed lighting and lighting fixtures are part of our work too.',
+        body: 'Several fixes are yours to try. Tighten each blade and the canopy bracket, balance the blades with the kit packed in the box, put new batteries in the remote, and check that the chain and wall switch are where they should be. Seasonal direction is a small slide switch you can change in a second. We should take over when the box isn’t fan-rated, when new wiring or a switch is involved, when the ceiling is high, or when the fan hums, runs hot or flickers the lights, and renters pass those to the landlord. If the room needs more light than a fan kit gives, recessed lighting and lighting fixtures are part of our work too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Auburn',

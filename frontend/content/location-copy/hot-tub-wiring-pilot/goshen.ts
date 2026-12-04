@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Goshen',
-        body: 'Plenty of owners in Goshen can frame a deck or set a pad, and we still steer them away from wiring the tub. That job opens the panel, adds a GFCI-protected circuit feeding the spa and nothing else, hangs an outdoor shutoff, bonds and grounds the metal, and waits on an inspector. Water within arm’s reach of 240 volts is why the rules bite so hard. Get it wrong and a breaker won’t hold, a pump, heater or control board burns, or a bather is shocked. Licensed hands get the sizing, the load math, the GFCI and each ground right.',
+        body: 'Plenty of owners in Goshen can frame a deck or set a pad, and we still steer them away from wiring the tub. That job opens the panel, adds a GFCI-protected circuit feeding the spa and nothing else, hangs an outdoor shutoff, bonds and grounds the metal, and waits on an inspector. The rules bite that hard because water sits within arm’s reach of 240 volts, and getting it wrong means a breaker that won’t hold, a burned pump, heater or control board, or a bather who gets shocked. Licensed hands get the sizing, the load math, the GFCI and each ground right.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Goshen',
@@ -40,7 +40,7 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'From the Route 28 corridor to the far edges of the township, licensed electricians wire each spa as safety work. Your panel is read before any number is quoted, and the GFCI line, shutoff and bonding meet code.',
+      'From the Route 28 corridor to the far edges of the township, licensed electricians treat each spa they wire in Goshen as safety work. That starts with reading your panel before any number is quoted, and it ends with a GFCI line, shutoff and bonding that meet code.',
     sharedFaqs: [
       {
         q: 'How much does hot tub wiring run in Goshen?',

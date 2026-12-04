@@ -27,7 +27,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Sedamsville calls end without a visit. Kitchen, bath and porch receptacles often hang off one GFCI, and a single press of its reset button revives the lot. One breaker that pops during a heat wave and then holds after you flip it back is ordinary. Booking us makes sense when the house is still on fuses, the receptacles are mostly ungrounded, power strips and cords snake between rooms, or lights waver on several circuits at once. Around here that usually coincides with a cottage changing hands or getting rehabbed.',
+        body: 'Plenty of calls in Sedamsville end without a visit. Kitchen, bath and porch receptacles often hang off one GFCI, and a single press of its reset button revives the lot, while one breaker that pops during a heat wave and then holds after you flip it back is ordinary. Booking us makes sense when the house is still on fuses, the receptacles are mostly ungrounded, power strips and cords snake between rooms, or lights waver on several circuits at once. Around here that usually coincides with a cottage changing hands or getting rehabbed.',
       },
       {
         title: 'Inspection, Repair or Rewire in Sedamsville?',
@@ -36,7 +36,7 @@ export const sedamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Sedamsville Homeowners and Landlords Call Us',
     whyParagraph:
-      'We know the narrow cottages on River Road and the steep lanes climbing toward Price Hill. Every electrician we send holds a license, carries insurance and has passed a background check and drug test. Family owned since 1993.',
+      'We know the narrow cottages on River Road and the steep lanes climbing toward Price Hill. Every electrician we send there holds a license, carries insurance and has passed a background check and drug test, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Sedamsville?',

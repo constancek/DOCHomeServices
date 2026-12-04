@@ -31,11 +31,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Cleves',
-        body: 'Garages and workshops are where wiring comes into it. A single ceiling box can’t feed a whole row of fittings, and a garage already running a freezer and a table saw may need a lighting circuit of its own. Kitchens come next, with under-cabinet strips fed from nearby and a switch within easy reach. In older village houses, filament-era dimmers make LEDs buzz or flutter because they expect far heavier loads; an LED-rated dimmer cures that quickly. Permits get pulled wherever one applies, and you sign off on wiring costs beforehand.',
+        body: 'Garages and workshops are where wiring comes into it. A single ceiling box can’t feed a whole row of fittings, and a garage already running a freezer and a table saw may need a lighting circuit of its own. Kitchens come next, with under-cabinet strips fed from nearby and a switch within easy reach. Dimmers are the other common snag: in older village houses, filament-era dimmers make LEDs buzz or flutter because they expect far heavier loads, and an LED-rated dimmer cures that quickly. Permits get pulled wherever one applies, and you sign off on wiring costs beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in Cleves',
-        body: 'A garage or workshop in Cleves is the one room built for cool light, 4000K and above, so you can see a pencil line or an oil drip on concrete. Living rooms and bedrooms want something warmer. Kitchens sit at 3000K, and a high-CRI lamp there stops dinner from looking grey. Add a dimmer in any basement den used mainly after dark.',
+        body: 'A garage or workshop in Cleves is the one room built for cool light, 4000K and above, so you can see a pencil line or an oil drip on concrete. The rest of the house leans warmer: living rooms and bedrooms want something softer, and kitchens sit at 3000K, where a high-CRI lamp stops dinner from looking gray. In any basement den used mainly after dark, add a dimmer so the light can come down with the evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Cleves?',
-        a: 'LED fittings are cheap now. Most of what you pay covers labor and wiring, maybe a fresh garage circuit, recessed housings, under-cabinet strips or dimmers that must change. One flat quote comes first, driven by fixture count, how involved the job is and which lighting type you pick. Qualifying homeowners can finance it.',
+        a: 'Most of what you pay covers labor and wiring rather than the LED fittings, which are cheap now. That labor might include a fresh garage circuit, recessed housings, under-cabinet strips or dimmers that must change. One flat quote comes first, and it is driven by fixture count, how involved the job is and which lighting type you pick. Qualifying homeowners can finance the work.',
       },
       {
         q: 'Why do my LED bulbs flicker on an older dimmer in Cleves?',

@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'From the Ohio up toward Mount Nebo, the houses span a long history in North Bend. Census figures give 1991 as the median year built, count a big share of condos and townhouses, and still place more than a quarter of homes before 1940. Whatever the age, a utility cut lifts only after a licensed electrician mends the owner’s gear and, in most cases, an inspector initials it. Old houses bring original panels; newer ones mostly get cut over storm damage or flunked inspections. You see a written quote first.',
   emergencyParagraph:
-    'A severed service silences the furnace, the AC and the sump pump in one stroke. Where a meter box has peeled off the siding, stay well back. Wires down on a hillside street in North Bend mean 911 first and the utility second. An electrician is typically on the way that same day, weekends no exception.',
+    'A severed service silences the furnace, the AC and the sump pump in one stroke, and what’s left outside can be dangerous. Where a meter box has peeled off the siding, stay well back, and if wires are down on a hillside street in North Bend, call 911 first and the utility second. An electrician is typically on the way that same day, weekends no exception.',
   commonIntro:
     'In the older homes, newer houses and condo rows climbing from the river in North Bend, these causes come up most:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in North Bend',
-        body: 'A tag left by the utility in North Bend usually names a panel judged unsafe, a missing ground or live parts within reach, and it orders the service kept dead. Nobody hands those out casually, and tucking the hazard out of sight won’t cancel one. A licensed repair of the underlying cause, followed by an inspector’s approval, does. On a condo or townhouse the meter enclosure, riser, weatherhead and breakers belong to the owner or association; the utility simply disconnects and reconnects. Keep the paper they left, since it shortens our diagnosis. A locked meter stays locked until the utility opens it, because Ohio treats tampering as a crime.',
+        body: 'A tag left by the utility in North Bend usually names a panel judged unsafe, a missing ground or live parts within reach, and it orders the service kept dead. Nobody hands those out casually, and tucking the hazard out of sight won’t cancel one; only a licensed repair of the underlying cause, followed by an inspector’s approval, does. On a condo or townhouse the meter enclosure, riser, weatherhead and breakers belong to the owner or association, and the utility simply disconnects and reconnects. Keep the paper they left, since it shortens our diagnosis. A locked meter stays locked until the utility opens it, because Ohio treats tampering as a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in North Bend',
-        body: 'A pre-war house that sat empty after a sale, or a townhouse between owners, gets a slower inspection before current flows, because its panel or ground may trail code badly. A quick check clears some; others need a panel, and you hear which before anyone starts cutting. Since labour, permit and inspection barely move between restoring the old setup and installing a properly sized new one, you get both numbers.',
+        body: 'A pre-war house that sat empty after a sale, or a townhouse between owners, gets a slower inspection before current flows, because its panel or ground may trail code badly. A quick check clears some of these homes, while others need a panel, and you hear which before anyone starts cutting. Since labor, permit and inspection barely move between restoring the old setup and installing a properly sized new one, you get both numbers to compare.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Disconnection Repair',

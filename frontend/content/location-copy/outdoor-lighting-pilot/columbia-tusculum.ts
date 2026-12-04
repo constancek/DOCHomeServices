@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia was settled in 1788, a month ahead of Losantiville, and lighting jobs here still begin with that age. Census figures show close to half the houses predate 1940, mixed with newer ones climbing the Tusculum hills, and most are owner-occupied. That means deep old porches facing the street, stairs cut into steep lots and slim gaps between houses, frequently on aging circuits. Part of the area is a local historic district. We go over the lot with you, load-test the circuit and agree on cost before a single hole.',
+    'Columbia was settled in 1788, a month ahead of Losantiville, and lighting jobs here still begin with that age. Census figures show close to half the houses predate 1940, mixed with newer ones climbing the Tusculum hills, and most are owner-occupied. That means deep old porches facing the street, stairs cut into steep lots and slim gaps between houses, frequently on aging circuits. Part of the area is also a local historic district, which we keep in mind when choosing fixtures for the street side. We go over the lot with you, load-test the circuit and agree on cost before a single hole is drilled.',
   commonIntro:
     'Between the hillside streets and the flats by Delta Avenue, owners here describe a few recurring problems. These four lead the list.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Columbia-Tusculum',
-        body: 'Homes on these hills usually call for both. Wall lanterns at the porch, the front entry and the rear door run on line power and need a damp-and-wet rating, since an indoor fixture outdoors won’t last past a season or two. Down in the yard, step lights, path lights and tree uplights draw from a 12-volt transformer, a good match for a sloping lot. Under-rail and deck lights suit a patio facing the view. Every lamp we hang is LED, lighter on power and longer-lived. If one already installed goes out, swap the bulb, then try the switch, breaker and photocell.',
+        body: 'Homes on these hills usually call for both kinds of lighting. Wall lanterns at the porch, the front entry and the rear door run on line power and need a damp-and-wet rating, since an indoor fixture outdoors won’t last past a season or two. Down in the yard, step lights, path lights and tree uplights draw from a 12-volt transformer, a good match for a sloping lot where fixtures sit at many different levels. Under-rail and deck lights suit a patio facing the view, lighting its edges so the view itself stays the focus. Every lamp we hang is LED, lighter on power and longer-lived, so bulb changes come rarely. If one already installed goes out, swap the bulb first, then try the switch, breaker and photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Columbia-Tusculum',
@@ -35,12 +35,12 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Columbia-Tusculum',
-        body: 'Exterior cable here has to take rain, snow and January lows near 23°F, by NOAA’s normals. We install exterior-grade cable, gasketed splices and GFCI protection, with a dedicated circuit only when the load requires it. MSD has called the Delta Avenue area very low-lying, and it has flooded, so a fixture that was underwater needs an inspection before it is switched back on. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull one where it applies.',
+        body: 'Exterior cable here has to take rain, snow and January lows near 23°F, by NOAA’s normals, so we install exterior-grade cable, gasketed splices and GFCI protection, with a dedicated circuit only when the load requires it. Low ground brings a second concern, because MSD has called the Delta Avenue area very low-lying, and it has flooded, so a fixture that was underwater needs an inspection before it is switched back on. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull one where it applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Outdoor Lighting',
     whyParagraph:
-      'Steep stairs, old porches and historic facades are what we work on here. Our licensed electricians place each lamp with you, choose wet-rated hardware and exterior cable that rides out freeze-thaw, follow code and quote before starting.',
+      'Steep stairs, old porches and historic facades are what we work on here, so each lamp gets placed with you on site. Our licensed electricians choose wet-rated hardware and exterior cable that rides out freeze-thaw, follow code and quote before starting.',
     sharedFaqs: [
       {
         q: 'What decides the price of outdoor lighting in Columbia-Tusculum?',
@@ -48,7 +48,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'In Columbia-Tusculum, can outdoor lighting go in over a single day?',
-        a: 'Most projects are done within one day. Fresh porch and entry lanterns go up fast. A long staircase on a steep lot plus deck lighting eats more of the day, and a bigger layout across a sloped yard can stretch further, which we tell you along with the price.',
+        a: 'Most projects are done within one day, and fresh porch and entry lanterns go up fast. A long staircase on a steep lot plus deck lighting eats more of the day, and a bigger layout across a sloped yard can stretch further, which we tell you along with the price.',
       },
       {
         q: 'On a steep lot, are stair lights better on low voltage or line power?',

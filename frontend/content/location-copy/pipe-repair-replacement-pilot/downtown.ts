@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Downtown, between Central Parkway and the river, is mostly big residential buildings, and most pipe calls come from inside them. By Census count roughly seven homes in ten sit in buildings with fifty or more units, and close to nine households in ten rent. Pre-war buildings that may still carry cast-iron stacks and galvanized risers stand beside newer apartment buildings put up since 2010. Owners and building managers book us, tenants alert management, and nobody approves work before seeing the flat price and the failed pipe.',
+    'Downtown, between Central Parkway and the river, is mostly big residential buildings, and most pipe calls come from inside them. By Census count roughly seven homes in ten sit in buildings with fifty or more units, and close to nine households in ten rent. Pre-war buildings that may still carry cast-iron stacks and galvanized risers stand beside newer apartment buildings put up since 2010. With so many renters, owners and building managers are the ones who book us while tenants alert management, and nobody approves work before seeing the flat price and the failed pipe.',
   emergencyParagraph:
     'In a tall building, a burst supply pipe sends water down through several floors until the riser or main valve is closed. Mold follows in soaked walls, and residents with asthma feel it first. Pipes near exterior walls can freeze in a hard cold snap. Most burst pipes Downtown get a plumber the same day, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Downtown',
-        body: 'Leaks Downtown often show up a floor or two below where they start. We trace them with leak detection equipment, working from the stain toward a worn valve, a joint inside a wall or a corroded section of pipe. We open only the spot where the leak is, repair it and test it. That keeps the work to one unit instead of opening walls in several.',
+        body: 'Leaks Downtown often show up a floor or two below where they start, so we trace them with leak detection equipment, working from the stain toward a worn valve, a joint inside a wall or a corroded section of pipe. Once we find it, we open only the spot where the leak is, repair it and test it, which keeps the work to one unit instead of opening walls in several.',
       },
     ],
     whyTitle: 'Why Owners and Building Managers in Downtown Choose Us for Pipe Repair',

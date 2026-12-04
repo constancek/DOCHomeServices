@@ -4,13 +4,13 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'The small city of Mount Healthy, renamed after an 1850 cholera outbreak, now calls us mostly about basement plumbing, where a floor drain and an aging iron main carry the whole house out to the street. Census figures place the typical build year at 1956, close to three in ten homes predate 1940, and roughly half of households rent. Older runs here trap kitchen fat and hair, and yard trees find the laterals. Landlords and owners book, tenants alert their landlord, and you accept a flat price first.',
   emergencyParagraph:
-    'Sewage welling up from a basement floor drain or a tub in Mount Healthy is no wait-and-see problem. It sickens babies and anyone with a frail immune system fastest, and paneling and drywall keep drinking it while it pools. Leave the toilets and washing machine idle. We open most backed-up mains that same day, weekends included.',
+    'Sewage welling up from a basement floor drain or a tub in Mount Healthy is no wait-and-see problem. It sickens babies and anyone with a frail immune system fastest, and paneling and drywall keep drinking it for as long as it pools. Leave the toilets and washing machine idle, since every flush or rinse sends more water toward the same blockage. We open most backed-up mains that same day, weekends included.',
   commonIntro:
     'Under the pre-war bungalows, post-war houses and apartment blocks of Mount Healthy, these four symptoms send most people our way.',
   localFaqs: [
     {
       q: 'What does water rising from the basement floor drain mean in Mount Healthy?',
-      a: 'That floor drain is normally the lowest opening on the main, so a stoppage downstream pushes washer, tub and toilet water out of it first. The drain itself is fine. The blockage sits further along, toward the street. Stop running water and we will clear the main and camera it.',
+      a: 'It means the main is blocked somewhere past that drain. The floor drain is normally the lowest opening on the main, so a stoppage downstream pushes washer, tub and toilet water out of it first, even though the drain itself is fine and the blockage sits further along, toward the street. Stop running water and we will clear the main and camera it.',
     },
     {
       q: 'Who books drain cleaning for a rented house in Mount Healthy?',
@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Healthy',
-        body: 'Fried-food grease, starchy pasta water and disposal pulp plug more kitchen sinks in Mount Healthy than anything else, hardening as they cool inside older pipe. Bathroom basins and tubs choke on hair wound up in soap residue. A toilet that overflows again and again usually points past itself, toward the main, the single pipe taking every fixture to the street. When several drains lag at once, or water shows at the basement floor drain, the stoppage is down there. Clearing hair from the shower strainer and using a plunger is fair first aid. A thorough cleaning restores full flow, scrapes the crust away and the stale smell leaves with it.',
+        body: 'Fried-food grease, starchy pasta water and disposal pulp plug more kitchen sinks in Mount Healthy than anything else, hardening as they cool inside older pipe, while bathroom basins and tubs choke on hair wound up in soap residue. A toilet that overflows again and again usually points past itself, toward the main, the single pipe taking every fixture to the street. When several drains lag at once, or water shows at the basement floor drain, the stoppage is down there. Clearing hair from the shower strainer and using a plunger is fair first aid, but a thorough cleaning is what restores full flow, scraping the crust away so the stale smell leaves with it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Healthy',
@@ -50,7 +50,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'How regularly should a house in Mount Healthy have its drains cleaned?',
-        a: 'About once a year keeps most lines flowing. Pre-war and post-war houses with original iron, crowded households, laterals near big trees and drains with a record of plugging deserve tighter spacing. Landlords often fit it in between tenants.',
+        a: 'About once a year keeps most lines flowing. Some houses clog sooner and deserve tighter spacing, though, including pre-war and post-war houses with original iron, crowded households, laterals near big trees and drains with a record of plugging. Landlords often fit the cleaning in between tenants, while the house is empty.',
       },
       {
         q: 'Why do the drains in my house in Mount Healthy keep stopping up?',

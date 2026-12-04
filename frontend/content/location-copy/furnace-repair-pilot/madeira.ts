@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'In Madeira, a broken furnace is nearly always a gas furnace. Census figures show 88.1% of homes heat with utility gas, and about half the houses were built before 1960, many of them in the 1950s. So the furnace in your basement is usually much younger than the flue pipe and ductwork it connects to, and we check those connections on every visit. Electric heat is rare here. We track down the fault, tell you what it is, and price it before we start.',
+    'In Madeira, a broken furnace is nearly always a gas furnace: Census figures show 88.1% of homes heat with utility gas, and electric heat is rare. About half the houses were built before 1960, many of them in the 1950s, so the furnace in your basement is usually much younger than the flue pipe and ductwork it connects to, and we check those connections on every visit. We track down the fault, tell you what it is, and price it before we start.',
   emergencyParagraph:
     'Losing heat is hardest on babies, older relatives and anyone recovering from an illness. NOAA counts about 100 nights a year at or below freezing at CVG, and an unheated house can freeze a pipe against an outside wall. We repair gas and electric furnaces in Madeira, same day on most calls, weekends included.',
   commonIntro:
@@ -10,11 +10,11 @@ export const madeira: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does Madeira require a permit to replace a furnace?',
-      a: 'Yes. The City of Madeira Building Department issues a combined building and zoning permit, and its form has a box for a furnace replacement. Madeira handles this itself, not through the county. A repair to the furnace you already have is a different job. We file the permit before a replacement goes in.',
+      a: 'Yes. The City of Madeira Building Department issues a combined building and zoning permit, and its form has a box for a furnace replacement. Madeira handles this itself, not through the county, so the paperwork goes to the city. A repair to the furnace you already have is a different job and needs no replacement form, but when a new furnace is going in, we file the permit before it does.',
     },
     {
       q: 'My Madeira furnace runs but the back bedrooms stay cold. Is it broken?',
-      a: 'Not always. Check that the supply registers in those rooms are open and nothing is sitting on them, and that the filter is clean. If the furnace itself is short-cycling or the blower is weak, that’s a repair. In older Madeira houses we also look for a duct that has come loose in the basement.',
+      a: 'Not always. First check that the supply registers in those rooms are open with nothing sitting on them, and that the filter is clean. If the furnace itself is short-cycling or the blower is weak, that’s a repair. In older houses in Madeira, we also look for a duct that has come loose in the basement, which would leave the far rooms short of air.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Madeira?',
-        body: 'The house’s age doesn’t decide this. A 1955 Madeira house may hold a furnace installed recently, and a worn inducer motor or a bad pressure switch on that one is a straightforward repair. A cracked heat exchanger changes everything, because it can put carbon monoxide into the rooms you live in. We shut the furnace off and explain your options before money comes up. A replacement goes on a City of Madeira permit, and we file it. Meanwhile, compare this winter’s gas use with last winter’s. A furnace burning more gas in similar weather is losing ground.',
+        body: 'The house’s age doesn’t decide this. A house in Madeira from 1955 may hold a furnace installed recently, and a worn inducer motor or a bad pressure switch on that one is a straightforward repair. A cracked heat exchanger changes everything, because it can put carbon monoxide into the rooms you live in, so we shut the furnace off and explain your options before money comes up. A replacement goes on a City of Madeira permit, and we file it. Well before any of that, compare this winter’s gas use with last winter’s, because a furnace burning more gas in similar weather is losing ground.',
       },
     ],
     whyTitle: 'Why Madeira Homeowners Call Us',
@@ -46,7 +46,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older furnace in Madeira?',
-        a: 'Often yes, if a single part has failed and the heat exchanger is sound. The furnace in a 1950s house is rarely the original, so look at its own label for the age. If a cracked heat exchanger turns up, we recommend replacement for safety and quote it next to the repair.',
+        a: 'Often yes, if a single part has failed and the heat exchanger is sound. Judge the age by the furnace rather than the house, because the furnace in a 1950s house is rarely the original, and its own label will tell you how old it is. If a cracked heat exchanger turns up, we recommend replacement for safety and quote it next to the repair so you can compare the two.',
       },
       {
         q: 'Why is my Madeira furnace blowing cold air?',

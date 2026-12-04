@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington homes mostly heat with gas, but electricity covers a large share, so we repair both all-electric heat pumps and heat pumps backed by a gas furnace. Census figures put electric heat at 37.7% of homes and gas at 59.3%. With 44% of the housing built before 1940, a heat pump here was almost always added later, and its refrigerant lines had to find a path through old walls and brick. We trace the fault and price it before any work.',
+    'Covington homes mostly heat with gas, but electricity covers a large share: Census figures put gas at 59.3% of homes and electric heat at 37.7%. So we repair both all-electric heat pumps and heat pumps backed by a gas furnace. With 44% of the housing built before 1940, a heat pump here was almost always added later, and its refrigerant lines had to find a path through old walls and brick. We trace the fault and price it before any work.',
   emergencyParagraph:
     'The CVG weather station in Boone County records about 100 nights a year at or below freezing, based on NOAA normals. Losing heat on one of those nights puts babies, aging parents and anyone ill at risk first. We repair heat pumps, air handlers and the controls that link them to a furnace, usually that same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A thermostat bumped to cool or off looks exactly like a broken heat pump, so look there first. Put in a new filter. Each heat pump has two breakers, so reset a tripped one once. Sweep drifted snow back from the outdoor unit. Defrost makes the unit hiss, steam and frost over lightly, and that is normal. If the heat is back, you don’t need us. Phone us when the coil stays frozen solid, the emergency heat lamp won’t go dark, the system is stuck on cooling, or the fan grinds. You get a diagnosis and a price before anything is fixed.',
+        body: 'A thermostat bumped to cool or off looks exactly like a broken heat pump, so look there first, then put in a new filter. Each heat pump has two breakers, so reset a tripped one once, and sweep drifted snow back from the outdoor unit. Defrost can look alarming, but the unit hissing, steaming and frosting over lightly is normal. If the heat is back, you don’t need us. Phone us when the coil stays frozen solid, the emergency heat lamp won’t go dark, the system is stuck on cooling, or the fan grinds. You get a diagnosis and a price before anything is fixed.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Covington?',
@@ -46,11 +46,11 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Covington heat pump?',
-        a: 'Repair a heat pump that’s sound apart from one failed part. A compressor failure or repeated refrigerant loss on an older unit is the point to compare replacement, and we put both prices in front of you. Financing is available, and in a dual fuel house we check the furnace too.',
+        a: 'Repair a heat pump that’s sound apart from one failed part. A compressor failure or repeated refrigerant loss on an older unit changes that, and it is the point to compare replacement, so we put both prices in front of you side by side. Financing is available whichever way you go, and in a dual fuel house we check the furnace too, since it shares the heating with the heat pump.',
       },
       {
         q: 'Why does my Covington heat pump blow cool air?',
-        a: 'Covington houses that ran on gas for decades set the bar for hot air at the vents, and a heat pump delivers a milder, steadier stream instead. That part is fine. A real fault looks different: cold air with the outdoor coil packed in ice or the outdoor fan standing still. If a dual fuel furnace never takes over, call.',
+        a: 'Usually because it is working as designed. Covington houses that ran on gas for decades set the bar for hot air at the vents, and a heat pump delivers a milder, steadier stream instead, which is fine. A real fault looks different: cold air with the outdoor coil packed in ice or the outdoor fan standing still. On a dual fuel system, a furnace that never takes over is another reason to call.',
       },
     ],
   },

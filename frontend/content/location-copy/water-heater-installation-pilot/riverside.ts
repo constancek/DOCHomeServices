@@ -4,7 +4,7 @@ export const riverside: LocationServiceCopy = {
   localParagraph:
     'In Riverside the job changes with the building. Census figures show 51.5% of homes went up between 1970 and 1999, and 36.2% are in buildings of ten units or more, so many replacements are electric tanks squeezed into apartment closets with a few inches to spare. Older houses along River Road keep theirs downstairs, with gas lines and vent pipe from an earlier era. When a fresh element or thermostat would bring your heater back, we point that out before discussing a new one.',
   emergencyParagraph:
-    'A leaking closet tank can drip into the unit downstairs fast. Close the cold inlet above it, then cut the gas or breaker. Smelling gas, step outdoors, touch no switch, light nothing, phone the gas company. A carbon monoxide alarm sends everyone out. Babies, elderly relatives and sick tenants need hot water soonest. Same-day replacement on most calls, weekends included.',
+    'A leaking closet tank can drip into the unit downstairs fast, so close the cold inlet above it, then cut the gas or breaker. If you smell gas, step outdoors, touch no switch, light nothing and phone the gas company, and if a carbon monoxide alarm sounds, everyone goes out. Babies, elderly relatives and sick tenants need hot water soonest, and most calls get same-day replacement, weekends included.',
   commonIntro:
     'Riverside mixes closet heaters in late-century apartment blocks with basement tanks in the older riverfront houses. Look for these:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Riverside',
-        body: 'Size from the household and bathroom count, not from whatever the previous owner picked. Keep the same fuel. Riverside has a real mix of gas and electric homes, and converting rarely earns its cost back. For electric tanks we test the circuit; for gas ones we look at the vent and supply line, all before quoting. Permits come through the City of Cincinnati Department of Buildings & Inspections, and our office files them. We remove the old tank. Tankless sometimes gets raised for small closets, and we’re straight about whether it suits yours.',
+        body: 'Size the new heater from the household and bathroom count, not from whatever the previous owner picked, and keep the same fuel. Riverside has a real mix of gas and electric homes, and converting from one to the other rarely earns its cost back. Before quoting, we test the circuit for an electric tank or look at the vent and supply line for a gas one. Permits come through the City of Cincinnati Department of Buildings & Inspections, our office files them, and we remove the old tank. Tankless sometimes gets raised for small closets, and we’re straight about whether it suits yours.',
       },
       {
         title: 'Financing a New Water Heater in Riverside',
-        body: 'Replacement heaters for houses and rental units can be financed. The credit answer is instant, and early payoff costs nothing extra. Since the flat-rate quote is agreed ahead of the work, a failed tank gets replaced right away instead of waiting on cash. Landlords swapping heaters in several apartments of one building can run the whole set through the same plan. Ask when we quote.',
+        body: 'Replacement heaters for houses and rental units can be financed, with an instant credit answer and nothing extra for paying early. Because the flat-rate quote is agreed ahead of the work, financing means a failed tank gets replaced right away instead of waiting on cash. Landlords swapping heaters in several apartments of one building can run the whole set through the same plan, so ask about it when we quote.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Riverside Choose Us for Water Heater Installation',
     whyParagraph:
-      'From cramped closets in apartment blocks to basements beside the rail line, we handle installs all through Riverside. Licensed and insured technicians, drug-tested and background-checked, plus a flat rate approved first and zero overtime charges.',
+      'From cramped closets in apartment blocks to basements beside the rail line, we handle installs all through Riverside. Our technicians are licensed, insured, drug-tested and background-checked, and you approve a flat rate first, with zero overtime charges.',
     sharedFaqs: [
       {
         q: 'How is a water heater replacement priced in Riverside?',
-        a: 'One flat number, given on site before work and approved by whoever pays. Tank type, fuel, venting and access drive it. An upper-floor closet behind a slim door takes more labor than an open basement, and the estimate spells out which situation you’re in.',
+        a: 'One flat number, given on site before work and approved by whoever pays. Tank type, fuel, venting and access drive it, and access alone can change the labor a good deal, since an upper-floor closet behind a slim door takes more work than an open basement. The estimate spells out which situation you’re in.',
       },
       {
         q: 'At what point is a new heater better than another repair?',

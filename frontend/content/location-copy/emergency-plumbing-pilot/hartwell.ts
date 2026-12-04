@@ -4,7 +4,7 @@ export const hartwell: LocationServiceCopy = {
   localParagraph:
     'Hartwell was laid out beside a railroad station, and many of its homes are old enough that a hard freeze or a tired drain line turns into an emergency. Census figures give a median build year of 1949, put a third of the housing before 1940 and show nearly two in three households renting. This page speaks to owners, landlords and managers, and to tenants, who should alert management and close the valve at the fixture. Water gets stopped first; then the owner signs off on one fixed price.',
   emergencyParagraph:
-    'A cast-iron drain backing sewage into a tub where a child bathes, or a supply line opening up above the downstairs flat, gets uglier with each hour. With about 100 freezing nights a year around Cincinnati, Hartwell’s oldest pipe along outside walls splits first. Our plumbers reach most of the neighborhood on the day you call, Sundays included.',
+    'A cast-iron drain backing sewage into a tub where a child bathes, or a supply line opening up above the downstairs flat, gets uglier with each hour. Winter adds to the list, because with about 100 freezing nights a year around Cincinnati, the oldest pipe in Hartwell along outside walls splits first. Our plumbers reach most of the neighborhood on the day you call, Sundays included.',
   commonIntro:
     'Two-family houses, prewar homes and a few big apartment complexes set the pattern in Hartwell. Expect one of these four:',
   localFaqs: [

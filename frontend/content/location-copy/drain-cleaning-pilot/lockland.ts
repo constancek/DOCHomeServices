@@ -10,7 +10,7 @@ export const lockland: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My cellar drain keeps overflowing in an old house in Lockland. What is going on?',
-      a: 'That opening is the lowest point on the house’s sewer connection, so anything choking the lateral, from grease to root hairs, shows up there before the sinks upstairs notice. Our camera tells us which it is. Then we open the run end to end and run water through it to prove it.',
+      a: 'That opening is the lowest point on the house’s sewer connection, so anything choking the lateral, from grease to root hairs, shows up there before the sinks upstairs notice. Our camera tells us which it is, and then we open the run end to end and send water through it to prove the line is clear.',
     },
     {
       q: 'Who arranges a drain visit when I rent a unit in Lockland?',
@@ -37,7 +37,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Lockland',
-        body: 'Nothing gets cleared until we know why it stopped, so repeat offenders and sewer runs get a look through our inspection scope first. A spinning cable auger punches through a single hair plug. Jetting sprays water at high pressure around the bore, peeling fat and crust off, and it is the right call for kitchen runs, the building sewer and clogs that keep reappearing. Should the scope show roots or a dip where an old lateral has settled, you are looking at a repair, and we play you the recording. Every faucet then runs as we watch, and you keep simple habits and an optional annual visit.',
+        body: 'Nothing gets cleared until we know why it stopped, so repeat offenders and sewer runs get a look through our inspection scope first. What the scope shows decides the tool. A spinning cable auger punches through a single hair plug, while jetting sprays water at high pressure around the bore, peeling fat and crust off, which makes it the right call for kitchen runs, the building sewer and clogs that keep reappearing. Should the scope show roots or a dip where an old lateral has settled, you are looking at a repair, and we play you the recording. Once the line is open, every faucet runs as we watch, and you keep a few simple habits plus the option of an annual visit.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Lockland',
@@ -50,7 +50,7 @@ export const lockland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of clearing a drain in Lockland?',
-        a: 'Three things move it. They are the fixture involved, the distance to the plug and whether the job takes an auger, a jetter or a scope. You see one fixed figure and say yes before anything starts. Homeowners who qualify can spread it out through financing.',
+        a: 'The fixture involved, the distance to the plug, and whether the job takes an auger, a jetter or a scope are the three things that move it. Once we know those, you see one fixed figure and say yes before anything starts, and homeowners who qualify can spread it out through financing.',
       },
       {
         q: 'How regularly should pipes in a century-old house be cleaned in Lockland?',

@@ -12,7 +12,7 @@ export const woodlawn: LocationServiceCopy = {
     },
     {
       q: 'Does a newer house in Woodlawn need a panel upgrade for a charger?',
-      a: 'Usually not, but we confirm it with a load calculation instead of guessing from the build date. Many electrically heated houses carry a heavy winter load. If capacity runs short, a device that throttles the charger whenever the heat or dryer is running often costs less than an upgrade.',
+      a: 'Usually not, but we confirm it with a load calculation instead of guessing from the build date, since many electrically heated houses carry a heavy winter load. If capacity runs short, a device that throttles the charger whenever the heat or dryer is running often costs less than an upgrade.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Woodlawn',
-        body: 'In Woodlawn, a charger at home means a full battery by morning and no more circling for a public station. Level 2 puts range back far sooner than a household outlet does, so a charge stretches further and the car sits tethered less. You also pick the hours, and many utilities discount overnight power, which your utility can explain. Home charging tends to undercut public stations on cost. Correct breaker sizing, wiring and grounding keep the circuit cool. Owners and landlords will find renters and buyers asking about chargers more and more.',
+        body: 'In Woodlawn, a charger at home means a full battery by morning and no more circling for a public station. Level 2 puts range back far sooner than a household outlet does, so a charge stretches further and the car sits tethered less. You also pick the hours, and many utilities discount overnight power, which your utility can explain, so home charging tends to undercut public stations on cost. Correct breaker sizing, wiring and grounding keep the new circuit cool under that nightly load. Owners and landlords get a longer payoff too, since renters and buyers ask about chargers more and more.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Woodlawn',
-        body: 'In Woodlawn, some drivers can skip us entirely. When trips are short and the car rests close to a working outlet, the trunk cord may keep up despite crawling along at 120 volts. It wins back only a little range each hour, so commuters and two-EV households normally want Level 2, wired on its own 240-volt circuit by a professional. Check that nothing else shares the cord’s outlet. Never use an extension cord, and avoid any outlet that’s loose, old or warm. With only on-street parking, home charging seldom works.',
+        body: 'In Woodlawn, some drivers can skip us entirely. When trips are short and the car rests close to a working outlet, the trunk cord may keep up despite crawling along at 120 volts. It wins back only a little range each hour, though, so commuters and two-EV households normally want Level 2, wired on its own 240-volt circuit by a professional. If you do rely on the cord, check that nothing else shares its outlet, never use an extension cord, and avoid any outlet that’s loose, old or warm. With only on-street parking, home charging seldom works.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Woodlawn',
-        body: 'In Woodlawn, a 1987 build date can’t settle the question of room, and the load calculation can. Capacity to spare puts the charger on a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit. A shortfall gets two prices, a controller that throttles charging while the heat or dryer runs and a bigger panel or service, and you pick. We pull the permit and book the final inspection.',
+        body: 'In Woodlawn, a 1987 build date can’t settle the question of room, but the load calculation can. If it shows capacity to spare, the charger goes on a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit. If it shows a shortfall, you get two prices, one for a controller that throttles charging while the heat or dryer runs and one for a bigger panel or service, and you pick. Whichever way it goes, we pull the permit and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for EV Charger Installation',

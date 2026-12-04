@@ -4,7 +4,7 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'Swapping a dead tank in Wyoming tends to mean a basement under a postwar house. Half the homes here date from 1954 or before by Census figures, with the 1950s alone accounting for 30.1%, so we plan for a narrow stair, a flue connector that may have rusted thin and a shutoff too stiff to trust. Sometimes the real fix is one part, a thermocouple say, and we’ll tell you. The flat price is on paper before a wrench comes out.',
   emergencyParagraph:
-    'Tank dripping: turn the cold supply valve above it, then cut its gas or power. Gas odor means everybody out, switches and pilot untouched, the gas company rung from the porch. A carbon monoxide alarm empties the house before anything else. Babies, older relatives and anyone ill come first; most swaps are same day, weekends included.',
+    'If the tank is dripping, turn the cold supply valve above it, then cut its gas or power. If you smell gas, get everybody out without touching switches or the pilot, and ring the gas company from the porch. A carbon monoxide alarm means emptying the house before anything else. We put babies, older relatives and anyone ill first, and most swaps are same day, weekends included.',
   commonIntro:
     'Out of postwar basements and the older Village houses, these are the replacement calls Wyoming sends us:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Water Heater Installation',
     whyParagraph:
-      'Narrow basement stairs in Wyoming don’t slow us down; we plan the carry before the quote. Licensed, insured technicians who pass background checks, a fixed price you see first, and a family business since 1993.',
+      'Narrow basement stairs in Wyoming don’t slow us down, because we plan the carry before the quote. Our licensed, insured technicians pass background checks, you see a fixed price first, and we have been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What decides the price of a new water heater in Wyoming?',

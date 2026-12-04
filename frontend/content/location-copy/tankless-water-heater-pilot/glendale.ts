@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'More than half the houses in Glendale, 53.4% by Census figures, were standing before 1940, so a tankless install here is mostly an old-house job. The stone or brick basement gives a solid wall to mount on, but the gas pipe was laid for a tank and often needs a bigger run, and the unit can’t vent into the chimney the furnace uses. That means a new exterior vent, which matters inside the historic district. You get the full price before work starts.',
   emergencyParagraph:
-    'For drips on the basement floor beneath the heater, close its cold valve, then gas or breaker. Any whiff of gas: climb the stairs, outdoors, switches untouched, gas company dialed from the sidewalk. CO alarm: evacuate before anything. Grandparents, newborns and the sick suffer most without hot water. Same day on most calls, weekends included.',
+    'If water drips onto the basement floor beneath the heater, close its cold valve, then shut the gas or the breaker. At any whiff of gas, climb the stairs and go outdoors without touching a switch, then dial the gas company from the sidewalk, and if a CO alarm sounds, evacuate before doing anything else. Grandparents, newborns and the sick suffer most without hot water, so we reach most calls the same day, weekends included.',
   commonIntro:
     'In Glendale’s older houses and the newer streets around them, tankless calls usually come down to one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Glendale',
-        body: 'Tankless heaters warm water only while it moves, so there’s no stored supply to exhaust, and the unit mounts flat against a wall. In a pre-war house in Glendale the deciding points are the size of the gas pipe back to the meter, a new vent route through masonry, and how many fixtures run together on a busy morning. An electric model depends on panel capacity, which older houses often lack. We pull the permit where one is needed. Financing is offered: instant credit decision on approval, no prepayment penalties. If the gas run would be long and the gain small, a new tank is the honest answer.',
+        body: 'Tankless heaters warm water only while it moves, so there’s no stored supply to exhaust, and the unit mounts flat against a wall. In a pre-war house in Glendale the deciding points are the size of the gas pipe back to the meter, a new vent route through masonry, and how many fixtures run together on a busy morning. An electric model depends on panel capacity instead, which older houses often lack. If the gas run would be long and the gain small, a new tank is the honest answer. Where tankless does fit, we pull the permit where one is needed, and financing is offered with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Glendale, and When You Don’t Need It',
-        body: 'A cold tap isn’t always a repair. Look at the gas valve and the breaker first. Even a gas unit has a plug, so a tripped GFCI or a power cut leaves you without hot water. Rinse the inlet screen on the cold side if grit has collected. Run the tap harder: a thin stream won’t switch the burner on, and a moment of cool water between showers is normal. Persistent error codes, hot and cold swings, cutting out during a shower, ignition or flame sensor trouble, scale and water dripping at the valves need us. We judge the unit, not the house’s age, and price both options.',
+        body: 'A cold tap isn’t always a repair, so look at the gas valve and the breaker first. Even a gas unit has a plug, which means a tripped GFCI or a power cut leaves you without hot water. If grit has collected, rinse the inlet screen on the cold side. It also helps to run the tap harder, because a thin stream won’t switch the burner on, and a moment of cool water between showers is normal. Persistent error codes, hot and cold swings, cutting out during a shower, ignition or flame sensor trouble, scale and water dripping at the valves need us. We judge the unit, not the house’s age, and price both options.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Glendale',
@@ -42,7 +42,7 @@ export const glendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Stone foundations, brick flues and preservation paperwork come with tankless jobs in Glendale, and our crews know them. A family firm since 1993, licensed and insured, quoting flat before work, and you pay nothing if it’s not right.',
+      'Stone foundations, brick flues and preservation paperwork come with tankless jobs in Glendale, and our crews know them. We’ve been a family firm since 1993, we’re licensed and insured, and we quote a flat price before work, with nothing owed if it’s not right.',
     sharedFaqs: [
       {
         q: 'What will a tankless water heater cost in Glendale?',

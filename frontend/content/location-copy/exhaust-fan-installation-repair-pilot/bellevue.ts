@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Bellevue were built before 1940, according to Census figures, and very few bathrooms then had fans. Over the years, owners added fans during remodels, and many were ducted into the attic, a wall cavity or the space between floors. That moisture has nowhere to go but back into the house. Most homes here are owner-occupied, and plenty still have plaster ceilings and tight framing. We follow the duct to its real end and quote the repair or a new fan before cutting into plaster.',
+    'Most houses in Bellevue were built before 1940, according to Census figures, and very few bathrooms then had fans. Over the years, owners added fans during remodels, and many were ducted into the attic, a wall cavity or the space between floors, where that moisture has nowhere to go but back into the house. Most homes here are owner-occupied, and plenty still have plaster ceilings and tight framing, so we follow the duct to its real end and quote the repair or a new fan before cutting into plaster.',
   commonIntro:
     'In the prewar houses near Fairfield Avenue and across Bellevue, these signs come up most:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const bellevue: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician clocks the fan’s draw and chases the vent out to daylight before saying a word about fixes. Fans worth saving get saved. Replacements go in wired and vented to code, for a number you’ve okayed.',
+      'A licensed electrician clocks the fan’s draw and chases the vent out to daylight before saying a word about fixes, since a weak fan and a blocked vent feel the same from the bathroom. Fans worth saving get saved, and replacements go in wired and vented to code, for a number you’ve okayed.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan repair or installation cost in Bellevue?',
@@ -48,7 +48,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'How long does a new bathroom fan take in Bellevue?',
-        a: 'When a sound duct already meets the old opening, the new fan typically goes up in one short stop. Giving a never-vented bathroom its first fan, duct and outdoor cap takes more time under plaster ceilings. The time frame arrives with your quote.',
+        a: 'When a sound duct already meets the old opening, the new fan typically goes up in one short stop, since we swap the unit and reuse the path. Giving a never-vented bathroom its first fan, duct and outdoor cap takes more time, especially under plaster ceilings where the duct has to be routed with care. Your quote states the time frame so you can plan around it.',
       },
       {
         q: 'Why is my bathroom in Bellevue still foggy after running the fan?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'A Millville water heater in the basement had a hard year: in March 2026 Indian Creek flash flooding put water in almost every basement in the village, the mayor said. Census figures show 53.5% of homes were built before 1960, so those basements also hold old shutoff valves, drain lines and venting. Heat here is split between gas and electricity, and we repair both kinds of water heater. We check the tank, tell you what failed, and give you the price first.',
+    'A water heater sitting in a basement in Millville had a hard year: in March 2026 Indian Creek flash flooding put water in almost every basement in the village, the mayor said. Those basements are old as well, since Census figures show 53.5% of homes were built before 1960, so they also hold old shutoff valves, drain lines and venting. Heat here is split between gas and electricity, and we repair both kinds of water heater. We check the tank, tell you what failed, and give you the price first.',
   emergencyParagraph:
-    'Water coming from a Millville tank means shutting its cold inlet valve, turning the gas control off or flipping its breaker. Smelling gas, walk out, touch no switches, and phone the gas company from across the road. A carbon monoxide alarm means nobody stays inside. Babies, elderly relatives and anyone ill can’t wait; most calls get same-day help, weekends included.',
+    'If water is coming from a tank in Millville, shut its cold inlet valve, then turn the gas control off or flip its breaker. If you smell gas, walk out without touching any switches and phone the gas company from across the road, and if a carbon monoxide alarm sounds, nobody stays inside. Homes with babies, elderly relatives or anyone ill can’t wait long for hot water, and most calls get same-day help, weekends included.',
   commonIntro:
     'Millville is a small village of mostly 1950s and older houses, and its water heater calls tend to look like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Millville?',
-        body: 'Go by the plate on the water heater, not the house. A 1950s Millville home may hold a tank that went in recently. Elements, thermostats, thermocouples, gas controls, relief valves and anode rods are parts we swap. A tank leaking through its steel wall can’t be saved, so we quote a new one. You weigh both prices and decide. Old basement shutoff valves sometimes have to be replaced along with the tank, and we say so in the quote rather than after. We pull the permit where one is needed and arrange the inspection.',
+        body: 'Go by the plate on the water heater, not the house, since a 1950s home in Millville may hold a tank that went in recently. Elements, thermostats, thermocouples, gas controls, relief valves and anode rods are parts we swap. A tank leaking through its steel wall can’t be saved, so we quote a new one, and you weigh both prices and decide. Old basement shutoff valves sometimes have to be replaced along with the tank, and we say so in the quote rather than after. We pull the permit where one is needed and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Millville Homeowners Call Us',

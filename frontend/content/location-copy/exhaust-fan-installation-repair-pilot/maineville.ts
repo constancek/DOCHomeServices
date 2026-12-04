@@ -40,7 +40,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Exhaust Fans',
     whyParagraph:
-      'Every visit starts with our licensed electricians testing the airflow and checking the vent. Repairable fans get repaired. Otherwise a new fan is wired and vented to code once you’ve signed off on the price.',
+      'Every visit starts with our licensed electricians testing the airflow and checking the vent, so the fix matches the fault. Repairable fans get repaired, and otherwise a new fan is wired and vented to code once you’ve signed off on the price.',
     sharedFaqs: [
       {
         q: 'What will a bathroom fan repair or replacement run in Maineville?',
@@ -52,7 +52,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Why does the bathroom stay foggy with the fan running?',
-        a: 'In houses from the 2000s here, the usual reasons are a builder fan too small for the room, a duct that dumps into the attic, lint built up inside, or a motor wearing out. Testing at the grille and at the outside cap shows which one.',
+        a: 'In houses from the 2000s here, the usual reasons are a builder fan too small for the room, a duct that dumps into the attic, lint built up inside, or a motor wearing out. Each one looks the same from the shower, so we test at the grille and at the outside cap to see which one it is.',
       },
     ],
   },

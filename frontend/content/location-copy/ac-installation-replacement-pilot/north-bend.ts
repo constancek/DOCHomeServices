@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'For a village incorporated in 1845, North Bend has surprisingly recent housing. Census numbers give a median year built of 1991, with 32.6% from 2000 onward, so many swaps reuse a builder’s concrete pad, refrigerant lines and outdoor disconnect. Pre-war houses, 28.8% of the stock, took central air as an afterthought, ducts routed wherever framing allowed. Condos and townhouses bring shared walls and small patios to work around. Expect a written figure ahead of any work, plus a frank note when one inexpensive part would do.',
   emergencyParagraph:
-    'Roughly 21 days a year hit 90F or more locally, by National Weather Service counts, and that heat lands hardest on aging relatives, infants and anyone sick or breathless. When a breaker snaps straight back off, or wiring smells hot, leave the AC off. Stocked replacements normally happen that day, Saturdays and Sundays included, and otherwise we explain the wait.',
+    'Roughly 21 days a year hit 90F or more locally, by National Weather Service counts, and that heat lands hardest on aging relatives, infants and anyone sick or breathless. Even so, if a breaker snaps straight back off, or wiring smells hot, leave the AC off until we get there. Stocked replacements normally happen that day, Saturdays and Sundays included, and otherwise we explain the wait.',
   commonIntro:
     'Townhouse pads, 1990s houses and pre-war lots each have their own warning signs. These are the four we see most in North Bend:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in North Bend, and When a Repair Will Do',
-        body: 'Ignore the house’s age and weigh the machine. A bulging capacitor, a burned contactor, a stalling fan motor or one slow leak at a service valve is repair territory on a sound system, and our quote says so. Fresh equipment wins once the compressor dies, the indoor coil starts leaking, technicians keep coming back, or replacement parts have vanished from catalogs. Rooms that never cool, despite all that work, also count. Some households pick a calm April install over an emergency in August. Both prices come in writing, and the decision is yours.',
+        body: 'Ignore the house’s age and weigh the machine. A bulging capacitor, a burned contactor, a stalling fan motor or one slow leak at a service valve is repair territory on a sound system, and our quote says so. Fresh equipment wins once the compressor dies, the indoor coil starts leaking, technicians keep coming back, or replacement parts have vanished from catalogs, and rooms that never cool despite all that work count too. Timing can tip it as well, since some households would rather pick a calm April install than face an emergency in August. Both prices come in writing, and the decision is yours.',
       },
       {
         title: 'Choosing the Right New AC in North Bend',
-        body: 'Heat gain is calculated for your rooms, glass, insulation and the afternoon sun on a hillside lot, using Cincinnati summer conditions, while the previous unit’s label gets set aside. Oversizing makes short, noisy cycles and a clammy house. Ductwork is measured and leak-tested, and the condenser is paired with its coil and with the gas furnace, which heats most homes here. Townhouse patios turn clearance into the main puzzle. A heat pump can come up briefly. We pull the permit where one is needed, recover the refrigerant and cart the old equipment away.',
+        body: 'Heat gain is calculated for your rooms, glass, insulation and the afternoon sun on a hillside lot, using Cincinnati summer conditions, while the previous unit’s label gets set aside. Getting that number right matters, because oversizing makes short, noisy cycles and a clammy house. Ductwork is measured and leak-tested, and the condenser is paired with its coil and with the gas furnace, which heats most homes here, though a heat pump can come up briefly as an option. On townhouse patios, clearance around the condenser becomes the main puzzle. We pull the permit where one is needed, recover the refrigerant and cart the old equipment away.',
       },
       {
         title: 'Financing a New AC in North Bend',

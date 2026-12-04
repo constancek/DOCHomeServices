@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'In Goshen, garage lighting splits two ways. Near where State Route 28 meets Route 132, many houses predate 1940 and their garages often stand apart, running off one aging feed from the house. Out across Goshen Township, Census figures put the median house at 1983, with attached garages wired by the builder but given a fixture or two at most. Either way, more fixtures that start on frosty mornings fix it. We hear how you use the space, check the circuit and quote before any work.',
+    'In Goshen, garage lighting splits two ways. Near where State Route 28 meets Route 132, many houses predate 1940 and their garages often stand apart, running off one aging feed from the house. Out across Goshen Township, Census figures put the median house at 1983, with attached garages wired by the builder but given a fixture or two at most. Both kinds end up dim, and the fix is the same: more fixtures that start on frosty mornings. We hear how you use the space, check the circuit and quote before any work.',
   commonIntro: 'Homeowners around Goshen usually ring us over one of these four.',
   localFaqs: [
     {
@@ -30,11 +30,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Goshen',
-        body: 'One stronger lamp at center rarely helps, because you still stand between it and the work. Several fixtures spread over the bays light the bench, the shelves and both flanks of the truck at once. In a two-car garage out in the township, that often means a row above each bay plus a separate light over the workbench or hobby table. Cords and tools stop being trip hazards, and the step into the house shows up clearly. Expect a few hours for most of these jobs around Goshen.',
+        body: 'One stronger lamp at center rarely helps, because you still stand between it and the work. Several fixtures spread over the bays light the bench, the shelves and both flanks of the truck at once. In a two-car garage out in the township, that often means a row above each bay plus a separate light over the workbench or hobby table, and with light coming from several directions, cords and tools stop being trip hazards and the step into the house shows up clearly. Expect a few hours for most of these jobs around Goshen.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Goshen',
-        body: 'Outside, weather-rated lights flanking the overhead door and along the path make pulling in after dark easy, and a sensor fixture over the drive switches on as you arrive. When a garage shares one tired circuit with the house, or trips the moment a saw spins up, we run a new one and give you its cost first. Tool receptacles added during that visit avoid a second permit.',
+        body: 'Outside, weather-rated lights flanking the overhead door and along the path make pulling in after dark easy, and a sensor fixture over the drive switches on as you arrive. When a garage shares one tired circuit with the house, or trips the moment a saw spins up, we run a new one and give you its cost first, and adding tool receptacles during that same visit avoids a second permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Garage Lighting',

@@ -4,7 +4,7 @@ export const milford: LocationServiceCopy = {
   localParagraph:
     'In Milford, the utility usually leaves an explanation behind, a door hanger or tag saying why the meter came out, and the house stays dark until our electrician fixes that cause and the inspector accepts the work. Census figures date roughly one in five homes to before 1940, with a 1968 median and about half of households renting. Houses near Main Street bring worn panels and weak grounding; the apartment blocks bring shared services feeding several units. A diagnosis and a written figure come before any work.',
   emergencyParagraph:
-    'A house in Milford with no service has no furnace, no air conditioning and no sump pump, and on the low streets between Main and the river it matters. Steer clear of a meter box wrenched off the wall. A line on the ground means 911 first, the utility second. An electrician is usually there that day, weekends too.',
+    'A house in Milford with no service has no furnace, no air conditioning and no sump pump, and on the low streets between Main and the river, an idle sump pump matters. Until the electrician arrives, steer clear of a meter box wrenched off the wall, and if a line is on the ground, call 911 first and the utility second. An electrician is usually there that day, weekends too.',
   commonIntro:
     'Between the Little Miami and the hills above it, power in Milford usually gets cut for one of these reasons:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Milford',
-        body: 'Tags in Milford tend to follow a panel the crew wouldn’t trust or conductors left in the open, often where several units hang off one service. The tag orders the line kept dead. Cleaning up the visible damage doesn’t cancel it; the cause has to be fixed by a licensed electrician and the inspector has to sign. Put the tag or hanger somewhere safe, since its wording often names the fault outright. Nobody but the utility touches a locked meter. Ohio law treats interfering with it as a criminal offence, and on a faulted service it would drive current into gear already refused.',
+        body: 'Tags in Milford tend to follow a panel the crew wouldn’t trust or conductors left in the open, often where several units hang off one service. The tag orders the line kept dead. Cleaning up the visible damage doesn’t cancel it; the cause has to be fixed by a licensed electrician and the inspector has to sign. Put the tag or hanger somewhere safe, since its wording often names the fault outright. The locked meter itself stays off limits to everyone but the utility, because Ohio law treats interfering with it as a criminal offense, and on a faulted service it would drive current into gear already refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Milford',
-        body: 'Half the households in Milford rent, so a unit left empty between tenants turns up regularly. A service dead that long gets extra care before power returns, since an original panel may lag behind today’s rules. Some need just an inspection, others a new panel, and you hear which after we look. Labour, permit and inspection come to roughly the same money both ways, so a refit and a correctly sized new service sit side by side on the quote.',
+        body: 'Half the households in Milford rent, so a unit left empty between tenants turns up regularly, and a service dead that long gets extra care before power returns, since an original panel may lag behind today’s rules. Some need just an inspection, others a new panel, and you hear which after we look. Labor, permit and inspection come to roughly the same money both ways, so a refit and a correctly sized new service sit side by side on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'Can I reinstall the meter myself in Milford?',
-        a: 'No. The utility owns that meter and any lock on it, and Ohio law makes tampering with either one a crime. The fault behind the disconnection is still there too, so forcing power back would energise equipment already judged unsafe. Repair, inspection, then the reconnect.',
+        a: 'No. The utility owns that meter and any lock on it, and Ohio law makes tampering with either one a crime. The fault behind the disconnection is still there too, so forcing power back would energize equipment already judged unsafe. The order has to be repair first, then inspection, and only after that the reconnect.',
       },
     ],
   },

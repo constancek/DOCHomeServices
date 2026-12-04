@@ -37,7 +37,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mason',
-        body: 'Scope a lateral before you buy a resale in Mason, after any clog that comes back, and every second or third year once a house is a few decades old. Clay often gives 50 to 60 years of service and cast iron 50 to 75 years, with PVC expected to run longer still. Routine cleanouts rinse out the soap scum and grease that gather in a belly, and wipes belong in the trash.',
+        body: 'Scope a lateral before you buy a resale in Mason, after any clog that comes back, and every second or third year once a house is a few decades old. Age matters because each material has a working life: clay often gives 50 to 60 years of service and cast iron 50 to 75 years, with PVC expected to run longer still. Between scopes, routine cleanouts rinse out the soap scum and grease that gather in a belly, and wipes belong in the trash so they never snag there.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Sewer Repair',

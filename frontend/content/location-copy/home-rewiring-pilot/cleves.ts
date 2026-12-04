@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'In Cleves, the right wiring job depends on which decade your house belongs to. Census figures put the median build year at 1972, and roughly one home in four predates 1940. Those oldest ones may still hide ungrounded knob-and-tube. Ranches and split-levels from the late 1960s and 1970s sometimes got aluminum branch circuits, and anything newer mostly calls us about an addition. Our electrician tests first. Sound wiring gets left alone, and any work is written up with one flat number before a drywall saw comes out.',
+    'In Cleves, the right wiring job depends on which decade your house belongs to. Census figures put the median build year at 1972, and roughly one home in four predates 1940. Those oldest ones may still hide ungrounded knob-and-tube, ranches and split-levels from the late 1960s and 1970s sometimes got aluminum branch circuits, and anything newer mostly calls us about an addition. Whatever the decade, our electrician tests before recommending anything, sound wiring gets left alone, and any work is written up with one flat number before a drywall saw comes out.',
   commonIntro:
     'From the old houses near the river to the newer streets up the hill, these are the signs that get a wiring review started in Cleves:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Cleves',
-        body: 'A test reading decides this, and the build year doesn’t. One bad bedroom, a couple of tired runs, a kitchen that needs its own lines or a set of grounded outlets swapped in counts as small work. When the meter finds aluminum or knob-and-tube in most rooms, we quote the whole house next to the smaller fix and leave the pick to you. The bigger quote includes new breakers, an evened-out load and a new panel if the current one has no space. Check your garage and outdoor GFCI outlets first, because a single tripped one can darken several others.',
+        body: 'A test reading decides this, and the build year doesn’t. One bad bedroom, a couple of tired runs, a kitchen that needs its own lines or a set of grounded outlets swapped in counts as small work. When the meter finds aluminum or knob-and-tube in most rooms, the picture changes, and we quote the whole house next to the smaller fix and leave the pick to you. That bigger quote includes new breakers, an evened-out load and a new panel if the current one has no space. Before any of it, check your garage and outdoor GFCI outlets, because a single tripped one can darken several others.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Cleves',
@@ -44,7 +44,7 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of rewiring a house in Cleves?',
-        a: 'Four things, once testing is done. They are how big the house is, how many circuits it takes, whether we can reach the walls from an attic or crawl space, and whether the panel has to change. That gives one flat rate for you to approve, with financing if you want it.',
+        a: 'Four things, once testing is done: how big the house is, how many circuits it takes, whether we can reach the walls from an attic or crawl space, and whether the panel has to change. Together they give one flat rate for you to approve, with financing if you want it.',
       },
       {
         q: 'Can we keep living at home during a rewire in Cleves?',

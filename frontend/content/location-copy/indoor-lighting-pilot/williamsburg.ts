@@ -12,7 +12,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'I rent in Williamsburg. Who has to approve new lighting?',
-      a: 'That decision sits with the owner, so talk to your landlord, who would also make the booking. In Ohio, ORC 5321.04 (A)(4) leaves landlords responsible for the electrical fixtures they supply, which must be kept in good and safe working order. We’re electricians rather than lease referees, and we’ll quote the work for your landlord.',
+      a: 'That decision sits with the owner, so talk to your landlord, who would also make the booking. In Ohio, ORC 5321.04 (A)(4) leaves landlords responsible for the electrical fixtures they supply, which must be kept in good and safe working order, so changes to them are the owner’s call. We’re electricians rather than lease referees, and once your landlord asks, we’ll quote the work for them.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Williamsburg',
-        body: 'In Williamsburg, an old house is best lit with a plan for the whole place, not a fixture here and there. Kitchen counters get focused task light, so slicing bread never happens in shade. A front room with a mantel or built-in shelves suits two layers, a gentle overall light and an accent aimed at the woodwork. In the newer houses, recessed lights can open up a hall. Bedrooms and baths get fixtures with the right look for the house, and basements and garages get light spread wall to wall. If one fixture quits, try a known-good bulb and check the breaker.',
+        body: 'In Williamsburg, an old house is best lit with a plan for the whole place, not a fixture here and there. Kitchen counters get focused task light, so slicing bread never happens in shade. A front room with a mantel or built-in shelves suits two layers, a gentle overall light and an accent aimed at the woodwork. In the newer houses, recessed lights can open up a hall. Bedrooms and baths get fixtures with the right look for the house, and basements and garages get light spread wall to wall. Later on, if one fixture quits, try a known-good bulb and check the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Williamsburg',
@@ -35,7 +35,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Williamsburg',
-        body: 'Many fixtures around the village still burn the same old bulbs they always have. LED fixtures use less electricity and outlast those bulbs by a long way, so they fit the kitchen, the family room and a basement that’s lit all evening. With fewer bulbs burning out, there’s less climbing up to tall old ceilings and stairwells. We choose LED fixtures that suit a pre-war house as well as a newer one.',
+        body: 'Many fixtures around the village still burn the same old bulbs they always have. LED fixtures use less electricity and outlast those bulbs by a long way, so they fit the rooms lit for hours at a time: the kitchen, the family room and a basement that’s lit all evening. Because the bulbs last so much longer, there’s less climbing up to tall old ceilings and stairwells to change them. We choose LED fixtures that suit a pre-war house as well as a newer one, so the light looks right in either.',
       },
     ],
     whyTitle: 'Why Village Homeowners and Landlords in Williamsburg Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of indoor lighting in Williamsburg?',
-        a: 'Four things drive the quote. They are the fixtures, how the old boxes hold up once opened, whether fresh wire or a circuit of its own is needed, and how many rooms you want relit. Plaster sometimes adds steps, and we tell you so up front. You approve a flat price, and qualifying homeowners can finance it.',
+        a: 'Four things drive the quote, beginning with the fixtures, then how the old boxes hold up once opened, whether fresh wire or a circuit of its own is needed, and how many rooms you want relit. Plaster sometimes adds steps, and we tell you so up front. You approve a flat price, and qualifying homeowners can finance it.',
       },
       {
         q: 'How do you light each room of an older house?',

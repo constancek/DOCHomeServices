@@ -27,11 +27,11 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mount Adams',
-        body: 'Owners on this hill usually want more light in tight rooms and fewer ladder trips. Our visit starts with the floor plan and how you live in it. From there we pick fixtures, mark where each one lands, work out the connections, then hang the recessed lights, strip lighting or new fixtures, measure brightness and check everything against code. LED light comes from current crossing a tiny semiconductor chip, with no glowing filament, so most of the energy becomes light instead of heat and the lamp outlives several old bulbs. Swap in a known good bulb and flip the breaker first,, then look for an LED label on the dimmer.',
+        body: 'Owners on this hill usually want more light in tight rooms and fewer ladder trips. Our visit starts with the floor plan and how you live in it. From there we pick fixtures, mark where each one lands, work out the connections, then hang the recessed lights, strip lighting or new fixtures, measure brightness and check everything against code. LEDs answer the wish for fewer ladder trips, because their light comes from current crossing a tiny semiconductor chip, with no glowing filament, so most of the energy becomes light instead of heat and the lamp outlives several old bulbs. If one does flicker or go dark later, swap in a known good bulb and flip the breaker first, then look for an LED label on the dimmer.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Adams',
-        body: 'Buzzing or flicker after a bulb change nearly always traces back to the dimmer. Old units were sized for heavy incandescent draw, and LED barely loads them, so the fix is a dimmer rated for LED, a modest job and no mystery. Houses from 1938 can ask for more. Brittle fixture leads, worn switches and tired runs get updated to current code, under-cabinet strips and recessed housings each need fresh wire, and a crowded room may get its own circuit. Inspection Bureau, Inc. handles electrical permits for city addresses, and we file where the job calls for one. Wiring is priced and approved by you beforehand.',
+        body: 'Buzzing or flicker after a bulb change nearly always traces back to the dimmer. Old units were sized for heavy incandescent draw, and LED barely loads them, so the fix is a dimmer rated for LED, a modest job and no mystery. Houses from 1938 can ask for more than a new switch, though. Brittle fixture leads, worn switches and tired runs get updated to current code, under-cabinet strips and recessed housings each need fresh wire, and a crowded room may get its own circuit. Inspection Bureau, Inc. handles electrical permits for city addresses, and we file where the job calls for one, with the wiring priced and approved by you beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in Mount Adams',
@@ -44,7 +44,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED lighting priced for a house in Mount Adams?',
-        a: 'LED fixtures are cheap these days, so your money goes on labour and wire. Recessed housings, cabinet strips, any new circuit and dimmer swaps move the figure. You hear one flat price before we start, built from how many lights, how fiddly the install is and which kind. Qualifying homeowners may finance.',
+        a: 'LED fixtures are cheap these days, so your money goes on labor and wire. Recessed housings, cabinet strips, any new circuit and dimmer swaps move the figure. You hear one flat price before we start, built from how many lights, how fiddly the install is and which kind. Qualifying homeowners may finance.',
       },
       {
         q: 'Why do LED bulbs hum on an old dimmer up here?',

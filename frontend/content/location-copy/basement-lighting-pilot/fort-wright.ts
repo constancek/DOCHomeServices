@@ -27,7 +27,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Fort Wright',
-        body: 'A 1970s or 1980s basement in the city often has a steel beam and a trunk duct crossing the ceiling, and recessed LED is the neat way around both. The housings sit up in the ceiling, so you lose no more headroom, and good spacing wipes out the dim corners. LED gives an even, unchanging output, uses far less power than older bulbs and stays cool to the touch in a closed room. We ask how the space gets used, measure the layout and clearance, mark positions, plan the wiring, mount and connect, test the brightness and confirm the code.LED on bare joists or in a finished ceiling both work.',
+        body: 'A 1970s or 1980s basement in the city often has a steel beam and a trunk duct crossing the ceiling, and recessed LED is the neat way around both. The housings sit up in the ceiling, so you lose no more headroom, and good spacing wipes out the dim corners. LED gives an even, unchanging output, uses far less power than older bulbs and stays cool to the touch in a closed room. It works on bare joists or in a finished ceiling, so the plan can follow however far along your basement is. We ask how the space gets used, measure the layout and clearance, mark positions, plan the wiring, mount and connect, test the brightness and confirm the code.',
       },
       {
         title: 'Basement Lighting Layouts in Fort Wright',
@@ -35,7 +35,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Fort Wright',
-        body: 'Concrete that sweats after a soaking rain wants damp-rated fixtures and maybe GFCI protection. Pile a table saw, a chest freezer and new cans onto a single breaker and it starts tripping, so the panel gets opened, a dedicated line goes in if the load demands it, and you see that number up front. New circuits or cuts into a finished ceiling usually bring a permit and an inspection, filed by us whenever one applies.',
+        body: 'Concrete that sweats after a soaking rain wants damp-rated fixtures and maybe GFCI protection. Load is the other thing a basement tests: pile a table saw, a chest freezer and new cans onto a single breaker and it starts tripping, so the panel gets opened, a dedicated line goes in if the load demands it, and you see that number up front. New circuits or cuts into a finished ceiling usually bring a permit and an inspection, which we file whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Basement Lighting',

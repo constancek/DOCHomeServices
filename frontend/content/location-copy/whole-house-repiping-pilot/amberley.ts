@@ -35,7 +35,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Amberley',
-        body: 'Families in Amberley stay in the house while we work through it room by room. We keep the water on as much as we can and switch it off only for the short time a new line takes to connect. Plan on a few days to a week depending on home size. We arrive when we say we will and sweep up before leaving.',
+        body: 'Families in Amberley stay in the house while we work through it room by room. We keep the water on as much as we can and switch it off only for the short time a new line takes to connect, so daily routines carry on. Plan on a few days to a week depending on home size, and expect us to arrive when we say we will and sweep up before leaving.',
       },
     ],
     whyTitle: 'Why Owners in Amberley Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'What drives the price of repiping a house in Amberley?',
-        a: 'It depends on the size of the house, the number of fixtures and whether you choose PEX or copper, so we don’t give phone prices. After walking the system, we hand you a firm written figure to approve, and financing is available.',
+        a: 'The price depends on the size of the house, the number of fixtures and whether you choose PEX or copper, and none of that can be judged fairly over the phone, so we don’t give phone prices. After walking the system, we hand you a firm written figure to approve, and financing is available if you’d rather spread the cost.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Florence',
-        body: 'When downlights look wrong, spacing is nearly always the reason. Gaps that are too generous leave dark islands on the floor, and cans jammed together make a room look flat and overlit. Our planning begins with the way you live in the space and the build of the ceiling, and from there each can goes above a counter, a chair or a path. Housing type comes next, then wiring, mounting and a check of the brightness. You’ll get our fixture count for balanced light. Meanwhile, a fixture that flickers today may only need a new bulb or a dimmer made for LED.',
+        body: 'When downlights look wrong, spacing is nearly always the reason. Gaps that are too generous leave dark islands on the floor, and cans jammed together make a room look flat and overlit. Our planning begins with the way you live in the space and the build of the ceiling, so each can goes above a counter, a chair or a path. Housing type comes next, then wiring, mounting and a check of the brightness, and you’ll get our fixture count for balanced light. Not every complaint needs a new layout, though, because a fixture that flickers today may only need a new bulb or a dimmer made for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Florence',
-        body: 'Townhouses and condos in Florence often share a ceiling or a wall with the unit next door, and those assemblies can be fire-rated, which means no cutting without a plan. In detached houses the top floor usually has attic insulation lying on the drywall, so each can that touches it must be rated for that contact. New lights generally need their own circuit or a load check, and we protect what’s already wired. Remodels with the ceiling open go fastest; finished ceilings need careful access. New recessed lights need a permit in most jurisdictions here, and we file for one wherever it applies.',
+        body: 'Townhouses and condos in Florence often share a ceiling or a wall with the unit next door, and those assemblies can be fire-rated, which means no cutting without a plan. In detached houses the top floor usually has attic insulation lying on the drywall, so each can that touches it must be rated for that contact. New lights generally need their own circuit or a load check, and we protect what’s already wired. How fast it goes depends on the ceiling, since remodels with the ceiling open go fastest while finished ceilings need careful access. New recessed lights need a permit in most jurisdictions here, and we file for one wherever it applies.',
       },
       {
         title: 'LED Recessed Lighting by Room in Florence',
-        body: 'In a condo kitchen in Florence, LED cans brighten the counters where you prep. A damp-rated trim sits over the shower. Stairs and landings in townhouses get light the whole way up, and accent cans can pick out a mantel or shelves. LEDs last years between replacements, so landlords hear about burned-out bulbs far less, and they use less power than the old kind.',
+        body: 'In a condo kitchen in Florence, LED cans brighten the counters where you prep, and in the bathroom a damp-rated trim sits over the shower. Stairs and landings in townhouses get light the whole way up, and accent cans can pick out a mantel or shelves. Because LEDs last years between replacements and use less power than the old kind, landlords hear about burned-out bulbs far less.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Recessed Lighting',

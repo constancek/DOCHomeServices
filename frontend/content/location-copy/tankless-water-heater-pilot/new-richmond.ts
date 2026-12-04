@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newRichmond: LocationServiceCopy = {
   localParagraph:
-    'New Richmond has more new housing than its riverfront suggests. Census figures date a third of homes to this century, and those usually take a tankless unit on a garage or utility wall with a short vent path. The older houses near the river are a bigger job: a dedicated vent instead of the old chimney, often a larger gas line, and a mounting spot above likely flood height. Close to three in ten homes are rented. We set the price before starting.',
+    'New Richmond has more new housing than its riverfront suggests. Census figures date a third of homes to this century, and those usually take a tankless unit on a garage or utility wall with a short vent path. Older houses near the river mean a bigger job, with a dedicated vent in place of the old chimney, often a larger gas line, and a mounting spot above likely flood height. Close to three in ten homes are rented. In every case, the price is set before we start.',
   emergencyParagraph:
-    'A burst fitting or a drip at the unit: close its cold supply underneath, then gas or breaker. A gas odor: leave the house, switches untouched, nothing relit, utility phoned outside. Carbon monoxide detector: clear the house first. No hot water with a baby, older parent or sick person home gets priority. Same-day help on most calls, weekends too.',
+    'A burst fitting or a drip at the unit calls for closing its cold supply underneath, then the gas or breaker. Smell gas and you leave the house, touching no switches and relighting nothing, then phone the utility once you’re outside. When the carbon monoxide detector goes off, the house gets cleared first. No hot water while a baby, older parent or sick person is home gets priority, and same-day help comes on most calls, weekends too.',
   commonIntro:
     'In New Richmond, a tankless job usually starts with one of these:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in New Richmond',
-        body: 'Floods change the math here. A tank on a basement floor is the first thing high water takes, while a tankless unit is bolted to the wall and can sit high. Water is heated as it passes through, so nothing stored can run dry. Sizing starts with how many showers and appliances your household uses at once, then with feeding the unit: gas and a dedicated flue, or extra amps if the house is electric. The plumbing permit is a Clermont County Public Health matter, and we apply for it. For a couple with a healthy tank, or on a tight budget, a new tank is smarter.',
+        body: 'Floods change the math here. High water takes a tank on a basement floor first, while a tankless unit is bolted to the wall and can sit high. Because water is heated as it passes through, nothing stored can run dry. Sizing begins with how many showers and appliances your household uses at once, and then turns to feeding the unit, with gas and a dedicated flue, or extra amps if the house is electric. Clermont County Public Health handles the plumbing permit, and we apply for it. A couple with a healthy tank, or anyone on a tight budget, does better with a new tank.',
       },
       {
         title: 'Tankless Water Heater Repair in New Richmond, and When You Don’t Need It',
-        body: 'After the river has been up, check power before anything. A gas tankless unit runs on a control board, so a basement GFCI that tripped, a breaker or an outage silences it as surely as a shut gas cock; an electric unit needs its breaker on. Silt on the cold inlet strainer starves flow and rinses off. A tap barely open may not draw enough to fire, and a blip of cold between showers in a row is normal. Recurring codes, sagging or swinging temperature, a unit quitting mid-shower, ignition or flame sensor faults, scale, or water at the unit need us. We price repair and replacement.',
+        body: 'After the river has been up, check power before anything. A gas tankless unit runs on a control board, so a tripped basement GFCI, a breaker or an outage silences it just as a shut gas cock would, and an electric unit needs its breaker on. Silt on the cold inlet strainer starves the flow and rinses off. A tap barely open may not draw enough to fire, and a blip of cold between showers in a row is normal for these heaters. Call us for recurring codes, sagging or swinging temperature, a unit quitting mid-shower, ignition or flame sensor faults, scale, or water at the unit, and we’ll price both repair and replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in New Richmond',
-        body: 'Yearly upkeep is a descaling: hoses on the service valves, a pump circulating cleaner through the heat exchanger, and the mineral crust every unit builds is dissolved and drained. We wash the cold inlet filter, inspect the vent and condensate drain on gas models, then read flow and temperature at a faucet. Following a flood, the cover comes off and the controls get a closer look.',
+        body: 'Yearly upkeep means a descaling. With hoses on the service valves, a pump circulates cleaner through the heat exchanger, and the mineral crust every unit builds dissolves and drains out. We also wash the cold inlet filter, inspect the vent and condensate drain on gas models, and read flow and temperature at a faucet. If the unit has been through a flood, the cover comes off so the controls get a closer look.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Richmond Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'From river-flood basements to houses built since 2000, we know the tankless jobs in New Richmond. Licensed and insured technicians, upfront flat-rate pricing, no overtime fees, and a family business since 1993.',
+      'From river-flood basements to houses built since 2000, we know the tankless jobs in New Richmond. Our licensed and insured technicians work at upfront flat-rate pricing without overtime fees, and the business has been in the family since 1993.',
     sharedFaqs: [
       {
         q: 'What does tankless water heater work cost in New Richmond?',
@@ -54,7 +54,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless unit need regular maintenance?',
-        a: 'Plan on a descale every year, and after any flood have the controls looked at as well. A handy owner can take out the inlet strainer and rinse it between visits; the cleaning cycle through the service valves and gas parts are ours.',
+        a: 'Plan on a descale every year, and after any flood have the controls looked at as well. A handy owner can take out the inlet strainer and rinse it between visits, but the cleaning cycle through the service valves and the gas parts stay with us.',
       },
     ],
   },

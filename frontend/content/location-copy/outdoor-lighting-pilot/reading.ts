@@ -27,7 +27,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Reading',
-        body: 'Most of the fixtures we mount in Reading are line-voltage and hang on brick or siding, like a replacement porch lantern, twin sconces flanking the front door, a lamp above the side entry and a motion head watching the alley. A shallow front yard usually needs only a handful of low-voltage step or path lights on a 12-volt transformer. Wet-location listing is required on all of it, because a bathroom-grade fixture on a porch corrodes inside a couple of winters. We use LED lamps. When an old lantern stays dark, test a fresh bulb and flip the wall switch a few times before anything else.',
+        body: 'Most of the fixtures we mount in Reading are line-voltage and hang on brick or siding, like a replacement porch lantern, twin sconces flanking the front door, a lamp above the side entry and a motion head watching the alley. A shallow front yard usually needs only a handful of low-voltage step or path lights on a 12-volt transformer. Wet-location listing is required on all of it, because a bathroom-grade fixture on a porch corrodes inside a couple of winters. We fit LED lamps throughout. When an old lantern stays dark, the cause is often simple, so test a fresh bulb and flip the wall switch a few times before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Reading',
@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Reading',
-        body: 'Old porch wiring is the first thing we check here, because many boxes predate outdoor ratings entirely. Replacement work gets outdoor cable, gasketed boxes and GFCI protection rated for January lows near 23°F. Mill Creek has flooded parts of the city since its founding, so anything that sat in floodwater stays switched off until tested. We price any new circuit before starting and take care of the permit.',
+        body: 'Old porch wiring is the first thing we check here, because many boxes predate outdoor ratings entirely. When we replace it, the work gets outdoor cable, gasketed boxes and GFCI protection rated for January lows near 23°F. Flooding is the other local concern: Mill Creek has flooded parts of the city since its founding, so anything that sat in floodwater stays switched off until tested. We price any new circuit before starting and take care of the permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const reading: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How are porch and alley lighting jobs priced in Reading?',
-        a: 'By the fixtures, their type and how far they sit from the panel. Low-voltage step lights cost differently from a line-voltage lantern, and digging or a new circuit adds to the total. Narrow lots usually keep runs short. Expect a flat-rate quote first, with financing for qualifying homeowners.',
+        a: 'The price follows the fixtures, their type and how far they sit from the panel. Low-voltage step lights cost differently from a line-voltage lantern, and digging or a new circuit adds to the total, though narrow lots usually keep those runs short. Expect a flat-rate quote first, with financing for qualifying homeowners.',
       },
       {
         q: 'Can a porch and alley lighting job in Reading be finished quickly?',

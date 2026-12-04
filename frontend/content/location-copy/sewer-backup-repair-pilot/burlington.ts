@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'In Burlington, most backups come from what people send down the drain rather than from worn-out pipe, and a quick camera run proves it either way. Census figures put the median home at 1998, with close to half built since 2000, so laterals here are young and cooking grease is the usual suspect. Nearly one in five homes is in a building of five or more units, where neighbors share an outlet and one plug stops them all. You approve a fixed written price before anything is cut.',
   emergencyParagraph:
-    'Sewage creeping out of a drain is contaminated, so toddlers and pets need to stay away. Hold off on every flush, shower and wash cycle. If the level keeps climbing and the main shutoff is within dry reach, close it. Most backup calls in Burlington get a licensed plumber the same day, weekends included.',
+    'Sewage creeping out of a drain is contaminated, so keep toddlers and pets well away from it. Hold off on every flush, shower and wash cycle, because each one sends more water toward the blocked line. If the level keeps climbing and the main shutoff is within dry reach, close it. Most backup calls in Burlington get a licensed plumber the same day, weekends included.',
   commonIntro:
     'Newer houses, townhouses and apartment buildings in Burlington usually drop one of these hints before a lateral closes.',
   localFaqs: [
@@ -37,11 +37,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Burlington',
-        body: 'The lens enters through your cleanout before any tool does, and you see the same picture our plumber sees. Grease generally yields to a pressure jetter, whereas roots need a rotating cutter. Once flow returns, a second filmed pass confirms the pipe beyond the plug is intact. If the pipe has failed, a fixed written quote comes before anyone breaks ground. Pipe that is still round and whole can often be relined, while a crushed or disconnected piece is replaced. We also say which side of the boundary the problem sits on and hand over stills and video.',
+        body: 'The lens enters through your cleanout before any tool does, and you see the same picture our plumber sees, which shows what the blockage is made of. Grease generally yields to a pressure jetter, whereas roots need a rotating cutter. Once flow returns, a second filmed pass confirms the pipe beyond the plug is intact. If that pass shows the pipe has failed, a fixed written quote comes before anyone breaks ground, and the footage points to the method: pipe that is still round and whole can often be relined, while a crushed or disconnected piece is replaced. We also say which side of the boundary the problem sits on and hand over stills and video for your records.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Burlington',
-        body: 'Cabling bores a single channel through a grease plug and leaves the crust clinging to the wall, so the bore tightens and seals again on the same schedule. Roots and sunken sections behave alike. Owners in Burlington who have paid to snake one lateral again and again have really been paying for a diagnosis that never happened. Footage settles it.',
+        body: 'Cabling bores a single channel through a grease plug and leaves the crust clinging to the wall, so the bore tightens and seals again on the same schedule, and roots and sunken sections come back in just the same way. Owners in Burlington who have paid to snake one lateral again and again have really been paying for a diagnosis that never happened. Camera footage settles it, because it shows whether the line is fighting grease, roots or a sag before anyone picks the fix.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Burlington Choose Us for Sewer Backup Repair',

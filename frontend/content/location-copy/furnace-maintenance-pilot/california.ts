@@ -12,7 +12,7 @@ export const california: LocationServiceCopy = {
     },
     {
       q: 'Do you service propane furnaces in California?',
-      a: 'Yes. About one home in ten here runs on propane. The visit is close to a natural gas tune-up: burners, igniter, flame sensor, venting and heat exchanger, with the furnace’s propane connection checked too. The tank and the line from it belong to your supplier, so we stay on the furnace side.',
+      a: 'Yes. About one home in ten here runs on propane, so it’s regular work for us. The visit is close to a natural gas tune-up: burners, igniter, flame sensor, venting and heat exchanger, with the furnace’s propane connection checked too. The tank and the line from it belong to your supplier, so we stay on the furnace side and leave those to them.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in California',
-        body: 'On a riverside basement furnace we go in a fixed sequence. Filter out, and a fresh one in if it’s caked. Blower motor checked, blower wheel brushed and cleaned. Thermostat and control wiring tested, loose terminals tightened. The safety trio comes next, high limit, pressure switch and flame sensor, each made to prove itself. Then we watch the igniter bring up the burners and read the flame. A mirror and light go over the heat exchanger hunting for cracks, and the flue gets traced from the cabinet to where it exits the house. A complete heat cycle ends the visit. Repairs come priced and wait on you.',
+        body: 'On a riverside basement furnace we go in a fixed sequence. The filter comes out first, and a fresh one goes in if it’s caked. We check the blower motor and brush the wheel clean, then test the thermostat and control wiring and tighten any loose terminals. The safety trio comes next, high limit, pressure switch and flame sensor, each made to prove itself. Then we watch the igniter bring up the burners and read the flame. A mirror and light go over the heat exchanger hunting for cracks, and the flue gets traced from the cabinet to where it exits the house. A complete heat cycle ends the visit, and any repairs come priced and wait on you.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Along Kellogg Avenue the case for a visit is strongest on a furnace whose last service nobody can date, in a house bought within the year, or when the first heat leaves a scorched smell that won’t clear in a few days. A new rattle or squeal, or a burner that lights and quits after a short run, also earns one. Save your money when the furnace had its tune-up last fall and behaves. One that’s stopped producing heat belongs with Furnace Repair. Once we’ve pointed out a crack in the heat exchanger, the money should go toward a new furnace. Boiler and heat pump homes, see those services.',
+        body: 'Along Kellogg Avenue the case for a visit is strongest on a furnace whose last service nobody can date, in a house bought within the year, or when the first heat leaves a scorched smell that won’t clear in a few days. A new rattle or squeal, or a burner that lights and quits after a short run, also earns one, because those are the early signs a tune-up is meant to catch. If the furnace had its tune-up last fall and behaves, save your money this year. A tune-up isn’t the right booking for every problem either: a furnace that’s stopped producing heat belongs with Furnace Repair, and once we’ve pointed out a crack in the heat exchanger, the money should go toward a new furnace. Homes heated by a boiler or heat pump should see those services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in California',
@@ -40,11 +40,11 @@ export const california: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in California Book Furnace Maintenance With Us',
     whyParagraph:
-      'Nearly every house here is lived in by its owner, and that’s who we deal with. Licensed, insured technicians with background checks and drug tests, flat prices you approve first, and a family business going since 1993.',
+      'Nearly every house here is lived in by its owner, and that’s who we deal with. Our technicians are licensed and insured with background checks and drug tests behind them, you approve a flat price first, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in California?',
-        a: 'We quote one flat rate before any work. What sets it: gas, propane or electric, how much room there is around the furnace, and anything we turn up. Repairs are priced on their own and only go ahead with your yes. Weekends carry no overtime charge.',
+        a: 'We quote one flat rate before any work, and it depends on whether the furnace runs on gas, propane or electric, how much room there is around it, and anything we turn up. Repairs are priced on their own and only go ahead with your yes, and weekends carry no overtime charge.',
       },
       {
         q: 'Which month works best for a furnace tune-up?',

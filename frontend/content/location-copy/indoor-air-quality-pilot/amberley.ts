@@ -8,7 +8,7 @@ export const amberley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our house in Amberley is from the 1950s. Are the old ducts making the dust worse?',
-      a: 'They can be. Ducts that have run for decades collect dust, and gaps at the joints pull in basement air. We look at the ductwork during the test. Often a better filter or a whole-home purifier at the furnace catches what the ducts carry, so the dust stops settling on every shelf.',
+      a: 'They can be. Ducts that have run for decades collect dust, and gaps at the joints pull in basement air, so we look at the ductwork during the test. Often the answer sits at the furnace, where a better filter or a whole-home purifier catches what the ducts carry, so the dust stops settling on every shelf.',
     },
     {
       q: 'Does a humidifier make sense with gas heat in Amberley?',
@@ -31,7 +31,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Families with allergies or asthma, dogs or cats, a basement that smells like an old tent, dust back on the mantel by the weekend, or winter skin that cracks at the knuckles usually get real value from equipment. A filter matted with lint doesn’t need equipment; replace it and wait a few days. A single airless study can use a portable unit. When mold traces back to a leaking pipe or gutter, that repair comes first. Gas smells and carbon monoxide alarms are emergencies, not air-quality visits. Keep a fresh filter in and nothing piled against the returns.',
+        body: 'Families with allergies or asthma, dogs or cats, a basement that smells like an old tent, dust back on the mantel by the weekend, or winter skin that cracks at the knuckles usually get real value from equipment. Other problems start with a simpler step. A filter matted with lint doesn’t need equipment; replace it and wait a few days. A single airless study can use a portable unit. When mold traces back to a leaking pipe or gutter, that repair comes first, or the mold keeps returning. Gas smells and carbon monoxide alarms sit apart from all of this, as emergencies rather than air-quality visits. Day to day, keep a fresh filter in and nothing piled against the returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Amberley',

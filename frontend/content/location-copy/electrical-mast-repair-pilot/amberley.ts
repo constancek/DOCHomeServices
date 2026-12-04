@@ -33,16 +33,16 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Amberley',
-        body: 'Storm season brings in most of our mast calls. If a heavy branch comes to rest on the wires running to your house, the force bends the mast instead of the pole. Strong gusts, storm after storm, can lean it too. Once the mast has shifted enough to crack the seal at the roof or loosen the clamp that holds the wires, rain starts getting in, and the utility will wait to reconnect until the entrance is repaired. Whatever a storm does on your side is a conversation with your insurer, not the utility. Afterward, glance at the mast from the drive.',
+        body: 'Storm season brings in most of our mast calls. If a heavy branch comes to rest on the wires running to your house, the force bends the mast instead of the pole, and strong gusts, storm after storm, can lean it too. Once the mast has shifted enough to crack the seal at the roof or loosen the clamp that holds the wires, rain starts getting in, and the utility will wait to reconnect until the entrance is repaired. Whatever a storm does on your side is a conversation with your insurer, not the utility, so after each storm, glance at the mast from the drive.',
       },
       {
         title: 'The Utility’s Side and Yours in Amberley',
-        body: 'In Amberley, homeowners own the pipe on the roof, the weatherhead on top of it, the riser, the conductors that run down through it and the meter box. Your utility cuts the service before we start and brings it back only after an inspector has passed our work. We usually need a single day in between. Because of that, the permit and the inspection request go in on the day you call to book.',
+        body: 'In Amberley, homeowners own the pipe on the roof, the weatherhead on top of it, the riser, the conductors that run down through it and the meter box. Your utility cuts the service before we start and brings it back only after an inspector has passed our work, and we usually need a single day in between, so the inspector’s date decides how long the house stays dark. For that reason, the permit and the inspection request go in on the day you call to book.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Mast Repair',
     whyParagraph:
-      'Each mast job is handled by a licensed electrician who looks at the full connection before giving a price. We bring the work up to code, reflash the roof opening and put the permit in when you book.',
+      'Each mast job is handled by a licensed electrician who looks at the full connection before giving a price, so the quote covers everything that needs doing. We bring the work up to code, reflash the roof opening and put the permit in when you book.',
     sharedFaqs: [
       {
         q: 'How is mast repair priced in Amberley?',

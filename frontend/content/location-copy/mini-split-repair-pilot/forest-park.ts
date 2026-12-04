@@ -4,7 +4,7 @@ export const forestPark: LocationServiceCopy = {
   localParagraph:
     'Forest Park was planned in the 1950s and filled in mostly through the 1960s and 1970s, and Census figures show 45.2% of its homes are rented. That splits our ductless calls in two. In the houses, a mini-split usually cools a garage converted to a den, a three-season porch closed in later, or the far bedroom at the end of a long duct run. In apartment complexes, management schedules the fix. Wherever it is, the fault gets named and priced, and you okay it first.',
   emergencyParagraph:
-    'The National Weather Service logs around 21 days a year at 90F or above, and a back bedroom whose wall unit has died holds that warmth after sundown. Grandparents, little ones and anybody recovering from illness are most at risk. Burning odors or water on the floor mean flip its breaker off. Same-day help is normal, weekends too.',
+    'The National Weather Service logs around 21 days a year at 90F or above, and a back bedroom whose wall unit has died holds that warmth after sundown. Grandparents, little ones and anybody recovering from illness are most at risk in a room like that. If you notice a burning odor or water on the floor, flip the unit’s breaker off before anything else. Same-day help is normal, weekends too.',
   commonIntro:
     'From the houses off Waycross Road to the city’s larger complexes, these ductless breakdowns top our list in Forest Park.',
   localFaqs: [

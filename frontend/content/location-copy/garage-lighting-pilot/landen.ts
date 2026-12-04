@@ -27,7 +27,7 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Landen',
-        body: 'Attached garages in this part of Deerfield Township usually go unheated, and NOAA’s 1991 to 2020 normals put January lows at CVG near 23°F. Some LEDs flicker or stay dark below their rated temperature, which is why we install cold-rated fixtures. LEDs deliver strong light on less electricity, run cool and need replacing far less often. Shop-style units suit a bench, panels suit a gym or finished garage and motion-sensing utility lights suit the storage wall. We start with your routine, read the original wiring, plan placement, then mount, connect and test to code.',
+        body: 'Attached garages in this part of Deerfield Township usually go unheated, and NOAA’s 1991 to 2020 normals put January lows at CVG near 23°F. Some LEDs flicker or stay dark below their rated temperature, which is why we install cold-rated fixtures. With the cold accounted for, LEDs suit a garage well, since they deliver strong light on less electricity, run cool and need replacing far less often. The fixture style follows the use: shop-style units suit a bench, panels suit a gym or finished garage and motion-sensing utility lights suit the storage wall. We start with your routine, read the original wiring, plan placement, then mount, connect and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in Landen',
@@ -35,7 +35,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Landen',
-        body: 'Outdoor-rated lamps above the garage door and along the front walk make the drive easier to use at night, and sensor fixtures switch on as you turn in. If the garage circuit already carries a freezer or tools, we add a dedicated one and quote it first. Receptacles for tools added that same visit avoid another trip and permit. We pull permits where needed, and the Warren County Building Department enforces electrical code in the township.',
+        body: 'Outdoor-rated lamps above the garage door and along the front walk make the drive easier to use at night, and sensor fixtures switch on as you turn in. Inside, the garage circuit matters: if it already carries a freezer or tools, we add a dedicated one and quote it first. Adding receptacles for tools on that same visit avoids another trip and another permit. We pull permits where needed, and in the township the Warren County Building Department enforces the electrical code that work is checked against.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'What are the best lights for an attached garage in Landen?',
-        a: 'Cold-rated LED shop fixtures, since most garages around the lake stay unheated. A tone near 4000K looks clean and workshop-like without the blue cast of higher numbers, so a gym or craft space feels bright without glare.',
+        a: 'Cold-rated LED shop fixtures are the best fit, since most garages around the lake stay unheated and a cold-rated fixture is built for that. For the color of the light, a tone near 4000K looks clean and workshop-like without the blue cast of higher numbers, so if the garage doubles as a gym or craft space, it feels bright without glare.',
       },
     ],
   },

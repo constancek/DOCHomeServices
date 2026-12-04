@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Gas does most of the heating in Sayler Park, and the furnace doing it is almost always decades younger than the house around it. Census figures date about half the homes here to 1939 or before, so expect a basement unit pushing air through ductwork that has been patched and extended more than once. Roughly a third of Sayler Park homes run on electric heat, either an electric furnace or a heat pump. A two-family house may hide two furnaces in one basement. You see our diagnosis and price first.',
+    'Gas does most of the heating in Sayler Park, and the furnace doing it is almost always decades younger than the house around it. Census figures date about half the homes here to 1939 or before, so expect a basement unit pushing air through ductwork that has been patched and extended more than once. Not every house burns gas, though: roughly a third of Sayler Park homes run on electric heat, either an electric furnace or a heat pump, and a two-family house may hide two furnaces in one basement. Whatever we find, you see our diagnosis and price first.',
   emergencyParagraph:
-    'A Sayler Park furnace that dies on a January night is up against lows near 23F, going by NOAA normals at CVG, and a prewar house sheds warmth quickly. Move a baby, an older relative or a sick family member somewhere warm while you wait. Most Sayler Park calls get a technician that day, weekends included.',
+    'A furnace in Sayler Park that dies on a January night is up against lows near 23F, going by NOAA normals at CVG, and a prewar house sheds warmth quickly. Move a baby, an older relative or a sick family member somewhere warm while you wait. Most calls in Sayler Park get a technician that day, weekends included.',
   commonIntro:
     'In Sayler Park the heating calls mostly come from gas furnaces in prewar houses, two-family homes and a handful of mobile homes. Here is what we fix most often there:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Five minutes in a Sayler Park basement can save you a service call. Set the thermostat to heat with new batteries, and make sure the furnace switch and the breaker are both on. A filter caked with dust can stall the furnace, and so can a crooked front panel, because many units refuse to fire with it loose. If the heat comes back, you don’t need us. If you smell gas, leave the switches alone, get outside and phone the gas company from there. Burners that drop out or a breaker that trips twice are ours. We find the fault, price it, and run the heat before we leave.',
+        body: 'Five minutes in a Sayler Park basement can save you a service call. Set the thermostat to heat with new batteries, and make sure the furnace switch and the breaker are both on. A filter caked with dust can stall the furnace, and so can a crooked front panel, because many units refuse to fire with it loose. If the heat comes back, you don’t need us. If you smell gas, leave the switches alone, get outside and phone the gas company from there. Burners that drop out or a breaker that trips twice are past the checklist and ours to handle: we find the fault, price it, and run the heat before we leave.',
       },
       {
         title: 'Repair or Replace Your Furnace in Sayler Park?',
@@ -42,7 +42,7 @@ export const saylerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Sayler Park?',
-        a: 'It turns on which part failed, and we test before naming a number. Cleaning a flame sensor in a Sayler Park gas furnace is a short visit, while a new blower motor or control board means more time. One flat-rate price comes to you for approval, and a night or weekend visit costs no more.',
+        a: 'It turns on which part failed, and we test before naming a number. Cleaning a flame sensor in a gas furnace in Sayler Park is a short visit, while a new blower motor or control board takes more time and parts, and the price follows that. Once we know which it is, one flat-rate price comes to you for approval, and a night or weekend visit costs no more than a weekday one.',
       },
       {
         q: 'Is my Sayler Park furnace worth fixing, or is it time to replace it?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'The area called Western Hills is not one official neighborhood. The name covers parts of Cincinnati, Cheviot and Green Township around Glenway Avenue, Ferguson Road and the high school. Census figures put the median house here around 1958 to 1962, so most of these houses went up in the years after the war. Expect one-car garages, attached or behind the house, with one ceiling fixture and a bench in its shade. We see what the garage is for, test its circuit, then quote.',
+    'The area called Western Hills is not one official neighborhood. The name covers parts of Cincinnati, Cheviot and Green Township around Glenway Avenue, Ferguson Road and the high school. Census figures put the median house here around 1958 to 1962, so most of these houses went up in the years after the war. Expect one-car garages, attached or behind the house, with one ceiling fixture and a bench sitting in its shadow. Before we suggest anything, we see what the garage is for and test its circuit, then quote.',
   commonIntro:
     'From Western Hills Plaza out toward Bridgetown, these are the complaints we hear.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const westernHills: LocationServiceCopy = {
     },
     {
       q: 'How do I keep shop lights bright in a sawdusty garage in Western Hills?',
-      a: 'Wipe the lenses every so often, since a bench with saws throws more dust than any room indoors. Integrated LED fixtures have no bulb to change, so when one finally gives out, the whole unit is swapped. We mount them where a step stool reaches.',
+      a: 'Wipe the lenses every so often, because a bench with saws throws more dust than any room indoors and that film settles right on the fixtures above it. We mount them where a step stool reaches, so the cleaning stays an easy job. Integrated LED fixtures have no bulb to change, so when one finally gives out, the whole unit is swapped rather than relamped.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Western Hills',
-        body: 'Sealed fixtures on either side of the overhead door, with a motion head over the drive and walk, make getting in after dark less of a stumble. A garage from the fifties often shares a circuit with a bedroom or basement, so new lights, a chest freezer or a lathe can overload it. Any new circuit is priced before work, and receptacles for tools ride along the same day, under the same permit.',
+        body: 'Sealed fixtures on either side of the overhead door, with a motion head over the drive and walk, make getting in after dark less of a stumble. Adding those lights means looking at what feeds the garage, because a garage from the fifties often shares a circuit with a bedroom or basement, and new lights, a chest freezer or a lathe can overload it. When a new circuit is the answer, it’s priced before work, and receptacles for tools ride along the same day under the same permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Garage Lighting',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder, a cooling repair is more often in a condo or apartment than a detached house. Census figures put 59.1% of homes in complexes of five units or more, most of them built in the 1980s and 1990s. Most heat with electricity, so many of these units run heat pumps that work in both seasons. Most homes are owner-occupied, so you usually make the call yourself. Campbell County handles HVAC permits for Wilder. We locate what failed and quote it before anything gets touched.',
+    'In Wilder, a cooling repair is more often in a condo or apartment than a detached house. Census figures put 59.1% of homes in complexes of five units or more, most of them built in the 1980s and 1990s. Most heat with electricity, so many of these units run heat pumps that work in both seasons. Because most homes are owner-occupied, you usually make the call yourself. Campbell County handles HVAC permits for Wilder. We locate what failed and quote it before anything gets touched.',
   emergencyParagraph:
-    'When cooling quits, a top-floor Wilder condo warms up ahead of everyone below it, and older residents feel it first. The National Weather Service tallies roughly 21 days each year when CVG hits 90 or above. A technician usually reaches Wilder no-cool calls the same day, Saturday and Sunday included.',
+    'When cooling quits, a top-floor condo in Wilder warms up ahead of everyone below it, and older residents feel it first. Heat like that comes around often enough: the National Weather Service tallies roughly 21 days each year when CVG hits 90 or above. A technician usually reaches no-cool calls in Wilder the same day, Saturday and Sunday included.',
   commonIntro:
     'Wilder’s homes mostly went up in the 1980s and 1990s, and most of them heat with electricity. Here is what we see fail:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wilder: LocationServiceCopy = {
     },
     {
       q: 'I rent in Wilder. Should I call you or my landlord?',
-      a: 'Start with your landlord or property manager. Most Wilder homes are owner-occupied, but if you’re a tenant, look at the filter and breaker yourself, then tell management what you found instead of booking a repair on your own. When the owner sends us, the price goes to them for approval first.',
+      a: 'Start with your landlord or property manager. Most homes in Wilder are owner-occupied, but if you’re a tenant, look at the filter and breaker yourself, then tell management what you found instead of booking a repair on your own. When the owner sends us, the price goes to them for approval first.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Two minutes of checking can save you a visit. Put a new filter in the return grille, make sure the wall thermostat shows cool and not heat, and give a tripped breaker a single reset. In a Wilder condo the breaker may be indoors while the condenser sits outside, so look at both. If the vents blow cold again, we aren’t needed. Ring us when that breaker pops a second time or water drips from the air handler closet. Our technician goes over both halves of the system, then names the broken part with a flat figure beside it. We wait for your go-ahead and stay until it cools.',
+        body: 'Two minutes of checking can save you a visit. Put a new filter in the return grille, make sure the wall thermostat shows cool and not heat, and give a tripped breaker a single reset. In a condo in Wilder the breaker may be indoors while the condenser sits outside, so look at both. If the vents blow cold again, we aren’t needed. Ring us when that breaker pops a second time or water drips from the air handler closet. Our technician goes over both halves of the system, then names the broken part with a flat figure beside it, and we wait for your go-ahead and stay until it cools.',
       },
       {
         title: 'Repair or Replace Your AC in Wilder?',
@@ -50,7 +50,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Why is my Wilder AC blowing warm air?',
-        a: 'Make sure the wall control says cool and the filter isn’t clogged with dust. With electric heat so common in Wilder condos, a heat pump whose reversing valve has jammed on heating is a frequent summer cause. After that, look for low refrigerant or an outdoor fan that’s quit, which we sort out by testing before we quote.',
+        a: 'Make sure the wall control says cool and the filter isn’t clogged with dust. If both check out, look at the system type: with electric heat so common in condos in Wilder, a heat pump whose reversing valve has jammed on heating is a frequent summer cause. Beyond that, the usual suspects are low refrigerant or an outdoor fan that’s quit, which we sort out by testing before we quote.',
       },
     ],
   },

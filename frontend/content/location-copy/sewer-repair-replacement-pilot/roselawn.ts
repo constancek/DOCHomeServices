@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'In Roselawn, a broken sewer line is usually a mid-century lateral of clay or cast iron that roots and age have pried open at the seams. Census figures put the typical home in the early 1960s, and roughly one in five went up before 1940. Nearly two in three households rent, many in three- and four-unit buildings where one lateral carries every apartment’s waste. We write this for owners, landlords and tenants. Before digging, we scope the line and you approve a fixed written price.',
   emergencyParagraph:
-    'When a sewer lateral fails beneath a fourplex or a house in Roselawn, sewage rises at the lowest drain first. Send young children and anyone with a weak immune system elsewhere, and ease off water use. MSD asks that City of Cincinnati backups be reported within 48 hours. Most of our sewer calls are reached the same day, weekends counted.',
+    'When a sewer lateral fails beneath a fourplex or a house in Roselawn, sewage rises at the lowest drain first. Send young children and anyone with a weak immune system elsewhere, and ease off water use so less of it comes back up. Report it as well, since MSD asks that City of Cincinnati backups be reported within 48 hours. Most of our sewer calls are reached the same day, weekends counted.',
   commonIntro:
     'In the houses and small apartment buildings of Roselawn, these four signs turn up most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'Who pays for a shared sewer line in a fourplex in Roselawn?',
-      a: 'Whoever owns the fourplex, because a single lateral carries all four units. Tenants who notice slow drains or a smell should email or write the landlord. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the plumbing fixtures they provide in good and safe working order. We handle pipe, not leases.',
+      a: 'Whoever owns the fourplex, because a single lateral carries all four units. Ohio’s ORC 5321.04 (A)(4) puts landlords on the hook for keeping the plumbing fixtures they provide in good and safe working order, so tenants who notice slow drains or a smell should email or write the landlord. We work on the pipe once the owner books us and stay out of the leases.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Roselawn',
-        body: 'Many laterals in Roselawn were laid around mid-century, and clay usually gives 50 to 60 years and cast iron 50 to 75 years. That makes a scope every couple of years sensible for an older house, plus one before buying and one after any repeat backup. Landlords with a shared line get the most from routine cleanouts that strip grease and soap film.',
+        body: 'Many laterals in Roselawn were laid around mid-century, and clay usually gives 50 to 60 years while cast iron gives 50 to 75. That puts age squarely in play for an older house, so a scope every couple of years makes sense, plus one before buying and one after any repeat backup. Landlords with a shared line get the most from routine cleanouts that strip the grease and soap film several households send down it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Sewer Repair',

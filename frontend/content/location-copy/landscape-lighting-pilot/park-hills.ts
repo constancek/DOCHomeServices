@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Park Hills',
-        body: 'In Park Hills, a 12-volt transformer feeds nearly every low-voltage system we build, since it’s safer on wet, sloping ground and cheap to run. Line-voltage is licensed work at household voltage. Hillside runs get long, so the direct-burial cable is matched to the distance and every joint is sealed, because twist-ons in damp soil corrode. The transformer gets headroom and a GFCI outlet, mounted above drifting snow, and we pull a permit where one is needed.',
+        body: 'In Park Hills, a 12-volt transformer feeds nearly every low-voltage system we build, since it’s safer on wet, sloping ground and cheap to run, while line-voltage lighting is licensed work at household voltage. Hillside runs get long, so the direct-burial cable is matched to the distance and every joint is sealed, because twist-ons in damp soil corrode. The transformer gets headroom and a GFCI outlet, mounted above drifting snow, and we pull a permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Landscape Lighting',

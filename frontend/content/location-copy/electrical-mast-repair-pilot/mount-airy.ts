@@ -10,7 +10,7 @@ export const mountAiry: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The meter box at my apartment in Mount Airy is rusting. Is that on my landlord?',
-      a: 'It is. Ohio’s ORC 5321.04 requires a landlord to keep the electrical systems they supplied in safe, working shape, and a corroding meter box qualifies. Email or write the manager with a photo and the date. The owner schedules us from there. We handle the mast and meter, never the lease.',
+      a: 'It is. Ohio’s ORC 5321.04 requires a landlord to keep the electrical systems they supplied in safe, working shape, and a corroding meter box qualifies. Email or write the manager with a photo and the date, and the owner schedules us from there. We handle the mast and meter, never the lease.',
     },
     {
       q: 'How does water end up inside the meter box on a house in Mount Airy?',
@@ -33,11 +33,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Mount Airy',
-        body: 'Storms are behind most of the masts we straighten or replace. When a branch drops across the wires feeding a house, the force lands on the roof pipe, since the pole is built to take far more. Steady wind applies the same strain. What turns a bend into a real problem is the seal at the roof or the wire clamp working loose, which lets rain in and gives the utility a reason not to restore service. That repair is a matter for your home insurer. After high wind, look up from the curb and check the pipe is plumb, the cap snug and the meter box flat.',
+        body: 'Storms are behind most of the masts we straighten or replace. When a branch drops across the wires feeding a house, the force lands on the roof pipe, since the pole is built to take far more. Steady wind applies the same strain. What turns a bend into a real problem is the seal at the roof or the wire clamp working loose, which lets rain in and gives the utility a reason not to restore service. Because the mast belongs to the house, that repair is a matter for your home insurer rather than the utility. After high wind, look up from the curb and check the pipe is plumb, the cap snug and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Mount Airy',
-        body: 'Overhead wires from the pole to the clamp on your house belong to the utility, as does the meter. The cap, pipe, riser, conductors and meter box are the owner’s. The steps run in a fixed order. The utility disconnects, we finish the wiring in a single day most times, Inspection Bureau, Inc. (IBI) inspects it, and the utility reconnects. Filing at booking keeps that order moving.',
+        body: 'Overhead wires from the pole to the clamp on your house belong to the utility, as does the meter, while the cap, pipe, riser, conductors and meter box are the owner’s. Because both sides are involved, the steps run in a fixed order: the utility disconnects, we finish the wiring in a single day most times, Inspection Bureau, Inc. (IBI) inspects it, and the utility reconnects. Filing at booking keeps that order moving without a gap between steps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Airy Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'How often do storms damage service masts here?',
-        a: 'Often. They’re the leading reason we’re called. A limb across the overhead wires bends the roof pipe, and gusts keep pulling on it. When the roof seal or wire clamp gives way, rain follows, and service stays off until the repair is finished and passes inspection.',
+        a: 'Often, and storms are the leading reason we’re called about masts. A limb falling across the overhead wires bends the roof pipe, and gusts keep pulling on it afterward. Once the roof seal or wire clamp gives way, rain follows, and service stays off until the repair is finished and passes inspection.',
       },
     ],
   },

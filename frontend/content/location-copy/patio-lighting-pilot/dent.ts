@@ -35,7 +35,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Dent',
-        body: 'The builder’s receptacle by the back door rarely lands near the grill. Wanting a wall switch inside means a dedicated run, and we take it out through the band joist, along a soffit or beneath a thin slice of sod. Each run gets GFCI protection, with splices in gasketed weatherproof boxes that shrug off January lows near 23°F. Electrical permits in Green Township go through Inspection Bureau, Inc. (IBI); we file where required and price the run first.',
+        body: 'The builder’s receptacle by the back door rarely lands near the grill, and wanting a wall switch inside means a dedicated run. We take it out through the band joist, along a soffit or beneath a thin slice of sod, whichever reaches the patio with the least disturbance. Each run gets GFCI protection, with splices in gasketed weatherproof boxes that shrug off January lows near 23°F. Electrical permits in Green Township go through Inspection Bureau, Inc. (IBI); we file where required and price the run first.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'How much disruption should I expect from patio lighting in Dent?',
-        a: 'Very little. Most patio installs wrap up in a single day, depending on deck size and fixture count. The messy part is a fresh circuit, which might mean peeling back a strip of turf or opening a soffit, and we flag that at the estimate. Adding fixtures to an outdoor circuit that already exists makes little mess.',
+        a: 'Very little. Most patio installs wrap up in a single day, depending on deck size and fixture count. The one messy part is running a fresh circuit, which might mean peeling back a strip of turf or opening a soffit, and we flag that at the estimate. If an outdoor circuit already exists, we add fixtures to it with little mess.',
       },
       {
         q: 'What keeps wired deck lights safe through storms in Dent?',

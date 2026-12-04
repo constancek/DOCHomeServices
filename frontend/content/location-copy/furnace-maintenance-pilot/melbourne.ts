@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'Melbourne sits on the Ohio with a lot of old houses: Census figures place 30.5% of homes before 1940. A furnace in one of those is down in the basement, is probably not the first one the house has had, and often exhausts into a masonry chimney, so we give the flue and heat exchanger the longest look. Gas heats just 15.2% of homes; electricity, which counts heat pumps and baseboard too, leads. The flat price comes first, and so does a plain answer if nothing needs doing.',
+    'Melbourne sits on the Ohio with a lot of old houses: Census figures place 30.5% of homes before 1940. A furnace in one of those is down in the basement, is probably not the first one the house has had, and often exhausts into a masonry chimney, so we give the flue and heat exchanger the longest look. Not every house here burns gas, though. Gas heats just 15.2% of homes, and electricity, which counts heat pumps and baseboard too, leads, so a visit here is as likely to be an electric system as a burner. Whichever it is, the flat price comes first, and so does a plain answer if nothing needs doing.',
   commonIntro:
     'In Melbourne, old basements and electric heat set the tone. Owners usually call about:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Melbourne, a visit pays off for a furnace nobody has records on, a house you’ve just moved into, or an old basement unit that has begun to rattle, squeal or cut out early. A burnt-dust smell that won’t leave after the first days of heat is another good reason. It doesn’t pay for a furnace serviced in the past year that runs right, or for one that has quit heating, which is Furnace Repair work. Once we’ve found a cracked heat exchanger, put the money toward a new furnace. Homes on a heat pump need that service. Book yearly.',
+        body: 'In Melbourne, a visit pays off for a furnace nobody has records on, a house you’ve just moved into, or an old basement unit that has begun to rattle, squeal or cut out early. A burnt-dust smell that won’t leave after the first days of heat is another good reason. It doesn’t pay for a furnace serviced in the past year that runs right, or for one that has quit heating, which is Furnace Repair work. Once we’ve found a cracked heat exchanger, the money is better put toward a new furnace. Homes on a heat pump need that service too, and whatever heats the house, book it yearly.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Melbourne',
-        body: 'Electric heat outnumbers gas in Melbourne, so electric furnaces are a regular stop: elements metered, sequencers proven, terminals checked for loose or browned wire, airflow confirmed. Gas is less common; where a house has it, we check the burners, igniter, flame rod and gas fitting, then the heat exchanger and the vent into the chimney. Houses warmed by a heat pump or baseboard need a different visit.',
+        body: 'Electric heat outnumbers gas in Melbourne, so electric furnaces are a regular stop for us. On those we meter the elements, prove the sequencers, check the terminals for loose or browned wire and confirm airflow. Gas is less common, but where a house has it, we check the burners, igniter, flame rod and gas fitting, then move on to the heat exchanger and the vent into the chimney. Houses warmed by a heat pump or baseboard need a different visit, because they have no furnace for this checklist to cover.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Book Furnace Maintenance With Us',
     whyParagraph:
-      'Small city, old basements, a lot of electric heat: that’s the work in Melbourne. Our people hold licenses and insurance, pass background checks and drug tests, and show you the flat price to approve before we start.',
+      'Work in Melbourne means a small city of old basements and a lot of electric heat. The people we send hold licenses and insurance and pass background checks and drug tests, and they show you the flat price to approve before starting.',
     sharedFaqs: [
       {
         q: 'What will it cost to tune up a furnace in Melbourne?',

@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'After a storm in Mount Carmel, the dead furnace board or heat pump can end up costing more than the outage, so we check for surge damage while we repair whatever the wind broke on your side of the meter. The typical house here went up around 1973, Census figures show, and about two in three are single detached homes. Many still carry their first mast and panel, so a yanked drop can hurt more than it shows. Photographs come first, and you approve a fixed price before we start.',
   emergencyParagraph:
-    'No power in a split-level or apartment off Mount Carmel Tobasco Road means no furnace or cooling, and the sump stops while the yard is still soaking. Anyone who finds a wire down should call 911 and Duke Energy Ohio before ringing us. Storm mornings fill fast, but most callers here still see an electrician the same day, weekends included.',
+    'No power in a split-level or apartment off Mount Carmel Tobasco Road means no furnace or cooling, and the sump stops while the yard is still soaking, so every hour counts. Anyone who finds a wire down should call 911 and Duke Energy Ohio before ringing us, since a downed line is theirs to make safe. Storm mornings fill fast, but most callers here still see an electrician the same day, weekends included.',
   commonIntro:
     'Across the 1960s and 1970s houses and the apartment buildings in the township, these are the storm repairs that come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'Who handles the permit for a storm repair in Mount Carmel?',
-      a: 'Mount Carmel sits in unincorporated Union Township, so electrical work goes through Clermont County Permit Central rather than a city office. We file it, book the inspection and meet the inspector. Emergency work can usually start before the paperwork, but it still has to be filed and passed before the utility reconnects.',
+      a: 'We do. Mount Carmel sits in unincorporated Union Township, so electrical work goes through Clermont County Permit Central rather than a city office, and we file it, book the inspection and meet the inspector. Emergency work can usually start before the paperwork, but it still has to be filed and passed before the utility reconnects.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Mount Carmel',
-        body: 'Your neighbours’ garage lights clicked back on a while ago, and your breaker panel still does nothing. When one house stays out like that, the damage is nearly always on the homeowner’s equipment: the weatherhead, mast, entrance cable, meter box or panel. The utility puts its poles and lines right, owns the meter, and goes no further. If your meter box has pulled away or the mast is leaning, the crew leaves you disconnected until a licensed electrician makes it safe. We photograph it, rebuild it, get it inspected and send the utility what it asks for.',
+        body: 'Your neighbors’ garage lights clicked back on a while ago, and your breaker panel still does nothing. When one house stays out like that, the damage is nearly always on the homeowner’s equipment: the weatherhead, mast, entrance cable, meter box or panel. The utility puts its poles and lines right and owns the meter, but it goes no further. So if your meter box has pulled away or the mast is leaning, the crew leaves you disconnected until a licensed electrician makes it safe. We photograph it, rebuild it, get it inspected and send the utility what it asks for.',
       },
       {
         title: 'Storm Safety Before the Repair in Mount Carmel',
-        body: 'Any line on the ground in a yard or across a driveway should be counted as energised, so stay back and keep the youngsters and the dog inside. A branch lying on a wire belongs to 911 and the utility, not to you or to us. A portable generator lives out on the lawn, far from windows and doors, with the freezer or lamps plugged into it directly. Connecting it to a house outlet or the panel without a transfer switch feeds the street and can kill a lineworker. A main breaker that won’t hold should stay off. Phone in meter damage before the cleanup.',
+        body: 'Any line on the ground in a yard or across a driveway should be counted as energized, so stay back and keep the youngsters and the dog inside. A branch lying on a wire belongs to 911 and the utility, not to you or to us. If you run a portable generator, it lives out on the lawn, far from windows and doors, with the freezer or lamps plugged into it directly, because connecting it to a house outlet or the panel without a transfer switch feeds the street and can kill a lineworker. Inside, a main breaker that won’t hold should stay off. Phone in meter damage before the cleanup starts, so that repair is underway while you clear the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Mount Carmel',
@@ -46,7 +46,7 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is only our house still out after the storm in Mount Carmel?',
-        a: 'Line crews restore the poles and wires, which are theirs, and halt at your meter. A meter enclosure, mast or service cable on the house that the storm mangled stays unhooked until a licensed electrician rebuilds it and the county signs off. Then the meter is reinstalled and we restore breakers in sequence.',
+        a: 'Line crews restore the poles and wires, which are theirs, and halt at your meter. If the storm mangled the meter enclosure, mast or service cable on the house, that equipment is yours, and it stays unhooked until a licensed electrician rebuilds it and the county signs off. Then the meter is reinstalled and we restore breakers in sequence.',
       },
       {
         q: 'What do insurers want to see after storm damage in Mount Carmel?',

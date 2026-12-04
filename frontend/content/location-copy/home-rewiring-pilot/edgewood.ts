@@ -31,7 +31,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Edgewood',
-        body: 'Our readings decide the scope. A room with failing runs, kitchen lines that need splitting, or a handful of two-slot outlets traded for grounded ones is limited work at a limited price. If the house still runs on original cable throughout, or aluminum branch wire shows up on most circuits, a whole-house price sits beside it, with breakers replaced, loads balanced and a bigger panel only where the old one is out of room. You pick. Before calling, reset any GFCI in the garage, baths or outside, and remember a lone dead receptacle is usually just itself.',
+        body: 'Our readings decide the scope. A room with failing runs, kitchen lines that need splitting, or a handful of two-slot outlets traded for grounded ones is limited work at a limited price. If the house still runs on original cable throughout, or aluminum branch wire shows up on most circuits, a whole-house price sits beside it, with breakers replaced, loads balanced and a bigger panel only where the old one is out of room. You pick. Before calling, though, reset any GFCI in the garage, baths or outside, and keep in mind that a lone dead receptacle is usually a fault in that one device rather than in the house wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Edgewood',

@@ -27,11 +27,11 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Norwood',
-        body: 'In Norwood, the work splits by where the lamp lives. Anything screwed to brick or siding runs on household current, which covers porch boxes, a lantern for each unit’s door and a motion head on the back corner. Anything staked in the yard, such as path markers, a riser light or a small uplight under a maple, runs from a 12-volt transformer. Every outdoor piece has to be listed for wet locations, since an indoor lamp mounted outside rusts and shorts within a season or two. LED is all we install. When a lamp quits, a fresh bulb and a glance at the breaker are the first moves.',
+        body: 'In Norwood, the work splits by where the lamp lives. Anything screwed to brick or siding runs on household current, which covers porch boxes, a lantern for each unit’s door and a motion head on the back corner. Anything staked in the yard, such as path markers, a riser light or a small uplight under a maple, runs from a 12-volt transformer. Every outdoor piece has to be listed for wet locations, since an indoor lamp mounted outside rusts and shorts within a season or two. LED is all we install, in both groups. If one of those lamps later quits, a fresh bulb and a glance at the breaker are the first moves.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Norwood',
-        body: 'Houses in Norwood often sit gutter to gutter, so we aim for useful light rather than more of it. The order goes front walk, porch treads, the side slot, every door a household uses, then the yard. Heads tilt down along the path, which keeps glare out of the neighbour’s bedroom and stops that black patch halfway down the side. Lighting at doors and blind corners helps deter unwanted activity and makes icy treads safer. We map the layout together, anchor each fixture, wire it, power up and dim or brighten until it sits right.',
+        body: 'Houses in Norwood often sit gutter to gutter, so we aim for useful light rather than more of it. The order goes front walk, porch treads, the side slot, every door a household uses, then the yard. Heads tilt down along the path, which keeps glare out of the neighbor’s bedroom and still lights that black patch halfway down the side. Lighting at doors and blind corners also helps deter unwanted activity and makes icy treads safer. We map the layout together, anchor each fixture, wire it, power up and dim or brighten until it sits right.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Norwood',

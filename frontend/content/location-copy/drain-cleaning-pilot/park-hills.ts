@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'In Park Hills, houses went up beside Devou Park from the late 1920s on, and most drain calls involve one from that era through the 1950s, set on a sloped lot with mature trees between the foundation and the street. That long lateral is where roots get in. Census figures give a median build year of 1953, and about two in three homes are lived in by their owners. Several apartment buildings share stacks too. You agree to a fixed price before we run a cable.',
+    'In Park Hills, houses went up beside Devou Park from the late 1920s on, and most drain calls involve one from that era through the 1950s, set on a sloped lot with mature trees between the foundation and the street. That long lateral under the trees is where roots get in. Census figures give a median build year of 1953, and about two in three homes are lived in by their owners, while several apartment buildings share stacks between units. Whichever you own, you agree to a fixed price before we run a cable.',
   emergencyParagraph:
     'A blocked main can push sewage up into the basement, and that’s a real danger for little children and anyone with a weakened immune system. The longer it sits, the more drywall and carpet soak in. Leave the toilets, washer and dishwasher idle until the line is open. Most backups get cleared the same day, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Park Hills',
-        body: 'Kitchen pipes in the older houses here collect fat, food scraps and disposal sludge, while bathrooms trap hair and soap film. The line that worries us most, though, is the main, because a long lateral running downhill under old trees is where roots move in. Gurgling toilets with several slow drains at once is the giveaway. In the apartment buildings, one unit’s clog can surface in a neighbor’s sink. On a single slow shower, try a plunger and clear the strainer. Our cleaning opens the full pipe, so water moves freely, clogs stay away longer and the smell goes.',
+        body: 'Kitchen pipes in the older houses here collect fat, food scraps and disposal sludge, while bathrooms trap hair and soap film. The line that worries us most, though, is the main, because a long lateral running downhill under old trees is where roots move in, and gurgling toilets with several slow drains at once are the giveaway. In the apartment buildings, one unit’s clog can surface in a neighbor’s sink. A single slow shower is a smaller matter: try a plunger and clear the strainer. Beyond that, our cleaning opens the full pipe, so water moves freely, clogs stay away longer and the smell goes.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Park Hills',
@@ -37,7 +37,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Park Hills',
-        body: 'Store drain openers make a narrow hole and leave most of the clog behind. They do nothing to roots, which need a cutter or a jetter and a camera to confirm they’re gone. What’s left pools in the low spot and keeps eating the pipe, which is hard on lines in service since the first half of the last century. We clear the buildup mechanically instead, leaving nothing caustic in the line.',
+        body: 'Store drain openers make a narrow hole and leave most of the clog behind, and they do nothing to roots, which need a cutter or a jetter and a camera to confirm they’re gone. The chemical that’s left pools in the low spot and keeps eating the pipe, which is hard on lines in service since the first half of the last century. We clear the buildup mechanically instead, so nothing caustic stays in the line.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Drain Cleaning',

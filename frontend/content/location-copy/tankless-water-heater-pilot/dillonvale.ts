@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale began as a 1940s subdivision by Dillon Builders next to Deer Park, and Census figures still put 73.2% of its homes between 1940 and 1959. The tank in those compact houses sits in the basement on the furnace’s chimney, which a tankless unit isn’t allowed to share. So a switch usually brings a new vent through the foundation and a larger gas line from the meter. Gas heat is the rule here, so service is already in. The price is set before work.',
+    'Dillonvale began as a 1940s subdivision by Dillon Builders next to Deer Park, and Census figures still put 73.2% of its homes between 1940 and 1959. The tank in those compact houses sits in the basement on the furnace’s chimney, which a tankless unit isn’t allowed to share. So a switch usually brings a new vent through the foundation and a larger gas line from the meter. Because gas heat is the rule here, the gas service itself is already in, and the price is set before work.',
   emergencyParagraph:
-    'Leaking heater: the cold valve under it closes first, gas or breaker second. Gas smell: out of the house, no switches, no pilot, and the gas company gets called from the porch. Carbon monoxide alarm: everyone leaves. Babies and older or sick relatives come first. Same day on most calls, weekends included.',
+    'If the heater is leaking, close the cold valve under it first, then the gas or breaker. If you smell gas, get out of the house, touch no switches, leave the pilot alone, and call the gas company from the porch. If a carbon monoxide alarm sounds, everyone leaves. Babies and older or sick relatives come first, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'Tankless work in Dillonvale tends to begin with one of these:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Dillonvale',
-        body: 'Instead of a tank, picture a heater about the size of a carry-on bag bolted to the basement wall, lighting only when a tap runs. Hot water keeps coming through a houseful of showers, and floor space opens up. In a house in Dillonvale the switch turns on fixtures used at once, gas line capacity from the meter, and a place for a vent of its own. If you live alone or as a couple with a working tank, or the gas run would cost more than it’s worth, stick with a tank. Financing is available, and approval brings an instant credit decision.',
+        body: 'Instead of a tank, picture a heater about the size of a carry-on bag bolted to the basement wall, lighting only when a tap runs, so hot water keeps coming through a houseful of showers and floor space opens up. In a house in Dillonvale the switch turns on fixtures used at once, gas line capacity from the meter, and a place for a vent of its own. If you live alone or as a couple with a working tank, or the gas run would cost more than it’s worth, stick with a tank. Where tankless does make sense, financing is available, and approval brings an instant credit decision.',
       },
       {
         title: 'Tankless Water Heater Repair in Dillonvale, and When You Don’t Need It',
-        body: 'Down in a basement in Dillonvale, check two handles and a switch before booking: the gas valve, the cold-water valve and the breaker. Gas units draw power too, so a tripped GFCI or a neighborhood outage halts one. Unscrew and rinse a clogged inlet filter. A dribbling tap often isn’t enough flow for the heater to notice, and cool water for a moment between uses is expected. Phone us when one code returns again and again, the water swings or stays lukewarm, the unit dies mid-shower, ignition or the flame sensor fails, scale builds, or water shows at the valves. Both prices, repair and replacement, come to you.',
+        body: 'Down in a basement in Dillonvale, check two handles and a switch before booking: the gas valve, the cold-water valve and the breaker. Gas units draw power too, so a tripped GFCI or a neighborhood outage halts one just as surely. If the inlet filter is clogged, unscrew it and rinse it. Some things that feel like faults are normal, since a dribbling tap often isn’t enough flow for the heater to notice and cool water for a moment between uses is expected. Phone us when one code returns again and again, the water swings or stays lukewarm, the unit dies mid-shower, ignition or the flame sensor fails, scale builds, or water shows at the valves. Both prices, repair and replacement, come to you.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Dillonvale',
-        body: 'Descaling once a year keeps the heat exchanger working freely. A pump at the service valves sends cleaning solution round the exchanger to strip the minerals that settle in every unit. Next comes the inlet filter, then, on gas models, a look along the vent to where it leaves the foundation and at the condensate drain, then a hot tap upstairs to test flow and temperature. The price is agreed beforehand.',
+        body: 'Descaling once a year keeps the heat exchanger working freely. A pump at the service valves sends cleaning solution around the exchanger to strip the minerals that settle in every unit. Next comes the inlet filter, then, on gas models, a look along the vent to where it leaves the foundation and at the condensate drain, then a hot tap upstairs to test flow and temperature. All of that is covered by a price agreed beforehand.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of what we do in Dillonvale happens in the basements of owner-occupied 1950s houses near Galbraith Road. We’re a family company dating to 1993, our technicians are licensed and insured, and we charge no overtime.',
+      'Most of what we do in Dillonvale happens in the basements of owner-occupied 1950s houses near Galbraith Road. Those homeowners get a family company dating to 1993, technicians who are licensed and insured, and a bill with no overtime charges on it.',
     sharedFaqs: [
       {
         q: 'How much does it cost to go tankless in Dillonvale?',
@@ -50,7 +50,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Will a tankless unit suit my house in Dillonvale?',
-        a: 'It suits a household that often runs a shower, the dishwasher and a sink together, where the gas line and a vent can be done sensibly. A working tank, a small household, or a long new line for a small gain makes a tank swap the better buy. We say that first.',
+        a: 'It suits a household that often runs a shower, the dishwasher and a sink together, where the gas line and a vent can be done sensibly. If you have a working tank, a small household, or a house that would need a long new line for a small gain, a tank swap is the better buy, and we say that before quoting anything else.',
       },
       {
         q: 'What upkeep does a tankless heater need?',

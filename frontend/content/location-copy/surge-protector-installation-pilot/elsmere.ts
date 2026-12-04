@@ -31,16 +31,16 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Elsmere',
-        body: 'Renters, and owners whose only worry is a TV and a laptop, may be perfectly fine with quality strips, and we’ll tell you as much. A panel device in a rental is the landlord’s call and the landlord’s booking. Things change in a house built since 2000 with a heat pump, central air and a kitchen of circuit boards, where a panel device covers the lot and strips stay on the computer. Rule two things out first. Breakers that trip over and over can be a wiring fault, not surges, and a strip that has already absorbed one big jolt might be doing nothing at all.',
+        body: 'Renters, and owners whose only worry is a TV and a laptop, may be perfectly fine with quality strips, and we’ll tell you as much. For renters, a panel device is the landlord’s call and the landlord’s booking anyway. Things change in a house built since 2000 with a heat pump, central air and a kitchen of circuit boards, where a panel device covers the lot and strips stay on the computer. Whichever case yours is, rule two things out first: breakers that trip over and over can be a wiring fault, not surges, and a strip that has already absorbed one big jolt might be doing nothing at all.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Elsmere',
-        body: 'Every install starts with finding an unused space in the panel and a correct mounting spot. A full or failing panel gets explained and priced before anything else, and you choose. Mobile homes get the same panel check as houses. Our electricians work to code and the manufacturer’s instructions, and the permit and inspection are ours to handle where required. Some addresses that mail as Elsmere sit inside Erlanger city limits, so we confirm the city before filing.',
+        body: 'Every install starts with finding an unused space in the panel and a correct mounting spot. If the panel is full or failing, that gets explained and priced before anything else, and you choose, with mobile homes getting the same panel check as houses. Our electricians work to code and the manufacturer’s instructions, and the permit and inspection are ours to handle where required. Since some addresses that mail as Elsmere sit inside Erlanger city limits, we confirm the city before filing.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Surge Protection',
     whyParagraph:
-      'Our licensed, insured electricians look inside the panel first and are honest about what a panel device will miss. They install it to code, you approve the flat price before work, and weekend visits carry no overtime fees.',
+      'Our licensed, insured electricians look inside the panel first and are honest about what a panel device will miss. Once you approve the flat price, they install it to code, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for surge protection in Elsmere?',
@@ -48,7 +48,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'Is every appliance covered once a whole-home surge protector is in?',
-        a: 'No one device does that. A panel unit is at its strongest when the surge comes from outside, the kind of event that ruins a fridge, a furnace board and a TV in one go. It does less when a motor indoors causes the spike, and nothing on cable or network wiring, so keep strips too.',
+        a: 'No one device covers everything. A panel unit is at its strongest when the surge comes from outside, the kind of event that ruins a fridge, a furnace board and a TV in one go. It does less when a motor indoors causes the spike, and it does nothing for cable or network wiring, so keep strips on your electronics too.',
       },
       {
         q: 'Is it safe for me to install a panel surge protector in Elsmere?',

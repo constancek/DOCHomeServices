@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'Linwood’s housing is old, with 82.1% of it built in 1939 or earlier per Census figures, long before home central air. Whatever cooling exists was added afterward, through ducts threaded up closets or an attic air handler, and some houses never got ducts, which leaves new ductwork or ductless heads. Two-family houses are a common sight, often with one condenser per side, and more than half the homes are rented. We put a firm number in writing first, and say so when a repair would do.',
   emergencyParagraph:
-    'Heat lands hardest on a grandparent, a newborn or someone with breathing trouble, and the National Weather Service records roughly 21 days a year at 90F. If a ceiling starts dripping, or the breaker trips again, shut the system down. Our crews do most swaps in Linwood on the day you call, provided the unit is stocked, weekends too.',
+    'Heat lands hardest on a grandparent, a newborn or someone with breathing trouble, and the National Weather Service records roughly 21 days a year at 90F. While you wait for help, watch for warning signs: if a ceiling starts dripping, or the breaker trips again, shut the system down. Our crews do most swaps in Linwood on the day you call, provided the unit is stocked, weekends too.',
   commonIntro:
     'In Linwood, where pre-war singles and two-family houses dominate, these are the signs that a new system beats another repair:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Linwood',
-        body: 'Capacity gets worked out from a load calculation on your own walls, attic and windows; the tag on the departing unit plays no part. Go too big and the compressor kicks on and off, upstairs and downstairs drift apart, and humidity lingers. Old retrofit ductwork in pre-war houses is usually what holds a new system back, so we measure every run and seal leaks before quoting. Indoor coil, furnace and condenser are matched as a set, with the outdoor half leveled and given breathing room. Where ductwork can’t be threaded through, ductless heads fill in. Refrigerant from the old equipment is recovered.',
+        body: 'Capacity gets worked out from a load calculation on your own walls, attic and windows; the tag on the departing unit plays no part. Sizing matters because a system that’s too big makes the compressor kick on and off, lets upstairs and downstairs drift apart, and leaves humidity lingering. In pre-war houses, old retrofit ductwork is usually what holds a new system back, so we measure every run and seal leaks before quoting, and where ductwork can’t be threaded through, ductless heads fill in. The indoor coil, furnace and condenser are matched as a set, with the outdoor half leveled and given breathing room, and refrigerant from the old equipment is recovered.',
       },
       {
         title: 'Financing a New AC in Linwood',
-        body: 'Financing covers a new AC too. You’ll get an instant credit decision when approved and pay nothing extra for settling early. Because the flat-rate price is fixed before anything is pulled from the attic or yard, a breakdown during a hot week gets dealt with that week instead of after a long stretch of saving. Owners of two-family houses in Linwood can put both units’ systems on one agreement.',
+        body: 'Financing covers a new AC too. You’ll get an instant credit decision when approved and pay nothing extra for settling early. Because the flat-rate price is fixed before anything is pulled from the attic or yard, you know exactly what you’re financing, and a breakdown during a hot week gets dealt with that week instead of after a long stretch of saving. Owners of two-family houses in Linwood can put both units’ systems on one agreement.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for AC Installation',

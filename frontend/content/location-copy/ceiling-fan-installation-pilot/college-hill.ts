@@ -27,11 +27,11 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in College Hill',
-        body: 'Match the fan to the house. The early-1900s houses in College Hill have big front rooms that suit long blades, and their high ceilings may need a rod to bring them down. The 1950s and 60s ranches have lower ceilings, where a fan mounted tight keeps blades out of reach of raised hands, and smaller bedrooms that do fine with a compact one. A covered front porch calls for a damp-rated model. Where a single ceiling light is all the room has, pick a fan that includes one, and a stronger mover for a sunny back room.',
+        body: 'Match the fan to the house, because College Hill has two very different kinds. The early-1900s houses have big front rooms that suit long blades, and their high ceilings may need a rod to bring the fan down. The 1950s and 60s ranches have lower ceilings, where a fan mounted tight keeps blades out of reach of raised hands, and smaller bedrooms that do fine with a compact one. A covered front porch calls for a damp-rated model. Where a single ceiling light is all the room has, pick a fan that includes one so the room keeps its light, and choose a stronger mover for a sunny back room.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in College Hill',
-        body: 'Several of these you can sort out. Snug every blade screw and the bracket hidden by the canopy, and if it still shimmies, stick the balance kit’s weights on one blade at a time. Fresh batteries bring most quiet remotes back. A fan that won’t start may have a pull chain left on off or a wall switch flipped down. Move the direction slide when the furnace goes on. Licensed electricians take over for a box with no fan rating, new cable or a switch, a tall plaster ceiling, or a motor that hums, smells of heat or dims other lights. Recessed Lighting is another job we do.',
+        body: 'Several of these you can sort out yourself. Snug every blade screw and the bracket hidden by the canopy, and if it still shimmies, stick the balance kit’s weights on one blade at a time until it settles. Fresh batteries bring most quiet remotes back, and a fan that won’t start may simply have a pull chain left on off or a wall switch flipped down. When the furnace goes on for the season, move the direction slide. Licensed electricians take over for a box with no fan rating, new cable or a switch, a tall plaster ceiling, or a motor that hums, smells of heat or dims other lights. While we’re up there, Recessed Lighting is another job we do.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in College Hill',
@@ -44,7 +44,7 @@ export const collegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to have a ceiling fan installed in College Hill?',
-        a: 'Our price is a flat rate, fixed only after the box has been opened. Four questions decide it, and they are the box’s fitness for a fan, ceiling height, added wire or switch, and a weather-rated porch model. Financing is open to qualifying homeowners and helps when switch or lighting work joins the fan.',
+        a: 'Our price is a flat rate, fixed only after the box has been opened, because whether that box is fit for a fan is the first thing that decides it. Ceiling height, any added wire or switch, and a weather-rated porch model decide the rest. Financing is open to qualifying homeowners and helps when switch or lighting work joins the fan.',
       },
       {
         q: 'Can a fan be hung safely on a tall plaster ceiling?',

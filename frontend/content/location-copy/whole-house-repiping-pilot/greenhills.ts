@@ -12,7 +12,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'I rent out a unit in Greenhills. What do I owe tenants on the plumbing?',
-      a: 'ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they furnish in good and safe working order. When a renter flags rust-colored water or drips that return, keep their note and have the lines looked at. Pipe is our trade, so lease questions stay yours.',
+      a: 'As the landlord you owe working plumbing, since ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they furnish in good and safe working order. When a renter flags rust-colored water or drips that return, keep their note as a record and have the lines looked at. Pipe is our trade, so lease questions stay yours.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tells me a house in Greenhills needs repiping?',
-        a: 'Pay attention to weak flow at all the taps, brown or yellowish water, pipes that knock and rust on any line in view. Drips that keep cropping up in fresh spots are the plainest signal. We look over every run before suggesting new pipe throughout.',
+        a: 'The plainest signal is drips that keep cropping up in fresh spots. Pay attention as well to weak flow at all the taps, brown or yellowish water, pipes that knock and rust on any line in view, since together they point to the whole system aging rather than one bad joint. We look over every run in your house in Greenhills before suggesting new pipe throughout.',
       },
       {
         q: 'How long does a repipe take in Greenhills, and will the water be off?',
@@ -52,7 +52,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'How do you price a whole-house repipe in Greenhills?',
-        a: 'The size of the unit, how many fixtures need supply and which material you choose shape the figure. We come out first, then write down a price for you to approve. Nobody quotes over the phone, and financing is available.',
+        a: 'The size of the unit, how many fixtures need supply and which material you choose shape the figure. Because those vary from one house to the next, nobody quotes over the phone; we come out first, then write down a price for you to approve, and financing is available if you want to spread it out.',
       },
     ],
   },

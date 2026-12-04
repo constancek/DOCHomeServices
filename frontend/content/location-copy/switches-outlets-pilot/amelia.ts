@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'The village of Amelia was dissolved in 2019, yet most houses there are young. Census figures put the median one at 1995, with roughly four in ten finished since 2000, and close to four in ten households rent. Newer places here mostly want GFCIs where code asks, USB ports, or a separate line for a garage bench. Apartment complexes route outlet trouble through the office. We meter the receptacle, trace its circuit and check the panel, own up when a reset did it, and lock the price before work.',
+    'The village of Amelia was dissolved in 2019, yet most houses there are young. Census figures put the median one at 1995, with roughly four in ten finished since 2000, and close to four in ten households rent. With wiring that recent, newer places here mostly want additions rather than repairs: GFCIs where code asks, USB ports, or a separate line for a garage bench. In the apartment complexes, outlet trouble goes through the office. Either way, we meter the receptacle, trace its circuit and check the panel, own up when a reset did it, and lock the price before work.',
   emergencyParagraph:
-    'Around Amelia, a receptacle letting off smoke, a switch that flashes, a plug fused into the wall, or a jolt from a metal plate should be phoned in at once. Throw that breaker only if you’re on dry ground. When flames or smoke show, leave first and ring 911. Most calls get same-day service, weekends too.',
+    'Around Amelia, a receptacle letting off smoke, a switch that flashes, a plug fused into the wall, or a jolt from a metal plate should be phoned in at once, since each one means heat or current is going where it shouldn’t. While you wait, throw that breaker only if you’re standing on dry ground, and when flames or smoke show, leave first and ring 911. Most calls get same-day service, weekends too.',
   commonIntro:
     'Between the newer subdivisions and the apartment complexes, Amelia keeps us busy with these.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Amelia',
-        body: 'Houses built in Amelia since the 1990s mostly arrived with GFCIs in the baths, kitchen and garage, though a basement finished later or a patio receptacle added by a previous owner may have skipped them. Here’s the principle. The device tallies current going out against current returning, and when the totals split, it treats the gap as current crossing a person and drops the power. It never senses water; water is merely the commonest way that stray path forms. Code expects them in kitchens, bathrooms, garages, basements and outdoors. USB ports suit a teenager’s room or a breakfast nook.',
+        body: 'Houses built in Amelia since the 1990s mostly arrived with GFCIs in the baths, kitchen and garage, though a basement finished later or a patio receptacle added by a previous owner may have skipped them. The way the device works explains why those spots matter. It tallies current going out against current returning, and when the totals split, it treats the gap as current crossing a person and drops the power. It never senses water; water is merely the commonest way that stray path forms, which is why code expects them in kitchens, bathrooms, garages, basements and outdoors. USB ports are a convenience upgrade rather than a safety one, and they suit a teenager’s room or a breakfast nook.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Amelia',
-        body: 'In Amelia, a fair number of silent outlets wake up without a service call. Hunt for the GFCIs, normally in a bath, the garage or along an outside wall, and press whichever reset popped, because one can protect receptacles across the house. Scan the breaker rows for a handle that jumped. Work the wall switches as well, since one may feed the outlet. Renters can run through every step before phoning the office. A USB port or a smart switch upgrades things; it doesn’t repair them. Heat, buzzing, scorch marks, sparks, or a breaker that won’t stay put mean electrician work.',
+        body: 'In Amelia, a fair number of silent outlets wake up without a service call. Hunt for the GFCIs, normally in a bath, the garage or along an outside wall, and press whichever reset popped, because one can protect receptacles across the house. Then scan the breaker rows for a handle that jumped, and work the wall switches as well, since one may feed the outlet. Renters can run through every step before phoning the office. Heat, buzzing, scorch marks, sparks, or a breaker that won’t stay put are a different matter and mean electrician work. A USB port or a smart switch upgrades things, but it doesn’t repair them.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Amelia',
-        body: 'Before adding outlets or a garage line in Amelia, we test the panel and the wiring feeding it. A panel without spare capacity gets Electrical Panel Replacement priced as its own item, and Home Rewiring is quoted the same way if the wiring falls short. You make the call. All of it meets code, and Clermont County receives the permit request whenever one is required.',
+        body: 'Before adding outlets or a garage line in Amelia, we test the panel and the wiring feeding it, since new circuits are only as sound as what supplies them. A panel without spare capacity gets Electrical Panel Replacement priced as its own item, and Home Rewiring is quoted the same way if the wiring falls short, so you decide on each one separately. All of it meets code, and Clermont County receives the permit request whenever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Switches and Outlets',

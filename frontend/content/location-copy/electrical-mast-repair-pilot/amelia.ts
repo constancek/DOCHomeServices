@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia is a young place. Census figures show half its homes were built in 1995 or later, and over four in ten after the turn of the century. Masts that new seldom wear out on their own; they get wrenched sideways when a branch drops into the overhead wires. About a quarter of homes are in bigger apartment buildings, where management arranges repairs. At a house, we follow the connection from weatherhead to meter and settle the price with you before starting.',
+    'Amelia is a young place. Census figures show half its homes were built in 1995 or later, and over four in ten after the turn of the century. Masts that new seldom wear out on their own, so when one fails here it has usually been wrenched sideways by a branch dropping into the overhead wires. About a quarter of homes are in bigger apartment buildings, where management arranges repairs. At a house, we follow the connection from weatherhead to meter to find everything the pull disturbed, and settle the price with you before starting.',
   emergencyParagraph:
     'If the mast hangs off the siding, the weatherhead is shooting sparks or half the outlets have quit, pick up the phone. Never walk toward a line lying in the grass; it could be live, so tell Duke Energy Ohio and wait back. For the house side, we come out the same day on most calls across Amelia, weekends included.',
   commonIntro:
@@ -29,15 +29,15 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Amelia',
-        body: 'Newer houses usually get away with a targeted fix. A slack strap gets replaced, a weatherhead gets a fresh seal or lifted flashing is redone, and the rest stays. Once a mast has bowed, rusted or been crushed by a limb, we put up a new one. Conductors with split or chalky insulation are replaced no matter how young the house is. Plenty of panels and meter sockets in Amelia are in decent shape, but we still check them, and the cable, before sizing up a replacement for that house. If more circuits or home rewiring are on your list, we can plan them together.',
+        body: 'Newer houses usually get away with a targeted fix: a slack strap gets replaced, a weatherhead gets a fresh seal or lifted flashing is redone, and the rest stays. The picture changes once a mast has bowed, rusted or been crushed by a limb, and then we put up a new one. Conductors with split or chalky insulation are replaced no matter how young the house is. Plenty of panels and meter sockets in Amelia are in decent shape, but we still check them, and the cable, before sizing up a replacement for that house. If more circuits or home rewiring are on your list, we can plan them together with the mast work.',
       },
       {
         title: 'Storm Damage to Service Masts in Amelia',
-        body: 'Weather, not age, is behind most of the mast repairs we do in Amelia. When a falling branch snags the overhead drop, its pull lands on the pipe at your roof, and that pipe gives long before the pole. Season after season of hard wind can tilt it. It becomes a repair once the gasket around the roof opening splits or the clamp on the drop works free, since rain gets in and Duke won’t reconnect until the house side is right. Storm damage to your side is something to raise with your insurer, not the utility. Once the wind drops, look up at the mast from the driveway.',
+        body: 'Weather, not age, is behind most of the mast repairs we do in Amelia. When a falling branch snags the overhead drop, its pull lands on the pipe at your roof, and that pipe gives long before the pole; season after season of hard wind can tilt it as well. It becomes a repair once the gasket around the roof opening splits or the clamp on the drop works free, since rain gets in and Duke won’t reconnect until the house side is right. Storm damage to your side is something to raise with your insurer, not the utility. Once the wind drops, look up at the mast from the driveway so a lean or a loose clamp gets caught early.',
       },
       {
         title: 'The Utility’s Side and Yours in Amelia',
-        body: 'The Duke Energy Ohio side covers the wires from the pole up to where they’re fastened to your house, plus the meter. Everything after that point, from the mast pipe and weatherhead down through the riser and its conductors to the meter box, is yours. Duke disconnects, we finish in a single day on most jobs, an inspector approves the work and Duke reconnects. We request the inspection as soon as you book.',
+        body: 'The Duke Energy Ohio side covers the wires from the pole up to where they’re fastened to your house, plus the meter. Everything after that point, from the mast pipe and weatherhead down through the riser and its conductors to the meter box, is yours, so the job passes back and forth: Duke disconnects, we finish in a single day on most jobs, an inspector approves the work and Duke reconnects. To keep that handoff quick, we request the inspection as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Amelia Choose Us for Mast Repair',

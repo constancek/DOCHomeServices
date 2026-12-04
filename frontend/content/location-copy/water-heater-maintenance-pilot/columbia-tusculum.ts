@@ -27,7 +27,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Columbia-Tusculum',
-        body: 'Grit is the first job. Whatever minerals come through the pipes sink and pack down on the tank floor, so the burner or lower element warms a crust before it warms your water. A full drain and flush clears it. Next, the anode rod gets unscrewed and inspected; it’s there to rust so the steel doesn’t, and if little is left we quote a fresh one. We trip the relief valve by hand and see where its drain line runs. Gas: burner, pilot, vent, fitting. Electric: elements, thermostats. Pre-1940 basements get their shutoff and supply lines tested. Every repair waits for a yes from you.',
+        body: 'Grit is the first job. Whatever minerals come through the pipes sink and pack down on the tank floor, so the burner or lower element warms a crust before it warms your water, and a full drain and flush clears it. Next, the anode rod gets unscrewed and inspected; it’s there to rust so the steel doesn’t, and if little is left we quote a fresh one. We trip the relief valve by hand and see where its drain line runs. On a gas heater we check the burner, pilot, vent and fitting, and on an electric one the elements and thermostats. Pre-1940 basements get their shutoff and supply lines tested as well. Every repair waits for a yes from you.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Columbia-Tusculum',
-        body: 'Gas service is common in Columbia-Tusculum, so a typical checklist includes the burner, pilot and vent next to the flush and anode. Electric tanks get an element and thermostat test instead. Tankless heaters get descaled: a pump pushes cleaning solution around the heat exchanger loop, and we rinse the inlet screen. Tankless might suit a remodel some day; we’ll answer questions and leave it there.',
+        body: 'Gas service is common in Columbia-Tusculum, so a typical checklist includes the burner, pilot and vent next to the flush and anode. Electric tanks get an element and thermostat test instead. Tankless heaters get descaled: a pump pushes cleaning solution around the heat exchanger loop, and we rinse the inlet screen. If you’re on a tank and wondering whether tankless might suit a remodel some day, we’ll answer questions and leave it there.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Basements from before 1940 sit a few streets from houses built after 2000 here, and we service both. Licensed, insured technicians with background checks and drug tests, a price before work, and right or you don’t pay.',
+      'Basements from before 1940 sit a few streets from houses built after 2000 here, and we service both. Our technicians are licensed, insured, background-checked and drug-tested, you get a price before work, and if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Columbia-Tusculum?',

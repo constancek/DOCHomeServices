@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Repiping in Mason is rarely about rusted steel. Census figures put the typical house here at 1996, deep in the subdivision boom, so our calls tend to involve polybutylene giving way at its crimp fittings, or a house that has sprung a third or fourth leak in unrelated rooms. The handful of older places near the original town center are the exception, where galvanized may still linger. About four in five homes are owner-occupied. Our plumber maps the supply network, and you okay the scope and figure on paper first.',
+    'Repiping in Mason is rarely about rusted steel. Census figures put the typical house here at 1996, deep in the subdivision boom, so our calls tend to involve polybutylene giving way at its crimp fittings, or a house that has sprung a third or fourth leak in unrelated rooms. The handful of older places near the original town center are the exception, where galvanized may still linger. About four in five homes are owner-occupied, so it’s usually the person living there who calls, and our plumber maps the supply network before you okay the scope and figure on paper.',
   commonIntro:
     'From the newer subdivisions to the older blocks around the town center, these four symptoms come up most in Mason:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mason',
-        body: 'We trace the network from the shutoff valve out to the farthest hose bib before saying anything. Where a single stretch has failed and everything around it is sound copper, we replace that stretch and leave the rest. Leaks popping up in new places, deep corrosion, or a house plumbed end to end in polybutylene point toward replacing everything instead. Additions and remodels are a natural moment to switch. Either route, the price is set in writing, and the crew waits for your signature before touching anything.',
+        body: 'We trace the network from the shutoff valve out to the farthest hose bib before saying anything. Where a single stretch has failed and everything around it is sound copper, we replace that stretch and leave the rest. Leaks popping up in new places, deep corrosion, or a house plumbed end to end in polybutylene point toward replacing everything instead, and if an addition or remodel is already opening walls, that is a natural moment to make the switch. Either route, the price is set in writing, and the crew waits for your signature before touching anything.',
       },
       {
         title: 'Living at Home During a Repipe in Mason',
@@ -40,7 +40,7 @@ export const mason: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers walk the whole network before pricing, route replacement lines to match how the house was framed, size copper or PEX for its fixtures, test every connection under pressure and vacuum up. Your signature comes first.',
+      'Licensed plumbers walk the whole network before pricing, so the plan covers every line in the house. Replacement lines are routed to match how the house was framed and sized in copper or PEX for its fixtures, every connection is tested under pressure, and the crew vacuums up. Your signature comes first.',
     sharedFaqs: [
       {
         q: 'What should make me suspect my house in Mason needs a repipe?',
@@ -52,7 +52,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'How do you arrive at a price for repiping in Mason?',
-        a: 'Square footage, how many sinks, tubs, toilets and appliances the lines serve, and copper versus PEX are what move the number. We skip phone guesses. After seeing the plumbing we put the figure on paper for you to accept, and financing is an option.',
+        a: 'Square footage, how many sinks, tubs, toilets and appliances the lines serve, and copper versus PEX are what move the number. Those details only show up in person, so we skip phone guesses: after seeing the plumbing we put the figure on paper for you to accept, and financing is an option.',
       },
     ],
   },

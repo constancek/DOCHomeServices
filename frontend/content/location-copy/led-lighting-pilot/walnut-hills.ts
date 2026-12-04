@@ -27,7 +27,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Walnut Hills',
-        body: 'For pre-war rooms in Walnut Hills, going over to LED means keeping the plaster and woodwork character while getting enough light to read by. A warm lamp in a period globe looks right, and a murky room usually wants another fixture rather than a harsher bulb. Our visit runs in order, studying how the room is used, proposing fittings and positions, mapping the wiring, installing, then checking brightness and code. A diode emits light from a semiconductor junction instead of baking a filament, so far less power becomes heat and the lamp outlives its predecessors. First, a fresh bulb and a glance at the breaker settle the simple cases.',
+        body: 'For pre-war rooms in Walnut Hills, going over to LED means keeping the plaster and woodwork character while getting enough light to read by. A warm lamp in a period globe looks right, and a murky room usually wants another fixture rather than a harsher bulb. LED earns its place in these rooms because a diode emits light from a semiconductor junction instead of baking a filament, so far less power becomes heat and the lamp outlives its predecessors. Our visit runs in order, studying how the room is used, proposing fittings and positions, mapping the wiring, installing, then checking brightness and code. Before any of that, a fresh bulb and a glance at the breaker settle the simple cases.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Walnut Hills',
@@ -35,7 +35,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Walnut Hills',
-        body: 'Plaster walls and old woodwork look their best at about 2700K in Walnut Hills, the amber tone a parlour or bedroom was built around. Bathrooms and the kitchen suit 3000K, and over a cutting board a high-CRI lamp is what keeps tomatoes red rather than brownish. Bluish light can stay in the cellar by the workbench. Put a dimmer rated for LED wherever evenings call for lower light.',
+        body: 'Plaster walls and old woodwork look their best at about 2700K in Walnut Hills, the amber tone a parlor or bedroom was built around. Bathrooms and the kitchen suit 3000K, and over a cutting board a high-CRI lamp is what keeps tomatoes red rather than brownish. The bluish light can stay in the cellar by the workbench, where seeing detail matters more than mood. Wherever evenings call for lower light, put in a dimmer rated for LED.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const walnutHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will LED lighting run me in Walnut Hills?',
-        a: 'Hardware is the cheap part these days. Most of the bill is labour plus wiring, meaning ceiling cans, cabinet strips, an added circuit or dimmers that have to go. We fix one flat figure before work, driven by how many fittings, how fiddly the install is and which style you choose. Qualifying homeowners can finance it.',
+        a: 'Most of what LED lighting runs you in Walnut Hills is labor plus wiring, since hardware is the cheap part these days. That labor covers ceiling cans, cabinet strips, an added circuit or dimmers that have to go. We fix one flat figure before work, driven by how many fittings you want, how fiddly the install is and which style you choose, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do my new bulbs strobe on an old dimmer?',
@@ -52,7 +52,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Which colour of LED suits a parlour versus a kitchen?',
-        a: 'Give the parlour and bedrooms something amber, near 2700K, which flatters old plaster. A kitchen wants crisper light, 3000K being the usual pick there and in a bathroom, with a high-CRI lamp so food keeps its true colour. Cold, bluish light is for a garage bench, and dimmers soften the living rooms at night.',
+        a: 'Give the parlor and bedrooms something amber, near 2700K, which flatters old plaster, and put those living rooms on dimmers to soften them at night. A kitchen wants crisper light, 3000K being the usual pick there and in a bathroom, with a high-CRI lamp so food keeps its true color. Cold, bluish light is for a garage bench.',
       },
     ],
   },

@@ -31,7 +31,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in North Avondale',
-        body: 'Steep and tall is the combination that makes a homeowner’s ladder a bad idea, and in North Avondale, our crew handles every rung and roof edge. We call off roof work while ice sits on the shingles, so getting on the schedule early helps. The National Weather Service pegs the typical first freeze around October 25, and our November dates go fast. Expect a consultation with a quote, then a design for your approval, then the hanging, with each fastener placed to survive winter storms. A single day covers most homes.',
+        body: 'Steep and tall is the combination that makes a homeowner’s ladder a bad idea, and in North Avondale, our crew handles every rung and roof edge. Timing matters as much as height. We call off roof work while ice sits on the shingles, and the National Weather Service pegs the typical first freeze around October 25, so getting on the schedule early helps, especially since our November dates go fast. Expect a consultation with a quote, then a design for your approval, then the hanging, with each fastener placed to survive winter storms. A single day covers most homes.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in North Avondale',
@@ -52,7 +52,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'Is hiring a crew for holiday lights worth it in North Avondale?',
-        a: 'Mostly it comes down to two things. Nobody in your household climbs a tall, steep roof in December, and the display disappears in January without you lifting a finger. We also plan circuits and GFCI protection with the layout, so the porch and eaves stay bright.',
+        a: 'For most households it is, and it comes down to two things: nobody in your house has to climb a tall, steep roof in December, and the display disappears in January without you lifting a finger. We also plan circuits and GFCI protection with the layout, so the porch and eaves stay bright.',
       },
     ],
   },

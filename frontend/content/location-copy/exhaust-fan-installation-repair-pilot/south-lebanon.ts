@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in South Lebanon',
-        body: 'In the open layouts of the newer houses here, steam, heat and grease from the stove drift straight into the family room and land on cabinets and counters. Some ranges shipped with a hood that just filters and returns the air. We repair kitchen exhaust fans, put in new ones where the old have failed and duct them outside wherever the framing permits, keeping the kitchen pleasant on a busy night and easier to wipe down.',
+        body: 'In the open layouts of the newer houses here, steam, heat and grease from the stove drift straight into the family room and land on cabinets and counters. Some ranges shipped with a hood that only filters the air and blows it back into the room, so the moisture and cooking smell stay in the house. We repair kitchen exhaust fans, put in new ones where the old have failed and duct them outside wherever the framing permits, which keeps the kitchen pleasant on a busy night and easier to wipe down afterward.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Exhaust Fans',
@@ -44,7 +44,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of exhaust fan work in South Lebanon?',
-        a: 'Tracing the airflow comes first, and the flat rate after that. Reaching the wiring, the length of duct, the fan model you settle on and any repair to the outside vent push it up or down. Qualifying homeowners can take financing.',
+        a: 'The price is set by reaching the wiring, the length of duct, the fan model you settle on and any repair to the outside vent, each of which can push it up or down. We trace the airflow first so we know which of those apply, then give you the flat rate, and qualifying homeowners can take financing.',
       },
       {
         q: 'How much time does a new bathroom fan take to install?',

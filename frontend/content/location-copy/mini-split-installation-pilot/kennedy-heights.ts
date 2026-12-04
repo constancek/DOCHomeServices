@@ -27,11 +27,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Kennedy Heights, and Where It Doesn’t',
-        body: 'Kennedy Heights has a lot of houses where ductless is the practical route, with nothing upstairs to tie into and no clean way to add it. Finished attics and back additions belong in the same group, as does a room someone wants on its own setting. The answer flips when central air already cools the house and one room lags behind it; a blocked return, a filter gone gray or a loose joint in the ductwork is often the culprit, and we rule that out first. Rooms used now and then can keep a window unit. A failing central AC may be better money spent through AC Installation & Replacement.',
+        body: 'Kennedy Heights has a lot of houses where ductless is the practical route, with nothing upstairs to tie into and no clean way to add it. Finished attics and back additions belong in the same group, as does a room someone wants on its own setting. The answer flips when central air already cools the house and one room lags behind it, because a blocked return, a filter gone gray or a loose joint in the ductwork is often the culprit, and we rule that out first. Rooms used now and then can keep a window unit, and when the central AC itself is failing, the money may be better spent through AC Installation & Replacement.',
       },
       {
         title: 'Choosing the Right Mini-Split in Kennedy Heights',
-        body: 'Upstairs bedrooms in these houses often share one outdoor unit on a multi-zone system, with a head in each room; a single room needs only single-zone. Room by room, we calculate how much summer heat each space picks up, since a head sized too big cools in bursts and leaves things damp. The heads hang high on a wall where drapes won’t block them. A side yard usually has room for a pad, or a bracket can hold the unit off the ground. Line set and drain go out through a small hole under a cover. Older panels sometimes need work before the new circuit goes in.',
+        body: 'Upstairs bedrooms in these houses often share one outdoor unit on a multi-zone system, with a head in each room, while a single room needs only single-zone. Either way, we calculate room by room how much summer heat each space picks up, since a head sized too big cools in bursts and leaves things damp. Each head hangs high on a wall where drapes won’t block it, and outside, a side yard usually has room for a pad, or a bracket can hold the unit off the ground. Between the two, the line set and drain go out through a small hole under a cover. Before the new circuit goes in, we look at the panel, because older ones sometimes need work first.',
       },
       {
         title: 'Financing a Mini-Split in Kennedy Heights',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a mini-split cost in Kennedy Heights?',
-        a: 'Once we’ve looked at the rooms, you get a flat rate, and nothing starts until you say yes. Heads, zones, the line set route through an older house, circuit or panel work and the mounting all shape it. Financing can spread the cost out.',
+        a: 'Once we’ve looked at the rooms, you get a flat rate, and nothing starts until you say yes. That rate is shaped by the number of heads and zones, the line set route through an older house, any circuit or panel work and the mounting. Financing can spread the cost out.',
       },
       {
         q: 'How long does it take to install a mini-split in Kennedy Heights?',

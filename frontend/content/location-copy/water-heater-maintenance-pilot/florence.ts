@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Census figures date the median home in Florence to 1972, and 51.2% of households rent, so the work splits two ways. Houses from the 1960s and 1970s often keep the heater in a garage or utility room, where a visit is a quick rinse, an anode look and a relief test. Apartment and condo buildings give each unit a closet heater standing in a pan, scheduled through the owner or manager. Price comes first, and we’ll tell you when a heater isn’t worth servicing.',
+    'Census figures date the median home in Florence to 1972, and 51.2% of households rent, so the work splits two ways. Houses from the 1960s and 1970s often keep the heater in a garage or utility room, where a visit is a quick rinse, an anode look and a relief test. Apartment and condo buildings give each unit a closet heater standing in a pan, scheduled through the owner or manager. In either setting the price comes first, and we’ll tell you when a heater isn’t worth servicing.',
   commonIntro:
     'Here’s what usually gets a working heater in Florence booked for a tune-up:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Florence the visit is money well spent on a garage or closet heater that heats fine but has never had its silt rinsed out, on a condo picked up without paperwork, on a tank whose popping is brand new, and for owners running several units in one complex. It’s money wasted on a shell already weeping, since only a new heater cures that, and on a tank delivering rust-tinted water or plainly at retirement age; that cash belongs to the replacement. Anyone handy may bleed a pail or so off between our visits. Our advice there is a single annual service.',
+        body: 'In Florence the visit is money well spent on a garage or closet heater that heats fine but has never had its silt rinsed out, on a condo picked up without paperwork, on a tank whose popping is brand new, and for owners running several units in one complex. It’s money wasted on a shell that is already weeping, since only a new heater cures that, and the same goes for a tank delivering rust-tinted water or plainly at retirement age, where that cash belongs to the replacement. Anyone handy may bleed a pail or so off between our visits, and with that habit in place our advice is a single annual service.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Florence',
-        body: 'Heating in Florence splits close to evenly between gas and electric, so we see both kinds of tank. A gas tank gets the drain and anode pull plus a burner and flue inspection; an electric tank gets the drain and anode pull plus element and thermostat readings. Tankless units are descaled with a cleaning solution circulated through the heat exchanger, and the inlet filter is cleaned. Tankless gets one mention when a tank is due, no sales pitch.',
+        body: 'Heating in Florence splits close to evenly between gas and electric, so we see both kinds of tank. A gas tank gets the drain and anode pull plus a burner and flue inspection, and an electric tank gets the drain and anode pull plus element and thermostat readings. Tankless units are descaled with a cleaning solution circulated through the heat exchanger, and the inlet filter is cleaned. When a tank is due for replacement, we mention tankless once, with no sales pitch.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to service a water heater in Florence?',
-        a: 'You get one flat price before work starts. What moves it: tank or tankless, gas or electric, and whether the heater sits in an open garage or a tight closet behind a washer. Landlords get a single quote covering every unit on the visit. Weekends cost the same as weekdays.',
+        a: 'You get one flat price before work starts. It moves with whether the heater is tank or tankless, gas or electric, and whether it sits in an open garage or a tight closet behind a washer. Landlords get a single quote covering every unit on the visit, and weekends cost the same as weekdays.',
       },
       {
         q: 'How often does a water heater in Florence need maintenance?',

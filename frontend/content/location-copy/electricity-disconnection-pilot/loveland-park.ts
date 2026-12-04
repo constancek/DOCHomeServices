@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'After the utility cuts a house off in Loveland Park, nothing comes back until our licensed electrician has mended the owner’s side and an inspector has, nearly always, approved it. Census figures date the median home to 1990, yet close to two in five predate 1960, many on the old wooded river lots, and those keep original panels and thin grounding. Newer homes more often go dark when a limb lands on the drop or a remodel flunks inspection. We name the cause, then a written figure.',
+    'After the utility cuts a house off in Loveland Park, nothing comes back until our licensed electrician has mended the owner’s side and an inspector has, nearly always, approved it. Census figures date the median home to 1990, yet close to two in five predate 1960, many on the old wooded river lots, and those keep original panels and thin grounding. Newer homes more often go dark when a limb lands on the drop or a remodel flunks inspection. Whichever kind of house you have, we name the cause first, then give you a written figure.',
   emergencyParagraph:
-    'A dark house means no furnace or air conditioning and an idle sump pump. Give a meter box torn off the siding plenty of room. For a fallen line in Loveland Park, ring 911 and Duke Energy Ohio first, and keep kids and pets indoors. Most calls get an electrician at the door that day, weekends too.',
+    'A dark house means no furnace or air conditioning and an idle sump pump, so most calls get an electrician at the door that day, weekends too. While you wait, give a meter box torn off the siding plenty of room. For a fallen line in Loveland Park, ring 911 and Duke Energy Ohio first, and keep kids and pets indoors.',
   commonIntro:
     'Whichever side of the county line your street is on, the reasons power stays off in Loveland Park tend to be these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lovelandPark: LocationServiceCopy = {
     },
     {
       q: 'Is storm damage to my meter box the utility’s problem in Loveland Park?',
-      a: 'Seldom. That meter marks the dividing line. Wires reaching the house and the meter itself are the utility’s, while the box holding it is yours, which startles almost everybody, as are mast, weatherhead, attachment hardware and panel. Damage on your side becomes an insurance question, never a utility fix.',
+      a: 'Seldom. The meter marks the dividing line. Wires reaching the house and the meter itself are the utility’s, while the box holding the meter is yours, which startles almost everybody, along with the mast, weatherhead, attachment hardware and panel. Damage on your side becomes an insurance question, never a utility fix.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Loveland Park',
-        body: 'With your house dark, our electrician traces everything, from riser, weatherhead and drop attachment along the roofline, past the cable on the siding, to socket, breakers, ground rods and bonding jumpers. Those results show whether a riser, a socket or the panel failed, and which permit fits. Your inspector depends on whether you live in Deerfield or Symmes Township, and we handle that for you. Grounding gets raised to today’s code since it draws close scrutiny. That inspection request leaves with the same booking. When the meter returns, breakers wake singly and notes on anything to watch stay with you.',
+        body: 'With your house dark, our electrician traces everything, from the riser, weatherhead and drop attachment along the roofline, past the cable on the siding, to the socket, breakers, ground rods and bonding jumpers. Those results show whether a riser, a socket or the panel failed, and that in turn decides which permit fits. Your inspector depends on whether you live in Deerfield or Symmes Township, and we handle that for you, sending the inspection request with the same booking. Grounding gets raised to today’s code, since it draws close scrutiny. When the meter returns, we wake the breakers one at a time, and you keep our notes on anything to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Loveland Park',
-        body: 'Crews tag a service when they find a hazard, and after storms in Loveland Park that tends to mean exposed conductors, a ruined panel or no grounding at all. Read the tag as a firm order to keep power off. Hauling off the branch or covering the damage won’t clear it; repairing the actual fault and passing inspection will. Hold on to whatever was hung on your door, because it tends to spell out the reason and shortens our search. Leave a locked or pulled meter alone. Interfering with it breaks Ohio criminal law, and it could energise wiring already ruled unsafe.',
+        body: 'Crews tag a service when they find a hazard, and after storms in Loveland Park that tends to mean exposed conductors, a ruined panel or no grounding at all. Read the tag as a firm order to keep power off. Hauling off the branch or covering the damage won’t clear it; repairing the actual fault and passing inspection will. Hold on to whatever was hung on your door, because it tends to spell out the reason and shortens our search. Leave a locked or pulled meter alone, since interfering with it breaks Ohio criminal law and could energize wiring already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Loveland Park',
-        body: 'One of the older river-lot houses left closed up for months gets a slower look, since its panel and grounding may trail well behind code. A brief inspection may settle things, or the panel may have to go, and you hear which once we’ve looked. Labour, permit and inspection hardly move between a straight refit and a correctly sized new service, so both get quoted.',
+        body: 'One of the older river-lot houses left closed up for months gets a slower look, since its panel and grounding may trail well behind code. A brief inspection may settle things, or the panel may have to go, and you hear which once we’ve looked. Because labor, permit and inspection hardly move between a straight refit and a correctly sized new service, we quote both so you can weigh them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Disconnection Repair',

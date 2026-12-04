@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'In Elmwood Place, lighting a house means working shoulder to shoulder with the house next door. The village was laid out in 1875 and squeezes its homes onto small lots off Vine Street and Township Avenue. Census figures put roughly six homes in ten before 1940, often tall with steep roofs and slim gaps on each side, and two-families and small multi-unit buildings are common. Most households rent. We check the house and the gap beside it, find the outdoor receptacles, test the circuits and agree a price before climbing.',
+    'In Elmwood Place, lighting a house means working shoulder to shoulder with the house next door. The village was laid out in 1875 and squeezes its homes onto small lots off Vine Street and Township Avenue. Census figures put roughly six homes in ten before 1940, often tall with steep roofs and slim gaps on each side, and two-families and small multi-unit buildings are common, with most households renting. Before climbing, we check the house and the gap beside it, find the outdoor receptacles, test the circuits and agree a price.',
   commonIntro:
     'Across Elmwood Place, close-set lots and tall prewar fronts lead to these four requests.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Elmwood Place',
-        body: 'Prewar wiring never pictured a lit roofline, so the display is split between circuits and every outdoor run gets GFCI protection. Plugs and joints are weather-rated for the roughly 100 nights a year at or below freezing that NOAA counts here. If you spot a cracked socket, unplug that strand and call. Repairs during the season are ours, and the takedown date is set at booking.',
+        body: 'Prewar wiring never pictured a lit roofline, so the display is split between circuits and every outdoor run gets GFCI protection. Plugs and joints are weather-rated as well, since NOAA counts roughly 100 nights a year at or below freezing here. If you spot a cracked socket while the lights are up, unplug that strand and call, because repairs during the season are ours. The takedown date is set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'How early should holiday lights be booked in Elmwood Place?',
-        a: 'Earlier is better. The calendar fills from November, and ice on the roof makes the work unsafe. Most homes are a single day to install, and the removal is scheduled during that same call, so the lights leave in January without you having to follow up.',
+        a: 'Earlier is better, because the calendar fills from November and ice on the roof makes the work unsafe once winter sets in. Most homes in Elmwood Place take a single day to install, and the removal is scheduled during that same call, so the lights leave in January without you having to follow up.',
       },
       {
         q: 'Is it worth paying for a professional holiday light install in Elmwood Place?',

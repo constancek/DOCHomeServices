@@ -31,7 +31,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It’s money well spent on a system with no paperwork, a house you closed on this winter, a drain that has overflowed, a new rattle from the yard, or a back room that never quite cools. A landlord with a rental house or two can get them done before tenants call. It’s money wasted on equipment someone serviced last spring that runs without complaint. Warm air or frosted pipes mean AC Repair is the visit to book. A system we’ve already said is finished deserves AC Installation & Replacement, not a cleaning. Window units don’t need a technician.',
+        body: 'It’s money well spent on a system with no paperwork, a house you closed on this winter, a drain that has overflowed, a new rattle from the yard, or a back room that never quite cools. A landlord with a rental house or two can get them done before tenants call. It’s money wasted on equipment someone serviced last spring that runs without complaint. Warm air or frosted pipes call for an AC Repair visit rather than a tune-up, and a system we’ve already said is finished deserves AC Installation & Replacement, not a cleaning. Window units don’t need a technician.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Cleves',
@@ -44,11 +44,11 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will an AC tune-up cost me in Cleves?',
-        a: 'A flat price, given before the work. Central air or heat pump matters, as does reaching the gear; an air handler in a cramped corner takes longer than one in an open basement. Anything worn gets quoted separately, and nothing goes in until you approve it.',
+        a: 'The price is flat and given before any work. What it comes to depends on central air versus heat pump and on reaching the gear, since an air handler squeezed into a cramped corner takes longer than one in an open basement. Anything worn that we find is quoted on its own, and nothing goes in until you approve it.',
       },
       {
         q: 'How often does central air need servicing, and when?',
-        a: 'Once a year, and spring is the time, ahead of the first sticky week and while there’s no wait. National Weather Service normals put the July high at the Cincinnati airport at 86F, so the system runs hard for months. Heat pumps get another visit in fall.',
+        a: 'Once a year, in spring, ahead of the first sticky week and while there’s no wait. National Weather Service normals put the July high at the Cincinnati airport at 86F, which keeps the system running hard for months. Heat pumps also carry the heating, so they come back for another visit in fall.',
       },
       {
         q: 'Can I do any AC maintenance on my own?',

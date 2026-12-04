@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Madeira',
-        body: 'From the cleanout, the camera travels the line while you watch the monitor with us. A cutting head takes out roots and a jetter flushes grease, and afterward the camera repeats the trip to make sure the pipe beyond is whole. If not, you get a fixed written price before anyone excavates. Clay that has cracked but kept its round usually takes a liner, while a length that has collapsed or separated is dug up and renewed, and we look after any permit code requires. We photograph the findings, record the repaired line and mark whose side of the property line the fault was on.',
+        body: 'From the cleanout, the camera travels the line while you watch the monitor with us. A cutting head takes out roots and a jetter flushes grease, and afterward the camera repeats the trip to make sure the pipe beyond is whole. If that second pass shows damage, you get a fixed written price before anyone excavates. Clay that has cracked but kept its round usually takes a liner, while a length that has collapsed or separated is dug up and renewed, and we look after any permit code requires. Once the work is finished, we photograph the findings, record the repaired line and mark whose side of the property line the fault was on, so the record of what failed and where stays with the house.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Madeira',

@@ -31,7 +31,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Amelia',
-        body: 'Fresh LEDs that pulse or buzz usually sit on a builder dimmer meant for filament lamps and a much heavier draw. Replacing it with a dimmer rated for LED takes little time. Cabinet strips and accent tape need new cable and a switch, and a basement or kitchen packed with new light might want a circuit of its own. In both townships, Clermont County Building Inspection handles electrical permits for Amelia, and we pull one where the work calls for it. Any wiring is priced and approved before tools come out.',
+        body: 'Fresh LEDs that pulse or buzz usually sit on a builder dimmer meant for filament lamps and a much heavier draw, and replacing it with a dimmer rated for LED takes little time. Bigger projects mean more wiring, since cabinet strips and accent tape need new cable and a switch, and a basement or kitchen packed with new light might want a circuit of its own. In both townships, Clermont County Building Inspection handles electrical permits for Amelia, and we pull one where the work calls for it. Any wiring is priced and approved before tools come out.',
       },
       {
         title: 'LED Color Temperature by Room in Amelia',

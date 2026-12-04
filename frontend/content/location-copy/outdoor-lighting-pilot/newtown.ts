@@ -27,15 +27,15 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Newtown',
-        body: 'Village jobs usually combine two kinds of fixture. Line-voltage pieces get wired into the house, such as an entry lantern, a coach light at the garage and a motion head over the back door. Low-voltage pieces take their power from a 12-volt transformer, covering deck and under-rail lights, path markers and an uplight on a favourite tree. Rain kills indoor fixtures within a season or two, so each one we fit is wet-location rated. All of it is LED, which sips power on long summer nights. For a fixture that’s quit, check the bulb, then its switch, the breaker, the GFCI reset and whatever timer runs it.',
+        body: 'Village jobs usually combine two kinds of fixture. Line-voltage pieces get wired into the house, such as an entry lantern, a coach light at the garage and a motion head over the back door, while low-voltage pieces take their power from a 12-volt transformer, covering deck and under-rail lights, path markers and an uplight on a favorite tree. Whichever kind it is, rain kills indoor fixtures within a season or two, so each one we fit is wet-location rated, and all of it is LED, which sips power on long summer nights. If a fixture quits later, check the bulb, then its switch, the breaker, the GFCI reset and whatever timer runs it.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Newtown',
-        body: 'Decks and patios are where light is wanted most in Newtown, because that’s where summer evenings happen. We set levels by use, soft where you sit, brighter at the grill and on the steps down to the grass, with nothing shining in your eyes. At the front, the walk and entry get even coverage and the beds get picked out against the house. On a townhouse we keep the fixtures on your own walls and patio. Layout is agreed with you on site, and aim is fine-tuned after dark. Expect it finished within one day in most cases.',
+        body: 'Decks and patios are where light is wanted most in Newtown, because that’s where summer evenings happen. We set levels by use, soft where you sit and brighter at the grill and on the steps down to the grass, with nothing shining in your eyes. At the front, the walk and entry get even coverage and the beds get picked out against the house. On a townhouse we keep the fixtures on your own walls and patio. The layout is agreed with you on site, the aim is fine-tuned after dark, and in most cases the whole job is finished within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Newtown',
-        body: 'Ground near the Little Miami stays wet, and the area sees about 100 nights a year at or below freezing, per NOAA, so splices are sealed, cable is rated for burial and each wet circuit has GFCI protection. A heavier deck system gets its own circuit. Trenching out to the deck and any new switch inside are priced first. New wired fixtures usually need a permit, and we take care of it.',
+        body: 'Ground near the Little Miami stays wet, and the area sees about 100 nights a year at or below freezing, per NOAA, so splices are sealed, cable is rated for burial and each wet circuit has GFCI protection. A heavier deck system gets its own circuit rather than sharing one. Any trenching out to the deck and any new switch inside are priced before work starts, and since new wired fixtures usually need a permit, we take care of that too.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Outdoor Lighting',

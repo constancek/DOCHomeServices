@@ -31,11 +31,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mack',
-        body: 'Bathroom air pushed into the attic takes its moisture with it, and over a few winters that can soak the insulation and freckle the roof deck with mold. In Mack, lots of two-story houses have the upstairs bathroom sitting right under the attic, so a roof cap is the natural route, and we seal every joint between the fan and the cap. Main-floor and basement bathrooms usually exit through a side wall. Before leaving, we confirm air is actually coming out at the outside cap.',
+        body: 'Bathroom air pushed into the attic takes its moisture with it, and over a few winters that can soak the insulation and freckle the roof deck with mold, so the duct has to reach outdoors. In Mack, lots of two-story houses have the upstairs bathroom sitting right under the attic, which makes a roof cap the natural route, and we seal every joint between the fan and the cap so the damp air can’t escape on the way. Main-floor and basement bathrooms usually exit through a side wall instead. Whichever route we use, before leaving we confirm air is actually coming out at the outside cap.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Mack',
-        body: 'Feeding a family sends steam, heat and grease into the kitchen air, and it settles on cabinets, the wall behind the range and the ceiling. We repair kitchen exhaust fans that have turned weak or loud and replace worn ones, with the duct run outdoors. In the open floor plans of the newer houses in Mack, a working fan keeps the whole main level more comfortable and cuts the greasy film.',
+        body: 'Feeding a family sends steam, heat and grease into the kitchen air, and unless a fan carries it out, it settles on cabinets, the wall behind the range and the ceiling. We repair kitchen exhaust fans that have turned weak or loud and replace worn ones, with the duct run outdoors. In the open floor plans of the newer houses in Mack, where kitchen air drifts across the main level, a working fan keeps the whole floor more comfortable and cuts the greasy film.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Exhaust Fans',
@@ -44,7 +44,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a bathroom fan job cost in Mack?',
-        a: 'The quote is one flat number, written after we’ve followed the airflow. Wiring that’s easy or hard to reach, how much duct the route needs, the model you pick and the shape the roof or wall cap is in all move it. Qualifying homeowners can finance.',
+        a: 'The quote is one flat number, written after we’ve followed the airflow. Wiring that’s easy or hard to reach, how much duct the route needs, the model you pick and the shape the roof or wall cap is in all move it up or down, and qualifying homeowners can finance the total.',
       },
       {
         q: 'How much time does a fan replacement take in Mack?',

@@ -12,7 +12,7 @@ export const golfManor: LocationServiceCopy = {
     },
     {
       q: 'Who signs off on electrical work in Golf Manor?',
-      a: 'Golf Manor contracts out electrical permits and inspections to Hamilton County. That county visit only covers permitted work. Ours looks at the whole system and leaves you a report. Building projects in the village need a village zoning certificate before the county permit, and we take care of that paperwork.',
+      a: 'Golf Manor contracts out electrical permits and inspections to Hamilton County. That county visit only covers the permitted work, while ours looks at the whole system and leaves you a report. Building projects in the village also need a village zoning certificate before the county permit, and we take care of that paperwork.',
     },
   ],
   overrides: {
@@ -27,16 +27,16 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before calling, look for a tripped GFCI; in a Golf Manor kitchen or bath, one tripped device can kill outlets two rooms away. A breaker that flipped once and has held since was probably just overloaded for a moment. A dark lamp outlet is usually wired to the wall switch. Get an inspection when the house is mostly two-slot outlets, cords run under rugs as wiring, lights dim on more than one circuit, or a sale or purchase is coming. Landlords: the gap between tenants is the easiest time for us to get in.',
+        body: 'Before calling, look for a tripped GFCI, because in a Golf Manor kitchen or bath one tripped device can kill outlets two rooms away. A breaker that flipped once and has held since was probably just overloaded for a moment, and a dark lamp outlet is usually wired to the wall switch, so neither one points to a wiring problem. An inspection is worth booking when the house is mostly two-slot outlets, cords run under rugs as wiring, lights dim on more than one circuit, or a sale or purchase is coming. For landlords, the gap between tenants is the easiest time for us to get in, while the rooms stand empty.',
       },
       {
         title: 'Inspection, Repair or Rewire in Golf Manor?',
-        body: 'Go by the results. Plenty of 1950s Golf Manor houses only need ground run to a few receptacles and GFCI added at the sinks. A failing breaker or a loose neutral is a quick repair. A box that can’t run window units, a dryer and today’s kitchen at once means a new panel. Rewiring goes on the table only if old cloth cable fills most of the walls, and then you see both prices side by side. You own the report and can hire anyone you like.',
+        body: 'Go by the results. Plenty of houses in Golf Manor from the 1950s only need ground run to a few receptacles and GFCI added at the sinks, and a failing breaker or a loose neutral is a quick repair. The bigger jobs follow capacity and cable: a box that can’t run window units, a dryer and today’s kitchen at once means a new panel, while rewiring goes on the table only if old cloth cable fills most of the walls, and then you see both prices side by side. You own the report and can hire anyone you like.',
       },
     ],
     whyTitle: 'Why Golf Manor Owners and Landlords Call Us',
     whyParagraph:
-      'Our Golf Manor customers split between people who live in their houses and owners of two- to four-unit buildings. Each tech holds a license and insurance, has passed a background check and drug screen, and quotes first.',
+      'Our customers in Golf Manor split between people who live in their houses and owners of two- to four-unit buildings. Whichever you are, each tech who comes holds a license and insurance, has passed a background check and drug screen, and quotes before starting.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Golf Manor?',
@@ -44,7 +44,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'What do you check during an electrical inspection?',
-        a: 'Each unit’s panel and every breaker or fuse, grounding and bonding, receptacles and switches room by room, GFCI and AFCI protection, exposed wiring in basement and attic, and power to smoke alarms. Shared hallways and laundry areas in Golf Manor multi-family buildings get checked too.',
+        a: 'We check each unit’s panel and every breaker or fuse, grounding and bonding, receptacles and switches room by room, GFCI and AFCI protection, exposed wiring in basement and attic, and power to smoke alarms. In multi-family buildings in Golf Manor, the shared hallways and laundry areas get checked too, since a fault there touches everyone in the building.',
       },
       {
         q: 'If you find problems, do I have to use you to fix them?',

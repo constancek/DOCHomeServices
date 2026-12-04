@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'In Highland Heights, a burned meter position or a failed inspection is often behind the cut, and the utility reconnects only after a licensed electrician fixes what the owner is responsible for and, usually, an inspector signs off. Census figures show half the homes built in 1985 or later and nearly half in buildings of five or more units, with over a third rented. With that mix, shared meter banks and recent work come up often. Our written price follows the diagnosis.',
   emergencyParagraph:
-    'Losing the service shuts off heating, cooling and the sump pump in a house or condo alike. Keep away from a meter box torn off the wall. For a fallen line, the first calls go to 911 and Duke Energy Kentucky. Most calls in Highland Heights get one of our electricians the same day, weekends included.',
+    'Losing the service shuts off heating, cooling and the sump pump in a house or condo alike, and the damage that caused it can be dangerous. Keep away from a meter box torn off the wall, and for a fallen line, make the first calls to 911 and Duke Energy Kentucky. Most calls in Highland Heights get one of our electricians the same day, weekends included.',
   commonIntro:
     'Between the houses, condos and apartment blocks of Highland Heights, a service tends to get cut for one of these reasons:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Highland Heights',
-        body: 'Here a service gets tagged for an unsafe panel, missing grounding, exposed conductors or work that flunked inspection, and while the tag is on, the utility won’t energise. A quick patch on the worst spot won’t get it off. That takes a licensed electrician putting the cause right and an inspector approving the work. Keep the tag or door hanger for us, since the reason is usually spelled out. A locked or missing meter is hands off. Kentucky makes meddling with metering equipment a criminal offence, and power forced back that way runs into wiring someone has already found unsafe.',
+        body: 'Here a service gets tagged for an unsafe panel, missing grounding, exposed conductors or work that flunked inspection, and while the tag is on, the utility won’t energize. A quick patch on the worst spot won’t get it off; that takes a licensed electrician putting the cause right and an inspector approving the work. Keep the tag or door hanger for us, since the reason is usually spelled out. A locked or missing meter is hands off. Kentucky makes meddling with metering equipment a criminal offense, and power forced back that way runs into wiring someone has already found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Highland Heights',
-        body: 'Apartments can stand empty between leases, and a house can sit dark while waiting on a buyer. A service dead that long gets extra caution where an older panel may lag current code. Some need nothing beyond a quick inspection, others a replacement panel, and we tell you which after a look. Rebuilding the old setup runs close to the labour, permit and inspection of a right-sized modern service, so both prices come to you.',
+        body: 'Apartments can stand empty between leases, and a house can sit dark while waiting on a buyer. A service dead that long gets extra caution because an older panel may lag current code, and after a look we tell you whether it needs nothing beyond a quick inspection or a replacement panel. Rebuilding the old setup runs close to the labor, permit and inspection of a right-sized modern service, so both prices come to you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'Can I break the meter lock and reconnect in Highland Heights?',
-        a: 'No. The meter and its lock are utility property, and Kentucky treats tampering with them as a criminal offence. A fault or failed inspection caused the cut, so pushing power back before the repair and sign-off puts it into equipment that isn’t safe.',
+        a: 'No. The meter and its lock are utility property, and Kentucky treats tampering with them as a criminal offense. The cut happened because of a fault or a failed inspection, so pushing power back before the repair and sign-off puts it into equipment that isn’t safe.',
       },
     ],
   },

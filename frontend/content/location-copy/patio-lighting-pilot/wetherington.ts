@@ -27,7 +27,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Wetherington',
-        body: 'Composite decks off the family room suit compact puck lights mounted beneath the cap rail and riser lights set into each stair. A pergola over the terrace can carry café strings on a stainless catenary wire, with strain relief taking the pull off the bulbs. Under a covered porch or pergola with a hard roof, fixtures need a damp-location label, and out in open weather they need a wet-location label. If a string stops halfway, look for one cracked socket, then press the reset on the ground-fault outlet.',
+        body: 'Composite decks off the family room suit compact puck lights mounted beneath the cap rail and riser lights set into each stair. A pergola over the terrace can carry café strings on a stainless catenary wire, with strain relief taking the pull off the bulbs. Wherever the lights go, the rating has to match the exposure, so under a covered porch or pergola with a hard roof, fixtures need a damp-location label, and out in open weather they need a wet-location label. If a string stops halfway, look for one cracked socket, then press the reset on the ground-fault outlet.',
       },
       {
         title: 'Patio Lighting Layouts in Wetherington',

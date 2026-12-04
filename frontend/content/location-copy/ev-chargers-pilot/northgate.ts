@@ -8,7 +8,7 @@ export const northgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My house in Northgate has electric heat. Will a charger overload the panel?',
-      a: 'Not when it’s planned properly. We count heat, water heater, range and cooling in one load calculation. Given room, the charger gets a dedicated line. Lacking room, a controller that throttles charging whenever the heat cycles on often costs less than a service upgrade.',
+      a: 'Not when it’s planned properly. We count heat, water heater, range and cooling in one load calculation with the charger. If the panel has room, the charger gets a dedicated line, and if it doesn’t, a controller that throttles charging whenever the heat cycles on often costs less than a service upgrade.',
     },
     {
       q: 'I live in an apartment complex in Northgate. Can I get a charger?',
@@ -27,11 +27,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Northgate',
-        body: 'In Northgate, an EV that spends the night plugged in at home wakes up full, so the morning starts without a detour to a public charger or a wait behind someone else’s car. Level 2 is many times quicker than the outlet cord, which means more range from every evening hooked up. Household electricity tends to undercut public charging prices, and many utilities bill less in off-peak hours. Half the homes here already heat with electricity, so getting the breaker size, the wire and the grounding right is what stops a charger from overheating a busy panel. Buyers touring older houses increasingly ask whether one is installed.',
+        body: 'In Northgate, an EV that spends the night plugged in at home wakes up full, so the morning starts without a detour to a public charger or a wait behind someone else’s car. Level 2 is many times quicker than the outlet cord, which means more range from every evening hooked up. Household electricity tends to undercut public charging prices, and many utilities bill less in off-peak hours. Half the homes here already heat with electricity, so getting the breaker size, the wire and the grounding right is what stops a charger from overheating a busy panel. Done that way, a charger also counts for something at sale time, since buyers touring older houses increasingly ask whether one is installed.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Northgate',
-        body: 'In Northgate, plenty of owners never outgrow the 120-volt cord that shipped with the car. If most driving is short hops along Colerain Avenue and the car sleeps next to a healthy outlet, that slow trickle refills it, and we’ll say as much. Give the cord an outlet with nothing else on its breaker, skip extension cords altogether, and swap out any receptacle that’s brown, cracked or wobbly before trusting it. Daily commuting or a second EV is the point where Level 2, on a 240-volt run of its own, makes sense. A car parked at the curb overnight is a poor fit for a wall unit.',
+        body: 'In Northgate, plenty of owners never outgrow the 120-volt cord that shipped with the car. If most driving is short hops along Colerain Avenue and the car sleeps next to a healthy outlet, that slow trickle refills it, and we’ll say as much. Keeping the cord safe comes down to the outlet: give it one with nothing else on its breaker, skip extension cords altogether, and swap out any receptacle that’s brown, cracked or wobbly before trusting it. Daily commuting or a second EV is the point where Level 2, on a 240-volt run of its own, makes sense. A car parked at the curb overnight is a poor fit for a wall unit, because the charger has no easy way to reach it.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Northgate',

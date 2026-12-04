@@ -31,11 +31,11 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Kenwood',
-        body: 'The big gain from Level 2 is speed. A battery refills far faster than on a wall receptacle, so each charge stretches further and the car sits parked less. Get home to Kenwood, plug in, and it’s ready by breakfast, with no circling the lots for a free public stall. Home charging is often the cheaper way to keep an EV moving, more so where your utility discounts off-peak use. A breaker sized to the charger, with sound wire and grounding, keeps a 1960s panel from running hot under the new load. Later on, buyers increasingly look for a charger.',
+        body: 'The big gain from Level 2 is speed. A battery refills far faster than on a wall receptacle, so each charge stretches further and the car sits parked less. Get home to Kenwood, plug in, and it’s ready by breakfast, with no circling the lots for a free public stall. Home charging is often the cheaper way to keep an EV moving, more so where your utility discounts off-peak use. A breaker sized to the charger, with sound wire and grounding, keeps a 1960s panel from running hot under the new load. And if you sell the house later, buyers increasingly look for a charger.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Kenwood',
-        body: 'You might be fine without us. Level 1 off a regular 120-volt receptacle is slow, but a driver who keeps to the neighborhood and parks by a working outlet often gets by on it. Commuters, high-mileage drivers and two-EV households tend to do better with a Level 2 unit and a 240-volt circuit just for it. Run two checks before calling. Learn what else shares that outlet’s breaker, and never plug the cord into an extension or a loose, aging or warm receptacle. If the only parking you have is the curb, home charging rarely works.',
+        body: 'You might be fine without us. Level 1 off a regular 120-volt receptacle is slow, but a driver who keeps to the neighborhood and parks by a working outlet often gets by on it. Commuters, high-mileage drivers and two-EV households are a different case and tend to do better with a Level 2 unit on a 240-volt circuit just for it. Run two checks before calling. Learn what else shares that outlet’s breaker, and never plug the cord into an extension or a loose, aging or warm receptacle. And if the only parking you have is the curb, home charging rarely works at all.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Kenwood',

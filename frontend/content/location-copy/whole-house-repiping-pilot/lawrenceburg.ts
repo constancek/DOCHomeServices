@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Two different jobs share this river town. Roughly one dwelling in six across Lawrenceburg dates from before 1940, and those are the places where old galvanized has crusted shut until a kitchen faucet dribbles. Census figures also show a median of 1983 and more than a third of units stacked in apartment blocks, where the landlord signs off. Renters, tell your manager about tinted water or drips. At any address, a plumber walks the full system, then the owner gets a written number to accept before a single wall opens.',
+    'Two different jobs share this river town. Roughly one dwelling in six across Lawrenceburg dates from before 1940, and those are the places where old galvanized has crusted shut until a kitchen faucet dribbles. Census figures also show a median of 1983 and more than a third of units stacked in apartment blocks, where the landlord signs off, so renters should tell their manager about tinted water or drips. At any address, a plumber walks the full system, then the owner gets a written number to accept before a single wall opens.',
   commonIntro:
     'From pre-war houses to rental blocks in the Dearborn County seat, worn-out supply plumbing in Lawrenceburg tends to signal its decline in a handful of ways.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const lawrenceburg: LocationServiceCopy = {
     },
     {
       q: 'Will a pre-war house in Lawrenceburg need repiping sooner or later?',
-      a: 'Original galvanized makes it likely. Steel pipe of that vintage scales up internally, so flow shrinks and rust shows in a white sink well before anything splits open. Our walkthrough identifies exactly which metal is behind the plaster and how badly it has closed down.',
+      a: 'Original galvanized makes it likely. Steel pipe of that vintage scales up internally, so flow shrinks and rust shows in a white sink well before anything splits open, which means the decline can run for years without a burst to warn you. Our walkthrough identifies exactly which metal is behind the plaster and how badly it has closed down, so you know whether the house needs it now or later.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Lawrenceburg',
-        body: 'Inside an older house in Lawrenceburg, swapping out rusted steel gives back two things owners have quietly lost: water that runs clear into a white tub, and a shower that no longer fades when somebody flushes. Rental owners see a different payoff. Fewer midnight calls about wet ceilings, fewer units off the market for repairs, and a building that shows better to the next applicant. We install PEX or copper matched to the floor plan and fixture load, and fresh lines raise what a property is worth on resale or refinancing.',
+        body: 'Inside an older house in Lawrenceburg, swapping out rusted steel gives back two things owners have quietly lost: water that runs clear into a white tub, and a shower that no longer fades when somebody flushes. Rental owners see a different payoff, with fewer midnight calls about wet ceilings, fewer units off the market for repairs, and a building that shows better to the next applicant. For either kind of owner we install PEX or copper matched to the floor plan and fixture load, and those fresh lines raise what the property is worth on resale or refinancing.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Lawrenceburg',
-        body: 'Deciding begins with a walkthrough of every reachable run, from the meter inward, plus whatever worries the owner has noticed. Should one stretch be bad while the remainder still looks healthy, a spot fix for that stretch is cheaper over time, and we will say exactly that. Repeated drips, thick scale or a whole building plumbed in outdated steel push the answer toward a complete repipe. Turnovers between leases, kitchen rebuilds and additions all make convenient windows. Owners see the plan and a signed-off written price first.',
+        body: 'Deciding begins with a walkthrough of every reachable run, from the meter inward, plus whatever worries the owner has noticed. Should one stretch be bad while the remainder still looks healthy, a spot fix for that stretch is cheaper over time, and we will say exactly that. Repeated drips, thick scale or a whole building plumbed in outdated steel push the answer toward a complete repipe. Timing counts as well, and turnovers between leases, kitchen rebuilds and additions all make convenient windows, since the units are empty or the walls are coming open anyway. Owners see the plan and a signed-off written price first.',
       },
       {
         title: 'Living at Home During a Repipe in Lawrenceburg',
@@ -52,7 +52,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'What drives the price of repiping in Lawrenceburg?',
-        a: 'Square footage, how many sinks, tubs, toilets and appliances draw water, and PEX versus copper. After walking the house, we put one figure on paper for the owner to accept. Phone guesses are something we avoid. Financing exists for owners who would rather spread payments.',
+        a: 'The price follows square footage, how many sinks, tubs, toilets and appliances draw water, and whether the house gets PEX or copper. Because those details differ so much between houses, we avoid phone guesses and walk the house first, then put one figure on paper for the owner to accept. Financing exists for owners who would rather spread payments.',
       },
     ],
   },

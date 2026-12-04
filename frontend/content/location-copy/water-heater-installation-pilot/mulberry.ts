@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Mulberry is newer than most of the 45150 ZIP: Census figures put the median year built at 1988, and only 39.0% of homes are detached houses. The rest are townhouses, condos and apartments, so a typical replacement means a tank in a utility closet with tight clearances and carpet a few feet away. Condo owners should check whether the association owns the heater. An element or thermostat swap may be all it needs, and we’ll tell you.',
+    'Mulberry is newer than most of the 45150 ZIP: Census figures put the median year built at 1988, and only 39.0% of homes are detached houses. The rest are townhouses, condos and apartments, so a typical replacement means a tank in a utility closet with tight clearances and carpet a few feet away. Condo owners should check whether the association owns the heater before booking. A replacement isn’t always the answer either, since an element or thermostat swap may be all it needs, and we’ll tell you when that’s the case.',
   emergencyParagraph:
-    'Water spreading from a closet tank: close the cold-water handle above the heater, then gas or power. Gas smell: step outside, touch no switches, no relighting, and call the gas company. Carbon monoxide alarm: everybody out. Infants, older family members and anyone unwell suffer most without hot water. Same-day replacement on most calls, weekends too.',
+    'If water is spreading from a closet tank, close the cold-water handle above the heater, then shut off the gas or power. If you smell gas, step outside without touching switches or relighting anything, and call the gas company. A carbon monoxide alarm means everybody goes out. Infants, older family members and anyone unwell suffer most without hot water, so we offer same-day replacement on most calls, weekends too.',
   commonIntro:
     'In Mulberry, most heaters sit in a townhouse closet, a condo utility room or the basement of a 1980s or 1990s house. These signs mean replacement:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Mulberry',
-        body: 'With so many heaters in Mulberry tucked into closets beside bedrooms and hallways, the strongest reason for a new one is leak risk: an aging tank that gives way wrecks carpet, drywall and sometimes the neighbor’s side of a party wall. A new unit also recovers sooner and holds its setting. The install includes a new cold-line shutoff, a new relief valve, fresh supply lines, and on gas models a vent check. In the detached houses from the late 1980s and 1990s, the replacement can finally match the family that lives there.',
+        body: 'With so many heaters in Mulberry tucked into closets beside bedrooms and hallways, the strongest reason for a new one is leak risk: an aging tank that gives way wrecks carpet, drywall and sometimes the neighbor’s side of a party wall. A new unit takes that worry out of the closet, and it also recovers sooner and holds its setting, so the hot water lasts through a busy morning. Because the closet sits so close to living space, the install includes a new cold-line shutoff, a new relief valve, fresh supply lines, and on gas models a vent check. In the detached houses from the late 1980s and 1990s, the replacement can finally be sized to match the family that lives there rather than whatever went in first.',
       },
       {
         title: 'Choosing the Right New Water Heater in Mulberry',
-        body: 'Size it by the morning: how many people shower, in how many bathrooms, and how close together. The old label tells you what the builder picked, not what you need. Keep whatever fuel the unit is plumbed for; with a gas line we inspect the line and the vent, and with electric we look at the breaker and the wire size. Closets get checked for clearance and for whether a pan and drain line belong under the tank. We apply for the permit where required and cart the old heater away. Tankless is possible here and there, rarely the easy route.',
+        body: 'Size it by the morning: how many people shower, in how many bathrooms, and how close together. The old label tells you what the builder picked, not what you need. Fuel is simpler, because we keep whatever the unit is plumbed for; with a gas line we inspect the line and the vent, and with electric we look at the breaker and the wire size. Closets get checked for clearance and for whether a pan and drain line belong under the tank, since a leak there reaches finished rooms. We apply for the permit where required and cart the old heater away. Tankless is possible here and there, but in these closets it is rarely the easy route.',
       },
       {
         title: 'Financing a New Water Heater in Mulberry',

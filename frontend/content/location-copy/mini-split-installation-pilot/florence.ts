@@ -39,16 +39,16 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Florence',
-        body: 'Financing covers mini-splits in Florence, from a single room to a full condo. Applying brings an instant credit decision, and you may pay early without any penalty. The flat-rate price is locked and approved by you before work begins, so the financed amount mirrors the quote. A landlord fitting heads into several rental units can roll all of them into one financing plan.',
+        body: 'Financing covers mini-splits in Florence, from a single room to a full condo, with an instant credit decision when you apply and no penalty if you pay early. The flat-rate price is locked and approved by you before work begins, so the financed amount mirrors the quote. A landlord fitting heads into several rental units can roll all of them into one financing plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Boone County permits, condo boards and rental owners are part of our routine around Florence. Every technician is licensed, insured, background-checked and drug-tested. Family owned since 1993, with no overtime charges and a flat price.',
+      'Boone County permits, condo boards and rental owners are part of our routine around Florence, so we know who signs off before a mini split goes on the wall. Every technician is licensed, insured, background-checked and drug-tested, and as a family-owned company since 1993 we charge no overtime and give you a flat price.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a mini-split in Florence?',
-        a: 'The scope of the job. Once we’ve seen the space, you get one flat figure to approve before work. Head count, one zone or several, the copper run to the condenser, any circuit or panel upgrade, and whether the condenser sits on a pad or hangs on a bracket all count. Financing is available.',
+        a: 'The scope of the job sets it, and once we’ve seen the space, you get one flat figure to approve before work. Head count, one zone or several, the copper run to the condenser, any circuit or panel upgrade, and whether the condenser sits on a pad or hangs on a bracket all count toward that figure. Financing is available.',
       },
       {
         q: 'How long is a typical mini-split install in Florence?',

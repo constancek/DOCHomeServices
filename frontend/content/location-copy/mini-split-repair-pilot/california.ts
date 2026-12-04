@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'California is mostly mid-century. Census figures give a median build year of 1968, and only 12.2% of homes predate 1940. Almost every one is a single-family house, with a handful of mobile homes, and most belong to the people living in them. Mini-splits got added later for a sunroom, a porch someone enclosed, a finished basement, or a bedroom on the sunny side, with the condenser on a pad by the house. We name the problem and its price before any work.',
+    'California is mostly mid-century. Census figures give a median build year of 1968, and only 12.2% of homes predate 1940. Almost every one is a single-family house, with a handful of mobile homes, and most belong to the people living in them. Mini-splits got added later for a sunroom, a porch someone enclosed, a finished basement, or a bedroom on the sunny side, with the condenser on a pad by the house. Whichever room yours serves, we name the problem and its price before any work.',
   emergencyParagraph:
     'California’s July normal high is 86F, per the National Weather Service, and a sunroom or upstairs bedroom climbs well past that once the mini-split stops. Grandparents, infants and anyone with breathing problems are most at risk. If water pours from the head onto the floor, shut the breaker off. Most calls here get a same-day visit, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start at the remote. Fresh batteries and the snowflake, sun or droplet on its screen matter, because the fan icon alone never cools a room. Both the panel breaker and the shutoff box by the condenser should be on. Lift the cover of the head, wash the mesh screens and let them dry fully. Clear brush and leaves from around the condenser. If the power went out, keep the breaker off a short time before restoring it. Cold air again means nothing to book. A drip, iced copper, a code light that returns, a dead outdoor fan, or grinding and a musty smell from the head means call.',
+        body: 'Start at the remote. It needs fresh batteries and the snowflake, sun or droplet on its screen, because the fan icon alone never cools a room. Both the panel breaker and the shutoff box by the condenser should be on. Next, lift the cover of the head, wash the mesh screens and let them dry fully, then clear brush and leaves from around the condenser. If the power went out, keep the breaker off a short time before restoring it so the board can reset. Cold air again means nothing to book. A drip, iced copper, a code light that returns, a dead outdoor fan, or grinding and a musty smell from the head means call.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in California',

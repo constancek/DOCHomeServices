@@ -18,7 +18,7 @@ export const metadata: Metadata = withSocial({
 });
 
 const concerns = [
-  { title: 'Germs & Infectious Agents', text: 'Bacteria and viruses can sneak into your home and make you sick even when you take precautions. An air filtration system helps eliminate harmful germs like mold and viruses.' },
+  { title: 'Germs & Infectious Agents', text: 'Bacteria and viruses can sneak into your home and make you sick even when you take precautions, and once inside they ride the air from room to room. An air filtration system catches that air and helps eliminate harmful germs like mold and viruses.' },
   { title: 'Chemical Gases & Odors', text: 'Fumes from chemical cleaners, building materials, or damaged gas lines can be dangerous to your health, especially in excessive amounts.' },
   { title: 'Dust Particles & Allergens', text: 'Dust and allergens make home life uncomfortable and are often why allergies and asthma feel worse indoors, especially for those with respiratory issues.' },
 ];
@@ -103,19 +103,21 @@ export default function IndoorAirQualityPage() {
             Indoor air quality work across {site.serviceArea} usually comes down to dust,
             humidity and allergens moving through the same ducts as your heat and air
             conditioning. In winter that often means dry air, and in summer damp basements and
-            the mold that follows. We match filtration, purifiers, humidifiers or dehumidifiers
-            to what the home actually has. Sometimes a better filter, checked monthly in heavy
-            heating and cooling months as ENERGY STAR advises, is all you need. If that is the
-            answer, we tell you before quoting any equipment.
+            the mold that follows. Because the problem changes with the season and the house, we
+            match filtration, purifiers, humidifiers or dehumidifiers to what the home actually
+            has rather than to a set package. Sometimes the fix is as small as a better filter,
+            checked monthly in heavy heating and cooling months as ENERGY STAR advises. If that is
+            the answer, we tell you before quoting any equipment.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Expert Indoor Air Quality Services
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We take air quality seriously. {site.name} is known for being thorough, reliable, and easy
-            to work with, and we do not take shortcuts. Our team follows a careful process, using
-            high-quality materials and proven methods for long-term solutions.
+            We take air quality seriously, and it shows in how each job is done. {site.name} is
+            known for being thorough, reliable, and easy to work with, and we do not take
+            shortcuts to finish sooner. Our team follows a careful process, using high-quality
+            materials and proven methods so the result holds up for the long term.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
             {concerns.map((c) => (
@@ -134,7 +136,7 @@ export default function IndoorAirQualityPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/iaq-benefits.webp)' }}
             role="img"
             aria-label="Family enjoying a comfortable home"
@@ -169,8 +171,9 @@ export default function IndoorAirQualityPage() {
               Whole-Home Air Filtration
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              More pollutants infiltrate our homes than most of us realize. A high-quality whole-home
-              air purifier keeps your family safer and your home healthier:
+              More pollutants infiltrate our homes than most of us realize, and a portable unit can
+              only clean the room it sits in. A high-quality whole-home air purifier works through
+              the ductwork instead, which keeps your family safer and your home healthier:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               {filtration.map((f) => (
@@ -182,7 +185,7 @@ export default function IndoorAirQualityPage() {
             </ul>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/furnace-filters.webp)' }}
             role="img"
             aria-label="Whole-home air filter"
@@ -234,9 +237,9 @@ export default function IndoorAirQualityPage() {
           {/* Humidifiers */}
           <h2 className="mt-12 section-title text-brand-700">Whole-Home Humidifiers</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Humidity is a crucial factor in your indoor air quality. Low humidity leads to dry skin,
-            aggravated respiratory conditions, and a higher risk of colds and flu, and it can even
-            damage wood furniture and your home’s structure.
+            Humidity has a large effect on your indoor air quality. When it runs low, the dry
+            air leads to dry skin, aggravated respiratory conditions and a higher risk of colds
+            and flu, and over time it can even damage wood furniture and your home’s structure.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Our whole-home humidifiers integrate with your existing HVAC system to maintain optimal
@@ -285,9 +288,10 @@ export default function IndoorAirQualityPage() {
               Schedule Your Air Quality Testing Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Your indoor air will not fix itself. Our IAQ specialists test your air and recommend the
-              best solution, and you can start enjoying a new purifier, humidifier, or dehumidifier
-              right away. Call now or request an estimate.
+              Indoor air problems won’t clear up on their own, so the first step is finding out
+              what is in the air. Our IAQ specialists test it and recommend the best solution
+              for what they find, and you can start enjoying a new purifier, humidifier, or
+              dehumidifier right away. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

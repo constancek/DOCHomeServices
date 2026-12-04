@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Harrison',
-        body: 'A typical subdivision lot here has a front lawn with beds, a driveway to the garage and a deck or patio off the back. Path lights carry guests from the drive to the door, uplights give young trees some depth, and a gentle wash brings out the stone or siding for curb appeal without spilling onto the street. Deck and stair lights make the back usable past sunset. Light along the side yard and the garage helps deter unwanted activity. We space fixtures evenly, tune brightness after dark, and most projects are done within one day.',
+        body: 'A typical subdivision lot here has a front lawn with beds, a driveway to the garage and a deck or patio off the back, and each part gets its own kind of light. Path lights carry guests from the drive to the door, uplights give young trees some depth, and a gentle wash brings out the stone or siding for curb appeal without spilling onto the street. Around back, deck and stair lights make the yard usable past sunset, while light along the side yard and the garage helps deter unwanted activity. We space fixtures evenly and tune brightness once it’s dark, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Harrison',
-        body: 'Winters here test buried cable, and NOAA normals put January lows near 23°F. So every splice is sealed, wire is outdoor-rated, GFCI guards each run, and a dedicated circuit goes in when the load calls for one. Lawn trenches and an indoor switch get priced up front, and the transformer is sized so the farthest light shines like the nearest. Inspection Bureau, Inc. (IBI) takes care of electrical permits in Harrison, and we pull the permit where one is needed.',
+        body: 'Winters here test buried cable, and NOAA normals put January lows near 23°F, so every splice is sealed, wire is outdoor-rated, GFCI guards each run, and a dedicated circuit goes in when the load calls for one. Lawn trenches and an indoor switch get priced up front, and the transformer is sized so the farthest light shines like the nearest. Inspection Bureau, Inc. (IBI) takes care of electrical permits in Harrison, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Outdoor Lighting',

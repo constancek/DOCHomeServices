@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'In CUF, the outlet trouble we see starts with age and crowding. Census figures date about four in ten units to before 1940, when a bedroom might get one receptacle for a lamp. Put laptops, a mini fridge and a game console in that room and strips end up stacked on strips, sometimes off an ungrounded two-slot outlet. More than eight in ten homes here are rented. We meter the outlet, the circuit and the panel, say when a reset or breaker cured it, and quote before work.',
+    'In CUF, the outlet trouble we see starts with age and crowding. Census figures date about four in ten units to before 1940, when a bedroom might get one receptacle for a lamp. Put laptops, a mini fridge and a game console in that room and strips end up stacked on strips, sometimes off an ungrounded two-slot outlet. With more than eight in ten homes here rented, the room with the stacked strips is often an apartment bedroom. Either way, we meter the outlet, the circuit and the panel, say when a reset or breaker cured it, and quote before work.',
   emergencyParagraph:
-    'In CUF, stop using any receptacle that pops, smokes or smells of hot plastic, then message the landlord. A jolt from a light switch or a breaker that refuses to stay up belongs in that message. Flip the breaker off with dry hands. With smoke, get out and dial 911. Owners can usually book us that same day, weekends too.',
+    'In CUF, stop using any receptacle that pops, smokes or smells of hot plastic, then message the landlord, and mention in that message any jolt from a light switch or a breaker that refuses to stay up. Until someone arrives, flip that breaker off with dry hands. If there is smoke, get out and dial 911 instead. Owners who get the message can usually book us that same day, weekends too.',
   commonIntro: 'Owners and tenants in CUF tend to call about one of these four:',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in CUF',
-        body: 'In the older houses and walk-ups in CUF, the kitchen and bath can predate GFCI outlets entirely. A GFCI measures what flows out to a device and what returns. If the two stop matching, current is escaping, and a person can be the path, so it shuts the outlet off quickly. Water doesn’t trip it directly; water is simply how that escape usually starts. Code wants this protection in bathrooms, kitchens, basements, garages and on outdoor receptacles. For a landlord, USB outlets by the beds and desks cut down on the chargers and cube adapters that wear outlets loose.',
+        body: 'In the older houses and walk-ups in CUF, the kitchen and bath can predate GFCI outlets entirely. A GFCI measures what flows out to a device and what returns. If the two stop matching, current is escaping, and a person can be the path, so it shuts the outlet off quickly. Water doesn’t trip it directly; water is simply how that escape usually starts. Code wants this protection in bathrooms, kitchens, basements, garages and on outdoor receptacles. While a landlord has an electrician bringing those rooms up to date, the bedrooms are worth a thought as well, since USB outlets by the beds and desks cut down on the chargers and cube adapters that wear outlets loose.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in CUF',
-        body: 'Tenants in CUF can rule out the easy causes without anyone visiting. One tripped GFCI near a tub or sink can cut power to receptacles in the next room, so push its reset button. Walk to the breaker box and look for one handle out of line with the rest. Older rooms sometimes put a receptacle on the switch by the door, so flick that. Getting power back that way means no repair was needed. A USB receptacle or a smart switch is a nicety, nothing more. Warmth, humming, brown marks or sparks, or a breaker that won’t latch, go to the landlord, who calls a licensed electrician.',
+        body: 'Tenants in CUF can rule out the easy causes without anyone visiting. One tripped GFCI near a tub or sink can cut power to receptacles in the next room, so push its reset button. Then walk to the breaker box and look for one handle out of line with the rest. Older rooms sometimes put a receptacle on the switch by the door, so flick that too. Getting power back that way means no repair was needed. Upgrades such as a USB receptacle or a smart switch are a nicety, nothing more, and can wait. Warmth, humming, brown marks or sparks, or a breaker that won’t latch, are different: report those to the landlord, who calls a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in CUF',
-        body: 'Old buildings in CUF may lack spare capacity, so before an owner adds receptacles we meter the panel and trace the existing cable. A panel with no free slots or cable too old to carry more gets written up as Electrical Panel Replacement or Home Rewiring on the same estimate, and the owner chooses. Work meets code. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for the city, and when one applies, our office files it.',
+        body: 'Old buildings in CUF may lack spare capacity, so before an owner adds receptacles we meter the panel and trace the existing cable. A panel with no free slots or cable too old to carry more gets written up as Electrical Panel Replacement or Home Rewiring on the same estimate, and the owner chooses. Whichever way the owner goes, the work meets code, and when a permit applies, our office files it with Inspection Bureau, Inc. (IBI), which reviews and inspects electrical permits for the city.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Switches and Outlets',

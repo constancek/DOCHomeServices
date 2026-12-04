@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'In Lincoln Heights, outdoor lighting work lands mostly on the houses, and on whoever holds the deed. Renters fill most homes in the village, Census counts show, with a median build of 1973 and roughly a third of units in managed apartment buildings. Picture a 1970s house with a poured stoop, a lone wall fixture and a slab big enough for two chairs. Landlords make the call on rentals. Our visit settles how power reaches that stoop, and the owner hears the figure before a single shovelful comes up.',
+    'In Lincoln Heights, outdoor lighting work lands mostly on the houses, and on whoever holds the deed. Renters fill most homes in the village, Census counts show, with a median build of 1973 and roughly a third of units in managed apartment buildings, so landlords make the call on rentals. Picture a 1970s house with a poured stoop, a lone wall fixture and a slab big enough for two chairs. Our visit settles how power reaches that stoop, and the owner hears the figure before a single shovelful comes up.',
   commonIntro:
     'Around Lincoln Heights, homeowners and landlords ask us about these four stoop and patio problems most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Lincoln Heights',
-        body: 'Few 1970s houses in the village came with an outlet out by the stoop. We feed a new branch from the panel up through the eave or below a slim cut of sod, with that cost stated first. Every such branch has GFCI on it, every joint gets a gasketed cover instead of tape, and a kitchen switch controls the lot. January nights average near 23°F per NOAA, hence frost-ready parts. Permits get filed when required.',
+        body: 'Few 1970s houses in the village came with an outlet out by the stoop, so we feed a new branch from the panel up through the eave or below a slim cut of sod, with that cost stated first. Every such branch has GFCI on it, every joint gets a gasketed cover instead of tape, and a kitchen switch controls the lot. Because January nights average near 23°F per NOAA, the parts we use are rated for frost, and permits get filed when required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does stoop and patio lighting cost in Lincoln Heights?',
-        a: 'Four things move the number. They are the hardware you choose, any existing outlet out back, the length of new wire from panel to stoop, and a switch inside if you want it. Owners get a single set price up front, and financing is offered to homeowners who qualify.',
+        a: 'The price comes down to four things, which are the hardware you choose, any existing outlet out back, the length of new wire from panel to stoop, and a switch inside if you want it. Owners get a single set price up front, and financing is offered to homeowners who qualify.',
       },
       {
         q: 'How long does a stoop lighting job take in Lincoln Heights?',

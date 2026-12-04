@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'Around Dreman and Follett Avenues, an emergency plumbing call usually means an old house giving out at its weakest point. Census figures for the surrounding blocks put close to half the homes at 1939 or earlier, and roughly eight in ten are detached houses. Houses of that age often still carry original galvanized water lines and cast-iron drains that quit abruptly. Most are owner-occupied, with a scattering of recent builds. We halt the damage first, then name a fixed price that you approve before any repair work starts.',
+    'Around Dreman and Follett Avenues, an emergency plumbing call usually means an old house giving out at its weakest point. Census figures for the surrounding blocks put close to half the homes at 1939 or earlier, and roughly eight in ten are detached houses, most of them owner-occupied, with a scattering of recent builds. Houses of that age often still carry original galvanized water lines and cast-iron drains, and those tend to quit abruptly rather than give a warning. We halt the damage first, then name a fixed price that you approve before any repair work starts.',
   emergencyParagraph:
-    'Kids playing near sewage that has crept across a floor, or a split line overhead dumping into a finished room, means damage mounting by the hour. NOAA normals hand Cincinnati about 100 freezing nights, and a tired supply pipe on an exterior wall only needs one. In South Cumminsville, most callers see a plumber before evening, weekends no exception.',
+    'Kids playing near sewage that has crept across a floor, or a split line overhead dumping into a finished room, means damage mounting by the hour. Cold snaps bring their own emergencies: NOAA normals hand Cincinnati about 100 freezing nights, and a tired supply pipe on an exterior wall only needs one. In South Cumminsville, most callers see a plumber before evening, weekends no exception.',
   commonIntro:
     'Pre-war houses, most of them owner-occupied, shape the plumbing calls we get from South Cumminsville, and these turn up again and again.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in South Cumminsville',
-        body: 'Aging cast-iron drains are the second weak link. Once one cracks or chokes, sewage finds its way up a floor drain or into the tub, and if several fixtures stall together, the blockage sits in the main itself. We clear it promptly, and a recurring clog earns a camera inspection. A tank heater dribbling onto the floor, or taps that only run cold, gets fixed or exchanged for a fresh tank or tankless model that visit. Toilets that refuse to quit and pressure sagging all over the house are emergencies too. First the house is made safe, then comes the lasting repair and cleanup.',
+        body: 'Aging cast-iron drains are the second weak link. Once one cracks or chokes, sewage finds its way up a floor drain or into the tub, and if several fixtures stall together, the blockage sits in the main itself. We clear it promptly, and a clog that keeps coming back earns a camera inspection to find out why. Water heaters bring their own calls, and a tank heater dribbling onto the floor, or taps that only run cold, gets fixed or exchanged for a fresh tank or tankless model that visit. Toilets that refuse to quit and pressure sagging all over the house are emergencies too. On any of these, the house is made safe first, then comes the lasting repair and cleanup.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in South Cumminsville',

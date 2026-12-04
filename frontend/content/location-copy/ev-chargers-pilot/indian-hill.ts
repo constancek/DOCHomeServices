@@ -31,11 +31,11 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Indian Hill',
-        body: 'Some households here drive so little that the slow cord shipped with the car, plugged into an ordinary 120-volt receptacle, keeps up fine. If that describes you and the receptacle sits near where you park, we’ll tell you to carry on. Daily driving, regular trips into the city or a pair of EVs usually justify a Level 2 charger fed by its own 240-volt line. Check one thing before you call. Make sure nothing else hangs on that receptacle’s breaker, and never route the cord through an extension or a socket that’s worn, loose or warm.',
+        body: 'Some households here drive so little that the slow cord shipped with the car, plugged into an ordinary 120-volt receptacle, keeps up fine. If that describes you and the receptacle sits near where you park, we’ll tell you to carry on. Daily driving, regular trips into the city or a pair of EVs usually justify a Level 2 charger fed by its own 240-volt line. If you plan to keep using the cord, check one thing before you call: make sure nothing else hangs on that receptacle’s breaker, and never route the cord through an extension or a socket that’s worn, loose or warm.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Indian Hill',
-        body: 'How old the house is tells us little. The load calculation shows what the panel can actually carry. With room to spare, the charger is wired on a dedicated circuit. Without it, we lay out load management and a panel or service upgrade as two priced choices, and you decide. Arranging the permit and the inspector’s visit is our job, so you don’t deal with either.',
+        body: 'How old the house is tells us little, because the load calculation shows what the panel can actually carry. With room to spare, the charger is wired on a dedicated circuit. Without it, we lay out load management and a panel or service upgrade as two priced choices, and you decide. Either way, arranging the permit and the inspector’s visit is our job, so you don’t deal with either.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of an EV charger in Indian Hill?',
-        a: 'A single flat price follows the panel check. The charger model, the distance from the panel out to wherever the car sits, and any panel work move it, and a long run adds up. Financing is available, and nothing proceeds without your yes.',
+        a: 'The price is a single flat figure that follows the panel check. What moves it is the charger model, the distance from the panel out to wherever the car sits, and any panel work, and a long run adds up because more wire and labor go into it. Financing is available, and nothing proceeds without your yes.',
       },
       {
         q: 'How long will an EV charger installation take in Indian Hill?',

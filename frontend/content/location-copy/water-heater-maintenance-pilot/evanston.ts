@@ -27,20 +27,20 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Evanston',
-        body: 'In the older basements of Evanston, we test the bottom valve before trusting it, then drain the heater and rinse until the grit stops. Heated water sheds minerals, which settle where the flame or elements must heat through them; the rumble is that layer. The anode, a rod made to corrode ahead of the steel, gets unscrewed, and a spent one earns a quote. We lift the relief valve lever and trace its discharge pipe to the end. Gas: burner, pilot, flue, gas fitting. Electric: elements, thermostats. Shutoff and supply lines on every visit, and the pan on closet units. Each fix waits on you.',
+        body: 'In the older basements of Evanston, we test the bottom valve before trusting it, then drain the heater and rinse until the grit stops. Heated water sheds minerals, which settle where the flame or elements must heat through them, and the rumble you hear is that layer. The anode, a rod made to corrode ahead of the steel, gets unscrewed, and a spent one earns a quote. We lift the relief valve lever and trace its discharge pipe to the end. On a gas heater we check the burner, pilot, flue and gas fitting, and on an electric one the elements and thermostats. The shutoff and supply lines get a look on every visit, along with the pan on closet units, and each fix waits on your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three situations in Evanston make a service worthwhile. One, the tank works and its last flush is a mystery, as in many basements on these narrow lots. Two, you’ve just moved in near Xavier and the sellers left no records. Three, rumbling has started, or you’re a landlord with a tank on each floor of a two-family. Where it’s wasted: a shell already seeping, which needs replacing outright, or rusty water at the hot tap, or a heater at its end. We’ll steer that money toward the new one. Between visits, anyone with a garden hose can drain a bucket. Once yearly is our advice.',
+        body: 'Three situations in Evanston make a service worthwhile. The first is a tank that works but whose last flush is a mystery, as in many basements on these narrow lots. The second is a recent move near Xavier where the sellers left no records. The third is a tank that has started rumbling, or a landlord with a tank on each floor of a two-family. Service is wasted on a shell already seeping, which needs replacing outright, on rusty water at the hot tap, or on a heater at its end, and in those cases we’ll steer that money toward the new one. Between visits, anyone with a garden hose can drain a bucket from the tank. Once yearly is our advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Evanston',
-        body: 'Most houses in Evanston run a tank, so the visit is the rinse plus an anode inspection. Tankless owners get a descale instead: cleaning solution cycled through the heat exchanger for a while, followed by a cleaned inlet screen. Because gas service is common here, burners and venting take most of the attention; electric heaters get element and thermostat tests. We raise tankless only when a tank is near replacement.',
+        body: 'Most houses in Evanston run a tank, so the visit is the rinse plus an anode inspection, while tankless owners get a descale instead, with cleaning solution cycled through the heat exchanger for a while and then a cleaned inlet screen. Because gas service is common here, burners and venting take most of the attention, and electric heaters get element and thermostat tests. We raise tankless only when a tank is near replacement.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Book Water Heater Maintenance With Us',
     whyParagraph:
-      'A family company since 1993. Technicians hold licenses and insurance and clear background checks, owners and landlords sign off on one flat rate before work, and if the job falls short, you don’t pay.',
+      'We’ve been a family company since 1993. Our technicians hold licenses and insurance and clear background checks, owners and landlords sign off on one flat rate before work, and if the job falls short, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Evanston?',

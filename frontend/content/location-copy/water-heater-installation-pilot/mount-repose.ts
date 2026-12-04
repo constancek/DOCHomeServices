@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'A new water heater in Mount Repose usually goes into a detached house that the owner lives in; Census figures show 85.6% of homes are owner-occupied. With 40.4% built from 1960 to 1979, most tanks sit in a basement or utility room, often near the furnace, with room to work and an older shutoff valve and vent to replace. Before we quote a new one, we check whether a thermocouple, gas valve or element would fix it, and we say so if it would.',
   emergencyParagraph:
-    'Water pooling under the tank: shut the cold supply at its top, then gas valve or breaker. Smelling gas, get the family out, leave every switch alone, don’t relight, and call the gas company from a neighbor’s yard. Carbon monoxide alarm going: everyone outside. Little ones, grandparents and anyone ill have it hardest. Same-day replacement on most calls, weekends included.',
+    'If water is pooling under the tank, shut the cold supply at its top, then the gas valve or breaker. If you smell gas, get the family out, leave every switch alone, don’t relight anything, and call the gas company from a neighbor’s yard. If a carbon monoxide alarm is going, everyone goes outside. Little ones, grandparents and anyone ill have it hardest, and most calls get a same-day replacement, weekends included.',
   commonIntro:
     'Most installs in Mount Repose are basement or utility-room tanks in houses from the 1960s and 1970s. These are the signs it’s time:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Repose',
-        body: 'Pick the size by your weekday morning: how many people, how many bathrooms, and whether the dishwasher runs while someone showers. Copying the old tank’s label just repeats the last owner’s guess. If the house has gas, we test the line and check the draft before lighting the new heater; if it doesn’t, electric is the fit, and we check the circuit. The permit, where one applies, is ours to pull, and the old tank leaves on our truck. Tankless suits a handful of these houses at most.',
+        body: 'Pick the size by your weekday morning: how many people, how many bathrooms, and whether the dishwasher runs while someone showers. Copying the old tank’s label just repeats the last owner’s guess. The fuel follows the house. If it has gas, we test the line and check the draft before lighting the new heater; if it doesn’t, electric is the fit, and we check the circuit. Tankless suits a handful of these houses at most, so most end up with a tank sized by that morning count. The permit, where one applies, is ours to pull, and the old tank leaves on our truck.',
       },
       {
         title: 'Financing a New Water Heater in Mount Repose',
@@ -42,7 +42,7 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace basement water heaters in houses on both sides of State Route 28 in Miami Township. Family owned since 1993, licensed and insured, and our satisfaction guarantee means we make it right or you don’t pay.',
+      'We replace basement water heaters in houses on both sides of State Route 28 in Miami Township. We’ve been family owned since 1993, we’re licensed and insured, and our satisfaction guarantee means we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is the price set for a water heater installation in Mount Repose?',
@@ -54,7 +54,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'How big a water heater does our house in Mount Repose need?',
-        a: 'Whatever your busiest half hour demands. Count who’s home and which bathrooms run together; the square footage and the old tank don’t decide it. We ask a few questions on the visit, recommend one size, and tell you why.',
+        a: 'Whatever your busiest half hour demands, because that is when a tank runs out. Count who’s home and which bathrooms run together at that time; the square footage and the old tank don’t decide it. We ask a few questions on the visit, recommend one size, and tell you why it fits your household.',
       },
     ],
   },

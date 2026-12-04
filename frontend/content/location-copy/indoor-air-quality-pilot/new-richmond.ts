@@ -31,7 +31,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Money spent here makes sense if a child wheezes at night, if the basement still smells of the last high water, if February brings static sparks and cracked knuckles, or if the dog sheds faster than the vacuum keeps up. It makes no sense if the filter has gone gray and solid; put in a new one and wait a week. One airless bedroom can get a portable unit instead. A dripping pipe behind mold gets fixed before any equipment. Between visits, swap dirty filters, let the bathroom and range fans run, and keep couches off the return grilles.',
+        body: 'Money spent here makes sense if a child wheezes at night, if the basement still smells of the last high water, if February brings static sparks and cracked knuckles, or if the dog sheds faster than the vacuum keeps up. It makes no sense if the filter has gone gray and solid, because a choked filter can cause stale air all by itself, so put in a new one and wait a week. One airless bedroom can get a portable unit instead. Where mold is growing, the dripping pipe behind it gets fixed before any equipment, or the mold simply comes back. Between visits, swap dirty filters, let the bathroom and range fans run, and keep couches off the return grilles.',
       },
       {
         title: 'Humidity and Filtration for Homes in New Richmond',

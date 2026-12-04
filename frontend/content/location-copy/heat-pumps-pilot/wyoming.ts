@@ -4,7 +4,7 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'Wyoming is a gas town, with Census figures showing 86.9% of homes heated by gas, so most heat pumps we repair here are dual fuel: an outdoor heat pump paired with the gas furnace the house already had. The median home was built in 1954, so the heat pump went in decades later and shares ducts sized for that furnace. A smaller group of all-electric homes depends on the heat pump alone. We test the system and give you a flat price before any work.',
   emergencyParagraph:
-    'The CVG station’s January low averages about 23F under NOAA’s 1991-2020 normals. If the heat goes out in a Wyoming home on a night like that, a baby or an older parent is most at risk, as is anyone ill. We repair the heat pump and the gas furnace behind it, often the same day, weekends included.',
+    'The CVG station’s January low averages about 23F under NOAA’s 1991-2020 normals. If the heat goes out in a home in Wyoming on a night like that, a baby or an older parent is most at risk, as is anyone ill, so we treat the call as urgent. We repair the heat pump and the gas furnace behind it, often the same day, weekends included.',
   commonIntro:
     'Most Wyoming heat pump calls are dual fuel systems added to houses from the 1950s and earlier. These four come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy things. The thermostat must be on heat, since a setting left on cool from autumn is a common culprit. Put in a clean filter. Check the outdoor unit’s breaker and the furnace’s, because a dual fuel system needs both. Rake leaves and clear snow from around the outdoor unit. A short stretch of steam and frost with the fan stopped is defrost, and it’s normal. If heat returns, you don’t need us. Call when ice won’t leave the coil, the system stays in cooling or the outdoor fan grinds. We test, explain and agree the price first.',
+        body: 'Rule out the easy things first. The thermostat must be on heat, since a setting left on cool from autumn is a common culprit, and a clean filter should go in. Check the outdoor unit’s breaker and the furnace’s too, because a dual fuel system needs both, then rake leaves and clear snow from around the outdoor unit. While you watch it run, a short stretch of steam and frost with the fan stopped is defrost, and it’s normal. If heat returns, you don’t need us. Call when ice won’t leave the coil, the system stays in cooling or the outdoor fan grinds, and we’ll test, explain and agree the price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Wyoming?',
-        body: 'Look at the heat pump’s age, not the 1954 median for Wyoming homes. A fan motor, capacitor or contactor on a sound unit is a repair. A failed compressor or a recurring refrigerant leak on an older unit is where we price both repair and replacement, and in a gas house you can stay warm on the furnace while you choose. The city’s Community Development Department issues replacement permits, and in the Village Historic District we check with the city first. A weak heat pump shows up as more gas use, because the furnace takes over sooner.',
+        body: 'Look at the heat pump’s age, not the 1954 median for Wyoming homes. A fan motor, capacitor or contactor on a sound unit is a repair. A failed compressor or a recurring refrigerant leak on an older unit is where we price both repair and replacement, and in a gas house you can stay warm on the furnace while you choose. The city’s Community Development Department issues replacement permits, and in the Village Historic District we check with the city first. Your gas bill can warn you before any of that, since a weak heat pump hands off to the furnace sooner and gas use climbs.',
       },
     ],
     whyTitle: 'Why Wyoming Homeowners Call Us',
     whyParagraph:
-      'Wyoming heat pumps almost always work alongside a gas furnace, and we repair the whole dual fuel system. Every technician is licensed and insured, passes a background check and drug test, and quotes a flat price first.',
+      'Heat pumps in Wyoming almost always work alongside a gas furnace, so we repair the whole dual fuel system rather than one half of it. Every technician is licensed and insured, passes a background check and drug test, and quotes a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Wyoming?',
@@ -54,7 +54,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         q: 'Why does my Wyoming heat pump blow cool air?',
-        a: 'After years of gas heat, heat pump air feels gentle, warm rather than hot, and some owners mistake it for cool air. That’s normal. If the air is cold and the outdoor unit is iced over or not running, or the furnace never steps in, call us.',
+        a: 'Usually because heat pump air feels gentler than gas heat. After years of a furnace, air that is warm rather than hot is easy to mistake for cool, and that’s normal. It becomes a problem when the air is truly cold and the outdoor unit is iced over or not running, or the furnace never steps in, and then you should call us.',
       },
     ],
   },

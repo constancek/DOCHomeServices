@@ -4,13 +4,13 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'In Crescent Springs, most calls involve a bad install, not wear. Census figures put the median home at 1993, and very little of the housing is older than 1960, so a crooked fitting, a shower that swings scalding, a leaky dishwasher connection or a toilet that never quite shuts off is the usual story. About half the homes sit in buildings of five or more units, and two in five are rented. Owners and managers book us, tenants go through management, and the price is set before work.',
   emergencyParagraph:
-    'When a washing machine hose ruptures or a toilet spills over in an upper unit, the water soaks through to the ceiling of the apartment below and keeps spreading. Close the main or the valve behind the fixture. A wet floor is a fall hazard for an older relative. We handle most of these the day you call, weekends too.',
+    'When a washing machine hose ruptures or a toilet spills over in an upper unit, the water soaks through to the ceiling of the apartment below and keeps spreading. Close the main or the valve behind the fixture to stop it, and keep an older relative off the wet floor, which is a fall hazard. We handle most of these the day you call, weekends too.',
   commonIntro:
     'In Crescent Springs, owners, managers and tenants mostly reach us over one of these four.',
   localFaqs: [
     {
       q: 'In Crescent Springs, why does my shower jump between scalding and cold?',
-      a: 'Most homes here went up after 1970, and their shower valves rely on a balancing cartridge. Once that wears, or if it was fitted poorly, any flush or faucet elsewhere throws off the mix. We test the valve, then replace the cartridge or the valve body so the temperature stays put.',
+      a: 'Usually a worn balancing cartridge in the valve. Most homes here went up after 1970, and their shower valves rely on that cartridge to hold the mix steady. Once it wears, or if it was fitted poorly, any flush or faucet elsewhere in the house throws off the balance and the water swings. We test the valve, then replace the cartridge or the valve body so the temperature stays put.',
     },
     {
       q: 'I rent an apartment in Crescent Springs. Who sends for the plumber?',
@@ -37,16 +37,16 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Crescent Springs',
-        body: 'In Crescent Springs, if a single faucet slows down, clean the aerator screen before anything else. If every fixture in a unit slows at once, the fault is upstream, in the supply or a valve feeding it. A sink that clogs again a few days after clearing points to the trap or a blockage farther on. We sort out which, even out hot and cold pressure and offer checkup visits so it stays fixed.',
+        body: 'In Crescent Springs, if a single faucet slows down, clean the aerator screen before anything else. If every fixture in a unit slows at once, the fault is upstream, in the supply or a valve feeding it. Drains tell their own story, and a sink that clogs again a few days after clearing points to the trap or a blockage farther on. We sort out which it is, even out hot and cold pressure and offer checkup visits so it stays fixed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who figure out why a fitting or fixture let go, and walk you through it first. The price is agreed up front, one trip sorts out most problems, and we usually show up the day you call.',
+      'Our licensed plumbers figure out why a fitting or fixture let go and walk you through it before any work. The price is agreed up front, one trip sorts out most problems, and we usually show up the day you call.',
     sharedFaqs: [
       {
         q: 'Which problems does plumbing repair cover in Crescent Springs?',
-        a: 'Showers that won’t hold temperature, seeping fittings, toilets that run or leak, dripping faucets, sinks slow to drain, hidden leaks behind drywall, and dishwasher or washing machine connections. Burst pipe runs and sewer lines are larger projects, and each has a page of its own.',
+        a: 'It covers showers that won’t hold temperature, seeping fittings, toilets that run or leak, dripping faucets, sinks slow to drain, hidden leaks behind drywall, and dishwasher or washing machine connections. Burst pipe runs and sewer lines are larger projects than a fixture repair, so each has a page of its own.',
       },
       {
         q: 'How do you price plumbing repair in Crescent Springs?',

@@ -29,15 +29,15 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Downtown',
-        body: 'Age is the leading cause in the pre-1940 buildings Downtown. Cast iron that old rusts from within, flakes and splits, and clay sections have seams that roots or settling can open. With so many units feeding one building sewer, fat, wipes and paper accumulate quickly wherever the pipe is rough or sagging. A sag holds that load and clogs soon after clearing, and a section weakened long enough can give way. The newer towers have younger pipe, though joints and settling still fail there. Filming leads because each fault takes a different repair.',
+        body: 'Age is the leading cause in the pre-1940 buildings Downtown. Cast iron that old rusts from within, flakes and splits, and clay sections have seams that roots or settling can open. Those flaws matter more here because so many units feed one building sewer, and fat, wipes and paper accumulate quickly wherever the pipe is rough or sagging. A sag holds that load and clogs soon after clearing, and a section weakened long enough can give way. The newer towers have younger pipe, though joints and settling still fail there. Since each fault takes a different repair, filming the line comes before any advice.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Downtown',
-        body: 'A single cracked length or a failed joint usually gets a spot repair. A clay or cast-iron building sewer corroded or broken in several places is the case for replacement, and the owner sees both options once filming is done. Where the pipe allows, we reline it or draw new pipe through the old, which spares floors and paving from being cut; a caved-in section may still need excavation at that point. The City of Cincinnati Department of Buildings & Inspections issues the plumbing permit, and we file for it. Owners approve a written price first, and the camera confirms the finished line.',
+        body: 'A single cracked length or a failed joint usually gets a spot repair. A clay or cast-iron building sewer corroded or broken in several places is the case for replacement, and the owner sees both options once filming is done. Where the pipe allows, we reline it or draw new pipe through the old, which spares floors and paving from being cut, though a caved-in section may still need excavation. The City of Cincinnati Department of Buildings & Inspections issues the plumbing permit, and we file for it. Owners approve a written price first, and the camera confirms the finished line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Downtown',
-        body: 'For a pre-1940 building Downtown, filming the building sewer every couple of years is a sensible habit, as is filming before a purchase and after any backup that repeats. Clay lines often last 50 to 60 years and cast iron 50 to 75 years. Scheduled cleanouts scrape away fat and soap buildup, which matters more when a great many units share one pipe.',
+        body: 'For a pre-1940 building Downtown, filming the building sewer every couple of years is a sensible habit, as is filming before a purchase and after any backup that repeats, because pipe that old is running against its expected life: clay lines often last 50 to 60 years and cast iron 50 to 75 years. Between filmings, scheduled cleanouts scrape away fat and soap buildup, which matters more when a great many units share one pipe.',
       },
     ],
     whyTitle: 'Why Building Owners and Managers in Downtown Choose Us for Sewer Repair',

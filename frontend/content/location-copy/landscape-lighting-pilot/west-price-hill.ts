@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in West Price Hill',
-        body: 'On a hillside lot in West Price Hill, step and wall heads do most of the work. Step lights sit in the risers or the retaining wall, short path heads mark each landing, and a spotlight or two lifts the old maple or oak. Each head we hang is LED. It sips so little power that a run from the top terrace down to the sidewalk glows evenly from end to end. A dusk sensor turns it on and a clock turns it off. If the steps go dark, check the clock, the GFCI receptacle and the breaker, then look for a stake knocked over at the bottom.',
+        body: 'On a hillside lot in West Price Hill, step and wall heads do most of the work. Step lights sit in the risers or the retaining wall, short path heads mark each landing, and a spotlight or two lifts the old maple or oak. Each head we hang is LED, which sips so little power that a run from the top terrace down to the sidewalk glows evenly from end to end. A dusk sensor turns it on and a clock turns it off. If the steps go dark, check the clock, the GFCI receptacle and the breaker, then look for a stake knocked over at the bottom.',
       },
       {
         title: 'Landscape Lighting Design in West Price Hill',
@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in West Price Hill',
-        body: 'What you pay climbs with each head on the plan and each stretch of wire, and a terraced yard can mean a separate run per level. Most systems on these slopes run at 12 volts from a transformer. Burial wire goes in, every joint sealed watertight, since rain drains fast through a hillside. The transformer gets room to grow, a GFCI outlet and a bracket high on the wall. Line-voltage work goes through IBI for the city.',
+        body: 'What you pay climbs with each head on the plan and each stretch of wire, and a terraced yard can mean a separate run per level. Most systems on these slopes run at 12 volts from a transformer, and the cable goes in rated for burial with every joint sealed watertight, since rain drains fast through a hillside. The transformer gets room to grow, a GFCI outlet and a bracket high on the wall. Any line-voltage work goes through IBI for the city.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Landscape Lighting',

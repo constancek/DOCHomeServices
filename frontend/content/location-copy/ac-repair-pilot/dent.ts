@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Dent’s homes are newer than people expect, so much of our work here is on heat pumps paired with indoor air handlers. Census figures show about four in ten homes built in 2000 or later, which puts many first systems near replacement age. About a quarter of homes sit in condo or apartment buildings, where an association or landlord may decide who handles the outdoor unit. Most are owner-occupied, though. We trace the failure and quote a fixed price before touching anything.',
+    'Homes in Dent are newer than people expect, so much of our work here is on heat pumps paired with indoor air handlers. Census figures show about four in ten homes built in 2000 or later, which puts many first systems near replacement age. Most homes are owner-occupied, though about a quarter sit in condo or apartment buildings, where an association or landlord may decide who handles the outdoor unit. We trace the failure and quote a fixed price before touching anything.',
   emergencyParagraph:
-    'In a Dent condo with a failed heat pump, the top floor turns stuffy first. Seniors and anyone with a heart or lung condition are most exposed during the 21 days of 90-degree heat the National Weather Service records in an average year. Our technicians handle heat pumps and central air, reach most homes the same day, and work weekends.',
+    'In a condo in Dent with a failed heat pump, the top floor turns stuffy first, and seniors and anyone with a heart or lung condition are most exposed during the 21 days of 90-degree heat the National Weather Service records in an average year. Our technicians handle heat pumps and central air, reach most homes the same day, and work weekends.',
   commonIntro:
     'Most Dent homes went up after 1980, and many heat with electricity, so heat pumps drive much of our work here. What we’re called out for most:',
   localFaqs: [
     {
       q: 'I own a Dent condo. Who decides on the AC repair?',
-      a: 'Start with your association documents. In many Dent condos the owner is responsible for their own condenser and air handler, but rules on outdoor equipment can sit with the board. If you rent, report it to your landlord or manager instead. We repair for whoever is responsible and explain the fault to them.',
+      a: 'Start with your association documents. In many condos in Dent the owner is responsible for their own condenser and air handler, but rules on outdoor equipment can sit with the board, so both may have a say. If you rent, report it to your landlord or manager instead. We repair for whoever is responsible and explain the fault to them.',
     },
     {
       q: 'My Dent house was built around 2000. Is the AC near the end?',
@@ -29,16 +29,16 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Dent service calls turn out to be a thermostat bumped onto the wrong mode, which heat pumps make easy. Set it to cool and check it isn’t sitting on heat or emergency heat. Next, swap the filter and cycle the outdoor unit’s breaker one time. If cool air starts flowing, nothing is broken and the visit isn’t needed. Phone us when the condenser hums along but the vents blow warm, or water collects under the air handler. Condo owners, read the association rules before booking. On site we check both units, point out what failed, wait for your yes on a fixed price, and retest when finished.',
+        body: 'Plenty of Dent service calls turn out to be a thermostat bumped onto the wrong mode, which heat pumps make easy. Set it to cool and check it isn’t sitting on heat or emergency heat. Next, swap the filter and cycle the outdoor unit’s breaker one time. If cool air starts flowing, nothing is broken and the visit isn’t needed. Phone us when the condenser hums along but the vents blow warm, or water collects under the air handler, and if you own a condo, read the association rules before booking. On site we check both units, point out what failed, wait for your yes on a fixed price, and retest when finished.',
       },
       {
         title: 'Repair or Replace Your AC in Dent?',
-        body: 'A house built in the 1990s might be on its first heat pump or its second, so the date printed on the outdoor unit tells you more than the deed. A fairly young system with one bad component should be fixed. An aging heat pump with a dead compressor or reversing valve generally shouldn’t, because the same machine provides your winter heat. Dent sits in unincorporated Green Township with no city government, and if a replacement requires a permit, we take care of it. Keep an eye on the Duke Energy statement as well: a refrigerant-starved heat pump runs long in summer and leans on backup electric heat in winter.',
+        body: 'A house built in the 1990s might be on its first heat pump or its second, so the date printed on the outdoor unit tells you more than the deed. A fairly young system with one bad component should be fixed. An aging heat pump with a dead compressor or reversing valve generally shouldn’t, because the same machine provides your winter heat. An early sign often shows up on the Duke Energy statement, since a refrigerant-starved heat pump runs long in summer and leans on backup electric heat in winter. If it does come to a replacement, Dent sits in unincorporated Green Township with no city government, and if the job requires a permit, we take care of it.',
       },
     ],
     whyTitle: 'Why Dent Homeowners Call Us',
     whyParagraph:
-      'Dent owners in newer homes often want to know if a 20-year-old heat pump has more summers in it. We answer that honestly, with licensed technicians and a flat price you approve before any work begins.',
+      'Owners of newer homes in Dent often want to know if a 20-year-old heat pump has more summers in it. We answer that honestly, with licensed technicians and a flat price you approve before any work begins.',
     sharedFaqs: [
       {
         q: 'How do you price AC repair in Dent?',

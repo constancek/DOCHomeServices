@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia is an older village, and Census figures put its median home at 1955, so the AC we service there usually went into a house first built for heat alone. You’ll often find ducts threaded through tight spaces, a coil perched on a basement furnace and a condenser set close against the wall. Roughly one home in four is in an apartment building, and those visits are booked by landlords. A flat price comes before any work, along with an honest word if your system needs nothing.',
+    'Batavia is an older village, and Census figures put its median home at 1955, so the AC we service there usually went into a house first built for heat alone. That history shows in the equipment: ducts threaded through tight spaces, a coil perched on a basement furnace and a condenser set close against the wall. Roughly one home in four is in an apartment building, and those visits are booked by landlords. Whoever books, a flat price comes before any work, along with an honest word if your system needs nothing.',
   commonIntro:
     'In Batavia, a spring visit tends to follow one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'For an AC with no service history, a house just bought or a landlord’s set of units nobody has checked, a spring tune-up in Batavia is a good use of money. A gurgling drain, a fresh buzz or one room that won’t keep up are reasons too. It isn’t worth booking for a system serviced in the past year that runs well. If the AC won’t cool or ice has formed on its lines, that’s a job for AC Repair. A system we’ve said should be replaced isn’t worth tuning up. Keep the outdoor unit clear and change the filter between visits. Once a year is plenty.',
+        body: 'For an AC with no service history, a house just bought or a landlord’s set of units nobody has checked, a spring tune-up in Batavia is a good use of money, and a gurgling drain, a fresh buzz or one room that won’t keep up are reasons too. It isn’t worth booking for a system serviced in the past year that runs well. Nor is it the right visit when the AC won’t cool or ice has formed on its lines, which is a job for AC Repair, or for a system we’ve said should be replaced. Between visits, keep the outdoor unit clear and change the filter, and once a year is plenty for the tune-up itself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Batavia',
@@ -52,7 +52,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Is there AC upkeep I can do between visits?',
-        a: 'Fit a fresh filter once the old one goes grey, rake mulch away from the base of the outdoor cabinet, keep the registers uncovered and change thermostat batteries when the screen dims. Leave the outdoor unit’s panels on, and don’t touch the copper piping or the coil fins.',
+        a: 'Yes, a few small habits keep the system in good shape between visits. Fit a fresh filter once the old one goes gray, rake mulch away from the base of the outdoor cabinet so air can reach it, keep the registers uncovered and change thermostat batteries when the screen dims. Anything past that waits for us: leave the outdoor unit’s panels on, and don’t touch the copper piping or the coil fins.',
       },
     ],
   },

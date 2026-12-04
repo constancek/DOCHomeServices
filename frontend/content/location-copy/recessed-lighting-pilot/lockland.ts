@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Lockland',
-        body: 'People in Lockland usually phone about gloom, whether that’s shaded counters, a landing where the top step disappears, or a parlor lit from lamps on the floor. A fresh bulb, a flipped wall switch, a peek at the breaker and a dimmer labeled for LED rule out the easy causes. After that we watch how the room is used, sketch the layout, match a housing to the ceiling, run wire, mount each light and test the output. Cans set wide apart leave stripes of shadow, and crowding them turns the room flat and glary. Light belongs over the work, the chairs and the path.',
+        body: 'People in Lockland usually phone about gloom, whether that’s shaded counters, a landing where the top step disappears, or a parlor lit from lamps on the floor. A fresh bulb, a flipped wall switch, a peek at the breaker and a dimmer labeled for LED rule out the easy causes. After that we watch how the room is used, sketch the layout, match a housing to the ceiling, run wire, mount each light and test the output. Spacing is where the layout earns its keep: cans set wide apart leave stripes of shadow, crowding them turns the room flat and glary, and the light belongs over the work, the chairs and the path.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Lockland',
@@ -35,7 +35,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Lockland',
-        body: 'Inside the kitchens of Lockland, LED cans aim light down onto the cutting board instead of over your shoulder. They draw far less power than incandescent bulbs and go years before anyone climbs a ladder again. Along a hallway they carry light from the front door back to the stairs. Bathrooms get a damp-listed trim near the tub. Even a narrow pre-war room reads larger once the ceiling glows evenly.',
+        body: 'Inside the kitchens of Lockland, LED cans aim light down onto the cutting board instead of over your shoulder, and they draw far less power than incandescent bulbs and go years before anyone climbs a ladder again. The same fixtures work elsewhere in the house: along a hallway they carry light from the front door back to the stairs, and in bathrooms a damp-listed trim goes near the tub. Even a narrow pre-war room reads larger once the ceiling glows evenly.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const lockland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the quote for recessed lights in Lockland?',
-        a: 'Once the layout is drawn, the price follows the can count, how hard the cavity above is to reach and how much wire has to run. You get a single flat figure. Gutted ceilings during a remodel cost less than old plaster. Qualifying homeowners may finance.',
+        a: 'Once the layout is drawn, the price follows the can count, how hard the cavity above is to reach and how much wire has to run, and you get a single flat figure. Gutted ceilings during a remodel cost less than old plaster for that reason, since the cavity is already open. Qualifying homeowners may finance.',
       },
       {
         q: 'Is a recessed light safe above a tub in Lockland?',

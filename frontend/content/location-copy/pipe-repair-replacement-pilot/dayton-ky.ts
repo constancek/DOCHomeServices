@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'Dayton, across the Ohio River from Cincinnati, splits into two housing ages, and pipe repair follows the split. Census figures date nearly half its homes to 1939 or earlier, an age of galvanized risers and cast-iron drains that are wearing thin by now. Nearly a fifth went up after 2000, and those tend to leak at a fitting or freeze at a hose bib. About four households in ten rent, so landlords phone us often. Owners see the failed pipe and a written flat price before we cut.',
   emergencyParagraph:
-    'In Dayton, a split supply line floods a wall cavity and the room below until the main is closed, so learn where that valve sits. Soaked framing breeds mold, toughest on residents with asthma. Old pipes tucked into exterior walls crack during a hard freeze. Burst-pipe calls across Dayton usually get a plumber that day, weekends no exception.',
+    'In Dayton, a split supply line floods a wall cavity and the room below until the main is closed, so learn where that valve sits. Soaked framing then breeds mold, toughest on residents with asthma. The risk peaks in a hard freeze, when old pipes tucked into exterior walls crack. Burst-pipe calls across Dayton usually get a plumber that day, weekends no exception.',
   commonIntro:
     'From pre-war houses to newer apartment buildings in Dayton, pipe trouble tends to look like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Dayton',
-        body: 'Nearly half the housing in Dayton dates from before the war, and in those houses the pipe itself is usually what fails. Galvanized supply rusts inward until a threaded joint seeps, and cast-iron drains thin along their undersides or crack outright. Roots sometimes find an old drain line near where it exits the foundation. Newer buildings have younger pipe, so the trouble there is a worn stop valve, a failed fitting or a line that froze. Caustic drain cleaner speeds damage in old metal. Since every one of those calls for a different fix, the cause gets pinned down first.',
+        body: 'Nearly half the housing in Dayton dates from before the war, and in those houses the pipe itself is usually what fails. Galvanized supply rusts inward until a threaded joint seeps, and cast-iron drains thin along their undersides or crack outright, damage that caustic drain cleaner only speeds up in old metal. Roots sometimes find an old drain line near where it exits the foundation. Newer buildings have younger pipe, so the trouble there is a worn stop valve, a failed fitting or a line that froze. Since every one of those calls for a different fix, the cause gets pinned down first.',
       },
       {
         title: 'Pipe Repair or Replacement in Dayton',

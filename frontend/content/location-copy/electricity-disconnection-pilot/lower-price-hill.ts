@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Once the utility pulls the meter on a building in Lower Price Hill, every flat behind it stays dark until our licensed electrician has mended the owner’s share of the service and an inspector, nearly every time, has approved that mend. Census figures put the median home here at 1938, and most units are rented, many inside two-families and small buildings. Sockets warmed for generations, first panels and thin grounding all lengthen the inspector’s list. Owners get our diagnosis, then a figure on paper.',
   emergencyParagraph:
-    'When the service dies, every flat on it goes without heat or cooling, the sump pump quits, and tenants feel it quickly. Don’t stand near a meter box swung off the wall. If a wire is down anywhere in Lower Price Hill, call 911 and Duke Energy Ohio first. Most calls get an electrician there the same day, weekends too.',
+    'When the service dies, every flat on it goes without heat or cooling and the sump pump quits, so tenants feel it quickly. Until help arrives, don’t stand near a meter box that has swung off the wall, and if a wire is down anywhere in Lower Price Hill, call 911 and Duke Energy Ohio first. Most calls get an electrician there the same day, weekends too.',
   commonIntro:
     'Across the old houses and small apartment buildings in Lower Price Hill, these are what usually keep the power off:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Lower Price Hill',
-        body: 'Tags in these old buildings usually trace to a failing panel, grounding nobody installed or conductors within reach, which is what generations of patching leave behind. That tag forbids anyone to energise. Cosmetic fixes won’t shift it; our licensed electrician has to cure the fault and an inspector has to sign the cure. Keep the tag, hanger or letter, since its wording normally explains the cutoff. Only the utility may refit a meter it locked or pulled. Ohio treats meddling with one as a crime, and it would drive current into gear the crew already rejected.',
+        body: 'Tags in these old buildings usually trace to a failing panel, grounding nobody installed or conductors within reach, which is what generations of patching leave behind. That tag forbids anyone to energize the service, and cosmetic fixes won’t shift it: our licensed electrician has to cure the fault and an inspector has to sign the cure. Keep the tag, hanger or letter, since its wording normally explains the cutoff. Only the utility may refit a meter it locked or pulled, because Ohio treats meddling with one as a crime, and doing it would drive current into gear the crew already rejected.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Lower Price Hill',
-        body: 'A flat or house left unoccupied for months gets extra care before current returns, because its panel and grounding may be decades out of date. Some need only a brief inspection, others a new panel, and the owner learns which once we’ve looked. Labour, permit and inspection cost much alike either way, so your quote lays a refit beside a correctly sized new service.',
+        body: 'A flat or house left unoccupied for months gets extra care before current returns, because its panel and grounding may be decades out of date. Some need only a brief inspection, others a new panel, and the owner learns which once we’ve looked. Since labor, permit and inspection cost much alike either way, your quote lays a refit beside a correctly sized new service.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lower Price Hill Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a disconnection repair for a building in Lower Price Hill?',
-        a: 'Whatever failed sets it. One blackened socket in a meter bank is modest next to a new service for an entire building. Once diagnosed, the owner approves one fixed figure before we begin, and utility charges stay with the utility. Qualifying homeowners may finance.',
+        a: 'Whatever failed sets the price. One blackened socket in a meter bank is a modest repair next to a new service for an entire building, so we diagnose the fault before quoting anything. Once we have, the owner approves one fixed figure before we begin. Utility charges stay with the utility and aren’t part of our figure. Qualifying homeowners may finance.',
       },
       {
         q: 'How long are tenants in Lower Price Hill usually without power?',
@@ -54,7 +54,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Could an owner put the meter back without the utility in Lower Price Hill?',
-        a: 'No. Any meter the utility locked or pulled stays its property, and Ohio makes tampering with one a criminal offence. The fault behind that cutoff remains as well, so restoring current before our repair would energise unsafe gear with tenants living above it.',
+        a: 'No. Any meter the utility locked or pulled stays its property, and Ohio makes tampering with one a criminal offense. The fault behind that cutoff remains as well, so restoring current before our repair would energize unsafe gear with tenants living above it.',
       },
     ],
   },

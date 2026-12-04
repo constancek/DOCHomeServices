@@ -27,11 +27,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Crescent Springs',
-        body: 'In Crescent Springs, most homes were built from 1980 on, so going LED is usually about better light, not rescuing old cable. Current flowing through an LED’s semiconductor turns into light on the spot, rather than warming a filament the way incandescent bulbs did while losing most of their energy as heat. That explains why LED draws less, stays cool and keeps going far longer. Whenever a fitting goes dark, try another bulb, then its switch and breaker. We look over the room, recommend fittings and positions, lay out connections, install, judge brightness and confirm code.',
+        body: 'In Crescent Springs, most homes were built from 1980 on, so going LED is usually about better light, not rescuing old cable. An LED turns current flowing through its semiconductor into light on the spot, rather than warming a filament the way incandescent bulbs did while losing most of their energy as heat. That is why LED draws less, stays cool and keeps going far longer. Our part starts with the room: we look it over, recommend fittings and positions, lay out connections, install, judge the brightness and confirm code. Once they’re in, if a fitting goes dark, try another bulb first, then its switch and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Crescent Springs',
-        body: 'Even newer homes often carry dimmers sized for heavy filament loads, and LEDs on them whine or flutter. Changing to a dimmer intended for LED is a small, plain fix. Strips under cabinets need a feed from a nearby circuit plus a reachable switch. Converting aging cans or adding recessed housings means new cable, and a busy kitchen may need a circuit of its own. Any dated fittings or switches get brought up to current code. Permits are pulled wherever they’re needed, and nothing gets wired until you’ve approved its cost.',
+        body: 'Even newer homes often carry dimmers sized for heavy filament loads, and LEDs on them whine or flutter, but changing to a dimmer intended for LED is a small, plain fix. Other upgrades take more wiring. Strips under cabinets need a feed from a nearby circuit plus a reachable switch, while converting aging cans or adding recessed housings means new cable, and a busy kitchen may need a circuit of its own. Any dated fittings or switches we find along the way get brought up to current code. Permits are pulled wherever they’re needed, and nothing gets wired until you’ve approved its cost.',
       },
       {
         title: 'LED Color Temperature by Room in Crescent Springs',
@@ -44,7 +44,7 @@ export const crescentSprings: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Crescent Springs?',
-        a: 'LED fittings are cheap nowadays, so you’re mostly paying for labor and cable, maybe strips under cabinets, recessed housings, a new circuit or dimmers needing a change. A single set cost comes first, driven by fitting count, how complex the install turns out and which lighting you choose. Qualifying homeowners can arrange financing.',
+        a: 'LED fittings are cheap nowadays, so most of what you pay for is labor and cable, plus any strips under cabinets, recessed housings, a new circuit or dimmers that need changing. You get a single set cost first, driven by fitting count, how complex the install turns out and which lighting you choose, and qualifying homeowners can arrange financing on that figure.',
       },
       {
         q: 'Why do my LED lights flicker on the dimmer in Crescent Springs?',

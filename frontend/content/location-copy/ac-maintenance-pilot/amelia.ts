@@ -12,7 +12,7 @@ export const amelia: LocationServiceCopy = {
     },
     {
       q: 'Who books AC maintenance for a rented townhome in Amelia?',
-      a: 'The owner of the system does, which means the landlord or the management company, not the tenant. Describe the noise, the leak or the weak airflow in a written message to them. Ohio’s ORC 5321.04 (A)(4) requires a landlord who provides air conditioning to keep it in good and safe working order. We service air conditioners, not leases.',
+      a: 'The owner of the system does, which means the landlord or the management company, not the tenant, because Ohio’s ORC 5321.04 (A)(4) requires a landlord who provides air conditioning to keep it in good and safe working order. As a tenant, describe the noise, the leak or the weak airflow in a written message to them. We service air conditioners, not leases.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Amelia',
-        body: 'Electricity heats 60.8% of homes in Amelia. That points to heat pumps in many newer houses and townhomes, though the figure also lumps in electric furnaces and baseboard heaters. With no off-season, a heat pump needs two visits, one in spring for cooling and one in fall for heating, when its reversing valve and defrost board are tested. Pair central air with a gas furnace and spring alone will do. Repairs are on our Heat Pumps page.',
+        body: 'Electricity heats 60.8% of homes in Amelia, which points to heat pumps in many newer houses and townhomes, though the figure also lumps in electric furnaces and baseboard heaters. A heat pump has no off-season, so it needs two visits, one in spring for cooling and one in fall for heating, when its reversing valve and defrost board are tested. Central air paired with a gas furnace only needs the spring visit. If the heat pump needs repairs, those are on our Heat Pumps page.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Book AC Maintenance With Us',
@@ -44,7 +44,7 @@ export const amelia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an AC tune-up cost in Amelia?',
-        a: 'You agree to one flat number before anything begins. Heat pump or central air, and whether the air handler is wedged in an upstairs closet, move it up or down. A landlord with a row of townhomes gets one quote for the lot, and repairs we find each carry a separate price.',
+        a: 'You agree to one flat number before anything begins. Whether it’s a heat pump or central air, and whether the air handler is wedged in an upstairs closet, moves that number up or down. A landlord with a row of townhomes gets one quote for the lot, and any repairs we find each carry a separate price.',
       },
       {
         q: 'How often do a heat pump and an AC need servicing?',

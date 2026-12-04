@@ -4,7 +4,7 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'Old supply pipe giving up is the emergency we see coming in Melbourne. The typical house went up around 1958 by Census count, close to a third predate 1940, and galvanized line of that vintage scales up inside until a joint weeps or a run splits. Detached houses make up nine in ten homes here, mostly owner-occupied. Our plumber stops the water, then sets a flat price you agree to before the real repair.',
   emergencyParagraph:
-    'Sewage creeping across a floor where children play, or a split line raining onto a finished room, gets worse each hour it runs. Cincinnati weather records from NOAA log about 100 freezing nights in a normal year, and old pipe hugging an exterior wall in Melbourne is the first to crack. Most get a plumber that day, Sundays too.',
+    'Sewage creeping across a floor where children play, or a split line raining onto a finished room, gets worse each hour it runs. Cold makes these calls more common: Cincinnati weather records from NOAA log about 100 freezing nights in a normal year, and old pipe hugging an exterior wall in Melbourne is the first to crack. Most calls get a plumber that day, Sundays too.',
   commonIntro:
     'These four emergencies come up most in the older, owner-occupied houses of Melbourne.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Melbourne',
-        body: 'Your first job is the main shutoff, which in older houses in Melbourne usually sits by the meter. When only one toilet or sink is misbehaving, its own stop valve is enough. Leave backed-up drains alone, and steer children and pets away from the wet. At the first smell of gas, walk everyone outside and dial the gas utility or 911 from there. We stay on the line while you hunt for the valve.',
+        body: 'Your first job is the main shutoff, which in older houses in Melbourne usually sits by the meter, though when only one toilet or sink is misbehaving, its own stop valve is enough. While the water is off, leave backed-up drains alone rather than running them, and steer children and pets away from the wet. At the first smell of gas, walk everyone outside and dial the gas utility or 911 from there. If the valve is hard to find, we stay on the line while you hunt for it.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Call Us for Emergency Plumbing',

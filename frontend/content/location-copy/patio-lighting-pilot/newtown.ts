@@ -39,7 +39,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Newtown',
-        body: 'Lacking an outdoor receptacle near the seating, or wanting the lights switched indoors, means an added circuit. On a covered patio that often goes up through the porch ceiling, and on an open one it can mean lifting a little sod. We explain that cost first. Every added circuit has GFCI protection, connections sit in sealed outdoor boxes, and we pull the permit where one is needed.',
+        body: 'If there’s no outdoor receptacle near the seating, or you want the lights switched from indoors, the job needs an added circuit. On a covered patio that cable often goes up through the porch ceiling, and on an open one it can mean lifting a little sod, so we explain that cost first. Every added circuit has GFCI protection, connections sit in sealed outdoor boxes, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const newtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is patio lighting priced in Newtown?',
-        a: 'The fixtures account for some of it. The rest comes from whether an outdoor receptacle already exists, how far an added circuit runs from the breaker panel, and whether you want it on an indoor switch. You get a flat rate before we start, and homeowners who qualify can spread it out with financing.',
+        a: 'The fixtures account for some of it, and the rest comes from whether an outdoor receptacle already exists, how far an added circuit runs from the breaker panel, and whether you want the lights on an indoor switch. You get a flat rate before we start, and homeowners who qualify can spread it out with financing.',
       },
       {
         q: 'How long will patio lighting take at my house in Newtown?',

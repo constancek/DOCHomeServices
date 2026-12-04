@@ -35,7 +35,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Newtown',
-        body: 'LED cans burn for years and pull far less power than incandescent bulbs, so a fresh remodel stays bright without a ladder coming out often. Over a new island they light prep space evenly. Bathrooms get damp-rated trims. A basement media room gets glow from wall to wall, and small spots can graze a cabinet run, a stone fireplace or framed photos.',
+        body: 'LED cans burn for years and pull far less power than incandescent bulbs, so a fresh remodel in Newtown stays bright without a ladder coming out often. Placed over a new island, they light prep space evenly, and in bathrooms they get damp-rated trims to handle the steam. A basement media room gets glow from wall to wall, and small spots can graze a cabinet run, a stone fireplace or framed photos so the room has some depth.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const newtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of recessed lighting in Newtown?',
-        a: 'It comes down to how many fixtures the room calls for, how easily we can reach above the drywall and what wiring has to run. We draw the layout, then quote one flat rate. Joists left open mid-remodel save money. Financing is open to qualifying homeowners.',
+        a: 'It comes down to how many fixtures the room calls for, how easily we can reach above the drywall and what wiring has to run, which is why joists left open mid-remodel save money. We draw the layout, then quote one flat rate. Financing is open to qualifying homeowners.',
       },
       {
         q: 'Are recessed lights safe in a bathroom?',

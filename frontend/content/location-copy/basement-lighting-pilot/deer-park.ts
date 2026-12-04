@@ -12,7 +12,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'We rent out a house in Deer Park. Who is responsible for the basement light fixtures?',
-      a: 'Ohio’s ORC 5321.04 (A)(4) puts that on the landlord for electrical fixtures the landlord supplies, which must stay in good and safe working order. We install lights, not leases. Owners or managers approve new fixtures or circuits and schedule us, while a tenant still swaps bulbs and reports a flicker.',
+      a: 'Ohio’s ORC 5321.04 (A)(4) puts that on the landlord for electrical fixtures the landlord supplies, which must stay in good and safe working order. Owners or managers therefore approve new fixtures or circuits and schedule us, while a tenant still swaps bulbs and reports a flicker. We install lights, not leases.',
     },
   ],
   overrides: {

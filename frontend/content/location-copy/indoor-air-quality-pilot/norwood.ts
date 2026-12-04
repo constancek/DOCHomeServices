@@ -31,11 +31,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spending money here pays off for a child with asthma, a spouse with hay fever, a cellar that smells like an old tent, winter air that leaves lips cracked, a house kept shut tight all year, or a cat whose hair coats every register. Don’t spend it on a clogged filter, which a cheap replacement may cure, or on one stuffy bedroom, where a portable unit is plenty. Water coming through a foundation crack gets fixed before mold treatment. A gas smell or a sounding carbon monoxide alarm is an emergency, not an appointment. On your own, keep the bath fan running after showers and furniture off the returns.',
+        body: 'Spending money here pays off for a child with asthma, a spouse with hay fever, a cellar that smells like an old tent, winter air that leaves lips cracked, a house kept shut tight all year, or a cat whose hair coats every register. Don’t spend it on a clogged filter, which a cheap replacement may cure, or on one stuffy bedroom, where a portable unit is plenty. Water coming through a foundation crack gets fixed before mold treatment, and a gas smell or a sounding carbon monoxide alarm is an emergency, not an appointment. Between visits, keep the bath fan running after showers and furniture off the returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Norwood',
-        body: 'Norwood sits in the Ohio Valley, which means muggy summers and parched winters once the furnace runs. A dehumidifier wired into the system dries out a basement through July and August. A humidifier mounted on the furnace adds moisture back from December on. To catch dust and allergens all over the house, a media filter or whole-home purifier at the blower cleans every room the ducts feed, odors included.',
+        body: 'Norwood sits in the Ohio Valley, which means muggy summers and parched winters once the furnace runs, so the equipment has to answer each season. A dehumidifier wired into the system dries out a basement through July and August, and a humidifier mounted on the furnace adds moisture back from December on. To catch dust and allergens all over the house, a media filter or whole-home purifier at the blower cleans every room the ducts feed, odors included.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Norwood Choose Us for Indoor Air Quality',

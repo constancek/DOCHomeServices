@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, Census figures show 27.4% of homes were built before 1940, decades before central air, so the AC was added later through ducts threaded into basements and closets, with the condenser parked in a side yard. Nearly half the city’s homes are rented, and landlords book those visits. Newer houses go faster, with the coil, filter and drain easy to reach. You hear the flat price before work starts, and if the AC needs nothing, we tell you.',
+    'In Hamilton, Census figures show 27.4% of homes were built before 1940, decades before central air, so the AC was added later through ducts threaded into basements and closets, with the condenser parked in a side yard. Those retrofits take more time to service than newer houses, which go faster because the coil, filter and drain are easy to reach. Nearly half the city’s homes are rented, and in those the landlords book the visits. You hear the flat price before work starts, and if the AC needs nothing, we tell you.',
   commonIntro:
     'In Hamilton, a spring AC visit usually gets booked after an owner or landlord spots one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Hamilton, it’s worth booking when the AC has no records, the house just changed owners, water has shown up around the indoor unit, or a buzz or squeal has started. Landlords with several units get the most value from doing them all in one spring round. It isn’t worth it for an AC serviced in the past year that cools normally, or for window units. A system that’s stopped cooling or iced up needs AC Repair, and one we’ve said should be replaced is better put toward a new one. Between visits, keep the condenser clear and the filter clean.',
+        body: 'In Hamilton, it’s worth booking when the AC has no records, the house just changed owners, water has shown up around the indoor unit, or a buzz or squeal has started. Landlords with several units get the most value from doing them all in one spring round. It isn’t worth it for an AC serviced in the past year that cools normally, or for window units. A system that’s stopped cooling or iced up is past a tune-up and needs AC Repair, and money for one we’ve said should be replaced is better put toward a new one. Between visits, keep the condenser clear and the filter clean.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Hamilton',
@@ -40,7 +40,7 @@ export const hamilton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Book AC Maintenance With Us',
     whyParagraph:
-      'Old basements, long condensate runs and rentals without paperwork are everyday work for us in Hamilton. Our technicians are licensed and insured, every employee passes background and drug checks, and the flat price comes before the work.',
+      'Old basements, long condensate runs and rentals without paperwork are everyday work for us in Hamilton, and the technicians handling them are licensed and insured. Every employee passes background and drug checks, and the flat price for a tune-up comes before the work.',
     sharedFaqs: [
       {
         q: 'How much does an AC tune-up cost in Hamilton?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'In Withamsville, lighting a yard can mean a postwar house or a whole apartment property. Census figures put the median home at 1980 and show just over half of households renting. Along the Ohio Pike corridor, postwar houses usually come with grown-in trees and shrubs tight to the foundation, while later lots are more open. Complexes light their common ground through owners and managers, and a rented house needs its landlord’s say-so. We walk the property, pencil in a layout and fix a price first.',
+    'In Withamsville, lighting a yard can mean a postwar house or a whole apartment property. Census figures put the median home at 1980 and show just over half of households renting. Along the Ohio Pike corridor, postwar houses usually come with grown-in trees and shrubs tight to the foundation, while later lots are more open. Who signs off depends on the property: complexes light their common ground through owners and managers, and a rented house needs its landlord’s say-so. We walk the property, pencil in a layout and fix a price first.',
   commonIntro:
     'These are the four points owners and managers raise most often in Withamsville.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Withamsville',
-        body: 'Two things drive the bill on any job in Withamsville, the fixtures and the cable it takes to reach them. A 12-volt transformer runs almost all of it, while household-voltage fixtures mean a licensed electrician and more involved work. Electrical permits here come from Clermont County Building Inspection, and we take one out wherever it applies. We finish with burial-rated cable matched to each run, gel-sealed joints and a transformer with headroom on a GFCI outlet above the drifts.',
+        body: 'Two things drive the bill on any job in Withamsville, the fixtures and the cable it takes to reach them. A 12-volt transformer runs almost all of it, while household-voltage fixtures mean a licensed electrician and more involved work, and electrical permits here come from Clermont County Building Inspection, which we take out wherever one applies. Whatever the mix, we finish with burial-rated cable matched to each run, gel-sealed joints and a transformer with headroom on a GFCI outlet above the drifts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians lay out each plan around the house or complex, waterproof every joint, bury rated cable and choose a transformer with room to grow. Owners and managers sign off on a fixed price before anything goes in the ground.',
+      'Our licensed electricians lay out each plan around the house or complex, then waterproof every joint, bury rated cable and choose a transformer with room to grow, so more lights can join later. Owners and managers sign off on a fixed price before anything goes in the ground.',
     sharedFaqs: [
       {
         q: 'What does it cost to light a house or complex in Withamsville?',

@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in New Miami',
-        body: 'A house on a village lot rarely needs much. Short markers run beside the walk, a recessed step light sits in the porch riser, one narrow beam climbs the shade tree and a small wall fixture covers the side or garage door. Flush well lights go into a bed if kids or the mower keep flattening stakes. We fit LED, and because each lamp sips current, the fixture farthest from the transformer glows like the nearest one. A photocell wakes the system at dusk and a timer puts it to bed. When it goes dark, look at that timer, the GFCI it plugs into and the breaker first.',
+        body: 'A house on a village lot rarely needs much. Short markers run beside the walk, a recessed step light sits in the porch riser, one narrow beam climbs the shade tree and a small wall fixture covers the side or garage door. Flush well lights go into a bed if kids or the mower keep flattening stakes. We fit LED, and because each lamp sips current, the fixture farthest from the transformer glows like the nearest one. A photocell wakes the system at dusk and a timer puts it to bed, so if it ever stays dark, look at that timer, the GFCI it plugs into and the breaker first.',
       },
       {
         title: 'Landscape Lighting Design in New Miami',

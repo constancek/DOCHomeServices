@@ -4,7 +4,7 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'Around West Chester, the bigger bill after a storm usually comes from the surge rather than the dark hours, since a strike near the line can fry a furnace board or heat pump inverter while the mast looks untouched. By Census figures, half the township’s houses predate 1988, and the 1990s out-built every other decade. So plenty of panels and entrance cables are first-generation, and a limb sagging the drop can do more harm than it shows. We take photos first, then you approve the price.',
   emergencyParagraph:
-    'When a storm cuts power in West Chester, the furnace or AC goes quiet and the sump pit fills with nothing to empty it. Tell 911 and Duke Energy Ohio about any sagging or fallen wire first. Diaries across the township fill by mid-morning, and still our electricians make it to most calls that day, weekends too.',
+    'When a storm cuts power in West Chester, the furnace or AC goes quiet and the sump pit fills with nothing to empty it. Before anything else, tell 911 and Duke Energy Ohio about any sagging or fallen wire. Diaries across the township fill by mid-morning after a storm like that, and still our electricians make it to most calls that day, weekends too.',
   commonIntro:
     'Houses from the township’s big building years, the 1970s to the 1990s, tend to need these after a storm in West Chester:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in West Chester',
-        body: 'Look out the front window and the whole street has come back on except your place. Then the fault nearly always lives on hardware that belongs to you. The utility’s territory is the poles, the line to your roof and the meter. Working back from the panel, the meter box, the hardware holding the mast, the mast itself and the weatherhead on top are yours, and the meter box is the bit that astonishes people. Line crews won’t switch on a box ripped from the siding or a mast that’s folded, so we photograph the damage, mend it, take care of the permit and inspection and organise the reconnect.',
+        body: 'Look out the front window and the whole street has come back on except your place, and the fault then nearly always lives on hardware that belongs to you. The utility’s territory is the poles, the line to your roof and the meter. Working back from the panel, the meter box, the hardware holding the mast, the mast itself and the weatherhead on top are yours, and the meter box is the bit that astonishes people. Line crews won’t switch on a box ripped from the siding or a mast that’s folded, so we photograph the damage, mend it, take care of the permit and inspection and organize the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in West Chester',
-        body: 'Read any fallen cable in West Chester as live. Give it a wide margin, herd the kids and the dog indoors, and don’t move the limb lying on it. Ring 911, then the utility, and only after that an electrician. Run the portable generator on the driveway, well short of any window or door, appliances on cords. Patch it into a wall outlet or the panel with no transfer switch and the current heads back out along the line, where it can electrocute a lineworker. Two trips of the main breaker means it stays off. Then ring us about the meter or mast, ahead of any raking or sawing.',
+        body: 'Read any fallen cable in West Chester as live. Give it a wide margin, herd the kids and the dog indoors, and don’t move the limb lying on it. Ring 911, then the utility, and only after that an electrician. If you run a portable generator, keep it on the driveway, well short of any window or door, with appliances on cords. Patch it into a wall outlet or the panel with no transfer switch and the current heads back out along the line, where it can electrocute a lineworker. When power comes back, a main breaker that trips twice stays off. After that, ring us about the meter or mast, ahead of any raking or sawing.',
       },
       {
         title: 'Surge Damage After a Storm in West Chester',
@@ -46,7 +46,7 @@ export const westChester: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in West Chester without power when the neighbours have it back?',
-        a: 'Those crews put back the utility’s side of things and stop dead at the meter. A meter box hauled off the siding or a kinked mast is your equipment, and they won’t energise it in that condition, so it waits until a licensed electrician repairs it and an inspector passes the job.',
+        a: 'Those crews put back the utility’s side of things and stop dead at the meter. Everything past that point is yours, so a meter box hauled off the siding or a kinked mast counts as your equipment, and they won’t energize it in that condition. It waits until a licensed electrician repairs it and an inspector passes the job.',
       },
       {
         q: 'What does my insurer need after storm damage in West Chester?',

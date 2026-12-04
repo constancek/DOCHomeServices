@@ -27,7 +27,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mount Airy',
-        body: 'Here the payoff is mainly capacity. Apartments and houses wired around 1964 were never planned for electric heat, a full kitchen, window units and a row of chargers all drawing together, and stretched circuits on aging insulation are how wiring fires get started. Bad wiring ranks among the leading reasons houses burn. Adding circuits spreads that demand out, ends the overheating and brings each unit up to current code. Swapping out any aluminum branch wiring gets rid of terminals that work loose and run hot. Owners end up with steadier power, space for bigger appliances, new lighting and smart devices, and a building worth more at sale.',
+        body: 'Here the payoff is mainly capacity. Apartments and houses wired around 1964 were never planned for electric heat, a full kitchen, window units and a row of chargers all drawing together, and stretched circuits on aging insulation are how wiring fires get started, which is why bad wiring ranks among the leading reasons houses burn. Adding circuits spreads that demand out, ends the overheating and brings each unit up to current code. Swapping out any aluminum branch wiring gets rid of terminals that work loose and run hot. Owners end up with steadier power, space for bigger appliances, new lighting and smart devices, and a building worth more at sale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Airy',
@@ -35,12 +35,12 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Airy',
-        body: 'Residents keep living in their apartments. We work through a building one unit at a time, and each household gets warning before its power goes down. Openings in walls and ceilings are listed on paper ahead of time. Cincinnati sends electrical permits to Inspection Bureau, Inc. (IBI) for review and inspection, and our office files ours and books the final.',
+        body: 'Residents keep living in their apartments while we work, because we go through a building one unit at a time and each household gets warning before its power goes down. Openings in walls and ceilings are listed on paper ahead of time, so nobody is surprised by a hole. Cincinnati sends electrical permits to Inspection Bureau, Inc. (IBI) for review and inspection, and our office files ours and books the final.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Airy Choose Us for Home Rewiring',
     whyParagraph:
-      'Mid-century buildings full of overloaded circuits are familiar ground for our licensed electricians, who ground each run and divide the load sensibly across the panel. Every job meets current code, priced flat beforehand.',
+      'Mid-century buildings full of overloaded circuits are familiar ground for our licensed electricians, who ground each run and divide the load sensibly across the panel. The finished work meets current code, and its flat price is settled before work starts.',
     sharedFaqs: [
       {
         q: 'What does rewiring an apartment or house cost in Mount Airy?',

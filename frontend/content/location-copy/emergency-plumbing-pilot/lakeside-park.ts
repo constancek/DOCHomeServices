@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Along the Dixie Highway and the streets off Buttermilk Pike, emergency plumbing in Lakeside Park usually traces to houses older than their neighbours in nearby cities. Census figures give a middle build year of 1964, and about one home in six predates 1940, an older mix than the other cities sharing the 41017 ZIP code. Most are owner-occupied detached houses, with a handful of small apartment buildings. Our plumber stops the flow first and agrees a fixed price with you before repairing.',
+    'Along the Dixie Highway and the streets off Buttermilk Pike, emergency plumbing in Lakeside Park usually traces to houses older than their neighbors in nearby cities. Census figures give a middle build year of 1964, and about one home in six predates 1940, an older mix than the other cities sharing the 41017 ZIP code. Most are owner-occupied detached houses, with a handful of small apartment buildings, so the person who calls is usually the one deciding on the repair. Our plumber stops the flow first and agrees a fixed price with you before repairing.',
   emergencyParagraph:
-    'A failed line above a finished family room keeps doing harm until the valve is shut, soaking drywall, carpet and wiring further each hour. Pipe that runs along an outside wall in a house from the 1940s or 1950s splits once nights stay below freezing. Most calls get a licensed plumber the same day, Saturdays and Sundays as well.',
+    'A failed line above a finished family room keeps doing harm until the valve is shut, soaking drywall, carpet and wiring further each hour, so close it first. Winter adds a second risk in houses from the 1940s or 1950s, where pipe that runs along an outside wall splits once nights stay below freezing. Whatever the cause, most calls get a licensed plumber the same day, Saturdays and Sundays as well.',
   commonIntro:
     'Between the prewar houses, the mid-century streets and a few small apartment buildings in Lakeside Park, these four calls come in most:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed, background-checked plumbers answer seven days a week and reach most houses in Lakeside Park on the day you call. We stop the water, repair what actually broke and fix one price beforehand, Sundays at no extra.',
+      'Licensed, background-checked plumbers answer seven days a week and reach most houses in Lakeside Park on the day you call. Once there, we stop the water, repair what actually broke and fix one price beforehand, with Sundays at no extra charge.',
     sharedFaqs: [
       {
         q: 'What should count as a plumbing emergency in Lakeside Park?',

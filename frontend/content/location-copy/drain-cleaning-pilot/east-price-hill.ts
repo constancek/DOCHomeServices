@@ -4,7 +4,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
     'Drain calls in East Price Hill are often building calls. Census figures show more than six in ten homes are rented, and a good share sit in two-families, four-flats and apartment blocks where one stack carries several kitchens, so grease from the third floor can surface in a first-floor tub. Roughly four in ten homes date from 1939 or earlier, with cast iron and basement floor drains, while streets built in the 1960s add long laterals under shade trees. Tenants tell management, and owners accept a fixed price before work.',
   emergencyParagraph:
-    'When sewage wells up through the lowest drain of a building on Warsaw Avenue or Glenway, every tenant upstairs should stop running water. It can make a baby or an immune-compromised neighbor sick, and plaster keeps drinking it in. MSD expects a backup report inside 48 hours. Most get cleared that day, weekends too.',
+    'When sewage wells up through the lowest drain of a building on Warsaw Avenue or Glenway, every tenant upstairs should stop running water, because each flush adds to what comes up below. It can make a baby or an immune-compromised neighbor sick, and plaster keeps drinking it in. MSD expects a backup report inside 48 hours, and most get cleared that day, weekends too.',
   commonIntro:
     'From the four-flats near Warsaw Avenue to the newer blocks uphill, these signs come up most across East Price Hill:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in East Price Hill',
-        body: 'In East Price Hill, apartment kitchens generate most of our work, since fat and food from several households meet inside one stack. Bathrooms build up hair laced with soap, and toilets start backing up once the stack beneath them narrows. For a lone slow shower, clean the strainer and plunge it a few times first. If two units report trouble on the same afternoon, look past the fixtures to the building sewer. Scouring it from cleanout to street brings back full flow and pushes the next round of tenant complaints further off.',
+        body: 'In East Price Hill, apartment kitchens generate most of our work, since fat and food from several households meet inside one stack. Bathrooms build up hair laced with soap, and toilets start backing up once the stack beneath them narrows. Not every slow drain points to the stack, though, and for a lone slow shower, clean the strainer and plunge it a few times first. If two units report trouble on the same afternoon, look past the fixtures to the building sewer, because scouring it from cleanout to street brings back full flow and pushes the next round of tenant complaints further off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in East Price Hill',

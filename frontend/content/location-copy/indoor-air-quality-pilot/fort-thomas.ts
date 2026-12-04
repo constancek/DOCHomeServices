@@ -31,7 +31,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment makes sense in Fort Thomas when a family member uses an inhaler, a hillside basement smells like wet stone, the furnace leaves lips chapped and doorknobs sparking, or a dog shares the couch. It doesn’t when the filter hasn’t been changed in ages; a new one may be all that’s wrong. One stuffy room can often get by with a portable purifier. Water still leaking in will feed mold, so that leak is fixed first. A gas smell or carbon monoxide alarm needs 911 or the gas company, never an air test. Run bath and kitchen fans to help between visits.',
+        body: 'Equipment makes sense in Fort Thomas when a family member uses an inhaler, a hillside basement smells like wet stone, the furnace leaves lips chapped and doorknobs sparking, or a dog shares the couch. It doesn’t when the filter hasn’t been changed in ages, because a new one may be all that’s wrong, and one stuffy room can often get by with a portable purifier. Some problems have to be dealt with before any air equipment goes in. Water still leaking in will feed mold, so that leak is fixed first, and a gas smell or carbon monoxide alarm needs 911 or the gas company, never an air test. Between visits, running the bath and kitchen fans helps.',
       },
       {
         title: 'Humidity and Filtration for Homes in Fort Thomas',

@@ -33,16 +33,16 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Edgewood',
-        body: 'Bad weather starts most of the mast calls we take in Edgewood. A branch draped over the overhead wires never topples the pole, which is far beefier, so the whole tug lands on the pipe fixed to your house. Long gusty evenings lean it bit by bit. What we worry about is a lean that pries open the roof seal or the bolt holding the wires, because rain follows and Duke holds off on reconnecting. Anything storm-broken on your side is for your homeowner’s policy, not the utility. Once the weather clears, a glance from the driveway at the pipe, the weatherhead and the meter box tells you plenty.',
+        body: 'Bad weather starts most of the mast calls we take in Edgewood. A branch draped over the overhead wires never topples the pole, which is far beefier, so the whole tug lands on the pipe fixed to your house, and long gusty evenings lean it bit by bit. What we worry about is a lean that pries open the roof seal or the bolt holding the wires, because rain follows and Duke holds off on reconnecting. Because that pipe is yours, anything storm-broken on your side is for your homeowner’s policy, not the utility. Once the weather clears, a glance from the driveway at the pipe, the weatherhead and the meter box tells you plenty.',
       },
       {
         title: 'The Utility’s Side and Yours in Edgewood',
-        body: 'Duke’s ownership covers the meter and the overhead span running from its pole to the bolt on your siding. Your property starts at that bolt and includes the weatherhead, the pipe, the riser, the entrance cable and the meter box. Duke kills the service, our crew spends a single day on it, an inspector looks it over, and Duke brings power back. Booking day is when we file the permit and reserve that inspection.',
+        body: 'Duke’s ownership covers the meter and the overhead span running from its pole to the bolt on your siding. Your property starts at that bolt and includes the weatherhead, the pipe, the riser, the entrance cable and the meter box, so the repair follows a set order: Duke kills the service, our crew spends a single day on it, an inspector looks it over, and Duke brings power back. To keep that chain short, we file the permit and reserve the inspection on booking day.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Mast Repair',
     whyParagraph:
-      'Our licensed crew checks each piece between roofline and breakers first. The mast gets fixed or rebuilt to code, its roof opening gets sealed, the permit is filed on your first call and the figure comes first.',
+      'Our licensed crew checks each piece between roofline and breakers before any repair is planned. Then the mast gets fixed or rebuilt to code and its roof opening sealed, the permit is filed on your first call, and you hear the figure before work starts.',
     sharedFaqs: [
       {
         q: 'What does it cost to fix a service mast in Edgewood?',

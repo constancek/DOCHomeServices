@@ -27,15 +27,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Norwood',
-        body: 'Owners usually phone about a dim kitchen or a living room that runs on lamps. First, give any dead light a fresh bulb, then try its switch, glance at the breaker and confirm the dimmer works with LED. For more light overall, we walk through with you, poke at the plaster to find joists, and pencil each can where people chop, sit and pass. Spaced loosely, cans leave shadowy pockets; bunched up, they flatten everything into glare. You then get our recommended count, a housing chosen for that ceiling, and wiring, mounting and testing done in one visit.',
+        body: 'Owners usually phone about a dim kitchen or a living room that runs on lamps. Before anything else, give any dead light a fresh bulb, then try its switch, glance at the breaker and confirm the dimmer works with LED. If the room simply needs more light overall, we walk through with you, poke at the plaster to find joists, and pencil each can where people chop, sit and pass. Spacing decides the result, because cans spaced loosely leave shadowy pockets and cans bunched up flatten everything into glare. You then get our recommended count and a housing chosen for that ceiling, with the wiring, mounting and testing done in one visit.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Norwood',
-        body: 'Hidden above plaster in Norwood, you might find attic insulation, old cloth-covered cable or the subfloor of another apartment. Whenever insulation will touch a can, its housing must be listed for that contact. A fire-rated ceiling between flats stays shut until we know how its rating survives the openings. Most new cans need their own circuit, or at least a careful look at what the current one already powers, and we guard existing cable throughout. Gutted rooms go fast; finished lath means patient, tidy access. We pull the permit where one is needed.',
+        body: 'Hidden above plaster in Norwood, you might find attic insulation, old cloth-covered cable or the subfloor of another apartment. Whenever insulation will touch a can, its housing must be listed for that contact. A fire-rated ceiling between flats stays shut until we know how its rating survives the openings. Most new cans need their own circuit, or at least a careful look at what the current one already powers, and we guard existing cable throughout. How long the work takes depends on the room: gutted rooms go fast, while finished lath means patient, tidy access. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Norwood',
-        body: 'In a kitchen in Norwood, LED cans throw light onto the counter in front of you instead of over your shoulder. Bathrooms receive a damp-listed trim near the shower. Long hallways inside two-families brighten from door to door, and a finished basement stays clear of dangling hardware. LEDs draw much less power than old bulbs and last for years, handy above a steep stairwell.',
+        body: 'In a kitchen in Norwood, LED cans throw light onto the counter in front of you instead of over your shoulder. The same fixtures adapt room by room: bathrooms receive a damp-listed trim near the shower, long hallways inside two-families brighten from door to door, and a finished basement stays clear of dangling hardware. LEDs also draw much less power than old bulbs and last for years, which is handy above a steep stairwell where a bulb change means hauling out a tall ladder.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Recessed Lighting',

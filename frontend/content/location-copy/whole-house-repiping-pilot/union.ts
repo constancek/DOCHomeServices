@@ -27,15 +27,15 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Union',
-        body: 'Houses in Union are young, so the argument for a repipe rests on a pattern instead of corroded metal. Owners usually call once the repair receipts start to pile up, a stained ceiling one spring and a soaked vanity cabinet the next. New supply lines end that run of repeat leaks and the urgent visits that go with it. Force evens out once the pipe is sized to how the household uses water. We install PEX or copper made for decades of service, and a buyer reading the disclosure later sees plumbing that was redone on purpose.',
+        body: 'Houses in Union are young, so the argument for a repipe rests on a pattern instead of corroded metal. Owners usually call once the repair receipts start to pile up, a stained ceiling one spring and a soaked vanity cabinet the next. New supply lines end that run of repeat leaks and the urgent visits that go with it, and pressure evens out once the pipe is sized to how the household uses water. We install PEX or copper made for decades of service, so a buyer reading the disclosure later sees plumbing that was redone on purpose.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Union',
-        body: 'Evidence decides it. Our plumber walks every reachable run, studies the fittings and listens to how the lines react when a fixture shuts off. If one branch is failing, say the feed to one bathroom, we fix that branch and leave everything else alone. When drips have turned up all over the house or the fittings show wear throughout, a full repipe is the better long-run value. A kitchen redo or an addition is the natural moment. Either way, you approve an itemized figure first, and we pull the permit where code requires one.',
+        body: 'Evidence decides it. Our plumber walks every reachable run, studies the fittings and listens to how the lines react when a fixture shuts off. If one branch is failing, say the feed to one bathroom, we fix that branch and leave everything else alone. When drips have turned up all over the house or the fittings show wear throughout, a full repipe is the better long-run value, and a kitchen redo or an addition, with walls already open, is the natural moment for it. Either way, you approve an itemized figure first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Union',
-        body: 'Families stay in the house throughout. We move from one zone to the next and keep the taps working except for short breaks while each new section is joined, and you hear about those in advance. Most repipes here take a few days to a week depending on home size. The crew turns up when promised, explains each stage and clears its mess before leaving.',
+        body: 'Families stay in the house throughout a repipe. We move from one zone to the next and keep the taps working except for short breaks while each new section is joined, and you hear about those in advance. Most repipes here take a few days to a week depending on home size, and over that stretch the crew turns up when promised, explains each stage and clears its mess before leaving.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'What decides the price of repiping a house in Union?',
-        a: 'The square footage, how many fixtures it has and whether you go with PEX or copper. We don’t guess by phone. After seeing the pipe, we give you a line-item quote, and nothing begins until you approve it. Financing is available.',
+        a: 'The square footage, how many fixtures the house has and whether you go with PEX or copper set the price, so we don’t guess by phone. After seeing the pipe, we give you a line-item quote, nothing begins until you approve it, and financing is available if you want to spread the cost.',
       },
     ],
   },

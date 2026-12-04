@@ -37,7 +37,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in New Miami',
-        body: 'A house built around the time ARMCO took over the mill is due for a look inside its sewer, and repeating that every couple of years makes sense afterward. Get one before signing on a purchase too, and after any backup that returns. Clay typically holds up 50 to 60 years and cast iron 50 to 75 years. Scheduled cleanouts scour off fat, soap film and grit so an old pipe keeps moving.',
+        body: 'A house built around the time ARMCO took over the mill is due for a look inside its sewer, since clay typically holds up 50 to 60 years and cast iron 50 to 75 years. After that first look, repeating it every couple of years makes sense, and so does getting one before signing on a purchase and after any backup that returns. Between inspections, scheduled cleanouts scour off fat, soap film and grit so an old pipe keeps moving.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Sewer Repair',

@@ -33,12 +33,12 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Riverside',
-        body: 'Judge the equipment, never the address. Inside a 1970s block along US-50 the head on the wall might be fairly new, and a tired blower, a misreading sensor, a flare nut that seeps or a drain pump full of sludge on it gets fixed. A seized compressor, an internal coil leak, a board that has gone out of production, or one more head failing on a worn-out multi-zone system calls for a replacement figure too. Owners see both on one sheet. Swapping the system takes a City of Cincinnati mechanical permit through Buildings & Inspections, which our office files.',
+        body: 'Judge the equipment, never the address. Inside a 1970s block along US-50 the head on the wall might be fairly new, and if it has a tired blower, a misreading sensor, a flare nut that seeps or a drain pump full of sludge, that gets fixed. A seized compressor, an internal coil leak, a board that has gone out of production, or one more head failing on a worn-out multi-zone system calls for a replacement figure too, and owners see both on one sheet. Swapping the system takes a City of Cincinnati mechanical permit through Buildings & Inspections, which our office files.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Riverside Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Building owners along the river get a separate written figure for each apartment, and tenants open the door to someone who has passed background and drug screening. Weekend calls cost no more than weekday ones.',
+      'Building owners along the river get a separate written figure for each apartment, so every unit’s repair is priced on its own. Tenants, for their part, open the door to someone who has passed background and drug screening, and a weekend call costs no more than a weekday one.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a mini-split in Riverside?',
@@ -46,7 +46,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'Is it ever cheaper to replace a mini-split in Riverside than to fix it?',
-        a: 'Over time it can be. A dead compressor, a coil leaking inside, unobtainable parts or a unit that fails every summer often costs more to keep alive than to swap. A young unit with one bad part is cheaper to repair. Landlords get both quotes per apartment.',
+        a: 'Over time it can be. A dead compressor, a coil leaking inside, unobtainable parts or a unit that fails every summer often costs more to keep alive than to swap, while a young unit with one bad part is cheaper to repair. Landlords get both quotes for each apartment, so the choice can be made unit by unit.',
       },
       {
         q: 'What makes a mini-split drip water or blow warm air?',

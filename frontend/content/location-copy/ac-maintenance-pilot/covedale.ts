@@ -31,7 +31,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for a 1950s system nobody has a receipt for, a house you closed on this year, a drip line staining the basement floor by the furnace, a new rattle out back, or upstairs bedrooms that stay behind. A landlord with a rental house in Covedale can fit it in between tenants. It’s money wasted on an AC that a technician went over last spring and still cools every room. Warm air or ice on the copper belongs to AC Repair. A unit we’ve already called finished should go toward AC Installation & Replacement. Window units we don’t touch.',
+        body: 'Book one for a 1950s system nobody has a receipt for, a house you closed on this year, a drip line staining the basement floor by the furnace, a new rattle out back, or upstairs bedrooms that stay behind. A landlord with a rental house in Covedale can fit it in between tenants. It’s money wasted, though, on an AC that a technician went over last spring and still cools every room. Other problems go to other services: warm air or ice on the copper belongs to AC Repair, and a unit we’ve already called finished should go toward AC Installation & Replacement. Window units we don’t touch.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Covedale',

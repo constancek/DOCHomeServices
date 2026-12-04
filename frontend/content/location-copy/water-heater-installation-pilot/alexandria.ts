@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'Most of our installs in Alexandria happen in detached houses. Going by Census figures, 86.0% of homes here stand alone and the median one dates from 1994, so the old tank tends to sit in an open basement or garage with an ordinary vent and a short carry to the truck. That makes most jobs a same-spot swap. Older places near the historic downtown can be cramped, with corroded valves to change. First, though, we check whether one part would save the old heater.',
   emergencyParagraph:
-    'For a leaking tank, turn the cold feed valve on its top, then shut off gas or power. For a gas smell, leave, then call the gas company from outside, touching no switches or pilot. With a carbon monoxide alarm, people out first. Little ones, aging parents and anyone ill need hot water; most swaps are same day, weekends included.',
+    'For a leaking tank, turn the cold feed valve on its top, then shut off the gas or power. For a gas smell, leave first and call the gas company from outside, touching no switches or pilot on the way. With a carbon monoxide alarm, get people out before anything else. Little ones, aging parents and anyone ill need hot water, which is why most swaps happen the same day, weekends included.',
   commonIntro:
     'Homes in Alexandria tend to show the end of a tank in a few familiar ways:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Alexandria',
-        body: 'Your household picks the size, not the tank being pulled out. We want a head count, the number of bathrooms in daily use and the hour when everybody wants hot water. Fuel follows the house: gas homes get gas, electric homes get electric. A gas model isn’t connected until its vent and supply line pass our check. Tankless comes up only when a house is a real fit for it. We pull the permit where one is needed and carry the old tank out to our van.',
+        body: 'Your household picks the size, not the tank being pulled out, so we want a head count, the number of bathrooms in daily use and the hour when everybody wants hot water. Fuel follows the house: gas homes get gas, and electric homes get electric. A gas model isn’t connected until its vent and supply line pass our check, and tankless comes up only when a house is a real fit for it. We pull the permit where one is needed and carry the old tank out to our van.',
       },
       {
         title: 'Financing a New Water Heater in Alexandria',
@@ -46,7 +46,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new water heater in Alexandria?',
-        a: 'The kind of tank, gas or electric, what the vent needs, and how easy the old one is to get out. A garage swap is less work than a cramped basement corner behind the furnace. We quote one flat price after we look, and no work begins until you agree to it.',
+        a: 'The price depends on the kind of tank, gas or electric, what the vent needs, and how easy the old one is to get out. A garage swap is less work than a cramped basement corner behind the furnace. We quote one flat price after we look, and no work begins until you agree to it.',
       },
       {
         q: 'Repair or replace a water heater in Alexandria?',

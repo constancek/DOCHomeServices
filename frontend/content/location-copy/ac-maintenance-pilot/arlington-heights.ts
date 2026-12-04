@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Cooling came late to most houses in Arlington Heights. Census figures date 64.7% of the village’s 448 homes to 1939 or before, so any central air here was retrofitted, with ductwork squeezed past old framing, a coil riding atop the basement furnace and a condenser wedged wherever the yard allows. Rentals edge past half, at 53.5%, and owners handle that booking. Expect our flat quote ahead of any wrench work, and if your system is fine, we’ll simply say so.',
+    'Cooling came late to most houses in Arlington Heights. Census figures date 64.7% of the village’s 448 homes to 1939 or before, so any central air here was retrofitted, with ductwork squeezed past old framing, a coil riding atop the basement furnace and a condenser wedged wherever the yard allows. Rentals edge past half, at 53.5%, and in those homes the owner handles the booking. Whoever calls, expect our flat quote ahead of any wrench work, and if your system is fine, we’ll simply say so.',
   commonIntro:
     'One of these usually prompts a spring tune-up call from owners and landlords in Arlington Heights.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one after closing on a house here, for an AC whose history nobody wrote down, or for a rental flat sitting vacant between leases. Fresh rattling, a wet floor near the furnace, or upstairs bedrooms trailing the ground floor are good reasons too. The visit earns little when the AC was serviced inside the past year and behaves itself. A unit that has quit cooling or iced its lines wants AC Repair, not a tune-up. Once we’ve told you a system is due for replacement, bank the tune-up money toward its successor. Filters, a tidy condenser and thermostat batteries you can handle. A yearly visit is our standard advice.',
+        body: 'Book one after closing on a house here, for an AC whose history nobody wrote down, or for a rental flat sitting vacant between leases. Fresh rattling, a wet floor near the furnace, or upstairs bedrooms trailing the ground floor are good reasons too, since each hints at something slipping out of adjustment. The visit earns little when the AC was serviced inside the past year and behaves itself. A unit that has quit cooling or iced its lines has moved past a tune-up and wants AC Repair. Once we’ve told you a system is due for replacement, bank the tune-up money toward its successor. In between, filters, a tidy condenser and thermostat batteries are yours to handle, and a yearly visit is our standard advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Arlington Heights',
@@ -48,7 +48,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'When is the right time to service an air conditioner?',
-        a: 'Call in spring, a few weeks ahead of summer’s first hot spell, and the schedule is wide open. Central air needs that single annual check. A heat pump also carries the house through winter, so it deserves a second check every fall.',
+        a: 'Call in spring, a few weeks ahead of summer’s first hot spell, while the schedule is wide open. Central air needs only that single annual check, but a heat pump also carries the house through winter, so it deserves a second check every fall.',
       },
       {
         q: 'Can I do any AC maintenance myself between visits?',

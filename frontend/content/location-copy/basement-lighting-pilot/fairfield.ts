@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, a gloomy basement usually means a suspended tile ceiling and a lighting run as old as the house. Census figures give a median build year of 1978, with most streets dating from the 1960s and 1970s, so many lower levels were finished years after framing, under tiles, with a couple of fluorescent boxes and no plan. About a quarter of homes are in apartment buildings; basements come with the houses and townhouses. We pop a tile, check that circuit and quote.',
+    'In Fairfield, a gloomy basement usually means a suspended tile ceiling and a lighting run as old as the house. Census figures give a median build year of 1978, with most streets dating from the 1960s and 1970s, so many lower levels were finished years after framing, under tiles, with a couple of fluorescent boxes and no plan. About a quarter of homes are in apartment buildings, so this is mostly work in the houses and townhouses, which are the ones with basements. To see what’s up there, we pop a tile, check that circuit and quote.',
   commonIntro:
     'When a lower level feels like a cave, owners in Fairfield usually describe one of these four.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Fairfield',
-        body: 'Most lower levels we wire in Fairfield have a tile grid overhead, and recessed LED housings drop into it neatly. They sit flush, so the room keeps all of its modest height, and they spread light across the floor without the bulky boxes that make a low ceiling feel lower still. LED gives the same output year after year, draws much less power than those old tubes and gives off little heat in a room with barely any windows. We begin with what happens down there, check footprint and clearance, mark spacing, plan the runs, mount, test and confirm code.',
+        body: 'Most lower levels we wire in Fairfield have a tile grid overhead, and recessed LED housings drop into it neatly. They sit flush, so the room keeps all of its modest height, and they spread light across the floor without the bulky boxes that make a low ceiling feel lower still. LED gives the same output year after year, draws much less power than those old tubes and gives off little heat in a room with barely any windows. The job starts with what happens down there: we check footprint and clearance, mark spacing, plan the runs, mount the housings, then test and confirm everything meets code.',
       },
       {
         title: 'Basement Lighting Layouts in Fairfield',
@@ -39,7 +39,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Fairfield',
-        body: 'A lower level that turns damp gets damp-rated fixtures, and its outlets and lights may need GFCI protection. Before adding anything we open the panel, since a 1970s basement often shares one breaker with the furnace or laundry, and any new circuit comes with its figure first. In Fairfield, electrical permits come from the city’s Building & Zoning Division, not Butler County, and we file it whenever one applies.',
+        body: 'A lower level that turns damp gets damp-rated fixtures, and its outlets and lights may need GFCI protection. Before adding anything we open the panel, since a 1970s basement often shares one breaker with the furnace or laundry, and more lights on that breaker can push it over. Any new circuit comes with its figure first. In Fairfield, electrical permits come from the city’s Building & Zoning Division, not Butler County, and we file one whenever it applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Basement Lighting',

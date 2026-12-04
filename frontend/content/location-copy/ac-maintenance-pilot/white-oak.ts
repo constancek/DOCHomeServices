@@ -40,7 +40,7 @@ export const whiteOak: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Book AC Maintenance With Us',
     whyParagraph:
-      'We know the 1960s ranches in White Oak and the add-on ductwork many of them carry. Every employee is background-checked and drug-tested, our technicians are licensed and insured, and the price is agreed up front.',
+      'We know the 1960s ranches in White Oak and the add-on ductwork many of them carry, so a tune-up in one of them rarely holds surprises for our crews. Every employee is background-checked and drug-tested, our technicians are licensed and insured, and the price is agreed up front.',
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in White Oak?',
@@ -52,7 +52,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Is there any AC upkeep I can do on my own?',
-        a: 'Plenty. A grey filter should come out, and the fence line and flower beds should be kept a good arm’s length from the condenser. Make sure no rug or couch smothers a return, and give the thermostat new batteries each spring. Leave the cabinet screws, coil fins and copper lines to a technician.',
+        a: 'Plenty. Pull a gray filter and put in a fresh one, and keep the fence line and flower beds a good arm’s length from the condenser so it has room to breathe. Indoors, make sure no rug or couch smothers a return, and give the thermostat new batteries each spring. The cabinet screws, coil fins and copper lines are the part to leave to a technician.',
       },
     ],
   },

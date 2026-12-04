@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'In East Westwood, a heat pump is often the only heat a home has. Census figures put electric heat at 61.9% of homes, which also counts electric furnaces and baseboard, and about three in four homes are rented, many in buildings of five or more units. Most of the housing was built before 1980. So the caller is often a tenant, and the equipment belongs to the owner. We trace the fault, then quote the repair before anyone picks up a tool.',
+    'In East Westwood, a heat pump is often the only heat a home has. Census figures put electric heat at 61.9% of homes, which also counts electric furnaces and baseboard, and most of the housing was built before 1980. About three in four homes are rented, many in buildings of five or more units, so the caller is often a tenant while the equipment belongs to the owner. Whoever calls, we trace the fault, then quote the repair before anyone picks up a tool.',
   emergencyParagraph:
-    'NOAA’s normals show Cincinnati airport January lows near 23F. With no gas furnace behind it, an East Westwood apartment on electric heat gets cold quickly once the heat pump stops, and babies, older relatives and anyone ill feel that first. We repair heat pumps and their electric backup, most often on the day you call, weekends too.',
+    'NOAA’s normals show Cincinnati airport January lows near 23F. With no gas furnace behind it, an apartment in East Westwood on electric heat gets cold quickly once the heat pump stops, and babies, older relatives and anyone ill feel that first. We repair heat pumps and their electric backup, most often on the day you call, weekends too.',
   commonIntro:
     'Most East Westwood heat pump calls come from rented units, from tenants and the owners who manage them. These four show up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some cold-apartment calls need no technician. Look at the thermostat: heat is the setting you want, and a mode of cool or off explains a lot. A filter caked with dust starves the coil, so swap it. The outdoor condenser and the indoor air handler run on separate breakers; flip back whichever tripped. Rake leaves or snow off the outdoor cabinet. In a defrost the cabinet gives off vapor and its fan rests briefly, by design. Once heat returns, you don’t need us. Phone us when ice covers the coil and won’t melt, or something grinds. We inspect, name the fault and quote before touching it.',
+        body: 'Some cold-apartment calls need no technician. Start at the thermostat, since heat is the setting you want and a mode of cool or off explains a lot. A filter caked with dust starves the coil, so swap it. The outdoor condenser and the indoor air handler run on separate breakers, so flip back whichever tripped, and rake leaves or snow off the outdoor cabinet. During a defrost the cabinet gives off vapor and its fan rests briefly, by design. Once heat returns, you don’t need us. Phone us when ice covers the coil and won’t melt, or something grinds, and we’ll inspect, name the fault and quote before touching it.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in East Westwood?',

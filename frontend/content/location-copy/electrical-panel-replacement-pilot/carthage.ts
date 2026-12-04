@@ -29,15 +29,15 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Carthage',
-        body: 'The first panels in these houses fed little more than ceiling lights and a refrigerator. A new one gives central air, an electric range or a charger a circuit of its own, so the toaster stops taking out the bedroom. Breakers replace fuses, and every circuit is labeled inside the door. Landlords get fewer tenant calls about lost power. When a house or building sells, the buyer’s home inspector opens the panel early, and a new one settles that line of the report. That matters in a neighborhood where most homes are older than 1940.',
+        body: 'The first panels in these houses fed little more than ceiling lights and a refrigerator. A new one gives central air, an electric range or a charger a circuit of its own, so the toaster stops taking out the bedroom, and breakers replace fuses, with every circuit labeled inside the door. For landlords, that means fewer tenant calls about lost power. It pays off at sale time too, because the buyer’s home inspector opens the panel early and a new one settles that line of the report, which matters in a neighborhood where most homes are older than 1940.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Carthage',
-        body: 'Age alone won’t condemn a panel in Carthage, and our tests will tell. A breaker that’s failed, a lug gone loose or brown with heat, or one circuit with a fault gets put right inside the box you have. Screw-in fuses, a panel crammed past the point of adding circuits, browned or scorched plastic, or a model whose parts disappeared from supply houses means a new one. Both prices land in front of you. Before booking, see if the tripped breaker stays up after a reset, and look over the GFCI outlets in kitchen, bath, basement and yard for a popped one, since a single GFCI can silence several outlets.',
+        body: 'Age alone won’t condemn a panel in Carthage, and our tests will tell. A breaker that’s failed, a lug gone loose or brown with heat, or one circuit with a fault gets put right inside the box you have. Screw-in fuses, a panel crammed past the point of adding circuits, browned or scorched plastic, or a model whose parts disappeared from supply houses means a new one. Either way, both prices land in front of you. Before booking, see if the tripped breaker stays up after a reset, and look over the GFCI outlets in kitchen, bath, basement and yard for a popped one, since a single GFCI can silence several outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Carthage',
-        body: 'Load decides the size, meaning what the house or unit pulls today plus what’s planned, never the old box’s rating. A meter base or service line in rough shape enlarges the job, and you hear why before approving. Duke Energy Ohio owns its meter and line, and its crew pulls and restores power for the swap. Passing the final inspection closes the permit.',
+        body: 'Load decides the size, meaning what the house or unit pulls today plus what’s planned, never the old box’s rating. A meter base or service line in rough shape enlarges the job, and you hear why before approving. The swap itself involves the utility, since Duke Energy Ohio owns its meter and line, and its crew pulls and restores power around our work. Passing the final inspection then closes the permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Electrical Panel Replacement',

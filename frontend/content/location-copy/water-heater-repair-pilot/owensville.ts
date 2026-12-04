@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a small village in Stonelick Township, and most of its homes are rented, according to Census figures. Half the housing went up between 1960 and 1979, small apartment buildings alongside houses. That puts many water heaters in closets or utility rooms, with landlords deciding on repairs. Houses from the same years keep theirs in a basement or garage. We find what failed, explain it to whoever owns the heater, and price it before any work.',
+    'Owensville is a small village in Stonelick Township, and most of its homes are rented, according to Census figures. Half the housing went up between 1960 and 1979, small apartment buildings alongside houses, and that mix decides where the water heater sits. In the apartments it is usually in a closet or utility room, with a landlord deciding on repairs, while houses from the same years keep theirs in a basement or garage. Either way, we find what failed, explain it to whoever owns the heater, and price it before any work.',
   emergencyParagraph:
-    'Owensville renters with a tank spilling water: close the cold valve on its top pipe, turn the gas or breaker off, then contact the landlord. A gas smell means walking out without touching switches and ringing the gas company from the street. A CO alarm sends everyone outside first. Same day on most calls, weekends included.',
+    'If you rent in Owensville and the tank is spilling water, close the cold valve on its top pipe, turn the gas or breaker off, then contact the landlord. A gas smell means walking out without touching switches and ringing the gas company from the street, and a CO alarm sends everyone outside first. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Owensville is mostly 1960s and 70s housing, much of it rented, and these water heater problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Small tanks run out fast, so if several people just showered, give it time. A dial that got turned down is quick to check, and so is a tripped breaker on an electric model. On gas, a closed supply valve stops everything. Those are cases where you don’t need us. Lukewarm water from an electric heater is different, and so is rotten-egg smelling hot water or water on the floor under the tank. Call for those. Tenants report problems to the landlord rather than opening panels. On a visit we test the heater, explain what failed and give a flat price before any repair.',
+        body: 'Small tanks run out fast, so if several people just showered, give it time to recover. A dial that got turned down is quick to check, and so is a tripped breaker on an electric model, while on gas a closed supply valve stops everything. Those are cases where you don’t need us. Lukewarm water from an electric heater is different, and so is rotten-egg smelling hot water or water on the floor under the tank, so call for those. Tenants should report problems to the landlord rather than opening panels. On a visit we test the heater, explain what failed and give a flat price before any repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Owensville?',
-        body: 'Check the heater’s data plate instead of guessing from the building. An Owensville apartment with 1970s walls may hold a tank installed far more recently. On electric heaters, elements and thermostats get swapped; on gas units, thermocouples and gas valves do. Relief valves, anode rods and dip tubes are routine parts as well. Once the tank shell itself seeps, nothing short of a new heater works. Owners see a repair figure and a replacement figure per unit and decide. Tankless can be priced, but it isn’t something we push.',
+        body: 'Check the heater’s data plate instead of guessing from the building, since an apartment in Owensville with 1970s walls may hold a tank installed far more recently. What gets repaired depends on the fuel: on electric heaters, elements and thermostats get swapped, and on gas units, thermocouples and gas valves do. Relief valves, anode rods and dip tubes are routine parts on either kind. The one failure no part can fix is the tank shell itself, and once it seeps, nothing short of a new heater works. For each unit, owners see a repair figure and a replacement figure and decide between them. Tankless can be priced too, but it isn’t something we push.',
       },
     ],
     whyTitle: 'Why Owensville Landlords and Residents Call Us for Water Heater Repair',
@@ -42,11 +42,11 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Owensville?',
-        a: 'Price depends on the failed part and the heater’s fuel. Swapping an element usually takes less time than a gas control. The owner hears a flat figure after diagnosis and approves it before work starts. Financing is offered on replacements.',
+        a: 'Price depends on the failed part and the heater’s fuel, since swapping an element usually takes less time than replacing a gas control. Once we diagnose it, the owner hears a flat figure and approves it before work starts. If the heater turns out to need replacing rather than repairing, financing is offered on replacements.',
       },
       {
         q: 'Is it better to repair or replace a water heater in Owensville?',
-        a: 'A dry tank with one dead part gets repaired. A tank seeping through its body gets replaced. The date on the data plate says more than the age of the walls. Owners see both figures for each unit and pick.',
+        a: 'A dry tank with one dead part gets repaired, while a tank seeping through its body gets replaced, since the leak is in the tank itself. To judge which heater you have, the date on the data plate says more than the age of the walls. Owners see both figures for each unit and pick.',
       },
       {
         q: 'Why does the hot water run out so fast in my Owensville apartment?',

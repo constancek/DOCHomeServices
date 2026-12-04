@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale is two places under one name, a slice of the City of Cincinnati plus an unincorporated corner of Green Township. On the township side, Census numbers give a median build year of 1959, a full third of homes dating to the 1950s, and nearly all of them standing alone on their lots, which means lengthy laterals threaded with joints roots love. City-side houses skew older, plenty from before 1940. Sometimes the camera finds the public sewer at fault, not yours. You okay a written fixed price before we start.',
   emergencyParagraph:
-    'During a backup in Covedale, what the floor drain pushes up is sewage. Children and pets stay upstairs, and the household holds off on taps, toilets, dishwasher and washer. Should the level keep creeping while the main valve sits within safe reach, close it. Our plumbers reach most backups around Covedale that same day, Saturday or Sunday alike.',
+    'During a backup in Covedale, what the floor drain pushes up is sewage, so children and pets stay upstairs and the household holds off on taps, toilets, dishwasher and washer, since whatever goes down can come back up that drain. Should the level keep creeping while the main valve sits within safe reach, close it. Our plumbers reach most backups around Covedale that same day, Saturday or Sunday alike.',
   commonIntro:
     'Mid-century houses in Covedale, and the older ones on the city side, usually hint at trouble in one of these ways before the lateral shuts.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const covedale: LocationServiceCopy = {
     },
     {
       q: 'Is sewage damage something my homeowners policy in Covedale will pay for?',
-      a: 'Only with a sewer or water backup endorsement, an add-on missing from many standard policies. Dig your policy out this week rather than mid-backup. Our plumber photographs the cause and writes it up, giving you documentation for the claim.',
+      a: 'Only with a sewer or water backup endorsement, an add-on missing from many standard policies, so dig your policy out this week rather than mid-backup and see whether yours has it. If a backup does happen, our plumber photographs the cause and writes it up, giving you documentation for the claim.',
     },
     {
       q: 'Renting a house in Covedale, who calls the plumber about a backup?',
@@ -37,11 +37,11 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Covedale',
-        body: 'First thing in Covedale, a camera slides in through the cleanout and our plumber narrates the trip. Roots get sheared by a cutting cable, while grease and packed debris give way to a jetter. Back goes the camera for a second look, this time at the pipe wall past where the clog sat. Failed pipe means a written flat rate before any shovel. A lateral that has kept its round shape can often take a liner, and a section that collapsed or pulled apart gets replaced. You learn whose side of the property line holds the fault, and the photos and footage are yours to keep.',
+        body: 'First thing in Covedale, a camera slides in through the cleanout and our plumber narrates the trip. What it shows picks the tool: roots get sheared by a cutting cable, while grease and packed debris give way to a jetter. Back goes the camera for a second look, this time at the pipe wall past where the clog sat. If that wall has failed, you get a written flat rate before any shovel. A lateral that has kept its round shape can often take a liner, and a section that collapsed or pulled apart gets replaced. You learn whose side of the property line holds the fault, and the photos and footage are yours to keep.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Covedale',
-        body: 'A cable shreds the middle of a root mat and leaves the roots seated in the joint, so they regrow and, in Covedale as anywhere, the lateral closes on its old timetable. Grease and sags behave no differently. Owners who keep buying that snaking are buying a diagnosis nobody performed. One camera trip shows exactly what sits in the pipe and where.',
+        body: 'A cable shreds the middle of a root mat and leaves the roots seated in the joint, so they regrow and, in Covedale as anywhere, the lateral closes on its old timetable. Grease and sags behave no differently, building back at the same spot because nothing about the pipe has changed. Owners who keep buying that snaking are buying a diagnosis nobody performed, when one camera trip shows exactly what sits in the pipe and where.',
       },
     ],
     whyTitle: 'Why Homeowners in Both Parts of Covedale Choose Us for Sewer Backup Repair',
@@ -54,7 +54,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'What does it cost to fix a backed-up sewer in Covedale?',
-        a: 'The cause decides. Shearing roots out of one seam is a lighter job than digging up a caved length beneath a driveway. Prices quoted over the phone and changed on arrival aren’t our habit. After the camera run, a written flat rate goes in front of you for approval, and qualifying homeowners may finance.',
+        a: 'The cause decides. Shearing roots out of one seam is a lighter job than digging up a caved length beneath a driveway, and nobody can tell which you have without looking, so prices quoted over the phone and changed on arrival aren’t our habit. After the camera run, a written flat rate goes in front of you for approval, and qualifying homeowners may finance.',
       },
       {
         q: 'Is digging up the yard needed to fix a sewer in Covedale?',

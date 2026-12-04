@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Most heaters we maintain in Over-the-Rhine sit in apartments cut from 19th-century buildings. Census figures say 70.1% of the housing went up before 1940 and 70.0% of homes are rented, so the usual tank lives in a tight closet with a pan beneath it, one tank to each apartment, scheduled by the owner or manager. A few buildings keep a cellar tank on old venting. Newer condos need only a basic flush and valve test. Price comes first, and if a tank isn’t worth it, you’ll hear so.',
+    'Most heaters we maintain in Over-the-Rhine sit in apartments cut from 19th-century buildings. Census figures say 70.1% of the housing went up before 1940 and 70.0% of homes are rented, so the usual tank lives in a tight closet with a pan beneath it, one tank to each apartment, scheduled by the owner or manager. A few buildings keep a cellar tank on old venting, which gets a closer look, while newer condos need only a basic flush and valve test. Whatever the setup, the price comes first, and if a tank isn’t worth it, you’ll hear so.',
   commonIntro:
     'In Over-the-Rhine, a closet heater or a cellar tank that still works shows these signs when it needs servicing:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Over-the-Rhine',
-        body: 'Old building or new rehab, the work is the same. The tank is emptied and flushed until no grit comes out the hose. Grit means minerals from ordinary water, packed onto the tank bottom, where the burner or elements have to heat through them; that’s the popping and the short hot water. The anode, which corrodes so the tank lining doesn’t have to, gets inspected and quoted if it’s gone. We test the T&P valve and follow its line. Gas heaters: burner, pilot, vent, gas line. Electric: elements with thermostats. Closet pans and their drains get checked, cellar shutoffs tried. Nothing is fixed before you agree to the price.',
+        body: 'Old building or new rehab, the work is the same. The tank is emptied and flushed until no grit comes out the hose. That grit is minerals from ordinary water, packed onto the tank bottom, where the burner or elements have to heat through them, and it causes the popping and the short hot water. The anode, which corrodes so the tank lining doesn’t have to, gets inspected and quoted if it’s gone. We test the T&P valve and follow its line. On gas heaters we check the burner, pilot, vent and gas line, and on electric ones the elements and thermostats. Closet pans and their drains get checked, and cellar shutoffs tried. Nothing is fixed before you agree to the price.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Over-the-Rhine',
-        body: 'Heat in Over-the-Rhine splits close to evenly between electric and gas, so both kinds of tank come through our hands. After the flush and anode check, a gas unit gets its burner and flue examined; an electric unit gets every element metered. If a rehab put in a tankless heater, we descale it by circulating a cleaning solution around the heat exchanger, then clean the inlet filter. Where closet room is tight, tankless is worth considering; it’s your call.',
+        body: 'Heat in Over-the-Rhine splits close to evenly between electric and gas, so both kinds of tank come through our hands. After the flush and anode check, a gas unit gets its burner and flue examined, while an electric unit gets every element metered. If a rehab put in a tankless heater, we descale it by circulating a cleaning solution around the heat exchanger, then clean the inlet filter. Where closet room is tight, tankless is worth considering for a replacement, though the choice stays yours.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Closet heaters in rehabbed apartments and cellar tanks under 1800s buildings keep us busy in Over-the-Rhine. Technicians are licensed and insured, background-checked and drug-tested, and every job starts with a flat price you approve.',
+      'Closet heaters in rehabbed apartments and cellar tanks under 1800s buildings keep us busy in Over-the-Rhine, and the same crew handles both. Every technician is licensed and insured, background-checked and drug-tested, and each job starts with a flat price you approve before any work begins.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Over-the-Rhine?',
@@ -48,11 +48,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater in an apartment be serviced?',
-        a: 'Yearly, for each tank. Sooner if one starts popping or rumbling, since that points to grit on the bottom. Landlords in Over-the-Rhine can keep all their units on one date every year, so tenants only get one notice.',
+        a: 'Yearly, for each tank, and sooner if one starts popping or rumbling, since that points to grit on the bottom. Landlords in Over-the-Rhine can keep all their units on one date every year, so tenants only get one notice.',
       },
       {
         q: 'Is flushing my condo’s heater a do-it-yourself job?',
-        a: 'Partly. A handy owner can run a hose from the spigot to a floor drain or the pan’s drain and let a little out. In a narrow closet that’s often awkward. An old spigot that won’t reseal, a gas burner, or the pressure valve test should be left for us.',
+        a: 'Partly. A handy owner can run a hose from the spigot to a floor drain or the pan’s drain and let a little out, though in a narrow condo closet that’s often awkward. The riskier parts should be left for us: an old spigot that won’t reseal, a gas burner, or the pressure valve test.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder, a leaking pipe often affects more than one household. Census figures show nearly six in ten homes sit in buildings of five or more units, and nearly seven in ten went up between 1980 and 1999, so the supply pipe is copper or plastic and the drains are more likely plastic than cast iron. About four in five households own their home. We find the source, show the owner or manager, and agree a written flat price before we open anything.',
+    'In Wilder, a leaking pipe often affects more than one household. Census figures show nearly six in ten homes sit in buildings of five or more units, and nearly seven in ten went up between 1980 and 1999, so the supply pipe is copper or plastic and the drains are more likely plastic than cast iron. About four in five households own their home, so the person we report to is usually the owner, or the manager where a building has one. We find the source, show them what we found, and agree a written flat price before we open anything.',
   emergencyParagraph:
     'Close the main or the unit’s shutoff the moment a pipe bursts, since water in a stacked building runs into the homes below. Damp drywall breeds mold, worst for anyone with asthma. A January night near 23°F, the NOAA average low, can split a pipe in an outside wall. Most burst pipes get a plumber the same day, weekends included.',
   commonIntro:

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Along Eastern Avenue, going over to LED hinges on what the walls already hide, the old dimmer, the box behind it and how far off the nearest circuit sits. Census figures give 1938 as the median build year for homes here, and the older blocks are nearly all pre-war, so switches from the incandescent age turn up constantly. Riverside Drive is another story, mostly 1990s condos and townhouses with open kitchens that have bare counters under the cabinets. We open things up, look, and name a flat figure first.',
+    'Along Eastern Avenue, going over to LED hinges on what the walls already hide: the old dimmer, the box behind it and how far off the nearest circuit sits. Census figures give 1938 as the median build year for homes here, and the older blocks are nearly all pre-war, so switches from the incandescent age turn up constantly. Riverside Drive is another story, mostly 1990s condos and townhouses with open kitchens and bare counters under the cabinets, where the work is adding light rather than replacing old controls. Either way, we open things up, look, and name a flat figure first.',
   commonIntro:
     'Riverbank condos and pre-war houses sit a few blocks apart here, so the LED requests swing between two very different kinds of home.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const eastEnd: LocationServiceCopy = {
     },
     {
       q: 'I rent a flat off Eastern Avenue in the East End. Can I order LED lights?',
-      a: 'Bulbs are fine to change, though anything wired in, like a fixture, a dimmer or a strip under the cabinets, has to be cleared by your landlord, who then schedules it. Ohio Revised Code 5321.04, division (A)(4), holds landlords to keeping the electrical fixtures they provide safe and working. We wire lights; leases stay between you and them.',
+      a: 'Bulbs are fine to change yourself, but anything wired in, like a fixture, a dimmer or a strip under the cabinets, has to be cleared by your landlord, who then schedules it. The reason is Ohio Revised Code 5321.04, division (A)(4), which holds landlords to keeping the electrical fixtures they provide safe and working, so wired changes are theirs to approve. We wire the lights once they call; the lease stays between you and them.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in the East End',
-        body: 'Pre-war dimmers were sized for heavy filament bulbs, so with LED lamps they hum or flutter, and fitting one rated for LED is a quick, plain repair rather than a deep mystery. Cans in the ceiling and lights under the cabinets each want fresh cable. Tired switches and old fixture leads sometimes get replaced along the way. A condo kitchen taking on lots of extra light may earn a dedicated circuit. Inspection Bureau, Inc. (IBI) looks after electrical permits inside Cincinnati, and we file for one whenever the job calls for it. Nothing gets cut or connected until you have okayed the wiring cost.',
+        body: 'Pre-war dimmers were sized for heavy filament bulbs, so with LED lamps they hum or flutter, and fitting one rated for LED is a quick, plain repair rather than a deep mystery. Adding light is a bigger step, because cans in the ceiling and lights under the cabinets each want fresh cable, and tired switches and old fixture leads sometimes get replaced along the way. A condo kitchen taking on lots of extra light may earn a dedicated circuit. When a job reaches that size, Inspection Bureau, Inc. (IBI) looks after electrical permits inside Cincinnati, and we file for one whenever the job calls for it. Nothing gets cut or connected until you have okayed the wiring cost.',
       },
       {
         title: 'LED Color Temperature by Room in the East End',
-        body: 'In the pre-war houses, sitting rooms and bedrooms look cozy at roughly 2700K, the amber tone of an old filament bulb. Kitchens read sharper at about 3000K, and a high-CRI lamp over the cutting board stops tomatoes from going a dull grey. Open riverfront condos often pair that with a dimmer, so one big room can drop from cooking-bright to soft once the plates are cleared. We tune each room on its own.',
+        body: 'In the pre-war houses, sitting rooms and bedrooms look cozy at roughly 2700K, the amber tone of an old filament bulb. Kitchens read sharper at about 3000K, and a high-CRI lamp over the cutting board stops tomatoes from going a dull gray. Open riverfront condos often pair that with a dimmer, so one big room can drop from cooking-bright to soft once the plates are cleared. Since each room is used differently, we tune each one on its own.',
       },
     ],
     whyTitle: 'Why Homeowners in the East End Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of LED work in the East End?',
-        a: 'LED fixtures themselves are cheap today. You are mostly paying for hands and cable, meaning ceiling cans, light under the cabinets, a fresh circuit or a dimmer that must change. The flat rate comes first and depends on the fixture count, how tricky the install gets and which style you want. Qualifying homeowners can spread it out with financing.',
+        a: 'Mostly labor and cable, because LED fixtures themselves are cheap today. What you pay for is the hands and wire behind ceiling cans, light under the cabinets, a fresh circuit or a dimmer that must change. Before any work you get a flat rate, set by the fixture count, how tricky the install gets and which style you want, and qualifying homeowners can spread that rate out with financing.',
       },
       {
         q: 'How come my old dimmer buzzes with LED lamps on it?',

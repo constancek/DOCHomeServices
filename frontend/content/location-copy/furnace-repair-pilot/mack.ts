@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'A Mack furnace call is usually a gas unit in a house built during the 1980s or 1990s. Census figures put about two in three homes on utility gas and 42.7% of houses in that 1980 to 1999 stretch, so plenty of these basements are on their second furnace by now. Another 28% of homes run on electric heat, meaning an electric furnace or a heat pump. We locate the part that quit, let you see it, and fix a price together before anything gets taken apart.',
+    'A furnace call in Mack is usually a gas unit in a house built during the 1980s or 1990s. Census figures put about two in three homes on utility gas and 42.7% of houses in that 1980 to 1999 stretch, so plenty of these basements are on their second furnace by now. Another 28% of homes run on electric heat, meaning an electric furnace or a heat pump. Whichever you have, we locate the part that quit, let you see it, and fix a price together before anything gets taken apart.',
   emergencyParagraph:
-    'Up on the ridge, a Mack house with no heat turns risky fast for an infant, an aging parent or anyone sick. NOAA averages at CVG have January nights dropping to about 23 degrees, and plumbing along outside walls can freeze. Gas furnace, electric furnace or heat pump, we get there the same day on most calls, weekends too.',
+    'Up on the ridge, a house in Mack with no heat turns risky fast for an infant, an aging parent or anyone sick. NOAA averages at CVG have January nights dropping to about 23 degrees, cold enough for plumbing along outside walls to freeze. Gas furnace, electric furnace or heat pump, we get there the same day on most calls, weekends too.',
   commonIntro:
     'Mack is almost entirely owner-occupied single-family houses on Bridgetown Road and the side streets around it. The heating faults we run into most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Mack no-heat calls get cancelled because the owner found the problem first. Switch the thermostat to heat and swap in new batteries. Look at the breaker and the furnace’s service switch. Put in a fresh filter. Push the lower panel until it latches, since a loose one keeps many furnaces from starting. Warm air again? You don’t need us. Ring us when the flame catches and drops, cold air pours from the vents, or the furnace short-cycles. We look it over, tell you what broke, quote a flat price for your OK and run it through a full heat cycle.',
+        body: 'Plenty of no-heat calls in Mack get cancelled because the owner found the problem first. Switch the thermostat to heat and swap in new batteries, then look at the breaker and the furnace’s service switch. Put in a fresh filter, and push the lower panel until it latches, since a loose one keeps many furnaces from starting. If warm air comes back after that, you don’t need us. Ring us when the flame catches and drops, cold air pours from the vents, or the furnace short-cycles. We look it over, tell you what broke, quote a flat price for your OK and run it through a full heat cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mack?',
-        body: 'The house’s build year tells you little. A Mack house from 1988 might have a furnace installed five winters ago, and a dead igniter or inducer motor on that one is a straightforward fix. A cracked heat exchanger changes the conversation, because carbon monoxide can slip through the crack into the rooms where you sleep. We switch that furnace off and talk safety before we talk replacement. If you go with a new furnace, we deal with the permit. Before it ever gets there, keep an eye on the gas bill. When the furnace needs longer runs through a mild week to keep the same setting, it’s wearing out.',
+        body: 'The house’s build year tells you little, since a house in Mack from 1988 might have a furnace installed five winters ago, and a dead igniter or inducer motor on that one is a straightforward fix. A cracked heat exchanger changes the conversation, because carbon monoxide can slip through the crack into the rooms where you sleep, so we switch that furnace off and talk safety before we talk replacement. If you go with a new furnace, we deal with the permit. Long before it gets that far, the gas bill gives warning: when the furnace needs longer runs through a mild week to keep the same setting, it’s wearing out.',
       },
     ],
     whyTitle: 'Why Mack Homeowners Call Us',
     whyParagraph:
-      'In Mack you hear what’s wrong before we pick up a tool, and the price is settled up front. Our technicians are licensed, insured, background-checked and drug-tested. A repair that doesn’t hold costs you nothing.',
+      'In Mack you hear what’s wrong before we pick up a tool, and the price is settled up front, so the bill holds no surprises. The technicians doing that work are licensed, insured, background-checked and drug-tested, and a repair that doesn’t hold costs you nothing.',
     sharedFaqs: [
       {
         q: 'What will a furnace repair run me in Mack?',

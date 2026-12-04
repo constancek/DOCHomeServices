@@ -8,7 +8,7 @@ export const milford: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should landscape lights near the Little Miami be checked after high water?',
-      a: 'Yes. The National Weather Service lists the low ground between Main Street and the river among the first places a big crest reaches. If the river covered lamps or the transformer, keep the switch off until we’ve opened each joint and fixture. On those lots, transformers get hung well up the wall.',
+      a: 'Yes. The National Weather Service lists the low ground between Main Street and the river among the first places a big crest reaches. If the river covered lamps or the transformer, keep the switch off until we’ve opened each joint and fixture. When we set up lighting on those lots, the transformer gets hung well up the wall.',
     },
     {
       q: 'I rent a house in Milford. Can I add landscape lighting?',
@@ -52,7 +52,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'How do you make landscape lighting last through winter in Milford?',
-        a: 'January nights at CVG average a low near 23°F, per NOAA, and soggy ground freezing and thawing punishes cheap parts. Wet-location heads, burial-rated cable and sealed joints handle it, and the transformer goes where drifting snow can’t bank up against it.',
+        a: 'We build it from parts made for the cold. January nights at CVG average a low near 23°F, per NOAA, and soggy ground freezing and thawing punishes cheap parts, so we use wet-location heads, burial-rated cable and sealed joints, and the transformer goes where drifting snow can’t bank up against it.',
       },
     ],
   },

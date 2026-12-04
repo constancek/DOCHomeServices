@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'A failing tank in Lakeside Park is usually out and replaced the same day you call. The median house here dates to 1964 by Census figures, and 17.5% predate 1940, so the old heater tends to stand in a basement corner beside a tired flue and a gas cock nobody has turned in years, with steps down that make the carry slow. We size up those things before quoting. When only a thermocouple or relief valve has quit, a repair will do, and we’ll tell you.',
   emergencyParagraph:
-    'Water spreading from the tank comes first. Spin the cold inlet valve on top shut, then kill the gas or breaker. Any whiff of gas: leave, lights untouched, and phone the gas company from the sidewalk. A carbon monoxide alarm clears the house first. Infants, grandparents and anyone sick feel it hardest. Most tanks get swapped same day, weekends too.',
+    'Water spreading from the tank comes first, so spin the cold inlet valve on top shut, then kill the gas or breaker. At any whiff of gas, leave without touching the lights and phone the gas company from the sidewalk. A carbon monoxide alarm means clearing the house first, since infants, grandparents and anyone sick feel it hardest. Most tanks get swapped same day, weekends too.',
   commonIntro:
     'In Lakeside Park, a new water heater usually follows one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Lakeside Park',
-        body: 'Hot water that bounces back quickly after a string of showers is the first thing owners notice. The second is a temperature that no longer swings. Underneath, we replace the corroded shutoff beside the tank and fit a fresh relief valve, new flexible connectors and a vent pipe seated tight to the flue. A tank with no weak seams also means less worry over a finished rec room downstairs. Sizing it to the current family, rather than to whatever went in when the house was built, rounds it out.',
+        body: 'Hot water that bounces back quickly after a string of showers is the first thing owners notice once the new heater is in, and the second is a temperature that no longer swings. Underneath, that comes from replacing the corroded shutoff beside the tank and fitting a fresh relief valve, new flexible connectors and a vent pipe seated tight to the flue. A tank with no weak seams also means less worry over a finished rec room downstairs. We size it to the current family rather than to whatever went in when the house was built, so the supply matches the household it now serves.',
       },
       {
         title: 'Choosing the Right New Water Heater in Lakeside Park',
-        body: 'Forget the number on the old tank’s label for a moment. What counts is who showers and whether laundry and dishes run in the morning too. Houses here that already have gas service stay on gas; an electric house stays electric unless you ask otherwise. On a gas swap we test the line, check the draft up the flue and replace a tired shutoff. Kentucky’s state plumbing inspector covers this work, and we file the permit. Tankless is possible but rarely needed here. The old tank leaves on our truck.',
+        body: 'Forget the number on the old tank’s label for a moment. What sizes the new heater is who showers and whether laundry and dishes run in the morning too. Houses here that already have gas service stay on gas, and an electric house stays electric unless you ask otherwise. On a gas swap we test the line, check the draft up the flue and replace a tired shutoff, and that work falls under Kentucky’s state plumbing inspector, so we file the permit. Tankless is possible but rarely needed here, so most installs are a tank matched to the household. Once the new heater is running, the old tank leaves on our truck.',
       },
       {
         title: 'Financing a New Water Heater in Lakeside Park',
-        body: 'A dead tank rarely shows up when the budget is ready, so we offer financing. The credit decision comes back instantly once you apply and are approved, and paying the balance off early costs nothing extra, since there are no prepayment penalties. You still see and approve the flat-rate price first, then the old heater comes out on the same visit. Your technician can start the paperwork while the new tank is on the dolly.',
+        body: 'A dead tank rarely shows up when the budget is ready, so we offer financing on the new one. Once you apply and are approved, the credit decision comes back instantly, and paying the balance off early costs nothing extra, since there are no prepayment penalties. Financing doesn’t change the order of the visit: you still see and approve the flat-rate price first, then the old heater comes out on the same visit, and your technician can start the paperwork while the new tank is on the dolly.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Water Heater Installation',

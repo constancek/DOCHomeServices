@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Plenty of houses in Fairfax still run a living room off a single receptacle. By Census figures, nearly half the village was standing before 1940 and the middle house dates to 1942, back when an electrician might give a bedroom one plug beside the bed. Now those rooms run on extension cords, and a few still have two-slot ungrounded receptacles. Our electrician checks the device, its circuit and your breaker box before quoting, admits it when a tripped GFCI was the whole story, and locks the price in before work.',
+    'Plenty of houses in Fairfax still run a living room off a single receptacle. By Census figures, nearly half the village was standing before 1940 and the middle house dates to 1942, back when an electrician might give a bedroom one plug beside the bed. Now those rooms run on extension cords, and a few still have two-slot ungrounded receptacles. Since the cause isn’t always the outlet, our electrician checks the device, its circuit and your breaker box before quoting, admits it when a tripped GFCI was the whole story, and locks the price in before work.',
   emergencyParagraph:
-    'A hot or crackling receptacle, one that smokes or smells burnt, a jolt off a switch, a fused plug, or a breaker that snaps off again is urgent in Fairfax. Flip that breaker off only if you’re standing dry. With flames or smoke, leave and phone 911. Most of these get an electrician out the same day, weekends too.',
+    'A hot or crackling receptacle, one that smokes or smells burnt, a jolt off a switch, a fused plug, or a breaker that snaps off again is urgent in Fairfax, and most of these get an electrician out the same day, weekends too. While you wait, flip that breaker off, but only if you’re standing dry. With flames or smoke, leave and phone 911.',
   commonIntro: 'Four jobs fill most of our calendar in Fairfax:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Fairfax',
-        body: 'Think of a GFCI as a bookkeeper for current. Every bit that leaves on the hot side should return on the neutral, and when the books don’t balance, the difference may have gone through a person, so it shuts that receptacle down quickly. Water isn’t what it detects; wet hands and floors are simply how that imbalance usually starts. Code asks for the protection outdoors, in garages, at kitchen counters, in bathrooms and in basements, and in a 1940s house in Fairfax, the basement stairs and back stoop are where it’s most often missing. USB receptacles earn their spot on a nightstand or by the coffee maker.',
+        body: 'Think of a GFCI as a bookkeeper for current. Every bit that leaves on the hot side should return on the neutral, and when the books don’t balance, the difference may have gone through a person, so it shuts that receptacle down quickly. Water isn’t what it detects; wet hands and floors are simply how that imbalance usually starts. Code asks for the protection outdoors, in garages, at kitchen counters, in bathrooms and in basements, and in a 1940s house in Fairfax, the basement stairs and back stoop are where it’s most often missing. While we’re updating receptacles, USB versions earn their spot on a nightstand or by the coffee maker.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Fairfax',
-        body: 'Plenty of dead receptacles in Fairfax need nothing from us. Go hunting for a GFCI first, in a bathroom, down the basement or on an exterior wall, because one tripped unit can black out plugs two rooms away; press its reset until it clicks. Next, open the breaker box and look for a handle that isn’t lined up with its neighbors. Then flick the wall switches, since older rooms often wire a switch to half a receptacle. Fitting USB ports or a smart switch is a comfort, never a cure. Heat, a hum, black marks, sparks, or a breaker that won’t hold after resetting are jobs for a licensed electrician.',
+        body: 'Plenty of dead receptacles in Fairfax need nothing from us. Go hunting for a GFCI first, in a bathroom, down the basement or on an exterior wall, because one tripped unit can black out plugs two rooms away; press its reset until it clicks. If that changes nothing, open the breaker box and look for a handle that isn’t lined up with its neighbors, then flick the wall switches, since older rooms often wire a switch to half a receptacle. Fitting USB ports or a smart switch is a comfort, never a cure for a dead outlet. Heat, a hum, black marks, sparks, or a breaker that won’t hold after resetting are jobs for a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Fairfax',

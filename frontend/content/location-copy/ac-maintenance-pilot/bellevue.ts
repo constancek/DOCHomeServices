@@ -31,7 +31,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up is worth booking in Bellevue for an AC that has never been serviced, a house you’ve just bought, a drain pan in the attic that has started to hold water, or a new noise from the outdoor unit. It isn’t worth it if the system had a visit in the past year and runs normally. When the AC has already quit cooling or the lines are frosted, book AC Repair. When we’ve said it needs replacing, save the money toward that. You can change the filter, keep the condenser clear of leaves and swap thermostat batteries yourself. Once a year is the usual advice.',
+        body: 'A tune-up is worth booking in Bellevue for an AC that has never been serviced, a house you’ve just bought, a drain pan in the attic that has started to hold water, or a new noise from the outdoor unit. It isn’t worth it if the system had a visit in the past year and runs normally. When the AC has already quit cooling or the lines are frosted, book AC Repair. When we’ve said it needs replacing, save the money toward that. Between visits, you can change the filter, keep the condenser clear of leaves and swap thermostat batteries yourself, and once a year is the usual advice for the professional visit.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Bellevue',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What AC upkeep is safe for a homeowner?',
-        a: 'Put in a new filter when the old one has gone grey, rake leaves and pull weeds from around the condenser, move rugs off floor vents and replace the thermostat batteries. The outdoor unit’s panels, the copper piping and the coil fins are technician work, not homeowner work.',
+        a: 'Put in a new filter when the old one has gone gray, rake leaves and pull weeds from around the condenser, move rugs off floor vents and replace the thermostat batteries. The outdoor unit’s panels, the copper piping and the coil fins are technician work, not homeowner work.',
       },
     ],
   },

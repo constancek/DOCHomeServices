@@ -27,7 +27,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Monfort Heights',
-        body: 'A Level 2 unit fills the battery dramatically quicker than a household receptacle, which means more range per session and far less time tied to the wall. Connect overnight and the car is ready at dawn, so nobody has to hunt for a public station or wait their turn at one. Home charging tends to cost less than charging in public, and a lot of utilities cut the off-peak rate, which is worth asking yours about. A licensed install matches the breaker and wiring to the charger and grounds the circuit, preventing overheating and strain on the house. In Monfort Heights, future buyers increasingly want one as well.',
+        body: 'A Level 2 unit fills the battery dramatically quicker than a household receptacle, which means more range per session and far less time tied to the wall. Connect overnight and the car is ready at dawn, so nobody has to hunt for a public station or wait their turn at one. Home charging tends to cost less than charging in public, and a lot of utilities cut the off-peak rate, which is worth asking yours about. A licensed install matches the breaker and wiring to the charger and grounds the circuit, preventing overheating and strain on the house. That wiring stays with the house, too, and future buyers increasingly want a charger already in place in Monfort Heights.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Monfort Heights',
@@ -35,7 +35,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Monfort Heights',
-        body: 'Room in the panel is a question for arithmetic, not for the house’s age, and the load calculation answers it. Enough room, and the charger gets a dedicated circuit. Not enough, and load management is priced against a panel or service upgrade for you to choose between. Monfort Heights is in unincorporated Green Township, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. We pull it and meet the inspector.',
+        body: 'Room in the panel is a question for arithmetic, not for the house’s age, and the load calculation answers it. With enough room, the charger gets a dedicated circuit, and without it, load management is priced against a panel or service upgrade for you to choose between. Monfort Heights is in unincorporated Green Township, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we pull before meeting the inspector on site.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of an EV charger in Monfort Heights?',
-        a: 'Expect a flat figure after the panel look. It comes from the charger, the length of wire between the panel and your parking spot, and whatever the panel needs. A roomy newer panel usually prices lower than a crammed 1960s one. Financing is available.',
+        a: 'Expect a flat figure once we’ve looked at the panel. It comes from the charger, the length of wire between the panel and your parking spot, and whatever the panel needs, which is why a roomy newer panel usually prices lower than a crammed 1960s one. Financing is available on the total.',
       },
       {
         q: 'How many hours does a charger install take in Monfort Heights?',
@@ -52,7 +52,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I install my own EV charger in Monfort Heights?',
-        a: 'Breaker and wire must suit the charger, the panel has to clear a load calculation, and an inspector has to sign off on a permit. Mistakes there turn into heat in the wiring, sometimes long after the job. A licensed electrician does it and answers for it.',
+        a: 'Because three things have to be right: breaker and wire must suit the charger, the panel has to clear a load calculation, and an inspector has to sign off on a permit. Mistakes there turn into heat in the wiring, sometimes long after the job. A licensed electrician does it and answers for it.',
       },
     ],
   },

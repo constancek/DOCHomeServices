@@ -31,16 +31,16 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment makes sense in a home where allergies or asthma keep flaring, where the basement smells sour, where dust coats shelves again within a day, or where winter leaves skin cracked. A household with pets gets a lot from better filtration too. Skip it when the filter is packed with lint; a new one costs little and may fix it. A single stuffy room may only need a portable unit. If mold is coming from a leak in the wall or roof, the leak gets repaired before anything else. Change dirty filters and keep returns clear in the meantime.',
+        body: 'Equipment makes sense in a home in Silverton where allergies or asthma keep flaring, where the basement smells sour, where dust coats shelves again within a day, or where winter leaves skin cracked, and a household with pets gets a lot from better filtration too. Skip it when the filter is packed with lint, because a new one costs little and may fix the problem on its own. A single stuffy room may only need a portable unit. If mold is coming from a leak in the wall or roof, the leak gets repaired before anything else, since no filter keeps up with a wet wall. In the meantime, change dirty filters and keep returns clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Silverton',
-        body: 'The Ohio Valley swings from muggy summers to dry, heated winters, and small houses feel both quickly. A dehumidifier on the system dries out a basement and helps stop mold and mildew. A humidifier on the furnace softens winter air. A whole-home purifier or media filter cleans the air in every room on the ducts, catching allergens and eliminating lingering odors.',
+        body: 'The Ohio Valley swings from muggy summers to dry, heated winters, and in Silverton, small houses feel both quickly, so the answer changes with the season. In summer, a dehumidifier on the system dries out a basement and helps stop mold and mildew, and in winter a humidifier on the furnace softens the air. All year, a whole-home purifier or media filter cleans the air in every room on the ducts, catching allergens and eliminating lingering odors.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Silverton Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We work in the postwar houses and small apartment buildings that make up most of Silverton. Licensed and insured technicians, background checks and drug tests for all our staff, and a flat price you approve first.',
+      'We work in the postwar houses and small apartment buildings that make up most of Silverton. Every technician we send is licensed and insured, all our staff pass background checks and drug tests, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality work cost in Silverton?',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'How often do I need a new furnace filter?',
-        a: 'Whenever the old one looks dirty, so check it rather than guessing. A house with a dog or cat, or a system running through long summers and winters, fills one faster. Renters can ask management to check it. If a filter turns grey very quickly, the test can find out why.',
+        a: 'Whenever the old one looks dirty, so check it rather than guessing. A house with a dog or cat, or a system running through long summers and winters, fills one faster, and renters can ask management to check it. If a filter turns gray very quickly, the test can find out why.',
       },
     ],
   },

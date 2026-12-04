@@ -48,7 +48,7 @@ export const stBernard: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price basement lighting in St. Bernard?',
-        a: 'We price it by the fixture, the layout, the ceiling we have to deal with, whether bare joists, lift-out tiles or drywall, and any circuit the panel needs to add. A double with two sides is quoted as one flat rate you sign off on first. Qualifying homeowners may finance.',
+        a: 'We price basement lighting by the fixture, the layout, the ceiling we have to work around, whether bare joists, lift-out tiles or drywall, and any circuit the panel needs to add. Each of those changes the size of the job, so we add them up into one flat rate you sign off on first, and a double with two sides is still quoted as that one rate. Qualifying homeowners may finance it.',
       },
       {
         q: 'How long will the basement lighting work take?',

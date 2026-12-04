@@ -35,7 +35,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Downtown Cincinnati',
-        body: 'Roofs and terraces downtown seldom have an outdoor receptacle, so work begins with a new circuit from the unit panel or the house panel, fished through walls or a chase. An indoor switch can ride the same circuit. GFCI guards it, and every splice sits in a weatherproof box, because January lows near 23°F loosen anything taped. Inspection Bureau, Inc. (IBI) covers electrical permits in the city; we pull one where required once the owner signs off on cost.',
+        body: 'Roofs and terraces downtown seldom have an outdoor receptacle, so work begins with a new circuit from the unit panel or the house panel, fished through walls or a chase, and an indoor switch can ride the same circuit. GFCI guards it, and every splice sits in a weatherproof box, because January lows near 23°F loosen anything taped. Inspection Bureau, Inc. (IBI) covers electrical permits in the city, and we pull one where required once the owner signs off on cost.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Downtown Cincinnati Choose Us for Patio Lighting',

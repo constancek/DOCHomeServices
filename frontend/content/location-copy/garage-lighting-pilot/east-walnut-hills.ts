@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'In East Walnut Hills, the complaint is usually the back shelving, which the garage’s single bulb never reaches, and the answer is more fixtures in more spots. Roughly half the homes predate 1940 by Census figures, and behind those older houses the garage usually stands on its own at the rear of the lot. Big apartment and condo buildings fill much of the neighborhood, so we write here for whoever owns the houses and townhouses. We see how the garage is used, check its circuit and price it before work.',
+    'In East Walnut Hills, the complaint is usually the back shelving, which the garage’s single bulb never reaches, and the answer is more fixtures in more spots. Roughly half the homes predate 1940 by Census figures, and behind those older houses the garage usually stands on its own at the rear of the lot. Big apartment and condo buildings fill much of the neighborhood, so this page is written for whoever owns the houses and townhouses that have those garages. We see how the garage is used, check the circuit that feeds it and price the work before it starts.',
   commonIntro:
     'Lift a garage door near DeSales Corner and you’ll often see something like this.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in East Walnut Hills',
-        body: 'Sealed fixtures above the garage door and motion lights along the walk get you from the car to the kitchen in the dark. Should the garage share one tired circuit, or overload it, we add a dedicated line and state its cost up front, and tool receptacles can join that same visit and permit. Inside the local East Walnut Hills Historic District, we check with the city first before replacing any fixture seen from the street.',
+        body: 'Sealed fixtures above the garage door and motion lights along the walk get you from the car to the kitchen in the dark. If the garage shares one tired circuit, or overloads it, we add a dedicated line and state its cost up front, and tool receptacles can join that same visit and permit. Inside the local East Walnut Hills Historic District there is one more step, since we check with the city first before replacing any fixture seen from the street.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for Garage Lighting',

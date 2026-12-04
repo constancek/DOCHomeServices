@@ -29,15 +29,15 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Monfort Heights',
-        body: 'In Monfort Heights, repair or replacement comes down to the specific mast, and with houses of every age we see plenty of both. A sound pipe with a loose strap, a cap due for resealing or worn flashing gets a targeted fix. Bent, corroded or storm-damaged pipe is replaced, and conductors with split or chalky insulation go every time, because water rides down them into the meter box and panel. We plan replacements only after examining the panel, meter socket and cable. On older houses, home rewiring is worth a talk at that stage.',
+        body: 'In Monfort Heights, repair or replacement comes down to the specific mast, and with houses of every age we see plenty of both. A sound pipe with a loose strap, a cap due for resealing or worn flashing gets a targeted fix. Bent, corroded or storm-damaged pipe is replaced, and conductors with split or chalky insulation go every time, because water rides down them into the meter box and panel. Since that water may already have reached them, we plan replacements only after examining the panel, meter socket and cable. On older houses, that same inspection is a good moment to talk about home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in Monfort Heights',
-        body: 'Storms are behind most of our mast work in Monfort Heights. A limb crashing onto the line from the pole loads your mast, not the pole, because a pole isn’t the weak link. Wind sustained over many storms can do it more slowly. We look for a bend that has opened the roof seal or loosened the wire hook, since rain then gets in and the utility can’t reconnect. Storm harm on your side is for homeowner’s insurance, not the utility. Once branches are cleared, look from the driveway at where the wires meet the house and check the mast is still vertical.',
+        body: 'Storms are behind most of our mast work in Monfort Heights. A limb crashing onto the line from the pole loads your mast, not the pole, because the pole isn’t the weak link, and wind sustained over many storms can do the same damage more slowly. We look for a bend that has opened the roof seal or loosened the wire hook, since rain then gets in and the utility can’t reconnect. Because that harm sits on your side, it goes to homeowner’s insurance, not the utility. Once branches are cleared after a storm, look from the driveway at where the wires meet the house and check that the mast is still vertical.',
       },
       {
         title: 'The Utility’s Side and Yours in Monfort Heights',
-        body: 'Duke Energy’s piece runs from its pole to the hook on your house, and it owns the meter. From that hook downward, you own the pipe, its cap, the riser, the wiring and the meter box. Electrical inspections across unincorporated Hamilton County are handled by Inspection Bureau, Inc. (IBI). Once the utility has cut power, we generally need a single day, IBI then reviews the job, and only a pass brings power back, which is why we file at booking.',
+        body: 'Duke Energy’s piece runs from its pole to the hook on your house, and it owns the meter. From that hook downward, you own the pipe, its cap, the riser, the wiring and the meter box, so repairs on that stretch are yours and go through inspection. Electrical inspections across unincorporated Hamilton County are handled by Inspection Bureau, Inc. (IBI). Once the utility has cut power, we generally need a single day, IBI then reviews the job, and only a pass brings power back, which is why we file at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'Can a storm loosen a mast without bending it much?',
-        a: 'It can. Even a slight bend from a branch on the overhead line can open the roof flashing or loosen the wire bracket. Water then runs down the conductors into the meter base, where corrosion builds out of sight. Storms bring us more mast calls than anything else.',
+        a: 'It can. Even a slight bend from a branch on the overhead line can open the roof flashing or loosen the wire bracket. Water then runs down the conductors into the meter base, where corrosion builds out of sight while the mast still looks fine from the yard. That hidden damage is part of why storms bring us more mast calls than anything else.',
       },
     ],
   },

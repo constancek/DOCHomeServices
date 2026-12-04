@@ -4,13 +4,13 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Ring us early when a storm in Covedale has yanked a meter box loose or bent a mast, since electricians and inspectors book the morning after strictly by who called first. Covedale is really two places, one piece inside the City of Cincinnati and the rest in Green Township, and houses dominate both. By Census figures the median home on the township side went up in 1959, and the city side is older still, so original masts and panels are normal. Photos come first, then a price you approve.',
   emergencyParagraph:
-    'When a storm cuts the power to a house in Covedale, it loses its furnace or air conditioning, and the sump pump quits while rain keeps coming. Spot a wire down and stay clear, letting 911 and Duke Energy hear first. The following morning books up fast, yet most calls get an electrician the same day, weekends included.',
+    'When a storm cuts the power to a house in Covedale, it loses its furnace or air conditioning, and the sump pump quits while rain keeps coming. If you spot a wire down, stay clear and let 911 and Duke Energy hear about it first. The morning after a storm books up fast, yet most calls get an electrician the same day, weekends included.',
   commonIntro:
     'The township half of Covedale is almost all detached houses, the city half adds two-families and small flats, and storm calls on either side tend to be one of these.',
   localFaqs: [
     {
       q: 'Does the side of Covedale I live on change anything for a storm repair?',
-      a: 'It changes the paperwork more than the work. The neighbourhood straddles the line between the City of Cincinnati and unincorporated Green Township, and on either side Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. Tell us the address and we file with the right jurisdiction, then book the inspector.',
+      a: 'It changes the paperwork more than the work. The neighborhood straddles the line between the City of Cincinnati and unincorporated Green Township, and on either side Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. Tell us the address and we file with the right jurisdiction, then book the inspector.',
     },
     {
       q: 'Half the lights went out in my house in Covedale after the storm. What happened?',
@@ -37,7 +37,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Covedale',
-        body: 'However harmless a fallen wire looks, act as though current is running through it, and keep kids and pets in until the line crew arrives. Branches draped over it are theirs to lift. 911 gets the first call, the utility the second, and we come after. Any generator goes outside, clear of the house openings, with appliances plugged into it. Tied into an outlet or panel without a transfer switch, it drives current up the street line and can kill a lineworker. When a main breaker trips twice, quit resetting it. Mention mast or meter damage on the phone, before the yard is tidied.',
+        body: 'However harmless a fallen wire looks, act as though current is running through it, and keep kids and pets in until the line crew arrives; branches draped over it are theirs to lift too. 911 gets the first call, the utility the second, and we come after. If you run a generator while you wait, it goes outside, clear of the house openings, with appliances plugged straight into it. Tied into an outlet or panel without a transfer switch, it drives current up the street line and can kill a lineworker. Inside, when a main breaker trips twice, quit resetting it. And when you call us, mention any mast or meter damage on the phone, before the yard is tidied, so we see it as the storm left it.',
       },
       {
         title: 'Surge Damage After a Storm in Covedale',
@@ -54,7 +54,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'What should I send my insurer after storm damage in Covedale?',
-        a: 'Two records do most of the work for an adjuster, the photos we take on arrival and the itemised bill we leave at the end. Anything on your side of the meter goes on your homeowner’s claim, and the utility won’t be paying for it. Financing for qualifying homeowners can bridge a slow claim.',
+        a: 'Two records do most of the work for an adjuster, the photos we take on arrival and the itemized bill we leave at the end. Anything on your side of the meter goes on your homeowner’s claim, and the utility won’t be paying for it. Financing for qualifying homeowners can bridge a slow claim.',
       },
       {
         q: 'How long will I wait for an electrician after a storm in Covedale?',

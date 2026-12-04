@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'Linwood was a railroad village before Cincinnati annexed it in 1893, and Census figures show 247 of its 301 homes dating from 1939 or earlier. Gas heats 240 of the 246 occupied ones, so new furnaces in Linwood are gas jobs nearly every time. Down the cellar steps we usually find the old cabinet flued into brick, ductwork drawn up around some earlier heater, and, in the doubles on Eastern Avenue, one furnace per side. Your figure is fixed before anything is unbolted, and a cheaper repair gets mentioned first.',
   emergencyParagraph:
-    'Nights averaging 23F make a dead furnace urgent for babies, grandparents and the sick. If you smell gas, leave switches and pilot alone and ring the gas company outside. If the CO alarm sounds, leave. Don’t restart a furnace with a cracked exchanger. Most calls get same-day replacement when the size is stocked, weekends too, or we lay out choices.',
+    'Nights averaging 23F make a dead furnace urgent for babies, grandparents and the sick. If you smell gas, leave switches and pilot alone and ring the gas company from outside, and if the CO alarm sounds, leave the house. Don’t restart a furnace with a cracked exchanger. When the size is stocked, most calls get same-day replacement, weekends too, and when it isn’t, we lay out choices.',
   commonIntro:
     'Owners of the cellar-furnace houses and doubles between Eastern Avenue and Wooster Pike usually phone us after one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Linwood',
-        body: 'Sizing comes from a heat-loss calculation on your actual walls and windows through a Cincinnati winter. The tag on the outgoing cabinet is ignored. Too large, and the burner fires in short gulps while far rooms lag. Gas reaches almost every home in Linwood, so it’s gas in, gas out. Boiler-and-radiator houses get a boiler, because ducts don’t exist there. A condensing furnace pushes its exhaust through PVC to a side wall and makes water that needs a drain, and a water heater left alone in that brick flue may want a liner. Permit, haul-away and gas-pipe check are included.',
+        body: 'Sizing comes from a heat-loss calculation on your actual walls and windows through a Cincinnati winter, and the tag on the outgoing cabinet is ignored. Get it wrong on the large side, and the burner fires in short gulps while far rooms lag. Gas reaches almost every home in Linwood, so it’s gas in, gas out, while boiler-and-radiator houses get a boiler, because ducts don’t exist there. A condensing furnace pushes its exhaust through PVC to a side wall and makes water that needs a drain, and once the furnace leaves the brick flue, a water heater left alone in it may want a liner. Permit, haul-away and gas-pipe check are included.',
       },
       {
         title: 'Financing a New Furnace in Linwood',
-        body: 'In Linwood, landlords replacing furnaces in both halves of a double, and homeowners replacing one, can finance through us. The credit answer is instant once approved, and an early payoff draws no penalty. You approve the flat-rate number before a single wrench turns. A furnace that quits in a January cold snap gets replaced that week, not after a few paychecks.',
+        body: 'In Linwood, landlords replacing furnaces in both halves of a double, and homeowners replacing one, can finance through us. The credit answer is instant once approved, and an early payoff draws no penalty. Because you approve the flat-rate number before a single wrench turns, a furnace that quits in a January cold snap gets replaced that week, not after a few paychecks.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Furnace Installation',
     whyParagraph:
-      'Brick flues, steep cellar steps and doubles with a furnace on each side keep our crews busy in Linwood. Every installer is licensed, insured, background-checked and drug-screened, and family ownership dates to 1993.',
+      'Brick flues, steep cellar steps and doubles with a furnace on each side keep our crews busy in Linwood, and each of those jobs puts an installer inside your home for the day. Every installer is licensed, insured, background-checked and drug-screened, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the price of a furnace replacement in Linwood?',
@@ -50,7 +50,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Is a failing furnace worth repairing in Linwood, or should it go?',
-        a: 'A younger furnace that lost an igniter or flame sensor is worth fixing. A cracked heat exchanger, a breakdown every winter, a part nobody stocks, or rooms that stay cold after each repair mean it should go. One visit, two written prices, and the choice is yours.',
+        a: 'A younger furnace that lost an igniter or flame sensor is worth fixing. A cracked heat exchanger, a breakdown every winter, a part nobody stocks, or rooms that stay cold after each repair mean it should go. For a furnace that sits somewhere between, we make one visit, hand you two written prices, and leave the choice to you.',
       },
       {
         q: 'How quickly can a new furnace go into a house in Linwood?',

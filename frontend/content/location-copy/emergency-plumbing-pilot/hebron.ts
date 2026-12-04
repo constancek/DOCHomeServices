@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'Hebron is a subdivision town just west of the airport, and the plumbing here is young but not new anymore. Census figures put the median house at 2002, with close to half built during the 2000s and over nine in ten detached. Heaters, valves and supply hoses installed street by street are now aging in step, which makes a dead water heater or a hose bursting under a vanity the likeliest call here. We halt the water, then name one price for your approval.',
   emergencyParagraph:
-    'A supply hose letting go above a finished family room, or sewage welling up in a tub where little ones splash, worsens by the hour. Newer construction still freezes, and NOAA counts about 100 freezing nights a year at the airport weather station next door. Most homes in Hebron see a plumber before day’s end, Saturdays and Sundays alike.',
+    'A supply hose letting go above a finished family room, or sewage welling up in a tub where little ones splash, worsens by the hour. Newer construction is no shield against freezing either, since NOAA counts about 100 freezing nights a year at the airport weather station next door, and any one of them can split a line. Most homes in Hebron see a plumber before day’s end, Saturdays and Sundays alike.',
   commonIntro:
     'Owner-occupied houses on subdivision streets off KY 20 and KY 237 make up most of Hebron. Here is what usually breaks:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Hebron',
-        body: 'In Hebron, the emergency we expect most is a water heater giving out in a full household. Water seeping from the bottom of the tank can wreck a finished floor, and a family without hot water wants it back tonight, so we fix the old heater or fit a new tank or tankless one on the same visit when we can. Sewage problems still turn up in younger subdivisions, usually as a tub filling with wastewater or several drains choking together. A toilet that won’t quit or a sudden pressure drop through the house gets prompt attention too. Making things safe comes before the lasting repair.',
+        body: 'In Hebron, the emergency we expect most is a water heater giving out in a full household. Water seeping from the bottom of the tank can wreck a finished floor, and a family without hot water wants it back tonight, so we fix the old heater or fit a new tank or tankless one on the same visit when we can. Sewage problems still turn up in younger subdivisions, usually as a tub filling with wastewater or several drains choking together. A toilet that won’t quit or a sudden pressure drop through the house gets prompt attention too. Whatever the call, we make things safe first, so the water or sewage stops spreading, and then turn to the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Hebron',

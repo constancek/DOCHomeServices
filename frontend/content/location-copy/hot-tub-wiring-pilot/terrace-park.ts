@@ -27,7 +27,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Terrace Park',
-        body: 'Whether a spa in Terrace Park is a light job or a heavy one depends on the panel. A 1940s or 50s house has usually had circuits squeezed into its panel for decades, and the tub wants spaces and capacity that may be gone. We measure today’s draw, count open slots, run through the maker’s figures and only then choose a breaker. Where the panel can’t manage, Electrical Panel Replacement is written up together with the spa circuit, and the two options are explained before work begins.',
+        body: 'Whether a spa in Terrace Park is a light job or a heavy one depends on the panel. A 1940s or 50s house has usually had circuits squeezed into its panel for decades, and the tub wants spaces and capacity that may be gone. So before choosing a breaker, we measure today’s draw, count open slots and run through the maker’s figures. Where the panel can’t manage, Electrical Panel Replacement is written up together with the spa circuit, and the two options are explained before work begins.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Terrace Park',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the cost of hot tub wiring in Terrace Park?',
-        a: 'It’s one flat figure, written after the panel has been opened. Three things move it, namely how many spaces and how much capacity the panel has left, how far the tub sits from the house, and whether a new panel is needed. You approve it before work, and qualifying homeowners can finance.',
+        a: 'It’s one flat figure, written after we’ve opened the panel and seen what’s there. The number moves with how many spaces and how much capacity the panel has left, how far the tub sits from the house, and whether a new panel is needed. You approve the price before any work starts, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can a hot tub be wired in a day in Terrace Park?',

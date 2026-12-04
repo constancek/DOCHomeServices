@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'A third of the houses in Fort Thomas were up by 1939, and the median dates from 1955, Census figures show. On many of those older houses the mast goes right up through the roof, and the weatherhead and flashing have been taking weather for decades. About seven in ten homes are detached, most owner-occupied, with a fair share rented. Trouble often starts with a weatherhead creeping off the wall. Every job begins with an inspection of the service entrance, and you agree to the cost before work begins.',
+    'A third of the houses in Fort Thomas were up by 1939, and the median dates from 1955, Census figures show. About seven in ten homes are detached, most owner-occupied, with a fair share rented. On many of the older houses the mast goes right up through the roof, and the weatherhead and flashing have been taking weather for decades, so trouble often starts with a weatherhead creeping off the wall. Every job begins with an inspection of the service entrance, and you agree to the cost before work begins.',
   emergencyParagraph:
     'If a limb has dragged the mast partway off the wall, the weatherhead is sparking or some rooms have gone dead, treat it as urgent. Keep away from any downed wire, which may still be live, and tell Duke Energy Kentucky. On the house side, we reach most of those calls the same day, weekend or weekday.',
   commonIntro: 'On the older houses across Fort Thomas, these four signs bring most people to us:',
@@ -32,7 +32,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Fort Thomas',
-        body: 'Fort Thomas sees its busiest mast weeks after storms. A branch caught on the service drop pulls at the house end, because the pole is sunk deep and the mast isn’t. Wind alone does it slowly. As the pipe tilts, the ring of flashing on the roof cracks and the clamp carrying the drop slips, and water starts its way inside. The utility leaves the line dead. Storm damage on your side is a question for your own homeowner’s policy, never the utility. Afterward, look from the front walk for a pipe standing true, a weatherhead hard against the wall and a meter box hanging square.',
+        body: 'Fort Thomas sees its busiest mast weeks after storms. A branch caught on the service drop pulls at the house end, because the pole is sunk deep and the mast isn’t, and wind alone does the same thing slowly. As the pipe tilts, the ring of flashing on the roof cracks and the clamp carrying the drop slips, and water starts its way inside. When it gets that far the utility leaves the line dead, and storm damage on your side is a question for your own homeowner’s policy, never the utility. Once the work is done, look from the front walk for a pipe standing true, a weatherhead hard against the wall and a meter box hanging square.',
       },
       {
         title: 'The Utility’s Side and Yours in Fort Thomas',
@@ -45,7 +45,7 @@ export const fortThomas: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a service mast repair cost in Fort Thomas?',
-        a: 'The figure is flat and comes after we’ve seen the service entrance. Resealing a weatherhead on a good mast costs much less than replacing the whole thing, and the cable, the flashing and the permit settle the rest. Financing exists for homeowners who qualify. You sign off on the price before we begin.',
+        a: 'The figure is flat and comes after we’ve seen the service entrance, because the job can vary a lot: resealing a weatherhead on a good mast costs much less than replacing the whole thing, and the cable, the flashing and the permit settle the rest. You sign off on the price before we begin, and financing exists for homeowners who qualify.',
       },
       {
         q: 'How long does mast replacement take in Fort Thomas?',

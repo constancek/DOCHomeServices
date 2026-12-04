@@ -27,24 +27,24 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in New Miami',
-        body: 'A rewire here mostly takes care of two hazards found in older houses, crumbling insulation and splices that have worked loose over the decades. Faulty wiring is a leading cause of house fires, and an overloaded circuit makes one likelier. Fresh cable brings capacity, ends the overheating and adds grounded receptacles room to room. The house reaches current code, which counts at sale time, and gains room for central air, a heat pump, a bigger range or dryer, new lighting and smart devices. Power steadies as well, so the lamps stop fading each time the dryer kicks on.',
+        body: 'A rewire here mostly takes care of two hazards found in older houses: crumbling insulation and splices that have worked loose over the decades. Those matter because faulty wiring is a leading cause of house fires, and an overloaded circuit makes one likelier. Fresh cable brings the capacity the old wiring lacks, ends the overheating and adds grounded receptacles room to room. With that done, the house reaches current code, which counts at sale time, and gains room for central air, a heat pump, a bigger range or dryer, new lighting and smart devices. Power steadies as well, so the lamps stop fading each time the dryer kicks on.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in New Miami',
-        body: 'How much comes out depends on what our meter reads, with the build year only a hint. Repairing a few bad runs, wiring one room, running dedicated kitchen lines or grounding the two-prong receptacles makes for a partial rewire. If original cable fills every wall, or knob-and-tube shows up in room after room, we quote the whole house next to the partial, adding updated breakers, a balanced load and a bigger panel when the old one is full. Before calling, press reset on any GFCI, since one trip can kill power elsewhere. A fuse box on healthy cable may only need a new panel.',
+        body: 'How much comes out depends on what our meter reads, with the build year only a hint. Repairing a few bad runs, wiring one room, running dedicated kitchen lines or grounding the two-prong receptacles makes for a partial rewire. If original cable fills every wall, or knob-and-tube shows up in room after room, we quote the whole house next to the partial, adding updated breakers, a balanced load and a bigger panel when the old one is full. A fuse box on healthy cable may only need a new panel rather than new wiring. And before calling, press reset on any GFCI, since one trip can kill power elsewhere.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in New Miami',
-        body: 'Families keep living in the house, and nobody needs to pack a bag. Each room is wired and closed up before the crew moves on, and you’re told ahead of any shutoff. Your written scope points out each wall and ceiling getting opened. Permits are our job too, so we file with whichever office covers the village and set up the final inspection.',
+        body: 'Families keep living in the house, and nobody needs to pack a bag. Each room is wired and closed up before the crew moves on, and you’re told ahead of any shutoff. Before work starts, your written scope points out each wall and ceiling getting opened, so you know where the mess will be. Permits are our job too, so we file with whichever office covers the village and set up the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Home Rewiring',
     whyParagraph:
-      'Old mill-town houses with ungrounded circuits suit our licensed electricians, who balance the load properly and wire to current code. A repair that’s enough gets recommended, and you approve scope and price first.',
+      'Old mill-town houses with ungrounded circuits suit our licensed electricians, who balance the load properly and wire to current code. When a repair is enough, that is what we recommend, and you approve scope and price first.',
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in New Miami?',
-        a: 'Once testing is done, you receive one flat number. Square footage, circuit count, how tough plaster or paneling makes it to get at the old cable, and any panel work push that number around. The job waits until you approve.',
+        a: 'Once testing is done, you receive one flat number. Square footage, circuit count, how tough plaster or paneling makes it to reach the old cable, and any panel work all push that number up or down, which is why the testing comes before the price. The job waits until you approve it.',
       },
       {
         q: 'Can my family stay home during a rewire in New Miami?',

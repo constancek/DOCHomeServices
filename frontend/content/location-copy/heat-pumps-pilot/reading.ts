@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, most heat pumps we repair work alongside a gas furnace, since gas heats the large majority of homes. Census figures show 70.8% of Reading homes on gas and 26.6% on electricity, which also counts electric furnaces and baseboard. The median house was built in 1956, and a lot of homes sit in Mill Creek’s mapped floodplain, so basement air handlers and outdoor units in low yards are part of the job. We locate the fault and give you the price before any work starts.',
+    'In Reading, most heat pumps we repair work alongside a gas furnace, since gas heats the large majority of homes. Census figures show 70.8% of homes in Reading on gas and 26.6% on electricity, which also counts electric furnaces and baseboard. The median house was built in 1956, and a lot of homes sit in Mill Creek’s mapped floodplain, so basement air handlers and outdoor units in low yards are part of the job. We locate the fault and give you the price before any work starts.',
   emergencyParagraph:
-    'NOAA’s 1991-2020 normals put January lows at the Cincinnati airport near 23F. When a Reading heat pump quits and its backup gas furnace also fails to fire, infants, elderly relatives and anyone sick in the home feel it first. Our technicians repair heat pumps and dual fuel systems same day on most calls, weekends included.',
+    'NOAA’s 1991-2020 normals put January lows at the Cincinnati airport near 23F, cold enough that a house loses its warmth fast. When a heat pump in Reading quits and its backup gas furnace also fails to fire, infants, elderly relatives and anyone sick in the home feel it first. Our technicians repair heat pumps and dual fuel systems same day on most calls, weekends included.',
   commonIntro:
     'Reading heat pump calls mostly come from 1940s and 1950s houses with a gas furnace backing up the heat pump, plus apartments. These come up most:',
   localFaqs: [
@@ -14,11 +14,11 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'Does Reading require a permit to replace a heat pump?',
-      a: 'Yes. The City of Reading lists HVAC units among the work that needs a permit. XPEX runs the building department for the city, and the city’s zoning official reviews projects first. We take care of that filing when we replace a unit. Repairs to the heat pump you already have are quoted at the house.',
+      a: 'Yes. The City of Reading lists HVAC units among the work that needs a permit. Projects go to the city’s zoning official first, and then to XPEX, which runs the building department for the city. We take care of that filing when we replace a unit, so you don’t have to deal with either office yourself. If the heat pump you already have only needs a repair, we quote that at the house instead.',
     },
     {
       q: 'I rent an apartment in Reading and the heat pump isn’t keeping up. Who fixes it?',
-      a: 'The owner of the building. Under Ohio’s ORC 5321.04, a Reading landlord who provides the heating system must keep it in good and safe working order and supply reasonable heat. Check that your thermostat sits on heat, then write to the manager describing what the unit is doing. We fix heat pumps, not leases, so the owner books the call.',
+      a: 'The owner of the building fixes it. Under Ohio’s ORC 5321.04, a landlord in Reading who provides the heating system must keep it in good and safe working order and supply reasonable heat. Check that your thermostat sits on heat, then write to the manager describing what the unit is doing. The owner books the call from there, since we fix heat pumps, not leases.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Look at the thermostat first; heat is the only mode that heats. Hold the filter up to a window, and if it’s matted gray, change it. In the panel, the outdoor unit and the furnace each have their own breaker; one reset is fine, a second trip is our job. Rake leaves away from the outdoor unit and knock off snow. Defrost makes the unit steam and frost over a little while its fan rests. Warm air back means you don’t need us. Ice that stays, a unit locked in cooling, a grinding fan, or a furnace that won’t light all need a visit. We quote before we repair.',
+        body: 'Look at the thermostat first, since heat is the only mode that heats. Hold the filter up to a window, and if it’s matted gray, change it. In the panel, the outdoor unit and the furnace each have their own breaker; one reset is fine, but a second trip is our job. Rake leaves away from the outdoor unit and knock off snow, and don’t worry if it steams and frosts over a little while its fan rests, because that is defrost. Warm air back means you don’t need us. Ice that stays, a unit locked in cooling, a grinding fan, or a furnace that won’t light all need a visit, and we quote before we repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Reading?',
-        body: 'A 1956 house can easily have a heat pump installed a few years ago, so judge the unit and ignore the deed. On a younger system, a burned-out fan motor or a failed defrost control is a straightforward fix. When an older outdoor unit loses its compressor or won’t hold refrigerant, we write up repair and replacement prices side by side. Mill Creek is the Reading wild card: gear that sat in flood water often isn’t worth rebuilding. We handle the city permit when a unit is replaced. In a dual fuel house, watch the Duke Energy gas bill; if it climbs on mild days, the heat pump is slacking.',
+        body: 'A 1956 house can easily have a heat pump installed a few years ago, so judge the unit and ignore the deed. On a younger system, a burned-out fan motor or a failed defrost control is a straightforward fix. When an older outdoor unit loses its compressor or won’t hold refrigerant, the choice is less clear, so we write up repair and replacement prices side by side. Mill Creek is the wild card in Reading, because gear that sat in flood water often isn’t worth rebuilding whatever its age. If a unit is replaced, we handle the city permit. In a dual fuel house, the Duke Energy gas bill is your early warning: if it climbs on mild days, the furnace is picking up work and the heat pump is slacking.',
       },
     ],
     whyTitle: 'Why Reading Homeowners and Landlords Call Us',

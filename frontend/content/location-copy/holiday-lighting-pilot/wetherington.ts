@@ -35,7 +35,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Wetherington',
-        body: 'Because these displays tend to be big, we divide them over two or more circuits so the breaker stays put. Outside runs are fed through GFCI protection with connectors rated for wet weather. If part of the display goes dim, push the GFCI reset and glance at the panel. Unplug a set with a split socket or a plug warm to the touch. We come back for mid-season fixes, and the January removal is written into your booking.',
+        body: 'Because these displays tend to be big, we divide them over two or more circuits so the breaker stays put, and outside runs are fed through GFCI protection with connectors rated for wet weather. That protection is also the first thing to check if part of the display goes dim: push the GFCI reset and glance at the panel. Unplug any set with a split socket or a plug warm to the touch. For anything beyond that, we come back for mid-season fixes, and the January removal is written into your booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Holiday Lighting',

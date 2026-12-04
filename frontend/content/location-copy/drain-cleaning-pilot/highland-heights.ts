@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'With Northern Kentucky University in town, drain calls in Highland Heights lean toward apartment buildings, where a kitchen branch clogs with grease or a stack carries hair and soap from a whole column of flats. Census figures show nearly half of all homes in buildings of five or more units, over a third of households renting, and a median build year of 1985. Owners, landlords and associations book us, and renters go through management. The houses are mostly newer, so their clogs are buildup. Approve the price, then we start.',
+    'With Northern Kentucky University in town, drain calls in Highland Heights lean toward apartment buildings, where a kitchen branch clogs with grease or a stack carries hair and soap from a whole column of flats. Census figures show nearly half of all homes in buildings of five or more units, over a third of households renting, and a median build year of 1985. Owners, landlords and associations book us, and renters go through management. The houses are mostly newer, so their clogs come from buildup in the line, and whoever books the work approves the price before we start.',
   emergencyParagraph:
-    'Sewage rising in a tub is a health hazard, most of all for babies, toddlers and anyone sick or with weak immunity. In a building, shut the taps and alert management, because the flats beside and above you may drain into the same pipe. Flooring absorbs it as it sits. Most get cleared within the day, weekends too.',
+    'Sewage rising in a tub is a health hazard, most of all for babies, toddlers and anyone sick or with weak immunity. In a building, shut the taps and alert management, because the flats beside and above you may drain into the same pipe and keep feeding the backup. Speed matters, since flooring absorbs the water the longer it sits. Most of these get cleared within the day, weekends too.',
   commonIntro:
     'From the apartment blocks near the university to the houses off Johns Hill Road, these are the usual warning signs.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'What causes repeat clogs in the same drain?',
-        a: 'Mostly residue, as grease, hair, soap and food build back up on whatever a hurried job left behind. In some lines it’s roots or a cracked or sunken section holding waste. The camera tells these apart, so the owner pays for the fix that matches.',
+        a: 'Most repeat clogs come from residue, as grease, hair, soap and food build back up on whatever a hurried job left behind in the pipe. In some lines the cause is roots, or a cracked or sunken section holding waste, and cleaning alone won’t keep those open for long. The camera tells these apart, so the owner pays for the fix that matches the actual cause.',
       },
     ],
   },

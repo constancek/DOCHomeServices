@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Crescent Springs sit in buildings of five or more units, and only about a third are detached houses, so a pipe repair here is as often an apartment job as a house call. Census figures put the median home at 1993, which means fittings, valves and frozen lines are likelier to fail than the pipe itself. About four in ten households rent. Owners and landlords book the work, and tenants should report a leak to management. A flat written price is agreed before we open anything.',
+    'Half the homes in Crescent Springs sit in buildings of five or more units, and only about a third are detached houses, so a pipe repair here is as often an apartment job as a house call. Census figures put the median home at 1993, which means fittings, valves and frozen lines are likelier to fail than the pipe itself. With about four in ten households renting, owners and landlords book the work, and tenants should report a leak to management. Either way, a flat written price is agreed before we open anything.',
   emergencyParagraph:
-    'A supply line bursting upstairs sends water into the unit beneath until somebody closes the main or that unit’s shutoff. Mold taking hold in wet drywall is hardest on anyone with asthma. During a hard freeze, a line in an outside wall can split. We reach most burst pipes in Crescent Springs on the same day, weekends included.',
+    'A supply line bursting upstairs sends water into the unit beneath until somebody closes the main or that unit’s shutoff, and every minute it runs soaks more drywall. Mold taking hold in that wet drywall is hardest on anyone with asthma. A hard freeze brings its own risk, because a line in an outside wall can split. We reach most burst pipes in Crescent Springs on the same day, weekends included.',
   commonIntro:
     'Whether it’s an apartment or a newer house, a failing pipe in Crescent Springs tends to announce itself one of four ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Crescent Springs',
-        body: 'Worn connections cause most pipe damage in Crescent Springs, since the housing is largely from the 1960s on and the pipe has had less time to corrode. Fittings, shutoff valves and supply connectors under sinks and toilets wear out, and a line in an exterior wall can freeze when the January low dips to its 23°F average. In apartment buildings, a small leak in one unit often shows up in the one below. The few older houses can have galvanized pipe rusting inside. We identify the cause before choosing the fix.',
+        body: 'Worn connections cause most pipe damage in Crescent Springs, since the housing is largely from the 1960s on and the pipe has had less time to corrode. Fittings, shutoff valves and supply connectors under sinks and toilets wear out, and a line in an exterior wall can freeze when the January low dips to its 23°F average. The few older houses are the exception, because they can have galvanized pipe rusting inside. Apartment buildings add their own wrinkle, since a small leak in one unit often shows up in the one below, so we identify the cause before choosing the fix.',
       },
       {
         title: 'Pipe Repair or Replacement in Crescent Springs',
-        body: 'Repair is the answer for most pipe failures in Crescent Springs. We replace the worn fitting or valve, or cut out a split length and join in new pipe. Replacement is for a run that’s cracked, collapsed or corroded through, confirmed by camera or pressure test, with trenchless methods where the layout allows. In apartment buildings we keep the shutdown to the smallest section possible. Repiping is only worth it where failures are widespread. The owner approves a written price before we cut, and the line is tested once we finish.',
+        body: 'Repair is the answer for most pipe failures in Crescent Springs: we replace the worn fitting or valve, or cut out a split length and join in new pipe. Replacement is for a run that’s cracked, collapsed or corroded through, and we confirm that by camera or pressure test before recommending it, with trenchless methods where the layout allows. Repiping goes a step further and is only worth it where failures are widespread. In apartment buildings, whichever job it is, we keep the shutdown to the smallest section possible so the other units keep their water. The owner approves a written price before we cut, and the line is tested once we finish.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Crescent Springs',

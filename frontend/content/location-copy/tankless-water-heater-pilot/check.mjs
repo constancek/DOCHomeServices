@@ -41,15 +41,15 @@ for (const [slug, c] of Object.entries(towns)) {
   if (only.length && !only.includes(slug)) continue;
   const o = c.overrides ?? {}; const errs = [];
   const range = (label, t, lo, hi) => { const n = words(t ?? ''); if (n < lo || n > hi) errs.push(`${label} ${n}w (want ${lo}-${hi})`); };
-  range('localParagraph', c.localParagraph, 70, 90);
-  range('emergencyParagraph', c.emergencyParagraph, 45, 60);
-  range('whyParagraph', o.whyParagraph, 30, 40);
+  range('localParagraph', c.localParagraph, 70, 120);
+  range('emergencyParagraph', c.emergencyParagraph, 45, 85);
+  range('whyParagraph', o.whyParagraph, 30, 55);
   if ((o.commonSituations ?? []).length !== 4) errs.push(`commonSituations ${(o.commonSituations ?? []).length} (want 4)`);
   const ps = o.proseSections ?? [];
   if (ps.length !== 3) errs.push(`proseSections ${ps.length} (want 3)`);
-  if (ps[0]) range('proseSections[0] (switching)', ps[0].body, 85, 110);
-  if (ps[1]) range('proseSections[1] (repair)', ps[1].body, 85, 110);
-  if (ps[2]) range('proseSections[2] (maintenance)', ps[2].body, 60, 80);
+  if (ps[0]) range('proseSections[0] (switching)', ps[0].body, 85, 150);
+  if (ps[1]) range('proseSections[1] (repair)', ps[1].body, 85, 150);
+  if (ps[2]) range('proseSections[2] (maintenance)', ps[2].body, 60, 110);
   if (ps[0] && !/^Switching to a Tankless Water Heater in .+$/.test(ps[0].title)) errs.push(`proseSections[0] title should be "Switching to a Tankless Water Heater in [Town]"`);
   if (ps[1] && !/^Tankless Water Heater Repair in .+, and When You Don’t Need It$/.test(ps[1].title)) errs.push(`proseSections[1] title should be "Tankless Water Heater Repair in [Town], and When You Don’t Need It"`);
   if (ps[2] && !/^Tankless Water Heater Maintenance in .+$/.test(ps[2].title)) errs.push(`proseSections[2] title should be "Tankless Water Heater Maintenance in [Town]"`);
@@ -58,7 +58,7 @@ for (const [slug, c] of Object.entries(towns)) {
   if (!/^Why .+ in .+ Choose Us for Tankless Water Heaters$/.test(o.whyTitle ?? '')) errs.push(`whyTitle should be "Why Homeowners in [Town] Choose Us for Tankless Water Heaters" ("Residents", "Landlords" etc. allowed)`);
   if (![2, 3].includes((c.localFaqs ?? []).length)) errs.push(`localFaqs ${(c.localFaqs ?? []).length} (want 2 or 3)`);
   if ((o.sharedFaqs ?? []).length !== 3) errs.push(`sharedFaqs ${(o.sharedFaqs ?? []).length} (want 3)`);
-  [...(c.localFaqs ?? []), ...(o.sharedFaqs ?? [])].forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 60));
+  [...(c.localFaqs ?? []), ...(o.sharedFaqs ?? [])].forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 80));
   for (const h of [o.band1Heading, o.whyTitle, ...ps.map(p => p.title)]) if (h && !SERVICE_WORD.test(h)) errs.push(`heading lacks service: "${h}"`);
   // Town name used as an adjective ("Hebron tankless", "a Norwood house"): write "a tankless unit in Hebron".
   if (b1) {

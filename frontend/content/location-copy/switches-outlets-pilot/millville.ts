@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, over half the houses predate 1960, according to Census figures. Back then a bedroom got one receptacle, maybe two, which explains the extension cords tucked under rugs and the ungrounded outlets hanging on in hallways. Indian Creek put water into basements across the village in March 2026, and an outlet that sat in it needs replacing. Our electrician tests the outlet, then the wire feeding it, then the panel. If flipping a breaker was the whole fix, you hear that, and the price is agreed before work starts.',
+    'In Millville, over half the houses predate 1960, according to Census figures. Back then a bedroom got one receptacle, maybe two, which explains the extension cords tucked under rugs and the ungrounded outlets hanging on in hallways. Age is not the only thing that ruins outlets here: Indian Creek put water into basements across the village in March 2026, and an outlet that sat in it needs replacing. Whatever the cause, our electrician tests the outlet, then the wire feeding it, then the panel. If flipping a breaker was the whole fix, you hear that, and for anything more the price is agreed before work starts.',
   emergencyParagraph:
-    'In Millville, a few outlet faults won’t keep. Think of brown marks on a faceplate, a plug that softened in the wall, a tingle off a switch plate, or a breaker that refuses to hold. Switch that circuit off only if the floor is dry. With smoke, go outdoors and phone 911. We usually come that day, weekends too.',
+    'In Millville, a few outlet faults won’t keep: brown marks on a faceplate, a plug that softened in the wall, a tingle off a switch plate, or a breaker that refuses to hold. If you find one, switch that circuit off, but only if the floor is dry, and if there’s smoke, go outdoors and phone 911. We usually come that day, weekends too.',
   commonIntro: 'Houses in Millville tend to show their age through one of these four.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Millville',
-        body: 'A GFCI does its job by comparing two numbers. Current that leaves along one wire should return along the other, and a shortfall means some is escaping, possibly through a person on a damp basement floor, so it shuts the outlet off before that current can do much harm. Water is not what it senses, but water causes most of those escapes. Code requires GFCIs in bathrooms, kitchens, garages, basements and outdoors, and houses in Millville from before 1960 were built well ahead of that rule. USB outlets at a counter or nightstand are handy for phones and tablets, and that’s all they are.',
+        body: 'A GFCI does its job by comparing two numbers. Current that leaves along one wire should return along the other, and a shortfall means some is escaping, possibly through a person on a damp basement floor, so it shuts the outlet off before that current can do much harm. Water is not what it senses, but water causes most of those escapes. Code requires GFCIs in bathrooms, kitchens, garages, basements and outdoors, and houses in Millville from before 1960 were built well ahead of that rule, so those rooms are worth checking. While we’re working on outlets, USB outlets at a counter or nightstand are handy for phones and tablets, and that’s all they are.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Millville',
-        body: 'In a village of older houses like Millville, a dead receptacle often traces back to a reset button somewhere else. Push the reset on each GFCI you can find, bathroom, basement, garage and outside walls included. Then open the panel door and see whether any breaker handle has flipped. Older living rooms often put a lamp receptacle on the wall switch, so flip that too. If the lights return, that’s the whole job. Swapping in USB ports or a smart switch is about convenience; neither one repairs anything. Call us instead for anything warm, humming, singed or spitting sparks, or a breaker that trips the second time you reset it.',
+        body: 'In a village of older houses like Millville, a dead receptacle often traces back to a reset button somewhere else. Push the reset on each GFCI you can find, bathroom, basement, garage and outside walls included, then open the panel door and see whether any breaker handle has flipped. Older living rooms often put a lamp receptacle on the wall switch, so flip that too. If the power returns, that’s the whole job. Swapping in USB ports or a smart switch is about convenience, and neither one repairs anything. Call us instead for anything warm, humming, singed or spitting sparks, or a breaker that trips the second time you reset it.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Millville',

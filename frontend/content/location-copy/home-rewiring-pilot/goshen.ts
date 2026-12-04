@@ -8,7 +8,7 @@ export const goshen: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can ungrounded wiring shock someone in an older house in Goshen?',
-      a: 'It can. Knob-and-tube and early cloth cable carry no ground wire, so if a toaster or lamp develops a fault, the current looks for another way out, sometimes through a hand. Brittle insulation makes that likelier. Our readings show which rooms lack a ground, and fixing only those is common.',
+      a: 'It can. Knob-and-tube and early cloth cable carry no ground wire, so if a toaster or lamp develops a fault, the current looks for another way out, sometimes through a hand, and brittle insulation makes that likelier. Our readings show which rooms lack a ground, and many owners fix only those rooms rather than the whole house.',
     },
     {
       q: 'Do I need new wiring for an addition on my house in Goshen?',
@@ -31,16 +31,16 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Goshen',
-        body: 'We let measurements choose the scope instead of guessing from the house’s age. Two or three tired runs, one bedroom, a kitchen missing appliance lines, or ungrounded plugs swapped for grounded ones make for a smaller project. If knob-and-tube or cloth cable turns up on every floor, a full-house quote sits beside the smaller one, covering new breakers, an even split of load and a larger panel if the current box is full. A fuse box over healthy wiring may only need a panel swap. Reset any GFCI in the garage, bath or porch first, and see whether a reset breaker stays on.',
+        body: 'We let measurements choose the scope instead of guessing from the house’s age. Two or three tired runs, one bedroom, a kitchen missing appliance lines, or ungrounded plugs swapped for grounded ones make for a smaller project. If knob-and-tube or cloth cable turns up on every floor, a full-house quote sits beside the smaller one, covering new breakers, an even split of load and a larger panel if the current box is full. A fuse box over healthy wiring may only need a panel swap. Before you call about a dead outlet, reset any GFCI in the garage, bath or porch and see whether a reset breaker stays on, since either one can explain it.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Goshen',
-        body: 'Families nearly always stay in the house. Rooms get done in an order you pick, outages are announced ahead, and the signed plan shows each wall or ceiling that gets opened. Permit filing and the inspection appointment are on us, and the work isn’t signed off until the inspector passes it. The furnace and kitchen never go dark at the same time.',
+        body: 'Families nearly always stay in the house. Rooms get done in an order you pick, outages are announced ahead, and the signed plan shows each wall or ceiling that gets opened. The order is also set so the furnace and kitchen never go dark at the same time. Permit filing and the inspection appointment are on us, and the work isn’t signed off until the inspector passes it.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who understand grounding and load sharing handle every job, which counts most in old ungrounded houses. The finished wiring meets current code, and you approve plan and price before we begin.',
+      'Licensed electricians who understand grounding and load sharing handle every job, and that knowledge counts most in old ungrounded houses whose circuits were never laid out for a modern load. The finished wiring meets current code, and you approve the plan and price before we begin.',
     sharedFaqs: [
       {
         q: 'How is the price set for rewiring a house in Goshen?',

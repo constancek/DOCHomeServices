@@ -35,7 +35,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Wilder',
-        body: 'In Wilder, one head or an entire unit can be financed. Approval brings a credit decision on the spot, and paying ahead of schedule triggers no penalty. You sign our flat price before any drilling, so the borrowed amount and the quote stay identical. An owner with several rental units in town can wrap all of them into a single application.',
+        body: 'In Wilder, financing covers anything from one head to an entire unit. The credit decision comes on the spot, and because you sign our flat price before any drilling, the amount you borrow matches the quote exactly. Paying it off ahead of schedule triggers no penalty, and an owner with several rental units in town can wrap all of them into a single application.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Choose Us for Mini-Split Installation',

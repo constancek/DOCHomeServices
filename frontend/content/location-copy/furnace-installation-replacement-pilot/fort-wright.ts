@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Fort Wright is mostly mid-century houses: Census figures put the median year built at 1974, and gas heats 65.3% of homes. A typical swap here happens in a basement or utility room, usually with venting in place. Some of the 1950s houses still run the furnace flue into a masonry chimney, so going high-efficiency there means a PVC vent out the side and a drain line. Newer houses and apartments tend to be simpler. The flat price comes before any work, and we’ll tell you when a repair covers it.',
+    'Fort Wright is mostly mid-century houses: Census figures put the median year built at 1974, and gas heats 65.3% of homes. A typical swap here happens in a basement or utility room, usually with venting in place. The exception is some of the 1950s houses that still run the furnace flue into a masonry chimney, where going high-efficiency means a PVC vent out the side and a drain line. Newer houses and apartments tend to be simpler. Either way, the flat price comes before any work, and we’ll tell you when a repair covers it.',
   emergencyParagraph:
-    'In Fort Wright, about 100 nights a year drop below freezing (NOAA), hardest on infants, aging parents and the sick. Gas in the air means leaving with switches untouched and calling the gas company outside. Nobody stays in after a CO alarm. A cracked exchanger retires the furnace. Most stocked swaps happen same day, weekends too, or we give options.',
+    'In Fort Wright, about 100 nights a year drop below freezing (NOAA), and a dead furnace on one of them is hardest on infants, aging parents and the sick. Gas in the air means leaving with switches untouched and calling the gas company outside, and nobody stays in after a CO alarm. If we find a cracked exchanger, that retires the furnace. Most stocked swaps happen same day, weekends too, or we give options.',
   commonIntro:
     'In the mid-century houses around Fort Wright, a new furnace usually comes after one of these:',
   localFaqs: [
@@ -54,7 +54,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How quickly can you replace a furnace in Fort Wright?',
-        a: 'Yes, on most calls, if a furnace of the right size and fuel is in our stock room, Saturdays and Sundays too; most replacements are done in a day. If yours needs ordering, the first visit ends with a straight answer on what happens today and when the new furnace arrives.',
+        a: 'On most calls, quickly: if a furnace of the right size and fuel is in our stock room, we replace it, Saturdays and Sundays too, and most replacements are done in a day. If yours needs ordering, the first visit ends with a straight answer on what happens today and when the new furnace arrives.',
       },
     ],
   },

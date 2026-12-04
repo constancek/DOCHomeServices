@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Run is a community of owner-lived houses, none built before 1940 by Census figures, with 59.2% from 1960 to 1979 and 18.2% from 2000 on. That means no pre-war basements to work around: a tank here usually has room for a hose, and the service is a flush, an anode check and a relief valve test. Homes split nearly evenly between gas and electric heat, so we check whichever you have. Price first, and if the tank isn’t worth it, we’ll say so.',
+    'Pleasant Run is a community of owner-lived houses, none built before 1940 by Census figures, with 59.2% from 1960 to 1979 and 18.2% from 2000 on. That means no pre-war basements to work around: a tank here usually has room for a hose, and the service is a flush, an anode check and a relief valve test. Homes split nearly evenly between gas and electric heat, so we check whichever you have. Either way you hear the price first, and if the tank isn’t worth servicing, we’ll say so.',
   commonIntro:
     'With houses mostly from the 1960s and 1970s, these are the usual hints a tank in Pleasant Run wants a service:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Pleasant Run',
-        body: 'Drain first. On a 1970s tank that has never been opened up, the hose can run thick with grit for a while; that’s minerals out of the water, settled where the burner or elements push heat through them. Once it runs clean, the anode comes out. It’s a rod built to corrode instead of the tank, and if it’s mostly gone you get a quote. Lifting the relief valve lever proves it works, and its pipe should aim down at the floor. Gas units in Pleasant Run: burner, pilot, venting, fitting. Electric: each element and thermostat. Shutoff and supply lines last. Repairs wait for your yes.',
+        body: 'Drain first. On a 1970s tank that has never been opened up, the hose can run thick with grit for a while; that’s minerals out of the water, settled where the burner or elements push heat through them. Once it runs clean, the anode comes out. It’s a rod built to corrode instead of the tank, and if it’s mostly gone you get a quote. Lifting the relief valve lever proves it works, and its pipe should aim down at the floor. On gas units in Pleasant Run we then check the burner, pilot, venting and fitting, on electric units each element and thermostat, and the shutoff and supply lines come last. Repairs wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Yes to a visit: a tank that heats but has never been drained, a house bought with no paperwork on the heater, popping that began recently. No to a visit: a tank leaking out of its body, where replacement is the only answer and a flush changes nothing. A heater putting rust in the hot water, or one about spent, earns the same honest advice: save that money for a new one. Homeowners in Pleasant Run who like small jobs can let a pail of water out of the valve between yearly visits.',
+        body: 'A visit makes sense for a tank that heats but has never been drained, a house bought with no paperwork on the heater, or popping that began recently. It doesn’t make sense for a tank leaking out of its body, where replacement is the only answer and a flush changes nothing. A heater putting rust in the hot water, or one about spent, earns the same honest advice, which is to save that money for a new one. Homeowners in Pleasant Run who like small jobs can let a pail of water out of the valve between yearly visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Pleasant Run',

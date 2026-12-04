@@ -27,7 +27,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Bethel',
-        body: 'People in Bethel usually call with a room that only works near its lamps, or counters where you chop vegetables in your own shadow. Spacing is what we get right first. Cans spread wide leave gray bands across the floor, and cans crowded together flatten the whole room. We put the light on the places you use, the counters, the reading chair, the walk from the back door. The visit goes room and framing first, then the layout, the housing, the wiring, the install and a brightness test. If an old light is misbehaving, a fresh bulb and a look at the switch and breaker come first.',
+        body: 'People in Bethel usually call with a room that only works near its lamps, or counters where you chop vegetables in your own shadow. Spacing is what we get right first, because cans spread wide leave gray bands across the floor, and cans crowded together flatten the whole room. We put the light on the places you use, the counters, the reading chair, the walk from the back door. The visit goes room and framing first, then the layout, the housing, the wiring, the install and a brightness test. If an old light in the room is misbehaving in the meantime, a fresh bulb and a look at the switch and breaker come first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Bethel',
@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Bethel',
-        body: 'In these postwar kitchens, a run of LED cans lands light squarely on the counters. Bathrooms take fixtures built for damp spaces. A basement den stops feeling like storage once the ceiling is lit edge to edge, and a hallway gives up its single dim globe. LED fixtures run for many years on less electricity than the old bulbs, so the stepladder mostly stays in the garage.',
+        body: 'In these postwar kitchens, a run of LED cans lands light squarely on the counters, and the bathrooms take fixtures built for damp spaces. The change carries into the rest of the house as well: a basement den stops feeling like storage once the ceiling is lit edge to edge, and a hallway gives up its single dim globe. Because LED fixtures run for many years on less electricity than the old bulbs, the stepladder mostly stays in the garage.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Recessed Lighting',

@@ -29,15 +29,15 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Mulberry',
-        body: 'Buildings from the eighties and later mostly need a single part put right. Typical jobs here are re-anchoring a strap a branch knocked loose, resealing a cap that got twisted, or resetting a flashing collar a limb scraped. Pipe that’s creased, rusted or folded over is swapped outright, and any conductor whose sheathing has cracked or gone chalky is swapped with it, young or not. Townhouse rows often share walls and roof lines, so we examine each unit’s meter socket, panel and conductors before drawing anything up. Should the panel itself be undersized for the household, home rewiring can be part of the talk.',
+        body: 'Buildings from the eighties and later mostly need a single part put right. Typical jobs here are re-anchoring a strap a branch knocked loose, resealing a cap that got twisted, or resetting a flashing collar a limb scraped. Pipe that’s creased, rusted or folded over is swapped outright, and any conductor whose sheathing has cracked or gone chalky is swapped with it, young or not. Townhouse rows often share walls and roof lines, so we examine each unit’s meter socket, panel and conductors separately before drawing anything up. That look sometimes shows the panel itself is undersized for the household, and when it is, home rewiring can be part of the talk.',
       },
       {
         title: 'Storm Damage to Service Masts in Mulberry',
-        body: 'The overhead lines act like a lever on whatever they’re fastened to, and since the pole is planted deep, the short pipe on your roof is what moves when a branch lands on them. Wind applies that pull gently but often. Things turn serious when the collar at the shingles cracks or the clamp holding the lines slips, because rainwater then rides the pipe down and the utility refuses to put power back on. Owners, or their associations, take that to their insurer rather than the utility. After a blow, walk out and confirm the pipe stands straight, the cap hugs the wall and the meter box hasn’t shifted.',
+        body: 'The overhead lines act like a lever on whatever they’re fastened to, and since the pole is planted deep, the short pipe on your roof is what moves when a branch lands on them. Wind applies that pull gently but often. Things turn serious when the collar at the shingles cracks or the clamp holding the lines slips, because rainwater then rides the pipe down and the utility refuses to put power back on. That hardware belongs to the house, so owners, or their associations, take the claim to their insurer rather than the utility. After a blow, walk out and confirm the pipe stands straight, the cap hugs the wall and the meter box hasn’t shifted.',
       },
       {
         title: 'The Utility’s Side and Yours in Mulberry',
-        body: 'Lines from the pole up to the clamp on your building, along with the meter, are Duke’s. Everything from that clamp inward, cap and pipe and riser and conductors and meter box, belongs to the unit owner, or to the association in some condo setups. A crew cuts service, our electricians wrap up in a single day as a rule, a county inspector signs off and service resumes. Filing at booking keeps it tight.',
+        body: 'Lines from the pole up to the clamp on your building, along with the meter, are Duke’s. Everything from that clamp inward, cap and pipe and riser and conductors and meter box, belongs to the unit owner, or to the association in some condo setups. Repairing your side follows a fixed sequence: a crew cuts service, our electricians wrap up in a single day as a rule, a county inspector signs off and service resumes. Because the inspection hangs on the permit, we file it at booking to keep the whole sequence tight.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Mulberry Choose Us for Mast Repair',
@@ -50,7 +50,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'How long will my unit in Mulberry be without power?',
-        a: 'Usually the electrical work takes a single day. The utility switching off before we start and back on after the inspection sets the true timeline. We request the inspection when you book, so the wait stays short, and we tell you the order of visits up front.',
+        a: 'Usually the electrical work takes a single day, but the true timeline is set by the utility, which switches off before we start and back on after the inspection. We request the inspection when you book so that wait stays short, and we tell you the order of visits up front.',
       },
       {
         q: 'Can storms damage the mast on a newer building?',

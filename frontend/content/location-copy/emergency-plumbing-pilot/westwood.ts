@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'Westwood is the city’s biggest neighborhood, and much of it lives in apartment buildings, which shapes its plumbing emergencies. Census figures count roughly two in three homes as rented and put nearly half in buildings of five units or more, most raised between the 1950s and the 1970s. A clogged stack or a failed line upstairs rarely stays in one apartment. Owners and managers book most repairs, and tenants should alert them and close the fixture valve. We contain the water, then agree a flat price before the fix.',
   emergencyParagraph:
-    'When dirty water climbs out of a ground-floor tub or a ceiling sags under someone else’s leak, every hour spreads it to another unit and closer to the wiring. Unheated stairwells feel about 100 freezing nights a year, and pipe there can split. A plumber reaches most addresses along Harrison or Montana that same day, weekends too.',
+    'When dirty water climbs out of a ground-floor tub or a ceiling sags under someone else’s leak, every hour spreads it to another unit and closer to the wiring. Winter adds its own trouble here, because unheated stairwells feel about 100 freezing nights a year, and pipe there can split. A plumber reaches most addresses along Harrison or Montana that same day, weekends too.',
   commonIntro:
     'Between the apartment blocks off Werk Road and the postwar houses on quieter streets, Westwood sees these four emergencies most.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Westwood',
-        body: 'Sewage backups in apartment buildings start low. A shared stack clogs with grease or wipes, and the first tub or floor drain on the lowest level overflows while neighbors upstairs keep running water. We open the line, clear it and camera it when blockages repeat. A tank water heater that floods a closet or leaves a unit without hot water gets repaired or swapped that day where possible. Running toilets and a pressure drop across a building are on the list as well. Safety and a working system come first, and the permanent repair follows the owner’s approval.',
+        body: 'Sewage backups in apartment buildings start low. A shared stack clogs with grease or wipes, and the first tub or floor drain on the lowest level overflows while neighbors upstairs keep running water. We open the line, clear it and camera it when blockages repeat. Water heaters are the other common call, and a tank that floods a closet or leaves a unit without hot water gets repaired or swapped that day where possible. Running toilets and a pressure drop across a building are on the list as well. Whatever the call, safety and a working system come first, and the permanent repair follows the owner’s approval.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Westwood',
-        body: 'Homeowners close the main valve near the meter. Renters can stop a single fixture with the small valve beneath the sink or behind the toilet, then ask the manager to cut the building supply. Keep everyone off the drains, move belongings to a dry room and keep children and pets well away from waste water. If gas is in the air, walk outside and call the gas utility or 911 from there. We stay on the line.',
+        body: 'Homeowners close the main valve near the meter. Renters can stop a single fixture with the small valve beneath the sink or behind the toilet, then ask the manager to cut the building supply. With the water off, keep everyone off the drains, move belongings to a dry room and keep children and pets well away from waste water. If gas is in the air, walk outside and call the gas utility or 911 from there. We stay on the line.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'What should renters and owners in Westwood do when water starts pouring?',
-        a: 'Stop the flow first. Owners shut the main, while tenants close the fixture valve and get the manager to close the building supply. Keep off the plumbing, stay away from wet switches and outlets and move valuables aside. A plumber’s first task on arrival is stopping the leak.',
+        a: 'Stop the flow first. Owners can shut the main themselves, while tenants close the fixture valve and get the manager to close the building supply. Until the water is off, keep off the plumbing, stay away from wet switches and outlets and move valuables out of the water’s path. When the plumber arrives, stopping the leak is the first task, before any repair starts.',
       },
       {
         q: 'In Westwood, does an emergency plumber charge extra after hours or on weekends?',

@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'By Census count, two in three houses in Norwood were built in 1939 or earlier, and many are doubles with one panel per unit. A pre-war house here may still keep screw-in fuses, or a 1950s box never meant to carry central air, a dryer and a full kitchen. Our electrician opens the panel and checks each breaker, the feed wires and the meter base. Some need only a new breaker or a tightened lug, and we tell you. A replacement gets a fixed price before anything is unhooked.',
   emergencyParagraph:
-    'A panel that reeks of burning, ticks or hisses, has black marks, sparks or a hot door needs us that day, as does a breaker that snaps back off. Leave a dripping panel untouched. Only work a breaker with dry hands on a cool cover. With smoke, clear the house and dial 911. Most get a same-day visit, weekends too.',
+    'A panel that reeks of burning, ticks or hisses, has black marks, sparks or a hot door needs us that day, as does a breaker that snaps back off. Until we arrive, leave a dripping panel untouched, and only work a breaker with dry hands on a cool cover. With smoke, clear the house and dial 911. Most get a same-day visit, weekends too.',
   commonIntro:
     'Across the pre-war singles and two-family houses of Norwood, these are the panel complaints we hear most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Norwood',
-        body: 'Plenty of houses here are older than anyone living in them, yet a sound panel can stay. We go by what the test shows. A tired breaker, a burnt lug, a loose neutral or one faulty run of wire is a repair job. A screw-in fuse box, a panel crammed full with more circuits on the way, heat-browned or scorched parts, or an old make with no parts left calls for a new one. Owners get both prices to weigh. Before calling, push the tripped handle all the way off, then on, and press reset on GFCI outlets near water, since one can cut others downstream.',
+        body: 'Plenty of houses here are older than anyone living in them, yet a sound panel can stay, because we go by what the test shows rather than the age. A tired breaker, a burnt lug, a loose neutral or one faulty run of wire is a repair job. A screw-in fuse box, a panel crammed full with more circuits on the way, heat-browned or scorched parts, or an old make with no parts left calls for a new one, and owners get both prices to weigh. A tripped breaker can pass for a failing panel, so before calling, push the tripped handle all the way off, then on, and press reset on GFCI outlets near water, since one can cut others downstream.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Norwood',
-        body: 'Size comes from adding up what each unit runs today plus plans like a charger, a heat pump or a finished attic, never from the number stamped on the box coming out. A rusted meter base or a sagging service drop grows the scope. The electric utility owns that equipment and kills and restores power on swap day. Permit paperwork and the inspection visit are handled by us.',
+        body: 'Size comes from adding up what each unit runs today plus plans like a charger, a heat pump or a finished attic, never from the number stamped on the box coming out. The equipment outside the house can change the job too, since a rusted meter base or a sagging service drop grows the scope. The electric utility owns that equipment, so it kills and restores power on swap day while we work in between. Permit paperwork and the inspection visit are handled by us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Doubles with two meters, cramped basements and fuse boxes from another era are normal work for us in Norwood. Licensed, insured electricians, a price you agree to first, and a family business since 1993.',
+      'Doubles with two meters, cramped basements and fuse boxes from another era are normal work for us in Norwood, and our licensed, insured electricians take them on at a price you agree to before anything is changed. We have been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What will a panel replacement cost in Norwood?',

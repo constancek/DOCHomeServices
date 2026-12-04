@@ -35,7 +35,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in West Chester',
-        body: 'Pricing follows fixture count and the length of the runs, and sound existing cable can lower it. Most systems stay low-voltage on a 12-volt transformer. We run direct-burial cable sized for the distance, replace every twist-on with a sealed waterproof splice and pick a transformer with spare capacity. It plugs into a GFCI-protected outlet and mounts high enough that snow off the driveway won’t bury it.',
+        body: 'Pricing follows fixture count and the length of the runs, and sound existing cable can lower it. Most systems stay low-voltage on a 12-volt transformer, and the parts we choose are what keep that system running year after year. We run direct-burial cable sized for the distance, replace every twist-on with a sealed waterproof splice and pick a transformer with spare capacity. That transformer plugs into a GFCI-protected outlet and mounts high enough that snow off the driveway won’t bury it.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Landscape Lighting',

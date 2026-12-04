@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'Should each unit in a rental building get its own surge device in Silverton?',
-      a: 'Wherever a unit has its own panel, yes, because a protector only covers the circuits behind it. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases, and quote every panel separately.',
+      a: 'Wherever a unit has its own panel, yes, because a protector only covers the circuits behind it and can’t reach a neighbor’s panel. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases, and quote every panel separately so you can decide unit by unit.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Silverton',
-        body: 'For the many renters in the village, strips at the outlet are usually the end of it, and we’ll say so instead of selling a device. An owner protecting just a TV and a desktop is in the same spot. A panel unit is the better spend when a house combines central air, a board-controlled furnace, electronic appliances and a crowd of connected gadgets, and strips still guard the touchiest things. Check two things before you spend anything. Constant flicker or tripping often comes from a loose connection or a failing panel, which we diagnose first. A strip that survived a big jolt might be spent.',
+        body: 'For the many renters in the village, strips at the outlet are usually the end of it, and we’ll say so instead of selling a device. An owner protecting just a TV and a desktop is in the same spot. A panel unit is the better spend when a house combines central air, a board-controlled furnace, electronic appliances and a crowd of connected gadgets, and even then strips still guard the touchiest things. Before you spend anything, check two things. Constant flicker or tripping often comes from a loose connection or a failing panel, which we diagnose first, and a strip that survived a big jolt might be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Silverton',
-        body: 'First, the panel must have room and a mounting position the manufacturer signs off on. A full or failing box is repaired or replaced beforehand, maybe through an electrical panel replacement, but only if you want it. The wiring meets code. In the village, electrical work needs a permit from the Village of Silverton, and National Inspection Corporation (NIC) enforces the electrical code, so we file the permit and schedule the inspection.',
+        body: 'Before a surge protector goes in, the panel must have room and a mounting position the manufacturer signs off on. A full or failing box is repaired or replaced beforehand, maybe through an electrical panel replacement, but only if you want it, and the wiring itself is done to code. In the village, electrical work needs a permit from the Village of Silverton, and National Inspection Corporation (NIC) enforces the electrical code, so we file the permit and schedule the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Surge Protection',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Mount Healthy was founded in 1817 and is now a small city north of Cincinnati, where the typical house was built in 1956, by Census figures. Around three in ten homes went up before 1940, and laterals from that era are often clay or cast iron, which roots exploit at every seam. Half the households rent, many in small apartment buildings feeding one sewer pipe. Sometimes the public main is the culprit. We camera first, and you approve the written price before work.',
+    'Mount Healthy was founded in 1817 and is now a small city north of Cincinnati, where the typical house was built in 1956, by Census figures. Around three in ten homes went up before 1940, and laterals from that era are often clay or cast iron, which roots exploit at every seam. Half the households rent, many in small apartment buildings feeding one sewer pipe. The public main is sometimes the culprit rather than any of those laterals, so a camera run locates the stoppage first, and the written price comes to you for approval before work begins.',
   emergencyParagraph:
     'Sewage spilling into a basement carries disease, so babies, toddlers and pets stay upstairs. Nobody should run the kitchen sink, the shower or anything else that drains. If the water keeps rising and the valve is reachable without stepping in it, turn it off. Most backup calls get a plumber that day, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const mountHealthy: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a landlord in Mount Healthy, must I fix a tenant’s sewer backup?',
-      a: 'For fixtures you supply, yes. ORC 5321.04 (A)(4) requires Ohio landlords to keep them in good and safe working order. Your tenant reports the backup to you, you book the repair, and we send the footage so you see exactly what failed. We clear pipes and leave the lease to you.',
+      a: 'For fixtures you supply, yes, because ORC 5321.04 (A)(4) requires Ohio landlords to keep them in good and safe working order. When a tenant reports a backup to you, you book the repair, and we send you the footage so the failed part is plain to see. Our job is clearing pipes, and the lease stays your business.',
     },
     {
       q: 'Will my insurance help after sewage comes into the basement in Mount Healthy?',
@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Healthy',
-        body: 'Roots lead in the older half of Mount Healthy, since clay and cast-iron joints give them an easy entry. Houses from the postwar decades sometimes have a lateral that has sunk in the middle, so water lies there and waste builds on it. In the rentals and small apartment buildings, cooking grease from several units coats one shared pipe. Old sections crack or cave in. And now and then the municipal sewer backs up while your lateral is clear. Since those causes need different remedies, the camera always comes first.',
+        body: 'Roots lead in the older half of Mount Healthy, since clay and cast-iron joints give them an easy entry. Houses from the postwar decades sometimes have a lateral that has sunk in the middle, so water lies there and waste builds on it. In the rentals and small apartment buildings, cooking grease from several units coats one shared pipe. Some old sections simply crack or cave in, and once in a while the municipal sewer backs up while your lateral runs clear. Each of those causes calls for its own remedy, which is why the camera goes in ahead of any cable.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Healthy',
@@ -37,7 +37,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Mount Healthy',
-        body: 'Cabling a sewer drills through the plug and stops. The root clump at the joint, the coating of fat and the sag in the pipe all remain, and so the line chokes again on much the same timetable. Landlords in Mount Healthy who rod the same rental line year after year are buying temporary relief instead of an answer. A camera gives the answer.',
+        body: 'Cabling a sewer drills a hole through the plug and quits. The root clump at the joint, the coating of fat and the sag in the pipe all stay behind, so the line chokes again on much the same timetable. Landlords in Mount Healthy who rod the same rental line year after year are paying for temporary relief instead of an answer, and the answer comes from a camera, which shows whether a root, fat or a sag sits behind the plug.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'How much should a sewer backup repair cost in Mount Healthy?',
-        a: 'That depends on what the camera shows. Cutting roots out of a 1930s lateral costs less than replacing a cracked run under a driveway. We don’t quote on the phone and raise it in person. You get a written flat rate after the inspection, approved first, and financing for qualifying homeowners.',
+        a: 'That depends on what the camera shows. Cutting roots out of a 1930s lateral costs less than replacing a cracked run under a driveway, and since nobody can tell which one you have by phone, we won’t quote low on a call and raise it at the door. After the inspection you get a written flat rate to approve first, and qualifying homeowners can finance.',
       },
       {
         q: 'Will fixing the sewer line tear up my yard in Mount Healthy?',

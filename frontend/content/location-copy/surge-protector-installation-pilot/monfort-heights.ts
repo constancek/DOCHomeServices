@@ -35,7 +35,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Monfort Heights',
-        body: 'A surge device has to sit in the right spot near the main, with free room on the panel. Some older panels off North Bend Road are crowded or worn, and those get sorted first, possibly through Electrical Panel Replacement, at your choice. Installation follows code and the maker’s instructions, and we test the device before leaving. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Green Township, and we file ours.',
+        body: 'A surge device has to sit in the right spot near the main, with free room on the panel, so the panel itself gets a look first. Some older panels off North Bend Road are crowded or worn, and those get sorted before the device goes in, possibly through Electrical Panel Replacement, at your choice. Installation follows code and the maker’s instructions, and we test the device before leaving. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Green Township, and we file ours with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'Will a whole-home surge protector protect everything in my house?',
-        a: 'Nothing covers everything. The panel unit is best at stopping surges that arrive from outside on the power lines. It does less against a spike when your own air conditioner or furnace motor starts, and nothing for a surge on a cable or network line. Keep strips on the electronics.',
+        a: 'Nothing covers everything. The panel unit is best at stopping surges that arrive from outside on the power lines. It does less against a spike when your own air conditioner or furnace motor starts, and nothing for a surge on a cable or network line. Keep strips on the electronics, then, so spikes from inside the house or along a cable still meet a second line of defense.',
       },
       {
         q: 'Is it safe to install a whole-home surge protector on my own?',

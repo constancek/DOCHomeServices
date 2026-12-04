@@ -4,13 +4,13 @@ export const bellevue: LocationServiceCopy = {
   localParagraph:
     'Across the Ohio from Mount Adams, the housing in Bellevue is far older than the Campbell County average. Census figures put the median home at 1938, and better than eight in ten went up before 1960. Houses from those decades were plumbed with threaded galvanized supply and cast-iron drains, so rust and scale are what we expect behind the plaster. Roughly three households in ten rent, and many homes share a building with neighbors. We show you the failing pipe and agree a written price before opening anything.',
   emergencyParagraph:
-    'When pipe inside an old plaster wall splits, the flood carries on until the main valve is turned off. Damp lath and drywall breed mold, which people with asthma feel first. January lows around 23°F, the regional average, will freeze a line in an exterior wall. Bellevue gets one of our plumbers that day for most bursts, weekends too.',
+    'When pipe inside an old plaster wall splits, the flood carries on until the main valve is turned off, and the water keeps soaking into the wall cavity the whole time. Damp lath and drywall breed mold, which people with asthma feel first. Winter adds its own risk, since January lows around 23°F, the regional average, will freeze a line in an exterior wall. For most bursts, Bellevue gets one of our plumbers that day, weekends too.',
   commonIntro:
     'In old houses and two-family buildings across Bellevue, a failing pipe usually tips its hand in one of these ways.',
   localFaqs: [
     {
       q: 'Is it worth replacing the cast-iron stack in an old house in Bellevue?',
-      a: 'Sometimes all of it, more often a piece. Dropping a camera down the stack shows whether corrosion runs its whole height or sits at one hub. Orange weeping at joints, a sewer odor by a bathroom and sluggish upstairs sinks are the warning signs. We renew the failed lengths and leave healthy iron in place.',
+      a: 'Sometimes all of it, more often a piece. Orange weeping at joints, a sewer odor by a bathroom and sluggish upstairs sinks are the warning signs that something is failing, and dropping a camera down the stack shows whether corrosion runs its whole height or sits at one hub. We renew the failed lengths and leave healthy iron in place.',
     },
     {
       q: 'Who arranges a pipe repair in a rented flat in Bellevue?',

@@ -39,7 +39,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Monfort Heights',
-        body: 'High as they sit, these yards still meet January lows near 23°F by NOAA normals. We run outdoor-rated cable, gasket every splice, protect each run with GFCI and give heavy loads their own breaker. Trenching and any switch added indoors get priced at the start. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file one whenever the work requires it.',
+        body: 'High as they sit, these yards still meet January lows near 23°F by NOAA normals, so the wiring has to handle frost as well as rain. We run outdoor-rated cable, gasket every splice, protect each run with GFCI and give heavy loads their own breaker. Trenching and any switch added indoors get priced at the start. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file one whenever the work requires it.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Outdoor Lighting',

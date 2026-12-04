@@ -35,7 +35,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Downtown Cincinnati',
-        body: 'A studio or a single bedroom takes single-zone, one head and one outdoor unit. A larger condo may take multi-zone, several heads on one outdoor unit. Each room is sized for its own heat gain in a Cincinnati summer, big west windows included, because an oversized head short-cycles and leaves the air damp. Heads mount high on a wall. Where the outdoor unit goes is often the hard part in a tall building, and the association or owner sets the rules. The line set runs through a small hole under a cover, and the system needs its own circuit. We file the city permit.',
+        body: 'A studio or a single bedroom takes single-zone, one head and one outdoor unit, while a larger condo may take multi-zone, several heads on one outdoor unit. Each room is sized for its own heat gain in a Cincinnati summer, big west windows included, because an oversized head short-cycles and leaves the air damp. The heads mount high on a wall. Placing the outdoor unit is often the hard part in a tall building, and the association or owner sets the rules for where it can go. From there the line set runs through a small hole under a cover, the system gets its own circuit, and we file the city permit.',
       },
       {
         title: 'Financing a Mini-Split in Downtown Cincinnati',
@@ -48,7 +48,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Downtown Cincinnati?',
-        a: 'The owner gets one flat rate after we’ve seen the unit and the building, approved before work. The number of heads, single- or multi-zone, how far the line set runs to the outdoor unit, electrical work and access in the building set it. Financing is available.',
+        a: 'The owner gets one flat rate after we’ve seen the unit and the building, approved before work begins. It is set by the number of heads, single- or multi-zone, how far the line set runs to the outdoor unit, electrical work and access in the building. Financing is available.',
       },
       {
         q: 'How long does a mini-split install take in Downtown Cincinnati?',

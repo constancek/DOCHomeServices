@@ -4,7 +4,7 @@ export const dillonvale: LocationServiceCopy = {
   localParagraph:
     'Dillon Builders put up Dillonvale as a 1940s subdivision, and drain calls follow that history. Census figures date the median home to 1956, close to three in four went up in the two decades after the war, and about nine in ten are detached houses. That means sewer laterals from the postwar years, many now under trees that have had decades to grow, plus kitchen and bath drains that have carried decades of grease and hair. We trace the clog, then you agree the flat rate.',
   emergencyParagraph:
-    'If dirty water is climbing out of a basement floor drain or a tub, the main line is blocked. Sewage indoors can sicken toddlers and anybody whose immune system is weak, and the longer it stands, the more wicks into drywall. Hold off on flushing and laundry. Most backups clear the same day, weekends included.',
+    'If dirty water is climbing out of a basement floor drain or a tub, the main line is blocked. Sewage indoors can sicken toddlers and anybody whose immune system is weak, and the longer it stands, the more wicks into drywall, so hold off on flushing and laundry that would send more water toward the blockage. In Dillonvale, most backups clear the same day, weekends included.',
   commonIntro:
     'Postwar detached houses make up nearly all of Dillonvale, and they tend to show these four signs.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'Who books drain cleaning for a rented house in Dillonvale?',
-      a: 'The landlord books it. Send them a dated note naming the drain. Because Dillonvale is in Ohio, ORC 5321.04 (A)(4) holds landlords to keeping supplied plumbing fixtures in good and safe working order. We clear drains, not leases, and the owner okays the price.',
+      a: 'The landlord books it, so send them a dated note naming the drain that is giving trouble. Because Dillonvale is in Ohio, ORC 5321.04 (A)(4) holds landlords to keeping supplied plumbing fixtures in good and safe working order. We clear drains, not leases, so the owner is the one who okays the price.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const dillonvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Drain Cleaning',
     whyParagraph:
-      'On old laterals, a licensed plumber looks with a camera before choosing a tool, so you pay for the right fix. We clear the whole clog, come the same day on most calls and price the job first.',
+      'On old laterals, a licensed plumber looks with a camera before choosing a tool, so you pay for the right fix rather than a guess. We clear the whole clog instead of punching a hole through it, come the same day on most calls and price the job first.',
     sharedFaqs: [
       {
         q: 'What does drain cleaning cost for a house in Dillonvale?',

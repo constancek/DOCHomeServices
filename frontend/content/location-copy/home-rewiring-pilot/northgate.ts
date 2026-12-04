@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'Northgate is mostly houses from the 1960s and 1970s, with a Census median of 1969. Kitchens wired back then rarely planned for today’s appliances, and roughly as many homes here heat with electricity as with gas, which leans hard on the original runs. Some may also carry aluminum branch circuits. Testing comes before any quote. If the wiring passes, you’ll hear that from us, and the scope and fixed price arrive in writing before a wall is opened.',
+    'Northgate is mostly houses from the 1960s and 1970s, with a Census median of 1969. Kitchens wired back then rarely planned for today’s appliances, and roughly as many homes here heat with electricity as with gas, which leans hard on the original runs. Some houses from that era may also carry aluminum branch circuits, and since none of this shows from the outside, testing comes before any quote. If the wiring passes, you’ll hear that from us, and the scope and fixed price arrive in writing before a wall is opened.',
   commonIntro:
     'Along the streets off Springdale Road and Colerain Avenue, where most houses are from the 1960s and 1970s, these are the warnings we see most in Northgate:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Northgate',
-        body: 'Which job fits comes down to testing. Fresh lines for a kitchen, a single room, two or three runs that keep failing or grounded outlets swapped in for two-slot ones all count as partial. If aluminum or worn-out original cable runs house-wide, we put a whole-home rewire on the quote beside the partial, plus a bigger panel if yours can’t carry the extra circuits. The pick is yours. Some things are worth trying first. Press reset on any GFCI in a bath, the kitchen, the garage or outside, and see whether a tripped breaker resets and holds.',
+        body: 'Which job fits comes down to testing. Fresh lines for a kitchen, a single room, two or three runs that keep failing or grounded outlets swapped in for two-slot ones all count as partial. If aluminum or worn-out original cable runs house-wide, we put a whole-home rewire on the quote beside the partial, plus a bigger panel if yours can’t carry the extra circuits, and the pick between them is yours. Before any of that, a couple of checks are worth trying yourself: press reset on any GFCI in a bath, the kitchen, the garage or outside, and see whether a tripped breaker resets and holds.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Northgate',
-        body: 'Families almost always stay. The job is planned one area at a time with warning before the power goes off, which matters in winter when the heat runs on electricity. The scope lists where we’ll open walls and ceilings. Since this part of Colerain Township is unincorporated, Inspection Bureau, Inc. (IBI) handles the electrical permit and the inspection. We apply for it and meet the inspector at the end.',
+        body: 'Families almost always stay home during the work. The job is planned one area at a time with warning before the power goes off, which matters in winter when the heat runs on electricity, and the scope lists where we’ll open walls and ceilings so nothing comes as a surprise. Since this part of Colerain Township is unincorporated, Inspection Bureau, Inc. (IBI) handles the electrical permit and the inspection, and we apply for it and meet the inspector at the end.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Why should a licensed electrician rewire my house in Northgate?',
-        a: 'Cable that looks dead may still be live, and the code is strict. One bad splice can tuck a fire hazard or shock risk inside a wall, sink the inspection and muddy an insurance claim. Aluminum connections need proper methods, and grounding and load balance belong with a licensed electrician. Resetting a tripped GFCI or breaker first is fine.',
+        a: 'Because cable that looks dead may still be live, and the code is strict. One bad splice can tuck a fire hazard or shock risk inside a wall, sink the inspection and muddy an insurance claim. The rest of the job carries the same stakes: aluminum connections need proper methods, and grounding and load balance belong with a licensed electrician. Resetting a tripped GFCI or breaker first is fine.',
       },
     ],
   },

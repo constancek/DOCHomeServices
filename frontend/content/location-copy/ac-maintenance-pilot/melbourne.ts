@@ -40,7 +40,7 @@ export const melbourne: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Melbourne Book AC Maintenance With Us',
     whyParagraph:
-      'Melbourne is a small river city of older houses, and fitting tune-ups around their added-on ductwork is work we know well. Licensed, insured technicians, each one background-checked and drug-tested, and a flat price agreed first.',
+      'Melbourne is a small river city of older houses, and we know how to fit tune-ups around their added-on ductwork. Every technician we send is licensed, insured, background-checked and drug-tested, and you agree to a flat price first.',
     sharedFaqs: [
       {
         q: 'How much is AC maintenance in Melbourne?',
@@ -48,7 +48,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'When should I schedule AC maintenance?',
-        a: 'Spring is best, before the hot stretch and while appointments are easy to get. Central air needs only that one yearly visit. A heat pump carries the house through winter as well, so it comes back in fall. Water near the indoor unit between visits is worth a call.',
+        a: 'Spring works best, before the hot stretch arrives and while appointments are easy to book, and central air needs nothing beyond that single yearly visit. A heat pump, which also heats the house through winter, returns in fall. If water turns up near the indoor unit between visits, give us a call.',
       },
       {
         q: 'Is there AC maintenance I can do on my own?',

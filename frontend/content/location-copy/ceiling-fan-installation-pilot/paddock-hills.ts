@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, and their plaster ceilings decide most fan jobs here. Census figures date 302 of the 723 homes in the area to 1939 or earlier, and the boxes tucked into that plaster were set for a light, not a fan’s heft and motion. Apartment buildings along Reading Road add plenty of renters. We open the old box first, say so if a snug screw cures the sway, and you have our price before anything comes down.',
+    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, and their plaster ceilings decide most fan jobs here. Census figures date 302 of the 723 homes in the area to 1939 or earlier, and the boxes tucked into that plaster were set for a light, not a fan’s heft and motion. Apartment buildings along Reading Road add plenty of renters to the mix, and in houses and flats alike we open the old box first, say so if a snug screw cures the sway, and give you our price before anything comes down.',
   commonIntro:
     'Plaster ceilings in period houses and a mix of owners and renters account for the four fan complaints we hear most in Paddock Hills.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const paddockHills: LocationServiceCopy = {
     },
     {
       q: 'Who arranges a fan for a rented apartment in Paddock Hills?',
-      a: 'The owner of the Reading Road block, or whoever manages it, approves the fan and calls us in. Ohio law, ORC 5321.04 (A)(4), puts upkeep of any fan the owner installed on the owner too. Our trade is hanging fans rather than sorting out leases. Fresh remote batteries are fine for tenants to fit.',
+      a: 'The owner of the Reading Road block, or whoever manages it, approves the fan and calls us in, and Ohio law, ORC 5321.04 (A)(4), puts upkeep of any fan the owner installed on the owner too. Our trade is hanging fans rather than sorting out leases. Small jobs such as fitting fresh remote batteries are fine for tenants to handle themselves.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Paddock Hills',
-        body: 'An owner in Paddock Hills can sort lots of fan gripes with a screwdriver. Go round every blade screw, then the canopy bracket, and stick the clip weights from the fan’s own balancing kit where the wobble says. A remote that’s gone quiet often just has a flat cell. Check which speed the pull chain left it on, whether the wall toggle got flipped, and which way the reversing slider points. Call an electrician for a plaster box never meant to carry a fan, a run of new cable or a new toggle, a sloped attic bedroom, or buzzing, scorched smells and blinking bulbs. We fit lighting fixtures too.',
+        body: 'An owner in Paddock Hills can sort lots of fan gripes with a screwdriver. Go round every blade screw, then the canopy bracket, and stick the clip weights from the fan’s own balancing kit where the wobble says. A remote that’s gone quiet often just has a flat cell. Check which speed the pull chain left it on, whether the wall toggle got flipped, and which way the reversing slider points. Call an electrician for a plaster box never meant to carry a fan, a run of new cable or a new toggle, a sloped attic bedroom, or buzzing, scorched smells and blinking bulbs. When we come out for a fan, we can fit lighting fixtures on the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Paddock Hills',
-        body: 'Plaster walls and old sash windows leave some corners of these period houses cold in January. Set the blades turning backward on low, and air rises through the centre while the warmth pooled up high slides down the plaster. Those cold corners warm a touch, and the heating plant in the basement eases off a little. Hung on a sound box and balanced, the fan is safe turning clockwise or counterclockwise.',
+        body: 'Plaster walls and old sash windows leave some corners of these period houses cold in January, and a ceiling fan can help. Set the blades turning backward on low, and air rises through the center while the warmth pooled up high slides down the plaster. Those cold corners warm a touch, and the heating plant in the basement eases off a little. Hung on a sound box and balanced, the fan is safe turning clockwise or counterclockwise.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Ceiling Fans',

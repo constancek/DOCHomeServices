@@ -4,7 +4,7 @@ export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
     'In East Walnut Hills, drain work splits between two building types. Census figures show about half the homes predate 1940, many of them big houses near DeSales Corner with a cast-iron stack and a floor drain in the basement. A large share of the rest is mid-century apartment and condo buildings, some with fifty or more units, where risers carry several floors of dishwater and a clog on one level slows those below. Associations and landlords book us, and tenants go through management. You sign off on a flat price.',
   emergencyParagraph:
-    'Sewage coming up in a basement off Madison Road or through a ground-floor tub has to be cleared quickly. It is a real danger for infants and anyone whose immune defenses are low, and plaster and floorboards keep absorbing it. MSD asks city residents to report a backup within 48 hours. Most are opened that same day, weekends included.',
+    'Sewage coming up in a basement off Madison Road or through a ground-floor tub has to be cleared quickly, because it is a real danger for infants and anyone whose immune defenses are low, and plaster and floorboards keep absorbing it the longer it sits. MSD asks city residents to report a backup within 48 hours, and we open most of them that same day, weekends included.',
   commonIntro:
     'Between the big houses along Woodburn Avenue and the larger condo buildings, these problems bring most calls in East Walnut Hills:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in East Walnut Hills',
-        body: 'In East Walnut Hills, the big older houses fill their bathroom drains with hair and soap, while their kitchen lines collect fat and food scraps below the disposal. Condo buildings have a different weak point, the kitchen riser, since every unit above sends dishwater down that one pipe. On a slow tub, pull and clean the strainer, then plunge. If several fixtures back up together, the blockage is deeper, in the house sewer. A full scouring there removes the buildup, ends the sour smell of trapped debris and costs far less than repairs after a total stoppage.',
+        body: 'In East Walnut Hills, the big older houses fill their bathroom drains with hair and soap, while their kitchen lines collect fat and food scraps below the disposal. Condo buildings have a different weak point, the kitchen riser, since every unit above sends dishwater down that one pipe. A single slow tub is worth a try yourself: pull and clean the strainer, then plunge. If several fixtures back up together, the blockage is deeper, in the house sewer, and a full scouring there removes the buildup, ends the sour smell of trapped debris and costs far less than repairs after a total stoppage.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in East Walnut Hills',

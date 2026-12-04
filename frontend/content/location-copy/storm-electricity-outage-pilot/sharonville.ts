@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'In Sharonville, getting on the list early matters most after a big storm, because every house with a pulled meter box or a folded mast rings the same morning. Census figures put the median home at 1974; about half are detached houses, with apartment buildings and a few hundred mobile homes making up much of the rest. Younger houses still catch limbs on the overhead wires, and a close strike can cook heat pump boards. About four households in ten rent. Owners see pictures and a fixed price first.',
+    'In Sharonville, getting on the list early matters most after a big storm, because every house with a pulled meter box or a folded mast rings the same morning. Census figures put the median home at 1974; about half are detached houses, with apartment buildings and a few hundred mobile homes making up much of the rest. Younger houses still catch limbs on the overhead wires, and a close strike can cook heat pump boards. About four households in ten rent, so many of these calls come from owners, and owners see pictures and a fixed price first.',
   emergencyParagraph:
-    'In Sharonville, a storm outage leaves the furnace or AC idle and the sump pit filling, and with Mill Creek winding through town, that tends to happen mid-downpour. A wire on the lawn goes to 911 and the power company first. Next morning fills fast, though most callers still meet an electrician that day, weekends too.',
+    'In Sharonville, a storm outage leaves the furnace or AC idle and the sump pit filling, and with Mill Creek winding through town, that tends to happen mid-downpour. A wire on the lawn goes to 911 and the power company first. Our schedule for the morning after a storm fills fast, though most callers still meet an electrician that day, weekends too.',
   commonIntro:
     'Between detached houses, apartment complexes and mobile homes, these are the storm repairs we handle in Sharonville:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Sharonville',
-        body: 'Sitting in a dark kitchen off Reading Road in Sharonville while every lamp on the block flicks back on is maddening, and it almost always means the fault sits on your own equipment. Duke Energy Ohio keeps the poles, the service line and the meter, and restores those. On a house, a two-family or a mobile home in Sharonville, the weatherhead or meter pedestal, the riser, the entrance conductors, the socket enclosure and the panel are the owner’s, and hardly anyone realises the enclosure is theirs. No crew switches on an enclosure torn loose or a riser bent double. We photograph, repair, pass the city’s inspection and arrange the reconnect.',
+        body: 'Sitting in a dark kitchen off Reading Road in Sharonville while every lamp on the block flicks back on is maddening, and it almost always means the fault sits on your own equipment. Duke Energy Ohio keeps the poles, the service line and the meter, and restores those. On a house, a two-family or a mobile home in Sharonville, the weatherhead or meter pedestal, the riser, the entrance conductors, the socket enclosure and the panel are the owner’s, and hardly anyone realizes the enclosure is theirs. That ownership matters, because no crew switches on an enclosure torn loose or a riser bent double, so the repair has to happen on your side first. We photograph, repair, pass the city’s inspection and arrange the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Sharonville',
@@ -42,7 +42,7 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Call Us After a Storm',
     whyParagraph:
-      'In Sharonville, our licensed electricians answer a storm-dark house the way they’d answer any emergency. Photos go to the insurer, the mast, meter base or entrance cable is repaired, the city inspector is met, and the job is priced first.',
+      'In Sharonville, our licensed electricians answer a storm-dark house the way they’d answer any emergency. The job is priced first, photos go to the insurer, the mast, meter base or entrance cable is repaired, and we meet the city inspector so the power can go back on.',
     sharedFaqs: [
       {
         q: 'Why does the street in Sharonville have power when our home still doesn’t?',
@@ -50,11 +50,11 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'What should I give my insurer after storm damage in Sharonville?',
-        a: 'Adjusters usually want photos taken before any repair and a bill broken out line by line. Storm damage on your side of the meter goes through your own insurance, and the power company plays no part. Those photos get taken the minute we arrive, and qualifying homeowners can finance the work.',
+        a: 'Adjusters usually want photos taken before any repair and a bill broken out line by line. Storm damage on your side of the meter goes through your own insurance, and the power company plays no part, so we take those photos the minute we arrive. If the claim leaves part of the bill to you, qualifying homeowners can finance the work.',
       },
       {
         q: 'How soon can you get to Sharonville after a storm hits?',
-        a: 'Call before the chainsaw comes out. The morning after a storm, electricians and inspectors in the area are booked in the order people phone. Most callers still have an electrician on site that same day, weekends included, and the repair usually finishes within one day.',
+        a: 'Call before the chainsaw comes out, because the morning after a storm, electricians and inspectors in the area are booked in the order people phone. Even so, most callers still have an electrician on site that same day, weekends included, and the repair usually finishes within one day.',
       },
     ],
   },

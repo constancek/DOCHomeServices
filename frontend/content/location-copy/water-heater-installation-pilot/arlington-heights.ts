@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 64.7% of homes in Arlington Heights date from 1939 or earlier, and 53.5% are rented. A new water heater here usually means an old basement, original flue pipe, gas piping from another era and valves nobody has turned in years, and the call tends to come from a landlord. We check all of it before quoting. If the tank only needs a thermocouple or relief valve, we fix that instead, and the flat figure comes first.',
+    'Census figures show 64.7% of homes in Arlington Heights date from 1939 or earlier, and 53.5% are rented, so the call tends to come from a landlord. A new water heater here usually means an old basement, original flue pipe, gas piping from another era and valves nobody has turned in years, and we check all of it before quoting. If the tank only needs a thermocouple or relief valve, we fix that instead, and either way the flat figure comes first.',
   emergencyParagraph:
-    'Water spreading from the tank: twist the cold inlet shut, then the gas cock, or on electric, its breaker. Gas odor: walk out with every switch untouched and phone the gas utility. Should the carbon monoxide alarm sound, the whole house empties first. Children and older residents suffer most; most new tanks go in that day, weekends too.',
+    'If water is spreading from the tank, twist the cold inlet shut, then close the gas cock or, on electric, switch off its breaker. If you smell gas, walk out with every switch untouched and phone the gas utility, and if the carbon monoxide alarm sounds, the whole house empties first. Children and older residents suffer most without hot water, so most new tanks go in that day, weekends too.',
   commonIntro:
     'In the prewar houses and rentals of Arlington Heights, these signs mean a new tank:',
   localFaqs: [

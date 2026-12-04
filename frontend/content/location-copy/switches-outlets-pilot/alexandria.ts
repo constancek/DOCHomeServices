@@ -37,16 +37,16 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Alexandria',
-        body: 'Houses this new usually have several GFCIs, and one of them often guards outlets in other rooms, so a dead bedroom or patio receptacle may only need the reset pushed on a GFCI in the garage or a bathroom. Glance over the panel for a breaker that has flipped. See whether a switch by the doorway turns that outlet on and off. Adding USB ports or a smart switch makes life easier but cures nothing. Leave it alone and call when a receptacle feels warm, buzzes, looks scorched or sparks, or a breaker keeps flipping off after a reset.',
+        body: 'In Alexandria, houses this new usually have several GFCIs, and one of them often guards outlets in other rooms, so a dead bedroom or patio receptacle may only need the reset pushed on a GFCI in the garage or a bathroom. If that doesn’t do it, glance over the panel for a breaker that has flipped, and check whether a switch by the doorway turns that outlet on and off. Adding USB ports or a smart switch makes life easier but cures nothing. Leave the outlet alone and call when a receptacle feels warm, buzzes, looks scorched or sparks, or when a breaker keeps flipping off after a reset.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Alexandria',
-        body: 'Panels in houses this young can usually take another circuit, but we prove it with a test before promising anything. If yours is full, Electrical Panel Replacement appears on the quote as a separate line next to the outlet work, and you choose whether to go ahead. Home Rewiring rarely comes up in Alexandria. Every circuit meets code, with the permit pulled wherever one is required.',
+        body: 'Panels in houses this young can usually take another circuit, but we prove it with a test before promising anything. If yours is full, Electrical Panel Replacement appears on the quote as a separate line next to the outlet work, and you choose whether to go ahead, while Home Rewiring rarely comes up at all in Alexandria. Every circuit meets code, with the permit pulled wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Switches and Outlets',
     whyParagraph:
-      'A licensed electrician tests the device, its circuit and your panel before quoting. If a reset or one new outlet is the whole fix, you hear it. Each device is wired and grounded to code for a price agreed first.',
+      'Before quoting, a licensed electrician tests the device, its circuit and your panel, so the price covers the real problem. If a reset or one new outlet is the whole fix, you hear that plainly. Whatever goes in is wired and grounded to code, at a price agreed first.',
     sharedFaqs: [
       {
         q: 'What sets the price of adding outlets in Alexandria?',

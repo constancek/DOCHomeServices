@@ -27,15 +27,15 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Corryville',
-        body: 'For a house in Corryville, we plan each room around its use, with focused light at the kitchen counters, ambient and accent light layered in the living room and clear light at the bathroom mirror. For landlords, units get fixtures that suit whoever signs the next lease, stand up to turnover and still look current. Common halls and stairwells need light that runs evenly from end to end, without dark patches between fixtures. Associations get one consistent look on every floor. When a single light goes out, try a new bulb, check the switch and see whether a breaker tripped.',
+        body: 'For a house in Corryville, we plan each room around its use, with focused light at the kitchen counters, ambient and accent light layered in the living room and clear light at the bathroom mirror. Rental units get the same thinking with turnover in mind, so landlords get fixtures that suit whoever signs the next lease, stand up to move-outs and still look current. In buildings with shared space, common halls and stairwells need light that runs evenly from end to end, without dark patches between fixtures, and associations get one consistent look on every floor. When a single light goes out between visits, try a new bulb, check the switch and see whether a breaker tripped.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Corryville',
-        body: 'In older houses and small buildings in Corryville, we often open a ceiling box to find no ground, and that limits which fixtures can be installed. The switch box beside it frequently has no neutral, the reason many smart switches stay dark. Both get fixed, more cheaply before a building’s worth of fixtures is ordered. If a room or hall needs fresh wiring or a circuit of its own, the work and its cost come first. We plan the runs, install, test and meet current code. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati, and we pull the permit where one is needed.',
+        body: 'In older houses and small buildings in Corryville, we often open a ceiling box to find no ground, and that limits which fixtures can be installed. The switch box beside it frequently has no neutral, the reason many smart switches stay dark. Both can be fixed, and it costs less to do it before a building’s worth of fixtures is ordered. If a room or hall needs fresh wiring or a circuit of its own, the work and its cost come first. We plan the runs, install, test and meet current code. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati, and we pull the permit where one is needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Corryville',
-        body: 'Hall and stairwell lights in Corryville often burn from evening well into the night, and that’s where LED fixtures earn their keep, drawing less electricity and needing less upkeep. They outlast the older bulbs many fixtures still take, so the landlord changes far fewer of them. In units and houses alike, LED fixtures suit kitchens and living rooms lit for long stretches. We pick fixtures that fit the building and the room.',
+        body: 'Hall and stairwell lights in Corryville often burn from evening well into the night, and those long hours are where LED fixtures earn their keep, since they draw less electricity and need less upkeep. They also outlast the older bulbs many fixtures still take, so the landlord changes far fewer of them. The same reasoning carries into the rooms: in units and houses alike, kitchens and living rooms lit for long stretches suit LED fixtures well. We pick fixtures that fit the building and the room, from a shared stairwell to a single apartment kitchen.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Corryville Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is indoor lighting installation priced for a building in Corryville?',
-        a: 'For a building in Corryville, the quote follows the fixtures, any rework the boxes need, whether a hall or room wants its own circuit or fresh wire, and how many spaces we’re lighting. Owners approve one flat rate first, and qualifying homeowners can finance.',
+        a: 'For a building in Corryville, the quote follows the fixtures, any rework the boxes need, whether a hall or room wants its own circuit or fresh wire, and how many spaces we’re lighting. Owners approve one flat rate before work starts, and qualifying homeowners who would rather spread the cost can finance it.',
       },
       {
         q: 'How do you choose lighting for each unit or room?',

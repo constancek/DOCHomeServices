@@ -31,11 +31,11 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'On Whetsel or in a Madison Road apartment, the test for spending is the same. Pay for equipment if someone in the home wheezes or sneezes indoors, if the cellar or a closet smells like mildew, if there’s a cat, or if dust films the shelves within days. Stale air in a sealed newer unit and winter static that bites at every doorknob also qualify. Don’t pay for it to cure a filter nobody changed; change it first. A portable unit can sort one stuffy bedroom. Mold fed by a leak waits for the plumber. A gas smell or carbon monoxide alarm is an emergency call.',
+        body: 'On Whetsel or in a Madison Road apartment, the test for spending is the same. Pay for equipment if someone in the home wheezes or sneezes indoors, if the cellar or a closet smells like mildew, if there’s a cat, or if dust films the shelves within days, and stale air in a sealed newer unit or winter static that bites at every doorknob also qualify. Don’t pay for it to cure a filter nobody changed; change it first. Other complaints have other answers, since a portable unit can sort one stuffy bedroom, mold fed by a leak waits for the plumber, and a gas smell or carbon monoxide alarm is an emergency call.',
       },
       {
         title: 'Humidity and Filtration for Homes in Madisonville',
-        body: 'Madisonville sits in the Ohio Valley, so summers are humid and furnace-heated winters dry. Old cellars here benefit from a dehumidifier on the system through the damp months, and a humidifier makes heating season easier on skin and sinuses. A whole-home purifier or media filter works wherever the ducts reach, in a house or an apartment, removing airborne germs and pet dander.',
+        body: 'Madisonville sits in the Ohio Valley, so summers are humid and furnace-heated winters dry, and the air needs different help in each season. Old cellars here benefit from a dehumidifier on the system through the damp months, while a humidifier makes heating season easier on skin and sinuses. Beyond moisture, a whole-home purifier or media filter works wherever the ducts reach, in a house or an apartment, removing airborne germs and pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Indoor Air Quality',
@@ -44,7 +44,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor air quality service cost in Madisonville?',
-        a: 'We price each fix at a flat rate after testing. The equipment the readings call for and the system it connects to decide the number, so an old furnace in a cellar off Whetsel and a newer air handler in an apartment closet price differently. No overtime fees apply.',
+        a: 'We price each fix at a flat rate after testing. The equipment the readings call for and the system it connects to decide the number, so an old furnace in a cellar off Whetsel and a newer air handler in an apartment closet price differently. Whichever you have, the flat rate is the whole number, with no overtime fees added on top.',
       },
       {
         q: 'Which clues mean the air at home is poor?',

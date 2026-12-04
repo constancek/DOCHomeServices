@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'In Hartwell, a new water heater lands in one of two settings. Census figures put about a third of homes at 1939 or earlier and another third in the 1940s and 1950s, so plenty of tanks sit in older basements with original gas piping and stiff shutoffs. The other setting is apartments: 64.4% of homes are rented, some in big complexes with closet heaters. A pilot that blew out can be relit by the label if there’s no gas smell. Anything else gets a flat quote first.',
+    'In Hartwell, a new water heater lands in one of two settings. Census figures put about a third of homes at 1939 or earlier and another third in the 1940s and 1950s, so plenty of tanks sit in older basements with original gas piping and stiff shutoffs. The other setting is apartments: 64.4% of homes are rented, some in big complexes with closet heaters. Not every cold tap means a new heater, though, and a pilot that blew out can be relit by the label if there’s no gas smell. Anything beyond that gets a flat quote first.',
   emergencyParagraph:
-    'If the heater’s dumping water, the cold valve on its top goes off, then the burner’s gas or breaker. A gas smell sends everyone out the door, no switches, no relighting; Duke Energy gets the call from the sidewalk. Carbon monoxide alarm: everybody out. Same-day replacement on most calls, weekends included, for babies, older relatives and anyone ill.',
+    'If the heater is dumping water, turn off the cold valve on its top, then the burner’s gas or breaker. A gas smell sends everyone out the door with no switches and no relighting, and Duke Energy gets the call from the sidewalk. If a carbon monoxide alarm sounds, everybody gets out of the house. Same-day replacement is available on most calls, weekends included, for babies, older relatives and anyone ill.',
   commonIntro:
     'Older basements and apartment closets in Hartwell show the same warning signs when a tank is finished:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Hartwell',
-        body: 'Choose the size by the household. Two people in an apartment and a family in a four-bedroom house near Galbraith Road need different heaters, and the old one may never have been right for either. Gas service is common in Hartwell; on gas we pressure-check the line and look hard at the flue, on electric the circuit and breaker. Tankless can work in some houses, though a tank is the simpler fit for most. If a repair covers it, we say so and leave the tank alone. We pull the permit and haul the old heater off.',
+        body: 'Choose the size by the household. Two people in an apartment and a family in a four-bedroom house near Galbraith Road need different heaters, and the old one may never have been right for either. The fuel decides what else we check. Gas service is common in Hartwell, and on gas we pressure-check the line and look hard at the flue, while on electric we check the circuit and breaker. Tankless can work in some houses, though a tank is the simpler fit for most. If a repair covers it, we say so and leave the tank alone. When a new heater does go in, we pull the permit and haul the old one off.',
       },
       {
         title: 'Financing a New Water Heater in Hartwell',
-        body: 'We offer financing on new water heaters in Hartwell, and you hear yes or no on credit right away. Clearing the balance early carries no penalty. The flat-rate price is fixed and agreed before the old tank is unhooked, so the new one can go in the day you call. A landlord with a building full of aging tanks can put several units on one plan.',
+        body: 'We offer financing on new water heaters in Hartwell, and you hear yes or no on credit right away, with no penalty for clearing the balance early. Financing doesn’t hold up the job, because the flat-rate price is fixed and agreed before the old tank is unhooked, so the new one can go in the day you call. A landlord with a building full of aging tanks can put several units on one plan rather than financing them one at a time.',
       },
     ],
     whyTitle: 'Why Residents and Property Owners in Hartwell Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in Hartwell’s pre-war basements and its big apartment complexes, and quote a flat price per heater before anything starts. Licensed, background-checked technicians, no overtime fees, and a guarantee: we make it right, or you don’t pay.',
+      'We work in Hartwell’s pre-war basements and its big apartment complexes, and quote a flat price per heater before anything starts. The technicians who do the work are licensed and background-checked, there are no overtime fees, and our guarantee is simple: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much will a new water heater cost in Hartwell?',

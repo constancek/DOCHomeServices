@@ -29,11 +29,11 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Montgomery',
-        body: 'Your neighbours in Montgomery are watching television, and you are feeling your way down a dark hallway with a flashlight. That contrast nearly always points to storm damage on equipment that belongs to you. The poles, the wire running to your house and the meter are Duke Energy’s. Everything from the weatherhead and mast down to the box the meter sits in and the breaker panel is yours, and that box is what owners least expect in Montgomery. Line crews put their side right and then leave a broken box switched off until it has been repaired and passed inspection. We photograph it, repair it and arrange the reconnect.',
+        body: 'Your neighbors in Montgomery are watching television, and you are feeling your way down a dark hallway with a flashlight. That contrast nearly always points to storm damage on equipment that belongs to you. The poles, the wire running to your house and the meter are Duke Energy’s. Everything from the weatherhead and mast down to the box the meter sits in and the breaker panel is yours, and that box is what owners least expect in Montgomery. Line crews put their side right and then leave a broken box switched off until it has been repaired and passed inspection, which is where we come in: we photograph it, repair it and arrange the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Montgomery',
-        body: 'If a wire has come down in a yard in Montgomery, assume it can kill. Bring the whole household in, dog included, and leave any limb tangled in it for 911 and the utility. A portable generator gets parked outside, well away from the house’s openings, with appliances running straight off its own sockets. Wired into the house without a transfer switch, it sends power out along the street’s wire toward whoever is fixing it, which can be fatal. Once the main breaker has tripped twice, quit resetting it. Ring us early about meter or mast damage.',
+        body: 'If a wire has come down in a yard in Montgomery, assume it can kill. Bring the whole household in, dog included, and leave any limb tangled in it for 911 and the utility. Running a generator safely comes next. A portable one gets parked outside, well away from the house’s openings, with appliances running straight off its own sockets, because wired into the house without a transfer switch it sends power out along the street’s wire toward whoever is fixing it, which can be fatal. Inside, once the main breaker has tripped twice, quit resetting it, since repeat trips mean it is catching a fault. If the storm hit the meter or the mast, ring us early so that repair gets lined up.',
       },
       {
         title: 'Surge Damage After a Storm in Montgomery',
@@ -50,7 +50,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer want to see after storm damage in Montgomery?',
-        a: 'Adjusters generally want to see the storm damage as it was left, so the box and mast get photographed before we touch them, plus an invoice listing every part. In Montgomery, damage on your side of the meter is between you and your own insurer, not the utility. Financing is there for qualifying homeowners.',
+        a: 'Adjusters generally want to see the storm damage as it was left, so we photograph the box and mast before we touch them and give you an invoice listing every part. In Montgomery, damage on your side of the meter is a matter between you and your own insurer, not the utility, and if the claim leaves a gap, financing is there for qualifying homeowners.',
       },
       {
         q: 'How soon after a storm can you get to Montgomery?',

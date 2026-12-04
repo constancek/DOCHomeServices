@@ -4,7 +4,7 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'Subdivisions from the 1970s, 1980s and 1990s make up most of West Chester, and Census figures show half its houses were standing by 1988. The builder’s panel usually still works. Trouble starts when it’s nearly full and somebody wants a garage charger, a hot tub, a basement finish or a heat pump. We go through the panel, the breakers, the wire on each and the meter base, and if a single breaker or a loose lug is the problem, that’s what we quote. You see the price before work begins.',
   emergencyParagraph:
-    'Same-day help, weekends included, is how we handle most of these: a smell like hot wiring, a warm cover, scorch marks, or a breaker that flips again once reset. Keep your distance if basement water reaches the panel. A dry, cool panel lets you turn the faulty breaker off. If you see smoke, get everyone out and dial 911.',
+    'A smell like hot wiring, a warm cover, scorch marks, or a breaker that flips again once reset gets same-day help on most calls, weekends included. Until we arrive, keep your distance if basement water reaches the panel. If the panel is dry and cool, you can turn the faulty breaker off yourself. If you see smoke, get everyone out and dial 911.',
   commonIntro:
     'Across subdivisions, condos and townhomes in West Chester, panel trouble usually shows up as one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in West Chester',
-        body: 'In West Chester, a house built in the 1980s or 1990s is now asked to run things nobody planned for, such as a charger in the garage, a hot tub, a finished basement and a heat pump with backup heat. A new panel gives those loads room without nuisance trips or dimming lights. Circuits get labeled as they’re landed, so the next reset is quick. Buyers hire home inspectors who open the panel, and an undersized or patched one shows up on the report. A clean installation means fewer problems later.',
+        body: 'In West Chester, a house built in the 1980s or 1990s is now asked to run things nobody planned for, such as a charger in the garage, a hot tub, a finished basement and a heat pump with backup heat. A new panel gives those loads room without nuisance trips or dimming lights. Circuits get labeled as they’re landed, so the next reset is quick. Buyers hire home inspectors who open the panel, and an undersized or patched one shows up on the report, while a clean installation gives them nothing to flag and means fewer problems later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in West Chester',
@@ -37,7 +37,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in West Chester',
-        body: 'Capacity is set by what the house uses today plus your plans, a charger, an addition, a hot tub, never by the old panel’s rating. Now and then the meter base or the service line has to grow too, and that enlarges the job. Duke Energy Ohio handles disconnecting and reconnecting. We take out the permit with the county and schedule the final inspection.',
+        body: 'Capacity is set by what the house uses today plus your plans, a charger, an addition, a hot tub, never by the old panel’s rating. Now and then that total means the meter base or the service line has to grow too, which enlarges the job. Duke Energy Ohio handles disconnecting and reconnecting, while we take out the permit with the county and schedule the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Electrical Panel Replacement',

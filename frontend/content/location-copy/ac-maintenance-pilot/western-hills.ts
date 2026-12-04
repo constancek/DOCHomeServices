@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills is a name, not a town. It covers parts of Cincinnati, Cheviot and Green Township, and the houses are alike, mostly built from the 1940s through the 1960s; Census figures put the median at 1958 and 1962 for its two ZIP codes. Most got central air later, as a coil on the basement furnace and a condenser in the side or back yard, on ducts laid out for heat. You approve a flat price before work, and we say so if the AC needs nothing.',
+    'Western Hills is a name, not a town. It covers parts of Cincinnati, Cheviot and Green Township, yet the houses are alike, mostly built from the 1940s through the 1960s; Census figures put the median at 1958 and 1962 for its two ZIP codes. Most got central air later, as a coil on the basement furnace and a condenser in the side or back yard, running on ducts laid out for heat, and that pairing is what a tune-up here has to work with. You approve a flat price before work, and we say so if the AC needs nothing.',
   commonIntro:
     'From Cheviot to Green Township, these are what usually bring owners in Western Hills to book a spring visit.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money on a spring visit in Western Hills if the AC has no service record, if you’ve just bought the house, if water turns up beside the basement furnace, if the outdoor unit has a new rattle, or if the bedrooms upstairs fall behind by late afternoon. Don’t spend it on a system we serviced in the past year that still runs well. Warm air or iced lines need AC Repair. A system we’ve already written off is better left, with the money kept for AC Installation & Replacement. Between visits, keep filters fresh, shrubs trimmed and vents open. Yearly is our advice.',
+        body: 'Spend the money on a spring visit in Western Hills if the AC has no service record, if you’ve just bought the house, if water turns up beside the basement furnace, if the outdoor unit has a new rattle, or if the bedrooms upstairs fall behind by late afternoon. Don’t spend it on a system we serviced in the past year that still runs well. Some problems are past what a tune-up covers: warm air or iced lines need AC Repair, and a system we’ve already written off is better left, with the money kept for AC Installation & Replacement. Between visits, keep filters fresh, shrubs trimmed and vents open, and plan on a yearly visit, which is our advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Western Hills',

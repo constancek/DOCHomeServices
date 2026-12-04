@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Duke Energy Ohio keeps a pulled meter out of a house in Wetherington until our licensed electrician fixes the parts the owner is answerable for and, nearly always, an inspector signs that work. Half the houses here were built by 1998, by Census figures, and none before 1980, so tired original panels are seldom the cause. Cuts here more often follow a storm limb ripping the weatherhead loose, a tree bending the mast, or an addition wired without inspection. Diagnosis comes first, then a written price before work.',
+    'Duke Energy Ohio keeps a pulled meter out of a house in Wetherington until our licensed electrician fixes the parts the owner is answerable for and, nearly always, an inspector signs that work. Half the houses here were built by 1998, by Census figures, and none before 1980, so tired original panels are seldom the cause. Cuts here more often follow damage or shortcuts: a storm limb ripping the weatherhead loose, a tree bending the mast, or an addition wired without inspection. Diagnosis comes first, then a written price before work.',
   emergencyParagraph:
-    'Once the meter is out in Wetherington, furnace, AC and sump pump all stop, and losses pile up the longer it waits. Give a meter box peeling off the siding plenty of room. Assume a fallen line is live and ring 911 and the utility first. We reach most of these calls the same day, weekends too.',
+    'Once the meter is out in Wetherington, the furnace, AC and sump pump all stop, and losses pile up the longer it waits. Until we get there, give a meter box peeling off the siding plenty of room, and assume any fallen line is live, ringing 911 and the utility first. We reach most of these calls the same day, weekends too.',
   commonIntro:
     'Houses in Wetherington are young, so a cut service here traces back to one of these more often than to equipment that simply wore out:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Wetherington',
-        body: 'On a house this new, the red tag mostly points back to recent work, a basement circuit nobody had inspected, or to storm damage that left conductors bare. Crews hang the tag as a do-not-energise order. Patching the visible damage changes nothing; only correction of the cause by a licensed electrician, then an inspector’s approval, releases it. Any paper taped to your door is worth saving for us, since it tends to name the problem. Should the meter be gone or locked, keep your hands off. Ohio counts meter tampering as a crime, and on a faulted service it re-energises equipment found unsafe.',
+        body: 'On a house this new, the red tag mostly points back to recent work, a basement circuit nobody had inspected, or to storm damage that left conductors bare. Crews hang the tag as a do-not-energize order, so patching the visible damage changes nothing; only correction of the cause by a licensed electrician, then an inspector’s approval, releases it. Any paper taped to your door is worth saving for us, since it tends to name the problem. If the meter is gone or locked, keep your hands off it. Ohio counts meter tampering as a crime, and on a faulted service it re-energizes equipment found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Wetherington',
@@ -54,7 +54,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'Am I allowed to reinstall the meter or restore power myself?',
-        a: 'No. The meter and any lock on it are the utility’s, and Ohio law makes interfering with them a criminal offence. Whatever fault caused the cut is waiting behind that meter too, so restoring power early only energises the problem. Repair and inspection have to happen before anything is switched on.',
+        a: 'No. The meter and any lock on it are the utility’s, and Ohio law makes interfering with them a criminal offense. Whatever fault caused the cut is also still waiting behind that meter, so restoring power early only energizes the problem. Repair and inspection have to happen before anything is switched on.',
       },
     ],
   },

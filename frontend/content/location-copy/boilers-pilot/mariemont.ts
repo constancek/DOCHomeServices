@@ -4,13 +4,13 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mariemont was planned in the 1920s, and a lot of its housing still heats the way it was built to. Census figures put 36.8% of the village’s homes at 1939 or earlier and another 26.3% in the 1940s, years when boilers and radiators were common. Boiler calls here come from single houses, townhomes and the village’s older apartment buildings. The faults are usually wear on pumps and valves, lost pressure or air. We find the cause and agree a price with you first.',
   emergencyParagraph:
-    'On a night near the January normal low of about 23F (NOAA, CVG station), a Mariemont home without heat is a real risk for a newborn, an older parent or anyone who is ill. A long boiler outage in a cold snap can put radiator pipes at risk too. Most no-heat calls get a same-day visit, weekends included.',
+    'On a night near the January normal low of about 23F (NOAA, CVG station), a home in Mariemont without heat is a real risk for a newborn, an older parent or anyone who is ill, and the house suffers too, since a long boiler outage in a cold snap can put radiator pipes at risk. Most no-heat calls get a same-day visit, weekends included.',
   commonIntro:
     'Mariemont boiler calls come from its 1920s and 1940s houses and from apartment buildings on a shared boiler. What we see most:',
   localFaqs: [
     {
       q: 'Will Mariemont’s historic district rules affect a boiler replacement?',
-      a: 'The boiler sits indoors, so the review doesn’t apply to it. Mariemont has seven local historic districts where any exterior change needs a Certificate of Appropriateness from the Architectural Review Board. If a new boiler needs a wall vent, we check with the village first.',
+      a: 'The boiler sits indoors, so the review doesn’t apply to it. Mariemont has seven local historic districts where any exterior change needs a Certificate of Appropriateness from the Architectural Review Board. The one place a boiler swap could touch that rule is a new wall vent, so if the boiler needs one, we check with the village first.',
     },
     {
       q: 'I rent an apartment in Mariemont and the radiators are cold. What now?',
@@ -29,7 +29,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Run through the simple fixes first. Radiators warm at the bottom but cool on top need bleeding; open the vent with a key until water shows. Check the boiler’s pressure gauge, and refill a hot water system that’s low after bleeding. The thermostat must be calling for heat, and the boiler’s switch must be on. If that does it, you don’t need a visit. Book us for pressure that slips away again, drips at a valve or under the boiler, a yellow flame, or an error code that won’t clear. Smell gas: everyone out, don’t touch switches, then call the gas company or 911 from outside.',
+        body: 'Run through the simple fixes first. Radiators that are warm at the bottom but cool on top need bleeding, so open the vent with a key until water shows. Bleeding lets pressure out, so check the boiler’s gauge afterward and refill a hot water system that’s low. The thermostat must be calling for heat, and the boiler’s switch must be on. If that does it, you don’t need a visit. Book us for pressure that slips away again, drips at a valve or under the boiler, a yellow flame, or an error code that won’t clear. If you smell gas, get everyone out without touching switches, then call the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Mariemont?',
@@ -38,7 +38,7 @@ export const mariemont: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mariemont Homeowners Call Us',
     whyParagraph:
-      'Mariemont is a National Historic Landmark village where most homes are owner-occupied and many still run on radiators. Our licensed, insured techs pass background checks and drug tests, and the price is flat and approved first.',
+      'Mariemont is a National Historic Landmark village where most homes are owner-occupied and many still run on radiators, so the techs we send into those houses are licensed and insured and have passed background checks and drug tests. The price is flat and approved by you first.',
     sharedFaqs: [
       {
         q: 'How much will my Mariemont boiler repair cost?',

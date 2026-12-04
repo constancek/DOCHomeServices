@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Walnut Hills has been part of the city since 1869. Going by Census counts, homes from 1939 or earlier make up close to half the stock here, and renters occupy nearly four in five. Expect tall plaster rooms with a single fixture each, ceiling boxes lacking a ground and switches with no neutral behind them. Our work here is for owners of houses and condos, plus landlords and associations relighting units and corridors. We open a box, show you what it holds and quote before changing anything.',
+    'Walnut Hills has been part of the city since 1869, and its housing shows that age. Going by Census counts, homes from 1939 or earlier make up close to half the stock here, and renters occupy nearly four in five. In those older rooms, expect tall plaster ceilings with a single fixture each, ceiling boxes lacking a ground and switches with no neutral behind them, all of which shape what can go up. Our work here is for owners of houses and condos, plus landlords and associations relighting units and corridors. For all of them we open a box first, show you what it holds and quote before changing anything.',
   commonIntro:
     'On this hilltop, calls come from old single houses, rowhouses and big apartment buildings alike. These signs bring most of them:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Walnut Hills',
-        body: 'Old rooms here were never planned around how people use them now, so we go through the house one room at a time before choosing anything. A front parlor hung with one center light gets a gentle wash from above plus accent light aimed at a mantel, bookcase or wall. The kitchen gets proper task light over the counters, something a lone ceiling fixture can’t manage. Steep stairs and long upstairs halls get light top and bottom so each tread shows. Bedrooms and baths get fixtures in keeping with the house. When a light goes out, check the bulb, the switch and the breaker.',
+        body: 'Old rooms here were never planned around how people use them now, so we go through the house one room at a time before choosing anything. A front parlor hung with one center light gets a gentle wash from above plus accent light aimed at a mantel, bookcase or wall. The kitchen gets proper task light over the counters, something a lone ceiling fixture can’t manage. Steep stairs and long upstairs halls get light top and bottom so each tread shows. Bedrooms and baths get fixtures in keeping with the house. Once the new lights are up, a dark fixture usually has a simple cause worth ruling out first, so check the bulb, the switch and then the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Walnut Hills',
-        body: 'Behind the plaster in Walnut Hills, two snags are common in pre-war houses and older apartment blocks alike. Some overhead boxes have nothing to bond a fixture to, which rules out certain metal fixtures, and some switches were wired as loops with no white neutral, leaving most smart switches with no power to draw. It’s smart to find out before ordering fixtures. If a room needs a fresh circuit or rewired run, the reason and the cost come first. Then we map the route, install, test and do each joint to current code, and Inspection Bureau, Inc. (IBI) gets the permit when one is required.',
+        body: 'Behind the plaster in Walnut Hills, two snags are common in pre-war houses and older apartment blocks alike. Some overhead boxes have nothing to bond a fixture to, which rules out certain metal fixtures, and some switches were wired as loops with no white neutral, leaving most smart switches with no power to draw. Finding either one before you order fixtures saves buying something the box can’t take. If a room needs a fresh circuit or rewired run, you hear the reason and the cost first. Then we map the route, install, test and do each joint to current code, and Inspection Bureau, Inc. (IBI) gets the permit when one is required.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Walnut Hills',
-        body: 'Old fixtures across Walnut Hills still burn inefficient bulbs. LED fixtures pull less electricity and outlast them, which counts most in rooms lit through the evening and in corridors and stairwells that never go dark. For landlords and associations, longer-lived fixtures mean fewer ladder trips under high ceilings. We pick LED fixtures that look at home in an older room, not just the cheapest on the shelf.',
+        body: 'Old fixtures across Walnut Hills still burn inefficient bulbs, and swapping them pays off fastest where lights stay on longest. LED fixtures pull less electricity and outlast those bulbs, which counts most in rooms lit through the evening and in corridors and stairwells that never go dark. For landlords and associations, longer-lived fixtures also mean fewer ladder trips under high ceilings. We pick LED fixtures that look at home in an older room, not just the cheapest on the shelf.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Indoor Lighting',
@@ -48,7 +48,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'How do you light a high-ceilinged room in an old house?',
-        a: 'In layers. General light overhead, task light where people read or cook, and accent light on a mantel or wall keep a tall room from being lit from one point. Basements get even coverage instead. We draw a custom layout room by room, matched to the period.',
+        a: 'In layers. General light overhead, task light where people read or cook, and accent light on a mantel or wall keep a tall room from being lit from one point. Basements work differently and get even coverage instead. We draw a custom layout room by room, matched to the period.',
       },
       {
         q: 'What should be checked before buying fixtures for a pre-war home?',

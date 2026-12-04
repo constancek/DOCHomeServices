@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Water heater work in Goshen splits in two. In the old center along State Route 28, Census figures show 35.1% of homes went up in 1939 or earlier, so tanks sit in basement corners with tired venting, stiff shutoff valves and narrow stairs. Across Goshen Township the median year built is 1983, and there the heater usually swaps out of a garage or utility room in short order. The township also has 1,016 mobile homes, which need heaters built for them.',
   emergencyParagraph:
-    'Leak: the cold-water valve on top closes first, then gas or power. A gas smell sends everyone outdoors without flipping a switch or relighting, and the gas company gets called. On a carbon monoxide alarm, the house empties first. A dead heater is hardest on babies, grandparents and anyone sick. Same-day replacement on most calls, weekends included.',
+    'If the heater is leaking, close the cold-water valve on top first, then shut off the gas or power. A gas smell sends everyone outdoors without flipping a switch or relighting, and the gas company gets called from there. On a carbon monoxide alarm, the house empties first. A dead heater is hardest on babies, grandparents and anyone sick, and in Goshen we replace it the same day on most calls, weekends included.',
   commonIntro:
     'Installs in Goshen run from basement tanks in pre-1940 houses near State Route 28 to garage swaps in newer subdivisions. These signs mean it’s time:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Goshen',
-        body: 'Size the new heater by the household, not the old tank: people, bathrooms, and how many showers land in the same hour. Keep the fuel the house already uses. Gas means checking the line and the vent; electric, the circuit; a mobile home, that the heater is the right type for it. We file the permit where one is needed and haul off the old tank. Tankless is an option in a few newer houses, but a tank is usually the easier swap. If a thermocouple, element or thermostat is the real problem, we’ll repair it and tell you so.',
+        body: 'Size the new heater by the household, not the old tank: people, bathrooms, and how many showers land in the same hour. Keep the fuel the house already uses, since each brings its own checks: gas means the line and the vent; electric, the circuit; a mobile home, that the heater is the right type for it. Tankless is an option in a few newer houses, but a tank is usually the easier swap. Whichever goes in, we file the permit where one is needed and haul off the old tank. If a thermocouple, element or thermostat is the real problem, we’ll repair it and tell you so.',
       },
       {
         title: 'Financing a New Water Heater in Goshen',
-        body: 'You can spread out the cost of a new water heater in Goshen with financing. It comes with an instant credit decision on approval and no prepayment penalties. The flat-rate price is agreed before any work begins, so a tank that died on a Saturday can usually still be replaced that weekend. Landlords renting out houses in the township can use it too.',
+        body: 'You can spread out the cost of a new water heater in Goshen with financing, which comes with an instant credit decision on approval and no prepayment penalties. Because the flat-rate price is agreed before any work begins, a tank that died on a Saturday can usually still be replaced that weekend. Landlords renting out houses in the township can use the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Water Heater Installation',
     whyParagraph:
-      'We install water heaters in pre-1940 basements near State Route 28, in newer subdivisions and in mobile homes across Goshen Township. Licensed, background-checked technicians and a flat price you approve first.',
+      'We install water heaters in pre-1940 basements near State Route 28, in newer subdivisions and in mobile homes across Goshen Township. Whichever kind of home it is, the work is done by licensed, background-checked technicians at a flat price you approve first.',
     sharedFaqs: [
       {
         q: 'What sets the price of a water heater installation in Goshen?',

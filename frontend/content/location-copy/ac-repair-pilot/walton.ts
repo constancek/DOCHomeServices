@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton AC calls come from two kinds of houses. Census figures show 55.3% of homes built in 2000 or later, and many of those newer houses cool with a heat pump, since electricity heats most of the city. The older town center near Main Street has houses from before 1960, where cooling was added later through tight ducts. A few homes still heat with fuel oil. Most of Walton is in Boone County, with a sliver in Kenton County. We find the fault and price it before any repair starts.',
+    'AC calls in Walton come from two kinds of houses. Census figures show 55.3% of homes built in 2000 or later, and many of those newer houses cool with a heat pump, since electricity heats most of the city. The older town center near Main Street has houses from before 1960, where cooling was added later through tight ducts, and a few homes still heat with fuel oil. Most of Walton is in Boone County, with a sliver in Kenton County. Whichever house it is, we find the fault and price it before any repair starts.',
   emergencyParagraph:
-    'When cooling fails in a Walton house during a heat wave, look in on elderly neighbors and families with little kids. Expect roughly 21 days at 90 or warmer in a Cincinnati-area summer, by the National Weather Service’s count. Most Walton heat pump and central air jobs are finished the day we’re called, Saturdays and Sundays too.',
+    'When cooling fails in a Walton house during a heat wave, look in on elderly neighbors and families with little kids first. Those spells are common enough, with roughly 21 days at 90 or warmer in a Cincinnati-area summer by the National Weather Service’s count. Most of our heat pump and central air jobs in Walton are finished the day we’re called, Saturdays and Sundays too.',
   commonIntro:
     'Walton pairs an older town center with a large share of homes built since 2000, many of them heated by electricity. The repairs that come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Walton?',
-        body: 'A 1950s house near Main Street may be running a fairly recent condenser, so trust the manufacture date on the unit over the age of the house. A sound system that lost one part, a capacitor for instance, is a repair. For an older heat pump whose compressor has failed, replacement usually wins, because that same unit also heats the house in winter. On the Boone County side, Walton replacements go through the Boone County Building Department, and we handle the paperwork. Ahead of a breakdown, a weak system runs longer every afternoon and the electric bill creeps up month by month.',
+        body: 'A 1950s house near Main Street may be running a fairly recent condenser, so trust the manufacture date on the unit over the age of the house. Once you know the real age, the failure decides it. A sound system that lost one part, a capacitor for instance, is a repair. For an older heat pump whose compressor has failed, replacement usually wins, because that same unit also heats the house in winter. On the Boone County side, Walton replacements go through the Boone County Building Department, and we handle the paperwork. The warning signs often show up before a breakdown forces the choice: a weak system runs longer every afternoon, and the electric bill creeps up month by month.',
       },
     ],
     whyTitle: 'Why Walton Homeowners Call Us',

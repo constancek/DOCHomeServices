@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Owners in Lakeside Park usually call when a basement starts doing a new job, like a home office or a teenager’s hangout, and the old fixtures can’t keep up. Census figures put the median house at 1964, and about one home in six is older than 1940, so along the Dixie Highway and the side streets we find paneled rec rooms next to low block-walled basements. Most homes are owner-occupied single houses. Our first look is at the ceiling and the circuit, and the price is fixed before work.',
+    'Owners in Lakeside Park usually call when a basement starts doing a new job, like a home office or a teenager’s hangout, and the old fixtures can’t keep up. Census figures put the median house at 1964, and about one home in six is older than 1940, so along the Dixie Highway and the side streets we find paneled rec rooms next to low block-walled basements. Most homes are owner-occupied single houses, so we usually plan the space with the family that lives there. Our first look is at the ceiling and the circuit, and the price is fixed before work.',
   commonIntro:
     'Homeowners in Lakeside Park tend to bring us one of these four.',
   localFaqs: [
     {
       q: 'In Lakeside Park, can you make a basement home office bright enough for a full workday?',
-      a: 'Yes. Recessed fixtures across the ceiling give steady general light, a task light over the desk handles paperwork, and we place both so the monitor doesn’t pick up glare. In a paneled 1960s basement, that alone turns a dim den into a room you’ll want to work in. The price comes first.',
+      a: 'Yes. Recessed fixtures across the ceiling give steady general light, a task light over the desk handles paperwork, and we place both so the monitor doesn’t pick up glare. In a paneled 1960s basement, that alone turns a dim den into a room you’ll want to work in, and you see the price for the layout before any fixture goes up.',
     },
     {
       q: 'Our older house in Lakeside Park has a low basement with block walls. Which fixtures suit it?',
@@ -31,11 +31,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Lakeside Park',
-        body: 'A basement that serves as a family den by night and an office by day needs more than a row of lights on one switch. Layering fixes that. Recessed LED spreads general light, an accent run picks out the TV wall, a task light sits over the desk or hobby bench, and strip lighting brightens a bar or bookshelves. Around the furnace and storage, simple bright light is enough. Open joists wire faster than a paneled ceiling we must work above, and the usual job is finished inside a day.',
+        body: 'A basement that serves as a family den by night and an office by day needs more than a row of lights on one switch, and layering the light is how we handle that. Recessed LED spreads general light, an accent run picks out the TV wall, a task light sits over the desk or hobby bench, and strip lighting brightens a bar or bookshelves, so the den and the office each get the light they need. Around the furnace and storage, simple bright light is enough. The ceiling sets the pace of the work, since open joists wire faster than a paneled ceiling we must work above, and the usual job is finished inside a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Lakeside Park',
-        body: 'Block walls in the older basements here can pick up damp, which means damp-rated fixtures and possibly GFCI protection on the circuit. Mid-century houses often still feed the basement from their first lighting circuit, and new fixtures can overload it. We check the panel, add a circuit if the load needs it and give you that cost first. Adding circuits usually needs a permit and an inspection, and we pull the permit where one applies.',
+        body: 'Block walls in the older basements here can pick up damp, which means damp-rated fixtures and possibly GFCI protection on the circuit. The circuit itself is the other concern. Mid-century houses often still feed the basement from their first lighting circuit, and new fixtures can overload it. We check the panel, add a circuit if the load needs it and give you that cost first. Adding circuits usually needs a permit and an inspection, and we pull the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Basement Lighting',

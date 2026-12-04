@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'A gloomy hallway with one fixture at the far end is the complaint we hear most in Taylor Mill, and the cure depends on whether the house came from the Winston Park years or the later subdivisions. Census figures show about three homes in ten built from 1940 to 1959 and almost four in ten from the 1980s and 1990s. Older houses often have a single ceiling light per room and a box that may lack a ground, newer ones roomier kitchens. We open the box, then quote.',
+    'A gloomy hallway with one fixture at the far end is the complaint we hear most in Taylor Mill, and the cure depends on whether the house came from the Winston Park years or the later subdivisions. Census figures show about three homes in ten built from 1940 to 1959 and almost four in ten from the 1980s and 1990s. The older houses often have a single ceiling light per room and a box that may lack a ground, while the newer ones have roomier kitchens to light. Either way, we open the box before we quote.',
   commonIntro:
     'Homeowners in Taylor Mill usually reach out for one of these light fixture jobs.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Taylor Mill',
-        body: 'In Taylor Mill, the fixture overhead is often the last original piece in a room, whether the walls went up in the 1950s or the 1990s. A dark light deserves three quick checks first, namely a known-good bulb, the wall toggle and the breaker handles. Dimmers older than your LED bulbs may hum, so match them. After unscrewing the canopy we probe the box, tug each splice and trace the ground, and repairs that code demands happen then. Finally the replacement is cinched up, connected, and clicked on and off until we trust it.',
+        body: 'In Taylor Mill, the fixture overhead is often the last original piece in a room, whether the walls went up in the 1950s or the 1990s. A dark light deserves three quick checks first, namely a known-good bulb, the wall toggle and the breaker handles, and if your dimmers are older than your LED bulbs, they may hum, so match them. Once the job is ours, we unscrew the canopy, probe the box, tug each splice and trace the ground, and repairs that code demands happen then. Finally the replacement is cinched up, connected, and clicked on and off until we trust it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Taylor Mill',
-        body: 'Hardware above the drywall carries the load, not the canopy. Big chandeliers and other heavy pieces call for a box whose rating meets their weight, and light kits bolted under fan blades require fan-rated support. Some postwar houses in Taylor Mill have ceiling boxes with no grounding conductor, and we correct that ahead of any fixture that needs one. Brand-new locations mean cable fished from a switch you choose and, in most places around here, a permit. We pull the permit where one is needed.',
+        body: 'Hardware above the drywall carries the load, not the canopy. Big chandeliers and other heavy pieces call for a box whose rating meets their weight, and light kits bolted under fan blades require fan-rated support. Grounding matters as well, since some postwar houses in Taylor Mill have ceiling boxes with no grounding conductor, and we correct that ahead of any fixture that needs one. Brand-new locations mean cable fished from a switch you choose and, in most places around here, a permit, which we pull where one is needed.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Taylor Mill',

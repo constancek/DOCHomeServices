@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Landen',
-        body: 'Partial work gets priced far more often than whole-home rewires in Landen, and testing shows which you need. A kitchen short on circuits, a run or two that fails, an addition or a finished basement counts as partial. Only if testing turns up worn original wire or aluminum in most rooms do we price a whole-home rewire, and then it sits beside the partial, complete with new breakers, rebalanced circuits and a larger panel if needed. Before you call, check every GFCI in the baths, garage, kitchen and outdoors; one that has popped can kill power to receptacles further along.',
+        body: 'Partial work gets priced far more often than whole-home rewires in Landen, and testing shows which you need. A kitchen short on circuits, a run or two that fails, an addition or a finished basement counts as partial. Only if testing turns up worn original wire or aluminum in most rooms do we price a whole-home rewire, and then it sits beside the partial, complete with new breakers, rebalanced circuits and a larger panel if needed. Before you call, check every GFCI in the baths, garage, kitchen and outdoors, because one that has popped can kill power to receptacles further along and make good wiring look dead.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Landen',

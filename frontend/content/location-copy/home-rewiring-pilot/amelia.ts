@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Amelia',
-        body: 'With electricity heating so many homes in Amelia, circuits sized for a modern heat pump or air handler matter more than usual. Replacing cable with tired insulation or loose terminations takes away the overheating that makes faulty wiring a leading cause of house fires, and a balanced load means lights stop dimming each time the heat cycles on. In an older ranch, the job can include pulling out aluminum branch cable and grounding the receptacles. Finished work satisfies current code, supports bigger appliances, smart devices and brighter lighting, and an updated system makes the house easier to sell.',
+        body: 'With electricity heating so many homes in Amelia, circuits sized for a modern heat pump or air handler matter more than usual, because the heat itself now depends on them. Rewiring replaces cable with tired insulation or loose terminations, which takes away the overheating that makes faulty wiring a leading cause of house fires. Balancing the load across the new circuits also means the lights stop dimming each time the heat cycles on. In an older ranch, the job can include pulling out aluminum branch cable and grounding the receptacles. Once finished, the work satisfies current code and supports bigger appliances, smart devices and brighter lighting, and an updated system makes the house easier to sell when that day comes.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Amelia',
@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Amelia',
-        body: 'For any address in Amelia, whether on the Pierce or the Batavia Township side, Clermont County Building Inspection handles the electrical permit. We file it and meet the inspector. Families stay at home throughout. We take the work room by room, tell you before power goes off, and the written scope shows each wall and ceiling we plan to open.',
+        body: 'For any address in Amelia, whether on the Pierce or the Batavia Township side, Clermont County Building Inspection handles the electrical permit, and we file it and meet the inspector. Families stay at home throughout the rewire, because we take the work room by room and tell you before power goes off in any part of the house. The written scope shows each wall and ceiling we plan to open, so you know where the openings will be before we start.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Home Rewiring',

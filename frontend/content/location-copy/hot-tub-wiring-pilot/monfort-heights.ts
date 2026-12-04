@@ -35,7 +35,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Monfort Heights',
-        body: 'Our advice to the handiest owners stays the same, which is to hire this one out. The work alters the panel, runs a GFCI feed that serves only the tub, sets a cutoff, bonds the metal close to the water, grounds it and finishes with IBI’s review, all where bathers sit near 240-volt power. Slip-ups show up as a breaker that won’t stay on, a pump motor or heating element dying early, a ruined circuit board, or a shock. Licensed hands deliver a breaker sized to the listing, honest load math, a GFCI proven to trip and clean, tight terminations.',
+        body: 'Our advice to the handiest owners stays the same: hire this one out. The work alters the panel, runs a GFCI feed that serves only the tub, sets a cutoff, bonds the metal close to the water and grounds it, then finishes with IBI’s review, all where bathers sit near 240-volt power. Slip-ups show up as a breaker that won’t stay on, a pump motor or heating element dying early, a ruined circuit board, or a shock. A licensed electrician heads those off with a breaker sized to the listing, honest load math, a GFCI proven to trip, and clean, tight terminations.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Monfort Heights',

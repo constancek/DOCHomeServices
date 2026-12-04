@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Close to half the housing in Dayton, Kentucky, was standing by 1939, Census figures show, and in those houses a mini-split usually cools an attic bedroom or rear addition that never had ducts. Line sets run down the outside wall to a wall bracket or a slim side yard. Since 2000, newer construction has added 18.2% of homes, where the equipment is easier to reach. Old house or new, the fault gets found and priced before a part is ordered.',
+    'Close to half the housing in Dayton, Kentucky, was standing by 1939, Census figures show, and in those houses a mini-split usually cools an attic bedroom or rear addition that never had ducts. The line sets run down the outside wall to a wall bracket or a slim side yard, so reaching the parts can take some care. Since 2000, newer construction has added 18.2% of homes, and there the equipment is easier to reach. Old house or new, the fault gets found and priced before a part is ordered.',
   emergencyParagraph:
-    'Attic bedrooms in Dayton, Kentucky, trap heat on the roughly 21 days a year that reach 90F, by National Weather Service counts. Infants, older relatives and anyone sick feel it first. Water from the head, a scorched smell or a breaker that flips twice means switch it off. We can usually get there the same day, weekends included.',
+    'Attic bedrooms in Dayton, Kentucky, trap heat on the roughly 21 days a year that reach 90F, by National Weather Service counts, and infants, older relatives and anyone sick feel it first. If the indoor head drips water, gives off a scorched smell or flips its breaker twice, switch the system off and call us. We can usually get there the same day, weekends included.',
   commonIntro:
     'In Dayton, the work splits between pre-war houses with one or two heads and homes and apartments built since 2000. The repairs we handle most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Replace the remote’s batteries and switch it to cool, heat or dry, because fan alone won’t change the temperature. Then look at the breaker and the outdoor disconnect. Behind the head’s front panel are filters you can wash and dry. Leaves blown against the outdoor unit should be raked clear. After a flicker in the power, a breaker reset often wakes it up. Renters, tell the landlord in writing. A dripping head, ice on the lines in cooling mode, a code that won’t stay gone or a silent outdoor unit means a visit. We find the fault, price it, and check each head afterward.',
+        body: 'Start by replacing the remote’s batteries and switching it to cool, heat or dry, because fan alone won’t change the temperature. Next, look at the breaker and the outdoor disconnect, and after a flicker in the power, a breaker reset often wakes the system up. Behind the head’s front panel are filters you can wash and dry, and leaves blown against the outdoor unit should be raked clear so air can move through it. Renters should tell the landlord in writing before going further. A dripping head, ice on the lines in cooling mode, a code that won’t stay gone or a silent outdoor unit means a visit, and then we find the fault, price it, and check each head afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Dayton',
@@ -50,7 +50,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'My mini-split is dripping or the air feels warm. What’s wrong?',
-        a: 'Drips almost always mean the water has nowhere to go, because the condensate line is clogged or a dirty filter let the coil ice up and melt. Air that feels warm in cooling can be the mode, that same filter, low refrigerant from a leak, or a dead part. Ice on the copper means switch off and call.',
+        a: 'Drips almost always mean the water has nowhere to go, because the condensate line is clogged or a dirty filter let the coil ice up and melt. Air that feels warm in cooling can come from the mode setting, that same filter, low refrigerant from a leak, or a dead part. If you also see ice forming on the copper lines, switch the system off and call us rather than letting it keep running frozen.',
       },
     ],
   },

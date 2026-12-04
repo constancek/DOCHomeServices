@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Lincoln Heights',
-        body: 'LED is usually where we start in a rental basement in Lincoln Heights. It gives steady light, uses less electricity than the bulbs it replaces, lasts much longer, so tenants call less, and runs cool in a closed room. Where an owner has finished the basement, recessed fixtures spread that light evenly and keep a lowish ceiling free of anything hanging. Before booking, a new bulb, a look at the switch and breaker, and a press on any tripped GFCI are worth trying. Our process covers how the space gets used, the layout and ceiling height, placement, wiring, install and testing to code.',
+        body: 'LED is usually where we start in a rental basement in Lincoln Heights. It gives steady light, uses less electricity than the bulbs it replaces, lasts much longer, so tenants call less, and runs cool in a closed room. Where an owner has finished the basement, recessed fixtures spread that light evenly and keep a lowish ceiling free of anything hanging. If the trouble is an existing light that has quit, a new bulb, a look at the switch and breaker, and a press on any tripped GFCI are worth trying before booking. For new lighting, our process covers how the space gets used, the layout and ceiling height, placement, wiring, install and testing to code.',
       },
       {
         title: 'Basement Lighting Layouts in Lincoln Heights',

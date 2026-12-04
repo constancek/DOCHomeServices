@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'Homes in Elsmere run from a few built before 1940 to about one in five put up since 2000, Census figures show, with the median house from 1970. The oldest may still have fuses. Mid-century houses often carry a panel that struggles once central air and an electric range share it, and electric heat, found in about half the homes, adds more. We open the panel, check breakers, feeder wiring and meter base, say if a repair will do, and set the price before removal.',
   emergencyParagraph:
-    'Ring us if the panel smells of burning, feels hot, buzzes or sparks, or if a breaker drops straight after a reset. Water dripping onto it is serious too, so keep your hands off it. Switch a breaker only where everything is dry. If smoke or fire appears, leave and call 911. Same-day visits on most calls, weekends included.',
+    'Ring us if the panel smells of burning, feels hot, buzzes or sparks, or if a breaker drops straight after a reset. Water dripping onto it is just as serious, so keep your hands off the panel and switch a breaker only where everything around it is dry. If smoke or fire appears, leave the house and call 911. Most of these calls get a same-day visit, weekends included.',
   commonIntro:
     'From the mid-century houses to the ones built since 2000, these signs usually bring us to a panel in Elsmere:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Elsmere',
-        body: 'In Elsmere, a new panel gives a house space for what households add now, from central air and a heat pump to a hot tub or a charger, without trips every evening. In the oldest houses breakers replace fuses, so a fault takes a flick of a handle, not a trip to the hardware store. In mid-century houses the new panel has the open spaces the old one ran out of long ago. Every circuit carries a label. And because buyers and their home inspectors always check the panel, a new one helps at sale time.',
+        body: 'In Elsmere, a new panel gives a house space for what households add now, from central air and a heat pump to a hot tub or a charger, without trips every evening. In the oldest houses breakers replace fuses, so a fault takes a flick of a handle, not a trip to the hardware store. In mid-century houses the new panel has the open spaces the old one ran out of long ago. Every circuit carries a label, which ends the guessing the next time something trips. And because buyers and their home inspectors always check the panel, a new one helps at sale time.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Elsmere',
-        body: 'Elsmere has houses from nearly every decade, so the year built tells us little. A breaker that won’t latch, a connection gone brown with heat, or one faulty circuit can be fixed, and a sound panel stays. Screw-in fuses, a panel with no free space for the circuits a heat pump or hot tub would need, scorching, or a model nobody can find parts for calls for a new one. The quote lists both. Before you book, reset the tripped breaker once. Then press the button on any GFCI by the sinks, in the garage or outside, because one can kill outlets farther down the line.',
+        body: 'Elsmere has houses from nearly every decade, so the year built tells us little. A breaker that won’t latch, a connection gone brown with heat, or one faulty circuit can be fixed, and a sound panel stays. Screw-in fuses, a panel with no free space for the circuits a heat pump or hot tub would need, scorching, or a model nobody can find parts for calls for a new one, and the quote lists both options. Some dead outlets have nothing to do with the panel, so before you book, reset the tripped breaker once, then press the button on any GFCI by the sinks, in the garage or outside, because one can kill outlets farther down the line.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Elsmere',
-        body: 'Capacity follows the house as it runs now, electric heat counted where you have it, and whatever comes next. If the meter base or the line from the street is worn, the job grows, and you hear that before approving. The electric utility owns everything up to the meter and does the shutoff and reconnection; our side starts at the meter base. We file the permit and book the inspection.',
+        body: 'Capacity follows the house as it runs now, electric heat counted where you have it, plus whatever you plan to add next. If the meter base or the line from the street is worn, the job grows, and you hear that before approving anything. The split of work is clear: the electric utility owns everything up to the meter and does the shutoff and reconnection, while our side starts at the meter base. We also file the permit and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a new electrical panel cost in Elsmere?',
-        a: 'Once we’ve looked, you get a single flat rate. Into it go the new panel, the service your house should have, meter base work if any, and the permit. Retiring fuses in an older house and adding room for a hot tub in a newer one land at different prices. Nothing starts until you approve.',
+        a: 'You get a single flat rate once we’ve looked at the house and the existing panel. That figure covers the new panel, the service your house should have, any meter base work and the permit, which is why retiring fuses in an older house and adding room for a hot tub in a newer one land at different prices. Nothing starts until you approve it.',
       },
       {
         q: 'What signs show a panel in Elsmere needs replacing?',

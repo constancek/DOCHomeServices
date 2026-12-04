@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Highland Heights',
-        body: 'Residents can stay throughout. Buildings get done one apartment at a time and houses one room at a time, with service on except for brief pauses at each tie-in. A single house takes a few days to a week depending on home size, and a building longer. Everyone affected hears ahead of each pause, and we sweep up after every stage.',
+        body: 'Residents can stay throughout, because buildings get done one apartment at a time and houses one room at a time, with service on except for brief pauses at each tie-in. A single house takes a few days to a week depending on home size, and a building longer. Everyone affected hears ahead of each pause, and we sweep up after every stage so the place stays livable while the work goes on.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Highland Heights Choose Us for Repiping',

@@ -31,11 +31,11 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Sharonville',
-        body: 'Upper peaks on a multi-gable front are what most families refuse to climb, and cold weather raises that risk. Roof work stops being safe after ice forms, and National Weather Service records place the normal first freeze near October 25. Reserve early, because the calendar fills from November. We begin with a site consultation and written quote, settle the design together and then install. Each fastener is seated to hold through sleet and January storms, so no peak trace sags before removal. Most homes are a single day.',
+        body: 'Upper peaks on a multi-gable front are what most families refuse to climb, and cold weather raises that risk, because roof work stops being safe after ice forms. National Weather Service records place the normal first freeze near October 25 and the calendar fills from November, so reserve early. Each job begins with a site consultation and written quote; we settle the design together and then install. Every fastener is seated to hold through sleet and January storms, so no peak trace sags before removal, and most homes are finished in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Sharonville',
-        body: 'Large displays get their draw spread over several breakers, so that garage receptacle never carries everything alone. Each outside cord runs from a GFCI-guarded outlet on sealed, cold-rated plugs. Should a GFCI cut out, push reset and check your panel, and unplug any strand with a warm plug. A tech returns mid-season if a section fails, and January removal is reserved right alongside installation.',
+        body: 'Large displays get their draw spread over several breakers, so that garage receptacle never carries everything alone, and each outside cord runs from a GFCI-guarded outlet on sealed, cold-rated plugs. Should a GFCI cut out anyway, push reset and check your panel, and unplug any strand with a warm plug. If a section fails, a tech returns mid-season, and January removal is reserved right alongside installation.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'Is it worth hiring holiday light installers for a house in Sharonville?',
-        a: 'Yes, if you’d rather nobody in the family climbs to those upper peaks in December, and the lights disappear in January without anyone giving it a thought. Breaker loads get planned alongside the layout too, with each outside cord on GFCI protection.',
+        a: 'Yes, if you’d rather nobody in the family climbs to those upper peaks in December, and you want the lights to disappear in January without anyone giving it a thought. The installers also plan breaker loads alongside the layout, with each outside cord on GFCI protection, so the power side gets handled along with the look.',
       },
     ],
   },

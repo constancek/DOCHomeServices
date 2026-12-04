@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'In Burlington, emergency calls mostly take us to houses young enough that the pipe is fine and a component has quit. By Census figures the median home dates to 1998, with close to half built in 2000 or later, so supply hoses, toilet fill valves and tank heaters across whole subdivisions are wearing out on the same schedule. Roughly one household in four rents, often in an apartment building, and tenants should ring management first. Our plumber closes the water off and names a flat price before fixing anything.',
   emergencyParagraph:
-    'A heater tank flooding the laundry room of a full house, or a toilet supply hose spraying upstairs above the living room, causes more damage every hour. Even newer homes have pipe near exterior walls, and NOAA normals give the area about 100 freezing nights a year. In Burlington, most calls get a plumber that day, weekends too.',
+    'A heater tank flooding the laundry room of a full house, or a toilet supply hose spraying upstairs above the living room, causes more damage every hour. Newer homes are not immune either, since even they have pipe near exterior walls, and NOAA normals give the area about 100 freezing nights a year. In Burlington, most calls get a plumber that day, weekends too.',
   commonIntro:
     'Newer subdivisions and apartment buildings make up most of Burlington, and these four emergencies come from them most often.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Burlington',
-        body: 'In Burlington, the next most common emergency is the water heater, since so many were installed in the same building boom as the subdivisions around them. When a tank rusts through at the base or the hot side goes cold with a houseful of people, our plumber repairs it, swaps it, or fits a tank or tankless unit before the day ends whenever possible. A blocked main makes the toilet, tub and shower gurgle and rise in unison. Apartment stacks clogged near the bottom send waste into ground-floor units. Taps losing pressure everywhere at once need a fast look too. Safety comes first, the permanent repair second.',
+        body: 'In Burlington, the next most common emergency is the water heater, since so many were installed in the same building boom as the subdivisions around them. When a tank rusts through at the base or the hot side goes cold with a houseful of people, our plumber repairs it, swaps it, or fits a tank or tankless unit before the day ends whenever possible. Drain trouble ranks close behind. A blocked main makes the toilet, tub and shower gurgle and rise in unison, and apartment stacks clogged near the bottom send waste into ground-floor units. Taps losing pressure everywhere at once need a fast look too. In each case safety comes first, the permanent repair second.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Burlington',

@@ -27,7 +27,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Bethel',
-        body: 'Under a solid porch roof in Bethel, a hanging lantern plus matching sconces beside the entry suits most houses, and damp rating covers them because rain never lands directly. Out on an uncovered pad, step up to wet-rated hardware. For café strands spanning a yard, we stretch a steel messenger wire between sturdy posts and clip each strand to it, giving proper strain relief so sockets carry nothing. Riser lamps on porch stairs help older relatives. When an exterior outlet quits, push its GFCI button, flip the breaker off and on, then hunt along each strand for a split socket.',
+        body: 'Under a solid porch roof in Bethel, a hanging lantern plus matching sconces beside the entry suits most houses, and damp rating covers them because rain never lands directly. Out on an uncovered pad, step up to wet-rated hardware. For café strands spanning a yard, we stretch a steel messenger wire between sturdy posts and clip each strand to it, giving proper strain relief so sockets carry nothing. Where the porch has stairs, riser lamps help older relatives find each step. And when an exterior outlet quits, push its GFCI button, flip the breaker off and on, then hunt along each strand for a split socket.',
       },
       {
         title: 'Patio Lighting Layouts in Bethel',
@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Bethel',
-        body: 'No outlet within reach means a fresh circuit, fed through a soffit or tucked beneath a slit of turf, priced before we cut anything. For fixtures controlled indoors, we mount a toggle beside your rear door. Each new run sits behind GFCI protection, and every splice lives inside a sealed weatherproof box instead of under electrical tape. Roughly 100 nights yearly drop to freezing per NOAA, and taped joints crack open under that.',
+        body: 'No outlet within reach means a fresh circuit, fed through a soffit or tucked beneath a slit of turf, priced before we cut anything. For fixtures controlled indoors, we mount a toggle beside your rear door. Each new run sits behind GFCI protection, and every splice lives inside a sealed weatherproof box instead of under electrical tape, because roughly 100 nights yearly drop to freezing per NOAA and taped joints crack open under that.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Patio Lighting',

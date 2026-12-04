@@ -31,7 +31,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Summerside',
-        body: 'Decks built in these decades take well to under-rail strips, riser lights on every stair and post-cap lights at the corners. Down on a ground-level slab, wet-rated sconces and café strands across the table work nicely, each strand hooked onto a separate taut support line, so its own cord never sags under load. Any deck tucked under solid roofing uses damp-rated fixtures instead. Condo grounds hold up best with heavy wall packs and short posts. A deck receptacle that quits often just needs its GFCI tripped back on; after that, peek at the panel and scan the bulbs for a split holder.',
+        body: 'Decks built in these decades take well to under-rail strips, riser lights on every stair and post-cap lights at the corners, and any deck tucked under solid roofing uses damp-rated fixtures instead. Down on a ground-level slab, wet-rated sconces and café strands across the table work nicely, each strand hooked onto a separate taut support line so its own cord never sags under load. Condo grounds hold up best with heavy wall packs and short posts. When a deck receptacle quits, it often just needs its GFCI tripped back on; if that doesn’t bring it back, peek at the panel and scan the bulbs for a split holder.',
       },
       {
         title: 'Patio Lighting Layouts in Summerside',
@@ -39,7 +39,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Summerside',
-        body: 'With no outlet on the deck, new wiring runs through the soffit or along the joists underneath, and that price reaches you before any work. An indoor switch beside the slider is simple to include. GFCI covers each circuit and splices are sealed inside weatherproof boxes. Electrical review in Union Township goes through Clermont County Permit Central, and we pull the permit where one is needed.',
+        body: 'With no outlet on the deck in Summerside, new wiring runs through the soffit or along the joists underneath, and that price reaches you before any work. While the wire is going in, an indoor switch beside the slider is simple to include. GFCI covers each circuit and splices are sealed inside weatherproof boxes, so the deck wiring holds up outdoors. Electrical review in Union Township goes through Clermont County Permit Central, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Summerside Choose Us for Patio Lighting',
@@ -56,7 +56,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How do you keep deck lights safe through the winter in Summerside?',
-        a: 'GFCI cuts power on an outdoor circuit the moment moisture gives current a path to leak. Open decks use wet-rated fixtures; roofed ones use damp-rated ones. NOAA counts about 100 nights a year at or below freezing, so every connection lives in a weatherproof box, never under tape.',
+        a: 'GFCI protection does most of the work, because it cuts power on an outdoor circuit the moment moisture gives current a path to leak. Fixtures are matched to exposure, wet-rated on open decks and damp-rated under a roof. NOAA counts about 100 nights a year at or below freezing, so every connection lives in a weatherproof box, never under tape.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Emergencies in this village tend to come in two kinds, an old pipe finally quitting or storm water overwhelming the drains. Cleves lies on the land between the Great Miami and the Ohio, and when the Great Miami crests high, the weather service expects Route 50 through the village to flood. The middle house by Census age dates to 1972, though a quarter were standing before 1940, and most households own their homes. First the water goes off, then you approve a flat price before any repair.',
   emergencyParagraph:
-    'Wastewater backing into a house, or a line failing above a finished room, spreads every hour, so keep children away. Winters here bring about 100 freezing nights a year by NOAA normals. If you smell gas, get out and ring the gas utility or 911 from the yard. Most calls from Cleves have a plumber there that day, Sunday included.',
+    'Wastewater backing into a house, or a line failing above a finished room, spreads every hour, so keep children away from it. Cold adds its own risk, since winters here bring about 100 freezing nights a year by NOAA normals and each one can freeze an exposed line. If you smell gas, get out and ring the gas utility or 911 from the yard. Most calls from Cleves have a plumber there that day, Sunday included.',
   commonIntro:
     'Detached houses across Cleves, the pre-1940 ones and the newer builds alike, tend to send us out for these.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Cleves',
-        body: 'Your first move is the main shutoff. Houses in Cleves usually have it beside the meter, where the village water line comes in. Use none of the toilets or sinks tied to the problem. If water is creeping toward outlets or the furnace, stay out of it. Keep children and pets back from any sewage. Ring us and someone will walk you through it until the van pulls up.',
+        body: 'Your first move is the main shutoff, which in houses in Cleves usually sits beside the meter, where the village water line comes in. Once it’s closed, use none of the toilets or sinks tied to the problem. If water is creeping toward outlets or the furnace, stay out of it, and keep children and pets back from any sewage. Ring us and someone will walk you through it until the van pulls up.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Call Us for Emergency Plumbing',

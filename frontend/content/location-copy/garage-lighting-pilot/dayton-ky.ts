@@ -31,11 +31,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Dayton',
-        body: 'A center socket throws your own outline over whatever you’re grabbing. Smaller fixtures spaced along the ceiling reach the car, the shelving and the bench from several directions. Plenty of these old garages are tight, so we keep fixtures flush where a ladder or mower handle won’t clip them. A light at the side door and over any step helps people avoid a fall on the way in. Most installs take a few hours, a bit more when the old feed to the shed gets replaced.',
+        body: 'A center socket throws your own outline over whatever you’re grabbing, so we spread smaller fixtures along the ceiling to reach the car, the shelving and the bench from several directions. Plenty of these old garages are tight, and we keep fixtures flush where a ladder or mower handle won’t clip them. A light at the side door and over any step helps people avoid a fall on the way in. Most installs take a few hours, a bit more when the old feed to the shed gets replaced.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Dayton',
-        body: 'A sealed fixture over the alley door and a motion sensor along the yard path make parking and walking in after dark much easier. Detached sheds often share one aging circuit with the house, so if it’s overloaded, we add another and price it first, with tool receptacles on the same visit. If a garage ever stood in floodwater, its wiring gets inspected before power is restored.',
+        body: 'A sealed fixture over the alley door and a motion sensor along the yard path make parking and walking in after dark much easier. Power is the usual catch, because detached sheds often share one aging circuit with the house, so if it’s overloaded, we add another and price it first, with tool receptacles on the same visit. If a garage ever stood in floodwater, its wiring gets inspected before power is restored.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Garage Lighting',
@@ -48,7 +48,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'How long is the crew at the house for garage lights?',
-        a: 'Most installs take a few hours. An attached garage with a sound ceiling box finishes sooner than an alley shed where the run from the house must be replaced. Timing comes with the quote, so nothing catches you off guard.',
+        a: 'Most installs take a few hours, and the setup decides where in that range you land. An attached garage with a sound ceiling box finishes sooner than an alley shed where the run from the house must be replaced. Timing comes with the quote, so nothing catches you off guard.',
       },
       {
         q: 'Which fixtures handle the cold in an old detached garage?',

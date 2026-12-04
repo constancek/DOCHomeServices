@@ -31,11 +31,11 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A landlord in Silverton with a three- or four-family gets real value doing every unit in one spring round. A homeowner gets it when there’s no paperwork on the system, the house just changed hands, water gathers beside the indoor unit, the drain overflows, a squeal appears, or the back rooms lag behind. Skip it if we tuned the AC within the year and nothing has changed. Warm air or iced lines mean AC Repair. If we’ve already said the equipment is spent, the money buys more through AC Installation & Replacement. We don’t service window units. One visit per year is what we recommend.',
+        body: 'A landlord in Silverton with a three- or four-family gets real value from having every unit done in one spring round, since one trip covers the whole building. A homeowner gets the most from a visit when there’s no paperwork on the system, the house just changed hands, water gathers beside the indoor unit, the drain overflows, a squeal appears, or the back rooms lag behind the front. If we tuned the AC within the year and nothing has changed, skip it. Warm air or iced lines point past maintenance to AC Repair, and if we’ve already said the equipment is spent, the money buys more through AC Installation & Replacement. Window units are outside what we service. For the systems we do look after, one visit per year is what we recommend.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Silverton',
-        body: 'Gas heats most of the village, and its central air conditioners sit unused from October on, so a spring check is all they need. Electricity heats about a third of homes in Silverton, which makes heat pumps more likely in those, and a heat pump runs every month of the year. It gets seen twice, in spring and in fall, the fall trip covering the reversing valve and defrost controls.',
+        body: 'Gas heats most of the village, and its central air conditioners sit unused from October on, so a spring check is all they need. Heat pumps are a different case. Electricity heats about a third of homes in Silverton, which makes heat pumps more likely in those, and because a heat pump runs every month of the year, it gets seen twice, in spring and in fall, with the fall trip covering the reversing valve and defrost controls.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'What maintenance can I do on my AC between visits?',
-        a: 'Change a filter that has gone grey, keep hedges and bins pulled back from the outdoor unit, make sure no furniture sits on a return, and replace the thermostat batteries. Leave the condenser cabinet, its coil fins and the refrigerant lines closed and untouched.',
+        a: 'Change a filter that has gone gray, keep hedges and bins pulled back from the outdoor unit, make sure no furniture sits on a return, and replace the thermostat batteries. Leave the condenser cabinet, its coil fins and the refrigerant lines closed and untouched.',
       },
     ],
   },

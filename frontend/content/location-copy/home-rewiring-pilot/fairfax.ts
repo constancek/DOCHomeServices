@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Close to half of all homes in Fairfax were built before 1940, going by Census figures, and the typical one was finished in 1942. A house from that era may hide knob-and-tube runs or wire wrapped in cloth behind its plaster, with nothing grounded and two-prong outlets straining under a space heater. The postwar houses on the newer streets mostly just lack kitchen circuits. We test first. A sound system gets a straight answer, and you see scope and flat price written out before we cut into any wall.',
+    'Close to half of all homes in Fairfax were built before 1940, going by Census figures, and the typical one was finished in 1942. A house from that era may hide knob-and-tube runs or wire wrapped in cloth behind its plaster, with nothing grounded and two-prong outlets straining under a space heater. The postwar houses on the newer streets mostly just lack kitchen circuits. Whichever kind you own, we test first, a sound system gets a straight answer, and you see scope and flat price written out before we cut into any wall.',
   commonIntro:
     'In a village where so much was built before the Second World War, tired wiring usually gives itself away through one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Fairfax',
-        body: 'Pulling out wire whose insulation has spent most of a century drying and cracking lowers the chance of a fire starting inside a wall, and wiring faults rank among the leading causes of house fires. Fresh copper with a ground brings safer outlets, and added circuits let a modern kitchen, heat pump or larger dryer run without upstairs lamps flickering. The whole system steadies. Passing current code also counts for something once you decide to sell. A house past 30 years old with its first wiring still in place deserves a full system review.',
+        body: 'Pulling out wire whose insulation has spent most of a century drying and cracking lowers the chance of a fire starting inside a wall, and wiring faults rank among the leading causes of house fires. Fresh copper with a ground brings safer outlets, and added circuits let a modern kitchen, heat pump or larger dryer run without upstairs lamps flickering, so the whole system steadies. Passing current code also counts for something once you decide to sell. For all those reasons, a house past 30 years old with its first wiring still in place deserves a full system review.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Fairfax',
-        body: 'Test results set the job, not how old the deed is. Replacing ungrounded receptacles, adding dedicated kitchen lines or fixing a handful of bad runs counts as partial work. If knob-and-tube or original cable turns up nearly everywhere, you get two quotes, the partial and a whole-home rewire, where breakers get updated, loads get balanced and a new panel goes in if the old one can’t take the extra circuits. Pick either. Before phoning, reset any tripped GFCI by the sink, tub or basement laundry, because one GFCI can shut down several outlets. When a lone outlet goes dead, that outlet is usually the culprit.',
+        body: 'Test results set the job, not how old the deed is. Replacing ungrounded receptacles, adding dedicated kitchen lines or fixing a handful of bad runs counts as partial work. If knob-and-tube or original cable turns up nearly everywhere, you get two quotes, the partial and a whole-home rewire, where breakers get updated, loads get balanced and a new panel goes in if the old one can’t take the extra circuits, and the choice between them is yours. Before phoning, reset any tripped GFCI by the sink, tub or basement laundry, because one GFCI can shut down several outlets, and when a lone outlet goes dead, that outlet is usually the culprit.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Fairfax',

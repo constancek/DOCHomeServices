@@ -35,7 +35,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Cold Spring',
-        body: 'In Cold Spring, panels in newer houses usually have the space, but we still confirm a free slot and a spot that keeps the connection short. A full or failing box gets fixed first, and the choice to go ahead is yours. Wiring follows code and the maker’s instructions. We pull the permit, set up the inspection, and test the unit before we leave.',
+        body: 'In Cold Spring, panels in newer houses usually have the space, but we still confirm a free slot and a spot that keeps the connection short. If the box is full or failing, that gets fixed first, and the choice to go ahead is yours. The protector itself is wired to code and the maker’s instructions, and we pull the permit, set up the inspection, and test the unit before we leave.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Surge Protection',

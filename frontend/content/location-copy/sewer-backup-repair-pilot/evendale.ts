@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'In Evendale, grease or a sagging lateral explains more backups than old clay pipe does. Census numbers put the median house at 1982, every home counted is a detached house, and nearly all are owner-occupied, so the owner is the one who calls. Newer lines still fail at a low spot or where roots reach a joint, and sometimes the blockage sits in the MSD sewer rather than your lateral. The camera tells which, and you approve a written flat rate before we start.',
   emergencyParagraph:
-    'If sewage is surfacing through a basement drain, treat it as a health hazard and keep kids and pets out. Every flush feeds the overflow, so leave the faucets alone. Where the water keeps gaining and the main valve sits within safe reach, turn it off. A plumber typically reaches you in Evendale that same day, weekends no exception.',
+    'If sewage is surfacing through a basement drain, treat it as a health hazard and keep kids and pets out. Leave the faucets alone too, because every flush or rinse feeds the overflow. Where the water keeps gaining and the main valve sits within safe reach, turn it off. A plumber typically reaches you in Evendale that same day, weekends no exception.',
   commonIntro:
     'In the detached houses of Evendale, a sewer line in trouble usually shows itself in one of these ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Evendale',
-        body: 'In houses this new, grease is the most common cause. Years of cooking fat narrow the line until one busy day closes it. A bellied section is next, a low spot that holds water and collects solids. Roots still reach the joints in the older houses, and older pipe can crack. Near Mill Creek, silt left by a flood can pack into the main. And sometimes the blockage is in the public sewer, off your lot. Each cause gets a different repair, so the camera goes in first.',
+        body: 'In houses this new, grease is the most common cause: years of cooking fat narrow the line until one busy day closes it. A bellied section comes next, a low spot that holds water and lets solids settle until they block the flow. The older houses add two more risks, since roots still reach their joints and aging pipe can crack. Near Mill Creek, silt left by a flood can pack into the main. And sometimes the blockage isn’t on your lot at all but in the public sewer. Each of these causes calls for a different repair, so the camera goes in first and shows which one we’re dealing with.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Evendale',
-        body: 'Our first move in Evendale is a camera run from the cleanout, screen turned your way. That footage picks the jetter, which scours fat off the pipe wall, or a cutting cable for root mats. Once it flows, the camera travels the line again so nobody assumes the pipe past the clog survived. A broken section gets a flat price on paper before a spade touches the yard. Intact pipe can often be relined, and a crushed or parted stretch is renewed. We mark where your lateral hands over to MSD and file the recording for resale.',
+        body: 'Our first move in Evendale is a camera run from the cleanout, screen turned your way. That footage picks the tool, either the jetter, which scours fat off the pipe wall, or a cutting cable for root mats. Once it flows, the camera travels the line again so nobody assumes the pipe past the clog survived. If that second look finds a broken section, it gets a flat price on paper before a spade touches the yard: intact pipe can often be relined, and a crushed or parted stretch is renewed. We also mark where your lateral hands over to MSD and file the recording for resale.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Evendale',

@@ -27,15 +27,15 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in South Fairmount',
-        body: 'Rooms in South Fairmount that still run filament bulbs tend to be gloomy in the corners and hard on lamps. A light-emitting diode skips the glowing wire entirely, because current through a semiconductor gives off light straight away, so far less goes to waste as heat and the lamps outlast anything you’ve had in that socket. Swap in a fresh lamp, flick the breaker and see whether the dimmer says LED on it before you phone. Our electrician walks the rooms, picks fittings and spots for them, maps the wiring, fits everything, checks the brightness and makes sure it passes code.',
+        body: 'Rooms in South Fairmount that still run filament bulbs tend to be gloomy in the corners and hard on lamps. A light-emitting diode skips the glowing wire entirely, because current through a semiconductor gives off light straight away, so far less goes to waste as heat and the lamps outlast anything you’ve had in that socket. If an LED you already have flickers or quits, swap in a fresh lamp, flick the breaker and see whether the dimmer says LED on it before you phone. When we do come, our electrician walks the rooms, picks fittings and spots for them, maps the wiring, fits everything, checks the brightness and makes sure it passes code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in South Fairmount',
-        body: 'In South Fairmount, flicker in a 1930s parlour almost always traces to the control on the wall. Those dimmers expected the heavy draw of filament bulbs, and a few small diode lamps confuse them into humming and stuttering. A replacement rated for LED settles it in one short visit. Behind old plaster we sometimes meet brittle cable, loose splices or a kitchen with no spare capacity, and those get brought to current code or given their own circuit. Inspection Bureau, Inc. (IBI) handles electrical permits for the city, and we file one where the job calls for it. Wiring costs wait for your yes.',
+        body: 'In South Fairmount, flicker in a 1930s parlor almost always traces to the control on the wall. Those dimmers expected the heavy draw of filament bulbs, and a few small diode lamps confuse them into humming and stuttering, so a replacement rated for LED settles it in one short visit. Behind old plaster we sometimes meet brittle cable, loose splices or a kitchen with no spare capacity, and those get brought to current code or given their own circuit. Inspection Bureau, Inc. (IBI) handles electrical permits for the city, and we file one where the job calls for it. Any wiring work beyond the dimmer is priced first and waits for your yes.',
       },
       {
         title: 'LED Color Temperature by Room in South Fairmount',
-        body: 'For a front room or bedroom in South Fairmount, pick lamps near 2700K, the honeyed tone these old interiors were built around. Galley kitchens do better crisper, and a high-CRI lamp there makes tomatoes look red rather than muddy. A basement workbench can go colder still. Put the parlour on an LED-rated dimmer so evenings can drop low. Bathrooms suit the same crisper tone as the kitchen.',
+        body: 'For a front room or bedroom in South Fairmount, pick lamps near 2700K, the honeyed tone these old interiors were built around. Galley kitchens do better with a crisper tone, and a high-CRI lamp there makes tomatoes look red rather than muddy; bathrooms suit that same crisper tone. A basement workbench can go colder still. Back in the parlor, put the lights on an LED-rated dimmer so evenings can drop low.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of LED lighting in South Fairmount?',
-        a: 'Diode fittings themselves are cheap now, so what you pay for is labour plus the wiring, like cutting in ceiling cans, feeding a cabinet strip, adding a circuit or replacing a filament-era dimmer. How many lights, how tricky the old plaster is and which type all shape the flat figure we give first. Qualifying homeowners can spread it with financing.',
+        a: 'Diode fittings themselves are cheap now, so what you pay for is labor plus the wiring, like cutting in ceiling cans, feeding a cabinet strip, adding a circuit or replacing a filament-era dimmer. How many lights, how tricky the old plaster is and which type all shape the flat figure we give first. Qualifying homeowners can spread it with financing.',
       },
       {
         q: 'Why does my parlour dimmer buzz since I fitted LED lamps?',
@@ -52,7 +52,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'Which LED colour suits each room of an older house?',
-        a: 'Sitting rooms and bedrooms look right near 2700K, warm like the bulbs they had before. A kitchen or bath wants 3000K, and in the kitchen a high-CRI lamp keeps food true to colour. Cellars used for laundry or tools can run cooler. Owners in South Fairmount often keep warm lamps in their original glass.',
+        a: 'Sitting rooms and bedrooms look right near 2700K, warm like the bulbs they had before, while a kitchen or bath wants 3000K, and in the kitchen a high-CRI lamp keeps food true to color. Cellars used for laundry or tools can run cooler. Owners in South Fairmount often keep those warm lamps in their original glass.',
       },
     ],
   },

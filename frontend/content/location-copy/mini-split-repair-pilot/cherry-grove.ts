@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Cherry Grove is a detached house, and Census figures date 78.1% of them to the 1960s and 1970s, with 91.4% lived in by their owners. Ducts were laid for the rooms that existed then. So when we’re called to a mini-split here, it usually hangs in something built on later, a sunroom, a lower-level rec room, a bump-out addition, or a former garage. The condenser sits out back on a pad. Diagnosis comes first, then a flat quote you approve.',
+    'Nearly every home in Cherry Grove is a detached house, and Census figures date 78.1% of them to the 1960s and 1970s, with 91.4% lived in by their owners. The ducts in those houses were laid for the rooms that existed then, so when we’re called to a mini-split here, it usually hangs in something built on later: a sunroom, a lower-level rec room, a bump-out addition or a former garage that the original ductwork never reached. The condenser sits out back on a pad, and we work through both halves of the system to find the fault before handing you a flat quote to approve.',
   emergencyParagraph:
-    'On a July afternoon at the 86F normal high the National Weather Service lists, a glassed-in sunroom with a stalled mini-split heats fast. Grandparents, infants and anyone with asthma shouldn’t sit it out there. When a breaker snaps off a second time after a reset, leave it down. We reach most homes the same day, Saturdays and Sundays included.',
+    'On a July afternoon at the 86F normal high the National Weather Service lists, a glassed-in sunroom with a stalled mini-split heats fast, and grandparents, infants and anyone with asthma shouldn’t sit it out in there. If the breaker snaps off a second time after a reset, leave it down, because a second trip points to a fault a reset won’t clear. We reach most homes the same day, Saturdays and Sundays included.',
   commonIntro:
     'In Cherry Grove, a mini-split usually covers one room added to a house from the 1960s or 1970s. These four calls are the most common.',
   localFaqs: [

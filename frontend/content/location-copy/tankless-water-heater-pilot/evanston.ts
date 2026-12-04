@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Most streets in Evanston are lined with houses put up before the war; Census figures give 70.9% as 1939 or earlier and a median of 1938. Swapping a tank for a tankless unit in one of them means hanging it on the basement wall, cutting a separate exhaust instead of reusing the chimney the furnace shares, and in many cases running a heavier gas pipe from the meter. Owners hold 57.8% of homes; near Xavier the rented ones are the landlord’s call. You approve the figure before we start.',
+    'Most streets in Evanston are lined with houses put up before the war; Census figures give 70.9% as 1939 or earlier and a median of 1938. Swapping a tank for a tankless unit in one of them means hanging it on the basement wall, cutting a separate exhaust instead of reusing the chimney the furnace shares, and in many cases running a heavier gas pipe from the meter. Who decides depends on the house: owners hold 57.8% of homes, while near Xavier the rented ones are the landlord’s call. Either way, you approve the figure before we start.',
   emergencyParagraph:
-    'A unit leaking at a fitting: turn off the cold valve below it, then its gas or power. A gas smell: walk out, flip nothing, and ring the gas company once outside. A carbon monoxide alarm: everybody out ahead of everything. No hot water with a newborn or a frail relative home: call. Same day on most calls, weekends included.',
+    'If a unit is leaking at a fitting, turn off the cold valve below it, then its gas or power. If you smell gas, walk out, flip nothing, and ring the gas company once you’re outside. If a carbon monoxide alarm sounds, everybody gets out ahead of everything else. With no hot water and a newborn or a frail relative at home, call us. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Evanston, people usually call about tankless water heaters for one of these reasons:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Evanston',
-        body: 'A wall-hung tankless heater makes hot water only as it’s drawn, so a two-family where both floors shower on the same morning isn’t fighting over one tank, and the basement floor clears. Before quoting, we count the fixtures that run together, then look at whether the gas pipe and exhaust can be rerouted, or whether the panel has space on an electric job. Houses from before 1940 here generally need a new exhaust and a heavier gas pipe, and that shows in the price. A couple on a healthy tank, or a stretched budget, does better with a tank swap. Financing gives an instant credit decision on approval.',
+        body: 'A wall-hung tankless heater makes hot water only as it’s drawn, so a two-family where both floors shower on the same morning isn’t fighting over one tank, and the basement floor clears. Before quoting, we count the fixtures that run together, then look at whether the gas pipe and exhaust can be rerouted, or whether the panel has space on an electric job. Houses from before 1940 here generally need a new exhaust and a heavier gas pipe, and that shows in the price. A couple on a healthy tank, or a stretched budget, does better with a tank swap. Where tankless fits but the cost is the hurdle, financing gives an instant credit decision on approval.',
       },
       {
         title: 'Tankless Water Heater Repair in Evanston, and When You Don’t Need It',
@@ -42,11 +42,11 @@ export const evanston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Evanston Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Tankless work in Evanston usually starts in a pre-war basement with a shared chimney and a gas pipe sized for a tank. Family owned since 1993, licensed and insured, and we make it right, or you don’t pay.',
+      'Tankless work in Evanston usually starts in a pre-war basement with a shared chimney and a gas pipe sized for a tank. We’ve been family owned since 1993, we’re licensed and insured, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless switch cost in Evanston?',
-        a: 'A set price you sign off on before work. It turns on gas versus electric, on how much new gas pipe and exhaust the house needs, on panel space, and on the wall chosen for mounting. A basement with a short reach to a side wall keeps it down.',
+        a: 'A set price you sign off on before work. What moves that price is mostly the house itself: gas versus electric, how much new gas pipe and exhaust the house needs, panel space, and the wall chosen for mounting. A basement with a short reach to a side wall keeps it down, because the vent and gas runs stay short.',
       },
       {
         q: 'Is my house in Evanston a good fit for tankless?',

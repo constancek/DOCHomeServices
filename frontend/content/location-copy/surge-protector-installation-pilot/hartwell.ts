@@ -8,7 +8,7 @@ export const hartwell: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant in Hartwell have a surge protector installed?',
-      a: 'A tenant can’t book it directly. The device connects inside the building’s breaker box, so the landlord or manager approves and schedules it. Under Ohio’s ORC 5321.04 (A)(4), landlords have to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases. Strip protectors are always yours to pick.',
+      a: 'A tenant can’t book it directly. The device connects inside the building’s breaker box, so the landlord or manager approves and schedules it, and under Ohio’s ORC 5321.04 (A)(4), landlords have to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases. Strip protectors plug into the wall rather than the panel, so those are always yours to pick.',
     },
     {
       q: 'I own a small apartment building in Hartwell. Does one surge protector cover every unit?',
@@ -31,11 +31,11 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Hartwell',
-        body: 'Most people renting in Hartwell can skip us. If your apartment holds a TV, a computer and a router worth guarding, a few good strip protectors are the right spend, and we’ll tell you that ourselves. A breaker-box device belongs with the owner of a house or building that runs central air, gas furnaces, appliances with boards inside and plenty of connected gadgets, with strips still on the TVs. Owners should know that flicker and frequent trips may point to a loose connection or a worn box rather than surges, and we check for that before any surge device. Toss any strip that has absorbed a heavy surge.',
+        body: 'Most people renting in Hartwell can skip us. If your apartment holds a TV, a computer and a router worth guarding, a few good strip protectors are the right spend, and we’ll tell you that ourselves. A breaker-box device belongs with the owner of a house or building that runs central air, gas furnaces, appliances with boards inside and plenty of connected gadgets, with strips still on the TVs. Owners should know that flicker and frequent trips may point to a loose connection or a worn box rather than surges, and we check for that before any surge device. Whatever protection you rely on, toss any strip that has absorbed a heavy surge, since it may no longer be guarding anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Hartwell',
-        body: 'A protector needs room at the breaker box and has to land close to where the service enters the building. If the box is crowded, worn or too old for the job, we recommend replacing it first, and the owner makes that call. Wiring meets code and the manufacturer’s sheet. In Cincinnati neighborhoods, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, and we file the permit and meet their inspector.',
+        body: 'A protector needs room at the breaker box and has to land close to where the service enters the building, so the box itself gets a look first. If it is crowded, worn or too old for the job, we recommend replacing it first, and the owner makes that call. The wiring meets code and the manufacturer’s sheet, and in Cincinnati neighborhoods, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, so we file the permit and meet their inspector.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Hartwell Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Will a surge protector at the panel protect tenants’ electronics?',
-        a: 'It guards against surges arriving on the building’s service, the ones that wreck a whole row of appliances together. It does less for a spike from a motor starting inside a unit and nothing for surges riding cable or internet wiring, so tenants should keep strip protectors on their own electronics.',
+        a: 'Partly. It guards against surges arriving on the building’s service, the ones that wreck a whole row of appliances together. It does less for a spike from a motor starting inside a unit and nothing for surges riding cable or internet wiring, which is why tenants should still keep strip protectors on their own electronics.',
       },
       {
         q: 'Can a building owner install a surge protector without an electrician?',

@@ -27,7 +27,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Ross',
-        body: 'In Ross, lighting falls into two camps. Fixtures fastened to the house, such as entry lamps, a rear-corner floodlight and motion heads over the drive, are line-voltage. Yard fixtures are low-voltage, fed by a 12-volt transformer, and include driveway markers, path lights, tree uplights and deck lights. Each one needs a wet-location listing, because indoor hardware left out in Butler County weather gives up within a season or two. We use LED, which costs less to run. If something stops lighting, check the bulb, the breaker and the timer or photocell first.',
+        body: 'In Ross, lighting falls into two camps. Fixtures fastened to the house, such as entry lamps, a rear-corner floodlight and motion heads over the drive, are line-voltage. Yard fixtures are low-voltage, fed by a 12-volt transformer, and include driveway markers, path lights, tree uplights and deck lights. Whichever camp a fixture is in, it needs a wet-location listing, because indoor hardware left out in Butler County weather gives up within a season or two. We use LED throughout, which costs less to run. If something stops lighting, check the bulb, the breaker and the timer or photocell first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Ross',
@@ -35,7 +35,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Ross',
-        body: 'Wiring here must withstand about 100 nights a year at or below freezing, per NOAA. We use outdoor-rated cable, sealed splices and GFCI protection, adding a dedicated circuit when a long drive or a big yard needs it. The Great Miami River borders the southeast side, and flash flooding struck the township in March 2026, so any fixture or transformer that sat in water stays off until tested. We handle the permit.',
+        body: 'Wiring here must withstand about 100 nights a year at or below freezing, per NOAA, so we use outdoor-rated cable, sealed splices and GFCI protection, adding a dedicated circuit when a long drive or a big yard needs it. Water is the other risk. The Great Miami River borders the southeast side, and flash flooding struck the township in March 2026, so any fixture or transformer that sat in water stays off until tested. Whatever the job turns out to be, we handle the permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to light a yard and driveway in Ross?',
-        a: 'The number and type of fixtures set most of it, along with whether they are line-voltage or low-voltage, the distance from the panel, and any trenching or new circuit. Bigger lots mean longer runs. You get a flat-rate quote before work, and qualifying homeowners can finance it.',
+        a: 'The number and type of fixtures set most of it, along with whether they are line-voltage or low-voltage, the distance from the panel, and any trenching or new circuit. Lot size matters through that distance, since bigger lots mean longer runs. You get a flat-rate quote before work, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long should I expect outdoor lighting work in Ross to take?',

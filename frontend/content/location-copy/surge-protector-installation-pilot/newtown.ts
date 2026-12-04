@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'A house from the 1980s or 1990s is the usual setting for surge protection in Newtown, where Census figures put the median home at 1989, though about one in five were built before 1940. The newer houses hold central air, furnaces with control boards and kitchens full of electronics, while some older ones near Main Street have tight panels. More than a third of households rent. The panel gets opened before any talk of devices, strips get recommended when they’re enough, and the price is settled up front.',
+    'A house from the 1980s or 1990s is the usual setting for surge protection in Newtown, where Census figures put the median home at 1989, though about one in five were built before 1940. The newer houses hold central air, furnaces with control boards and kitchens full of electronics, while some older ones near Main Street have tight panels with little room left. More than a third of households rent. In every case the panel gets opened before any talk of devices, strips get recommended when they’re enough, and the price is settled up front.',
   commonIntro:
     'Here are the signs that most often lead to a panel check in Newtown.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Newtown',
-        body: 'Placement comes first, since the protector has to sit on the panel where there’s space for it. A panel that’s packed or past its best gets sorted before anything is added, and replacing it is your choice. Everything follows the electrical code and the device maker’s instructions. Where a permit is required in Newtown, we pull it and arrange the inspection, so you don’t have to chase the paperwork.',
+        body: 'Placement comes first, since the protector has to sit on the panel where there’s space for it. A panel that’s packed or past its best gets sorted before anything is added to it, though replacing it is your choice. The install itself follows the electrical code and the device maker’s instructions, and where a permit is required in Newtown, we pull it and arrange the inspection, so you don’t have to chase the paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Surge Protection',

@@ -16,7 +16,7 @@ export const fairfax: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Fairfax, so who books wired patio lights?',
-      a: 'The landlord or manager books it, and the owner has to approve wired lighting. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the electrical fixtures they supply in good and safe working order. We install lights, not leases, so hand your list to the owner.',
+      a: 'The landlord or manager books it, because the owner has to approve wired lighting on the house. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the electrical fixtures they supply in good and safe working order, so once patio lights are wired in, keeping them working falls to the owner. We install lights, not leases, so hand your list of fixtures to the owner and let them book the work.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who hear how your family uses the porch and yard before choosing a lamp. Each new run starts at a GFCI on outdoor-rated cable, each fixture suits its spot, and one price is agreed first.',
+      'Our licensed electricians hear how your family uses the porch and yard before choosing a lamp. Each new run starts at a GFCI on outdoor-rated cable, each fixture suits its spot, and one price is agreed first.',
     sharedFaqs: [
       {
         q: 'How much does patio lighting cost in Fairfax?',
@@ -52,7 +52,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'How long does a patio lighting job in Fairfax take?',
-        a: 'Most patio installs are done in a single day. When new cable has to leave the house, a soffit panel may come down or a thin strip of lawn may open, and we show you where first. Mounting lamps on a working outdoor circuit stays tidy.',
+        a: 'Most patio installs are done in a single day. When new cable has to leave the house, a soffit panel may come down or a thin strip of lawn may open, and we show you where first. If a working outdoor circuit is already in place, mounting lamps on it keeps the job tidy.',
       },
       {
         q: 'How do you keep patio lights safe in the rain in Fairfax?',

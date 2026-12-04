@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Most river-town houses in Ludlow date from before 1940, and their ceilings shape any recessed lighting job. Census figures put the median house at 1938, with most built in 1939 or earlier, many Victorian or early 1900s. Expect lath and plaster, rooms designed around a single center light, and a shallow pocket under the roof above the second floor. Houses built since 2000 open up easier. We pencil every can location on the ceiling and fix a flat price before cutting.',
+    'Most river-town houses in Ludlow date from before 1940, and their ceilings shape any recessed lighting job. Census figures put the median house at 1938, with most built in 1939 or earlier, many Victorian or early 1900s. Expect lath and plaster, rooms designed around a single center light, and a shallow pocket under the roof above the second floor. Houses built since 2000 open up easier. Old or new, we pencil every can location on the ceiling and fix a flat price before cutting.',
   commonIntro:
     'Plaster ceilings dominate the older blocks of Ludlow, and these four jobs come up most:',
   localFaqs: [
@@ -31,15 +31,15 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Ludlow',
-        body: 'In Ludlow, older rooms were laid out for one ceiling globe and a few lamps, so corners sink into shadow and counters go dim. Check a new bulb, the wall switch, the breaker and whether your dimmer is LED-rated. If the room is still gloomy, we study the space and the plaster, map where light should fall, select the housing, wire it, set each can and test. Leave too much distance between cans and dark islands appear, and crowd them and the room looks bleached. We recommend a count based on how you use the room.',
+        body: 'In Ludlow, older rooms were laid out for one ceiling globe and a few lamps, so corners sink into shadow and counters go dim. Before calling, check a new bulb, the wall switch, the breaker and whether your dimmer is LED-rated. If the room is still gloomy after that, we study the space and the plaster, map where light should fall, select the housing, wire it, set each can and test. Spacing is where recessed light goes right or wrong: leave too much distance between cans and dark islands appear, crowd them and the room looks bleached. So we recommend a count based on how you use the room.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Ludlow',
-        body: 'Victorian plaster in Ludlow needs scoring and slow cuts so cracks stop at the trim. On the top floor, the cavity under the roof may be shallow and loaded with loose insulation, so each can must carry an IC rating. A fire-rated ceiling is never opened without a plan to keep its rating. New lights usually get a new circuit or a load calculation on the existing one, and older wiring is protected as we work. A ceiling already open for remodeling is far simpler. We pull the permit where one is needed.',
+        body: 'Victorian plaster in Ludlow needs scoring and slow cuts so cracks stop at the trim. On the top floor, the cavity under the roof may be shallow and loaded with loose insulation, so each can there must carry an IC rating, and a fire-rated ceiling is never opened without a plan to keep its rating. New lights usually get a new circuit or a load calculation on the existing one, and older wiring is protected as we work. If a ceiling is already open for remodeling, the whole job is far simpler. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Ludlow',
-        body: 'In a kitchen in Ludlow, LED cans light the counters evenly while drawing far less power than incandescent bulbs, and they last many years. A tall stairwell in an older house finally gets light in its corners. Hallways get a steady run of light from door to door. Bathrooms get a damp-listed trim. In a finished basement, the room stays bright and open with nothing hanging down.',
+        body: 'In a kitchen in Ludlow, LED cans light the counters evenly while drawing far less power than incandescent bulbs, and they last many years. The same fixtures solve problems elsewhere in the house: a tall stairwell in an older home finally gets light into its corners, and a hallway gets a steady run of light from door to door. Bathrooms take the cans with a damp-listed trim, and in a finished basement they keep the room bright and open with nothing hanging down.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of recessed lights in Ludlow?',
-        a: 'Once the layout is set, the figure follows the can count, how reachable the cavity is and how much wiring runs. It’s one flat rate up front. A ceiling already opened for remodeling costs less than finished plaster, and qualifying homeowners can finance.',
+        a: 'Once the layout is set, the figure follows the can count, how reachable the cavity is and how much wiring runs, and all of that rolls into one flat rate you see up front. A ceiling already opened for remodeling costs less than finished plaster, since there is nothing to cut and patch, and qualifying homeowners can finance.',
       },
       {
         q: 'Can a bathroom in an older house in Ludlow have recessed lights?',

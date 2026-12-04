@@ -33,11 +33,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Avondale',
-        body: 'After wind or a falling limb is when most owners in Avondale call us about a mast. A branch lying across the overhead drop pulls the pipe sideways, since the mast buckles well before the pole. Months of gusts can do the same, only slower. It turns serious when the flashing at the roof splits or the clamp on the drop works free, because rain then runs inside toward the meters and Duke won’t restore power until the entrance is sound. Storm damage on the owner’s side is a matter for the property insurer, not the utility. Afterward, check the mast and meter bank from the sidewalk.',
+        body: 'Most owners in Avondale call us about a mast after wind or a falling limb. A branch lying across the overhead drop pulls the pipe sideways, and the mast buckles well before the pole does, while months of gusts can bend it the same way, only slower. It turns serious when the flashing at the roof splits or the clamp on the drop works free, because rain then runs inside toward the meters, and Duke won’t restore power until the entrance is sound. Storm damage on the owner’s side is a matter for the property insurer, not the utility, so once the weather passes, check the mast and meter bank from the sidewalk.',
       },
       {
         title: 'The Utility’s Side and Yours in Avondale',
-        body: 'Duke Energy Ohio’s wires run from the pole to the bracket on the building, and Duke owns the meters. Everything on the building side of that bracket, from the mast pipe and weatherhead through the riser and its conductors to the meter box, is the owner’s. Duke cuts power, we finish the repair in a single day on most jobs, an inspector checks it and Duke turns the building back on. Booking the permit early keeps outages short.',
+        body: 'Duke Energy Ohio’s wires run from the pole to the bracket on the building, and Duke owns the meters. Everything on the building side of that bracket, from the mast pipe and weatherhead through the riser and its conductors to the meter box, is the owner’s. Duke cuts power, we finish the repair in a single day on most jobs, an inspector checks it and Duke turns the building back on. Since the inspection is the step that can hold things up, booking the permit early keeps the outage short.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Can a storm damage the mast on a brick building?',
-        a: 'Yes. Solid walls don’t help much when a branch snags the overhead wires, because all of that force lands on the mast. Wind also loosens the straps and roof seal over the years. Once water slips past them, it heads down to the meters.',
+        a: 'Yes. Solid walls don’t help much when a branch snags the overhead wires, because all of that force lands on the mast. Weather also does slower damage, as wind loosens the straps and roof seal over the years, and once water slips past them it heads down to the meters.',
       },
     ],
   },

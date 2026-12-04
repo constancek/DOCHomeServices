@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'The houses in Bellevue run far older than Campbell County overall. Census figures give a median build year of 1938, and close to two thirds of homes went up in 1939 or earlier. Lots of them have the mast passing right through the roof, so a worn flashing collar sends rain into the attic framing and along the conduit to the meter. Seven in ten households own their home. Our visit covers the weatherhead, roof seal, riser and meter base, and the price is agreed before work.',
+    'The houses in Bellevue run far older than Campbell County overall. Census figures give a median build year of 1938, and close to two thirds of homes went up in 1939 or earlier. Lots of them have the mast passing right through the roof, so a worn flashing collar sends rain into the attic framing and along the conduit to the meter. Seven in ten households own their home here, and for owner and landlord alike, our visit covers the weatherhead, roof seal, riser and meter base, with the price agreed before work.',
   emergencyParagraph:
     'Phone us when a falling branch has bent the mast flat against the shingles, the weatherhead is popping or half the house has lost its lights. Stay several steps back from any downed wire, assume it’s energized and report it to Duke Energy Kentucky. In Bellevue, we take on house-side repairs the same day on most calls, weekends included.',
   commonIntro:

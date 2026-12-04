@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley is two kinds of tune-up. Census figures show 47.7% of homes here were built in 1939 or earlier, and those bungalows got their air conditioning later, with an attic air handler and a condenser crowded beside the driveway. The other side is newer apartment buildings near Oakley Station and Madison Road, where the landlord or building manager books the visit. Townhouses and newer infill land in between with a plain coil and drain service. The price is set first, and a healthy AC hears so.',
+    'Oakley is two kinds of tune-up. Census figures show 47.7% of homes here were built in 1939 or earlier, and those bungalows got their air conditioning later, with an attic air handler and a condenser crowded beside the driveway. The other side is newer apartment buildings near Oakley Station and Madison Road, where the landlord or building manager books the visit. Townhouses and newer infill land in between with a plain coil and drain service. Whichever kind you have, the price is set first, and if the AC turns out healthy, we tell you so.',
   commonIntro:
     'For bungalow owners and building managers in Oakley, the first hint is usually one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Money spent on a spring visit comes back when no paperwork survives for the AC, when you got the keys this year, when the drain has spilled once, or when a fresh buzz starts each time the compressor kicks on. Owners of a full apartment block near Oakley Station get the most from it, since every unit is covered in one round. Pass on it if our sticker from last spring is still on the unit and nothing sounds different. Warm air or iced lines go to AC Repair. A system we have already written off deserves that money put toward AC Installation & Replacement.',
+        body: 'Money spent on a spring visit comes back when no paperwork survives for the AC, when you got the keys this year, when the drain has spilled once, or when a fresh buzz starts each time the compressor kicks on. Owners of a full apartment block near Oakley Station get the most from it, since every unit is covered in one round. Pass on it if our sticker from last spring is still on the unit and nothing sounds different. A tune-up also isn’t the fix for every problem: warm air or iced lines go to AC Repair, and a system we have already written off deserves that money put toward AC Installation & Replacement.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Oakley',
@@ -40,7 +40,7 @@ export const oakley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Book AC Maintenance With Us',
     whyParagraph:
-      'From attic air handlers in prewar bungalows to closet units near Oakley Station, we know the work here. Each technician is licensed, insured, drug-tested and background-checked, and if we don’t make it right, you don’t pay.',
+      'From attic air handlers in prewar bungalows to closet units near Oakley Station, we know the AC work here, and every technician who does it is licensed, insured, drug-tested and background-checked. If we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What sets the price of an AC tune-up in Oakley?',
@@ -52,7 +52,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Is there AC maintenance I can do between visits?',
-        a: 'Grey filters are yours to swap, and thermostat batteries too. Rake mulch and grass a stride back from the condenser and lift rugs and toy bins off the floor grilles. Our side of the line starts at the outdoor cabinet screws and the copper tubing; leave both to the technician.',
+        a: 'Gray filters are yours to swap, and thermostat batteries too. Outside, rake mulch and grass a stride back from the condenser, and inside, lift rugs and toy bins off the floor grilles so air moves freely. Our side of the line starts at the outdoor cabinet screws and the copper tubing; leave both to the technician.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const springdale: LocationServiceCopy = {
   localParagraph:
     'Around Springdale, a plumbing repair visit usually means a house from the 1960s or 1970s still running its first-generation fixtures. Census figures place the median home at 1971, with about half built across those twenty years, so tub spouts, shower stems and toilet innards tend to fail first. Roughly four households in ten rent, many in big apartment complexes, and those requests reach us through owners and managers. We pinpoint what wore out, explain it plainly and quote a flat rate before starting.',
   emergencyParagraph:
-    'If a washer hose bursts or a toilet spills over in a second-floor apartment, water drains into the unit underneath and every hour adds to the bill. Puddled floors are dangerous for elderly relatives. Close the main. Lines along exterior walls can freeze once nights hold below freezing. We take care of most calls that day, weekends too.',
+    'If a washer hose bursts or a toilet spills over in a second-floor apartment, water drains into the unit underneath and every hour adds to the bill, while puddled floors are dangerous for elderly relatives. Close the main first. In winter, lines along exterior walls can freeze once nights hold below freezing. We take care of most calls that day, weekends too.',
   commonIntro:
     'Across the 1960s and 1970s houses and apartment complexes of Springdale, these are the warnings that bring us out most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'Who handles a running toilet in my rented apartment in Springdale?',
-      a: 'That falls to whoever owns the complex. Ohio’s landlord statute, ORC 5321.04 (A)(4), says the plumbing fixtures a landlord provides must be kept in good and safe working order. Email or write the office describing the toilet. Leases are not our trade, plumbing is, so the manager calls us and signs off.',
+      a: 'That falls to whoever owns the complex. Ohio’s landlord statute, ORC 5321.04 (A)(4), says the plumbing fixtures a landlord provides must be kept in good and safe working order, and a running toilet is one of those fixtures. Email or write the office describing the toilet so the request is on record. Leases are not our trade, plumbing is, so the usual path is that the manager calls us and signs off on the repair.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Springdale',
-        body: 'A lone weak faucet usually has a gummed aerator, and a rinse clears it. Weak flow across the house or unit points to the line feeding it. A sink that blocks up monthly may have a worn trap, or the blockage sits further along the drain. We sort out which, steady any pressure that swings and schedule check-up visits for owners with several units, so the repair holds.',
+        body: 'A lone weak faucet usually has a gummed aerator, and a rinse clears it. When flow is weak across the whole house or unit, the problem points back to the line feeding it. A sink that blocks up monthly needs similar sorting, since it may have a worn trap, or the blockage sits further along the drain. We sort out which, steady any pressure that swings and schedule check-up visits for owners with several units, so the repair holds.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who look into why a fixture or valve gave out and explain it before any work. In Springdale, owners okay a flat rate first, and most repairs finish that day in a single trip.',
+      'Our licensed plumbers look into why a fixture or valve gave out and explain it before any work. In Springdale, owners okay a flat rate first, and most repairs finish that day in a single trip.',
     sharedFaqs: [
       {
         q: 'What jobs fall under plumbing repair in Springdale?',

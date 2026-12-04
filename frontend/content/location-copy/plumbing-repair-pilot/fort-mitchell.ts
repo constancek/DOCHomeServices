@@ -4,7 +4,7 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'In Fort Mitchell, our plumbers divide their time between older single homes and modest apartment buildings. Census numbers give a median build year of 1971, with roughly four homes in ten finished before 1960 and about as many rented. Inside those older houses, worn compression stems, tank parts and tub valves cause the grief. Inside apartments, a leak upstairs often surfaces in the ceiling below. Owners, landlords and tenants can all use this page, with tenants contacting management first. Our plumber finds the fault, then agrees a firm price.',
   emergencyParagraph:
-    'Once a connector bursts or a tank spills over, water travels quickly into the ceiling or flooring underneath, and each hour widens the mess. Turn the main valve off, and keep grandparents away from slick floors. When nights slip below freezing, lines running through exterior walls become vulnerable. Most visits wrap up that day, Saturdays and Sundays included.',
+    'Once a connector bursts or a tank spills over, water travels quickly into the ceiling or flooring underneath, and each hour widens the mess, so turn the main valve off and keep grandparents away from slick floors. Freezing nights bring a second risk, since lines running through exterior walls become vulnerable once temperatures slip below freezing. Most visits wrap up that day, Saturdays and Sundays included.',
   commonIntro:
     'Around the houses and apartment buildings of Fort Mitchell, these four warnings prompt most calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Fort Mitchell',
-        body: 'Taps and toilets keep our Kenton County plumbers busiest around Fort Mitchell. Many older homes still rely on compression faucets and tub valves that chew through washers and seats, alongside toilets whose flappers and ballcocks finally quit. Certain fixtures merit rebuilding, others replacing, and our plumber quotes each. Inside apartment buildings, failed wax rings and shower cartridges top the list. Sluggish basins plus dishwasher and laundry hookups fill the remainder. Typically one appointment wraps it up, and you learn what failed plus how to prevent a repeat.',
+        body: 'Taps and toilets keep our Kenton County plumbers busiest around Fort Mitchell. Many older homes still rely on compression faucets and tub valves that chew through washers and seats, alongside toilets whose flappers and ballcocks finally quit, and since some of those fixtures merit rebuilding while others are better replaced, our plumber quotes each one. Inside apartment buildings, failed wax rings and shower cartridges top the list instead. Sluggish basins plus dishwasher and laundry hookups fill the remainder. Typically one appointment wraps it up, and before leaving, the plumber tells you what failed and how to prevent a repeat.',
       },
       {
         title: 'Plumbing Leak Repair in Fort Mitchell',
@@ -37,7 +37,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Fort Mitchell',
-        body: 'Should a lone spout weaken, unscrew its tip screen and rinse it. Should the whole house weaken, the incoming service is suspect, and our plumber tracks it down. Repeat clogs may stall at the trap or further along, and both get checked so they stay cleared. Pressure balancing plus periodic checkups catch small issues early, and repairs aimed at causes stay fixed.',
+        body: 'If a lone spout weakens, unscrew its tip screen and rinse it, but if the whole house weakens, the incoming service is suspect, and our plumber tracks down where. Repeat clogs may stall at the trap or further along the line, so we check both and they stay cleared. Pressure balancing plus periodic checkups catch small issues early, and because our repairs aim at causes, they stay fixed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What plumbing problems can your team repair around Fort Mitchell?',
-        a: 'Toilets, faucets, basins, tub and shower valves, sluggish drains, weak or erratic pressure, concealed leaks, and dishwasher or laundry connections, whether in single homes or apartment units. Burst lines, sewer laterals and repiping fall under separate services, and the plumber explains if a visit uncovers one.',
+        a: 'We repair toilets, faucets, basins, tub and shower valves, sluggish drains, weak or erratic pressure, concealed leaks, and dishwasher or laundry connections, in single homes and apartment units alike. Burst lines, sewer laterals and repiping fall under separate services, so if a visit uncovers one of those, the plumber explains what was found and how that work is handled.',
       },
       {
         q: 'How do you charge for a plumbing repair around Fort Mitchell?',

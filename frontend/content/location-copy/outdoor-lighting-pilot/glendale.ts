@@ -16,7 +16,7 @@ export const glendale: LocationServiceCopy = {
     },
     {
       q: 'Who handles outdoor lighting at a rented house in Glendale?',
-      a: 'Your landlord. In Ohio, ORC 5321.04 (A)(4) obliges the owner to keep any electrical fixture they provide in good and safe working order, so a failed porch or garden light goes to them in writing. Tenants may change bulbs, while new fixtures and circuits wait for the owner’s approval and booking. Our trade is wiring, and leases stay yours.',
+      a: 'Your landlord. In Ohio, ORC 5321.04 (A)(4) obliges the owner to keep any electrical fixture they provide in good and safe working order, so a failed porch or garden light goes to them in writing. Tenants may change bulbs, while new fixtures and circuits wait for the owner’s approval and booking. We handle the wiring once the owner books it, and the lease itself stays between you and them.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Glendale',
-        body: 'On houses this old, line-voltage work means the porch lantern, lights at the side and back doors and a carriage-house fixture, each wired back through walls that were never built for it. Low-voltage lighting goes in the grounds on a 12-volt transformer, with path lights along the front walk, step lights at the porch and uplights in the trees. Outdoors, every fixture needs a wet-location rating, because indoor ones fail in a season or two. LED fixtures use less power, which matters on old circuits. If a porch light stops working, try a new bulb, the switch and the breaker first.',
+        body: 'On houses this old, line-voltage work means the porch lantern, lights at the side and back doors and a carriage-house fixture, each wired back through walls that were never built for it. Low-voltage lighting goes in the grounds on a 12-volt transformer, with path lights along the front walk, step lights at the porch and uplights in the trees. Whichever kind it is, every outdoor fixture needs a wet-location rating, because indoor ones fail in a season or two, and LED fixtures earn their place by using less power, which matters on old circuits. If a porch light stops working, try a new bulb, the switch and the breaker first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Glendale',
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install outdoor lighting in Glendale?',
-        a: 'Most projects are done within one day. A new porch lantern and path lights along the front walk usually fit. Lighting a whole wooded lot, fishing new wire through an old house or adding a circuit can take longer, and the quote spells that out.',
+        a: 'Most projects are done within one day, and a new porch lantern and path lights along the front walk usually fit inside it. Lighting a whole wooded lot, fishing new wire through an old house or adding a circuit can take longer, and the quote spells that out.',
       },
       {
         q: 'Is low-voltage lighting better for the trees and gardens in Glendale?',

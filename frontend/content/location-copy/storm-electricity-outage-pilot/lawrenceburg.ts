@@ -14,7 +14,7 @@ export const lawrenceburg: LocationServiceCopy = {
     },
     {
       q: 'Do older buildings downtown in Lawrenceburg need anything extra after storm damage?',
-      a: 'The electrical repair is the same, but downtown sits in a National Register district and the city has its own Historic Preservation Commission. We don’t assume which buildings it reviews, so for exterior work on an older downtown building we check with the city first, then file the permit.',
+      a: 'The electrical repair is the same, but downtown sits in a National Register district and the city has its own Historic Preservation Commission, which can add a step. We don’t assume which buildings it reviews, so for exterior work on an older downtown building we check with the city first, then file the permit.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Lawrenceburg',
-        body: 'A main breaker that trips a second time should be left alone, since every reset sends fault current through gear the storm may have hurt. Wires on the ground call for even more care. Take each one as live, keep the kids and pets inside, and leave the limb resting on it where it fell, while 911 and the utility handle it. A portable generator only runs outdoors, far from openings, with appliances plugged into it directly. Without a transfer switch, connecting it to a socket or the panel feeds power back to the street, where a lineworker could die. Call us about the meter or mast before the cleanup.',
+        body: 'A main breaker that trips a second time should be left alone, since every reset sends fault current through gear the storm may have hurt. Wires on the ground call for even more care than a tripping breaker. Treat each one as live, keep the kids and pets inside, and leave the limb resting on it where it fell, while 911 and the utility handle it. A portable generator brings its own danger: it only runs outdoors, far from openings, with appliances plugged into it directly. Without a transfer switch, connecting it to a socket or the panel feeds power back to the street, where a lineworker could die. Once the lines are safe, call us about the meter or mast before the cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Lawrenceburg',
@@ -50,7 +50,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer need after storm damage in Lawrenceburg?',
-        a: 'An adjuster’s first questions are usually about evidence, so we photograph the damage before work starts and itemise the invoice afterward. Storm harm to the owner’s equipment goes through your homeowner’s or landlord’s insurance, not the utility, and the terms of the policy decide what is paid. Qualifying homeowners can use financing.',
+        a: 'An adjuster’s first questions are usually about evidence, so we photograph the damage before work starts and itemize the invoice afterward. Storm harm to the owner’s equipment goes through your homeowner’s or landlord’s insurance, not the utility, and the terms of the policy decide what is paid. For whatever the policy leaves, qualifying homeowners can use financing.',
       },
       {
         q: 'How soon can you come out to Lawrenceburg after a storm?',

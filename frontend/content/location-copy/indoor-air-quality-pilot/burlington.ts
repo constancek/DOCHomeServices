@@ -8,7 +8,7 @@ export const burlington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our house in Burlington is only a few years old. Why does it feel stuffy?',
-      a: 'Newer houses are built to keep air in, and that works on stale air, cooking smells and moisture as well as heat. Without fresh air coming through, they build up. The test shows whether a ventilation improvement would help or whether longer runs of the bath and range fans will do.',
+      a: 'Newer houses are built to keep air in, and that works on stale air, cooking smells and moisture just as it does on heat, so without fresh air coming through, all three build up indoors. The test shows whether a ventilation improvement would help or whether running the bath and range fans longer will do.',
     },
     {
       q: 'We rent an apartment in Burlington and the air is stale. Who fixes that?',
@@ -40,7 +40,7 @@ export const burlington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Around Burlington, the job is tight newer houses in Boone County subdivisions that trap stale air. Our people are licensed and insured, each one cleared by a background check and a drug test, and you okay a flat price first.',
+      'Around Burlington, the job is mostly tight newer houses in Boone County subdivisions that trap stale air, and the people we send to fix that are licensed and insured, each one cleared by a background check and a drug test. You okay a flat price before anything starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix the air in a house in Burlington?',
@@ -48,11 +48,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'What are common signs that indoor air is poor?',
-        a: 'Allergies that are worse indoors, a stuffiness that never lifts, dust that returns fast, fog on the inside of windows, and dry winter air with static shocks. In a newer house, the fogged glass and lingering smells usually mean the air isn’t being exchanged.',
+        a: 'The usual signs are allergies that are worse indoors, a stuffiness that never lifts, dust that settles back fast, fog on the inside of windows, and dry winter air that brings static shocks. Each one points somewhere different. In a newer house, the fogged glass and lingering smells usually mean the air isn’t being exchanged, so moisture and odors stay inside with you instead of being swapped for fresh air.',
       },
       {
         q: 'How often should the HVAC filter be changed?',
-        a: 'When it looks dirty, which comes sooner with pets and in the stretches when the system runs hardest. Pull it and hold it to a light. A quick look at the start of each heating and cooling season, and any time dust seems worse, keeps you ahead of it.',
+        a: 'Change it when it looks dirty, which comes sooner with pets and in the stretches when the system runs hardest. The easy test is to pull it and hold it to a light. A quick look at the start of each heating and cooling season, and any time dust seems worse, keeps you ahead of it.',
       },
     ],
   },

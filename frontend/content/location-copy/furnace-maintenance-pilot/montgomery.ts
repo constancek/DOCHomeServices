@@ -27,7 +27,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Montgomery',
-        body: 'In a finished basement the furnace usually sits behind a louvered door with storage creeping toward it, so we clear a path, put down drop cloths and work from the front. The filter is pulled and, if gray, replaced. We inspect the blower motor and scrub the wheel. Your thermostat gets a heat call while we watch the inducer, igniter and burners come on in sequence. Loose terminals are tightened, and the high limit, pressure switch and flame sensor are each proven. Then the heat exchanger gets a crack inspection and the vent pipe gets traced outside. A full cycle confirms it. Repairs wait for your yes.',
+        body: 'In a finished basement the furnace usually sits behind a louvered door with storage creeping toward it, so we clear a path, put down drop cloths and work from the front. The filter is pulled and replaced if it has gone gray, then we inspect the blower motor and scrub the wheel. Your thermostat gets a heat call while we watch the inducer, igniter and burners come on in sequence, and once that order checks out, loose terminals are tightened and the high limit, pressure switch and flame sensor are each proven. The heat exchanger then gets a crack inspection, the vent pipe gets traced outside, and a full cycle confirms the work. Any repair waits for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Montgomery',
-        body: 'Gas runs most furnaces in Montgomery. That visit means burners cleared of rust flakes and dust, the igniter and flame sensor checked, the gas fitting leak-tested, and the heat exchanger and vent looked over. Electric furnaces are fewer, and the electric count here also includes heat pumps. Those get their heating elements, sequencers and wiring tested and their airflow checked. The flat price comes before either.',
+        body: 'Gas runs most furnaces in Montgomery, so most of our visits here mean burners cleared of rust flakes and dust, the igniter and flame sensor checked, the gas fitting leak-tested, and the heat exchanger and vent looked over. Electric furnaces are fewer, and the electric count here also includes heat pumps. On those we test the heating elements, sequencers and wiring and check the airflow. Whichever type you have, the flat price comes before any of that work starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Montgomery?',
-        a: 'One flat price, given before we start. Gas or electric matters, and so does the route to the furnace; behind a closet door in a finished basement takes a little longer than an open utility room. Any worn part we find gets a separate price and your decision. Weekends carry no overtime.',
+        a: 'One flat price, given before we start. Gas or electric matters, and so does the route to the furnace, since one behind a closet door in a finished basement takes a little longer than an open utility room. Any worn part we find gets a separate price and your decision. Weekends carry no overtime.',
       },
       {
         q: 'What time of year is best for a furnace tune-up in Montgomery?',

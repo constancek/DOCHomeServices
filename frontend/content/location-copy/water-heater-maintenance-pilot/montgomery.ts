@@ -27,20 +27,20 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Montgomery',
-        body: 'Sediment is the main target in a 1970s basement in Montgomery. Minerals drop out of the supply and coat the tank floor, so the burner or elements heat a layer of grit first. We drain and flush until the water runs clear. The anode rod comes next; it wears away by design to protect the tank, and once it’s down to the core wire we price a replacement. The relief valve gets tested and its discharge pipe inspected. Gas units: burner, pilot, vent and gas connection. Electric: elements and thermostats. The shutoff gets tried. Repairs are quoted, never done without a yes.',
+        body: 'Sediment is the main target in a 1970s basement in Montgomery. Minerals drop out of the supply and coat the tank floor, so the burner or elements heat a layer of grit first. We drain and flush until the water runs clear. The anode rod comes next; it wears away by design to protect the tank, and once it’s down to the core wire we price a replacement. The relief valve gets tested and its discharge pipe inspected. On a gas unit we go over the burner, pilot, vent and gas connection, and on an electric one the elements and thermostats, then we try the shutoff to make sure it still works. Anything that needs repair is quoted, and nothing is done without a yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly service is money well spent in Montgomery when the tank still heats but nobody has flushed it, when you’ve bought a house that came with no records, when a rumble is new, or when a listing is coming up. It’s money badly spent on a tank whose body is leaking; replacement is the only fix, and a flush can’t stop the leak. A heater putting out rusty water, or one plainly near retirement, gets the same advice, and we’d steer that money toward its replacement. A handy homeowner can drain a little from the valve between our visits. We advise once a year.',
+        body: 'A yearly service is money well spent in Montgomery when the tank still heats but nobody has flushed it, when you’ve bought a house that came with no records, when a rumble is new, or when a listing is coming up. It’s money badly spent on a tank whose body is leaking; replacement is the only fix, and a flush can’t stop the leak. A heater putting out rusty water, or one plainly near retirement, gets the same advice, and we’d steer that money toward its replacement. Between our visits a handy homeowner can drain a little from the valve, and we advise the full service once a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Montgomery',
-        body: 'The city names Duke Energy as its gas supplier, and gas service is common here. A gas tank gets its burner and vent checked along with the drain and anode rod; an electric tank has its elements and thermostats tested with a meter. Tankless heaters are descaled, which means pumping a cleaning solution around the heat exchanger, and the inlet filter gets cleaned. Tankless comes up when a tank is due for replacement, never as a pitch.',
+        body: 'The city names Duke Energy as its gas supplier, and gas service is common here, so many visits start at a gas tank, where we check the burner and vent along with the drain and anode rod. An electric tank has its elements and thermostats tested with a meter instead. Tankless heaters are descaled, which means pumping a cleaning solution around the heat exchanger, and the inlet filter gets cleaned. Tankless only comes up when a tank is due for replacement, never as a pitch.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Family owned since 1993, we service basement and garage tanks in houses across Montgomery. Licensed and insured technicians, background-checked and drug-tested, with a flat price you approve before any work.',
+      'Family owned since 1993, we service basement and garage tanks in houses across Montgomery. Every technician is licensed, insured, background-checked and drug-tested, and you approve a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'How much is a water heater service in Montgomery?',

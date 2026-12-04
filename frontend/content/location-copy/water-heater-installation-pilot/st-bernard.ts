@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'Water heater installs in St. Bernard split between doubles, apartments and detached houses. Census figures show 17.6% of homes in two-unit buildings, which can mean two tanks side by side in one basement, and a median year built of 1955, so many basements are mid-century with venting and valves from an earlier heater. Owners occupy 63.9% of homes. A repair sometimes beats a new tank, like a thermocouple on a gas heater, and we’ll say so. The flat price is yours to approve before we start.',
   emergencyParagraph:
-    'A tank leaking: close the cold-water valve on top, then shut off the gas or flip the breaker. Gas smell: everyone outside, no switches, no relighting, gas company called from the street. Carbon monoxide alarm: out of the house first. Most tanks are replaced the same day, weekends included, and babies, older relatives and anyone ill shouldn’t be kept waiting.',
+    'If the tank is leaking, close the cold-water valve on top, then shut off the gas or flip the breaker. If you smell gas, get everyone outside, leave the switches alone, don’t try relighting, and call the gas company from the street. When a carbon monoxide alarm sounds, get out of the house first. Most tanks are replaced the same day, weekends included, and babies, older relatives and anyone ill shouldn’t be kept waiting.',
   commonIntro:
     'Doubles, apartment buildings and mid-century houses in St. Bernard all show the same signs when a tank is near its end:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in St. Bernard',
-        body: 'More than half of homes in St. Bernard went up before 1960, so a new heater usually replaces tired valves along with the tank. You get new shutoff and relief valves, fresh water and gas connections, and venting matched to the new unit. Recovery after showers is faster and the temperature steadier. In a double, a sound tank keeps a leak from turning into two households’ problem. Over a finished basement, that matters even more. And the heater is sized for the current household, not whatever went in years ago.',
+        body: 'More than half of homes in St. Bernard went up before 1960, so a new heater usually replaces tired valves along with the tank. You get new shutoff and relief valves, fresh water and gas connections, and venting matched to the new unit, and the result is faster recovery after showers and a steadier temperature. The heater is also sized for the current household, not whatever went in years ago. In a double, a sound tank keeps a leak from turning into two households’ problem, and over a finished basement, that protection matters even more.',
       },
       {
         title: 'Choosing the Right New Water Heater in St. Bernard',
@@ -37,12 +37,12 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in St. Bernard',
-        body: 'You can finance a new water heater in St. Bernard, with an instant credit decision and no prepayment penalties. Since you approve the flat-rate price before we begin, a failed tank can come out the same day rather than after the next paycheck. Owners of doubles replacing both heaters at once can finance the pair together. Ask us when we quote.',
+        body: 'You can finance a new water heater in St. Bernard, with an instant credit decision and no prepayment penalties. Since you approve the flat-rate price before we begin, you know exactly what you are financing, and a failed tank can come out the same day rather than after the next paycheck. Owners of doubles replacing both heaters at once can finance the pair together, so ask about it when we quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Water Heater Installation',
     whyParagraph:
-      'In St. Bernard we install in doubles, apartments and houses, and in a double each heater gets its own price. Licensed, background-checked technicians, no overtime on weekends, and the satisfaction guarantee: we make it right, or you don’t pay.',
+      'In St. Bernard we install in doubles, apartments and houses, and in a double each heater gets its own price. Our technicians are licensed and background-checked, weekends carry no overtime, and the satisfaction guarantee holds: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a new water heater in St. Bernard?',

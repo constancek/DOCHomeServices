@@ -6,10 +6,10 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'In Sedamsville, a broken AC usually comes down to how the cooling was added, not the unit itself. Census figures put 72.8% of homes here at 1939 or earlier, so central air and mini-splits went in long after the houses did, through attics and closets never planned for ducts. Most homes are rented, so a landlord usually approves the work. A replacement inside Cincinnati takes a Buildings & Inspections mechanical permit, and we file it. You hear the cause and the cost before we pick up a tool.',
   emergencyParagraph:
-    'Around Cincinnati, about 21 days in a typical year hit 90 degrees or more, per the National Weather Service, and in Sedamsville’s two-families the top-floor tenants feel it first. Since most homes here are rented, tenant and landlord both hear what failed and what it costs, and we reach most emergency calls on the day they come in, weekends included.',
+    'Around Cincinnati, about 21 days in a typical year hit 90 degrees or more, per the National Weather Service, and in Sedamsville’s two-families the top-floor tenants feel that heat first when the AC quits. Since most homes here are rented, we explain to tenant and landlord alike what failed and what the repair costs, so nobody waits on a second round of phone calls, and we reach most emergency calls on the day they come in, weekends included.',
   relevance: [
     'Sedamsville is a small riverfront neighborhood on Cincinnati’s far west side. Heading west along the Ohio, it comes first, then Riverside, then Sayler Park. Most of its homes are worker cottages and two-families, and nearly three in four went up before 1940.',
-    'Central air was added later through attic or closet ducts, if at all. About two in three homes are rented, so a landlord usually signs off on repairs. Duke Energy Ohio supplies the electricity, and an air conditioner replacement goes through a mechanical permit with the City of Cincinnati Department of Buildings & Inspections. Homes sit on the River Road flats or the steep slope above.',
+    'Homes in Sedamsville sit on the River Road flats or the steep slope above, and central air was added later through attic or closet ducts, if at all. About two in three homes are rented, so a landlord usually signs off on repairs. Duke Energy Ohio supplies the electricity, and an air conditioner replacement goes through a mechanical permit with the City of Cincinnati Department of Buildings & Inspections.',
   ],
   commonIntro:
     'In Sedamsville’s pre-1940 cottages and two-families, most AC trouble traces back to cooling retrofitted into a house built without it:',
@@ -39,7 +39,7 @@ export const sedamsville: LocationServiceCopy = {
       {
         title: 'Emergency AC Repair When It Hits 90 Degrees',
         body: [
-          'On a 90-degree afternoon, older residents and top-floor tenants in Sedamsville’s two-families take the worst of it when the cooling stops. Most calls get same-day service, weekends included, and the landlord hears the price before any work starts.',
+          'On a 90-degree afternoon, older residents and top-floor tenants in Sedamsville’s two-families take the worst of it when the cooling stops, so a dead AC there can’t wait for a convenient week. Most calls get same-day service, weekends included, and the landlord hears the price before any work starts.',
         ],
       },
     ],
@@ -58,7 +58,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace AC in a 1930s House?',
-        body: 'Judge the equipment by its own age, not the house’s. A capacitor or fan motor failure on a unit that hasn’t reached about 10 to 12 years is a sensible repair. An older one needing a compressor usually isn’t, and its replacement takes a mechanical permit from the City of Cincinnati, sometimes with panel work first in a house built before 1940. Either way, your Duke Energy Ohio statement climbs when an AC struggles. Leaky attic ducts, slow refrigerant leaks and a dirty outdoor coil all keep the compressor on longer, and with the power off, a rinse from a garden hose cleans the coil.',
+        body: 'Judge the equipment by its own age, not the house’s. A capacitor or fan motor failure on a unit that hasn’t reached about 10 to 12 years is a sensible repair, while an older one needing a compressor usually isn’t, and its replacement takes a mechanical permit from the City of Cincinnati, sometimes with panel work first in a house built before 1940. Whichever way you go, your Duke Energy Ohio statement climbs when an AC struggles, because leaky attic ducts, slow refrigerant leaks and a dirty outdoor coil all keep the compressor on longer. The coil is the part you can handle: with the power off, a rinse from a garden hose cleans it.',
       },
     ],
     whyTitle: 'Why Sedamsville Residents Call Degree of Comfort',
@@ -67,11 +67,11 @@ export const sedamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Sedamsville?',
-        a: 'We don’t quote before seeing the system, because a capacitor and a compressor are very different jobs, and in an older Sedamsville house the ductwork can be part of the problem. With 65.1% of homes here rented, the owner usually approves the flat price before we start, and there are no overtime charges.',
+        a: 'We don’t quote before seeing the system, because a capacitor and a compressor are very different jobs, and in an older house in Sedamsville the ductwork can be part of the problem. With 65.1% of homes here rented, the owner usually approves the flat price before we start, and there are no overtime charges.',
       },
       {
         q: 'Should I repair or replace the AC in an older Sedamsville home?',
-        a: 'Start with the system’s age. A minor fault on a unit younger than about 10 to 12 years is worth repairing; an older one with a dead compressor should be replaced. In Cincinnati that takes a mechanical permit, and a pre-1940 house may need electrical work before the new unit goes in.',
+        a: 'Start with the system’s age. A minor fault on a unit younger than about 10 to 12 years is worth repairing, while an older one with a dead compressor should be replaced. Replacing brings extra steps here: in Cincinnati that takes a mechanical permit, and a pre-1940 house may need electrical work before the new unit goes in.',
       },
       {
         q: 'Why is my Sedamsville AC blowing warm air?',

@@ -27,20 +27,20 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Pleasant Run',
-        body: 'Start from the room, not the showroom. Bedrooms in 1960s and 1970s houses here are moderate with flat drywall ceilings, so a flush fan with a modest sweep sits clear of heads. Family rooms that run into the kitchen want wider blades. Great rooms added after 2000 frequently soar, and a down rod lowers the blades toward the sofa. Out on a covered deck, buy a model labeled for wet locations. Bedrooms lit only by that single center fixture stay bright if the fan includes its own lamp. Pick the higher airflow rating between similar fans.',
+        body: 'Start from the room, not the showroom. Bedrooms in 1960s and 1970s houses here are moderate with flat drywall ceilings, so a flush fan with a modest sweep sits clear of heads, and if the bedroom is lit only by that single center fixture, a fan with its own lamp keeps it bright. Family rooms that run into the kitchen want wider blades. Great rooms added after 2000 frequently soar, and a down rod lowers the blades toward the sofa. Out on a covered deck, buy a model labeled for wet locations. Whatever the room, pick the higher airflow rating between similar fans.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Pleasant Run',
-        body: 'Owners in Pleasant Run can sort minor gripes with a Phillips driver. Tighten blade screws and hanger hardware, then shift the clip-on weights packed with your fan from blade to blade until it settles. Swap in fresh cells when the handheld stops responding. Confirm the chain setting and the door-side toggle, and nudge the reverse slider each spring and autumn. Our electricians should handle drywall boxes meant only for lamps, any added feed or toggle, a great room nobody can reach, and fans that drone, overheat or flicker bulbs. Recessed lighting is something we install as well.',
+        body: 'Owners in Pleasant Run can sort minor gripes with a Phillips driver. Tighten blade screws and hanger hardware, then shift the clip-on weights packed with your fan from blade to blade until it settles. Swap in fresh cells when the handheld stops responding. Confirm the chain setting and the door-side toggle, and nudge the reverse slider each spring and fall. Bigger problems belong with our electricians: drywall boxes meant only for lamps, any added feed or toggle, a great room nobody can reach, and fans that drone, overheat or flicker bulbs. Recessed lighting is something we install as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Pleasant Run',
-        body: 'Newer great rooms around here let January heat float to the peak while the couch below stays chilly. Choose reverse at the slowest speed. Floor air rises softly, the heat parked overhead eases down past the windows, and the sitting area warms up while the heat pump or gas furnace runs a touch less. Hung on solid framing, it’s safe spinning either way.',
+        body: 'Newer great rooms around here let January heat float to the peak while the couch below stays chilly. The fix is to choose reverse at the slowest speed. Floor air rises softly, the heat parked overhead eases down past the windows, and the sitting area warms up while the heat pump or gas furnace runs a touch less. Hung on solid framing, the fan is safe spinning either way.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians drop the old canopy and study what the box hangs from before anything else. A quarter turn that cures it gets mentioned. Otherwise you get solid bracing, code wiring and even blades for a quoted price.',
+      'Our licensed electricians drop the old canopy and study what the box hangs from before anything else. If a quarter turn on the mount cures the problem, we tell you so; otherwise you get solid bracing, code wiring and even blades for a quoted price.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of a ceiling fan in Pleasant Run?',

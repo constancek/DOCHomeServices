@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has mostly young houses. Census figures put 47.5% of homes at 2000 or newer, and many are attached townhomes, so the furnace is often a builder’s model in a basement or a utility closet. On equipment that new, the tune-up is mostly cleaning and testing: filter, blower, burners, safety switches. Gas runs 48.2% of homes and electricity slightly more, heat pumps counted in. We name the flat price first, and if the furnace is fine, we say so and pack up.',
+    'Cold Spring has mostly young houses. Census figures put 47.5% of homes at 2000 or newer, and many are attached townhomes, so the furnace is often a builder’s model in a basement or a utility closet. On equipment that new, the tune-up is mostly cleaning and testing: filter, blower, burners, safety switches. Fuel splits nearly evenly, with gas in 48.2% of homes and electricity slightly more, heat pumps counted in, so the checklist follows what your house burns. We name the flat price first, and if the furnace is fine, we say so and pack up.',
   commonIntro:
     'Owners living in their own houses and townhomes in Cold Spring tend to call us for these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Cold Spring',
-        body: 'A fresh filter goes in if the old one is loaded. We clean the blower wheel, check the motor, and put the thermostat through heat calls. Wiring gets a tug test at the terminals, and each safety control is proven: high limit, flame rod, pressure switch, plus the condensate drain on newer models. With gas, we watch the igniter light the burners, read the flame, scope the heat exchanger for cracks and confirm the vent pipe is sound to the wall. Closets in townhomes in Cold Spring are snug, so clear a path. The last step is a full heating cycle. Repairs are quoted first and wait for your yes.',
+        body: 'A fresh filter goes in if the old one is loaded, and then we clean the blower wheel, check the motor, and put the thermostat through heat calls. Wiring gets a tug test at the terminals, and each safety control is proven: high limit, flame rod, pressure switch, plus the condensate drain on newer models. On a gas furnace, we also watch the igniter light the burners, read the flame, scope the heat exchanger for cracks and confirm the vent pipe is sound to the wall. Closets in townhomes in Cold Spring are snug, so clearing a path before we arrive helps us reach all of that. The last step is a full heating cycle, and any repairs it turns up are quoted first and wait for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A visit is good value when the furnace has no paper trail, when the house just changed hands, or when something new shows up: a squeal on startup, a rattle in the cabinet, a dusty burning odor that lingers past the first week, or the burners flicking off early. It’s not good value if the furnace was tuned up within the year and behaves. A furnace that has stopped heating belongs with Furnace Repair. Where we’ve already found a cracked heat exchanger, the tune-up money is better saved for a replacement. Heat pump homes need heat pump service. Plan on yearly visits.',
+        body: 'A visit is good value when the furnace has no paper trail, when the house just changed hands, or when something new shows up: a squeal on startup, a rattle in the cabinet, a dusty burning odor that lingers past the first week, or the burners flicking off early. It’s not good value if the furnace was tuned up within the year and behaves. A furnace that has stopped heating belongs with Furnace Repair, and where we’ve already found a cracked heat exchanger, the tune-up money is better saved for a replacement. Homes heated by a heat pump need heat pump service instead. For everyone else, plan on a visit every year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Cold Spring',
@@ -44,7 +44,7 @@ export const coldSpring: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Cold Spring?',
-        a: 'By a flat rate you agree to up front. Fuel type and elbow room around the furnace drive it, so a closet unit can price differently from an open basement. Anything worn we turn up is quoted separately, and going ahead is your call.',
+        a: 'By a flat rate you agree to up front. Fuel type and elbow room around the furnace drive it, so a closet unit can price differently from one in an open basement. That rate covers the tune-up itself; anything worn we turn up is quoted separately, and going ahead is your call.',
       },
       {
         q: 'How often does a furnace in Cold Spring need servicing?',
@@ -52,7 +52,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'What part of furnace care can I take on myself?',
-        a: 'The easy part. Swap a grey filter, keep registers and the return grille uncovered, and put new batteries in the thermostat when it blinks. Don’t lean storage against the cabinet. Stay out of the burner section and off the gas valve; if something in there looks wrong, call us rather than opening it.',
+        a: 'The easy part is yours. Swap a gray filter, keep registers and the return grille uncovered, and put new batteries in the thermostat when it blinks, and don’t lean storage against the cabinet, since the furnace needs air around it. Stay out of the burner section and off the gas valve; if something in there looks wrong, call us rather than opening it.',
       },
     ],
   },

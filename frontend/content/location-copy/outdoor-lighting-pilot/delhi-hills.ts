@@ -31,11 +31,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Delhi Hills',
-        body: 'The grade decides most of the layout in Delhi Hills. Light the changes in level first, the steps, landings and deck stairs, so nobody misjudges a drop. Then the front of the house and the trees, which give curb appeal from the street below. We aim each fixture to give even coverage with no glare or harsh shadows, since a light that looks fine on flat ground can shine straight into a neighbor’s house across the slope. We walk the property, plan the layout with you, install and test, and set brightness on site.',
+        body: 'The grade decides most of the layout in Delhi Hills. Light the changes in level first, the steps, landings and deck stairs, so nobody misjudges a drop, and then the front of the house and the trees, which give curb appeal from the street below. Aiming matters more on a slope: we set each fixture for even coverage with no glare or harsh shadows, since a light that looks fine on flat ground can shine straight into a neighbor’s house across the hill. We walk the property, plan the layout with you, install and test, and set brightness on site.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Delhi Hills',
-        body: 'Cable down a bank must be rated for direct burial, spliced inside gel connectors, protected by GFCI and pinned so rain can’t wash it loose. NOAA normals put the January low near 23°F, so every joint gets built for heaving soil. A deck feed or a long ravine run may want its own circuit, and indoor switches get priced first. Inspection Bureau, Inc. reviews electrical permits in the township, and we pull the permit where one is needed.',
+        body: 'Cable down a bank must be rated for direct burial, spliced inside gel connectors, protected by GFCI and pinned so rain can’t wash it loose. Winter tests it next, since NOAA normals put the January low near 23°F, so every joint gets built for heaving soil. Power can be a separate question: a deck feed or a long ravine run may want its own circuit, and indoor switches get priced first. Inspection Bureau, Inc. reviews electrical permits in the township, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does outdoor lighting cost on a hillside lot in Delhi Hills?',
-        a: 'Mostly it hinges on how many risers, markers and lanterns you want, which power type each uses, and how much trench the bank demands between panel and lights. A fresh deck circuit raises it. One flat amount comes first, and qualifying homeowners may finance.',
+        a: 'Mostly it hinges on how many risers, markers and lanterns you want, which power type each uses, and how much trench the bank demands between panel and lights. A fresh deck circuit raises it further. You get one flat amount before any digging, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does outdoor lighting installation take in Delhi Hills?',
@@ -52,7 +52,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Should my yard in Delhi Hills have low-voltage or line-voltage lighting?',
-        a: 'For markers on stairs, uplights under big trees and lights along a sloping walk, pick low-voltage. It costs less to operate and poses less shock risk when somebody digs into the bank. Lanterns and floodlights bolted onto the house keep house current. Most lots on the bluff combine both.',
+        a: 'Pick low-voltage for markers on stairs, uplights under big trees and lights along a sloping walk. It costs less to operate, and it poses less shock risk when somebody digs into the bank later. Lanterns and floodlights bolted onto the house keep house current, which is why most lots on the bluff in Delhi Hills, with low-voltage in the yard and line voltage on the walls, end up combining both.',
       },
     ],
   },

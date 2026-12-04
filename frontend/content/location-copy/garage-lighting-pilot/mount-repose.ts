@@ -27,15 +27,15 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Mount Repose',
-        body: 'Between Goshen and Milford along SR 28, a two-car attached garage usually does well with shop-style LED bars or flush ceiling panels, plus a utility lamp over any bench. LEDs draw less power for strong light, give off little heat and outlive old bulbs by a mile. With roughly 100 nights a year at or below freezing (NOAA normals for CVG), unheated garages here get cold-start housings. Before booking, try a fresh bulb, the wall switch, the breaker and the reset button on any tripped GFCI. Our visit then runs from your habits and layout to wiring, placement, mounting and testing.',
+        body: 'Between Goshen and Milford along SR 28, a two-car attached garage usually does well with shop-style LED bars or flush ceiling panels, plus a utility lamp over any bench. LEDs draw less power for strong light, give off little heat and outlive old bulbs by a mile. With roughly 100 nights a year at or below freezing (NOAA normals for CVG), unheated garages here also get cold-start housings. If an existing light quits, try a fresh bulb, the wall switch, the breaker and the reset button on any tripped GFCI before booking. Once we come out, the visit runs from your habits and layout to wiring, placement, mounting and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Mount Repose',
-        body: 'Stuffing a stronger lamp into the builder’s original box still leaves the far bay and both back corners murky. We spread several fixtures over the ceiling so every zone gets direct light, namely the parking side, the storage wall, the bench and the treadmill corner. Kids’ scooters, extension cords and the step up into the mudroom become obvious, so fewer people trip and fewer tools hit the slab. Most installs wrap up inside a few hours, depending on fixture count and how much fresh wire the plan calls for.',
+        body: 'Stuffing a stronger lamp into the builder’s original box still leaves the far bay and both back corners murky. We spread several fixtures over the ceiling so every zone gets direct light: the parking side, the storage wall, the bench and the treadmill corner. Kids’ scooters, extension cords and the step up into the mudroom become obvious, so fewer people trip and fewer tools hit the slab. Most installs wrap up inside a few hours, depending on fixture count and how much fresh wire the plan calls for.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Repose',
-        body: 'Out front, we hang sealed, weather-rated lamps above the overhead door and motion sensor lights by the walk, so hauling groceries in from the car after dark gets simpler. A garage already feeding a spare fridge and chest freezer can max out its circuit. Then we add a dedicated line and quote it up front, and outlets for tools or gym gear go in during that trip, sparing a second visit and permit.',
+        body: 'Out front, we hang sealed, weather-rated lamps above the overhead door and motion sensor lights by the walk, so hauling groceries in from the car after dark gets simpler. Inside, a garage already feeding a spare fridge and chest freezer can max out its circuit. When that happens we add a dedicated line and quote it up front, and outlets for tools or gym gear go in during that same trip, sparing a second visit and permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does new garage lighting cost in Mount Repose?',
-        a: 'Fixture count, positions, the wire required and any dedicated circuit set the figure. You see one flat-rate quote and approve it before a single fixture is mounted. Financing is open to Miami Township homeowners who qualify.',
+        a: 'The figure comes from the fixture count, their positions, the wire required and any dedicated circuit. You see one flat-rate quote and approve it before a single fixture is mounted, and financing is open to Miami Township homeowners who qualify.',
       },
       {
         q: 'How long does it take to install garage lights?',

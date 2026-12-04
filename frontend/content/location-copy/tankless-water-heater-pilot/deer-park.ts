@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Deer Park is older than the suburbs around it. Census figures put the median home at 1947, and 77.2% were built before 1960, almost all single-family houses with the heater in the basement. For tankless, that means a fresh vent out the foundation wall, because the furnace keeps the old chimney, and gas pipe from the meter sized up for the new load. Gas service is common here. About a quarter of homes are rented. The price is fixed before we start.',
+    'Deer Park is older than the suburbs around it, with a Census median home year of 1947 and 77.2% built before 1960, almost all of them single-family houses with the heater in the basement. Going tankless there means a new vent through the foundation wall, since the furnace keeps the old chimney, plus gas pipe from the meter sized up for the added load. Gas service is common here, and about a quarter of homes are rented. Either way, we fix the price before starting.',
   emergencyParagraph:
-    'Floor getting wet beneath the wall heater: close the cold valve feeding it, then the gas or breaker. Whiff of gas: straight out, no switches, call the gas company from a neighbor’s porch. CO alarm beeping: whole family outdoors. Toddlers or grandparents at home make it urgent. Same day on most calls, weekends included.',
+    'A wet floor beneath the wall heater means closing the cold valve that feeds it, then the gas or breaker. At a whiff of gas, head straight out without touching switches and call the gas company from a neighbor’s porch. A beeping CO alarm sends the whole family outdoors. With toddlers or grandparents at home it’s urgent, and most calls get us there the same day, weekends included.',
   commonIntro:
     'In the 1940s and 1950s houses of Deer Park, tankless calls usually look like this:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Deer Park and the tankless unit keeps shutting off. Who fixes it?',
-      a: 'The person you pay rent to. A dated email works. Ohio’s landlord duties under ORC 5321.04 include keeping appliances they supplied in safe working order, (A)(4), and supplying reasonable hot water, (A)(6). Picking tankless over a tank is up to them as well. We install and fix tankless water heaters, not leases.',
+      a: 'The person you pay rent to, and a dated email is a fine way to tell them. Under ORC 5321.04, Ohio landlords must keep appliances they supplied in safe working order, (A)(4), and supply reasonable hot water, (A)(6), and choosing tankless over a tank is their decision too. We install and fix tankless water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Deer Park',
-        body: 'Picture the old tank in a 1940s basement in Deer Park: a cylinder keeping its contents hot around the clock. A tankless heater skips that. It wakes when hot water is asked for, warms the stream as it passes, and idles again, so the last person into the shower gets the same water as the first. We size it from how many taps your family runs together, then look at the gas pipe from the meter and an exit for the vent, or the panel. Two people with a decent tank should wait. Financing offers an instant credit decision on approval and no prepayment penalties.',
+        body: 'Think of the old tank in a 1940s basement in Deer Park, a cylinder holding its water hot around the clock. A tankless heater does without that. It switches on when someone asks for hot water, warms the stream on its way through and then idles, so whoever showers last gets the same water as whoever went first. Sizing starts with how many taps your family runs together, then we check the gas pipe from the meter and a way out for the vent, or the panel. For two people with a decent tank, waiting makes more sense. Financing comes with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Deer Park, and When You Don’t Need It',
-        body: 'Before calling, walk down the basement stairs and check two things: the gas handle on the line into the heater should run parallel to the pipe, and its breaker should be on. Gas heaters plug in, so a GFCI that popped near the washer or a Duke outage leaves the display dark. Debris in the cold-water strainer starves it; rinse it out. Faucets opened a hair may not fire the burner, and a brief chilly patch between showers is normal behavior. Codes that come straight back, temperature yo-yoing, sudden cutouts, flame sensing faults, scale or a puddle are our cue. Repair and replacement get quoted side by side.',
+        body: 'Before calling, go down the basement stairs and check two things, that the gas handle on the line into the heater runs parallel to the pipe and that its breaker is on. Gas heaters plug in too, so a GFCI that popped near the washer or a Duke outage leaves the display dark. Debris in the cold-water strainer starves the heater, and rinsing it out fixes that. Faucets opened a hair may not fire the burner, and a short chilly patch between showers is normal behavior. A code that comes straight back, temperature yo-yoing, sudden cutouts, flame sensing faults, scale or a puddle is our cue, and we quote repair and replacement side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Deer Park',
@@ -42,11 +42,11 @@ export const deerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Brick chimneys, block foundations and 1940s gas pipe are everyday work for us in Deer Park. Family owned since 1993, licensed and insured, with background-checked, drug-tested technicians and no overtime fees.',
+      'In Deer Park, brick chimneys, block foundations and 1940s gas pipe are everyday work for us. We have stayed family owned since 1993, we carry a license and insurance, our technicians are background-checked and drug-tested, and we charge no overtime fees.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a tankless heater in Deer Park?',
-        a: 'You get a single flat number up front. Gas or electric matters, as does any gas pipe, flue or panel upgrade, and the wall it hangs on. In a 1947 basement, coring a vent through the foundation and upsizing the line from the meter usually outweigh the hookup itself.',
+        a: 'A single flat number, given up front. It reflects gas or electric, any gas pipe, flue or panel upgrade, and the wall the heater hangs on. In a 1947 basement, coring a vent through the foundation and upsizing the line from the meter usually outweigh the hookup itself.',
       },
       {
         q: 'Tankless or a new tank: which suits our house?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'Housing in Northside runs old, and its pipe failures follow suit. By Census figures, the median home in most of the neighbourhood dates to 1938, and nearly six in ten were standing by 1939. Houses from that stretch were plumbed with threaded steel for water and heavy iron for waste, both now past their prime. Homes up Hamilton Avenue are younger, and there a cracked fitting is the commoner call. Over four in ten households rent. Before any cut, you see the bad section and agree a price in writing.',
+    'Housing in Northside runs old, and its pipe failures follow suit. By Census figures, the median home in most of the neighborhood dates to 1938, and nearly six in ten were standing by 1939. Houses from that stretch were plumbed with threaded steel for water and heavy iron for waste, both now past their prime. Homes up Hamilton Avenue are younger, and there a cracked fitting is the commoner call. Over four in ten households rent, so plenty of these repairs are booked by a landlord. Before any cut, you see the bad section and agree a price in writing.',
   emergencyParagraph:
-    'When a supply line splits in Northside, the water won’t stop until someone closes the house shutoff, usually where the line enters the basement. Wet plaster that never dries out invites mold, rough on asthmatic lungs. NOAA puts the January low near 23°F. Most burst pipes here see a plumber that same day, Saturdays and Sundays too.',
+    'When a supply line splits in Northside, the water won’t stop until someone closes the house shutoff, usually where the line enters the basement. Plaster soaked that way and never fully dried invites mold, which is rough on asthmatic lungs. Cold snaps raise the odds of a split, with NOAA putting the January low near 23°F. Most burst pipes here see a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'Around Northside, from pre-1940 houses to the younger homes up Hamilton Avenue, failing pipe tends to announce itself in one of these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Northside',
-        body: 'In the older houses of Northside, two things wear out first. Threaded steel water lines scale and rust until the flow chokes and the threads start seeping, and the iron waste pipe under them thins along its belly until a seam opens. Old drain joints let roots in. A cold snap freezes whatever runs along an exterior wall, and a jug of store-bought drain opener poured into tired iron hurries the whole process along. Each of those has its own remedy, so the diagnosis comes before any quote from us, and we explain what we found in plain terms.',
+        body: 'In the older houses of Northside, two things wear out first. Threaded steel water lines scale and rust until the flow chokes and the threads start seeping, and the iron waste pipe under them thins along its belly until a seam opens. That decline speeds up when old drain joints let roots in, when a cold snap freezes whatever runs along an exterior wall, and when a jug of store-bought drain opener gets poured into tired iron. Each of those has its own remedy, so the diagnosis comes before any quote from us, and we explain what we found in plain terms.',
       },
       {
         title: 'Pipe Repair or Replacement in Northside',

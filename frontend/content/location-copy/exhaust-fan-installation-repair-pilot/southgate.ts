@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Southgate',
-        body: 'An attic is not the outdoors, even though plenty of fans in older houses treat it that way. Moisture that lands there wets the insulation and the rafters, and mold grows quietly on the wood. For a prewar house, we usually take the duct from the top-floor bathroom up through a sealed roof cap. In a split-level or two-story from the 1980s, a first-floor bath may vent out a wall instead. Condo and apartment fans often share a building vent, so we check that the duct really connects to it.',
+        body: 'An attic is not the outdoors, even though plenty of fans in older houses treat it that way. Moisture that lands there wets the insulation and the rafters, and mold grows quietly on the wood. The fix depends on the house. For a prewar house, we usually take the duct from the top-floor bathroom up through a sealed roof cap, while in a split-level or two-story from the 1980s, a first-floor bath may vent out a wall instead. Condo and apartment fans often share a building vent, so we check that the duct really connects to it.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Southgate',
-        body: 'Cooking steam, heat and grease drift up and coat the cabinets, the backsplash and the ceiling in any kitchen without decent ventilation. We repair kitchen exhaust fans in Southgate, replace ones that have quit and send the air outdoors through a proper vent. A kitchen that clears its air stays more comfortable and keeps its cabinets and counters cleaner between scrubbings.',
+        body: 'Cooking steam, heat and grease drift up and coat the cabinets, the backsplash and the ceiling in any kitchen without decent ventilation. A working exhaust fan stops that where it starts, so we repair kitchen exhaust fans in Southgate, replace ones that have quit and send the air outdoors through a proper vent. A kitchen that clears its air stays more comfortable and keeps its cabinets and counters cleaner between scrubbings.',
       },
     ],
     whyTitle: 'Why Residents in Southgate Choose Us for Exhaust Fans',

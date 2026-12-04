@@ -27,7 +27,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Golf Manor',
-        body: 'On narrow lots in Golf Manor, restraint pays. A handful of low path fixtures along the walk, a step light tucked by the stoop and an uplight at the base of the biggest backyard tree usually cover it. Every fixture we fit is LED, so the current stays small and the last one on the cable glows like the first. You can switch the system with a dusk sensor, a clock timer or an app, and split the front and back into separate zones. When everything goes dark, the first suspects are the timer setting, the GFCI reset and the breaker.',
+        body: 'On narrow lots in Golf Manor, restraint pays. A handful of low path fixtures along the walk, a step light tucked by the stoop and an uplight at the base of the biggest backyard tree usually cover it. Every fixture we fit is LED, so the current stays small and the last one on the cable glows like the first. You can switch the system with a dusk sensor, a clock timer or an app, and split the front and back into separate zones. If everything goes dark at once, the first suspects are the timer setting, the GFCI reset and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Golf Manor',
@@ -52,7 +52,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'How do you winter-proof landscape lighting in Golf Manor?',
-        a: 'The work happens mostly at the joints. A twist-on connector buried in damp soil turns green within a season or two, and fixtures start dropping out one at a time. We seal every joint, use burial-rated cable and hang the transformer above where shoveled snow lands. NOAA counts about 100 nights a year at or below freezing.',
+        a: 'The work happens mostly at the joints, and in Golf Manor, winters test them hard, with NOAA counting about 100 nights a year at or below freezing. A twist-on connector buried in damp soil turns green within a season or two, and fixtures start dropping out one at a time. We seal every joint, use burial-rated cable and hang the transformer above where shoveled snow lands.',
       },
     ],
   },

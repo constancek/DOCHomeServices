@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'For many households in Fort Wright, the emergency arrives as silence, with a tap coughing air, a shower dying mid-rinse and no pressure anywhere in the house. Census figures put the median home at 1974, with about two in three homes detached and roughly three in ten households renting. Service lines, pressure-reducing valves and main shutoffs of that vintage can quit without notice, and so can the supply pipe behind the walls. We trace what failed, stop any leak and agree a flat price with you before the repair.',
   emergencyParagraph:
-    'Sewage nosing toward a playroom, or a split line raining onto a finished room underneath, gets pricier by the hour. NOAA normals tally about 100 freezing nights a year around Cincinnati, and a service line or outside-wall pipe can ice up and burst during any of them. Most homes here see our plumber within hours, Sundays included.',
+    'Sewage nosing toward a playroom, or a split line raining onto a finished room underneath, gets pricier by the hour. Cold weather brings its own version of that: NOAA normals tally about 100 freezing nights a year around Cincinnati, and a service line or outside-wall pipe can ice up and burst during any of them. Most homes here see our plumber within hours, Sundays included.',
   commonIntro:
     'Four emergencies come up most in Fort Wright, and one of them leaves the taps bone dry.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Fort Wright',
-        body: 'Losing water entirely is a frequent call here, whether from a snapped service line, a dead valve or a frozen pipe, and we trace the cause and restore supply as quickly as we can. Water heaters fail too, dribbling from the tank or leaving the house without hot water, and we mend, replace or install a new unit that day where possible. A clog in the main drain can heave sewage into a tub or back up several fixtures at once, so we clear it and camera the line when it returns. A toilet that won’t stop running gets equally quick help. Safety comes first, then the lasting repair.',
+        body: 'Losing water entirely is a frequent call here, whether from a snapped service line, a dead valve or a frozen pipe, and we trace the cause and restore supply as quickly as we can. Water heaters fail too, dribbling from the tank or leaving the house without hot water, and we mend, replace or install a new unit that day where possible. A clog in the main drain can heave sewage into a tub or back up several fixtures at once, so we clear it and camera the line when it returns. Even a toilet that won’t stop running gets the same quick help, and on every one of these calls we make the house safe first, then move on to the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Fort Wright',

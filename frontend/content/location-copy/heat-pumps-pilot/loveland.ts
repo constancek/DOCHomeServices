@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'A Loveland heat pump might be the whole heating system or a partner to a gas furnace. Census figures show 39.4% of homes heat with electricity, which counts electric furnaces too, and 56.1% use gas. Most houses sit on the hills around downtown and were built from the 1980s on, alongside a good number of apartments. A Loveland mailing address doesn’t always mean city limits, which matters for permits. We find the fault and price it before any work.',
+    'A heat pump in Loveland might be the whole heating system or a partner to a gas furnace. Census figures show 39.4% of homes heat with electricity, which counts electric furnaces too, and 56.1% use gas. Most houses sit on the hills around downtown and were built from the 1980s on, alongside a good number of apartments. Where the house sits matters for permits as well, since a mailing address that says Loveland doesn’t always mean city limits. Whichever setup you have, we find the fault and price it before any work.',
   emergencyParagraph:
-    'NOAA puts the normal January low near 23F at the Cincinnati airport. On a night like that, a Loveland home with a failed heat pump gets cold within hours, and that is hardest on babies, older relatives and anyone who is ill. We repair heat pumps and their backup heat, mostly the same day, weekends too.',
+    'NOAA puts the normal January low near 23F at the Cincinnati airport. On a night like that, a home in Loveland with a failed heat pump gets cold within hours, which is hardest on babies, older relatives and anyone who is ill. We repair heat pumps and their backup heat, mostly the same day, weekends too.',
   commonIntro:
     'Loveland heat pump calls come mostly from hillside subdivisions and apartment complexes. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Loveland no-heat calls end before a truck rolls. Check that the thermostat says heat, not cool. Change the filter if it looks gray. Your system has two breakers, outdoor unit and indoor air handler; flip either one back if it tripped. On hillside lots, drifted snow and blown leaves pile against the outside unit, so dig it out. A unit that puffs vapor and idles its fan for a few minutes on a frosty morning is defrosting, which is normal. If heat returns, skip us. Phone when ice coats the coil for hours or the outdoor unit grinds. You hear the diagnosis and approve a price first.',
+        body: 'Plenty of no-heat calls in Loveland end before a truck rolls. Check that the thermostat says heat, not cool, and change the filter if it looks gray. Your system has two breakers, one for the outdoor unit and one for the indoor air handler, so flip either one back if it tripped. On hillside lots, drifted snow and blown leaves pile against the outside unit, so dig it out. A unit that puffs vapor and idles its fan for a few minutes on a frosty morning is defrosting, which is normal. If heat returns, skip us. Phone when ice coats the coil for hours or the outdoor unit grinds, and you hear the diagnosis and approve a price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Loveland?',
-        body: 'Weigh the heat pump’s own age and condition. A Loveland house from the 1980s could have a recent outdoor unit, and a capacitor or fan motor on that is a repair. A refrigerant leak or a failed compressor on equipment near the end of its run is the time to compare a repair quote with a replacement quote. We’ll give you both. If your home relies on electric backup heat, a Duke Energy bill that climbs in a mild month is often the first sign the heat pump is slipping.',
+        body: 'Weigh the heat pump’s own age and condition, not the house’s. A Loveland house from the 1980s could have a recent outdoor unit, and a capacitor or fan motor on that is a repair. A refrigerant leak or a failed compressor on equipment near the end of its run is the time to compare a repair quote with a replacement quote, and we’ll give you both. Your bill can tip you off before any breakdown: if your home relies on electric backup heat, a Duke Energy bill that climbs in a mild month is often the first sign the heat pump is slipping.',
       },
     ],
     whyTitle: 'Why Loveland Residents Call Us',

@@ -27,20 +27,20 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Dent',
-        body: 'An open great room tempts owners to light the whole space with one big fixture, and it seldom satisfies. We split the house into zones and rooms instead. The island and counters get crisp downlight. The seating area gets layers, a broad ambient fill under the vault plus accent light on a mantel, artwork or shelves. Recessed cans spaced through a long hall or open plan avoid hot spots. Bedrooms and baths get fixtures that suit their finishes, and a finished lower level gets wall-to-wall coverage. If a fixture abruptly goes dark, test a spare bulb, its switch and the panel.',
+        body: 'An open great room tempts owners to light the whole space with one big fixture, and it seldom satisfies, so we split the house into zones and rooms instead. The island and counters get crisp downlight, while the seating area gets layers: a broad ambient fill under the vault plus accent light on a mantel, artwork or shelves. Recessed cans spaced through a long hall or open plan avoid hot spots. Bedrooms and baths get fixtures that suit their finishes, and a finished lower level gets wall-to-wall coverage. Once it’s all in, if a fixture abruptly goes dark, test a spare bulb, its switch and the panel before blaming the fixture.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Dent',
-        body: 'Most houses here were wired recently enough to have grounded boxes, though the older homes may hide a ceiling box with no ground lead, which limits what we’d hang. Some switch boxes carry no neutral return, and app-controlled switches won’t hold power without it. Both can be corrected, and it’s easiest to catch them before you order fixtures. We work from how each zone is used to a wiring plan, then install and test. When a room needs its own circuit, you get the reason and the cost before we start. Inspection Bureau, Inc. handles electrical permits, and we pull one where needed.',
+        body: 'Most houses here were wired recently enough to have grounded boxes, though the older homes may hide a ceiling box with no ground lead, which limits what we’d hang. Some switch boxes also carry no neutral return, and app-controlled switches won’t hold power without it. Both can be corrected, and it’s easiest to catch them before you order fixtures, so we check early. Our plan runs from how each zone is used to a wiring layout, and then we install and test. When a room needs its own circuit, you get the reason and the cost before we start. Inspection Bureau, Inc. handles electrical permits, and we pull one where needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Dent',
-        body: 'Builder fixtures in Dent often shipped with ordinary incandescent bulbs. LED fixtures run on a fraction of that electricity and keep going much longer, a good fit for a great room, kitchen or lower level in use for hours. Reaching a fixture high in a two-story entry means hauling out a tall ladder, so needing it less is a real saving in upkeep.',
+        body: 'Builder fixtures in Dent often shipped with ordinary incandescent bulbs. LED fixtures run on a fraction of that electricity and keep going much longer, which makes them a good fit for a great room, kitchen or lower level in use for hours. The longer life counts most where bulbs are hard to reach: changing one in a fixture high in a two-story entry means hauling out a tall ladder, so needing it less is a real saving in upkeep.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Indoor Lighting',
     whyParagraph:
-      'A licensed electrician removes the cover and checks your ceiling box for a ground lead before recommending anything. We light each zone for how you use it, follow current code and fix the quote before work.',
+      'Before recommending anything, a licensed electrician removes the cover and checks your ceiling box for a ground lead, because what can hang there depends on it. We light each zone for how you use it, follow current code and fix the quote before work.',
     sharedFaqs: [
       {
         q: 'How do you price an indoor lighting project in Dent?',
@@ -48,7 +48,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'How should lighting differ between a great room and a kitchen?',
-        a: 'The kitchen needs crisp downlight on the island and counters. A great room needs a broad ambient fill plus accents on art or a mantel, while lower levels and garages need coverage reaching every wall. We fold all of that into one layout that fits your finishes.',
+        a: 'Each room needs light for what happens in it. The kitchen wants crisp downlight on the island and counters where you work, while a great room needs a broad ambient fill plus accents on art or a mantel, and lower levels and garages need coverage reaching every wall. We fold all of that into one layout that fits your finishes.',
       },
       {
         q: 'What should owners of older homes check before shopping for fixtures?',

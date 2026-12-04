@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'North College Hill is a city of mid-century houses, and Census figures put the median build at 1952, with about half built from 1940 to 1959. Kitchens from that era often have too few counter outlets for a microwave, toaster and coffee maker, so breakers trip, and bedrooms run on strips plugged into strips. Some older outlets are still ungrounded. More than four households in ten rent. Our electrician tests the receptacle, its circuit and the panel, tells you when a reset solves it, and agrees the price before work.',
+    'North College Hill is a city of mid-century houses, and Census figures put the median build at 1952, with about half built from 1940 to 1959. Kitchens from that era often have too few counter outlets for a microwave, toaster and coffee maker, so breakers trip, and bedrooms run on strips plugged into strips. Some older outlets are still ungrounded. More than four households in ten rent, so plenty of these calls come to us through landlords. Our electrician tests the receptacle, its circuit and the panel, tells you when a reset solves it, and agrees the price before work.',
   emergencyParagraph:
-    'In North College Hill, a browned or smoking receptacle, a switch plate that jolts you, or a breaker that pops the second it’s reset is same-day work. Touch the panel only from a dry floor. Smoke or flame means everybody out before anyone dials 911. Most calls, weekend ones included, get a visit that day.',
+    'In North College Hill, a browned or smoking receptacle, a switch plate that jolts you, or a breaker that pops the second it’s reset is same-day work, and most calls, weekend ones included, get a visit that day. Until we arrive, touch the panel only from a dry floor, and if there is smoke or flame, everybody gets out before anyone dials 911.',
   commonIntro:
     'In the 1940s and 50s houses of North College Hill, these four problems lead the calls.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in North College Hill',
-        body: 'Plenty of kitchens and baths in North College Hill were wired in the 1940s and 50s, before GFCIs were standard. The device keeps two numbers in step, the current running out to a toaster or hair dryer and the current running back. Once they split, current has escaped, and a hand on a faulty appliance may be the route, so power cuts out fast. Dampness doesn’t trip it; dampness only makes escapes likely. Code requires GFCIs by kitchen and bath sinks, in garages and basements, and outdoors. A USB receptacle at the counter or a nightstand ends the hunt for a charger.',
+        body: 'Plenty of kitchens and baths in North College Hill were wired in the 1940s and 50s, before GFCIs were standard. The device keeps two numbers in step, the current running out to a toaster or hair dryer and the current running back. Once they split, current has escaped, and a hand on a faulty appliance may be the route, so power cuts out fast. Dampness alone doesn’t trip it; dampness only makes escapes likely, which is why code requires GFCIs by kitchen and bath sinks, in garages and basements, and outdoors. While the counter outlets are being updated, a USB receptacle there or at a nightstand ends the hunt for a charger.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in North College Hill',
-        body: 'In North College Hill, a dead outlet usually turns out to be a tripped GFCI sitting in some other room, say a bathroom, the basement, the garage or the back porch. Pushing its reset button often brings the whole string back. If not, open the breaker box and look for a handle out of line with the rest. A wall switch may also control that receptacle, so try nearby ones. USB ports and smart switches are nice to have and repair nothing. Once a cover plate gets warm, the outlet buzzes or browns, sparks show, or a breaker pops after one reset, an electrician should take over.',
+        body: 'In North College Hill, a dead outlet usually turns out to be a tripped GFCI sitting in some other room, say a bathroom, the basement, the garage or the back porch. Pushing its reset button often brings the whole string back. If not, open the breaker box and look for a handle out of line with the rest. A wall switch may also control that receptacle, so try nearby ones. USB ports and smart switches won’t solve a dead outlet, since they are nice to have but repair nothing. Once a cover plate gets warm, the outlet buzzes or browns, sparks show, or a breaker pops after one reset, an electrician should take over.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in North College Hill',
-        body: 'In North College Hill, more outlets in a 1950s house means the panel and old circuits get tested before anything is added. Should the panel be out of spaces or the wiring unfit to extend, the quote lists Electrical Panel Replacement or Home Rewiring as its own item next to the outlet work, and you choose. The work is built to code. Where a permit is required, we pull it and meet the inspector.',
+        body: 'In North College Hill, more outlets in a 1950s house means the panel and old circuits get tested before anything is added. Should the panel be out of spaces or the wiring unfit to extend, the quote lists Electrical Panel Replacement or Home Rewiring as its own item next to the outlet work, and you choose. Whichever way you go, the work is built to code, and where a permit is required, we pull it and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Switches and Outlets',

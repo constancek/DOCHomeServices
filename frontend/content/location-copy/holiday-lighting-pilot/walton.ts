@@ -31,7 +31,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Walton',
-        body: 'We take the ladders and the cold roof off your hands. A walk-around comes first, where the design and a flat price get settled, then install day, and most homes finish in a single day. Each clip is matched to the gutter or shingle and set to hold through a winter storm. Icy shingles end safe roof work for the season, and NOAA counts about 100 nights a year at or below freezing in this area, so we encourage booking well ahead. Openings start disappearing in November.',
+        body: 'We take the ladders and the cold roof off your hands. A walk-around comes first, where the design and a flat price get settled, then comes install day, and most homes finish in a single day. Each clip is matched to the gutter or shingle and set to hold through a winter storm. Timing matters, because icy shingles end safe roof work for the season and NOAA counts about 100 nights a year at or below freezing in this area. Openings start disappearing in November, so we encourage booking well ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Walton',
@@ -40,7 +40,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Holiday Lighting',
     whyParagraph:
-      'Old-town porch or new gable, the display is designed for that house. Licensed, insured crews clip commercial-grade sets securely and share the load between circuits. You agree to a flat price first, and the takedown is dated the same day.',
+      'Old-town porch or new gable, the display is designed for that house. Licensed, insured crews clip commercial-grade sets securely and share the load between circuits rather than piling it on one outlet. You agree to a flat price first, and the takedown is dated that same day.',
     sharedFaqs: [
       {
         q: 'How do you price holiday lights for a house in Walton?',

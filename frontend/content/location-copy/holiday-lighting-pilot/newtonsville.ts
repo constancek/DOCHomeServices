@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Newtonsville',
-        body: 'Roof, hedges, a tree and the drive add up to more than one breaker likes, so we divide them over separate circuits. Each outside run is GFCI protected and joined with weather-rated connectors. Should a GFCI keep popping whenever it rains, mention it, and we’ll track down the wet joint. If the display needs care mid-season we come back, and the January takedown is scheduled the day you book.',
+        body: 'Roof, hedges, a tree and the drive add up to more than one breaker likes, so we divide them over separate circuits. Every outside run is GFCI protected and joined with weather-rated connectors to keep water out of the connections. Should a GFCI still keep popping whenever it rains, mention it, and we’ll track down the wet joint. If the display needs care mid-season we come back, and the January takedown is scheduled the day you book, so nobody has to remember to call.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Holiday Lighting',

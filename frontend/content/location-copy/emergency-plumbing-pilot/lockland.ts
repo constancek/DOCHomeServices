@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'Canal boats once climbed the first Miami and Erie locks north of Cincinnati right here, and Lockland still has the old houses to match. Half the village was standing by the early 1940s, with a Census median build year of 1944, so the typical emergency is a cracked supply line or a drain that won’t empty. Plenty of homes are apartments, and about four in ten households rent, so a leak upstairs often lands on a neighbor. Our plumber halts the water, then you okay the flat price.',
   emergencyParagraph:
-    'Sewage rising where children play, or a cracked pipe draining into the unit below, costs more by the hour. Old pipe in an outside wall can split once nights drop below freezing. A smell of gas comes first, so leave and phone the gas utility or 911. Most calls in Lockland see a plumber that day, weekends included.',
+    'Sewage rising where children play, or a cracked pipe draining into the unit below, costs more by the hour, so neither should wait. Cold brings its own risk, since old pipe in an outside wall can split once nights drop below freezing. A smell of gas comes before any of it: leave and phone the gas utility or 911. Most calls in Lockland see a plumber that day, weekends included.',
   commonIntro:
     'Between the old canal route and the railroad line along the Wyoming border, houses and apartments in Lockland, mostly prewar, run into these emergencies most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Lockland',
-        body: 'Find the main valve and close it. Older houses in Lockland usually have it by the meter, where the service pipe comes through the wall, and apartments often have small stops at each sink and toilet. Hold off on flushing, keep kids and pets well away from any sewage, and drag what you can out of the wet. Renters should phone the manager right away. We can guide you through it over the phone.',
+        body: 'Find the main valve and close it. Older houses in Lockland usually have it by the meter, where the service pipe comes through the wall, and apartments often have small stops at each sink and toilet. Once the water is off, hold off on flushing, keep kids and pets well away from any sewage, and drag what you can out of the wet. Renters should phone the manager right away, and if any step is unclear, we can guide you through it over the phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Call Us for Emergency Plumbing',

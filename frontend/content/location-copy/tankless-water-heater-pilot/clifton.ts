@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Clifton’s housing is old even by Cincinnati standards: Census figures date 62.2% of homes to 1939 or earlier, and barely any after 2000. Going tankless in one of the big houses near Ludlow usually means mounting on a stone or brick foundation wall, bringing a heavier gas pipe over from the meter, and cutting a sidewall vent, since the furnace keeps the chimney. Older panels can rule out electric. Most homes here are rented, so owners make that call. The figure is set before we start.',
+    'Clifton’s housing is old even by Cincinnati standards: Census figures date 62.2% of homes to 1939 or earlier, and barely any after 2000. Going tankless in one of the big houses near Ludlow usually means mounting on a stone or brick foundation wall, bringing a heavier gas pipe over from the meter and cutting a sidewall vent, since the furnace keeps the chimney, and an older panel can rule out an electric model. Most homes here are rented, so owners make that call, and the figure is set before we start.',
   emergencyParagraph:
-    'A tankless heater that’s leaking gets its cold shutoff turned first, then gas or power. With a gas odor, nobody flips a light; people go out, and the gas company is phoned from the yard. Same exit for a carbon monoxide alarm. Without hot water, babies, older relatives and the sick struggle first. Same day on most calls, weekends included.',
+    'If a tankless heater is leaking, turn its cold shutoff first, then the gas or power. A gas odor means nobody flips a light: everyone goes out and the gas company is phoned from the yard, and a carbon monoxide alarm calls for the same exit. Losing hot water hits babies, older relatives and the sick first, so we reach most calls the same day, weekends included.',
   commonIntro:
     'Most tankless calls from Clifton fall into one of these:',
   localFaqs: [
     {
       q: 'Do I need a permit to put a tankless heater in my house in Clifton?',
-      a: 'Yes. The City of Cincinnati Department of Buildings & Inspections requires a plumbing permit for new and replacement plumbing, and a water heater swap counts. We pull it and arrange the inspection. The Clifton Avenue strip is on the National Register, which alone doesn’t bring city design review.',
+      a: 'Yes. The City of Cincinnati Department of Buildings & Inspections requires a plumbing permit for new and replacement plumbing, and a water heater swap counts, so we pull it and arrange the inspection. If you live along the Clifton Avenue strip, its place on the National Register doesn’t by itself bring city design review on top of that permit.',
     },
     {
       q: 'Our apartment building in Clifton has a tankless unit per flat. What if mine stops?',
@@ -29,7 +29,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Clifton',
-        body: 'Tankless means the heater fires only when someone opens a hot tap, so a household that runs three showers back to back doesn’t wait for a refill. The unit goes on a wall. For a pre-war house we answer three questions: peak demand, whether the meter can feed a heavier pipe and a new sidewall vent can get out, and, for electric, panel capacity. A sound tank and a long new gas run point the other way; buy a tank. Financing is offered, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'Tankless means the heater fires only when someone opens a hot tap, so a household that runs three showers back to back doesn’t wait for a refill. The unit hangs on a wall instead of standing on the floor, but in a pre-war house we answer three questions before recommending one: peak demand, whether the meter can feed a heavier pipe and a new sidewall vent can get out, and, for electric, panel capacity. A sound tank combined with a long new gas run points the other way, and in that case you should buy a tank. When tankless is the right fit, financing is offered, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Clifton, and When You Don’t Need It',
@@ -37,7 +37,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Clifton',
-        body: 'Over a year, minerals in the water coat the inside of the heat exchanger. Our service clears it: hoses on the unit’s two service ports, a small pump, and descaling solution circulated until it runs clean. The screen at the cold inlet gets washed, and we check flow and heat at the nearest faucet. Gas units also get the vent run and condensate line looked over, and stone basement walls a check that the mount is tight.',
+        body: 'Over a year, minerals in the water coat the inside of the heat exchanger, and our service clears that coating out. We put hoses on the unit’s two service ports, add a small pump and circulate descaling solution until it runs clean. The screen at the cold inlet gets washed, and we check flow and heat at the nearest faucet. Gas units also get the vent run and condensate line looked over, and where the unit hangs on a stone basement wall, we check that the mount is tight.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Clifton Choose Us for Tankless Water Heaters',
@@ -46,7 +46,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to go tankless in Clifton?',
-        a: 'You approve a flat figure first. Electric or gas sets the base; then any heavier gas pipe, venting or panel work, and the wall it mounts on. In Clifton a foundation wall with a short way outside costs less than an interior closet in a big apartment building.',
+        a: 'You approve a flat figure first. Whether the unit is electric or gas sets the base, and the rest depends on any heavier gas pipe, venting or panel work, and on the wall it mounts on. In Clifton, a foundation wall with a short way outside costs less than an interior closet in a big apartment building, where the vent and lines have farther to travel.',
       },
       {
         q: 'Does my house suit a tankless heater?',
@@ -54,7 +54,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'How much upkeep does a tankless unit need?',
-        a: 'Book a descale yearly. Between those visits, anyone handy can close the water and rinse the inlet screen. The pumped descale through the service ports, and any gas-side work, belong to a technician with the right pump and parts.',
+        a: 'Book a descale yearly. Between those visits, anyone handy can close the water and rinse the inlet screen, which is the simple part of the upkeep. The pumped descale through the service ports, and any gas-side work, belong to a technician with the right pump and parts.',
       },
     ],
   },

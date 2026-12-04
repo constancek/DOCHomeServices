@@ -27,7 +27,7 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in North Avondale',
-        body: 'The biggest gain here comes from retiring pipe that has been shrinking inside for most of a century. When galvanized steel clogs, top-floor fixtures lose pressure first and water can come out brown after sitting overnight. Fresh supply lines bring clearer water and dependable flow on every level. Apartment owners also escape the cycle of repeat drips and emergency calls that unsettle tenants. Our plumbers run PEX or copper sized for the building and made to endure. For anyone selling or renting, modern supply plumbing adds property value as well.',
+        body: 'The biggest gain here comes from retiring pipe that has been shrinking inside for most of a century. As galvanized steel clogs, top-floor fixtures lose pressure first, and water can come out brown after sitting overnight. Fresh supply lines answer both, bringing clearer water and dependable flow on every level. For apartment owners, that also ends the cycle of repeat drips and emergency calls that unsettle tenants. Our plumbers run PEX or copper sized for the building and made to endure, and for anyone selling or renting, modern supply plumbing adds property value as well.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in North Avondale',
@@ -35,7 +35,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in North Avondale',
-        body: 'Households and renters generally remain. Plumbers go one room at a time in a house, or one unit at a time in an apartment block, restoring water quickly after each brief splice. A house runs a few days to a week depending on home size. Expect updates at every phase, and the work zone gets swept before the crew heads out each afternoon.',
+        body: 'Households and renters generally remain in place during a repipe, because plumbers go one room at a time in a house, or one unit at a time in an apartment block, restoring water quickly after each brief splice. A house runs a few days to a week depending on home size. You can expect updates at every phase, and the work zone gets swept before the crew heads out each afternoon.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Repiping',

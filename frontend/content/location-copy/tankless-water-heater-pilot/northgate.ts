@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Northgate leans electric. Census figures show 50.3% of homes heating with electricity against 45.2% on gas, and 54.5% of houses went up between 1960 and 1979. So a tankless plan often starts with a question about fuel: an electric unit needs more panel capacity than a 1960s panel tends to have, while a gas one may need a new line run from the meter and its own vent. A basement wall usually gives the space. We fix the price before we begin.',
   emergencyParagraph:
-    'Water dribbling from the heater or its unions: turn the cold handle underneath off, then its circuit or gas cock. Gas you can smell: straight out the door, lights untouched, gas company dialed from the driveway. CO alarm going: people out first, questions later. Toddlers, grandparents and anyone sick can’t wait long. Same day on most calls, weekends included.',
+    'If water is dribbling from the heater or its unions, turn off the cold handle underneath, then shut its circuit or gas cock. If you can smell gas, go straight out the door without touching lights and call the gas company from the driveway. If the CO alarm is going, get people out first and leave questions for later. Toddlers, grandparents and anyone sick can’t wait long, and we reach most calls the same day, weekends included.',
   commonIntro:
     'With so many electric houses from the 1960s and 1970s in Northgate, tankless calls tend to look like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Northgate',
-        body: 'Tankless means water is heated the moment it’s drawn, not stored and kept warm, and the heater hangs on the wall. For a house in Northgate the fit depends on peak use, how many taps run together, then on fuel. Gas units need a properly sized line and a dedicated vent; electric units need spare amps, often a new circuit or two. We file the plumbing permit. Financing is there if you want it, with an instant credit decision on approval and nothing extra for paying early. A modest household with a healthy tank can skip it.',
+        body: 'Tankless means water is heated the moment it’s drawn, not stored and kept warm, and the heater hangs on the wall. For a house in Northgate the fit depends first on peak use, meaning how many taps run together, and then on fuel. Gas units need a properly sized line and a dedicated vent, while electric units need spare amps, often a new circuit or two. Whichever fuel you choose, we file the plumbing permit, and financing is there if you want it, with an instant credit decision on approval and nothing extra for paying early. A modest household with a healthy tank can skip it.',
       },
       {
         title: 'Tankless Water Heater Repair in Northgate, and When You Don’t Need It',
-        body: 'Before you book, check the breaker; electric tankless units often have more than one, and gas units need power at the outlet, so a tripped GFCI or an outage leaves them cold. Make sure the gas valve is open. Rinse the cold inlet screen. Open the tap fully, because a weak stream can fall under the flow needed to start heating, and a short burst of cold between uses is normal. We come out for recurring error codes, lukewarm or swinging temperatures, shutdowns mid-shower, ignition or flame sensor faults, scale buildup and leaks. Repair or replace, you see both prices.',
+        body: 'Before you book, check the breaker: electric tankless units often have more than one, and gas units need power at the outlet, so a tripped GFCI or an outage leaves them cold. Make sure the gas valve is open and rinse the cold inlet screen. Then open the tap fully, because a weak stream can fall under the flow needed to start heating, and keep in mind that a short burst of cold between uses is normal. We come out for recurring error codes, lukewarm or swinging temperatures, shutdowns mid-shower, ignition or flame sensor faults, scale buildup and leaks, and whether it calls for repair or replacement, you see both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Northgate',
@@ -46,7 +46,7 @@ export const northgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Northgate?',
-        a: 'One flat price, set before any work. Electric or gas is the main split, then whether the panel, the gas line or the venting needs upgrading, and where the unit mounts. Repairs are priced by the fault. You approve the number first.',
+        a: 'One flat price, set before any work. Electric or gas is the main split, and from there the price depends on whether the panel, the gas line or the venting needs upgrading, and where the unit mounts. Repairs are priced by the fault instead. Either way, you approve the number first.',
       },
       {
         q: 'How do I know if tankless suits my house?',
@@ -54,7 +54,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless unit need servicing?',
-        a: 'Annually it wants descaling, because mineral crust on the exchanger leads to fault codes. Unscrewing and rinsing the cold-side screen in between is a fair owner job. The descaling flush, electrical checks and gas parts are ours to do.',
+        a: 'Yes, once a year it wants descaling, because mineral crust on the exchanger leads to fault codes. In between, unscrewing and rinsing the cold-side screen is a fair owner job, while the descaling flush, electrical checks and gas parts are ours to do.',
       },
     ],
   },

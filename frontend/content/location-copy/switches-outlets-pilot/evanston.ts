@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Census figures show seven of every ten homes in Evanston were built by 1939, most of them single houses and two-families set on narrow lots. Back then a bedroom got a single receptacle for a reading lamp, so owners now thread cords beneath rugs and still find the odd ungrounded outlet. A redone kitchen or bath generally needs GFCI protection added. Our electrician reads the receptacle, its circuit and the panel, owns up when pressing a reset solves it, and writes the price down first.',
+    'Census figures show seven of every ten homes in Evanston were built by 1939, most of them single houses and two-families set on narrow lots. Back then a bedroom got a single receptacle for a reading lamp, so owners now thread cords beneath rugs and still find the odd ungrounded outlet. Kitchens and baths raise a different issue, since a redone one generally needs GFCI protection added. Whatever the room, our electrician reads the receptacle, its circuit and the panel, owns up when pressing a reset solves it, and writes the price down first.',
   emergencyParagraph:
     'In Evanston, a blackened or arcing receptacle, a switch radiating heat, a burnt odor, a shock, a fused plug or a breaker that won’t latch belongs on today’s schedule. Turn off that circuit if the panel is dry and reachable. Flames or smoke mean you leave and ring 911. Weekends included, most calls get a visit that day.',
   commonIntro: 'These four bring owners and tenants to us more than anything else in Evanston.',
@@ -28,11 +28,11 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Evanston',
-        body: 'We most often find old baths, cellar laundry corners and back porch receptacles unprotected in Evanston, and every one of those spots is on code’s GFCI list, together with kitchens and garages. A GFCI pairs the hot and neutral conductors through a sensor and expects equal flow in each. An imbalance tells it current is escaping, maybe through someone gripping a faucet, and it disconnects within a fraction of a second. Dampness alone doesn’t register. Water is merely the easiest escape route. A USB receptacle at the desk or bedside spares an adapter, and that’s its full value.',
+        body: 'We most often find old baths, cellar laundry corners and back porch receptacles unprotected in Evanston, and every one of those spots is on code’s GFCI list, together with kitchens and garages. A GFCI pairs the hot and neutral conductors through a sensor and expects equal flow in each. An imbalance tells it current is escaping, maybe through someone gripping a faucet, and it disconnects within a fraction of a second. Dampness alone doesn’t register, because water is merely the easiest route for that escaping current. A USB receptacle is a different matter: at the desk or bedside it spares an adapter, and that’s its full value.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Evanston',
-        body: 'An owner in Evanston can often skip our visit. Older houses here pick up GFCIs piecemeal, so one in a bathroom or the basement may quietly guard receptacles two rooms away; when it pops, push its center button. Glance over the breaker panel as well for a handle that isn’t lined up. Some parlors and bedrooms put an outlet on the wall switch, so try those. Adding a USB port or a smart switch upgrades the room without repairing anything. A plate warm to the touch, a hum, brown marks, a spark, or a breaker that won’t stay up after one reset all need a licensed electrician.',
+        body: 'An owner in Evanston can often skip our visit. Older houses here picked up GFCIs piecemeal, so one in a bathroom or the basement may quietly guard receptacles two rooms away, and when it pops, pushing its center button brings them back. While you’re checking, glance over the breaker panel for a handle that isn’t lined up, and remember that some parlors and bedrooms put an outlet on the wall switch, so flip those before deciding an outlet is dead. Adding a USB port or a smart switch upgrades the room without repairing anything. A plate warm to the touch, a hum, brown marks, a spark, or a breaker that won’t stay up after one reset all need a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Evanston',
@@ -45,7 +45,7 @@ export const evanston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the price for outlet work in Evanston?',
-        a: 'Measurements come before money. Once the circuit is tested, a flat rate is written up, and nothing proceeds until you accept it. Device count, any GFCI or USB receptacles, and repairs the circuit or panel may need determine it. Financing helps when an old house needs circuits added along with receptacles.',
+        a: 'Measurements come before money. Once the circuit is tested, a flat rate is written up from the device count, any GFCI or USB receptacles, and repairs the circuit or panel may need, and nothing proceeds until you accept it. Financing helps when an old house needs circuits added along with receptacles, since that work raises the figure.',
       },
       {
         q: 'What is a GFCI outlet doing when it trips in Evanston?',

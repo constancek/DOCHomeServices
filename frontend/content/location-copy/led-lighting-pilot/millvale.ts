@@ -35,7 +35,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Millvale',
-        body: 'For rental kitchens and bathrooms in Millvale, 3000K gives even, clean light, and a high-CRI lamp over the counter stops dinner looking grey. Bedrooms and living rooms are kinder at about 2700K, the familiar warm tone. Entries, stairs and storage rooms can take a cooler white so people see the steps. LED-rated dimmers make sense where residents like the light turned down.',
+        body: 'For rental kitchens and bathrooms in Millvale, 3000K gives even, clean light, and a high-CRI lamp over the counter stops dinner looking gray. Bedrooms and living rooms are kinder at about 2700K, the familiar warm tone, while entries, stairs and storage rooms can take a cooler white so people see the steps. Wherever residents like the light turned down, LED-rated dimmers make sense.',
       },
     ],
     whyTitle: 'Why Property Owners and Residents in Millvale Choose Us for LED Lighting',

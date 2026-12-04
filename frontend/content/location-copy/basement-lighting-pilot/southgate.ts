@@ -27,7 +27,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Southgate',
-        body: 'Flush recessed fixtures are what most finished basements end up with in Southgate. They tuck into the ceiling itself, a real advantage once suspended tiles have taken some headroom, and they wash the room in even light with no globes or chains hanging down. LED suits them, holding one steady brightness, drawing less from the meter than old incandescents and putting almost no heat into a closed room. Our order of work stays the same each time. We ask what happens in the room, measure the layout and ceiling height, mark each location, run the cable, mount and test the fixtures, then confirm the job satisfies code.',
+        body: 'Flush recessed fixtures are what most finished basements end up with in Southgate. They tuck into the ceiling itself, a real advantage once suspended tiles have taken some headroom, and they wash the room in even light with no globes or chains hanging down. LED suits them, holding one steady brightness, drawing less from the meter than old incandescents and putting almost no heat into a closed room. Whatever fixtures you settle on, our order of work stays the same: we ask what happens in the room, measure the layout and ceiling height, mark each location, run the cable, mount and test the fixtures, then confirm the job satisfies code.',
       },
       {
         title: 'Basement Lighting Layouts in Southgate',

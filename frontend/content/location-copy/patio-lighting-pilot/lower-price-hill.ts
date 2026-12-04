@@ -27,15 +27,15 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Lower Price Hill',
-        body: 'Rear yards here are narrow, often fenced and shared, so the right fixtures are compact and mounted on the house or a fence post. A back porch under a solid roof takes damp-rated fixtures. An open stoop or yard takes wet-rated ones. String lights across a yard need a support cable and strain relief at each end, so the weight hangs on steel and never on the wire. A step light at the porch stairs does more for safety than anything else here. If a porch light goes dark, check the wall switch, the breaker and the GFCI reset before assuming the fixture failed.',
+        body: 'Rear yards here are narrow, often fenced and shared, so the right fixtures are compact and mounted on the house or a fence post. How exposed each spot is decides its rating, so a back porch under a solid roof takes damp-rated fixtures, while an open stoop or yard takes wet-rated ones. String lights across a yard need a support cable and strain relief at each end, so the weight hangs on steel and never on the wire. For safety, a step light at the porch stairs does more than anything else here. If a porch light goes dark, check the wall switch, the breaker and the GFCI reset before assuming the fixture failed.',
       },
       {
         title: 'Patio Lighting Layouts in Lower Price Hill',
-        body: 'Small spaces are easy to over-light, so we plan with restraint. A table or grill by the back door gets direct task light, the sitting spot gets a softer string or a single wall light, and the porch stairs get low light on every tread. In a two-family house we keep each unit’s lights on its own switch so one tenant isn’t lighting the other’s windows. We look at how the yard gets used and where the neighbors sit before we suggest a fixture. Most patio installs are done in a single day, and every fixture is tested before we leave.',
+        body: 'Small spaces are easy to over-light, so we plan with restraint, starting with how the yard gets used and where the neighbors sit before we suggest a fixture. A table or grill by the back door gets direct task light, the sitting spot gets a softer string or a single wall light, and the porch stairs get low light on every tread. In a two-family house we keep each unit’s lights on its own switch so one tenant isn’t lighting the other’s windows. Most patio installs are done in a single day, and every fixture is tested before we leave.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Lower Price Hill',
-        body: 'Nearly every house here has nothing outside the back door, so the usual answer is a new circuit, often switched from the kitchen. On a row house it comes out through the basement wall or the porch ceiling. GFCI guards each run and splices sit in sealed weatherproof boxes, since NOAA puts January lows near 23°F. Inspection Bureau, Inc. (IBI) inspects electrical work in the city, and we pull the permit where one is needed, priced up front.',
+        body: 'Nearly every house here has nothing outside the back door, so the usual answer is a new circuit, often switched from the kitchen. On a row house it comes out through the basement wall or the porch ceiling. Because NOAA puts January lows near 23°F, GFCI guards each run and splices sit in sealed weatherproof boxes. Inspection Bureau, Inc. (IBI) inspects electrical work in the city, and we pull the permit where one is needed, with the price given up front.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lower Price Hill Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Does wiring a stoop or back porch in Lower Price Hill take long?',
-        a: 'Most patio installs are done in a single day, though a two-family house with separate switching runs longer than a lone stoop light. Hanging fixtures where an outdoor circuit already exists is quiet. When we have to open a porch ceiling or a soffit, the owner and the tenants hear about it first.',
+        a: 'Most patio installs are done in a single day, though a two-family house with separate switching runs longer than a lone stoop light. Hanging fixtures where an outdoor circuit already exists is the simple case and causes little disruption. When we have to open a porch ceiling or a soffit, the owner and the tenants hear about it first.',
       },
       {
         q: 'How do you wire outdoor lights safely on an old house in Lower Price Hill?',

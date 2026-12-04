@@ -46,7 +46,7 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Delhi Hills?',
-        a: 'It comes down to which drain is plugged, how far along the line the plug is and whether clearing it takes a snake, jetting or a camera. Roots in a long lateral take more work than a bathroom sink. You approve a flat rate before we begin, and qualifying homeowners can finance.',
+        a: 'It comes down to which drain is plugged, how far along the line the plug sits and whether clearing it takes a snake, jetting or a camera. Roots in a long lateral take more work than a bathroom sink, so the two are priced very differently. Either way, you approve a flat rate before we begin, and qualifying homeowners can finance.',
       },
       {
         q: 'How often should drains be cleaned in Delhi Hills?',
@@ -54,7 +54,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'What keeps causing clogs in my main line in Delhi Hills?',
-        a: 'Either buildup of grease, hair, soap and food, or roots and a damaged, sagging section holding debris. In laterals the age of most here, roots turn up often. A camera tells the causes apart, so you know whether one cleaning will last.',
+        a: 'It’s usually one of two things: buildup of grease, hair, soap and food, or roots and a damaged, sagging section holding debris. In laterals the age of most here, roots turn up often, working in at old joints. A camera tells the causes apart, so you know whether one cleaning will last or the pipe itself needs attention.',
       },
     ],
   },

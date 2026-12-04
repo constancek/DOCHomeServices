@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Wyoming was built before 1980, 92.7% by Census figures, with a median of 1954 and the oldest houses around the Village Historic District. In houses that age, a mini-split came later, usually for a third-floor attic room, a glassed-in porch or a rear addition beyond the ducts, its copper clipped to an exterior wall. Owners occupy 88.9% of homes here. Before a screw comes out of the head, you know the failed part and the flat price.',
+    'Nearly every home in Wyoming was built before 1980, 92.7% by Census figures, with a median of 1954 and the oldest houses around the Village Historic District. In houses that age, a mini-split came later, usually for a third-floor attic room, a glassed-in porch or a rear addition beyond the ducts, its copper clipped to an exterior wall. Owners occupy 88.9% of homes here, so we are usually talking with the person who lives with the unit. Before a screw comes out of the head, you know the failed part and the flat price.',
   emergencyParagraph:
-    'On about 21 days a year, National Weather Service records show Cincinnati at 90F or above, and a third-floor bedroom in Wyoming gets hot without its head. Babies and older relatives suffer first. Should water creep toward the plaster below, or a breaker snap off again, cut power and leave it. Same-day visits cover most calls, weekends too.',
+    'On about 21 days a year, National Weather Service records show Cincinnati at 90F or above, and a third-floor bedroom in Wyoming gets hot fast without its head running. Babies and older relatives feel it first. If water starts creeping toward the plaster below, or a breaker snaps off again, cut power to the unit and leave it alone until we get there. Same-day visits cover most calls, weekends too.',
   commonIntro:
     'In the older houses of Wyoming, where ductless systems were added room by room, these problems come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Run through the easy checks before you call us in Wyoming. Fresh batteries go in the remote, and its screen should read cooling, heating or dry, since fan alone just pushes the same air around. The breaker needs to be on, and the disconnect beside the condenser shouldn’t be pulled. Behind the head’s hinged face, the filters come out for a rinse under the tap and go back dry. Keep leaves off the condenser. Past those checks, a dripping head, frosted copper in July, a code that won’t stay gone, or grinding behind the vanes is ours. You get the quote before we fix anything.',
+        body: 'Run through the easy checks before you call us in Wyoming. Fresh batteries go in the remote, and its screen should read cooling, heating or dry, since fan alone just pushes the same air around. The breaker needs to be on, and the disconnect beside the condenser shouldn’t be pulled. Behind the head’s hinged face, the filters come out for a rinse under the tap and go back dry, and outside, keep leaves off the condenser. Past those checks, a dripping head, frosted copper in July, a code that won’t stay gone, or grinding behind the vanes is ours to find, and you get the quote before we fix anything.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Wyoming',

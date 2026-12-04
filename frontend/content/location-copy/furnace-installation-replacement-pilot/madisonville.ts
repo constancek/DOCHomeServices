@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is really two places. Around Whetsel and Bramble avenues, Census figures put 65.9% of homes before 1940, mostly on gas, so the furnace sits in a basement, often venting into an old masonry chimney through ductwork laid out for its predecessor. Toward Red Bank Road, newer apartment buildings lean on electric heat, a heat pump or closet furnace, and the owner makes the call. A high-efficiency gas furnace needs a plastic wall vent and a condensate drain. The flat price comes first, and a repair when it’s enough.',
+    'Madisonville is really two places. Around Whetsel and Bramble avenues, Census figures put 65.9% of homes before 1940, mostly on gas, so the furnace sits in a basement, often venting into an old masonry chimney through ductwork laid out for its predecessor. Toward Red Bank Road, newer apartment buildings lean on electric heat, a heat pump or closet furnace, and the owner makes the call. In those older basements, a high-efficiency gas furnace needs a plastic wall vent and a condensate drain. The flat price comes first, and we point you to a repair when it’s enough.',
   emergencyParagraph:
-    'By NOAA’s count, about 100 nights a year freeze, and a cold house is dangerous for a newborn or frail grandparent. If there’s a gas odor, get everyone out, leave the lights alone and call the gas company outside. A carbon monoxide alarm empties the house first. We can usually swap the furnace that day, weekends included.',
+    'By NOAA’s count, about 100 nights a year freeze, and a cold house is dangerous for a newborn or frail grandparent. A failing furnace can bring other dangers too: if there’s a gas odor, get everyone out, leave the lights alone and call the gas company from outside, and a carbon monoxide alarm empties the house first. We can usually swap the furnace that day, weekends included.',
   commonIntro:
     'In Madisonville, the furnaces we replace come from century-old basements on one side and apartment closets on the other. Here’s what tells us a unit is finished:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Madisonville',
-        body: 'We calculate the heat a home actually sheds on a Cincinnati winter night and size from there, never from the old furnace’s tag. A furnace that’s too big fires briefly, shuts off, and leaves hot and cold rooms. Gas homes, with service from Duke Energy, normally get gas again, and electric apartments stay electric; a heat pump with a gas furnace as backup gets a mention only if it fits. Radiator houses need a boiler, not ducts added. We review venting, the gas pipe and ductwork, pull the city permit and take the old unit away.',
+        body: 'We calculate the heat a home actually sheds on a Cincinnati winter night and size from there, never from the old furnace’s tag, because a furnace that’s too big fires briefly, shuts off, and leaves hot and cold rooms. The fuel usually stays the same: gas homes, with service from Duke Energy, normally get gas again, and electric apartments stay electric, while a heat pump with a gas furnace as backup gets a mention only if it fits. Radiator houses need a boiler, not ducts added. Before installation we review venting, the gas pipe and ductwork, then pull the city permit and take the old unit away.',
       },
       {
         title: 'Financing a New Furnace in Madisonville',
-        body: 'Financing is available for a new furnace, with an instant credit decision and no penalty for paying ahead. The flat-rate total is approved before we start, so a family whose furnace quit in a freeze doesn’t have to wait on savings. An owner replacing furnaces across several apartments in Madisonville can put them on the same financing. You can apply while we’re there.',
+        body: 'Financing is available for a new furnace, with an instant credit decision and no penalty for paying ahead, and you can apply while we’re at the house. The flat-rate total is approved before we start, so a family whose furnace quit in a freeze doesn’t have to wait on savings to get heat back. An owner replacing furnaces across several apartments in Madisonville can put them on the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Furnace Installation',
     whyParagraph:
-      'Family owned since 1993, we install in pre-war basements and rental closets alike. The technicians are licensed and insured and have passed background checks and drug tests. Owners and landlords see the price first.',
+      'Family owned since 1993, we install in pre-war basements and rental closets alike, with technicians who are licensed and insured and have passed background checks and drug tests. Owners and landlords alike see the price before we start.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a new furnace in Madisonville?',
-        a: 'You get a flat rate before any work, built from gas or electric, the furnace size the space needs, venting, duct work and how easy the furnace is to reach. An old basement stair and a ground-floor closet are priced differently. Financing is an option.',
+        a: 'You get a flat rate before any work, built from whether the furnace is gas or electric, the size the space needs, the venting, the duct work and how easy the furnace is to reach. That last point is why an old basement stair and a ground-floor closet are priced differently. Financing is an option if you want to spread the cost.',
       },
       {
         q: 'Is replacing an old furnace better than repairing it in Madisonville?',

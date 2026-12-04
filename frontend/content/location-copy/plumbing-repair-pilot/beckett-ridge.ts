@@ -4,7 +4,7 @@ export const beckettRidge: LocationServiceCopy = {
   localParagraph:
     'In Beckett Ridge, the call we get most is a toilet in a busy family bathroom that just won’t shut up. This planned community around the golf course was mostly built in the 1980s and 1990s, with a midpoint house from 1990, and most homes are owner-occupied. Original cartridges, fill valves and shower valves from that era are now wearing out together. Townhomes and condos add shared walls to the picture. We pin down the part that failed and settle a set price with you first.',
   emergencyParagraph:
-    'A burst washer hose or an overflowing toilet upstairs can drench the ceiling below or the townhome next door, and every hour widens the damage. Close the main and keep older relatives off wet floors. After the usual first freeze near October 25, lines inside outside walls can freeze. Most calls get a plumber that day, weekends too.',
+    'A burst washer hose or an overflowing toilet upstairs can drench the ceiling below or the townhome next door, and every hour widens the damage, so close the main first and keep older relatives off the wet floors. Cold weather brings its own version of the problem: after the usual first freeze near October 25, lines inside outside walls can freeze. Most calls get a plumber that day, weekends too.',
   commonIntro:
     'Two-story houses and townhomes from the 1980s and 90s line the streets of Beckett Ridge, and these signs start most calls.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Beckett Ridge',
-        body: 'In two-story houses and townhomes, leaks usually begin at an upstairs toilet, tub or shower and first appear as a ceiling stain beneath. By that point a slow drip may have wasted tens of thousands of gallons. Our detection tools pinpoint the source inside drywall or the ceiling, we open a small square and rebuild the seal, fitting or valve that quit. In townhomes the party wall gets checked as well, since water there can reach a neighbor. Quick repair saves drywall and keeps mold from growing.',
+        body: 'In two-story houses and townhomes, leaks usually begin at an upstairs toilet, tub or shower and first appear as a ceiling stain beneath. By the time that stain shows, a slow drip may have wasted tens of thousands of gallons. Our detection tools pinpoint the source inside the drywall or ceiling, so we open only a small square and rebuild the seal, fitting or valve that quit. In townhomes we check the party wall as well, since water there can reach a neighbor. The sooner the repair happens, the more drywall is saved and the less chance mold has to grow.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Beckett Ridge',
-        body: 'Rinse the aerator when one faucet slows. If every faucet slows, the line coming into the house becomes the likelier cause. A toilet that plugs every few weeks may have a partial block in its trapway or further along. We sort out which, balance pressure between upstairs and downstairs baths and offer periodic checkups, so the repair holds the first time.',
+        body: 'Rinse the aerator when one faucet slows. If every faucet slows, the line coming into the house becomes the likelier cause. Toilets give similar clues, and one that plugs every few weeks may have a partial block in its trapway or further along. We sort out which, balance pressure between upstairs and downstairs baths and offer periodic checkups, so the repair holds the first time.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Plumbing Repair',

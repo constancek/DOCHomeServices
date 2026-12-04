@@ -8,7 +8,7 @@ export const southgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Southgate. Who books the furnace tune-up?',
-      a: 'Your landlord or building manager does, since the furnace is theirs. Report a smell, a new noise or uneven heat to them in writing. We service furnaces, not leases. For owners, we can work through every unit in a building on one visit and price them on one quote.',
+      a: 'Your landlord or building manager does, since the furnace is theirs, so report a smell, a new noise or uneven heat to them in writing. We service furnaces, not leases. Owners who book us can have every unit in a building worked through on one visit and priced on one quote.',
     },
     {
       q: 'Our house in Southgate is from before 1940. Is the chimney a concern for the furnace?',
@@ -27,24 +27,24 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Southgate',
-        body: 'In Southgate, we work the same sequence in a basement as in an apartment closet. First the filter, swapped when it’s dusty. Next the blower: wheel cleaned, motor listened to and checked. Then controls: the thermostat asked for heat, wiring connections snugged, the limit switch, flame sensor and pressure switch each tested. Gas units get their burners, igniter and flame examined and their heat exchanger looked over for cracks. Venting comes last, and in a pre-1940 house that means the connection into the chimney. One complete heating cycle wraps up the visit. Repairs are priced first, with nothing replaced unless you agree.',
+        body: 'In Southgate, we work the same sequence in a basement as in an apartment closet. It starts with the filter, swapped when it’s dusty, and moves to the blower, where the wheel is cleaned and the motor listened to and checked. The controls come next: the thermostat is asked for heat, wiring connections are snugged, and the limit switch, flame sensor and pressure switch are each tested. Gas units get their burners, igniter and flame examined and their heat exchanger looked over for cracks. Venting comes last, and in a pre-1940 house that means the connection into the chimney. One complete heating cycle wraps up the visit, and any repair is priced first, with nothing replaced unless you agree.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For Southgate, here’s where a tune-up pays: a furnace with no service record, a house you closed on recently, a landlord’s units before the first cold week, or a furnace that has begun short cycling, squealing, rattling or putting out a burnt-dust smell that won’t quit. Here’s where it doesn’t: a furnace we tuned last October that’s been running fine. A furnace giving no heat is a job for Furnace Repair. If a cracked heat exchanger has already been confirmed, the tune-up fee is better put toward the replacement. Boilers and heat pumps have their own services. Your share, between annual visits: dirty filters out, registers clear.',
+        body: 'In Southgate, a tune-up pays for a furnace with no service record, a house you closed on recently, a landlord’s units before the first cold week, or a furnace that has begun short cycling, squealing, rattling or putting out a burnt-dust smell that won’t quit. It doesn’t pay for a furnace we tuned last October that’s been running fine. A furnace giving no heat is a job for Furnace Repair, and if a cracked heat exchanger has already been confirmed, the tune-up fee is better put toward the replacement. Boilers and heat pumps have their own services. Between annual visits, your share is pulling dirty filters and keeping registers clear.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Southgate',
-        body: 'Electric heat edges out gas in Southgate, though not by much. On an electric furnace, the elements are tested with a meter, the sequencers run through their steps, the wiring checked for loose or browned terminals, and the airflow confirmed. On gas, the burners, igniter, flame sensor, gas fitting, heat exchanger and vent connector. An apartment closet also gets cleared of anything stacked against the cabinet. Heat pumps are booked separately.',
+        body: 'Electric heat edges out gas in Southgate, though not by much, so a tune-up here covers both. On an electric furnace, the elements are tested with a meter, the sequencers run through their steps, the wiring is checked for loose or browned terminals, and the airflow is confirmed. On a gas furnace, we check the burners, igniter, flame sensor, gas fitting, heat exchanger and vent connector. An apartment closet also gets cleared of anything stacked against the cabinet. Heat pumps are booked separately.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Book Furnace Maintenance With Us',
     whyParagraph:
-      'In Southgate, our furnace calendar alternates between pre-war basements and apartment closets. Background checks and drug tests are required of all staff, our technicians are licensed and insured, and owners approve a flat price before we start.',
+      'In Southgate, our furnace calendar alternates between pre-war basements and apartment closets, and the same standards follow us into both. Background checks and drug tests are required of all staff, our technicians are licensed and insured, and owners approve a flat price before we start.',
     sharedFaqs: [
       {
         q: 'How do you price a furnace tune-up in Southgate?',
-        a: 'One flat price per furnace, quoted ahead of time. Fuel and the path to the furnace set it, and a landlord’s whole building can sit on a single quote. A worn part we find is priced on its own; nothing happens without the owner saying yes.',
+        a: 'We charge one flat price per furnace, quoted ahead of time, and it depends on the fuel the furnace burns and how easy the path to it is. A landlord with a whole building can have every unit on a single quote. If we find a worn part during the tune-up, it gets its own price, and nothing is replaced without the owner saying yes.',
       },
       {
         q: 'How often should furnaces in Southgate be serviced?',

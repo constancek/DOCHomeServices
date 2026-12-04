@@ -35,7 +35,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Sedamsville',
-        body: 'Back decks and small terraces carved into the slope hold most tubs here, and rain sheeting off the hill keeps them damp. Our conduit and fittings carry outdoor weather ratings, sealing the splices against runoff and January ice. The shutoff hangs where you can spot it from the tub, a safe step back from the rim, nearby metal gets bonded, and flooded spa gear stays dead until we test it.',
+        body: 'Back decks and small terraces carved into the slope hold most tubs here, and rain sheeting off the hill keeps them damp. For that reason our conduit and fittings carry outdoor weather ratings, with the splices sealed against runoff and January ice. The shutoff hangs where you can spot it from the tub, a safe step back from the rim, and nearby metal gets bonded. If runoff ever floods the spa gear, it stays dead until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Hot Tub Wiring',

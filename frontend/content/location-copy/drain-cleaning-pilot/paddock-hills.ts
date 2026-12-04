@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, and those older homes usually drain through cast iron, with a floor drain in the basement and a lateral that tree roots can reach. Apartment buildings nearby came later and tend to clog at kitchen and bath lines, sometimes across a shared stack. Census figures show roughly four in ten homes built before 1940 and many households renting. Tenants bring clogs to management, and the owner approves a fixed price before work starts.',
+    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, and Census figures show roughly four in ten homes built before 1940. Those older homes usually drain through cast iron, with a floor drain in the basement and a lateral that tree roots can reach. Apartment buildings nearby came later and tend to clog at kitchen and bath lines, sometimes across a shared stack, and many households in them rent. Tenants bring clogs to management, and the owner approves a fixed price before work starts.',
   emergencyParagraph:
-    'A stopped main can force sewage up through a basement floor drain or a ground-floor tub. Keep toddlers and anyone with a fragile immune system clear of it, and know that plaster and floors absorb more by the hour. Hold off on water use and let MSD know within 48 hours. Most get cleared the same day, weekends included.',
+    'A stopped main can force sewage up through a basement floor drain or a ground-floor tub. Keep toddlers and anyone with a fragile immune system clear of it, and know that plaster and floors absorb more by the hour it sits. Holding off on water use keeps more from coming up, and MSD should hear about it within 48 hours. Most get cleared the same day, weekends included.',
   commonIntro:
     'In Paddock Hills, Tudor and Dutch Colonial basements and newer apartment stacks give off these warnings.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Paddock Hills',
-        body: 'We look before we clear, feeding a camera into the line when the clog is deep or keeps coming back. A cable machine fits a single blockage. Hydro jetting, high-pressure water against the walls, scrubs fat and scale out of main lines and stubborn apartment stacks. In older laterals here, a repeat clog can mean roots or a cracked, sagging length, and the footage shows which. Cracked pipe is a repair. Afterward we run each fixture we worked on, watch it drain and leave a few tips, plus an optional yearly cleaning.',
+        body: 'We look before we clear, feeding a camera into the line when the clog is deep or keeps coming back. A cable machine fits a single blockage. Hydro jetting, high-pressure water against the walls, scrubs fat and scale out of main lines and stubborn apartment stacks. In older laterals here, a repeat clog can mean roots or a cracked, sagging length, and the footage shows which, since cracked pipe needs a repair rather than another cleaning. Afterward we run each fixture we worked on, watch it drain and leave a few tips, plus an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Paddock Hills',
@@ -54,7 +54,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Why does my drain in Paddock Hills keep clogging?',
-        a: 'In most cases fat, hair, soap and food rebuilt on what the last fix left. In an older house, roots or a cracked, sagging line may be at fault. The camera says which, so the repair fits what’s actually in the pipe.',
+        a: 'In most cases it’s fat, hair, soap and food rebuilding on whatever the last fix left behind. In an older house, roots or a cracked, sagging line may be at fault instead. The camera shows which it is, so the repair fits what’s actually in the pipe.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Paddock Hills',
-        body: 'In Paddock Hills, homeowners mostly want light spread evenly across a room, not merely more of it. We study the layout, then suggest fittings and positions, perhaps recessed LED in a lounge ceiling, a matched set of wall sconces or a stronger lamp for a long hallway. Next we plan the feeds, install, check brightness and sign off on code. Inside an LED, current passes through a semiconductor that glows on its own, no hot filament involved, so it stays cooler, uses less power and holds its output. If a fitting quits before we arrive, try a spare bulb and test the toggle and breaker.',
+        body: 'In Paddock Hills, homeowners mostly want light spread evenly across a room, not merely more of it. We study the layout, then suggest fittings and positions, perhaps recessed LED in a lounge ceiling, a matched set of wall sconces or a stronger lamp for a long hallway. Once you agree, we plan the feeds, install, check brightness and sign off on code. The LEDs themselves work differently from the old bulbs: inside one, current passes through a semiconductor that glows on its own, no hot filament involved, so it stays cooler, uses less power and holds its output. If a fitting quits before we arrive, try a spare bulb and test the toggle and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Paddock Hills',
@@ -35,7 +35,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Paddock Hills',
-        body: 'In the lounges and bedrooms of Tudor and Dutch Colonial houses around Paddock Hills, a mellow 2700K looks best, with dimming on the dining room switch. Kitchens want crisper light near 3000K, and lamps of high color rendering keep a roast looking appetising rather than grey. Cool tones suit a garage or cellar workbench far better than anywhere you sit.',
+        body: 'In the lounges and bedrooms of Tudor and Dutch Colonial houses around Paddock Hills, a mellow 2700K looks best, with dimming on the dining room switch. Kitchens want crisper light near 3000K, and lamps of high color rendering keep a roast looking appetizing rather than gray. Cool tones belong at a garage or cellar workbench, where the job is seeing detail, far more than anywhere you sit.',
       },
     ],
     whyTitle: 'Why Homeowners in Paddock Hills Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const paddockHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Paddock Hills?',
-        a: 'Fittings themselves cost little now, and the real spend is labour and cable, whether recessed housings, a cupboard strip, fresh circuits or dimmers that have to go. You get one flat figure before work, built from the fitting count, how involved the install is and the lighting style. Qualifying homeowners can finance it.',
+        a: 'Fixtures themselves cost little now, so the real spend is labor and cable, whether that means recessed housings, a cabinet strip, fresh circuits or dimmers that have to go. You get one flat figure before work, built from the fixture count, how involved the install is and the lighting style you pick, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do my LED bulbs pulse when I dim them?',

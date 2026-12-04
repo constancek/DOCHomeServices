@@ -27,11 +27,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Dillonvale',
-        body: 'In Dillonvale, a house from the 1950s may hold a fan from a recent remodel, so the house’s date proves little. We read the fan instead, by its years, its pull and the spot where its duct ends. A firm housing that vents outside, with a burned-out motor, a loose splice or a flaky switch, gets fixed. A fan that’s old, underpowered for the bathroom, or blowing into the attic gives way to a correctly sized one, which helps hold mildew back. Safety and cost get talked through, and then you get one price.',
+        body: 'In Dillonvale, a house from the 1950s may hold a fan from a recent remodel, so the house’s date proves little about what’s in the bathroom ceiling. We read the fan instead, judging how many years it has run, how much air it pulls and the spot where its duct ends. A firm housing that vents outside, held back only by a burned-out motor, a loose splice or a flaky switch, gets fixed in place. A fan that’s old, underpowered for the bathroom, or blowing into the attic gives way to a correctly sized one, because moving damp air outdoors is what helps hold mildew back. Before any work, we talk through the safety points and what each choice costs, and then you get one price.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Dillonvale',
-        body: 'Steam that’s piped into an attic or a wall cavity just parks there, soaking batts and framing until mold appears. Because fans in Dillonvale were often added after the houses went up, that’s our first stop in the attic. We lengthen or replace the duct, end it at a hooded roof or side-wall cap and tape each joint. A bath with attic space above goes up and out the roof; a basement bath leaves through the wall above grade. The cap’s damper keeps cold air from blowing back in.',
+        body: 'Steam that’s piped into an attic or a wall cavity just parks there, soaking batts and framing until mold appears. Because fans in Dillonvale were often added after the houses went up, where the duct actually ends is the first thing we check in the attic. We lengthen or replace the duct, end it at a hooded roof or side-wall cap and tape each joint so the moist air can’t escape along the way. The route depends on where the bath sits: one with attic space above goes up and out the roof, while a basement bath leaves through the wall above grade. Either way, the cap’s damper closes when the fan stops, which keeps cold air from blowing back in.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Dillonvale',

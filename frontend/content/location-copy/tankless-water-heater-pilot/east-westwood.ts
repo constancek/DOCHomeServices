@@ -4,13 +4,13 @@ export const eastWestwood: LocationServiceCopy = {
   localParagraph:
     'Census figures show 75.9% of homes in East Westwood rented, and 39.7% sit in buildings of five or more units, so here a tankless switch is nearly always a landlord’s call. Most buildings date from the 1940s onward, with a median of 1958. Electric heat is widespread, and an electric on-demand heater pulls heavy current, often past what a 1950s apartment panel can spare. Gas models need their own exhaust, never a shared flue. Owners see a flat price first.',
   emergencyParagraph:
-    'Dripping heater: turn the cold handle under it off, then cut its breaker or gas. A gas smell: everyone out, nobody flips a light or relights anything, and someone calls the gas company outside. Carbon monoxide alarm: clear the apartment. Babies, older neighbors and the sick need hot water back fast. Same-day trucks on most calls, weekends too.',
+    'If the heater is dripping, turn the cold handle under it off, then cut its breaker or gas. If you smell gas, everyone goes out, nobody flips a light or relights anything, and someone calls the gas company from outside, while a carbon monoxide alarm means clearing the apartment. Babies, older neighbors and the sick need hot water back fast, so we send same-day trucks on most calls, weekends too.',
   commonIntro:
     'Landlords and tenants in East Westwood usually call about tankless units for one of these reasons:',
   localFaqs: [
     {
       q: 'My apartment in East Westwood has no hot water. Who do I call?',
-      a: 'Write to your landlord or property manager. Before you do, check the heater’s breaker and open the tap fully. Under ORC 5321.04, Ohio owners must keep supplied appliances in working order, (A)(4), and supply reasonable hot water, (A)(6); booking the repair is their job. We install and fix tankless water heaters, not leases.',
+      a: 'Write to your landlord or property manager, after checking the heater’s breaker and opening the tap fully. Booking the repair is their job: under ORC 5321.04, Ohio owners must keep supplied appliances in working order, (A)(4), and supply reasonable hot water, (A)(6). We install and fix tankless water heaters, not leases.',
     },
     {
       q: 'Can a landlord in East Westwood put electric tankless units in several apartments?',
@@ -29,11 +29,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in East Westwood',
-        body: 'Because a tankless heater warms water while it flows rather than keeping a tank hot, the second tenant in the shower isn’t left with lukewarm, and the heater frees closet floor by hanging on the wall. In East Westwood the panel usually settles it: electric models need serious capacity, and many older apartment panels fall short. On gas, it comes down to supply pipe and a new exhaust route. Fixtures used at once matter too. A small unit with a working tank is better served by keeping its tank. Financing is available, with an instant credit decision and no prepayment penalty.',
+        body: 'Because a tankless heater warms water while it flows rather than keeping a tank hot, the second tenant in the shower isn’t left with lukewarm, and the heater frees closet floor by hanging on the wall. Whether one fits in East Westwood usually comes down to the panel: electric models need serious capacity, and many older apartment panels fall short. On gas, it comes down to supply pipe and a new exhaust route. The number of fixtures used at once matters too. A small unit with a working tank is better served by keeping its tank. Financing is available, with an instant credit decision and no prepayment penalty.',
       },
       {
         title: 'Tankless Water Heater Repair in East Westwood, and When You Don’t Need It',
-        body: 'A tenant can check two things before writing to the landlord. The breaker should be on; a gas model also plugs into an outlet, and a tripped GFCI or a building outage turns it off. A faucet opened a crack may not start the heat, so open it further. A few seconds of cold between showers taken back to back is expected. Building staff can pull and rinse the screen on the cold-water connection. Our part is fault codes that won’t stay cleared, water that wanders tepid or swings, heaters quitting mid-shower, ignition or flame sensor failures, scale, or leaks. Owners get a repair price and a replacement price.',
+        body: 'A tenant can check a few things before writing to the landlord. The breaker should be on, and since a gas model also plugs into an outlet, a tripped GFCI or a building outage turns it off too. A faucet opened a crack may not start the heat, so open it further, and a few seconds of cold between showers taken back to back is expected. Building staff can pull and rinse the screen on the cold-water connection. Beyond that, our part is fault codes that won’t stay cleared, water that wanders tepid or swings, heaters quitting mid-shower, ignition or flame sensor failures, scale, or leaks, and owners get a repair price and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in East Westwood',
@@ -42,7 +42,7 @@ export const eastWestwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords in East Westwood Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our tankless calls in East Westwood come from owners of apartment buildings and doubles. Licensed and insured technicians, flat prices approved up front, no overtime fees, and family owned since 1993.',
+      'Most of our tankless calls in East Westwood come from owners of apartment buildings and doubles. They get licensed and insured technicians, flat prices approved up front and no overtime fees from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does tankless work cost for a rental in East Westwood?',

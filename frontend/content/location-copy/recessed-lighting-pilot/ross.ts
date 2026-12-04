@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Kitchen counters are where most recessed lighting jobs start in Ross, since a ranch built along Hamilton Cleves Road in the 1970s seldom gave them decent light. Census figures show a median year built of 1972, with almost half the houses dating from the 1960s and 1970s and about 82 in 100 standing on their own lots. Those homes typically carry an attic over the main floor and a lower level finished later, so cabling each light is usually manageable. Your price and layout are settled before any cut.',
+    'Kitchen counters are where most recessed lighting jobs start in Ross, since a ranch built along Hamilton Cleves Road in the 1970s seldom gave them decent light. Census figures show a median year built of 1972, with almost half the houses dating from the 1960s and 1970s and about 82 in 100 standing on their own lots. Those homes typically carry an attic over the main floor and a lower level finished later, so cabling each light is usually manageable, and your price and layout are settled before any cut.',
   commonIntro:
     'Around Ross Township, most of the recessed lights we put in go into 1960s and 1970s family houses, in rooms such as these.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Ross',
-        body: 'In Ross, a main-floor ceiling almost always has an attic above it holding insulation, so we use housings approved for direct contact. Any fire-rated ceiling in the house gets a plan before cutting. Fresh lights generally mean a dedicated circuit, or at the least a look at what the circuit they would share already powers, and the wiring that is there now stays protected. An open lower-level ceiling is the plain version of the job. Finished drywall upstairs calls for careful openings and can call for extra cable, and that is priced in before work begins.',
+        body: 'In Ross, a main-floor ceiling almost always has an attic above it holding insulation, so we use housings approved for direct contact with it, and any fire-rated ceiling in the house gets a plan before we cut. The new lights also need power, which generally means a dedicated circuit, or at the least a look at what the circuit they would share already powers, while the wiring that is there now stays protected. How much work that takes depends on the ceiling. An open lower-level ceiling is the plain version of the job, because the joists and cable runs are in view. Finished drywall upstairs calls for careful openings and can call for extra cable, and that is priced in before work begins.',
       },
       {
         title: 'LED Recessed Lighting by Room in Ross',
-        body: 'In a kitchen in Ross, LED lights over the counters make chopping vegetables or reading a recipe card easier. A finished lower level gets bright, even light with nothing hanging off a low ceiling. Bathrooms call for a damp-location fixture. A hallway or a hutch can take softer accent light. LEDs keep going for many years, need fewer bulb changes and draw less electricity than old bulbs.',
+        body: 'In a kitchen in Ross, LED lights over the counters make chopping vegetables or reading a recipe card easier, and other rooms get fixtures matched to their own needs. A finished lower level gets bright, even light with nothing hanging off a low ceiling, while bathrooms call for a damp-location fixture and a hallway or a hutch can take softer accent light. Wherever they go, LEDs keep going for many years, need fewer bulb changes and draw less electricity than old bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Recessed Lighting',
     whyParagraph:
-      'Our electricians are licensed and insured, and they look in the attic and at the circuit before cutting. Each light is spaced so the room glows evenly, wired to code and priced flat in advance.',
+      'Our electricians are licensed and insured, and before cutting a single hole they look in the attic and check the circuit that will feed the lights. Each light is spaced so the room glows evenly, wired to code and priced flat in advance.',
     sharedFaqs: [
       {
         q: 'What will recessed lighting run me for a house in Ross?',

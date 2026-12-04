@@ -35,7 +35,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Cheviot',
-        body: 'Cheviot is upland with no river crossing it, so here the threat is weather rather than floodwater. Conduit and fittings rated for outdoor use carry the circuit through rain, freeze-thaw and July sun. The disconnect goes where a person standing at it can see the tub, yet set back from the water’s edge. Every metal part near the spa is bonded together, and an inspector checks the work. Most tubs here end up on a back patio.',
+        body: 'Cheviot is upland with no river crossing it, so here the threat is weather rather than floodwater. Most tubs end up on a back patio, out in the open, so conduit and fittings rated for outdoor use carry the circuit through rain, freeze-thaw and July sun. The disconnect goes where a person standing at it can see the tub, yet set back from the water’s edge. Every metal part near the spa is bonded together, and an inspector checks the work.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Cheviot Choose Us for Hot Tub Wiring',

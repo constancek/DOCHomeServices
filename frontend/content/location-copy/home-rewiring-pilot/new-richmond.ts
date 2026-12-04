@@ -31,7 +31,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in New Richmond',
-        body: 'What the meter readings show matters more than the date on the deed. Swapping ungrounded outlets for grounded ones, giving a kitchen its own lines or redoing the circuits in a single bedroom are partial jobs, and that describes most work in New Richmond. When original cable runs through every wall, or testing finds knob-and-tube or aluminum all over, you get two prices, partial and whole-home, and the call is yours. First, press reset on the GFCIs near sinks, in the garage and outside, because a tripped one can kill outlets elsewhere. A lone dead receptacle is usually just a worn receptacle.',
+        body: 'What the meter readings show matters more than the date on the deed. Swapping ungrounded outlets for grounded ones, giving a kitchen its own lines or redoing the circuits in a single bedroom are partial jobs, and that describes most work in New Richmond. When original cable runs through every wall, or testing finds knob-and-tube or aluminum all over, you get two prices, partial and whole-home, and the call is yours. Before any of that, if outlets have gone dead, press reset on the GFCIs near sinks, in the garage and outside, because a tripped one can kill outlets elsewhere. A lone dead receptacle is usually just a worn receptacle, not a sign the whole house needs work.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in New Richmond',
@@ -52,7 +52,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Why not rewire a house myself in New Richmond?',
-        a: 'Because the cable you’re handling may still be energized, and the code has little slack. A slip can leave a hidden fire hazard, give someone a shock, sink the inspection and complicate an insurance claim. Our licensed crew knows grounding and load balance. Flipping a breaker or GFCI back on is fine to try.',
+        a: 'Because the cable you’re handling may still be energized, and the code has little slack. A slip can leave a hidden fire hazard, give someone a shock, sink the inspection and complicate an insurance claim. Our licensed crew works through the grounding and load balance on every rewire so none of that lands on you. Flipping a breaker or GFCI back on is still fine to try yourself.',
       },
     ],
   },

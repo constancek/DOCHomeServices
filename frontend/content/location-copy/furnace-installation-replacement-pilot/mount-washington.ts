@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Most of Mount Washington is post-war; Census figures show just 11.4% of its homes are older than 1940. So the furnace is downstairs or off the laundry with its flue and ductwork already routed, and the replacement bolts into the same spot. Electric heat covers 35.8% of homes, a figure that folds in heat pumps and baseboard, not just furnaces. Apartment buildings tuck furnaces into closets, and those are the landlord’s decision. We quote a set figure before starting, or point you to a repair when that’s the real fix.',
+    'Most of Mount Washington is post-war; Census figures show just 11.4% of its homes are older than 1940. So the furnace is downstairs or off the laundry with its flue and ductwork already routed, and the replacement bolts into the same spot. Not every house burns gas, though, since electric heat covers 35.8% of homes, a figure that folds in heat pumps and baseboard, not just furnaces. Apartment buildings tuck furnaces into closets, and those are the landlord’s decision. We quote a set figure before starting, or point you to a repair when that’s the real fix.',
   emergencyParagraph:
-    'January lows run about 23F, NOAA says, so a house with no heat can’t wait till Monday. If you notice gas, get out without touching a switch and phone the gas company outside. Clear the house first if the carbon monoxide alarm goes. Babies, older parents and anyone sick go first. We replace same day on most calls, weekends included.',
+    'January lows run about 23F, NOAA says, so a house with no heat can’t wait till Monday, and we replace same day on most calls, weekends included. Before you call, put safety first. If you notice gas, get out without touching a switch and phone the gas company from outside. If the carbon monoxide alarm goes, clear the house first, starting with babies, older parents and anyone sick.',
   commonIntro:
     'Mount Washington is mostly detached houses from the 1940s through the 1970s, plus apartment buildings, and these are the signs we see before a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mount Washington, and When a Repair Will Do',
-        body: 'A post-war house can hide a furnace with years of service in it, so we test before anyone talks about replacing. Should the trouble be one dead igniter or a tired control board on a recent unit, that part gets swapped and you’re told nothing more is needed. A crack in the heat exchanger flips the answer: carbon monoxide could reach the rooms, so the furnace is shut off for good. Repeat visits, obsolete parts, distant rooms that stay cool, or a wish to schedule this in autumn instead of during a January freeze lead the same way. You see both prices.',
+        body: 'A post-war house can hide a furnace with years of service in it, so we test before anyone talks about replacing. Should the trouble be one dead igniter or a tired control board on a recent unit, that part gets swapped and you’re told nothing more is needed. A crack in the heat exchanger flips the answer: carbon monoxide could reach the rooms, so the furnace is shut off for good. Repeat visits, obsolete parts, distant rooms that stay cool, or a wish to schedule this in autumn instead of during a January freeze point toward replacement too. Whichever way it leans, you see both prices before deciding.',
       },
       {
         title: 'Choosing the Right New Furnace in Mount Washington',
@@ -37,7 +37,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Mount Washington',
-        body: 'Financing is an option on any new furnace. Approval answers are instant, and you can clear the balance early without paying a penalty. Your signature on the flat-rate total comes before work, so a household stuck in a cold snap isn’t waiting until the money is saved. Landlords with several apartments needing new furnaces can run each unit through the same financing.',
+        body: 'Financing is an option on any new furnace, with instant approval answers and no penalty if you clear the balance early. Because your signature on the flat-rate total comes before work, a household stuck in a cold snap can go ahead with the replacement instead of waiting until the money is saved. Landlords with several apartments needing new furnaces can run each unit through the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Furnace Installation',

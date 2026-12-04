@@ -8,7 +8,7 @@ export const bromley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our Bromley basement flooded. Can we just flip the breakers back on?',
-      a: 'No. Wiring, outlets or a panel that sat in floodwater can short or corrode later, even after drying. In April 2025 the mayor estimated 20 to 30 basements flooded in Bromley. Leave those circuits off, and we test and replace what got wet before the power comes back.',
+      a: 'No. Wiring, outlets or a panel that sat in floodwater can short or corrode later, even after drying, and Bromley has seen that kind of water: in April 2025 the mayor estimated 20 to 30 basements flooded. Leave those circuits off, and we test and replace what got wet before the power comes back.',
     },
     {
       q: 'Who is responsible for the meter and the line to my Bromley house?',
@@ -27,11 +27,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'If power is out in just the bathroom, kitchen or basement, find the GFCI outlet that tripped and reset it; a single GFCI often protects outlets in other spots. A breaker that trips once and holds after resetting doesn’t need us. Neither does a bulb that burned out. Call us after any water reaches the panel, outlets or basement wiring, when you have a fuse box or two-prong outlets in every room, or when lights flicker on more than one circuit. Selling an older Bromley house is another good reason to have the system checked.',
+        body: 'If power is out in just the bathroom, kitchen or basement, find the GFCI outlet that tripped and reset it, since a single GFCI often protects outlets in other spots. A breaker that trips once and holds after resetting doesn’t need us. Neither does a bulb that burned out. The picture changes after any water reaches the panel, outlets or basement wiring, when you have a fuse box or two-prong outlets in every room, or when lights flicker on more than one circuit, and those are the times to call us. Selling an older house in Bromley is another good reason to have the system checked.',
       },
       {
         title: 'Inspection, Repair or Rewire in Bromley?',
-        body: 'The inspection decides it, house by house. Loose connections, a breaker going bad or missing GFCI outlets are simple repairs. An overloaded fuse box or tiny panel gets replaced. Wiring that was submerged is replaced rather than trusted. If cloth or knob-and-tube wiring runs through most of the walls, we price a rewire beside spot repairs so the choice is clear. Our check is a safety inspection that ends in a written report; permitted work also needs an official inspection, and we pull the permit and arrange it. Whoever does the repairs is your call.',
+        body: 'The inspection decides it, house by house, and the findings fall into a few kinds. Loose connections, a breaker going bad or missing GFCI outlets are simple repairs. An overloaded fuse box or tiny panel gets replaced, and wiring that was submerged is replaced rather than trusted. If cloth or knob-and-tube wiring runs through most of the walls, we price a rewire beside spot repairs so the choice is clear. Our check is a safety inspection that ends in a written report, while permitted work also needs an official inspection, so we pull the permit and arrange that too. Whoever does the repairs is your call.',
       },
     ],
     whyTitle: 'Why Bromley Homeowners Call Us',
@@ -44,7 +44,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'What’s on the inspection list?',
-        a: 'Your panel or fuse box, the breakers or fuses, grounding and bonding, outlets and switches, GFCI and AFCI protection, visible wiring in the basement and attic, and power to the smoke alarms. We write up every finding for you.',
+        a: 'The list covers your panel or fuse box, the breakers or fuses, grounding and bonding, outlets and switches, GFCI and AFCI protection, visible wiring in the basement and attic, and power to the smoke alarms. We write up every finding for you.',
       },
       {
         q: 'Do the repairs have to be done by you?',

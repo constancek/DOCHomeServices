@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'In Mount Adams, half the housing predates 1940, with a median year of 1938 by Census count, so a rewire usually means a double or a little apartment building on the slope, with plaster walls. Wiring that old may be knob-and-tube or cloth-wrapped, ungrounded, feeding two-prong outlets. A few units added during the 1960s and 1970s may hold aluminum branch circuits. Our electrician meters every circuit first. When the wiring checks out, we say so, and you sign a written scope and flat rate before plaster comes down.',
+    'In Mount Adams, half the housing predates 1940, with a median year of 1938 by Census count, so a rewire usually means a double or a little apartment building on the slope, with plaster walls. Wiring that old may be knob-and-tube or cloth-wrapped, ungrounded, feeding two-prong outlets, while a few units added during the 1960s and 1970s may hold aluminum branch circuits instead. Because age alone doesn’t settle it, our electrician meters every circuit first. When the wiring checks out, we say so, and otherwise you sign a written scope and flat rate before plaster comes down.',
   commonIntro:
     'On the hill, wiring in the doubles and small apartment buildings usually gives itself away in one of these ways.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mount Adams',
-        body: 'New wiring takes out insulation that has dried and cracked over the decades and connections that have worked loose, both of which can overheat behind plaster. Faulty wiring sits high on the list of house fire causes, and an overloaded circuit makes it worse. A rewire brings grounded outlets, more circuits for the kitchen and for modern heating and cooling, and work that meets current code. It also helps at resale, because anyone buying a building this old will have its wiring picked over. A rewired unit is ready for smart devices, brighter lighting and the larger appliances tenants bring with them.',
+        body: 'New wiring takes out insulation that has dried and cracked over the decades and connections that have worked loose, both of which can overheat behind plaster. Faulty wiring sits high on the list of house fire causes, and an overloaded circuit makes it worse. In their place, a rewire brings grounded outlets, more circuits for the kitchen and for modern heating and cooling, and work that meets current code. It also helps at resale, because anyone buying a building this old will have its wiring picked over, and until then a rewired unit is ready for smart devices, brighter lighting and the larger appliances tenants bring with them.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Adams',
-        body: 'Meter readings settle the size of the job, and the building’s age only hints at it. Fixing one flat, a handful of bad runs or a kitchen short on dedicated lines counts as partial, as does trading ungrounded receptacles for three-prong ones. Original cable in every unit, or knob-and-tube and aluminum turning up floor after floor, gets a whole-building quote beside the smaller one. That bigger quote covers new breakers, a balanced load and a larger panel if the present one is maxed out. Press reset on each GFCI first, since one trip can darken a whole string. A lone dead receptacle tends to be only that receptacle.',
+        body: 'Meter readings settle the size of the job, and the building’s age only hints at it. Fixing one flat, a handful of bad runs or a kitchen short on dedicated lines counts as partial, as does trading ungrounded receptacles for three-prong ones. Original cable in every unit, or knob-and-tube and aluminum turning up floor after floor, gets a whole-building quote beside the smaller one. That bigger quote covers new breakers, a balanced load and a larger panel if the present one is maxed out. Before deciding a circuit has failed, press reset on each GFCI, since one trip can darken a whole string, and keep in mind that a lone dead receptacle tends to be only that receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Adams',
-        body: 'Tenants rarely need to leave. Our crew finishes one flat or room, restores it, then moves on, and posts notice before each shutoff. Your scope sheet marks every wall and ceiling we expect to open. Inside Cincinnati, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection under contract with the city. Filing that permit and standing with the IBI inspector at the final are both on us.',
+        body: 'Tenants rarely need to leave. Our crew finishes one flat or room, restores it, then moves on, posting notice before each shutoff, and your scope sheet marks every wall and ceiling we expect to open so the disruption is mapped in advance. Inside Cincinnati, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection under contract with the city, and filing that permit and standing with the IBI inspector at the final are both on us.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Adams Choose Us for Home Rewiring',

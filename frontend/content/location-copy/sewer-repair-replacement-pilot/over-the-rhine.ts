@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Most sewer repair in Over-the-Rhine is in old buildings with several flats, where a single lateral can carry everyone’s waste. Census figures date seven in ten homes here to 1939 or earlier and show about seven in ten households renting, so this page speaks to owners and landlords first, and to tenants, who should tell management about a backup. Clay and cast iron that old wear out, and a gut rehab is the moment to lay fresh pipe. Owners approve a fixed written price after the scope, before any digging.',
+    'Most sewer repair in Over-the-Rhine is in old buildings with several flats, where a single lateral can carry everyone’s waste. Census figures date seven in ten homes here to 1939 or earlier and show about seven in ten households renting, so this page speaks to owners and landlords first, and to tenants, who should tell management about a backup. Clay and cast iron of that age wear out, which makes a gut rehab the moment to lay fresh pipe. Whatever the job, owners approve a fixed written price after the scope, before any digging.',
   emergencyParagraph:
     'Raw sewage spreading over a basement floor in Over-the-Rhine is the emergency. Children and anyone with a run-down immune system stay out, and every flat feeding that lateral should stop running water. Report it to MSD, which wants word on City of Cincinnati backups within 48 hours. Our plumbers reach most sewer calls in Over-the-Rhine that same day, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Over-the-Rhine',
-        body: 'In Over-the-Rhine, age drives most of the damage. A lateral beneath a pre-1940 building is more often clay or cast iron. Clay admits roots at its seams, and once inside they pry cracks wider until the pipe gives. Cast iron rusts inward, and that rough crust grabs paper and grease. A line fed by several flats also takes in more debris, and a length that has settled can dip and hold standing water. Each problem needs a different fix, which is why the scope goes down first.',
+        body: 'In Over-the-Rhine, age drives most of the damage, since a lateral beneath a pre-1940 building is more often clay or cast iron, and each fails in its own way. Clay admits roots at its seams, and once inside they pry cracks wider until the pipe gives, while cast iron rusts inward and that rough crust grabs paper and grease. A line fed by several flats also takes in more debris, and a length that has settled can dip and hold standing water. Each problem needs a different fix, which is why the scope goes down first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Over-the-Rhine',
@@ -37,7 +37,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Over-the-Rhine',
-        body: 'A building this old should get its lateral scoped every couple of years in Over-the-Rhine, plus once before purchase and again after any second backup. Booked cleanouts rod out the grease and debris that a whole stack of flats sends down one pipe, and they keep that pipe moving in the stretch between inspections. Keep each recording on file for the next owner.',
+        body: 'In Over-the-Rhine, a building this old should get its lateral scoped every couple of years, plus once before purchase and again after any second backup. Between those inspections, booked cleanouts rod out the grease and debris that a whole stack of flats sends down one pipe, which keeps it moving until the next camera run. Keep each recording on file, since the next owner will want to see how the pipe has held up.',
       },
     ],
     whyTitle: 'Why Building Owners and Landlords in Over-the-Rhine Choose Us for Sewer Repair',
@@ -46,7 +46,7 @@ export const overTheRhine: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What shows an owner that the lateral itself is failing in Over-the-Rhine?',
-        a: 'Trouble in more than one flat. If the lowest unit’s floor drain rises while tenants upstairs use water, or toilets in separate flats gurgle together, the lateral is the likely source, not a fixture. Tenants who see that should alert management the same day.',
+        a: 'Trouble in more than one flat is the giveaway. If the lowest unit’s floor drain rises while tenants upstairs use water, or toilets in separate flats gurgle together, the problem is shared, which points to the lateral they all drain through rather than any one fixture. Tenants who see that should alert management the same day so the owner can have the line checked.',
       },
       {
         q: 'How is sewer work priced for a building in Over-the-Rhine?',

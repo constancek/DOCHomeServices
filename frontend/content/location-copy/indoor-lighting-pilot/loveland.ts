@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Spread over three counties, Loveland has mostly newer houses lit the same way, a builder fixture per room and open spaces it never reached. The Census puts the typical build year at 1985 and counts 3,707 detached houses among 5,511 homes. Those newer houses more often have a ground at the ceiling box, so the job tends to be adding light to tall foyers, open kitchens and family rooms. The older houses raise the ground and neutral question. We open the box, explain what’s there and price it first.',
+    'Spread over three counties, Loveland has mostly newer houses lit the same way, with a builder fixture per room and open spaces it never reached. The Census puts the typical build year at 1985 and counts 3,707 detached houses among 5,511 homes. Those newer houses more often have a ground at the ceiling box, so the job tends to be adding light to tall foyers, open kitchens and family rooms rather than fixing what’s there. The older houses in town are a different job, since their boxes raise the question of whether a ground and neutral are there at all. Either way, we open the box, explain what’s there and price it first.',
   commonIntro:
     'Up on the hills or close to downtown, houses in Loveland tend to show these signs.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Loveland',
-        body: 'Rooms in a newer house open into one another, so in Loveland, we plan the light across a whole floor instead of fixture by fixture. The island and counters get task light, and prep work stops happening in your own shadow. The family room next door gets a layered scheme, an even ambient wash with accent light picking out shelves or a fireplace wall. Recessed lights carry hallways and the living room without hot spots. Bedrooms and baths get fixtures matched to the style of each room. When something goes dark out of nowhere, a fresh bulb and a glance at the breaker come first.',
+        body: 'Rooms in a newer house open into one another, so in Loveland, we plan the light across a whole floor instead of fixture by fixture. The island and counters get task light, and prep work stops happening in your own shadow. The family room next door gets a layered scheme, an even ambient wash with accent light picking out shelves or a fireplace wall, while recessed lights carry hallways and the living room without hot spots. Bedrooms and baths get fixtures matched to the style of each room. If an existing light goes dark out of nowhere, a fresh bulb and a glance at the breaker come first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Loveland',
@@ -35,7 +35,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Loveland',
-        body: 'Builder fixtures often still hold older bulbs, and an open kitchen and family room tend to stay lit from dinner until bedtime. LED fixtures use less electricity and last longer than older bulbs, which suits those long evenings and trims upkeep. In a tall foyer, a longer-lived fixture also spares you climbs up a very tall ladder. We place each fixture so its room gets the light it needs.',
+        body: 'Builder fixtures often still hold older bulbs, and an open kitchen and family room tend to stay lit from dinner until bedtime. Over evenings that long, LED fixtures pay off because they use less electricity and last longer than older bulbs, which also trims upkeep. That longer life helps most in a tall foyer, where every bulb change means a climb up a very tall ladder. Throughout the house, we place each fixture so its room gets the light it needs.',
       },
     ],
     whyTitle: 'Why Hillside Homeowners in Loveland Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const loveland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will indoor lighting installation run me in Loveland?',
-        a: 'Several dials turn the price. The fixtures matter, how the ceiling and switch boxes look once opened matters, any fresh circuit or rewiring matters, and so does the count of rooms you want lit. After a walk-through, you get a flat rate to sign before anything starts. Qualifying homeowners can use financing.',
+        a: 'Several things set the price, namely the fixtures you choose, how the ceiling and switch boxes look once opened, any fresh circuit or rewiring, and the number of rooms you want lit. After a walk-through, you get a flat rate to sign before anything starts, and qualifying homeowners can use financing.',
       },
       {
         q: 'How should an open floor plan be lit room by room?',

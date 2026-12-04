@@ -27,7 +27,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in California',
-        body: 'Breaking the leak cycle is the main reason owners repipe a house in California. Each copper patch on old steel holds until the next stretch of steel gives way, and the calls and drywall repairs pile up. A single run of new PEX or copper stops that. It also steadies the flow at every tap, takes the rusty color out of the water and gives the house modern supply plumbing for the long haul. We size the new lines to the fixtures they feed. With almost every home here occupied by its owner, the added value belongs to the family when they eventually sell.',
+        body: 'Breaking the leak cycle is the main reason owners repipe a house in California. Each copper patch on old steel holds until the next stretch of steel gives way, and the calls and drywall repairs pile up. A single run of new PEX or copper stops that, and it also steadies the flow at every tap, takes the rusty color out of the water and gives the house modern supply plumbing for the long haul. We size the new lines to the fixtures they feed. With almost every home here occupied by its owner, the added value belongs to the family when they eventually sell.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in California',
@@ -40,7 +40,7 @@ export const california: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Repiping',
     whyParagraph:
-      'Our licensed plumbers check the whole supply before pricing, lay out new runs to suit the house, match the tubing to its fixtures, leak-test every line and tidy up. You approve the price before anything starts.',
+      'Before pricing, our licensed plumbers check the whole supply so the quote covers the house as it really is. New runs are laid out to suit the house, the tubing is matched to its fixtures, and every line is leak-tested before we tidy up. You approve the price before anything starts.',
     sharedFaqs: [
       {
         q: 'How can I tell my house in California needs new supply pipe?',
@@ -52,7 +52,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'What does a whole-house repipe cost in California?',
-        a: 'That depends on the size of the house, the number of fixtures and whether you choose PEX or copper. We don’t quote over the phone. After our inspection you get a written estimate to approve before any work begins. Financing is available.',
+        a: 'That depends on the size of the house, the number of fixtures and whether you choose PEX or copper, which is why we don’t quote over the phone. After our inspection you get a written estimate to approve before any work begins, and financing is available if you’d rather spread the cost.',
       },
     ],
   },

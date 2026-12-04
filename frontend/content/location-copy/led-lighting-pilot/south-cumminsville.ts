@@ -27,7 +27,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in South Cumminsville',
-        body: 'In the older houses near Elmore Street, a single ceiling globe was meant to light the whole front room, so evenings there feel patchy. The newer homes mostly lack good task light over the counters. LED answers both because a diode turns current into light inside a tiny chip, with no wire glowing white hot, so the fixture stays cool and the electric meter turns slower. Our visit covers how you use each room, which fixtures belong where and how they connect. After hanging them we check the brightness and confirm code. A dead lamp, a tripped breaker or a switch fault should be ruled out before booking.',
+        body: 'In the older houses near Elmore Street, a single ceiling globe was meant to light the whole front room, so evenings there feel patchy, while the newer homes mostly lack good task light over the counters. LED answers both because a diode turns current into light inside a tiny chip, with no wire glowing white hot, so the fixture stays cool and the electric meter turns slower. Our visit covers how you use each room, which fixtures belong where and how they connect, and after hanging them we check the brightness and confirm code. If a light you already have has quit, rule out a dead lamp, a tripped breaker or a switch fault before booking.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in South Cumminsville',
@@ -35,7 +35,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in South Cumminsville',
-        body: 'Bedrooms and front rooms on these streets feel most relaxed at around 2700K, a soft yellowish white close to the old filament glow. Kitchens and bathrooms read cleaner at 3000K. Over a cutting board, a high-CRI lamp shows tomatoes as red and greens as green, where a poor one turns dinner grey. Fit an LED-rated dimmer in a dining room used for homework as well as meals.',
+        body: 'Bedrooms and front rooms on these streets feel most relaxed at around 2700K, a soft yellowish white close to the old filament glow, while kitchens and bathrooms read cleaner at 3000K. Color quality matters as much as warmth: over a cutting board, a high-CRI lamp shows tomatoes as red and greens as green, where a poor one turns dinner gray. A dining room used for homework as well as meals is the place for an LED-rated dimmer, so the same fixture can go bright or soft.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of LED lighting for a house in South Cumminsville?',
-        a: 'Mostly labour and wiring, because the LED fixtures themselves sell cheaply now. Recessed housings, cabinet runs, a fresh circuit or a dimmer swap add to it, and so does a fragile prewar ceiling. We price by fixture count, install difficulty and light type, and quote a flat figure first. Qualifying homeowners can finance.',
+        a: 'Mostly labor and wiring, because the LED fixtures themselves sell cheaply now. Recessed housings, cabinet runs, a fresh circuit or a dimmer swap add to it, and so does a fragile prewar ceiling. We price by fixture count, install difficulty and light type, and quote a flat figure first, which qualifying homeowners can finance.',
       },
       {
         q: 'Why would brand-new LED bulbs flicker in an older house in South Cumminsville?',
@@ -52,7 +52,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Which color temperature should I pick for each room in South Cumminsville?',
-        a: 'Pick about 2700K for bedrooms and the front room, 3000K for the kitchen and bath, and keep 4000K or cooler for a garage bench or basement workshop. In the kitchen, ask for a high-CRI lamp so food keeps its true colour on the plate.',
+        a: 'Pick about 2700K for bedrooms and the front room, 3000K for the kitchen and bath, and keep 4000K or cooler for a garage bench or basement workshop. In the kitchen, ask for a high-CRI lamp so food keeps its true color on the plate.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Close to two in three homes in North Avondale are older than 1940, and the Census median is 1938. Behind the plaster, original knob-and-tube may survive, or cloth-insulated cable that was never grounded, feeding two-slot receptacles in rooms that now hold home offices and window units. Many apartment buildings in the neighborhood are just as old. Nothing gets priced until we’ve metered it. If the original wiring checks out, you hear that, and the scope and fixed price come in writing before a wall is touched.',
+    'Close to two in three homes in North Avondale are older than 1940, and the Census median is 1938. Behind the plaster, original knob-and-tube may survive, or cloth-insulated cable that was never grounded, feeding two-slot receptacles in rooms that now hold home offices and window units, and many apartment buildings in the neighborhood are just as old. With wiring that varied, nothing gets priced until we’ve metered it. If the original wiring checks out, you hear that, and the scope and fixed price come in writing before a wall is touched.',
   commonIntro:
     'In the big pre-war houses along Rose Hill Avenue and Clinton Springs Avenue, and the apartment buildings near them, aging wiring tends to announce itself like this:',
   localFaqs: [
@@ -31,15 +31,15 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in North Avondale',
-        body: 'These houses were wired for a lamp or two per room. Decades later the insulation has dried out, terminals have loosened, and faulty wiring ranks among the leading causes of house fires. New cable takes those runs out, puts a ground at every receptacle and adds circuits for a modern kitchen, central air and a home office, so nothing runs hot. The house reaches current code and the system steadies, with room for smart switches and new lighting. For owners of the grand old houses here, updated wiring also protects resale value once a buyer’s inspector walks through.',
+        body: 'These houses were wired for a lamp or two per room. Decades later the insulation has dried out and terminals have loosened, and that matters because faulty wiring ranks among the leading causes of house fires. New cable takes those runs out, puts a ground at every receptacle and adds circuits for a modern kitchen, central air and a home office, so nothing runs hot. The house reaches current code and the system steadies, with room for smart switches and new lighting. For owners of the grand old houses here, updated wiring also protects resale value once a buyer’s inspector walks through.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in North Avondale',
-        body: 'House age won’t settle the question, but meter readings will. Partial work here means things like separate kitchen lines, a single floor, a few runs that fail testing or grounded receptacles where two-slot ones sit now. If the original knob-and-tube or cloth cable is in every room, the quote lists a whole-home rewire alongside, with fresh breakers, balanced circuits and a bigger panel if the current one can’t take the new load. The decision is yours. Start by resetting any GFCI that has tripped in the kitchen, the baths or the basement. Where fuses sit over cable that tests sound, a new panel alone may do.',
+        body: 'House age won’t settle the question, but meter readings will. Partial work here means things like separate kitchen lines, a single floor, a few runs that fail testing or grounded receptacles where two-slot ones sit now, and where fuses sit over cable that tests sound, a new panel alone may do. If the original knob-and-tube or cloth cable is in every room, the quote lists a whole-home rewire alongside, with fresh breakers, balanced circuits and a bigger panel if the current one can’t take the new load. The decision is yours. Before any of that, start by resetting any GFCI that has tripped in the kitchen, the baths or the basement, since a dead outlet in those rooms may simply be on a tripped one.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in North Avondale',
-        body: 'Families nearly always live at home through the job, even in the largest houses on Rose Hill. One floor is usually closed up before the next one is opened, and each power cut is announced ahead. Our scope names the plaster walls and ceilings we’ll open. Electrical permits in the city are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of the application and the final visit.',
+        body: 'Families nearly always live at home through the job, even in the largest houses on Rose Hill, because the work moves in stages. One floor is usually closed up before the next one is opened, and each power cut is announced ahead. Our scope names the plaster walls and ceilings we’ll open, so you know which rooms are affected before we start. Electrical permits in the city are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of the application and the final visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Home Rewiring',
@@ -56,7 +56,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I rewire my older house myself in North Avondale?',
-        a: 'Old cable can still be energized, the code is strict, and knob-and-tube needs careful removal. A mistake can leave a fire hazard or shock risk, fail inspection and stall an insurance claim. Grounding and load balance are a licensed electrician’s work. Resetting a breaker or GFCI yourself is fine.',
+        a: 'Because old cable can still be energized, the code is strict, and knob-and-tube needs careful removal. A mistake at any of those points can leave a fire hazard or shock risk, fail inspection and stall an insurance claim, and getting grounding and load balance right is a licensed electrician’s work. Simple resets are different, and resetting a breaker or GFCI yourself is fine.',
       },
     ],
   },

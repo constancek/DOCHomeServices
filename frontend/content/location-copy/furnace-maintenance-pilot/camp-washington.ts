@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Camp Washington has some of the oldest housing we work in. Census figures put 88.9% of homes at 1939 or earlier, so a tune-up here nearly always happens in a basement, on a furnace that replaced an earlier one and vents up a brick chimney. The vent connection and heat exchanger get looked at first. Gas is the main fuel. Most units are rented, so landlords make most of the bookings. You hear the flat price first, and if there’s nothing to fix, we say so.',
+    'Camp Washington has some of the oldest housing we work in. Census figures put 88.9% of homes at 1939 or earlier, so a tune-up here nearly always happens in a basement, on a furnace that replaced an earlier one and vents up a brick chimney. Gas is the main fuel, which is why the vent connection and heat exchanger get looked at first. Most units are rented, so landlords make most of the bookings. You hear the flat price first, and if there’s nothing to fix, we say so.',
   commonIntro:
     'In Camp Washington, a fall furnace check usually gets booked after one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Camp Washington',
-        body: 'In Camp Washington, the furnace almost always sits in an old basement, so the visit starts at the chimney: we check the connector and the draft. Next the heat exchanger gets a crack inspection, and we watch ignition and the burner flame. The filter is checked and swapped. The blower’s wheel and motor get cleaned and checked. Thermostat and controls are tested, wiring tightened, and each safety device proved, from high-limit to pressure switch to flame sensor. A full heating cycle confirms everything. Any repair is priced first and waits for your yes.',
+        body: 'In Camp Washington, the furnace almost always sits in an old basement, so the visit starts at the chimney, where we check the connector and the draft. Next the heat exchanger gets a crack inspection, and we watch ignition and the burner flame. The filter is checked and swapped, and the blower’s wheel and motor get cleaned and checked. Thermostat and controls are tested, wiring tightened, and each safety device proved, from high-limit to pressure switch to flame sensor. A full heating cycle at the end confirms everything works together. Any repair is priced first and waits for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Camp Washington, the visit is worth it for a furnace without a service record, a building you just bought, several rentals done at once, or new noises, short cycling or a scorched smell that won’t clear. It’s wasted money on a furnace serviced in the past year that runs normally. A furnace that has stopped heating is a Furnace Repair call. If we’ve already found a cracked heat exchanger, put the money toward the replacement. Boiler or heat pump homes should book those services. Between visits, replace a dirty filter and keep registers open. We advise once a year.',
+        body: 'In Camp Washington, the visit is worth it for a furnace without a service record, a building you just bought, several rentals done at once, or new noises, short cycling or a scorched smell that won’t clear. It’s wasted money on a furnace serviced in the past year that runs normally. Some situations call for a different booking: a furnace that has stopped heating is a Furnace Repair call, and boiler or heat pump homes should book those services. If we’ve already found a cracked heat exchanger, put the money toward the replacement. We advise a visit once a year, and between visits, replace a dirty filter and keep registers open.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Camp Washington',
@@ -48,7 +48,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'When is the best time to book furnace maintenance in Camp Washington?',
-        a: 'Early fall, once a year. The National Weather Service lists the normal first freeze around October 25. Book before that and an old-house furnace gets its vent and safety checks done ahead of steady use, not after the first cold-night call.',
+        a: 'Early fall, once a year, timed ahead of the cold. The National Weather Service lists the normal first freeze around October 25, so booking before that gets the furnace in an older house its vent and safety checks ahead of steady use, not after the first cold-night call.',
       },
       {
         q: 'What furnace upkeep can I handle on my own?',

@@ -35,7 +35,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in North Bend',
-        body: 'Tanks in North Bend get the drain and the rod check. A tankless heater gets descaled instead: cleaning solution circulated through its heat exchanger, then the inlet screen rinsed. Gas models also get flame and vent checks, and electric ones a meter on the elements. Tankless can suit a newer house in the village; we’ll explain it if you ask and leave it alone otherwise.',
+        body: 'Tanks in North Bend get the drain and the rod check. A tankless heater has no tank to drain, so it gets descaled instead: cleaning solution circulated through its heat exchanger, then the inlet screen rinsed. Gas models also get flame and vent checks, and electric ones a meter on the elements. If you are weighing a switch, tankless can suit a newer house in the village, and we’ll explain it if you ask and leave it alone otherwise.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Book Water Heater Maintenance With Us',

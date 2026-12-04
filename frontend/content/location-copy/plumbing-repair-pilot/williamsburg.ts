@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg was laid out in 1796 beside the East Fork, and about three in ten of its houses still date from before 1940. There the call is often a tap that barely trickles, a tub spout nobody can shut off or a toilet tank running on parts older than the owner. Post-war houses, with a median of 1961, bring worn cartridges. Close to four in ten households rent. We pin down what broke, and the flat rate is yours to approve before a wrench turns.',
+    'Williamsburg was laid out in 1796 beside the East Fork, and about three in ten of its houses still date from before 1940. There the call is often a tap that barely trickles, a tub spout nobody can shut off or a toilet tank running on parts older than the owner. Post-war houses, with a median of 1961, bring worn cartridges. Close to four in ten households rent, so the call may come from a tenant or an owner. Either way, we pin down what broke, and the flat rate is approved before a wrench turns.',
   emergencyParagraph:
-    'Water from a snapped supply tube or an overflowing toilet finds the room underneath, and every hour adds plaster and flooring to the bill. Turn the main off, and steady any grandparent crossing a slick floor. Lines in exterior walls can freeze once nights dip below freezing. Most jobs get fixed the day you phone, Saturdays and Sundays too.',
+    'Water from a snapped supply tube or an overflowing toilet finds the room underneath, and every hour adds plaster and flooring to the bill. Turn the main off first, and steady any grandparent crossing a slick floor while you deal with it. In cold snaps the risk moves into the walls, since lines in exterior walls can freeze once nights dip below freezing. Most jobs get fixed the day you phone, Saturdays and Sundays too.',
   commonIntro:
     'Four warnings account for most of the calls we take from houses old and new across Williamsburg.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Williamsburg',
-        body: 'Old plaster hides a drip well. A wax ring that has given up or a joint sweating inside a wall can soak framing for a season, then show as a yellow blotch two rooms away. Left going, that kind of leak can waste tens of thousands of gallons. We track it with leak detection to the spot behind plaster, under floorboards or above a ceiling, cut one neat opening, make the repair and run water through it to prove it holds. Drying it out quickly keeps rot and mold from moving into the joists.',
+        body: 'Old plaster hides a drip well. A wax ring that has given up or a joint sweating inside a wall can soak framing for a season, then show as a yellow blotch two rooms away, and left going, that kind of leak can waste tens of thousands of gallons. We track it with leak detection to the spot behind plaster, under floorboards or above a ceiling, cut one neat opening, make the repair and run water through it to prove it holds. Drying it out quickly afterward keeps rot and mold from moving into the joists.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Williamsburg',
@@ -42,7 +42,7 @@ export const williamsburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Families and Landlords in Williamsburg Choose Us for Plumbing Repair',
     whyParagraph:
-      'A licensed plumber digs for the reason a part quit, tells you before touching anything and writes down a flat rate you sign off on. Nearly every repair wraps up on the first trip, usually the day you ring us.',
+      'A licensed plumber digs for the reason a part quit, so the same failure doesn’t return, and tells you what turned up before touching anything. The flat rate is written down for you to sign off on, and nearly every repair wraps up on that first trip, usually the day you ring us.',
     sharedFaqs: [
       {
         q: 'Which jobs count as plumbing repair in Williamsburg?',

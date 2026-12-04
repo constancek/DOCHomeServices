@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Most houses in California stand alone on their lots. By Census count the median one dates to 1968; just 12.2% predate 1940. That usually gives a tankless unit a basement or utility-room wall and a short run to the outside for its vent. Gas lines serve most streets, and a few houses burn propane, which a propane-rated unit handles. High crests push water into basements near Eldorado Avenue, so we hang units above that line where possible. Price first, always.',
+    'Most houses in California stand alone on their lots, and by Census count the median one dates to 1968, with just 12.2% older than 1940. A tankless unit there usually gets a basement or utility-room wall and a short vent run outside. Most streets have gas lines, and the few houses on propane take a propane-rated unit. Where high crests push water into basements near Eldorado Avenue, we hang units above that line when we can. The price always comes first.',
   emergencyParagraph:
-    'Unit or fitting leaking: cold inlet off below it, then gas or breaker. Gas or propane smell: get out, leave switches and pilot alone, call the supplier from outside. A carbon monoxide alarm empties the house first. Cold taps hit babies, older relatives and the sick hardest. Same day on most calls, weekends as well.',
+    'A leaking unit or fitting means turning off the cold inlet below it, then the gas or breaker. Smelling gas or propane means getting out, leaving switches and the pilot untouched, and calling the supplier from outside. A carbon monoxide alarm clears the house before anything else. Babies, older relatives and the sick feel cold taps worst, and most calls get a visit that same day, weekends as well.',
   commonIntro:
     'Near the river in California, a tankless call usually traces back to one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in California',
-        body: 'Because a tankless heater warms water only while a tap runs, a string of morning showers won’t exhaust it, and since it hangs on the wall it stays off a basement floor the river has reached before. Fit depends on two things: how many fixtures your household opens at once, and whether the gas or propane supply plus a vent can be brought to it. Financing is offered, with an instant credit answer on approval and nothing extra for paying early. One or two people with a working tank should keep it, and we’ll tell you so.',
+        body: 'A tankless heater warms water only while a tap runs, so a string of morning showers can’t run it out, and because it hangs on the wall it sits clear of a basement floor the river has reached before. Whether one fits your house depends on how many fixtures your household opens at once and whether the gas or propane supply and a vent can be brought to it. Financing is offered, with an instant credit answer on approval and no charge for paying early. For one or two people with a working tank, keeping it is the better choice, and we’ll tell you so.',
       },
       {
         title: 'Tankless Water Heater Repair in California, and When You Don’t Need It',
-        body: 'See whether the gas valve is open and the breaker is up. Every unit, gas or not, needs electric power, so check its outlet or GFCI, or whether Kellogg lost power. Grit can block the inlet screen; rinse it in the sink. A thin dribble at the tap may not fire the burner, and a brief slug of cold between showers is normal. Call us when a code survives a reset, the heat wanders, it shuts down mid-shower, won’t ignite, scales up or drips at the valves. We price a repair and a replacement and let you choose.',
+        body: 'Start by seeing whether the gas valve is open and the breaker is up. Every unit needs electric power, gas or not, so check its outlet or GFCI too, or whether Kellogg has lost power. If grit blocks the inlet screen, rinse it in the sink. A thin dribble at the tap may not fire the burner, and a brief slug of cold between showers is normal. A code that survives a reset, wandering heat, a mid-shower shutdown, a unit that won’t ignite, scale or drips at the valves mean it’s time to call us. We price both a repair and a replacement, and you choose.',
       },
       {
         title: 'Tankless Water Heater Maintenance in California',
@@ -42,11 +42,11 @@ export const california: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Detached, owner-occupied houses with basements the river sometimes visits are most of our work in California. Licensed and insured technicians, family owned since 1993, and we make it right, or you don’t pay.',
+      'Most of our work in California is detached, owner-occupied houses whose basements the river sometimes visits. The family has run the company since 1993, every technician is licensed and insured, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in California?',
-        a: 'One flat price, agreed before work. Fuel matters (gas, propane or electric), so do upgrades to the line, vent or panel, and so does where it hangs. Mounting it high on a basement wall, clear of floodwater, can lengthen the vent run and shift the figure.',
+        a: 'One flat price, agreed before work begins. It depends on the fuel, whether gas, propane or electric, on any line, vent or panel upgrade, and on where the heater hangs. Hanging it high on a basement wall to keep it clear of floodwater can stretch the vent run and change the figure.',
       },
       {
         q: 'Should my house in California go tankless?',

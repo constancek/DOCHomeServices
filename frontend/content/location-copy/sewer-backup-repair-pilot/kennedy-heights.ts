@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'When the tub, the toilet and the floor drain all misbehave together in Kennedy Heights, look at the shared pipe leaving the building rather than any one fixture. Census figures date nearly half the housing to before 1940, and close to a quarter sits in doubles or three- and four-family buildings where one pipe carries everyone. Pre-war clay and cast iron give roots easy seams. We camera it to see whether the jam is yours or the city sewer’s, and you okay a firm written figure first.',
+    'When the tub, the toilet and the floor drain all misbehave together in Kennedy Heights, look at the shared pipe leaving the building rather than any one fixture. Census figures date nearly half the housing to before 1940, and close to a quarter sits in doubles or three- and four-family buildings where one pipe carries everyone. Much of that pipe is pre-war clay and cast iron, which gives roots easy seams to work into. We camera it to see whether the jam is yours or the city sewer’s, and you okay a firm written figure first.',
   emergencyParagraph:
-    'Backed-up sewage is filthy water, so children and pets belong upstairs. Every household on the line should stop using water. Shut the main valve if the level keeps climbing and you can get there safely. In Kennedy Heights, MSD expects a backup reported within 48 hours. Expect one of our plumbers the same day on most calls, weekends too.',
+    'Backed-up sewage is filthy water, so children and pets belong upstairs, away from it. Every household on the line should stop using water, because each flush or drain adds to what is coming up. If the level keeps climbing, shut the main valve, provided you can get to it safely. In Kennedy Heights, MSD expects a backup reported within 48 hours, so report it to them as well. Expect one of our plumbers the same day on most calls, weekends too.',
   commonIntro:
     'Older houses and two-family buildings in Kennedy Heights tend to show sewer trouble in these ways.',
   localFaqs: [
     {
       q: 'Why do both flats of a double back up together in Kennedy Heights?',
-      a: 'They leave the building through one pipe. Once roots, grease or a cracked joint narrows it, neither flat can drain, and the lower drain overflows first. We send the camera down that shared run, clear it and show the owner the cause, so both households get their drains back.',
+      a: 'Both flats leave the building through one pipe. Once roots, grease or a cracked joint narrows that pipe, neither flat can drain, and the lower drain overflows first because it sits closest to the blockage. We send the camera down that shared run, clear it and show the owner the cause, so both households get their drains back.',
     },
     {
       q: 'Who calls a plumber when a rented unit backs up in Kennedy Heights?',
@@ -37,7 +37,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Kennedy Heights',
-        body: 'Cabling bores a single tunnel and leaves the cause alive. Roots regrow at the seam, grease thickens on the wall and a belly keeps its puddle, so the line chokes again on roughly its old timetable. Owners in Kennedy Heights who have bought a second snaking for one line were really buying a diagnosis nobody made. Footage from the camera settles it.',
+        body: 'Cabling bores a single tunnel through the clog and leaves the cause alive. Roots regrow at the seam, grease thickens on the wall and a belly keeps its puddle, so the line chokes again on roughly its old timetable. Owners in Kennedy Heights who have bought a second snaking for one line were really buying a diagnosis nobody made. Footage from the camera settles it, because it shows which of those causes is at work before anyone chooses a fix.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the right first move during a sewer backup in Kennedy Heights?',
-        a: 'Water use stops in both flats, the kids and pets stay well back, and the house valve gets shut if the level is still gaining and someone can reach it without risk. Then phone MSD. Carpet, drywall and subfloor that absorbed sewage are contaminated porous material and must be removed, since washing them does not work.',
+        a: 'Water use stops in both flats, the kids and pets stay well back, and the house valve gets shut if the level is still gaining and someone can reach it without risk. Then phone MSD. Once the water recedes, carpet, drywall and subfloor that absorbed sewage count as contaminated porous material and must be removed, since washing them does not work.',
       },
       {
         q: 'What does it cost to fix a sewer backup in Kennedy Heights?',

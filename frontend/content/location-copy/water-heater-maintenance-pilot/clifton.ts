@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Census figures put 62.2% of homes in Clifton at 1939 or earlier, so most tune-ups here start down cellar steps, beside a flue pipe that has seen many winters, a drain spigot that may never have been opened and gas piping we look over before relighting anything. Another 36.2% sit in buildings of ten or more units, where closet tanks stand in pans and owners do the booking. Price first, and an honest no if a tank is past servicing.',
+    'Census figures put 62.2% of homes in Clifton at 1939 or earlier, so most tune-ups here start down cellar steps, beside a flue pipe that has seen many winters, a drain spigot that may never have been opened and gas piping we look over before relighting anything. Another 36.2% sit in buildings of ten or more units, where closet tanks stand in pans and owners do the booking. In either case you get the price first, and an honest no if a tank is past servicing.',
   commonIntro:
     'From the side streets off Ludlow Avenue to the big apartment buildings, these are what usually bring owners in Clifton to us:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Clifton',
-        body: 'We clip a hose onto the drain spigot and let the tank empty until the water clears, which carries off the mineral silt all water leaves behind, the layer responsible for most popping and for hot water giving out early. The anode, a rod hung inside to corrode in the steel’s place, is drawn out and inspected; a rod eaten to the core gets a quote. The temperature and pressure relief valve is snapped open and shut, and we follow its pipe to its end. Burner, pilot, flue and fitting on gas; elements and thermostats on electric. Closet units get their pans checked. Any repair waits for your yes.',
+        body: 'We clip a hose onto the drain spigot and let the tank empty until the water clears, which carries off the mineral silt all water leaves behind, the layer responsible for most popping and for hot water giving out early. The anode, a rod hung inside to corrode in the steel’s place, is drawn out and inspected, and a rod eaten to the core gets a quote. The temperature and pressure relief valve is snapped open and shut, and we follow its pipe to its end. On a gas heater we also check the burner, pilot, flue and fitting, an electric one gets its elements and thermostats tested, and closet units get their pans checked. Any repair waits for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Clifton, the best case for a visit is a working cellar tank that has never been drained, a house bought recently with no paper trail on the heater, or a tank that has just begun to grumble. Landlords with closet units across one building do well batching them into a single round. The worst case is a shell already weeping; draining can’t fix that, and the tank needs replacing. If the hot water runs brown or the heater is clearly at its end, keep the money for the replacement, and we’ll say so. A yearly visit is the normal recommendation.',
+        body: 'In Clifton, the normal recommendation is a yearly visit, and the best case for one is a working cellar tank that has never been drained, a house bought recently with no paper trail on the heater, or a tank that has just begun to grumble. Landlords with closet units across one building do well batching them into a single round. The worst case is a shell already weeping; draining can’t fix that, and the tank needs replacing. If the hot water runs brown or the heater is clearly at its end, keep the money for the replacement, and we’ll say so.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Clifton',
-        body: 'A tank needs its sediment drained and the anode weighed up. Tankless heaters are different animals: a pump pushes cleaning solution through the heat exchanger to dissolve scale, and we pick the screen out of the cold inlet and rinse it. Burner and vent are checked on gas models, elements and thermostats on electric. Gas service is common in Clifton. Tankless is there for the future if you want it; a healthy tank never needs swapping for one.',
+        body: 'A tank needs its sediment drained and the anode weighed up. Tankless heaters are different animals: a pump pushes cleaning solution through the heat exchanger to dissolve scale, and we pick the screen out of the cold inlet and rinse it. Gas service is common in Clifton, so burner and vent checks are part of most visits, while electric models get their elements and thermostats tested. Tankless is there for the future if you want it, but a healthy tank never needs swapping for one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Old cellars under pre-war houses and closet heaters in large buildings near the university are most of our maintenance work in Clifton. Licensed, insured, background-checked technicians, with a flat price settled before anything starts.',
+      'Old cellars under pre-war houses and closet heaters in large buildings near the university are most of our maintenance work in Clifton. Whichever you have, the technician who comes is licensed, insured and background-checked, and the flat price is settled before anything starts.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Clifton?',
-        a: 'A single flat rate, given on site before any work. What moves it: whether the heater stores water or heats on demand, which fuel it burns, and the route to it. Squeezing down a steep cellar stair costs more time than opening a hallway closet. Worn parts found along the way are priced separately for your approval.',
+        a: 'A single flat rate, given on site before any work. Three things move it: whether the heater stores water or heats on demand, which fuel it burns, and the route to it, since squeezing down a steep cellar stair costs more time than opening a hallway closet. Worn parts found along the way are priced separately for your approval.',
       },
       {
         q: 'How often should I schedule a water heater service?',

@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain was laid out in 1852 as New Columbia, and its houses are old: Census figures show 76.1% built in 1939 or earlier. Only 3% heat with gas; fuel oil and electricity cover almost everything else. A furnace job here usually means an oil burner in the basement, venting up a masonry chimney, on ducts fitted long after the house went up, with a narrow stair to carry it down. We look at all of it, set the price before work, and tell you if a repair will do.',
   emergencyParagraph:
-    'Babies, elders and the ill can’t wait out a 23F January night in an old house. If you smell gas, leave without hitting switches and telephone the gas company outside. With a carbon monoxide alarm, everybody leaves. A dead furnace or cracked heat exchanger is replaced same day on most calls when stocked, weekends included. Otherwise we name today’s options.',
+    'Babies, elders and the ill can’t wait out a 23F January night in an old house. If you smell gas, leave without hitting switches and telephone the gas company from outside, and if a carbon monoxide alarm sounds, everybody leaves. Once the house is safe, a dead furnace or cracked heat exchanger is replaced same day on most calls when stocked, weekends included, and when it isn’t stocked we name today’s options.',
   commonIntro:
     'In old houses across Pleasant Plain, these are what usually lead to a new furnace:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Pleasant Plain',
-        body: 'A house from before 1940 leaks heat its own way, so we calculate its loss across a Cincinnati winter and size to that number, not the plate riveted to the old cabinet. Oversized furnaces fire in short spurts and leave cold corners. With oil and electricity heating most homes in Pleasant Plain, the new furnace usually keeps the same fuel; an all-electric house can add a heat pump if you want. Radiators on a boiler mean a boiler job. We look over the chimney, ducts and wiring, file any permit needed and cart the old furnace away.',
+        body: 'A house from before 1940 leaks heat its own way, so we calculate its loss across a Cincinnati winter and size the new furnace to that number, not to the plate riveted to the old cabinet. Getting the size right matters, because an oversized furnace fires in short spurts and shuts off before the heat reaches the far rooms, which leaves cold corners. The fuel follows the house as well. With oil and electricity heating most homes in Pleasant Plain, the new furnace usually keeps the same fuel, and an all-electric house can add a heat pump if you want one. If the rooms are warmed by radiators on a boiler, the work becomes a boiler job instead. Whichever way it goes, we look over the chimney, ducts and wiring the new unit will connect to, file any permit needed and cart the old furnace away.',
       },
       {
         title: 'Financing a New Furnace in Pleasant Plain',

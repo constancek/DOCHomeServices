@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'In Silverton, a furnace replacement is as likely to be in a four-unit building as in a house. Census figures show 58.6% of homes rented and close to half in buildings of three or more units, each apartment with its own closet or basement furnace, or the whole building on one system. The houses mostly went up in the 1940s and 1950s on narrow lots, with chimneys a high-efficiency unit can’t vent into. Owners approve a fixed price first, and hear it from us when a repair covers it.',
   emergencyParagraph:
-    'Normal January lows near 23F (National Weather Service) make a dead furnace urgent with toddlers or anyone sick at home. If you notice gas, leave without flipping a light and call the gas company from across the street. If the CO alarm sounds, get out before you phone. Same-day replacement covers most calls when the unit is stocked, weekends included.',
+    'Normal January lows near 23F (National Weather Service) make a dead furnace urgent with toddlers or anyone sick at home. Before you call about the cold, rule out the two dangers. If you notice gas, leave without flipping a light and call the gas company from across the street, and if the CO alarm sounds, get out before you phone. Once everyone is safe, same-day replacement covers most calls when the unit is stocked, weekends included.',
   commonIntro:
     'Between mid-century houses and small apartment buildings in Silverton, these are the signs that come before most new furnaces:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Silverton, and When a Repair Will Do',
-        body: 'The furnace settles it, not the building. When a newer unit has a dirty flame sensor or a failed board, it gets fixed, and the owner hears that from us along with the price. Replacement is right when the heat exchanger has split, since that can feed carbon monoxide into the apartment and the furnace must stay off, or when breakdowns stack up, the parts are discontinued, or a unit stays cold through fix after fix. Some landlords on these blocks would sooner replace a shaky furnace in fall than take a no-heat call in January. Fair enough. We price repair and replacement side by side.',
+        body: 'The furnace settles it, not the building. When a newer unit has a dirty flame sensor or a failed board, it gets fixed, and the owner hears that from us along with the price. Replacement is right when the heat exchanger has split, since that can feed carbon monoxide into the apartment and the furnace must stay off, or when breakdowns stack up, the parts are discontinued, or a unit stays cold through fix after fix. Some landlords on these blocks would sooner replace a shaky furnace in fall than take a no-heat call in January, and that is a reasonable choice. Whichever way the owner leans, we price repair and replacement side by side.',
       },
       {
         title: 'Choosing the Right New Furnace in Silverton',
-        body: 'Every furnace gets sized to the space it serves, a whole house or one flat, from a heat-loss count for a Cincinnati winter. Oversized equipment flicks on and off and leaves rooms uneven. Gas service is common in Silverton, so gas generally replaces gas, and electric heat stays electric in units with no gas line. A building heated by a boiler and radiators is boiler work. We inspect the flue, gas piping and ducts first, pull the village permit, and wheel the old furnace out, often through a tight side yard. Quieter running and newer safety shutoffs come with it.',
+        body: 'Every furnace gets sized to the space it serves, a whole house or one flat, from a heat-loss count for a Cincinnati winter, because oversized equipment flicks on and off and leaves rooms uneven. Gas service is common in Silverton, so gas generally replaces gas, and electric heat stays electric in units with no gas line, while a building heated by a boiler and radiators falls under boiler work instead. We inspect the flue, gas piping and ducts first, pull the village permit, and wheel the old furnace out, often through a tight side yard. The new unit brings quieter running and newer safety shutoffs with it.',
       },
       {
         title: 'Financing a New Furnace in Silverton',

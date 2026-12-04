@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'In Fort Thomas, the typical house dates from 1955, and roughly one in three predates 1940, according to Census figures. Most are detached single-family homes, and close to three households in ten rent. In houses that age, the costliest things inside are often the newest, like a replaced furnace or a kitchen of electronic appliances. Older breaker boxes run out of slots, so ours is the first look. If a power strip is all you need, you hear that, and the price comes before the work.',
+    'In Fort Thomas, the typical house dates from 1955, and roughly one in three predates 1940, according to Census figures. Most are detached single-family homes, and close to three households in ten rent. In houses that age, the costliest things inside are often the newest, like a replaced furnace or a kitchen of electronic appliances. Those are what a surge protector guards, and because older breaker boxes run out of slots, the panel gets our first look. If a power strip is all you need, you hear that, and the price comes before the work.',
   commonIntro:
     'Where houses from the 1950s and earlier have taken on new equipment in Fort Thomas, surge trouble often looks like this.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Fort Thomas',
-        body: 'An older box needs an open slot and a spot near the incoming service for the surge unit. If it’s crowded or failing, Electrical Panel Replacement can come first, and that’s up to you. The work meets code and the maker’s instructions. General Services issues the electrical permit, a state inspector signs off, and the city expects contractors to carry its occupational license, so we line all of that up.',
+        body: 'An older box needs an open slot and a spot near the incoming service for the surge unit. If it’s crowded or failing, Electrical Panel Replacement can come first, and that choice is up to you. Either way, the work meets code and the maker’s instructions. The paperwork in Fort Thomas has several pieces: General Services issues the electrical permit, a state inspector signs off, and the city expects contractors to carry its occupational license, so we line all of that up.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Surge Protection',
@@ -52,7 +52,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'Is wiring in a whole-house surge unit a safe job for an owner?',
-        a: 'We don’t think so. It lands inside the panel, where the incoming lines carry power even with the main breaker off. A licensed electrician installs it to code and the maker’s instructions, checks every connection, and tests it before leaving. A loose one gives no protection.',
+        a: 'We don’t think so. It lands inside the panel, where the incoming lines carry power even with the main breaker off. A licensed electrician installs it to code and the maker’s instructions, checks every connection, since a loose one gives no protection, and tests it before leaving.',
       },
     ],
   },

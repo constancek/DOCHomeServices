@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Crestview Hills',
-        body: 'Townhomes and condos tend to run room into room, so we plan the light as one connected layout rather than a string of separate swaps. Cooking areas need bright, direct light over the counters, often from recessed cans or pendants above the peninsula. The living area looks right with layers, a gentle ceiling wash plus accent light on a picture wall or bookcase. Where condo ceilings are often lower, slim flush fixtures beat anything that hangs. An open plan gets cans spaced so no stretch goes dull. When one fixture stops, try another bulb, flip the switch and look at the breaker.',
+        body: 'Townhomes and condos tend to run room into room, so we plan the light as one connected layout rather than a string of separate swaps. Cooking areas need bright, direct light over the counters, often from recessed cans or pendants above the peninsula. The living area looks right with layers, a gentle ceiling wash plus accent light on a picture wall or bookcase. Condo ceilings often sit lower, and there slim flush fixtures beat anything that hangs. Across an open plan, cans get spaced so no stretch goes dull. When one fixture stops later, try another bulb, flip the switch and look at the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Crestview Hills',
@@ -35,7 +35,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Crestview Hills',
-        body: 'Many homes here still have their original domes and builder fixtures running incandescent bulbs. LED fixtures use less power and keep going far longer, which suits a townhome stairway, a kitchen in use from breakfast to late evening, or a lower-level family room. With fewer burned-out bulbs, the ladder stays in the closet. We choose each one for what that room is used for.',
+        body: 'Many homes here still have their original domes and builder fixtures running incandescent bulbs, and those are the ones worth changing first. LED fixtures use less power and keep going far longer, which suits a townhome stairway, a kitchen in use from breakfast to late evening, or a lower-level family room. With fewer burned-out bulbs to chase, the ladder stays in the closet. We choose each fixture for what that room is used for.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Indoor Lighting',

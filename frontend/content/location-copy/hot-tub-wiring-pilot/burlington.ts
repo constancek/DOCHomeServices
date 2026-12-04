@@ -27,7 +27,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Burlington',
-        body: 'An empty breaker space in a 1990s or 2000s panel looks promising, yet room on the bus bar and room in the service are different things. Our electricians add up everything the house already pulls, work out the demand with the spa included, and choose the breaker the tub’s manufacturer specifies. Homes that heat electrically, common across Burlington, can have surprisingly little left. When the math fails, we quote Electrical Panel Replacement next to the spa work and explain each route first. Closer to the old courthouse, where houses are older, that happens more.',
+        body: 'An empty breaker space in a 1990s or 2000s panel looks promising, yet room on the bus bar and room in the service are different things. Our electricians add up everything the house already pulls, work out the demand with the spa included, and choose the breaker the tub’s manufacturer specifies. Homes that heat electrically, common across Burlington, can have surprisingly little left, and the math fails more often closer to the old courthouse, where houses are older. When it does, we quote Electrical Panel Replacement next to the spa work and explain each route first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Burlington',

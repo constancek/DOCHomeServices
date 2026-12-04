@@ -31,7 +31,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mount Washington',
-        body: 'Out on these hillside decks, rain hits nearly everything, which is why rail, post and riser fixtures carry wet-location labels, and only a lamp beneath a carport or porch roof can make do with damp-location. Under-rail strips and riser lights carry the load on a deck perched over a slope, and posts at the upper and lower landings help as well. Café strings across a patio table belong on a taut steel messenger cable with strain relief, keeping weight off the cord. When one fades, press the GFCI’s reset button, flip the wall switch, look at the breaker panel and search the string for a cracked socket.',
+        body: 'Out on these hillside decks, rain hits nearly everything, which is why rail, post and riser fixtures carry wet-location labels, and only a lamp beneath a carport or porch roof can make do with damp-location. Under-rail strips and riser lights carry the load on a deck perched over a slope, and posts at the upper and lower landings help as well. Café strings across a patio table belong on a taut steel messenger cable with strain relief, keeping weight off the cord. If one of those lights fades later, press the GFCI’s reset button, flip the wall switch, look at the breaker panel and search the string for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Mount Washington',
@@ -39,7 +39,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Washington',
-        body: 'Post-war builders here seldom put a receptacle on the deck side, so our electrician threads a dedicated line through the rim joist or a soffit, switched from the kitchen. GFCI heads that line, and each splice is closed inside a weatherproof box. Roughly 100 nights a year dip to freezing or lower, per NOAA, which ruins tape. Expect the run’s price first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
+        body: 'Post-war builders here seldom put a receptacle on the deck side, so our electrician threads a dedicated line through the rim joist or a soffit, switched from the kitchen. GFCI heads that line, and each splice is closed inside a weatherproof box, because roughly 100 nights a year dip to freezing or lower, per NOAA, and that ruins tape. You see the run’s price first, and since Inspection Bureau, Inc. (IBI) reviews city electrical permits, we pull the permit there where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Patio Lighting',

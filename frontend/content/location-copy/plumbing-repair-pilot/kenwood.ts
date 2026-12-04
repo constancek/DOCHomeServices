@@ -4,7 +4,7 @@ export const kenwood: LocationServiceCopy = {
   localParagraph:
     'Most of Kenwood was built during the sixties and seventies, and plumbing repair here follows that era. Census counts set the median home at 1967, which means plenty of multi-turn stops, two-handle tub valves and toilet internals are original or nearly so. A bit under three in five homes are detached houses, while over a fifth sit in larger apartment or condo buildings where one unit’s drip can travel next door. We figure out which part quit, quote a set price and proceed only with your go-ahead.',
   emergencyParagraph:
-    'An overflowing toilet or a ruptured supply tube upstairs can flood the ceiling beneath, and each passing hour enlarges the damage. Turn off the main valve and guide older relatives around wet flooring. Once nights drop below freezing, lines in exterior walls may burst. We reach most calls in Kenwood that same day, weekends too.',
+    'An overflowing toilet or a ruptured supply tube upstairs can flood the ceiling beneath, and each passing hour enlarges the damage, so turn off the main valve right away and guide older relatives around the wet flooring. Cold weather adds its own risk, because once nights drop below freezing, lines in exterior walls may burst. We reach most calls in Kenwood that same day, weekends too.',
   commonIntro:
     'In the mid-century houses and apartment buildings of Kenwood, these warning signs come up most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Kenwood',
-        body: 'A concealed leak in Kenwood usually starts at a toilet’s wax ring, a tub waste fitting or a valve buried in the wall, staying invisible until drywall stains or flooring softens. Inside apartment buildings, the resident below generally notices first. Before cutting into anything, we test every fixture and line above the damage and follow moisture readings back to their origin. Then we repair the fault and close up neatly. Such a leak can waste tens of thousands of gallons, and quick repair keeps mold out of the cavity.',
+        body: 'A concealed leak in Kenwood usually starts at a toilet’s wax ring, a tub waste fitting or a valve buried in the wall, staying invisible until drywall stains or flooring softens. Inside apartment buildings, the resident below generally notices first. Such a leak can waste tens of thousands of gallons, and every week it runs gives mold a better chance in the cavity, so quick repair matters. Before cutting into anything, we test every fixture and line above the damage and follow moisture readings back to their origin, so the opening goes in the right place. Then we repair the fault and close up neatly.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Kenwood',
-        body: 'A single sluggish faucet generally has a blocked aerator, and rinsing it often restores full flow. Feeble pressure everywhere implicates the supply line or a failing valve. Drains that clog again soon after clearing may hide a fouled trap or a restriction farther along. We isolate the real cause, rebalance pressure where required and offer preventive visits, so mid-century plumbing keeps behaving.',
+        body: 'A single sluggish faucet generally has a blocked aerator, and rinsing it often restores full flow. Feeble pressure everywhere implicates the supply line or a failing valve instead. Drains that clog again soon after clearing may hide a fouled trap or a restriction farther along. These can look alike from the sink, so we isolate the real cause, rebalance pressure where required and offer preventive visits, so mid-century plumbing keeps behaving.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Choose Us for Plumbing Repair',

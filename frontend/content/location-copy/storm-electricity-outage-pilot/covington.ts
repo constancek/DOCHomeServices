@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Picture the rowed porches on your block glowing again while your own place stays black. In Covington, that pattern nearly always traces to something the owner holds title to, a mast, weatherhead, meter box or panel. Half a century or more has passed over most houses here, with 1947 as the median year and close to half of them older than 1940, by Census count. Old roof masts and first-run service cable give a limb plenty to break. We take pictures, then settle a fixed figure with you.',
+    'Picture the rowed porches on your block glowing again while your own place stays black. In Covington, that pattern nearly always traces to something the owner holds title to, a mast, weatherhead, meter box or panel. Half a century or more has passed over most houses here, with 1947 as the median year and close to half of them older than 1940, by Census count, so old roof masts and first-run service cable give a falling limb plenty to break. We take pictures of the damage, then settle a fixed figure with you before the repair.',
   emergencyParagraph:
     'Once a storm drops a house off the grid, its furnace, its air conditioner and its basement pump all go silent. Give a fallen line a wide margin, and let 911 and Duke Energy Kentucky be your opening two calls. Our next-morning list swells fast, yet most callers still have an electrician at the door that day, weekends too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Covington',
-        body: 'From your stoop, televisions flicker in every window but yours. Kentucky’s utility crews look after poles, the overhead span and the meter, then pack up. Your share runs from the weatherhead downward, through the mast and its clamps to the meter box and the breaker panel, and that meter box is what owners almost never guess is theirs. A lineman staring at a box hanging by its conduit or a mast leaning like a fence post simply won’t energise it. We photograph the scene, rebuild what broke, file the permit and book an inspector, and once he signs, power returns.',
+        body: 'From your stoop, televisions flicker in every window but yours. Kentucky’s utility crews look after poles, the overhead span and the meter, then pack up. Your share runs from the weatherhead downward, through the mast and its clamps to the meter box and the breaker panel, and that meter box is what owners almost never guess is theirs. It matters because a lineman staring at a box hanging by its conduit or a mast leaning like a fence post simply won’t energize it. So we photograph the scene, rebuild what broke, file the permit and book an inspector, and once he signs, power returns.',
       },
       {
         title: 'Storm Safety Before the Repair in Covington',
-        body: 'In Covington, a fallen wire may drape over a fence or a parked car, and wherever it lands, treat it as live. Children and pets stay in, and branches on it stay put. Phone 911, then the utility, then us. A generator never sits in a basement or a gangway between houses; it works out in the open, a cord from it to each appliance. Tie it into a socket or the breaker box without a transfer switch and current flows back up the street wire, which can kill a lineworker. Two trips of the main breaker means leave it. Mention mast damage when you call, before anyone rakes.',
+        body: 'In Covington, a fallen wire may drape over a fence or a parked car, and wherever it lands, treat it as live. Keep children and pets inside, leave any branches on it where they are, and phone 911, then the utility, then us. If you run a generator while you wait, it never sits in a basement or a gangway between houses; it works out in the open, with a cord from it to each appliance. Tie it into a socket or the breaker box without a transfer switch and current flows back up the street wire, which can kill a lineworker. If the main breaker trips twice, leave it off. When you call, mention any mast damage, and do it before anyone rakes.',
       },
       {
         title: 'Surge Damage After a Storm in Covington',
@@ -50,7 +50,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What will an insurance adjuster want after storm damage in Covington?',
-        a: 'Snapshots from before a single screw was turned, and a bill that splits out parts and labour. Wind or lightning damage on the owner’s side is a matter for a homeowner’s or landlord’s claim, never something the utility reimburses. We hand over both, and qualifying homeowners can finance the job if their claim drags.',
+        a: 'The adjuster will want snapshots from before a single screw was turned, and a bill that splits out parts and labor. Wind or lightning damage on the owner’s side is a matter for a homeowner’s or landlord’s claim, never something the utility reimburses, so those two documents are what the claim rests on. We hand over both, and qualifying homeowners can finance the job if their claim drags.',
       },
       {
         q: 'How quickly can you reach a dark house in Covington after a storm?',

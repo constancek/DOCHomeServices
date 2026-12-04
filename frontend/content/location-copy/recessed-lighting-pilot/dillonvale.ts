@@ -27,15 +27,15 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Dillonvale',
-        body: 'Houses from the 1950s were drawn with one ceiling light per room, and that light rarely makes it to the counters or into the corners. First try a new bulb, flip the switch, check the breaker and confirm the dimmer is LED-compatible. When the room still looks underlit, we watch how it gets used and set cans above the counters, the armchairs and the route through the room. Spaced wide, they leave dark gaps; bunched, they wash everything flat. Next comes a recommended fixture count and the right housing, then wiring, mounting and a test.',
+        body: 'Houses from the 1950s were drawn with one ceiling light per room, and that light rarely makes it to the counters or into the corners. Before blaming the layout, try a new bulb, flip the switch, check the breaker and confirm the dimmer is LED-compatible. When the room still looks underlit, we watch how it gets used and set cans above the counters, the armchairs and the route through the room. Spacing matters, because cans set wide leave dark gaps and bunched ones wash everything flat. You get a recommended fixture count and the right housing, and then we wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Dillonvale',
-        body: 'With an attic above the top floor, the job stays tidy, though the insulation up there chooses the housing, because anything touching it must be IC-rated. Where a bedroom sits over an attached garage, that ceiling may be fire-rated, and every cut through it is planned in advance. Most installs want a new circuit or a load calculation, and wiring left from the 1950s is guarded throughout. Bare basement joists are simpler than finished plaster, which needs patient access. Drop cloths go down before any plaster gets cut.',
+        body: 'With an attic above the top floor, the job stays tidy, though the insulation up there chooses the housing, because anything touching it must be IC-rated. Where a bedroom sits over an attached garage, that ceiling may be fire-rated, so every cut through it is planned in advance. Most installs want a new circuit or a load calculation, and wiring left from the 1950s is guarded throughout so the new cans don’t lean on it. Access changes the pace too. Bare basement joists are simpler than finished plaster, which needs patient work, and drop cloths go down before any plaster gets cut.',
       },
       {
         title: 'LED Recessed Lighting by Room in Dillonvale',
-        body: 'Over the counters and sink of a postwar kitchen, LED downlights make the room useful after dark. A finished basement picks up a clean ceiling and light that reaches every wall. Bathrooms get damp-rated cans. Tiny accent trims can graze a bookshelf or the built-ins. Power use falls well below what the old incandescent bulbs drew, and changes become very rare.',
+        body: 'Over the counters and sink of a postwar kitchen, LED downlights make the room useful after dark. Down in a finished basement, the same fixtures give a clean ceiling and light that reaches every wall, while bathrooms get damp-rated cans that stand up to the steam. For smaller touches, tiny accent trims can graze a bookshelf or the built-ins. Wherever they go, power use falls well below what the old incandescent bulbs drew, and bulb changes become very rare.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Recessed Lighting',

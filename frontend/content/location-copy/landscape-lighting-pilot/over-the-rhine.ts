@@ -35,7 +35,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Over-the-Rhine',
-        body: 'Old brick and close neighbors set the rules for design in Over-the-Rhine. Grazing light pulls out the texture of a garden wall or the bark of a courtyard tree, low path light guides feet in and out, and almost none spills toward the windows overhead. Built up in those layers, a walled rear yard turns into somewhere to sit after dark. The stoop gets safer to climb and the entry is easier to pick out from the sidewalk. We lay it out on site, you approve the figure, and each fixture is checked before we pack up.',
+        body: 'Old brick and close neighbors set the rules for design in Over-the-Rhine. Grazing light pulls out the texture of a garden wall or the bark of a courtyard tree, low path light guides feet in and out, and almost none spills toward the windows overhead. Built up in those layers, a walled rear yard turns into somewhere to sit after dark, and out front the stoop gets safer to climb and the entry is easier to pick out from the sidewalk. We lay it out on site, you approve the figure, and each fixture is checked before we pack up.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Over-the-Rhine',
@@ -44,7 +44,7 @@ export const overTheRhine: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Associations in Over-the-Rhine Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians light rear yards and shared courtyards in Over-the-Rhine with sealed joints and direct-burial cable. Transformers get headroom, and owners or boards sign off on one fixed figure before any brick is lifted.',
+      'Licensed electricians light rear yards and shared courtyards in Over-the-Rhine with sealed joints and direct-burial cable made to sit in the ground. Each transformer gets headroom beyond the first layout, and owners or boards sign off on one fixed figure before any brick is lifted.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Over-the-Rhine?',

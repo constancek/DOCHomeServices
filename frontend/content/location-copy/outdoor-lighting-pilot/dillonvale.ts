@@ -12,7 +12,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'How do I set a timer or photocell for outdoor lights in Dillonvale?',
-      a: 'A photocell turns lights on at dusk and off at dawn, while a timer runs them for a set window. If your lights come on at noon or not at all, check the setting and clean the sensor. We can fit either one when we install.',
+      a: 'A photocell turns the lights on at dusk and off at dawn by reading the daylight, while a timer runs them for a window you set. If your outdoor lights come on at noon or not at all in Dillonvale, the setting has usually drifted or the sensor is dirty, so check the setting and wipe the sensor clean first. When we install new lights, we can fit either control, whichever suits how you use the yard.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Dillonvale',
-        body: 'On a mid-century lot in Dillonvale, the useful route runs from the car along the drive to the side door, then out to the patio. We light that path evenly, put soft light on the front of the house and the shrubs for curb appeal, and set the patio lights for evenings outside. Fixtures are placed to avoid glare and the dark gaps a kit leaves behind. Better visibility on the steps and drive means fewer trips and falls. We walk the property with you, plan the layout, mount and test every fixture, and adjust brightness.',
+        body: 'On a mid-century lot in Dillonvale, the useful route runs from the car along the drive to the side door, then out to the patio. We light that path evenly, put soft light on the front of the house and the shrubs for curb appeal, and set the patio lights for evenings outside. Fixtures are placed to avoid glare and the dark gaps a kit leaves behind, so the steps and drive stay visible and fewer trips and falls happen there. We walk the property with you, plan the layout, mount and test every fixture, and adjust brightness.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Dillonvale',
-        body: 'Original wiring in a 1950s house sometimes needs repair before it can carry extra exterior load. Our runs use direct-burial cable, gel-packed splices and GFCI protection, made for January nights near 23°F per NOAA normals. A separate circuit, trenching and any indoor switch get priced first. Inspection Bureau, Inc. reviews electrical permits in Sycamore Township, and we pull the permit where one is needed.',
+        body: 'Original wiring in a 1950s house sometimes needs repair before it can carry extra exterior load, so we check it first. The new runs we add use direct-burial cable, gel-packed splices and GFCI protection, made for January nights near 23°F per NOAA normals. A separate circuit, trenching and any indoor switch get priced before work starts. Inspection Bureau, Inc. reviews electrical permits in Sycamore Township, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Outdoor Lighting',
@@ -48,7 +48,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'How long does an outdoor lighting project take in Dillonvale?',
-        a: 'Most projects are done within one day, for instance a fresh stoop lantern, markers down the drive and patio lighting together. Bigger plans or a new circuit stretch further. For rentals, Ohio’s ORC 5321.04 (A)(4) makes a landlord keep supplied fixtures in good and safe working order, and since lights are our trade rather than leases, the owner books us.',
+        a: 'Most projects are done within one day, for instance a fresh stoop lantern, markers down the drive and patio lighting together, while bigger plans or a new circuit stretch further. If you rent, the scheduling falls to the owner: Ohio’s ORC 5321.04 (A)(4) makes a landlord keep supplied fixtures in good and safe working order, and since lights are our trade rather than leases, the owner books us.',
       },
       {
         q: 'Which is better for my yard in Dillonvale, low-voltage or line-voltage lighting?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Over half of Hamilton’s housing predates 1960, 57.7% by Census figures, and the median house went up in 1956. In those cellars we find flue pipe sagging toward the chimney, a spigot at the tank’s foot that nobody has opened in decades, and gas piping we’d like eyes on. Tenants occupy 45.7% of homes, plenty of them in doubles and fourplexes where each closet heater perches over a pan and the owner decides. Expect a fixed quote up front, and honesty if your tank doesn’t deserve the visit.',
+    'Over half of Hamilton’s housing predates 1960, 57.7% by Census figures, and the median house went up in 1956. In those cellars we find flue pipe sagging toward the chimney, a spigot at the tank’s foot that nobody has opened in decades, and gas piping we’d like eyes on. Tenants occupy 45.7% of homes, plenty of them in doubles and fourplexes where each closet heater perches over a pan and the owner decides on service. Whoever makes that call gets a fixed quote before we touch the tank, and if a tank doesn’t deserve the visit, we say so honestly.',
   commonIntro:
     'Calls for a yearly visit in Hamilton tend to start with one of these:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const hamilton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar tanks under 1950s houses and closet units in doubles fill most of our Hamilton schedule. Technicians are licensed, insured, background-checked and drug-tested, no overtime fees apply, and if the job isn’t right, you don’t pay.',
+      'Cellar tanks under 1950s houses and closet units in doubles fill most of our schedule in Hamilton. Our technicians are licensed, insured, background-checked and drug-tested, no overtime fees apply, and if the job isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Hamilton?',
@@ -52,7 +52,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Can I drain the water heater on my own?',
-        a: 'Bleeding a bucket or two from the spigot now and then is reasonable if you’re handy. Old Hamilton cellars are where it goes wrong: a decades-old spigot can refuse to close again. Leave that, the gas burner and the relief valve test to a technician.',
+        a: 'Bleeding a bucket or two from the spigot now and then is reasonable if you’re handy. Old cellars in Hamilton are where it goes wrong, because a decades-old spigot can refuse to close again once it has been opened. Leave that, the gas burner and the relief valve test to a technician.',
       },
     ],
   },

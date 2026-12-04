@@ -4,7 +4,7 @@ export const milford: LocationServiceCopy = {
   localParagraph:
     'Owners and renters split Milford about evenly, according to Census figures, and roughly a third of the homes are in buildings of ten units or more. Most houses here went up before 1980, and the older frame houses near Main Street were never built with ducts. Their mini-splits were added later for a bedroom upstairs or a back addition, while apartments use one head per room. Owners call us themselves, and tenants go through the landlord. Either way, we find the problem and quote it before starting.',
   emergencyParagraph:
-    'On the 21 or so days a year the National Weather Service records at 90F or more, an upstairs bedroom in Milford with a broken head can endanger a grandparent, a newborn or someone with COPD. Kill the breaker when water spills from the head or something smells scorched. Most calls, weekend ones included, get a technician that same day.',
+    'On the 21 or so days a year the National Weather Service records at 90F or more, an upstairs bedroom in Milford with a broken head can endanger a grandparent, a newborn or someone with COPD. If water spills from the head or something smells scorched, kill the breaker before doing anything else. Most calls, weekend ones included, get a technician that same day.',
   commonIntro:
     'Old frame houses and apartment buildings give us roughly equal shares of the ductless repairs in Milford.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A few causes cost nothing to rule out. Remote batteries die quietly, and a remote parked on the fan icon makes a working system seem broken. Cycle the breaker and the pull-out at the condenser off and on, especially after a storm cut the power. Unlatch the face of the head, take out the mesh screens, wash them and give them time to dry. Cold air again means cancel the visit. Water running down plaster, frost on the copper, a code that won’t clear or a fan that never moves is ours to fix, quoted first and tested with you.',
+        body: 'A few causes cost nothing to rule out before you book. Remote batteries die quietly, and a remote parked on the fan icon makes a working system seem broken. Cycle the breaker and the pull-out at the condenser off and on, especially after a storm cut the power. Then unlatch the face of the head, take out the mesh screens, wash them and give them time to dry. If cold air comes back after that, cancel the visit. Water running down plaster, frost on the copper, a code that won’t clear or a fan that never moves is ours to fix, and we quote it first and test it with you.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Milford',
@@ -42,7 +42,7 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of fixing a mini-split in Milford?',
-        a: 'The fault and the access. Our technician reads the error code, finds what failed and sees how easily the head and condenser can be reached. One flat-rate price follows, and you approve it before the repair. Weekend visits carry no overtime charges.',
+        a: 'The fault and the access. Our technician reads the error code, finds what failed and sees how easily the head and condenser can be reached. One flat-rate price follows from that, and you approve it before the repair, with no overtime added when the visit falls on a weekend.',
       },
       {
         q: 'When is it time to replace a mini-split rather than repair it?',
@@ -50,7 +50,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'What makes a mini-split drip water or blow warm air?',
-        a: 'Inside drips usually trace to the condensate line, plugged or sagging, or to a dirty filter that froze the coil until it thawed. Warm air can be the remote stuck on fan or clogged screens. Otherwise lost refrigerant or a failed component is to blame. When frost coats the copper, shut the system down.',
+        a: 'Inside drips usually trace to the condensate line, plugged or sagging, or to a dirty filter that froze the coil until it thawed. Warm air can be the remote stuck on fan or clogged screens, and if neither is the cause, lost refrigerant or a failed component is to blame. When frost coats the copper, shut the system down so the ice doesn’t build further, and call us.',
       },
     ],
   },

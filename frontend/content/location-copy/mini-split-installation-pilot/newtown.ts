@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Newtown has two kinds of housing. Census figures show about a fifth of homes predate 1940, while the median sits at 1989, and over a third are rented. The older houses often have plaster, low attics and no good route for ducts, so wall-mounted heads make sense there. In the newer houses, the call is usually a room the original system shortchanged. Landlords decide for rentals. We put a firm price in writing up front, and we’ll steer you elsewhere if ductless won’t serve you.',
+    'Newtown has two kinds of housing. Census figures show about a fifth of homes predate 1940, while the median sits at 1989, and over a third are rented. The older houses often have plaster, low attics and no good route for ducts, so wall-mounted heads make sense there. In the newer houses, the call is usually about a room the original system shortchanged. For rentals, the landlord makes the decision. Either way we put a firm price in writing up front, and we’ll steer you elsewhere if ductless won’t serve you.',
   commonIntro:
     'Between the older streets near the Little Miami and the newer houses farther from the river, these are the spots that usually bring a ductless quote in Newtown:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Newtown, and Where It Doesn’t',
-        body: 'The strongest case for ductless in Newtown is a house without ducts, and the older streets have a few. A finished attic, a garage conversion or a back addition beyond the reach of the existing system also qualifies, and so does a room someone wants kept cooler than the rest. Plenty of hot rooms don’t need one. If the house has central air, our first step is to look for a shut register, a clogged filter or a crushed duct, all cheap to fix. Spare rooms used rarely are window-unit jobs. And if the central AC is worn out, we’ll price AC Installation & Replacement next to ductless.',
+        body: 'The strongest case for ductless in Newtown is a house without ducts, and the older streets have a few. A finished attic, a garage conversion or a back addition beyond the reach of the existing system also qualifies, and so does a room someone wants kept cooler than the rest. Plenty of hot rooms don’t need one, though. If the house has central air, our first step is to look for a shut register, a clogged filter or a crushed duct, all cheap to fix, before any talk of new equipment. Spare rooms used rarely are window-unit jobs. And if the central AC itself is worn out, we’ll price AC Installation & Replacement next to ductless so you can compare the two.',
       },
       {
         title: 'Choosing the Right Mini-Split in Newtown',
@@ -39,16 +39,16 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Newtown',
-        body: 'Owners in Newtown can finance a ductless install. The lender returns an instant credit decision, and you’re free to pay it down early without a fee. Your price is settled and signed before any work begins, so the financed figure never drifts. Landlords with a few rentals in the village can finance cooling for several units in one go rather than one at a time.',
+        body: 'Owners in Newtown can finance a ductless install, with an instant credit decision from the lender and no fee if you pay it down early. Your price is settled and signed before any work begins, so the financed figure never drifts from the quote. Landlords with a few rentals in the village can use the same financing to cool several units in one go rather than one at a time.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Copper lines have gone through old plaster and new drywall alike for us here. Each tech is licensed, insured and screened for background and drugs, and we make it right or you don’t pay.',
+      'In Newtown, we have run copper lines through old plaster and new drywall alike, and the techs who do it are licensed, insured and screened for background and drugs. If the finished job isn’t right, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a mini-split installation in Newtown?',
-        a: 'After a technician sizes up the rooms, you receive a written price, and the crew comes only once you sign it. Indoor head count, number of zones, refrigerant line distance, any wiring work, and where the condenser mounts all push it up or down. Financing can spread the cost.',
+        a: 'Indoor head count, number of zones, refrigerant line distance, any wiring work and where the condenser mounts all push the price up or down, so a technician sizes up the rooms first. You then receive a written price, and the crew comes only once you sign it. Financing can spread the cost if you’d rather not pay it all at once.',
       },
       {
         q: 'How many days does a mini-split installation take in Newtown?',

@@ -35,7 +35,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mount Auburn',
-        body: 'Each flat in a divided house usually takes its own single-zone system, one head and one condenser, so tenants never share a thermostat. An owner-occupied house cooling three floors may go multi-zone instead, with several heads on one condenser. Room by room, we size for the heat a Cincinnati summer day brings; oversize a head and it short-cycles, leaving the room cold but clammy. Heads mount high, clear of drapes and tall bookshelves. Tight lots often push the condenser onto a rear wall bracket. Lines and drain pass through a small capped opening, each system gets a dedicated circuit, and older panels sometimes get upgraded first.',
+        body: 'Each flat in a divided house usually takes its own single-zone system, one head and one condenser, so tenants never share a thermostat. An owner-occupied house cooling three floors may go multi-zone instead, with several heads on one condenser. Room by room, we size for the heat a Cincinnati summer day brings, because an oversized head short-cycles and leaves the room cold but clammy. Heads mount high, clear of drapes and tall bookshelves, and tight lots often push the condenser onto a rear wall bracket. Lines and drain pass through a small capped opening, each system gets a dedicated circuit, and older panels sometimes get upgraded first.',
       },
       {
         title: 'Financing a Mini-Split in Mount Auburn',
@@ -44,7 +44,7 @@ export const mountAuburn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Property Owners in Mount Auburn Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Old plaster, steep stairs and buildings full of tenants make up a normal week for us in Mount Auburn. Each technician is licensed, insured and drug-tested, and we make it right or you don’t pay.',
+      'Old plaster, steep stairs and buildings full of tenants make up a normal week for us in Mount Auburn, and the people we send into those homes are licensed, insured and drug-tested. If a mini split install there isn’t right when we finish, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a mini-split in Mount Auburn?',

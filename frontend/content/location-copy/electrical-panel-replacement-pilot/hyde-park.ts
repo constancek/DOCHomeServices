@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Hyde Park’s housing is old, and its panels show it. Census figures put a little over half the homes here before 1940. Under those older houses we often open a basement fuse box, or a breaker panel added decades back and since outgrown by central air and a range. Postwar houses tend to run out of slots instead. Before quoting, we test each breaker and trace the feed from the meter. If one tired breaker is the whole story, we say so, and the price is settled first.',
   emergencyParagraph:
-    'Same-day help is warranted for a smell like hot wiring, a cover too hot to touch comfortably, crackling, charred spots, sparks, or a breaker that won’t hold. A wet panel should be left alone. That breaker can be switched off only by someone standing dry with nothing hot nearby. Smoke or flame means everyone out and a call to 911.',
+    'Same-day help is warranted for a smell like hot wiring, a cover too hot to touch comfortably, crackling, charred spots, sparks, or a breaker that won’t hold. Leave a wet panel alone; the breaker should be switched off only by someone standing dry with nothing hot nearby. Smoke or flame means everyone out and a call to 911.',
   commonIntro:
     'Under the old houses and in the apartment buildings around Hyde Park Square, these are the warnings owners mention first:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'Breakers keep tripping in my rented flat in Hyde Park. Who should arrange the repair?',
-      a: 'Your landlord does. Send the owner a dated note listing each trip and what was running. Ohio law, ORC 5321.04 (A)(4), makes landlords keep the electrical fixtures they provide in good and safe working order. We swap panels, not leases, so the owner schedules us.',
+      a: 'Your landlord does. Send the owner a dated note listing each trip and what was running at the time, since that record helps pin down the fault. Ohio law, ORC 5321.04 (A)(4), makes landlords keep the electrical fixtures they provide in good and safe working order, so the owner is the one who schedules us and approves the work.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Hyde Park',
-        body: 'A modern panel lets a house from the 1920s keep up with the household living in it. The range, the air conditioning, a heat pump and a car charger can each run on a dedicated line, so starting one no longer knocks out another. Screw-in fuses are gone for good, replaced by breakers you flip back. Each circuit gets written on the door, which ends the trial-and-error hunt during a remodel. Sellers gain too, because a buyer’s inspector will photograph that panel, and a fresh one with a neat directory rarely draws a note. Later repairs tend to be fewer.',
+        body: 'A modern panel lets a house from the 1920s keep up with the household living in it. The range, the air conditioning, a heat pump and a car charger can each run on a dedicated line, so starting one no longer knocks out another. Screw-in fuses are gone for good, replaced by breakers you flip back. Each circuit gets written on the door, which ends the trial-and-error hunt during a remodel, and with everything on breakers and labeled, later repairs tend to be fewer. Sellers gain too, because a buyer’s inspector will photograph that panel, and a fresh one with a neat directory rarely draws a note.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Hyde Park',
-        body: 'Plenty of old houses here have had their panels updated, so test results decide. A breaker worn past use, a terminal scorched from a loose wire, or one circuit acting strangely is a repair, and the panel stays. A fuse box, a box crowded to the last space with circuits still needed, a bus bar with burn or heat marks, or a discontinued model is the case for replacing. Our quote lists both routes, and you choose. Flick the tripped breaker off, then on, and watch. Outlets dead near a sink, in the garage or outside come back when you press the GFCI reset, since one GFCI protects several.',
+        body: 'Plenty of old houses here have had their panels updated, so test results decide. Before calling, flick a tripped breaker off, then on, and watch, and if outlets are dead near a sink, in the garage or outside, press the GFCI reset, since one GFCI protects several. When the trouble persists, our testing sorts it out. A breaker worn past use, a terminal scorched from a loose wire, or one circuit acting strangely is a repair, and the panel stays. A fuse box, a box crowded to the last space with circuits still needed, a bus bar with burn or heat marks, or a discontinued model is the case for replacing. Our quote lists both routes, and you choose.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Hyde Park',
-        body: 'Sizing follows the load you have now plus the one you’re planning, say a charger or a finished third floor, and ignores the label on the old box. Older services sometimes need a new meter base or a heavier service drop before more capacity is possible, which widens the job, and you’ll know before the price is set. Duke Energy Ohio handles the disconnect and reconnect. The permit and its inspection are ours to arrange.',
+        body: 'Sizing follows the load you have now plus the one you’re planning, say a charger or a finished third floor, and ignores the label on the old box. Older services sometimes need a new meter base or a heavier service drop before more capacity is possible, which widens the job, and you’ll know that before the price is set. Since the service itself is being worked on, Duke Energy Ohio handles the disconnect and reconnect on its side, while the permit and its inspection are ours to arrange.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Electrical Panel Replacement',

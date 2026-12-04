@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Withamsville sits in unincorporated Union Township, so a cut service here answers to Clermont County as well as the utility: Duke Energy Ohio won’t set the meter again until a licensed electrician repairs the owner’s equipment and, in most cases, the county’s inspector passes it. Just over half of homes here are rented, by Census figures, and the median dates to 1980, so outages often start at a shared meter bank in an apartment complex rather than in a single house. We diagnose, then the owner signs a written price.',
   emergencyParagraph:
-    'In Withamsville, a pulled meter leaves an apartment or house with neither heating nor cooling and a sump pump that can’t start, and the costs build daily. Don’t go near a meter box leaning away from the siding. Report a fallen wire to 911 and the utility first. Owners and managers usually get an electrician the same day, weekends included.',
+    'In Withamsville, a pulled meter leaves an apartment or house with neither heating nor cooling and a sump pump that can’t start, and the costs build daily. Even in a hurry, don’t go near a meter box leaning away from the siding, and report a fallen wire to 911 and the utility first. After that, owners and managers usually get an electrician the same day, weekends included.',
   commonIntro:
     'Across the apartment complexes and houses of Withamsville, these are the usual reasons a service gets cut:',
   localFaqs: [
@@ -37,20 +37,20 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Withamsville',
-        body: 'In Withamsville, crews tag a service for the same handful of hazards: a cooked meter position, a panel they consider unsafe, a ground they can’t find or conductors left bare. A tag means do not energise, and it stays on through any clean-up. It comes off after our licensed electrician corrects the fault and the county inspector signs the repair. Whatever was hung on the door or meter tells us where to look, so keep it. Locked or empty meter sockets are for the utility alone to deal with; Ohio makes meter tampering a criminal offence, and energising a faulted service would put tenants back in harm’s way.',
+        body: 'In Withamsville, crews tag a service for the same handful of hazards: a cooked meter position, a panel they consider unsafe, a ground they can’t find or conductors left bare. A tag means do not energize, and it stays on through any clean-up until our licensed electrician corrects the fault and the county inspector signs the repair. Whatever was hung on the door or meter tells us where to look, so keep it. Locked or empty meter sockets are for the utility alone to deal with; Ohio makes meter tampering a criminal offense, and energizing a faulted service would put tenants back in harm’s way.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Withamsville',
-        body: 'Withamsville has plenty of rentals, and units that sat empty between leases are regular work. After a long spell without power, the service gets a closer look before the meter returns, because the panel or grounding may trail current code; that can end with a short inspection or a new panel. Whether we refit the old gear or install a modern service sized for the building, labour and permit come out close, so owners compare both prices.',
+        body: 'Withamsville has plenty of rentals, and units that sat empty between leases are regular work. After a long spell without power, the service gets a closer look before the meter returns, because the panel or grounding may trail current code, and that can end with a short inspection or a new panel. Owners then face a choice between refitting the old gear and installing a modern service sized for the building, and since labor and permit come out close either way, they compare both prices.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Disconnection Repair',
     whyParagraph:
-      'A cut service leaves tenants and owners without heat or a sump pump, and we answer those calls fast. Licensed electricians fix what the utility flagged, handle the county permit and inspection, and agree a price in writing before work.',
+      'A cut service leaves tenants and owners without heat or a sump pump, and we answer those calls fast. Our licensed electricians fix what the utility flagged, handle the county permit and inspection that reconnection depends on, and agree a price in writing before work.',
     sharedFaqs: [
       {
         q: 'What does it cost to repair a disconnected service in Withamsville?',
-        a: 'The cost follows the failure. A single meter position is a lighter job than a new service and panel for a building. We diagnose, put one flat price in writing, and start only once it’s approved. Anything the utility charges comes from the utility, apart from our bill. Qualifying homeowners can use financing.',
+        a: 'The cost follows the failure, so a single meter position is a lighter job than a new service and panel for a whole building. We diagnose first, put one flat price in writing, and start only once it’s approved. Anything the utility charges comes from the utility, separate from our bill, and qualifying homeowners can use financing.',
       },
       {
         q: 'How long before the power comes back in Withamsville?',
@@ -58,7 +58,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'Can I reconnect the meter myself to get power back?',
-        a: 'No. Refitting the meter or cutting the utility’s lock is a criminal offence in Ohio, and the lock was put there because of a fault. That fault is still sitting in the service, so early power goes straight back into it. Reconnection comes after a licensed repair and the county inspector’s approval.',
+        a: 'No. Refitting the meter or cutting the utility’s lock is a criminal offense in Ohio, and the lock was put there because of a fault. That fault is still sitting in the service, so power restored early goes straight back into it. Reconnection comes only after a licensed repair and the county inspector’s approval.',
       },
     ],
   },

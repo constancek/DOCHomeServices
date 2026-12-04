@@ -27,11 +27,11 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'You can save a visit in a few cases. A dead receptacle in a wet area usually means a GFCI tripped, and it may sit in a different room; hunt for one with a reset button and press it. A breaker that flipped once and holds after you switch it back is behaving. Burned-out lamps aren’t our department either. In Mount Lookout the calls that do need us involve plug-in cords strung around as house wiring, fuses, rooms full of ungrounded plugs, or dimming that jumps between rooms. A listing, a purchase or a big new appliance in a pre-war house is reason by itself.',
+        body: 'You can save a visit in a few cases. A dead receptacle in a wet area usually means a GFCI tripped, and it may sit in a different room; hunt for one with a reset button and press it. A breaker that flipped once and holds after you switch it back is behaving. Burned-out lamps aren’t our department either. In Mount Lookout the calls that do need us involve plug-in cords strung around as house wiring, fuses, rooms full of ungrounded plugs, or dimming that jumps between rooms. Even without those signs, a listing, a purchase or a big new appliance in a pre-war house is reason enough by itself to book an inspection.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Lookout?',
-        body: 'We let the findings set the scope rather than the year on the deed. Scorched terminals, a tired breaker and unprotected bath outlets get fixed one by one. An overloaded or failing breaker box gets swapped for a larger one. A whole-house rewire is priced only when original wiring turns up in most rooms, and you’ll see it beside the cost of patching the worst runs. Our visit is a safety review; when any fix needs a permit, the City of Cincinnati Department of Buildings & Inspections sends its own inspector for sign-off. No obligation to hire us afterward.',
+        body: 'We let the findings set the scope rather than the year on the deed. Scorched terminals, a tired breaker and unprotected bath outlets get fixed one by one, and an overloaded or failing breaker box gets swapped for a larger one. A whole-house rewire is priced only when original wiring turns up in most rooms, and even then you’ll see it beside the cost of patching the worst runs. Our visit is a safety review; when any fix needs a permit, the City of Cincinnati Department of Buildings & Inspections sends its own inspector for sign-off. You are under no obligation to hire us for the repairs afterward.',
       },
     ],
     whyTitle: 'Why Mount Lookout Homeowners Call Us',
@@ -44,11 +44,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'Which parts of the house do you check?',
-        a: 'Duke Energy owns the meter; we start at the meter base and work inward. That covers the panel, overcurrent devices, grounding and bonding, receptacles with GFCI and AFCI tests, exposed cable in basement and attic, and smoke alarm power. Add-on circuits in older Mount Lookout homes get a closer look.',
+        a: 'Duke Energy owns the meter, so we start at the meter base and work inward. That covers the panel, overcurrent devices, grounding and bonding, receptacles with GFCI and AFCI tests, exposed cable in basement and attic, and smoke alarm power. In older homes in Mount Lookout, circuits added on over the years get a closer look.',
       },
       {
         q: 'If you find problems, must you be the ones to fix them?',
-        a: 'No. Keep the findings and share them with whichever licensed electrician, buyer or contractor you choose. Want us instead? Each line gets a flat-rate price and you decide which proceed. Panel work can be financed.',
+        a: 'No. Keep the findings and share them with whichever licensed electrician, buyer or contractor you choose. If you would rather we do the work, each line gets a flat-rate price and you decide which items proceed, and panel work can be financed.',
       },
     ],
   },

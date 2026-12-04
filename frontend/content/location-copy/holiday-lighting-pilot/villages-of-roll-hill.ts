@@ -48,7 +48,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'When should management schedule holiday lighting at the Villages of Roll Hill?',
-        a: 'In early fall. Openings shrink from November, and ice ends safe roof work for the season. Most homes take a single day, and a property with many buildings gets its own timeline at the walk-through. The removal date is fixed at booking.',
+        a: 'In early fall. Openings shrink from November, and once ice arrives, safe roof work ends for the season. Most homes take a single day, while a property with many buildings gets its own timeline at the walk-through, and either way the removal date is fixed at booking.',
       },
       {
         q: 'Why bring in a pro for holiday lights at the Villages of Roll Hill?',

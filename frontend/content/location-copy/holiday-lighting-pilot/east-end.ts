@@ -31,11 +31,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in the East End',
-        body: 'Our crew handles the climbing, so your household stays on the sidewalk. Once ice coats the shingles, no one should be up there, and we stop roof work too. The job moves from a consultation and estimate to the design, then the install, and most homes are a single day. Each clip and fastening is set to stay firm through winter storms. The National Weather Service gives October 25 as the usual first freeze, and the calendar fills from November, so put your name down well ahead.',
+        body: 'Our crew handles the climbing, so your household stays on the sidewalk. Once ice coats the shingles, no one should be up there, and we stop roof work too, which is one more reason to book before the weather turns. The job moves from a consultation and estimate to the design, then the install, and most homes take a single day, with each clip and fastening set to stay firm through winter storms. The National Weather Service gives October 25 as the usual first freeze, and the calendar fills from November, so put your name down well ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in the East End',
-        body: 'Prewar rowhouses weren’t wired with a seasonal display in mind, so we share the draw between circuits and the breaker holds even on the coldest evening. Each outdoor run gets GFCI protection, and the joints are weather-rated for river damp. If part of the display drops out mid-season, a crew returns to fix it. Removal goes on the calendar the moment you book.',
+        body: 'Prewar rowhouses weren’t wired with a seasonal display in mind, so we share the draw between circuits and the breaker holds even on the coldest evening. Each outdoor run gets GFCI protection, and the joints are weather-rated for river damp. If part of the display drops out mid-season, a crew returns to fix it, and the date for taking it all down goes on the calendar the moment you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a holiday light install run in the East End?',
-        a: 'Three things set it, which are the size of the house, how involved the design is and the materials. An eave and a door on a slim rowhouse is a lighter job than a wide 1990s front with lit trees. After the walk-through you get a flat price to approve before anything is hung.',
+        a: 'The price comes down to three things: the size of the house, how involved the design is and the materials. An eave and a door on a slim rowhouse is a lighter job than a wide 1990s front with lit trees, and the quote reflects that gap. After the walk-through you get a flat price to approve before anything is hung.',
       },
       {
         q: 'How far ahead should I book holiday lights in the East End, and how long is the install?',

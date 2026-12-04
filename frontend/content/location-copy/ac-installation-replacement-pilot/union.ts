@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union was mostly farmland until the 1990s, and Census figures show 80.1% of its houses went up in 2000 or later. That makes a new AC on a street off Mount Zion Road a like-for-like job in most cases. The slab, the copper lines and the disconnect box beside the condenser are already there. Our first question is whether the builder’s original unit ever matched the house. You hear a firm number before we unbolt anything, and if a part swap fixes it, that’s the number we give you.',
+    'Union was mostly farmland until the 1990s, and Census figures show 80.1% of its houses went up in 2000 or later. That makes a new AC on a street off Mount Zion Road a like-for-like job in most cases, since the slab, the copper lines and the disconnect box beside the condenser are already there. What we look at first is whether the builder’s original unit ever matched the house, so the new one is sized for the rooms rather than copied from the old label. You hear a firm number before we unbolt anything, and if a part swap fixes it, that’s the number we give you.',
   emergencyParagraph:
-    'The July normal high is 86F (National Weather Service), and a bonus room over the garage gets much hotter once the condenser dies. Grandparents, infants and anyone sick or wheezing need a cooler spot. A scorched smell or a breaker that snaps twice means it stays off. Stock permitting, it’s swapped that day, weekends too.',
+    'The July normal high is 86F (National Weather Service), and a bonus room over the garage gets much hotter once the condenser dies, so grandparents, infants and anyone sick or wheezing need a cooler spot. A scorched smell or a breaker that snaps twice means the unit stays off until we see it. Stock permitting, it’s swapped that day, weekends too.',
   commonIntro:
     'Builder systems in Union are reaching the stage where these show up, and each one deserves a replacement price next to the repair.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for AC Installation',
     whyParagraph:
-      'Two-story houses off Mount Zion and Hathaway Roads, with basement furnaces and slab-mounted condensers, are our usual install in Union. Licensed, insured, background-checked crews, no overtime on Saturdays, and work we make right or you owe nothing.',
+      'Two-story houses off Mount Zion and Hathaway Roads, with basement furnaces and slab-mounted condensers, are our usual install in Union. Our crews are licensed, insured and background-checked, Saturdays carry no overtime, and we make the work right or you owe nothing.',
     sharedFaqs: [
       {
         q: 'What sets the price of a new AC in Union?',
-        a: 'Mostly the capacity your house needs, AC versus heat pump, how the ducts test, any breaker or panel work, and how far we carry equipment to reach the furnace. A first install with new ducts runs higher than a swap. We write one flat figure after looking, and financing is offered.',
+        a: 'The price comes mostly from the capacity your house needs, AC versus heat pump, how the ducts test, any breaker or panel work, and how far we carry equipment to reach the furnace. A first install with new ducts runs higher than a swap. We write one flat figure after looking, and financing is offered on it.',
       },
       {
         q: 'Should I fix the builder’s AC in Union or replace it?',

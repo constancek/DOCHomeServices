@@ -31,11 +31,11 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in the West End',
-        body: 'Our inspection runs from where the service enters, up every riser and along any branch we can reach, and we pair that with the owner’s record of leak calls. A single bad branch amid sound pipe gets a spot repair. When the calls keep coming, the rust is deep or steel still feeds most of the building, a full replacement is the better long-run buy. A gut rehab between leases is the easiest moment, with plaster already off. The owner approves an itemized figure before any cutting starts.',
+        body: 'Our inspection runs from where the service enters, up every riser and along any branch we can reach, and we pair that with the owner’s record of leak calls. A single bad branch amid sound pipe gets a spot repair. When the calls keep coming, the rust is deep or steel still feeds most of the building, a full replacement is the better long-run buy, and the easiest moment for it is a gut rehab between leases, with plaster already off. The owner approves an itemized figure before any cutting starts.',
       },
       {
         title: 'Living at Home During a Repipe in the West End',
-        body: 'Tenants and owner-occupants can stay put. We take one floor or one flat at a time, keeping water on for most of the day and shutting it off only while a new section is joined, always with warning. A rowhouse takes a few days to a week depending on home size. The crew keeps to the schedule, keeps the owner informed and sweeps up before leaving. We pull the permit where code requires one.',
+        body: 'Tenants and owner-occupants can stay put during a repipe in the West End. We take one floor or one flat at a time, keeping water on for most of the day and shutting it off only while a new section is joined, always with warning. Working that way, a rowhouse takes a few days to a week depending on home size. Through those days the crew keeps to the schedule, keeps the owner informed and sweeps up before leaving, and we pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Rowhouse Owners and Landlords in the West End Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'How do you set the price of a repipe in the West End?',
-        a: 'By the size of the rowhouse or building, how many fixtures need new feeds and the material. We won’t quote a number by phone. After walking the building, we hand the owner a signed-off scope and price to approve, and financing is available.',
+        a: 'By the size of the rowhouse or building, how many fixtures need new feeds and the material. Those change so much from one building to the next that we won’t quote a number by phone; after walking the building, we hand the owner a signed-off scope and price to approve, and financing is available.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Camp Washington',
-        body: 'Small yards here suit low voltage, so our systems draw from a 12-volt transformer on a GFCI-protected receptacle. Anything at full line voltage, or a new circuit off the panel, goes through a city electrical permit with Inspection Bureau, Inc. (IBI), and we handle that paperwork where it applies. Gangway-length runs keep cable footage and cost modest. We weatherproof each joint, bury cable built for soil contact and mount the transformer above shoveled snow.',
+        body: 'Small yards here suit low voltage, so our systems draw from a 12-volt transformer on a GFCI-protected receptacle, and gangway-length runs keep cable footage and cost modest. We weatherproof each joint, bury cable built for soil contact and mount the transformer above shoveled snow. Anything at full line voltage, or a new circuit off the panel, goes through a city electrical permit with Inspection Bureau, Inc. (IBI), and we handle that paperwork where it applies.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Camp Washington Choose Us for Landscape Lighting',

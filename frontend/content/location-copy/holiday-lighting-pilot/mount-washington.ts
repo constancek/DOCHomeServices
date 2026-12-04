@@ -31,7 +31,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mount Washington',
-        body: 'A sloped yard plus a frosty roof is a poor match for the family stepladder, so our crew takes over from the first rung. Every job here opens with a consultation in your driveway, where we rough out the layout and you okay the cost. On hanging day, most homes are a single day. Anchors go in snug enough to shrug off gusts and heavy midwinter storms. NOAA pegs the usual January low near 23°F, and glazed shingles put the roof off limits. Slots get scarce from November, so grab one early.',
+        body: 'A sloped yard plus a frosty roof is a poor match for the family stepladder, so our crew takes over from the first rung. Every job here opens with a consultation in your driveway, where we rough out the layout and you okay the cost, and on hanging day most homes are done in a single day. Anchors go in snug enough to shrug off gusts and heavy midwinter storms, which matters here, where NOAA pegs the usual January low near 23°F. Once shingles glaze over, the roof is off limits, and since slots get scarce from November, grab one early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Washington',
@@ -52,7 +52,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro for holiday lights in Mount Washington?',
-        a: 'No one you live with balances on a ladder above a tilted yard in December, and every strand is off the eaves come January with no effort on your part. Load and GFCI planning ride along with the layout, so the lone exterior plug stops tripping each night.',
+        a: 'Because no one you live with has to balance on a ladder above a tilted yard in December, and every strand comes off the eaves in January with no effort on your part. Load and GFCI planning ride along with the layout, so the lone exterior plug stops tripping each night.',
       },
     ],
   },

@@ -12,11 +12,11 @@ export const erlanger: LocationServiceCopy = {
     },
     {
       q: 'Who handles permits for repair work in Erlanger?',
-      a: 'We file for it and schedule the official inspection that closes the permit out. That inspector looks at the repair only. Our own visit is wider, covering the whole system and ending in a written report. Duke Energy Kentucky is responsible up to the meter; our side begins at the meter base.',
+      a: 'We do. We file the permit and schedule the official inspection that closes it out, though that inspector looks at the repair only. Our own visit is wider, covering the whole system and ending in a written report. Responsibility splits at the meter: Duke Energy Kentucky handles everything up to it, and our side begins at the meter base.',
     },
     {
       q: 'I own a rental in Erlanger. Who should book the inspection?',
-      a: 'The owner or the manager, not the tenant. Ask renters to send electrical complaints in writing, and treat anything warm, sparking or repeatedly tripping as urgent. We inspect wiring, not leases. A visit while the unit sits empty between leases gives you a written to-do list.',
+      a: 'The owner or the manager books it, not the tenant. Ask renters to send electrical complaints in writing, and treat anything warm, sparking or repeatedly tripping as urgent. We inspect wiring, not leases, and a visit while the unit sits empty between leases gives you a written to-do list before the next tenant moves in.',
     },
   ],
   overrides: {

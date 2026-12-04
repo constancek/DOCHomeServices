@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'In Bond Hill, backups mostly start inside the private lateral, though sometimes MSD’s main is the culprit, and a camera run from your cleanout shows which. Nearly half the housing here predates 1940, by Census figures, so plenty of laterals are clay or cast iron with aging joints that roots exploit. Only about half are single detached houses. The rest are largely doubles and small buildings in which two to four units drain into one shared pipe. Before our plumber touches it, you approve a written, fixed figure.',
   emergencyParagraph:
-    'Sewage on the basement floor is contaminated, so keep kids and pets upstairs. Nobody in either half of a double should flush or run water. If it’s still rising and the main valve is reachable while dry, close it. Report the backup to MSD within 48 hours. Most calls in Bond Hill get a plumber the same day, weekends included.',
+    'Sewage on the basement floor is contaminated, so keep kids and pets upstairs, and make sure nobody in either half of a double flushes or runs water, since that only adds to what’s coming up. If it’s still rising and the main valve is reachable while dry, close it. The backup has to be reported to MSD within 48 hours, and most calls in Bond Hill get a plumber the same day, weekends included.',
   commonIntro:
     'Pre-war houses and doubles in Bond Hill tend to hint at a closing lateral in a few familiar ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'Both halves of our rented double backed up in Bond Hill, so who books the plumber?',
-      a: 'The landlord does. Send them a written message right away so the date is on record. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they furnish in good and safe working order. We stay out of lease questions. Because both units share one line, a single repair restores both.',
+      a: 'The landlord does. Send them a written message right away so the date is on record. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they furnish in good and safe working order. Since both units share one line, a single repair restores both halves of the double. We stay out of lease questions.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is coming up in my house in Bond Hill, so what do I do now?',
-        a: 'Clear the room of children and pets, shut off every fixture and appliance that drains, and close the main valve if the water keeps climbing and you can reach it without wading. Phone MSD, then us. Carpet, drywall and subfloor soaked in sewage have to be removed, never just washed.',
+        a: 'Clear the room of children and pets first, then shut off every fixture and appliance that drains so nothing adds to what is coming up. If the water keeps climbing and you can reach the main valve without wading, close it. Phone MSD next, then us. Carpet, drywall and subfloor soaked in sewage have to be removed, never just washed, because those materials hold what soaked into them.',
       },
       {
         q: 'What sets the cost of repairing a sewer backup in Bond Hill?',

@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Most residents in Miamitown rent, and Census figures put about 63% of homes in buildings of five or more units, so replacing an AC usually goes through a landlord who may own several identical units on one property. The river houses, roughly a third of them built before 1940, had cooling added late, with cramped duct runs and condensers squeezed beside the foundation. The 1980s and 1990s apartments are mostly like-for-like swaps. Owners approve a figure first, and if a repair is wiser, we say so.',
   emergencyParagraph:
-    'Lots of people here live alone in their later years, and they feel heat first, along with babies and anyone sick. The National Weather Service logs about 21 days a year at 90F or above. A scorched smell or a tripping breaker means the unit stays off. Owners usually get a replacement that day if we stock it, weekends included.',
+    'Lots of people here live alone in their later years, and they feel heat first, along with babies and anyone sick, in an area where the National Weather Service logs about 21 days a year at 90F or above. If you notice a scorched smell or a tripping breaker, the unit stays off. Owners usually get a replacement that day if we stock it, weekends included.',
   commonIntro:
     'In Miamitown, apartment buildings account for most new AC work, with some older houses near the Great Miami. These signs come up again and again:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'Our AC sat in floodwater from the Great Miami. Can it be saved?',
-      a: 'Keep it switched off until someone looks inside. Water in the compressor compartment or the air handler’s controls can ruin parts that seem fine. According to the National Weather Service, homes here begin flooding near 30 feet on the river gauge, worst east of Front Street.',
+      a: 'Keep it switched off until someone looks inside, because water in the compressor compartment or the air handler’s controls can ruin parts that seem fine. Homes here face that risk often enough: according to the National Weather Service, they begin flooding near 30 feet on the river gauge, worst east of Front Street.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Miamitown',
-        body: 'An apartment and a river house need very different capacity, so each is sized from its own summer heat gain. Too large a unit chills the room fast, cuts out, and leaves the air clammy. We inspect the duct runs, match each condenser to its indoor coil, and set it level with clearance, sometimes higher up the lot near the river. Electric heat is common in these buildings, so a heat pump can be the sensible replacement. Where a permit is required, we pull it, and the old equipment leaves with us.',
+        body: 'An apartment and a river house need very different capacity, so each is sized from its own summer heat gain rather than a guess. A unit that’s too large chills the room fast, cuts out, and leaves the air clammy because it never runs long enough to pull out moisture. We inspect the duct runs, match each condenser to its indoor coil, and set it level with clearance, sometimes higher up the lot near the river. Electric heat is common in these buildings, so a heat pump can be the sensible replacement. Where a permit is required, we pull it, and the old equipment leaves with us.',
       },
       {
         title: 'Financing a New AC in Miamitown',

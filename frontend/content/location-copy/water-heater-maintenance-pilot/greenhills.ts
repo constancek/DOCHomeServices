@@ -31,11 +31,11 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Greenhills',
-        body: 'There’s no basement, so the drain hose goes outdoors or to the nearest floor drain, and we protect the tile while the tank empties and rinses. What comes out is sediment: minerals that drop from heated water and pile on the tank floor, where the burner or elements heat through them and make the popping. The anode rod, which takes the corrosion so the steel shell doesn’t, comes out and gets priced if it’s used up. Then the relief valve, its discharge pipe, the shutoff and supply lines, and either the burner, pilot, flue and gas line or the elements and thermostats. Repairs are priced before anything is replaced.',
+        body: 'There’s no basement, so the drain hose goes outdoors or to the nearest floor drain, and we protect the tile while the tank empties and rinses. What comes out is sediment: minerals that drop from heated water and pile on the tank floor, where the burner or elements heat through them and make the popping. The anode rod, which takes the corrosion so the steel shell doesn’t, comes out next and gets priced if it’s used up. After that we check the relief valve, its discharge pipe, the shutoff and supply lines, and either the burner, pilot, flue and gas line or the elements and thermostats. Repairs are priced before anything is replaced.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a service in Greenhills for a main-floor or crawl-space tank that works but has never been emptied, a house or townhome bought with no service history, the first pop, or a landlord’s handful of units. Skip it for a tank leaking from its body; that needs replacing, and a flush won’t buy time. Rusty hot water, or a heater in its last stretch, gets advice to save for the new one. A handy owner can bleed a pail from the drain valve between visits, if the hose has somewhere to go. We recommend the full service yearly.',
+        body: 'A service in Greenhills makes sense for a main-floor or crawl-space tank that works but has never been emptied, for a house or townhome bought with no service history, at the first pop from the tank, or for a landlord’s handful of units. Skip it for a tank leaking from its body, because that needs replacing and a flush won’t buy time, and expect advice to save for the new one if the hot water is rusty or the heater is in its last stretch. We recommend the full service yearly, and between visits a handy owner can bleed a pail from the drain valve, if the hose has somewhere to go.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Greenhills',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Main-floor and crawl-space tanks in homes built without basements are the core of our work in Greenhills. Licensed, insured technicians, background checks and drug tests on everyone, and a flat price you approve before we begin.',
+      'Main-floor and crawl-space tanks in homes built without basements are the core of our work in Greenhills. Our technicians are licensed and insured, everyone passes a background check and drug test, and you approve a flat price before we begin.',
     sharedFaqs: [
       {
         q: 'What does a yearly water heater service cost in Greenhills?',

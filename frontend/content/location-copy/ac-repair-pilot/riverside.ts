@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside’s housing is younger than its riverfront neighbours’, and the cooling work follows from that. Census figures show 51.5% of homes went up between 1970 and 1999, often with original 1970s ductwork in the houses now feeding a much newer condenser. Many homes heat with electricity, so heat pumps are common. Apartment buildings are common too, and 61.2% of homes are rented, so a landlord or property manager usually signs off. We find the fault and give you the price before anyone starts.',
+    'The housing in Riverside is younger than in its riverfront neighbors, and the cooling work follows from that. Census figures show 51.5% of homes went up between 1970 and 1999, often with original 1970s ductwork in the houses now feeding a much newer condenser. Many homes heat with electricity, so the unit out back is often a heat pump. Apartment buildings are common too, and with 61.2% of homes rented, a landlord or property manager usually signs off on the repair. We find the fault and give you the price before anyone starts.',
   emergencyParagraph:
-    'Upper units in Riverside’s apartment buildings heat up fastest, and near Cincinnati the National Weather Service logs about 21 days each year at 90 degrees or more. We fix heat pumps and central air, and on most urgent calls a technician shows up the same day, weekends included.',
+    'Upper units in Riverside’s apartment buildings heat up fastest, and near Cincinnati the National Weather Service logs about 21 days each year at 90 degrees or more, so a dead system on a top floor gets uncomfortable quickly. We fix heat pumps and central air, and on most urgent calls a technician shows up the same day, weekends included.',
   commonIntro:
     'Riverside pairs 1970s apartment buildings with older houses along River Road, and its cooling trouble splits the same way. The four faults we meet most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const riverside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Riverside Renters and Owners Call Us',
     whyParagraph:
-      'Riverside calls often involve both a tenant and a landlord. The person paying hears the cause and the price before we begin. Every technician has cleared a background check and drug test, and we never charge overtime.',
+      'Riverside calls often involve both a tenant and a landlord, so the person paying hears the cause and the price before we begin. Every technician who comes out has cleared a background check and drug test, and we never charge overtime.',
     sharedFaqs: [
       {
         q: 'What will AC repair cost me in Riverside?',
@@ -46,7 +46,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'Should a Riverside landlord repair or replace an older AC?',
-        a: 'Below about 10 years of age with just one bad part, repair it. Replace an R-22 unit that springs a leak, or one whose compressor fails after 12 to 15 years. Many Riverside systems sit right at that line, so we give the owner both prices and let them choose.',
+        a: 'Below about 10 years of age with just one bad part, repair it. Replace an R-22 unit that springs a leak, or one whose compressor fails after 12 to 15 years. Many systems in Riverside sit right at that line, so we give the owner both prices and let them choose.',
       },
       {
         q: 'Why is my Riverside AC blowing warm air?',

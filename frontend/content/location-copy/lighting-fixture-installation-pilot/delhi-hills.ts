@@ -35,11 +35,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Delhi Hills',
-        body: 'On a bluff full of 1960s and 1970s houses, the ceiling box usually decides more than the fixture does. A chandelier wants a box made for that kind of weight, and a fan fixture a box listed for fans. Most ceilings in Delhi Hills are grounded, yet the 1940s and 1950s houses may not be, and we fix that before certain fixtures go up. Pendants or a light where none existed mean new cable, often a switch, and a permit in most places here. In Delhi Township, electrical permits go through Inspection Bureau, Inc. (IBI).',
+        body: 'On a bluff full of 1960s and 1970s houses, the ceiling box usually decides more than the fixture does. A chandelier wants a box made for that kind of weight, and a fan fixture a box listed for fans. Most ceilings in Delhi Hills are grounded, yet the 1940s and 1950s houses may not be, and we fix that before certain fixtures go up. Pendants or a light where none existed mean new cable, often a switch, and a permit in most places here; in Delhi Township, those electrical permits go through Inspection Bureau, Inc. (IBI).',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Delhi Hills',
-        body: 'LED bulbs fit almost every new fixture, giving steady light on little power and lasting long enough that changing them becomes rare. In a kitchen in Delhi Hills, a bright ceiling fixture plus pendants over the island covers both cooking and homework. The dining table gets its own centered light, the living room a blend of ambient and accent light, and a long hall enough fixtures to clear the dark patches.',
+        body: 'LED bulbs fit almost every new fixture, giving steady light on little power and lasting long enough that changing them becomes rare, which frees you to plan each room around how it gets used. In a kitchen in Delhi Hills, a bright ceiling fixture plus pendants over the island covers both cooking and homework. The dining table gets its own centered light, the living room a blend of ambient and accent light, and a long hall enough fixtures to clear the dark patches.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Light Fixtures',
@@ -52,11 +52,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Can a kitchen’s new lighting be finished in one visit?',
-        a: 'Most installs wrap up in a single trip. The time depends on the number of fixtures and connections. Island pendants need new cable and boxes, so they take longer than replacing an existing ceiling light, and we say so in the quote.',
+        a: 'Most installs wrap up in a single trip, with the time set by the number of fixtures and connections. Island pendants need new cable and boxes, so they take longer than replacing an existing ceiling light, and we say so in the quote.',
       },
       {
         q: 'Do LED fixtures make sense in a house in Delhi Hills?',
-        a: 'In most rooms they do. Modern fixtures are built around LED bulbs, which give strong, steady light, cut electricity use and run cooler. Bulb changes become rare as well. If the switch is a dimmer, swap it for one listed for LED.',
+        a: 'In most rooms they do. Modern fixtures are built around LED bulbs, which give strong, steady light, cut electricity use and run cooler, and because they last so long, bulb changes become rare. The one thing to check is the switch: if it’s a dimmer, swap it for one listed for LED.',
       },
     ],
   },

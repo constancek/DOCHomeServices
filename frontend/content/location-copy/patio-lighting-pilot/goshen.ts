@@ -27,15 +27,15 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Goshen',
-        body: 'Decks on newer township houses have space for several kinds of fixture. Recessed lights set in boards or posts mark edges without glare, and lights beneath the rail wash the floor while leaving the view across the yard open. Every stair run deserves riser lights. Above a dining table, strings or hanging lanterns behave when they ride a cable with strain relief rather than their own wire. Porch ceilings under solid roofing take damp-rated fixtures, while open decks take wet-rated ones. When a light quits, press the GFCI reset and check its switch.',
+        body: 'Decks on newer township houses have space for several kinds of fixture. Recessed lights set in boards or posts mark edges without glare, and lights beneath the rail wash the floor while leaving the view across the yard open. Every stair run deserves riser lights. Above a dining table, strings or hanging lanterns behave when they ride a cable with strain relief rather than their own wire. Porch ceilings under solid roofing take damp-rated fixtures, while open decks take wet-rated ones. If one of those lights later quits, press the GFCI reset and check its switch first.',
       },
       {
         title: 'Patio Lighting Layouts in Goshen',
-        body: 'On an open lot, darkness runs right up against the rail, so a layout here should light the deck without turning it into a lighthouse for the whole road. Grills and tables get brighter task light, seating stays softer, and stairs plus edges get marked so nobody misjudges a step. We first ask how the deck gets used and by whom, then recommend fixture types and placement and confirm the balance from the chairs. Deck lights can tie into yard lighting under one plan. A single day handles most installs.',
+        body: 'On an open lot, darkness runs right up against the rail, so a layout here should light the deck without turning it into a lighthouse for the whole road. Grills and tables get brighter task light, seating stays softer, and stairs plus edges get marked so nobody misjudges a step. We first ask how the deck gets used and by whom, then recommend fixture types and placement and confirm the balance from the chairs. If you want the yard lit too, deck lights can tie into it under one plan, and even then a single day handles most installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Goshen',
-        body: 'Without an outdoor receptacle near the deck, we bring out a new circuit along the soffit or beneath the deck framing, lifting sod only where cable crosses lawn, and quote that run upfront. Lights can switch from indoors. GFCI protection and weatherproof boxes come with every circuit. Clermont County Building Inspection issues permits in the township, and we file one wherever the job requires it.',
+        body: 'Without an outdoor receptacle near the deck, we bring out a new circuit along the soffit or beneath the deck framing, lifting sod only where cable crosses lawn, and quote that run upfront. Because it’s a fresh circuit, the lights can switch from indoors, and every circuit comes with GFCI protection and weatherproof boxes. Clermont County Building Inspection issues permits in the township, and we file one wherever the job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Patio Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, wiring a hot tub means pulling a 240-volt GFCI circuit that answers to the spa alone, hanging a disconnect within the bather’s view yet out of arm’s reach, and bonding the metal around the shell. Census figures put the median house at 1971, though streets near Dixie Highway hold houses from the 1910s and 1920s. Breaker boxes in those older homes often lack room for a spa, so that gets settled first. We check the box against the spa’s paperwork and quotes before conduit goes in.',
+    'In Fort Mitchell, wiring a hot tub means pulling a 240-volt GFCI circuit that answers to the spa alone, hanging a disconnect within the bather’s view yet out of arm’s reach, and bonding the metal around the shell. Census figures put the median house at 1971, though streets near Dixie Highway hold houses from the 1910s and 1920s, and that age gap shows up at the panel. Breaker boxes in those older homes often lack room for a spa, so that gets settled first. We check the box against the spa’s paperwork and quote before conduit goes in.',
   commonIntro:
     'From the older houses along Dixie Highway to the apartments and condos around them, these four situations usually lead to a spa call in Fort Mitchell.',
   localFaqs: [

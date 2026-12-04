@@ -27,7 +27,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Fairfax',
-        body: 'In Fairfax, we plan a house one room at a time, starting with what happens in it. The kitchen gets strong light aimed at the counters, either recessed lights or a fixture hung over the prep space, on a separate switch from the table light. The living room works better with two layers, a broad soft light overhead and accent light that brings out a fireplace or a framed print. Bedrooms and baths get fixtures to match their style, and a basement gets light carried evenly to the walls. When a fixture quits, a fresh bulb and a look at the switch and the breaker come first.',
+        body: 'In Fairfax, we plan a house one room at a time, starting with what happens in it. The kitchen gets strong light aimed at the counters, either recessed lights or a fixture hung over the prep space, on a separate switch from the table light. The living room works better with two layers, a broad soft light overhead and accent light that brings out a fireplace or a framed print. Bedrooms and baths get fixtures to match their style, and a basement gets light carried evenly to the walls. As for a fixture that has already quit, a fresh bulb and a look at the switch and the breaker come before anything gets replaced.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Fairfax',
@@ -35,7 +35,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Fairfax',
-        body: 'Many pre-war houses in Fairfax are still lit by fixtures a past owner left behind, often with old bulbs that run hot. Swapping in LED fixtures cuts the electricity they use, and the LEDs outlive the old bulbs by a wide margin, a real gain in a kitchen where the switch stays on from supper to bedtime. You’ll haul the stepladder over the stairwell less. Wherever the boxes can bear them, we mount LED fixtures chosen to fit the room.',
+        body: 'Many pre-war houses in Fairfax are still lit by fixtures a past owner left behind, often with old bulbs that run hot. Swapping in LED fixtures cuts the electricity they use, and the LEDs outlive the old bulbs by a wide margin, a real gain in a kitchen where the switch stays on from supper to bedtime and over a stairwell where every bulb change means hauling out the stepladder. Wherever the boxes can bear them, we mount LED fixtures chosen to fit the room.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Indoor Lighting',
@@ -52,7 +52,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'What catches people out when they relight an old house?',
-        a: 'Usually it’s a pair of surprises. An ungrounded ceiling box trims the list of fixtures allowed up there, and a switch box lacking its neutral leaves most smart switches dead. Neither is permanent. Learning this before the shopping trip saves money, so the boxes get opened on day one of planning and the fix is priced alongside everything else.',
+        a: 'Usually it’s a pair of surprises. An ungrounded ceiling box trims the list of fixtures allowed up there, and a switch box lacking its neutral leaves most smart switches dead. Neither one is permanent, but learning about them before the shopping trip saves money, so we open the boxes on day one of planning and price the fix alongside everything else.',
       },
     ],
   },

@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Day Heights',
-        body: 'Ceiling boxes in mid-century houses sometimes came without a safety ground, which narrows which fixtures may be mounted there. Switch boxes of that age seldom contain the white wire that app-based switches need for standby power, so those stay lifeless. Either issue can be corrected, preferably before any fixture boxes arrive at your door. Our routine follows how a room is lived in, then wiring layout, then installation and testing. A room needing a dedicated circuit gets that cost spelled out first. Clermont County Permit Central handles electrical permits for Day Heights, and we pull the permit where one is needed.',
+        body: 'Ceiling boxes in mid-century houses sometimes came without a safety ground, which narrows which fixtures may be mounted there. Switch boxes of that age seldom contain the white wire that app-based switches need for standby power, so those switches stay lifeless. Either issue can be corrected, preferably before any fixture boxes arrive at your door, so we check the boxes as part of planning. The routine starts with how a room is lived in, then moves to the wiring layout, then installation and testing. A room needing a dedicated circuit gets that cost spelled out first. Clermont County Permit Central handles electrical permits for Day Heights, and we pull the permit where one is needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Day Heights',
@@ -44,7 +44,7 @@ export const dayHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What shapes the price of indoor lighting work in Day Heights?',
-        a: 'The fixtures you settle on, the condition of each box, whether any room calls for a dedicated circuit or fresh cable, and how many rooms you’re tackling. Each of those goes into one flat number you approve ahead of time, and financing is offered to homeowners who qualify.',
+        a: 'It depends on the fixtures you settle on, the condition of each box, whether any room calls for a dedicated circuit or fresh cable, and how many rooms you’re tackling. We look at each of those during the visit and roll them into one flat number you approve ahead of time, so you see the whole cost before anyone opens a box, and financing is offered to homeowners who qualify.',
       },
       {
         q: 'How do you work out the right light for each part of a split-level?',

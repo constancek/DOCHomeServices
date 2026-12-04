@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'In Southgate, lighting a patio hinges on two things, an outdoor outlet within reach and a switch on the inside wall where you want it. Census figures put the middle house at 1968, but the city mixes prewar houses, 1980s and 1990s builds and plenty of condo and apartment buildings. For those buildings, the work belongs to owners and associations lighting shared courtyards. For houses, it means a rear slab or a deck. We study the space, map a route from the panel and quote it up front.',
+    'In Southgate, lighting a patio hinges on two things, an outdoor outlet within reach and a switch on the inside wall where you want it. Census figures put the middle house at 1968, but the city mixes prewar houses, 1980s and 1990s builds and plenty of condo and apartment buildings, so the job changes with the property. In those buildings, the work belongs to owners and associations lighting shared courtyards, while at a house it usually means a rear slab or a deck. Either way, we study the space, map a route from the panel and quote it up front.',
   commonIntro:
     'In Southgate, house patios and condo courtyards share four recurring headaches.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Southgate',
-        body: 'Behind the houses, a rear slab normally takes two wet-rated sconces, with café strands or pendant lanterns over the table. Those strands clip onto a tensioned steel messenger, so bulbs ride the wire and never tug at their own leads. Decks from the 1980s and 1990s suit under-rail strips and small lights set in each riser. Beneath a solid porch roof, a damp rating is the correct one. Condo courtyards do best with sturdy wall packs and short posts. When a patio outlet goes dead, push its GFCI reset, look at the breaker, and inspect the strand for a cracked socket.',
+        body: 'Behind the houses, a rear slab normally takes two wet-rated sconces, with café strands or pendant lanterns over the table. Those strands clip onto a tensioned steel messenger, so bulbs ride the wire and never tug at their own leads. Decks from the 1980s and 1990s call for a different approach, with under-rail strips and small lights set in each riser, and beneath a solid porch roof, a damp rating is the correct one. Condo courtyards do best with sturdy wall packs and short posts. Should a patio outlet go dead later, push its GFCI reset, look at the breaker, and inspect the strand for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Southgate',
-        body: 'Good layouts park the strong light where hands are busy and leave everything else calm. So the grill or dining table gets real task light, the chairs get a gentler wash, and stairs and slab edges are picked out so feet find them. On shared courtyards we also trace the routes residents take toward their own doors. First we ask how people use the space, then suggest fixtures and spots, wire them to code and look it over together once night falls. Most patio installs are done in a single day.',
+        body: 'Good layouts park the strong light where hands are busy and leave everything else calm. So the grill or dining table gets real task light, the chairs get a gentler wash, and stairs and slab edges are picked out so feet find them. On shared courtyards we also trace the routes residents take toward their own doors. First we ask how people use the space, then suggest fixtures and spots, wire them to code and look it over together once night falls, and most patio installs are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Southgate',
@@ -48,11 +48,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'How long does patio lighting installation take in Southgate?',
-        a: 'Most patio installs are done in a single day. Fresh wiring is the untidy part, if there is one, since it may mean lifting a little turf, opening a soffit or reaching through the ceiling of a covered patio. We flag that first. Mounting lights on a live outdoor circuit is quiet.',
+        a: 'Most patio installs are done in a single day. If there is an untidy part, it is fresh wiring, since that may mean lifting a little turf, opening a soffit or reaching through the ceiling of a covered patio, and we flag any of that before we start. Where a live outdoor circuit is already in place, mounting the lights is quiet work.',
       },
       {
         q: 'How do you keep patio lights safe in wet weather in Southgate?',
-        a: 'GFCI protection trips an outdoor circuit once dampness gives current somewhere to leak. Fixtures exposed to rain carry a wet rating, while those under solid roofing carry a damp one. NOAA puts January lows near 23°F, so splices go into weatherproof boxes and tape never stands in for one.',
+        a: 'GFCI protection trips an outdoor circuit once dampness gives current somewhere to leak, and that is the first layer of safety. The fixtures themselves are rated for where they hang: those exposed to rain carry a wet rating, while those under solid roofing carry a damp one. Cold is the last test, since NOAA puts January lows near 23°F, so splices go into weatherproof boxes and tape never stands in for one.',
       },
     ],
   },

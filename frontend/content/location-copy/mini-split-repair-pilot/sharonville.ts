@@ -4,13 +4,13 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'Housing in Sharonville is younger than in the older suburbs nearby. Census numbers put the median home at 1974, with more than a third built between 1980 and 1999, and close to a third of all units sit in apartment buildings of five or more. So the ductless systems we repair here cool bonus rooms over garages, sunrooms, basement offices and individual apartments. We identify what quit, hand you a written flat price and wait for your go-ahead before the covers come off.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or higher, and a bonus room with a dead head bakes. A toddler or an older parent shouldn’t ride that out. Water on the floor or a breaker that trips right after reset means shut it off. Most calls get a same-day visit, weekends too.',
+    'The National Weather Service counts about 21 days a year at 90F or higher, and on one of those days a bonus room with a dead head bakes, which a toddler or an older parent shouldn’t ride out. If you see water on the floor or a breaker that trips right after reset, shut the unit off and leave it off. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'Calls here range from bonus rooms in houses from the 1970s and 1980s to individual units in larger complexes. The repairs we make most:',
   localFaqs: [
     {
       q: 'Is my mini-split safe to run after high water from Mill Creek?',
-      a: 'Not until it has been checked. The city puts one in five of its properties or more in the FEMA floodplain, and Mill Creek runs right through town. If water got into the outdoor unit, keep the breaker off. We dry and test the board, motor and wiring before restarting.',
+      a: 'Not until it has been checked. Mill Creek runs right through town, and the city puts one in five of its properties or more in the FEMA floodplain, so high water reaching an outdoor unit is a real possibility here. If water got into yours, keep the breaker off. We dry and test the board, motor and wiring, and only then do we restart it.',
     },
     {
       q: 'Who issues the permit to replace a mini-split in Sharonville?',
@@ -29,7 +29,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Make sure the remote is alive and shows a snowflake or a sun, not the fan icon, and put in new batteries to be sure. Next, the breaker in the panel and the outdoor disconnect should both be on. Flip up the head’s face, pull the screens, give them a rinse and let them dry before reinstalling. Mowing debris and leaves packed against the outdoor coil need clearing too. If that sorts it, there’s no bill. When the head drips, frost crusts the copper in July, the outdoor fan won’t move or a code keeps coming back, we find the cause, price it and test each head.',
+        body: 'Start by making sure the remote is alive and shows a snowflake or a sun, not the fan icon, and put in new batteries to be sure. If the head still sits idle, check that the breaker in the panel and the outdoor disconnect are both on. Dirty screens choke the airflow, so flip up the head’s face, pull them, give them a rinse and let them dry before reinstalling. Outside, clear any mowing debris and leaves packed against the coil. If that sorts it, there’s no bill. When the head drips, frost crusts the copper in July, the outdoor fan won’t move or a code keeps coming back, the problem is past these checks, and we find the cause, price it and test each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Sharonville',

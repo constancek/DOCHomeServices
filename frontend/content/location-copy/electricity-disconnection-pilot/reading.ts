@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'In Reading, the utility keeps a disconnected house dark until our licensed electrician repairs the owner’s equipment and the inspector, nearly always, signs it. Mill Creek is part of the story, since the city says the creek has flooded Reading since its founding and a panel that sat in floodwater stays off until it’s replaced. Census figures give a median build year of 1956, with almost a quarter of homes older than 1940, so worn panels and weak grounding turn up too. You see the price on paper first.',
   emergencyParagraph:
-    'Lose the service in Reading and the sump pump goes down with the furnace or AC, bad news for a basement near Mill Creek. Steer clear of a meter box that has peeled off the wall. A wire on the ground is for 911 and Duke Energy Ohio before us. Same-day help reaches most callers, weekends no exception.',
+    'Lose the service in Reading and the sump pump goes down with the furnace or AC, which is bad news for a basement near Mill Creek. Keep clear of a meter box that has peeled off the wall, and leave a wire on the ground for 911 and Duke Energy Ohio to deal with first, since the utility has to make it safe. Same-day help reaches most callers, weekends no exception.',
   commonIntro:
     'Older basements and the Mill Creek floodplain account for most of the disconnection calls we get in Reading:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Reading',
-        body: 'When the utility tags a house in Reading, the reason is usually an unsafe panel, missing grounding, live parts within reach, or wiring somebody added without a permit. That tag is a standing order, not a formality. Sweeping up the visible problem leaves it in place. It comes off after our licensed electrician fixes the underlying cause and the inspector approves the fix. Hand us whatever paper the utility left; its printed reason shortens diagnosis. A pulled meter or one with a lock on it stays as found; in Ohio that equipment is protected by law, and forcing it would energize a refused service.',
+        body: 'When the utility tags a house in Reading, the reason is usually an unsafe panel, missing grounding, live parts within reach, or wiring somebody added without a permit. That tag is a standing order, not a formality, and sweeping up the visible problem leaves it in place. It comes off only after our licensed electrician fixes the underlying cause and the inspector approves the fix. Hand us whatever paper the utility left, because its printed reason shortens diagnosis. A pulled meter or one with a lock on it stays as found: in Ohio that equipment is protected by law, and forcing it would energize a refused service.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Reading',

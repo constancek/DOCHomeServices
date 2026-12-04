@@ -31,11 +31,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Burlington',
-        body: 'Newer lower levels here commonly blend a family room, a kids’ corner and an office nook, so stacked layers of light work best. Flush fixtures spread evenly overhead. Accent light framing a TV or bar gives that area its own feel, a task lamp sits above a desk or craft table, and LED tape along shelving or a wall lights up storage near the utility room. Open joists make wiring quick. Drywall above means working over it or through small openings. Most installs are done within a day.',
+        body: 'Newer lower levels here commonly blend a family room, a kids’ corner and an office nook, so stacked layers of light work best. Flush fixtures spread evenly overhead, accent light framing a TV or bar gives that area its own feel, a task lamp sits above a desk or craft table, and LED tape along shelving or a wall lights up storage near the utility room. How long the wiring takes depends on the ceiling: open joists make it quick, while drywall above means working over it or through small openings. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Burlington',
-        body: 'Any lower level taking on moisture gets damp-rated fixtures, plus GFCI protection where that circuit requires it. Builders often sized one lighting circuit for a few fixtures, so a full layout can overload it. We review the panel, run a fresh circuit if needed and quote that first. New circuits and cuts into finished ceilings usually require a permit and inspection, which we pull whenever needed.',
+        body: 'Any lower level taking on moisture gets damp-rated fixtures, plus GFCI protection where that circuit requires it. Capacity matters as much as moisture, since builders often sized one lighting circuit for a few fixtures and a full layout can overload it. We review the panel, run a fresh circuit if needed and quote that first. New circuits and cuts into finished ceilings usually require a permit and inspection, which we pull whenever needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Basement Lighting',
@@ -44,15 +44,15 @@ export const burlington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to light a basement in Burlington?',
-        a: 'Fixture count leads, followed by floor plan, open versus drywalled joists and any dedicated circuit. We look at the space and then quote one flat figure, with nothing starting until you agree. Qualifying homeowners may finance.',
+        a: 'Fixture count drives most of the price, followed by the floor plan, whether the joists are open or drywalled and whether a dedicated circuit is needed. We look at the space first and then quote one flat figure, with nothing starting until you agree, and qualifying homeowners may finance it.',
       },
       {
         q: 'How long does a basement lighting install take in Burlington?',
-        a: 'Most installs are done within a day. Fixture totals and footprint shape the exact schedule. Joists left open during a finishing project wire faster than a completed ceiling, where cable travels above drywall or through cut openings.',
+        a: 'Most installs are done within a day, with fixture totals and footprint shaping the exact schedule. Joists left open during a finishing project wire faster than a completed ceiling, where cable travels above drywall or through cut openings.',
       },
       {
         q: 'Is better basement lighting worth it for resale in Burlington?',
-        a: 'Lighting by itself barely moves an appraisal. Buyers still respond when a finished lower level feels like family space rather than storage. For an unfinished one, pick light you will actually enjoy instead of chasing resale.',
+        a: 'Lighting by itself barely moves an appraisal, though buyers still respond when a finished lower level feels like family space rather than storage, and good light helps it feel that way. For an unfinished one the resale case is weaker, so pick light you will actually enjoy instead of chasing resale.',
       },
     ],
   },

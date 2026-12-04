@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Single houses on their own lots make up most of Cleves, and half of them are newer than 1972 by Census figures, so outlet calls here split two ways. About a quarter of homes are pre-war, with few receptacles per room and some without a ground. Newer houses tend to want GFCIs in a garage or basement, a weatherproof outdoor outlet or a workshop circuit. We test the device, its circuit and the panel first, say so if a reset solves it, and set the price before starting.',
   emergencyParagraph:
-    'Ring before supper about a toggle cover hot under your fingers, soot or smoke around an outlet, a plug fused to its receptacle, a jolt off a switch, or a breaker that flips off the second you reset it. Turn that circuit off only from a dry spot. With smoke or fire, get out and ring 911. Weekends are covered.',
+    'Ring before supper about a toggle cover hot under your fingers, soot or smoke around an outlet, a plug fused to its receptacle, a jolt off a switch, or a breaker that flips off the second you reset it. While you wait, turn that circuit off, but only from a dry spot, and with smoke or fire, get out and ring 911. Those calls get answered on weekends too.',
   commonIntro:
     'With garages, basements and big yards on most lots in Cleves, these are the calls we take most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Cleves',
-        body: 'Inside a GFCI, a small sensor weighs the current sent out against the current that returns. Those should match. When they don’t, electricity is escaping, sometimes through whoever is holding the hair dryer, and the outlet shuts off quickly. It never actually feels water, though water causes most of those leaks. Under code, kitchens, bathrooms, garages, basements and outdoor outlets all need it. In Cleves, the gaps we find are usually the attached garage, the unfinished basement and the outlet by the back patio. USB outlets are simply handy, say in a kitchen or bedroom where phones and tablets get charged.',
+        body: 'Inside a GFCI, a small sensor weighs the current sent out against the current that returns, and those two should match. When they don’t, electricity is escaping, sometimes through whoever is holding the hair dryer, and the outlet shuts off quickly. It never actually feels water, though water causes most of those leaks, which is why code requires it in kitchens, bathrooms, garages, basements and at outdoor outlets. In Cleves, the gaps we find are usually the attached garage, the unfinished basement and the outlet by the back patio. USB outlets are a different kind of upgrade, less about safety and more about convenience in a kitchen or bedroom where phones and tablets get charged.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Cleves',
-        body: 'When a receptacle dies in Cleves, the cause is often simple. Builders here often ran the garage, patio and a bath off one GFCI, so poke each reset button you can locate. After that, open the breaker box, likely in the basement or garage, and spot any lever sitting crooked. And see whether a wall switch by the door controls that outlet. If one of those brings it back, keep your money. USB outlets and smart switches are conveniences, not repairs. A device that is warm, buzzing, scorched or sparking, or a breaker that refuses to stay on, needs an electrician, not another try.',
+        body: 'When a receptacle dies in Cleves, the cause is often simple. Builders here often ran the garage, patio and a bath off one GFCI, so poke each reset button you can locate. If that doesn’t bring it back, open the breaker box, likely in the basement or garage, and spot any lever sitting crooked, then see whether a wall switch by the door controls that outlet. If one of those brings it back, keep your money. USB outlets and smart switches are conveniences rather than repairs, so swapping one in won’t revive a dead circuit. A device that is warm, buzzing, scorched or sparking, or a breaker that refuses to stay on, needs an electrician, not another try.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Cleves',
-        body: 'In Cleves, adding a receptacle or a workshop circuit starts with a meter on the breaker box and the runs already there. Should slots be gone or the old wire be unable to carry more safely, you get a plain answer and a separate price for Electrical Panel Replacement or Home Rewiring beside the outlet quote. Then you decide. All of it goes in to code, and we pull the permit and arrange the inspection where one applies.',
+        body: 'In Cleves, adding a receptacle or a workshop circuit starts with a meter on the breaker box and the runs already there. Should slots be gone or the old wire be unable to carry more safely, you get a plain answer and a separate price for Electrical Panel Replacement or Home Rewiring beside the outlet quote, and the decision is yours. Whatever you choose goes in to code, and we pull the permit and arrange the inspection where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Switches and Outlets',

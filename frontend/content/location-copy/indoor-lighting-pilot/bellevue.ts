@@ -27,7 +27,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Bellevue',
-        body: 'Rooms in these houses were laid out for one light overhead, so we start over room by room. Counters in the kitchen get their own light, sometimes recessed where the joists allow. The front room gets a gentle general glow, and a picture light or sconce brings out the mantel or the original trim. Stairs get light on every tread, the bathroom mirror gets light on your face, and the basement gets brightness that reaches the back wall. Each fixture should look at home in a house this age. When a light quits, try the bulb in a working lamp, flip the switch again and glance at the breakers.',
+        body: 'Rooms in these houses were laid out for one light overhead, so we start over room by room. Counters in the kitchen get their own light, sometimes recessed where the joists allow, while the front room gets a gentle general glow and a picture light or sconce to bring out the mantel or the original trim. Stairs get light on every tread, the bathroom mirror gets light on your face, and the basement gets brightness that reaches the back wall. Through all of it, each fixture should look at home in a house this age. If a light quits, start by trying the bulb in a working lamp, flipping the switch again and glancing at the breakers.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Bellevue',

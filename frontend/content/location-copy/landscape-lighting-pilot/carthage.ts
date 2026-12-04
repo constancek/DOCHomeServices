@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage was its own village until Cincinnati annexed it in 1911, and the lots off Vine Street still show it, with porch steps, old street trees and narrow walks leading back to a garage. Census figures put the median home at 1938, and doubles and small apartment buildings stand among the single houses, so yards are compact and neighbors close. Owners book the work, and landlords decide for rentals. We walk the lot, aim every head to stay on your property and price it in writing first.',
+    'Carthage was its own village until Cincinnati annexed it in 1911, and the lots off Vine Street still show it, with porch steps, old street trees and narrow walks leading back to a garage. Census figures put the median home at 1938, and doubles and small apartment buildings stand among the single houses, so yards are compact and neighbors close. That closeness shapes the lighting plan: we walk the lot, aim every head to stay on your property and price it in writing first. Owners book the work, and for rentals the landlord makes the call.',
   commonIntro:
     'From the fairgrounds to the north end of Vine Street, these are the signs we see most in Carthage.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Carthage',
-        body: 'On the narrow lots around the fairgrounds, riser lights on the porch stairs and low path lights along the walk to the garage carry most of the load. A well light or bullet spotlight lifts the street tree, and a small wall fixture can light the garage door or a side entry. LED suits these runs, since it sips current and the farthest head shines like the nearest. A timer or photocell keeps the hours, and a dimmer softens the glow for the house next door. If everything goes dark at once, check the GFCI outlet, the breaker and the timer.',
+        body: 'On the narrow lots around the fairgrounds, riser lights on the porch stairs and low path lights along the walk to the garage carry most of the load. A well light or bullet spotlight lifts the street tree, and a small wall fixture can light the garage door or a side entry. LED suits these runs, since it sips current and the farthest head shines like the nearest. A timer or photocell keeps the hours, and a dimmer softens the glow for the house next door. Should everything go dark at once, start with the GFCI outlet, the breaker and the timer, since those control the whole system.',
       },
       {
         title: 'Landscape Lighting Design in Carthage',
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Carthage',
-        body: 'Around Vine Street, nearly every yard we light is fed by a 12-volt transformer. Fixtures at full household voltage are a bigger electrical job, and they or an added circuit typically go through a city electrical permit with Inspection Bureau, Inc. (IBI), which we take care of where it applies. Your price rests on head count and cable footage. Soil-rated cable, weatherproofed joints and a transformer above the snow line on a GFCI receptacle keep it dependable.',
+        body: 'Around Vine Street, nearly every yard we light is fed by a 12-volt transformer. Fixtures at full household voltage are a bigger electrical job, and they or an added circuit typically go through a city electrical permit with Inspection Bureau, Inc. (IBI), which we take care of where it applies. On a low-voltage system, your price rests on head count and cable footage. Soil-rated cable, weatherproofed joints and a transformer above the snow line on a GFCI receptacle keep it dependable year after year.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Landscape Lighting',

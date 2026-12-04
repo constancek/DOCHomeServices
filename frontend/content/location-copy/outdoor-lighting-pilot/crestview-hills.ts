@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Crestview Hills',
-        body: 'In Crestview Hills, we sort the work into fixtures fastened to siding or brick and fixtures staked in the ground. Lanterns by the garage, the entry light and any motion-triggered floodlight over a side door run on house current. Ground lighting, meaning path markers, riser lights on stoop steps, uplights under a maple and well lights in the mulch, gets fed from a 12-volt transformer. Everything we hang outdoors is listed for wet locations, because indoor hardware rusts or cracks after a winter or two. We fit LED. When a lantern dies, swap the bulb, flip the wall switch, check the breaker and press reset on a tripped GFCI receptacle.',
+        body: 'In Crestview Hills, we sort the work into fixtures fastened to siding or brick and fixtures staked in the ground, because the two run on different power. Lanterns by the garage, the entry light and any motion-triggered floodlight over a side door run on house current. Ground lighting, meaning path markers, riser lights on stoop steps, uplights under a maple and well lights in the mulch, gets fed from a 12-volt transformer. Everything we hang outdoors is listed for wet locations, because indoor hardware rusts or cracks after a winter or two, and we fit LED throughout. If a lantern goes dark later, a few checks often bring it back: swap the bulb, flip the wall switch, check the breaker and press reset on a tripped GFCI receptacle.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Crestview Hills',
@@ -40,7 +40,7 @@ export const crestviewHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Associations in Crestview Hills Choose Us for Outdoor Lighting',
     whyParagraph:
-      'Licensed electricians lay out every lantern and marker alongside you, choose wet-listed hardware and burial cable that shrug off freeze-thaw, wire to code, and commit to one flat number beforehand. Boards receive that quote in writing too.',
+      'Licensed electricians lay out every lantern and marker alongside you, choose wet-listed hardware and burial cable that shrug off freeze-thaw, wire to code, and commit to one flat number beforehand, which boards receive in writing too.',
     sharedFaqs: [
       {
         q: 'How much does outdoor lighting installation cost in Crestview Hills?',

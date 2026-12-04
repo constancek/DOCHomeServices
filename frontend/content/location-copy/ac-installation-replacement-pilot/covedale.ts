@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Two places share the name, and air conditioning work differs across the line. The bigger piece sits in Green Township, where Census figures give a median year built of 1959 and 95.4% of homes are detached houses. Many have a basement furnace with ductwork already feeding each room, so a new condenser and coil go in easily. The piece Cincinnati annexed is older, 63% from before 1940, and cooling there was often wedged in later. A flat figure comes first, and an honest repair quote when one fits.',
   emergencyParagraph:
-    'During a hot spell without cooling, look in on grandparents, infants and anybody sick or wheezing. The National Weather Service tallies about 21 days a year at 90F or higher. Should a breaker pop again or the indoor coil drip through a ceiling, leave the system off. A matching unit on hand usually means a swap that day, weekends too.',
+    'During a hot spell without cooling, look in on grandparents, infants and anybody sick or wheezing, since heat like that is no rare event here: the National Weather Service tallies about 21 days a year at 90F or higher. Should a breaker pop again or the indoor coil drip through a ceiling, leave the system off until we see it. A matching unit on hand usually means a swap that day, weekends too.',
   commonIntro:
     'Postwar houses on the township side and prewar ones within the city share these warning signs before a new air conditioner is due:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Covedale',
-        body: 'One-story and two-story houses from the same decade gain heat very differently, so we figure the load for your rooms rather than reading the old nameplate. Oversized equipment cycles off before drying the air, leaving it muggy and the rooms uneven. Ductwork from the 1950s tends to need its seams sealed or a bigger return. The condenser is paired with the coil and furnace and leveled on its pad. Since 82.7% of homes here burn gas for heat, a dual-fuel heat pump comes up only if you ask. The old unit and refrigerant leave with our crew.',
+        body: 'One-story and two-story houses from the same decade gain heat very differently, so we figure the load for your rooms rather than reading the old nameplate. Getting that number right matters, because oversized equipment cycles off before drying the air, leaving the house muggy and the rooms uneven. The ducts get the same attention, since ductwork from the 1950s tends to need its seams sealed or a bigger return before new equipment can move enough air. Once sizing is settled, the condenser is paired with the coil and furnace and leveled on its pad. Since 82.7% of homes here burn gas for heat, the furnace stays in the plan and a dual-fuel heat pump comes up only if you ask. When the work is finished, the old unit and refrigerant leave with our crew.',
       },
       {
         title: 'Financing a New AC in Covedale',
@@ -42,11 +42,11 @@ export const covedale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for AC Installation',
     whyParagraph:
-      'Basement furnaces in postwar houses and tight retrofits in older city homes are both ordinary jobs for us. Expect licensed, insured technicians, a flat price approved first, no overtime, and a family business since 1993.',
+      'Basement furnaces in postwar houses and tight retrofits in older city homes are both ordinary jobs for us. On either one, expect licensed, insured technicians, a flat price approved first and no overtime, from a family business running since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new AC cost in Covedale?',
-        a: 'Capacity leads, then the equipment style, duct sealing or return work, any wiring upgrade, and how easy the basement and yard are to work in. Cooling a house that has ducts but never had AC costs more than replacing an existing unit. A single flat figure is approved before we begin, and financing is on offer.',
+        a: 'The price is set by capacity first, then the equipment style, duct sealing or return work, any wiring upgrade, and how easy the basement and yard are to work in. Cooling a house that has ducts but never had AC costs more than replacing an existing unit, since there is no old system to swap out. You approve a single flat figure before we begin, and financing is on offer.',
       },
       {
         q: 'Is my old air conditioner worth repairing?',

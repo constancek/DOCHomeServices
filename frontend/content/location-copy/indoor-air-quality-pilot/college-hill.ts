@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Housing in College Hill is split between big prewar houses and postwar ones. By Census figures, 1,659 of 4,692 homes in the core of the neighborhood predate 1940, and another 1,708 went up in those three decades after. The oldest leak air at every window frame and hold damp in the basement; postwar ones often keep original ducts that shed dust. About half the households rent, so landlords decide in many buildings. We test before quoting, fix the price upfront, and recommend a cheap filter swap when that’s enough.',
+    'Housing in College Hill is split between big prewar houses and postwar ones. By Census figures, 1,659 of 4,692 homes in the core of the neighborhood predate 1940, and another 1,708 went up in those three decades after. The oldest leak air at every window frame and hold damp in the basement, while postwar ones often keep original ducts that shed dust. About half the households rent, so landlords decide in many buildings. Whoever makes the call, we test before quoting, fix the price upfront, and recommend a cheap filter swap when that’s enough.',
   commonIntro:
     'Along Hamilton Avenue and the side streets off it, these four problems account for most of our calls.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent when there’s asthma or allergies in the family, a basement that smells musty year-round, pets, winter air that cracks lips, or dust coming back as fast as you clear it. It’s money wasted if the filter has gone months unchanged, because a new one might be all it needs. One stuffy room is often a job for a portable cleaner. Mold above a dripping pipe means the plumbing comes first. A gas smell or carbon monoxide alarm calls for emergency help, not a quote. Changing filters, running fans and clearing vents help in between.',
+        body: 'Equipment is money well spent when there’s asthma or allergies in the family, a basement that smells musty year-round, pets, winter air that cracks lips, or dust coming back as fast as you clear it. It’s money wasted if the filter has gone months unchanged, because a new one might be all it needs. Some problems point somewhere else first. One stuffy room is often a job for a portable cleaner, mold above a dripping pipe means the plumbing comes first, and a gas smell or carbon monoxide alarm calls for emergency help, not a quote. Between visits, changing filters, running fans and clearing vents all help.',
       },
       {
         title: 'Humidity and Filtration for Homes in College Hill',
-        body: 'Humid Cincinnati summers soak old basements, and the furnace in January dries the air until floors creak and throats get scratchy. A dehumidifier on the duct system handles summer damp. A humidifier on the furnace restores moisture in winter. A whole-home purifier or media filter cleans the air in every room on the ducts, removing mold spores and germs, which matters for anyone with asthma.',
+        body: 'Humid Cincinnati summers soak old basements, and then the furnace in January dries the air until floors creak and throats get scratchy, so a house in College Hill can need help in both directions. A dehumidifier on the duct system handles the summer damp, and a humidifier on the furnace puts moisture back in winter. All year round, a whole-home purifier or media filter cleans the air in every room on the ducts, removing mold spores and germs, which matters for anyone with asthma.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Indoor Air Quality',

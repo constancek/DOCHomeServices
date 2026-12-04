@@ -27,7 +27,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Independence',
-        body: 'With a Level 2 charger, the battery recovers far faster than on a household outlet, so a commute out of Independence and back is covered overnight and the car is waiting at full charge by breakfast. You skip public stations and the queue that comes with them. Home charging often runs cheaper than paying at a station, and many utilities price off-peak power lower, which suits a charger set to start late. We size the breaker, wiring and grounding to the charger so the circuit runs cool. In a market full of newer houses, a charger is one more thing that helps a listing stand out.',
+        body: 'With a Level 2 charger, the battery recovers far faster than on a household outlet, so a commute out of Independence and back is covered overnight and the car is waiting at full charge by breakfast. Charging at home also means you skip public stations and the queue that comes with them, and it often runs cheaper than paying at a station, since many utilities price off-peak power lower and a charger can be set to start late. For that to work safely, we size the breaker, wiring and grounding to the charger so the circuit runs cool. And in a market full of newer houses, a charger is one more thing that helps a listing stand out.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Independence',
@@ -35,7 +35,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Independence',
-        body: 'Youth doesn’t guarantee spare capacity, and age doesn’t rule it out. The load calculation, with electric heat counted at its winter peak, makes the call. If there’s headroom, it goes on a line of its own. If not, we quote a load-management device and a bigger panel or service as two separate options, and you pick. Our crew pulls the permit and books the final inspection so the work is on file.',
+        body: 'Youth doesn’t guarantee spare capacity, and age doesn’t rule it out, so the load calculation, with electric heat counted at its winter peak, makes the call. If there’s headroom, the charger goes on a line of its own. If not, we quote a load-management device and a bigger panel or service as two separate options, and you pick. Either way, our crew pulls the permit and books the final inspection so the work is on file.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for EV Charger Installation',

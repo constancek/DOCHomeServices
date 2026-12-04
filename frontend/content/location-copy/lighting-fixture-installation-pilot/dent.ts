@@ -31,15 +31,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Dent',
-        body: 'Plenty of builders finished houses in Dent with the plainest globe on the truck, so many owners now replace fixtures that never suited their rooms. If a light has quit, first rule out the simple things. Screw in a fresh bulb, flip the wall switch both ways, look at the breaker, and confirm any dimmer is rated for LED. Once the old fixture is off, we look into the box, trace the conductors and find the ground. Whatever falls short of code we correct, then we fasten the new piece, connect it and switch it on with you watching.',
+        body: 'Plenty of builders finished houses in Dent with the plainest globe on the truck, so many owners now replace fixtures that never suited their rooms. If a light has quit, first rule out the simple things. Screw in a fresh bulb, flip the wall switch both ways, look at the breaker, and confirm any dimmer is rated for LED. When the fixture does need replacing, we start behind it: once the old one is off, we look into the box, trace the conductors and find the ground. Whatever falls short of code we correct, then we fasten the new piece, connect it and switch it on with you watching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Dent',
-        body: 'Newer ceilings around Dent still fool people. A chandelier needs a box built to carry its load, and a fixture that includes a fan must go on a box listed for fans, never on the light-duty box a builder may have used. Some of the older homes here, built in the 1960s and 1970s, lack a ground at the ceiling, and that gets resolved before certain fixtures go up. A light where none existed means a fresh cable run, often a new switch and, in most places here, a permit. For Green Township addresses, Inspection Bureau, Inc. (IBI) handles electrical permits.',
+        body: 'Newer ceilings around Dent still fool people. A chandelier needs a box built to carry its load, and a fixture that includes a fan must go on a box listed for fans, never on the light-duty box a builder may have used. Some of the older homes here, built in the 1960s and 1970s, lack a ground at the ceiling, and that gets resolved before certain fixtures go up. A light where none existed means a fresh cable run, often a new switch and, in most places here, a permit, which for Green Township addresses goes through Inspection Bureau, Inc. (IBI), the office that handles electrical permits.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Dent',
-        body: 'LED bulbs now go in nearly every new fixture, and on a foyer ceiling that tall their long life saves a lot of ladder work. They also draw less power and stay cool. Open kitchens in Dent tend to want two layers, a general ceiling light plus pendants hung low over the island. Dining tables get their own fixture, and a great room reads best when lamps and sconces add accent light to the overhead.',
+        body: 'LED bulbs now go in nearly every new fixture, and on a foyer ceiling that tall their long life saves a lot of ladder work. They also draw less power and stay cool. Beyond the bulbs, each room gets its own lighting plan for homes in Dent. Open kitchens tend to want two layers, a general ceiling light plus pendants hung low over the island. Dining tables get their own fixture, and a great room reads best when lamps and sconces add accent light to the overhead.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a light fixture install cost around Dent?',
-        a: 'You get one flat figure after we have looked inside the box. What moves it is the fixture’s heft and style, whether that box must be replaced, whether a ground is present, and whether we are wiring a spot that had no light before. Qualifying homeowners can finance a bigger job, such as relighting a kitchen and foyer together.',
+        a: 'You get one flat figure after we have looked inside the box, because what’s in there drives much of the cost. What moves it is the fixture’s heft and style, whether that box must be replaced, whether a ground is present, and whether we are wiring a spot that had no light before. Qualifying homeowners can finance a bigger job, such as relighting a kitchen and foyer together.',
       },
       {
         q: 'How long will a foyer chandelier or island pendants take?',

@@ -40,7 +40,7 @@ export const monroe: LocationServiceCopy = {
     ],
     whyTitle: 'Why Monroe Homeowners Call Us',
     whyParagraph:
-      'Four in five Monroe homes are owner-occupied, and many owners call us before a big change to the house. Our electricians are licensed and insured, and we’ve been family owned since 1993.',
+      'Four in five Monroe homes are owner-occupied, and many owners call us before a big change to the house so they know what the wiring can take. Our electricians are licensed and insured, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Monroe?',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Do I have to use you for repairs the inspection finds?',
-        a: 'No. The report belongs to you once the inspection is paid for. Use it to get quotes from other electricians, to negotiate a sale, or to have us do the work. Monroe homeowners often keep it with the house papers for the next sale.',
+        a: 'No. The report belongs to you once the inspection is paid for, so you can use it to get quotes from other electricians, to negotiate a sale, or to have us do the work. Many homeowners in Monroe keep it with the house papers for the next sale.',
       },
     ],
   },

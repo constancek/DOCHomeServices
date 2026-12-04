@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington sits on the city’s eastern edge beside Anderson Township, and most of it was built after the war, so emergency calls here tend to be an original heater, supply line or drain finally failing in a house or apartment near Beechmont Avenue. Roughly seven in ten homes went up from 1940 through 1979, and four in ten are rented, per Census figures. Renters, phone the landlord first. Our plumbers stop the leak, then set a fixed price for your approval.',
+    'Mount Washington sits on the city’s eastern edge beside Anderson Township, and most of it was built after the war, so emergency calls here tend to be an original heater, supply line or drain finally failing in a house or apartment near Beechmont Avenue. Roughly seven in ten homes went up from 1940 through 1979, and four in ten are rented, per Census figures, so renters should phone the landlord first. Whoever calls, our plumbers stop the leak, then set a fixed price for your approval.',
   emergencyParagraph:
-    'Sewage on a playroom floor, or a burst line pouring through the ceiling of a finished room, does more harm with every hour it runs. Up on the hilltop, about 100 freezing nights a year by NOAA’s Cincinnati normals test any pipe tucked against an outside wall. Expect a plumber on most calls that day, Saturday and Sunday included.',
+    'Sewage on a playroom floor, or a burst line pouring through the ceiling of a finished room, does more harm with every hour it runs. Bursts are a real risk up on the hilltop, where about 100 freezing nights a year by NOAA’s Cincinnati normals test any pipe tucked against an outside wall. Expect a plumber on most calls that day, Saturday and Sunday included.',
   commonIntro:
     'Post-war houses, attached homes and apartment buildings near Beechmont Avenue give us these calls most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Mount Washington',
-        body: 'Apartment buildings here share drain lines, so a clog low in the system can push sewage into the bottom unit’s tub or toilet. In a house, three or four drains backing up together usually means the main is blocked. A heater dripping from its tank, a toilet that runs nonstop and a sudden pressure drop make up most of the rest, and heaters get repaired, swapped or newly installed that day when we can manage it. We make the place safe and the water usable first, then come back to the permanent fix.',
+        body: 'Apartment buildings here share drain lines, so a clog low in the system can push sewage into the bottom unit’s tub or toilet. Houses show the same trouble differently, since three or four drains backing up together usually means the main is blocked. A heater dripping from its tank, a toilet that runs nonstop and a sudden pressure drop make up most of the rest, and heaters get repaired, swapped or newly installed that day when we can manage it. Whatever the problem, we make the place safe and the water usable first, then come back to the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Washington',
@@ -50,7 +50,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'What should I do first when a pipe bursts in Mount Washington?',
-        a: 'Turn the main off, then keep everyone away from taps, toilets and the washer. Lift electronics and papers out of the water, stay well back from soaked outlets, and if you rent, let the landlord know. Most calls get a plumber to the hilltop that day.',
+        a: 'Turn the main off first, then keep everyone away from taps, toilets and the washer so no more water goes down lines that may be damaged. While you wait, lift electronics and papers out of the water, stay well back from soaked outlets, and if you rent, let the landlord know. Most calls get a plumber to the hilltop that day.',
       },
       {
         q: 'Do you charge more for emergency plumbing in Mount Washington on weekends?',

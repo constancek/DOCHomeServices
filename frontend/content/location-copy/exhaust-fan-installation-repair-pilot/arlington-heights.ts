@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is mostly prewar housing, so a lot of bathrooms here have no fan at all. Census figures show the typical home dates to 1939 or earlier, and many bathrooms were redone long after with nothing but a window for air. Where a fan was added, the duct often stops in the attic or a wall. More than half the homes are rented, so owners usually schedule the work. We trace where the air goes and price the repair or install before opening the ceiling.',
+    'Arlington Heights is mostly prewar housing, so a lot of bathrooms here have no fan at all. Census figures show the typical home dates to 1939 or earlier, and many bathrooms were redone long after with nothing but a window for air. Where a fan was added, the duct often stops in the attic or a wall. More than half the homes are rented, so owners usually schedule the work, and whoever books it, we trace where the air goes and price the repair or install before opening the ceiling.',
   commonIntro:
     'Between the prewar singles and the two-family buildings of Arlington Heights, the same handful of signs keeps coming up:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians test airflow and locate the end of the duct before any advice. If repairing your current fan is the better move, we make it. New fans are wired and vented to code, priced up front.',
+      'Licensed electricians test airflow and locate the end of the duct before giving any advice, since those two checks show whether the fan or the duct is at fault. If repairing your current fan is the better move, we make it. New fans are wired and vented to code and priced up front.',
     sharedFaqs: [
       {
         q: 'What sets the price of exhaust fan work in Arlington Heights?',

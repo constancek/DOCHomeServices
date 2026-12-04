@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'Census figures show 47.5% of homes in Dayton were built in 1939 or earlier, so a replacement here often means an old basement with a narrow stair, a dated flue and a gas shutoff that hasn’t been turned in years. With 42.9% of households renting, many tanks sit in apartment closets, and some buildings run one large heater for every unit. The newer homes are usually a simple swap. If a repair will fix yours, we say so before quoting a tank.',
   emergencyParagraph:
-    'For a leaking tank, spin the cold inlet valve on top closed, then shut the gas cock or flip the breaker. Any gas odor means getting outside, switches untouched, before calling the gas company. A carbon monoxide alarm: out first, questions later. Babies, grandparents and anyone sick miss hot water most. Same-day swaps on most calls, weekends too.',
+    'For a leaking tank, spin the cold inlet valve on top closed, then shut the gas cock or flip the breaker. Any gas odor means getting outside, switches untouched, before calling the gas company, and a carbon monoxide alarm means everyone out first, with questions later. Babies, grandparents and anyone sick miss hot water most, so we swap most tanks the same day, weekends too.',
   commonIntro:
     'Dayton mixes century-old houses with apartments and newer builds. A new water heater usually follows one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Dayton',
-        body: 'In the pre-1940 houses of Dayton, the new tank is the visible part; the hidden gains matter as much. Out goes a shutoff that may have been stuck open for years, and in go a fresh relief valve, new connectors and a vent pipe seated tight where it meets the chimney. Hot water comes back sooner between showers and holds its heat. In an upstairs apartment closet, a sound tank protects the ceiling below. And the size fits whoever lives there now, one tenant or a family of five.',
+        body: 'In the pre-1940 houses of Dayton, the new tank is the visible part, and the hidden gains matter as much. Out goes a shutoff that may have been stuck open for years, and in go a fresh relief valve, new connectors and a vent pipe seated tight where it meets the chimney. Hot water comes back sooner between showers and holds its heat. In an upstairs apartment closet, a sound tank also protects the ceiling below, and we size it to whoever lives there now, one tenant or a family of five.',
       },
       {
         title: 'Choosing the Right New Water Heater in Dayton',
-        body: 'Size follows the household, not the label on the old tank. One renter in a studio and a family sharing one bath at seven in the morning need different heaters. A building that already has gas service keeps gas; an electric unit stays electric. In old basements here we test the gas line, check that the chimney draws and look for a seized shutoff. We also make sure the new tank clears the stairs and the door. Tankless rarely suits an old basement. The old heater leaves with us.',
+        body: 'Size follows the household, not the label on the old tank, because one renter in a studio and a family sharing one bath at seven in the morning need different heaters. Fuel follows the building: one that already has gas service keeps gas, and an electric unit stays electric. In old basements here we test the gas line, check that the chimney draws and look for a seized shutoff, and we make sure the new tank clears the stairs and the door. Tankless rarely suits an old basement, so a tank is the usual answer there. The old heater leaves with us.',
       },
       {
         title: 'Financing a New Water Heater in Dayton',
@@ -42,7 +42,7 @@ export const daytonKy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Water Heater Installation',
     whyParagraph:
-      'We’ve worked in pre-war basements all over Dayton and in plenty of apartment closets too. You get a flat price first, licensed and background-checked technicians, and no overtime on weekends.',
+      'We’ve worked in pre-war basements all over Dayton and in plenty of apartment closets too. Whichever you have, you get a flat price first, licensed and background-checked technicians, and no overtime on weekends.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Dayton?',

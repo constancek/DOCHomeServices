@@ -27,11 +27,11 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Camp Washington',
-        body: 'Use sets the plan, whether that means tenant lockers, shared machines or a workshop. Then we measure how low that ceiling sits, note where the timbers run and sketch the floor. Under timbers and short headroom, flush recessed housings help most, throwing even light with nothing dangling into walkways. LED fixtures keep output unchanging, draw less electricity than old incandescent bulbs and stay cool below grade. Once positions and cable runs are mapped, fixtures go up, brightness gets tested and the installation is checked against electrical safety codes.',
+        body: 'Use sets the plan, whether the basement holds tenant lockers, shared machines or a workshop, so we start by asking what happens down there. Then we measure how low that ceiling sits, note where the timbers run and sketch the floor. Under timbers and short headroom, flush recessed housings help most, throwing even light with nothing dangling into walkways. We fit them with LED, which keeps output unchanging, draws less electricity than old incandescent bulbs and stays cool below grade. Once positions and cable runs are mapped, fixtures go up, brightness gets tested and the installation is checked against electrical safety codes.',
       },
       {
         title: 'Basement Lighting Layouts in Camp Washington',
-        body: 'Lower levels here serve as working space, typically washers, tenant storage, the boiler or furnace and sometimes a bench. Layering keeps each area safe. General light across the ceiling clears paths, stair treads and the landing, a focused lamp hangs above the machines or the bench, and LED tape along storage walls helps tenants find belongings. Exposed joists, common throughout these buildings, wire quickly, while drywall or a later plaster ceiling takes longer because we work above it or open sections. Most installs are done within a day.',
+        body: 'Lower levels here serve as working space, typically washers, tenant storage, the boiler or furnace and sometimes a bench, and each of those areas needs its own kind of light. Layering keeps every one of them safe. General light across the ceiling clears paths, stair treads and the landing, a focused lamp hangs above the machines or the bench, and LED tape along storage walls helps tenants find their belongings. How long the wiring takes depends on the ceiling. Exposed joists, common throughout these buildings, wire quickly, while drywall or a later plaster ceiling takes longer because we work above it or open sections. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Camp Washington',
@@ -48,11 +48,11 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install basement lighting?',
-        a: 'Most installs are done within a day. Fixture totals and layout adjust it. Bare joists, which most older buildings here still have, wire far quicker than drywall, where cable must travel overhead or through small cut openings.',
+        a: 'Most installs are done within a day, with the number of fixtures and the layout moving it a little either way. The ceiling makes the biggest difference. Bare joists, which most older buildings here still have, wire far quicker than drywall, where cable must travel overhead or through small cut openings.',
       },
       {
         q: 'Will better basement lighting add value to a property in Camp Washington?',
-        a: 'Appraisers give lighting alone little weight. A bright finished lower level does read to buyers as living space rather than storage. Where the space stays unfinished, focus on light that makes the stairs, machines and lockers safer for tenants to use.',
+        a: 'Appraisers give lighting alone little weight. Even so, a bright finished lower level reads to buyers as living space rather than storage. Where the space stays unfinished, focus on light that makes the stairs, machines and lockers safer for tenants to use.',
       },
     ],
   },

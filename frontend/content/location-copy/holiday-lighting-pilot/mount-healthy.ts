@@ -12,7 +12,7 @@ export const mountHealthy: LocationServiceCopy = {
     },
     {
       q: 'As a landlord, can I have holiday lights put on a rental house in Mount Healthy?',
-      a: 'Yes. We plan it exactly as we would for an owner who lives there, and the price comes to you for approval. Give your tenants the date, since we may need the outdoor plugs clear. Tenants wanting lights should ask the landlord first. Removal is dated on the same call.',
+      a: 'Yes. We plan it exactly as we would for an owner who lives there, and the price comes to you for approval. Give your tenants the date, since we may need the outdoor plugs clear, and we set the removal date on the same call so they also know when the display comes down. Tenants wanting lights should ask the landlord first.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mount Healthy',
-        body: 'Ladders against cold gutters and shingles are the hazardous part of decorating, so our crew takes them on and your family keeps both feet on the lawn. The steps are plain enough. We visit, draw up the design with you and settle the price, then hang it, and most homes are a single day. Every anchor is set to hold through winter storms and gusty nights. NOAA tallies about 100 nights a year at or below freezing in this area, and frosted shingles put roof work on hold. Openings thin out from November, so call early.',
+        body: 'Ladders against cold gutters and shingles are the hazardous part of decorating, so our crew takes them on and your family keeps both feet on the lawn. The process is plain enough, too. We visit, draw up the design with you and settle the price, then hang it, and most homes take a single day. Every anchor is set to hold through winter storms and gusty nights. When you book counts as well, because NOAA tallies about 100 nights a year at or below freezing in this area, and frosted shingles put roof work on hold. Openings thin out from November, so call early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Healthy',
-        body: 'A full front can outdraw an older porch plug, so we divide the display among several circuits, route every exterior run through GFCI protection and seal joints with weather-rated fittings. When part of it fades, press the GFCI reset and check the breaker. Unplug any string showing a melted or warm plug. Mid-season breakdowns bring us back, and teardown is dated the day you book.',
+        body: 'A full front can outdraw an older porch plug, so we divide the display among several circuits, route every exterior run through GFCI protection and seal joints with weather-rated fittings. If part of it fades later in the season, press the GFCI reset and check the breaker first, and unplug any string showing a melted or warm plug. Breakdowns that outlast those checks bring us back mid-season, and teardown is dated the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro for holiday lights in Mount Healthy?',
-        a: 'Two benefits, mostly. No one in your household climbs in December, and the display comes down in January with nobody giving it a thought. Circuits and GFCI protection are mapped with the layout as well, so an older porch plug stops tripping all season.',
+        a: 'Two benefits, mostly. No one in your household climbs a ladder in December, and the display comes down in January without anybody giving it a thought. Along the way, circuits and GFCI protection are mapped together with the layout, so an older porch plug stops tripping all season.',
       },
     ],
   },

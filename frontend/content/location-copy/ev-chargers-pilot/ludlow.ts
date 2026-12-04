@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow sits on the Ohio west of Covington, and Census figures show about six in ten of its houses date from 1939 or earlier. In a pre-war house the original service may still be in place, with little room for a 240-volt line. Most families own, and most homes are detached or attached single houses. The first visit covers the panel and a load calculation. If the car’s cord keeps up, we say so, and the price is fixed before any wire is run.',
+    'Ludlow sits on the Ohio west of Covington, and Census figures show about six in ten of its houses date from 1939 or earlier. In a pre-war house the original service may still be in place, with little room for a 240-volt line. Most families own, and most homes are detached or attached single houses, so the decision usually rests with the people living there. The first visit covers the panel and a load calculation. If the car’s cord keeps up, we say so, and the price is fixed before any wire is run.',
   commonIntro:
     'Across a river town full of pre-war houses, these are the charger requests we hear most in Ludlow:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Ludlow',
-        body: 'Since three in four homes in Ludlow are owner-occupied, a charger is a long-term fixture. A Level 2 unit puts back a day’s driving well before morning, giving more range per session than an ordinary receptacle and less time waiting. Nobody has to cross into Covington looking for a public plug. Charging at home usually costs less than public plugs, and many utilities offer cheaper hours overnight. In an old house, a professional install sizes the breaker, wire and grounding so nothing overheats, and buyers are starting to value a charger.',
+        body: 'Since three in four homes in Ludlow are owner-occupied, a charger is a long-term fixture. A Level 2 unit puts back a day’s driving well before morning, giving more range per session than an ordinary receptacle and less time waiting, so nobody has to cross into Covington looking for a public plug. Charging at home usually costs less than those public plugs too, and many utilities offer cheaper hours overnight. In an old house, a professional install sizes the breaker, wire and grounding so nothing overheats, and buyers are starting to value a charger as well.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Ludlow',
-        body: 'You might not need us. If your driving is mostly short trips around town and the car spends the night beside a reliable outlet, the slow cord packed with it may keep up on 120 volts. Crossing the river to work each weekday, or a second car going electric, is the point where a 240-volt Level 2 line earns its spot on the panel. In a house this old, learn what else shares the cord’s outlet, never plug the cord into an extension cord, and give up on any receptacle that’s loose or warm. Parking on the street usually means a home charger isn’t workable.',
+        body: 'You might not need us. If your driving is mostly short trips around town and the car spends the night beside a reliable outlet, the slow cord packed with it may keep up on 120 volts. Crossing the river to work each weekday, or a second car going electric, is the point where a 240-volt Level 2 line earns its spot on the panel. If you stay on the cord in a house this old, learn what else shares its outlet, never plug it into an extension cord, and give up on any receptacle that’s loose or warm. Both options depend on where the car sleeps, since parking on the street usually means a home charger isn’t workable.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Ludlow',

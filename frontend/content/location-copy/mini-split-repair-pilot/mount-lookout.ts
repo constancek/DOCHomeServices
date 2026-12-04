@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Half the houses in Mount Lookout were standing by 1940, and the median one was built in 1938, according to Census figures. Owners live in three of every four. Gas furnaces heat most of them, so a ductless system is normally an afterthought for a finished third floor, a primary suite or a sunporch the old ductwork never cooled. Its copper often drops down the siding to a pad beside the house. You’ll know the failed part and a fixed price before anything is opened.',
+    'Half the houses in Mount Lookout were standing by 1940, and the median one was built in 1938, according to Census figures. Owners live in three of every four. Gas furnaces heat most of them, so a ductless system is normally an afterthought, added for a finished third floor, a primary suite or a sunporch the old ductwork never cooled. Its copper often drops down the siding to a pad beside the house, so we check the lines outside as well as the head indoors. You’ll know the failed part and a fixed price before anything is opened.',
   emergencyParagraph:
-    'The normal July high is 86F, the National Weather Service says, and a 1930s top floor with a silent head gets much warmer. Keep a baby, an older parent or someone with asthma out of it. If the head leaks into the ceiling below, switch it off. We’re out the same day on most calls, weekends included.',
+    'The normal July high is 86F, the National Weather Service says, and a 1930s top floor with a silent head gets much warmer than that. Keep a baby, an older parent or someone with asthma out of that room until it cools again, and if the head is leaking into the ceiling below, switch it off. We’re out the same day on most calls, weekends included.',
   commonIntro:
     'Gas heats most homes in Mount Lookout, so the mini-split usually cools just part of the house. Here is what goes wrong with it most.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start at the remote, since a weak battery or a fan-only setting accounts for a surprising number of calls. Next, check the panel for a tripped breaker and see that the outdoor disconnect is fully seated. The head’s front lid lifts, the screens slide out, and a rinse in the sink plus a full dry is all they need. Brush leaves off the outdoor coil. After a power cut, a quick off-and-on at the breaker usually brings it back. Drips, frosted lines, a stalled fan or a code that keeps reappearing need us. We trace it, price it and test each head before leaving.',
+        body: 'Start at the remote, since a weak battery or a fan-only setting accounts for a surprising number of calls. Next, check the panel for a tripped breaker and see that the outdoor disconnect is fully seated. The head’s front lid lifts, the screens slide out, and a rinse in the sink plus a full dry is all they need, and outside, brush leaves off the outdoor coil. After a power cut, a quick off-and-on at the breaker usually brings it back. Drips, frosted lines, a stalled fan or a code that keeps reappearing need us. We trace it, price it and test each head before leaving.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mount Lookout',
-        body: 'Judge the mini-split by its own condition. A 1930s house may well hold a system fitted during a recent attic remodel, and on that a sensor, a blower gone noisy or a drain pump that quit is a repair, as is a board the maker still sells. A failed compressor, a leaking coil, unobtainable parts, or one zone dying on an aging multi-zone setup is when we add a new-system price to the quote. You choose. On a replacement, the permit is our job, and the old equipment leaves with us.',
+        body: 'Judge the mini-split by its own condition, because a 1930s house may well hold a system fitted during a recent attic remodel. On a unit like that, a sensor, a blower gone noisy or a drain pump that quit is a repair, as is a board the maker still sells. A failed compressor, a leaking coil, unobtainable parts, or one zone dying on an aging multi-zone setup is when we add a new-system price to the quote, and the choice between the two is yours. If you replace, the permit is our job, and the old equipment leaves with us.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Mini-Split Repair',

@@ -27,15 +27,15 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Cold Spring',
-        body: 'Houses in Cold Spring are mostly young, so moving to LED here is less about rescuing old wiring and more about getting the light right. An LED is a semiconductor that glows as current flows through it, unlike a filament heated until it shines, so it makes little heat, sips electricity and outlasts old bulbs by a wide margin. When a fitting stops working, try a known-good bulb, then check its switch and breaker. During a visit we study the room, propose under-cabinet, strip or recessed fittings and their spots, map connections, install, test brightness and confirm code.',
+        body: 'Houses in Cold Spring are mostly young, so moving to LED here is less about rescuing old wiring and more about getting the light right. An LED is a semiconductor that glows as current flows through it, unlike a filament heated until it shines, so it makes little heat, sips electricity and outlasts old bulbs by a wide margin. During a visit we study the room, propose under-cabinet, strip or recessed fittings and their spots, map connections, install, test brightness and confirm code. Once the new fittings are in, a light that stops working calls for the simple checks first: try a known-good bulb, then check its switch and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Cold Spring',
-        body: 'Even in a newer house, dimmers cause trouble. Plenty were sold for filament bulbs pulling heavy loads, so LEDs on them buzz or stutter; an LED-rated dimmer sorts that, a minor job with nothing mysterious about it. Under-cabinet strips need a feed plus a switch, recessed housings mean cable threaded between joists, and a busy kitchen or finished basement might call for an added circuit. Any dated fittings or switches get brought to current code. Permits get pulled wherever one applies, and wiring costs are yours to approve first.',
+        body: 'Even in a newer house, dimmers cause trouble. Plenty were sold for filament bulbs pulling heavy loads, so LEDs on them buzz or stutter; an LED-rated dimmer sorts that, a minor job with nothing mysterious about it. Adding light takes more work. Under-cabinet strips need a feed plus a switch, recessed housings mean cable threaded between joists, and a busy kitchen or finished basement might call for an added circuit so the new fixtures aren\'t piled onto one that is already loaded. While we\'re into the boxes, any dated fittings or switches get brought to current code. Permits get pulled wherever one applies, and wiring costs are yours to approve before anything is cut.',
       },
       {
         title: 'LED Color Temperature by Room in Cold Spring',
-        body: 'For open kitchens in Cold Spring, 3000K works well, crisp enough for chopping, and a high-CRI lamp keeps food appetising instead of grey. The family room beside it wants something warmer, and a dimmer helps where both spaces share one ceiling. Bedrooms suit warm tones too. A garage or basement workshop can take cool light, which shows detail on a bench better.',
+        body: 'For open kitchens in Cold Spring, 3000K works well, crisp enough for chopping, and a high-CRI lamp keeps food appetizing instead of gray. The family room beside it wants something warmer, and where both spaces share one ceiling, a dimmer lets the same lights suit either use. Bedrooms suit warm tones as well. A garage or basement workshop is the place for cool light, which shows detail on a bench better.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for LED Lighting',

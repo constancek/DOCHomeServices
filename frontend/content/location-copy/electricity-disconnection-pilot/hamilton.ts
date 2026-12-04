@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Hamilton’s electric utility is owned by the city, and its crews won’t set a meter back until a licensed electrician has repaired the owner’s equipment and, most times, a city inspector has passed it. The inspection usually sets the length of the wait. Census figures date over a quarter of homes to before 1940 and the median to 1956, and nearly half are rented. In German Village and along Dayton Lane, decades-old panels and thin grounding come with the territory. You see a written price once we’ve found the fault.',
+    'Hamilton’s electric utility is owned by the city, and its crews won’t set a meter back until a licensed electrician has repaired the owner’s equipment and, most times, a city inspector has passed it. The inspection usually sets the length of the wait. The age of the houses shapes the repair as well: Census figures date over a quarter of homes to before 1940 and the median to 1956, and nearly half are rented. In German Village and along Dayton Lane, decades-old panels and thin grounding come with the territory, so we look past the obvious damage. You see a written price once we’ve found the fault.',
   emergencyParagraph:
-    'Losing the service shuts down the furnace or air conditioner and leaves the sump pump useless, and the losses mount. Give a meter box ripped from the brick a wide berth. A downed line is a 911 call first and the utility second. Our electricians usually reach these calls the same day, weekends too.',
+    'Losing the service shuts down the furnace or air conditioner and leaves the sump pump useless, and the losses mount the longer it lasts. Give a meter box ripped from the brick a wide berth, and if a line is down, call 911 first and the utility second. Our electricians usually reach these calls the same day, weekends too.',
   commonIntro:
     'From the old streets along the Great Miami to the postwar neighborhoods, these are the reasons a service in Hamilton usually gets cut:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Hamilton',
-        body: 'Around Hamilton, inspectors and city crews tag a service over an unsafe panel, a ground that was never run or live conductors left open. While it’s on, the power stays off, and covering up the obvious hazard won’t talk anyone round. The tag lifts after a licensed electrician puts the cause right and a city inspector approves it. Whatever tag or hanger was left tells us where to look first, so save it. If the meter is out or locked, stay away. Ohio makes tampering with metering a crime, and it would push current into equipment someone has flagged as dangerous.',
+        body: 'Around Hamilton, inspectors and city crews tag a service over an unsafe panel, a ground that was never run or live conductors left open. While the tag is on, the power stays off, and covering up the obvious hazard won’t talk anyone around. It lifts only after a licensed electrician puts the cause right and a city inspector approves the work, and whatever tag or hanger was left tells us where to look first, so save it. If the meter is out or locked, stay away from it: Ohio makes tampering with metering a crime, and it would push current into equipment someone has flagged as dangerous.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Hamilton',
-        body: 'Older houses that sat empty through an estate, or a two-family waiting on a buyer, get slower checking before the meter goes back, since their panels or grounding can trail code a long way. A quick look clears some, others end with a replacement panel, and we tell you which once we’ve seen it. Rebuilding the 1950s setup costs close to a right-sized modern service in labour, permit and inspection, so both prices go on paper.',
+        body: 'Older houses that sat empty through an estate, or a two-family waiting on a buyer, get slower checking before the meter goes back, since their panels or grounding can trail code a long way. A quick look clears some while others end with a replacement panel, and we tell you which once we’ve seen it. Rebuilding the 1950s setup costs close to a right-sized modern service in labor, permit and inspection, so both prices go on paper.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Disconnection Repair',
     whyParagraph:
-      'With the meter pulled, the furnace and sump pump are dead, so we answer fast. Licensed electricians make the repair the city utility wants, pull the permit, meet the inspector and agree the price first.',
+      'With the meter pulled, the furnace and sump pump are dead, so we answer fast. Licensed electricians make the repair the city utility wants, pull the permit, meet the inspector and agree the price first, which gives the utility what it needs to reconnect.',
     sharedFaqs: [
       {
         q: 'How do you price disconnection repair in Hamilton?',
@@ -58,7 +58,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Am I able to remove the meter lock myself in Hamilton?',
-        a: 'No. Ohio law treats meddling with the utility’s lock or meter as a criminal offence. The power was also cut for a reason, and getting around that before the fault is fixed and inspected energises equipment somebody already ruled out.',
+        a: 'No. Ohio law treats meddling with the utility’s lock or meter as a criminal offense. The power was also cut for a reason, and getting around the lock before the fault is fixed and inspected energizes equipment somebody already ruled out.',
       },
     ],
   },

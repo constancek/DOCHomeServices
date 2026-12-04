@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'Loveland Park is two neighborhoods in one: cottages and small houses on the 1920s river lots, and newer homes from 1980 on, with Census figures putting the median at 1990. Only about a quarter of homes heat with gas, and some still burn oil, so gas may not reach a given street. On the old lots that often means an electric tankless and a panel check; newer houses with gas usually have an easy wall and vent route. The price is settled before work begins.',
   emergencyParagraph:
-    'If the heater drips, close the cold line feeding it from below, then the gas cock or breaker. Gas odor: head outdoors, flip nothing, phone the utility from the lawn. CO alarm: clear the house first. Newborns, grandparents and sick family take a hot water loss hardest; same-day help on most calls, weekends included.',
+    'If the heater drips, close the cold line feeding it from below, then shut the gas cock or breaker. If you smell gas, head outdoors, flip nothing and phone the utility from the lawn. If a CO alarm sounds, clear the house first. Newborns, grandparents and sick family take a hot water loss hardest, so we offer same-day help on most calls, weekends included.',
   commonIntro:
     'Tankless questions in Loveland Park tend to follow the age of the house:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Loveland Park',
-        body: 'A tankless water heater kicks on when hot water is called for and stops when the tap closes, so it isn’t keeping a tank warm around the clock, and it hangs on a wall. Whether your house suits one depends on how much hot water you use at once and what supply you have. Gas homes need a big enough line and a vent route; electric homes need panel room. On the older lots, a house with a working tank and two people in it rarely gains enough to justify new wiring, and we’ll say that. Financing is available, with an instant credit decision and no prepayment penalties.',
+        body: 'A tankless water heater kicks on when hot water is called for and stops when the tap closes, so it isn’t keeping a tank warm around the clock, and it hangs on a wall. Whether your house suits one depends on how much hot water you use at once and what supply you have: gas homes need a big enough line and a vent route, and electric homes need panel room. On the older lots, a house with a working tank and two people in it rarely gains enough to justify new wiring, and we’ll say that. Where the switch does make sense, financing is available, with an instant credit decision and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Loveland Park, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const lovelandPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We work on both sides of the county line here, from no-gas cottages to newer gas homes. Licensed and insured, background-checked technicians, flat-rate prices agreed first, family owned since 1993.',
+      'We work on both sides of the county line here, from cottages without gas to newer gas homes. Our technicians are licensed, insured and background-checked, prices are flat and agreed first, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does a tankless heater cost in Loveland Park?',
@@ -54,7 +54,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         q: 'How much maintenance does a tankless heater need?',
-        a: 'Plan on one descale each year. In between, anyone handy can unscrew the cold-side screen and rinse off the grit. Circulating descaler, and anything touching gas parts or wiring inside the cabinet, is our job.',
+        a: 'Plan on one descale each year to clear out mineral buildup. In between, anyone handy can unscrew the cold-side screen and rinse off the grit that collects there. Circulating descaler, along with anything touching gas parts or wiring inside the cabinet, is our job.',
       },
     ],
   },

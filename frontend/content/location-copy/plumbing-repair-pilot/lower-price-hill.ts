@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Lower Price Hill sits at the foot of the hill by the river, and its housing is old and rented. Census figures put the median year built at 1938, and more than four in five homes are rentals, many of them two-family houses and three- or four-unit buildings stacked one bathroom above another. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, which wears down cartridges and fill valves. Tenants tell the landlord, the landlord books us, and the owner approves a set figure before anything is opened.',
   emergencyParagraph:
-    'Water travels down in a stacked building. A toilet running over on the second floor, or a feed line that cracks, can drip through the ceiling of the unit below and spread further each hour. Close the shutoff, and help older neighbors past any wet floor. Most calls in Lower Price Hill get a plumber the same day, weekends included.',
+    'Water travels down in a stacked building. A toilet running over on the second floor, or a feed line that cracks, can drip through the ceiling of the unit below and spread further each hour, so close the shutoff first and then help older neighbors past any wet floor. Most calls in Lower Price Hill get a plumber the same day, weekends included.',
   commonIntro:
     'Along the old streets of Lower Price Hill, tenants and owners mostly report one of these:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What plumbing work counts as repair in Lower Price Hill?',
-        a: 'Running and seeping toilets, dripping faucets, slow drains, weak or uneven pressure, worn shower and tub valves, leaks behind walls and ceilings, and appliance hookups. In the old rental buildings here, scaled fixture parts and water moving between units account for most calls.',
+        a: 'Repair covers running and seeping toilets, dripping faucets, slow drains, weak or uneven pressure, worn shower and tub valves, leaks behind walls and ceilings, and appliance hookups. In the old rental buildings here, most calls trace back to scaled fixture parts and water moving between units.',
       },
       {
         q: 'How do landlords in Lower Price Hill get a repair priced?',

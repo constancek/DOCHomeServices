@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mount Carmel',
-        body: 'Moisture decides the fixture. Anywhere near the sump crock or a block wall that weeps in a wet spring, we use damp-rated housings, and the circuit may need GFCI protection. Many 1970s basements still hang every light off one breaker that also feeds the furnace blower or washer. We open the panel, judge whether it has room, add a dedicated circuit if not and price that piece separately before any cable moves.',
+        body: 'Moisture decides the fixture. Anywhere near the sump crock or a block wall that weeps in a wet spring, we use damp-rated housings, and the circuit may need GFCI protection. Capacity decides the wiring, and many 1970s basements still hang every light off one breaker that also feeds the furnace blower or washer. So we open the panel, judge whether it has room, add a dedicated circuit if not and price that piece separately before any cable moves.',
       },
     ],
     whyTitle: 'Why Families in Mount Carmel Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of lighting a basement in Mount Carmel?',
-        a: 'Count of fixtures, how they’re spread across the room, bare joists versus drywall, and whether the panel needs a new circuit for them. Wiring before the drywall is cheaper than working over a finished ceiling. The figure is flat and fixed before we start, and qualifying homeowners can finance it.',
+        a: 'The count of fixtures, how they’re spread across the room, bare joists versus drywall, and whether the panel needs a new circuit for them all go into it. The ceiling makes a real difference, since wiring before the drywall goes up is cheaper than working over a finished ceiling. The figure is flat and fixed before we start, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can a basement lighting job in Mount Carmel be finished quickly?',

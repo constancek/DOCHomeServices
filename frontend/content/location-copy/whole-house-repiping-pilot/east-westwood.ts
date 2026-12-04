@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'Three in four homes in East Westwood are rented, Census figures show, and the median building dates to 1958, so most repipe calls come from landlords holding postwar houses and apartment blocks. Supply plumbing from that decade tends to be a patchwork, original threaded steel spliced to later copper or plastic wherever someone chased a leak, and those splices are where the next drip appears. This page serves owners and managers, plus tenants, who should route complaints to management. We survey each line, then the owner approves a written figure.',
+    'Three in four homes in East Westwood are rented, Census figures show, and the median building dates to 1958, so most repipe calls come from landlords holding postwar houses and apartment blocks. Supply plumbing from that decade tends to be a patchwork, original threaded steel spliced to later copper or plastic wherever someone chased a leak, and those splices are where the next drip appears. This page serves owners and managers, and tenants who spot a drip should route complaints to management. We survey each line, then the owner approves a written figure.',
   commonIntro:
     'Postwar rentals and houses in East Westwood usually show failing supply pipe through these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in East Westwood',
-        body: 'A building from the fifties here has usually been patched so often that its supply side mixes three or four materials, and every transition fitting is a weak point. Replacing the whole network ends that string of service calls and restores even flow at each fixture. Where original steel survives, residents also get clear water rather than a rusty first glass. We install PEX or copper chosen for the fixture count. Landlords gain fewer emergency visits and a property that holds value for the next buyer or tenant.',
+        body: 'A building from the fifties here has usually been patched so often that its supply side mixes three or four materials, and every transition fitting between them is a weak point. Replacing the whole network ends that string of service calls and restores even flow at each fixture. Where original steel survives, residents also get clear water rather than a rusty first glass. We install PEX or copper chosen for the fixture count. For landlords, the result is fewer emergency visits and a building with new supply lines that holds its value for the next buyer or tenant.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in East Westwood',
@@ -52,7 +52,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'What drives the price of repiping in East Westwood?',
-        a: 'Building size, how many fixtures need water, and PEX versus copper. Phone quotes would be guesses, so we survey first. The owner then gets a written figure to approve before work starts, with financing available.',
+        a: 'Building size, how many fixtures need water, and PEX versus copper. With that many variables, a phone quote would be a guess, so we survey first. The owner then gets a written figure to approve before work starts, with financing available.',
       },
     ],
   },

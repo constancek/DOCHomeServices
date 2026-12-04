@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'The first canal locks north of Cincinnati gave this village its name, and close to half its houses were built in 1939 or earlier, by Census count, with a median of 1944. On those roofs the mast often punches through the shingles, wearing its first flashing, with cable that has sat through every winter since. Roughly four households in ten rent here, so landlords make many of these calls. We trace the whole entrance, weatherhead to panel, and name a flat price before a ladder goes up.',
   emergencyParagraph:
-    'Half the outlets dead, a mast dangling after a limb hit it or sparks at the weatherhead are reasons to call us right away. If a wire has come down in the yard, treat it as live, keep clear and let the utility know. On your side of the hookup, a same-day visit is usual, Saturdays and Sundays too.',
+    'Half the outlets dead, a mast dangling after a limb hit it or sparks at the weatherhead are reasons to call us right away. If a wire has come down in the yard, treat it as live, keep clear and let the utility know, since the line on the street side belongs to them. For the mast and wiring on your side of the hookup, a same-day visit is usual, Saturdays and Sundays too.',
   commonIntro:
     'Owners and tenants in Lockland tend to notice one of these first:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Lockland',
-        body: 'In this village, the mast work we do mostly follows rough weather. Say a branch comes to rest on the overhead wires. Its pull ends at the pipe on your roof, because the pole is much stronger. Gusts lean on that pipe slowly too. The real risk is a cracked collar of flashing or a wire anchor that has worked free, since rainwater then gets in and nobody re-energizes the house until it’s mended. Storm damage on the homeowner’s portion is an insurance matter, never the utility’s. Once things calm down, step into the yard to see that the mast still points straight at the sky.',
+        body: 'In this village, the mast work we do mostly follows rough weather. Say a branch comes to rest on the overhead wires: its pull ends at the pipe on your roof, because the pole is much stronger, and gusts lean on that same pipe slowly over the years. The real risk is a cracked collar of flashing or a wire anchor that has worked free, since rainwater then gets in, and nobody re-energizes the house until it’s mended. Storm damage on the homeowner’s portion is an insurance matter, never the utility’s. Once things calm down after a storm, step into the yard to see that the mast still points straight at the sky.',
       },
       {
         title: 'The Utility’s Side and Yours in Lockland',
-        body: 'Everything from the weatherhead down, including the mast, riser, cable and meter housing, belongs to the building and its owner. The utility’s job is narrower, cutting the power before work begins and restoring it afterward. Our electrical work normally fits in a single day. An inspection has to pass in between, so we file the permit and book the inspector the day you schedule.',
+        body: 'Everything from the weatherhead down, including the mast, riser, cable and meter housing, belongs to the building and its owner. The utility’s job is narrower, cutting the power before work begins and restoring it afterward, and between those two steps an inspection has to pass. Our electrical work normally fits in a single day, so we file the permit and book the inspector the day you schedule to keep the power off for as short a stretch as possible.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Can a single storm wreck a service mast?',
-        a: 'It can, and storms top the list of reasons we’re called. One heavy limb across the overhead wires can bend the pipe, pop the flashing loose and send rain down the cable into the meter. Wind can manage it gradually. Storm damage on your end is an insurance matter, and the utility stays out of it.',
+        a: 'It can, and storms top the list of reasons we’re called. One heavy limb across the overhead wires can bend the pipe, pop the flashing loose and send rain down the cable into the meter, and wind can manage the same damage gradually. Because the mast is on your end of the service, storm damage there is an insurance matter, and the utility stays out of it.',
       },
     ],
   },

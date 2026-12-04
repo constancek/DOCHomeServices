@@ -31,7 +31,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Lincoln Heights',
-        body: 'In older apartment buildings, we sometimes trace a bathroom fan to a duct that ends in the attic, a pipe chase or an empty wall. All that shower moisture then sits in the insulation and framing, and mold grows where nobody sees it until a ceiling stains. We extend the duct to a roof or wall cap and seal it tight. Top-floor units usually vent up through the roof. Lower-floor units in a multi-story building often need a wall cap, and the owner decides where those go on the building.',
+        body: 'In older apartment buildings, we sometimes trace a bathroom fan to a duct that ends in the attic, a pipe chase or an empty wall. All that shower moisture then sits in the insulation and framing, and mold grows where nobody sees it until a ceiling stains. The fix is to extend the duct to a roof or wall cap and seal it tight, and which cap a unit gets depends on its floor. Top-floor units usually vent straight up through the roof, while lower-floor units in a multi-story building often need a wall cap, and because those caps change the outside of the building, the owner decides where they go.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Lincoln Heights',

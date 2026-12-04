@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Roughly two in three houses in South Lebanon have been built since 2000, Census figures show, so the panel in the garage was usually sized for the house it came with. Trouble starts when the plan changes, say an EV charger, a spa, a heat pump or a basement turned into living space. The older streets near the center can still hide fuses. We test the breakers, the feeders and the meter base before quoting. One bad breaker gets a repair price; a full replacement gets a fixed one.',
+    'Roughly two in three houses in South Lebanon have been built since 2000, Census figures show, so the panel in the garage was usually sized for the house it came with. Trouble starts when the plan changes, say an EV charger, a spa, a heat pump or a basement turned into living space. The older streets near the center can still hide fuses. In any of these houses we test the breakers, the feeders and the meter base before quoting, so one bad breaker gets a repair price and a full replacement gets a fixed one.',
   emergencyParagraph:
-    'When the Little Miami floods riverfront basements in South Lebanon, leave a soaked panel untouched until we check it. Call us also for burning smells, sparks, heat, humming, scorching or a breaker that won’t reset. Only touch a breaker if you’re dry and it’s cool. Smoke means leave and dial 911. We’re out same day on most calls, weekends too.',
+    'When the Little Miami floods riverfront basements in South Lebanon, leave a soaked panel untouched until we check it. Call us also for burning smells, sparks, heat, humming, scorching or a breaker that won’t reset, and we’re out same day on most calls, weekends too. If you do need to touch a breaker, do it only when you’re dry and it’s cool, and if there is smoke, leave and dial 911.',
   commonIntro:
     'In South Lebanon, panel calls split two ways, newer houses taking on a big new load and older ones out of room, and they tend to look like this:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in South Lebanon',
-        body: 'Panel size gets worked out from today’s demand plus what’s coming, such as a charger, heat pump or addition, not by copying the box you have. Should the meter base or service line also need work, the scope widens, and the quote spells that out. The electric utility pulls the meter for the swap and turns power back on afterward, because the meter and line belong to it. Permit and final inspection are handled by us.',
+        body: 'Panel size gets worked out from today’s demand plus what’s coming, such as a charger, heat pump or addition, not by copying the box you have. If the meter base or service line also needs work, the scope widens, and the quote spells that out. Because the meter and line belong to the electric utility, it pulls the meter for the swap and turns power back on afterward, while the permit and final inspection are handled by us.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Electrical Panel Replacement',

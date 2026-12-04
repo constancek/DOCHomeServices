@@ -27,11 +27,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'You may not need us at all. A dead outlet in a bath, kitchen, garage or on the patio often traces back to a GFCI that tripped somewhere else; press its reset button. If a breaker trips once and stays on after you reset it, that’s normal. Check bulbs and switched lamp outlets too. Call for an inspection when breakers keep tripping, lights flicker across several circuits, or you’re selling, buying or adding a large appliance. Landlords often book one between tenants. We go through the system and leave a written report.',
+        body: 'You may not need us at all. A dead outlet in a bath, kitchen, garage or on the patio often traces back to a GFCI that tripped somewhere else, so press its reset button. If a breaker trips once and stays on after you reset it, that’s normal. Check bulbs and switched lamp outlets too. An inspection makes sense when breakers keep tripping, lights flicker across several circuits, or you’re selling, buying or adding a large appliance, and landlords often book one between tenants. We go through the system and leave a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Summerside?',
-        body: 'The inspection, not the house’s age, sorts this out. Summerside wiring from the 1960s to 1990s rarely needs replacing wholesale. More often we find loose connections at outlets, a breaker past its best, and wet locations without GFCI protection, all of them repairs. A panel that’s overloaded or showing heat damage gets a replacement quote. For permitted work we pull the permit and arrange the official inspection, which is separate from ours: ours is a safety check of the whole system with a written report. Whoever does the repairs is your choice.',
+        body: 'The inspection, not the house’s age, sorts this out. Wiring in Summerside from the 1960s to 1990s rarely needs replacing wholesale; more often we find loose connections at outlets, a breaker past its best, and wet locations without GFCI protection, all of them repairs. A panel that’s overloaded or showing heat damage gets a replacement quote. Our inspection is a safety check of the whole system with a written report, and it is separate from the official inspection we arrange, with the permit we pull, on permitted work. Whoever does the repairs is your choice.',
       },
     ],
     whyTitle: 'Why Summerside Homeowners and Landlords Call Us',
@@ -44,7 +44,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'What do you inspect?',
-        a: 'Your panel and its breakers, how the system is grounded, outlets and switches tested for polarity, GFCI and AFCI protection, any wiring we can see in the basement, attic or garage, and smoke alarm power. In an apartment or townhouse, that’s your unit from its panel out. Duke Energy Ohio owns the meter.',
+        a: 'Your panel and its breakers, how the system is grounded, outlets and switches tested for polarity, GFCI and AFCI protection, any wiring we can see in the basement, attic or garage, and smoke alarm power. In an apartment or townhouse, that’s your unit from its panel out. The meter itself is left out, since Duke Energy Ohio owns it.',
       },
       {
         q: 'Can I hire someone else for the repairs?',

@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in South Lebanon',
-        body: 'You don’t have to pay for a ductless system in South Lebanon in one go. Financing gives an instant credit decision on approval, and an early payoff draws no penalty. The figure you borrow is the flat price you already signed, since it’s approved before any drilling. Plenty of owners here do the garage room and the basement at once this way rather than living through one more hot summer in either.',
+        body: 'You don’t have to pay for a ductless system in South Lebanon in one go, because financing gives an instant credit decision on approval and an early payoff draws no penalty. The figure you borrow is the flat price you already signed, since it’s approved before any drilling. Plenty of owners here do the garage room and the basement at once this way rather than living through one more hot summer in either.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Mini-Split Installation',

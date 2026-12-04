@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'The village that settlers from Maine founded is now mostly young subdivisions, so a stopped drain in Maineville usually means what was rinsed down a newer kitchen or shower, not worn-out pipe. The median house went up in 2004, and better than half date from 2000 onward. Detached houses dominate, though some renters live in apartment buildings sharing a stack. Many addresses using the Maineville ZIP sit outside the village, and we serve them too. Your approval of one quoted price comes before any work.',
   emergencyParagraph:
-    'Dirty water spilling into a lower-level bathroom or a tub can make babies, toddlers and people with low immunity sick. Each hour it lingers, it climbs further into wallboard and wall-to-wall carpet. Wait on flushing and laundry until the pipe is open. Throughout Maineville, our plumbers reopen most backed-up lines that same day, Saturdays and Sundays included.',
+    'Dirty water spilling into a lower-level bathroom or a tub can make babies, toddlers and people with low immunity sick, and each hour it lingers, it climbs further into wallboard and wall-to-wall carpet. Until the pipe is open, hold off on flushing and laundry so the backup has nothing new to push up. Throughout Maineville, our plumbers reopen most backed-up lines that same day, Saturdays and Sundays included.',
   commonIntro:
     'Among the newer streets of Hamilton Township around Maineville, a drain that needs a cleaning usually starts with one of these.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Maineville',
-        body: 'Before cleaning anything we size up the drain, and a clog with a habit of returning gets a camera run to locate its cause. A cable auger is the tool for a plug in one spot, such as a toilet or vanity sink. Jetting pushes high-pressure water around the pipe to peel off grease and grime, ideal for kitchen lines, the house sewer and repeat offenders. Even newer homes occasionally show a crushed or sagging section on camera, and that is repair work. We run each fixture to prove the flow, then leave a few tips and an optional yearly cleaning.',
+        body: 'Before cleaning anything we size up the drain, and a clog with a habit of returning gets a camera run to locate its cause. What we find picks the tool. A cable auger suits a plug in one spot, such as a toilet or vanity sink, while jetting pushes high-pressure water around the pipe to peel off grease and grime, which makes it ideal for kitchen lines, the house sewer and repeat offenders. Sometimes the camera shows a problem no cleaning will fix: even newer homes occasionally have a crushed or sagging section, and that is repair work. Once the line is clear, we run each fixture to prove the flow, then leave a few tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Maineville',
-        body: 'Caustic drain products tunnel through the middle of the grease or hair, and the plug grows shut again before long. What pools in the line wears at it for no gain, which a young pipe doesn’t need. Our cable or jetter pulls the buildup out instead. On a kitchen run, the jetter scrapes the fat off the walls so the blockage has nothing to rebuild on.',
+        body: 'Caustic drain products tunnel through the middle of the grease or hair, and the plug grows shut again before long. Meanwhile the chemical pools in the line and wears at it for no gain, which a young pipe doesn’t need. Our cable or jetter pulls the buildup out instead of boring a hole through it, and on a kitchen run the jetter scrapes the fat off the walls so the blockage has nothing to rebuild on.',
       },
     ],
     whyTitle: 'Why Families in Maineville Choose Us for Drain Cleaning',
@@ -50,7 +50,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Does a newer home in Maineville need yearly drain cleaning?',
-        a: 'Roughly once a year serves most houses. A large family, big trees near the sewer or one drain that keeps plugging are reasons to schedule it sooner. We can add you to an optional annual reminder list.',
+        a: 'Roughly once a year serves most houses, newer ones included. A large family, big trees near the sewer or one drain that keeps plugging are reasons to schedule it sooner. If it helps you keep track, we can add you to an optional annual reminder list.',
       },
       {
         q: 'What keeps clogging the drains at my house in Maineville?',

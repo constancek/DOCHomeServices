@@ -35,16 +35,16 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Glendale',
-        body: 'Owners in Glendale can finance a ductless system. The credit decision arrives instantly after you apply, and an early payoff brings no penalty. The flat-rate price is fixed and in your hands before the first hole is drilled, so the financed figure is the quoted one. A multi-zone job for a whole old house can go on one plan rather than being split up by floor.',
+        body: 'Owners in Glendale can finance a ductless system, with an instant credit decision after you apply and no penalty for an early payoff. The flat-rate price is fixed and in your hands before the first hole is drilled, so the financed figure is the quoted one. That helps most on bigger jobs, since a multi-zone job for a whole old house can go on one plan rather than being split up by floor.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We plan line set routes around original trim, tall ceilings and historic review. Our technicians are licensed, insured, background-checked and drug-tested, the business has been family owned since 1993, and we make it right or you don’t pay.',
+      'We plan line set routes around original trim, tall ceilings and historic review, so the piping doesn’t cut across the details that review protects. The people doing it are licensed, insured, background-checked and drug-tested technicians from a business that has been family owned since 1993, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What is the cost of a mini-split in an older house in Glendale?',
-        a: 'We quote a flat rate after seeing the rooms, and work begins only once you say yes. How many heads, whether they share one outdoor unit, how far and how carefully the lines must travel, circuit or panel work, and where the outdoor unit can mount all factor in. Financing is offered.',
+        a: 'We quote a flat rate after seeing the rooms, and work begins only once you say yes. The figure depends on how many heads you need, whether they share one outdoor unit, how far and how carefully the lines must travel through the house, any circuit or panel work, and where the outdoor unit can mount. Financing is offered if you’d like to spread the cost.',
       },
       {
         q: 'How long does installing a mini-split take in Glendale?',

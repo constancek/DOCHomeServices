@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Most of Park Hills was built from the 1920s to the 1950s, with a median home of 1953 in Census figures. On those hillside lots the water heater tends to sit in a basement whose drain valve and vent connector have some years on them. Apartments make up 30.1% of homes, a closet heater in each unit, booked whenever the landlord says. Gas is common here, so burners feature on most visits. Price first, and a straight answer if the tank isn’t worth the spend.',
+    'Most of Park Hills was built from the 1920s to the 1950s, with a median home of 1953 in Census figures. On those hillside lots the water heater tends to sit in a basement whose drain valve and vent connector have some years on them. Apartments make up 30.1% of homes, with a closet heater in each unit, and those get serviced whenever the landlord books. Gas is common here, so burners feature on most visits. You get the price first, and a straight answer if the tank isn’t worth the spend.',
   commonIntro:
     'Here’s what tends to put a working water heater in Park Hills on our list:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend on it when a tank runs fine but has no flush in its history, when you’ve bought a house with nothing on file, or when popping has just begun. A landlord holding several apartments in Park Hills gets the best of it with every unit on a single visit. Don’t spend on it when the tank is weeping through its body; nothing short of a replacement fixes that. Rusty hot water, or a heater plainly at the end, gets the same answer: keep the money for its replacement. Once a year is how often we’d book it.',
+        body: 'Spend on it when a tank runs fine but has no flush in its history, when you’ve bought a house with nothing on file, or when popping has just begun. A landlord holding several apartments in Park Hills gets the best of it with every unit on a single visit. Don’t spend on it when the tank is weeping through its body; nothing short of a replacement fixes that. Rusty hot water, or a heater plainly at the end, gets the same answer: keep the money for its replacement. For a tank worth servicing, once a year is how often we’d book it.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Park Hills',
-        body: 'Tanks get drained and their anode checked. Tankless heaters are descaled, cleaning solution circulated round the heat exchanger, and their inlet screen cleaned. Gas service is common in Park Hills, so burners and flues come up on most visits; electric heaters get element tests. Tankless can win back floor in a cramped basement, and we leave the idea there unless you pick it up.',
+        body: 'On a maintenance visit, tanks get drained and their anode checked. Tankless heaters are descaled, with cleaning solution circulated round the heat exchanger, and their inlet screen gets cleaned. Gas service is common in Park Hills, so burners and flues come up on most visits, while electric heaters get element tests. Tankless can also win back floor in a cramped basement, though we mention it once and leave the idea there unless you pick it up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Park Hills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In Park Hills we service basement tanks in 1920s to 1950s houses and closet heaters in apartment buildings. Licensed, insured, background-checked technicians, no overtime fees, and a satisfaction guarantee: we make it right, or you don’t pay.',
+      'In Park Hills we service basement tanks in 1920s to 1950s houses and closet heaters in apartment buildings. Our technicians are licensed, insured and background-checked, we charge no overtime fees, and our satisfaction guarantee means we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a water heater service cost in Park Hills?',
@@ -48,7 +48,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'How often should I service my water heater in Park Hills?',
-        a: 'Yearly for most homes here. Earlier if popping or rumbling starts, because sediment is thickening on the tank floor and the burner is heating through it. If the tank is quiet and the hot water lasts like it used to, the annual date will do.',
+        a: 'Yearly for most homes here, and sooner if popping or rumbling starts, because that sound means sediment is thickening on the tank floor and the burner is heating through it. If the tank is quiet and the hot water lasts like it used to, the annual date will do.',
       },
       {
         q: 'Should I flush the water heater myself?',

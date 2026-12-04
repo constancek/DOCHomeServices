@@ -4,7 +4,7 @@ export const golfManor: LocationServiceCopy = {
   localParagraph:
     'The morning after a storm, any house in Golf Manor that stays dark while the block lights up usually has damage on the owner’s side, and the queue for electricians forms early. Census figures date the typical house here to 1954, so plenty still run an original entrance cable into an older panel, and a hit on the drop can reach both. Roughly half the homes are rented, many in two-families and small three- or four-unit buildings. We photograph what broke and agree a price before the repair starts.',
   emergencyParagraph:
-    'Lose power to a storm in Golf Manor and you lose the furnace or AC, and the basement sump pump too, possibly mid-downpour. A wire down in the yard is a job for 911 and Duke Energy Ohio. Phones jam the morning after a big storm, but we still get an electrician to most calls that day, weekends too.',
+    'Lose power to a storm in Golf Manor and you lose the furnace or AC, and the basement sump pump too, possibly mid-downpour. A wire down in the yard is a job for 911 and Duke Energy Ohio, so keep well away from it. Phones jam the morning after a big storm, but we still get an electrician to most calls that day, weekends too.',
   commonIntro:
     'The typical house here dates from the mid-1950s and many hold more than one household, so this is the storm damage we find on them:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Golf Manor',
-        body: 'Whatever wire is down in the yard, act as though it would kill you, and keep the kids and the dog inside. Ring 911 and Duke before anybody else, since an electrician has no place at a downed line. Your portable generator lives on the lawn or the drive, nowhere near a window or a door, with lamps and the fridge corded directly to it. Backfeeding it through a wall socket or the breaker box with no transfer switch can kill the lineworker restoring your street. One reset of the main breaker is the limit. Then report meter or mast damage before you start on the yard.',
+        body: 'Whatever wire is down in the yard, act as though it would kill you, and keep the kids and the dog inside. Call 911 and Duke before anybody else, since an electrician has no place at a downed line. If you run a portable generator, it lives on the lawn or the drive, nowhere near a window or a door, with lamps and the fridge corded directly to it. Backfeeding it through a wall socket or the breaker box with no transfer switch can kill the lineworker restoring your street. Try the main breaker one time only, then report any meter or mast damage before you start clearing the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Golf Manor',
@@ -42,7 +42,7 @@ export const golfManor: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Call Us After a Storm',
     whyParagraph:
-      'Our licensed electricians drop routine work for a home the storm left dark. Pictures for the adjuster come first, then a rebuilt meter base, mast or entrance cable, the inspector’s visit, all at a figure you okayed beforehand.',
+      'Our licensed electricians drop routine work for a home the storm left dark. Pictures for the adjuster come first, then the rebuilt meter base, mast or entrance cable, then the inspector’s visit, all at a figure you okayed beforehand.',
     sharedFaqs: [
       {
         q: 'Why is my house in Golf Manor still dark when the street has power?',
@@ -50,11 +50,11 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer want after storm damage in Golf Manor?',
-        a: 'Your adjuster will ask for pictures and an itemised invoice. Anything the storm broke on your side is a claim on your own policy, and Duke stays out of it. We snap the damage untouched, before a screwdriver comes out, and our invoice lists every piece separately. Qualifying homeowners can use our financing.',
+        a: 'Your adjuster will ask for pictures and an itemized invoice. Anything the storm broke on your side of the meter is a claim on your own policy, and Duke stays out of it. So we photograph the damage untouched, before a screwdriver comes out, and our invoice lists every piece separately to match those photos. If the claim leaves a gap, qualifying homeowners can use our financing.',
       },
       {
         q: 'How soon can you come out after a storm in Golf Manor?',
-        a: 'Ring us the moment you spot the damage. After a bad storm the whole area phones electricians at once, and both our schedule and the inspectors’ fill in the order calls arrive. Most calls are still seen the same day. The repair is normally a single day of work, and getting started is the part that drags.',
+        a: 'Usually the same day, so ring us the moment you spot the damage. After a bad storm the whole area phones electricians at once, and both our schedule and the inspectors’ fill in the order calls arrive. The repair itself is normally a single day of work; getting started is the part that drags, which is why an early call helps.',
       },
     ],
   },

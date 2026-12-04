@@ -33,16 +33,16 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Mack',
-        body: 'Most mast calls on the ridge trace to a storm. A fallen branch hanging on the power line puts its strain at your roofline, since the pole is far stouter. Steady wind can tip a mast over time. It turns serious if the lean opens the roof seal or loosens the wire clamp, because rain gets inside and reconnection waits until it’s fixed. Storm damage on the homeowner’s side is for your insurance company to look at, and the utility isn’t involved. After limbs come down, stand in the driveway and confirm the mast is vertical and the meter housing sits flat.',
+        body: 'Most mast calls on the ridge trace to a storm. A fallen branch hanging on the power line puts its strain at your roofline, since the pole is far stouter, and steady wind can tip a mast over time as well. Either one turns serious if the lean opens the roof seal or loosens the wire clamp, because rain gets inside and reconnection waits until it’s fixed. Since the damage sits on the homeowner’s side, it is for your insurance company to look at, and the utility isn’t involved. After limbs come down, stand in the driveway and confirm the mast is vertical and the meter housing sits flat, so you catch a lean before the rain does.',
       },
       {
         title: 'The Utility’s Side and Yours in Mack',
-        body: 'Picture a line drawn where the power line clamps to your house. On the street side, the wire and the meter are the utility’s. On your side sit the weatherhead, mast, riser, cable and meter housing, and they’re yours to keep up. Power is cut first, our electrician usually wraps up within a single day, an inspector approves the work and then the utility reconnects. Filing the permit at booking keeps that moving.',
+        body: 'Picture a line drawn where the power line clamps to your house. On the street side, the wire and the meter are the utility’s, and on your side sit the weatherhead, mast, riser, cable and meter housing, which are yours to keep up. A repair on your side runs in order: power is cut first, our electrician usually wraps up within a single day, an inspector approves the work and then the utility reconnects. Filing the permit at booking keeps that sequence moving.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Mast Repair',
     whyParagraph:
-      'The cable most people never see gets checked along with the rest of the entrance by our licensed electricians. We rebuild or replace the mast to code, reflash the roof, file the permit at booking and agree the price first.',
+      'Our licensed electricians check the whole entrance, including the cable most people never see. We rebuild or replace the mast to code, reflash the roof, file the permit at booking and agree the price first.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a mast repair in Mack?',
@@ -54,7 +54,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'Can storms bend the mast on a newer house?',
-        a: 'Easily, because age has little to do with it. One branch on the power line can bend the mast, open the roof seal and let water work down the cable to the meter. Wind can manage it bit by bit. Storm damage on your side is a homeowner’s insurance question.',
+        a: 'Easily, because age has little to do with it. One branch on the power line can bend the mast, open the roof seal and let water work down the cable to the meter, and wind can do the same damage bit by bit. Since the mast sits on your side of the service, storm damage to it is a homeowner’s insurance question.',
       },
     ],
   },

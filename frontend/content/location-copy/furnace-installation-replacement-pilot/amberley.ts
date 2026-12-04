@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley Village is almost entirely owner-occupied single houses, 99.4% detached by Census figures, and 85.9% of them heat with gas. Most went up between the 1940s and the 1970s, so most replacements are basement gas furnaces swapped for new gas furnaces. The older houses may still exhaust into a masonry chimney. Choosing high efficiency means plastic vent pipe through an outside wall, a drain for condensate and possibly a liner for the water heater. The price is fixed first; if a repair is enough, we say so.',
+    'Amberley Village is almost entirely owner-occupied single houses, 99.4% detached by Census figures, and 85.9% of them heat with gas. Since most went up between the 1940s and the 1970s, the typical replacement is a basement gas furnace swapped for a new gas furnace. The older houses may still exhaust into a masonry chimney, and that shapes the choice: going high efficiency means plastic vent pipe through an outside wall, a drain for condensate and possibly a liner for the water heater. The price is fixed first, and if a repair is enough, we say so.',
   emergencyParagraph:
-    'NOAA’s normal January low here is about 23F. If the house smells of gas, phone the gas company from the lawn and leave the switches and pilot alone. A CO alarm means the family gets out. Babies and older relatives feel the cold soonest. In-stock furnaces usually go in that day, weekends included; if not, we say what today covers.',
+    'NOAA’s normal January low here is about 23F, and babies and older relatives feel the cold soonest. If the house smells of gas, phone the gas company from the lawn and leave the switches and pilot alone. If a CO alarm sounds, the family gets out. In-stock furnaces usually go in that day, weekends included; if yours isn’t in stock, we say what today covers.',
   commonIntro:
     'In the 1950s and 1960s houses across Amberley Village, a furnace replacement usually begins with one of these:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a new gas furnace cost in Amberley Village?',
-        a: 'One flat price, quoted after we’ve seen the house and approved before work. Capacity, fuel, vent route, duct changes and access to the furnace set it. A larger house or a new wall vent adds to the job, and the quote shows that line by line. Financing is available.',
+        a: 'One flat price, quoted after we’ve seen the house and approved before work. Capacity, fuel, vent route, duct changes and access to the furnace set that number, so a larger house or a new wall vent adds to the job, and the quote shows each of those line by line. Financing is available if you would rather spread the cost.',
       },
       {
         q: 'How do we choose between repairing and replacing a furnace in Amberley Village?',

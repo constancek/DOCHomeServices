@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Withamsville has more renters than owners, and much of its heat is electric. Census figures show 51.7% of homes heat with electricity, a figure that includes electric furnaces and baseboard as well as heat pumps. With 41.4% of homes in buildings of five or more units, a lot of that electric heat is in apartments, so owners and managers are usually the ones who call. Tenants should report problems to management. We diagnose the system and give owners a price before any work.',
   emergencyParagraph:
-    'Roughly 100 nights each year dip to 32F or lower at CVG, going by NOAA’s 1991-2020 normals. When a Withamsville apartment loses its heat pump on a night like that, infants, elderly tenants and residents who are unwell are the first to suffer. Owners and managers get heat pump and electric furnace repairs from us, usually same day.',
+    'Roughly 100 nights each year dip to 32F or lower at CVG, going by NOAA’s 1991-2020 normals, and when an apartment in Withamsville loses its heat pump on a night like that, infants, elderly tenants and residents who are unwell are the first to suffer. Owners and managers call us for exactly that, and our heat pump and electric furnace repairs are usually done the same day.',
   commonIntro:
     'Withamsville heat pump calls come mostly from apartment buildings and 1980s and 1990s housing, with some 1950s houses mixed in. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Tenants can check a few things first. The thermostat should be set to heat. A filter you can reach should be clean. If you have panel access, both heat pump breakers should be on, one for the outdoor unit and one for the air handler. Snow or leaves around the outdoor unit block airflow. Steam and a brief fan stop on a cold day are a defrost cycle and nothing to report. If the heat returns, nobody needs to call us. Report ice that never clears or an emergency heat light that stays on. For owners, we inspect, explain the fault, price it for approval and test after.',
+        body: 'Tenants can check a few things first. The thermostat should be set to heat, and any filter you can reach should be clean. If you have panel access, both heat pump breakers should be on, one for the outdoor unit and one for the air handler. Outside, clear snow or leaves around the outdoor unit, since they block airflow. Steam and a brief fan stop on a cold day are a defrost cycle and nothing to report. If the heat returns, nobody needs to call us, but ice that never clears or an emergency heat light that stays on should be reported. For owners, we inspect, explain the fault, price it for approval and test after.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Withamsville?',
-        body: 'Owners should judge the heat pump, not the building. A Withamsville complex from the 1980s may have replaced its outdoor units more than once, and a fan motor or capacitor on a recent one is a repair. A refrigerant leak or a failed compressor on an aging unit is the point to compare costs, and we price both. Where tenants pay the electric bill, a heat pump running on backup strips shows up as complaints about high Duke Energy bills, often before anyone reports no heat.',
+        body: 'Owners should judge the heat pump, not the building. A complex in Withamsville from the 1980s may have replaced its outdoor units more than once, and a fan motor or capacitor on a recent one is a repair. A refrigerant leak or a failed compressor on an aging unit is the point to compare costs, and we price both. Tenant complaints can be the first warning: where tenants pay the electric bill, a heat pump running on backup strips shows up as complaints about high Duke Energy bills, often before anyone reports no heat.',
       },
     ],
     whyTitle: 'Why Withamsville Landlords and Property Managers Call Us',

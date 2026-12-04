@@ -35,7 +35,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Westwood',
-        body: 'In Westwood, a house rarely has an outdoor receptacle on the patio side, and some apartment buildings have nothing outside. We add a fresh circuit through a soffit or a shallow lawn trench, switched indoors. A GFCI guards it and each splice sits in a gasketed box, since NOAA puts the area at about 100 nights a year at or below freezing. Inspection Bureau, Inc. (IBI) reviews electrical permits, we pull one when required, and you see the cost first.',
+        body: 'In Westwood, a house rarely has an outdoor receptacle on the patio side, and some apartment buildings have nothing outside at all. To bring power out, we add a fresh circuit through a soffit or a shallow lawn trench, switched indoors. A GFCI guards it and each splice sits in a gasketed box, since NOAA puts the area at about 100 nights a year at or below freezing. Inspection Bureau, Inc. (IBI) reviews electrical permits, we pull one when required, and you see the cost first.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Westwood Choose Us for Patio Lighting',

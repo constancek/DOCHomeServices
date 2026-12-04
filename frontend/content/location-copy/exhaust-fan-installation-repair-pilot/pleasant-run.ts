@@ -40,7 +40,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before any quote, a licensed electrician on our crew follows the air from grille to outlet. Fans that deserve saving get repaired. Anything new is wired to code, vented outside and priced before any ceiling gets opened.',
+      'Before any quote, a licensed electrician on our crew follows the air from grille to outlet to see where it stalls. Fans that deserve saving get repaired, and anything new is wired to code, vented outside and priced before any ceiling gets opened.',
     sharedFaqs: [
       {
         q: 'What sets the price of a bathroom fan job in Pleasant Run?',

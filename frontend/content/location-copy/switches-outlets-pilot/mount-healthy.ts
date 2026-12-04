@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'In Mount Healthy, founded in 1817, the typical house went up in 1956, by Census figures, and plenty are older than 1940. Those houses got one receptacle per bedroom and few in the kitchen, so the vacuum and a heater together knock the breaker out. About half the homes are rented, so many of these calls come from landlords. Each job starts with a meter on the receptacle and the panel, and if a reset was the fix, you hear so before any price.',
   emergencyParagraph:
-    'In Mount Healthy, a smoking or scorched receptacle, a switch throwing sparks, a plug welded into its outlet, or a jolt from a lamp needs us today. If you can get to the panel without standing in water, cut that circuit. Flames or smoke mean leaving the house and ringing 911. Most calls get a same-day visit, weekends included.',
+    'In Mount Healthy, a smoking or scorched receptacle, a switch throwing sparks, a plug welded into its outlet, or a jolt from a lamp needs us today. While you wait, cut that circuit at the panel if you can reach it without standing in water, and if there are flames or smoke, leave the house and call 911. Most calls get a same-day visit, weekends included.',
   commonIntro: 'From Compton Road to Harrison Avenue, these four problems make up most of our calls.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Mount Healthy',
-        body: 'GFCIs didn’t exist when most kitchens, baths and basements in this city were wired, so plain receptacles still sit beside many sinks. Code today wants GFCI protection there, and in garages and outdoors too. The device weighs the current on the hot wire against the current on the neutral, and the moment they part ways, it assumes the difference is passing through somebody and drops the power. Water doesn’t trip it; water just opens that path. A USB receptacle in Mount Healthy is a convenience pick, handy on a nightstand or the counter where phones charge.',
+        body: 'GFCIs didn’t exist when most kitchens, baths and basements in this city were wired, so plain receptacles still sit beside many sinks. Code today wants GFCI protection there, and in garages and outdoors too. The device weighs the current on the hot wire against the current on the neutral, and the moment they part ways, it assumes the difference is passing through somebody and drops the power. Water doesn’t trip it; water just opens that path. While we’re updating receptacles in Mount Healthy, a USB receptacle is a convenience pick rather than a safety one, handy on a nightstand or the counter where phones charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mount Healthy',
-        body: 'Begin with the reset buttons. A GFCI on a bathroom wall, down in the basement, in the garage or on the back of the house can quietly cut receptacles in other rooms, so press each one in. In the breaker box, the handle pointing a different way from the others has tripped, so push it all the way off, then on. A switch by the door sometimes runs a dead outlet, so flick it. A USB receptacle or a smart switch would be nice to have, but neither repairs anything. Heat, buzzing, scorching, sparks, or a breaker that won’t hold are your cue to stop and call us.',
+        body: 'Begin with the reset buttons. A GFCI on a bathroom wall, down in the basement, in the garage or on the back of the house can quietly cut receptacles in other rooms, so press each one in. In the breaker box, the handle pointing a different way from the others has tripped, so push it all the way off, then on. A switch by the door sometimes runs a dead outlet, so flick it. Upgrades won’t help with a dead outlet, since a USB receptacle or a smart switch would be nice to have but neither repairs anything. Heat, buzzing, scorching, sparks, or a breaker that won’t hold are your cue to stop and call us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mount Healthy',
@@ -45,7 +45,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price outlet and switch repairs in Mount Healthy?',
-        a: 'Finding the fault comes first, and then you get a flat price to approve. Device count, GFCI or USB versions and any circuit or panel work behind them drive it. When a repair grows into a new circuit or a panel, financing can spread the bill.',
+        a: 'Finding the fault comes first, because the price depends on what is behind the cover plate, and then you get a flat price to approve. The number of devices, whether you want GFCI or USB versions, and any circuit or panel work behind them drive it. When a repair grows into a new circuit or a panel, financing can spread the bill.',
       },
       {
         q: 'What makes a GFCI different from a regular outlet?',
@@ -53,7 +53,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Can I install a three-prong outlet myself in Mount Healthy?',
-        a: 'A three-prong receptacle only protects you if a real ground sits behind it, and older circuits often lack one. A licensed electrician tests for the ground, checks the circuit and follows code, rewiring it where no ground exists, so the third slot means something.',
+        a: 'It’s a job for a licensed electrician, because a three-prong receptacle only protects you if a real ground sits behind it, and older circuits often lack one. The electrician tests for the ground, checks the circuit and follows code, rewiring it where no ground exists, so the third slot means something.',
       },
     ],
   },

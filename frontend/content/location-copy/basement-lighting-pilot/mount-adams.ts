@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mount Adams',
-        body: 'Old brick and rubble walls wick ground moisture, so fixtures near them must carry a damp rating, and that circuit may need GFCI protection. Plenty of doubles here run both units’ basement lights off one tired breaker. We open the panel, judge the load, add a dedicated circuit if needed and quote it separately. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, and we pull the permit where one is needed.',
+        body: 'Old brick and rubble walls wick ground moisture, so fixtures near them must carry a damp rating, and that circuit may need GFCI protection. Plenty of doubles here run both units’ basement lights off one tired breaker, so we open the panel, judge the load, add a dedicated circuit if needed and quote it separately. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical work, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Mount Adams Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'How long are electricians usually in the basement for a lighting job in Mount Adams?',
-        a: 'Most installs are done within a day, depending on the number of fixtures and the layout. Bare joists move fastest. A plaster or drywall ceiling means working above it or cutting access, which slows things, and a new run from the panel stretches it further.',
+        a: 'Most installs are done within a day, depending on the number of fixtures and the layout. Bare joists move fastest, while a plaster or drywall ceiling means working above it or cutting access, which slows things, and a new run from the panel stretches it further.',
       },
       {
         q: 'Will better basement light raise the sale price of a house in Mount Adams?',

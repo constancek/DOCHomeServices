@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Houses in Loveland are newer than people expect, so outlet calls here lean toward upgrades. Census figures put the median build at 1985, and well over half went up after 1980. Those houses often need GFCI protection in a finished basement, sturdier outdoor outlets or a dedicated home office circuit. The few older places downtown still have rooms short on outlets. We start by testing the device, its wiring and the breaker box, tell you if a reset was enough, and settle the price before work starts.',
   emergencyParagraph:
-    'Shocks from a switch plate, an outlet that’s smoking or scorched, and a breaker that snaps off the moment you reset it are today problems, not next-week ones. Shut that circuit off if the panel is safe to reach and dry. With smoke or fire, get out and dial 911. We reach most calls same day, weekends included.',
+    'Shocks from a switch plate, an outlet that’s smoking or scorched, and a breaker that snaps off the moment you reset it are today problems, not next-week ones, because each points to heat or a fault in the wiring behind the wall. If the panel is dry and safe to reach, shut that circuit off. With smoke or fire, get out and dial 911. In Loveland, we reach most calls the same day, weekends included.',
   commonIntro: 'Here is what usually brings us to a house in Loveland:',
   localFaqs: [
     {
@@ -36,7 +36,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Loveland',
-        body: 'We look over the breaker box and the cable before any new outlet goes in. Plenty of boxes in Loveland still have open slots, but some are full, and older wiring downtown can struggle with modern loads. When that’s what we find, Electrical Panel Replacement or Home Rewiring is quoted beside the outlet work as a separate choice. Everything meets code, and we pull the permit and book the inspection when one is needed.',
+        body: 'We look over the breaker box and the cable before any new outlet goes in, because an outlet is only as sound as what feeds it. Plenty of boxes in Loveland still have open slots, but some are full, and older wiring downtown can struggle with modern loads. When that’s what we find, Electrical Panel Replacement or Home Rewiring is quoted beside the outlet work as a separate choice. Whichever you pick, everything meets code, and we pull the permit and book the inspection when one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Switches and Outlets',

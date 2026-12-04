@@ -8,7 +8,7 @@ export const forestPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I own a few rental houses in Forest Park, so is surge protection worth it?',
-      a: 'For a rental with central air and a newer furnace, often it is, because one bad surge can mean two repair bills and a tenant without heat. Ohio law (ORC 5321.04) requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases. Each house gets its own price.',
+      a: 'For a rental with central air and a newer furnace, often it is, because one bad surge can mean two repair bills and a tenant without heat. Ohio law (ORC 5321.04) also requires landlords to keep supplied electrical fixtures in good and safe working order, so a fried furnace board becomes your problem to fix. Our part is installing the surge protection rather than advising on leases, and each house gets its own price.',
     },
     {
       q: 'As a renter in Forest Park, can I book a surge protector without the landlord?',
@@ -31,11 +31,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Forest Park',
-        body: 'Nearly half the households in Forest Park rent, and a tenant whose valuables come down to a television and a laptop rarely needs more than a sturdy power strip under each. Owners see the value of a panel unit once a house holds central air, a furnace, touchpad appliances and a heap of connected equipment, though the strips should remain behind the TV as a second line. Breakers that trip often or lights that flutter might be a wiring or panel fault rather than surges, and we rule that out first. An old strip that soaked up a big hit may be dead.',
+        body: 'Nearly half the households in Forest Park rent, and a tenant whose valuables come down to a television and a laptop rarely needs more than a sturdy power strip under each. Owners see the value of a panel unit once a house holds central air, a furnace, touchpad appliances and a heap of connected equipment, though the strips should remain behind the TV as a second line, and they deserve a look, because an old strip that soaked up a big hit may be dead. Breakers that trip often or lights that flutter might be a wiring or panel fault rather than surges, and we rule that out first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Forest Park',
-        body: 'Your breaker box needs a spare slot and a spot close to the incoming service for the surge unit. A panel that’s crowded or failing gets Electrical Panel Replacement first, if you want to go that way. Code and the maker’s instructions guide the install. In Forest Park, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we take care of the filing and the visit.',
+        body: 'Your breaker box needs a spare slot and a spot close to the incoming service for the surge unit, so the panel gets a look before anything else. A panel that’s crowded or failing gets Electrical Panel Replacement first, if you want to go that way. Once there is room, code and the maker’s instructions guide the install. In Forest Park, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we take care of the filing and the visit.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Forest Park Choose Us for Surge Protection',

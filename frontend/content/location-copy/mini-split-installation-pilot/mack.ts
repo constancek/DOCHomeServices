@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mack',
-        body: 'Most jobs in Mack are one or two rooms. The bonus room alone gets single-zone, one head on its own outdoor unit; bonus room plus lower level can share a multi-zone outdoor unit. We figure each room’s load separately, because the room over the garage takes more summer heat than the basement, and an oversized head would leave that basement clammy. Heads go near the ceiling. The outdoor unit sits on a level pad or on a bracket, with lines and drain tucked into a cover down the siding. A dedicated circuit is standard, and Duke Energy gets a call only when the electric service has to grow.',
+        body: 'Most jobs in Mack are one or two rooms. The bonus room alone gets single-zone, one head on its own outdoor unit, while bonus room plus lower level can share a multi-zone outdoor unit. Either way we figure each room’s load separately, because the room over the garage takes more summer heat than the basement, and an oversized head would leave that basement clammy. Heads go near the ceiling, and the outdoor unit sits on a level pad or on a bracket, with lines and drain tucked into a cover down the siding. A dedicated circuit is standard, and Duke Energy gets a call only when the electric service has to grow.',
       },
       {
         title: 'Financing a Mini-Split in Mack',
@@ -40,7 +40,7 @@ export const mack: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We spend much of our time on the west side cooling the one room central air misses. Technicians are licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
+      'We spend much of our time on the west side cooling the one room central air misses, which is the job a mini-split does best. Technicians are licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a mini-split installation cost in Mack?',

@@ -4,13 +4,13 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'Detached houses make up 92.6% of the housing in New Miami, Census figures show, and the median one was built in 1960. Gas heats about four homes in five, so a ductless system here rarely carries the whole house. It goes in for the upstairs bedroom that bakes, a back add-on or a closed-in porch. Landlords own 37.3% of homes and make the call on those. Our technician pins the trouble on a specific part and names the cost before unscrewing anything.',
   emergencyParagraph:
-    'On about 21 days a year the airport hits 90F, the National Weather Service says, and the upstairs room gets the worst of it. A grandparent, a newborn or anyone sick shouldn’t sleep there without cooling. We get to most calls the same day, Saturdays and Sundays too. Water pouring from the head means power it down.',
+    'On about 21 days a year the airport hits 90F, the National Weather Service says, and when a mini-split quits, the upstairs room gets the worst of that heat. A grandparent, a newborn or anyone sick shouldn’t sleep there without cooling, so we get to most calls the same day, Saturdays and Sundays too. If water is pouring from the indoor head while you wait for us, power the unit down.',
   commonIntro:
     'In New Miami, most of our ductless repairs involve one room of an older house, and these four come up again and again.',
   localFaqs: [
     {
       q: 'Why won’t my mini-split restart after the power comes back in New Miami?',
-      a: 'The electronics in a head can lock up when power drops and returns. Duke Energy serves the village, and one outage alone left 2,392 customers around New Miami in the dark. Leave the system off at its breaker for a little while, then turn it back on. A head that still won’t wake up is our job.',
+      a: 'Most often the electronics in the head have locked up, which can happen when power drops and returns. Duke Energy serves the village, and one outage alone left 2,392 customers around New Miami in the dark, so a stuck head after the lights come back is no surprise. Leave the system off at its breaker for a little while, then turn it back on so the board can start fresh. A head that still won’t wake up is our job.',
     },
     {
       q: 'Does my landlord in New Miami have to fix my mini-split?',
@@ -29,7 +29,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A lot of calls end on the phone. A remote showing the fan icon, or one with flat batteries, leaves a good system blowing nothing useful, so sort that first. Then check the two places power can stop, the breaker in your panel and the pull-out block in the box beside the outdoor unit. Lift the head’s front cover, slide the screens out, rinse them in the sink and let them dry. Kick leaves and grass clippings away from the outdoor coil. If nothing changes, or you find water, frost or a code that won’t clear, book us. The technician decodes it, prices it and retests the room.',
+        body: 'A lot of calls end on the phone. A remote showing the fan icon, or one with flat batteries, leaves a good system blowing nothing useful, so sort that first. Then check the two places power can stop, the breaker in your panel and the pull-out block in the box beside the outdoor unit. After that, lift the head’s front cover, slide the screens out, rinse them in the sink and let them dry, and kick leaves and grass clippings away from the outdoor coil while you’re at it. If nothing changes, or you find water, frost or a code that won’t clear, book us, and the technician decodes it, prices it and retests the room.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in New Miami',

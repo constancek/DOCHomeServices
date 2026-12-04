@@ -31,11 +31,11 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mount Repose',
-        body: 'Renting here, or owning nothing fancier than a television and a laptop, may mean a pair of well-made outlet strips is all you want, and we won’t argue. The whole-home unit is worth a quote when the house runs central air, a furnace or heat pump, appliances with control boards and a crowd of connected devices, and the strips stay behind the TV and computers. One caution first. Lights that flicker or breakers that trip a lot often trace back to a loose wire or a tired panel, and that gets looked at before any surge talk. A strip that has eaten a large surge may be used up.',
+        body: 'Renting here, or owning nothing fancier than a television and a laptop, may mean a pair of well-made outlet strips is all you want, and we won’t argue. The whole-home unit is worth a quote when the house runs central air, a furnace or heat pump, appliances with control boards and a crowd of connected devices, and the strips stay behind the TV and computers. One caution first. Lights that flicker or breakers that trip a lot often trace back to a loose wire or a tired panel, and that gets looked at before any surge talk. Whichever setup you end up with, a strip that has eaten a large surge may be used up.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mount Repose',
-        body: 'The protector needs an empty space in the box and a mounting position close to the main breaker. If your panel has neither, or is near the end of its working life, Electrical Panel Replacement gets priced as a job of its own and you decide whether to do it. We follow code and the instructions that come with the unit, then test it. Filing for the permit and meeting the inspector are on us.',
+        body: 'The protector needs an empty space in the box and a mounting position close to the main breaker. If your panel has neither, or is near the end of its working life, Electrical Panel Replacement gets priced as a job of its own and you decide whether to do it. Where the panel is ready, we install the unit following code and the instructions that come with it, then test it. Filing for the permit and meeting the inspector are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a surge protector priced for a house in Mount Repose?',
-        a: 'You get a single fixed figure once we’ve looked inside the panel. The way it’s laid out, and where the protector has to go, set the amount. Nothing happens until you’ve said yes, and homeowners who qualify can finance it instead of paying all at once.',
+        a: 'You get a single fixed figure once we’ve looked inside the panel, since the way it’s laid out and where the protector has to go set the amount. Nothing happens until you’ve said yes, and homeowners who qualify can finance it instead of paying all at once.',
       },
       {
         q: 'Does a whole-home surge protector protect everything in my house?',

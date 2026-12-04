@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'Fort Wright is mostly houses built between the 1950s and the 1990s, with a median of 1974 by Census figures and 70.7% owner-occupied. A mini-split in one of those houses usually handles a space the furnace ducts shortchange, like a bonus room, a walkout basement or a sunroom on the back. Many lots slope, so the condenser often sits on a pad cut into the hill or on a wall bracket. We trace the fault, show you what failed, and you sign off on the cost before we fix it.',
   emergencyParagraph:
-    'Around 21 days a year reach 90F or worse, per National Weather Service climate data, and a walkout bedroom with a dead head turns muggy fast. Seniors, toddlers and anyone ill feel it soonest. Water spreading across the floor, or a breaker that keeps popping, means cut its power. Same-day visits are the norm, weekends too.',
+    'Around 21 days a year reach 90F or worse, per National Weather Service climate data, and on those days a walkout bedroom with a dead head turns muggy fast, with seniors, toddlers and anyone ill feeling it soonest. If water is spreading across the floor or a breaker keeps popping, cut the unit’s power and leave it off. Same-day visits are the norm, weekends too.',
   commonIntro:
     'Up and down the slopes of Fort Wright, ductless owners tend to phone us about the following.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my mini-split in Fort Wright?',
-        a: 'Keep a healthy system going by fixing the one piece that broke. Compressor trouble, a coil leak or a technician on your doorstep every season mean you should see a replacement number too. The data tag on the outdoor unit shows the install date. Both figures land in front of you.',
+        a: 'Keep a healthy system going by fixing the one piece that broke. Compressor trouble, a coil leak or a technician on your doorstep every season are signs you should see a replacement number too, and the data tag on the outdoor unit shows the install date to weigh against it. Both figures land in front of you.',
       },
       {
         q: 'What causes a ductless head to drip or blow warm in Fort Wright?',

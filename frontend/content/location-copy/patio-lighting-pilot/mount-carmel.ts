@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Carmel',
-        body: 'When the only receptacle sits on the wrong wall, we bring a fresh circuit through the rim joist or a soffit, switched indoors. A slab out in the lawn may need a shallow run under the sod. GFCI protects every outdoor circuit, and splices sit in weatherproof boxes. NOAA tallies about 100 nights a year at or below freezing, and tape fails under that. The run is priced before work starts.',
+        body: 'When the only receptacle sits on the wrong wall, we bring a fresh circuit through the rim joist or a soffit, switched indoors, and a slab out in the lawn may need a shallow run under the sod. Every outdoor circuit gets GFCI protection, and splices sit in weatherproof boxes rather than under tape, because NOAA tallies about 100 nights a year at or below freezing, and tape fails under that. The run is priced before work starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Patio Lighting',

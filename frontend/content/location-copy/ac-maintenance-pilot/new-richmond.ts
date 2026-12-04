@@ -12,7 +12,7 @@ export const newRichmond: LocationServiceCopy = {
     },
     {
       q: 'Does a newer house in New Richmond need a yearly AC tune-up?',
-      a: 'Not always. One serviced inside the past year that still runs normally can wait. If no one can say when it was last checked, or its drain has never been flushed, book it. Equipment installed after 2000 still gathers grime on the coil and slime in the drain the way an older one does.',
+      a: 'Not always. One serviced inside the past year that still runs normally can wait. Newer doesn’t mean clean, though, because equipment installed after 2000 still gathers grime on the coil and slime in the drain the way an older one does, so if no one can say when it was last checked, or its drain has never been flushed, book it.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in New Richmond',
-        body: 'The visit opens at the filter, and a dirty one is swapped. The indoor coil gets a look, and its condensate line and pan are cleared so summer water has somewhere to go. Out back, the condenser coil is rinsed and the grass and leaves raked away from its base. Refrigerant pressures are read, and a short charge points to a leak that we quote as a repair, not a refill. Then come the capacitor, contactor and wiring, blower airflow, the thermostat and a complete cooling cycle. Houses built since the 1980s usually give easy access to both halves. You okay any part before it goes in.',
+        body: 'The visit opens at the filter, and a dirty one is swapped. Next the indoor coil gets a look, and its condensate line and pan are cleared so summer water has somewhere to go. Out back, the condenser coil is rinsed and the grass and leaves raked away from its base so air moves freely across it. With both halves clean, refrigerant pressures are read, and a short charge points to a leak that we quote as a repair, not a refill. Then come the capacitor, contactor and wiring, blower airflow, the thermostat and a complete cooling cycle. Houses built since the 1980s usually give easy access to both halves, which keeps the visit straightforward. You okay any part before it goes in.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const newRichmond: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in New Richmond Book AC Maintenance With Us',
     whyParagraph:
-      'Newer systems and heat pumps fill much of our spring calendar along this stretch of river. Each technician is licensed and insured, every employee passed a background check and drug test, and you okay the flat price before anything starts.',
+      'Newer systems and heat pumps fill much of our spring calendar along this stretch of river, and the people who service them are vetted before they reach your door. Each technician is licensed and insured, every employee passed a background check and drug test, and you okay the flat price before anything starts.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced in New Richmond?',

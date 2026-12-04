@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Plaster and lath ceilings are what we plan for first on fan jobs in Williamsburg. The village dates to 1796, and by Census count over a quarter of its houses were standing before 1940. An old ceiling light usually sits on a shallow box hung for a lamp, and many bedrooms there never had a fan. Renters fill under two homes in five. We look at that box first, tell you if a snugged bracket is all it takes, and fix the price before the old fixture drops.',
+    'Plaster and lath ceilings are what we plan for first on fan jobs in Williamsburg. The village dates to 1796, and by Census count over a quarter of its houses were standing before 1940. In those houses an old ceiling light usually sits on a shallow box hung for a lamp, not a spinning fan, and many bedrooms there never had a fan at all. Renters fill under two homes in five, so some jobs start with a landlord. We look at that box first, tell you if a snugged bracket is all it takes, and fix the price before the old fixture drops.',
   commonIntro:
     'Fans in Williamsburg tend to fail in a few familiar ways, especially in the older houses:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Williamsburg. Can a ceiling fan go in?',
-      a: 'It can, with the owner’s go-ahead, and the landlord schedules us because the fan becomes part of the house. Under ORC 5321.04 (A)(4), an Ohio landlord who provides a light or fan has to keep it safe and working. We put up fans and leave the lease to the two of you. Swapping the remote’s battery is your call.',
+      a: 'It can, with the owner’s go-ahead, and the landlord schedules us because the fan becomes part of the house. Under ORC 5321.04 (A)(4), an Ohio landlord who provides a light or fan has to keep it safe and working, which is why the owner makes the call. We put up fans and leave the lease to the two of you, though swapping the remote’s battery stays your call.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Williamsburg',
-        body: 'In Williamsburg, the older houses often have small bedrooms with ordinary ceiling heights, and a compact fan suits them, tucked close to the ceiling with a flush mount if the room feels low. A few front parlors have taller ceilings, and a down rod brings the blades into reach. Newer houses tend to have bigger living rooms that can take a wider blade span. Keep a room’s only ceiling light by buying a fan with a light kit. Porches need a weather-rated fan, and the higher airflow rating marks the fan that moves more air.',
+        body: 'In Williamsburg, the older houses often have small bedrooms with ordinary ceiling heights, and a compact fan suits them, tucked close to the ceiling with a flush mount if the room feels low. A few front parlors have taller ceilings, and a down rod brings the blades into reach there. Newer houses tend to have bigger living rooms that can take a wider blade span. Whatever the room, if its ceiling light is the only one it has, buy a fan with a light kit so you keep it. Porches need a weather-rated fan, and when you compare cartons, the higher airflow rating marks the fan that moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Williamsburg',
-        body: 'Owners here sort out plenty of fan complaints themselves. A wobble usually traces to blade screws or a bracket that has crept loose, so snug those, then stick a weight from the balancing kit on one blade at a time until it settles. Weak remotes often revive with a battery. A dead fan may just be off at the pull chain or the wall switch. Reversing for the season takes one slide on the housing. Our part starts with any box not rated for a fan, new wire or a new switch, a high or slanted ceiling, and motors that hum, overheat or flicker the lights.',
+        body: 'Owners here sort out plenty of fan complaints themselves. A wobble usually traces to blade screws or a bracket that has crept loose, so snug those, then stick a weight from the balancing kit on one blade at a time until it settles. Weak remotes often revive with a fresh battery, a dead fan may just be off at the pull chain or the wall switch, and reversing it for the season takes one slide on the housing. Our part starts where those fixes stop: a box not rated for a fan, new wire or a new switch, a high or slanted ceiling, and motors that hum, overheat or flicker the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Williamsburg',

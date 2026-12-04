@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'John Nolen drew up Mariemont in the 1920s for a world without air conditioning, and Census figures put the median house at 1945. Cooling arrived later, snaked through closets and attics, with condensers tucked into whatever corner a compact yard allowed. Some houses never got ducts; for those, new ducts and a ductless system get priced side by side. The attached rows and apartment buildings are tighter still, and in rentals the owner decides. You approve the figure before we begin, and we say so when a repair will do.',
   emergencyParagraph:
-    'A heat wave hits older relatives, newborns and anyone ill or short of breath first, and the National Weather Service records about 21 such days a year at 90F or above. Mention it on the call if one of them is home in Mariemont. With the unit stocked, most calls end in a same-day changeout, weekends included.',
+    'A heat wave hits older relatives, newborns and anyone ill or short of breath first, and the National Weather Service records about 21 such days a year at 90F or above. If one of them is home in Mariemont, mention it on the call so we know what the outage means for your household. With the unit stocked, most calls end in a same-day changeout, weekends included.',
   commonIntro:
     'In a village planned around the 1920s, central air was always an afterthought, and these are the signs that the add-on system in Mariemont is spent.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mariemont',
-        body: 'Capacity is set by a heat-gain calculation for your house across a Cincinnati summer; an oversized system short-cycles and leaves the rooms clammy. Ducts squeezed into these old walls get measured and sealed, and where none can reach, a ductless head often does better. The new condenser pairs with the coil and the gas furnace, and its place in a small yard is planned with the village’s review in mind. Any panel or service upgrade gets coordinated with Duke Energy. We take the retired unit away and recover its refrigerant.',
+        body: 'Capacity is set by a heat-gain calculation for your house across a Cincinnati summer, because an oversized system short-cycles and leaves the rooms clammy. The ducts matter just as much: those squeezed into these old walls get measured and sealed, and where none can reach, a ductless head often does better. The new condenser pairs with the coil and the gas furnace, and its place in a small yard is planned with the village’s review in mind. Any panel or service upgrade gets coordinated with Duke Energy, and once the new system is running, we take the retired unit away and recover its refrigerant.',
       },
       {
         title: 'Financing a New AC in Mariemont',
@@ -42,7 +42,7 @@ export const mariemont: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for AC Installation',
     whyParagraph:
-      'Retrofitting cooling into houses that John Nolen’s planners drew without it is most of our installation work in Mariemont. Technicians are licensed, insured and background-checked, you approve one flat price before work, and we’ve been family owned since 1993.',
+      'Retrofitting cooling into houses that John Nolen’s planners drew without it is most of our installation work in Mariemont, and the technicians doing it are licensed, insured and background-checked. You approve one flat price before work starts, from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the cost of a new AC in Mariemont?',

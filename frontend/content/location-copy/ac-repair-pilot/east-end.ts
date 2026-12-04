@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'East End AC work splits in two, since a prewar cottage and a 1990s townhouse can sit a block apart and fail differently. Census figures put more than half the homes before 1940 and most of the rest after 1990, with almost nothing in between. Gas heats most houses, so the older ones usually cool through a coil on the furnace. Many are rented, so tenants should tell the landlord first. Replacing equipment takes a City of Cincinnati mechanical permit, which we handle. We diagnose, then price it.',
+    'AC work in the East End splits in two, since a prewar cottage and a 1990s townhouse can sit a block apart and fail differently. Census figures put more than half the homes before 1940 and most of the rest after 1990, with almost nothing in between. Gas heats most houses, so the older ones usually cool through a coil sitting on the furnace. Many homes are rented, and tenants should tell the landlord before calling us. Replacing equipment takes a City of Cincinnati mechanical permit, which we handle, but every job starts the same way: we diagnose the fault, then price the fix.',
   emergencyParagraph:
-    'Rowhouses and riverfront apartments trap warmth upstairs, and the National Weather Service tallies around 21 days per year at 90 degrees or hotter near Cincinnati. Infants and elderly neighbors suffer earliest once the cooling dies. Our technicians fix furnace coils and heat pumps alike, and most urgent East End calls get a visit that day, Saturday or Sunday too.',
+    'Rowhouses and riverfront apartments trap warmth upstairs, and the National Weather Service tallies around 21 days per year at 90 degrees or hotter near Cincinnati, so infants and elderly neighbors suffer earliest once the cooling dies. Our technicians fix furnace coils and heat pumps alike, and most urgent calls in the East End get a visit that day, Saturday or Sunday too.',
   commonIntro:
     'East End homes are either prewar or built since 1990, with little in between, and their cooling faults fall into the same two groups:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some warm days need no visit at all. Fit a clean filter, make sure the thermostat calls for cooling and flip a tripped breaker back on one time. Cold air afterward means you can stop there. In an older East End basement, also see whether the condensate hose still reaches the floor drain. Send for a technician when the outdoor fan stalls while the compressor hums. Ice on the fatter copper pipe, or a breaker that won’t hold, means the same. We inspect both halves of the system, explain the failure and give one flat figure. Work begins once you approve, and we measure supply air when finished.',
+        body: 'Some warm days need no visit at all. Fit a clean filter, make sure the thermostat calls for cooling and flip a tripped breaker back on one time, and if cold air comes back afterward, you can stop there. In an older basement in the East End, also see whether the condensate hose still reaches the floor drain. Send for a technician when the outdoor fan stalls while the compressor hums, when ice forms on the fatter copper pipe, or when a breaker won’t hold. We inspect both halves of the system, explain the failure and give one flat figure. Work begins once you approve, and we measure supply air when finished.',
       },
       {
         title: 'Repair or Replace Your AC in East End?',
@@ -38,7 +38,7 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why East End Homeowners Call Us',
     whyParagraph:
-      'East End homes range from prewar cottages on gas heat to 1990s townhouses, and our licensed technicians work on both. Every repair has a flat price you accept beforehand, and Saturday work costs the same as Tuesday.',
+      'Homes in the East End range from prewar cottages on gas heat to 1990s townhouses, and our licensed technicians work on both. Every repair has a flat price you accept beforehand, and Saturday work costs the same as Tuesday.',
     sharedFaqs: [
       {
         q: 'How much should East End AC repair cost?',

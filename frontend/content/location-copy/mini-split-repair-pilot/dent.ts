@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Dent is mostly newer housing. Census figures put the median home at 1995, and about a quarter of homes are in condo or apartment buildings of five or more units. The ductless heads we service here sit in bonus rooms, garages turned into gyms or offices, and sunrooms added to houses built since the 1990s. Condo outdoor units often share a patio or a wall with the neighbors. The price comes before the work, and it’s a flat one.',
+    'Dent is mostly newer housing. Census figures put the median home at 1995, and about a quarter of homes are in condo or apartment buildings of five or more units. The ductless heads we service here sit in bonus rooms, garages turned into gyms or offices, and sunrooms added to houses built since the 1990s, while condo outdoor units often share a patio or a wall with the neighbors, which shapes how we reach them. Whichever setup you have, the price is a flat one and comes before the work.',
   emergencyParagraph:
-    'Bonus rooms over garages bake when it hits 90F, which the National Weather Service says happens about 21 days a year. If the head in one quits with a baby, an older relative or someone short of breath inside, call. Spilling water, a burning smell or a repeat trip means switch the breaker off. Most calls are same-day, weekends too.',
+    'Bonus rooms over garages bake when it hits 90F, which the National Weather Service says happens about 21 days a year. If the head in one quits with a baby, an older relative or someone short of breath inside, call rather than wait it out. While you wait for us, spilling water, a burning smell or a repeat trip means you should switch the breaker off. Most calls are same-day, weekends too.',
   commonIntro:
     'Newer houses and condos make up most of this work, usually one head in a room the central system leaves uneven. Four repairs fill most of our tickets here:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const dent: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Houses, townhomes and condos across Green Township are where we do this work. Every technician passes a background check and a drug test, you approve a flat rate first, and weekend visits cost no more.',
+      'We repair mini-splits in houses, townhomes and condos across Green Township, including those in Dent. Every technician who comes to your door passes a background check and a drug test, you approve a flat rate before any work starts, and a weekend visit costs no more than a weekday one.',
     sharedFaqs: [
       {
         q: 'What will mini-split repair cost in Dent?',

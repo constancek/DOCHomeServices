@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'White Oak grew up in the postwar decades: Census figures give a median build year of 1968, with 66.4% of homes from 1940 through 1979. A tank in one of those houses usually stands near the furnace, on an old flue run and a brass or plastic drain valve that’s rarely been cracked open. Then there’s the 19.2% of homes in buildings of five or more units, closet heaters a landlord schedules. Either kind gets a flat quote up front, and a frank word if it isn’t worth the visit.',
+    'White Oak grew up in the postwar decades: Census figures give a median build year of 1968, with 66.4% of homes from 1940 through 1979. A tank in one of those houses usually stands near the furnace, on an old flue run and a brass or plastic drain valve that’s rarely been cracked open. The other group is the 19.2% of homes in buildings of five or more units, where the heater sits in a closet and a landlord schedules the work. Either kind gets a flat quote up front, and a frank word if it isn’t worth the visit.',
   commonIntro:
     'On both the Green and Colerain sides of White Oak, a tank asking for service usually shows it like this:',
   localFaqs: [
     {
       q: 'My apartment in White Oak has its own water heater. Can I schedule the maintenance?',
-      a: 'The owner, your landlord, does the scheduling. Write to them if it’s rumbling or running short. Ohio’s ORC 5321.04 requires landlords to keep the appliances they supply in good and safe working order, and to furnish reasonable hot water. We service water heaters, not leases, and building owners in White Oak can hand us a list of units.',
+      a: 'The owner, your landlord, does the scheduling, so write to them if it’s rumbling or running short. Ohio’s ORC 5321.04 requires landlords to keep the appliances they supply in good and safe working order, and to furnish reasonable hot water. We service water heaters, not leases, and building owners in White Oak can hand us a list of units to cover in one round.',
     },
     {
       q: 'White Oak is split between Green and Colerain townships. Does that change anything?',
@@ -27,7 +27,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in White Oak',
-        body: 'Most of the visit goes to the drain-down. Dissolved minerals fall out of heated water and heap on the tank bottom, so the burner or lower element is warming through a layer of grit; that’s the growl. The anode rod, built to corrode on purpose and spare the tank, gets pulled, and if it’s down to bare wire we price a new one. We lift the relief valve and check its discharge line. Gas: burner, pilot, venting, connector. Electric: elements, thermostats. A 1960s install also gets its shutoff worked and supply lines inspected. Every repair is quoted first; without your yes, nothing changes.',
+        body: 'Most of the visit goes to the drain-down. Dissolved minerals fall out of heated water and heap on the tank bottom, so the burner or lower element is warming through a layer of grit, and that’s the growl you hear. The anode rod, built to corrode on purpose and spare the tank, gets pulled, and if it’s down to bare wire we price a new one. We lift the relief valve and check its discharge line. On a gas heater we check the burner, pilot, venting and connector, and on an electric one the elements and thermostats. A 1960s install also gets its shutoff worked and supply lines inspected. Every repair is quoted first, and without your yes, nothing changes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in White Oak',
-        body: 'Gas service is common in White Oak, which is why a tank visit usually takes in the burner, the pilot and the draft at the flue. Electric tanks trade those checks for an element and thermostat test. A tankless heater is descaled: valves closed, a pump pushes cleaning solution through the heat exchanger, then the inlet filter is pulled and rinsed. Tankless as an upgrade only comes up when a tank is already headed out.',
+        body: 'Gas service is common in White Oak, which is why a tank visit usually takes in the burner, the pilot and the draft at the flue. Electric tanks trade those checks for an element and thermostat test. A tankless heater gets descaled instead: valves closed, a pump pushes cleaning solution through the heat exchanger, then the inlet filter is pulled and rinsed. We only raise tankless as an upgrade when a tank is already headed out, not on a routine service visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Book Water Heater Maintenance With Us',

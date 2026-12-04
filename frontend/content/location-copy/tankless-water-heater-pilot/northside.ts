@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'Most houses we see in Northside are single-family and older: 57.3% were built in 1939 or earlier, Census figures show, with another third from 1940 to 1979. Going tankless in one of those usually means a gas pipe sized up from the meter and a new sidewall vent, because the furnace keeps the chimney. The basement wall is normally solid for mounting. Mid-century houses up Hamilton Avenue tend to be easier. Your price is settled before we start.',
+    'Most houses we see in Northside are single-family and older; 57.3% were built in 1939 or earlier, Census figures show, with another third from 1940 to 1979. In one of those, going tankless usually means sizing up the gas pipe from the meter and cutting a new sidewall vent, because the furnace keeps the chimney. Mounting is rarely the hard part, since the basement wall is normally solid. Mid-century houses up Hamilton Avenue tend to go easier, and your price is settled before we start.',
   emergencyParagraph:
-    'With a leaking unit, shut the valve on its cold supply first, then the gas or breaker. Gas odor in the house means everybody out, hands off switches, and a call to Duke Energy from the sidewalk. Carbon monoxide alarm: the same. Infants, grandparents and anyone sick need hot water back soonest. Same day on most calls, weekends included.',
+    'With a leaking unit, shut the valve on its cold supply first, then the gas or breaker. A gas odor in the house sends everybody out with hands off switches, and someone calls Duke Energy from the sidewalk; a carbon monoxide alarm gets the same response. Infants, grandparents and anyone sick need hot water back soonest, and most calls get us there the same day, weekends included.',
   commonIntro:
     'In Northside, these are the jobs that usually bring a tankless call:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Northside',
-        body: 'Most of the switches we quote in Northside are gas, since gas service is common here. The burner or elements only run while water is moving through, so there’s no stored load to use up, and the heater fixes to a wall. What we measure: hot water drawn at the busiest hour, whether the meter line can carry the extra load, and where a new sidewall vent can go. A healthy tank in a small house, or a long new line and vent for a modest gain, means stay with a tank. The city’s Department of Buildings & Inspections permits it; financing comes with a quick credit answer.',
+        body: 'Most of the switches we quote in Northside are gas, since gas service is common here. The burner or elements run only while water moves through, so no stored load gets used up, and the heater fixes to a wall. We measure hot water drawn at the busiest hour, whether the meter line can carry the extra load, and where a new sidewall vent can go. Stay with a tank if you have a healthy one in a small house, or if a long new line and vent would bring only a modest gain. The city’s Department of Buildings & Inspections permits the work, and financing comes with a quick credit answer.',
       },
       {
         title: 'Tankless Water Heater Repair in Northside, and When You Don’t Need It',
-        body: 'Plenty of no-heat calls in Northside end at the breaker box or the gas handle under the unit. Even a gas-fired tankless heater stops without household current, so an outage or a tripped receptacle leaves it cold. When flow drops off, unscrew the screen at the cold water connection and rinse it. A trickle from a faucet may not start the burner, and a quick cold blip between back-to-back showers is expected. We should see it for a code that returns after a reset, temperatures that swing, a shutdown mid-shower, a failed igniter or flame rod, scale inside, or a wet valve. Repair and replacement are priced side by side.',
+        body: 'Plenty of no-heat calls in Northside end at the breaker box or the gas handle under the unit. A gas-fired tankless heater still stops without household current, so an outage or a tripped receptacle leaves it cold. When flow drops off, unscrew the screen at the cold water connection and rinse it. A trickle from a faucet may not start the burner, and a quick cold blip between back-to-back showers is expected. We should see the heater for a code that returns after a reset, temperatures that swing, a shutdown mid-shower, a failed igniter or flame rod, scale inside, or a wet valve. You get repair and replacement prices side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Northside',
@@ -42,7 +42,7 @@ export const northside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Brick basements on the old streets and mid-century houses up Hamilton Avenue make up most of our tankless work in Northside. No overtime fees, and when something isn’t right, we make it right, or you don’t pay.',
+      'Brick basements on the old streets and mid-century houses up Hamilton Avenue make up most of our tankless work in Northside. We don’t add overtime fees, and if something isn’t right, we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a tankless water heater priced in Northside?',

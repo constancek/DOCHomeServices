@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'On the hill in Mount Adams, the panel sets the terms for any surge device. Half the housing went up in 1939 or earlier, Census figures show, and doubles and small apartment buildings outnumber detached houses. A box from that era is often cramped or out of slots, so we find where a protector could mount before talking price. Two in three homes are rented. If a strip behind the TV covers what matters, we’ll say it, and any quote comes as a fixed number before we start.',
+    'On the hill in Mount Adams, the panel sets the terms for any surge device. Half the housing went up in 1939 or earlier, Census figures show, and doubles and small apartment buildings outnumber detached houses. A box from that era is often cramped or out of slots, so we find where a protector could mount before talking price. With two in three homes rented, that conversation is often with the building owner. If a strip behind the TV covers what matters, we’ll say it, and any quote comes as a fixed number before we start.',
   commonIntro:
     'Up and down the hill in Mount Adams, these are what tend to send building owners and tenants our way.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mount Adams',
-        body: 'Plenty of tenants on the hill own a television, a laptop and a phone, and a well-made strip at each spot does the job without an electrician. We tell people that. The panel unit pays its way where the building has central air, a furnace, appliances run by electronics and a pile of connected gadgets, and even there we’d keep strips on the computer and TV for what slips through from inside. Do two quick checks first. Lights that waver or a breaker that keeps dropping can come from a loose wire, which we’d chase before selling surge gear. A strip that swallowed one big hit may be spent.',
+        body: 'Plenty of tenants on the hill own a television, a laptop and a phone, and a well-made strip at each spot does the job without an electrician, which we tell people plainly. The panel unit pays its way where the building has central air, a furnace, appliances run by electronics and a pile of connected gadgets, and even there we’d keep strips on the computer and TV for what slips through from inside. Before buying either, do two quick checks. Lights that waver or a breaker that keeps dropping can come from a loose wire, which we’d chase before selling surge gear, and a strip that swallowed one big hit may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mount Adams',
-        body: 'Before anything is ordered, we open the box and look for a free slot near where the service lands. Some boxes on the hill have none left, and some are tired enough to replace. That becomes a separate Electrical Panel Replacement quote, your call either way. The protector is wired to the electrical code and the maker’s install sheet. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for the city, and we deal with them.',
+        body: 'Before anything is ordered, we open the box and look for a free slot near where the service lands. Some boxes on the hill have none left, and some are tired enough to replace, in which case that becomes a separate Electrical Panel Replacement quote, your call either way. Once there’s a place for it, the protector is wired to the electrical code and the maker’s install sheet. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for the city, and we deal with them on your behalf.',
       },
     ],
     whyTitle: 'Why Residents and Building Owners in Mount Adams Choose Us for Surge Protection',

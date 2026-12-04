@@ -52,7 +52,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'How do landscape lights survive winter in Hamilton?',
-        a: 'They last when the joints stay dry. Bare twist-on connectors in wet soil corrode in a season or two, and a transformer in the path of shoveled snow fails early. We use gel-sealed joints, cable meant for burial and fixtures rated for wet locations. NOAA records January lows near 23°F at the regional airport.',
+        a: 'They last when the joints stay dry. Winter is hard on buried wiring here, with NOAA recording January lows near 23°F at the regional airport, and bare twist-on connectors in wet soil corrode in a season or two, while a transformer in the path of shoveled snow fails early. We use gel-sealed joints, cable meant for burial and fixtures rated for wet locations.',
       },
     ],
   },

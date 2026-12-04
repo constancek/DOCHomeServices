@@ -12,7 +12,7 @@ export const fortThomas: LocationServiceCopy = {
     },
     {
       q: 'Do you need a permit to hang a ceiling fan in Fort Thomas?',
-      a: 'Where a permit is required, we pull it. In Fort Thomas, electrical permits come from the city’s General Services Department. Most fan swaps are simple, but adding a new circuit or switch is more involved, so we tell you what applies when we quote.',
+      a: 'Where a permit is required, we pull it, and in Fort Thomas, the city’s General Services Department issues electrical permits. Most fan swaps are simple, but adding a new circuit or switch is more involved and more likely to need one, so we tell you what applies when we quote.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Fort Thomas',
-        body: 'Pick the fan for where it hangs. A porch, the kind so many older houses here have, needs a weather-rated fan or the motor and blades won’t last the damp. Inside, the room sets the blade span, so a postwar bedroom gets a smaller fan and a long front room gets wider blades. Taller ceilings in prewar houses may want a short down rod, and low ceilings a flush mount. A fan with a light makes sense if the room has only the one ceiling fixture. Higher airflow ratings move more air.',
+        body: 'Pick the fan for where it hangs. A porch, the kind so many older houses here have, needs a weather-rated fan or the motor and blades won’t last the damp. Inside, the room sets the blade span, so a postwar bedroom gets a smaller fan and a long front room gets wider blades. Taller ceilings in prewar houses may want a short down rod, and low ceilings a flush mount. A fan with a light makes sense if the room has only the one ceiling fixture. Once the size is right, compare airflow ratings, since a higher number moves more air across the room.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Fort Thomas',
@@ -40,7 +40,7 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Ceiling Fans',
     whyParagraph:
-      'In Fort Thomas, a licensed electrician opens the box and checks the wiring first. If rebalancing your old fan does the trick, we tell you. Anything new is anchored, wired and balanced to code at a price set first.',
+      'In Fort Thomas, a licensed electrician opens the box and checks the wiring before anything else, and if rebalancing your old fan does the trick, we tell you. Anything new is anchored, wired and balanced to code at a price set first.',
     sharedFaqs: [
       {
         q: 'What will a new ceiling fan installation cost in Fort Thomas?',

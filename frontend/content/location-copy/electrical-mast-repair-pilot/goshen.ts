@@ -29,7 +29,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Goshen',
-        body: 'Small damage on a straight pipe gets a small fix, such as resetting a strap, resealing the weatherhead or reflashing where it meets the shingles. A pipe that’s bent, corroded or crushed by a storm is better replaced, and entrance cable with cracked or chalky insulation never stays. Goshen has houses from before 1940 and houses from the 1990s, and they need different things, so the panel, meter socket and cable get checked before a replacement is planned. Where older wiring needs attention, home rewiring is worth talking through.',
+        body: 'Small damage on a straight pipe gets a small fix, such as resetting a strap, resealing the weatherhead or reflashing where it meets the shingles. A pipe that’s bent, corroded or crushed by a storm is better replaced, and entrance cable with cracked or chalky insulation never stays. Goshen has houses from before 1940 and houses from the 1990s, and they need different things, so the panel, meter socket and cable get checked before a replacement is planned. If that check turns up older wiring that needs attention beyond the mast, home rewiring is worth talking through at the same time.',
       },
       {
         title: 'Storm Damage to Service Masts in Goshen',
@@ -42,7 +42,7 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Mast Repair',
     whyParagraph:
-      'A licensed electrician goes through the meter base, riser, weatherhead and roof boot, brings the mast back to code and seals where it meets the shingles. The permit goes in when you book, at a price you’ve okayed.',
+      'A licensed electrician goes through the meter base, riser, weatherhead and roof boot, brings the mast back to code and seals where it meets the shingles so rain stays out. The permit goes in when you book, and the work is done at a price you’ve okayed.',
     sharedFaqs: [
       {
         q: 'What does a service mast repair cost in Goshen?',

@@ -40,7 +40,7 @@ export const greendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before any quote, a licensed electrician measures how well the fan draws and follows its duct. A fan worth repairing stays. One that isn’t is replaced, wired and vented to code, at the price you agreed.',
+      'Before any quote, a licensed electrician measures how well the fan draws and follows its duct. A fan worth repairing stays, and one that isn’t gets replaced, wired and vented to code at the price you agreed.',
     sharedFaqs: [
       {
         q: 'What will exhaust fan work set me back in Greendale?',
@@ -52,7 +52,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Why is my bathroom in Greendale still steamy with the fan running?',
-        a: 'An undersized fan is the usual reason. Close behind come a duct ending in the attic, a duct clogged with dust and lint, and a tired motor that’s lost speed. We sort out which applies before proposing a fix.',
+        a: 'An undersized fan is the usual reason, since it can’t pull air out as fast as a hot shower makes steam. Close behind come a duct ending in the attic, a duct clogged with dust and lint, and a tired motor that’s lost speed. Each of those needs a different fix, so we sort out which applies before proposing one.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'In North Avondale, most calls about cans begin with a heavy old pendant or chandelier somebody is tired of. Census figures put the median house at 1938, with nearly two-thirds built in 1939 or before, so the big Queen Anne and Craftsman homes along Rose Hill and Clinton Springs tend to have plaster ceilings, deep joists and parlors centered on one fixture. Apartment buildings toward Reading Road bring shared ceilings into it. We look above first, then pencil the layout and fix the figure before cutting.',
+    'In North Avondale, most calls about cans begin with a heavy old pendant or chandelier somebody is tired of. Census figures put the median house at 1938, with nearly two-thirds built in 1939 or before, so the big Queen Anne and Craftsman homes along Rose Hill and Clinton Springs tend to have plaster ceilings, deep joists and parlors centered on one fixture. Apartment buildings toward Reading Road bring shared ceilings into it. With that much variety overhead, we look above the ceiling first, then pencil the layout and fix the figure before any cutting starts.',
   commonIntro:
     'These are the jobs we do most often in the older houses and apartment buildings of North Avondale.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in North Avondale',
-        body: 'Up under a third-floor roof, batts or loose fill can lie against the lath, so any can near them must be IC rated. A fire-rated ceiling, the kind separating apartments, can’t simply be opened. Big old houses often carry wiring from several decades, so we protect what’s there and check its condition along the way. Extra cans normally get their own home run from the panel, and the old circuit gets its load tallied regardless. A room gutted for restoration lets us work from open joists. Intact plaster means patient fishing through small openings, sometimes with added cable, all mapped before the quote.',
+        body: 'Up under a third-floor roof, batts or loose fill can lie against the lath, so any can near them must be IC rated. Lower down, a fire-rated ceiling, the kind separating apartments, can’t simply be opened. Big old houses often carry wiring from several decades, so we protect what’s there and check its condition along the way. Extra cans normally get their own home run from the panel, and the old circuit gets its load tallied regardless. How we reach the ceiling depends on its state: a room gutted for restoration lets us work from open joists, while intact plaster means patient fishing through small openings, sometimes with added cable, all mapped before the quote.',
       },
       {
         title: 'LED Recessed Lighting by Room in North Avondale',
-        body: 'LED cans give these big rooms strong light while drawing far less power than incandescent bulbs, and they go years between changes. In a kitchen they erase the shadow under tall cabinets. Baths get damp-rated trims. A long upstairs hall or sweeping stair becomes safe after dark, and small spots can show off oak trim, a tiled fireplace or built-in bookcases.',
+        body: 'LED cans give these big rooms strong light while drawing far less power than incandescent bulbs, and they go years between changes. Each room puts them to a different use. In a kitchen they erase the shadow under tall cabinets, and baths get damp-rated trims to handle the steam. A long upstairs hall or sweeping stair becomes safe after dark, and small spots can show off oak trim, a tiled fireplace or built-in bookcases.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does recessed lighting cost in an older house in North Avondale?',
-        a: 'Once the can positions are drawn, you get a single flat number. It tracks how many fixtures the room takes, how hard reaching above the lath proves and what cable must be pulled. A room stripped for restoration costs less. Qualifying homeowners may finance.',
+        a: 'Once the can positions are drawn, you get a single flat number. It tracks how many fixtures the room takes, how hard reaching above the lath proves and what cable must be pulled, which is why a room already stripped for restoration costs less. Qualifying homeowners may finance.',
       },
       {
         q: 'Can recessed lighting be used in a bathroom?',

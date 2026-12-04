@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'How do we find out if a 1970s house in Mack has aluminum wiring?',
-      a: 'Outlet covers won’t tell you. During testing we open several boxes and look at the conductors themselves. Aluminum expands more than copper, loosening connections until they heat up, so warm or discolored plates are a clue. Replacing it can be partial or whole-home, depending on how far it runs.',
+      a: 'Outlet covers won’t tell you, so during testing we open several boxes and look at the conductors themselves. Warm or discolored plates are a clue too, because aluminum expands more than copper and loosens its connections until they heat up. If we find it, replacing it can be partial or whole-home, depending on how far it runs.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mack',
-        body: 'Families in Mack keep living at home throughout. We handle one part of the house, then the next, and tell you before every shutoff. Your written scope pins down which walls or ceilings get opened. Mack sits in unincorporated Green Township, so the electrical permit runs through Inspection Bureau, Inc. (IBI). We pull it, book the final inspection, and don’t close the job until it passes.',
+        body: 'Families in Mack keep living at home throughout a rewire, because we handle one part of the house, then the next, and tell you before every shutoff. Your written scope pins down which walls or ceilings get opened, so you know where the work will be before it starts. Mack sits in unincorporated Green Township, which means the electrical permit runs through Inspection Bureau, Inc. (IBI). We pull it, book the final inspection and don’t close the job until it passes.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Home Rewiring',

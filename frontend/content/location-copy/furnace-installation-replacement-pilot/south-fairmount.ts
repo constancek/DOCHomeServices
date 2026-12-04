@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Most furnace jobs in South Fairmount are basement swaps; 72.6% of homes date to 1939 or earlier, per Census figures. Count on a flue into a masonry chimney and ducts sized for a furnace long gone. Going high efficiency abandons the chimney for plastic pipe out the side wall and a condensate drain. Utility gas heats 63.1% of homes. The big apartment buildings run their own systems, and those are the owner’s call. Price is agreed in advance, and if a repair covers it, that’s what you’ll hear.',
+    'Most furnace jobs in South Fairmount are basement swaps, since 72.6% of homes date to 1939 or earlier, per Census figures. Count on a flue into a masonry chimney and ducts sized for a furnace long gone, and know that going high efficiency abandons the chimney for plastic pipe out the side wall and a condensate drain. Utility gas heats 63.1% of homes. The big apartment buildings run their own systems, and those are the owner’s call. In every case the price is agreed in advance, and if a repair covers it, that’s what you’ll hear.',
   emergencyParagraph:
-    'Without heat, about 100 freezing nights a year endanger infants, older relatives and the sick. If you notice gas, get clear without flipping anything, then phone the gas company. Should the CO alarm go off, empty the house. Nobody restarts a cracked heat exchanger. Most calls get same-day replacement from stock, weekends included, or we go over choices.',
+    'Without heat, about 100 freezing nights a year endanger infants, older relatives and the sick. If you notice gas, get clear without flipping anything, then phone the gas company, and if the CO alarm goes off, empty the house. Nobody restarts a furnace with a cracked heat exchanger, so most calls get same-day replacement from stock, weekends included, or we go over the choices with you.',
   commonIntro:
     'Across the older houses and apartment buildings of South Fairmount, a furnace near the end usually gives one of these signs:',
   localFaqs: [

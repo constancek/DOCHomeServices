@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Most homes in Lincoln Heights heat without a boiler. Census figures give a median build year of 1973, and 47.4% of households use electric heat, so the village runs mostly on forced air and electric systems. Our boiler work here is in the older houses and in apartment buildings that share one central boiler. Homes with ducts and floor vents belong on our furnace repair page. With a boiler, we track down the failed part and you get a price before anything starts.',
   emergencyParagraph:
-    'When a Lincoln Heights boiler stops and January lows sit near 23F (NOAA normals, CVG station), babies, older relatives and anyone ill feel it first. A building left without heat through a cold snap can also freeze radiator pipes. Owners and managers can get a technician the same day on most calls, weekends included.',
+    'When a boiler in Lincoln Heights stops and January lows sit near 23F (NOAA normals, CVG station), babies, older relatives and anyone ill feel it first. The building suffers as well, since one left without heat through a cold snap can freeze radiator pipes. Owners and managers can get a technician the same day on most calls, weekends included.',
   commonIntro:
     'In Lincoln Heights most boiler calls come from building owners and managers, since most households rent. What we see:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Plenty of cold-apartment calls end before anyone drives out. A tenant can make sure the thermostat is on heat and the radiator valve is turned open, and pass anything beyond that to management. An owner can let air out of radiators whose top stays cool, add water to a hot water system whose gauge sits low, and look at the switch by the boiler. Heat back means no visit. Pressure that won’t hold, a drip, banging, a lockout code or a yellow flame mean call us. If anyone smells gas, get everybody out, leave the switches alone, and phone the gas company or 911 from the street.',
+        body: 'Plenty of cold-apartment calls end before anyone drives out. A tenant can make sure the thermostat is on heat and the radiator valve is turned open, and pass anything beyond that to management. An owner can go further: let air out of radiators whose top stays cool, add water to a hot water system whose gauge sits low, and look at the switch by the boiler. If the heat comes back after those checks, that means no visit. Pressure that won’t hold, a drip, banging, a lockout code or a yellow flame point to the boiler itself, and those mean call us. If anyone smells gas, get everybody out, leave the switches alone, and phone the gas company or 911 from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Lincoln Heights?',
-        body: 'Owners should date the boiler from the label on its jacket; the building’s age matters less. On a sound boiler, a worn pump, stuck zone valve, dead igniter or waterlogged expansion tank gets fixed. Once the vessel, a section or the heat exchanger leaks, or the boiler has had work every winter, you see a replacement price beside the repair price, with financing. Where many households rely on one boiler, book a 60 to 90 minute service ahead of heating season: we check pressure, the expansion tank, safety controls, burner, venting and leaks, and bleed radiators. If another company holds the service contract, call them first.',
+        body: 'Owners should date the boiler from the label on its jacket, since the building’s age matters less. On a sound boiler, a worn pump, stuck zone valve, dead igniter or waterlogged expansion tank gets fixed. Once the vessel, a section or the heat exchanger leaks, or the boiler has had work every winter, you see a replacement price beside the repair price, with financing. Where many households rely on one boiler, a breakdown reaches all of them at once, so book a 60 to 90 minute service ahead of heating season: we check pressure, the expansion tank, safety controls, burner, venting and leaks, and bleed radiators. If another company holds the service contract, call them first.',
       },
     ],
     whyTitle: 'Why Lincoln Heights Property Owners Call Us',
     whyParagraph:
-      'Most Lincoln Heights boiler work is for owners and managers with tenants waiting on heat. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves a flat price before any repair.',
+      'Most boiler work in Lincoln Heights is for owners and managers with tenants waiting on heat. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves a flat price before any repair.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost for a Lincoln Heights building?',

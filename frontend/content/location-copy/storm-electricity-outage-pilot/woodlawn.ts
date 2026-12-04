@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Hearing your own generator drone in Woodlawn while the block around you has its lamps back tells us wind or a limb wrecked a riser, meter socket or breaker box that belongs to the property. Roughly two households in three rent, Census figures show, and about half the homes are in apartment buildings, so landlords and managers do most of the booking. The village skews young, built around 1987 on average, and fresh wiring still loses to a falling branch. Pictures come first, then an agreed price.',
+    'Hearing your own generator drone in Woodlawn while the block around you has its lamps back tells us wind or a limb wrecked a riser, meter socket or breaker box that belongs to the property. Roughly two households in three rent, Census figures show, and about half the homes are in apartment buildings, so landlords and managers do most of the booking. The village skews young, built around 1987 on average, but fresh wiring still loses to a falling branch. We take pictures of the damage first, then agree a price before the repair.',
   emergencyParagraph:
-    'Electric heat runs most homes in Woodlawn, so when wind rips out the service the rooms turn cold or sticky quickly and the sump pit starts creeping up in the rain. Wires on the ground go to 911 and Duke Energy Ohio first. Our board fills by the next morning, yet most callers still see us that day, weekends too.',
+    'Electric heat runs most homes in Woodlawn, so when wind rips out the service the rooms turn cold or sticky quickly and the sump pit starts creeping up in the rain. If wires are on the ground, call 911 and Duke Energy Ohio before anyone else and keep clear of them. After that, call us: our board fills by the next morning, yet most callers still see us that day, weekends too.',
   commonIntro:
     'Between the apartment complexes, the newer streets and the handful of older houses in the village, storms tend to break these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Woodlawn',
-        body: 'Over in the next building in Woodlawn, televisions flicker back on, and your freezer is still thawing in the dark. The storm has nearly always hurt something the owner keeps up. Poles, the wire across to the building and the meter itself are utility property. The weatherhead, riser, meter socket and breaker panel all come with the building, a split that catches tenants and many owners off guard. Crews patch up their own side, go no further than the meter and leave a socket hanging by its conduit dead. So we photograph it, rebuild it, file the permit, get the inspector out and pass the utility what it needs.',
+        body: 'Over in the next building in Woodlawn, televisions flicker back on, and your freezer is still thawing in the dark. The storm has nearly always hurt something the owner keeps up. Poles, the wire across to the building and the meter itself are utility property, while the weatherhead, riser, meter socket and breaker panel all come with the building, a split that catches tenants and many owners off guard. Utility crews patch up their own side, go no further than the meter and leave a socket hanging by its conduit dead until the owner’s side is fixed. So we photograph it, rebuild it, file the permit, get the inspector out and pass the utility what it needs to switch the building back on.',
       },
       {
         title: 'Storm Safety Before the Repair in Woodlawn',
@@ -37,12 +37,12 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Woodlawn',
-        body: 'Since electric heat is the norm in Woodlawn, a bolt close to the wires usually does its worst to heat pump inverters and air handler controls, with ranges and TVs next in line. Plenty of owners find that bill bigger than the outage itself. One surge protector at the panel covers the whole house for less than any other safeguard we fit, ideally added during the storm rebuild.',
+        body: 'Since electric heat is the norm in Woodlawn, a bolt close to the wires usually does its worst to heat pump inverters and air handler controls, with ranges and TVs next in line. Plenty of owners find that replacement bill bigger than the outage itself. One surge protector at the panel covers the whole house for less than any other safeguard we fit, and the best moment to add it is during the storm rebuild, when we’re already working on the service.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Call Us After a Storm',
     whyParagraph:
-      'Our licensed electricians jump a weather-darkened building ahead of routine calls. Expect adjuster-ready pictures, a rebuilt riser, socket or service cable, someone on site for the inspector, and the number agreed before they unpack.',
+      'When weather darkens a building, our licensed electricians move it ahead of routine calls. You get adjuster-ready pictures, a rebuilt riser, socket or service cable, someone on site for the inspector, and the number agreed before they unpack.',
     sharedFaqs: [
       {
         q: 'Why is my home in Woodlawn still dark when the neighbors have power?',
@@ -50,7 +50,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer need after storm damage to a home in Woodlawn?',
-        a: 'Most adjusters ask for snapshots of the torn equipment before it’s moved, plus a bill naming each part and the labour. Anything broken beyond the meter is a claim on the owner’s policy, and the utility has no part in it. Our electrician photographs it on arrival. Qualifying homeowners can use financing.',
+        a: 'Most adjusters ask for snapshots of the torn equipment before it’s moved, plus a bill naming each part and the labor. Anything broken beyond the meter is a claim on the owner’s policy, and the utility has no part in it, so those records have to come from whoever does the repair. Our electrician photographs the damage on arrival, and qualifying homeowners can use financing to cover the work.',
       },
       {
         q: 'How soon can an electrician get to Woodlawn after a big storm?',

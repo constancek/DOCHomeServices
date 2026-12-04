@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Cleves splits nearly evenly between gas and electric heat. Census figures show 43.3% of homes heating with electricity and 48.6% with gas, and the electric share includes electric furnaces and baseboard as well as heat pumps. The housing runs from houses built before 1940 to homes built since 2000, so we see heat pumps of every age here. Homes on low ground near the Great Miami can also have flood exposure. We find what failed and give you the price up front.',
+    'Cleves splits nearly evenly between gas and electric heat. Census figures show 43.3% of homes heating with electricity and 48.6% with gas, and the electric share includes electric furnaces and baseboard as well as heat pumps. Ages vary just as widely, since the housing runs from houses built before 1940 to homes built since 2000, so we see heat pumps of every age here. Homes on low ground near the Great Miami can also have flood exposure, which can reach an outdoor unit. Whatever the case, we find what failed and give you the price up front.',
   emergencyParagraph:
     'By NOAA’s count, the Cincinnati airport sees about 100 nights a year at or below freezing. Losing heat in Cleves on one of those nights puts babies, older relatives and anyone who’s ill at the most risk. We repair heat pumps, dual fuel setups and air handlers, most calls same day, weekend visits included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Most Cleves homes are single-family houses, so the owner can rule out the easy stuff alone. Thermostat first: heat mode. Then the filter; a gray, clogged one starves the coil. Two breakers serve the system, condenser and air handler (or furnace in a dual fuel setup), and one can be flipped back once. Kick snow and leaves clear of the condenser. A puff of steam, a skin of frost and a fan sitting idle for a few minutes are normal defrost. Heat back means no visit. Phone us for ice that holds, an emergency heat light stuck on, or grinding from the yard. We diagnose and quote before touching anything.',
+        body: 'Most Cleves homes are single-family houses, so the owner can rule out the easy stuff alone. Start with the thermostat and make sure it’s set to heat, then pull the filter, because a gray, clogged one starves the coil. Two breakers serve the system, one for the condenser and one for the air handler (or furnace in a dual fuel setup), and a tripped one can be flipped back once. Kick snow and leaves clear of the condenser, and don’t worry about a puff of steam, a skin of frost or a fan sitting idle for a few minutes, since that is normal defrost. If the heat comes back, there’s no visit to book. Phone us for ice that holds, an emergency heat light stuck on, or grinding from the yard, and we diagnose and quote before touching anything.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Cleves?',

@@ -27,7 +27,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Ross',
-        body: 'The main benefit in a house in Ross is protecting the expensive equipment that has replaced the originals. Central air, a newer furnace, a washer and dryer with touch controls and a smart thermostat all count. Surges aren’t mostly lightning. Grid fluctuations and large appliances cycling on and off cause many more, and each small one weakens electronics a bit further. A device at the panel pushes excess voltage safely into the ground before any circuit carries it, so the HVAC system is shielded, appliances last longer and a spike is less likely to start a fire. Summer storms stop sending people to unplug things.',
+        body: 'The main benefit in a house in Ross is protecting the expensive equipment that has replaced the originals: central air, a newer furnace, a washer and dryer with touch controls and a smart thermostat all count. Most surges that reach that equipment aren’t lightning. Grid fluctuations and large appliances cycling on and off cause many more, and each small one weakens electronics a bit further. A device at the panel pushes excess voltage safely into the ground before any circuit carries it, so the HVAC system is shielded, appliances last longer and a spike is less likely to start a fire. With that in place, summer storms stop sending people around the house to unplug things.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Ross',
@@ -35,7 +35,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Ross',
-        body: 'Before mounting anything, we confirm the box has a free space and a position the maker’s instructions allow. A box that’s full or failing gets fixed beforehand, perhaps through an electrical panel replacement, and only with your go-ahead. The wiring is done to code. Ross Township has no building department of its own, so we pull the permit for the address and set up the inspection wherever one is required.',
+        body: 'Before mounting anything, we confirm the box has a free space and a position the maker’s instructions allow. A box that’s full or failing gets fixed beforehand, perhaps through an electrical panel replacement, and only with your go-ahead. Once the box is ready, the wiring is done to code, and because Ross Township has no building department of its own, we pull the permit for the address and set up the inspection wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Surge Protection',

@@ -31,20 +31,20 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Goshen',
-        body: 'Count the rooms first. A lone bonus room gets single-zone, meaning one indoor head and its own condenser outside; an old house with no ducts goes multi-zone, with several heads tied to one condenser. Every room is sized for the heat it takes on in a Cincinnati July, because a head that’s too big quits early and leaves the air damp. Heads go up near the ceiling with clear space in front. Outside, the condenser stands on a level pad or hangs on a wall bracket. Lines and the drain leave through one small sleeve. Each system gets a dedicated circuit, and an older panel may need work.',
+        body: 'Count the rooms first. A lone bonus room gets single-zone, meaning one indoor head and its own condenser outside; an old house with no ducts goes multi-zone, with several heads tied to one condenser. Every room is sized for the heat it takes on in a Cincinnati July, because a head that’s too big quits early and leaves the air damp. Heads go up near the ceiling with clear space in front, and outside, the condenser stands on a level pad or hangs on a wall bracket. The lines and drain joining the two leave through one small sleeve. Each system also gets a dedicated circuit, and an older panel may need work to supply it.',
       },
       {
         title: 'Financing a Mini-Split in Goshen',
-        body: 'You can spread the cost of a mini-split in Goshen over time. You’ll get a credit answer on the spot, and clearing the balance early costs nothing extra. The flat-rate price is agreed before the first bracket goes up, so the loan matches the quote, whether that’s one head in a bonus room or several through an old house near the center.',
+        body: 'You can spread the cost of a mini-split in Goshen over time, with a credit answer on the spot and nothing extra for clearing the balance early. Because the flat-rate price is agreed before the first bracket goes up, the loan matches the quote, whether that’s one head in a bonus room or several through an old house near the center.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Old houses in the center and bonus rooms across Goshen are everyday work for us. The people we send hold licenses, carry insurance, and have cleared a background check and a drug screen. We’ve been family run since 1993.',
+      'Old houses in the center of Goshen and bonus rooms elsewhere are everyday work for us, so we know where a ductless head fits in each. The people we send hold licenses, carry insurance, and have cleared a background check and a drug screen, and we’ve been family run since 1993.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a mini-split in Goshen?',
-        a: 'Mostly the head count. A single head costs less than a multi-zone setup, while a long line run, a new circuit, panel work or a wall-bracket mount push the number up. After we’ve walked the house, you get one flat rate, and nothing starts until you say yes. Financing is offered.',
+        a: 'Mostly the head count. A single head costs less than a multi-zone setup, while a long line run, a new circuit, panel work or a wall-bracket mount push the number up. After we’ve walked the house, you get one flat rate, and nothing starts until you say yes, with financing offered if you want to spread the cost.',
       },
       {
         q: 'How long will a mini-split install take in Goshen?',

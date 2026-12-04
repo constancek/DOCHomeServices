@@ -27,7 +27,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in South Lebanon',
-        body: 'For a workshop bay, LED shop-style fixtures are the usual choice, with panel fixtures where the ceiling is finished and utility lights over a work table. They give plenty of light on modest power, put out very little heat and seldom need replacing. Many attached garages here stay unheated, and Cincinnati sees about 100 nights a year at or below freezing by NOAA normals, so we choose cold-rated fixtures that start on those mornings. If a light dies first, try a new bulb, the wall switch, the breaker and the reset on a tripped GFCI outlet. Then we plan, install and test.',
+        body: 'For a workshop bay, LED shop-style fixtures are the usual choice, with panel fixtures where the ceiling is finished and utility lights over a work table. They give plenty of light on modest power, put out very little heat and seldom need replacing. Many attached garages here stay unheated, and Cincinnati sees about 100 nights a year at or below freezing by NOAA normals, so we choose cold-rated fixtures that start on those mornings. When an existing light dies, try a new bulb, the wall switch, the breaker and the reset on a tripped GFCI outlet first. For new lighting, we plan the layout with you, then install and test.',
       },
       {
         title: 'Garage Lighting Layouts in South Lebanon',
@@ -44,7 +44,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting installation cost in South Lebanon?',
-        a: 'Expect one fixed figure, agreed before anyone unpacks a ladder. Fixture quantity, their spots across those wide bays, wire routes through finished drywall and any dedicated breaker shape it. Qualifying homeowners, whether in newer subdivisions or that older core by the river, can finance it.',
+        a: 'Expect one fixed figure, agreed before anyone unpacks a ladder. That figure is shaped by fixture quantity, their spots across those wide bays, wire routes through finished drywall and any dedicated breaker. Qualifying homeowners, whether in newer subdivisions or that older core by the river, can finance it.',
       },
       {
         q: 'How long does it take to install garage lights in South Lebanon?',

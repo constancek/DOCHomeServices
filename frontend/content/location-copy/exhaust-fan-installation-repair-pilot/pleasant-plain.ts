@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain was laid out in 1852 as New Columbia, and nearly every home in the village is a detached house; by Census figures, roughly three of every four predate 1940. Their bathrooms were frequently carved out or redone well after the houses went up, so we often find no fan at all, or one exhausting into the attic. A smaller group dates from the 1940s and 1950s. Before opening a ceiling, we check the pull, find where the duct stops and hand you a price.',
+    'Pleasant Plain was laid out in 1852 as New Columbia, and nearly every home in the village is a detached house; by Census figures, roughly three of every four predate 1940, with a smaller group from the 1940s and 1950s. Bathrooms in those older houses were frequently carved out or redone well after the houses went up, so we often find no fan at all, or one exhausting into the attic. Before opening a ceiling, we check the pull, find where the duct stops and hand you a price.',
   commonIntro:
     'In the older detached houses around Pleasant Plain, these signs come up most often:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Pleasant Plain',
-        body: 'Each shower’s worth of steam that lands in the attic condenses on cold rafters and soaks into the insulation, and in a dark, closed space, mold gets going fast. Most detached houses in Pleasant Plain have an attic overhead, so an upstairs bath can go straight up to a roof cap. A first-floor bath beneath a bedroom usually follows the joists to a side-wall hood. When the fan went in decades after the house, we often rebuild the whole run. Every seam is taped, and a damper at the cap blocks drafts.',
+        body: 'Each shower’s worth of steam that lands in the attic condenses on cold rafters and soaks into the insulation, and in a dark, closed space, mold gets going fast, so the duct has to carry that air all the way outside. Most detached houses in Pleasant Plain have an attic overhead, which lets an upstairs bath go straight up to a roof cap. A first-floor bath beneath a bedroom usually follows the joists to a side-wall hood instead. When the fan went in decades after the house, we often rebuild the whole run, taping every seam and fitting a damper at the cap to block drafts.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Pleasant Plain',
-        body: 'Saturday bacon or a January pot of soup fills the kitchen with steam, heat and airborne grease, and in older houses in Pleasant Plain, it collects on the cupboards and the plaster over the stove. We revive sluggish kitchen exhaust fans, replace any that have given up and duct them outdoors. The kitchen is pleasanter to cook in, and grime builds up much more slowly.',
+        body: 'Saturday bacon or a January pot of soup fills the kitchen with steam, heat and airborne grease, and in older houses in Pleasant Plain, it collects on the cupboards and the plaster over the stove. We revive sluggish kitchen exhaust fans, replace any that have given up and duct them outdoors, so that steam and grease leave the house instead of settling. The kitchen is pleasanter to cook in, and grime builds up on those cupboards much more slowly.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Exhaust Fans',
     whyParagraph:
-      'Advice comes after our licensed electricians have tested the pull and traced the vent. A repair is what you get when it’s the better call. Otherwise, a new fan goes in wired and vented to code at a price fixed.',
+      'Advice comes after our licensed electricians have tested the pull and traced the vent, so what we recommend fits what they found. When a repair is the better call, that’s what you get; otherwise, a new fan goes in wired and vented to code at a fixed price.',
     sharedFaqs: [
       {
         q: 'How will I know the price of a bathroom fan job in Pleasant Plain?',

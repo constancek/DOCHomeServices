@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'In Northgate, slightly more homes heat with electricity than with gas, 50.3% to 45.2% in Census figures, so a ductless head here is as likely to be keeping a room warm in January as cool in July. Over half the houses date from the 1960s and 70s. Their mini-splits were usually added to a rec room, a converted garage or a back addition the original ducts never served. A few large apartment complexes round it out. We trace the fault, write up a flat price, and wait for your answer.',
+    'In Northgate, slightly more homes heat with electricity than with gas, 50.3% to 45.2% in Census figures, so a ductless head here is as likely to be keeping a room warm in January as cool in July. Over half the houses date from the 1960s and 70s, and their mini-splits were usually added later to a rec room, a converted garage or a back addition the original ducts never served. A few large apartment complexes round out the housing. Whatever the setup, we trace the fault, write up a flat price, and wait for your answer.',
   emergencyParagraph:
     'NOAA’s normal January low near Cincinnati is about 23F, so a family room heated by one head chills fast when it fails, hard on babies, older family members and anyone sick. If water streams from the head or the breaker keeps tripping, leave it off. We’re out the same day on most calls, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Give the system a quick once-over first. A tired remote battery or a mode stuck on fan accounts for plenty of “broken” units, so fix both. Look at the breaker, then at the disconnect switch mounted near the outdoor unit. The filters behind the head’s front panel wash clean under a faucet; let them dry. Kick snow and leaves back from the outdoor unit. If a storm took the power out, cycle the breaker off for a little while and on again. Once it’s working, you don’t need us. Stubborn ice, a recurring code, a silent outdoor fan or room-temperature air is a real fault. We diagnose, quote and retest.',
+        body: 'Give the system a quick once-over first. A tired remote battery or a mode stuck on fan accounts for plenty of “broken” units, so check both before anything else. If it’s still dead, look at the breaker, then at the disconnect switch mounted near the outdoor unit. The filters behind the head’s front panel wash clean under a faucet; let them dry before they go back in. Outside, kick snow and leaves back from the outdoor unit so it can move air. If a storm took the power out, cycle the breaker off for a little while and on again. Once it’s working, you don’t need us. Stubborn ice, a recurring code, a silent outdoor fan or room-temperature air is a real fault that those checks won’t clear, and for that we diagnose, quote and retest.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Northgate',
@@ -42,11 +42,11 @@ export const northgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will it cost to repair my mini-split in Northgate?',
-        a: 'Expect a price only after diagnosis. The fault code starts us off, the failed part sets most of the cost, and access to the head and outdoor unit sets the rest. A head over a staircase costs more to reach than one in a rec room. You approve the flat price first.',
+        a: 'Expect a price only after diagnosis, because three things set it. The fault code starts us off, the failed part sets most of the cost, and access to the head and outdoor unit sets the rest, so a head over a staircase costs more to reach than one in a rec room. Once we know all three, you approve the flat price before work begins.',
       },
       {
         q: 'When should I replace rather than repair a mini-split in Northgate?',
-        a: 'Replace it when the compressor or coil has failed, parts are no longer made, or repairs keep piling up. Otherwise a single repair is usually the right spend. Because so many homes here use electric heat, a unit that heats a room deserves a dependable fix. We price both options.',
+        a: 'Replace it when the compressor or coil has failed, parts are no longer made, or repairs keep piling up; otherwise a single repair is usually the right spend. Whichever you choose, the fix needs to hold, because so many homes here use electric heat and a unit that heats a room deserves a dependable repair. We price both options so you can weigh them.',
       },
       {
         q: 'Why is my mini-split dripping inside or blowing warm air in summer?',

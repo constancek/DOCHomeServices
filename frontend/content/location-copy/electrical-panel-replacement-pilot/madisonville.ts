@@ -14,7 +14,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'I rent in Madisonville and the breakers keep tripping. Who fixes the panel?',
-      a: 'Your landlord does. Ohio’s ORC 5321.04 (A)(4) puts supplied electrical fixtures on the owner, who has to keep them in good and safe working order. Put the complaint on paper and send it; booking us is the owner’s or manager’s job. We replace panels, not leases. If anything is smoking or hot, dial 911 before anything else.',
+      a: 'Your landlord does. Ohio’s ORC 5321.04 (A)(4) puts supplied electrical fixtures on the owner, who has to keep them in good and safe working order, so put the complaint on paper and send it, and leave booking us to the owner or manager, since we replace panels, not leases. If anything is smoking or hot, dial 911 before anything else.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Madisonville',
-        body: 'We work out the size from today’s load in the house or unit and what’s planned, an EV charger or heat pump for example, rather than from the panel it replaces. A tired meter base or service line makes it a bigger job, and the quote says why. Duke Energy Ohio disconnects and restores the power. We pull the permit and get the inspection booked.',
+        body: 'We work out the size from today’s load in the house or unit and what’s planned, an EV charger or heat pump for example, rather than from the panel it replaces. A tired meter base or service line makes it a bigger job, and the quote says why. On the day itself, Duke Energy Ohio disconnects and restores the power, while we pull the permit and get the inspection booked.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Electrical Panel Replacement',

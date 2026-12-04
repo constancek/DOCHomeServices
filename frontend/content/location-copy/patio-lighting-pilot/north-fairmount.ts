@@ -35,7 +35,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in North Fairmount',
-        body: 'Pre-war houses up here seldom have any outdoor receptacle. Usually we add a new feed, threaded through the porch ceiling or a soffit, or buried beneath a sliver of sod in back, with an indoor switch if you like. GFCI guards it, and splices sit in weather-tight boxes instead of tape. You hear its price before anything opens. Inspection Bureau, Inc. (IBI) reviews electrical permits here, and we pull one where needed.',
+        body: 'Pre-war houses up here seldom have any outdoor receptacle, so usually we add a new feed, threaded through the porch ceiling or a soffit, or buried beneath a sliver of sod in back, with an indoor switch if you like. Because that feed ends outdoors, GFCI guards it, and splices sit in weather-tight boxes instead of tape. You hear its price before anything opens. Inspection Bureau, Inc. (IBI) reviews electrical permits here, and we pull one where needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'How much disruption does porch lighting cause in North Fairmount?',
-        a: 'Most patio installs are done in a single day. The messy part, when there is one, is a new feed through the porch ceiling, a soffit or a sliver of back yard sod, and we explain that first. Mounting fixtures on an outdoor circuit that’s already there stays quiet.',
+        a: 'Most patio installs are done in a single day, and mounting fixtures on an outdoor circuit that’s already there stays quiet. The messy part, when there is one, is running a new feed through the porch ceiling, a soffit or a sliver of back yard sod, and we explain that before any work so you know what the day will look like.',
       },
       {
         q: 'How do porch and patio lights connect safely in North Fairmount?',

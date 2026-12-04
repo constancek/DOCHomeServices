@@ -12,7 +12,7 @@ export const fairfax: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Fairfax get a light fixture swapped?',
-      a: 'Yes, once the owner signs off, and it’s the owner who calls us. Ohio Revised Code 5321.04(A)(4) puts the job of keeping supplied fixtures safe and working on the landlord. Your lease is between you and them, and our part is the wiring. Bulbs are yours to change whenever.',
+      a: 'Yes, once the owner signs off, and it’s the owner who calls us. Ohio Revised Code 5321.04(A)(4) puts the job of keeping supplied fixtures safe and working on the landlord. Your lease is between you and them, and our part is the wiring, so the swap gets booked through the owner. Bulbs are a different matter, and those are yours to change whenever.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Fairfax',
-        body: 'Plenty of old domes and brass globes in Fairfax are still hanging from the day the house sold new. If one has gone dark, put in a known-good bulb, flip the wall switch a few times, look for a tripped breaker, and confirm a dimmer on that circuit is LED-compatible. When we unscrew the old one, we inspect the box mounting, the cloth or rubber insulation on the leads, and whether any bare copper ground exists. Brittle leads or a loose box get fixed to code, and the new piece goes up snug and gets switched on and off before we pack up.',
+        body: 'Plenty of old domes and brass globes in Fairfax are still hanging from the day the house sold new. If one has gone dark, put in a known-good bulb, flip the wall switch a few times, look for a tripped breaker, and confirm a dimmer on that circuit is LED-compatible. If it still won’t light, the trouble sits in the fixture or its wiring. When we unscrew the old one, we inspect the box mounting, the cloth or rubber insulation on the leads, and whether any bare copper ground exists. Brittle leads or a loose box get fixed to code, and the new piece goes up snug and gets switched on and off before we pack up.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Fairfax',
-        body: 'Weight and wobble are what bring fixtures down, so the support comes first. A big chandelier wants a metal box screwed to framing and listed for that load, and any fixture carrying fan blades needs a box labelled for fans. Lots of ceilings in Fairfax were wired with two conductors and no ground, and certain metal fixtures can’t be hung until that’s solved. Putting light where there was none means fishing fresh cable, maybe cutting in a switch, and in most places here also a permit we file for you. The quote covers all of it.',
+        body: 'Weight and wobble are what bring fixtures down, so the support comes first. A big chandelier wants a metal box screwed to framing and listed for that load, and any fixture carrying fan blades needs a box labeled for fans. Lots of ceilings in Fairfax were wired with two conductors and no ground, and certain metal fixtures can’t be hung until that’s solved. Putting light where there was none means fishing fresh cable, maybe cutting in a switch, and in most places here also a permit we file for you. The quote covers all of it, from the box to the paperwork.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Fairfax',

@@ -35,7 +35,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in North College Hill',
-        body: 'Sealed lanterns by the overhead door and a sensor light down the drive make pulling in and walking up at night simpler. Plenty of older garages ride on a circuit shared with half the house, so if it is overloaded, a dedicated one goes in, with the cost explained beforehand. Tool receptacles fit into the same trip, sparing you another visit and permit. We take out the permit where one applies.',
+        body: 'Sealed lanterns by the overhead door and a sensor light down the drive make pulling in and walking up at night simpler. Adding them means looking at the circuit, because plenty of older garages ride on one shared with half the house, and if it is overloaded, a dedicated one goes in, with the cost explained beforehand. Tool receptacles fit into the same trip, sparing you another visit and permit, and we take out the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Garage Lighting',

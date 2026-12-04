@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Mount Washington went up after the war; Census figures show only 11.4% predate 1940, and the bulk were built between the 1940s and 1970s. Those ranches and split-levels usually have a basement or utility wall for the unit, though the gas line may still need upsizing and the vent can’t tie into the furnace flue. And 40.6% of homes are rented, many in apartment buildings, where a switch is the owner’s call. Every job gets a set price before work starts.',
+    'Most houses in Mount Washington went up after the war; Census figures show only 11.4% predate 1940, and the bulk were built between the 1940s and 1970s. Those ranches and split-levels usually have a basement or utility wall for the unit, though the gas line may still need upsizing and the vent can’t tie into the furnace flue. Renting changes who decides: 40.6% of homes are rented, many in apartment buildings, where a switch is the owner’s call. Owner or landlord, every job gets a set price before work starts.',
   emergencyParagraph:
-    'Heater leaking on the hill: turn its cold valve shut, then the gas handle or breaker. A whiff of gas means leaving, hands off switches, and phoning the gas company from the yard. Carbon monoxide alarm: everyone outdoors first. Small children or a sick relative without hot water make it urgent. We reach most calls same day, weekends too.',
+    'If the heater is leaking on the hill, turn its cold valve shut, then the gas handle or breaker. A whiff of gas means leaving the house, keeping your hands off switches and phoning the gas company from the yard, and a sounding carbon monoxide alarm means getting everyone outdoors first. Small children or a sick relative going without hot water make it urgent, and we reach most calls same day, weekends too.',
   commonIntro:
     'Here’s what usually brings us to a tankless unit in Mount Washington:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Mount Washington',
-        body: 'Water warms on its way to the faucet, so a crowded morning in a split-level won’t drain anything, and the heater hangs on a wall. For a 1950s ranch or a 1970s split-level on the hill, we count fixtures your family runs at once, confirm the gas pipe can carry the load and find an exit for a fresh vent. Permits we pull where one is needed. Where a tank works and the house is quiet, a straight tank replacement serves better, and we say that plainly. Financing is available, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'A tankless heater warms water on its way to the faucet, so a crowded morning in a split-level won’t run it dry, and the unit itself hangs on a wall. For a 1950s ranch or a 1970s split-level on the hill, we count the fixtures your family runs at once, confirm the gas pipe can carry the load and find an exit for a fresh vent, and we pull permits where one is needed. Where a tank works and the house is quiet, a straight tank replacement serves better, and we say that plainly. If tankless is the right fit, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Mount Washington, and When You Don’t Need It',
-        body: 'Plenty of no-heat calls end without a visit. Confirm the gas cock is on and, for electric units, that no breaker has tripped. Gas models run their controls on house power, so a GFCI or a short blackout can leave one off. Grit in the intake filter rinses out in the sink. A faucet left at a dribble may give the unit too little demand to light, and a cold slug between showers is expected. Book us for a code that keeps coming back, temperatures that drift, a heater dying mid-shower, flame trouble, scale or a leak. We quote fixing it next to replacing it.',
+        body: 'Plenty of no-heat calls end without a visit. Confirm the gas cock is on and, for electric units, that no breaker has tripped. Gas models run their controls on house power, so a GFCI or a short blackout can leave one off. Grit in the intake filter rinses out in the sink. If the water only runs lukewarm, look at the faucet: one left at a dribble may give the unit too little demand to light, and a cold slug between showers is expected. Book us for a code that keeps coming back, temperatures that drift, a heater dying mid-shower, flame trouble, scale or a leak. We quote fixing it next to replacing it.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Mount Washington',
-        body: 'Plan on descaling each year. Water leaves minerals in every heat exchanger, so we flush ours out with cleaning solution pumped in at the service valves. The intake filter is washed, gas units get their vent and condensate drain looked at, and flow and heat are tested. An owner with a building of units can have the whole lot done on one visit.',
+        body: 'Plan on descaling each year. Water leaves minerals in every heat exchanger, and they build up over time, so we flush them out with cleaning solution pumped in at the service valves. The same visit covers the rest of the unit: the intake filter is washed, gas units get their vent and condensate drain looked at, and flow and heat are tested before we leave. An owner with a building of units can have the whole lot done on one visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our tankless work here splits between mid-century houses and apartment owners with several units to keep running. Upfront flat-rate pricing approved before we start, no overtime fees, and a family business since 1993.',
+      'Our tankless work here splits between mid-century houses and apartment owners with several units to keep running. Pricing is flat-rate and approved before we start, there are no overtime fees, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work in Mount Washington?',

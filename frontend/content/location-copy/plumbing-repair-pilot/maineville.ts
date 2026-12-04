@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville takes its name from the families from Maine who settled it, but its housing is recent. Census figures put the median year built at 2004, with more than half of homes finished in 2000 or later, so a call here usually means a fitting that let go, a shower valve fighting a pressure imbalance, a washer box that seeps, or a toilet whose builder-grade parts have worn. Most homes are detached and about a quarter are rented. The plumber sets a fixed figure with you before any work.',
+    'Maineville takes its name from the families from Maine who settled it, but its housing is recent. Census figures put the median year built at 2004, with more than half of homes finished in 2000 or later, so a call here usually means a fitting that let go, a shower valve fighting a pressure imbalance, a washer box that seeps, or a toilet whose builder-grade parts have worn. Most homes are detached and about a quarter are rented, so owners and landlords both call, and the plumber sets a fixed figure with whoever books before any work.',
   emergencyParagraph:
-    'A burst washer hose or a toilet that won’t stop spilling soaks the floor and drips into the room beneath, with the damage spreading hour after hour. Close the main, and keep older relatives off the slick floor. A deep freeze can split lines in outside walls. In Maineville, most calls get a plumber the same day, weekends included.',
+    'A burst washer hose or a toilet that won’t stop spilling soaks the floor and drips into the room beneath, with the damage spreading hour after hour, and in a deep freeze the lines in outside walls can split the same way. Close the main, and keep older relatives off the slick floor while you wait. In Maineville, most calls get a plumber the same day, weekends included.',
   commonIntro:
     'In the newer houses and apartment buildings around Maineville, these are the problems people mention first:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Maineville',
-        body: 'When a single faucet runs weak, its aerator needs cleaning. When the whole house runs weak, check the main shutoff or the line feeding the house. A drain that keeps clogging has a packed trap or something farther along. We find which, and in houses where showers swing we balance the pressure so the repair holds. A yearly visit spots loose joints before they stain a ceiling.',
+        body: 'When a single faucet runs weak, its aerator needs cleaning, but when the whole house runs weak, look to the main shutoff or the line feeding the house. A drain that keeps clogging has a packed trap or something farther along the pipe. We find which it is, and in houses where showers swing, we balance the pressure so the repair holds. After that, a yearly visit spots loose joints before they stain a ceiling.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers figure out why a joint, valve or fixture let go and explain it before starting. You approve the set price first, and in Maineville, most repairs are wrapped up in one visit, often the same day.',
+      'Licensed plumbers figure out why a joint, valve or fixture let go and explain it before starting. Once you approve the set price, the work goes ahead, and most repairs are wrapped up in one visit in Maineville, often the same day.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems does repair cover in Maineville?',
@@ -50,7 +50,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'What determines the price of plumbing repair in Maineville?',
-        a: 'What failed and how hard it is to reach. Once we’ve found it, you get a set price to approve before any work. A new fill valve costs less than opening a finished ceiling to reach a leak, and weekend visits carry no overtime fees.',
+        a: 'It comes down to what failed and how hard it is to reach. A new fill valve costs less than opening a finished ceiling to reach a leak, so once we’ve found the problem, you get a set price to approve before any work, and weekend visits carry no overtime fees.',
       },
       {
         q: 'Can a builder-grade toilet in Maineville be repaired?',

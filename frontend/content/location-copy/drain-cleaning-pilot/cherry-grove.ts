@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Nearly all of Cherry Grove was built at once. Census figures show close to four in five homes date from the 1960s and 1970s, and almost every one is a single house owned by the family living in it. Half a century on, the sewer laterals behind those houses run under trees that have had just as long to grow, and roots work into the joints. Kitchen grease and bathroom hair account for most of the other calls. You approve our flat rate before the cable goes in.',
   emergencyParagraph:
-    'In Cherry Grove, wastewater coming up through a floor drain or a lower-level tub is unsafe for toddlers and for anyone whose immune defenses are down. Quit flushing and hold the laundry until the line opens. Hour by hour it works deeper into drywall and flooring. We clear most backups the same day, weekends included.',
+    'In Cherry Grove, wastewater coming up through a floor drain or a lower-level tub is unsafe for toddlers and for anyone whose immune defenses are down, and hour by hour it works deeper into drywall and flooring. Quit flushing and hold the laundry until the line opens, since every load adds to the backup. We clear most backups the same day, weekends included.',
   commonIntro:
     'Up on the high ground along Beechmont Avenue, these drain signs turn up most in Cherry Grove:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Cherry Grove',
-        body: 'A house in Cherry Grove tends to clog in one of three places. The kitchen sink leads the list, thanks to cooking fat, rice and whatever the disposal grinds up. Bathroom drains come next, where hair and soap scum knot together under the stopper. Then there is the main line, which carries the whole house out to Beechmont-side sewers and, under a mature tree, collects roots. If the kitchen, a toilet and a floor drain all misbehave together, the main is your culprit. For one slow shower, clear the strainer and give the plunger a go. A full cleaning restores the flow and keeps odors away.',
+        body: 'A house in Cherry Grove tends to clog in one of three places. The kitchen sink leads the list, thanks to cooking fat, rice and whatever the disposal grinds up. Bathroom drains come next, where hair and soap scum knot together under the stopper. Then there is the main line, which carries the whole house out to Beechmont-side sewers and, under a mature tree, collects roots. Telling them apart comes down to how many fixtures act up: if the kitchen, a toilet and a floor drain all misbehave together, the main is your culprit, while for one slow shower you can clear the strainer and give the plunger a go. When the trouble runs deeper than that, a full cleaning restores the flow and keeps odors away.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Cherry Grove',

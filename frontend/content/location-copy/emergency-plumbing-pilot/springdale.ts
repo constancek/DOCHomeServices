@@ -4,7 +4,7 @@ export const springdale: LocationServiceCopy = {
   localParagraph:
     'Across Springdale, from the streets around Tri-County Mall outward, the urgent calls we get mostly come from houses finished in the 1960s and 1970s, where a tank lets go or a supply connection finally parts. Census figures place about half of all homes in those two decades. Some four in ten households rent, a good number in big apartment complexes, so this page speaks to renters as much as owners, and a renter’s first call goes to management. We shut the water down, then fix a flat price with you.',
   emergencyParagraph:
-    'A tank emptying across a family room carpet, or a line splitting above a finished ceiling, spreads damage for as long as it runs, and sewage near a play area is a health hazard from the first minute. An outside-wall pipe cracks quickly once nights drop below freezing. Most calls in Springdale get a plumber that day, Sundays included.',
+    'A tank emptying across a family room carpet, or a line splitting above a finished ceiling, spreads damage for as long as it runs, and sewage near a play area is a health hazard from the first minute. Cold brings its own emergency, since an outside-wall pipe cracks quickly once nights drop below freezing. Whichever it is, most calls in Springdale get a plumber that day, Sundays included.',
   commonIntro:
     'Houses from the 1960s and 1970s and a large stock of apartments shape which emergencies Springdale sees most, and these four lead the list.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Springdale',
-        body: 'The main shutoff in a house here is generally near the spot the water service enters, frequently beside the heater. Apartment dwellers can twist the valve tucked behind the toilet or under the basin and ring the leasing office. Stop using anything that gurgles or overflows, and keep toddlers and the dog well back from sewage. Anyone noticing a gas odour should head outdoors and call the gas utility or 911 from there. We’ll guide you by phone.',
+        body: 'The main shutoff in a house here is generally near the spot the water service enters, frequently beside the heater. Apartment dwellers can twist the valve tucked behind the toilet or under the basin and ring the leasing office. Once the water is off, stop using anything that gurgles or overflows, and keep toddlers and the dog well back from sewage. Anyone noticing a gas odor should head outdoors and call the gas utility or 911 from there. Whatever you’re facing, we’ll guide you by phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Call Us for Emergency Plumbing',

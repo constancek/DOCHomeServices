@@ -27,7 +27,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Millville',
-        body: 'In Millville, switching to LED mostly means adding light where a house from the 1950s or 1960s never had much, such as the basement, the kitchen counters and the garage bench. An LED produces light from current crossing a semiconductor, skipping the glowing filament that wasted most of an old bulb’s energy as heat. The result is cooler fixtures, lower electricity use and far fewer replacements. When one light quits, a new bulb and a look at the switch and breaker come first. A visit covers each room, which fixtures to use and where, the connection plan, installation, a brightness check and confirmation that the work meets code.',
+        body: 'In Millville, switching to LED mostly means adding light where a house from the 1950s or 1960s never had much, such as the basement, the kitchen counters and the garage bench. An LED produces light from current crossing a semiconductor, skipping the glowing filament that wasted most of an old bulb’s energy as heat, and the result is cooler fixtures, lower electricity use and far fewer replacements. When a single light quits, a new bulb and a look at the switch and breaker come first. A full visit covers each room, which fixtures to use and where, the connection plan, installation, a brightness check and confirmation that the work meets code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Millville',
@@ -35,7 +35,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Millville',
-        body: 'Warm 2700K suits the living rooms and bedrooms of older houses in Millville, and a basement den should stay warm too. Kitchens and bathrooms do better at 3000K, with a high-CRI lamp over the counter so a meal looks like a meal and not a grey plate. The garage or workshop corner can go cooler. Fit LED-rated dimmers wherever you want low evening light.',
+        body: 'Warm 2700K suits the living rooms and bedrooms of older houses in Millville, and a basement den should stay warm too. Kitchens and bathrooms do better at 3000K, with a high-CRI lamp over the counter so a meal looks like a meal and not a gray plate. The garage or workshop corner can go cooler, since that is where you want crisp light to work by. Wherever you want low evening light, fit LED-rated dimmers so the lamps dim smoothly.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for LED Lighting',

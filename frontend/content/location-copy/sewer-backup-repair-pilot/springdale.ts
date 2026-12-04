@@ -4,7 +4,7 @@ export const springdale: LocationServiceCopy = {
   localParagraph:
     'In Springdale, building peaked in the 1960s and 1970s, and half its homes date from those two decades, by Census figures. Laterals of that vintage often run long under mature trees, which makes roots our first suspect. Four households in ten rent, and close to a quarter of homes are in complexes with five or more units on one shared line, so this page speaks to owners, landlords and managers, and tenants should go to management. A written flat figure gets your okay before any pipe is touched.',
   emergencyParagraph:
-    'What rises through a floor drain or tub is sewage, so kids and pets stay away. Shut down the dishwasher, washer and flushing, and warn management and neighbors in an apartment. Should it keep climbing with the main shutoff in safe reach, close it. A plumber usually gets to these calls the same day, weekends included.',
+    'Whatever comes up through a floor drain or tub is sewage, so kids and pets need to stay well back. Shut down the dishwasher, the washer and any flushing, because each one pushes more water into a line that is already full, and if you live in an apartment, warn management and the neighbors who share it. Should it keep climbing with the main shutoff in safe reach, close it. A plumber usually gets to these calls the same day, weekends included.',
   commonIntro:
     'Sixties and seventies houses and the larger complexes in Springdale tend to show a failing sewer line in one of these ways.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Springdale',
-        body: 'The camera goes first, fed through the cleanout while you look over our shoulder at the screen. Root masses get sheared with a cable, and a complex line glazed with grease gets the jetter. The camera then rides the line again so we can confirm the pipe past the stoppage is whole. Should the pipe have failed, your written flat figure arrives before a shovel. Walls that are still intact can often be lined, and a crushed or parted length gets swapped. We point out which side of the lot line holds the fault and record the line once it’s fixed.',
+        body: 'The camera goes first, fed through the cleanout while you look over our shoulder at the screen. Root masses get sheared with a cable, and a complex line glazed with grease gets the jetter instead. Afterward the camera rides the line a second time to confirm the pipe past the stoppage is whole. Should the pipe have failed, your written flat figure arrives before a shovel does. Walls that are still intact can often be lined, while a crushed or parted length gets swapped out. We point out which side of the lot line holds the fault and record the line again once it’s fixed.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Springdale',

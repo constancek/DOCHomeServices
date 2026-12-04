@@ -12,7 +12,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'Can a renter in Pleasant Ridge get a ceiling fan installed?',
-      a: 'Yes, once the property owner agrees and arranges the appointment. Ohio’s ORC 5321.04 (A)(4) means a fan provided by the landlord stays the landlord’s job to keep in good, safe order. We’re fan installers, not lease referees. Tenants are welcome to change remote cells or move the direction slider.',
+      a: 'Yes, once the property owner agrees and arranges the appointment. Under Ohio’s ORC 5321.04 (A)(4), a fan provided by the landlord stays the landlord’s job to keep in good, safe order, so the owner’s sign-off comes first. We’re fan installers, not lease referees. Tenants are welcome to change remote cells or move the direction slider.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Pleasant Ridge',
-        body: 'Owners on Ridge Avenue and the side streets can rule out a lot themselves. Take a screwdriver to every blade iron and the hanger, then press on the adhesive weights that come in the carton. A silent remote mostly means a spent cell. See that neither the chain nor the toggle has been left off, and push the reverse slider over as seasons change. An electrician should take a shallow plaster box built only for a lamp, any added circuit or toggle, a sloped attic room, and a fan that drones, gives off heat or sets bulbs flickering. Recessed lighting is part of our work as well.',
+        body: 'Owners on Ridge Avenue and the side streets can rule out a lot themselves before calling. For a wobble, take a screwdriver to every blade iron and the hanger, then press on the adhesive weights that come in the carton. A silent remote mostly means a spent cell. Check that neither the chain nor the toggle has been left off, and push the reverse slider over as seasons change. Past those checks, an electrician should take a shallow plaster box built only for a lamp, any added circuit or toggle, a sloped attic room, and a fan that drones, gives off heat or sets bulbs flickering. While we’re up there, recessed lighting is part of our work as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Pleasant Ridge',
-        body: 'Upstairs flats in a two-family often run warmer at the ceiling than at the floor. Reverse it and keep it crawling on low so air lifts from the centre and the warm band near the plaster spills down toward the floor. Upstairs and downstairs feel closer, and the gas furnace cycles a little less. A fan that was anchored and balanced properly is safe running either way.',
+        body: 'Upstairs flats in a two-family often run warmer at the ceiling than at the floor, and the ceiling fan can even that out in winter. Reverse it and keep it crawling on low so air lifts from the center and the warm band near the plaster spills down toward the floor. Upstairs and downstairs feel closer, and the gas furnace cycles a little less. A fan that was anchored and balanced properly is safe running either way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const pleasantRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan installation in Pleasant Ridge?',
-        a: 'You’ll get a single flat figure once the old box is in view. It rises for a lamp-only box, a sloped attic room, cable or a toggle we must add, and a damp-rated porch model. Where a permit is required, we pull it. Financing is open to qualifying homeowners.',
+        a: 'You’ll get a single flat figure once the old box is in view, because what’s holding the fixture up decides how much work the fan needs. The figure rises for a lamp-only box, a sloped attic room, cable or a toggle we must add, and a damp-rated porch model. Where a permit is required, we pull it, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Is a fan safe on a sloped attic ceiling in Pleasant Ridge?',

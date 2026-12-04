@@ -27,15 +27,15 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Greendale',
-        body: 'A Level 2 unit puts range back into the battery at a pace a household outlet can’t touch, and the car sits idle for less of the day. It charges after the house goes quiet and is ready by breakfast, which means no hunting for a public charger on the way home and no standing around while one frees up. Your own meter is usually the cheaper place to charge, and many utilities set lower off-peak rates, so ask the city utility what it charges. Done right, the breaker, wire and ground are sized to the unit and don’t overheat. A charger is a selling point later, too.',
+        body: 'A Level 2 unit puts range back into the battery at a pace a household outlet can’t touch, and the car sits idle for less of the day. It charges after the house goes quiet and is ready by breakfast, which means no hunting for a public charger on the way home and no standing around while one frees up. Your own meter is usually the cheaper place to charge, too, and many utilities set lower off-peak rates, so ask the city utility what it charges. For that overnight load, the breaker, wire and ground are sized to the unit so nothing overheats. Down the road, a charger is a selling point as well.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Greendale',
-        body: 'In Greendale, plenty of owners never move past Level 1. That cord came with the car, plugs into ordinary 120-volt power and refills slowly, a few miles in each hour, but for errands around town with the car parked near a good outlet it’s enough, and we’ll say so. Confirm nothing else shares that outlet’s circuit. Skip extension cords entirely, and don’t trust an outlet that’s aged, loose or warm. Once someone in the house commutes every weekday, or a second EV arrives, Level 2 on a separate 240-volt line pays off. Parking on the street usually takes a home charger off the table.',
+        body: 'In Greendale, plenty of owners never move past Level 1. That cord came with the car, plugs into ordinary 120-volt power and refills slowly, a few miles in each hour, but for errands around town with the car parked near a good outlet it’s enough, and we’ll say so. To use it safely, confirm nothing else shares that outlet’s circuit, skip extension cords entirely, and don’t trust an outlet that’s aged, loose or warm. Once someone in the house commutes every weekday, or a second EV arrives, Level 2 on a separate 240-volt line pays off, though parking on the street usually takes a home charger off the table.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Greendale',
-        body: 'A panel in Greendale gets judged on what the load calculation finds, never on the date stamped on the house. Clear numbers mean a fresh circuit dedicated to the charger. Tight numbers bring two quotes, one for a load-management device that holds charging back during heavy use and one for a panel upgrade, and the pick is yours. We pull the permit and arrange the inspection.',
+        body: 'A panel in Greendale gets judged on what the load calculation finds, never on the date stamped on the house. When the numbers come out clear, the charger gets a fresh circuit dedicated to it. When they come out tight, you get two quotes, one for a load-management device that holds charging back during heavy use and one for a panel upgrade, and the pick between them is yours. Whichever way the numbers fall, we pull the permit and arrange the inspection, so the paperwork is handled along with the wiring.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for EV Charger Installation',

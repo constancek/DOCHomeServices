@@ -12,7 +12,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'Who books new garage lighting at a rented townhouse in Burlington?',
-      a: 'Your landlord or property manager, because new fixtures, circuits or outdoor lights change the house itself. Swapping a dead bulb is still yours to handle. Ask the owner, and we can quote the job directly to them.',
+      a: 'Your landlord or property manager books it, because new fixtures, circuits or outdoor lights change the house itself. Swapping a dead bulb is still yours to handle. For anything past that, ask the owner to reach out, and we can quote the job directly to them.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Burlington',
-        body: 'Shop-style LED fixtures over the bench and LED panels across the bays are where most owners land in Burlington. They squeeze more light from less electricity, stay cool and outlive the builder’s originals by a long way, which suits a garage that has become a workspace. NOAA normals put the January low at CVG near 23°F, and even an attached garage drifts toward it overnight, so cold-rated fixtures are standard. We start with how you use the space and the wiring the builder left, then fit and test each fixture. Garages make dust, so give the lenses a wipe now and then.',
+        body: 'Shop-style LED fixtures over the bench and LED panels across the bays are where most owners land in Burlington. They squeeze more light from less electricity, stay cool and outlive the builder’s originals by a long way, which suits a garage that has become a workspace. NOAA normals put the January low at CVG near 23°F, and even an attached garage drifts toward it overnight, so cold-rated fixtures are standard. We start with how you use the space and the wiring the builder left, then fit and test each fixture. Upkeep afterward is light, though garages make dust, so give the lenses a wipe now and then.',
       },
       {
         title: 'Garage Lighting Layouts in Burlington',
@@ -44,7 +44,7 @@ export const burlington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of garage lighting in Burlington?',
-        a: 'The number of fixtures, how they’re laid out, the wiring and any added circuit decide it. One flat rate comes before anything starts, so the number is settled at the outset and never drifts mid-job. Qualifying homeowners can use financing.',
+        a: 'The number of fixtures, how they’re laid out, the wiring and any added circuit decide it. Once those are known, one flat rate comes before anything starts, so the number is settled at the outset and never drifts mid-job. Qualifying homeowners can use financing to spread that cost.',
       },
       {
         q: 'How long does lighting a big two-car garage take?',

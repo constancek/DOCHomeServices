@@ -31,7 +31,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Golf Manor',
-        body: 'A Phillips screwdriver and a stepladder solve a lot. Go over each blade screw and the bracket screws at the canopy; loose ones cause most wobble in these postwar bedrooms. Most new fans come with a small balancing kit, so stick its weights where the instructions say. A remote that does nothing may have a flat battery. Look at the pull chain and the wall switch, and set the direction slider for the season. We should handle a box not rated for fans, any new wiring or switch, and a fan that hums, smells hot or dims the lights. Recessed Lighting and Lighting Fixture Installation fit the same trip.',
+        body: 'A Phillips screwdriver and a stepladder solve a lot. Go over each blade screw and the bracket screws at the canopy; loose ones cause most wobble in these postwar bedrooms. Most new fans come with a small balancing kit, so stick its weights where the instructions say. A remote that does nothing may have a flat battery, and it’s also worth looking at the pull chain and the wall switch and setting the direction slider for the season. We should handle a box not rated for fans, any new wiring or switch, and a fan that hums, smells hot or dims the lights, and if you have other ceiling work in mind, recessed lighting or fixture installation can fit the same trip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Golf Manor',
@@ -40,11 +40,11 @@ export const golfManor: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians check what holds the fan and what powers it before mounting anything. A rebalance is sometimes the only cure, and we’ll tell you. Anything more is anchored, wired and balanced to code, at the price you okayed.',
+      'Our licensed electricians check what holds the fan and what powers it before mounting anything. Sometimes a rebalance is the only cure, and we’ll tell you so. When it needs more than that, the fan is anchored, wired and balanced to code, at the price you okayed.',
     sharedFaqs: [
       {
         q: 'How do you set the price for a fan installation in Golf Manor?',
-        a: 'We quote one flat figure after opening the ceiling box. It goes up if that box must be swapped for a fan-rated one, the room is tall, the fan needs fresh wiring or its own switch, or it’s a porch fan that has to be outdoor rated. Qualifying homeowners can finance it, handy when lights get done too.',
+        a: 'We quote one flat figure after opening the ceiling box and seeing what holds it. That figure goes up if the box must be swapped for a fan-rated one, the room is tall, the fan needs fresh wiring or its own switch, or it’s a porch fan that has to be outdoor rated. Qualifying homeowners can finance it, which helps when you have us do the lights on the same visit.',
       },
       {
         q: 'Can a fan hang safely from a sloped or very tall ceiling?',

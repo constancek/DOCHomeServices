@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in West Price Hill',
-        body: 'Most porches in West Price Hill have a solid roof overhead, which means a damp-rated ceiling fixture or wall lanterns do the job, and any indoor lamp that has been rusting out there for years should come down. Pieces exposed to rain need wet-rated hardware. Behind the house, the slope decides things. Riser lights in each step, path lights at the turns and under-rail lights on a raised deck keep people on their feet. Café strings across the yard hang from a support cable with strain relief. If the porch goes dark, check the wall switch and the breaker first.',
+        body: 'Most porches in West Price Hill have a solid roof overhead, which means a damp-rated ceiling fixture or wall lanterns do the job, and any indoor lamp that has been rusting out there for years should come down. Pieces the roof doesn’t shelter, where rain can reach them, need wet-rated hardware. Behind the house, the slope decides things: riser lights in each step, path lights at the turns and under-rail lights on a raised deck keep people on their feet. Café strings across the yard hang from a support cable with strain relief. If the porch goes dark, check the wall switch and the breaker before you call.',
       },
       {
         title: 'Patio Lighting Layouts in West Price Hill',
@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in West Price Hill',
-        body: 'Plenty of houses in West Price Hill have no receptacle on the back wall, and the porch lamp often hangs off wiring from another era. So we run a new circuit through the soffit or a shallow lawn trench, put a switch inside the door, and guard it with a GFCI and gasketed boxes made for January lows near 23°F. Inspection Bureau, Inc. (IBI) handles electrical permits, which we pull when one is required. The price comes first.',
+        body: 'Plenty of houses in West Price Hill have no receptacle on the back wall, and the porch lamp often hangs off wiring from another era. So we run a new circuit through the soffit or a shallow lawn trench, put a switch inside the door, and guard it with a GFCI and gasketed boxes made for January lows near 23°F. Inspection Bureau, Inc. (IBI) handles electrical permits for work like this, and we pull one when it’s required. You see the price before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Patio Lighting',

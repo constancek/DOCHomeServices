@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Blue Ash wiring is usually in decent shape. Census figures put the city’s median build year at 1981, with the 1980s its busiest building decade, so we rarely see fuse boxes or ungrounded outlets here. People book us for a reason: a sale or purchase, a finished basement, an addition, or a car charger or heat pump that a 1970s or 1980s panel may not have room for. We check the whole system, tell you what it can take, and price anything it needs before we start.',
+    'Wiring in Blue Ash is usually in decent shape. Census figures put the city’s median build year at 1981, with the 1980s its busiest building decade, so we rarely see fuse boxes or ungrounded outlets here. People book us for a reason: a sale or purchase, a finished basement, an addition, or a car charger or heat pump that a 1970s or 1980s panel may not have room for. We check the whole system, tell you what it can take, and price anything it needs before we start.',
   commonIntro:
     'Most Blue Ash homes are from the 1970s and 1980s, and their findings are more about capacity than age:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const blueAsh: LocationServiceCopy = {
     },
     {
       q: 'My Blue Ash basement took on water. Do I need the wiring checked?',
-      a: 'If water reached outlets, a panel or a furnace circuit, yes, before that circuit goes back on. The city has special flood hazard areas, and FEMA’s flood map shows whether your address is in one. Leave anything that got wet switched off. We test it and tell you what can stay and what has to be replaced.',
+      a: 'If water reached outlets, a panel or a furnace circuit, yes, before that circuit goes back on, and until then leave anything that got wet switched off. We test it and tell you what can stay and what has to be replaced. The city has special flood hazard areas, and FEMA’s flood map shows whether your address is in one.',
     },
   ],
   overrides: {

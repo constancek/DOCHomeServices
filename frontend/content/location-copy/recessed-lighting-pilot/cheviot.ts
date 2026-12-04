@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Most owners who ask us about recessed lighting in Cheviot are tired of one center globe doing all the work in a room. That globe is original to plenty of houses here. Census figures put the city’s median build year at 1946, and close to half its homes predate 1940, so expect plaster, lath and a shallow cavity beneath the second floor. In a two-family along Harrison Avenue, another household lives right overhead. Every can gets chalked onto the ceiling, and you sign off on the cost first.',
+    'Most owners who ask us about recessed lighting in Cheviot are tired of one center globe doing all the work in a room. That globe is original to plenty of houses here. Census figures put the city’s median build year at 1946, and close to half its homes predate 1940, so expect plaster, lath and a shallow cavity beneath the second floor. In a two-family along Harrison Avenue, another household lives right overhead, which is one more reason every can gets chalked onto the ceiling and you sign off on the cost first.',
   commonIntro:
     'Rooms framed around a single ceiling box are the norm, and in Cheviot, these are the jobs owners hand us most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Cheviot',
-        body: 'A center globe makes a bright puddle under itself and leaves the walls dim, which is the complaint we hear in nearly every older living room in Cheviot. So the visit starts with you showing us where dinner gets made, where homework happens and which path people walk at night. Space the cans too far apart and stripes of shade appear between them. Crowd them and the room turns harsh and flat. Then we propose a fixture count, choose housings for plaster, pull wire, mount and light each one. If a current light flutters, a new bulb or an LED-matched dimmer may settle it.',
+        body: 'A center globe makes a bright puddle under itself and leaves the walls dim, which is the complaint we hear in nearly every older living room in Cheviot. So the visit starts with you showing us where dinner gets made, where homework happens and which path people walk at night. Next we work out the spacing, because cans set too far apart leave stripes of shade between them, and crowding them turns the room harsh and flat. With that worked out, we propose a fixture count, choose housings for plaster, pull wire, mount and light each one. If the issue is a current light that flutters, a new bulb or an LED-matched dimmer may settle it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Cheviot',
-        body: 'First-floor ceilings in Cheviot usually sit under a floor rather than an attic, so joist depth decides which housing fits. Top-floor rooms under insulation take only cans rated for insulation contact. Older wiring sometimes shares those bays, and we keep clear of them or protect them as we fish new cable. Expect a load check on the existing circuit at minimum, and often a dedicated one. Remodels with the lath already stripped go faster. Where a permit applies, we pull it and meet the inspector, so the work is signed off before the ceiling is painted.',
+        body: 'First-floor ceilings in Cheviot usually sit under a floor rather than an attic, so joist depth decides which housing fits, while top-floor rooms under insulation take only cans rated for insulation contact. Older wiring sometimes shares those bays, and we keep clear of it or protect it as we fish new cable. Adding lights also means adding load, so expect a check on the existing circuit at minimum, and often a dedicated circuit. Remodels with the lath already stripped go faster, because the bays are open. Where a permit applies, we pull it and meet the inspector, so the work is signed off before the ceiling is painted.',
       },
       {
         title: 'LED Recessed Lighting by Room in Cheviot',
-        body: 'For a narrow pre-war kitchen, LED downlights aimed over the counters finally light the cutting board. A small bath gets a damp-listed trim near the tub. Upstairs hallways that ran on one dim globe glow evenly from stair to bedroom door. In a cellar den, wafer-thin LEDs keep the low ceiling clear. They sip power next to old incandescents and seldom burn out.',
+        body: 'For a narrow pre-war kitchen, LED downlights aimed over the counters finally light the cutting board. A small bath gets a damp-listed trim near the tub, and upstairs hallways that ran on one dim globe glow evenly from stair to bedroom door. Down in a cellar den, wafer-thin LEDs keep the low ceiling clear. In every one of those rooms, the LEDs sip power next to old incandescents and seldom burn out.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Recessed Lighting',

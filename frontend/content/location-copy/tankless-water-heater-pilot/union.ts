@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union was mostly farmland until the 1990s; Census figures put the median home at 2007, with about 80% built this century. So a tankless swap here is usually tidy work: the gas stub already sits near the old tank, a garage or basement wall is open, and the vent can leave through the rim joist. Gas service is common in the city. Plenty of owners call because a family has outgrown the tank the builder chose. We look first and fix the price before anything starts.',
+    'Union was mostly farmland until the 1990s, and Census figures put the median home at 2007, with about 80% built this century. That makes a tankless swap here usually tidy work: the gas stub already sits near the old tank, a garage or basement wall is open, and the vent can leave through the rim joist. Gas service is common in the city, and plenty of owners call because a family has outgrown the tank the builder chose. We look first and fix the price before anything starts.',
   emergencyParagraph:
-    'Water off the unit or its piping: turn its cold supply off, then gas or breaker. A gas odor: go out, don’t touch a switch or the pilot, phone the gas company from the street. Carbon monoxide alarm: people out, questions later. Newborns, grandparents and sick family can’t wait; most calls in Union see us that day, weekends too.',
+    'If water is coming off the unit or its piping, turn its cold supply off, then the gas or breaker. If you smell gas, go out, don’t touch a switch or the pilot, and phone the gas company from the street. A carbon monoxide alarm means people out first and questions later. Newborns, grandparents and sick family can’t wait, and most calls in Union see us that day, weekends too.',
   commonIntro:
     'Most calls about tankless we get from Union fall into one of these:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Union, and When You Don’t Need It',
-        body: 'Some outages need no technician. Is the gas valve turned on and the breaker set? A gas tankless heater also runs on household electricity, so a garage GFCI that has tripped, a loose plug or a neighborhood power loss shuts it down. The inlet screen collects grit; take it out and rinse it. A trickling faucet may not register enough flow for ignition, and a few cold seconds between showers is normal. Bring us in for codes that reappear, water that wavers or runs lukewarm, a unit dying mid-shower, ignition or flame sensor faults, scale buildup, or leaks at the valves. Both fixes get quoted.',
+        body: 'Some outages need no technician, so first confirm the gas valve is turned on and the breaker is set. A gas tankless heater also runs on household electricity, which means a garage GFCI that has tripped, a loose plug or a neighborhood power loss shuts it down too. The inlet screen collects grit, so take it out and rinse it clean. A trickling faucet may not register enough flow for ignition, and a few cold seconds between showers is normal. Bring us in for codes that reappear, water that wavers or runs lukewarm, a unit dying mid-shower, ignition or flame sensor faults, scale buildup, or leaks at the valves, and we quote both fixes.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Union',
-        body: 'Minerals in any water supply build a crust on the heat exchanger of every tankless heater. Each year we connect a pump across the service valves and circulate descaler through it, clean the cold inlet screen, check the vent and condensate drain on gas units, and finish with a flow and outlet heat reading at a nearby tap. Garage installs here are quick to reach.',
+        body: 'Minerals in any water supply build a crust on the heat exchanger of every tankless heater, which is why the service comes every year. On that visit we connect a pump across the service valves and circulate descaler through it, clean the cold inlet screen, check the vent and condensate drain on gas units, and finish with a flow and outlet heat reading at a nearby tap. Garage installs here are quick to reach, which keeps that visit short.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Nearly all our work in Union is in newer subdivisions, so the garage and basement layouts there are familiar. Licensed and insured, family owned since 1993, and we make it right or you don’t pay.',
+      'Nearly all our work in Union is in newer subdivisions, so the garage and basement layouts there are familiar. We’re licensed and insured, family owned since 1993, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is a tankless installation in Union?',
-        a: 'One flat rate, given before work begins. Gas or electric, changes to the gas line, vent or panel, and the mounting wall set it. A garage install beside an exterior wall keeps the labor short. Financing is available, with an instant credit decision on approval.',
+        a: 'One flat rate, given before work begins. What sets it is gas or electric, any changes to the gas line, vent or panel, and the wall the unit mounts on. A garage install beside an exterior wall keeps the labor short, since everything the unit needs is close at hand. Financing is available too, with an instant credit decision on approval.',
       },
       {
         q: 'Is a tankless water heater right for my house?',

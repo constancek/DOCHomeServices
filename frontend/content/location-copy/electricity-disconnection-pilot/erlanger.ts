@@ -29,15 +29,15 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Erlanger',
-        body: 'We begin by going over every part of the service, roof cap, mast, entrance cable, socket, panel and ground, because the tag on the door rarely tells the whole story. The findings set the job, mast, meter base or panel, and the scope of the permit. Here’s the part that matters most for your wait. We file that permit and ask for the inspector while the repair is still being scheduled, rather than afterward. Bonding and grounding are corrected to current code whether or not they caused the cut. Once the meter is back, breakers go on in sequence and you get a written list of concerns.',
+        body: 'We begin by going over every part of the service, roof cap, mast, entrance cable, socket, panel and ground, because the tag on the door rarely tells the whole story. The findings set the job, whether that’s the mast, meter base or panel, and the scope of the permit. What shortens your wait most is timing: we file that permit and ask for the inspector while the repair is still being scheduled, rather than afterward. Bonding and grounding are corrected to current code whether or not they caused the cut. Once the meter is back, breakers go on in sequence and you get a written list of concerns.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Erlanger',
-        body: 'In Erlanger, inspectors and utility crews tag services for worn panels, absent grounding, uncovered conductors and work that never saw a permit. A tag is an instruction to keep the service dead. Tidying the surface leaves it in place. It comes off after a licensed electrician deals with the true cause and the inspector passes that work. Save the door notice, since its printed reason gives our diagnosis a head start. As for the meter, if it’s pulled or locked, leave it be. Kentucky law treats tampering with it as a crime, and doing so would run current into equipment already condemned.',
+        body: 'In Erlanger, inspectors and utility crews tag services for worn panels, absent grounding, uncovered conductors and work that never saw a permit. A tag is an instruction to keep the service dead, and tidying the surface leaves it in place. It comes off only after a licensed electrician deals with the true cause and the inspector passes that work. Save the door notice in the meantime, since its printed reason gives our diagnosis a head start. If the meter has been pulled or locked, leave it be: Kentucky law treats tampering with it as a crime, and doing so would run current into equipment already condemned.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Erlanger',
-        body: 'Erlanger has a fair share of rentals, and houses go empty between leases or during a sale. A service idle that long gets a slow restart, because a panel or ground from the 1970s may lag the code. Some need a short inspection and some need a new panel, and we say which after looking. Rebuilding what’s there or installing a modern service sized for the house costs the same in labour, permit and inspection, so we quote both.',
+        body: 'Erlanger has a fair share of rentals, and houses go empty between leases or during a sale. A service idle that long gets a slow restart, because a panel or ground from the 1970s may lag the code. Some houses need only a short inspection and some need a new panel, and we say which after looking. Since rebuilding what’s there and installing a modern service sized for the house cost the same in labor, permit and inspection, we quote both and you compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'Can I reset or reinstall the meter myself in Erlanger?',
-        a: 'Please leave it. Reinstalling the meter or breaking its lock counts as tampering with utility equipment, which is a crime in Kentucky. You would also be re-energising the fault the utility cut you off for. We repair that fault and book the reconnect.',
+        a: 'Please leave it. Reinstalling the meter or breaking its lock counts as tampering with utility equipment, which is a crime in Kentucky, and you would also be re-energizing the fault the utility cut you off for. We repair that fault and book the reconnect.',
       },
     ],
   },

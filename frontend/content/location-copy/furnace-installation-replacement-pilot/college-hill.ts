@@ -4,7 +4,7 @@ export const collegeHill: LocationServiceCopy = {
   localParagraph:
     'In College Hill, a furnace job splits by era. Census counts show 35.4% of homes from 1939 or before, big houses where the furnace vents up a masonry chimney and the ducts predate it, and another 36.4% from 1940 to 1969, the brick ranches and capes that usually take a direct swap. Gas heats 54.7% of homes and electricity 39.1%, heat pumps included. Going condensing adds a sidewall vent and a drain line. We hand over the figure before starting, and say plainly when a repair will carry you.',
   emergencyParagraph:
-    'Around 100 nights a year reach freezing, per NOAA normals, too cold for babies, grandparents or anyone ill. If you smell gas, leave the switches and pilot alone and phone the gas company outside. When the CO alarm goes, everybody leaves. A dead furnace, or one with a condemned heat exchanger, usually gets replaced that day, weekends too.',
+    'Around 100 nights a year reach freezing, per NOAA normals, and a house without heat on those nights is too cold for babies, grandparents or anyone ill. If you smell gas, leave the switches and pilot alone and phone the gas company from outside, and if the CO alarm goes, everybody leaves. A dead furnace, or one with a condemned heat exchanger, usually gets replaced that day, weekends too.',
   commonIntro:
     'In houses from the 1920s and the 1950s alike, these tend to be the moments a furnace stops being worth repairing:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in College Hill',
-        body: 'We figure the load from your own rooms: square footage, attic insulation, window count and wall type, measured against a Cincinnati January. Old nameplates on the hill were often generous, and a furnace that big flicks on, overshoots and shuts off while the far bedroom waits. Gas customers generally return to gas; houses wired for electric heat keep it unless a gas service is in place. Radiator houses fed by a boiler need a boiler, since a furnace means ductwork from scratch. Dual fuel, heat pump plus gas backup, might earn one sentence. Flue, piping and ducts are examined, and the retired unit leaves on our truck.',
+        body: 'We figure the load from your own rooms: square footage, attic insulation, window count and wall type, measured against a Cincinnati January. Old nameplates on the hill were often generous, and a furnace that big flicks on, overshoots and shuts off while the far bedroom waits. Fuel usually stays the same, so gas customers generally return to gas, and houses wired for electric heat keep it unless a gas service is in place. Radiator houses fed by a boiler need a boiler, since a furnace means ductwork from scratch, and dual fuel, a heat pump plus gas backup, earns a brief mention as another route. Before the swap, flue, piping and ducts are examined, and the retired unit leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in College Hill',
-        body: 'Homeowners in College Hill have financing available on a new furnace. Applications get an answer immediately, and paying the balance off sooner adds no fee. You sign off on the flat total before we touch anything, so losing heat during a freeze isn’t a reason to wait and save. Owners of two- to four-family buildings along Hamilton Avenue qualify the same way.',
+        body: 'Homeowners in College Hill have financing available on a new furnace, and owners of two- to four-family buildings along Hamilton Avenue qualify the same way. Applications get an answer immediately, and paying the balance off sooner adds no fee. You sign off on the flat total before we touch anything, so losing heat during a freeze isn’t a reason to wait and save.',
       },
     ],
     whyTitle: 'Why Homeowners in College Hill Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const collegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new furnace in College Hill?',
-        a: 'A single fixed figure follows our estimate visit, and the job waits on your okay. Fuel, the load your house calculates to, flue changes, duct fixes and the path down to the furnace drive it. A big prewar house generally takes more furnace than a postwar ranch. Payment plans are an option.',
+        a: 'A single fixed figure follows our estimate visit, and the job waits on your okay. Fuel, the load your house calculates to, flue changes, duct fixes and the path down to the furnace drive it, and size alone moves it, since a big prewar house generally takes more furnace than a postwar ranch. If you’d rather not pay it all at once, payment plans are an option.',
       },
       {
         q: 'Is my old furnace worth repairing in College Hill?',

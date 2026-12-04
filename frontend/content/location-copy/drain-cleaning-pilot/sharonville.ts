@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'In Sharonville, a typical clog is skillet grease in the kitchen pipe or shower hair, seldom a crumbling antique line, because most housing here is fairly young. Census figures put the median home at 1974, with about seven in ten raised between 1960 and 1999. Roughly three units in ten sit in apartment buildings, where one stack collects many kitchens. Owners, landlords and associations book us, and tenants tell management. We pin down the cause, and the owner approves one fixed price before work begins.',
+    'In Sharonville, a typical clog is skillet grease in the kitchen pipe or shower hair, seldom a crumbling antique line, because most housing here is fairly young. Census figures put the median home at 1974, with about seven in ten raised between 1960 and 1999. Roughly three units in ten sit in apartment buildings, where one stack collects the drains of many kitchens. With that mix, owners, landlords and associations all book us, while tenants tell management about a clog. Whoever calls, we pin down the cause, and the owner approves one fixed price before work begins.',
   emergencyParagraph:
-    'Sewage or gray water bubbling back into a tub or basement is urgent. Toddlers, infants and anyone with weak immune defenses face the biggest risk, and drywall and carpet keep soaking it up until it’s removed. Stop all water use in the house. Most backups in Sharonville are opened the day you call, Saturdays and Sundays too.',
+    'Sewage or gray water bubbling back into a tub or basement is urgent. Toddlers, infants and anyone with weak immune defenses face the biggest risk, and drywall and carpet keep soaking it up until it’s removed, so stop all water use in the house to keep more from coming up. Most backups in Sharonville are opened the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Homes in Sharonville run from 1960s houses to 1990s subdivisions and large apartment buildings, and the drain trouble follows how each one is used. These are the signs behind most calls:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Sharonville',
-        body: 'Kitchen pipes jam more than anything else in Sharonville, thanks to fat, food scraps and disposal sludge, and in an apartment building every unit on the stack contributes. Bathroom drains slow from hair wrapped in soap film, quicker still where several people share one shower. Emptying the strainer and working a plunger are sensible first moves on a sluggish shower. Once drains in separate rooms stall together, the blockage is in the main. Removing it completely brings full flow back, clears odor-causing debris and pushes the next clog further off.',
+        body: 'Kitchen pipes jam more than anything else in Sharonville, thanks to fat, food scraps and disposal sludge, and in an apartment building every unit on the stack contributes. Bathroom drains slow from hair wrapped in soap film, quicker still where several people share one shower, and emptying the strainer and working a plunger are sensible first moves on a sluggish one. The pattern changes once drains in separate rooms stall together, because then the blockage is in the main. Removing it completely brings full flow back, clears odor-causing debris and pushes the next clog further off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Sharonville',
-        body: 'Every job begins with assessment, and a camera joins in when the clog is deep or keeps relapsing. A cable snake suits a plug in one spot, like a bathroom basin. Hydro jetting forces high-pressure water through the line and scrubs grease and hardened residue off the walls, so it is our tool for kitchen runs, apartment stacks and mains. A returning clog may mean roots or a broken, sagging section, and footage shows which, with damage treated as a repair. We test the flow before leaving and suggest optional yearly cleaning.',
+        body: 'Every job begins with assessment, and a camera joins in when the clog is deep or keeps relapsing. The tool then depends on the clog. A cable snake suits a plug in one spot, like a bathroom basin, while hydro jetting forces high-pressure water through the line and scrubs grease and hardened residue off the walls, so it is our tool for kitchen runs, apartment stacks and mains. A returning clog may mean roots or a broken, sagging section, and footage shows which, with damage treated as a repair. Before leaving, we test the flow, and we suggest optional yearly cleaning to keep the line that way.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Sharonville',
-        body: 'A newer pipe is still a pipe, and store chemicals corrode it the same way they corrode old ones. They also leave most of the clog in place after clearing a narrow channel, so the drain slows again quickly. In apartment buildings that chemical sits in a shared line. We take the buildup out of the pipe, which is the part that actually fixes the drain.',
+        body: 'A newer pipe is still a pipe, and store chemicals corrode it the same way they corrode old ones. They also clear only a narrow channel and leave most of the clog in place, so the drain slows again quickly. In apartment buildings the problem spreads, because that chemical sits in a line the other units share. Rather than burning a path through, we take the buildup out of the pipe, which is the part that actually fixes the drain.',
       },
     ],
     whyTitle: 'Why Homeowners and Property Managers in Sharonville Choose Us for Drain Cleaning',

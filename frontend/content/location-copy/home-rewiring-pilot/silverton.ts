@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton’s median home went up in 1959, Census figures show, and over four in ten date from the 1940s and 1950s. Wiring then assumed a radio, a toaster and a few lamps, so kitchens and bedrooms now run out of circuits. Close to six in ten homes are rented, many inside three- and four-unit buildings. The handful of prewar houses may lack a ground. Testing is step one. Healthy wiring gets a clean report, and anything else gets a scope and flat price on paper before a wall opens.',
+    'Silverton’s median home went up in 1959, Census figures show, and over four in ten date from the 1940s and 1950s. Wiring then assumed a radio, a toaster and a few lamps, so kitchens and bedrooms now run out of circuits, while the handful of prewar houses may lack a ground altogether. Close to six in ten homes are rented, many inside three- and four-unit buildings. Whoever owns the place, testing is step one. Healthy wiring gets a clean report, and anything else gets a scope and flat price on paper before a wall opens.',
   commonIntro:
     'Postwar houses and small apartment buildings in Silverton tend to show these signs:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Silverton',
-        body: 'For postwar houses and apartments here, rewiring buys capacity and safety. New circuits run central air, a modern kitchen and laundry without tripping or heating up, and the system settles down. Worn insulation and loose connections come out, lowering fire risk, and faulty wiring is a leading cause of house fires. Grounded receptacles take over from two-prong ones, and the work meets current code. Landlords field fewer tenant complaints, owners gain a house ready for smart devices and new lighting, and either sees stronger resale value when it’s time to sell.',
+        body: 'For postwar houses and apartments here, rewiring buys capacity and safety. New circuits run central air, a modern kitchen and laundry without tripping or heating up, so the system settles down. On the safety side, worn insulation and loose connections come out, which lowers fire risk, and that counts because faulty wiring is a leading cause of house fires. Grounded receptacles take over from two-prong ones, and the work meets current code. The gains last well past the job: landlords field fewer tenant complaints, owners gain a house ready for smart devices and new lighting, and either sees stronger resale value when it’s time to sell.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Silverton',
-        body: 'Readings from the tester decide, never the building’s age. In Silverton, plenty of jobs stay partial, such as a fourplex unit with dying runs, kitchen counters that need dedicated lines, or two-slot outlets turned into grounded ones. Should original wire run through the whole building, or aluminum appear in a later addition, a whole-building quote joins the partial, with new breakers, loads redistributed and, where the panel is full, a larger panel. The owner picks between them. A tripped GFCI is worth resetting before you call, and so is a breaker that might now hold. Healthy wire behind an old fuse box may need nothing but a panel.',
+        body: 'Readings from the tester decide, never the building’s age. In Silverton, plenty of jobs stay partial, such as a fourplex unit with dying runs, kitchen counters that need dedicated lines, or two-slot outlets turned into grounded ones. Should original wire run through the whole building, or aluminum appear in a later addition, a whole-building quote joins the partial, with new breakers, loads redistributed and, where the panel is full, a larger panel, and the owner picks between them. The tests can point the other way too, since healthy wire behind an old fuse box may need nothing but a panel. Before you call about dead outlets, a tripped GFCI is worth resetting, and so is a breaker that might now hold.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Silverton',
-        body: 'Most residents in Silverton stay home while we work. We go room by room, or unit by unit in apartment buildings, with notice before each outage. The written scope names the walls and ceilings we’ll open. The village contracts with National Inspection Corporation (NIC) to enforce its building and electrical codes, and we file the permit with the village and arrange that inspection.',
+        body: 'Most residents in Silverton stay home while we work, because we go room by room, or unit by unit in apartment buildings, with notice before each outage, and the written scope names the walls and ceilings we’ll open. On the permit side, the village contracts with National Inspection Corporation (NIC) to enforce its building and electrical codes, and we file the permit with the village and arrange that inspection.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Silverton Choose Us for Home Rewiring',

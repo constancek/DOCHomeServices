@@ -31,11 +31,11 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up pays in Wetherington for a furnace nobody has serviced, for a home you just bought, or when a burning-dust smell keeps on past the first few days of heat. A new rattle or squeal, or the start of short cycling, is worth a visit too. It isn’t worth it on a furnace serviced in the last year that runs normally, or one that has stopped heating; that’s a Furnace Repair visit. If your home has a heat pump, book heat pump service. Owners can change dirty filters, keep vents open, replace thermostat batteries and keep the area clear. Once a year is enough.',
+        body: 'A tune-up pays in Wetherington for a furnace nobody has serviced, for a home you just bought, or when a burning-dust smell keeps on past the first few days of heat. A new rattle or squeal, or the start of short cycling, is worth a visit too, since those changes often show up before a breakdown. It isn’t worth it on a furnace serviced in the last year that runs normally, or on one that has stopped heating, because that’s a Furnace Repair visit. If your home has a heat pump, book heat pump service instead. Between visits, owners can change dirty filters, keep vents open, replace thermostat batteries and keep the area clear, and with that care, once a year is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Wetherington',
-        body: 'Gas is the main heating fuel in Wetherington, so most visits mean checking burners, igniter, flame sensor, the gas connection, heat exchanger and venting, plus the condensate drain where there is one. Electric furnaces are less common here; on those we test the heating elements, sequencers, wiring and airflow. Homes with a heat pump on the electric side should book heat pump service.',
+        body: 'Gas is the main heating fuel in Wetherington, so most visits mean checking burners, igniter, flame sensor, the gas connection, heat exchanger and venting, plus the condensate drain where there is one. Electric furnaces are less common here, and on those we test the heating elements, sequencers, wiring and airflow instead. Where the electric side of the house runs on a heat pump, book heat pump service, which covers that equipment.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Book Furnace Maintenance With Us',

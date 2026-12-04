@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Housing in Taylor Mill splits into two eras, and the install changes with each. Census figures show 31.4% of homes were built from 1940 to 1959 and 39.4% from 1980 to 1999. The postwar houses often keep the heater in a basement with an older flue and a stiff shutoff valve to replace; the newer ones usually take a direct swap in a garage or utility room. Either way, we tell you first if a repair, not a new tank, will solve it.',
   emergencyParagraph:
-    'If water is running from under the heater, close the cold inlet valve above it, then its gas or breaker. Smell gas and nobody touches a switch; walk out and phone the gas company. A carbon monoxide alarm sends the family out first. Infants, grandparents and the sick feel it worst. Same-day swaps on most calls, weekends too.',
+    'If water is running from under the heater, close the cold inlet valve above it, then shut its gas or breaker. If you smell gas, nobody touches a switch; walk out and phone the gas company. A carbon monoxide alarm sends the family out first, since infants, grandparents and the sick feel it worst. On most calls we swap the heater the same day, weekends too.',
   commonIntro:
     'In Taylor Mill, these are the usual reasons for a new water heater:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Taylor Mill',
-        body: 'Choose the size by how your household uses hot water, not by what the last owner picked. We ask about people, bathrooms and the morning schedule. We keep the house on the fuel it already uses, gas or electric, and check the gas line and venting before setting a gas heater. In Kentucky the state does plumbing inspections, so we pull the permit and arrange it. Tankless fits a few houses here, though a tank suits most. We haul the old heater away when we leave.',
+        body: 'Choose the size by how your household uses hot water, not by what the last owner picked, which is why we ask about people, bathrooms and the morning schedule. We keep the house on the fuel it already uses, gas or electric, and on a gas heater we check the gas line and venting before setting it. In Kentucky the state does plumbing inspections, so we pull the permit and arrange the visit. Tankless fits a few houses here, though a tank suits most. When we leave, the old heater goes with us.',
       },
       {
         title: 'Financing a New Water Heater in Taylor Mill',

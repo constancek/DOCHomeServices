@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'More than a third of the homes predate 1940 in College Hill, by Census figures, and much of the rest filled in through the 1940s, 1950s and 1960s. Breaker boxes from those decades were sized for a house with a radio and a fridge, so plenty are packed, and whether a protector fits is settled once the cover comes off. About half of households rent. We check the box first, say plainly when strips will do, and lock in the price before work begins.',
+    'More than a third of the homes predate 1940 in College Hill, by Census figures, and much of the rest filled in through the 1940s, 1950s and 1960s. Breaker boxes from those decades were sized for a house with a radio and a fridge, so plenty are packed, and whether a protector fits is settled once the cover comes off. About half of households rent, so the go-ahead often comes from a landlord, and in every case we check the box first, say plainly when strips will do, and lock in the price before work begins.',
   commonIntro:
     'These are the signs we hear about most from houses and apartments around Hamilton Avenue in College Hill.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in College Hill',
-        body: 'In College Hill, plenty of callers don’t need a panel unit. A tenant, or anybody whose electronics fit on one TV stand and one desk, is well covered by two solid strips. Protection at the box starts paying when a house runs central air, a furnace run by its own control board, a smart fridge and a pile of gadgets on the network, and the strips stay put. Before booking, consider whether lights that dip or breakers that trip are the actual fault; usually it’s a loose splice or a tired breaker, and we look for that first. Strips that took a beating years ago may be spent.',
+        body: 'In College Hill, plenty of callers don’t need a panel unit. A tenant, or anybody whose electronics fit on one TV stand and one desk, is well covered by two solid strips. Protection at the box starts paying when a house runs central air, a furnace run by its own control board, a smart fridge and a pile of gadgets on the network, and even then the strips stay put. Strips that took a beating years ago may be spent, so they are worth checking either way. Before booking, also consider whether lights that dip or breakers that trip are the actual fault; usually it’s a loose splice or a tired breaker, and we look for that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in College Hill',
-        body: 'A protector works best mounted near the main breaker with short wires, so we start by checking for an open slot there. If the box is full or worn out, it gets addressed first, sometimes with a replacement, and the decision stays with you. Wiring follows code and the maker’s instructions. Inspection Bureau, Inc. reviews and inspects electrical permits for addresses in College Hill, and we take care of that paperwork.',
+        body: 'A protector works best mounted near the main breaker with short wires, so we start by checking for an open slot there. If the box is full or worn out, it gets addressed first, sometimes with a replacement, and the decision stays with you. Once there is a sound place to mount it, the wiring follows code and the maker’s instructions. Inspection Bureau, Inc. reviews and inspects electrical permits for addresses in College Hill, and we take care of that paperwork for you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Surge Protection',

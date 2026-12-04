@@ -27,7 +27,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Glendale',
-        body: 'Porches on the older houses here suit one ceiling lantern or a pair of sconces in a style that fits the house, each with a damp listing because the roof stops rain but not wet air. Out on an open terrace, sconces, step lights and path lights need a wet listing. Bistro strings over a garden table hang from a taut steel cable, gripped at each anchor, never from their own cord. A soft uplight on a big tree or a garden wall suits the setting. If a porch receptacle goes dead, push its GFCI reset and check the breaker first.',
+        body: 'Porches on the older houses here suit one ceiling lantern or a pair of sconces in a style that fits the house, each with a damp listing because the roof stops rain but not wet air. Out on an open terrace, sconces, step lights and path lights need a wet listing. Bistro strings over a garden table hang from a taut steel cable, gripped at each anchor, never from their own cord. A soft uplight on a big tree or a garden wall suits the setting. As for a porch receptacle you already have, if it goes dead, push its GFCI reset and check the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Glendale',
@@ -35,12 +35,12 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Glendale',
-        body: 'Houses built before the war here rarely came with an outdoor receptacle. New wire usually reaches the porch through its ceiling or a soffit, or the terrace through a shallow trench under lifted sod, and you hear which, with the price, before anything opens. A switch inside the door can run it. Ground-fault protection guards each outdoor circuit, splices are closed into weather-tight boxes, and we file a permit wherever one is required.',
+        body: 'Houses built before the war here rarely came with an outdoor receptacle. New wire usually reaches the porch through its ceiling or a soffit, or the terrace through a shallow trench under lifted sod, and you hear which, with the price, before anything opens, along with the option of a switch inside the door to run it. Ground-fault protection guards each outdoor circuit, splices are closed into weather-tight boxes, and we file a permit wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who plan porch and terrace light around your evenings there and keep every run of cable out of sight. Each circuit is ground-fault protected on wire built for weather, and the price is agreed first.',
+      'Our licensed electricians plan porch and terrace light around your evenings there and keep every run of cable out of sight. Each circuit is ground-fault protected on wire built for weather, and the price is agreed before any of it goes in.',
     sharedFaqs: [
       {
         q: 'What does porch or terrace lighting cost in Glendale?',
@@ -48,11 +48,11 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How long does a porch lighting job take in Glendale?',
-        a: 'Most patio installs are done in a single day. The part that disturbs anything is new cable, through the porch ceiling, a soffit or a thin cut in the lawn, and we show you which beforehand. On an old porch we keep every opening small.',
+        a: 'Most patio installs are done in a single day. The only part that disturbs anything is running new cable, whether through the porch ceiling, a soffit or a thin cut in the lawn, and we show you which route before we start. On an old porch we keep every opening small, so there is little to patch afterward.',
       },
       {
         q: 'How do you keep porch and terrace lights safe in Glendale?',
-        a: 'Ground-fault protection trips the moment rainwater finds a path to ground. Porch lanterns are damp-listed, terrace lamps are wet-listed, splices are closed into weather-tight boxes, and an indoor fixture that has been rusting on the porch for years is replaced with one listed for it.',
+        a: 'Ground-fault protection comes first, because it trips the moment rainwater finds a path to ground. Each fixture is matched to its spot as well: porch lanterns are damp-listed, terrace lamps are wet-listed, splices are closed into weather-tight boxes, and an indoor fixture that has been rusting on the porch for years is replaced with one listed for it.',
       },
     ],
   },

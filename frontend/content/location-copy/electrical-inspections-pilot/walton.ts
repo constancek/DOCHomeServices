@@ -27,7 +27,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some Walton problems aren’t problems. Reset any GFCI in the kitchen, bathrooms, garage and outside, since one tripped GFCI can kill outlets elsewhere. Check the bulb, and whether a dead outlet is the one a wall switch controls. A breaker that resets once and stays on can be left. Book an inspection if the house still has two-prong outlets throughout or an old fuse box, cords run as permanent wiring, or flickering across several circuits, or if you’re buying an older house with no record of electrical work. We explain findings on site and in writing.',
+        body: 'Some Walton problems aren’t problems. Start by resetting any GFCI in the kitchen, bathrooms, garage and outside, since one tripped GFCI can kill outlets elsewhere. Then check the bulb, and whether a dead outlet is the one a wall switch controls. A breaker that resets once and stays on can be left. The signs that do call for an inspection are two-prong outlets throughout or an old fuse box, cords run as permanent wiring, or flickering across several circuits, and the same goes if you’re buying an older house with no record of electrical work. We explain findings on site and in writing.',
       },
       {
         title: 'Inspection, Repair or Rewire in Walton?',
@@ -36,7 +36,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Walton Homeowners and Landlords Call Us',
     whyParagraph:
-      'Walton mixes old and new houses, and 26.8% of its homes are rented. Each gets the same visit: a licensed, insured, background-checked technician and a flat-rate price approved before any work.',
+      'Walton mixes old and new houses, and 26.8% of its homes are rented. Whatever the house and whoever lives in it, each gets the same visit: a licensed, insured, background-checked technician and a flat-rate price approved before any work.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Walton?',

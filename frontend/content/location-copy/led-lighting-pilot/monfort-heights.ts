@@ -27,7 +27,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Monfort Heights',
-        body: 'In Monfort Heights, a 1950s ranch and a 2000s two-story need different LED plans, so the room and how you use it come first. LED creates light as current moves through a semiconductor, without a filament glowing hot, so the fixture runs cool, uses less electricity and needs replacing far less. The choices run from recessed LED and under-cabinet light to strip accents and stronger garage fixtures. We review the layout, recommend fixtures and positions, plan the connections, install, check brightness and confirm code. One dead light deserves a fresh bulb and a look at the breaker before anything else.',
+        body: 'In Monfort Heights, a 1950s ranch and a 2000s two-story need different LED plans, so the room and how you use it come first. The choices run from recessed LED and under-cabinet light to strip accents and stronger garage fixtures, and all of them share the same advantage: LED creates light as current moves through a semiconductor, without a filament glowing hot, so the fixture runs cool, uses less electricity and needs replacing far less. We review the layout, recommend fixtures and positions, plan the connections, install, check brightness and confirm code. If an existing light goes dead, it deserves a fresh bulb and a look at the breaker before anything else.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Monfort Heights',
@@ -44,7 +44,7 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED lighting installation in Monfort Heights?',
-        a: 'One flat rate, named before we begin. The LED hardware itself has become cheap, which leaves labor and wire as the real cost, whether that’s recessed housings, under-cabinet runs, a fresh circuit or old dimmers coming out. How many fixtures, what style and how fiddly the house is decide the number. Financing is available for qualifying homeowners.',
+        a: 'We price it as one flat rate, named before we begin. The LED hardware itself has become cheap, which leaves labor and wire as the real cost, whether that’s recessed housings, under-cabinet runs, a fresh circuit or old dimmers coming out. How many fixtures you want, what style they are and how fiddly the house is decide the number, and if that number is more than you’d like to pay at once, financing is available for qualifying homeowners.',
       },
       {
         q: 'Why does my LED lighting flicker or hum in a house in Monfort Heights?',

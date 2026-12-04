@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, a lighting job might be an early 1900s house off Dixie Highway, a ranch from the 1960s or a unit in an apartment block. Census figures put the median home at 1971, and over half the city’s homes are detached houses, and many others are rented. The oldest places tend to have plaster and one fixture per room. Mid-century ones lean on a center light and a murky hall. Our first step is pulling the fixture, letting you see the box and quoting from there.',
+    'In Fort Mitchell, a lighting job might be an early 1900s house off Dixie Highway, a ranch from the 1960s or a unit in an apartment block. Census figures put the median home at 1971, over half the city’s homes are detached houses, and many others are rented. Each era brings its own trouble: the oldest places tend to have plaster and one fixture per room, while mid-century ones lean on a center light and a murky hall. Whatever the house, our first step is pulling the fixture, letting you see the box and quoting from there.',
   commonIntro:
     'In Fort Mitchell, both owners of older houses and the landlords who rent out units send us a similar set of complaints.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Fort Mitchell',
-        body: 'Houses around here were mostly lit one way, but nobody uses a kitchen the way they use a den. So the kitchen gets concentrated task light on its counters, usually recessed lights or a fixture over the spot where you cook. Living and dining rooms gain from layering, a broad glow overhead and accent light on artwork, a mantel or a cabinet. Bedrooms and bathrooms get fixtures in keeping with their style. A basement or garage gets an even spread so no corner hides the toolbox. Before anything else, a light that has quit deserves a fresh bulb and a glance at its switch and breaker.',
+        body: 'Houses around here were mostly lit one way, but nobody uses a kitchen the way they use a den. So the kitchen gets concentrated task light on its counters, usually recessed lights or a fixture over the spot where you cook. Living and dining rooms gain from layering, a broad glow overhead and accent light on artwork, a mantel or a cabinet. Bedrooms and bathrooms get fixtures in keeping with their style, and a basement or garage gets an even spread so no corner hides the toolbox. Before you book any of that, though, a light that has quit deserves a fresh bulb and a glance at its switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Fort Mitchell',

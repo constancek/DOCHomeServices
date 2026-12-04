@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Here the basement belongs to a house or townhouse, because big apartment and condo buildings hold a large slice of the homes in East Walnut Hills. Census counts date half of all units to 1939 or earlier, so expect low cellars, damp brick or stone and wiring nobody has touched in generations. Lately owners want those rooms to earn their keep as offices, gyms or guest space. Pricing waits until we have looked up at the ceiling and traced the circuit, and you agree to it first.',
+    'Here the basement belongs to a house or townhouse, because big apartment and condo buildings hold a large slice of the homes in East Walnut Hills. Census counts date half of all units to 1939 or earlier, so expect low cellars, damp brick or stone and wiring nobody has touched in generations. That is a lot to work around now that owners want those rooms to earn their keep as offices, gyms or guest space. Pricing waits until we have looked up at the ceiling and traced the circuit, and you agree to it first.',
   commonIntro:
     'Around DeSales Corner and along Madison Road, owners of the older houses and townhouses describe these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in East Walnut Hills',
-        body: 'Owners here mostly ask us for recessed lighting, since a cellar beneath an old house never has headroom to give away. The cans sit up inside the ceiling plane, nothing dangles, and when spacing is right the room fills with light without bright and dark patches. LED inside those cans keeps output constant, sips electricity next to old bulbs and stays cool in a sealed room below grade. Planning starts with the room’s purpose, then ceiling height and layout, where each fixture lands, the cable route, installation, and a final brightness and code check. If an existing light dies, a new bulb and a glance at the breaker come first.',
+        body: 'Owners here mostly ask us for recessed lighting, since a cellar beneath an old house never has headroom to give away. The cans sit up inside the ceiling plane, nothing dangles, and when spacing is right the room fills with light without bright and dark patches. Putting LED inside those cans keeps output constant, sips electricity next to old bulbs and stays cool in a sealed room below grade. Planning starts with the room’s purpose, then moves through ceiling height and layout, where each fixture lands, the cable route, installation, and a final brightness and code check. If an existing basement light simply dies, a new bulb and a glance at the breaker come first.',
       },
       {
         title: 'Basement Lighting Layouts in East Walnut Hills',

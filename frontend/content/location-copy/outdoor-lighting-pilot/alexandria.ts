@@ -27,7 +27,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Alexandria',
-        body: 'Newer houses here call for two separate kits of parts. On the walls, line-voltage fixtures replace the builder’s coach lanterns, add a motion head over the side door or light the house number. Out in the lawn, a 12-volt transformer feeds path heads along the walk, uplights aimed into young trees and small spots grazing stone on the front. Anything mounted or staked outdoors must carry a wet-location listing, because an indoor lamp left in the weather gives out within a season or two. LED keeps the draw low. For a lamp that quits, check the bulb, then the wall switch, then the breaker, then any tripped GFCI.',
+        body: 'Newer houses here call for two separate kits of parts. On the walls, line-voltage fixtures replace the builder’s coach lanterns, add a motion head over the side door or light the house number. Out in the lawn, a 12-volt transformer feeds path heads along the walk, uplights aimed into young trees and small spots grazing stone on the front. Anything mounted or staked outdoors must carry a wet-location listing, because an indoor lamp left in the weather gives out within a season or two, and LED in either kit keeps the draw low. When a lamp quits, check the bulb, then the wall switch, then the breaker, then any tripped GFCI.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Alexandria',

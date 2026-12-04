@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Along Colerain Avenue, beside the biggest park in the city’s system, the typical home in Mount Airy was built in 1964, by Census figures. Roughly four homes in ten are detached houses, about as many sit in complexes of five or more units, and three households in five rent. Postwar lots tend to have long laterals with joints for roots, while complexes funnel many kitchens into one pipe. Tenants go through management. The camera finds the cause, and the price is agreed in writing first.',
+    'Along Colerain Avenue, beside the biggest park in the city’s system, the typical home in Mount Airy was built in 1964, by Census figures. Roughly four homes in ten are detached houses, about as many sit in complexes of five or more units, and three households in five rent. Postwar lots tend to have long laterals with joints for roots, while complexes funnel many kitchens into one pipe. Tenants go through management, and in every case the camera finds the cause and the price is agreed in writing first.',
   emergencyParagraph:
-    'Wastewater on a floor is loaded with bacteria, so toddlers and the cat belong elsewhere. Shut off showers and the washer, and knock on doors along a shared line. If it keeps climbing and the valve is handy, turn it. MSD asks for a report within 48 hours. Most calls get a plumber that day, weekends too.',
+    'Wastewater on a floor is loaded with bacteria, so toddlers and the cat belong elsewhere until it’s cleaned up. Shut off showers and the washer to stop feeding the backup, and knock on doors along a shared line so the neighbors do the same. If it keeps climbing and the valve is handy, turn it. MSD asks for a report within 48 hours, and most calls get a plumber that day, weekends too.',
   commonIntro:
     'Between the postwar houses and the complexes of Mount Airy, a choking sewer usually gives itself away like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Airy',
-        body: 'In Mount Airy, the causes split two ways. In houses from the 1950s to the 1970s, a lateral often runs a long way to the street, and length means joints, and joints mean roots. A long run also settles, leaving a dip where water sits and paper piles up. In the complexes, grease is the usual suspect, because so many cooktops drain into the same building sewer. Older cast iron or clay can crack outright. Sometimes the city main is the plugged part. Each of those wants a different remedy, hence the camera.',
+        body: 'In Mount Airy, the causes split two ways. In houses from the 1950s to the 1970s, a lateral often runs a long way to the street, and length means joints, and joints mean roots. A long run also settles, leaving a dip where water sits and paper piles up. In the complexes, grease is the usual suspect, because so many cooktops drain into the same building sewer. Older cast iron or clay can also crack outright, and sometimes the plugged part is the city main rather than anything on your lot. Since each of those wants a different remedy, the camera goes in before we pick one.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Airy',
@@ -46,11 +46,11 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do the moment sewage appears in Mount Airy?',
-        a: 'Clear the room of kids and pets and stop every faucet, flush and appliance that drains, including in neighboring units on the same pipe. Turn the water valve off if the level rises and you can reach it safely. Then call. Flooring, drywall or carpet that absorbed sewage has to be removed and replaced.',
+        a: 'Clear the room of kids and pets and stop every faucet, flush and appliance that drains, including in neighboring units on the same pipe. Turn the water valve off if the level rises and you can reach it safely, then call us. Once the line is cleared, any flooring, drywall or carpet that absorbed sewage has to be removed and replaced.',
       },
       {
         q: 'How is the price set for a sewer backup in Mount Airy?',
-        a: 'By what is actually wrong. Cutting roots from a long postwar lateral is lighter work than replacing a crushed run of pipe. We skip the phone estimate that balloons at the house. After the camera, you get a written fixed price, and nothing starts until you agree. Financing is open to qualifying homeowners.',
+        a: 'By what is actually wrong. Cutting roots from a long postwar lateral is lighter work than replacing a crushed run of pipe, and a phone estimate can’t tell the two apart, which is how those numbers balloon at the house. So we skip that step. After the camera, you get a written fixed price, nothing starts until you agree, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Will the lawn in Mount Airy get dug up for a sewer repair?',

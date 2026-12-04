@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Off Vine Street near the fairgrounds, garage lighting in Carthage often begins with a pull chain swinging under one bulb in a detached garage on a line run from the house generations ago. Census figures put the median home here at 1938, so garages behind the yard or facing the alley are common, and some lots never got one. A fair share of homes are rented. We find out how the garage gets used, test what that old line can carry and price the work before starting.',
+    'Off Vine Street near the fairgrounds, garage lighting in Carthage often begins with a pull chain swinging under one bulb in a detached garage on a line run from the house generations ago. Census figures put the median home here at 1938, so garages behind the yard or facing the alley are common, and some lots never got one. A fair share of homes are rented, so the owner may be the one approving the work. Whoever books it, we find out how the garage gets used, test what that old line can carry and price the work before starting.',
   commonIntro:
     'Owners and landlords near Seymour Avenue and North Bend Road in Carthage usually reach us after one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Carthage',
-        body: 'Around Carthage, the old pull chain usually comes down first. In its place go shop-style LED fixtures wired to a switch by the side door, and a utility light hung right above the bench. LEDs give far more light per bit of electricity, run cool and rarely need replacing. NOAA normals count about 100 nights a year at or below freezing, and a detached garage feels every one, so only cold-rated fixtures go up. If a light dies, try a new bulb, the switch, the breaker and the GFCI reset button first. We settle placement only after seeing how you use the space and how it’s wired.',
+        body: 'Around Carthage, the old pull chain usually comes down first. In its place go shop-style LED fixtures wired to a switch by the side door, and a utility light hung right above the bench. LEDs give far more light per bit of electricity, run cool and rarely need replacing. NOAA normals count about 100 nights a year at or below freezing, and a detached garage feels every one, so only cold-rated fixtures go up. We settle placement only after seeing how you use the space and how it’s wired. If a light dies later, try a new bulb, the switch, the breaker and the GFCI reset button first.',
       },
       {
         title: 'Garage Lighting Layouts in Carthage',
-        body: 'A brighter bulb in the old socket only sharpens your shadow. Several fixtures spread across the ceiling clear it, since light then hits the bench and shelves from more than one side. In Carthage, garages host workshops, bikes, lawn gear and the odd car, so we place light where you work and reach. A weight room needs even light over the floor so footing stays visible. Good coverage shows up tools and cords on the floor and cuts down on trips. A few hours covers most installs.',
+        body: 'A brighter bulb in the old socket only sharpens your shadow. Several fixtures spread across the ceiling clear it, since light then hits the bench and shelves from more than one side. In Carthage, garages host workshops, bikes, lawn gear and the odd car, so we place light where you work and reach. A weight room needs even light over the floor so footing stays visible. Good coverage also shows up tools and cords lying on the floor, which cuts down on trips, and a few hours covers most installs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Carthage',

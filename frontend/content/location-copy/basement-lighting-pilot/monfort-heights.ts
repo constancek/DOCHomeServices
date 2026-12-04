@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'In Monfort Heights, lower levels span everything from 1950s block basements refinished twice to newer poured ones with joists still bare, so the ceiling settles most quotes. Census figures put the middle house at 1975, with a third built between 1940 and 1979 and nearly a quarter since 2000. Detached houses dominate, and roughly one home in five is rented. Older rec rooms often hide under acoustic tile, still tied to their original lighting circuit. We inspect ceiling and circuit, then commit to a flat number.',
+    'In Monfort Heights, lower levels span everything from 1950s block basements refinished twice to newer poured ones with joists still bare, so the ceiling settles most quotes. Census figures put the middle house at 1975, with a third built between 1940 and 1979 and nearly a quarter since 2000. Detached houses dominate, and roughly one home in five is rented. The older rec rooms are where surprises hide, often under acoustic tile and still tied to their original lighting circuit. We inspect ceiling and circuit, then commit to a flat number.',
   commonIntro:
     'Across this part of Green Township, these are the lower-level complaints we hear most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Monfort Heights',
-        body: 'Recessed cans rank as the upgrade we install most in finished lower levels around Monfort Heights. They sit inside the ceiling, look tidy and throw light evenly, so a modest basement ceiling never feels squashed. LED belongs in those cans for an enclosed room, since brightness holds steady, running costs drop and heat output stays low. Planning begins with your use of that space, then we check clearance and layout, choose spots, route safe wiring, mount each can, test output and confirm code. Try swapping a bulb and resetting the breaker before you ring us.',
+        body: 'Recessed cans rank as the upgrade we install most in finished lower levels around Monfort Heights. They sit inside the ceiling, look tidy and throw light evenly, so a modest basement ceiling never feels squashed. LED belongs in those cans for an enclosed room, since brightness holds steady, running costs drop and heat output stays low. Planning begins with how you use that space; then we check clearance and layout, choose spots, route safe wiring, mount each can, test output and confirm code. If the lights you already have go dark, try swapping a bulb and resetting the breaker before you ring us.',
       },
       {
         title: 'Basement Lighting Layouts in Monfort Heights',

@@ -4,7 +4,7 @@ export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
     'By Census count, about half the housing in East Walnut Hills was built before 1940, and those big side-street houses were wired when a parlor got one receptacle. Desks, kitchens and chargers now hang off strips, and a few rooms keep ungrounded outlets. The postwar condo and apartment towers more often ask for GFCI protection or a new circuit during a remodel. Before quoting, we put a meter on the receptacle, its circuit and your panel, tell you if resetting something was the cure, and fix the figure in writing.',
   emergencyParagraph:
-    'In East Walnut Hills, a charred or sparking receptacle, a hot switch, a burnt odor, a shock, a fused plug or a breaker refusing to stay up deserves a visit today. If reaching your panel is safe and dry, shut that breaker. Should smoke or fire appear, get clear and dial 911. Saturday or Sunday, we’re usually there that day.',
+    'In East Walnut Hills, a charred or sparking receptacle, a hot switch, a burnt odor, a shock, a fused plug or a breaker refusing to stay up deserves a visit today. While you wait, shut that breaker if reaching your panel is safe and dry. Should smoke or fire appear, get clear and dial 911. Even on a Saturday or Sunday, we’re usually there that day.',
   commonIntro: 'From the old houses near DeSales Corner to the condo towers, these are the calls we take most in East Walnut Hills.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in East Walnut Hills',
-        body: 'Original bathrooms and kitchens, the basements under the big houses and any receptacle on a porch are where we fit GFCIs most often in East Walnut Hills. Code requires them in those spots, along with garages. The device keeps weighing the current heading out against the current coming back, and when part of it is missing, maybe because it’s passing through someone, it switches off quickly. It has no idea whether water is present; water is only how that stray path usually forms. A USB receptacle beside the bed or desk saves hunting for an adapter, and that’s the whole of its job.',
+        body: 'Original bathrooms and kitchens, the basements under the big houses and any receptacle on a porch are where we fit GFCIs most often in East Walnut Hills. Code requires them in those spots, along with garages. The device keeps weighing the current heading out against the current coming back, and when part of it is missing, maybe because it’s passing through someone, it switches off quickly. It has no idea whether water is present; water is only how that stray path usually forms. Not every upgrade is about safety, though. A USB receptacle beside the bed or desk saves hunting for an adapter, and that’s the whole of its job.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in East Walnut Hills',
-        body: 'In East Walnut Hills, a quiet receptacle is often downstream of a GFCI that tripped in another room, commonly a bathroom, so go push that button. Then scan your breakers for one flipped toward off. Parlors and bedrooms in older houses sometimes have a doorway switch feeding one outlet, so try those too. Swapping in USB ports or a smart switch gives you features, and fixes nothing. Leave it to us when a plate feels warm, hums, shows soot or throws a spark, or when a breaker drops again soon after you’ve reset it.',
+        body: 'In East Walnut Hills, a quiet receptacle is often downstream of a GFCI that tripped in another room, commonly a bathroom, so go push that button first. If that does nothing, scan your breakers for one flipped toward off. Parlors and bedrooms in older houses sometimes have a doorway switch feeding one outlet, so try those too. Keep in mind that swapping in USB ports or a smart switch gives you features but fixes nothing that’s wrong behind the plate. Leave it to us when a plate feels warm, hums, shows soot or throws a spark, or when a breaker drops again soon after you’ve reset it.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in East Walnut Hills',

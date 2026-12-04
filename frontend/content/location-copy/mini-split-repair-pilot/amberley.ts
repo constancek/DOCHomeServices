@@ -4,7 +4,7 @@ export const amberley: LocationServiceCopy = {
   localParagraph:
     'Amberley Village is almost entirely owner-occupied detached houses, and Census figures put the median build year at 1959, with 85.9% heated by gas. Those mid-century houses came with furnaces and ducts, so ductless equipment usually arrived later, in a sunroom, a family-room addition, a converted attic or a porch that got glassed in. Expect long copper runs tucked along the foundation to an outdoor unit beside the house. Our technician names the fault and the fixed cost before unscrewing anything.',
   emergencyParagraph:
-    'Around 21 days a year top 90F (National Weather Service), and a glassed-in sunroom in Amberley Village heats up quickly without cooling. Grandparents, infants and people with lung or heart trouble are hit hardest. Water through a ceiling, or a breaker that keeps popping, means switch the circuit off. Most calls get a technician that day, weekends included.',
+    'Around 21 days a year top 90F (National Weather Service), and a glassed-in sunroom in Amberley Village heats up quickly without cooling, which hits grandparents, infants and people with lung or heart trouble hardest. If water comes through a ceiling, or a breaker keeps popping, switch that circuit off before anything else. Most calls get a technician that day, weekends included.',
   commonIntro:
     'Mini-splits in Amberley Village usually cool the rooms the original ducts never reached. Here is what we get called for.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Many service calls in Amberley Village end at the remote. Fresh batteries, and a setting of cool, heat or dry instead of fan, revive plenty of quiet wall units. Next, confirm the circuit in the panel is on and the outdoor disconnect hasn’t been pulled. Lift the front of the indoor unit, slide out the mesh filters, rinse them in the sink and let them dry. Rake leaves and mulch off the outdoor unit. If an outage knocked it out, a circuit reset often brings it back. Drips, frosted copper, grinding or a code that keeps reappearing means we should come, and you approve the price first.',
+        body: 'Many service calls in Amberley Village end at the remote, because fresh batteries and a setting of cool, heat or dry instead of fan revive plenty of quiet wall units. If that doesn’t do it, confirm the circuit in the panel is on and the outdoor disconnect hasn’t been pulled. After that, lift the front of the indoor unit, slide out the mesh filters, rinse them in the sink and let them dry, then rake leaves and mulch off the outdoor unit. If an outage knocked it out, a circuit reset often brings it back. Drips, frosted copper, grinding or a code that keeps reappearing mean we should come, and you approve the price first.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Amberley',
@@ -38,7 +38,7 @@ export const amberley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We know the mid-century houses of Amberley Village and the additions owners have put on them. A licensed, insured technician who has passed a background check and drug test does the work, at a flat price you approve.',
+      'We know the mid-century houses of Amberley Village and the additions owners have put on them, and each repair there goes to a licensed, insured technician who has passed a background check and drug test, working at a flat price you approve.',
     sharedFaqs: [
       {
         q: 'What does it cost to repair a mini-split in Amberley?',

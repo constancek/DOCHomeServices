@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Basements come first for LED in Silverton, since a postwar cellar usually got two bare porcelain sockets and a stair you climb half blind. Census figures put the village’s median home at 1959, and roughly four in ten went up in the 1940s and 1950s on narrow lots. Close to six in ten households rent, often in three- and four-unit buildings off Montgomery Road. Their kitchens tend to hang on one ceiling fixture. We open the boxes, test the dimmers and quote a flat figure first.',
+    'Basements come first for LED in Silverton, since a postwar cellar usually got two bare porcelain sockets and a stair you climb half blind. Census figures put the village’s median home at 1959, and roughly four in ten went up in the 1940s and 1950s on narrow lots. Close to six in ten households rent, often in three- and four-unit buildings off Montgomery Road, where kitchens tend to hang on one ceiling fixture that leaves the counters dim. Whatever the room, we open the boxes, test the dimmers and quote a flat figure first.',
   commonIntro:
     'Postwar brick houses on narrow lots and small apartment buildings make up most of Silverton, and these four lighting gripes come up there again and again.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'My unit in a four-family building in Silverton is dim. Can I get new lights?',
-      a: 'Put it to your landlord in writing, since new fixtures, dimmers or cabinet lights need the owner’s yes and the owner books us. Replacing a bulb is still yours. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the electrical fixtures they supply in good and safe working order. Leases aren’t our trade, lights are.',
+      a: 'Put it to your landlord in writing, since new fixtures, dimmers or cabinet lights need the owner’s yes and the owner books us. Ohio’s ORC 5321.04 (A)(4) makes landlords keep the electrical fixtures they supply in good and safe working order, though replacing a bulb is still yours. Leases aren’t our trade, lights are.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Silverton',
-        body: 'Dimmers from the 1950s and 1960s expect the heavy draw of filament bulbs, so a set of LEDs leaves them humming or pulsing. Changing to a dimmer rated for LED is a quick swap, not a fault buried in the walls. Postwar houses here sometimes need a cracked fixture box, a worn toggle or a short run of old wiring renewed before new lights go up. Recessed cans, cabinet strips and a dedicated basement circuit are the bigger wiring tasks. National Inspection Corporation enforces the village’s electrical code, and we pull permits where they apply.',
+        body: 'Dimmers from the 1950s and 1960s expect the heavy draw of filament bulbs, so a set of LEDs leaves them humming or pulsing. Changing to a dimmer rated for LED is a quick swap, not a fault buried in the walls. Other prep can take a little more: postwar houses here sometimes need a cracked fixture box, a worn toggle or a short run of old wiring renewed before new lights go up. Beyond that, recessed cans, cabinet strips and a dedicated basement circuit are the bigger wiring tasks. National Inspection Corporation enforces the village’s electrical code, and we pull permits where they apply.',
       },
       {
         title: 'LED Color Temperature by Room in Silverton',
@@ -44,7 +44,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of new LED lighting in Silverton?',
-        a: 'Labour and wiring more than hardware, since LED fixtures are cheap these days. Recessed cans, cabinet strips, a separate basement circuit or a dimmer swap all add time. Fixture count, how hard the install is and the kind of light set the figure, quoted flat before we start, with financing for qualifying homeowners.',
+        a: 'Labor and wiring more than hardware, since LED fixtures are cheap these days. Recessed cans, cabinet strips, a separate basement circuit or a dimmer swap all add time, so the fixture count, how hard the install is and the kind of light set the figure. It is quoted flat before we start, with financing for qualifying homeowners.',
       },
       {
         q: 'Why do LED bulbs pulse on the dimmer in my house in Silverton?',

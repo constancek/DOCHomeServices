@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Since 1824 the county seat has sat in Batavia, and the old village streets show their age. The median house was built in 1955, per Census figures, and about a third predate 1940, most with one ceiling light per room on a box built for that light alone. A spinning fan asks more. Renters fill roughly four homes in ten. Our first move is opening that box; if a firmer mount cures the wobble, you hear it, and the price is settled while the old light still hangs.',
+    'Since 1824 the county seat has sat in Batavia, and the old village streets show their age. The median house was built in 1955, per Census figures, and about a third predate 1940, most with one ceiling light per room on a box built for that light alone. A spinning fan asks more of that box than a still light ever did. Renters fill roughly four homes in ten. Whoever lives there, our first move is opening that box; if a firmer mount cures the wobble, you hear it, and the price is settled while the old light still hangs.',
   commonIntro:
     'Prewar village houses, 1950s ranches and small apartment blocks account for these four fan signs more than anything else in Batavia.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const batavia: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Batavia get a ceiling fan put up?',
-      a: 'Not without the landlord’s say-so, and the landlord or building manager is the one who calls us. Ohio law, ORC 5321.04 (A)(4), puts a landlord in charge of keeping electrical fixtures they supplied, any fan included, safe and working. We hang fans, not leases. Batteries in the remote and the direction slider are yours.',
+      a: 'Not without the landlord’s say-so, and the landlord or building manager is the one who calls us. Ohio law, ORC 5321.04 (A)(4), puts a landlord in charge of keeping electrical fixtures they supplied, any fan included, safe and working. We hang fans, not leases. Once a fan is up, the small things, like the batteries in the remote and the direction slider, are yours.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Batavia',
-        body: 'A screwdriver solves a fair share of fan trouble. Years of turning work the blade screws and bracket bolts loose, so snug each one; if the shimmy lingers, the clip weights in most fan cartons are meant for it. Fresh batteries may wake a silent remote. Give the chain a few pulls, glance at the wall switch, and nudge the reverse slider when the season flips. Hand us anything involving an old box with no fan rating, extra wire or a new switch, a stairwell ceiling, or a motor that hums, runs hot or makes lamps blink. Recessed Lighting is our work too.',
+        body: 'A screwdriver solves a fair share of fan trouble. Years of turning work the blade screws and bracket bolts loose, so snug each one, and if the shimmy lingers, the clip weights in most fan cartons are meant for it. Fresh batteries may wake a silent remote. Give the chain a few pulls, glance at the wall switch, and nudge the reverse slider when the season flips. Hand us anything involving an old box with no fan rating, extra wire or a new switch, a stairwell ceiling, or a motor that hums, runs hot or makes lamps blink. While we’re up at your ceilings, Recessed Lighting is our work too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Batavia',

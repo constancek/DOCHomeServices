@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Most Wilder homes heat with electricity. Census figures put 62.4% of homes on electric heat and 36.2% on gas, and most housing here is units in larger buildings from the 1980s and 1990s, most of them owner-occupied. So the furnace we fix is often an electric furnace in a closet, where a burned-out element, a sequencer or a blower motor is the usual fault. Gas furnaces in the detached houses get the same care. We find the failed part and give you a price before starting.',
+    'Most homes in Wilder heat with electricity. Census figures put 62.4% of homes on electric heat and 36.2% on gas, and most housing here is units in larger buildings from the 1980s and 1990s, most of them owner-occupied. So the furnace we fix is often an electric furnace in a closet, where a burned-out element, a sequencer or a blower motor is the usual fault. Gas furnaces in the detached houses get the same care. We find the failed part and give you a price before starting.',
   emergencyParagraph:
     'On about 100 nights a year the temperature at CVG falls to freezing or lower, per NOAA records, so a dead furnace in Wilder rarely gets a mild spell to wait out. Babies, older relatives and anyone unwell feel it first, and an unheated unit can freeze pipes. We fix electric and gas furnaces, usually the same day, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const wilder: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do I need a permit to replace a furnace in Wilder?',
-      a: 'Yes. Any furnace replacement in Kentucky needs a permit, and for Wilder the state names Campbell County Planning, Zoning and Building Inspection as the HVAC office. We file with them before installation. In a Wilder multi-unit building, tell the owner or manager before we schedule a replacement.',
+      a: 'Yes. Any furnace replacement in Kentucky needs a permit, and for Wilder the state names Campbell County Planning, Zoning and Building Inspection as the HVAC office, so we file with them before installation. If the furnace serves a unit in a multi-unit building in Wilder, tell the owner or manager before we schedule the replacement, so the permit and the visit line up with the people who run the building.',
     },
     {
       q: 'My Wilder electric furnace runs, but the house won’t warm up. Why?',
@@ -29,11 +29,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'First, rule out the simple causes. Set the thermostat to heat and swap weak batteries. Electric furnaces often have two or more breakers, so look for any that tripped and reset them once. Change a dirty filter, check the service switch, and make sure the access panel is fully closed. If that brings heat back, you’re done without us. On gas heat, a gas smell means leave first, touch no switches and call the gas company from outside. Call us if a breaker trips twice or you smell hot wiring. The technician tests each part, names the fault and the price, and starts only after you approve.',
+        body: 'First, rule out the simple causes. Set the thermostat to heat and swap weak batteries. Electric furnaces often have two or more breakers, so look for any that tripped and reset them once. Then change a dirty filter, check the service switch, and make sure the access panel is fully closed. If that brings heat back, you’re done without us. On gas heat, a gas smell means leave first, touch no switches and call the gas company from outside. Call us if a breaker trips twice or you smell hot wiring, and the technician tests each part, names the fault and the price, and starts only after you approve.',
       },
       {
         title: 'Repair or Replace Your Furnace in Wilder?',
-        body: 'Look at the furnace’s own age, which may have nothing to do with the building’s. In a Wilder unit from the 1990s, an electric furnace can often be fixed with a new element, sequencer or blower motor for far less than replacement. A gas furnace with a cracked heat exchanger is another matter: it can send carbon monoxide into the home, so it gets replaced, not patched. Kentucky requires a permit for any furnace replacement, and we file it with the county. A Duke Energy Kentucky bill that climbs in a normal winter can mean electric heat working harder than it should.',
+        body: 'Look at the furnace’s own age, which may have nothing to do with the building’s. In a Wilder unit from the 1990s, an electric furnace can often be fixed with a new element, sequencer or blower motor for far less than replacement. A gas furnace with a cracked heat exchanger is another matter: it can send carbon monoxide into the home, so it gets replaced, not patched. Kentucky requires a permit for any furnace replacement, and we file it with the county. Your bill can also hint at what’s going on, since a Duke Energy Kentucky bill that climbs in a normal winter can mean electric heat working harder than it should.',
       },
     ],
     whyTitle: 'Why Wilder Homeowners Call Us',
@@ -42,7 +42,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace repair priced in Wilder?',
-        a: 'We set the price per job once the fault is found. One heating element or relay is a modest fix for a Wilder furnace; a blower motor or gas valve runs more. You approve a single flat price first. If the repair isn’t right, we make it right, or you don’t pay.',
+        a: 'We set the price per job once the fault is found. One heating element or relay is a modest fix on a furnace in Wilder, while a blower motor or gas valve runs more. You approve a single flat price first, and if the repair isn’t right, we make it right, or you don’t pay.',
       },
       {
         q: 'Should I fix or replace the furnace in my Wilder home?',

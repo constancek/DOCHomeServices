@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'About six in ten homes in Mount Carmel went up between 1940 and 1979, by Census figures, and 38.7% of households rent. That mix sets the visit. A house from that era keeps its heater downstairs beside flue pipe that may be original, with a drain valve we try gently before trusting it and a gas line we want eyes on. Apartment units usually hide one tank per closet, sitting in a pan, and the landlord books those. Price first, and a straight answer if your tank is past helping.',
+    'About six in ten homes in Mount Carmel went up between 1940 and 1979, by Census figures, and 38.7% of households rent. That mix sets the visit. A house from that era keeps its heater downstairs beside flue pipe that may be original, with a drain valve we try gently before trusting it and a gas line we want eyes on. Apartment units usually hide one tank per closet, sitting in a pan, and the landlord books those. Either way, you get the price first, and a straight answer if your tank is past helping.',
   commonIntro:
     'In Mount Carmel, the reasons to book a visit split between older basements and apartment closets:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'Our house in Mount Carmel is from the 1960s. What do you check besides the tank?',
-      a: 'The parts around it. In a house that age we look at the vent connector for rust, the gas line and shutoff, the drain valve, which can be brittle, and the supply connections. Anything worn gets priced before we replace it. Often the tank is newer than the fittings around it.',
+      a: 'The parts around it, because the tank is often newer than the fittings it connects to. In a house that age we look at the vent connector for rust, the gas line and shutoff, the drain valve, which can be brittle, and the supply connections. Anything worn gets priced before we replace it.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Carmel',
-        body: 'Gas and electric heat are both found in Mount Carmel, and the checks differ: flue and burner for one, elements and wiring for the other. Tanks are flushed, then their anodes looked over. Tankless units are descaled, meaning a small pump moves cleaning solution through the heat exchanger for a while, and the screen on the inlet is cleaned after. If a tank is near replacement, tankless deserves a short conversation and no more.',
+        body: 'Gas and electric heat are both found in Mount Carmel, and the checks differ: flue and burner for one, elements and wiring for the other. Whichever fuel it uses, a tank is flushed and then its anode looked over. Tankless units get descaled instead, meaning a small pump moves cleaning solution through the heat exchanger for a while, and the screen on the inlet is cleaned after. If a tank is near replacement, we mention tankless as an option in a short conversation and leave it there.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Carmel Book Water Heater Maintenance With Us',
@@ -48,7 +48,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'Should a water heater in Mount Carmel be serviced every year?',
-        a: 'Yes. Our standing advice, tank or tankless, is a visit every year. Don’t wait out the twelve months if popping or rumbling starts; that’s sediment thickening on the tank floor, and it only gets worse. In rentals, one date for every unit keeps it manageable.',
+        a: 'Yes. Our standing advice, tank or tankless, is a visit every year. Don’t wait out the twelve months if popping or rumbling starts; that’s sediment thickening on the tank floor, and it only gets worse the longer it sits. For landlords with several rentals, putting every unit on one service date keeps the yearly visit manageable.',
       },
       {
         q: 'Is flushing my own water heater a good idea?',

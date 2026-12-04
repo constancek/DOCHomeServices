@@ -27,7 +27,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Lost power in the garage or a bathroom? Check the GFCI outlets first, because one trip can cut several rooms. A breaker that trips once and holds after a reset does not need us, and a dead bulb is a dead bulb. Book an inspection when the house has had no electrical work in decades and you are selling, buying or adding a big appliance. Other reasons: lights flickering on more than one circuit, outlets that feel warm, or cords stapled along baseboards as permanent wiring. We test, explain what we found, and give you a report.',
+        body: 'If the garage or a bathroom loses power, check the GFCI outlets first, because one trip can cut several rooms. A breaker that trips once and holds after a reset does not need us, and a dead bulb is a dead bulb. An inspection makes sense when the house has had no electrical work in decades and you are selling, buying or adding a big appliance. It also makes sense when lights flicker on more than one circuit, outlets feel warm, or cords are stapled along baseboards as permanent wiring, since those are signs worth tracing back to their source. We test, explain what we found, and give you a report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Edgewood?',
@@ -36,7 +36,7 @@ export const edgewood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Edgewood Homeowners Call Us',
     whyParagraph:
-      'Nine in ten Edgewood homes are owned by the people living in them, and many have been for decades. Our licensed, insured electricians are background-checked and drug-tested, and they quote before working.',
+      'Nine in ten Edgewood homes are owned by the people living in them, and many have been for decades, so most inspections here are for owners who have lived with the wiring a long time. Our licensed, insured electricians are background-checked and drug-tested, and they quote before working.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost for an Edgewood house?',

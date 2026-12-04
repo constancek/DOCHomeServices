@@ -14,7 +14,7 @@ export const northside: LocationServiceCopy = {
     },
     {
       q: 'Does a storm repair in Northside need a permit and inspection?',
-      a: 'Yes, and the inspection has to pass before the meter is reinstalled. For electrical work in Northside, as in the rest of Cincinnati, that means Inspection Bureau, Inc. (IBI), which reviews the permit and sends the inspector. Emergency work can usually begin ahead of the filing, though the utility will refuse to energise anything left uninspected.',
+      a: 'Yes, and the inspection has to pass before the meter is reinstalled. For electrical work in Northside, as in the rest of Cincinnati, that inspection comes from Inspection Bureau, Inc. (IBI), which reviews the permit and sends the inspector. Emergency work can usually begin ahead of the filing, though the utility will refuse to energize anything left uninspected, so the power stays off until IBI signs off.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Northside',
-        body: 'The lights came back along your street in Northside, the neighbours’ fans are spinning, and your breakers do nothing. That pattern means the utility has finished with its poles, the service line and the meter, and something on the owner’s equipment stopped the reconnect. Owner’s equipment here means the weatherhead, the riser, the meter box and the panel, and people are usually surprised to hear the box counts. Crews will not bolt a meter into a socket that is torn loose or under a mast that is kinked. We photograph everything, carry out the repair, get it inspected and send the utility what it requires.',
+        body: 'The lights came back along your street in Northside, the neighbors’ fans are spinning, and your breakers do nothing. That pattern means the utility has finished with its poles, the service line and the meter, and something on the owner’s equipment stopped the reconnect. Owner’s equipment here means the weatherhead, the riser, the meter box and the panel, and people are usually surprised to hear the box counts. It counts because crews will not bolt a meter into a socket that is torn loose or under a mast that is kinked. We photograph everything, carry out the repair, get it inspected and send the utility what it requires so the reconnect can go ahead.',
       },
       {
         title: 'Storm Safety Before the Repair in Northside',
-        body: 'In Northside, a wire lying across a sidewalk or tangled in a hedge has to be treated as carrying current. Hold everyone back from it, pets and kids included, and let any limb sitting on it stay put until 911 and the utility have been told. Wheel a portable generator out into the open, clear of every window and door, and run cords from it to the fridge or the lamps you need. A generator fed into a receptacle or the breaker box with no transfer switch backfeeds the drop and can electrocute the lineworker. Give the main breaker one reset only. Ring us about the mast before raking.',
+        body: 'In Northside, a wire lying across a sidewalk or tangled in a hedge has to be treated as carrying current. Hold everyone back from it, pets and kids included, and let any limb sitting on it stay put until 911 and the utility have been told. Wheel a portable generator out into the open, clear of every window and door, and run cords from it to the fridge or the lamps you need. A generator fed into a receptacle or the breaker box with no transfer switch backfeeds the drop and can electrocute the lineworker. Inside, give the main breaker one reset only, and if the mast took damage, ring us about it before you start raking.',
       },
       {
         title: 'Surge Damage After a Storm in Northside',
@@ -50,7 +50,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'What should I hand my insurer after a storm in Northside?',
-        a: 'An adjuster wants to see the meter or mast as the wind left it, plus a bill that itemises every part and task. Our electricians take those photographs before a single bolt is undone and write the invoice to match. Owner-side damage goes on your homeowner’s policy, not to the utility, and financing is there for qualifying homeowners.',
+        a: 'An adjuster wants to see the meter or mast as the wind left it, plus a bill that itemizes every part and task. Our electricians take those photographs before a single bolt is undone and write the invoice to match, so the paperwork and the pictures tell the same story. Owner-side damage goes on your homeowner’s policy, not to the utility, and financing is there for qualifying homeowners.',
       },
       {
         q: 'How fast can an electrician reach Northside after a storm?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'In Bond Hill, the lighting you can have depends on what’s tucked above the plaster. Census figures place the median home in the early 1940s, and close to half the housing went up in 1939 or before. Doubles and small multi-unit buildings sit beside single houses, and a large share of households rent. Houses that age often hang one fixture per room from a box with no grounding conductor, wired to switches lacking a return wire. We pull the canopy, show you what’s up there and quote it first.',
+    'In Bond Hill, the lighting you can have depends on what’s tucked above the plaster. Census figures place the median home in the early 1940s, and close to half the housing went up in 1939 or before, with doubles and small multi-unit buildings beside single houses and a large share of households renting. Houses that age often hang one fixture per room from a box with no grounding conductor, wired to switches lacking a return wire, and either of those limits what can go up in its place. We pull the canopy, show you what’s up there and quote it first.',
   commonIntro:
     'This old railroad suburb has plenty of pre-war rooms lit for a very different household. Calls in Bond Hill usually begin with one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Bond Hill',
-        body: 'Lived-in rooms come first in Bond Hill. Usually that means the kitchen, where light aimed at the worktop beats any lone dome in the middle, and the front room, where an overhead light paired with sconces or an accent lamp gives the space some depth. Halls and staircases need switching and light at each end, and a bath needs light at the mirror rather than over the door. Basements want coverage spread wide so the steps and far walls aren’t black. Should a fixture go dark, put in a fresh bulb, flip its switch and peek at the breaker panel before ringing us.',
+        body: 'Lived-in rooms come first in Bond Hill. Usually that means the kitchen, where light aimed at the worktop beats any lone dome in the middle, and the front room, where an overhead light paired with sconces or an accent lamp gives the space some depth. Halls and staircases need switching and light at each end, a bath needs light at the mirror rather than over the door, and basements want coverage spread wide so the steps and far walls aren’t black. If one of your current fixtures goes dark, put in a fresh bulb, flip its switch and peek at the breaker panel before ringing us.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Bond Hill',
-        body: 'An overhead box from before the war frequently has no grounding conductor, so certain fixtures stay off the list until that’s corrected. Wall boxes from the same years rarely hold the white return wire, and connected switches need it. Each one is fixable, and far better uncovered before buying fixtures. We start by asking how you use the room, then plan the runs, install, and test each light. A rewired room or added circuit gets its reason and price explained up front. For the city, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we file one whenever the work requires it.',
+        body: 'An overhead box from before the war frequently has no grounding conductor, so certain fixtures stay off the list until that’s corrected. Wall boxes from the same years rarely hold the white return wire, and connected switches need it. Each one is fixable, and far better uncovered before you buy fixtures than after. With that checked, we ask how you use the room, then plan the runs, install, and test each light. If a room needs rewiring or an added circuit, you hear the reason and the price up front. For the city, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we file one whenever the work requires it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Bond Hill',
@@ -52,7 +52,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'What surprises turn up when relighting older homes in Bond Hill?',
-        a: 'Two, typically. The overhead box may lack a grounding conductor, and the wall box may lack the white return wire connected switches need. Both are fixable and both are best spotted before fixtures get bought, so we open boxes on the first visit.',
+        a: 'Two, typically, and both sit inside the electrical boxes. The overhead box may lack a grounding conductor, and the wall box may lack the white return wire that connected switches need. Both are fixable, but either one can change which fixtures and switches will work, so they are best spotted before anything gets bought. For that reason we open the boxes on the first visit to any home in Bond Hill.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Ranch and split-level houses from the 1960s and 1970s make up the bulk of Fairfield, and over most of their top-floor rooms sits an open attic, which is good news for recessed lighting. Census figures put the median build year at 1978, so ceilings are usually drywall, not plaster, and cut cleanly. The catch is the insulation lying on top, and roughly a quarter of homes are apartments where an owner or board decides. We lay out positions and fix a price ahead of the first cut.',
+    'Ranch and split-level houses from the 1960s and 1970s make up the bulk of Fairfield, and over most of their top-floor rooms sits an open attic, which is good news for recessed lighting. Census figures put the median build year at 1978, so ceilings are usually drywall, not plaster, and cut cleanly. The catch is the insulation lying on top, which every can has to work around. Roughly a quarter of homes are apartments, and there an owner or board decides. In every case we lay out positions and fix a price ahead of the first cut.',
   commonIntro:
     'Across Fairfield, 1970s ranches sit near 1990s subdivisions and plenty of apartment and condo complexes. These four downlight requests come up the most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'Who approves recessed lighting in an apartment or condo in Fairfield?',
-      a: 'In a rental, the landlord approves opening the ceiling and schedules us. Ohio law, ORC 5321.04 (A)(4), already obliges them to keep supplied electrical fixtures safe and working, and we stay out of lease matters. Condo owners usually clear ceiling work with the association first. Tenants can swap bulbs anytime.',
+      a: 'In a rental, the landlord approves opening the ceiling and schedules us, and Ohio law, ORC 5321.04 (A)(4), already obliges them to keep supplied electrical fixtures safe and working. We stay out of lease matters. Condo owners are in a different spot and usually clear ceiling work with the association first. Tenants can swap bulbs anytime.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Fairfield',
-        body: 'In Fairfield, most split-level and ranch rooms came with one ceiling box or none, so lamps fill the gaps and the corners stay grey. Recessed lighting earns its place when every can is aimed at work, the counter edge, the end of the sofa, the hall to the bedrooms. Spread them too thin and shadow bands appear; crowd them and nothing in the room stands out. Our visit starts with how you use the room and what the attic hides, then we draw positions, choose housings, wire, mount and test. We’ll say how many fixtures give the room an even spread, and why.',
+        body: 'In Fairfield, most split-level and ranch rooms came with one ceiling box or none, so lamps fill the gaps and the corners stay gray. Recessed lighting earns its place when every can is aimed at work, the counter edge, the end of the sofa, the hall to the bedrooms. Spread them too thin and shadow bands appear; crowd them and nothing in the room stands out. Our visit starts with how you use the room and what the attic hides, then we draw positions, choose housings, wire, mount and test. We’ll say how many fixtures give the room an even spread, and why.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Fairfield',
@@ -35,12 +35,12 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Fairfield',
-        body: 'In a 1970s galley kitchen in Fairfield, LED cans along the counters light the edge where you chop, not the floor behind you. Bathrooms take a damp-listed trim. A long split-level stair and landing gets steady light top to bottom, and accent cans can graze a brick fireplace. LEDs go years between replacements, which landlords with several units appreciate, and use less electricity than older bulbs.',
+        body: 'In a 1970s galley kitchen in Fairfield, LED cans along the counters light the edge where you chop, not the floor behind you. Other rooms get their own treatment: bathrooms take a damp-listed trim, a long split-level stair and landing gets steady light top to bottom, and accent cans can graze a brick fireplace. LEDs also use less electricity than older bulbs and go years between replacements, which landlords with several units appreciate.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians open the attic hatch and check the panel before we cut a single opening. Every can is spaced for even coverage, wired to code and priced in writing before the job begins.',
+      'Licensed electricians open the attic hatch and check the panel before we cut a single opening, so the layout suits both the framing and the circuit. Every can is then spaced for even coverage, wired to code and priced in writing before the job begins.',
     sharedFaqs: [
       {
         q: 'How do you work out a price for recessed lighting in Fairfield?',

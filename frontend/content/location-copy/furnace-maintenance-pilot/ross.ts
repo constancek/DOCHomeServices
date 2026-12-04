@@ -27,15 +27,15 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Ross',
-        body: 'Our checklist stays the same from house to house in Ross. A clean filter goes in if the old one is dirty. The blower motor is inspected and the wheel cleared of buildup. We run the thermostat and controls through a heating call, snug every wire, and test the limit, pressure switch and flame sensor one by one. Gas furnaces get their burners lit and flame read, the igniter checked and the heat exchanger inspected for cracks. Venting is followed out to the roof or chimney. A full cycle settles it. Repairs are priced before anything happens, and you decide.',
+        body: 'Our checklist stays the same from house to house in Ross, and it starts at the filter: a clean one goes in if the old one is dirty. Next the blower motor is inspected and the wheel cleared of buildup. With the system under a heating call, we run the thermostat and controls, snug every wire, and test the limit, pressure switch and flame sensor one by one. Gas furnaces get their burners lit and flame read, the igniter checked and the heat exchanger inspected for cracks, and the venting is followed out to the roof or chimney. A full cycle settles whether everything works together. Repairs are priced before anything happens, and you decide.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a tune-up in Ross when the furnace has no service record, when you’ve just closed on the house, when the scorched-dust smell of the first cold days won’t go away, or when a rattle, squeal or short cycling turns up new this year. A few rental furnaces make sense done together. Hold off if it was serviced in the past year and works as it should. If it has stopped heating, that’s Furnace Repair; a heat pump or boiler home should book that service. Your part between visits: dirty filters out, vents clear, thermostat batteries fresh, clutter away from the furnace. Yearly is right.',
+        body: 'Book a tune-up in Ross when the furnace has no service record, when you’ve just closed on the house, when the scorched-dust smell of the first cold days won’t go away, or when a rattle, squeal or short cycling turns up new this year. If you own a few rentals, doing those furnaces together makes sense. Hold off if it was serviced in the past year and works as it should. A furnace that has stopped heating needs Furnace Repair instead, and a heat pump or boiler home should book that service. Between visits, your part is getting dirty filters out, keeping vents clear, putting fresh batteries in the thermostat and moving clutter away from the furnace, and yearly service covers the rest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Ross',
-        body: 'Ross is nearly an even split between gas and electric heat. On a gas furnace we go over the burners, igniter and flame sensor, the gas connection, the heat exchanger and the vent. On an electric one, the elements, sequencers, wiring and airflow. Fuel oil still heats a share of houses in Ross; tell us when you book, and we’ll tell you straight whether it’s a job we take.',
+        body: 'Ross is nearly an even split between gas and electric heat, so the visit depends on which you have. On a gas furnace we go over the burners, igniter and flame sensor, the gas connection, the heat exchanger and the vent; on an electric one, we check the elements, sequencers, wiring and airflow. Fuel oil still heats a share of houses in Ross, so tell us when you book, and we’ll tell you straight whether it’s a job we take.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to have a furnace serviced in Ross?',
-        a: 'A flat price, yours to approve before we start. Gas or electric, how easy the furnace is to reach, and anything the check uncovers set it. Repairs come as their own prices, and none happen without your yes. Weekend slots carry no extra charge.',
+        a: 'A flat price, yours to approve before we start. What sets it is whether the furnace is gas or electric, how easy it is to reach, and anything the check uncovers. Any repairs come as their own prices, and none happen without your yes. Weekend slots carry no extra charge.',
       },
       {
         q: 'How often should a furnace in Ross be maintained?',

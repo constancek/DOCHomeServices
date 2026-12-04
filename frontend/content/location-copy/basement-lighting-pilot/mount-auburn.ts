@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Mount Auburn',
-        body: 'In a divided house here, one cellar often serves the laundry, storage cages for each flat and the mechanical equipment, sometimes with a hobby bench squeezed in. A layered plan treats each part on its own terms. Flush LED along the main aisle keeps traffic safe, a strong task fixture hangs over the washers and folding table, and LED strips beneath the storage shelving end the fumbling. Exposed timbers wire quickly. Where a later owner closed the ceiling, we work above it or cut small access holes. Most installs are done within a day.',
+        body: 'In a divided house here, one cellar often serves the laundry, storage cages for each flat and the mechanical equipment, sometimes with a hobby bench squeezed in. A layered plan treats each part on its own terms. Flush LED along the main aisle keeps traffic safe, a strong task fixture hangs over the washers and folding table, and LED strips beneath the storage shelving end the fumbling. How quickly the wiring goes depends on the ceiling: exposed timbers wire quickly, and where a later owner closed the ceiling, we work above it or cut small access holes. Most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mount Auburn',
-        body: 'Wherever old foundation walls sweat, fixtures need a damp rating, and GFCI protection goes on circuits that call for it. Several flats sometimes share one aging basement circuit. We open the panel, weigh the load, add a new circuit where the lights would overload the old one and price it separately up front. For addresses in the city, Inspection Bureau, Inc. (IBI) handles electrical review and inspection, and we pull the permit where one is needed.',
+        body: 'Wherever old foundation walls sweat, fixtures need a damp rating, and GFCI protection goes on circuits that call for it. Load is the other concern, since several flats sometimes share one aging basement circuit, so we open the panel, weigh the load, add a new circuit where the lights would overload the old one and price it separately up front. For addresses in the city, Inspection Bureau, Inc. (IBI) handles electrical review and inspection, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Auburn Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const mountAuburn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price lighting for a cellar in Mount Auburn?',
-        a: 'On fixture count, layout, the state of the ceiling and the circuit feeding it. Exposed timbers cost less to wire than a closed ceiling, and a dedicated circuit adds to the figure. Landlords get one flat number for the whole cellar before we begin, and qualifying homeowners can finance it.',
+        a: 'We price it on fixture count, layout, the state of the ceiling and the circuit feeding it. Exposed timbers cost less to wire than a closed ceiling because the cable can run in the open, and a dedicated circuit adds to the figure. Whatever those add up to, landlords get one flat number for the whole cellar before we begin, and qualifying homeowners can finance it.',
       },
       {
         q: 'How much time does a basement lighting job take in an older house in Mount Auburn?',

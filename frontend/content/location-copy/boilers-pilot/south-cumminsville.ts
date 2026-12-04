@@ -10,7 +10,7 @@ export const southCumminsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in South Cumminsville and the radiators are cold. What does the landlord owe me?',
-      a: 'Since South Cumminsville sits inside Cincinnati city limits, a landlord who runs the heat owes you at least 70F indoors after outdoor temperatures have stayed below 60F for 24 hours. Send the request in writing and keep a copy. The repair is booked by the owner; we fix boilers, not leases.',
+      a: 'At least 70F indoors once outdoor temperatures have stayed below 60F for 24 hours, if the landlord runs the heat, because South Cumminsville sits inside Cincinnati city limits. Send the request in writing and keep a copy. The owner books the repair, since we fix boilers, not leases.',
     },
     {
       q: 'My South Cumminsville house was built in the 2010s. Do I have a boiler?',
@@ -29,7 +29,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Feel the radiator: hot below and cool above means trapped air, so crack the bleed screw with the key until a steady trickle of water replaces the hiss. Glance at the boiler’s gauge next, since a hot water system often needs a little water after bleeding. Confirm the thermostat is set to heat and nobody flipped the boiler’s switch. If the heat comes back, there’s nothing for us to do. Book us when the pressure won’t hold, you spot water under the boiler, the pipes knock, the flame turns yellow or an error code shuts it down. Gas smell: walk out, then phone the gas company.',
+        body: 'Feel the radiator: hot below and cool above means trapped air, so crack the bleed screw with the key until a steady trickle of water replaces the hiss. Glance at the boiler’s gauge next, since a hot water system often needs a little water after bleeding. Then confirm the thermostat is set to heat and nobody flipped the boiler’s switch. If the heat comes back, there’s nothing for us to do. Book us when the pressure won’t hold, you spot water under the boiler, the pipes knock, the flame turns yellow or an error code shuts it down. If you smell gas, skip all of this, walk out and phone the gas company.',
       },
       {
         title: 'Boiler Maintenance or Replacement in South Cumminsville?',
@@ -46,7 +46,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing my South Cumminsville boiler?',
-        a: 'Usually, if the boiler itself is tight. A pump, valve or control is a part swap, not a reason to replace. If water is weeping from the vessel or heat exchanger, or this is the third winter in a row with a breakdown, we price a new boiler beside the repair. Financing is available.',
+        a: 'Usually it is, as long as the boiler itself is tight. A failed pump, valve or control is a part swap, and none of those is a reason to replace the whole unit. The picture changes if water is weeping from the vessel or heat exchanger, or if this is the third winter in a row with a breakdown, and then we price a new boiler beside the repair so you can compare the two. Financing is available.',
       },
       {
         q: 'Why is one radiator cold in my South Cumminsville house?',

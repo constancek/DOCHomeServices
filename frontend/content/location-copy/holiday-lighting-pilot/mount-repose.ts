@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Off State Route 28 and Buckwheat Road, a typical holiday job in Mount Repose is a tall gabled front, a lengthy driveway and planted beds, wired so the garage plug isn’t feeding everything. Census figures put the median home at 1978, nearly all detached and owner-occupied, many built after 1980. Houses that young tend to have several peaks, wide fronts and saplings along the drive. We pace the lot, locate each exterior receptacle and quote before anyone climbs.',
+    'Off State Route 28 and Buckwheat Road, a typical holiday job in Mount Repose is a tall gabled front, a lengthy driveway and planted beds, wired so the garage plug isn’t feeding everything. Census figures put the median home at 1978, nearly all detached and owner-occupied, many built after 1980, and houses that young tend to have several peaks, wide fronts and saplings along the drive, each of which needs its own run of light. Before anyone climbs, we pace the lot, locate each exterior receptacle and give you a quote.',
   commonIntro:
     'Multi-peak fronts, long drives and owner-occupied houses across this corner of Miami Township account for most of our holiday calls. Families in Mount Repose usually cite one of these four.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mount Repose',
-        body: 'Tall peaks are a hard climb in July and a risky one in December, so our crew covers every ladder and roof section while your family stays on the lawn. A site consultation comes first, where we sketch the design and agree the price. Then we hang it, and most homes are a single day. Each anchor is set to hold through winter storms and wind. Normals from the National Weather Service place the first freeze around October 25, and ice ends roof work. Openings shrink from November, so reserve early.',
+        body: 'Tall peaks are a hard climb in July and a risky one in December, so our crew covers every ladder and roof section while your family stays on the lawn. A site consultation comes first, where we sketch the design and agree the price, and then we hang it, which for most homes takes a single day. Each anchor is set to hold through winter storms and wind. Normals from the National Weather Service place the first freeze around October 25, and once ice forms, roof work ends, so openings shrink from November and reserving early is the way to get a date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Repose',

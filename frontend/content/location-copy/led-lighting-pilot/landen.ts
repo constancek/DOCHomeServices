@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Accent strips and under-cabinet runs lead the LED requests we get around Landen Lake. Census figures put the median home at 1985, and nearly all of them were built between the 1960s and the 1990s, so kitchens tend to have upper cabinets that hide a strip neatly and family rooms often have soffits or shelving made for a glow. Townhomes are a real share of the housing, and most of the subdivisions here have associations. We check the fixtures, dimmers and wiring, then set the price before work starts.',
+    'Accent strips and under-cabinet runs lead the LED requests we get around Landen Lake. Census figures put the median home at 1985, and nearly all of them were built between the 1960s and the 1990s, so kitchens tend to have upper cabinets that hide a strip neatly and family rooms often have soffits or shelving made for a glow. Townhomes are a real share of the housing, and most of the subdivisions here have associations, so some owners check their rules before we start. We check the fixtures, dimmers and wiring, then set the price before work starts.',
   commonIntro:
     'Most homes in Landen date from the 1970s and 1980s, so LED work here is usually about kitchens and family rooms rather than old wiring.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Landen',
-        body: 'Going LED in Landen usually means making a 1970s or 1980s room work the way families use it now. Common reasons are kitchen worktops left in shadow, a family room that feels patchy after dark, shelving that wants an accent and lamps burning for most of the evening. A diode creates light as current crosses a semiconductor, with no filament to heat, so the lamps sip electricity and keep going far longer than the bulbs they replace. Our electrician reviews the room, proposes fixtures and placement, maps the connections, installs, tests the light level and confirms code. When a lamp quits, try a spare bulb and check the breaker first.',
+        body: 'Going LED in Landen usually means making a 1970s or 1980s room work the way families use it now. Common reasons are kitchen worktops left in shadow, a family room that feels patchy after dark, shelving that wants an accent and lamps burning for most of the evening. A diode creates light as current crosses a semiconductor, with no filament to heat, so the lamps sip electricity and keep going far longer than the bulbs they replace. Our electrician reviews the room, proposes fixtures and placement, maps the connections, installs, tests the light level and confirms code. If an existing lamp has simply quit, try a spare bulb and check the breaker before any of that.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Landen',
@@ -48,7 +48,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Why do new LED bulbs flicker on my dimmer in Landen?',
-        a: 'The dimmer was most likely picked for incandescent bulbs, which pull much more current than LEDs. At such a small load it can’t hold them steady. An LED-rated control fixes it. If lights flicker that aren’t on a dimmer at all, the wiring deserves a closer look.',
+        a: 'The dimmer was most likely picked for incandescent bulbs, which pull much more current than LEDs, and at such a small load it can’t hold them steady. An LED-rated control fixes it. If lights flicker that aren’t on a dimmer at all, though, the dimmer isn’t the cause, and the wiring deserves a closer look.',
       },
       {
         q: 'What LED color temperature should I use in the rooms of a house in Landen?',

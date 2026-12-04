@@ -27,11 +27,11 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Maineville',
-        body: 'An open floor plan in Maineville needs light planned across the whole sweep of the space, not one fixture per room. Over the island and counters, task light keeps the cook out of their own shade. The family room takes layers, an ambient wash plus accent light that picks out a fireplace or built-ins. Recessed lights carry the open living area and the upstairs hall evenly. Bedrooms and baths get fixtures with some personality, and a finished basement gets light from one wall to the far one. When a light goes out, a fresh bulb and the breaker are the first stops.',
+        body: 'An open floor plan in Maineville needs light planned across the whole sweep of the space, not one fixture per room. Over the island and counters, task light keeps the cook out of their own shade. The family room takes layers, an ambient wash plus accent light that picks out a fireplace or built-ins. Recessed lights carry the open living area and the upstairs hall evenly. Bedrooms and baths get fixtures with some personality, and a finished basement gets light from one wall to the far one. Once it’s all in, upkeep is simple: when a light goes out, a fresh bulb and the breaker are the first stops.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Maineville',
-        body: 'Most homes in Maineville are recent, though the handful of older houses in the village can still hide the classic pair. Overhead, a box with no ground wire narrows what can hang there. At the wall, a switch box without a neutral leaves many smart switches dark. Both are fixable and best found before the fixture shopping. In the newer houses the question is usually capacity, since finishing a basement or growing a kitchen may call for a fresh circuit. You hear about any new wiring and its cost first, and then we connect it to current code, pull the permit where one is needed and test.',
+        body: 'Most homes in Maineville are recent, though the handful of older houses in the village can still hide the classic pair of problems. Overhead, a ceiling box with no ground wire narrows what can hang there, and at the wall, a switch box without a neutral leaves many smart switches dark. Both are fixable, and both are best found before the fixture shopping starts. In the newer houses the question is usually capacity, since finishing a basement or growing a kitchen may call for a fresh circuit. Either way, you hear about any new wiring and its cost first, and then we connect it to current code, pull the permit where one is needed and test.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Maineville',
@@ -40,7 +40,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Village Homeowners in Maineville Choose Us for Indoor Lighting',
     whyParagraph:
-      'Before anything is hung in Maineville, we open the ceiling box and look for a ground. Our licensed electricians then shape the lighting around your rooms and routines, wire it to current code and settle the price with you first.',
+      'Before anything is hung in Maineville, we open the ceiling box and look for a ground. With that settled, our licensed electricians shape the lighting around your rooms and routines, wire it to current code and agree the price with you first.',
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Maineville?',
@@ -48,7 +48,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How do I choose the right lighting for an open floor plan?',
-        a: 'Give each zone a job first. The island and counters want task light, the family room wants layers, and a basement or garage wants coverage that leaves no corner dim. We draw a custom layout around how your household lives and the style of each space.',
+        a: 'Give each zone a job first. The island and counters want task light, the family room wants layers, and a basement or garage wants coverage that leaves no corner dim. With those jobs settled, we draw a custom layout around how your household lives and the style of each space.',
       },
       {
         q: 'What if my home in Maineville is one of the older ones?',

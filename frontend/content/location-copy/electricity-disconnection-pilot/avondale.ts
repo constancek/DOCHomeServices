@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'In Avondale, owners of two-families and walk-up buildings usually hear of a disconnection from a tenant. Duke Energy Ohio puts the meter back only once the owner’s side of the service has been fixed by a licensed electrician and usually approved by an inspector. Roughly three quarters of homes here are rented, and by Census count over four in ten predate 1940, so original panels, skimpy grounding and meter sockets browned by heat are routine finds. We pin down the fault and hand over a written price before starting.',
   emergencyParagraph:
-    'In Avondale, a dead service leaves tenants with no heat or cooling and stops the sump pump, and the damage grows. Keep everyone off a meter box pulled from the building. For a fallen line, 911 gets the first call and the utility the second. One of our electricians reaches most disconnection calls the same day, weekends included.',
+    'In Avondale, a dead service leaves tenants with no heat or cooling and stops the sump pump, and the damage grows the longer it lasts. Keep everyone off a meter box pulled from the building, and for a fallen line, 911 gets the first call and the utility the second. One of our electricians reaches most disconnection calls the same day, weekends included.',
   commonIntro:
     'Between the converted houses, two-families and apartment blocks along Reading Road and Burnet Avenue, Avondale sees these causes most.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Avondale',
-        body: 'Your tenants are already sitting in the dark, so the electrician looks over the whole service in one pass, outside at the mast and weatherhead, then the entrance cable, meter base, panel and ground. In older buildings here, that pass usually finds the fault and tells us if we’re replacing a mast, a meter base or a panel, which sets the permit. We repair it, raise grounding and bonding to today’s code, and ask for the inspection the day the work is scheduled. With the meter back in, each circuit comes up on its own, the panel is labelled and you get notes, such as an overloaded subpanel to watch.',
+        body: 'Your tenants are already sitting in the dark, so the electrician looks over the whole service in one pass, outside at the mast and weatherhead, then the entrance cable, meter base, panel and ground. In older buildings here, that pass usually finds the fault and tells us if we’re replacing a mast, a meter base or a panel, which in turn sets the permit. We repair it, raise grounding and bonding to today’s code, and ask for the inspection the day the work is scheduled. With the meter back in, each circuit comes up on its own, the panel is labeled and you get notes, such as an overloaded subpanel to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Avondale',
-        body: 'In Avondale, most tags go up over a dangerous panel, absent grounding, bare conductors, an inspection that failed or wiring nobody permitted. A red tag is the utility’s refusal to energise, and covering up the visible problem changes nothing. It comes down when a licensed electrician has corrected the cause and an inspector has approved it. Save the tag or door hanger, which usually spells out why. Nobody in the building should handle a meter that’s pulled or locked. Ohio treats that as tampering with utility equipment, a crime, and with tenants at home it would energise a service already declared unsafe.',
+        body: 'In Avondale, most tags go up over a dangerous panel, absent grounding, bare conductors, an inspection that failed or wiring nobody permitted. A red tag is the utility’s refusal to energize, and covering up the visible problem changes nothing. It comes down when a licensed electrician has corrected the cause and an inspector has approved it, so save the tag or door hanger, which usually spells out why it went up. Meanwhile, nobody in the building should handle a meter that’s pulled or locked. Ohio treats that as tampering with utility equipment, a crime, and with tenants at home it would energize a service already declared unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Avondale',
-        body: 'In Avondale, a gut rehab or a slow turnover can leave a building’s meter out for a long while, and a service idle that long gets gone over slowly, because breakers and bonding in older walk-ups often trail current rules by decades. A brief look clears some buildings; others need a new panel, which you hear about once we’ve checked. A refit and a modern service carry the same labour, permit and inspection, so owners see both prices.',
+        body: 'In Avondale, a gut rehab or a slow turnover can leave a building’s meter out for a long while, and a service idle that long gets gone over slowly, because breakers and bonding in older walk-ups often trail current rules by decades. A brief look clears some buildings, while others need a new panel, which you hear about once we’ve checked. Since a refit and a modern service carry the same labor, permit and inspection, owners see both prices and choose.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Avondale Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Can anyone in the building put the meter back in themselves?',
-        a: 'No. Pulling a meter or snapping its lock counts as tampering with utility equipment in Ohio, a criminal offence, whoever does it. The utility also cut the service over a fault, and putting power back before the repair and inspection drives it into that fault.',
+        a: 'No. Pulling a meter or snapping its lock counts as tampering with utility equipment in Ohio, a criminal offense, whoever does it. There is a practical reason too: the utility cut the service over a fault, and putting power back before the repair and inspection drives it into that fault.',
       },
     ],
   },

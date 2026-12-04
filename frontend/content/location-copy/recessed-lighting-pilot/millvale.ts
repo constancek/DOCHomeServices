@@ -12,7 +12,7 @@ export const millvale: LocationServiceCopy = {
     },
     {
       q: 'Must a landlord pull a permit for new downlights in Millvale?',
-      a: 'Usually, since added cans add wiring. Inside Cincinnati city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. We file it and meet their inspector. Ohio’s ORC 5321.04 holds landlords to keeping supplied electrical fixtures in good and safe working order. Leases stay between owner and tenant.',
+      a: 'Usually, since added cans add wiring. Inside Cincinnati city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file the permit and meet their inspector so the landlord doesn’t have to. Separately, Ohio’s ORC 5321.04 holds landlords to keeping supplied electrical fixtures in good and safe working order. Leases stay between owner and tenant.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Millvale',
-        body: 'A gloomy unit almost always means a single fixture per room and floor lamps covering for it. Owners tell us about dim stairs, counters in murk and living rooms with no even glow. Good gap planning cures all three. Downlights set sparse leave dusky bands; overcrowded, they flatten every surface. We aim light at prep counters, couches and the stair path a resident uses at night. Walking the unit, we judge each ceiling, pick a housing, then wire, mount and power up every can to prove it out. Owners get a room-by-room fixture count.',
+        body: 'A gloomy unit almost always means a single fixture per room and floor lamps covering for it, and owners tell us about dim stairs, counters in murk and living rooms with no even glow. Good gap planning cures all three, because spacing is where most layouts go wrong: downlights set sparse leave dusky bands, and overcrowded ones flatten every surface. We aim light at prep counters, couches and the stair path a resident uses at night. Walking the unit in Millvale, we judge each ceiling, pick a housing, then wire, mount and power up every can to prove it out, and owners get a room-by-room fixture count.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Millvale',
@@ -35,7 +35,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Millvale',
-        body: 'Across a rental property, LED downlights trim maintenance calls for dead bulbs. Kitchen counters receive steady light for cooking, and bathrooms get housings listed for steam. Townhome stairs light top to bottom, so kids and grandparents see each tread after dark. Living rooms feel roomier without anything dangling, and the electric bill for common areas falls compared with the older bulbs being retired.',
+        body: 'Across a rental property, LED downlights trim maintenance calls for dead bulbs, and each room gets light suited to what happens in it. Kitchen counters receive steady light for cooking, and bathrooms get housings listed for steam. Townhome stairs light top to bottom, so kids and grandparents see each tread after dark. With nothing dangling, living rooms feel roomier, and the electric bill for common areas falls compared with the older bulbs being retired.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Millvale Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const millvale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you quote recessed lighting for rentals in Millvale?',
-        a: 'Owners see one flat number once layouts are sketched. Can count, how we reach above each ceiling and wire runs to the unit panel set it. Empty units with drywall down come in lower than lived-in ones. Financing is offered to qualifying homeowners.',
+        a: 'Owners see one flat number once layouts are sketched, and it’s set by the can count, how we reach above each ceiling and the wire runs back to the unit panel. Empty units with drywall down come in lower than lived-in ones, since the ceilings are already open to work in. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Are downlights suitable for rental bathrooms in Millvale?',

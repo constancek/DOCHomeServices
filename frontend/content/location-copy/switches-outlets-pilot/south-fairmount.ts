@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'In South Fairmount, the typical house is older than anything plugged into it. Census figures date the median home here to 1938, and an electrician wiring a parlor back then expected a lamp and maybe a radio. So you find toasters on extension cords and bedrooms with two-slot receptacles that have no ground. Six in ten homes are rented. We put a tester on the outlet, trace its circuit and look over the panel, admit it if a reset sorts it, and fix a price ahead of the work.',
+    'In South Fairmount, the typical house is older than anything plugged into it. Census figures date the median home here to 1938, and an electrician wiring a parlor back then expected a lamp and maybe a radio, not a kitchen counter full of appliances. That gap is how you end up with toasters on extension cords and bedrooms with two-slot receptacles that have no ground. Six in ten homes are rented, but whether the call comes from a tenant or an owner, the visit starts the same way: we put a tester on the outlet, trace its circuit and look over the panel, admit it if a reset sorts it, and fix a price ahead of the work.',
   emergencyParagraph:
     'Ring us if a receptacle or switch is hot, browned, sparking or smells burnt, if a plate shocked someone, if a plug fused in, or if a breaker snaps off again once reset. Kill that circuit only if it’s dry and safe. With smoke, get out and phone 911. Most such calls get a same-day visit, weekends too.',
   commonIntro:
@@ -29,15 +29,15 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in South Fairmount',
-        body: 'Inside every GFCI is a sensor that weighs the hot wire against the neutral. Those two should carry identical current, and when they drift apart, some of it is leaking out, perhaps through a person’s hand, so the device snaps open quickly. It never senses moisture; a damp floor just gives stray current somewhere to go. Code now requires this protection outside and in garages, basements, bathrooms and kitchens, rules written long after most houses in South Fairmount were finished, so we start at the old bath or the cellar laundry. A USB receptacle by a bed or counter spares a plug for the lamp.',
+        body: 'Inside every GFCI is a sensor that weighs the hot wire against the neutral. Those two should carry identical current, and when they drift apart, some of it is leaking out, perhaps through a person’s hand, so the device snaps open quickly. It never senses moisture; a damp floor just gives stray current somewhere to go. Code now requires this protection outside and in garages, basements, bathrooms and kitchens, rules written long after most houses in South Fairmount were finished, so we start at the old bath or the cellar laundry. While receptacles are coming out anyway, a USB model by a bed or counter spares a plug for the lamp.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in South Fairmount',
-        body: 'Plenty of dead receptacles in this neighborhood are simply tripped. Hunt for a GFCI, often in a bathroom, the cellar or outdoors, and push its reset, since one can guard a chain of ordinary outlets elsewhere. Next, open the breaker box and look for a handle that’s off or parked halfway. In houses this old, a light switch by the door sometimes feeds a receptacle, so try those. Installing USB ports or a smart switch adds comfort and cures nothing. Heat on a cover plate, a hum, brown marks, sparks, or a breaker that won’t stay on are reasons to stop and phone us.',
+        body: 'Plenty of dead receptacles in this neighborhood are simply tripped. Hunt for a GFCI, often in a bathroom, the cellar or outdoors, and push its reset, since one can guard a chain of ordinary outlets elsewhere. Next, open the breaker box and look for a handle that’s off or parked halfway. In houses this old, a light switch by the door sometimes feeds a receptacle, so try those. Swapping in USB ports or a smart switch adds comfort, but it won’t cure a dead outlet. Heat on a cover plate, a hum, brown marks, sparks, or a breaker that won’t stay on are reasons to stop and phone us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in South Fairmount',
-        body: 'Before adding anything, we put meters on the panel and the old wiring. Where the box has no spare spaces or the wiring is too tired for more load, you get a straight answer and two prices, one for the outlets and one for Electrical Panel Replacement or Home Rewiring, and you make the call. Work meets code. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections in the city, and when one is needed, we file it.',
+        body: 'Before adding anything, we put meters on the panel and the old wiring. Where the box has no spare spaces or the wiring is too tired for more load, you get a straight answer and two prices, one for the outlets and one for Electrical Panel Replacement or Home Rewiring, and you make the call. Whichever you choose, the work meets code: Inspection Bureau, Inc. (IBI) handles electrical permits and inspections in the city, and when one is needed, we file it.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in South Fairmount Choose Us for Switches and Outlets',

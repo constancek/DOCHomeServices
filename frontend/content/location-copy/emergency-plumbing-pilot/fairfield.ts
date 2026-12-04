@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'An emergency call in Fairfield is about as likely to come from an apartment complex as from a subdivision. Census figures put roughly a quarter of homes in big apartment buildings, count more than a third of households as renters and date the median house to 1978. Once a shared stack plugs or an upper-floor supply hose bursts, water drips down through ceilings into a neighbor’s home. Tenants, landlords and owners can use this page. Halting the water comes first, and whoever pays approves a flat price before repairs.',
+    'An emergency call in Fairfield is about as likely to come from an apartment complex as from a subdivision. Census figures put roughly a quarter of homes in big apartment buildings, count more than a third of households as renters and date the median house to 1978. Once a shared stack plugs or an upper-floor supply hose bursts, water drips down through ceilings into a neighbor’s home. Tenants, landlords and owners can all use this page, and on any call halting the water comes first, then whoever pays approves a flat price before repairs.',
   emergencyParagraph:
     'Wastewater spilling into a ground-floor bedroom where kids sleep, or a split line dripping onto a finished family room, multiplies the damage hourly. NOAA normals credit Cincinnati with about 100 freezing nights per year, and exterior-wall plumbing can crack during one. Most callers here see a plumber that same day, Sundays included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Fairfield',
-        body: 'Kill the water supply. Houses usually have their main valve where service enters beside the meter. Apartment residents should twist shut the stop below the sink or behind the toilet and alert management, since the building shutoff is theirs to reach. Quit using affected fixtures. Children and pets belong far from sewage. Anyone catching a gas smell should exit before anything else and phone the gas company or 911 outdoors. Our dispatcher stays on the line throughout.',
+        body: 'Kill the water supply first. In a house, the main valve usually sits where service enters beside the meter. Apartment residents should twist shut the stop below the sink or behind the toilet and alert management, since the building shutoff is theirs to reach. Then quit using the affected fixtures and keep children and pets far from sewage. Anyone catching a gas smell should exit before anything else and phone the gas company or 911 outdoors. Our dispatcher stays on the line throughout.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Call Us for Emergency Plumbing',

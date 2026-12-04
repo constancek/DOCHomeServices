@@ -27,15 +27,15 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in the Villages of Roll Hill',
-        body: 'In garden apartments and townhomes, the places that matter are the kitchen, the stair between floors and the entry hall children run through. Kitchens need task light over the counter instead of a lone fixture behind the cook. Living rooms read better with a ceiling light and a wall light, so homework and evenings aren’t lit from one point. Stairwells and shared halls need light that reaches every tread and landing. Baths and bedrooms need sturdy fixtures that survive heavy use. Residents can try a fresh bulb and the wall switch, then pass anything still out to management.',
+        body: 'In garden apartments and townhomes, the places that matter are the kitchen, the stair between floors and the entry hall children run through. Kitchens need task light over the counter instead of a lone fixture behind the cook. Living rooms read better with a ceiling light and a wall light, so homework and evenings aren’t lit from one point. Stairwells and shared halls need light that reaches every tread and landing, and baths and bedrooms need sturdy fixtures that survive heavy use. When a light in one of these spots goes out, residents can try a fresh bulb and the wall switch, then pass anything still out to management.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in the Villages of Roll Hill',
-        body: 'The complex was rebuilt and renamed after a major renovation, but we don’t guess what that work changed above the ceilings. We open a sample of boxes in each building type first. A box lacking an equipment ground limits which fixtures may go up, and a switch lacking a white neutral blocks many smart and occupancy switches. Either can be corrected, and it’s simpler to plan for before fixtures are ordered by the carton. When a hall or stair needs its own circuit, management hears why and the cost up front. We then plan, install and test, with connections made to current code.',
+        body: 'The complex was rebuilt and renamed after a major renovation, but we don’t guess what that work changed above the ceilings, so we open a sample of boxes in each building type before planning anything. What we find there shapes the fixture list. A box lacking an equipment ground limits which fixtures may go up, and a switch lacking a white neutral blocks many smart and occupancy switches. Either can be corrected, and it’s simpler to plan for that before fixtures are ordered by the carton. When a hall or stair needs its own circuit, management hears why and the cost up front. Once the plan is agreed, we install and test, with connections made to current code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in the Villages of Roll Hill',
-        body: 'Shared halls and stairwells on this hilltop burn light for long stretches, so that’s where LED fixtures pay their way first. They pull less electricity than older bulbs and outlast them, meaning fewer maintenance trips to swap dead lamps across several buildings. Inside units, LED fixtures in kitchens and baths trim upkeep too. We help the manager pick one fixture family that matches from building to building.',
+        body: 'Shared halls and stairwells on this hilltop burn light for long stretches, so that’s where LED fixtures pay their way first. They pull less electricity than older bulbs and outlast them, meaning fewer maintenance trips to swap dead lamps across several buildings, and inside units, LED fixtures in kitchens and baths trim upkeep too. With that many buildings to look after, one fixture family keeps spares simple, and we help the manager pick one that matches from building to building.',
       },
     ],
     whyTitle: 'Why Managers and Residents in the Villages of Roll Hill Choose Us for Indoor Lighting',
@@ -52,7 +52,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Can older wiring in an apartment building limit new fixtures?',
-        a: 'Yes. A box with no equipment ground narrows the safe fixture choices, and a switch with no neutral keeps many smart switches from working. Both are fixable. We check a few boxes before anything is ordered, so the plan matches the walls.',
+        a: 'Yes. A box with no equipment ground narrows the safe fixture choices, and a switch with no neutral keeps many smart switches from working. Both are fixable, but they are better found before you buy, so we check a few boxes before anything is ordered and the plan matches the walls.',
       },
     ],
   },

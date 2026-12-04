@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is almost all detached houses on the hillside, and Census figures put 63.9% of them before 1940. So the furnace we find is nearly always downstairs, a later unit than the house, piping its exhaust into a chimney built decades earlier. That joint, and the heat exchanger, are what we study longest. Gas heats 71.5% of homes. Plenty are rented, so landlords book many of our visits. You get the flat price before work starts, and if the furnace needs nothing, we’ll say that.',
+    'North Fairmount is almost all detached houses on the hillside, and Census figures put 63.9% of them before 1940. So the furnace we find is nearly always downstairs, a later unit than the house, piping its exhaust into a chimney built decades earlier. That joint, and the heat exchanger, are what we study longest, since gas heats 71.5% of homes here. Plenty are rented, so landlords book many of our visits. You get the flat price before work starts, and if the furnace needs nothing, we’ll say that.',
   commonIntro:
     'On the hillside in North Fairmount, owners usually book a furnace check after:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In North Fairmount, this visit earns its keep on houses with a mystery furnace: no sticker, no receipts, often a new owner or an empty rental. A landlord with several houses saves trips doing them together. New noises from the cabinet, cycling that’s gotten choppy, or that scorched smell refusing to leave are good triggers too. Don’t bother if we, or anyone qualified, serviced it last fall and nothing has changed. Dead furnace: that’s Furnace Repair. Known crack in the heat exchanger: bank the money for a new furnace. Boiler or heat pump: different service. In between, keep filters fresh and registers uncovered; yearly is the rhythm.',
+        body: 'In North Fairmount, this visit earns its keep on houses with a mystery furnace: no sticker, no receipts, often a new owner or an empty rental. A landlord with several houses saves trips by having them done together. New noises from the cabinet, cycling that’s gotten choppy, or a scorched smell that refuses to leave are good triggers too. Don’t bother if we, or anyone qualified, serviced it last fall and nothing has changed. A furnace that won’t run at all needs Furnace Repair instead, a known crack in the heat exchanger means banking the money for a new furnace, and a boiler or heat pump calls for a different service. Between visits, keep filters fresh and registers uncovered, and book once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in North Fairmount',
-        body: 'Gas heats most homes in North Fairmount, so we spend the visit on the gas side: watching the burners catch and settle, cleaning the flame sensor, checking the valve fitting for leaks, looking the heat exchanger over and confirming the vent draws. Electric heat accounts for 26.8%, a number that also counts heat pumps and baseboard. An electric furnace instead gets its elements, sequencers, wiring and airflow tested.',
+        body: 'Gas heats most homes in North Fairmount, so we spend the visit on the gas side: watching the burners catch and settle, cleaning the flame sensor, checking the valve fitting for leaks, looking the heat exchanger over and confirming the vent draws. Electric heat accounts for 26.8%, a number that also counts heat pumps and baseboard, and when the house has an electric furnace the visit shifts to testing its elements, sequencers, wiring and airflow instead.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in North Fairmount?',
-        a: 'It’s a flat rate we quote before starting. The fuel, how hard the basement is to get into, and anything we find set the price. Any repair is quoted on its own and only done with your yes. No overtime fees, weekends included.',
+        a: 'It’s a flat rate we quote before starting, set by the fuel, how hard the basement is to get into, and anything we find. Any repair is quoted on its own and only done with your yes, and there are no overtime fees, weekends included.',
       },
       {
         q: 'How often should a furnace in North Fairmount be serviced?',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'What can I safely do to my furnace myself?',
-        a: 'Plenty, short of the burners. A fresh filter whenever the old one turns gray, rugs pulled back from floor vents, new thermostat batteries in the fall, and nothing stacked near the furnace. The burner compartment and gas valve are where homeowners should stop.',
+        a: 'Plenty, short of the burners. Put in a fresh filter whenever the old one turns gray, pull rugs back from floor vents, fit new thermostat batteries in the fall, and keep anything from being stacked near the furnace. The burner compartment and gas valve are where homeowners should stop.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'In Pleasant Ridge, a tankless job usually starts in a basement from the 1930s or 1940s; Census figures put 53.8% of homes before 1940. That means an older gas line that may need replacing with a larger one, and a new vent through the wall, since the unit can’t use the chimney the furnace and old tank share. Two-family and small apartment buildings are common, and 45.0% of homes are rented, so many switches are a landlord’s project. The price is agreed before we start.',
   emergencyParagraph:
-    'Spray or a puddle at the heater calls for the cold valve beneath it, then gas or breaker off. Gas smell in the two-family: everyone out, switches untouched, gas company called from the curb. A carbon monoxide alarm: everybody out first. Babies, older relatives and the sick shouldn’t wait for hot water. Same day on most calls, weekends included.',
+    'If water is spraying or pooling at the heater, close the cold valve beneath it, then shut off the gas or the breaker. If you smell gas in the two-family, get everyone out without touching switches and call the gas company from the curb. If a carbon monoxide alarm sounds, everybody goes out first. Babies, older relatives and the sick shouldn’t wait for hot water, and we come the same day on most calls, weekends included.',
   commonIntro:
     'Owners and tenants in Pleasant Ridge usually call about one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Pleasant Ridge',
-        body: 'Off Ridge Avenue, the usual draw of a tankless heater is the basement floor it frees: water now warms in passing, keeping pace with a run of showers, with the unit hung on a wall. Here the job is mostly gas pipe and vent. Pre-war piping often has to be run larger, and the heater needs its own exit outdoors. Sizing follows the fixtures your household uses at once. A working tank with a small household is the cheaper answer to keep, and we’ll tell you so. Owners and landlords can use financing, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'Off Ridge Avenue, the usual draw of a tankless heater is the basement floor it frees: the unit hangs on a wall and warms water in passing, keeping pace with a run of showers. Installing one here is mostly a matter of gas pipe and vent, because pre-war piping often has to be run larger and the heater needs its own exit outdoors. Sizing follows the fixtures your household uses at once. A working tank with a small household is the cheaper answer to keep, and we’ll tell you so. For owners and landlords who do go ahead, financing comes with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Pleasant Ridge, and When You Don’t Need It',
-        body: 'Down in a 1930s basement, a few checks come before calling. Is the yellow gas handle open, or an electric model’s breaker on? These heaters need house current too, so look at the receptacle or GFCI and think back to any power cut on the block. A blocked intake screen rinses clean at the laundry tub. A dribbling faucet may not ask enough of the burner to light it, and a brief cold slug between back-to-back uses is normal. Ours: codes that won’t clear, drifting temperature, mid-shower shutoffs, flame faults, scale, leaks under the heater. We judge that heater alone and price fixing and replacing it together.',
+        body: 'Down in a 1930s basement, a few checks come before calling. Make sure the yellow gas handle is open, or on an electric model that the breaker is on. These heaters need house current too, so look at the receptacle or GFCI and think back to any power cut on the block. A blocked intake screen rinses clean at the laundry tub. A dribbling faucet may not ask enough of the burner to light it, and a brief cold slug between back-to-back uses is normal. What falls to us is codes that won’t clear, drifting temperature, mid-shower shutoffs, flame faults, scale and leaks under the heater. We judge that heater alone and price fixing and replacing it together.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Pleasant Ridge',
@@ -42,11 +42,11 @@ export const pleasantRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Much of our work here is in pre-war houses and two-families, where the gas line and venting decide the job. Family owned since 1993, licensed and insured, with flat prices you approve first and no overtime fees.',
+      'Much of our work here is in pre-war houses and two-families, where the gas line and venting decide the job. We’ve been family owned since 1993, we’re licensed and insured, and you approve our flat prices first, with no overtime fees added later.',
     sharedFaqs: [
       {
         q: 'What does a tankless install or repair cost in Pleasant Ridge?',
-        a: 'One flat rate, approved before work starts. Gas or electric, gas line upsizing, a new vent, panel capacity for electric, and the mounting spot all play in. On older houses here the gas line is often the largest piece. A repair is priced by the part that failed.',
+        a: 'One flat rate, approved before work starts and built from the details of your house. Gas or electric comes first, then whether the gas line needs upsizing, whether a new vent has to run out, whether the panel has capacity for an electric unit, and where the heater will mount. On older houses here the gas line is often the largest piece of that figure. A repair is figured differently, priced by the part that failed.',
       },
       {
         q: 'Is a tankless water heater worth it for my house?',

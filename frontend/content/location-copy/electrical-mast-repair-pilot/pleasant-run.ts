@@ -37,7 +37,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Pleasant Run',
-        body: 'Picture the spot where the wires from the pole are clamped to your house. The utility owns everything on the pole side of that clamp, plus the meter. On your side, the mast, weatherhead, riser, entrance cable and meter box are yours to keep up. The utility pulls power, we finish the electrical work, normally in a single day, an inspector passes it and service is restored. Filing the permit with the booking keeps that from dragging.',
+        body: 'Picture the spot where the wires from the pole are clamped to your house. The utility owns everything on the pole side of that clamp, plus the meter. On your side, the mast, weatherhead, riser, entrance cable and meter box are yours to keep up, and that is the part we repair. The utility pulls power, we finish the electrical work, normally in a single day, an inspector passes it and service is restored. We file the permit when you book, which keeps those steps from dragging.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Mast Repair',

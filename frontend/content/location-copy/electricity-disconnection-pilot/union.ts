@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Houses in Union are mostly too young to fail from age, so a cut service here usually means damage or paperwork, and power returns only after a licensed electrician repairs the owner’s equipment and, in most cases, an inspector passes it. Census figures put the middle home at 2007, with about four in five detached, along roads like Mount Zion and Old Union. Think of a car-struck meter can, a storm-torn drop or basement wiring that skipped the permit. We put a price in writing once we know which.',
+    'Houses in Union are mostly too young to fail from age. Census figures put the middle home at 2007, with about four in five detached, along roads like Mount Zion and Old Union, so a cut service here usually means damage or paperwork: a car-struck meter can, a storm-torn drop or basement wiring that skipped the permit. Power returns only after a licensed electrician repairs the owner’s equipment and, in most cases, an inspector passes it, and we put a price in writing once we know which of those we’re facing.',
   emergencyParagraph:
     'In Union, a dead service stops the heat pump or furnace and the sump together, and a wet basement is costly to dry out. Stay back from a meter can pried off the siding. If a line is down, dial 911, then whichever utility serves the street. Most of these calls get a same-day electrician, weekend days included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Union',
-        body: 'Union has few old houses, yet one left empty through a sale or between renters still gets tested before it is energised. A short look often clears it. If the panel or grounding needs more, we say so after testing, not partway through the job. Labour, permit and inspection cost roughly the same whether we refit or fit a properly sized modern service, so both quotes arrive together.',
+        body: 'Union has few old houses, yet one left empty through a sale or between renters still gets tested before it is energized. A short look often clears it. If the panel or grounding needs more, we say so after testing, not partway through the job, and because labor, permit and inspection cost roughly the same whether we refit or fit a properly sized modern service, both quotes arrive together.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Disconnection Repair',

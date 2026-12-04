@@ -16,7 +16,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'Is a kitchen remodel in Milford a good time to repipe?',
-      a: 'It does. With cabinets out and walls stripped, new supply lines go in with far less upheaval than later. We plan the repipe alongside the remodel so the new kitchen and every other room end up on one fresh set of copper or PEX lines.',
+      a: 'Yes. With cabinets out and walls stripped, new supply lines go in with far less upheaval than they would later, once the finished kitchen would have to be opened back up. We plan the repipe alongside the remodel so the new kitchen and every other room end up on one fresh set of copper or PEX lines.',
     },
   ],
   overrides: {
@@ -56,7 +56,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'Which factors set the cost of repiping in Milford?',
-        a: 'House size, the number of sinks, tubs, toilets and appliances, and copper versus PEX. There are no phone quotes. Once we have inspected, you get the figure on paper and approve it before work begins. Financing is offered.',
+        a: 'House size, the number of sinks, tubs, toilets and appliances, and copper versus PEX set the cost. Those details vary too much from house to house in Milford to price by phone, so there are no phone quotes. Once we have inspected, you get the figure on paper and approve it before work begins, and financing is offered.',
       },
     ],
   },

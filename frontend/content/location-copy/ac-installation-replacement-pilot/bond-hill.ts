@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'In Bond Hill, most AC work happens in houses older than central air. Going by Census figures, 44.5% of homes went up in 1939 or earlier and many more during the 1940s and 1950s, so cooling arrived as a retrofit, threaded through closets and attic floors, while plenty of houses still run window units. Doubles and three- or four-family buildings sit on many blocks, and with those the landlord chooses the equipment. Expect a firm written figure first, plus a straight answer when fixing one part beats buying new.',
   emergencyParagraph:
-    'Cincinnati summers bring roughly 21 days of 90F or worse, a National Weather Service average. Upper floors of a pre-war double heat up fastest, and grandparents, infants and neighbors with asthma suffer first. If you smell scorching, kill power at the breaker. Equipment we have stocked normally goes in that same day, Saturdays and Sundays included.',
+    'Cincinnati summers bring roughly 21 days of 90F or worse, a National Weather Service average, and the upper floors of a pre-war double heat up fastest when the AC quits. Grandparents, infants and neighbors with asthma suffer first in that heat. If you smell scorching, kill power at the breaker before anything else. Equipment we have stocked normally goes in that same day, Saturdays and Sundays included.',
   commonIntro:
     'Pre-war houses, postwar homes and doubles share most streets in Bond Hill, and replacement calls there usually start with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Bond Hill, and When a Repair Will Do',
-        body: 'Houses here may be pushing a hundred while the condenser beside them was installed recently, so the machine’s track record decides. Should a recent system lose just one component, perhaps a bulging capacitor, pitted contactor, stalled fan motor or flare joint seeping refrigerant, fixing it is cheaper, and our technician will recommend exactly that. Compressor burnout, a perforated coil, a fresh failure each season or parts long discontinued change the math. Same for bedrooms that remain stuffy regardless. Some owners schedule a mild April swap rather than risk August. Two prices arrive together.',
+        body: 'Houses here may be pushing a hundred while the condenser beside them was installed recently, so the machine’s track record decides, not the house. Should a recent system lose just one component, perhaps a bulging capacitor, pitted contactor, stalled fan motor or flare joint seeping refrigerant, fixing it is cheaper, and our technician will recommend exactly that. Compressor burnout, a perforated coil, a fresh failure each season or parts long discontinued change the math, and so do bedrooms that remain stuffy regardless. When replacement looks likely, some owners schedule a mild April swap rather than risk August. Either way, the repair price and the replacement price arrive together.',
       },
       {
         title: 'Choosing the Right New AC in Bond Hill',
-        body: 'Heat-gain math for your particular rooms sets capacity. Thick old walls, tall windows and an uninsulated attic behave nothing like a modern build, and copying the previous condenser’s rating repeats past mistakes. Oversizing causes rapid cycling and clammy rooms. Our crew pressure-tests duct seams and checks whether branch runs are wide enough for upstairs. Since most homes here heat with gas, the outdoor unit pairs with a coil on the furnace. Houses lacking ducts can choose fresh runs or ductless heads. Electrical panels sometimes need room for another breaker; for service upgrades, we coordinate with Duke Energy.',
+        body: 'Heat-gain math for your particular rooms sets capacity. Thick old walls, tall windows and an uninsulated attic behave nothing like a modern build, so copying the previous condenser’s rating repeats past mistakes, and oversizing causes rapid cycling and clammy rooms. The ducts get the same scrutiny: our crew pressure-tests seams and checks whether branch runs are wide enough for upstairs. Since most homes here heat with gas, the outdoor unit pairs with a coil on the furnace, while houses lacking ducts can choose fresh runs or ductless heads. Electrical panels sometimes need room for another breaker, and for service upgrades, we coordinate with Duke Energy.',
       },
       {
         title: 'Financing a New AC in Bond Hill',
@@ -46,7 +46,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a replacement AC cost for an older house in Bond Hill?',
-        a: 'Cost tracks the cooling load, the equipment you pick, ductwork condition or its absence, panel or wiring changes, and how cramped the attic and side passage are. Retrofitting central air where none existed runs higher than swapping a system. Owners approve one flat price, and financing is offered.',
+        a: 'Cost tracks the cooling load, the equipment you pick, ductwork condition or its absence, panel or wiring changes, and how cramped the attic and side passage are. Retrofitting central air where none existed runs higher than swapping a system in a house that already has one. Whichever job your house needs, owners approve one flat price before work, and financing is offered.',
       },
       {
         q: 'How do I know whether to fix or replace my AC in Bond Hill?',

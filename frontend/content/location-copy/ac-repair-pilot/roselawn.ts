@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'A Roselawn AC call usually starts with one question: who owns the equipment. Census figures show 64.2% of homes here are rented, so the landlord normally approves the repair, and close to a third sit in three- and four-unit buildings where each apartment may have its own outdoor unit. Most of the housing went up in the 1960s and 1970s, and plenty of it heats with electricity, so we work on furnace coils and heat pumps alike. We find the fault, and the owner hears the price before we start.',
   emergencyParagraph:
-    'In a Roselawn four-unit building, the upper apartments gain heat fastest once a system fails, and older tenants and small children need relief first. Cincinnati averages about 21 days a year at 90 degrees or hotter, per the National Weather Service. Our technicians fix heat pumps, condensers and closet air handlers, and most calls get a same-day visit, weekends too.',
+    'In a four-unit building in Roselawn, the upper apartments gain heat fastest once a system fails, and older tenants and small children need relief first. Cincinnati averages about 21 days a year at 90 degrees or hotter, per the National Weather Service, so that heat builds quickly. Our technicians fix heat pumps, condensers and closet air handlers, and most calls get a same-day visit, weekends too.',
   commonIntro:
     'Roselawn is largely 1960s and 1970s housing with a high share of three- and four-unit buildings, so these AC faults lead the list:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Run three checks before anyone books a visit. Thermostat on cool, breaker panel untripped, filter swapped where the lease permits. Cold air again means no visit. Roselawn tenants who still have warm air should tell the landlord which apartment is affected, since a fourplex may have a separate outdoor unit for each apartment. Landlords should send us when an outdoor fan won’t spin, the suction line frosts up, or the closet unit starts dripping. The resident learns what we found, and the owner signs off on one flat figure.',
+        body: 'Run three checks before anyone books a visit: make sure the thermostat is on cool, the breaker panel is untripped, and the filter is swapped where the lease permits. If cold air comes back, no visit is needed. Roselawn tenants who still have warm air should tell the landlord which apartment is affected, since a fourplex may have a separate outdoor unit for each apartment. Landlords should send us when an outdoor fan won’t spin, the suction line frosts up, or the closet unit starts dripping. Once we’ve looked, the resident learns what we found, and the owner signs off on one flat figure.',
       },
       {
         title: 'Repair or Replace Your AC in Roselawn?',
-        body: 'A 1965 building can easily hold a much newer condenser, so the equipment’s nameplate date is what counts. Fix a newer unit when a single part has quit. Retire an old one when its compressor fails or its coil can’t hold a charge. For landlords with four units, recording every nameplate date on one visit makes it easier to plan replacements over a few summers. Electric heat is common in Roselawn, and a struggling heat pump wastes power in winter as well as summer, which shows on Duke Energy Ohio bills.',
+        body: 'A 1965 building can easily hold a much newer condenser, so the equipment’s nameplate date is what counts. Fix a newer unit when a single part has quit, and retire an old one when its compressor fails or its coil can’t hold a charge. For landlords with four units, recording every nameplate date on one visit makes it easier to plan replacements over a few summers. Waiting has its own cost here: electric heat is common in Roselawn, and a struggling heat pump wastes power in winter as well as summer, which shows on Duke Energy Ohio bills.',
       },
     ],
     whyTitle: 'Why Roselawn Landlords and Tenants Call Us',
     whyParagraph:
-      'Roselawn is mostly rented apartments in small buildings. Tenants get a plain account of what broke, owners get one flat figure to approve, and every licensed technician has passed a drug test. Overtime never applies.',
+      'Roselawn is mostly rented apartments in small buildings, so each call usually involves both a tenant and an owner. Tenants get a plain account of what broke, owners get one flat figure to approve, and every licensed technician has passed a drug test. Overtime never applies.',
     sharedFaqs: [
       {
         q: 'How much is AC repair for a Roselawn apartment?',
@@ -50,7 +50,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Why is the AC in my Roselawn apartment blowing warm air?',
-        a: 'Look at the thermostat first. With 36.0% of Roselawn homes on electric heat, many apartments run a heat pump, and one left on heat blows warm air in July. Then check the breaker and the filter. If those look fine, tenants should stop there and let the landlord send a technician.',
+        a: 'Look at the thermostat first. With 36.0% of homes in Roselawn on electric heat, many apartments run a heat pump, and one left on heat blows warm air in July. If the mode is right, check the breaker and the filter next. If those look fine too, tenants should stop there and let the landlord send a technician.',
       },
     ],
   },

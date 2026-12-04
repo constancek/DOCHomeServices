@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Forestville is younger than most of Hamilton County. Its median house went up in 1981, Census figures show, and a big share arrived in the eighties and nineties. Those original panels rarely fail by themselves. What usually brings us out is a plan, say a car charger for a new EV or a backyard spa, meeting a box with no open slots. We test the breakers, the feeders and the meter base before quoting, and if one breaker settles it, that’s our advice. You agree a fixed price first.',
+    'Forestville is younger than most of Hamilton County: its median house went up in 1981, Census figures show, and a big share arrived in the eighties and nineties. Those original panels rarely fail by themselves. What usually brings us out is a plan, say a car charger for a new EV or a backyard spa, meeting a box with no open slots. Before quoting, we test the breakers, the feeders and the meter base, and if one breaker settles it, that’s our advice. You agree a fixed price first.',
   emergencyParagraph:
-    'Scorched smells, a hot cover, crackling or sparks at the panel jump to the top of today’s list, with any breaker that refuses to reset. A wet panel is hands-off. Unless you’re dry and nothing nearby is hot, leave the breakers alone. If smoke shows, get out, then dial 911. Weekends included, most calls get a visit that same day.',
+    'Scorched smells, a hot cover, crackling or sparks at the panel jump to the top of today’s list, along with any breaker that refuses to reset. A wet panel is hands-off, and unless you’re dry and nothing nearby is hot, leave the breakers alone too. If smoke shows, get out, then dial 911. Weekends included, most calls get a visit that same day.',
   commonIntro:
     'In the 1980s and 1990s houses and the larger complexes around Forestville, these come up first:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Forestville',
-        body: 'Plenty of the panels in Forestville are original to houses from the 1980s and 1990s, built before chargers and hot tubs were common add-ons. A new panel brings spare spaces for those, plus a heat pump or an electric range, without the kitchen going dark when they overlap. We label every circuit before we leave. Home inspectors working for buyers check the panel at every sale, and a current one with a clean directory gives them nothing to flag. In a condo or rental, that directory also shortens the next service call.',
+        body: 'Plenty of the panels in Forestville are original to houses from the 1980s and 1990s, built before chargers and hot tubs were common add-ons. A new panel brings spare spaces for those, plus a heat pump or an electric range, without the kitchen going dark when they overlap. Before we leave, every circuit gets a label, and that directory pays off later: home inspectors working for buyers check the panel at every sale, and a current one with a clean directory gives them nothing to flag. In a condo or rental, the same directory also shortens the next service call.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Forestville',
-        body: 'Panels in houses from the eighties are often worth fixing, and testing tells us which ones. One weak breaker, a terminal that’s browned, or a circuit with a short is handled on its own. Replacement is our advice when the box can’t take the circuits for the charger or heat pump you’re adding, when the bus is scorched, when old fuses turn up, or when the maker stopped selling parts. Each option gets its own price. Before calling, cycle the tripped breaker all the way off and on, and press reset on each GFCI in bathrooms, the kitchen, the garage and outside, since one can silence several others.',
+        body: 'Panels in houses from the eighties are often worth fixing, and testing tells us which ones. One weak breaker, a terminal that’s browned, or a circuit with a short is handled on its own. Replacement is our advice when the box can’t take the circuits for the charger or heat pump you’re adding, when the bus is scorched, when old fuses turn up, or when the maker stopped selling parts. Each option gets its own price. Some outages turn out simpler than a panel fault, so before calling, cycle the tripped breaker all the way off and on, and press reset on each GFCI in bathrooms, the kitchen, the garage and outside, since one can silence several others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Forestville',
@@ -42,7 +42,7 @@ export const forestville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents in Forestville Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Panels from the 1980s and 1990s are most of what we open in Forestville, with the occasional older one. Our electricians are licensed and insured, staff pass background checks and drug tests, and the price is flat.',
+      'Panels from the 1980s and 1990s are most of what we open in Forestville, with the occasional older one, and the electricians who open them are licensed and insured. Everyone we send has passed background checks and drug tests, and the price for the panel work is flat.',
     sharedFaqs: [
       {
         q: 'How is a panel replacement priced in Forestville?',
@@ -54,7 +54,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I replace my own panel in Forestville?',
-        a: 'The conductors from the meter stay energized with the main off, and only the utility can kill them. Add the permit and the inspection, and this is a job for a licensed electrician. A connection left loose behind the cover can sit unnoticed until it overheats.',
+        a: 'The conductors from the meter stay energized even with the main off, and only the utility can kill them, so opening the panel puts you beside live wire. Add the permit and the inspection, and this is a job for a licensed electrician. The risk also outlasts the work itself, because a connection left loose behind the cover can sit unnoticed until it overheats.',
       },
     ],
   },

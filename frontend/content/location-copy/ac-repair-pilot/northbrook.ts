@@ -4,7 +4,7 @@ export const northbrook: LocationServiceCopy = {
   localParagraph:
     'In Northbrook the job is usually a 1960s or 1970s house, and often an electric one. Census figures show 49.2% of homes went up between 1960 and 1979, and electricity heats 35.7%, so many systems are heat pumps or electric furnaces with an indoor air handler rather than a coil on a gas furnace. Most homes are owner-occupied, and some are attached townhouses where an association may look after the outdoor unit. We diagnose the fault and price it for your approval before any repair.',
   emergencyParagraph:
-    'In Northbrook a dead heat pump leaves the house with no cooling at all, and older owners and young children feel that first. National Weather Service figures show 21 days in a normal Cincinnati year topping 90 degrees. Northbrook heat pump, air handler and central air calls usually get a technician that same day, Saturdays and Sundays as well.',
+    'In Northbrook a dead heat pump leaves the house with no cooling at all, and older owners and young children feel that first, with National Weather Service figures showing 21 days in a normal Cincinnati year topping 90 degrees. Calls in Northbrook about a heat pump, air handler or central air usually get a technician that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Northbrook is mostly 1960s and 1970s houses and townhouses, with an unusually high share on electric heat. These faults come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Northbrook?',
-        body: 'A 1970 house tells you nothing about a heat pump installed in 2012, so go by the equipment label. Heat pumps run in two seasons, so they age faster than cooling-only systems. A young unit with one worn part is worth fixing. Once it reaches the mid-teens and the compressor quits, put the money toward a new one, remembering that in an all-electric Northbrook house the new system is your furnace too. We handle the permit. Until then, read your Duke Energy usage each month: a heat pump low on charge switches to its backup strips more often in cold weather, and those kilowatt-hours add up.',
+        body: 'A 1970 house tells you nothing about a heat pump installed in 2012, so go by the equipment label. Because heat pumps run in two seasons, they age faster than cooling-only systems. A young unit with one worn part is worth fixing, but once it reaches the mid-teens and the compressor quits, put the money toward a new one, remembering that in an all-electric house in Northbrook the new system is your furnace too. We handle the permit. Until then, read your Duke Energy usage each month, because a heat pump low on charge switches to its backup strips more often in cold weather, and those kilowatt-hours add up.',
       },
     ],
     whyTitle: 'Why Northbrook Homeowners Call Us',
@@ -46,11 +46,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Northbrook heat pump?',
-        a: 'Repair it when it is fairly young and one part is at fault. Replace it once it is well into its second decade and a major part fails. Because a Northbrook heat pump also heats the house, the decision covers both seasons, so we price the repair and the replacement side by side.',
+        a: 'Repair it when it is fairly young and one part is at fault. Replace it once it is well into its second decade and a major part fails. A heat pump in Northbrook also heats the house, so the decision covers both seasons, and we price the repair and the replacement side by side.',
       },
       {
         q: 'Why is my Northbrook AC blowing warm air?',
-        a: 'Look at the thermostat mode before anything else, since a Northbrook heat pump set to emergency heat will never cool. Then the filter and both breakers. With those ruled out, we usually find a reversing valve that won’t shift or a slow leak, and neither can be priced honestly until the gauges go on.',
+        a: 'Look at the thermostat mode before anything else, since a Northbrook heat pump set to emergency heat will never cool. After that, check the filter and both breakers. With those ruled out, we usually find a reversing valve that won’t shift or a slow leak, and neither can be priced honestly until the gauges go on.',
       },
     ],
   },

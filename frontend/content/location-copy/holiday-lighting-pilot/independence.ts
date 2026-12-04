@@ -27,15 +27,15 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Independence',
-        body: 'Newer construction in Independence tends to give us long ridges, a gable or two out front and the garage roof stepping down beneath. We outline those first, then light the entry, box in the front windows and set a wreath or garland by the door. Saplings and planting beds get wrapped so the lawn ties into the house. Classic white or a multi-color blend is your pick, as is what takes center stage. Commercial-grade lights hold their color for the whole season, where big-box sets go patchy by Christmas. Crisp, level runs with matched gaps keep a big front from looking cluttered.',
+        body: 'Newer construction in Independence tends to give us long ridges, a gable or two out front and the garage roof stepping down beneath. We outline those first, then light the entry, box in the front windows and set a wreath or garland by the door. Saplings and planting beds get wrapped so the lawn ties into the house. Classic white or a multi-color blend is your pick, as is what takes center stage. Whichever you choose, we hang commercial-grade lights, which hold their color for the whole season where big-box sets go patchy by Christmas, and we keep the runs crisp and level with matched gaps so a big front doesn’t look cluttered.',
       },
       {
         title: 'Safe Holiday Light Installation in Independence',
-        body: 'On these houses the hazard is altitude, and frost makes it worse. Our people go up so nobody at home has to lean a ladder against a tall gable in December. The order runs like this. We visit, measure the roofline and plan the layout with you, then you approve a design and a price, then we hang it, a single day for most homes. Each fastener is placed to stay put through Kentucky winter storms. Once ice coats the shingles we stop climbing, and our November calendar books up quickly, so reserve a slot well ahead.',
+        body: 'On these houses the hazard is altitude, and frost makes it worse, so our people go up and nobody at home has to lean a ladder against a tall gable in December. The job follows a set order: we visit, measure the roofline and plan the layout with you, then you approve a design and a price, then we hang it, a single day for most homes. Each fastener is placed to stay put through Kentucky winter storms. We stop climbing once ice coats the shingles, and our November calendar books up quickly, so reserve a slot well ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Independence',
-        body: 'A full display on newer construction can overwhelm the lone garage receptacle, so the load gets mapped onto separate circuits first. Every exterior run sits behind GFCI protection, with weather-rated plugs meant for about 100 freezing nights a year at CVG, according to NOAA. When a section dims out, try the GFCI reset button. Mid-season fixes are on us, and the takedown is penciled in when you book.',
+        body: 'A full display on newer construction can overwhelm the lone garage receptacle, so the load gets mapped onto separate circuits first. Every exterior run sits behind GFCI protection, with weather-rated plugs meant for about 100 freezing nights a year at CVG, according to NOAA. If a section dims out anyway, try the GFCI reset button first, and if that doesn’t bring it back, mid-season fixes are on us. The takedown is penciled in when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro to hang holiday lights in Independence?',
-        a: 'Your family stays on the driveway in December instead of high on a gable. Circuits and GFCI coverage are planned as part of the layout. And the display leaves your roof in January without anybody giving it a thought. Straight, even lines are a bonus that is hard to manage solo.',
+        a: 'Your family stays on the driveway in December instead of high on a gable. Circuits and GFCI coverage are planned as part of the layout so the display has the power it needs, and in January it leaves your roof without anybody giving it a thought. On top of that come straight, even lines, which are hard to manage solo.',
       },
     ],
   },

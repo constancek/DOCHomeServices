@@ -27,7 +27,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Alexandria',
-        body: 'Owners in Alexandria tend to care about two things, fewer surprises and a clean result when the house goes on the market. A buyer’s inspector who spots polybutylene or a trail of patched joints writes it up, and that can stall a closing. New PEX or copper removes the issue. It also ends the run of emergency calls that comes with fittings failing in sequence. In the handful of mid-century houses, fresh lines recover the flow that scale has stolen and clear any rust tint. Every line is matched to the fixtures it feeds.',
+        body: 'Owners in Alexandria tend to care about two things, fewer surprises and a clean result when the house goes on the market. A buyer’s inspector who spots polybutylene or a trail of patched joints writes it up, and that can stall a closing, while new PEX or copper takes the issue off the report. Fresh lines also end the run of emergency calls that comes with fittings failing in sequence, so the surprises stop along with the closing worries. In the handful of mid-century houses, new pipe recovers the flow that scale has stolen and clears any rust tint, and every line is matched to the fixtures it feeds.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Alexandria',

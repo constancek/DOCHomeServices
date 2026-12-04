@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Living rooms that look gloomy or blotchy at night prompt many of the LED calls we get from Lawrenceburg. Housing splits sharply. Census figures count about a third of homes built since 2000, often townhomes and apartments where recessed cans already exist, while houses near Walnut and High Street lean older, with incandescent dimmers, period fixtures and wiring that may want updating. Plenty of units are rented, which means the owner books. Every job starts with us checking fixtures, controls and wiring, and the price is agreed before work.',
+    'Living rooms that look gloomy or blotchy at night prompt many of the LED calls we get from Lawrenceburg. Housing splits sharply. Census figures count about a third of homes built since 2000, often townhomes and apartments where recessed cans already exist, while houses near Walnut and High Street lean older, with incandescent dimmers, period fixtures and wiring that may want updating. Plenty of units are rented, and there the owner books the work. Whoever books, every job starts with us checking fixtures, controls and wiring, and the price is agreed before work.',
   commonIntro:
     'Newer townhomes and apartments sit alongside older houses near downtown in Lawrenceburg, and the LED work differs between the two.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Lawrenceburg',
-        body: 'In Lawrenceburg, moving to LED usually begins with a room that never feels bright enough. In older houses that tends to mean dated fixtures, short-lived bulbs and kitchens lit from a single point. In newer townhomes it often means cans that just need LED trims, plus a basement or garage crying out for more light. Efficiency comes from the semiconductor inside each LED, which releases light directly, whereas an old bulb spent most of its energy heating a filament. Our electrician studies the room, picks fixtures and placement, plans the hookups, installs, tests brightness and confirms code. A fresh bulb and the breaker deserve a check beforehand.',
+        body: 'In Lawrenceburg, moving to LED usually begins with a room that never feels bright enough. In older houses that tends to mean dated fixtures, short-lived bulbs and kitchens lit from a single point, while in newer townhomes it often means cans that just need LED trims, plus a basement or garage crying out for more light. Efficiency comes from the semiconductor inside each LED, which releases light directly, whereas an old bulb spent most of its energy heating a filament. Before you book, try a fresh bulb and check the breaker, since a dim room is sometimes just a tired lamp. Past that, our electrician studies the room, picks fixtures and placement, plans the hookups, installs, tests brightness and confirms code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Lawrenceburg',
-        body: 'Incandescent-era dimmers show up most in the older houses of Lawrenceburg. Built to handle much bigger loads, they make LEDs buzz or waver, and an LED-rated dimmer is the simple, explainable cure. Aging fixtures, switches and cable sometimes need bringing to present code before anything new is hung. Cans cut into a ceiling and strips run beneath cabinets are wiring jobs as well, and adding several lights to a kitchen or basement can justify its own circuit. We obtain a permit when the work calls for one and walk you through the wiring cost, which you approve before anything is cut.',
+        body: 'Incandescent-era dimmers show up most in the older houses of Lawrenceburg. Built to handle much bigger loads, they make LEDs buzz or waver, and an LED-rated dimmer is the simple, explainable cure. The wiring behind them can need attention too, since aging fixtures, switches and cable sometimes need bringing to present code before anything new is hung. New layouts count as wiring jobs as well: cans cut into a ceiling and strips run beneath cabinets both need cable, and adding several lights to a kitchen or basement can justify its own circuit. We obtain a permit when the work calls for one and walk you through the wiring cost, which you approve before anything is cut.',
       },
       {
         title: 'LED Color Temperature by Room in Lawrenceburg',

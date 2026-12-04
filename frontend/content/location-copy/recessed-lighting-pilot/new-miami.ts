@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'Is a renter allowed to order recessed lighting for a house in New Miami?',
-      a: 'Only through the landlord, because sawing into a ceiling takes the owner’s consent and they set the appointment. Under ORC 5321.04 (A)(4), an Ohio owner keeps the electrical fixtures they furnish safe and usable. Lights are our trade and the lease is not. Tenants may keep swapping bulbs.',
+      a: 'Only through the landlord, because sawing into a ceiling takes the owner’s consent and they set the appointment. Under ORC 5321.04 (A)(4), an Ohio owner keeps the electrical fixtures they furnish safe and usable. Lights are our trade and the lease is not, so anything beyond the work itself stays between tenant and owner, and tenants may keep swapping bulbs as before.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in New Miami',
-        body: 'Typically a single worn-out fixture glows mid-ceiling while the edges sulk in the dark. First, eliminate a burnt lamp, a bad toggle, a tripped breaker or a dimmer never designed for LED, as those account for some gloomy rooms. If the room is plainly under-lit, we look it over, check the framing and the attic, and draw placement. Spacing makes or breaks it. Stretch the cans and gloomy gaps appear, and bunch them and the room goes washed out. We aim at the counters, the couch and the walking path, and propose a can count for even light.',
+        body: 'Typically a single worn-out fixture glows mid-ceiling while the edges sulk in the dark. Before planning anything new, eliminate a burnt lamp, a bad toggle, a tripped breaker or a dimmer never designed for LED, as those account for some gloomy rooms. If the room is plainly under-lit, we look it over, check the framing and the attic, and draw placement. Spacing makes or breaks that plan, since stretched-out cans leave gloomy gaps and bunched ones wash the room out. So we aim at the counters, the couch and the walking path, and propose a can count that gives even light across all three.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in New Miami',
@@ -35,7 +35,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in New Miami',
-        body: 'LED cans make modest rooms feel larger. A compact kitchen gets steady light down each counter, a bath gets a trim rated for damp spots, and a finished basement loses its shadowy corners. The lamps last many years and use far less power than old incandescents, so bulb changes become rare. In a front room, accent cans over a shelf or a china cabinet put light right where it is wanted.',
+        body: 'LED cans make modest rooms feel larger. A compact kitchen gets steady light down each counter, a bath gets a trim rated for damp spots, and a finished basement loses its shadowy corners. In a front room, accent cans over a shelf or a china cabinet put light right where it is wanted. Wherever they go, the lamps last many years and use far less power than old incandescents, so bulb changes become rare.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Recessed Lighting',

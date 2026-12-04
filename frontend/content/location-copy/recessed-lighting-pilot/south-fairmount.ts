@@ -27,15 +27,15 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in South Fairmount',
-        body: 'Most front rooms we see here were wired around a single ceiling box, so the lamps do the real work and the corners stay murky. If an existing light has died, a fresh bulb, a look at the switch and the breaker, and a dimmer listed for LED clear up many calls. For a new layout we stand where you chop, read and walk, then chalk circles on the plaster where light needs to fall. Spread too thin, the cans leave scallops of shadow. Crowded, the room goes glaring and flat. Then we suggest a fixture count, pick housings to suit each joist bay, then wire, mount and test.',
+        body: 'Most front rooms we see here were wired around a single ceiling box, so the lamps do the real work and the corners stay murky. Not every call is a new layout: if an existing light has died, a fresh bulb, a look at the switch and the breaker, and a dimmer listed for LED clear up many of them. For a new layout we stand where you chop, read and walk, then chalk circles on the plaster where light needs to fall. Spacing matters, because cans spread too thin leave scallops of shadow, while crowded ones make the room glaring and flat. Once the spacing is right we suggest a fixture count, pick housings to suit each joist bay, then wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in South Fairmount',
-        body: 'Overhead, these houses hide a mix of old wiring, blown-in insulation. Where insulation lies against the ceiling, every can must carry a listing for direct contact with it. Between the two units of a double, the ceiling may serve as a fire separation, and opening it means a plan to keep that barrier whole. Fresh lights often earn their own run back to the panel, and at minimum we tally what the old circuit already feeds. Old cable stays protected while we fish new. A gutted room makes quick work, whereas finished plaster needs patient, small openings. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file ours.',
+        body: 'Overhead, these houses hide a mix of old wiring and blown-in insulation, and both shape how recessed lights go in. Where insulation lies against the ceiling, every can must carry a listing for direct contact with it. Between the two units of a double, the ceiling may serve as a fire separation, so opening it means having a plan to keep that barrier whole. Fresh lights often earn their own run back to the panel, and at minimum we tally what the old circuit already feeds. Old cable stays protected while we fish new. A gutted room makes quick work, whereas finished plaster needs patient, small openings. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file ours.',
       },
       {
         title: 'LED Recessed Lighting by Room in South Fairmount',
-        body: 'Over a narrow prewar kitchen counter, a short row of LED downlights puts light on the cutting board instead of over your shoulder. Above a tub, we use a trim sealed and listed for damp spots. A converted basement keeps every inch of headroom with nothing dangling, and the stair landing finally lights end to end. LEDs pull far less power than the incandescent bulbs they replace and keep going for years, so ladder days get rare.',
+        body: 'Over a narrow prewar kitchen counter, a short row of LED downlights puts light on the cutting board instead of over your shoulder, and above a tub we use a trim sealed and listed for damp spots. Downstairs, a converted basement keeps every inch of headroom with nothing dangling, and the stair landing finally lights end to end. LEDs pull far less power than the incandescent bulbs they replace and keep going for years, so ladder days get rare.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in South Fairmount Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price for can lights in a prewar house in South Fairmount?',
-        a: 'How many fixtures, how hard the joists are to reach and how much new cable the job needs move the number. A room stripped to the studs costs less to light than finished plaster. You see a flat rate after we plan it, and financing exists for qualifying homeowners.',
+        a: 'How many fixtures, how hard the joists are to reach and how much new cable the job needs move the number. A room stripped to the studs costs less to light than finished plaster, because the cable runs in the open instead of being fished behind old walls. Once we’ve planned the layout you see a flat rate, and financing exists for qualifying homeowners.',
       },
       {
         q: 'Is a can light over the tub allowed in a bathroom in South Fairmount?',

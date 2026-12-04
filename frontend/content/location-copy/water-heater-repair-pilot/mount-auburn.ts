@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'The typical Mount Auburn water heater call ends at the bottom of the basement steps in a 19th-century house. Census figures put 56.6% of the housing at 1939 or earlier, so expect a tank wedged beside decades-old flue pipe and a supply valve gone stiff from disuse. Roughly two-thirds of homes are rented, and lots of buildings hold two to four units, frequently one tank apiece. You’ll hear what broke and the flat price before we unscrew anything.',
   emergencyParagraph:
-    'Leaks come first: close the cold supply valve on the pipe above the tank, then kill its gas or breaker. Gas odor or a carbon monoxide alarm empties the house; leave switches alone and ring Duke Energy from the curb. Young kids and grandparents suffer most without hot water. Expect a same-day visit on most calls, weekends included.',
+    'Deal with a leak first: close the cold supply valve on the pipe above the tank, then kill its gas or breaker. A gas odor or a carbon monoxide alarm empties the house, so leave the switches alone and ring Duke Energy from the curb. Once everyone is safe, the wait for hot water is hardest on young kids and grandparents, so expect a same-day visit on most calls, weekends included.',
   commonIntro:
     'In Mount Auburn we meet everything from century-old basement installs to closet heaters in apartment blocks built after 2010. Here’s what we see:',
   localFaqs: [

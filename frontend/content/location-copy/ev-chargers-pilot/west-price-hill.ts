@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in West Price Hill',
-        body: 'Old doesn’t automatically mean no. We add up what the house pulls, and the arithmetic settles it. If the numbers allow, the charger gets a fresh circuit from the panel, typically on a 40 to 60 amp breaker depending on the unit. If they don’t, you weigh two quotes, a load-management device or more panel or service capacity. Inspection Bureau, Inc. (IBI) handles permit review and inspection, and we file it.',
+        body: 'Old doesn’t automatically mean no. We add up what the house pulls, and the arithmetic settles whether a charger fits. If the numbers allow, the charger gets a fresh circuit from the panel, typically on a 40 to 60 amp breaker depending on the unit. If they don’t, you weigh two quotes, one for a load-management device and one for more panel or service capacity. Inspection Bureau, Inc. (IBI) handles permit review and inspection for either route, and we file it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for EV Charger Installation',

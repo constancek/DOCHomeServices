@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'Apartments make up most of the housing in Miamitown, so tune-ups here are booked by owners and managers rather than tenants. By Census figures, about four in five households rent and most units sit in buildings of five or more. We work through closet air handlers one by one and a line of condensers behind the building, all on a single visit. Older houses near Front Street had central air added later. Every unit is priced before we begin, and a unit needing nothing gets left alone.',
+    'Apartments make up most of the housing in Miamitown, so tune-ups here are booked by owners and managers rather than tenants. By Census figures, about four in five households rent and most units sit in buildings of five or more. We work through closet air handlers one by one and a line of condensers behind the building, all on a single visit. The older houses near Front Street are a different job, since their central air was added later. Every unit is priced before we begin, and a unit needing nothing gets left alone.',
   commonIntro:
     'These reports usually lead owners and managers to book a round of tune-ups in Miamitown:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Miamitown, a full building round makes sense when nobody can find the last service date for the row of condensers, when the property just changed hands, when tenants report puddles or rattles, or when one apartment can’t keep up with its neighbors. Any unit we serviced last year that still behaves can sit this one out. A unit that quit cooling or froze up needs AC Repair, and one we’ve already marked for replacement should have that money put toward AC Installation & Replacement. Between rounds, building staff can change filters, pick up trash around the condensers and keep vents clear. A yearly round is our advice.',
+        body: 'In Miamitown, a full building round makes sense when nobody can find the last service date for the row of condensers, when the property just changed hands, when tenants report puddles or rattles, or when one apartment can’t keep up with its neighbors. Any unit we serviced last year that still behaves can sit this one out. A unit that quit cooling or froze up needs AC Repair, and one we’ve already marked for replacement should have that money put toward AC Installation & Replacement. For the rest, a yearly round is our advice, and between rounds building staff can change filters, pick up trash around the condensers and keep vents clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Miamitown',
@@ -40,7 +40,7 @@ export const miamitown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Property Managers in Miamitown Book AC Maintenance With Us',
     whyParagraph:
-      'Our work in Miamitown is mostly for owners keeping a whole building of apartments cool. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves each unit’s price before we begin.',
+      'Our work in Miamitown is mostly for owners keeping a whole building of apartments cool, so we price it unit by unit. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves each unit’s price before we begin.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced for a building in Miamitown?',

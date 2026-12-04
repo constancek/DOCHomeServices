@@ -31,11 +31,11 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Park Hills',
-        body: 'Big foyer fixtures and dining chandeliers lean hard on their boxes, so each needs one rated for its weight, and a fixture sharing space with a fan needs a fan-rated box instead of a standard one. Houses built between the 1920s and the 1950s may have ceilings without a ground wire, and that gets resolved before certain fixtures go up. Putting a light somewhere new means running cable, often fitting a switch, and a permit, which most places here require. Lofty foyers in newer houses also call for staging and a solid box.',
+        body: 'Big foyer fixtures and dining chandeliers lean hard on their boxes, so each needs one rated for its weight, and a fixture sharing space with a fan needs a fan-rated box instead of a standard one. Lofty foyers in newer houses also call for staging along with that solid box. The wiring behind the box matters as much as the box itself: houses built between the 1920s and the 1950s may have ceilings without a ground wire, and that gets resolved before certain fixtures go up. Putting a light somewhere new is a bigger job, because it means running cable, often fitting a switch, and a permit, which most places here require.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Park Hills',
-        body: 'Today’s fixtures mostly take LED bulbs, giving bright, steady light on less electricity, running cool and lasting so long that a foyer fixture rarely needs a ladder. In the dining room a chandelier lights the table. Kitchens get an overhead light for the room with pendants or under-cabinet light for the counters, and sconces cure a gloomy hall or stair.',
+        body: 'Today’s fixtures mostly take LED bulbs, giving bright, steady light on less electricity, running cool and lasting so long that a foyer fixture rarely needs a ladder. Each room then calls for its own kind of fixture. In the dining room a chandelier lights the table, kitchens get an overhead light for the room with pendants or under-cabinet light for the counters, and sconces cure a gloomy hall or stair.',
       },
     ],
     whyTitle: 'Why Hillside Homeowners in Park Hills Choose Us for Light Fixtures',

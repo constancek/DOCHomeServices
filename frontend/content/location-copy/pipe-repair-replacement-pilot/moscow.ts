@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'Plumbing in Moscow is old, and pipe repair here mostly means dealing with that. By Census figures most homes in this Ohio River village predate 1940, so galvanized risers and iron drain stacks are a regular find. Almost every home is a detached house, most of them owner-occupied. Old galvanized pinches shut with rust and seeps at the threads, and old iron splits. We find the failing section and give you a written flat figure before anything is cut.',
+    'Plumbing in Moscow is old, and pipe repair here mostly means dealing with that age. By Census figures most homes in this Ohio River village predate 1940, so galvanized risers and iron drain stacks are a regular find, and almost every home is a detached house, most of them owner-occupied. Those old materials fail in their own ways: galvanized pinches shut with rust and seeps at the threads, while old iron splits. We find the failing section and give you a written flat figure before anything is cut.',
   emergencyParagraph:
-    'Old pipe in Moscow tends to split rather than drip, and water runs through floorboards into the rooms below until the main is turned off. A January low near 23°F is plenty to crack a line in an exterior wall. Lingering damp breeds mold, hard on asthmatic lungs. Most burst pipes here see a plumber the same day, weekends included.',
+    'Old pipe in Moscow tends to split rather than drip, and water runs through floorboards into the rooms below until the main is turned off. It doesn’t take a deep freeze either, since a January low near 23°F is plenty to crack a line in an exterior wall. The harm also outlasts the leak, because lingering damp breeds mold, hard on asthmatic lungs. Most burst pipes here see a plumber the same day, weekends included.',
   commonIntro:
     'In a village where most houses are older than 1940, pipe damage in Moscow usually shows itself this way:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Moscow',
-        body: 'In Moscow, the calendar does most of the damage. Galvanized steel builds rust on its inner wall until water barely passes and the threaded joints seep, while iron drains wear thin along the bottom where water travels and eventually split. Exterior walls of an old house let pipe freeze. Decades of caustic drain openers hasten the wear. Patches made over the years with mismatched metals can corrode where the two meet. We name the cause before quoting, because a rusted riser and a split stack need different work.',
+        body: 'In Moscow, the calendar does most of the damage. Galvanized steel builds rust on its inner wall until water barely passes and the threaded joints seep, while iron drains wear thin along the bottom where water travels and eventually split. A few other things speed that along, since exterior walls of an old house let pipe freeze, decades of caustic drain openers hasten the wear, and patches made over the years with mismatched metals can corrode where the two meet. We name the cause before quoting, because a rusted riser and a split stack need different work.',
       },
       {
         title: 'Pipe Repair or Replacement in Moscow',

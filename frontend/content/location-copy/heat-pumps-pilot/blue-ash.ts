@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Electric heat is common in Blue Ash: 42.9% of homes use it, per Census figures. That figure doesn’t tell you how many are heat pumps, since electric furnaces and baseboard heaters land in the same column. More homes here were built in the 1980s than in any other decade, so plenty of heat pumps run on 1980s line sets and ductwork. Another big share, 27.7%, sits in complexes of five or more units. We pin down what broke, and you see the price before we start.',
+    'Electric heat is common in Blue Ash: 42.9% of homes use it, per Census figures. That figure doesn’t tell you how many are heat pumps, since electric furnaces and baseboard heaters land in the same column. More homes here were built in the 1980s than in any other decade, so plenty of heat pumps run on 1980s line sets and ductwork. Not every call is a house, either: another big share, 27.7%, sits in complexes of five or more units. In either case, we pin down what broke, and you see the price before we start.',
   emergencyParagraph:
-    'NOAA’s 1991 to 2020 normals put the typical January low in Cincinnati at 23F. A Blue Ash home that goes cold in that weather puts infants, grandparents and people recovering from illness in real trouble. Our technicians fix heat pumps, apartment air handlers and gas-backed systems, usually arriving the same day, Saturdays and Sundays too.',
+    'NOAA’s 1991 to 2020 normals put the typical January low in Cincinnati at 23F, and a home in Blue Ash that goes cold in that weather puts infants, grandparents and people recovering from illness in real trouble. Our technicians fix heat pumps, apartment air handlers and gas-backed systems, usually arriving the same day, Saturdays and Sundays too.',
   commonIntro:
     'Blue Ash heat pump calls split between 1980s houses with aging outdoor units and apartments running on electric air handlers. These four come up most often:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Blue Ash calls are solved at the thermostat. It has to say heat; cool and off leave the system idle. A clogged filter starves the air handler, so swap it. Heat pumps run on two breakers, outdoors and indoors, and a tripped one stops everything. Rake leaves or shovel snow off the outdoor cabinet. A puff of steam, a thin frost and a fan that rests briefly are just defrost. If any of that fixes it, you don’t need us. Book us when the coil stays white with ice or the emergency heat light won’t go dark. We inspect, explain the fault and price it first.',
+        body: 'Plenty of Blue Ash calls are solved at the thermostat, which has to say heat, since cool and off leave the system idle. Next, swap the filter, because a clogged one starves the air handler. Heat pumps run on two breakers, one outdoors and one indoors, and a tripped one stops everything, so check both. Outside, rake leaves or shovel snow off the cabinet. Some things that look like trouble are normal: a puff of steam, a thin frost and a fan that rests briefly are just defrost. If any of that fixes it, you don’t need us. Book us when the coil stays white with ice or the emergency heat light won’t go dark, and we inspect, explain the fault and price it first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Blue Ash?',
-        body: 'The equipment decides this, not the address. A 1980s Blue Ash house may be on its second or third heat pump, and a recent unit with a burned-out fan motor or bad defrost board deserves a repair. Things change when the compressor quits or refrigerant keeps escaping from an aging unit; that’s when you get two quotes, one to fix and one to replace. Watch the Duke Energy statement too. If it climbs while the weather is ordinary, backup heat strips are likely carrying a tired heat pump. Replacements include the permit, handled by us.',
+        body: 'The equipment decides this, not the address. A 1980s Blue Ash house may be on its second or third heat pump, and a recent unit with a burned-out fan motor or bad defrost board deserves a repair. Things change when the compressor quits or refrigerant keeps escaping from an aging unit; that’s when you get two quotes, one to fix and one to replace, and if you replace, the permit is included and handled by us. Between visits, keep an eye on the Duke Energy statement, because a bill that climbs while the weather is ordinary usually means backup heat strips are carrying a tired heat pump.',
       },
     ],
     whyTitle: 'Why Blue Ash Homeowners and Landlords Call Us',

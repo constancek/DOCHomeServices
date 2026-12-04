@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Most of the housing in Wilder, by Census counts, went up in the 1980s and 1990s, and over half of it sits in buildings of five or more units. So most jobs here stay inside one condo or house. About six in ten homes heat with electricity, which leans hard on circuits laid out decades back. Some of the 1960s and 1970s houses may have aluminum branch wiring. We test first, say if it’s fine, and quote scope and flat price on paper before any wall opens.',
+    'Most of the housing in Wilder, by Census counts, went up in the 1980s and 1990s, and over half of it sits in buildings of five or more units, so most jobs here stay inside one condo or house. About six in ten homes heat with electricity, which leans hard on circuits laid out decades back, and some of the 1960s and 1970s houses may have aluminum branch wiring. We test first, say if it’s fine, and quote scope and flat price on paper before any wall opens.',
   commonIntro:
     'In condos and houses across Wilder, wiring that needs attention usually shows up as one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Wilder',
-        body: 'What we find in testing sets the job. Here that’s often partial work, such as a few failing runs, one overloaded room, a kitchen that needs dedicated circuits, or grounded outlets replacing old two-prong ones. If the original wiring is failing throughout, or aluminum shows up across the house, we price a whole-home rewire beside the partial, with breakers updated, circuits balanced and a panel upgrade if needed. Both prices are on paper and you pick. Before calling, reset any tripped GFCI in the kitchen, bath, garage or outside. If a breaker resets and holds, it may have been overloaded once.',
+        body: 'What we find in testing sets the job, and here that’s often partial work, such as a few failing runs, one overloaded room, a kitchen that needs dedicated circuits, or grounded outlets replacing old two-prong ones. If the original wiring is failing throughout, or aluminum shows up across the house, we price a whole-home rewire beside the partial, with breakers updated, circuits balanced and a panel upgrade if needed. Both prices are on paper and you pick. A dead outlet isn’t always a wiring problem, though, so before calling, reset any tripped GFCI in the kitchen, bath, garage or outside. If a breaker resets and holds, it may have been overloaded once.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Wilder',
-        body: 'Owners almost always stay home through the job. We move room by room and warn you ahead of any shutoff. The written scope names each wall and ceiling we’ll open. In a condo we keep our work inside your unit and out of the hallways and shared rooms. The permit and the inspection are on us, and we don’t call the job done until the inspector passes it.',
+        body: 'Owners almost always stay home through the job, because we move room by room and warn you ahead of any shutoff. Before we start, the written scope names each wall and ceiling we’ll open, so you know where the work will be. In a condo we keep our work inside your unit and out of the hallways and shared rooms. The permit and the inspection are on us, and we don’t call the job done until the inspector passes it.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Why not rewire a unit or house myself in Wilder?',
-        a: 'Live wiring and a strict code make it a job for a licensed electrician. Errors lead to shocks, fires, failed inspections and insurance trouble. Grounding and load balance are easy to get wrong, especially with electric heat on the circuits, and the work has to be permitted.',
+        a: 'Live wiring and a strict code make it a job for a licensed electrician, and mistakes lead to shocks, fires, failed inspections and insurance trouble. Grounding and load balance are easy to get wrong, especially with electric heat on the circuits, which is part of why the work has to be permitted.',
       },
     ],
   },

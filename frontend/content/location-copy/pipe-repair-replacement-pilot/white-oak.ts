@@ -4,7 +4,7 @@ export const whiteOak: LocationServiceCopy = {
   localParagraph:
     'In White Oak, the decade a house was framed in predicts most of its pipe trouble. Census figures give a 1968 median, and close to three in ten homes came from the 1940s and 1950s, when threaded galvanized was still going into new houses; later builds leaned toward copper. The community straddles Green and Colerain townships, roughly one unit in five sits in a larger apartment building, and three households in ten rent. We point out the failing pipe and write the flat price before cutting.',
   emergencyParagraph:
-    'Turn the main shutoff closed the moment a supply line bursts, since the house keeps drawing water through the split until you do. Wet framing grows mold, and anyone asthmatic in the home takes the brunt. A cold snap can crack pipe in an outside wall. Most burst-pipe calls get a plumber the same day, weekends included.',
+    'Turn the main shutoff closed the moment a supply line bursts, since the house keeps drawing water through the split until you do. The longer the framing stays wet, the more mold it grows, and anyone asthmatic in the home takes the brunt. Keep an eye on pipes in outside walls during a cold snap, since that is where the cold can crack them. Most burst-pipe calls get a plumber the same day, weekends included.',
   commonIntro:
     'In White Oak, a 1950s house and a 1970s apartment show pipe damage differently, but these four signs turn up across both.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Are store-bought drain chemicals hard on older pipes in White Oak?',
-        a: 'They can be. Those chemicals chew on aging or weakened pipe, and a post-war house may already have cast-iron drains thinned by rust. Often the clog stays put while the pipe gives way. A drain that keeps stopping up deserves a camera look, which shows the cause before any cutting.',
+        a: 'They can be. Those chemicals chew on aging or weakened pipe, and a post-war house may already have cast-iron drains thinned by rust, so often the clog stays put while the pipe gives way. Rather than pouring in another bottle, have a drain that keeps stopping up looked at with a camera, which shows the cause before any cutting.',
       },
     ],
   },

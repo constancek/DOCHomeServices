@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Ludlow sits on the Ohio River west of Covington, and about six in ten of its houses date to 1939 or earlier by Census figures. Laterals from that age lean toward clay or cast iron, and roots and corrosion have had generations to work through them. Close to one home in five is attached to its neighbour, and attached houses may share the pipe out to the street. A camera goes down first, and you see the damage and agree to a written price before a trench is cut.',
   emergencyParagraph:
-    'A sewer main that cracks or caves in pushes raw sewage across the basement floor. Babies, toddlers and anyone with a weakened immune system are most at risk, so keep them away until it’s cleaned up, and cut back on water use. Most sewer calls in Ludlow see a plumber at the door that day, Saturdays and Sundays included.',
+    'A sewer main that cracks or caves in pushes raw sewage across the basement floor. Babies, toddlers and anyone with a weakened immune system are most at risk, so keep them away until it’s cleaned up, and cut back on water use so the backup doesn’t spread. Most sewer calls in Ludlow see a plumber at the door that day, Saturdays and Sundays included.',
   commonIntro:
     'Older and attached houses in Ludlow tend to give these warnings before a sewer line fails outright.',
   localFaqs: [
@@ -50,11 +50,11 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs point to the main sewer line in Ludlow, not one drain?',
-        a: 'Several fixtures misbehaving together. When toilets, tubs and the basement floor drain all slow down or back up at once, the blockage is in the main. A single slow sink usually isn’t. With attached houses, a neighbour seeing the same thing is another hint.',
+        a: 'Several fixtures misbehaving together. When toilets, tubs and the basement floor drain all slow down or back up at once, the blockage is in the main, while a single slow sink usually isn’t. With attached houses, a neighbor seeing the same thing is another hint.',
       },
       {
         q: 'How do you work out the cost of sewer repair in Ludlow?',
-        a: 'Nobody here guesses at it over the phone. The footage settles whether the job is one mended stretch or a new lateral to the street, and those land far apart. That figure comes to you on paper, and the crew waits for your yes. Owners who want to spread the cost can apply for financing, and the form is short.',
+        a: 'Nobody here guesses at it over the phone, because the camera footage settles whether the job is one mended stretch or a new lateral to the street, and those land far apart. Once we know, the figure comes to you on paper and the crew waits for your yes. Owners who want to spread the cost can apply for financing, and the form is short.',
       },
       {
         q: 'Can tree roots actually break a clay sewer pipe in Ludlow?',

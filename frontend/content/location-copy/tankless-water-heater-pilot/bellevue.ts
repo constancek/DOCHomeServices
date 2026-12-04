@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue is one of the oldest towns we work in: the median house dates to 1938, per Census figures, and 63.7% went up in 1939 or earlier. That shapes a tankless install. The unit goes on a stone or brick basement wall, it needs an exhaust of its own because the old chimney is the furnace’s, and the gas pipe often has to be enlarged. Most homes in Bellevue are owner-occupied, so the call is usually yours. The price is fixed before we start.',
+    'Bellevue is one of the oldest towns we work in: the median house dates to 1938, per Census figures, and 63.7% went up in 1939 or earlier. That age shapes a tankless install. The unit goes on a stone or brick basement wall, it needs an exhaust of its own because the old chimney is the furnace’s, and the gas pipe often has to be enlarged. Most homes in Bellevue are owner-occupied, so the call is usually yours, and you make it knowing the price, which is fixed before we start.',
   emergencyParagraph:
-    'If the floor under the unit is wet, close the cold valve feeding it first, then the gas or the breaker. Rotten-egg smell: go, don’t flick a light, don’t relight, then phone the gas company from outside. Carbon monoxide alarm: house emptied first. Without hot water, babies, grandparents and sick family suffer first. Same-day help on most calls, weekends included.',
+    'If the floor under the unit is wet, close the cold valve feeding it first, then the gas or the breaker. If you smell rotten eggs, get out without flicking a light or relighting anything, and phone the gas company from outside. When a carbon monoxide alarm sounds, empty the house first. Babies, grandparents and sick family suffer first without hot water, and we bring same-day help on most calls, weekends included.',
   commonIntro:
     'In Bellevue, our tankless visits usually start with one of these.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const bellevue: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Pre-war basements and historic district walls are most of our tankless work in Bellevue. Family owned since 1993, licensed and insured, background-checked staff, and a flat price you approve first.',
+      'Pre-war basements and historic district walls are most of our tankless work in Bellevue. We have been family owned since 1993, we are licensed and insured with background-checked staff, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'How much is a tankless water heater in Bellevue?',
-        a: 'It’s a flat price, given and approved before work. The things that move it are gas or electric, any gas pipe, exhaust or panel work, and where the unit hangs. Cutting an exhaust through old brick costs more than going through a modern siding wall.',
+        a: 'It’s a flat price, given and approved before work. What moves it is gas or electric, any gas pipe, exhaust or panel work the house needs, and where the unit hangs, since that spot sets the exhaust route. Cutting an exhaust through old brick, for example, costs more than going through a modern siding wall.',
       },
       {
         q: 'Is tankless worth it for an older house in Bellevue?',

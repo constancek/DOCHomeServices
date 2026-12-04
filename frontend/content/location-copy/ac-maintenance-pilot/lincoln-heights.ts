@@ -8,7 +8,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Lincoln Heights. Can I book the AC maintenance myself?',
-      a: 'No; if the AC came with your home, the landlord books its maintenance. ORC 5321.04 (A)(4) holds Ohio landlords to keeping supplied air conditioning in good and safe working order. Put any leak, noise or weak cooling in a written note to your landlord or manager. We service air conditioners, not leases.',
+      a: 'No; if the AC came with your home, the landlord books its maintenance, because ORC 5321.04 (A)(4) holds Ohio landlords to keeping supplied air conditioning in good and safe working order. Put any leak, noise or weak cooling in a written note to your landlord or manager. Once they call, we service the air conditioner, and the lease stays between the two of you.',
     },
     {
       q: 'I live in a managed apartment complex in Lincoln Heights. Who do I call about the AC?',
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Lincoln Heights',
-        body: 'Electric heat is in 47.4% of homes in Lincoln Heights, a count that includes electric furnaces and baseboard as well as heat pumps, so expect both kinds of system across one set of rentals. Central air over a gas furnace gets a spring visit. A heat pump does double duty and gets one in spring and one in fall, when we test its reversing valve and defrost board.',
+        body: 'Electric heat is in 47.4% of homes in Lincoln Heights, a count that includes electric furnaces and baseboard as well as heat pumps, so expect both kinds of system across one set of rentals. Central air over a gas furnace gets one spring visit, while a heat pump does double duty and gets one in spring and one in fall, when we test its reversing valve and defrost board.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Lincoln Heights Book AC Maintenance With Us',

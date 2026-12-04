@@ -35,7 +35,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Loveland Park',
-        body: 'Whatever came with the house, from the early Enquirer lots to a recent build, often still holds inefficient bulbs. LED fixtures draw less electricity and outlast older bulbs, and that pays most in a kitchen, a family room or a basement lit until late. Upkeep shrinks as well. We choose LED fixtures to suit each room, so the efficient light keeps the look you want.',
+        body: 'Whatever came with the house, from the early Enquirer lots to a recent build, often still holds inefficient bulbs. LED fixtures draw less electricity and outlast older bulbs, so upkeep shrinks along with the power use, and that pays most in a kitchen, a family room or a basement lit until late. We choose LED fixtures to suit each room, so the efficient light keeps the look you want.',
       },
     ],
     whyTitle: 'Why Neighbors in Loveland Park Choose Us for Indoor Lighting',
@@ -48,7 +48,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         q: 'How do I pick lighting that suits each room?',
-        a: 'Picture a normal evening in each room. The kitchen wants task light right where food gets chopped, the living room wants layers, and a basement or garage wants light pushed into the far corners. From there we build a custom layout that suits each room’s style and habits.',
+        a: 'Picture a normal evening in each room and what you do there. The kitchen wants task light right where food gets chopped, the living room wants layers, and a basement or garage wants light pushed into the far corners. With those habits in hand, we build a custom layout that suits each room’s style and use.',
       },
       {
         q: 'Can an older house in Loveland Park take today’s fixtures?',

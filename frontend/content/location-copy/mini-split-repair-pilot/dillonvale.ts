@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale was laid out as a 1940s subdivision, and Census figures show 73.2% of its homes were built from 1940 to 1959. Nearly all of them heat with gas. Ductless heads came later, cooling a converted attic bedroom, a family room on the back, or a room at the far end of the original duct run. Outdoor units generally sit on a small pad beside the house. The technician pins down the fault first and gives you a flat price before any part comes off.',
+    'Dillonvale was laid out as a 1940s subdivision, and Census figures show 73.2% of its homes were built from 1940 to 1959, nearly all of them heated with gas. Ductless heads came later, added to cool a converted attic bedroom, a family room on the back or a room at the far end of the original duct run, with the outdoor unit generally on a small pad beside the house. When one of those systems stops working, the technician pins down the fault first and gives you a flat price before any part comes off.',
   emergencyParagraph:
-    'An attic room in a 1950s house holds heat, and the National Weather Service logs about 21 days a year at 90F. If its mini-split fails with an older person, a baby or someone unwell sleeping there, call. Leaks, burning smells and breakers that won’t reset mean leave it off. We’re there same day on most calls, weekends too.',
+    'An attic room in a 1950s house holds heat, and the National Weather Service logs about 21 days a year at 90F, so a mini-split that quits up there matters most when an older person, a baby or someone unwell sleeps in that room. In that case, call. Leaks, burning smells and breakers that won’t reset mean leave it off until we arrive, and we’re there same day on most calls, weekends too.',
   commonIntro:
     'In Dillonvale, almost every ductless system we fix cools one added room in a gas-heated house from the 1940s or 1950s. Calls we get often:',
   localFaqs: [

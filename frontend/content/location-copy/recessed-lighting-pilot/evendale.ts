@@ -27,15 +27,15 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Evendale',
-        body: 'Open kitchens and family rooms need brightness where people stand and sit, not scattered over the middle of the floor. Cans spread too wide leave dim gaps, and cans crowded together flatten the room. We go over the room and the ceiling, map placement around counters, the island and the sofa, select housings, then wire, install and test each can. Our advice on the fixture number that gives balanced light comes before the quote. If one of your current lights flickers, see whether its dimmer was built for LED bulbs.',
+        body: 'Open kitchens and family rooms need brightness where people stand and sit, not scattered over the middle of the floor. Cans spread too wide leave dim gaps, and cans crowded together flatten the room. We go over the room and the ceiling, map placement around counters, the island and the sofa, select housings, then wire, install and test each can, and our advice on the fixture number that gives balanced light comes before the quote. In the meantime, if one of your current lights flickers, see whether its dimmer was built for LED bulbs.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Evendale',
-        body: 'Over the top floor of most houses in the village there’s an attic with insulation, so each housing needs approval for contact with it. Fire-rated ceilings, such as under a bonus room above the garage, stay closed until there’s a plan to keep that rating. Added lights generally want a new circuit or at least a review of the load on the existing one, and wiring already in place stays protected while cable is run. A basement still open during a finish is quick. Finished drywall just takes careful access and neat patching afterward.',
+        body: 'Most houses in the village have an attic with insulation over the top floor, so each recessed housing needs approval for contact with it. Fire-rated ceilings, such as the one under a bonus room above the garage, stay closed until there’s a plan to keep that rating intact. Added lights generally want a new circuit or at least a review of the load on the existing one, and while new cable is run, the wiring already in place stays protected. How much work the ceiling itself takes depends on how finished it is: a basement still open during a finish is quick, while finished drywall just takes careful access and neat patching afterward.',
       },
       {
         title: 'LED Recessed Lighting by Room in Evendale',
-        body: 'Above an island and kitchen counters, LED cans light the spot where food gets prepped and served. In a family room they take over from the lamps with steady light from above. Bathrooms get a moisture-rated can beside the shower, and a finished basement gets flush, low-profile light. Swivel trims can highlight cabinets or a fireplace. LEDs hold up for years on less electricity than old bulbs.',
+        body: 'Above an island and kitchen counters, LED cans light the spot where food gets prepped and served. In a family room they take over from the lamps with steady light from above. Each room gets a can suited to it: bathrooms get a moisture-rated one beside the shower, and a finished basement gets flush, low-profile light. Swivel trims can highlight cabinets or a fireplace. Whichever room they go in, the LEDs hold up for years on less electricity than old bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Recessed Lighting',

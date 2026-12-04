@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Mount Adams has half its housing dating to 1939 or earlier, by the Census count, and much of it is doubles and small walk-up buildings clinging to the hill above downtown. On those tall, narrow roofs the service pipe usually climbs right through the shingles, and the conductors inside may be whatever an electrician pulled generations ago. Steep lots make the ladder work slow. Every piece from cap to panel gets looked at, and you approve a fixed figure before anything comes apart.',
+    'Mount Adams has half its housing dating to 1939 or earlier, by the Census count, and much of it is doubles and small walk-up buildings clinging to the hill above downtown. On those tall, narrow roofs the service pipe usually climbs right through the shingles, and the conductors inside may be whatever an electrician pulled generations ago. Reaching that pipe is slow work, because the steep lots make every ladder setup awkward, but we still look at every piece from cap to panel, and you approve a fixed figure before anything comes apart.',
   emergencyParagraph:
     'A pipe wrenched sideways by a falling limb, arcing at the cap, or one floor of the building suddenly dark needs us quickly. If a wire ends up across a stairway or sidewalk, keep people back and get Duke Energy Ohio on the phone, because it may be carrying current. House-side repairs usually start that same day, weekends no different.',
   commonIntro:

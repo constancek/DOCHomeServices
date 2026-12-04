@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Houses in New Miami went up mostly around the old coke works and the ARMCO mill, and Census figures give 1960 as the median, with roughly one in five pre-1940. Hanging a tankless unit in one of those basements tends to mean upsizing the gas pipe from the meter and cutting a fresh exhaust out through the wall, because the furnace chimney can’t be shared. Most streets here have gas service. You see a firm number for all of it before we lift a wrench.',
+    'Houses in New Miami went up mostly around the old coke works and the ARMCO mill, and Census figures give 1960 as the median, with roughly one in five pre-1940. Most streets here have gas service, and hanging a tankless unit in one of those basements tends to mean upsizing the gas pipe from the meter and cutting a fresh exhaust out through the wall, because the furnace chimney can’t be shared. You see a firm number for all of it before we lift a wrench.',
   emergencyParagraph:
-    'Water dripping at the unit: turn the cold supply off underneath, then shut gas or flip the breaker. A gas odor: walk out, touch nothing electric, phone the gas company from the yard. CO alarm sounding: people out first. Losing hot water entirely hits babies, elderly parents and sick family hardest; most calls get same-day help, weekends too.',
+    'If water is dripping at the unit, turn the cold supply off underneath, then shut the gas or flip the breaker. If you smell gas, walk out, touch nothing electric and phone the gas company from the yard. When a CO alarm sounds, get people out first. Losing hot water entirely hits babies, elderly parents and sick family hardest, and most calls get same-day help, weekends too.',
   commonIntro:
     'Around New Miami, tankless questions tend to come from one of four directions:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in New Miami',
-        body: 'Instead of keeping a drum of water hot all day, a tankless heater fires up when someone opens a tap, so a long shower won’t drain it the way a tank gets drained. It bolts to a wall. Fit depends on your busiest moment: shower, dishwasher and washer together need more than one person rinsing a cup. Then we check the gas pipe and the exhaust route. A modest household here is often better served by swapping tank for tank, and we’ll say so. We handle any permit required, and financing comes with a credit answer on the spot and no penalty for paying early.',
+        body: 'Instead of keeping a drum of water hot all day, a tankless heater fires up when someone opens a tap, so a long shower won’t drain it the way a tank gets drained, and the unit itself bolts to a wall. Fit depends on your busiest moment, since shower, dishwasher and washer together need more than one person rinsing a cup. Once we know that, we check the gas pipe and the exhaust route. A modest household here is often better served by swapping tank for tank, and we’ll say so. We handle any permit required, and financing comes with a credit answer on the spot and no penalty for paying early.',
       },
       {
         title: 'Tankless Water Heater Repair in New Miami, and When You Don’t Need It',
-        body: 'Check first. Look at the gas cock and the breaker. These units plug in even when they burn gas, so a popped GFCI or a storm outage shuts them down. A screen on the cold inlet can clog with grit; rinse it. Barely cracking a faucet may give too little flow to light the burner, and a brief cold burst between two showers is just how they work. We’re needed for codes that won’t stay gone, tepid or seesawing temperatures, shutdowns mid-shower, ignition or flame-sensor trouble, scaling, or drips at fittings. We go by the unit’s condition, quote fixing and replacing, and leave the choice with you.',
+        body: 'A few checks come before a call. Look at the gas cock and the breaker, and keep in mind that these units plug in even when they burn gas, so a popped GFCI or a storm outage shuts them down. A screen on the cold inlet can clog with grit, and rinsing it clears the way for water again. Barely cracking a faucet may give too little flow to light the burner, and a brief cold burst between two showers is just how they work. We’re needed for codes that won’t stay gone, tepid or seesawing temperatures, shutdowns mid-shower, ignition or flame-sensor trouble, scaling, or drips at fittings. In those cases we go by the unit’s condition, quote fixing and replacing, and leave the choice with you.',
       },
       {
         title: 'Tankless Water Heater Maintenance in New Miami',
@@ -42,7 +42,7 @@ export const newMiami: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Undersized gas pipe and cramped basements in old mill-village houses are normal jobs for our crew. We’ve been family owned since 1993, every tech is licensed, insured and background checked, and unhappy customers don’t pay.',
+      'Undersized gas pipe and cramped basements in old mill-village houses are normal tankless jobs for our crew. We’ve been family owned since 1993, every tech is licensed, insured and background checked, and if you’re unhappy with the work, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does tankless work in New Miami cost?',

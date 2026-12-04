@@ -33,11 +33,11 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Reading',
-        body: 'Our inspection starts at the cleanout, where a camera on a flexible rod is fed toward the street while you watch the feed. Cutters shred roots, and a jetter peels away mud and fat. A follow-up pass shows the condition of the pipe behind the plug. When the pipe itself has given out, the repair price is written before the ground is disturbed. Sound walls can usually take a liner, and a stretch that has crumbled or separated gets cut out and replaced. We note whether the defect is on your side or the city’s, pull the permit where code calls for one and hand over the video.',
+        body: 'Our inspection starts at the cleanout, where a camera on a flexible rod is fed toward the street while you watch the feed. Once we see what is in the line, cutters shred roots and a jetter peels away mud and fat, and a follow-up pass shows the condition of the pipe behind the plug. When the pipe itself has given out, the repair price is written before the ground is disturbed. Sound walls can usually take a liner, while a stretch that has crumbled or separated gets cut out and replaced. We note whether the defect is on your side or the city’s, pull the permit where code calls for one and hand over the video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Reading',
-        body: 'A quick snaking punches a hole through the plug and stops there. Roots regrow into the hole, fat keeps glazing the walls and a sag keeps collecting, so the same backup turns up on the same calendar. Owners in Reading who keep paying for the same snaking are buying time, not answers. A camera inspection is where the answers come from.',
+        body: 'A quick snaking punches a hole through the plug and stops there. Roots regrow into the hole, fat keeps glazing the walls and a sag keeps collecting, so the same backup turns up on the same calendar. Owners in Reading who keep paying for the same snaking are buying time, not answers, and the answers come from a camera inspection that shows which of those causes sits in the line.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Reading Choose Us for Sewer Backup Repair',

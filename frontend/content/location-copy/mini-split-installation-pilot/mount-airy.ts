@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Across Mount Airy, most housing dates from the 1950s to the late 1970s (Census figures put the median year built at 1964), and roughly four units in ten are in complexes of five or more. Plenty of those apartments still run window units, and a ductless head on the bedroom wall replaces that rattle without a ceiling coming down. Houses that age often have a basement finished after the ducts went in. Owners decide on rentals. You get the price first, and an honest no if ductless is wrong.',
+    'Across Mount Airy, most housing dates from the 1950s to the late 1970s (Census figures put the median year built at 1964), and roughly four units in ten are in complexes of five or more. Plenty of those apartments still run window units, and a ductless head on the bedroom wall replaces that rattle without a ceiling coming down, though on a rental the owner makes that decision. Houses that age often have a basement finished after the ducts went in, and a head can serve that room without new ductwork. Either way, you get the price first, and an honest no if ductless is wrong.',
   commonIntro:
     'Owners and residents near Mount Airy Forest bring us these four cooling problems more than any others:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Mount Airy',
-        body: 'Financing covers ductless installs in Mount Airy. You hear back with an instant credit decision, and settling the balance early carries no penalty. The flat-rate total is approved by you before any work, which means the financed amount never grows after the fact. Apartment owners here can phase mini-splits in unit by unit, and the same financing handles one unit or the whole complex.',
+        body: 'Financing covers ductless installs in Mount Airy, with an instant credit decision and no penalty for settling the balance early. Because you approve the flat-rate total before any work, the financed amount never grows after the fact. That also suits apartment owners here who phase mini-splits in unit by unit, since the same financing handles one unit or the whole complex.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Airy Choose Us for Mini-Split Installation',

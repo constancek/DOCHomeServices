@@ -31,15 +31,15 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mount Repose',
-        body: 'A great room wants more than one kind of light, so we stack them. Recessed fixtures give an even base across the open floor. Focused light lands on the island, the counters and a desk, while accent light picks out a fireplace or family photos. Bedrooms and halls get fixtures in keeping with the house. Basements and garages get coverage stretching to every wall. The plan treats the house as a whole, each room fitted to its use and look. When a light dies, start with a replacement bulb, its wall switch and the breaker panel.',
+        body: 'A great room wants more than one kind of light, so we stack them. Recessed fixtures give an even base across the open floor, focused light lands on the island, the counters and a desk, and accent light picks out a fireplace or family photos. Beyond the great room, bedrooms and halls get fixtures in keeping with the house, and basements and garages get coverage stretching to every wall. The plan treats the house as a whole, with each room fitted to its use and look. If a light dies in the meantime, start with a replacement bulb, its wall switch and the breaker panel before blaming the fixture.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Repose',
-        body: 'Even houses built within living memory can have a ceiling box missing its grounding conductor, which shrinks the fixture choices, and switch boxes lacking a neutral leave connected switches with no power to run on. Both are curable, preferably before you shop. Our order of work goes from how the family uses the room, to a wiring layout, to installation and a final test. If a room needs its own circuit or new cable, we lay out the reason and the cost before touching it. Clermont County Permit Central handles the electrical permit we file when one is required, and splices meet present code.',
+        body: 'Even houses built within living memory can have a ceiling box missing its grounding conductor, which shrinks the fixture choices, and switch boxes lacking a neutral leave connected switches with no power to run on. Both are curable, preferably before you shop, so the fixture you pick will work on the box it goes on. Our order of work goes from how the family uses the room, to a wiring layout, to installation and a final test. If a room needs its own circuit or new cable along the way, we lay out the reason and the cost before touching it. Clermont County Permit Central handles the electrical permit we file when one is required, and splices meet present code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Repose',
-        body: 'LED fixtures run on less electricity than incandescent bulbs and keep going much longer, a natural fit for great rooms, kitchens and lower levels lit all evening. Plenty of houses near Route 28 still carry the fixtures they were built with, on wasteful bulbs. Moving to LED while replacing contractor-grade pieces gives steadier light, less upkeep and fewer ladder trips in a tall entry.',
+        body: 'LED fixtures run on less electricity than incandescent bulbs and keep going much longer, a natural fit for great rooms, kitchens and lower levels lit all evening. Plenty of houses near Route 28 still carry the fixtures they were built with, burning wasteful bulbs. Moving to LED while replacing those contractor-grade pieces gives steadier light, less upkeep and fewer ladder trips in a tall entry.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Indoor Lighting',
@@ -56,7 +56,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'Could old wiring limit which fixtures I can buy for my house in Mount Repose?',
-        a: 'It might. Some boxes have no grounding at the ceiling, and some switch boxes have no neutral. Either can be solved, and learning about them before you buy fixtures or connected switches means everything you bring home will work, so we open the boxes first.',
+        a: 'It might. Some boxes have no grounding at the ceiling, and some switch boxes have no neutral, and either one can rule out fixtures or connected switches you had in mind. Both can be solved, so we open the boxes first, and learning about them before you buy means everything you bring home will work.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 56.9% of homes in Crestview Hills were built from 1980 to 1999, so plenty of original heaters are reaching the end of their run together. Another 26.3% are attached townhomes and condos, where the tank often sits in a closet or utility room on an upper floor and shares a wall with a neighbor. Detached houses usually mean a simple swap in the garage or basement. We look first and tell you plainly if a repair is enough.',
+    'Census figures show 56.9% of homes in Crestview Hills were built from 1980 to 1999, so plenty of original heaters are reaching the end of their run together. Where the heater sits changes the job. Another 26.3% are attached townhomes and condos, where the tank often sits in a closet or utility room on an upper floor and shares a wall with a neighbor, while detached houses usually mean a simple swap in the garage or basement. We look first and tell you plainly if a repair is enough.',
   emergencyParagraph:
-    'A leaking tank in a townhome soaks next door fast. Shut the cold-water valve over the heater, then gas or breaker. If gas is in the air, walk outside, flip nothing, ring the gas company. For a carbon monoxide alarm, everyone goes out first. Babies, older relatives and anyone ill feel it worst. Same-day swaps on most calls, weekends included.',
+    'A leaking tank in a townhome soaks next door fast, so shut the cold-water valve over the heater, then the gas or breaker. If gas is in the air, walk outside, flip nothing and ring the gas company, and for a carbon monoxide alarm, everyone goes out first. Babies, older relatives and anyone ill feel the loss worst, and most calls get a same-day swap, weekends included.',
   commonIntro:
     'New water heaters in Crestview Hills mostly replace tanks that came with 1980s and 1990s homes. These are the usual triggers:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Crestview Hills',
-        body: 'The right heater fits your household first. We ask how many people live there, how many bathrooms you use and when the busy hour falls, then size to that. We stay with the fuel the home already has, gas or electric, and check the vent and gas line on gas installs. In a townhome we also measure the closet and doorway. Kentucky handles plumbing inspections at the state level, and we pull the permit. Tankless suits a few homes; we won’t push it. We take the old tank with us.',
+        body: 'The right heater fits your household first, so we ask how many people live there, how many bathrooms you use and when the busy hour falls, then size to that. We stay with the fuel the home already has, gas or electric, and on gas installs we check the vent and gas line before the new tank goes in. In a townhome we also measure the closet and doorway, since the heater has to get through one and fit in the other. Kentucky handles plumbing inspections at the state level, and we pull the permit. Tankless suits a few homes, and we won’t push it on the rest. When the job is done, we take the old tank with us.',
       },
       {
         title: 'Financing a New Water Heater in Crestview Hills',

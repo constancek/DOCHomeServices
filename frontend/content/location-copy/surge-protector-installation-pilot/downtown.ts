@@ -31,11 +31,11 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Downtown Cincinnati',
-        body: 'For many residents in Downtown Cincinnati, this page ends here. A tenant whose valuables are a TV, a laptop and a game console is well protected by solid strips that no manager has to sign off on. The panel route belongs to a condo owner or a landlord whose unit holds a heat pump, newer appliances with boards and a desk full of connected gear, with strips still guarding the delicate electronics. If lights flicker or a breaker keeps dropping, a wiring or panel defect may be the cause, and we chase that down before quoting a protector. An old strip that once absorbed a hard hit may be finished.',
+        body: 'For many residents in Downtown Cincinnati, this page ends here. A tenant whose valuables are a TV, a laptop and a game console is well protected by solid strips that no manager has to sign off on. The panel route belongs to a condo owner or a landlord whose unit holds a heat pump, newer appliances with boards and a desk full of connected gear, with strips still guarding the delicate electronics. If lights flicker or a breaker keeps dropping, a wiring or panel defect may be the cause, and we chase that down before quoting a protector. Look over your strips as well, since an old strip that once absorbed a hard hit may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Downtown Cincinnati',
-        body: 'Whether a protector fits depends on the unit panel having an open slot in a workable position, and in a managed building the association or manager usually signs off before we start. A full or failing panel gets its own quote, and the owner chooses (see Electrical Panel Replacement). Mounting follows code and the maker’s directions. In the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file ours with them.',
+        body: 'Whether a protector fits depends on the unit panel having an open slot in a workable position, and in a managed building the association or manager usually signs off before we start. If the panel turns out to be full or failing, it gets its own quote and the owner chooses whether to go ahead (see Electrical Panel Replacement). Once the slot is settled, mounting follows code and the maker’s directions. In the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, so we file ours with them.',
       },
     ],
     whyTitle: 'Why Residents and Owners in Downtown Cincinnati Choose Us for Surge Protection',

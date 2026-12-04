@@ -29,7 +29,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Batteries in the remote die quietly, and a remote left on fan will never cool anything, so check both. Look at the panel for a tripped breaker, then at the disconnect box mounted near the outdoor unit. Behind the head’s hinged cover are filter screens; slide them out, run them under the sink and dry them off. Clear whatever has blown against the outdoor box. Once power returns after an outage, a brief breaker reset can wake it up. Water running from the head, frost on the copper, a fan that won’t turn or a stubborn code is ours to fix, and we test every room afterward.',
+        body: 'Start with the remote, because batteries in it die quietly and a remote left on fan will never cool anything. Next, look at the panel for a tripped breaker, then at the disconnect box mounted near the outdoor unit. If the power has just come back after an outage, a brief breaker reset can wake the system up. Behind the head’s hinged cover are filter screens, so slide them out, run them under the sink and dry them off, and clear whatever has blown against the outdoor box. Water running from the head, frost on the copper, a fan that won’t turn or a stubborn code is ours to fix, and we test every room afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Norwood',
@@ -50,7 +50,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'What makes a mini-split leak inside or blow warm?',
-        a: 'A plugged drain hose or condensate pump is the usual source of water, followed by screens clogged badly enough that the coil ices over and then melts. Warm air starts with the remote’s mode and the screens. If those are fine, suspect a refrigerant leak or a dead part. If the copper has iced, turn it off.',
+        a: 'A plugged drain hose or condensate pump is the usual source of water, followed by screens clogged badly enough that the coil ices over and then melts. Warm air starts with the remote’s mode and the screens, since a wrong setting or matted filter explains a lot. If those are fine, suspect a refrigerant leak or a dead part. If you see ice on the copper lines, turn the unit off and let it thaw.',
       },
     ],
   },

@@ -52,7 +52,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'Why does the primary bath in Mason stay foggy with the fan on?',
-        a: 'One of four causes is usually behind it. Either the fan is too small for a large suite, the duct ends in the attic, lint has packed the duct or grille, or the motor has slowed with age. With builder fans here, size is often part of it, but we test before naming the cause.',
+        a: 'Usually one of four causes is behind it: the fan is too small for a large suite, the duct ends in the attic instead of outside, lint has packed the duct or grille, or the motor has slowed with age. With the builder fans in houses here, size is often part of the problem, but we test the fan and check the duct before naming the cause, so you only pay to fix the one keeping the mirror fogged.',
       },
     ],
   },

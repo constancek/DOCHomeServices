@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook’s housing peaked in the 1960s and 1970s; Census figures date the median home to 1970, and 49.2% went up between 1960 and 1979. Expect the furnace downstairs in a basement or utility room, seldom the original and sometimes the third in that spot. That history is why our technician spends extra time where the flue pipe joins the vent, and on the heat exchanger. Gas fires 59.4% of homes. Your price is fixed before tools come out, and if yours is fine, we say that and leave.',
+    'Northbrook’s housing peaked in the 1960s and 1970s; Census figures date the median home to 1970, and 49.2% went up between 1960 and 1979. Expect the furnace downstairs in a basement or utility room, seldom the original and sometimes the third in that spot. That history is why our technician spends extra time where the flue pipe joins the vent, and on the heat exchanger, with gas firing 59.4% of homes here. Your price is fixed before tools come out, and if yours is fine, we say that and leave.',
   commonIntro:
     'Owners in Northbrook, most of them in houses built between 1960 and 1979, tend to pick up the phone for a fall visit after noticing:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const northbrook: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Northbrook. Should I or my tenant book the furnace tune-up?',
-      a: 'You should; the furnace is yours. Under ORC 5321.04, Ohio landlords must keep the heat they supply working and safe. We service furnaces, not leases. Pick a fall date, warn the tenant, and we’ll leave notes on what we checked plus a price for any repair.',
+      a: 'You should; the furnace is yours. Under ORC 5321.04, Ohio landlords must keep the heat they supply working and safe, and we service furnaces, not leases. Pick a fall date and warn the tenant so someone can let us in, and afterward we’ll leave notes on what we checked plus a price for any repair.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for it in Northbrook when the cabinet carries no service tag, when you closed on the house recently and know nothing about the furnace, or when something new shows up: dust that keeps scorching days into the season, a rattle, a squeal, cycles cut short. Leave it alone if someone serviced it within the past year and it hasn’t changed. A furnace putting out no heat goes to Furnace Repair. If our last visit found the heat exchanger cracked, spend toward replacing it instead. Heat pumps and boilers have their own services. Your job until next fall: a clean filter and open registers. Once yearly does it.',
+        body: 'Pay for it in Northbrook when the cabinet carries no service tag, when you closed on the house recently and know nothing about the furnace, or when something new shows up, such as dust that keeps scorching days into the season, a rattle, a squeal or cycles cut short. Leave it alone if someone serviced it within the past year and it hasn’t changed. A furnace putting out no heat goes to Furnace Repair, and if our last visit found the heat exchanger cracked, spend toward replacing it instead. Heat pumps and boilers have their own services. Once yearly does it, and until next fall your job is a clean filter and open registers.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Northbrook',
@@ -52,7 +52,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Which furnace chores are safe for me to handle?',
-        a: 'Swapping a dirty filter, keeping registers and the return grille unblocked, fresh thermostat batteries, and a clear space around the cabinet. The burner compartment and gas valve stay off limits to you; those belong to someone licensed to work on gas.',
+        a: 'You can swap a dirty filter, keep registers and the return grille unblocked, put fresh batteries in the thermostat and keep a clear space around the cabinet. The burner compartment and gas valve stay off limits to you, because those belong to someone licensed to work on gas.',
       },
     ],
   },

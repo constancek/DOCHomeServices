@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'Fort Wright was built in waves, and Census figures spread its homes fairly evenly from the 1940s through the 1990s, with a median of 1974. Houses that age usually get a replacement on ducts and wiring already in place, but the hills add a wrinkle. On a sloped lot, the condenser pad can settle or tip over the years, and the new unit has to sit level before it runs. You accept the written price before work, and if a repair covers it, that’s the quote.',
   emergencyParagraph:
-    'National Weather Service figures give CVG a normal July high of 86F, and a split-level with a dead AC holds that heat upstairs. Elderly relatives, babies and anyone ill or with breathing trouble feel it first. If the unit smells of burning, switch off its breaker. Replacement the same day is usual when the unit is stocked, weekends too.',
+    'National Weather Service figures give CVG a normal July high of 86F, and a split-level with a dead AC holds that heat upstairs, where elderly relatives, babies and anyone ill or with breathing trouble feel it first. If the unit smells of burning, switch off its breaker and leave it off until we arrive. When the replacement unit is stocked, we usually install it the same day, weekends too.',
   commonIntro:
     'Fort Wright has a little of every decade from the 1940s on, and these are the signs the AC in one of those houses has had its day:',
   localFaqs: [

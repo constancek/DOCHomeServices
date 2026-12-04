@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Come the morning after a big storm in East Price Hill, half the neighbourhood is on the phone at once, so whoever reports a pulled meter or a bent mast first gets the earliest slot. Roughly two homes in five here went up in 1939 or before, per Census figures, often still on their original entrance cable with a tired panel inside, so damage can reach further than it looks. Almost two-thirds are rentals. Every job starts with photos and a price agreed before anything gets touched.',
+    'Come the morning after a big storm in East Price Hill, half the neighborhood is on the phone at once, so whoever reports a pulled meter or a bent mast first gets the earliest slot. Roughly two homes in five here went up in 1939 or before, per Census figures, often still on their original entrance cable with a tired panel inside, so damage can reach further than it looks. Almost two-thirds are rentals, and whether the house is rented or owned, every job starts with photos and a price agreed before anything gets touched.',
   emergencyParagraph:
     'Once the storm kills the power, the furnace and the sump pump go with it, and the rain may not have let up. For a wire down in the street or yard, phone 911 and Duke Energy Ohio first. Calendars fill fast the next morning, but most households in East Price Hill still see us that day, weekends as well.',
   commonIntro:
@@ -33,7 +33,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in East Price Hill',
-        body: 'Count any wire in the yard, or lying over the front steps, as carrying power. Pets and children stay inside, and nobody drags branches off it. 911 and the utility are rung before any electrician. If a generator is keeping the fridge cold, it runs out in the open, well clear of doors and windows, with the fridge plugged into it. Hooked to a wall outlet or the panel with no transfer switch, it pushes power backwards up the line at the lineworker, and that can kill. Once the main breaker has tripped twice, it stays off. Ring us about the meter or mast, then see to the yard.',
+        body: 'Count any wire in the yard, or lying over the front steps, as carrying power. Pets and children stay inside, nobody drags branches off it, and 911 and the utility get the call before any electrician. If a generator is keeping the fridge cold, it runs out in the open, well clear of doors and windows, with the fridge plugged straight into it. Hooked to a wall outlet or the panel with no transfer switch, it pushes power backward up the line at the lineworker, and that can kill. Once the main breaker has tripped twice, it stays off. Ring us about the meter or mast first, then see to the yard.',
       },
       {
         title: 'Surge Damage After a Storm in East Price Hill',
@@ -46,7 +46,7 @@ export const eastPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'My neighbours have power, so why doesn’t my house in East Price Hill?',
-        a: 'Restoration crews finish at the meter. Anything past it the storm tore up, a meter box off the brick or a leaning mast, stays disconnected, since the utility won’t energise damaged equipment. It comes back on after a licensed electrician has repaired it and an inspector has signed it off.',
+        a: 'Restoration crews finish at the meter, so the lights coming back next door say nothing about the equipment past yours. Anything past it the storm tore up, a meter box off the brick or a leaning mast, stays disconnected, since the utility won’t energize damaged equipment. It comes back on after a licensed electrician has repaired it and an inspector has signed it off.',
       },
       {
         q: 'What should I give my insurance company after storm damage in East Price Hill?',

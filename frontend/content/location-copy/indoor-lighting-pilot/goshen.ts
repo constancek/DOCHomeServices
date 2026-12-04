@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Goshen',
-        body: 'Ask what each room is for, and the plan follows from that. A kitchen where meals get made wants strong light straight over the counter and sink. A family room in a township subdivision wants a general glow from above, then accent light picking out a mantel or a bookcase. A basement workshop or a garage needs light laid evenly across the bench and floor. We walk every room the family actually uses, not only the one with the broken fixture. Before we come, screw in a fresh bulb, flip the wall switch and look at the panel for a tripped breaker.',
+        body: 'Ask what each room is for, and the plan follows from that. A kitchen where meals get made wants strong light straight over the counter and sink. A family room in a township subdivision wants a general glow from above, then accent light picking out a mantel or a bookcase. A basement workshop or a garage needs light laid evenly across the bench and floor. We walk every room the family actually uses, not only the one with the broken fixture. For that broken one, a quick check before we come can settle it: screw in a fresh bulb, flip the wall switch and look at the panel for a tripped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Goshen',
@@ -44,7 +44,7 @@ export const goshen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Indoor Lighting',
     whyParagraph:
-      'Licensed electricians test the ceiling box for a ground before anything new is mounted on it. We shape the light to how your family uses each room, wire to the code in force today and agree the price before starting.',
+      'Licensed electricians test the ceiling box for a ground before anything new is mounted on it. Then we shape the light to how your family uses each room, wire to the code in force today and agree on the price before starting.',
     sharedFaqs: [
       {
         q: 'What sets the price of indoor lighting in Goshen?',
@@ -56,7 +56,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'In an older house in Goshen, is the lighting I can install limited?',
-        a: 'It can be, for a while. Some older ceiling boxes around the crossroads were never given a grounding wire, and some switch boxes there carry no white neutral. Each gets fixed with new wire, and finding out early saves a fixture from sitting in its carton. We open the boxes and let you look.',
+        a: 'It can be, for a while. Some older ceiling boxes around the crossroads were never given a grounding wire, and some switch boxes there carry no white neutral, and both limit what goes up. Each gets fixed with new wire, and finding out early saves a fixture from sitting in its carton, so we open the boxes and let you look.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Mount Lookout',
-        body: 'Whatever minerals ride in with the water drop to the floor of the tank, and the flame under a gas heater, or the lower element in an electric one, ends up cooking through that crust. We open the drain and flush until the bucket runs clear. The anode rod, a sacrificial stick that rusts first so the steel shell is spared, comes out and gets a price if it’s down to the core wire. We lift the relief valve’s lever and trace its pipe. Gas units: burner, pilot, flue draft, gas fitting. Electric: elements, thermostats. On 1930s cellar plumbing we test the shutoff. Repairs wait for your approval.',
+        body: 'Whatever minerals ride in with the water drop to the floor of the tank, and the flame under a gas heater, or the lower element in an electric one, ends up cooking through that crust. We open the drain and flush until the bucket runs clear. The anode rod, a sacrificial stick that rusts first so the steel shell is spared, comes out and gets a price if it’s down to the core wire, and we lift the relief valve’s lever and trace its pipe. On a gas unit we check the burner, pilot, flue draft and gas fitting, and on an electric one the elements and thermostats. With 1930s cellar plumbing we also test the shutoff, and any repair waits for your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -48,7 +48,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater be serviced?',
-        a: 'We advise a yearly visit. Popping or rumbling that shows up sooner is the sediment talking, and it’s worth a look before the date comes around. A tank in Mount Lookout that has sat untouched since the previous owners usually needs the longest first flush.',
+        a: 'We advise a yearly visit. Popping or rumbling that shows up sooner is the sediment talking, and it’s worth a look before the date comes around. The first visit usually runs longest when a tank in Mount Lookout has sat untouched since the previous owners, because years of buildup take the longest first flush.',
       },
       {
         q: 'Can I flush my water heater myself?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'When the Ohio River runs high, the first plumbing emergency in the East End is often water rising through a floor drain, not a pipe failing overhead. The National Weather Service lists basement flooding here once the river reaches moderate flood stage. Census figures put the median house at 1938, with newer builds along Riverside Drive from the 1990s on, and plenty of the rowhouses and two-family buildings are rented. Our plumber shuts the water off, traces the cause and quotes one flat price you okay first.',
+    'When the Ohio River runs high, the first plumbing emergency in the East End is often water rising through a floor drain, not a pipe failing overhead; the National Weather Service lists basement flooding here once the river reaches moderate flood stage. The buildings vary as much as the causes. Census figures put the median house at 1938, with newer builds along Riverside Drive from the 1990s on, and plenty of the rowhouses and two-family buildings are rented. Whatever the building, our plumber shuts the water off, traces the cause and quotes one flat price you okay first.',
   emergencyParagraph:
-    'Sewage on a floor children use, or a cracked line dripping into a finished ceiling, grows worse by the hour. NOAA normals give this part of Ohio about 100 freezing nights a year, and any of them can crack exterior-wall pipe. Most addresses near Lunken Airport and Columbia Parkway see a plumber on the day they call, weekend or not.',
+    'Sewage on a floor children use, or a cracked line dripping into a finished ceiling, grows worse by the hour. Winter brings its own emergencies, since NOAA normals give this part of Ohio about 100 freezing nights a year, and any of them can crack pipe in an exterior wall. Whichever it is, most addresses near Lunken Airport and Columbia Parkway see a plumber on the day they call, weekend or not.',
   commonIntro:
     'Between the river, the old rowhouses and the newer houses on Riverside Drive, these four calls reach us from this neighbourhood most often.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const eastEnd: LocationServiceCopy = {
     },
     {
       q: 'How soon can a plumber reach a house on Eastern Avenue?',
-      a: 'We reach most addresses in this neighbourhood on the day you phone, often within hours, and Sundays count like any other day. The neighbourhood runs a long way beside the river, so a cross street helps us find you. You get one flat price to approve, and a weekend call costs no more than a weekday one.',
+      a: 'We reach most addresses in this neighborhood on the day you phone, often within hours, and Sundays count like any other day. Because the neighborhood runs a long way beside the river, a cross street helps us find you quickly. You get one flat price to approve, and a weekend call costs no more than a weekday one.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in the East End',
-        body: 'Over half of this neighbourhood was standing before 1940, and supply pipe that old has spent decades thinning at every threaded joint. Rowhouses share party walls, so one split in a hard freeze can soak the house next door too. A burst can let loose hundreds of gallons of water a day, which sags joists, finds the wiring and invites mold. We close the supply, cut into plaster only where the leak points, replace the failed length, restore pressure and watch each fitting stay dry. You also get a short list of which runs in your walls catch the cold.',
+        body: 'Over half of this neighborhood was standing before 1940, and supply pipe that old has spent decades thinning at every threaded joint. Rowhouses share party walls, so one split in a hard freeze can soak the house next door too. A burst can let loose hundreds of gallons of water a day, which sags joists, finds the wiring and invites mold. We close the supply, cut into plaster only where the leak points, replace the failed length, restore pressure and watch each fitting stay dry. You also get a short list of which runs in your walls catch the cold.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in the East End',
@@ -37,7 +37,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in the East End',
-        body: 'Shut the water off at the house valve. Older houses here usually have it on the line entering through the street-side wall, and the newer houses on Riverside Drive often put it beside the water heater. Leave the failed fixture alone, drag rugs and boxes to dry ground and keep children and dogs away from drain water. Anyone who catches a smell of gas should leave first and phone the gas utility or 911 from the pavement.',
+        body: 'Shut the water off at the house valve first. Older houses here usually have it on the line entering through the street-side wall, while the newer houses on Riverside Drive often put it beside the water heater. Once the water stops, leave the failed fixture alone, drag rugs and boxes to dry ground and keep children and dogs away from drain water. A smell of gas outranks all of that: anyone who catches one should leave first and phone the gas utility or 911 from the pavement.',
       },
     ],
     whyTitle: 'Why Residents in the East End Call Us for Emergency Plumbing',
@@ -46,7 +46,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in the East End?',
-        a: 'Count it as an emergency when water or sewage threatens the building, your family’s health or anyone’s safety. In this neighbourhood that means floodwater pushing up a drain while the Ohio is high, a cracked supply pipe, a heater pouring water from its tank, a toilet overflowing without end, or every tap going dry at once.',
+        a: 'Count it as an emergency when water or sewage threatens the building, your family’s health or anyone’s safety. In this neighborhood that means floodwater pushing up a drain while the Ohio is high, a cracked supply pipe, a heater pouring water from its tank, a toilet overflowing without end, or every tap going dry at once.',
       },
       {
         q: 'What should I do in the first minutes after a pipe bursts in the East End?',

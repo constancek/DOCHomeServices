@@ -4,7 +4,7 @@ export const northside: LocationServiceCopy = {
   localParagraph:
     'Before it was Northside, this neighborhood was Cumminsville, and old houses along Hamilton and Spring Grove Avenues show that past in their plumbing. Census figures put nearly six in ten homes here at 1939 or earlier, with doubles and apartment buildings filling in around the detached houses, and about four households in ten rent. Two emergencies lead our calls, a supply pipe splitting inside an old wall during a freeze and storm water forcing sewage up the lowest drain. We stop the water, then set a flat price before repairs.',
   emergencyParagraph:
-    'Runoff from a June storm once flooded homes around Kirby and Virginia Avenues, and water like that can carry sewage into rooms where children play. A burst line over a finished room is just as urgent. NOAA counts about 100 freezing nights in an average Cincinnati year. Plumbers reach most of the neighborhood the same day, Sundays too.',
+    'Runoff from a June storm once flooded homes around Kirby and Virginia Avenues, and water like that can carry sewage into rooms where children play. A burst line over a finished room is just as urgent, and with NOAA counting about 100 freezing nights in an average Cincinnati year, frozen pipes have plenty of chances to cause one. Plumbers reach most of the neighborhood the same day, Sundays too.',
   commonIntro:
     'Houses, doubles and apartment blocks share these streets, and four emergencies send us here most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northside: LocationServiceCopy = {
     },
     {
       q: 'A pipe just burst in the unit I rent in Northside. What happens next?',
-      a: 'Close the main or the fixture valve if you can, then notify the landlord or manager by phone and in writing. ORC 5321.04 (A)(4) requires Ohio landlords to maintain supplied plumbing fixtures in good and safe working order. Leases are outside our work. Once the owner signs off on the flat price, we come out.',
+      a: 'Close the main or the fixture valve if you can, then notify the landlord or manager by phone and follow up in writing, since ORC 5321.04 (A)(4) requires Ohio landlords to maintain supplied plumbing fixtures in good and safe working order. Leases are outside our work, so we deal with the owner directly, and once the owner signs off on the flat price, we come out.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Northside',
-        body: 'Close the main valve, which in older houses here usually sits where the water line enters through the front wall. Leave any backed-up fixture alone and keep children and pets out of the sewage. Lift belongings off the wet floor. If you smell gas, get outside and call Duke Energy Ohio or 911 from the street. A dispatcher can stay on the line with you until we arrive.',
+        body: 'Close the main valve first, which in older houses here usually sits where the water line enters through the front wall. Then leave any backed-up fixture alone, keep children and pets out of the sewage and lift belongings off the wet floor. If you smell gas, get outside and call Duke Energy Ohio or 911 from the street. You won’t be handling the wait alone, because a dispatcher can stay on the line with you until we arrive.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed, background-checked plumbers pick up seven days a week and reach most of Northside that same day. They contain the water, give you a flat price with no weekend surcharge and repair what truly broke.',
+      'Licensed, background-checked plumbers pick up seven days a week and reach most of Northside that same day. Once there, they contain the water, give you a flat price with no weekend surcharge and repair what truly broke.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency for a home in Northside?',

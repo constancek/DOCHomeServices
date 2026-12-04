@@ -8,7 +8,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who signs off electrical permits in Kennedy Heights?',
-      a: 'Kennedy Heights is inside Cincinnati, and the city contracts Inspections Bureau, Inc. (IBI) to review and inspect electrical permits. That’s the official inspection. Ours is different: a full safety check with a written report. Homes on the Silverton side of Woodford Road are in a separate village; we pull the permit and arrange the inspection there too.',
+      a: 'Inspections Bureau, Inc. (IBI) does, on the city’s behalf. Kennedy Heights is inside Cincinnati, and the city contracts IBI to review and inspect electrical permits, which makes theirs the official inspection. Ours is a different thing: a full safety check with a written report. Homes on the Silverton side of Woodford Road are in a separate village, and there too we pull the permit and arrange the inspection.',
     },
     {
       q: 'We’re remodeling a kitchen in an older Kennedy Heights house. Should the wiring be inspected first?',
@@ -40,11 +40,11 @@ export const kennedyHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Kennedy Heights Homeowners Call Us',
     whyParagraph:
-      'Kennedy Heights owners often live with two or three generations of wiring in one house, and they want it sorted out plainly. Our technicians are licensed, insured, background-checked and drug-tested.',
+      'Kennedy Heights owners often live with two or three generations of wiring in one house, and they want it sorted out plainly. The technicians who do that sorting are licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Kennedy Heights?',
-        a: 'It’s a flat rate, quoted before we start. A large pre-war house with a basement and attic to trace takes more time than a 1960s ranch, and a pre-sale report covers more than a check before a remodel. No overtime fees, and financing is available.',
+        a: 'It’s a flat rate, quoted before we start, and it follows the size of the job: a large pre-war house with a basement and attic to trace takes more time than a 1960s ranch, and a pre-sale report covers more than a check before a remodel. There are no overtime fees, and financing is available.',
       },
       {
         q: 'What does a Kennedy Heights electrical inspection cover?',

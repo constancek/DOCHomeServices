@@ -12,7 +12,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Pleasant Plain. Can I change the lighting?',
-      a: 'Screwing in a bulb is fine. Hardwired changes, whether a new ceiling fitting, a dimmer or a strip below the cupboards, wait for the owner’s permission, and the owner books us. In Ohio, ORC 5321.04 (A)(4) obliges a landlord to maintain supplied electrical fixtures in a safe, working state. Tenancy questions stay with whoever signed the lease.',
+      a: 'Screwing in a bulb is fine. Hardwired changes, whether a new ceiling fitting, a dimmer or a strip below the cupboards, wait for the owner’s permission, and the owner books us. That keeps the wiring with the person responsible for it, since in Ohio, ORC 5321.04 (A)(4) obliges a landlord to maintain supplied electrical fixtures in a safe, working state. Tenancy questions stay with whoever signed the lease.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Pleasant Plain',
-        body: 'Bringing an old house in Pleasant Plain over to LED means coaxing good light out of fittings and cable installed for another century. Within an LED, current flows through a semiconductor that shines by itself, no glowing filament, so it stays cooler, draws less and goes far longer between changes. We go room by room, propose fittings and where they hang, lay out safe connections, install, check brightness and confirm code. Recessed lamps over a kitchen worktop, stronger light down the cellar steps and warm lamps in an antique fitting are common picks. If a lamp fails first, try a spare bulb and test the toggle and breaker.',
+        body: 'Bringing an old house in Pleasant Plain over to LED means coaxing good light out of fittings and cable installed for another century. Within an LED, current flows through a semiconductor that shines by itself, with no glowing filament, so it stays cooler, draws less and goes far longer between changes. We go room by room, propose fittings and where they hang, lay out safe connections, install, check brightness and confirm code. Recessed lamps over a kitchen worktop, stronger light down the cellar steps and warm lamps in an antique fitting are common picks. If one of those lamps fails early, try a spare bulb and test the toggle and breaker before anything else.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Pleasant Plain',
@@ -35,7 +35,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Pleasant Plain',
-        body: 'A soft 2700K suits the parlors and bedrooms of old village houses in Pleasant Plain, and it looks at home in antique fittings. Kitchens do better near 3000K, with a lamp of high color rendering above the worktop so supper looks appetising rather than grey. Save the cool tones for a garage, shed bench or utility room, and add dimming where gentler evening light helps.',
+        body: 'A soft 2700K suits the parlors and bedrooms of old village houses in Pleasant Plain, and it looks at home in antique fittings. Kitchens do better near 3000K, with a lamp of high color rendering above the worktop so supper looks appetizing rather than gray. Cool tones belong where seeing detail matters more than mood, so save them for a garage, shed bench or utility room, and add dimming wherever gentler evening light helps.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Pleasant Plain?',
-        a: 'LED fittings are cheap now. Your money mostly buys labour plus whatever the walls need, perhaps new boxes, ceiling cans, a cupboard strip, another circuit or new dimmers. We fix the total before starting, from how many lights go up, how hard the old house makes it and which kind you choose. Financing is open to qualifying homeowners.',
+        a: 'Mostly labor and whatever the walls need, because LED fittings themselves are cheap now. That might mean new boxes, ceiling cans, a cupboard strip, another circuit or new dimmers. We fix the total before starting, based on how many lights go up, how hard the old house makes it and which kind you choose, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Why do my LED bulbs crackle on the old dimmer?',

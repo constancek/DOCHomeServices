@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'Most Montgomery homes heat with gas, 68.2% by Census figures, so the heat pumps we see here usually run alongside a gas furnace in a dual fuel setup. Electricity heats another 29.8%, a count that also includes electric furnaces. The 1970s was the city’s biggest building decade, and many of those houses got a heat pump long after they were built. We test the heat pump and the furnace controls together, then give you one price before any work.',
   emergencyParagraph:
-    'January lows near Cincinnati average about 23F under NOAA’s 1991 to 2020 normals. A Montgomery house without heat in that weather is hardest on babies, grandparents and anyone ill. We repair heat pumps and the furnace controls that pair with them, and most calls get a technician the same day, weekends included.',
+    'January lows near Cincinnati average about 23F under NOAA’s 1991 to 2020 normals, and a house in Montgomery without heat in that weather is hardest on babies, grandparents and anyone ill. We repair heat pumps and the furnace controls that pair with them, and most calls get a technician the same day, weekends included.',
   commonIntro:
     'Montgomery calls come mostly from 1970s and 1980s houses with dual fuel systems. These four come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A few things are worth checking yourself. The thermostat should be on heat; on cool or off, neither the heat pump nor the furnace runs. A filter clogged with dust slows the blower, so change it. Check both breakers, outside and in. Pull leaves and snow back from the outdoor unit. Frost, steam and a short fan stop are defrost. If that sorts it, you don’t need us. In Montgomery, the sign we hear most is a furnace running constantly on a mild day, which usually means the heat pump has quit. We inspect, explain and quote before starting.',
+        body: 'A few things are worth checking yourself. The thermostat should be on heat, because on cool or off, neither the heat pump nor the furnace runs. A filter clogged with dust slows the blower, so change it, then check both breakers, outside and in, and pull leaves and snow back from the outdoor unit. Frost, steam and a short fan stop outside are the defrost cycle at work, not a fault. If that sorts it, you don’t need us. In Montgomery, the sign we hear most is a furnace running constantly on a mild day, which usually means the heat pump has quit. We inspect, explain and quote before starting.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Montgomery?',
@@ -46,7 +46,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Montgomery?',
-        a: 'It depends on the fault, and on a dual fuel system there’s more to test. A failed contactor is quick; a leak or a reversing valve is a longer job. We quote one flat rate, you decide, and only then do we start. Saturday and Sunday visits cost no extra.',
+        a: 'It depends on the fault, and on a dual fuel system there’s more to test. A failed contactor is quick, while a leak or a reversing valve is a longer job. We quote one flat rate, you decide, and only then do we start. Saturday and Sunday visits cost no extra.',
       },
       {
         q: 'Should I repair or replace my Montgomery heat pump?',

@@ -8,7 +8,7 @@ export const elsmere: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in Elsmere. Should I book the furnace tune-up or ask my landlord?',
-      a: 'Go through your landlord; the furnace is their equipment and the visit is theirs to arrange. Put any smell, noise or short cycling in a text or email so there’s a record. We service furnaces, not leases. An owner with a few rentals around town can have them all done in one round.',
+      a: 'Go through your landlord, since the furnace is their equipment and the visit is theirs to arrange. Put any smell, noise or short cycling in a text or email so there’s a record. We service furnaces, not leases, and when the owner does call, one with a few rentals around town can have them all done in one round.',
     },
     {
       q: 'Is a tune-up worth it on a furnace in a pre-1940 house in Elsmere?',
@@ -27,15 +27,15 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Elsmere',
-        body: 'Here’s the order in Elsmere. Filter: inspected, and replaced if it’s clogged. Blower: wheel cleaned of lint, motor checked for bearing noise and heat. Thermostat: called for heat to confirm it talks to the furnace. Controls: wiring terminals tightened, and the high-limit, flame sensor and pressure switch tested to show they cut out when they should. Burners: lit, igniter checked, flame read for color and shape. Heat exchanger: inspected for cracks with a light. Venting: followed out, which in pre-war houses means the chimney tie-in. Then one full cycle. Any fix is priced first. Nothing is replaced without your yes.',
+        body: 'The order we follow in Elsmere is the same at every visit. The filter is inspected and replaced if it’s clogged. Next the blower wheel is cleaned of lint and the motor checked for bearing noise and heat. We call for heat at the thermostat to confirm it talks to the furnace, then tighten the wiring terminals and test the high-limit, flame sensor and pressure switch to show they cut out when they should. The burners are lit, the igniter checked and the flame read for color and shape, and the heat exchanger is inspected for cracks with a light. The venting gets followed out, which in pre-war houses means the chimney tie-in. Then one full cycle runs. Any fix is priced first, and nothing is replaced without your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Elsmere, a tune-up is money well placed on a furnace without a service history, in a house you’ve just moved into, across a landlord’s rentals before tenants start calling, or when you hear or smell something new: a whine, a clunk, short cycling, a scorched odor that hangs around. It’s money thrown away on a furnace we checked last fall that runs fine. A furnace with no heat needs Furnace Repair. If a crack in the heat exchanger has already turned up, put the money toward a new furnace. Heat pump and boiler homes have their own services. Between yearly visits: a clean filter and unblocked registers.',
+        body: 'In Elsmere, a tune-up is money well placed on a furnace without a service history, in a house you’ve just moved into, across a landlord’s rentals before tenants start calling, or when you hear or smell something new, such as a whine, a clunk, short cycling or a scorched odor that hangs around. It’s money thrown away on a furnace we checked last fall that runs fine. A furnace with no heat needs Furnace Repair instead, and if a crack in the heat exchanger has already turned up, put the money toward a new furnace. Heat pump and boiler homes have their own services. Between yearly visits, keep the filter clean and the registers unblocked.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Elsmere',
-        body: 'Electric heat is a whisker ahead of gas in Elsmere. An electric furnace visit means a meter on each element, a check of the sequencers that switch them in, a look at wire insulation for browning, and an airflow check across the cabinet. On gas furnaces it’s burners, igniter, flame sensor, the gas line fitting, heat exchanger and flue. If a heat pump supplies your electric heat, that’s a Heat Pump booking.',
+        body: 'Electric heat is a whisker ahead of gas in Elsmere, so our technicians come ready for either. An electric furnace visit means a meter on each element, a check of the sequencers that switch them in, a look at wire insulation for browning, and an airflow check across the cabinet. On a gas furnace the list moves to the burners, igniter, flame sensor, the gas line fitting, heat exchanger and flue. If a heat pump supplies your electric heat instead, that’s a different machine and a Heat Pump booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elsmere Book Furnace Maintenance With Us',
@@ -44,11 +44,11 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price furnace maintenance in Elsmere?',
-        a: 'By the furnace, at a flat figure you hear before we unscrew a panel. Gas or electric and the route to the furnace move it. A landlord’s units can share one quote. A bad part we come across gets priced by itself, and nothing moves without a yes.',
+        a: 'By the furnace, at a flat figure you hear before we unscrew a panel. Whether it runs on gas or electric and the route to reach it move that figure, and a landlord with several units can have them share one quote. Any bad part we come across gets priced by itself, and nothing moves without a yes.',
       },
       {
         q: 'What time of year should I book furnace maintenance in Elsmere?',
-        a: 'Fall, once a year. The National Weather Service has the normal first freeze arriving around October 25. A furnace we see in the weeks before that date has its weak spots found while afternoons are still mild.',
+        a: 'Fall, once a year, ideally before the first freeze, which the National Weather Service has arriving around October 25. A furnace we see in the weeks before that date has its weak spots found while afternoons are still mild.',
       },
       {
         q: 'What furnace care can a homeowner do between visits?',

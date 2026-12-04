@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Lincoln Heights is mostly a renters’ village, so the person who calls about a broken ductless head is usually a landlord or a property manager. Census figures show 73.6% of homes are rented, the median went up in 1973, and a third of units are in buildings of five or more. Heads hang in apartment living rooms and bedrooms, and in a few single-family houses where a room was added. The owner hears exactly what failed and a fixed figure before any part goes in.',
   emergencyParagraph:
-    'Upper apartments hold heat in Lincoln Heights, and the Weather Service tallies about 21 days a year of 90F or above. Seniors, infants and anyone with asthma face the most risk. Water pouring from the head or a burning smell means turn off that breaker and tell management. Same-day visits cover most calls, weekends included.',
+    'Upper apartments hold heat in Lincoln Heights, and the Weather Service tallies about 21 days a year of 90F or above, so seniors, infants and anyone with asthma face the most risk when a head quits. If water pours from the head or you notice a burning smell, turn off that breaker and tell management. Same-day visits cover most calls, weekends included.',
   commonIntro:
     'Here, ductless systems mostly serve rental apartments, plus a handful of houses with added rooms. Four complaints lead the list.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Lincoln Heights',
-        body: 'An apartment complex from the 1970s can hold a ductless unit installed two summers back, so building age settles nothing. A bad thermistor, a burnt fan motor, a stalled drain pump, a weeping copper joint, a filthy coil or a still-made circuit board are routine repairs. A compressor that has quit, a leaking coil, a part nobody stocks, or the same unit failing over and over is when we hand the owner a replacement quote beside the repair one. Landlords with many units find that comparison useful. We pull the permit where one is needed.',
+        body: 'An apartment complex from the 1970s can hold a ductless unit installed two summers back, so building age settles nothing. A bad thermistor, a burnt fan motor, a stalled drain pump, a weeping copper joint, a filthy coil or a still-made circuit board are routine repairs. A compressor that has quit, a leaking coil, a part nobody stocks, or the same unit failing over and over is when we hand the owner a replacement quote beside the repair one. Landlords with many units find that comparison useful, and when the choice is replacement, we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lincoln Heights Choose Us for Mini-Split Repair',

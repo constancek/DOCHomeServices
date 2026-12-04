@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Around Avondale, most plumbing repair takes place in rental apartments. About three households in four rent, many in big buildings along Reading Road, next to older two-family houses. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so white crust builds inside faucet cartridges and toilet fill valves. This page serves owners, landlords and building managers, plus tenants, who should report problems to management. We trace the broken part, and the owner approves a set price ahead of any work.',
+    'Around Avondale, most plumbing repair takes place in rental apartments. About three households in four rent, many in big buildings along Reading Road, next to older two-family houses, so this page serves owners, landlords and building managers, plus tenants, who should report problems to management. Hard water adds its own wear: Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so white crust builds inside faucet cartridges and toilet fill valves. We trace the broken part, and the owner approves a set price ahead of any work.',
   emergencyParagraph:
-    'In a stacked apartment building, an overflowing toilet or a split supply tube drains into the ceiling of the unit underneath, spreading wider each hour. Shut the closest valve and help older neighbors around wet floors. After the usual first freeze near October 25, lines in outside walls can freeze. Most calls are reached that day, weekends too.',
+    'In a stacked apartment building, an overflowing toilet or a split supply tube drains into the ceiling of the unit underneath, spreading wider each hour. Shut the closest valve right away, and help older neighbors around the wet floors while you wait. Cold weather adds its own risk, because after the usual first freeze near October 25, lines in outside walls can freeze. Most calls are reached that day, weekends too.',
   commonIntro:
     'Big apartment blocks and older two-family houses define much of Avondale, and these warnings show up there most.',
   localFaqs: [
     {
       q: 'Who covers a plumbing repair in a rented apartment in Avondale?',
-      a: 'Your landlord. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order. Tell management in writing, with a photo if water is on the floor. Lease questions aren’t ours to settle; the owner books and pays for the visit.',
+      a: 'Your landlord. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order, so tell management in writing, with a photo if water is on the floor. Lease questions aren’t ours to settle; the owner books and pays for the visit.',
     },
     {
       q: 'Why do my faucets and toilet keep getting crusty white scale in Avondale?',
@@ -33,11 +33,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Avondale',
-        body: 'In apartment blocks, a leak seldom stays in the unit where it began. A tired wax ring or seeping drain joint can drip behind drywall for a long time, then surface as a stain floors below. Such a leak can waste tens of thousands of gallons. Our detection gear locates the wet spot inside the wall or ceiling, we cut the smallest opening possible, and the ring, joint or valve gets rebuilt. Neighboring units are checked afterward. Moving early keeps mold out of shared walls and ceilings.',
+        body: 'In apartment blocks, a leak seldom stays in the unit where it began. A tired wax ring or seeping drain joint can drip behind drywall for a long time, then surface as a stain floors below, and by then such a leak can have wasted tens of thousands of gallons. Our detection gear locates the wet spot inside the wall or ceiling, we cut the smallest opening possible, and the ring, joint or valve gets rebuilt. Since the water may have traveled, neighboring units are checked afterward, and moving early keeps mold out of shared walls and ceilings.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Avondale',
-        body: 'When one faucet goes weak, scrub the mineral crust out of its aerator first. When a whole apartment goes weak, the line feeding that unit is the likelier problem. A drain that keeps clogging may be its trap or the shared stack below it. We sort out which, balance pressure between floors and set up periodic checkups for buildings, so repairs hold.',
+        body: 'When one faucet goes weak, scrub the mineral crust out of its aerator first, because trouble at a single tap usually sits at that tap. When a whole apartment goes weak, the line feeding that unit is the likelier problem, and a drain that keeps clogging may be its trap or the shared stack below it. We sort out which, balance pressure between floors and set up periodic checkups for buildings, so repairs hold.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Avondale Choose Us for Plumbing Repair',

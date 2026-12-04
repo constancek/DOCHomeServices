@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Light fixture work in CUF is mostly landlord work, since Census figures count more than eight in ten homes as rented. The old core of Fairview and western Clifton Heights is largely pre-1940, with plaster ceilings, shallow boxes and often no ground above the light. The bigger 1970s buildings have simpler ceilings but long, dim corridors. On each unit we open the box first, then put a price in writing before the old fixture is touched.',
+    'Light fixture work in CUF is mostly landlord work, since Census figures count more than eight in ten homes as rented. The buildings fall into two groups. The old core of Fairview and western Clifton Heights is largely pre-1940, with plaster ceilings, shallow boxes and often no ground above the light, while the bigger 1970s buildings have simpler ceilings but long, dim corridors. Because the older ceilings can hide surprises, on each unit we open the box first, then put a price in writing before the old fixture is touched.',
   commonIntro:
     'We get jobs like these from landlords and owner-occupiers in CUF.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in CUF',
-        body: 'LED bulbs fit nearly every modern fixture and give steady light on little power, with so few replacements that tenants rarely report a dead one. Stairwells in CUF often need a light at each landing to kill the shadows. Kitchens do better with a bright ceiling fixture plus light over the counter, and a front room works well with ambient light overhead and a sconce or lamp for accent.',
+        body: 'LED bulbs fit nearly every modern fixture and give steady light on little power, with so few replacements that tenants rarely report a dead one. Placement counts as much as the bulb. Stairwells in CUF often need a light at each landing to kill the shadows, kitchens do better with a bright ceiling fixture plus light over the counter, and a front room works well with ambient light overhead and a sconce or lamp for accent.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in CUF Choose Us for Light Fixtures',

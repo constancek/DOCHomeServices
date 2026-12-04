@@ -12,7 +12,7 @@ export const northCollegeHill: LocationServiceCopy = {
     },
     {
       q: 'I’m a landlord in North College Hill. Can you add recessed lighting between tenants?',
-      a: 'Yes, and an empty unit is a perfect window. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order. We handle wiring, not lease terms. Tenants can still swap their own bulbs, but anything cut into a ceiling runs through you.',
+      a: 'Yes, and an empty unit is a perfect window, since nobody has to live around the cutting. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, so the new lights become part of what you maintain. Tenants can still swap their own bulbs, but anything cut into a ceiling runs through you. We handle wiring, not lease terms.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in North College Hill',
-        body: 'A basement rec room, a dim kitchen and a lamp-lit front room all ask for the same thing, which is light aimed at where people sit and work. Cans set too far apart leave dull gaps, and a crowded ceiling makes the space feel harsh. We study the room, check the framing, map where light should fall, select a housing type, connect the wiring, mount each fixture and test it. We’ll also give you a fixture count that balances the room. For an existing light that keeps flickering, try a new bulb and confirm the dimmer is rated for LED.',
+        body: 'A basement rec room, a dim kitchen and a lamp-lit front room all ask for the same thing, which is light aimed at where people sit and work. Cans set too far apart leave dull gaps, and a crowded ceiling makes the space feel harsh. We study the room, check the framing, map where light should fall, select a housing type, connect the wiring, mount each fixture and test it, and the fixture count we give you is the one that balances the room. If an existing light keeps flickering in the meantime, try a new bulb and confirm the dimmer is rated for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in North College Hill',
-        body: 'Over the bedrooms there’s usually insulation lying on the ceiling, which calls for housings built to touch it. A fire-rated ceiling, such as one above an attached garage, gets a plan before any cut. Wiring from the 1950s is often sound enough to work beside, yet new cans commonly need a separate circuit, and every job gets its load reviewed at the panel. We shield the existing cable as we go. An open basement ceiling is easy territory. Upstairs, finished plaster or drywall needs gentle access and sometimes more wiring, and we pull the permit where one is needed.',
+        body: 'Over the bedrooms there’s usually insulation lying on the ceiling, which calls for housings built to touch it. A fire-rated ceiling, such as one above an attached garage, gets a plan before any cut. Wiring from the 1950s is often sound enough to work beside, yet new cans commonly need a separate circuit, and every job gets its load reviewed at the panel. We shield the existing cable as we go. How hard the access is depends on the floor: an open basement ceiling is easy territory, while upstairs, finished plaster or drywall needs gentle access and sometimes more wiring. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in North College Hill',
-        body: 'LED recessed lighting sips electricity compared with old incandescent bulbs and keeps going for years. Finished basements get bright, even light that makes a low room feel larger. Small kitchens get clear light on the counters. Bathrooms get trims meant for moisture. Hallways become easier to walk at night, and a spot can sit over a bar, shelving or a TV wall. Each fixture sits flush, so low ceilings stay clear.',
+        body: 'LED recessed lighting sips electricity compared with old incandescent bulbs and keeps going for years, and because each fixture sits flush, low ceilings stay clear. That suits the rooms we light most. Finished basements get bright, even light that makes a low room feel larger, small kitchens get clear light on the counters, and bathrooms get trims meant for moisture. Hallways become easier to walk at night, and a spot can sit over a bar, shelving or a TV wall.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const northCollegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does recessed lighting cost in North College Hill?',
-        a: 'You get one set price once the layout is planned. It’s driven by fixture count, ceiling access and the wiring required. Lighting a basement with open joists runs cheaper than cutting into a finished ceiling upstairs. Financing is offered for qualifying homeowners.',
+        a: 'You get one set price once the layout is planned, driven by fixture count, ceiling access and the wiring required. Access shows up clearly in the number: lighting a basement with open joists runs cheaper than cutting into a finished ceiling upstairs. Financing is offered for qualifying homeowners.',
       },
       {
         q: 'Can recessed lights be used in a bathroom with a shower?',

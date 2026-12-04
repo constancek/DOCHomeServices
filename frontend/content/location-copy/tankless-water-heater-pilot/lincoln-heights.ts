@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Lincoln Heights is a renters’ village: Census figures show 73.6% of households rent, and a third of homes are in buildings of five or more apartments. That puts most tankless decisions with an owner or manager, often for heaters tucked in closets one apartment at a time. The houses lean 1960s and 1970s. There, switching means a vent of its own and a gas line check, or, since electric heat is nearly as common as gas, panel room. Pricing is settled before work.',
+    'Lincoln Heights is a renters’ village: Census figures show 73.6% of households rent, and a third of homes are in buildings of five or more apartments. That puts most tankless decisions with an owner or manager, often for heaters tucked in closets one apartment at a time. The houses themselves lean 1960s and 1970s, and in those, switching means a vent of its own and a gas line check, or, since electric heat is nearly as common as gas, room in the panel. Whatever the building needs, pricing is settled before work.',
   emergencyParagraph:
-    'A heater leaking in Lincoln Heights: cold valve closed, gas or power off, landlord told. Gas odor: get outside, flip nothing, relight nothing, and phone the gas utility from the street. Carbon monoxide alarm: out first. Kids, elderly neighbors and the ill need hot water. Same day on most calls, weekends included.',
+    'If a heater is leaking in Lincoln Heights, close the cold valve, turn off the gas or power and tell the landlord. If you smell gas, get outside without flipping or relighting anything, and phone the gas utility from the street. When a carbon monoxide alarm goes off, everyone gets out first. Kids, elderly neighbors and the ill need hot water, so we come same day on most calls, weekends included.',
   commonIntro:
     'Owners, managers and tenants in Lincoln Heights call about tankless heaters for reasons like these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Lincoln Heights, and When You Don’t Need It',
-        body: 'Plenty of cold-shower calls in Lincoln Heights come down to supply. A gas valve turned off, a breaker tripped, or a dead GFCI will all stop a unit, because even gas models need electricity to light. A clogged inlet screen can be rinsed. A tap left at a trickle may not give the unit enough flow to start, and a quick spurt of cold between uses is normal. Fault codes that come back, lukewarm or swinging water, a unit cutting out mid-shower, ignition trouble, scale or water at the fittings mean a visit. Repair or replace is judged on the unit, and owners see both prices.',
+        body: 'Plenty of cold-shower calls in Lincoln Heights come down to supply. A gas valve turned off, a breaker tripped, or a dead GFCI will all stop a unit, because even gas models need electricity to light. A clogged inlet screen can be rinsed. Flow matters too: a tap left at a trickle may not give the unit enough flow to start, and a quick spurt of cold between uses is normal. Fault codes that come back, lukewarm or swinging water, a unit cutting out mid-shower, ignition trouble, scale or water at the fittings mean a visit. Repair or replace is judged on the unit, and owners see both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Lincoln Heights',
@@ -46,7 +46,7 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price tankless work in Lincoln Heights?',
-        a: 'Each heater is priced flat, apartment by apartment, and you approve the figure before work. Fuel type, gas line, vent or panel upgrades, and the mounting spot shape it. Swapping a closet unit on the same wall is quick; a first install needing a vent cut through costs more.',
+        a: 'Each heater is priced flat, apartment by apartment, and you approve the figure before work. The figure depends on fuel type, the gas line, any vent or panel upgrades, and the mounting spot. That’s why swapping a closet unit on the same wall is quick, while a first install needing a vent cut through costs more.',
       },
       {
         q: 'Is tankless right for my house or my building?',

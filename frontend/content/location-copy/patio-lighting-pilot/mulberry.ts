@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Off the I-275 interchange at State Route 28, more than half the homes in Mulberry are townhouses or units in larger buildings, so patio lighting often starts on a fenced slab with one lamp by the slider and nowhere to plug in near the chairs. Census figures put the median home at 1988. Where an association controls the outside walls or a shared courtyard, it signs off and books us. We look over the patio, decide where power will come from, and quote it before any turf is cut.',
+    'Off the I-275 interchange at State Route 28, more than half the homes in Mulberry are townhouses or units in larger buildings, and Census figures put the median home at 1988. Patio lighting here often starts on a fenced slab with one lamp by the slider and nowhere to plug in near the chairs. Where an association controls the outside walls or a shared courtyard, it signs off and books us, and in every case we look over the patio, decide where power will come from, and quote it before any turf is cut.',
   commonIntro:
     'Townhouse patios and newer decks account for most patio lighting calls in Mulberry. These four signs crop up the most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mulberry',
-        body: 'A small patio tucked beneath a balcony is covered, so its fixtures need damp-location listings, while anything on an open slab or deck needs wet-location listings. Sconces flanking the slider suit a townhouse patio, and strings across a small fenced patio work when they hang on a messenger cable with strain relief rather than their own wiring. On detached houses, under-rail strips and stair-riser lights fit the deck nicely. If a string goes dark, reset the GFCI, flip the switch, look at the breaker, and check each socket on the string for a crack.',
+        body: 'A small patio tucked beneath a balcony is covered, so its fixtures need damp-location listings, while anything on an open slab or deck needs wet-location listings. With the rating settled, the layout follows the home: sconces flanking the slider suit a townhouse patio, and strings across a small fenced patio work when they hang on a messenger cable with strain relief rather than their own wiring. On detached houses, under-rail strips and stair-riser lights fit the deck nicely. If a string goes dark later, reset the GFCI, flip the switch, look at the breaker, and check each socket on the string for a crack.',
       },
       {
         title: 'Patio Lighting Layouts in Mulberry',
@@ -39,7 +39,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mulberry',
-        body: 'In Mulberry, townhouses and newer homes often have just one exterior receptacle, usually on the wrong side. Our electrician brings a dedicated line out of the panel through a soffit, the rim joist or a shallow channel beneath the turf, and puts its switch beside the door. Ground-fault protection sits at the front of that line, with each splice sealed in a weatherproof box. NOAA’s January low near 23°F cracks taped joints. You get the run’s price before work.',
+        body: 'In Mulberry, townhouses and newer homes often have just one exterior receptacle, usually on the wrong side. Our electrician brings a dedicated line out of the panel through a soffit, the rim joist or a shallow channel beneath the turf, and puts its switch beside the door. Ground-fault protection sits at the front of that line, and each splice is sealed in a weatherproof box, because NOAA’s January low near 23°F cracks taped joints. You get the run’s price before work.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Mulberry Choose Us for Patio Lighting',

@@ -35,11 +35,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Burlington',
-        body: 'A newer house still has limits, and they live in the boxes. Hanging a two-story foyer chandelier or a heavy dining piece takes a box rated for that much weight, and a light combined with a fan takes a fan-rated one, which the stock builder box over a table often is not. Grounds normally come standard in Burlington, though we check for one on every job. Adding light where none existed, say island pendants, means new cable, a switch somewhere handy and a permit in most places here. We pull the permit where one is needed.',
+        body: 'A newer house still has limits, and they live in the boxes. Hanging a two-story foyer chandelier or a heavy dining piece takes a box rated for that much weight, and a light combined with a fan takes a fan-rated one, which the stock builder box over a table often is not. Grounds normally come standard in Burlington, though we check for one on every job. Adding light where none existed, say island pendants, is a bigger step, since it means new cable, a switch somewhere handy and a permit in most places here, which we pull where one is needed.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Burlington',
-        body: 'Modern LED fixtures throw strong, even light while sipping power, stay cool and seldom need relamping. Open-plan kitchens in Burlington are made for layered lighting, with general overhead fixtures plus pendants hung over the island. Dining tables want their own glow, living rooms a blend of ceiling and accent lights, and tall foyers a fixture scaled to all that height.',
+        body: 'Modern LED fixtures throw strong, even light while sipping power, stay cool and seldom need relamping, which makes it easy to use several in one room. Open-plan kitchens in Burlington are made for layered lighting, with general overhead fixtures plus pendants hung over the island. The rest of the house follows the same idea room by room: dining tables want their own glow, living rooms a blend of ceiling and accent lights, and tall foyers a fixture scaled to all that height.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Choose Us for Light Fixtures',
@@ -56,7 +56,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'Should I replace builder lights with LED fixtures in Burlington?',
-        a: 'It ranks among the simplest upgrades a house can get. Fixtures sold now are designed around LED, which glows evenly, draws a fraction of the old current, barely warms the canopy and almost never needs a bulb, so the lighting share of the bill drops. Pair it with an LED-rated dimmer.',
+        a: 'Yes, and it ranks among the simplest upgrades a house can get. Fixtures sold now are designed around LED, which glows evenly, draws a fraction of the old current, barely warms the canopy and almost never needs a bulb, so the lighting share of the bill drops. If the room runs on a dimmer, pair the new fixture with an LED-rated one.',
       },
     ],
   },

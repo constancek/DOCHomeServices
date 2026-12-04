@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, sewer laterals tend to fail from plain old age. Census figures put the median house in the village at 1958, and more than half were built before 1960, so clay and cast-iron pipe has had decades of roots and rust working on it. Nearly nine in ten homes are detached houses. Indian Creek put water in most basements in March 2026, which gives an older lateral extra reason for a look. You see the recording and approve a written flat rate before excavation.',
+    'In Millville, sewer laterals tend to fail from plain old age. Census figures put the median house in the village at 1958, and more than half were built before 1960, so clay and cast-iron pipe has had decades of roots and rust working on it beneath what are mostly detached houses, nearly nine in ten of them. There is recent water to think about as well: Indian Creek put water in most basements in March 2026, which gives an older lateral extra reason for a look. You see the recording and approve a written flat rate before excavation.',
   emergencyParagraph:
     'Once the main line quits, sewage climbs out of the lowest opening in the house, typically the basement drain. Children and anyone whose immune system is run down should keep off that floor, and the family should go easy on water for now. In Millville, a licensed plumber reaches most sewer calls the same day, weekends too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Millville',
-        body: 'With so many houses here built before 1960, scoping an older lateral every few years is sensible, plus once before buying and again after any repeat backup. Clay usually manages 50 to 60 years and cast iron 50 to 75 years. Cleanouts flush grease, soap and debris before they harden, and keeping wipes out of the toilet helps an old pipe hang on.',
+        body: 'With so many houses here built before 1960, scoping an older lateral every few years is sensible, plus once before buying and again after any repeat backup, because clay usually manages 50 to 60 years and cast iron 50 to 75 years. Between scopes, cleanouts flush grease, soap and debris before they harden, and keeping wipes out of the toilet helps an old pipe hang on.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Sewer Repair',

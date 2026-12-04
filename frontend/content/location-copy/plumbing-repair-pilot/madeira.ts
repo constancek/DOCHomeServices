@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'Madeira did most of its growing in the 1950s, and Census figures put the median house at 1960. That leaves plenty of homes with bathrooms from that decade, where brass faucet stems stiffen, the rubber flapper in a toilet tank goes soft and a tub spout dribbles after both handles close. Nine in ten homes here are owner-occupied singles. A plumber looks first, names the worn part and its fix, and you sign off on a set price before a wrench turns.',
+    'Madeira did most of its growing in the 1950s, and Census figures put the median house at 1960. That leaves plenty of homes with bathrooms from that decade, where brass faucet stems stiffen, the rubber flapper in a toilet tank goes soft and a tub spout dribbles after both handles close. Nine in ten homes here are owner-occupied singles, so the person living with the drip is usually the one deciding on the fix. A plumber looks first, names the worn part and its fix, and you sign off on a set price before a wrench turns.',
   emergencyParagraph:
-    'A split braided connector or a toilet that won’t quit filling sends water through the ceiling below, and each hour costs more drywall. Close the main, and steady any grandparent on a slick floor. Outside-wall lines can freeze after October 25, the National Weather Service’s usual first-freeze date. Most calls in Madeira are seen the same day, weekends too.',
+    'A split braided connector or a toilet that won’t quit filling sends water through the ceiling below, and each hour costs more drywall. Close the main first, and steady any grandparent walking on a slick floor. The risk climbs in the cold months, because lines along outside walls can freeze after October 25, the National Weather Service’s usual first-freeze date. Most calls in Madeira are seen the same day, weekends too.',
   commonIntro:
     'Owners in Madeira, mostly in houses from the 1950s and 1960s, tend to describe one of these when they phone:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'How does pricing work for a plumbing repair in Madeira?',
-        a: 'A plumber diagnoses the problem, then hands you a single set figure. Work begins only after you say yes. Reaching a valve behind tile costs more than swapping a toilet flapper, so the job itself sets the number, and a Saturday visit is billed the same as a Tuesday.',
+        a: 'A plumber diagnoses the problem first, then hands you a single set figure, and work begins only after you say yes. The job itself sets that number, since reaching a valve behind tile costs more than swapping a toilet flapper, and a Saturday visit is billed the same as a Tuesday.',
       },
       {
         q: 'Will you rebuild an old toilet in Madeira or put in a new one?',

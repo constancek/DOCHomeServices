@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Forestville skews 1980s: Census figures put the typical home at 1981, and 35.2% of households rent, many in the big complexes along Beechmont and Five Mile. A house from those years tends to have a garage or laundry-room wall and an outside wall close by, which keeps a tankless vent short. Electric heat shows up in plenty of homes, and an electric tankless unit can want more amps than the panel has left. Complex owners make the switch call. Quotes are fixed before work.',
+    'Forestville skews 1980s: Census figures put the typical home at 1981, and 35.2% of households rent, many in the big complexes along Beechmont and Five Mile. A house from those years tends to have a garage or laundry-room wall and an outside wall close by, which keeps a tankless vent short. Electric heat shows up in plenty of homes, and an electric tankless unit can want more amps than the panel has left, so we check the panel early. In the complexes the owner makes the call on switching, and whoever decides gets a fixed quote before work.',
   emergencyParagraph:
-    'Water dripping off the unit or a union means shutting its cold valve, then the gas or breaker. Gas odor indoors: walk out, touch no lights, relight nothing, ring the gas company from the lot. When the CO detector sounds, people go first. Babies, older relatives and the sick need hot water. Same day on most calls, weekends included.',
+    'If water is dripping off the unit or a union, shut its cold valve, then the gas or breaker. Smell gas indoors and you should walk out, touch no lights, relight nothing and ring the gas company from the lot. When the CO detector sounds, people get out first. Babies, older relatives and the sick need hot water, and for that reason most calls get a visit the same day, weekends included.',
   commonIntro:
     'Tankless calls we take in Forestville tend to look like this:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Forestville',
-        body: 'Going tankless swaps a standing tank for a wall-hung heater that warms water as it moves, which means a busy morning in a full house no longer drains a reservoir. In Forestville the fit comes down to simultaneous demand first, then fuel. Gas units need a properly sized line and a dedicated vent; electric units need spare panel capacity, a real question in the many electric-heat homes here. Plumbing permits come from Hamilton County Public Health, and we pull them. A quiet household with a sound tank should keep the tank.',
+        body: 'Going tankless swaps a standing tank for a wall-hung heater that warms water as it moves, which means a busy morning in a full house no longer drains a reservoir. In Forestville the fit comes down to simultaneous demand first, then fuel. Gas units need a properly sized line and a dedicated vent; electric units need spare panel capacity, a real question in the many electric-heat homes here. Plumbing permits for the work come from Hamilton County Public Health, and we pull them. On the other side of the question, a quiet household with a sound tank should keep the tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Forestville, and When You Don’t Need It',
-        body: 'Before a service call, rule out supply: the breaker should be on and the gas valve handle in line with the pipe. Gas models need electricity as well, so a tripped GFCI stops them outright. A clogged inlet strainer can be rinsed in the sink. Too little flow at one tap won’t trigger heating, and a short cold pocket between uses is normal. Codes that return, temperature that swings, cutoffs mid-shower, ignition or flame sensor faults, scale and seeping valves are ours. We look at the unit’s condition and quote a repair and a replacement.',
+        body: 'Before a service call, rule out supply: the breaker should be on and the gas valve handle in line with the pipe. Gas models need electricity as well, so a tripped GFCI stops them outright. If those check out, a clogged inlet strainer can be rinsed in the sink. Keep in mind that too little flow at one tap won’t trigger heating, and a short cold pocket between uses is normal, so neither means the unit has failed. Problems past those checks are ours to handle, including codes that return, temperature that swings, cutoffs mid-shower, ignition or flame sensor faults, scale and seeping valves. For any of them we look at the unit’s condition and quote both a repair and a replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Forestville',
-        body: 'Once a year we descale. A pump on the service valves pushes cleaning solution through the heat exchanger and lifts out the mineral film that any water leaves. We clean the inlet strainer, check flow and outlet temperature, and on gas units inspect the vent and condensate drain. Complex managers can line several units up for a single visit, each priced first.',
+        body: 'Once a year we descale, because any water leaves a mineral film inside the heat exchanger. A pump on the service valves pushes cleaning solution through it and lifts that film out. We then clean the inlet strainer, check flow and outlet temperature, and on gas units inspect the vent and condensate drain. Complex managers can line several units up for a single visit, with each one priced first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Gas and electric, house and complex: our tankless work in Forestville covers both. Flat prices are signed off before we start, techs are licensed and insured, and we’ve been family owned since 1993.',
+      'Our tankless work in Forestville covers gas and electric units, in houses and in complexes alike. Flat prices are signed off before we start, the techs are licensed and insured, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the price of a tankless job in Forestville?',

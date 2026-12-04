@@ -8,7 +8,7 @@ export const hamilton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I own a rental house in Hamilton. Am I responsible for failing pipes?',
-      a: 'Yes. ORC 5321.04 (A)(4) makes Ohio landlords keep the plumbing fixtures they furnish in good and safe working order. When renters report brown water or drips, save their messages and get the supply lines looked at. Our trade is pipe, so legal questions stay between owner and renter.',
+      a: 'Yes. ORC 5321.04 (A)(4) makes Ohio landlords keep the plumbing fixtures they furnish in good and safe working order. When renters report brown water or drips, save their messages as a record and get the supply lines looked at before a small complaint turns into a bigger leak. We can tell you what the pipes need, but our trade is pipe, so legal questions stay between owner and renter.',
     },
     {
       q: 'How long does it take to repipe a large older house in Hamilton?',
@@ -31,7 +31,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Hamilton',
-        body: 'A thorough look decides it. Our plumber checks every line within reach and runs water at each fixture, then walks you through what turned up. One bad stretch gets fixed on its own, and we tell you so plainly. Frequent drips, deep rust or an older house still on steel throughout make new pipe everywhere the smarter money over time. Already planning a remodel or an addition makes good timing, because walls will be opened anyway. You approve the figure on paper before anybody picks up a tool.',
+        body: 'A thorough look decides it. Our plumber checks every line within reach and runs water at each fixture, then walks you through what turned up. If only one stretch is bad, it gets fixed on its own, and we tell you so plainly. Frequent drips, deep rust or an older house still on steel throughout make new pipe everywhere the smarter money over time. If you’re already planning a remodel or an addition, that is good timing for a repipe, because the walls will be opened anyway. You approve the figure on paper before anybody picks up a tool.',
       },
       {
         title: 'Living at Home During a Repipe in Hamilton',
@@ -52,7 +52,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to repipe a house in Hamilton?',
-        a: 'It comes down to square footage, the number of fixtures and your choice between PEX and copper. Phone quotes are something we skip. After seeing the house, we hand over a figure on paper for approval, and financing is available.',
+        a: 'It comes down to square footage, the number of fixtures and your choice between PEX and copper, and since none of that shows up over the phone, phone quotes are something we skip. After seeing the house, we hand over a figure on paper for approval, and financing is available.',
       },
     ],
   },

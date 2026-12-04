@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'Nearly every plumbing emergency we handle in Millvale is in a rental. Census figures show about nine in ten households along the Beekman Street side of the neighborhood rent, and roughly a third of residents live in public housing. With rows of attached townhomes, a split line in one home can soak the next. Tenants should report trouble to management and close the fixture valve if water spreads, and owners and managers book the repair. We stop the damage, then the owner approves a flat price.',
+    'Nearly every plumbing emergency we handle in Millvale is in a rental. Census figures show about nine in ten households along the Beekman Street side of the neighborhood rent, and roughly a third of residents live in public housing. Many of those homes are attached townhomes in rows, so a split line in one home can soak the next. If water spreads, tenants should close the fixture valve and report the trouble to management, since owners and managers are the ones who book the repair. We stop the damage first, then the owner approves a flat price for the fix.',
   emergencyParagraph:
-    'Sewage backing into a townhome where small children play, or water pouring through a ceiling into the unit next door, gets worse every hour. NOAA records about 100 freezing nights across an average Cincinnati year, and a pipe along an exterior wall can split on any of them. Calls from Millvale usually get a plumber that day, weekends included.',
+    'Sewage backing into a townhome where small children play, or water pouring through a ceiling into the unit next door, gets worse every hour. Cold weather adds burst pipes to the list, since NOAA records about 100 freezing nights across an average Cincinnati year, and a pipe along an exterior wall can split on any of them. Calls from Millvale usually get a plumber that day, weekends included.',
   commonIntro:
     'These four calls come up most in the townhomes and small apartment buildings of Millvale.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const millvale: LocationServiceCopy = {
     },
     {
       q: 'Why does a leak next door end up in my townhome in Millvale?',
-      a: 'Attached townhomes share walls and sometimes drain lines, so water from a burst pipe or an overflow next door can travel into your unit. Tell your manager at once. We find which unit the water came from, stop it and repair the source, then check both sides.',
+      a: 'Attached townhomes share walls and sometimes drain lines, so water from a burst pipe or an overflow next door can travel into your unit in Millvale. Tell your manager at once, since the source may be in a unit you can’t get into. We find which unit the water came from, stop it and repair the source, then check both sides of the shared wall.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Millvale',
-        body: 'Drain trouble moves the same way. One clog in a shared line can push sewage up the lowest tub or toilet in more than one unit, and a toilet that runs over upstairs soon reaches the ceiling below. Water heaters in rental units leak from the tank or stop heating, and we repair, replace or install a new one the same day where possible. Several drains backing up together usually means a blockage in the main line, which we clear first. Every job starts with making the unit safe, and the lasting repair comes next.',
+        body: 'Drain trouble moves the same way. One clog in a shared line can push sewage up the lowest tub or toilet in more than one unit, and a toilet that runs over upstairs soon reaches the ceiling below. When several drains back up together, that usually means a blockage in the main line, which we clear first. Water heaters in rental units bring their own emergencies, leaking from the tank or no longer heating, and we repair, replace or install a new one the same day where possible. Whatever the problem in Millvale, every job starts with making the unit safe, and the lasting repair comes next.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Millvale',

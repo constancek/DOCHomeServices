@@ -31,7 +31,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in South Fairmount',
-        body: 'Our meter, not the year the house was built, tells us how big the job is. If two or three circuits fail, one bedroom is dead, the kitchen needs lines of its own, or two-slot receptacles should become grounded ones, we call that partial. If the 1930s cable is in nearly every wall, the quote also shows a whole-home price. That version includes fresh breakers, a balanced load and a bigger panel if the old one has no room. You pick. First, look for a tripped GFCI and reset the breaker once. A single dead outlet usually just needs a new outlet.',
+        body: 'Our meter, not the year the house was built, tells us how big the job is. If two or three circuits fail, one bedroom is dead, the kitchen needs lines of its own, or two-slot receptacles should become grounded ones, we call that partial. If the 1930s cable is in nearly every wall, the quote also shows a whole-home price, which includes fresh breakers, a balanced load and a bigger panel if the old one has no room, and you pick between the two. Before any of that, look for a tripped GFCI and reset the breaker once. If only a single outlet is dead, it usually just needs a new outlet, not new wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in South Fairmount',
@@ -40,7 +40,7 @@ export const southFairmount: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in South Fairmount Choose Us for Home Rewiring',
     whyParagraph:
-      'Our licensed electricians ground and balance century-old doubles week in, week out. They wire to current code, you lock in a flat price on paper beforehand, and we make it right, or you don’t pay.',
+      'In South Fairmount, our licensed electricians ground and balance century-old doubles week in, week out, and they wire every one to current code. Before the work starts, you lock in a flat price on paper, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a rewire for a house in South Fairmount?',
@@ -52,7 +52,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'Could I do the rewiring myself on an old house in South Fairmount?',
-        a: 'Please don’t. A house from the 1930s can have spliced, energized cable buried in odd spots, and the city inspector expects code-compliant results. Amateur work risks a shock, a fire, a rejected inspection and an unhappy insurer. Licensed electricians are trained to ground the system and keep its load in balance.',
+        a: 'Please don’t. A house from the 1930s can have spliced, energized cable buried in odd spots, and the city inspector expects code-compliant results. Amateur work risks a shock, a fire, a rejected inspection and an unhappy insurer, while licensed electricians are trained to ground the system and keep its load in balance.',
       },
     ],
   },

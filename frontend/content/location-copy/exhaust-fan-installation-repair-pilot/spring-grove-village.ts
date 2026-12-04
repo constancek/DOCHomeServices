@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Around here the typical fan call involves a unit that spins while its air piles up in the attic. Census figures put the median house in Spring Grove Village at 1938, and 519 of the 970 homes were standing before 1940, back when the neighborhood was Winton Place. Most are detached houses whose upstairs bath got a fan decades later, often on a stub of duct ending past the ceiling. Two households in five rent. We follow that air to its real destination and price the job beforehand.',
+    'Around here the typical fan call involves a unit that spins while its air piles up in the attic. Census figures put the median house in Spring Grove Village at 1938, and 519 of the 970 homes were standing before 1940, back when the neighborhood was Winton Place. Most are detached houses whose upstairs bath got a fan decades later, often on a stub of duct ending past the ceiling, and with two households in five renting, many of those fans are a landlord’s to fix. We follow that air to its real destination and price the job beforehand.',
   commonIntro:
     'In the older houses along Winton Road and the streets off Epworth and Derby, the trouble tends to look like one of these.',
   localFaqs: [

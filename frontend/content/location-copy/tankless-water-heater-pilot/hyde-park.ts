@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Owner-occupied single-family houses fill most of Hyde Park, and by Census figures just over half date from 1939 or earlier. That age shapes a tankless job: the unit usually mounts on the foundation wall close to the meter, a heavier pipe is run to it, and it gets a sidewall vent of its own, because the furnace keeps the old chimney. Apartments near Hyde Park Square mean a closet install and the owner’s sign-off. One price is agreed before we begin.',
   emergencyParagraph:
-    'If the heater is spraying or dripping, shut the incoming cold line beneath it, then the gas cock or breaker. A rotten-egg odor: get the family onto the lawn, flip nothing, phone Duke Energy from there. Same for a carbon monoxide alarm. Infants, grandparents and anyone sick feel a cold tap quickest. Same day on most calls, weekends included.',
+    'If the heater is spraying or dripping, shut the incoming cold line beneath it, then the gas cock or breaker. If you notice a rotten-egg odor, get the family onto the lawn, flip nothing, and phone Duke Energy from there, and do the same if a carbon monoxide alarm sounds. Infants, grandparents and anyone sick feel a cold tap quickest, and we reach most calls the same day, weekends included.',
   commonIntro:
     'Here’s what tends to put a tankless heater on our schedule in Hyde Park:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Hyde Park',
-        body: 'Gas is the usual supply in the houses we see in Hyde Park, so most switches we price are gas. The heater lights only while a tap is drawing; the third shower of the morning comes out as warm as the first, and the unit hangs on the wall. We count bathrooms and machines running together, check whether the meter line can be upsized, and find an exit for a dedicated vent. Electric models depend on panel room. A couple with a healthy tank should hold off. We pull the permit where one is needed. Financing brings a fast yes or no, and paying early costs nothing extra.',
+        body: 'Gas is the usual supply in the houses we see in Hyde Park, so most switches we price are gas. The heater lights only while a tap is drawing, so the third shower of the morning comes out as warm as the first, and the unit hangs on the wall. To size one, we count bathrooms and machines running together, check whether the meter line can be upsized, and find an exit for a dedicated vent, while electric models depend on panel room. A couple with a healthy tank should hold off. We pull the permit where one is needed, and financing brings a fast yes or no, with nothing extra for paying early.',
       },
       {
         title: 'Tankless Water Heater Repair in Hyde Park, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const hydePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Hyde Park Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Pre-war single-family houses with finished basements make up most of our tankless jobs around Hyde Park Square. Background-checked, drug-tested technicians, no overtime fees, and a fixed price before the wrench comes out.',
+      'Pre-war single-family houses with finished basements make up most of our tankless jobs around Hyde Park Square. The technicians who do them are background-checked and drug-tested, there are no overtime fees, and you get a fixed price before the wrench comes out.',
     sharedFaqs: [
       {
         q: 'What does a tankless install run in Hyde Park?',

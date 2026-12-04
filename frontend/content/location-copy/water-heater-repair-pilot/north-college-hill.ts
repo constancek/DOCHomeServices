@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'North College Hill water heater repairs split between owners and landlords. Census figures show 43.6% of homes rented, and three in four went up before 1960, with the median in 1952. That puts most heaters in the basement of a small mid-century house, on gas lines and shutoffs that may be original, while the apartment buildings have a heater in a closet or a shared one in the basement. We work out what failed, explain it in plain words and price it before anything comes apart.',
+    'Water heater repairs in North College Hill split between owners and landlords. Census figures show 43.6% of homes rented, and three in four went up before 1960, with the median in 1952. That puts most heaters in the basement of a small mid-century house, on gas lines and shutoffs that may be original, while the apartment buildings have a heater in a closet or a shared one in the basement. We work out what failed, explain it in plain words and price it before anything comes apart.',
   emergencyParagraph:
-    'Leak at the tank: close the cold handle above it and cut the gas or the breaker. If you smell gas or a carbon monoxide alarm sounds, don’t use a switch; get out and phone from the street. A newborn, a grandparent or a sick tenant can’t wait long; we usually come same day, weekends too.',
+    'If the tank is leaking, close the cold handle above it and cut the gas or the breaker. If you smell gas or a carbon monoxide alarm sounds, don’t use a switch; get out and phone from the street. A newborn, a grandparent or a sick tenant can’t wait long, and we usually come same day, weekends too.',
   commonIntro:
     'North College Hill water heaters sit in 1940s and 1950s basements and in apartment closets. These problems come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of North College Hill calls end at the first check. A full house of showers drains a tank; it reheats if you wait. A temperature knob gets knocked. Electric units sit on their own breaker, and gas units on a supply valve that has to be open. A pilot that blew out can be lit again by the steps on the jacket, provided nothing smells of gas. Tenants let the landlord know. We’re the next step for water under the tank, discolored or sulfur-smelling water, a relief valve discharging twice, or a pilot that won’t catch. We explain the fault and you approve the price before we start.',
+        body: 'Plenty of North College Hill calls end at the first check. A full house of showers drains a tank, and it reheats if you wait. A temperature knob gets knocked. Power and fuel are next: electric units sit on their own breaker, and gas units on a supply valve that has to be open. A pilot that blew out can be lit again by the steps on the jacket, provided nothing smells of gas. Tenants let the landlord know. We’re the next step for water under the tank, discolored or sulfur-smelling water, a relief valve discharging twice, or a pilot that won’t catch. We explain the fault and you approve the price before we start.',
       },
       {
         title: 'Repair or Replace Your Water Heater in North College Hill?',
-        body: 'In North College Hill the house usually dates from around 1952, but the tank in its basement is a separate question, and its label answers it. On a tank that holds water, we replace what wore out: thermocouple, gas control, element, thermostat, relief valve, anode or dip tube. When the steel shell leaks, no part fixes it, and the heater gets replaced. You get the two prices at once and choose. A building with one shared heater puts that choice with the owner or manager. Any new tank includes the permit.',
+        body: 'In North College Hill the house usually dates from around 1952, but the tank in its basement is a separate question, and its label answers it. On a tank that holds water, we replace what wore out: thermocouple, gas control, element, thermostat, relief valve, anode or dip tube. When the steel shell leaks, no part fixes it, and the heater gets replaced. You get the two prices at once and choose, though a building with one shared heater puts that choice with the owner or manager. Whichever way it goes, any new tank includes the permit.',
       },
     ],
     whyTitle: 'Why North College Hill Homeowners and Landlords Call Us for Water Heater Repair',
     whyParagraph:
-      'From 1950s basements to apartment closets, we fix North College Hill water heaters for owners and landlords. Technicians are licensed, insured and drug-tested, and we’ve been family owned since 1993. You approve a flat price first.',
+      'From 1950s basements to apartment closets, we fix water heaters in North College Hill for owners and landlords. Technicians are licensed, insured and drug-tested, the business has been family owned since 1993, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in North College Hill?',
@@ -46,7 +46,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my North College Hill water heater?',
-        a: 'Usually repair, when the tank is dry and a single part gave out. The house dates from the 1950s more often than not, but its heater could be much younger, so read the label. Once the tank body leaks, it’s a replacement. The owner or landlord gets both prices before deciding.',
+        a: 'Usually repair, when the tank is dry and a single part gave out. Age matters too, but the house dating from the 1950s more often than not says little about the heater, which could be much younger, so read the label first. Once the tank body leaks, it’s a replacement. Either way, the owner or landlord gets both prices before choosing.',
       },
       {
         q: 'Why does my North College Hill hot water run out or not come at all?',

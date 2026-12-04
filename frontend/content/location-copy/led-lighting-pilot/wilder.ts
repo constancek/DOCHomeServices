@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Wilder',
-        body: 'Lighting in Wilder is mostly a generation old, worn rather than antique, so moving to LED is about getting clearer, cheaper light instead of saving a failing fixture. The old bulbs turned most of their power into heat, while an LED sends current through a semiconductor and gets light directly, which means a smaller bill from Duke Energy Kentucky and far fewer bulbs bought. Swap in a known-good bulb and check the switch and breaker first. Then we look at each room, choose fixtures and where they sit, plan how they’re fed, install, test how bright the room reads and confirm code.',
+        body: 'Lighting in Wilder is mostly a generation old, worn rather than antique, so moving to LED is about getting clearer, cheaper light instead of saving a failing fixture. The old bulbs turned most of their power into heat, while an LED sends current through a semiconductor and gets light directly, which means a smaller bill from Duke Energy Kentucky and far fewer bulbs bought. If one fixture seems dim or dead, swap in a known-good bulb and check the switch and breaker before anything else. When a room needs more than that, we look at it, choose fixtures and where they sit, plan how they’re fed, install, test how bright the room reads and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Wilder',
-        body: 'Condo wiring comes with walls you share, so the first step is learning which panel and which run feed each light. An old dimmer built for incandescent loads is the usual reason fresh LEDs flutter or buzz, and a dimmer rated for LED cures it as a minor swap. Cabinet lighting and new recessed housings are the larger jobs, and an extra circuit means work at your own unit’s panel. Tired switches or fixtures come up to current code when we open them. The association may govern anything outside your door. We pull the permit where one is needed, and the wiring price waits for your yes.',
+        body: 'Condo wiring comes with walls you share, so the first step is learning which panel and which run feed each light. An old dimmer built for incandescent loads is the usual reason fresh LEDs flutter or buzz, and a dimmer rated for LED cures it as a minor swap. Cabinet lighting and new recessed housings are the larger jobs, and an extra circuit means work at your own unit’s panel. Whatever we open, tired switches or fixtures come up to current code. Anything outside your door may fall under the association’s rules. We pull the permit where one is needed, and the wiring price waits for your yes.',
       },
       {
         title: 'LED Color Temperature by Room in Wilder',
@@ -44,7 +44,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will LED lighting cost me in Wilder?',
-        a: 'Not much goes to the fixtures, which are inexpensive now. Most of the price is labour and wiring, such as cabinet feeds, new recessed housings, an added circuit or dimmers that have to go. Fixture count, lighting type and how complicated the unit is to work in set the flat rate we quote first. Qualifying homeowners can finance it.',
+        a: 'Not much goes to the fixtures, which are inexpensive now. Most of the price is labor and wiring, such as cabinet feeds, new recessed housings, an added circuit or dimmers that have to go. Fixture count, lighting type and how complicated the unit is to work in set the flat rate we quote first, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do my LEDs flutter on the dimmer that came with the condo?',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature fits each room of a condo in Wilder?',
-        a: 'Decide by what happens in the room. Bedrooms and the living area like warm light around 2700K. The kitchen and bath suit 3000K, and a high-CRI lamp keeps food looking right. Where an open plan shares one ceiling, separate dimmers let each part change. We help you choose before ordering.',
+        a: 'Decide by what happens in the room. Bedrooms and the living area, where people wind down, like warm light around 2700K. The kitchen and bath suit 3000K, and a high-CRI lamp in the kitchen keeps food looking right on the counter. Where an open plan shares one ceiling, separate dimmers let each part of it change with what you’re doing there. We help you choose before ordering.',
       },
     ],
   },

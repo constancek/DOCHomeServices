@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Most Addyston AC calls are in rentals, so the first question is who owns the equipment. Census figures put 61.1% of homes here as rented, and 41.1% heat with electricity, so many systems are heat pumps that run summer and winter. The housing mixes old company-town houses along Main Street with small apartment buildings. Most of the village is a National Register district, which on its own doesn’t mean design review. We find the fault and give the price before any work starts.',
+    'Most Addyston AC calls are in rentals, so the first question is who owns the equipment. Census figures put 61.1% of homes here as rented, and 41.1% heat with electricity, so many systems are heat pumps that run summer and winter. The housing mixes old company-town houses along Main Street with small apartment buildings. Owners sometimes ask whether that history limits a repair, and while most of the village is a National Register district, that listing on its own doesn’t mean design review. We find the fault and give the price before any work starts.',
   emergencyParagraph:
-    'Heat hits Addyston’s upper-floor apartments and the small prewar houses along Main Street hardest, and older residents first. Cincinnati sees about 21 days a year at 90 degrees or warmer, per the National Weather Service. Landlords and homeowners can have a technician on their heat pump or central air the same day for most calls, weekends too.',
+    'Heat hits the upper-floor apartments in Addyston and the small prewar houses along Main Street hardest, and older residents first. Cincinnati sees about 21 days a year at 90 degrees or warmer, per the National Weather Service, and when one of those days arrives with the cooling down, landlords and homeowners can have a technician on their heat pump or central air the same day for most calls, weekends too.',
   commonIntro:
     'Addyston fits prewar houses, homes from the 1960s to the 1990s, and apartment buildings into less than a square mile. These problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Addyston?',
-        body: 'Go by the age on the equipment label. A house built before 1930 might have a condenser only a few years old. A young system with one bad component gets repaired. An old one with a dead compressor gets replaced. Heat pumps, common in Addyston’s electric-heated homes, run year-round and wear out sooner than cooling-only units. We handle the permit on replacements. Most of the village sits in a National Register historic district, which by itself doesn’t mean design review, but we check with the village first anyway. A weakening system costs you before it fails, as longer run times push up your electric bill.',
+        body: 'Go by the age on the equipment label, because a house built before 1930 might have a condenser only a few years old. A young system with one bad component gets repaired, while an old one with a dead compressor gets replaced. Heat pumps, common in Addyston’s electric-heated homes, run year-round and wear out sooner than cooling-only units, so they reach that point earlier. When replacement is the answer, we handle the permit. Most of the village sits in a National Register historic district, which by itself doesn’t mean design review, but we check with the village first anyway. It also pays to act before a total breakdown, since a weakening system costs you before it fails, as longer run times push up your electric bill.',
       },
     ],
     whyTitle: 'Why Addyston Landlords and Residents Call Us',

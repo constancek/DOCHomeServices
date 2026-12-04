@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'In Silverton, the first question is usually who owns the heater. Census figures show 58.6% of homes here are rented, and close to half sit in buildings of three or more units, where a closet heater per apartment is common and only the landlord can approve a change. The houses date mostly from the 1940s and 1950s (median 1959), on narrow lots, so venting a wall unit means finding a clear side wall. We set the price with the owner before anything moves.',
   emergencyParagraph:
-    'Wet floor under the wall unit: shut the cold valve feeding it, then its gas or breaker. Smell gas: walk out, flip nothing, and phone the gas company from the sidewalk. CO detector sounding: clear the apartment. Elderly neighbors and small children need hot water back quickly; same day on most calls, weekends too.',
+    'If the floor is wet under the wall unit, shut the cold valve feeding it, then its gas or breaker. If you smell gas, walk out, flip nothing, and phone the gas company from the sidewalk, and when a CO detector sounds, clear the apartment. Elderly neighbors and small children need hot water back quickly, and most calls get same-day help, weekends too.',
   commonIntro:
     'For tenants and owners in Silverton, tankless calls tend to follow these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Silverton',
-        body: 'Instead of a tank kept hot all day, a tankless unit heats water at the moment someone turns on a tap, then shuts down. It hangs on the wall, which helps in a cramped apartment closet. Fit comes down to peak use in the unit, gas supply plus a vent route, or spare capacity in the panel for electric models. For a small apartment with one person and a working tank, a straight tank swap later is the better buy, and we say so. Owners can use financing, with an instant credit decision on approval and no prepayment penalties. We pull the permit where one is needed.',
+        body: 'Instead of a tank kept hot all day, a tankless unit heats water at the moment someone turns on a tap, then shuts down, and because it hangs on the wall, it helps in a cramped apartment closet. Fit comes down to peak use in the unit, gas supply plus a vent route, or spare capacity in the panel for electric models. For a small apartment with one person and a working tank, a straight tank swap later is the better buy, and we say so. Where tankless does fit, owners can use financing, with an instant credit decision on approval and no prepayment penalties, and we pull the permit where one is needed.',
       },
       {
         title: 'Tankless Water Heater Repair in Silverton, and When You Don’t Need It',
-        body: 'In a fourplex in Silverton, building maintenance can rule out the small causes. Is the handle on the gas pipe into the closet heater turned crossways? Is that apartment’s breaker off? A gas wall unit still needs its outlet live, so a GFCI tripped upstream or a block-wide outage stops it. The strainer where cold water enters can fill with grit; rinse it. A barely cracked tap may not start the burner, and a cool second between showers is ordinary. Codes that keep resetting, temperature seesawing, cutouts, flame faults, scale or a damp closet floor need us. Owners get a repair price beside a replacement price.',
+        body: 'In a fourplex in Silverton, building maintenance can rule out the small causes. Check that the handle on the gas pipe into the closet heater isn’t turned crossways and that the apartment’s breaker is on. A gas wall unit still needs its outlet live, so a GFCI tripped upstream or a block-wide outage stops it. The strainer where cold water enters can fill with grit, so rinse it. A barely cracked tap may not start the burner, and a cool second between showers is ordinary. Codes that keep resetting, temperature seesawing, cutouts, flame faults, scale or a damp closet floor need us, and owners get a repair price beside a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Silverton',

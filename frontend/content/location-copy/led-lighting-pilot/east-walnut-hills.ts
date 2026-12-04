@@ -35,11 +35,11 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in East Walnut Hills',
-        body: 'Dimmers come up first. Ones designed around filament bulbs expect a much bigger draw than LED lamps make, so they chatter or blink, and fitting an LED-rated model is a small, ordinary repair. Houses from before 1940 can also hide shallow boxes and tired fixture leads that want replacing. Ceiling cans and lights under the cabinets need their own cable, and a kitchen taking on lots of new light may need an added circuit. Inspection Bureau, Inc. (IBI) handles electrical permits for Cincinnati addresses, and we file for one when a job needs it. The wiring cost is yours to approve beforehand.',
+        body: 'Dimmers come up first. Ones designed around filament bulbs expect a much bigger draw than LED lamps make, so they chatter or blink, and fitting an LED-rated model is a small, ordinary repair. Houses from before 1940 can also hide shallow boxes and tired fixture leads that want replacing. Ceiling cans and lights under the cabinets need their own cable, and a kitchen taking on lots of new light may need an added circuit. Inspection Bureau, Inc. (IBI) handles electrical permits for Cincinnati addresses, and we file for one when a job needs it, with the wiring cost yours to approve beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in East Walnut Hills',
-        body: 'A mellow 2700K flatters oak trim and suits the parlors, dining rooms and bedrooms in these older houses. Kitchens and bathrooms look crisper at 3000K, and a high-CRI lamp above the counter keeps a salad from going grey. A dimmer helps in a big front room that hosts both dinner parties and quiet reading. We balance it so no corner sulks in shadow.',
+        body: 'A mellow 2700K flatters oak trim and suits the parlors, dining rooms and bedrooms in these older houses, while kitchens and bathrooms look crisper at 3000K, and a high-CRI lamp above the counter keeps a salad from going gray. In a big front room that hosts both dinner parties and quiet reading, a dimmer lets one set of lights do both jobs, and we balance the layout so no corner sulks in shadow.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for LED Lighting',

@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'In Montgomery, a sewer repair usually means a lateral nearing half a century underground. Census figures put the median house at 1976, and the 1970s alone account for about a third of the city’s housing, so plenty of these pipes are old enough for roots, settling and corrosion to have located every weak joint. With roughly nine in ten homes owner-occupied, buyers and sellers here frequently ask for the line to be scoped as well. You watch the recording and approve a written flat rate before excavation.',
   emergencyParagraph:
-    'Once a lateral breaks, sewage can well up through the lowest opening, usually a basement drain. Little children and anyone with lowered immunity should keep their distance, and the faucets should stay off until the pipe is clear again. In Montgomery, we get a licensed plumber to most sewer calls the same day, weekends included.',
+    'Once a lateral breaks, sewage can well up through the lowest opening, usually a basement drain. Little children and anyone with lowered immunity should keep their distance, and the faucets should stay off until the pipe is clear again, since water run upstairs ends up at that same drain. In Montgomery, we get a licensed plumber to most sewer calls the same day, weekends included.',
   commonIntro:
     'Where a house in Montgomery dates from the 1960s or 1970s, a tired main line tends to give itself away like this.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const montgomery: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Sewer Repair',
     whyParagraph:
-      'Ahead of any quote, a licensed plumber runs the scope, replays it with you and identifies which side of the property line holds the damage. The work follows local code and gets camera-verified at the end.',
+      'Ahead of any quote, a licensed plumber runs the scope, replays it with you and identifies which side of the property line holds the damage. The repair that follows meets local code, and a final camera pass verifies it at the end.',
     sharedFaqs: [
       {
         q: 'How can I tell the main sewer line is failing in Montgomery?',

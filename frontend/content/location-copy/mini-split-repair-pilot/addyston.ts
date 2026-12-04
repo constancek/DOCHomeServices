@@ -4,7 +4,7 @@ export const addyston: LocationServiceCopy = {
   localParagraph:
     'In Addyston, 61.1% of households rent, going by Census figures, so a broken ductless system here usually gets reported to a landlord before it reaches us. Many of the pre-1930 company houses on Main, Sekitan and Church Streets never had ductwork, and a wall unit upstairs was the fix someone chose later. Copper tubing then runs down the siding to an outside unit on a bracket or a slab in a narrow yard. You hear what failed and what the fix costs before our technician unscrews a single cover.',
   emergencyParagraph:
-    'The National Weather Service logs about 21 days a year at 90F or hotter, and a top-floor flat in Addyston with a silent wall unit turns stuffy by noon, worst for grandparents, infants and the sick. If it leaks down the plaster or trips the breaker twice, shut it off. We usually arrive that day, weekends too.',
+    'The National Weather Service logs about 21 days a year at 90F or hotter, and on those days a top-floor flat in Addyston with a silent wall unit turns stuffy by noon, worst for grandparents, infants and the sick. If the unit leaks down the plaster or trips the breaker twice, shut it off rather than keep resetting it. We usually arrive that day, weekends too.',
   commonIntro:
     'Of the ductless calls we take in Addyston, these four are the regulars.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Before paying for a visit in Addyston, try a handful of things. Weak remote batteries cause plenty of dead-looking units, and so does a remote set to fan when it ought to read cool, heat or dry. Peek at the panel and the pull-out disconnect on the siding for anything flipped off. Under the wall unit’s hinged face sit washable screens, which come clean under a tap. Brush leaves off the outside unit. If the power blinked, leave the circuit off briefly, then reset it. Leaks, frosted copper or a code that returns means we come out, quote the repair and test each unit once it’s fixed.',
+        body: 'Before paying for a visit in Addyston, a handful of checks can save you the call. Weak remote batteries cause plenty of dead-looking units, and so does a remote set to fan when it ought to read cool, heat or dry, so start there. If the remote is fine, peek at the panel and at the pull-out disconnect on the siding for anything flipped off. Airflow is the next thing to check, because washable screens sit under the wall unit’s hinged face and come clean under a tap, and the outside unit breathes better with the leaves brushed off. If the power blinked, leave the circuit off briefly, then reset it. Leaks, frosted copper or a code that returns after all that point to a real fault, and then we come out, quote the repair and test each unit once it’s fixed.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Addyston',
-        body: 'On the company houses in Addyston, the ductless system is often far younger than the walls it hangs on, and the system is what we judge. Fixable faults include a flare joint weeping refrigerant, a fan motor wearing out, a sensor reading wrong, a condensate pump that has clogged, and a coil caked with dirt. When the compressor has died, the indoor coil leaks, the board went out of production, or the same unit keeps failing, a new system is usually the better spend. You get both prices on paper. For a rented flat, the landlord picks.',
+        body: 'On the company houses in Addyston, the ductless system is often far younger than the walls it hangs on, and the system is what we judge. Fixable faults include a flare joint weeping refrigerant, a fan motor wearing out, a sensor reading wrong, a condensate pump that has clogged, and a coil caked with dirt. When the compressor has died, the indoor coil leaks, the board went out of production, or the same unit keeps failing, a new system is usually the better spend. You get both prices on paper, and in a rented flat, the landlord is the one who picks between them.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Addyston Choose Us for Mini-Split Repair',

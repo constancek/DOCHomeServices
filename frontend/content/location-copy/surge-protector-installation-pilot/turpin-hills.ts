@@ -31,11 +31,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Turpin Hills',
-        body: 'Good strips are all plenty of owners here need, and we’re happy to say so. If the electronics you’d mourn are a television and a desktop, a pair of quality strips covers them.The whole-home unit earns its place in a house with central air, a furnace, a newer kitchen full of boards and a finished basement crowded with devices, and strips stay behind the computer as backup. Watch how the problem shows itself. Lights that flicker or breakers that drop often may be a wiring or panel fault, which we check before recommending anything, and a strip that absorbed one big surge may have nothing left to give.',
+        body: 'Good strips are all plenty of owners here need, and we’re happy to say so. If the electronics you’d mourn are a television and a desktop, a pair of quality strips covers them. The whole-home unit earns its place in a house with central air, a furnace, a newer kitchen full of boards and a finished basement crowded with devices, and even there the strips stay behind the computer as backup. Before choosing either, watch how the problem shows itself. Lights that flicker or breakers that drop often may be a wiring or panel fault, which we check before recommending anything, and a strip that absorbed one big surge may have nothing left to give.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Turpin Hills',
-        body: 'The protector has to have a free position and a sound mounting spot, and a panel from the 1970s that has taken on a basement and a kitchen remodel may lack both. A crowded or failing panel is fixed first, through Electrical Panel Replacement, and you decide. Work follows code and the maker’s instructions. Turpin Hills sits in unincorporated Anderson Township, so Inspection Bureau, Inc. (IBI) handles electrical permits and inspections; we file and book the visit.',
+        body: 'The protector has to have a free position and a sound mounting spot, and a panel from the 1970s that has taken on a basement and a kitchen remodel may lack both. In that case the crowded or failing panel is fixed first, through Electrical Panel Replacement, and you decide whether to go ahead. The work follows code and the maker’s instructions, and because Turpin Hills sits in unincorporated Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, so we file and book the visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Surge Protection',

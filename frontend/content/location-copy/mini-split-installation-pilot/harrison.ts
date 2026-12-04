@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Harrison',
-        body: 'Single-zone covers most jobs in Harrison, a single wall head serving one room from its own condenser. Two or three rooms can run from one condenser as multi-zone. We size every head to that room’s heat load in a Cincinnati summer; a bonus room under the roof takes on more heat than a basement. A head too large shuts off early and leaves the air damp. Heads mount high, clear of furniture. The condenser sits on a level pad or a wall bracket, raised where the lot has flooded. The line set and drain exit through a small covered hole, and a dedicated circuit runs from the panel.',
+        body: 'Single-zone covers most jobs in Harrison, a single wall head serving one room from its own condenser, while two or three rooms can run from one condenser as multi-zone. We size every head to that room’s heat load in a Cincinnati summer, because a bonus room under the roof takes on more heat than a basement, and a head too large shuts off early and leaves the air damp. Heads mount high on the wall, clear of furniture. Outside, the condenser sits on a level pad or a wall bracket, raised where the lot has flooded. The line set and drain exit through a small covered hole, and a dedicated circuit runs from the panel to power it.',
       },
       {
         title: 'Financing a Mini-Split in Harrison',
-        body: 'A mini-split in Harrison can be financed rather than paid in one sum. You get a credit decision the minute you apply, and an early payoff brings no fee. Because the flat-rate price is approved before we start, the financed amount matches the quote to the dollar. Owners of rental townhomes or apartments in the city can finance several units together.',
+        body: 'A mini-split in Harrison can be financed rather than paid in one sum. You get a credit decision the minute you apply, and an early payoff brings no fee. The financed amount matches the quote to the dollar, because the flat-rate price is approved before we start. That same setup lets owners of rental townhomes or apartments in the city finance several units together.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Mini-Split Installation',

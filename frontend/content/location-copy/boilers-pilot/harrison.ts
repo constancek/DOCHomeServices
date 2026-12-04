@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Most Harrison houses are too young to have a boiler. Census figures put 42.4% of homes here at 2000 or newer, with just 6.6% dating to 1939 or before, so the typical Harrison home blows warm air through ducts. If yours has floor vents and a return grille, our furnace and heat pump crews handle it. Radiators turn up mainly in the town’s older houses, and when one of those boilers stops, we track down the cause and give you a price before any work.',
+    'Most houses in Harrison are too young to have a boiler. Census figures put 42.4% of homes here at 2000 or newer, with just 6.6% dating to 1939 or before, so the typical home in town blows warm air through ducts. If yours has floor vents and a return grille, our furnace and heat pump crews handle it. Radiators turn up mainly in the town’s older houses, and when one of those boilers stops, we track down the cause and give you a price before any work.',
   emergencyParagraph:
     'Harrison sees roughly 100 nights a year that drop to freezing or lower (NOAA normals for CVG), and a dead boiler on one of them hits babies, older relatives and sick family members first. Pipes on exterior walls can freeze if the cold lasts. Most no-heat calls here get a technician that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Start at the wall: the thermostat needs to be in heat mode and set warmer than the room. Next, the power switch beside the boiler should be up. A radiator with a chilly upper half is holding air; let it out with a radiator key. Then glance at the gauge, and on a hot water boiler, add water if the needle sits low. If that sorts it, you don’t need us. Phone us if the needle sinks again, water drips beneath the boiler, pipes hammer, or one zone won’t warm. Gas smell: walk out, touch no switches, and ring the gas company or 911 once outside.',
+        body: 'Start at the wall: the thermostat needs to be in heat mode and set warmer than the room. Next, the power switch beside the boiler should be up. A radiator with a chilly upper half is holding air, so let it out with a radiator key. Then glance at the gauge, and on a hot water boiler, add water if the needle sits low. If that sorts it, you don’t need us. Phone us if the needle sinks again, water drips beneath the boiler, pipes hammer, or one zone won’t warm. If you smell gas, walk out without touching any switches and ring the gas company or 911 once outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Harrison?',
-        body: 'Go by the boiler’s data plate, which lists the year it went in, rather than the age of the Harrison house. A worn pump, igniter, valve or expansion tank is a part swap, and the boiler keeps going. Once the heat exchanger or a cast-iron section starts leaking, or you are paying for a fix each winter, we write up a new boiler quote to sit beside the repair. For a good one, book a 60 to 90 minute fall service: we read pressure, test the expansion tank and safety controls, check burner and vent, look for weeps and bleed every radiator.',
+        body: 'Go by the boiler’s data plate, which lists the year it went in, rather than the age of the house in Harrison. A worn pump, igniter, valve or expansion tank is a part swap, and the boiler keeps going. Once the heat exchanger or a cast-iron section starts leaking, or you are paying for a fix each winter, we write up a new boiler quote to sit beside the repair. A boiler still in good shape is worth keeping that way with a 60 to 90 minute fall service: we read pressure, test the expansion tank and safety controls, check burner and vent, look for weeps and bleed every radiator.',
       },
     ],
     whyTitle: 'Why Harrison Homeowners Call Us',

@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Highland Heights',
-        body: 'A room usable only with every lamp on, or a kitchen where you prep food inside your own shadow, is where most of these jobs begin. Downlights help only with spacing planned in advance. Set wide apart, they leave dark gaps; set too close, they wash the room flat. In a smaller condo room, each light must land above the counter, the seating or a walkway. We go over the room and its ceiling, plan placement, pick housings, wire and mount the lights and test output. A fixture count gets recommended once we have seen the space.',
+        body: 'A room usable only with every lamp on, or a kitchen where you prep food inside your own shadow, is where most of these jobs begin. Downlights fix that only when the spacing is planned in advance, because set wide apart they leave dark gaps, and set too close they wash the room flat. A smaller condo room leaves even less margin, so each light must land above the counter, the seating or a walkway. Our visit starts with the room and its ceiling, and from there we plan placement, pick housings, wire and mount the lights and test their output. We recommend a fixture count only once we have seen the space, since the right number depends on what we find there.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Highland Heights',
@@ -35,12 +35,12 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Highland Heights',
-        body: 'LED downlights work well in compact rooms where hanging fixtures would feel cramped. Condo kitchens get level light along their counters. Above a shower, a damp-rated fixture copes with steam. Finished basements gain a bright, tidy ceiling, and cabinets can take accent light. These fixtures run many years on less electricity than old bulbs, so owners and landlords change bulbs far less often.',
+        body: 'LED downlights work well in compact rooms where hanging fixtures would feel cramped. In a condo kitchen they lay level light along the counters, and above a shower a damp-rated fixture copes with the steam. A finished basement gains a bright, tidy ceiling, and cabinets can take accent light of their own. Because these fixtures run many years on less electricity than old bulbs, owners and landlords change bulbs far less often.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians check what is over your ceiling, whether a neighbor shares it and what the circuit can handle before cutting. Lights get spaced evenly, wired to code and priced before work begins.',
+      'Before cutting, our licensed electricians check what is over your ceiling, whether a neighbor shares it and what the circuit can handle. With that settled, the lights get spaced evenly, wired to code and priced before work begins.',
     sharedFaqs: [
       {
         q: 'How much does recessed lighting run for a home in Highland Heights?',

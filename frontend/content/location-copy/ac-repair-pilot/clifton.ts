@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Clifton AC repairs split between older houses and apartment buildings, and the two work differently. Census figures put 62.2% of homes at 1939 or earlier. In those houses, central air usually rides on a basement gas furnace and was added long after the house went up. In apartment buildings, most units are rented, so a tenant reports the fault and the owner approves the work. Either way, you see the cause and its price before any tool comes out.',
+    'AC repairs in Clifton split between older houses and apartment buildings, and the two work differently. Census figures put 62.2% of homes at 1939 or earlier, and in those houses central air usually rides on a basement gas furnace, added long after the house went up. In apartment buildings, most units are rented, so a tenant reports the fault and the owner approves the work. Either way, you see the cause and its price before any tool comes out.',
   emergencyParagraph:
-    'Most Clifton homes are rented, so a failure often leaves someone in a hot unit they don’t control. A typical year brings 21 days at or above 90 degrees, per the National Weather Service. We handle central air and heat pumps alike, and most calls are answered the same day, weekends too.',
+    'Most Clifton homes are rented, so a failure often leaves someone in a hot unit they don’t control, and a typical year brings 21 days at or above 90 degrees, per the National Weather Service, to make that wait hard. We handle central air and heat pumps alike, and most calls are answered the same day, weekends too.',
   commonIntro:
     'Clifton mixes century-old detached houses with large apartment buildings, and the faults track the type of building. The four we see most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Clifton?',
-        body: 'Very few Clifton homes date from 2000 or later, so nearly every system here was fitted into an older building. Check the year printed on the condenser. A system younger than about 12 years with a single failed part, a capacitor or contactor for example, is worth repairing. Older than that with a dead compressor, replacement usually wins, and inside city limits it needs a mechanical permit from Buildings & Inspections. On a sloped lot, the new pad must be set level so the condenser doesn’t tilt again. Until then, a matted outdoor coil or slow leak adds to what you pay Duke Energy Ohio.',
+        body: 'Very few Clifton homes date from 2000 or later, so nearly every system here was fitted into an older building, and the unit\'s own age is the first thing to check. Look for the year printed on the condenser. A system younger than about 12 years with a single failed part, a capacitor or contactor for example, is worth repairing. Older than that with a dead compressor, replacement usually wins, and inside city limits it needs a mechanical permit from Buildings & Inspections. On a sloped lot, the new pad must be set level so the condenser doesn’t tilt again. Whichever way you decide, waiting has its own cost, because a matted outdoor coil or slow leak keeps adding to what you pay Duke Energy Ohio until it\'s dealt with.',
       },
     ],
     whyTitle: 'Why Clifton Owners and Renters Call Us',

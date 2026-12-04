@@ -27,11 +27,11 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in CUF',
-        body: 'Landlords around Fairview mostly want one thing from LED, which is fewer tenant texts about a dead bulb. A diode emits light from a chip the instant current crosses it, with no filament to bake, so the fixture stays cool and the lamp outlives several leases. Corridor and porch lights burning through the night are where the electric savings show up. Our visit goes room by room. We note how each space gets used, propose fixtures and spacing, sketch the connections, mount and wire everything, check brightness at night and verify code. Swap in a known-good bulb and look at the breaker before calling about one dark fixture.',
+        body: 'Landlords around Fairview mostly want one thing from LED, which is fewer tenant texts about a dead bulb. A diode emits light from a chip the instant current crosses it, with no filament to bake, so the fixture stays cool and the lamp outlives several leases. Corridor and porch lights burning through the night are where the electric savings show up. Our visit goes room by room: we note how each space gets used, propose fixtures and spacing, sketch the connections, mount and wire everything, check brightness at night and verify code. For one dark fixture, though, swap in a known-good bulb and look at the breaker before calling, since that may be all it needs.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in CUF',
-        body: 'Rotary and slide dimmers in Clifton Heights houses were sized for the heavy pull of filament bulbs, and a ceiling full of LEDs barely registers on them, which is why the lamps strobe or the plate hums. Changing to an LED-rated dimmer cures it quickly. Pre-1940 houses can also surface cloth-wrapped fixture leads, cracked switch yokes or a tired run back to the panel, and anything we open gets brought to today’s code. Under-cabinet strips and recessed cans each count as wiring work. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati. We file one where required and quote the wiring beforehand.',
+        body: 'Rotary and slide dimmers in Clifton Heights houses were sized for the heavy pull of filament bulbs, and a ceiling full of LEDs barely registers on them, which is why the lamps strobe or the plate hums. Changing to an LED-rated dimmer cures it quickly. Pre-1940 houses can also surface cloth-wrapped fixture leads, cracked switch yokes or a tired run back to the panel, and anything we open gets brought to today’s code. Under-cabinet strips and recessed cans each count as wiring work too, which can bring a permit into it: Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we file one where required and quote the wiring beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in CUF',
@@ -40,11 +40,11 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for LED Lighting',
     whyParagraph:
-      'Our licensed electricians open up suspect dimmers and boxes before quoting, replace filament-era controls with LED-rated ones and run recessed or cabinet lighting to code. Landlords see one flat figure per building, settled up front.',
+      'Our licensed electricians open up suspect dimmers and boxes before quoting, so the price reflects what is actually in the wall. They replace filament-era controls with LED-rated ones and run recessed or cabinet lighting to code, and landlords see one flat figure per building, settled up front.',
     sharedFaqs: [
       {
         q: 'How is LED lighting work priced in CUF?',
-        a: 'A modern LED fixture is a modest purchase, so the quote mostly reflects our time and whatever wiring the building needs, such as cans, a cabinet strip, a fresh circuit or new dimmers. Fixture count, how hard the walls and ceilings are to work in and the style of LED decide the flat figure, given beforehand. Qualifying homeowners may finance.',
+        a: 'A modern LED fixture is a modest purchase, so for a job in CUF, the quote mostly reflects our time and whatever wiring the building needs, such as cans, a cabinet strip, a fresh circuit or new dimmers. Fixture count, how hard the walls and ceilings are to work in and the style of LED decide the flat figure, which you get beforehand. Qualifying homeowners may finance the job if they’d rather spread that figure out.',
       },
       {
         q: 'Why do LED bulbs flicker on the old dimmers in my building?',

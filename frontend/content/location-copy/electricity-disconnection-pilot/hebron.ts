@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'In Hebron, a fallen limb, a car backing into the meter or new work that flunked inspection is often what gets a service cut. The meter stays out until a licensed electrician repairs the homeowner’s equipment and, usually, an inspector passes the work. Census figures show half the homes built in 2002 or later, nearly all detached and owner-lived, so tired old equipment is less often to blame. Our written price follows the diagnosis.',
   emergencyParagraph:
-    'With the meter out, a subdivision house loses its heat pump or furnace, its cooling and its sump pump together, and the cost builds. Give a sagging meter box plenty of room. Report a line on the ground to 911, then to whichever utility serves your street. Most calls get an electrician the same day, weekends too.',
+    'With the meter out, a subdivision house loses its heat pump or furnace, its cooling and its sump pump together, and the cost builds with every hour. While you wait, give a sagging meter box plenty of room, and report a line on the ground to 911, then to whichever utility serves your street. Most calls get an electrician the same day, weekends too.',
   commonIntro:
     'Between the subdivisions off I-275 and the older homes around Hebron, these are the causes that usually lead to a cut service:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Hebron',
-        body: 'Around Hebron, tags on newer houses often follow a failed inspection or basement work nobody permitted, and storm damage can leave a panel or conductors unsafe enough to earn one too. While a tag is up, the meter stays out. Tidying the visible damage won’t lift it, since a licensed electrician has to correct the cause and an inspector has to pass the job first. Save the tag or hanger, where the reason is printed. Leave any pulled or locked meter alone. Kentucky treats tampering with utility metering as a criminal offence, and it drives power into equipment already ruled out.',
+        body: 'Around Hebron, tags on newer houses often follow a failed inspection or basement work nobody permitted, and storm damage can leave a panel or conductors unsafe enough to earn one too. While a tag is up, the meter stays out. Tidying the visible damage won’t lift it, since a licensed electrician has to correct the cause and an inspector has to pass the job first. Save the tag or hanger, because the reason is printed there. Leave any pulled or locked meter alone: Kentucky treats tampering with utility metering as a criminal offense, and it would drive power into equipment already ruled out.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Hebron',
-        body: 'Houses here are mostly too young for a worn-out service, but one left empty through a long sale, or an older home from before the subdivisions, gets extra care before reconnection. A quick inspection clears some, others need a replacement panel, and you hear which after we look. Rebuilding the original setup costs about what a properly sized modern service does in labour, permit and inspection, so both get priced.',
+        body: 'Houses here are mostly too young for a worn-out service, but one left empty through a long sale, or an older home from before the subdivisions, gets extra care before reconnection. A quick inspection clears some, others need a replacement panel, and you hear which after we look. Where a rebuild is needed, putting back the original setup costs about what a properly sized modern service does in labor, permit and inspection, so we price both.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Disconnection Repair',
@@ -50,11 +50,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'How soon will a house in Hebron have power again?',
-        a: 'Our repair is often done the same working day. The inspector’s calendar sets the remainder of the wait. Putting the request in on the day you book, rather than after, shortens the outage more than anything else.',
+        a: 'Our repair is often done the same working day, and after that the inspector’s calendar sets the remainder of the wait. So putting the request in on the day you book, rather than after, shortens the outage more than anything else.',
       },
       {
         q: 'Can I reconnect the meter myself in Hebron?',
-        a: 'No. Kentucky counts tampering with a utility meter or its lock as a criminal offence, and neither belongs to you. Damage or a fault caused the cut, so restoring power ahead of the repair and inspection sends current into equipment that has already failed.',
+        a: 'No. Kentucky counts tampering with a utility meter or its lock as a criminal offense, and neither belongs to you. It is unsafe as well, because damage or a fault caused the cut, so restoring power ahead of the repair and inspection sends current into equipment that has already failed.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Mount Healthy',
-        body: 'Here the case for a repipe comes down to money. Once galvanized has rusted thin from one end of the house to the other, each repair seals a single pinhole while the next is already forming nearby. Running new PEX or copper through the house ends that spending, and steady pressure returns to the far bathroom and the kitchen at the same time. The rusty tint leaves with the old pipe. Landlords field fewer tenant calls, and sellers can point to a supply system built to last, which adds value.',
+        body: 'Here the case for a repipe comes down to money. Once galvanized has rusted thin from one end of the house to the other, each repair seals a single pinhole while the next is already forming nearby. Running new PEX or copper through the house ends that spending, and steady pressure returns to the far bathroom and the kitchen at the same time, while the rusty tint leaves with the old pipe. The gains reach past daily use as well: landlords field fewer tenant calls, and sellers can point to a supply system built to last, which adds value.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mount Healthy',
@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Mount Healthy',
-        body: 'Owners and tenants both stay in the house. We swap pipe one room at a time, the water stays on apart from brief shutoffs while new lines connect, and nobody is surprised by a dry tap because we warn you first. A repipe takes a few days to a week depending on home size. Every evening we leave the work area cleaned up.',
+        body: 'Owners and tenants both stay in the house during a repipe, which takes a few days to a week depending on home size. We swap pipe one room at a time, and the water stays on apart from brief shutoffs while new lines connect; nobody is surprised by a dry tap because we warn you first. Every evening we leave the work area cleaned up, so the house stays livable until the last line is in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'How much would a repipe run for a home in Mount Healthy?',
-        a: 'That comes down to the home’s size, how many fixtures it has and your choice of PEX or copper. We inspect before we put a number on it, so there’s no phone quote, and work begins only once you approve the written estimate. Financing is available.',
+        a: 'That comes down to the home’s size, how many fixtures it has and your choice of PEX or copper, and none of those can be judged over the phone. So we inspect before we put a number on it, and work begins only once you approve the written estimate. If the total is more than you want to pay at once, financing is available.',
       },
     ],
   },

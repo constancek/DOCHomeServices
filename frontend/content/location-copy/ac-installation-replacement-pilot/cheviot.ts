@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'A house in Cheviot was probably standing for decades before it got central air. The median one dates from 1946, and 44.9% were finished by 1939, by Census count. That usually means ductwork threaded later through closets and knee walls, an air handler tucked into the attic, and a condenser parked on a slim strip beside the driveway. Some never got ducts. Two-family homes and apartment blocks belong to owners who make the call. Your price is fixed before we lift a tool, and a cheaper repair gets mentioned first.',
+    'A house in Cheviot was probably standing for decades before it got central air. The median one dates from 1946, and 44.9% were finished by 1939, by Census count. That usually means ductwork threaded later through closets and knee walls, an air handler tucked into the attic, and a condenser parked on a slim strip beside the driveway, while some houses never got ducts at all. Two-family homes and apartment blocks belong to owners, and they are the ones who make the call. Your price is fixed before we lift a tool, and a cheaper repair gets mentioned first.',
   emergencyParagraph:
-    'On roughly 21 afternoons each summer the airport thermometer hits 90F or more, by National Weather Service records, and upstairs rooms soak it up. Grandparents, infants and anybody sick or struggling to breathe should go somewhere cool first. Should a breaker keep tripping, stop resetting it. If we have a matching unit, we usually swap it that day, weekends too.',
+    'On roughly 21 afternoons each summer the airport thermometer hits 90F or more, by National Weather Service records, and upstairs rooms soak up that heat. When the AC quits on one of those days, grandparents, infants and anybody sick or struggling to breathe should go somewhere cool first. Should a breaker keep tripping, stop resetting it and leave it off. If we have a matching unit, we usually swap it that day, weekends too.',
   commonIntro:
     'Almost nothing in Cheviot was built after 1980, so when an AC gives out like this, a new unit is usually the honest answer:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Cheviot, and When a Repair Will Do',
-        body: 'Base the decision on the equipment in your yard. If a fairly recent system just needs a capacitor, contactor or condenser fan motor, or one fitting has a slow leak, fixing it costs far less, and we’ll tell you that up front. Replacement earns its money when the compressor is finished, refrigerant is escaping through the coil, service calls keep piling up, or the manufacturer stopped making the part. Upstairs rooms that never come down to temperature, after all that, are another reason. Plenty of owners also prefer to change it in April instead of waiting for a midsummer failure. Both figures go on paper.',
+        body: 'Base the decision on the equipment in your yard. If a fairly recent system just needs a capacitor, contactor or condenser fan motor, or one fitting has a slow leak, fixing it costs far less, and we’ll tell you that up front. Replacement earns its money when the compressor is finished, refrigerant is escaping through the coil, service calls keep piling up, or the manufacturer stopped making the part. Upstairs rooms that never come down to temperature, after all that, add another reason. Timing matters as well, and plenty of owners prefer to change the system in April instead of waiting for a midsummer failure. Whichever way it leans, both figures go on paper.',
       },
       {
         title: 'Choosing the Right New AC in Cheviot',
@@ -46,7 +46,7 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace central air in Cheviot?',
-        a: 'Several things move the number, including capacity, the kind of equipment, how much duct repair the house needs, wiring, and whether we can reach the attic easily. Putting cooling into a house that has never had it runs higher than a swap. You see one flat figure before we begin, and financing is offered.',
+        a: 'Several things move the number, including capacity, the kind of equipment, how much duct repair the house needs, wiring, and whether we can reach the attic easily. Putting cooling into a house that has never had it runs higher than a swap, since there is no existing system to build on. Whatever the mix, you see one flat figure before we begin, and financing is offered.',
       },
       {
         q: 'Is my current air conditioner worth fixing, or should it go?',

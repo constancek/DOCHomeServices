@@ -12,7 +12,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'My rental in Fort Mitchell runs out of hot water early. Can I book a flush?',
-      a: 'Tell your landlord in writing; the tank is theirs, and they schedule the service. Short hot water often comes from sediment, which a flush helps, but the owner has to arrange it. We service water heaters, not leases. No hot water at all is a repair your landlord should call in.',
+      a: 'Tell your landlord in writing, because the tank is theirs and they schedule the service. Hot water that runs out early often comes from sediment, which a flush helps, but the owner has to arrange it since we service water heaters, not leases. If there’s no hot water at all, that’s a repair your landlord should call in.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For landlords in Fort Mitchell, this is the visit that pays best: every unit in one go, problems caught before a tenant rings. Homeowners get the same value from a heater that works but has no flush on record, a house bought without paperwork, or a tank whose crackling started this season. Where it’s wasted: a tank weeping from its shell, which a flush can’t mend, so it’s a replacement. Rusty hot water, or a heater clearly nearing its end, gets an honest nudge from us to save toward a new one. Yearly is the usual advice.',
+        body: 'For landlords in Fort Mitchell, this is the visit that pays best, with every unit done in one go and problems caught before a tenant rings. Homeowners get the same value from a heater that works but has no flush on record, a house bought without paperwork, or a tank whose crackling started this season, and for all of them yearly is the usual advice. The visit is wasted on a tank weeping from its shell, which a flush can’t mend, so that one is a replacement. Rusty hot water, or a heater clearly nearing its end, gets an honest nudge from us to save toward a new one.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Fort Mitchell',
@@ -40,7 +40,7 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Book Water Heater Maintenance With Us',
     whyParagraph:
-      'We service basement tanks in older houses and closet heaters across apartment buildings in Fort Mitchell. Licensed and insured technicians who pass background checks and drug tests, flat rates you approve first, family owned since 1993.',
+      'We service basement tanks in older houses and closet heaters across apartment buildings in Fort Mitchell. Our technicians are licensed and insured and pass background checks and drug tests, every flat rate is approved by you first, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Fort Mitchell?',

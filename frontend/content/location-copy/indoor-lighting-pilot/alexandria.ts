@@ -12,7 +12,7 @@ export const alexandria: LocationServiceCopy = {
     },
     {
       q: 'Who takes electrical permits for lighting jobs in Alexandria?',
-      a: 'Yes, Alexandria takes electrical permit applications through the city itself. Hanging a fixture on an existing box is routine work, while running a new circuit or new wiring usually calls for a permit. We file it where one is needed, so the paperwork stays off your plate.',
+      a: 'Alexandria takes electrical permit applications through the city itself. Hanging a fixture on an existing box is routine work, while running a new circuit or new wiring usually calls for a permit. Where one is needed, we file it with the city, so the paperwork stays off your plate.',
     },
     {
       q: 'What lighting works best in a finished basement in Alexandria?',
@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Alexandria',
-        body: 'Start with the kitchen, because that’s where poor light shows first. Recessed lights tucked over the worktops, plus pendants above an island, put brightness on the cutting board instead of the floor. In the great room we lay down a gentle overall wash, then add accent light for the fireplace wall or built-ins. Bedrooms get calmer fixtures, bathrooms get light at face height, and the lower level gets light that reaches the back walls. Mapping every room at once keeps the styles in step. When something goes dark, a fresh bulb, the wall switch and the breaker panel are worth checking first.',
+        body: 'Start with the kitchen, because that’s where poor light shows first. Recessed lights tucked over the worktops, plus pendants above an island, put brightness on the cutting board instead of the floor. In the great room we lay down a gentle overall wash, then add accent light for the fireplace wall or built-ins. Bedrooms get calmer fixtures, bathrooms get light at face height, and the lower level gets light that reaches the back walls. Mapping every room at once keeps the styles in step. The same walk-through is a good time to rule out simple failures, so when something has gone dark, a fresh bulb, the wall switch and the breaker panel are worth checking first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Alexandria',
-        body: 'Few houses in Alexandria are truly old, yet the ones from the sixties and seventies can still hide a ceiling box with no ground, which restricts what may hang from it. Neutrals are the bigger surprise. Switch boxes in houses of almost any age can lack one, and many smart switches refuse to work without it. Each issue has a plain fix that’s easier to plan before fixtures are ordered. We ask how the room gets used, lay out the wiring, install and then test. A room needing its own circuit gets that cost spelled out up front, and every connection satisfies the current electrical code.',
+        body: 'Few houses in Alexandria are truly old, yet the ones from the sixties and seventies can still hide a ceiling box with no ground, which restricts what may hang from it. Neutrals are the bigger surprise, because switch boxes in houses of almost any age can lack one, and many smart switches refuse to work without it. Each issue has a plain fix, and it is easier to plan before fixtures are ordered. Our work starts with how the room gets used, then we lay out the wiring, install and test. A room needing its own circuit gets that cost spelled out up front, and every connection satisfies the current electrical code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Alexandria',

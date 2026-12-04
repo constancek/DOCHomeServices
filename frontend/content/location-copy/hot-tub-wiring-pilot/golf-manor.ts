@@ -35,11 +35,11 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Golf Manor',
-        body: 'Golf Manor has plenty of capable weekend fixers, and we still say no to this one. Spa wiring touches the panel, adds a GFCI-protected circuit just for the tub, puts a shutoff outdoors, bonds the metal and ends with an inspector’s visit. The code leans hardest on exactly this pairing of water and 240 volts. Get a step wrong and the breaker won’t hold, a pump, heater or control board cooks, or a bather gets shocked. We bring breakers sized right, load math that checks out, a GFCI that genuinely trips when it should, hot and neutral kept separate and tight grounds.',
+        body: 'Golf Manor has plenty of capable weekend fixers, and we still say no to this one. Spa wiring touches the panel, adds a GFCI-protected circuit just for the tub, puts a shutoff outdoors, bonds the metal and ends with an inspector’s visit, and the code leans hardest on exactly this pairing of water and 240 volts. Get a step wrong and the breaker won’t hold, a pump, heater or control board cooks, or a bather gets shocked. Every part of our work is aimed at keeping that from happening, so we bring breakers sized right, load math that checks out, a GFCI that genuinely trips when it should, hot and neutral kept separate and tight grounds.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Golf Manor',
-        body: 'Patios and small back decks near the house are where most tubs land in Golf Manor. Conduit and fittings rated for outdoor use carry the line, so rain, sleet and January freezes stay out of it. From the shutoff you have a clear view of the tub, while keeping a sensible gap from it. Rails, ladders and frames get bonded together, and an inspector signs off before the first soak.',
+        body: 'Patios and small back decks near the house are where most tubs land in Golf Manor, so the line has to cross open ground to reach them. Conduit and fittings rated for outdoor use carry it, keeping rain, sleet and January freezes out. The shutoff sits where you have a clear view of the tub while keeping a sensible gap from it, rails, ladders and frames get bonded together, and an inspector signs off before the first soak.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Hot Tub Wiring',

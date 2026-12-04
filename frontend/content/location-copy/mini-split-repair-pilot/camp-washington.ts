@@ -29,7 +29,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A tenant can rule out a few things before reporting the unit. Swap the remote’s batteries and set it to cooling rather than fan, since fan alone just moves warm air around. If you can reach the panel, check the unit’s breaker. Unclip the front of the indoor unit, take the filter mesh to the sink, rinse it and let it dry before refitting it. After a power cut, flip that breaker off, wait, and flip it on. A cool room means you’re set. Water from the unit, ice on the lines, a code that won’t clear or air as warm as the hallway goes to the landlord.',
+        body: 'A tenant can rule out a few things before reporting the unit. Swap the remote’s batteries and set it to cooling rather than fan, since fan alone just moves warm air around. If you can reach the panel, check the unit’s breaker, and after a power cut, flip that breaker off, wait, and flip it on. Then unclip the front of the indoor unit, take the filter mesh to the sink, rinse it and let it dry before refitting it. If the room cools after that, there’s nothing to report. Water from the unit, ice on the lines, a code that won’t clear or air as warm as the hallway goes to the landlord.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Camp Washington',
@@ -50,7 +50,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'Why is the mini-split in my apartment dripping or blowing warm?',
-        a: 'Dripping usually means the condensate line is clogged with gunk, or a filter got so dirty the coil iced and then thawed. Warm air can be the remote stuck on fan, packed filters, or a failed part or refrigerant leak. Ice on the lines means switch it off and tell your landlord.',
+        a: 'Dripping usually means the condensate line is clogged with gunk, or a filter got so dirty the coil iced and then thawed. Warm air has a longer list: the remote stuck on fan, packed filters, a failed part or a refrigerant leak. If you see ice on the lines, switch it off and tell your landlord, who books the repair.',
       },
     ],
   },

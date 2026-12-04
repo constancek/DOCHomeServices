@@ -27,15 +27,15 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in North Bend',
-        body: 'Patchy light across a countertop is the complaint we hear most from homeowners here. A single central fixture brightens the floor and leaves the cook in shade. Placement planned around your routine fixes it. Cans spread too far apart leave murky strips, and a crowded grid flattens every surface. We tour the room, read the joists, mark positions, pick housings, pull cable, mount each light and test it. You also get our recommendation on fixture count for balanced coverage. If a light already there seems dim, a fresh bulb and a look at the switch and breaker are worth doing.',
+        body: 'Patchy light across a countertop is the complaint we hear most from homeowners here. A single central fixture brightens the floor and leaves the cook working in shade. Placement planned around your routine fixes it, and spacing is where most layouts go wrong: cans spread too far apart leave murky strips, and a crowded grid flattens every surface. We tour the room, read the joists, mark positions, pick housings, pull cable, mount each light and test it, and along the way you get our recommendation on fixture count for balanced coverage. If a light already there seems dim, a fresh bulb and a look at the switch and breaker are worth doing first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in North Bend',
-        body: 'Above most upper-floor ceilings in the newer subdivisions sits attic insulation, so the housings we mount there are made to rest against it. Ceilings between townhouse units, or over an attached garage, may carry a fire rating, and those get a method agreed before anyone cuts. More cans usually means a dedicated circuit, or at least a calculation of the present load. Wiring already in place stays protected while fresh cable goes through. Exposed framing during a renovation speeds things up. A finished, painted ceiling takes patient access, and we pull the permit where one is needed.',
+        body: 'Above most upper-floor ceilings in the newer subdivisions sits attic insulation, so the housings we mount there are made to rest against it. Ceilings between townhouse units, or over an attached garage, may carry a fire rating, and those get a method agreed before anyone cuts. Adding more cans usually means a dedicated circuit, or at least a calculation of the present load, and wiring already in place stays protected while the fresh cable goes through. Exposed framing during a renovation speeds all of this up, while a finished, painted ceiling takes patient access. Either way, we pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in North Bend',
-        body: 'LED cans keep shining for many years and use a fraction of the electricity older bulbs did. In an open kitchen they keep the island and counters crisp for cooking. A bathroom gets a trim designed for steam. A basement family room brightens without anything hanging low, and a small spot can highlight a hutch, a bar or framed art. Hallways and stairs get light that doesn’t glare.',
+        body: 'LED cans keep shining for many years and use a fraction of the electricity older bulbs did, and the trim can be matched to each room. In an open kitchen they keep the island and counters crisp for cooking, while a bathroom gets a trim designed for steam. A basement family room brightens without anything hanging low, and a small spot can highlight a hutch, a bar or framed art. Hallways and stairs get light that doesn’t glare.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is recessed lighting priced in North Bend?',
-        a: 'After the layout is mapped, we quote a single flat figure. Three things move it, namely how many fixtures the space wants, how we get above the drywall and the cable that has to run. Ceilings open mid-renovation cost less. Qualifying homeowners can finance the job.',
+        a: 'We quote a single flat figure once the layout is mapped. Three things move it, namely how many fixtures the space wants, how we get above the drywall and the cable that has to run. Ceilings already open mid-renovation cost less, because the access work is done before we arrive. Qualifying homeowners can finance the job.',
       },
       {
         q: 'Can you install recessed lights near a shower?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'For a house in Park Hills, getting power back follows one order. Our licensed electrician repairs whatever on the owner’s side caused the cut, an inspector usually has to pass it, and only then will the utility reset the meter. The city grew from 1926 beside Devou Park, and Census figures put its median home at 1953. Houses from those early decades can still hold a first-generation panel; the fifth built since 2000 tend to lose service to a fallen limb or a failed inspection. Diagnosis comes before quoting.',
+    'For a house in Park Hills, getting power back follows one order. Our licensed electrician repairs whatever on the owner’s side caused the cut, an inspector usually has to pass it, and only then will the utility reset the meter. What caused the cut often tracks the age of the house. The city grew from 1926 beside Devou Park, and Census figures put its median home at 1953, so houses from those early decades can still hold a first-generation panel, while the fifth built since 2000 tend to lose service to a fallen limb or a failed inspection. Diagnosis comes before quoting.',
   emergencyParagraph:
-    'A dead service on these hillside streets means a cold or overheated house and a sump pump that has quit, which costs more daily. Keep away from a dangling meter box. Downed wires are a job for 911 and Duke Energy Kentucky first. We usually get an electrician out the same day, Saturday and Sunday included.',
+    'A dead service on these hillside streets in Park Hills means a cold or overheated house and a sump pump that has quit, and each day costs more. While you wait, keep away from a dangling meter box, and leave downed wires to 911 and Duke Energy Kentucky first. We usually get an electrician out the same day, Saturday and Sunday included.',
   commonIntro:
     'Above Covington, on the older lanes and in the bigger buildings alike, these are what get a service cut in Park Hills:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Park Hills',
-        body: 'The house has been dark since the cut, so we start the diagnosis at the top of the service. We climb to the weatherhead, check the mast and its roof seal, follow the entrance cable into the meter base, open the panel, then find the ground rod and bonding jumpers. Those findings set the scope and the permit we file, and the inspection request goes in on the day you sign. Any bonding or grounding the inspector would write up gets put right in the same visit. Once the meter is back, breakers go on one by one, each labelled, and anything that needs watching is written down.',
+        body: 'The house has been dark since the cut, so we start the diagnosis at the top of the service. We climb to the weatherhead, check the mast and its roof seal, follow the entrance cable into the meter base, open the panel, then find the ground rod and bonding jumpers. Those findings set the scope and the permit we file, and the inspection request goes in on the day you sign. Any bonding or grounding the inspector would write up gets put right in the same visit. Once the meter is back, breakers go on one by one, each labeled, and anything that needs watching is written down.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Park Hills',

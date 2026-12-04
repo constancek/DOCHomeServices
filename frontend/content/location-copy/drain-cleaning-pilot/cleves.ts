@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Two generations of plumbing sit side by side in Cleves. Roughly one house in four predates 1940 and drains through cast iron and an aging lateral, while the village’s median home, from 1972 by Census figures, more often stops up at the kitchen sink or the shower. Better than eight in ten homes are detached houses, mostly lived in by their owners, and the sewer they empty into is run by the Metropolitan Sewer District. Our price is settled with you before any cable turns.',
   emergencyParagraph:
-    'Once sewage starts rising through the floor drain or into the tub, a basement in Cleves is unsafe for toddlers and for anybody fighting off illness, and wet drywall gets worse by the hour. Hold off on flushing and keep the washer idle. Most backups in the village are open again before evening, Saturdays and Sundays included.',
+    'Once sewage starts rising through the floor drain or into the tub, a basement in Cleves is unsafe for toddlers and for anybody fighting off illness, and wet drywall gets worse by the hour. Every flush or load of laundry pushes more water toward that backup, so hold off on flushing and keep the washer idle until the line is open. Most backups in the village are open again before evening, Saturdays and Sundays included.',
   commonIntro:
     'Between the Great Miami and the Ohio, these are the drain troubles owners in Cleves tend to call about:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Cleves',
-        body: 'The kitchen sink earns more of our visits to Cleves than any other fixture, thanks to bacon fat, coffee grounds and whatever the disposal grinds. Showers come second, where long hair ropes together with soap film just past the strainer. A toilet can choke on its own or simply be the first to show that the main is narrowing. When tub, toilet and laundry standpipe slow down as a group, look to that main, the one pipe carrying everything to the street. Lifting the strainer and working a plunger make sense on a single drain. We scrape the line bare, so it runs wide open and stays that way longer.',
+        body: 'The kitchen sink earns more of our visits to Cleves than any other fixture, thanks to bacon fat, coffee grounds and whatever the disposal grinds. Showers come second, where long hair ropes together with soap film just past the strainer. A toilet can choke on its own or simply be the first to show that the main is narrowing. When tub, toilet and laundry standpipe slow down as a group, look to that main, the one pipe carrying everything to the street. Lifting the strainer and working a plunger make sense on a single drain, but they won’t reach a narrowing main. We scrape the line bare, so it runs wide open and stays that way longer.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Cleves',

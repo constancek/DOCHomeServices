@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'In Camp Washington, recessed lighting is mostly a job for owners of old rental buildings. Census figures count 569 of the 640 homes here as built in 1939 or earlier, and 435 of the 548 occupied homes are rented, many in two-family and small apartment buildings. So we tend to find plaster ceilings, floor joists with another unit right above, and rooms wired around one light in the middle. When a unit is gutted between tenants, the ceiling is open and the work is simpler. Layout and price come first.',
+    'In Camp Washington, recessed lighting is mostly a job for owners of old rental buildings. Census figures count 569 of the 640 homes here as built in 1939 or earlier, and 435 of the 548 occupied homes are rented, many in two-family and small apartment buildings. So we tend to find plaster ceilings, floor joists with another unit right above, and rooms wired around one light in the middle. The simplest time for the work is when a unit is gutted between tenants, since the ceiling is already open. Whenever it happens, layout and price come first.',
   commonIntro:
     'Camp Washington is mostly old two-family and small apartment buildings with some single houses. These four recessed lighting jobs come up most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Camp Washington',
-        body: 'Owners usually call because a unit looks dated, the kitchen counters are dark or the living room is lit by one fixture and whatever lamps the tenant brings. A good layout fixes that. If the lights are too far apart you get shadowed patches, and if they’re too close the room looks flat and harsh. We put light over the counters, the seating and the path through the unit. We review the room and ceiling, plan the placement, choose the housing, wire it, install it and test it, and tell you how many fixtures the room needs for balanced light.',
+        body: 'Owners usually call because a unit looks dated, the kitchen counters are dark or the living room is lit by one fixture and whatever lamps the tenant brings. A good layout fixes that, and spacing is most of it: if the lights are too far apart you get shadowed patches, and if they’re too close the room looks flat and harsh. So we put light over the counters, the seating and the path through the unit. The work runs in order, reviewing the room and ceiling, planning the placement, choosing the housing, then wiring, installing and testing, and along the way we tell you how many fixtures the room needs for balanced light.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Camp Washington',
@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Camp Washington',
-        body: 'In a rental kitchen, LED recessed lights put even light on the counters and make the unit look current. Bathrooms get fixtures made for damp spaces. A shared hallway or stair gets steady light along its length. For an owner, the bigger win is that they go years between changes, so fewer tenant texts about a dead bulb, while drawing less power than incandescents.',
+        body: 'In a rental kitchen, LED recessed lights put even light on the counters and make the unit look current, while the bathroom gets fixtures made for damp spaces and a shared hallway or stair gets steady light along its length. For an owner, the bigger win is that these lights go years between changes, which means fewer tenant texts about a dead bulb, and they draw less power than incandescents while they run.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Camp Washington Choose Us for Recessed Lighting',

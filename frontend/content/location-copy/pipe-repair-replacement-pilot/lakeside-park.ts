@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Lakeside Park sits along the Dixie Highway, and its housing mixes about one older home in six from 1939 or earlier with a larger mid-century share, the median dating from 1964 by Census figures. That spread means galvanized supply pipe and cast-iron drains in some houses and aging copper in many others, plus the risk of a freeze wherever a line runs along an exterior wall. Three in four homes are detached houses. You see the problem and approve a written flat rate before we open anything.',
+    'Lakeside Park sits along the Dixie Highway, and its housing mixes about one older home in six from 1939 or earlier with a larger mid-century share, the median dating from 1964 by Census figures. That spread means galvanized supply pipe and cast-iron drains in some houses and aging copper in many others, plus the risk of a freeze wherever a line runs along an exterior wall. Three in four homes are detached houses, and whichever kind of pipe yours has, you see the problem and approve a written flat rate before we open anything.',
   emergencyParagraph:
-    'A burst supply line keeps soaking walls, floors and ceilings until the main valve is turned off. The mold that follows bothers anyone with asthma more than most. January lows average about 23°F around Cincinnati, cold enough to freeze pipe in an exterior wall. In Lakeside Park, most burst pipes get a plumber the day you call, weekends too.',
+    'A burst supply line keeps soaking walls, floors and ceilings until the main valve is turned off, and the mold that follows bothers anyone with asthma more than most. January lows average about 23°F around Cincinnati, which is cold enough to freeze pipe in an exterior wall. When one splits in Lakeside Park, most burst pipes get a plumber the day you call, weekends too.',
   commonIntro:
     'Across the pre-war and mid-century houses of Lakeside Park, these are the clues that show up most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Lakeside Park',
-        body: 'Most calls here end in a repair. A freeze split, a leaking joint or a short corroded length is cut out and replaced with new pipe. When a run is corroded throughout, cracked in several places or collapsed, we replace it. Trenchless methods can avoid digging under a lawn or slab where the layout allows. If failures keep surfacing across an older house, we may recommend a whole-house repipe as the better long-term value. The written price comes before any cutting, and the pipe is pressure-tested before we leave.',
+        body: 'Most calls here end in a repair: a freeze split, a leaking joint or a short corroded length is cut out and replaced with new pipe. Replacement is for a run that is corroded throughout, cracked in several places or collapsed, and where the layout allows, trenchless methods can avoid digging under a lawn or slab. If failures keep surfacing across an older house, patching one spot after another stops paying off, and we may recommend a whole-house repipe as the better long-term value. Whatever the job, the written price comes before any cutting, and the pipe is pressure-tested before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Lakeside Park',

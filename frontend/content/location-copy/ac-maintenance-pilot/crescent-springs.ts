@@ -12,7 +12,7 @@ export const crescentSprings: LocationServiceCopy = {
     },
     {
       q: 'Who handles the permit if my AC needs replacing in Crescent Springs?',
-      a: 'Maintenance itself is cleaning and testing. If the system does need replacing, Kentucky requires a permit for a new condensing unit or heat pump. In Crescent Springs, that permit comes from Planning and Development Services of Kenton County, and we pull it as part of the job.',
+      a: 'We do, as part of the job. Maintenance itself is just cleaning and testing, but if the system does need replacing, Kentucky requires a permit for a new condensing unit or heat pump. In Crescent Springs, that permit comes from Planning and Development Services of Kenton County, and we pull it as part of the replacement.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Crescent Springs',
-        body: 'In Crescent Springs, most systems went in with the building, so access is easy and the time goes into the checks. A dusty filter gets replaced. Outside, coil cleaner goes through the condenser and the clippings the mowers left get swept away. In the closet, the evaporator coil gets a light, the condensate line gets flushed, and the pan gets inspected, since it may sit over a downstairs neighbor. Low refrigerant on the gauges means a leak with its own quote. Capacitor, contactor and wire connections are metered, then the blower and thermostat, then a full cycle runs. Nothing is replaced until you agree.',
+        body: 'In Crescent Springs, most systems went in with the building, so access is easy and the time goes into the checks themselves. We start by replacing a dusty filter, then head outside, where coil cleaner goes through the condenser and the clippings the mowers left get swept away. Back in the closet, the evaporator coil gets a light, the condensate line gets flushed, and the pan gets inspected, since it may sit over a downstairs neighbor. If the gauges show low refrigerant, that points to a leak, which gets its own quote. Capacitor, contactor and wire connections are metered next, then the blower and thermostat, and a full cycle runs to finish. Nothing is replaced until you agree.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Call us for a heat pump wearing no service sticker, a condo bought over the holidays, a pan that spilled onto the closet carpet, a hum coming through the drywall, or a guest room that runs warm. A property manager can line up a whole building in one week. If a technician went over yours last April and it cools fine, hold off a year. Warm air or frosted copper calls for AC Repair. Equipment we’ve already flagged as done should be priced through AC Installation & Replacement, since cleaning it is money gone. Window units are outside what we do.',
+        body: 'Call us for a heat pump wearing no service sticker, a condo bought over the holidays, a pan that spilled onto the closet carpet, a hum coming through the drywall, or a guest room that runs warm, and a property manager can line up a whole building in one week. Some systems are better served another way. If a technician went over yours last April and it cools fine, hold off a year. Warm air or frosted copper calls for AC Repair instead, and equipment we’ve already flagged as done should be priced through AC Installation & Replacement, since cleaning it is money gone. Window units are outside what we do.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Crescent Springs',

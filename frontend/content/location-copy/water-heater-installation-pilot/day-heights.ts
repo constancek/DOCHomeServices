@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Every home in Day Heights is a detached house, Census figures show, and 51.1% went up between 1960 and 1979, with almost nothing built since 2000. So a replacement here nearly always means a basement or utility-room tank in a house that has been through several heaters, with space to work and a shutoff valve and flue pipe that are often older than the tank. When a thermocouple or element would solve it, we fix that and leave the new tank on the truck.',
   emergencyParagraph:
-    'Leaking tank: shut the cold-water valve at its top, then gas or breaker. With a gas smell, walk out, keep hands off switches, don’t relight anything, and call the gas company outside. If the carbon monoxide alarm goes, get the whole house out. Babies, older parents and anyone sick struggle first. We replace most tanks the same day, weekends included.',
+    'If the tank is leaking, shut the cold-water valve at its top, then turn off the gas or the breaker. If you smell gas, walk out, keep your hands off switches, don’t relight anything, and call the gas company from outside. If the carbon monoxide alarm goes, get the whole house out, because babies, older parents and anyone sick struggle first. We replace most tanks the same day, weekends included.',
   commonIntro:
     'Day Heights is all detached houses, most from the 1960s and 1970s, so the heater is nearly always in the basement. Watch for these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Day Heights',
-        body: 'Choose by household: people, bathrooms, and what runs at once when everyone is getting ready. The old tank’s size was somebody else’s decision. Keep the fuel the house uses. Gas heaters get the gas line checked and the flue drafted before we light them; electric ones get the circuit confirmed. If the house has no gas service, electric is the match. We handle any permit the job needs and carry the old tank up and out. Tankless makes sense in a few houses; a tank is the simpler fit in most. When a single part is the problem, a repair will do.',
+        body: 'Choose by household: people, bathrooms, and what runs at once when everyone is getting ready, since the old tank’s size was somebody else’s decision. Keep the fuel the house uses, so if the house has no gas service, electric is the match. Gas heaters get the gas line checked and the flue drafted before we light them; electric ones get the circuit confirmed. We handle any permit the job needs and carry the old tank up and out. Tankless makes sense in a few houses, though a tank is the simpler fit in most, and when a single part is the problem, a repair will do instead of either.',
       },
       {
         title: 'Financing a New Water Heater in Day Heights',
-        body: 'Financing is there for a new water heater in Day Heights when the tank picks a bad month to quit. Credit is decided on the spot once you’re approved, with nothing charged for paying early. You approve the flat-rate price before we start, and the old heater comes up out of the basement the same visit instead of after the money lines up.',
+        body: 'Financing is there for a new water heater in Day Heights when the tank picks a bad month to quit. Credit is decided on the spot once you’re approved, with nothing charged for paying early. You approve the flat-rate price before we start, and with financing in place, the old heater comes up out of the basement the same visit instead of waiting until the money lines up.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Water Heater Installation',

@@ -4,7 +4,7 @@ export const fairfax: LocationServiceCopy = {
   localParagraph:
     'Census figures show 46.5% of the houses in Fairfax were built in 1939 or earlier, which means central air arrived as an afterthought. Installers ran ducts up through closet corners and parked the air handler wherever it fit, often up under the roof. Some homes skipped ducts entirely, so a first install there means building ductwork or mounting ductless heads. We look at what’s there, write down one flat figure for you to approve, and recommend fixing the old unit if that’s honestly the better buy.',
   emergencyParagraph:
-    'The National Weather Service logs about 21 days a year at 90F or worse here, and a house with no cooling then is risky for grandparents, infants and anyone ill. We swap most dead units the day you call, Saturdays and Sundays too, if the matching unit is on our shelf. If it isn’t, we lay out the options.',
+    'The National Weather Service logs about 21 days a year at 90F or worse here, and a house with no cooling then is risky for grandparents, infants and anyone ill. When the matching unit is on our shelf, we swap most dead units the day you call, Saturdays and Sundays too, and if it isn’t, we lay out the options.',
   commonIntro:
     'Houses in Fairfax that got central air decades after they were built tend to show the same warning signs once that system wears out:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Fairfax, and When a Repair Will Do',
-        body: 'Go by the equipment in the yard and the attic. One worn-out part on a system that’s still fairly young, like a swollen capacitor, a seized fan motor, a pitted contactor or a pinhole at a flare fitting, is a repair, and that’s what we’ll quote. A burned-out compressor is a different story. So are a coil that has lost its refrigerant, a unit on its third breakdown, and a model nobody stocks parts for anymore. If the bedrooms stay stuffy through every fix, that tells you something too. Plenty of owners here swap in April rather than wait to see whether July finishes it. You get both prices.',
+        body: 'Go by the equipment in the yard and the attic. One worn-out part on a system that’s still fairly young, like a swollen capacitor, a seized fan motor, a pitted contactor or a pinhole at a flare fitting, is a repair, and that’s what we’ll quote. A burned-out compressor is a different story, and so are a coil that has lost its refrigerant, a unit on its third breakdown and a model nobody stocks parts for anymore. Bedrooms that stay stuffy through every fix tell you something too. Weighing those signs, plenty of owners here swap in April rather than wait to see whether July finishes it. Either way, you get both prices.',
       },
       {
         title: 'Choosing the Right New AC in Fairfax',
@@ -37,12 +37,12 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Fairfax',
-        body: 'Paying for a new air conditioner all at once in the middle of summer isn’t easy, so financing is offered. Approval comes with an instant credit decision, and paying the balance down early costs nothing extra. Because you sign off on the flat price first, nobody waits around in a hot house for the money side to settle. The new unit can go in on the visit we quote it.',
+        body: 'Paying for a new air conditioner all at once in the middle of summer isn’t easy, so financing is offered, with an instant credit decision and nothing extra to pay for clearing the balance early. Because you sign off on the flat price first, nobody waits around in a hot house for the money side to settle, and the new unit can go in on the visit we quote it.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for AC Installation',
     whyParagraph:
-      'Squeezing a new air handler into an attic from the 1930s is normal work for us. Every technician is licensed, insured, background-checked and drug-tested, the flat price comes before the work, and we make it right or you don’t pay.',
+      'Squeezing a new air handler into an attic from the 1930s is normal work for us, so a cramped space overhead doesn’t catch us off guard. Every technician is licensed, insured, background-checked and drug-tested, the flat price comes before the work, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What should we expect to pay for a new AC in Fairfax?',

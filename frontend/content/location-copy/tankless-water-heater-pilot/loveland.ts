@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Most of Loveland went up after the 1970s: the median home dates to 1985 by Census figures, and just 5.4% are pre-war. A typical subdivision garage hands us a clean wall and a straight shot outside for the flue. Houses down by the old downtown can want bigger gas pipe and a vent cut fresh. Apartment complexes account for many homes, and there the owner chooses. A Loveland mailing address may sit in a township, which shifts the permit desk. We fix the price before starting.',
+    'Most of Loveland went up after the 1970s: the median home dates to 1985 by Census figures, and just 5.4% are pre-war. A typical subdivision garage hands us a clean wall and a straight shot outside for the flue. Houses down by the old downtown are another matter, since they can want bigger gas pipe and a vent cut fresh. Apartment complexes account for many homes, and there the owner chooses. Permits need a check as well, because a mailing address in Loveland may sit in a township, which shifts the permit desk. We fix the price before starting.',
   emergencyParagraph:
-    'Water at the heater or its valves: close the cold feed beneath, then gas or breaker. Gas odor: walk out, leave switches and pilot alone, call the gas company once clear. A CO alarm empties the house first. Small children, aging parents and the sick need hot water most. Same-day help on most calls, weekends too.',
+    'If water shows at the heater or its valves, close the cold feed beneath it, then turn off the gas or the breaker. If you smell gas, walk out, leave switches and the pilot alone, and call the gas company once you’re clear. A CO alarm means everyone leaves the house first. Small children, aging parents and the sick need hot water most, and we offer same-day help on most calls, weekends too.',
   commonIntro:
     'Between the hilltop subdivisions and the apartment complexes in Loveland, calls tend to follow one of these:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Loveland',
-        body: 'With no storage to exhaust, a tankless heater keeps pace as long as water flows, and it frees the garage floor by hanging on the wall. Loveland suits these well because so many homes date from the 1980s and 1990s, when garages left room and an easy outside wall. We size it by the taps your family opens at once, then check the gas supply and flue path, or the panel for electric. Financing is offered with instant credit decisions on approval and no charge for paying early. When a working tank serves a couple, replacing it later with another tank is often wiser.',
+        body: 'With no storage to exhaust, a tankless heater keeps pace as long as water flows, and it frees the garage floor by hanging on the wall. Loveland suits these well because so many homes date from the 1980s and 1990s, when garages left room and an easy outside wall. We size it by the taps your family opens at once, then check the gas supply and flue path, or the panel for electric. To spread the cost of the switch, financing is offered with instant credit decisions on approval and no charge for paying early. When a working tank serves a couple, replacing it later with another tank is often wiser.',
       },
       {
         title: 'Tankless Water Heater Repair in Loveland, and When You Don’t Need It',
-        body: 'Some outages you can clear yourself. Make sure the gas handle is open and the breaker set. A gas model still needs current for its igniter, so a popped GFCI or a blackout stops it. Rinse a clogged inlet screen. Open the tap wider, because a thin stream may not wake the heater, and expect a moment of cooler water between uses. Phone us about a code that won’t stay cleared, water drifting tepid or surging hot, a mid-shower shutoff, a failing igniter or flame sensor, scale, or wet fittings. Repair or replacement depends on that heater, priced both ways.',
+        body: 'Some outages you can clear yourself. Start by making sure the gas handle is open and the breaker set; a gas model still needs current for its igniter, so a popped GFCI or a blackout stops it as surely as a closed valve. A clogged inlet screen can be rinsed. If the flow is thin, open the tap wider, because a trickle may not wake the heater, and expect a moment of cooler water between uses. Past those checks, phone us about a code that won’t stay cleared, water drifting tepid or surging hot, a mid-shower shutoff, a failing igniter or flame sensor, scale, or wet fittings. Whether that heater gets a repair or a replacement depends on its condition, and we price it both ways.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Loveland',
-        body: 'Each year we connect a circulating pump to the isolation valves and run descaling solution through the exchanger, dissolving the mineral film that builds in all units. Then the inlet screen gets scrubbed, gas models have their flue and condensate drain checked, and we time the flow and read the outlet heat at a sink. Garage installs here make the visit quick.',
+        body: 'Each year we connect a circulating pump to the isolation valves and run descaling solution through the exchanger, dissolving the mineral film that builds in all units. Then the inlet screen gets scrubbed, gas models have their flue and condensate drain checked, and we time the flow and read the outlet heat at a sink. Most units in Loveland hang in a garage with room to work around them, which makes the visit quick.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Choose Us for Tankless Water Heaters',

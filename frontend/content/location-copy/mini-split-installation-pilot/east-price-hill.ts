@@ -35,11 +35,11 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in East Price Hill',
-        body: 'One head and one condenser, called single-zone, covers an apartment’s main room. A whole floor takes multi-zone, two or more heads hung off a single condenser. Every room is worked out separately from what a Cincinnati summer pushes into it, because an oversized head cools fast, stops, and leaves the place damp. Heads go up high with nothing tall below them, and on a tight lot a wall bracket lifts the condenser off the walkway. Each system needs its own circuit, and some of the older buildings need panel work before one can be added.',
+        body: 'One head and one condenser, called single-zone, covers an apartment’s main room, while a whole floor takes multi-zone, with two or more heads hung off a single condenser. Every room is worked out separately from what a Cincinnati summer pushes into it, because an oversized head cools fast, stops, and leaves the place damp. Placement gets the same care, so heads go up high with nothing tall below them, and on a tight lot a wall bracket lifts the condenser off the walkway. The electrical side counts as well, since each system needs its own circuit and some of the older buildings need panel work before one can be added.',
       },
       {
         title: 'Financing a Mini-Split in East Price Hill',
-        body: 'Landlords and homeowners in East Price Hill can finance ductless work. The credit answer is instant on approval, and an early payoff brings no penalty. You agree to the flat rate before the first bracket goes up, so the financed balance never drifts from the quote. Owners cooling several flats, across one building or a few on the hill, can run the whole job under one application.',
+        body: 'Landlords and homeowners in East Price Hill can finance ductless work, with an instant credit answer on approval and no penalty for an early payoff. You agree to the flat rate before the first bracket goes up, so the financed balance never drifts from the quote. That suits owners cooling several flats, across one building or a few on the hill, who can run the whole job under one application.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Price Hill Choose Us for Mini-Split Installation',

@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'In Hebron, most homes went up in the 2000s; Census figures for the 41048 ZIP put the median year built at 2002, and nearly all are detached houses. A replacement here is usually a straight swap in the basement or utility room, with venting already in place. About six in ten homes heat with gas, so most jobs stay on gas, and a small number run on propane or oil. We look over the setup, set the price before work starts, and tell you if a repair will do instead.',
   emergencyParagraph:
-    'Hebron sits beside CVG, where the National Weather Service measures January lows of about 23F, hard on infants, grandparents and the sick. If gas is in the air, get the family out without touching a light switch and ring the gas company. If the carbon monoxide alarm sounds, everyone leaves. We replace most furnaces same day when stocked, weekends included.',
+    'Hebron sits beside CVG, where the National Weather Service measures January lows of about 23F, and a house without heat at that temperature is hard on infants, grandparents and the sick. If gas is in the air, get the family out without touching a light switch and ring the gas company, and if the carbon monoxide alarm sounds, everyone leaves. When the right furnace is stocked, we replace most the same day, weekends included.',
   commonIntro:
     'In the 2000s subdivisions around Hebron, a furnace usually tells you it’s near the end like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Hebron, and When a Repair Will Do',
-        body: 'Being original to the house doesn’t condemn a furnace. If yours came with a 2000s build and an igniter, flame sensor or control board just failed, that’s a repair, and the paperwork will say repair. Things change with a cracked heat exchanger: carbon monoxide can get into living space, so the furnace is shut down for good and replaced. A furnace that keeps calling us back, needs parts no longer manufactured, or never gets heat to the bonus room is another candidate. Some owners would rather schedule it in fall than wait for January to decide. Either way, two prices.',
+        body: 'Being original to the house doesn’t condemn a furnace. If yours came with a 2000s build and an igniter, flame sensor or control board just failed, that’s a repair, and the paperwork will say repair. Things change with a cracked heat exchanger: carbon monoxide can get into living space, so the furnace is shut down for good and replaced. A furnace that keeps calling us back, needs parts no longer manufactured, or never gets heat to the bonus room is another candidate, and some owners would rather schedule that replacement in fall than wait for January to decide. Either way, you see two prices, repair and replace, side by side.',
       },
       {
         title: 'Choosing the Right New Furnace in Hebron',
-        body: 'The house decides the size. We run the numbers on how quickly it loses heat through a Cincinnati winter rather than trusting the label on the outgoing furnace; oversize the new one and it fires in quick bursts while the bonus room lags. Gas heats about six in ten homes here, so gas usually replaces gas; an all-electric house stays electric, and a heat pump might come up once. Gas line, flue and ducts get inspected, the old furnace rides away on our truck, and the Boone County permit gets filed. Expect quieter, steadier heat.',
+        body: 'The house decides the size. We run the numbers on how quickly it loses heat through a Cincinnati winter rather than trusting the label on the outgoing furnace; oversize the new one and it fires in quick bursts while the bonus room lags. Gas heats about six in ten homes here, so gas usually replaces gas; an all-electric house stays electric, and a heat pump might come up once. Gas line, flue and ducts get inspected, the old furnace rides away on our truck, and the Boone County permit gets filed. A furnace sized and fitted that way runs in longer, gentler cycles, which you notice as quieter, steadier heat.',
       },
       {
         title: 'Financing a New Furnace in Hebron',
@@ -46,7 +46,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a new furnace in Hebron?',
-        a: 'You’ll have one flat figure in hand before we start. Fuel, the furnace size the house really calls for, the vent, any duct rework and access to the old unit decide it. In a 2000s basement where the venting is already right, the swap is about as simple as replacements get. Financing is available.',
+        a: 'You’ll have one flat figure in hand before we start. Fuel, the furnace size the house really calls for, the vent, any duct rework and access to the old unit decide it, so a 2000s basement where the venting is already right makes the swap about as simple as replacements get. Financing is available if you want to spread the cost.',
       },
       {
         q: 'Is a repair enough, or does my furnace in Hebron need replacing?',

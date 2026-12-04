@@ -31,7 +31,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Over-the-Rhine',
-        body: 'For most tenants in Over-the-Rhine, the right move is a strip behind the TV and another under the desk, and no landlord has to approve either one. We’ll say that before suggesting anything bigger. A panel device makes its case to the owner whose rehab added a heat pump or central air, appliances with electronic controls and rooms wired for connected equipment, and the strips keep guarding the screens. Frequent flicker or a breaker that keeps tripping can come from old wiring or a worn panel, which we rule out first. A strip that has taken a hard hit may be spent.',
+        body: 'For most tenants in Over-the-Rhine, the right move is a strip behind the TV and another under the desk, and no landlord has to approve either one. We’ll say that before suggesting anything bigger. A panel device makes its case to the owner whose rehab added a heat pump or central air, appliances with electronic controls and rooms wired for connected equipment, and the strips keep guarding the screens. Frequent flicker or a breaker that keeps tripping can come from old wiring or a worn panel, which we rule out first. Whatever else goes in, look at the strips themselves too, because one that has taken a hard hit may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Over-the-Rhine',

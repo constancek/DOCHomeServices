@@ -12,7 +12,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'I own a rental building in Fairfield. Who handles the repipe?',
-      a: 'You do, as owner. Under ORC 5321.04 (A)(4), an Ohio landlord keeps supplied plumbing fixtures in good and safe working order. Renters flag drips or cloudy water to management, which schedules us. We replace supply lines, not lease terms, so arguments over rent stay between both parties.',
+      a: 'You do, as the owner, because under ORC 5321.04 (A)(4) an Ohio landlord keeps supplied plumbing fixtures in good and safe working order. Renters flag drips or cloudy water to management, which then schedules us. We replace supply lines, not lease terms, so arguments over rent stay between both parties.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'How is the price of a repipe set in Fairfield?',
-        a: 'Square footage, fixture count and your choice of tubing set it. After looking everything over, we hand across a paper figure, and crews wait until you approve. Nobody here prices repiping by phone, since it depends on what we find. Homeowners can use financing.',
+        a: 'Square footage, fixture count and your choice of tubing set it. Because the price depends on what we find, nobody here quotes repiping by phone; we look everything over first and hand across a paper figure, and crews wait until you approve it. Homeowners can use financing to spread the cost.',
       },
     ],
   },

@@ -31,11 +31,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Hyde Park',
-        body: 'A porch here serves as a second living room, so we light it like one. The table gets enough brightness to read a menu or carve a roast. The rockers and the swing get something lower and warmer. Treads, the top step and the edge of the terrace each get a quiet marker so nobody misjudges the drop. We walk the porch with you, settle what goes where, mount outdoor-rated pieces and return after sunset to fine-tune the levels. Evenings stretch later, and the house loses its dark corners. Most of these finish within a single day.',
+        body: 'A porch here serves as a second living room, so we light it like one. The table gets enough brightness to read a menu or carve a roast, while the rockers and the swing get something lower and warmer. Treads, the top step and the edge of the terrace each get a quiet marker so nobody misjudges the drop. We walk the porch with you, settle what goes where, mount outdoor-rated pieces and return after sunset to fine-tune the levels, and most of these finish within a single day. What you end up with is a porch that stays usable later into the evening, with the house’s dark corners gone.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Hyde Park',
-        body: 'In Hyde Park, old porches seldom have a usable exterior outlet, so a new circuit usually climbs from the basement through a wall or crosses above the porch ceiling, and once in a while runs under the lawn. That route is priced up front. GFCI guards it, splices live in gasketed boxes, and a switch inside runs it. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we file whenever one applies.',
+        body: 'In Hyde Park, old porches seldom have a usable exterior outlet, so a new circuit usually climbs from the basement through a wall or crosses above the porch ceiling, and once in a while runs under the lawn, a route we price up front. Once it’s in, GFCI guards it, splices live in gasketed boxes, and a switch inside runs it. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we file whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'How do exterior lights hold up through the winter in Hyde Park?',
-        a: 'GFCI shuts the circuit down if water starts leaking current where it shouldn’t. Every fixture carries the rating its location calls for, and connections are sealed against moisture. NOAA records about 100 nights each year at or below freezing at CVG, so gaskets and boxes have to survive frost after frost.',
+        a: 'They hold up because the circuit and parts are built for it. GFCI shuts the circuit down if water starts leaking current where it shouldn’t, every fixture carries the rating its location calls for, and connections are sealed against moisture. Winter here tests all of that: NOAA records about 100 nights each year at or below freezing at CVG, so gaskets and boxes have to survive frost after frost.',
       },
     ],
   },

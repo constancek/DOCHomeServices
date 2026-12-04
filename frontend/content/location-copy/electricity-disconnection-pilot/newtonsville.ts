@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Out in Newtonsville, a service the utility has cut stays dead until a licensed electrician sets right the owner’s half of the hookup and, nearly always, an inspector passes it. Census figures show most houses around the old village and the Wayne Township roads were built from the 1960s through the 1990s, almost all freestanding, with a scattering of manufactured homes. Panels of that vintage are getting long in the tooth, and grounding often lags today’s code. We pin down the cause, then write out a price.',
   emergencyParagraph:
-    'Hardly any homes in Newtonsville have gas lines, so a dead service usually kills the heat along with the cooling and sump pump. Stand well clear of a meter box ripped loose from the wall. A line down on a township road means 911, then Duke Energy Ohio. An electrician generally pulls up that same day, Saturdays and Sundays too.',
+    'Hardly any homes in Newtonsville have gas lines, so a dead service usually kills the heat along with the cooling and sump pump. Until it is fixed, stand well clear of a meter box ripped loose from the wall, and if a line is down on a township road, call 911 and then Duke Energy Ohio. An electrician generally pulls up that same day, Saturdays and Sundays too.',
   commonIntro:
     'On the farm roads and village lots of Newtonsville, a cut service usually traces to one of these:',
   localFaqs: [
@@ -14,11 +14,11 @@ export const newtonsville: LocationServiceCopy = {
     },
     {
       q: 'Why does only half the house work after a storm in Newtonsville?',
-      a: 'Most likely one leg of the incoming service dropped, out at the connection or inside the panel. Get it checked soon. With one leg gone, a heat pump or electric furnace and anything else carrying a motor or circuit board can see unhealthy voltage.',
+      a: 'Most likely one leg of the incoming service dropped, out at the connection or inside the panel. Get it checked soon, because with one leg gone, a heat pump or electric furnace and anything else carrying a motor or circuit board can see unhealthy voltage.',
     },
     {
       q: 'Who arranges the fix if I rent a house in Newtonsville?',
-      a: 'Your landlord does. Let them know about the cut in writing, keeping a copy plus any tag. Ohio’s ORC 5321.04 makes owners keep the electrical fixtures and wiring they supplied safe and serviceable. We sort out the service and leave lease questions to the two of you.',
+      a: 'Your landlord does. Let them know about the cut in writing, keeping a copy plus any tag. Ohio’s ORC 5321.04 makes owners keep the electrical fixtures and wiring they supplied safe and serviceable, so getting the service restored falls to them. We sort out the service work and leave lease questions to the two of you.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Newtonsville',
-        body: 'Duke’s ownership stops at its overhead line and the meter. The enclosure that meter seats into is yours, as are the mast, weatherhead, entrance cable and panel, which explains why the bill lands with the owner and why storm damage there is a matter for your insurer. Tags out this way usually flag a panel that isn’t safe, no real ground, or wiring left live and exposed. Take the tag as a do-not-energise order. It comes off after a licensed fix and an inspector’s signature, never just because the mess got cleaned. Keep whatever notice was posted. Leave a locked meter alone; Ohio counts tampering as a crime.',
+        body: 'Duke’s ownership stops at its overhead line and the meter. The enclosure that meter seats into is yours, as are the mast, weatherhead, entrance cable and panel, which explains why the bill lands with the owner and why storm damage there is a matter for your insurer. Tags out this way usually flag a panel that isn’t safe, no real ground, or wiring left live and exposed, and each one should be read as an order not to energize. It comes off after a licensed fix and an inspector’s signature, never just because the mess got cleaned, so keep whatever notice was posted. Leave a locked meter alone, since Ohio counts tampering as a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Newtonsville',
-        body: 'A house that sat empty through a sale or an estate settlement gets a careful once-over before anything is switched on, since a long-dead service can hide trouble in an older panel or ground. Some need only a short check, others a new panel, and you hear which before we begin. Putting the old service back and installing a properly sized new one carry matching labour, permit and inspection, so we quote both.',
+        body: 'A house that sat empty through a sale or an estate settlement gets a careful once-over before anything is switched on, since a long-dead service can hide trouble in an older panel or ground. Some need only a short check, others a new panel, and you hear which before we begin. Where the choice is between putting the old service back and installing a properly sized new one, the two carry matching labor, permit and inspection, so we quote both and let you compare.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does fixing a disconnected service usually run in Newtonsville?',
-        a: 'It hinges on the failure. A meter socket repair and a whole new service are miles apart in work. After the diagnosis we commit to one flat price on paper before starting, kept separate from any utility charges. Homeowners who qualify can spread it out with financing.',
+        a: 'It hinges on the failure, since a meter socket repair and a whole new service are miles apart in work. Once the diagnosis shows which one you’re facing, we commit to one flat price on paper before starting, kept separate from any utility charges. Homeowners who qualify can spread it out with financing.',
       },
       {
         q: 'How long before my lights come back on in Newtonsville?',

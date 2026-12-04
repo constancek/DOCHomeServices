@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'In North Avondale, a furnace tune-up usually happens in the basement of a big house from before the war. Census figures date 64.8% of homes to 1939 or earlier, and 58.9% heat with gas. Houses that old are often on their third furnace, still venting through the original masonry, so the draft and the heat exchanger take most of our time. The apartment blocks along Reading Road are booked by their owners. Pricing comes first, and we’ll tell you if a furnace needs nothing.',
+    'In North Avondale, a furnace tune-up usually happens in the basement of a big house from before the war. Census figures date 64.8% of homes to 1939 or earlier, and 58.9% heat with gas. Houses that old are often on their third furnace, still venting through the original masonry, so the draft and the heat exchanger take most of our time. For the apartment blocks along Reading Road, the owners book the visit. Either way the price comes first, and if a furnace needs nothing, we say so.',
   commonIntro:
     'Owners of the big pre-war houses and doubles in North Avondale tend to call after spotting one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in North Avondale',
-        body: 'Big houses mean long duct runs and a lot of dust, so the air side gets attention first: a new filter if the old one is loaded, then the blower wheel cleaned and its motor checked. Next the controls. We test the thermostat against the furnace, snug the wiring, and prove the high-limit, flame rod and pressure switch each do their jobs. On the fire side we watch ignition and burner flame, then inspect the heat exchanger for cracks. The flue pipe gets followed to where it enters the chimney, a weak spot in old basements here. We run it through a complete cycle. Repairs get quoted first.',
+        body: 'Big houses mean long duct runs and a lot of dust, so the air side gets attention first: a new filter if the old one is loaded, then the blower wheel cleaned and its motor checked. The controls come next. We test the thermostat against the furnace, snug the wiring, and prove the high-limit, flame rod and pressure switch each do their jobs. On the fire side we watch ignition and burner flame, then inspect the heat exchanger for cracks, and the flue pipe gets followed to where it enters the chimney, a weak spot in old basements here. With all of that checked, we run the furnace through a complete cycle, and any repair the visit turns up gets quoted before we touch it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one when the furnace’s past is a mystery, common enough in houses this old, or when you’ve just moved in. Book one too when something changes: burnt-dust odor lingering at the registers, a blower that squeals, a cabinet that rattles, cycles getting shorter. A two-family owner should do both units on one trip. Skip it on a furnace serviced inside the last year that runs well. A furnace that’s stopped heating needs Furnace Repair, and once a cracked heat exchanger has been found, the tune-up money belongs in the replacement fund. Boilers and heat pumps have separate services.',
+        body: 'Book one when the furnace’s past is a mystery, common enough in houses this old, or when you’ve just moved in and have no history to go on. Book one too when something changes: burnt-dust odor lingering at the registers, a blower that squeals, a cabinet that rattles, cycles getting shorter. A two-family owner should do both units on one trip. Skip it on a furnace serviced inside the last year that runs well. A tune-up is also the wrong visit for a furnace that’s stopped heating, which needs Furnace Repair, and once a cracked heat exchanger has been found, the tune-up money belongs in the replacement fund. Boilers and heat pumps have separate services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in North Avondale',
-        body: 'On gas, the norm in North Avondale, we look at the burner flames, the igniter, the flame rod and the gas fitting at the valve, then inspect the heat exchanger and check that exhaust is drafting up the old chimney instead of spilling back. About three in ten homes use electricity for heat, which counts heat pumps and baseboard too. Electric furnaces get the elements and sequencers tested, wiring inspected and airflow checked.',
+        body: 'On gas, the norm in North Avondale, we look at the burner flames, the igniter, the flame rod and the gas fitting at the valve, then inspect the heat exchanger and check that exhaust is drafting up the old chimney instead of spilling back. About three in ten homes use electricity for heat, which counts heat pumps and baseboard too, and on electric furnaces we test the elements and sequencers, inspect the wiring and check airflow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Book Furnace Maintenance With Us',

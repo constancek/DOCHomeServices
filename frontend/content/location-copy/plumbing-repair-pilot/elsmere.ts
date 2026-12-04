@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Houses from almost every decade sit side by side in Elsmere, so the fault we meet depends on the block. Census figures set the middle home around 1970, yet about a fifth went up in 2000 or later and roughly one in eight before 1940. Three in four homes are owner-occupied. Older places wear through faucet stems and toilet guts; newer ones tend toward a loose fitting, a shower that swings temperature or a leaky washer hookup. We trace the fault and you approve a flat figure first.',
+    'Houses from almost every decade sit side by side in Elsmere, so the fault we meet depends on the block. Census figures set the middle home around 1970, yet about a fifth went up in 2000 or later and roughly one in eight before 1940, and three in four homes are owner-occupied. Older places wear through faucet stems and toilet guts, while newer ones tend toward a loose fitting, a shower that swings temperature or a leaky washer hookup. Whichever it is, we trace the fault and you approve a flat figure first.',
   emergencyParagraph:
-    'A washer hose that bursts or a toilet spilling over soaks the floor and the ceiling under it, and the mess deepens by the hour. Shut the main. Wet floors can bring down older relatives. Lines inside exterior walls may freeze once nights turn sub-freezing. Same-day service handles most calls, weekends included.',
+    'A washer hose that bursts or a toilet spilling over soaks the floor and the ceiling under it, and the mess deepens by the hour, so shut the main right away. Wet floors can also bring down older relatives, so keep them clear of the area. Once nights turn sub-freezing, lines inside exterior walls may freeze too, another reason to know where that main valve is. Same-day service handles most calls, weekends included.',
   commonIntro:
     'Whether the house dates from the 1950s or the 2010s, these four warnings bring most calls from Elsmere.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Elsmere',
-        body: 'A single slow faucet almost always has grit in its aerator. A whole house going slow suggests the supply or a main valve instead. A drain that backs up every few weeks may be snagging at the trap or further along. We figure out which before fixing anything, balance pressure where needed and offer periodic checkups, so the repair actually holds.',
+        body: 'A single slow faucet almost always has grit in its aerator, but a whole house going slow suggests the supply or a main valve instead. A drain that backs up every few weeks may be snagging at the trap or further along. Since each of those calls for a different fix, we figure out which one you have first, balance pressure where needed and offer periodic checkups, so the repair actually holds.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which jobs count as plumbing repair in Elsmere?',
-        a: 'Running or wobbly toilets, dripping faucets, tub and shower valves, sluggish drains, pressure problems and washer or dishwasher connections. Older houses here mostly need worn parts replaced, while newer ones more often need a poorly installed fitting or valve corrected. Sewer and burst-line work are separate.',
+        a: 'Plumbing repair covers running or wobbly toilets, dripping faucets, tub and shower valves, sluggish drains, pressure problems and washer or dishwasher connections. What we find depends on the age of the house: older houses here mostly need worn parts replaced, while newer ones more often need a poorly installed fitting or valve corrected. Sewer and burst-line work fall under separate services.',
       },
       {
         q: 'What should I expect plumbing repair to cost me in Elsmere?',

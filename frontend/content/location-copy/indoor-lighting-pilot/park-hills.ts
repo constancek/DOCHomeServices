@@ -27,7 +27,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Park Hills',
-        body: 'In Park Hills, older rooms usually need more light and newer rooms usually need better light, so we plan the house as a whole. Counters in the kitchen get their own task light, recessed where the ceiling allows. The living room gets a general light and an accent or two, layered so the space doesn’t look flat under one fixture. Recessed lights carry even light down hallways and across open rooms. A basement gets coverage that reaches its corners, and each bedroom or bath gets a fixture that fits it. Condo plans wait on association rules. If a light won’t come on, check the bulb and the breaker first.',
+        body: 'In Park Hills, older rooms usually need more light and newer rooms usually need better light, so we plan the house as a whole. Counters in the kitchen get their own task light, recessed where the ceiling allows. The living room gets a general light and an accent or two, layered so the space doesn’t look flat under one fixture. Recessed lights carry even light down hallways and across open rooms. A basement gets coverage that reaches its corners, and each bedroom or bath gets a fixture that fits it. In a condo, the plan waits on association rules, since the association has a say in what changes. And if an existing light won’t come on, check the bulb and the breaker first, before planning anything new around it.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Park Hills',
@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Park Hills',
-        body: 'LED fixtures draw less electricity than old bulbs and last much longer, so upkeep shrinks over the years. They earn their keep in kitchens, family rooms and basements that stay lit for hours. In the older houses beside Devou Park, plenty of fixtures still run inefficient bulbs, and in newer homes LED is a simple step past what the builder left behind. A basement finish or a kitchen refresh is a good moment to make the change.',
+        body: 'LED fixtures draw less electricity than old bulbs and last much longer, so upkeep shrinks over the years. They earn their keep fastest in kitchens, family rooms and basements that stay lit for hours. The starting point differs by house: in the older homes beside Devou Park, plenty of fixtures still run inefficient bulbs, while in newer homes LED is a simple step past what the builder left behind. Either way, a basement finish or a kitchen refresh is a good moment to make the change.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Indoor Lighting',

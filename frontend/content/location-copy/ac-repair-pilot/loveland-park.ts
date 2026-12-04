@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'Loveland Park splits between old river lot houses and homes built from the 1980s on, and that split decides most repairs. Census figures put 37.1% of homes before 1960, where central air was usually added later through tight ductwork. Electricity is the most common heat, often through a heat pump, and 10.4% of homes still burn fuel oil, so the AC coil may sit on an oil furnace. We find the fault and price it before any work starts.',
   emergencyParagraph:
-    'Older Loveland Park houses with add-on air can warm up fast once the AC quits, and that’s a real risk for older residents and infants. The National Weather Service counts about 21 days a year at 90 degrees or higher in the Cincinnati area. We repair central air and heat pumps, and most calls are same day, weekends included.',
+    'Older houses in Loveland Park with add-on air can warm up fast once the AC quits, and that’s a real risk for older residents and infants. Hot days are common enough here, since the National Weather Service counts about 21 days a year at 90 degrees or higher in the Cincinnati area. We repair central air and heat pumps, and most calls are same day, weekends included.',
   commonIntro:
     'Loveland Park AC calls split between older lot houses with add-on air and newer homes on their first system. These come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Loveland Park?',
-        body: 'The age of the equipment matters more than the age of the house. A 1930s lot house might have a condenser that’s a few years old, and a fan motor on that one is worth fixing. A system that came with a 2000s house and has a failed compressor is usually worth replacing. If your house heats with oil, a replacement is a good time to ask about a heat pump. We’ll price both. We handle the permit on either side of the county line. Watch your Duke Energy bill: if it rises with normal weather, a slow leak or a dirty coil is the usual reason.',
+        body: 'The age of the equipment matters more than the age of the house. A 1930s lot house might have a condenser that’s a few years old, and a fan motor on that one is worth fixing, while a system that came with a 2000s house and has a failed compressor is usually worth replacing. If your house heats with oil, a replacement is a good time to ask about a heat pump, and we’ll price both. Whichever you choose, we handle the permit on either side of the county line. Between visits, watch your Duke Energy bill: if it rises with normal weather, a slow leak or a dirty coil is the usual reason.',
       },
     ],
     whyTitle: 'Why Loveland Park Homeowners Call Us',

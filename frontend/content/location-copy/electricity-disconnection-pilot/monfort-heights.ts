@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'If half the rooms in a house in Monfort Heights have gone dead, the usual culprit is one lost leg of the service, either out at the drop or inside the panel. Should the utility disconnect over it, the meter stays off until our electrician corrects the owner’s side and the inspector accepts the repair. Census figures put the median house around North Bend and West Fork roads at 1975, mostly detached, part mid-century and part built since 2000. You see a written figure after the diagnosis.',
   emergencyParagraph:
-    'When the utility cuts the service in Monfort Heights, the furnace or air conditioner quits and so does the sump pump. Don’t walk under a meter box sagging off its wall. A wire down on North Bend Road gets a 911 call and a call to Duke Energy. Our electricians are usually out that same day, weekends too.',
+    'When the utility cuts the service in Monfort Heights, the furnace or air conditioner quits and so does the sump pump, leaving the house exposed until power returns. Keep clear of a meter box sagging off its wall, and if a wire is down on North Bend Road, call 911 and then Duke Energy. Our electricians are usually out that same day, weekends too.',
   commonIntro:
     'Along North Bend Road and the side streets of Monfort Heights, a disconnection usually begins with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Monfort Heights',
-        body: 'Before anything gets touched, our electrician traces the whole service on a house in Monfort Heights, mast and weatherhead, entrance cable, meter base, panel, ground and bond. In a 1970s house the fault often lives in the panel; in one built since 2000, storm damage outside is the likelier find. That sets the permit. We repair what failed, bring the grounding to the standard inspectors check against now, and ask for the inspection the same day the job is booked. Once the meter goes back, breakers are turned on individually, the panel is labelled and any concerns go down on paper.',
+        body: 'Before anything gets touched, our electrician traces the whole service on a house in Monfort Heights, covering the mast and weatherhead, entrance cable, meter base, panel, ground and bond. In a 1970s house the fault often lives in the panel, while in one built since 2000, the likelier find is storm damage outside, and where the fault sits sets the permit. We repair what failed, bring the grounding to the standard inspectors check against now, and ask for the inspection the same day the job is booked. Once the meter goes back, breakers are turned on individually, the panel is labeled and any concerns go down on paper.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Monfort Heights',
-        body: 'When a crew tags a service in Monfort Heights, it has usually found a doubtful panel, no working ground or conductors showing bare copper. The tag stops the utility from energising until the real cause is put right, and fixing only the ugly part won’t do it. The tag lifts after a licensed electrician makes the correction and the inspector signs. Save the tag or hanger, because the reason printed on it shortens our search. Nobody touches a sealed meter but the utility. Ohio counts tampering with it as a crime, and it would put power into equipment the crew already refused.',
+        body: 'When a crew tags a service in Monfort Heights, it has usually found a doubtful panel, no working ground or conductors showing bare copper. The tag stops the utility from energizing until the real cause is put right, and fixing only the ugly part won’t do it. It lifts after a licensed electrician makes the correction and the inspector signs. Save the tag or hanger, because the reason printed on it shortens our search. Leave the sealed meter alone, since nobody touches it but the utility: Ohio counts tampering with it as a crime, and it would put power into equipment the crew already refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Monfort Heights',
-        body: 'A house in Monfort Heights that went without a resident through a long sale or an estate settlement isn’t energised on trust; the mid-century ones can carry panels and grounding from another era. A walk-through can be all it takes, or the panel may need replacing, and that answer comes before the work. Matching the old gear or fitting a modern service sized for the house costs much the same in trade time and permits, so you see both figures.',
+        body: 'A house in Monfort Heights that went without a resident through a long sale or an estate settlement isn’t energized on trust, because the mid-century ones can carry panels and grounding from another era. A walk-through can be all it takes, or the panel may need replacing, and you get that answer before any work. If replacement is on the table, matching the old gear or fitting a modern service sized for the house costs much the same in trade time and permits, so you see both figures side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does disconnection repair cost in Monfort Heights?',
-        a: 'Restoring one dropped leg inside a panel is a small invoice; renewing an entire 1970s service is a big one, and the diagnosis tells us which you have. You then get a fixed figure on paper before we lift a tool, kept separate from anything the utility bills. Qualifying homeowners may finance.',
+        a: 'The cost depends on what failed. Restoring one dropped leg inside a panel is a small invoice, while renewing an entire 1970s service is a big one, and the diagnosis tells us which you have. Once we know, you get a fixed figure on paper before we lift a tool, kept separate from anything the utility bills. Qualifying homeowners may finance.',
       },
       {
         q: 'How long are we without power in Monfort Heights?',
@@ -54,7 +54,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'Can I put power back on myself in Monfort Heights?',
-        a: 'No. The seal and the meter both belong to the utility, and Ohio law treats breaking either as a criminal offence. Whatever fault prompted the cut is also still present, so early power would run through equipment the crew rejected. Our repair and the inspection have to happen first.',
+        a: 'No. The seal and the meter both belong to the utility, and Ohio law treats breaking either as a criminal offense. On top of that, whatever fault prompted the cut is still present, so turning power on early would send it through equipment the crew rejected. Our repair and the inspection have to happen first.',
       },
     ],
   },

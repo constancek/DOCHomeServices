@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'In Williamsburg, patio lighting often turns out to mean front porch lighting. General Lytle laid the village out in 1796 beside the East Fork, and Census figures show close to three homes in ten predate 1940, so plenty of houses near Main Street keep a wooden porch, one ceiling lamp and no outlet outdoors at all. Houses built later toward the edge of the village more often have a rear deck and a single lamp by the back door. We take a look, plan a feed and quote before digging.',
+    'In Williamsburg, patio lighting often turns out to mean front porch lighting. General Lytle laid the village out in 1796 beside the East Fork, and Census figures show close to three homes in ten predate 1940, so plenty of houses near Main Street keep a wooden porch, one ceiling lamp and no outlet outdoors at all. Houses built later toward the edge of the village more often have a rear deck and a single lamp by the back door. Either way, the job usually starts with getting power outside, so we take a look, plan a feed to where the light should go and quote it before digging.',
   commonIntro:
     'From the old porches near Main Street to the newer decks on the edge of the village, owners and landlords in Williamsburg tend to ask us about these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Williamsburg',
-        body: 'A roofed wooden porch is a damp location, so a schoolhouse pendant or flush ceiling lamp with a damp rating sits well under it, while a post lamp by uncovered steps needs a wet rating. On a back deck, little lights under the handrail and in each stair riser keep the boards plain to see. Café bulbs across a yard hang on a tensioned support wire, with strain relief so no bulb holds weight. If an outdoor outlet goes dead, push its reset button first and look at the breaker after that.',
+        body: 'A roofed wooden porch is a damp location, so a schoolhouse pendant or flush ceiling lamp with a damp rating sits well under it, while a post lamp by uncovered steps takes the rain directly and needs a wet rating. On a back deck, little lights under the handrail and in each stair riser keep the boards plain to see. Café bulbs strung across a yard hang on a tensioned support wire, with strain relief so no bulb holds weight. String lights and other plug-in pieces draw from an outdoor outlet, and if that outlet goes dead, push its reset button first and look at the breaker after that.',
       },
       {
         title: 'Patio Lighting Layouts in Williamsburg',
@@ -35,7 +35,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Williamsburg',
-        body: 'Older village houses rarely have an outdoor outlet, and the porch lamp often hangs from tired wiring. A new circuit, with an indoor switch if you want one, can run through the porch ceiling, an eave or a slot under the yard. Each one gets ground-fault protection and weatherproof boxes against January lows near 23°F. Clermont County Building Inspection handles permits, and we pull one where needed.',
+        body: 'Older village houses rarely have an outdoor outlet, and the porch lamp often hangs from tired wiring, so getting proper power out there comes first. A new circuit, with an indoor switch if you want one, can run through the porch ceiling, an eave or a slot under the yard, and each one gets ground-fault protection and weatherproof boxes to stand up to January lows near 23°F. Clermont County Building Inspection handles permits, and we pull one where needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Patio Lighting',

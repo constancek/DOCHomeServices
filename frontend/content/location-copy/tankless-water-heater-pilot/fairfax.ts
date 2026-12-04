@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Nearly half of Fairfax was standing before 1940, and Census figures put the village median at 1942. A pre-war basement here can take a tankless heater, but rarely as is: the old gas pipe is usually too thin for it, and it can’t vent up the furnace’s masonry chimney, so a new flue leaves through the foundation wall. Most houses already have gas service. Roughly one home in four is rented, and there the landlord decides. Every piece of that is in a written price you approve first.',
+    'Nearly half of Fairfax was standing before 1940, and Census figures put the village median at 1942. A pre-war basement here can take a tankless heater, but rarely as is: the old gas pipe is usually too thin for it, and it can’t vent up the furnace’s masonry chimney, so a new flue leaves through the foundation wall. Most houses at least have gas service already, so there is a line to build from. Roughly one home in four is rented, and there the landlord decides. Every piece of that is in a written price you approve first.',
   emergencyParagraph:
-    'Leaking heater: twist the cold valve shut, then turn off the gas cock or the breaker. Gas smell: get outside without flipping switches or relighting, then call the gas utility. Carbon monoxide alarm: everybody out, now. Without hot water, infants, older folks and anyone unwell suffer first. In Fairfax we come same day on most calls, weekends included.',
+    'If the heater is leaking, twist the cold valve shut, then turn off the gas cock or the breaker. If you smell gas, get outside without flipping switches or relighting anything, then call the gas utility, and if a carbon monoxide alarm sounds, everybody gets out right away. Without hot water, infants, older folks and anyone unwell suffer first, and in Fairfax we come same day on most calls, weekends included.',
   commonIntro:
     'In Fairfax, tankless questions tend to come from one of these situations:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Fairfax',
-        body: 'A tankless heater lights the moment a tap opens and warms water on its way past, so there’s no reservoir to drain; it bolts to a wall and frees the floor. In a basement from the 1930s in Fairfax the real questions are the gas pipe, which often has to be upsized from the meter, a route for the new flue, and how many taps you use at once. We pull the permit where one is needed. A small household with a working tank gains little from all that pipe and venting, so keep the tank. Financing is offered, without prepayment penalties.',
+        body: 'A tankless heater lights the moment a tap opens and warms water on its way past, so there’s no reservoir to drain; it bolts to a wall and frees the floor. In a basement from the 1930s in Fairfax the real questions are the gas pipe, which often has to be upsized from the meter, a route for the new flue, and how many taps you use at once, and we pull the permit where one is needed. A small household with a working tank gains little from all that pipe and venting, so keep the tank. For households where the switch does pay off, financing is offered, without prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Fairfax, and When You Don’t Need It',
-        body: 'Try the five-minute list first. Confirm the gas cock is open and the breaker is up; gas models still need a live outlet, so check for a tripped GFCI. Rinse the small cold inlet screen. A tap barely opened may not wake the burner, and a cold pocket between showers is normal. Don’t restart a heater that’s been in floodwater. Phone us when a fault code keeps coming back, temperature won’t settle, ignition fails, the unit dies mid-shower, scale builds up, or water shows underneath. We price a fix and a replacement, judged on the heater, and you choose.',
+        body: 'Try the five-minute list first. Confirm the gas cock is open and the breaker is up, and remember that gas models still need a live outlet, so check for a tripped GFCI too. Then rinse the small cold inlet screen. Some behavior isn’t a fault at all: a tap barely opened may not wake the burner, and a cold pocket between showers is normal. One rule overrides the list, which is never to restart a heater that’s been in floodwater. Phone us when a fault code keeps coming back, temperature won’t settle, ignition fails, the unit dies mid-shower, scale builds up, or water shows underneath. We price a fix and a replacement, judged on the heater, and you choose.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Fairfax',
@@ -42,7 +42,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Putting a wall heater into a pre-war basement in Fairfax is careful work around old gas pipe and masonry, and we’ve done it for years. Family owned since 1993, licensed, insured, background checks on all staff.',
+      'Putting a wall heater into a pre-war basement in Fairfax is careful work around old gas pipe and masonry, and we’ve done it for years as a company that has been family owned since 1993, licensed and insured, with background checks on all staff.',
     sharedFaqs: [
       {
         q: 'How do you price a tankless water heater in Fairfax?',

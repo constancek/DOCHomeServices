@@ -33,11 +33,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in CUF',
-        body: 'In CUF, wind and falling limbs both end up working on old masts. Weight landing across the overhead wires yanks on the pipe at the building end, and the pole barely flinches. A gusty season does the same yanking in small doses. It turns into a real job once the flashing where the mast pierces the roof, or the clamp gripping the wires, has been pried loose. Rain then finds the meter, and power stays off until that’s fixed. Storm damage goes through the owner’s insurer, never the utility. After a storm, look up from the sidewalk for a tipped pipe, a loose weatherhead or a meter can leaning out.',
+        body: 'In CUF, wind and falling limbs both end up working on old masts. Weight landing across the overhead wires yanks on the pipe at the building end while the pole barely flinches, and a gusty season does the same yanking in small doses. It turns into a real job once the flashing where the mast pierces the roof, or the clamp gripping the wires, has been pried loose, because rain then finds the meter and power stays off until that’s fixed. After a storm, look up from the sidewalk for a tipped pipe, a loose weatherhead or a meter can leaning out. If you spot one, the storm damage goes through the owner’s insurer, never the utility.',
       },
       {
         title: 'The Utility’s Side and Yours in CUF',
-        body: 'In CUF, ownership splits at the wall of the building. The utility keeps the overhead line from the pole and the meter, and the owner keeps the mast, weatherhead, riser, conductors and meter can. On the day, power gets cut, our electricians put in a single day, Inspection Bureau, Inc. (IBI) signs it off, and the building is switched back on. Filing the permit at booking spares tenants a longer wait in the dark.',
+        body: 'In CUF, ownership splits at the wall of the building: the utility keeps the overhead line from the pole and the meter, and the owner keeps the mast, weatherhead, riser, conductors and meter can. The repair day follows from that split. Power gets cut, our electricians put in a single day on the owner’s side, Inspection Bureau, Inc. (IBI) signs it off, and the building is switched back on. Filing the permit at booking spares tenants a longer wait in the dark.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Mast Repair',

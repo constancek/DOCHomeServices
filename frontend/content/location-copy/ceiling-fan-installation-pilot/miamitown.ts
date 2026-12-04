@@ -27,7 +27,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Miamitown',
-        body: 'Most apartment bedrooms do fine with a compact fan, and the bigger blade sweeps make sense only in an open living area. A unit with a low ceiling needs a flush model so nobody clips it reaching up. In the older houses with tall ceilings, a down rod lowers the blades to where the air helps. Balconies and covered porches take weather-rated fans only. If the overhead light is the room’s only light, pick a fan carrying its own light kit. A higher airflow rating means more air. Owners buying several of one model should size it for the smallest room first.',
+        body: 'Most apartment bedrooms do fine with a compact fan, and the bigger blade sweeps make sense only in an open living area. A unit with a low ceiling needs a flush model so nobody clips it reaching up, while in the older houses with tall ceilings a down rod lowers the blades to where the air helps. Balconies and covered porches take weather-rated fans only. If the overhead light is the room’s only light, pick a fan carrying its own light kit so the room doesn’t go dark. When comparing cartons, a higher airflow rating means more air. Owners buying several of one model for their units should size it for the smallest room first.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Miamitown',

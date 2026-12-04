@@ -27,7 +27,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in West Chester',
-        body: 'In West Chester, the gear worth protecting is mostly younger than the house, such as a replacement air conditioner, a furnace or heat pump with its own board, and the appliances and smart devices that all run on electronics. A thunderstorm isn’t required. Grid switching and big appliances cycling send small surges down the wiring often, and those slowly break down circuit boards. A protector at the breaker box steers the excess to ground before the room circuits carry it, sparing the heating and cooling system, helping electronics hold up longer, cutting the risk of a fire from a spike, and making storm nights easier.',
+        body: 'In West Chester, the gear worth protecting is mostly younger than the house, such as a replacement air conditioner, a furnace or heat pump with its own board, and the appliances and smart devices that all run on electronics. That gear can be damaged without any thunderstorm, because grid switching and big appliances cycling send small surges down the wiring often, and those slowly break down circuit boards. A protector at the breaker box steers the excess to ground before the room circuits carry it, sparing the heating and cooling system, helping electronics hold up longer, cutting the risk of a fire from a spike, and making storm nights easier.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in West Chester',

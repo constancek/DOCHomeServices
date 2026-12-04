@@ -4,7 +4,7 @@ export const springdale: LocationServiceCopy = {
   localParagraph:
     'In Springdale, Duke Energy Ohio restores a disconnected service only after the owner’s equipment has been repaired by a licensed electrician and, in most cases, passed by an inspector. Census figures put the median home at 1971, so many panels and meter sockets are originals, and the grounding may lag present code. Another pattern here is a cut that follows a failed inspection, where a basement or addition was wired with no permit. We diagnose first, then you approve a written price.',
   emergencyParagraph:
-    'A dead service in Springdale means a cold or hot house and a sump pump that won’t start, and the longer it lasts, the dearer it gets. If the meter box has come off its mounting, keep your distance. Report a downed line to 911 and the utility first. Our electricians reach most of these the same day, weekends too.',
+    'A dead service in Springdale means a cold or hot house and a sump pump that won’t start, and the longer it lasts, the dearer it gets. Before any repair, keep your distance if the meter box has come off its mounting, and report a downed line to 911 and the utility first. Once that’s done, our electricians reach most of these the same day, weekends too.',
   commonIntro:
     'Springdale has a lot of 1960s and 1970s houses, townhouses and apartments, and these causes show up most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Springdale',
-        body: 'Dark houses get a full survey before any parts are ordered. Outside, we look over the service head, riser and entrance cable; inside, the meter socket, breaker box and every ground and bonding connection. That points to riser work, a new socket or a new panel, and tells us which permit the city needs. Alongside the failed part, grounding and bonding are corrected to current code, since the inspector will look at them. The inspection request goes to the city the day you approve the work. With the meter back in, breakers are switched on singly and labelled, and you get a written list of concerns.',
+        body: 'Dark houses get a full survey before any parts are ordered. Outside, we look over the service head, riser and entrance cable; inside, the meter socket, breaker box and every ground and bonding connection. That points to riser work, a new socket or a new panel, and tells us which permit the city needs. Alongside the failed part, grounding and bonding are corrected to current code, since the inspector will look at them, and the inspection request goes to the city the day you approve the work. With the meter back in, breakers are switched on singly and labeled, and you get a written list of concerns.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Springdale',
-        body: 'In this city the tags we see follow a familiar set of faults, such as an unsafe panel, a ground that’s missing, bare conductors, or wiring that flunked inspection or never had a permit. The instruction is not to energise, and tidying the obvious problem changes nothing. The tag comes down when the cause is properly corrected by a licensed electrician and the work is signed by an inspector. Hang on to it, because the fault is usually written there. The meter, pulled or locked, is the utility’s, and Ohio makes tampering with it a crime. On a faulted service it would also put power into equipment already ruled unsafe.',
+        body: 'In this city the tags we see follow a familiar set of faults, such as an unsafe panel, a ground that’s missing, bare conductors, or wiring that flunked inspection or never had a permit. The instruction on the tag is not to energize, and tidying the obvious problem changes nothing. It comes down only when a licensed electrician properly corrects the cause and an inspector signs the work, so hang on to the tag, because the fault is usually written there. The meter, pulled or locked, is the utility’s, and Ohio makes tampering with it a crime. Forcing it back on would also put power into equipment already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Springdale',
-        body: 'Townhouses and apartments empty between leases, and houses that lingered on the market, get a slower check before they’re energised. A short inspection is enough for some; others need a new panel, and you’ll hear which once we’ve looked. Rebuilding the original service runs to the same labour, permit and inspection as a properly sized modern one, so both numbers go on the quote for you to pick.',
+        body: 'Townhouses and apartments left empty between leases, and houses that lingered on the market, get a slower check before they’re energized. A short inspection is enough for some, while others need a new panel, and you’ll hear which once we’ve looked. Rebuilding the original service takes the same labor, permit and inspection as a properly sized modern one, so both numbers go on the quote for you to pick.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'How long before the power is restored in Springdale?',
-        a: 'A single day often covers our repair. Most of the waiting is the inspection, which follows the city’s timetable, so the request goes in when the job is scheduled, not at the end. Nothing we do saves more waiting than that.',
+        a: 'A single day often covers our repair. Most of the waiting is the inspection, which follows the city’s timetable, so we put the request in when the job is scheduled rather than at the end, and nothing else we do saves more waiting than that.',
       },
       {
         q: 'Can I break the meter seal and switch the power back on?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Sharonville is younger than most suburbs around it, which changes how a spa job goes. Census figures date the median home to 1974, and more houses went up in the 1980s and 1990s than in any earlier stretch, so lots of panels still have a blank slot or two. Then the real questions become where the tub sits, how long the conduit runs and whether the yard floods. We still hold your panel against the spa’s printed requirements and quote it before any trenching.',
+    'Sharonville is younger than most suburbs around it, which changes how a spa job goes. Census figures date the median home to 1974, and more houses went up in the 1980s and 1990s than in any earlier stretch, so lots of panels still have a blank slot or two. With room in the panel more likely, the real questions become where the tub sits, how long the conduit runs and whether the yard floods. Even so, we hold your panel against the spa’s printed requirements and quote it before any trenching.',
   commonIntro:
     'From the subdivisions off Sharon Road to the streets near Mill Creek, most of the spa calls we get start with one of these four in Sharonville:',
   localFaqs: [
@@ -48,7 +48,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price hot tub wiring in Sharonville?',
-        a: 'After a look inside the panel, you receive one flat number to sign off on. Three things shape it, namely the spare room and capacity left in that panel, the length of conduit out to the tub, and whether the panel has to be replaced first. Qualifying homeowners can finance.',
+        a: 'You get one flat number to sign off on after we look inside the panel. It depends on the spare room and capacity left in that panel, the length of conduit out to the tub, and whether the panel has to be replaced first. Qualifying homeowners can finance the total.',
       },
       {
         q: 'How quickly can a hot tub be wired in Sharonville?',

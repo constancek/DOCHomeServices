@@ -27,7 +27,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Western Hills',
-        body: 'In Western Hills, postwar lots suit uplights and spots beneath the old trees, short path heads along the side drive and front walk, and well lights sunk into the shrub beds against the brick. Every head we set is LED. It sips so little power that the last stake down a long side drive stays as strong as the first. Old wind-up timers come out in favor of a dusk sensor and a digital clock, and split circuits let the front and back keep separate hours. If a run dies, check the GFCI receptacle, the breaker and the clock first.',
+        body: 'In Western Hills, postwar lots suit uplights and spots beneath the old trees, short path heads along the side drive and front walk, and well lights sunk into the shrub beds against the brick. Every head we set is LED, which sips so little power that the last stake down a long side drive stays as strong as the first. Old wind-up timers come out in favor of a dusk sensor and a digital clock, and split circuits let the front and back keep separate hours. If a run ever goes dark, check the GFCI receptacle, the breaker and the clock first, because the fixtures are rarely where the trouble starts.',
       },
       {
         title: 'Landscape Lighting Design in Western Hills',

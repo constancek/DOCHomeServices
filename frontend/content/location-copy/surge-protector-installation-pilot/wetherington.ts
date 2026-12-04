@@ -27,15 +27,15 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Wetherington',
-        body: 'Lightning makes the news, but the spikes that do the slow damage are humbler. The grid switches loads, the condenser and the refrigerator start and stop, and each little jolt bruises a circuit board somewhere. Houses in Wetherington are young enough to be full of those boards, from the furnace control to the oven keypad. Mounting a protector at the breaker box sends the surplus to ground first, which keeps the cooling equipment out of harm’s way, stretches the working life of everything plugged in, and trims the chance of a spike starting a fire. Storm nights over West Chester Township get calmer.',
+        body: 'Lightning makes the news, but the spikes that do the slow damage are humbler. The grid switches loads, the condenser and the refrigerator start and stop, and each little jolt bruises a circuit board somewhere. Houses in Wetherington are young enough to be full of those boards, from the furnace control to the oven keypad. Mounting a protector at the breaker box sends the surplus to ground first, which keeps the cooling equipment out of harm’s way, stretches the working life of everything plugged in, and trims the chance of a spike starting a fire, so storm nights over West Chester Township get calmer too.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Wetherington',
-        body: 'A protector at the breaker box isn’t for everyone. If your worry is one television and a laptop, two decent outlet strips will handle it, and our electrician will say so instead of quoting. Most owners here have more riding on the wiring, from central air and a gas furnace to a keypad dishwasher and a rack of networked gadgets, and that’s when the breaker-box unit pulls its weight, with strips left by the screens. Rule out two things. Flicker or breakers dropping for no reason can mean a slack connection rather than spikes, so we look there. An old strip that swallowed a big hit may be spent.',
+        body: 'A protector at the breaker box isn’t for everyone. If your worry is one television and a laptop, two decent outlet strips will handle it, and our electrician will say so instead of quoting. Most owners here have more riding on the wiring, from central air and a gas furnace to a keypad dishwasher and a rack of networked gadgets, and that’s when the breaker-box unit pulls its weight, with strips left by the screens. Before buying one, rule out two things. Flicker or breakers dropping for no reason can mean a slack connection rather than spikes, so we look there first, and an old strip that swallowed a big hit may simply be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Wetherington',
-        body: 'The protector has to land in an open slot at the right spot in the breaker box, wired short and straight. Boxes in Wetherington are rarely ancient, yet one that is packed or failing gets sorted first, through Electrical Panel Replacement, and only if you agree. We follow the electrical code and the maker’s instructions, then meter the unit to prove it works. Where a permit and inspection apply, we file and schedule both.',
+        body: 'The protector has to land in an open slot at the right spot in the breaker box, wired short and straight. Boxes in Wetherington are rarely ancient, yet one that is packed or failing gets sorted first, through Electrical Panel Replacement, and only if you agree. Once the box has a proper place for it, we follow the electrical code and the maker’s instructions, then meter the unit to prove it works. Where a permit and inspection apply, we file and schedule both.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Surge Protection',
@@ -52,7 +52,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'Can a capable homeowner fit a surge protector at the breaker box?',
-        a: 'Our advice is no. Fitting one means working inside a live box, and a sloppy termination can leave a unit that looks installed yet stops nothing. A licensed electrician follows code and the maker’s instructions, then checks with a meter that it’s working and tight. We’ll handle any permit.',
+        a: 'Our advice is no. Fitting one means working inside a live box, and a sloppy termination can leave a unit that looks installed yet stops nothing. A licensed electrician follows code and the maker’s instructions, then checks with a meter that it’s working and tight, and if the job calls for a permit, we handle that as well.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'In Miamitown, most sewer calls come from buildings, not houses. Census figures show about four in five households rent and over six in ten homes sit in buildings of five or more units, many from the 1980s and 1990s. One line can carry a whole building’s waste, so one clog backs up several apartments. Older homes near Front Street, nearly a third of the stock, add roots to the list. This page speaks to owners and landlords, and to tenants, who report backups. Owners approve a flat written price first.',
+    'In Miamitown, most sewer calls come from buildings, not houses. Census figures show about four in five households rent and over six in ten homes sit in buildings of five or more units, many from the 1980s and 1990s. In those buildings one line can carry everyone’s waste, so a single clog backs up several apartments at once. Older homes near Front Street, nearly a third of the stock, bring roots into the picture as well. This page speaks to owners and landlords, who approve a flat written price before work starts, and to tenants, who report the backups.',
   emergencyParagraph:
-    'Sewage welling up in a ground-floor unit is contaminated, so keep children and pets back and look in on older neighbours who live alone. Ask everyone on the line to stop running water. If the level climbs and the main valve is safely reachable, shut it. Most calls get a plumber the same day, weekends too.',
+    'Sewage welling up in a ground-floor unit is contaminated, so keep children and pets back and look in on older neighbors who live alone. Ask everyone on the line to stop running water, and if the level climbs and the main valve is safely reachable, shut it. Most calls get a plumber the same day, weekends too.',
   commonIntro:
     'Apartment buildings near the Great Miami River tend to signal a failing line across several units at once, and these are the signs we hear about most in Miamitown.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'How is the cost of a sewer backup repair set in Miamitown?',
-        a: 'Pricing rests on what blocked the line and whether it needs clearing or a section replaced. Jetting river silt out of an apartment building’s lateral is lighter work than replacing caved-in pipe beneath a driveway. We would only be guessing on the phone. The owner signs a flat figure once the camera has looked, and qualifying homeowners can finance.',
+        a: 'Pricing rests on what blocked the line and whether it needs clearing or a section replaced. Jetting river silt out of an apartment building’s lateral in Miamitown is lighter work than replacing caved-in pipe beneath a driveway, and the two can sound alike over the phone, so any number we gave before seeing the pipe would only be a guess. The owner signs a flat figure once the camera has looked, and qualifying homeowners can finance.',
       },
       {
         q: 'Will fixing a building’s sewer line in Miamitown mean digging?',

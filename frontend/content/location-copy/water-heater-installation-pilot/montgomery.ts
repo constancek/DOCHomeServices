@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'Montgomery is a town of owner-occupied, detached houses: nine in ten households own, and Census figures put the median year built at 1976. Most water heaters here sit somewhere we can reach easily, in a basement, a garage or a utility closet by the laundry, so replacement is usually simple. What needs attention is around the tank: shutoffs, connectors and a vent that may be as tired as the heater. If a part would do, that’s what we’ll quote.',
+    'Montgomery is a town of owner-occupied, detached houses: nine in ten households own, and Census figures put the median year built at 1976. Most water heaters here sit somewhere we can reach easily, in a basement, a garage or a utility closet by the laundry, so replacement is usually simple. What needs attention is everything around the tank, because the shutoffs, connectors and vent may be as tired as the heater itself, and we check them before quoting. If a part would do instead of a whole heater, that’s what we’ll quote.',
   emergencyParagraph:
-    'Water from the heater: shut the cold inlet at its top, then the gas cock or breaker. Gas in the air: walk out, hands off switches and the pilot, and call the gas company once you’re outside. A carbon monoxide alarm: out first. Babies, older relatives and anyone ill are most at risk. Same-day replacement on most calls, weekends included.',
+    'If water is coming from the heater, shut the cold inlet at its top, then the gas cock or breaker. If you smell gas, walk out with your hands off the switches and the pilot, and call the gas company once you’re outside. If a carbon monoxide alarm sounds, get out first. Because babies, older relatives and anyone ill are most at risk, most calls get same-day replacement, weekends included.',
   commonIntro:
     'In the 1970s and 1980s houses around Montgomery, these signs usually mean it’s time for a new tank:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Montgomery',
-        body: 'Before picking a heater we ask about the house as it’s lived in now: who’s home, how many bathrooms, and when the hot water rush hits. Montgomery has Duke Energy gas, and most gas houses go back to gas after the flue and supply line check out; electric stays electric. We pull the plumbing permit and book the inspection. The old tank comes out with us. Tankless may come up once if the setup suits it. If a repair beats replacement, we’ll quote the repair and leave the tank alone.',
+        body: 'Before picking a heater we ask about the house as it’s lived in now: who’s home, how many bathrooms, and when the hot water rush hits. Fuel is usually settled by what’s already there. Montgomery has Duke Energy gas, and most gas houses go back to gas after the flue and supply line check out, while electric stays electric. We pull the plumbing permit, book the inspection and take the old tank away with us. Tankless may come up once if the setup suits it, and if a repair beats replacement, we’ll quote the repair and leave the tank alone.',
       },
       {
         title: 'Financing a New Water Heater in Montgomery',
@@ -46,7 +46,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a water heater in Montgomery?',
-        a: 'What sets it: the heater type, its fuel, what the flue or vent needs, and how easy the spot is to work in. Most basements and garages here are on the easy side. You get a flat figure after we look, Saturday or Tuesday alike, and work waits on your yes.',
+        a: 'Four things set it: the heater type, its fuel, what the flue or vent needs, and how easy the spot is to work in, and most basements and garages here are on the easy side. You get a flat figure after we look, Saturday or Tuesday alike, and work waits on your yes.',
       },
       {
         q: 'When is a water heater in Montgomery worth repairing?',

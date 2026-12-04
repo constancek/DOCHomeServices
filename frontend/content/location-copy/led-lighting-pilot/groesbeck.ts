@@ -27,7 +27,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Groesbeck',
-        body: 'In Groesbeck, the move to LED tends to begin wherever the lights burn longest, usually a family room or kitchen left on from dinner to bedtime. Inside an LED, current crosses a semiconductor that glows by itself, while an old bulb wasted most of its energy heating a filament. So the LED stays cool, uses less electricity and lasts far longer, and the savings build in rooms lit for hours. Our electrician sizes up the layout, proposes fixture spots, plans the wiring, installs, tests brightness and confirms code. A dark fixture may just need a new bulb or a dimmer rated for LED.',
+        body: 'In Groesbeck, the move to LED tends to begin wherever the lights burn longest, usually a family room or kitchen left on from dinner to bedtime. Inside an LED, current crosses a semiconductor that glows by itself, while an old bulb wasted most of its energy heating a filament. So the LED stays cool, uses less electricity and lasts far longer, and the savings build in rooms lit for hours. Our electrician sizes up the layout, proposes fixture spots, plans the wiring, installs, tests brightness and confirms code. If one of your current fixtures has gone dark, it may just need a new bulb or a dimmer rated for LED.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Groesbeck',
@@ -35,7 +35,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Groesbeck',
-        body: 'Out in the garage or a basement shop in Groesbeck, cool light at 4000K or above makes drill bits and wire colors easy to tell apart. Bedrooms and family rooms want something amber, and a dimmer lets you drop the family room down for a film. Over the kitchen counter, a high-CRI lamp is the difference between food looking appetizing and looking grey.',
+        body: 'Out in the garage or a basement shop in Groesbeck, cool light at 4000K or above makes drill bits and wire colors easy to tell apart. The rooms where you relax want the opposite, so bedrooms and family rooms get something amber, and a dimmer lets you drop the family room down for a film. Over the kitchen counter, a high-CRI lamp is the difference between food looking appetizing and looking gray.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Groesbeck Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const groesbeck: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for LED lighting in Groesbeck?',
-        a: 'LED hardware is inexpensive today, so what you pay for is mainly the electrician’s time and the wiring, such as recessed housings, under-cabinet runs, an extra circuit or replacement dimmers. The quantity of fixtures, the difficulty of the install and the lighting style shape one flat quote, given up front. Financing is offered to homeowners who qualify.',
+        a: 'LED hardware is inexpensive today, so what you pay for is mainly the electrician’s time and the wiring, such as recessed housings, under-cabinet runs, an extra circuit or replacement dimmers. The quantity of fixtures, the difficulty of the install and the lighting style shape one flat quote, given up front, and homeowners who qualify can finance that quote.',
       },
       {
         q: 'Why do my LED bulbs flicker in Groesbeck when I dim them?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Three things shape a basement lighting job in Addyston, namely what’s above your head, how much moisture creeps through the walls, and which breaker the new fixtures would ride on. The old pipe works village holds only 374 homes, Census figures say, with the typical one dating to 1965 and a fair number built before 1940 on Main, Church and First Street. Renters fill more than half of them, so landlords phone us often. One walk under the joists and a look at the panel gives us a firm number.',
+    'Three things shape a basement lighting job in Addyston, namely what’s above your head, how much moisture creeps through the walls, and which breaker the new fixtures would ride on. The old pipe works village holds only 374 homes, Census figures say, with the typical one dating to 1965 and a fair number built before 1940 on Main, Church and First Street. Renters fill more than half of them, so landlords phone us often. Whoever calls, one walk under the joists and a look at the panel answers all three questions and gives us a firm number.',
   commonIntro:
     'Below the houses along US 50 in Addyston, landlords and owners mostly ring us about these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Addyston',
-        body: 'Finished basements in Addyston tend to get recessed cans, since a flush housing steals no headroom from a short room and throws light wide rather than in one bright puddle. LED earns a place both in those cans and on bare joists. Output holds steady, the electric meter turns slower than with incandescent bulbs, and an enclosed cellar stays cooler. Before calling, swap in a known-good bulb, flip the switch and breaker, and press reset on a tripped GFCI, because a basement one can kill power elsewhere. Our visit runs from how you use the space through layout, placement, wiring, mounting, testing and a code check.',
+        body: 'Finished basements in Addyston tend to get recessed cans, since a flush housing steals no headroom from a short room and throws light wide rather than in one bright puddle. LED earns a place both in those cans and on bare joists, because output holds steady, the electric meter turns slower than with incandescent bulbs, and an enclosed cellar stays cooler. Our visit runs from how you use the space through layout, placement, wiring, mounting, testing and a code check. Before calling about a dead light, swap in a known-good bulb, flip the switch and breaker, and press reset on a tripped GFCI, because a basement one can kill power elsewhere.',
       },
       {
         title: 'Basement Lighting Layouts in Addyston',
-        body: 'Rentals in Addyston usually ask one basement to hold a washer, a furnace, tenant storage and sometimes a small bench. So we stack the light in layers. Cans or flat LED panels cover general brightness overhead, a stronger lamp hangs where clothes get folded or tools come out, and LED tape runs under storage shelves so labels stay readable. Bare joists let us drill and pull wire quickly, whereas drywall or ceiling tile slows things. Most installs are done within a day. Landlords choose the plan and book it, though any tenant may change a bulb.',
+        body: 'Rentals in Addyston usually ask one basement to hold a washer, a furnace, tenant storage and sometimes a small bench, so we stack the light in layers. Cans or flat LED panels cover general brightness overhead, a stronger lamp hangs where clothes get folded or tools come out, and LED tape runs under storage shelves so labels stay readable. Bare joists let us drill and pull wire quickly, whereas drywall or ceiling tile slows things, though most installs are done within a day. Landlords choose the plan and book it, though any tenant may change a bulb.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Addyston',
-        body: 'In 1937 the Ohio River swamped this village, so wiring or fixtures that have ever sat underwater get tested by us before anyone restores power. Sweating block walls call for damp-listed fixtures, plus GFCI on that circuit when code wants it. Piling lights onto an aging circuit can overload it, so we size up the panel, run a new line if required and quote that piece separately. Permits get pulled by us whenever the job calls for one.',
+        body: 'In 1937 the Ohio River swamped this village, so wiring or fixtures that have ever sat underwater get tested by us before anyone restores power. Moisture is the other basement problem here: sweating block walls call for damp-listed fixtures, plus GFCI on that circuit when code wants it. Once the fixtures are chosen, the circuit still has to carry them, and piling lights onto an aging one can overload it. So we size up the panel, run a new line if required and quote that piece separately, and we pull permits whenever the job calls for one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'How long does a basement lighting install take in Addyston?',
-        a: 'Most installs are done within a day. More fixtures or a sprawling layout add time. Exposed joists go quickest, while drywall or tile above means extra hours spent working overhead or cutting openings. We say which applies once we’ve seen your ceiling.',
+        a: 'Most installs are done within a day, with more fixtures or a sprawling layout adding time. Exposed joists go quickest, while drywall or tile above means extra hours working overhead or cutting openings, and we say which applies once we’ve seen your ceiling.',
       },
       {
         q: 'Does better basement lighting add value to a house in Addyston?',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck is mostly houses from the 1950s through the 1970s, with apartment complexes and some newer builds mixed in. Census figures put the median home at 1970 and show about a third of homes rented. Older ductwork here moves dust between rooms, while houses built since 2000 seal tighter and can hold stale air and cooking fumes. We test the air before we recommend anything, and every price is set before work starts. If changing the filter is enough, you’ll hear that from us.',
+    'Groesbeck is mostly houses from the 1950s through the 1970s, with apartment complexes and some newer builds mixed in, and Census figures put the median home at 1970 with about a third of homes rented. That mix shapes the air problems we find. Older ductwork here tends to move dust from room to room, while houses built since 2000 seal tighter and can trap stale air and cooking fumes inside. Because the cause differs from one house to the next, we test the air before we recommend anything, and every price is set before work starts. If changing the filter is enough, you’ll hear that from us.',
   commonIntro:
     'Across houses, apartments and manufactured homes in Groesbeck, these complaints come up again and again:',
   localFaqs: [
     {
       q: 'I rent an apartment in Groesbeck and the air feels damp. Can I hire you directly?',
-      a: 'Not directly in a managed complex. Send the management office a written note about the damp, and they choose who comes out. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping rentals fit and habitable, and dampness that lingers or turns to mold is within that. We fix air, not leases.',
+      a: 'Not directly in a managed complex. Send the management office a written note about the damp, and they choose who comes out. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping rentals fit and habitable, and dampness that lingers or turns to mold is within that. Once management calls, we handle the air itself, while the lease stays between you and them.',
     },
     {
       q: 'Can you improve the air in a manufactured home in Groesbeck?',
@@ -31,7 +31,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Value shows up fastest in a house where someone wheezes through allergy season or lives with asthma, where the dog sheds on everything, or where a shelf wiped on Monday is gray again by Wednesday. A damp lower level and bone-dry winter air make the case stronger. Spending is pointless while the filter is caked with dirt; a fresh one could settle it. One stuffy bedroom often gets by on a portable unit. A roof or pipe leak behind mold is a repair job before it is ours. Between visits, keep sofas and dressers off the supply vents and returns.',
+        body: 'Value shows up fastest in a house where someone wheezes through allergy season or lives with asthma, where the dog sheds on everything, or where a shelf wiped on Monday is gray again by Wednesday. A damp lower level and bone-dry winter air make the case stronger. Check the filter before spending anything, because while it is caked with dirt new equipment is pointless, and a fresh one could settle it. One stuffy bedroom often gets by on a portable unit, and mold with a roof or pipe leak behind it is a repair job before it is ours. Between visits, keep sofas and dressers off the supply vents and returns so the air can move.',
       },
       {
         title: 'Humidity and Filtration for Homes in Groesbeck',

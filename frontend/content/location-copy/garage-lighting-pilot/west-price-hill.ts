@@ -31,7 +31,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in West Price Hill',
-        body: 'A stronger bulb in the old socket only makes harder shadows. Several fixtures spread over a one-car ceiling light it front to back, so the car, the bench and the wall storage each get their share. Even coverage stops trips over the mower and cords and lights the steps up into the house. When the car is out, the same layout lights a hobby table or a weight bench with no dark side. Most of these take a few hours, depending on fixture count and wiring.',
+        body: 'A stronger bulb in the old socket only makes harder shadows. Several fixtures spread over a one-car ceiling light it front to back, so the car, the bench and the wall storage each get their share. Even coverage stops trips over the mower and cords and lights the steps up into the house. When the car is out, the same layout lights a hobby table or a weight bench with no dark side. Since the work comes down to how many fixtures go up and how the wiring reaches them, most of these take a few hours, depending on both.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in West Price Hill',
@@ -52,7 +52,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What garage lights are best for a postwar one-car garage in West Price Hill?',
-        a: 'LED shop fixtures suit most of them, with a low-profile panel where the ceiling sits low. Choose cold-rated models for a garage without heat. A white near 4000K reads clean and workshop-like without the blue look higher numbers give.',
+        a: 'LED shop fixtures suit most of them, with a low-profile panel where the ceiling sits low. If the garage has no heat, choose cold-rated models so the cold doesn’t slow them down. For color, a white near 4000K reads clean and workshop-like without the blue look higher numbers give.',
       },
     ],
   },

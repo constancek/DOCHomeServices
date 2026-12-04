@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was laid out in the 1920s, and Census figures show 36.8% of its housing from 1939 or earlier plus 26.3% from the 1940s. So most heaters we service in the village stand in old cellars, beside flue pipe that needs a close look, a drain cock that may weep once opened and gas fittings we check by hand. A smaller share sits in apartment closets, where the owner makes the call. The figure is settled before tools come out, and we’ll flag any heater not worth servicing.',
+    'Mariemont was laid out in the 1920s, and Census figures show 36.8% of its housing from 1939 or earlier plus 26.3% from the 1940s. So most heaters we service in the village stand in old cellars, beside flue pipe that needs a close look, a drain cock that may weep once opened and gas fittings we check by hand. A smaller share sits in apartment closets, where the owner makes the call. In either setting, the figure is settled before tools come out, and we’ll flag any heater not worth servicing.',
   commonIntro:
     'Requests from the village usually trace back to one of these:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mariemont',
-        body: 'Gas heat is the village norm, so a typical visit pairs draining with a burner and draft inspection. An electric heater trades that for element and thermostat readings. Tankless units are never drained; we descale them by circulating a cleaning solution through the heat exchanger and then clear the inlet screen. When a cellar tank nears its end, tankless gets one mention.',
+        body: 'Gas heat is the village norm in Mariemont, so a typical visit pairs draining with a burner and draft inspection. An electric heater trades that for element and thermostat readings. Tankless units are never drained; instead we descale them by circulating a cleaning solution through the heat exchanger and then clear the inlet screen. When a cellar tank nears its end, we mention tankless once as an option and leave the choice with you.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar heaters under the village’s older houses fill most of our calendar in Mariemont. Technicians are licensed, insured and drug-screened, and one promise covers the work: we make it right, or you don’t pay.',
+      'Cellar heaters under the village’s older houses fill most of our calendar in Mariemont, and the technicians who work on them are licensed, insured and drug-screened. One promise covers the work: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tune-up on a cellar water heater cost in Mariemont?',

@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Nearly four in five homes in Cherry Grove were built during the 1960s and 1970s, by Census figures, and plenty still carry their original panel. Close to half heat with electricity, a load those boxes seldom expected on top of central air and a modern kitchen. A charger for the car or a hot tub is often what finally sets the breakers tripping. We check the panel, breakers, the feed and the meter base, tell you if a repair will cover it, and fix the price before removal.',
   emergencyParagraph:
-    'A panel that buzzes, smells burnt, feels hot, sparks or looks scorched warrants a same-day call, as does a breaker that won’t stay on after a reset. Keep clear of a wet panel. Only turn the breaker off if you’re dry and the panel is cool. For smoke or fire, leave and call 911. Weekends get the same response.',
+    'A panel that buzzes, smells burnt, feels hot, sparks or looks scorched warrants a same-day call, as does a breaker that won’t stay on after a reset. Until we get there, keep clear of a wet panel, and only turn the breaker off if you’re dry and the panel is cool. For smoke or fire, leave and call 911. Weekends get the same response.',
   commonIntro:
     'Cherry Grove is almost entirely detached houses from the 1960s and 1970s, and these are the panel complaints their owners bring us:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Cherry Grove',
-        body: 'A house from 1971 was wired for the appliances of 1971. A new panel gives electric heat, central air, an electric range and a charger the capacity to run on the same cold or hot day without trips. Old fuses, wherever they remain, are swapped for breakers, and each circuit gets a label naming the room it feeds. Over nine in ten homes in Cherry Grove are owner-occupied, and at sale time the buyer’s home inspector looks at the panel. A new box with spare positions answers that before it comes up.',
+        body: 'A house from 1971 was wired for the appliances of 1971. A new panel gives electric heat, central air, an electric range and a charger the capacity to run on the same cold or hot day without trips. Old fuses, wherever they remain, are swapped for breakers, and each circuit gets a label naming the room it feeds. Over nine in ten homes in Cherry Grove are owner-occupied, so most of the people living here will be the sellers someday, and at sale time the buyer’s home inspector looks at the panel. A new box with spare positions answers that question before it comes up.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Cherry Grove',
@@ -37,7 +37,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Cherry Grove',
-        body: 'Electric heat gets counted first when we size the replacement, then whatever you plan to add, and the rating on the old box is ignored. A meter base or service line that needs work grows the job, with the reason shown first. Duke Energy Ohio owns its meter and line, so its crew does the disconnect and the reconnect. The permit closes after final inspection.',
+        body: 'Electric heat gets counted first when we size the replacement, then whatever you plan to add, while the rating on the old box is ignored. If the count turns up a meter base or service line that needs work, the job grows, and you see the reason before anything else. Duke Energy Ohio owns its meter and line, so its crew does the disconnect and the reconnect, and the permit closes once the work passes final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Electrical Panel Replacement',

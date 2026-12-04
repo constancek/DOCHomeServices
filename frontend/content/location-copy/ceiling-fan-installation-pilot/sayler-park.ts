@@ -31,16 +31,16 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Sayler Park',
-        body: 'In an old house in Sayler Park, wobble usually comes down to slack hardware. With power off, take a screwdriver round every blade iron and the hanger. Next, try the clip and stick-on weights from the carton. Check that chain and toggle aren’t fighting each other, and drop new cells into the handheld. Move the reverse slider when autumn or spring arrives. Fishing cable or a new toggle through plaster walls belongs to us, as does mounting on any lamp-only box, reaching a tall parlor, or a motor that drones, overheats or dims bulbs. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'In an old house in Sayler Park, wobble usually comes down to slack hardware, so start there. With the power off, take a screwdriver around every blade iron and the hanger, then try the clip and stick-on weights from the carton if it still rocks. If the fan won’t respond the way it should, check that the chain and toggle aren’t fighting each other and drop new cells into the handheld. Move the reverse slider when fall or spring arrives. Fishing cable or a new toggle through plaster walls belongs to us, as does mounting on any lamp-only box, reaching a tall parlor, or a motor that drones, overheats or dims bulbs. Because fan work often sits alongside other ceiling changes, we also do Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Sayler Park',
-        body: 'Old sash windows on the hillside let heat escape, and whatever stays behind rises toward the plaster. For December through March, switch to reverse and leave the speed at its slowest. Blades coax that trapped warmth down past the windows, floor and ceiling come closer in feel, and the gas furnace cycles less often. Bolted to a sound box, it’s safe either way.',
+        body: 'Old sash windows on the hillside let heat escape, and whatever warmth stays behind rises toward the plaster. From December through March, switch the fan to reverse and leave the speed at its slowest, so the blades coax that trapped warmth back down past the windows. Floor and ceiling come closer in feel, and the gas furnace cycles less often. As long as the fan is bolted to a sound box, running it in either direction is safe.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician opens the box and traces the wiring before any fan goes up. If balancing will fix it, you hear that first. Otherwise the new fan is secured to framing, wired to code and balanced, priced first.',
+      'A licensed electrician opens the box and traces the wiring before any fan goes up, and if balancing will fix the old one, you hear that first. Otherwise the new fan is secured to framing, wired to code and balanced, all at a price you see before we start.',
     sharedFaqs: [
       {
         q: 'How do you set the price for a ceiling fan in Sayler Park?',

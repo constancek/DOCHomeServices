@@ -37,12 +37,12 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Addyston',
-        body: 'In Addyston, the owner is responsible for the meter box, riser, cable, weatherhead and the mast pipe itself. Your utility shuts off the service before we touch anything and switches it back on only after an inspector has passed the job. The electrical work usually takes a single day. We file the permit and ask for the inspection on the day you book, which keeps the house from sitting dark longer than it must.',
+        body: 'In Addyston, the owner is responsible for the meter box, riser, cable, weatherhead and the mast pipe itself, so repairs on that side are yours to arrange. Your utility shuts off the service before we touch anything and switches it back on only after an inspector has passed the job, while the electrical work in between usually takes a single day. We file the permit and ask for the inspection on the day you book, which keeps the house from sitting dark longer than it must.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Addyston Choose Us for Mast Repair',
     whyParagraph:
-      'A licensed electrician walks the connection from the roof to the meter, then fixes or rebuilds the mast to code and seals the roof opening. The permit goes in when you book, and the owner approves a price before work.',
+      'A licensed electrician walks the connection from the roof to the meter to see what failed, then fixes or rebuilds the mast to code and seals the roof opening. The permit goes in when you book, and the owner approves a price before any of that work begins.',
     sharedFaqs: [
       {
         q: 'How much does mast repair cost in Addyston?',

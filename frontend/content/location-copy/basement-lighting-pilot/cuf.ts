@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Under a house in Fairview or Clifton Heights, the basement ceiling is usually low and crossed by beams, and that shapes every lighting plan in CUF. Census figures show more than four in ten homes went up in 1939 or earlier, and most homes here are rented, from two-family houses near UC to small apartment buildings. Basements come with the houses, so their owners are who call. Expect stone walls, porcelain sockets and wiring spliced by several owners. We size up the ceiling and circuit, then price it.',
+    'Under a house in Fairview or Clifton Heights, the basement ceiling is usually low and crossed by beams, and that shapes every lighting plan in CUF. Census figures show more than four in ten homes went up in 1939 or earlier, and most homes here are rented, from two-family houses near UC to small apartment buildings. The basements come with the houses, so it’s their owners who call us, and they should expect stone walls, porcelain sockets and wiring spliced by several owners over the years. We size up the ceiling and the circuit first, then price the work.',
   commonIntro:
     'These four come up most with landlords and owner-occupants in CUF.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in CUF',
-        body: 'Low beams make recessed lighting the natural fit in older houses around CUF. Housings tuck into the bays between them, nothing dangles at head height, and the light falls across the floor rather than in one bright circle. We pair those housings with LED, since its output stays even, it pulls less power than the old incandescent lamps and it keeps a cramped basement from warming up. Each job starts with how the space is used, then we measure headroom, mark the bays, run cable, mount, switch everything on to check brightness and confirm the work meets code. A dark socket deserves a new bulb and a breaker check first.',
+        body: 'Low beams make recessed lighting the natural fit in older houses around CUF. Housings tuck into the bays between them, nothing dangles at head height, and the light falls across the floor rather than in one bright circle. We pair those housings with LED, since its output stays even, it pulls less power than the old incandescent lamps and it keeps a cramped basement from warming up. Each job starts with how the space is used, then we measure headroom, mark the bays, run cable, mount, switch everything on to check brightness and confirm the work meets code. If an existing socket has simply gone dark, a new bulb and a breaker check come before any of that.',
       },
       {
         title: 'Basement Lighting Layouts in CUF',
@@ -35,7 +35,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in CUF',
-        body: 'Rubble and block foundations wick moisture, so lights near those walls get a damp rating and the circuit may need GFCI protection. In many two-family houses, one old circuit feeds the basement, the furnace and the washer together. We open the panel, see what that circuit carries and quote a dedicated one first if needed. City electrical permits are reviewed and inspected by Inspection Bureau, Inc., and we pull one whenever required.',
+        body: 'Rubble and block foundations wick moisture, so lights near those walls get a damp rating and the circuit may need GFCI protection. That circuit is often crowded as well, since in many two-family houses one old circuit feeds the basement, the furnace and the washer together. We open the panel, see what that circuit carries and quote a dedicated one first if needed. City electrical permits are reviewed and inspected by Inspection Bureau, Inc., and we pull one whenever required.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in CUF Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const cuf: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of basement lighting in CUF?',
-        a: 'The fixture count, where they hang, whether the beams and joists are bare or covered, and whether the basement needs its own circuit off the panel. Owners get a flat figure after we look and before we begin, and homeowners who qualify can use financing.',
+        a: 'The price comes down to the fixture count, where they hang, whether the beams and joists are bare or covered, and whether the basement needs its own circuit off the panel. Covered joists mean more care getting cable to each fixture, and a new circuit adds work at the panel. Owners get a flat figure after we look and before we begin, and homeowners who qualify can use financing.',
       },
       {
         q: 'How long is a basement lighting job in an old house in CUF?',

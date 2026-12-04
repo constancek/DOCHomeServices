@@ -18,15 +18,15 @@ export const metadata: Metadata = withSocial({
 });
 
 const benefits = [
-  { lead: 'Faster Charging Times', text: 'Level 2 chargers charge significantly faster than standard outlets. You gain more miles per charge, reducing downtime and making daily driving easier.' },
-  { lead: 'More Cost-Effective Charging', text: 'Home charging is often less expensive than using public stations. Many utility companies offer lower off-peak rates, helping reduce overall charging costs.' },
-  { lead: 'Greater Convenience', text: 'Vehicles charged overnight are ready in the morning. There is no need to search for public charging stations or wait in line.' },
-  { lead: 'Improved Safety', text: 'Professional installation ensures proper breaker sizing, wiring, and grounding. This prevents overheating and electrical strain.' },
+  { lead: 'Faster Charging Times', text: 'Level 2 chargers charge significantly faster than standard outlets, so each session adds more miles, which reduces downtime and makes daily driving easier.' },
+  { lead: 'More Cost-Effective Charging', text: 'Home charging is often less expensive than using public stations, and the gap widens when you charge overnight, since many utility companies offer lower off-peak rates that help reduce overall charging costs.' },
+  { lead: 'Greater Convenience', text: 'With a charger at home, the car fills up overnight and is ready in the morning, so there is no need to search for public charging stations or wait in line for one.' },
+  { lead: 'Improved Safety', text: 'A professional installation sizes the breaker and wire to the charger and grounds the circuit properly, which keeps the circuit from overheating and spares the rest of your electrical system the strain of a heavy nightly load.' },
 ];
 
 const process = [
-  { lead: 'Electrical Panel Assessment', text: 'We inspect your electric panel to determine available capacity. If upgrades are needed, we clearly explain your options.' },
-  { lead: 'Load Calculation', text: 'We calculate your total electrical demand. This ensures your EV charger operates safely alongside HVAC systems and other major appliances.' },
+  { lead: 'Electrical Panel Assessment', text: 'We inspect your electric panel to determine how much capacity is available for a charger. If upgrades are needed to carry it, we explain your options clearly so you can choose how to proceed.' },
+  { lead: 'Load Calculation', text: 'We calculate your total electrical demand, so we know the EV charger can run safely at the same time as your HVAC system and other major appliances.' },
   { lead: 'Equipment Selection', text: 'We help you choose the right charger based on your vehicle, daily mileage, and charging preferences.' },
   { lead: 'Professional Installation', text: 'Our licensed electricians complete the installation according to electrical code standards.' },
   { lead: 'Testing & Final Verification', text: 'We test the charger to confirm consistent performance and safe operation.' },
@@ -64,10 +64,10 @@ const panelSigns = [
 
 
 const faqs = [
-  { q: 'Do I need a professional electrician to install an EV charger?', a: 'Yes. Installing a Level 2 EV charger requires proper circuit sizing and panel evaluation. A licensed electrician makes sure the installation meets safety standards.' },
-  { q: 'How long does it take to install a home EV charging station?', a: 'Most installations take several hours. If panel upgrades are required, the project may take longer. We explain the timeline before we begin.' },
+  { q: 'Do I need a professional electrician to install an EV charger?', a: 'Yes. A Level 2 EV charger needs a circuit sized for it and a panel that can carry the added load, so the panel gets evaluated before anything is installed. A licensed electrician handles both and makes sure the installation meets safety standards.' },
+  { q: 'How long does it take to install a home EV charging station?', a: 'Most installations take several hours. The project may take longer if the panel needs upgrading to carry the charger, and because we check the panel first, we can explain the timeline before we begin.' },
   { q: 'Do I need a special electrical system for an EV charger?', a: 'Not a special system, but a dedicated one. A Level 2 charger wants its own 240-volt circuit, typically on a 40 to 60 amp breaker depending on the unit, and that only works if the panel has the capacity spare. We run a load calculation rather than eyeballing the panel. Where the capacity genuinely is not there, a load-management device that throttles charging when the house is busy is often cheaper than a service upgrade, and we will price both so you can choose.' },
-  { q: 'Can I install an EV charger outside?', a: 'Yes. Many charging units are rated for outdoor installation. Proper mounting and weather protection are essential, and we handle both.' },
+  { q: 'Can I install an EV charger outside?', a: 'Yes. Many charging units are rated for outdoor installation. To hold up outside, the unit needs proper mounting and weather protection, and we handle both as part of the install.' },
   { q: `Does ${site.name} offer financing options in ${site.serviceArea}?`, a: `Yes. We offer financing options to help make EV charger installation more affordable for homeowners across ${site.serviceArea}.` },
 ];
 
@@ -123,24 +123,27 @@ export default function EvChargersPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             EV charger installation across {site.serviceArea} usually comes down to whether the panel
-            has room for a dedicated 240-volt circuit, typically on a 40 to 60 amp breaker. We run a
-            load calculation instead of eyeballing it. When capacity is short, a load-management device
-            that slows charging while the house is busy often costs less than a service upgrade. If a
-            standard 120-volt outlet keeps up with your driving overnight, you may not need us. Both
-            routes get priced before any wire is pulled.
+            has room for a dedicated 240-volt circuit, typically on a 40 to 60 amp breaker. To answer
+            that properly we run a load calculation instead of eyeballing it, adding up everything the
+            house already draws. When the numbers show capacity is short, a
+            load-management device that slows charging while the house is busy often costs less than a
+            service upgrade, so we price both routes before any wire is pulled and you choose between
+            them. If a standard 120-volt outlet keeps up with your driving overnight, you may not need us.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Home EV Charger Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A home EV charging station puts charging on your schedule instead of a public station’s.
-            Plug in overnight and start each day with a full battery: no detours, no waiting in line.
+            A home EV charging station puts charging on your schedule instead of a public
+            station’s. Plug in overnight and you start each day with a full battery, with no
+            detours to a public charger and no waiting in line behind other drivers.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            But an EV charger adds real load to your electrical system. Done right, it needs the correct
-            circuit, proper grounding, and a panel that can handle the demand. Done wrong, it risks
-            overheating and electrical strain.
+            That convenience comes with real load on your electrical system, because a charger pulls
+            current for hours at a stretch every night. Done right, the installation gives it the correct
+            circuit, proper grounding and a panel that can handle the demand. Done wrong, the same nightly
+            draw risks overheating the wiring and straining the rest of the system.
           </p>
         </MainWithSidebar>
       </section>
@@ -149,7 +152,7 @@ export default function EvChargersPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/ev-benefits.webp)' }}
             role="img"
             aria-label="Electric vehicle charger connected to a car"
@@ -159,9 +162,9 @@ export default function EvChargersPage() {
               Benefits of a Home EV Charging Station
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Installing a home EV charging station offers convenience, efficiency, and long-term value.
-              Instead of relying on public charging stations, you gain control over your schedule and
-              energy costs. A professionally installed home EV charger provides:
+              Installing a home EV charging station means you stop relying on public charging stations
+              and take control of when you charge and what it costs. Done by a licensed electrician, a home
+              EV charger provides:
             </p>
             <ul className="mt-4 space-y-2">
               {benefits.map((b) => (
@@ -205,7 +208,7 @@ export default function EvChargersPage() {
             </ul>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing an EV charger installation plan"
@@ -236,8 +239,9 @@ export default function EvChargersPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Level 1 vs. Level 2 EV Chargers: What’s the Difference?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Not all EV chargers work the same way. Understanding the difference helps you choose the
-            right setup.
+            Not all EV chargers work the same way, and knowing how they differ in voltage and
+            charging speed helps you choose the setup that fits your car, your driving and your
+            panel.
           </p>
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
             <div className="card">
@@ -277,20 +281,22 @@ export default function EvChargersPage() {
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing an EV Charger Station</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            EV charger installation cost depends on several factors. These include the type of charger,
-            wiring distance, and whether your electric panel needs upgrading.
+            EV charger installation cost depends on several factors, including the type of
+            charger, how far the wiring has to run from the panel, and whether your electric
+            panel needs upgrading to carry the new load.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We offer financing options to make home EV charger installation more manageable. Our team
-            provides clear pricing and explains all available options before work begins.
+            Once we know which of those applies to your home, we give you clear pricing and explain the
+            available options before work begins, including the financing we offer to make home EV charger
+            installation more manageable.
           </p>
 
           {/* Upgrade your home */}
           <h2 className="mt-12 section-title text-brand-700">Upgrade Your Home With an EV Charging Station</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Installing an EV charger at home is a practical upgrade. It simplifies daily routines and
-            prepares your property for future electric vehicles. With a home EV charging station, you
-            can:
+            Installing an EV charger at home is a practical upgrade that simplifies the daily routine of
+            keeping the car charged, and the circuit stays in place to serve future electric vehicles too.
+            With a home EV charging station, you can:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {upgradeReasons.map((u) => (
@@ -308,9 +314,9 @@ export default function EvChargersPage() {
           {/* Panel upgrade */}
           <h2 className="mt-12 section-title text-brand-700">Does Your Electrical Panel Need an Upgrade?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Installing an EV charger increases demand on your home’s electrical system. Some older
-            panels may not have sufficient capacity to safely support a Level 2 EV charger. Your panel
-            may need upgrading if:
+            Installing an EV charger increases demand on your home’s electrical system, and that extra
+            demand is where some older panels fall short, because they were never sized to safely support
+            a Level 2 EV charger on top of everything else. Your panel may need upgrading if:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {panelSigns.map((p) => (
@@ -321,17 +327,18 @@ export default function EvChargersPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Upgrading your panel ensures stable power distribution and long-term safety. It also
-            prepares your home for future electrical improvements. Our electricians evaluate your panel
-            before installation so there are no surprises.
+            When any of those signs show up, an upgraded panel gives the charger stable power and keeps
+            the whole system safe over the long term, with room left over for future electrical
+            improvements. Our electricians evaluate your panel before installation, so if an upgrade is
+            needed you hear about it at the start rather than halfway through the job.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for EV Charger Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A Level 2 charger needs its own 240-volt circuit, and that only works if your panel has
-            room for it. {site.name} electricians check the panel first and tell you straight
-            whether it needs an upgrade.
+            A Level 2 charger needs its own 240-volt circuit, and that only works if your panel
+            has room for it. So before any talk of chargers, {site.name} electricians check the
+            panel and tell you straight whether it needs an upgrade.
           </p>
 
         </div>
@@ -365,8 +372,9 @@ export default function EvChargersPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule EV Charger Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to install an EV charger at home? {site.name} provides professional EV charger
-              installation across {site.serviceArea}. Call now or request an estimate.
+              {site.name} provides EV charger installation across {site.serviceArea}, starting with a
+              look at your panel. Call now or request an estimate and we will tell you what it takes
+              to charge your car in your own garage or driveway.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

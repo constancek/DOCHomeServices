@@ -31,16 +31,16 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord with several units, one spring round of all of them is the best value. A checkup also pays off for equipment with no records, a home you’ve just bought, a drain that backs up, water by the indoor unit, or a new rattle. Equipment serviced last year that runs normally can wait. If it has stopped cooling or the lines have iced, that’s AC Repair. If we’ve said replacement is the honest answer, save toward it, and window units never need us. Clean filters and a clear condenser are your part between visits. One tune-up a year is the norm.',
+        body: 'For a landlord with several units, one spring round covering all of them is the best value. A checkup also pays off in a few other cases around Florence: equipment with no service records, a home you’ve just bought, a drain that backs up, water pooling by the indoor unit, or a rattle that wasn’t there last year. Equipment serviced last year that runs normally can wait. If the system has stopped cooling or the lines have iced, the visit you want is AC Repair rather than a tune-up. If we’ve said replacement is the honest answer, save toward it, and window units never need us. Between visits, keeping the filters clean and the condenser clear is your part, and one tune-up a year is the norm.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Florence',
-        body: 'Straight central air only works in summer, so a spring checkup each year covers it. A heat pump earns its keep in every season, so it adds a fall appointment for heating, with the reversing valve and defrost controls tested then. A handful of condos use ductless mini-splits; we clean their wall heads and filters. Heat pump repairs are covered on our Heat Pumps page.',
+        body: 'Straight central air only works in summer, so a spring checkup each year covers it. A heat pump earns its keep in every season, so it adds a fall appointment for heating, with the reversing valve and defrost controls tested then. A handful of condos run ductless mini-splits instead, and for those we clean the wall heads and filters. If a heat pump needs repair rather than upkeep, that work is covered on our Heat Pumps page.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Book AC Maintenance With Us',
     whyParagraph:
-      'Condo associations, landlords juggling closet units, and families in 1970s houses keep us busy in Florence. Our crew carries licenses and insurance, every hire passes a background screen and drug test, and you okay a set figure beforehand.',
+      'Condo associations, landlords juggling closet units, and families in 1970s houses keep us busy in Florence, and each of them gets the same crew. That crew carries licenses and insurance, every hire passes a background screen and drug test, and you okay a set figure before any maintenance begins.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced in Florence?',
@@ -48,11 +48,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'How often should my AC be serviced?',
-        a: 'Yearly, and spring suits best, ahead of July and while openings are plentiful. Heat pumps deserve an extra autumn appointment, given they warm the place all winter long. Landlords tend to group their rentals into one or two consecutive days.',
+        a: 'Once a year, and spring suits best, ahead of July and while appointment openings are plentiful. Heat pumps deserve a second visit in autumn, since they also warm the place all winter long. Landlords with several rentals tend to group them into one or two consecutive days, which makes that spring window even more useful.',
       },
       {
         q: 'Is there anything I can do myself to keep the AC running well?',
-        a: 'Yes. Slide in a new filter once the old one looks gray, rake mulch and clippings away from that outside cabinet, keep furniture off registers, and replace thermostat batteries. Panels on the condenser stay shut, and copper refrigerant tubing is ours to handle.',
+        a: 'Yes. Slide in a new filter once the old one looks gray, rake mulch and clippings away from the outside cabinet so air can reach it, keep furniture off registers, and replace thermostat batteries. Leave the rest to us, though: panels on the condenser stay shut, and the copper refrigerant tubing is ours to handle.',
       },
     ],
   },

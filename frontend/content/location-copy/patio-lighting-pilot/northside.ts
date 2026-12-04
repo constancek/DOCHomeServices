@@ -39,7 +39,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Northside',
-        body: 'Many older houses in Northside have no outdoor receptacle anywhere. In that case a fresh circuit leaves the panel, often across the basement ceiling and out the back wall, or up into the porch ceiling, and lands on a switch indoors. GFCI guards every run, and splices sit in sealed weatherproof boxes, never wrapped in tape. Inspection Bureau, Inc. (IBI) reviews electrical permits inside city limits, and we pull one wherever it’s required.',
+        body: 'Many older houses in Northside have no outdoor receptacle anywhere, so patio lights need a fresh circuit that leaves the panel, often across the basement ceiling and out the back wall, or up into the porch ceiling, and lands on a switch indoors. Because that wiring ends up outside in the weather, GFCI guards every run, and splices sit in sealed weatherproof boxes, never wrapped in tape. Inspection Bureau, Inc. (IBI) reviews electrical permits inside city limits, and we pull one wherever it’s required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for Patio Lighting',

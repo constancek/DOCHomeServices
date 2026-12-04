@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in South Cumminsville',
-        body: 'We let the tester decide. Partial work here is common, maybe one bedroom, a kitchen that wants dedicated lines, or ungrounded receptacles brought up to grounded ones. If knob-and-tube or first-generation wire threads through every room, you see a second number for the full house, which includes fresh breakers, evened-out circuits and a larger panel when the old one is maxed. Pick whichever suits you. Before calling, press the button on any GFCI near a sink, in the basement or outdoors, because one can black out others. A lone dead receptacle is usually only that receptacle, and a fuse box over healthy wire may just need a panel swap.',
+        body: 'We let the tester decide what gets rewired. Partial work here is common, maybe one bedroom, a kitchen that wants dedicated lines, or ungrounded receptacles brought up to grounded ones. If knob-and-tube or first-generation wire threads through every room, you see a second number for the full house, which includes fresh breakers, evened-out circuits and a larger panel when the old one is maxed, and you pick whichever suits you. A couple of checks before calling can save a visit’s worth of confusion: press the button on any GFCI near a sink, in the basement or outdoors, because one can black out others. A lone dead receptacle is usually only that receptacle, and a fuse box over healthy wire may just need a panel swap.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in South Cumminsville',

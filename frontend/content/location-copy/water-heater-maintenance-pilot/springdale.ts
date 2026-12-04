@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale rents more than its quiet streets suggest. Census figures count 40.9% of households as renters and 23.3% of units in buildings of five or more, plus a good share of townhouses. There the heater usually sits in a closet over a pan, and the owner or manager books it. The 1960s and 1970s houses keep their tanks in a basement or utility room: a flush, an anode check, a valve test. Price comes before work, with our honest view on whether a tank is worth servicing.',
+    'Springdale rents more than its quiet streets suggest. Census figures count 40.9% of households as renters and 23.3% of units in buildings of five or more, plus a good share of townhouses. In those units the heater usually sits in a closet over a pan, and the owner or manager books the service. The 1960s and 1970s houses keep their tanks in a basement or utility room, where the visit is a flush, an anode check and a valve test. Either way, the price comes before work, along with our honest view on whether a tank is worth servicing.',
   commonIntro:
     'From a basement tank to a closet heater in Springdale, these are the usual signs:',
   localFaqs: [
     {
       q: 'I own townhouses in Springdale. Is a yearly round worth it for a landlord?',
-      a: 'For several tanks, usually yes. We service each one in a single trip, note which anodes are spent and which relief valves are sticking, and price each repair before touching it. Ohio’s ORC 5321.04 (A)(4) and (A)(6) cover safe appliances and reasonable hot water. We keep the heaters running; the leases are yours.',
+      a: 'For several tanks, usually yes. We service each one in a single trip, note which anodes are spent and which relief valves are sticking, and price each repair before touching it. Keeping those heaters in order is part of the owner’s job anyway, since Ohio’s ORC 5321.04 (A)(4) and (A)(6) cover safe appliances and reasonable hot water. We keep the heaters running; the leases are yours.',
     },
     {
       q: 'My apartment in Springdale shares one big water heater with the building. Who services it?',
@@ -27,20 +27,20 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Springdale',
-        body: 'Each tank is emptied through its drain valve and the bottom is flushed clean of grit. Every tank collects that layer, minerals out of the water, and the burner or elements end up heating through it; the popping is the sound of that. Next the anode: unscrewed, inspected, and quoted for replacement if it’s spent, since it corrodes to protect the tank. The relief valve is lifted and its pipe followed to where it drains. On gas, burner, pilot, venting and gas connection; on electric, elements and thermostats. Townhouse and apartment closets in Springdale also get the pan and supply lines checked. Repairs get priced first.',
+        body: 'Each tank is emptied through its drain valve and the bottom is flushed clean of grit. Every tank collects that layer, minerals out of the water, and the burner or elements end up heating through it; the popping is the sound of that. Next comes the anode, which is unscrewed, inspected and quoted for replacement if it’s spent, since it corrodes to protect the tank. The relief valve is lifted and its pipe followed to where it drains. On a gas tank we go over the burner, pilot, venting and gas connection, and on electric we test the elements and thermostats. Townhouse and apartment closets in Springdale also get the pan and supply lines checked, and any repair is priced first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good candidates: a working tank no one has drained, a house you bought without paperwork, the first popping or rumbling, or a landlord holding several rentals. Poor candidates: a tank leaking from its body, because that heater needs replacing and a flush won’t change it, or one with rust in the hot water or close to used up, where we’ll steer the money toward a new heater. Owners in Springdale who don’t mind small jobs can open the drain valve between visits and let a little water out. Yearly service is the usual advice for the rest.',
+        body: 'A flush makes the most sense on a working tank no one has drained, a house you bought without paperwork, a heater making its first popping or rumbling, or a landlord holding several rentals. It makes little sense on a tank leaking from its body, because that heater needs replacing and a flush won’t change it, or on one with rust in the hot water or close to used up, where we’ll steer the money toward a new heater. Owners in Springdale who don’t mind small jobs can open the drain valve between visits and let a little water out. Yearly service is the usual advice for the rest.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Springdale',
-        body: 'Tanks get flushed and their anodes checked. Tankless heaters get descaled, with cleaning solution pumped through the heat exchanger, and a cleaned inlet filter. Gas service is common in Springdale, and a lot of homes heat with electricity, so both kinds of tank turn up, each with its own checks. Tankless is an upgrade we’ll mention once if it fits, then leave alone.',
+        body: 'Tanks get flushed and their anodes checked, while tankless heaters get descaled, with cleaning solution pumped through the heat exchanger, and a cleaned inlet filter. Gas service is common in Springdale, and a lot of homes heat with electricity, so both kinds of tank turn up, each with its own checks. If tankless would fit your house, it is an upgrade we’ll mention once and then leave alone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Closets in townhouses and apartments, basements in 1970s houses: Springdale gives us both. Licensed, insured, background-checked and drug-tested technicians, a flat price agreed before work, and no overtime on weekends.',
+      'Springdale gives us both kinds of water heater job, closets in townhouses and apartments and basements in 1970s houses. Every technician is licensed, insured, background-checked and drug-tested, the flat price is agreed before work begins, and weekends carry no overtime.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Springdale?',
@@ -48,7 +48,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'How often should a tank be serviced?',
-        a: 'Once a year is the usual advice, for one house or a whole set of rentals in Springdale. Earlier if popping or rumbling starts; that’s sediment settled on the bottom, with the heat pushing through it before it reaches your water.',
+        a: 'Once a year is the usual advice, for one house or a whole set of rentals in Springdale. Book sooner if popping or rumbling starts, because that sound is sediment settled on the bottom, with the heat pushing through it before it reaches your water.',
       },
       {
         q: 'Can I flush the water heater myself?',

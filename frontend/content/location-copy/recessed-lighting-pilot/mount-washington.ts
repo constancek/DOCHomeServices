@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Between Beechmont Avenue and Sutton, most recessed cans we fit go under a crawlable attic above postwar bedrooms. By Census figures, roughly three in ten local houses date from the 1940s and 1950s, while barely one in nine predates 1940, so gypsum lath or early drywall with fill on top is the norm. Detached houses make up just over half, townhouse rows are plentiful, and renters hold two in five homes. Chalk marks and a settled price come before the saw.',
+    'Between Beechmont Avenue and Sutton, most recessed cans we fit go under a crawlable attic above postwar bedrooms. By Census figures, roughly three in ten local houses date from the 1940s and 1950s, while barely one in nine predates 1940, so gypsum lath or early drywall with fill on top is the norm. Detached houses make up just over half, townhouse rows are plentiful, and renters hold two in five homes, so the layout of each ceiling varies street to street. Chalk marks and a settled price come before the saw.',
   commonIntro:
     'Postwar houses near the water tower, townhouse rows and apartment buildings off Beechmont make up most requests, and these four come first.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const mountWashington: LocationServiceCopy = {
     },
     {
       q: 'I rent in Mount Washington. Who books recessed lighting?',
-      a: 'Your landlord or manager handles it, since no ceiling gets opened without the owner saying yes. Ohio’s ORC 5321.04 (A)(4) makes owners responsible for upkeep on the electrical fixtures they provide, safe and functioning. Rental terms are a matter for you two, and wiring is ours. Bulb swaps remain fine.',
+      a: 'Your landlord or manager handles it, since no ceiling gets opened without the owner saying yes. Ohio’s ORC 5321.04 (A)(4) makes owners responsible for keeping the electrical fixtures they provide safe and functioning. Rental terms are a matter for you two, and wiring is ours, though swapping a bulb in an existing fixture is still fine to do yourself.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mount Washington',
-        body: 'Callers often describe hot spots under each lamp and gloom everywhere else. Before booking, swap the bulb, test the wall switch, check the breaker and confirm the dimmer is rated for LED. If the room stays dim after that, we walk it with you, look at the ceiling and the attic and draw the placement. Spacing does the heavy lifting. Space cans too widely and dark gaps open between them, and jam them together and the room loses all contrast. Light should land on counters, chairs and the walk-through, and we suggest a can count that balances it.',
+        body: 'Callers often describe hot spots under each lamp and gloom everywhere else. Before booking, swap the bulb, test the wall switch, check the breaker and confirm the dimmer is rated for LED. If the room stays dim after that, the layout is the likely problem, so we walk it with you, look at the ceiling and the attic and draw the placement. Spacing does the heavy lifting. Space cans too widely and dark gaps open between them, and jam them together and the room loses all contrast. Light should land on counters, chairs and the walk-through, and we suggest a can count that balances it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Washington',
-        body: 'Many postwar roofs here shelter an attic right over the upstairs, and a housing nestled in that fill needs an insulation-contact rating. A party ceiling separating townhouses, or drywall under a bedroom perched above a garage, can carry a fire rating, so nobody opens it without a plan. Fresh cans often justify a dedicated circuit, or at least a panel load check. Old cable gets shielded, the housing gets picked, and every light is wired, mounted and tested. Remodels with the drywall already off go quickest. Cincinnati sends electrical permits to Inspection Bureau, Inc. (IBI), and our office files them.',
+        body: 'Many postwar roofs here shelter an attic right over the upstairs, and a housing nestled in that fill needs an insulation-contact rating. Some ceilings can carry a fire rating, such as a party ceiling separating townhouses or drywall under a bedroom perched above a garage, so nobody opens those without a plan. Fresh cans often justify a dedicated circuit, or at least a panel load check. Once those questions are settled, old cable gets shielded, the housing gets picked, and every light is wired, mounted and tested. Remodels with the drywall already off go quickest. Cincinnati sends electrical permits to Inspection Bureau, Inc. (IBI), and our office files them.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Washington',
@@ -48,7 +48,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost for a house in Mount Washington?',
-        a: 'You get a flat figure once we plan the grid together. Can count, how easily the ceiling opens and the new wiring set it, and a stripped remodel ceiling is simpler than finished drywall. Homeowners who qualify can finance the work, and Saturdays cost the same as weekdays.',
+        a: 'You get a flat figure once we plan the grid together. The can count, how easily the ceiling opens and the new wiring set it, which is why a stripped remodel ceiling is simpler than finished drywall. Homeowners who qualify can finance the work, and Saturdays cost the same as weekdays.',
       },
       {
         q: 'Can recessed lights go in a bathroom in Mount Washington?',

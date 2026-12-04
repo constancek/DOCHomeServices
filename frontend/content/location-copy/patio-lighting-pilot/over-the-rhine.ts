@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in Over-the-Rhine is mostly a job for building owners, landlords and condo boards, plus the people who own rowhouses outright. About seven in ten homes here predate 1940, and most share a building with other units, so the outdoor space tends to be a rear courtyard between brick walls, a roof deck, or a front stoop. Census numbers put renters at seven in ten households. We walk the courtyard or climb to the deck, trace where a feed can reach it, and quote before anything is opened.',
+    'Patio lighting in Over-the-Rhine is mostly a job for building owners, landlords and condo boards, plus the people who own rowhouses outright, since Census numbers put renters at seven in ten households. About seven in ten homes here predate 1940, and most share a building with other units, so the outdoor space tends to be a rear courtyard between brick walls, a roof deck, or a front stoop. We walk the courtyard or climb to the deck, trace where a feed can reach it, and quote before anything is opened.',
   commonIntro:
     'Around Over-the-Rhine, these four show up in brick courtyards, on rooftops and at the stoops of old buildings.',
   localFaqs: [
     {
       q: 'Can a rooftop deck on a building in Over-the-Rhine be lit?',
-      a: 'Yes, when the owner or the association books it. Rooftops take the full weather, so each lamp needs a wet-location label, and strings hang from a taut support wire with strain relief. Low lights under the railing keep the deck usable without glaring into neighbouring windows. The feed usually climbs from a panel inside.',
+      a: 'Yes, when the owner or the association books it. Rooftops take the full weather, so each lamp needs a wet-location label, and strings hang from a taut support wire with strain relief so wind can’t tug at the connections. Low lights under the railing keep the deck usable without glaring into neighboring windows. Power usually comes from a panel inside, with the feed climbing up to the roof.',
     },
     {
       q: 'Does a new stoop light in Over-the-Rhine need the historic board’s okay?',
@@ -31,11 +31,11 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Over-the-Rhine',
-        body: 'In Over-the-Rhine, a courtyard and a rooftop call for different fixtures. A courtyard boxed in by brick on three sides suits wall sconces plus café strings stretched building to building on a taut support wire with strain relief, all wet-rated because rain falls straight in. Rooftops do well with lights tucked under the railing and low riser lights, which brighten the boards without washing over the neighbours. A stoop beneath a door hood takes a damp-rated lamp. A single grazing light on old brick or a planter often carries a small courtyard. When courtyard lamps die, start at the GFCI reset.',
+        body: 'In Over-the-Rhine, a courtyard and a rooftop call for different fixtures. A courtyard boxed in by brick on three sides suits wall sconces plus café strings stretched building to building on a taut support wire with strain relief, all wet-rated because rain falls straight in. Rooftops do well with lights tucked under the railing and low riser lights, which brighten the boards without washing over the neighbors. A stoop beneath a door hood is sheltered enough for a damp-rated lamp. In a small courtyard, a single grazing light on old brick or a planter often carries the space. When courtyard lamps die, start at the GFCI reset.',
       },
       {
         title: 'Patio Lighting Layouts in Over-the-Rhine',
-        body: 'Where several units share one courtyard, the plan has to work for every window facing it. Softer light sits over the seating so nobody gets glare in their bedroom, a brighter lamp covers the grill or the table, and gates, steps and paths get enough to find your way late. On a rooftop, the stair hatch and the edge come first. Fewer black corners also make the courtyard feel looked after. We study the space, propose fixtures and placement, hang outdoor-rated lamps and judge them after dark. A single day handles most of these installs.',
+        body: 'Where several units share one courtyard, the plan has to work for every window facing it. Softer light sits over the seating so nobody gets glare in their bedroom, a brighter lamp covers the grill or the table, and gates, steps and paths get enough to find your way late. On a rooftop, the stair hatch and the edge get lit first. With fewer black corners, the courtyard also looks cared for by the people living around it. We study the space, propose fixtures and placement, hang outdoor-rated lamps and judge them after dark, and a single day handles most of these installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Over-the-Rhine',

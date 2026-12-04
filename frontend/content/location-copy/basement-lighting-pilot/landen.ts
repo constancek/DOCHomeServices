@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Around Landen, the basement we’re asked to fix was usually finished back when the subdivision was new, lit by whoever framed it. Census figures put the median house at 1985, with about two homes in three built between 1980 and 1999, so most lower levels are poured, reasonably tall and finished once with a sparse ring of surface lights. Roughly one home in seven is an attached townhouse or condo. Calls come when the room gets a new role. We check the ceiling and circuit, then name a price.',
+    'Around Landen, the basement we’re asked to fix was usually finished back when the subdivision was new, lit by whoever framed it. Census figures put the median house at 1985, with about two homes in three built between 1980 and 1999, so most lower levels are poured, reasonably tall and finished once with a sparse ring of surface lights. Roughly one home in seven is an attached townhouse or condo. Whatever the house, calls usually come when the room gets a new role and those few lights no longer suit it, so we check the ceiling and circuit, then name a price.',
   commonIntro:
     'Homeowners in Landen, from the lake streets to the cul-de-sacs, usually call about one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Landen',
-        body: 'A typical lower level in Landen holds a TV area, a workout corner and storage under one ceiling, which suits a layered plan. Recessed fixtures give even general light. Accent light frames the media wall, a task light goes over the desk, craft table or workbench, and LED strip along shelving brightens the storage side. Good placement is what gets rid of the dark patches. Working above an existing finished ceiling takes longer than open joists, yet most installs are still completed within a day.',
+        body: 'A typical lower level in Landen holds a TV area, a workout corner and storage under one ceiling, which suits a layered plan. Recessed fixtures give even general light across the whole space. On top of that, accent light frames the media wall, a task light goes over the desk, craft table or workbench, and LED strip along shelving brightens the storage side, and that careful placement is what gets rid of the dark patches. Working above an existing finished ceiling takes longer than open joists, yet most installs are still completed within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Landen',
@@ -48,7 +48,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Can basement lighting in Landen be finished in a day?',
-        a: 'In most cases. Most installs are done within a day, depending on how many fixtures go in and the layout. Many basements here are already drywalled, and working above that takes longer than wiring bare joists.',
+        a: 'In most cases, yes. Most installs are done within a day, with the exact time depending on how many fixtures go in and the layout. The bigger variable is the ceiling, because many basements here are already drywalled, and working above that takes longer than wiring bare joists.',
       },
       {
         q: 'Is better basement lighting worth it for resale in Landen?',

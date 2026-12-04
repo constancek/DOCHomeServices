@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Four in five homes in Union are single detached houses, and roughly as many went up in 2000 or later, by Census figures. That makes it one of the easier places we wire. Panels from the 2000s tend to have spare slots, and where one is getting crowded, a load-management device often spares you a bigger service. We open the panel and add up what the house draws. If the slow cord in your trunk is plenty, you’ll hear it, and the price is settled before wire goes in.',
+    'Four in five homes in Union are single detached houses, and roughly as many went up in 2000 or later, by Census figures. That makes it one of the easier places we wire, because panels from the 2000s tend to have spare slots. Where one is getting crowded, a load-management device often spares you a bigger service. To know which applies, we open the panel and add up what the house draws. If the slow cord in your trunk is plenty, you’ll hear it, and either way the price is settled before wire goes in.',
   commonIntro:
     'One of these four usually starts a charger call from a homeowner in Union.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Union',
-        body: 'Some drivers in Union can get by on Level 1 for good. It’s the slow cord that came with your car, it plugs into an ordinary 120-volt receptacle, and for someone running a few short errands, a night on it is often enough. We’d say so. Two cars, or one commuting into the city each weekday, is where Level 2 earns its place, on a 240-volt line of its own. Meanwhile, find out whether that receptacle shares a breaker with anything, and keep extension cords and tired, wobbly or warm receptacles out of it. A car parked at the curb is a poor fit for a home charger.',
+        body: 'Some drivers in Union can get by on Level 1 for good. It’s the slow cord that came with your car, it plugs into an ordinary 120-volt receptacle, and for someone running a few short errands, a night on it is often enough. We’d say so. Two cars, or one commuting into the city each weekday, is where Level 2 earns its place, on a 240-volt line of its own. If you are staying on Level 1 for now, find out whether that receptacle shares a breaker with anything, and keep extension cords and tired, wobbly or warm receptacles out of it. Where you park matters as well, because a car parked at the curb is a poor fit for a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Union',
-        body: 'Your panel’s capacity is arithmetic we do on site, not a guess from the year on the house. Spare capacity gets the charger a dedicated line, typically on a 40 to 60 amp breaker depending on the unit. Short capacity gets you two prices to compare, one for load management and one for a bigger panel or service. Either way, we file the permit and schedule the final inspection.',
+        body: 'Your panel’s capacity is arithmetic we do on site, not a guess from the year on the house, and the answer decides what comes next. If there’s spare capacity, the charger gets a dedicated line, typically on a 40 to 60 amp breaker depending on the unit. If capacity is short, you get two prices to compare, one for load management and one for a bigger panel or service. Either way, we file the permit and schedule the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for EV Charger Installation',

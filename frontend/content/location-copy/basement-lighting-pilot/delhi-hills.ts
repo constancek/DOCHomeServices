@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Delhi Hills',
-        body: 'Rec rooms finished under tiles are easy places to go recessed. Each housing drops into the grid, sits flush, and spreads light across the carpet without anything bulky hanging from a modest ceiling. LED fills those housings, so brightness stays even, power use falls well below the old fluorescent tubes, and the room doesn’t warm up during a long movie. Planning starts with what the space does for your family, then we check headroom and layout, mark each spot, wire, install, test the result and confirm it meets code. If a light stops, check the bulb and breaker first.',
+        body: 'Rec rooms finished under tiles are easy places to go recessed. Each housing drops into the grid, sits flush, and spreads light across the carpet without anything bulky hanging from a modest ceiling. LED fills those housings, so brightness stays even, power use falls well below the old fluorescent tubes, and the room doesn’t warm up during a long movie. Planning starts with what the space does for your family, then we check headroom and layout, mark each spot, wire, install, test the result and confirm it meets code. Once the lights are in, a fixture that stops is worth a quick check of the bulb and breaker before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Delhi Hills',

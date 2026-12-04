@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'The village of Batavia has a mix of old and mid-century housing, with 33.7% of homes from 1939 or earlier and a median year of 1955 by Census figures, and 41.6% of households rent. Ductless systems here usually cool an upstairs room, a back addition or an apartment that central air never reached, with the outdoor unit on a pad or a wall bracket. In rentals, the owner arranges the work. We trace the problem and agree a flat price with you before we pull a cover.',
   emergencyParagraph:
-    'The National Weather Service sets the July normal high at 86F, and an upstairs bedroom in Batavia with a dead wall unit turns muggy fast. Grandparents, newborns and anyone recovering from illness feel it worst. Water spilling out, or a repeat breaker trip, means cut the circuit. Same-day visits happen on most calls, weekends included.',
+    'The National Weather Service sets the July normal high at 86F, and an upstairs bedroom in Batavia with a dead wall unit turns muggy fast, which hits grandparents, newborns and anyone recovering from illness worst. If water is spilling out of the unit or the breaker keeps tripping, cut the circuit and leave it off. Same-day visits happen on most calls, weekends included.',
   commonIntro:
     'Around the village of Batavia, these are the ductless repairs we see most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Batavia',
-        body: 'Go by the mini-split’s own label in Batavia, because plenty were hung on 1950s houses decades after the plaster dried. Failing sensors, worn fan motors, flare fittings seeping refrigerant, drains and condensate pumps clogged solid, and dusty coils are repairs. A seized compressor, a coil that leaks, a control board out of production, or a third call for the same unit is when the quote shows a replacement figure beside the repair. Replacing needs a county permit, which we pull. On a rental, the owner picks.',
+        body: 'Go by the mini-split’s own label in Batavia, because plenty were hung on 1950s houses decades after the plaster dried. Failing sensors, worn fan motors, flare fittings seeping refrigerant, drains and condensate pumps clogged solid, and dusty coils are repairs. A seized compressor, a coil that leaks, a control board out of production, or a third call for the same unit is when the quote shows a replacement figure beside the repair. Replacing needs a county permit, which we pull, and on a rental the owner makes the call between the two.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Mini-Split Repair',

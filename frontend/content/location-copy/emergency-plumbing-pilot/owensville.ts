@@ -37,7 +37,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Owensville',
-        body: 'Hunt down the main shutoff and close it. Houses built in the postwar decades often put it near the heater or at the spot where the service pipe comes indoors. If the heater is leaking, also cut its power or fuel. Keep children and pets out of any area with sewage. Any smell of gas means everyone walks out before anyone dials 911 or the gas utility. Our dispatcher coaches you meanwhile.',
+        body: 'Hunt down the main shutoff and close it. Houses built in the postwar decades often put it near the heater or at the spot where the service pipe comes indoors, so look there first. If the heater itself is leaking, also cut its power or fuel. Keep children and pets out of any area with sewage. Any smell of gas means everyone walks out before anyone dials 911 or the gas utility. While you work through these steps, our dispatcher coaches you on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Call Us for Emergency Plumbing',
@@ -46,11 +46,11 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency for a home in Owensville?',
-        a: 'Water or sewage loose where it endangers people or the building. Around this village we mostly see a water heater leaking from its tank, a pipe split by a freeze, a toilet and tub backing up together and water pressure failing all at once. If unsure, ring and tell us what is happening.',
+        a: 'It’s any time water or sewage is loose where it endangers people or the building. Around this village we mostly see a water heater leaking from its tank, a pipe split by a freeze, a toilet and tub backing up together and water pressure failing all at once. If unsure, ring and tell us what is happening.',
       },
       {
         q: 'How should I prepare before the plumber arrives in Owensville?',
-        a: 'Close the main shutoff, then leave that line’s sinks and toilets unused. Drag rugs, boxes and cords clear of the puddle, and nobody should stand in a wet room near outlets. Renters ought to message the landlord as well. Our dispatcher can guess where your shutoff hides.',
+        a: 'Close the main shutoff, then leave that line’s sinks and toilets unused. Drag rugs, boxes and cords clear of the puddle, and keep everyone from standing in a wet room near outlets. Renters ought to message the landlord as well. If you can’t find the shutoff, our dispatcher can guess where it hides while you’re on the phone.',
       },
       {
         q: 'Does a weekend plumbing emergency cost extra in Owensville?',

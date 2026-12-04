@@ -31,11 +31,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Over-the-Rhine',
-        body: 'Testing in each unit, not the date over the door, decides the scope. One apartment with dying runs, a kitchen needing its own circuits, or two-slot receptacles getting grounded replacements stays a partial job. When original conductors fill every unit, or knob-and-tube threads through the building, the whole-building price goes beside the partial, covering breakers brought up to date, circuits rebalanced and a bigger panel where the present one can’t hold the new load. Tenants can press reset on a tripped GFCI before calling, because one GFCI can shut off others downstream. A lone dead receptacle tends to be a worn device.',
+        body: 'Testing in each unit, not the date over the door, decides the scope. One apartment with dying runs, a kitchen needing its own circuits, or two-slot receptacles getting grounded replacements stays a partial job. When original conductors fill every unit, or knob-and-tube threads through the building, the whole-building price goes beside the partial, covering breakers brought up to date, circuits rebalanced and a bigger panel where the present one can’t hold the new load. Not every dead outlet points to that kind of work, though. Tenants can press reset on a tripped GFCI before calling, because one GFCI can shut off others downstream, and a lone dead receptacle tends to be a worn device.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Over-the-Rhine',
-        body: 'Residents almost always keep living in their apartments through the job. Units get done in sequence, the owner passes each shutoff notice on to tenants, and every opening in a wall or ceiling is listed in the scope the owner signs. Here the city relies on IBI, short for Inspection Bureau, Inc., to review and inspect electrical permits. We take out the permit and stay for the final.',
+        body: 'Residents almost always keep living in their apartments through the job, so the work is planned around them. Units get done in sequence, the owner passes each shutoff notice on to tenants, and every opening in a wall or ceiling is listed in the scope the owner signs. Here the city relies on IBI, short for Inspection Bureau, Inc., to review and inspect electrical permits, and we take out the permit with them and stay for the final.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Over-the-Rhine Choose Us for Home Rewiring',

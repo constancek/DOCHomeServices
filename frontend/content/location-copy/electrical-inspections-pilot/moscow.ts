@@ -27,20 +27,20 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before you book, rule out the easy ones. Bathroom and kitchen outlets in a Moscow house often hang off a single GFCI, sometimes one out in the garage or on the porch; find it and push reset. A breaker that tripped once and held after you flipped it back was overloaded. A burned-out bulb is a bulb. We earn the visit when two-slot outlets are all you have, fuses still sit in the basement, cords snake under rugs, or several rooms flicker together. Plans for a sale, a heat pump or a hot tub in a house this old are the other good reason to book.',
+        body: 'Before you book, rule out the easy ones. Bathroom and kitchen outlets in a house in Moscow often hang off a single GFCI, sometimes one out in the garage or on the porch, so find it and push reset. A breaker that tripped once and held after you flipped it back was overloaded, and a burned-out bulb is a bulb. We earn the visit when two-slot outlets are all you have, fuses still sit in the basement, cords snake under rugs, or several rooms flicker together. Plans for a sale, a heat pump or a hot tub in a house this old are the other good reason to book.',
       },
       {
         title: 'Inspection, Repair or Rewire in Moscow?',
-        body: 'Moscow houses are mostly the same age, but their wiring isn’t, because owners have patched it at different times. So the report, not the calendar, sorts the work. A neutral that has worked loose, a breaker that won’t trip on test or a bath with no GFCI gets fixed on its own. A fuse box, or a panel crowded by electric heat, goes on the list for a panel change. Where most rooms still run on cloth or knob-and-tube, we quote a full rewire and the piecemeal option side by side. Keep the report and decide; hiring us is optional. Clermont County Building Inspection signs off any permitted job.',
+        body: 'Houses in Moscow are mostly the same age, but their wiring isn’t, because owners have patched it at different times, so the report, not the calendar, sorts the work. A neutral that has worked loose, a breaker that won’t trip on test or a bath with no GFCI gets fixed on its own. A fuse box, or a panel crowded by electric heat, goes on the list for a panel change. Where most rooms still run on cloth or knob-and-tube, we quote a full rewire and the piecemeal option side by side. Keep the report and decide; hiring us is optional. Clermont County Building Inspection signs off any permitted job.',
       },
     ],
     whyTitle: 'Why Moscow Homeowners Call Us',
     whyParagraph:
-      'Moscow is a small river village of old houses, and an inspection there takes patience with what’s behind the plaster. Whoever we send holds a license, carries insurance and has passed a background check and drug test.',
+      'Moscow is a small river village of old houses, and an inspection there takes patience with what’s behind the plaster. The person we send for that work holds a license, carries insurance and has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Moscow?',
-        a: 'Moscow inspections are flat-rate. Before we open a single cover plate you hear the number, worked out from how big the house is and what the report is for. A small river house going up for sale is a lighter job than a big old place with fuses and add-on circuits. Weekends cost no more.',
+        a: 'Inspections in Moscow are flat-rate. Before we open a single cover plate you hear the number, worked out from how big the house is and what the report is for. A small river house going up for sale is a lighter job than a big old place with fuses and add-on circuits. Weekends cost no more.',
       },
       {
         q: 'What does an electrical inspection in Moscow cover?',
@@ -48,7 +48,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'Do I have to hire you for the repairs?',
-        a: 'No. Hand the report to any licensed electrician you trust; it’s yours. If a buyer, lender or insurer asks for a written report, you’ll have one. Want us to do it? Every line item carries its own price, so you can fix the urgent ones now and the rest later.',
+        a: 'No. The report is yours, so you can hand it to any licensed electrician you trust, and if a buyer, lender or insurer asks for a written report, you’ll have one. If you would like us to do the work, every line item carries its own price, so you can fix the urgent ones now and the rest later.',
       },
     ],
   },

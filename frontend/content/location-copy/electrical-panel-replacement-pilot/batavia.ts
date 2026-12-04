@@ -14,7 +14,7 @@ export const batavia: LocationServiceCopy = {
     },
     {
       q: 'What should I do about a tenant’s flickering lights in Batavia?',
-      a: 'Book a check soon, since flicker can come from a connection heating up inside the panel. ORC 5321.04 (A)(4) makes Ohio landlords responsible for supplied electrical fixtures being safe and working. We replace panels, not leases. You’ll get a flat price for the fix, from one breaker up to a whole panel.',
+      a: 'Book a check soon, since flicker can come from a connection heating up inside the panel. As the owner, that call is yours: ORC 5321.04 (A)(4) makes Ohio landlords responsible for supplied electrical fixtures being safe and working. We replace panels, not leases, and you’ll get a flat price for the fix, whether it’s one breaker or a whole panel.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Batavia',
-        body: 'Swapping an old panel in Batavia for a new one gives the house room for central air, an electric range, a heat pump in place of an oil furnace or an EV charger, each on its own breaker. The lights stop dipping when the dryer runs. Fuses give way to breakers, and every circuit is labeled so anyone can find the kitchen or the furnace quickly. Landlords with units in the apartment buildings get fewer tenant calls. Buyers’ home inspectors check panels closely, and a new one is one fewer item for them to write up.',
+        body: 'Swapping an old panel in Batavia for a new one gives the house room for central air, an electric range, a heat pump in place of an oil furnace or an EV charger, each on its own breaker. With the load spread across proper circuits, the lights stop dipping when the dryer runs. Fuses give way to breakers, and every circuit is labeled so anyone can find the kitchen or the furnace quickly. For landlords with units in the apartment buildings, those changes add up to fewer tenant calls. And when a house goes on the market, buyers’ home inspectors check panels closely, so a new one is one fewer item for them to write up.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Batavia',
-        body: 'A house built in 1925 can have a perfectly good panel, and one built in 2010 can need a new one, so we go by what we find. When it’s a single dead breaker, a terminal that worked loose and browned, or one bad circuit, we repair only that. A fuse panel, a box with no spaces for circuits the house needs, scorching or heat damage, or a model nobody makes breakers for gets replaced. Both prices are on the quote, and you choose. Before calling, reset the tripped breaker and see if it holds, and press reset on the GFCI outlets in your kitchen, bathroom, garage and outside.',
+        body: 'A house built in 1925 can have a perfectly good panel, and one built in 2010 can need a new one, so we go by what we find. When it’s a single dead breaker, a terminal that worked loose and browned, or one bad circuit, we repair only that. A fuse panel, a box with no spaces for circuits the house needs, scorching or heat damage, or a model nobody makes breakers for gets replaced. Both prices are on the quote, and you choose between them. If power has dropped somewhere before you call, reset the tripped breaker and see if it holds, and press reset on the GFCI outlets in your kitchen, bathroom, garage and outside.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Batavia',
@@ -46,11 +46,11 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What’s the price of replacing an electrical panel in Batavia?',
-        a: 'You get one flat price after the check. It covers the panel, the amount of service the house should have, any meter base replacement and the permit. Swapping a fuse box in an old village house prices differently from upgrading a newer panel. Nothing is disconnected until you approve.',
+        a: 'You get one flat price after the check, covering the panel, the amount of service the house should have, any meter base replacement and the permit. Swapping a fuse box in an old village house prices differently from upgrading a newer panel, which is why we look first. Nothing is disconnected until you approve.',
       },
       {
         q: 'When does an electrical panel in Batavia need replacing?',
-        a: 'When it still uses fuses, when breakers trip with normal use, when the lights dim as the furnace or a big appliance starts, or when you smell burning or feel heat at the panel. It also needs replacing if there’s no room for the circuits you want. A single tripping breaker is usually fixed.',
+        a: 'A panel needs replacing when it still uses fuses, when breakers trip with normal use, when the lights dim as the furnace or a big appliance starts, or when you smell burning or feel heat at the panel. It also needs replacing if there’s no room left for the circuits you want. One breaker that keeps tripping by itself is a different matter, and that is usually fixed without replacing the whole panel.',
       },
       {
         q: 'Is a panel replacement something I can do myself?',

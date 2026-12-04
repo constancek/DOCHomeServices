@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is a small river city beside Ludlow, and nearly every home is a detached house, many built before the 1937 flood. Census figures put more than half the houses before 1940. Above most ceiling lights you’ll find plaster, a small box sized for a lighter fixture and wiring with no ground. Owners live in roughly three of every four houses. We open the box and test the wiring, and you approve one firm number before work starts.',
+    'Bromley is a small river city beside Ludlow, and nearly every home is a detached house, many built before the 1937 flood; Census figures put more than half the houses before 1940. That age shows above most ceiling lights, where you’ll find plaster, a small box sized for a lighter fixture and wiring with no ground. Owners live in roughly three of every four houses, so the person choosing the new fixture is usually the one who lives under it. We open the box and test the wiring, and you approve one firm number before work starts.',
   commonIntro:
     'River-town houses in Bromley tend to need one of four lighting jobs.',
   localFaqs: [
@@ -40,11 +40,11 @@ export const bromley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians check the box, the ground and the wiring in an old ceiling before a fixture is hung. Each light goes onto a box rated for it, gets wired to code and carries a price set in advance.',
+      'Before a fixture is hung, licensed electricians check the box, the ground and the wiring in an old ceiling, since that is where the trouble hides. Each light then goes onto a box rated for it, gets wired to code and carries a price set in advance.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a light fixture in Bromley?',
-        a: 'One flat price, given once the box has been checked. How heavy and elaborate the fixture is, whether the old box must be replaced, whether a ground exists and whether the light is going somewhere new decide it. Qualifying homeowners can finance, useful if a few rooms are being done.',
+        a: 'You get one flat price, given once the box has been checked, because what sits behind the fixture matters as much as the fixture. How heavy and elaborate it is, whether the old box must be replaced, whether a ground exists and whether the light is going somewhere new decide the number. Qualifying homeowners can finance, which helps if a few rooms are being done at once.',
       },
       {
         q: 'How long will it take to replace a few light fixtures?',

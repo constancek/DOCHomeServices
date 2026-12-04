@@ -4,7 +4,7 @@ export const fortThomas: LocationServiceCopy = {
   localParagraph:
     'Most tanks we replace in Fort Thomas sit in basements under mid-century houses. Census figures put the median home at 1955, and 32.1% date from 1939 or earlier, so expect an original flue connector and a shutoff that hasn’t moved in years, both of which come out with the old heater. The newer houses and apartment buildings are usually a straight utility-room swap. If a repair is the honest answer, you’ll hear it from us. Price is agreed before any work.',
   emergencyParagraph:
-    'Leak at the tank: shut the cold valve up top, then its gas cock or breaker. Smell gas and step outside, leaving switches and the pilot alone, then call the gas company. Carbon monoxide alarm: everyone out first. Babies, older relatives and anyone ill feel a cold tap soonest, which is why most tanks get replaced same day, weekends included.',
+    'With a leak at the tank, shut the cold valve up top, then its gas cock or breaker. If you smell gas, step outside, leaving switches and the pilot alone, and call the gas company from there. A carbon monoxide alarm means everyone goes out first. Babies, older relatives and anyone ill feel a cold tap soonest, which is why most tanks get replaced same day, weekends included.',
   commonIntro:
     'Most installs in Fort Thomas are in 1950s basements and older houses. These signs tell you the tank is near the end:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Fort Thomas',
-        body: 'Financing is offered on a new water heater in Fort Thomas. Credit comes back instantly on approval, and you can clear the balance early without a penalty. Because the flat-rate figure is settled before work, so an old tank that finally gives out doesn’t have to be patched while you plan. It suits a planned swap too, if you’d rather swap the tank before it leaks.',
+        body: 'Financing is offered on a new water heater in Fort Thomas, with credit coming back instantly on approval and no penalty for clearing the balance early. Because the flat-rate figure is settled before work, an old tank that finally gives out doesn’t have to be patched while you plan. It suits a planned job too, if you’d rather swap the tank before it leaks.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Water Heater Installation',
     whyParagraph:
-      'We install water heaters in 1950s basements and older houses across Fort Thomas and know which fittings tend to need replacing. Licensed, insured technicians, background checks on every employee, and a flat price before work.',
+      'We install water heaters in 1950s basements and older houses across Fort Thomas and know which fittings tend to need replacing. Our technicians are licensed and insured, every employee passes a background check, and you get a flat price before work.',
     sharedFaqs: [
       {
         q: 'What does water heater installation in Fort Thomas cost?',
@@ -50,7 +50,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'When does a new water heater make more sense than a repair?',
-        a: 'Once the shell weeps, the hot tap runs rusty, the repair bills keep arriving, or the house holds more people than the heater can serve. A younger unit with one failed thermostat or element is a repair, and we’ll tell you so before quoting anything bigger.',
+        a: 'A new one makes more sense once the shell weeps, the hot tap runs rusty, the repair bills keep arriving, or the house holds more people than the heater can serve. A younger unit with one failed thermostat or element is a repair, and we’ll tell you so before quoting anything bigger.',
       },
       {
         q: 'How do I choose the size of a new water heater?',

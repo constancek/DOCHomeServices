@@ -27,15 +27,15 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Linwood',
-        body: 'A freestanding garage behind a prewar house is almost always cold, and NOAA’s 1991 to 2020 normals put the January low at CVG around 23°F. Some LEDs sputter or won’t fire below their rated temperature, so cold-rated ones are what we install. Sealed utility lights keep grime out of the lens, shop-style units suit a bench and ceiling-mounted fixtures cover storage. LEDs draw less power than old bulbs and rarely need replacing. We review use and wiring, plan positions, then mount, connect and test. If a light quits, try a new bulb, the switch and the breaker first.',
+        body: 'A freestanding garage behind a prewar house is almost always cold, and NOAA’s 1991 to 2020 normals put the January low at CVG around 23°F. Some LEDs sputter or won’t fire below their rated temperature, so cold-rated ones are what we install, and the style follows what the garage is used for: sealed utility lights keep grime out of the lens, shop-style units suit a bench and ceiling-mounted fixtures cover storage. Whichever you choose, LEDs draw less power than old bulbs and rarely need replacing. We review use and wiring, plan positions, then mount, connect and test. If a light quits later, try a new bulb, the switch and the breaker first.',
       },
       {
         title: 'Garage Lighting Layouts in Linwood',
-        body: 'A handful of fixtures spaced over the ceiling light a small garage far better than one brighter bulb. Light from more than one side reaches the back shelves, the bench and the corners, so whatever you stored can be found without shifting everything around. When the garage holds more boxes than cars, we put the light where the shelving runs. Good coverage also shows cords, tools and the step out to the yard, which lowers the chance of a fall. Most installs take a few hours.',
+        body: 'A handful of fixtures spaced over the ceiling light a small garage far better than one brighter bulb. Light from more than one side reaches the back shelves, the bench and the corners, so whatever you stored can be found without shifting everything around. When the garage holds more boxes than cars, we put the light where the shelving runs. Good coverage also shows cords, tools and the step out to the yard, which lowers the chance of a fall. None of this is a long job, and most installs are finished in a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Linwood',
-        body: 'A weatherproof lamp over the overhead door, plus another by the gate, means nobody stumbles across a dark backyard between the garage and the porch, and a motion sensor wakes them as you approach. Should that ancient line already be maxed out, we run a new circuit and name its cost before trenching. Ask for workbench receptacles at the same time to avoid booking us twice. Permits get filed where required, with IBI inspecting for the city.',
+        body: 'A weatherproof lamp over the overhead door, plus another by the gate, means nobody stumbles across a dark backyard between the garage and the porch, and a motion sensor wakes them as you approach. Should that ancient line already be maxed out, we run a new circuit and name its cost before trenching. With the trench open anyway, ask for workbench receptacles at the same time to avoid booking us twice. Permits get filed where required, with IBI inspecting for the city.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Which lights are best for a cold, dusty garage?',
-        a: 'Go with gasketed LED shop units carrying a cold rating, because they light at dawn in January and shrug off grit. Ask for roughly 4000K, a crisp bench tone that avoids the icy blue tint of higher colour ratings.',
+        a: 'Gasketed LED shop units carrying a cold rating are best, because they light at dawn in January and shrug off grit. Ask for roughly 4000K, a crisp bench tone that avoids the icy blue tint of higher color ratings.',
       },
     ],
   },

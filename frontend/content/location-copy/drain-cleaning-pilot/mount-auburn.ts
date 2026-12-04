@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Above Over-the-Rhine in Mount Auburn, the typical stoppage lives in an Italianate or Second Empire house now divided into flats, where three or four kitchens and baths drain into a single iron soil stack meant for one household. Census figures show over half the homes standing by 1939, and two in three are rented. Large buildings from the last decade or so clog mainly at kitchen branches and tub drains instead. Owners, landlords and associations engage us, renters inform management, and a flat price is agreed before tools come out.',
+    'Above Over-the-Rhine in Mount Auburn, the typical stoppage lives in an Italianate or Second Empire house now divided into flats, where three or four kitchens and baths drain into a single iron soil stack meant for one household. Census figures show over half the homes standing by 1939, and two in three are rented. Large buildings from the last decade or so clog mainly at kitchen branches and tub drains instead. In either kind of building, owners, landlords and associations are the ones who hire us, so renters should tell management about a slow drain, and a flat price is agreed before tools come out.',
   emergencyParagraph:
-    'In Mount Auburn, sewage flooding a cellar or rising in a ground-floor tub endangers infants and anyone undergoing treatment that weakens their defenses, and plaster soaks it up steadily. Keep every toilet unused for now. Under Metropolitan Sewer District rules, a backup gets reported within 48 hours. Our plumbers reopen most lines that same day, weekends included.',
+    'In Mount Auburn, sewage flooding a cellar or rising in a ground-floor tub endangers infants and anyone undergoing treatment that weakens their defenses, and the plaster keeps soaking it up the longer it sits. Leave every toilet unused for now so nothing adds to it. Under Metropolitan Sewer District rules, a backup gets reported within 48 hours, and our plumbers reopen most lines that same day, weekends included.',
   commonIntro:
     'In subdivided Victorian houses and in the newer apartment buildings around them, these four signals point to a drain needing attention in Mount Auburn.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Auburn',
-        body: 'In Mount Auburn, subdivided houses ask a single soil stack to do the work of several homes. Every kitchen sends bacon grease, rice and ground-up scraps into that shared pipe, so a stoppage born in one flat spreads through the building. Bathrooms add hair tangled with soap film, and upper-story toilets rely on the same iron stack. If two units back up together, the trouble sits in the stack or the building sewer beyond it. In a shower, remove the strainer, pull the hair and try a plunger. Thorough cleaning removes the blockage plus the coating that would trap the next one, and the trapped-debris odor disappears.',
+        body: 'In Mount Auburn, subdivided houses ask a single soil stack to do the work of several homes. Every kitchen sends bacon grease, rice and ground-up scraps into that shared pipe, so a stoppage born in one flat spreads through the building. Bathrooms add hair tangled with soap film, and upper-story toilets rely on the same iron stack. A slow shower is worth a try yourself first: remove the strainer, pull the hair and try a plunger. If two units back up together, though, the trouble sits in the stack or the building sewer beyond it. Thorough cleaning removes the blockage plus the coating that would trap the next one, and the trapped-debris odor disappears.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Auburn',
@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mount Auburn',
-        body: 'Store chemicals open a narrow gap and leave most of the stoppage where it sat. Dumped into a stack several flats share, the liquid settles low and attacks iron that has been inside those walls since the 1800s. Mechanical cleaning pulls the buildup out, so nothing caustic remains to shorten what life that old stack has left. The flats above all benefit.',
+        body: 'Store chemicals open a narrow gap and leave most of the stoppage where it sat. Dumped into a stack several flats share, the liquid settles low and attacks iron that has been inside those walls since the 1800s, so one tenant’s quick fix wears on a pipe everyone depends on. Mechanical cleaning pulls the buildup out instead, leaving nothing caustic to shorten what life that old stack has left, and every flat above benefits.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Mount Auburn Choose Us for Drain Cleaning',

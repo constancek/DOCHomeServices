@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Downtown Cincinnati living is mostly towers: by Census figures, 71.6% of homes sit in buildings of 50 or more units, and 87.3% are rented. Most heat with electricity, so a tankless unit here usually means an electric model, and the condo’s own panel has to carry it. A gas unit is hard because towers rarely leave room for a new exhaust. The housing splits between older buildings from before 1940 and towers finished after 2010. Board rules come first, then a fixed quote.',
+    'Downtown Cincinnati living is mostly towers: by Census figures, 71.6% of homes sit in buildings of 50 or more units, and 87.3% are rented. The housing splits between older buildings from before 1940 and towers finished after 2010. Most heat with electricity, so a tankless unit here usually means an electric model, and the condo’s own panel has to carry it, since a gas unit is hard to place when towers rarely leave room for a new exhaust. The building’s board rules come first, and once they allow the work, you get a fixed quote.',
   emergencyParagraph:
-    'A leak in a tower travels. Shut the cold valve below the unit, then its breaker or gas. If you smell gas, leave, touch no switches, relight nothing, and phone the gas company outside. A carbon monoxide alarm means getting everyone out. Babies, older residents and anyone ill need hot water most. Most calls are same day, weekends included.',
+    'A leak in a tower travels down through the floors, so shut the cold valve below the unit first, then its breaker or gas. If you smell gas, leave, touch no switches, relight nothing, and phone the gas company from outside. A carbon monoxide alarm means getting everyone out. Babies, older residents and anyone ill feel the loss of hot water most, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'Condo owners, renters and building managers in Downtown Cincinnati usually bring us one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Downtown Cincinnati, and When You Don’t Need It',
-        body: 'Electric tankless units shut off when their breaker trips. Reset it once, and if it trips again leave it off and call us. A gas model also needs power, so check its plug or GFCI and make sure the gas valve is open. A clogged screen on the cold inlet can be rinsed. A faucet opened a crack may not start heating, and a cool second or two between users is normal. We should see a fault code that returns, water that fades to lukewarm or swings, cutouts mid-shower, failed elements or ignition, and any leak. Each unit gets a repair price and a replacement price.',
+        body: 'Electric tankless units shut off when their breaker trips, so reset it once, and if it trips again leave it off and call us. A gas model also needs power, so check its plug or GFCI and make sure the gas valve is open. A clogged screen on the cold inlet can be rinsed. Some quirks are normal: a faucet opened a crack may not start heating, and a cool second or two between users is expected. We should see a fault code that returns, water that fades to lukewarm or swings, cutouts mid-shower, failed elements or ignition, and any leak, and each unit gets a repair price and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Downtown Cincinnati',
-        body: 'Scale builds up in every tankless heat exchanger, electric or gas. Annually we connect a pump at the service valves and run descaler through until the water comes back clean. The inlet screen is rinsed, the electrical connections are checked and tightened on electric units, venting is inspected on gas ones, and we confirm flow and temperature at a faucet. Managers can schedule a whole floor.',
+        body: 'Scale builds up in every tankless heat exchanger, electric or gas. Annually we connect a pump at the service valves and run descaler through until the water comes back clean. The inlet screen is rinsed, the electrical connections are checked and tightened on electric units, venting is inspected on gas ones, and we confirm flow and temperature at a faucet. Because the visit is the same for each unit, managers can schedule a whole floor at once.',
       },
     ],
     whyTitle: 'Why Condo Owners and Managers in Downtown Cincinnati Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Downtown, our tankless work is mostly in condos and rental towers, old and new. Licensed and insured technicians, background checks on every employee, and a plain promise: we make it right, or you don’t pay.',
+      'Downtown, our tankless work is mostly in condos and rental towers, old and new. The technicians are licensed and insured, every employee passes a background check, and the promise is plain: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Downtown Cincinnati?',

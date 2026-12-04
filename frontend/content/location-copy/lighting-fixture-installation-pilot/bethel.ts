@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Bethel',
-        body: 'LED bulbs are what most fixtures are built around now. They throw steady light while drawing less power, stay cooler at the ceiling and rarely need swapping, so the lighting bill creeps down. In a one-bedroom flat in Bethel, a single well-placed LED ceiling fixture replaces a corner full of lamps. Houses with a separate dining room do best with light hung over the table and a second source above the kitchen counter.',
+        body: 'LED bulbs are what most fixtures are built around now. They throw steady light while drawing less power, stay cooler at the ceiling and rarely need swapping, so the lighting bill creeps down. Placement matters as much as the bulb: in a one-bedroom apartment in Bethel, a single well-placed LED ceiling fixture replaces a corner full of lamps, while houses with a separate dining room do best with light hung over the table and a second source above the kitchen counter.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Bethel Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a light fixture install in Bethel?',
-        a: 'We name a single flat number once the box is opened. Ornate or heavy fixtures, a box past saving, an ungrounded ceiling or a location with no wiring yet each push it higher. Qualifying homeowners can spread the cost through financing, useful when several rooms are redone together.',
+        a: 'We name a single flat number once the box is opened, because what we find there shapes the job. Ornate or heavy fixtures, a box past saving, an ungrounded ceiling or a location with no wiring yet each push it higher. Qualifying homeowners can spread the cost through financing, which helps when several rooms are redone together.',
       },
       {
         q: 'Will my new light fixtures be finished the same day?',

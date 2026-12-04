@@ -27,7 +27,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Fairfield',
-        body: 'In Fairfield, the rooms that get the most use are usually the kitchen and the family room, so we start there. Over the counters, task light from recessed lights or a fixture above the prep area does the heavy lifting on a switch of its own. The family room gets layers, a soft general light with accent light on a fireplace, built-ins or art on the wall. The lower floor of a split-level and the garage need even light so nobody trips in a dark corner. Bedrooms and bathrooms get fixtures that match. If one light goes out, screw in a good bulb, then look at its breaker.',
+        body: 'In Fairfield, the rooms that get the most use are usually the kitchen and the family room, so we start there. Over the counters, task light from recessed lights or a fixture above the prep area does the heavy lifting on a switch of its own. The family room gets layers, a soft general light with accent light on a fireplace, built-ins or art on the wall. The lower floor of a split-level and the garage need even light so nobody trips in a dark corner, and bedrooms and bathrooms get fixtures that match. Once everything is in, a single light going dark usually needs only a good bulb, and if that doesn’t bring it back, look at its breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Fairfield',
@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Fairfield',
-        body: 'Original fixtures in the older subdivisions and corridor lights in apartment complexes often burn for hours on bulbs that waste power. LED fixtures draw less electricity and outlast those bulbs, so a family room lit every evening or a hall that never goes dark costs less to keep up. Landlords also make fewer trips with a ladder. We choose LED fixtures that fit the look of each space.',
+        body: 'Original fixtures in the older subdivisions and corridor lights in apartment complexes often burn for hours on bulbs that waste power. LED fixtures draw less electricity and outlast those bulbs, so a family room lit every evening or a hall that never goes dark costs less to keep up, and landlords make fewer trips with a ladder. None of that has to change how a room looks, because we choose LED fixtures that fit the look of each space.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of new indoor lighting in Fairfield?',
-        a: 'Expect the fixtures, repairs to tired boxes, any dedicated circuit or freshly pulled cable, and the room count to drive it. Having toured the place, we put one fixed number on paper, and our crew waits on your signature. Owners who meet the terms can spread the payments through financing.',
+        a: 'Expect the fixtures, repairs to tired boxes, any dedicated circuit or freshly pulled cable, and the room count to drive it. Having toured the place, we put one fixed number on paper covering all of that, and our crew waits on your signature before starting. Owners who meet the terms can spread the payments through financing.',
       },
       {
         q: 'Is there a simple rule for lighting each room?',

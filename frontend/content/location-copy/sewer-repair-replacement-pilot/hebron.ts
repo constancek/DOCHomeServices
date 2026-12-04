@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   localParagraph:
     'Hebron, near the airport in northern Boone County, filled in mostly during the housing boom, and the Census puts the median home in ZIP 41048 at 2002, with more than eight in ten built since 1990. That means plastic laterals almost everywhere, where the failures are dips in settled backfill and couplings that never seated, not rust. Nearly every home is a detached house with its own pipe to the street, mostly lived in by its owner. We show you the camera video and a fixed price on paper first.',
   emergencyParagraph:
-    'A plastic lateral can still fail, and when one does under a house in Hebron, sewage can spread over the basement floor. Young children and anyone with lowered immunity should stay upstairs, and the family should stop using water until we have checked the pipe. Same-day service reaches most sewer calls, Saturdays and Sundays included.',
+    'A plastic lateral can still fail, and when one does under a house in Hebron, sewage can spread over the basement floor. Until we have checked the pipe, young children and anyone with lowered immunity should stay upstairs, and the whole family should stop using water so nothing more drains toward the break. Same-day service reaches most sewer calls, Saturdays and Sundays included.',
   commonIntro:
     'In houses this young, a failing lateral tends to announce itself in these four ways.',
   localFaqs: [

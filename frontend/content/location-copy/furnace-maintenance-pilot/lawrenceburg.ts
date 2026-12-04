@@ -27,15 +27,15 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Lawrenceburg',
-        body: 'The filter is pulled and replaced if dirty, which matters most in a closet that starves for return air. Blower wheel and motor get checked and cleaned. We cycle the thermostat, snug wiring at the board, and prove the safety chain: limit switch, plus flame sensor and pressure switch on gas. Gas units also get burners, igniter and flame examined, the heat exchanger scanned for cracks, and the vent run traced to daylight. Under an older downtown house that flue route often wants the most attention. Every furnace completes a full heating cycle before we move on. Repairs get priced per unit, and none proceed without approval.',
+        body: 'The filter is pulled and replaced if dirty, which matters most in a closet that starves for return air. The blower wheel and motor get checked and cleaned next. We cycle the thermostat, snug the wiring at the board, and prove the safety chain, meaning the limit switch on every furnace plus the flame sensor and pressure switch on gas. Gas units also get their burners, igniter and flame examined, the heat exchanger scanned for cracks, and the vent run traced to daylight; under an older downtown house that flue route often wants the most attention. Every furnace completes a full heating cycle before we move on. Repairs get priced per unit, and none proceed without approval.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one in Lawrenceburg for a furnace with no record, a building or house that just changed hands, a new squeal, clatter or short cycling, or a dusty odor that hangs on after the heat’s been running a few days. Grouping every unit in a building into one autumn round pays off for landlords. Skip it for a furnace a pro serviced last fall that runs as it should. Already dead means Furnace Repair. A heat exchanger we’ve flagged as cracked calls for saving toward the new furnace. Heat pump units want heat pump service. Between visits, swap grimy filters and keep vents open. Yearly is enough.',
+        body: 'Book one in Lawrenceburg for a furnace with no record, a building or house that just changed hands, a new squeal, clatter or short cycling, or a dusty odor that hangs on after the heat’s been running a few days. Landlords get the most out of grouping every unit in a building into one autumn round. A furnace a pro serviced last fall that runs as it should can skip this year. Some situations call for a different service altogether: a furnace that’s already dead means Furnace Repair, a heat exchanger we’ve flagged as cracked calls for saving toward the new furnace, and heat pump units want heat pump service. Between visits, swap grimy filters and keep vents open, and a yearly tune-up is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Lawrenceburg',
-        body: 'Electric heat leads in Lawrenceburg, and plenty of it is heat pumps. A straight electric furnace has each element metered, the sequencers and wiring checked, and its airflow measured, since a jammed closet can choke it. Gas furnaces get the inducer, burners, igniter, flame rod, gas union, exchanger and vent checked. Townhome units tucked under stairs follow the same list, so tell us where yours hides.',
+        body: 'Electric heat leads in Lawrenceburg, and plenty of it is heat pumps, so the checklist depends on what you have. A straight electric furnace has each element metered, the sequencers and wiring checked, and its airflow measured, since a jammed closet can choke it. Gas furnaces get the inducer, burners, igniter, flame rod, gas union, exchanger and vent checked. Townhome units tucked under stairs follow the same list, so tell us where yours hides when you book.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lawrenceburg Book Furnace Maintenance With Us',
@@ -48,7 +48,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'How often should the furnaces in my rental units in Lawrenceburg be serviced?',
-        a: 'Annually, every autumn. The National Weather Service sets the normal first freeze close to October 25, so book before then and problems get fixed in mild weather. Doing every unit in the same week keeps the building’s records tidy.',
+        a: 'Annually, every autumn. The National Weather Service sets the normal first freeze close to October 25, so booking before then means problems get fixed in mild weather instead of on a cold night. Doing every unit in the same week also keeps the building’s records tidy.',
       },
       {
         q: 'What can tenants or owners do for a furnace between visits?',

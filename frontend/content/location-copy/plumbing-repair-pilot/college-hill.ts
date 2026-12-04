@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'In College Hill, calls tend to be about a worn-out fixture, like a toilet hissing all night, a bathroom basin that empties at a crawl or a kitchen faucet with a steady drip. Roughly a third of the housing was standing by 1939, and Census counts put another third between 1940 and 1969. About half the households rent, in single homes and in buildings holding fifty or more flats. After we pin down the worn part, you sign off on a set price, and only then do we start.',
+    'In College Hill, calls tend to be about a worn-out fixture, like a toilet hissing all night, a bathroom basin that empties at a crawl or a kitchen faucet with a steady drip, which fits housing this old: roughly a third was standing by 1939, and Census counts put another third between 1940 and 1969. About half the households rent, in single homes and in buildings holding fifty or more flats. Whoever calls, after we pin down the worn part, you sign off on a set price, and only then do we start.',
   emergencyParagraph:
-    'If an upstairs toilet floods or a braided supply hose under a vanity bursts, water heads through the floor into the room beneath, and the harm adds up hour by hour. Close the main shutoff. A soaked kitchen floor is an easy fall for an elderly parent. We reach most of these the day you phone, Saturday and Sunday included.',
+    'If an upstairs toilet floods or a braided supply hose under a vanity bursts, water heads through the floor into the room beneath, and the harm adds up hour by hour, so close the main shutoff first. The water below brings its own danger, since a soaked kitchen floor is an easy fall for an elderly parent. We reach most of these the day you phone, Saturday and Sunday included.',
   commonIntro:
     'These four show up again and again on our tickets from College Hill.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in College Hill',
-        body: 'In College Hill, one lazy faucet almost always has a clogged aerator, and cleaning it is the first step. When the whole house runs lazy, look to the supply line feeding it. A basin that backs up again soon after it was cleared has a failing trap or something lodged deeper. Sorting out which comes first, then pressure balancing and an occasional checkup keep us from coming back for the same thing.',
+        body: 'In College Hill, one lazy faucet almost always has a clogged aerator, so cleaning it is the first step. When the whole house runs lazy, though, look to the supply line feeding it, and a basin that backs up again soon after it was cleared has a failing trap or something lodged deeper. We sort out which it is first, and then pressure balancing and an occasional checkup keep us from coming back for the same thing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         q: 'How is the cost of plumbing repair worked out in College Hill?',
-        a: 'It hinges on what broke and how hard it is to reach in your house. After the diagnosis you get one set price, and work begins only once you say yes. A cartridge swap and a leak tucked behind old plaster are priced separately.',
+        a: 'It hinges on what broke and how hard it is to reach in your house, which is why a cartridge swap and a leak tucked behind old plaster are priced separately. After the diagnosis you get one set price, and work begins only once you say yes.',
       },
       {
         q: 'Do you fix toilets as part of plumbing repair in College Hill?',

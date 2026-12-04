@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Amelia',
-        body: 'Newer poured walls still dampen beside a sump crock or window well, so fixtures there get damp-listed housings, and GFCI joins the circuit when code calls for it. Plenty of builders tapped basement lights into a general-purpose circuit that a complete layout can overwhelm. We read the panel, add a dedicated run where needed and give you that number before starting.',
+        body: 'Newer poured walls still dampen beside a sump crock or window well, so fixtures there get damp-listed housings, and GFCI joins the circuit when code calls for it. The circuit itself needs a look too, because plenty of builders tapped basement lights into a general-purpose circuit that a complete layout can overwhelm. We read the panel, add a dedicated run where needed and give you that number before starting.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'Does basement lighting help when selling a home in Amelia?',
-        a: 'Lighting by itself seldom changes an appraisal. A bright finished basement does persuade buyers it’s living area rather than storage. When yours is still bare concrete, choose lighting for how your household uses it today, not for a sale years off.',
+        a: 'Lighting by itself seldom changes an appraisal, but a bright finished basement does persuade buyers it’s living area rather than storage. When yours is still bare concrete, choose lighting for how your household uses it today, not for a sale years off.',
       },
     ],
   },

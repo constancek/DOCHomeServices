@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'A garage or workshop too dark to work in is a typical LED job in Mount Carmel. Census figures give a median build year of 1973 here, and houses of that age were wired for a bare bulb in the garage and one fixture over the kitchen table. About two in three homes are detached houses, the rest mostly apartments. We check the existing fixtures, any dimmers and the circuit that feeds them, then agree a price with you before work goes ahead.',
+    'A garage or workshop too dark to work in is a typical LED job in Mount Carmel, and the age of the housing explains why. Census figures give a median build year of 1973 here, and houses of that age were wired for a bare bulb in the garage and one fixture over the kitchen table. About two in three homes are detached houses, the rest mostly apartments. Before suggesting new lights, we check the existing fixtures, any dimmers and the circuit that feeds them, then agree a price with you before work goes ahead.',
   commonIntro:
     'Houses from the 1960s and 1970s along Mount Carmel Tobasco Road give these hints when LED is due.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mount Carmel',
-        body: 'A 1973 house was lit on the assumption that bulbs got hot and burned out, and both were true. LED drops the filament entirely, since a semiconductor gives off light when current passes through it, so a garage fixture runs cool, draws less from the meter and goes years between changes. Our process is simple. We study the room and what happens in it, propose fixtures and spots for them, plan the connections, then mount recessed lights, strip lighting or surface fixtures, check how bright the space reads, and confirm code. When a light quits, a spare bulb and a peek at the breaker make good first checks.',
+        body: 'A 1973 house was lit on the assumption that bulbs got hot and burned out, and both were true. LED drops the filament entirely, since a semiconductor gives off light when current passes through it, so a garage fixture runs cool, draws less from the meter and goes years between changes. Getting there starts with the room: we study what happens in it, propose fixtures and spots for them, plan the connections, then mount recessed lights, strip lighting or surface fixtures, check how bright the space reads and confirm code. Should a light quit later, a spare bulb and a peek at the breaker make good first checks.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Carmel',
@@ -39,7 +39,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Mount Carmel',
-        body: 'Over a workbench, cool 4000K or higher shows the grain of a board and the threads on a bolt. Carry that into the family room and it feels like a clinic, so go warmer there. Kitchens like crisp, bright light, plus a high-CRI lamp so vegetables and meat look like themselves. A dimmer above the dining table lets one fixture cover homework and dinner.',
+        body: 'Color temperature should follow the room’s job. Over a workbench, cool 4000K or higher shows the grain of a board and the threads on a bolt, but carry that into the family room and it feels like a clinic, so go warmer there. Kitchens like crisp, bright light, plus a high-CRI lamp so vegetables and meat look like themselves. In the dining room, a dimmer above the table lets one fixture cover homework and dinner.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for LED Lighting',
@@ -48,7 +48,7 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Mount Carmel?',
-        a: 'Since LED fixtures sell cheaply, labour and wire make up the bill. Recessed cans, under-cabinet feeds, a dedicated garage circuit and replacement dimmers are where it climbs. A flat number reaches you before any work, based on the count of lights, how involved the house makes it and the style chosen. Qualifying homeowners may finance.',
+        a: 'Since LED fixtures sell cheaply, labor and wire make up most of the bill. Recessed cans, under-cabinet feeds, a dedicated garage circuit and replacement dimmers are where it climbs, because each one adds wiring time. A flat number reaches you before any work, based on the count of lights, how involved the house makes it and the style chosen, and qualifying homeowners may finance.',
       },
       {
         q: 'Why does my LED light flicker on the old dimmer?',

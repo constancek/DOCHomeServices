@@ -27,7 +27,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Loveland',
-        body: 'Most owners on the hills above the river ask us for LED. It turns less electricity into more light, stays cool and outlasts the old tubes, so keeping a workshop ceiling lit stops being a chore. Sawdust and the odd swung board are hard on fixtures, so we fit sealed shop-style or utility units. An unheated garage in Loveland also needs a light that starts in January, when NOAA’s 1991 to 2020 normals put the CVG low near 23°F, so cold-rated is the rule. Around 4000K gives a clean, daylight-ish workshop look. We map the space and the wiring, then mount, connect and test to code.',
+        body: 'Most owners on the hills above the river ask us for LED. It turns less electricity into more light, stays cool and outlasts the old tubes, so keeping a workshop ceiling lit stops being a chore. A workshop is hard on fixtures, with sawdust and the odd swung board, so we fit sealed shop-style or utility units. An unheated garage in Loveland also needs a light that starts in January, when NOAA’s 1991 to 2020 normals put the CVG low near 23°F, so cold-rated is the rule. For color, around 4000K gives a clean, daylight-ish workshop look. Once those choices are settled, we map the space and the wiring, then mount, connect and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in Loveland',
@@ -35,7 +35,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Loveland',
-        body: 'From the hills above the Little Miami, a driveway can drop off into darkness fast. Weather-rated fixtures over the garage door, motion-activated lights down the drive and one by the front walk fix that. When a woodshop trips its lone circuit, we add another and explain the price before starting, and tool outlets go in on the same visit to save a second permit. The city contracts with Inspection Bureau, Inc. (IBI) for electrical inspections in Loveland.',
+        body: 'From the hills above the Little Miami, a driveway can drop off into darkness fast. Weather-rated fixtures over the garage door, motion-activated lights down the drive and one by the front walk fix that. Inside, when a woodshop trips its lone circuit, we add another and explain the price before starting, and tool outlets go in on the same visit to save a second permit. That permit work is inspected by Inspection Bureau, Inc. (IBI), which the city contracts for electrical inspections in Loveland.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Garage Lighting',

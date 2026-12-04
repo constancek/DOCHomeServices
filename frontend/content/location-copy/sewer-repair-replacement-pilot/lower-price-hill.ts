@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Some homes in Lower Price Hill date back to the 1850s, and Census figures for the area put about two-thirds at 1939 or earlier. Laterals that old lean toward clay and cast iron, worn by roots and rust, and doubles and small walk-ups can tie several flats into one pipe. Most residents rent, so this page speaks to owners and landlords, and to tenants, who should report problems to their manager. Owners watch the footage and okay a written figure before any digging.',
   emergencyParagraph:
-    'A failed main can leave raw sewage across a basement under several flats. Little children and anyone with a weakened immune system should be kept out, and the building should go easy on water. City of Cincinnati residents are asked by MSD to report a backup within 48 hours. We reach most such calls that same day, weekend or not.',
+    'A failed main can leave raw sewage across a basement under several flats, so keep little children and anyone with a weakened immune system out, and ask the building to go easy on water. City of Cincinnati residents are asked by MSD to report a backup within 48 hours, which is worth doing while you wait for us. We reach most such calls that same day, weekend or not.',
   commonIntro:
     'Doubles, walk-ups and older single houses in Lower Price Hill usually show a failing line through one of these.',
   localFaqs: [

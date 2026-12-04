@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'As a factory and railroad town, Norwood was built fast, and its houses show it. Census figures place two of every three homes at 1939 or earlier, with a median of 1938, and roughly a quarter stand in buildings of two to four units. Upstairs bathrooms sit right over downstairs bedrooms in those doubles, so a tired wax ring or a weeping tub drain rarely stays one family’s problem. About half the households rent. Our plumber tracks down the culprit, and the owner signs off on one set price beforehand.',
+    'As a factory and railroad town, Norwood was built fast, and its houses show it. Census figures place two of every three homes at 1939 or earlier, with a median of 1938, and roughly a quarter stand in buildings of two to four units. Upstairs bathrooms sit right over downstairs bedrooms in those doubles, so a tired wax ring or a weeping tub drain rarely stays one family’s problem, and with about half the households renting, the owner is often the one we answer to. Our plumber tracks down the culprit, and the owner signs off on one set price beforehand.',
   emergencyParagraph:
-    'A busted supply tube or a toilet spilling over in the upper half of a double sends water straight through the downstairs ceiling, and wet plaster gives way fast. Older parents trip on soaked floors. Close the house shutoff. Past the late-October first freeze, lines in outer walls can split. Most calls get fixed that day, Saturday and Sunday included.',
+    'A busted supply tube or a toilet spilling over in the upper half of a double sends water straight through the downstairs ceiling, and wet plaster gives way fast, while soaked floors are where older parents trip. Close the house shutoff first. The risk climbs past the late-October first freeze, when lines in outer walls can split. Most calls get fixed that day, Saturday and Sunday included.',
   commonIntro:
     'Doubles, small walk-ups and century-old singles make up most of Norwood, and these four clues tend to come first:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Norwood',
-        body: 'Since so few houses here are newer than the Second World War, toilets and taps fill our work orders. Limp flappers, gummed fill valves, faucet cartridges that weep and angle stops frozen open all ride on the truck, which lets most visits finish without a parts run. Shower valves older than the people renting the unit get swapped once kits stop existing. Doubles double the wear, because two households share one stack. Dishwashers squeezed into kitchens decades after the house went up sometimes drip where the hookup meets the valve. Before anything is replaced, you hear what quit and why.',
+        body: 'Since so few houses here are newer than the Second World War, toilets and taps fill our work orders. Limp flappers, gummed fill valves, faucet cartridges that weep and angle stops frozen open all ride on the truck, which lets most visits finish without a parts run. Shower valves older than the people renting the unit get swapped once repair kits stop existing. In the doubles, that wear comes twice as fast, because two households share one stack. Dishwashers squeezed into kitchens decades after the house went up add their own trouble, sometimes dripping where the hookup meets the valve. Whatever we find, you hear what quit and why before anything is replaced.',
       },
       {
         title: 'Plumbing Leak Repair in Norwood',
@@ -37,7 +37,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Norwood',
-        body: 'Sediment caught in a spout screen weakens a lone faucet. Rust inside the incoming main weakens every faucet, and no aerator cleaning will cure that. Similarly, hair in a lavatory trap is a different job from a blockage down the stack. Telling those apart, evening out pressure between units and offering periodic checkups are how a repair in Norwood stays a one-time bill.',
+        body: 'Sediment caught in a spout screen weakens a lone faucet, while rust inside the incoming main weakens every faucet, and no aerator cleaning will cure that. Drains split the same way, since hair in a lavatory trap is a different job from a blockage down the stack. Telling those apart, evening out pressure between units and offering periodic checkups are how a repair in Norwood stays a one-time bill rather than a repeat visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Plumbing Repair',

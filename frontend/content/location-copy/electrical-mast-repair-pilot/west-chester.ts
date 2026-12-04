@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'In West Chester, the building boom ran through the 1980s and 1990s, and Census figures show it, with 1988 the median and the 1990s the biggest single decade. Seven homes in ten are detached houses on subdivision lots, and owners occupy roughly four in five. A house finished in 1990 has entrance cable and a roof boot old enough to crack, and branches still drop onto the line from the pole. We go over the service entrance from cap to panel and quote before work.',
+    'In West Chester, the building boom ran through the 1980s and 1990s, and Census figures show it, with 1988 the median and the 1990s the biggest single decade. Seven homes in ten are detached houses on subdivision lots, and owners occupy roughly four in five. That timing catches up with the service entrance: a house finished in 1990 has entrance cable and a roof boot old enough to crack, and branches still drop onto the line from the pole. We go over the service entrance from cap to panel and quote before work.',
   emergencyParagraph:
-    'Some calls shouldn’t wait for a weekday. A torn-down mast, a cap that’s arcing, or half the circuits going quiet after a branch fell is one of those. Treat any wire in the grass as live, keep kids and pets inside, and report it to Duke Energy Ohio. We usually reach the house side the same day, weekends too.',
+    'Some calls shouldn’t wait for a weekday, and a torn-down mast, a cap that’s arcing, or half the circuits going quiet after a branch fell are among them. Treat any wire in the grass as live, keep kids and pets inside, and report it to Duke Energy Ohio. We usually reach the house side the same day, weekends too.',
   commonIntro:
     'Homeowners across the subdivisions here usually spot one of these before calling:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in West Chester',
-        body: 'In West Chester, storm damage sends us to more masts than anything else. A branch landing on the overhead wires puts its weight on your side of the hookup, since the pole is engineered to carry it and the pipe isn’t. A blustery season works the same way, more slowly. The bend matters once it pries up the roof boot or yanks the wire clamp, because rain follows and the utility won’t switch you back on until it’s fixed. Storm damage on the homeowner’s side is an insurance question, not a utility one. After a storm, check from the driveway that the pipe looks plumb.',
+        body: 'In West Chester, storm damage sends us to more masts than anything else. A branch landing on the overhead wires puts its weight on your side of the hookup, since the pole is engineered to carry it and the pipe isn’t. A blustery season works the same way, only more slowly. The bend starts to matter once it pries up the roof boot or yanks the wire clamp, because rain follows and the utility won’t switch you back on until it’s fixed. Since that damage sits on the homeowner’s side, it becomes an insurance question, not a utility one. After a storm, check from the driveway that the pipe still looks plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in West Chester',
-        body: 'The utility’s ownership covers the overhead wires up to their clamp on your house, and it owns the meter. You own the rest, which means the cap, mast pipe, riser, service cable and meter box. The utility kills the power, we usually wrap up the electrical work in a single day, a county inspector reviews it, and then the utility restores service. That last trip depends on the inspection, so the permit goes in the day you book.',
+        body: 'The utility’s ownership covers the overhead wires up to their clamp on your house, along with the meter. You own the rest, which means the cap, mast pipe, riser, service cable and meter box, so repairs to those parts fall to you. The job runs in a set order: the utility kills the power, we usually wrap up the electrical work in a single day, a county inspector reviews it, and then the utility restores service. Because that last trip waits on the inspection, the permit goes in the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Mast Repair',
     whyParagraph:
-      'Expect a licensed electrician who looks at everything between the cap and the panel before quoting, puts the mast right to code, seals where it pierces the roof, and files the county permit when you book. Price comes first.',
+      'Expect a licensed electrician who looks at everything between the cap and the panel before quoting, then puts the mast right to code and seals where it pierces the roof. The county permit is filed when you book, and the price comes before any of the work.',
     sharedFaqs: [
       {
         q: 'What does it cost to fix a bent mast in West Chester?',

@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Landen',
-        body: 'Perching on a ladder beneath a high 1980s gable in freezing air is the dangerous step, and our installers handle it. First we come out to the house and map the layout together, then a design and quote come back for your okay. After that we hang it, a single day at most homes. Every fastener is set to withstand Warren County wind, sleet and snow. Ice on the shingles stops climbing, and our November dates get claimed fast, so put your name down well ahead.',
+        body: 'Perching on a ladder beneath a high 1980s gable in freezing air is the dangerous step, and our installers handle it. Before anyone climbs, we come out to the house and map the layout together, then a design and quote come back for your okay. After that we hang it, a single day at most homes, with every fastener set to withstand Warren County wind, sleet and snow. Ice on the shingles stops climbing, and our November dates get claimed fast, so put your name down well ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Landen',
@@ -52,7 +52,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro for holiday lights in Landen?',
-        a: 'No one in your household climbs toward a gable in December. Circuit loads and GFCI coverage get settled within the layout. Once the holidays end, the display vanishes without anybody organizing it. On an attached row, our crew also holds your lines even with the neighbors’.',
+        a: 'Because no one in your household has to climb toward a gable in December. Circuit loads and GFCI coverage get settled as part of the layout rather than left to chance, and once the holidays end, the display vanishes without anybody organizing it. On an attached row, our crew also holds your lines even with the neighbors’.',
       },
     ],
   },

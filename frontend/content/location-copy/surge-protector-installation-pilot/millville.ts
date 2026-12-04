@@ -27,7 +27,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Millville',
-        body: 'Most surges arrive as a steady trickle of small spikes, not one big hit. Line switching on the utility side and the motors in your own house kicking on cause most of them, and each one chips at the board in a furnace, a fridge or a TV until it quits. Here, half the houses heat with electricity, so the heating controls come first. A panel device also keeps excess voltage off a central air unit, trims the odds of a spike starting a fire, keeps a smart thermostat and router alive, and stretches how long appliances hold up. Summer storms get a lot less stressful.',
+        body: 'Most surges arrive as a steady trickle of small spikes, not one big hit. Line switching on the utility side and the motors in your own house kicking on cause most of them, and each one chips at the board in a furnace, a fridge or a TV until it quits. Half the houses in Millville heat with electricity, so the heating controls are the first thing a panel device protects. The same device also keeps excess voltage off a central air unit, trims the odds of a spike starting a fire, keeps a smart thermostat and router alive and stretches how long appliances hold up, which makes summer storms a lot less stressful.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Millville',

@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Terrace Park is an owner-occupied detached house, and the median one dates from 1954, by Census figures. Laterals from those decades are clay or cast iron, and roots work into their joints until sewage surfaces at the basement floor drain. Parts of the village still use drywells or septic rather than public sewer, so we first confirm which your house has. You approve a written flat figure before we touch the pipe.',
   emergencyParagraph:
-    'Raw sewage is spreading across the basement floor, so keep children and pets upstairs. Hold every flush, faucet and appliance that drains. If it keeps coming and you can get to the main shutoff without stepping through it, close it. Septic homes follow identical steps. Usually a plumber of ours arrives the same day, weekends included.',
+    'Raw sewage is spreading across the basement floor, so keep children and pets upstairs and away from it. Hold every flush, faucet and appliance that drains, because anything sent down the line now comes back up into that basement. If it keeps coming and you can get to the main shutoff without stepping through it, close it. Homes on septic follow the identical steps. Usually a plumber of ours arrives the same day, weekends included.',
   commonIntro:
     'In Terrace Park, where most houses are mid-century, a closing sewer line tends to show one of these signs.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Terrace Park',
-        body: 'In Terrace Park, only a camera enters the cleanout at first, its feed playing while you stand alongside. Root tangles at old clay joints yield to a bladed cable, and greasy buildup yields to pressurized water from the jetter. Then the lens travels the length again, hunting for cracks hidden behind the old stoppage. A pipe found broken gets its price set down in writing, flat, and signed by you before excavation. If its walls hold, relining from inside usually suffices, and a slumped or split-apart run is replaced outright. You get footage of the finished lateral and learn whether the fault sat inside your ownership.',
+        body: 'In Terrace Park, only a camera enters the cleanout at first, its feed playing while you stand alongside, so you see the blockage when we do. Root tangles at old clay joints yield to a bladed cable, and greasy buildup yields to pressurized water from the jetter. Once the line is open, the lens travels the length again, hunting for cracks hidden behind the old stoppage. What it finds decides the repair: if the pipe’s walls hold, relining from inside usually suffices, while a slumped or split-apart run is replaced outright. Either way, a pipe found broken gets its price set down in writing, flat, and signed by you before excavation. At the end you get footage of the finished lateral and learn whether the fault sat inside your ownership.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Terrace Park',
-        body: 'On an older lateral, a cable cuts a path through the roots and leaves the rest lodged in the joint to regrow. A sag or a grease layer stays put too. So the line shuts again on its familiar schedule. Homeowners in Terrace Park who have paid to snake one line repeatedly were never told why it keeps happening. The camera shows what is actually down there.',
+        body: 'On an older lateral, a cable cuts a path through the roots and leaves the rest lodged in the joint to regrow, and a sag or a grease layer stays put too, so the line shuts again on its familiar schedule. Homeowners in Terrace Park who have paid to snake one line repeatedly were never told why it keeps happening, and the camera shows what is actually down there.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Sewer Backup Repair',

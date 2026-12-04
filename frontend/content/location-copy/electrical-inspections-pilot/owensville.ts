@@ -8,7 +8,7 @@ export const owensville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Owensville and an outlet is warm. Can I call you?',
-      a: 'Shut off that breaker and write to your landlord today. Ohio Revised Code 5321.04 (A)(4) has landlords keep the electrical fixtures they supply safe and working, so the owner or manager schedules us. With smoke, leave and dial 911. We handle the wiring; the lease stays between you and the landlord.',
+      a: 'Shut off that breaker and write to your landlord today. Ohio Revised Code 5321.04 (A)(4) has landlords keep the electrical fixtures they supply safe and working, so the owner or manager schedules us, and we handle the wiring while the lease stays between you and the landlord. If the outlet starts to smoke, leave and dial 911.',
     },
     {
       q: 'Who issues electrical permits in Owensville?',
@@ -31,7 +31,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Owensville?',
-        body: 'We let the visit decide, not the house’s age. Loose terminals, tired breakers and missing GFCI protection get fixed one by one, and in rental units they usually make up most of the list. A panel too small for electric heat on top of everything else, or one that’s overheating, gets a replacement price. Rewiring only gets quoted when old wiring reaches most rooms, and then beside the cost of patching. Landlords get a report they can act on and can hand it to any electrician. Permits are on us.',
+        body: 'We let the visit decide, not the house’s age. Loose terminals, tired breakers and missing GFCI protection get fixed one by one, and in rental units they usually make up most of the list. A panel too small for electric heat on top of everything else, or one that’s overheating, gets a replacement price. Rewiring only gets quoted when old wiring reaches most rooms, and then beside the cost of patching. Whatever the list holds, landlords get a report they can act on and can hand it to any electrician, and any permit the work needs is on us.',
       },
     ],
     whyTitle: 'Why Owensville Landlords and Homeowners Call Us',

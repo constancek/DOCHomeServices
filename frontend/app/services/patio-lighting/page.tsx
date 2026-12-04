@@ -107,12 +107,14 @@ export default function PatioLightingPage() {
             Local Patio Lighting Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Patio lighting across {site.serviceArea} usually starts with whether there is an outdoor
-            receptacle near the seating area. If there is, plug-in string lights on its GFCI are
-            something you can hang yourself. If there isn’t, or you want fixtures switched from
-            inside, we run a new circuit, which can mean lifting a little sod or getting into a
-            soffit. Fixtures under a solid roof need a damp-location rating. Anything in the rain
-            needs wet-location. You hear what the circuit costs before any sod comes up.
+            Patio lighting across {site.serviceArea} usually starts with whether there is an
+            outdoor receptacle near the seating area. If there is, plug-in string lights on its
+            GFCI are something you can hang yourself. If there isn’t, or you want fixtures
+            switched from inside, we run a new circuit, which can mean lifting a little sod or
+            getting into a soffit, and you hear what that circuit costs before any sod comes up.
+            Once power reaches the patio, each fixture is matched to the spot it will hang in:
+            under a solid roof it needs a damp-location rating, and anything out in the rain
+            needs wet-location.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -124,9 +126,10 @@ export default function PatioLightingPage() {
             family and guests.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            {site.name} provides expert patio lighting services across {site.serviceArea}. Our
-            electricians design and install lighting systems that are safe, durable, and built for
-            outdoor conditions.
+            {site.name} provides patio lighting services across {site.serviceArea}, and because a
+            patio sits out in rain, frost and summer sun, our electricians design and install
+            lighting systems that are safe, last for years and are built for those outdoor
+            conditions rather than borrowed from indoor parts.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Whether you want simple patio lights or a custom patio lighting layout, we install lighting
@@ -143,7 +146,7 @@ export default function PatioLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/patio-benefits.webp)' }}
             role="img"
             aria-label="Backyard patio with warm evening lighting"
@@ -203,7 +206,7 @@ export default function PatioLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a patio lighting layout"
@@ -234,14 +237,14 @@ export default function PatioLightingPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Custom Patio Lighting Solutions</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Every patio is different, so lighting should match how you use the space. Some homeowners
-            prefer soft accent lighting. Others want brighter patio lights for cooking, dining, or
-            entertaining.
+            Every patio is different, so lighting should match how you use the space: some
+            homeowners prefer soft accent lighting, while others want brighter patio lights for
+            cooking, dining or entertaining.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             We design custom patio lighting that highlights seating areas, outdoor kitchens, and entry
-            points while keeping the space comfortable and easy to navigate. Common lighting options
-            include:
+            points while keeping the space comfortable and easy to walk through after dark, so the
+            light lands where people sit, cook and step. Common lighting options include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {options.map((o) => (
@@ -252,13 +255,15 @@ export default function PatioLightingPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            These fixtures work together to create a balanced outdoor lighting system.
+            Most patios use a few of these together, with string lights over the table and step
+            or under-rail lights at the edges, so the fixtures add up to one balanced outdoor
+            lighting system instead of a single bright spot.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Patio Lighting Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Outdoor lighting has to survive rain and frost, so every circuit we add runs on GFCI protection and outdoor-rated wiring. If you only want plug-in string lights on an existing receptacle, you do not need us.
+            Outdoor lighting has to survive rain and frost, so every circuit we add runs on GFCI protection and outdoor-rated wiring, and that new wiring is the part of a patio job that calls for an electrician. If you only want plug-in string lights on an existing receptacle, you do not need us.
           </p>
 
         </div>
@@ -292,8 +297,8 @@ export default function PatioLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Patio Lighting Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to light up your patio? {site.name} designs and installs patio lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If your patio is ready for better light, {site.name} designs and installs patio
+              lighting across {site.serviceArea}. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

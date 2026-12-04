@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park is mostly owner-occupied detached houses, and Census figures show about half of them, 50.8%, standing since before 1940. On those older lots a tankless conversion usually means running heavier gas pipe down to the basement and cutting a separate exhaust route outside, since the furnace’s chimney flue can’t be shared. The postwar houses farther along tend to go easier, with a utility wall and a short path through the rim joist. Either way, you get a fixed price to approve before we lift a wrench.',
   emergencyParagraph:
-    'Shut the cold valve under a leaking unit first, then its gas or breaker. A rotten-egg smell sends everyone out the door, switches and pilot untouched, with the gas company phoned from the yard. A carbon monoxide alarm empties the house first. Infants, grandparents and sick family can’t do long without hot water. Same day on most calls, weekends too.',
+    'Shut the cold valve under a leaking unit first, then its gas or breaker. A rotten-egg smell sends everyone out the door, switches and pilot untouched, with the gas company phoned from the yard, and a carbon monoxide alarm empties the house first too. Once everyone is safe, the hot water still matters, because infants, grandparents and sick family can’t do long without it. We reach most calls the same day, weekends too.',
   commonIntro:
     'Owners in Sayler Park tend to phone us about tankless work for reasons like these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Sayler Park',
-        body: 'A tankless heater warms water on demand as it moves through, so busy mornings stop hinging on what’s left in a tank, and it frees up floor space because it mounts on the wall. Fit depends on household habits first: how often a shower, the dishwasher and the laundry run together. Then on the house: the gas pipe size and a sensible vent exit, or panel space for an electric model. Big families in older houses here tend to see the most benefit. Financing is offered, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'A tankless heater warms water on demand as it moves through, so busy mornings stop hinging on what’s left in a tank, and because it mounts on the wall it frees up floor space. Whether it fits depends on household habits first, meaning how often a shower, the dishwasher and the laundry run together, and then on the house itself: the gas pipe size and a sensible vent exit, or panel space for an electric model. Big families in older houses in Sayler Park tend to see the most benefit. Financing is offered, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Sayler Park, and When You Don’t Need It',
@@ -54,7 +54,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What upkeep does a tankless water heater need?',
-        a: 'Plan on a descaling once a year. Between appointments, a handy owner can unthread the inlet screen and rinse the grit out. Pumping cleaner through the service valves and anything on the gas side belong to us.',
+        a: 'Plan on a descaling once a year. Between appointments, a handy owner can unthread the inlet screen and rinse the grit out, while pumping cleaner through the service valves and anything on the gas side belong to us.',
       },
     ],
   },

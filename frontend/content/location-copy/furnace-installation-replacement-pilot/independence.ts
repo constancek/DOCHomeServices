@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Independence is a young city, and Census figures put the median home at 1999 and show 49% built since 2000. That means most furnace replacements here are builder-installed units coming out of a basement or utility room, with plastic venting, a condensate drain and duct connections already in place. Gas heats 41.9% of homes, electricity 47.3% (heat pumps count in that), and a few farmhouses still run oil. The quote is settled before we pick up a tool, and if your unit just needs a part, we say so.',
   emergencyParagraph:
-    'With about 100 freezing nights a year, a dead furnace can’t wait with a baby or aging parent home. If you smell gas, step out with the switches untouched and call the gas company outside. When a CO alarm goes off, everyone leaves. We won’t restart a cracked exchanger. Units we carry usually go in that day, weekends too.',
+    'With about 100 freezing nights a year, a dead furnace can’t wait when a baby or aging parent is home. If you smell gas, step out with the switches untouched and call the gas company from outside, and when a CO alarm goes off, everyone leaves. We won’t restart a furnace with a cracked exchanger, so replacement is the fix, and units we carry usually go in that day, weekends too.',
   commonIntro:
     'In the subdivisions built around Independence since the 1990s, and the older farmhouses between them, a furnace nearing its end tends to show it this way:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Independence',
-        body: 'Builders often picked one furnace size for a whole street, so the label on yours may not fit your floor plan. We calculate the heat loss for your house on a Cincinnati winter night, finished basement and bonus room included. An oversized unit short-cycles and leaves the upstairs hot and the basement cool. Gas homes keep gas; all-electric homes stay electric, and some ask about dual fuel, which we’ll cover once. We check the vent run, gas line, condensate drain and ducts, pull the city permit, and haul the old unit away. The usual difference people notice is quieter running.',
+        body: 'Builders often picked one furnace size for a whole street, so the label on yours may not fit your floor plan. We calculate the heat loss for your house on a Cincinnati winter night, finished basement and bonus room included, because an oversized unit short-cycles and leaves the upstairs hot and the basement cool. Fuel normally stays as it is: gas homes keep gas, all-electric homes stay electric, and some ask about dual fuel, which we’ll cover once. We check the vent run, gas line, condensate drain and ducts, pull the city permit, and haul the old unit away. Once it’s running, the difference people usually notice is quieter operation.',
       },
       {
         title: 'Financing a New Furnace in Independence',
@@ -46,7 +46,7 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace replacement cost in Independence?',
-        a: 'One flat price, quoted once we’ve seen the house. The fuel, the size your floor plan needs, the venting, duct changes and access set it. Swapping a builder unit with existing plastic venting is usually simpler than replacing an old oil furnace. Financing is available, and there are no overtime fees.',
+        a: 'One flat price, quoted once we’ve seen the house. The fuel, the size your floor plan needs, the venting, duct changes and access set it, so swapping a builder unit with existing plastic venting is usually simpler than replacing an old oil furnace. Financing is available for either job, and there are no overtime fees.',
       },
       {
         q: 'Should I repair the furnace or replace it in my house in Independence?',

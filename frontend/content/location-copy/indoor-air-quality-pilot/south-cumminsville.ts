@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'South Cumminsville has two very different kinds of house with opposite air problems. Census figures count 184 of 404 homes from before 1940, drafty places where a damp basement and old ducts send dust and must through the rooms. Another 63 went up in 2010 or later, sealed tight, so stale air and cooking fumes stay put. Most families here own their homes. Either way, we test before we recommend, quote a flat price per fix, and tell you if a filter is all you need.',
+    'South Cumminsville has two very different kinds of house with opposite air problems. Census figures count 184 of 404 homes from before 1940, drafty places where a damp basement and old ducts send dust and must through the rooms. Another 63 went up in 2010 or later, sealed tight, so stale air and cooking fumes stay put. Most families here own their homes, so the choice of fix is usually theirs to make. In either kind of house, we test before we recommend, quote a flat price per fix, and tell you if a filter is all you need.',
   commonIntro:
     'Along Dreman Avenue, Elmore Street and the blocks off Beekman, we hear these complaints most in South Cumminsville:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spending on equipment pays off where a child or adult has asthma or allergies, where the basement keeps the house musty, where a new house never feels fresh, or where pets fill the rooms with dander. Dry, static-filled winter air is a fair reason too. It doesn’t pay when the filter is caked, since a clean one may be the whole fix. One stuffy room could just need a portable unit. Mold from a dripping pipe or roof leak means stopping the water first. Between visits, change the filter when dirty and run the fans after showers and cooking.',
+        body: 'Spending on equipment pays off where a child or adult has asthma or allergies, where the basement keeps the house musty, where a new house never feels fresh, or where pets fill the rooms with dander, and dry, static-filled winter air is a fair reason too. It doesn’t pay when the filter is caked, since a clean one may be the whole fix, and one stuffy room could just need a portable unit. Mold from a dripping pipe or roof leak means stopping the water first, because no air cleaner keeps up with a wet wall. Between visits, change the filter when dirty and run the fans after showers and cooking.',
       },
       {
         title: 'Humidity and Filtration for Homes in South Cumminsville',
-        body: 'Muggy Ohio Valley summers and dry, heated winters both reach indoors. A dehumidifier on the system keeps an old basement from breeding mold and mildew, while a humidifier eases winter dryness. Newer houses often need ventilation more than either. A whole-home purifier or media filter treats the air in every room on the ducts, removing airborne germs and pet dander.',
+        body: 'Muggy Ohio Valley summers and dry, heated winters both reach indoors, and each season asks for different equipment. In summer, a dehumidifier on the system keeps an old basement from breeding mold and mildew; in winter, a humidifier eases the dryness the furnace brings. Newer houses often need ventilation more than either one. Whatever the season, a whole-home purifier or media filter treats the air in every room on the ducts, removing airborne germs and pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Old basements and brand-new sealed houses sit side by side in South Cumminsville, and we work on both. Licensed and insured technicians, background checks and drug tests for every employee, and family owned since 1993.',
+      'Old basements and brand-new sealed houses sit side by side in South Cumminsville, and we work on both. Our technicians are licensed and insured, every employee passes a background check and drug test, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does indoor air quality service cost in South Cumminsville?',
@@ -48,7 +48,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'What are the signs that a house has poor air?',
-        a: 'Allergies that act up indoors, a stale or musty smell, dust that is back quickly after cleaning, condensation on windows when it’s cold outside and dry skin or static in heating season. Older houses tend toward musty air, newer ones toward stale. Two or three signs together are worth a test.',
+        a: 'A house with poor air usually shows it through allergies that act up indoors, a stale or musty smell, dust that is back quickly after cleaning, condensation on windows when it’s cold outside, and dry skin or static in heating season. Older houses tend toward musty air and newer ones toward stale. Any one of these can have a simple cause, but two or three signs together are worth a test.',
       },
       {
         q: 'How often should we put in a new furnace filter?',

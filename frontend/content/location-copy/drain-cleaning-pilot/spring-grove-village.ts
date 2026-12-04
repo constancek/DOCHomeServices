@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'On streets like Winton Road, Epworth and McMakin in Spring Grove Village, the old Winton Place, stubborn drain calls usually trace to roots in a sewer lateral laid generations ago. Census figures give a median build year of 1938, with just over half the houses standing before 1940, and roughly two in three are detached, each with its own line from a cast-iron stack out to the street. About two in five households rent. The owner hears what we found and okays a flat price before any cable goes down.',
+    'On streets like Winton Road, Epworth and McMakin in Spring Grove Village, the old Winton Place, stubborn drain calls usually trace to roots in a sewer lateral laid generations ago. Census figures give a median build year of 1938, with just over half the houses standing before 1940, and roughly two in three are detached, each with its own line from a cast-iron stack out to the street. About two in five households rent, so the report often goes to a landlord: the owner hears what we found and okays a flat price before any cable goes down.',
   emergencyParagraph:
-    'Should sewage spill out of the basement floor drain or a tub, stop using water. Its germs are hardest on small kids and anybody with a compromised immune system, and drywall and floors keep absorbing it. MSD asks for city backups to be reported within 48 hours. Nearly all are cleared that day, weekends no exception.',
+    'Should sewage spill out of the basement floor drain or a tub, stop using water right away. Its germs are hardest on small kids and anybody with a compromised immune system, and the longer it sits, the more the drywall and floors absorb. MSD asks for city backups to be reported within 48 hours, so call early. Nearly all are cleared that day, weekends no exception.',
   commonIntro:
     'In the pre-war houses and handful of apartment buildings of Spring Grove Village, four drain troubles show up more than any others.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Spring Grove Village',
-        body: 'Kitchen lines in houses this age choke on fats, peelings and disposal paste, while bathroom traps fill with hair tangled into soap scum. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the mineral crust that leaves on old iron drains hands that hair an easy anchor. A toilet can clog by itself or because the pipe beyond it is narrowing. If toilet, tub and basement drain all slow down together, the main line is the blockage. Clearing it completely restores proper flow and ends the sour smell of trapped waste. A single slow shower deserves a cleaned strainer and a plunger first.',
+        body: 'Kitchen lines in houses this age choke on fats, peelings and disposal paste, while bathroom traps fill with hair tangled into soap scum. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the mineral crust that leaves on old iron drains hands that hair an easy anchor. A toilet can clog by itself or because the pipe beyond it is narrowing. If toilet, tub and basement drain all slow down together, the main line is the blockage. Clearing it completely restores proper flow and ends the sour smell of trapped waste. If only one shower is slow, it deserves a cleaned strainer and a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Spring Grove Village',
-        body: 'Finding the cause comes before any clearing, and on a main line or a clog that keeps returning, a camera travels the pipe to show us. A snake breaks up a blockage at one point. Hydro jetting turns high-pressure water on the pipe walls and scours off grease, mineral crust and root growth, which suits laterals under these old houses. Should the camera reveal a cracked or slumping section, that becomes a repair, and the owner watches the footage with us before deciding. With every drain flowing again, we pass on prevention tips and offer a yearly cleaning.',
+        body: 'Finding the cause comes before any clearing, and on a main line or a clog that keeps returning, a camera travels the pipe to show us. What it finds decides the tool. A snake breaks up a blockage at one point, while hydro jetting turns high-pressure water on the pipe walls and scours off grease, mineral crust and root growth, which suits laterals under these old houses. Should the camera reveal a cracked or slumping section, that becomes a repair, and the owner watches the footage with us before deciding. With every drain flowing again, we pass on prevention tips and offer a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Spring Grove Village',

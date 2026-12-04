@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'A red tag hung at the meter in Evendale is the utility saying it won’t energise that house yet. The tag stays until a licensed electrician sorts out the reason for it and, in nearly all cases, an inspector signs. Census figures show a median build year of 1982 and nothing but detached single-family houses in the village, so we see tags after storms, a car striking the service or a recent addition that failed inspection more than worn-out originals. Diagnosis comes before a written price.',
+    'A red tag hung at the meter in Evendale is the utility saying it won’t energize that house yet. The tag stays until a licensed electrician sorts out the reason for it and, in nearly all cases, an inspector signs. Age is rarely the reason here: Census figures show a median build year of 1982 and nothing but detached single-family houses in the village, so we see tags after storms, a car striking the service or a recent addition that failed inspection more than worn-out originals. Diagnosis comes before a written price.',
   emergencyParagraph:
-    'In Evendale, a dead service shuts down heating, cooling and the sump pump at once. Treat a meter box hanging off the siding as off limits. For a wire on the lawn, phone 911 and Duke Energy Ohio first and leave the branch on it alone. Most calls get an electrician that day, weekends too.',
+    'In Evendale, a dead service shuts down heating, cooling and the sump pump at once, so the urge to fix it fast is strong. Even so, treat a meter box hanging off the siding as off limits. For a wire on the lawn, phone 911 and Duke Energy Ohio first and leave the branch on it alone. Once the utility side is safe, most calls get an electrician that day, weekends too.',
   commonIntro:
     'In the single-family houses of Evendale, most of them built between the 1960s and the 1990s, a service is usually cut for one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Evendale',
-        body: 'Before picking a fix, we trace the service from the top. Roof cap, mast and cable come first, then the meter socket, the breaker panel and the ground rod, because storm and impact damage can travel further than it looks. The results point to mast work, a fresh socket or a new panel, and set the permit. Our request for the inspector goes in when you book, since that visit sets the pace. Grounding and bonding are corrected to current code while we’re there. Once the meter is reset, breakers are restored one at a time, each is labelled and a written note covers anything to revisit.',
+        body: 'Before picking a fix, we trace the service from the top. Roof cap, mast and cable come first, then the meter socket, the breaker panel and the ground rod, because storm and impact damage can travel further than it looks. The results point to mast work, a fresh socket or a new panel, and they decide what the permit covers. Our request for the inspector goes in when you book, since that visit sets the pace, and grounding and bonding are corrected to current code while we’re there. Once the meter is reset, breakers are restored one at a time, each is labeled, and a written note covers anything to revisit.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Evendale',
@@ -37,7 +37,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Evendale',
-        body: 'Newer houses can sit unused, through an estate or a slow sale. After a long dark spell we look closer, because grounding done in the 1970s or 1980s may not satisfy today’s code. A short inspection can be enough, or it may take a new panel, and we explain which once we’ve opened things up. Rebuilding like for like costs the same labour, permit and inspection as a modern service matched to the house, so we quote both.',
+        body: 'Newer houses can sit unused too, through an estate or a slow sale. After a long dark spell we look closer, because grounding done in the 1970s or 1980s may not satisfy today’s code. A short inspection can be enough, or it may take a new panel, and we explain which once we’ve opened things up. Since rebuilding like for like costs the same labor, permit and inspection as a modern service matched to the house, we quote both.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'Can I reconnect the meter myself after a storm?',
-        a: 'Leave it to the utility. Meters and their locks are utility property, and Ohio counts tampering with them as a criminal offence. Your service was cut because of a fault on the house side, too, and pushing the meter back in would feed straight into it. We fix the fault and line up the reconnect.',
+        a: 'Leave it to the utility. Meters and their locks are utility property, and Ohio counts tampering with them as a criminal offense. There is a safety reason as well: your service was cut because of a fault on the house side, and pushing the meter back in would feed straight into it. We fix the fault and line up the reconnect.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Townhomes and condos are a big part of Crestview Hills; Census figures list 26.3% of homes as attached single-family, and the median home was built in 1984. Most heaters we service here stand in a utility closet or an attached garage, and a typical visit is draining sediment, judging the anode and working the relief valve, without decades-old fittings to coax. Around one household in four rents. You agree the charge up front, and we’ll tell you plainly if a tank is past servicing.',
+    'Townhomes and condos are a big part of Crestview Hills; Census figures list 26.3% of homes as attached single-family, and the median home was built in 1984. Most heaters we service here stand in a utility closet or an attached garage, and a typical visit is draining sediment, judging the anode and working the relief valve, without decades-old fittings to coax. Around one household in four rents, and whoever books the visit, owner or tenant, agrees the charge up front. We’ll also tell you plainly if a tank is past servicing.',
   commonIntro:
     'Townhome and condo owners in Crestview Hills usually notice one of these first:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Crestview Hills',
-        body: 'The technician empties the tank through its drain valve and rinses the bottom. Whatever the source, water deposits minerals that bed down at the base, and the flame or elements must heat through that bed; the result is grumbling and showers that cool off early. Next the anode comes out, the rod sacrificed to corrosion so the lining isn’t, and a worn one is quoted. We work the relief valve and check its outlet pipe. Gas units get burner, pilot, vent and gas joint; electric units get elements and thermostats. A townhome closet also gets its pan and shutoff looked at. Parts go in only after you say yes.',
+        body: 'The technician empties the tank through its drain valve and rinses the bottom. Whatever the source, water deposits minerals that bed down at the base, and the flame or elements must heat through that bed; the result is grumbling and showers that cool off early. Next the anode comes out, the rod sacrificed to corrosion so the lining isn’t, and a worn one is quoted. We work the relief valve and check its outlet pipe. On gas units we check the burner, pilot, vent and gas joint, and on electric units the elements and thermostats. A townhome closet also gets its pan and shutoff looked at. Parts go in only after you say yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its fee on a heater that runs fine but has never had the bottom cleaned out, a townhome or condo just purchased with no records, grumbling that’s new this season, or a few rentals near the university under one owner. It’s money wasted on a tank weeping from its shell; that needs a new heater, not a flush. Rust-tinted hot water or a heater in its later years falls in the same bucket, and we’d advise holding the money for its replacement. If you’re comfortable with it, letting some water out at the valve now and then is fine.',
+        body: 'It earns its fee on a heater that runs fine but has never had the bottom cleaned out, a townhome or condo just purchased with no records, grumbling that’s new this season, or a few rentals near the university under one owner. It’s money wasted on a tank weeping from its shell, because that needs a new heater, not a flush. Rust-tinted hot water or a heater in its later years falls in the same bucket, and we’d advise holding the money for its replacement. Between visits, if you’re comfortable with it, letting some water out at the valve now and then is fine.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Crestview Hills',
@@ -44,11 +44,11 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I budget for water heater maintenance in Crestview Hills?',
-        a: 'You’ll get a set figure after we see the heater, before work starts. Storage or tankless, gas or electric, and access drive it; a garage tank with space around it goes quicker than one boxed into a townhome closet. No overtime for weekend visits.',
+        a: 'You’ll get a set figure after we see the heater, before work starts. Storage or tankless, gas or electric, and access drive it, so a garage tank with space around it goes quicker than one boxed into a townhome closet. The figure holds on a weekend too, since we charge no overtime for weekend visits.',
       },
       {
         q: 'How often does a water heater need a service?',
-        a: 'Book it yearly for most townhomes in Crestview Hills. When grumbling or popping shows up earlier, have someone look sooner; that noise is mineral buildup on the tank floor, and left alone it only gets thicker.',
+        a: 'Book it yearly for most townhomes in Crestview Hills. Have someone look sooner if grumbling or popping shows up before the year is out, because that noise is mineral buildup on the tank floor, and left alone it only gets thicker.',
       },
       {
         q: 'Is it safe to drain my own water heater?',

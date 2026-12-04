@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'Plumbing emergencies in Williamsburg tend to start in the village’s oldest houses, where steel supply line rusts shut from inside until a faucet barely trickles, or a weak joint parts during a January cold snap. Close to three in ten homes on the East Fork date from 1939 or before, though the Census median is 1961. Most are freestanding houses, and a good many are rented, so landlords phone us often. We shut the supply, pin down the failed part and set a flat price before any repair begins.',
   emergencyParagraph:
-    'Children near raw sewage, or a split line pouring into a finished room below, is damage that compounds by the hour. In a typical Cincinnati-area winter NOAA counts about 100 freezing nights, and an old pipe against a cold wall gives first. Most calls in Williamsburg get a plumber that same day, Saturdays and Sundays as well.',
+    'Children near raw sewage, or a split line pouring into a finished room below, is damage that compounds by the hour. Cold turns old pipe into the weak point, since in a typical Cincinnati-area winter NOAA counts about 100 freezing nights, and an old pipe against a cold wall gives first. Most calls in Williamsburg get a plumber that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Older houses near the village center and rentals scattered around them account for most of these four.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Williamsburg',
-        body: 'Old drain lines in the village clog and crack too. When the main line from the house to the village sewer blocks, wastewater surfaces at the lowest drain and the toilets stop clearing. We open the line and, if the backup returns, run a camera to locate the break. A heater tank that leaks or stops making hot water is repaired or swapped, tank or tankless, often on the same visit. A toilet that keeps refilling or a house that loses all pressure is just as urgent. We restore safe, working plumbing before the permanent repair.',
+        body: 'Old drain lines in the village clog and crack too. When the main line from the house to the village sewer blocks, wastewater surfaces at the lowest drain and the toilets stop clearing, so we open the line and, if the backup returns, run a camera to locate the break. Hot water failures get the same urgency: a heater tank that leaks or stops making hot water is repaired or swapped, tank or tankless, often on the same visit. A toilet that keeps refilling or a house that loses all pressure is just as urgent. In each case we restore safe, working plumbing before the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Williamsburg',
@@ -54,7 +54,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'Do emergency plumbing visits cost more on weekends in Williamsburg?',
-        a: 'They aren’t. The flat rate we quote before starting holds the same on weeknights, Saturdays and Sundays. We charge no overtime and no weekend premium, and work begins only once you’ve agreed to the full price.',
+        a: 'They don’t. The flat rate we quote before starting holds the same on weeknights, Saturdays and Sundays, with no overtime and no weekend premium, and work begins only once you’ve agreed to the full price.',
       },
     ],
   },

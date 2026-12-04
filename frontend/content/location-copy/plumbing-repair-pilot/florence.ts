@@ -4,13 +4,13 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'In Florence, apartments keep our plumbers about as busy as houses do. Census numbers show renters slightly outnumbering owners, and roughly four units in ten sit in multi-unit buildings, so one tenant’s overflow tends to become the downstairs neighbor’s problem. About two-thirds of local housing predates 1980, meaning faucet valves, tank parts and tub trim have aged. Landlords, owners and renters can all use this page, and renters should alert their manager first. Every job starts with diagnosis, then a single agreed price.',
   emergencyParagraph:
-    'If a tank overflows or a burst connector sprays in an upper-floor apartment, water can be dripping on the tenant below within minutes, and the harm compounds hourly. Kill the main, and guide elderly residents past the soaked carpet. Once winter brings temperatures below freezing, lines along exterior walls risk splitting. Most visits wrap up that day, weekends too.',
+    'If a tank overflows or a burst connector sprays in an upper-floor apartment, water can be dripping on the tenant below within minutes, and the harm compounds hourly. Kill the main first, then guide elderly residents past the soaked carpet. Cold raises the risk, because once winter brings temperatures below freezing, lines along exterior walls can split. Most visits wrap up that day in Florence, weekends too.',
   commonIntro:
     'From mid-century houses to apartment blocks in Florence, these warnings prompt most bookings:',
   localFaqs: [
     {
       q: 'Water is coming through the ceiling of my rental in Florence. What now?',
-      a: 'Shut any valve within reach, pull furniture and electronics clear, and notify the landlord or leasing office immediately, preferably by text or email so there’s a record. Management books us. Our plumber usually traces the source upstairs and repairs it at that unit.',
+      a: 'Shut any valve within reach, pull furniture and electronics clear, and notify the landlord or leasing office immediately, preferably by text or email so there’s a record. Management then books us, and our plumber usually traces the source to the unit upstairs and repairs it there.',
     },
     {
       q: 'Why does my toilet refill when nobody touched it, here in Florence?',
@@ -29,7 +29,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Florence',
-        body: 'Toilets and faucets lead our work orders in Florence. Units built during the 1960s and 1970s still hold ballcocks, flappers and lavatory cartridges that simply wore out, leaving tanks cycling and spouts dribbling. Tub and shower valves from those decades frequently need new cartridges or trim kits. Newer complexes tend toward installation mistakes instead, like a slack compression nut beneath a vanity or a laundry box leaking around its hose threads. Dishwasher hookups and sluggish basins fill the rest. Usually one trip finishes it, and the plumber explains what broke.',
+        body: 'Toilets and faucets lead our work orders in Florence. Units built during the 1960s and 1970s still hold ballcocks, flappers and lavatory cartridges that simply wore out, leaving tanks cycling and spouts dribbling, and tub and shower valves from those decades frequently need new cartridges or trim kits. Newer complexes tend toward installation mistakes instead, like a slack compression nut beneath a vanity or a laundry box leaking around its hose threads. Dishwasher hookups and sluggish basins fill out the rest of the list. Because most of these are worn or loose parts, one trip usually finishes the job, and the plumber explains what broke.',
       },
       {
         title: 'Plumbing Leak Repair in Florence',
@@ -37,7 +37,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Florence',
-        body: 'When a lone spout weakens, unscrew its tip screen and rinse out the grit. When every fixture throughout an apartment or house weakens, our plumber investigates the incoming service instead. Clogs that keep returning might catch at the trap or somewhere further along, and we determine which one. Pressure balancing and periodic checkups complete it, so repairs here actually last.',
+        body: 'When a lone spout weakens, unscrew its tip screen and rinse out the grit. When every fixture throughout an apartment or house weakens, the cause sits further back, so our plumber investigates the incoming service instead. Clogs that keep returning might catch at the trap or somewhere further along, and we determine which one before clearing it. Pressure balancing and periodic checkups complete the work, so repairs actually last here in Florence.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Plumbing Repair',

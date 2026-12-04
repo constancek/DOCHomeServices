@@ -27,15 +27,15 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Corryville',
-        body: 'Tenants seldom name the fixture. They say the kitchen feels gloomy, the hall is dark or they had to buy floor lamps. Our planning starts from how a unit actually gets lived in, with light aimed at counters, desks and the walk to the door. Spread cans too far and stripes of shade appear; cluster them and the room glares. We then recommend a count for each room, select housings for plaster or drywall, run wire, mount and test every light. Where an existing fixture flickers, a new bulb and an LED-rated dimmer are the first fix to try.',
+        body: 'Tenants seldom name the fixture. They say the kitchen feels gloomy, the hall is dark or they had to buy floor lamps, so our planning starts from how a unit actually gets lived in, with light aimed at counters, desks and the walk to the door. Whether that works comes down to spacing, since cans spread too far leave stripes of shade and clustering them makes the room glare. With that settled, we recommend a count for each room, select housings for plaster or drywall, run wire, mount and test every light. Where an existing fixture only flickers, a new bulb and an LED-rated dimmer are the first fix to try.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Corryville',
-        body: 'In a pre-war house near Short Vine, the ceiling is usually plaster with a floor directly overhead, so housing depth and slow, careful cutting matter. Top-floor ceilings under an attic take only cans rated for insulation contact. In the newer blocks, a fire-rated assembly between units has to stay intact, so the plan comes before the hole saw. Every job gets a load check, and many need a separate circuit. Existing wiring stays protected throughout. A gutted unit makes it all easier. Inspection Bureau, Inc. (IBI) reviews electrical permits here, and we file it.',
+        body: 'In a pre-war house near Short Vine, the ceiling is usually plaster with a floor directly overhead, so housing depth and slow, careful cutting matter. Top-floor ceilings under an attic take only cans rated for insulation contact. In the newer blocks, a fire-rated assembly between units has to stay intact, so the plan comes before the hole saw. Whatever the building, every job gets a load check, many need a separate circuit, and the existing wiring stays protected throughout. A gutted unit makes all of this easier, because the ceiling is already open. Inspection Bureau, Inc. (IBI) reviews electrical permits here, and we file the permit for you.',
       },
       {
         title: 'LED Recessed Lighting by Room in Corryville',
-        body: 'LED downlights suit rentals near campus, since they rarely burn out and mean fewer maintenance requests between leases. In a shared kitchen they spread steady light along the counters. Bathrooms take a damp-listed trim. A narrow hall in a converted house brightens end to end, and a bedroom stops depending on a desk lamp. For owners juggling several units, that adds up to fewer ladder trips each year.',
+        body: 'LED downlights suit rentals near campus, since they rarely burn out and mean fewer maintenance requests between leases. Each room gains something different. In a shared kitchen they spread steady light along the counters, bathrooms take a damp-listed trim, a narrow hall in a converted house brightens end to end, and a bedroom stops depending on a desk lamp. For owners juggling several units, that long life adds up to fewer ladder trips each year.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Corryville Choose Us for Recessed Lighting',

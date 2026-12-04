@@ -40,11 +40,11 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician reads the ceiling box and its wiring before any fan goes up. If blade weights cure the wobble, we say so. Everything else gets anchored, wired to code and balanced, for a price you approved.',
+      'A licensed electrician reads the ceiling box and its wiring before any fan goes up. If blade weights cure the wobble, we say so. If the trouble runs deeper, the fan gets anchored, wired to code and balanced, for a price you approved.',
     sharedFaqs: [
       {
         q: 'How much will a new ceiling fan cost in Wyoming?',
-        a: 'It’s a flat price we give after opening the box, and you approve it before work starts. A plaster ceiling that needs a brace, a tall parlor ceiling, new wiring or a switch, and a porch-rated fan all add to it. Qualifying homeowners can use financing, handy when recessed lighting goes in on the same visit.',
+        a: 'It’s a flat price we give after opening the box, and you approve it before work starts. A plaster ceiling that needs a brace, a tall parlor ceiling, new wiring or a switch, and a porch-rated fan all add to it, so the figure reflects your room rather than a guess. Qualifying homeowners can use financing, which helps most when recessed lighting goes in on the same visit and the total climbs.',
       },
       {
         q: 'Are fans safe on tall Victorian ceilings in Wyoming?',

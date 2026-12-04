@@ -27,7 +27,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Florence',
-        body: 'In Florence, one new fixture can make a tired condo bath or kitchen look updated. If a light won’t come on, try another bulb, work the switch a few times, look at the panel for a tripped breaker, and make sure a dimmer on that line lists LED. When we remove the old fixture, we check the box’s grip on the wall, the condition of each conductor and the ground. Anything missing code gets corrected, then the new piece is leveled to the mirror or ceiling and tested at the switch, and we haul the old one away.',
+        body: 'In Florence, one new fixture can make a tired condo bath or kitchen look updated. Before replacing a light that won’t come on, try another bulb, work the switch a few times, look at the panel for a tripped breaker, and make sure any dimmer on that line lists LED. When we do swap a fixture, we check the box’s grip on the wall, the condition of each conductor and the ground as soon as the old one comes down. Anything missing code gets corrected, then the new piece is leveled to the mirror or ceiling and tested at the switch, and we haul the old one away.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Florence',
@@ -52,7 +52,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'Do LED fixtures make sense in a rental unit?',
-        a: 'In most units, yes. Nearly every fixture today runs on LED bulbs, which give steady light, draw little power and outlast older bulbs by a long way, so tenants report dead bulbs less. They also stay cool in closed fixtures. Fewer small service trips follow for owners.',
+        a: 'In most units, yes. Nearly every fixture today runs on LED bulbs, which give steady light, draw little power, stay cool in closed fixtures and outlast older bulbs by a long way. Because they last, tenants report dead bulbs less, and owners make fewer small service trips.',
       },
     ],
   },

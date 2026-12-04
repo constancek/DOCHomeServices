@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'In Millvale, tenants make up most households and around a third of residents live in CMHA housing, so a dead service on Beekman Street or Moosewood Avenue usually goes to management first. For the owner, the meter stays out until our electrician has put the equipment right and the inspector has accepted it. Much of the housing is 1950s townhomes, many recently renovated, next to older houses whose original panels and grounding slow the inspection down. Owners get a diagnosis, then a figure on paper.',
+    'In Millvale, tenants make up most households and around a third of residents live in CMHA housing, so a dead service on Beekman Street or Moosewood Avenue usually goes to management first. For the owner, the meter stays out until our electrician has put the equipment right and the inspector has accepted it. How long that takes depends on the building: much of the housing is 1950s townhomes, many recently renovated, next to older houses whose original panels and grounding slow the inspection down. Either way, owners get a diagnosis, then a figure on paper.',
   emergencyParagraph:
-    'Electric heat is what most homes rely on in Millvale, so a lost service takes the warmth with it, plus any sump pump. Back away from a meter box pulled loose from its wall. With a wire down, phone 911 and Duke Energy Ohio first. Owners can usually have an electrician that same day, weekends as well.',
+    'Electric heat is what most homes rely on in Millvale, so a lost service takes the warmth with it, along with any sump pump. If the meter box has pulled loose from its wall, back away from it, and if a wire is down, phone 911 and Duke Energy Ohio before anyone else. Once the scene is safe, owners can usually have an electrician that same day, weekends as well.',
   commonIntro:
     'Across the townhome courts, apartments and older houses of Millvale, power usually goes off for one of these reasons:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Millvale',
-        body: 'An owner with a dark rental in Millvale should expect us to read the entire service, not only the obvious damage. Our electrician goes over mast, weatherhead, entrance cable, meter base and panel, then the ground and bond, which tells us if the job is a socket, a mast or a panel. We repair the failure and bring grounding to the standard an inspector expects now, since it gets reviewed either way, and the inspection is requested when we schedule. After the meter returns, breakers are energised one after the next, the panel gets labelled and you receive notes on what to keep an eye on.',
+        body: 'An owner with a dark rental in Millvale should expect us to read the entire service, not only the obvious damage. Our electrician goes over mast, weatherhead, entrance cable, meter base and panel, then the ground and bond, which tells us if the job is a socket, a mast or a panel. We repair the failure and bring grounding to the standard an inspector expects now, since it gets reviewed either way, and the inspection is requested when we schedule. After the meter returns, breakers are energized one after the next, the panel gets labeled and you receive notes on what to keep an eye on.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Millvale',
@@ -41,7 +41,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Millvale',
-        body: 'Rentals in Millvale that went unlit through a vacancy get looked over slowly before the utility re-energises them, and the older houses get the slowest look, since their wiring may predate much of today’s code. A quick visit sometimes clears the service. Other times the panel has to go, and the owner hears that from us before any work. Refit or upgrade, the work, paperwork and inspector visit cost roughly alike, so the owner sees the two side by side.',
+        body: 'Rentals in Millvale that went unlit through a vacancy get looked over slowly before the utility re-energizes them, and the older houses get the slowest look, since their wiring may predate much of today’s code. Sometimes a quick visit clears the service, and other times the panel has to go, which the owner hears from us before any work. Refit or upgrade, the work, paperwork and inspector visit cost roughly alike, so the owner sees the two side by side.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Millvale Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Can a resident turn the power back on in Millvale?',
-        a: 'No. Only the utility handles a pulled or sealed meter, and tampering with one is against Ohio law. The service came off over a fault, so bringing power back early would energise equipment already found unsafe. Tell the landlord or management, then let the repair and inspection run their course.',
+        a: 'No. Only the utility handles a pulled or sealed meter, and tampering with one is against Ohio law. The service came off over a fault, so bringing power back early would energize equipment already found unsafe. The resident’s part is to tell the landlord or management, then let the repair and inspection run their course.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Most of our fall tune-ups in Hyde Park are for owners of prewar houses. Census figures put 51.6% of homes at 1939 or earlier, most owner-occupied and heated by gas. By now such a house is on its second or third furnace, down in the basement and venting through the chimney the first one used, which moves the flue and heat exchanger near the top of our list. The price is fixed before we start, and a furnace needing nothing is told as much.',
+    'Most of our fall tune-ups in Hyde Park are for owners of prewar houses. Census figures put 51.6% of homes at 1939 or earlier, most owner-occupied and heated by gas. By now such a house is on its second or third furnace, down in the basement and venting through the chimney the first one used, which moves the flue and heat exchanger near the top of our list. The price is fixed before we start, and if the furnace needs nothing, we tell you as much.',
   commonIntro:
     'On the streets around Hyde Park Square and the Observatory, homeowners usually call once they notice:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Hyde Park',
-        body: 'Allow about an hour, mostly spent down in the basement. We slide out the filter and replace it if clogged, brush the blower wheel clean and spin-check its motor, then run the thermostat through its paces. Wire terminals get snugged and metered. The limit switch, flame sensor and pressure switch, which shut a furnace down when something’s off, each get proven. We watch ignition and the burner flame, look the heat exchanger over for cracks, and trace the flue up to where it meets brick. Last, a full heating cycle start to finish. Replacement parts come with a price and wait on your decision.',
+        body: 'Allow about an hour, most of it spent down in the basement. We slide out the filter and replace it if it’s clogged, brush the blower wheel clean and spin-check its motor, then run the thermostat through its paces while the wire terminals get snugged and metered. Next come the safeties: the limit switch, flame sensor and pressure switch, which shut a furnace down when something’s off, each get proven. We watch ignition and the burner flame, look the heat exchanger over for cracks, and trace the flue up to where it meets brick. The visit ends with a full heating cycle start to finish, and any replacement part we find a need for comes with a price and waits on your decision.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Hyde Park',
-        body: 'Gas heats most homes in Hyde Park, so the usual visit is a gas one: burners, igniter, flame sensor, the shutoff and connection at the furnace, heat exchanger and venting. Roughly a third heat with electricity, though that share takes in heat pumps and baseboard too. A true electric furnace gets its elements and sequencers metered, the wiring checked for scorching, and the airflow measured.',
+        body: 'Gas heats most homes in Hyde Park, so the usual visit is a gas one: burners, igniter, flame sensor, the shutoff and connection at the furnace, heat exchanger and venting. Roughly a third heat with electricity, though that share takes in heat pumps and baseboard too. For the true electric furnaces among them, the visit changes: elements and sequencers get metered, the wiring is checked for scorching, and the airflow is measured.',
       },
     ],
     whyTitle: 'Why Homeowners in Hyde Park Book Furnace Maintenance With Us',
     whyParagraph:
-      'Prewar basements and brick chimneys take up much of our fall schedule in Hyde Park. Technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
+      'Prewar basements and brick chimneys take up much of our fall schedule in Hyde Park, and the technicians we send into them are licensed, insured, background-checked and drug-tested. The company behind them has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you charge for furnace maintenance in Hyde Park?',

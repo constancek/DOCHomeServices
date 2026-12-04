@@ -8,7 +8,7 @@ export const mountRepose: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does servicing my AC in Mount Repose need a permit from Clermont County?',
-      a: 'No. A tune-up cleans and tests the equipment you already own. Clermont County Permit Central lists cooling systems among the projects that need a permit, which covers putting in or replacing a system. If a repair ever reached that point, we’d tell you before handling the paperwork.',
+      a: 'No. A tune-up only cleans and tests the equipment you already own. Clermont County Permit Central does list cooling systems among the projects that need a permit, but that covers putting in or replacing a system, not servicing one. If a repair ever reached that point, we’d tell you before handling the paperwork.',
     },
     {
       q: 'Our house in Mount Repose heats with oil. Does the AC still need its own service?',
@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'The visit pays for itself on a system with no service record, a house just bought from its first owners, a drain that has backed up, a noise that showed up this spring, or a bonus room that won’t cool. It doesn’t pay on a unit serviced within the past year that runs without trouble. If cooling has quit or ice coats the lines, book AC Repair rather than a tune-up. If we’ve already advised replacing the system, keep that money toward a new one. We don’t service window units. A yearly visit is what we recommend.',
+        body: 'A yearly visit is what we recommend, and it pays for itself most clearly on a system with no service record, a house just bought from its first owners, a drain that has backed up, a noise that showed up this spring, or a bonus room that won’t cool. It doesn’t pay on a unit serviced within the past year that runs without trouble. If cooling has quit or ice coats the lines, book AC Repair rather than a tune-up, and if we’ve already advised replacing the system, keep that money toward a new one. Window units are outside what we service.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Repose',

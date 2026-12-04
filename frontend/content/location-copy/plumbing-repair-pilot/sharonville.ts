@@ -4,7 +4,7 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'Most houses and apartments we visit in Sharonville date from the decades after 1960 and before 2000, and their plumbing shows that age at the handles and tanks rather than inside the walls. Shower cartridges stiffen, fill valves hiss, and a compression nut under a sink works loose. Census figures show roughly half the homes are detached houses and about three in ten sit in complexes of five units or more. Tenants tell management, owners phone us, and nobody pays until they okay the quoted figure.',
   emergencyParagraph:
-    'Upstairs, a split washer hose or a spilling toilet sends water into the ceiling below, and it spreads further the longer it runs. Close the main valve first. A slick hallway is how grandparents get hurt. From around October 25, lines in exterior walls can ice up. We reach most homes the day you call, Saturdays and Sundays too.',
+    'Upstairs, a split washer hose or a spilling toilet sends water into the ceiling below, and it spreads further the longer it runs, so close the main valve first. Keep people off a wet floor too, because a slick hallway is how grandparents get hurt. Cold brings its own version of the problem, since from around October 25, lines in exterior walls can ice up. We reach most homes the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Owners and tenants around Sharonville usually notice one of these four things before they phone us.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which jobs fall under plumbing repair in Sharonville?',
-        a: 'Tanks that refill on their own, faucets that weep, shower and tub mixing valves, sluggish sinks, uneven pressure, hidden seepage and hookups for washers or dishwashers. A burst line, the sewer lateral or a full repipe is handled under its own service, and we will point you to the right one after looking.',
+        a: 'Plumbing repair covers tanks that refill on their own, faucets that weep, shower and tub mixing valves, sluggish sinks, uneven pressure, hidden seepage and hookups for washers or dishwashers. Bigger work, such as a burst line, the sewer lateral or a full repipe, is handled under its own service, and we will point you to the right one after looking.',
       },
       {
         q: 'What decides the price of a plumbing repair in Sharonville?',

@@ -48,7 +48,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'When should a condo or apartment AC be serviced?',
-        a: 'Once a year, in spring, before the hot stretch, when scheduling is easy and building managers aren’t juggling breakdown calls. About 21 days a year hit 90F or more, according to the National Weather Service. A heat pump gets a fall visit too, for the heating side.',
+        a: 'Once a year, in spring, before the hot stretch, when scheduling is easy and building managers aren’t juggling breakdown calls. That hot stretch is real here, since about 21 days a year hit 90F or more, according to the National Weather Service. A heat pump gets a fall visit too, for the heating side.',
       },
       {
         q: 'What can I do myself for the AC in my unit?',

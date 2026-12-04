@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'In a Roselawn apartment, a dead outlet near the sink or in the laundry room is often just a GFCI that tripped; check the kitchen, bath, garage and outside ones and press reset. A breaker that trips once, resets and holds needs no visit. Neither does a dead bulb. Get an inspection when breakers trip every time two appliances run, lights dip when the air conditioner kicks on, cords run permanently under rugs, or you’re buying a building that hasn’t had electrical work in decades. We test everything, write it down and price any repairs first.',
+        body: 'In a Roselawn apartment, a dead outlet near the sink or in the laundry room is often just a GFCI that tripped, so check the kitchen, bath, garage and outside ones and press reset. A breaker that trips once, resets and holds needs no visit, and neither does a dead bulb. An inspection is worth it when the problem keeps returning or points to the wiring itself: breakers that trip every time two appliances run, lights that dip when the air conditioner kicks on, cords run permanently under rugs, or a building you’re buying that hasn’t had electrical work in decades. We test everything, write it down and price any repairs first.',
       },
       {
         title: 'Inspection, Repair or Rewire in Roselawn?',
@@ -40,11 +40,11 @@ export const roselawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Roselawn?',
-        a: 'A flat rate, set before testing starts. Roselawn properties vary a lot: a single house checked before a sale is one price, a four-unit building with a subpanel in each apartment is another. Overtime fees never get added.',
+        a: 'A flat rate, set before testing starts, and the figure follows the property, because Roselawn properties vary a lot. A single house checked before a sale is one price, and a four-unit building with a subpanel in each apartment is another. Whichever it is, overtime fees never get added.',
       },
       {
         q: 'What does a Roselawn electrical inspection cover?',
-        a: 'Main panel and subpanels, each breaker, grounding and bonding, then every outlet we can reach for ground and polarity. We note GFCI and AFCI coverage, follow wiring visible in Roselawn basements and laundry rooms, and confirm smoke alarm power. The written report ranks findings by urgency.',
+        a: 'It covers the main panel and subpanels, each breaker, grounding and bonding, and then every outlet we can reach, tested for ground and polarity. We also note GFCI and AFCI coverage, follow the wiring visible in Roselawn basements and laundry rooms, and confirm smoke alarm power. Everything we find goes into a written report that ranks the findings by urgency.',
       },
       {
         q: 'Am I required to hire you for the repairs?',

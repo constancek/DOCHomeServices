@@ -4,13 +4,13 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'In Finneytown, households mostly phone us about a commode that refills all night, a kitchen spout that won’t quit dripping or a tub that drains like syrup. Census figures put the median house at 1959, with over half dating from between 1940 and 1959, so plenty of bathrooms still hold Eisenhower-era valves worn by kids, guests and grandkids. Nearly every home is a detached house, and the owners mostly live there themselves. Our plumber names the worn part and quotes one fixed figure before anything changes.',
   emergencyParagraph:
-    'When a braided line under an upstairs vanity lets go, or a commode spills over, water heads for the family-room ceiling and spreads further each hour. Twist the main shut-off closed and keep Grandpa off that slippery hallway. After nights dip below freezing, lines inside exterior walls can split. Our crew settles most problems that afternoon, Saturdays and Sundays included.',
+    'When a braided line under an upstairs vanity lets go, or a commode spills over, water heads for the family-room ceiling and spreads further each hour. Twist the main shut-off closed and keep Grandpa off that slippery hallway. Cold brings its own risk, since after nights dip below freezing, lines inside exterior walls can split. Our crew settles most problems that afternoon, Saturdays and Sundays included.',
   commonIntro:
     'Families in Finneytown tend to reach for the phone after noticing one of these:',
   localFaqs: [
     {
       q: 'Why does every faucet in my house in Finneytown run so feebly now?',
-      a: 'Across a 1950s house, a slow slide everywhere usually means the incoming service or the main valve has narrowed inside, rather than one bad fixture. Our plumber reads pressure at the main and at several taps, finds where it sags, then prices that fix. Weak flow at one spout alone usually means a clogged screen.',
+      a: 'Across a 1950s house, a slow slide everywhere usually means the incoming service or the main valve has narrowed inside, rather than one bad fixture. Weak flow at a single spout points somewhere else, usually a clogged screen. For the whole-house kind, our plumber reads pressure at the main and at several taps, finds where it sags, then prices that fix.',
     },
     {
       q: 'Can you stop a commode that refills all night in Finneytown?',

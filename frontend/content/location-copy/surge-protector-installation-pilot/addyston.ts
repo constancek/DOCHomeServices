@@ -31,11 +31,11 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Addyston',
-        body: 'A tenant whose valuables are a flat-screen, a laptop and a game console should spend modestly on two solid outlet strips and stop there, and we’ll say so. The panel route earns its cost where an owner has central air, a gas furnace, a fridge or washer with a control board, and a pile of networked devices, keeping strips behind the TV regardless. Do some homework first. Dimming and repeated trips in houses this old more often trace to a loose splice or a tired breaker box than to surges, and we test for that before pitching anything. A strip that once absorbed a hard jolt may be finished.',
+        body: 'A tenant whose valuables are a flat-screen, a laptop and a game console should spend modestly on two solid outlet strips and stop there, and we’ll say so. The panel route earns its cost where an owner has central air, a gas furnace, a fridge or washer with a control board, and a pile of networked devices, keeping strips behind the TV regardless. Before deciding, rule out other causes, because dimming and repeated trips in houses this old more often trace to a loose splice or a tired breaker box than to surges, and we test for that before pitching anything. Look at your strips as well, since one that once absorbed a hard jolt may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Addyston',
-        body: 'A protector wants an empty slot near the main breaker so its wires stay short, which older boxes in Addyston can lack. When a box is packed or deteriorating, we replace it first, as explained under Electrical Panel Replacement, and the owner decides. Work follows code and the manufacturer’s directions. Our office handles the permit and books the inspector wherever one is required.',
+        body: 'A protector wants an empty slot near the main breaker so its wires stay short, which older boxes in Addyston can lack. When a box is packed or deteriorating, we replace it first, as explained under Electrical Panel Replacement, and the owner makes that call. Once there is room, the work follows code and the manufacturer’s directions, and our office handles the permit and books the inspector wherever one is required.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Addyston Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const addyston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a surge protector for a house in Addyston?',
-        a: 'We start at the breaker box. How it’s arranged, whether a slot is free and where the unit must sit add up to one flat figure, which you okay before any wiring. That figure holds. Qualifying homeowners can finance it, handy when a box replacement rides along.',
+        a: 'We start at the breaker box. How it’s arranged, whether a slot is free and where the unit must sit add up to one flat figure, which you okay before any wiring, and that figure holds through the job. Qualifying homeowners can finance it, which helps when a box replacement rides along.',
       },
       {
         q: 'Does one protector at the breaker box shield every gadget in my home?',

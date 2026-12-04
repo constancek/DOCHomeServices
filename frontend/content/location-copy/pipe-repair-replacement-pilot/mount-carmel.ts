@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Around Mount Carmel, a leak is more often a tired fitting, a shutoff past its prime or a line that froze than rusted-out steel. Census figures place the median house at 1973 construction, though about a quarter date from 1940 through 1959, years when threaded galvanized pipe still went into new homes. Roughly two in three homes stand detached, and close to a quarter of units sit in complexes of five or more. Our plumber finds the source and writes down a flat price before any wall gets opened.',
+    'Around Mount Carmel, a leak is more often a tired fitting, a shutoff past its prime or a line that froze than rusted-out steel. Census figures place the median house at 1973 construction, though about a quarter date from 1940 through 1959, years when threaded galvanized pipe still went into new homes. Roughly two in three homes stand detached, and close to a quarter of units sit in complexes of five or more, so the call can come from a homeowner or from a unit in a larger building. Either way, our plumber finds the source and writes down a flat price before any wall gets opened.',
   emergencyParagraph:
-    'A ruptured line in a basement or utility room keeps spilling until somebody closes the main valve. Soggy framing can sprout mold, rough on anyone with asthma. A typical January low near 23°F around Cincinnati will split pipe set against an outside wall. Most ruptures here get our plumber that same day, Saturday and Sunday included.',
+    'A ruptured line in a basement or utility room keeps spilling until somebody closes the main valve, and every minute it runs soaks more of the framing. Soggy framing can sprout mold, which is rough on anyone with asthma. Winter brings most of these breaks, since a typical January low near 23°F around Cincinnati will split pipe set against an outside wall. Most ruptures here get our plumber that same day, Saturday and Sunday included.',
   commonIntro:
     'In Mount Carmel, houses built from the fifties into the nineties usually reveal a failing pipe through one of these four symptoms.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mount Carmel',
-        body: 'Houses from the sixties and seventies here generally got copper supply lines, and on those, fittings and valves usually quit before the pipe itself. A compression nut beneath a vanity or the shutoff behind a washing machine starts to weep and never stops. The older fifties houses might still carry galvanized steel, which closes up with rust and leaks at threaded joints. Lines near exterior walls can freeze during a hard snap. Drains choke more often after chemical openers have etched them. Every cause gets its own repair, so our plumber confirms which one is responsible first.',
+        body: 'Houses from the sixties and seventies here generally got copper supply lines, and on those, fittings and valves usually quit before the pipe itself. A compression nut beneath a vanity or the shutoff behind a washing machine starts to weep and never stops. The older fifties houses might still carry galvanized steel, which closes up with rust and leaks at threaded joints. Beyond the pipe material, two other causes turn up: lines near exterior walls can freeze during a hard snap, and drains choke more often after chemical openers have etched them. Every cause gets its own repair, so our plumber confirms which one is responsible first.',
       },
       {
         title: 'Pipe Repair or Replacement in Mount Carmel',

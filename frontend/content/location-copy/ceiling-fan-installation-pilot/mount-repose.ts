@@ -27,20 +27,20 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mount Repose',
-        body: 'Match the fan to the room. A cathedral family room in one of the newer two-stories needs long blades and a down rod that brings them to head height, while a secondary bedroom in a 1970s ranch is fine with a small fan mounted flush to its lower ceiling. If the room’s only light is the fixture you’re taking down, buy a fan with a light so you don’t need another fixture. Covered patios and porches need a weather-rated model. Bigger airflow ratings mean more air across the room, which matters most where the kitchen and family room run together.',
+        body: 'Match the fan to the room. A cathedral family room in one of the newer two-stories needs long blades and a down rod that brings them to head height, while a secondary bedroom in a 1970s ranch is fine with a small fan mounted flush to its lower ceiling. If the room’s only light is the fixture you’re taking down, buy a fan with a light so you don’t need another fixture. Out on covered patios and porches, the fan needs to be a weather-rated model. Airflow ratings matter too, since a bigger rating means more air across the room, and that counts most where the kitchen and family room run together.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Repose',
-        body: 'Start with a screwdriver. Snug the screws that hold each blade to its iron and the ones on the bracket, then move the clip weight from blade to blade until the rocking quits. A dead remote battery explains many silent fans. See that the chain is on a speed and the wall switch is up, and slide the reverse switch as the seasons change. Ours are the jobs with a box lacking a fan rating, a new switch or cable, a vaulted ceiling, or a motor that hums, smells hot or flickers the lights. Recessed lighting or a new fixture can go in the same trip.',
+        body: 'Start with a screwdriver. Snug the screws that hold each blade to its iron and the ones on the bracket, then move the clip weight from blade to blade until the rocking quits. If the fan won’t run at all, a dead remote battery explains many silent fans, so check it, see that the chain is on a speed and the wall switch is up, and slide the reverse switch as the seasons change. The jobs that need us are a box lacking a fan rating, a new switch or cable, a vaulted ceiling, or a motor that hums, smells hot or flickers the lights. Recessed lighting or a new fixture can go in the same trip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Repose',
-        body: 'About four in ten homes in Mount Repose heat with electricity and a few still burn fuel oil, and in a cathedral room that heat rises to the peak where nobody feels it. In winter, switch the fan to reverse at its lowest speed. It drags that warm air down the walls and back to the couch, and the furnace or heat pump gets a break. Any fan anchored to a rated box is fine to run both ways.',
+        body: 'About four in ten homes in Mount Repose heat with electricity and a few still burn fuel oil, and in a cathedral room that heat rises to the peak where nobody feels it. In winter, switch the fan to reverse at its lowest speed, and it drags that warm air down the walls and back to the couch, giving the furnace or heat pump a break. Any fan anchored to a rated box is fine to run both ways.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians look at the box and test the wiring first. When rebalancing will do, that’s what you hear. Otherwise the fan is anchored, wired and balanced to code, for the price you okayed before we began.',
+      'Our licensed electricians look at the box and test the wiring first, and when rebalancing will do, that’s what you hear. If the fan needs more than that, it gets anchored, wired and balanced to code, for the price you okayed before we began.',
     sharedFaqs: [
       {
         q: 'What does ceiling fan installation cost in Mount Repose?',

@@ -27,20 +27,20 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Fort Thomas',
-        body: 'The service covers the tank start to finish. We drain it and rinse the silt off the bottom, easing the drain fitting open on older basement units. The anode, a rod meant to corrode before the tank wall does, is pulled and inspected; if most of it is gone, you get a price on a new one. The relief valve’s lever is lifted and the end of its discharge pipe checked. Gas heaters: burner, pilot, venting and gas connection. Electric heaters: elements and thermostats. We end by checking the shutoff and the water connections overhead, and nothing gets swapped without your yes.',
+        body: 'The service covers the tank start to finish. We drain it and rinse the silt off the bottom, easing the drain fitting open on older basement units. The anode, a rod meant to corrode before the tank wall does, is pulled and inspected, and if most of it is gone, you get a price on a new one. The relief valve’s lever is lifted and the end of its discharge pipe checked. On a gas heater we go over the burner, pilot, venting and gas connection, and on an electric one we test the elements and thermostats. We end by checking the shutoff and the water connections overhead, and nothing gets swapped without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking: a working tank never drained, a house you’ve just moved into with nothing on file for the heater, a tank that’s started to pop or rumble, or a group of rental units due together. Not worth booking: a shell leaking from its body, since no flush stops that and replacement is the answer; or a heater with rusty hot water or plenty of age on it, where we’ll say the money is better spent on a new one. Anyone handy can open the drain fitting and run some water off between visits. Our advice is once a year.',
+        body: 'The visit is worth booking for a working tank that has never been drained, a house you’ve just moved into with nothing on file for the heater, a tank that’s started to pop or rumble, or a group of rental units due together. It isn’t worth booking for a shell leaking from its body, since no flush stops that and replacement is the answer, or for a heater with rusty hot water or plenty of age on it, where we’ll say the money is better spent on a new one. Between visits, anyone handy can open the drain fitting and run some water off. Our advice is once a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Fort Thomas',
-        body: 'Fort Thomas has a lot of gas-heated houses, so on a gas tank the burner, pilot and flue get checked during the visit. Electric tanks get element and thermostat tests. Tankless units are descaled, with a cleaning mix run through the heat exchanger, and the inlet filter gets washed out. Tankless is worth one conversation if your tank is near replacement; we won’t press.',
+        body: 'Fort Thomas has a lot of gas-heated houses, so on a gas tank the burner, pilot and flue get checked during the visit. Electric tanks get element and thermostat tests. Tankless units are descaled, with a cleaning mix run through the heat exchanger, and the inlet filter gets washed out. If your tank is near replacement, tankless is worth one conversation, and we won’t press.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Basement heaters in mid-century houses, plus some apartment closets, make up our heater work in Fort Thomas. Family owned since 1993, licensed and insured, and backed by a simple promise: we make it right, or you don’t pay.',
+      'Basement heaters in mid-century houses, plus some apartment closets, make up our heater work in Fort Thomas. We have been family owned since 1993, we are licensed and insured, and every visit is backed by a simple promise: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for heater maintenance in Fort Thomas?',

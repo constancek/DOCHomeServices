@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Camp Washington',
-        body: 'Almost all the lighting on these buildings is line-voltage work fixed to the structure. That means porch and entry lanterns, wall fixtures along a gangway and motion-activated security lights over rear doors. Where a back yard exists, low-voltage step or path lights fed by a 12-volt transformer can mark the way to a back gate. Everything hung outdoors is wet-location rated, because indoor hardware won’t survive a Mill Creek winter. LED lamps keep an all-night light cheap to run. When a fixture goes dark, tenants and owners can try a new bulb, the switch, the breaker, a GFCI reset and the timer or photocell.',
+        body: 'Almost all the lighting on these buildings is line-voltage work fixed to the structure: porch and entry lanterns, wall fixtures along a gangway and motion-activated security lights over rear doors. Where a back yard exists, low-voltage step or path lights fed by a 12-volt transformer can mark the way to a back gate. Everything hung outdoors is wet-location rated, because indoor hardware won’t survive a Mill Creek winter, and LED lamps keep an all-night light cheap to run. When a fixture goes dark, tenants and owners can try a new bulb, the switch, the breaker, a GFCI reset and the timer or photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Camp Washington',
@@ -35,12 +35,12 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Camp Washington',
-        body: 'Old exterior wiring is the weak link on these buildings. We cut out brittle splices, run outdoor-rated cable with sealed connections, protect exterior circuits with GFCI and add a dedicated circuit where the load needs one, all chosen to handle January lows around 23°F, per NOAA. Any new indoor switch is priced before work starts. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection inside the city, and we pull a permit wherever one is required.',
+        body: 'Old exterior wiring is the weak link on these buildings. We cut out brittle splices, run outdoor-rated cable with sealed connections, protect exterior circuits with GFCI and add a dedicated circuit where the load needs one, all chosen to handle January lows around 23°F, per NOAA. If the plan calls for a new indoor switch, that is priced before work starts as well. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection inside the city, and we pull a permit wherever one is required.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Camp Washington Choose Us for Outdoor Lighting',
     whyParagraph:
-      'The owner and our electrician settle where each light goes while standing on site. We then fit wet-rated fixtures on outdoor-rated wiring made for freeze-thaw, wire to code and hold the agreed price. Every electrician is licensed and insured.',
+      'The owner and our electrician settle where each light goes while standing on site, and the price is agreed from that plan. Our licensed, insured electricians then fit wet-rated fixtures on outdoor-rated wiring made for freeze-thaw, wire everything to code and hold to that price.',
     sharedFaqs: [
       {
         q: 'How much do landlords pay to add outdoor lights in Camp Washington?',

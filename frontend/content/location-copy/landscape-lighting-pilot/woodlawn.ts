@@ -35,12 +35,12 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Woodlawn',
-        body: 'The bill climbs with each added fixture and each extra length of cable, so apartment grounds cost more than a front walk. A 12-volt transformer carries nearly every system in Woodlawn, household-voltage fixtures are bigger licensed jobs, and when a permit applies we take it out. Cable rated for burial is sized run by run, each joint is sealed with gel, and the transformer has room to spare, plugged into a GFCI outlet set high against the snow.',
+        body: 'The bill climbs with each added fixture and each extra length of cable, so apartment grounds cost more than a front walk. A 12-volt transformer carries nearly every system in Woodlawn, while household-voltage fixtures are bigger licensed jobs, and when a permit applies we take it out. Whatever the size, the build stays the same: cable rated for burial is sized run by run, each joint is sealed with gel, and the transformer has room to spare, plugged into a GFCI outlet set high against the snow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for Landscape Lighting',
     whyParagraph:
-      'Houses and apartment grounds get the same treatment. Licensed electricians waterproof each joint, bury rated cable, leave headroom on the transformer and hand the owner a fixed price to approve before work.',
+      'Houses and apartment grounds get the same treatment from us. Our licensed electricians waterproof each joint, bury rated cable and leave headroom on the transformer, and before any of that work starts, the owner gets a fixed price to approve.',
     sharedFaqs: [
       {
         q: 'What sets the cost of yard lighting in Woodlawn?',

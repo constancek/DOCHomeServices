@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Tank replacement in Evendale is usually the tidy kind. Census figures show every home in the village is a detached house and 57.2% went up between 1980 and 1999, so heaters sit in basements or utility rooms with workable stairs, newer gas fittings and vents in decent shape. Sometimes the trouble is only a thermocouple or relief valve, and we’ll change that instead of selling a heater. Either way, the price is settled before we disconnect anything.',
   emergencyParagraph:
-    'Leak at the heater: shut the cold-water handle up top, then the burner’s gas valve or the breaker. Smell of gas: leave, keep your hands off switches and the pilot, and phone the gas company from the yard. Carbon monoxide alarm: everybody outside. Infants, grandparents and anyone sick struggle most without hot water. Same-day replacement on most calls, weekends included.',
+    'If the heater is leaking, shut the cold-water handle up top, then the burner’s gas valve or the breaker. If you smell gas, leave, keep your hands off switches and the pilot, and phone the gas company from the yard. If a carbon monoxide alarm sounds, everybody goes outside. Infants, grandparents and anyone sick struggle most without hot water, so most calls get same-day replacement, weekends included.',
   commonIntro:
     'Most houses in Evendale date from the 1960s to the 1990s, so original tanks tend to give out in clusters. These are the giveaways:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Evendale',
-        body: 'Pick capacity for the current household. Empty nesters often need less than the original builder tank; a family with teenagers may need more. Gas heat far outnumbers electric in the village, so most replacements stay gas, with the flue and supply line checked before we quote. We bring the heater, connect it, fire it, test a tap and carry the old one out to the truck. Tankless fits some houses, and you’ll get an honest verdict about yours. If a repair is all you need, we say that before anything else.',
+        body: 'Pick capacity for the current household rather than the one the house was built for: empty nesters often need less than the original builder tank, while a family with teenagers may need more. Gas heat far outnumbers electric in the village, so most replacements stay gas, and we check the flue and supply line before we quote. Tankless fits some houses, and you’ll get an honest verdict about yours. On install day we bring the heater, connect it, fire it, test a tap and carry the old one out to the truck. If a repair is all you need, we say that before anything else.',
       },
       {
         title: 'Financing a New Water Heater in Evendale',
@@ -42,11 +42,11 @@ export const evendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know where tanks sit in these 1980s and 1990s floor plans and how the vents run. Licensed, background-checked and drug-tested technicians, a fixed figure you approve, and weekend visits without overtime charges.',
+      'We know where tanks sit in these 1980s and 1990s floor plans and how the vents run. Our technicians are licensed, background-checked and drug-tested, you approve a fixed figure before work, and weekend visits carry no overtime charges.',
     sharedFaqs: [
       {
         q: 'How much will a new water heater cost in Evendale?',
-        a: 'Tank type, fuel, venting and access shape it. Most installs here are gas for gas in the same corner, which keeps the job straightforward. Your technician writes up a single flat figure on site, and work starts only after you agree to it.',
+        a: 'Tank type, fuel, venting and access shape the price. Most installs here are gas for gas in the same corner, which keeps the job straightforward and the figure easy to pin down. Your technician writes up a single flat figure on site, and work starts only after you agree to it.',
       },
       {
         q: 'Should I repair or replace the water heater in my house in Evendale?',

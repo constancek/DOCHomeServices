@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Erlanger',
-        body: 'Bedrooms in Erlanger’s mid-century houses are modest with standard ceilings, so a mid-sized fan or a flush mount fits without crowding the bed. Family rooms on the newer streets are larger and sometimes taller. Size up the blades, look for a stronger airflow rating and use a down rod where the ceiling climbs. A back patio under a roof needs a fan rated for wet weather. In a bedroom where the ceiling light is the only light, choose a fan with a light built in. Apartments with low ceilings do best with a slim profile.',
+        body: 'Bedrooms in Erlanger’s mid-century houses are modest with standard ceilings, so a mid-sized fan or a flush mount fits without crowding the bed. Family rooms on the newer streets are larger and sometimes taller, and there it pays to size up the blades, look for a stronger airflow rating and use a down rod where the ceiling climbs. Other spaces have their own needs. A back patio under a roof needs a fan rated for wet weather, a bedroom where the ceiling light is the only light calls for a fan with a light built in, and apartments with low ceilings do best with a slim profile.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Erlanger',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Erlanger',
-        body: 'In the cold months, furnace heat stalls at the ceiling and the floor feels chilly, more so in a taller family room. Reverse the fan with its slider and keep it on its slowest setting. The blades push that warmth down the walls without a breeze, the room evens out, and the furnace runs less hard. A fan that is anchored and balanced runs safely both ways.',
+        body: 'In the cold months, furnace heat stalls at the ceiling and the floor feels chilly, more so in a taller family room. A ceiling fan can bring that heat back down if you reverse it with its slider and keep it on its slowest setting. The blades then push the warmth down the walls without a breeze, the room evens out, and the furnace runs less hard. A fan that is anchored and balanced runs safely both ways, so the same fan serves summer and winter.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Ceiling Fans',

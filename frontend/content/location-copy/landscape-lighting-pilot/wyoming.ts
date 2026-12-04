@@ -27,7 +27,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Wyoming',
-        body: 'In the Village area, older lots often want step lights on stone stairs, small wells at the foot of walls and tall trees, and spots on the porch and the face of the house. Up in the Wyoming Hills, path lamps along the walk and uplights in the back-yard trees cover most of the job. We specify LED, which asks so little of the cable that the farthest lamp matches the nearest. Controls go from a simple photocell or timer up to app control, motion, zones and dimming. If the lights quit, start with the timer, the GFCI outlet and the breaker.',
+        body: 'In the Village area, older lots often want step lights on stone stairs, small wells at the foot of walls and tall trees, and spots on the porch and the face of the house. Up in the Wyoming Hills, path lamps along the walk and uplights in the back-yard trees cover most of the job. On either kind of lot we specify LED, which asks so little of the cable that the farthest lamp matches the nearest. Controls go from a simple photocell or timer up to app control, motion, zones and dimming. If the lights quit, start with the timer, the GFCI outlet and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Wyoming',
@@ -35,7 +35,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Wyoming',
-        body: 'Fixtures and cable set the price in Wyoming, so a long run to the back trees costs more than the front walk. Most systems hang off a 12-volt transformer, and household-voltage fixtures are licensed work. Inspection Bureau, Inc. issues the city’s electrical permits for line-voltage or new circuits, and we file where one applies. Joints are gel-sealed on burial-rated cable sized to each run, and the transformer has headroom and sits on a GFCI outlet above the drifts.',
+        body: 'Fixtures and cable set the price in Wyoming, so a long run to the back trees costs more than the front walk. Most systems hang off a 12-volt transformer, while household-voltage fixtures are licensed work that may need a permit: Inspection Bureau, Inc. issues the city’s electrical permits for line-voltage or new circuits, and we file where one applies. Joints are gel-sealed on burial-rated cable sized to each run, and the transformer has headroom and sits on a GFCI outlet above the drifts.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Landscape Lighting',

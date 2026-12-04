@@ -12,7 +12,7 @@ export const millville: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Millville. What does Ohio require of me?',
-      a: 'A Millville landlord is covered by ORC 5321.04 (A)(4): the electrical fixtures you supply have to be kept in good and safe working order. An inspection gives you a dated list of what was checked and what got fixed. Tenants report problems to you in writing. We inspect wiring, not leases.',
+      a: 'As a landlord in Millville, you are covered by ORC 5321.04 (A)(4): the electrical fixtures you supply have to be kept in good and safe working order. An inspection gives you a dated list of what was checked and what got fixed, which is a record of that upkeep. Tenants report problems to you in writing. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'First try the GFCI outlets. In a Millville house built in the 1950s, a GFCI added later in the kitchen, bath, garage or outside can control other outlets without anyone remembering which. Reset them. A breaker that trips once and stays on afterward isn’t a reason to book, and a burned-out bulb certainly isn’t. Call when the house still has two-prong outlets everywhere or a fuse box, when cords have become permanent, or when lights flicker on several circuits. Buying or selling an older Millville house, or adding a heat pump or hot tub, is a good time too.',
+        body: 'First try the GFCI outlets. In a house in Millville built in the 1950s, a GFCI added later in the kitchen, bath, garage or outside can control other outlets without anyone remembering which, so reset each one. A breaker that trips once and stays on afterward isn’t a reason to book, and a burned-out bulb certainly isn’t. Call when the house still has two-prong outlets everywhere or a fuse box, when cords have become permanent, or when lights flicker on several circuits. Buying or selling an older house in Millville, or adding a heat pump or hot tub, is a good time too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Millville?',
-        body: 'Two Millville houses built the same year can need very different work, so we plan from what turns up. Terminals gone slack, a tired breaker, or a bath missing its GFCI are fixed one by one. Fuses, or a panel too small, damaged or warm to the hand, usually lead to a panel change, with the reasons spelled out. If cloth or knob-and-tube still carries most rooms in a pre-1940 house, a rewire quote sits next to the patch-up quote so you can compare. You own the paperwork and pick the electrician. Any permit, we pull and get inspected.',
+        body: 'Two Millville houses built the same year can need very different work, so we plan from what turns up. Terminals gone slack, a tired breaker, or a bath missing its GFCI are fixed one by one. Fuses, or a panel too small, damaged or warm to the hand, usually lead to a panel change, with the reasons spelled out. If cloth or knob-and-tube still carries most rooms in a pre-1940 house, a rewire quote sits next to the patch-up quote so you can compare. The paperwork is yours and so is the choice of electrician, and any permit the work needs, we pull and get inspected.',
       },
     ],
     whyTitle: 'Why Millville Homeowners Call Us',
@@ -40,7 +40,7 @@ export const millville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Millville?',
-        a: 'One flat rate, given before we start. A small 1950s ranch costs less to inspect than a larger pre-1940 house with fuses and add-ons, and the reason for the visit, like a sale or a new appliance, matters too. No overtime fees, and financing for any repairs.',
+        a: 'One flat rate, given before we start. A small 1950s ranch costs less to inspect than a larger pre-1940 house with fuses and add-ons, and the reason for the visit, like a sale or a new appliance, matters too. There are no overtime fees, and if the report turns up repairs, financing is available for them.',
       },
       {
         q: 'What will the inspection cover?',
@@ -48,7 +48,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Do I need to use you for the repairs?',
-        a: 'No. Millville owners are free to give our findings to any licensed electrician. If a buyer, lender or insurer asks for a written report, you’ll have one. If we get the job, every line has its own figure, so the urgent items can go first.',
+        a: 'No. Owners in Millville are free to give our findings to any licensed electrician. If a buyer, lender or insurer asks for a written report, you’ll have one. If we get the job, every line has its own figure, so the urgent items can go first.',
       },
     ],
   },

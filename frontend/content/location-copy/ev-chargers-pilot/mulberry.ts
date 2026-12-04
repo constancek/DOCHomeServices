@@ -27,7 +27,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mulberry',
-        body: 'Compared with a wall outlet, Level 2 is much faster, so a night connected means more range and fewer stretches when the car can’t go anywhere. Hook up after work and it’s full by dawn, without driving around for a public station or idling in its queue. Electricity metered at home usually costs less than public charging, and many utilities discount late-night use, so it’s worth a call to yours. Because electric heat already leans on so many panels here, a professional install sizes the breaker, wire and ground correctly so that circuit stays cool. Condo and townhome buyers have started asking whether a station comes included.',
+        body: 'Compared with a wall outlet, Level 2 is much faster, so a night connected means more range and fewer stretches when the car can’t go anywhere. Hook up after work and it’s full by dawn, without driving around for a public station or idling in its queue. Electricity metered at home usually costs less than public charging, and many utilities discount late-night use, so it’s worth a call to yours. Because electric heat already leans on so many panels here, a professional install sizes the breaker, wire and ground correctly so that circuit stays cool. A properly wired station also counts when the house sells, since condo and townhome buyers have started asking whether one comes included.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mulberry',
@@ -35,7 +35,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mulberry',
-        body: 'In Mulberry, the load calculation rules, newer home or not, because electric heat changes the math. With spare capacity, the charger gets its own breaker and line. Without it, a load-management device and a panel or service upgrade are priced side by side for you to choose. Clermont County Permit Central issues the electrical permit in Miami Township and inspects rough and final work, and we book both visits.',
+        body: 'In Mulberry, the load calculation rules, newer home or not, because electric heat changes the math. If the panel has spare capacity, the charger gets its own breaker and line. If it doesn’t, a load-management device and a panel or service upgrade are priced side by side for you to choose between. Whichever route you take, Clermont County Permit Central issues the electrical permit in Miami Township and inspects rough and final work, and we book both visits.',
       },
     ],
     whyTitle: 'Why Residents in Mulberry Choose Us for EV Charger Installation',

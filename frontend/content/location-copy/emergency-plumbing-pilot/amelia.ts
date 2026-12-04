@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia was a village until 2019 and now straddles Pierce and Batavia townships, yet in a plumbing emergency the buildings matter more than the map. Census figures place the median home at 1995, and nearly four households in ten rent, many inside apartment complexes. Calls here skew toward water heaters quitting in newer houses, drips crossing between stacked units and lines freezing under mobile homes. Owners, landlords and tenants all fit this page. We halt the water, then agree one flat price before repairs.',
+    'Amelia was a village until 2019 and now straddles Pierce and Batavia townships, yet in a plumbing emergency the buildings matter more than the map. Census figures place the median home at 1995, and nearly four households in ten rent, many inside apartment complexes. That mix shapes our calls, which skew toward water heaters quitting in newer houses, drips crossing between stacked units and lines freezing under mobile homes. Owners, landlords and tenants all get the same first step: we halt the water, then agree one flat price before repairs.',
   emergencyParagraph:
-    'Water seeping through an apartment ceiling, or sewage edging toward where children play, widens its damage hourly. Around Cincinnati, NOAA normals tally about 100 freezing nights each year, and bare piping beneath a mobile home or inside a cold outer wall can split on one. Most calls from Amelia get a plumber that same day, Sunday included.',
+    'Water seeping through an apartment ceiling, or sewage edging toward where children play, widens its damage every hour it is left. Cold brings its own emergencies too. Around Cincinnati, NOAA normals tally about 100 freezing nights each year, and bare piping beneath a mobile home or inside a cold outer wall can split on any one of them. Most calls from Amelia get a plumber that same day, Sunday included.',
   commonIntro:
     'In Amelia, newer houses, apartment complexes and mobile homes each break in their own fashion, and these four turn up most:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'What should I do when a pipe bursts in Amelia?',
-        a: 'Shut the main, or in an apartment the valve at that fixture, and then open a low faucet so the lines empty. Stay off affected fixtures, keep electricity away from wet outlets and move what you can. Tenants should alert management straight away. Then ring us, and we stay on the line.',
+        a: 'Shut the main, or in an apartment the valve at that fixture, and then open a low faucet so the lines empty. While they drain, stay off affected fixtures, keep electricity away from wet outlets and move what you can out of the water’s path. Tenants should alert management straight away. Once the water is off, ring us, and we stay on the line.',
       },
       {
         q: 'Does weekend emergency plumbing cost extra in Amelia?',

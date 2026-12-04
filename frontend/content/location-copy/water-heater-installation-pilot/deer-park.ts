@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Deer Park is mostly 1940s and 1950s houses, and that’s where most of our installs go: basements with older vents, old gas lines and valves that may not have turned in years. Census figures put the median home at 1947, older than most suburbs nearby, and 81.2% of homes are detached houses. Getting the tank down the stairs is usually the hardest part. A repair is sometimes all you need, and we’ll say so. If it does need replacing, the price is agreed before we begin.',
   emergencyParagraph:
-    'A leaking tank gets its cold inlet closed on top, then its gas shutoff or breaker. Gas odor: walk out, don’t flip lights or touch the pilot, and call the gas company from next door. A carbon monoxide alarm overrides everything; leave. Babies, older relatives and the ill get our earliest slot. Same-day swaps on most calls, weekends too.',
+    'For a leaking tank, close the cold inlet on top, then its gas shutoff or breaker. If you smell gas, walk out, don’t flip lights or touch the pilot, and call the gas company from next door. A carbon monoxide alarm overrides everything, so leave. Babies, older relatives and the ill get our earliest slot, and we do same-day swaps on most calls, weekends too.',
   commonIntro:
     'Most homes in Deer Park are mid-century houses with the heater in the basement. These are the signs that a tank there needs replacing:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Deer Park',
-        body: 'Match the tank to who lives in the house now. A couple and a family of five in the same 1940s floor plan need very different heaters, and an added bathroom changes the math again. Gas service is common in Deer Park, so most of these jobs stay gas. We inspect the gas piping and the flue before writing a quote, measure the basement stairs, file the plumbing permit with Hamilton County Public Health and cart the old tank away. Tankless seldom suits these basements. A bad thermocouple gets a repair instead.',
+        body: 'Match the tank to who lives in the house now. A couple and a family of five in the same 1940s floor plan need very different heaters, and an added bathroom changes the math again. Gas service is common in Deer Park, so most of these jobs stay gas, and before writing a quote we inspect the gas piping and the flue the new heater will depend on. We also measure the basement stairs so the tank will make it down them, file the plumbing permit with Hamilton County Public Health and cart the old tank away. Tankless seldom suits these basements, and when the only fault is a bad thermocouple, the heater gets a repair instead of a replacement.',
       },
       {
         title: 'Financing a New Water Heater in Deer Park',
-        body: 'Spreading the cost of a new tank is possible here. You hear back on credit immediately, and an early payoff carries no penalty. The figure you finance is the same flat price a cash customer pays, approved before any work starts, so a heater that gives out midweek can be replaced that day. A landlord with a rental or two in Deer Park can use it the same way.',
+        body: 'Spreading the cost of a new tank is possible here, with an immediate answer on credit and no penalty for an early payoff. The figure you finance is the same flat price a cash customer pays, approved before any work starts, so a heater that gives out midweek can be replaced that day without waiting on a loan. A landlord with a rental or two in Deer Park can use it the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Water Heater Installation',
     whyParagraph:
-      'We’ve replaced tanks in basements all over Deer Park and know the old vents and stairways. Licensed, drug-tested technicians, a flat price you approve, and no overtime charges on weekends.',
+      'We’ve replaced tanks in basements all over Deer Park and know the old vents and stairways that make those swaps tricky. The work is done by licensed, drug-tested technicians, you approve a flat price before it starts, and a weekend visit carries no overtime charge.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Deer Park?',
@@ -50,7 +50,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Deer Park?',
-        a: 'If the heater is fairly young and only the thermocouple or gas control has quit, we replace that piece. Water weeping from the steel of the tank, brown hot water, one repair after another, or a family that’s grown past it is where replacing wins. Both prices go on the same quote.',
+        a: 'If the heater is fairly young and only the thermocouple or gas control has quit, we replace that piece. Water weeping from the steel of the tank, brown hot water, one repair after another, or a family that’s grown past it is where replacing wins. When it could go either way, both prices go on the same quote so you can weigh them side by side.',
       },
       {
         q: 'What size water heater does a house in Deer Park need?',

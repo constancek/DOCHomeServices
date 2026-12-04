@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'California is a riverside neighborhood of single-family houses, most dating from the 1940s to the 1960s, with a median of 1968 in Census figures. Panels from those years were sized before central air and an electric range shared a house, so they fill up or trip. A few older homes still have fuse boxes. In a big flood, the river also gets into basements here. We test the box, the breakers, the feed and the meter base, say when a repair will do, and quote the job first.',
+    'California is a riverside neighborhood of single-family houses, most dating from the 1940s to the 1960s, with a median of 1968 in Census figures. Panels from those years were sized before central air and an electric range shared a house, so they fill up or trip, and a few older homes still have fuse boxes. Living by the river adds another risk, because in a big flood the water gets into basements here and anything electrical it reaches needs checking. We test the box, the breakers, the feed and the meter base, say when a repair will do, and quote the job first.',
   emergencyParagraph:
-    'A panel that’s hot, crackling, scorched or sparking, a burnt smell at the box, or a breaker that won’t stay set gets a same-day visit, Saturdays and Sundays too. Keep your hands off any box water has reached. If you’re dry and the cover is cool, you may shut the breaker. If smoke or fire shows, leave and ring 911.',
+    'A panel that’s hot, crackling, scorched or sparking, a burnt smell at the box, or a breaker that won’t stay set gets a same-day visit, Saturdays and Sundays too. Until we arrive, keep your hands off any box water has reached; if you’re dry and the cover is cool, you may shut the breaker, but if smoke or fire shows, leave and ring 911.',
   commonIntro:
     'Along Kellogg Avenue and the streets near the Little Miami, these are the panel problems we see in California:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in California',
-        body: 'Size comes from what the house uses now and what you mean to add, not from the box coming out. Work on the meter base or the line from the street enlarges the job, and we explain it before you approve. That meter and line belong to the utility, whose crew cuts power for the swap and brings it back. Once the final inspection passes, the permit closes.',
+        body: 'Size comes from what the house uses now and what you mean to add, not from the box coming out. Work on the meter base or the line from the street enlarges the job, and we explain it before you approve. Since that meter and line belong to the utility, its crew cuts power for the swap and brings it back, and once the final inspection passes, the permit closes.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We work on the riverside houses of California and up the hill in Mount Washington. Our electricians are licensed and insured, and you approve a flat price before any panel comes off the wall.',
+      'We work on the riverside houses of California and up the hill in Mount Washington, and the electricians who come to either are licensed and insured. You approve a flat price before any panel comes off the wall.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace an electrical panel in California?',

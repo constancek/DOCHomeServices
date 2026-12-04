@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'Glendale was laid out in 1851, and by Census figures more than half its houses went up in 1939 or earlier. One may still lean on its first small service, the next on a panel bolted in decades later and now wall-to-wall breakers. Either way, a 240-volt charger line has to earn its slot, and outside mounting meets the historic district. We open the panel, add up the house, say so if the trunk cord suffices, and price it before a wire moves.',
+    'Glendale was laid out in 1851, and by Census figures more than half its houses went up in 1939 or earlier, so no two electrical setups look quite alike. One may still lean on its first small service, the next on a panel bolted in decades later and now wall-to-wall breakers. Either way, a 240-volt charger line has to earn its slot, and any outside mounting has to fit the historic district. We open the panel, add up the house, say so if the trunk cord suffices, and price it before a wire moves.',
   commonIntro:
     'On the older streets of Glendale, these four situations bring most of our charger calls.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Glendale',
-        body: 'Age alone won’t tell us, and the arithmetic will. With headroom, the car gets a circuit of its own. Short of it, you see a load manager quoted next to more panel or service, and the decision is yours. For anything on an outside wall inside the historic district, we talk to the village before mounting. Permit paperwork and the final inspection are ours, and we stand there with the inspector.',
+        body: 'Age alone won’t tell us, and the arithmetic will. With headroom, the car gets a circuit of its own; short of it, you see a load manager quoted next to more panel or service, and the decision is yours. Placement needs thought in Glendale as well, so for anything on an outside wall inside the historic district, we talk to the village before mounting. Permit paperwork and the final inspection are ours, and we stand there with the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Why can’t an EV charger be a do-it-yourself job in Glendale?',
-        a: 'Because sizing the circuit means a proper load calculation, and in an old house the panel often hides surprises. Then a permit and an inspection follow. A licensed electrician matches breaker, wire and ground to the charger so the new run stays cool for years.',
+        a: 'Because sizing the circuit means a proper load calculation, in an old house the panel often hides surprises, and the finished work has to clear a permit and an inspection. A licensed electrician matches breaker, wire and ground to the charger so the new run stays cool for years.',
       },
     ],
   },

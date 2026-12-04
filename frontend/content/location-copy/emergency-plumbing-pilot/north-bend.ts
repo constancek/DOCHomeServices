@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'The age of the house decides most of what breaks in North Bend. Census figures show about a third of homes went up after 2000, where a split washer hose or a rusted-out heater tank is the usual call, while many others date from before 1940 and are likelier to crack old pipe when a cold snap settles over the river. The village climbs from the Ohio into the hills around Mount Nebo, and owners live in most homes. Water off first, then one flat price you approve.',
+    'The age of the house decides most of what breaks in North Bend. Census figures show about a third of homes went up after 2000, where a split washer hose or a rusted-out heater tank is the usual call, while many others date from before 1940 and are likelier to crack old pipe when a cold snap settles over the river. The village climbs from the Ohio into the hills around Mount Nebo, and owners live in most homes. On every call we get the water off first, then give you one flat price to approve.',
   emergencyParagraph:
-    'Sewage near a playroom floor, or a burst line over a finished room, gets dearer to put right with every hour. Going by NOAA normals, Cincinnati averages about 100 freezing nights a year, and the oldest houses in the village keep pipe close to cold walls. We reach most calls here the same day, Saturdays and Sundays as well.',
+    'Sewage near a playroom floor, or a burst line over a finished room, gets dearer to put right with every hour. Burst lines are a real winter risk here: going by NOAA normals, Cincinnati averages about 100 freezing nights a year, and the oldest houses in the village keep pipe close to cold walls. We reach most calls here the same day, Saturdays and Sundays as well.',
   commonIntro:
     'Brand-new houses and much older ones share this village, and between them these four emergencies cover most of our trips here.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in North Bend',
-        body: 'Your first move is the main shutoff, near the meter on the wall the service line comes through. Then give the leaking or backed-up fixtures a rest and keep kids and dogs out of anything that came up a drain. A room where water touches outlets or a dryer is off limits. Smelling gas changes the order, so get everyone outside and ring the gas utility or 911 from the yard first. We hold the line.',
+        body: 'Your first move is the main shutoff, near the meter on the wall the service line comes through. Then give the leaking or backed-up fixtures a rest, keep kids and dogs out of anything that came up a drain, and treat any room where water touches outlets or a dryer as off limits. Smelling gas changes the order, so get everyone outside and ring the gas utility or 911 from the yard first. When you call us, we hold the line while you work through it.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Call Us for Emergency Plumbing',

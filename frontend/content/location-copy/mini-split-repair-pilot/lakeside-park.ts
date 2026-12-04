@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'When a ductless system breaks down in Lakeside Park, it’s typically cooling a room that was added or finished after the 1960s house went up. Census numbers give a median build year of 1964, yet 17.5% of homes date from 1939 or earlier, and a handful of those never got ductwork. So heads hang in enclosed porches, basement family rooms and dormer bedrooms. Owners live in most of these houses and the yards are open. Expect a diagnosis and a quoted figure from us ahead of any repair.',
+    'When a ductless system breaks down in Lakeside Park, it’s typically cooling a room that was added or finished after the 1960s house went up. Census numbers give a median build year of 1964, yet 17.5% of homes date from 1939 or earlier, and a handful of those never got ductwork. So heads hang in enclosed porches, basement family rooms and dormer bedrooms. Owners live in most of these houses and the yards are open, which keeps the condensers easy for us to reach. Expect a diagnosis and a quoted figure from us ahead of any repair.',
   emergencyParagraph:
-    'Heat gets trapped in dormer bedrooms in Lakeside Park, and the July normal high here is 86F, per the National Weather Service. A grandparent, an infant or a sick relative shouldn’t sleep there. Smell something burning, or watch the breaker trip twice, and keep the power off. Most calls get a same-day visit, Saturdays and Sundays too.',
+    'Heat gets trapped in dormer bedrooms in Lakeside Park, and the July normal high here is 86F, per the National Weather Service, so a grandparent, an infant or a sick relative shouldn’t sleep up there while the mini-split is down. If you smell something burning or watch the breaker trip twice, keep the power off. Most calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'In Lakeside Park, most ductless systems serve rooms finished long after the house. Here’s what we see broken most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Plenty of these calls sort themselves out at home. A remote with tired batteries, or one sitting in fan mode, will never cool the room, so fix that first. Check the panel for a tripped breaker and the gray box near the outdoor unit for a disconnect pulled out. The filters lift out from under the front cover; run them under water and dry them. Pull leaves away from the outside unit. Following an outage, kill the breaker briefly and restore it. Still nothing means it’s our turn, especially with water dripping, frost on the copper, a fan outside standing still or the same code each start.',
+        body: 'Plenty of these calls sort themselves out at home. A remote with tired batteries, or one sitting in fan mode, will never cool the room, so fix that first, then check the panel for a tripped breaker and the gray box near the outdoor unit for a disconnect pulled out. Dirty filters choke the airflow, and they lift out from under the front cover, so run them under water and dry them, and pull leaves away from the outside unit while you are out there. Following an outage, kill the breaker briefly and restore it. Still nothing means it’s our turn, especially with water dripping, frost on the copper, a fan outside standing still or the same code each start.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Lakeside Park',

@@ -4,7 +4,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'Census figures put nearly two in three houses in Arlington Heights before 1940, and renters fill a little over half of them. Wiring from that era assumed a ceiling fixture and maybe two receptacles per room. That’s why extension cords ride the baseboards here, why some outlets won’t accept a grounded plug, and why switches hum. Our electrician reads the receptacle, its circuit and the panel with a meter, tells you when a reset was the answer, and names the price before any work.',
   emergencyParagraph:
-    'Ring us without delay in Arlington Heights if a wall plate runs hot, a switch spits sparks, a receptacle smells scorched, or an appliance shocked someone. Cut the breaker only if you can reach the panel with dry hands. Should smoke appear, walk out and call 911 from the yard. Same-day visits cover most calls, weekends included.',
+    'Ring us without delay in Arlington Heights if a wall plate runs hot, a switch spits sparks, a receptacle smells scorched, or an appliance shocked someone. While you wait, cut the breaker only if you can reach the panel with dry hands, and should smoke appear, walk out and call 911 from the yard. Same-day visits cover most calls, weekends included.',
   commonIntro:
     'Inside the prewar houses and small rentals of Arlington Heights, these four problems lead the list.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Arlington Heights',
-        body: 'In Arlington Heights, most bathrooms and kitchens predate GFCIs by decades unless a remodel changed that, so adding them is a quick safety win. The device follows current on the way out and on the way back. If the totals stop agreeing, some of it is escaping, perhaps through your hand, and it shuts the outlet down. Water doesn’t trip it directly; the leak water creates does. Code calls for this in bathrooms, kitchens, basements, garages and on outside walls. A USB outlet near the couch or bed ends the hunt for a charging brick.',
+        body: 'In Arlington Heights, most bathrooms and kitchens predate GFCIs by decades unless a remodel changed that, so adding them is a quick safety win. The device follows current on the way out and on the way back, and if the totals stop agreeing, some of it is escaping, perhaps through your hand, so it shuts the outlet down. Water doesn’t trip it directly; the leak that water creates does. Code calls for this protection in bathrooms, kitchens, basements, garages and on outside walls. The same visit can cover convenience upgrades too, and a USB outlet near the couch or bed ends the hunt for a charging brick.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Arlington Heights',
-        body: 'A quiet receptacle in a prewar house is often downstream of a GFCI that popped in the bath, the basement or by the porch, so find that button and press it. Next, scan the breaker rows for one handle pointing the wrong way, and flick the wall switches, since an old house sometimes ties an outlet to one. Renters can do every bit of this. Fitting USB ports or a smart switch adds comfort, not a cure. Warm faceplates, buzzing, scorch marks, sparks, or a breaker that won’t hold after reset belong to us or your landlord.',
+        body: 'A quiet receptacle in a prewar house is often downstream of a GFCI that popped in the bath, the basement or by the porch, so find that button and press it. Next, scan the breaker rows for one handle pointing the wrong way, and flick the wall switches, since an old house sometimes ties an outlet to one. Renters can do every bit of this. Fitting USB ports or a smart switch adds comfort, not a cure, so it won’t bring a dead outlet back. Warm faceplates, buzzing, scorch marks, sparks, or a breaker that won’t hold after reset are signs of a real fault, and those belong to us or your landlord.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Arlington Heights',

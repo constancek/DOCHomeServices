@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia has an old village core and plenty of postwar houses, and each brings its own exhaust fan trouble. Census figures put the typical home at 1955, with about a third built before 1940. The oldest houses often have a bathroom added after the fact, with a fan venting into the attic. The postwar ones tend to have original fans that are worn and too small. A good number of homes are rented. We check the airflow and the duct and price the job before cutting in.',
+    'Batavia has an old village core and plenty of postwar houses, and each brings its own exhaust fan trouble. Census figures put the typical home at 1955, with about a third built before 1940. The oldest houses often have a bathroom added after the fact, with a fan venting into the attic, while the postwar ones tend to have original fans that are worn and too small. Whichever kind you have, and a good number of homes here are rented, we check the airflow and the duct and price the job before cutting in.',
   commonIntro:
     'Around the village center and the streets beyond it in Batavia, these signs bring most of our calls:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Batavia',
-        body: 'Each meal adds steam, heat and a little grease to the air. In a kitchen in Batavia without a working exhaust fan, the residue lands on cabinets and on the ceiling above the range. We get kitchen fans pulling again, replace the ones past saving and duct them to the outside. A well-vented kitchen is more comfortable to cook in and quicker to wipe down.',
+        body: 'Each meal adds steam, heat and a little grease to the air, and it has to go somewhere. In a kitchen in Batavia without a working exhaust fan, the residue lands on cabinets and on the ceiling above the range as a film that only gets harder to clean. We get kitchen fans pulling again, replace the ones past saving and duct them to the outside, so the kitchen is more comfortable to cook in and quicker to wipe down.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians test the fan’s pull and find its exhaust point before anything else. Fans that deserve a repair get one. Replacements are wired and vented to code for a figure you okay beforehand.',
+      'Licensed electricians test the fan’s pull and find its exhaust point before anything else, because those two checks decide whether the fan needs a repair or a replacement. Fans that deserve a repair get one, and replacements are wired and vented to code for a figure you okay beforehand.',
     sharedFaqs: [
       {
         q: 'How do you price an exhaust fan job in Batavia?',
@@ -52,7 +52,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Why won’t my bathroom fan in Batavia get rid of the humidity?',
-        a: 'Expect a puny fan, a duct venting into the attic, dust caked inside the duct, or a motor running out of life. Any of the four leaves steam hanging long after you’re done. We test the airflow first so the money goes at the real cause.',
+        a: 'Usually it’s a puny fan, a duct venting into the attic, dust caked inside the duct or a motor running out of life. Any of the four leaves steam hanging long after you’re done, and each needs a different fix, so we test the airflow first and the money goes at the real cause.',
       },
     ],
   },

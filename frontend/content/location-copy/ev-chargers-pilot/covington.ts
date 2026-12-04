@@ -31,7 +31,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Covington',
-        body: 'Where the car is parked on a public street in Covington, a home charger usually isn’t workable, and we’ll be upfront about that. If you have off-street parking, drive lightly and keep a working outlet nearby, the portable cord may be all you need. It uses ordinary 120-volt current and returns a handful of miles per hour. Daily commuting across the river, heavy mileage or a second EV makes Level 2 on its own 240-volt line worthwhile. Check that nothing else shares the cord’s breaker, skip extension cords, and stop using any receptacle that wobbles or warms.',
+        body: 'Where the car is parked on a public street in Covington, a home charger usually isn’t workable, and we’ll be upfront about that. If you have off-street parking, drive lightly and keep a working outlet nearby, the portable cord may be all you need. It uses ordinary 120-volt current and returns a handful of miles per hour, which covers short local trips. Daily commuting across the river, heavy mileage or a second EV makes Level 2 on its own 240-volt line worthwhile. If you stay on the portable cord for now, check that nothing else shares its breaker, skip extension cords, and stop using any receptacle that wobbles or warms.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Covington',

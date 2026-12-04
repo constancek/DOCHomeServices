@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'By Census figures, 97% of homes in Winton Hills are rented, much of it CMHA public housing at Winton Terrace and Findlater Gardens, where heating problems go to the housing authority as a work order. Our furnace work here is for private owners of the houses, doubles and small buildings nearby, with units in basements or closets. Over half of homes heat with electricity, a share that includes heat pumps and baseboard. Owners get a price up front and an honest word if a repair will do.',
   emergencyParagraph:
-    'January lows near 23F put an infant, a frail grandparent or someone sick at risk. A gas smell means leaving at once and calling the gas company from outside, with no switch flipped and nothing lit. After a CO alarm, get out, then tell management. A red-tagged heat exchanger stays off. Owners usually get same-day replacement when stocked, weekends too.',
+    'January lows near 23F put an infant, a frail grandparent or someone sick at risk when the furnace fails. If you smell gas, leave at once and call the gas company from outside, with no switch flipped and nothing lit, and after a CO alarm, get out first and then tell management. A red-tagged heat exchanger stays off, and owners usually get same-day replacement when the unit is stocked, weekends too.',
   commonIntro:
     'For owners of houses and small rental buildings in Winton Hills, and for tenants deciding what to report, these signs usually point to a new furnace:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Winton Hills, and When a Repair Will Do',
-        body: 'An owner should judge the furnace on its own record. If it went in fairly recently and the igniter or blower motor has failed, that’s a part, and the quote will say repair. The picture changes once a technician finds a crack in the heat exchanger: carbon monoxide can reach the apartment, so the unit is locked out until it’s replaced. A furnace that has left tenants without heat again and again this season, one whose board is discontinued, or one that never gets the far bedroom warm is also due. Swapping it in October beats a no-heat call from a tenant in January. We write up both options.',
+        body: 'An owner should judge the furnace on its own record. If it went in fairly recently and the igniter or blower motor has failed, that’s a part, and the quote will say repair. The picture changes once a technician finds a crack in the heat exchanger: carbon monoxide can reach the apartment, so the unit is locked out until it’s replaced. A furnace that has left tenants without heat again and again this season, one whose board is discontinued, or one that never gets the far bedroom warm is also due, and swapping it in October beats a no-heat call from a tenant in January. Whichever way it leans, we write up both options so the owner can compare them.',
       },
       {
         title: 'Choosing the Right New Furnace in Winton Hills',
@@ -42,7 +42,7 @@ export const wintonHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Property Owners and Residents in Winton Hills Choose Us for Furnace Installation',
     whyParagraph:
-      'We tell tenants plainly who to call, and we give owners a flat price before any work. Family owned since 1993, with licensed and insured technicians who pass background checks and drug tests.',
+      'We tell tenants plainly who to call, and we give owners a flat price before any work. The company has been family owned since 1993, and our technicians are licensed and insured and pass background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'How much does a replacement furnace cost in Winton Hills?',

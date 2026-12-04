@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'In Fort Wright, holiday lighting often begins with how the lot is graded. This Kenton County city is built into the hills, and where a yard falls off toward the street, a ladder needs a level, tied-off base before anyone climbs. Census figures date the median home to 1974, and the housing runs from postwar ranches through 1990s builds with bigger gables. About seven in ten homes are lived in by their owners. We study the grade, test the outdoor outlets and quote the design before work begins.',
+    'In Fort Wright, holiday lighting often begins with how the lot is graded. This Kenton County city is built into the hills, and where a yard falls off toward the street, a ladder needs a level, tied-off base before anyone climbs. Census figures date the median home to 1974, and the housing runs from postwar ranches through 1990s builds with bigger gables. About seven in ten homes are lived in by their owners, so most displays get planned with the family that lives there. Whatever the house, we study the grade, test the outdoor outlets and quote the design before work begins.',
   commonIntro:
     'Hillside lots and a mix of ranches and newer gabled houses drive most holiday jobs in Fort Wright. Owners usually raise one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Fort Wright',
-        body: 'Sloped ground under a cold roof is where this work gets dangerous, and every climb belongs to our crew. It starts with a site visit to map the ladder spots, settle the layout and quote it. Once you approve, we install, setting each fastener to grip through winter storms. Most homes need a single day. NOAA counts about 100 nights a year at or below freezing in this area, and frost on shingles makes a hillside roof treacherous, so reserve your date early. Our November calendar fills up quickly.',
+        body: 'Sloped ground under a cold roof is where this work gets dangerous, and every climb belongs to our crew. It starts with a site visit to map the ladder spots, settle the layout and quote it. Once you approve, we install, setting each fastener to grip through winter storms, and most homes need a single day. NOAA counts about 100 nights a year at or below freezing in this area, and frost on shingles makes a hillside roof treacherous, so reserve your date early, since our November calendar fills up quickly.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Fort Wright',
-        body: 'Cord runs downhill to the trees add draw, so the load gets divided between circuits and nothing kicks off. Each outside run has GFCI protection and weather-rated connections. If a section goes dark, push reset on the GFCI and look at the breaker. A crew comes back for anything that fails mid-season, and the takedown is booked on the same call as the install.',
+        body: 'Cord runs downhill to the trees add draw, so we divide the load between circuits and nothing kicks off. Each outside run also has GFCI protection and weather-rated connections. If a section goes dark anyway, push reset on the GFCI and look at the breaker, and if that doesn’t bring it back, a crew comes back for anything that fails mid-season. The takedown is booked on the same call as the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Holiday Lighting',

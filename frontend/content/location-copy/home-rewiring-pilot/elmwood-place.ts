@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'The village was platted in 1875, and Census figures date about six in ten homes in Elmwood Place to before 1940. A house that age can still hide knob-and-tube or cloth-wrapped wire, two-slot receptacles and a basement fuse box. About six in ten homes are rented, plenty of them doubles and small multi-unit buildings, so landlords make many of our calls. We meter before quoting, tell you when the wiring is fine, and get the scope and flat price signed before any wall opens.',
+    'The village was platted in 1875, and Census figures date about six in ten homes in Elmwood Place to before 1940. A house that age can still hide knob-and-tube or cloth-wrapped wire, two-slot receptacles and a basement fuse box. About six in ten homes are also rented, plenty of them doubles and small multi-unit buildings, so landlords make many of our calls. Whoever calls, we meter the wiring before quoting, tell you when it’s fine, and get the scope and flat price signed before any wall opens.',
   commonIntro:
     'In the tightly packed doubles and cottages of Elmwood Place, rewiring usually starts with one of these.',
   localFaqs: [
     {
       q: 'Who arranges rewiring for a rented double in Elmwood Place?',
-      a: 'The owner. A tenant should describe the problem in a dated note to the landlord and keep a copy. ORC 5321.04 (A)(4) holds Ohio landlords responsible for keeping supplied electrical fixtures safe and working. Leases aren’t our department; the owner books the testing and approves the price.',
+      a: 'The owner arranges it. A tenant should describe the problem in a dated note to the landlord and keep a copy, because ORC 5321.04 (A)(4) holds Ohio landlords responsible for keeping supplied electrical fixtures safe and working. Leases aren’t our department, so the owner is the one who books the testing and approves the price.',
     },
     {
       q: 'Can just one side of a double be rewired in Elmwood Place?',
@@ -31,7 +31,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Elmwood Place',
-        body: 'The meter decides, not the plat date. A double with failing runs on one side, a kitchen needing dedicated lines, or a house whose two-slot outlets just need grounding is limited work. If original wire fills the whole building, or knob-and-tube keeps appearing room to room, there’s a whole-house figure alongside, with new breakers, balanced loads and a panel upgrade where the old one can’t hold the circuits. Check for a tripped GFCI before calling. A fuse box sitting on sound wiring might only need swapping for a breaker panel.',
+        body: 'The meter decides, not the plat date. A double with failing runs on one side, a kitchen needing dedicated lines, or a house whose two-slot outlets just need grounding is limited work. If original wire fills the whole building, or knob-and-tube keeps appearing room to room, there’s a whole-house figure alongside, with new breakers, balanced loads and a panel upgrade where the old one can’t hold the circuits. Some jobs are smaller than either, since a fuse box sitting on sound wiring might only need swapping for a breaker panel, and a dead outlet may trace back to a tripped GFCI, so check for one before calling.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Elmwood Place',

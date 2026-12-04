@@ -35,7 +35,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Greenhills',
-        body: 'A duct that ends in the attic or a wall cavity just parks the moisture in the house. It soaks the insulation, dampens the framing and leads to mold. We run the duct outdoors to a sealed cap. In the two-story row units, the bathroom is upstairs under the attic, so a roof cap is the direct route. In the single-story postwar houses, the attic is right overhead too. The original units have no basement, so a downstairs half bath, where one was added, usually vents through an exterior wall.',
+        body: 'A duct that ends in the attic or a wall cavity just parks the moisture in the house, where it soaks the insulation, dampens the framing and leads to mold. We run the duct outdoors to a sealed cap, and the layout of the house decides the route. In the two-story row units, the bathroom is upstairs under the attic, so a roof cap is the direct route, and in the single-story postwar houses the attic is right overhead too. The original units have no basement, so a downstairs half bath, where one was added, usually vents through an exterior wall.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Greenhills',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Townhome Owners in Greenhills Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician tests the suction and follows the duct before pricing. If your fan can be saved, we save it. A replacement goes in wired and vented to code, for a figure you’ve approved.',
+      'A licensed electrician tests the suction and follows the duct before pricing, since what turns up decides whether the fan can be saved. If it can, we save it; if not, a replacement goes in wired and vented to code, for a figure you’ve approved.',
     sharedFaqs: [
       {
         q: 'How do you set the price for exhaust fan work in Greenhills?',
@@ -56,7 +56,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Why does my bathroom fan leave the mirror fogged in Greenhills?',
-        a: 'Most often it’s a fan that’s undersized for the room. Others are a duct dead-ending in the attic, a clogged duct and a motor worn down with age, and each leaves steam hanging around the mirror. We test for all of them before saying whether to fix it or swap it.',
+        a: 'Most often it’s a fan that’s undersized for the room. The other usual causes are a duct dead-ending in the attic, a clogged duct and a motor worn down with age, and each leaves steam hanging around the mirror. We test for all of them before saying whether to fix it or swap it.',
       },
     ],
   },

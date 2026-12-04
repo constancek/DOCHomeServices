@@ -4,7 +4,7 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'In Melbourne the job usually means getting a tank out of an older basement. Census figures show 30.5% of homes here were built in 1939 or earlier, and the median house dates from 1958, so expect narrow stairs, old shutoff valves and vent pipe that may need replacing. Fewer homes here heat with gas than in most of the area, so we confirm the fuel before quoting. If a thermostat or element is all that failed, we’ll fix it instead.',
   emergencyParagraph:
-    'Stop a leak at the cold-water valve atop the tank, then the gas cock or breaker. Any whiff of gas: leave without touching a switch or relighting, and call the gas company from outside. A carbon monoxide alarm: everyone out. Infants, older family and the sick need hot water most; we replace most tanks same day, weekends too.',
+    'Stop a leak at the cold-water valve atop the tank, then shut the gas cock or breaker. If you catch any whiff of gas, leave without touching a switch or relighting, and call the gas company from outside. If a carbon monoxide alarm sounds, get everyone out. Infants, older family and the sick need hot water most, so we replace most tanks the same day, weekends too.',
   commonIntro:
     'With so many older houses in Melbourne, these are the usual signs a tank is finished:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Melbourne',
-        body: 'A failed tank can be replaced now and paid over time. You can finance it: apply, get a credit answer on the spot, and pay it down early with no penalty. The flat-rate price, including any new valves or vent pipe, is agreed before work starts, so nothing changes after the old tank comes up the basement stairs and goes out to our truck.',
+        body: 'A failed tank can be replaced now and paid over time: apply, get a credit answer on the spot, and pay it down early with no penalty. The flat-rate price, including any new valves or vent pipe, is agreed before work starts, so nothing changes after the old tank comes up the basement stairs and goes out to our truck.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Water Heater Installation',
     whyParagraph:
-      'Steep cellar steps, seized valves and rusted flue pipe are ordinary days for us. Family owned since 1993, with licensed, background-checked technicians, and if the work falls short, we make it right or you don’t pay.',
+      'Steep cellar steps, seized valves and rusted flue pipe are ordinary days for us. We have been family owned since 1993, our technicians are licensed and background-checked, and if the work falls short, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a new water heater in Melbourne?',

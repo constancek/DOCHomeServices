@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Bethel is about half renters, and many of them live in small apartment buildings, so we hear from landlords here as often as from homeowners. Census figures show 48.9% of homes heat with electricity and 47.5% with gas. So you get all-electric apartments leaning on a heat pump and its strips from November to March, a few streets from older village houses that pair one with a gas furnace. We track down the failed part and you see the price before we pick up a tool.',
   emergencyParagraph:
-    'By NOAA normals, January lows at the Cincinnati airport sit around 23F. A heat pump that quits in a Bethel apartment or house on a night like that puts babies, older relatives and anyone ill at the most risk. We repair heat pumps and the electric backup heat behind them, same day on most calls, weekends included.',
+    'By NOAA normals, January lows at the Cincinnati airport sit around 23F. A heat pump that quits in an apartment or house in Bethel on a night like that puts babies, older relatives and anyone ill at the most risk. We repair heat pumps and the electric backup heat behind them, same day on most calls, weekends included.',
   commonIntro:
     'Bethel heat pump calls come from small apartment buildings and older village houses in about equal measure. These four come up most:',
   localFaqs: [
@@ -29,12 +29,12 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some calls aren’t needed. A Bethel thermostat set to cool or off won’t heat anything, so switch it to heat. Slide in a clean filter. The system runs on two breakers, one outside for the condensing side and one by the indoor air handler; reset a tripped one once, not twice. Get snow and leaves off the outdoor cabinet. Steam, thin frost and a fan that idles a few minutes are part of defrost. Warm again? Then you’re set, though a tenant should still tell the landlord. Bring us in when the coil stays iced, the backup heat light won’t go off, or the fan sits still.',
+        body: 'Some calls aren’t needed. A thermostat in Bethel set to cool or off won’t heat anything, so switch it to heat and slide in a clean filter. The system runs on two breakers, one outside for the condensing side and one by the indoor air handler, and a tripped one gets reset once, not twice. Clear snow and leaves off the outdoor cabinet, and don’t worry about steam, thin frost or a fan that idles a few minutes, since those are part of defrost. If the house warms again, you’re set, though a tenant should still tell the landlord. Bring us in when the coil stays iced, the backup heat light won’t go off, or the fan sits still.',
 
       },
       {
         title: 'Repair or Replace Your Heat Pump in Bethel?',
-        body: 'Read the date on the outdoor unit rather than guessing from the building. Plenty of 1950s Bethel houses and older apartment blocks carry heat pumps put in far more recently, and when one of those loses a contactor or defrost board, fixing it makes sense. Refrigerant gone or a compressor that won’t start on an aging unit changes the sum, so we quote both ways. For a swap, Clermont County Building Inspection handles HVAC replacement permits in the village and we apply. If the Duke Energy Ohio bill jumps when the weather hasn’t turned harsh, the strips are doing the heating.',
+        body: 'Read the date on the outdoor unit rather than guessing from the building. Plenty of 1950s houses and older apartment blocks in Bethel carry heat pumps put in far more recently, and when one of those loses a contactor or defrost board, fixing it makes sense. Refrigerant gone or a compressor that won’t start on an aging unit changes the sum, so we quote both ways. The bill can warn you too: if the Duke Energy Ohio bill jumps when the weather hasn’t turned harsh, the strips are doing the heating. For a swap, Clermont County Building Inspection handles HVAC replacement permits in the village, and we apply.',
       },
     ],
     whyTitle: 'Why Bethel Landlords and Homeowners Call Us',

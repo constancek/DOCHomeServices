@@ -33,16 +33,16 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Glendale?',
-        body: 'Base it on the heat pump, not the age of the house. Plenty of Glendale houses are well over a century old, but the heat pump outside is often recent. A bad fan motor, contactor or sensor on a newer unit is a straightforward repair. A refrigerant leak or a dead compressor is the larger decision, and we price fixing and replacing next to each other. If the heat pump has failed quietly, the furnace picks up the load and the gas bill climbs, so a high winter bill is worth a look. We handle the permit on a replacement.',
+        body: 'Base it on the heat pump, not the age of the house. Plenty of houses in Glendale are well over a century old, but the heat pump outside is often recent, and a bad fan motor, contactor or sensor on a newer unit is a straightforward repair. A refrigerant leak or a dead compressor is the larger decision, and we price fixing and replacing next to each other. Some failures give no obvious sign: if the heat pump has quit quietly, the furnace picks up the load and the gas bill climbs, so a high winter bill is worth a look. Should it come to a replacement, we handle the permit.',
       },
     ],
     whyTitle: 'Why Glendale Homeowners Call Us',
     whyParagraph:
-      'Most heat pumps we see in Glendale work alongside a gas furnace, and we repair both halves. Technicians are licensed, insured, background-checked and drug-tested. We’ve been family owned since 1993 and offer financing.',
+      'Most heat pumps we see in Glendale work alongside a gas furnace, and we repair both halves. The technicians who do it are licensed, insured, background-checked and drug-tested, and we’ve been family owned since 1993 and offer financing.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Glendale?',
-        a: 'We find the problem before we give you a number. Clearing a bad sensor or a wiring fault between the heat pump and furnace is quick. Finding and fixing a refrigerant leak is not. You get one flat-rate price to approve first, and no overtime fees.',
+        a: 'We find the problem before we give you a number, because the cost depends on what failed. Clearing a bad sensor or a wiring fault between the heat pump and furnace is quick, while finding and fixing a refrigerant leak takes much longer. Either way, you get one flat-rate price to approve first, with no overtime fees.',
       },
       {
         q: 'Should I fix or replace the heat pump on my Glendale house?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills takes in parts of Cincinnati, Cheviot and Green Township around Glenway Avenue, and most of its houses date from 1940 through 1969, going by Census figures for its two ZIP codes. Those mid-century houses tend to have long laterals running under trees that are fully grown now, so roots and a sluggish main are what we’re called for most. A good share of homes are rented. We look first and set a price you approve before the cable goes in.',
+    'Western Hills takes in parts of Cincinnati, Cheviot and Green Township around Glenway Avenue, and most of its houses date from 1940 through 1969, going by Census figures for its two ZIP codes. Those mid-century houses tend to have long laterals running under trees that are fully grown now, so roots and a sluggish main are what we’re called for most. A good share of homes are rented, so the call often comes from a landlord. Owner or landlord, we look first and set a price you approve before the cable goes in.',
   emergencyParagraph:
-    'A main that backs sewage into the basement puts small children and anyone with a weak immune system at risk, and drywall and flooring soak up more with every hour. Stop flushing. For addresses inside Cincinnati, MSD asks for backups to be reported within 48 hours. Most of ours are cleared the same day, weekends included.',
+    'A main that backs sewage into the basement puts small children and anyone with a weak immune system at risk, and drywall and flooring soak up more with every hour. Stop flushing so nothing else goes down the line. For addresses inside Cincinnati, MSD asks for backups to be reported within 48 hours, so make that call as well. Most of the backups we handle are cleared the same day, weekends included.',
   commonIntro:
     'Mid-century houses and the big trees around them shape most drain calls in Western Hills. These signs come up most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Western Hills',
-        body: 'Kitchen lines in mid-century houses along the west side plug with grease and scraps, and a disposal speeds that up. Bathroom drains pick up hair and soap scum, so pull what you can from the strainer and try a plunger on a slow shower. Toilets follow. The main line is the big one in Western Hills. When a toilet gurgles as the tub drains, or the basement floor drain backs up, the blockage is in the main that everything empties into, often right where roots have found it. Cleaning it out completely means fewer clogs afterward.',
+        body: 'Kitchen lines in mid-century houses along the west side plug with grease and scraps, and a disposal speeds that up. Bathroom drains pick up hair and soap scum, so pull what you can from the strainer and try a plunger on a slow shower. Toilets come next, but the main line is the big one in Western Hills. When a toilet gurgles as the tub drains, or the basement floor drain backs up, the blockage is in the main that everything empties into, often right where roots have found it. Cleaning that line out completely means fewer clogs afterward.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Western Hills',
@@ -41,12 +41,12 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Western Hills',
-        body: 'Chemical openers clear only a small channel, so the clog builds right back. They do nothing against roots in a mid-century lateral, and over time they corrode older pipes and fittings. Keep the bottle off the sink and out of your drains entirely. Professional cleaning removes the grease, hair and buildup itself, and nothing harsh stays in the line once we finish.',
+        body: 'Chemical openers clear only a small channel, so the clog builds right back. They do nothing against roots in a mid-century lateral, and over time they corrode older pipes and fittings, which is reason enough to keep the bottle out of your drains entirely. Professional cleaning removes the grease, hair and buildup itself, and nothing harsh stays in the line once we finish.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Drain Cleaning',
     whyParagraph:
-      'Our licensed plumbers send a camera down the lateral instead of guessing what’s blocking it. We clear the whole clog, handle most calls the same day and give you a price before work starts.',
+      'In Western Hills, our licensed plumbers send a camera down the lateral instead of guessing what’s blocking it, so they can clear the whole clog rather than part of it. We handle most calls the same day and give you a price before work starts.',
     sharedFaqs: [
       {
         q: 'What does drain cleaning cost in Western Hills?',

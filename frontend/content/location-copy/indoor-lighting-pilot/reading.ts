@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'I own a double in Reading. Can you relight both sides?',
-      a: 'Yes, each side priced on its own. Under Ohio’s ORC 5321.04, a landlord carries the duty to keep the electrical fixtures that came with the unit safe and in working order. We install lights, not leases. If a tenant on either side wants something new, the request goes through you.',
+      a: 'Yes, and each side is priced on its own. If either side is rented, Ohio’s ORC 5321.04 puts the duty on the landlord to keep the electrical fixtures that came with the unit safe and in working order, so when a tenant on either side wants something new, the request goes through you. We install lights, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Reading',
-        body: 'Every house in Reading gets a room-by-room plan from us, because a kitchen and a back bedroom have nothing in common. Prep counters need strong, aimed light that keeps your hands out of shadow. A living room gains depth when soft overhead light pairs with a picture light or a warm strip along the bookcase. Recessed lights run cleanly down a hallway and across a kitchen ceiling, and LED fixtures fit bedrooms and baths. Whenever a light dies, start with a fresh bulb, the wall switch and the breaker. After that, we tailor fixtures to the character of each room.',
+        body: 'Every house in Reading gets a room-by-room plan from us, because a kitchen and a back bedroom have nothing in common. Prep counters need strong, aimed light that keeps your hands out of shadow, while a living room gains depth when soft overhead light pairs with a picture light or a warm strip along the bookcase. Recessed lights run cleanly down a hallway and across a kitchen ceiling, and LED fixtures fit bedrooms and baths, so we tailor fixtures to the character of each room. Whenever a light dies, start with a fresh bulb, the wall switch and the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Reading',
@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Reading',
-        body: 'Back bedrooms and basements in Reading are where old bulbs tend to linger, often in fixtures nobody has replaced since they went up. LED fixtures use less electricity and outlast those bulbs, so they belong in a kitchen or family room that stays bright from supper until late. They also spare you trips up the ladder on the basement stairs or under a tall hall ceiling.',
+        body: 'Back bedrooms and basements in Reading are where old bulbs tend to linger, often in fixtures nobody has replaced since they went up. LED fixtures use less electricity and outlast those bulbs, which pays off most in a kitchen or family room that stays bright from supper until late. The longer life also spares you trips up the ladder on the basement stairs or under a tall hall ceiling.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Indoor Lighting',

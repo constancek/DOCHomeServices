@@ -27,15 +27,15 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in North Bend',
-        body: 'Most garages along these streets get LED panels or shop-style units from us. They pour out light on very little electricity, stay cool above a sweaty workout and keep going for ages, so the stepladder mostly stays hung on its hook. In an unheated garage, they must also start cold, and NOAA normals record about 100 nights a year at or below freezing at CVG. Around 4000K looks clean and not blue. Each job moves from how the garage is used and the wiring in place to placement, install and test. Dust settles fast, so wipe lenses now and then.',
+        body: 'Most garages along these streets get LED panels or shop-style units from us. They pour out light on very little electricity, stay cool above a sweaty workout and keep going for ages, so the stepladder mostly stays hung on its hook. In an unheated garage they must also start cold, which matters here, since NOAA normals record about 100 nights a year at or below freezing at CVG. For color, around 4000K looks clean and not blue. Each job moves from how the garage is used and the wiring in place to placement, install and test. Once the lights are up, dust settles on them fast, so wipe the lenses now and then to keep the output where it started.',
       },
       {
         title: 'Garage Lighting Layouts in North Bend',
-        body: 'Swapping the opener fixture for a brighter one only moves the glare and leaves the corners as dark as before. Spreading fixtures out puts even light on the car, the gym corner and the storage wall, which stops your shadow landing where you are working. Even coverage also shows the cords, plates and bins on the floor, so fewer trips, and lights the step up into the house. In a condo or townhouse garage, we fit the plan to the space you have and the ceiling you can reach. Most installs take a few hours.',
+        body: 'Swapping the opener fixture for a brighter one only moves the glare and leaves the corners as dark as before. Spreading fixtures out puts even light on the car, the gym corner and the storage wall, which stops your shadow landing where you are working. Even coverage also shows the cords, plates and bins on the floor, so you trip over fewer of them, and it lights the step up into the house. In a condo or townhouse garage, we fit the plan to the space you have and the ceiling you can reach, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in North Bend',
-        body: 'Coming home up the river road after dark is easier with sealed lanterns beside the overhead door and a sensor light that wakes as the car turns in. Treadmills and compressors can push a builder circuit past its limit, and then we run a dedicated line, costed in writing before work. Receptacles for that gear can ride along on the visit, so there is no return trip or extra permit. We pull the permit where one is needed.',
+        body: 'Coming home up the river road after dark is easier with sealed lanterns beside the overhead door and a sensor light that wakes as the car turns in. Inside, treadmills and compressors can push a builder circuit past its limit, and then we run a dedicated line, costed in writing before work. Receptacles for that gear can ride along on the same visit, so there is no return trip or extra permit, and where the work needs a permit, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Garage Lighting',

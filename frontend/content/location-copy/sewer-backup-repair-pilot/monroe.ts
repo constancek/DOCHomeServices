@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'In Monroe, a sewer that backs up in a newer house is usually grease or a settled stretch of pipe, not roots. Census figures put the median home at 2001. Kitchen fat coats a young lateral year after year until a full household load can’t squeeze by. Roots matter again in the older core along the old Dayton and Cincinnati pike. The plug can also lie in the public sewer that Butler County Water and Sewer handles. You approve a written price first.',
+    'In Monroe, a sewer that backs up in a newer house is usually grease or a settled stretch of pipe, not roots, since Census figures put the median home at 2001. Kitchen fat coats a young lateral year after year until a full household load can’t squeeze by. Roots matter again in the older core along the old Dayton and Cincinnati pike. The plug can also lie in the public sewer that Butler County Water and Sewer handles, so locating it comes first, and you approve a written price before any work.',
   emergencyParagraph:
     'Dirty water rising through a floor drain or tub during a backup is sewage, so keep the kids and the dog away and leave every faucet off. Close the main water valve if it is still coming up and you can get to it without risk. In Monroe, a plumber usually arrives that same day, weekend or weekday.',
   commonIntro:
@@ -41,7 +41,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Monroe',
-        body: 'In Monroe, a cable bores a single path through fat or roots and leaves the rest glued to the wall of your lateral, so the backup returns like clockwork. A sag just refills with solids. Paying twice for that is paying twice for a hunch. The camera tells what is really in the pipe, and the repair follows from it.',
+        body: 'In Monroe, a cable bores a single path through fat or roots and leaves the rest glued to the wall of your lateral, so the backup returns like clockwork, and a sag in the pipe just refills with solids however often it is cleared. Paying twice for that is paying twice for a hunch. The camera shows what is really in the pipe, and the repair follows from what it finds.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Sewer Backup Repair',

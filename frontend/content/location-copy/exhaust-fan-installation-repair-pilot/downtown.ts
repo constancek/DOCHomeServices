@@ -31,7 +31,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Downtown Cincinnati',
-        body: 'When a fan’s duct dead-ends inside a ceiling or wall cavity, the moisture soaks insulation and framing and grows mold where no one sees it. In the older buildings of Downtown Cincinnati, a fan added during a renovation can end that way. We run the duct to an exterior cap, or to a proper connection on the building’s exhaust shaft, and seal it. A top-floor unit can sometimes vent through the roof; lower units exit through an outside wall. Any new opening in a condo building goes through the association first.',
+        body: 'When a fan’s duct dead-ends inside a ceiling or wall cavity, the moisture soaks insulation and framing and grows mold where no one sees it. In the older buildings of Downtown Cincinnati, a fan added during a renovation can end exactly that way. We run the duct to an exterior cap, or to a proper connection on the building’s exhaust shaft, and seal it. Which route works depends on the floor: a top-floor unit can sometimes vent through the roof, while lower units exit through an outside wall. In a condo building, any new opening goes through the association first.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Downtown Cincinnati',
@@ -52,7 +52,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'Why won’t the bathroom fan clear steam in my unit in Downtown Cincinnati?',
-        a: 'The fan may be too small for the room, the duct may stop short of the outdoors, lint and dust may be choking the duct, or the motor may be worn. In a windowless bathroom the problem shows up faster. We test the airflow and trace the duct to find out.',
+        a: 'The fan may be too small for the room, the duct may stop short of the outdoors, lint and dust may be choking the duct, or the motor may be worn. Any of these leaves steam hanging in the air, and in a windowless bathroom, with no other way for moisture to escape, the problem shows up faster. Rather than guess which one it is, we test the airflow and trace the duct to find out.',
       },
     ],
   },

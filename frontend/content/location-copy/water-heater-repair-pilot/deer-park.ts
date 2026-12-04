@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Deer Park houses are older than their neighbors, and the water heater calls show it. The median home was built in 1947, and Census figures put 77.2% of homes before 1960, so most heaters sit in a basement with venting and shutoff valves from another era. Nearly all are detached houses, and gas service is common here. Expect a worn thermocouple, a gas valve or a tank that has started to seep. We find the fault and quote it before anything comes apart.',
+    'Houses in Deer Park are older than their neighbors, and the water heater calls show it. The median home was built in 1947, and Census figures put 77.2% of homes before 1960, so most heaters sit in a basement with venting and shutoff valves from another era. Nearly all are detached houses, and gas service is common here, which is why the usual faults are a worn thermocouple, a gas valve or a tank that has started to seep. We find the fault and quote it before anything comes apart.',
   emergencyParagraph:
-    'For a Deer Park tank dumping water into the basement, turn the inlet valve above it shut, then cut gas or electric power. At any whiff of gas, the family walks outside before anyone phones the gas company. A sounding CO detector clears the house. Infants, grandparents and anyone sick feel a cold tap first. Same day on most calls.',
+    'If a tank in Deer Park is dumping water into the basement, turn the inlet valve above it shut, then cut the gas or electric power. At any whiff of gas, the family walks outside before anyone phones the gas company, and a sounding CO detector clears the house. Infants, grandparents and anyone sick feel a cold tap first, so we come out the same day on most calls.',
   commonIntro:
     'Deer Park is a town of pre-1960 basements, and its water heater faults follow from that. These come up most:',
   localFaqs: [
@@ -33,24 +33,24 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Deer Park?',
-        body: 'In a 1947 Deer Park house, the house’s age says nothing; the sticker on the heater jacket does. A recently installed tank with a burnt-out thermocouple, a sticking gas control, a tired anode or a split dip tube gets those parts swapped. Water seeping out of the steel shell is the end, and nobody should patch it. Older basements also tend to have rusty vent connectors and aged gas lines, and we flag them whatever you choose. Two prices, repair and replacement, go in front of you and you pick. A tankless quote is available on request.',
+        body: 'In a house in Deer Park built in 1947, the house’s age says nothing about the heater; the sticker on the heater jacket does. A recently installed tank with a burnt-out thermocouple, a sticking gas control, a tired anode or a split dip tube gets those parts swapped. Water seeping out of the steel shell is the end, and nobody should patch it. Older basements also tend to have rusty vent connectors and aged gas lines, and we flag them whatever you decide about the tank. Two prices, repair and replacement, go in front of you and you pick, and a tankless quote is available on request.',
       },
     ],
     whyTitle: 'Why Deer Park Homeowners Call Us',
     whyParagraph:
-      'Most Deer Park heaters live in basements built before 1960, next to stiff valves and old flue pipe. We sort all of it in one trip, with licensed, background-checked technicians and a fixed price you sign off on.',
+      'Most heaters in Deer Park live in basements built before 1960, next to stiff valves and old flue pipe. We sort all of it in one trip, with licensed, background-checked technicians and a fixed price you sign off on.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a water heater in Deer Park?',
-        a: 'Deer Park repairs are priced per job. What broke and whether it burns gas or runs on electricity decide the figure, so a thermocouple swap comes in under a new gas control. We tell you the number after diagnosis, you say yes, then we work. Weekend calls cost the same as a Tuesday.',
+        a: 'Repairs in Deer Park are priced per job. What broke and whether the heater burns gas or runs on electricity decide the figure, so a thermocouple swap comes in under a new gas control. We tell you the number after diagnosis, you say yes, and only then do we work, with a weekend call costing the same as a Tuesday.',
       },
       {
         q: 'Should I repair or replace the water heater in my Deer Park house?',
-        a: 'If the shell holds and a single component quit, keep the heater. If water is coming out of the tank metal itself, retire it. Read the jacket sticker for the date, since the heater is usually much younger than a Deer Park house. We lay out both prices and mention any flue work an old basement needs.',
+        a: 'If the shell holds and a single component quit, keep the heater; if water is coming out of the tank metal itself, it’s time to retire it. For the closer calls, read the jacket sticker for the date, since the heater is usually much younger than a Deer Park house. We lay out both prices side by side and mention any flue work an old basement needs, so the replacement figure is complete.',
       },
       {
         q: 'Why is my Deer Park water heater not making hot water?',
-        a: 'On a gas heater, the pilot may be out or the gas valve shut. On an electric one, the breaker may have tripped. A pilot that lights and then dies usually means a worn thermocouple. Hot water that runs out quickly points to sediment or a broken dip tube.',
+        a: 'It depends on the fuel. On a gas heater, the pilot may be out or the gas valve shut, and a pilot that lights and then dies usually means a worn thermocouple. On an electric one, the breaker may have tripped. If you do get hot water but it runs out quickly, that points to sediment or a broken dip tube.',
       },
     ],
   },

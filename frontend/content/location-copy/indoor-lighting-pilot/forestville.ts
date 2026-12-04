@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'In Forestville, most houses we relight went up during the 1980s and 1990s, complete with builder fixtures and open great rooms that one ceiling light can’t cover. Census figures put the median home at 1981, and detached houses make up somewhat more than half the homes, while many others sit in apartment buildings near Beechmont Avenue and Five Mile Road. Soaring foyers and kitchens lit by whatever the builder grabbed are our usual starting point. We take a fixture down, show you the box and price it first.',
+    'In Forestville, most houses we relight went up during the 1980s and 1990s, and they came with builder fixtures and open great rooms that one ceiling light can’t cover. Census figures put the median home at 1981, and detached houses make up somewhat more than half the homes, while many others sit in apartment buildings near Beechmont Avenue and Five Mile Road. In those houses, soaring foyers and kitchens lit by whatever the builder grabbed are our usual starting point. Before any new light goes up, we take a fixture down, show you the box and price the job first.',
   commonIntro:
     'In Forestville, owners of houses from the Reagan and Clinton years call us most, along with landlords who have apartments to light.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Forestville',
-        body: 'Open floor plans need several lights, and each zone wants a different kind. Over the island and counters goes task light, frequently in the form of recessed lights. A great room looks its best layered, with a wide ambient wash and accent light on a fireplace, built-ins or art. Staircases and halls need enough light for each step. A finished basement or garage needs light that reaches the walls. Bedrooms and baths get fixtures to suit. We design the house as a whole so the rooms read as one place rather than a patchwork. If one light quits, try a replacement bulb and test its switch and breaker.',
+        body: 'Open floor plans need several lights, and each zone wants a different kind. Over the island and counters goes task light, frequently in the form of recessed lights, while a great room looks its best layered, with a wide ambient wash and accent light on a fireplace, built-ins or art. Staircases and halls need enough light for each step, and a finished basement or garage needs light that reaches the walls. Bedrooms and baths get fixtures to suit. We design the house as a whole so the rooms read as one place rather than a patchwork. Once it’s in, if one light quits, try a replacement bulb and test its switch and breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Forestville',
@@ -39,7 +39,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Forestville',
-        body: 'Plenty of fixtures the builders installed during the Reagan and Clinton years still carry dated, power-hungry bulbs. Switching to LED fixtures lowers the electricity drawn and lengthens the stretch between changes, a plus in a great room glowing every evening or a basement den. Up in a soaring foyer, where reaching the fixture is half the battle, rarer bulb swaps are welcome. We fit LED fixtures suited to each room.',
+        body: 'Plenty of fixtures the builders installed during the Reagan and Clinton years still carry dated, power-hungry bulbs. Switching to LED fixtures lowers the electricity drawn and lengthens the stretch between changes, which pays off in a great room glowing every evening or a basement den. Up in a soaring foyer, where reaching the fixture is half the battle, rarer bulb swaps are especially welcome. Since each room asks something different, we fit LED fixtures suited to each one.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Indoor Lighting',
@@ -52,7 +52,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'What lighting works best in open rooms and great rooms?',
-        a: 'Layers. A broad ambient light sets the base, accent light picks out a fireplace or built-ins, and task light covers the counters or a reading spot. Basements and garages need even light into the corners. We put it together as a custom layout that suits the style of each room.',
+        a: 'Layers. A broad ambient light sets the base, accent light picks out a fireplace or built-ins, and task light covers the counters or a reading spot. Not every room wants all three, and basements and garages mostly need even light reaching into the corners. We put it together as a custom layout that suits the style of each room.',
       },
       {
         q: 'Will the wiring in my house limit new lighting?',

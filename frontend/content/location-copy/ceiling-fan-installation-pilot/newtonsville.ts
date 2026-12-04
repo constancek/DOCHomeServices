@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Homes in Newtonsville and the rest of Wayne Township are almost all owner-occupied houses on their own ground, and Census figures date most to the 1960s through the 90s. Picture a ranch with flat ceilings, where a flush-mount fan sits right, and a bedroom box installed for a dome light, not a fan. Back porches and patios need a fan rated for weather. We test the box before anything else, tell you if a tightened mount stops the wobble, and lock in the price before the light comes down.',
+    'Homes in Newtonsville and the rest of Wayne Township are almost all owner-occupied houses on their own ground, and Census figures date most to the 1960s through the 90s. Picture a ranch with flat ceilings, where a flush-mount fan sits right, a bedroom box installed for a dome light rather than a fan, and a back porch or patio where only a weather-rated fan will hold up. We test the box before anything else, tell you if a tightened mount stops the wobble, and lock in the price before the light comes down.',
   commonIntro:
     'Most fan work we see around Newtonsville is in ranch houses, along with the porches built onto them.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const newtonsville: LocationServiceCopy = {
     },
     {
       q: 'Can a fan still go in a living room with no ceiling light in Newtonsville?',
-      a: 'Yes, with more work than a swap. In a one-story ranch, the attic often gives us a clear path, so we run new wiring from a nearby circuit, set a fan-rated box and add a wall switch. You see the full price before we cut the ceiling.',
+      a: 'Yes, with more work than a swap, since there’s no box or switch to start from. In a one-story ranch, the attic often gives us a clear path, so we run new wiring from a nearby circuit, set a fan-rated box and add a wall switch. You see the full price before we cut the ceiling.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Newtonsville',
-        body: 'Let the room pick the fan. Ranch bedrooms are rarely large, so a fan with shorter blades fits better, and an open family room needs a longer sweep to reach its corners. Flat ceilings of standard height take a hugger mount, while a sunroom or addition with a sloped roof will need a down rod. On a covered porch or patio, anything less than a weather-rated fan wears out quickly. One fixture lighting a whole room means a fan with a light kit is worth it. Better airflow ratings push more air.',
+        body: 'Let the room pick the fan. Ranch bedrooms are rarely large, so a fan with shorter blades fits better, while an open family room needs a longer sweep to reach its corners. Flat ceilings of standard height take a hugger mount, and a sunroom or addition with a sloped roof will need a down rod. Outside the room the bar goes up again, because on a covered porch or patio anything less than a weather-rated fan wears out quickly. Where one fixture lights a whole room, a fan with a light kit is worth it, and in a room that needs more moving air, a better airflow rating pushes more of it.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Newtonsville',
-        body: 'Plenty of fan trouble here needs no electrician. Work a screwdriver around the blade screws and the bracket, then clip the balancing weight until the shake fades. Put a fresh battery in a dead remote, check that the pull chain isn’t parked on off and the wall switch is up, and move the direction slider each spring and fall. Hand it to us when the box was never rated for a fan, when the job needs new wire or a switch, when the ceiling slopes, or when the motor hums, gets hot or makes the lights flicker. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'Plenty of fan trouble here needs no electrician. Work a screwdriver around the blade screws and the bracket, then clip the balancing weight until the shake fades. Put a fresh battery in a dead remote, check that the pull chain isn’t parked on off and the wall switch is up, and move the direction slider each spring and fall. Hand it to us when the box was never rated for a fan, when the job needs new wire or a switch, when the ceiling slopes, or when the motor hums, gets hot or makes the lights flicker. If the ceiling needs more than a fan, we do Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Newtonsville',

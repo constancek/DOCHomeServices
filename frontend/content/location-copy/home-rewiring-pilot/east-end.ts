@@ -12,7 +12,7 @@ export const eastEnd: LocationServiceCopy = {
     },
     {
       q: 'Who pays to rewire a rented rowhouse in the East End?',
-      a: 'The owner. Put the problem in a dated note to your landlord and save a copy. Ohio’s landlord statute, ORC 5321.04 (A)(4), makes owners keep the electrical fixtures they supply safe and in working order. Leases are between the two of you; our part is the wiring, once the owner books it.',
+      a: 'The owner. Ohio’s landlord statute, ORC 5321.04 (A)(4), makes owners keep the electrical fixtures they supply safe and in working order, so your part as the tenant is to put the problem in a dated note to your landlord and save a copy. The lease is between the two of you; our part is the wiring, once the owner books it.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in the East End',
-        body: 'Our meter readings decide how much comes out, not the age on the county record. Maybe the trouble is three failing runs, a dead back bedroom or a kitchen that wants dedicated lines for the microwave and dishwasher, and we price just that. When original cable fills the walls, or knob-and-tube keeps surfacing room after room, you also get a figure for the whole house, with breakers replaced, loads spread evenly and a bigger panel only if the current one runs out of space. Before you phone, push the reset on any GFCI, since one tripped unit can darken others.',
+        body: 'Our meter readings decide how much comes out, not the age on the county record. Maybe the trouble is three failing runs, a dead back bedroom or a kitchen that wants dedicated lines for the microwave and dishwasher, and we price just that. When original cable fills the walls, or knob-and-tube keeps surfacing room after room, you also get a figure for the whole house, with breakers replaced, loads spread evenly and a bigger panel only if the current one runs out of space. A dead room is not always failed wiring, though, so before you phone, push the reset on any GFCI, since one tripped unit can darken others.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in the East End',

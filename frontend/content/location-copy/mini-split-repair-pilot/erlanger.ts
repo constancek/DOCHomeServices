@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'A typical repair in Erlanger is in a house from the 1950s through the 1970s, the decades that produced 48.5% of homes here by Census count. Those houses were ducted for one furnace, so the mini-split usually went in later for a finished basement, a family-room addition or a garage turned into a bedroom. The city also has close to a thousand apartments in mid-size buildings, where the call belongs to the landlord. We pin down what failed and put a price in front of you first.',
+    'A typical repair in Erlanger is in a house from the 1950s through the 1970s, the decades that produced 48.5% of homes here by Census count. Those houses were ducted for one furnace, so the mini-split usually went in later for a finished basement, a family-room addition or a garage turned into a bedroom. The city also has close to a thousand apartments in mid-size buildings, where the call belongs to the landlord. Whichever kind of building it is, we pin down what failed and put a price in front of you first.',
   emergencyParagraph:
-    'July highs at the airport average 86F, per National Weather Service normals, and a converted garage or basement bedroom with a stopped head gets stuffy fast. Older parents, small children and anyone with a breathing condition suffer first. Should water run from a head onto carpet, flip its breaker off. Same-day service covers most calls, weekends too.',
+    'July highs at the airport average 86F, per National Weather Service normals, and a converted garage or basement bedroom with a stopped head gets stuffy fast, hardest on older parents, small children and anyone with a breathing condition. Should water run from a head onto carpet, flip its breaker off until we get there. Same-day service covers most calls, weekends too.',
   commonIntro:
     'Mid-century houses with a later add-on room make up most of our ductless work here. These are the four faults we fix most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Do a quick round before booking. Swap the remote’s batteries and confirm the screen shows a cooling, heating or dry mode rather than the fan icon. Walk to the electrical panel for any tripped breaker, then outside to the disconnect beside the condenser. Under the head’s hinged front you’ll find filters that rinse clean, and they must be dry before going back in. Pull weeds or mulch away from the outdoor unit. If you’ve had an outage, power it down at the breaker a short time and back up. Working again means no visit. A dripping head, iced copper, grinding or a recurring code means one.',
+        body: 'Do a quick round before booking. Swap the remote’s batteries and confirm the screen shows a cooling, heating or dry mode rather than the fan icon. Walk to the electrical panel for any tripped breaker, then outside to the disconnect beside the condenser. Under the head’s hinged front you’ll find filters that rinse clean, and they must be dry before going back in. Pull weeds or mulch away from the outdoor unit. If you’ve had an outage, power it down at the breaker a short time and back up. When the system runs normally after that round, there’s no visit needed, but a dripping head, iced copper, grinding or a recurring code means it’s time to book one.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Erlanger',
@@ -38,11 +38,11 @@ export const erlanger: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Our crews work in basements, converted garages and additions here every summer. Each technician is licensed, insured and drug-tested, the price is flat and agreed first, and our guarantee means we make it right or you don’t pay.',
+      'Our crews work on mini splits in basements, converted garages and additions here every summer, and each technician who comes out is licensed, insured and drug-tested. The price is flat and agreed first, and our guarantee means we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much should a mini-split repair cost in Erlanger?',
-        a: 'Expect a quote after diagnosis, not before. We read the error code and test the part, then price it. Clearing a drain is the low end, and a board or a fan motor costs more. A head in a finished basement ceiling is slower to reach. There are no overtime fees.',
+        a: 'Expect a quote after diagnosis, not before, because we read the error code and test the part before we price it. Clearing a drain is the low end, and a board or a fan motor costs more. Access counts too, since a head in a finished basement ceiling is slower to reach. There are no overtime fees.',
       },
       {
         q: 'Should I repair or replace my mini-split in Erlanger?',
@@ -50,7 +50,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'Why is my mini-split leaking water or blowing warm air?',
-        a: 'In a basement, a condensate pump that has quit is a common cause of water, alongside a clogged drain line or a dirty filter freezing the coil. Warm air can be a mode or filter issue, or a leak or failed part we need to find. Ice on the lines means switch it off.',
+        a: 'Water usually comes from a clogged drain line, a dirty filter freezing the coil or, in a basement, a condensate pump that has quit. Warm air has its own list: it can be a mode or filter issue, or a leak or failed part we need to find. If you see ice on the lines, switch the unit off.',
       },
     ],
   },

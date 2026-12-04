@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'In Cherry Grove the water heater we replace is nearly always in a 1960s or 1970s house. Census figures show 78.1% of homes here went up between 1960 and 1979, almost all of them detached, so most jobs are a basement or utility-room swap with shutoff valves and connections that are decades old. Plenty of houses here heat with electricity and plenty with gas, so we check which yours uses before quoting. If a repair would keep the tank going, we’ll tell you.',
+    'In Cherry Grove, the water heater we replace is nearly always in a 1960s or 1970s house. Census figures show 78.1% of homes here went up between 1960 and 1979, almost all of them detached, so most jobs are a basement or utility-room swap where the shutoff valves and connections are decades old. Houses here run on electricity and on gas in good numbers alike, so we confirm your fuel before quoting. When a repair would keep the tank going, you’ll hear that from us.',
   emergencyParagraph:
-    'Leaking tank: turn its cold-water valve off on top, then the gas or breaker. Gas smell: walk out, leave switches and pilot be, and call the gas company from the street. Carbon monoxide alarm: clear the house. Babies, older parents and anyone ill feel lost hot water first. Most tanks are swapped that day, weekends too.',
+    'With a leaking tank, shut its cold-water valve on top, then the gas or breaker. Smell gas, and you walk out, leaving switches and the pilot be, to call the gas company from the street. A carbon monoxide alarm means clearing the house. Babies, older parents and anyone ill feel lost hot water first, and most tanks get swapped that day, weekends too.',
   commonIntro:
     'Most homes in Cherry Grove went up in the same twenty years, and these are the signs their heaters give us:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Cherry Grove',
-        body: 'The cost of a new water heater in Cherry Grove can go on a financing plan. Credit decisions are instant once approved, and there’s nothing to pay for settling up early. Since you sign off on the flat price before work begins, the new tank can go in today rather than after you’ve saved for it. Ask the technician when the quote is ready.',
+        body: 'A financing plan can cover the cost of a new water heater in Cherry Grove. Approval brings an instant credit decision, and settling up early costs nothing. Since you sign off on the flat price before work begins, the new tank can go in today instead of after you’ve saved for it. The technician can go over it once the quote is ready.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Water Heater Installation',
     whyParagraph:
-      'Houses from the 1960s and 1970s line most streets in Cherry Grove, and their water heaters are familiar work for us. Licensed, insured technicians, a fixed price first, and we make it right, or you don’t pay.',
+      'Houses from the 1960s and 1970s line most streets in Cherry Grove, and their water heaters are familiar work for us. We send licensed, insured technicians, agree a fixed price first, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does it cost to install a new water heater in Cherry Grove?',
@@ -50,7 +50,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Should I repair the water heater in my house in Cherry Grove or replace it?',
-        a: 'A heater that’s still fairly young with one dead part gets repaired. If the tank body is weeping, the hot water runs brown, the repair bills keep stacking, or the house now needs more hot water than the tank holds, it’s time for a new one. Two prices, your choice.',
+        a: 'A fairly young heater with one dead part gets repaired. A weeping tank body, brown hot water, repair bills that keep stacking, or a house that now needs more hot water than the tank holds all point to a new one. You see two prices and make the choice.',
       },
       {
         q: 'How do I know what size water heater my house in Cherry Grove needs?',

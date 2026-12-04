@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'In Ludlow, the pipe work follows the age of the river town’s houses, and most are old. Census figures put six in ten homes at 1939 or earlier, so iron drains and threaded steel water pipe from before the war turn up often, and rust-choked steel is a common reason a second-floor shower runs weak. About one home in six is attached, so a leak can cross a shared wall into the neighbor’s side. A quarter of households rent. You agree a written flat price before any wall is opened.',
   emergencyParagraph:
-    'Water from a burst line keeps spreading through walls and floors until the main is turned off. Mold then settles into soaked framing, hardest on anyone with asthma. NOAA’s January normal low near 23°F can freeze a line along an exterior wall. A burst pipe in Ludlow usually gets a plumber that same day, weekends too.',
+    'Water from a burst line keeps spreading through walls and floors until the main is turned off, and the mold that settles into soaked framing afterward is hardest on anyone with asthma. In winter the cold itself is the threat, since NOAA’s January normal low near 23°F can freeze a line along an exterior wall. A burst pipe in Ludlow usually gets a plumber that same day, weekends too.',
   commonIntro:
     'In the pre-war houses and newer builds along the river in Ludlow, damaged pipe usually shows up in one of these ways.',
   localFaqs: [

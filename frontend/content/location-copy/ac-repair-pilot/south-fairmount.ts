@@ -4,7 +4,7 @@ export const southFairmount: LocationServiceCopy = {
   localParagraph:
     'South Fairmount AC work splits between old detached houses and large apartment buildings. Census figures put 72.6% of homes at 1939 or earlier, so nearly every house is older than its cooling, and most central air here borrows the ducts and blower of a gas furnace. Most households rent, some in buildings of 50 or more units, so an owner or manager usually approves the repair while the tenant hears what we found. Each fault gets found and priced before repairs begin.',
   emergencyParagraph:
-    'Tenants high up in South Fairmount’s 50-plus-unit buildings can’t do much when cooling stops, and older residents there suffer first. The National Weather Service puts the typical Cincinnati year at 21 days of 90-degree heat. Whether it’s a house or an apartment, most South Fairmount no-cool calls are answered the day they arrive, weekends as well.',
+    'Tenants high up in the 50-plus-unit buildings of South Fairmount can’t do much when cooling stops, and older residents there suffer first, especially since the National Weather Service puts the typical Cincinnati year at 21 days of 90-degree heat. Whether it’s a house or an apartment, most no-cool calls in South Fairmount are answered the day they arrive, weekends as well.',
   commonIntro:
     'Most South Fairmount cooling runs through ducts built for a gas furnace, either in houses that predate 1940 or in large rental buildings. Faults we’re fixing over and over:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Pull the furnace filter first, since your AC draws air through that same filter, and a clogged one can freeze the coil solid. Then reset a tripped breaker, once. Cool air flowing again means no technician is needed. Renters, who make up most households here, should alert the landlord before booking anyone. Request service when the breaker drops a second time, frost appears on the outside copper, or a puddle forms beside the furnace. Our technician examines condenser, coil and blower, explains what went wrong and offers a flat figure for your approval. Afterward, register temperatures confirm the fix.',
+        body: 'Pull the furnace filter first, since your AC draws air through that same filter, and a clogged one can freeze the coil solid. Then reset a tripped breaker, once. Cool air flowing again means no technician is needed. Renters, who make up most households here, should alert the landlord before booking anyone. Request service when the breaker drops a second time, frost appears on the outside copper, or a puddle forms beside the furnace. On that visit our technician examines the condenser, coil and blower, explains what went wrong and offers a flat figure for your approval, then reads register temperatures afterward to confirm the fix.',
       },
       {
         title: 'Repair or Replace Your AC in South Fairmount?',
-        body: 'Most South Fairmount houses went up before 1940 and are older than their cooling, so the condenser’s nameplate is the date that counts. Below roughly 12 years old with one failed component, fix it. Older, with a dead compressor or a leaking coil, replacement usually wins out. If the furnace is equally old, quoting both together can spare you a second install later. Any new system needs a mechanical permit from the city. Neglect costs money before outright failure, too: dirt on the coil or a low charge stretches each run, and Duke Energy Ohio meters every extra minute.',
+        body: 'Most houses in South Fairmount went up before 1940 and are older than their cooling, so the condenser’s nameplate is the date that counts. Below roughly 12 years old with one failed component, fix it. Older, with a dead compressor or a leaking coil, replacement usually wins out, and if the furnace is equally old, quoting both together can spare you a second install later. Any new system needs a mechanical permit from the city. Neglect costs money before outright failure, too, because dirt on the coil or a low charge stretches each run, and Duke Energy Ohio meters every extra minute.',
       },
     ],
     whyTitle: 'Why South Fairmount Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'Is my older South Fairmount AC worth repairing?',
-        a: 'Under a dozen years old with one broken part, yes. Older and missing a working compressor, usually not. Because most homes here heat with gas, we also check the furnace’s age, since swapping both at once is sometimes the smarter plan for an older South Fairmount house.',
+        a: 'Under a dozen years old with one broken part, yes, it\'s worth fixing. Older and missing a working compressor, usually not. Because most homes here heat with gas, we also check the furnace’s age, since swapping both at once is sometimes the smarter plan for an older house in South Fairmount.',
       },
       {
         q: 'Why is my South Fairmount AC blowing warm air?',

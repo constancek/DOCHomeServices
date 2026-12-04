@@ -31,11 +31,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Bellevue',
-        body: 'A single socket in the middle of an alley garage leaves the walls and rear corners gray, and you stand in its way at the bench. Instead we space several fixtures over the ceiling so the car, the shelves and the bench each pick up light from two directions. That pays off around saws and chisels, and at the alley door threshold, where a raised sill is easy to catch in poor light. For rentals, the landlord signs off on the plan and books it. Expect a few hours for most installs.',
+        body: 'A single socket in the middle of an alley garage leaves the walls and rear corners gray, and you stand in its way at the bench. Instead we space several fixtures over the ceiling so the car, the shelves and the bench each pick up light from two directions. That pays off around saws and chisels, and at the alley door threshold, where a raised sill is easy to catch in poor light. For rentals, the landlord signs off on the plan and books it, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Bellevue',
-        body: 'A weather-rated lamp with a motion sensor above the alley door, and another along the walk, make the walk in safer after dark. In the Fairfield Avenue and Taylor’s Daughters districts, we check with the city first before touching a street-facing fixture. When the garage rides on one overloaded old circuit, a fresh one is added at a price you see first. Campbell County takes electrical permit applications for Bellevue, and we handle them.',
+        body: 'A weather-rated lamp with a motion sensor above the alley door, and another along the walk, make the walk in safer after dark. In the Fairfield Avenue and Taylor’s Daughters districts, a street-facing fixture needs more care, and we check with the city first before touching one. Inside, when the garage rides on one overloaded old circuit, a fresh one is added at a price you see first. Campbell County takes electrical permit applications for Bellevue, and we handle them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bellevue Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What garage lights suit a prewar house in Bellevue?',
-        a: 'Cold-rated LED shop fixtures in a neutral white that lights a bench without a blue cast. Alley grit and sawdust collect on the lens, so wipe it when it dulls. An integrated LED fixture has no bulb, and the entire unit is replaced when it eventually fails.',
+        a: 'Cold-rated LED shop fixtures in a neutral white suit them best, since that light covers a bench without a blue cast. Alley grit and sawdust collect on the lens, so wipe it when it dulls. An integrated LED fixture has no bulb, which means the entire unit is replaced when it eventually fails.',
       },
     ],
   },

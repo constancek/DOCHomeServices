@@ -27,15 +27,15 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in New Miami',
-        body: 'Most houses in this village still carry lighting planned in the incandescent days, when bulbs turned the bulk of their power into heat. LED skips that. Current flowing through a semiconductor produces light directly, so the lamp draws less, stays cool enough to touch and lasts much longer between changes. On the visit we study each room’s layout and what happens there, pick fixtures and positions, plan safe connections, then install recessed lights, strip lighting or new fixtures. Brightness is tested and the work checked against code before we go. If a light dies, a spare bulb plus a glance at switch and breaker comes first.',
+        body: 'Most houses in this village still carry lighting planned in the incandescent days, when bulbs turned the bulk of their power into heat. LED skips that. Current flowing through a semiconductor produces light directly, so the lamp draws less, stays cool enough to touch and lasts much longer between changes. On the visit we study each room’s layout and what happens there, pick fixtures and positions, plan safe connections, then install recessed lights, strip lighting or new fixtures. Brightness is tested and the work checked against code before we go. If one of the new lights dies later, try a spare bulb and glance at the switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in New Miami',
-        body: 'Old dimmers in these mill-era houses were sized to tame big incandescent loads, so a handful of LEDs makes them crackle or flutter. Replacing one with a dimmer rated for LED takes little time and hides no mystery. Houses dating from 1940 to 1960 may want more. Fixture boxes, switches or an old run of wire can need updating, a basement or garage filled with new lights may earn a separate circuit, and cabinet strips and recessed housings both mean fresh wiring. Every connection meets current code, and we pull the permit where one is needed. You approve the wiring quote before work starts.',
+        body: 'Old dimmers in these mill-era houses were sized to tame big incandescent loads, so a handful of LEDs makes them crackle or flutter. Replacing one with a dimmer rated for LED takes little time and hides no mystery. Houses dating from 1940 to 1960 may want more than a dimmer swap, though: fixture boxes, switches or an old run of wire can need updating, a basement or garage filled with new lights may earn a separate circuit, and cabinet strips and recessed housings both mean fresh wiring. Every connection meets current code, we pull the permit where one is needed, and you approve the wiring quote before work starts.',
       },
       {
         title: 'LED Color Temperature by Room in New Miami',
-        body: 'Garages, basement benches and workshops do well with cool 4000K or above, which shows a scratch on a blade or a nick in a board. Kitchens want crisp, bright light, and a high-CRI lamp keeps dinner from looking dull. Bedrooms and living rooms are better warm, because cool light there feels like a break room. A dimmer helps in the front room and above the kitchen table.',
+        body: 'Garages, basement benches and workshops do well with cool 4000K or above, which shows a scratch on a blade or a nick in a board. Kitchens want crisp, bright light, and a high-CRI lamp keeps dinner from looking dull. Bedrooms and living rooms are better warm, because cool light there feels like a break room, and a dimmer in the front room and above the kitchen table lets the same lamps go from bright for tasks to soft in the evening.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const newMiami: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in New Miami?',
-        a: 'LED hardware sells for little, so what you pay covers labour and copper. Cutting in recessed cans, feeding cabinet strips, running a cellar circuit or trading out dimmers pushes the number up. One flat figure arrives before work, set by the light count, how stubborn the old house proves and the style chosen. Qualifying homeowners may finance.',
+        a: 'LED hardware sells for little, so what you pay covers labor and copper, and the jobs that need more of both push the number up: cutting in recessed cans, feeding cabinet strips, running a cellar circuit or trading out dimmers. One flat figure arrives before work, set by the light count, how stubborn the old house proves and the style chosen, and qualifying homeowners may finance.',
       },
       {
         q: 'Why are my new LED bulbs flickering on the dimmer?',

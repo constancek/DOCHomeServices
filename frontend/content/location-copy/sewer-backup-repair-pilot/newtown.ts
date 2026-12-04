@@ -33,7 +33,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Newtown',
-        body: 'Our plumber slides a camera in through the cleanout and puts the picture on a screen for you. Cutting cables handle roots and packed debris, while jetters handle grease and silt, so footage decides which leaves the truck. Next, the camera travels through again, making sure pipe past the clog is intact. A failed pipe earns a written flat-rate price before excavation begins. Solid pipe frequently takes a liner; caved or separated stretches get replaced. We show which side of the boundary holds the fault and keep the recording for you.',
+        body: 'Our plumber slides a camera in through the cleanout and puts the picture on a screen for you, and that footage decides which tool leaves the truck: cutting cables for roots and packed debris, jetters for grease and silt. Once the line is clear, the camera travels through again to make sure the pipe past the clog is intact. If the pipe has failed, its condition sets the fix. Solid pipe frequently takes a liner, while caved or separated stretches get replaced, and a written flat-rate price comes before excavation begins. We show which side of the boundary holds the fault and keep the recording for you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Newtown',
@@ -46,7 +46,7 @@ export const newtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is surfacing right now in Newtown, so what should I do?',
-        a: 'Keep everybody, particularly children and pets, clear of that filthy water. Shut off every tap and appliance so nothing adds to it, and close the main valve if sewage keeps climbing and the valve is easy to reach, then phone us. Soaked carpet, drywall or subfloor must be torn out.',
+        a: 'Keep everybody, particularly children and pets, clear of that filthy water. Shut off every tap and appliance so nothing adds to it, and close the main valve if sewage keeps climbing and the valve is easy to reach, then phone us. Once the water is gone, any carpet, drywall or subfloor it soaked must be torn out rather than dried and kept.',
       },
       {
         q: 'What should I budget for sewer backup repair in Newtown?',
@@ -54,7 +54,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'Would sewer repair in Newtown mean trenching across my lawn?',
-        a: 'Frequently it wouldn’t. Structurally solid pipe can usually be relined, and digging stays limited to stretches that caved or separated. You hear which applies once the camera inspection is done, and we pull permits wherever code demands them.',
+        a: 'Frequently it wouldn’t. Pipe that is still structurally solid can usually be relined from the inside, so digging stays limited to the stretches that caved in or separated. Which of those applies to your line becomes clear once the camera inspection is done, and we pull permits wherever code demands them.',
       },
     ],
   },

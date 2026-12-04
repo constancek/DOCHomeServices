@@ -27,11 +27,11 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Millvale',
-        body: 'Each LED fixture spares a landlord return trips, outlasting incandescent bulbs many times over while giving more light for less current, and it stays cool beside stored boxes. Ceiling-mounted units, shop-style lights and a utility light over any work or storage corner are the usual mix. A garage without heat must still light on cold mornings, and the January low at CVG averages close to 23°F in NOAA’s 1991 to 2020 normals. When a light dies, put in a new bulb, flip the switch, check the breaker and press reset on any tripped GFCI outlet. We then study layout and wiring, mount and test.',
+        body: 'Each LED fixture spares a landlord return trips, since it outlasts incandescent bulbs many times over while giving more light for less current, and it stays cool beside stored boxes. Ceiling-mounted units, shop-style lights and a utility light over any work or storage corner are the usual mix. Those fixtures also have to start reliably in a garage without heat, where the January low at CVG averages close to 23°F in NOAA’s 1991 to 2020 normals. When a light dies, put in a new bulb, flip the switch, check the breaker and press reset on any tripped GFCI outlet. For new lighting, we study the layout and wiring first, then mount and test each fixture.',
       },
       {
         title: 'Garage Lighting Layouts in Millvale',
-        body: 'A single center fixture lights the roof of the car and leaves the rest to guesswork. Spaced fixtures carry light to the shelving, the bench and the door into the house, and it removes the dim strip along the walls where boxes pile up and ankles turn. For a rental, that means a tenant can find the trash cans and the mower without a phone light. Owners who use the garage for projects get light in front of them. Count on a few hours for the typical job, set by the number of fixtures and how much wire runs.',
+        body: 'A single center fixture lights the roof of the car and leaves the rest to guesswork. Spaced fixtures carry light to the shelving, the bench and the door into the house, and they remove the dim strip along the walls where boxes pile up and ankles turn. For a rental, that means a tenant can find the trash cans and the mower without a phone light, while owners who use the garage for projects get light in front of them instead of behind. Count on a few hours for the typical job, with the exact time set by the number of fixtures and how much wire runs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Millvale',
@@ -52,7 +52,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Which garage light fixtures should a landlord choose in Millvale?',
-        a: 'Cold-rated LED shop fixtures around 4000K, a clean neutral white. Upkeep is a wipe of the lens when dust builds, and since an integrated fixture has no bulb, the entire unit gets replaced the day it finally fails.',
+        a: 'Cold-rated LED shop fixtures around 4000K, a clean neutral white, are the ones to pick. Upkeep is just a wipe of the lens when dust builds. An integrated fixture has no bulb to change, so the day it finally fails, the entire unit gets replaced.',
       },
     ],
   },

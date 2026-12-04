@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Mulberry is a young place by plumbing standards, so leaks we trace usually begin at a fitting, a shutoff or a flexible supply hose, seldom at rusted pipe. Census figures set the median construction year at 1988, and close to three units in four arrived in 1980 or after. Some four in ten units sit in buildings of five or more apartments, where one unit’s drip soon stains the ceiling beneath it. Renters should alert management. Our plumber shows the cause and a written flat price before any cutting.',
+    'Mulberry is a young place by plumbing standards, so leaks we trace usually begin at a fitting, a shutoff or a flexible supply hose, seldom at rusted pipe. Census figures set the median construction year at 1988, and close to three units in four arrived in 1980 or after. Some four in ten units sit in buildings of five or more apartments, where one unit’s drip soon stains the ceiling beneath it, so a renter who spots water should alert management before the damage spreads downstairs. Whoever books the visit, our plumber shows the cause and a written flat price before any cutting.',
   emergencyParagraph:
-    'Inside a stacked apartment building, one ruptured supply hose can drench every unit below it until somebody closes the main. Lingering damp breeds mold, roughest on residents with asthma. Cincinnati’s January lows average close to 23°F, cold enough to crack a line tucked into an exterior wall. Our plumbers reach most bursts around Mulberry that same day, weekends too.',
+    'Inside a stacked apartment building, one ruptured supply hose can drench every unit below it until somebody closes the main. The damp that lingers afterward breeds mold, roughest on residents with asthma. Many of these lines give out in winter: Cincinnati’s January lows average close to 23°F, cold enough to crack a line tucked into an exterior wall. Our plumbers reach most bursts around Mulberry that same day, weekends too.',
   commonIntro:
     'In the newer apartments and houses in Mulberry, these four signs usually point to a pipe that’s failing.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mulberry: LocationServiceCopy = {
     },
     {
       q: 'Why would a pipe leak in a house built in the 1990s in Mulberry?',
-      a: 'Usually the pipe isn’t the problem. A connection is. A shutoff valve wears out, a compression fitting loosens, or a flexible supply line under a sink ages and starts to drip. A pipe in an outside wall can also freeze. We replace the failed part and test it before we leave.',
+      a: 'Usually the pipe isn’t the problem; a connection is. A shutoff valve wears out, a compression fitting loosens, or a flexible supply line under a sink ages and starts to drip. The one pipe worth suspecting is a run in an outside wall, which can freeze. Whichever part failed, we replace it and test it before we leave.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mulberry',
-        body: 'In housing this new, the pipe itself usually holds up. Leaks start at the connections, where a fitting loosens, a valve stops sealing or a flexible supply line under a sink wears out. Pipe running through an outside wall can freeze and split. The smaller group of older houses here, from before 1960, can carry galvanized supply pipe, which corrodes from the inside. Drain lines clog and crack sooner when chemical cleaners go down them. The repair depends on the cause, so we pin it down first.',
+        body: 'In housing this new, the pipe itself usually holds up, and leaks start at the connections instead, where a fitting loosens, a valve stops sealing or a flexible supply line under a sink wears out. Pipe running through an outside wall can also freeze and split. The smaller group of older houses here, from before 1960, is a different case, since they can carry galvanized supply pipe that corrodes from the inside. On the drain side, lines clog and crack sooner when chemical cleaners go down them. The repair depends on which of these it is, so we pin the cause down first.',
       },
       {
         title: 'Pipe Repair or Replacement in Mulberry',

@@ -39,7 +39,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Covington',
-        body: 'Paying over time is possible on any ductless job in Covington. Credit is approved or declined instantly, and you won’t pay a penalty for settling early. Your price is fixed and approved before work begins, so the loan equals the quote. An owner fitting heads into each floor of a converted house, or into a few rentals spread around the city, can carry the full project on one plan.',
+        body: 'Paying over time is possible on any ductless job in Covington. Credit is approved or declined instantly, and you won’t pay a penalty for settling early. Because your price is fixed and approved before work begins, the loan equals the quote. The same plan stretches to bigger projects: an owner fitting heads into each floor of a converted house, or into a few rentals spread around the city, can carry the full project on one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Mini-Split Installation',

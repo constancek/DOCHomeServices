@@ -39,7 +39,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Miamitown',
-        body: 'Riverside wiring in Whitewater Township gets soaked, snowed on and frozen on close to 100 nights each year, going by NOAA normals. So every run here is outdoor-rated, every splice gasketed, every circuit GFCI-guarded, and big loads get a breaker apiece. Trenching and indoor switches show up on the quote first. Inspection Bureau, Inc. (IBI) handles electrical permits for unincorporated Hamilton County, and we take care of that paperwork wherever a permit is needed.',
+        body: 'Riverside wiring in Whitewater Township gets soaked, snowed on and frozen on close to 100 nights each year, going by NOAA normals. So every run here is outdoor-rated, every splice gasketed, every circuit GFCI-guarded, and big loads get a breaker apiece. Any trenching or indoor switches the job needs show up on the quote before work starts. Inspection Bureau, Inc. (IBI) handles electrical permits for unincorporated Hamilton County, and we take care of that paperwork wherever a permit is needed.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Miamitown Choose Us for Outdoor Lighting',

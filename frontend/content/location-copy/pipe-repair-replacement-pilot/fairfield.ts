@@ -10,7 +10,7 @@ export const fairfield: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Water is dripping into my rented apartment in Fairfield, so who arranges the plumber?',
-      a: 'Notify the landlord or the leasing office in writing straight away, and shut the valve under the fixture if you can reach it. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. Leases aren’t our department, and the owner books the repair.',
+      a: 'Your landlord arranges the plumber, so notify them or the leasing office in writing straight away, and shut the valve under the fixture if you can reach it to slow the drip. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they supply in good and safe working order, which puts the repair on the owner. Leases aren’t our department, so the booking comes from them.',
     },
     {
       q: 'In Fairfield, why would the outdoor faucet on my house leak inside the wall?',

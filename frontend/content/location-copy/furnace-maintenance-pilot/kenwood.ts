@@ -27,15 +27,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Kenwood',
-        body: 'Condo closet or house basement, every furnace in Kenwood gets the same checklist, and only the access changes. The dirty filter is pulled and replaced. We look at the blower motor and clean the wheel. Thermostat and controls are tested, loose connections tightened, and the safety controls proven in turn: limit switch, flame sensor, pressure switch. We then watch the igniter bring up the burners, read the flame and search the heat exchanger for cracks. Older streets get extra time where the vent pipe enters the chimney. One full heating cycle ends it, and repairs wait for a price and your yes.',
+        body: 'Condo closet or house basement, every furnace in Kenwood gets the same checklist, and only the access changes. The dirty filter is pulled and replaced. We look at the blower motor and clean the wheel, test the thermostat and controls, tighten loose connections, and prove the limit switch, flame sensor and pressure switch in turn. We then watch the igniter bring up the burners, read the flame and search the heat exchanger for cracks. On older streets, the spot where the vent pipe enters the chimney gets extra time. One full heating cycle ends it, and repairs wait for a price and your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Kenwood, the visit earns its place on a furnace without records, a condo or house you just closed on, or a furnace that has started short cycling, rattling or squealing. Add a scorched-dust smell that hangs on beyond the season’s first days. Landlords cut trips by booking every unit together. A furnace with a tune-up inside the last year that behaves doesn’t need one. A furnace giving no heat is a Furnace Repair call, and a cracked heat exchanger we’ve already shown you means saving toward a new one. Heat pump and boiler owners should book those services. Each fall, once, is our advice.',
+        body: 'In Kenwood, the visit earns its place on a furnace without records, a condo or house you just closed on, or a furnace that has started short cycling, rattling or squealing. A scorched-dust smell that hangs on beyond the season’s first days belongs on that list too. Landlords cut trips by booking every unit together. A furnace with a tune-up inside the last year that behaves doesn’t need one. A furnace giving no heat is a Furnace Repair call, and a cracked heat exchanger we’ve already shown you means saving toward a new one. Heat pump and boiler owners should book those services. Each fall, once, is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Kenwood',
-        body: 'Gas runs most furnaces in Kenwood. For those we check the burners, the igniter, the flame sensor and the gas connection, then the heat exchanger and the vent. Some condos and apartments have electric furnaces, which get their heating elements and sequencers metered, wiring checked and airflow confirmed. When electric heat in a unit is really a heat pump, we’ll tell you and book that service.',
+        body: 'Gas runs most furnaces in Kenwood. On those we check the burners, the igniter, the flame sensor and the gas connection before moving to the heat exchanger and the vent. Some condos and apartments have electric furnaces, and those get their heating elements and sequencers metered, wiring checked and airflow confirmed. When electric heat in a unit is really a heat pump, we’ll say so and book that service.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Book Furnace Maintenance With Us',
@@ -48,7 +48,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'When is the right time for a furnace tune-up in Kenwood?',
-        a: 'Early fall, once a year. Around October 25 is when the first freeze normally shows up, per the National Weather Service, so September or the opening weeks of October work best. A worn igniter or a grimy flame sensor then turns up before the heat has to run every night.',
+        a: 'Early fall, once a year. The National Weather Service puts the normal first freeze around October 25, so September or the opening weeks of October work best. A tune-up then catches a worn igniter or a grimy flame sensor before the heat has to run every night.',
       },
       {
         q: 'What furnace care can I do myself in Kenwood?',

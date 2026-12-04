@@ -29,16 +29,16 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start at the wall: the thermostat should be set to heat. A filter you can’t date needs swapping. Out at the panel, one breaker feeds the outdoor unit and another the furnace or air handler inside; if one is off, flip it on once. Shovel away snow that slid off the roof onto the outdoor unit. A puff of steam and a little frost come with defrost and are normal. With heat back, keep your money. We’re worth a call when ice sticks to the coil, emergency heat stays lit, the system won’t change modes, or the outdoor fan grinds. You agree to the price before we fix anything.',
+        body: 'Start at the wall and make sure the thermostat is set to heat, then swap any filter you can’t date. Out at the panel, one breaker feeds the outdoor unit and another the furnace or air handler inside; if one is off, flip it on once. Outside, shovel away any snow that slid off the roof onto the outdoor unit, and don’t worry about a puff of steam or a little frost, which come with defrost and are normal. If heat comes back after those checks, keep your money. We’re worth a call when ice sticks to the coil, emergency heat stays lit, the system won’t change modes, or the outdoor fan grinds, and you agree to the price before we fix anything.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Day Heights?',
-        body: 'The house’s age tells you little; the heat pump’s age and condition tell you more. Plenty of 1960s ranches in Day Heights carry a far younger outdoor unit, and when a capacitor, contactor or defrost board fails on one of those, we fix it. On an older unit, a dead compressor or a leak that comes back after every recharge is when you get a replacement price beside the repair price. If a gas or oil furnace backs up the heat pump, it can cover for a dead outdoor unit for weeks. A fuel bill climbing in ordinary weather is the clue.',
+        body: 'The house’s age tells you little; the heat pump’s age and condition tell you more. Plenty of 1960s ranches in Day Heights carry a far younger outdoor unit, and when a capacitor, contactor or defrost board fails on one of those, we fix it. On an older unit, a dead compressor or a leak that comes back after every recharge is when you get a replacement price beside the repair price. Homes with a gas or oil furnace backing up the heat pump should watch for a quieter kind of failure, because that furnace can cover for a dead outdoor unit for weeks without anyone noticing. A fuel bill climbing in ordinary weather is the clue.',
       },
     ],
     whyTitle: 'Why Day Heights Homeowners Call Us',
     whyParagraph:
-      'Day Heights is all single-family houses heated by gas, electricity and oil, and we repair the heat pumps found with each. Licensed and insured technicians, flat-rate prices you approve first, and a family business since 1993.',
+      'Day Heights is all single-family houses heated by gas, electricity and oil, and we repair the heat pumps found alongside each of them. The technicians doing that work are licensed and insured, the flat-rate prices are yours to approve first, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Day Heights?',
@@ -50,7 +50,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'Why does my Day Heights heat pump blow cool air in winter?',
-        a: 'Heat pump air is warm but mild, so it can feel cool next to gas or oil furnace heat, and that’s normal. Cold air with the outdoor unit iced over or not running is a fault. If you have a furnace as backup and it hasn’t come on, call us.',
+        a: 'Heat pump air is warm but mild, so it can feel cool next to gas or oil furnace heat, and that’s normal. A fault looks different: cold air while the outdoor unit is iced over or not running. Call us then, or if you have a furnace as backup and it hasn’t come on.',
       },
     ],
   },

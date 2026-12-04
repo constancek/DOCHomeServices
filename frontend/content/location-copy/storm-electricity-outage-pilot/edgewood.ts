@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'A storm in Edgewood often hands you two bills, one for whatever it wrecked at the meter or mast and one for the surge that went through the house. Census figures put most homes here in the 1960s and 1970s, nearly all of them single detached houses, so a limb dragging on the drop pulls on a mast or box the homeowner owns. Panels that old can hide surge damage behind a closed door. Photos come first, and you sign off on a price before any work.',
+    'A storm in Edgewood often hands you two bills, one for whatever it wrecked at the meter or mast and one for the surge that went through the house. Who pays the first one comes down to who owns the equipment. Census figures put most homes here in the 1960s and 1970s, nearly all of them single detached houses, so a limb dragging on the drop pulls on a mast or box the homeowner owns. The second bill is harder to spot, because panels that old can hide surge damage behind a closed door. Photos come first, and you sign off on a price before any work.',
   emergencyParagraph:
     'Power gone in Edgewood means the furnace or air conditioner quits, and the sump pump with it, sometimes while rain is still sheeting off the roof. A line lying in the grass belongs to 911 and Duke Energy Kentucky, so call them before us. Mornings after storms get crowded, yet we reach most houses that day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Edgewood',
-        body: 'Up and down your road the porch lights have come back, and yours hasn’t. Odds are the storm hit equipment you own. Here the split goes like this, with Duke Energy Kentucky keeping the poles, its service line and the meter, and you keeping everything from the meter box upward, mast and weatherhead included, along with the panel indoors. People rarely expect the box to be theirs. Line crews work back to the meter, then leave a damaged service dead. We photograph it, repair it, file the permit, book the inspection and pass the utility what it needs.',
+        body: 'Up and down your road the porch lights have come back, and yours hasn’t, which usually means the storm hit equipment you own rather than the utility’s. Here the split goes like this: Duke Energy Kentucky keeps the poles, its service line and the meter, and you keep everything from the meter box upward, mast and weatherhead included, along with the panel indoors. People rarely expect the box to be theirs, and it matters, because line crews work back to the meter and then leave a damaged service dead until the owner’s side is put right. We photograph the damage, repair it, file the permit, book the inspection and pass the utility what it needs.',
       },
       {
         title: 'Storm Safety Before the Repair in Edgewood',
-        body: 'Wires on the ground in your yard are live until the utility proves otherwise. Bring in the family and the pets, and if a branch is wrapped around one, it stays wrapped. Dial 911, then the utility. Your portable generator lives on the lawn or the drive, away from windows and doors, with each appliance plugged into the generator itself. Wired to the panel or a receptacle without a transfer switch, it can send current up the street wires and kill a lineworker on the pole. A main breaker that refuses to hold gets left off. Ring us about the mast or meter before the yard is tidied.',
+        body: 'Wires on the ground in your yard are live until the utility proves otherwise. Bring in the family and the pets, and if a branch is wrapped around one, it stays wrapped. Dial 911, then the utility. If you run a portable generator, it lives on the lawn or the drive, away from windows and doors, with each appliance plugged into the generator itself. Wired to the panel or a receptacle without a transfer switch, it can send current up the street wires and kill a lineworker on the pole. Indoors, a main breaker that refuses to hold gets left off, and you ring us about the mast or meter before the yard is tidied.',
       },
       {
         title: 'Surge Damage After a Storm in Edgewood',
@@ -46,15 +46,15 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is the power back on my street in Edgewood but not at my house?',
-        a: 'Duke Energy Kentucky looks after its side, which stops at the meter. A box swinging loose or a mast knocked out of true is yours, and crews won’t energise it. Your service comes back once a licensed electrician has rebuilt it and the inspector has signed the work off.',
+        a: 'Duke Energy Kentucky looks after its side, which stops at the meter. A box swinging loose or a mast knocked out of true is on your side, and crews won’t energize it in that state. Your service comes back once a licensed electrician has rebuilt it and the inspector has signed the work off.',
       },
       {
         q: 'What does my insurer need after storm damage in Edgewood?',
-        a: 'Adjusters usually want to see two things, pictures from before any repair and a bill split into its parts. Damage on your side of the meter is a question for your insurer, and the utility won’t pay toward it. We hand over the pictures and the itemised bill, and financing is open to qualifying homeowners.',
+        a: 'Adjusters usually want to see two things, pictures from before any repair and a bill split into its parts. Damage on your side of the meter is a question for your insurer, since the utility won’t pay toward it. We hand over the pictures and the itemized bill, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How soon can you get to a house in Edgewood after a storm?',
-        a: 'Ring before anyone starts dragging limbs to the curb. The morning after a storm, electricians and inspectors book up in the order calls arrive. Even so, we reach most houses that day, Saturdays and Sundays too, and the repair itself usually fits into a single working day.',
+        a: 'Ring before anyone starts dragging limbs to the curb, because the morning after a storm, electricians and inspectors book up in the order calls arrive. Even with that rush, we reach most houses in Edgewood that day, Saturdays and Sundays too, and the repair itself usually fits into a single working day once we’re there.',
       },
     ],
   },

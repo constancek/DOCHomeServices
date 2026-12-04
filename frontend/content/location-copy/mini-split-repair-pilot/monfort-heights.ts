@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Housing in Monfort Heights runs from mid-century houses to subdivisions finished after 2000, and Census figures show about four homes in five are owner-occupied. Gas heats most of them, so the mini-split we’re called to usually cools one space the ducts miss, such as a sunroom, a finished attic or a lower-level family room. Apartments, around one unit in six, have them too. Expect the condenser on a pad or a bracket at the side of the house. You hear what broke and the price before work begins.',
+    'Housing in Monfort Heights runs from mid-century houses to subdivisions finished after 2000, and Census figures show about four homes in five are owner-occupied. Gas heats most of them, so the mini-split we’re called to usually cools one space the ducts miss, such as a sunroom, a finished attic or a lower-level family room. Apartments, around one unit in six, have them too, though at a house you can expect the condenser on a pad or a bracket at the side. Either way, you hear what broke and the price before work begins.',
   emergencyParagraph:
     'Finished attics get hotter than the floors below in Monfort Heights, and the National Weather Service counts about 21 days a year at 90F or above. A dead head puts a grandparent, a newborn or someone with asthma at risk. If water comes through a ceiling or something smells burnt, kill the breaker. Most calls get same-day visits, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'In Monfort Heights, many of these calls get solved at the remote. Put in new batteries and look for the snowflake rather than the fan icon, since fan mode never cools. Check the breaker and the disconnect box outside. After a Duke Energy outage, hold the breaker off a short while, then switch it on so the board reboots cleanly. Pull the mesh screens from under the head’s lid, then rinse and air-dry them. Should warm air, drips, a musty odor, grinding or a recurring code survive all that, book us. We read the code, trace the fault, quote it, then run each head.',
+        body: 'In Monfort Heights, many of these calls get solved at the remote. Put in new batteries and look for the snowflake rather than the fan icon, since fan mode never cools. If the remote isn’t the problem, check the breaker and the disconnect box outside. After a Duke Energy outage, hold the breaker off a short while, then switch it on so the board reboots cleanly. Clogged screens are the other usual suspect, so pull the mesh screens from under the head’s lid, then rinse and air-dry them. Should warm air, drips, a musty odor, grinding or a recurring code survive all that, book us. We read the code, trace the fault, quote it, then run each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Monfort Heights',

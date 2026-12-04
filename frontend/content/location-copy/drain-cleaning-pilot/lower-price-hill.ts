@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Along State Avenue and West Eighth Street, most drain work in Lower Price Hill is inside doubles, attached rows and three- or four-flat buildings, where several households empty into one iron stack and a single tenant’s grease can flood the flat beneath. The typical building dates from 1938, and about two in three predate 1940. Better than four households in five rent, so we write for owners, landlords and tenants together, and renters should go to management first. Owners sign off on a fixed price before we begin.',
   emergencyParagraph:
-    'Sewage pushing up into a ground-floor tub or a cellar endangers babies, little kids and anyone with poor resistance to infection, and plaster and floorboards soak it up hour by hour. The Metropolitan Sewer District wants backups reported within 48 hours. Upstairs units should stop running water. Our plumbers clear most of these same-day, weekends too.',
+    'Sewage pushing up into a ground-floor tub or a cellar endangers babies, little kids and anyone with poor resistance to infection, and plaster and floorboards soak it up hour by hour. While it’s happening, upstairs units should stop running water so they don’t add to it, and the Metropolitan Sewer District wants backups reported within 48 hours. Our plumbers clear most of these same-day, weekends too.',
   commonIntro:
     'At the foot of the hill, where so many flats in Lower Price Hill sit stacked on one shared drain, trouble tends to surface in these forms.',
   localFaqs: [
@@ -18,7 +18,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Does hard water make old drains clog faster in Lower Price Hill?',
-      a: 'It adds to it. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale coats the inside of old iron, giving soap and hair a rough surface to snag on. Decades later the bore is tight. A jetter grinds that crust away where a cable can’t.',
+      a: 'It adds to it. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale coats the inside of old iron, giving soap and hair a rough surface to snag on. Decades of that leave the bore tight, and a jetter grinds the crust away where a cable can’t.',
     },
   ],
   overrides: {
@@ -58,7 +58,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Why does the same sink keep plugging in Lower Price Hill?',
-        a: 'Typically fat, hair, soap and food residue were only partly removed last time. In old pipe, roots or a broken, sagging section sometimes explain it. Looking with the camera tells which, before the owner pays for another trip.',
+        a: 'Typically because fat, hair, soap and food residue were only partly removed last time, so the clog rebuilds on what was left. In old pipe, roots or a broken, sagging section sometimes explain it instead. Looking with the camera tells which it is before the owner pays for another trip.',
       },
     ],
   },

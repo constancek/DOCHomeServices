@@ -46,7 +46,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer jobs attract the most needless excavation. Our licensed plumbers let you see the footage, name the side of the property line at fault, keep clearable pipe off the replacement bill and quote a flat price first.',
+      'Sewer jobs attract the most needless excavation, so our licensed plumbers work the other way round. They let you see the footage, name the side of the property line at fault, keep clearable pipe off the replacement bill and quote a flat price first.',
     sharedFaqs: [
       {
         q: 'Sewage is in my basement right now in Wyoming. What first?',

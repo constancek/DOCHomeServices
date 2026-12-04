@@ -4,17 +4,17 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Across the river from downtown, Newport keeps plumbers busy with old-house complaints, such as toilets that hiss between flushes, kitchen taps with worn seats and a second floor that gets a trickle while the first gets a gush. By the Census count, close to half the homes predate 1940 and more than half are rented, many in two-family houses and apartment blocks. Landlords and owners book the work, while tenants pass problems to whoever manages the building. Each job starts with the cause and a price you accept.',
   emergencyParagraph:
-    'Water from an overflowing toilet upstairs can come through the ceiling below before anyone notices, and the stain widens hour after hour. Older neighbors can slip on a wet hallway, so close the shutoff. When the weather turns below freezing, lines in exterior walls can crack. We fix most of these the same day, Saturday and Sunday included.',
+    'Water from an overflowing toilet upstairs can come through the ceiling below before anyone notices, and the stain widens hour after hour. The wet hallway is a hazard of its own, since older neighbors can slip on it, so close the shutoff as soon as you find the overflow. Freezing weather causes a different emergency, because when the weather turns below freezing, lines in exterior walls can crack. We fix most of these the same day, Saturday and Sunday included.',
   commonIntro:
     'Owners, landlords and tenants in Newport tend to notice one of these first:',
   localFaqs: [
     {
       q: 'Water is coming through my ceiling from the apartment above in Newport. What should I do?',
-      a: 'Get word to the landlord or building manager straight away, and knock upstairs if you can. Closing the valve that feeds that unit slows the spread. The owner books us, and we work out whether a toilet, a tub drain or a supply connection is dripping, then fix it.',
+      a: 'Get word to the landlord or building manager straight away, and knock upstairs if you can, since closing the valve that feeds that unit slows the spread. The owner then books us, and we work out whether a toilet, a tub drain or a supply connection is dripping before we fix it.',
     },
     {
       q: 'My older house in Newport gets a trickle upstairs. Why is the second floor so weak?',
-      a: 'A pre-war house often has lines that have closed up inside over the decades, or a valve left half open after some old repair. Rinse the screen on that faucet first if only one is weak. When the whole floor is starved, we follow the supply back until the choke point turns up.',
+      a: 'A pre-war house often has lines that have closed up inside over the decades, or a valve left half open after some old repair, and either one starves the top floor first. If only one faucet is weak, rinse its screen before anything else, since that points to a local clog rather than the pipes. When the whole floor is starved, we follow the supply back until the choke point turns up.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Newport',
-        body: 'In Newport, toilets and taps top the list. Houses of this age have had their fixtures changed once or twice, yet the valves inside the walls often stayed, and flappers, fill valves and faucet cartridges give up on schedule. Tub and shower trim fails the same way. Kitchen and bath drains slow down after years of tenants. In the apartment buildings, landlords between leases call us to connect washers and dishwashers. Parts ride on the van, so one stop handles most of it, and you get a plain account of what broke.',
+        body: 'In Newport, toilets and taps top the list. Houses of this age have had their fixtures changed once or twice, yet the valves inside the walls often stayed, and flappers, fill valves and faucet cartridges give up on schedule. Tub and shower trim fails the same way, and kitchen and bath drains slow down after years of tenants. Some calls aren’t repairs at all: in the apartment buildings, landlords between leases call us to connect washers and dishwashers. Parts ride on the van, so one stop handles most of it, and you get a plain account of what broke.',
       },
       {
         title: 'Plumbing Leak Repair in Newport',
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Newport',
-        body: 'A single faucet running thin usually has a clogged screen at the spout, and rinsing it sorts that out. If the whole house or building runs thin, look upstream to the line that supplies it. A sink that keeps backing up may have its trouble in the trap or further down. Knowing which keeps a landlord from paying twice, and a check between tenants catches small faults early.',
+        body: 'A single faucet running thin usually has a clogged screen at the spout, and rinsing it sorts that out. If the whole house or building runs thin, the cause sits upstream in the line that supplies it, and a sink that keeps backing up may have its trouble in the trap or further down. Telling those apart before work starts keeps a landlord from paying twice for one complaint, and a check between tenants catches small faults early.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'What decides the price of a plumbing repair in Newport?',
-        a: 'The house or building and what the repair takes. We find the cause, quote a single fixed figure and wait for your yes before starting. Landlords with several units can sign off one at a time, and Saturday work carries no overtime.',
+        a: 'It comes down to the house or building and what the repair takes. We find the cause first, then quote a single fixed figure and wait for your yes before starting. Landlords with several units can sign off one at a time, and Saturday work carries no overtime.',
       },
       {
         q: 'Can a leaking toilet in Newport be repaired, or does it need replacing?',

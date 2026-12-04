@@ -10,7 +10,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a new boiler vent need approval in historic Lawrenceburg?',
-      a: 'Lawrenceburg has a Historic Preservation Commission with its own review rules, but which properties it covers isn’t something we can confirm for you. Replacing a boiler in the basement isn’t exterior work. A new vent through an outside wall can be, so we check with the city before the vent changes.',
+      a: 'Lawrenceburg has a Historic Preservation Commission with its own review rules, but which properties it covers isn’t something we can confirm for you. Replacing a boiler in the basement isn’t exterior work, so that part stays outside the question. A new vent through an outside wall can be, so we check with the city before the vent changes.',
     },
     {
       q: 'I rent in Lawrenceburg and the radiators went cold. What should I do?',
@@ -29,11 +29,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In the older Lawrenceburg houses on radiators, a few checks can save a visit. Set the thermostat to heat above room temperature and see that the boiler switch is on. A radiator cool along its top edge is holding air, and a radiator key lets it out. Then refill a hot water system whose gauge has fallen. Warm rooms mean you can skip the visit. Phone us if pressure drops off again within days, the boiler base or a valve is wet, the pipes knock, or one zone won’t heat. Smell gas and you get out, touch no switches, and call the gas company or 911 from outside.',
+        body: 'In the older houses in Lawrenceburg that heat with radiators, a few checks can save a visit. Set the thermostat to heat above room temperature and see that the boiler switch is on. A radiator cool along its top edge is holding air, and a radiator key lets it out; once that air is gone, refill a hot water system whose gauge has fallen. Warm rooms mean you can skip the visit. Phone us if pressure drops off again within days, the boiler base or a valve is wet, the pipes knock, or one zone won’t heat. If you smell gas, get out, touch no switches, and call the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Lawrenceburg?',
-        body: 'Use the boiler’s own age and condition; its label date says more than the building’s. On a sound boiler, a worn circulator pump, relief valve, igniter or expansion tank gets repaired. Once the vessel or heat exchanger leaks, or you have paid for a fix each winter, we quote a new boiler next to the repair. Service a good boiler once a year before the cold. That visit runs about 60 to 90 minutes: we read pressure, test the expansion tank and safety controls, look for leaks, go over burner and venting, and bleed the radiators. Where one boiler heats several units, that visit covers everyone.',
+        body: 'Judge by the boiler’s own age and condition, since its label date says more than the building’s. On a sound boiler, a worn circulator pump, relief valve, igniter or expansion tank gets repaired. Once the vessel or heat exchanger leaks, or you have paid for a fix each winter, we quote a new boiler next to the repair. Whichever boiler you keep, it should be serviced once a year before the cold. That visit runs about 60 to 90 minutes: we read pressure, test the expansion tank and safety controls, look for leaks, go over burner and venting, and bleed the radiators. Where one boiler heats several units, that single visit covers everyone.',
       },
     ],
     whyTitle: 'Why Lawrenceburg Homeowners and Landlords Call Us',

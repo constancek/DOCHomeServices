@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Most AC work in Pleasant Plain happens in houses that are far older than the cooling. Census figures put 76.1% of the village’s homes at 1939 or earlier, so central air went in decades after the house, often through tight ducts or an attic air handler. There’s almost no piped gas here, and 41.8% of homes heat with fuel oil. That means the AC coil often sits on an oil furnace, or the cooling runs on its own. We find the fault and give you the price before we start.',
+    'Most AC work in Pleasant Plain happens in houses that are far older than the cooling. Census figures put 76.1% of the village’s homes at 1939 or earlier, so central air went in decades after the house, often through tight ducts or an attic air handler. There’s almost no piped gas here, and 41.8% of homes heat with fuel oil, which means the AC coil often sits on an oil furnace, or the cooling runs on its own. We find the fault and give you the price before we start.',
   emergencyParagraph:
     'Heat builds fast in the upstairs rooms of an old house, and that’s hard on older residents and anyone with a baby. The National Weather Service counts about 22 days a year at 90 degrees or higher at CVG, the nearest official station. We repair central air and heat pumps, the same day on most calls, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Pleasant Plain?',
-        body: 'Decide on the equipment’s age; the house’s doesn’t count. Plenty of Pleasant Plain houses from the 1930s carry a condenser bought a few summers back, and a contactor or fan motor on that unit is worth fixing. Once a worn-out system loses its compressor or keeps leaking refrigerant, putting more into it rarely pays. For a replacement, the permit is our job. Until then, your power bill is the early warning. All-electric houses here already see big summer bills, so a creeping increase hides easily. Low charge or a coil caked with dirt keeps the compressor running, and the bill shows it before you feel it.',
+        body: 'Decide on the equipment’s age; the house’s doesn’t count. Plenty of Pleasant Plain houses from the 1930s carry a condenser bought a few summers back, and a contactor or fan motor on that unit is worth fixing. Once a worn-out system loses its compressor or keeps leaking refrigerant, putting more into it rarely pays, and if you replace it, the permit is our job. Before either point arrives, your power bill is the early warning. All-electric houses here already see big summer bills, so a creeping increase hides easily, but low charge or a coil caked with dirt keeps the compressor running, and the bill shows it before you feel it.',
       },
     ],
     whyTitle: 'Why Pleasant Plain Homeowners Call Us',
@@ -50,7 +50,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'Why is my Pleasant Plain AC blowing warm air?',
-        a: 'Confirm the thermostat says cool and nothing has tripped in the panel. An outdoor fan that won’t move usually points to a weak capacitor. In an all-electric house with a heat pump, the valve that switches it between heating and cooling can stick on heat. Low refrigerant also does it, and we confirm that with gauges.',
+        a: 'Confirm the thermostat says cool and nothing has tripped in the panel. If both check out, look at the outdoor fan, since one that won’t move usually points to a weak capacitor. In an all-electric house with a heat pump, the valve that switches it between heating and cooling can stick on heat. Low refrigerant also does it, and we confirm that with gauges.',
       },
     ],
   },

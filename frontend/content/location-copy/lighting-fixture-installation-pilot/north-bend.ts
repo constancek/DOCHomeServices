@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Two-story entries in the houses climbing the hills above the river are a frequent request in North Bend, where the builder’s small globe leaves the landing dark, and the work hinges on the box, the ground and how high we have to reach. The village median is 1991 by Census count, a third of houses date from 2000 on, and roughly one home in six is a condo or townhouse. Older places down by Harrison Avenue get a closer look. Pricing is settled before the globe comes down.',
+    'Two-story entries in the houses climbing the hills above the river are a frequent request in North Bend, where the builder’s small globe leaves the landing dark, and the work hinges on the box, the ground and how high we have to reach. The village median is 1991 by Census count, a third of houses date from 2000 on, and roughly one home in six is a condo or townhouse, so most of the wiring we open is fairly young, while older places down by Harrison Avenue get a closer look at the box and ground. Pricing is settled before the globe comes down.',
   commonIntro:
     'Hillside houses built since 1990, condos and townhouses, and a few pre-war homes near the river make up most fixture work in North Bend.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const northBend: LocationServiceCopy = {
     },
     {
       q: 'If I rent in North Bend, can I have a new light installed?',
-      a: 'Agreement from your landlord comes first, and the landlord does the booking, because the fixture stays with the property. Under Ohio’s ORC 5321.04(A)(4), landlords must maintain supplied electrical fixtures in good and safe working order. We wire things, and leases are between the two of you. Tenants still swap their own bulbs.',
+      a: 'Agreement from your landlord comes first, and the landlord does the booking, because the fixture stays with the property. Under Ohio’s ORC 5321.04(A)(4), landlords must maintain supplied electrical fixtures in good and safe working order, so the wiring behind that light is theirs to look after. We wire things, and leases are between the two of you, though tenants still swap their own bulbs.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in North Bend',
-        body: 'An entry chandelier carries real weight, so its box must be rated for that load, and a fixture with a fan in it requires a fan-rated box. For a tall foyer we bring a ladder or lift that reaches safely and hang the chandelier at a height that works with the stairs. Some older ceilings lack a ground conductor, which is corrected before certain fixtures go up. A brand-new location needs new cable, a switch where none exists and a permit in most places here. We obtain it where needed.',
+        body: 'An entry chandelier carries real weight, so its box must be rated for that load, and a fixture with a fan in it requires a fan-rated box. For a tall foyer we bring a ladder or lift that reaches safely and hang the chandelier at a height that works with the stairs. Some older ceilings lack a ground conductor, which is corrected before certain fixtures go up. A brand-new location needs new cable, a switch where none exists and a permit in most places here, and we obtain that permit where it is needed.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in North Bend',
-        body: 'Modern fixtures mostly run on LED, with steady light, reduced power use, cooler operation and bulbs that rarely need changing, which matters a lot on a high foyer ceiling. Open kitchens with islands benefit from ceiling light plus pendants. A dining fixture belongs over the table. Living rooms with tall windows look best with layered light from a ceiling fixture and lamps.',
+        body: 'Modern fixtures mostly run on LED, with steady light, reduced power use, cooler operation and bulbs that rarely need changing, which matters a lot on a high foyer ceiling. The right fixture then depends on the room. Open kitchens with islands benefit from ceiling light plus pendants, and a dining fixture belongs centered over the table. Living rooms with tall windows look best with layered light from a ceiling fixture and lamps, so the room doesn’t go dim when daylight fades.',
       },
     ],
     whyTitle: 'Why Hillside and Condo Owners in North Bend Choose Us for Light Fixtures',

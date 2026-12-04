@@ -4,7 +4,7 @@ export const covington: LocationServiceCopy = {
   localParagraph:
     'Old housing is the story at the meter in Covington, where 9,268 of 21,048 homes date to 1939 or earlier by Census figures. We open original panels, find grounding gone thin and pull sockets browned by decades of load. Once Duke Energy Kentucky has pulled or locked a meter, leave it, because it stays that way until a licensed electrician makes the repair and, usually, an inspector approves it. That repair is our work, priced in writing after the diagnosis.',
   emergencyParagraph:
-    'Lose the service near the Ohio and Licking and you lose the furnace, the air conditioning and the sump pump, which in Covington can turn a wet week into a flooded basement. Give a meter box torn from the wall room. A wire down means 911 first, the utility next. Same-day visits cover most of these calls, weekends included.',
+    'Lose the service near the Ohio and Licking and you lose the furnace, the air conditioning and the sump pump, which in Covington can turn a wet week into a flooded basement. Keep well back from a meter box torn from the wall. With a wire down, 911 comes first and the utility after that. Most of these calls get a visit the same day, weekends included.',
   commonIntro:
     'These causes account for most of the dead services we see in Covington, in older houses and converted flats alike.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Covington',
-        body: 'Getting power back to a house in Covington is about order. The electrician begins at the mast head and works down, entrance cable, meter base, panel, ground, and that survey settles the size of the job and which permit we need. Older houses in the city usually need grounding and bonding brought to current code, so that goes into the repair before any inspector arrives. Permit and inspection are lodged the day you book. When the meter is back, circuits are switched on separately, the panel is labelled and you keep written notes on anything worth watching.',
+        body: 'Getting power back to a house in Covington is about order. The electrician starts at the mast head and works down through the entrance cable, meter base, panel and ground, and that survey settles the size of the job and which permit we need. Older houses in the city usually need grounding and bonding brought to current code, so that goes into the repair before any inspector arrives. Permit and inspection are lodged the day you book. With the meter back in, circuits come on one at a time, the panel gets labeled and you keep written notes on anything worth watching.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Covington',
-        body: 'Where a red tag hangs in Covington, the utility has decided the service can’t be powered safely, perhaps over a worn panel, absent grounding, conductors left exposed or a socket cooked by heat. It is an instruction to be obeyed. Cleaning up the visible mess won’t shift it, but a licensed electrician correcting the cause, with an inspector signing off, will. Save the tag or hanger, as the reason on it speeds the diagnosis. The utility’s property ends at the line and the meter, and the box, mast and panel are yours. A pulled or locked meter stays as found, because Kentucky makes tampering a criminal offence.',
+        body: 'Where a red tag hangs in Covington, the utility has decided the service can’t be powered safely, perhaps over a worn panel, absent grounding, conductors left exposed or a socket cooked by heat. Treat it as an instruction you have to obey. Cleaning up the visible mess won’t shift it, but a licensed electrician correcting the cause, with an inspector signing off, will. Save the tag or hanger, because the reason on it speeds the diagnosis. The utility owns the line and the meter, and the box, mast and panel are yours. A pulled or locked meter stays as found, because Kentucky makes tampering a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Covington',
@@ -58,7 +58,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'Can I cut the meter lock and restore power myself in Covington?',
-        a: 'No. In Kentucky, breaking into utility metering is a criminal offence, and the cut was made because the service isn’t safe. Pushing power back without the repair sends it into that same fault. After our work passes inspection, the utility handles reconnection.',
+        a: 'No. Breaking into utility metering is a criminal offense in Kentucky, and the cut was made because the service isn’t safe. Power pushed back without the repair runs straight into that same fault. Once our work passes inspection, reconnection is the utility’s job.',
       },
     ],
   },

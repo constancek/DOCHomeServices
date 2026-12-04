@@ -4,7 +4,7 @@ export const lakesidePark: LocationServiceCopy = {
   localParagraph:
     'In Lakeside Park, a storm job begins with a camera. The pictures are what your insurer will ask for, and they settle whether the fix is a mast or a whole new service. By the Census count, the typical home here was built around 1964 and about one in six predates 1940, which means many houses off Dixie Highway still run their first entrance cable into an aging panel. You hear the price and agree to it before we lift a wrench.',
   emergencyParagraph:
-    'When the storm cuts power in Lakeside Park, the house goes without its furnace or air conditioning and the sump pump stops working in the rain. Ring 911 and Duke Energy Kentucky about any wire that’s down. Diaries clog after bad weather, though most callers still have one of our electricians at the door the same day, weekends too.',
+    'When the storm cuts power in Lakeside Park, the house goes without its furnace or air conditioning, and the sump pump stops working right while the rain is falling. Ring 911 and Duke Energy Kentucky about any wire that’s down before anything else. Our schedule fills up after bad weather, though most callers still have one of our electricians at the door the same day, weekends too.',
   commonIntro:
     'Houses here are mainly detached and mid-century, with some apartment buildings mixed in, and the wind tends to leave this kind of damage on them:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Lakeside Park',
-        body: 'In Lakeside Park, get two calls made in the right order. A wire on the ground is reported to 911 and the utility, not to an electrician. Damage at the meter or mast comes to us next, before anyone clears the yard, because storm repair lists grow quickly. Until the crews arrive, behave as if the wire is live, keep family and animals well away, and leave the limb where it fell. Run any generator outdoors with appliances corded straight to it. Fed into a socket or the panel without a transfer switch, it can electrocute a lineworker. A main breaker that trips twice stays off.',
+        body: 'In Lakeside Park, get two calls made in the right order. A wire on the ground is reported to 911 and the utility, not to an electrician. Damage at the meter or mast comes to us next, before anyone clears the yard, because storm repair lists grow quickly. Until the crews arrive, behave as if the wire is live, keep family and animals well away, and leave the limb where it fell. If you run a generator, keep it outdoors with appliances corded straight to it, since one fed into a socket or the panel without a transfer switch can electrocute a lineworker. A main breaker that trips twice stays off.',
       },
       {
         title: 'Surge Damage After a Storm in Lakeside Park',
@@ -50,7 +50,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer need to see after storm damage in Lakeside Park?',
-        a: 'Adjusters need to see what the storm did before it was cleared and a bill that splits the job into parts and labour. We photograph on arrival and itemise every invoice. Damage to equipment you own is for your homeowner’s insurer to assess, not the utility, and the policy terms set the payout. Qualifying homeowners can use financing.',
+        a: 'Adjusters need to see what the storm did before it was cleared and a bill that splits the job into parts and labor, so we photograph on arrival and itemize every invoice. Damage to equipment you own is for your homeowner’s insurer to assess, not the utility, and the policy terms set the payout. Qualifying homeowners can also use financing.',
       },
       {
         q: 'How quickly can you reach my house in Lakeside Park after a storm?',

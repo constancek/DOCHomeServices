@@ -39,7 +39,7 @@ const config: ServiceLocationConfig = {
   relatedCards: [
     { slug: 'plumbing-repair', title: 'Plumbing Repair' },
     { slug: 'plumbing-installation', title: 'Plumbing Installation' },
-    { slug: 'leak-repair', title: 'Leak Repair' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
     { slug: 'water-quality', title: 'Water Quality' },
   ],
   band1Image: '/services/plumbing-repair.webp',
@@ -81,7 +81,7 @@ const config: ServiceLocationConfig = {
     { label: 'Faucet Repair & Replacement (overview)', href: '/services/faucet-repair-replacement' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
     { label: 'Plumbing Installation', href: '/services/plumbing-installation' },
-    { label: 'Leak Repair', href: '/services/leak-repair' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
     { label: 'Water Quality', href: '/services/water-quality' },
   ],
 };

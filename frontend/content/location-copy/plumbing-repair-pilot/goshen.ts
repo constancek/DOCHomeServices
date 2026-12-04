@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'A good share of our work in Goshen is coaxing more years from faucets, tub valves and toilet tanks that predate their owners. Census figures show roughly a third of the houses in the old town center already stood by 1939, with 1957 as the middle year, and almost all of them are detached and lived in by the people who own them. Brittle washers, pitted valve seats and tank parts gone chalky are typical. We name the worn piece and agree a set price with you before starting.',
   emergencyParagraph:
-    'Should the toilet keep spilling or a hose under the vanity give out, close the main and keep older relatives clear of slick flooring. Each hour, water climbs further into subfloor and wallboard. On nights that dip below freezing, plumbing in an outside wall can split. Most calls get a plumber that same day, Saturdays and Sundays as well.',
+    'Should the toilet keep spilling or a hose under the vanity give out, close the main and keep older relatives clear of slick flooring. Every hour the water runs, it climbs further into subfloor and wallboard. Cold brings its own risk, because on nights that dip below freezing, plumbing in an outside wall can split. Most calls get a plumber that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Older houses in central Goshen and the later ones that ring them tend to give these warnings before something fails outright.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Goshen',
-        body: 'A lone sink that has gone feeble usually has grit packed in its spout screen, and rinsing that out is a fair first step. A whole house gone feeble means trouble in the line bringing water in. Clogs that return may sit in the trap or farther along. We separate the two, even out pressure and schedule checkups, because aiming at the source is what makes the fix stick.',
+        body: 'A lone sink that has gone feeble usually has grit packed in its spout screen, and rinsing that out is a fair first step. When the whole house has gone feeble, the trouble is in the line bringing water in instead. Clogs that return work the same way, sitting either in the trap or farther along. We separate the local problem from the deeper one, even out pressure and schedule checkups, because aiming at the source is what makes the fix stick.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const goshen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What kinds of jobs count as plumbing repair in Goshen?',
-        a: 'Toilets that won’t stop filling, sinks with a steady drip, worn tub and shower trim, drains that crawl, pressure that sagged and the connections behind a dishwasher or laundry machine. Should the real trouble turn out to be a buried pipe or the sewer, we say so right away.',
+        a: 'Toilets that won’t stop filling, sinks with a steady drip, worn tub and shower trim, drains that crawl, pressure that sagged and the connections behind a dishwasher or laundry machine all count. Those are problems at the fixture, and should the real trouble turn out to be a buried pipe or the sewer, we say so right away.',
       },
       {
         q: 'How is plumbing repair priced for a house in Goshen?',

@@ -4,7 +4,7 @@ export const golfManor: LocationServiceCopy = {
   localParagraph:
     'Golf Manor is a small village tucked between Pleasant Ridge and Roselawn, and its drain trouble follows its buildings. Census figures put the median home at 1954, and almost half sit in two-family or three- and four-unit buildings, where one lateral to the street serves every flat. Roughly half the households rent. So we hear from owners and landlords, and from renters, whose first step is telling the landlord. The cause gets found and the price gets agreed before anything goes down the pipe.',
   emergencyParagraph:
-    'Sewage surfacing in a basement or tub endangers little kids and anyone already sick, so keep them upstairs. Hold off on flushing and laundry, and warn the other flat, which likely shares the pipe. Drywall and floors keep soaking it up. We open most of these within the same working day, Saturday and Sunday included.',
+    'Sewage surfacing in a basement or tub endangers little kids and anyone already sick, so keep them upstairs. Hold off on flushing and laundry, and warn the other flat, which likely shares the pipe and can push more water into yours. Every hour it sits, drywall and floors keep soaking it up, so we open most of these within the same working day, Saturday and Sunday included.',
   commonIntro:
     'Around Wiehe Road and Losantiville Avenue, the duplexes and fourplexes tend to send us these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Golf Manor',
-        body: 'Kitchen sinks are the usual culprit, since fat, scraps and ground-up disposal waste congeal along the pipe as they cool. Upstairs, tub and lavatory drains slowly fill with hair bound up in soap, and a toilet quits when it meets something it can’t pass. Fish the hair off the tub strainer and give a lone slow sink some firm plunger strokes. Everything finally meets in the lateral, which in a duplex or fourplex carries two to four households. When fixtures in more than one flat slow down together, look there. Opening it end to end gets every unit draining normally again.',
+        body: 'Kitchen sinks are the usual culprit, since fat, scraps and ground-up disposal waste congeal along the pipe as they cool. Upstairs, tub and lavatory drains slowly fill with hair bound up in soap, and a toilet quits when it meets something it can’t pass. Some of this you can handle: fish the hair off the tub strainer and give a lone slow sink some firm plunger strokes. Everything finally meets in the lateral, though, which in a duplex or fourplex carries two to four households, so when fixtures in more than one flat slow down together, look there. Opening it end to end gets every unit draining normally again.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Golf Manor',
@@ -37,7 +37,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Golf Manor',
-        body: 'Bottled openers burn a pencil-width hole and leave most of the fat and hair stuck where they were, so the sink is slow again before long. What lingers in the trap keeps attacking postwar pipe that has already aged for decades. In a duplex, whatever goes down one sink flows past the neighbor’s plumbing as well. A cable or a jet takes the buildup out without that.',
+        body: 'Bottled openers burn a pencil-width hole and leave most of the fat and hair stuck where they were, so the sink is slow again before long. Worse, what lingers in the trap keeps attacking postwar pipe that has already aged for decades, and in a duplex, whatever goes down one sink flows past the neighbor’s plumbing as well. A cable or a jet takes the buildup out without leaving any of that behind.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Golf Manor Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Golf Manor?',
-        a: 'Three things move it, namely which pipe has stopped, how deep the stoppage is, and whether clearing it takes a cable, jetting or the camera. A duplex lateral carrying two households runs more than an upstairs bathroom basin. The landlord or owner okays one set figure first, and homeowners who qualify may finance.',
+        a: 'Three things move it, namely which pipe has stopped, how deep the stoppage is, and whether clearing it takes a cable, jetting or the camera. A duplex lateral carrying two households runs more than an upstairs bathroom basin, since it serves both units at once. The landlord or owner okays one set figure first, and homeowners who qualify may finance.',
       },
       {
         q: 'How often should a duplex or fourplex in Golf Manor get its drains cleaned?',
@@ -54,7 +54,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'Why does a drain stop up again soon after it was cleared?',
-        a: 'In a fourplex, it’s mostly residue, as four kitchens of grease plus hair and soap rebuild on whatever an earlier quick job left. In an older lateral, roots or a cracked, sunken stretch may be catching waste instead. The camera footage shows the owner which one, and the fix follows from that.',
+        a: 'In a fourplex it’s mostly residue: four kitchens of grease, plus hair and soap, rebuild on whatever an earlier quick job left behind in the pipe. In an older lateral, roots or a cracked, sunken stretch may be catching waste instead, and snaking alone can’t lift a pipe that has dropped. A camera run shows the owner which of the two is going on, and the fix follows from that footage.',
       },
     ],
   },

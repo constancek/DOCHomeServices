@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia-Tusculum runs from the flats where the Little Miami meets the Ohio up into the Tusculum hills, so the AC job changes street by street. Census figures date 39.1% of homes before 1940, with cooling added later through tight ducts, and 19.6% from 2000 on. The neighborhood has a local historic district, so a replacement that changes the outside may need city review first. A repair that leaves the outside alone doesn’t. We find the fault and price it before work starts.',
+    'Columbia-Tusculum runs from the flats where the Little Miami meets the Ohio up into the Tusculum hills, so the AC job changes street by street. Census figures date 39.1% of homes before 1940, with cooling added later through tight ducts, and 19.6% from 2000 on, which puts very old and fairly new systems side by side. The neighborhood also has a local historic district, so a replacement that changes the outside may need city review first, while a repair that leaves the outside alone doesn’t. Either way, we find the fault and price it before work starts, so you know which path you’re on.',
   emergencyParagraph:
-    'The National Weather Service office in Wilmington averages 21 days a year at or above 90 degrees for Cincinnati, and in Columbia-Tusculum’s pre-1940 houses that heat gathers in the upstairs bedrooms. Babies and older residents struggle first. We fix gas-furnace coil setups and heat pumps on emergency visits, most of them the same day, Saturdays and Sundays included.',
+    'The National Weather Service office in Wilmington averages 21 days a year at or above 90 degrees for Cincinnati, and in the pre-1940 houses of Columbia-Tusculum that heat gathers in the upstairs bedrooms, where babies and older residents struggle first. On emergency visits we fix both gas-furnace coil setups and heat pumps, most of them the same day, Saturdays and Sundays included.',
   commonIntro:
     'Columbia-Tusculum mixes pre-1940 houses with 1970s homes and new builds on hillside and low-lying lots. These are the AC faults that come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     },
     {
       q: 'My house is near Delta Avenue. Is my AC safe to run after heavy rain?',
-      a: 'Check whether water reached the equipment. If it got to your furnace, air handler or condensate pump, keep the system off at the breaker until a technician has dried and tested the wiring and blower motor. The sewer district calls the Delta Avenue area very low-lying, and a July flash flood there brought sewer backups.',
+      a: 'Check whether water reached the equipment first. The sewer district calls the Delta Avenue area very low-lying, and a July flash flood there brought sewer backups, so after heavy rain it’s worth a look downstairs. If water got to your furnace, air handler or condensate pump, keep the system off at the breaker until a technician has dried and tested the wiring and blower motor.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three quick checks come before any booking: a fresh filter, the thermostat set to cool, and the breaker. If cold air returns after one of those, you don’t need us. Most homes here are lived in by their owners, so you usually make this call yourself. Bring in a technician once frost builds on the fat suction line, or the condenser buzzes with a motionless fan. Standing water beside the furnace is another sign, usually of a failed drain. We test the electrical parts and refrigerant charge, then walk you through the fault. Nothing gets repaired until you’ve approved a flat rate.',
+        body: 'Three quick checks come before any booking: a fresh filter, the thermostat set to cool, and the breaker. If cold air returns after one of those, you don’t need us. Most homes here are lived in by their owners, so you usually make this call yourself. Bring in a technician once frost builds on the fat suction line or the condenser buzzes with a motionless fan, and treat standing water beside the furnace the same way, since it usually means a failed drain. We test the electrical parts and refrigerant charge, then walk you through the fault, and nothing gets repaired until you’ve approved a flat rate.',
       },
       {
         title: 'Repair or Replace Your AC in Columbia-Tusculum?',

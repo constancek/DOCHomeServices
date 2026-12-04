@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Dry Run',
-        body: 'Decks around Dry Run are often big and wrapped in railing, which suits LED strips under the top rail and lights sunk into stair risers. A patio out on the grass can take short bollards around its border, plus overhead strands hung from a cable between posts so the cable, not the cord, does the holding. Everything in the open or below the gaps of deck boards needs a wet listing. Damp-listed fixtures are for spots under a solid roof. If a string goes out, hit the GFCI reset before anything else.',
+        body: 'Decks around Dry Run are often big and wrapped in railing, which suits LED strips under the top rail and lights sunk into stair risers. A patio out on the grass can take short bollards around its border, plus overhead strands hung from a cable between posts so the cable, not the cord, does the holding. Because those lights sit out in the weather, everything in the open or below the gaps of deck boards needs a wet listing, while damp-listed fixtures are kept to spots under a solid roof. If a string goes out later, hit the GFCI reset before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Dry Run',
@@ -48,7 +48,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'Does a patio lighting job mean digging up the lawn in Dry Run?',
-        a: 'Only a little, and only when a circuit has to reach a patio away from the house. Most patio installs need only a single day, depending on the yard and the fixture count. A trench is a narrow seam of sod set back afterward, a soffit run opens a small panel, and we say which one applies when we quote.',
+        a: 'Only a little, and only when a circuit has to reach a patio away from the house. When that happens, a trench is a narrow seam of sod we set back afterward, while a soffit run opens just a small panel, and we say which one applies when we quote. Either way, most patio installs need only a single day, depending on the yard and the fixture count.',
       },
       {
         q: 'How do you keep patio wiring safe through a wet spring in Dry Run?',

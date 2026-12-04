@@ -33,11 +33,11 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Edgewood',
-        body: 'Utilities hang a red tag whenever they find a reason the service mustn’t be energised, perhaps a dangerous panel, no ground, bare conductors or a storm patch done without a permit. Cleaning up the mess in plain view doesn’t take it down. Getting it removed takes a licensed electrician fixing the real cause and an inspector signing. Hold onto whatever the utility left, since it normally spells out the reason. If the meter is locked or out of its socket, leave it there. In Kentucky, interfering with a utility meter is a crime, and doing it here would feed current to a service already condemned.',
+        body: 'Utilities hang a red tag whenever they find a reason the service mustn’t be energized, perhaps a dangerous panel, no ground, bare conductors or a storm patch done without a permit. Cleaning up the mess in plain view doesn’t take the tag down; getting it removed takes a licensed electrician fixing the real cause and an inspector signing off. Hold onto whatever the utility left, since it normally spells out the reason and tells us where to start. If the meter is locked or out of its socket, leave it there. In Kentucky, interfering with a utility meter is a crime, and doing it here would feed current to a service already condemned.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Edgewood',
-        body: 'Houses here change hands, and one left empty during a drawn-out sale gets examined carefully before it’s re-energised, since a 1970s service may have grounding the current code would fail. Some pass with a brief inspection, others need a new panel, and you learn which after we look. Refitting the original gear costs the same labour, permit and inspection as putting in a modern service matched to the house, so you get both figures.',
+        body: 'Houses here change hands, and one left empty during a drawn-out sale gets examined carefully before it’s re-energized, since a 1970s service may have grounding the current code would fail. Some pass with a brief inspection and others need a new panel, which you learn after we look. Refitting the original gear costs the same labor, permit and inspection as putting in a modern service matched to the house, so you get both figures side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Disconnection Repair',

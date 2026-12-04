@@ -8,7 +8,7 @@ export const southgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Southgate. Can I get surge protection without the landlord?',
-      a: 'Plug-in strips, yes, and you can put them on the TV, computer and router today. A unit in the panel is the landlord’s call, and the landlord or building manager is who books it with us. We install surge protection, not leases, so we work with whoever owns the panel.',
+      a: 'Plug-in strips, yes: you can put them on the TV, computer and router today without asking anyone, since they plug into the outlets you already use. A unit in the panel is different, because the panel belongs to the building, so that one is the landlord’s call, and the landlord or building manager is who books it with us. We install surge protection, not leases, so we work with whoever owns the panel.',
     },
     {
       q: 'Is surge protection worth it for an electric heat pump in Southgate?',
@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Southgate',
-        body: 'Southgate has plenty of renters who need nothing beyond a couple of solid strips for a television and a laptop, and we’ll say so first. Panel work in a rental needs the landlord’s sign-off, and the owner or manager arranges it. The whole-home unit is for the house with central air, an electric furnace or heat pump, a fridge and washer run by boards and a crowd of connected gadgets; strips stay on the delicate pieces. Breakers that keep dropping, or lights that waver, may be a loose connection or a tired panel, which we rule out first. Any strip that has swallowed one big surge may be finished.',
+        body: 'Southgate has plenty of renters who need nothing beyond a couple of solid strips for a television and a laptop, and we’ll say so first. Panel work in a rental needs the landlord’s sign-off, and the owner or manager arranges it. The whole-home unit is for the house with central air, an electric furnace or heat pump, a fridge and washer run by boards and a crowd of connected gadgets, and even there strips stay on the delicate pieces. Before fitting anything, we rule out a loose connection or a tired panel if breakers keep dropping or lights waver. Strips already in use deserve a look too, since any strip that has swallowed one big surge may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Southgate',
-        body: 'Some older panels in Southgate are packed full, and the device needs both an open space and a good location. When a panel is crowded or on its way out, we deal with that first, and Electrical Panel Replacement is one route; you pick. The work meets code and the maker’s guidelines. We pull the permit, arrange the inspection where one’s required, and test the unit before we pack up.',
+        body: 'Some older panels in Southgate are packed full, and the device needs both an open space and a good location. When a panel is crowded or on its way out, we deal with that first, and Electrical Panel Replacement is one route, though you pick. Once there’s room, the work meets code and the maker’s guidelines: we pull the permit, arrange the inspection where one’s required, and test the unit before we pack up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Surge Protection',

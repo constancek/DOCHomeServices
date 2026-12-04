@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'The complaint we hear most in Northgate is a lateral that roots refill after every cleaning. Census figures put the median house at 1969, and over half were built between 1960 and 1979, so the pipe under a typical lot has had about half a century for roots to locate its seams. Most homes are detached, while the bigger apartment properties have shared lines handled by management, and residents there should go through the office. Before any trench, you review the footage and approve a written flat figure.',
   emergencyParagraph:
-    'Should a lateral break and sewage spread across the basement floor, keep newborns, children and anyone with weakened immunity well back from it, and put a hold on taps, toilets and appliances. Most sewer calls in Northgate see a plumber arrive the same day, Saturday and Sunday included.',
+    'Should a lateral break and sewage spread across the basement floor, keep newborns, children and anyone with weakened immunity well back from it, since raw sewage carries germs they handle worst. Then put a hold on taps, toilets and appliances, because whatever you run ends up on that floor. Most sewer calls in Northgate see a plumber arrive the same day, Saturday and Sunday included.',
   commonIntro:
     'These are the clues that usually show up first when the original lateral begins failing beneath a house in Northgate.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Northgate',
-        body: 'Most homes in Northgate are old enough to justify footage every couple of years, plus a look before purchase and after any repeat backup. Clay commonly holds up 50 to 60 years and cast iron 50 to 75 years, while PVC lasts much longer. Scheduled cleanouts keep grease, soap film and grit from narrowing the bore of an aging lateral.',
+        body: 'Most homes in Northgate are old enough to justify footage every couple of years, plus a look before purchase and after any repeat backup. That is because clay commonly holds up 50 to 60 years and cast iron 50 to 75 years, while PVC lasts much longer. Scheduled cleanouts keep grease, soap film and grit from narrowing the bore of an aging lateral in the meantime.',
       },
     ],
     whyTitle: 'Why Residents and Owners in Northgate Choose Us for Sewer Repair',

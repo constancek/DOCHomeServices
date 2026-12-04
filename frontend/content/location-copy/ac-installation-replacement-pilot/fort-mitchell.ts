@@ -4,7 +4,7 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'There are two kinds of AC jobs in Fort Mitchell. In Beechwood and Fort Mitchell Heights, houses from the 1910s and 1920s got central air long after they were built, so the coil often sits in an attic and the condenser is tucked beside a driveway. Census figures also put 36.4% of homes in buildings of three or more units, where an owner or association decides on replacement. The figure is fixed before work, and if a repair would do, that’s the quote you get.',
   emergencyParagraph:
-    'The National Weather Service lists a normal July high of 86F at CVG, and upper-floor apartments run hotter than that. The ones who suffer first are elderly parents, babies and anyone ill. Water coming through a ceiling from the air handler means shut the system off. If the unit is on hand, replacement usually happens that day, weekends too.',
+    'The National Weather Service lists a normal July high of 86F at CVG, and upper-floor apartments run hotter than that, so elderly parents, babies and anyone ill feel it first when the cooling quits. If water is coming through a ceiling from the air handler, shut the system off before it does more damage. When the unit is on hand, replacement usually happens that day, weekends too.',
   commonIntro:
     'Between its pre-war streets and its apartment buildings, Fort Mitchell has a broad mix of systems, and these are the signs one needs replacing:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Fort Mitchell',
-        body: 'In the older houses here, ducts were rarely drawn for cooling, so we measure airflow to each room before choosing equipment. We figure capacity from how much summer heat the walls, roof and windows let in, because a system bigger than that flicks on and off and never wrings the damp out. The old unit’s label is beside the point. Outside, the new condenser gets a level spot with room to breathe, and inside, its coil has to pair properly with the blower above the furnace. Where ducts can’t reach an attic bedroom, a ductless head can. We pull the Kenton County permit and recover the old refrigerant.',
+        body: 'In the older houses here, ducts were rarely drawn for cooling, so we measure airflow to each room before choosing equipment. Capacity comes from how much summer heat the walls, roof and windows let in, not from the old unit’s label, because a system bigger than that flicks on and off and never wrings the damp out. Outside, the new condenser gets a level spot with room to breathe, and inside, its coil has to pair properly with the blower above the furnace. Where ducts can’t reach an attic bedroom, a ductless head can cover it. On the paperwork side, we pull the Kenton County permit and recover the old refrigerant.',
       },
       {
         title: 'Financing a New AC in Fort Mitchell',
-        body: 'Financing is there for a new air conditioner, with a credit answer the instant you’re approved and no fee for paying early. Nothing waits on savings, because the flat figure is agreed before the old unit comes out. Building owners replacing condensers across several apartments here can finance the whole round and schedule it unit by unit. Using it is your choice, never a condition of the quote.',
+        body: 'Financing is there for a new air conditioner, with a credit answer the instant you’re approved and no fee for paying early. Because the flat figure is agreed before the old unit comes out, the replacement never has to wait on savings. Building owners replacing condensers across several apartments here can finance the whole round and schedule it unit by unit. Using financing is your choice, though, and never a condition of the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for AC Installation',

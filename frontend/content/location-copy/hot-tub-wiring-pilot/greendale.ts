@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Census figures date the typical house in Greendale to 1958, and more than half went up before 1960. Many panels from those decades are already full, or close to their rating, which leaves no room for a spa breaker until that’s solved. From there, the tub needs a line of its own at 240 volts, GFCI protection, a visible shutoff and bonding. You get a price once we’ve matched the panel to what the tub’s manufacturer asks for, and that comes before any conduit.',
+    'Census figures date the typical house in Greendale to 1958, and more than half went up before 1960. Many panels from those decades are already full, or close to their rating, which leaves no room for a spa breaker until that’s solved. Once the panel has space, the tub needs a line of its own at 240 volts, GFCI protection, a visible shutoff and bonding. You get a price once we’ve matched the panel to what the tub’s manufacturer asks for, and that comes before any conduit goes in.',
   commonIntro:
     'Inside the 1940s and 50s houses of Greendale, these four signs bring most spa calls.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Greendale',
-        body: 'Behind most houses in Greendale, the tub lands on a slab patio or a wooden deck. The conduit and fittings we use carry an outdoor rating, so rain, snow and freeze-thaw never reach the line. We put the shutoff where the tub is in plain view, yet a step back from it. Railings, frames and other metal near the spa are bonded, and an inspector looks the job over before it’s used.',
+        body: 'Behind most houses in Greendale, the tub lands on a slab patio or a wooden deck, which leaves the wiring out in the weather. The conduit and fittings we use carry an outdoor rating, so rain, snow and freeze-thaw never reach the line. The shutoff goes where the tub is in plain view, yet a step back from it, so it can be reached quickly without leaning over the water. Railings, frames and other metal near the spa are bonded, and an inspector looks the job over before it’s used.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Hot Tub Wiring',

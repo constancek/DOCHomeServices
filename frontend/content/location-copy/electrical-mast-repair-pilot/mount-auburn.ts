@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Mount Auburn',
-        body: 'From the pole to where its wires clamp onto your wall, the utility owns the line, and it owns the meter. The cap, pipe, riser, conductors and meter box are the building owner’s. The sequence goes from disconnect, to our electrical work in a single day as a rule, to an inspection by Inspection Bureau, Inc. (IBI), to the reconnect. We file at booking to keep it short.',
+        body: 'From the pole to where its wires clamp onto your wall, the utility owns the line, and it owns the meter too. The cap, pipe, riser, conductors and meter box belong to the building owner, and those are the parts we repair. The sequence runs from the disconnect, to our electrical work, usually in a single day, to an inspection by Inspection Bureau, Inc. (IBI), and then to the reconnect. Since the power stays off until that last step, we file at booking to keep the wait short.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Mount Auburn Choose Us for Mast Repair',

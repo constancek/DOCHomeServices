@@ -33,11 +33,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Milford',
-        body: 'Weather is the usual culprit. Let a limb fall onto the wires running in from the street and the house end gives way first, since a utility pole sits deep in the ground and a mast is fixed to your house. Wind can ease a mast over across a few rough seasons. The harm shows up when that lean cracks the roof boot or drags on the drop’s anchor, because rain gets in and the utility holds off reconnecting. Damage on the owner’s side is for homeowner’s insurance to settle, not the utility. After a blow, walk out to the curb and confirm the pipe still points at the sky.',
+        body: 'Weather is the usual culprit. Let a limb fall onto the wires running in from the street and the house end gives way first, since a utility pole sits deep in the ground while a mast is only fixed to your house, and wind can ease a mast over across a few rough seasons as well. The harm shows up when that lean cracks the roof boot or drags on the drop’s anchor, because rain gets in and the utility holds off reconnecting. Since that damage is on the owner’s side, homeowner’s insurance settles it, not the utility. So after a blow, walk out to the curb and confirm the pipe still points at the sky.',
       },
       {
         title: 'The Utility’s Side and Yours in Milford',
-        body: 'In Milford, homeowners own everything from the cap downward, meaning the mast, riser, conductors and meter box. Work follows a set sequence. The utility switches off the service, our electrician finishes the job, usually inside a single day, and an inspector reviews it. Once that review passes, the utility restores power, which is why your permit goes in at the moment of booking.',
+        body: 'In Milford, homeowners own everything from the cap downward, meaning the mast, riser, conductors and meter box, so a repair to any of it follows a set sequence. The utility first switches off the service, then our electrician finishes the job, usually inside a single day, and an inspector reviews the work. The utility restores power only once that review passes, which is why your permit goes in at the moment of booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Mast Repair',

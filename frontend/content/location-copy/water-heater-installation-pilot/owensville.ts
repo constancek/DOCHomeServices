@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a village of 311 homes, and most of them are rented, Census figures show, so landlords book a lot of the water heater replacements here. Small apartment buildings and fourplexes often give each unit its own closet tank, with little room around it. Of the housing, 50.8% dates from 1960 to 1979, and those houses keep the heater in a basement or utility room. Before we price a new tank, we check whether one part would put the old one right.',
+    'Owensville is a village of 311 homes, and most of them are rented, Census figures show, so landlords book a lot of the water heater replacements here. Small apartment buildings and fourplexes often give each unit its own closet tank, with little room around it to work. The houses are set up differently: 50.8% of the housing dates from 1960 to 1979, and those homes keep the heater in a basement or utility room. Whichever kind it is, before we price a new tank, we check whether one part would put the old one right.',
   emergencyParagraph:
-    'Tank leaking in a closet or basement: close the cold supply at its top, then flip its breaker or shut its gas. Gas odor: walk out, leave switches untouched, skip relighting, phone the gas company. Carbon monoxide alarm: nobody stays in. Babies, elderly tenants and anyone ill take a cold tap hardest. Same-day replacement on most calls, weekends included.',
+    'If a tank is leaking in a closet or basement, close the cold supply at its top, then flip its breaker or shut its gas. If you smell gas, walk out, leave switches untouched, skip relighting and phone the gas company. When a carbon monoxide alarm sounds, nobody stays in. Babies, elderly tenants and anyone ill take a cold tap hardest, and most calls get a same-day replacement, weekends included.',
   commonIntro:
     'In Owensville, most installs are a closet tank in a small apartment building or a basement tank in a 1960s or 1970s house. Look for these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Owensville',
-        body: 'Size it to the people using it: how many live in the unit or house, how many bathrooms, and when hot water gets used. Keep the fuel the place already has. Electric units get the breaker and wiring checked; gas ones, the line and the vent. In fourplexes and small buildings we also confirm whether each unit has its own heater or shares one. We file the permit where one applies and take the old tank off the property. Tankless rarely fits these closets. When a repair will do, we say so and skip the sale.',
+        body: 'Size it to the people using it: how many live in the unit or house, how many bathrooms, and when hot water gets used. Keep the fuel the place already has and check what feeds it, so electric units get the breaker and wiring checked while gas ones get the line and the vent. In fourplexes and small buildings we also confirm whether each unit has its own heater or shares one, because a shared tank has more people drawing on it. Tankless rarely fits these closets. We file the permit where one applies and take the old tank off the property. When a repair will do, we say so and skip the sale.',
       },
       {
         title: 'Financing a New Water Heater in Owensville',
-        body: 'Replacing the heaters in a fourplex all in one go is a real expense, and financing in Owensville is there for it. Applying gets an immediate yes or no on credit, and you can pay the balance off early without a penalty. You okay the flat-rate quote before any work, so tenants get hot water back without waiting on a budget. Homeowners in the village can apply for the same financing.',
+        body: 'Replacing the heaters in a fourplex all in one go is a real expense, and financing in Owensville is there for it. Applying gets an immediate yes or no on credit, and you can pay the balance off early without a penalty. Since you okay the flat-rate quote before any work, the amount is settled up front and tenants get hot water back without waiting on a budget. Homeowners in the village can apply for the same financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Owensville Choose Us for Water Heater Installation',

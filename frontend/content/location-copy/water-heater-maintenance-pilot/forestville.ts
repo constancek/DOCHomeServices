@@ -12,7 +12,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'My house in Forestville has an electric water heater. Is maintenance any different?',
-      a: 'Somewhat. No burner, no flue, so after draining we meter the upper and lower elements and check each thermostat. Grit still collects in electric tanks, and once it buries the bottom element, the hot water starts quitting early and the element can burn out.',
+      a: 'Somewhat. An electric tank has no burner or flue to check, so after draining we meter the upper and lower elements and test each thermostat instead. Grit still collects in electric tanks, though, and once it buries the bottom element, the hot water starts quitting early and the element can burn out.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Forestville',
-        body: 'Draining and rinsing the tank comes first. Minerals in the supply settle out as the water heats and form a bed on the bottom; the burner or lower element then has to push through it, which you hear as popping and feel as shorter showers. The anode rod, there to corrode instead of the tank walls, is pulled and priced if it’s spent. We trip the relief valve and inspect its discharge pipe. Gas: burner, pilot, venting, gas line. Electric: elements, thermostats. In apartment closets, the drain pan, shutoff and connectors get checked too. You approve any repair before it happens.',
+        body: 'Draining and rinsing the tank comes first. Minerals in the supply settle out as the water heats and form a bed on the bottom, and the burner or lower element then has to push through it, which you hear as popping and feel as shorter showers. Next we pull the anode rod, which is there to corrode instead of the tank walls, and price a new one if it’s spent. We trip the relief valve and inspect its discharge pipe. On a gas heater we check the burner, pilot, venting and gas line, and on an electric one the elements and thermostats. In apartment closets, the drain pan, shutoff and connectors get checked too, and you approve any repair before it happens.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Forestville',
-        body: 'Forestville splits between gas and electric, so both get proper attention. A gas tank: drain, anode, then burner, pilot and the draft at the flue. An electric tank: drain, anode, then each element and thermostat on a meter. Tankless heaters get descaled; we hook a small pump to the service valves, cycle a cleaning solution through the heat exchanger, then clean the inlet filter. Tankless comes up once, if at all, when a tank is nearly done.',
+        body: 'Forestville splits between gas and electric, so both get proper attention. On a gas tank, we drain it, check the anode, then look at the burner, the pilot and the draft at the flue. On an electric tank, we drain it, check the anode, then put each element and thermostat on a meter. Tankless heaters get descaled instead: we hook a small pump to the service valves, cycle a cleaning solution through the heat exchanger, then clean the inlet filter. A switch to tankless comes up once, if at all, when a tank is nearly done.',
       },
     ],
     whyTitle: 'Why Homeowners and Property Managers in Forestville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Garage tanks in 1980s houses and closet heaters in big complexes fill most of our water heater calendar in Forestville. Licensed, insured technicians, background checks and drug tests for every employee, no overtime on weekends.',
+      'Garage tanks in 1980s houses and closet heaters in big complexes fill most of our water heater calendar in Forestville. Whichever kind you have, the technicians are licensed and insured, every employee has passed a background check and drug test, and there’s no overtime on weekends.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Forestville?',

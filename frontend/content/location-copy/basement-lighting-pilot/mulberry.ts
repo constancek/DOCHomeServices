@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Mulberry, laid out in 1818 as Newberry beside what is now I-275, has newer housing. The median home went up in 1988, per Census counts, and close to three of every four postdate 1980, so a typical basement here is poured concrete with headroom to spare, bare joists or a builder finish with a light or two in no pattern. Much of the housing is apartments, so this page is for owners of the houses and townhouses, which come with basements. We read framing and circuit, then price it.',
+    'Mulberry was laid out in 1818 as Newberry, beside what is now I-275, yet its housing is far newer than that date suggests. The median home went up in 1988, per Census counts, and close to three of every four postdate 1980, so a typical basement here is poured concrete with headroom to spare, with bare joists or a builder finish with a light or two in no pattern. Much of the housing is apartments, so this page is for owners of the houses and townhouses, which come with basements. We read the framing and the circuit, then price the work.',
   commonIntro:
     'Owners of newer houses and townhouses near State Route 28 in Mulberry usually ask about these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mulberry',
-        body: 'In Mulberry, even a newer basement with generous headroom looks best with recessed lights, which sit flush, keep the room uncluttered and spread brightness evenly. We fit LED trims for light that stays consistent, uses less electricity than older bulbs, outlasts them and stays cool in a closed space. If a builder fixture quits, try a fresh bulb, check the wall switch and breaker and press reset on any tripped GFCI downstairs. For an upgrade we begin with how the room gets used, then plan layout, placement and cable, install, test and confirm code.',
+        body: 'In Mulberry, even a newer basement with generous headroom looks best with recessed lights, which sit flush, keep the room uncluttered and spread brightness evenly. We fit LED trims for light that stays consistent, uses less electricity than older bulbs, outlasts them and stays cool in a closed space. Before planning anything new, rule out the simple causes: if a builder fixture quits, try a fresh bulb, check the wall switch and breaker and press reset on any tripped GFCI downstairs. For an upgrade we begin with how the room gets used, then plan layout, placement and cable, install, test and confirm code.',
       },
       {
         title: 'Basement Lighting Layouts in Mulberry',
-        body: 'Basements here usually become family rooms, offices or guest space, with the mechanical room and storage behind a door. Layering suits that. Cans across the ceiling give a base of even light, accent fixtures frame a media wall or bar, and a task light covers the desk or hobby table. LED along shelving lights the storage side. Many homes here heat with electricity, so the mechanical room may hold an air handler rather than a gas furnace. In a townhouse the plan works around a narrower footprint. Open framing wires fastest, drywall takes longer, and most installs are done within a day.',
+        body: 'Basements here usually become family rooms, offices or guest space, with the mechanical room and storage behind a door. Layering suits that. Cans across the ceiling give a base of even light, accent fixtures frame a media wall or bar, and a task light covers the desk or hobby table, while LED along shelving lights the storage side. Behind that door, the mechanical room may hold an air handler rather than a gas furnace, since many homes here heat with electricity, and the lighting is planned around whichever it is. In a townhouse the plan works around a narrower footprint. Open framing wires fastest and drywall takes longer, but most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mulberry',
-        body: 'A poured foundation from the 1990s still pulls moisture near the sump pit and the outside corners, so fixtures there carry a damp rating, and the circuit may need GFCI protection. Builders often tied basement lights into a circuit that also serves rooms upstairs. We read the panel, add a dedicated run if the new load calls for it and put that cost on paper before starting.',
+        body: 'A poured foundation from the 1990s still pulls moisture near the sump pit and the outside corners, so fixtures there carry a damp rating, and the circuit may need GFCI protection. Capacity is the other question, since builders often tied basement lights into a circuit that also serves rooms upstairs. We read the panel, add a dedicated run if the new load calls for it and put that cost on paper before starting.',
       },
     ],
     whyTitle: 'Why Homeowners in Mulberry Choose Us for Basement Lighting',

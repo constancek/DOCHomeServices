@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'In Northgate, electric heat is more common than gas. Census figures show 50.3% of homes heat with electricity and 45.2% with gas, so our technicians come ready for electric furnaces and heat pumps as well as gas burners. Most houses date from the 1960s and 1970s, which means the furnace is often much newer than the house. Northgate also has large apartment complexes, where management handles repairs. We locate the fault and quote a set price before the work starts.',
   emergencyParagraph:
-    'Cincinnati averages about 100 nights a year at or below freezing, going by NOAA normals at CVG, and a Northgate house cools quickly once the heat stops. Babies, older people and anyone ill are most at risk, and a long outage can freeze plumbing. We repair electric furnaces, heat pumps and gas furnaces, usually same day, weekends included.',
+    'Cincinnati averages about 100 nights a year at or below freezing, going by NOAA normals at CVG, and a Northgate house cools quickly once the heat stops. That drop is hardest on babies, older people and anyone ill, and a long outage can go on to freeze plumbing. We repair electric furnaces, heat pumps and gas furnaces, usually same day, weekends included, so the house isn’t left to cool for long.',
   commonIntro:
     'Half of Northgate’s homes heat with electricity, so these calls are a mix of electric and gas problems:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Northgate?',
-        body: 'Go by the equipment. A Northgate house from 1969 can have a furnace or heat pump that went in a few years ago, and a new element or capacitor on it is money well spent. A gas furnace with a cracked heat exchanger is another matter: it can leak carbon monoxide, so we turn it off and show you the crack. If the carbon monoxide alarm sounds, get everyone outside first. On electric heat, a Duke Energy bill that jumps in an ordinary month often means a failing element or a heat pump running on backup. For a replacement, we handle the permit.',
+        body: 'Go by the equipment rather than the house. A Northgate house from 1969 can have a furnace or heat pump that went in a few years ago, and a new element or capacitor on it is money well spent. A gas furnace with a cracked heat exchanger is another matter: it can leak carbon monoxide, so we turn it off and show you the crack. If the carbon monoxide alarm sounds, get everyone outside before anything else. Electric heat gives its own warning, since a Duke Energy bill that jumps in an ordinary month often means a failing element or a heat pump running on backup. When the answer is a replacement, we handle the permit as part of the job.',
       },
     ],
     whyTitle: 'Why Northgate Homeowners and Landlords Call Us About Heating',
@@ -50,7 +50,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Why is my Northgate furnace blowing cool air?',
-        a: 'Check the thermostat is set to heat and the filter is clean. On electric heat, one failed element leaves the air lukewarm, and a heat pump in defrost blows cool for a few minutes, which is normal. On gas, a burner that won’t light usually means the igniter or flame sensor, which needs a technician.',
+        a: 'Start by checking that the thermostat is set to heat and the filter is clean, since either one can leave the air feeling cool. Past that, the cause depends on the fuel. On electric heat, one failed element leaves the air lukewarm, and a heat pump in defrost blows cool for a few minutes, which is normal. On gas, a burner that won’t light usually means the igniter or flame sensor, which needs a technician.',
       },
     ],
   },

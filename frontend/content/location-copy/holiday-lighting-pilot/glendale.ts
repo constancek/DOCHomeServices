@@ -31,7 +31,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Glendale',
-        body: 'A steep roof on a tall house is the riskiest place to stand in cold weather, and our crew takes it on, along with the trees. We open with a look at the house and a quote, you sign off on the design, and then the crew hangs it. Every attachment is placed to hold through winter storms and wind moving through the big trees. Get on the calendar early, because November fills it. The National Weather Service puts the normal first freeze around October 25, and ice on a high roof ends safe work.',
+        body: 'A steep roof on a tall house is the riskiest place to stand in cold weather, and our crew takes it on, along with the trees. We open with a look at the house and a quote, you sign off on the design, and then the crew hangs it, with every attachment placed to hold through winter storms and wind moving through the big trees. Timing counts as much as the hardware. The National Weather Service puts the normal first freeze around October 25, ice on a high roof ends safe work, and November fills the calendar, so get on it early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Glendale',

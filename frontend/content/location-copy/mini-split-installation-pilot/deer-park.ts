@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Deer Park is old for a suburb, with a Census median build year of 1947. Where central air was added to houses that age, the ductwork was often laid out for heat rather than cooling, so second-floor bedrooms and finished attics fall behind. A wall unit fixes those rooms without breaking open plaster or the attic floor. The 25.4% of homes that are rented need the owner’s go-ahead. You’ll have a flat figure before any work, and if the real fix is in the ducts, we’ll tell you.',
+    'Deer Park is old for a suburb, with a Census median build year of 1947. Where central air was added to houses that age, the ductwork was often laid out for heat rather than cooling, so second-floor bedrooms and finished attics fall behind. A wall unit fixes those rooms without breaking open plaster or the attic floor. In the 25.4% of homes that are rented, that work needs the owner’s go-ahead. Either way, you’ll have a flat figure before any work, and if the real fix is in the ducts, we’ll tell you.',
   commonIntro:
     'For 1940s and 1950s houses in Deer Park, owners mostly ask about ductless for these rooms:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Deer Park',
-        body: 'Ductless jobs in Deer Park can be financed. An instant credit decision comes with the application, and paying ahead of schedule costs nothing extra. The flat figure is fixed and signed before we begin, so the amount financed matches what you agreed to. It works for one attic wall unit as well as for a multi-zone system covering the entire upstairs.',
+        body: 'Ductless jobs in Deer Park can be financed, with an instant credit decision coming with the application, and paying ahead of schedule costs nothing extra. Because the flat figure is fixed and signed before we begin, the amount financed matches what you agreed to. The same terms work for one attic wall unit as well as for a multi-zone system covering the entire upstairs.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Mini-Split Installation',

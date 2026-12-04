@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'Covedale is two places under one name, a neighborhood in Cincinnati and an unincorporated area in Green Township. Census figures put the township side’s median home at 1959, almost all of it detached houses, and the city side’s at 1938. So a mast in Covedale has usually weathered decades of storms, sometimes with the cable and flashing it started with. Owners live in most of these houses. Nothing gets taken apart until we’ve looked at every piece from the weatherhead to the meter and you’ve agreed to a price.',
+    'Covedale is two places under one name, a neighborhood in Cincinnati and an unincorporated area in Green Township. Census figures put the township side’s median home at 1959, almost all of it detached houses, and the city side’s at 1938. So a mast in Covedale has usually weathered decades of storms, sometimes with the cable and flashing it started with, and since owners live in most of these houses, the call usually comes straight from them. Nothing gets taken apart until we’ve looked at every piece from the weatherhead to the meter and you’ve agreed to a price.',
   emergencyParagraph:
     'In Covedale, a mast pried off the house by a branch, a weatherhead throwing sparks or half the circuits gone dead is a reason to call us. Keep everyone away from any wire that’s down and report it to Duke Energy, since it may be energized. Most calls get a crew on the house side that same day, weekends included.',
   commonIntro:
@@ -33,16 +33,16 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Covedale',
-        body: 'In Covedale, most of our mast work starts with weather. A limb landing on the overhead line pulls the house end over, because a mast clamped to a wall bends long before a pole set in the ground does. Wind does it slowly. What worries us is the flashing collar where the pipe meets the roof, or the clamp that holds the line, coming loose. Rain then gets inside, and Duke won’t put power back on a damaged service. Storm damage on your side is a matter for your homeowner’s insurer, not the utility. Once branches come down, glance up from the driveway to see if anything has shifted.',
+        body: 'In Covedale, most of our mast work starts with weather. A limb landing on the overhead line pulls the house end over, because a mast clamped to a wall bends long before a pole set in the ground does, and wind does the same thing slowly. What worries us is the flashing collar where the pipe meets the roof, or the clamp that holds the line, coming loose, because rain then gets inside and Duke won’t put power back on a damaged service. Storm damage on your side is a matter for your homeowner’s insurer, not the utility. Once branches come down, glance up from the driveway to see if anything has shifted.',
       },
       {
         title: 'The Utility’s Side and Yours in Covedale',
-        body: 'Duke’s responsibility ends where its overhead line ties onto your house, though the meter is Duke’s too. Past that point, and on both sides of the city line, the weatherhead, pipe, riser, entrance cable and meter box are yours. On the job, Duke shuts the service off, our electricians usually need one day, the inspector checks the work, and Duke turns the power back on. We file the permit the day you book.',
+        body: 'Duke’s responsibility ends where its overhead line ties onto your house, though the meter belongs to Duke too. Past that point, on both sides of the city line, the weatherhead, pipe, riser, entrance cable and meter box are yours, so repairs to them fall to you and your electrician. On the job, Duke shuts the service off, our electricians usually need one day, the inspector checks the work, and Duke turns the power back on. Filing the permit the day you book keeps that sequence from stalling.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Mast Repair',
     whyParagraph:
-      'For mast work in Covedale, we send a licensed electrician to go over the service entrance, fix the mast to code and reseal the roof. You get the permit filed at booking and the price agreed.',
+      'For mast work in Covedale, we send a licensed electrician to go over the service entrance, fix the mast to code and reseal the roof. The permit is filed when you book, and the price is agreed before the work starts.',
     sharedFaqs: [
       {
         q: 'What does mast repair usually cost in Covedale?',

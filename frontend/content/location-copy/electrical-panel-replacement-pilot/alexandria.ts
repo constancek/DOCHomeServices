@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'In Alexandria, panel calls tend to begin with a purchase, like an EV, a hot tub or a heat pump. By Census figures, half the houses in Alexandria are newer than 1994, so the original panel was usually right for the house as first built. We check the breakers, the feeders, the meter base and how full the bus is. If one breaker or a loose terminal is the issue, that’s the whole job. If it’s the panel, the price is agreed before it comes down.',
+    'In Alexandria, panel calls tend to begin with a purchase, like an EV, a hot tub or a heat pump. By Census figures, half the houses here are newer than 1994, so the original panel was usually right for the house as first built, just not for the new load. We check the breakers, the feeders, the meter base and how full the bus is. If one breaker or a loose terminal is the issue, that’s the whole job. If the panel itself is the limit, the price is agreed before it comes down.',
   emergencyParagraph:
     'A hot smell, a warm panel door, humming, sparks, brown scorching or a breaker that snaps off after every reset puts you first in line. If a leak drips on the panel, leave it. Throw a breaker only from dry footing, away from heat. If smoke appears, get out and dial 911. Most get same-day help, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Alexandria',
-        body: 'With a new panel, a house in Alexandria can take on the loads people add now. An EV charger, a hot tub on the deck, a heat pump in place of the furnace or an electric range each fit on their own circuits, without the main breaker giving out when two run at once. Every circuit is labeled, which helps when the basement gets finished and new rooms show up. Buyers notice too. Their home inspector looks at the panel, and a crowded one with doubled-up breakers is something they ask about.',
+        body: 'With a new panel, a house in Alexandria can take on the loads people add now. An EV charger, a hot tub on the deck, a heat pump in place of the furnace or an electric range each fit on their own circuits, without the main breaker giving out when two run at once. Every circuit is labeled, which helps when the basement gets finished and new rooms show up. The panel matters at sale time too, because a buyer’s home inspector looks at it, and a crowded one with doubled-up breakers is something they ask about.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Alexandria',
@@ -37,7 +37,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Alexandria',
-        body: 'Before we pick a size, we total the house’s current draw and add the charger, heat pump or addition you have in mind. The old panel’s label isn’t the starting point. Sometimes the meter base or the service drop is the weak link, and replacing it enlarges the job; you see that before signing. The electric utility owns everything up to the meter base, cuts power for the swap and restores it. Permit and inspection are on our list.',
+        body: 'Before we pick a size, we total the house’s current draw and add the charger, heat pump or addition you have in mind, rather than starting from the old panel’s label. Sometimes the meter base or the service drop is the weak link, and replacing it enlarges the job, which you see before signing. The electric utility owns everything up to the meter base, so it cuts power for the swap and restores it, and the permit and inspection are on our list.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Electrical Panel Replacement',

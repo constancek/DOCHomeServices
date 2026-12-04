@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Crescent Springs skews young and stacked: Census figures put the median home at 1993, and 49.8% of units are in buildings with five or more. For a tenant there, any switch belongs to the landlord, and the unit has to squeeze into the same narrow closet the tank used. Detached houses and condos from the 1980s onward usually have a garage or laundry-room wall and a short hop outside for the exhaust. An electric model means checking panel space first. Pricing comes before any work.',
   emergencyParagraph:
-    'Same-day priorities in Crescent Springs: water coming off the unit (close the cold supply below it, then its gas or breaker); a smell of gas (get outside, no switches, no relighting, ring the gas company from the lot); a carbon monoxide alarm (clear everyone out); no hot water with a newborn or sick person inside. Weekends too.',
+    'In Crescent Springs we treat four situations as same-day priorities, weekends too. If water is coming off the unit, close the cold supply below it, then its gas or breaker. If you smell gas, get outside without touching switches or relighting anything, and ring the gas company from the lot. If a carbon monoxide alarm sounds, clear everyone out. No hot water with a newborn or sick person inside is the fourth.',
   commonIntro:
     'Most tankless calls we take in Crescent Springs fit one of four patterns:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Crescent Springs',
-        body: 'Instead of storing hot water, a tankless heater wakes up when a faucet opens and heats the stream on its way out. That’s why a third shower isn’t cold, and why the unit fits on a wall. In Crescent Springs the deciding factors are how many fixtures overlap, the gas pipe plus an exterior exhaust route, or, for an electric model, spare panel capacity. Renters leave that call to the owner. If a closet tank still works and only one or two people use it, replacing like with like costs less, and we’ll say it. Kentucky’s state inspectors cover plumbing, and we pull the permit.',
+        body: 'Instead of storing hot water, a tankless heater wakes up when a faucet opens and heats the stream on its way out, which is why a third shower isn’t cold and why the unit fits on a wall. In Crescent Springs the deciding factors are how many fixtures overlap, the gas pipe plus an exterior exhaust route, or, for an electric model, spare panel capacity, and in a rental the owner is the one who weighs them. If a closet tank still works and only one or two people use it, replacing like with like costs less, and we’ll say it. Whichever way it goes, Kentucky’s state inspectors cover plumbing, and we pull the permit.',
       },
       {
         title: 'Tankless Water Heater Repair in Crescent Springs, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const crescentSprings: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Apartments and condos make up a big share of our tankless jobs in Crescent Springs, and owners there want one clear number per unit. Licensed and insured, background-checked staff, and we make it right, or you don’t pay.',
+      'Apartments and condos make up a big share of our tankless jobs in Crescent Springs, and owners there want one clear number per unit. They get it from licensed, insured, background-checked staff, and if the work falls short, we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work in Crescent Springs?',
@@ -50,11 +50,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Does tankless make sense for my condo or rental in Crescent Springs?',
-        a: 'Add up the showers and appliances that run together, then we check the gas pipe and exhaust route or the panel. A working tank serving one or two people is worth keeping. We’d sooner tell you that than talk you into a conversion.',
+        a: 'It depends on demand. Add up the showers and appliances that run together, then we check the gas pipe and exhaust route or the panel to see what a unit would need. A working tank serving one or two people is worth keeping, and we’d sooner tell you that than talk you into a conversion.',
       },
       {
         q: 'Is there upkeep on a tankless heater?',
-        a: 'One descaling per year. Between those, a handy owner or the building’s maintenance person can shut the isolation valves and wash out the screen on the cold side. The chemical flush and any gas-side work need a licensed technician, and that’s us.',
+        a: 'It needs one descaling per year. Between those, a handy owner or the building’s maintenance person can shut the isolation valves and wash out the screen on the cold side. The chemical flush and any gas-side work need a licensed technician, and that’s us.',
       },
     ],
   },

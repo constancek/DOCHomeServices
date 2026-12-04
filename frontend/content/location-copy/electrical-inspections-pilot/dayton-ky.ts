@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Dayton’s houses are old, and old wiring is what we look for first. Census figures count 47.5% of homes built in 1939 or earlier, many of them near the river and along Sixth Avenue. In those, cloth-covered or knob-and-tube wire may still be live in the walls, outlets often have no ground, and some panels were installed long before central air. Newer townhomes and apartments by the river are a different job. We inspect the whole system and price any repair before starting.',
+    'Dayton’s houses are old, and old wiring is what we look for first. Census figures count 47.5% of homes built in 1939 or earlier, many of them near the river and along Sixth Avenue. In those, cloth-covered or knob-and-tube wire may still be live in the walls, outlets often have no ground, and some panels were installed long before central air. Newer townhomes and apartments by the river are a different job, so the inspection follows the building in front of us. Whatever its age, we inspect the whole system and price any repair before starting.',
   commonIntro:
     'Dayton is half pre-war houses and half newer homes and apartments, with many rentals. What our inspections find most:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some outages are easy. A dead kitchen or bath outlet may be a GFCI tripped elsewhere, so reset them all. A breaker that trips once and stays on after reset was probably overloaded. A light that won’t come on may just need a bulb. Book an inspection if the house still runs on fuses, most outlets are two-prong, lights flicker on more than one circuit, or cords run as permanent wiring. In a Dayton house this old, also book before you buy, sell or add central air, a heat pump or an EV charger.',
+        body: 'Some outages are easy to sort out yourself. A dead kitchen or bath outlet may be a GFCI tripped elsewhere, so reset them all, and a breaker that trips once and stays on after reset was probably overloaded. A light that won’t come on may just need a bulb. Book an inspection if the house still runs on fuses, most outlets are two-prong, lights flicker on more than one circuit, or cords run as permanent wiring. In a house this old in Dayton, also book before you buy, sell or add central air, a heat pump or an EV charger.',
       },
       {
         title: 'Inspection, Repair or Rewire in Dayton?',
-        body: 'Even in a 1920s house, the inspection decides it, not the date. Loose connections, a bad breaker and missing GFCI protection are repairs. A fuse box or an undersized panel is a panel replacement. When cloth or knob-and-tube wiring runs through most of the house, we price rewiring next to the cost of fixing the worst runs, so you can choose. A new meter base or mast on the front of a house in the Sixth Avenue historic district is exterior work, so we check with the city first. The report is yours. If permits are needed, we pull them and arrange the inspection.',
+        body: 'Even in a 1920s house, the inspection decides the work, not the date. Loose connections, a bad breaker and missing GFCI protection are repairs, while a fuse box or an undersized panel calls for a panel replacement. When cloth or knob-and-tube wiring runs through most of the house, we price rewiring next to the cost of fixing the worst runs, so you can choose. A new meter base or mast on the front of a house in the Sixth Avenue historic district counts as exterior work, so we check with the city first. Whatever we find, the report is yours, and if permits are needed, we pull them and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Dayton Homeowners and Landlords Call Us',

@@ -40,11 +40,11 @@ export const covedale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We check the existing ducts before quoting ductless, and we know the permit rules on both sides of Covedale. Licensed, insured, background-checked and drug-tested technicians from a family business started in 1993.',
+      'We check the existing ducts before quoting ductless, and we know the permit rules on both sides of Covedale. The technicians doing that work are licensed, insured, background-checked and drug-tested, and they come from a family business started in 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split installation cost in Covedale?',
-        a: 'You get a single fixed price to approve once we’ve been in the attic and looked at the room, and nothing is drilled before then. Head count and zones move it most. Line set length, a new circuit or panel work, pad or bracket, and how awkward the attic stairs are play a part. You can finance it.',
+        a: 'You get a single fixed price to approve once we’ve been in the attic and looked at the room, and nothing is drilled before then. Head count and zones move it most, while line set length, a new circuit or panel work, a pad or bracket, and how awkward the attic stairs are play a smaller part. Once you have the figure, you can finance it.',
       },
       {
         q: 'How long does it take to put in a mini-split in Covedale?',

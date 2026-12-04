@@ -10,7 +10,7 @@ export const corryville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What should I do if sewage comes up in my apartment in Corryville?',
-      a: 'Notify your landlord or the property manager immediately, in writing, and quit using water in your unit. The owner or building maintenance sets up the repair. ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied plumbing fixtures safe and in working condition. Sewer lines are our job; leases aren’t.',
+      a: 'Notify your landlord or the property manager immediately, in writing, and quit using water in your unit so the backup doesn’t grow. The owner or building maintenance sets up the repair, because ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied plumbing fixtures safe and in working condition. Once they call, we clear and repair the sewer line, and the lease stays a matter between you and the owner.',
     },
     {
       q: 'Why do several units in one building back up together in Corryville?',
@@ -33,7 +33,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Corryville',
-        body: 'For a building in Corryville, the job opens with a camera slipped in through the cleanout, its feed shown to the owner or manager. Grease packed in a big building pipe mostly calls for a jetter; roots call for a cutting cable. A follow-up camera lap studies the pipe beyond the clog. Where that pipe has truly failed, the price goes on paper before a trench opens. Pipe that still keeps its shape can often take a liner, and a caved or separated length is replaced. We mark whose side of the property line holds the defect and leave the photos and video for the building’s file.',
+        body: 'For a building in Corryville, the job opens with a camera slipped in through the cleanout, its feed shown to the owner or manager. Grease packed in a big building pipe mostly calls for a jetter, while roots call for a cutting cable. Once the line is open, a follow-up camera lap studies the pipe beyond the clog to decide what comes next. Pipe that still keeps its shape can often take a liner, and a caved or separated length is replaced, with the price on paper before a trench opens wherever the pipe has truly failed. We mark whose side of the property line holds the defect and leave the photos and video for the building’s file.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Corryville',
@@ -50,7 +50,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'How much does sewer backup repair cost for a building in Corryville?',
-        a: 'Cause and remedy set the price. Jetting grease from a shared building pipe is lighter work than swapping out a cracked run of old lateral. Phone quotes that get rewritten on site aren’t our practice. When the camera is done, a written flat rate goes to you for approval, and qualifying owners can finance.',
+        a: 'Cause and remedy set the price. Jetting grease from a shared building pipe is lighter work than swapping out a cracked run of old lateral, and until the camera has looked, nobody knows which one you have. Phone quotes that get rewritten on site aren’t our practice, so when the camera is done, a written flat rate goes to you for approval, and qualifying owners can finance.',
       },
       {
         q: 'Do you have to dig to repair a sewer line in Corryville?',

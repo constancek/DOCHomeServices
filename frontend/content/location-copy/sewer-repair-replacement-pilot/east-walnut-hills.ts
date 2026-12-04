@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'In East Walnut Hills, sewer calls split into two different jobs. Roughly half the housing goes back to 1939 or before, by Census count, and under those houses the lateral is usually clay or cast iron that roots and rust have had a long run at. The rest is mostly mid-century and newer apartment buildings, some very large, where one main carries the waste of dozens of households. Tenants should alert management, who book us. Either way, footage and a fixed written price reach the owner before any digging starts.',
+    'In East Walnut Hills, sewer calls split into two different jobs. Roughly half the housing goes back to 1939 or before, by Census count, and under those houses the lateral is usually clay or cast iron that roots and rust have had a long run at. The rest is mostly mid-century and newer apartment buildings, some very large, where one main carries the waste of dozens of households, and tenants there should alert management, who book us. Either way, footage and a fixed written price reach the owner before any digging starts.',
   emergencyParagraph:
-    'Sewage pooling in a basement makes people ill, and babies, toddlers and anyone with a weakened immune system feel it first, so keep them out of that room. Run as little water as you can. MSD wants backups in the City of Cincinnati reported inside 48 hours. Our plumbers reach most sewer calls the same day, Saturday and Sunday included.',
+    'Sewage pooling in a basement makes people ill, and babies, toddlers and anyone with a weakened immune system feel it first, so keep them out of that room. Run as little water as you can, since everything sent down a drain adds to the pool. In the City of Cincinnati, MSD wants backups reported inside 48 hours, and our plumbers reach most sewer calls the same day, Saturday and Sunday included.',
   commonIntro:
     'A worn clay lateral under an old house and a tired main beneath an apartment block send much the same signals in East Walnut Hills.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in East Walnut Hills',
-        body: 'The footage decides between patching and renewing. A single cracked joint or one length where roots have balled up is cut out and rejoined through a small pit. Iron flaking from foundation to street, or clay failing at joint after joint, calls for renewal. When the old pipe can steer it, the new one follows its path or a liner goes inside, sparing lawns, though a crushed length may still need digging. Plumbing permits come from the City of Cincinnati Department of Buildings & Inspections. Both prices reach you in writing, and the camera checks our work.',
+        body: 'The camera footage decides between patching and renewing. A single cracked joint or one length where roots have balled up is cut out and rejoined through a small pit, while iron flaking from foundation to street, or clay failing at joint after joint, calls for renewal. When the old pipe can still steer it, the new one follows its path or a liner goes inside, sparing lawns, though a crushed length may still need digging. Whichever route fits, the plumbing permit comes from the City of Cincinnati Department of Buildings & Inspections. Both prices reach you in writing, and once the work is finished, the camera goes back down to check it.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in East Walnut Hills',
-        body: 'Scoping an older house here every couple of years is sensible, and any buyer should insist on it before closing. Clay generally holds out 50 to 60 years and cast iron 50 to 75 years, with PVC lasting longer than either. Apartment owners do well to book regular cleanouts, which flush grease, soap residue and debris before they cement into a blockage affecting every unit.',
+        body: 'Scoping an older house here every couple of years is sensible, and any buyer should insist on it before closing, because the pipe’s material only tells you so much. Clay generally holds out 50 to 60 years and cast iron 50 to 75 years, with PVC lasting longer than either, so an older lateral may be near the end of its run. Apartment owners do well to add regular cleanouts, which flush grease, soap residue and debris before they cement into a blockage affecting every unit.',
       },
     ],
     whyTitle: 'Why Homeowners and Building Owners in East Walnut Hills Choose Us for Sewer Repair',

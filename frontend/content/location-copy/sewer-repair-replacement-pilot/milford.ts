@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'In Milford, most sewer calls involve pipe laid before 1980, the era of roughly seven in ten homes in the city, and the median house went up in 1968, by Census figures. That points to clay and cast iron under many of the older houses near Main Street. About half of households rent, and the bigger apartment buildings can route many units into one line. Tenants should take problems to management. Owners see the footage and approve a written flat rate before we dig.',
+    'In Milford, most sewer calls involve pipe laid before 1980, the era of roughly seven in ten homes in the city, and the median house went up in 1968, by Census figures. That points to clay and cast iron under many of the older houses near Main Street. About half of households rent, and the bigger apartment buildings can route many units into one line, so tenants should take problems to management rather than wait. Owners see the footage and approve a written flat rate before we dig.',
   emergencyParagraph:
-    'A cracked or collapsed sewer line in Milford can send wastewater across a basement floor the next time the tub or washer drains. Babies, toddlers and anyone with a compromised immune system should keep clear, and the household should stop sending water down the drains. Our licensed plumbers reach most sewer calls the same day, weekends included.',
+    'A cracked or collapsed sewer line in Milford can send wastewater across a basement floor the next time the tub or washer drains, so the household should stop sending water down the drains until the line is dealt with. Babies, toddlers and anyone with a compromised immune system should keep clear of any water that does come up. Our licensed plumbers reach most sewer calls the same day, weekends included.',
   commonIntro:
     'From houses near Main Street to the larger apartment buildings, these are the signals that come up most in Milford.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const milford: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Sewer Repair',
     whyParagraph:
-      'Our licensed plumbers put a camera in first, sit down with you over the recording and pinpoint which side of the property line holds the fault. Each job follows local code in Milford and ends with a second scope.',
+      'Our licensed plumbers put a camera in first, then sit down with you over the recording to pinpoint which side of the property line holds the fault, so you know whose pipe needs the work. The repair follows local code in Milford, and a second scope at the end shows you the finished line.',
     sharedFaqs: [
       {
         q: 'What signs point to a failing main sewer line in Milford?',
-        a: 'Problems in more than one room. A toilet that burps when the washer pumps out, several drains slowing together, or water at the basement floor drain all mean the blockage lies past the fixtures. In apartment buildings, residents on the lowest floor usually report it first.',
+        a: 'The clearest sign is trouble in more than one room at once. A toilet that burps when the washer pumps out, several drains slowing together, or water at the basement floor drain all mean the blockage lies past the individual fixtures, out in the line they share. In apartment buildings, residents on the lowest floor usually report it first, since the backup rises out of their drains before anyone else\'s.',
       },
       {
         q: 'How do you set the price for sewer repair in Milford?',

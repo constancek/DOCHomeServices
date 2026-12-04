@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Evendale is one of the easier places to go tankless. By Census figures the median house dates from 1982, more than half went up between 1980 and 1999, and gas heat is in 84.5% of them. So there’s usually a gas line already in the garage or utility room, a wall to hang the unit on, and a short path outside for its vent. What we check is whether that line can feed a tankless burner. The quote is fixed before we start.',
   emergencyParagraph:
-    'Leak at the heater: close the cold valve feeding it, then the gas cock or breaker. Rotten-egg smell in the garage: leave, touch no switches, phone the gas company outdoors. CO alarm sounding: family out, then call. Little ones, grandparents and sick relatives need hot water back soonest. Same day on most calls, weekends included.',
+    'If the heater is leaking, close the cold valve feeding it, then the gas cock or breaker. If you smell rotten eggs in the garage, leave, touch no switches and phone the gas company from outdoors, and if the CO alarm sounds, get the family out before you call. Little ones, grandparents and sick relatives need hot water back soonest, so we come the same day on most calls, weekends included.',
   commonIntro:
     'Owners of 1980s and 1990s houses in Evendale call about tankless for reasons like these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Evendale',
-        body: 'With a tankless model there’s no reservoir to cool off and reheat. A burner lights when hot water is called for and goes out when the tap closes, and the cabinet screws to the wall. In houses of this age in Evendale, the gas is usually right there; our questions are how many fixtures you run at one time, whether the existing pipe has enough capacity or needs upsizing, and where a short new vent can go. Electric models need panel room. You can finance the install, with credit decided instantly and no prepayment penalty. With a tank still in good shape and a light load, wait.',
+        body: 'With a tankless model there’s no reservoir to cool off and reheat. A burner lights when hot water is called for and goes out when the tap closes, and the cabinet screws to the wall. In houses of this age in Evendale, the gas is usually right there, so our questions are how many fixtures you run at one time, whether the existing pipe has enough capacity or needs upsizing, and where a short new vent can go; an electric model needs panel room instead. You can finance the install, with credit decided instantly and no prepayment penalty. With a tank still in good shape and a light load, wait.',
       },
       {
         title: 'Tankless Water Heater Repair in Evendale, and When You Don’t Need It',
-        body: 'Check the simple stuff before calling. Gas valve handle in line with the pipe, breaker up. Power at the outlet, since a gas tankless still needs electricity; a GFCI trip or a utility outage stops it cold. The little filter where cold water enters can clog, and a rinse clears it. A barely open faucet may not pull enough flow to start the burner, and a short cold blip when showers follow each other is just how they work. Repeating error codes, swinging temperatures, shutdowns mid-shower, ignition or flame sensor faults, scaling and leaks at valves are ours. We quote fix and replace, you choose.',
+        body: 'Check the simple stuff before calling. The gas valve handle should sit in line with the pipe and the breaker should be up. Look for power at the outlet too, since a gas tankless still needs electricity, and a GFCI trip or a utility outage stops it cold. The little filter where cold water enters can clog, and a rinse clears it. A barely open faucet may not pull enough flow to start the burner, and a short cold blip when showers follow each other is just how these units work. Repeating error codes, swinging temperatures, shutdowns mid-shower, ignition or flame sensor faults, scaling and leaks at valves are ours to handle, and we quote both the fix and a replacement so you can choose.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Evendale',
-        body: 'Minerals in any water slowly line the heat exchanger, so yearly we isolate the unit, attach a pump at its service valves and run descaling solution through until it’s clean. The inlet filter gets rinsed, the vent and condensate drain on gas models get inspected, and we test the flow and temperature at a faucet before leaving. Garage installs are quick to reach.',
+        body: 'Minerals in any water slowly line the heat exchanger, so yearly we isolate the unit, attach a pump at its service valves and run descaling solution through until it’s clean. The inlet filter gets rinsed, the vent and condensate drain on gas models get inspected, and we test the flow and temperature at a faucet before leaving. Units mounted in a garage are quick to reach, which keeps that routine simple.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Tankless Water Heaters',

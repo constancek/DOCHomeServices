@@ -39,16 +39,16 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in North Avondale',
-        body: 'Owners in North Avondale can finance a ductless system. The credit answer comes back instantly, and retiring the balance early adds no penalty. Your flat price is fixed by signature ahead of installation, so the financed amount can’t climb. Landlords with units in the bigger apartment buildings, or a two-family on a side street, can finance cooling for many units as one project.',
+        body: 'Owners in North Avondale can finance a ductless system, with a credit answer that comes back instantly and no penalty for retiring the balance early. Your flat price is fixed by signature ahead of installation, so the financed amount can’t climb. The same arrangement works at a larger scale, and landlords with units in the bigger apartment buildings, or a two-family on a side street, can finance cooling for many units as one project.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We treat old woodwork and plaster with care, and we plan line runs to stay out of sight. Licensed, insured, background-checked and drug-tested technicians, a family company since 1993, and no overtime fees.',
+      'We treat old woodwork and plaster with care and plan line runs to stay out of sight. The technicians doing that work are licensed, insured, background-checked and drug-tested, we’ve been a family company since 1993, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'What sets the cost of a mini-split in North Avondale?',
-        a: 'A single fixed figure, written up once a technician has toured the rooms and signed off by you ahead of any drilling. Head count, one zone or several, how far copper must travel through a large house, breaker or panel upgrades and mounting move it. Financing is offered.',
+        a: 'It comes as a single fixed figure, written up once a technician has toured the rooms and signed off by you ahead of any drilling. What moves it is the head count, one zone or several, how far copper must travel through a large house, any breaker or panel upgrades, and the mounting. Financing is offered.',
       },
       {
         q: 'How long is a mini-split installation in North Avondale?',

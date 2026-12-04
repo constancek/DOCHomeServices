@@ -7,7 +7,7 @@ export const hebron: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will LED garage lights start on a cold morning in Hebron?',
-      a: 'They will if they carry a cold rating. The CVG weather station sits just east of Hebron and logs a January normal low near 23°F under NOAA’s 1991 to 2020 normals, and some LEDs flicker or stay dark below their rated temperature. Unheated garages get cold-rated fixtures from us.',
+      a: 'They will if they carry a cold rating. Some LEDs flicker or stay dark below their rated temperature, and mornings in Hebron get cold enough for that to matter: the CVG weather station sits just east of Hebron and logs a January normal low near 23°F under NOAA’s 1991 to 2020 normals. An unheated garage gets close to that on a winter night, so we fit cold-rated fixtures there.',
     },
     {
       q: 'Can I add outlets when new garage lights go in at my home in Hebron?',
@@ -26,7 +26,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Hebron',
-        body: 'Three-bay and two-bay garages around Hebron tend to get rows of LED shop fixtures or slim panels, a clamp-on lamp over the workbench and a motion-sensing light beside the door to the house. Compared with whatever the builder screwed in, diodes give more light per bit of current, stay cool and keep shining for years, so ladder trips get rare. Any garage without heat should have housings certified to fire up in the cold. We plan from what fills your bays and the existing feed, choose spots, mount each fixture and test it to electrical safety standards. Garages gather dust, so wipe the lenses now and then.',
+        body: 'Three-bay and two-bay garages around Hebron tend to get rows of LED shop fixtures or slim panels, a clamp-on lamp over the workbench and a motion-sensing light beside the door to the house. Compared with whatever the builder screwed in, diodes give more light per bit of current, stay cool and keep shining for years, so ladder trips get rare. Any garage without heat should have housings certified to fire up in the cold. We plan from what fills your bays and the existing feed, choose spots, mount each fixture and test it to electrical safety standards. Garages gather dust, so wiping the lenses now and then keeps that new light at full strength.',
       },
       {
         title: 'Garage Lighting Layouts in Hebron',
@@ -43,11 +43,11 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does garage lighting cost for a home in Hebron?',
-        a: 'It comes down to how many fixtures you want across the bays, the layout, the wiring and whether a dedicated circuit is needed. A flat rate arrives before starting, overtime fees never apply, and financing is open to qualifying homeowners.',
+        a: 'It comes down to how many fixtures you want across the bays, the layout, the wiring and whether a dedicated circuit is needed. Once we’ve seen the garage, a flat rate arrives before starting. Overtime fees never apply, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long will a garage lighting install take in Hebron?',
-        a: 'Most take a few hours. Newer garages with open, reachable ceilings tend to move quickly, while a new circuit or extra receptacles add time. You get a clear picture of the schedule along with the price.',
+        a: 'Most take a few hours. Newer garages with open, reachable ceilings tend to move quickly, while a new circuit or extra receptacles add time because there is more wire to run. You get a clear picture of the schedule along with the price, so you can plan the day around it.',
       },
       {
         q: 'What are the best fixtures for a big garage in Hebron?',

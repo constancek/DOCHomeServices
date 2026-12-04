@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in Northbrook often comes down to one switch beside the kitchen door, since lights that come on from indoors actually get used. Census figures place the typical house at 1970, and many from that era have a slab or deck off the kitchen with a lone porch lamp and maybe one receptacle on the siding. Condo and apartment buildings are for their owners and associations. We look over the patio, trace how a branch circuit can reach it, and price it before any sod is lifted.',
+    'Patio lighting in Northbrook often comes down to one switch beside the kitchen door, since lights that come on from indoors actually get used. Census figures place the typical house at 1970, and many from that era have a slab or deck off the kitchen with a lone porch lamp and maybe one receptacle on the siding. Houses like that are our usual patio job, while condo and apartment buildings are for their owners and associations to arrange. We look over the patio, trace how a branch circuit can reach it, and price it before any sod is lifted.',
   commonIntro:
     'Around Colerain Avenue and Pippin Road, the calls share a theme, a 1960s or 1970s patio that got one light and stopped, and four requests repeat.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Northbrook',
-        body: 'The grill or outdoor kitchen earns the sharpest task light, pointed down at the counter so you can judge doneness. Above the table, a warm, steady wash beats one harsh flood. Lounge chairs get the gentlest glow, while deck stairs and the slab’s outer edge each pick up a low marker so nobody misjudges a step. Shrinking the dark gaps behind the house is a side benefit. Should yard lighting come later, it can follow the same plan, and our crew wires and tests all of it to code.',
+        body: 'The grill or outdoor kitchen earns the sharpest task light, pointed down at the counter so you can judge doneness. Above the table, a warm, steady wash beats one harsh flood, and lounge chairs get the gentlest glow of all. Deck stairs and the slab’s outer edge each pick up a low marker so nobody misjudges a step, and with all of that in place, the dark gaps behind the house shrink as a side benefit. Should yard lighting come later, it can follow the same plan, and our crew wires and tests all of it to code.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Northbrook',
-        body: 'If no outdoor receptacle sits by the patio, or the slider switch should control the fixtures, we pull a branch circuit from the service panel. It usually threads through an eave soffit or a covered patio ceiling, now and then beneath a ribbon of turf. GFCI guards it, splices sit in covered outdoor boxes, never taped, and you hear the cost first. Inspection Bureau, Inc. (IBI) reviews the permit we pull where needed.',
+        body: 'If no outdoor receptacle sits by the patio, or you want the slider switch to control the fixtures, we pull a branch circuit from the service panel. The run usually threads through an eave soffit or a covered patio ceiling, now and then beneath a ribbon of turf. Because it ends up outdoors, GFCI guards it and every splice sits in a covered outdoor box, never taped, and you hear the cost before we start. Where a permit is needed we pull it, and Inspection Bureau, Inc. (IBI) reviews the work.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Patio Lighting',

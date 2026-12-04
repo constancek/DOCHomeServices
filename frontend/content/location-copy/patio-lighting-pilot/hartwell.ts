@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Hartwell',
-        body: 'Prewar porches in this neighborhood generally call for a ceiling fixture or a matched pair of wall lanterns flanking the door. Beneath the porch roof, fixtures need damp ratings, and past the roof line they need wet ratings. Indoor lights that have weathered outside for years get swapped for ones rated for their exact spot. Behind the house, strings look tidy on a support cable with strain relief, so no bulb ever hangs by its wiring. Riser lights on porch stairs help as well. If a porch light quits, try its wall switch and then the breaker.',
+        body: 'Prewar porches in this neighborhood generally call for a ceiling fixture or a matched pair of wall lanterns flanking the door. Beneath the porch roof, fixtures need damp ratings, and past the roof line they need wet ratings, so indoor lights that have weathered outside for years get swapped for ones rated for their exact spot. Behind the house, strings look tidy on a support cable with strain relief, so no bulb ever hangs by its wiring, and riser lights on the porch stairs help with footing. If a porch light simply quits, try its wall switch and then the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Hartwell',
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Hartwell',
-        body: 'Older houses here often have no outdoor receptacle whatsoever, so the job begins with a fresh circuit that exits the basement wall, tracks a soffit or slips beneath a little sod, and you hear its cost first. An indoor switch can run it. GFCI protection covers each circuit, with weatherproof boxes instead of taped splices. Inspection Bureau, Inc. (IBI) handles electrical permits for the city, and we file one wherever the work requires it.',
+        body: 'Older houses here often have no outdoor receptacle whatsoever, so the job begins with a fresh circuit that exits the basement wall, tracks a soffit or slips beneath a little sod, and you hear its cost first. That circuit can be run from an indoor switch, and GFCI protection covers it, with weatherproof boxes instead of taped splices. Inspection Bureau, Inc. (IBI) handles electrical permits for the city, and we file one wherever the work requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Patio Lighting',

@@ -29,16 +29,16 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Before you book anything, do a few quick checks. Replace a clogged furnace filter, switch the thermostat to cool with its fan on auto, and push a tripped AC breaker back on once. If the house starts cooling, you can skip the service call. Call us when the breaker trips again, the outdoor unit hums without the fan turning, or ice coats the refrigerant line. The technician inspects both halves of the system, tells you what broke, and names a set price that waits on your approval. We confirm the repair by measuring the cooled air at the registers.',
+        body: 'Before you book anything, a few quick checks can rule out the simple causes. Replace a clogged furnace filter, switch the thermostat to cool with its fan on auto, and push a tripped AC breaker back on once. If the house starts cooling, you can skip the service call. If the breaker trips again, the outdoor unit hums without the fan turning, or ice coats the refrigerant line, the fault is inside the equipment, and that is when to call us. The technician inspects both halves of the system, tells you what broke, and names a set price that waits on your approval. Once the repair is done, we confirm it by measuring the cooled air at the registers.',
       },
       {
         title: 'Repair or Replace Your AC in Monfort Heights?',
-        body: 'Base the decision on the equipment’s age, which you’ll find on the outdoor unit’s label. A 1950s Monfort Heights house might have a condenser installed three summers ago that is well worth repairing. A 2002 subdivision home could still run its original unit. When a system past roughly 12 years loses its compressor, or the coil over the furnace leaks, replacement is usually the better spend. We handle the permit on a replacement. Until you decide, a unit low on refrigerant or with a matted outdoor coil runs longer each afternoon, and your Duke Energy bill shows it.',
+        body: 'Base the decision on the equipment’s age, which you’ll find on the outdoor unit’s label. A 1950s house in Monfort Heights might have a condenser installed three summers ago that is well worth repairing, while a 2002 subdivision home could still run its original unit. When a system past roughly 12 years loses its compressor, or the coil over the furnace leaks, replacement is usually the better spend, and we handle the permit if you go that way. Until you decide, a unit low on refrigerant or with a matted outdoor coil runs longer each afternoon, and your Duke Energy bill shows it.',
       },
     ],
     whyTitle: 'Why Monfort Heights Homeowners Call Us',
     whyParagraph:
-      'Monfort Heights homeowners want an honest call on repair versus replacement, and we give one even when it means a smaller job. Every technician is licensed and insured, and nothing starts until you accept the quoted rate.',
+      'Homeowners in Monfort Heights want an honest call on repair versus replacement, and we give one even when it means a smaller job for us. Every technician is licensed and insured, and nothing starts until you accept the quoted rate.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Monfort Heights?',

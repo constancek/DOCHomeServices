@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'In Terrace Park, nearly every home is a detached house, and Census figures put the median build year at 1954, with 42.4% built in the 1940s and 1950s. The ductless heads we service in the village went up decades later, mostly to cool a sunroom, a finished attic or a rear addition, their copper lines dropping down a rear wall to the condenser. Owners, not landlords, make the call here. We track down the fault and settle the price with you before work begins.',
   emergencyParagraph:
-    'A finished attic in Terrace Park with a dead head gets risky for an older parent, a baby or someone with lung trouble, and the National Weather Service puts about 21 days a year at 90F or more. If water reaches the ceiling below, kill that breaker. Most calls see us the same day, weekends included.',
+    'A finished attic in Terrace Park with a dead head gets risky for an older parent, a baby or someone with lung trouble, especially since the National Weather Service puts about 21 days a year at 90F or more. If water from the head reaches the ceiling below, kill that breaker. Most calls see us the same day, weekends included.',
   commonIntro:
     'Ductless repairs in Terrace Park are nearly all in postwar houses with a room the original system never cooled well. These four come up most.',
   localFaqs: [
@@ -38,7 +38,7 @@ export const terracePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Attics, sunrooms and additions account for most of the ductless heads we look after in the village, and the business has been family-run since 1993. Every technician holds a license and insurance, and you approve a flat price first.',
+      'Attics, sunrooms and additions account for most of the ductless heads we look after in the village. Whoever comes out from our business, family-run since 1993, holds a license and insurance, and you approve a flat price before any repair starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a mini-split in Terrace Park?',

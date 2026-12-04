@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton heat is mostly newer equipment fitted into old buildings. Census figures show 80.4% of homes were built in 1939 or earlier, and most sit in rowhouses and small apartment buildings, so furnaces end up in basements, closets and tight mechanical spaces. Gas and electric heat are close to even here. A gas furnace in a shared basement and an electric furnace in a third-floor unit need different fixes, and Duke Energy Ohio supplies the gas. We pin down the fault and give you the price first.',
+    'Heat in Pendleton mostly means newer equipment fitted into old buildings. Census figures show 80.4% of homes were built in 1939 or earlier, and most sit in rowhouses and small apartment buildings, so furnaces end up in basements, closets and tight mechanical spaces. Gas and electric heat are close to even here, with Duke Energy Ohio supplying the gas, and that split shapes the work: a gas furnace in a shared basement and an electric furnace in a third-floor unit need different fixes. We pin down the fault and give you the price first.',
   emergencyParagraph:
-    'In Pendleton’s older brick buildings, a dead furnace is hardest on babies, older neighbors and anyone who is sick. The National Weather Service puts January lows near 23 degrees, cold enough for exposed pipes to freeze in an unheated unit. We repair gas and electric furnaces, most of them the same day, weekends included.',
+    'In Pendleton’s older brick buildings, a dead furnace is hardest on babies, older neighbors and anyone who is sick, and the plumbing is at risk as well. The National Weather Service puts January lows near 23 degrees, cold enough for exposed pipes to freeze in an unheated unit. We repair gas and electric furnaces, most of them the same day, weekends included.',
   commonIntro:
     'Pendleton heat runs through Italianate rowhouses, old tenement buildings and a few newer condos. These furnace repairs come up most:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Why is my Pendleton furnace blowing cold air?',
-        a: 'Confirm the thermostat is calling for heat with the fan set to auto. A dirty filter can trip a high-limit switch, which shuts off the burners while the fan keeps going. On electric furnaces, a burned element or tripped breaker is common. If a clean filter doesn’t fix it, call us.',
+        a: 'Often it’s a setting or a filter. First confirm the thermostat is calling for heat with the fan set to auto. A dirty filter can trip a high-limit switch, which shuts off the burners while the fan keeps going, so the air comes out cold. On electric furnaces, a burned element or tripped breaker is common. If a clean filter doesn’t fix it, call us and we’ll find the cause.',
       },
     ],
   },

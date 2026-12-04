@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg was laid out in 1796 on the East Fork, and its plumbing reflects that history. Close to three in ten homes date from 1939 or before, per Census figures, an era of cast-iron soil stacks and galvanized supply that rusts shut from within. The median home is from 1961, a period when copper became the norm. Most houses stand alone on their lots, and almost four in ten households rent. Before any pipe is cut, we show you the damage and put a flat price in writing.',
+    'Williamsburg was laid out in 1796 on the East Fork, and its plumbing reflects that history. Close to three in ten homes date from 1939 or before, per Census figures, an era of cast-iron soil stacks and galvanized supply that rusts shut from within. The median home is from 1961, a period when copper became the norm. Most houses stand alone on their lots, and almost four in ten households rent, so the owner or landlord sees the damage before any pipe is cut, along with a flat price in writing.',
   emergencyParagraph:
-    'Shut the main the instant a pipe gives way, before plaster and wood floors soak it up. Mold sets in where things stay wet, and people with asthma suffer most. On a January night near 23°F, the NOAA average low, pipe in an exterior wall can split. Same-day service reaches most burst pipes, weekends included.',
+    'Shut the main the instant a pipe gives way, before plaster and wood floors soak it up, because mold sets in where things stay wet and people with asthma suffer most. Most of these breaks start with cold, since on a January night near 23°F, the NOAA average low, pipe in an exterior wall can split. Same-day service reaches most burst pipes, weekends included.',
   commonIntro:
     'In Williamsburg, a house from before the war and one from the 1980s fail in different ways, yet these signs come up in both.',
   localFaqs: [

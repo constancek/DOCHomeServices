@@ -31,20 +31,20 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A South Cumminsville house with no record of electrical work is the classic case, along with a sale, a purchase or a big new appliance such as an EV charger. Lights that flicker across several rooms or ungrounded outlets throughout also justify a visit. Before calling, hunt for a tripped GFCI: bathroom, kitchen, garage and the outdoor outlets, since one of them can shut down several others. Press reset. A lone breaker that flips back on and stays on needs nothing from us. At the end of our visit you get the findings in writing.',
+        body: 'A South Cumminsville house with no record of electrical work is the classic case for an inspection, along with a sale, a purchase or a big new appliance such as an EV charger. Lights that flicker across several rooms or ungrounded outlets throughout also justify a visit. Some dead outlets have a simpler cause, so before calling, hunt for a tripped GFCI in the bathroom, kitchen, garage and outdoor outlets, since one of them can shut down several others, and press reset. A lone breaker that flips back on and stays on needs nothing from us. When we do come out, you get the findings in writing at the end of the visit.',
       },
       {
         title: 'Inspection, Repair or Rewire in South Cumminsville?',
-        body: 'Judge by the results rather than the build date. Our electrician might find a neutral that has worked loose, or a bathroom outlet with no GFCI; both are small repairs. A worn or undersized panel is swapped for a new one. When most rooms still run on cloth or knob-and-tube wire, you see two prices side by side, one for a rewire and one for patching the worst runs. Ours is a safety inspection. The official kind follows permitted work only, and in that case we pull the permit and arrange the inspection. Hire us for the fixes or don’t; the report stays yours.',
+        body: 'Judge by the results rather than the build date. Our electrician might find a neutral that has worked loose, or a bathroom outlet with no GFCI; both are small repairs. A worn or undersized panel is swapped for a new one. When most rooms still run on cloth or knob-and-tube wire, you see two prices side by side, one for a rewire and one for patching the worst runs. Keep in mind that ours is a safety inspection; the official kind follows permitted work only, and in that case we pull the permit and arrange the inspection. Hire us for the fixes or don’t; the report stays yours.',
       },
     ],
     whyTitle: 'Why South Cumminsville Homeowners Call Us',
     whyParagraph:
-      'Seven in ten homes here are lived in by their owners, and plenty of those houses are older than their owners. Family run since 1993, we send licensed, insured electricians who have passed background checks and drug screening.',
+      'Seven in ten homes here are lived in by their owners, and plenty of those houses are older than their owners, so our report usually goes to the person who lives with the wiring. Family run since 1993, we send licensed, insured electricians who have passed background checks and drug screening.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in South Cumminsville?',
-        a: 'One flat price, given to you before any testing starts. It moves with two things, how big the house is and why you want the report: tracing every circuit in a 1930s house for a buyer is a longer job than checking capacity for one new circuit. There are no overtime fees, and nothing proceeds without your OK.',
+        a: 'You get one flat price, given before any testing starts. It moves with two things, how big the house is and why you want the report, since tracing every circuit in a 1930s house for a buyer is a longer job than checking capacity for one new circuit. There are no overtime fees, and nothing proceeds without your OK.',
       },
       {
         q: 'What does an electrical inspection of a South Cumminsville house cover?',

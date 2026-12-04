@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Off Rose Hill and Clinton Springs avenues, indoor lighting in North Avondale tends to begin with pre-war rooms still leaning on one light apiece. Census figures show close to two in three homes predate 1940, while many other households rent in apartment buildings. In the older houses, plaster ceilings, ungrounded boxes and switch legs with no neutral come up often. Owners, landlords and associations relighting units and corridors all hire us. We drop the fixture, show you the box and quote a flat price before any wire changes.',
+    'Off Rose Hill and Clinton Springs avenues, indoor lighting in North Avondale tends to begin with pre-war rooms still leaning on one light apiece. Census figures show close to two in three homes predate 1940, while many other households rent in apartment buildings, so the work splits between old houses and multi-unit buildings. In the older houses, plaster ceilings, ungrounded boxes and switch legs with no neutral come up often, and in the buildings, owners, landlords and associations hire us to relight units and corridors. We drop the fixture, show you the box and quote a flat price before any wire changes.',
   commonIntro:
     'In North Avondale, calls come from old houses in styles from Queen Anne to Prairie, and from the apartment buildings around them.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in North Avondale',
-        body: 'We plan a house in North Avondale as one whole, so the kitchen, dining room and stair hall feel related. In the kitchen, we aim strong light down at the counters and the range. Dining and living rooms take layers, with a ceiling fixture or sconces for general light and accent light picking out woodwork or a fireplace. Stairs and long halls can take recessed or flush fixtures that light each step. Upstairs, bedrooms and baths receive fixtures in keeping with a Queen Anne or Prairie interior. When a fixture goes out, rule out the bulb first, then the switch, then the breaker.',
+        body: 'We plan a house in North Avondale as one whole, so the kitchen, dining room and stair hall feel related. In the kitchen, we aim strong light down at the counters and the range. Dining and living rooms take layers, with a ceiling fixture or sconces for general light and accent light picking out woodwork or a fireplace. Stairs and long halls can take recessed or flush fixtures that light each step. Upstairs, bedrooms and baths receive fixtures in keeping with a Queen Anne or Prairie interior. Once that plan is in, upkeep stays simple: when a fixture goes out, rule out the bulb first, then the switch, then the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in North Avondale',
-        body: 'In North Avondale, wiring decides how far a lighting plan can reach. Old ceiling boxes lacking a ground cut into the list of fixtures we will hang, and switch boxes lacking a neutral leave many smart switches lifeless on the wall. Both have remedies, best planned before anything is ordered. When a room wants updated wiring or an extra circuit, we explain the reason and cost first. We study how each room is lived in, plan the routing, install and test, bringing every splice up to current code. City electrical permits run through Inspection Bureau, Inc. (IBI), and we take out one whenever the work requires it.',
+        body: 'In North Avondale, the wiring decides how far a lighting plan can reach. Old ceiling boxes without a ground limit which fixtures we will hang, and switch boxes without a neutral leave many smart switches lifeless on the wall. Both have remedies, and they are best planned before anything is ordered, so a new fixture or switch doesn’t arrive with nowhere to go. When a room needs updated wiring or an extra circuit, we explain the reason and the cost first. The work itself follows the room: we study how it is lived in, plan the routing, then install and test, bringing every splice up to current code along the way. City electrical permits run through Inspection Bureau, Inc. (IBI), and we take one out whenever the work requires it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in North Avondale',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Light over the kitchen counters is the LED request we get most in Loveland. Census figures set the median house at 1985, and most homes up on the hills went in after 1980, so many have open kitchens whose upper cabinets cast a shadow line right where you chop, plus ceilings already holding recessed cans. The older streets down by the river keep more dimmers picked for incandescent bulbs. Around a quarter of homes are rented, many in apartment buildings. We see what you have, then quote before work begins.',
+    'Light over the kitchen counters is the LED request we get most in Loveland. Census figures set the median house at 1985, and most homes up on the hills went in after 1980, so many have open kitchens whose upper cabinets cast a shadow line right where you chop, plus ceilings already holding recessed cans. The older streets down by the river keep more dimmers picked for incandescent bulbs. Around a quarter of homes are rented, many in apartment buildings, and in those the owner decides. Whatever the house, we see what you have, then quote before work begins.',
   commonIntro:
     'Hillside subdivisions from the 1980s on and a few older streets near the river make up most of Loveland, and LED calls from both usually begin with one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Loveland',
-        body: 'Most conversions here start in the kitchen. Someone tires of cooking in their own shadow, the recessed cans go dark one by one, or the family room feels patchy. An incandescent bulb turned most of its power into heat. An LED sends current through a semiconductor that glows directly, so the electricity mostly becomes light and the lamp keeps going far longer. Choices run from recessed LED overhead to under-cabinet strips for the work surface and accent strips along shelving. We study the room, pick fixtures and spots, plan the wiring, install, test and confirm code. If one light quits, try a new bulb and the breaker.',
+        body: 'Most conversions here start in the kitchen, when someone tires of cooking in their own shadow, the recessed cans go dark one by one, or the family room feels patchy. The switch makes sense once you see how differently the two bulbs work. An incandescent bulb turned most of its power into heat, while an LED sends current through a semiconductor that glows directly, so the electricity mostly becomes light and the lamp keeps going far longer. Choices run from recessed LED overhead to under-cabinet strips for the work surface and accent strips along shelving. We study the room, pick fixtures and spots, plan the wiring, install, test and confirm code. If one light quits later, try a new bulb and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Loveland',
-        body: 'Under-cabinet light needs a power feed tucked along or above the cabinets, and recessed housings are wired through the ceiling, so neither one is a bulb change. A kitchen gaining several fixtures may need its own new circuit. Down near the river, older dimmers were sized for incandescent loads, so LEDs make them buzz or flicker, and a dimmer made for LED is the small, ordinary cure. Tired switches or older wiring get brought to current code. The city contracts its electrical inspections to Inspection Bureau, Inc., we take out a permit wherever the work requires it, and you approve the wiring cost up front.',
+        body: 'Under-cabinet light needs a power feed tucked along or above the cabinets, and recessed housings are wired through the ceiling, so neither one is a bulb change. A kitchen gaining several fixtures may need its own new circuit. Down near the river, older dimmers were sized for incandescent loads, so LEDs make them buzz or flicker, and a dimmer made for LED is the small, ordinary cure, while any tired switches or older wiring we find along the way get brought to current code. The city contracts its electrical inspections to Inspection Bureau, Inc., we take out a permit wherever the work requires it, and you approve the wiring cost up front.',
       },
       {
         title: 'LED Color Temperature by Room in Loveland',
-        body: 'For kitchens and baths in Loveland, 3000K is the usual pick, clean and bright without a blue tinge. Under the cabinets, look for a strip with high color rendering, which keeps fruit and cutting boards looking true. Living rooms and bedrooms should go warmer. A dimmer on the kitchen ceiling lights lets the same room handle dinner prep and a quiet evening.',
+        body: 'For kitchens and baths in Loveland, 3000K is the usual pick, clean and bright without a blue tinge. Under the cabinets, look for a strip with high color rendering, which keeps fruit and cutting boards looking true. Living rooms and bedrooms should go warmer, since those are rooms for winding down. Back in the kitchen, a dimmer on the ceiling lights lets the same room handle dinner prep and a quiet evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for LED Lighting',

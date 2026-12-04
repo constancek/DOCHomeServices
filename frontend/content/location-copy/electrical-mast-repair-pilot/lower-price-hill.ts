@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'At the foot of the hill, about two of every three homes went up before 1940, and renters make up over four in five households, Census figures say. Many buildings are doubles or hold three or four apartments, so a mast call here comes from whoever owns the building. A pipe that old tends to rise through the roof, wrapped in flashing and fed by cable that have seen generations of weather. We look over everything from the weatherhead to the meters, and the owner okays the price first.',
+    'At the foot of the hill, about two of every three homes went up before 1940, and renters make up over four in five households, Census figures say. Many buildings are doubles or hold three or four apartments, so a mast call here comes from whoever owns the building. On a building that old, the mast pipe tends to rise through the roof, wrapped in flashing and fed by cable that has seen generations of weather. We look over everything from the weatherhead to the meters, and the owner okays the price first.',
   emergencyParagraph:
-    'Sparks spitting from the weatherhead, a mast swinging loose after a limb caught it, or one unit gone dark while the others still have power need fast attention. Assume any fallen wire is live, stay back and ring Duke Energy Ohio. Tenants should get word to the landlord quickly. Owners can usually have us there that day, weekends too.',
+    'Sparks spitting from the weatherhead, a mast swinging loose after a limb caught it, or one unit gone dark while the others still have power all need fast attention. Assume any fallen wire is live, stay back and ring Duke Energy Ohio. In a rental, tenants should get word to the landlord quickly, and owners can usually have us there that day, weekends too.',
   commonIntro:
     'People living in or renting out the old doubles here usually report one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Lower Price Hill',
-        body: 'Owners here want to know whether the old mast can stay. If it stands plumb, we fix what’s there, maybe a strap, a new seal on the weatherhead or flashing rebuilt where the pipe leaves the roof. A kinked, rusted-out or storm-wrecked mast gets replaced, as does any cable with a brittle or chalky jacket, since no tape makes that safe. On a building from before 1940, our electrician opens the panel, studies the meter sockets and follows the cable before drawing up a new mast, so it fits the building as built. If the wiring inside has run its course, home rewiring is worth a conversation.',
+        body: 'Owners here usually want to know first whether the old mast can stay. If it stands plumb, we fix what’s there, which may mean a strap, a new seal on the weatherhead or flashing rebuilt where the pipe leaves the roof. A kinked, rusted-out or storm-wrecked mast gets replaced, as does any cable with a brittle or chalky jacket, since no tape makes that safe. On a building from before 1940, our electrician opens the panel, studies the meter sockets and follows the cable inside before drawing up a new mast, so it fits the building as built. That look behind the meter sometimes shows the wiring inside has run its course too, and if so, home rewiring is worth a conversation alongside the mast.',
       },
       {
         title: 'Storm Damage to Service Masts in Lower Price Hill',
-        body: 'Weather, more than age, sends us to masts in this part of the city. When a branch falls across the overhead wires, the pull lands on the pipe bolted to the building, not the pole. Wind does a slower version of the same thing. A bend becomes a real problem once the seal around the roof opening cracks or a wire clamp works free, since rain follows and the building stays dark until it’s fixed. Storm damage to the owner’s equipment is for the owner’s insurer, not the utility. Once it blows over, cross the street to see whether the mast is plumb and each meter sits flush.',
+        body: 'Weather, more than age, sends us to masts in this part of the city. When a branch falls across the overhead wires, the pull lands on the pipe bolted to the building, not the pole, and wind does a slower version of the same thing. A bend becomes a real problem once the seal around the roof opening cracks or a wire clamp works free, since rain follows and the building stays dark until it’s fixed. Because the damage is to the owner’s equipment, it is for the owner’s insurer, not the utility. Once the storm blows over, cross the street to see whether the mast is plumb and each meter sits flush.',
       },
       {
         title: 'The Utility’s Side and Yours in Lower Price Hill',
-        body: 'Where the overhead wires clamp onto the building is the dividing line. The wires back to the pole and the meters belong to the utility, and everything below the clamp, mast and weatherhead through riser, cable and meter housings, belongs to the owner. The utility cuts power, our electrician generally needs one working day, an inspector approves, and the building comes back on. Tenants deserve notice, so the permit goes in the day the owner books.',
+        body: 'Where the overhead wires clamp onto the building is the dividing line. The wires back to the pole and the meters belong to the utility, and everything below the clamp, mast and weatherhead through riser, cable and meter housings, belongs to the owner. The utility cuts power, our electrician generally needs one working day, an inspector approves, and the building comes back on. Because tenants deserve notice of that outage, the permit goes in the day the owner books, so the dates are settled early.',
       },
     ],
     whyTitle: 'Why Building Owners in Lower Price Hill Choose Us for Mast Repair',

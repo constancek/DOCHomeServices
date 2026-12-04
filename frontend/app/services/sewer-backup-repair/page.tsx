@@ -125,9 +125,11 @@ export default function SewerBackupRepairPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Sewer backup repair across {site.serviceArea} usually means finding the reason the line
             keeps closing and fixing that. In older neighborhoods the cause is most often tree roots in
-            a clay or cast iron joint, and after a flood it can be silt packed into the main. Sometimes
-            the blockage sits in the public sewer instead of your lateral. A camera inspection tells us
-            which, and you get a written flat-rate price to approve before we touch the pipe.
+            a clay or cast iron joint, and after a flood it can be silt packed into the main. Other
+            times the line on your property is fine and the blockage sits in the public sewer instead
+            of your lateral. Those three call for very different repairs, so a camera inspection tells
+            us which one you have, and you get a written flat-rate price to approve before we touch the
+            pipe.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -135,9 +137,11 @@ export default function SewerBackupRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Sewage in the basement is contaminated water, so keep children and pets out of the room and
-            stop running water upstairs. Inside the City of Cincinnati, the Metropolitan Sewer District
-            needs a backup reported within 48 hours, so make that call early. Most backup calls get a
-            plumber the same day, weekends included.
+            stop running water upstairs, since every flush or load of laundry ends up on that floor. Once
+            the water stops rising, there is a deadline to keep in mind: inside the City of Cincinnati,
+            the Metropolitan Sewer District needs a backup reported within 48 hours, so make that call
+            early rather than after the cleanup. The line itself still has to be cleared, and most
+            backup calls get a plumber the same day, weekends included.
           </p>
         </MainWithSidebar>
       </section>

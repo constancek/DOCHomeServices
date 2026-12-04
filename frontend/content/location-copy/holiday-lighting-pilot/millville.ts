@@ -35,12 +35,12 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Millville',
-        body: 'Roof, shrubs and drive together ask more of the wiring than a lone porch receptacle should give, so the load gets divided between circuits. Each outside run sits behind GFCI protection, with plugs and splices rated for wet weather. When a section blinks out, try the reset button on that GFCI and look at the breaker, and pull any strand whose plug feels warm. We come back for mid-season fixes, and the January removal date goes down when you book.',
+        body: 'Lighting the roof, the shrubs and the drive at once draws more than one porch receptacle was ever meant to supply, which is why we spread that load over more than one circuit. Every outdoor run is protected by a GFCI, and the plugs and splices we use are rated for rain and snow. If part of the display goes dark, press reset on the GFCI feeding it and check the breaker, and unplug any strand with a warm plug. Our crew returns for repairs during the season, and your January takedown is scheduled at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Holiday Lighting',
     whyParagraph:
-      'Our crews are licensed and insured. They plan around the ranch and yard you actually have, clip commercial-grade lights so they stay put, split the circuits, quote a flat price up front and pencil in removal before hanging anything.',
+      'Every crew we send is licensed and insured, and it designs for your own ranch and yard rather than a stock layout. Commercial-grade lights get clipped so they hold, circuits get split, the flat price is quoted first, and removal is on the calendar before a single strand goes up.',
     sharedFaqs: [
       {
         q: 'What goes into the price of holiday lighting in Millville?',

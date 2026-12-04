@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison is one of the newer towns we cover: Census figures put the median home at 1992, and 42.4% were built in 2000 or later. Most visits here are to a garage or utility-room tank, an easy job of draining, a rod check and a valve test. Electric heat runs many houses in town, so we test plenty of elements. Apartment heaters sit in closets, one per unit, and the landlord decides when they’re serviced. Price comes first, always, and we’ll say if a tank isn’t worth it.',
+    'Harrison is one of the newer towns we cover: Census figures put the median home at 1992, and 42.4% were built in 2000 or later. That keeps most visits simple, usually a garage or utility-room tank that needs draining, a rod check and a valve test. Electric heat runs many houses in town, so we test plenty of elements. Apartment heaters sit in closets, one per unit, and the landlord decides when they’re serviced. Whoever books, the price comes first, always, and we’ll say if a tank isn’t worth it.',
   commonIntro:
     'In Harrison, a heater that still works usually gets booked because of one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'My apartment in Harrison has its own water heater. Do I book the service?',
-      a: 'Your landlord does; the heater is part of the rental. Ohio’s ORC 5321.04 says owners keep supplied appliances safe and working (A)(4) and provide reasonable hot water (A)(6). We service water heaters, not leases. Put noise or short hot water in writing to the owner.',
+      a: 'Your landlord does, because the heater is part of the rental. Ohio’s ORC 5321.04 says owners keep supplied appliances safe and working (A)(4) and provide reasonable hot water (A)(6), so a noisy tank or short hot water is theirs to sort out. Put the noise or the shortage in writing to the owner, who books the service; we service water heaters, not leases.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three kinds of tank in Harrison earn a service: one that heats fine yet nobody has drained since the builder left, one in a house you closed on without a single receipt, and one that has lately begun to pop. A landlord with a building of apartments here can have every closet heater done in a single visit. Two kinds don’t. A tank weeping through its shell is finished, flush or no flush, so we’d price the replacement. And with rust-colored hot water, or a heater that’s obviously spent, we’d tell you to bank the money for the new one. Yearly service is our standing advice.',
+        body: 'Three kinds of tank in Harrison earn a service: one that heats fine yet nobody has drained since the builder left, one in a house you closed on without a single receipt, and one that has lately begun to pop. A landlord with a building of apartments here can have every closet heater done in a single visit. Two kinds don’t earn it. A tank weeping through its shell is finished, flush or no flush, so we’d price the replacement, and with rust-colored hot water, or a heater that’s obviously spent, we’d tell you to bank the money for the new one. For every healthy tank, yearly service is our standing advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Harrison',
-        body: 'A tank in Harrison gets the flush and anode check, electric or gas. Tankless units are descaled, which means a cleaning solution is pumped through the heat exchanger, and the inlet filter is cleaned out. Electric models get elements and wiring checked; gas models get flame and venting. If an old tank eventually gives up, tankless is one option, and we won’t push it.',
+        body: 'A tank in Harrison gets the flush and anode check, electric or gas, and the remaining checks depend on what heats the water: electric models get elements and wiring checked, and gas models get flame and venting. Tankless units are descaled, which means a cleaning solution is pumped through the heat exchanger, and the inlet filter is cleaned out. If an old tank eventually gives up, tankless is one option, and we won’t push it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Harrison Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In Harrison our work is newer houses and apartment closets, electric and gas alike. Licensed and insured technicians, every one background-checked and drug-tested, and a satisfaction guarantee: we make it right, or you don’t pay.',
+      'In Harrison our work is newer houses and apartment closets, electric and gas alike. Every technician is licensed, insured, background-checked and drug-tested, and the work carries a satisfaction guarantee: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What’s the cost of water heater maintenance in Harrison?',

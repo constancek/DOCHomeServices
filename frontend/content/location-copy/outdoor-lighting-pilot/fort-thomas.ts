@@ -27,11 +27,11 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Fort Thomas',
-        body: 'Lanterns and floods fastened to the house, such as the porch light, a side-door fixture, garage lights and motion-activated security floods, are wired at line voltage. The steps, walk and lawn get low-voltage lighting fed by a 12-volt transformer, with step lights at each landing, walk lights on the way up and uplights under the trees. Out in the weather, a fitting made for indoors corrodes within a season or two, so we only hang fixtures labeled for wet locations. LED keeps the load small on older wiring. If a porch light dies, check the bulb, the switch and the breaker, and press reset on a tripped GFCI.',
+        body: 'Lanterns and floods fastened to the house, such as the porch light, a side-door fixture, garage lights and motion-activated security floods, are wired at line voltage. Out on the steps, walk and lawn, the lighting switches to low voltage fed by a 12-volt transformer, with step lights at each landing, walk lights on the way up and uplights under the trees. Every one of those spots sits in the weather, where a fitting made for indoors corrodes within a season or two, so we only hang fixtures labeled for wet locations, and LED keeps the load small on older wiring. If a porch light dies, check the bulb, the switch and the breaker, and press reset on a tripped GFCI.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Fort Thomas',
-        body: 'Slopes change how light behaves. A fixture mounted at the top of a flight throws glare down at anyone climbing, and one at the bottom leaves the upper treads in shadow, so light goes in at every change in level, aimed at the ground. First we walk the property with you, from the curb up to the porch and around the back. Laid out that way, the steps are safer, a lit side yard leaves less cover for unwanted activity, and an older facade reads well from the street below. Brightness gets set on site.',
+        body: 'Slopes change how light behaves. A fixture mounted at the top of a flight throws glare down at anyone climbing, and one at the bottom leaves the upper treads in shadow, so light goes in at every change in level, aimed at the ground. To find those changes, we first walk the property with you, from the curb up to the porch and around the back. Laid out that way, the steps are safer, a lit side yard leaves less cover for unwanted activity, and an older facade reads well from the street below. The final adjustment happens on site, where we set the brightness.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Fort Thomas',
@@ -44,11 +44,11 @@ export const fortThomas: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does outdoor lighting cost on a hillside lot in Fort Thomas?',
-        a: 'On a slope, distance is the variable, because power may have to travel up a flight of steps or down to a lawn. The fixture count and style matter too, as does line voltage on the house versus low voltage on the steps, plus trenching or a new circuit. One flat rate comes first, and qualifying homeowners can finance.',
+        a: 'On a slope, distance is the variable, because power may have to travel up a flight of steps or down to a lawn before it reaches a fixture. The fixture count and style matter too, as does line voltage on the house versus low voltage on the steps, plus any trenching or a new circuit. Once we have walked the hill with you, one flat rate comes first, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long will outdoor lighting take to install at my home in Fort Thomas?',
-        a: 'Most projects are done within one day. A porch fixture plus step lights along one flight usually fits. Long trenches up a steep yard, lighting on several levels or a new circuit at the panel take longer, and you hear that before the work is booked.',
+        a: 'Most projects are done within one day, and a porch fixture plus step lights along one flight usually fits inside that. Long trenches up a steep yard, lighting on several levels or a new circuit at the panel all stretch the schedule, and you hear that before the work is booked so the timing holds no surprises.',
       },
       {
         q: 'Should the steps and yard in Fort Thomas be lit with low-voltage lights?',

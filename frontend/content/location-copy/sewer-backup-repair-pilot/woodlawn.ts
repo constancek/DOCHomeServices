@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'In Woodlawn, grease and sagging pipe, more than roots, sit behind most sewer backups, because the housing is young. Census figures place the median home at 1987, and half the units are in buildings of five or more, where many kitchens empty into one line and one clog can reach a row of apartments. Two households in three rent, so we write for owners, landlords and managers, and tenants report to management. When the public sewer is at fault, the camera shows it. Owners sign the flat price before work.',
+    'In Woodlawn, grease and sagging pipe, more than roots, sit behind most sewer backups, because the housing is young. Census figures place the median home at 1987, and half the units are in buildings of five or more, where many kitchens empty into one line and one clog can reach a row of apartments. Two households in three rent, so we write for owners, landlords and managers, and tenants report to management. When the public sewer turns out to be at fault, the camera shows it, and when the fault is on the private line, owners sign the flat price before work.',
   emergencyParagraph:
-    'Sewage that surfaces from a drain is contaminated, so get the children and pets elsewhere. A shared line empties at its lowest fixture, so ask the apartments above to quit running water. If the level climbs and the shutoff can be reached safely, close it. Most backup calls get a plumber the same day, weekends too.',
+    'Sewage that surfaces from a drain is contaminated, so get the children and pets elsewhere first. A shared line empties at its lowest fixture, which means every sink and toilet running upstairs adds to what comes up below, so ask the apartments above to quit running water. If the level climbs and the shutoff can be reached safely, close it. Most backup calls get a plumber the same day, weekends too.',
   commonIntro:
     'Newer houses and apartment buildings in Woodlawn tend to give these early sewer warnings.',
   localFaqs: [
@@ -37,16 +37,16 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Woodlawn',
-        body: 'A snake opens a channel through a grease plug and the building drains for a while. The film of fat stays stuck to the pipe, and more cooking closes the line at the same speed. Owners in Woodlawn who have paid to snake one line repeatedly are paying for a diagnosis that was never done. A camera look shows what is actually inside.',
+        body: 'A snake opens a channel through a grease plug and the building drains for a while. The film of fat stays stuck to the pipe, though, and more cooking closes the line at the same speed. Owners in Woodlawn who have paid to snake one line repeatedly are paying for a diagnosis that was never done, and a camera run would settle what is actually inside.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Woodlawn Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Building owners hear the word excavation too early on sewer jobs. Our licensed plumbers show the video, tell you whose side of the property line holds the fault, clear whatever can be cleared and price any replacement before starting.',
+      'Building owners hear the word excavation too early on sewer jobs, so we start with what the camera shows. Our licensed plumbers show the video, tell you whose side of the property line holds the fault, clear whatever can be cleared and price any replacement before starting.',
     sharedFaqs: [
       {
         q: 'What should happen first when sewage backs up in a building in Woodlawn?',
-        a: 'Get children and pets out, and ask the units above to quit running water, since a shared line empties at the lowest opening. If the level is still rising and the main valve is safe to reach, close it. Tenants notify management right away. Carpet or drywall soaked with sewage needs removal.',
+        a: 'Get children and pets out, and ask the units above to quit running water, since a shared line empties at the lowest opening. If the level is still rising and the main valve is safe to reach, close it. Tenants should notify management right away, and once the water is down, any carpet or drywall soaked with sewage needs removal.',
       },
       {
         q: 'How do you price sewer backup work in Woodlawn?',

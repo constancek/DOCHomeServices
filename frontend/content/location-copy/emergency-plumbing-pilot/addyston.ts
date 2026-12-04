@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Addyston was founded as a company town around Addyston Pipe and Steel, and nowadays about six households in ten rent, according to Census figures, plenty of them inside buildings holding five or more apartments. So our calls lean toward a shared stack flooding some ground-floor unit, or a supply line bursting over whoever lives downstairs. Its median house dates from 1965. Owners, landlords and tenants can all lean on this page. Water gets stopped first, then the owner signs off on one flat price.',
+    'Addyston was founded as a company town around Addyston Pipe and Steel, and nowadays about six households in ten rent, according to Census figures, plenty of them inside buildings holding five or more apartments. Its median house dates from 1965. With that many households stacked together, our calls lean toward a shared stack flooding some ground-floor unit, or a supply line bursting over whoever lives downstairs. Owners, landlords and tenants can all lean on this page for that reason. Water gets stopped first, then the owner signs off on one flat price before the repair goes ahead.',
   emergencyParagraph:
-    'Sewage surfacing in a ground-floor unit where kids play, or water raining down from the apartment above, worsens with each hour. With about 100 freezing nights in a normal Cincinnati year, by NOAA normals, a riser along a cold outer wall can let go. Most calls along US 50 in Addyston get a plumber that same day, Sundays included.',
+    'Sewage surfacing in a ground-floor unit where kids play, or water raining down from the apartment above, worsens with each hour. A riser along a cold outer wall can also let go, given about 100 freezing nights in a normal Cincinnati year by NOAA normals. Most calls along US 50 in Addyston get a plumber that same day, Sundays included.',
   commonIntro:
     'Along the river in Addyston, apartment buildings, small rentals and older houses most often throw these emergencies:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Addyston',
-        body: 'Sewage backups head the rest of the list in Addyston, because one clogged stack in an apartment building pushes waste up through the lowest tub or toilet on it. Several drains choking together point to the main, not a single fixture. Heaters in rentals pick awkward moments to die, and a tank weeping from below gets a part repaired or a whole replacement, tank or tankless, the same day. A pressure loss through a building, or a toilet running nonstop, belongs here too. When a pump stalls in high water, we get it going again. Safety comes first, and the lasting repair follows.',
+        body: 'Sewage backups head the rest of the list in Addyston, because one clogged stack in an apartment building pushes waste up through the lowest tub or toilet on it. Several drains choking together point to the main, not a single fixture. Heaters in rentals pick awkward moments to die, and a tank weeping from below gets a part repaired or a whole replacement, tank or tankless, the same day. A pressure loss through a building, or a toilet running nonstop, belongs here too, and so does a pump that stalls in high water, which we get going again. In every one of these, safety comes first, and the lasting repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Addyston',
@@ -50,7 +50,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'What should tenants and owners in Addyston do before the plumber arrives?',
-        a: 'Close the main or that fixture’s own valve, give up on any drain that’s backing up, and haul belongings clear of water. Neighbors underneath deserve a quick warning if it’s heading their way, and children should stay clear of sewage. Next, phone us, and we’ll keep coaching you until help arrives.',
+        a: 'Close the main or that fixture’s own valve first, stop using any drain that’s backing up, and haul belongings clear of the water. If it’s heading toward neighbors underneath, give them a quick warning, and keep children away from any sewage. Then phone us, and we’ll keep coaching you until help arrives.',
       },
       {
         q: 'Do evening or weekend emergency calls cost more in Addyston?',

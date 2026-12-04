@@ -29,11 +29,11 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in CUF',
-        body: 'Across the street every window in the next building is lit, and your hallway in CUF is still pitch black. That almost always puts the problem on owner equipment. The utility owns the poles, the service line to the building and the meter; the owner holds the weatherhead, mast, meter enclosure and panel, and most people never knew that enclosure was theirs. Crews restore the utility’s side and refuse to energise a mast that’s folded or an enclosure hanging loose. We document everything with photos, repair it, and file with Inspection Bureau, Inc. (IBI), the city’s electrical inspector, ahead of the reconnect.',
+        body: 'Across the street every window in the next building is lit, and your hallway in CUF is still pitch black. That almost always puts the problem on owner equipment. The utility owns the poles, the service line to the building and the meter; the owner holds the weatherhead, mast, meter enclosure and panel, and most people never knew that enclosure was theirs. Crews restore the utility’s side and refuse to energize a mast that’s folded or an enclosure hanging loose. We document everything with photos, repair it, and file with Inspection Bureau, Inc. (IBI), the city’s electrical inspector, ahead of the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in CUF',
-        body: 'Hillside streets mean a fallen wire can drape over steps or parked cars, so treat it as live. Stand well off, keep children and pets in, and leave branches tangled in it alone; 911 gets the first call and the utility the second. A tenant with a portable generator keeps it outdoors, away from windows, and plugs each appliance into it. Wired into an outlet or a panel with no transfer switch, it feeds power backward up the line and can kill the lineworker. Once a main breaker trips a second time, quit resetting it. Tell us about meter or mast damage before the yard work.',
+        body: 'Hillside streets mean a fallen wire can drape over steps or parked cars, so treat it as live. Stand well off, keep children and pets in, and leave branches tangled in it alone; 911 gets the first call and the utility the second. Generators carry their own danger, so a tenant with a portable one keeps it outdoors, away from windows, and plugs each appliance into it directly. Wired into an outlet or a panel with no transfer switch, it feeds power backward up the line and can kill the lineworker. Inside, once a main breaker trips a second time, quit resetting it. If the storm damaged the meter or mast, tell us about it before the yard work starts.',
       },
       {
         title: 'Surge Damage After a Storm in CUF',
@@ -50,7 +50,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'As a landlord in CUF, what does my insurer want after storm damage?',
-        a: 'Storm damage to the owner’s equipment is a claim on your own property policy, not something the utility pays. Expect the adjuster to ask for photographs and an itemised invoice. We provide both, with the photos taken before a single fitting is disturbed, and your insurer decides the payout.',
+        a: 'Storm damage to the owner’s equipment is a claim on your own property policy, not something the utility pays. Expect the adjuster to ask for photographs and an itemized invoice. We provide both, with the photos taken before a single fitting is disturbed, and your insurer decides the payout.',
       },
       {
         q: 'How quickly can someone reach a storm-damaged building in CUF?',

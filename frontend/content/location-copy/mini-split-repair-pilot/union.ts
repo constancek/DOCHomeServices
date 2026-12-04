@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'Houses in Union are young, and that shapes the repair. By Census count, 80.1% went up in 2000 or later, which means the ductless head we’re called to usually hangs in a space the builder treated as an afterthought, like a loft above the garage or a lower level finished after closing. Plenty of those heads have run for years without anyone opening the cover. We pull the fault history off the unit, name the bad part, and you okay a set price before a screw turns.',
   emergencyParagraph:
-    'In Union, a loft over the garage climbs past the 86F normal July high the National Weather Service records. If the head in a nursery or a grandparent’s room has died, we send someone that day on most calls, Saturdays and Sundays too. Water streaming from the head, or a breaker that snaps off again, means cutting the power.',
+    'In Union, a loft over the garage climbs past the 86F normal July high the National Weather Service records. If the head in a nursery or a grandparent’s room has died, we send someone that day on most calls, Saturdays and Sundays too. Until we arrive, if water streams from the head or a breaker snaps off again, cut the power to the unit.',
   commonIntro:
     'Owners here mostly add ductless heads to rooms the forced-air system shortchanges, so the breakdowns follow a pattern across Union.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Plenty of ductless trouble here turns out to be the remote. Swap in new batteries and confirm the screen shows cooling, heating or dehumidify, because a fan-only setting just circulates room air. Look at the panel breaker and the pull-out block in the grey box near the condenser. Pop the head’s hinged face up, lift out the screens, wash them and leave them to air out. Rake away mulch or clippings around the condenser. If it still won’t cool, that means a visit. Frosted copper, a drip, a code that keeps reappearing or a silent outdoor fan are ours. We pull the code, quote it, then retest each head.',
+        body: 'Plenty of ductless trouble here turns out to be the remote. Swap in new batteries and confirm the screen shows cooling, heating or dehumidify, because a fan-only setting just circulates room air. Next, look at the panel breaker and the pull-out block in the gray box near the condenser. Then pop the head’s hinged face up, lift out the screens, wash them and leave them to air out, and rake away mulch or clippings around the condenser. If it still won’t cool after all that, it needs a visit, and so do frosted copper, a drip, a code that keeps reappearing or a silent outdoor fan. We pull the code, quote it, then retest each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Union',

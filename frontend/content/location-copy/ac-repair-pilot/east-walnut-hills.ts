@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'East Walnut Hills splits between big prewar houses and mid-century apartment and condo buildings, and each needs a different fix. Census figures date about half the homes to 1939 or earlier, where cooling came later through tight ducts and the upper floors run warm. More than one in five homes sit in buildings of 50 or more units, where the association may own the outdoor equipment. Heating is mixed, so we expect either a heat pump or a coil on a gas furnace. You get the price before any work.',
+    'East Walnut Hills splits between big prewar houses and mid-century apartment and condo buildings, and each needs a different fix. Census figures date about half the homes to 1939 or earlier, where cooling came later through tight ducts and the upper floors run warm. More than one in five homes sit in buildings of 50 or more units, where the association may own the outdoor equipment. Heating is mixed, so we expect either a heat pump or a coil on a gas furnace, and whichever setup we find, you get the price before any work.',
   emergencyParagraph:
     'In an average year, the National Weather Service counts 21 days that hit 90 degrees, and when a large condo building’s system stalls, the top floors heat up first. Most homes here are owner-occupied, so the caller usually approves the work too. We repair heat pumps and central air, often the day you reach us, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in East Walnut Hills?',
-        body: 'Go by the age printed on the outdoor unit, not the year the house went up. One failed part on a system with fewer than about 12 years on it is worth fixing; a dead compressor on anything older usually means replacing it. The East Walnut Hills and Woodburn Avenue local historic districts require city approval, a Certificate of Appropriateness, for exterior changes, so keeping a condenser where it already sits is the simpler route. We talk to the city ahead of any outdoor change. Buildings & Inspections issues the mechanical permit a replacement needs. Well before failure, a weak unit tends to raise your Duke Energy Ohio bill.',
+        body: 'Go by the age printed on the outdoor unit, not the year the house went up. One failed part on a system with fewer than about 12 years on it is worth fixing, while a dead compressor on anything older usually means replacing it. If it comes to replacement, location matters here. The East Walnut Hills and Woodburn Avenue local historic districts require city approval, a Certificate of Appropriateness, for exterior changes, so keeping a condenser where it already sits is the simpler route, and we talk to the city ahead of any outdoor change. Buildings & Inspections issues the mechanical permit a replacement needs. Well before failure, a weak unit tends to raise your Duke Energy Ohio bill, so that bill is worth watching.',
       },
     ],
     whyTitle: 'Why East Walnut Hills Homeowners Call Us',
@@ -50,7 +50,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why does my East Walnut Hills AC blow warm air?',
-        a: 'Look at the breaker and the filter first. When neither is the problem, check the copper pipe by the outdoor unit for ice; that usually means low refrigerant or weak airflow. Heat pumps, common in parts of the neighbourhood, can also get stuck in heating mode. Our technician tests until the exact fault turns up.',
+        a: 'Look at the breaker and the filter first. When neither is the problem, check the copper pipe by the outdoor unit for ice, which usually means low refrigerant or weak airflow. Heat pumps, common in parts of the neighborhood, can also get stuck in heating mode. Our technician tests until the exact fault turns up.',
       },
     ],
   },

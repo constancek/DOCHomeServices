@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside has newer housing than Sedamsville next door: Census figures give a median year built of 1971, and 61.2% of households rent. A furnace swap here is often a utility-room or basement change with the vent already run, while apartment furnaces sit in closets or depend on a building system the owner controls. Heat is split between gas and electric, and a small share of homes still burn fuel oil. You approve a set price before work begins, and a cheaper repair gets recommended when it’s the right fix.',
+    'Riverside has newer housing than Sedamsville next door: Census figures give a median year built of 1971, and 61.2% of households rent. A furnace swap here is often a utility-room or basement change with the vent already run, while apartment furnaces sit in closets or depend on a building system the owner controls. Fuel varies as well, with heat split between gas and electric and a small share of homes still burning fuel oil, so we confirm what yours runs on before pricing. You approve a set price before work begins, and a cheaper repair gets recommended when it’s the right fix.',
   emergencyParagraph:
-    'January lows near 23F endanger babies and elderly or ill neighbors, so a home without heat, or one red-tagged for a cracked heat exchanger, can’t wait. Should you notice gas, walk out and call the gas company without touching a switch. Clear the house when the CO alarm goes. Most calls get a stocked furnace that day, weekends included.',
+    'January lows near 23F endanger babies and elderly or ill neighbors, so a home without heat, or one red-tagged for a cracked heat exchanger, can’t wait. Safety comes before the call to us: if you notice gas, walk out and call the gas company without touching a switch, and if the CO alarm goes, clear the house. Most calls get a stocked furnace that day, weekends included.',
   commonIntro:
     'Along River Road in Riverside, from detached houses to apartment blocks, a worn-out furnace usually announces itself like this:',
   localFaqs: [
     {
       q: 'Can a furnace in Riverside run again after high water reaches it?',
-      a: 'No. Once river water gets into the gas valve and control board, that furnace isn’t safe to light, and a new one goes in after the basement dries. We also check the ducts and gas line. The National Weather Service expects most property between Route 50 and the river to flood in a major Ohio River crest.',
+      a: 'No. Once river water gets into the gas valve and control board, that furnace isn’t safe to light, and a new one goes in after the basement dries. We also check the ducts and gas line, since the same water reached them. The risk is real here, because the National Weather Service expects most property between Route 50 and the river to flood in a major Ohio River crest.',
     },
     {
       q: 'My apartment in Riverside keeps losing heat. Who is responsible?',
@@ -29,7 +29,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Riverside, and When a Repair Will Do',
-        body: 'We go by what the furnace is doing, not the year the building went up. If a younger furnace has lost a single part, maybe the blower motor, igniter, a control board or a pressure switch, the sensible spend is a repair, and that’s the quote. A crack in the heat exchanger changes things: carbon monoxide can drift into the rooms, so the furnace stays off and gets replaced. River water inside the cabinet ends it too, as do breakdowns that keep recurring, parts that have left production, and back rooms that won’t warm through repeated fixes. Some owners prefer swapping in autumn. Both prices come to you.',
+        body: 'We go by what the furnace is doing, not the year the building went up. If a younger furnace has lost a single part, maybe the blower motor, igniter, a control board or a pressure switch, the sensible spend is a repair, and that’s the quote. A crack in the heat exchanger changes things: carbon monoxide can drift into the rooms, so the furnace stays off and gets replaced. River water inside the cabinet ends it too, as do breakdowns that keep recurring, parts that have left production, and back rooms that won’t warm through repeated fixes. When replacement is the answer, some owners prefer to make the swap in autumn. Either way, both prices come to you.',
       },
       {
         title: 'Choosing the Right New Furnace in Riverside',

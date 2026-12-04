@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Off Bartels Road, Turpin Hills is close to all detached houses with their owners living in them. The Census Bureau dates the median one to 1977. A 1980s or 90s panel often has room, while a 1960s house that took on central air may be maxed out, in which case that’s fixed first. If not, the tub’s position on the lot and the trench length shape the job. We set the 240-volt GFCI circuit, outdoor shutoff and bonding to the tub maker’s specs and price it before digging.',
+    'Off Bartels Road, Turpin Hills is close to all detached houses with their owners living in them, and the Census Bureau dates the median one to 1977. The panel is the first question: a 1980s or 90s panel often has room, while a 1960s house that took on central air may be maxed out, in which case that’s fixed first. Once the panel can carry it, the tub’s position on the lot and the trench length shape the job. We set the 240-volt GFCI circuit, outdoor shutoff and bonding to the tub maker’s specs and price it before digging.',
   commonIntro:
     'Owners of houses built from the 1960s to the 1990s fill Turpin Hills, and spa questions there tend to arrive in these forms.',
   localFaqs: [

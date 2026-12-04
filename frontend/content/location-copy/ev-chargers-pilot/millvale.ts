@@ -31,11 +31,11 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Millvale',
-        body: 'A resident who covers a short distance each day, with a working outlet close to the car, may never outgrow the slow 120-volt cord that shipped with it. That’s worth knowing before anyone spends a cent. Long commutes, or a household with two EVs, are what Level 2 on a separate 240-volt circuit is for. Ask first whether that outlet serves anything else, and never stretch the cord with an extension or trust a receptacle that is cracked, loose or warm. When the car is parked out on the street, a home charger is rarely practical, and we will tell the owner that.',
+        body: 'A resident who covers a short distance each day, with a working outlet close to the car, may never outgrow the slow 120-volt cord that shipped with it, which is worth knowing before anyone spends a cent. Long commutes, or a household with two EVs, are what Level 2 on a separate 240-volt circuit is for. Anyone staying on the cord should ask first whether that outlet serves anything else, and should never stretch the cord with an extension or trust a receptacle that is cracked, loose or warm. When the car is parked out on the street, a home charger is rarely practical, and we will tell the owner that.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Millvale',
-        body: 'The load calculation shows whether the panel can carry a charger alongside everything else, which tells us more than the year a townhome went up. Room means a dedicated circuit. A shortfall means the owner compares load management with a panel or service upgrade, both priced. Millvale is a City of Cincinnati neighborhood, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit we pull.',
+        body: 'The load calculation shows whether the panel can carry a charger alongside everything else, which tells us more than the year a townhome went up. If there is room, the charger gets a dedicated circuit. If there is a shortfall, the owner compares load management with a panel or service upgrade, and we price both so the choice rests on real numbers. Because Millvale is a City of Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit we pull for either route.',
       },
     ],
     whyTitle: 'Why Property Owners in Millvale Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const millvale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a charger install cost for a rental in Millvale?',
-        a: 'A flat price, quoted once we’ve opened the panel. The charger, the stretch of wire between the panel and the parking spot, and any panel work decide it. An owner weighing chargers at more than one property can have them quoted together. Financing is available.',
+        a: 'A flat price, quoted once we’ve opened the panel. It depends on the charger, the stretch of wire between the panel and the parking spot, and any panel work. An owner weighing chargers at more than one property can have them quoted together, and financing is available.',
       },
       {
         q: 'How long does an EV charger installation take in Millvale?',

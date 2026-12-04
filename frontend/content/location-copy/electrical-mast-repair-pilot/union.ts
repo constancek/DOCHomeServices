@@ -42,7 +42,7 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Mast Repair',
     whyParagraph:
-      'Licensed electricians, a look at every piece from the cap to the panel, a mast set to code with its roof opening flashed, and a permit filed the day you book. The price is in your hands before we start.',
+      'Our licensed electricians look at every piece from the cap to the panel, set the mast to code with its roof opening flashed, and file the permit the day you book. The price is in your hands before we start.',
     sharedFaqs: [
       {
         q: 'How do you set the price for mast repair in Union?',

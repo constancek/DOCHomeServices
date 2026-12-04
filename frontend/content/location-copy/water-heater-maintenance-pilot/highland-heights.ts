@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the homes in Highland Heights, 48.8% by Census figures, are in buildings with five or more units, and a lot of those are rented out around Northern Kentucky University. So a typical visit here is a landlord’s closet tank sitting in a drain pan, one per apartment, flushed and checked in turn. The houses mostly date from 1980 to 1999 and give us more room to work. Before any wrench comes out, you have the price, and a tank that’s not worth the trouble gets called that.',
+    'Nearly half the homes in Highland Heights, 48.8% by Census figures, are in buildings with five or more units, and many of those are rented out around Northern Kentucky University. Here a typical visit means a landlord’s closet tanks in drain pans, one per apartment, flushed and checked one after another. The houses mostly date from 1980 to 1999 and leave more room to work. You get the price before any wrench comes out, and a tank that’s not worth the trouble gets called that.',
   commonIntro:
     'A working heater in Highland Heights can still be overdue. Here is what tends to prompt the booking:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const highlandHeights: LocationServiceCopy = {
     },
     {
       q: 'Is the tank that came with our late-1980s house in Highland Heights worth servicing?',
-      a: 'If it really is the one from the 1980s, usually not. We check the date stamped on the label, look under it for rust and run the hot tap to see the color. A tired original is better replaced than flushed. A replacement someone put in later is often a good candidate.',
+      a: 'If it really is the one from the 1980s, usually not. We read the date stamped on the label, look under the tank for rust and run the hot tap to check the color. A tired original is better replaced than flushed, but a replacement someone put in later is often worth servicing.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Highland Heights',
-        body: 'Minerals that come in with the water sink to the floor of the tank, and the flame or elements push heat through that layer. You hear popping, and the hot water quits earlier. We drain and flush first. Then we pull the anode, a sacrificial rod that rusts away so the steel shell doesn’t, and quote a fresh one if it’s thin. The relief valve’s lever gets lifted to prove it opens and reseats, and we follow its discharge pipe. For gas: burner, pilot, flue and gas fitting. For electric: elements and thermostats. Closets get a pan, shutoff and supply line check. Fixes are priced and wait for your go-ahead.',
+        body: 'Minerals that come in with the water sink to the floor of the tank, and the flame or elements push heat through that layer, so you hear popping and the hot water quits earlier. Draining and flushing come first for that reason. Next we pull the anode, a sacrificial rod that rusts away so the steel shell doesn’t, and quote a fresh one if it’s thin. Lifting the relief valve’s lever proves it opens and reseats, and we follow its discharge pipe. Gas heaters get the burner, pilot, flue and gas fitting checked, electric heaters their elements and thermostats. In a closet, the pan, shutoff and supply line get a look, and fixes are priced and wait for your go-ahead.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const highlandHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Closet heaters in rentals near campus and 1980s houses on side streets are the bulk of our upkeep work in Highland Heights. Licensed, insured, background-checked and drug-tested technicians, and you sign off on the price first.',
+      'Closet heaters in rentals near campus and 1980s houses on side streets make up most of our upkeep work in Highland Heights. Every technician is licensed, insured, background-checked and drug-tested, and the price needs your sign-off first.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Highland Heights?',

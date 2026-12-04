@@ -31,7 +31,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Taylor Mill',
-        body: 'Ladders and roofs in cold weather are the hard part of any display, and that hard part belongs to our crew. Once there’s ice on a roof, we come down and wait. NOAA puts the January low near 23°F for the region, so attachments are chosen to hang on through snow, ice and winter storms until removal day. Work moves from a visit with an estimate to a design you approve, then the hanging. Our calendar starts filling from November, so an early booking beats the worst of the weather.',
+        body: 'Ladders and roofs in cold weather are the hard part of any display, and that hard part belongs to our crew. NOAA puts the January low near 23°F for the region, so attachments are chosen to hang on through snow, ice and winter storms until removal day, and once there’s ice on a roof, we come down and wait. Work moves from a visit with an estimate to a design you approve, then the hanging. Our calendar starts filling from November, so an early booking beats the worst of the weather.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Taylor Mill',

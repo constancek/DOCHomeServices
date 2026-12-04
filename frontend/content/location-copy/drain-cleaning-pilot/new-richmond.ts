@@ -4,7 +4,7 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'A clogged drain in New Richmond is most often a kitchen line coated with grease, a tub choked by hair, or the main sewer line slowing every fixture at once. Census figures put the median house at 1986, with a third finished since 2000, so kitchens and bathrooms account for most calls. About one house in eight predates 1940 and brings cast-iron pipe, a basement floor drain and an old lateral roots find. We quote a flat price, and nothing gets snaked until you say yes.',
   emergencyParagraph:
-    'Raw sewage on a basement floor can make people sick, and toddlers and anyone with a weakened immune system feel it first. Drywall and carpet wick it upward as it waits. Keep toilets, the washer and the dishwasher idle until the main is open again. A plumber usually has it flowing that same day, Saturdays and Sundays too.',
+    'Raw sewage on a basement floor can make people sick, and toddlers and anyone with a weakened immune system feel it first. The longer it sits, the more drywall and carpet wick it upward, so keep toilets, the washer and the dishwasher idle until the main is open again. A plumber usually has it flowing that same day, Saturdays and Sundays too.',
   commonIntro:
     'Between Front Street, the newer subdivisions and the rural roads around the village, drains in New Richmond tend to complain in four familiar ways.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in New Richmond',
-        body: 'Because so much of New Richmond was built in the last forty years, the kitchen is where most of our cables go first. Fat from frying pans, starchy food and the disposal’s slurry cling to the horizontal run under the counter. Upstairs, long hair knots with soap film in tub and lavatory drains, and toilets jam on wipes. Lift the strainer, pick out the hair and give the plunger an honest try. If the basement floor drain gurgles while a toilet flushes, the stoppage lives farther down, in the sewer line everything shares, and only clearing the full bore fixes it.',
+        body: 'Because so much of New Richmond was built in the last forty years, the kitchen is where most of our cables go first, since fat from frying pans, starchy food and the disposal’s slurry cling to the horizontal run under the counter. Upstairs, long hair knots with soap film in tub and lavatory drains, and toilets jam on wipes. For a single slow tub or sink, lift the strainer, pick out the hair and give the plunger an honest try. If the basement floor drain gurgles while a toilet flushes, though, the stoppage lives farther down, in the sewer line everything shares, and only clearing the full bore fixes it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in New Richmond',
@@ -58,7 +58,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Why does a kitchen drain keep backing up after clearing in New Richmond?',
-        a: 'Commonly the crust of grease, soap and scraps was only pierced, not removed, so it closes again. Sometimes roots have crept into the lateral, or a section has dropped and holds a puddle of debris. Running a camera settles which story is true, and the fix follows the picture.',
+        a: 'Commonly the crust of grease, soap and scraps was only pierced, not removed, so it closes again. Other times the cause is further out: roots have crept into the lateral, or a section has dropped and holds a puddle of debris. Running a camera settles which story is true, and the fix follows the picture.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'In Monfort Heights, the age of the house largely decides which pipe gives out, and ages here vary widely. By Census count the median home dates to 1975, yet roughly a third of homes predate 1960 while nearly a quarter went up in 2000 or later. Older houses may still run threaded steel supply, newer ones copper or plastic. About four in five homes are owner-occupied. We locate the leak and put the price in writing before cutting.',
+    'In Monfort Heights, the age of the house largely decides which pipe gives out, and ages here vary widely. By Census count the median home dates to 1975, yet roughly a third of homes predate 1960 while nearly a quarter went up in 2000 or later. Older houses may still run threaded steel supply, newer ones copper or plastic. About four in five homes are owner-occupied, so most of the time the person who calls is the one who approves the repair. Whatever the pipe, we locate the leak and put the price in writing before cutting.',
   emergencyParagraph:
-    'Once a supply line splits, water runs into floors and walls until somebody shuts the main valve. When the January low averages near 23 degrees, pipe in an exterior wall can freeze. Mold can follow, and anyone with asthma feels it most. Across Monfort Heights, most burst pipes get a plumber the same day, weekends included.',
+    'Once a supply line splits, water runs into floors and walls until somebody shuts the main valve, so finding that valve comes first. Winter raises the odds, because when the January low averages near 23 degrees, pipe in an exterior wall can freeze. If the water sits, mold can follow, and anyone with asthma feels it most. Across Monfort Heights, most burst pipes get a plumber the same day, weekends included.',
   commonIntro:
     'In Monfort Heights, houses span many decades, and pipe damage usually announces itself in one of these ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Monfort Heights',
-        body: 'In Monfort Heights, the cause tracks the age of the house. Houses from the 1940s and 1950s may still carry threaded steel supply that crusts shut inside and seeps at its joints, plus iron drains wearing thin along the bottom. In 1960s and 1970s houses, the pipe usually holds while sweated joints and older stop valves give out. Newer homes more often lose a single fitting or a hose bib that froze with a hose still connected. Caustic drain products also harm older pipe. Every cause has its own fix.',
+        body: 'In Monfort Heights, the cause tracks the age of the house. Houses from the 1940s and 1950s may still carry threaded steel supply that crusts shut inside and seeps at its joints, plus iron drains wearing thin along the bottom. In 1960s and 1970s houses, the pipe usually holds while sweated joints and older stop valves give out. Newer homes more often lose a single fitting or a hose bib that froze with a hose still connected. In the older houses especially, caustic drain products add their own damage. Every cause has its own fix.',
       },
       {
         title: 'Pipe Repair or Replacement in Monfort Heights',

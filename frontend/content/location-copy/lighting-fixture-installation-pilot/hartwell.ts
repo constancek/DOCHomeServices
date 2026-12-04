@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Hartwell',
-        body: 'Yellowed glass and a pitted brass canopy can age a whole room, and a new fixture turns that around fast. If yours simply went dark, screw in a known-good bulb, flip its wall switch both ways and glance at the panel for a tripped breaker. A dimmer running LED bulbs has to be an LED-rated model, or it buzzes and flickers. With the old piece down, our electrician checks how the box is anchored, bends the old conductors to see if the insulation cracks and tests for ground. Faults get corrected to code before the replacement is fastened, connected and switched on.',
+        body: 'Yellowed glass and a pitted brass canopy can age a whole room, and a new fixture turns that around fast. If yours simply went dark, screw in a known-good bulb, flip its wall switch both ways and glance at the panel for a tripped breaker. A light on a dimmer brings one more check, because a dimmer running LED bulbs has to be an LED-rated model, or it buzzes and flickers. With the old piece down, our electrician checks how the box is anchored, bends the old conductors to see if the insulation cracks and tests for ground, and any faults get corrected to code before the replacement is fastened, connected and switched on.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Hartwell',

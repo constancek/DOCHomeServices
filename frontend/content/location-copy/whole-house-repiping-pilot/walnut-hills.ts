@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Walnut Hills',
-        body: 'Our survey starts where water service enters and climbs through each riser and the branches we can reach, then matches what we see against the owner’s log of leak calls. If a lone riser or one flat’s feed is the culprit, we fix that piece and price only that. When calls keep coming from different floors, corrosion is deep or most of the building is still on steel, replacing everything is the stronger long-term buy. A gut rehab between leases is the cleanest window. The owner signs the itemized figure before anyone cuts.',
+        body: 'Our survey starts where water service enters and climbs through each riser and the branches we can reach, then matches what we see against the owner’s log of leak calls. If a lone riser or one flat’s feed is the culprit, we fix that piece and price only that. When calls keep coming from different floors, corrosion is deep or most of the building is still on steel, replacing everything is the stronger long-term buy, and a gut rehab between leases is the cleanest window for it. The owner signs the itemized figure before anyone cuts.',
       },
       {
         title: 'Living at Home During a Repipe in Walnut Hills',
@@ -40,7 +40,7 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Building Owners in Walnut Hills Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers trace each riser and branch before quoting, plan new runs around the flats’ floor plans, fit PEX or copper sized to the building’s load, pressure-test the lot and keep lived-in units tidy. Owners approve the figure up front.',
+      'Before quoting, our licensed plumbers trace each riser and branch, then plan new runs around the flats’ floor plans and fit PEX or copper sized to the building’s load. Once the pipe is in, we pressure-test the lot and keep lived-in units tidy throughout, and owners approve the figure up front.',
     sharedFaqs: [
       {
         q: 'What are the warning signs that a building in Walnut Hills needs repiping?',
@@ -52,7 +52,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'What sets the cost of repiping a building in Walnut Hills?',
-        a: 'The building’s size, how many flats and fixtures need fresh feeds, and whether you pick PEX or copper. We won’t guess over the phone. After the survey, the owner receives a priced breakdown to sign before work begins, and financing is on offer.',
+        a: 'The cost depends on the building’s size, how many flats and fixtures need fresh feeds, and whether you pick PEX or copper. Because those vary so much from building to building, we won’t guess over the phone. After the survey, the owner receives a priced breakdown to sign before work begins, and financing is on offer.',
       },
     ],
   },

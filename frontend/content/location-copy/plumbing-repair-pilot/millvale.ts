@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'In Millvale, plumbing repair is largely rental upkeep in attached townhouses and modest apartment buildings off Beekman Street. Typical tickets include commodes that keep trickling, kitchen spouts that drip, slow tubs and seeps that stain a neighbor’s wall. Most homes in this neighborhood are rented, close to nine in ten by Census figures, and public housing shelters about a third of residents. We write this for owners and landlords, and for tenants, who should alert their landlord or management office. Owners sign off on our price first.',
+    'In Millvale, plumbing repair is largely rental upkeep in attached townhouses and modest apartment buildings off Beekman Street. Most homes in this neighborhood are rented, close to nine in ten by Census figures, and public housing shelters about a third of residents, so the typical tickets come in from tenants: commodes that keep trickling, kitchen spouts that drip, slow tubs and seeps that stain a neighbor’s wall. We write this for owners and landlords, and for tenants, who should alert their landlord or management office. Owners sign off on our price first.',
   emergencyParagraph:
-    'Townhouses here share walls, so a spilling commode or a snapped riser next door can wet your side, and the harm deepens hourly. Shut the closest valve. Grandparents and puddles are a bad mix. After October 25, the usual first freeze per the National Weather Service, outside-wall lines can split. We come the same day on most calls, weekends too.',
+    'Townhouses here share walls, so a spilling commode or a snapped riser next door can wet your side, and the harm deepens hourly. Shut the closest valve right away and keep older relatives off the wet floor, since grandparents and puddles are a bad mix. After October 25, the usual first freeze per the National Weather Service, lines in outside walls can split as well. We come the same day on most calls, weekends too.',
   commonIntro:
     'Throughout the townhouse rows and apartment blocks of Millvale, tenants and owners flag these most:',
   localFaqs: [

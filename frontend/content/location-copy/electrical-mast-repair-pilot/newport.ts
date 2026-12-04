@@ -33,11 +33,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Newport',
-        body: 'In Newport, weather sends us out more than any other cause. Picture a limb snapping onto the line from the pole. The pole shrugs it off, and the mast on the house leans instead. Years of wind can coax it over too. The damage that counts is a lean that cracks the seal where the pipe pierces the roof or pulls at the bracket holding the line, letting rain in. Until that’s put right, the utility keeps the power off. What happens on the owner’s side is for the owner’s insurer, not the utility. After a storm, check from across the street that the mast is still plumb.',
+        body: 'In Newport, weather sends us out more than any other cause. Picture a limb snapping onto the line from the pole: the pole shrugs it off and the mast on the house leans instead, and years of wind can coax it over too. The damage that counts is a lean that cracks the seal where the pipe pierces the roof or pulls at the bracket holding the line, letting rain in, and until that’s put right, the utility keeps the power off. Because it happens on the owner’s side, the repair is for the owner’s insurer, not the utility. After a storm, check from across the street that the mast is still plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Newport',
-        body: 'Up to the point where its line fastens onto your building, the wiring is the utility’s, and the meter is too. The owner holds everything from the weatherhead down. That covers the riser, mast, meter box and conductors. Power is cut, our electrician spends one day on the work, an inspector checks it, and only then is the building switched back on. Our office sends the electrical permit to the City of Newport Building Department the day you book.',
+        body: 'Up to the point where its line fastens onto your building, the wiring is the utility’s, and the meter is too, while the owner holds everything from the weatherhead down, which covers the riser, mast, meter box and conductors. On the day of the work, power is cut, our electrician spends one day on the repair, an inspector checks it, and only then is the building switched back on. To keep that sequence moving, our office sends the electrical permit to the City of Newport Building Department the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Can one storm bend the mast on an old house in Newport?',
-        a: 'Yes. A single limb across the overhead line can pull a mast out of plumb, crack the flashing and let rain travel inside the conductors into the meter base. Wind does the same thing over many seasons. Storms are the reason behind most mast repairs we do.',
+        a: 'Yes. A single limb across the overhead line can pull a mast out of plumb, crack the flashing and let rain travel inside the conductors into the meter base. Wind can do the same damage slowly over many seasons, but storms are the reason behind most mast repairs we do.',
       },
     ],
   },

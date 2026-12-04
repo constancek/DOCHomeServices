@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'Over half the houses in Northgate were built between 1960 and 1979, by Census figures, and the median year is 1969. Those houses were ducted around one furnace and one trunk line, so a room added later often gets little air. A ductless head gives that space its own supply. Electricity heats a slight majority of homes here, which makes a heat pump head useful in winter too. Apartment complexes are management’s call. We agree a price before work, and we’ll say when a mini-split isn’t worth it.',
+    'Over half the houses in Northgate were built between 1960 and 1979, by Census figures, and the median year is 1969. Those houses were ducted around one furnace and one trunk line, so a room added later often gets little air. A ductless head gives that space its own supply. Electricity heats a slight majority of homes here, which makes a heat pump head useful in winter too. In the apartment complexes, adding a head is management’s call. For a house, we agree a price before work, and we’ll say when a mini-split isn’t worth it.',
   commonIntro:
     'Among the ranches, two-stories and apartment complexes of Northgate, these are the problems that usually start a ductless conversation:',
   localFaqs: [
@@ -39,12 +39,12 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Northgate',
-        body: 'Homeowners can finance a mini-split in Northgate. A credit decision comes back at once, and you can retire the balance early without any penalty. You approve the flat price before the crew starts, so the loan is for exactly what was quoted. Owners of rental houses or a larger complex can finance ductless cooling for several units together under one arrangement.',
+        body: 'Homeowners can finance a mini-split in Northgate, and a credit decision comes back at once. You approve the flat price before the crew starts, so the loan is for exactly what was quoted, and you can retire the balance early without any penalty. Owners of rental houses or a larger complex can finance ductless cooling for several units together under one arrangement.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We know how houses from the 1960s and 1970s here were ducted, so we can tell quickly where ductless helps. Licensed, insured, background-checked, drug-tested technicians and no overtime fees, from a family business founded in 1993.',
+      'We know how houses from the 1960s and 1970s here were ducted, so we can tell quickly where ductless helps. The work is done by licensed, insured, background-checked, drug-tested technicians from a family business founded in 1993, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much will a mini-split cost me in Northgate?',

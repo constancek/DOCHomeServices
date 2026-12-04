@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'Can landlords add yard lighting to rental properties in Silverton?',
-      a: 'Yes, and the landlord or manager is the one who books it. ORC 5321.04 (A)(4) requires Ohio landlords to keep the electrical fixtures they supply in good and safe working order, so sturdy parts mean fewer callbacks. We do lighting and leave leases alone.',
+      a: 'Yes, and the landlord or manager is the one who books it. ORC 5321.04 (A)(4) requires Ohio landlords to keep the electrical fixtures they supply in good and safe working order, so yard lights built from sturdy parts mean fewer callbacks to meet that duty. We do lighting and leave leases alone.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Silverton',
-        body: 'We cover the price first. Low-voltage from a 12-volt transformer suits nearly every yard here, and the short runs keep voltage loss small. We still use burial-rated wire sized for the run and gel-sealed joints instead of twist-ons that corrode in wet ground. The transformer keeps headroom on a ground-fault outlet, clear of drifting snow. Line-voltage heads or a new circuit usually need a permit through the Village of Silverton and National Inspection Corporation, and we pull it.',
+        body: 'Before any work, we cover the price. Low-voltage from a 12-volt transformer suits nearly every yard here, and the short runs keep voltage loss small, but we still use burial-rated wire sized for the run and gel-sealed joints instead of twist-ons that corrode in wet ground. The transformer keeps headroom on a ground-fault outlet, clear of drifting snow. Line-voltage heads or a new circuit usually need a permit through the Village of Silverton and National Inspection Corporation, and we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'What helps yard lighting get through winter in Silverton?',
-        a: 'January nights average about 23°F, per NOAA. Sealed joints, burial-rated wire and a transformer with headroom, mounted away from drifting snow, stand up to that. Indoor connectors used underground and transformers buried in snow are what give out.',
+        a: 'January nights average about 23°F, per NOAA, and yard lighting has to be built for that. Sealed joints, burial-rated wire and a transformer with headroom, mounted away from drifting snow, stand up to the cold. What gives out are indoor connectors used underground and transformers left buried in snow.',
       },
     ],
   },

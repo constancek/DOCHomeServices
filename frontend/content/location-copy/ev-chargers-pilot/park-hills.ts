@@ -27,15 +27,15 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Park Hills',
-        body: 'Level 2 turns a short evening plug-in into tomorrow’s driving, because it refills a battery far faster than a regular outlet manages. That leaves the car tethered for fewer hours and spares you the search for a public charger before work. Paying home rates for power usually beats public pricing, and a lot of utilities knock the price down late at night, so a call to yours is worthwhile. Sized properly, the breaker, the wire and the ground stay cool and the panel isn’t strained. Buyers looking at houses in Park Hills and elsewhere are starting to notice chargers, too.',
+        body: 'Level 2 turns a short evening plug-in into tomorrow’s driving, because it refills a battery far faster than a regular outlet manages. That leaves the car tethered for fewer hours and spares you the search for a public charger before work. It can save money too, since paying home rates for power usually beats public pricing, and a lot of utilities knock the price down late at night, so a call to yours is worthwhile. When the breaker, the wire and the ground are sized properly, they stay cool and the panel isn’t strained. A charger can count later on as well, because buyers looking at houses in Park Hills and elsewhere are starting to notice them.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Park Hills',
-        body: 'That cord the car came with, plugged into 120 volts, is Level 1, and it wins back a handful of miles in an hour. If you drive little and the car sits near a working outlet in Park Hills, that’s enough, and you can keep your money. Daily commuting or a pair of EVs points toward Level 2, fed by its own 240-volt line from the panel. Before anything else, confirm the cord’s outlet serves nothing else, and keep extension cords and loose or warm outlets out of the mix. Curbside parking usually means a home charger won’t work.',
+        body: 'That cord the car came with, plugged into 120 volts, is Level 1, and it wins back a handful of miles in an hour. If you drive little and the car sits near a working outlet in Park Hills, that’s enough, and you can keep your money, as long as the cord’s outlet serves nothing else and you keep extension cords and loose or warm outlets out of the mix. Daily commuting or a pair of EVs points toward Level 2, fed by its own 240-volt line from the panel. Curbside parking usually means a home charger won’t work.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Park Hills',
-        body: 'In Park Hills, the load calculation settles it, whatever decade the house dates from. Spare room earns the charger a circuit of its own. No room gets you two numbers, one for load management and one for a panel or service upgrade, and you pick. If the service itself must grow, we coordinate with Duke Energy Kentucky, then handle the permit and the final inspection.',
+        body: 'In Park Hills, the load calculation settles it, whatever decade the house dates from. If the panel has spare room, the charger earns a circuit of its own. If it doesn’t, you get two numbers, one for load management and one for a panel or service upgrade, and you pick. Should the service itself have to grow, we coordinate with Duke Energy Kentucky, then handle the permit and the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for EV Charger Installation',

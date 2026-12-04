@@ -8,7 +8,7 @@ export const indianHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should we rewire before a kitchen remodel in Indian Hill?',
-      a: 'Often only the kitchen needs it. New ranges, wall ovens and refrigerators each want a dedicated circuit, and opened walls make the work easier. We test the rest of the house while we’re there. If the old wiring checks out elsewhere, you only pay for the kitchen.',
+      a: 'Often only the kitchen needs it. New ranges, wall ovens and refrigerators each want a dedicated circuit, and with the walls already opened for the remodel the work is easier. While we’re there we test the rest of the house, and if the old wiring checks out elsewhere, you only pay for the kitchen.',
     },
     {
       q: 'Is rewiring worth it before selling a house in Indian Hill?',
@@ -35,7 +35,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Indian Hill',
-        body: 'You can stay at home while we work. We split a large house into zones and warn you before each one loses power, so the rooms you’re using stay lit. Every opening in walls and ceilings is described in the scope before we begin. Families with home offices can ask us to keep those circuits on while we work elsewhere. We obtain the electrical permit and book the final inspection.',
+        body: 'You can stay at home while we work. We split a large house in Indian Hill into zones and warn you before each one loses power, so the rooms you’re using stay lit, and families with home offices can ask us to keep those circuits on while we work elsewhere. Every opening in walls and ceilings is described in the scope before we begin, so you know which rooms to clear. We obtain the electrical permit and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Home Rewiring',

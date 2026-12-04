@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Sewer repair in Ross usually comes down to a lateral laid in the 1960s or 1970s that is now settling, cracking or letting roots in. By Census figures, about eight in ten homes are detached houses, so each has its own private run to the main. Butler County built sanitary sewers into parts of downtown, which had relied on septic tanks. A scope from the house to the main shows what’s wrong, and you approve a written price before any digging.',
+    'Sewer repair in Ross usually comes down to a lateral laid in the 1960s or 1970s that is now settling, cracking or letting roots in. By Census figures, about eight in ten homes are detached houses, so each has its own private run to the main. Not every part of town has always had a main to run to, since parts of downtown relied on septic tanks until Butler County built sanitary sewers there. A scope from the house to the main shows what’s wrong, and you approve a written price before any digging.',
   emergencyParagraph:
     'Sewage fanning out across a basement in Ross is a health problem before a plumbing one, and infants, toddlers and anybody with a fragile immune system should stay on the upper floors. Skip showers, laundry and flushing until the pipe is scoped. A plumber usually reaches you the day you call, Saturdays and Sundays included.',
   commonIntro:
@@ -42,7 +42,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Sewer Repair',
     whyParagraph:
-      'A licensed plumber puts a scope in the lateral, shows you what it found and tells you whether the fault is on your side of the property line. Work follows Butler County code and gets a final scope.',
+      'A licensed plumber puts a scope in the lateral, shows you what it found and tells you whether the fault is on your side of the property line. Any work that follows meets Butler County code, and we run the scope through the line again at the end.',
     sharedFaqs: [
       {
         q: 'What are the signs of a failing main line in Ross?',

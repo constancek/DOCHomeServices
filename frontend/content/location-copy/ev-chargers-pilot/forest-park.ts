@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Forest Park are from the 1960s and 1970s by Census figures, and close to half of households rent. Those panels were filled one circuit at a time for decades, so a 240-volt car line may need room cleared first. Electric heat shows up often too, and it weighs on the arithmetic. Tenants need the landlord’s written approval before anything is installed. We open the panel before quoting, say so when the trunk cord will cope, and agree a price before any wire moves.',
+    'Most houses in Forest Park are from the 1960s and 1970s by Census figures, and close to half of households rent. Those panels were filled one circuit at a time for decades, so a 240-volt car line may need room cleared first, and electric heat, which shows up often, weighs on the arithmetic too. For renters, tenants need the landlord’s written approval before anything is installed. We open the panel before quoting, say so when the trunk cord will cope, and agree a price before any wire moves.',
   commonIntro:
     'Across the 1960s and 1970s streets of Forest Park, these four situations most often call for a Level 2 charger.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Forest Park',
-        body: 'A charger at home puts the timing in your hands, and overnight is the natural window in Forest Park. Level 2 restores range far quicker than an ordinary receptacle, so each session stretches further and the car spends fewer hours tethered. You drop the drive to a public plug and the wait behind someone else, and home charging is often the cheaper route, more so if your utility discounts late-night power. A professional sizes the breaker and conductors and grounds the unit, which keeps a 1960s panel from overheating or straining. Future buyers look for a charger too.',
+        body: 'A charger at home puts the timing in your hands, and overnight is the natural window in Forest Park. Level 2 restores range far quicker than an ordinary receptacle, so each session stretches further and the car spends fewer hours tethered. You drop the drive to a public plug and the wait behind someone else, and home charging is often the cheaper route, more so if your utility discounts late-night power. A professional sizes the breaker and conductors and grounds the unit, which keeps a 1960s panel from overheating or straining. When it comes time to sell, future buyers look for a charger too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Forest Park',
-        body: 'Plenty of drivers get by without a new circuit. If your car covers short trips and sleeps near a sound receptacle, its portable cord may be enough, and we’ll tell you so. That cord charges at a crawl on 120 volts. Level 2 needs its own 240-volt line, kept for the car alone, and makes sense for commuters and households with two EVs. See whether rooms elsewhere share the cord’s receptacle, and keep it away from extension cords and anything loose or warm. With street parking only, a home charger usually won’t work.',
+        body: 'Plenty of drivers get by without a new circuit. If your car covers short trips and sleeps near a sound receptacle, its portable cord may be enough, and we’ll tell you so, though that cord charges at a crawl on 120 volts. Before relying on it, see whether rooms elsewhere share the cord’s receptacle, and keep it away from extension cords and anything loose or warm. Level 2 is the step up: it needs its own 240-volt line, kept for the car alone, and makes sense for commuters and households with two EVs. With street parking only, a home charger usually won’t work.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Forest Park',

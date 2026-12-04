@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Across the Ohio from Mount Adams, 63.7% of homes in Bellevue were built before 1940, by Census figures. Nobody planned for air conditioning back then, so the systems there now were squeezed in afterward, with supply runs hidden in closets and attic knee walls and the condenser parked on whatever patch of yard was free. Many still rely on window units, so ductless heads are worth pricing. Gas heat dominates here, so the new coil is fitted to the furnace. A simple repair, when it’s enough, comes first.',
+    'Across the Ohio from Mount Adams, 63.7% of homes in Bellevue were built before 1940, by Census figures. Nobody planned for air conditioning back then, so the systems there now were squeezed in afterward, with supply runs hidden in closets and attic knee walls and the condenser parked on whatever patch of yard was free. Many still rely on window units, which makes ductless heads worth pricing. Gas heat dominates here, so where there are ducts, the new coil is fitted to the furnace. And when a simple repair is enough, that comes first.',
   emergencyParagraph:
     'Across the river from downtown, the normal July high runs 86F by National Weather Service records, and attic bedrooms bake first, which is hardest on infants, aging parents and the sick. Cut power at the thermostat if you smell scorching or the breaker refuses to stay up. We normally replace it that day when the unit is stocked, weekends included.',
   commonIntro:
@@ -29,24 +29,24 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Bellevue, and When a Repair Will Do',
-        body: 'A pre-war house tells us nothing about the condenser beside it, so we start with that unit’s serial tag. If a dual capacitor has swollen or the outdoor fan has seized, we replace that one piece and tell you the rest has life in it. A compressor that has shorted out is a different conversation, as is a coil that keeps losing refrigerant, a unit we’ve visited three times since June, or a model whose parts suppliers stopped carrying. Attic rooms that stay stifling through every repair point the same way. A spring changeover is calmer than one in a July heat wave. You get both quotes at once.',
+        body: 'A pre-war house tells us nothing about the condenser beside it, so we start with that unit’s serial tag. If a dual capacitor has swollen or the outdoor fan has seized, we replace that one piece and tell you the rest has life in it. A compressor that has shorted out is a different conversation, as is a coil that keeps losing refrigerant, a unit we’ve visited three times since June, or a model whose parts suppliers stopped carrying, and attic rooms that stay stifling through every repair point the same way. When it gets to that point you get the repair quote and the replacement quote at once, and if the old unit can hold on a while, a spring changeover is calmer than one in a July heat wave.',
       },
       {
         title: 'Choosing the Right New AC in Bellevue',
-        body: 'Matching the old unit’s capacity is how houses end up with the wrong one. We figure the heat your particular house soaks up through a Cincinnati summer, because extra capacity only makes the system cycle on and off and leaves rooms clammy. Patchwork ducts in old houses get pressure-tested and resized where they choke airflow. The new outdoor section has to suit the evaporator coil and the gas furnace that blows across it. Where ducts simply won’t fit, wall-mounted ductless heads do the job. Older houses may also need a dedicated circuit. The old equipment leaves with us, refrigerant reclaimed.',
+        body: 'Matching the old unit’s capacity is how houses end up with the wrong one. We figure the heat your particular house soaks up through a Cincinnati summer, because extra capacity only makes the system cycle on and off and leaves rooms clammy. Patchwork ducts in old houses get pressure-tested and resized where they choke airflow. The new outdoor section has to suit the evaporator coil and the gas furnace that blows across it, and where ducts simply won’t fit, wall-mounted ductless heads do the job. On the electrical side, older houses may also need a dedicated circuit for the new equipment. The old equipment leaves with us, refrigerant reclaimed.',
       },
       {
         title: 'Financing a New AC in Bellevue',
-        body: 'Some summers the cooling dies right after the car needed brakes. Our financing gives you a credit answer on the spot, with nothing added for paying it down ahead of time. The fixed price is set and signed before we disconnect anything, so the house cools off now instead of next month. Owners of two-family houses and small apartment buildings in the city can cover more than one unit together.',
+        body: 'Some summers the cooling dies right after the car needed brakes, and that is where our financing helps: it gives you a credit answer on the spot, with nothing added for paying it down ahead of time. The fixed price is set and signed before we disconnect anything, so the house cools off now instead of next month. Owners of two-family houses and small apartment buildings in the city can cover more than one unit together.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for AC Installation',
     whyParagraph:
-      'Old houses with tight ducts, or none, are everyday work for us in Bellevue. Every employee passes background checks and drug tests, the price is flat and approved before work, and there are no overtime fees on weekends.',
+      'Old houses with tight ducts, or none, are everyday work for us in Bellevue, and we plan each install around what the house allows. Every employee passes background checks and drug tests, the price is flat and approved before work, and there are no overtime fees on weekends.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a new AC in Bellevue?',
-        a: 'The figure turns on how much cooling the house needs, which kind of equipment, how sound the ducts are, any wiring upgrade, and how hard it is to get to the attic, basement or yard. Starting from no ducts at all costs the most. You see one fixed figure first, and financing is offered.',
+        a: 'The figure turns on how much cooling the house needs, which kind of equipment, how sound the ducts are, any wiring upgrade, and how hard it is to get to the attic, basement or yard. Starting from no ducts at all costs the most. Whatever your house calls for, you see one fixed figure first, and financing is offered on it.',
       },
       {
         q: 'Should I repair or replace an older AC in Bellevue?',

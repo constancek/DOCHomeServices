@@ -27,15 +27,15 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Clifton',
-        body: 'Mount a Level 2 unit beside the parking spot in Clifton and range comes back far quicker than any wall socket manages, so a session covers more driving and the car sits less. Plug in after dinner on Ludlow Avenue and it’s ready by breakfast, without circling for an open public plug. Electricity at home tends to cost less than public stations, and many utilities charge less off-peak. Correctly sized breaker, wire and grounding spare an old panel from heat and strain. Buyers more and more want to know if a house already has a charger.',
+        body: 'Mount a Level 2 unit beside the parking spot in Clifton and range comes back far quicker than any wall socket manages, so a session covers more driving and the car sits less. In practice you plug in after dinner on Ludlow Avenue and find it ready by breakfast, without circling for an open public plug. Charging at home also tends to cost less than public stations, and many utilities charge less off-peak, which suits a car that charges overnight. The wiring behind the charger matters as much as the unit: a correctly sized breaker, wire and grounding spare an old panel from heat and strain. When the house eventually sells, that work counts as well, because buyers more and more want to know if a house already has a charger.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Clifton',
-        body: 'A light driver with a car parked by a sound outlet might never need Level 2, and in Clifton, as elsewhere, we’d say that before selling one. The car’s Level 1 cord sips from 120 volts and returns only a few miles an hour, yet it handles errands. Two EVs, a long commute or heavy daily mileage tips the balance toward Level 2 on a dedicated 240-volt line. See whether the cord’s receptacle has a breaker to itself. Never patch the cord through an extension cord, and abandon any outlet that’s cracked, loose or warm. Cars parked overnight on the street rarely suit a home charger.',
+        body: 'A light driver with a car parked by a sound outlet might never need Level 2, and in Clifton, as elsewhere, we’d say that before selling one. The car’s Level 1 cord sips from 120 volts and returns only a few miles an hour, yet it handles errands. Two EVs, a long commute or heavy daily mileage tips the balance toward Level 2 on a dedicated 240-volt line. If you stay on the cord, see whether its receptacle has a breaker to itself, never patch it through an extension cord, and abandon any outlet that’s cracked, loose or warm. Cars parked overnight on the street rarely suit a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Clifton',
-        body: 'Plaster walls and a century of add-ons tell us little, so in Clifton, the load calculation makes the call. With headroom, the charger earns its own circuit, typically on a 40 to 60 amp breaker depending on the unit. Short of headroom, you see a load-management device and a bigger panel and service priced together, and pick one. Our permit goes to Inspection Bureau, Inc., which reviews it and inspects the finished wiring.',
+        body: 'Plaster walls and a century of add-ons tell us little about what a panel can spare, so in Clifton, the load calculation makes the call. If there is headroom, the charger earns its own circuit, typically on a 40 to 60 amp breaker depending on the unit. If the house is short of headroom, you see a load-management device and a bigger panel and service priced side by side, and pick one. Either route goes through a permit, which we send to Inspection Bureau, Inc., and they review it and inspect the finished wiring.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should a Level 2 charger installation run in Clifton?',
-        a: 'You’ll get a flat rate after the panel check rather than a guess on the phone. The charger, the cable route from the panel to the car, and any panel work determine it, and older houses here sometimes mean a roundabout route. Financing is available.',
+        a: 'You’ll get a flat rate after the panel check rather than a guess on the phone, since the charger, the cable route from the panel to the car and any panel work determine it. Older houses here sometimes mean a roundabout route, which the panel check catches before it reaches your quote, and financing is available on the total.',
       },
       {
         q: 'How much time should I set aside for a charger installation in Clifton?',

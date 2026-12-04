@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Terrace Park AC calls almost always come from owners of detached houses, most of them built in the 1940s and 1950s. Census figures put the typical house at 1954, so central air arrived years later, usually as a coil set on top of a gas furnace with ducts sized for heat. That’s why upstairs bedrooms lag and coils freeze on sticky days. HVAC work needs no village zoning certificate, and we file any county building permit. We pinpoint the bad part and agree the cost with you first.',
+    'In Terrace Park, AC calls almost always come from owners of detached houses, most of them built in the 1940s and 1950s. Census figures put the typical house at 1954, so central air arrived years later, usually as a coil set on top of a gas furnace with ducts sized for heat. Those ducts are why upstairs bedrooms lag and coils freeze on sticky days. HVAC work needs no village zoning certificate, and we file any county building permit. Once we pinpoint the bad part, we agree the cost with you before fixing it.',
   emergencyParagraph:
-    'Second-floor bedrooms in Terrace Park’s postwar houses turn into ovens before the rest of the home. The National Weather Service tallies roughly 21 days of 90-degree weather in a normal year, and older owners and small kids take it hardest. Our technicians fix central air and heat pumps, reach most homes the day you ring, and work weekends.',
+    'Second-floor bedrooms in Terrace Park’s postwar houses turn into ovens before the rest of the home. The National Weather Service tallies roughly 21 days of 90-degree weather in a normal year, and on those days older owners and small kids take the heat hardest. Our technicians fix central air and heat pumps, reach most homes the day you ring, and work weekends, so a hot spell doesn’t mean waiting it out.',
   commonIntro:
     'Nearly every Terrace Park house dates from around the middle of the last century and had its cooling retrofitted onto a gas furnace. What we fix most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const terracePark: LocationServiceCopy = {
     },
     {
       q: 'My Terrace Park house heats with oil. Can you repair its AC?',
-      a: 'Usually, yes. A few Terrace Park homes still heat with oil. In those houses the cooling coil often sits on the oil furnace and shares its blower, so the cooling repair looks much like it would on a gas system. We check airflow at the blower and coil, then the outdoor unit, before we price anything.',
+      a: 'Usually, yes. A few Terrace Park homes still heat with oil, and in those houses the cooling coil often sits on the oil furnace and shares its blower, so the cooling repair looks much like it would on a gas system. Because that blower serves both heating and cooling, we check airflow at the blower and coil first, then the outdoor unit, before we price anything.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Many Terrace Park calls can end before we arrive. Pull the old filter out of the furnace and put a clean one in, check that the thermostat has fresh batteries and sits in cooling mode, and cycle the condenser’s breaker one time. Cool air returning means you can cancel. While you’re outside, trim shrubs and rake leaves away from the condenser. Schedule us if that breaker pops again or the fan on top refuses to turn. We go over the furnace side and the yard unit, name the failure, and only begin after you accept a flat figure. Last, we take a temperature reading at the registers.',
+        body: 'Many Terrace Park calls can end before we arrive. Pull the old filter out of the furnace and put a clean one in, check that the thermostat has fresh batteries and sits in cooling mode, and cycle the condenser’s breaker one time. Cool air returning means you can cancel. While you’re outside, trim shrubs and rake leaves away from the condenser so it has room to move air. Schedule us if that breaker pops again or the fan on top refuses to turn. We go over the furnace side and the yard unit, name the failure, and only begin after you accept a flat figure, then finish by taking a temperature reading at the registers.',
       },
       {
         title: 'Repair or Replace Your AC in Terrace Park?',

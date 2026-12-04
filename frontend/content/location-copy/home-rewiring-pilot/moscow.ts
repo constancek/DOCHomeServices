@@ -8,7 +8,7 @@ export const moscow: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our house in Moscow had river water in the basement. Is the wiring still safe?',
-      a: 'Keep the affected circuits off until they’re tested. Wire, outlets and panels that sat in water corrode, and they can fail well after things dry out. National Weather Service notes say that at 63 feet on the Meldahl Dam gauge upriver, much of Moscow is under water. We test and replace only what the water damaged.',
+      a: 'Keep the affected circuits off until they’re tested. Wire, outlets and panels that sat in water corrode, and they can fail well after things dry out. The river makes this a real concern here: National Weather Service notes say that at 63 feet on the Meldahl Dam gauge upriver, much of Moscow is under water. We test and replace only what the water damaged.',
     },
     {
       q: 'In a house built before 1940 in Moscow, can the wiring give someone a shock?',
@@ -31,7 +31,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Moscow',
-        body: 'We price from what testing finds. Some houses here may already have been partly rewired over the years, so the job could be a few failing runs, one room, dedicated kitchen circuits, or grounded outlets in place of two-prong ones. If the original wiring is still in place throughout, or knob-and-tube turns up in most rooms, you also get a whole-home price, with updated breakers, the load split evenly, and a new panel where the old fuse box can’t carry the new circuits. You choose. A fuse box on sound wiring can sometimes be dealt with by a panel replacement alone.',
+        body: 'We price from what testing finds. Some houses here may already have been partly rewired over the years, so the job could be a few failing runs, one room, dedicated kitchen circuits, or grounded outlets in place of two-prong ones. If the original wiring is still in place throughout, or knob-and-tube turns up in most rooms, you also get a whole-home price, with updated breakers, the load split evenly, and a new panel where the old fuse box can’t carry the new circuits. You choose between them, and a fuse box on sound wiring can sometimes be dealt with by a panel replacement alone.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Moscow',

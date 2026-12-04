@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Taylor Mill heats almost as often with electricity as with gas. Census figures put gas at about 42% of homes and electricity at about 41%, so we see electric furnaces and heat pumps here nearly as often as gas furnaces. Around 7% of homes still burn fuel oil, which is rare in this area, so tell us your fuel when you call. Houses run from 1940s and 1950s builds to 1980s and 1990s subdivisions. We track down the fault and price it before anything gets taken apart.',
   emergencyParagraph:
-    'NOAA normals for CVG have the January low near 23F, and a Taylor Mill house without heat at that point is rough on a newborn, a grandparent or someone getting over an illness. A long cold spell also puts plumbing at risk. Gas and electric furnace calls here are mostly fixed the same day, weekends too.',
+    'NOAA normals for CVG have the January low near 23F, and a house in Taylor Mill without heat at that point is rough on a newborn, a grandparent or someone getting over an illness. The cold works on the house as well, since a long cold spell puts plumbing at risk. Gas and electric furnace calls here are mostly fixed the same day, weekends too.',
   commonIntro:
     'Taylor Mill homes split between gas and electric heat, with a few oil systems still running. These calls come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Taylor Mill?',
-        body: 'Look at the furnace itself; a Taylor Mill house from 1975 might already be running its second one. When a sound unit loses a single part, a blower motor or control board say, repairing is usually the right spend. Gas furnaces are different if the heat exchanger cracks, because carbon monoxide can work into the rooms, and safety comes before cost there. We file the county permit for any replacement. In electric homes, watch the winter power bill: if it jumps without a change in weather, elements may have failed, or the heat pump is living on backup heat.',
+        body: 'Look at the furnace itself rather than the house, since a house in Taylor Mill from 1975 might already be running its second one. When a sound unit loses a single part, a blower motor or control board say, repairing is usually the right spend. Gas furnaces are different if the heat exchanger cracks, because carbon monoxide can work into the rooms, and safety comes before cost there. If replacement is the answer, we file the county permit. In electric homes, the winter power bill is the clue to watch: if it jumps without a change in weather, elements may have failed, or the heat pump is living on backup heat.',
       },
     ],
     whyTitle: 'Why Taylor Mill Homeowners Call Us',
     whyParagraph:
-      'Most Taylor Mill homes are owner-occupied houses with gas or electric heat, and our technicians work on both. Each one is licensed and insured, and we’ve been a family-owned company since 1993.',
+      'Most homes in Taylor Mill are owner-occupied houses with gas or electric heat, and our technicians work on both kinds. Each one is licensed and insured, and we’ve been a family-owned company since 1993.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Taylor Mill?',

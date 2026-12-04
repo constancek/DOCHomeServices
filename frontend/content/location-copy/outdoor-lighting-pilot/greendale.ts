@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'In Greendale, outdoor lighting work usually lands on a postwar house along Ridge Avenue or the streets off Gages Lane, where the original builder put one fixture by the front stoop and nothing else. Census figures put the median house at 1958, and most are owner-occupied, so a patio poured later often sits unlit beside the driveway. Electricity comes from the city’s own electric department, not Duke. We look over the stoop and patio, test the circuit that would carry the new lights and price it before digging.',
+    'In Greendale, outdoor lighting work usually lands on a postwar house along Ridge Avenue or the streets off Gages Lane, where the original builder put one fixture by the front stoop and nothing else. Census figures put the median house at 1958, and most are owner-occupied, so a patio poured later often sits unlit beside the driveway. We look over the stoop and patio, test the circuit that would carry the new lights and price it before digging, keeping in mind that electricity here comes from the city’s own electric department, not Duke.',
   commonIntro:
     'Owners here mostly call about the parts of a mid-century lot the original builder left dark. These are the four we hear most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Greendale',
-        body: 'Houses here usually end up with both families of light. Lanterns at the stoop and back door, plus a motion head over the drive, bolt to the house and run on ordinary household current. Path markers along the walk, riser lights on patio steps and an uplight under a shade tree run at low voltage off a 12-volt transformer. Each fixture outside must be rated for wet locations, since an indoor light hung on brick fails inside a season or two. LED runs on a fraction of what older bulbs draw. If a fixture goes dark, look at the bulb, a tripped GFCI outlet and the timer first.',
+        body: 'Houses here usually end up with both families of light. Lanterns at the stoop and back door, plus a motion head over the drive, bolt to the house and run on ordinary household current, while path markers along the walk, riser lights on patio steps and an uplight under a shade tree run at low voltage off a 12-volt transformer. Whichever family it belongs to, each fixture outside must be rated for wet locations, since an indoor light hung on brick fails inside a season or two. LED keeps the running cost down, using a fraction of what older bulbs draw. When a fixture does go dark, look at the bulb, a tripped GFCI outlet and the timer first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Greendale',
@@ -35,7 +35,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Greendale',
-        body: 'Wire out in a yard here rides through roughly 100 nights a year at or below freezing, NOAA normals show, plus rain and snow. We pull outdoor-rated cable, seal each splice and put the outside circuits on GFCI. A dedicated circuit, a trench out to the patio or a switch by the back door gets priced before digging. The transformer is matched to the load, and we handle the permit where one applies.',
+        body: 'Wire out in a yard here rides through roughly 100 nights a year at or below freezing, NOAA normals show, plus rain and snow. To hold up through that, we pull outdoor-rated cable, seal each splice and put the outside circuits on GFCI. The transformer is matched to the load, and anything beyond the fixtures, such as a dedicated circuit, a trench out to the patio or a switch by the back door, gets priced before digging. We handle the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Outdoor Lighting',

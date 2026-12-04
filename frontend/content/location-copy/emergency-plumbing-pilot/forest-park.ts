@@ -4,7 +4,7 @@ export const forestPark: LocationServiceCopy = {
   localParagraph:
     'In Forest Park, close to half of all households rent, so the frantic call might come from a tenant in a sprawling complex or from an owner on a street of 1960s houses. Census figures date the median home to 1969, and fittings, valves and drain lines that old tend to quit abruptly. Tenants should alert management and close the fixture valve if water spreads; owners and landlords can ring us directly. Our plumber halts the flow, then sets a flat price you approve.',
   emergencyParagraph:
-    'Wastewater creeping into a ground-floor flat where children play, or a cracked line dripping onto a finished room, deepens the damage with every passing hour. The Cincinnati region averages about 100 freezing nights a year by NOAA normals, plenty for an outside-wall supply run to split. Most callers here get a same-day plumber, weekends no exception.',
+    'Wastewater creeping into a ground-floor flat where children play, or a cracked line dripping onto a finished room, deepens the damage with every passing hour. Winter brings its share of these, since the Cincinnati region averages about 100 freezing nights a year by NOAA normals, plenty for an outside-wall supply run to split. Most callers here get a same-day plumber, weekends no exception.',
   commonIntro:
     'From big apartment complexes to streets of owner-occupied houses, four emergencies dominate our calls in Forest Park.',
   localFaqs: [

@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Lockland',
-        body: 'Galvanized steel in a house from the 1920s to 1950s rusts inward, a little more each year, until the bore is a fraction of what it was. Pull it out, run PEX or copper sized for the fixtures you actually have, and the shower holds its strength while the dishwasher fills. Rust stops tinting the bathwater. The cycle of one more drip and one more patch ends because the old steel is gone, and the new material is made to stay put for decades. Landlords in the village get a building that shows better to the next renter or buyer.',
+        body: 'Galvanized steel in a house from the 1920s to 1950s rusts inward, a little more each year, until the bore is a fraction of what it was. Pull it out, run PEX or copper sized for the fixtures you actually have, and the shower holds its strength while the dishwasher fills, and rust stops tinting the bathwater. The cycle of one more drip and one more patch ends because the old steel is gone, and the new material is made to stay put for decades. Landlords in the village get a building that shows better to the next renter or buyer.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Lockland',
@@ -35,7 +35,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Lockland',
-        body: 'Nobody packs a suitcase for this. The crew moves through the house one area at a time and keeps taps running except for brief pauses while each new section gets connected. A typical repipe takes a few days to a week depending on home size, and the smaller detached houses here land near the quick end. Expect a heads-up before every pause and a swept floor when the crew leaves each evening.',
+        body: 'Nobody has to pack a suitcase for a repipe in Lockland. The crew moves through the house one area at a time and keeps the taps running, with only brief pauses while each new section gets connected, and you get a heads-up before every one of those pauses. A typical repipe takes a few days to a week depending on home size, and the smaller detached houses here land near the quick end of that range. Each evening, the crew sweeps the floor where they worked before they leave.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Repiping',

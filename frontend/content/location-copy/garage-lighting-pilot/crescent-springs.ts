@@ -8,7 +8,7 @@ export const crescentSprings: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you add garage lights to a condo or townhouse in Crescent Springs?',
-      a: 'Yes, within your own garage. Look over the association rules before anything goes on the outside. Indoors, we spread fixtures across the ceiling on the garage circuit, or on a new one if it’s full, and quote before starting.',
+      a: 'Yes, within your own garage, though the association rules come first for anything on the outside, so look those over before planning exterior lights. Indoors, we spread fixtures across the ceiling on the garage circuit, or on a new one if it’s full, and quote before starting.',
     },
     {
       q: 'I rent in Crescent Springs. How do I get the garage lights changed?',
@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Crescent Springs',
-        body: 'Attached or not, a garage in Crescent Springs runs cold in winter, and NOAA normals for CVG show about 100 nights a year at or below freezing. Below their rated temperature some LED fixtures flicker, so we pick cold-rated shop-style and panel fixtures, mounted to the ceiling at around 4000K, a clean white without blue. They draw little electricity, give off little heat and rarely need swapping. We begin with how you use the garage, then layout, wiring and placement. Garage lenses gather dust, and a wipe keeps them bright. When a light goes out, try the bulb, the switch, the breaker and any tripped GFCI first.',
+        body: 'Attached or not, a garage in Crescent Springs runs cold in winter, and NOAA normals for CVG show about 100 nights a year at or below freezing. Below their rated temperature some LED fixtures flicker, so we pick cold-rated shop-style and panel fixtures, mounted to the ceiling at around 4000K, a clean white without blue. They draw little electricity, give off little heat and rarely need swapping. We begin with how you use the garage, then work out layout, wiring and placement around that. Once the lights are up, the lenses gather dust and a wipe keeps them bright, and when one goes out, try the bulb, the switch, the breaker and any tripped GFCI first.',
       },
       {
         title: 'Garage Lighting Layouts in Crescent Springs',

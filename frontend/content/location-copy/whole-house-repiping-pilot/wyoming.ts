@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Wyoming',
-        body: 'Plenty of houses here were updated a piece at a time, so the walk-through matters. Our plumber sorts original steel from later replacements, checks each joint, runs faucets on every floor and asks what you’ve been dealing with. If one branch is failing and the rest is newer pipe in good condition, fixing that branch is the right move. If the house is still mostly original, leaks come often or the corrosion is heavy, new lines throughout make more sense over the long haul. An addition or remodel is the natural opening. The price is on paper first, and we pull the permit where code requires one.',
+        body: 'Plenty of houses here were updated a piece at a time, so the walk-through matters. Our plumber sorts original steel from later replacements, checks each joint, runs faucets on every floor and asks what you’ve been dealing with. If one branch is failing and the rest is newer pipe in good condition, fixing that branch is the right move. If the house is still mostly original, leaks come often or the corrosion is heavy, new lines throughout make more sense over the long haul. When an addition or remodel is already on the calendar, that is the natural opening for the work. The price is on paper first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Wyoming',
@@ -44,7 +44,7 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What are the signs my house in Wyoming is ready for repiping?',
-        a: 'Leaks popping up in different rooms, brown or yellowish water, a weak stream at every faucet, banging pipes and rust on lines you can see. In a house from the 1950s or before, several of those together generally mean the galvanized has worn out. Our walk-through confirms it.',
+        a: 'The usual signs are leaks popping up in different rooms, brown or yellowish water, a weak stream at every faucet, banging pipes and rust on lines you can see. In a house from the 1950s or before, several of those together generally mean the galvanized has worn out, and our walk-through confirms it before anything is planned.',
       },
       {
         q: 'How long does repiping take in Wyoming, and will we still have water?',

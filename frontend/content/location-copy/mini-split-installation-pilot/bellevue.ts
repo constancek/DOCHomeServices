@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue sits on the Ohio across from Mount Adams, and Census figures put 63.7% of its homes at 1939 or earlier, against a Campbell County median of 1972. Those houses were finished generations before central air, and their plaster walls and shallow attics leave ducts no clean path. A ductless wall unit reaches its condenser through one modest opening, so ceilings and trim stay untouched. On rentals, owners choose. You approve our fixed figure before drilling, and if ductless won’t serve the house, we’ll tell you.',
+    'Bellevue sits on the Ohio across from Mount Adams, and Census figures put 63.7% of its homes at 1939 or earlier, against a Campbell County median of 1972. Those houses were finished generations before central air, and their plaster walls and shallow attics leave ducts no clean path. A ductless wall unit reaches its condenser through one modest opening, so ceilings and trim stay untouched. On rentals, the owner makes that choice. In every case you approve our fixed figure before drilling, and if ductless won’t serve the house, we’ll tell you.',
   commonIntro:
     'On Fairfield Avenue and the residential blocks climbing toward Fort Thomas, these are the reasons we hear most about ductless from people in Bellevue:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Bellevue',
-        body: 'Financing covers ductless projects in Bellevue. Approval brings an immediate credit answer, and paying early carries no penalty. Because you okay our fixed price before work starts, the financed amount never changes afterward. Someone owning a two- to four-unit building can finance cooling for every apartment at once. Tenants should take requests to their landlord; we install mini-splits, not leases.',
+        body: 'Financing covers ductless projects in Bellevue. Approval brings an immediate credit answer, and paying early carries no penalty. Because you okay our fixed price before work starts, the financed amount never changes afterward, even on a larger job. That makes it practical for someone owning a two- to four-unit building to finance cooling for every apartment at once. Tenants should take requests to their landlord; we install mini-splits, not leases.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Mini-Split Installation',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'How many days will a ductless install take in Bellevue?',
-        a: 'Usually one, for a single wall unit. Multi-zone runs longer, and old plaster plus any historic review can stretch the calendar before we start. Your timetable comes with the quote, listing any approval needed first.',
+        a: 'Usually one day for a single wall unit in Bellevue. A multi-zone system runs longer, and old plaster plus any historic review can stretch the calendar before we even start, since the approval has to come through first. Your timetable comes with the quote, and it lists any approval needed up front so you know what the wait depends on.',
       },
       {
         q: 'Will ductless equipment heat a house in winter in Bellevue?',

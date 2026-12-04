@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Owensville at 1974, with about half the village’s homes built in the 1960s and 1970s. Houses from those decades usually have a ground wire, but they may be short on circuits, and some may have aluminum branch wiring that works loose at the terminals. Most homes in the village heat with electricity, which piles load onto old circuits. Testing comes before any quote, and if the wiring passes, we say so. The scope and flat-rate price are on paper before anything is opened.',
+    'Census figures put the median house in Owensville at 1974, with about half the village’s homes built in the 1960s and 1970s. Houses from those decades usually have a ground wire, but they may be short on circuits, and some may have aluminum branch wiring that works loose at the terminals. Most homes in the village also heat with electricity, which piles load onto those old circuits. With that mix, testing comes before any quote, and if the wiring passes, we say so; if it doesn’t, the scope and flat-rate price are on paper before anything is opened.',
   commonIntro:
     'In the 1960s and 1970s houses and small apartment buildings of Owensville, these are the signs that come up most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Owensville',
-        body: 'The houses here carry more electric load than their builders planned for, with electric heat, water heaters and kitchens all on the same old panel. Rewiring a house in the village adds circuits so that load spreads out and nothing runs hot. Where aluminum wire turns up, replacing it ends the loose, heating connections that make it a fire risk, and faulty wiring is a leading cause of house fires. The new system meets current code, makes room for a modern heat pump and larger appliances, helps at resale, and is ready for smart thermostats and better lighting.',
+        body: 'The houses here carry more electric load than their builders planned for, with electric heat, water heaters and kitchens all on the same old panel. Rewiring a house in the village adds circuits so that load spreads out and nothing runs hot. That matters because faulty wiring is a leading cause of house fires, and where aluminum wire turns up, replacing it ends the loose, heating connections that make it a fire risk. The new system meets current code, makes room for a modern heat pump and larger appliances, helps at resale, and is ready for smart thermostats and better lighting.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Owensville',
-        body: 'Readings from the test, rather than the year the house was finished, settle how much gets done. A partial job could take in a few worn-out runs, a single bedroom, new kitchen lines, or grounded receptacles where two-slot ones used to be. Aluminum branch wire across the house, or first-generation cable dying in room after room, earns a whole-home quote set beside the partial, with modern breakers, evened-out circuits and a panel upgrade if the old panel lacks room. The pick is yours. Reset any GFCI and try the breaker once before calling. If a single receptacle is dead, the receptacle itself is usually to blame.',
+        body: 'Readings from the test, rather than the year the house was finished, settle how much gets done. A partial job could take in a few worn-out runs, a single bedroom, new kitchen lines, or grounded receptacles where two-slot ones used to be. Aluminum branch wire across the house, or first-generation cable dying in room after room, earns a whole-home quote set beside the partial, with modern breakers, evened-out circuits and a panel upgrade if the old panel lacks room. The pick is yours. Before calling about a dead outlet, reset any GFCI and try the breaker once, and if a single receptacle is still dead, the receptacle itself is usually to blame rather than the wiring behind it.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Owensville',

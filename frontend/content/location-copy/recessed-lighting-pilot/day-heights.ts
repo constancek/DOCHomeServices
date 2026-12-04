@@ -35,7 +35,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Day Heights',
-        body: 'Over a 1960s counter and sink, LED downlights put strong light exactly where the chopping happens. A finished basement keeps a flat, uncluttered ceiling with nothing hanging into what headroom it has. Bathrooms take damp-rated LED cans. LED runs for many years on less power than the old bulbs, so the hallway light you used to replace constantly turns into one you never think about.',
+        body: 'Over a 1960s counter and sink, LED downlights put strong light exactly where the chopping happens. In a finished basement the same fixtures keep the ceiling flat and uncluttered, with nothing hanging into what headroom it has, and bathrooms take damp-rated LED cans. LED also runs for many years on less power than the old bulbs, so the hallway light you used to replace constantly turns into one you never think about.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Recessed Lighting',

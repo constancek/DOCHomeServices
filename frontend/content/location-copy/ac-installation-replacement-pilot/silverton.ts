@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'Silverton’s early streets were platted with 25-foot lots, so on many the condenser has barely a few feet between the house and the neighbor’s wall, and placement gets settled early. Census figures show over half the homes were built before 1960, which means central air was added later, run up from the basement into the bedrooms. Close to six in ten are rented, often in three- and four-unit buildings, so the owner signs off. A fixed price comes first, and so does any repair that would do.',
   emergencyParagraph:
-    'Heat builds fast in an upstairs apartment, and it hits seniors, infants and anyone with asthma hardest. Around 21 days a year reach 90F here, the National Weather Service says. Should the breaker keep tripping or the unit smell like it’s burning, switch it off. Most replacements happen that same day when the matching unit is on hand, weekends too.',
+    'Heat builds fast in an upstairs apartment in Silverton, where around 21 days a year reach 90F, the National Weather Service says, and it hits seniors, infants and anyone with asthma hardest. If the breaker keeps tripping or the unit smells like it’s burning, switch it off rather than pushing it through the afternoon. When the matching unit is on hand, most replacements happen that same day, weekends too, so the apartment doesn’t sit hot for long.',
   commonIntro:
     'Tight side yards, three- and four-unit buildings and mid-century houses shape most replacements in the village. These are the signs we see.',
   localFaqs: [
@@ -33,16 +33,16 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Silverton',
-        body: 'On a lot this narrow, the spot for the condenser can matter as much as the model, so we start outside, looking for a level pad with air moving freely around it. Then the house gets a heat-gain calculation, because an oversized unit switches on and off and never pulls the humidity down. Ducts running up from the basement are measured and leak-tested, and the condenser is matched to the coil and furnace. Older panels sometimes want a fresh circuit. The outgoing unit and its refrigerant leave with us.',
+        body: 'On a lot this narrow, the spot for the condenser can matter as much as the model, so we start outside, looking for a level pad with air moving freely around it. Then the house gets a heat-gain calculation, because an oversized unit switches on and off and never pulls the humidity down. Ducts running up from the basement are measured and leak-tested, and the condenser is matched to the coil and furnace. Before the new unit is switched on we check the panel too, since older ones sometimes want a fresh circuit for it. The outgoing unit and its refrigerant leave with us.',
       },
       {
         title: 'Financing a New AC in Silverton',
-        body: 'When a replacement arrives at a bad moment, financing takes the pressure off. Approval brings a credit decision right away, and early payoff is never penalized. The flat-rate price is agreed before anyone picks up a tool. Landlords with a three- or four-unit building here can finance every apartment’s condenser in one package rather than one emergency at a time, so a dead unit in July never waits on cash.',
+        body: 'When a replacement arrives at a bad moment, financing takes the pressure off. Approval brings a credit decision right away, and early payoff is never penalized. Because the flat-rate price is agreed before anyone picks up a tool, the financed amount is settled up front too. Landlords with a three- or four-unit building here can finance every apartment’s condenser in one package rather than one emergency at a time, so a dead unit in July never waits on cash.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for AC Installation',
     whyParagraph:
-      'Fitting a condenser onto a narrow lot without crowding the neighbors is most of the craft in Silverton. Our technicians are licensed, insured and background-checked, and we make it right or you don’t pay.',
+      'Fitting a condenser onto a narrow lot without crowding the neighbors is most of the craft in Silverton, and the crews doing it are licensed, insured and background-checked. If the new system falls short of what we promised, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will a new air conditioner cost us in Silverton?',
@@ -54,7 +54,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'How fast can you replace an AC in Silverton?',
-        a: 'Usually the day we come, if a matching condenser and coil are in the warehouse, and a straight replacement wraps up before evening. Fitting ducts for a first install stretches longer. Should the unit need ordering, we give you its arrival date and do what we can in the meantime.',
+        a: 'Usually the day we come, as long as a matching condenser and coil are in the warehouse, and a straight replacement wraps up before evening. A first install stretches longer because the ducts have to be fitted as well. Should the unit need ordering, we give you its arrival date and do what we can in the meantime.',
       },
     ],
   },

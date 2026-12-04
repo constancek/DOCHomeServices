@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Villa Hills',
-        body: 'Garages built here in the seventies and eighties mostly still carry the tube or bare-bulb fixtures they came with. LED replacements put out more light on less electricity, barely warm up and go a long time between changes, so nobody climbs over a car with a ladder each winter. We hang shop-style LEDs over the bench, a low-profile panel under a low header, and utility fixtures above storage. The January normal low at CVG is about 23°F (NOAA normals), so each one is cold-rated. Before installing, we check how the garage is used and the wiring it has, then place, install and test to code.',
+        body: 'Garages built here in the seventies and eighties mostly still carry the tube or bare-bulb fixtures they came with. LED replacements put out more light on less electricity, barely warm up and go a long time between changes, so nobody climbs over a car with a ladder each winter. The January normal low at CVG is about 23°F (NOAA normals), which is why every fixture we use is cold-rated. Before installing, we look at how the garage is used and the wiring it has, then choose shop-style LEDs over the bench, a low-profile panel under a low header and utility fixtures above storage. Each one is placed, installed and tested to code.',
       },
       {
         title: 'Garage Lighting Layouts in Villa Hills',

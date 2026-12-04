@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'Bathroom fan work in Norwood usually starts with a house that never had one. By Census figures the typical home here dates to 1938, and two out of three were built before 1940, before bath fans were common. Many of those bathrooms got a fan later, often vented into the attic or a wall cavity instead of outdoors. Just over half of households rent, so landlords tend to make the call. Before any ceiling gets cut, we find where the air is going and put a price on the fix.',
+    'Bathroom fan work in Norwood usually starts with a house that never had one. By Census figures the typical home here dates to 1938, and two out of three were built before 1940, before bath fans were common. Many of those bathrooms got a fan later, often vented into the attic or a wall cavity instead of outdoors, so the damp air never actually leaves the house. Just over half of households rent, which means landlords tend to make the call on the work. Before any ceiling gets cut, we find where the air is going and put a price on the fix.',
   commonIntro:
     'In the two-families and frame houses off Montgomery Road, these are the signs that bring us out:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const norwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician from our crew checks how hard your fan pulls and where its duct really exits before recommending anything. Fixable fans get fixed. Replacements are wired and vented to code, at a number you agree to first.',
+      'A licensed electrician from our crew checks how hard your fan pulls and where its duct really exits before recommending anything, because a weak motor and a duct that ends in the attic need different answers. Fixable fans get fixed, and replacements are wired and vented to code at a number you agree to first.',
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan work in Norwood?',

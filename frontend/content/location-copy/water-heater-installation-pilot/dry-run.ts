@@ -4,17 +4,17 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Most homes in Dry Run went up after 1980, and nearly all are detached houses, Census figures show, so swapping a dead tank here rarely involves tight stairs or a cramped closet. The heater tends to stand in an open basement or a garage bay. One flat price covers the tank, the fittings and the haul-away, and you agree to it first. If the real trouble is a thermocouple or a burnt-out element, we’ll replace that part and leave the tank alone.',
   emergencyParagraph:
-    'A tank pouring water: twist the cold inlet valve shut, then kill gas or breaker. Any gas odor: get outside first, hands off switches and the pilot, then ring the gas company. A carbon monoxide alarm: everybody out. Little ones, grandparents and anyone ill feel a cold tap first. Most tanks get swapped that day, weekends too.',
+    'If a tank is pouring water, twist the cold inlet valve shut, then kill the gas or the breaker. If you notice any gas odor, get outside first, keep your hands off switches and the pilot, then ring the gas company. If a carbon monoxide alarm goes off, everybody gets out. Little ones, grandparents and anyone ill feel a cold tap first, and most tanks get swapped that day, weekends too.',
   commonIntro:
     'Owners in Dry Run usually book a new tank for one of these reasons:',
   localFaqs: [
     {
       q: 'Who issues the permit for a new water heater in Dry Run?',
-      a: 'Anderson Township doesn’t issue plumbing permits itself; for addresses in Dry Run, Hamilton County Public Health does. Our office files the application and lines up the inspector’s visit after the install. Your part is opening the door on inspection day.',
+      a: 'Hamilton County Public Health issues it for addresses in Dry Run, because Anderson Township doesn’t issue plumbing permits itself. Our office files the application and lines up the inspector’s visit after the install, so your only part is opening the door on inspection day.',
     },
     {
       q: 'Can you replace the heater without tearing up my finished basement in Dry Run?',
-      a: 'Yes. Detached houses here usually give us a straight route in and out. We protect the floor on the way through, carry the old tank out before the new one comes in, and set the new heater in a drain pan where the space allows. We take the old tank with us.',
+      a: 'Yes. Detached houses here usually give us a straight route in and out, which makes the swap easier on a finished space. We protect the floor on the way through, carry the old tank out before the new one comes in and take it with us, then set the new heater in a drain pan where the space allows.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const dryRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Water Heater Installation',
     whyParagraph:
-      'Detached houses from the 1980s onward make up most of Dry Run, and we replace their tanks often. Our technicians are licensed and drug-tested, the price is fixed before work, and weekends cost no extra.',
+      'Detached houses from the 1980s onward make up most of Dry Run, and we replace their tanks often. Each of those jobs goes to a licensed, drug-tested technician, the price is fixed before work, and weekends cost no extra.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Dry Run?',

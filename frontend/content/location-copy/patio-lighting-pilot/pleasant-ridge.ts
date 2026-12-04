@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Ridge has a lot of older houses where a kitchen deck, a roofed rear porch or a back patio was tacked on long after the original wiring went in. Census counts put roughly half the homes before 1940 and another fifth in the 1940s and 1950s, which usually leaves one lamp by the back door and no receptacle anywhere close to the chairs. Close to half of households rent. Our electrician checks the panel, sketches a route to the seating, and prices it with the lawn untouched.',
+    'Pleasant Ridge has a lot of older houses where a kitchen deck, a roofed rear porch or a back patio was tacked on long after the original wiring went in. Census counts put roughly half the homes before 1940 and another fifth in the 1940s and 1950s, which usually leaves one lamp by the back door and no receptacle anywhere close to the chairs. Close to half of households rent, so on many of these porches it is the owner who signs off on new wiring. Our electrician checks the panel, sketches a route to the seating, and prices it with the lawn untouched.',
   commonIntro:
     'In Pleasant Ridge, back patios, roofed porches and decks added to older houses show these four most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Pleasant Ridge',
-        body: 'In Pleasant Ridge, decks and back patios usually mix two or three fixture types. Lamps set flush in the deck boards or hidden below the handrail light the walking surface, small riser lamps pick out each tread, and festoon strings over a patio clip to a tensioned steel line so nothing hangs from the cord itself. Beneath a roofed rear porch, damp-labeled lamps are right; out where rain lands, wet-labeled ones. A narrow beam can lift a dogwood or a flower border nearby. If a lamp goes dark, reset the GFCI receptacle, then try the wall switch and the breaker.',
+        body: 'In Pleasant Ridge, decks and back patios usually mix two or three fixture types. Lamps set flush in the deck boards or hidden below the handrail light the walking surface, small riser lamps pick out each tread, and festoon strings over a patio clip to a tensioned steel line so nothing hangs from the cord itself. The label depends on exposure, with damp-labeled lamps right beneath a roofed rear porch and wet-labeled ones out where rain lands. Nearby, a narrow beam can lift a dogwood or a flower border. If a lamp goes dark, reset the GFCI receptacle, then try the wall switch and the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Pleasant Ridge',
@@ -39,7 +39,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Pleasant Ridge',
-        body: 'Older houses in Pleasant Ridge often have a single outdoor receptacle, if any, and it’s seldom anywhere near the chairs. Adding one there, or adding a switch by the kitchen door, means a fresh circuit, which may run under a peeled-back ribbon of grass, through the soffit or across a porch ceiling. GFCI sits on every run, gasketed boxes enclose each splice, and the cost is on paper before anyone starts.',
+        body: 'Older houses in Pleasant Ridge often have a single outdoor receptacle, if any, and it’s seldom anywhere near the chairs. Putting one where you actually sit, or adding a switch by the kitchen door, means running a fresh circuit, and that cable may travel under a peeled-back ribbon of grass, through the soffit or across a porch ceiling to get there. Because those runs live outdoors, GFCI sits on every one and gasketed boxes enclose each splice against the weather. The cost is on paper before anyone starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Patio Lighting',

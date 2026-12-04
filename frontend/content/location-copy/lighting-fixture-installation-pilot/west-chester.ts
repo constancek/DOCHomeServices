@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'In West Chester, the typical request is a polished-brass foyer chandelier or a fluorescent kitchen box coming down after a remodel. The township built 6,207 of its homes in the 1990s, more than any other decade, and Census tables put the midpoint at 1988. Those subdivisions off I-75 have grounded wiring, but also two-story entries and great-room ceilings that are tough to reach, plus framing-crew boxes never meant for weight. We test the box before pricing, and the number is settled before a screw comes out.',
+    'In West Chester, the typical request is a polished-brass foyer chandelier or a fluorescent kitchen box coming down after a remodel. The township built 6,207 of its homes in the 1990s, more than any other decade, and Census tables put the midpoint at 1988. Those subdivisions off I-75 have grounded wiring, which helps, but they also have two-story entries and great-room ceilings that are tough to reach, plus framing-crew boxes never meant for weight. Because the new fixture hangs on that box, we test it before pricing, and the number is settled before a screw comes out.',
   commonIntro:
     'Around the township, these four requests come up most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in West Chester',
-        body: 'Fixtures chosen for a subdivision house in West Chester in 1995 rarely match a kitchen or bath redone today, and new ones finish a remodel fast. When a light stops working, a fresh bulb, the wall switch and a tripped breaker are the easy suspects, and older dimmers often hum with LED bulbs. After the old fixture is off, we check how the box is fastened, confirm the ground and look over each splice, correcting anything below code. The new light is hung level, tightened and cycled on its switch.',
+        body: 'Fixtures chosen for a subdivision house in West Chester in 1995 rarely match a kitchen or bath redone today, and new ones finish a remodel fast. If the trouble is a light that stopped working rather than an outdated look, a fresh bulb, the wall switch and a tripped breaker are the easy suspects, and older dimmers often hum with LED bulbs. Once the old fixture is off, we check how the box is fastened, confirm the ground and look over each splice, correcting anything below code. The new light is hung level, tightened and cycled on its switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in West Chester',
@@ -35,7 +35,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in West Chester',
-        body: 'LED fixtures are what nearly everything ships with now, cool to the touch, light on power and good for years between bulb changes. A remodelled kitchen in the township works best with cans over the counters and pendants over the island. Dining rooms want light on the table, and a tall great room usually needs sconces and a ceiling fixture together for layered light.',
+        body: 'LED fixtures are what nearly everything ships with now, cool to the touch, light on power and good for years between bulb changes. What matters more is matching them to the room. A remodeled kitchen in the township works best with cans over the counters and pendants over the island, dining rooms want light on the table, and a tall great room usually needs sconces and a ceiling fixture together for layered light.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Light Fixtures',

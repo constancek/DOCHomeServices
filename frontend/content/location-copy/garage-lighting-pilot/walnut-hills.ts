@@ -27,15 +27,15 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Walnut Hills',
-        body: 'Swapping a pull-chain bulb for LED shop fixtures is the usual start in a pre-war garage here, with utility fixtures over whatever is stacked on the rafters. LEDs use a fraction of the old incandescent’s electricity, barely warm the lens and seldom need changing. A back garage with no heat needs every fixture cold-rated, so that’s all we pick. When a light quits, try a fresh bulb, check the switch and breaker, and push reset on any tripped GFCI. For an upgrade, we start from what the garage is for, look over the wiring, plan positions, then install and test to code.',
+        body: 'Swapping a pull-chain bulb for LED shop fixtures is the usual start in a pre-war garage here, with utility fixtures over whatever is stacked on the rafters. LEDs use a fraction of the old incandescent’s electricity, barely warm the lens and seldom need changing, and since a back garage with no heat needs every fixture cold-rated, that’s all we pick. When a light quits, try a fresh bulb, check the switch and breaker, and push reset on any tripped GFCI. For an upgrade, we start from what the garage is for, look over the wiring, plan positions, then install and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in Walnut Hills',
-        body: 'Garages built before the war were cut narrow, so one center fixture leaves both side walls in the car’s shadow. Running several fixtures down the length puts light on each side of the car and over the back bench. You can find the ladder hung on the wall and spot the cracked old slab before you catch a toe on it, or on the step down to the yard. Depending on fixture count and the run from the house, most of these take a few hours.',
+        body: 'In Walnut Hills, garages built before the war were cut narrow, so one center fixture leaves both side walls in the car’s shadow. Running several fixtures down the length puts light on each side of the car and over the back bench, and with the shadows gone you can find the ladder hung on the wall and spot the cracked old slab before you catch a toe on it, or on the step down to the yard. Depending on fixture count and the run from the house, most of these take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Walnut Hills',
-        body: 'Over the garage door, a sealed fixture, and facing the alley, a motion light, let you park and get to the back door without fumbling. When a back garage shares a single old circuit with the house, a table saw plus new lights can overload it, so a dedicated run is priced before work. Receptacles for tools go in that same day under one permit. Inspection Bureau, Inc. (IBI) reviews electrical permits in this part of the city.',
+        body: 'A sealed fixture over the garage door and a motion light facing the alley let you park and get to the back door without fumbling. Power inside the garage is the bigger question: when a back garage shares a single old circuit with the house, a table saw plus new lights can overload it, so a dedicated run is priced before work. Receptacles for tools go in that same day under one permit, and Inspection Bureau, Inc. (IBI) reviews electrical permits in this part of the city.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Garage Lighting',

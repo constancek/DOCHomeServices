@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Linwood is almost all old housing: Census figures put 82.1% of homes before 1940, and plenty are doubles. Gas service is common here, and the old tank often vents into a chimney that a tankless unit can’t use. Plan on a dedicated exhaust through the foundation and an upsized run of gas pipe. With 54.9% of homes rented, the owner usually makes the call. You approve a flat price first, before anything is cut or moved.',
+    'Linwood is almost all old housing: Census figures put 82.1% of homes before 1940, and plenty are doubles. Gas service is common here, and the old tank often vents into a chimney that a tankless unit can’t use, so plan on a dedicated exhaust through the foundation and an upsized run of gas pipe to feed it. With 54.9% of homes rented, the owner usually makes the call on that work, and they approve a flat price first, before anything is cut or moved.',
   emergencyParagraph:
-    'Wet floor under the wall heater: turn its cold handle off, then the gas cock or circuit. Any whiff of gas: out the door, lights untouched, nothing relit, and call the gas company from the sidewalk. Carbon monoxide alarm: clear the house. Kids, older parents and anyone ill suffer first. Most calls are same day, weekends included.',
+    'If the floor under the wall heater is wet, turn its cold handle off, then the gas cock or circuit. At any whiff of gas, go out the door without touching lights or relighting anything, and call the gas company from the sidewalk. If the carbon monoxide alarm sounds, clear the house, since kids, older parents and anyone ill suffer first. Most calls are same day, weekends included.',
   commonIntro:
     'These are the tankless calls we answer most often in Linwood:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Linwood',
-        body: 'Instead of a tank kept hot around the clock, a tankless heater fires only when a tap runs, so the last person up in the morning isn’t stuck with a cold rinse, and the whole thing fits on a basement wall. In houses this old the real work is the exhaust and the gas pipe; the City of Cincinnati Department of Buildings & Inspections issues the permit and we take it out. Count how many taps your family runs together. A sound tank, a small household or a thin budget points to another tank instead, and we’ll say so. Financing carries an instant credit decision and no prepayment penalties.',
+        body: 'Instead of a tank kept hot around the clock, a tankless heater fires only when a tap runs, so the last person up in the morning isn’t stuck with a cold rinse, and the whole thing fits on a basement wall. In houses this old the real work is the exhaust and the gas pipe; the City of Cincinnati Department of Buildings & Inspections issues the permit and we take it out. Sizing starts with how many taps your family runs together. A sound tank, a small household or a thin budget points to another tank instead, and we’ll say so. If tankless is the right fit, financing carries an instant credit decision and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Linwood, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const linwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'In Linwood we mostly work in gas-fed basements under old doubles and single houses. Family owned since 1993, we background-check and drug-test everyone we employ, and if a job isn’t right, we fix it or you don’t pay.',
+      'In Linwood we mostly work in gas-fed basements under old doubles and single houses. We’ve been family owned since 1993, we background-check and drug-test everyone we employ, and if a job isn’t right, we fix it or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is tankless water heater work priced in Linwood?',
@@ -50,7 +50,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Is a tankless water heater worth it in an old house?',
-        a: 'Worth it when several of you want hot water in the same half hour and the exhaust and gas pipe go in without much demolition. With a working tank and only one or two people, or a tight wallet, keep the tank or buy another. We’ll give it to you straight.',
+        a: 'It’s worth it when several of you want hot water in the same half hour and the exhaust and gas pipe can go in without much demolition. With a working tank and only one or two people, or a tight wallet, keep the tank or buy another one. Either way, we’ll give you the straight answer for your house.',
       },
       {
         q: 'What upkeep does a tankless unit need?',

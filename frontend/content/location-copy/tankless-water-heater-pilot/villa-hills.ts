@@ -29,20 +29,20 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Villa Hills',
-        body: 'Because it heats only what flows through, a tankless model doesn’t go cold on a crowded morning the way a tank can, and it hangs on the wall, off the floor. With the 1960s to 1990s houses of Villa Hills, the questions are gas pipe and a vent path, or for all-electric houses the panel, plus how many taps open together. Financing is available, with instant credit decisions once approved and no fee for early payoff. When your tank still runs well and the household is small, keeping it until it fails is the better buy.',
+        body: 'Because it heats only what flows through, a tankless model doesn’t go cold on a crowded morning the way a tank can, and it hangs on the wall, off the floor. In the 1960s to 1990s houses of Villa Hills, the questions are gas pipe and a vent path, or the panel in all-electric houses, plus how many taps open together. Once those are answered and priced, financing is available, with instant credit decisions once approved and no fee for early payoff. When your tank still runs well and the household is small, keeping it until it fails is the better buy.',
       },
       {
         title: 'Tankless Water Heater Repair in Villa Hills, and When You Don’t Need It',
-        body: 'First look at the gas cock and the breaker, or both breakers on an electric model. Gas heaters still need power for the igniter and fan, so a GFCI trip in the garage or an outage stops them. Rinse the inlet screen if it’s gummed up. A barely opened tap may not register as demand, and a quick cool burst between back-to-back showers is normal. Book us when a code keeps returning, water turns tepid or swings, the heater quits mid-shower, the igniter, flame sensor or element fails, scale builds, or water shows at the casing. The heater, not the house, settles repair or replace, priced side by side.',
+        body: 'First look at the gas cock and the breaker, or both breakers on an electric model. Gas heaters still need power for the igniter and fan, so a GFCI trip in the garage or an outage stops them too. If the inlet screen is gummed up, rinse it. Two things look like faults but aren’t: a barely opened tap may not register as demand, and a quick cool burst between back-to-back showers is normal. Book us when a code keeps returning, water turns tepid or swings, the heater quits mid-shower, the igniter, flame sensor or element fails, scale builds, or water shows at the casing. At that stage the heater, not the house, settles repair or replace, and we price the two side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Villa Hills',
-        body: 'Annually, descaling fluid is pumped through the exchanger by way of the service valves, dissolving the minerals every heater collects. We clean the inlet screen and measure flow and outlet heat at a tap. Gas models get their vent and condensate line inspected; electric models, the usual pick where a house has no gas line, get elements and terminals tightened and tested.',
+        body: 'Once a year we pump descaling fluid through the exchanger by way of the service valves, which dissolves the minerals every heater collects. With the scale cleared, we clean the inlet screen and measure flow and outlet heat at a tap to confirm the unit is keeping up. The rest depends on the fuel: gas models get their vent and condensate line inspected, while electric models, the usual pick where a house has no gas line, get their elements and terminals tightened and tested.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We install and repair gas and electric tankless heaters in the 1970s and 1980s houses of Villa Hills. Licensed, insured technicians, background checks on every employee, and a promise to make it right.',
+      'We install and repair gas and electric tankless heaters in the 1970s and 1980s houses of Villa Hills, and the technicians doing that work are licensed and insured. Every employee passes a background check, and if a job falls short, we make it right.',
     sharedFaqs: [
       {
         q: 'How much is a tankless water heater in Villa Hills?',

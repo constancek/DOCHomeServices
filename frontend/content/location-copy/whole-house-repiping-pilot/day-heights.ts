@@ -27,11 +27,11 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Day Heights',
-        body: 'Families in Day Heights tend to keep a house for many years, so they live through every gradual decline. A tub that once filled briskly now drags, because aging pipe has narrowed from within. Fresh lines restore even flow at each fixture and clear away rusty tint. They also stop surprise drips under vanities and behind plaster. PEX or copper holds up over the long run and helps when the house eventually goes on the market. We weigh each material with you against your floor plan.',
+        body: 'Families in Day Heights tend to keep a house for many years, so they live through every gradual decline. A tub that once filled briskly now drags, because aging pipe has narrowed from within. Fresh lines restore even flow at each fixture and clear away the rusty tint, and they put an end to the surprise drips under vanities and behind plaster. The choice of pipe matters for the years ahead: PEX or copper holds up over the long run and helps when the house eventually goes on the market. We weigh each material with you against your floor plan.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Day Heights',
-        body: 'Our survey covers every supply run, since mid-century houses often mix first-generation pipe with later fixes. When drips recur, rust is advanced, or galvanized still feeds most rooms, replacing everything pays off long term. When one segment fails while remaining copper looks healthy, fixing that segment alone makes sense, and we will say so plainly. Remodels can also uncover lines nobody knew about, so we check those as well. Additions and remodels are natural moments to replumb fully because framing opens regardless. An itemized proposal reaches you before any cutting.',
+        body: 'Our survey covers every supply run, since mid-century houses often mix first-generation pipe with later fixes. When drips recur, rust is advanced, or galvanized still feeds most rooms, replacing everything pays off long term. When one segment fails while remaining copper looks healthy, fixing that segment alone makes sense, and we will say so plainly. Additions and remodels are natural moments to replumb fully because framing opens regardless, and they can also uncover lines nobody knew about, so we check those as well. An itemized proposal reaches you before any cutting.',
       },
       {
         title: 'Living at Home During a Repipe in Day Heights',
@@ -52,7 +52,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'Which factors set the price of replumbing in Day Heights?',
-        a: 'Home size, fixture count and PEX versus copper decide it. No phone quotes are given. After the survey, a written proposal arrives, and nothing starts until you approve. Financing is available for those who want it.',
+        a: 'Home size, fixture count and PEX versus copper decide it, which is why no phone quotes are given. After the survey, a written proposal arrives, nothing starts until you approve it, and financing is available for those who want it.',
       },
     ],
   },

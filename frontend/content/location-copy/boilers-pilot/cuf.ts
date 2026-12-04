@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Boilers in CUF are mostly found in the older half of the neighborhood. Census figures put 42.3% of homes at 1939 or earlier, concentrated in Fairview and the west side of Clifton Heights, where radiators were standard. Many buildings from later decades use other kinds of heat. With 84.5% of homes rented, most of our calls come through landlords and property managers. We find the fault and agree a price with the owner before starting.',
+    'Boilers in CUF are mostly found in the older half of the neighborhood. Census figures put 42.3% of homes at 1939 or earlier, concentrated in Fairview and the west side of Clifton Heights, where radiators were standard, while many buildings from later decades use other kinds of heat. With 84.5% of homes rented, most of our boiler calls come through landlords and property managers, so we find the fault and agree a price with the owner before starting.',
   emergencyParagraph:
     'With January lows near 23F at the CVG station (NOAA normals), a boiler outage in a CUF house with several apartments leaves several people cold at once. Babies, older residents and anyone sick are at the most risk, and radiator piping in an empty unit can freeze in a cold snap. Expect a same-day visit on most calls, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in CUF?',
-        body: 'For CUF landlords the question is the boiler’s condition, and the label on it gives the install date. Pumps, zone valves, igniters and expansion tanks wear out and get replaced; that is ordinary repair. A heat exchanger or section that leaks, or a boiler needing a fix every winter, is where we price a new one next to the repair. Book the yearly service before the heating season starts: 60 to 90 minutes covering pressure, expansion tank, leaks, safety controls, burner and venting, plus bleeding every radiator. In a building with several tenants, that visit heads off the call nobody wants in January.',
+        body: 'For CUF landlords the question is the boiler’s condition, and the label on the boiler gives the install date to start from. Pumps, zone valves, igniters and expansion tanks wear out and get replaced as ordinary repair. A leaking heat exchanger or section, or a boiler that needs a fix every winter, is a different matter, and that is where we price a new one next to the repair so you can compare. The surest way to keep that decision from landing mid-winter is the yearly service, booked before the heating season starts. It takes 60 to 90 minutes and covers pressure, expansion tank, leaks, safety controls, burner and venting, plus bleeding every radiator. In a building with several tenants, that visit heads off the call nobody wants in January.',
       },
     ],
     whyTitle: 'Why CUF Landlords and Tenants Call Us',
@@ -50,7 +50,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Why is my CUF apartment colder than the one below?',
-        a: 'Air rises through the system, so top units collect it and lose heat first. Bleeding the radiators often evens things out. If not, the boiler may need more pressure, or a zone valve or balancing valve may be stuck, and the owner should call us.',
+        a: 'Air rises through the system, so top units collect it and lose heat first. Bleeding the radiators often evens things out. If the gap stays after that, the boiler may need more pressure, or a zone valve or balancing valve may be stuck, and that’s the point where the owner should call us.',
       },
     ],
   },

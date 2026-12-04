@@ -27,7 +27,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Aurora',
-        body: 'Porches on the nineteenth and early twentieth century houses in Aurora usually sit under a solid roof, which calls for damp-rated fixtures, often a flush ceiling mount or a pair of coach lanterns beside the door. Any patio left open to weather needs wet-rated fittings. On a sloping back yard, café strands ride a tensioned steel cable to a sunk post, clipped along its length so sockets bear no strain. Riser lights mark rough stone or concrete steps, and a small spot can wash an old garden wall. If an exterior receptacle goes dead, press its GFCI reset, then look at the breaker.',
+        body: 'Porches on the nineteenth and early twentieth century houses in Aurora usually sit under a solid roof, which calls for damp-rated fixtures, often a flush ceiling mount or a pair of coach lanterns beside the door. Any patio left open to weather needs wet-rated fittings. On a sloping back yard, café strands ride a tensioned steel cable to a sunk post, clipped along its length so sockets bear no strain. Riser lights mark rough stone or concrete steps, and a small spot can wash an old garden wall. Once the lights are up, a dead exterior receptacle usually means a tripped GFCI, so press its reset, then look at the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Aurora',
@@ -35,7 +35,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Aurora',
-        body: 'Older walls along the river seldom hold an exterior receptacle, so new porch or patio fixtures usually need a fresh circuit, fished through plaster, into a porch ceiling or along a soffit, sometimes trenched beneath sod. That run can include a switch inside your back door. GFCI protection guards it, splices live in sealed boxes, and you get the figure first. We file a permit wherever required.',
+        body: 'Older walls along the river seldom hold an exterior receptacle, so new porch or patio fixtures usually need a fresh circuit, fished through plaster, into a porch ceiling or along a soffit, sometimes trenched beneath sod. That run can include a switch inside your back door, so the lights come on before you step out. Because the circuit ends up outdoors, GFCI protection guards it and every splice lives in a sealed box. You get the figure first, and we file a permit wherever required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'What keeps patio wiring sound through river winters in Aurora?',
-        a: 'Every circuit we add carries GFCI protection, which cuts power once moisture opens a leakage path. NOAA counts about 100 nights a year at or below freezing here, so splices sit inside sealed boxes, fixtures carry wet or damp ratings to suit their spot, and strands hang from cable for strain relief.',
+        a: 'Every circuit we add carries GFCI protection, which cuts power once moisture opens a leakage path. Winter adds its own strain near the river: NOAA counts about 100 nights a year at or below freezing here, so splices sit inside sealed boxes, fixtures carry wet or damp ratings to suit their spot, and strands hang from cable for strain relief.',
       },
     ],
   },

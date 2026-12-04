@@ -44,7 +44,7 @@ export const northside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs tell me a house in Northside needs repiping?',
-        a: 'Repetition is the clue. A second and third leak in different rooms, amber water after the tap has sat, weak flow at each fixture, pipes that knock and rust along exposed steel mean the supply lines are wearing out together. In a pre-war house, that usually traces back to original galvanized.',
+        a: 'Repetition is the clue. A second and third leak in different rooms, amber water after the tap has sat, weak flow at each fixture, and pipes that knock and rust along exposed steel all mean the supply lines are wearing out together rather than failing at one spot. In a pre-war house, that usually traces back to original galvanized.',
       },
       {
         q: 'How long is the water off during a repipe in Northside?',
@@ -52,7 +52,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'What does a whole-house repipe cost in Northside?',
-        a: 'House size, fixture count and the choice between copper and PEX set it. Phone quotes aren’t something we do. After the inspection, the price goes in writing, and work waits for your approval. If the house shares lines with a second unit, the estimate spells out both.',
+        a: 'House size, fixture count and the choice between copper and PEX set it, which is why phone quotes aren’t something we do. After the inspection, the price goes in writing, and work waits for your approval. If the house shares lines with a second unit, the estimate spells out both.',
       },
     ],
   },

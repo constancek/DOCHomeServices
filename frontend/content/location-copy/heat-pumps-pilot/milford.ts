@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Milford splits close to evenly between gas and electric heat: Census figures show 47.2% of homes on gas and 41.6% on electricity. About half of households rent, and nearly a third of homes sit in buildings of ten or more units, so our calls here run from all-electric apartment heat pumps to dual fuel systems in houses where a gas furnace backs up the heat pump. Most of the city was built before 1980. We find the fault and give you a flat price before starting.',
+    'Milford splits close to evenly between gas and electric heat: Census figures show 47.2% of homes on gas and 41.6% on electricity. Most of the city was built before 1980, about half of households rent, and nearly a third of homes sit in buildings of ten or more units. So our calls here run from all-electric apartment heat pumps to dual fuel systems in houses where a gas furnace backs up the heat pump. We find the fault and give you a flat price before starting.',
   emergencyParagraph:
     'On a typical January night the CVG thermometer reads close to 23F, going by NOAA normals. An all-electric Milford apartment that stops heating at that point gets cold within hours, which matters most with babies, older relatives or someone sick at home. Most of our heat pump calls here are handled the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -18,7 +18,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'My Milford apartment heat pump quit. Does my landlord have to fix it?',
-      a: 'Yes. Ohio’s ORC 5321.04 says a landlord who supplies heating equipment must keep it in good and safe working order. Tell the landlord in writing and keep a copy. Owners and managers can book us for the repair, and most calls are seen the same day. We fix heat pumps, not leases.',
+      a: 'Yes. Ohio’s ORC 5321.04 says a landlord who supplies heating equipment must keep it in good and safe working order, so tell the landlord in writing and keep a copy. Owners and managers can book us for the repair, and most calls are seen the same day, while the lease itself stays between you and the owner.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A handful of checks come first. Put the thermostat in heat mode. Swap out a filter that’s thick with dust. Find the two breakers, one for the outdoor unit and one for the air handler, and reset either if tripped. Keep the outdoor unit clear of snow and leaves. In defrost, you’ll see steam rise and the outdoor fan may rest for a few minutes; that is normal operation. If the heat returns, we aren’t needed. Book us when ice stays on the coil, the emergency heat indicator stays lit, or the unit makes a grinding noise. We inspect, quote, repair after approval, and test.',
+        body: 'A handful of checks come first. Put the thermostat in heat mode and swap out a filter that’s thick with dust. Then find the two breakers, one for the outdoor unit and one for the air handler, reset either if tripped, and keep the outdoor unit clear of snow and leaves. During defrost you’ll see steam rise and the outdoor fan may rest for a few minutes, which is normal operation. If the heat returns, we aren’t needed. Book us when ice stays on the coil, the emergency heat indicator stays lit, or the unit makes a grinding noise, and we will inspect, quote, repair after approval, and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Milford?',
@@ -50,7 +50,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Milford heat pump?',
-        a: 'A healthy compressor with one bad component points to repair. A compressor that has quit, or a slow leak we keep chasing, points the other way. Landlords with several Milford units often weigh it per building, and we can price them together. Financing is available on replacements.',
+        a: 'Repair it when the compressor is healthy and one component has failed. A compressor that has quit, or a slow leak we keep chasing, points the other way, toward replacement. Landlords with several units in Milford often weigh it per building, and we can price them together. If replacing wins out, financing is available.',
       },
       {
         q: 'Why is my Milford heat pump blowing cool air in winter?',

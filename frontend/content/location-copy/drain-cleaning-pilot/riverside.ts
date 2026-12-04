@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside is squeezed between the hillside and the Ohio, and much of its housing is apartment blocks where a third-floor grease clog surfaces in a first-floor tub through the stack they share. Census figures show roughly six homes in ten rented and over a third of units in buildings of ten or more, with a median build year of 1971. Older River Road houses are likelier to drain through iron. We write here for owners, landlords and associations; renters tell management. Owners agree a fixed price before any cable moves.',
+    'Riverside is squeezed between the hillside and the Ohio, and much of its housing is apartment blocks where a third-floor grease clog surfaces in a first-floor tub through the stack they share. Census figures show roughly six homes in ten rented and over a third of units in buildings of ten or more, with a median build year of 1971, while older River Road houses are likelier to drain through iron. With so many units rented, we write here for owners, landlords and associations, and renters tell management. Owners agree a fixed price before any cable moves.',
   emergencyParagraph:
-    'Sewage forced up into a basement or ground-floor flat endangers infants, young kids and anyone whose immune defenses are low, and plaster keeps wicking it upward. MSD wants each backup reported within 48 hours. Ask every unit to stop running water. Most backups in Riverside are cleared the day we are called, weekends no exception.',
+    'Sewage forced up into a basement or ground-floor flat endangers infants, young kids and anyone whose immune defenses are low, and plaster keeps wicking it upward the longer it sits. Ask every unit to stop running water so the backup doesn’t grow, and report it to MSD, which wants each backup reported within 48 hours. Most backups in Riverside are cleared the day we are called, weekends no exception.',
   commonIntro:
     'Along River Road, Riverside runs as a thin ribbon of apartment buildings and older houses tucked under the hill. Owners and managers usually phone about one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Riverside',
-        body: 'Every apartment kitchen in a building pours its fryer grease and plate scrapings into one shared line, which is why that line jams first. Bathrooms gather hair woven through soap film, and a tenant can fish out the strainer and work a plunger before anything else. When several units or fixtures back up together, the problem sits in the main that serves the whole building. Greater Cincinnati Water Works puts local hardness at 126 to 140 mg/L, and scale left inside aging cast iron gives soap and hair a foothold. Scrubbing that layer out returns full flow and keeps smells away.',
+        body: 'Every apartment kitchen in a building pours its fryer grease and plate scrapings into one shared line, which is why that line jams first. Bathrooms gather hair woven through soap film, and for those a tenant can fish out the strainer and work a plunger before calling anyone. When several units or fixtures back up together, though, the problem sits in the main that serves the whole building. Old pipe makes it worse, because Greater Cincinnati Water Works puts local hardness at 126 to 140 mg/L, and scale left inside aging cast iron gives soap and hair a foothold. Scrubbing that layer out returns full flow and keeps smells away.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Riverside',
@@ -41,7 +41,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Riverside',
-        body: 'One tenant’s bottle of drain opener does not stay in one apartment. It slides into the common line, eats at the pipe and cuts only a thin gap through the clog. Iron drains in the older riverfront houses corrode the same way. We remove the buildup by machine, leaving the pipe open edge to edge with nothing caustic waiting for the next resident.',
+        body: 'One tenant’s bottle of drain opener does not stay in one apartment. It slides into the common line every unit shares, eats at the pipe on the way and cuts only a thin gap through the clog, so the next resident inherits both the blockage and the damage. Iron drains in the older riverfront houses corrode the same way when that chemical sits in them. We remove the buildup by machine instead, leaving the pipe open edge to edge with nothing caustic waiting for whoever lives there next.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Riverside Choose Us for Drain Cleaning',

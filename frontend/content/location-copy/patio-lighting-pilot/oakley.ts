@@ -16,7 +16,7 @@ export const oakley: LocationServiceCopy = {
     },
     {
       q: 'As a townhouse renter in Oakley, can I get patio lights put up?',
-      a: 'Hard-wired patio lights need a yes from your landlord or association, and they arrange the visit. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they provide safe and in working order, so flag a dead patio lamp to them in writing. Leases are their business; lights are ours.',
+      a: 'Hard-wired patio lights need a yes from your landlord or association, and they arrange the visit. Repairs go through them as well, because Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they provide safe and in working order, so flag a dead patio lamp to them in writing. Leases are their business; lights are ours.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Oakley',
-        body: 'In Oakley, patios host weeknight dinners, weekend cookouts and late quiet hours, and a good plan serves all of them. The strongest light lands on the grill and the table, a lower glow sits over the chairs where people talk, and the steps and slab edge get enough to show the drop. Cutting the dark corners also makes the side yard easier to cross at night. We walk the patio with you, settle which fixtures go where, and check brightness after sundown before packing up. A single day handles most patio installs.',
+        body: 'In Oakley, patios host weeknight dinners, weekend cookouts and late quiet hours, and a good plan serves all of them. The strongest light lands on the grill and the table, a lower glow sits over the chairs where people talk, and the steps and slab edge get enough to show the drop. Cutting the dark corners also makes the side yard easier to cross at night. Most patio installs take a single day: we walk the patio with you, settle which fixtures go where, and check brightness after sundown before packing up.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Oakley',
@@ -48,7 +48,7 @@ export const oakley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does lighting a patio in Oakley usually depend on?',
-        a: 'Price follows the lamps, whether a usable outdoor receptacle is already out there, how far a fresh feed must travel from the panel, and whether you want an indoor switch. A flat rate comes before any work, and qualifying homeowners can spread the cost with financing.',
+        a: 'Price follows the lamps you choose, whether a usable outdoor receptacle is already out there, how far a fresh feed must travel from the panel, and whether you want an indoor switch to run it all. You get a flat rate before any work, and qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How messy is a patio lighting install in Oakley?',
@@ -56,7 +56,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'What keeps outdoor patio lights safe through the seasons in Oakley?',
-        a: 'Every outdoor run gets GFCI protection, a device that trips if water starts leaking current. NOAA counts about 100 nights a year at or below freezing, so splices go in gasketed weatherproof boxes, never tape, and strings get strain relief so a support wire carries their weight.',
+        a: 'Every outdoor run gets GFCI protection, a device that trips if water starts leaking current. Winter tests the wiring in a different way, as NOAA counts about 100 nights a year at or below freezing, so splices go in gasketed weatherproof boxes, never tape, and strings get strain relief so a support wire carries their weight.',
       },
     ],
   },

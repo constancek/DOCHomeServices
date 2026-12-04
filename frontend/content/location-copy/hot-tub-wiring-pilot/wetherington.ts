@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Around the golf course in Wetherington, houses went up from the early 1990s onward, and Census numbers put the median at 1998. Panels that young often still have open slots, so a spa job here is mostly about the yard, meaning how far the tub sits from the basement or garage wall. The tub gets a 240-volt GFCI breaker of its own, a disconnect it faces, and bonded metal. We compare the panel with the spa’s spec sheet and give you a written figure before a shovel touches the lawn.',
+    'Around the golf course in Wetherington, houses went up from the early 1990s onward, and Census numbers put the median at 1998. Panels that young often still have open slots, so a spa job here is mostly about the yard, meaning how far the tub sits from the basement or garage wall. Whatever that distance, the tub gets a 240-volt GFCI breaker of its own, a disconnect it faces, and bonded metal. We compare the panel with the spa’s spec sheet and give you a written figure before a shovel touches the lawn.',
   commonIntro:
     'Owners around the club call us about spa wiring for four main reasons.',
   localFaqs: [

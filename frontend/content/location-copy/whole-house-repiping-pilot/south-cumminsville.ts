@@ -8,7 +8,7 @@ export const southCumminsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will repiping help me sell a house in South Cumminsville?',
-      a: 'Usually, yes. Buyers and their inspectors look hard at supply pipe in older houses, and leftover galvanized often becomes a bargaining chip. New PEX or copper throughout adds property value and answers the question before it is asked. We examine the system first so you know the scope.',
+      a: 'Usually, yes. Buyers and their inspectors look hard at supply pipe in older houses, and any leftover galvanized they find often becomes a bargaining chip in the price talks. New PEX or copper throughout adds property value and answers that question before it is asked. We examine the system first so you know the scope before you list.',
     },
     {
       q: 'Why does my older house in South Cumminsville have brown water?',

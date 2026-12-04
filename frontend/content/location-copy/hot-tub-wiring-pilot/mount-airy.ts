@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Off Colerain Avenue in Mount Airy, a typical spa install means one new 240-volt breaker, a GFCI, a shutoff that stays in view of the tub, and bonding around it. Census figures date the median home to 1964, and a panel that old has often taken on air conditioning and a finished basement since, so its spare capacity is the first thing we measure. About three in five homes are rented, putting the call with owners. Before conduit is cut, you have a price matched to the spa’s spec.',
+    'Off Colerain Avenue in Mount Airy, a typical spa install means one new 240-volt breaker, a GFCI, a shutoff that stays in view of the tub, and bonding around it. Census figures date the median home to 1964, and a panel that old has often taken on air conditioning and a finished basement since, so its spare capacity is the first thing we measure. About three in five homes are rented, which puts the call with owners, and whoever makes it has a price matched to the spa’s spec before conduit is cut.',
   commonIntro:
     'Spa owners near Mount Airy Forest and along Kirby Avenue tend to reach us after one of these four.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'Who arranges hot tub wiring for an apartment building in Mount Airy?',
-      a: 'The owner or the management company. Around two in five homes here sit in buildings of five or more units, and a tenant needs the landlord’s go-ahead on paper before a tub arrives. After that, we schedule with whoever holds the deed and quote once the panel has been opened.',
+      a: 'The owner or the management company arranges it. Around two in five homes here sit in buildings of five or more units, and a tenant needs the landlord’s go-ahead on paper before a tub arrives. Once that’s in hand, we schedule with whoever holds the deed and quote once the panel has been opened.',
     },
   ],
   overrides: {

@@ -31,16 +31,16 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It earns its keep if allergies or asthma affect somebody at home, if the rec room smells musty, or if dust keeps coming back and the dog adds dander. Winter air dry enough to crack your knuckles is another reason. It doesn’t earn its keep when the filter is clogged; replace that first, since it alone often fixes things. A plug-in unit can handle one stuffy room. Mold that keeps returning beside a dripping water line wants the plumbing sorted before any equipment. Gas odors and carbon monoxide alarms belong to emergency service, never to an air test. Meanwhile, keep returns clear and run the bath fans.',
+        body: 'It earns its keep if allergies or asthma affect somebody at home, if the rec room smells musty, if dust keeps coming back and the dog adds dander, or if winter air gets dry enough to crack your knuckles. It doesn’t earn its keep when the filter is clogged; replace that first, since it alone often fixes things, and a plug-in unit can handle one stuffy room. Mold that keeps returning beside a dripping water line wants the plumbing sorted before any equipment. Gas odors and carbon monoxide alarms belong to emergency service, never to an air test. Meanwhile, keep returns clear and run the bath fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Edgewood',
-        body: 'Kenton County summers come thick with Ohio Valley humidity, and a below-grade rec room drinks it in. Hooking a dehumidifier to the HVAC system dries the house top to bottom so mildew never starts. Once the heat has run for weeks, a humidifier at the furnace or air handler returns moisture to the air. For germs and dander, a purifier mounted on the system cleans the air in each room the ductwork serves.',
+        body: 'Kenton County summers come thick with Ohio Valley humidity, and a below-grade rec room drinks it in. Hooking a dehumidifier to the HVAC system dries the house top to bottom so mildew never starts. Winter flips the problem, because once the heat has run for weeks the air turns dry, and a humidifier at the furnace or air handler returns moisture to it. The same ductwork can carry cleaner air too, since a purifier mounted on the system takes on germs and dander in each room the ducts serve.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Most of our calls in Edgewood are to houses put up during the 1960s and 1970s, so we know where their ducts leak. Each technician is licensed, insured, background-checked and drug-screened, and quotes flat.',
+      'Most of our calls in Edgewood are to houses put up during the 1960s and 1970s, so we already know where their ducts tend to leak. The technician who comes out is licensed, insured, background-checked and drug-screened, and gives you a flat quote before starting.',
     sharedFaqs: [
       {
         q: 'What does it cost to improve the air in my house?',
@@ -52,7 +52,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'How often do I need a new furnace filter?',
-        a: 'Pull it and hold it to a lamp; if light barely gets through, put in a new one. Shedding pets and a blower that ran nonstop through a hot spell load it quicker. A deep media filter generally goes longer between swaps than the thin kind, which suits busy households.',
+        a: 'Pull it and hold it to a lamp; if light barely gets through, put in a new one. How fast that happens varies, since shedding pets and a blower that ran nonstop through a hot spell load it quicker, while a deep media filter generally goes longer between swaps than the thin kind, which suits busy households.',
       },
     ],
   },

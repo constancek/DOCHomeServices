@@ -10,7 +10,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Columbia-Tusculum basement flooded. Can I run the furnace?',
-      a: 'Not if the water got into it. Flooding can wreck the gas valve, the control board and the blower motor, and a gas valve that sat underwater may not shut properly. Keep it off until a technician looks. Streets around Delta Avenue are low enough to get both street flooding and sewer backups, so this comes up there.',
+      a: 'Not if the water got into it. Flooding can wreck the gas valve, the control board and the blower motor, and a gas valve that sat underwater may not shut properly, so keep it off until a technician looks. The question comes up most around Delta Avenue, where the streets are low enough to get both street flooding and sewer backups.',
     },
     {
       q: 'What heat must a Columbia-Tusculum landlord provide?',
@@ -33,7 +33,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Columbia-Tusculum?',
-        body: 'Weigh the furnace, not the address. Houses here go back to the neighborhood’s earliest years and many hold furnaces just a few winters old; an igniter or limit switch failure on one of those is worth fixing. When an old furnace needs a major part, we quote that repair beside a new furnace. A cracked heat exchanger can let carbon monoxide escape, so safety settles it. A sounding CO alarm means everyone out first. If the city’s Buildings & Inspections department requires a permit for the replacement, we pull it. Inside the local historic district, we ask the city before cutting a new vent through an outside wall.',
+        body: 'Weigh the furnace, not the address. Houses here go back to the neighborhood’s earliest years, yet many hold furnaces just a few winters old, and an igniter or limit switch failure on one of those is worth fixing. When an old furnace needs a major part, we quote that repair beside a new furnace so you can compare the two. A cracked heat exchanger is different, because it can let carbon monoxide escape, and safety settles that one; if a CO alarm is sounding, everyone goes outside first. If you replace and the city’s Buildings & Inspections department requires a permit, we pull it, and inside the local historic district we ask the city before cutting a new vent through an outside wall.',
       },
     ],
     whyTitle: 'Why Columbia-Tusculum Homeowners Call Us',

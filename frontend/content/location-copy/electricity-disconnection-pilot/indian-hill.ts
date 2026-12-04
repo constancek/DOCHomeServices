@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'Half a house dark is one way a service fault shows up in Indian Hill, and once the utility cuts a service it returns only after a licensed electrician repairs the homeowner’s equipment and, usually, an inspector approves the repair. Census figures show detached houses almost throughout, with a median year built of 1974 and about a third from before 1960. In those older ones, a first panel or grounding well behind current code gives the inspector plenty to look at. You get our diagnosis and a written price first.',
   emergencyParagraph:
-    'A dead service shuts off the furnace or air conditioning and leaves the sump pump useless, and a longer outage only costs more. Stay away from any meter box dangling off the house. Downed wires mean a call to 911 and the utility before anything else. Most calls in Indian Hill get an electrician that same day, weekends included.',
+    'A dead service shuts off the furnace or air conditioning and leaves the sump pump useless, and the longer the outage runs, the more it costs. While you wait, stay away from any meter box dangling off the house, and if wires are down, call 911 and the utility before anything else. Most calls in Indian Hill get an electrician that same day, weekends included.',
   commonIntro:
     'On the detached houses that make up nearly all of Indian Hill, a disconnection usually starts with one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Indian Hill',
-        body: 'A tag from the utility marks a service its crew will not switch on, whether over a dangerous panel, a missing ground, bare live parts or damage to equipment on the owner’s side. It is deliberate, not a formality, and clearing debris away will not lift it. Lifting it takes a licensed repair of the actual cause and an inspector’s approval. Hang onto anything the crew left at the door, because the reason is usually written on it. Should the meter be pulled or carry a lock, leave it completely alone. Ohio makes tampering with a utility meter a crime, and on a faulted service it re-energises the hazard.',
+        body: 'A tag from the utility marks a service its crew will not switch on, whether over a dangerous panel, a missing ground, bare live parts or damage to equipment on the owner’s side. It is deliberate, not a formality, and clearing debris away will not lift it. Lifting it takes a licensed repair of the actual cause and an inspector’s approval. Hang onto anything the crew left at the door, because the reason is usually written on it. Should the meter be pulled or carry a lock, leave it completely alone, since Ohio makes tampering with a utility meter a crime, and on a faulted service it re-energizes the very hazard the tag was put there for.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Indian Hill',
-        body: 'Older houses in Indian Hill that change hands sometimes come with the original service still in place. When that service has failed, the labour, permit and inspection cost much the same whether we refit the old equipment or install a properly sized modern service. Putting the same old equipment back means paying that set again before long, so we price both and let you compare them side by side.',
+        body: 'Older houses in Indian Hill that change hands sometimes come with the original service still in place. When that service has failed, the labor, permit and inspection cost much the same whether we refit the old equipment or install a properly sized modern service. Putting the same old equipment back means paying that set again before long, so we price both and let you compare them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Disconnection Repair',

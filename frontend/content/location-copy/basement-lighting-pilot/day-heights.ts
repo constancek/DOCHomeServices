@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Day Heights',
-        body: 'In Day Heights, lower levels seldom serve one purpose, so we light them in layers. A grid of recessed lights handles the family room, a softer accent ring frames the television wall, and a focused task lamp lands on the sewing table, the tax-season desk or the pegboard over the workbench. Strip LED tucked under shelving finds the holiday bins. The laundry end gets its own switch, so nobody folds towels in a shadow. Lifting tiles lets us wire a drop ceiling quickly, and bare joists go faster still.',
+        body: 'In Day Heights, lower levels seldom serve one purpose, so we light them in layers. A grid of recessed lights handles the family room, a softer accent ring frames the television wall, and a focused task lamp lands on the sewing table, the tax-season desk or the pegboard over the workbench. Strip LED tucked under shelving finds the holiday bins. The laundry end gets its own switch, so nobody folds towels in a shadow. How fast the wiring goes depends on the ceiling: lifting tiles lets us wire a drop ceiling quickly, and bare joists go faster still.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Day Heights',

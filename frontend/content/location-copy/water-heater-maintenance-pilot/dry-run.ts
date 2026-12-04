@@ -35,16 +35,16 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Dry Run',
-        body: 'Gas service is common in Dry Run, so the typical tank visit pairs the drain-down and anode with a look at burner, pilot and flue draft. An electric tank swaps that for an element and thermostat test. Tankless units get descaled instead: we isolate the unit, pump a cleaning solution through its heat exchanger for a while, then pull and rinse the inlet filter. If tankless interests you down the road, ask; a healthy tank is still worth keeping.',
+        body: 'Gas service is common in Dry Run, so the typical tank visit pairs the drain-down and anode with a look at burner, pilot and flue draft, while an electric tank swaps those for an element and thermostat test. Tankless units get descaled instead: we isolate the unit, pump a cleaning solution through its heat exchanger for a while, then pull and rinse the inlet filter. If tankless interests you down the road, ask us during the visit, though a healthy tank is still worth keeping.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Book Water Heater Maintenance With Us',
     whyParagraph:
-      'In Dry Run we mostly see roomy basements and garages, and tanks nobody has touched since the builder left. Background-checked, drug-tested, licensed and insured technicians, a flat rate approved first, family owned since 1993.',
+      'In Dry Run we mostly see roomy basements and garages, and tanks nobody has touched since the builder left. The technicians who service them are background-checked, drug-tested, licensed and insured, they work from a flat rate you approve first, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How is a water heater tune-up in Dry Run priced?',
-        a: 'By the job, not the clock. Three things move the flat rate: whether it’s a tank or tankless unit, which fuel it burns, and how much is stacked around it. A clear garage corner is about as easy as it gets. Worn parts we find get their own quote first.',
+        a: 'By the job, not the clock. Three things move the flat rate: whether it’s a tank or tankless unit, which fuel it burns, and how much is stacked around it, so a clear garage corner is about as easy as it gets. If the tune-up turns up worn parts, they get their own quote before we replace anything.',
       },
       {
         q: 'Is a yearly water heater service enough?',

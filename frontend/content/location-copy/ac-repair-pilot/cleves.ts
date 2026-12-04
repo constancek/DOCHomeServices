@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Cleves AC calls range from prewar houses to systems put in after 2000, mostly at detached, owner-occupied homes. Census figures show 19.8% of homes built in 2000 or later, so the house’s age won’t tell you the equipment’s. Heat is split between gas and electric, which means a coil on a gas furnace turns up about as often as a heat pump. Low ground along Route 50 floods when the Great Miami runs high. We find the cause and you approve a fixed price before we pick up a tool.',
+    'Cleves AC calls range from prewar houses to systems put in after 2000, mostly at detached, owner-occupied homes. Census figures show 19.8% of homes built in 2000 or later, so the house’s age won’t tell you the equipment’s. Heat is split between gas and electric, which means a coil on a gas furnace turns up about as often as a heat pump. Location matters too, because low ground along Route 50 floods when the Great Miami runs high, and a condenser there may have sat in water. Whatever the setup, we find the cause and you approve a fixed price before we pick up a tool.',
   emergencyParagraph:
-    'In Cleves, a dead air conditioner hits older residents and the top floor of a prewar house before anyone else. National Weather Service records show 21 days a year reaching 90 degrees around Cincinnati. Central air or heat pump, we reach most Cleves homes on the day you call, and weekends are no exception.',
+    'In Cleves, a dead air conditioner hits older residents and the top floor of a prewar house before anyone else, and the summers give it plenty of chances: National Weather Service records show 21 days a year reaching 90 degrees around Cincinnati. We repair central air and heat pumps alike, we reach most Cleves homes on the day you call, and weekends are no exception.',
   commonIntro:
     'Cleves runs from prewar houses to subdivisions built since 2000, nearly all of them detached. The problems we see most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const cleves: LocationServiceCopy = {
     },
     {
       q: 'My Cleves house has electric heat. Does that change the AC repair?',
-      a: 'Usually it means you have a heat pump. One blowing warm in August often has a reversing valve stuck in winter mode. Gas homes are different, because the coil sits on the furnace, and a plugged drain line there can shut the cooling down until it’s cleared.',
+      a: 'Usually it means you have a heat pump, and one blowing warm in August often has a reversing valve stuck in winter mode. Gas homes are different, because the cooling coil sits on the furnace, and a plugged drain line there can shut the cooling down until it’s cleared.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Cleves calls turn out to need no technician at all. Dust-caked filters starve a system of air, so put in a new one and give it an hour. See that the thermostat reads cool and its batteries aren’t dead. A dark outdoor unit gets one breaker reset, never two. Book us if that breaker flips again or frost coats the copper line. Vent air no colder than the room means the same. We go over both units and explain the failure. You approve a flat price first, and when we’re done, we put a thermometer in the supply vent.',
+        body: 'Plenty of Cleves calls turn out to need no technician at all. Dust-caked filters starve a system of air, so put in a new one and give it an hour, and see that the thermostat reads cool and its batteries aren’t dead. If the outdoor unit is dark, reset its breaker once, never twice. Book us if that breaker flips again, if frost coats the copper line, or if vent air comes out no colder than the room. We go over both units and explain the failure, you approve a flat price first, and when we’re done, we put a thermometer in the supply vent.',
       },
       {
         title: 'Repair or Replace Your AC in Cleves?',
-        body: 'Cleves has prewar houses with condensers bought last decade and 2005 houses still on their original, so the house’s age misleads. Read the data plate. Equipment in its first ten years with one bad component earns a repair. Older equipment with a dying compressor or a coil that leaks again and again earns a replacement, and in a gas home it pays to ask the furnace’s age at the same visit. Replacements need a permit, and we handle it. Before a breakdown, a summer electric bill that jumps without any change in how you live often signals a system slipping.',
+        body: 'Cleves has prewar houses with condensers bought last decade and 2005 houses still on their original, so the house’s age misleads, and the data plate on the unit is what to read. Equipment in its first ten years with one bad component earns a repair. Older equipment with a dying compressor or a coil that leaks again and again earns a replacement, and in a gas home it pays to ask the furnace’s age at the same visit. Replacements need a permit, which we handle. You may get a warning before any breakdown, too: a summer electric bill that jumps without any change in how you live often signals a system slipping.',
       },
     ],
     whyTitle: 'Why Cleves Homeowners Call Us',
@@ -50,7 +50,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Why is my Cleves AC blowing warm air?',
-        a: 'First rule out the easy causes: the thermostat on heat, a choked filter or a tripped breaker. Once those check out, a Cleves system blowing warm has usually lost refrigerant through a leak in the coil or the line set. Finding it takes gauges and an electronic detector, which is our part.',
+        a: 'First rule out the easy causes: the thermostat on heat, a choked filter or a tripped breaker. Once those check out, a system in Cleves blowing warm has usually lost refrigerant through a leak in the coil or the line set. Finding that leak takes gauges and an electronic detector, which is our part.',
       },
     ],
   },

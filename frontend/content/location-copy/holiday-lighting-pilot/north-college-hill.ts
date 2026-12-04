@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'North College Hill is a city of postwar houses, and holiday jobs here usually mean one long eave, a row of foundation shrubs, a driveway and the question of whether the outside outlets can run all three. Just over half the homes went up from 1940 to 1959, Census figures show, with about a quarter older still, and eight in ten are single detached houses. More than four in ten households rent. We walk the outside, find every exterior receptacle and quote before ladders come off the rack.',
+    'North College Hill is a city of postwar houses, and holiday jobs here usually mean one long eave, a row of foundation shrubs, a driveway and the question of whether the outside outlets can run all three. Just over half the homes went up from 1940 to 1959, Census figures show, with about a quarter older still, and eight in ten are single detached houses, though more than four in ten households rent. Whoever books, we walk the outside, find every exterior receptacle and quote before ladders come off the rack.',
   commonIntro:
     'Postwar houses with long eaves and planted fronts fill most of North College Hill, and they bring us the same four requests.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in North College Hill',
-        body: 'A low roof still keeps someone on a ladder in the cold for a long while, shifting it every few feet along the front, and we take that off your list. The usual first freeze lands near October 25, according to the National Weather Service, and we stay off shingles once ice forms, so an early date is worth having. November slots disappear quickly. A consultation and quote come first, then a design you approve, then installation with fasteners that hold through winter storms. Most homes in North College Hill are finished in a single day.',
+        body: 'A low roof still keeps someone on a ladder in the cold for a long while, moving it every few feet along the front of the house, and we take that job off your list. Timing matters as well. The usual first freeze lands near October 25, according to the National Weather Service, and we stay off shingles once ice forms, so an early date keeps your install ahead of the slick weather, and November slots disappear quickly. The process starts with a consultation and quote, then a design you approve, then installation with fasteners that hold through winter storms. Most homes in North College Hill are finished in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in North College Hill',
-        body: 'Postwar houses tend to have few outdoor receptacles, so an eave, shrubs and a tree on the same one can overload it, and we spread the load over more than one circuit. Every exterior run gets GFCI protection and weather-rated connections. If an outlet keeps cutting out in the rain, leave it unplugged and let us know. Care during the season is included when something needs it, and January’s removal is set when you book.',
+        body: 'Postwar houses tend to have few outdoor receptacles, so an eave, shrubs and a tree on the same one can overload it, and we spread the load over more than one circuit. Every exterior run gets GFCI protection and weather-rated connections. If an outlet keeps cutting out in the rain, leave it unplugged and let us know. Should something need attention during the season, that care is included, and January’s removal is set when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in North College Hill Choose Us for Holiday Lighting',

@@ -27,11 +27,11 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Mount Airy',
-        body: 'The visit centers on sediment. Water carries minerals that settle on the tank bottom, and heating through that layer is what makes the popping and shortens the hot water. We drain and flush, and in a closet we check that the drain pan and its outlet are clear so a drip won’t reach the unit below. The anode, which takes the corrosion so the tank wall doesn’t, is inspected and quoted if finished. We work the relief valve and trace its pipe. Gas tanks get burner, pilot, vent and gas connection checks; electric, elements and thermostats. Shutoff and supply lines too. Nothing is replaced without your approval.',
+        body: 'The visit centers on sediment. Water carries minerals that settle on the tank bottom, and heating through that layer is what makes the popping and shortens the hot water, so we drain and flush. In a closet, we also check that the drain pan and its outlet are clear so a drip won’t reach the unit below. The anode, which takes the corrosion so the tank wall doesn’t, is inspected and quoted if finished, and we work the relief valve and trace its pipe. Gas tanks get burner, pilot, vent and gas connection checks, electric tanks get their elements and thermostats tested, and every heater has its shutoff and supply lines looked over. Nothing is replaced without your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A building in Mount Airy with a tank in every unit gains the most, because one day covers them all. A working tank never flushed, a house bought with no records, or a heater that just started to pop are good reasons too. A tank with water seeping from the shell isn’t; that’s a replacement job, and a flush won’t fix the steel. Neither is a heater giving rust-tinted water or one close to retirement, where we’ll tell you to bank that money for the new one. A handy homeowner can let some water out between visits. For most, one visit a year is plenty.',
+        body: 'A building in Mount Airy with a tank in every unit gains the most from a service day, because one day covers them all. A working tank never flushed, a house bought with no records, or a heater that just started to pop are good reasons too. Some tanks are past helping, though. One with water seeping from the shell is a replacement job, since a flush won’t fix the steel, and the same goes for a heater giving rust-tinted water or one close to retirement, where we’ll tell you to bank that money for the new one. Between visits a handy homeowner can let some water out, and for most households one visit a year is plenty.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Airy',
@@ -40,7 +40,7 @@ export const mountAiry: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Airy Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Apartment closets and 1960s basements are the two setups we see most in Mount Airy, and each visit is planned around which one it is. Licensed, insured, background-checked technicians, and a price you approve first.',
+      'Apartment closets and 1960s basements are the two setups we see most in Mount Airy, and each visit is planned around which one it is. Our technicians are licensed, insured and background-checked, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'How much does a water heater service cost in Mount Airy?',

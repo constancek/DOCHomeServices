@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Call first and clear the yard later. If the lights along Vine Street are back and your house in Carthage is not, the storm almost certainly broke something on your side of the meter, and the queue for repairs forms by breakfast. More than two-thirds of homes here predate 1940, Census figures show, so a mast through the roof, original cable and a tired panel often mean the harm runs deeper than the visible break. We photograph it and price it before starting.',
+    'Call first and clear the yard later. If the lights along Vine Street are back and your house in Carthage is not, the storm almost certainly broke something on your side of the meter, and the queue for repairs forms by breakfast. The age of the housing is a reason to look closely: more than two-thirds of homes here predate 1940, Census figures show, so a mast through the roof, original cable and a tired panel often mean the harm runs deeper than the visible break. We photograph all of it and price it before starting.',
   emergencyParagraph:
-    'Without power, a house in Carthage has no furnace or AC, and the sump pump stops when the Mill Creek valley is at its wettest. Leave any wire across Vine Street or a yard to 911 and Duke Energy Ohio. Expect a scramble for electricians the next morning, though most get one of ours that day, weekend or weekday.',
+    'Without power, a house in Carthage has no furnace or AC, and the sump pump stops just when the Mill Creek valley is at its wettest. Leave any wire down across Vine Street or a yard to 911 and Duke Energy Ohio. The morning after a storm brings a scramble for electricians, though most callers get one of ours that day, weekend or weekday.',
   commonIntro:
     'Carthage is mostly pre-war houses, with doubles and a few larger apartment buildings mixed in, and storm calls there tend to be these:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'What does my insurance company need after storm damage in Carthage?',
-        a: 'An adjuster wants the damage on camera before anyone repairs it, and a bill that itemises each part we replace. Storm damage on the homeowner’s side is something you claim from your insurer, not the utility, so the camera comes out before the tools. Qualifying homeowners can use financing while the claim is settled.',
+        a: 'An adjuster wants the damage on camera before anyone repairs it, and a bill that itemizes each part we replace. Storm damage on the homeowner’s side is something you claim from your insurer, not the utility, which is why the camera comes out before the tools. Qualifying homeowners can use financing while the claim is settled.',
       },
       {
         q: 'How quickly can you come out to Carthage after a storm?',

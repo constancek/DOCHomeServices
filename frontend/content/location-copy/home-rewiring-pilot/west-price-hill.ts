@@ -35,7 +35,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in West Price Hill',
-        body: 'Families keep living at home while this happens. One floor, or one side of a two-family, gets done before the next, warning comes before every outage, and the written scope names each wall or ceiling to be opened. Inside city limits, Inspection Bureau, Inc. reviews electrical permits and inspects the job, so we file with them and are on site when the inspector arrives.',
+        body: 'Families keep living at home while this happens. One floor, or one side of a two-family, gets done before the next, so part of the house always has power, warning comes before every outage, and the written scope names each wall or ceiling to be opened. Inside city limits, Inspection Bureau, Inc. reviews electrical permits and inspects the job, so we file with them and are on site when the inspector arrives.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Home Rewiring',

@@ -27,11 +27,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Beckett Ridge',
-        body: 'Fans in Beckett Ridge are often original to houses from the 1980s and 90s, yet age alone doesn’t settle it. A fan in a sound housing with a duct that really exits can usually carry on with a new motor, a secured connection or a better switch. If it was undersized from the start, exhausts into the attic or was hung poorly, a fan matched to the room is the smarter buy. It clears the mirror faster and holds off mold and mildew. Our recommendation comes after we’ve weighed airflow, venting, safety and the cost of each choice.',
+        body: 'Fans in Beckett Ridge are often original to houses from the 1980s and 90s, yet age alone doesn’t settle it. A fan in a sound housing with a duct that really exits can usually carry on with a new motor, a secured connection or a better switch. If it was undersized from the start, exhausts into the attic or was hung poorly, a fan matched to the room is the smarter buy, because it clears the mirror faster and holds off mold and mildew. Our recommendation comes after we’ve weighed airflow, venting, safety and the cost of each choice.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Beckett Ridge',
-        body: 'If the duct ends in the attic, the steam just collects up there, soaking insulation and framing and growing mold over your ceiling. In houses from the 1980s and 90s in Beckett Ridge, we often find flexible duct that has sagged, split or pulled loose from the roof cap. We replace it with a sealed duct to the outside and check the damper. For a first-floor bathroom in a two-story house, or a townhouse with a unit above, we route the duct to an exterior wall. New vents on condos and townhouses may need association approval.',
+        body: 'If the duct ends in the attic, the steam just collects up there, soaking insulation and framing and growing mold over your ceiling. In houses from the 1980s and 90s in Beckett Ridge, we often find flexible duct that has sagged, split or pulled loose from the roof cap. We replace it with a sealed duct to the outside and check the damper. For a first-floor bathroom in a two-story house, or a townhouse with a unit above, we route the duct to an exterior wall, and because a new vent changes the outside of a condo or townhouse, it may need association approval first.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Beckett Ridge',

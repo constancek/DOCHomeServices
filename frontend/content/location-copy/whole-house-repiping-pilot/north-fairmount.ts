@@ -12,7 +12,7 @@ export const northFairmount: LocationServiceCopy = {
     },
     {
       q: 'Can a family keep living in a prewar house in North Fairmount while it is repiped?',
-      a: 'Yes. Crews handle one room at a time and keep water flowing through most of the project, pausing briefly while each new line gets joined. Expect a few days to a week depending on home size. Every morning you learn which rooms the plumbers will occupy.',
+      a: 'Yes. Crews handle one room at a time and keep water flowing through most of the project, pausing only briefly while each new line gets joined in. The whole job takes a few days to a week depending on home size, and because the work moves room by room, you learn every morning which rooms the plumbers will occupy that day.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in North Fairmount',
-        body: 'Most households stay put throughout. Plumbers work through one room’s pipe at a time, keep water available elsewhere, and restrict shutoffs to the short spells when new lines get spliced in. A typical job takes a few days to a week depending on home size. Owners and tenants hear from us at each stage, and every finished room gets swept clean.',
+        body: 'Most households stay put throughout the repipe. Plumbers work through one room’s pipe at a time, keep water available elsewhere, and restrict shutoffs to the short spells when new lines get spliced in. A typical job takes a few days to a week depending on home size, and over that stretch owners and tenants hear from us at each stage, with every finished room swept clean before the crew moves on.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'What does it cost to repipe a house in North Fairmount?',
-        a: 'Your figure hinges on square footage, how many fixtures draw water and the material, PEX or copper. Phone quotes are not offered. After inspecting, the owner sees a line-by-line estimate on paper, and work begins only after you approve it. Financing is available for owners who want it.',
+        a: 'Your figure hinges on square footage, how many fixtures draw water and the material, PEX or copper. Because those vary so much, phone quotes are not offered: after inspecting, the owner sees a line-by-line estimate on paper, and work begins only after you approve it. Financing is available for owners who want to spread the cost.',
       },
     ],
   },

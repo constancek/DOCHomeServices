@@ -31,7 +31,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Park Hills',
-        body: 'An attic is the wrong place for bathroom steam. Pushed up there, it beads on the underside of the roof deck, drips into the insulation and keeps the framing damp enough for mold. On the sloped lots around Devou Park, the route depends on the house. Upstairs baths usually go up through the attic to a roof cap. A first-floor bath, or one in a walk-out lower level, goes out through the rim joist to a wall hood. Condo owners may need association approval before a new vent goes in, and every run gets taped joints and a damper.',
+        body: 'An attic is the wrong place for bathroom steam. Pushed up there, it beads on the underside of the roof deck, drips into the insulation and keeps the framing damp enough for mold, so the duct has to reach open air. On the sloped lots around Devou Park, the route depends on the house: upstairs baths usually go up through the attic to a roof cap, while a first-floor bath, or one in a walk-out lower level, goes out through the rim joist to a wall hood. Every run gets taped joints and a damper, and condo owners may need association approval before a new vent goes in.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Park Hills',

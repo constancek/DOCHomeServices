@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was laid out in the 1970s around its golf course and mostly built in the 1980s and 1990s; Census figures give a median home of 1990. Heaters here usually live in a basement, garage or laundry room with good access, so a visit is routine: empty the tank, rinse the sludge out, inspect the anode, try the pressure valve. Condos and townhomes add closet units standing in pans. Owners occupy 85.0% of homes. Your quote is fixed up front, and if a tank doesn’t justify servicing, we’ll say.',
+    'Beckett Ridge was laid out in the 1970s around its golf course and mostly built in the 1980s and 1990s; Census figures give a median home of 1990. Heaters here usually live in a basement, garage or laundry room with good access, so a visit is routine: empty the tank, rinse the sludge out, inspect the anode, try the pressure valve. Condos and townhomes add closet units standing in pans. Owners occupy 85.0% of homes, so most visits are booked by the person living there. Your quote is fixed up front, and if a tank doesn’t justify servicing, we’ll say.',
   commonIntro:
     'Around the golf course and its side streets in Beckett Ridge, a heater that’s due usually shows one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Beckett Ridge',
-        body: 'Our technician empties the heater and rinses it out until the sludge is gone. Sludge happens because water gives up minerals when warmed; they rest on the bottom, and the burner or elements must heat through them. We remove the anode, a rod suspended inside to corrode in the tank’s place, and quote a new one if it’s spent. The pressure relief valve is lifted to prove it opens, and its discharge pipe traced. Shutoff and supply connections get a look; gas heaters get burner, pilot and venting inspected. Condo closets get their pan checked. No change happens without your yes.',
+        body: 'Our technician empties the heater and rinses it out until the sludge is gone. That sludge builds because water gives up minerals when warmed, and they settle on the bottom, where the burner or elements must heat through them. Next we remove the anode, a rod suspended inside to corrode in the tank’s place, and quote a new one if it’s spent. The pressure relief valve is lifted to prove it opens, and its discharge pipe traced. We also look over the shutoff and supply connections, inspect the burner, pilot and venting on gas heaters, and check the pan under heaters in condo closets. No change happens without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Beckett Ridge',
-        body: 'Storage tanks get emptied and their anodes inspected. Tankless units get descaled, a cleaning solution looped through the heat exchanger, and the inlet filter cleared. Electric models have their elements and thermostats tested; gas models their burner, venting and gas line. Retiring an older tank is the moment to ask about tankless, and if you do, we’ll keep it short and plain.',
+        body: 'What we do depends on the heater. Storage tanks get emptied and their anodes inspected, while tankless units get descaled, with a cleaning solution looped through the heat exchanger, and the inlet filter cleared. Electric models have their elements and thermostats tested, and gas models their burner, venting and gas line. If an older tank is due to retire, that is the moment to ask about tankless, and if you do, we’ll keep it short and plain.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of what we service in Beckett Ridge is 1980s and 1990s houses and townhomes on a first or second heater. Family owned since 1993, licensed and insured, with your price set before any work.',
+      'Most of what we service in Beckett Ridge is 1980s and 1990s houses and townhomes on a first or second heater. We’ve been family owned since 1993, we’re licensed and insured, and your price is set before any work.',
     sharedFaqs: [
       {
         q: 'What does heater upkeep cost in Beckett Ridge?',
@@ -48,7 +48,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'How often does a water heater need a visit?',
-        a: 'Once a year, usually. If the tank crackles or rumbles before then, have it seen sooner, because that sound is a layer of sludge on the bottom, and it rinses out more easily early than late.',
+        a: 'Once a year, usually. If the tank crackles or rumbles before then, have it seen sooner, because that sound is a layer of sludge settling on the bottom, and it rinses out more easily early than late.',
       },
       {
         q: 'Is rinsing the tank a job I can do myself?',

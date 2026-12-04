@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'In St. Bernard, the village that grew up around Ivorydale, the typical home went up in 1955, per Census figures. Roughly a third are older than 1940, and about one unit in six sits in a two-family building. Doubles and older houses often have cramped or crowded panels, limiting where a surge device mounts, and some doubles have two. Remodels hold more of what surges ruin, like central air and board-driven appliances. The panel gets opened first, you hear if strips are enough, and the price is fixed before work.',
+    'In St. Bernard, the village that grew up around Ivorydale, the typical home went up in 1955, per Census figures. Roughly a third are older than 1940, and about one unit in six sits in a two-family building. Doubles and older houses often have cramped or crowded panels, which limits where a surge device can mount, and some doubles have two panels. Remodeled homes hold more of what surges ruin, like central air and board-driven appliances. So the panel gets opened first, you hear whether strips are enough, and the price is fixed before work.',
   commonIntro:
     'Across doubles, older single houses and newer remodels in the village, one of these usually comes first.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in St. Bernard',
-        body: 'If you rent half a double and the things you care about are a TV and a computer, two good strips are a reasonable answer, and we’ll tell you that instead of pitching a panel unit. Anything in the panel would need the landlord’s go-ahead anyway. A house running central air, a furnace, a washer and dryer with boards and many connected devices is a different story; there a whole-home unit carries the load and strips sit behind the electronics you’d miss most. Flicker or tripping can trace back to wiring or the panel, which we check first. Old strips that took a big jolt may be spent.',
+        body: 'If you rent half a double and the things you care about are a TV and a computer, two good strips are a reasonable answer, and we’ll tell you that instead of pitching a panel unit. Anything in the panel would need the landlord’s go-ahead anyway. A house running central air, a furnace, a washer and dryer with boards and many connected devices is a different story; there a whole-home unit carries the load and strips sit behind the electronics you’d miss most. If you’ve noticed flicker or tripping, that can trace back to wiring or the panel, so we check those first, and old strips that took a big jolt may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in St. Bernard',

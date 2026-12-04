@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Picture a 1960s house with the heater standing next to the furnace downstairs: that’s the usual job in Lakeside Park, where Census figures put the median home at 1964. Older stock is here too, with 17.5% of homes dating from 1939 or earlier, and those basements tend to hold a brass drain spigot, a patched flue and gas piping we inspect while the tank refills. Owners occupy most houses. Before a hose is attached you’ll know the fixed charge, and a tank past saving gets an honest no from us.',
+    'Picture a 1960s house with the heater standing next to the furnace downstairs: that’s the usual job in Lakeside Park, where Census figures put the median home at 1964. Older stock is here too, with 17.5% of homes dating from 1939 or earlier, and those basements tend to hold a brass drain spigot, a patched flue and gas piping we inspect while the tank refills. Owners occupy most houses, so the person we talk to is usually the one deciding. Before a hose is attached you’ll know the fixed charge, and a tank past saving gets an honest no from us.',
   commonIntro:
     'Owners in Lakeside Park usually phone us about one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good value: a working heater whose sediment has never been drained, a house you moved into without paperwork, crackling that started this year, or a landlord owning several apartments’ worth of tanks. Poor value: a tank already seeping through the steel, which only a new heater solves. The same goes when the tap runs rusty or the heater is late in its working life; we’d rather you keep the money for a new one, and we’ll tell you so. And if you like doing small jobs, opening the spigot to let some water out now and then is fine.',
+        body: 'Maintenance is good value for a working heater whose sediment has never been drained, a house you moved into without paperwork, crackling that started this year, or a landlord owning several apartments’ worth of tanks. It is poor value for a tank already seeping through the steel, which only a new heater solves. The same goes when the tap runs rusty or the heater is late in its working life; we’d rather you keep the money for a new one, and we’ll tell you so. And if you like doing small jobs, opening the spigot to let some water out now and then is fine.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Lakeside Park',
@@ -40,7 +40,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Our technicians have spent plenty of hours in the older basements of Lakeside Park. Each carries a license and insurance and has passed a background check and drug test, and the charge is agreed before anything comes apart.',
+      'Our technicians have spent plenty of hours in the older basements of Lakeside Park, and each one who comes down your stairs carries a license and insurance and has passed a background check and drug test. The charge is agreed with you before anything on the heater comes apart.',
     sharedFaqs: [
       {
         q: 'What will a water heater service cost in Lakeside Park?',

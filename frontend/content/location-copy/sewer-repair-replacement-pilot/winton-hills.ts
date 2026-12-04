@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Winton Hills is mostly public housing, with Winton Terrace and Findlater Gardens run by the Cincinnati Metropolitan Housing Authority, so sewer trouble here is normally handled through management rather than by a tenant. Almost every household rents, and Census figures place the median building at 1955, an age when clay and cast-iron sewer pipe was the norm. Residents should submit a work order. Owners of the privately held houses and rentals get the scope video and approve a fixed price in writing before digging.',
+    'Winton Hills is mostly public housing, with Winton Terrace and Findlater Gardens run by the Cincinnati Metropolitan Housing Authority, so sewer trouble here is normally handled through management rather than by a tenant. Almost every household rents, and Census figures place the median building at 1955, an age when clay and cast-iron sewer pipe was the norm. Residents of those communities should submit a work order and let management take it from there. Owners of the privately held houses and rentals call us directly, and they get the scope video and approve a fixed price in writing before digging.',
   emergencyParagraph:
-    'Raw sewage on a basement floor in Winton Hills means keeping babies, young children and anyone with a weakened immune system out of that space, and holding off on flushing and laundry. Tell management straight away. The Metropolitan Sewer District (MSD) wants a city sewer backup reported within 48 hours. We usually have a plumber out that day, weekends included.',
+    'Raw sewage on a basement floor in Winton Hills means keeping babies, young children and anyone with a weakened immune system out of that space, and holding off on flushing and laundry so no more water goes down the line. Tell management straight away, because the Metropolitan Sewer District (MSD) wants a city sewer backup reported within 48 hours. We usually have a plumber out that day, weekends included.',
   commonIntro:
     'Across the brick townhouse buildings and older houses of Winton Hills, a damaged lateral often shows itself like this.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Winton Hills',
-        body: 'In Winton Hills, most sewer pipe went in during the 1940s and 1950s, so age is the main driver. Clay from that period breaks at the hubs as roots force their way in, and cast iron scales and pits inside until waste hangs up on the roughness. Soil that has settled leaves sags that hold stagnant water. Buildings with many households on one line collect grease and wipes quickly and clog sooner. A full collapse is the emergency case and means stopping all water use. Because each problem needs a different repair, we scope before proposing anything.',
+        body: 'In Winton Hills, most sewer pipe went in during the 1940s and 1950s, so age is the main driver of failures. Clay from that period breaks at the hubs as roots force their way in, while cast iron scales and pits inside until waste hangs up on the roughness. Where the soil has settled, the line sags and holds stagnant water, and buildings with many households on one line collect grease and wipes quickly, so they clog sooner. A full collapse is the emergency case and means stopping all water use until the line is fixed. Each of these problems needs a different repair, so we scope the line before proposing anything.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Winton Hills',
-        body: 'One broken hub or a single root-choked run generally gets a targeted repair. Rust scaling end to end, more than one collapse, or clay breaking in several spots points toward replacement. If the scope shows the old pipe can host a new one, we pull a replacement through or reline it, sparing lawns and walkways and shortening the job, though a crushed or separated section may still need digging at that point only. Owners and managers see both options priced in writing first. In the City of Cincinnati, plumbing permits go through the Department of Buildings & Inspections, and we file it. A final scope checks the work.',
+        body: 'One broken hub or a single root-choked run generally gets a targeted repair. Rust scaling end to end, more than one collapse, or clay breaking in several spots points toward replacement. If the scope shows the old pipe can host a new one, we pull a replacement through or reline it, sparing lawns and walkways and shortening the job, though a crushed or separated section may still need digging at that point only. Owners and managers see both options priced in writing first. In the City of Cincinnati, plumbing permits go through the Department of Buildings & Inspections, and we file it, then run a final scope to check the work.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Winton Hills',
-        body: 'Buildings and houses in Winton Hills still running on their first sewer line are good candidates for a scope every couple of years, and for one before a sale or after any backup that recurs. Clay lines often last 50 to 60 years and cast iron 50 to 75 years. Where many households share one pipe, scheduled cleanouts clear away grease, soap and grit before they build into a blockage.',
+        body: 'Buildings and houses in Winton Hills still running on their first sewer line are good candidates for a scope every couple of years, and for one before a sale or after any backup that recurs. The reason is how long pipe holds up, since clay lines often last 50 to 60 years and cast iron 50 to 75 years. Where many households share one pipe, scheduled cleanouts between scopes clear away grease, soap and grit before they build into a blockage.',
       },
     ],
     whyTitle: 'Why Property Owners and Managers in Winton Hills Choose Us for Sewer Repair',
@@ -46,7 +46,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs show the main sewer line is backing up in Winton Hills?',
-        a: 'Problems at several fixtures at the same time. A toilet that burbles as the washer empties, water rising through the floor drain downstairs, or several households in one building backing up together all point to the main line rather than a single drain. Residents should alert management immediately.',
+        a: 'The clearest sign is trouble at several fixtures at the same time. A toilet that burbles as the washer empties, water rising through the floor drain downstairs, or several households in one building backing up together all point to the main line rather than a single drain. Because a blocked main affects everyone it serves, residents should alert management immediately.',
       },
       {
         q: 'How is sewer line repair priced for property owners in Winton Hills?',

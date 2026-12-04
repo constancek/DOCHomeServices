@@ -12,7 +12,7 @@ export const northside: LocationServiceCopy = {
     },
     {
       q: 'I rent a Northside double and some outlets are dead. What should I do?',
-      a: 'Reset any GFCI outlets first; one trip can kill several. Still dead? Write to the landlord with the date and which outlets. ORC 5321.04 (A)(4) makes Ohio landlords keep the electrical fixtures they furnish in good and safe working order. We inspect wiring, not leases, and the owner is who books our visit.',
+      a: 'Reset any GFCI outlets first, since one trip can kill several. If they’re still dead, write to the landlord with the date and which outlets. ORC 5321.04 (A)(4) makes Ohio landlords keep the electrical fixtures they furnish in good and safe working order. We inspect wiring, not leases, and the owner is who books our visit.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'You may not need us at all. If a garage, bath or kitchen outlet is dead, press reset on the GFCI outlets around the house; one of them can be feeding the others. A breaker that tripped once and has stayed on since doesn’t call for a visit, and a lamp that won’t come on may just be on a wall switch. Book an inspection when your Northside house has two-prong outlets throughout, still uses fuses, has extension cords acting as permanent wiring, or flickers on several circuits. Buying or selling an older place with no recent electrical work is another good reason.',
+        body: 'You may not need us at all. If a garage, bath or kitchen outlet is dead, press reset on the GFCI outlets around the house, because one of them can be feeding the others. A breaker that tripped once and has stayed on since doesn’t call for a visit, and a lamp that won’t come on may just be on a wall switch. Book an inspection when your house in Northside has two-prong outlets throughout, still uses fuses, has extension cords acting as permanent wiring, or flickers on several circuits. Buying or selling an older place with no recent electrical work is another good reason.',
       },
       {
         title: 'Inspection, Repair or Rewire in Northside?',
@@ -36,7 +36,7 @@ export const northside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Northside Homeowners Call Us',
     whyParagraph:
-      'Northside owners tend to keep a house for years and want a straight answer on its wiring. Our electricians are licensed and insured, pass background checks and drug tests, and agree the price before work.',
+      'Northside owners tend to keep a house for years and want a straight answer on its wiring, so the electricians we send to inspect it are licensed and insured and have passed background checks and drug tests. The price is agreed before work.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Northside?',
@@ -48,7 +48,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Can I take the report to a different electrician?',
-        a: 'Yes. You paid for it, so it’s yours. Some Northside owners do small fixes with another licensed electrician and call us for the panel; others hand us the whole list. Each repair is priced separately so you decide.',
+        a: 'Yes. You paid for the report, so it’s yours to use. Some Northside owners do small fixes with another licensed electrician and call us for the panel; others hand us the whole list. Because each repair is priced separately, you can split the work however you decide.',
       },
     ],
   },

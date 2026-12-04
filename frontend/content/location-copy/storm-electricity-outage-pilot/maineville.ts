@@ -33,11 +33,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Maineville',
-        body: 'Out in the subdivisions, a wire on the grass might look dead and still carry current, so nobody walks near it. Children and pets wait indoors, any limb lying on the wire is left alone, and 911 hears first, the utility second, and us after that. Run a portable generator on the driveway, clear of every window and door, with extension cords out to the fridge and a lamp. Connecting it to the house without a transfer switch can backfeed the overhead line and kill a lineworker. If the main keeps tripping, leave it off. Ring us about the meter while the branches wait.',
+        body: 'Out in the subdivisions, a wire on the grass might look dead and still carry current, so nobody walks near it. Children and pets wait indoors, any limb lying on the wire is left alone, and 911 hears first, the utility second, and us after that. If you need power while you wait, run a portable generator on the driveway, clear of every window and door, with extension cords out to the fridge and a lamp. Never connect it to the house without a transfer switch, because that can backfeed the overhead line and kill a lineworker. If the main keeps tripping, leave it off, and ring us about the meter while the branches wait.',
       },
       {
         title: 'Surge Damage After a Storm in Maineville',
-        body: 'Lightning close to the line is the storm damage newer houses in the village feel most, because they are full of electronics. The spike travels in through every plugged cord and tends to finish off heat pump inverters, furnace boards, electric ranges and televisions. We can fit a whole-home surge protector at the panel while rebuilding the service, and no protection we install costs less.',
+        body: 'Lightning close to the line is the storm damage newer houses in the village feel most, because they are full of electronics. The spike travels in through every plugged cord and tends to finish off heat pump inverters, furnace boards, electric ranges and televisions. Since the panel is already open while we rebuild the service, that is the moment to fit a whole-home surge protector there, and no protection we install costs less.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Call Us After a Storm',
@@ -50,7 +50,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer need after storm damage in Maineville?',
-        a: 'Expect the adjuster to want photos and an itemised invoice. Damage to equipment the homeowner owns is a claim on your own policy, not on the utility. We photograph before any work and break the invoice down clearly. Qualifying homeowners can finance the repair as well.',
+        a: 'Expect the adjuster to want photos and an itemized invoice. Because damage to equipment the homeowner owns is a claim on your own policy, not on the utility, we photograph everything before any work and break the invoice down clearly so it lines up with what the adjuster sees. Qualifying homeowners in Maineville can finance the repair as well.',
       },
       {
         q: 'How fast can you come to Maineville after a storm?',

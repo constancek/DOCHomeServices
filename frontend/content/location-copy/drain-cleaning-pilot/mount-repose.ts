@@ -29,7 +29,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Repose',
-        body: 'Holiday roasts and weeknight frying leave more fat in kitchen lines around Mount Repose than any other source, and the disposal adds pulp that binds to it. Busy family bathrooms come next, as long hair and soap residue narrow the tub and vanity drains. Once the laundry tub, a toilet and a shower all lag on the same day, that main, the pipe carrying every fixture out of the house, is the place to look. Pulling hair from the shower strainer and using a plunger makes sense first. Our cleaning restores full flow and strips the coating away.',
+        body: 'Holiday roasts and weeknight frying leave more fat in kitchen lines around Mount Repose than any other source, and the disposal adds pulp that binds to it. Busy family bathrooms come next, as long hair and soap residue narrow the tub and vanity drains. Once the laundry tub, a toilet and a shower all lag on the same day, that main, the pipe carrying every fixture out of the house, is the place to look. Before calling, pulling hair from the shower strainer and using a plunger makes sense, and when those don’t clear it, our cleaning restores full flow and strips the coating away.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Repose',

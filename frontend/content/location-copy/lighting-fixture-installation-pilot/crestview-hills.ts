@@ -8,11 +8,11 @@ export const crestviewHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who decides what light goes by my front door in Crestview Hills?',
-      a: 'Often it does. Townhouse and condo associations here commonly set the style and finish of entry and patio lights so a row looks uniform. Get their sign-off, then we can check the outdoor box and its gasket, mount the new light and test it from inside.',
+      a: 'Often your association does. Townhouse and condo associations here commonly set the style and finish of entry and patio lights so a row looks uniform. Once you have their sign-off on the fixture, we check the outdoor box and its gasket, mount the new light and test it from inside.',
     },
     {
       q: 'Can a renter in Crestview Hills get a new fixture put up?',
-      a: 'Only through the owner. Ask in writing, name the fixture you would like, and let the owner or manager book us. A tenant can always replace a burned-out bulb. Once the owner agrees, we inspect the box, hang the light and send them a single flat price.',
+      a: 'Only through the owner. A tenant can always replace a burned-out bulb, but a new fixture means asking in writing, naming the fixture you would like and letting the owner or manager book us. Once the owner agrees, we inspect the box, hang the light and send them a single flat price.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Crestview Hills',
-        body: 'Polished brass and frosted glass date a lot of rooms in Crestview Hills, and changing that fixture does more for a room than paint. When a light has simply stopped, try a bulb you know works, then the wall switch, then the breaker, and make sure any dimmer on that circuit lists LED compatibility. With the old fixture down, we inspect the box, the condition of the conductors and the ground. Anything below code is put right. The new fixture then goes on its bracket, gets connected and is switched on and off with you before we leave.',
+        body: 'Polished brass and frosted glass date a lot of rooms in Crestview Hills, and changing that fixture does more for a room than paint. If the light has simply stopped, try a bulb you know works first, then the wall switch, then the breaker, and make sure any dimmer on that circuit lists LED compatibility. Once the old fixture is down, we inspect the box, the condition of the conductors and the ground, and put right anything below code. The new fixture then goes on its bracket, gets connected and is switched on and off with you before we leave.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Crestview Hills',

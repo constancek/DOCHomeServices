@@ -35,7 +35,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Northgate',
-        body: 'The Ohio Valley hands these houses damp, heavy summers and dry heated winters, so moisture has to come out in one season and go back in the next. A dehumidifier on the HVAC system keeps the lower level from going musty and helps stop mold and mildew. A humidifier on the same ducts eases dry air in heating season. A whole-home purifier or media filter clears germs and odors from every ducted room.',
+        body: 'The Ohio Valley hands these houses damp, heavy summers and dry heated winters, so moisture has to come out in one season and go back in the next. A dehumidifier on the HVAC system handles the summer half, keeping the lower level from going musty and helping stop mold and mildew, while a humidifier on the same ducts eases dry air in heating season. Because those ducts already reach the whole house, a whole-home purifier or media filter on them clears germs and odors from every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Indoor Air Quality',

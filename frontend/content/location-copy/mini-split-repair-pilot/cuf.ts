@@ -29,11 +29,11 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Dead batteries in the remote are common, and so is a remote left on fan, which moves air without cooling or heating, so set cool, heat or dry. Look at the panel for a tripped breaker, then at the disconnect box near the condenser. The front cover of the head lifts to reveal filters that rinse clean in a sink. If the building lost power, give the system a breaker reset. Renters should stop there and tell the landlord. Leaks from the head, frost on the copper, a recurring code or air that never cools are ours to fix. We price the fix before work and test every head after.',
+        body: 'Dead batteries in the remote are common, and so is a remote left on fan, which moves air without cooling or heating, so set cool, heat or dry. Next, look at the panel for a tripped breaker, then at the disconnect box near the condenser. The front cover of the head lifts to reveal filters that rinse clean in a sink, and if the building lost power, give the system a breaker reset. Renters should stop there and tell the landlord. Leaks from the head, frost on the copper, a recurring code or air that never cools are ours to fix, and we price the fix before work and test every head after.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in CUF',
-        body: 'Building age says little here, since a head bolted into a pre-1940 attic may be only a few seasons old. Fan motors, sensors, a weeping flare nut, a plugged condensate pump and a dirty coil are fixes. So is a control board that’s still being made. A burned-out compressor, a coil that has sprung a leak, the same failure coming back, or a board out of production puts replacement on the table. With a multi-zone outdoor unit near the end of its run and one dead head, the owner sees two numbers. Landlords with several apartments get each unit priced separately.',
+        body: 'Building age says little here, since a head bolted into a pre-1940 attic may be only a few seasons old. Fan motors, sensors, a weeping flare nut, a plugged condensate pump, a dirty coil and a control board that’s still being made are all fixes. A burned-out compressor, a coil that has sprung a leak, the same failure coming back, or a board out of production puts replacement on the table instead. Between those sits a multi-zone outdoor unit near the end of its run with one dead head, and there the owner sees two numbers. Landlords with several apartments get each unit priced separately, so one tired system doesn’t decide for the rest.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in CUF Choose Us for Mini-Split Repair',

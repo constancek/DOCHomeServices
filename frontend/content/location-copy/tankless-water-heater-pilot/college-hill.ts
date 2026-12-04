@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'College Hill is mostly mid-century: Census figures put a third of homes before 1940 and another third between 1940 and 1969. In the brick houses off Hamilton Avenue, a tankless unit usually goes on the basement wall with its own vent out the side, and the gas pipe often needs upsizing. Many 1950s and 1960s houses have an easier path and a panel that may need checking for electric. About half of homes are rented. We quote the whole job first.',
+    'College Hill is mostly mid-century: Census figures put a third of homes before 1940 and another third between 1940 and 1969. In the brick houses off Hamilton Avenue, a tankless unit usually goes on the basement wall with its own vent out the side, and the gas pipe often needs upsizing. Many 1950s and 1960s houses have an easier path, though the panel may need checking if you want an electric model. About half of homes are rented, and whether the call comes from an owner living there or a landlord, we quote the whole job first.',
   emergencyParagraph:
-    'A tankless heater dripping water needs its cold supply valve shut, then its gas or electric cut off. With a gas odor, walk your family outside before touching anything, then call the gas company. Treat a carbon monoxide alarm the same way. A baby, a grandparent or someone sick makes it urgent. Same day on most calls, weekends included.',
+    'If a tankless heater is dripping water, shut its cold supply valve, then cut off its gas or electric supply. If you smell gas, walk your family outside before touching anything, then call the gas company, and treat a carbon monoxide alarm the same way. A baby, a grandparent or someone sick in the house makes the call urgent, and we come the same day on most calls, weekends included.',
   commonIntro:
     'Homeowners and landlords in College Hill most often call about tankless units in these cases:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in College Hill, and When You Don’t Need It',
-        body: 'Before calling, look at the gas shutoff and the breaker panel. Gas tankless heaters need power too, so a GFCI that has popped or a neighborhood outage takes them down. Weak flow can mean the inlet screen is clogged; rinse it out. A faucet left barely open might not draw enough to fire, and a cool moment between showers is part of the design. We should come out for codes that won’t clear, water that can’t hold steady, a heater that dies mid-shower, igniter or flame sensor failures, scale, or wet valves. We price repair and replacement on the heater itself, and you choose.',
+        body: 'Before calling, look at the gas shutoff and the breaker panel, because gas tankless heaters need power too, and a GFCI that has popped or a neighborhood outage takes them down. Weak flow can mean the inlet screen is clogged, and rinsing it out often brings the flow back. A faucet left barely open might not draw enough to fire the burner, and a cool moment between showers is part of the design rather than a fault. We should come out for codes that won’t clear, water that can’t hold steady, a heater that dies mid-shower, igniter or flame sensor failures, scale, or wet valves. For those, we price repair and replacement on the heater itself, and you choose.',
       },
       {
         title: 'Tankless Water Heater Maintenance in College Hill',

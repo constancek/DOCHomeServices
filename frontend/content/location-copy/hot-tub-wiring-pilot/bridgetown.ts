@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Bridgetown',
-        body: 'Before we quote a spa on the west side, we look inside the panel, because that sets the scope. Our electrician adds up what the house draws, reruns the demand with the tub included, picks the breaker the manufacturer specifies, then confirms an open space. Bridgetown is full of houses from the 1940s through the 60s, many now running central air, a dryer and a range from a panel never meant for a heater going all winter. If it falls short, Electrical Panel Replacement goes on the same quote, explained first.',
+        body: 'Before we quote a spa on the west side, we look inside the panel, because that sets the scope. Bridgetown is full of houses from the 1940s through the 60s, many now running central air, a dryer and a range from a panel never meant for a heater going all winter. So our electrician adds up what the house draws, reruns the demand with the tub included, picks the breaker the manufacturer specifies, then confirms an open space. If the panel falls short, Electrical Panel Replacement goes on the same quote, explained first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Bridgetown',
@@ -35,7 +35,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Bridgetown',
-        body: 'Back yards here are mostly level and roomy, so a spa often sits on a slab some way from the house, and the feed travels underground. Everything buried or exposed is listed for wet, frozen ground. We put the cutoff in plain view of the tub yet beyond arm’s reach of a bather, bond the railings, ladder and other metal, and book the inspection.',
+        body: 'Back yards here are mostly level and roomy, so a spa often sits on a slab some way from the house, and the feed travels underground to reach it. Because of that, everything buried or exposed is listed for wet, frozen ground. We put the cutoff in plain view of the tub yet beyond arm’s reach of a bather, bond the railings, ladder and other metal, and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Hot Tub Wiring',
@@ -52,7 +52,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'Is a panel upgrade part of most hot tub jobs in Bridgetown?',
-        a: 'Not most, though it does come up in the older ranches. We weigh your panel’s present demand against what the spa draws, then review the choices before starting. Any upgrade is priced as its own line.',
+        a: 'Not most, though it does come up in the older ranches. To find out whether yours is one of them, we weigh your panel’s present demand against what the spa draws and review the choices with you before starting. If an upgrade turns out to be needed, it is priced as its own line.',
       },
     ],
   },

@@ -27,11 +27,11 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Pleasant Plain',
-        body: 'Houses this old are best planned one room at a time, by what goes on in each. Kitchen work wants its own task light at the counters, so you are not cooking with the light behind you. A sitting room wants a general fixture plus a reading light or an accent on a cabinet, so the light comes from more than one place. Staircases and passages want enough light to show each step. Bedrooms, bathrooms and a cellar each get fixtures suited to them. If a light will not come on, try a new bulb, the wall switch and the breaker first.',
+        body: 'Houses this old are best planned one room at a time, by what goes on in each. Kitchen work wants its own task light at the counters, so you are not cooking with the light behind you. A sitting room wants a general fixture plus a reading light or an accent on a cabinet, so the light comes from more than one place. Staircases and passages want enough light to show each step, and bedrooms, bathrooms and a cellar each get fixtures suited to them. If an existing light will not come on, try a new bulb, the wall switch and the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Pleasant Plain',
-        body: 'Many village houses were wired generations ago, and the ceiling box may have no path to ground at all, which rules some fixtures out until one is added. The switch by the door may lack a neutral, and that is the usual reason a smart switch stays dark. Both can be fixed, ideally before fixtures are bought. Where a room needs an extra circuit or rewiring, we tell you what and why, with the cost, before lifting a tool. After that we plan, install, test and wire to the electrical code in force. We pull the permit where the job needs one.',
+        body: 'Many village houses were wired generations ago, and the ceiling box may have no path to ground at all, which rules some fixtures out until one is added. The switch by the door may also lack a neutral, the usual reason a smart switch stays dark. Both can be fixed, ideally before fixtures are bought. Where a room needs an extra circuit or rewiring, we tell you what and why, with the cost, before lifting a tool, and once you agree we plan, install, test and wire to the electrical code in force, pulling the permit where the job needs one.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Pleasant Plain',
@@ -40,7 +40,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Indoor Lighting',
     whyParagraph:
-      'Every old house in the village starts with a ground check at the ceiling box. A licensed electrician then lays out light for each room’s use, wires to the code in force and names the price before work.',
+      'Every old house in the village starts with a ground check at the ceiling box, because a new fixture is only as sound as the wiring behind it. A licensed electrician then lays out light for each room’s use, wires to the code in force and names the price before work.',
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Pleasant Plain?',

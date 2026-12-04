@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'In Villa Hills the furnace is rarely the first one the house had. Census figures put 45.2% of homes between 1960 and 1979, so the ducts and flue are often decades older than the furnace hooked to them, and that is where a lot of trouble starts. Heat here splits almost evenly, 52.1% gas and 46.5% electric, so we see as many electric furnaces as gas ones. We trace the fault and price the repair before any work starts.',
   emergencyParagraph:
-    'When the heat quits in Villa Hills, call early if there’s a baby in the house, an older parent, or anyone who is sick. NOAA records about 100 nights a year at or below freezing at CVG. We repair gas and electric furnaces, and most calls are handled the same day, weekends included.',
+    'When the heat quits in Villa Hills, call early if there’s a baby in the house, an older parent, or anyone who is sick, because NOAA records about 100 nights a year at or below freezing at CVG and a cold house gets serious for them quickly. We repair gas and electric furnaces, and most calls are handled the same day, weekends included.',
   commonIntro:
     'Most Villa Hills furnaces are replacements tied into the original ducts and flues of houses from the 1960s to the 1990s. These problems come up most:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A few checks come first. Put the thermostat on heat with good batteries, flip on the service switch beside the furnace, reset the breaker once and swap a clogged filter. Push the furnace door closed until it seats, since a loose panel stops many furnaces from running. Heat back means you don’t need us. Call if the breaker trips a second time, the burners won’t stay lit or the blower moves no warm air. Smell gas? Don’t flip anything; get out and phone the gas company from the yard. A carbon monoxide alarm means everyone leaves first. We test, explain, price for your approval, then run the heat.',
+        body: 'A few checks come first. Put the thermostat on heat with good batteries, flip on the service switch beside the furnace, reset the breaker once and swap a clogged filter. Then push the furnace door closed until it seats, since a loose panel stops many furnaces from running. Heat back means you don’t need us. Call if the breaker trips a second time, the burners won’t stay lit or the blower moves no warm air. If you smell gas, don’t flip anything; get out and phone the gas company from the yard, and if a carbon monoxide alarm sounds, everyone leaves first. Once we arrive, we test, explain, price for your approval, then run the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in Villa Hills?',
-        body: 'The furnace’s own age decides it. Many houses in Villa Hills date from the 1970s yet run a furnace installed a few winters back, and when an igniter or inducer motor quits on one of those, we repair it. A cracked heat exchanger is different: it can leak carbon monoxide, so we shut the unit down, recommend replacing it and take care of the county permit. Older homes may also need a flue liner or new vent for it. Where the house is all electric, a Duke Energy Kentucky bill that leaps in an ordinary month usually points to burned elements or backup heat that never shuts off.',
+        body: 'The furnace’s own age decides it. Many houses in Villa Hills date from the 1970s yet run a furnace installed a few winters back, and when an igniter or inducer motor quits on one of those, we repair it. A cracked heat exchanger is different: it can leak carbon monoxide, so we shut the unit down, recommend replacing it and take care of the county permit, and in older homes the replacement may also need a flue liner or new vent. All-electric houses send a different signal, and a Duke Energy Kentucky bill that leaps in an ordinary month usually points to burned elements or backup heat that never shuts off.',
       },
     ],
     whyTitle: 'Why Villa Hills Homeowners Call Us for Furnace Repair',
     whyParagraph:
-      'Villa Hills houses are usually older than the furnaces in them, so we check the flue and ductwork along with the unit. Technicians are licensed, insured and drug-tested, and you approve the price first.',
+      'Houses in Villa Hills are usually older than the furnaces in them, so we check the flue and ductwork along with the unit. The technicians doing that check are licensed, insured and drug-tested, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Villa Hills?',
-        a: 'That depends on what failed, and we find that out before quoting. Replacing a heating element in an electric furnace is a modest job. A failed draft inducer or control board on a gas furnace is a bigger one. Either way you see one flat price and approve it before we start.',
+        a: 'That depends on what failed, and we find that out before quoting. Replacing a heating element in an electric furnace is a modest job, while a failed draft inducer or control board on a gas furnace is a bigger one. Either way you see one flat price and approve it before we start.',
       },
       {
         q: 'Is it worth repairing an older furnace in Villa Hills?',
-        a: 'Often, yes. The age of the house tells you little, because most furnaces here have been swapped at least once. Check the date on the furnace label. A single worn part is worth fixing. A cracked heat exchanger is not, for safety reasons. We lay out repair and replacement prices together.',
+        a: 'Often, yes. The age of the house tells you little, because most furnaces here have been swapped at least once, so check the date on the furnace label instead. A single worn part is worth fixing, but a cracked heat exchanger is not, for safety reasons. We lay out repair and replacement prices together so you can compare them side by side.',
       },
       {
         q: 'Why does my Villa Hills furnace blow cold air?',

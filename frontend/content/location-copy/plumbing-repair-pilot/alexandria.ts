@@ -4,7 +4,7 @@ export const alexandria: LocationServiceCopy = {
   localParagraph:
     'In Alexandria, plumbing calls tend to come from young houses that work hard. The typical home went up around 1994, over a third arrived after 2000, and owners live in better than nine of every ten. That age means the piping itself is rarely the culprit. Instead we find a kids’ toilet that cycles all night, a crimp ring weeping under a vanity, a shower that scalds whenever the dishwasher fills, or laundry hookups that were rushed. We name the failed piece, then you okay a firm price before work.',
   emergencyParagraph:
-    'A ruptured washer hose or a toilet that won’t quit filling can wreck a floor and the ceiling beneath it, and every hour spreads the stain. Spin the main shutoff closed and steer grandparents away from slick tile. In a hard cold snap, lines inside exterior walls may freeze. We reach most homes that same day, Saturday and Sunday included.',
+    'A ruptured washer hose or a toilet that won’t quit filling can wreck a floor and the ceiling beneath it, and every hour spreads the stain, so spin the main shutoff closed right away and steer grandparents away from slick tile. Winter adds its own version of the problem, because in a hard cold snap, lines inside exterior walls may freeze. We reach most homes that same day, Saturday and Sunday included.',
   commonIntro:
     'Nearly every house in Alexandria is a detached single-family home under forty years old, and here’s what those owners notice first.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Alexandria',
-        body: 'Builder-grade parts are what we replace most here. Plastic fill valves and flappers give out quickly in a bathroom shared by three kids, single-lever kitchen faucets start weeping once their cartridges harden, and two showers on one floor can fight over pressure. Installation shortcuts surface too, like a supply tube kinked behind a vanity or a laundry box nobody caulked. New appliances bring new hookups. With stock on board we usually wrap it up in one stop, and we show you which part failed and what would stop a repeat.',
+        body: 'Builder-grade parts are what we replace most here. Plastic fill valves and flappers give out quickly in a bathroom shared by three kids, single-lever kitchen faucets start weeping once their cartridges harden, and two showers on one floor can fight over pressure. Installation shortcuts surface too, like a supply tube kinked behind a vanity or a laundry box nobody caulked, and each new appliance brings a new hookup to get right. With stock on board we usually wrap it up in one stop, and we show you which part failed and what would stop a repeat.',
       },
       {
         title: 'Plumbing Leak Repair in Alexandria',
@@ -37,16 +37,16 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Alexandria',
-        body: 'When only the bathroom sink dribbles, unscrew its aerator and rinse the debris out. When every fixture dribbles, the trouble sits upstream where water enters the house. A toilet plugging weekly could be a snag in its own trapway or a partial block farther along. We separate those cases, tune pressure between bathrooms, and can schedule a checkup visit, so repairs last.',
+        body: 'When only the bathroom sink dribbles, unscrew its aerator and rinse the debris out, since the problem sits right at the faucet. When every fixture dribbles, the trouble sits upstream where water enters the house. A toilet that plugs weekly splits along similar lines, with either a snag in its own trapway or a partial block farther along. We separate those cases, tune pressure between bathrooms, and can schedule a checkup visit so the repairs last.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers dig into why a newer fitting quit so early and walk you through it beforehand. You agree to one fixed price, we show up the day you call, and a single trip handles most jobs.',
+      'When a newer fitting quits early, a licensed plumber digs into why and walks you through it before any work begins. You agree to one fixed price, we show up the day you call, and a single trip handles most jobs.',
     sharedFaqs: [
       {
         q: 'Which repairs count as plumbing repair for homeowners in Alexandria?',
-        a: 'Running or rocking toilets, dripping kitchen and bath faucets, worn shower cartridges, sluggish drains, uneven pressure, concealed leaks and appliance connections. Because the houses here are young, plenty of calls turn out to be a fitting or valve rather than pipe.',
+        a: 'Plumbing repair covers running or rocking toilets, dripping kitchen and bath faucets, worn shower cartridges, sluggish drains, uneven pressure, concealed leaks and appliance connections. Because the houses in Alexandria are young, plenty of those calls turn out to be a fitting or valve rather than the pipe itself.',
       },
       {
         q: 'What sets the price of plumbing work in Alexandria?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston is a neighborhood of old houses, some of them two-family, and Census figures show seven in ten were built before 1940. Drafts pull street dust in, cellars stay damp from spring into fall, and the ductwork is often old enough to spread whatever it picks up. Some pockets of the neighborhood are mostly rented, and there the owner decides on equipment. We test before recommending anything, set a flat price before installing, and say so when a filter change will fix it.',
+    'Evanston is a neighborhood of old houses, some of them two-family, and Census figures show seven in ten were built before 1940. In houses that age, drafts pull street dust in, cellars stay damp from spring into fall, and the ductwork is often old enough to spread whatever it picks up. Because the cause differs from one house to the next, we test before recommending anything, set a flat price before installing, and say so when a filter change will fix it. Some pockets of the neighborhood are mostly rented, and there the owner decides on equipment.',
   commonIntro:
     'Pre-1940 houses near Xavier and along Montgomery Road usually tell us the air needs work in one of these ways.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'My rented apartment in Evanston has mold. Who is responsible?',
-      a: 'Report it to your landlord in writing. Ohio’s ORC 5321.04 (A)(2) requires landlords to keep a rental fit and habitable, and moisture and mold can fall under that. We fix air, not leases. The owner books the test and approves any equipment.',
+      a: 'Report it to your landlord in writing. Ohio’s ORC 5321.04 (A)(2) requires landlords to keep a rental fit and habitable, and moisture and mold can fall under that. Because we fix air, not leases, the owner is the one who books the test and approves any equipment.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Evanston',
-        body: 'Cincinnati’s sticky summers settle into the old cellars here, and months of gas heat in winter bake the moisture right back out. A dehumidifier tied to the HVAC system deals with the summer half and keeps mold and mildew down. A humidifier at the furnace deals with the winter half. Dust, germs and odors are caught by a purifier or media filter at the furnace, so every room on the ducts gets cleaner air.',
+        body: 'Cincinnati’s sticky summers settle into the old cellars here, and months of gas heat in winter bake the moisture right back out, so the house swings between too damp and too dry. A dehumidifier tied to the HVAC system handles the summer half and keeps mold and mildew down, while a humidifier at the furnace handles the winter half. Dust, germs and odors are caught by a purifier or media filter at the furnace, so every room on the ducts gets cleaner air.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'How often should I check my furnace filter?',
-        a: 'Pull it out and look every so often, and replace it once it’s grey. Pets, dusty old ducts and a furnace or AC working hard all clog it sooner. If the filter is fresh and the mantel still gathers dust, a test is worth booking.',
+        a: 'Pull it out and look every so often, and replace it once it’s gray. Pets, dusty old ducts and a furnace or AC working hard all clog it sooner, so homes with any of those should check more often. If the filter is fresh and the mantel still gathers dust, a test is worth booking.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'A storm that leaves one house in Wetherington without power has usually wrecked something the owner paid for, and on houses this young there is often a hidden second fault. Census figures date the typical home here to 1998, none of them older than 1980, and owners live in nearly all of them. A fresh roofline won’t stop a falling limb from yanking the drop, and lightning close by can kill furnace electronics. Our electrician takes pictures first, and you agree a price before a single screw comes out.',
+    'A storm that leaves one house in Wetherington without power has usually wrecked something the owner paid for, and on houses this young there is often a hidden second fault. Census figures date the typical home here to 1998, none of them older than 1980, and owners live in nearly all of them. Being new doesn’t protect a house, though: a fresh roofline won’t stop a falling limb from yanking the drop, and lightning close by can kill furnace electronics. Our electrician takes pictures of the damage first, and you agree a price before a single screw comes out.',
   emergencyParagraph:
     'No power after a storm here means no furnace or air conditioning and a sump pump sitting idle, maybe in the rain. Any line lying in a yard belongs to 911 and Duke Energy Ohio before anybody else. Our phones fill up early the next morning, though most callers still see us that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Wetherington',
-        body: 'Picture the lamps glowing next door while your own rooms in Wetherington stay black. That nearly always means something on your property took the hit. The utility owns its poles, the overhead or buried wire feeding your lot and the meter itself, but the weatherhead, the riser pipe, the enclosure that holds the meter and the breaker panel all belong to you. Almost nobody expects that enclosure to be theirs. Line crews bring their own equipment back, go no further than the meter and won’t energise a riser that’s bent over. So we document everything with photos, rebuild it, pull the permit, schedule the inspector and line up reconnection.',
+        body: 'Picture the lamps glowing next door while your own rooms in Wetherington stay black. That nearly always means something on your property took the hit. The utility owns its poles, the overhead or buried wire feeding your lot and the meter itself, but the weatherhead, the riser pipe, the enclosure that holds the meter and the breaker panel all belong to you, and almost nobody expects that enclosure to be theirs. Line crews bring their own equipment back, go no further than the meter and won’t energize a riser that’s bent over, so the rest falls to us: we document everything with photos, rebuild it, pull the permit, schedule the inspector and line up reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Wetherington',
-        body: 'Assume any wire down on a lawn or cart path in Wetherington can still kill. Give it a wide berth, bring the kids and the dog inside, and let a branch draped over it stay put. Phone 911 and the utility, since an electrician has no business being first at a downed line. A portable generator belongs outdoors, well away from open windows and the garage. Wired into a wall socket or the breaker box with no transfer switch, it backfeeds the street and can electrocute a lineworker. A main breaker that won’t hold should be left off. Report meter damage first, then start raking.',
+        body: 'Assume any wire down on a lawn or cart path in Wetherington can still kill, so give it a wide berth, bring the kids and the dog inside, and let a branch draped over it stay put. Phone 911 and the utility, since an electrician has no business being first at a downed line. If you run a portable generator, it belongs outdoors, well away from open windows and the garage, and it must never be wired into a wall socket or the breaker box with no transfer switch, because it backfeeds the street and can electrocute a lineworker. A main breaker that won’t hold should be left off. Once the line is dealt with, report meter damage first, then start raking.',
       },
       {
         title: 'Surge Damage After a Storm in Wetherington',
@@ -54,7 +54,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'How fast can an electrician get to Wetherington after a big storm?',
-        a: 'Ring early. The morning after a bad storm, half of Butler County is dialing at once and inspection slots go quickly. On most calls we still arrive that day, including weekends, and the actual repair rarely runs past a single day. The waiting list is what grows.',
+        a: 'Ring early. The morning after a bad storm, half of Butler County is dialing at once and inspection slots go quickly. On most calls we still arrive that day, including weekends, and the actual repair rarely runs past a single day, so what grows after a storm is the waiting list, not the job.',
       },
     ],
   },

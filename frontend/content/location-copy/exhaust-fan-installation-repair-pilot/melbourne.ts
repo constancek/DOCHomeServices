@@ -40,7 +40,7 @@ export const melbourne: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians follow the air out of your bathroom before offering an opinion. If one part brings your fan back, you’ll hear that first. A replacement meets code, at a price fixed beforehand.',
+      'Our licensed electricians follow the air out of your bathroom before offering an opinion, and if one part brings your fan back, you’ll hear that first. When a replacement makes more sense, it meets code, at a price fixed beforehand.',
     sharedFaqs: [
       {
         q: 'How do you put a price on bathroom fan work in Melbourne?',

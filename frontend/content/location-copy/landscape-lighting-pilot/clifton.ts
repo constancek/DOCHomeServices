@@ -31,7 +31,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Clifton',
-        body: 'The neighborhood already has a gentle evening glow from its gas lamps, and yard lighting should sit comfortably beside it rather than outshine it. That means warm, low layers, with accent light reaching into the trees and across the house, path light down the walk and stairs, and a soft graze on walls and beds. Nothing glares. Uneven old steps become safe to use, and the house shows off after dark. We plan it on the slope with you and price the plan, then set each light, bury the wiring and test it.',
+        body: 'The neighborhood already has a gentle evening glow from its gas lamps, and yard lighting should sit comfortably beside it rather than outshine it. That means warm, low layers, with accent light reaching into the trees and across the house, path light down the walk and stairs, and a soft graze on walls and beds, with nothing glaring. Done that way, uneven old steps become safe to use and the house shows off after dark. We plan it on the slope with you and price the plan, then set each light, bury the wiring and test it.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Clifton',

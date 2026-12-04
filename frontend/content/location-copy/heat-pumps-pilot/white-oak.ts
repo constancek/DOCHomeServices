@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'White Oak heat pump repair splits two ways: dual fuel systems in gas-heated houses, and all-electric heat in some houses and apartments. Census figures put gas heat at 66.8% of homes and electricity at 29.6%. The median home was built in 1968, so many heat pumps here were added to houses designed around a gas furnace. White Oak straddles Green and Colerain townships, which changes the zoning step on a replacement but not the repair itself. We test, then quote a flat price.',
+    'Heat pump repair in White Oak splits two ways: dual fuel systems in gas-heated houses, and all-electric heat in some houses and apartments. Census figures put gas heat at 66.8% of homes and electricity at 29.6%. The median home was built in 1968, so many heat pumps here were added to houses designed around a gas furnace. White Oak straddles Green and Colerain townships, which changes the zoning step on a replacement but not the repair itself. Either way, we test first, then quote a flat price.',
   emergencyParagraph:
     'January nights at the CVG station average a low near 23F, according to NOAA’s 1991-2020 normals. In White Oak, a heat pump that stops on a night like that puts newborns and grandparents at risk first, along with anyone sick. We repair heat pumps and the controls that bring on a backup furnace, usually the same day, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const whiteOak: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in White Oak. Can I call you about the heat pump?',
-      a: 'Your landlord or property manager decides on repairs, so report it to them in writing first. Check the thermostat mode and the breakers, and the filter if you can reach it. Ohio law requires landlords to keep the heating equipment they supply in good and safe working order. We fix heat pumps, not leases.',
+      a: 'Your landlord or property manager decides on repairs, so report it to them in writing first. Ohio law requires landlords to keep the heating equipment they supply in good and safe working order, which puts the repair on their side. While you wait to hear back, check the thermostat mode and the breakers, and the filter if you can reach it. We fix heat pumps, not leases.',
     },
     {
       q: 'Does it matter whether my White Oak house is on the Green Township or Colerain Township side?',
@@ -33,7 +33,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start at the wall: a thermostat left on cool or off gives no heat. Pull the filter and replace it if it’s gray. In the panel, the outdoor unit and the indoor unit each have a breaker; flip on any that tripped. Give the outdoor unit room by shoveling snow, chipping ice and sweeping leaves from its sides. On cold days the coil defrosts itself, so steam, light frost and a fan sitting still briefly are normal. Heat back on means no call. Ice that never melts or a system that only cools means call us. We test, show you the fault and quote it first.',
+        body: 'Start at the wall, because a thermostat left on cool or off gives no heat. Pull the filter and replace it if it’s gray. In the panel, the outdoor unit and the indoor unit each have a breaker, so flip on any that tripped. Then give the outdoor unit room by shoveling snow, chipping ice and sweeping leaves from its sides. On cold days the coil defrosts itself, so steam, light frost and a fan sitting still briefly are normal. If the heat comes back on, there’s no need to call. Ice that never melts or a system that only cools does mean a call, and we test, show you the fault and quote it first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in White Oak?',
@@ -54,7 +54,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Why does my White Oak heat pump blow cool air?',
-        a: 'Heat pump air comes out warm but not hot, so in a house that used to run on gas it can feel cool at the register. That is normal operation. Cold air with the outdoor unit frozen over, or not running at all, means a fault worth a call.',
+        a: 'Heat pump air comes out warm but not hot, so in a house in White Oak that used to run on gas it can feel cool at the register even when the system is working. That is normal operation. Cold air with the outdoor unit frozen over, or with that unit not running at all, means a fault worth a call.',
       },
     ],
   },

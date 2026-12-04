@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora was platted in 1819, and Census figures show 38.8% of homes went up in 1939 or earlier, while 21.9% sit in two- to four-unit buildings, usually one furnace per apartment with the owner deciding. Gas is the common fuel. Down in an older cellar, the furnace often waits at the foot of steep steps, its flue tied into brick, its duct trunk shaped around some long-gone predecessor. We settle a fixed price before starting, and if a repair is all it takes, that’s what you’ll hear.',
   emergencyParagraph:
-    'A January night near 23F is hard on newborns, frail grandparents and the sick. If you smell gas, get everyone out without touching switches, then dial the gas company. When a carbon monoxide alarm sounds, evacuate first. A cracked heat exchanger or silent furnace is replaced same day on most calls when stocked, weekends too. Otherwise, we share today’s plan.',
+    'A January night near 23F is hard on newborns, frail grandparents and the sick. If you smell gas, the first job is getting everyone out without touching switches and then dialing the gas company, and when a carbon monoxide alarm sounds, evacuate before anything else. A cracked heat exchanger or silent furnace is replaced same day on most calls when the unit is stocked, weekends too, and when it isn’t, we share today’s plan.',
   commonIntro:
     'In the older houses and small apartment buildings of Aurora, these are the signs a furnace is due:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Aurora',
-        body: 'Old houses and their furnaces often don’t match, so the size comes from a heat-loss calculation on your actual rooms during a Cincinnati winter. Oversize it and the burner short-cycles while some rooms stay cool. Gas houses get gas; all-electric places stay electric. Radiators fed by a boiler call for a boiler, because a furnace would mean threading new ducts through plaster walls. Aurora Utilities supplies the gas, so any new line or meter goes through them. We check flue, ducts and clearances, file the paperwork, and haul the old furnace up those cellar steps and away.',
+        body: 'Old houses and their furnaces often don’t match, so the size comes from a heat-loss calculation on your actual rooms during a Cincinnati winter. Oversize it and the burner short-cycles while some rooms stay cool. The fuel generally stays as it is, with gas houses getting gas and all-electric places staying electric. Radiators fed by a boiler call for a boiler, because a furnace would mean threading new ducts through plaster walls. Aurora Utilities supplies the gas, so any new line or meter goes through them. We check flue, ducts and clearances, file the paperwork, and haul the old furnace up those cellar steps and away.',
       },
       {
         title: 'Financing a New Furnace in Aurora',
-        body: 'A new furnace in Aurora can be financed. The credit decision lands instantly once you’re approved, and an early payoff carries no penalty. Our flat-rate figure gets your signature before work, so a furnace that gives up during a freeze needn’t sit until savings recover. Landlords with a two-flat or fourplex in town can finance a furnace for each apartment the same way.',
+        body: 'A new furnace in Aurora can be financed, with the credit decision landing instantly once you’re approved and no penalty for an early payoff. Our flat-rate figure gets your signature before work, so a furnace that gives up during a freeze needn’t sit until savings recover. Landlords with a two-flat or fourplex in town can finance a furnace for each apartment the same way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Furnace Installation',

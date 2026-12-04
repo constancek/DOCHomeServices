@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount sits on the hillside above the Mill Creek valley, and Census figures show 63.9% of its houses date from 1939 or earlier. Nobody built them for air conditioning, so the cooling we tune here was fitted in later, usually a coil on a basement furnace feeding ducts that were laid for heat. Half the homes are rented, and their owners call us, not the tenants. Condensers often sit on a sloped side yard. The price is settled before we touch anything, and a sound AC is left alone.',
+    'North Fairmount sits on the hillside above the Mill Creek valley, and Census figures show 63.9% of its houses date from 1939 or earlier. Nobody built them for air conditioning, so the cooling we tune here was fitted in later, usually a coil on a basement furnace feeding ducts that were laid for heat, with the condenser often set on a sloped side yard. Half the homes are rented, and their owners call us, not the tenants. The price is settled before we touch anything, and a sound AC is left alone.',
   commonIntro:
     'On the hillside streets of North Fairmount, a spring tune-up is usually booked for one of these reasons.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in North Fairmount',
-        body: 'Gas furnaces heat most of these houses, 71.5% by Census figures, so the AC rides on the furnace and rests all winter. That setup needs one visit a year, in spring. A heat pump changes the schedule. It warms the house in winter too, so it is worth a fall visit as well, when we test the reversing valve and defrost controls.',
+        body: 'Gas furnaces heat most of these houses, 71.5% by Census figures, so the AC rides on the furnace and rests all winter, and that setup needs one visit a year, in spring. A heat pump changes the schedule. Because it warms the house in winter too, it is worth a fall visit as well, when we test the reversing valve and defrost controls before the heating season leans on them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Book AC Maintenance With Us',
     whyParagraph:
-      'Pre-war basements, sloped yards and owners with rentals on the hill are routine for us in North Fairmount. Licensed and insured technicians, background checks and drug tests on all staff, and no work before your yes.',
+      'Pre-war basements, sloped yards and owners with rentals on the hill are routine for us in North Fairmount. The technicians who handle them are licensed and insured, every staff member passes a background check and a drug test, and no work starts before your yes.',
     sharedFaqs: [
       {
         q: 'How much does AC maintenance in North Fairmount run?',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Which AC jobs are fine for me to do myself?',
-        a: 'Replacing a filter that’s gone grey, pulling weeds and leaves away from the condenser, keeping registers open, and fitting new thermostat batteries are all yours to do. Panels, coil fins and copper refrigerant lines on the outdoor unit should be left to us.',
+        a: 'Replacing a filter that’s gone gray, pulling weeds and leaves away from the condenser, keeping registers open, and fitting new thermostat batteries are all yours to do. Panels, coil fins and copper refrigerant lines on the outdoor unit should be left to us.',
       },
     ],
   },

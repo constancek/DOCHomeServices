@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, one plugged lateral can reach several households at once. Census figures show seven homes in ten were built in 1939 or earlier and more than eight in ten share a building with other units, so a single old clay or cast-iron line often carries a whole building’s waste. This page is for building owners, landlords and managers. If you rent, tell management first. Our camera shows whether the fault is in the building’s line or the public sewer, and the owner approves a written price before work.',
+    'In Over-the-Rhine, one plugged lateral can reach several households at once. Census figures show seven homes in ten were built in 1939 or earlier and more than eight in ten share a building with other units, so a single old clay or cast-iron line often carries a whole building’s waste. Since that line belongs to the building, this page is for building owners, landlords and managers, and if you rent, tell management first. Our camera shows whether the fault is in the building’s line or the public sewer, and the owner approves a written price before work.',
   emergencyParagraph:
-    'Raw sewage from a cellar drain carries germs, so children and pets stay upstairs. Tell every flat on that line to stop flushing. If it’s still rising and the water valve is safe to reach, close it. MSD has to be told within 48 hours. Most calls get a plumber the same day in Over-the-Rhine, weekends too.',
+    'Raw sewage from a cellar drain carries germs, so children and pets stay upstairs while every flat on that line is told to stop flushing. If it’s still rising and the water valve is safe to reach, close it. MSD has to be told within 48 hours, and most calls get a plumber the same day in Over-the-Rhine, weekends too.',
   commonIntro:
     'Because flats stack above one shared line, a sewer problem in a building in Over-the-Rhine usually shows up in more than one unit. Watch for these.',
   localFaqs: [
@@ -46,11 +46,11 @@ export const overTheRhine: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should a building do right away when sewage backs up in Over-the-Rhine?',
-        a: 'Get word to every unit to stop using water, keep kids and pets out of the affected rooms and shut the main valve if the water is still rising and can be reached safely. The owner should report it to MSD, then call us. Soaked carpet, drywall or subfloor has to come out.',
+        a: 'Get word to every unit to stop using water, keep kids and pets out of the affected rooms and shut the main valve if the water is still rising and can be reached safely. The owner should report it to MSD, then call us so the line can be cleared. Any carpet, drywall or subfloor the sewage soaked has to come out afterward.',
       },
       {
         q: 'What does a sewer backup repair cost an owner in Over-the-Rhine?',
-        a: 'That rests on what the camera finds. Cutting roots from a lateral is a short job next to replacing a collapsed length under a basement slab, and nobody can tell those apart by phone. After the inspection, the owner gets one fixed written price to approve, and financing is offered to qualifying homeowners.',
+        a: 'That rests on what the camera finds, because cutting roots from a lateral is a short job next to replacing a collapsed length under a basement slab, and nobody can tell those apart by phone. Once the inspection shows which of those the owner is facing, we write one fixed price for them to approve, and financing is offered to qualifying homeowners.',
       },
       {
         q: 'Will the basement floor or the yard need opening in Over-the-Rhine?',

@@ -4,7 +4,7 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'In Wyoming, most of our pipe calls happen inside houses from the post-war boom or earlier. Census figures date the typical home to 1954, and roughly a quarter predate 1940, ranging from Victorians to the post-war ranches up in the Wyoming Hills. Houses that age went in with threaded galvanized supply and heavy cast-iron waste lines. Close to nine in ten houses are lived in by their owners, so we walk you through the findings in person and write the flat price down before a saw touches anything.',
   emergencyParagraph:
-    'Know where your main shutoff sits, because a split line keeps feeding water into plaster and floorboards until it’s closed. Lingering damp breeds mold, and asthma sufferers feel it first. NOAA puts the January average low at 23°F, plenty to burst a line in an uninsulated exterior wall. Most burst pipes get a plumber the same day, weekends included.',
+    'Know where your main shutoff sits, because a split line keeps feeding water into plaster and floorboards until it’s closed, and lingering damp in those materials breeds mold that asthma sufferers feel first. The cold here is enough to cause a break: NOAA puts the January average low at 23°F, plenty to burst a line in an uninsulated exterior wall. When one does go, most burst pipes get a plumber the same day, weekends included.',
   commonIntro:
     'Older single-family houses make up most of Wyoming, and pipe trouble in them announces itself in fairly predictable ways.',
   localFaqs: [

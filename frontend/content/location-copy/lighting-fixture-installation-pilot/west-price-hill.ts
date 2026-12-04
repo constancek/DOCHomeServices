@@ -31,11 +31,11 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in West Price Hill',
-        body: 'Behind old plaster here, a shallow pancake nailed to lath is typical, adequate for a dome yet wrong for a heavier chandelier, which wants hardware rated for its weight. Anything that spins blades must hang from a fan-rated box. Prewar ceilings frequently lack a ground, so that gets sorted before certain fixtures are connected. Brightening a bedroom that has only ever had a lamp takes fresh cable, a switch and a city permit, all of which we arrange. Mounting, not the fixture, is what keeps it safely overhead.',
+        body: 'Behind old plaster here, a shallow pancake box nailed to lath is typical, which is adequate for a dome but wrong for a heavier chandelier, since that wants hardware rated for its weight. By the same logic, anything that spins blades must hang from a fan-rated box. Prewar ceilings frequently lack a ground, so that gets sorted before certain fixtures are connected. Brightening a bedroom that has only ever had a lamp takes fresh cable, a switch and a city permit, all of which we arrange. In every case it is the mounting, not the fixture, that keeps a light safely overhead.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in West Price Hill',
-        body: 'LED fixtures run cool, draw little power and seldom need a bulb, which suits tall plaster ceilings and busy two-families. A 1950s living room with a single dome gets layered light from sconces or a second fixture. Dining chandeliers should light the table, not the whole room, and a galley kitchen does better with a bright, wide fixture over the counters.',
+        body: 'LED fixtures run cool, draw little power and seldom need a bulb, which suits tall plaster ceilings and busy two-families. Placement matters as much as the fixture, though. A 1950s living room with a single dome gets layered light from sconces or a second fixture, dining chandeliers should light the table rather than the whole room, and a galley kitchen does better with a bright, wide fixture over the counters.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Light Fixtures',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Two housing types make up the East End, and the visit follows them. Census figures put 54.4% of homes before 1940, so the river cottages on Eastern Avenue keep their heaters in low basements with older venting, gas lines and drain valves. Condos and townhouses toward Riverside Drive, mostly built from the 1990s on, are a straight rinse, anode look and valve test. Gas service is the norm here. Either way, you agree to the price first, and we’ll tell you if a tank isn’t worth servicing.',
+    'Two housing types make up the East End, and the visit follows them. Census figures put 54.4% of homes before 1940, so the river cottages on Eastern Avenue keep their heaters in low basements with older venting, gas lines and drain valves, all of which get a closer look. Condos and townhouses toward Riverside Drive, mostly built from the 1990s on, are a straight rinse, anode look and valve test. Gas service is the norm in both. Either way, you agree to the price first, and we’ll tell you if a tank isn’t worth servicing.',
   commonIntro:
     'Along the river, these are the usual signs a tank is ready for a service:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in the East End',
-        body: 'A riverside visit starts with a hose on the drain valve. We empty the heater and keep flushing until no grit shows in the bucket. Heating water makes its minerals drop out, and they pile up under the burner, so the tank pops and hot water quits early. Next comes the anode: a rod built to rust away instead of the tank wall, quoted for replacement only if it’s nearly gone. We work the relief valve and follow its discharge line. On gas, the flame, pilot assembly, vent pipe and gas fitting; on electric, elements and thermostats. Cottage basements also get the old shutoff tested. You approve every repair.',
+        body: 'A riverside visit starts with a hose on the drain valve, and we empty the heater and keep flushing until no grit shows in the bucket. That grit is the reason for the flush: heating water makes its minerals drop out, and they pile up under the burner, so the tank pops and hot water quits early. Next comes the anode, a rod built to rust away instead of the tank wall, which we quote for replacement only if it’s nearly gone. We work the relief valve and follow its discharge line. On gas heaters we check the flame, pilot assembly, vent pipe and gas fitting, and on electric ones we test the elements and thermostats. Cottage basements also get the old shutoff tested, and you approve every repair.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in the East End',
-        body: 'A tank heater gets the sediment flush and anode check. A tankless unit gets descaled: we run a cleaning solution through the heat exchanger, then clean the inlet filter. Since gas is common in the East End, burners and venting are the main checks on most units, with elements and thermostats tested on electric ones. Tankless can be talked through when a tank is due for replacing, not as a sales pitch.',
+        body: 'A tank heater gets the sediment flush and anode check. A tankless unit gets descaled: we run a cleaning solution through the heat exchanger, then clean the inlet filter. Since gas is common in the East End, burners and venting are the main checks on most units, with elements and thermostats tested on electric ones. If a tank is due for replacing, we can talk through tankless at that point, as an option to weigh rather than a sales pitch.',
       },
     ],
     whyTitle: 'Why Homeowners in the East End Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Can I flush my water heater without a technician?',
-        a: 'A handy owner can drain some water from the drain valve, and that’s worth doing. Leave the rest to us: older drain valves that won’t seal again, the gas burner and pilot, and the relief valve test.',
+        a: 'A handy owner can drain some water from the drain valve, and that’s worth doing between visits. Leave the rest to us, since these are the parts that can go wrong in untrained hands: older drain valves that won’t seal again once opened, the gas burner and pilot, and the relief valve test.',
       },
     ],
   },

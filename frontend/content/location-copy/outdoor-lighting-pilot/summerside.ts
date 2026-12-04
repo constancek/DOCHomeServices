@@ -48,7 +48,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How much time does an outdoor lighting install take in Summerside?',
-        a: 'Most projects are done within one day. Lighting a deck and a front walk typically fits inside that. Bigger systems with lamps across many beds, long trenched runs or an added circuit take longer, and the quote spells out how the work gets scheduled.',
+        a: 'Most projects are done within one day, and lighting a deck and a front walk typically fits inside that. Bigger systems with lamps across many beds, long trenched runs or an added circuit take longer, and for those the quote spells out how the work gets scheduled.',
       },
       {
         q: 'What is the difference between line-voltage and low-voltage lighting for a home in Summerside?',

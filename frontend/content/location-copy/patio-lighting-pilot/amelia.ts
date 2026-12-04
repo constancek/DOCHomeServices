@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'In Amelia, patio lighting mostly involves young houses whose builders poured a slab or framed a deck and then stopped at one wall sconce by the slider. Census figures put the median house at 1995, yet roughly a quarter of homes sit in apartment complexes, where courtyard lighting belongs to the owner or association. Since the old village dissolved in 2019, each street answers to Pierce or Batavia Township instead. We figure out how current gets to your seating and quote it before digging.',
+    'In Amelia, patio lighting mostly involves young houses whose builders poured a slab or framed a deck and then stopped at one wall sconce by the slider. Census figures put the median house at 1995, so most jobs here mean adding the light the builder skipped. Roughly a quarter of homes, though, sit in apartment complexes, where courtyard lighting belongs to the owner or association. The local map shifted as well when the old village dissolved in 2019, and each street now answers to Pierce or Batavia Township instead. Whichever applies to you, we figure out how current gets to your seating and quote it before digging.',
   commonIntro:
     'On both sides of the old village line, these four requests show up most often from Amelia.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Amelia',
-        body: 'Because most decks and slabs came straight from the builder, there is usually clear framing in Amelia and bare siding to work with. Low strips mounted under the rail cap throw light across the boards without blinding anyone seated. Small lamps recessed into stair risers outline each tread. Over a paver patio, string bulbs clip onto galvanized wire, so the wire bears the load instead of the strands. Open-sky spots take wet-rated fixtures, while anything below a pergola roof or upper deck takes damp-rated ones. If a deck receptacle stops, hit its GFCI reset, then check the panel.',
+        body: 'Because most decks and slabs came straight from the builder, there is usually clear framing in Amelia and bare siding to work with. Low strips mounted under the rail cap throw light across the boards without blinding anyone seated, and small lamps recessed into stair risers outline each tread. Over a paver patio, string bulbs clip onto galvanized wire, so the wire bears the load instead of the strands. Open-sky spots take wet-rated fixtures, while anything below a pergola roof or upper deck takes damp-rated ones. Once it’s all in, if a deck receptacle stops, hit its GFCI reset, then check the panel.',
       },
       {
         title: 'Patio Lighting Layouts in Amelia',
@@ -35,7 +35,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Amelia',
-        body: 'A newer house typically has just one exterior receptacle near the door, and it cannot feed switched lights spread around a deck. For those, we run a dedicated circuit through a soffit, the rim joist or a narrow trench across the yard, priced up front. GFCI protection covers every run, with joints in gasketed boxes. Clermont County Building Inspection handles electrical permits, and we file whenever required.',
+        body: 'A newer house typically has just one exterior receptacle near the door, and it cannot feed switched lights spread around a deck. For those, we run a dedicated circuit through a soffit, the rim joist or a narrow trench across the yard, priced up front. Because the lights live outdoors, GFCI protection covers every run and the joints sit in gasketed boxes. Clermont County Building Inspection handles electrical permits, and we file whenever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Patio Lighting',

@@ -27,7 +27,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Oakley',
-        body: 'Homes in Oakley tend to start the LED move in the kitchen, then carry it room by room. Inside each LED, current flows through a semiconductor that gives off light itself, with no filament to heat, so much less power is lost as warmth and the lamps last for years. We study how every space gets used, propose a blend of recessed, cupboard and strip lighting with positions for each, plan the feeds, install, check brightness and confirm code. Should one lamp misbehave before we come, swap in a spare bulb and look at the switch and breaker.',
+        body: 'Homes in Oakley tend to start the LED move in the kitchen, then carry it room by room once the owners see the difference. Inside each LED, current flows through a semiconductor that gives off light itself, with no filament to heat, so much less power is lost as warmth and the lamps last for years. Getting that benefit through the whole house takes some planning, so we study how every space gets used and propose a blend of recessed, cupboard and strip lighting with positions for each. Then we plan the feeds, install, check brightness and confirm code. Should one lamp misbehave before we come, swap in a spare bulb and look at the switch and breaker, since those are the usual culprits.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Oakley',
@@ -44,7 +44,7 @@ export const oakley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED lighting installation priced in Oakley?',
-        a: 'By one flat figure you see before we begin. Fixtures are inexpensive now, so you’re mainly paying for labour and wiring, say a cupboard run, recessed housings, a new circuit or dimmers that need replacing. The fixture count, the difficulty of the install and the style of lighting decide the number. Qualifying homeowners can use financing.',
+        a: 'By one flat figure you see before we begin. Fixtures are inexpensive now, so you’re mainly paying for labor and wiring, say a cupboard run, recessed housings, a new circuit or dimmers that need replacing. The fixture count, the difficulty of the install and the style of lighting decide the number, and qualifying homeowners can use financing to cover it.',
       },
       {
         q: 'Why do LED lights flicker or buzz on a dimmer?',
@@ -52,7 +52,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'What color temperature works best in a kitchen?',
-        a: 'Near 3000K for most kitchens and baths, paired with lamps of high color rendering so food looks true. Lounges and bedrooms suit warmer light around 2700K, and a garage or workshop can go cooler. We settle each room of your home in Oakley with you before ordering.',
+        a: 'Near 3000K suits most kitchens and baths, paired with lamps of high color rendering so food looks true. Lounges and bedrooms suit warmer light around 2700K, and a garage or workshop can go cooler. We settle each room of your home in Oakley with you before ordering.',
       },
     ],
   },

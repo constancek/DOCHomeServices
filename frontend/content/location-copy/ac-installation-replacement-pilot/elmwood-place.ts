@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 62.3% of homes in Elmwood Place to 1939 or earlier, and the village fits 946 homes onto 0.32 square miles. Central air reached those houses long after they were built, through tight duct runs, and the condenser often has to squeeze into a narrow gap between neighbors. Some houses still have no ducts at all. Most homes are rented, so replacing a system is usually the owner’s decision. We price the full job before starting and say plainly when a repair is enough.',
+    'Census figures date 62.3% of homes in Elmwood Place to 1939 or earlier, and the village fits 946 homes onto 0.32 square miles. Central air reached those houses long after they were built, through tight duct runs, and with houses set that close the condenser often has to squeeze into a narrow gap between neighbors. Some houses still have no ducts at all, which changes what can go in. Most homes are rented, so replacing a system is usually the owner’s decision. We price the full job before starting and say plainly when a repair is enough.',
   emergencyParagraph:
-    'A dead AC hits the youngest and oldest people first, plus anyone sick or short of breath. About 21 days a year climb to 90F, the National Weather Service says. When a breaker keeps tripping after resets, leave it alone. With the right unit on the truck, it’s usually a same-day swap, weekends too; otherwise we explain the options.',
+    'A dead AC hits the youngest and oldest people first, plus anyone sick or short of breath, and the heat here is real: about 21 days a year climb to 90F, the National Weather Service says. If a breaker keeps tripping after resets, leave it alone rather than forcing the unit back on. With the right unit on the truck, it’s usually a same-day swap, weekends too; otherwise we explain the options.',
   commonIntro:
     'In a village of closely spaced pre-war houses and doubles, these are the signs we see before a replacement.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Elmwood Place',
-        body: 'On lots this tight, placement is half the decision. The condenser needs a level base, room for air to move and space for a technician to get around it, and we find that before picking equipment. Capacity is calculated from the heat the house soaks up through a Cincinnati summer rather than copied from what stood there before, because an oversized unit short-cycles and leaves the rooms damp. Ducts get tested, the outdoor unit is matched to the coil and furnace, and old wiring gets a new circuit if it can’t carry the load. Ductless suits houses with no ducts. We pull the permit where one is needed.',
+        body: 'On lots this tight, placement is half the decision. The condenser needs a level base, room for air to move and space for a technician to get around it, and we find that before picking equipment. Capacity is calculated from the heat the house soaks up through a Cincinnati summer rather than copied from what stood there before, because an oversized unit short-cycles and leaves the rooms damp. Ducts get tested, the outdoor unit is matched to the coil and furnace, and old wiring gets a new circuit if it can’t carry the load. For a house with no ducts at all, ductless is the better fit. We pull the permit where one is needed.',
       },
       {
         title: 'Financing a New AC in Elmwood Place',
-        body: 'Financing is on offer for a new AC. You find out about credit before we pack up our tools, and paying it off early costs nothing. The flat price is approved before we disconnect the old unit, so the family isn’t stuck in a hot house waiting on the money. Landlords with several doubles or small apartment buildings in Elmwood Place can run every replacement through the same financing.',
+        body: 'Financing is on offer for a new AC in Elmwood Place. You find out about credit before we pack up our tools, and paying it off early costs nothing. Because the flat price is approved before we disconnect the old unit, the family isn’t stuck in a hot house waiting on the money. Landlords with several doubles or small apartment buildings here can run every replacement through the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a new AC in Elmwood Place?',
-        a: 'Your number is set before work starts and doesn’t move. Bigger houses need more capacity; heat pumps, ductless heads and straight AC price differently; missing or leaky ducts, a panel that needs a circuit, and a condenser that has to go into a cramped side yard add to it. Financing is offered if it helps.',
+        a: 'Your number is set before work starts and doesn’t move, and several things shape it. Bigger houses need more capacity, and heat pumps, ductless heads and straight AC each price differently. Missing or leaky ducts, a panel that needs a circuit and a condenser that has to go into a cramped side yard add to it. Financing is offered if it helps.',
       },
       {
         q: 'Should I fix or replace the AC in my house in Elmwood Place?',

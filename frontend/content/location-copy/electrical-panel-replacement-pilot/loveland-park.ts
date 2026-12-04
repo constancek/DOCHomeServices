@@ -29,7 +29,7 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Loveland Park',
-        body: 'Capacity comes first. With electric heat as common as it is in Loveland Park, a properly sized panel lets a heat pump, an electric range and a car charger share the house on a January night without the main quitting. In the pre-1960 houses, breakers take over from fuses, and an overload becomes a lever to push back. Each circuit gets named on the door directory. Then there’s the sale. A buyer’s inspector studies the panel in every house, and a recent one rarely earns more than a line.',
+        body: 'Capacity comes first. With electric heat as common as it is in Loveland Park, a properly sized panel lets a heat pump, an electric range and a car charger share the house on a January night without the main quitting. In the pre-1960 houses, breakers take over from fuses, so an overload becomes a lever to push back instead of a fuse to hunt for. Each circuit gets named on the door directory, which makes the next trip easy to trace. Then there’s the sale, because a buyer’s inspector studies the panel in every house, and a recent one rarely earns more than a line.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Loveland Park',

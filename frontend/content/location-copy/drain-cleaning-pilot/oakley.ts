@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley has two kinds of drain call. About half the homes went up before 1940, and those older bungalows and doubles tend to have iron drains, a basement floor drain and a lateral roots can reach. The newer apartments and infill houses mostly clog at the kitchen sink and the bathroom. Census figures show a little over half of households rent, so we hear from owners, landlords and managers, and tenants report through management. You approve a fixed price first.',
+    'Oakley has two kinds of drain call. About half the homes went up before 1940, and those older bungalows and doubles tend to have iron drains, a basement floor drain and a lateral roots can reach. The newer apartments and infill houses mostly clog at the kitchen sink and the bathroom. Census figures show a little over half of households rent, so we hear from owners, landlords and managers, and tenants report through management. Whoever makes the call, you approve a fixed price first.',
   emergencyParagraph:
-    'Sewage coming up through a basement floor drain is a sickness risk for babies, toddlers and anyone whose immune system is run down, and drywall pulls it upward the longer it waits. Oakley saw this after Duck Creek overflowed in July. Report a backup to MSD within 48 hours, and expect most to be cleared the same day, weekends too.',
+    'Sewage coming up through a basement floor drain is a sickness risk for babies, toddlers and anyone whose immune system is run down, and drywall pulls it upward the longer it waits, as homes in Oakley saw after Duck Creek overflowed in July. Report a backup to MSD within 48 hours, and expect most to be cleared the same day, weekends too.',
   commonIntro:
     'Prewar bungalows and recent apartment buildings stand a block apart in Oakley, and both send us the same warnings.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Oakley',
-        body: 'Kitchen sinks top the list here, in old bungalows and new apartments alike, because oil, food bits and disposal grit coat the pipe. Bathroom lines fill with hair and soap residue, and a toilet that clogs repeatedly may be telling you the problem sits deeper. When several drains misbehave together, the main line is the suspect, and in the older houses that line is often iron, with a lateral roots have already found. Clean a shower strainer and try a plunger first. Our cleaning opens the full width of the pipe and takes the odor out with the sludge.',
+        body: 'Kitchen sinks top the list here, in old bungalows and new apartments alike, because oil, food bits and disposal grit coat the pipe. Bathroom lines fill with hair and soap residue, and a toilet that clogs repeatedly may be telling you the problem sits deeper. When several drains misbehave together, the main line is the suspect, and in the older houses that line is often iron, with a lateral roots have already found. For a single slow fixture, clean the shower strainer and try a plunger first. When we clean a line, we open the full width of the pipe and take the odor out with the sludge.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Oakley',
-        body: 'We size up the drain first, and for a main line or a clog that won’t stay gone, we feed a camera in to find it. A cable machine handles a single blockage. Hydro jetting, pressurized water aimed at the pipe walls, clears grease and scale out of main lines and the stubborn kitchen runs common in newer buildings. Repeat clogs in an older lateral can be roots or a sunken, broken section, and the camera tells which. Broken pipe is a repair. We wrap up by testing each fixture and offering a few habits and an optional annual cleaning.',
+        body: 'We size up the drain first, and for a main line or a clog that won’t stay gone, we feed a camera in to find it. A cable machine handles a single blockage. Hydro jetting, pressurized water aimed at the pipe walls, is the tool for grease and scale in main lines and the stubborn kitchen runs common in newer buildings in Oakley. Repeat clogs in an older lateral can be roots or a sunken, broken section, and the camera tells which; broken pipe won’t stay clear with cleaning, so it becomes a repair. We wrap up by testing each fixture and offering a few habits and an optional annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Oakley',
-        body: 'Greater Cincinnati Water Works water carries 126 to 140 mg/L of hardness, which leaves a scale inside old iron that soap and hair stick to. A store-bought drain opener can’t lift that scale. It bores a small hole, then sits and gnaws at the pipe, and the older lines in Oakley have no metal to spare. We remove buildup with cable and water instead, with nothing harsh left behind.',
+        body: 'Greater Cincinnati Water Works water carries 126 to 140 mg/L of hardness, which leaves a scale inside old iron that soap and hair stick to. A store-bought drain opener can’t lift that scale; it bores a small hole through the clog, then sits and gnaws at the pipe, and the older lines in Oakley have no metal to spare. We remove buildup with cable and water instead, with nothing harsh left behind.',
       },
     ],
     whyTitle: 'Why Residents in Oakley Choose Us for Drain Cleaning',

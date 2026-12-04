@@ -27,15 +27,15 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Finneytown',
-        body: 'Here in Finneytown, rewiring mostly means giving a 1950s layout the circuits it never had. A kitchen gets dedicated lines for the fridge, microwave and dishwasher, so breakers stop tripping and wires stop running hot. Grounded outlets replace the two-prong ones, which lowers the shock risk. Faulty wiring is a leading cause of house fires, and new wire with sound insulation takes that worry off the table. The system meets current code, handles a modern furnace and central air, and adds to resale value. It also leaves room for new lighting and smart devices later.',
+        body: 'Here in Finneytown, rewiring mostly means giving a 1950s layout the circuits it never had. A kitchen gets dedicated lines for the fridge, microwave and dishwasher, so breakers stop tripping and wires stop running hot. Grounded outlets replace the two-prong ones, which lowers the shock risk. Faulty wiring is a leading cause of house fires, and new wire with sound insulation takes that worry off the table. Once the system meets current code, it handles a modern furnace and central air, adds to resale value and leaves room for new lighting and smart devices later.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Finneytown',
-        body: 'Plenty of 1950s houses here need only part of the job, and the test shows which part. Adding kitchen lines, repairing two or three dead runs, or changing out ungrounded receptacles makes it a partial rewire. If most rooms still carry tired original cable, the whole house gets its own quote next to the partial, with updated breakers, evened-out circuits and a new panel where the old one runs out of room. That decision stays with you. Before calling, press reset on any GFCI near a tub, sink or garage door, and see whether a tripped breaker holds once it’s flipped back.',
+        body: 'Plenty of 1950s houses here need only part of the job, and the test shows which part. Adding kitchen lines, repairing two or three dead runs, or changing out ungrounded receptacles makes it a partial rewire. If most rooms still carry tired original cable, the whole house gets its own quote next to the partial, with updated breakers, evened-out circuits and a new panel where the old one runs out of room. That decision stays with you. Some dead outlets aren’t wiring failures at all, so before calling, press reset on any GFCI near a tub, sink or garage door, and see whether a tripped breaker holds once it’s flipped back.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Finneytown',
-        body: 'Families nearly always keep living at home while we rewire in Finneytown. Our crew works through one room and closes it up before starting on another, and you get a heads-up before any shutoff. The scope spells out where plaster or drywall gets opened. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file ours and meet their inspector.',
+        body: 'Families nearly always keep living at home while we rewire in Finneytown. Our crew works through one room and closes it up before starting on another, so most of the house stays usable, and you get a heads-up before any shutoff. Before work begins, the scope spells out where plaster or drywall gets opened, so nothing in the walls comes as a surprise. We carry the permit as well, and since Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, we file ours with them and meet their inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Home Rewiring',

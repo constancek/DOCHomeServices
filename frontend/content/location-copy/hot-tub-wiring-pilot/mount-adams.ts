@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'A spa in Mount Adams gets a 240-volt circuit run from the panel, a GFCI, a shutoff box where the bather can see it, and bonding tied to the tub. The panel sets the scale. Census figures show half the houses were up by 1939, and their panels tend to be packed, so freeing up capacity comes first. Two in three homes are rented, so it’s the owner’s project. We hold the panel up to the spa’s spec and set a price before any pipe is bent.',
+    'A spa in Mount Adams gets a 240-volt circuit run from the panel, a GFCI, a shutoff box where the bather can see it, and bonding tied to the tub. How big a job that is depends on the panel. Census figures show half the houses were up by 1939, and their panels tend to be packed, so freeing up capacity comes first. Two in three homes are rented, which makes it the owner’s project to approve. We hold the panel up to the spa’s spec and set a price before any pipe is bent.',
   commonIntro:
     'In Mount Adams, the calls that lead to spa wiring usually start with one of these.',
   localFaqs: [

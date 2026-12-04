@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Most homes in Ross went up between 1960 and 1979, Census figures show, and most are detached houses. That makes a new water heater here a fairly plain job: the tank stands in a basement or utility room with room to work, and the real question is what has worn out around it. Valves and copper from the 1970s are often due. If the old heater only wants a thermocouple or element, we fix that; if not, you approve a fixed figure first.',
   emergencyParagraph:
-    'Puddle under the heater: close the cold line’s valve above the tank, then the gas cock or breaker. Gas smell: everyone outside, lights and pilot untouched, phone the gas company from the driveway. Carbon monoxide alarm: out first. Babies, older parents and the sick miss hot water first; we replace most tanks the day you call, weekends included.',
+    'If there’s a puddle under the heater, close the cold line’s valve above the tank, then the gas cock or breaker. If you smell gas, get everyone outside, leave the lights and pilot untouched and phone the gas company from the driveway. If a carbon monoxide alarm sounds, get out first. Babies, older parents and the sick feel the loss of hot water first, and we replace most tanks the day you call, weekends included.',
   commonIntro:
     'Replacement calls in Ross are mostly basement tanks in 1960s and 70s houses. These are the signs:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Ross',
-        body: 'Fuel varies more in Ross than in most nearby towns: some homes have gas, many are all electric, and a share still heat with fuel oil. The new water heater runs on whatever the old one did, and we test the gas line and flue, or the circuit, before it goes in. Size comes from headcount, bathrooms and the morning crunch, not the old label. We pull the permit where one is needed and the old tank rides off in our van. Tankless suits a handful of houses. If one part has failed, you keep the tank and we replace the part.',
+        body: 'Fuel varies more in Ross than in most nearby towns: some homes have gas, many are all electric, and a share still heat with fuel oil. The new water heater runs on whatever the old one did, and we test the gas line and flue, or the circuit, before it goes in. Size comes from headcount, bathrooms and the morning crunch rather than the old label, and for a handful of houses that math points to tankless. We pull the permit where one is needed, and the old tank rides off in our van. Not every call ends in a new heater, though: if one part has failed, you keep the tank and we replace the part.',
       },
       {
         title: 'Financing a New Water Heater in Ross',
@@ -42,7 +42,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in the basements and utility rooms of Ross Township and know what 1970s plumbing looks like. Licensed and insured technicians, one fixed figure agreed first, no overtime fees, and we make it right or you don’t pay.',
+      'We work in the basements and utility rooms of Ross Township and know what 1970s plumbing looks like. Our technicians are licensed and insured, we agree one fixed figure first and charge no overtime fees, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a new water heater in Ross?',

@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Wedged between Fort Thomas, Wilder and Cold Spring, Highland Heights is a city of apartments as much as houses, with nearly half its homes in buildings of five or more units. The Census puts the median build at 1985, so most pipe here is plastic, which fails at a dip or a loose coupling rather than through rust. A minority of older houses still drain through clay or iron. Tenants go to the owner or manager, and owners get our video and a fixed written price before any digging.',
   emergencyParagraph:
-    'Under a big apartment building in Highland Heights, a failed outlet pipe floods the bottom units first, and under a house it can leave sewage over the basement floor. Keep babies, young children and anyone whose immune system is weakened away from the spill, and ask everyone to stop running water. Most sewer calls get same-day help, weekends too.',
+    'Under a big apartment building in Highland Heights, a failed outlet pipe floods the bottom units first, and under a house it can leave sewage over the basement floor. In either case, keep babies, young children and anyone whose immune system is weakened away from the spill, and ask everyone to stop running water so nothing more drains into it. Most sewer calls get same-day help, weekends too.',
   commonIntro:
     'Between the apartment blocks and the houses, these four signs bring most of our sewer calls.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Highland Heights',
-        body: 'In Highland Heights, most houses date from the closing decades of the twentieth century, so the pipe is usually plastic and the common faults are a dip where soil settled or a coupling that wandered. In parts of Northern Kentucky, clay over shale creeps on slopes, which can pull a run out of line. Older homes may still have clay or iron, where roots and rust take their toll. Apartment outlets carry the fat and wipes of many households, so they block sooner. Every fault has its own remedy, so the video comes before any proposal.',
+        body: 'In Highland Heights, most houses date from the closing decades of the twentieth century, so the pipe is usually plastic and the common faults are a dip where soil settled or a coupling that wandered. Ground movement adds to it, since in parts of Northern Kentucky clay over shale creeps on slopes and can pull a run out of line. Older homes may still have clay or iron, where roots and rust take their toll, and apartment outlets carry the fat and wipes of many households, so they block sooner. With that many possible causes, each needing its own remedy, the video comes before any proposal.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Highland Heights',

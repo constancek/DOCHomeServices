@@ -37,7 +37,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in California?',
-        body: 'Read the boiler’s nameplate for the year it was installed before weighing repair against replacement. Worn circulators, sticking zone valves, failed igniters and tired expansion tanks are ordinary repairs. Flooding changes things: a boiler that stood in river water may need new controls and a new burner even if its vessel survived. We put a replacement quote beside the repair when the vessel or heat exchanger leaks, or when it fails every winter. Book an annual service before the cold arrives; in 60 to 90 minutes we test safety controls, pressure and the expansion tank, inspect the burner and flue, hunt for leaks and bleed the system.',
+        body: 'Before weighing repair against replacement, read the boiler’s nameplate for the year it was installed, since age frames everything else. Worn circulators, sticking zone valves, failed igniters and tired expansion tanks are ordinary repairs. Flooding changes things: a boiler that stood in river water may need new controls and a new burner even if its vessel survived. We put a replacement quote beside the repair when the vessel or heat exchanger leaks, or when it fails every winter. To stay ahead of those failures, book an annual service before the cold arrives; in 60 to 90 minutes we test safety controls, pressure and the expansion tank, inspect the burner and flue, hunt for leaks and bleed the system.',
       },
     ],
     whyTitle: 'Why California Homeowners Call Us',
@@ -54,7 +54,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'Why are some radiators cold in my California house?',
-        a: 'Most often it is air, which collects at the top of the radiator; bleeding fixes it. If several are cool, low pressure is likely, so top up a hot water system. A radiator still cold after that has a stuck valve or a weak circulator pump.',
+        a: 'Most often it is air, which collects at the top of the radiator and keeps hot water from filling it, and bleeding the radiator fixes it. If several are cool at once, low pressure is the likelier cause, so top up a hot water system. A radiator that stays cold after both of those has a stuck valve or a weak circulator pump.',
       },
     ],
   },

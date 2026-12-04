@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'In Bridgetown, pipe calls keep circling back to the postwar building boom. Census figures show about two in five homes went up in the 1940s and 1950s, and the median house dates to 1962, right when builders were trading threaded steel supply for copper. So one house on a street may be all galvanized, the next all copper and a third a patchwork. Nearly nine in ten households own their detached house. We find the leak or the choked run and put a flat rate in writing before cutting.',
+    'In Bridgetown, pipe calls keep circling back to the postwar building boom. Census figures show about two in five homes went up in the 1940s and 1950s, and the median house dates to 1962, right when builders were trading threaded steel supply for copper. So one house on a street may be all galvanized, the next all copper and a third a patchwork. Nearly nine in ten households own their detached house, so the family living there is usually the one deciding. Whatever mix of pipe yours has, we find the leak or the choked run and put a flat rate in writing before cutting.',
   emergencyParagraph:
-    'If a pipe bursts in Bridgetown, turn the main valve off before you do anything else. January nights here average a low of 23°F, enough to split copper tucked in an exterior wall. Carpet and drywall left wet grow mold, which is rough on anyone with asthma. Most burst lines get one of our plumbers that same day, weekends included.',
+    'If a pipe bursts in Bridgetown, turn the main valve off before you do anything else. Cold is the usual culprit, since January nights here average a low of 23°F, enough to split copper tucked in an exterior wall. Speed matters afterward too, because carpet and drywall left wet grow mold, which is rough on anyone with asthma. Most burst lines get one of our plumbers that same day, weekends included.',
   commonIntro:
     'Postwar houses around Bridgetown usually tip us off with one of these.',
   localFaqs: [

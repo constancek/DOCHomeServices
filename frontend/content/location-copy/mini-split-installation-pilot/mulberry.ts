@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Housing in Mulberry is fairly new, with half of it from 1988 or later by Census figures, and townhouses and apartments outnumber detached houses. In newer housing like this, a mini-split usually goes in a loft, a finished lower level or a sunroom the system can’t keep up with. In townhouses and apartments, an association or the owner decides where an outdoor unit may go. We fix the price before work, and if a repair to the existing system would do, we’ll say so.',
+    'Housing in Mulberry is fairly new, with half of it from 1988 or later by Census figures, and townhouses and apartments outnumber detached houses. In newer housing like this, a mini-split usually goes in a loft, a finished lower level or a sunroom the system can’t keep up with. In townhouses and apartments, an association or the owner decides where an outdoor unit may go, so that approval shapes the plan before we size anything. We fix the price before work, and if a repair to the existing system would do, we’ll say so.',
   commonIntro:
     'In the townhouses, condos and newer houses of Mulberry, these are the spaces that most often need help:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mulberry',
-        body: 'In Mulberry, plenty of requests start with one loft, and one loft means single-zone, a single wall head working with a single condenser. Add a finished lower level and the two heads can share one condenser on a multi-zone system. Lofts collect rising heat, so each room’s load is worked out separately for a Cincinnati summer; size a head too generously and it satisfies the thermostat fast while the air stays humid. Heads go near the ceiling, away from blinds. Where the association allows, the condenser goes on a pad or wall bracket, and the system gets a dedicated circuit.',
+        body: 'In Mulberry, plenty of requests start with one loft, and one loft means single-zone, a single wall head working with a single condenser. Add a finished lower level and the two heads can share one condenser on a multi-zone system. Lofts collect rising heat, so each room’s load is worked out separately for a Cincinnati summer; size a head too generously and it satisfies the thermostat fast while the air stays humid. Placement counts as much as size, so heads go near the ceiling, away from blinds, and where the association allows, the condenser sits on a pad or wall bracket, with the system on a dedicated circuit.',
       },
       {
         title: 'Financing a Mini-Split in Mulberry',
-        body: 'In Mulberry, anyone adding a mini-split can finance it, and applying returns an instant credit decision. Paying it off early brings no penalty. With the flat-rate price approved before the install starts, a hot loft doesn’t have to wait for the money to pile up. Landlords adding ductless heads across several apartments or townhouses can use the same financing for the whole group.',
+        body: 'In Mulberry, anyone adding a mini-split can finance it, and applying returns an instant credit decision, with no penalty for paying it off early. Because the flat-rate price is approved before the install starts, you know exactly what you are financing, and a hot loft doesn’t have to wait for the money to pile up. Landlords adding ductless heads across several apartments or townhouses can use the same financing for the whole group rather than one unit at a time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mulberry Choose Us for Mini-Split Installation',
@@ -52,7 +52,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'Can a mini-split heat my townhouse in winter in Mulberry?',
-        a: 'Yes. A mini-split is a heat pump, so it heats in winter and cools in summer from the same head. Most homes here heat with electricity already, and owners keep that system as backup for the coldest stretches. We set the controls so both don’t run at once.',
+        a: 'Yes. A mini-split is a heat pump, so it heats in winter and cools in summer from the same head. Most homes here heat with electricity already, and owners keep that system as backup for the coldest stretches, so we set the controls to stop both from running at once.',
       },
     ],
   },

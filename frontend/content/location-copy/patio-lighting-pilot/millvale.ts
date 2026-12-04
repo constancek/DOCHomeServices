@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'Rented townhomes make up most of Millvale, so outdoor lighting here is mostly for owners, landlords and the managers of those rows, plus the few owner-occupied houses on the slope above Beekman Street. Census figures show roughly nine in ten households renting, and many units are 1950s townhomes with a lamp at each door and nothing else outside. Shared walks and rear slabs seldom have a receptacle close by. We tour the grounds with the owner, pick a power source and price it before any shovel work.',
+    'Rented townhomes make up most of Millvale, so outdoor lighting here is mostly for owners, landlords and the managers of those rows, plus the few owner-occupied houses on the slope above Beekman Street. Census figures show roughly nine in ten households renting, and many units are 1950s townhomes with a lamp at each door and nothing else outside. Shared walks and rear slabs seldom have a receptacle close by, so finding power is the first thing to solve. We tour the grounds with the owner, pick a power source and price it before any shovel work.',
   commonIntro:
     'Across the townhome rows and the hillside houses of Millvale, these four lighting gaps show up most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Millvale',
-        body: 'For the townhome rows, managers mostly ask for vandal-tough wall packs at each rear door and short bollards along the common walks. Lamps under a roof overhang need a damp listing, and those exposed to sky need a wet listing. An owner with a private yard might want festoon bulbs over a small slab, which we clip to a stretched support wire with a gripping clamp at each end so the cord carries none of the load. On the sloped lots, brick lights in the stair walls do the most good. When a lamp goes out, try the GFCI reset and the breaker before anything else.',
+        body: 'For the townhome rows, managers mostly ask for vandal-tough wall packs at each rear door and short bollards along the common walks, with a damp listing on lamps under a roof overhang and a wet listing on those exposed to sky. An owner with a private yard might want festoon bulbs over a small slab instead, which we clip to a stretched support wire with a gripping clamp at each end so the cord carries none of the load. On the sloped lots, brick lights in the stair walls do the most good. Whichever setup you have, when a lamp goes out, try the GFCI reset and the breaker before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Millvale',
@@ -35,12 +35,12 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Millvale',
-        body: 'Where no receptacle is close, a new circuit goes along a soffit or beneath a narrow trench in the turf, and the owner sees that cost first. Common walks can run on a photocell timer or a switch indoors. Every added circuit has GFCI protection, with splices in cast boxes. Inspection Bureau, Inc. (IBI) handles electrical inspections for Cincinnati, and we pull the permit where one is needed.',
+        body: 'Where no receptacle is close, a new circuit goes along a soffit or beneath a narrow trench in the turf, and the owner sees that cost first. Once power is there, common walks can run on a photocell timer or a switch indoors. Every added circuit has GFCI protection, with splices in cast boxes. Inspection Bureau, Inc. (IBI) handles electrical inspections for Cincinnati, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Millvale Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians light walks, stairs and slabs around the paths residents really take. Each added circuit has GFCI protection and exterior-grade wire, every lamp is listed for its location, and the owner signs off on the price first.',
+      'Our licensed electricians light the walks, stairs and slabs along the paths residents really take. Each added circuit has GFCI protection and exterior-grade wire, and every lamp is listed for its location, so the work holds up outdoors. The owner signs off on the price before any of it starts.',
     sharedFaqs: [
       {
         q: 'How do you price outdoor lighting for a property in Millvale?',

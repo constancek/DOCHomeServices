@@ -8,7 +8,7 @@ export const highlandHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a student or other renter near NKU get a fan installed in Highland Heights?',
-      a: 'Only through the landlord or the complex office. They own the ceiling, the box and the wiring, so they say yes and arrange our visit. Put a wobble or a hum in an emailed maintenance request so there’s a record. A dead remote battery or the seasonal direction switch you can handle. Our job is the fan, not the lease.',
+      a: 'Only through the landlord or the complex office, since they own the ceiling, the box and the wiring, so they say yes and arrange our visit. If a fan already up there wobbles or hums, put that in an emailed maintenance request so there’s a record. Small things like a dead remote battery or the seasonal direction switch you can handle yourself. Our job is the fan, not the lease.',
     },
     {
       q: 'Our family room has only recessed cans. Can you add a fan in Highland Heights?',
@@ -31,11 +31,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Highland Heights',
-        body: 'Owners and tenants can try a few things first. Go over each blade and the bracket with a screwdriver until nothing moves; then press on the counterweights from the balancing kit. A fresh battery revives most remotes, and a fan that stays silent may have its chain pulled or the wall switch down. The direction toggle on the housing is fine to flip. Tenants should hand off anything past that to the office. An electrician is needed for a box not rated for fans, any added cable or switch, a sloped family-room ceiling, and a fan that hums, smells hot or dims the lights. Lighting Fixture Installation is ours too.',
+        body: 'Owners and tenants can try a few things first. Go over each blade and the bracket with a screwdriver until nothing moves, then press on the counterweights from the balancing kit. A fresh battery revives most remotes, and a fan that stays silent may have its chain pulled or the wall switch down. The direction toggle on the housing is fine to flip. Past that point, tenants should hand things off to the office. An electrician is needed for a box not rated for fans, any added cable or switch, a sloped family-room ceiling, and a fan that hums, smells hot or dims the lights, and when the job is a light rather than a fan, Lighting Fixture Installation is ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Highland Heights',
-        body: 'Close to two-thirds of homes in the city heat with electricity, and in a raised family room that warmth climbs and lingers overhead. Once the heat is on for the season, spin the blades backward on the slowest setting. Air from the ceiling drifts down the walls without a draft, the couch feels warmer, and the equipment runs a bit less. Hung on a rated box and balanced, the fan is safe in both seasons.',
+        body: 'Close to two-thirds of homes in the city heat with electricity, and in a raised family room that warmth climbs and lingers overhead. A ceiling fan can bring it back down. Once the heat is on for the season, spin the blades backward on the slowest setting, and air from the ceiling drifts down the walls without a draft, the couch feels warmer, and the equipment runs a bit less. Hung on a rated box and balanced, the fan is safe in both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Ceiling Fans',

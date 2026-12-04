@@ -8,7 +8,7 @@ export const bondHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent one side of a double in Bond Hill and the basement smells of mold. What should I do?',
-      a: 'Write to your landlord about it, and mention whether the smell is strongest downstairs or in your unit. Under Ohio’s ORC 5321.04 (A)(2) the owner must keep the place fit and habitable, which covers moisture and mold. We fix air, not leases, and your landlord books the test and approves anything we fit.',
+      a: 'Write to your landlord about it, and mention whether the smell is strongest downstairs or in your unit, which helps narrow down where the moisture is. Under Ohio’s ORC 5321.04 (A)(2) the owner must keep the place fit and habitable, and that covers moisture and mold. We fix air, not leases, so your landlord books the test and approves anything we fit.',
     },
     {
       q: 'Do the old basements in Bond Hill need a dehumidifier?',
@@ -31,7 +31,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a house in Bond Hill, we suggest equipment when the readings line up with a real complaint, like an asthmatic child, an allergy season that never ends indoors, a basement smelling of wet stone, winter static that stings, or furniture that’s dusty again by Friday. We won’t sell it when the filter is just caked gray, since a fresh one may settle everything, or when one bedroom is stuffy and a plug-in unit could manage. Roof or pipe leaks feeding mold get repaired before anything else. Gas smells and carbon monoxide alarms are emergencies. Owners can swap caked filters, run exhaust fans, and keep sofas off the returns.',
+        body: 'For a house in Bond Hill, we suggest equipment when the readings line up with a real complaint, like an asthmatic child, an allergy season that never ends indoors, a basement smelling of wet stone, winter static that stings, or furniture that’s dusty again by Friday. We won’t sell it when the filter is just caked gray, since a fresh one may settle everything, or when one bedroom is stuffy and a plug-in unit could manage. Roof or pipe leaks feeding mold get repaired before anything else, and gas smells and carbon monoxide alarms are emergencies to handle first. Day to day, owners can swap caked filters, run exhaust fans, and keep sofas off the returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Bond Hill',
@@ -48,11 +48,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'What usually tells you the air in a house is poor?',
-        a: 'Sneezing at home more than at work, a basement or closed-room smell, furniture that needs dusting again in days, windows that sweat when it’s cold, and dry winter air with static and chapped lips. In a house this old, any of those is worth a reading.',
+        a: 'The signs are usually ones you notice day to day: sneezing at home more than at work, a basement or closed-room smell, furniture that needs dusting again in days, windows that sweat when it’s cold, and dry winter air with static and chapped lips. In a house this old, any of those is worth a reading.',
       },
       {
         q: 'How often should I put in a new filter?',
-        a: 'When it looks dirty, and pets, long heating spells and summer cooling all speed that up. If it’s gray and a lamp doesn’t shine through it, swap it. A landlord who owns a double should check the filters on both sides during the same trip.',
+        a: 'Change it when it looks dirty, keeping in mind that pets, long heating spells and summer cooling all speed that up. Holding it up to a lamp is the easy test: if it’s gray and the light doesn’t shine through, swap it. A landlord who owns a double should check the filters on both sides during the same trip.',
       },
     ],
   },

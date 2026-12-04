@@ -31,11 +31,11 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Lower Price Hill',
-        body: 'A high front with a narrow strip of pavement below is exactly where a winter ladder turns risky, so our crew does the climbing. The order is simple. We tour the building, the owner approves a sketch and a fixed price, and we hang it, usually within one day. Each clip is fastened to stay put through sleet and wind, with nothing dangling over the walk. Freezes normally begin around October 25, iced shingles end roof work, and our openings shrink as November goes on. Landlords who call in autumn get a wider choice of dates.',
+        body: 'A high front with a narrow strip of pavement below is exactly where a winter ladder turns risky, so our crew does the climbing. The order is simple. We tour the building, the owner approves a sketch and a fixed price, and we hang it, usually within one day. Each clip is fastened to stay put through sleet and wind, with nothing dangling over the walk. Timing matters as much as the hardware. Freezes normally begin around October 25, iced shingles end roof work, and our openings shrink as November goes on, so landlords who call in autumn get a wider choice of dates.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Lower Price Hill',
-        body: 'Buildings this old rarely have many exterior plugs, so we spread the draw between circuits and put each outdoor leg behind GFCI protection with weather-rated joints. A tenant who spots a dark stretch can push the GFCI reset or let the landlord know. A plug that feels warm should be pulled. We return for repairs during the season, and January removal goes on the calendar at booking.',
+        body: 'Buildings this old rarely have many exterior plugs, so we spread the draw between circuits and put each outdoor leg behind GFCI protection with weather-rated joints. If a tenant spots a dark stretch, they can push the GFCI reset or let the landlord know, and a plug that feels warm should be pulled right away. We return for repairs during the season, and January removal goes on the calendar at booking.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Lower Price Hill Choose Us for Holiday Lighting',

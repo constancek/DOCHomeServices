@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In Batavia, the county seat, Census figures put 33.7% of village homes at 1939 or earlier, with a median year built of 1955. The older ones near Main and Market went up before central air, with plaster and cramped attics, so a ductless wall unit linked through one modest opening beats tearing out lath. Houses from the 1950s often have ducts that skip a later addition or finished basement. On rentals, owners decide. Our figure comes first, and if ductless is wrong for your house, we’ll say so.',
+    'In Batavia, the county seat, Census figures put 33.7% of village homes at 1939 or earlier, with a median year built of 1955. The older ones near Main and Market went up before central air, with plaster and cramped attics, so a ductless wall unit linked through one modest opening beats tearing out lath. Houses from the 1950s have a different gap, with ducts that often skip a later addition or finished basement. On rentals, the owner makes the call. Either way our figure comes first, and if ductless is wrong for your house, we’ll say so.',
   commonIntro:
     'From the blocks around the courthouse out toward the East Fork, these are what lead most people in Batavia to ask about ductless:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Batavia',
-        body: 'Ductless work in Batavia can be financed. Approval brings an immediate credit answer, and paying ahead of schedule costs no penalty. Our fixed price is agreed before drilling, so the financed figure equals the quoted figure. A landlord adding ductless cooling to several apartments or rental houses around the village can finance them together under one approval, then schedule each unit around its tenants.',
+        body: 'Ductless work in Batavia can be financed, with an immediate credit answer on approval and no penalty for paying ahead of schedule. Because our fixed price is agreed before drilling, the financed figure equals the quoted figure. A landlord adding ductless cooling to several apartments or rental houses around the village can finance them together under one approval, then schedule each unit around its tenants.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Mini-Split Installation',

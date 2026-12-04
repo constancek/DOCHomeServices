@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'In Lincoln Heights most water heater calls come from rental units, and many are booked by landlords. Census figures show 73.6% of households rent, and about a third of the units sit in buildings of five or more. In an apartment the heater is usually a smaller tank in a closet, one per unit; in the village’s houses, mostly from the 1960s and 1970s, it tends to be in the basement. We diagnose the problem, then give the owner or manager a price before work.',
   emergencyParagraph:
-    'Leaking Lincoln Heights tank: close the cold line into it, then the gas handle or breaker, and let the landlord know. Gas odor: go outside, use no switches, don’t relight, phone the gas company from there. CO alarm: everyone out first. Babies, older relatives and anyone ill are hit hardest. Same day on most calls, weekends included.',
+    'If your tank in Lincoln Heights is leaking, close the cold line into it, then the gas handle or breaker, and let the landlord know. If you smell gas, go outside, use no switches, don’t try to relight anything, and phone the gas company from there. A carbon monoxide alarm means everyone gets out first. Babies, older relatives and anyone ill are hit hardest, and we reach most calls the same day, weekends included.',
   commonIntro:
     'Lincoln Heights water heaters are mostly in rental units, from apartment closets to house basements. These are the common calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Lincoln Heights tenants can check a few things without opening any panels. If several people showered in a row, the tank may just need time. Look for a turned-down dial on the front. In a unit with an electric heater, see whether its breaker is off. A gas heater may have its handle closed, or a pilot that went out, which the printed steps explain how to relight, provided you smell no gas. Water under the tank, brown or smelly hot water, a side valve going off more than once, or a pilot that won’t stay lit all need us. We find the cause and the owner approves the price.',
+        body: 'Tenants in Lincoln Heights can check a few things without opening any panels. If several people showered in a row, the tank may just need time to reheat. Look for a turned-down dial on the front, and in a unit with an electric heater, see whether its breaker is off. A gas heater may have its handle closed, or a pilot that went out, which the printed steps explain how to relight, provided you smell no gas. Water under the tank, brown or smelly hot water, a side valve going off more than once, or a pilot that won’t stay lit all need us. We find the cause and the owner approves the price.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Lincoln Heights?',
@@ -42,11 +42,11 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Lincoln Heights?',
-        a: 'That depends on the part and the fuel type. A thermocouple, an electric element and a gas control are each priced differently. The Lincoln Heights owner or manager gets one fixed figure after testing and approves it before work starts. Weekend calls cost the same as weekday ones.',
+        a: 'That depends on the part and the fuel type, since a thermocouple, an electric element and a gas control are each priced differently. The owner or manager in Lincoln Heights gets one fixed figure after testing and approves it before work starts, and weekend calls cost the same as weekday ones.',
       },
       {
         q: 'Should a landlord in Lincoln Heights repair or replace a water heater?',
-        a: 'Repair a tight tank with one bad part. Replace a tank whose shell leaks. Check the sticker for the install date, and think about whether the tenant needs hot water back today. We quote both options so you can choose the one that fits.',
+        a: 'Repair a tight tank with one bad part, and replace a tank whose shell leaks, since a leaking shell can’t be fixed. Between those two, check the sticker for the install date, and think about whether the tenant needs hot water back today. We quote both options so you can choose the one that fits.',
       },
       {
         q: 'Why does the hot water run out so fast in my Lincoln Heights apartment?',

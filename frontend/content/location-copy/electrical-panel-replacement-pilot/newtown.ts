@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Old and new houses sit side by side in Newtown. Roughly one in five went up before 1940 and can still hide fuses or a cramped first panel, though the Census puts the median build year for the village at 1989. Owners on the newer streets phone because a charger, a heat pump or a room addition won’t fit on what’s there. We work through the breakers and feeders down to the meter base and say so when one part fixes it. You agree the price before anything comes apart.',
+    'Old and new houses sit side by side in Newtown. Roughly one in five went up before 1940 and can still hide fuses or a cramped first panel, though the Census puts the median build year for the village at 1989. On the newer streets, owners phone because a charger, a heat pump or a room addition won’t fit on what’s there. Either way we work through the breakers and feeders down to the meter base and say so when one part fixes it, and you agree the price before anything comes apart.',
   emergencyParagraph:
-    'A scorched smell, crackling, sparks, a humming or blackened panel, or a hot cover usually gets a visit that day, weekends included, as does a breaker that flips back on reset. If floodwater got into the box, leave it be. Throw the breaker only from dry ground, touching nothing hot. If smoke shows, go outside and dial 911.',
+    'A scorched smell, crackling, sparks, a humming or blackened panel, or a hot cover usually gets a visit that day, weekends included, as does a breaker that flips back on reset. While you wait, leave the box alone if floodwater got into it. If you must throw the breaker, do it only from dry ground and touch nothing hot, and if smoke shows, go outside and dial 911.',
   commonIntro:
     'Between the older houses along Main Street and the newer streets of the village, these panel problems come up most in Newtown:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const newtown: LocationServiceCopy = {
     },
     {
       q: 'My basement flooded in Newtown. Is the panel safe?',
-      a: 'Leave it alone and don’t reset anything until it’s checked. If water reached the breakers, they generally get replaced before power is restored. If the water stopped below the box, we test it and its connections and often keep it. Houses on Crull Street and Turpin Lane took river water in 2018.',
+      a: 'Leave it alone and don’t reset anything until it’s checked. If water reached the breakers, they generally get replaced before power is restored, but if the water stopped below the box, we test it and its connections and can often keep it. The question comes up in Newtown because houses on Crull Street and Turpin Lane took river water in 2018.',
     },
     {
       q: 'Who is responsible for a bad panel in a rental in Newtown?',
@@ -33,11 +33,11 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Newtown',
-        body: 'The gain depends on the house. Near Main Street, a new panel trades fuses for breakers and gives the central air and an electric range circuits of their own, so the lights quit dipping when the compressor kicks in. In the 1990s houses, it’s about space for a car charger, a heat pump or a hot tub with no trips. Every circuit gets a written label. In a sale, the buyer’s inspector opens the panel early, and a new one with clear labels leaves little to write up.',
+        body: 'The gain depends on the house. Near Main Street, a new panel trades fuses for breakers and gives the central air and an electric range circuits of their own, so the lights quit dipping when the compressor kicks in. In the 1990s houses, it’s about space for a car charger, a heat pump or a hot tub with no trips. Either way, every circuit gets a written label, and that pays off in a sale: the buyer’s inspector opens the panel early, and a new one with clear labels leaves little to write up.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Newtown',
-        body: 'What we see with the cover off matters more than the age of the house. A worn breaker, a lug that loosened and got warm, or a lone failed circuit gets fixed while the panel stays. Screw-in fuses, a box crammed past the point of adding anything, scorching or heat damage, or a panel whose parts went out of production gets replaced. You see both prices. First, push the tripped breaker to off, then back on, and see if it holds. Then press reset on the GFCI outlets in the garage, the baths, the kitchen and outdoors, since one trip there can black out a string of outlets.',
+        body: 'What we see with the cover off matters more than the age of the house. A worn breaker, a lug that loosened and got warm, or a lone failed circuit gets fixed while the panel stays. Screw-in fuses, a box crammed past the point of adding anything, scorching or heat damage, or a panel whose parts went out of production gets replaced. You see both prices. Before you call, though, push the tripped breaker to off, then back on, and see if it holds, then press reset on the GFCI outlets in the garage, the baths, the kitchen and outdoors, since one trip there can black out a string of outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Newtown',
@@ -54,7 +54,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'What are the signs a panel in Newtown needs replacing?',
-        a: 'Trips most weeks, lights sagging as the air conditioner starts, a burning odor, scorching, or fuses in one of the old village houses. On the newer streets, the usual tell is a box without a free slot for a charger or heat pump. One misbehaving breaker by itself is a repair.',
+        a: 'The usual signs are trips most weeks, lights sagging as the air conditioner starts, a burning odor, scorching, or fuses in one of the old village houses. On the newer streets, the tell is more often a box without a free slot for a charger or heat pump. One misbehaving breaker by itself is a repair, not a reason to replace the panel.',
       },
       {
         q: 'Is replacing a panel a do-it-yourself job in Newtown?',

@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'A repair call in Monroe is rarely about worn-out old plumbing. Usually it is a builder-grade toilet in a busy family house that won’t stop filling, a shower that runs hot then cold, an ice maker line that kinked behind the fridge, or a fitting that crept loose inside a wall. Census figures show over half the homes here went up in 2000 or later, and nearly nine in ten are detached houses. We track down what gave way, and you sign off on a flat rate first.',
   emergencyParagraph:
-    'An overflowing toilet or a split washer hose upstairs can drop water through the family room ceiling, and the cleanup grows hourly. Turn the main off. Slick floors put grandparents at risk of a fall. Outside-wall pipes can freeze after October 25, the National Weather Service’s usual first freeze. Most repairs happen the same day, weekends included.',
+    'An overflowing toilet or a split washer hose upstairs can drop water through the family room ceiling, and the cleanup grows hourly, so turn the main off first. The wet floors that follow are slick enough to put grandparents at risk of a fall. Cold brings its own calls, because outside-wall pipes can freeze after October 25, the National Weather Service’s usual first freeze. Most repairs happen the same day, weekends included.',
   commonIntro:
     'In the newer subdivisions and the older town core of Monroe, these are the signs that usually lead to a call:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Monroe',
-        body: 'A single bathroom faucet trickling usually points to a gummed-up aerator, and a rinse clears it. When the whole house drops at once, we look at the main valve and the line coming in. A drain that keeps backing up may be a trap problem or one further down. We test until we know, balance any pressure swings, and repair the cause, which is why it stays fixed.',
+        body: 'A single bathroom faucet trickling usually points to a gummed-up aerator, and a rinse clears it. When the whole house drops at once, the cause sits upstream, so we look at the main valve and the line coming in. A drain that keeps backing up may be a trap problem or one further down the line. In every case we test until we know, balance any pressure swings, and repair the cause rather than the symptom, which is why it stays fixed.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Plumbing Repair',

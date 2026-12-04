@@ -10,7 +10,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why did pressure vanish at every tap at once in Spring Grove Village?',
-      a: 'Two causes are common in houses this age. Galvanized pipe can rust shut from the inside until barely a trickle gets through, or a section can tear and dump water somewhere out of sight. We work out which one it is and give you the price before touching anything.',
+      a: 'Two causes are common in houses this age, and both can cut every tap at once. Galvanized pipe can rust shut from the inside until barely a trickle gets through, or a section can tear and dump water somewhere out of sight. We work out which one it is and give you the price before touching anything.',
     },
     {
       q: 'I rent half of a double here. Who books the emergency plumber?',
@@ -37,7 +37,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Spring Grove Village',
-        body: 'The main valve in an older house here usually sits low on the front wall where the street line enters. Turn it gently, since a stem that old can snap. Don’t flush or run whatever is backing up, and herd children and pets away from sewage. Anyone catching a whiff of gas goes outside before ringing the gas utility or 911. We keep talking on the phone until the valve is found.',
+        body: 'The main valve in an older house here usually sits low on the front wall where the street line enters, and it should be turned gently, since a stem that old can snap. Once the water is off, don’t flush or run whatever is backing up, and herd children and pets away from any sewage. Anyone catching a whiff of gas goes outside before ringing the gas utility or 911. If the valve is hard to find, we keep talking on the phone until it is found.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Call Us for Emergency Plumbing',

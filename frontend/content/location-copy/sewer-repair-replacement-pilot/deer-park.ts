@@ -54,7 +54,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'Can roots break a sewer line under a 1940s house in Deer Park?',
-        a: 'Yes. A root needs only a hairline opening at a clay seam. Inside, it fattens and eventually splits the pipe. Cutting it out lets water flow again, yet it grows back through the same gap until a spot repair or new pipe seals it.',
+        a: 'Yes. A root needs only a hairline opening at a clay seam to get in, and once inside it fattens until it eventually splits the pipe. Cutting the root out lets water flow again, but it grows back through the same gap, so the problem keeps returning until a spot repair or new pipe seals the opening.',
       },
     ],
   },

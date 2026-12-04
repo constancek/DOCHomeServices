@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'South Cumminsville is mostly owner-occupied single-family houses, so the furnace call usually comes straight from the person who pays for it. Census figures for the area show nearly half the homes date to 1939 or earlier, a big 1950s wave after that, and a cluster built since 2010. Gas heats about seven in ten homes, supplied by Duke Energy Ohio, and the rest are electric. An older house can still have a newer furnace, so we diagnose first and price the repair before work begins.',
   emergencyParagraph:
-    'South Cumminsville averages about 100 nights a year at or below freezing (NOAA normals for CVG). If the heat goes out with a baby, an older parent or someone ill at home, call us early, and keep an eye on pipes. We repair gas and electric furnaces and heat pumps, same day on most calls, weekends too.',
+    'South Cumminsville averages about 100 nights a year at or below freezing (NOAA normals for CVG), so a furnace that quits in winter turns the house cold fast. If the heat goes out with a baby, an older parent or someone ill at home, call us early, and keep an eye on pipes while the rooms cool. We repair gas and electric furnaces and heat pumps, same day on most calls, weekends too.',
   commonIntro:
     'Most South Cumminsville heating calls come from gas furnaces in older and mid-century single-family houses. These problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of cold houses need a minute, not a technician. Is the thermostat on heat, with live batteries? Is the furnace switch on, and the breaker? Is the filter clean? Is the front panel on snug? Many furnaces stay off until it is. If one of those fixes it, you don’t need us. Call when the burners light and drop out, the furnace hums and does nothing, or the breaker trips again. Smelling gas means no switches and no relighting; walk out and call the gas company from the street. A carbon monoxide alarm means everyone out first. We inspect, price it for your approval and test the heat.',
+        body: 'Plenty of cold houses need a minute, not a technician. Check that the thermostat is on heat with live batteries, that the furnace switch and the breaker are both on, that the filter is clean, and that the front panel is on snug, since many furnaces stay off until it is. If one of those fixes it, you don’t need us. Call when the burners light and drop out, the furnace hums and does nothing, or the breaker trips again. Smelling gas means no switches and no relighting; walk out and call the gas company from the street. A carbon monoxide alarm means everyone out first. Otherwise we inspect, price it for your approval and test the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in South Cumminsville?',
-        body: 'Date the furnace, not the house. A 1920s South Cumminsville house might have a furnace installed last decade, and an igniter or flame sensor on that is a small, sensible repair. A furnace that needs a major part every winter usually isn’t worth more money. A cracked heat exchanger ends the discussion, because it can leak carbon monoxide; we turn it off and price a replacement, which needs the city permit we handle. Before that point, compare gas bills year to year. A furnace that runs longer for the same weather is telling you something is wrong.',
+        body: 'Date the furnace, not the house. A 1920s South Cumminsville house might have a furnace installed last decade, and an igniter or flame sensor on that is a small, sensible repair. A furnace that needs a major part every winter usually isn’t worth more money. A cracked heat exchanger ends the discussion, because it can leak carbon monoxide; we turn it off and price a replacement, which needs the city permit we handle. Well before that point, compare gas bills year to year, because a furnace that runs longer for the same weather is telling you something is wrong.',
       },
     ],
     whyTitle: 'Why South Cumminsville Homeowners Call Us',
@@ -42,7 +42,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in South Cumminsville?',
-        a: 'The cost follows the fault, so the furnace gets tested first. Replacing an igniter or cleaning a flame sensor is quick. A failed inducer motor or circuit board takes more. Before any work, you approve a single flat-rate price, and late or weekend visits aren’t charged extra.',
+        a: 'The cost follows the fault, so the furnace gets tested before anyone names a price. Replacing an igniter or cleaning a flame sensor is quick work, while a failed inducer motor or circuit board takes more parts and time. Whatever the test finds, you approve a single flat-rate price before any work, and late or weekend visits aren’t charged extra.',
       },
       {
         q: 'Is my South Cumminsville furnace worth repairing?',

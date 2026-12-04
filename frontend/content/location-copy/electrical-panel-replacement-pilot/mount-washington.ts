@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'In Mount Washington, only about one home in ten predates 1940, by Census figures, and the bulk went up in the three decades after the war. Panels in those capes and ranches were sized for a smaller load, so central air plus an electric range can fill them, and the few prewar houses may run on fuses. We open the box and test every breaker, its wire and the meter base. If one breaker or lug is the trouble, that’s the fix, and a replacement is quoted first.',
+    'In Mount Washington, only about one home in ten predates 1940, by Census figures, and the bulk went up in the three decades after the war. Panels in those capes and ranches were sized for a smaller load, so central air plus an electric range can fill them, and the few prewar houses may run on fuses. Rather than guess which problem you have, we open the box and test every breaker, its wire and the meter base. If one breaker or lug is the trouble, that’s the fix, and if the panel does need replacing, that is quoted first.',
   emergencyParagraph:
-    'Water on the panel means hands off. A hot or burning smell, sparks, buzzing, black streaks on the box, or a breaker that kicks off on reset gets a technician out the same day in most cases, weekends included. Shut a breaker only with dry hands on a cool box. For smoke or flames, leave and call 911.',
+    'Water on the panel means hands off entirely. A hot or burning smell, sparks, buzzing, black streaks on the box, or a breaker that kicks off on reset gets a technician out the same day in most cases, weekends included. While you wait, shut a breaker only with dry hands on a cool box, and for smoke or flames, leave and call 911.',
   commonIntro:
     'From the capes near the Beechmont Avenue water tower to the apartment buildings toward Anderson Township, these four panel signs come up most often in Mount Washington.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mount Washington',
-        body: 'Our findings inside the box settle it, whatever decade the cape or ranch dates from. A dead breaker, a terminal gone loose or brown with heat, or one bad run of wire is fixed in place, and you keep the panel. Fuses, a box crammed full for the circuits the house needs, scorched metal, or a make that breaker suppliers dropped calls for a new one. You get both prices in writing. Before calling, snap the tripped breaker off and on to see if it holds, and press reset on GFCIs by the kitchen sink, in the bath, the garage and outdoors, since one tripped GFCI can black out several.',
+        body: 'Our findings inside the box settle it, whatever decade the cape or ranch dates from. A dead breaker, a terminal gone loose or brown with heat, or one bad run of wire is fixed in place, and you keep the panel. Fuses, a box crammed full for the circuits the house needs, scorched metal, or a make that breaker suppliers dropped calls for a new one, and either way you get both prices in writing. Before calling us, snap the tripped breaker off and on to see if it holds, and press reset on GFCIs by the kitchen sink, in the bath, the garage and outdoors, since one tripped GFCI can black out several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mount Washington',
@@ -54,7 +54,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Why not replace an electrical panel on my own?',
-        a: 'The wires from the meter into the panel stay live at high voltage until the utility disconnects the service, and the swap requires a permit and a final inspection. It’s a licensed electrician’s job. Flipping breakers and pressing GFCI buttons is fine for anyone in the house.',
+        a: 'The wires from the meter into the panel stay live at high voltage until the utility disconnects the service, and the swap requires a permit and a final inspection, so it’s a licensed electrician’s job. Flipping breakers and pressing GFCI buttons, on the other hand, is fine for anyone in the house.',
       },
     ],
   },

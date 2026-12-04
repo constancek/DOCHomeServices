@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Fort Thomas heating is mostly gas, running through basement furnaces in houses that went up before 1960. Census figures put 59.5% of homes in that group and 67.3% on gas heat. Those houses have been through several furnaces, so yours could be fairly new or well worn, and the label tells us more than the house does. Most of the rest heat with electricity. Fort Thomas issues its own HVAC permits, which matters if replacement comes up. We find what failed and quote it before we pick up a tool.',
+    'Heating in Fort Thomas is mostly gas, running through basement furnaces in houses that went up before 1960. Census figures put 59.5% of homes in that group and 67.3% on gas heat, and most of the rest heat with electricity. Houses that old have been through several furnaces, so yours could be fairly new or well worn, and the label tells us more than the house does. Fort Thomas issues its own HVAC permits, which matters if the repair turns into a replacement. Either way, we find what failed and quote it before we pick up a tool.',
   emergencyParagraph:
-    'Infants, elderly parents and anyone already unwell are the first to struggle in a cold house. NOAA normals put the average January low at CVG close to 23F, which is enough to burst a pipe in an unheated back room. Fort Thomas furnace and heat pump calls are usually handled the day they come in, weekends too.',
+    'Infants, elderly parents and anyone already unwell are the first to struggle in a cold house, and the pipes are at risk too. NOAA normals put the average January low at CVG close to 23F, which is enough to burst a pipe in an unheated back room. Calls about a furnace or heat pump in Fort Thomas are usually handled the day they come in, weekends too.',
   commonIntro:
     'Fort Thomas is mainly older houses on gas heat, plus apartment buildings with electric units. Here are the furnace problems we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Make sure the thermostat is calling for heat and its batteries work. Look for the service switch near the furnace, since in a busy Fort Thomas basement someone may have bumped it, then the breaker. Change a clogged filter, and seat the blower door properly; many furnaces stay off while it’s loose. If heat returns, that’s the end of it. Book us when the burner keeps dropping out, the blower roars or the breaker won’t stay on. At the first smell of gas, go outside without touching anything electrical and ring the gas company. If carbon monoxide alarms go off, get out, then call.',
+        body: 'Start by making sure the thermostat is calling for heat and its batteries work. Then look for the service switch near the furnace, since in a busy basement in Fort Thomas someone may have bumped it, and after that the breaker. Change a clogged filter, and seat the blower door properly, because many furnaces stay off while it’s loose. If heat returns, that’s the end of it. Book us when the burner keeps dropping out, the blower roars or the breaker won’t stay on. At the first smell of gas, go outside without touching anything electrical and ring the gas company, and if carbon monoxide alarms go off, get out, then call.',
       },
       {
         title: 'Repair or Replace Your Furnace in Fort Thomas?',

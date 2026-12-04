@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Bethel has more renters than owners: 51.7% of households rent, by Census count, and over a third of units sit in buildings of three or more. In those small apartment blocks the heater lives in a cramped closet, and swapping it for tankless is the owner’s project, often done unit by unit. The village’s older houses, 26.6% from before 1940, usually need a heavier gas run and a separate vent before a unit can hang on the basement wall. Every job gets priced before we lift a tool.',
   emergencyParagraph:
-    'Unions weeping water: shut the cold feed beneath, then cut fuel or power. Smell gas and the building empties: nobody touches a light or relights, and someone rings the utility from the street. Carbon monoxide alarm: tenants out. A baby or ailing tenant with zero hot water gets a same-day visit on most calls, weekends too.',
+    'If the unions are weeping water, shut the cold feed beneath the unit, then cut the fuel or power. If anyone smells gas, the building empties, nobody touches a light or relights anything, and someone rings the utility from the street, and a carbon monoxide alarm means tenants get out. A baby or ailing tenant left with zero hot water gets a same-day visit on most calls, weekends too.',
   commonIntro:
     'Tenants and owners in Bethel tend to reach us about one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Bethel',
-        body: 'A tankless model heats on the fly as water passes its burner or elements, so a second shower doesn’t inherit a half-empty tank, and it clears closet floor space by hanging flat on the wall. In Bethel what decides it is the number of fixtures used together, the gas line or panel at that spot, and a vent route out. Apartment closets with an outside wall are easy; interior ones are not. Owners can finance a whole building’s worth, with instant credit decisions on approval and no prepayment penalty. Clermont County Public Health handles the plumbing permit, which we pull.',
+        body: 'A tankless model heats on the fly as water passes its burner or elements, so a second shower doesn’t inherit a half-empty tank, and it clears closet floor space by hanging flat on the wall. In Bethel what decides it is the number of fixtures used together, the gas line or panel at that spot, and a vent route out. Apartment closets with an outside wall are easy, while interior ones are not. Owners can finance a whole building’s worth, with instant credit decisions on approval and no prepayment penalty, and Clermont County Public Health handles the plumbing permit, which we pull.',
       },
       {
         title: 'Tankless Water Heater Repair in Bethel, and When You Don’t Need It',
-        body: 'Rule out the simple causes first. A closed gas valve or a breaker that dropped will stop it, and so will lost power to a gas unit, because its controls and igniter run on electricity; check the GFCI. Debris in the inlet filter starves it, so rinse that. A faucet opened only slightly may not trigger firing, and a quick cold slug between two users is normal. Beyond that, call us: codes that recur, tepid or swinging temperature, mid-shower shutdowns, failed ignition or flame sensing, scaling, leaks at the valves. Repair or replace is decided on the unit, and you see both numbers.',
+        body: 'Rule out the simple causes first. A closed gas valve or a breaker that dropped will stop it, and so will lost power to a gas unit, because its controls and igniter run on electricity, so check the GFCI as well. Debris in the inlet filter starves it, so rinse that. A faucet opened only slightly may not trigger firing, and a quick cold slug between two users is normal. Call us when the trouble goes past those checks, such as codes that recur, tepid or swinging temperature, mid-shower shutdowns, failed ignition or flame sensing, scaling, or leaks at the valves. Repair or replace is decided on the unit, and you see both numbers.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Bethel',
@@ -54,7 +54,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'What maintenance does a tankless water heater need?',
-        a: 'Yearly descaling, so deposits don’t narrow the exchanger’s passages. Your maintenance person can close the isolation valves and wash the little inlet strainer in between. The descale and anything to do with gas parts or venting is our job.',
+        a: 'It needs a yearly descaling, so mineral deposits don’t narrow the passages in the heat exchanger. Between those visits, your maintenance person can close the isolation valves and wash the little inlet strainer, which keeps grit from reaching the unit. The descale itself, and anything that touches gas parts or venting, stays our job.',
       },
     ],
   },

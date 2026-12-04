@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'In Maineville, electric heat outnumbers gas: 52.6% of homes against 44.7%, by Census figures. Many of those electric homes likely run heat pumps with backup strips in the air handler, so a winter call can start outdoors. The village is young, with a median home built in 2004, which puts a lot of original furnaces and air handlers near 20 years old at the same time. We find the failed part, tell you what it is, and price it before we start.',
   emergencyParagraph:
-    'Maineville sees about 100 nights a year at or under 32F, going by NOAA normals for CVG. A house without heat drifts colder overnight, and the people who can least handle that are infants, aging parents and anyone unwell. Long outages can freeze plumbing. We usually fix gas and electric heat the day you call, weekends too.',
+    'Maineville sees about 100 nights a year at or under 32F, going by NOAA normals for CVG, so a house without heat drifts colder through the night. The people who can least handle that are infants, aging parents and anyone unwell, and a long outage can freeze plumbing as well. We usually fix gas and electric heat the day you call, weekends too.',
   commonIntro:
     'Most Maineville homes are owner-occupied houses from the 1980s on, built with either gas or electric heat. These calls come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A good share of no-heat calls end with a few checks. Put the thermostat on heat and give it new batteries. Look at the panel for a flipped breaker; electric air handlers often have two. Confirm the switch on or beside the furnace is on, replace a clogged filter, and press the blower door until it clicks. If warm air comes back, skip the service call. A gas smell is a leave-now situation: no switches, no relighting, and the call to the gas utility happens outside. We’re needed when the house can’t keep up on a cold night or a breaker keeps flipping. We inspect, explain, price, then test.',
+        body: 'A good share of no-heat calls end with a few checks. Put the thermostat on heat and give it new batteries, then look at the panel for a flipped breaker; electric air handlers often have two. Confirm the switch on or beside the furnace is on, replace a clogged filter, and press the blower door until it clicks. If warm air comes back, skip the service call. A gas smell is different and means leaving now: no switches, no relighting, and the call to the gas utility happens outside. We’re needed when the house can’t keep up on a cold night or a breaker keeps flipping, and on those calls we inspect, explain, price, then test.',
       },
       {
         title: 'Repair or Replace Your Furnace in Maineville?',
-        body: 'Decide by the age of the equipment. Something installed with a 2000s house has around 20 winters on it; something put in last fall is barely broken in. Igniters, elements and blower motors get repaired on either. Gas furnaces with a cracked heat exchanger don’t, because exhaust with carbon monoxide can leak into the air you breathe; a sounding CO detector means everyone outside before any phone call. In all-electric Maineville homes, watch the electric bill: a big jump without a cold snap to match usually means backup strips are doing work the heat pump should handle.',
+        body: 'The age of the equipment usually decides between repair and replacement. Something installed with a 2000s house has around 20 winters on it, while something put in last fall is barely broken in, yet igniters, elements and blower motors get repaired on either. A gas furnace with a cracked heat exchanger is the exception, because exhaust with carbon monoxide can leak into the air you breathe; if a CO detector sounds, everyone goes outside before any phone call. In all-electric Maineville homes, watch the electric bill: a big jump without a cold snap to match usually means backup strips are doing work the heat pump should handle.',
       },
     ],
     whyTitle: 'Why Maineville Homeowners Call Us',
@@ -46,11 +46,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Maineville furnace?',
-        a: 'Repair a sound unit with one bad part. Replace a gas furnace with a cracked heat exchanger, or a 20-year-old system that keeps finding new ways to fail. Lots of Maineville equipment went in during the 2000s, so when the call is close, you get the repair price and a replacement price on the same visit.',
+        a: 'Repair a sound unit with one bad part. Replace a gas furnace with a cracked heat exchanger, or a 20-year-old system that keeps finding new ways to fail. Lots of Maineville equipment went in during the 2000s and is now getting close to that age, so when the call is close, you get the repair price and a replacement price on the same visit.',
       },
       {
         q: 'Why is my Maineville furnace blowing cold air?',
-        a: 'Confirm heat mode and a clean filter. Gas furnaces blowing cold usually haven’t lit. Electric and heat pump systems blowing cool tend to have dead backup strips, or an outdoor unit hung up in defrost. Sorting out which one takes meters and a few minutes at the air handler, so that part is our job.',
+        a: 'First confirm the thermostat is in heat mode and the filter is clean. If both check out, the cause depends on the system: gas furnaces blowing cold usually haven’t lit, while electric and heat pump systems blowing cool tend to have dead backup strips, or an outdoor unit hung up in defrost. Sorting out which one takes meters and a few minutes at the air handler, so that part is our job.',
       },
     ],
   },

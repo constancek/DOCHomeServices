@@ -29,7 +29,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Villa Hills',
-        body: 'The main gain in a house from the 1970s or 1980s is room. A new panel takes the newer air conditioner, an electric range, a garage EV charger or a hot tub on the deck without the breakers giving out under load. Fewer trips also mean fewer problems later. Each circuit gets a written label as it’s landed, so the next person at the panel door isn’t guessing. When you sell a house in Villa Hills, the buyer’s inspector takes the cover off, and a tidy, current panel is one line that never makes the report.',
+        body: 'The main gain in a house from the 1970s or 1980s is room. A new panel takes the newer air conditioner, an electric range, a garage EV charger or a hot tub on the deck without the breakers giving out under load, and fewer trips now mean fewer problems later. Each circuit gets a written label as it’s landed, so the next person at the panel door isn’t guessing. That pays off again when you sell a house in Villa Hills, because the buyer’s inspector takes the cover off, and a tidy, current panel is one line that never makes the report.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Villa Hills',
@@ -37,7 +37,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Villa Hills',
-        body: 'Sizing follows what the house actually draws, plus what you’ve got planned, like a heat pump or a charger in the garage, and not the number stamped on the old panel. If more capacity means the meter base or the service drop must be upgraded, that becomes part of the job. The utility owns those and handles the power cut and restore. We take care of the permit and the inspection.',
+        body: 'Sizing follows what the house actually draws, plus what you’ve got planned, like a heat pump or a charger in the garage, and not the number stamped on the old panel. If more capacity means the meter base or the service drop must be upgraded, that becomes part of the job, and the utility, which owns those, handles cutting and restoring the power. Our side covers the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Electrical Panel Replacement',

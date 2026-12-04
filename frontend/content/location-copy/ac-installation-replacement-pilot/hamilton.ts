@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, Census figures show more than a quarter of the housing built in 1939 or earlier and a median of 1956, so central air in the older neighborhoods was retrofitted through old basements, and the condenser often sits in a narrow gap between houses. A few never got ducts, leaving new ductwork or ductless. Close to half the city’s homes are rented, and replacing a rental’s system is the owner’s decision. The price is set before any work, and if a repair is the better answer, we say so.',
+    'In Hamilton, Census figures show more than a quarter of the housing built in 1939 or earlier and a median of 1956, so central air in the older neighborhoods was retrofitted through old basements, and the condenser often sits in a narrow gap between houses. A few houses never got ducts at all, which leaves a choice between new ductwork and ductless. Close to half the city’s homes are rented, and replacing a rental’s system is the owner’s decision. The price is set before any work, and if a repair is the better answer, we say so.',
   emergencyParagraph:
-    'NOAA lists 86F as the July normal high at the Cincinnati airport; hotter days with the air out hit grandparents, newborns and anyone who struggles to breathe first. An odor like hot plastic, or a breaker that pops right back, is a reason to shut it down. A stocked replacement often goes in that day, even on weekends.',
+    'NOAA lists 86F as the July normal high at the Cincinnati airport, and on hotter days with the air out, grandparents, newborns and anyone who struggles to breathe are hit first. An odor like hot plastic, or a breaker that pops right back, is a reason to shut the system down until it is checked. A stocked replacement often goes in that day, even on weekends.',
   commonIntro:
     'From German Village and Dayton Lane to postwar streets and newer subdivisions, these are the signs a new air conditioner is due in Hamilton:',
   localFaqs: [

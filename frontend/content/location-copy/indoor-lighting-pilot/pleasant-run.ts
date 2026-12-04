@@ -31,7 +31,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Pleasant Run',
-        body: 'In Pleasant Run, our lighting plans begin with your routine rather than a catalog. The counter where onions get chopped wants bright, focused light aimed past your shoulders. The family room reads better with two layers, a gentle glow from the ceiling plus softer light grazing a bookshelf or a framed print. Hall and kitchen ceilings take flush recessed lights well. Bathrooms get vanity light at face height, and bedrooms get something calmer. A basement rec room needs light reaching every corner. Before we visit, try a fresh bulb, make sure the wall switch is really on and peek at the breaker panel.',
+        body: 'In Pleasant Run, our lighting plans begin with your routine rather than a catalog. The counter where onions get chopped wants bright, focused light aimed past your shoulders. The family room reads better with two layers, a gentle glow from the ceiling plus softer light grazing a bookshelf or a framed print. Hall and kitchen ceilings take flush recessed lights well. Bathrooms get vanity light at face height, and bedrooms get something calmer. A basement rec room needs light reaching every corner. If a failed light is what has you calling, try a fresh bulb before we visit, make sure the wall switch is really on and peek at the breaker panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Pleasant Run',
@@ -56,7 +56,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'What surprises can older wiring hold in Pleasant Run?',
-        a: 'Most often the trouble hides in the boxes. A ceiling box with no bare copper ground limits which fixtures can mount there, and a switch box with no neutral leaves many smart switches dead. Both can be corrected, ideally before you’ve paid for fixtures.',
+        a: 'Most often the trouble hides in the boxes. A ceiling box with no bare copper ground limits which fixtures can mount there, and a switch box with no neutral leaves many smart switches dead. Both can be corrected, and finding them early means doing it before you’ve paid for fixtures.',
       },
     ],
   },

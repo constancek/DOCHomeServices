@@ -8,7 +8,7 @@ export const montgomery: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you uplight the big trees in a yard in Montgomery?',
-      a: 'Yes, and a mature canopy is where uplighting earns its keep. Heads stand a few paces off the trunk and tilt up into the branches, so the tree glows from the street with nothing pointed at the neighbours. They run low-voltage off a transformer, and the cable is routed clear of major roots.',
+      a: 'Yes, and a mature canopy is where uplighting earns its keep. Heads stand a few paces off the trunk and tilt up into the branches, so the tree glows from the street with nothing pointed at the neighbors. They run low-voltage off a transformer, and the cable is routed clear of major roots.',
     },
     {
       q: 'Can bare corner floodlights on a 1970s house in Montgomery be replaced with something softer?',
@@ -31,7 +31,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Montgomery',
-        body: 'An established lot here needs fixtures from two families. Hardware mounted on the house draws line voltage, covering the front entry, kitchen and garage-side doors and the drive, plus shielded motion heads at the eaves. Gear tucked among the trees and beds hangs off a 12-volt transformer, from canopy uplights and walkway markers to riser lights and soft deck glow. Each fixture must be wet-location rated, because hardware meant for indoors corrodes outside within a season or two. LED lamps go in everywhere. When an existing fixture goes dark, try a new bulb, its switch, the breaker and the photocell before anything else.',
+        body: 'An established lot here needs fixtures from two families. Hardware mounted on the house draws line voltage, covering the front entry, kitchen and garage-side doors and the drive, plus shielded motion heads at the eaves. Gear tucked among the trees and beds hangs off a 12-volt transformer, from canopy uplights and walkway markers to riser lights and soft deck glow. Each fixture must be wet-location rated, because hardware meant for indoors corrodes outside within a season or two. LED lamps go in everywhere. If a fixture you already have goes dark, try a new bulb, its switch, the breaker and the photocell before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Montgomery',
@@ -39,7 +39,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Montgomery',
-        body: 'Cable threaded between roots and fixtures on the house ride out close to 100 freezing nights a year, going by NOAA normals. So runs are outdoor-rated, splices gasketed, circuits GFCI-guarded, and heavy loads get a breaker apiece. Permits go through the city’s Community Development Department, which hires an outside agency for electrical inspection, and we handle that filing as needed. Trenching and switches show on the quote first.',
+        body: 'Cable threaded between roots and fixtures on the house rides out close to 100 freezing nights a year in Montgomery, going by NOAA normals, so every run we lay is outdoor-rated, every splice is gasketed, each circuit is GFCI-guarded and heavy loads get a breaker apiece. Permits go through the city’s Community Development Department, which hires an outside agency for electrical inspection, and we handle that filing as needed. Trenching and switch locations show on the quote before any of the work starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'How long does an outdoor lighting project take in Montgomery?',
-        a: 'Most projects finish within one day, like canopy uplights, a lit front walk and a new entry lantern. A design spanning front, side and back yards, or one needing an extra breaker, runs longer, and our walk-through spells out the timeline.',
+        a: 'Most projects finish within one day, such as canopy uplights, a lit front walk and a new entry lantern. A design spanning front, side and back yards, or one needing an extra breaker, runs longer, and our walk-through spells out that timeline before work begins.',
       },
       {
         q: 'For tree and path lights in Montgomery, is low-voltage or line-voltage the better choice?',

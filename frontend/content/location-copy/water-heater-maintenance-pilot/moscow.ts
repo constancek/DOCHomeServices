@@ -31,20 +31,20 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good candidates: a tank that runs fine yet has never been drained, a house you just closed on with no record of the heater, or crackling that only started this season. Poor candidates: a shell that’s already dripping, because that’s a replacement and flushing does nothing for it; and orange-tinted hot water or an obviously spent unit, where we’ll suggest saving the service fee toward its successor. Between our visits, a handy owner may run off some water from the bottom spigot into a pail. One visit a year is our usual recommendation.',
+        body: 'A service pays off most on a tank that runs fine yet has never been drained, on a heater in a house you just closed on with no record of its care, or on one where crackling only started this season. It helps far less when the shell is already dripping, because that’s a replacement and flushing does nothing for it, or when the hot water runs orange-tinted or the unit is obviously spent, where we’ll suggest saving the service fee toward its successor. One visit a year is our usual recommendation, and between our visits a handy owner may run off some water from the bottom spigot into a pail.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Moscow',
-        body: 'Storage tanks get the drain and anode check described above. Tankless heaters need descaling instead: a cleaning solution is pumped round the heat exchanger, then rinsed, and the little screen on the cold inlet is cleared. Gas units get the burner, flue and fitting looked at; electric units the elements. Swapping to tankless is something to ask about only on replacement day, and we won’t raise it before then.',
+        body: 'Storage tanks get the drain and anode check described above. Tankless heaters have no tank to drain, so they get descaling instead: a cleaning solution is pumped round the heat exchanger, then rinsed, and the little screen on the cold inlet is cleared. On either type, gas units get the burner, flue and fittings looked at, and electric units get their elements checked. Swapping to tankless is something to ask about only on replacement day, and we won’t raise it before then.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Old cellars near the Ohio River are most of our work in Moscow. Licensed, insured, background-checked technicians, a flat price you approve first, and a plain guarantee: if it isn’t right, you don’t pay for it.',
+      'Old cellars near the Ohio River are most of our work in Moscow. The technicians who go down into them are licensed, insured and background-checked, you approve a flat price first, and the guarantee is plain: if it isn’t right, you don’t pay for it.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up run in Moscow?',
-        a: 'One flat figure, given before work begins. It’s shaped by tank versus tankless, electric versus gas, and the route to the heater. Ducking into a low cellar under a house from before 1940 is slower than stepping into a laundry room. Replacement parts are priced individually, and you decide on each.',
+        a: 'You get one flat figure before work begins, and it’s shaped by whether the heater is tank or tankless, electric or gas, and how hard it is to reach. Ducking into a low cellar under a house from before 1940 takes longer than stepping into a laundry room, so the route counts. Any replacement parts are priced individually, and you decide on each one.',
       },
       {
         q: 'How frequently should a water heater get serviced?',

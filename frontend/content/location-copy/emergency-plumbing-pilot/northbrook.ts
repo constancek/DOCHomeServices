@@ -33,11 +33,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Northbrook',
-        body: 'Water heaters are the big one in this corner of Colerain Township. A tank weeping from its seams cannot be patched, so we replace it, tank or tankless, while a stuck relief valve we fix on the spot. In the apartment buildings, one blocked stack sends wastewater up the tub of the bottom unit while the floors above keep draining. A house where the toilet, tub and kitchen sink gurgle together usually has a blockage in the main, which we clear and then scope with a camera if it comes back. A toilet running nonstop gets the same quick response, safety first and the lasting repair after.',
+        body: 'Water heaters are the big one in this corner of Colerain Township. A tank weeping from its seams cannot be patched, so we replace it, tank or tankless, while a stuck relief valve we fix on the spot. Drain trouble comes next. In the apartment buildings, one blocked stack sends wastewater up the tub of the bottom unit while the floors above keep draining. A house where the toilet, tub and kitchen sink gurgle together usually has a blockage in the main, which we clear and then scope with a camera if it comes back. Even a toilet running nonstop gets the same quick response, safety first and the lasting repair after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Northbrook',
-        body: 'Your main shutoff is the first job. Look on the inside of the foundation wall where the service pipe enters, by the meter or near the heater. For a leaking heater, also shut the cold inlet valve on its top and kill its breaker or set its gas control to off. If there is a smell of gas, get out first and ring 911 or the gas utility from the yard. Our dispatcher stays on the line.',
+        body: 'Your main shutoff is the first job, so look for it on the inside of the foundation wall where the service pipe enters, by the meter or near the heater. For a leaking heater, also shut the cold inlet valve on its top and kill its breaker or set its gas control to off. If there is a smell of gas, get out first and ring 911 or the gas utility from the yard. When you call us, our dispatcher stays on the line while you work through these steps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northbrook Call Us for Emergency Plumbing',

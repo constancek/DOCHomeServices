@@ -110,7 +110,7 @@ export default function GarbageDisposalsPage() {
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/disposal-signs.webp)' }} role="img" aria-label="Plumbing under a kitchen sink" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/disposal-signs.webp)' }} role="img" aria-label="Plumbing under a kitchen sink" />
           <div>
             <h2 className="section-title">
               Signs of a Failing Garbage Disposal
@@ -154,7 +154,7 @@ export default function GarbageDisposalsPage() {
               without a second thought.
             </p>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a garbage disposal installation" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a garbage disposal installation" />
         </div>
       </section>
 

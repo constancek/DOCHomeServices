@@ -12,7 +12,7 @@ export const millvale: LocationServiceCopy = {
     },
     {
       q: 'We own a few rental townhomes in Millvale. Can you service them in one visit?',
-      a: 'Yes. We go unit by unit, cleaning coils, clearing drains and testing the electrical parts, and you get a list with any repairs priced separately. Ohio’s ORC 5321.04 (A)(4) requires air conditioning you supply to be kept in good and safe working order. We service air conditioners, not leases.',
+      a: 'Yes. We go unit by unit, cleaning coils, clearing drains and testing the electrical parts, and you get a list with any repairs priced separately. That list lines up with an owner’s duty in Ohio, where ORC 5321.04 (A)(4) requires air conditioning you supply to be kept in good and safe working order. We service air conditioners, not leases.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Millvale',
-        body: 'Around Beekman Street, Census figures show 65% of homes are heated with electricity, so heat pumps are likely in many units. A heat pump cools and heats, so it needs a spring visit and a fall visit, and the reversing valve and defrost controls get checked too. Central air with gas heat only runs in summer and gets one visit. Ductless heads, where a unit has them, get their filters cleaned.',
+        body: 'Around Beekman Street, Census figures show 65% of homes are heated with electricity, so heat pumps are likely in many units. Because a heat pump both cools and heats, it needs a spring visit and a fall visit, with the reversing valve and defrost controls checked as well. Central air with gas heat only runs in summer, so it gets one visit. Where a unit has ductless heads, we clean their filters too.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Millvale Book AC Maintenance With Us',
     whyParagraph:
-      'Most of our work in Millvale is for owners and managers with several townhomes or apartments to keep cool. Licensed and insured technicians, background checks and drug tests on everyone, and a flat price approved before any work.',
+      'Most of our work in Millvale is for owners and managers with several townhomes or apartments to keep cool, so the technicians we send are licensed, insured, background checked and drug tested, and every job runs on a flat price approved before any work.',
     sharedFaqs: [
       {
         q: 'How do you price AC maintenance for rentals in Millvale?',

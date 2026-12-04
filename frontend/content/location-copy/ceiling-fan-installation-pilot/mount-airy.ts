@@ -27,11 +27,11 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mount Airy',
-        body: 'Match the fan to the space it serves. Mid-century bedrooms are often compact, and a smaller sweep keeps the blades proportioned to them. A living room joined to a dining area needs broader blades to reach both ends. Where the ceiling is on the low side, a hugger or flush-mount model is the safer pick. If your only overhead light is the one being replaced, buy a fan with a light kit so the room isn’t left dark. Anything on a patio has to carry a weather rating, and a higher airflow figure on the carton means the fan pushes more air.',
+        body: 'Match the fan to the space it serves. Mid-century bedrooms are often compact, and a smaller sweep keeps the blades proportioned to them, while a living room joined to a dining area needs broader blades to reach both ends. Ceiling height matters too, so where it is on the low side, a hugger or flush-mount model is the safer pick. If your only overhead light is the one being replaced, buy a fan with a light kit so the room isn’t left dark. Anything on a patio has to carry a weather rating, and when comparing cartons, a higher airflow figure means the fan pushes more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Airy',
-        body: 'You can handle a fair bit yourself. Go round with a screwdriver and firm up the blade arms and the mounting plate. Use the clip-on weights from the fan’s balancing kit if it still wobbles. Replace the remote battery, run the pull chain through each setting, and confirm the wall switch is on. Stop there if the box overhead isn’t marked for fan support, if the room needs fresh wiring or a new switch, or if you notice humming, a hot smell or lights that blink while the fan runs. Tenants hand those to management. We install recessed lighting and lighting fixtures as well.',
+        body: 'You can handle a fair bit yourself. Go around with a screwdriver and firm up the blade arms and the mounting plate, and if it still wobbles, use the clip-on weights from the fan’s balancing kit. When the fan won’t respond, replace the remote battery, run the pull chain through each setting, and confirm the wall switch is on. Stop there if the box overhead isn’t marked for fan support, if the room needs fresh wiring or a new switch, or if you notice humming, a hot smell or lights that blink while the fan runs, because those are wiring problems rather than adjustments. Tenants hand those to management. Along with fans, we install recessed lighting and lighting fixtures.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Airy',
@@ -44,7 +44,7 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new ceiling fan cost to install in Mount Airy?',
-        a: 'It’s a flat rate, quoted after we’ve seen the ceiling box. Four things set it, namely a box that already supports a fan or one we must replace, how tall the ceiling is, new wiring or a switch, and an indoor versus outdoor fan. Financing is offered to homeowners who qualify.',
+        a: 'It’s a flat rate, quoted after we’ve seen the ceiling box, because the box decides a lot: one that already supports a fan is a simpler job than one we must replace. Ceiling height, any new wiring or switch, and whether the fan goes indoors or outdoors set the rest of the price. Financing is offered to homeowners who qualify.',
       },
       {
         q: 'Is it safe to hang a fan on a vaulted ceiling in Mount Airy?',

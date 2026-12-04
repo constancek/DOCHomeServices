@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Reading has a lot of postwar brick, with a median build year of 1956 by Census figures, plus older frame houses toward Mill Creek. None of those were built with central air. It went in later, so we often find a condenser pinned between a driveway and a side wall, and ducts that never quite reach the back bedroom. About four in ten homes are rented, which puts many visits on a landlord’s list. The quote comes first, and a system in good shape is left alone.',
+    'Reading has a lot of postwar brick, with a median build year of 1956 by Census figures, plus older frame houses toward Mill Creek. None of those were built with central air, and because it went in later, we often find a condenser pinned between a driveway and a side wall and ducts that never quite reach the back bedroom. About four in ten homes are rented, which puts many visits on a landlord’s list. The quote comes first, and a system in good shape is left alone.',
   commonIntro:
     'Here is what usually prompts a spring call from owners and landlords in Reading.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Reading',
-        body: 'Gas furnaces heat most of Reading, and the central air beside them runs only in summer, so one spring visit covers it. Over a quarter of homes use electric heat, and those are likelier to have a heat pump. Because it heats too, a heat pump earns a second visit each fall, when we test the reversing valve and the defrost board. Ductless heads, where we find them, get washed filters.',
+        body: 'Gas furnaces heat most of Reading, and the central air beside them runs only in summer, so one spring visit covers it. Over a quarter of homes use electric heat, and those are likelier to have a heat pump. Because it heats too, a heat pump earns a second visit each fall, when we test the reversing valve and the defrost board. Ductless heads, where we find them, get their filters washed on the same visits.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Book AC Maintenance With Us',
@@ -44,7 +44,7 @@ export const reading: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What do you charge for a spring AC visit in Reading?',
-        a: 'One flat figure, given before we touch the system. What decides it is the kind of equipment and the trip to reach it; a basement air handler down steep stairs takes more time than one in a garage. A repair we turn up is quoted on its own, for your yes or no.',
+        a: 'You pay one flat figure, given before we touch the system. What decides it is the kind of equipment and the trip to reach it, since a basement air handler down steep stairs takes more time than one in a garage. If the visit turns up a repair, it is quoted on its own, for your yes or no.',
       },
       {
         q: 'When should I schedule air conditioner maintenance?',
@@ -52,7 +52,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'Which AC upkeep can a homeowner handle?',
-        a: 'Quite a bit of the routine part. Change a filter when it turns grey, keep shrubs and leaves a good step away from the condenser, move sofas and boxes off the return grilles, and replace the thermostat batteries. The outdoor unit’s panels, its fins and its copper refrigerant lines stay with us.',
+        a: 'Quite a bit of the routine part. Change a filter when it turns gray, keep shrubs and leaves a good step away from the condenser, move sofas and boxes off the return grilles, and replace the thermostat batteries. The outdoor unit’s panels, its fins and its copper refrigerant lines stay with us, since working on those takes tools and training.',
       },
     ],
   },

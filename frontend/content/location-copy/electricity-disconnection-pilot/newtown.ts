@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'In Newtown, a cut service comes back in a fixed order. An electrician with a license repairs the equipment the homeowner is answerable for, and in most cases an inspector then approves it before the utility will reconnect. Census figures give the village a median build year of 1989, yet roughly one home in five predates 1940. The older ones bring first-generation panels and weak grounding; newer ones tend to go dark after storm damage or a job that missed inspection. Diagnosis and a written price come first.',
+    'In Newtown, a cut service comes back in a fixed order: an electrician with a license repairs the equipment the homeowner is answerable for, and in most cases an inspector then approves it before the utility will reconnect. What failed depends a lot on the house. Census figures give the village a median build year of 1989, yet roughly one home in five predates 1940. The older ones bring first-generation panels and weak grounding; newer ones tend to go dark after storm damage or a job that missed inspection. Whichever it is, diagnosis and a written price come first.',
   emergencyParagraph:
-    'When the meter goes dead, so do the furnace, the air conditioning and the sump pump, which matters on the low streets by the Little Miami. Keep away from a meter box hanging off a wall. For a line down in Newtown, phone 911 before the utility. On most calls an electrician comes out that same day, weekend or not.',
+    'When the meter goes dead, so do the furnace, the air conditioning and the sump pump, which matters on the low streets by the Little Miami. Until help arrives, keep away from a meter box hanging off a wall, and if a line is down in Newtown, phone 911 before the utility. On most calls an electrician comes out that same day, weekend or not.',
   commonIntro:
     'Between the pre-war houses, newer streets and townhouse rows of Newtown, these causes turn up most:',
   localFaqs: [
@@ -41,7 +41,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Newtown',
-        body: 'An older house that sat unoccupied for a stretch, or a rental waiting between tenants, gets a slower going-over before power returns, because the panel or ground may be far out of date. A brief inspection handles some; others turn into a panel replacement, and you’ll hear which once we’ve looked. With labour, permit and inspection unchanged either way, we price a rebuild of the old service next to a correctly sized new one.',
+        body: 'An older house that sat unoccupied for a stretch, or a rental waiting between tenants, gets a slower going-over before power returns, because the panel or ground may be far out of date. Some need only a brief inspection, while others turn into a panel replacement, and you’ll hear which once we’ve looked. Because labor, permit and inspection cost the same either way, we price a rebuild of the old service next to a correctly sized new one so you can compare the two directly.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to put the meter back myself in Newtown?',
-        a: 'No. Whoever fitted that lock owns it, and so does the meter, and Ohio makes interfering with either a criminal matter. The cut also had a cause, and energising the house early would push current into gear the utility has already condemned.',
+        a: 'No. Whoever fitted that lock owns it, and the meter too, and Ohio makes interfering with either a criminal matter. The cut also had a cause, and energizing the house early would push current into gear the utility has already condemned.',
       },
     ],
   },

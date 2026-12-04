@@ -27,20 +27,20 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in the West End',
-        body: 'In the West End, most of what a surge can ruin belongs to the owner, from heat pumps and furnaces to ranges and refrigerators, each with a circuit board. Lightning takes the blame, yet a lot of damage comes from small surges set off by grid switching and big appliances cycling in the building, and those wear boards down until one gives out. A protector at the breaker box sends the excess into the grounding conductor before it spreads to the flats. Heating and cooling units are shielded, connected devices hold up longer, the chance of a spike starting a fire falls, and storms worry owners and tenants less.',
+        body: 'In the West End, most of what a surge can ruin belongs to the owner, from heat pumps and furnaces to ranges and refrigerators, each with a circuit board. Lightning takes the blame, yet a lot of damage comes from small surges set off by grid switching and big appliances cycling in the building, and those wear boards down until one gives out. A protector at the breaker box stops that by sending the excess into the grounding conductor before it spreads to the flats. The payoff shows up in several places: heating and cooling units are shielded, connected devices hold up longer, the chance of a spike starting a fire falls, and storms worry owners and tenants less.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in the West End',
-        body: 'Most tenants in the West End have a TV, a laptop and a router to look after, and a few real surge strips handle that, which is what we’ll tell them. For the owner of a rowhouse or an apartment block, the case for a breaker-box protector is the heat pumps, furnaces and touch-control ranges the owner would otherwise replace, with tenants’ strips kept as the inner layer. Two things deserve a look before anyone buys. In an old rowhouse, flicker or regular trips often trace to a loose splice or a worn box, and we check that first. A strip that once took a hard hit may have quit.',
+        body: 'Most tenants in the West End have a TV, a laptop and a router to look after, and a few real surge strips handle that, which is what we’ll tell them. For the owner of a rowhouse or an apartment block, the case for a breaker-box protector is the heat pumps, furnaces and touch-control ranges the owner would otherwise replace, with tenants’ strips kept as the inner layer. Two things deserve a look before anyone buys. In an old rowhouse, flicker or regular trips often trace to a loose splice or a worn box, so we check that first. The other is the strips already plugged in, because a strip that once took a hard hit may have quit.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in the West End',
-        body: 'Rowhouse breaker boxes in the West End are often cramped, and the protector has to land in an open slot next to the breakers, so we look before we price. The owner chooses whether a full or tired box is replaced first through Electrical Panel Replacement. Mounting follows the maker’s sheet and the electrical code. Inspection Bureau, Inc. (IBI) reviews electrical work for the City of Cincinnati, and we pull that permit and meet the inspector when one applies.',
+        body: 'Rowhouse breaker boxes in the West End are often cramped, and the protector has to land in an open slot next to the breakers, so we look before we price. If the box is full or tired, the owner chooses whether it is replaced first through Electrical Panel Replacement. Mounting follows the maker’s sheet and the electrical code, and because Inspection Bureau, Inc. (IBI) reviews electrical work for the City of Cincinnati, we pull that permit and meet the inspector when one applies.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in the West End Choose Us for Surge Protection',
     whyParagraph:
-      'Owners get licensed electricians who inspect the breaker box before quoting, say plainly what a panel protector won’t cover, and install it to code. Tenants get honest advice on strips. Prices are flat and approved first.',
+      'Owners get licensed electricians who inspect the breaker box before quoting, say plainly what a panel protector won’t cover, and install it to code. Tenants, who can’t change the panel, get honest advice on strips instead. Prices are flat and approved first.',
     sharedFaqs: [
       {
         q: 'How do you price a whole-home surge protector for a building in the West End?',

@@ -12,7 +12,7 @@ export const pleasantRun: LocationServiceCopy = {
     },
     {
       q: 'Will new supply pipe matter when I list my house in Pleasant Run?',
-      a: 'Buyers here are mostly buying a house to live in, and their inspector will open the cabinet under every sink. Fresh PEX or copper throughout reads as one less worry on that report, and it adds property value. Leftover polybutylene tends to end up as a line item in the haggling.',
+      a: 'It does. Buyers here are mostly buying a house to live in, and their inspector will open the cabinet under every sink, so the supply pipe gets a close look. Fresh PEX or copper throughout reads as one less worry on that report and adds property value, while leftover polybutylene tends to end up as a line item that gets used in the haggling.',
     },
   ],
   overrides: {

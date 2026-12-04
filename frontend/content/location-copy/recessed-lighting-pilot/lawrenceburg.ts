@@ -8,7 +8,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Lawrenceburg. Can I have recessed lights installed?',
-      a: 'Opening the ceiling needs the landlord’s go-ahead, and the landlord or property manager arranges the visit. Changing a bulb is still fine for you. Owners with a whole building can have us plan several units together and quote them as one job.',
+      a: 'Opening the ceiling needs the landlord’s go-ahead, and the landlord or property manager arranges the visit, though changing a bulb is still fine for you to do. Owners with a whole building can have us plan several units together and quote them as one job.',
     },
     {
       q: 'Can recessed cans go into an older house near downtown Lawrenceburg?',
@@ -31,11 +31,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Lawrenceburg',
-        body: 'Townhouses and post-2000 homes in Lawrenceburg tend to have fiberglass or cellulose over the top floor, and a can sitting in it needs an IC listing. Shared ceilings in the apartment blocks and townhouse rows can be fire-rated, which means we design around keeping that separation before a saw comes out. Extra cans normally ride a new circuit, or the present one proves it has headroom. In the older houses inside the levee, we inspect the original wiring before splicing into anything. Bare framing is quick; a lived-in room needs careful access. We pull the permit where one is needed.',
+        body: 'Townhouses and post-2000 homes in Lawrenceburg tend to have fiberglass or cellulose over the top floor, and a can sitting in that insulation needs an IC listing. Shared ceilings in the apartment blocks and townhouse rows can be fire-rated, so we design around keeping that separation intact before a saw comes out. Extra cans normally ride a new circuit, unless the present one proves it has headroom. In the older houses inside the levee, we inspect the original wiring before splicing into anything. How long the job runs depends on access: bare framing is quick, while a lived-in room needs careful work around finished surfaces. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Lawrenceburg',
-        body: 'In a newer townhouse kitchen, LED cans run even light down every counter. A bathroom gets a damp-listed trim over the shower. In an older house downtown, a stairway or upstairs hall finally gets lit from end to end. Landlords appreciate how seldom the LEDs need changing, which means fewer service requests from tenants. They draw less power than older bulbs and leave a clean ceiling.',
+        body: 'In a newer townhouse kitchen, LED cans run even light down every counter, and a bathroom gets a damp-listed trim over the shower. In an older house downtown, a stairway or upstairs hall finally gets lit from end to end. The LEDs draw less power than older bulbs, leave a clean ceiling and need changing so seldom that landlords field fewer service requests from tenants.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Recessed Lighting',

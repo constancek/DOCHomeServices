@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'A lot of cut services in Elsmere, in our experience, begin with a clipboard rather than a storm, either an inspection that failed or a circuit put in without a permit. The utility holds off until a licensed electrician puts it right and, in most cases, an inspector agrees. Census figures date the median house to 1970, and about one house in five has gone up since 2000, so we work on worn original equipment and on newer add-ons nobody checked. Our written price comes after the diagnosis.',
   emergencyParagraph:
-    'Cut the service to a house and the furnace, the air conditioner and the sump pump go with it. Keep your distance from a meter box that’s peeled away from the siding. Assume any fallen wire is live and phone 911 and the utility first. In Elsmere, most calls get an electrician the same day, Saturdays and Sundays too.',
+    'Cut the service to a house and the furnace, the air conditioner and the sump pump go with it. While you wait, keep your distance from a meter box that’s peeled away from the siding, and treat any fallen wire as live, phoning 911 and the utility first. In Elsmere, most calls get an electrician the same day, Saturdays and Sundays too.',
   commonIntro:
     'Older streets and newer builds alike in Elsmere tend to lose service for one of these reasons:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Elsmere',
-        body: 'Here, tags usually come from a panel that isn’t safe, no ground at all, open wiring or a job that dodged inspection. Read the tag as an instruction. A patch on the visible part won’t get it lifted, while a licensed fix of the real fault followed by an inspector’s approval will. Any door hanger the utility leaves tends to say why, so put it somewhere safe for us. Never cut a meter lock or reseat a pulled meter. Kentucky counts that as tampering, which is a crime, and on this kind of service it would wake the original fault up.',
+        body: 'Here, tags usually come from a panel that isn’t safe, no ground at all, open wiring or a job that dodged inspection, and the tag should be read as an instruction. A patch on the visible part won’t get it lifted, while a licensed fix of the real fault followed by an inspector’s approval will. Any door hanger the utility leaves tends to say why, so put it somewhere safe for us. However long the wait feels, never cut a meter lock or reseat a pulled meter: Kentucky counts that as tampering, which is a crime, and on this kind of service it would wake the original fault up.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Elsmere',
-        body: 'Some houses here stand empty for months during a sale or between renters. When one has sat dark that long, we’re slower to re-energise it, especially if it’s older and its ground wouldn’t meet current code. A brief inspection settles some. Others end up with a new panel, and we tell you which once we’ve looked. Refitting the existing gear and installing a modern service sized for the house carry identical labour, permit and inspection, so the quote shows both.',
+        body: 'Some houses here stand empty for months during a sale or between renters. When one has sat dark that long, we’re slower to re-energize it, especially if it’s older and its ground wouldn’t meet current code. For some houses a brief inspection settles the question, while others end up with a new panel, and we tell you which once we’ve looked. Refitting the existing gear and installing a modern service sized for the house carry identical labor, permit and inspection, so the quote shows both side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Disconnection Repair',

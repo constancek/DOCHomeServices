@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Deer Park',
-        body: 'Owners around Matson Avenue tend to switch for one of three reasons, gloomy rooms, an electric bill nudged up by lights burning all evening, or one fixture that devours a lamp each season. A diode solves all of them. It emits light from a chip the moment current crosses it, with no glowing filament, so it stays cool to the touch and draws far less power. We walk through each room asking how it gets used, propose fixtures and spacing, sketch the connections, mount and wire them, check brightness after dark and verify code. One dark fixture deserves a known-good bulb and a glance at the breaker first.',
+        body: 'Owners around Matson Avenue tend to switch for one of three reasons, gloomy rooms, an electric bill nudged up by lights burning all evening, or one fixture that devours a lamp each season. A diode solves all of them. It emits light from a chip the moment current crosses it, with no glowing filament, so it stays cool to the touch and draws far less power. If the trouble is just one dark fixture, try a known-good bulb and glance at the breaker first. For a real upgrade, we walk through each room asking how it gets used, propose fixtures and spacing, sketch the connections, mount and wire them, check brightness after dark and verify code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Deer Park',
-        body: 'Filament-era dimmers were sized for a heavy pull, and a row of LEDs barely registers on them, so the lamps strobe or the plate hums. Fitting an LED-rated dimmer cures that in short order. Houses built around 1947 can also turn up cracked switch yokes, brittle fixture leads or a tired run back to the panel, and whatever we open is brought up to today’s code. Cabinet strips need a hidden feed, cans need ceiling wiring, and a basement or kitchen sometimes needs its own circuit. The city sends electrical permits to Inspection Bureau, Inc. (IBI). We file where required and quote that wiring beforehand.',
+        body: 'Filament-era dimmers were sized for a heavy pull, and a row of LEDs barely registers on them, so the lamps strobe or the plate hums. Fitting an LED-rated dimmer cures that in short order. Houses built around 1947 can also turn up cracked switch yokes, brittle fixture leads or a tired run back to the panel, and whatever we open is brought up to today’s code. Cabinet strips need a hidden feed, cans need ceiling wiring, and a basement or kitchen sometimes needs its own circuit. The city sends electrical permits to Inspection Bureau, Inc. (IBI), and we file where required and quote that wiring beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in Deer Park',
@@ -44,7 +44,7 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Deer Park?',
-        a: 'Fixtures themselves are a modest purchase today. What shapes the quote is our time plus whatever wiring the house needs, for instance cans, a cabinet strip, a fresh kitchen circuit or new dimmers. Fixture count, how stubborn the plaster and framing are and the style of LED set the flat figure, which you hear beforehand. Qualifying homeowners may finance.',
+        a: 'Fixtures themselves are a modest purchase today, so most of the quote comes down to our time plus whatever wiring the house needs, for instance cans, a cabinet strip, a fresh kitchen circuit or new dimmers. Fixture count, how stubborn the plaster and framing are and the style of LED then set the flat figure, which you hear beforehand. Qualifying homeowners may finance it.',
       },
       {
         q: 'Why do LED bulbs flicker on the dimmer in my hallway?',

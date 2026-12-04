@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison sits on the Indiana line and has grown fast, so by Census figures the median home dates to 1992 and about four in ten went up after 2000. Pipe that young has few joints for roots, which means our calls here lean toward grease, settled sections that hold water, and debris the Whitewater River pushed into lines when it flooded in August 2026. Nearly one home in five is in a larger apartment building. Your signature on a written price comes before we open anything.',
+    'Harrison sits on the Indiana line and has grown fast, so by Census figures the median home dates to 1992 and about four in ten went up after 2000. Pipe that young has few joints for roots, which means our calls here lean toward grease, settled sections that hold water, and debris the Whitewater River pushed into lines when it flooded in August 2026. Nearly one home in five is in a larger apartment building, and whether the line serves a unit there or a house, your signature on a written price comes before we open anything.',
   emergencyParagraph:
     'Backed-up sewage is a sanitation hazard, so kids and pets stay away from whatever room it reached. Nobody in the house or building should run water, because it all heads for that same spot. While it is still rising, close the shutoff if you can get there dry. Most calls bring a plumber out the same day, weekends counted.',
   commonIntro:
@@ -18,7 +18,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'Will a standard homeowner’s policy pay for a sewer backup in Harrison?',
-      a: 'Often it will not unless a sewer or water backup endorsement was bought with it, and a lot of standard policies leave that out. Pull your policy and look before trouble starts. After a backup, we photograph and write up the cause for your insurer.',
+      a: 'Often it will not, unless a sewer or water backup endorsement was bought with it, and a lot of standard policies leave that out. Pull your policy and look before trouble starts, while there is still time to ask your agent about it. After a backup, we photograph and write up the cause for your insurer, which supports any claim the policy does cover.',
     },
   ],
   overrides: {
@@ -41,7 +41,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Harrison',
-        body: 'A cable spears a hole through a grease plug, or through the muck sitting in a belly, and leaves the cause exactly where it was. The lateral seals up again on its familiar schedule. Homeowners in Harrison who keep paying for that same snaking are buying a diagnosis nobody performed. One trip with the camera shows whether it is fat, a sag or something else, and the fix follows.',
+        body: 'A cable spears a hole through a grease plug, or through the muck sitting in a belly, and leaves the cause exactly where it was, so the lateral seals up again on its familiar schedule. Homeowners in Harrison who keep paying for that same snaking are buying a diagnosis nobody performed. One trip with the camera shows whether it is fat, a sag or something else, and the right fix follows from what the footage shows.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Sewer Backup Repair',

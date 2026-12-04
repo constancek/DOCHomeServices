@@ -14,7 +14,7 @@ export const cleves: LocationServiceCopy = {
     },
     {
       q: 'Is a landlord responsible for a broken mini-split in Cleves?',
-      a: 'If it came with the rental, yes. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the cooling they supply in good and safe working order. Put the problem in writing. We repair mini-splits, not leases, so your landlord or the manager schedules us and okays the price.',
+      a: 'If it came with the rental, yes. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the cooling they supply in good and safe working order, so put the problem in writing to yours. We repair mini-splits, not leases, which means your landlord or the manager schedules us and okays the price.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Is it smarter to fix or replace a mini-split in Cleves?',
-        a: 'Fix it when one part has failed and the rest of the system runs fine. Look for the install date on the condenser’s label. A failed compressor or coil, steady breakdowns, or parts you can’t get anymore are reasons to replace. Either way, we put both prices in front of you.',
+        a: 'Fix it when one part has failed and the rest of the system runs fine, and check the install date on the condenser’s label to see how long it has been running. A failed compressor or coil, steady breakdowns, or parts you can’t get anymore are reasons to replace. Either way, we put both prices in front of you.',
       },
       {
         q: 'What makes a mini-split drip or blow warm air?',

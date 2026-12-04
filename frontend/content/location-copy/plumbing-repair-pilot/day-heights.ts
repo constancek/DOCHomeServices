@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Every home in Day Heights is a single detached house, by Census count, and most are owned by the families living in them. The median house dates to 1969, with about half built in the 1960s and 1970s, so the plumbing repair we do on the hill east of Milford is mostly worn fixtures. Expect two-handle shower valves without balancing, toilets that have outlasted their fill valves and faucets that seep at the base. We figure out what gave way, then you approve one flat price.',
   emergencyParagraph:
-    'Should a toilet supply burst or a tank spill over, water travels through the floor to the room below, and each hour enlarges the mess. Turn off the main. Older relatives slip on it most. Lines in exterior walls are at risk once the nights sink below freezing. Most fixes are done the same day, weekends included.',
+    'Should a toilet supply burst or a tank spill over, water travels through the floor to the room below, and each hour enlarges the mess, so turn off the main first. Then keep older relatives off the wet floor, since they slip on it most. Lines in exterior walls are at risk once the nights sink below freezing, and most fixes are done the same day, weekends included.',
   commonIntro:
     'Fifty-plus years of family life leave their marks on the plumbing in Day Heights, and these are the ones we see.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Day Heights',
-        body: 'Only the kitchen faucet running weak usually means a clogged aerator, so unscrew it and rinse it. The whole house running weak points to a valve or the supply line, which takes more work. A tub that slows again a little after being cleared either has a fouled trap or something deeper. We sort out which, steady the shower that swings and offer maintenance visits that catch tired parts before they fail.',
+        body: 'When only the kitchen faucet runs weak, it usually means a clogged aerator, so unscrew it and rinse it. When the whole house runs weak, the cause points to a valve or the supply line, which takes more work. Drains can be just as tricky, since a tub that slows again a little after being cleared either has a fouled trap or something deeper. We sort out which, steady the shower that swings and offer maintenance visits that catch tired parts before they fail.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Plumbing Repair',

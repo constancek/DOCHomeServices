@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Withamsville AC work splits two ways: heat pumps serving apartments, and condensers outside houses. Census figures show 53.7% of homes are rented and 51.7% heat with electricity, which here usually means one machine cools in summer and heats in winter. Much of the housing dates from the 1940s and 1950s or the 1980s and 1990s, so the equipment is rarely original. Renters go through the owner, who approves the work. Before we touch anything, you see what broke and what fixing it will cost.',
+    'AC work in Withamsville splits two ways: heat pumps serving apartments, and condensers outside houses. Census figures show 53.7% of homes are rented and 51.7% heat with electricity, which here usually means one machine cools in summer and heats in winter. Much of the housing dates from the 1940s and 1950s or the 1980s and 1990s, so the equipment is rarely original. Renters go through the owner, who approves the work, and whoever signs off, you see what broke and what fixing it will cost before we touch anything.',
   emergencyParagraph:
-    'Upper-floor Withamsville apartments get hot fast once cooling stops, and tenants there often wait on an owner’s go-ahead. Cincinnati averages roughly 21 days per year at 90 degrees or warmer, per National Weather Service figures. Heat pumps and central air systems are what we fix here, and most are back up the day we’re called, weekends included.',
+    'Upper-floor apartments in Withamsville get hot fast once cooling stops, and tenants there often wait on an owner’s go-ahead before anyone can come. That wait matters, since Cincinnati averages roughly 21 days per year at 90 degrees or warmer, per National Weather Service figures. Heat pumps and central air systems are what we fix here, and most are back up the day we’re called, weekends included.',
   commonIntro:
     'Withamsville pairs 1980s and 1990s homes with big apartment complexes, and roughly half run on electric heat. What we fix most here:',
   localFaqs: [
     {
       q: 'I rent an apartment in Withamsville. Can I book the AC repair myself?',
-      a: 'Most Withamsville tenants should go through management, since the owner controls the equipment. Before writing to them, check the thermostat mode and reset a tripped breaker. Ohio’s ORC 5321.04 makes landlords keep the appliances they supply in good and safe working order. Leases are outside our lane; air conditioners aren’t.',
+      a: 'Most tenants in Withamsville should go through management, since the owner controls the equipment. Before writing to them, check the thermostat mode and reset a tripped breaker, which sometimes brings the cooling back on its own. If it doesn’t, Ohio’s ORC 5321.04 makes landlords keep the appliances they supply in good and safe working order. Leases are outside our lane; air conditioners aren’t.',
     },
     {
       q: 'Does a Withamsville heat pump fail differently from a regular AC?',
-      a: 'It works harder. A heat pump handles cooling in July and heating in January, so it logs far more hours than a plain condenser, and electric heat is common in Withamsville. Typical faults include a reversing valve that sticks and a defrost board that quits. A cooling-only condenser rests all winter and tends to last longer.',
+      a: 'It works harder. A heat pump handles cooling in July and heating in January, so it logs far more hours than a plain condenser, and electric heat is common in Withamsville. Those extra hours bring faults of their own, such as a reversing valve that sticks or a defrost board that quits. A cooling-only condenser rests all winter and tends to last longer.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A good share of Withamsville problems clear up with no visit. Pull the filter and swap it if it’s gray. The thermostat should read cool with a setpoint under the room temperature, and a heat pump shouldn’t be sitting on emergency heat. One reset of a tripped breaker is fine. Cold air again means you can save the money. Renters, hand it to the landlord here. We’re worth calling once the breaker pops a second time or the condenser hums with a motionless fan. The technician looks over both halves, names the failed part and prices it flat for your okay, then reads the vent temperature afterward.',
+        body: 'A good share of AC problems in Withamsville clear up with no visit. Pull the filter and swap it if it’s gray, then check that the thermostat reads cool with a setpoint under the room temperature and that a heat pump isn’t sitting on emergency heat. One reset of a tripped breaker is fine. If cold air comes back, you can save the money. Renters should hand all of this to the landlord. We’re worth calling once the breaker pops a second time or the condenser hums with a motionless fan, and the technician looks over both halves, names the failed part and prices it flat for your okay, then reads the vent temperature afterward.',
       },
       {
         title: 'Repair or Replace Your AC in Withamsville?',
@@ -42,7 +42,7 @@ export const withamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Withamsville?',
-        a: 'There’s no honest number until the fault is found. Freeing a plugged drain under a closet air handler takes little time; a new compressor for an aging heat pump is serious money. You hear the cause and one flat figure, and work waits for a yes from you or the property owner. Evening and weekend visits are priced the same.',
+        a: 'There’s no honest number until the fault is found, because the range is wide. Freeing a plugged drain under a closet air handler takes little time, while a new compressor for an aging heat pump is serious money. Once we know which it is, you hear the cause and one flat figure, and work waits for a yes from you or the property owner. Evening and weekend visits are priced the same.',
       },
       {
         q: 'Should I repair or replace the AC in my Withamsville home?',

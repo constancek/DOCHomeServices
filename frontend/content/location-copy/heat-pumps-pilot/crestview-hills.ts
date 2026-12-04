@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'More Crestview Hills homes heat with electricity than with gas, so a heat pump here is often the main heat, with electric strips as backup. Census figures put electricity at 58.2% of homes and gas at 40.7%. Most of the housing went up between 1980 and 1999, and about a quarter of it is condos and townhomes, so many heat pumps sit in tight closets and narrow side yards. You hear what broke and what it costs before any work starts.',
+    'More Crestview Hills homes heat with electricity than with gas, with Census figures putting electricity at 58.2% of homes and gas at 40.7%, so a heat pump here is often the main heat, with electric strips as backup. Most of the housing went up between 1980 and 1999, and about a quarter of it is condos and townhomes, which is why many heat pumps sit in tight closets and narrow side yards. Wherever yours is tucked, you hear what broke and what it costs before any work starts.',
   emergencyParagraph:
     'NOAA normals put January lows at CVG, the nearby airport station, around 23F. In an all-electric condo or house, a failed heat pump at that temperature puts young children, older owners and anyone in poor health at risk. We repair heat pumps and electric air handlers, mostly on the day of the call, weekends included.',
   commonIntro:
@@ -10,11 +10,11 @@ export const crestviewHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who issues heat pump permits in Crestview Hills?',
-      a: 'Planning and Development Services of Kenton County issues HVAC permits for Crestview Hills, and Kentucky requires one when a heat pump is replaced. We file it as part of the replacement. When the job is a repair to your existing system, you get a flat price at the visit.',
+      a: 'Planning and Development Services of Kenton County issues HVAC permits for Crestview Hills, and Kentucky requires one when a heat pump is replaced. We file it as part of the replacement, so the paperwork moves along with the install. When the job turns out to be a repair to your existing system rather than a replacement, you get a flat price at the visit.',
     },
     {
       q: 'I own a Crestview Hills condo. Can I call you directly for the heat pump?',
-      a: 'If the heat pump serves only your unit and it belongs to you, yes. Some associations handle shared equipment or set rules about contractors, so check your association documents if the outdoor unit sits on common ground. Either way, start with the thermostat mode and both breakers.',
+      a: 'If the heat pump serves only your unit and it belongs to you, yes. Some associations handle shared equipment or set rules about contractors, so check your association documents if the outdoor unit sits on common ground. While you sort that out, start with the thermostat mode and both breakers, since a wrong setting or one tripped breaker can make a working heat pump look dead.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'The thermostat should read heat; cool, off or emergency heat won’t do. A gray, matted filter gets replaced. Your system runs on two breakers, one outdoors and one at the air handler, and a tripped one can be flipped back once. Snow drifted against the outdoor unit needs clearing. Steam rising off the unit, a thin frost and the fan stopping for a few minutes are defrost, not damage. If heat returns, save your money. We’re needed when the coil stays frozen, the aux heat light stays lit, cooling won’t switch off or the fan scrapes. You approve a price before we repair and retest.',
+        body: 'Start at the thermostat, which should read heat; cool, off or emergency heat won’t do. A gray, matted filter gets replaced. Your system runs on two breakers, one outdoors and one at the air handler, and a tripped one can be flipped back once. Snow drifted against the outdoor unit needs clearing too. Steam rising off the unit, a thin frost and the fan stopping for a few minutes are defrost, not damage, so let that cycle finish. If heat returns after those checks, save your money. We’re needed when the coil stays frozen, the aux heat light stays lit, cooling won’t switch off or the fan scrapes, and you approve a price before we repair and retest.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Crestview Hills?',
@@ -38,11 +38,11 @@ export const crestviewHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Crestview Hills Homeowners Call Us',
     whyParagraph:
-      'Most Crestview Hills homes heat with electricity, so a heat pump failure here usually means running on costly backup strips until it’s fixed. Licensed, drug-tested technicians, a flat-rate price you approve, and no overtime fees.',
+      'Most Crestview Hills homes heat with electricity, so a heat pump failure here usually means running on costly backup strips until it’s fixed. We send licensed, drug-tested technicians who quote a flat-rate price for you to approve, and we charge no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Crestview Hills?',
-        a: 'It comes down to the failed part. A capacitor or contactor in the outdoor unit is quick to replace, while a blower motor in a tight condo closet takes more labor. We give you a flat-rate price after finding the fault, and we don’t start until you say yes.',
+        a: 'It comes down to the failed part. A capacitor or contactor in the outdoor unit is quick to replace, while a blower motor in a tight condo closet takes more labor, and that labor makes up most of the difference. Once we’ve found the fault we give you a flat-rate price, and we don’t start until you say yes.',
       },
       {
         q: 'Should I repair or replace an older Crestview Hills heat pump?',

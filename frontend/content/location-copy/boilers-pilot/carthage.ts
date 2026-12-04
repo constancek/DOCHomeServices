@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Most Carthage boiler calls are hot water or steam systems in houses that have heated with radiators since before the Second World War. Going by Census figures, 68.5% of the neighborhood’s houses predate 1940 and the typical one went up in 1938, when a basement boiler was how a house got warm. Most homes here burn gas. We trace whether it’s air, pressure or a tired pump, then quote a flat price for you to approve first.',
+    'Most boiler calls in Carthage are hot water or steam systems in houses that have heated with radiators since before the Second World War. Going by Census figures, 68.5% of the neighborhood’s houses predate 1940 and the typical one went up in 1938, when a basement boiler was how a house got warm. Most homes here burn gas. When one of those old systems acts up, we trace whether it’s air, pressure or a tired pump, then quote a flat price for you to approve first.',
   emergencyParagraph:
-    'Carthage homes lose heat quickly once a boiler stops, and NOAA normals for CVG put the typical January low around 23F. Babies, older relatives and sick family members feel that first. Radiator piping near outside walls can freeze if the outage drags into a cold snap. Most no-heat calls get our technician the same day, Saturdays and Sundays too.',
+    'Carthage homes lose heat quickly once a boiler stops, and NOAA normals for CVG put the typical January low around 23F, so babies, older relatives and sick family members feel the cold first. If the outage drags into a cold snap, radiator piping near outside walls can freeze as well. Most no-heat calls get our technician the same day, Saturdays and Sundays too.',
   commonIntro:
     'Carthage has a lot of pre-war houses, plus two-families and a few bigger buildings that share one boiler. The calls we get most:',
   localFaqs: [
     {
       q: 'My Carthage landlord controls the heat and the radiators are cold. What are the rules?',
-      a: 'Carthage sits inside Cincinnati city limits. Under the city’s rule, a rental whose heat the landlord controls has to reach 70F indoors whenever it has been under 60F outdoors for a full day. Write to your landlord about it and keep a copy. We repair the boiler for whoever owns it; we fix boilers, not leases.',
+      a: 'Carthage sits inside Cincinnati city limits, so the city’s heat rule applies to you. Under that rule, a rental whose heat the landlord controls has to reach 70F indoors whenever it has been under 60F outdoors for a full day. Write to your landlord about the cold radiators and keep a copy. We repair the boiler for whoever owns it; we fix boilers, not leases.',
     },
     {
       q: 'Can you work on the boiler in my Carthage two-family?',
-      a: 'Yes. Census figures count about 119 two-family buildings in Carthage. Some run one boiler for both units, others have one each. Where one boiler serves both floors, a fault on one side often shows up on the other, so we test the whole system and the owner approves the price.',
+      a: 'Yes. Census figures count about 119 two-family buildings in Carthage, and their heat is set up two ways: some run one boiler for both units, others have one each. Where one boiler serves both floors, a fault on one side often shows up on the other, so we test the whole system before naming a price, and the owner approves it before work begins.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'On hot water radiators, a cool band along the top means air: open the bleed screw with a radiator key and close it when water follows the hiss. Steam radiators have an air vent instead, and one stuck shut leaves that radiator cold. After bleeding, a hot water boiler’s dial may sit low; add water at the fill valve. Make sure the thermostat calls for heat. Book us when the dial keeps sliding, water collects by the boiler, it locks out, or the flame turns yellow. If you smell gas, get out, touch no switches and call the gas company from outside.',
+        body: 'On hot water radiators, a cool band along the top means trapped air, so open the bleed screw with a radiator key and close it when water follows the hiss. Steam radiators have an air vent instead, and one stuck shut leaves that radiator cold. Bleeding lets a little water out, so afterward a hot water boiler’s dial may sit low, and you can top it up at the fill valve. While you’re there, make sure the thermostat is actually calling for heat. Book us when the dial keeps sliding, water collects by the boiler, it locks out, or the flame turns yellow, since those point past anything a radiator key can fix. If you smell gas, get out, touch no switches and call the gas company from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Carthage?',
@@ -38,7 +38,7 @@ export const carthage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Carthage Homeowners and Landlords Call Us',
     whyParagraph:
-      'A little over half of Carthage homes are owner-occupied, and the rest are rentals, many in two-families. Our technicians are licensed, insured, background-checked and drug-tested, and you sign off on the flat-rate price before work begins.',
+      'A little over half of Carthage homes are owner-occupied, and the rest are rentals, many in two-families, so we work with owners and landlords alike. Our technicians are licensed, insured, background-checked and drug-tested, and you sign off on the flat-rate price before work begins.',
     sharedFaqs: [
       {
         q: 'What does a boiler repair cost in Carthage?',
@@ -50,7 +50,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Why are only some radiators cold in my Carthage house?',
-        a: 'Trapped air is most common, so bleed the cold ones and check the pressure. In a steam system, a stuck air vent on the radiator does the same thing. If the same rooms stay cold after that, a stuck valve or a weak pump is next, and that’s our job.',
+        a: 'Trapped air is most common, so bleed the cold radiators first and check the pressure. In a steam system, a stuck air vent on the radiator does the same thing. If the same rooms stay cold after that, a stuck valve or a weak pump is the next suspect, and tracking down which one is our job.',
       },
     ],
   },

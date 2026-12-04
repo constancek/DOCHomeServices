@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Fairfield?',
-        body: 'The report sorts it out. Most of what we find in Fairfield is repair work: a loose termination, a breaker past its life, outlets without GFCI where code now calls for it. When an electric-heat home has a panel that is too small, worn or overheating, we quote a panel replacement. Rewiring is uncommon in houses this age, but if a home has old wiring in most rooms we price it next to spot fixes. You decide, and you don’t have to hire us. Homeowners may pull their own permit for a single-family house; contractors must be city-registered.',
+        body: 'The report sorts it out. Most of what we find in Fairfield is repair work: a loose termination, a breaker past its life, outlets without GFCI where code now calls for it. When an electric-heat home has a panel that is too small, worn or overheating, we quote a panel replacement. Rewiring is uncommon in houses this age, but if a home has old wiring in most rooms we price it next to spot fixes so the two can be compared. You decide, and you don’t have to hire us. Permits follow city rules either way: homeowners may pull their own for a single-family house, and contractors must be city-registered.',
       },
     ],
     whyTitle: 'Why Fairfield Homeowners and Landlords Call Us',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Fairfield?',
-        a: 'A single flat rate, which you hear and approve before we start. A two-bedroom apartment and a four-bedroom house with electric heat price differently, and so does a quick pre-sale report versus a capacity check for a charger. No overtime fees, and financing for any repairs.',
+        a: 'A single flat rate, which you hear and approve before we start. The figure depends on what we are inspecting: a two-bedroom apartment and a four-bedroom house with electric heat price differently, and so does a quick pre-sale report versus a capacity check for a charger. Whatever the size of the job, there are no overtime fees, and if the inspection turns up repairs, financing is available for them.',
       },
       {
         q: 'What does your electrical inspection cover?',
@@ -52,7 +52,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Must I use you for the repairs the report lists?',
-        a: 'No. Any electrician registered with the City of Fairfield can work from your report. If a buyer, lender or insurer asks for a written report, you’ll have one. Want us to handle the list? We price it item by item, and you choose.',
+        a: 'No. Any electrician registered with the City of Fairfield can work from your report, and if a buyer, lender or insurer asks for a written report, you’ll have one to hand them. If you would like us to handle the list, we price it item by item, and you choose which items we take on.',
       },
     ],
   },

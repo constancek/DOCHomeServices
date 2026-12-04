@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'Bridgetown is overwhelmingly owner-occupied, 89.7% by Census figures, and its median house dates from 1962. Gas furnaces and ducted air carry most of those postwar homes, so the mini-split tends to be the afterthought, hung in a finished attic, a garage someone turned into a den, an addition off the kitchen, or a back porch that got walls. Its copper usually drops straight down the siding to a pad. Before a screw comes out, you’ll know the fault and the cost.',
   emergencyParagraph:
-    'Bridgetown has a July normal high of 86F, the National Weather Service reports, and a finished attic under a dead mini-split runs beyond it. Grandparents, infants and anyone sick shouldn’t sleep up there. Water spreading through the ceiling from the head is a reason to shut the breaker. A technician reaches most callers the same day, weekends too.',
+    'Bridgetown has a July normal high of 86F, the National Weather Service reports, and a finished attic under a dead mini-split runs beyond it, so grandparents, infants and anyone sick shouldn’t sleep up there until it’s running again. If water is spreading through the ceiling from the head, shut the breaker to stop it. A technician reaches most callers the same day, weekends too.',
   commonIntro:
     'In Bridgetown, a mini-split usually cools one add-on space in a house that otherwise runs on gas heat and ducted air. These are the calls we take most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A lot of no-cooling calls end at the remote. Its batteries go flat, or somebody pressed the fan icon, which only stirs air, when it should show cool, heat or dry. The double-pole breaker in the panel and the pull-out block in the gray box by the condenser need to be in. Pop the face of the head, slide out the mesh screens, rinse them at the sink, and let them dry before they go back. Rake grass clippings off the condenser. After an outage, give the breaker a rest, then restore it. Icy copper, a drip, a code that won’t quit or a silent outdoor fan is ours.',
+        body: 'A lot of no-cooling calls end at the remote, either because its batteries have gone flat or because somebody pressed the fan icon, which only stirs air, when the display should show cool, heat or dry. If the remote checks out, make sure the double-pole breaker in the panel and the pull-out block in the gray box by the condenser are both in. Dirty filters are the next suspect: pop the face of the head, slide out the mesh screens, rinse them at the sink, and let them dry before they go back. Outside, rake grass clippings off the condenser, and after an outage give the breaker a rest before you restore it. Icy copper, a drip, a code that won’t quit or a silent outdoor fan is ours to sort out.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Bridgetown',

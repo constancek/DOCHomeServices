@@ -52,7 +52,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'How is repiping priced in the Villages of Roll Hill?',
-        a: 'By the size of each unit or building, the fixture count and the material. Phone quotes aren’t something we give. After the survey, management receives an itemized estimate per building and approves it before work starts. Financing is available.',
+        a: 'By the size of each unit or building, the fixture count and the material, which is why phone quotes aren’t something we give. After the survey, management receives an itemized estimate per building and approves it before work starts, and financing is available.',
       },
     ],
   },

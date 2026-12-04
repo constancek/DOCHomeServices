@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Gas service is common in North Bend, so most dead tanks we open here are gas units with a tired thermocouple or a failing control. The village skews newer than people assume: Census figures put the median house at 1991 and 32.6% at 2000 or later, with plenty of townhouses and condos among them. Builder tanks from that boom are wearing out on roughly the same schedule. We test it and price the fault before a part comes off.',
+    'Gas service is common in North Bend, so most dead tanks we open here are gas units with a tired thermocouple or a failing control. The village also skews newer than people assume: Census figures put the median house at 1991 and 32.6% at 2000 or later, with plenty of townhouses and condos among them. That matters because builder tanks from that boom are wearing out on roughly the same schedule. Whatever has failed, we test it and price the fault before a part comes off.',
   emergencyParagraph:
-    'Tank leaking in North Bend: shut its cold inlet valve, then the gas or breaker. Gas in the air: out the door, lights untouched, call the gas company from the street. CO alarm: everybody out. Babies, elderly parents and anyone ill need hot water back soon. Most calls here are seen the same day, weekends included.',
+    'If the tank is leaking in North Bend, shut its cold inlet valve, then turn off the gas or the breaker. If you smell gas, get out the door without touching any lights and call the gas company from the street, and if a CO alarm sounds, everybody leaves the house. Babies, elderly parents and anyone ill need hot water back soon, and most calls here are seen the same day, weekends included.',
   commonIntro:
     'North Bend puts pre-1940 houses near the river and 2000s townhouses up the hill toward Mount Nebo. The calls we get most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northBend: LocationServiceCopy = {
     },
     {
       q: 'I rent a townhouse in North Bend. Can I book you directly?',
-      a: 'Send your landlord a written note first. Under ORC 5321.04 an Ohio landlord keeps supplied appliances safe and working, (A)(4), and provides running water with reasonable hot water, (A)(6). We fix water heaters, not leases, so the owner schedules us and signs off on the price.',
+      a: 'Send your landlord a written note first, because arranging the repair falls to the owner. Under ORC 5321.04 an Ohio landlord keeps supplied appliances safe and working, (A)(4), and provides running water with reasonable hot water, (A)(6). We fix water heaters, not leases, so the owner schedules us and signs off on the price.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in North Bend?',
-        body: 'The tank decides, not the deed. Its sticker shows the install date, and a 2005 townhouse in North Bend may already be on its second heater while a riverside house from the 1930s runs a recent one. Thermocouples, gas controls, relief valves, anode rods and electric elements all count as repairs. When the tank shell itself leaks, replacement is the only answer. You see both quotes together. We pull the permit where one is needed. Tankless comes up only if you ask about it, and financing is available for a replacement.',
+        body: 'The tank decides, not the deed. Its sticker shows the install date, and a 2005 townhouse in North Bend may already be on its second heater while a riverside house from the 1930s runs a recent one. Thermocouples, gas controls, relief valves, anode rods and electric elements all count as repairs, but when the tank shell itself leaks, replacement is the only answer. Either way you see both quotes together, and we pull the permit where one is needed. Tankless comes up only if you ask about it, and financing is available for a replacement.',
       },
     ],
     whyTitle: 'Why North Bend Homeowners Call Us for Water Heater Repair',

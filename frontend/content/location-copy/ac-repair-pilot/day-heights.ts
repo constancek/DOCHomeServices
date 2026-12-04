@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Every Day Heights home is a detached house, and Census figures show 85.1% are lived in by their owners, so you usually make the repair call yourself. The median house dates from 1969, so we often find replacement equipment inside an older shell. More homes here burn fuel oil than in nearby Mount Repose or Mulberry, and in those houses the cooling coil sits on an oil furnace. We find the problem, then quote it before any work happens.',
+    'Every Day Heights home is a detached house, and Census figures show 85.1% are lived in by their owners, so you usually make the repair call yourself. The median house dates from 1969, which means we often find replacement equipment inside an older shell. More homes here burn fuel oil than in nearby Mount Repose or Mulberry, and in those houses the cooling coil sits on an oil furnace, so the furnace cabinet is part of the AC check. Whatever the setup, we find the problem, then quote it before any work happens.',
   emergencyParagraph:
-    'Up on the hill along SR 131, older Day Heights owners and young children feel it first when the cooling stops in a hot spell. National Weather Service records show Cincinnati averaging about 21 days of 90-degree heat a year. Central air and heat pumps are both on our list, and most get fixed the same day, weekends included.',
+    'Up on the hill along SR 131, older Day Heights owners and young children feel it first when the cooling stops in a hot spell, and those spells are not rare: National Weather Service records show Cincinnati averaging about 21 days of 90-degree heat a year. We repair central air and heat pumps alike, and most get fixed the same day, weekends included.',
   commonIntro:
     'Day Heights is all detached houses, most from the 1950s through the 1970s, and more of them burn fuel oil than anywhere else nearby. The jobs that come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'In an older Day Heights house, a clogged filter is the first suspect, so replace yours before anything else. Next, switch the thermostat to cool, a little under the room temperature, then look in the electrical panel for a breaker resting in the middle position. Cold air back means no visit needed. We should come out when the condenser won’t start, the larger copper pipe outside grows frost, or a reset breaker trips within minutes. Your technician checks the condenser and coil and describes the fault in everyday language. You see and approve a fixed price first, and the system gets tested with you once the repair is finished.',
+        body: 'In an older Day Heights house, a clogged filter is the first suspect, so replace yours before anything else. Next, switch the thermostat to cool, a little under the room temperature, then look in the electrical panel for a breaker resting in the middle position. If cold air comes back, no visit is needed. We should come out when the condenser won’t start, the larger copper pipe outside grows frost, or a reset breaker trips within minutes. Your technician checks the condenser and coil and describes the fault in everyday language, then shows you a fixed price to approve before work, and the system gets tested with you once the repair is finished.',
       },
       {
         title: 'Repair or Replace Your AC in Day Heights?',
-        body: 'Go by the outdoor unit’s label, not the year the house was built, because most Day Heights homes have moved on from their first air conditioner. When a reasonably young system loses one part, a contactor perhaps, fix it. When aging equipment loses its compressor or the coil starts leaking for a second time, put the money into new equipment. If oil heats the house and the furnace is old too, plan both jobs together. Where Miami Township needs a zoning certificate, we get it, then file with Clermont County Permit Central. A climbing summer electric bill at an unchanged setting often signals decline.',
+        body: 'Go by the outdoor unit’s label, not the year the house was built, because most Day Heights homes have moved on from their first air conditioner. A summer electric bill that keeps climbing at an unchanged setting often signals decline, and the label tells you how old the unit behind it is. When a reasonably young system loses one part, a contactor perhaps, fix it. When aging equipment loses its compressor or the coil starts leaking for a second time, put the money into new equipment instead. If oil heats the house and the furnace is old too, plan both jobs together. When replacement is the answer, the paperwork is ours: where Miami Township needs a zoning certificate, we get it, then file with Clermont County Permit Central.',
       },
     ],
     whyTitle: 'Why Day Heights Homeowners Call Us',
     whyParagraph:
-      'Day Heights owners stay a long time and often weigh how much more an older system deserves. We give a straight answer. Licensed, insured technicians do the work at a flat price you approve first.',
+      'Day Heights owners stay a long time and often weigh how much more an older system deserves, so we give a straight answer on whether it’s worth repairing. Licensed, insured technicians then do the work at a flat price you approve first.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Day Heights?',
@@ -46,11 +46,11 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an older AC in Day Heights?',
-        a: 'Repair when the equipment has years left and just one part quit. Replace when the compressor is worn or leaks keep coming back. With 51.1% of Day Heights homes built from 1960 to 1979, a lot of owners face this decision now, and we’ll tell you honestly which way yours leans.',
+        a: 'Repair when the equipment has years left and just one part quit. Replace when the compressor is worn or leaks keep coming back. With 51.1% of homes in Day Heights built from 1960 to 1979, a lot of owners face this decision now, and we’ll tell you honestly which way yours leans.',
       },
       {
         q: 'What causes warm air from a Day Heights AC?',
-        a: 'Thermostat setting and breaker come first. After that, walk out to the condenser. No fan movement suggests a failed motor or start part. A turning fan with frost on the copper line often points to low refrigerant, and that needs a licensed technician to find the leak.',
+        a: 'Start with the thermostat setting and the breaker, since either one can leave the system blowing warm air without anything being broken. If both check out, walk out to the condenser and watch it run. A fan that isn’t moving suggests a failed motor or start part. A fan that turns while frost builds on the copper line often points to low refrigerant, and finding that leak takes a licensed technician.',
       },
     ],
   },

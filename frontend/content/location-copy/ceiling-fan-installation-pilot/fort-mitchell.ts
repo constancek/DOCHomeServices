@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, houses range from the Beechwood and Fort Mitchell Heights homes of the 1890s to 1920s to postwar streets and newer apartments, and the Census median for its housing is 1971. In the older ones a fan usually means plaster overhead and a box set there for a light. Renters hold about two homes in five. The box gets opened first and replaced if needed, we say so when a snug mount cures the wobble, and the price is agreed before we unhook the old light.',
+    'In Fort Mitchell, houses range from the Beechwood and Fort Mitchell Heights homes of the 1890s to 1920s to postwar streets and newer apartments, and the Census median for its housing is 1971. In the older ones a fan usually means plaster overhead and a box set there for a light, not for a spinning load. Renters hold about two homes in five. Whatever the house, the box gets opened first and replaced if needed, we say so when a snug mount cures the wobble, and the price is agreed before we unhook the old light.',
   commonIntro:
     'Between the early 1900s houses off Dixie Highway and the newer apartments, these are the fan problems we see most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Fort Mitchell. Can I get a ceiling fan?',
-      a: 'Ask your landlord or manager first. They approve it and book the work, since the building is theirs. We hang fans, not leases. Until then, you can change the remote battery, check the pull chain and flip the direction switch on the housing.',
+      a: 'Ask your landlord or manager first. The building is theirs, so they approve the fan and book the work, and we hang fans, not leases. While you wait on an answer, you can still try the simple fixes on the fan you have: change the remote battery, check the pull chain and flip the direction switch on the housing.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Fort Mitchell',
-        body: 'Owners in Fort Mitchell can clear up most rattles on their own. Go round every blade screw and the bracket, clip the balancing weight from the carton onto each blade in turn, give the remote a new battery, and check whether somebody left the chain or wall switch off. The slider on the housing changes direction for the season. Plaster with a light-only box behind it is our job, though. So is any new cable or switch, any ceiling too tall for a stepladder, and any fan that hums, runs hot or makes lights blink. We can add Recessed Lighting and Lighting Fixture Installation on that visit.',
+        body: 'Owners in Fort Mitchell can clear up most rattles on their own. Go around every blade screw and the bracket, clip the balancing weight from the carton onto each blade in turn, give the remote a new battery, and check whether somebody left the chain or wall switch off. The slider on the housing changes direction for the season. It becomes our job when there is plaster with a light-only box behind it, any new cable or switch, any ceiling too tall for a stepladder, or any fan that hums, runs hot or makes lights blink. We can add Recessed Lighting and Lighting Fixture Installation on that visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Fort Mitchell',
-        body: 'In the older houses of Fort Mitchell, heat gathers up near tall ceilings while drafty old windows cool the floor. Through the winter, run the fan in reverse at its lowest setting. Warm air drifts back down along the walls with no breeze on your skin, cold spots fade, and the furnace has an easier time. Fastened to a box rated for fans, it is safe in any month.',
+        body: 'In the older houses of Fort Mitchell, heat gathers up near tall ceilings while drafty old windows cool the floor. Running the fan in reverse at its lowest setting through the winter evens that out: warm air drifts back down along the walls with no breeze on your skin, cold spots fade, and the furnace has an easier time. As long as it is fastened to a box rated for fans, it is safe to run in any month.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Ceiling Fans',

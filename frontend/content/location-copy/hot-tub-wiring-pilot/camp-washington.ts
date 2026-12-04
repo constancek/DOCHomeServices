@@ -12,7 +12,7 @@ export const campWashington: LocationServiceCopy = {
     },
     {
       q: 'In Camp Washington, can an old double handle a hot tub?',
-      a: 'Usually, after the panel gets some attention. Practically every house in the neighborhood is prewar, and those panels tend to be crowded. We figure out which unit’s panel should feed the yard and price any panel work next to the spa circuit before starting.',
+      a: 'Usually, after the panel gets some attention. Practically every house in the neighborhood is prewar, and those panels tend to be crowded, so a spa circuit rarely drops in without some work first. We figure out which unit’s panel should feed the yard and price any panel work next to the spa circuit before starting.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'How long does a hot tub wiring job take in Camp Washington?',
-        a: 'Most need one day. Older homes here are more likely to need panel work first, which adds time. Yards are compact, so the run out to the tub is generally short. Your quote includes the expected schedule.',
+        a: 'Most need one day. Older homes here are more likely to need panel work first, which adds time, but yards are compact, so the run out to the tub is generally short. Your quote includes the expected schedule, so you know which case yours is before we start.',
       },
       {
         q: 'Will I need a panel upgrade for a hot tub in Camp Washington?',

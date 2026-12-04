@@ -35,11 +35,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Columbia-Tusculum',
-        body: 'Light from one spot always leaves a dark side. We spread fixtures so the car, the back-wall shelves and the bench each get their own. Garages in Columbia-Tusculum get used for bikes, kayaks, tools and a lot of stored household overflow, and the plan follows that. With the floor and the door to the house lit, it’s easier to step around a paddle or a toolbox without tripping. Most of these jobs are finished in a few hours, depending on the fixture count and the wiring needed.',
+        body: 'Light from one spot always leaves a dark side. Garages in Columbia-Tusculum get used for bikes, kayaks, tools and a lot of stored household overflow, and we spread fixtures so the car, the back-wall shelves and the bench each get their own. With the floor and the door to the house lit as well, it’s easier to step around a paddle or a toolbox without tripping. Most of these jobs are finished in a few hours, depending on the fixture count and the wiring needed.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Columbia-Tusculum',
-        body: 'Coming home after dark gets easier with a weatherproof lamp over the garage door and sensor lights that catch you on the drive and the front walk. Where the garage hangs off an overloaded circuit, or one it splits with half the house, we bring in a fresh one and give you its cost up front. Tool outlets ride along on that trip, sparing you a return call and a second permit. Inspection Bureau, Inc. (IBI) reviews electrical permits here.',
+        body: 'Coming home after dark gets easier with a weatherproof lamp over the garage door and sensor lights that catch you on the drive and the front walk. Where the garage hangs off an overloaded circuit, or one it splits with half the house, we bring in a fresh one and give you its cost up front. Tool outlets ride along on that trip, sparing you a return call and a second permit, and Inspection Bureau, Inc. (IBI) reviews the electrical permits for that work here.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Garage Lighting',
@@ -56,7 +56,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures work in an unheated garage?',
-        a: 'Shop-style LEDs carrying a cold rating, which come up bright on a January morning by the Little Miami. Integrated units have nothing to rebulb, so the day one quits, a new fixture replaces it. Run a cloth over the lenses now and then, because a garage collects dust faster than the house.',
+        a: 'Shop-style LEDs carrying a cold rating are the ones to choose, since they come up bright on a January morning by the Little Miami. Integrated units have nothing to rebulb, so the day one quits, a new fixture replaces it. In between, run a cloth over the lenses now and then, because a garage collects dust faster than the house.',
       },
     ],
   },

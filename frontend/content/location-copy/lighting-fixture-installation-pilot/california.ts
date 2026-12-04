@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Remodelled kitchens in California, the city’s southeasternmost neighborhood, often end up with new cabinets under one tired center light, and swapping that light is where plenty of our work begins. Census figures put the typical house at 1968, and almost every home here is detached and owner-lived. Houses of that vintage tend to have a single fixture per room and patches of ungrounded ceiling wiring. A box check and a wiring test come before any quote, and the quote comes before the old light leaves.',
+    'Remodeled kitchens in California, the city’s southeasternmost neighborhood, often end up with new cabinets under one tired center light, and swapping that light is where plenty of our work begins. Census figures put the typical house at 1968, and almost every home here is detached and owner-lived. Houses of that vintage tend to have a single fixture per room and patches of ungrounded ceiling wiring, so a box check and a wiring test come before any quote, and the quote comes before the old light leaves.',
   commonIntro:
     'Owners of the mid-century houses in California often ask us for one of these fixture jobs.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in California',
-        body: 'A 1960s fixture coming down is a chance to see what the builder left up there. If the light has simply gone out, rule out a spent bulb, a flipped switch and a tripped breaker, and swap an incandescent-era dimmer for an LED-rated one if new bulbs flicker. Once the canopy is off, we look at how the box is fastened, how the wire jackets have aged and whether a grounding conductor reaches the box. Code gaps get closed, and the replacement is drawn tight to the ceiling and switched on while you watch.',
+        body: 'If the light has simply gone out, rule out a spent bulb, a flipped switch and a tripped breaker first, and swap an incandescent-era dimmer for an LED-rated one if new bulbs flicker. When a 1960s fixture does come down, it’s a chance to see what the builder left up there: once the canopy is off, we look at how the box is fastened, how the wire jackets have aged and whether a grounding conductor reaches the box. Code gaps get closed, and the replacement is drawn tight to the ceiling and switched on while you watch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in California',
@@ -35,12 +35,12 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in California',
-        body: 'Switching rooms over to LED fixtures means a brighter, more even glow for less current, cooler canopies and ladders that rarely come out for bulbs. After a remodel in California, a kitchen does best with general overhead light plus pendants at the counters. Dining rooms deserve a fixture centered on the table, and living rooms feel right with a ceiling light layered over a couple of lamps.',
+        body: 'Switching rooms over to LED fixtures means a brighter, more even glow for less current, cooler canopies and ladders that rarely come out for bulbs. Once the bulbs are settled, placement does the rest. After a remodel in California, a kitchen does best with general overhead light plus pendants at the counters. Dining rooms deserve a fixture centered on the table, and living rooms feel right with a ceiling light layered over a couple of lamps.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Light Fixtures',
     whyParagraph:
-      'Every job begins with a licensed electrician opening the box, testing for a ground and tracing the circuit. Lights are fastened to boxes suited to them, spliced to code, and billed at the figure you agreed.',
+      'Every job begins with a licensed electrician opening the box, testing for a ground and tracing the circuit, so we know what the new light is connecting to. Lights are then fastened to boxes suited to them, spliced to code, and billed at the figure you agreed.',
     sharedFaqs: [
       {
         q: 'How is the cost of a light fixture installation set in California?',

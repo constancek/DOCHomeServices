@@ -4,13 +4,13 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'Sharonville’s housing is younger than people assume, and that shapes most AC jobs we do there. Census figures put the typical home at 1974, so the cooling usually went in with the house instead of being squeezed into a prewar one. Over a third of homes heat with electricity, which means plenty of heat pumps. Renters hold 42.9% of homes, many of them in large complexes where a manager approves the work. Nothing gets unbolted until you’ve heard the fault and agreed a price.',
   emergencyParagraph:
-    'Heat builds quickly in a top-floor Sharonville apartment, and anyone elderly, pregnant or very young suffers first. Cincinnati averages roughly 21 days at 90 degrees or warmer each year, according to the National Weather Service. Heat pumps and central air are both ours to fix, with a technician out the same day for most calls, Saturday and Sunday included.',
+    'Heat builds quickly in a top-floor apartment in Sharonville, and anyone elderly, pregnant or very young suffers first. It happens often enough to plan for, since Cincinnati averages roughly 21 days at 90 degrees or warmer each year, according to the National Weather Service. Heat pumps and central air are both ours to fix, with a technician out the same day for most calls, Saturday and Sunday included.',
   commonIntro:
     'Sharonville mixes 1970s and 1980s houses with large apartment complexes, and over a third of homes run on electric heat. The calls we see most:',
   localFaqs: [
     {
       q: 'High water reached my Sharonville condenser. Can I run it?',
-      a: 'Not yet. Leave it off at the breaker until the wiring and fan motor have been checked,. The city says about 20% or more of Sharonville properties sit in the FEMA floodplain, much of it along Mill Creek. Before moving or replacing a condenser at a floodplain address, we check with the city first.',
+      a: 'Not yet. Leave it off at the breaker until the wiring and fan motor have been checked, since either can short after sitting in water. Flooding is a known pattern here: the city says about 20% or more of Sharonville properties sit in the FEMA floodplain, much of it along Mill Creek. If the condenser needs moving or replacing at a floodplain address, we check with the city first.',
     },
     {
       q: 'I rent in Sharonville. Who arranges the AC repair?',
@@ -29,11 +29,11 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three quick checks clear up a surprising number of Sharonville calls. Pull the filter and swap it if it’s grey, give the thermostat fresh batteries and set it to cool, and reset a tripped breaker one time only. Cooling restored means no visit needed. A breaker that pops again, or a heat pump puffing lukewarm air in cool mode, means it’s our turn. Tenants in Sharonville complexes ask management before anyone books. On site, the technician looks over the air handler and condenser both, names the broken component, and holds off until you okay a fixed price. Afterward we hold a thermometer at a supply vent to prove the fix.',
+        body: 'Three quick checks clear up a surprising number of calls in Sharonville. Pull the filter and swap it if it’s gray, give the thermostat fresh batteries and set it to cool, and reset a tripped breaker one time only. If cooling comes back, no visit is needed, but a breaker that pops again, or a heat pump puffing lukewarm air in cool mode, means it’s our turn. Tenants in apartment complexes in Sharonville ask management before anyone books. On site, the technician looks over the air handler and condenser both, names the broken component, and holds off until you okay a fixed price. Afterward we hold a thermometer at a supply vent to prove the fix.',
       },
       {
         title: 'Repair or Replace Your AC in Sharonville?',
-        body: 'The equipment label matters more than the house’s age. A Sharonville house from 1974 could easily be on its third condenser by now. Spend money on a system that’s still middle-aged and has a single fault. Once an older compressor fails, or a patched indoor coil leaks again, replacement is usually the better buy, and heat pumps reach that point sooner since they work through winter too. Sharonville’s Department of Community Development issues the HVAC permit for a replacement, and we take care of applying. Meanwhile, watch your Duke Energy Ohio statements: a unit short on charge or with a matted outdoor coil runs longer, and July usage shows it.',
+        body: 'The equipment label matters more than the house’s age, since a house in Sharonville from 1974 could easily be on its third condenser by now. Spend money on a system that’s still middle-aged and has a single fault. Once an older compressor fails, or a patched indoor coil leaks again, replacement is usually the better buy, and heat pumps reach that point sooner since they work through winter too. If you do replace, Sharonville’s Department of Community Development issues the HVAC permit, and we take care of applying. Until then, watch your Duke Energy Ohio statements, because a unit short on charge or with a matted outdoor coil runs longer, and July usage shows it.',
       },
     ],
     whyTitle: 'Why Sharonville Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'Why is my Sharonville AC blowing warm air?',
-        a: 'Look at the thermostat before anything else. Many Sharonville homes heat with electricity, and a heat pump set to heat or emergency heat blows warm air in July. Rule out a clogged filter and a tripped breaker next. Past that, we usually find leaking refrigerant or a seized outdoor fan motor, and we test before quoting.',
+        a: 'Look at the thermostat before anything else. Many homes in Sharonville heat with electricity, and a heat pump set to heat or emergency heat blows warm air in July. Rule out a clogged filter and a tripped breaker next. Past that, we usually find leaking refrigerant or a seized outdoor fan motor, and we test before quoting.',
       },
     ],
   },

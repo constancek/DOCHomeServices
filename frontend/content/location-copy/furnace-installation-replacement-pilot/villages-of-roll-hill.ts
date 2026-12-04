@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'Furnace replacement in the Villages of Roll Hill is mostly a management call: the neighborhood is one hilltop complex of garden apartments and townhomes, and Census figures show 86.4% of homes rented. Built in the 1960s as Fay Apartments and overhauled from 2010 to 2012, it has furnaces of mixed vintage, so we check each one. Gas, electric and some propane appear. With 66% of residents under 18, one dead furnace leaves a lot of kids cold. Managers see the price first, and hear it when a repair will do.',
   emergencyParagraph:
-    'With babies, children, grandparents or sick relatives home, an outage near 23F can’t wait. If you notice gas, clear out without touching switches or the pilot and phone the gas company. A CO alarm means evacuating. A cracked exchanger keeps the furnace off. With the size stocked, most calls get a same-day swap, weekends too, or management gets the plan.',
+    'With babies, children, grandparents or sick relatives home, an outage near 23F can’t wait. If you notice gas, clear out without touching switches or the pilot and phone the gas company, and if a CO alarm sounds, evacuate. When we find a cracked exchanger, the furnace stays off. With the size stocked, most calls get a same-day swap, weekends too, and otherwise management gets the plan.',
   commonIntro:
     'For managers and the few owner-occupants around President Drive, replacement usually comes up through one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in the Villages of Roll Hill, and When a Repair Will Do',
-        body: 'Renovation dates don’t tell us much, so each furnace in the Villages of Roll Hill is judged on its own. If it’s recent and only an inducer motor or a control board failed, management gets a repair quote and the furnace stays. A heat exchanger with a crack can leak carbon monoxide into an apartment where kids sleep, so that unit is locked out until replaced. Units racking up no-heat tickets, waiting on parts nobody makes, or with bedrooms that stay cold through every fix are better replaced too. Booking those before the first freeze beats a January scramble. Both prices go to management.',
+        body: 'Renovation dates don’t tell us much, so each furnace in the Villages of Roll Hill is judged on its own. If it’s recent and only an inducer motor or a control board failed, management gets a repair quote and the furnace stays. A heat exchanger with a crack is a different story, because it can leak carbon monoxide into an apartment where kids sleep, so that unit is locked out until replaced. Units racking up no-heat tickets, waiting on parts nobody makes, or with bedrooms that stay cold through every fix are better replaced too, and booking those before the first freeze beats a January scramble. Whichever way a unit leans, both prices go to management so the decision stays with them.',
       },
       {
         title: 'Choosing the Right New Furnace in the Villages of Roll Hill',
-        body: 'A townhome and a garden apartment lose heat differently, so each gets sized from its own heat loss in a Cincinnati winter, not from the old label. Oversizing makes a furnace short-cycle in a small space and leaves the far bedroom cold. Units on gas get gas, units with no gas line stay electric, and propane stays propane. We check venting, gas piping where present and the duct runs, get the permit where one is needed and haul off the old furnace. A heat pump comes up only if a unit is a good fit. New furnaces also run noticeably quieter.',
+        body: 'A townhome and a garden apartment lose heat differently, so each gets sized from its own heat loss in a Cincinnati winter, not from the old label. Oversizing makes a furnace short-cycle in a small space and leaves the far bedroom cold, while a new furnace of the right size also runs noticeably quieter. Units on gas get gas, units with no gas line stay electric, and propane stays propane, and a heat pump comes up only if a unit is a good fit for one. We check venting, gas piping where present and the duct runs, get the permit where one is needed and haul off the old furnace.',
       },
       {
         title: 'Financing a New Furnace in the Villages of Roll Hill',
@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a furnace replacement in the Villages of Roll Hill?',
-        a: 'Per unit, as a flat price management approves before any work. Gas, electric or propane matters, along with the size each apartment or townhome actually needs, the venting, any duct changes and access to the furnace closet. Financing is available for multi-unit work.',
+        a: 'Per unit, as a flat price management approves before any work. The figure turns on whether the unit runs on gas, electric or propane, the size each apartment or townhome actually needs, the venting, any duct changes and access to the furnace closet. When several units are replaced together, financing is available for that multi-unit work.',
       },
       {
         q: 'Should a furnace in the Villages of Roll Hill be repaired or replaced?',

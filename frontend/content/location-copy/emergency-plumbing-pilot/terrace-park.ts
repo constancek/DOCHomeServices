@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'In Terrace Park, the village tucked between Mariemont, Indian Hill and Milford, an emergency plumbing call almost always comes from a detached, owner-occupied house, because Census figures show nearly every home here fits that description. Around two in three were built before 1960, so original supply pipe and aging drain lines are common. Parts of the village still drain to drywells or septic tanks instead of a public sewer, which changes where a backup starts. We stop the water or the backup first, then you approve one flat price.',
   emergencyParagraph:
-    'Wastewater surfacing where children play, or a supply line tearing open above a finished room, worsens with each hour. Postwar houses here carry outer-wall pipe that cracks in a deep freeze. Smell gas, and the right move is to leave and call the gas utility or 911 outdoors. Most calls bring a plumber that day, weekends included.',
+    'Wastewater surfacing where children play, or a supply line tearing open above a finished room, worsens with each hour. A deep freeze raises the odds of the second, since postwar houses here carry pipe in their outer walls that cracks when it gets cold enough. If you smell gas, the right move is to leave and call the gas utility or 911 outdoors. Most calls bring a plumber that day, weekends included.',
   commonIntro:
     'Older houses on public sewer and others on drywells or septic give the village a slightly different list, and these four come up most in Terrace Park.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Terrace Park',
-        body: 'Shut the main water valve, which in an older house here usually sits where the service line comes through the wall. Turn an old valve gently. Stop running water and flushing toilets if drains are backing up, especially on a septic or drywell system, since every flush adds to the problem. Keep children and pets away from wastewater and move rugs off a wet floor. Our dispatcher can talk you through it.',
+        body: 'Shut the main water valve, which in an older house here usually sits where the service line comes through the wall, and turn an old valve gently. Stop running water and flushing toilets if drains are backing up, especially on a septic or drywell system, since every flush adds to the problem. Keep children and pets away from wastewater and move rugs off a wet floor. If any step is unclear, our dispatcher can talk you through it.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Call Us for Emergency Plumbing',

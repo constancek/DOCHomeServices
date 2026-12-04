@@ -31,11 +31,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Families in Mount Washington see the payoff when someone has asthma or hay fever, when the basement smells of mildew, when a dog sheds, or when dust coats the end tables again by evening. Dry winter air that cracks skin counts too. There’s no payoff in a clogged filter that a fresh one may fix, or in one stuffy room a stand-alone purifier can handle. Mold from an active leak needs the leak mended first. A gas odor or carbon monoxide alarm is an emergency, not an air quality booking. Between visits, change gray filters and run bath exhaust fans.',
+        body: 'Families in Mount Washington see the payoff when someone has asthma or hay fever, when the basement smells of mildew, when a dog sheds, or when dust coats the end tables again by evening, and dry winter air that cracks skin counts too. The payoff fades when the problem is smaller or different. A clogged filter may be fixed by a fresh one, and one stuffy room can be handled by a stand-alone purifier. Mold from an active leak needs the leak mended first, and a gas odor or carbon monoxide alarm is an emergency, not an air quality booking. Between visits, change filters once they turn gray and run the bath exhaust fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Washington',
-        body: 'On the east edge of the city, Mount Washington gets the same muggy Ohio Valley summers and furnace-dried winters as everywhere else. A dehumidifier tied into the return keeps basements and humid stretches in check, and a humidifier on the gas furnace adds moisture back in winter. A ducted purifier or deep media filter cleans air in every duct-fed room, which eases allergies and asthma.',
+        body: 'On the east edge of the city, Mount Washington gets the same muggy Ohio Valley summers and furnace-dried winters as everywhere else, so the equipment has to work both ends of the year. A dehumidifier tied into the return keeps basements and humid stretches in check, and a humidifier on the gas furnace adds moisture back in winter. Alongside either, a ducted purifier or deep media filter cleans air in every duct-fed room, which eases allergies and asthma.',
       },
     ],
     whyTitle: 'Why Residents in Mount Washington Choose Us for Indoor Air Quality',

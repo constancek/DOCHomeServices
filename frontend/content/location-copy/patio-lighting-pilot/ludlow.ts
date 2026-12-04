@@ -31,7 +31,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Ludlow',
-        body: 'A deep porch under a solid roof is the classic setup in Ludlow, and it takes damp-rated fixtures, often a pair of wall lights and one ceiling light. String lights along the porch beam need strain relief so the weight sits on a cable, not on the sockets. A deck out back is open weather, so its step lights, under-rail lights and any recessed deck lights must be wet-rated. An accent light on a front tree or a garden bed can help the porch. If a porch light stops, try the GFCI reset, the switch and the breaker before anything else.',
+        body: 'A deep porch under a solid roof is the classic setup in Ludlow, and even with that roof overhead it takes damp-rated fixtures, often a pair of wall lights and one ceiling light. String lights along the porch beam need strain relief, so their weight hangs on a cable instead of pulling on the sockets. The deck out back is a different case, because it sits in open weather, so its step lights, under-rail lights and any recessed deck lights must be wet-rated. Out front, an accent light on a tree or a garden bed can work alongside the porch fixtures and give the front of the house some depth. If a porch light stops working, try the GFCI reset, the switch and the breaker before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Ludlow',
@@ -39,7 +39,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Ludlow',
-        body: 'A pre-1940 porch almost never came with a receptacle, so we usually feed it a fresh circuit up through the beadboard ceiling or along a soffit, while a run out to the deck can mean peeling back a strip of turf. A switch by the front door can go in on that same trip. Each run gets GFCI protection and sealed weatherproof boxes, because NOAA logs about 100 freezing nights a year here. The price comes before the drill.',
+        body: 'A pre-1940 porch almost never came with a receptacle, so we usually feed it a fresh circuit up through the beadboard ceiling or along a soffit, while a run out to the deck can mean peeling back a strip of turf. A switch by the front door can go in on that same trip. Each run gets GFCI protection and sealed weatherproof boxes, because NOAA logs about 100 freezing nights a year here, and you see the price for all of it before the drill comes out.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Patio Lighting',

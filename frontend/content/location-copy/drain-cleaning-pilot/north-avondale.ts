@@ -33,15 +33,15 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in North Avondale',
-        body: 'Big houses in North Avondale often carry bathrooms on two or three floors, and each tub and basin feeds hair and soap curd into the same stack. Kitchens clog with pan grease, coffee grounds and disposal slurry. Toilets catch on wipes and too much paper. Pull hair off the strainer and work a plunger first. When fixtures on different floors start slowing together, the stoppage sits in the stack or the main that collects it all. Clearing the whole bore, instead of poking a hole, restores the flow, takes the stink out and gives the next clog much less to build on.',
+        body: 'Big houses in North Avondale often carry bathrooms on two or three floors, and each tub and basin feeds hair and soap curd into the same stack. Kitchens clog with pan grease, coffee grounds and disposal slurry, and toilets catch on wipes and too much paper. A single slow fixture is worth a try yourself: pull hair off the strainer and work a plunger first. When fixtures on different floors start slowing together, though, the stoppage sits in the stack or the main that collects it all. Clearing the whole bore, instead of poking a hole, restores the flow, takes the stink out and gives the next clog much less to build on.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in North Avondale',
-        body: 'We size up the problem before choosing a tool. For a line that clogs again and again, or a main that drains slowly, a camera goes through a cleanout to find the cause and its distance. A cable opens one stuck sink. Hydro jetting, high-pressure water spun against the wall, peels grease and scale off aged cast iron and suits mains and repeat blockages. Sometimes the footage shows roots or a sunken joint, and we explain once and clearly that it needs repair. Each drain we worked on gets a flow test, and you get tips and an optional yearly cleaning.',
+        body: 'We size up the problem before choosing a tool. A cable is enough to open one stuck sink, but for a line that clogs again and again, or a main that drains slowly, a camera goes through a cleanout to find the cause and its distance. Hydro jetting, high-pressure water spun against the wall, peels grease and scale off aged cast iron and suits those mains and repeat blockages. Sometimes the footage shows roots or a sunken joint instead, and we explain once and clearly that it needs repair. Each drain we worked on gets a flow test, and you get tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in North Avondale',
-        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale coating old cast-iron drains gives soap and hair a surface to hold. Store chemicals only bore a slim tunnel through the mess, then sit against the iron and corrode it. Leave them on the shelf and start with the strainer and a plunger. Jetting removes the deposit and spares the pipe.',
+        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that scale coating old cast-iron drains gives soap and hair a surface to hold. Store chemicals make things worse, because they only bore a slim tunnel through the mess and then sit against the iron and corrode it. Leave them on the shelf and start with the strainer and a plunger. When that isn’t enough, jetting removes the deposit and spares the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Drain Cleaning',

@@ -33,7 +33,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A Roselawn owner can sort out a few causes alone. Set the thermostat to heat. Swap a dusty filter. Flip back a tripped breaker, outside unit or furnace and air handler. Pull snow and leaves off the outside cabinet. Defrost means some steam, a light frost and the fan resting a few minutes. Warm air back means no call. Tenants should tell the manager about a cold unit and leave the panels shut. A coil that stays frozen, a system stuck cooling or a fan that won’t turn is ours to diagnose, explain, price and fix.',
+        body: 'In Roselawn, an owner can sort out a few causes alone. Set the thermostat to heat, swap a dusty filter, and flip back a tripped breaker for the outside unit or for the furnace and air handler. Pull snow and leaves off the outside cabinet. During defrost you’ll see some steam and a light frost, and the fan rests a few minutes. Warm air back means no call. Tenants should tell the manager about a cold unit and leave the panels shut. A coil that stays frozen, a system stuck cooling or a fan that won’t turn is ours to diagnose, explain, price and fix.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Roselawn?',
@@ -42,7 +42,7 @@ export const roselawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Roselawn Homeowners and Landlords Call Us',
     whyParagraph:
-      'In Roselawn we answer to owners, managers and tenants, and we keep the price approval with whoever pays. Licensed, drug-tested technicians, no overtime fees, and we make it right or you don’t pay.',
+      'We answer to owners, managers and tenants in Roselawn, and the price approval stays with whoever pays. Technicians are licensed and drug-tested, there are no overtime fees, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Roselawn?',

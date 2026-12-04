@@ -31,11 +31,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Turpin Hills',
-        body: 'Large decks host cooking, dining and lounging, so each zone earns its own light. Grill and table receive bright, practical fixtures, the lounge corner gets something mellower, and stairs, rails and edges get enough to walk safely. We start by learning how your household uses the deck, then suggest fixtures and positions, wire outdoor-rated hardware to code and judge brightness with you after dark. A handful of path lights down the slope can link deck and yard. Most patio installs are done in a single day.',
+        body: 'Large decks host cooking, dining and lounging, so each zone earns its own light. Grill and table receive bright, practical fixtures, the lounge corner gets something mellower, and stairs, rails and edges get enough to walk safely. Where the yard falls away below, a handful of path lights down the slope can link deck and yard. We start by learning how your household uses the deck, then suggest fixtures and positions, wire outdoor-rated hardware to code and judge brightness with you after dark. Most patio installs are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Turpin Hills',
-        body: 'When neither the deck nor the patio below has an outlet, new wiring travels through a soffit, along the joists or beneath some turf, and that cost reaches you first. Lights can share a switch beside the slider. GFCI protects each circuit, splices are sealed in weatherproof boxes, and electrical permits here go through Inspection Bureau, Inc. (IBI). We pull the permit where one is needed.',
+        body: 'When neither the deck nor the patio below has an outlet, new wiring travels through a soffit, along the joists or beneath some turf, and you see that cost first. The lights can then share a switch beside the slider. GFCI protects each circuit and splices are sealed in weatherproof boxes, and because electrical permits here go through Inspection Bureau, Inc. (IBI), we pull the permit there where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Patio Lighting',
@@ -48,11 +48,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'How long does a patio lighting install take in Turpin Hills?',
-        a: 'Most patio installs are done in a single day. Fresh wiring is the untidy bit, if it’s needed, maybe a soffit panel off, a ribbon of lawn lifted or the ceiling of a covered patio opened. You hear about that up front. Adding fixtures to a live outdoor circuit makes little fuss.',
+        a: 'Most patio installs are done in a single day. If fresh wiring is needed, that is the untidy bit, maybe a soffit panel off, a ribbon of lawn lifted or the ceiling of a covered patio opened, and you hear about it up front. Adding fixtures to a live outdoor circuit, by contrast, makes little fuss.',
       },
       {
         q: 'How do you keep deck and patio lights safe in Turpin Hills?',
-        a: 'GFCI kills an outdoor circuit the instant moisture lets current go astray. Open-air fixtures carry wet ratings, and those under the deck carry damp ratings. NOAA tallies roughly 100 nights a year at or below freezing, so each connection lives in a weatherproof box and tape never substitutes.',
+        a: 'GFCI protection comes first, since it kills an outdoor circuit the instant moisture lets current go astray. The fixtures are rated for where they sit, with open-air ones carrying wet ratings and those under the deck carrying damp ratings. Cold is the last threat, since NOAA tallies roughly 100 nights a year at or below freezing, so each connection lives in a weatherproof box, and tape never substitutes for one.',
       },
     ],
   },

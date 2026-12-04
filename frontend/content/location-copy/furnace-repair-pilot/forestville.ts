@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'In Forestville we see gas and electric heat in close to equal measure. Census figures put electric heat in 38.2% of homes, so a good share of our calls are electric furnaces and heat pumps rather than burners. Most houses here went up in the 1980s and 1990s, so the furnace is often the second one the house has had, and the date on its label matters more than the house. There are plenty of apartments off Beechmont too. We find what failed and quote it before we start.',
+    'In Forestville we see gas and electric heat in close to equal measure. Census figures put electric heat in 38.2% of homes, so a good share of our calls are electric furnaces and heat pumps rather than burners. Most houses here went up in the 1980s and 1990s, so the furnace is often the second one the house has had, and the date on its label matters more than the house. Plenty of apartments off Beechmont call on us too, and whether it is a unit or a house, we find what failed and quote it before we start.',
   emergencyParagraph:
     'A furnace outage gets serious fast for an infant, an aging parent or someone still recovering from being sick. NOAA normals for CVG put a typical January low near 23F, cold enough to freeze pipes in an unheated house. In Forestville we fix gas furnaces, electric furnaces and heat pumps, usually the day you call, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Start small. The thermostat has to show heat, and its batteries must still work. Flip on the switch on or beside the furnace and reset the breaker if it tripped. Pull the filter and replace it if it’s gray. Then press the furnace door home, since a panel left loose keeps many furnaces from running. If one of those brings warmth back, no technician is needed. A gas smell means walking out without touching a switch and calling the gas company from the yard. If the carbon monoxide alarm is sounding, get everybody out before anything else. Past that, we inspect, explain what failed and price it for your approval.',
+        body: 'Start small. The thermostat has to show heat, and its batteries must still work. Next, flip on the switch on or beside the furnace and reset the breaker if it tripped. Pull the filter and replace it if it’s gray, then press the furnace door home, since a panel left loose keeps many furnaces from running. If one of those brings warmth back, no technician is needed. Two situations skip the checklist entirely: a gas smell means walking out without touching a switch and calling the gas company from the yard, and a sounding carbon monoxide alarm means getting everybody out before anything else. Past that, we inspect, explain what failed and price it for your approval.',
       },
       {
         title: 'Repair or Replace Your Furnace in Forestville?',
-        body: 'Trust the furnace label over the house’s age. A 1988 Forestville home may hold a furnace put in six winters ago, and a bad igniter, inducer or blower on it is a sensible fix, as is a burned element on an electric furnace. The cracked heat exchanger is the exception. Carbon monoxide can slip through that crack, so the furnace stays shut down while we talk through a replacement, permit included. Heat pump owners should watch the Duke Energy bill: a jump during a mild month often means the backup strips are heating the whole house.',
+        body: 'Trust the furnace label over the house’s age. A home in Forestville built in 1988 may hold a furnace put in six winters ago, and a bad igniter, inducer or blower on it is a sensible fix, as is a burned element on an electric furnace. The cracked heat exchanger is the exception, because carbon monoxide can slip through that crack, so the furnace stays shut down while we talk through a replacement, permit included. Heat pump owners have a different warning sign in the Duke Energy bill: a jump during a mild month often means the backup strips are heating the whole house.',
       },
     ],
     whyTitle: 'Why Forestville Homeowners Call Us for Furnace Repair',
@@ -42,7 +42,7 @@ export const forestville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Forestville?',
-        a: 'Not until the fault turns up. A flame sensor cleaning is a brief stop, while a dead blower motor or heat pump compressor is real work. Our technician tests the system and offers one flat price you can take or turn down. Nights and weekends are billed the same as weekdays.',
+        a: 'We can’t name a price until the fault turns up, because the range is wide: a flame sensor cleaning is a brief stop, while a dead blower motor or heat pump compressor is real work. Our technician tests the system and offers one flat price you can take or turn down, and nights and weekends are billed the same as weekdays.',
       },
       {
         q: 'Should I repair or replace my Forestville furnace?',

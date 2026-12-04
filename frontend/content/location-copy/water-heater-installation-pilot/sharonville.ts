@@ -4,7 +4,7 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'Sharonville splits roughly between owned houses and rented units, and installs follow suit. Census figures show 42.9% of homes are rented and about three in ten units sit in buildings of five or more, where each apartment usually keeps its own tank in a closet. The houses mostly date from the 1960s through the 1990s, so the heater tends to be in a basement or garage with clear access. When a thermocouple or element is the only failure, we fix that and skip the tank. Owners approve the figure beforehand.',
   emergencyParagraph:
-    'Water escaping from a tank, especially upstairs: close its cold inlet, then the gas or breaker. Gas smell: everyone outdoors, no switches, no attempt at the pilot, and the gas company called once you’re out. Carbon monoxide alarm: get out before anything else. Babies, older relatives and the sick go short first. Same-day replacement on most calls, weekends included.',
+    'If water is escaping from a tank, especially upstairs, close its cold inlet, then the gas or breaker. If you smell gas, get everyone outdoors, touch no switches, make no attempt at the pilot, and call the gas company once you’re out. If the carbon monoxide alarm goes off, get out before anything else. Babies, older relatives and the sick go short first when the hot water stops, so most calls get a same-day replacement, weekends included.',
   commonIntro:
     'Sharonville work runs from apartment closets in big complexes to basements in 1970s houses. These signs usually end in a replacement:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Sharonville',
-        body: 'Quicker reheat keeps the second shower in a two-bedroom apartment from turning cold, and output stays level instead of drifting. Each job brings a new cold shutoff, a new temperature and pressure valve and new connectors, while gas units have their flue traced and tested. In stacked buildings, a sound tank in a proper drain pan keeps leaks off the ceiling of the unit below, sparing owners a second repair bill. For houses near Mill Creek, it’s also the moment to lift the heater off the floor. Capacity fits whoever lives there now.',
+        body: 'A new heater brings quicker reheat, which keeps the second shower in a two-bedroom apartment from turning cold, and output stays level instead of drifting. Each job brings a new cold shutoff, a new temperature and pressure valve and new connectors, while gas units have their flue traced and tested. In stacked buildings, a sound tank in a proper drain pan keeps leaks off the ceiling of the unit below, sparing owners a second repair bill. For houses near Mill Creek, the install is also the moment to lift the heater off the floor. Through all of it, capacity is sized to whoever lives there now.',
       },
       {
         title: 'Choosing the Right New Water Heater in Sharonville',
-        body: 'Capacity depends on occupants and the bathrooms they share. A studio tenant and a family of four can live a few blocks apart and need very different heaters. Stay with the fuel already installed: over a third of homes here heat with electricity, so lots of units swap electric for electric, and gas stays gas. Our technician looks at flue, gas piping or wiring before quoting, pulls the permit where one is needed and carts the old tank off. Tankless suits a few homes, and we’ll tell you if yours is one.',
+        body: 'Capacity depends on occupants and the bathrooms they share, so a studio tenant and a family of four can live a few blocks apart and need very different heaters. Stay with the fuel already installed: over a third of homes here heat with electricity, so lots of units swap electric for electric, and gas stays gas. Our technician looks at flue, gas piping or wiring before quoting, pulls the permit where one is needed and carts the old tank off. Tankless suits a few homes, and we’ll tell you if yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Sharonville',
@@ -42,11 +42,11 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Water Heater Installation',
     whyParagraph:
-      'Closet tanks in large complexes and basement heaters in floodplain houses are both routine for us here. Licensed, background-checked technicians, a flat figure owners approve first, and no overtime charge on Saturday or Sunday.',
+      'Closet tanks in large complexes and basement heaters in floodplain houses are both routine for us here. Our technicians are licensed and background-checked, owners approve a flat figure first, and Saturday or Sunday work carries no overtime charge.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Sharonville?',
-        a: 'Tank style, fuel, vent work and access decide it. Dropping an electric unit into a ground-floor closet is quicker than carrying a gas tank down to a basement that needs fresh flue pipe. Each unit is quoted separately at a flat rate, and the owner signs off first.',
+        a: 'The price depends on the tank style, the fuel, the vent work and how easy the spot is to reach. Dropping an electric unit into a ground-floor closet is quicker than carrying a gas tank down to a basement that needs fresh flue pipe, and the quote reflects that difference in labor. Each unit is quoted separately at a flat rate, and the owner signs off on that figure first.',
       },
       {
         q: 'Repair or replace the water heater in my apartment or house in Sharonville?',

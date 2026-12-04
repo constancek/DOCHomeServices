@@ -36,7 +36,7 @@ export const williamsburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Williamsburg Homeowners and Landlords Call Us',
     whyParagraph:
-      'With nearly four in ten Williamsburg homes rented, we write reports for owners and landlords alike. A family business since 1993, we send licensed and insured technicians who have passed background checks and drug tests.',
+      'With nearly four in ten Williamsburg homes rented, we write reports for owners and landlords alike, since either one may be the person ordering the inspection. A family business since 1993, we send licensed and insured technicians who have passed background checks and drug tests, so whoever lets us in knows who is walking through.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Williamsburg?',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'What’s included in your inspection?',
-        a: 'Panel first: each breaker or fuse and how it’s wired. Then grounding and bonding, outlets with their GFCI and AFCI protection, exposed wiring in the basement, attic and garage, and whether the smoke alarms are powered. In the older village houses we also hunt for fuses and cloth-covered runs.',
+        a: 'We start at the panel, checking each breaker or fuse and how it’s wired. Then we move on to grounding and bonding, outlets with their GFCI and AFCI protection, exposed wiring in the basement, attic and garage, and whether the smoke alarms are powered. In the older village houses we also hunt for fuses and cloth-covered runs.',
       },
       {
         q: 'Do I need to hire you to make the repairs?',

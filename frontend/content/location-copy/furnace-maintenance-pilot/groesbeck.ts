@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'In Groesbeck, the tune-up depends on the house. Detached houses from the 1950s through the 1970s are the bulk of it, with a median of 1970 in Census figures, and their furnaces sit in basements on a second or third unit. Landlords book for the apartment buildings, which hold 23.1% of homes. Houses built since 2000, 16.3% of the stock, need little beyond a clean blower, a fresh filter and proven safety switches. Price first; if the furnace needs nothing, we’ll say so.',
+    'In Groesbeck, the tune-up depends on the house. Detached houses from the 1950s through the 1970s are the bulk of it, with a median of 1970 in Census figures, and their furnaces sit in basements on a second or third unit. The apartment buildings, which hold 23.1% of homes, are booked by their landlords. Houses built since 2000, 16.3% of the stock, need little beyond a clean blower, a fresh filter and proven safety switches. Whatever the house, you get the price first, and if the furnace needs nothing, we’ll say so.',
   commonIntro:
     'Across houses, apartments and mobile homes in Groesbeck, these usually prompt a fall booking:',
   localFaqs: [
     {
       q: 'Do you do furnace maintenance on mobile homes in Groesbeck?',
-      a: 'Yes. The furnace in a mobile home typically lives in a narrow closet and vents straight up through the roof, so the filter, blower, burner and controls get the usual work and the roof vent gets special attention. Tight access is built into the flat price we quote before we start.',
+      a: 'Yes. The furnace in a mobile home typically lives in a narrow closet and vents straight up through the roof, so the filter, blower, burner and controls get the usual work and the roof vent gets special attention. Working in that tight space takes longer, and the access is built into the flat price we quote before we start.',
     },
     {
       q: 'I own several rentals in Groesbeck. Can you service their furnaces on the same day?',
@@ -27,11 +27,11 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Groesbeck',
-        body: 'In Groesbeck, a house, an apartment and a mobile home all get the same visit; only the access changes. The filter comes out and a dirty one is replaced. We brush down the blower wheel, check the motor’s bearings and draw, and run the thermostat through a call for heat. Next the wiring, then each safety device: high-limit, pressure switch, flame sensor. Burners, igniter and flame are watched, the heat exchanger is looked over for cracks, and the vent is traced; in a mobile home that roof vent matters most. A complete cycle finishes. Repairs wait for a price and your yes.',
+        body: 'In Groesbeck, a house, an apartment and a mobile home all get the same visit; only the access changes. The filter comes out and a dirty one is replaced. We brush down the blower wheel, check the motor’s bearings and draw, and run the thermostat through a call for heat. The wiring comes next, followed by each safety device in turn: high-limit, pressure switch and flame sensor. We watch the burners, igniter and flame, look the heat exchanger over for cracks and trace the vent, which matters most on a mobile home with its roof vent. A complete heating cycle finishes the visit, and any repair waits for a price and your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it in Groesbeck if the furnace has no service history anyone can find, if you just took over a house or rental, if a scorched smell keeps returning a week into heating season, or if squealing or short cycling has started. Owners of several rentals save the most by doing them all on one trip. Leave it for next year if the furnace had service within the past twelve months and runs normally. No heat means Furnace Repair. If we’ve already found a cracked heat exchanger, save the money for its replacement. Heat pumps and boilers have separate services.',
+        body: 'Book it in Groesbeck if the furnace has no service history anyone can find, if you just took over a house or rental, if a scorched smell keeps returning a week into heating season, or if squealing or short cycling has started. Owners of several rentals save the most by doing them all on one trip. Leave it for next year if the furnace had service within the past twelve months and runs normally. No heat at all calls for Furnace Repair instead, and if we’ve already found a cracked heat exchanger, save the money for its replacement. Heat pumps and boilers have their own separate services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Groesbeck',
@@ -48,11 +48,11 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'When should I schedule furnace maintenance?',
-        a: 'Every year, ideally in September or early October. The National Weather Service puts the area’s normal first freeze near October 25, and a furnace checked before then has its problems found while the weather is still mild.',
+        a: 'Every year, ideally in September or early October. The National Weather Service puts the area’s normal first freeze near October 25, so a furnace checked before then has its problems found while the weather is still mild and nobody is waiting on heat.',
       },
       {
         q: 'What furnace care can I handle myself?',
-        a: 'Filters, when they look dirty. Registers and the return grille, kept open. Thermostat batteries, when the screen dims. A furnace closet or basement corner, kept free of storage. Anything behind the burner panel, including the gas valve, is for a technician.',
+        a: 'Change filters when they look dirty, keep the registers and the return grille open, and replace thermostat batteries when the screen dims. The furnace closet or basement corner should stay free of storage. Anything behind the burner panel, including the gas valve, is for a technician.',
       },
     ],
   },

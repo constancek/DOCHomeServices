@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'In Indian Hill, the pipe most likely to fail depends on which decade built the house, and every decade is represented. Census figures put the median home at 1974, yet about a third went up before 1960, back when galvanized steel carried the water supply, and that steel is now rusting shut. Nearly every home is a detached house occupied by its owner, so the decisions sit with you alone. We locate the weak section and set a written flat rate before any wall or floor gets opened.',
   emergencyParagraph:
-    'Water from a burst line in a spare room nobody visits often can run unnoticed until someone closes the main. Mold that follows is hardest on family members with asthma. With January lows around 23°F, a pipe in an outside wall can freeze solid. Most burst pipes in Indian Hill get a plumber that same day, weekends included.',
+    'Water from a burst line in a spare room nobody visits often can run unnoticed until someone closes the main, and the mold that follows is hardest on family members with asthma. Those bursts usually start with cold, since with January lows around 23°F a pipe in an outside wall can freeze solid. Most burst pipes in Indian Hill get a plumber that same day, weekends included.',
   commonIntro:
     'From pre-1960 houses to recent builds across Indian Hill, these are the warning signs owners mention most.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         q: 'How long should the pipes last in an older house in Indian Hill?',
-        a: 'Copper often lasts 50 to 80 years, while drain lines of cast iron commonly reach 50 to 75 years and clay 50 to 60 years, galvanized steel falls well short, and PVC can outlast them all. Original plumbing in a house built before 1960 is near or past those spans.',
+        a: 'Copper often lasts 50 to 80 years. Drain lines of cast iron commonly reach 50 to 75 years and clay 50 to 60 years, while galvanized steel falls well short and PVC can outlast them all. Set against those spans, original plumbing in a house built before 1960 is near or past its age, so knowing which of those materials your house has tells you how much time is left.',
       },
     ],
   },

@@ -31,16 +31,16 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'The visit pays for itself on a working heater that has never been rinsed, in a house bought without any paperwork on it, or when crackling has just started. Landlords with closet units in Monfort Heights get the most out of a yearly round, since one trip shows which tanks are close to quitting. It’s money thrown away on a tank seeping from its shell; that one needs replacing. Rust in the hot water, or a heater nearly worn out, gets the same answer: hold on to the cash for the new one. A handy owner can bleed a few gallons from the spigot between visits.',
+        body: 'The visit pays for itself on a working heater that has never been rinsed, in a house bought without any paperwork on it, or when crackling has just started. Landlords with closet units in Monfort Heights get the most out of a yearly round, since one trip shows which tanks are close to quitting. It’s money thrown away on a tank seeping from its shell, because that one needs replacing. Rust in the hot water, or a heater nearly worn out, gets the same answer: hold on to the cash for the new one. On a healthy tank, a handy owner can bleed a few gallons from the spigot between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Monfort Heights',
-        body: 'Tanks get rinsed and the anode pulled. Tankless heaters get descaled, a cleaning solution pumped through the heat exchanger, with the inlet screen cleaned after. Gas service is common in Monfort Heights, though a good share of homes heat with electricity, so the tech comes prepared to meter elements as readily as to check a burner. Tankless might come up when a tank retires; we won’t press it.',
+        body: 'Tanks get rinsed and the anode pulled, while tankless heaters get descaled, with a cleaning solution pumped through the heat exchanger and the inlet screen cleaned after. Gas service is common in Monfort Heights, though a good share of homes heat with electricity, so the tech comes prepared to meter elements as readily as to check a burner. When a tank finally retires, tankless might come up as an option, but we won’t press it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Monfort Heights Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Our water heater calls in Monfort Heights range from pre-war basements to apartment closets to garages on newer streets. Licensed and insured techs, background-checked and drug-tested, and a fixed price you approve first.',
+      'Our water heater calls in Monfort Heights range from pre-war basements to apartment closets to garages on newer streets. The techs we send are licensed and insured, background-checked and drug-tested, and you approve a fixed price before any work starts.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Monfort Heights?',

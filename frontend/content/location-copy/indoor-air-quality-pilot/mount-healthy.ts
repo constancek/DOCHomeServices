@@ -31,7 +31,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Owners in Mount Healthy get their money back in comfort when a child wheezes, when hay fever lingers indoors, when a basement smells of mildew, or when a cat’s dander settles on everything. Winter static and split knuckles are fair reasons too. It’s the wrong buy for a filter that’s merely clogged, which a fresh one may cure, or for one close, stuffy bedroom that a plug-in purifier can handle. Mold fed by a leak means mending the leak first, and a gas odor or carbon monoxide alarm is emergency work, not an air quality visit. Between visits, swap filters and keep returns open.',
+        body: 'Owners in Mount Healthy get their money back in comfort when a child wheezes, when hay fever lingers indoors, when a basement smells of mildew, or when a cat’s dander settles on everything. Winter static and split knuckles are fair reasons too. It’s the wrong buy for a filter that’s merely clogged, which a fresh one may cure, or for one close, stuffy bedroom that a plug-in purifier can handle. Mold fed by a leak means mending the leak first, and a gas odor or carbon monoxide alarm is emergency work, not an air quality visit. Whatever you install, it works best when you swap filters and keep returns open between visits.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Healthy',

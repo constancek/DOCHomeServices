@@ -27,15 +27,15 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Blue Ash',
-        body: 'Having two cars changes the math in Blue Ash. With a Level 2 unit, each one can get a meaningful top-up overnight instead of fighting over a trickle from the wall, and both start the day ready. Home power usually beats public charging on price, and plenty of utilities knock the rate down after hours, so setting the charger to wait until late can help. A correctly sized breaker, the right wire gauge and a solid ground keep the run from heating up or loading the panel badly. Sellers are also finding that buyers notice a charger already on the wall.',
+        body: 'Having two cars changes the math in Blue Ash. With a Level 2 unit, each one can get a meaningful top-up overnight instead of fighting over a trickle from the wall, and both start the day ready. Home power usually beats public charging on price, and plenty of utilities knock the rate down after hours, so setting the charger to wait until late can help. A correctly sized breaker, the right wire gauge and a solid ground keep the run from heating up or loading the panel badly. A clean, permanent install pays off again at sale time, since sellers are finding that buyers notice a charger already on the wall.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Blue Ash',
-        body: 'Some light drivers do fine without us in Blue Ash. If one car stays on short errands and sleeps beside a healthy outlet, the 120-volt Level 1 cord may keep pace, and we’d tell you to keep your money. A long daily drive or a second EV is where a 240-volt circuit of its own earns its place. Do a little homework before booking. Figure out whether that outlet shares a circuit with anything else, and don’t ever feed the cord from an extension cord or a tired, loose or warm receptacle. Cars that live on the street are hard to serve with a home charger.',
+        body: 'Some light drivers do fine without us in Blue Ash. If one car stays on short errands and sleeps beside a healthy outlet, the 120-volt Level 1 cord may keep pace, and we’d tell you to keep your money. A long daily drive or a second EV is where a 240-volt circuit of its own earns its place. If you’re relying on the cord, do a little homework first: figure out whether that outlet shares a circuit with anything else, and don’t ever feed the cord from an extension cord or a tired, loose or warm receptacle. Parking counts as well, because cars that live on the street are hard to serve with a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Blue Ash',
-        body: 'A 1985 house can still come up short once its electric heat is added in, so the arithmetic decides, not the build date. Headroom means a new circuit just for the charger. No headroom means two quotes, a charging controller or a larger panel or service, and you take your pick. Blue Ash Community Development issues the electrical permit, and we book the inspection.',
+        body: 'A 1985 house can still come up short once its electric heat is added in, so the arithmetic decides, not the build date. If there’s headroom, the charger gets a new circuit of its own. If there isn’t, you get two quotes, one for a charging controller and one for a larger panel or service, and you take your pick. Either way, Blue Ash Community Development issues the electrical permit, and we book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you put a price on a charger install in Blue Ash?',
-        a: 'After a look at the panel, you get one flat figure. It reflects which charger you want, how far we run wire from the panel to the parking spot, and whether the panel itself needs attention. Approve it, and then we schedule. Financing is offered too.',
+        a: 'After a look at the panel, you get one flat figure that reflects which charger you want, how far we run wire from the panel to the parking spot, and whether the panel itself needs attention. Once you approve it, we schedule the install, and financing is offered too.',
       },
       {
         q: 'Will the install take all day at our house in Blue Ash?',

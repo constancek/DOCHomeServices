@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, we mostly trade out the frosted flush mounts that came with mid-century ranches on the quiet streets off Buttermilk Pike. Census tallies set the median home at 1964, yet roughly one house in six went up by 1939, and those can hide plaster, a skimpy box and no ground. The ranches are usually more forgiving. Most households own rather than rent. Our electrician opens each box and checks the splices, and you okay a set price before the first screw turns.',
+    'In Lakeside Park, we mostly trade out the frosted flush mounts that came with mid-century ranches on the quiet streets off Buttermilk Pike. Census tallies set the median home at 1964, yet roughly one house in six went up by 1939, and those can hide plaster, a skimpy box and no ground. The ranches are usually more forgiving, though we don’t assume either way. Most households own rather than rent. Whatever the age of the house, our electrician opens each box and checks the splices, and you okay a set price before the first screw turns.',
   commonIntro:
     'These four light fixture jobs keep coming up in Lakeside Park.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Lakeside Park',
-        body: 'LED bulbs fit most fixtures now, cutting electricity use, running cool and seldom needing replacement. A ranch kitchen usually has a single center light, so adding task light along the counters changes the most. Dining rooms need a fixture that lights the table. Family rooms and dens read better with ceiling and wall light working together, and we help pick fixtures that suit a low ranch ceiling.',
+        body: 'LED bulbs fit most fixtures now, cutting electricity use, running cool and seldom needing replacement, so the real choices are about where the light goes. A ranch kitchen usually has a single center light, and adding task light along the counters changes the most. Dining rooms need a fixture that lights the table. Family rooms and dens read better with ceiling and wall light working together, and we help pick fixtures that suit a low ranch ceiling.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Can every light in a ranch house be swapped on one visit?',
-        a: 'In most cases, yes, since most installs are done in a single trip. Timing follows the number of fixtures and connections. Bedroom and hall swaps move fast. A chandelier needing a new listed box, or a brand-new ceiling location, adds time.',
+        a: 'In most cases, yes, since most installs are done in a single trip, with the timing set by the number of fixtures and connections. Bedroom and hall swaps move fast, while a chandelier needing a new listed box, or a brand-new ceiling location, adds time.',
       },
       {
         q: 'Should my replacement light fixtures use LED bulbs?',

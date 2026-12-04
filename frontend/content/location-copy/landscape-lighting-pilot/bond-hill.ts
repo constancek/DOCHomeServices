@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Founded as a railroad suburb in 1870, Bond Hill has lots that still carry that era in brick and stone fronts, concrete stoops climbing from the sidewalk and big trees squeezed into side yards. Census figures show most homes went up before 1960, with doubles and small apartment buildings mixed among single houses, so yards sit shoulder to shoulder and every beam of light needs a deliberate aim. Owners and landlords decide. We stand on the lot with you, pencil in each fixture and agree a fixed price first.',
+    'Founded as a railroad suburb in 1870, Bond Hill has lots that still carry that era in brick and stone fronts, concrete stoops climbing from the sidewalk and big trees squeezed into side yards. Census figures show most homes went up before 1960, with doubles and small apartment buildings mixed among single houses, so yards sit shoulder to shoulder and every beam of light needs a deliberate aim. Whether an owner or a landlord is making the decision, we stand on the lot with you, pencil in each fixture and agree a fixed price first.',
   commonIntro:
     'Off Reading Road and through the side streets of Bond Hill, owners bring up these four again and again.',
   localFaqs: [
     {
       q: 'Who arranges landscape lights for a double I own in Bond Hill?',
-      a: 'You do, as the owner, and a tenant needs your say-so before any lights go on the lot. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, so whatever you add joins your upkeep list. We install lights, not leases.',
+      a: 'You do, as the owner, and a tenant needs your say-so before any lights go on the lot. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order, so whatever you add joins your upkeep list. That makes you the one who books us and signs off on the layout, while the lease itself stays between you and your tenant.',
     },
     {
       q: 'Is it worth lighting a small city yard in Bond Hill?',
@@ -27,7 +27,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Bond Hill',
-        body: 'In Bond Hill, tight lots want compact heads set exactly. Recessed step lights make a stoop safe, knee-high path lights trace a narrow walk, and a narrow-beam spotlight rakes across brick or stone so the texture shows at night. A flush well light suits the base of a large tree where a stake would get kicked over. Every head is LED, which keeps the first and last lights on a run matched. A photocell handles sunset, a timer shuts things off at a set hour, and a dimmer keeps the glow off the neighbor’s siding. If the yard goes dark, try the GFCI outlet and the breaker.',
+        body: 'In Bond Hill, tight lots want compact heads set exactly. Recessed step lights make a stoop safe, knee-high path lights trace a narrow walk, and a narrow-beam spotlight rakes across brick or stone so the texture shows at night. A flush well light suits the base of a large tree where a stake would get kicked over. Every head is LED, which keeps the first and last lights on a run matched. A photocell handles sunset, a timer shuts things off at a set hour, and a dimmer keeps the glow off the neighbor’s siding. Should the yard ever go dark, the GFCI outlet and the breaker are the first two things to check.',
       },
       {
         title: 'Landscape Lighting Design in Bond Hill',

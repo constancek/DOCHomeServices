@@ -8,7 +8,7 @@ export const bondHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a hot tub in the Bella Vista Historic District in Bond Hill need city review?',
-      a: 'So far as we know, a tub out back isn’t something historic review covers. Bella Vista is a city-designated district, though, so if the spa or its shutoff would be seen from the sidewalk, we ask the city before going ahead. IBI, short for Inspection Bureau, Inc., inspects the electrical permit, which we file.',
+      a: 'So far as we know, a tub out back isn’t something historic review covers. Bella Vista is a city-designated district, though, so if the spa or its shutoff would be seen from the sidewalk, we ask the city before going ahead. The electrical side is handled separately: we file the permit, and IBI, short for Inspection Bureau, Inc., inspects the work.',
     },
     {
       q: 'I own a double in Bond Hill. Can I add a hot tub for my half?',
@@ -44,7 +44,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price hot tub wiring in Bond Hill?',
-        a: 'We look inside the panel, then name one set price. Three things push it up or down, which are free room and capacity in that panel, how long the run to the tub is, and whether a replacement panel is in the mix. Work starts on your approval, with financing for owners who qualify.',
+        a: 'We look inside the panel first, then name one set price. Three things push it up or down: how much free room and capacity that panel has, how long the run to the tub is, and whether a replacement panel is part of the job. Work starts on your approval, with financing for owners who qualify.',
       },
       {
         q: 'Can hot tub wiring be finished in one day in Bond Hill?',

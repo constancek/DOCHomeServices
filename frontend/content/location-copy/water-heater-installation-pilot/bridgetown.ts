@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'A new water heater in Bridgetown usually goes into the basement of a house from the 1950s or early 1960s. Census figures put the median home at 1962, and 89.7% are owner-occupied. Those basements often still have the original gas line and shutoff valves, and stairs that make carrying a tank a two-person job. We replace old fittings where they need it and check the vent. If a thermocouple or gas valve would get yours going again, we’ll tell you, and the price is fixed first.',
   emergencyParagraph:
-    'Water spreading across the basement: turn the cold supply handle shut and kill the heater’s power or gas. Any whiff of gas: out the door, no switches, ring the gas company from outside. CO detector sounding: out, same rule. With a newborn, aging parent or sick child in the house, most new tanks are set that day, weekends as well.',
+    'If water is spreading across the basement, turn the cold supply handle shut and kill the heater’s power or gas. At any whiff of gas, go out the door without touching switches and ring the gas company from outside, and follow the same rule when a CO detector sounds. With a newborn, an aging parent or a sick child in the house, waiting is hard, and most new tanks are set that day, weekends as well.',
   commonIntro:
     'In mid-century basements across Bridgetown, these signs say the tank should go:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Bridgetown',
-        body: 'Swapping an old tank in a basement in Bridgetown brings faster recovery and steadier hot water, and it also replaces parts most people never think about: the shutoff valve that’s seized, the relief valve, and the water connections that have aged alongside the house. On a gas heater we check the vent and draft. A new tank lowers the chance of a leak spreading across a basement used for storage or a family room. And we size it to the people in the house now, who may use far more hot water than whoever bought the last one.',
+        body: 'Swapping an old tank in a basement in Bridgetown brings faster recovery and steadier hot water, and it also replaces parts most people never think about: the shutoff valve that’s seized, the relief valve, and the water connections that have aged alongside the house. On a gas heater, the vent and draft have aged too, so we check both before the new tank fires. A new tank lowers the chance of a leak spreading across a basement used for storage or a family room. And we size it to the people in the house now, who may use far more hot water than whoever bought the last one.',
       },
       {
         title: 'Choosing the Right New Water Heater in Bridgetown',
-        body: 'The right heater fits the household in it: the head count, the bathrooms, and how much hot water the busiest stretch of the day pulls. Gas service is common in Bridgetown, and we match whatever fuel the house already burns. Before quoting, we inspect the gas line, the vent and the route down the stairs. Hamilton County Public Health issues the plumbing permit, and we pull it. The old tank leaves with us. Tankless can be priced if you bring it up, though we won’t steer you there.',
+        body: 'The right heater fits the household in it: the head count, the bathrooms, and how much hot water the busiest stretch of the day pulls. Gas service is common in Bridgetown, and we match whatever fuel the house already burns. Before quoting, we inspect the gas line, the vent and the route down the stairs, so the price reflects what the install actually involves. Hamilton County Public Health issues the plumbing permit, which we pull, and the old tank leaves with us. Tankless can be priced if you bring it up, though we won’t steer you there.',
       },
       {
         title: 'Financing a New Water Heater in Bridgetown',

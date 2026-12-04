@@ -14,7 +14,7 @@ export const collegeHill: LocationServiceCopy = {
     },
     {
       q: 'A tenant has reported flickering lights and a bent mast at my rental in College Hill. What should I do?',
-      a: 'Get the service entrance looked at soon. ORC 5321.04 requires an Ohio landlord to keep the electrical systems supplied with a rental safe and working, and a bent mast can let rain into the meter box. We fix masts, not leases. Tenants in the larger managed buildings should report it to management.',
+      a: 'Get the service entrance looked at soon, because a bent mast can let rain into the meter box, and that can be behind the flickering. ORC 5321.04 requires an Ohio landlord to keep the electrical systems supplied with a rental safe and working. We fix masts, not leases. Tenants in the larger managed buildings should report it to management, who then book the repair.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in College Hill',
-        body: 'In College Hill, storms start most of our mast jobs. A branch that settles across the overhead line hangs its weight off your house, and the pipe on the roof bends long before a pole gives. Repeated gusts can tilt it too. If the pipe shifts far enough to split the flashing or pry the line’s hook from the wall, rain finds the meter base, and Duke holds the power until we’ve set it right. Your insurer, not the utility, takes questions about storm damage on the homeowner’s side. When the weather clears, step out to the front walk and check that the pipe is still plumb.',
+        body: 'In College Hill, storms start most of our mast jobs. A branch that settles across the overhead line hangs its weight off your house, and the pipe on the roof bends long before a pole gives, though repeated gusts can tilt it too. Trouble starts if the pipe shifts far enough to split the flashing or pry the line’s hook from the wall, because then rain finds the meter base, and Duke holds the power until we’ve set it right. Since that damage sits on the homeowner’s side, your insurer, not the utility, is the one to ask about it. When the weather clears, step out to the front walk and check that the pipe is still plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in College Hill',
-        body: 'Duke’s wires reach from the pole to the hook on your house, and Duke owns the meter as well. Past the hook, the weatherhead, the pipe, the riser, the cable and the meter box belong to you. Duke shuts the service off, we spend what’s normally a day on the electrical work, the inspector signs off, and Duke turns it back on. Filing the permit at booking keeps paperwork from slowing anything down.',
+        body: 'Duke’s wires reach from the pole to the hook on your house, and Duke owns the meter as well, but past the hook, the weatherhead, the pipe, the riser, the cable and the meter box belong to you. Since the job crosses that line, it runs in a fixed order: Duke shuts the service off, we spend what’s normally a day on the electrical work, the inspector signs off, and Duke turns it back on. We file the permit at booking so paperwork never holds up any of those steps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Mast Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'The village of Newtown has a mix of ages, by Census figures: a median year built of 1989, yet about one house in five predates 1940. The older ones run drafty with damp basements, and the 2018 flood sent water and sewer backups into homes on Crull Street, Turpin Lane and along Main. Newer houses are tight and keep stale air in. More than a third of homes are rented. We test before quoting, and if a filter swap covers it, that is our advice.',
+    'The village of Newtown has a mix of ages, by Census figures: a median year built of 1989, yet about one house in five predates 1940. The older ones run drafty with damp basements, and the 2018 flood sent water and sewer backups into homes on Crull Street, Turpin Lane and along Main. Newer houses are tight and keep stale air in. More than a third of homes are rented. Old or new, owned or rented, we test before quoting, and if a filter swap covers it, that is our advice.',
   commonIntro:
     'Across the village of Newtown, these are the problems that usually get us called:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const newtown: LocationServiceCopy = {
     },
     {
       q: 'I rent a home in Newtown and the bathroom fan is broken. Who fixes it?',
-      a: 'Your landlord. Ohio’s ORC 5321.04 (A)(2) requires landlords to keep a rental fit and habitable, and moisture from a dead bath fan counts toward that. Report it in writing and keep a copy. If the owner calls us, we’ll handle the fan and test the air. We fix air, not leases.',
+      a: 'Your landlord fixes it. Ohio’s ORC 5321.04 (A)(2) requires landlords to keep a rental fit and habitable, and moisture from a dead bath fan counts toward that. Report it in writing and keep a copy so you have a dated record. We fix air, not leases, so the owner makes the call; once they do, we’ll handle the fan and test the air.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A new air cleaner or dehumidifier earns its cost when allergies or asthma run in the family, when a basement stays musty, or when dust returns quickly no matter how often you clean. Dry winter skin and pets are good reasons as well. It does not earn its cost when the filter is filthy, because a new filter may be the whole answer. A single stale room may only need a portable unit. Water coming in from a leak should be stopped first. At home, keep the filter fresh and run the kitchen fan while you cook.',
+        body: 'A new air cleaner or dehumidifier earns its cost when allergies or asthma run in the family, when a basement stays musty, or when dust returns quickly no matter how often you clean, and dry winter skin and pets are good reasons as well. It does not earn its cost when the filter is filthy, because a new filter may be the whole answer. Likewise, a single stale room may only need a portable unit, and water coming in from a leak should be stopped first. Whatever you decide, keep the filter fresh at home and run the kitchen fan while you cook.',
       },
       {
         title: 'Humidity and Filtration for Homes in Newtown',
-        body: 'Muggy river-valley summers and dry heated winters both reach the village, so a basement near the Little Miami may want moisture out in August while upstairs bedrooms want it back in February. A dehumidifier on the HVAC system handles the first and helps stop mold and mildew. A humidifier handles the second. A whole-home purifier or media filter clears germs and odors throughout the ducted house.',
+        body: 'Muggy river-valley summers and dry heated winters both reach the village, so a basement near the Little Miami may want moisture out in August while upstairs bedrooms want it back in February. Both jobs run through the HVAC system: a dehumidifier takes care of the summer side and helps stop mold and mildew, and a humidifier covers the winter side. A whole-home purifier or media filter rounds it out by clearing germs and odors throughout the ducted house.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Indoor Air Quality',

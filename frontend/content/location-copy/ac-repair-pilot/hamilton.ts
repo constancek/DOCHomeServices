@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'A Hamilton AC call usually means a 1950s house and an electric bill from the city, not Duke Energy. Census figures put 57.7% of homes here before 1960, so the ducts were laid out for a furnace and the cooling came later. The City of Hamilton runs its own electric and gas utilities and issues its own HVAC permits, which only a city-registered contractor can pull before work starts. Plenty of homes are rented, so the owner often approves the job. We find what failed and price it first.',
+    'An AC call in Hamilton usually means a 1950s house and an electric bill from the city, not Duke Energy. Census figures put 57.7% of homes here before 1960, so the ducts were laid out for a furnace and the cooling was added to them later. The City of Hamilton runs its own electric and gas utilities and issues its own HVAC permits, and only a city-registered contractor can pull one before work starts. Plenty of homes are rented, so the owner often approves the job, and in every case we find what failed and price it before any repair begins.',
   emergencyParagraph:
-    'NOAA’s 1991 to 2020 normals for the Cincinnati airport, about 30 miles south, show 22.2 days a year at 90 degrees or above. Tenants in Hamilton rentals can’t fix a dead system themselves, and older residents feel the heat first. We repair central air and heat pumps across the city, usually the same day, weekends included.',
+    'Summer heat is a real risk here: NOAA’s 1991 to 2020 normals for the Cincinnati airport, about 30 miles south, show 22.2 days a year at 90 degrees or above. Older residents feel that heat first, and tenants in rentals in Hamilton can’t fix a dead system themselves. We repair central air and heat pumps across the city, usually the same day, weekends included.',
   commonIntro:
     'Most Hamilton homes predate 1960, and their cooling problems tend to follow that age. The ones we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some Hamilton no-cool problems are yours to fix for free. If the filter is gray and matted, change it. If the thermostat screen is blank, replace its batteries. Either one can bring cold air back, and then you don’t need a technician. Book one when the outdoor unit hums without its fan turning, ice coats the larger copper line, or the breaker trips a second time. We inspect the condenser and the indoor coil, explain the problem in plain terms and quote a flat rate for you to approve. After the repair, we measure the air at the supply vents to show it’s cooling again.',
+        body: 'Some no-cool problems in Hamilton are yours to fix for free. If the filter is gray and matted, change it, and if the thermostat screen is blank, replace its batteries. Either one can bring cold air back, and then you don’t need a technician. Book one when the outdoor unit hums without its fan turning, ice coats the larger copper line, or the breaker trips a second time. On that visit we inspect the condenser and the indoor coil, explain the problem in plain terms and quote a flat rate for you to approve. After the repair, we measure the air at the supply vents to show it’s cooling again.',
       },
       {
         title: 'Repair or Replace AC in a 1950s Home in Hamilton?',
-        body: 'The AC in a 1956 house is rarely original, so date the condenser, not the home. Fewer than a dozen years old with a bad capacitor or fan motor: repair it. Older, running R-22 and leaking: replacing often makes more sense, since new R-22 is no longer made or imported. A new system needs a City of Hamilton HVAC permit, and in historic areas such as German Village and Dayton Lane, exterior work goes through the Architectural Design Review Board. Meanwhile, a dirty coil or a slow leak makes the compressor run longer, and those extra hours land on your City of Hamilton electric bill.',
+        body: 'The AC in a 1956 house is rarely original, so date the condenser, not the home. If it’s fewer than a dozen years old with a bad capacitor or fan motor, repair it. If it’s older, running R-22 and leaking, replacing often makes more sense, since new R-22 is no longer made or imported. A new system needs a City of Hamilton HVAC permit, and in historic areas such as German Village and Dayton Lane, exterior work goes through the Architectural Design Review Board. Whichever you choose, don’t leave it, because a dirty coil or a slow leak makes the compressor run longer, and those extra hours land on your City of Hamilton electric bill.',
       },
     ],
     whyTitle: 'Why Hamilton Homeowners Call Us',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, most houses date from the 1990s and 2000s, with a median of 1996 by Census figures, so central air came with the house and the ducts were sized for it. That keeps a spring visit simple. We clean, test and measure what the builder put in, and look hardest at parts that have now run for many summers. Many of the townhomes and condos hide the air handler in a closet. We name the price up front and say plainly when your system needs no work.',
+    'In Mason, most houses date from the 1990s and 2000s, with a median of 1996 by Census figures, so central air came with the house and the ducts were sized for it. That keeps a spring visit simple. We clean, test and measure what the builder put in, and look hardest at parts that have now run for many summers, including the air handler that many of the townhomes and condos hide in a closet. We name the price up front and say plainly when your system needs no work.',
   commonIntro:
     'When a system in Mason is overdue, it tends to show it in these ways:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Mason',
-        body: 'Builder systems here get a set routine. The filter goes first, swapped if it’s grey, and then the condenser out back is washed from the inside out and cleared of mulch. At the air handler, often in an attic or a townhome closet, we look at the coil, flush the drain line and make sure the pan isn’t holding water over a finished ceiling. Then the capacitor and contactor go on the meter and the refrigerant lines on the gauges. If pressure reads low, there’s a leak, and we quote it as a repair. One complete cooling cycle finishes it. You sign off on any part first.',
+        body: 'Builder systems here get a set routine. The filter goes first, swapped if it’s gray, and then the condenser out back is washed from the inside out and cleared of mulch. At the air handler, often in an attic or a townhome closet, we look at the coil, flush the drain line and make sure the pan isn’t holding water over a finished ceiling. Then the capacitor and contactor go on the meter and the refrigerant lines on the gauges. If pressure reads low, there’s a leak, and we quote it as a repair. One complete cooling cycle finishes it, and you sign off on any part first.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'The best reason to book is a system nobody can vouch for, followed by a house you’ve just closed on, a condensate line that has overflowed, a squeal or rattle that’s new, and a bonus room that lags the rest of the house. If we tuned it up within twelve months and it behaves, wait. A system that’s quit or wears frost on the copper belongs with AC Repair. Between visits, you can keep a clean filter in, keep the ground around the condenser clear, leave registers open and change thermostat batteries. Yearly is what we suggest.',
+        body: 'The best reason to book is a system nobody can vouch for, followed by a house you’ve just closed on, a condensate line that has overflowed, a squeal or rattle that’s new, and a bonus room that lags the rest of the house. If we tuned it up within twelve months and it behaves, wait. A system that’s quit or wears frost on the copper is past what a tune-up covers and belongs with AC Repair. Between visits the upkeep is simple and yours: keep a clean filter in, keep the ground around the condenser clear, leave registers open and change thermostat batteries. With that done, yearly is what we suggest.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mason',
@@ -52,7 +52,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'What upkeep can I do on my AC without a technician?',
-        a: 'Between visits, swap the filter when it turns grey, pull mulch and clippings back from the condenser, keep registers and the return grille clear and put fresh batteries in the thermostat. Leave the service panels, copper lines and coil fins alone; those take a technician.',
+        a: 'Between visits, swap the filter when it turns gray, pull mulch and clippings back from the condenser, keep registers and the return grille clear and put fresh batteries in the thermostat. Leave the service panels, copper lines and coil fins alone; those take a technician.',
       },
     ],
   },

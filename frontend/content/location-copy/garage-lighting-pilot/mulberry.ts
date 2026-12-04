@@ -27,7 +27,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Mulberry',
-        body: 'On a house built since the eighties in Mulberry, the upgrade tends to mean adding fixtures rather than chasing bad wire. Flush LED shop bars and slim panels fit these ceilings, plus a task lamp if anyone tinkers at a bench. LEDs produce generous light on less power, outlast builder-grade bulbs by a long way and run cool. Miami Township sees roughly 100 nights a year at or below freezing (NOAA normals for CVG), so unheated garages get cold-start housings. We move from your habits to existing wire, positions, mounting and a closing test against safety standards.',
+        body: 'On a house built since the eighties in Mulberry, the upgrade tends to mean adding fixtures rather than chasing bad wire. Flush LED shop bars and slim panels fit these ceilings, plus a task lamp if anyone tinkers at a bench. LEDs produce generous light on less power, outlast builder-grade bulbs by a long way and run cool, but cold is the catch in a garage: Miami Township sees roughly 100 nights a year at or below freezing (NOAA normals for CVG), so unheated garages get cold-start housings. The job moves from your habits to the existing wire, then to positions, mounting and a closing test against safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Mulberry',
@@ -35,7 +35,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mulberry',
-        body: 'Out front, sealed weather-rated lamps go above the overhead door and motion sensor fixtures line the walk, styled to match the association where one exists. Even a newer garage circuit can run short once a chest freezer and power tools join it. If yours is overloaded, we pull a dedicated line and price it beforehand. Clermont County Permit Central issues electrical permits for Miami Township, and we file whenever required.',
+        body: 'Out front, sealed weather-rated lamps go above the overhead door and motion sensor fixtures line the walk, styled to match the association where one exists. Inside, even a newer garage circuit can run short once a chest freezer and power tools join it, so if yours is overloaded, we pull a dedicated line and price it beforehand. Clermont County Permit Central issues electrical permits for Miami Township, and we file with them whenever a permit is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Townhouse Owners in Mulberry Choose Us for Garage Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Aurora is an old river city, and its furnaces show it. Census figures put 38.8% of homes at 1939 or earlier, and 60.8% heat with gas, so a typical checkup is a gas furnace in an old cellar, often the house’s second or third, venting into a chimney. Two- to four-unit buildings are common too, each unit with its own furnace that the owner schedules. Electric heat, heat pumps included, covers most other homes. Price is settled first, and a furnace that needs nothing stays untouched.',
+    'Aurora is an old river city, and its furnaces show it. Census figures put 38.8% of homes at 1939 or earlier, and 60.8% heat with gas, so a typical checkup is a gas furnace in an old cellar, often the house’s second or third, venting into a chimney. Two- to four-unit buildings are common too, each unit with its own furnace that the owner schedules. Electric heat, heat pumps included, covers most other homes. Whatever the setup, the price is settled first, and a furnace that needs nothing stays untouched.',
   commonIntro:
     'Gas furnaces in old cellars, plus units in small apartment buildings, are most of our fall work in Aurora. These are the usual triggers:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Aurora',
-        body: 'A dirty filter gets swapped at the start. The blower wheel is brushed and its motor heard out. Thermostat calls are tested, terminals tightened, and three safeties forced to show they work: the high limit, the flame rod and the draft pressure switch. Next the burners, igniter and flame. The heat exchanger is searched for cracks, and the venting and flue get a careful trace, since in old cellars here the pipe often runs into a chimney built generations before the furnace. Tight stairs and low beams slow us, never the list. A full heating cycle finishes it, and every repair is priced for your yes.',
+        body: 'A dirty filter gets swapped at the start, then the blower wheel is brushed and its motor heard out. Thermostat calls are tested, terminals tightened, and three safeties forced to show they work: the high limit, the flame rod and the draft pressure switch. After that we check the burners, igniter and flame. The heat exchanger is searched for cracks, and the venting and flue get a careful trace, since in old cellars here the pipe often runs into a chimney built generations before the furnace. Tight stairs and low beams slow us, never the list. A full heating cycle finishes it, and every repair is priced for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth paying for in Aurora: a cellar furnace no one has paperwork on, an old house you’ve just bought, a fresh screech or knock, choppy cycling, or a scorched odor outlasting the opening week of heat. Building owners come out ahead by lining up every unit together. Not worth it: a furnace that a pro serviced last fall and that still behaves. Already stone cold goes to Furnace Repair. If we’ve tagged its heat exchanger as split, set that money aside for the replacement. Heat pump and boiler homes belong with those services. Owners can swap a grimy filter and free blocked registers between yearly visits.',
+        body: 'A tune-up is worth paying for in Aurora when you have a cellar furnace no one has paperwork on, an old house you’ve just bought, a fresh screech or knock, choppy cycling, or a scorched odor outlasting the opening week of heat, and building owners come out ahead by lining up every unit together. It isn’t worth it for a furnace that a pro serviced last fall and that still behaves. A furnace that is already stone cold goes to Furnace Repair, and if we’ve tagged its heat exchanger as split, set that money aside for the replacement instead. Heat pump and boiler homes belong with those services. Between yearly visits, owners can swap a grimy filter and free blocked registers.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Aurora',
-        body: 'Gas wins in Aurora. On those we watch the burners light, clean the flame rod, bubble-test the gas union, scope the exchanger and follow the vent, lingering where it enters an old chimney. Electric is common too, part of it heat pumps; an electric furnace has each element ammeter-tested, sequencers cycled, wiring inspected and airflow read. Either way you hear a flat price first.',
+        body: 'Gas heats most homes in Aurora, so most tune-ups here start at the burners: we watch them light, clean the flame rod, bubble-test the gas union, scope the exchanger and follow the vent, lingering where it enters an old chimney. Electric is common too, part of it heat pumps, and an electric furnace has each element ammeter-tested, sequencers cycled, wiring inspected and airflow read. Either way you hear a flat price first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const aurora: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a furnace tune-up cost in Aurora?',
-        a: 'You get a single flat number and approve it before a screw turns. Fuel type, the climb down a narrow cellar stair, and anything the checks reveal shape it. A repair is written up separately and waits on your answer. Weekend visits cost the same as weekday ones.',
+        a: 'You get a single flat number and approve it before a screw turns. Three things shape it: the fuel type, the climb down a narrow cellar stair, and anything the checks reveal. If the checks turn up a repair, it is written up separately and waits on your answer. Weekend visits cost the same as weekday ones.',
       },
       {
         q: 'When should I schedule furnace maintenance in Aurora?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Most Mount Healthy furnaces we repair burn gas. Census figures show 59.2% of homes heat with utility gas, in a small city where the median house went up in 1956, so the furnace is usually a later replacement in a basement or utility closet. Half the homes are rented, which means the owner often makes the repair call. Electric furnaces and a set of mobile home units round out the work. We pin down the fault and agree the price with you before we start.',
+    'Most furnaces we repair in Mount Healthy burn gas. Census figures show 59.2% of homes heat with utility gas, in a small city where the median house went up in 1956, so the furnace is usually a later replacement in a basement or utility closet. Half the homes are rented, which means the owner often makes the repair call. Electric furnaces and a set of mobile home units round out the work. Whichever one we’re looking at, we pin down the fault and agree the price with you before we start.',
   emergencyParagraph:
-    'Mount Healthy averages about 100 freezing nights a year, going by NOAA normals at CVG, so a dead furnace is a real problem for babies, elderly parents and anyone who is sick. Pipes can freeze in a house left cold. We fix gas and electric furnaces and heat pumps, usually on the day you call, including weekends.',
+    'Mount Healthy averages about 100 freezing nights a year, going by NOAA normals at CVG, so a dead furnace is a real problem for babies, elderly parents and anyone who is sick, and pipes can freeze in a house left cold for long. We fix gas and electric furnaces and heat pumps, usually on the day you call, including weekends.',
   commonIntro:
     'Mount Healthy heating is mostly gas furnaces in 1940s and 1950s houses, plus electric units in apartments and mobile homes. These come up most:',
   localFaqs: [
     {
       q: 'I rent in Mount Healthy and the heat stopped. Who pays for the repair?',
-      a: 'In most rentals the owner pays. Under ORC 5321.04, an Ohio landlord who supplies the furnace has to keep it working safely and provide reasonable heat. Send the landlord a written note about the outage first. We repair furnaces and leave leases to you and the owner, though we can be the owner’s technician.',
+      a: 'In most rentals the owner pays, because under ORC 5321.04 an Ohio landlord who supplies the furnace has to keep it working safely and provide reasonable heat. Send the landlord a written note about the outage first. We repair furnaces and leave leases to you and the owner, though we can be the owner’s technician.',
     },
     {
       q: 'Do you repair mobile home furnaces in Mount Healthy?',
@@ -33,7 +33,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Healthy?',
-        body: 'Go by the furnace itself. A Mount Healthy house from the 1950s has probably had its furnace replaced at least once, so the one you have may be in good shape apart from a bad igniter, limit switch or blower motor, all normal repairs. A cracked heat exchanger is a carbon monoxide danger, so we turn that furnace off and talk about replacement. Rental owners often weigh a repair against the next few winters of service calls, and that’s a fair way to decide. We handle any permit a replacement needs. If your heating bill climbs while the weather holds steady, have the furnace checked.',
+        body: 'Go by the furnace itself. A house in Mount Healthy from the 1950s has probably had its furnace replaced at least once, so the one you have may be in good shape apart from a bad igniter, limit switch or blower motor, all normal repairs. A cracked heat exchanger is a carbon monoxide danger, so we turn that furnace off and talk about replacement, handling any permit the new one needs. Rental owners often weigh a repair against the next few winters of service calls, and that’s a fair way to decide. Between visits, watch the heating bill: if it climbs while the weather holds steady, have the furnace checked.',
       },
     ],
     whyTitle: 'Why Mount Healthy Homeowners and Landlords Call Us',

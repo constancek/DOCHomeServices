@@ -31,11 +31,11 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A house that just changed owners tops the list in Taylor Mill, along with systems nobody has serviced, water near the basement air handler, a fresh rattle, and back rooms that never catch up. Owners whose AC had a technician through it in the last year, and runs as it should, can wait. If it has quit cooling or the copper has frosted, call for AC Repair. If we’ve already said replacement is due, keep the money for the new system. Window units don’t need us. Between visits, filters, registers and the ground around the condenser are yours to keep tidy.',
+        body: 'In Taylor Mill, a house that just changed owners tops the list, along with systems nobody has serviced, water near the basement air handler, a fresh rattle, and back rooms that never catch up. Owners whose AC had a technician through it in the last year, and runs as it should, can wait. Some problems belong to a different service: if it has quit cooling or the copper has frosted, call for AC Repair, and if we’ve already said replacement is due, keep the money for the new system. Window units don’t need us. Between visits, filters, registers and the ground around the condenser are yours to keep tidy.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Taylor Mill',
-        body: 'Heating in Taylor Mill is a real mix of gas, a lot of electric and some fuel oil, so no two visits look quite alike. Heat pumps handle both seasons and get two checks a year, spring and fall, with the reversing valve and defrost controls tested. A cooling-only condenser beside a furnace rests through the cold months and needs only the spring check. Our Heat Pumps page has more.',
+        body: 'Heating in Taylor Mill is a real mix of gas, a lot of electric and some fuel oil, so no two visits look quite alike. Heat pumps handle both seasons and get two checks a year, spring and fall, with the reversing valve and defrost controls tested. A cooling-only condenser beside a furnace rests through the cold months and needs only the spring check. For heat pump repairs rather than upkeep, our Heat Pumps page has more.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'How often should an AC get maintenance?',
-        a: 'Spring, every year, ahead of the hot weeks when booking is easy. A heat pump also gets an autumn visit because it heats the house through winter. A drip or new noise in between is worth a call right away.',
+        a: 'Every spring, ahead of the hot weeks while booking is still easy. A heat pump also gets an autumn visit, because it heats the house through winter as well. If a drip or a new noise shows up in between, call right away rather than waiting for the next visit.',
       },
       {
         q: 'What can homeowners do to look after their AC?',

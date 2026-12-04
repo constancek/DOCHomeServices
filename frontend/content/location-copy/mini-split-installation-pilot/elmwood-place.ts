@@ -16,7 +16,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'Who decides on a mini-split in a rented home in Elmwood Place?',
-      a: 'The owner decides. Tenants should send the landlord a written request. Ohio’s ORC 5321.04 makes a landlord keep supplied air conditioning in good and safe working order, while a brand-new system is a separate decision the owner makes. We install mini-splits, not leases.',
+      a: 'The owner decides, so tenants should send the landlord a written request. Ohio’s ORC 5321.04 makes a landlord keep supplied air conditioning in good and safe working order, while a brand-new system is a separate decision the owner makes. We install mini-splits, not leases, so the owner is the one who books us.',
     },
   ],
   overrides: {
@@ -39,7 +39,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Elmwood Place',
-        body: 'Ductless work in Elmwood Place can be financed. Approval brings an instant credit decision, and paying the balance off early adds no charge. The flat price is agreed before anyone drills a hole in the plaster, so the borrowed sum and the quote match. Landlords fitting heads into several rentals around the village can carry them on one plan instead of financing each building separately.',
+        body: 'Ductless work in Elmwood Place can be financed, and approval comes as an instant credit decision, so you know where you stand before the job is scheduled. Paying the balance off early adds no charge. Because the flat price is agreed before anyone drills a hole in the plaster, the sum you borrow and the quote match, with no gap to cover later. Landlords fitting heads into several rentals around the village can carry them all on one plan instead of financing each building separately, which keeps the paperwork to a single account.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Mini-Split Installation',

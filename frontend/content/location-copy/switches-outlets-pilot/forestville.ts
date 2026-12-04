@@ -4,7 +4,7 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Outlet calls in Forestville are mostly about newer houses wanting more, not old ones falling apart. Census figures put the median house at 1981, with over four in ten built in the 80s and 90s, so the work tends to be a deck that needs a weatherproof GFCI, a finished basement short on plugs, or a kitchen island with none. About a third of households rent. We test the outlet, circuit and panel before quoting, say if a reset was the cure, and agree the price first.',
   emergencyParagraph:
-    'In Forestville, a browned or too-warm receptacle jumps the queue, as does a switch that sparks or smells scorched, a tingle from a plate, a softened plug, or a breaker that won’t latch after a reset. Most get an electrician that day, weekends too. Throw the breaker only from dry ground. With smoke or flame, get out and phone 911.',
+    'In Forestville, a browned or too-warm receptacle jumps the queue, as does a switch that sparks or smells scorched, a tingle from a plate, a softened plug, or a breaker that won’t latch after a reset. Until we arrive, throw the breaker only from dry ground, and with smoke or flame, get out and phone 911. Most of these calls get an electrician that day, weekends too.',
   commonIntro: 'Around Forestville, these four come up more than anything else:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Forestville',
-        body: 'For 1980s and 90s houses in Forestville, a GFCI upgrade usually lands on the deck, the garage and the unfinished half of the basement. Code wants GFCIs there, plus kitchen counters and bathrooms. What the device does is a constant head count. It tallies current heading out and current heading home, and if the two disagree, some current has slipped off another way, possibly through a person, so it shuts the circuit off quickly. Water has nothing to do with the sensing; wet places just produce most of those slips. USB plugs make sense on an island, a homework desk or beside a bed.',
+        body: 'For 1980s and 90s houses in Forestville, a GFCI upgrade usually lands on the deck, the garage and the unfinished half of the basement, the places code wants GFCIs along with kitchen counters and bathrooms. What the device does is keep a constant head count. It tallies current heading out and current heading home, and if the two disagree, some current has slipped off another way, possibly through a person, so it shuts the circuit off quickly. Water has nothing to do with the sensing; wet places just produce most of those slips, which is why code puts the devices there. USB plugs are a separate upgrade and make sense on an island, a homework desk or beside a bed.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Forestville',
-        body: 'Walk the house before you book. Every GFCI gets a firm push on its reset, garage and bathrooms first, then the basement and the deck, since a single trip can darken a string of outlets in another room. Peek in the panel for a breaker knocked sideways, and work out whether a wall switch nearby controls the dead outlet. People in the large complexes can do the same, then tell management. USB ports or a smart switch buy convenience, nothing more. Warmth, humming, scorch marks or sparks at a device, or a breaker that refuses to stay on, put it in our hands.',
+        body: 'Walk the house before you book. Every GFCI gets a firm push on its reset, garage and bathrooms first, then the basement and the deck, since a single trip can darken a string of outlets in another room. Peek in the panel for a breaker knocked sideways, and work out whether a wall switch nearby controls the dead outlet. People in the large complexes can do the same, then tell management. If everything works and you simply want USB ports or a smart switch, that buys convenience, nothing more. Warmth, humming, scorch marks or sparks at a device, or a breaker that refuses to stay on, put it in our hands.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Forestville',

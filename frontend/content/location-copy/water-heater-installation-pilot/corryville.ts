@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'East of the university, most new water heaters in Corryville are ordered by a landlord, not the person showering. Census figures show 92.7% of homes here are rented and 40.2% went up in 2000 or later, many in large apartment blocks where each unit often hides its own closet tank. Older houses near Short Vine keep a heater in the cellar with dated venting. Tenants, put the problem to your landlord in writing. If an element or thermostat is the lone fault, we repair it and skip the sale.',
+    'East of the university, most new water heaters in Corryville are ordered by a landlord, not the person showering. Census figures show 92.7% of homes here are rented and 40.2% went up in 2000 or later, many in large apartment blocks where each unit often hides its own closet tank, while older houses near Short Vine keep a heater in the cellar with dated venting. If you rent, put the problem to your landlord in writing so the owner can book us. When an element or thermostat is the lone fault, we repair it and skip the sale.',
   emergencyParagraph:
-    'Closet tank leaking: shut the cold-water valve on top, then the breaker or gas valve. Gas smell means get out, hands off switches and the pilot, and call the gas company from the street. Carbon monoxide alarm: everybody outside first. Say so if a baby, an older relative or someone ill lives there. Same-day on most calls, weekends too.',
+    'If the closet tank is leaking, shut the cold-water valve on top, then the breaker or gas valve. If you smell gas, get out, keep your hands off switches and the pilot, and call the gas company from the street. When a carbon monoxide alarm sounds, everybody goes outside first, and tell us if a baby, an older relative or someone ill lives there. We handle most calls same day, weekends too.',
   commonIntro:
     'Here, most installs are closet tanks in newer apartment blocks, with a few cellar heaters in old houses near Short Vine. Managers tend to spot these first:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Corryville',
-        body: 'Owners mostly buy quiet: a fresh heater means fewer texts from tenants. Recovery between showers improves, which a four-bedroom of roommates notices right away, and water temperature evens out. New shutoff and relief valves actually work when a maintenance tech reaches for them, and new fittings cut the risk of a slow drip inside a closet wall. Up on the fourth floor, that drip would otherwise travel through ceilings below. In the older houses, a rusted flue pipe gets replaced too. We size every unit by its actual headcount.',
+        body: 'Owners mostly buy quiet, since a fresh heater means fewer texts from tenants. Recovery between showers improves, which a four-bedroom of roommates notices right away, and water temperature evens out. New shutoff and relief valves actually work when a maintenance tech reaches for them, and new fittings cut the risk of a slow drip inside a closet wall, which up on the fourth floor would otherwise travel through ceilings below. In the older houses, a rusted flue pipe gets replaced too. We size every unit by its actual headcount.',
       },
       {
         title: 'Choosing the Right New Water Heater in Corryville',
-        body: 'Headcount decides the tank, not the model the builder picked. A one-bedroom and a four-bedroom shared lease want very different heaters. Stay on the fuel the unit already runs, gas or electric, since converting adds wiring or piping. We measure the closet, look at the drain pan and, for gas, inspect venting and the gas line. Permits are pulled where needed, and the old tank leaves with us. A tankless unit can fit the odd apartment, though a tank swap is nearly always simpler in these buildings.',
+        body: 'Headcount decides the tank, not the model the builder picked, so a one-bedroom and a four-bedroom shared lease want very different heaters. Stay on the fuel the unit already runs, gas or electric, since converting adds wiring or piping. Before quoting, we measure the closet, look at the drain pan and, for gas, inspect venting and the gas line. Permits are pulled where needed, and the old tank leaves with us. A tankless unit can fit the odd apartment, though a tank swap is nearly always simpler in these buildings.',
       },
       {
         title: 'Financing a New Water Heater in Corryville',
-        body: 'Owners can pay for new heaters over time. The credit decision is instant, and paying off early brings no penalty. That makes it practical to replace several units in one go instead of waiting for each to burst. You approve the flat-rate price before any work, so an occupied apartment isn’t left cold until next month’s budget. Tenants still report failures to the landlord first.',
+        body: 'Owners can pay for new heaters over time, with an instant credit decision and no penalty for paying off early. That makes it practical to replace several units in one go instead of waiting for each to burst. You approve the flat-rate price before any work, so an occupied apartment isn’t left cold until next month’s budget. Tenants still report failures to the landlord first, since the owner is the one who books and approves the work.',
       },
     ],
     whyTitle: 'Why Landlords in Corryville Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a replacement water heater cost in Corryville?',
-        a: 'Owners get a fixed price up front. It depends on the tank, the fuel, what the venting needs and how hard the closet or cellar is to reach. A fourth-floor walk-up closet takes longer than a ground-floor unit by the door. Weekends bring no overtime, and work begins only after approval.',
+        a: 'Owners get a fixed price up front, worked out from the tank, the fuel, what the venting needs and how hard the closet or cellar is to reach. Access can move the number, since a fourth-floor walk-up closet takes longer than a ground-floor unit by the door. Weekends bring no overtime, and work begins only after approval.',
       },
       {
         q: 'Should a rental unit’s water heater in Corryville be repaired or replaced?',

@@ -8,11 +8,11 @@ export const riverside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What happens to landscape lights in Riverside when the Ohio River floods?',
-      a: 'The National Weather Service says most property between Route 50 and the river floods in the biggest crests downstream of Cincinnati. We use wet-location fixtures and sealed connections and mount the transformer high. After water has covered the fixtures or splices, have them checked before the system goes back on.',
+      a: 'The National Weather Service says most property between Route 50 and the river floods in the biggest crests downstream of Cincinnati, so we build the system expecting water to reach it. We use wet-location fixtures and sealed connections and mount the transformer high. Even so, after water has covered the fixtures or splices, have them checked before the system goes back on.',
     },
     {
       q: 'Can a tenant arrange landscape lighting in Riverside?',
-      a: 'Not directly. The landlord or manager approves the work and books it. Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order, so the owner makes the call. We install lights, not leases.',
+      a: 'Not directly, because the landlord or manager approves the work and books it. Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order, so the owner makes the call. We install lights, not leases.',
     },
     {
       q: 'Can you light a building’s shared walks and parking in Riverside?',
@@ -31,7 +31,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Riverside',
-        body: 'On a sloped lot in Riverside, step lights and short path lights do most of the work, set low so they light the tread without shining into anyone’s eyes. A spotlight or wall-mounted fixture can wash a retaining wall, and a flood light can cover a parking area for a building. Every fixture we use is LED, so a run that climbs the hill keeps even brightness to the top. Timers, photocells, zones and dimming let an owner or manager set the hours and the level. When lights go out, start with the transformer’s timer, its GFCI outlet and the breaker.',
+        body: 'On a sloped lot in Riverside, step lights and short path lights do most of the work, set low so they light the tread without shining into anyone’s eyes. Beyond the steps, a spotlight or wall-mounted fixture can wash a retaining wall, and a flood light can cover a parking area for a building. Every fixture we use is LED, so a run that climbs the hill keeps even brightness all the way to the top instead of fading near the end. Once the fixtures are in, timers, photocells, zones and dimming let an owner or manager set the hours and the level for each part of the lot. If lights go out later, the transformer is the first place to look: check its timer, its GFCI outlet and the breaker that feeds it.',
       },
       {
         title: 'Landscape Lighting Design in Riverside',
@@ -39,7 +39,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Riverside',
-        body: 'Most of this work runs on a 12-volt transformer, and line-voltage is for the occasional building that calls for it. Cable is direct-burial and sized for the climb, splices are sealed rather than twisted, and the transformer has spare capacity on a GFCI-protected outlet, mounted above where snow drifts. We explain the cost first. A new circuit or line-voltage fixture usually needs a permit through Inspection Bureau, Inc. (IBI), and we pull it.',
+        body: 'Most of this work runs on a 12-volt transformer, with line voltage kept for the occasional building that calls for it. Cable is direct-burial and sized for the climb, splices are sealed rather than twisted, and the transformer has spare capacity on a GFCI-protected outlet mounted above where snow drifts. We explain the cost before any of that goes in. A new circuit or line-voltage fixture usually needs a permit through Inspection Bureau, Inc. (IBI), and we pull it as part of the job.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Riverside Choose Us for Landscape Lighting',
@@ -56,7 +56,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'What keeps landscape lighting working near the river in Riverside?',
-        a: 'It takes sealed, waterproof splices, direct-burial cable sized for the run and a transformer with capacity to spare, mounted clear of snow. Damp ground near the river ruins cheap twist-on connectors fast. With about 100 nights a year at or below freezing, by NOAA figures, the parts have to be the right ones.',
+        a: 'It takes sealed, waterproof splices, direct-burial cable sized for the run and a transformer with capacity to spare, mounted clear of snow. Damp ground near the river ruins cheap twist-on connectors fast, and with about 100 nights a year at or below freezing, by NOAA figures, the parts have to be the right ones.',
       },
     ],
   },

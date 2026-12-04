@@ -12,7 +12,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Milford. Who has to arrange patio lights?',
-      a: 'The owner does. Hard-wired lighting needs the landlord’s say-so, and the landlord or their manager schedules it. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. We hang lights rather than settle leases, so the owner signs the quote.',
+      a: 'The owner does, because hard-wired lighting needs the landlord’s say-so, and the landlord or their manager schedules it. Ohio’s ORC 5321.04 (A)(4) also requires landlords to keep the electrical fixtures they supply in good and safe working order. We hang lights rather than settle leases, so the owner signs the quote.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Milford',
-        body: 'Back yards off Main Street host plenty of dinners, so the table and grill get the clearest light and the chairs something mellower. The stoop and the paver edge each get a small light, because people cross them carrying plates. We hear how your evenings run, pencil in fixture spots, wire to code and then stand out with you after dusk to nudge the aim. A touch of light past the patio keeps a skinny lot from feeling like a hallway. Plan on a single day for most of these jobs.',
+        body: 'Back yards off Main Street host plenty of dinners, so the table and grill get the clearest light and the chairs something mellower. The stoop and the paver edge each get a small light, because people cross them carrying plates, and a touch of light past the patio keeps a skinny lot from feeling like a hallway. To get the layout right, we hear how your evenings run, pencil in fixture spots, wire to code and then stand out with you after dusk to nudge the aim. Plan on a single day for most of these jobs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Milford',
-        body: 'When no receptacle is within reach, a brand-new circuit goes out along the soffit or beneath one slit of lawn, and that piece of the quote is priced up front. A toggle inside the back door can control it. A GFCI covers each new circuit, and every splice gets a sealed outdoor box, not electrical tape. National Inspection Corporation handles electrical permits for the city, and we pull the permit where one is needed.',
+        body: 'When no receptacle is within reach, a brand-new circuit goes out along the soffit or beneath one slit of lawn, and that piece of the quote is priced up front. The new circuit can then be controlled from a toggle inside the back door. Because it runs outdoors, a GFCI covers each new circuit, and every splice gets a sealed outdoor box, not electrical tape. National Inspection Corporation handles electrical permits for the city, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Patio Lighting',
@@ -44,15 +44,15 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price patio lighting for a house in Milford?',
-        a: 'Fixture choice is one part. After that it comes down to whether there is a receptacle outside already, the length of any new circuit and whether a toggle indoors is wanted. Strands on a working receptacle cost a fraction of a fresh run out to the back fence. We set a flat rate up front, with financing for qualifying homeowners.',
+        a: 'Fixture choice is one part of it, and the rest comes down to whether there is a receptacle outside already, the length of any new circuit and whether you want a toggle indoors. Strands on a working receptacle cost a fraction of a fresh run out to the back fence. We set a flat rate up front, with financing for qualifying homeowners.',
       },
       {
         q: 'Does patio lighting work make a mess of a small yard in Milford?',
-        a: 'Hardly at all. Expect a single day for most of these. A new circuit might need one slit in the lawn, pressed back flat afterward, or a soffit panel opened, and we name which one before starting. When power already reaches outside, hanging lamps makes almost no noise.',
+        a: 'Hardly at all, and most of these jobs take a single day. A new circuit might need one slit in the lawn, which gets pressed back flat afterward, or a soffit panel opened instead, and we name which one before starting. When power already reaches outside, the work is mostly hanging lamps, which makes almost no noise.',
       },
       {
         q: 'How are café strings and patio lamps kept safe in Milford?',
-        a: 'A GFCI on each outdoor circuit trips the instant moisture starts a leakage path. Fixtures the rain can hit carry a wet rating, and those under a roof a damp rating. Splices sit in sealed boxes, strands hook to a cable instead of hanging by their cord, all chosen for roughly 100 freezing nights a year, per NOAA.',
+        a: 'A GFCI on each outdoor circuit trips the instant moisture starts a leakage path. Fixtures the rain can hit carry a wet rating, and those under a roof a damp rating. Splices sit in sealed boxes and strands hook to a cable instead of hanging by their cord, all chosen to hold up through roughly 100 freezing nights a year, per NOAA.',
       },
     ],
   },

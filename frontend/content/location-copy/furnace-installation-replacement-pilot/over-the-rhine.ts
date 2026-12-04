@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, most furnace replacements happen inside 19th-century buildings carved into apartments. Census figures date 70.1% of homes to 1939 or earlier and count seven in ten as rented, so owners make the call. Expect the furnace in a cellar or a closet, sometimes exhausting into an old masonry chimney, behind tight stairs and doorways. Rehabbed and newer units are usually a simpler swap. Heat runs roughly half gas, half electric. The price is set before work starts, and we’ll tell you when a repair will do.',
+    'In Over-the-Rhine, most furnace replacements happen inside 19th-century buildings carved into apartments. Census figures date 70.1% of homes to 1939 or earlier and count seven in ten as rented, so owners make the call. Expect the furnace in a cellar or a closet, sometimes exhausting into an old masonry chimney, behind tight stairs and doorways. Rehabbed and newer units are usually a simpler swap. Heat runs roughly half gas, half electric, and we match whichever fuel the unit already uses. The price is set before work starts, and we’ll tell you when a repair will do.',
   emergencyParagraph:
-    'With January lows near 23F, no heat can’t wait, and babies and sick or older tenants are most at risk. At a whiff of gas, get down to the street without touching the switches and call the gas company. Everyone leaves when the CO alarm trips. Dead or cracked furnaces are usually replaced that day, weekends too, when stocked.',
+    'With January lows near 23F, no heat can’t wait, and babies and sick or older tenants are most at risk. At a whiff of gas, get down to the street without touching the switches and call the gas company, and when the CO alarm trips, everyone heads out. Dead or cracked furnaces are usually replaced that day, weekends too, when stocked.',
   commonIntro:
     'In old rowhouses split into flats and in the newer infill buildings around Over-the-Rhine, a failing furnace usually shows these signs:',
   localFaqs: [
     {
       q: 'Does a new furnace vent need historic approval in Over-the-Rhine?',
-      a: 'It can. Exterior changes in the city’s local historic districts need a Certificate of Appropriateness, and Over-the-Rhine has its own design guidelines. A high-efficiency furnace exhausts through plastic pipe to an outside wall, so before opening a historic facade, we check with the city. The mechanical permit comes from Buildings & Inspections.',
+      a: 'It can. Exterior changes in the city’s local historic districts need a Certificate of Appropriateness, and Over-the-Rhine has its own design guidelines. A high-efficiency furnace exhausts through plastic pipe to an outside wall, so before opening a historic facade, we check with the city. That review sits apart from the mechanical permit itself, which comes from Buildings & Inspections.',
     },
     {
       q: 'If the heat is out in my rental in Over-the-Rhine, what are my options?',
-      a: 'Write to the landlord, describe the problem and keep a copy. City of Cincinnati rules require rentals where tenants don’t control the heat to stay at 70F or above once it turns cold, with fines for owners who don’t comply. We replace furnaces, not lease terms, so the owner books us; in managed buildings, report to management.',
+      a: 'Start by writing to the landlord, describing the problem and keeping a copy. City of Cincinnati rules require rentals where tenants don’t control the heat to stay at 70F or above once it turns cold, and owners who don’t comply face fines, so that written record matters. We replace furnaces, not lease terms, so the owner is the one who books us; in a managed building, report the outage to management.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Over-the-Rhine, and When a Repair Will Do',
-        body: 'Building age tells us nothing about the furnace inside it. When a younger one has lost a single part, maybe a pressure switch, igniter, flame sensor or blower motor, a repair is right and that’s what we write up. Find a crack in the heat exchanger and it’s a carbon monoxide risk: we leave the furnace off and plan the replacement. We say the same about a furnace that fails again and again, one whose parts are gone, or one that leaves a flat cold after every repair. Owners who replace in the fall avoid a tenant’s January no-heat call. Both prices go in writing.',
+        body: 'Building age tells us nothing about the furnace inside it, so we judge the unit itself. When a younger one has lost a single part, maybe a pressure switch, igniter, flame sensor or blower motor, a repair is right and that’s what we write up. A crack in the heat exchanger is different, because it’s a carbon monoxide risk: we leave the furnace off and plan the replacement. We say the same about a furnace that fails again and again, one whose parts are gone, or one that leaves a flat cold after every repair. For owners, timing matters too, since replacing in the fall avoids a tenant’s January no-heat call. Both prices go in writing.',
       },
       {
         title: 'Choosing the Right New Furnace in Over-the-Rhine',
-        body: 'The new furnace is sized to what that flat or house actually loses on a Cincinnati winter night, shared walls and tall ceilings included, not to the old label. Too big, and it short-cycles while one room roasts and another stays chilly. Gas service is common in Over-the-Rhine, so gas furnaces usually stay gas, and units with no gas line keep electric heat. A building on a boiler and radiators needs a boiler, since a furnace would mean new ducts. A new gas line or meter goes through Duke Energy. We check the venting and ducts, pull the mechanical permit and carry the old furnace out.',
+        body: 'The new furnace is sized to what that flat or house actually loses on a Cincinnati winter night, shared walls and tall ceilings included, not to the old label. Too big, and it short-cycles while one room roasts and another stays chilly. Gas service is common in Over-the-Rhine, so gas furnaces usually stay gas, and units with no gas line keep electric heat. A building on a boiler and radiators needs a boiler, since a furnace would mean new ducts. Where a unit needs a new gas line or meter, that goes through Duke Energy. On every install we check the venting and ducts, pull the mechanical permit and carry the old furnace out.',
       },
       {
         title: 'Financing a New Furnace in Over-the-Rhine',
-        body: 'Financing is on offer for a new furnace in Over-the-Rhine. Credit gets decided the moment you’re approved, and paying it down early costs nothing extra. The flat-rate price is signed before anyone starts, so a furnace that quits during a cold snap gets replaced without waiting on savings. Owners with several flats in one building, or a few buildings in the neighborhood, can finance each replacement.',
+        body: 'Financing is on offer for a new furnace in Over-the-Rhine, with credit decided the moment you’re approved and nothing extra for paying it down early. Since the flat-rate price is signed before anyone starts, a furnace that quits during a cold snap gets replaced without waiting on savings. Owners with several flats in one building, or a few buildings in the neighborhood, can finance each replacement the same way.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Over-the-Rhine Choose Us for Furnace Installation',

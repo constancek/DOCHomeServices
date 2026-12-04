@@ -27,7 +27,7 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Northbrook',
-        body: 'Houses from this era usually got one fixture per hallway or family room, which leaves murky corners and a herd of lamps. Spacing fixes it. Cans parked too far apart leave dark strips, and cans crowded together wash the space out. We look at the room and the framing, decide where each light should land so it reaches the walkway, the couch or the desk, choose its housing, wire it, mount it and test it. Then you hear how many fixtures the room really needs. When an old light flickers, a new bulb and an LED-rated dimmer are worth a try.',
+        body: 'Houses from this era usually got one fixture per hallway or family room, which leaves murky corners and a herd of lamps. Recessed lights solve it only when the spacing is right, since cans parked too far apart leave dark strips and cans crowded together wash the space out. We look at the room and the framing, decide where each light should land so it reaches the walkway, the couch or the desk, choose its housing, wire it, mount it and test it, and only then tell you how many fixtures the room really needs. If an old light you already have starts to flicker, a new bulb and an LED-rated dimmer are worth a try before anything else.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Northbrook',
@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Northbrook',
-        body: 'LED cans keep going for years and run on a sliver of the power older bulbs needed. A shadowy bedroom corridor turns easy to walk at night. A kitchen gains steady light across its counters. A hall bath gets a trim made for steam. A finished lower level feels like part of the house rather than a cellar, and small spots can sit above a bookcase or a china cabinet.',
+        body: 'LED cans keep going for years and run on a sliver of the power older bulbs needed, and each room puts them to its own use. A shadowy bedroom corridor turns easy to walk at night, a kitchen gains steady light across its counters, and a hall bath gets a trim made for steam. Downstairs, a finished lower level feels like part of the house rather than a cellar, and small spots can sit above a bookcase or a china cabinet.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost for a house in Northbrook?',
-        a: 'Once positions are planned, you get one price that holds. Fixture count, how readily we get above the drywall and the cable involved determine it. Ceilings opened during a remodel are cheaper to work in. Financing is available to qualifying homeowners.',
+        a: 'Once positions are planned, you get one price that holds. Fixture count, how readily we get above the drywall and the cable involved determine it, so ceilings already opened during a remodel are cheaper to work in. Financing is available to qualifying homeowners.',
       },
       {
         q: 'Are recessed lights a good idea in a bathroom?',

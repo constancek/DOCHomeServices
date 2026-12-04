@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'More than half the homes in Pleasant Ridge, 53.8% by Census figures, date from 1939 or earlier, and two-families and small apartment buildings sit among the single houses along Montgomery Road and Ridge Avenue. Prewar houses weren’t built with ducts for cooling, and plaster makes adding them messy. A mini-split cools those rooms through a small opening in an outside wall. With 45% of homes rented, owners make that choice. You get a flat number before work, and if ductless won’t fix it, we say so.',
+    'More than half the homes in Pleasant Ridge, 53.8% by Census figures, date from 1939 or earlier, and two-families and small apartment buildings sit among the single houses along Montgomery Road and Ridge Avenue. Those prewar houses weren’t built with ducts for cooling, and adding them through plaster is messy work. A mini-split avoids that by cooling the rooms through a small opening in an outside wall. Since 45% of homes here are rented, it’s usually the owner who makes that choice. Either way, you get a flat number before work, and if ductless won’t fix it, we say so.',
   commonIntro:
     'Among the prewar houses and two-families of Pleasant Ridge, most ductless requests begin with one of these:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Pleasant Ridge, and Where It Doesn’t',
-        body: 'A mini-split is worth it in Pleasant Ridge when the ducts don’t go where you need cooling, or there aren’t any. Typical cases are a house with no ductwork, an attic bedroom, a back addition, and a two-family where each floor wants separate control. It isn’t worth it if central air works and a single room lags; a closed vent, a matted filter or a disconnected duct is a smaller bill, and we test for those before quoting. For a room used only now and then, a window unit is fine. And if the central AC is the real problem, ask us about AC Installation & Replacement. We price both.',
+        body: 'A mini-split is worth it in Pleasant Ridge when the ducts don’t go where you need cooling, or there aren’t any. Typical cases are a house with no ductwork, an attic bedroom, a back addition, and a two-family where each floor wants separate control. It isn’t worth it if central air works and a single room lags, because a closed vent, a matted filter or a disconnected duct is a smaller bill, and we test for those before quoting. For a room used only now and then, a window unit is fine, and if the central AC is the real problem, ask us about AC Installation & Replacement. Either way, we price both.',
       },
       {
         title: 'Choosing the Right Mini-Split in Pleasant Ridge',
-        body: 'In Pleasant Ridge, one bedroom or an attic is a single-zone job, a wall head and a condenser. Cooling an entire upper floor usually means multi-zone, with several heads on one condenser. Each room is sized from its own summer heat load, because an oversized head cools fast, cuts out and leaves the room damp. Heads go high, out of the way of curtains and furniture. The condenser takes a pad or wall bracket beside the house, and the line set and drain come through a small hole with a cover. Each system gets a dedicated circuit; older panels may need work first.',
+        body: 'In Pleasant Ridge, one bedroom or an attic is a single-zone job, a wall head and a condenser, while cooling an entire upper floor usually means multi-zone, with several heads on one condenser. Each room is sized from its own summer heat load, because an oversized head cools fast, cuts out and leaves the room damp. The heads go high on the wall, out of the way of curtains and furniture, and the condenser takes a pad or wall bracket beside the house. Between the two, the line set and drain come through a small hole with a cover. Each system also gets a dedicated circuit, and older panels may need work before that circuit can be added.',
       },
       {
         title: 'Financing a Mini-Split in Pleasant Ridge',
-        body: 'In Pleasant Ridge, mini-split installs can be financed. The credit answer is instant on approval, and early payoff carries no prepayment penalty. You approve one flat price before the work begins, and that’s the figure you finance, with nothing added later. Owners of a two-family or a small apartment building near Montgomery Road can finance mini-splits for every unit together.',
+        body: 'In Pleasant Ridge, mini-split installs can be financed, with an instant credit answer on approval and no prepayment penalty for paying early. You approve one flat price before the work begins, and that’s the figure you finance, with nothing added later. The same arrangement stretches to bigger jobs: owners of a two-family or a small apartment building near Montgomery Road can finance mini-splits for every unit together.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Ridge Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We’ve cooled attic bedrooms and second floors in prewar houses across Pleasant Ridge without opening plaster for ducts. Every technician we send is licensed and insured and has passed a background check and drug test.',
+      'We’ve cooled attic bedrooms and second floors in prewar houses across Pleasant Ridge without opening plaster for ducts. The technicians who do that work are licensed and insured, and every one has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'How much does mini-split installation cost in Pleasant Ridge?',

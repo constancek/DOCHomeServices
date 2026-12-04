@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'Millvale is mostly rentals: in the blocks around Beekman Street and Moosewood Avenue, Census figures show 91% of homes rented, and CMHA owns 1950s townhomes there, many renovated inside and out. A tankless switch is therefore the owner’s or manager’s decision. Electric heat is the most common here, and an electric on-demand heater draws hard on a panel, sometimes more than a townhome’s panel can give. For private owners, the whole job is priced before anyone starts.',
   emergencyParagraph:
-    'Water running out of the heater: close the cold handle beneath it, cut the breaker or gas, and tell management. A gas smell means leaving without touching a switch or pilot, then phoning the gas company outdoors. Carbon monoxide alarm: household out first. Babies, elders and sick family need hot water soonest. Same-day on most calls, weekends too.',
+    'If water is running out of the heater, close the cold handle beneath it, cut the breaker or gas, and tell management. If you smell gas, leave without touching a switch or pilot, then phone the gas company from outdoors. If the carbon monoxide alarm sounds, get the household out first. Babies, elders and sick family need hot water back soonest, and we reach most calls the same day, weekends too.',
   commonIntro:
     'For tenants, landlords and managers in Millvale, tankless calls usually start with one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Millvale',
-        body: 'An on-demand heater warms water in the moment it passes through, so a tenant halfway through a shower isn’t left with cold, and it bolts to a wall, which matters in a townhome utility closet. The panel is the first hurdle in Millvale: an electric model can ask for more current than an older panel has spare, so we measure before quoting. The number of taps used together comes next. In a small rental with a tank that still works, another tank is usually the better money, and we’ll say so. Owners can finance, with an instant credit decision and no prepayment penalty.',
+        body: 'An on-demand heater warms water in the moment it passes through, so a tenant halfway through a shower isn’t left with cold, and it bolts to a wall, which matters in a townhome utility closet. The panel is the first hurdle in Millvale: an electric model can ask for more current than an older panel has spare, so we measure before quoting. After that we look at how many taps run at the same time, since that sets how large a unit the place needs. In a small rental with a tank that still works, another tank is usually the better money, and we’ll say so. When tankless is the right call, owners can finance it, with an instant credit decision and no prepayment penalty.',
       },
       {
         title: 'Tankless Water Heater Repair in Millvale, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const millvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Managers in Millvale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'In Millvale our tankless work is mostly for rental owners and managers. Every technician is licensed and insured and has passed a background check and drug test, and prices are flat and approved up front.',
+      'In Millvale our tankless work is mostly for rental owners and managers, who often approve jobs without being on site. Every technician is licensed and insured and has passed a background check and drug test, and prices are flat and approved up front.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work on a rental in Millvale?',

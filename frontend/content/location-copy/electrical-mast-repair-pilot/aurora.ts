@@ -29,11 +29,11 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Aurora',
-        body: 'Plenty of older masts in Aurora can stay up with a little work, perhaps a replacement strap, a weatherhead gasket or new flashing at the roof. A pipe that has kinked, rusted at the threads or been mangled by a storm comes down instead. Jackets on the conductors that have cracked or gone chalky mean new wire, because rain sneaking past the weatherhead rides down inside that wire into the meter box and panel and corrodes lugs no one sees. Before a new mast is planned, the panel and meter socket get looked over, so the parts fit the house or building. Worn inside wiring may point to home rewiring.',
+        body: 'Plenty of older masts in Aurora can stay up with a little work, perhaps a replacement strap, a weatherhead gasket or new flashing at the roof. A pipe that has kinked, rusted at the threads or been mangled by a storm comes down instead. Jackets on the conductors that have cracked or gone chalky mean new wire, because rain sneaking past the weatherhead rides down inside that wire into the meter box and panel and corrodes lugs no one sees. Before a new mast is planned, the panel and meter socket get looked over so the parts fit the house or building, and if that look turns up worn wiring inside, it may point to home rewiring as well.',
       },
       {
         title: 'Storm Damage to Service Masts in Aurora',
-        body: 'In Aurora, bad weather sends us out to more masts than age does. Once a limb comes to rest on the overhead drop, it heaves on the pipe at the roof, and the pipe bends while the pole stands firm. Wind can do the same work over time. Worry when the roof flashing cracks or the drop’s clamp slips, because rain then gets inside and the utility keeps the power off until the entrance is sound. Storm damage on the owner’s side is a matter for the property insurance, not the utility. Afterward, look up from the street for a leaning mast or a tilted meter box.',
+        body: 'In Aurora, bad weather sends us out to more masts than age does. Once a limb comes to rest on the overhead drop, it heaves on the pipe at the roof, and the pipe bends while the pole stands firm; wind can do the same work over time. After a storm, look up from the street for a leaning mast or a tilted meter box. The real worry starts when the roof flashing cracks or the drop’s clamp slips, because rain then gets inside and the utility keeps the power off until the entrance is sound. Since that damage sits on the owner’s side, the repair is a matter for the property insurance, not the utility.',
       },
       {
         title: 'The Utility’s Side and Yours in Aurora',
@@ -42,7 +42,7 @@ export const aurora: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Mast Repair',
     whyParagraph:
-      'Before any quote, a licensed electrician goes over the mast, weatherhead and meter base, then sets the mast to code and reflashes where it meets the roof. We file the permit at booking and fix the price first.',
+      'Before we quote, a licensed electrician goes over the mast, weatherhead and meter base so the price covers what is actually wrong. The repair sets the mast to code and reflashes where it meets the roof. We file the permit at booking, and the price is fixed before anyone climbs to the roof.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a service mast in Aurora?',

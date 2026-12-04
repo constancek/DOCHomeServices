@@ -35,20 +35,20 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in the Villages of Roll Hill',
-        body: 'Near the Villages of Roll Hill, spas usually sit on a small concrete patio or a leveled spot on a sloping lot. We run outdoor wiring in conduit and fittings built for weather, so rain and freeze-thaw cycles can’t creep in. The disconnect is posted where the tub is in view but out of reach from the water. Every metal part near the spa is bonded, and the city’s electrical inspector signs off.',
+        body: 'Near the Villages of Roll Hill, spas usually sit on a small concrete patio or a leveled spot on a sloping lot, both out in the open. That exposure is why we run the outdoor wiring in conduit and fittings built for weather, so rain and freeze-thaw cycles can’t creep in. The disconnect is posted where the tub is in view but out of reach from the water, every metal part near the spa is bonded, and the city’s electrical inspector signs off on the finished work.',
       },
     ],
     whyTitle: 'Why Owners and Managers in the Villages of Roll Hill Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'A spa near the Villages of Roll Hill is safety work to our licensed electricians. They check the panel first, then put in the GFCI circuit, disconnect and bonding to code, at a price the owner approves.',
+      'A spa near the Villages of Roll Hill is safety work to our licensed electricians, so they check the panel before anything else. Then they put in the GFCI circuit, disconnect and bonding to code, at a price the owner approves.',
     sharedFaqs: [
       {
         q: 'What does hot tub wiring cost near the Villages of Roll Hill?',
-        a: 'One set price, given to the owner after we look at the panel and before work. What shapes it is the panel’s open space and capacity, how far the tub sits from the panel, and whether an upgrade is part of the job. Financing is available if you qualify.',
+        a: 'One set price, given to the owner after we look at the panel and before work. The panel shapes most of it, through its open space and capacity, and the rest comes from how far the tub sits from that panel and whether an upgrade is part of the job. Financing is available if you qualify.',
       },
       {
         q: 'How long does it take to wire a hot tub near the Villages of Roll Hill?',
-        a: 'One day covers most installs. A panel that needs attention first, or a tub placed down a slope far from the house, adds time. We write the expected schedule into the quote, so you can plan the delivery around it.',
+        a: 'One day covers most installs. A panel that needs attention first can stretch that, and so can a tub placed down a slope far from the house, which lengthens the run from the panel. We write the expected schedule into the quote, so you can plan the tub’s delivery around it.',
       },
       {
         q: 'Does a 1960s house near the Villages of Roll Hill need a panel upgrade for a spa?',

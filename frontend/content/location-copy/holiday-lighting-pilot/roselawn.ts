@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Off Reading Road, holiday lighting in Roselawn is split between single houses and small apartment houses of a few units each. Census figures show close to two in three households rent, and most houses went up around 1960, with low eaves, foundation hedges and a driveway. An apartment house may share one exterior outlet by its front door. Houses go to their owners, buildings to their landlords. Either way, we survey the front, track down every outside plug and settle a price on the design before any ladder unfolds.',
+    'Off Reading Road, holiday lighting in Roselawn is split between single houses and small apartment houses of a few units each. Census figures show close to two in three households rent, and most houses went up around 1960, with low eaves, foundation hedges and a driveway. An apartment house may share one exterior outlet by its front door, which limits what a display can run from. For a house we deal with the owner, and for an apartment building with the landlord. Either way, we survey the front, track down every outside plug and settle a price on the design before any ladder unfolds.',
   commonIntro:
     'Low 1960s eaves and plenty of small apartment houses set the pattern for holiday calls in Roselawn. Most owners and landlords phone about something here.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Roselawn',
-        body: 'Draw gets divided over several breakers, which matters when apartments share one front wall of a building. Exterior cords run through GFCI-guarded outlets and sealed, cold-rated plugs. Disconnect any strand with a split socket or scorched plug, and press reset on a tripped GFCI before calling. Mid-season failures bring a tech back out, and teardown day is reserved when you book installation.',
+        body: 'Draw gets divided over several breakers so no single circuit carries the whole display, which matters when apartments share one front wall of a building. Exterior cords run through GFCI-guarded outlets with sealed, cold-rated plugs to keep wet weather out of the connections. If a strand goes dark, disconnect it when a socket is split or a plug looks scorched, and press reset on a tripped GFCI before calling. Should something still fail mid-season, a tech comes back out, and since teardown day is reserved when you book installation, the lights come down without a second round of scheduling.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Holiday Lighting',
@@ -44,15 +44,15 @@ export const roselawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What do holiday lights cost to have installed in Roselawn?',
-        a: 'Home or building size, design complexity and materials determine it. Lighting just an eave line runs less than eaves plus hedges, a tree and path edging. Someone visits, looks it over and gives you a flat figure before anything gets hung.',
+        a: 'Home or building size, design complexity and materials determine it, so lighting just an eave line runs less than eaves plus hedges, a tree and path edging. Someone visits, looks it over and gives you a flat figure before anything gets hung.',
       },
       {
         q: 'How far in advance should residents reserve holiday lights in Roselawn?',
-        a: 'Sooner beats later, since the calendar fills from November and icy shingles stop safe roof work. Most homes are a single day. Booking installation also books January teardown, so everything comes down on a known date.',
+        a: 'Sooner beats later, since the calendar fills from November and icy shingles stop safe roof work. Most homes take a single day to install, and booking that day also books the January teardown, so everything comes down on a known date without a second call.',
       },
       {
         q: 'What do I actually get by hiring holiday light installers in Roselawn?',
-        a: 'No relative or tenant climbs a ladder in December, and January cleanup happens without anybody chasing it. Breaker planning also happens with the design, keeping the draw balanced and guarding every exterior cord with GFCI protection.',
+        a: 'You hand off the ladder work: no relative or tenant climbs a ladder in December, and January cleanup happens without anybody chasing it. The electrical side is handled too, since breaker planning happens with the design, keeping the draw balanced and guarding every exterior cord with GFCI protection.',
       },
     ],
   },

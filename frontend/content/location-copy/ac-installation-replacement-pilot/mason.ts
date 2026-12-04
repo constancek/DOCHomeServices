@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, the subdivisions filled up fast in the 1990s and 2000s, and the median house dates from 1996 by Census figures. The ductwork, the condenser slab and the outdoor disconnect were put in by the builder, so our job is pairing the new outdoor unit with the coil and furnace already inside. Townhomes are the snug ones, with air handlers wedged into a closet or up in the attic. You see a quote before a single bolt comes loose, and a fixable unit gets fixed.',
+    'In Mason, the subdivisions filled up fast in the 1990s and 2000s, and the median house dates from 1996 by Census figures. The ductwork, the condenser slab and the outdoor disconnect were put in by the builder, so our job is pairing the new outdoor unit with the coil and furnace already inside. Townhomes are the snug ones, with air handlers wedged into a closet or up in the attic. You see a quote before a single bolt comes loose, and a unit that can still be fixed gets fixed rather than replaced.',
   emergencyParagraph:
     'The National Weather Service averages about 21 days a year at 90F or higher, and losing cooling then is urgent with a grandparent, an infant or someone short of breath at home. If a breaker won’t stay reset, leave it off. Most swaps happen that day when we carry the right match, weekends too; if not, we say so.',
   commonIntro:
@@ -33,7 +33,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mason',
-        body: 'Capacity comes from a heat-gain calculation on your house, room by room, not from whatever the builder installed back in 1996. An oversized condenser satisfies the thermostat quickly, shuts down, and leaves the air muggy. We pair the outdoor section with the evaporator coil and the furnace blower it depends on, and inspect the duct runs, especially the long one feeding a bonus room. The permit is filed by us. Refrigerant is recovered from the old unit before it goes on our truck. Homes on electric heat can weigh a heat pump instead.',
+        body: 'Capacity comes from a heat-gain calculation on your house, room by room, not from whatever the builder installed back in 1996. Getting the size right matters, because an oversized condenser satisfies the thermostat quickly, shuts down, and leaves the air muggy. We pair the outdoor section with the evaporator coil and the furnace blower it depends on, and inspect the duct runs, especially the long one feeding a bonus room. We also file the permit, and refrigerant is recovered from the old unit before it goes on our truck. Homes on electric heat can weigh a heat pump instead.',
       },
       {
         title: 'Financing a New AC in Mason',
@@ -42,7 +42,7 @@ export const mason: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for AC Installation',
     whyParagraph:
-      'Original builder systems in Mason, in detached houses and townhomes alike, are a big share of our replacement work. Each technician is licensed, insured and background-checked, your price is fixed before we begin, and unsatisfactory work costs you nothing.',
+      'Original builder systems in Mason, in detached houses and townhomes alike, are a big share of our replacement work. Every technician who handles those swaps is licensed, insured and background-checked, your price is fixed before we begin, and unsatisfactory work costs you nothing.',
     sharedFaqs: [
       {
         q: 'How much does a new AC cost in Mason?',

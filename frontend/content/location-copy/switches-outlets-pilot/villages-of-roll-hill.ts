@@ -9,7 +9,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I book you to fix an outlet in my apartment in the Villages of Roll Hill?',
-      a: 'No, the office has to book it, because the building’s wiring is the property’s responsibility. Write down which outlet is dead, warm or sparking and hand it to management. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good and safe working order. We fix outlets, not leases',
+      a: 'No, the office has to book it, because the building’s wiring is the property’s responsibility. Write down which outlet is dead, warm or sparking and hand it to management, since Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good and safe working order. We fix outlets, not leases, so the request has to start with them.',
     },
     {
       q: 'Should a loose outlet near a child’s bed in the Villages of Roll Hill be reported?',
@@ -28,15 +28,15 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in the Villages of Roll Hill',
-        body: 'Picture a toddler’s wet hand on a hair dryer with a cracked cord. A GFCI is the outlet built for that moment, because it notices when less current comes back than went out and shuts off before the leak through that small body lasts. Water itself never trips it. Code asks for one by kitchen and bathroom sinks, in basements and garages, and on outside walls. Townhome kitchens and the bathroom vanity are where they count most in the Villages of Roll Hill, and managers can ask us to fit USB outlets in bedrooms where teenagers charge phones overnight',
+        body: 'Picture a toddler’s wet hand on a hair dryer with a cracked cord. A GFCI is the outlet built for that moment, because it notices when less current comes back than went out and shuts off before the leak through that small body lasts. Water itself never trips it; the leak does. Code asks for one by kitchen and bathroom sinks, in basements and garages, and on outside walls. In the Villages of Roll Hill, the townhome kitchens and the bathroom vanity are where they count most. While we are in those units, managers can also ask us to fit USB outlets in bedrooms where teenagers charge phones overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in the Villages of Roll Hill',
-        body: 'Residents in the Villages of Roll Hill can rule out two or three simple causes before writing up a work order. Press reset on the GFCI by the kitchen sink and the one in the bathroom, since either may feed the dead outlet. If the unit has its own breaker panel, look for a breaker pointing the wrong way and flip it back once. Try the wall switches near the door as well. USB ports or a smart switch would be nice to have, but they repair nothing. Heat, buzzing, scorching or sparks, or a breaker that pops again straight away, go to management for us',
+        body: 'Residents in the Villages of Roll Hill can rule out two or three simple causes before writing up a work order. Start by pressing reset on the GFCI by the kitchen sink and the one in the bathroom, since either may feed the dead outlet further down the line. If the unit has its own breaker panel, look for a breaker pointing the wrong way and flip it back once, then try the wall switches near the door, because some outlets only come alive when a switch is on. USB ports or a smart switch would be nice to have, but they repair nothing, so they can wait. Heat, buzzing, scorching or sparks, or a breaker that pops again straight away, point to a real fault, and those go to management for us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in the Villages of Roll Hill',
-        body: 'When management asks for extra outlets in the Villages of Roll Hill, we first test the unit’s panel and its cable, since a renovated building can still lack breaker space. When it is, or a run of wire is past its useful life, Electrical Panel Replacement or Home Rewiring appears as its own line beside the outlet price, for the owner to accept or not. Inspection Bureau, Inc. (IBI) reviews the electrical permit, and we file it where needed',
+        body: 'When management asks for extra outlets in the Villages of Roll Hill, we first test the unit’s panel and its cable, since a renovated building can still lack breaker space. If the panel is short of space, or a run of wire is past its useful life, Electrical Panel Replacement or Home Rewiring appears as its own line beside the outlet price, for the owner to accept or not. Inspection Bureau, Inc. (IBI) reviews the electrical permit, and we file it where needed.',
       },
     ],
     whyTitle: 'Why Residents and Managers in the Villages of Roll Hill Choose Us for Switches and Outlets',

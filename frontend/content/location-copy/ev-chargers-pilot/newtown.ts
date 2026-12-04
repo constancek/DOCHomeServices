@@ -27,7 +27,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Newtown',
-        body: 'Control is most of the value. You pick when the car charges, and many utilities reward overnight use with lower off-peak rates, so call yours. Charging at home typically undercuts public stations, and a Level 2 unit outpaces a household outlet by a wide margin, shrinking downtime between drives. Nobody waits in line at a public plug either. Professional installation gets breaker size, wiring and grounding right, keeping the circuit cool and sparing the panel. As more neighbors go electric, a charger already mounted is something future buyers will notice in Newtown.',
+        body: 'Control is most of the value. You pick when the car charges, and many utilities reward overnight use with lower off-peak rates, so call yours. Charging at home typically undercuts public stations, and a Level 2 unit outpaces a household outlet by a wide margin, shrinking downtime between drives without any waiting in line at a public plug. Professional installation gets breaker size, wiring and grounding right, keeping the circuit cool and sparing the panel. And as more neighbors go electric, a charger already mounted is something future buyers will notice in Newtown.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Newtown',
@@ -44,15 +44,15 @@ export const newtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of an EV charger installation in Newtown?',
-        a: 'A flat rate follows our panel check, and three things shape it. They’re the charger, the wire distance from panel to parking spot, and whatever work the panel needs. You see the full price before we begin, and financing is offered.',
+        a: 'A flat rate follows our panel check, and three things shape it: the charger, the wire distance from panel to parking spot, and whatever work the panel needs. You see the full price before we begin, and financing is offered.',
       },
       {
         q: 'How long should an EV charger installation take in Newtown?',
-        a: 'Most need several hours. Budget for a longer job when the panel needs upgrading, and we’ll share the schedule before starting. Townhouse jobs sometimes wait on association approval, so settle that before booking and expect a heads-up before the power goes off.',
+        a: 'Most need several hours, though a panel upgrade makes for a longer job, and we’ll share the schedule before starting. Townhouse jobs sometimes wait on association approval, so settle that before booking, and expect a heads-up before the power goes off.',
       },
       {
         q: 'Can a handy homeowner put in an EV charger in Newtown?',
-        a: 'We’d discourage it. Breaker and wire must match the charger, the load calculation must prove the panel can carry it, and the job demands a permit plus inspection. Botch any of those and a circuit can run hot.',
+        a: 'We’d discourage it, because three things all have to be right. The breaker and wire must match the charger, the load calculation must prove the panel can carry it, and the job demands a permit plus inspection. Botch any one of those and a circuit can run hot.',
       },
     ],
   },

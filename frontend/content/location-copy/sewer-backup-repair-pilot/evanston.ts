@@ -4,7 +4,7 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Roots in old clay or cast-iron laterals cause most backups we clear in Evanston, the former village of Idlewood that Cincinnati annexed in 1903. About seven in ten homes went up before 1940, by Census count, and the basement floor drain is usually the lowest opening. Six in ten homes are detached houses, and two-family houses send both units down one pipe. When the clog sits in the MSD main, our footage proves it. Your signature on a written flat figure comes before any cutting.',
   emergencyParagraph:
-    'Basement sewage in Evanston is a germ problem, so small children and pets keep upstairs. Upstairs, nobody flushes, showers or starts a load, since it all lands in that basement. If it keeps rising and the main valve is safe to reach, close it. MSD needs a report inside 48 hours. A plumber is usually there that day, weekends too.',
+    'Basement sewage in Evanston is a germ problem, so keep small children and pets upstairs. Nobody upstairs should flush, shower or start a load either, since all of that water lands in the basement. If it keeps rising and the main valve is safe to reach, close it. MSD needs a report inside 48 hours, and a plumber is usually there that day, weekends too.',
   commonIntro:
     'Evanston’s pre-war houses and two-family homes usually show a closing sewer in one of these ways.',
   localFaqs: [

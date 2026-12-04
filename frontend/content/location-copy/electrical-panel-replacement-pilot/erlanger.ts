@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Erlanger’s housing leans mid-century, Census figures show, with roughly half its homes dating from the 1950s, 60s and 70s, when panels were sized for much lighter use. Add central air, an electric range and the electric heat about four in ten homes here rely on, and those panels hit their limit. Close to a third of homes are rented, many in apartment buildings. We open the panel, look at its breakers, feeders and meter base, say if a repair will do, and fix the price before removal.',
+    'Erlanger’s housing leans mid-century, Census figures show, with roughly half its homes dating from the 1950s, 60s and 70s, when panels were sized for much lighter use. Add central air, an electric range and the electric heat about four in ten homes here rely on, and those panels hit their limit. Close to a third of homes are rented, many in apartment buildings, and whoever calls, we start the same way: we open the panel, look at its breakers, feeders and meter base, say if a repair will do, and fix the price before removal.',
   emergencyParagraph:
-    'Don’t sit on a panel that’s hot, humming, sparking or smells of burning, or on a breaker that won’t stay on; phone us today. A panel wet from a leak is hands off. Reach for a breaker only if nothing nearby is damp. With fire or smoke, get everyone out and call 911. Most calls are same day, weekends included.',
+    'Don’t sit on a panel that’s hot, humming, sparking or smells of burning, or on a breaker that won’t stay on; phone us today. While you wait, keep your hands off a panel wet from a leak, and reach for a breaker only if nothing nearby is damp. With fire or smoke, get everyone out and call 911. Most calls are same day, weekends included.',
   commonIntro:
     'In the mid-century neighborhoods and apartment buildings around Erlanger, these signs come up most often:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Erlanger',
-        body: 'A mid-century house in Erlanger was wired for a fraction of what runs through it now. A new panel lets central air, electric heat and a modern kitchen share the house without breakers dropping, with slots spare for a charger, heat pump or hot tub. Leftover fuses go. Every breaker gets a label, handy for you and for whoever works on the place next. Apartment owners hear from tenants less once unit panels are new. And buyers’ home inspectors look hard at panels, so a fresh one keeps that line of the report short.',
+        body: 'A mid-century house in Erlanger was wired for a fraction of what runs through it now. A new panel lets central air, electric heat and a modern kitchen share the house without breakers dropping, with slots spare for a charger, heat pump or hot tub. Any leftover fuses go, and every breaker gets a label, which helps you now and whoever works on the place next. For apartment owners, new unit panels mean hearing from tenants less often. And at sale time, buyers’ home inspectors look hard at panels, so a fresh one keeps that line of the report short.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Erlanger',
-        body: 'Being from the 1950s doesn’t sentence a panel to the scrap pile. When one breaker no longer latches, a terminal has cooked its wire, or a single circuit keeps faulting, we repair it and leave the box. Fuses, a panel where every space is taken, char along the bus bars, or a make whose parts went out of production tip it toward a new panel. Both options are on the quote, and you pick. First, try a clean reset on the tripped breaker. Then check whether a GFCI has tripped somewhere, since one by a sink or in the garage can kill plain outlets in other rooms.',
+        body: 'Being from the 1950s doesn’t sentence a panel to the scrap pile. Before calling, try a clean reset on the tripped breaker, then check whether a GFCI has tripped somewhere, since one by a sink or in the garage can kill plain outlets in other rooms. When one breaker no longer latches, a terminal has cooked its wire, or a single circuit keeps faulting, we repair it and leave the box. Fuses, a panel where every space is taken, char along the bus bars, or a make whose parts went out of production tip it toward a new panel. Both options are on the quote, and you pick.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Erlanger',
-        body: 'Sizing comes from the house as it actually runs, electric heat and air conditioning counted, plus what’s planned next. The old box’s size isn’t copied. When the meter base or the service line is worn too, the job widens, and the quote says so before you approve. Duke Energy Kentucky cuts and restores the power at its meter. We handle the permit and line up the inspection ourselves.',
+        body: 'Sizing comes from the house as it actually runs, electric heat and air conditioning counted, plus what’s planned next, rather than copying the old box’s size. When the meter base or the service line is worn too, the job widens, and the quote says so before you approve. On the day, Duke Energy Kentucky cuts and restores the power at its meter, while we handle the permit and line up the inspection ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Electrical Panel Replacement',

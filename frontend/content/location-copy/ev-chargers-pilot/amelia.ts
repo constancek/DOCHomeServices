@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Much of Amelia is newer than people assume. The Census median sits at 1995, and upward of two in five homes have gone up since 2000, so panel space is rarely the first obstacle. Electricity is. About three homes in five heat with it, and a charger asking for power on a January night competes with the heat pump or electric furnace. Load management often settles that. Our electrician reads the panel and the load first, says if Level 1 will do, and prices it before wiring.',
+    'Much of Amelia is newer than people assume. The Census median sits at 1995, and upward of two in five homes have gone up since 2000, so panel space is rarely the first obstacle; electricity is. About three homes in five heat with it, and a charger asking for power on a January night competes with the heat pump or electric furnace. Load management often settles that by sharing the available capacity between them. Our electrician reads the panel and the load first, says if Level 1 will do, and prices it before wiring.',
   commonIntro:
     'Newer houses, apartment complexes and plenty of electric heat shape the charger requests we see around Amelia, and four keep coming back:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Amelia',
-        body: 'Control over timing is the quiet advantage. With a Level 2 unit on the wall, you choose when the car draws power in Amelia, and many utilities bill late-night electricity at a lower rate, so ask yours. Plugging in at your own place usually undercuts what public chargers cost in the first place. It is also far quicker than a wall socket, so an evening on the charger adds a lot more range and the car is ready before you are. Correct breaker sizing, wire and grounding keep the circuit from running hot, which matters in an all-electric house. Buyers are starting to want chargers too.',
+        body: 'Control over timing is the quiet advantage. With a Level 2 unit on the wall, you choose when the car draws power in Amelia, and many utilities bill late-night electricity at a lower rate, so ask yours. Plugging in at your own place usually undercuts what public chargers cost in the first place. It is also far quicker than a wall socket, so an evening on the charger adds a lot more range and the car is ready before you are. Correct breaker sizing, wire and grounding keep the circuit from running hot, which matters in an all-electric house. And when the house eventually sells, a charger already on the wall is something buyers are starting to want.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Amelia',
@@ -52,7 +52,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'Could I put in an EV charger without an electrician in Amelia?',
-        a: 'We’d steer you away from that. Choosing the breaker and wire, working out the load, and getting Clermont County’s permit and inspection are electrician’s work. In an all-electric house, the load math is the step people skip, and it’s what keeps the breaker from tripping on the coldest nights.',
+        a: 'We’d steer you away from that. Choosing the breaker and wire, working out the load, and getting Clermont County’s permit and inspection are all electrician’s work, and each step depends on the one before. In an all-electric house, the load math is the step people skip, and it’s what keeps the breaker from tripping on the coldest nights, when the heat and the charger are both pulling power.',
       },
     ],
   },

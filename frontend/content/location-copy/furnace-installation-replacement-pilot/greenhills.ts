@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, a new furnace often doesn’t go in a basement at all. The village’s original plans never included basements, so in many of the townhomes and early houses the furnace sits in a first-floor closet or a crawl space, and getting the old unit out takes planning. Census figures put 52.1% of homes here in the 1940s and 1950s, with 71.1% heating on gas. Later houses are usually a simpler swap. We size and price it flat before starting, and say so if a repair will do.',
+    'In Greenhills, a new furnace often doesn’t go in a basement at all. Census figures put 52.1% of homes here in the 1940s and 1950s, with 71.1% heating on gas, and the village’s original plans never included basements. So in many of the townhomes and early houses the furnace sits in a first-floor closet or a crawl space, and getting the old unit out takes planning, while later houses are usually a simpler swap. We size and price it flat before starting, and say so if a repair will do.',
   emergencyParagraph:
-    'When a crawl-space furnace quits, January lows near 23F (NOAA normals) leave a townhome cold fast. Should you smell gas, step out to the yard without working any switch and phone the gas company from there. A carbon monoxide alarm means the household leaves first. Infants and older relatives are most at risk. Replacement is usually same-day, weekends included.',
+    'When a crawl-space furnace quits, January lows near 23F (NOAA normals) leave a townhome cold fast, and infants and older relatives are most at risk. Should you smell gas, step out to the yard without working any switch and phone the gas company from there, and if a carbon monoxide alarm sounds, the household leaves first. Replacement is usually same-day, weekends included.',
   commonIntro:
     'In the townhomes, row units and postwar houses of Greenhills, these signs usually mean it’s time for a new furnace:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Greenhills',
-        body: 'We size it to your home, working out the heat it loses on a Cincinnati winter night, not reading the old label. A furnace that’s too big for a townhome short-cycles and heats unevenly. It also has to fit the closet or crawl space it’s going into, so we measure that first. Gas homes stay on gas; electric homes stay electric unless a gas line is available. We check the venting, the gas line and the ducts, pull the village permit, and take the old furnace with us. A new furnace also runs quieter, which matters in a closet beside the living room.',
+        body: 'We size it to your home, working out the heat it loses on a Cincinnati winter night, not reading the old label, because a furnace that’s too big for a townhome short-cycles and heats unevenly. It also has to fit the closet or crawl space it’s going into, so we measure that first, and a new furnace runs quieter, which matters in a closet beside the living room. Gas homes stay on gas; electric homes stay electric unless a gas line is available. We check the venting, the gas line and the ducts, pull the village permit, and take the old furnace with us.',
       },
       {
         title: 'Financing a New Furnace in Greenhills',

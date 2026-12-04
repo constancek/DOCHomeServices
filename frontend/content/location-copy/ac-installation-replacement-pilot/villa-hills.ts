@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Villa Hills is a hilltop town of ranches, split-levels and two-stories, and Census figures put its median year built at 1981, with 45.2% of houses from 1960 to 1979. Most were built with ducts, so a new AC ties into what’s there, though we check whether the returns in older split-levels can carry enough air. Plenty of these houses are on a second or third outdoor unit already. A fixed price comes before any work, and if a single part is all it takes, that’s our quote.',
+    'Villa Hills is a hilltop town of ranches, split-levels and two-stories, and Census figures put its median year built at 1981, with 45.2% of houses from 1960 to 1979. Most were built with ducts, so a new AC ties into what’s there, though we check whether the returns in older split-levels can carry enough air. Plenty of these houses are already on a second or third outdoor unit, so the job is often replacing a replacement. A fixed price comes before any work, and if a single part is all it takes, that’s our quote.',
   emergencyParagraph:
-    'A split-level’s top floor gets stuffy within hours once the AC quits, and this area sees about 21 days a year at 90F or above (National Weather Service). Aging parents, infants and anyone with a heart or lung condition feel it worst. A burning smell means leave it off. Our crews often swap a stocked condenser that afternoon, Saturdays included.',
+    'A split-level’s top floor gets stuffy within hours once the AC quits, and this area sees about 21 days a year at 90F or above (National Weather Service). Aging parents, infants and anyone with a heart or lung condition feel it worst. If you notice a burning smell from the unit, leave it off until we look. Our crews often swap a stocked condenser that afternoon, Saturdays included.',
   commonIntro:
     'Split-levels and ranches in Villa Hills tend to show one of these before the outdoor unit gives out for good.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Villa Hills, and When a Repair Will Do',
-        body: 'Start with the equipment’s own record. A capacitor, a contactor, an outdoor fan motor or a leaking service valve on a fairly young system is a fix, and we price it that way. A compressor that has grounded out, an evaporator coil full of pinhole leaks, the same unit failing again before Labor Day, or parts that have gone obsolete all push toward a new system. Upstairs rooms that never catch up through repair after repair are another sign. Spring is a calmer time to make the change than the first hot week. You hold both quotes and choose.',
+        body: 'Start with the equipment’s own record. A capacitor, a contactor, an outdoor fan motor or a leaking service valve on a fairly young system is a fix, and we price it that way. A compressor that has grounded out, an evaporator coil full of pinhole leaks, the same unit failing again before Labor Day, or parts that have gone obsolete all push toward a new system. Upstairs rooms that never catch up through repair after repair are another sign. Spring is a calmer time to make the change than the first hot week, and either way you hold both quotes and choose.',
       },
       {
         title: 'Choosing the Right New AC in Villa Hills',
@@ -37,12 +37,12 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Villa Hills',
-        body: 'This month’s checking account doesn’t have to cover the whole condenser. With financing, the credit answer comes back at the table once you’re approved, and clearing the balance early carries no fee. Since the flat price is agreed before we pull the old unit, the swap happens during the hot week it’s needed, not after a few more paychecks come in.',
+        body: 'This month’s checking account doesn’t have to cover the whole condenser, because the replacement can go on financing. The credit answer comes back at the table once you’re approved, and clearing the balance early carries no fee. Since the flat price is agreed before we pull the old unit, the swap happens during the hot week it’s needed, not after a few more paychecks come in.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for AC Installation',
     whyParagraph:
-      'Most installs we do in Villa Hills are ranches, split-levels and two-stories from the 1970s and 1980s with basement furnaces. Background-checked, licensed and insured technicians, no overtime charges, and a promise that we make it right or you don’t pay.',
+      'Most installs we do in Villa Hills are ranches, split-levels and two-stories from the 1970s and 1980s with basement furnaces. Our technicians are background-checked, licensed and insured, we charge no overtime, and we promise to make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a replacement AC in Villa Hills?',

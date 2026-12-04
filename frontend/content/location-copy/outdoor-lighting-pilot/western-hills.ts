@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills is a loose name rather than a neighborhood, covering city streets, Cheviot and a slice of Green Township, and outdoor lighting there usually means a mid-century house with a stoop lamp, a driveway down one side and a patio poured out back years later. Census figures for its two ZIP codes show most homes built between 1940 and 1970, the 1950s busiest of all. Your jurisdiction decides the permit, not the design. We pace the yard, meter the circuit and settle a figure before digging.',
+    'Western Hills is a loose name rather than a neighborhood, covering city streets, Cheviot and a slice of Green Township, and outdoor lighting there usually means a mid-century house with a stoop lamp, a driveway down one side and a patio poured out back years later. Census figures for its two ZIP codes show most homes built between 1940 and 1970, the 1950s busiest of all. Because the area spans the city, Cheviot and the township, your jurisdiction decides the permit, not the design. We pace the yard, meter the circuit and settle a figure before digging.',
   commonIntro:
     'Postwar lots on the west side bring the same handful of lighting complaints to Western Hills, and these four lead.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Western Hills',
-        body: 'On a postwar lot in Western Hills, the lamps fastened to the house run line-voltage and light the stoop, the side door by the driveway and any motion-sensing flood over the gate or garage. Out in the yard, a 12-volt transformer powers path lights along the walk and the driveway edge, an uplight or two at the base of a shade tree and soft lighting around the patio. Every outdoor fixture needs a wet-location rating, because indoor lamps rust or short within a season or two. All of it is LED. When something quits, a new bulb, the switch, the breaker and any tripped GFCI are the places to start.',
+        body: 'On a postwar lot in Western Hills, the lamps fastened to the house run line-voltage and light the stoop, the side door by the driveway and any motion-sensing flood over the gate or garage. Out in the yard, a 12-volt transformer powers path lights along the walk and the driveway edge, an uplight or two at the base of a shade tree and soft lighting around the patio. Every outdoor fixture needs a wet-location rating, because indoor lamps rust or short within a season or two. Everything we fit is LED, and when a light does quit, a new bulb, the switch, the breaker and any tripped GFCI are the places to start.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Western Hills',
@@ -39,7 +39,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Western Hills',
-        body: 'West-side winters bring rain, snow and about 100 nights a year at or below freezing in NOAA normals, so every run is outdoor-rated, every splice sealed and every circuit GFCI-protected. A new patio circuit, cable under the lawn or a switch indoors is priced first. Inspection Bureau, Inc. (IBI) reviews electrical permits on city streets and in Green Township, and for a Cheviot address we take the permit through the city.',
+        body: 'West-side winters bring rain, snow and about 100 nights a year at or below freezing in NOAA normals, so every run is outdoor-rated, every splice sealed and every circuit GFCI-protected. Any new patio circuit, cable under the lawn or switch indoors is priced first, and the permit follows your address: Inspection Bureau, Inc. (IBI) reviews electrical permits on city streets and in Green Township, and for a Cheviot address we take the permit through the city.',
       },
     ],
     whyTitle: 'Why West-Side Homeowners in Western Hills Choose Us for Outdoor Lighting',

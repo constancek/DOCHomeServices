@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Most Newtonsville houses went up between the 1960s and 1990s, so the wiring is usually grounded and in fair shape, and few people here need a rewire. What we do find is load. Census figures put more than half the homes around Newtonsville, now part of Wayne Township, on electric heat, with almost no natural gas, and that heat shares a panel with everything added since. A full inspection tells you how much room is left before a sale, a purchase or a new heat pump.',
+    'Most houses in Newtonsville went up between the 1960s and 1990s, so the wiring is usually grounded and in fair shape, and few people here need a rewire. What we do find is load. Census figures put more than half the homes around Newtonsville, now part of Wayne Township, on electric heat, with almost no natural gas, and that heat shares a panel with everything added since. A full inspection tells you how much room is left on that panel before a sale, a purchase or a new heat pump.',
   commonIntro:
     'In the ranches, split-levels and manufactured homes around Newtonsville, these are the findings that come up again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of calls end before we arrive. A dead bathroom outlet in a Newtonsville ranch usually traces to a GFCI that popped somewhere else, often out in the garage or on an exterior wall; press its reset. A breaker that flips once and then holds isn’t a reason to book. Neither is a newer house that the buyer’s home inspector passed without notes. Do book when flicker spreads across circuits, extension cords have turned into fixtures, or you’re about to sell, buy or hang a big electric load on a house that hasn’t seen electrical work in years.',
+        body: 'Plenty of calls end before we arrive. A dead bathroom outlet in a ranch in Newtonsville usually traces to a GFCI that popped somewhere else, often out in the garage or on an exterior wall, so find it and press its reset. A breaker that flips once and then holds isn’t a reason to book, and neither is a newer house that the buyer’s home inspector passed without notes. Do book when flicker spreads across circuits, extension cords have turned into fixtures, or you’re about to sell, buy or hang a big electric load on a house that hasn’t seen electrical work in years.',
       },
       {
         title: 'Inspection, Repair or Rewire in Newtonsville?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Mount Repose, between Milford and Goshen, is mostly owner-occupied houses, so a repipe here often follows polybutylene letting go at its fittings, a string of leaks that won’t quit, or an addition about to open walls. The median house here went up in 1978, Census figures show, with about four in ten homes from the 1960s and 1970s, which makes a blend of older and newer pipe likelier than galvanized end to end. More than eight in ten are detached. We inspect it all, and you sign the price beforehand.',
+    'Mount Repose, between Milford and Goshen, is mostly owner-occupied houses, so a repipe here often follows polybutylene letting go at its fittings, a string of leaks that won’t quit, or an addition about to open walls. The median house here went up in 1978, Census figures show, with about four in ten homes from the 1960s and 1970s, which makes a blend of older and newer pipe likelier than galvanized end to end. With more than eight in ten detached, each house has its own system to read, and we inspect all of it before you sign the price.',
   commonIntro:
     'Houses from the 1960s onward around Mount Repose tend to warn like this before a repipe.',
   localFaqs: [

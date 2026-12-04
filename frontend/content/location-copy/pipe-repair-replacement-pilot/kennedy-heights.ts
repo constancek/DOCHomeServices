@@ -4,7 +4,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'Kennedy Heights was annexed by Cincinnati in 1914, and Census figures put its typical home at 1944, with nearly half built in 1939 or earlier. In houses of that era, galvanized steel was the usual supply pipe, and decades of rust have narrowed it from the inside well before any drip appears. About four in ten households rent, many in doubles and small apartment buildings. Owners and managers see the failing pipe and a written flat rate before we cut into anything.',
   emergencyParagraph:
-    'When a pipe bursts upstairs in a double, water reaches the downstairs flat fast, and it keeps coming until someone shuts the main. Mold from soaked walls bothers residents with asthma most. January lows close to 23°F can freeze pipe running along an outside wall. Most burst pipes in Kennedy Heights get a plumber that same day, weekends too.',
+    'When a pipe bursts upstairs in a double, water reaches the downstairs flat fast, and it keeps coming until someone shuts the main. Walls left soaked can grow mold, which bothers residents with asthma most. Pipe running along an outside wall is the most exposed, since January lows close to 23°F can freeze it. Most burst pipes in Kennedy Heights get a plumber that same day, weekends too.',
   commonIntro:
     'Across the older houses, doubles and apartment blocks of Kennedy Heights, failing pipe tends to show itself like this.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'Who pays for a pipe repair in a rented unit in Kennedy Heights?',
-      a: 'The landlord arranges and pays for it. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the fixtures they supply working and safe. As a tenant, report the leak in writing and close the fixture’s shutoff if you can reach it. We fix pipes and leave leases to others, and we book the visit once the owner approves the rate.',
+      a: 'The landlord arranges and pays for it, because ORC 5321.04 (A)(4) obliges Ohio landlords to keep the fixtures they supply working and safe. Your part as a tenant is to report the leak in writing and close the fixture’s shutoff if you can reach it, which limits the damage while you wait. We fix pipes and leave leases to others, so we book the visit once the owner approves the rate.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Kennedy Heights',
-        body: 'Rust is behind most of it in Kennedy Heights. Galvanized supply pipe, standard from the 1920s through the 1950s, closes up from within until the flow fades and a threaded joint finally weeps. Cast-iron drains in the pre-war houses wear thin along the bottom, and roots can enter an old drain line at a cracked joint. Valves left untouched for years seize, then leak once forced. Pouring harsh drain cleaner into lines this old speeds the corrosion. Each cause calls for a different repair, so we confirm it with a camera or leak detection before giving you a price.',
+        body: 'Rust is behind most of it in Kennedy Heights. Galvanized supply pipe, standard from the 1920s through the 1950s, closes up from within until the flow fades and a threaded joint finally weeps. Cast-iron drains in the pre-war houses wear thin along the bottom, and roots can enter an old drain line at a cracked joint. Valves left untouched for years seize, then leak once forced. Harsh drain cleaner poured into lines this old only speeds that corrosion. Since each cause calls for a different repair, we confirm it with a camera or leak detection before giving you a price.',
       },
       {
         title: 'Pipe Repair or Replacement in Kennedy Heights',

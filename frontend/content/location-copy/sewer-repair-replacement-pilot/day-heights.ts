@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'In Day Heights, the sewer usually in trouble is a lateral laid when the house was new, in the 1950s or 1960s, and roots have long worked its seams. Census figures place the median house at 1969, and every home is detached, so each tends to have a private run to the main. Pipe from that period was often clay or cast iron, and a long run under shade trees offers roots more seams to try. You watch the footage and approve a written flat price before digging.',
   emergencyParagraph:
-    'A lateral that collapses can send raw waste across the basement floor. Toddlers, and adults whose immune defenses are weak, should stay upstairs, and the household should stop using water until the pipe is clear. Most sewer calls in Day Heights get a plumber out the same day, on weekends as well.',
+    'A lateral that collapses can send raw waste across the basement floor, so toddlers, and adults whose immune defenses are weak, should stay upstairs. The household should stop using water until the pipe is clear, since every flush or drained sink adds to what is already on the floor. Most sewer calls in Day Heights get a plumber out the same day, on weekends as well.',
   commonIntro:
     'Under the 1950s and 1960s houses in Day Heights, an ageing lateral tends to speak up in these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Day Heights',
-        body: 'Roots head the list in Day Heights. A lateral set in the 1950s or 1960s has seams that slacken with age, and roots from yard trees find them and swell inside until the pipe fractures or chokes. Old cast iron scales from the inside, shrinking the opening. Ground under a long run can subside, forming a sag where waste parks and hardens into recurring stoppages. Pipe that has lost its round shape may cave in. Each problem takes a different remedy, so the camera inspection happens first and the quote follows.',
+        body: 'Roots head the list in Day Heights. A lateral set in the 1950s or 1960s has seams that slacken with age, and roots from yard trees find them and swell inside until the pipe fractures or chokes. Age works on the pipe in other ways as well. Old cast iron scales from the inside, shrinking the opening, and ground under a long run can subside, forming a sag where waste parks and hardens into recurring stoppages. Pipe that has lost its round shape may cave in altogether. Each problem takes a different remedy, so the camera inspection happens first and the quote follows.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Day Heights',

@@ -4,7 +4,7 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'More than half the houses in Bromley, 51.7% by Census figures, date from 1939 or earlier, and nearly all stand alone on low ground by the Ohio River. None were built for ducted cooling, so a mini-split is the usual way an upstairs bedroom gets cold air, its outdoor half hung on a wall bracket or set on a little pad near the back door. Most are owner-occupied, so you’re usually the one we deal with. We name the fault and its price before opening anything.',
   emergencyParagraph:
-    'Summers along the river bring Bromley about 21 days a year of 90F or worse, the National Weather Service says. An upstairs bedroom with no cooling wears hard on grandparents, infants and anyone sick. A head pouring water, or a breaker that won’t stay up, means leave the system dead. Weekday or weekend, most calls get a technician that day.',
+    'Summers along the river bring Bromley about 21 days a year of 90F or worse, the National Weather Service says, and an upstairs bedroom with no cooling wears hard on grandparents, infants and anyone sick. If a head is pouring water or a breaker won’t stay up, leave the system dead until we see it, since running it can make the damage worse. Weekday or weekend, most calls get a technician that day.',
   commonIntro:
     'Bromley is a small river city of older houses, and its ductless calls show it. Four problems lead the list.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bromley: LocationServiceCopy = {
     },
     {
       q: 'What permit does a mini-split replacement in Bromley need?',
-      a: 'A permit is required in Kentucky to replace a heat pump or condensing unit, and swapping a ductless system counts. Bromley’s permits come through Planning and Development Services of Kenton County, and we file the application. Repairs need nothing filed.',
+      a: 'A permit is required in Kentucky to replace a heat pump or condensing unit, and swapping a ductless system counts. Bromley’s permits come through Planning and Development Services of Kenton County, and we file the application for you. A repair on the existing system is different and needs nothing filed.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Try what costs nothing first. Tired remote batteries, or the controller left on its fan setting instead of cooling or heating, make a good system look broken. Both the panel breaker and the disconnect block in the box by the condenser need to be in. Swing up the front of the indoor unit, carry the mesh to the sink, rinse it and let it air-dry. Sweep leaves and grit off the outdoor fins. If the power blinked, rest the breaker and switch it back. Cold air again means you’re done. Water at the head, iced lines, a code that comes back or a damp, musty smell means we’re needed.',
+        body: 'Try what costs nothing first. Tired remote batteries, or the controller left on its fan setting instead of cooling or heating, make a good system look broken. Both the panel breaker and the disconnect block in the box by the condenser need to be in. Next, swing up the front of the indoor unit, carry the mesh to the sink, rinse it and let it air-dry, then sweep leaves and grit off the outdoor fins. If the power blinked, rest the breaker for a moment and switch it back. Cold air again means you’re done. Water at the head, iced lines, a code that comes back or a damp, musty smell means we’re needed.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Bromley',
@@ -42,7 +42,7 @@ export const bromley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a mini-split repair cost in Bromley?',
-        a: 'What failed, which part, and the climb or crawl to reach it set the price. A condenser up on a bracket takes longer than one sitting on a pad. The error code comes first, then one flat price, then your yes. Weekends carry no overtime.',
+        a: 'The price comes down to what failed, which part it needs, and the climb or crawl to reach it, so a condenser up on a bracket takes longer than one sitting on a pad. We read the error code first, then give you one flat price, and work starts once you say yes. Weekends carry no overtime.',
       },
       {
         q: 'Should I repair or replace an old mini-split in Bromley?',

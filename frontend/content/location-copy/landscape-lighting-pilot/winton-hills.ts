@@ -35,7 +35,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Winton Hills',
-        body: 'On big grounds the cable, more than the fixture count, tends to drive the price. Most of this work hangs off a 12-volt transformer, and household-voltage fixtures call for a licensed electrician. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we file one whenever the job requires it. Runs go in on cable rated for burial and matched to length, joints get gel-filled seals, and each transformer keeps headroom on a GFCI outlet above the snowline.',
+        body: 'On big grounds the cable, more than the fixture count, tends to drive the price, because every run has to reach from the transformer to the farthest fixture. Most of this work hangs off a 12-volt transformer, while household-voltage fixtures call for a licensed electrician. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we file one whenever the job requires it. Runs go in on cable rated for burial and matched to length, joints get gel-filled seals, and each transformer keeps headroom on a GFCI outlet above the snowline.',
       },
     ],
     whyTitle: 'Why Property Owners and Managers in Winton Hills Choose Us for Landscape Lighting',

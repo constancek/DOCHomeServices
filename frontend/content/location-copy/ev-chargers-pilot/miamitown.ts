@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Miamitown',
-        body: 'A building panel already carries every apartment, so the load calculation counts all of them plus the charger. Clear numbers mean a dedicated circuit. Tight numbers mean the owner weighs load management against a panel or service upgrade, both priced. Miamitown is unincorporated, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we pull and see through to final inspection.',
+        body: 'A building panel already carries every apartment, so the load calculation counts all of them plus the charger. When the numbers come out clear, the charger gets a dedicated circuit. When they are tight, the owner weighs load management against a panel or service upgrade, and both are priced so the two can be compared side by side. Because Miamitown is unincorporated, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we pull and see through to final inspection.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Miamitown Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const miamitown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an EV charger cost for a building in Miamitown?',
-        a: 'A single flat figure follows the panel visit. The unit, the distance between the panel and the parking area, and any panel work set it. Several chargers in one lot share a single quote. Financing is offered.',
+        a: 'A single flat figure follows the panel visit, set by the unit, the distance between the panel and the parking area, and any panel work. Several chargers in one lot share a single quote, and financing is offered.',
       },
       {
         q: 'How long does a charger installation take in Miamitown?',

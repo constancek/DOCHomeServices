@@ -35,16 +35,16 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Ludlow',
-        body: 'Steam, heat and grease from the stove drift onto cabinets, walls and the ceiling, and an older kitchen with little airflow collects it fast. We repair and replace kitchen exhaust fans in Ludlow and duct them to the outdoors. A fan that works makes a summer evening at the stove more bearable and means far less scrubbing of greasy cabinet doors later on.',
+        body: 'Steam, heat and grease from the stove drift onto cabinets, walls and the ceiling, and an older kitchen with little airflow collects it fast. We repair and replace kitchen exhaust fans in Ludlow and duct them to the outdoors, so the grease and heat leave the house instead of settling on it. A fan that works makes a summer evening at the stove more bearable and means far less scrubbing of greasy cabinet doors later on.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before touching anything, our licensed electricians see how strongly the fan pulls and where its duct comes out. Keeping your current fan wins when it’s fixable. New ones get wired and vented to code, priced first.',
+      'Before touching anything, our licensed electricians see how strongly the fan pulls and where its duct comes out, because that shows whether your current fan is worth keeping. When it’s fixable, keeping it wins. New ones get wired and vented to code and priced before work.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Ludlow?',
-        a: 'Expect a flat rate, given after we’ve traced the air path. Reaching the wiring, the distance the duct travels, the fan that suits the bathroom and whatever the outside cap needs all shape it. Qualifying homeowners can spread the cost with financing.',
+        a: 'Expect a flat rate, given after we’ve traced the air path from the fan to the outside. How easily we can reach the wiring, the distance the duct travels, the fan that suits the bathroom and whatever the outside cap needs all shape that figure. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'Is replacing a bathroom fan in Ludlow a quick job?',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why doesn’t my bathroom fan clear the fog off the mirror?',
-        a: 'One of four problems is almost always behind it. The fan is too small, it blows into the attic, its duct or grille is plugged, or the motor has worn down. We measure the airflow to find which, then fix that.',
+        a: 'One of four problems is almost always behind it: the fan is too small, it blows into the attic, its duct or grille is plugged, or the motor has worn down. We measure the airflow to find which one you have, then fix that.',
       },
     ],
   },

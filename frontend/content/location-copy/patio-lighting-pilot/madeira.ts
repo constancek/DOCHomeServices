@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Madeira',
-        body: 'Behind a 1950s house the patio is often concrete or pavers a step down from the kitchen door, sometimes under a pergola. A wall lantern either side of the door and a canopy of string or hanging lights over the table handle most of it. Every string we hang clips to a taut steel messenger, so its sockets never carry their own weight. A drop to the lawn earns a step light, and an accent can graze a tree. Under a solid roof the fixture should be damp-rated, and in open air wet-rated. A dead patio light often just needs its GFCI reset.',
+        body: 'Behind a 1950s house the patio is often concrete or pavers a step down from the kitchen door, sometimes under a pergola. A wall lantern either side of the door and a canopy of string or hanging lights over the table handle most of it, and every string we hang clips to a taut steel messenger so its sockets never carry their own weight. Beyond the table, a drop to the lawn earns a step light, and an accent can graze a tree. A fixture under a solid roof should be damp-rated, and one in open air wet-rated. When an existing patio light goes dead, it often just needs its GFCI reset.',
       },
       {
         title: 'Patio Lighting Layouts in Madeira',
-        body: 'Because the patio and the kitchen share a door, the plan has to serve the cook, the diners and whoever lingers after. The grill and the serving ledge get crisp task light, the table gets a gentler light from overhead, and the chairs get a warm, low wash so faces read without glare. The step to the yard and the slab’s outer edge get a faint line of light. We sit down with how your household uses the patio, propose fixtures and spots, and wire it to code. Garden beds can join in as landscape lighting. Most patio installs are done in a single day.',
+        body: 'Because the patio and the kitchen share a door, the plan has to serve the cook, the diners and whoever lingers after. The grill and the serving ledge get crisp task light, the table gets a gentler light from overhead, and the chairs get a warm, low wash so faces read without glare. The step to the yard and the slab’s outer edge get a faint line of light. We sit down with how your household uses the patio, propose fixtures and spots, and wire it to code, with garden beds joining in as landscape lighting if you want them. Most patio installs are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Madeira',
-        body: 'Mid-century wiring seldom included a receptacle anywhere near the chairs, so we usually bring a dedicated line out of the panel. It exits through the basement block or along a soffit, and a run to the far side of the yard may slit a narrow seam of turf. Ground-fault protection rides on it and each splice is sealed in a gasketed box, as NOAA records January lows near 23°F. Any permit is ours to pull, and the price comes first.',
+        body: 'Mid-century wiring seldom included a receptacle anywhere near the chairs, so we usually bring a dedicated line out of the panel. It exits through the basement block or along a soffit, and a run to the far side of the yard may slit a narrow seam of turf. Because that line spends winters outdoors, where NOAA records January lows near 23°F, ground-fault protection rides on it and each splice is sealed in a gasketed box. Any permit is ours to pull, and you see the price before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Patio Lighting',

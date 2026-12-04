@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Most North College Hill homes went up between 1940 and 1959, and a lot of those run forced air, so if warm air comes out of floor vents, book furnace repair instead. The boilers we work on are mainly in the older quarter of the city: Census figures show 25.9% of homes date from 1939 or before, when radiators were standard. Most burn gas. On those, we diagnose the problem and you approve a flat price before parts come off.',
+    'Most North College Hill homes went up between 1940 and 1959, and a lot of those run forced air, so if warm air comes out of floor vents, book furnace repair instead. The boilers we work on are mainly in the older quarter of the city: Census figures show 25.9% of homes date from 1939 or before, when radiators were standard, and most of those boilers burn gas. On each one, we diagnose the problem and you approve a flat price before parts come off.',
   emergencyParagraph:
-    'Freezing nights are common here: about 100 a year at CVG on NOAA’s normals. If a North College Hill boiler gives out on one, babies, older relatives and sick family members are the first to feel it, and a long cold spell can threaten radiator piping. Our technicians reach most no-heat calls on the day you phone, weekends too.',
+    'Freezing nights are common here: about 100 a year at CVG on NOAA’s normals. If a boiler in North College Hill gives out on one, babies, older relatives and sick family members are the first to feel it, and a long cold spell can threaten radiator piping. Our technicians reach most no-heat calls on the day you phone, weekends too.',
   commonIntro:
     'In North College Hill, boiler calls come mostly from pre-war single houses and some older apartment buildings. These come up most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const northCollegeHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why North College Hill Homeowners Call Us',
     whyParagraph:
-      'North College Hill is mostly single houses, a little over half owner-occupied. Each technician is licensed, insured, background-checked and drug-tested, and you approve the flat-rate price before work starts. We’ve been family owned since 1993.',
+      'North College Hill is mostly single houses, a little over half owner-occupied, and whichever kind you live in, the technician we send is licensed, insured, background-checked and drug-tested. You approve the flat-rate price before work starts, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is a boiler repair in North College Hill?',

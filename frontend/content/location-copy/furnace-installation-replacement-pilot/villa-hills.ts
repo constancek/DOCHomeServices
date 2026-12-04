@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Villa Hills is a town of detached houses, most of them from the 1960s into the 1990s, so swapping a furnace here tends to be simple: a basement or utility room, a vent already run, ducts that fit. The catch is fuel. Census figures show gas in 52.1% of homes and electricity in 46.5%, a share that includes heat pumps. We match what the house already uses unless you ask otherwise. Our number is fixed before any tools come out, and a repair gets recommended when it’s enough.',
   emergencyParagraph:
-    'About 100 freezing nights a year (NOAA) put babies, grandparents and anyone ill at risk. At a gas odor, leave the switches untouched and call the gas company from the driveway. If the CO alarm sounds, everybody gets out. A cracked heat exchanger keeps it off. Stocked furnaces usually go in that day, weekends too, or we say what’s possible.',
+    'About 100 freezing nights a year (NOAA) put babies, grandparents and anyone ill at risk when the furnace quits. If you smell gas, leave the switches untouched and call the gas company from the driveway, and if the CO alarm sounds, everybody gets out. A cracked heat exchanger keeps the furnace off. Stocked furnaces usually go in that day, weekends too, or we say what’s possible.',
   commonIntro:
     'In the 1960s to 1990s houses across Villa Hills, replacement usually follows one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Villa Hills',
-        body: 'Old nameplates describe the house as someone guessed decades ago. We measure the heat your rooms give up during a Cincinnati cold spell and size the furnace to that number; too large and it fires in short bursts, too small and it never rests. Gas stays gas and electric stays electric, and a heat pump with a gas furnace as backup comes up once, if at all. A house on radiators needs a boiler, not ducts bolted on. Venting, gas piping and ducts get checked, the old unit goes on our truck, and PDS issues the HVAC permit we file.',
+        body: 'Old nameplates describe the house as someone guessed decades ago. We measure the heat your rooms give up during a Cincinnati cold spell and size the furnace to that number, because one too large fires in short bursts and one too small never rests. Gas stays gas and electric stays electric, and a heat pump with a gas furnace as backup comes up once, if at all. A house on radiators needs a boiler, not ducts bolted on. Before the new unit goes in, venting, gas piping and ducts get checked, the old unit goes on our truck, and PDS issues the HVAC permit we file.',
       },
       {
         title: 'Financing a New Furnace in Villa Hills',
-        body: 'Spreading the cost is possible. Financing a new furnace here brings an instant credit decision when you’re approved, and settling early never adds a fee. We fix the flat-rate price before the swap, so a dead furnace on a frozen weekend gets replaced now rather than whenever the savings account allows. Planned replacements before a failure work the same way.',
+        body: 'Spreading the cost of a new furnace here is possible. Financing brings an instant credit decision when you’re approved, and settling early never adds a fee. Because we fix the flat-rate price before the swap, a dead furnace on a frozen weekend gets replaced now rather than whenever the savings account allows. Planned replacements, done before a failure, work the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Furnace Installation',

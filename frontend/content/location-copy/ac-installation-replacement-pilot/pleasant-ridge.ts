@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, Census figures count 53.8% of homes from 1939 or earlier and another 22.3% from the 1940s and 1950s. Few came with central air. It was added afterward, sharing the gas furnace’s ductwork in the basement, with the condenser parked beside the house. Two-families and small apartment buildings hold more than a quarter of units, and in those the owner makes the call. Our quote is a flat figure you approve, and if the old unit just needs a part, we say that.',
+    'In Pleasant Ridge, Census figures count 53.8% of homes from 1939 or earlier and another 22.3% from the 1940s and 1950s. Few came with central air, so it was added afterward, sharing the gas furnace’s ductwork in the basement, with the condenser parked beside the house. A replacement has to work with that arrangement, since the new unit inherits the same ducts and the same spot by the wall. Two-families and small apartment buildings hold more than a quarter of units, and in those the owner makes the call. Our quote is a flat figure you approve, and if the old unit just needs a part, we say that.',
   emergencyParagraph:
-    'A dead AC is felt first by older relatives, infants and anyone ill, and summers here bring about 21 days a year at 90F (National Weather Service). Shut it down if there’s a burning smell, a breaker keeps flipping, or water comes through a ceiling. In-stock replacements mostly happen the day you call, weekends included; otherwise we explain the plan.',
+    'A dead AC is felt first by older relatives, infants and anyone ill, and summers here bring about 21 days a year at 90F (National Weather Service). If there’s a burning smell, a breaker keeps flipping, or water comes through a ceiling, shut the system down and leave it off until we look. In-stock replacements mostly happen the day you call, weekends included; when the unit isn’t in stock, we explain the plan.',
   commonIntro:
     'Along the older streets here, with their two-families and pre-war houses, a system near the end usually shows one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'We rent one floor of a two-family in Pleasant Ridge, and the AC is dead. Who replaces it?',
-      a: 'The landlord, provided the cooling came with your lease. Tell them in a dated note and keep a copy. ORC 5321.04 makes Ohio landlords responsible for keeping heating and cooling equipment they provide safe and running. We install air conditioners, not leases, so the owner approves the replacement and we work it out with them.',
+      a: 'The landlord, provided the cooling came with your lease. ORC 5321.04 makes Ohio landlords responsible for keeping the heating and cooling equipment they provide safe and running, so tell them in a dated note and keep a copy for yourself. We install air conditioners, not leases, which means the owner approves the replacement and we work out the details with them.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Pleasant Ridge, and When a Repair Will Do',
-        body: 'Plenty of houses here are a century old, yet the AC beside the house may be recent, so the equipment alone decides. If a younger unit has a blown capacitor, a burnt contactor, a dead fan motor or a pinhole where a line meets the coil, fixing it is the right money, and we’ll put a price on that. A compressor that has quit, a coil that leaks badly, repeat service visits, discontinued parts or second-floor rooms still hot after repairs are the point where a new system makes sense. Replacing in spring dodges the July rush. We quote both and you decide.',
+        body: 'Plenty of houses here are a century old, yet the AC beside the house may be recent, so the equipment alone decides. If a younger unit has a blown capacitor, a burnt contactor, a dead fan motor or a pinhole where a line meets the coil, fixing it is the right money, and we’ll put a price on that. A compressor that has quit, a coil that leaks badly, repeat service visits, discontinued parts or second-floor rooms still hot after repairs are the point where a new system makes sense, and doing that replacement in spring dodges the July rush. We quote both and you decide.',
       },
       {
         title: 'Choosing the Right New AC in Pleasant Ridge',
@@ -37,12 +37,12 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Pleasant Ridge',
-        body: 'Paying over time is open to you through financing. You learn immediately whether you’re approved, and settling early never costs extra. We agree the flat price before any work, so an AC that quit during a heat wave can be swapped this week, not once savings rebuild. Owners redoing cooling in both halves of a two-family, or across a small apartment building, can carry them on one approval.',
+        body: 'Financing lets you pay over time: you learn immediately whether you’re approved, and settling early never costs extra. Because we agree the flat price before any work, you know the number you are financing, so an AC that quit during a heat wave can be swapped this week, not once savings rebuild. Owners redoing cooling in both halves of a two-family, or across a small apartment building, can carry them on one approval.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for AC Installation',
     whyParagraph:
-      'Retrofit ducts, basement gas furnaces and side-by-side two-families are ordinary jobs for us in Pleasant Ridge. Licensed, insured, background-checked technicians, one flat price you approve first, and family owned since 1993.',
+      'Retrofit ducts, basement gas furnaces and side-by-side two-families are ordinary jobs for us in Pleasant Ridge. Our technicians are licensed, insured and background-checked, you approve one flat price first, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much will a new AC cost in Pleasant Ridge?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'In South Cumminsville, old houses sit beside a run of new ones, and a failed inspection can cut a house off as surely as an old fault. Either way, the utility waits for our licensed electrician to put the owner’s side right and for the inspector to approve it. Close to half the homes date from 1939 or earlier and about one in six from 2010 or later, Census figures show. Older houses bring original panels and tired grounding, newer ones permit trouble. We price it on paper.',
+    'In South Cumminsville, old houses sit beside a run of new ones, and a failed inspection can cut a house off as surely as an old fault. Either way, the utility waits for our licensed electrician to put the owner’s side right and for the inspector to approve it. Close to half the homes date from 1939 or earlier and about one in six from 2010 or later, Census figures show. Older houses bring original panels and tired grounding, while newer ones bring permit trouble, and in both cases we price the repair on paper.',
   emergencyParagraph:
-    'Losing the service leaves a house in South Cumminsville without heat or cooling, and the sump pump sits idle. A meter box hanging off the wall is something children and pets stay well away from. Wire lying near Beekman Street is a 911 and Duke Energy Ohio call first. Most callers have an electrician there the same day, weekends included.',
+    'Losing the service leaves a house in South Cumminsville without heat or cooling and leaves the sump pump idle. A meter box hanging off the wall is dangerous, so keep children and pets well away from it, and if wire is lying near Beekman Street, call 911 and Duke Energy Ohio first. Most callers have an electrician there the same day, weekends included.',
   commonIntro:
     'Old houses around Dreman Avenue and newer builds alike show up in the disconnections we handle in South Cumminsville:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southCumminsville: LocationServiceCopy = {
     },
     {
       q: 'What should a renter in South Cumminsville do about a cut-off service?',
-      a: 'Owners occupy roughly seven homes in ten here. Renters in the rest should put the dead service in a dated note to the landlord, save a copy and snap the tag. Under ORC 5321.04, supplied wiring is the Ohio landlord’s to keep safe, which makes the repair the owner’s booking. We handle electrics and stay out of the lease.',
+      a: 'Put the dead service in a dated note to the landlord, save a copy and snap the tag. Owners occupy roughly seven homes in ten here, but for renters in the rest, ORC 5321.04 makes supplied wiring the Ohio landlord’s to keep safe, so the repair is the owner’s booking. Once they call, we handle the electrical work and stay out of the lease.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in South Cumminsville',
-        body: 'An inherited house in South Cumminsville, or one that sat unsold, gets a careful restart, since an idle panel or ground can be decades behind code. Some pass a quick look. Others need a new panel, and you hear which after we open things up. Rebuilding the old service costs roughly what a modern one sized for the house does in labor and inspection, so the quote carries both numbers.',
+        body: 'An inherited house in South Cumminsville, or one that sat unsold, gets a careful restart, since an idle panel or ground can be decades behind code. Some pass a quick look, while others need a new panel, and you hear which after we open things up. If yours needs work, rebuilding the old service costs roughly what a modern one sized for the house does in labor and inspection, so the quote carries both numbers.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Disconnection Repair',

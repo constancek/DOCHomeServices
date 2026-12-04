@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Accent tape along cabinet tops and task strips beneath them are what we get asked for most in Burlington, because the housing is young. Census figures place the typical home at 1998, and close to half went up from 2000 on, so open-plan kitchens with long cabinet banks and builder-grade ceiling cans are standard. Those cans frequently hang off dimmers picked for filament bulbs. Roughly one household in four rents, many in larger complexes. Our electrician tests the cans, controls and cable, then fixes a price with you first.',
+    'Accent tape along cabinet tops and task strips beneath them are what we get asked for most in Burlington, because the housing is young. Census figures place the typical home at 1998, and close to half went up from 2000 on, so open-plan kitchens with long cabinet banks and builder-grade ceiling cans are standard. Those cans frequently hang off dimmers picked for filament bulbs. Roughly one household in four rents, many in larger complexes, so some of this work is booked by owners rather than residents. Our electrician tests the cans, controls and cable, then fixes a price with you first.',
   commonIntro:
     'Subdivisions from the past few decades cover most of Burlington, and the lighting requests from them sound like this.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Burlington, can I request new LED fittings?',
-      a: 'Raise it with your landlord or the leasing office, since new fittings, dimmers or cabinet strips need their consent and they schedule our visit. Complexes route such requests through management. Popping in a replacement diode bulb remains something any tenant may do.',
+      a: 'Raise it with your landlord or the leasing office, since new fittings, dimmers or cabinet strips need their consent and they schedule our visit. In a complex, that request goes through management rather than straight to us. Popping in a replacement diode bulb, though, remains something any tenant may do.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Burlington',
-        body: 'Subdivision houses in Burlington usually came with reasonable ceiling light, so moving to LED is mostly about finishing what the builder started. Diodes produce light as current crosses a semiconductor chip, wasting little as heat, so cans stay cool, the electric bill shrinks and replacements become rare in rooms used every evening. When a fitting goes dark, a spare bulb, the breaker and a check that the dimmer carries an LED rating come first. For new work, we study how the room gets used, propose fittings and positions, map the wiring, mount everything and judge the finished light.',
+        body: 'Subdivision houses in Burlington usually came with reasonable ceiling light, so moving to LED is mostly about finishing what the builder started. Diodes produce light as current crosses a semiconductor chip, wasting little as heat, so cans stay cool, the electric bill shrinks and replacements become rare in rooms used every evening. Even so, a fitting can go dark, and when one does, a spare bulb, the breaker and a check that the dimmer carries an LED rating come first. For new work, we study how the room gets used, propose fittings and positions, map the wiring, mount everything and judge the finished light.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Burlington',
-        body: 'Dimmers installed alongside builder cans were often engineered to throttle heavy filament loads, and diode trims draw too little for them to grip, which shows up as buzz or shimmer. An LED-rated control is a modest swap that ends it. Cabinet strips need a concealed feed, tape lighting needs its driver tucked somewhere serviceable, and extra ceiling housings need cable fished above the drywall. If a great room or bonus room would overload its circuit, we add one to current code. Permits get filed wherever the job requires them, and the wiring figure waits for your approval.',
+        body: 'Dimmers installed alongside builder cans were often engineered to throttle heavy filament loads, and diode trims draw too little for them to grip, which shows up as buzz or shimmer. An LED-rated control is a modest swap that ends it. The bigger jobs each need their wiring hidden: cabinet strips need a concealed feed, tape lighting needs its driver tucked somewhere serviceable, and extra ceiling housings need cable fished above the drywall. If a great room or bonus room would overload its circuit, we add one to current code. Permits get filed wherever the job requires them, and the wiring figure waits for your approval.',
       },
       {
         title: 'LED Color Temperature by Room in Burlington',
@@ -44,7 +44,7 @@ export const burlington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED installation run for a house in Burlington?',
-        a: 'Diode fittings are cheap now, so labor and cable make up most of the bill, such as cabinet strips, tape drivers, ceiling housings, a dedicated circuit or new dimmers. A flat quote comes first, shaped by fitting count, how tricky the ceilings and cabinets are, and the style picked. Qualifying homeowners may finance.',
+        a: 'Diode fittings are cheap now, so labor and cable make up most of the bill, in the form of cabinet strips, tape drivers, ceiling housings, a dedicated circuit or new dimmers. Because that mix changes so much from one house to the next, a flat quote comes first, shaped by fitting count, how tricky the ceilings and cabinets are, and the style picked. Qualifying homeowners may finance.',
       },
       {
         q: 'Why do my builder cans shimmer or drone with LED trims?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Houses in Forestville, most from the 1980s and 1990s, usually take a direct swap with the vent already run. Apartments and condos work differently. On Census figures, 28.4% of homes here sit in buildings of five or more units, often with a closet furnace, and in a rental the owner decides on replacement. Electricity heats 38.2% of homes, a share that includes heat pumps and baseboard, so we identify your system before pricing. The price is flat and agreed first, and a repair gets quoted when it’s enough.',
+    'Houses in Forestville, most from the 1980s and 1990s, usually take a direct swap with the vent already run. Apartments and condos work differently, and on Census figures 28.4% of homes here sit in buildings of five or more units, often with a closet furnace, where in a rental the owner decides on replacement. The fuel varies too, since electricity heats 38.2% of homes, a share that includes heat pumps and baseboard, so we identify your system before pricing. The price is flat and agreed first, and when a repair is enough, that is what gets quoted.',
   emergencyParagraph:
-    'In Forestville, January lows near 23F (NOAA normals) make a dead furnace urgent. If there’s gas in the air, leave without flipping or relighting anything and call the gas company outside. When a carbon monoxide alarm sounds, everybody gets out. A baby or frail parent moves you up our list. New furnaces go in same-day on most calls, weekends included.',
+    'In Forestville, January lows near 23F (NOAA normals) make a dead furnace urgent. If there’s gas in the air, leave without flipping or relighting anything and call the gas company once you’re outside, and if a carbon monoxide alarm sounds, everybody gets out. Tell us about a baby or frail parent at home, since that moves you up our list, and on most calls new furnaces go in same-day, weekends included.',
   commonIntro:
     'Along Five Mile and Beechmont, in houses and apartment buildings alike, these are the signs behind most replacement calls in Forestville:',
   localFaqs: [
     {
       q: 'Who replaces a dead apartment furnace in Forestville?',
-      a: 'Whoever owns the unit, through the management office if there is one. ORC 5321.04 puts upkeep of supplied heating on Ohio landlords. Send the request in writing and keep your copy. We install furnaces and leave leases to you and the owner, who books us; one apartment or a whole building, we price either.',
+      a: 'Whoever owns the unit, through the management office if there is one. ORC 5321.04 puts upkeep of supplied heating on Ohio landlords, so send the request in writing and keep your copy. The owner is the one who books us, whether for one apartment or a whole building, and we price either; the lease stays between you and them.',
     },
     {
       q: 'Do you put in electric furnaces and heat pumps in Forestville?',
@@ -37,20 +37,20 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Forestville',
-        body: 'Spreading the cost of a new furnace in Forestville is possible through our financing. Approval gives you a credit answer on the spot, and an early payoff is never penalized. You approve one flat-rate number before work, so a heat pump or furnace that dies during a cold snap is replaced right away. An owner of several apartments here can run each replacement through it.',
+        body: 'Spreading the cost of a new furnace in Forestville is possible through our financing. Approval gives you a credit answer on the spot, and an early payoff is never penalized. Because you approve one flat-rate number before work, a heat pump or furnace that dies during a cold snap can be replaced right away instead of waiting on savings. An owner of several apartments here can run each replacement through the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Furnace Installation',
     whyParagraph:
-      'Off Five Mile we swap basement furnaces; along Beechmont we fit closet units in apartments. Family owned since 1993. Technicians are licensed, insured and cleared by background checks and drug tests, and your flat price is agreed first.',
+      'Off Five Mile we swap basement furnaces, and along Beechmont we fit closet units in apartments, work we have done as a family-owned company since 1993. Technicians are licensed, insured and cleared by background checks and drug tests, and your flat price is agreed first.',
     sharedFaqs: [
       {
         q: 'What will replacing a furnace cost in Forestville?',
-        a: 'Expect one flat number, given before work. Fuel type matters, so does the capacity the space calls for, and so do vent and duct changes and how easy the furnace is to get at. An upstairs apartment closet prices differently than an open basement. Financing is available.',
+        a: 'Expect one flat number, given before work. It depends on the fuel type, the capacity the space calls for, any vent and duct changes and how easy the furnace is to get at, which is why an upstairs apartment closet prices differently than an open basement. Financing is available if you’d rather spread the cost.',
       },
       {
         q: 'Is it smarter to repair or replace a furnace in Forestville?',
-        a: 'Fix a young furnace that lost a single part. Replace once the heat exchanger has cracked, the breakdowns run together, parts have been discontinued, or rooms refuse to warm. You get both numbers on paper; in a rental, the landlord picks.',
+        a: 'Fix a young furnace that lost a single part. Replacement makes sense once the heat exchanger has cracked, the breakdowns run together, parts have been discontinued, or rooms refuse to warm. You get both numbers on paper, and in a rental, the landlord is the one who picks.',
       },
       {
         q: 'Can a furnace in Forestville be replaced on the day I call?',

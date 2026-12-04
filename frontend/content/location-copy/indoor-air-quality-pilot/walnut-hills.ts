@@ -12,7 +12,7 @@ export const walnutHills: LocationServiceCopy = {
     },
     {
       q: 'I rent in Walnut Hills and there’s mold in the bathroom. What should I do?',
-      a: 'Write to your landlord about it, with dates and a few photos. In Ohio, ORC 5321.04 (A)(2) makes keeping a rental fit and habitable the landlord’s job, and a bathroom that keeps growing mold falls squarely under it. We fix air, not leases. If the owner calls us, we track down the moisture source.',
+      a: 'Write to your landlord about it, with dates and a few photos, so there is a record of when you reported it. In Ohio, ORC 5321.04 (A)(2) makes keeping a rental fit and habitable the landlord’s job, and a bathroom that keeps growing mold falls squarely under it. We fix air, not leases, so the repair has to come through the owner: if they call us, we track down the moisture source.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Walnut Hills',
-        body: 'Every visit starts with the test. We read particles, dust and humidity, look for moisture on windows and in the basement, and check the filter, the ducts and the furnace, heat pump or air handler the equipment would join. In a house from before 1940, that usually means drafts, a damp lower level and ductwork that has moved dust for decades. In an apartment building, we test the unit and report to the owner or manager. Only what the test supports gets recommended. Each item carries a flat price you approve, and nothing is installed until you do.',
+        body: 'Every visit starts with the test. We read particles, dust and humidity, look for moisture on windows and in the basement, and check the filter, the ducts and the furnace, heat pump or air handler the equipment would join. In a house from before 1940, that usually turns up drafts, a damp lower level and ductwork that has moved dust for decades. In an apartment building, we test the unit and report to the owner or manager. Either way, only what the test supports gets recommended, each item carries a flat price you approve, and nothing is installed until you do.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Walnut Hills',
-        body: 'Muggy Cincinnati summers give way to bone-dry heating months, and drafty older homes get both swings at full strength, especially in Walnut Hills. Moisture comes out through a dehumidifier wired into the ductwork and goes back in through a humidifier in January. Pet dander, germs and old odors get caught by a purifier or media filter at the air handler, so each register blows cleaner air.',
+        body: 'Muggy Cincinnati summers give way to bone-dry heating months, and drafty older homes get both swings at full strength, especially in Walnut Hills. Equipment at the furnace handles each swing: moisture comes out through a dehumidifier wired into the ductwork in summer and goes back in through a humidifier in January. Pet dander, germs and old odors get caught by a purifier or media filter at the air handler, so each register blows cleaner air.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Indoor Air Quality',

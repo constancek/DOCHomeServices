@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'In CUF, the person calling us is usually a landlord, because more than four in five homes are rented, and the complaint is a toilet that won’t quit, a shower valve seized with scale or a drip coming through from upstairs. About two in five homes were standing by 1939, mostly in Fairview and the west side of Clifton Heights, and much of the rest is large 1970s apartment blocks. Tenants should go through their manager. We diagnose first, and the owner signs off on a flat figure.',
   emergencyParagraph:
-    'Water from a snapped supply hose or a brimming toilet on an upper floor will find the floor below, and every hour widens the damage. Shut the building or unit valve. Slippery stairs are dangerous for older relatives. Once October 25 brings the usual first freeze, outside-wall pipes can freeze. Most calls get same-day work, weekends included.',
+    'Water from a snapped supply hose or a brimming toilet on an upper floor will find the floor below, and every hour widens the damage, so shut the building or unit valve first. Wet stairs turn slippery and are a danger for older relatives, so keep them off until the water is mopped up. Freezing weather adds a separate risk once October 25 brings the usual first freeze, since pipes on outside walls can freeze too. Most calls get same-day work, weekends included.',
   commonIntro:
     'From pre-war doubles off Ravine Street to the big blocks near campus, these are the warnings owners hear first in CUF.',
   localFaqs: [
@@ -41,7 +41,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in CUF',
-        body: 'When only the bathroom sink is weak, a scaled-up aerator is the likely reason, and soaking it clean is step one. When the whole old house is weak, the feed line is the bottleneck, which is a bigger job. A tub that keeps refilling with hair and soap either has a trap problem or a partial blockage further along. Sorting that out once saves landlords repeat calls. We can also tune pressure between units and schedule upkeep between leases.',
+        body: 'When only the bathroom sink is weak, a scaled-up aerator is the likely reason, and soaking it clean is step one. When the whole old house is weak, the feed line is the bottleneck, which is a bigger job. Drains follow the same pattern of small cause or deeper one: a tub that keeps refilling with hair and soap either has a trap problem or a partial blockage further along, and sorting that out once saves landlords repeat calls. We can also tune pressure between units and schedule upkeep between leases.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Plumbing Repair',

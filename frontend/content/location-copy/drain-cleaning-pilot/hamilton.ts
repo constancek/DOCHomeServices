@@ -4,7 +4,7 @@ export const hamilton: LocationServiceCopy = {
   localParagraph:
     'In Hamilton, the Butler County seat, the common drain job is an old house with a cast-iron soil stack, a basement floor drain and a sewer lateral roots got into long ago. Census figures show over a quarter of homes standing by 1939 and a median of 1956, and close to half the households rent. Landlords and their tenants use this page as much as owners do, and tenants start by telling the landlord. Your price is settled, and approved, before a cable comes off the truck.',
   emergencyParagraph:
-    'A stopped sewer can force waste up the basement floor drain or into the tub, and that sickens infants, young kids and people with weak immunity before anyone else. Quit flushing and hold the laundry. Drywall and flooring draw it in as it sits. Our crews open most of these the same day you call, including on weekends.',
+    'A stopped sewer can force waste up the basement floor drain or into the tub, and that sickens infants, young kids and people with weak immunity before anyone else. Quit flushing and hold the laundry so the drain isn’t fed any more, because drywall and flooring draw the water in the longer it sits. Our crews open most of these the same day you call, including on weekends.',
   commonIntro:
     'Older homes on both banks of the Great Miami send us most of these drain calls.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Hamilton',
-        body: 'In Hamilton, older kitchens stop first, because fat and food scraps grab hold of the rough inside of cast iron. Bath drains shrink with hair and soap, and toilets quit when too much goes down together. Clear the hair from the tub strainer and give one balky sink a good plunging. The lateral carries all of it out to the street, and a toilet gurgling as the basement drain fills says the blockage is there. Opening the full length brings drainage back, ends the sewer odor and costs a good deal less than the repairs a complete stoppage can bring.',
+        body: 'In Hamilton, older kitchens stop first, because fat and food scraps grab hold of the rough inside of cast iron. Bath drains shrink with hair and soap, and toilets quit when too much goes down together. For a single slow fixture, clear the hair from the tub strainer or give the balky sink a good plunging. The lateral is a bigger matter, since it carries all of it out to the street, and a toilet gurgling as the basement drain fills says the blockage is there. Opening the full length brings drainage back, ends the sewer odor and costs a good deal less than the repairs a complete stoppage can bring.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Hamilton',
@@ -46,7 +46,7 @@ export const hamilton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Drain Cleaning',
     whyParagraph:
-      'Our licensed plumbers scope old iron lines before committing to a fix. They clear the full stoppage, get to most calls in the city the same day and give you one price to approve before work.',
+      'Our licensed plumbers scope old iron lines before committing to a fix, so the cleaning matches what is actually inside the pipe. They clear the full stoppage, get to most calls in the city the same day and give you one price to approve before work.',
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Hamilton?',

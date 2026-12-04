@@ -27,15 +27,15 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Wyoming',
-        body: 'Plenty of houses in Wyoming have lanterns, sconces and glass shades worth saving, so moving to LED often means warm LED lamps in those and brand-new LED where the light was always poor, like a basement shop or the kitchen counter. LEDs make light when current crosses a semiconductor, with no filament to heat, so they sip electricity, run cool and last much longer. Check the bulb, the switch and the breaker, and make sure any dimmer carries an LED rating. Then we review the rooms, recommend fixtures and placement, plan the connections, install, test brightness and confirm code.',
+        body: 'Plenty of houses in Wyoming have lanterns, sconces and glass shades worth saving, so moving to LED often means warm LED lamps in those and brand-new LED where the light was always poor, like a basement shop or the kitchen counter. LEDs make light when current crosses a semiconductor, with no filament to heat, so they sip electricity, run cool and last much longer. Before calling, check the bulb, the switch and the breaker, and make sure any dimmer carries an LED rating. Once we’re there, we review the rooms, recommend fixtures and placement, plan the connections, install, test brightness and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Wyoming',
-        body: 'Lift a plate on a 1920s push-button switch or a 1950s dial dimmer and the conductors behind it may be original, so we open things up before promising anything. Dimmers made for incandescent loads buzz or make LEDs waver, and an LED-rated dimmer cures that as a minor swap. Worn fixtures, switches or wiring come up to current code where new lights require it, and a basement workshop or a cabinet run may need a fresh circuit. Here the city names Inspection Bureau Incorporated for electrical permits, and the wiring price waits for your approval.',
+        body: 'Lift a plate on a 1920s push-button switch or a 1950s dial dimmer and the conductors behind it may be original, so we open things up before promising anything. Dimmers made for incandescent loads buzz or make LEDs waver, and swapping in an LED-rated dimmer cures that as a minor job. Worn fixtures, switches or wiring come up to current code where the new lights require it, and a basement workshop or a cabinet run may need a fresh circuit. When wiring like that is part of the job, the permit goes through Inspection Bureau Incorporated, which the city names for electrical permits, and the wiring price waits for your approval.',
       },
       {
         title: 'LED Color Temperature by Room in Wyoming',
-        body: 'In Wyoming, older parlors and bedrooms glow best around 2700K, especially under period glass. Kitchens do better at 3000K, and a high-CRI lamp keeps a roast or a bowl of berries looking the way it should. Basement workshops are the place for cooler light. Put dimmers in dining and living rooms, where dinner wants softer light than a crossword does.',
+        body: 'In Wyoming, older parlors and bedrooms glow best around 2700K, especially under period glass. Kitchens need crisper light at 3000K, and a high-CRI lamp keeps a roast or a bowl of berries looking the way it should. Basement workshops, where you are reading a tape measure, are the place for cooler light. Dining and living rooms change use through the evening, so put dimmers there: dinner wants softer light than a crossword does.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED lighting priced for older houses in Wyoming?',
-        a: 'You get a flat rate before any work. The fixtures are inexpensive now, so labour and wiring carry the price, and in an older house that often means a dimmer to replace or fixture wiring to renew, plus any recessed housings, cabinet runs or new circuits. Fixture count and type count too. Qualifying homeowners can finance.',
+        a: 'You get a flat rate before any work. The fixtures are inexpensive now, so labor and wiring carry most of the price, and in an older house that often means a dimmer to replace or fixture wiring to renew, plus any recessed housings, cabinet runs or new circuits. The number and type of fixtures move the figure too, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do LED lamps buzz on the old dial dimmers in my house?',

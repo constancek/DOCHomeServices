@@ -35,11 +35,11 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Blue Ash',
-        body: 'Where a fixture sits beats how strong it is. One lamp by the opener shines on the car hood and not much more, so we set fixtures over each bay, above the bench and along the shelving until every corner has its share. In Blue Ash, many garages pull triple duty as parking, a workout corner and the place the holiday bins live, so the layout follows those zones. Even light lets you spot a stray cord or the step up into the mudroom before it trips you. A few hours is a normal length for the job.',
+        body: 'Where a fixture sits beats how strong it is. One lamp by the opener shines on the car hood and not much more, so we set fixtures over each bay, above the bench and along the shelving until every corner has its share. In Blue Ash, many garages pull triple duty as parking, a workout corner and the place the holiday bins live, so the layout follows those zones, and the even light lets you spot a stray cord or the step up into the mudroom before it trips you. Even with fixtures spread across every zone, a few hours is a normal length for the job.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Blue Ash',
-        body: 'Motion-activated and weather-rated fixtures above the overhead door and along the front walk make arriving after dark far less of a fumble for keys. Indoors, a garage running a compressor, a freezer and gym gear can outgrow the single circuit it was given. When a new one is needed, you hear the cost up front, and outlets for tools added during that visit save a return trip and another permit.',
+        body: 'Motion-activated and weather-rated fixtures above the overhead door and along the front walk make arriving after dark far less of a fumble for keys. Indoors, the question is power, because a garage running a compressor, a freezer and gym gear can outgrow the single circuit it was given. When a new one is needed, you hear the cost up front, and adding outlets for tools during that same visit saves a return trip and another permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Garage Lighting',
@@ -48,7 +48,7 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price garage lighting jobs in Blue Ash?',
-        a: 'Fixture count, layout, the cable runs and any added circuit set the figure. That figure is flat and given to you before a tool comes out, and it doesn’t creep. Qualifying homeowners who want both bays and the outside done together can use financing.',
+        a: 'The figure comes from the fixture count, the layout, the cable runs and any added circuit. It is flat, given to you before a tool comes out, and it doesn’t creep once the work starts. Qualifying homeowners who want both bays and the outside done together can use financing.',
       },
       {
         q: 'Can a garage lighting install be finished in one day?',

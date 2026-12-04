@@ -8,7 +8,7 @@ export const bethel: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a renter in Bethel, am I allowed to add a panel surge protector?',
-      a: 'Not on your own. A panel unit becomes part of the building, so whoever owns it gives the go-ahead and calls us. ORC 5321.04 (A)(4) is the Ohio rule that holds landlords to keeping supplied electrical fixtures safe and working. Leases aren’t our department; wiring is. Strips on your own TV and laptop are always fine.',
+      a: 'Not on your own. A panel unit becomes part of the building, so whoever owns it gives the go-ahead and calls us, and Ohio’s ORC 5321.04 (A)(4) already holds landlords to keeping supplied electrical fixtures safe and working. Leases aren’t our department; wiring is. What you plug in is yours, though, so strips on your own TV and laptop are always fine.',
     },
     {
       q: 'Does a 1950s house in Bethel have room in the panel for a surge protector?',
@@ -31,7 +31,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Bethel',
-        body: 'A renter in Bethel with a television, a console and a laptop to guard can buy decent outlet strips and leave us out of it. The panel device belongs in a house where the cooling, the heating, the laundry and the kitchen all have electronics in them, plus a desk full of chargers and routers; even then, the strips stay behind the computer and TV. Rule out simpler causes first. Flickering or regular breaker trips sometimes mean a loose connection or a worn panel, and we hunt for that before quoting surge protection. A strip that once absorbed a hard surge may be dead inside while its light still glows.',
+        body: 'A renter in Bethel with a television, a console and a laptop to guard can buy decent outlet strips and leave us out of it. The panel device belongs in a house where the cooling, the heating, the laundry and the kitchen all have electronics in them, plus a desk full of chargers and routers, and even then the strips stay behind the computer and TV. Before any of that, simpler causes get ruled out: flickering or regular breaker trips sometimes mean a loose connection or a worn panel, and we hunt for that before quoting surge protection. The strips you already own deserve a look too, since one that once absorbed a hard surge may be dead inside while its light still glows.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Bethel',
@@ -52,7 +52,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'Can I fit a panel surge protector without an electrician?',
-        a: 'It isn’t. Fitting one means working beside bus bars that stay energized with the main on, and a careless termination either hurts you or leaves the house unguarded. Have a licensed electrician fit it to code and test it. Plugging in strips is the only part that’s yours.',
+        a: 'No. Fitting one means working beside bus bars that stay energized with the main on, and a careless termination either hurts you or leaves the house unguarded. A licensed electrician should fit it to code and test it, and plugging in strips is the only part that’s yours.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Around Glenway and Ferguson, much of our work in Western Hills is taking a postwar ranch or Cape Cod from one frosted globe per room to LED fixtures that actually light it. Census numbers put the midpoint build year at 1958 for ZIP 45211 and 1962 for 45238, where 5,496 homes date from the 1950s alone. Grounded cable is common at that age, but hallways are dim and boxes small. Older houses nearer Cheviot may have plaster and none. We inspect overhead, then commit to a written price.',
+    'Around Glenway and Ferguson, much of our work in Western Hills is taking a postwar ranch or Cape Cod from one frosted globe per room to LED fixtures that actually light it. Census numbers put the midpoint build year at 1958 for ZIP 45211 and 1962 for 45238, where 5,496 homes date from the 1950s alone. Grounded cable is common at that age, but hallways are dim and boxes small. Older houses nearer Cheviot may have plaster ceilings and no ground at all. Either way, we inspect overhead, then commit to a written price.',
   commonIntro:
     'For postwar houses on the west side, these jobs top the list.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Western Hills',
-        body: 'Boxes put in during the 1950s were often small round ones sized for a single globe, so a chandelier or heavy drum needs hardware rated for its weight before it goes up. A fixture with blades must sit on a fan-rated box. Many ranches from that decade have grounded cable, yet older houses nearer Cheviot sometimes do not, and that is sorted before connecting. A light in a room that has only had lamps means fishing cable, often a new switch, and a permit, which we take care of.',
+        body: 'Boxes put in during the 1950s were often small round ones sized for a single globe, so a chandelier or heavy drum needs hardware rated for its weight before it goes up, and a fixture with blades must sit on a fan-rated box. Grounding is the next question. Many ranches from that decade have grounded cable, yet older houses nearer Cheviot sometimes do not, and that is sorted before connecting. A light in a room that has only had lamps is a bigger job, meaning fishing cable, often a new switch, and a permit, which we take care of.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Western Hills',
-        body: 'Modern LED fixtures stay cool, use little electricity and can go years without a bulb change. In a compact ranch kitchen, a bright ceiling fixture plus pendants over a peninsula handles cooking. Dining fixtures should pool light on the table, and a living room with one overhead globe gains a lot from adding sconces, so light comes from more than one place.',
+        body: 'Modern LED fixtures stay cool, use little electricity and can go years without a bulb change, which leaves you free to place them wherever the room needs light. In a compact ranch kitchen, a bright ceiling fixture plus pendants over a peninsula handles cooking. Dining fixtures should pool light on the table rather than the walls, and a living room with one overhead globe gains a lot from adding sconces, so light comes from more than one place.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Light Fixtures',
     whyParagraph:
-      'Before any light goes up, licensed electricians test for a ground, see how the box is anchored and inspect each splice. Fixtures sit on hardware rated for them, wiring meets code, and you agree the price first.',
+      'Before any light goes up, licensed electricians test for a ground, see how the box is anchored and inspect each splice, since those decide what the box can safely hold. Fixtures sit on hardware rated for them, wiring meets code, and you agree the price first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to install a light fixture in Western Hills?',

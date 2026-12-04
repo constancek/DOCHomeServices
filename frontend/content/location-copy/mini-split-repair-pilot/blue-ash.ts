@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Blue Ash is mostly a city of the 1970s and 1980s. Census figures give a median build year of 1981, and the 1980s alone produced 27.6% of its homes, so ducted central air is the norm. A mini-split usually got added later for a finished lower level, a three-season room, a garage made into an office, or a bonus room the main system starves. Larger apartment complexes here route repairs through management. We tell you what failed and what it costs before a panel comes off.',
+    'Blue Ash is mostly a city of the 1970s and 1980s. Census figures give a median build year of 1981, and the 1980s alone produced 27.6% of its homes, so ducted central air is the norm. A mini-split usually got added later for a finished lower level, a three-season room, a garage made into an office, or a bonus room the main system starves. In the larger apartment complexes here, those repairs route through management rather than the tenant. Whoever books the visit, we tell you what failed and what it costs before a panel comes off.',
   emergencyParagraph:
-    'Around 21 days a year top 90F here, the National Weather Service says, and a bonus room that leans on its mini-split overheats quickly. That’s a worry with an older parent, an infant or someone with breathing trouble. If water is running out of the head onto the carpet, flip that breaker. Same-day visits cover most calls, weekends too.',
+    'Around 21 days a year top 90F here, the National Weather Service says, and a bonus room that leans on its mini-split overheats quickly, which is a real worry with an older parent, an infant or someone with breathing trouble in the house. If water is running out of the head onto the carpet, flip that breaker to stop it. Same-day visits cover most calls, weekends too.',
   commonIntro:
     'In Blue Ash, a ductless unit usually covers the one room the central system can’t reach. These faults bring us out most.',
   localFaqs: [

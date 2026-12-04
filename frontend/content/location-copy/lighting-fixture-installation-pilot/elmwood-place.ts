@@ -35,7 +35,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Elmwood Place',
-        body: 'Current fixtures mostly take LED bulbs, so small rooms get clear, steady light on less electricity with hardly any heat and few bulb changes. A narrow kitchen gets a lot from one stronger ceiling fixture over the counters. Put the dining light over the table, combine ceiling and accent light in the front room, and place hall and stair fixtures so no step sits in shadow.',
+        body: 'Current fixtures mostly take LED bulbs, so small rooms get clear, steady light on less electricity with hardly any heat and few bulb changes. Placement does the rest. A narrow kitchen gets a lot from one stronger ceiling fixture over the counters, the dining light belongs over the table, the front room works best with ceiling and accent light combined, and hall and stair fixtures go where no step sits in shadow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does light fixture installation cost in Elmwood Place?',
-        a: 'One flat figure once we have seen the box. Fixture weight and style weigh in, as do swapping an old pan for a real box, adding a ground or wiring a brand-new spot. Qualifying homeowners can finance it, useful for landlords redoing both floors of a two-family.',
+        a: 'You get one flat figure once we have seen the box, because the price depends on what is up there. Fixture weight and style weigh in, as do swapping an old pan for a real box, adding a ground or wiring a brand-new spot. Qualifying homeowners can finance it, which is useful for landlords redoing both floors of a two-family.',
       },
       {
         q: 'How long does it take to install light fixtures in Elmwood Place?',

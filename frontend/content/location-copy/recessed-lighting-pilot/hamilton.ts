@@ -16,7 +16,7 @@ export const hamilton: LocationServiceCopy = {
     },
     {
       q: 'I’m renting a house in Hamilton. Can recessed lights be added?',
-      a: 'Your landlord must agree to cutting the ceiling and arranges the work. Ohio’s ORC 5321.04 (A)(4) requires landlords to maintain the electrical fixtures they supply in good and safe working order. Lighting is our trade and leases are not, so what yours permits remains between you and the owner. A tenant may still change a bulb.',
+      a: 'Yes, if your landlord agrees, since cutting the ceiling is the owner’s decision and the owner arranges the work. Ohio’s ORC 5321.04 (A)(4) requires landlords to maintain the electrical fixtures they supply in good and safe working order, which puts the house’s lighting in the owner’s hands. Lighting is our trade and leases are not, so what yours permits remains between you and the owner. You can still change a bulb yourself.',
     },
   ],
   overrides: {
@@ -31,15 +31,15 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Hamilton',
-        body: 'Most people asking us about downlights here own a room that never had enough light, perhaps a kitchen with murky worktops or a parlor run on lamps. Planned spacing is what changes that. Too far apart leaves dark lanes, too close leaves a glaring, flattened room. We concentrate light over the counter, the seating and the walkways. A visit covers the room and its ceiling structure, then placement, housing type, wiring, mounting and a brightness check. Ahead of all that, it pays to screw a fresh bulb into the old fixture and look at its switch and breaker.',
+        body: 'Most people asking us about downlights here own a room that never had enough light, perhaps a kitchen with murky worktops or a parlor run on lamps, and planned spacing is what changes that. Too far apart leaves dark lanes and too close leaves a glaring, flattened room, so we concentrate light over the counter, the seating and the walkways. A visit covers the room and its ceiling structure, then placement, housing type, wiring, mounting and a brightness check. Ahead of all that, it pays to screw a fresh bulb into the old fixture and look at its switch and breaker.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Hamilton',
-        body: 'Beneath an attic, insulation normally rests on the ceiling itself, so every housing must be approved for contact with it. Pre-war houses add plaster to the job, and a fire-rated ceiling, wherever one turns up, gets a plan before anyone cuts. New downlights generally want their own circuit, or a load check on whatever circuit they join, and existing ceiling wiring stays guarded throughout. During a gut renovation with ceilings open, the work moves briskly. A finished plaster ceiling takes careful access and neat patching afterward.',
+        body: 'Beneath an attic, insulation normally rests on the ceiling itself, so every housing must be approved for contact with it. Pre-war houses add plaster to the job, and a fire-rated ceiling, wherever one turns up, gets a plan before anyone cuts. New downlights generally want their own circuit, or a load check on whatever circuit they join, and the existing ceiling wiring stays guarded throughout. How quickly all of this goes depends on the ceiling: during a gut renovation with ceilings open, the work moves briskly, while a finished plaster ceiling takes careful access and neat patching afterward.',
       },
       {
         title: 'LED Recessed Lighting by Room in Hamilton',
-        body: 'LED downlights suit rooms in older houses that were always poorly lit. Kitchens get level brightness along the counters. A finished basement gains a clean, bright ceiling. Above the tub, a damp-rated light handles bathroom steam, while a long hallway receives steady light from door to door. Fixtures like these run for many years on less electricity than old bulbs and make rooms feel more open.',
+        body: 'LED downlights suit rooms in older houses that were always poorly lit, and each room gains something different. Kitchens get level brightness along the counters, and a finished basement gains a clean, bright ceiling. Above the tub, a damp-rated light handles bathroom steam, while a long hallway receives steady light from door to door. Fixtures like these run for many years on less electricity than old bulbs and make rooms feel more open.',
       },
     ],
     whyTitle: 'Why Homeowners in Hamilton Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const hamilton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect recessed lighting to cost in Hamilton?',
-        a: 'We draw up the layout, then quote one flat figure. How many fixtures, how we get at the ceiling and the wiring all feed into it. Plaster and tight space under an upper floor add effort, while a renovation with ceilings open costs less. Financing helps qualifying homeowners.',
+        a: 'We draw up the layout, then quote one flat figure. How many fixtures, how we get at the ceiling and the wiring all feed into it. Plaster and tight space under an upper floor add effort, while a renovation with ceilings open costs less, and qualifying homeowners can use financing to spread out whatever the figure comes to.',
       },
       {
         q: 'Is it allowed to put recessed lights in a bathroom in Hamilton?',

@@ -35,7 +35,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Downtown Cincinnati',
-        body: 'Conduit and fittings on a masonry facade face sleet, snowmelt and close to 100 freezing nights in a typical year, going by NOAA normals. So we use weatherproof boxes, gasketed covers and GFCI protection, and a separate circuit goes in when the added load justifies one. Routes through lobbies, garages or stairwells get agreed with management first. Inspection Bureau, Inc. reviews electrical permits in the city, and we pull the permit where one is needed.',
+        body: 'Conduit and fittings on a masonry facade Downtown face sleet, snowmelt and close to 100 freezing nights in a typical year, going by NOAA normals, so we use weatherproof boxes, gasketed covers and GFCI protection, and a separate circuit goes in when the added load justifies one. Routes through lobbies, garages or stairwells get agreed with management first. Inspection Bureau, Inc. reviews electrical permits in the city, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Downtown Cincinnati Choose Us for Outdoor Lighting',

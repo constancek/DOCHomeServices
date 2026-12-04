@@ -27,11 +27,11 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Sayler Park',
-        body: 'Inside a small freestanding garage on these westside lots, LED shop-style strips or a slim panel usually replace the lone bulb, with a utility lamp above shelving where space allows. LEDs shine brightly on far less power than old globes, stay cool and seldom need changing. That outbuilding gets no heat, and NOAA tallies about 100 nights yearly at or under freezing at CVG, so fixtures certified for cold starts earn their keep. Around 4000K gives clear white. When a lamp dies, swap the bulb, flip the switch and breaker, and reset any tripped GFCI receptacle. If it stays dark, we trace the fault.',
+        body: 'Inside a small freestanding garage on these westside lots, LED shop-style strips or a slim panel usually replace the lone bulb, with a utility lamp above shelving where space allows. LEDs shine brightly on far less power than old globes, stay cool and seldom need changing. That outbuilding gets no heat, and NOAA tallies about 100 nights yearly at or under freezing at CVG, so fixtures certified for cold starts earn their keep, and a color around 4000K gives clear white light. When a lamp dies, swap the bulb, flip the switch and breaker, and reset any tripped GFCI receptacle, and if it stays dark, we trace the fault.',
       },
       {
         title: 'Garage Lighting Layouts in Sayler Park',
-        body: 'More fixtures in more places beats one hotter bulb. Inside a freestanding garage used mainly for storage, we run light along the shelving and into the rear corners, plus a fixture above the door, so nothing hides behind stacked boxes. Where the garage also shelters a car or bench, fixtures spread over each area. Planning starts with how you use the space and what existing wiring allows, then placement, mounting and a code test. Lit floors cut the odds of tripping on a garden hose. Plan on a few hours for most jobs.',
+        body: 'More fixtures in more places beats one hotter bulb. Inside a freestanding garage used mainly for storage, we run light along the shelving and into the rear corners, plus a fixture above the door, so nothing hides behind stacked boxes. Where the garage also shelters a car or bench, fixtures spread over each area so every part gets its own light. Planning starts with how you use the space and what existing wiring allows, then moves to placement, mounting and a code test. The payoff is practical as well, since lit floors cut the odds of tripping on a garden hose. Plan on a few hours for most jobs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Sayler Park',
@@ -52,7 +52,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What garage lights are best for a cold garage in Sayler Park?',
-        a: 'LED shop-style strips certified for cold starts, in neutral white, so they light on freezing nights and cover the bench evenly. Integrated LED units hold no bulb. Once one wears out, you swap that fixture, and wiping its lens occasionally keeps dust from dimming it.',
+        a: 'LED shop-style strips certified for cold starts, in neutral white, so they light on freezing nights and cover the bench evenly. Many are integrated LED units that hold no bulb, so once one wears out you swap that fixture, and until then, wiping its lens occasionally keeps dust from dimming it.',
       },
     ],
   },

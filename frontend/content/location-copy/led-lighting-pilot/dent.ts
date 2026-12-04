@@ -31,11 +31,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Dent',
-        body: 'Many 1990s builders fitted dimmers rated for filament lamps, which pull a much weightier load, so LED trims on them stutter or the paddle buzzes. A dimmer listed for LED fixes it with a short swap. Existing cans usually need just a retrofit trim and a check of their splices. Island pendants and cabinet tape need a feed, and a bonus room over the garage or a finished lower level sometimes needs its own circuit. In Green Township, electrical permits go through Inspection Bureau, Inc. (IBI), and we file one when required. The wiring figure is yours to approve first.',
+        body: 'Many 1990s builders fitted dimmers rated for filament lamps, which pull a much weightier load, so LED trims on those dimmers stutter or the paddle buzzes. A dimmer listed for LED fixes it with a short swap. The cans themselves can usually stay, since existing housings need just a retrofit trim and a check of their splices. New fixtures are a bigger job: island pendants and cabinet tape need a feed run to them, and a bonus room over the garage or a finished lower level sometimes needs its own circuit to carry the added lights. In Green Township, electrical permits go through Inspection Bureau, Inc. (IBI), and we file one when the work requires it. Before any of that wiring starts, the figure is yours to approve.',
       },
       {
         title: 'LED Color Temperature by Room in Dent',
-        body: 'Pick one tone per room and keep every lamp in it identical, since mixed bulbs are behind most blotchy ceilings in open plans. Bedrooms and a great room settle down under 2700K. An island kitchen does well slightly crisper, with high color rendering so produce looks fresh. Garages and hobby rooms can take 4000K. A dimmer helps where kitchen and family room share one space.',
+        body: 'Pick one tone per room and keep every lamp in it identical, since mixed bulbs are behind most blotchy ceilings in open plans. The right tone then follows the room: bedrooms and a great room settle down under 2700K, an island kitchen does well slightly crisper with high color rendering so produce looks fresh, and garages and hobby rooms can take 4000K. Where kitchen and family room share one space, a dimmer lets the same lights suit both.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for LED Lighting',

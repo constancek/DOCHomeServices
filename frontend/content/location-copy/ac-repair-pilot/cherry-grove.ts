@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Cherry Grove AC calls are mostly at 1960s and 1970s houses, and close to half of them run on electric heat. Census figures put 78.1% of homes in those two decades, so most houses are on their second or third condenser by now. Where the heat is electric, the cooling often comes from a heat pump that also works all winter, so its parts wear sooner. Nearly every home is owner-occupied, so you deal with us directly. We find what failed and agree the price with you first.',
+    'AC calls in Cherry Grove are mostly at 1960s and 1970s houses, and close to half of them run on electric heat. Census figures put 78.1% of homes in those two decades, so most houses are on their second or third condenser by now. Where the heat is electric, the cooling often comes from a heat pump that also works all winter, so its parts wear sooner. Nearly every home is owner-occupied, which means you deal with us directly, and we find what failed and agree the price with you first.',
   emergencyParagraph:
-    'When a Cherry Grove heat pump fails in July, the house loses its only cooling, and older residents and infants feel it most. By National Weather Service records, a typical Cincinnati summer delivers 21 days of 90 degrees or more. We get to most Cherry Grove calls the same day, weekends included, for heat pumps and central air alike.',
+    'When a heat pump in Cherry Grove fails in July, the house loses its only cooling, and older residents and infants feel it most. That risk comes around every year, since by National Weather Service records a typical Cincinnati summer delivers 21 days of 90 degrees or more. We get to most calls in Cherry Grove the same day, weekends included, for heat pumps and central air alike.',
   commonIntro:
     'Nearly all Cherry Grove homes went up in the 1960s and 1970s, and close to half heat with electricity. The repairs we handle most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Cherry Grove?',
-        body: 'A Cherry Grove house built in 1971 has likely outlived several outdoor units, so the year on the deed won’t help you decide. The date on the equipment will. Fix a heat pump still in its first decade when a single component quits. Lean toward replacing one close to 15 whose compressor or reversing valve has failed, keeping in mind the new unit will heat the house all winter as well. We handle the permit. Meanwhile, your Duke Energy Ohio statements tell a story: a leaking heat pump runs extra hours in July and calls on its electric strips in January.',
+        body: 'A house in Cherry Grove built in 1971 has likely outlived several outdoor units, so the year on the deed won’t help you decide, while the date on the equipment will. Fix a heat pump still in its first decade when a single component quits. Lean toward replacing one close to 15 whose compressor or reversing valve has failed, keeping in mind the new unit will heat the house all winter as well, and we handle the permit if you go that way. Meanwhile, your Duke Energy Ohio statements tell a story of their own: a leaking heat pump runs extra hours in July and calls on its electric strips in January.',
       },
     ],
     whyTitle: 'Why Cherry Grove Homeowners Call Us',
@@ -42,7 +42,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a Cherry Grove AC repair cost?',
-        a: 'That depends on the fault, and we test before we price it. A heat pump contactor or defrost board is a small repair. A failed compressor is a large one. You approve one flat price before we start, and a Saturday or Sunday visit costs the same as a weekday.',
+        a: 'That depends on the fault, and we test before we price it. On a heat pump, a contactor or defrost board is a small repair, while a failed compressor is a large one, and the test tells us which you’re facing. Either way, you approve one flat price before we start, and a Saturday or Sunday visit costs the same as a weekday.',
       },
       {
         q: 'Should I repair or replace the heat pump in my Cherry Grove home?',

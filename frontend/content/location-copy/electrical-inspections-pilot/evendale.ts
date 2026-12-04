@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Most Evendale houses went up in the 1980s and 1990s, so an electrical inspection here rarely uncovers antique wiring. Census figures put the village’s median home at 1982, and every home counted was a single-family house. Owners usually book us before selling, before adding a hot tub or EV charger to a panel sized in the 1980s, or after Mill Creek water reaches a basement. We go through the system, write up what we find and price nothing until you’ve read it.',
+    'Most houses in Evendale went up in the 1980s and 1990s, so an electrical inspection here rarely uncovers antique wiring. Census figures put the village’s median home at 1982, and every home counted was a single-family house. Owners usually book us before selling, before adding a hot tub or EV charger to a panel sized in the 1980s, or after Mill Creek water reaches a basement. We go through the system, write up what we find and price nothing until you’ve read it.',
   commonIntro:
     'Evendale’s wiring is mostly sound for its age; the problems we write up come from what owners have added since. The ones we see most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'In a house built around 1982, plenty of power problems never reach us. A GFCI in the kitchen, a bathroom, the garage or outside can trip and cut every outlet downstream, so check them all and reset. One breaker that trips, resets and holds was likely overloaded for a moment. A dead light is often just the bulb, or the wall switch feeds a lamp outlet. Call for an inspection when lights flicker on more than one circuit, the panel feels warm, or you’re adding a large load like an EV charger. A sale coming up is a good reason too.',
+        body: 'In a house built around 1982, plenty of power problems never reach us, because a few checks clear them first. A GFCI in the kitchen, a bathroom, the garage or outside can trip and cut every outlet downstream, so check them all and reset. One breaker that trips, resets and holds was likely overloaded for a moment. A dead light is often just the bulb, or the wall switch feeds a lamp outlet that has been switched off. An inspection is the right call when lights flicker on more than one circuit, the panel feels warm, or you’re adding a large load like an EV charger, and a sale coming up is a good reason too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Evendale?',
@@ -40,7 +40,7 @@ export const evendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Evendale Homeowners Call Us',
     whyParagraph:
-      'Nearly every Evendale household owns its home, and most of those homes are from the 1980s and 1990s. Our technicians are licensed and insured, background-checked and drug-tested, and the price is set before any work begins.',
+      'Nearly every household in Evendale owns its home, and most of those homes are from the 1980s and 1990s, so the owner is the one we walk through the house with. Our technicians are licensed and insured, background-checked and drug-tested, and the price is set before any work begins.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Evendale?',

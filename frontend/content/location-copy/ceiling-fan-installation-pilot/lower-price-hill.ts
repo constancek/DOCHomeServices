@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Down in Lower Price Hill, a fan request usually comes from whoever owns the building, since Census figures show roughly four of every five households rent. About two thirds of the units went up in 1939 or earlier, and some along State Avenue and West Eighth date to the 1850s. Plaster up there typically holds a small box meant for a gas-era fixture or a single bulb, never a spinning motor. We open it first, tell the owner if rebalancing settles things, and fix the price before anything comes down.',
+    'Down in Lower Price Hill, a fan request usually comes from whoever owns the building, since Census figures show roughly four of every five households rent. About two thirds of the units went up in 1939 or earlier, and some along State Avenue and West Eighth date to the 1850s. Plaster ceilings from that era typically hold a small box meant for a gas-era fixture or a single bulb, never a spinning motor. We open it first, tell the owner if rebalancing settles things, and fix the price before anything comes down.',
   commonIntro:
     'Rowhouses older than most of the city, buildings split into two or four flats, and tenants who can’t touch the wiring shape nearly every fan call from Lower Price Hill.',
   localFaqs: [
     {
       q: 'I rent a flat in Lower Price Hill. Can I get a ceiling fan put up?',
-      a: 'Ask your landlord first, because the owner or the manager has to book us. Under ORC 5321.04 (A)(4), an Ohio landlord keeps electrical fixtures they supplied in good and safe working order, and that includes a fan they put in. We hang fans, not leases. Changing a remote battery or the direction switch is still yours to do.',
+      a: 'You can once your landlord agrees, because the owner or the manager has to book us. Under ORC 5321.04 (A)(4), an Ohio landlord keeps electrical fixtures they supplied in good and safe working order, and that includes a fan they put in. We hang fans, not leases, so that conversation with the owner comes first. Changing a remote battery or the direction switch is still yours to do.',
     },
     {
       q: 'Do you quote each unit separately in a two-family building in Lower Price Hill?',
@@ -31,11 +31,11 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Lower Price Hill',
-        body: 'Tenants and owners can try the simple stuff. Run a screwdriver over the blade screws and the hanger bracket, and clip on the weights if a balancing kit came in the box. A remote that ignores you may only need a battery. Check the pull chain setting, and make sure nobody flicked the wall switch off. Reverse the fan with the switch on its housing when the weather turns. Leave the rest to a licensed electrician, including any fan going onto an old light box, new wire or switches, and motors that hum, smell hot or make bulbs flicker. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'Tenants and owners can try the simple stuff first. Run a screwdriver over the blade screws and the hanger bracket, and clip on the weights if a balancing kit came in the box. A remote that ignores you may only need a battery, so check that, along with the pull chain setting and whether somebody flicked the wall switch off. When the weather turns, the switch on the fan’s housing reverses it for the new season. Leave the rest to a licensed electrician, including any fan going onto an old light box, new wire or switches, and motors that hum, smell hot or make bulbs flicker. We do Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Lower Price Hill',
-        body: 'These old flats leak heat around their windows, and the warmth that stays tends to hang near tall plaster ceilings. Switch the blades to spin the other way and run them slow. The fan eases that warm layer back down over the room, so the floor and ceiling feel closer, and the furnace or baseboard heat works less. Tenants can make this switch themselves. A firmly mounted fan is fine running either way.',
+        body: 'These old flats leak heat around their windows, and the warmth that stays tends to hang near tall plaster ceilings. A ceiling fan can fix that if you switch the blades to spin the other way and run them slow, because the fan then eases that warm layer back down over the room, so the floor and ceiling feel closer and the furnace or baseboard heat works less. Tenants can make this switch themselves, and a firmly mounted fan is fine running either way.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in Lower Price Hill Choose Us for Ceiling Fans',

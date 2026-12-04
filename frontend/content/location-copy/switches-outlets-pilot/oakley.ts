@@ -33,11 +33,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Oakley',
-        body: 'A receptacle that quits is often fine. Somewhere upstream, a GFCI in a bath, the basement, the garage or on the porch may have tripped, and one of those can cut power to rooms elsewhere, so press its reset. Peek inside the breaker box for a handle stuck midway. Bungalows like to put a living room plug on a wall switch, so flip those too. If power comes back, you’ve saved the cost of a visit. USB ports and smart switches add comfort but repair nothing. Warm, humming, scorched or sparking devices, and breakers that drop again after a reset, need an electrician.',
+        body: 'A receptacle that quits is often fine. Somewhere upstream, a GFCI in a bath, the basement, the garage or on the porch may have tripped, and one of those can cut power to rooms elsewhere, so find it and press its reset. While you’re checking, peek inside the breaker box for a handle stuck midway, and flip the wall switches too, since bungalows like to put a living room plug on one. If power comes back, you’ve saved the cost of a visit. Swapping in USB ports or smart switches adds comfort but repairs nothing. Warm, humming, scorched or sparking devices, and breakers that drop again after a reset, need an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Oakley',
-        body: 'Our first step on any added outlet is testing the panel and wiring that will feed it. If the panel is short on space or the wiring is too old to extend, you’ll hear it from us, priced beside the outlet job, with Electrical Panel Replacement or Home Rewiring as the option. You choose. Work goes in to code, and IBI handles the city’s electrical inspection where a permit is required.',
+        body: 'Our first step on any added outlet is testing the panel and wiring that will feed it. If the panel is short on space or the wiring is too old to extend, you’ll hear it from us, priced beside the outlet job, with Electrical Panel Replacement or Home Rewiring as the option, and the choice between them stays with you. Work goes in to code, and IBI handles the city’s electrical inspection where a permit is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Oakley Choose Us for Switches and Outlets',
@@ -46,7 +46,7 @@ export const oakley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is outlet and switch work priced in Oakley?',
-        a: 'Testing first, then a flat figure, and no work until you sign it. Three things move it, which are how many devices, whether they’re GFCI or USB, and any cable or breaker box repair needed beforehand. Financing covers bigger jobs if you’d like it.',
+        a: 'Testing first, then a flat figure, and no work until you sign it. Three things move that figure, namely how many devices are involved, whether they’re GFCI or USB, and any cable or breaker box repair needed beforehand. When the job turns out bigger, financing can cover it if you’d like.',
       },
       {
         q: 'How does a GFCI tell when to cut the power?',

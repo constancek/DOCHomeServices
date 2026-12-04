@@ -31,7 +31,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Norwood',
-        body: 'In Norwood, a typical basement puts the washer at one end, boxes at the other and maybe a desk or television between. We match that with layered light. Downlights handle the general wash. A task light covers the folding table or desk, LED strip under the shelves makes labels readable, and a soft accent works behind a TV. Bare joists let us run cable straight through the bays. A tile or drywall ceiling means working above it or cutting access holes. Most of these finish within a day.',
+        body: 'In Norwood, a typical basement puts the washer at one end, boxes at the other and maybe a desk or television between, so we match that with layered light. Downlights handle the general wash across the room. A task light covers the folding table or desk, LED strip under the shelves makes labels readable, and a soft accent works behind a TV. How we wire it depends on what’s overhead: bare joists let us run cable straight through the bays, while a tile or drywall ceiling means working above it or cutting access holes. Most of these finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Norwood',

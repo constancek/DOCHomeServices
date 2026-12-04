@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'In Walnut Hills, most pipe calls take us into a building from before the Second World War, where iron soil stacks and steel water risers have rusted for generations. Census figures date nearly half the local housing to 1939 or earlier, and apartments far outnumber houses, with close to four households in five paying rent. This page speaks to owners and landlords, and tenants should pass any drip to their landlord or manager. The owner sees the failed piece and signs a written flat figure before plaster comes down.',
+    'In Walnut Hills, most pipe calls take us into a building from before the Second World War, where iron soil stacks and steel water risers have rusted for generations. Census figures date nearly half the local housing to 1939 or earlier, and apartments far outnumber houses, with close to four households in five paying rent. Because so many of these buildings are rentals, this page speaks to owners and landlords, and tenants should pass any drip to their landlord or manager. Once we reach the leak, the owner sees the failed piece and signs a written flat figure before plaster comes down.',
   emergencyParagraph:
-    'A riser that splits on an upper floor can rain through the apartments stacked below it, and nothing slows it until the main is shut. Plaster that stays soaked breeds mold, rough on anyone with asthma. January lows near 23°F can freeze exposed pipe. In Walnut Hills, a plumber reaches most ruptured lines the same day, Saturdays and Sundays included.',
+    'A riser that splits on an upper floor can rain through the apartments stacked below it, and nothing slows it until the main is shut. The damage lasts after the water stops, since plaster that stays soaked breeds mold, rough on anyone with asthma. In winter, January lows near 23°F can freeze exposed pipe. In Walnut Hills, a plumber reaches most ruptured lines the same day, Saturdays and Sundays included.',
   commonIntro:
     'In the walk-ups, big apartment blocks and old houses of Walnut Hills, a failing pipe usually tips its hand in one of these ways.',
   localFaqs: [

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Height is the usual puzzle on fan jobs in Wetherington. The median house here dates to 1998, per Census figures, and most building came after the golf club opened in 1992. Builders of that era often put in two-story family rooms, vaulted bedrooms and covered patios out back, so we spend more time choosing down rod lengths and outdoor-rated fans than patching old plaster. First we climb up and check the box. A wobble may just want rebalancing, and you hear the price before we unscrew anything.',
+    'Height is the usual puzzle on fan jobs in Wetherington. The median house here dates to 1998, per Census figures, and most building came after the golf club opened in 1992. Builders of that era often put in two-story family rooms, vaulted bedrooms and covered patios out back, so we spend more time choosing down rod lengths and outdoor-rated fans than patching old plaster. Whatever the ceiling, we climb up and check the box first, since a wobble may just want rebalancing, and you hear the price before we unscrew anything.',
   commonIntro:
     'Tall rooms, patios and the original builder fans of the 1990s produce most of what we fix in Wetherington:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Wetherington',
-        body: 'Owners here can sort out a lot from a stepladder. Snug each blade iron and the bracket screws, and clip on the weights from the balancing kit tucked in most fan boxes. A dead remote often just wants a fresh battery. If nothing runs, look at the pull chain and the wall switch, and flip the little direction slider on the motor for the season while you’re up there. A great-room fan beyond your ladder, a box that isn’t fan-rated, any new circuit or switch, and a fan that hums, smells hot or flickers the lights are ours. We also install Recessed Lighting.',
+        body: 'Owners here can sort out a lot from a stepladder. Snug each blade iron and the bracket screws, and clip on the weights from the balancing kit tucked in most fan boxes. A dead remote often just wants a fresh battery. If nothing runs, look at the pull chain and the wall switch, and flip the little direction slider on the motor for the season while you’re up there. The jobs that need us are a great-room fan beyond your ladder, a box that isn’t fan-rated, any new circuit or switch, and a fan that hums, smells hot or flickers the lights. If you’re rethinking the ceiling while we’re there, we also install Recessed Lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Wetherington',

@@ -27,11 +27,11 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Mount Adams',
-        body: 'A new filter goes in when the old one is grey. On the ledge or terrace, the condenser coil is hosed through and the twigs that tumble downhill into it are pulled free. The attic or closet side gets a look at the evaporator coil, a flushed drain line and an inspection of the pan, since an overflow up there lands on someone’s ceiling. Gauges go on the refrigerant ports; a low number points to a leak, quoted separately, never topped off. Capacitor, contactor, wire connections, blower and thermostat are all tested before one complete cooling run. You say yes before any part goes in.',
+        body: 'A new filter goes in when the old one is gray. Out on the ledge or terrace, the condenser coil is hosed through and the twigs that tumble downhill into it are pulled free. Inside, the attic or closet side gets a look at the evaporator coil, a flushed drain line and an inspection of the pan, since an overflow up there lands on someone’s ceiling. Then gauges go on the refrigerant ports; a low number points to a leak, which is quoted separately and never just topped off. Capacitor, contactor, wire connections, blower and thermostat are all tested before one complete cooling run shows the parts working together. You say yes before any part goes in.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for an air conditioner nobody has records for, a home you’ve just closed on, a drain line that once flooded the pan, a fresh rattle, or a top floor that lags the rest. Landlords of doubles get two systems done in one trip. Pass on it when the unit was serviced inside the last year and still behaves. A system blowing warm or with ice on its lines wants AC Repair, not a tune-up. One we’ve already called worn out deserves that money saved toward its replacement. Annual service is what we advise.',
+        body: 'Book one for an air conditioner nobody has records for, a home you’ve just closed on, a drain line that once flooded the pan, a fresh rattle, or a top floor that lags the rest. Landlords of doubles get two systems done in one trip. Pass on it when the unit was serviced inside the last year and still behaves, and skip the tune-up too when a system is blowing warm or has ice on its lines, since that wants AC Repair instead. One we’ve already called worn out deserves that money saved toward its replacement. For everything else, annual service is what we advise.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Adams',

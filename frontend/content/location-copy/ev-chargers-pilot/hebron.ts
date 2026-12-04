@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, Hebron has a median house built in 2002, nearly every home is detached, and almost nine in ten are owner-occupied. Builder-installed panels leave a slot or two for a 240-volt line more often than not, and when they’re short, load management can often make up for it. About a third heat electrically. Our first move is the panel and the load math, then a plain word on whether the Level 1 cord covers you, then a price that’s set before work begins.',
+    'By Census figures, Hebron has a median house built in 2002, nearly every home is detached, and almost nine in ten are owner-occupied. Builder-installed panels leave a slot or two for a 240-volt line more often than not, and when they’re short, load management can often make up for it. About a third of homes heat electrically, which already puts weight on the panel, so our first move is the panel and the load math, then a plain word on whether the Level 1 cord covers you, then a price that’s set before work begins.',
   commonIntro:
     'In subdivisions full of owner-occupied houses from the 1990s and 2000s, these are the reasons we get called for a charger in Hebron.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Hebron',
-        body: 'With Level 2 on the wall instead of a household outlet, the car comes back from each night with much more range and spends less of the evening tethered. It charges after bedtime and is waiting at full when you back out, so the public station and its line drop off your route. Power from the house meter is often cheaper than public charging, and a lot of utilities charge less for off-peak power, so ask yours. A licensed electrician sizes breaker, wire and ground to the unit so the circuit never runs hot. In subdivisions around Hebron, buyers are starting to ask for a charger, too.',
+        body: 'With Level 2 on the wall instead of a household outlet, the car comes back from each night with much more range and spends less of the evening tethered. It charges after bedtime and is waiting at full when you back out, so the public station and its line drop off your route, and power from the house meter is often cheaper than public charging anyway. A lot of utilities also charge less for off-peak power, so ask yours. A licensed electrician sizes breaker, wire and ground to the unit so the circuit never runs hot. The charger stays with the house afterward, and in subdivisions around Hebron, buyers are starting to ask for one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Hebron',
-        body: 'In Hebron, some owners stay on Level 1 for good. That cord, packed with the car, draws from a household 120-volt outlet and gets back just a few miles for every hour connected, which suits a light driver parking beside a solid outlet, and that driver has no reason to call us. Keep other loads off the outlet’s circuit. Plug straight in, never through an extension cord, and quit using an outlet that’s aged, loose or warm. A daily commute or a second car with a plug changes the picture, and Level 2 on its own 240-volt circuit becomes the practical choice.',
+        body: 'In Hebron, some owners stay on Level 1 for good. That cord, packed with the car, draws from a household 120-volt outlet and gets back just a few miles for every hour connected, which suits a light driver parking beside a solid outlet, and that driver has no reason to call us. If you stay on Level 1, keep other loads off the outlet’s circuit, plug straight in, never through an extension cord, and quit using an outlet that’s aged, loose or warm. A daily commute or a second car with a plug changes the picture, and Level 2 on its own 240-volt circuit becomes the practical choice.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Hebron',

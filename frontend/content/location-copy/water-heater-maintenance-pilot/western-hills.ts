@@ -27,15 +27,15 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Western Hills',
-        body: 'Water carries minerals that drop to the tank floor, the burner or elements must heat through that crust, and it surfaces as crackling or a shorter run of hot water. We run a hose from the spigot to the floor drain, and on an old basement valve we confirm it shuts tight. The anode, a sacrificial rod that rusts away so the shell doesn’t, gets measured, and a spent one is quoted. We lift the relief valve and trace its pipe, then go over burner, pilot, vent and gas fitting, or elements and thermostats on electric, plus the shutoff and supply lines. No part is swapped without your yes.',
+        body: 'Water carries minerals that drop to the tank floor, and the burner or elements must heat through that crust, which surfaces as crackling or a shorter run of hot water. To clear it, we run a hose from the spigot to the floor drain, and on an old basement valve we confirm it shuts tight. The anode, a sacrificial rod that rusts away so the shell doesn’t, gets measured, and a spent one is quoted. We lift the relief valve and trace its pipe, then go over burner, pilot, vent and gas fitting, or elements and thermostats on electric, plus the shutoff and supply lines. No part is swapped without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a visit if the heater runs fine but has never been drained, if you just bought a house in Western Hills and the seller had no paperwork, if the crackling only started this season, or if you own a rental with a few tanks to keep on schedule. Save your money if the shell itself is weeping water; no flush rescues that, and the real job is a new heater. The same holds for rust-colored hot water or a tank deep into old age, and we’ll say so. Handy owners can bleed a bucket or two off the spigot between our visits. We suggest once a year.',
+        body: 'Book a visit if the heater runs fine but has never been drained, if you just bought a house in Western Hills and the seller had no paperwork, if the crackling only started this season, or if you own a rental with a few tanks to keep on schedule. Save your money if the shell itself is weeping water; no flush rescues that, and the real job is a new heater. The same holds for rust-colored hot water or a tank deep into old age, and we’ll say so. Handy owners can bleed a bucket or two off the spigot between our visits, and we suggest booking those visits once a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Western Hills',
-        body: 'Tanks, gas or electric, get the flush and the anode pull. The gas ones add a burner, pilot and draft check at the vent; electric ones add a meter test on each element and thermostat. Tankless heaters need descaling instead: we circulate a cleaning solution through the heat exchanger for a while, then clear the inlet filter screen. Tankless can come up when a tank is eventually replaced, if you want it to.',
+        body: 'Every tank, gas or electric, gets the flush and the anode pull, and the rest of the visit depends on the fuel. Gas tanks add a burner, pilot and draft check at the vent, while electric ones add a meter test on each element and thermostat. Tankless heaters need descaling instead: we circulate a cleaning solution through the heat exchanger for a while, then clear the inlet filter screen. If you want it to, tankless can come up as an option when a tank is eventually replaced.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Western Hills Book Water Heater Maintenance With Us',

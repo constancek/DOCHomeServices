@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton has two kinds of houses, and the tune-up differs between them. The old town along South Main Street has basement furnaces in houses from before 1960, often vented into an old chimney, so we spend longer on the flue and the heat exchanger. The newer streets, where Census figures place 55.3% of homes built since 2000, mostly need a filter, blower and safety-control check. Electricity heats 59.3% of homes, heat pumps included. You get a flat price before work, and we’ll say if nothing’s needed.',
+    'Walton has two kinds of houses, and the tune-up differs between them. The old town along South Main Street has basement furnaces in houses from before 1960, often vented into an old chimney, so we spend longer on the flue and the heat exchanger. The newer streets, where Census figures place 55.3% of homes built since 2000, mostly need a filter, blower and safety-control check. Since electricity heats 59.3% of homes, heat pumps included, many of those newer systems have no flue to check at all. Either way, you get a flat price before work, and we’ll say if nothing’s needed.',
   commonIntro:
     'Old-town basements and post-2000 houses both show up on our list in Walton. The usual reasons to book:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'I rent a duplex in Walton. Who books the furnace maintenance?',
-      a: 'Your landlord, since the furnace is theirs. Let them know about any noise, smell or cold room, and they can schedule us. Landlords with several rentals often book them all in one fall visit. We service furnaces, not leases, so heating terms stay between you and the owner.',
+      a: 'Your landlord, since the furnace is theirs. Let them know about any noise, smell or cold room, and they can schedule us. Landlords with several rentals often book them all in one fall visit, so speaking up early in the season can fold your duplex into that trip. We service furnaces, not leases, so heating terms stay between you and the owner.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Walton',
-        body: 'Electric heat is more common than gas in Walton, so electric furnaces come up often: we check the heating elements and the sequencers that stage them, inspect the wiring, and confirm the blower moves enough air. On gas furnaces we check the burners, igniter, flame sensor and gas connection, then the heat exchanger and the venting. Heat pumps get a separate visit.',
+        body: 'Electric heat is more common than gas in Walton, so electric furnaces come up often: we check the heating elements and the sequencers that stage them, inspect the wiring, and confirm the blower moves enough air. On gas furnaces we check the burners, igniter, flame sensor and gas connection, then the heat exchanger and the venting. A house that heats with a heat pump gets a separate visit, since that system has its own checklist.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walton Book Furnace Maintenance With Us',

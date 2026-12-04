@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'In Hamilton, a mini-split usually cools a room the old house was never ducted for. Census figures put the median house at 1956, and more than a quarter date to 1939 or earlier, so heads hang in attic bedrooms and back additions, with the copper dropping down an outside wall to a bracket. Nearly half the homes are rented, and owners sign off. The city, not Duke, owns the electric and gas utilities. We read the code, pin down the part and price it before the repair begins.',
+    'In Hamilton, a mini-split usually cools a room the old house was never ducted for. Census figures put the median house at 1956, and more than a quarter date to 1939 or earlier, so the heads hang in attic bedrooms and back additions, with the copper dropping down an outside wall to a bracket. Nearly half the homes are rented, which means the owner signs off on the repair. The power side is local too, since the city, not Duke, owns the electric and gas utilities. Whoever is paying, we read the code, pin down the part and price it before the repair begins.',
   emergencyParagraph:
-    'NOAA’s July normal high for the area is 86F, and an attic bedroom with a dead head can get dangerous by mid-afternoon. Older parents, babies and anyone with asthma are most exposed. Water coming through the ceiling underneath, or a breaker that won’t stay reset, means leave it off. Most calls get a technician that day, weekends included.',
+    'NOAA’s July normal high for the area is 86F, and an attic bedroom with a dead head can get dangerous by mid-afternoon, especially for older parents, babies and anyone with asthma. If water is coming through the ceiling underneath, or a breaker won’t stay reset, leave the system off until a technician looks at it. Most calls get one that day, weekends included.',
   commonIntro:
     'Ductless repairs in Hamilton run from pre-war houses to rented duplexes and apartments across the city. These come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Some fixes take no tools at all. Fresh cells in the remote, with cool, heat or dry selected rather than fan, solve a surprising share of calls. Check the breaker next, then the shutoff switch near the outside unit. The screens behind the head’s front lid catch dust, and washing and drying them often brings the airflow back. Pull leaves or snow away from the outside unit. After a power cut, kill the breaker for a little while, then restore it. If it all runs, you’re set. Water dripping, a code that won’t stay gone, air at room temperature or a rattle means book us, and we test after.',
+        body: 'Some fixes take no tools at all. Fresh cells in the remote, with cool, heat or dry selected rather than fan, solve a surprising share of calls. If that doesn’t do it, check the breaker next, then the shutoff switch near the outside unit. Weak airflow often traces to the screens behind the head’s front lid, which catch dust, and washing and drying them often brings it back. Outside, pull leaves or snow away from the unit, and after a power cut, kill the breaker for a little while before restoring it. If it all runs after that, you’re set. Water dripping, a code that won’t stay gone, air at room temperature or a rattle means it’s time to book us, and we test the system after the repair.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Hamilton',

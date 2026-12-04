@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'Downtown Cincinnati has very few houses, so most AC replacements happen inside apartment and condo towers. Census figures show 71.6% of homes sit in buildings of 50 or more units and 87.3% are rented, which puts decisions with owners and building managers. In older buildings the indoor unit often hides in a closet with a narrow route out, and some units never had ducts, so new runs or ductless heads are the options. Newer buildings make it a straight swap. Where a repair will do, the owner hears that first.',
   emergencyParagraph:
-    'Top-floor units heat quickly once cooling fails, and older residents, babies and anyone ill or short of breath suffer first; about 21 days a year reach 90F, per the National Weather Service. Water through a ceiling from the air handler means switching it off and telling management. Weekends included, most calls get a replacement that day when stocked.',
+    'About 21 days a year reach 90F, per the National Weather Service, and top-floor units Downtown heat quickly once cooling fails. Older residents, babies and anyone ill or short of breath suffer first. If water is coming through a ceiling from the air handler, switch the system off and tell management so the leak can be traced before it spreads to the unit below. Weekends included, most calls get a replacement that day when the equipment is stocked.',
   commonIntro:
     'In Downtown Cincinnati, large buildings usually show an apartment or condo needs a new AC this way:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Downtown Cincinnati',
-        body: 'Each unit gets sized to the space it cools, not to the label on what’s there now. An oversized system runs in short bursts and leaves rooms uneven and the air damp, which tenants notice fast. New outdoor equipment has to match the indoor coil or air handler, and the building usually dictates where it can go and how it gets there. Electric heat dominates in these towers, so a heat pump is often the like-for-like replacement. In units with no ducts, ductless heads are the practical choice. Old equipment and its refrigerant leave with us.',
+        body: 'Each unit gets sized to the space it cools, not to the label on what’s there now. An oversized system runs in short bursts and leaves rooms uneven and the air damp, which tenants notice fast. New outdoor equipment has to match the indoor coil or air handler, and the building usually dictates where it can go and how it gets there. Electric heat dominates in these towers, so a heat pump is often the like-for-like replacement, and in units with no ducts, ductless heads are the practical choice. Whatever goes in, the old equipment and its refrigerant leave with us.',
       },
       {
         title: 'Financing a New AC in Downtown Cincinnati',
@@ -46,7 +46,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a new AC priced for a condo in Downtown Cincinnati?',
-        a: 'One flat price comes after we see the unit. It depends on the capacity the space needs, the type of system, any duct or electrical work, and access, which here includes elevators, hallways and building rules. First installs cost more than swaps. Financing is available.',
+        a: 'One flat price comes after we see the unit. It depends on the capacity the space needs, the type of system, any duct or electrical work, and access, which here includes elevators, hallways and building rules. A first install costs more than a swap of an existing system, and financing is available for either.',
       },
       {
         q: 'Should a condo owner repair or replace the AC?',

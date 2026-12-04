@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale’s air conditioners mostly cool houses and apartment complexes from the 1960s and 1970s. Census figures date 50.7% of homes to those two decades, so few still run their first system, and the condenser’s nameplate tells you more than the house does. Rentals make up 40.9% of occupied homes, many in large complexes where a leasing office books the work. Plenty of homes heat with electricity, which means heat pumps. Before any wrench turns, you know what failed and what the fix costs.',
+    'Air conditioners in Springdale mostly cool houses and apartment complexes from the 1960s and 1970s. Census figures date 50.7% of homes to those two decades, so few still run their first system, and the condenser’s nameplate tells you more than the house does. Rentals make up 40.9% of occupied homes, many in large complexes where a leasing office books the work. Plenty of homes also heat with electricity, so a good share of the outdoor units we repair are heat pumps that cool in summer and heat in winter. Before any wrench turns, you know what failed and what the fix costs.',
   emergencyParagraph:
-    'Once the cooling dies, a top-floor unit in one of Springdale’s big complexes or a townhouse bedroom upstairs heats up fast, and seniors and infants are hit hardest. The National Weather Service gives Cincinnati about 21 days reaching 90 or hotter each year. Our crews repair heat pumps and split systems, often the day you phone, weekend calls too.',
+    'Once the cooling dies, a top-floor unit in one of Springdale’s big complexes or a townhouse bedroom upstairs heats up fast, and seniors and infants are hit hardest, which counts on the roughly 21 days a year the National Weather Service gives Cincinnati at 90 or hotter. Our crews repair heat pumps and split systems, often the day you phone, weekend calls too.',
   commonIntro:
     'Springdale’s housing is mostly from the 1960s and 1970s, split between detached houses and apartment buildings. These faults come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Replace the filter, give the thermostat new batteries with the mode on cool, and reset the AC breaker if it has tripped, once only. Cold air from the vents after that means there’s nothing to repair. In homes with a heat pump, look for an emergency heat setting someone switched on by accident. Phone us when that breaker won’t stay set or water spreads around the furnace or air handler. Our technician tests the unit indoors and the condenser outside, names the broken part and its cost, and does nothing until you agree. We read the supply temperature at a register to confirm the fix.',
+        body: 'Replace the filter, give the thermostat new batteries with the mode on cool, and reset the AC breaker if it has tripped, once only. If cold air comes from the vents after that, there’s nothing to repair. In homes with a heat pump, also look for an emergency heat setting someone switched on by accident. Phone us when that breaker won’t stay set or water spreads around the furnace or air handler. Our technician tests the unit indoors and the condenser outside, names the broken part and its cost, and does nothing until you agree, and once it’s fixed we read the supply temperature at a register to confirm it.',
       },
       {
         title: 'Repair or Replace Your AC in Springdale?',
-        body: 'A Springdale house from the early 1970s says nothing about its condenser, so check the condenser’s own nameplate. A recent unit with a single worn component earns a repair. An old system whose compressor has died, or whose coil won’t hold refrigerant, is better replaced, sized to the house you have now, additions and finished basements counted. The City of Springdale’s Building Department includes central air and heat pump replacements in its residential permits, as it does furnace replacements, and we pull that permit. Until you decide, a Duke Energy Ohio bill creeping up during mild weeks tells you the unit is straining.',
+        body: 'A house in Springdale from the early 1970s says nothing about its condenser, so check the condenser’s own nameplate. A recent unit with a single worn component earns a repair. An old system whose compressor has died, or whose coil won’t hold refrigerant, is better replaced, sized to the house you have now, additions and finished basements counted. If you go that route, the City of Springdale’s Building Department includes central air and heat pump replacements in its residential permits, as it does furnace replacements, and we pull that permit. While you weigh it, watch the Duke Energy Ohio bill, because one creeping up during mild weeks tells you the unit is straining.',
       },
     ],
     whyTitle: 'Why Springdale Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Springdale AC?',
-        a: 'Keep a youngish system going when one component wears out. Retire an old one once the compressor fails or it needs a recharge every summer. Most Springdale homes went up in the 1960s and 1970s, so few still run their first air conditioner, and the date on yours matters more than the house’s.',
+        a: 'Keep a youngish system going when one component wears out, and retire an old one once the compressor fails or it needs a recharge every summer. Most homes in Springdale went up in the 1960s and 1970s, so few still run their first air conditioner, and the date on yours matters more than the house’s.',
       },
       {
         q: 'Why is my Springdale AC blowing warm air?',

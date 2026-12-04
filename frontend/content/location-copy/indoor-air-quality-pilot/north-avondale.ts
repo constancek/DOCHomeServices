@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Census figures show North Avondale is largely prewar, with a median year of 1938 and close to two-thirds of homes that old, and many of the rest sit in apartment buildings. The big old houses along Rose Hill and Clinton Springs breathe through every window frame, keep their basements damp and push dust through ducts added long after they were built. In an apartment, the owner or manager makes the equipment call. We test before we quote, and when a fresh filter is enough, we tell you that.',
+    'Census figures show North Avondale is largely prewar, with a median year of 1938 and close to two-thirds of homes that old, and many of the rest sit in apartment buildings. The big old houses along Rose Hill and Clinton Springs breathe through every window frame, keep their basements damp and push dust through ducts added long after they were built. In an apartment, the owner or manager makes the equipment call rather than the tenant. Whoever decides, we test before we quote, and when a fresh filter is enough, we tell you that.',
   commonIntro:
     'In the old houses and apartment buildings of North Avondale, these complaints come up most:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in North Avondale',
-        body: 'Every visit starts with the test. We measure airborne dust and fine particles, check humidity from the basement to the top floor, and look for moisture around foundations, sills and plaster. Then we inspect the filter, the ducts and the furnace or air handler. Big houses from before 1940 often had ductwork added decades later through tight chases, and leaks there carry basement air upstairs. We recommend what those findings support, room by room, and nothing past it. Each item is priced up front, and nothing gets installed until you say yes.',
+        body: 'Every visit starts with the test. We measure airborne dust and fine particles, check humidity from the basement to the top floor, and look for moisture around foundations, sills and plaster. Then we inspect the filter, the ducts and the furnace or air handler, and the ducts here deserve a hard look: big houses from before 1940 often had ductwork added decades later through tight chases, and leaks there carry basement air upstairs. We recommend what those findings support, room by room, and nothing past it. Each item is priced up front, and nothing gets installed until you say yes.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Money on equipment is well spent in a household with allergies or asthma, under a basement that holds its musty smell, through a winter dry enough to crack lips, or alongside pets and dust that beat the vacuum. It is wasted when the trouble is a clogged filter, which a replacement may cure outright. One stuffy room might get by on a portable unit. A roof or pipe leak feeding mold needs repair before air work. A gas smell or carbon monoxide alarm is an emergency. Between visits, keep the filter clean and leave bath fans running after showers.',
+        body: 'Money on equipment is well spent in a household with allergies or asthma, under a basement that holds its musty smell, through a winter dry enough to crack lips, or alongside pets and dust that beat the vacuum. It is wasted when the trouble is only a clogged filter, which a replacement may cure outright, and one stuffy room might get by on a portable unit. Some problems come ahead of any air work: a roof or pipe leak feeding mold needs repair first, and a gas smell or carbon monoxide alarm is an emergency. Between visits, keep the filter clean and leave bath fans running after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in North Avondale',
-        body: 'Big old houses here ride out humid Ohio Valley summers and dry heated winters, and the swing shows in sticking doors and shrinking trim. A dehumidifier on the HVAC system keeps the basement from staying wet through July and August and helps stop mold and mildew. A humidifier returns moisture during the heating season. A whole-home purifier or media filter clears germs, dander and odors from every ducted room.',
+        body: 'Big old houses here ride out humid Ohio Valley summers and dry heated winters, and the swing shows in sticking doors and shrinking trim. Equipment on the HVAC system can even out both ends. A dehumidifier keeps the basement from staying wet through July and August and helps stop mold and mildew, and a humidifier returns moisture during the heating season. Year round, a whole-home purifier or media filter clears germs, dander and odors from every ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Indoor Air Quality',

@@ -27,11 +27,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Elsmere',
-        body: 'In Elsmere, the plan depends on the house as much as on the room. A ranch usually struggles in two spots, the kitchen and the bedroom hall, so recessed cans over the counters and down the corridor change the feel at once. An open living area in a newer build looks better with a soft overall wash and accent light on a feature wall than under one fixture. Bedrooms and baths get fixtures that fit their style. A garage or lower level wants steady, even light with no shadowy pockets. When a light quits, check the bulb, the wall switch and the breaker.',
+        body: 'In Elsmere, the plan depends on the house as much as on the room. A ranch usually struggles in two spots, the kitchen and the bedroom hall, so recessed cans over the counters and down the corridor change the feel at once. An open living area in a newer build is a different problem, and it looks better with a soft overall wash and accent light on a feature wall than under one fixture. Bedrooms and baths in either kind of house get fixtures that fit their style, while a garage or lower level wants steady, even light with no shadowy pockets. When a light quits later, check the bulb, the wall switch and the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Elsmere',
-        body: 'Pre-war and early postwar houses in Elsmere can have ceiling boxes without a grounding wire, which limits the fixtures that may safely go up. Their wall boxes may be short a neutral, and plenty of smart switches refuse to run without one. Both get resolved, ideally before the fixtures are bought. Our crew reads how the room is used, lays out the runs, installs the lights and puts them through a test. If a room calls for a dedicated circuit or newer cable, the scope and the cost are spelled out beforehand. Joints are made to current code, and permits get handled on our end.',
+        body: 'Pre-war and early postwar houses in Elsmere can have ceiling boxes without a grounding wire, which limits the fixtures that may safely go up, and their wall boxes may be short a neutral, which plenty of smart switches refuse to run without. Both get resolved, ideally before the fixtures are bought. Our crew reads how the room is used, lays out the runs, installs the lights and puts them through a test, and if a room calls for a dedicated circuit or newer cable along the way, the scope and the cost are spelled out beforehand. Joints are made to current code, and permits get handled on our end.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Elsmere',
@@ -44,7 +44,7 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of indoor lighting set in Elsmere?',
-        a: 'Fixtures account for part of it. Box repairs, any dedicated circuit or newer cable, and the number of rooms make up the rest. We inspect first and hand you one flat quote, and the decision stays yours before anything starts. Homeowners who qualify can spread the cost with financing.',
+        a: 'Fixtures account for part of it, while box repairs, any dedicated circuit or newer cable, and the number of rooms make up the rest. We inspect first and hand you one flat quote, and the decision stays yours before anything starts. Homeowners who qualify can spread the cost with financing.',
       },
       {
         q: 'How do I pick lighting for each room of a ranch or a newer house?',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is two very different jobs. Around Whetsel and Bramble Avenues, 65.9% of homes predate 1940, so an inspection there often turns up ungrounded outlets, fuse panels and cloth-insulated runs. Along Madison and Red Bank Roads, much of the housing is newer, including large apartment buildings, where the wiring is usually fine and the question is whether a unit is safe to rent or sell. We inspect both, hand you a written report and price any fix in advance.',
+    'Madisonville is two very different jobs. Around Whetsel and Bramble Avenues, 65.9% of homes predate 1940, so an inspection there often turns up ungrounded outlets, fuse panels and cloth-insulated runs. Along Madison and Red Bank Roads, much of the housing is newer, including large apartment buildings, where the wiring is usually fine and the question is whether a unit is safe to rent or sell. Whichever side of the neighborhood you’re on, we inspect, hand you a written report and price any fix in advance.',
   commonIntro:
     'Older Madisonville houses and newer apartment buildings each have their own problems. These come up most:',
   localFaqs: [
     {
       q: 'I rent an apartment in Madisonville and the outlets keep losing power. What do I do?',
-      a: 'Write to your landlord or building manager. Under Ohio law, ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order. Check that no GFCI outlet has tripped first. We inspect wiring, not leases; the owner or manager books us, and we report to them.',
+      a: 'Check first that no GFCI outlet has tripped, and if the power still keeps dropping, write to your landlord or building manager. Under Ohio law, ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order. We inspect wiring, not leases, so the owner or manager books us, and we report to them.',
     },
     {
       q: 'Who signs off on electrical work in Madisonville?',
@@ -27,7 +27,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Lots of no-power calls end with a reset button. Find the GFCI outlets in kitchens, baths, garages and outside, because one tripped GFCI can shut down others in another room. A breaker that trips once and holds after you reset it is doing its job. A dead light may be the bulb or a wall switch tied to a lamp outlet. Book us when an older Madisonville house is changing hands, when outlets are mostly two-prong, when there is a fuse box, or when extension cords have gone permanent. Lights flickering in more than one room point to a real fault.',
+        body: 'Lots of no-power calls end with a reset button. Find the GFCI outlets in kitchens, baths, garages and outside, because one tripped GFCI can shut down others in another room. A breaker that trips once and holds after you reset it is doing its job, and a dead light may be the bulb or a wall switch tied to a lamp outlet. Book us when an older house in Madisonville is changing hands, when outlets are mostly two-prong, when there is a fuse box, or when extension cords have gone permanent, and also when lights flicker in more than one room, which points to a real fault.',
       },
       {
         title: 'Inspection, Repair or Rewire in Madisonville?',
@@ -36,7 +36,7 @@ export const madisonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Madisonville Homeowners and Landlords Call Us',
     whyParagraph:
-      'Census figures count 49.7% of Madisonville homes as rented, and the owned ones lean old. Our licensed, insured electricians pass background checks and drug tests, and every price is agreed before work begins.',
+      'Census figures count 49.7% of Madisonville homes as rented, and the owned ones lean old, so our inspections serve landlords and long-time owners alike. Our licensed, insured electricians pass background checks and drug tests, and every price is agreed before work begins.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Madisonville?',

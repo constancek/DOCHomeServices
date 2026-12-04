@@ -31,16 +31,16 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Walton',
-        body: 'Decide on zones first. One room needs a single head and its own condenser, and two or three can run from one shared condenser. Each room gets its own heat-gain number, because a head that’s too large chills quickly, shuts off and leaves things muggy. The head goes high on a clear wall. The condenser sits on a composite pad or a bracket off the siding. Refrigerant tubing and the drain line leave through one small hole behind a cover, and a new breaker feeds the system. We take care of any permit and the inspection that follows it.',
+        body: 'Decide on zones first. One room needs a single head and its own condenser, while two or three can run from one shared condenser. Sizing comes next, and each room gets its own heat-gain number, because a head that’s too large chills quickly, shuts off and leaves things muggy. For the install, the head goes high on a clear wall and the condenser sits on a composite pad or a bracket off the siding. Refrigerant tubing and the drain line leave through one small hole behind a cover, and a new breaker feeds the system. We take care of any permit and the inspection that follows it.',
       },
       {
         title: 'Financing a Mini-Split in Walton',
-        body: 'Ductless in Walton can be paid off over time. You hear back on credit right away, and paying early carries no penalty. You approve the fixed price before anything is drilled, so the loan matches it exactly. Landlords with a two-unit house in the old town, or a rental out past the subdivisions, can put a system in each unit on the same plan.',
+        body: 'Ductless in Walton can be paid off over time. You hear back on credit right away, and paying early carries no penalty. Because you approve the fixed price before anything is drilled, the loan matches it exactly. Landlords with a two-unit house in the old town, or a rental out past the subdivisions, can put a system in each unit on the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We check your ducts before suggesting a single head, and our crews have hung ductless in bonus rooms and century-old houses around Walton. Technicians are licensed, insured and background-checked, from a family company started in 1993.',
+      'Before suggesting a single head, we check your ducts, and our crews have hung ductless in bonus rooms and century-old houses around Walton. The technicians doing that work are licensed, insured and background-checked, from a family company started in 1993.',
     sharedFaqs: [
       {
         q: 'What does ductless cost for a bonus room in Walton?',

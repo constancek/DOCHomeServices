@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Around DeSales Corner and along Madison Road, we see two kinds of plumbing work in East Walnut Hills. Roughly half its homes date from 1939 or earlier, per Census figures, and those big old houses suffer stiff faucets and taps that dwindle everywhere at once. Over a fifth of homes sit in towers of 50 or more units, where one bad seal can drip down several floors. Owners, landlords, associations and tenants reporting to management all read this. We find the failure, then quote one flat price first.',
+    'Around DeSales Corner and along Madison Road, we see two kinds of plumbing work in East Walnut Hills. Roughly half its homes date from 1939 or earlier, per Census figures, and those big old houses suffer stiff faucets and taps that dwindle everywhere at once. Over a fifth of homes sit in towers of 50 or more units, where one bad seal can drip down several floors. With that mix, this page is written for owners, landlords, associations and tenants reporting to management alike, and whoever calls, we find the failure, then quote one flat price first.',
   emergencyParagraph:
-    'High up in a tower, a ruptured supply hose or a spilling toilet can work down through several ceilings, worsening hour by hour. Find the nearest stop valve or the main. Wet hallways are hazardous for older neighbours. Sub-freezing nights can freeze lines running through exterior walls. Same-day repair covers most calls, weekends included.',
+    'High up in a tower, a ruptured supply hose or a spilling toilet can work down through several ceilings, worsening hour by hour, so find the nearest stop valve or the main right away. The water causes trouble outside the unit too, since wet hallways are hazardous for older neighbors. On sub-freezing nights, lines running through exterior walls can freeze as well. Same-day repair covers most calls, weekends included.',
   commonIntro:
     'Between the grand old houses and the tall apartment towers of East Walnut Hills, these four show up most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in East Walnut Hills',
-        body: 'A slow kitchen tap alone usually means a gritty aerator. A slow house, top to bottom, usually means an aging supply. A tub that chokes every few weeks might hide a packed trap or something further along. Pinning down which one saves a return trip. We also balance pressure so upper floors are not starved and offer periodic checkups that spot drips early.',
+        body: 'Where the slowness shows up tells us where to look. A slow kitchen tap alone usually means a gritty aerator, a slow house from top to bottom usually means an aging supply, and a tub that chokes every few weeks might hide a packed trap or something further along. Pinning down which one it is saves a return trip. While we’re there, we also balance pressure so upper floors are not starved, and we offer periodic checkups that spot drips early, before they become the next repair.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for Plumbing Repair',

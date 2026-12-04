@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const independence: LocationServiceCopy = {
   localParagraph:
-    'Replacing cooling in Independence is mostly a like-for-like job, since about half the town’s housing went up in 2000 or later, according to Census figures. The builder already ran ducts, poured a pad and wired a disconnect, so we spend our time on matching and sizing. Electricity heats 47.3% of homes, which makes a heat pump a likely find. Older houses near Madison and McCullum Pikes take more thought. A firm price precedes any work, and a cheaper repair gets offered first when it fits.',
+    'Replacing cooling in Independence is mostly a like-for-like job, since about half the town’s housing went up in 2000 or later, according to Census figures. The builder already ran ducts, poured a pad and wired a disconnect, so we spend our time on matching and sizing. Electricity heats 47.3% of homes, which makes a heat pump a likely find. The older houses near Madison and McCullum Pikes take more thought than the newer builds. In every case a firm price precedes any work, and a cheaper repair gets offered first when it fits.',
   emergencyParagraph:
-    'July’s normal high at the airport is 86F, per the National Weather Service, and a shut-up house in Independence gets hotter than that inside. An aging parent, an infant or anyone whose lungs struggle feels it first. If the breaker won’t hold, leave it off. Most calls get a same-day changeout when matching equipment is on hand, weekends as well.',
+    'July’s normal high at the airport is 86F, per the National Weather Service, and a shut-up house in Independence gets hotter than that inside, which an aging parent, an infant or anyone whose lungs struggle feels first. If the breaker won’t hold, leave it off rather than forcing it back on. Most calls get a same-day changeout when matching equipment is on hand, weekends as well.',
   commonIntro:
     'Around Independence, where three in four houses postdate 1980, these are the signals that usually lead to a replacement quote:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Independence, and When a Repair Will Do',
-        body: 'A newer subdivision doesn’t guarantee a newer system, so the equipment gets judged on its own. One tired part on a young unit, maybe the condenser fan motor or a weak capacitor, or refrigerant seeping from a flare fitting, is a repair, and our quote will say exactly that. A seized compressor, an evaporator coil leaking through, a third or fourth breakdown, obsolete parts, or upstairs rooms that won’t cool after service all justify replacing. Spring replacement beats a July scramble for plenty of owners. Both prices arrive together, and the choice stays yours.',
+        body: 'A newer subdivision doesn’t guarantee a newer system, so the equipment gets judged on its own. One tired part on a young unit, maybe the condenser fan motor or a weak capacitor, or refrigerant seeping from a flare fitting, is a repair, and our quote will say exactly that. A seized compressor, an evaporator coil leaking through, a third or fourth breakdown, obsolete parts, or upstairs rooms that won’t cool after service all justify replacing. If you land on that side, spring replacement beats a July scramble for plenty of owners. Either way, both prices arrive together, and the choice stays yours.',
       },
       {
         title: 'Choosing the Right New AC in Independence',

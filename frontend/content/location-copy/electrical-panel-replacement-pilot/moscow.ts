@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, Census figures show most homes went up before 1940, so panel work nearly always means an old house. Some still run on screw-in fuses or a small panel fitted decades ago. Electric heat is the most common fuel, with some fuel oil, so one small panel may carry the whole winter load plus the kitchen. Four in five homes are owner-occupied. Our electrician tests the fuses or breakers, the feed and the meter base, says when a repair will do, and fixes the price before anything is removed.',
+    'In Moscow, Census figures show most homes went up before 1940, so panel work nearly always means an old house, and some still run on screw-in fuses or a small panel fitted decades ago. Electric heat is the most common fuel, with some fuel oil, so one small panel may carry the whole winter load plus the kitchen. Four in five homes are owner-occupied, so the person living with that panel is usually the one deciding on it. Our electrician tests the fuses or breakers, the feed and the meter base, says when a repair will do, and fixes the price before anything is removed.',
   emergencyParagraph:
-    'Ring us for a burnt-wire smell, a hot door, buzzing, sparks or soot, or a breaker that refuses to stay on. Keep clear of a panel that water has reached. Touch a breaker only with dry hands and a cool box. With smoke or fire, get out and dial 911. Same-day help is the norm on most calls, weekends too.',
+    'Ring us for a burnt-wire smell, a hot door, buzzing, sparks or soot, or a breaker that refuses to stay on. Until we arrive, keep clear of a panel that water has reached, and touch a breaker only with dry hands and a cool box. With smoke or fire, get out and dial 911. Same-day help is the norm on most calls, weekends too.',
   commonIntro:
     'In the old houses along the river in Moscow, these are the panel problems owners call about most:',
   localFaqs: [
     {
       q: 'What should I do with my panel in Moscow after a river flood?',
-      a: 'Reset nothing until it’s been tested. The National Weather Service notes that at about 63 feet on the Meldahl Dam gauge, much of Moscow is underwater. A panel that sat in water usually needs replacing, and in the floodplain the county may also want a flood permit, which we check.',
+      a: 'Reset nothing until it’s been tested. The river reaches a lot of panels here: the National Weather Service notes that at about 63 feet on the Meldahl Dam gauge, much of Moscow is underwater. A panel that sat in water usually needs replacing, and in the floodplain the county may also want a flood permit, which we check.',
     },
     {
       q: 'Who issues permits for panel work in Moscow?',
@@ -33,7 +33,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Moscow',
-        body: 'For a pre-1940 house in Moscow, a new panel is the difference between running the electric heat and the dryer together and choosing between them. Breakers replace fuses, so a trip means flipping a handle, not hunting for a fuse. Each circuit gets its own label. There’s capacity for an air conditioner, a range or a heat pump without straining old circuits. And at sale time, a buyer’s inspector usually writes up an old fuse box, so replacing it first takes that off the table.',
+        body: 'For a pre-1940 house in Moscow, a new panel is the difference between running the electric heat and the dryer together and choosing between them. Breakers replace fuses, so a trip means flipping a handle, not hunting for a fuse, and each circuit gets its own label so you know which handle to flip. There’s capacity for an air conditioner, a range or a heat pump without straining old circuits. The change also pays off at sale time, since a buyer’s inspector usually writes up an old fuse box, and replacing it first takes that off the table.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Moscow',
@@ -41,7 +41,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Moscow',
-        body: 'Capacity comes from today’s loads and anything planned, a heat pump for instance, not from the old panel’s stamp. A house this age may also need a new meter base or service wires, which widens the work. The electric utility pulls and resets the meter on the day. We handle the permit and the final inspection from start to finish.',
+        body: 'Capacity comes from today’s loads and anything planned, a heat pump for instance, not from the old panel’s stamp. A house this age may also need a new meter base or service wires, which widens the work, and the electric utility pulls and resets the meter on the day so the swap can happen. Everything on our side, including the permit and the final inspection, we handle from start to finish.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Electrical Panel Replacement',

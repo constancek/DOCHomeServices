@@ -8,7 +8,7 @@ export const mountAdams: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant in Mount Adams get a charger put in?',
-      a: 'Only after your landlord agrees in writing. From there, the owner or property manager books the visit. Condo owners clear it with their association before anything else. The lease stays your business and the owner’s. Until then, light driving may get by on the Level 1 cord in an outlet the landlord has okayed.',
+      a: 'Only after your landlord agrees in writing, and from there the owner or property manager books the visit. Condo owners clear it with their association before anything else. The lease stays your business and the owner’s. While you wait on that approval, light driving may get by on the Level 1 cord in an outlet the landlord has okayed.',
     },
     {
       q: 'Will a prewar panel handle a Level 2 charger in Mount Adams?',
@@ -27,11 +27,11 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mount Adams',
-        body: 'With Level 2, the battery fills far quicker than through a wall outlet, so a session buys more range and the car spends less time tied up. Hook up after dinner and it’s topped off by breakfast, so nobody drives down the hill hunting a public plug or queuing behind strangers. Buying power at home usually beats public charging prices, and lots of utilities discount off-peak use, so ask yours. Getting an electrician to size breaker, conductor and ground keeps the circuit cool under long draws. With two in three homes rented in Mount Adams, a charger can help a unit stand out to a tenant or buyer.',
+        body: 'With Level 2, the battery fills far quicker than through a wall outlet, so each session buys more range and the car spends less time tied up. Hook up after dinner and it’s topped off by breakfast, which means nobody drives down the hill hunting a public plug or queuing behind strangers. Buying power at home usually beats public charging prices too, and lots of utilities discount off-peak use, so ask yours about it. Because those overnight sessions draw current for hours, an electrician sizes the breaker, conductor and ground so the circuit stays cool under the long load. And with two in three homes rented in Mount Adams, a properly installed charger can help a unit stand out to a tenant or buyer.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mount Adams',
-        body: 'A resident of Mount Adams who makes short hops and parks near a sound outlet can often manage on the Level 1 cord from the trunk, and we’ll say so. It draws household power at 120 volts and gives back only a handful of miles for each hour. Commutes, heavier weekly mileage or two EVs under one roof make the case for Level 2 on a separate 240-volt line. The outlet matters as much as the mileage, so check that it’s alone on its breaker, never fed through an extension cord, and not loose, old or warm. Cars that live at the curb rarely suit a home charger.',
+        body: 'A resident of Mount Adams who makes short hops and parks near a sound outlet can often manage on the Level 1 cord from the trunk, and we’ll say so. It draws household power at 120 volts and gives back only a handful of miles for each hour. Commutes, heavier weekly mileage or two EVs under one roof make the case for Level 2 on a separate 240-volt line. The outlet matters as much as the mileage, so check that it’s alone on its breaker, never fed through an extension cord, and not loose, old or warm. Whichever level fits, the car needs to park where the power is, and cars that live at the curb rarely suit a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Adams',
@@ -44,7 +44,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a charger in Mount Adams?',
-        a: 'Three things, and you see them in one flat quote after the panel check. Those are the charger itself, the length of the run from panel to parking spot, which on a steep lot can be long, and whatever the panel needs. Nothing starts until you’ve approved it, and financing is offered.',
+        a: 'Three things set it, and all three show up in one flat quote after we check your panel: the charger itself, the length of the run from panel to parking spot, which on a steep lot in Mount Adams can be long, and whatever the panel needs to carry the new load. Nothing starts until you’ve approved that quote, and financing is offered if you’d rather spread the cost.',
       },
       {
         q: 'How much of a day does a charger install take in Mount Adams?',
@@ -52,7 +52,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I wire my own charger in Mount Adams?',
-        a: 'Sizing the circuit, proving the panel has capacity with a load calculation, and getting the permit plus a passed inspection all sit on the job list. Each one belongs with a licensed electrician. An undersized wire or wrong breaker can overheat quietly behind plaster long before anyone notices a thing.',
+        a: 'Because the job goes well past connecting wires: sizing the circuit, proving the panel has capacity with a load calculation, and getting the permit plus a passed inspection, each of which belongs with a licensed electrician. Mistakes there stay hidden, since an undersized wire or wrong breaker can overheat quietly behind plaster long before anyone notices a thing.',
       },
     ],
   },

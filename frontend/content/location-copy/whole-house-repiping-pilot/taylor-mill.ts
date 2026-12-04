@@ -44,7 +44,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which signs say a house in Taylor Mill is ready for new supply pipe?',
-        a: 'Leaks showing up in new places, brown or yellow water, pressure that has slipped at every tap, banging when faucets close and rust on exposed lines. In a house from the 1940s or 1950s, a few of these together usually mean the original galvanized has run its course.',
+        a: 'The signs are leaks showing up in new places, brown or yellow water, pressure that has slipped at every tap, banging when faucets close and rust on exposed lines. Any one of them alone can have a small cause, but in a house from the 1940s or 1950s, a few of these together usually mean the original galvanized has run its course.',
       },
       {
         q: 'During a repipe in Taylor Mill, are we without water for days?',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to repipe a house in Taylor Mill?',
-        a: 'A larger house with more fixtures costs more than a compact one, and copper and PEX are priced differently. Any number said over the phone would be a guess, so ours comes on paper once we have walked the house, and the job begins only on your go-ahead. Financing is available.',
+        a: 'It depends on the house, since a larger house with more fixtures costs more than a compact one, and copper and PEX are priced differently. Any number said over the phone would be a guess, so ours comes on paper once we have walked the house, and the job begins only on your go-ahead. Financing is available.',
       },
     ],
   },

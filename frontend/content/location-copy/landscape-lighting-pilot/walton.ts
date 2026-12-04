@@ -27,7 +27,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Walton',
-        body: 'In Walton, older lots mostly get spots and uplights beneath the big trees, a few path heads along the front walk and a wash on the porch. Newer yards take path heads along the drive, well lights in the foundation mulch and a step light where the patio meets the lawn. Every head we set is LED. It sips so little power that the far end of a long drive glows like the near end. A dusk sensor and a clock handle on and off, a motion sensor can brighten the drive when a car turns in, and split circuits keep the front and back on their own hours.',
+        body: 'In Walton, older lots mostly get spots and uplights beneath the big trees, a few path heads along the front walk and a wash on the porch. Newer yards take path heads along the drive, well lights in the foundation mulch and a step light where the patio meets the lawn. Every head we set is LED, which sips so little power that the far end of a long drive glows like the near end. For control, a dusk sensor and a clock handle on and off, a motion sensor can brighten the drive when a car turns in, and split circuits keep the front and back on their own hours.',
       },
       {
         title: 'Landscape Lighting Design in Walton',
@@ -35,7 +35,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Walton',
-        body: 'Long runs on deep lots add cost, because heads and cable footage set the quote. Most systems here run at 12 volts off a transformer. We bury cable rated to lie straight in Boone County soil and close each joint with a gel-filled connector, since bare twist-ons rot fast in wet ground. The transformer gets headroom, a GFCI receptacle and a mount above drifting snow. We pull a permit where one is needed.',
+        body: 'Long runs on deep lots add cost, because heads and cable footage set the quote. Most systems here run at 12 volts off a transformer, with cable rated to lie straight in Boone County soil and each joint closed with a gel-filled connector, since bare twist-ons rot fast in wet ground. The transformer gets headroom, a GFCI receptacle and a mount above drifting snow, and we pull a permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'In Walton, will yard lights hold up through winter?',
-        a: 'With the right parts, yes. By NOAA figures the airport drops to freezing or lower on about 100 nights a year. Gel-filled connectors, cable rated for burial and heads built for wet weather handle it, and a transformer mounted clear of the snowbank keeps the system waking up each night.',
+        a: 'With the right parts, yes, and winter here tests them: by NOAA figures the airport drops to freezing or lower on about 100 nights a year. Gel-filled connectors, cable rated for burial and heads built for wet weather handle that cold, and a transformer mounted clear of the snowbank keeps the system waking up each night.',
       },
     ],
   },

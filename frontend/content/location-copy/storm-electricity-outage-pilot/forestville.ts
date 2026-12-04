@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'A common storm call along the Beechmont and Five Mile corridor is half a house without power and nothing visibly wrong outside, which usually traces to one leg of the service lost or a fault inside the panel. Forestville’s housing is mostly from the 1980s and 1990s, Census figures show, median 1981, so its wiring is newer than most, but limbs still fall on drops and surges still reach control boards. Photos come first, and you agree the price before work.',
+    'A common storm call along the Beechmont and Five Mile corridor is half a house without power and nothing visibly wrong outside, which usually traces to one leg of the service lost or a fault inside the panel. Forestville’s housing is mostly from the 1980s and 1990s, Census figures show, median 1981, so its wiring is newer than most, but limbs still fall on drops and surges still reach control boards. Before any repair we take photos of the damage, and you agree the price before work begins.',
   emergencyParagraph:
     'Lose power to a storm in Forestville and you lose heating or cooling, and the sump pump quits with rain still coming. Give any downed line a wide berth and leave it for 911 and the utility. Mornings after storms fill fast, though most people who phone us see an electrician that day, weekends too.',
   commonIntro:
@@ -29,15 +29,15 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Forestville',
-        body: 'From your window, every other house on the street has lights, and the line out front is rarely to blame. In Forestville, Duke Energy owns the poles, the service wire and the meter, and those come back first. Weatherhead, mast, meter box and panel belong to you, and a crew leaves any damaged one switched off. The fix takes a licensed electrician plus an inspector’s approval before the power returns. We photograph it, do the work, and file with Inspection Bureau, Inc. (IBI), which reviews electrical permits in unincorporated Anderson Township.',
+        body: 'If every other house on the street has lights when you look out the window, the line out front is rarely to blame. In Forestville, Duke Energy owns the poles, the service wire and the meter, and those come back first. The weatherhead, mast, meter box and panel belong to you, and a crew leaves any damaged one switched off, because the fix takes a licensed electrician plus an inspector’s approval before the power returns. We photograph the damage, do the work, and file with Inspection Bureau, Inc. (IBI), which reviews electrical permits in unincorporated Anderson Township.',
       },
       {
         title: 'Storm Safety Before the Repair in Forestville',
-        body: 'With half the house working and half not, it’s tempting to keep flipping breakers. Don’t. A main breaker that won’t hold after one reset is warning you, and every retry runs fault current through parts that may be hurt. Outside, any wire on the ground is presumed live, so children and pets stay in and the branch on it stays put for the crews once 911 and the utility have the report. Generators belong out in the yard, appliances corded to them, never fed into a wall socket or breaker without a transfer switch, because the backfeed can kill a lineworker. Call us about the meter before tidying the yard.',
+        body: 'With half the house working and half not, it’s tempting to keep flipping breakers, but don’t. A main breaker that won’t hold after one reset is warning you, and every retry runs fault current through parts that may be hurt. Outside, any wire on the ground is presumed live, so children and pets stay in, and once 911 and the utility have the report, the branch on it stays put for the crews. Generators belong out in the yard with appliances corded to them, never fed into a wall socket or breaker without a transfer switch, because the backfeed can kill a lineworker. Call us about the meter before tidying the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Forestville',
-        body: 'A strike near the wires on your street can wreck more inside than out, especially with electric heat so common around Forestville. Heat pump inverters, furnace boards, ovens and TVs fail first. We put surge protection for the whole house in at the panel for less than any other protection we sell, and with the service already open after the storm, now is when it goes in.',
+        body: 'A strike near the wires on your street can wreck more inside than out, especially with electric heat so common around Forestville, where heat pump inverters, furnace boards, ovens and TVs fail first. Surge protection for the whole house, fitted at the panel, costs less than any other protection we sell, and with the service already open after the storm, now is when it goes in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Call Us After a Storm',
@@ -50,7 +50,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'What will my insurance adjuster need after storm damage in Forestville?',
-        a: 'Two things, usually. Pictures taken before we move a thing, and an invoice that lists every part, both of which you get from us. Damage the storm did on the homeowner’s side goes to your insurance company, and the utility stays out of it. Financing is there for qualifying homeowners.',
+        a: 'There are usually two things, pictures taken before we move a thing and an invoice that lists every part, and you get both from us. Damage the storm did on the homeowner’s side goes to your insurance company, and the utility stays out of it. For the work itself, financing is there for qualifying homeowners.',
       },
       {
         q: 'How soon can you come to Forestville after a storm?',

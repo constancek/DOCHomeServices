@@ -31,7 +31,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In North Bend, the visit pays for itself on a furnace nobody has records for, in a house you just closed on, when burnt dust is still in the air after the heat has run several days, when a squeal or rattle shows up, or when run times turn short and choppy. It doesn’t on a furnace someone serviced under a year ago that still runs smoothly. A furnace putting out cold air needs Furnace Repair. If we’ve spotted a crack in the heat exchanger, the money is better put into replacing it. Boiler and heat pump homes book separately. Between visits: clear registers, clean filters. One visit a year.',
+        body: 'In North Bend, the visit pays for itself on a furnace nobody has records for, in a house you just closed on, when burnt dust is still in the air after the heat has run several days, when a squeal or rattle shows up, or when run times turn short and choppy. It doesn’t on a furnace someone serviced under a year ago that still runs smoothly. Some problems need more than a tune-up: a furnace putting out cold air needs Furnace Repair, and if we’ve spotted a crack in the heat exchanger, the money is better put into replacing it. Boiler and heat pump homes book separately. Between visits, keep the registers clear and the filters clean, and plan on one visit a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in North Bend',

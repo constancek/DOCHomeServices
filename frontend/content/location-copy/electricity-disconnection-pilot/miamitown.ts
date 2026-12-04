@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'In Miamitown, roughly four of every five households are tenants and most units are in apartment buildings, so a pulled meter here is mostly a landlord’s problem to solve. The service stays cold until our electrician has corrected the owner’s equipment and the inspector is satisfied. Census figures give a 1973 median, but close to a third of the homes are pre-war, and those services hand the inspector a longer checklist. Every owner gets a diagnosis and a figure on paper before we start.',
   emergencyParagraph:
-    'Electric heat is the norm in Miamitown, so a building without service is a building without heat, and a basement sump pump stops as well. Don’t stand beside a meter box hanging off the wall. A downed wire is live, so call 911 and then the utility. For owners, we’re usually there the same day, weekends as well.',
+    'Electric heat is the norm in Miamitown, so a building without service is a building without heat, and a basement sump pump stops as well. While you wait, keep away from a meter box hanging off the wall, and treat a downed wire as live, calling 911 and then the utility. For owners, we’re usually there the same day, weekends as well.',
   commonIntro:
     'Across the apartment buildings and the old riverfront houses of Miamitown, service gets cut for one of these reasons:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'After the Great Miami floods Front Street, can the power go straight back on in Miamitown?',
-      a: 'No. A panel the river reached can’t be re-energised as it is, even once it looks dry. We go through the panel, meter base and wiring in the flooded building, give the owner a written price for what must be replaced, and handle the permit and the inspection with Inspection Bureau, Inc. (IBI).',
+      a: 'No. A panel the river reached can’t be re-energized as it is, even once it looks dry. Before anything is switched back on, we go through the panel, meter base and wiring in the flooded building and give the owner a written price for what must be replaced. We then handle the permit and the inspection with Inspection Bureau, Inc. (IBI), so the power goes back on only after that sign-off.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Miamitown',
-        body: 'An owner with a dark building in Miamitown needs the whole service read, not a guess aimed at the meter. We follow it from mast and weatherhead through the entrance cable and meter base into the panel, then check the ground and bond, and sort out whether a single apartment or the building’s own gear tripped the cut. The failed piece gets repaired and the grounding brought to today’s standard, which the inspector looks at anyway. Inspection goes on the calendar with the job. Once the utility re-sets the meter, breakers come up singly, every one labelled, and the owner gets a written heads-up on anything worrying.',
+        body: 'An owner with a dark building in Miamitown needs the whole service read, not a guess aimed at the meter. We follow it from mast and weatherhead through the entrance cable and meter base into the panel, then check the ground and bond, and sort out whether a single apartment or the building’s own gear tripped the cut. The failed piece gets repaired and the grounding brought to today’s standard, which the inspector looks at anyway, so the inspection goes on the calendar when we book the job. Once the utility re-sets the meter, breakers come up singly, every one labeled, and the owner gets a written heads-up on anything worrying.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Miamitown',
-        body: 'In Miamitown, apartment services draw red tags for the faults houses get, usually a panel nobody trusts, an absent ground or conductors worn bare. That tag keeps the utility from energising, and a patch over the visible damage leaves it hanging. It comes down once the real cause is corrected by a licensed electrician and passed by the inspector. Tenants hand any tag or hanger to the landlord; owners pass it to us, because the reason is usually printed on it. A sealed or pulled meter is off limits to everyone. Ohio law makes meddling with it a crime, and it would energise wiring already turned down.',
+        body: 'In Miamitown, apartment services draw red tags for the same faults houses get, usually a panel nobody trusts, an absent ground or conductors worn bare. That tag keeps the utility from energizing the service, and a patch over the visible damage leaves it hanging; it comes down only once the real cause is corrected by a licensed electrician and passed by the inspector. Hold on to the tag or hanger, because the reason is usually printed on it: tenants hand it to the landlord, and owners pass it to us. A sealed or pulled meter is off limits to everyone, since Ohio law makes meddling with it a crime and it would energize wiring already turned down.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Miamitown',
-        body: 'Units in Miamitown that sat vacant between leases, particularly in the pre-war buildings, get a closer check before power returns, because their panels or grounds can trail well behind today’s rules. Some checks finish quickly; some end with a new panel, and the owner hears which once we’ve looked. A refit and a correctly sized new service carry about the same labour, permit and inspection, so the owner sees both prices on one page.',
+        body: 'Units in Miamitown that sat vacant between leases, particularly in the pre-war buildings, get a closer check before power returns, because their panels or grounds can trail well behind today’s rules. Some checks finish quickly; some end with a new panel, and the owner hears which once we’ve looked. A refit and a correctly sized new service carry about the same labor, permit and inspection, so the owner sees both prices on one page.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'Can a landlord or tenant reinstall the meter in Miamitown?',
-        a: 'Neither of them should. Only the utility handles its meter and seal, and tampering with either is a criminal offence in Ohio. The cut was made over a fault, so restoring power early would push current into wiring the crew wouldn’t energise. Repair and inspection happen first.',
+        a: 'Neither of them should. Only the utility handles its meter and seal, and tampering with either is a criminal offense in Ohio. The crew cut power because of a fault, so putting the meter back early would push current into wiring they judged unsafe to energize. The repair and its inspection have to happen first, and only then is power restored.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Cleves',
-        body: 'Roughly an hour, in this order. Filter: pulled, and a clean one fitted when it needs it. Blower: compartment opened, wheel scrubbed, motor checked. Thermostat and control board: a heat call so we can watch the startup sequence. Wiring: snugged. Safeties: limit, pressure switch and flame sensor each made to prove themselves. Gas side: flame pattern read, igniter checked, heat exchanger searched for cracks, venting followed to where it exits, which in a pre-war basement in Cleves is often brick. Last, a complete cycle. A repair gets a price, and the old part stays until you say yes.',
+        body: 'The visit takes roughly an hour, and it runs in order. We pull the filter and fit a clean one when it needs it, then open the blower compartment, scrub the wheel and check the motor. A heat call lets us watch the thermostat and control board run the startup sequence, and the wiring gets snugged. Each safety, the limit, pressure switch and flame sensor, is made to prove itself. On the gas side we read the flame pattern, check the igniter, search the heat exchanger for cracks and follow the venting to where it exits, which in a pre-war basement in Cleves is often brick. Last comes a complete cycle. A repair gets a price, and the old part stays until you say yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Two kinds of owner in Cleves get real value: someone with no idea when the furnace was last opened, and someone who just closed on the house. Add a scorched smell still around after the heat has run a few days, a new squeal or rattle, or run times that have started shrinking. A furnace serviced less than a year ago that behaves doesn’t need us. One that has quit heating needs Furnace Repair instead. If we’ve already spotted a crack in its heat exchanger, keep the money for the replacement. A heat pump or boiler takes a different booking. Filters and registers are yours. We say yearly.',
+        body: 'Two kinds of owner in Cleves get real value: someone with no idea when the furnace was last opened, and someone who just closed on the house. A scorched smell still around after the heat has run a few days, a new squeal or rattle, or run times that have started shrinking are good reasons too. A furnace serviced less than a year ago that behaves doesn’t need us, and one that has quit heating needs Furnace Repair instead. If we’ve already spotted a crack in its heat exchanger, keep the money for the replacement, and a heat pump or boiler takes a different booking. Between visits, the filters and registers are yours, and we say a yearly service is right.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Cleves',
-        body: 'Gas wins by a nose in Cleves, so most of our checklists start at the flame: burner faces, igniter, flame sensor, the fitting where the gas line meets the valve, then the heat exchanger and the flue. Electric homes are close behind, and a lot of them turn out to have a heat pump. An actual electric furnace has nothing burning, so its elements and sequencers get metered, wiring looked over and airflow taken.',
+        body: 'Gas wins by a nose in Cleves, so most of our checklists start at the flame: burner faces, igniter, flame sensor, the fitting where the gas line meets the valve, then the heat exchanger and the flue. Electric homes are close behind, and a lot of them turn out to have a heat pump rather than a furnace. An actual electric furnace has nothing burning, so the visit shifts to its elements and sequencers, which get metered, along with a look over the wiring and an airflow reading.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace maintenance cost in Cleves?',
-        a: 'One flat figure, before anything starts. It turns on the fuel and on how easy the furnace is to get at, and an open basement keeps it simple. A worn part we find gets a separate price and stays put until you agree. Saturday or Tuesday, same price.',
+        a: 'One flat figure, before anything starts. It turns on the fuel and on how easy the furnace is to get at, and an open basement keeps it simple. A worn part we find gets a separate price and stays put until you agree, and the figure is the same whether we come on a Saturday or a Tuesday.',
       },
       {
         q: 'How often should a furnace get a tune-up, and when?',

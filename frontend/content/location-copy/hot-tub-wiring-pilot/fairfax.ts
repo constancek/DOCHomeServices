@@ -8,7 +8,7 @@ export const fairfax: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you wire a hot tub in Lower Fairfax after a flood?',
-      a: 'Yes, though anything Little Duck Creek has had under water gets tested before it powers up again. Lower Fairfax has taken on water in heavy storms more than once, so we mount the cutoff box and spa connections as high as the yard allows. A spa or switch that sat in floodwater stays off until we’ve looked.',
+      a: 'Yes, though anything Little Duck Creek has had under water gets tested before it powers up again, and a spa or switch that sat in floodwater stays off until we’ve looked. Lower Fairfax has taken on water in heavy storms more than once, so when we wire the tub we mount the cutoff box and spa connections as high as the yard allows, keeping them clear of the next storm.',
     },
     {
       q: 'Does the village have to sign off on a hot tub in Fairfax?',
@@ -35,7 +35,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Fairfax',
-        body: 'Behind a house in Fairfax, the spa might sit on a slab or a low deck, where the wiring spends winters in ice and summers in thunderstorms. We seal every joint with weather-rated fittings and conduit, hang the cutoff where the bather can see it from a safe step away, and bond the ladder and frame. Down in Lower Fairfax, spa gear that sat in Little Duck Creek water stays switched off until we test it.',
+        body: 'Behind a house in Fairfax, the spa might sit on a slab or a low deck, where the wiring spends winters in ice and summers in thunderstorms. To hold up, every joint is sealed with weather-rated fittings and conduit, the cutoff hangs where the bather can see it from a safe step away, and the ladder and frame are bonded. Flooding adds one more rule down in Lower Fairfax: spa gear that sat in Little Duck Creek water stays switched off until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Hot Tub Wiring',

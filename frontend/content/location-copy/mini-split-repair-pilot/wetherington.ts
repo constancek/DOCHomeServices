@@ -4,7 +4,7 @@ export const wetherington: LocationServiceCopy = {
   localParagraph:
     'Homes in Wetherington sit around a country club that opened for play in 1992, and Census figures put the median home at 1998, with none older than 1980. Central air already covers most rooms in houses that new, so the ductless heads we fix here usually sit in a bonus room above the garage, a finished lower level or a sunroom catching afternoon sun. With 95.5% of homes owner-occupied, the decision is yours. We diagnose it, name the failed part and settle a flat price with you first.',
   emergencyParagraph:
-    'Normal July highs reach 86F (National Weather Service), and a sunroom in Wetherington without its mini-split climbs far past that by mid-afternoon. A napping baby or an older parent shouldn’t wait it out. If water pours from the head or something smells scorched, kill it at the breaker. Most of these get a same-day visit, weekends included.',
+    'Normal July highs reach 86F (National Weather Service), and a sunroom in Wetherington without its mini-split climbs far past that by mid-afternoon, which a napping baby or an older parent shouldn’t have to wait out. If water pours from the head or something smells scorched, kill it at the breaker before you call. Most of these get a same-day visit, weekends included.',
   commonIntro:
     'Around Wetherington, most ductless systems went in after the houses, and these are the failures they bring us:',
   localFaqs: [

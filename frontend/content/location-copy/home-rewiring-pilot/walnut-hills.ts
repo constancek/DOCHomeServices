@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Walnut Hills',
-        body: 'An owner here gets a scope built on meter readings not the cornerstone. If trouble is confined to one flat, a cluster of dead runs, a kitchen without its own appliance lines, or ungrounded outlets due for replacement, it’s priced as partial work. A building still on knob-and-tube or its first wiring throughout also gets a full-rewire price, covering fresh breakers, rebalanced loads and a larger panel if the current one has no spare capacity. The owner picks. Tenants can first press reset on a GFCI in the kitchen or bath, because one trip can kill several outlets. A fuse box over sound wiring might only need replacing itself.',
+        body: 'An owner here gets a scope built on meter readings, not the cornerstone. If trouble is confined to one flat, a cluster of dead runs, a kitchen without its own appliance lines, or ungrounded outlets due for replacement, it’s priced as partial work. A building still on knob-and-tube or its first wiring throughout also gets a full-rewire price, covering fresh breakers, rebalanced loads and a larger panel if the current one has no spare capacity, and the owner picks between them. Before anyone calls, tenants can press reset on a GFCI in the kitchen or bath, because one trip can kill several outlets. And a fuse box over sound wiring might only need replacing itself.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Walnut Hills',

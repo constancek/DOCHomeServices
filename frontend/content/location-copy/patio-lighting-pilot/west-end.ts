@@ -27,7 +27,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in the West End',
-        body: 'In a yard this tight, light works best when it hugs the masonry. Sconces on the back wall of a rowhouse, café strings crossing overhead on a tensioned messenger cable with strain relief, and small step lights by the back door cover the space without crowding a bistro table. Under a solid porch roof a damp-rated fixture holds up fine, while anything open to the sky needs a wet rating. Townhouse owners sometimes add a little accent light on a planter or the garden wall. If a lamp keeps dying after a storm, try the GFCI reset and look over the string for a cracked socket.',
+        body: 'In a yard this tight, light works best when it hugs the masonry. Sconces on the back wall of a rowhouse, café strings crossing overhead on a tensioned messenger cable with strain relief, and small step lights by the back door cover the space without crowding a bistro table. Under a solid porch roof a damp-rated fixture holds up fine, while anything open to the sky needs a wet rating. Townhouse owners sometimes add a little accent light on a planter or the garden wall. Those outdoor runs still take the weather, so if a lamp keeps dying after a storm, try the GFCI reset and look over the string for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in the West End',

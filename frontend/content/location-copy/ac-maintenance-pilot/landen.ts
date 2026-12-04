@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Landen was built as a planned development, mostly in the 1980s and 1990s, and Census figures show 88.4% of its homes heat with electricity. That share includes electric furnaces, but it also means plenty of houses here have one outdoor unit that cools in summer and heats in winter. Ducts of that era are easy to follow. Townhomes tuck the air handler into a closet or attic. You hear the price first, and a sound system gets left alone.',
+    'Landen was built as a planned development, mostly in the 1980s and 1990s, and Census figures show 88.4% of its homes heat with electricity. That share includes electric furnaces, but it also means plenty of houses here have one outdoor unit that cools in summer and heats in winter, so a single maintenance visit looks after both seasons. Ducts of that era are easy to follow, and in the townhomes we find the air handler tucked into a closet or attic. You hear the price first, and if the system is sound we leave it alone.',
   commonIntro:
     'In the subdivisions and townhome rows of Landen, these signs usually come before a call:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'If nobody has opened the heat pump since you bought the house, book it. The same goes for a closet pan that’s holding water, a new rattle from the outdoor unit, an upstairs that won’t keep up, or a landlord with a couple of condos to look after. Hold off if a technician went through it last spring and it still runs right, and don’t book us for window units. A system blowing warm or wearing ice needs AC Repair. Once we’ve called a heat pump finished, the money belongs with AC Installation & Replacement. Filters and a clear outdoor unit are yours to keep up.',
+        body: 'If nobody has opened the heat pump since you bought the house, book it. The same goes for a closet pan that’s holding water, a new rattle from the outdoor unit, an upstairs that won’t keep up, or a landlord with a couple of condos to look after. Hold off if a technician went through it last spring and it still runs right, and don’t book us for window units. Maintenance also isn’t the answer for a system blowing warm or wearing ice, which needs AC Repair, and once we’ve called a heat pump finished, the money belongs with AC Installation & Replacement. Between visits, filters and a clear outdoor unit are yours to keep up.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Landen',
-        body: 'With electric heat this common in Landen, heat pumps are a fixture, and each one gets a spring visit for cooling and a fall visit for heating, when the reversing valve and defrost controls are tested. The few houses on gas usually run central air over a furnace, and that AC needs only the spring trip. Mini-split heads get cleaned with their filters. For heat pump faults, see our Heat Pumps page.',
+        body: 'With electric heat this common in Landen, heat pumps are a fixture, and each one gets a spring visit for cooling and a fall visit for heating, when the reversing valve and defrost controls are tested. The few houses on gas usually run central air over a furnace, and that AC needs only the spring trip. Mini-split heads get cleaned along with their filters. If a visit turns up a heat pump fault rather than routine upkeep, that work is covered on our Heat Pumps page.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Book AC Maintenance With Us',

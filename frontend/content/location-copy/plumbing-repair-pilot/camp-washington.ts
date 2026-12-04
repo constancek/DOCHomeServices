@@ -4,7 +4,7 @@ export const campWashington: LocationServiceCopy = {
   localParagraph:
     'In Camp Washington, repairs mostly mean worn-out fixtures in buildings older than anyone living in them, and water from one flat turning up in another. Census figures place nearly nine in ten homes here at 1939 or earlier. Only around a third are single houses, with doubles and walk-up apartment buildings making up the rest, and about four in five households rent. Owners, landlords and managers book us; tenants pass problems to management. We name the failed piece, and the owner okays a fixed price first.',
   emergencyParagraph:
-    'A toilet spilling over or a snapped supply tube in an upstairs flat sends water through the ceiling below within minutes, and each hour adds to the repair. Close the main or the fixture valve, and lend older neighbours an arm on slippery floors. Most calls get a plumber that day, weekends too.',
+    'A toilet spilling over or a snapped supply tube in an upstairs flat sends water through the ceiling below within minutes, and each hour adds to the repair. Close the main or the fixture valve to stop it, and while the floors are wet, lend older neighbors an arm. Most calls get a plumber that day, weekends too.',
   commonIntro:
     'In the pre-war doubles and walk-ups of Camp Washington, owners and managers ring us about these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Camp Washington',
-        body: 'Flats stacked one over another pass leaks downward before anybody upstairs notices. A loose tub drain or a weeping line inside a wall can run for weeks and pour away tens of thousands of gallons. We chase it with leak detection, whether it lives behind drywall, above a ceiling or at an upstairs fixture, then rebuild the joint and run the water to prove it. Getting there early spares the ceilings and floors underneath and stops mold getting into shared walls. Landlords get a plain account of what leaked and where.',
+        body: 'Flats stacked one over another pass leaks downward before anybody upstairs notices, so a loose tub drain or a weeping line inside a wall can run for weeks and pour away tens of thousands of gallons. We chase it with leak detection, whether it lives behind drywall, above a ceiling or at an upstairs fixture, then rebuild the joint and run the water to prove it. Getting there early spares the ceilings and floors underneath and stops mold getting into shared walls, and landlords get a plain account of what leaked and where.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Camp Washington',
@@ -42,7 +42,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for Plumbing Repair',
     whyParagraph:
-      'Stacked flats in old buildings need someone who tracks a leak to its start. Our licensed plumbers explain the fault to the owner, name a fixed price up front, keep stock parts aboard and usually arrive that day.',
+      'Stacked flats in old buildings in Camp Washington need someone who tracks a leak to its start rather than patching the stain. Our licensed plumbers explain the fault to the owner, name a fixed price up front and keep stock parts aboard, and they usually arrive that day.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you handle in Camp Washington?',

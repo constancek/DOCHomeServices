@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Every home in Day Heights is a detached house, according to Census figures, and most went up in the 1960s and 70s. Only 2.6% were built since 2000. The heater in the basement or utility room is usually much younger than the house, but the venting and valves it connects to often aren’t. Day Heights is unincorporated Miami Township, up the hill from Milford. When we come out, we test the heater, find what failed and price it up front.',
+    'Every home in Day Heights is a detached house, according to Census figures, and most went up in the 1960s and 70s, with only 2.6% built since 2000. Day Heights is unincorporated Miami Township, up the hill from Milford. The heater in the basement or utility room is usually much younger than the house, but the venting and valves it connects to often aren’t, so both get our attention. When we come out, we test the heater, find what failed and price it up front.',
   emergencyParagraph:
-    'Day Heights homes are mostly owner-occupied, so stopping a leak is on you: close the cold-water valve over the tank, then its gas or power. For a gas smell, leave, touch no switch, and call the gas company outside. If the CO alarm sounds, everyone out. Same day on most calls, weekends included.',
+    'Day Heights homes are mostly owner-occupied, so stopping a leak is on you: close the cold-water valve over the tank, then shut off its gas or power. For a gas smell, leave, touch no switch, and call the gas company from outside, and if the CO alarm sounds, everyone gets out. Once the house is safe, we come out the same day on most calls, weekends included.',
   commonIntro:
     'Day Heights houses date mostly from the 1950s through the 1970s, and the water heater calls reflect that:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Day Heights?',
-        body: 'The house is likely from 1969; the heater probably isn’t. Read its label for the install date and judge from that. Thermocouples, gas valves, thermostats, elements, relief valves, anode rods and dip tubes all get replaced as repairs. A tank with water seeping from its shell is done. In Day Heights the extra work on a replacement is usually the old connections: a shutoff valve that won’t close, or a flue pipe that needs resetting. We price the repair and the replacement and leave the choice to you.',
+        body: 'The house is likely from 1969; the heater probably isn’t, so read its label for the install date and judge from that. Plenty of parts can be swapped on a tank in good shape: thermocouples, gas valves, thermostats, elements, relief valves, anode rods and dip tubes all get replaced as repairs. A tank with water seeping from its shell, though, is done. In Day Heights the extra work on a replacement is usually the old connections, such as a shutoff valve that won’t close or a flue pipe that needs resetting. We price the repair and the replacement and leave the choice to you.',
       },
     ],
     whyTitle: 'Why Day Heights Homeowners Call Us for Water Heater Repair',
@@ -42,7 +42,7 @@ export const dayHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a water heater repair cost in Day Heights?',
-        a: 'The part and the fuel decide it. A gas valve costs more to replace than a thermocouple, and electric elements are a different job again. We test first, then quote one flat rate. You approve it before we pick up a wrench, and there are no overtime fees.',
+        a: 'The part and the fuel decide it, since a gas valve costs more to replace than a thermocouple, and electric elements are a different job again. We test first, then quote one flat rate. You approve it before we pick up a wrench, and there are no overtime fees.',
       },
       {
         q: 'Is it worth repairing an older water heater in Day Heights?',

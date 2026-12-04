@@ -31,11 +31,11 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Linwood',
-        body: 'Lofty roofs and slim gaps between houses turn frosty ladder work into the hazard here, and our installers take it so your relatives stay on the sidewalk. First we come by to map the layout and decide where each ladder can safely stand. You okay the scheme and its quote, and we hang it, a single day at most homes. Fasteners are seated to hold through sleet and wind. The National Weather Service places the usual first freeze near October 25, and our November openings vanish early, so reserve ahead of the ice.',
+        body: 'Lofty roofs and slim gaps between houses turn frosty ladder work into the hazard here, and our installers take it so your relatives stay on the sidewalk. First we come by to map the layout and decide where each ladder can safely stand. You okay the scheme and its quote, and we hang it, a single day at most homes, with fasteners seated to hold through sleet and wind. The National Weather Service places the usual first freeze near October 25, and our November openings vanish early, so reserve ahead of the ice.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Linwood',
-        body: 'Prewar houses seldom came with exterior receptacles, so we map the draw over separate circuits and nothing kicks off. When a receptacle is missing or worn out, it gets replaced during that visit at a price agreed first. GFCI guards every outdoor run, and plugs are weather-rated. Our crew repairs failures mid-season, and the January removal is reserved on booking day.',
+        body: 'Prewar houses seldom came with exterior receptacles, so we map the draw over separate circuits and nothing kicks off. When a receptacle is missing or worn out, it gets replaced during that visit at a price agreed first. Every outdoor run is guarded by GFCI and every plug is weather-rated, and if something fails mid-season, our crew comes back to repair it. The January removal is reserved on booking day, so the display comes down without another phone call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro to put up holiday lights in Linwood?',
-        a: 'Nobody you care about climbs a tall ladder wedged between two old houses in December. Circuit loads and GFCI coverage come worked into the scheme. After New Year, every light comes off without anyone remembering to arrange it. On a cramped lot, that ladder work is the hard part.',
+        a: 'So that nobody you care about climbs a tall ladder wedged between two old houses in December, and on a cramped lot that ladder work is the hard part. We also work circuit loads and GFCI coverage into the scheme from the start. After New Year, every light comes off without anyone having to remember to arrange it.',
       },
     ],
   },

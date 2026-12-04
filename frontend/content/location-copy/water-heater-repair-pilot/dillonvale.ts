@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale is almost entirely 1940s and 1950s houses, and a water heater call here usually means a basement tank tied into venting and valves decades older than the heater itself. Census figures put 73.2% of Dillonvale homes between 1940 and 1959, and gas heats most of them, so gas service is common. Most homes are owner-occupied. We check the tank, the vent connector and the shutoff together, then give you a price before we touch anything.',
+    'Dillonvale is almost entirely 1940s and 1950s houses, and a water heater call here usually means a basement tank tied into venting and valves decades older than the heater itself. Census figures put 73.2% of homes in Dillonvale between 1940 and 1959, and gas heats most of them, so the water heater is often gas as well and shares that old venting. Most homes are owner-occupied, so the person calling is usually the one approving the work. We check the tank, the vent connector and the shutoff together, then give you a price before we touch anything.',
   emergencyParagraph:
-    'Leaking Dillonvale tank: stop the water at the cold line into it, then the gas handle or breaker. Any gas odor: leave, keep off the switches, call the gas company from the yard. For a CO alarm, everyone goes out first. Babies, older relatives and the sick need hot water soon; we come same day on most calls, weekends too.',
+    'If the tank in your home in Dillonvale is leaking, stop the water at the cold line into it, then turn off the gas handle or breaker. If you smell any gas, leave, keep off the switches and call the gas company from the yard, and if a CO alarm sounds, everyone goes out first. Babies, older relatives and the sick need hot water soon, so we come same day on most calls, weekends too.',
   commonIntro:
     'Dillonvale’s postwar houses put the water heater in the basement beside old venting and old valves. These problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'Who handles the permit for a new water heater in Dillonvale?',
-      a: 'Dillonvale is in unincorporated Sycamore Township, where Hamilton County Public Health issues plumbing permits. When the job needs one, we file it and book the inspector. A repair to your existing Dillonvale heater is quoted on the visit, once we know which part failed.',
+      a: 'Dillonvale is in unincorporated Sycamore Township, where Hamilton County Public Health issues plumbing permits. When a new heater needs one, we file it and book the inspector. A repair to your existing heater is handled differently: we quote it on the visit, once we know which part failed.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some of it you can sort out yourself. When everyone in a Dillonvale house showers in a row, the tank runs dry for a while and catches up. A knocked dial can leave water barely warm. Make sure the gas handle lines up with the pipe and, on electric models, the breaker is on. Pilot out with no gas odor? Relight it from the printed steps. Call us for water on the floor, sulfur-smelling or rusty hot water, a side valve that has discharged twice, or black scorch marks at the burner door. We explain the problem, quote it, fix it and run the taps before leaving.',
+        body: 'Some of it you can sort out yourself. When everyone in a Dillonvale house showers in a row, the tank runs dry for a while and then catches up, and a knocked dial can leave water barely warm. Make sure the gas handle lines up with the pipe and, on electric models, that the breaker is on. If the pilot is out and there’s no gas odor, relight it from the printed steps. Call us for water on the floor, sulfur-smelling or rusty hot water, a side valve that has discharged twice, or black scorch marks at the burner door. We explain the problem, quote it, fix it and run the taps before leaving.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Dillonvale?',
-        body: 'A Dillonvale house from 1956 is long past its first water heater, so the house date says nothing. Read the tank’s sticker. Thermocouples, gas controls, elements, thermostats, side valves, anode rods and dip tubes can all be swapped on a tank that still holds water. A seep from the shell means the lining has failed, and a new heater is the fix. We price both and you pick. On a replacement we also look at the old vent connector and shutoff, since they often need replacing too, and we quote those separately.',
+        body: 'A Dillonvale house from 1956 is long past its first water heater, so the house date says nothing, and the tank’s sticker is what to read. Thermocouples, gas controls, elements, thermostats, side valves, anode rods and dip tubes can all be swapped on a tank that still holds water. A seep from the shell is different, because it means the lining has failed, and a new heater is the fix. We price both and you pick. On a replacement we also look at the old vent connector and shutoff, since they often need replacing too, and we quote those separately.',
       },
     ],
     whyTitle: 'Why Dillonvale Homeowners Call Us',
@@ -46,7 +46,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an old water heater in Dillonvale?',
-        a: 'Yes, while the tank stays tight and one part has failed. No, once the shell leaks. The age that matters is on the heater’s sticker, not the Dillonvale deed. We put the repair figure and a new tank’s figure side by side so the choice is clear.',
+        a: 'Yes, while the tank stays tight and one part has failed, but not once the shell leaks. The age that matters is the one on the heater’s sticker, not the date on the deed to your house in Dillonvale. We put the repair figure and a new tank’s figure side by side so the choice is clear.',
       },
       {
         q: 'Why do I have no hot water in my Dillonvale house?',

@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Bond Hill was a railroad suburb before it joined Cincinnati in 1903, so we often find an old cast-iron stack, a floor drain in the basement and a lateral that roots have been working on for years. Census figures show nearly three in four homes went up before 1960. Doubles and small buildings mix with single houses, and close to half of households rent, so this page is for owners, landlords and the tenants who call them. You okay a flat rate before the cable goes down.',
   emergencyParagraph:
-    'Raw sewage on a basement floor in Bond Hill is a hazard to babies, young children and anyone with low immunity, so keep them upstairs and stop running water. The Metropolitan Sewer District wants backups reported within 48 hours. Flooring and drywall keep drinking it in, and we clear most the same day, weekends included.',
+    'Raw sewage on a basement floor in Bond Hill is a hazard to babies, young children and anyone with low immunity, so keep them upstairs and stop running water. Flooring and drywall keep drinking it in for as long as it sits, which is why we clear most the same day, weekends included. The backup should also go on record with the Metropolitan Sewer District, which wants backups reported within 48 hours.',
   commonIntro:
     'Between the old single houses and the doubles of Bond Hill, these drain troubles top the list:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'Who calls the plumber when a drain backs up in a rented double in Bond Hill?',
-      a: 'The landlord does. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they provide in good and safe working order. Mention whether the other side of the double is backing up too, because both halves often drain into one line. We fix drains and leave the lease to you two.',
+      a: 'The landlord does. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they provide in good and safe working order. When you report it, mention whether the other side of the double is backing up too, because both halves often drain into one line and that tells us where to start. We fix drains and leave the lease to you two.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Bond Hill',
-        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L. Inside old cast iron, that scale gives soap and hair a foothold, which is why bathroom drains in Bond Hill are usually the first to go slow. Kitchen lines come next, choked by fat, peelings and coffee grounds. When the floor drain, a toilet and the tub all slow together, look to the main line, where roots often push in through the joints of an older lateral. Clear the strainer and try a plunger first. A full cleaning brings flow all the way back and clears out the trapped gunk behind the smell.',
+        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and inside old cast iron that scale gives soap and hair a foothold, which is why bathroom drains in Bond Hill are usually the first to go slow. Kitchen lines come next, choked by fat, peelings and coffee grounds. When the floor drain, a toilet and the tub all slow together, look to the main line, where roots often push in through the joints of an older lateral. For a single slow fixture, clear the strainer and try a plunger first. If the slowdown comes back, a full cleaning brings flow all the way back and clears out the trapped gunk behind the smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Bond Hill',
@@ -37,16 +37,16 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Bond Hill',
-        body: 'A store chemical cleaner burns a narrow channel and leaves the rest of the clog hanging on the pipe. In an older house in Bond Hill that still drains through cast iron, every dose adds to the corrosion already there. Professional cleaning takes the buildup out entirely, and the pipe walls come out cleaner than they went in, with nothing harsh left behind.',
+        body: 'A store chemical cleaner burns a narrow channel and leaves the rest of the clog hanging on the pipe, and in an older house in Bond Hill that still drains through cast iron, every dose adds to the corrosion already there. Professional cleaning works the other way, taking the buildup out entirely so the pipe walls come out cleaner than they went in, with nothing harsh left behind.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Bond Hill Choose Us for Drain Cleaning',
     whyParagraph:
-      'We send licensed plumbers with a camera into century-old stacks, not guesses. They pull out the whole clog, set a flat rate you approve first and reach most calls in Bond Hill on the same day.',
+      'We send licensed plumbers who put a camera into century-old stacks instead of guessing at what’s inside. They pull out the whole clog, set a flat rate you approve first and reach most calls in Bond Hill on the same day.',
     sharedFaqs: [
       {
         q: 'How is drain cleaning priced for a house in Bond Hill?',
-        a: 'The number moves with which fixture backed up, how deep the plug is lodged and whether we reach for the snake, the jetter or the camera. A flat rate goes in front of you before we touch anything, and it stays put once approved. Homeowners who qualify can finance.',
+        a: 'Each job gets a flat rate, and the number moves with which fixture backed up, how deep the plug is lodged and whether we reach for the snake, the jetter or the camera. That rate goes in front of you before we touch anything, and it stays put once you approve it. Homeowners who qualify can finance.',
       },
       {
         q: 'How often should a pre-war house in Bond Hill have its drains cleaned?',

@@ -31,7 +31,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Downtown Cincinnati',
-        body: 'Older wall dimmers were engineered for the heavy draw of incandescent lamps, and LEDs on them hiss or shudder, which an LED-compatible control fixes quickly. In the prewar loft buildings, going LED can mean replacing a tired pendant, a cracked switch or a stretch of unit wiring, and we bring every connection we open up to present code. Glowing strips under shelves and cabinets each need a concealed feed and driver. Ceiling cans in the newer towers usually accept LED retrofit trims. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we apply where needed. We price the wiring for your approval beforehand.',
+        body: 'Older wall dimmers were engineered for the heavy draw of incandescent lamps, and LEDs on them hiss or shudder, which an LED-compatible control fixes quickly. Beyond the dimmer, the job depends on the building. In the prewar loft buildings, going LED can mean replacing a tired pendant, a cracked switch or a stretch of unit wiring, and we bring every connection we open up to present code, while ceiling cans in the newer towers usually accept LED retrofit trims. Glowing strips under shelves and cabinets each need a concealed feed and driver. In Cincinnati, Inspection Bureau, Inc. (IBI) reviews electrical permits, and we apply where needed, with the wiring priced for your approval beforehand.',
       },
       {
         title: 'LED Color Temperature by Room in Downtown Cincinnati',

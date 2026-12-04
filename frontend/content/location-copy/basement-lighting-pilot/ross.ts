@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Laid out as Venus in 1817, Ross has basements far younger than its name. The Census median for a house here is 1972, about half went up between 1960 and 1979, and roughly eight homes in ten are detached and mostly owner-occupied. Those basements were often finished a room at a time, so the lighting trails the drywall. Two things decide the work, an open or closed ceiling and how damp the room gets. We check both, plus the circuit, and quote.',
+    'Laid out as Venus in 1817, Ross has basements far younger than its name. The Census median for a house here is 1972, about half went up between 1960 and 1979, and roughly eight homes in ten are detached and mostly owner-occupied. Those basements were often finished a room at a time, so the lighting trails the drywall. Two things decide the work, an open or closed ceiling and how damp the room gets, so we check both, plus the circuit, before we quote.',
   commonIntro:
     'Houses along Hamilton Cleves Road and the side roads off it bring us these four in Ross.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Ross. Does my tenant or do I arrange basement lighting work?',
-      a: 'The owner books it. Under Ohio’s ORC 5321.04 (A)(4), landlords keep the electrical fixtures they supply in good and safe working order, and new fixtures, circuits or ceiling work wait on your go-ahead. A tenant may still swap a bulb. The lease stays your department.',
+      a: 'The owner books it. Under Ohio’s ORC 5321.04 (A)(4), landlords keep the electrical fixtures they supply in good and safe working order, so new fixtures, circuits or ceiling work wait on your go-ahead. A tenant may still swap a bulb, but anything wired is yours to arrange, and the lease stays your department.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Ross',
-        body: 'In Ross a basement often carries a family room, a workout corner and a storage end under one ceiling, and layered light handles all three. Flush fixtures spread across the ceiling give the base, accent light sits around a television or bar, a task light hangs over the bench, and LED runs along the shelving by the furnace. Placement is what removes the dark patches. Bare joists in an unfinished section wire quickly, while drywall means working above it or opening it, and most installs still finish within a day.',
+        body: 'In Ross a basement often carries a family room, a workout corner and a storage end under one ceiling, and layered light handles all three. Flush fixtures spread across the ceiling give the base, accent light sits around a television or bar, a task light hangs over the bench, and LED runs along the shelving by the furnace, and it is where each layer goes that removes the dark patches. The ceiling sets the pace of the work: bare joists in an unfinished section wire quickly, while drywall means working above it or opening it, though most installs still finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Ross',

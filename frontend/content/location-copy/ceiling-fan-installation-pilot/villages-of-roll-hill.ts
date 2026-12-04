@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in the Villages of Roll Hill',
-        body: 'Upstairs bedrooms in townhomes tend to gather the warmth that rises from below. Running the fan in reverse on its slowest setting coaxes that heat off the ceiling and back down, so rooms on both floors feel closer together and the heating system works a bit less. Residents may flip the direction toggle on their own. Once properly mounted and balanced, the fan is safe in any season.',
+        body: 'Upstairs bedrooms in townhomes tend to gather the warmth that rises from below. Running the fan in reverse on its slowest setting coaxes that heat off the ceiling and back down, so rooms on both floors feel closer together and the heating system works a bit less. Residents may flip the direction toggle on their own as the seasons change, and once the fan is properly mounted and balanced, it is safe to run in any season.',
       },
     ],
     whyTitle: 'Why Managers and Residents in the Villages of Roll Hill Choose Us for Ceiling Fans',

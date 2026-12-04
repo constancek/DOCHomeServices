@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'In Winton Hills, owners and property managers order recessed lighting, not tenants. Nearly every household rents, Census figures show, and most homes belong to the housing authority at Winton Terrace and Findlater Gardens. The Winton Terrace buildings, put up in 1940 and 1941, are red-brick two-storey townhouses with basements, and the area’s median home dates from 1955. Ceilings of that vintage may be plaster with a shallow cavity overhead. The privately owned houses nearby get the same attention. We lay out each opening and agree the price before cutting.',
+    'In Winton Hills, owners and property managers order recessed lighting, not tenants. Nearly every household rents, Census figures show, and most homes belong to the housing authority at Winton Terrace and Findlater Gardens. The Winton Terrace buildings, put up in 1940 and 1941, are red-brick two-story townhouses with basements, and the area’s median home dates from 1955. Ceilings of that vintage may be plaster with a shallow cavity overhead. The privately owned houses nearby get the same care, and in every case we lay out each opening and agree the price before cutting.',
   commonIntro:
     'Managed brick townhouses and apartments make up most of the homes here, with privately owned houses around them. Owners and managers bring us these jobs.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const wintonHills: LocationServiceCopy = {
     },
     {
       q: 'I own a rental house in Winton Hills. What should I know before adding recessed lights?',
-      a: 'Find out what’s above the ceiling first, because an older house can have plaster and very little room overhead. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they furnish in good and safe working order. We install lighting, not leases, and we schedule with the owner rather than the tenant.',
+      a: 'Find out what’s above the ceiling first, because an older house can have plaster and very little room overhead. Once the lights are in, Ohio’s ORC 5321.04 (A)(4) obliges you as landlord to keep the electrical fixtures you furnish in good and safe working order. We install lighting, not leases, and we schedule with the owner rather than the tenant.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Winton Hills',
-        body: 'In a two-storey brick townhouse, the space over the ground-floor ceiling is the floor of the bedroom above, so there’s little depth for a housing. Where an attic holds insulation, each housing must be rated to sit in it. A fire-rated ceiling between units never gets cut into without a plan. Added cans usually need a separate circuit, or a check of what the old one already carries, and we protect the original wiring. A unit gutted for rehab is the easiest case. Electrical permits in Cincinnati are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of it.',
+        body: 'In a two-story brick townhouse, the space over the ground-floor ceiling is the floor of the bedroom above, so there’s little depth for a housing. Where an attic holds insulation, each housing must be rated to sit in it, and a fire-rated ceiling between units never gets cut into without a plan. The wiring needs the same care: added cans usually need a separate circuit, or a check of what the old one already carries, and we protect the original wiring along the way. A unit gutted for rehab is the easiest case, since everything is open. Electrical permits in Cincinnati are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of it.',
       },
       {
         title: 'LED Recessed Lighting by Room in Winton Hills',
-        body: 'For a property owner, LED cans mean fewer burned-out-bulb tickets, since the fixtures run for years. In a brick townhouse kitchen they lay even light across the counters. A basement gets light from wall to wall rather than one bulb at the foot of the stairs. Bathrooms take fixtures built for steam. Stair halls get light right where people put their feet.',
+        body: 'For a property owner, LED cans mean fewer burned-out-bulb tickets, since the fixtures run for years, and each room gets light suited to it. In a brick townhouse kitchen they lay even light across the counters, and a basement gets light from wall to wall rather than one bulb at the foot of the stairs. Bathrooms take fixtures built to stand up to steam, and stair halls get light right where people put their feet on each tread.',
       },
     ],
     whyTitle: 'Why Property Owners in Winton Hills Choose Us for Recessed Lighting',

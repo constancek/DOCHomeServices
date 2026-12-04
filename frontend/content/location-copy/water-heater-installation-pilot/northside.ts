@@ -4,13 +4,13 @@ export const northside: LocationServiceCopy = {
   localParagraph:
     'Along Hamilton Avenue and the side streets off it, a new water heater in Northside usually goes into a cellar older than 1940. Census figures show 57.3% of homes here date from 1939 or earlier, and 51.4% are detached single-family houses. So we come ready for steel flue pipe, old gas cocks and a narrow stair to wrestle the tank down. Plenty of times, a thermocouple or gas valve is all the old heater needs, and you’ll hear that from us before any talk of a new tank.',
   emergencyParagraph:
-    'Tank dripping or gushing: close the cold-water valve on top, then the gas valve or breaker. Gas smell in the cellar means go straight out, no switches, no relighting, and call Duke Energy outside. Carbon monoxide alarm: clear the house first. A baby, an older parent or anyone ill raises the stakes. Most are same day, weekends included.',
+    'If the tank is dripping or gushing, close the cold-water valve on top, then the gas valve or breaker. A gas smell in the cellar means going straight out without touching switches or relighting anything, and calling Duke Energy from outside. If a carbon monoxide alarm sounds, clear the house first. A baby, an older parent or anyone ill in the house raises the stakes, and we reach most of these calls the same day, weekends included.',
   commonIntro:
     'Here the work is mostly cellar tanks in pre-1940 houses, plus mid-century homes farther up Hamilton Avenue. These are the usual warnings:',
   localFaqs: [
     {
       q: 'My basement in Northside took on water. Can the water heater stay in service?',
-      a: 'Not if the water got to the burner, the gas control or an electric element. Turn it off and keep it off until someone checks it, because a soaked control can fail in an unsafe way. In June 2019, homes around Kirby and Virginia Avenues flooded. We inspect, and if the controls are ruined, we price a new heater.',
+      a: 'Not if the water got to the burner, the gas control or an electric element. Turn it off and keep it off until someone checks it, because a soaked control can fail in an unsafe way. Northside has been through this before, when homes around Kirby and Virginia Avenues flooded in June 2019. We inspect, and if the controls are ruined, we price a new heater.',
     },
     {
       q: 'Does Northside need a permit for a water heater replacement?',
@@ -41,12 +41,12 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Northside',
-        body: 'Financing lets you spread the cost of a new heater. Credit approval is decided on the spot, and an early payoff costs nothing. The flat-rate price is yours to approve before work begins, so a tank that died on a Saturday gets replaced that weekend instead of after payday. If you own a two-family house with two worn heaters, both can go on the same plan.',
+        body: 'Financing lets you spread the cost of a new heater, with credit approval decided on the spot and nothing charged for an early payoff. Because the flat-rate price is yours to approve before work begins, a tank that died on a Saturday gets replaced that weekend instead of after payday. If you own a two-family house with two worn heaters, both can go on the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the low cellars in Northside and the patchwork piping past owners left there. Licensed, background-checked technicians, a flat price before the work, and same-day replacement on most calls.',
+      'We know the low cellars in Northside and the patchwork piping past owners left there. Our technicians are licensed and background-checked, you get a flat price before the work, and replacement happens the same day on most calls.',
     sharedFaqs: [
       {
         q: 'How is a replacement water heater priced in Northside?',

@@ -27,7 +27,7 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Montgomery',
-        body: 'A center fixture from that era pushes light straight down and leaves room edges murky. Counters in shade, a family room leaning on lamps and a dim bedroom corridor are the giveaways. Smart placement solves it. Downlights spread thin leave gloomy stripes, crowded ones bleach walls, so we target counters, seating and walkways where people actually spend evenings. A walkthrough reviews each room and ceiling, settles placement and housing type, then wires, sets and switches on every can to judge brightness. We finish with a recommended fixture count for even, balanced light.',
+        body: 'A center fixture from that era pushes light straight down and leaves room edges murky, and the giveaways are counters in shade, a family room leaning on lamps and a dim bedroom corridor. Smart placement solves it, provided the spacing is right: downlights spread thin leave gloomy stripes and crowded ones bleach walls, so we target counters, seating and walkways where people actually spend evenings. A walkthrough reviews each room and ceiling and settles placement and housing type, then we wire, set and switch on every can to judge brightness. We finish with a recommended fixture count for even, balanced light.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Montgomery',
@@ -35,7 +35,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Montgomery',
-        body: 'LED cans hand kitchen counters and islands crisp, glare-free cooking light. Bathrooms receive housings listed for steam from long showers. In a family room in Montgomery, they brighten reading chairs without a lamp cord across the rug, and accent cans can graze a fireplace or built-in shelving. These fixtures run for years and draw a fraction of what that decade’s incandescent bulbs pulled.',
+        body: 'LED cans hand kitchen counters and islands crisp, glare-free cooking light, and in bathrooms we use housings listed for the steam from long showers. In a family room in Montgomery, they brighten reading chairs without a lamp cord across the rug, while accent cans can graze a fireplace or built-in shelving. Wherever they go, these fixtures run for years and draw a fraction of what that decade’s incandescent bulbs pulled.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you arrive at a recessed lighting price in Montgomery?',
-        a: 'Layout first, then one flat quote. Can count, reach above the ceiling and wire runs to your panel shape it, and a remodel ceiling already opened is the least costly case, while finished drywall takes extra care. Qualifying homeowners can finance.',
+        a: 'We draw the layout first, then give one flat quote. Can count, reach above the ceiling and wire runs to your panel shape it. A remodel ceiling that’s already opened is the least costly case, while finished drywall takes extra care to cut and patch, and qualifying homeowners can finance either one.',
       },
       {
         q: 'Will downlights hold up in a bathroom in Montgomery?',

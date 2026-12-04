@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Sayler Park were built in 1939 or earlier, Census figures show. In houses that old we often find a fuse board or a small original panel, and central air and a modern kitchen ask more of it than it was built for. About six in ten homes are owner-occupied. We look at the panel, what feeds it and the meter base first, tell you when one repair is enough, and set the price before work.',
+    'Half the homes in Sayler Park were built in 1939 or earlier, Census figures show, and about six in ten are owner-occupied. In houses that old we often find a fuse board or a small original panel, and central air and a modern kitchen ask more of it than it was built for. Before quoting, we look at the panel, what feeds it and the meter base, tell you when one repair is enough, and set the price before work.',
   emergencyParagraph:
-    'A fuse that blows the instant it’s replaced or a breaker that won’t hold needs us today, as does a box that smells burnt, buzzes, sparks or feels hot. Keep away if water has dripped inside. If it’s dry, turn that circuit off. For smoke or fire, leave and call 911. Most calls are same day, weekends included.',
+    'A fuse that blows the instant it’s replaced or a breaker that won’t hold needs us today, as does a box that smells burnt, buzzes, sparks or feels hot. If water has dripped inside, keep away from it entirely; if it’s dry, turn that circuit off while you wait. For smoke or fire, leave and call 911. Most calls are same day, weekends included.',
   commonIntro:
     'Sayler Park is mostly older single-family houses, and the panel trouble we find in them tends to look like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Sayler Park',
-        body: 'Swapping a fuse box or an early panel in Sayler Park for a modern one changes how the house runs. A blown fuse becomes a breaker you flip back on. The kitchen, the bathroom and the laundry can each get their own circuits, so the toaster and the hair dryer stop fighting. There’s capacity for central air now and an EV charger or heat pump later. Every circuit gets marked. In a neighborhood of older houses, buyers and home inspectors pay close attention to the panel, and a new one with a permit behind it settles that part of the sale.',
+        body: 'Swapping a fuse box or an early panel in Sayler Park for a modern one changes how the house runs. A blown fuse becomes a breaker you flip back on. The kitchen, the bathroom and the laundry can each get their own circuits, so the toaster and the hair dryer stop fighting, and there’s capacity for central air now and an EV charger or heat pump later. Every circuit gets marked, so the next time something trips you know which room it serves. The new panel counts at sale time too: in a neighborhood of older houses, buyers and home inspectors pay close attention to the panel, and a new one with a permit behind it settles that part of the sale.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Sayler Park',
@@ -42,7 +42,7 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Older houses like the ones in Sayler Park are a big part of our panel work. Our electricians are licensed, insured, background-checked and drug-tested, and you see a flat price before anything is disconnected.',
+      'Older houses like the ones in Sayler Park are a big part of our panel work, and the electricians who handle it are licensed, insured, background-checked and drug-tested. Before anything is disconnected, you see a flat price for the whole job.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in Sayler Park?',

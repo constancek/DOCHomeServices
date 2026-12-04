@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Half of the homes in Springdale were built between 1960 and 1979, Census figures show, and a panel from those years was laid out before central air, an electric range and a garage freezer were standard. Today it fills up, or it trips when the dryer and the air conditioner overlap. Roughly four in ten households rent, many in big complexes. We test each breaker, the feeders and the meter base first. One tired breaker is sometimes the only fault, and you get a fixed price before anything starts.',
+    'Half of the homes in Springdale were built between 1960 and 1979, Census figures show, and a panel from those years was laid out before central air, an electric range and a garage freezer were standard. Today it fills up, or it trips when the dryer and the air conditioner overlap. Roughly four in ten households rent, many in big complexes, so the call often comes from a property owner. Whoever calls, we test each breaker, the feeders and the meter base first, because one tired breaker is sometimes the only fault, and you get a fixed price before anything starts.',
   emergencyParagraph:
-    'A panel that gives off a burnt odor, runs warm, crackles, sparks or carries soot marks needs a technician today, and so does any breaker that won’t stay set. Leave a wet box alone. Switch a breaker off only if you’re dry and it’s cool. Smoke or flame means leaving and calling 911. Same-day service handles most calls, weekends included.',
+    'A panel that gives off a burnt odor, runs warm, crackles, sparks or carries soot marks needs a technician today, and so does any breaker that won’t stay set. Until we arrive, leave a wet box alone, and switch a breaker off only if you’re dry and it’s cool. Smoke or flame means leaving the house and calling 911. Same-day service handles most calls, weekends included.',
   commonIntro:
     'Springdale has a lot of houses from the 1960s and 1970s, and their panels usually tell us something’s wrong in one of these ways:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'Can I hire you to replace the panel in my rental in Springdale?',
-      a: 'The owner or property manager makes that call, so tell them in writing about tripping breakers, flickering lights or a warm panel. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. We replace panels, not leases. Report a burning smell the same day.',
+      a: 'The owner or property manager makes that call, so tell them in writing about tripping breakers, flickering lights or a warm panel. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. We replace panels, not leases. A burning smell shouldn’t wait in the mail, though, so report that to the owner the same day.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Springdale',
-        body: 'Sizing starts with what the house uses now and what you’re adding, a charger or heat pump for instance, instead of the old panel’s label. If the meter base or service line needs work as well, the scope grows and the quote reflects it. Since Duke Energy Ohio owns the meter and incoming line, it disconnects and reconnects power for the changeover. We pull the permit and book the inspection.',
+        body: 'Sizing starts with what the house uses now and what you’re adding, a charger or heat pump for instance, instead of the old panel’s label. If the meter base or service line needs work as well, the scope grows and the quote reflects it. That outside equipment also brings the utility into the job: Duke Energy Ohio owns the meter and incoming line, so it disconnects and reconnects power for the changeover. We handle the rest, pulling the permit and booking the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Houses from the 1960s and 1970s and large apartment complexes around Springdale are steady work for us. Our prices are flat and agreed first, overtime fees don’t exist here, and every technician is licensed and insured.',
+      'Houses from the 1960s and 1970s and large apartment complexes around Springdale are steady work for us, and panels in both get the same terms. Our prices are flat and agreed first, overtime fees don’t exist here, and every technician is licensed and insured.',
     sharedFaqs: [
       {
         q: 'What’s the cost of a new electrical panel in Springdale?',

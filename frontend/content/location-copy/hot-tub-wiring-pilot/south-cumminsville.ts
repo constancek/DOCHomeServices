@@ -12,7 +12,7 @@ export const southCumminsville: LocationServiceCopy = {
     },
     {
       q: 'What about the newer houses built since 2010 in South Cumminsville?',
-      a: 'They’re often closer to ready. Panels from the last decade or so tend to have spare spaces, so the work centres on running the spa line across the yard, mounting the shutoff and bonding the tub. We still confirm the load against the spa’s requirements before quoting.',
+      a: 'They’re often closer to ready, because panels from the last decade or so tend to have spare spaces. That leaves the work centered on running the spa line across the yard, mounting the shutoff and bonding the tub. We still confirm the load against the spa’s requirements before quoting.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in South Cumminsville',
-        body: 'Handy owners in this neighborhood fix plenty themselves, but a spa hookup is the job we’d warn them off. It means reworking the panel, giving the tub a ground-fault protected line of its own, mounting a shutoff in view, bonding the metal by the water, grounding it all and passing Inspection Bureau, Inc. for the city. Water beside 240 volts forgives nothing. Errors show up as constant trips, burned pumps and heaters, dead control boards, or someone in the tub getting shocked. We size, calculate, separate hot from neutral and test.',
+        body: 'Handy owners in this neighborhood fix plenty themselves, but a spa hookup is the job we’d warn them off. It means reworking the panel, giving the tub a ground-fault protected line of its own, mounting a shutoff in view, bonding the metal by the water, grounding it all and passing Inspection Bureau, Inc. for the city. Water beside 240 volts forgives nothing, and errors show up as constant trips, burned pumps and heaters, dead control boards, or someone in the tub getting shocked. To keep any of that from happening, we size the circuit, run the calculations, keep hot separate from neutral and test everything before handing it over.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in South Cumminsville',

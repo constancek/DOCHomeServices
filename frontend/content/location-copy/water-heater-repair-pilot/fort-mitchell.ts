@@ -4,7 +4,7 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'Fort Mitchell has more renters than people expect: Census figures show 41.7% of homes are rented, and 36.4% of housing is in buildings of three or more units. Apartment heaters usually sit in tight closets, often one tank per unit. The houses run from the 1890s through the 1970s, with basement heaters and older shutoff valves in the oldest of them. We find the fault and price it before work begins.',
   emergencyParagraph:
-    'If water is coming from a tank in Fort Mitchell, shut the valve on the cold line, then the gas or breaker. Gas smell: leave, keep hands off switches, phone the gas company from outside. Carbon monoxide alarm: everyone out first. No hot water is hardest on babies, grandparents and anyone ill. Most calls here are same day, weekends included.',
+    'When a tank in Fort Mitchell starts leaking, shut the valve on the cold line first, then the gas or breaker. A gas smell means leaving, keeping hands off switches and phoning the gas company from outside. With a carbon monoxide alarm, everyone gets out before anything else. Babies, grandparents and anyone ill have the hardest time without hot water, and most calls here are handled same day, weekends included.',
   commonIntro:
     'In Fort Mitchell we split our time between apartment closets and basements in older houses along Dixie Highway. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'A few checks can save a Fort Mitchell household a visit. Tanks drained by showers one after another refill and reheat on their own. Look at the knob in case it was knocked down. If the heater is electric, find its breaker; if gas, set the valve handle in line with the pipe and relight a dead pilot by the label’s steps, never with a gas smell. Tenants should report the problem rather than open panels. You need us for a leak at the base, discolored or sulfur-smelling hot water, a relief valve that lets go again, or rumbling while it heats. We quote a flat price before any repair.',
+        body: 'A few checks can save a household in Fort Mitchell a visit. When showers run one after another and drain the tank, it refills and reheats on its own, and the knob is worth a look in case it got knocked down. On an electric heater, find its breaker; on gas, set the valve handle in line with the pipe and relight a dead pilot by the label’s steps, never with a gas smell. Tenants should report the problem instead of opening panels. Call us for a leak at the base, discolored or sulfur-smelling hot water, a relief valve that lets go again, or rumbling while it heats, and you get a flat price before any repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Fort Mitchell?',
-        body: 'The heater decides it. Its sticker gives the install date, and in Fort Mitchell a house from the 1920s or a 1970s apartment can hold a tank that’s close to new. Gas controls, thermocouples, elements, thermostats, relief valves, anode rods and dip tubes are repairs. A tank leaking through its body gets replaced. We price both for the owner to decide. Kentucky inspects plumbing through the state, so we arrange the permit on a replacement. The four National Register districts here don’t restrict indoor work like this.',
+        body: 'The heater decides it, and its sticker gives the install date. In Fort Mitchell, a house from the 1920s or a 1970s apartment can hold a tank that’s close to new. Gas controls, thermocouples, elements, thermostats, relief valves, anode rods and dip tubes count as repairs, and a tank leaking through its body gets replaced. The owner sees both prices and decides. For a replacement we arrange the permit, since Kentucky inspects plumbing through the state, and the four National Register districts here don’t restrict indoor work like this.',
       },
     ],
     whyTitle: 'Why Fort Mitchell Landlords and Residents Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Repair or replace a water heater in Fort Mitchell?',
-        a: 'One failed part on a dry tank is a repair. Water through the tank body means replacement. Go by the sticker’s install date rather than the age of the building. We give the owner both prices, and financing is available when a new heater makes more sense.',
+        a: 'A dry tank with one failed part is a repair, and water through the tank body means replacement. Read the install date on the sticker rather than going by the age of the building. The owner gets both prices from us, with financing available when a new heater makes more sense.',
       },
       {
         q: 'Why does my hot water run out before the shower’s done?',

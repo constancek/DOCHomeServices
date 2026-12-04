@@ -8,7 +8,7 @@ export const newtown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What should I know about spa wiring on a street that flooded in Newtown?',
-      a: 'In early 2018 the village counted about 80 homes hit by river water, mostly along Crull Street and Turpin Lane. On those lots we mount junctions and the shutoff as high as practical. Any tub gear that sat in floodwater stays switched off until we’ve tested every connection.',
+      a: 'Plan for the equipment to sit higher. In early 2018 the village counted about 80 homes hit by river water, mostly along Crull Street and Turpin Lane, so on those lots we mount junctions and the shutoff as high as practical. Any tub gear that sat in floodwater stays switched off until we’ve tested every connection.',
     },
     {
       q: 'Can an older house take a hot tub in Newtown?',

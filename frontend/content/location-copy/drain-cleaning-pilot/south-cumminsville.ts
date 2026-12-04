@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'In South Cumminsville, we get two very different drain jobs on one block. Census figures show nearly half its houses predate 1940, and those jam at worn cast-iron stacks, basement floor drains and laterals roots can work into. Roughly one in six went up after 2010, where the culprit is frying grease in the kitchen and hair in the shower. Around seven homes in ten belong to the people living in them. Nobody feeds in a cable until you accept a fixed price.',
+    'In South Cumminsville, we get two very different drain jobs on one block. Census figures show nearly half its houses predate 1940, and those jam at worn cast-iron stacks, basement floor drains and laterals roots can work into. Roughly one in six went up after 2010, where the culprit is frying grease in the kitchen and hair in the shower. Around seven homes in ten belong to the people living in them, and whichever kind of house you own, nobody feeds in a cable until you accept a fixed price.',
   emergencyParagraph:
     'Sewage welling into a basement or bathtub threatens babies, young children and neighbors with weakened immune systems, and drywall and floorboards keep drinking it in. MSD expects a backup report within 48 hours, and every tap in the house should stay off until the line runs. Most in South Cumminsville are opened the day we hear about them, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const southCumminsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does MSD handle a sewer backup in my basement in South Cumminsville?',
-      a: 'MSD’s Sewer Backup Program deals with backups caused by the public sewer, not by a clog in your own line or by overland flooding. Report the backup to MSD either way. If the blockage is on your side, we clear it and show you on camera where it was.',
+      a: 'Only when the public sewer is the cause. MSD’s Sewer Backup Program deals with backups caused by the public sewer, not by a clog in your own line or by overland flooding. Report the backup to MSD either way, since you won’t know at first which side it started on. If the blockage turns out to be on your side, we clear it and show you on camera exactly where it was.',
     },
     {
       q: 'My house in South Cumminsville was built recently. Why is the kitchen drain already clogging?',
@@ -37,7 +37,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in South Cumminsville',
-        body: 'Every visit opens with diagnosis, and an aging main or a clog that keeps relapsing gets the camera. A single localized plug only needs a cable snake. Hydro jetting, a stream of high-pressure water, scours grease and stubborn residue from kitchen runs and mains. If a blockage refuses to stay gone, footage reveals whether roots have crept in or a cracked section has sunk, and broken pipe means a repair. We finish by running each fixture, handing over simple habits that help and offering an optional yearly cleaning.',
+        body: 'Every visit opens with diagnosis, and an aging main or a clog that keeps relapsing gets the camera. A single localized plug only needs a cable snake, while hydro jetting, a stream of high-pressure water, scours grease and stubborn residue from kitchen runs and mains. If a blockage refuses to stay gone, footage reveals whether roots have crept in or a cracked section has sunk, and broken pipe means a repair rather than another cleaning. We finish by running each fixture, handing over simple habits that help and offering an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in South Cumminsville',
@@ -50,7 +50,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in South Cumminsville?',
-        a: 'The figure depends on which fixture has stopped, how far in the plug sits and whether cable, jetting or camera work is involved. Freeing a bath sink in a new house is a lighter job than cutting roots out of a main beneath an old one. You approve a fixed quote first, and qualifying homeowners can finance.',
+        a: 'The figure depends on which fixture has stopped, how far in the plug sits and whether cable, jetting or camera work is involved. Freeing a bath sink in a new house is a lighter job than cutting roots out of a main beneath an old one, and the price reflects that difference. Either way, you approve a fixed quote before we start, and qualifying homeowners can finance.',
       },
       {
         q: 'How often should I have my drains cleaned in South Cumminsville?',

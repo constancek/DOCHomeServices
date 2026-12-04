@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Across the river from downtown Cincinnati, drain work in Newport usually starts in a building where several households empty into one stack, so one tenant’s bacon grease becomes the downstairs neighbor’s overflowing tub. Census figures show just over half of homes rented and close to half built in 1939 or earlier, so cast-iron risers, cellar floor drains and aging laterals are the norm. Owners, landlords and renters all land on this page, and renters send the problem to the building manager. The owner okays a flat price first.',
+    'Across the river from downtown Cincinnati, drain work in Newport usually starts in a building where several households empty into one stack, so one tenant’s bacon grease becomes the downstairs neighbor’s overflowing tub. Census figures show just over half of homes rented and close to half built in 1939 or earlier, so cast-iron risers, cellar floor drains and aging laterals are the norm. Owners, landlords and renters all land on this page. Renters send the problem to the building manager, and the owner okays a flat price before any cable goes down the line.',
   emergencyParagraph:
-    'When a blocked main sends sewage across a Monmouth Street cellar or into a ground-floor tub, babies, young kids and residents with weak immune defenses face the most danger. Plaster, drywall and floorboards drink it in as it stays. Get the whole building to stop flushing. Our plumbers usually reopen the line that day, weekends included.',
+    'When a blocked main sends sewage across a Monmouth Street cellar or into a ground-floor tub, babies, young kids and residents with weak immune defenses face the most danger. Plaster, drywall and floorboards drink it in the longer it stays, so get the whole building to stop flushing right away. Our plumbers usually reopen the line that day, weekends included.',
   commonIntro:
     'Brick rowhouses, converted doubles and walk-up apartment blocks give us these four warnings most around Newport.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Newport',
-        body: 'With several households pouring cooking fat, rice and coffee grounds into the same pipe, kitchen lines stop more often than anything else in the buildings of Newport. Bathrooms load the stack with long hair and soap curd, and toilets snag on wipes sold as flushable. Fish the hair from the tub strainer and plunge before anything stronger. Once two or more apartments notice slow water together, the blockage has settled in the riser or the building sewer underneath. Clearing it wall to wall restores the flow every unit depends on and pulls out the rotting debris that makes a cellar smell.',
+        body: 'With several households pouring cooking fat, rice and coffee grounds into the same pipe, kitchen lines stop more often than anything else in the buildings of Newport. Bathrooms load the stack with long hair and soap curd, and toilets snag on wipes sold as flushable. For a single slow tub, fish the hair from the strainer and plunge before anything stronger. Once two or more apartments notice slow water together, the blockage has settled in the riser or the building sewer underneath, and clearing it wall to wall restores the flow every unit depends on and pulls out the rotting debris that makes a cellar smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Newport',
-        body: 'Inside an old building in Newport, our first job is figuring out where the stoppage lives. For a stack that clogs over and over, we push a camera through a cleanout and watch for the cause. A cable machine opens a single stuck sink or toilet. Hydro jetting, high-pressure water fired around the bore, peels grease from old risers and sewer mains and suits the repeat offenders. If the video shows roots or a sunken joint, the owner hears that a repair is due. We run each drain hard before leaving and share upkeep habits plus an optional yearly cleaning.',
+        body: 'Inside an old building in Newport, our first job is figuring out where the stoppage lives. For a stack that clogs over and over, we push a camera through a cleanout and watch for the cause, and what we see picks the tool. A cable machine opens a single stuck sink or toilet, while hydro jetting, high-pressure water fired around the bore, peels grease from old risers and sewer mains and suits the repeat offenders. If the video shows roots or a sunken joint, no cleaning will hold for long, and the owner hears that a repair is due. We run each drain hard before leaving and share upkeep habits plus an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Newport',
-        body: 'Pour a caustic cleaner into a stack shared by four apartments and it burns a narrow tunnel that closes again within the week. The rest sits against iron that has carried wastewater since before 1940, wearing it thinner. Nearly half the housing stock in this city is that old. Leave those bottles in the store, because scraping and jetting take the deposit out.',
+        body: 'Pour a caustic cleaner into a stack shared by four apartments and it burns a narrow tunnel that closes again within the week. The rest of the chemical sits against iron that has carried wastewater since before 1940, wearing that old pipe thinner, and nearly half the housing stock in this city is that old. Leave those bottles in the store, because scraping and jetting take the deposit out without eating at the pipe around it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Drain Cleaning',

@@ -35,16 +35,16 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Aurora',
-        body: 'A lone wall unit paired with its own condenser handles one room. Multi-zone hangs several wall units off one larger condenser for a whole floor or apartment. Each room’s load is calculated from the heat it gathers in July; an oversized unit cuts out too soon and leaves things humid. Wall units mount near the ceiling, clear of wardrobes. Condensers sit on a composite pad or wall bracket, kept away from street-facing walls inside the historic district whenever possible. Copper lines and the drain pass through one modest opening, and each system gets a dedicated breaker.',
+        body: 'A lone wall unit paired with its own condenser handles one room, while multi-zone hangs several wall units off one larger condenser for a whole floor or apartment. Either way, each room’s load is calculated from the heat it gathers in July, because an oversized unit cuts out too soon and leaves things humid. Wall units mount near the ceiling, clear of wardrobes. Outside, condensers sit on a composite pad or wall bracket, kept away from street-facing walls inside the historic district whenever possible. Copper lines and the drain pass through one modest opening, and each system gets a dedicated breaker.',
       },
       {
         title: 'Financing a Mini-Split in Aurora',
-        body: 'Ductless work in Aurora can be spread over time, with an immediate credit answer upon approval and no charge for paying early. Our fixed price is agreed before any work starts, so the financed sum equals the quote. Someone owning a two-family or small apartment building can cover several units in one go. Tenants should bring requests to their landlord, because we install mini-splits, not leases.',
+        body: 'Ductless work in Aurora can be spread over time, with an immediate credit answer upon approval and no charge for paying early. Because our fixed price is agreed before any work starts, the financed sum equals the quote. That also makes it simpler for someone owning a two-family or small apartment building to cover several units in one go. Tenants should bring requests to their landlord, because we install mini-splits, not leases.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Our crews work both banks of the Ohio, in old downtown houses and small apartment buildings. Every tech carries a license and insurance and has passed a drug screen, and we make it right or you don’t pay.',
+      'Our crews work both banks of the Ohio, in old downtown houses and small apartment buildings alike, and the same standards go with them into each one. Every tech carries a license and insurance and has passed a drug screen, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What determines ductless pricing in Aurora?',

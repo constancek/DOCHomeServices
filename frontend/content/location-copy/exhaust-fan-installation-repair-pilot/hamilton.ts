@@ -35,16 +35,16 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Hamilton',
-        body: 'A pot roast or a pan of goetta fills the kitchen with steam, heat and grease that settle on cabinets, walls and the ceiling. In older houses in Hamilton, the kitchen fan is sometimes missing or long dead. We bring kitchen exhaust fans back to life, replace the dead ones and duct every one outside. With that air gone, the kitchen stays cooler while you cook and the cabinets stay less greasy.',
+        body: 'A pot roast or a pan of goetta fills the kitchen with steam, heat and grease that settle on cabinets, walls and the ceiling, and in some older houses in Hamilton, nothing pulls it out, because the kitchen fan is missing or long dead. We bring kitchen exhaust fans back to life, replace the dead ones and duct every one outside. With that air gone, the kitchen stays cooler while you cook and the cabinets stay less greasy.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before pricing, our licensed electricians feel how hard the grille draws and follow the duct to its end. Fixable fans get fixed. Ones beyond saving are swapped out, wired and vented to code, at a figure you okayed in advance.',
+      'Before pricing, our licensed electricians feel how hard the grille draws and follow the duct to its end, which tells them whether the fan can be saved. Fixable fans get fixed, and ones beyond saving are swapped out, wired and vented to code, at a figure you okayed in advance.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan repair cost in Hamilton?',
-        a: 'We write a single fixed figure once the air path is traced, before work begins. Wiring access, the amount of duct we add, your pick of fan and the exterior hood’s condition shape it. Qualified owners can finance.',
+        a: 'We write a single fixed figure once the air path is traced, before work begins. The figure depends on wiring access, how much duct we add, which fan you pick and the condition of the exterior hood the air leaves through. Qualified owners can finance.',
       },
       {
         q: 'How long does exhaust fan installation take in Hamilton?',

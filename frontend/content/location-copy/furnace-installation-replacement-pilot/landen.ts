@@ -4,7 +4,7 @@ export const landen: LocationServiceCopy = {
   localParagraph:
     'Around Landen Lake, most furnaces are electric. Census figures show 88.4% of homes heat with electricity, which also counts heat pumps and baseboard, against 10.5% on gas. The houses mostly date from the 1980s and 1990s, so the air handler or electric furnace already has its ducts and wiring, whether it sits in a basement, a utility room or a tight condo closet. Most jobs are a like-for-like swap. You agree to the price before work begins, and when a repair is enough, that’s what we recommend.',
   emergencyParagraph:
-    'A 23F January night without heat hits babies, older parents and sick family first. If there’s a gas smell, leave without flipping switches and call the gas company outside. If the carbon monoxide alarm sounds, everybody goes out. No heat or a cracked heat exchanger usually means same-day replacement when stocked, weekends too. Otherwise you get a clear plan.',
+    'A 23F January night without heat hits babies, older parents and sick family first, so safety comes before the furnace. If there’s a gas smell, leave without flipping switches and call the gas company from outside. If the carbon monoxide alarm sounds, everybody goes out. Once everyone is safe, no heat or a cracked heat exchanger usually means same-day replacement when the unit is stocked, weekends too, and anything less urgent gets a clear plan.',
   commonIntro:
     'Electric furnaces and air handlers in Landen tend to show it in these ways when they’re finished:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Landen',
-        body: 'We size from your house, working out the heat it loses through a Cincinnati winter. The rating on the old cabinet doesn’t count, and an oversized unit cycles fast and leaves one end of a townhome cooler. All-electric homes stay electric unless you want to bring in gas, which is a bigger project. Pairing the air handler with a heat pump is worth one mention. We inspect the ducts, the electrical supply and any flue, handle the permitting and take the old unit away. Most owners notice it runs quieter, and airflow across the rooms evens out.',
+        body: 'We size from your house, working out the heat it loses through a Cincinnati winter, because the rating on the old cabinet doesn’t count, and an oversized unit cycles fast and leaves one end of a townhome cooler. All-electric homes in Landen stay electric unless you want to bring in gas, which is a bigger project. Staying electric does open one option worth a mention, which is pairing the new air handler with a heat pump. We inspect the ducts, the electrical supply and any flue, handle the permitting and take the old unit away. Once it is in, most owners notice it runs quieter, and airflow across the rooms evens out.',
       },
       {
         title: 'Financing a New Furnace in Landen',

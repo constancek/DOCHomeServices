@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Erlanger',
-        body: 'In Erlanger, our plans start from what each room is for, not from whichever fixture came with the house. Counters want focused light, often from recessed cans set along the cabinet line. A family room feels more relaxed under two layers, a gentle overhead wash with accent light on a shelf or a framed print. Halls need light that carries to the far end. A lower level doubling as a den, gym or workshop needs even reach into each corner, and a garage needs bright, steady light. We draw a custom layout that fits each room’s look. If a light fails, try a new bulb and the breaker.',
+        body: 'In Erlanger, our plans start from what each room is for, not from whichever fixture came with the house. Counters want focused light, often from recessed cans set along the cabinet line. A family room feels more relaxed under two layers, a gentle overhead wash with accent light on a shelf or a framed print. Halls need light that carries to the far end. A lower level doubling as a den, gym or workshop needs even reach into each corner, and a garage needs bright, steady light. We draw a custom layout that fits each room’s look as well as its use. For a light that has simply failed, though, try a new bulb and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Erlanger',

@@ -27,15 +27,15 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Indian Hill',
-        body: 'Homeowners here mostly ask for LED garage lights, which suit a working garage because they give strong output on modest electricity and almost no heat. Where the space is unheated, the fixture must be cold-rated, since NOAA normals for the CVG station log about 100 nights a year at or below freezing. Shop-style units go over benches and lathes, panels sit flush in a finished garage and ceiling utility lights cover the gear racks. The sequence never changes. We study use and wiring, plan positions, choose fixtures, mount them and finish by testing against safety standards.',
+        body: 'Homeowners here mostly ask for LED garage lights, which suit a working garage because they give strong output on modest electricity and almost no heat. Where the space is unheated, the fixture must be cold-rated, since NOAA normals for the CVG station log about 100 nights a year at or below freezing. Shop-style units go over benches and lathes, panels sit flush in a finished garage and ceiling utility lights cover the gear racks. Whatever the mix, the sequence stays the same: we study use and wiring, plan positions, choose fixtures, mount them and finish by testing against safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Indian Hill',
-        body: 'Brightening the single fixture only sharpens the shadows it already casts. Dividing the ceiling among several lights lets them hit the bench, the racks and the corners from different angles, so the piece in your hands stays visible. Larger garages get zoned by purpose, with general light over the cars, focused light at the workbench and enough above the gym mat to see the floor. The step into the mudroom and any tools left out stay easy to spot, which means fewer stumbles. Most installs take a few hours.',
+        body: 'Brightening the single fixture only sharpens the shadows it already casts. Dividing the ceiling among several lights lets them hit the bench, the racks and the corners from different angles, so the piece in your hands stays visible. Larger garages get zoned by purpose, with general light over the cars, focused light at the workbench and enough above the gym mat to see the floor. The step into the mudroom and any tools left out stay easy to spot, which means fewer stumbles, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Indian Hill',
-        body: 'Fixtures above the garage doors and down the walk toward the front entry make evening arrivals simpler, and weather-rated sensor lights last through every season. A shop full of saws and a dust collector often outruns one garage circuit, and if a new one is called for, its cost is laid out up front. Adding receptacles for tools during that visit avoids a second trip and permit. We pull any permit the job needs.',
+        body: 'Fixtures above the garage doors and down the walk toward the front entry make evening arrivals simpler, and weather-rated sensor lights last through every season. Inside, a shop full of saws and a dust collector often outruns one garage circuit, and if a new one is called for, its cost is laid out up front. Adding receptacles for tools during that same visit avoids a second trip and a second permit, and we pull any permit the job needs.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Garage Lighting',

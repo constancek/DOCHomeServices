@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Landlords place many of the rewiring calls in Avondale, where roughly three households in four rent. Better than four in ten of its homes went up before 1940, Census figures show, back when knob-and-tube and cloth-sheathed conductors went in without a ground, and some of that may still be live. Post-war apartment buildings tend to be circuit-starved, and a few could hold aluminum branch cable. Testing precedes any proposal, sound wiring is reported as sound, and a flat price and scope are fixed in writing before a wall gets opened.',
+    'Landlords place many of the rewiring calls in Avondale, where roughly three households in four rent. Better than four in ten of its homes went up before 1940, Census figures show, back when knob-and-tube and cloth-sheathed conductors went in without a ground, and some of that may still be live. Post-war apartment buildings tend to be circuit-starved, and a few could hold aluminum branch cable. With that mix of housing, we test before proposing anything, report sound wiring as sound, and fix a flat price and scope in writing before a wall gets opened.',
   commonIntro:
     'Across the older houses, two-families and apartment buildings in Avondale, tired wiring usually shows up as one of these:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Avondale',
-        body: 'For owners in Avondale, replacing worn cable and loosened splices in an older rental building cuts the fire risk that faulty wiring brings to a house full of tenants, since it’s a leading cause of house fires. Grounded circuits stop shocks at switches and appliances, and fresh capacity lets each unit run modern heating, cooling and bigger appliances without tripping. Owners see fewer no-power complaints and fewer emergency calls. A building brought to current code is ready for new lighting and smart devices, and updated electrical is a strong point when the property sells.',
+        body: 'For owners in Avondale, replacing worn cable and loosened splices in an older rental building cuts fire risk, which counts in a house full of tenants because faulty wiring is a leading cause of house fires. Grounded circuits stop shocks at switches and appliances, and fresh capacity lets each unit run modern heating, cooling and bigger appliances without tripping. For the owner, that adds up to fewer no-power complaints and fewer emergency calls. A building brought to current code is also ready for new lighting and smart devices, and updated electrical is a strong point when the property sells.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Avondale',
-        body: 'Meter readings settle the job here, not the date on the cornerstone. Fixing a few dying branch circuits, one apartment, a kitchen short on dedicated lines, or a set of ungrounded receptacles is a partial job. When original cable, knob-and-tube or aluminum turns out to fill the building, we write a full-rewire price too, with new breakers, loads redistributed and a larger panel if today’s is out of space. The owner picks. Ask the tenant to try the reset on any kitchen or bathroom GFCI first. A single dead receptacle tends to be just that one, and a fuse box over healthy cable can mean only the panel changes.',
+        body: 'Meter readings settle the job here, not the date on the cornerstone. Before we come, ask the tenant to try the reset on any kitchen or bathroom GFCI, since a single dead receptacle tends to be just that one. Fixing a few dying branch circuits, one apartment, a kitchen short on dedicated lines, or a set of ungrounded receptacles is a partial job, and a fuse box over healthy cable can mean only the panel changes. When original cable, knob-and-tube or aluminum turns out to fill the building, we write a full-rewire price too, with new breakers, loads redistributed and a larger panel if today’s is out of space. The owner picks between them.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Avondale',
-        body: 'Avondale sits inside Cincinnati’s city limits, which puts electrical permit review and inspection with Inspection Bureau, Inc. (IBI). We handle the filing and meet their inspector. Residents usually remain in their units. Work moves room to room, notice goes out before every outage, and the written scope identifies each wall and ceiling to be opened so owners can tell tenants early.',
+        body: 'Avondale sits inside Cincinnati’s city limits, which puts electrical permit review and inspection with Inspection Bureau, Inc. (IBI), and we handle the filing and meet their inspector. Residents usually remain in their units while we work. The crew moves room to room, notice goes out before every outage, and the written scope identifies each wall and ceiling to be opened so owners can tell tenants early.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Home Rewiring',
     whyParagraph:
-      'Grounding and load balance get tricky in multi-unit buildings, and our licensed electricians deal with both in flats and single houses. The work goes in to current code after the owner signs a scope and flat price.',
+      'Grounding and load balance get tricky in multi-unit buildings, and our licensed electricians deal with both in Avondale’s flats and single houses alike. Nothing starts until the owner signs a scope and flat price, and then the work goes in to current code.',
     sharedFaqs: [
       {
         q: 'How do you price rewiring for a rental building in Avondale?',
-        a: 'We meter first, then quote a flat rate. Building size and unit count, the number of circuits, the difficulty of reaching cable inside walls and ceilings, and the panel’s condition shape it. A single apartment runs far below the full building.',
+        a: 'We meter first, then quote a flat rate. Building size and unit count, the number of circuits, the difficulty of reaching cable inside walls and ceilings, and the panel’s condition all shape it, so a single apartment runs far below the full building.',
       },
       {
         q: 'Can tenants stay put while a building is rewired in Avondale?',

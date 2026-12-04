@@ -4,7 +4,7 @@ export const carthage: LocationServiceCopy = {
   localParagraph:
     'Off Vine Street in Carthage, the house we’re quoting usually went up before the Second World War. Census figures date 68.5% of homes to 1939 or earlier, with central air retrofitted much later, sometimes through ducts that were really sized for a furnace and sometimes not at all. Roughly two in five homes are rented, often in doubles or small buildings, and there the owner orders the work. Your number is fixed before we lift a tool, and if a repair does it, you’ll hear that.',
   emergencyParagraph:
-    'Around 21 afternoons a year top 90F in Cincinnati, National Weather Service normals say. Without cooling, a second-floor bedroom in an old house quickly becomes unsafe for a grandparent, a baby or anyone with lung trouble. Smoke or a burning odor from the unit means cut the breaker and leave it. Stocked units typically go in that day, weekends too.',
+    'Around 21 afternoons a year top 90F in Cincinnati, National Weather Service normals say. Without cooling, a second-floor bedroom in an old house quickly becomes unsafe for a grandparent, a baby or anyone with lung trouble. If the unit gives off smoke or a burning odor rather than just quitting, cut the breaker and leave it off. Stocked units typically go in that day, weekends too.',
   commonIntro:
     'In Carthage, where pre-war houses line the streets either side of Vine, the signs that an AC is finished tend to look like this:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Carthage, and When a Repair Will Do',
-        body: 'Nobody should tear out a working AC because the house turned ninety. What counts is the machine. A fairly recent condenser that lost one piece, perhaps a swollen capacitor, a burnt contactor, a dead fan motor or a fitting oozing refrigerant, deserves a repair, and we’ll write that down. Once the compressor has died, the evaporator coil is pinholed, the visits keep piling up or no supplier carries the parts, a new system belongs on the table. Upstairs bedrooms that stay stuffy after every fix add to the case. Swapping in April spares you a scramble in a heat wave. Both figures come on one sheet.',
+        body: 'Nobody should tear out a working AC because the house turned ninety. What counts is the machine. A fairly recent condenser that lost one piece, perhaps a swollen capacitor, a burnt contactor, a dead fan motor or a fitting oozing refrigerant, deserves a repair, and we’ll write that down. Once the compressor has died, the evaporator coil is pinholed, the visits keep piling up or no supplier carries the parts, a new system belongs on the table, and upstairs bedrooms that stay stuffy after every fix add to the case. If replacement wins, doing it in April spares you a scramble in a heat wave, and either way both figures come on one sheet.',
       },
       {
         title: 'Choosing the Right New AC in Carthage',
-        body: 'Picking capacity starts with measuring rooms, windows, attic insulation and which walls face west, then running the heat-gain math for this particular house. Whatever the previous condenser was rated at doesn’t enter into it. Too much capacity flicks on, flicks off, and leaves upstairs muggy. Duct seams get sealed and skinny branch runs feeding second-floor bedrooms get enlarged where possible. Most homes here heat with gas, so the new outdoor section is usually paired with a coil sitting on the furnace. Ductless heads suit houses with no ducts. Older wiring may need a fresh circuit. Our truck carries away the retired equipment.',
+        body: 'Picking capacity starts with measuring rooms, windows, attic insulation and which walls face west, then running the heat-gain math for this particular house, and whatever the previous condenser was rated at doesn’t enter into it. Getting that number right matters, because too much capacity flicks on, flicks off, and leaves upstairs muggy. We give the ducts attention too, sealing the seams and enlarging skinny branch runs that feed second-floor bedrooms where possible. Most homes here heat with gas, so the new outdoor section is usually paired with a coil sitting on the furnace, while ductless heads suit houses with no ducts. Older wiring may need a fresh circuit for the new equipment, and when the job is done, our truck carries away the retired equipment.',
       },
       {
         title: 'Financing a New AC in Carthage',
-        body: 'Financing keeps a dead AC from turning into a long, hot wait. Approval comes with an instant answer on credit, and you can pay it all off early without a penalty. The flat-rate price is agreed before work, so the job goes ahead now. Landlords replacing systems in a double or a small building in Carthage can finance the units as one project.',
+        body: 'Financing keeps a dead AC from turning into a long, hot wait, because the flat-rate price is agreed before work and the job can go ahead now rather than after you’ve saved up. Approval comes with an instant answer on credit, and you can pay it all off early without a penalty. Landlords replacing systems in a double or a small building in Carthage can finance the units as one project.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for AC Installation',

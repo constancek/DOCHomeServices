@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Census figures give 1954 as the median build year for a house or fourplex in Golf Manor. Electricians back then wired a kitchen for one refrigerator and a toaster, so today’s air fryer, dishwasher and microwave pile onto lines never meant for them. Half the village rents, often in small multi-unit buildings. Our first step is measuring every circuit; if the copper is healthy we’ll admit it, and you sign off on a flat figure and a written plan before drywall or plaster is touched.',
+    'Census figures give 1954 as the median build year for a house or fourplex in Golf Manor. Electricians back then wired a kitchen for one refrigerator and a toaster, so today’s air fryer, dishwasher and microwave pile onto lines never meant for them. Half the village rents, often in small multi-unit buildings, where several kitchens may share that same tired wiring. Our first step is measuring every circuit; if the copper is healthy we’ll admit it, and you sign off on a flat figure and a written plan before drywall or plaster is touched.',
   commonIntro:
     'Postwar singles and small multi-unit buildings fill Golf Manor, and their tired wiring shows up in a handful of familiar ways:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I rewire my own house in Golf Manor?',
-        a: 'This is energized work under a strict code, with a permit and inspection attached. Errors can mean a shock, a fire, a failed inspection or an insurance company refusing a claim, and they tend to stay hidden inside plaster until they fail. Licensed electricians are trained to ground every run and split the load correctly.',
+        a: 'This is energized work under a strict code, with a permit and inspection attached. Errors can mean a shock, a fire, a failed inspection or an insurance company refusing a claim, and the worst part is that they tend to stay hidden inside plaster until they fail. Licensed electricians are trained to ground every run and split the load correctly, which keeps those hidden mistakes out of your walls in the first place.',
       },
     ],
   },

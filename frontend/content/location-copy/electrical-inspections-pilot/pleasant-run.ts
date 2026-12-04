@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'No home in Pleasant Run predates 1940, Census figures show, and most went up in the 1960s and 1970s, with a newer group built since 2000. That makes knob-and-tube unlikely, and inspections focus on capacity. Nearly half the homes heat with electricity, so an older panel may already be close to full before an EV charger or addition goes in. In newer houses the wiring is usually sound and people book before a sale. You get written findings and a price before any work.',
+    'No home in Pleasant Run predates 1940, Census figures show, and most went up in the 1960s and 1970s, with a newer group built since 2000. That makes knob-and-tube unlikely, so inspections here focus on capacity instead. Nearly half the homes heat with electricity, which means an older panel may already be close to full before an EV charger or addition goes in. In the newer houses the wiring is usually sound, and owners there tend to book an inspection before a sale. You get written findings and a price before any work.',
   commonIntro:
     'Pleasant Run inspections are mostly about what a 1970s panel can still take on. What we tend to find:',
   localFaqs: [
@@ -16,7 +16,7 @@ export const pleasantRun: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Pleasant Run. What are my electrical duties?',
-      a: 'Under ORC 5321.04(A)(4), an Ohio landlord keeps the electrical fixtures that come with the house in good and safe working order. Ask tenants to put problems in writing so there’s a record, then book the inspection or repair yourself. We inspect wiring, not leases; lease disputes are for your attorney.',
+      a: 'Under ORC 5321.04(A)(4), an Ohio landlord keeps the electrical fixtures that come with the house in good and safe working order. In practice, ask tenants to put problems in writing so there’s a record, then book the inspection or repair yourself. Our work is the wiring rather than the lease, so lease disputes are for your attorney.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of power problems in Pleasant Run end without us. If outlets in a bathroom, the kitchen or the garage go dead, find the tripped GFCI, which may be in another room, and reset it. One breaker that trips, then holds once reset, was probably overloaded. A newer home that passed the buyer’s inspection without electrical notes rarely needs us. Book one when several circuits flicker, a breaker trips whenever the electric heat comes on, extension cords have become permanent, or you’re adding a heat pump, hot tub or EV charger to a 1970s panel.',
+        body: 'Plenty of power problems in Pleasant Run end without us. If outlets in a bathroom, the kitchen or the garage go dead, find the tripped GFCI, which may be in another room, and reset it. One breaker that trips, then holds once reset, was probably overloaded. A newer home that passed the buyer’s inspection without electrical notes rarely needs us. An inspection earns its cost when the signs point to the whole system: several circuits flicker, a breaker trips whenever the electric heat comes on, extension cords have become permanent, or you’re adding a heat pump, hot tub or EV charger to a 1970s panel.',
       },
       {
         title: 'Inspection, Repair or Rewire in Pleasant Run?',
@@ -40,7 +40,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Run Homeowners Call Us',
     whyParagraph:
-      'Most Pleasant Run homes are owner-occupied houses where the electrical question is capacity, not age. Our technicians are licensed, insured, background-checked and drug-tested, and no repair starts until you agree to the flat-rate price.',
+      'Most homes in Pleasant Run are owner-occupied houses where the electrical question is capacity, not age. Our technicians are licensed, insured, background-checked and drug-tested, and no repair starts until you agree to the flat-rate price.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for an electrical inspection in Pleasant Run?',

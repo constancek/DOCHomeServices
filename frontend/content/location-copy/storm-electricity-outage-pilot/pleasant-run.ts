@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Lightning that hits near the line in Pleasant Run can do more harm than the blackout itself, yet a lone unlit house once its neighbours glow again still says the fault is on hardware you own. Census figures date the typical house here to 1974, and close to nine of every ten are detached single-family homes in Colerain Township. Those younger roofs still catch limbs across the drop, and control boards inside take the spike. Before a tool comes out, you get pictures and a price to approve.',
+    'Lightning that hits near the line in Pleasant Run can do more harm than the blackout itself, yet a lone unlit house once its neighbors glow again still says the fault is on hardware you own. Census figures date the typical house here to 1974, and close to nine of every ten are detached single-family homes in Colerain Township. Being younger doesn’t spare those roofs, which still catch limbs across the drop, while the control boards inside take the spike. Before a tool comes out, you get pictures and a price to approve.',
   emergencyParagraph:
     'Once a storm kills the service in Pleasant Run, the furnace or air conditioner stops and the basement sump goes quiet, with the gutters still spilling. Stay clear of a fallen wire, and let 911 and the power company hear about it first. Our schedule fills by breakfast, but most homes still see us before nightfall, weekends too.',
   commonIntro:
@@ -10,7 +10,7 @@ export const pleasantRun: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Which office signs off on storm repairs to a house in Pleasant Run?',
-      a: 'Because Pleasant Run sits in unincorporated Colerain Township, Inspection Bureau, Inc. (IBI) handles the electrical permit and the inspection. Our office prepares that filing, schedules IBI and has someone on site when they look. Urgent work may start ahead of the paperwork, though the power company won’t re-energise anything until it has been filed and passed.',
+      a: 'Because Pleasant Run sits in unincorporated Colerain Township, Inspection Bureau, Inc. (IBI) handles the electrical permit and the inspection. Our office prepares that filing, schedules IBI and has someone on site when they look. Urgent work may start ahead of the paperwork, though the power company won’t re-energize anything until it has been filed and passed.',
     },
     {
       q: 'Why would only half our rooms in Pleasant Run have power after a storm?',
@@ -29,11 +29,11 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Pleasant Run',
-        body: 'Picture your kitchen in Pleasant Run at dusk, the switch doing nothing, while a porch light glows across the road. That contrast almost always puts the fault on gear the homeowner owns. Duke Energy Ohio is responsible for the poles, the service wires out to your wall and the meter itself, and restoration ends there. From the weatherhead down through the mast, the entrance cable, the meter enclosure and the panel, it’s yours, and that enclosure surprises most people. A crew will leave a wrenched enclosure or a kinked mast unpowered. We photograph, repair, pass inspection and line up reconnection.',
+        body: 'Picture your kitchen in Pleasant Run at dusk, the switch doing nothing, while a porch light glows across the road. That contrast almost always puts the fault on gear the homeowner owns. Duke Energy Ohio is responsible for the poles, the service wires out to your wall and the meter itself, and restoration ends there. From the weatherhead down through the mast, the entrance cable, the meter enclosure and the panel, it’s yours, and that enclosure surprises most people. When the storm has wrenched the enclosure or kinked the mast, a crew will leave it unpowered, so we photograph the damage, repair it, pass inspection and line up reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Pleasant Run',
-        body: 'Assume any wire lying on the ground in Pleasant Run is carrying current. Give it the width of a driveway, get youngsters and the dog behind a closed door, and don’t drag the branch off it. Call 911, then the power company. Park a portable generator out past the patio, away from open windows and doors, and cord the freezer straight to it. Patched into a wall receptacle or the breaker panel with no transfer switch, it energises the dead line outside and can electrocute a lineworker. A main breaker that kicks off twice stays off. Report meter or mast damage before anyone fires up a chainsaw.',
+        body: 'Assume any wire lying on the ground in Pleasant Run is carrying current. Give it the width of a driveway, get youngsters and the dog behind a closed door, and don’t drag the branch off it. Call 911, then the power company. While you wait for the lights, a portable generator belongs out past the patio, away from open windows and doors, with the freezer corded straight to it. Patched into a wall receptacle or the breaker panel with no transfer switch, it energizes the dead line outside and can electrocute a lineworker who believes that line is off. When power does return, a main breaker that kicks off twice stays off, and any meter or mast damage should be reported before anyone fires up a chainsaw.',
       },
       {
         title: 'Surge Damage After a Storm in Pleasant Run',
@@ -42,11 +42,11 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Call Us After a Storm',
     whyParagraph:
-      'Our licensed electricians treat a storm-darkened home in Pleasant Run as urgent work. Damage gets photographed for the insurer, the mast, meter base or entrance cable gets rebuilt, we meet the inspector, and you know the price beforehand.',
+      'Our licensed electricians treat a storm-darkened home in Pleasant Run as urgent work. We photograph the damage for the insurer, rebuild the mast, meter base or entrance cable, and meet the inspector so the power can come back, all at a price you know beforehand.',
     sharedFaqs: [
       {
         q: 'Our neighbours in Pleasant Run got their lights back, so why are we still dark?',
-        a: 'Restoration crews put back what the utility owns in Colerain Township, and that stops at your meter. A meter enclosure dragged off the siding of a 1970s house or a folded mast is homeowner equipment, and nobody from the utility will energise it in that state. It stays dead until a licensed electrician fixes it and an inspector passes it.',
+        a: 'Restoration crews put back what the utility owns in Colerain Township, and that stops at your meter. A meter enclosure dragged off the siding of a 1970s house or a folded mast is homeowner equipment, and nobody from the utility will energize it in that state. Your neighbors may have come through the storm with their own equipment intact, but yours stays dead until a licensed electrician fixes it and an inspector passes it.',
       },
       {
         q: 'Which records help an insurance claim for storm damage in Pleasant Run?',

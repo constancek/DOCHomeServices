@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Most plumbing repair in Spring Grove Village is an older house letting you know its age. Census figures set the median build at 1938, and close to half went up before 1940, so galvanized supply lines from that era rust shut from the inside and leave every faucet weak. Two homes in three stand detached, and around four households in ten rent. When just one faucet dribbles, unscrew and rinse the aerator first. Beyond that, we pin down what quit and you okay a flat rate before work begins.',
+    'Most plumbing repair in Spring Grove Village is an older house letting you know its age. Census figures set the median build at 1938, and close to half went up before 1940, so galvanized supply lines from that era rust shut from the inside and leave every faucet weak. Two homes in three stand detached, and around four households in ten rent, so the person approving the work may be an owner or a landlord. If just one faucet dribbles rather than all of them, unscrew and rinse the aerator first. Beyond that, we pin down what quit and you okay a flat rate before work begins.',
   emergencyParagraph:
-    'When a cracked tank or a snapped feed line lets go upstairs, water finds the plaster below fast, and every hour enlarges the damage. Wet floors trip up older relatives. Close the main. After October 25, the National Weather Service’s normal first freeze, exterior-wall lines can freeze. We handle most calls that day, weekends too.',
+    'When a cracked tank or a snapped feed line lets go upstairs, water finds the plaster below fast, every hour enlarges the damage, and the wet floors trip up older relatives. Close the main first. Cold adds its own risk, because after October 25, the National Weather Service’s normal first freeze, lines on exterior walls can freeze. We handle most calls that day, weekends too.',
   commonIntro:
     'Old houses in Spring Grove Village tend to drop the same hints before a bigger repair.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const springGroveVillage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who ask why the fixture failed, not merely where it drips. You hear what we found and okay a flat rate first, and most jobs wrap up that day in Spring Grove Village.',
+      'Our licensed plumbers ask why the fixture failed, not merely where it drips. You hear what we found and okay a flat rate first, and most jobs wrap up that day in Spring Grove Village.',
     sharedFaqs: [
       {
         q: 'What can a plumbing repair visit handle in Spring Grove Village?',
-        a: 'Toilets, basins, dripping faucets, tub and shower trim, flow that is weak or uneven, sluggish drains and appliance hookups. In the old houses we also chase leaks hidden in plaster. A burst run or a sewer lateral is a separate service, and we flag it if that is the real fault.',
+        a: 'A repair visit covers toilets, basins, dripping faucets, tub and shower trim, flow that is weak or uneven, sluggish drains and appliance hookups. In the old houses we also chase leaks hidden in plaster. A burst run or a sewer lateral is a separate service, and if that turns out to be the real fault, we flag it.',
       },
       {
         q: 'How is a plumbing price set in Spring Grove Village?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park is a postwar planned city, and on Census figures its median home dates to 1969. Builders then hung one ceiling light per bedroom from a box meant for that light only, so a fan added later often hangs on hardware never sized for it. Close to half the households here are renters. A look at the box comes first, then a straight answer when a snugged mount stops the wobble, then a price agreed before anything comes down.',
+    'Forest Park is a postwar planned city, and on Census figures its median home dates to 1969. Builders then hung one ceiling light per bedroom from a box meant for that light only, so a fan added later often hangs on hardware never sized for it. Close to half the households here are renters, and whoever holds the deed, the work starts the same way: a look at the box comes first, then a straight answer when a snugged mount stops the wobble, then a price agreed before anything comes down.',
   commonIntro:
     'Across houses from the 1960s and 70s and the apartment complexes beside them, four fan complaints come up again and again in Forest Park.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Forest Park',
-        body: 'Owners in Forest Park can test a few things before booking. Turn every blade and bracket screw snug, run the little balancing kit from the carton, swap the remote’s battery, and make sure the chain is not sitting on off with the wall switch down. Flipping the motor’s direction slider is safe too. Renters should pass anything else to the landlord. A licensed electrician should handle a fan going onto a light-only box, new wiring or a switch, a raised ceiling, and any fan that hums, runs hot or dims the lights.',
+        body: 'Owners in Forest Park can test a few things before booking: turn every blade and bracket screw snug, run the little balancing kit from the carton, swap the remote’s battery, and make sure the chain is not sitting on off with the wall switch down. Flipping the motor’s direction slider is safe too. Renters should pass anything past those checks to the landlord, and the rest belongs with a licensed electrician, including a fan going onto a light-only box, new wiring or a switch, a raised ceiling, and any fan that hums, runs hot or dims the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Forest Park',
-        body: 'Close to half of homes in Forest Park heat with electricity, and warm air from the vents climbs straight to the ceiling. Come winter, reverse the blades with the slider and run the fan at its lowest. The heat gets pushed back along the walls to floor level, cold corners warm up, and the furnace or heat pump works less. Anchored properly, the fan is safe in every season.',
+        body: 'Close to half of homes in Forest Park heat with electricity, and in any heated room the warm air from the vents climbs straight to the ceiling, where nobody feels it. Come winter, reverse the blades with the slider and run the fan at its lowest so it pushes that heat back along the walls to floor level. Cold corners warm up, and the furnace or heat pump works less to hold the setting. Anchored properly, the fan is safe to run this way in every season.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Ceiling Fans',

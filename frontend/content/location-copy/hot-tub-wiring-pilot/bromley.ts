@@ -35,12 +35,12 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Bromley',
-        body: 'Lots in Bromley are small and sit on low ground, so dampness never really leaves. Exterior conduit and fittings we use are designed for wet locations and freezing nights. The cutoff stands where bathers can see it but can’t reach it, metal around the shell is bonded, anything that sat in floodwater is tested before it runs, and an inspector approves the job.',
+        body: 'Lots in Bromley are small and sit on low ground, so dampness never really leaves, and spa wiring has to be built for it. Exterior conduit and fittings we use are designed for wet locations and freezing nights. The cutoff stands where bathers can see it but can’t reach it, metal around the shell is bonded, anything that sat in floodwater is tested before it runs, and an inspector approves the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Bathers next to heavy current near a flood-prone river make every spa safety work for us. Licensed electricians review the panel before quoting, then install the GFCI feed, cutoff and bonding to code at a set price.',
+      'A spa puts bathers next to heavy current, and here it also sits near a flood-prone river, so we treat every install as safety work. Licensed electricians review the panel before quoting, then install the GFCI feed, cutoff and bonding to code at a set price.',
     sharedFaqs: [
       {
         q: 'How much does hot tub wiring cost in Bromley?',
@@ -48,7 +48,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to wire a hot tub in Bromley?',
-        a: 'Most hookups need a single day. What the panel can carry and how far away the tub sits set the pace. An old panel that has to be swapped first stretches it out, and you’ll hear about that before booking.',
+        a: 'Most hookups need a single day, with the pace set by what the panel can carry and how far away the tub sits. An old panel that has to be swapped first stretches it out, and you’ll hear about that before booking.',
       },
       {
         q: 'Does a hot tub in Bromley mean a panel upgrade?',

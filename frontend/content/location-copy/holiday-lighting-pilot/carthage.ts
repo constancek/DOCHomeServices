@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage, most holiday displays we hang go on pre-war houses with steep roofs and deep front porches, and that roof is what owners would rather leave to someone else. Carthage was its own village in the Mill Creek valley long before Cincinnati annexed it, so a large share of the houses off Vine Street predate the war, mostly single-family with some doubles, and a good number are rented. Renters need the owner’s approval first. Our walkthrough finds the outside outlets and prices the plan before a ladder goes up.',
+    'In Carthage, most holiday displays we hang go on pre-war houses with steep roofs and deep front porches, and that roof is what owners would rather leave to someone else. Carthage was its own village in the Mill Creek valley long before Cincinnati annexed it, so a large share of the houses off Vine Street predate the war, mostly single-family with some doubles, and a good number are rented. On those, the renter needs the owner’s approval before anything goes up. Once that’s settled, our walkthrough finds the outside outlets and prices the plan before a ladder goes up.',
   commonIntro:
     'Steep roofs on old village houses, front porches and a mix of owners and renters drive most holiday calls in Carthage.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Carthage',
-        body: 'Steep pitches and freezing weather are where holiday lights turn dangerous, so our crew takes every climb. It begins with a visit to the house, then a sketched plan and a flat figure for your approval, then the install. Most homes are finished in a single day. Each fastener is picked to grip and stay put until the takedown. Shingles with ice on them are off limits, and the first freeze in the valley usually arrives around October 25, so booking early is the safe move. Our calendar fills from November.',
+        body: 'Steep pitches and freezing weather are where holiday lights turn dangerous, so our crew takes every climb. It begins with a visit to the house, then a sketched plan and a flat figure for your approval, then the install, and most homes are finished in a single day. Each fastener is picked to grip and stay put until the takedown. Weather sets the rest of the schedule: shingles with ice on them are off limits, and the first freeze in the valley usually arrives around October 25, so booking early is the safe move, especially since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Carthage',

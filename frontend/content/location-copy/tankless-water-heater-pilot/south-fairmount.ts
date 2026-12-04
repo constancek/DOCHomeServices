@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Lick Run was piped underground about a century ago, and most houses along Queen City and Harrison avenues date from that era too: Census figures put 72.6% at 1939 or earlier. In those basements a tankless heater hangs on a stone or block wall and gets its own exhaust out the side, since the chimney stays with the furnace, and the gas pipe from the meter usually has to grow. With 59.8% of homes rented, owners make the call. Your price is written down first.',
+    'Lick Run was piped underground about a century ago, and most houses along Queen City and Harrison avenues date from that era too: Census figures put 72.6% at 1939 or earlier. In those basements a tankless heater hangs on a stone or block wall and gets its own exhaust out the side, since the chimney stays with the furnace, and the gas pipe from the meter usually has to grow. With 59.8% of homes rented, owners make the call, and whoever owns the building sees the price written down before any of that work starts.',
   emergencyParagraph:
-    'When it can’t wait: a heater spilling water gets its cold valve closed, then the gas or breaker. Gas odor sends everyone outdoors, switches untouched, to call the gas company. A sounding carbon monoxide alarm means out first. A baby or sick relative left without hot water moves you up the list. Same day on most calls, weekends included.',
+    'If a heater is spilling water, close its cold valve, then shut off the gas or breaker. A gas odor sends everyone outdoors, switches untouched, to call the gas company, and a sounding carbon monoxide alarm means getting out first as well. A baby or sick relative left without hot water moves you up our list. We get there the same day on most calls, weekends included.',
   commonIntro:
     'People in South Fairmount usually call about tankless heaters for one of these reasons:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in South Fairmount',
-        body: 'The annual visit centers on descaling. Minerals ride in with any water supply and leave a coating on the heat exchanger, so we pump a cleaner through the unit’s service ports until it comes back clear. Next the cold-side screen is rinsed, gas models get the exhaust and condensate line traced, and a hot tap is run to read flow and temperature. Landlords with several heaters can book one trip.',
+        body: 'The annual visit centers on descaling. Minerals ride in with any water supply and leave a coating on the heat exchanger, so we pump a cleaner through the unit’s service ports until it comes back clear. Next the cold-side screen is rinsed, gas models get the exhaust and condensate line traced, and a hot tap is run to read flow and temperature. Landlords with several heaters can book them all on one trip, so each unit gets the same service in a single visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Pre-war basements with shared chimneys and small gas pipes make up most of our tankless work in South Fairmount, owner homes and rentals both. Licensed and insured, background-checked staff, and we make it right, or you don’t pay.',
+      'Pre-war basements with shared chimneys and small gas pipes make up most of our tankless work in South Fairmount, in owner homes and rentals both. Our staff are licensed, insured and background-checked, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is a tankless water heater in South Fairmount?',

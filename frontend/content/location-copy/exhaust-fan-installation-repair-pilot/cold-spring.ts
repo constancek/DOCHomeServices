@@ -52,7 +52,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'Why does my bathroom in Cold Spring stay humid with the fan on?',
-        a: 'In newer houses here, the culprit is usually a fan that was never big enough for the room. The other three are a duct that quits in the attic, lint packed into the duct and a motor slowing with age. Testing the pull at the grille comes first, because it rules most of them in or out.',
+        a: 'In newer houses here, the culprit is usually a fan that was never big enough for the room. When the fan is sized right, the cause is one of three others: a duct that quits in the attic, lint packed into the duct or a motor slowing with age. Testing the pull at the grille comes first, because it rules most of them in or out.',
       },
     ],
   },

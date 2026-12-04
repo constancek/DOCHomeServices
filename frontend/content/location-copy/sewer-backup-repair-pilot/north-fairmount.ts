@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'Up the slope above the Mill Creek valley, North Fairmount is mostly old houses, and backups here usually start in a tired lateral. Census figures peg the median home at 1938, with close to two-thirds of housing older than 1940. Pipe from that era tends toward clay or cast iron, seams open to roots, and the cellar floor drain is the lowest exit, so sewage surfaces there. Roughly half of homes are rentals. Sometimes MSD’s main is the blocked part. Our written flat rate waits on your approval.',
+    'Up the slope above the Mill Creek valley, North Fairmount is mostly old houses, and backups here usually start in a tired lateral. Census figures peg the median home at 1938, with close to two-thirds of housing older than 1940. Pipe from that era tends toward clay or cast iron with seams open to roots, and because the cellar floor drain is the lowest exit, sewage surfaces there. Sometimes MSD’s main is the blocked part rather than yours. Roughly half of homes are rentals, and whoever owns the house sees our written flat rate and approves it before we start.',
   emergencyParagraph:
-    'Cellar sewage spreads germs, so little ones and pets stay upstairs while every faucet rests. Shut the main valve if sewage keeps climbing and you can reach it dry. Inside City of Cincinnati limits, MSD expects to hear about a backup within 48 hours. Most backup calls see a plumber that day, Saturdays and Sundays too.',
+    'Cellar sewage spreads germs, so little ones and pets stay upstairs while every faucet rests, since any water sent down adds to the backup. Shut the main valve if sewage keeps climbing and you can reach it dry. Inside City of Cincinnati limits, MSD expects to hear about a backup within 48 hours. Most backup calls see a plumber that day, Saturdays and Sundays too.',
   commonIntro:
     'Prewar houses fill most of North Fairmount, and their sewer pipes usually signal trouble through one of these four clues.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in North Fairmount',
-        body: 'Around North Fairmount, roots are our first guess, since most houses here predate the war and their laterals carry seams roots can find. Old clay also cracks or caves, cast iron rusts through, and any stretch that has settled into a belly traps water and solids alike. Grease worsens everything, narrowing the bore year after year. Occasionally your lateral runs clear and MSD’s main has backed up instead, and you hear whose side holds the problem before spending money. Since remedies vary by cause, footage leads.',
+        body: 'Around North Fairmount, roots are our first guess, since most houses here predate the war and their laterals carry seams roots can find. They aren’t the only cause, though: old clay also cracks or caves, cast iron rusts through, and any stretch that has settled into a belly traps water and solids alike. Grease worsens all of these, narrowing the bore year after year. Occasionally your lateral runs clear and MSD’s main has backed up instead, and you hear whose side holds the problem before spending money. Since each cause calls for a different remedy, the camera footage leads and the repair follows.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in North Fairmount',
@@ -41,7 +41,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in North Fairmount',
-        body: 'Snaking carves a slot through root masses but leaves their base anchored inside the seam. Roots regrow, grease stays caked, and a belly keeps pooling water, so stoppages return on schedule. Owners and landlords in North Fairmount who have paid for snaking on one pipe several times have bought repeat visits instead of a diagnosis. Footage shows what truly sits down there.',
+        body: 'Snaking carves a slot through root masses but leaves their base anchored inside the seam. Roots regrow, grease stays caked, and a belly keeps pooling water, so stoppages return on schedule. Owners and landlords in North Fairmount who have paid for snaking on one pipe several times have bought repeat visits instead of a diagnosis, and a camera run is what breaks that pattern, because footage shows what truly sits down there.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Sewer Backup Repair',
@@ -50,11 +50,11 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is coming up right this minute in North Fairmount, so what should I do?',
-        a: 'Move children and pets upstairs and halt all water use. If sewage keeps rising and the main valve is reachable without wading, close it. Report the backup to MSD promptly, then have us camera your pipe. Carpet, drywall or subfloor soaked with sewage must be ripped out.',
+        a: 'Move children and pets upstairs and halt all water use, since every flush or rinse adds to what’s coming up. If sewage keeps rising and the main valve is reachable without wading, close it. Report the backup to MSD promptly, then have us camera your pipe to find the cause. Once it’s cleared, any carpet, drywall or subfloor soaked with sewage must be ripped out.',
       },
       {
         q: 'What decides sewer backup repair pricing in North Fairmount?',
-        a: 'Cause matters most, along with whether pipe needs clearing or partial replacement. Cutting roots from an old lateral is one job; swapping a caved stretch beneath a driveway is quite another. We won’t quote by phone. After footage, one written flat figure comes to you for approval, and qualifying homeowners may finance.',
+        a: 'Cause matters most, along with whether the pipe needs clearing or partial replacement. Cutting roots from an old lateral is one job, and swapping a caved stretch beneath a driveway is quite another, so we won’t quote by phone. After the camera footage, one written flat figure comes to you for approval, and qualifying homeowners may finance it.',
       },
       {
         q: 'Will fixing a sewer pipe in North Fairmount mean digging trenches?',

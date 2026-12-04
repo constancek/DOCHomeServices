@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Owners in Mount Repose get real value when a child wheezes, when allergies flare indoors, when a basement smells of mildew, or when a sealed house traps stale air. A shedding pet or winter air that cracks knuckles counts too. The value disappears when a plugged filter is the culprit, since a replacement may settle it, or when only a back bedroom feels stuffy and a stand-alone purifier will do. Mold from an active drip means fixing the drip first. Owners can help by swapping grimy filters, running fans during showers and cooking, and keeping returns uncovered.',
+        body: 'Owners in Mount Repose get real value when a child wheezes, when allergies flare indoors, when a basement smells of mildew, or when a sealed house traps stale air, and a shedding pet or winter air that cracks knuckles counts too. The value disappears when a plugged filter is the culprit, since a replacement may settle it, or when only a back bedroom feels stuffy and a stand-alone purifier will do. Mold from an active drip means fixing the drip first. Between visits, owners can help by swapping grimy filters, running fans during showers and cooking, and keeping returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Repose',
@@ -40,7 +40,7 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Owner-occupied houses from the 1960s onward fill our calendar in Mount Repose. Licensed, insured technicians do the work, every hire passes background and drug screening, and we make it right or you don’t pay.',
+      'Owner-occupied houses from the 1960s onward fill our calendar in Mount Repose, and the people we send into them are licensed, insured technicians. Every hire passes background and drug screening, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much will cleaner air cost me in Mount Repose?',

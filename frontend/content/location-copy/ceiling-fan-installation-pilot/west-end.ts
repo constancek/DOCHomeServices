@@ -8,7 +8,7 @@ export const westEnd: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in the West End. Who arranges a new ceiling fan?',
-      a: 'The owner or the management office decides and schedules us. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping a fan they furnished safe and in working condition. We wire and hang fans, and what the lease says is between tenant and landlord. A remote battery or the winter tab you can change yourself.',
+      a: 'The owner or the management office decides and schedules us, since Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping a fan they furnished safe and in working condition. We wire and hang fans, and what the lease says is between tenant and landlord. A few small things are still yours to handle, such as a remote battery or the winter tab, which you can change yourself.',
     },
     {
       q: 'Can you hang a fan in a rowhouse in the Betts-Longworth area?',
@@ -35,12 +35,12 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in the West End',
-        body: 'In the West End, a rowhouse parlor stores its heat up near the tall ceiling, and in an apartment block it rises to the top floor. Reverse the fan for winter and run it slow. The blades pull air up and push that warmth back down the walls without a draft, so rooms feel steadier and the furnace or heat pump works a bit less.',
+        body: 'In the West End, a rowhouse parlor stores its heat up near the tall ceiling, and in an apartment block it rises to the top floor. A ceiling fan can bring it back if you reverse it for winter and run it slow, because the blades then pull air up and push that warmth back down the walls without a draft. Rooms feel steadier, and the furnace or heat pump works a bit less.',
       },
     ],
     whyTitle: 'Why Property Managers and Owners in the West End Choose Us for Ceiling Fans',
     whyParagraph:
-      'Before a bracket goes up, a licensed electrician reads the box and the wire in it. Owners hear plainly when a rebalance would do. Otherwise each fan gets anchored to framing, wired to code and trued, at a set price.',
+      'Before a bracket goes up, a licensed electrician reads the box and the wire in it, and owners hear plainly when a rebalance would do. Otherwise each fan gets anchored to framing, wired to code and trued, at a set price.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan for a rental in the West End?',

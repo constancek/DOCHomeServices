@@ -12,7 +12,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'I rent in Madisonville. Can I ask for better outdoor lights?',
-      a: 'Ask, yes, but the landlord approves and books anything new, from a fixture to a circuit or yard light. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order. We install lights, not leases. Apartment residents go through building management.',
+      a: 'Ask, yes, but the landlord approves and books anything new, from a fixture to a circuit or yard light. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order, so a broken light they provided is theirs to deal with. We install lights, not leases, and apartment residents go through building management.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Madisonville',
-        body: 'On the pre-war blocks, nearly every fixture goes on the house itself. Porch lanterns, side-door sconces and motion heads over the back steps run line-voltage from the panel. A house with some yard can add path and step lights on low voltage through a 12-volt transformer. We install only wet-location rated fixtures outside, because an indoor light under a porch roof gives out within a season or two. LED is our standard. When a porch light dies, put in a new bulb, check the switch and breaker, and push reset on any tripped GFCI before anything else.',
+        body: 'On the pre-war blocks, nearly every fixture goes on the house itself, with porch lanterns, side-door sconces and motion heads over the back steps running line-voltage from the panel. A house with some yard can add path and step lights on low voltage through a 12-volt transformer. Outside, we install only wet-location rated fixtures, with LED as our standard, because an indoor light under a porch roof gives out within a season or two. If a porch light dies, put in a new bulb, check the switch and breaker, and push reset on any tripped GFCI before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Madisonville',
-        body: 'Here the porch and its steps matter most, because that’s where everyone comes and goes. We light the treads and the door evenly, with no bare bulb glaring at eye level, then carry light down the side or back walk so no one steps into a dark gap. Newer townhouses near Madison Road need less, usually an entry light and a handful of path lights for a small yard. Lit entry points help deter unwanted activity and show who’s at the door. We plan, mount, wire and test, and most projects are done within one day.',
+        body: 'Here the porch and its steps matter most, because that’s where everyone comes and goes. We light the treads and the door evenly, with no bare bulb glaring at eye level, then carry light down the side or back walk so no one steps into a dark gap. A lit entry also helps deter unwanted activity and shows who’s at the door. Newer townhouses near Madison Road need less, usually an entry light and a handful of path lights for a small yard. Whatever the size, we plan, mount, wire and test, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Madisonville',
-        body: 'Outdoor wiring on these streets rides out rain, snow and roughly 100 nights a year at or below freezing, by NOAA normals. We use outdoor-rated cable with sealed joints, protect each circuit with GFCI, and add a dedicated circuit where an old house has no spare capacity. Trenching and indoor switches are quoted first. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the one your job needs.',
+        body: 'Outdoor wiring on these streets rides out rain, snow and roughly 100 nights a year at or below freezing, by NOAA normals. To hold up through that, we use outdoor-rated cable with sealed joints, protect each circuit with GFCI, and add a dedicated circuit where an old house has no spare capacity. Any trenching and indoor switches the job needs are quoted first, so the figure you approve covers the whole run. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the one your job needs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of outdoor lighting in Madisonville?',
-        a: 'Fixture count and type come first, then whether each one hangs on the house on line voltage or sits in the yard on low voltage. The length of the run from your panel and any trench or new circuit add the rest. A worn porch box can add labor. You get a flat rate first, and qualifying homeowners can finance.',
+        a: 'Fixture count and type come first, then whether each one hangs on the house on line voltage or sits in the yard on low voltage. The length of the run from your panel and any trench or new circuit add the rest, and a worn porch box can add labor when it has to be replaced. You get a flat rate first, and qualifying homeowners can finance.',
       },
       {
         q: 'How long does outdoor lighting installation take in Madisonville?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder, Census figures date 69.4% of homes to 1980 through 1999 and put 59.1% in buildings with five or more units, yet just 19.2% of households rent. The result is lots of owner-occupied condos with a closet heater standing in a pan, where a visit means draining, an anode pull and a relief valve check, rarely any corroded old fittings. Renters leave the booking to their landlord. You’ll know the figure before work starts, and we’ll say so if a heater isn’t worth it.',
+    'In Wilder, Census figures date 69.4% of homes to 1980 through 1999 and put 59.1% in buildings with five or more units, yet just 19.2% of households rent. The result is lots of owner-occupied condos with a closet heater standing in a pan. Maintaining one of those means draining the tank, an anode pull and a relief valve check, and rarely any corroded old fittings. Renters leave the booking to their landlord. Whoever books, you’ll know the figure before work starts, and we’ll say so if a heater isn’t worth it.',
   commonIntro:
     'In the condo buildings and newer houses of Wilder, these are the usual cues to book:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Wilder',
-        body: 'Tank heaters get drained and the anode checked, with element and thermostat tests on electric units and burner, pilot and vent checks on gas ones. Tankless heaters are descaled by flushing the heat exchanger with a cleaning solution, and the inlet filter gets cleaned. Where closet space is tight, tankless is worth knowing about when the tank is eventually replaced, but we’ll only raise it if you ask.',
+        body: 'On a tank heater we drain the tank and check the anode, then test the element and thermostat on an electric unit or the burner, pilot and vent on a gas one. Tankless heaters are descaled by flushing the heat exchanger with a cleaning solution, and the inlet filter gets cleaned while the water is off. Because a tankless unit takes up so little room, it is worth knowing about in a house with tight closet space when the tank is eventually replaced, but we’ll only raise it if you ask.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Book Water Heater Maintenance With Us',

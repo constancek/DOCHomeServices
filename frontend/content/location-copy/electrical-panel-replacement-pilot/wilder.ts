@@ -4,7 +4,7 @@ export const wilder: LocationServiceCopy = {
   localParagraph:
     'In Wilder, the bulk of homes went up between 1980 and 1999, and Census figures show more than half sit in buildings of five or more units. Roughly six in ten heat with electricity, so baseboard or heat strips pull hard on the panel from December to March, alongside the laundry and kitchen. Our electrician opens the cover, tries every breaker and inspects the feeders and meter socket. A single worn breaker is a common finding, and that’s what we’d quote. Anything bigger gets a set price before work.',
   emergencyParagraph:
-    'Don’t sit on a panel that reeks of hot plastic, drones, has sooty patches or sparks, or a breaker that clicks off again the moment you push it home. If a leak or high water has reached the panel, keep hands away. Smoke or flame means get everyone outside, then dial 911. We’re usually there the same day, weekends included.',
+    'Don’t sit on a panel that reeks of hot plastic, drones, has sooty patches or sparks, or a breaker that clicks off again the moment you push it home. Water is its own hazard, so if a leak or high water has reached the panel, keep hands away. Smoke or flame means get everyone outside, then dial 911. For everything short of that, we’re usually there the same day, weekends included.',
   commonIntro:
     'Electric heat and buildings full of units shape what goes wrong with panels in Wilder. These are the signs we hear about most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Wilder',
-        body: 'Heat is the big draw in Wilder, and a panel sized for it ends the pattern of a dark bedroom every time the temperature drops. Each heating zone lands on its own breaker. There’s also space for what owners bring in now, whether that’s a garage charger, a heat pump to retire the baseboard, or a larger electric cooktop. We mark every circuit on the door, which helps when the box lives in a hall closet and the old labels faded years ago. When it’s time to sell, a buyer’s inspector writes a shorter note about a new panel.',
+        body: 'Heat is the big draw in Wilder, and a panel sized for it ends the pattern of a dark bedroom every time the temperature drops, because each heating zone lands on its own breaker. There’s also space for what owners bring in now, whether that’s a garage charger, a heat pump to retire the baseboard, or a larger electric cooktop. We mark every circuit on the door, which helps when the box lives in a hall closet and the old labels faded years ago. That order shows again at sale time, when a buyer’s inspector writes a shorter note about a new panel.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Wilder',
@@ -37,7 +37,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Wilder',
-        body: 'The heat load drives the math in Wilder, so we add it to the water heater, range, dryer and any planned charger, then size from the total. The old box’s label plays no part. When the meter socket is worn or the service drop is too light for added capacity, that work is listed in the quote. Duke Energy Kentucky handles the cut and the reconnect. We take care of the permit and the inspection.',
+        body: 'The heat load drives the math in Wilder, so we add it to the water heater, range, dryer and any planned charger, then size from the total; the old box’s label plays no part. Added capacity can reach past the panel, so when the meter socket is worn or the service drop is too light, that work is listed in the quote. Duke Energy Kentucky handles the cut and the reconnect, and we take care of the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Wilder Choose Us for Electrical Panel Replacement',
@@ -50,11 +50,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'What signs mean my panel in Wilder should be replaced?',
-        a: 'Breakers tripping every cold snap, lights dimming as the heat cycles, a warm or buzzing panel, a burning smell, or a range and dryer that seem short on power. A single breaker that fails alone is usually a repair, and we’ll say so.',
+        a: 'The usual signs are breakers tripping every cold snap, lights dimming as the heat cycles, a warm or buzzing panel, a burning smell, or a range and dryer that seem short on power. A single breaker that fails alone is usually a repair rather than a new panel, and we’ll say so.',
       },
       {
         q: 'Is replacing an electrical panel a do-it-yourself job?',
-        a: 'No. Shutting off the main leaves the incoming lugs live, and only Duke Energy Kentucky can kill them at the meter. Permits and an inspection are required as well. In a building with shared walls and grouped meters, mistakes reach the neighbors, so hire a licensed electrician.',
+        a: 'No. Shutting off the main still leaves the incoming lugs live, and only Duke Energy Kentucky can kill power to them at the meter. The job also requires a permit and an inspection. In a building with shared walls and grouped meters, a mistake can reach the neighbors as well as you, so hire a licensed electrician.',
       },
     ],
   },

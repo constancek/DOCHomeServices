@@ -27,11 +27,11 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Cheviot',
-        body: 'If your garage in Cheviot has no heat, January nights at CVG bottom out near 23°F on NOAA’s normals. Below its rated temperature an LED fixture can flutter or simply refuse to start, so we hang cold-rated shop-style units or flat panels instead. We set them near 4000K, a crisp shop-floor white with none of the bluish glare. They draw far less power than an incandescent bulb, stay cool to the touch and rarely need replacing. Our sequence never changes, from what the garage is for and how it’s wired to where each unit goes, then mounting, testing and a code check.',
+        body: 'If your garage in Cheviot has no heat, it sees the full cold of January nights at CVG, which bottom out near 23°F on NOAA’s normals. Below its rated temperature an LED fixture can flutter or simply refuse to start, so we hang cold-rated shop-style units or flat panels instead. We set them near 4000K, a crisp shop-floor white with none of the bluish glare. They draw far less power than an incandescent bulb, stay cool to the touch and rarely need replacing. Every job follows the same order, starting with what the garage is for and how it’s wired, then where each unit goes, mounting, testing and a code check.',
       },
       {
         title: 'Garage Lighting Layouts in Cheviot',
-        body: 'Swapping in a stronger bulb only sharpens the shadow you cast over the vise. What works in Cheviot is a spread of fixtures, one above the bench, a couple down the shelving and one over where the car sits, so light reaches each spot from two directions. Garages here end up holding bikes, a spare refrigerator, paint cans and now and then a small woodshop, and each of those pulls a fixture toward it. Lighting the floor also shows the extension cord and the sill at the side door before your foot finds them. The whole install usually wraps up in a few hours.',
+        body: 'Swapping in a stronger bulb only sharpens the shadow you cast over the vise. What works in Cheviot is a spread of fixtures, one above the bench, a couple down the shelving and one over where the car sits, so light reaches each spot from two directions. Garages here end up holding bikes, a spare refrigerator, paint cans and now and then a small woodshop, and each of those pulls a fixture toward it. Lighting the floor also shows the extension cord and the sill at the side door before your foot finds them. Even with fixtures spread over the bench, the shelving and the car, the whole install usually wraps up in a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Cheviot',
@@ -44,7 +44,7 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of garage lights in Cheviot?',
-        a: 'Fixture count, mounting spots, the length of wire to each one and any new circuit. Those set a flat rate, written down and agreed before our electrician starts, with no clock running. Homeowners who qualify can spread the cost through financing.',
+        a: 'The price comes from the fixture count, the mounting spots, the length of wire to each one and any new circuit. Those set a flat rate, written down and agreed before our electrician starts, so there’s no clock running while we work. Homeowners who qualify can spread the cost through financing.',
       },
       {
         q: 'How much of a day does garage lighting take?',

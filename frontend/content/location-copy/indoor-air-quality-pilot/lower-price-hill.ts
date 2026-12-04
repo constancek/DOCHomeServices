@@ -35,20 +35,20 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Lower Price Hill',
-        body: 'Summers in Lower Price Hill are sticky, like everywhere in the Ohio Valley, and the heat dries the air out by January. A dehumidifier tied into the system stops cellar moisture from creeping up into the units, and a humidifier adds some back in heating season. For the air itself, a whole-home purifier or media filter on the ductwork pulls germs and odors out of every room it serves.',
+        body: 'Summers in Lower Price Hill are sticky, like everywhere in the Ohio Valley, and then the furnace runs long enough to dry the air out by January, so the house swings between two problems. A dehumidifier tied into the system stops cellar moisture from creeping up into the units in summer, and a humidifier adds some back in heating season. Cleaning the air itself is a separate step: a whole-home purifier or media filter on the ductwork pulls germs and odors out of every room it serves.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Landlords here get a reading for every unit and a flat price for every fix, so the money goes where tenants need it. Each technician is licensed and insured, with a background check and drug test behind them.',
+      'Landlords here get a reading for every unit and a flat price for every fix, so the money goes where tenants need it. The technicians doing that work inside tenants’ homes are each licensed and insured, with a background check and drug test behind them.',
     sharedFaqs: [
       {
         q: 'How is indoor air quality work priced for a rental building?',
-        a: 'Fix by fix, at a flat rate, after the testing. What the readings call for and the heating and cooling system it connects to set each figure. A building with a system per unit gets a price per system, so the owner can approve some now and some later. No overtime fees.',
+        a: 'Fix by fix, at a flat rate, after the testing. Each figure is set by what the readings call for and the heating and cooling system that fix connects to. A building with a system per unit gets a price per system, so the owner can approve some now and some later, and none of it carries overtime fees.',
       },
       {
         q: 'What signs of poor air should tenants report?',
-        a: 'The ones to report are allergies or asthma that get worse in the apartment, a stale or cellar smell, and dust that’s back the day after cleaning. Water streaming down cold windows means too much moisture. Shocks off the door handle and itchy, dry skin in winter mean too little.',
+        a: 'The ones to report are allergies or asthma that get worse in the apartment, a stale or cellar smell, and dust that’s back the day after cleaning. Moisture problems show up in both directions: water streaming down cold windows means too much of it, while shocks off the door handle and itchy, dry skin in winter mean too little.',
       },
       {
         q: 'How often should filters in rental units be changed?',

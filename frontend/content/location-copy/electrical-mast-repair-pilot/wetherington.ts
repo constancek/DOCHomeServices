@@ -37,7 +37,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Wetherington',
-        body: 'Duke Energy Ohio owns everything from its pole up to where the overhead wires end at your house, and it owns the meter. The mast, weatherhead, riser, entrance cable and meter box are yours to maintain. The utility cuts the service, our electricians finish the repair, normally inside a single day, an inspector approves it, and the utility turns it back on. We file the permit at booking to keep that chain moving.',
+        body: 'Duke Energy Ohio owns everything from its pole up to where the overhead wires end at your house, and it owns the meter, while the mast, weatherhead, riser, entrance cable and meter box are yours to maintain. That split sets the order of a repair: the utility cuts the service, our electricians finish the repair, normally inside a single day, an inspector approves it, and the utility turns it back on. We file the permit at booking to keep that chain moving.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Mast Repair',

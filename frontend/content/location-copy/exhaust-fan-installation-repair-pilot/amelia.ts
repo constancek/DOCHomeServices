@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia is mostly newer construction, so the usual exhaust fan complaint is a fan that exists but can’t keep up. Census figures put the typical home at 1995, with a large share built since 2000, and builders often chose a small, basic fan for every bathroom regardless of size. About a quarter of homes sit in apartment buildings, where management handles repairs. Since the village dissolved in 2019, addresses fall in Pierce or Batavia Township. We test the fan, follow its duct and quote the fix before cutting anything.',
+    'Amelia is mostly newer construction, so the usual exhaust fan complaint is a fan that exists but can’t keep up. Census figures put the typical home at 1995, with a large share built since 2000, and builders often chose a small, basic fan for every bathroom regardless of size. About a quarter of homes sit in apartment buildings, where management handles repairs. Addresses have also shifted, since the village dissolved in 2019 and homes now fall in Pierce or Batavia Township. Wherever yours sits, we test the fan, follow its duct and quote the fix before cutting anything.',
   commonIntro:
     'From the newer subdivisions to the apartment complexes and condos in Amelia, owners and renters mention these most:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Amelia',
-        body: 'Newer house or not, judge the fan by its age, how hard it pulls and where it exhausts. In Amelia, plenty of fans came with the house, and one sitting in a tight housing with a duct to the outdoors is often worth a new motor, a firm connection or a fresh switch. Where the builder installed a fan too weak for that bathroom, or let it exhaust into the attic, a properly matched replacement does far more to hold off mold and mildew. Airflow, venting, safety and cost all shape the advice we give.',
+        body: 'Newer house or not, judge the fan by its age, how hard it pulls and where it exhausts. In Amelia, plenty of fans came with the house, and one sitting in a tight housing with a duct to the outdoors is often worth a new motor, a firm connection or a fresh switch. Where the builder installed a fan too weak for that bathroom, or let it exhaust into the attic, a properly matched replacement does far more to hold off mold and mildew than any repair could. Whichever way it goes, the advice we give weighs airflow, venting, safety and cost together, so you can see why we lean toward fixing or replacing.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Amelia',
@@ -35,12 +35,12 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Amelia',
-        body: 'Cooking pushes steam, heat and greasy vapor into the air, and in a kitchen in Amelia without a proper fan, all of it lands on cabinets and counters. We bring weak kitchen fans back to full pull, replace worn ones and send the exhaust outdoors where the layout permits. A kitchen that breathes properly is nicer to cook in and quicker to clean after dinner.',
+        body: 'Cooking pushes steam, heat and greasy vapor into the air, and in a kitchen in Amelia without a proper fan, all of it lands on cabinets and counters. We bring weak kitchen fans back to full pull, replace worn ones and send the exhaust outdoors where the layout permits, so the vapor is carried off instead of settling. A kitchen that breathes properly is nicer to cook in and quicker to clean after dinner.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician first checks the pull and where the duct lets out. We keep and repair your fan when that’s the smarter move. A replacement is wired and vented to code at an agreed price.',
+      'A licensed electrician first checks the pull and where the duct lets out, because that tells us whether the fan itself is the problem. We keep and repair your fan when that’s the smarter move, and a replacement is wired and vented to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan repair in Amelia?',

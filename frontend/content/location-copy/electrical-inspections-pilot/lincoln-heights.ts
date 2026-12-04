@@ -8,7 +8,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Lincoln Heights and an outlet stopped working. Can I hire you?',
-      a: 'Not directly. Send your landlord or building manager a dated note; under ORC 5321.04, an Ohio landlord answers for the electrical fixtures in a rental staying in good and safe working order. We inspect wiring, not leases, so it’s the owner or manager who calls us. First, press reset on any GFCI near the dead one.',
+      a: 'Not directly, because it’s the owner or manager who calls us. Send your landlord or building manager a dated note; under ORC 5321.04, an Ohio landlord answers for the electrical fixtures in a rental staying in good and safe working order. We inspect wiring, not leases. Before you write that note, press reset on any GFCI near the dead outlet, since a tripped one may be what cut it off.',
     },
     {
       q: 'I own rentals in Lincoln Heights. Why book an inspection?',
@@ -36,7 +36,7 @@ export const lincolnHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lincoln Heights Landlords and Residents Call Us',
     whyParagraph:
-      'Landlords get a clear report and a price for each fix before any work starts. Tenants get a licensed, insured electrician who has passed a background check and drug test. We make it right, or you don’t pay.',
+      'Landlords get a clear report and a price for each fix before any work starts, and tenants get a licensed, insured electrician at the door who has passed a background check and drug test. If the work isn’t right, we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Lincoln Heights?',

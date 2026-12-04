@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Most Wetherington homes don’t need an electrical inspection just for age. The neighborhood was built from the early 1990s on, and Census figures put the median home at 1998, so wiring is modern and grounded. Owners book us when something changes: a sale, a purchase, a finished lower level, a generator, a pool or a car charger. Most homes heat with gas, which leaves more panel room than in electric-heat areas, but a big new load still deserves a check. Findings come in writing, priced first.',
+    'Most homes in Wetherington don’t need an electrical inspection just for age. The neighborhood was built from the early 1990s on, and Census figures put the median home at 1998, so wiring is modern and grounded. Owners book us when something changes: a sale, a purchase, a finished lower level, a generator, a pool or a car charger. Most homes heat with gas, which leaves more panel room than in electric-heat areas, but a big new load still deserves a check. Findings come in writing, priced first.',
   commonIntro:
     'Newer houses still produce a short list, and in Wetherington these items show up most.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Wetherington?',
-        body: 'Rewiring isn’t a real question in houses this young, so the report splits findings two ways. Repairs come first: a failed GFCI, a lug that has worked loose, an unpermitted basement circuit brought up to standard. Then capacity, where a panel upgrade may be needed before a pool, generator or charger joins the load. Each item gets its own price, and none of it has to be done by us. You keep the report and choose what happens and when. For anything that needs a permit, we pull it and set up the county inspection.',
+        body: 'Rewiring isn’t a real question in houses this young in Wetherington, so the report splits findings two ways. Repairs come first: a failed GFCI, a lug that has worked loose, an unpermitted basement circuit brought up to standard. Capacity comes second, covering a panel upgrade that may be needed before a pool, generator or charger joins the load. Each item gets its own price, and none of it has to be done by us. You keep the report and choose what happens and when. For anything that needs a permit, we pull it and set up the county inspection.',
       },
     ],
     whyTitle: 'Why Wetherington Homeowners Call Us',
     whyParagraph:
-      'Nearly every Wetherington home is owner-occupied, and owners want a plain answer about whether anything needs doing. Our technicians are licensed, insured, background-checked and drug-tested, and the flat price is agreed first.',
+      'Nearly every Wetherington home is owner-occupied, and owners want a plain answer about whether anything needs doing. The technicians who give that answer are licensed, insured, background-checked and drug-tested, and the flat price is agreed before they start.',
     sharedFaqs: [
       {
         q: 'What does a Wetherington electrical inspection cost?',

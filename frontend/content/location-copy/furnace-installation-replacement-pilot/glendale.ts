@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'More than half of Glendale’s houses date from 1939 or earlier, Census figures show, and 79.6% heat with gas. In those, the furnace sits at the bottom of a basement stair, vented up a brick chimney. Go high-efficiency and the vent becomes plastic pipe out a side wall, with a drain for the condensate; a water heater left by itself in the chimney may then need a liner. Newer ones are simpler. The price comes to you before any work, and if a repair will do, we say so.',
+    'More than half of Glendale’s houses date from 1939 or earlier, Census figures show, and 79.6% heat with gas. In those, the furnace sits at the bottom of a basement stair, vented up a brick chimney. Go high-efficiency and the vent becomes plastic pipe out a side wall, with a drain for the condensate; a water heater left by itself in the chimney may then need a liner. Newer houses make for a simpler swap. In any of them, the price comes to you before any work, and if a repair will do, we say so.',
   emergencyParagraph:
-    'In Glendale, January brings lows near 23F, and babies and anyone ill feel it worst. If the house smells of gas, step out without touching switches and call the gas company. When the carbon monoxide alarm sounds, everyone leaves. A cracked heat exchanger keeps it off. Most calls get a same-day swap, weekends included, when your size is stocked.',
+    'In Glendale, January brings lows near 23F, and babies and anyone ill feel it worst. If the house smells of gas, step out without touching switches and call the gas company, and when the carbon monoxide alarm sounds, everyone leaves. A cracked heat exchanger keeps the furnace off for good. When your size is stocked, most calls get a same-day swap, weekends included.',
   commonIntro:
     'Glendale is mostly pre-war houses with some newer ones mixed in, and these are the signs that usually come before a new furnace:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Glendale, and When a Repair Will Do',
-        body: 'A house from the 1800s can have a furnace put in recently, so we judge the furnace, not the house. If it’s fairly young and a flame sensor, pressure switch or control board gave out, we repair it and put that on the quote. We point to a new furnace when the heat exchanger has a crack, because that can leak carbon monoxide and the furnace stays shut down; when it breaks one winter after the next; when parts have been discontinued; or when the third floor never warms through the fixes. Some owners here replace in the fall, before January decides for them. Both prices, your choice.',
+        body: 'A house from the 1800s can have a furnace put in recently, so we judge the furnace, not the house. If it’s fairly young and a flame sensor, pressure switch or control board gave out, we repair it and put that on the quote. We point to a new furnace when the heat exchanger has a crack, because that can leak carbon monoxide and the furnace stays shut down; when it breaks one winter after the next; when parts have been discontinued; or when the third floor never warms through the fixes. Some owners here replace in the fall, before January decides for them. You get both prices, and the choice is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Glendale',
-        body: 'Furnace size comes from the heat this house gives up on a Cincinnati winter night, top floor to basement. What the old label says doesn’t matter; oversize the furnace and it fires in quick bursts while the upper rooms lag. Most houses here run on gas, so gas follows; electric stays electric where no line comes in. A house warmed by a boiler and radiators is a boiler job, since a furnace there means new ductwork. The chimney, gas line and ducts get looked over first, the permit is pulled where one is needed, and the old furnace goes up the stairs and out.',
+        body: 'Furnace size comes from the heat this house gives up on a Cincinnati winter night, top floor to basement, not from what the old label says. Oversize the furnace and it fires in quick bursts while the upper rooms lag. Fuel usually stays as it was: most houses here run on gas, so gas follows, and electric stays electric where no line comes in. A house warmed by a boiler and radiators is a boiler job instead, since a furnace there means new ductwork. Before the swap, the chimney, gas line and ducts get looked over and the permit is pulled where one is needed, and at the end the old furnace goes up the stairs and out.',
       },
       {
         title: 'Financing a New Furnace in Glendale',
@@ -50,7 +50,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Is it better to repair or replace a furnace in Glendale?',
-        a: 'The furnace decides, not the year on the house. Fairly new and down one part: repair it. A cracked heat exchanger, a pattern of breakdowns, parts that can’t be found, or a top floor that stays cold through every fix: replace it. We write both prices on one sheet.',
+        a: 'The furnace decides, not the year on the house. If it is fairly new and down one part, repair it. A cracked heat exchanger, a pattern of breakdowns, parts that can’t be found, or a top floor that stays cold through every fix all point to replacing it. We write both prices on one sheet so you can weigh them side by side.',
       },
       {
         q: 'Can you replace a furnace in Glendale on the day I call?',

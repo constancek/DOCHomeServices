@@ -31,11 +31,11 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Crestview Hills',
-        body: 'Brightness should follow the chores. On a deck in Crestview Hills, that puts a focused light on the grill, a lower line of light along the rail where the chairs go and steady step lights on the run to the yard. We ask whether the deck sees quiet weeknight suppers or a packed Saturday cookout, then propose fixtures and spots and size the circuit to suit. Where an association wants every unit to match, we work straight from its guidelines. Count on a single day for most patio installs.',
+        body: 'Brightness should follow the chores. On a deck in Crestview Hills, that puts a focused light on the grill, a lower line of light along the rail where the chairs go and steady step lights on the run to the yard. We ask whether the deck sees quiet weeknight suppers or a packed Saturday cookout, then propose fixtures and spots and size the circuit to suit. Where an association wants every unit to match, we work straight from its guidelines. However the deck gets used, count on a single day for most patio installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Crestview Hills',
-        body: 'When the lone outdoor receptacle is on the wrong side of the house, a dedicated circuit gets run to the deck, normally through the rim joist or a soffit. That same circuit carries any switch you want inside. GFCI protects it, and each splice is sealed in a weatherproof box, since January lows near 23°F crack tape and work loose sloppy joints. We handle the permit where one is needed and walk you through the cost first.',
+        body: 'When the lone outdoor receptacle is on the wrong side of the house, a dedicated circuit gets run to the deck, normally through the rim joist or a soffit, and that same circuit carries any switch you want inside. GFCI protects it, and each splice is sealed in a weatherproof box, since January lows near 23°F crack tape and work sloppy joints loose. We handle the permit where one is needed and walk you through the cost first.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Crestview Hills Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'What makes wired deck lights safe in wet weather?',
-        a: 'GFCI protection on every circuit cuts power as soon as moisture starts a leakage path. Each fixture carries the listing for its spot, wet in the open and damp under a roof. Connections live in weatherproof boxes, never taped, and bulb strands hang from a cable that takes the strain.',
+        a: 'A few layers keep wired deck lights safe when the weather turns wet. GFCI protection on every circuit cuts power as soon as moisture starts a leakage path, and each fixture carries the listing for its spot, wet in the open and damp under a roof. Connections live in weatherproof boxes, never taped, and bulb strands hang from a cable that takes the strain so the wiring itself carries no weight.',
       },
     ],
   },

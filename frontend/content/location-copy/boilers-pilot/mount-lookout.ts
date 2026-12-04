@@ -10,7 +10,7 @@ export const mountLookout: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our Mount Lookout basement took water in the July 2026 storms. Should we have the boiler checked?',
-      a: 'Yes, if water touched the burner, gas valve, controls or wiring. Fox19 named Mount Lookout among the East Side areas hit hardest. Don’t restart a boiler that sat in water; we inspect it and replace soaked controls before it runs again.',
+      a: 'Yes, if water touched the burner, gas valve, controls or wiring. Fox19 named Mount Lookout among the East Side areas hit hardest, so plenty of boilers here sat in water. Don’t restart one that did; we inspect it and replace soaked controls before it runs again.',
     },
     {
       q: 'Can you keep our original radiators when replacing the boiler?',
@@ -18,7 +18,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Mount Lookout. Who fixes the boiler?',
-      a: 'Your landlord, if the lease puts heat in their hands. Cincinnati’s rule says landlord-controlled heat must hold 70F indoors once it has stayed below 60F outside for 24 hours. Send the request in writing so there is a record. We fix boilers, not leases.',
+      a: 'Your landlord does, if the lease puts heat in their hands. Cincinnati’s rule says landlord-controlled heat must hold 70F indoors once it has stayed below 60F outside for 24 hours, so a boiler that falls short is theirs to fix. Send the request in writing so there is a record. We fix boilers, not leases.',
     },
   ],
   overrides: {
@@ -37,12 +37,12 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Mount Lookout?',
-        body: 'The boiler label, not the house, shows what you are working with. A 1938 Mount Lookout house might have a fairly new boiler, and a failed circulator, zone valve, igniter or expansion tank on it is repaired. Replacement gets priced beside the repair when the heat exchanger or a section leaks, when flooding reached the controls, or when it needs fixing every winter. Financing is available. Annual service, about 60 to 90 minutes before cold weather, covers pressure, the expansion tank, safety controls, burner and venting, leak checks and bleeding the radiators.',
+        body: 'The boiler label, not the house, shows what you are working with. A 1938 Mount Lookout house might have a fairly new boiler, and a failed circulator, zone valve, igniter or expansion tank on it is repaired. Replacement gets priced beside the repair when the heat exchanger or a section leaks, when flooding reached the controls, or when it needs fixing every winter, and financing is available if you go that way. Whichever boiler you end up running, annual service, about 60 to 90 minutes before cold weather, covers pressure, the expansion tank, safety controls, burner and venting, leak checks and bleeding the radiators.',
       },
     ],
     whyTitle: 'Why Mount Lookout Homeowners Call Us',
     whyParagraph:
-      'Three in four Mount Lookout homes are owner-occupied, and owners tend to keep their radiators. Our technicians are licensed and insured, pass background checks and drug tests, and quote a flat price before work.',
+      'Three in four Mount Lookout homes are owner-occupied, and owners tend to keep their radiators, which means the boiler feeding them is worked on by people they let into the house year after year. Our technicians are licensed and insured, pass background checks and drug tests, and quote a flat price before work.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Mount Lookout?',

@@ -27,11 +27,11 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in South Cumminsville',
-        body: 'Most garages we wire around Dreman Avenue and Beekman Street end up with LED shop-style strips, plus a panel or utility fixture wherever a bench or storage rack stands. These shine brightly yet draw far less power than incandescent globes, stay cool, and outlive older bulbs by a wide margin, so nobody climbs up each winter to swap one. NOAA records roughly 100 nights yearly at or under freezing at CVG, which explains why freestanding garages need fixtures certified for cold starts. About 4000K delivers clear, steady white. We study your routine, the layout and current wiring, then place, mount and test everything to code.',
+        body: 'Most garages we wire around Dreman Avenue and Beekman Street end up with LED shop-style strips, plus a panel or utility fixture wherever a bench or storage rack stands. These shine brightly yet draw far less power than incandescent globes, stay cool, and outlive older bulbs by a wide margin, so nobody climbs up each winter to swap one. NOAA records roughly 100 nights yearly at or under freezing at CVG, which explains why freestanding garages need fixtures certified for cold starts. For color, about 4000K delivers a clear, steady white over the bench. We study your routine, the layout and current wiring, then place, mount and test everything to code.',
       },
       {
         title: 'Garage Lighting Layouts in South Cumminsville',
-        body: 'Trading one dim bulb for one bright bulb keeps every shadow exactly where it was, so we scatter fixtures across the ceiling instead. Inside a freestanding garage holding storage and a bench, that means light above the shelves, the work surface and the entry door. Inside a newer attached bay, it means coverage over the parked car plus the wall where bikes, ladders and tools hang. Lit floors and doorways mean fewer stumbles over cords or boxes. Plan on a few hours for most jobs, depending on fixtures and wiring.',
+        body: 'Trading one dim bulb for one bright bulb keeps every shadow exactly where it was, so we scatter fixtures across the ceiling instead. Inside a freestanding garage holding storage and a bench, that means light above the shelves, the work surface and the entry door. Inside a newer attached bay, it means coverage over the parked car plus the wall where bikes, ladders and tools hang. Once the floor and doorways are lit, cords and boxes stop catching feet in the dark. Most garages in South Cumminsville take a few hours, with the exact time depending on how many fixtures go up and what the wiring needs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in South Cumminsville',
@@ -48,11 +48,11 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'How long will a garage lighting job last in South Cumminsville?',
-        a: 'Usually a few hours. A newer attached bay with an open attic above moves quickly. A freestanding garage needing a new feed or dedicated circuit from the house runs longer, and we say which applies before starting.',
+        a: 'Usually a few hours. A newer attached bay with an open attic above moves quickly, because the cable can travel overhead to each fixture. A freestanding garage that needs a new feed or a dedicated circuit from the house runs longer, and we tell you which of the two applies before starting.',
       },
       {
         q: 'Which garage fixtures handle winter best in South Cumminsville?',
-        a: 'LED shop-style strips in neutral white, certified for cold starts, so they light on freezing mornings and show the bench clearly. Integrated LED units contain no bulb; once one finally quits, you replace that fixture. Wipe lenses occasionally to keep dust off.',
+        a: 'LED shop-style strips in neutral white, certified for cold starts, handle it best, because they light on freezing mornings and show the bench clearly. Integrated LED units contain no bulb, so once one finally quits, you replace that fixture. Beyond that, the only upkeep is wiping the lenses occasionally to keep dust off.',
       },
     ],
   },

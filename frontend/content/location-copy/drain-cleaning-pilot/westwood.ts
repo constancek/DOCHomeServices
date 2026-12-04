@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'Westwood is the biggest neighborhood inside Cincinnati, and its drain calls come from two very different places. More than four in ten homes are apartments in buildings of five or more units, stacked over one another on a single riser, and roughly two households in three rent. On the side streets sit houses mostly put up from the 1940s to the 1970s, their laterals threaded between yard trees that are decades old. Landlords and owners sign off on our price before any cable turns, and tenants go through management.',
   emergencyParagraph:
-    'If sewage is rising out of a basement drain or a first-floor tub, keep toddlers and anyone whose immune defenses are low away from it. Drywall drinks it up while it waits. Nobody upstairs should flush or shower. Report it to MSD inside 48 hours. Our crews usually clear it before the day ends, Saturdays and Sundays too.',
+    'If sewage is rising out of a basement drain or a first-floor tub, keep toddlers and anyone whose immune defenses are low away from it, and remember that drywall drinks it up while it waits. Nobody upstairs should flush or shower, because that water only adds to the backup. Report it to MSD inside 48 hours. Our crews usually clear it before the day ends, Saturdays and Sundays too.',
   commonIntro:
     'Westwood has big apartment blocks and quieter streets of mid-century houses, and the two clog in their own ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Westwood',
-        body: 'Apartment kitchens send congealed fat, rice, coffee grounds and disposal pulp down a riser that several families share, so one careless cook can slow the whole column. Bathtubs collect long hair bound up in soap film. Lifting the strainer to pull that mat out, then a few firm plunges, is worth doing first. Toilets on the bottom floor tend to complain next. Out on the side streets, the detached houses have their own trouble in the buried sewer main, and when the washer, a toilet and the basement drain all back up at once, that line is the culprit.',
+        body: 'Apartment kitchens send congealed fat, rice, coffee grounds and disposal pulp down a riser that several families share, so one careless cook can slow the whole column. Bathtubs collect long hair bound up in soap film, and lifting the strainer to pull that mat out, then giving a few firm plunges, is worth doing before you call. When the shared riser slows, toilets on the bottom floor tend to complain next. Out on the side streets, the detached houses have their own trouble in the buried sewer main, and when the washer, a toilet and the basement drain all back up at once, that line is the culprit.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Westwood',
@@ -46,7 +46,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will I pay to have a drain cleared in Westwood?',
-        a: 'Three things move the number. They are the fixture involved, how far down the pipe the blockage sits, and which tool opens it, whether a snake, jetting or a camera look. One tub sits at the low end and a building main at the top. You see one fixed price before work, and qualifying homeowners may finance.',
+        a: 'The number moves with three things, which are the fixture involved, how far down the pipe the blockage sits, and which tool opens it, whether a snake, jetting or a camera look. One tub sits at the low end and a building main at the top. You see one fixed price before work, and qualifying homeowners may finance.',
       },
       {
         q: 'How regularly should a building or house in Westwood have its drains cleaned?',

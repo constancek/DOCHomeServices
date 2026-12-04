@@ -31,11 +31,11 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Evendale',
-        body: 'Steep, high gables are exactly where ladder work in the cold turns dangerous, which is why our crew takes it on and your family doesn’t. We begin with a consultation and estimate, finalize the design together and then install, and most homes are a single day, beds and trees included. Every fastening is made to stay put through winter storms. The National Weather Service gives October 25 as the usual first freeze, and once ice settles on the roof the climbing stops. The calendar fills from November, so reach out early.',
+        body: 'Steep, high gables are exactly where ladder work in the cold turns dangerous, which is why our crew takes it on and your family doesn’t. We begin with a consultation and estimate, finalize the design together and then install, and most homes are a single day, beds and trees included. Every fastening is made to stay put through winter storms. Timing matters as much as hardware: the National Weather Service gives October 25 as the usual first freeze, and once ice settles on the roof the climbing stops. With a window that short, the calendar fills from November, so reach out early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Evendale',
-        body: 'Roofline, trees, beds and a staked drive together can demand more than one exterior circuit should give, so we spread them across several and protect each outdoor run with GFCI. Connections are weather-rated for the roughly 100 nights a year that NOAA records at or below freezing. In-season repairs are ours to handle, and removal is booked in the same conversation as the install.',
+        body: 'Roofline, trees, beds and a staked drive together can demand more than one exterior circuit should give, so we spread them across several and protect each outdoor run with GFCI, and the connections are weather-rated for the roughly 100 nights a year that NOAA records at or below freezing. If something fails in season, repairs are ours to handle, and removal is booked in the same conversation as the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const evendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of holiday lights for a house in Evendale?',
-        a: 'The size of the home, the scope of the design and the materials it calls for. High gables, wrapped trees and a long staked drive each add to the work. After walking the grounds we give you one flat price, and nothing goes up until you approve it.',
+        a: 'The price comes from the size of the home, the scope of the design and the materials it calls for, with high gables, wrapped trees and a long staked drive each adding to the work. After walking the grounds we give you one flat price, and nothing goes up until you approve it.',
       },
       {
         q: 'When should I schedule holiday lights in Evendale, and how much time does it take?',

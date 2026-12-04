@@ -31,16 +31,16 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It’s worth paying for when somebody wheezes or sneezes through the night, a cat or dog lives in the unit, cooking odors outlast the meal, or winter air leaves lips cracked and carpets crackling. It’s not worth it when the filter is coated grey; change that and watch for a week. An office or nursery that feels close could make do with a portable cleaner. Mold from a dripping supply line or roof leak means repairing the water source first. Gas odors and carbon monoxide alarms are emergencies, plain and simple. Residents help most by replacing filters, running exhaust fans and keeping returns uncovered.',
+        body: 'It’s worth paying for when somebody wheezes or sneezes through the night, a cat or dog lives in the unit, cooking odors outlast the meal, or winter air leaves lips cracked and carpets crackling. It’s not worth it when the filter is coated gray; change that and watch for a week. An office or nursery that feels close could make do with a portable cleaner, and mold from a dripping supply line or roof leak means repairing the water source first. Gas odors and carbon monoxide alarms are emergencies, plain and simple. Between visits, residents help most by replacing filters, running exhaust fans and keeping returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Crescent Springs',
-        body: 'Kentucky summers press damp air into sealed units, and electric heat bakes the moisture out by midwinter. Hooked into the ductwork, a dehumidifier handles the muggy season. Mounted at the air handler, a humidifier handles the dry one. Whole-home purifiers and media filters serve every room on the system, removing mold spores and airborne germs in close quarters where neighbors share walls.',
+        body: 'Kentucky summers press damp air into sealed units, and electric heat bakes the moisture out by midwinter, so in Crescent Springs, a unit swings between the two. Hooked into the ductwork, a dehumidifier handles the muggy season, and mounted at the air handler, a humidifier handles the dry one. Whole-home purifiers and media filters serve every room on the system, removing mold spores and airborne germs in close quarters where neighbors share walls.',
       },
     ],
     whyTitle: 'Why Residents and Property Managers in Crescent Springs Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Condos, apartment complexes and heat pump systems make up much of our air quality work in Crescent Springs. Licensed, insured technicians, a background check and drug test for every employee, and quotes approved upfront.',
+      'Condos, apartment complexes and heat pump systems make up much of our air quality work in Crescent Springs. The technicians doing it are licensed and insured, every employee passes a background check and drug test, and you approve the quote upfront.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for air quality work in Crescent Springs?',

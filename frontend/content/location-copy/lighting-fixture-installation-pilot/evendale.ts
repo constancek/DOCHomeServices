@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Most of what we do for lighting in Evendale is upgrading, be it a grander chandelier hoisted into a two-story foyer or three pendants strung over a kitchen island. The capacity of the ceiling box, a ground conductor and whether cable already runs to the spot decide each job. Every one of the 1,006 homes here is a single-family house, and with a Census median of 1982, grounded wiring and decent boxes are the norm. Foyers need staging. We open the box and quote before any old fixture comes down.',
+    'Most of our lighting work in Evendale is upgrading, whether that means hoisting a grander chandelier into a two-story foyer or stringing three pendants over a kitchen island. Each job comes down to the capacity of the ceiling box, a ground conductor and whether cable already runs to the spot, and here those usually work in our favor. Every one of the 1,006 homes is a single-family house, and with a Census median of 1982, grounded wiring and decent boxes are the norm. Two-story foyers do need staging to reach the ceiling. In every case we open the box and quote before any old fixture comes down.',
   commonIntro:
     'Across the village, from Reading Road to the streets near Gorman Heritage Farm, four lighting jobs lead the list.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Evendale',
-        body: 'Fixtures sold today mostly take LED bulbs, which keep big rooms bright and even on less electricity, give off little heat and spare you climbing to a foyer ceiling to change bulbs. Large kitchens look best with overhead light plus pendants over the island. Centre the dining fixture on the table, layer a family room with ceiling and accent light, and light tall entries and long halls so nothing falls into shadow.',
+        body: 'Fixtures sold today mostly take LED bulbs, which keep big rooms bright and even on less electricity, give off little heat and spare you climbing to a foyer ceiling to change bulbs. Placement matters as much as the bulb. Large kitchens look best with overhead light plus pendants over the island, the dining fixture belongs centered on the table, a family room works best layered with ceiling and accent light, and tall entries and long halls need enough light that nothing falls into shadow.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Light Fixtures',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Walnut Hills was annexed in 1869, and Census figures show nearly half its housing standing since 1939 or before. Pipe that old is usually clay or cast iron, with joints roots have had generations to pry at, and it often drains through a basement floor drain sitting below everything else. Most homes here are apartments, so a single blockage can reach several households. Tenants should alert their manager. Owners see the camera video and a fixed written price before anything is cut.',
+    'Walnut Hills was annexed in 1869, and Census figures show nearly half its housing standing since 1939 or before. Pipe that old is usually clay or cast iron, with joints roots have had generations to pry at, and it often drains through a basement floor drain sitting below everything else. Most homes here are apartments, so a single blockage can reach several households, and tenants should alert their manager when a drain backs up. Owners see the camera video and a fixed written price before anything is cut.',
   emergencyParagraph:
-    'Sewage spreading across a basement in Walnut Hills is a health hazard, so keep children and animals away. Hold every flush and tap, and ask the apartments upstairs to do likewise. Close the main valve if you can reach it dry. MSD expects city backups reported within 48 hours. Most calls get a plumber that same day.',
+    'Sewage spreading across a basement in Walnut Hills is a health hazard, so keep children and animals away from it. Hold every flush and tap, and ask the apartments upstairs to do likewise, since their drains empty through the same line. Close the main valve if you can reach it dry. If the backup came from the city sewer, MSD expects it reported within 48 hours. Most calls get a plumber that same day.',
   commonIntro:
     'In buildings this old, a failing sewer usually shows up in two or three spots at once.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Walnut Hills',
-        body: 'A snake drills a tunnel through roots and leaves them anchored in the joint, where they fill back in and the line chokes again on about the same timetable. Building owners in Walnut Hills who have paid for snaking the same line more than once have been paying without a diagnosis. Lower a camera in and the cause is on screen.',
+        body: 'A snake drills a tunnel through roots and leaves them anchored in the joint, where they fill back in and the line chokes again on about the same timetable. Building owners in Walnut Hills who have paid for snaking the same line more than once have been paying without a diagnosis. A camera lowered into that line puts the cause on screen, so the fix can aim at what is actually choking it.',
       },
     ],
     whyTitle: 'Why Building Owners in Walnut Hills Choose Us for Sewer Backup Repair',

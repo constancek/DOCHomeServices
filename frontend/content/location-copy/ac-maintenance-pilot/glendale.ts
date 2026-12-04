@@ -27,15 +27,15 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Glendale',
-        body: 'Filters get swapped when dirty, plant growth is cleared from the condenser, and its coil is washed. Up in the attic, we examine the evaporator coil, blow out the condensate line and check the pan, because in a house this old a slow drain can soak plaster below. Gauges measure refrigerant pressure, and a low reading means a leak, priced as its own repair. Capacitor, contactor and wiring are tested, blower airflow confirmed, thermostat response checked, and a full cooling cycle run. Every repair waits for your yes.',
+        body: 'Filters get swapped when dirty, plant growth is cleared from the condenser, and its coil is washed so it can shed heat. Up in the attic, we examine the evaporator coil, blow out the condensate line and check the pan, because in a house this old a slow drain can soak plaster below. Next, gauges measure refrigerant pressure, and a low reading means a leak, which is priced as its own repair. After that the capacitor, contactor and wiring are tested, blower airflow confirmed and thermostat response checked, and a full cooling cycle shows how everything runs together. Every repair waits for your yes.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking pays off for a system nobody has records on, a house you’ve recently bought, a drain starting to back up, or a fresh buzz from that outdoor cabinet. Another reason is one floor running noticeably warmer than it used to. It doesn’t pay on equipment tuned within the past year that runs normally. When cooling stops entirely or lines ice up, book AC Repair. If we’ve said a new system is due, steer that money toward AC Installation & Replacement. Annual service is the usual advice.',
+        body: 'Booking pays off for a system nobody has records on, a house you’ve recently bought, a drain starting to back up, or a fresh buzz from that outdoor cabinet, and the same goes for one floor running noticeably warmer than it used to. It doesn’t pay on equipment tuned within the past year that runs normally. Maintenance also isn’t the right booking for every problem: when cooling stops entirely or lines ice up, book AC Repair, and if we’ve said a new system is due, steer that money toward AC Installation & Replacement instead. For everything else, annual service is the usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Glendale',
-        body: 'Gas heats most houses in Glendale, so the usual pairing is a gas furnace with central air, and cooling needs one spring visit. Heat pumps are less common here; where one exists, it works both seasons, so it gets spring and autumn visits, with the reversing valve and defrost controls checked. Ductless mini-splits, sometimes chosen where ducts won’t fit, get their heads and filters cleaned.',
+        body: 'Gas heats most houses in Glendale, so the usual pairing is a gas furnace with central air, and that cooling side needs one spring visit. Heat pumps are less common here, but where one exists it works both seasons, so it gets spring and fall visits, with the reversing valve and defrost controls checked. Ductless mini-splits, sometimes chosen where ducts won’t fit, get their heads and filters cleaned.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Book AC Maintenance With Us',
@@ -44,7 +44,7 @@ export const glendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in Glendale?',
-        a: 'A flat rate, given before we begin. Equipment type and access set it, and a hot attic in an older house adds time. Anything needing repair gets its own price, and nothing proceeds without your yes. We’ll also say if a visit isn’t worth booking.',
+        a: 'It’s a flat rate, given before we begin. Equipment type and access set the figure, and a hot attic in an older house adds time, which the price reflects. If the tune-up turns up anything needing repair, that gets its own price, and nothing proceeds without your yes. We’ll also say if a visit isn’t worth booking.',
       },
       {
         q: 'How often should I have my AC maintained?',

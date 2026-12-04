@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Homes in Taylor Mill were built in two waves, Census figures show, with about three in ten from 1940 to 1959 and nearly four in ten from 1980 to 1999. The postwar houses may still have a small first panel that never caught up with central air and an electric range. Newer houses need room for an EV charger, a hot tub or a heat pump. We test the breakers, the wires feeding them and the meter base, then fix a price or point you to a repair.',
   emergencyParagraph:
-    'Sparks or soot at the panel, a hot or humming cover, a scorched smell, or a breaker that jumps off after a reset should get a call to us. Flip a breaker only with dry hands, and never touch a wet or hot box. Smoke sends everyone outside to call 911. Most calls are seen same day, weekends too.',
+    'Sparks or soot at the panel, a hot or humming cover, a scorched smell, or a breaker that jumps off after a reset should get a call to us. Until we arrive, flip a breaker only with dry hands, and never touch a wet or hot box. If there is smoke, everyone goes outside and calls 911. Most calls are seen the same day, weekends too.',
   commonIntro:
     'On both sides of Taylor Mill Road, in postwar houses and newer ones alike, these are the panel problems that come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Taylor Mill',
-        body: 'More room is the gain, and it shows up differently by age. Postwar houses in Taylor Mill get central air, an electric range and a dryer on separate breakers, while the 1980s and 1990s homes get space for a charger, a spa or a heat pump. Either way, two big loads starting together stop knocking each other out. Every breaker is labeled. Any leftover fuses are gone. At sale time, the buyer’s home inspector pulls the cover, and a new panel with spare spaces is an easy line to sign off.',
+        body: 'More room is the gain, and it shows up differently by age. Postwar houses in Taylor Mill get central air, an electric range and a dryer on separate breakers, while the 1980s and 1990s homes get space for a charger, a spa or a heat pump. Either way, two big loads starting together stop knocking each other out. The new panel is tidier too: every breaker is labeled, and any leftover fuses are gone. That pays off at sale time, when the buyer’s home inspector pulls the cover and finds a new panel with spare spaces, an easy line to sign off.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Taylor Mill',
@@ -37,7 +37,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Taylor Mill',
-        body: 'Capacity gets set by what the house pulls today and what’s on your list, a heat pump replacing oil heat, say, or a charger, rather than by whatever hung on the wall before. A worn meter socket or a tired line from the pole widens the job, and the quote names it. The electric utility controls the meter and that line, so its crew de-energizes the house for the swap. The permit and final inspection go through our office.',
+        body: 'Capacity gets set by what the house pulls today and what’s on your list, a heat pump replacing oil heat, say, or a charger, rather than by whatever hung on the wall before. A worn meter socket or a tired line from the pole widens the job, and the quote names it. Because the electric utility controls the meter and that line, its crew de-energizes the house for the swap, while the permit and final inspection go through our office.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Electrical Panel Replacement',

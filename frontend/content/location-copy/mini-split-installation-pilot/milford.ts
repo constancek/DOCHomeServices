@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Milford’s housing mostly predates 1980, 69.7% by Census figures, and 19.6% goes back before 1940. The oldest houses around Main Street were built with no ducts at all and are the clearest fit for ductless. Houses from the 1950s through the 1970s often carry small ducts that never cooled an upstairs well. About half the city’s households rent, so in apartments the owner makes the call. You get a fixed price before work, and we’ll say so when ductless isn’t the right answer.',
+    'Milford’s housing mostly predates 1980, 69.7% by Census figures, and 19.6% goes back before 1940. The oldest houses around Main Street were built with no ducts at all and are the clearest fit for ductless. Houses from the 1950s through the 1970s often carry small ducts that never cooled an upstairs well, which brings their owners to the same question. About half the city’s households rent, so in apartments the owner makes the call. You get a fixed price before work, and we’ll say so when ductless isn’t the right answer.',
   commonIntro:
     'From the old houses off Main Street to the larger apartment buildings across Milford, these tend to start a ductless quote:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'Can a mini-split be installed in one day in Milford?',
-        a: 'A single-zone job usually can. Multi-zone takes longer, and an older house near downtown can add time when lines need a careful path around plaster and old framing. The schedule comes in writing with the quote, so you know what to expect.',
+        a: 'A single-zone job usually can be finished in one day. Multi-zone takes longer because each indoor head needs its own line run, and an older house near downtown can add time when those lines need a careful path around plaster and old framing. We put the schedule in writing with the quote, so you know how many days to plan around before we start.',
       },
       {
         q: 'Will a mini-split also heat my home in Milford?',

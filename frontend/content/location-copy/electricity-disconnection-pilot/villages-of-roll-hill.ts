@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'Residents of the Villages of Roll Hill who come home to a door hanger or a dead panel should let management know in writing, since the property owner books the repair. Power only comes back once a licensed electrician has fixed the owner’s equipment and, usually, an inspector has approved it. The complex began in the 1960s as Fay Apartments, was rebuilt between 2010 and 2012 and is almost entirely rented garden apartments and townhomes on President Drive. Management gets our written price after diagnosis.',
+    'Residents of the Villages of Roll Hill who come home to a door hanger or a dead panel should let management know in writing, since the property owner books the repair. The complex began in the 1960s as Fay Apartments, was rebuilt between 2010 and 2012 and is almost entirely rented garden apartments and townhomes on President Drive. Power only comes back once a licensed electrician has fixed the owner’s equipment and, usually, an inspector has approved it. Management gets our written price after diagnosis.',
   emergencyParagraph:
-    'An apartment with no service has no heat or air conditioning, and a building sump pump stops too, so delay costs everyone. Keep children back from any meter bank pulling off a wall. A wire on the ground means 911 and Duke Energy Ohio first. Most calls like this get an electrician that same day, weekends too.',
+    'An apartment with no service has no heat or air conditioning, and a building sump pump stops too, so delay costs everyone. Keep children back from any meter bank pulling off a wall, and if a wire is on the ground, call 911 and Duke Energy Ohio before anyone else. Most calls like this get an electrician that same day, weekends too.',
   commonIntro:
     'Across the garden apartments and townhome rows in the Villages of Roll Hill, a cut service usually traces to one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in the Villages of Roll Hill',
-        body: 'Ownership changes hands at the meter. The power company keeps its wire and the meter, but the housing the meter sits in belongs to the property owner, which surprises most people, along with the riser, weatherhead, cable and panels. A red tag on that gear means it must stay dead until the reason for it, perhaps absent grounding or a dangerous panel, is gone. Sweeping up damage changes nothing. Removal follows a licensed electrician’s repair and an inspector’s approval. Residents should hand any tag or hanger to management, because it spells out the reason. Ohio law makes meter tampering a crime, so a locked or pulled meter stays alone.',
+        body: 'Ownership changes hands at the meter. The power company keeps its wire and the meter, but the housing the meter sits in belongs to the property owner, which surprises most people, along with the riser, weatherhead, cable and panels. A red tag on that gear means it must stay dead until the reason for it, perhaps absent grounding or a dangerous panel, is gone, and sweeping up the visible damage changes nothing. Removal follows a licensed electrician’s repair and an inspector’s approval. Residents should hand any tag or hanger to management, because it spells out the reason. Ohio law makes meter tampering a crime, so a locked or pulled meter stays alone.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in the Villages of Roll Hill',
-        body: 'Apartments in the Villages of Roll Hill that stood empty between households get tested before anyone switches them on. A brief inspection often clears the unit. Now and then it calls for a new panel, and management learns that after we look, never halfway in. A straight refit and a properly sized service carry the same labour, permit and inspection, so the owner receives both prices at once.',
+        body: 'Apartments in the Villages of Roll Hill that stood empty between households get tested before anyone switches them on. A brief inspection often clears the unit, though now and then it calls for a new panel, and management learns that after we look, never halfway in. A straight refit and a properly sized service carry the same labor, permit and inspection, so the owner receives both prices at once.',
       },
     ],
     whyTitle: 'Why Residents and Property Managers in the Villages of Roll Hill Choose Us for Disconnection Repair',

@@ -8,7 +8,7 @@ export const mountLookout: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our condenser sat in water during the summer flooding in Mount Lookout. Should we switch it on?',
-      a: 'Leave it switched off until a technician has gone through it. Fox19 named Mount Lookout with Hyde Park and Oakley as the East Side areas worst hit in July 2026. Floodwater can get into the outdoor unit’s wiring and controls, so we open it up and test everything first.',
+      a: 'Leave it switched off until a technician has gone through it, because floodwater can get into the outdoor unit’s wiring and controls. Fox19 named Mount Lookout with Hyde Park and Oakley as the East Side areas worst hit in July 2026, and after water like that we open the unit up and test everything before it runs again.',
     },
     {
       q: 'Can an attic air handler in an older house in Mount Lookout be serviced from inside?',
@@ -31,7 +31,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it for an AC nobody can vouch for, a house new to you, a pan that spilled last summer, a sound that’s new this year, floors that never match, or a condenser that stood in floodwater. Skip it if a technician serviced the AC within the past year and it behaves. Warm air or frozen lines are AC Repair territory. Where we’ve already said the system is done, the money goes further toward AC Installation & Replacement. Window units aren’t something we service. Annual service is our usual advice.',
+        body: 'Book it for an AC nobody can vouch for, a house new to you, a pan that spilled last summer, a sound that’s new this year, floors that never match, or a condenser that stood in floodwater. Skip it if a technician serviced the AC within the past year and it behaves. A tune-up also isn’t the answer to every problem: warm air or frozen lines are AC Repair territory, and where we’ve already said the system is done, the money goes further toward AC Installation & Replacement. Window units aren’t something we service. For a central system that’s working, annual service is our usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Lookout',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the price of AC maintenance in Mount Lookout?',
-        a: 'A single flat rate, given before we touch anything. It reflects which system you have and the effort of reaching the attic or cellar unit and a condenser between houses. A problem we uncover is quoted on its own, and it only gets fixed if you agree.',
+        a: 'AC maintenance in Mount Lookout is a single flat rate, given before we touch anything. That rate reflects which system you have and the effort of reaching the unit in the attic or cellar and a condenser squeezed between houses. If the visit uncovers a problem, we quote it on its own, and it only gets fixed if you agree.',
       },
       {
         q: 'How often should I have my air conditioning serviced?',

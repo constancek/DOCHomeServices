@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Housing in Southgate is split almost evenly between standalone houses and multi-unit buildings, which decides most charger jobs. Census figures put a little under half the homes as detached, and about four in ten rent. A detached house where the car parks off the road is straightforward. A condo or apartment needs the association’s or owner’s sign-off. Some houses predate 1940 and may carry a modest original service. We read the panel and run the load numbers, tell you if the factory cord suffices, and lock in pricing early.',
+    'Housing in Southgate is split almost evenly between standalone houses and multi-unit buildings, which decides most charger jobs. Census figures put a little under half the homes as detached, and about four in ten rent. A detached house where the car parks off the road is straightforward, while a condo or apartment needs the association’s or owner’s sign-off before work starts. Some houses predate 1940 and may carry a modest original service, which limits what the panel can spare. We read the panel and run the load numbers, tell you if the factory cord suffices, and lock in pricing early.',
   commonIntro:
     'From single houses to units in larger buildings, these are the charger requests we get most in Southgate.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Southgate',
-        body: 'A house from the 1930s and a 1990s condo can come out very differently. The panel’s real headroom comes out of the load calculation, not the build year. If there’s room, the car gets a circuit to itself. If there isn’t, we put a load-management option next to a panel or service upgrade, and you decide which suits you. Either way, we pull the permit and line up the inspection.',
+        body: 'A house from the 1930s and a 1990s condo can come out very differently, because the panel’s real headroom comes out of the load calculation, not the build year. If there’s room, the car gets a circuit to itself. If there isn’t, we put a load-management option next to a panel or service upgrade, and you decide which suits you. Either way, we pull the permit and line up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for EV Charger Installation',
@@ -48,11 +48,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'How many hours does an EV charger install take in Southgate?',
-        a: 'Most take several hours. If the panel needs upgrading, it runs longer. A long run inside a multi-unit building can add time as well. You get the timeline ahead of time, including any period without power, so an owner or tenant can plan around it.',
+        a: 'Most take several hours. If the panel needs upgrading, it runs longer, and a long cable run inside a multi-unit building can add time as well. You get the timeline ahead of time, including any period without power, so an owner or tenant can plan the day around it.',
       },
       {
         q: 'Should I try to wire an EV charger myself in Southgate?',
-        a: 'Please don’t. Choosing breaker and wire for the specific unit, proving through a load calculation that the panel copes, and getting a permit closed out with an inspection are licensed-electrician duties. In a building shared with neighbours, a wiring mistake doesn’t stay your problem alone.',
+        a: 'Please don’t. Choosing the breaker and wire for the specific unit, proving through a load calculation that the panel copes, and getting a permit closed out with an inspection are licensed-electrician duties. In a building shared with neighbors, a wiring mistake doesn’t stay your problem alone.',
       },
     ],
   },

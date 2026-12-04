@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Roughly two of every three homes in Carthage, Census figures show, went up before 1940. Most are single houses on the streets off Vine Street, with doubles and small apartment buildings scattered among them. In bathrooms that old, the fan arrived later, if at all. When we chase those ducts, they tend to stop in the attic or a wall cavity, and some newer replacements are simply too small for the room. We trace the airflow and price the repair before any plaster comes down.',
+    'Roughly two of every three homes in Carthage, Census figures show, went up before 1940. Most are single houses on the streets off Vine Street, with doubles and small apartment buildings scattered among them. In bathrooms that old, the fan arrived later, if at all, which is why the venting behind it is so often unfinished. When we chase those ducts, they tend to stop in the attic or a wall cavity, and some newer replacements are simply too small for the room. We trace the airflow and price the repair before any plaster comes down.',
   commonIntro:
     'Along the side streets off Vine Street in Carthage, the same four problems keep coming up:',
   localFaqs: [
@@ -31,20 +31,20 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Carthage',
-        body: 'Ending a duct in the attic or inside a wall just parks the moisture out of view. Insulation goes damp, the framing drinks it in and mold takes root. In the older houses around Carthage, fans were usually tacked on long after the bathroom, often with a stub of duct to nowhere. A top-floor bathroom gets its duct carried to a roof cap. A first-floor bathroom in a two-story house is routed between the joists to an outside wall. We seal each joint and confirm the cap shuts.',
+        body: 'Ending a duct in the attic or inside a wall just parks the moisture out of view, where insulation goes damp, the framing drinks it in and mold takes root. In the older houses around Carthage, fans were usually tacked on long after the bathroom, often with a stub of duct to nowhere, so the run matters as much as the fan. Where it goes depends on the floor. A top-floor bathroom gets its duct carried to a roof cap, and a first-floor bathroom in a two-story house is routed between the joists to an outside wall. We seal each joint and confirm the cap shuts.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Carthage',
-        body: 'Every meal on the stove sends up steam and heat, plus grease that drifts and lands on the cabinets and the ceiling above them. We repair and replace kitchen exhaust fans in Carthage and vent them outdoors, so that air leaves the house instead of settling in it. Better ventilation makes cooking more comfortable and keeps the cabinets and walls cleaner between scrubbings.',
+        body: 'Every meal on the stove sends up steam and heat, plus grease that drifts and lands on the cabinets and the ceiling above them. We repair and replace kitchen exhaust fans in Carthage and vent them outdoors, so that air leaves the house instead of settling in it. With the steam and heat going out, cooking is more comfortable, and with the grease going out, the cabinets and walls stay cleaner between scrubbings.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Exhaust Fans',
     whyParagraph:
-      'Nobody mentions money until one of our licensed electricians has tested the airflow and walked the duct to its end. A fan worth saving gets saved. A new one goes in wired and vented to code, priced in advance.',
+      'Nobody mentions money until one of our licensed electricians has tested the airflow and walked the duct to its end, because that tells us whether the fan is worth saving. If it is, it gets saved; if not, a new one goes in wired and vented to code at a price set in advance.',
     sharedFaqs: [
       {
         q: 'How do you arrive at a price for a bathroom fan in Carthage?',
-        a: 'You’ll get a flat rate once the airflow is traced, and work waits for your okay. In plaster houses, reaching the wiring and the route the duct has to follow weigh most, along with the fan you pick and any exterior vent work. Homeowners who qualify can spread the cost with financing.',
+        a: 'You’ll get a flat rate once the airflow is traced, and work waits for your okay. In plaster houses, the biggest factors are reaching the wiring and the route the duct has to follow, along with the fan you pick and any exterior vent work. Homeowners who qualify can spread the cost with financing.',
       },
       {
         q: 'Can a bathroom fan be replaced in an afternoon in Carthage?',

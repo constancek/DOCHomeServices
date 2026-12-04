@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Kitchen remodels drive a lot of our lighting work in Edgewood, with a 1970s fluorescent box or smoked-glass dome giving way to pendants over a new island. Whether the ceiling box will take the new piece, whether it’s grounded, and whether cable reaches the spot set the job. The Census puts the median house here at 1976, and 3,260 of 3,458 homes are detached single-family houses, mostly with drywall and grounded wiring. We see what’s in the box and settle a figure with you before any fixture comes down.',
+    'Kitchen remodels drive a lot of our lighting work in Edgewood, with a 1970s fluorescent box or smoked-glass dome giving way to pendants over a new island. What decides the job is overhead: whether the ceiling box will take the new piece, whether it’s grounded, and whether cable reaches the spot. The odds are usually good, since the Census puts the median house here at 1976 and 3,260 of 3,458 homes are detached single-family houses, mostly with drywall and grounded wiring. Even so, we see what’s in the box and settle a figure with you before any fixture comes down.',
   commonIntro:
     'Among the 1970s houses that make up most of the city, four lighting jobs keep coming back.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const edgewood: LocationServiceCopy = {
     },
     {
       q: 'Can a family room in Edgewood that only has lamps get a ceiling light?',
-      a: 'Most of the time. Plenty of 1960s and 1970s houses lit the family room from a switched receptacle. We fish cable to a new ceiling box, wire the switch to it and patch the drywall, all priced up front.',
+      a: 'Most of the time, yes. Plenty of 1960s and 1970s houses lit the family room from a switched receptacle instead of a ceiling fixture, so there’s already a switch to work with. We fish cable to a new ceiling box, wire the switch to it and patch the drywall, all priced up front.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Edgewood',
-        body: 'Pulling a 1970s fixture gives a room a faster facelift than almost anything else. When a light just quits, test a spare bulb, the switch by the door and the breaker, and look for LED on the dimmer’s label. With the old smoked-glass dome down, we look up at the box, the cable and the bare ground wire. Houses from that decade normally have the ground, but the box can be loose on its screws or too shallow for a modern canopy. Anything short of code gets updated, the new piece goes up square and we work the switch with you there.',
+        body: 'Pulling a 1970s fixture gives a room a faster facelift than almost anything else. With the old smoked-glass dome down, we look up at the box, the cable and the bare ground wire. Houses from that decade normally have the ground, but the box can be loose on its screws or too shallow for a modern canopy. Anything short of code gets updated, the new piece goes up square and we work the switch with you there. If an existing light just quits in the meantime, test a spare bulb, the switch by the door and the breaker, and look for LED on the dimmer’s label.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Edgewood',
@@ -35,7 +35,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Edgewood',
-        body: 'Almost every fixture now on sale runs LED bulbs, which keep a room bright and even while drawing less power, staying cool and lasting for ages. After a remodel, the kitchen usually gets a general ceiling light for moving around and pendants that throw light straight onto the island. Hang the dining fixture low over the table, mix ceiling light with an accent in the family room, and space hall fixtures so no stretch to the bedrooms is dim.',
+        body: 'Almost every fixture now on sale runs LED bulbs, which keep a room bright and even while drawing less power, staying cool and lasting for ages. That freedom makes placement the real decision in Edgewood after a remodel. The kitchen usually gets a general ceiling light for moving around and pendants that throw light straight onto the island. Elsewhere, hang the dining fixture low over the table, mix ceiling light with an accent in the family room, and space hall fixtures so no stretch to the bedrooms is dim.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'How long does a light fixture installation take in Edgewood?',
-        a: 'Most jobs finish in one visit, paced by the number of fixtures and connections. A dome-for-dome swap is quick. Island pendants or a new ceiling light with its own switch take longer, because new cable has to be fished through.',
+        a: 'Most jobs finish in one visit, paced by the number of fixtures and connections. A dome-for-dome swap is quick, while island pendants or a new ceiling light with its own switch take longer, because new cable has to be fished through to reach them.',
       },
       {
         q: 'Should new light fixtures in Edgewood be LED?',

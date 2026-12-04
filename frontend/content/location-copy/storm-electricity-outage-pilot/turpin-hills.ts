@@ -14,7 +14,7 @@ export const turpinHills: LocationServiceCopy = {
     },
     {
       q: 'Does a storm repair in Turpin Hills need a permit?',
-      a: 'It does. Mast, meter base and service cable work has to be permitted and inspected before the utility reconnects. We can start emergency work ahead of the paperwork in most cases, though we still file it and get the inspection, and both are on us.',
+      a: 'It does. Mast, meter base and service cable work has to be permitted and inspected before the utility reconnects. In most cases we can start emergency work ahead of the paperwork so you aren’t left waiting on it, but we still file the permit and get the inspection, and both are on us.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Turpin Hills',
-        body: 'It’s an odd feeling to stand in a dark house in Turpin Hills and watch the neighbours’ windows glow. One unlit house on a lit road almost always means the storm hit homeowner gear, somewhere among the weatherhead, mast, service cable, meter box and panel. Your utility brings back its own lines and leaves damaged customer gear unhooked until a licensed electrician mends it and an inspector okays it. Our job is the photos, the repair, the filing with Inspection Bureau, Inc. (IBI), which inspects electrical work in unincorporated Hamilton County, and the handoff to the utility.',
+        body: 'It’s an odd feeling to stand in a dark house in Turpin Hills and watch the neighbors’ windows glow. One unlit house on a lit road almost always means the storm hit homeowner gear, somewhere among the weatherhead, mast, service cable, meter box and panel. Your utility brings back its own lines and leaves damaged customer gear unhooked until a licensed electrician mends it and an inspector okays it. That gap is where we come in: our job is the photos, the repair, the filing with Inspection Bureau, Inc. (IBI), which inspects electrical work in unincorporated Hamilton County, and the handoff to the utility.',
       },
       {
         title: 'Storm Safety Before the Repair in Turpin Hills',
-        body: 'A wire brought down in Turpin Hills should be handled as live. Herd everyone indoors, leave the fallen limb lying across it, and let 911 and the utility hear first, with electricians after them. To run a portable generator during the wait, set it out on the grass well clear of the house and feed each appliance by its own extension cord. If it’s connected to a household outlet or the panel with no transfer switch fitted, it backfeeds the neighbourhood wires and can kill a lineworker. Leave the main breaker off if it trips again. Afterwards, tell us about the meter or mast before anyone cleans up.',
+        body: 'A wire brought down in Turpin Hills should be handled as live. Herd everyone indoors, leave the fallen limb lying across it, and let 911 and the utility hear first, with electricians after them. To run a portable generator during the wait, set it out on the grass well clear of the house and feed each appliance by its own extension cord. If it’s connected to a household outlet or the panel with no transfer switch fitted, it backfeeds the neighborhood wires and can kill a lineworker. Leave the main breaker off if it trips again. Afterward, tell us about the meter or mast before anyone cleans up, so the damage is still there to see.',
       },
       {
         title: 'Surge Damage After a Storm in Turpin Hills',
@@ -50,11 +50,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer need to see after storm damage in Turpin Hills?',
-        a: 'Clear pictures of the damage taken before repair, plus an itemised invoice. Homeowner-side damage is for your own insurer to assess, not the utility. We photograph on arrival and list parts and labour separately. Financing is available for qualifying homeowners.',
+        a: 'Clear pictures of the damage taken before repair, plus an itemized invoice. Homeowner-side damage is for your own insurer to assess, not the utility, so the record has to show what broke on your side of the connection. We photograph on arrival and list parts and labor separately, which gives the adjuster both pieces. Financing is available for qualifying homeowners.',
       },
       {
         q: 'How quickly can you reach Turpin Hills after a storm?',
-        a: 'Phone while the branches are still down. Bookings for electricians and inspectors go in strict call order once a storm clears, and the early phone calls win. Most houses in the area still get a visit that day, and the repair itself seldom stretches beyond a single day.',
+        a: 'Most houses in the area still get a visit that day, and the repair itself seldom stretches beyond a single day. The order you call in matters, though: once a storm clears, bookings for electricians and inspectors go in strict call order and the early calls win, so phone while the branches are still down.',
       },
     ],
   },

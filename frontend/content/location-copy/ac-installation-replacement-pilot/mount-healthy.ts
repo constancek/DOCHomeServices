@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'In Mount Healthy, pre-war houses sit a few streets from post-war ones and apartment blocks. Census figures put 29.3% of homes at 1939 or earlier and the median at 1956, so plenty had cooling retrofitted through basements and closets, and a handful still have no ducts. Half the homes, 50.3%, are rented, which leaves the decision with the landlord. A fixed price comes before any work, and we’ll steer you to a repair if that’s all it takes.',
   emergencyParagraph:
-    'About 21 days a year top 90F, says the National Weather Service, and a shut house with a dead AC turns unsafe fast. Elderly relatives, small children and anyone ill feel it first. Burning smells and breakers that won’t hold mean switch it off. With the right unit in stock, most calls end with cooling restored that day, weekends included.',
+    'About 21 days a year top 90F, says the National Weather Service, and a shut house with a dead AC turns unsafe fast, with elderly relatives, small children and anyone ill feeling it first. If you notice a burning smell or a breaker that won’t hold, switch the system off and leave it off. With the right unit in stock, most calls end with cooling restored that day, weekends included.',
   commonIntro:
     'Across Mount Healthy, a worn-out air conditioner usually announces itself in one of these ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Mount Healthy, and When a Repair Will Do',
-        body: 'Going by the house’s age misleads in Mount Healthy, since a pre-war home can carry a recent condenser. If a newer unit just needs its starting capacitor, a new outdoor fan blade and motor, a relay, or one leaky Schrader valve, that’s a repair, and we’ll quote it and say plainly it’s the better buy. A seized compressor, a coil that won’t hold charge, failures every season, discontinued parts, or second-floor rooms that stay hot after each fix make a replacement worth pricing. Landlords sometimes move in spring so a tenant isn’t left without cooling in July. You get both figures.',
+        body: 'Going by the house’s age misleads in Mount Healthy, since a pre-war home can carry a recent condenser. If a newer unit just needs its starting capacitor, a new outdoor fan blade and motor, a relay, or one leaky Schrader valve, that’s a repair, and we’ll quote it and say plainly it’s the better buy. A seized compressor, a coil that won’t hold charge, failures every season, discontinued parts, or second-floor rooms that stay hot after each fix make a replacement worth pricing, and landlords facing that choice sometimes move in spring so a tenant isn’t left without cooling in July. Either way, you get both figures.',
       },
       {
         title: 'Choosing the Right New AC in Mount Healthy',
@@ -37,7 +37,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Mount Healthy',
-        body: 'A new AC doesn’t have to be paid for in one go. The credit decision is instant on approval, and nothing extra is charged for paying early. You okay the fixed price ahead of time, so the house doesn’t stay hot while savings build. Landlords in Mount Healthy with more than one rental needing cooling can finance every unit together and get them done in the same week.',
+        body: 'A new AC doesn’t have to be paid for in one go. Financing gives an instant credit decision on approval, and nothing extra is charged for paying early. You okay the fixed price ahead of time, so the amount is settled and the house doesn’t stay hot while savings build. Landlords in Mount Healthy with more than one rental needing cooling can finance every unit together and get them done in the same week.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for AC Installation',
@@ -50,7 +50,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Can my old AC in Mount Healthy be fixed instead of replaced?',
-        a: 'Frequently, if it’s fairly new and just one part gave out. A seized compressor, a leaking coil or a run of breakdowns usually tips it toward replacing. We price both options while we’re there, and you choose which to go with.',
+        a: 'Frequently, yes, if it’s fairly new and just one part gave out, because a single failed part on a young system is usually worth replacing on its own. A seized compressor, a leaking coil or a run of breakdowns is a different story and usually tips it toward replacing. We price both options while we’re there, and you choose which to go with.',
       },
       {
         q: 'How fast can a new AC go in at a house in Mount Healthy?',

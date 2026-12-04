@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Greendale at 1958, with more than half built before 1960. In most of them central air was bolted onto the furnace’s ductwork long after the house was finished, which is workable but often leaves second-floor bedrooms short of cold air. Most are owner-occupied. A few houses still have no ductwork, and those get new runs or ductless heads. The price is settled before work begins, and if repairing makes more sense, we’ll tell you.',
+    'Census figures put the median house in Greendale at 1958, with more than half built before 1960. In most of them central air was bolted onto the furnace’s ductwork long after the house was finished, which is workable but often leaves second-floor bedrooms short of cold air. A few houses still have no ductwork at all, and those get new runs or ductless heads. Most are owner-occupied, so the person living there usually makes the call. The price is settled before work begins, and if repairing makes more sense, we’ll tell you.',
   emergencyParagraph:
-    'Around Cincinnati, about 21 days a year hit 90F or above (National Weather Service), a real hazard for an elderly parent, a baby or anyone sick when the AC is dead. Should the breaker trip again or a burnt odor appear, keep the system shut off. Same-day swaps are typical when we stock the unit, weekends included.',
+    'Around Cincinnati, about 21 days a year hit 90F or above (National Weather Service), and on those days a dead AC is a real hazard for an elderly parent, a baby or anyone sick. If the breaker trips again or a burnt odor appears, keep the system shut off until we get there. Same-day swaps are typical when we stock the unit, weekends included.',
   commonIntro:
     'Gas-heated postwar houses in Greendale tend to show the same handful of signs before they need a new air conditioner:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greendale: LocationServiceCopy = {
     },
     {
       q: 'Where should a new condenser go on a flood-prone lot in Greendale?',
-      a: 'The city’s permit form has boxes for flood elevation and the flood map, so some lots are in a mapped flood area. Where that’s the case, the new condenser can go on a raised pad. An outdoor unit that has already been underwater should stay off until someone checks the wiring.',
+      a: 'The city’s permit form has boxes for flood elevation and the flood map, which tells you some lots are in a mapped flood area. On one of those lots, the new condenser can go on a raised pad to keep it higher off the ground. Any outdoor unit that has already been underwater should stay off until someone checks the wiring.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const greendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for AC Installation',
     whyParagraph:
-      'Gas furnaces, postwar ductwork and backyard condensers make up most of our install work in Greendale. Licensed, insured, background-checked technicians do every job, prices are flat and approved first, and the work is guaranteed.',
+      'Gas furnaces, postwar ductwork and backyard condensers make up most of our install work in Greendale, so our crews know these setups well. Every job is done by licensed, insured, background-checked technicians, the price is flat and approved first, and the work is guaranteed.',
     sharedFaqs: [
       {
         q: 'How is the cost of a new air conditioner worked out in Greendale?',

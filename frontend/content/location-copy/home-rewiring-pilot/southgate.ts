@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Southgate',
-        body: 'The meter readings decide the scope, not the build date. A few weak runs, a single room, extra kitchen circuits, or grounded receptacles replacing two-slot ones count as partial work. Should the original wire run through the entire house, or aluminum appear in most rooms, a whole-home figure sits next to the partial one. It covers new breakers, an even load across the panel, and a larger panel if there’s no space left. You make the call. Before booking, reset the breaker once and watch whether it holds. A fuse box on top of healthy wire sometimes needs only a panel swap.',
+        body: 'The meter readings decide the scope, not the build date. A few weak runs, a single room, extra kitchen circuits, or grounded receptacles replacing two-slot ones count as partial work. Should the original wire run through the entire house, or aluminum appear in most rooms, we put a whole-home figure next to the partial one, covering new breakers, an even load across the panel, and a larger panel if there’s no space left. You make the call between them. Before booking, reset the breaker once and watch whether it holds, since a single trip doesn’t always point to the wiring. And a fuse box sitting on top of healthy wire sometimes needs only a panel swap.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Southgate',
-        body: 'Families live at home throughout. We work through the house one section at a time, warn you before each shut-off, and every wall or ceiling opening is spelled out in the signed scope. Our office files for the permit and books the final inspection once the wiring is finished. In an apartment building, the owner sets the work schedule with tenants.',
+        body: 'Families live at home throughout the rewire. We work through the house one section at a time and warn you before each shut-off, and because every wall or ceiling opening is spelled out in the signed scope, you know ahead of time which rooms will be disturbed. Our office files for the permit and books the final inspection once the wiring is finished. In an apartment building, the owner sets the work schedule with tenants.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Home Rewiring',
@@ -48,7 +48,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Is it possible to live in the house during a rewire in Southgate?',
-        a: 'It is, and that’s how most families do it. Power is off only in planned stretches, and you know about each one beforehand. The kitchen and at least one bathroom keep working while we finish elsewhere in the house.',
+        a: 'It is, and that’s how most families do it. We plan the work in sections, so power is off only in set stretches, and you know about each one beforehand. The kitchen and at least one bathroom keep working while we finish elsewhere in the house, which lets meals and mornings carry on through the rewire.',
       },
       {
         q: 'Why shouldn’t I rewire my own house in Southgate?',

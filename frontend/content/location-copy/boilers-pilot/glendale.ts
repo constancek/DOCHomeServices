@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'Most boiler work in Glendale is in the village’s older houses. Census figures put 53.4% of homes as built in 1939 or earlier, many of them Italianate and Second Empire houses from the railroad era that were built around radiators and cast-iron pipe runs. Those systems have often had parts swapped over the decades, so the fault is often in a newer part bolted to an old setup. We trace it, tell you what failed, and quote it before touching anything.',
   emergencyParagraph:
-    'A Glendale boiler that quits in January, when normal lows sit around 23F (NOAA, CVG station), leaves a big old house cooling fast. That matters most for babies, older relatives and anyone ill. Radiator piping along outside walls can be at risk if the cold lasts. We reach most no-heat calls the same day, weekends included.',
+    'A boiler in Glendale that quits in January, when normal lows sit around 23F (NOAA, CVG station), leaves a big old house cooling fast. That matters most for babies, older relatives and anyone ill, and if the cold lasts, radiator piping along outside walls can be at risk too. We reach most no-heat calls the same day, weekends included.',
   commonIntro:
     'Glendale boiler calls mostly come from detached older homes where one boiler heats two or three floors. What we find:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const glendale: LocationServiceCopy = {
     },
     {
       q: 'Does my Glendale home boiler have to pass a state inspection?',
-      a: 'No. Ohio law (ORC 4104.04) leaves boilers in private houses, and in buildings of fewer than six units, out of state inspection, provided steam runs at 15 psi or less and hot water at 160 psi or less. No inspector will look at your Glendale boiler, so a yearly service visit is the only regular check it gets.',
+      a: 'No. Ohio law (ORC 4104.04) leaves boilers in private houses, and in buildings of fewer than six units, out of state inspection, provided steam runs at 15 psi or less and hot water at 160 psi or less. No inspector will look at the boiler in your Glendale home, so a yearly service visit is the only regular check it gets.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Start upstairs in a Glendale house. A radiator hot along its base but cool along the top is holding air; let it out with a radiator key until water shows, then see if the whole panel warms. With hot water heat, read the boiler pressure and top it up if it dropped. Confirm the thermostat is set above room temperature and the service switch is on. If that brings the heat back, keep your money. We are the call for pressure that drains away again, kettling or banging, a yellow flame, or an error-code lockout. If the carbon monoxide alarm sounds, get everyone outside, then call 911.',
+        body: 'Start upstairs if your house in Glendale has radiators. One that is hot along its base but cool along the top is holding air, so let it out with a radiator key until water shows, then see if the whole panel warms. Bleeding lets water out of the system, so with hot water heat, read the boiler pressure afterward and top it up if it dropped. Downstairs, confirm the thermostat is set above room temperature and the service switch is on. If that brings the heat back, keep your money. We are the call for pressure that drains away again, kettling or banging, a yellow flame, or an error-code lockout. If the carbon monoxide alarm sounds, get everyone outside, then call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Glendale?',

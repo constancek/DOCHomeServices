@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'A leak in Monroe usually comes down to one coupling, a stop valve or a hose bib that froze, since the housing here is young. Census figures put the median home at 2001, more than half went up from 2000 onward, and nearly nine in ten are detached. The pipe in a house that new seldom wears out, though a joint can still let go inside a wall or ceiling. We locate it, show you why, and agree a written flat figure before opening anything.',
   emergencyParagraph:
-    'A coupling that lets go in an upstairs bath sends water through the ceiling below, so turn the main off right away. Frost reaches pipe in outside walls when the January low settles near 23°F. Damp left behind can grow mold, hardest on asthmatic lungs. Most burst lines in Monroe get a plumber the same day, weekends included.',
+    'A coupling that lets go in an upstairs bath sends water through the ceiling below, so turn the main off right away. Pipe in outside walls is most exposed when the January low settles near 23°F and frost reaches it. Any damp left behind can grow mold, which is hardest on asthmatic lungs. Most burst lines in Monroe get a plumber the same day, weekends included.',
   commonIntro:
     'Because most houses in Monroe are newer, the signs of a damaged pipe tend to be these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Monroe',
-        body: 'In Monroe, young houses fail at the joints more than along the pipe. Houses built since 2000 have supply lines with plenty of life, so damage usually comes from a joint that was made up poorly, a valve that has started to weep, or freezing in an outside wall or a hose bib left connected through winter. Drain trouble tends to be buildup or a loose joint under a sink. The smaller number of houses from before 1960 can still have galvanized supply or cast-iron drain, which corrode with age. Store-bought drain cleaner can eat away at weakened pipe. Each cause takes a different fix.',
+        body: 'In Monroe, young houses fail at the joints more than along the pipe. Houses built since 2000 have supply lines with plenty of life, so damage usually comes from a joint that was made up poorly, a valve that has started to weep, or freezing in an outside wall or a hose bib left connected through winter. Drain trouble in those houses tends to be buildup or a loose joint under a sink. The smaller number of houses from before 1960 can still have galvanized supply or cast-iron drain, which corrode with age, and store-bought drain cleaner poured into that weakened pipe can eat away at it. Each cause takes a different fix.',
       },
       {
         title: 'Pipe Repair or Replacement in Monroe',

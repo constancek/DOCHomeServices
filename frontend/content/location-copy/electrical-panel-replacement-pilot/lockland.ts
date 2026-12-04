@@ -29,7 +29,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Lockland',
-        body: 'Headroom is what most older houses in Lockland are missing. A modern panel gives central air, an electric range or a car charger somewhere to connect without the main giving up, because it was sized for those loads rather than for the far lighter ones of the 1930s. Breakers retire the fuse box, so an overload means pushing a handle back, not a trip to buy fuses. A typed label goes beside each circuit. When the house goes up for sale, the buyer’s inspector writes about the panel early, and a current one keeps that paragraph short.',
+        body: 'Headroom is what most older houses in Lockland are missing. A modern panel gives central air, an electric range or a car charger somewhere to connect without the main giving up, because it was sized for those loads rather than for the far lighter ones of the 1930s. Breakers retire the fuse box, so an overload means pushing a handle back, not a trip to buy fuses, and a typed label beside each circuit tells you which handle it is. When the house goes up for sale, the buyer’s inspector writes about the panel early, and a current one keeps that paragraph short.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Lockland',
@@ -37,7 +37,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Lockland',
-        body: 'Capacity gets worked out from what the house pulls today and what you’re planning, a heat pump or charger for instance, never just copied off the old label. Should the meter base or the utility’s line into the house need attention too, the scope widens, and you’ll see that itemized. The power company drops the service for the changeover and restores it. Permit filing and the inspection visit come with our quote.',
+        body: 'Capacity gets worked out from what the house pulls today and what you’re planning, a heat pump or charger for instance, never just copied off the old label. Should the meter base or the utility’s line into the house need attention too, the scope widens, and you’ll see that itemized. On changeover day, the power company drops the service so the new panel can go in, then restores it once we’re done. Permit filing and the inspection visit come with our quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Electrical Panel Replacement',

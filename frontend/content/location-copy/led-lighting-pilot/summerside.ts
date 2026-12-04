@@ -27,15 +27,15 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Summerside',
-        body: 'Most callers in Summerside still have the lights the builder chose decades ago, now dated, gloomy or quick to burn out. A diode turns current into light inside a semiconductor without heating a wire, so it holds steady brightness on a fraction of the old draw and seldom needs changing. Plenty of fittings let you tune brightness and warmth room by room. Reset the breaker and try a spare lamp first. We then look over the layout, suggest fittings and where they sit, plan the feeds, install, test brightness and check code.',
+        body: 'Most callers in Summerside still have the lights the builder chose decades ago, now dated, gloomy or quick to burn out. LED fixes each of those complaints, because a diode turns current into light inside a semiconductor without heating a wire, so it holds steady brightness on a fraction of the old draw and seldom needs changing. Plenty of fittings also let you tune brightness and warmth room by room. If a light has simply gone dark, reset the breaker and try a spare lamp before calling. Once we’re there, we look over the layout, suggest fittings and where they sit, plan the feeds, install, test brightness and check code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Summerside',
-        body: 'In Summerside, original 1970s and 1980s dimmers expect the heavy pull of filament bulbs, so diode lamps on them buzz or flutter. A control rated for LED settles that in a brief visit. Heavier work covers strip feeds beneath cabinets, cans in a lower-level den and a new circuit where one is overloaded, with worn switches and fittings brought to current code. Clermont County Building Inspection reviews electrical work for unincorporated Union Township, and we pull the permit where one is needed. Wiring costs are agreed before we open a box.',
+        body: 'In Summerside, the original 1970s and 1980s dimmers were built for the heavy pull of filament bulbs, so diode lamps on them buzz or flutter. Swapping in a control rated for LED settles that in a brief visit. Bigger jobs take more planning, such as strip feeds beneath cabinets, cans in a lower-level den, or a new circuit where an existing one is overloaded, and while we are in those boxes we bring worn switches and fittings up to current code. Clermont County Building Inspection reviews electrical work for unincorporated Union Township, and we pull the permit where one is needed. Any wiring cost is agreed with you before we open a box.',
       },
       {
         title: 'LED Color Temperature by Room in Summerside',
-        body: 'Plenty of houses in Summerside run the family room straight into the kitchen, so we pick both colours together. The kitchen side works at 3000K with high colour rendering, which stops chicken looking grey. The sofa side wants warmer light near 2700K on an LED dimmer for evenings. Matching the cabinet strip to the cans keeps the counters from looking tinted.',
+        body: 'Plenty of houses in Summerside run the family room straight into the kitchen, so we pick both colors together. The kitchen side works at 3000K with high color rendering, which stops chicken looking gray, while the sofa side wants warmer light near 2700K on an LED dimmer for evenings. Matching the cabinet strip to the cans keeps the counters from looking tinted.',
       },
     ],
     whyTitle: 'Why Homeowners in Summerside Choose Us for LED Lighting',
@@ -44,11 +44,11 @@ export const summerside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How does LED lighting get priced for a home in Summerside?',
-        a: 'The diode fittings themselves are cheap now, so labour and wiring make the cost, whether that’s ceiling cans, a cabinet strip feed, a fresh circuit or a replaced dimmer. You hear the flat rate first, shaped by the light count, the lighting type and how fiddly the install is. Qualifying homeowners may finance it.',
+        a: 'The diode fittings themselves are cheap now, so labor and wiring make up the cost, whether that’s ceiling cans, a cabinet strip feed, a fresh circuit or a replaced dimmer. You hear the flat rate first, shaped by the light count, the lighting type and how fiddly the install is. Qualifying homeowners may finance it.',
       },
       {
         q: 'Why do LED lamps drone on my 1980s dimmer?',
-        a: 'That dimmer was sized for heavy filament bulbs, so the slight draw of diodes leaves it droning or flickering. An LED-rated control fixes it quickly. Houses in Summerside from the 1970s and 1980s commonly still have the controls they were built with.',
+        a: 'That dimmer was sized for heavy filament bulbs, so the slight draw of diodes leaves it droning or flickering. Houses in Summerside from the 1970s and 1980s commonly still have the controls they were built with, so this comes up often here. An LED-rated control fixes it quickly.',
       },
       {
         q: 'What LED colour feels right in a bedroom?',

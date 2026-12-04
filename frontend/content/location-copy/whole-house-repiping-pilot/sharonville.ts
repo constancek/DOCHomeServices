@@ -35,12 +35,12 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Sharonville',
-        body: 'You stay home during a repipe in Sharonville. We go room by room in a house and unit by unit in a complex, keeping water on except for brief shutoffs while new lines connect. The job takes a few days to a week depending on home size. We tell you what comes next at each stage, arrive on time and leave the work area clean. We pull the permit where code requires one.',
+        body: 'You stay home during a repipe in Sharonville. We go room by room in a house and unit by unit in a complex, keeping water on except for brief shutoffs while new lines connect. Depending on home size, the job takes a few days to a week, and we tell you what comes next at each stage, arrive on time and leave the work area clean. We pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers study your whole system, map new lines around the layout and fit PEX or copper sized to the house or building. Each line is leak-tested, the work area stays tidy, and the price is agreed first.',
+      'Licensed plumbers study your whole system, map new lines around the layout and fit PEX or copper sized to the house or building. Once the lines are in, each one is leak-tested, the work area stays tidy, and the price is agreed before any of it starts.',
     sharedFaqs: [
       {
         q: 'How can I tell my house in Sharonville needs repiping?',
@@ -48,7 +48,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'Will I still have water during a repipe in Sharonville?',
-        a: 'For most of it, yes. Each shutoff is short. We turn the water off only briefly to tie in each new section and warn you first, so meals, laundry and showers carry on and the house stays livable.',
+        a: 'For most of it, yes. We turn the water off only briefly to tie in each new section and warn you before every shutoff, so meals, laundry and showers carry on and the house stays livable.',
       },
       {
         q: 'How much does repiping cost in Sharonville?',

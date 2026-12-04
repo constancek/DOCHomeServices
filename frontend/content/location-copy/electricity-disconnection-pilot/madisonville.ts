@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Housing in Madisonville is split down the middle. Census figures show most homes around Whetsel and Bramble avenues went up before 1940, while the stretch along Madison Road and Red Bank is far younger, big apartment buildings included. Either way, a house the utility has cut off waits on two people, our licensed electrician to mend the owner’s equipment and, nearly every time, an inspector to approve it. The old side brings original panels and thin grounding; the new side, failed recent work. Then comes a written figure.',
+    'Housing in Madisonville is split down the middle. Census figures show most homes around Whetsel and Bramble avenues went up before 1940, while the stretch along Madison Road and Red Bank is far younger, big apartment buildings included. Either way, a house the utility has cut off waits on two people, our licensed electrician to mend the owner’s equipment and, nearly every time, an inspector to approve it. On the old side the trouble is usually original panels and thin grounding, and on the new side it is failed recent work. Whichever it turns out to be, a written figure comes next.',
   emergencyParagraph:
-    'A dead service silences the furnace or air conditioner and strands the sump pump, and that bill grows hourly. Leave a meter box dangling from its wall well alone. A wire on the ground anywhere in Madisonville is for 911 and Duke Energy Ohio before anyone. Most calls bring us out that day, Saturdays and Sundays included.',
+    'A dead service silences the furnace or air conditioner and strands the sump pump, and the bill for that grows hourly. While you wait, leave a meter box dangling from its wall well alone, and if a wire is on the ground anywhere in Madisonville, call 911 and Duke Energy Ohio before anyone else. Most calls bring us out that day, Saturdays and Sundays included.',
   commonIntro:
     'Old streets or new blocks, these are the disconnections we handle most in Madisonville:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Madisonville',
-        body: 'Since the power is already off, the first visit traces each piece from the roof connection to the rod driven in the yard, bonding jumpers included. Those findings decide repair and permit alike. Inside Cincinnati, Inspection Bureau, Inc. (IBI) handles review and inspection for electrical permits, and the inspection request is lodged when the job is booked rather than after it ends. Whatever failed gets replaced, grounding is raised to current code, and the utility receives its paperwork. Then circuits wake one by one, the panel directory is rewritten, and a short note lists anything to keep watching.',
+        body: 'Since the power is already off, the first visit traces each piece from the roof connection to the rod driven in the yard, bonding jumpers included. Those findings decide both the repair and the permit. Inside Cincinnati, Inspection Bureau, Inc. (IBI) handles review and inspection for electrical permits, and the inspection request is lodged when the job is booked rather than after it ends, so the inspector is already scheduled when the work wraps up. Whatever failed gets replaced, grounding is raised to current code, and the utility receives its paperwork. Then circuits wake one by one, the panel directory is rewritten, and a short note lists anything to keep watching.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Madisonville',
@@ -37,7 +37,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Madisonville',
-        body: 'An older house on the Whetsel side that sat vacant, or a flat between tenants, gets extra caution before it’s re-energised, as the panel or grounding may be generations behind code. It may pass a quick inspection or need a new panel, and you hear which after we look. Labour, permit and inspection are about equal for rebuilding the old service or fitting a correctly sized new one, so both numbers are on the quote.',
+        body: 'An older house on the Whetsel side that sat vacant, or a flat between tenants, gets extra caution before it’s re-energized, as the panel or grounding may be generations behind code. It may pass a quick inspection or need a new panel, and you hear which after we look. Because labor, permit and inspection come out about equal for rebuilding the old service or fitting a correctly sized new one, both numbers go on the quote so you can weigh them side by side.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Am I allowed to switch the service back on in Madisonville?',
-        a: 'No. Only the utility refits a meter it locked or pulled, and Ohio makes tampering with one a criminal offence. The fault behind the shutoff also remains, so forcing power back without our repair would energise broken equipment inside your walls.',
+        a: 'No. Only the utility refits a meter it locked or pulled, and Ohio makes tampering with one a criminal offense. On top of that, the fault behind the shutoff is still there, so forcing power back without our repair would energize broken equipment inside your walls.',
       },
     ],
   },

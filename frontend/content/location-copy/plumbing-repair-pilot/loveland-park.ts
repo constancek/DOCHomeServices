@@ -33,11 +33,11 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Loveland Park',
-        body: 'In a detached house, the drywall and finished ceilings hide a leak well, often until paint lifts or a floor feels spongy underfoot. Given that long, a slow drip can waste tens of thousands of gallons and rot the studs and joists around it. Our plumber narrows down the source behind drywall or in a ceiling before opening anything, fixes the supply tube, joint or drain connection, then puts it back in service and watches it. Getting there early saves the wood in Loveland Park and keeps mold from gaining a foothold in the wall.',
+        body: 'In a detached house, the drywall and finished ceilings hide a leak well, often until paint lifts or a floor feels spongy underfoot. Left hidden that long, a slow drip can waste tens of thousands of gallons and rot the studs and joists around it. Our plumber narrows down the source behind drywall or in a ceiling before opening anything, fixes the supply tube, joint or drain connection, then puts it back in service and watches it. Getting there early saves the wood in a house in Loveland Park and keeps mold from gaining a foothold in the wall.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Loveland Park',
-        body: 'When one faucet goes weak, the aerator at its tip is usually clogged, and rinsing it clears the flow. Weak flow everywhere in a mid-century house means the line feeding the house is failing. A tub that keeps clogging has a trap full of hair or a blockage farther along. We sort out which before we fix it, and pressure balancing or a yearly visit keeps the repair from coming undone.',
+        body: 'When one faucet goes weak, the aerator at its tip is usually clogged, and rinsing it clears the flow. Weak flow everywhere in a mid-century house is a different matter and means the line feeding the house is failing. Drains follow a similar pattern, since a tub that keeps clogging has a trap full of hair or a blockage farther along. We sort out which before we fix it, and pressure balancing or a yearly visit keeps the repair from coming undone.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which repairs does plumbing repair cover in Loveland Park?',
-        a: 'Toilets, faucets and sinks, shower and tub valves, slow drains, pressure trouble, hidden leaks and appliance hookups. The older houses here mostly need worn fixture parts replaced, and the newer ones mostly need fittings tightened or pressure balanced. One visit handles either in most cases.',
+        a: 'It covers toilets, faucets and sinks, shower and tub valves, slow drains, pressure trouble, hidden leaks and appliance hookups. The older houses here mostly need worn fixture parts replaced, and the newer ones mostly need fittings tightened or pressure balanced. One visit handles either in most cases.',
       },
       {
         q: 'What sets the price of a plumbing repair in Loveland Park?',
-        a: 'The cause and how hard it is to reach. Once we’ve diagnosed it, you get a single set figure to approve, and nothing starts before that. A worn cartridge is a smaller job than a leak inside a finished wall, and weekend visits carry no overtime.',
+        a: 'The cause and how hard it is to reach set the price, so a worn cartridge is a smaller job than a leak inside a finished wall. Once we’ve diagnosed it, you get a single set figure to approve, nothing starts before that, and weekend visits carry no overtime.',
       },
       {
         q: 'Should a running toilet in Loveland Park be repaired or replaced?',

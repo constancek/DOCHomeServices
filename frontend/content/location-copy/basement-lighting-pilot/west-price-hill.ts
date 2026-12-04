@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in West Price Hill',
-        body: 'Plenty of cellars on the west side have a steel I-beam or a timber girder splitting the ceiling, and that’s where low-profile recessed or flush fixtures earn their keep. They tuck into the joist bays on both sides of the girder, so the whole floor gets light and nobody ducks. Swapping a rec room’s old surface fixtures for recessed LED works the same way. LED gives a constant level of light, needs less power than incandescent sockets and adds almost no warmth to a stuffy cellar. We begin by asking what the room is for, measure clearance, plan spacing and cable, then install, switch on and check against code.',
+        body: 'Plenty of cellars on the west side have a steel I-beam or a timber girder splitting the ceiling, and that’s where low-profile recessed or flush fixtures earn their keep. They tuck into the joist bays on both sides of the girder, so the whole floor gets light and nobody ducks. Swapping a rec room’s old surface fixtures for recessed LED works the same way, and the LED itself suits a basement: it gives a constant level of light, needs less power than incandescent sockets and adds almost no warmth to a stuffy cellar. The job begins with us asking what the room is for; then we measure clearance, plan spacing and cable, install, switch on and check against code.',
       },
       {
         title: 'Basement Lighting Layouts in West Price Hill',

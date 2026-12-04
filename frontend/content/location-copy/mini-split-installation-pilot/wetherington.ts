@@ -44,7 +44,7 @@ export const wetherington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does ductless cost for a sunroom in Wetherington?',
-        a: 'We see the room and give you one fixed figure, approved before any work. Head count, zones, tubing length, electrical work, and where and how the condenser mounts drive it. Payment plans are available for the whole job if you want to spread it out.',
+        a: 'We see the room and give you one fixed figure, approved before any work. What drives it is the head count, zones, tubing length, electrical work, and where and how the condenser mounts. Payment plans are available for the whole job if you want to spread it out.',
       },
       {
         q: 'How long will a ductless install take in Wetherington?',

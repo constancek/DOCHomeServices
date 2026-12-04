@@ -29,7 +29,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-cool or no-heat calls end with a remote. Fresh batteries go in first, and the screen should say cool, heat or dry; fan only circulates. Next comes the panel breaker, then the gray box on the wall by the condenser. The head’s front cover lifts to reveal two filters that rinse clean in a sink. Dry them before refitting. Power blinks can scramble the controls, so turn the system off at the breaker for a bit and back on. Fixed, and you owe nothing. Drips from the head, a code that returns, or a dead outdoor fan mean we’re coming. We price, repair and retest.',
+        body: 'Plenty of no-cool or no-heat calls end with a remote. Fresh batteries go in first, and the screen should say cool, heat or dry, since fan only circulates. If that isn’t it, check the panel breaker, then the gray box on the wall by the condenser. The head’s front cover lifts to reveal two filters that rinse clean in a sink, and they should be dry before refitting. Power blinks can scramble the controls, so turn the system off at the breaker for a bit and back on. If that fixes it, you owe nothing. Drips from the head, a code that returns, or a dead outdoor fan mean we’re coming, and we price, repair and retest.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in New Richmond',
@@ -46,7 +46,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older mini-split in New Richmond?',
-        a: 'Often, yes, if just one piece has failed. Compressor failure, a leaking coil, spare parts that no longer exist, or a flood soaking count against it. We hand you the repair quote and a replacement quote at once, so the choice is yours and nobody pushes you toward either.',
+        a: 'Often, yes, if just one piece has failed, because the rest of the system still has use in it. A compressor failure, a leaking coil, spare parts that no longer exist or a flood soaking all count against repairing it. We hand you the repair quote and a replacement quote at once, so the choice is yours and nobody pushes you toward either.',
       },
       {
         q: 'Why is my mini-split dripping water or blowing warm air?',

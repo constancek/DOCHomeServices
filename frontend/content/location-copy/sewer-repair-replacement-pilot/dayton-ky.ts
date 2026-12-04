@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'In Dayton, the usual sewer job is a worn-out lateral under an older house. Census figures put nearly half the housing at 1939 or earlier, and pipe from those years was often vitrified clay or cast iron, now split by roots or eaten thin by rust. Nearly a fifth of homes date from 2000 on, with plastic that tends to fail at a sag. About four in ten households rent, so tenants should bring problems to the landlord. Owners view the camera video and approve a written flat price first.',
   emergencyParagraph:
-    'Inside the house, a broken lateral shows up as raw waste spreading over the basement floor. Babies and anyone with a weakened immune system should be kept out of that basement, and taps and toilets should sit idle so less waste rises. Most sewer calls in Dayton see a plumber the day they come in, Saturdays and Sundays included.',
+    'Inside the house, a broken lateral shows up as raw waste spreading over the basement floor. Keep babies and anyone with a weakened immune system out of that basement, and let taps and toilets sit idle, because whatever goes down a drain gives more waste a reason to rise. Most sewer calls in Dayton see a plumber the day they come in, Saturdays and Sundays included.',
   commonIntro:
     'From pre-war houses to post-2000 builds, laterals in Dayton tend to show strain in these four ways.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Dayton',
-        body: 'Before closing on an older house in Dayton, have the lateral filmed. Owners of pre-war houses do well to repeat that every couple of years, and anyone should after a stoppage comes back. Clay lines often last 50 to 60 years and cast iron 50 to 75 years. A scheduled cleanout strips fat and soap from the pipe walls and slows the wear.',
+        body: 'Before closing on an older house in Dayton, have the lateral filmed. Owners of pre-war houses do well to repeat that every couple of years, and anyone should after a stoppage comes back, because age is working against these lines: clay often lasts 50 to 60 years and cast iron 50 to 75 years. Between films, a scheduled cleanout strips fat and soap from the pipe walls and slows the wear.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Sewer Repair',
     whyParagraph:
-      'Every quote starts with a licensed plumber filming your line and showing you the recording, including where the property line falls against the damage. The work follows local code, and we film the lateral again before leaving.',
+      'Every quote starts with a licensed plumber filming your line and showing you the recording, including where the property line falls against the damage, so you know which part is yours. The work follows local code, and we film the lateral again before leaving to show it’s clear.',
     sharedFaqs: [
       {
         q: 'What shows the trouble is the main sewer line in Dayton?',

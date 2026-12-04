@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Close to half the housing in Bond Hill, 44.5% by Census figures, was built in 1939 or earlier, and much of the rest followed in the 1940s and 1950s. Plenty of it is doubles and small multi-family buildings. None of that was built with central air in mind, so a mini-split usually arrived later to cool an attic bedroom or one half of a two-family, with the outdoor unit squeezed into a narrow side yard. You get the diagnosis and a firm number before any wrench turns.',
+    'Close to half the housing in Bond Hill, 44.5% by Census figures, was built in 1939 or earlier, and much of the rest followed in the 1940s and 1950s. Plenty of it is doubles and small multi-family buildings. None of that was built with central air in mind, so a mini-split usually arrived later to cool an attic bedroom or one half of a two-family, with the outdoor unit squeezed into a narrow side yard. Working around those tight spots is part of the repair here, and you still get the diagnosis and a firm number before any wrench turns.',
   emergencyParagraph:
-    'Bond Hill sees about 21 days a year at 90F or hotter, going by the National Weather Service, and an attic bedroom without cooling is risky for babies, older relatives or anyone ill. Water soaking the ceiling under a head means shut its breaker. So does a burning smell. Our same-day service covers most calls here, weekends as well.',
+    'Bond Hill sees about 21 days a year at 90F or hotter, going by the National Weather Service, and an attic bedroom without cooling is risky for babies, older relatives or anyone ill. If water is soaking the ceiling under a head, or you smell burning, shut its breaker off. Our same-day service covers most calls here, weekends as well.',
   commonIntro:
     'In Bond Hill, ductless systems mostly cool an attic room or the upstairs flat of an older house or double. Here are the four we fix most often.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Some calls end before we arrive. Weak remote batteries, or the mode left on fan rather than cool, heat or dry, make a healthy system look broken. The breaker in the panel and the shutoff box outside should both be on. Under the front panel of the head you’ll find mesh filters, and a rinse and a dry clears a lot of weak airflow. Rake leaves out of the side yard around the condenser. After a blackout, a short spell with the breaker off resets many units. A drip, ice on the lines, an error that keeps returning or a still outdoor fan means book us.',
+        body: 'Some calls end before we arrive. Weak remote batteries, or the mode left on fan rather than cool, heat or dry, make a healthy system look broken, so check those first, and make sure the breaker in the panel and the shutoff box outside are both on. Under the front panel of the head you’ll find mesh filters, and a rinse and a dry clears a lot of weak airflow, as does raking leaves out of the side yard around the condenser. After a blackout, a short spell with the breaker off resets many units. A drip, ice on the lines, an error that keeps returning or a still outdoor fan means it is time to book us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Bond Hill',

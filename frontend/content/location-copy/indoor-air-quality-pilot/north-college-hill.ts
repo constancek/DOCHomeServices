@@ -8,7 +8,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a house in North College Hill and the basement smells of mold. What should I do?',
-      a: 'Put it to your landlord in a dated letter or message and save a copy. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping a rental fit and habitable, and a moldy basement falls inside that. When the owner sends us, we take readings, trace the moisture and quote the repair. We fix air, not leases.',
+      a: 'Put it to your landlord in a dated letter or message and save a copy. Ohio’s ORC 5321.04 (A)(2) holds landlords to keeping a rental fit and habitable, and a moldy basement falls inside that, so the repair is the owner’s to arrange. When the owner sends us, we take readings, trace the moisture and quote the repair. We fix air, not leases.',
     },
     {
       q: 'Will a whole-home air purifier fit a 1950s house in North College Hill?',
@@ -31,11 +31,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It is worth adding when allergies or asthma affect someone in the house, a basement keeps its musty smell, winter heat dries the air until skin cracks, or pets and dust keep coming back. It is not worth adding when the filter is clogged, since a clean one may clear things up. One stuffy room can be handled with a portable unit. A leak feeding mold should be repaired first. Landlords should fix a broken bath fan before buying anything bigger. Meanwhile, change the filter when it’s dirty and keep returns clear.',
+        body: 'It is worth adding when allergies or asthma affect someone in the house, a basement keeps its musty smell, winter heat dries the air until skin cracks, or pets and dust keep coming back. It is not worth adding when the filter is clogged, since a clean one may clear things up, and one stuffy room can be handled with a portable unit. A leak feeding mold should be repaired first, and landlords should fix a broken bath fan before buying anything bigger, because both keep putting moisture back into the air. Meanwhile, change the filter when it’s dirty and keep returns clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in North College Hill',
-        body: 'Postwar houses here sit through muggy Ohio Valley summers and dry heated winters, so the basement wants moisture pulled out in July and the bedrooms want it put back in January. A dehumidifier on the HVAC system does the first job and helps stop mold and mildew. A humidifier does the second. A whole-home purifier or media filter takes out germs, dander and odors wherever the ducts reach.',
+        body: 'Postwar houses here sit through muggy Ohio Valley summers and dry heated winters, so the basement wants moisture pulled out in July and the bedrooms want it put back in January. A dehumidifier on the HVAC system does the first job and helps stop mold and mildew, while a humidifier handles the second. Wherever the ducts reach, a whole-home purifier or media filter then takes out germs, dander and odors, so the air is cleaner as well as better balanced.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'What are signs the air in a house is unhealthy?',
-        a: 'Allergies worse at home than away, a stale or musty smell, dust collecting again soon after you clean, condensation on windows when it’s cold outside and very dry winter air. In older houses with damp basements, the smell is often the first thing people notice.',
+        a: 'The usual signs are allergies that are worse at home than away, a stale or musty smell, dust collecting again soon after you clean, condensation on windows when it’s cold outside and very dry winter air. In older houses with damp basements, that musty smell is often the first thing people notice.',
       },
       {
         q: 'How often should a furnace filter be replaced in an older house?',

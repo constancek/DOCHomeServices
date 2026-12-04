@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Bethel calls tend to be a toilet hissing in a rented unit, a kitchen tap that drips, or a brown blotch spreading over a living room from the flat upstairs. Renters slightly outnumber owners in the village, Census figures show, and over a third of units sit in buildings with three or more apartments. Houses range from the 19th-century core to postwar builds, with a median of 1958. Our plumber pins down the worn part, and the owner okays a set price before tools come out.',
+    'Calls in Bethel tend to be a toilet hissing in a rented unit, a kitchen tap that drips, or a brown blotch spreading over a living room from the flat upstairs. Those calls follow the housing, because renters slightly outnumber owners in the village, Census figures show, and over a third of units sit in buildings with three or more apartments. Houses range from the 19th-century core to postwar builds, with a median of 1958. Our plumber pins down the worn part, and the owner okays a set price before tools come out.',
   emergencyParagraph:
     'Picture a supply hose splitting under a sink in one of the village’s small apartment buildings. Within minutes water is coming through the light fixture downstairs, and each hour widens the mess. Close the angle stop or the main, and steer grandparents around slick floors. Most jobs in Bethel get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Bethel',
-        body: 'Tanks that never stop refilling top the list here. Renters often live with a hissing toilet for weeks, so by the time we lift the lid, the flapper is warped and the tank-to-bowl gasket has started weeping too. Next come kitchen and bath faucets with tired cartridges, and postwar tub spouts and diverters that no longer push water up to the showerhead. When a tenant arrives with a dishwasher or a washer, we connect it. Our van holds the usual flappers, cartridges and valves, so a single trip settles most Bethel calls, and the owner hears why the part gave out.',
+        body: 'Tanks that never stop refilling top the list here. Renters often live with a hissing toilet for weeks, so by the time we lift the lid, the flapper is warped and the tank-to-bowl gasket has started weeping too. Next come kitchen and bath faucets with tired cartridges, and postwar tub spouts and diverters that no longer push water up to the showerhead. Move-ins bring their own calls, since a tenant arriving with a dishwasher or a washer needs it connected, and we handle that as well. Our van holds the usual flappers, cartridges and valves, so a single trip settles most Bethel calls, and the owner hears why the part gave out.',
       },
       {
         title: 'Plumbing Leak Repair in Bethel',
@@ -42,7 +42,7 @@ export const bethel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Plumbing Repair',
     whyParagraph:
-      'Landlords in the village want a leak stopped once, not chased. Our licensed plumbers trace why it started, walk the owner through it, name a set price up front, carry stock parts and usually arrive before the day ends.',
+      'Landlords in the village want a leak stopped once, not chased. Our licensed plumbers trace why it started and walk the owner through what they found before naming a set price up front. They carry stock parts on the truck and usually arrive before the day ends.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you take on in Bethel?',

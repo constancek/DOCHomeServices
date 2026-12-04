@@ -14,7 +14,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'Can you get to Amberley on a weekend when the water heater fails?',
-      a: 'Yes. Weekend trouble in Amberley usually gets a plumber that very day, and Saturday or Sunday pricing mirrors Tuesday’s. While you wait on a leaking tank, turn the cold inlet valve atop the heater clockwise. Then we either mend the faulty part or set a replacement, tank or tankless, before leaving.',
+      a: 'Yes. When the water heater fails on a weekend in Amberley, a plumber usually gets there that very day, and Saturday or Sunday pricing mirrors Tuesday’s. While you wait on a leaking tank, turn the cold inlet valve atop the heater clockwise so no more water feeds it. Once we arrive, we either mend the faulty part or set a replacement, tank or tankless, before leaving.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Amberley',
-        body: 'Old cast-iron waste lines account for many remaining calls. Scale buildup or one cracked hub inside a house this old can choke the main, at which point several fixtures gurgle together and sewage climbs into whichever tub or shower sits lowest. Gas water heaters that start weeping or quit cold get fixed, or swapped the same day for another tank or a tankless unit. A whole-house pressure collapse usually traces to galvanized supply that has scaled shut or split. Toilets refusing to stop filling round things out. Our first job is stabilizing the house, and the permanent repair comes right after.',
+        body: 'Old cast-iron waste lines account for many remaining calls. Scale buildup or one cracked hub inside a house this old can choke the main, at which point several fixtures gurgle together and sewage climbs into whichever tub or shower sits lowest. Supply trouble shows up differently, and a whole-house pressure collapse usually traces to galvanized supply that has scaled shut or split. Gas water heaters that start weeping or quit cold get fixed, or swapped the same day for another tank or a tankless unit, and toilets refusing to stop filling round out the list. Whatever the call, our first job is stabilizing the house, and the permanent repair comes right after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Amberley',
-        body: 'Turn the main water valve off first thing. Around Amberley, mid-century houses usually have it where the service line enters, frequently beside the water heater, and decades without use can stiffen it, so ease it round gently. After that, nobody should use the leaking or backed-up fixtures, and kids and pets belong well away from sewage. Smelling gas means leaving at once and phoning 911 or the gas utility once outdoors. A plumber coaches you by phone meanwhile.',
+        body: 'Turn the main water valve off first thing. Around Amberley, mid-century houses usually have it where the service line enters, frequently beside the water heater, and decades without use can stiffen it, so ease it round gently. After that, nobody should use the leaking or backed-up fixtures, and kids and pets belong well away from sewage. Smelling gas means leaving at once and phoning 911 or the gas utility once outdoors. A plumber can coach you through these steps by phone in the meantime.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Call Us for Emergency Plumbing',

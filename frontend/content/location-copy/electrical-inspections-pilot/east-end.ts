@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'East End housing comes in two kinds. Just over half the homes predate 1940, mostly older houses along Eastern Avenue, while newer condos and houses toward Riverside Drive went up from the 1990s on, according to Census figures. The older group is where we find cloth wiring, fuses and ungrounded outlets; the newer one is usually sound. The river is the other factor, since basements here flood when the Ohio runs high. We inspect, report in writing, and price any fix before starting.',
+    'Housing in the East End comes in two kinds. Just over half the homes predate 1940, mostly older houses along Eastern Avenue, while newer condos and houses toward Riverside Drive went up from the 1990s on, according to Census figures. The older group is where we find cloth wiring, fuses and ungrounded outlets; the newer one is usually sound. The river is the other factor, since basements here flood when the Ohio runs high, so water damage is part of what we look for. Whichever kind of house you have, we inspect, report in writing, and price any fix before starting.',
   commonIntro:
     'Between the pre-war houses on Eastern Avenue and the newer homes by the river, these are the problems we find most:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every dead outlet is a job for us. Outlets in the kitchen, bath, garage and yard can all drop out because one GFCI tripped, so locate it and press its reset. One breaker tripping, then holding, is fine. Try another bulb and see whether the outlet is wired to a wall switch. A newer East End condo with a clean home inspection behind it doesn’t need more. Bring us in for fuses, mostly two-prong outlets, cords pinned along walls as wiring, flicker on several circuits, a basement that took river water, or an older house you’re about to buy.',
+        body: 'Not every dead outlet is a job for us. Outlets in the kitchen, bath, garage and yard can all drop out because one GFCI tripped, so locate it and press its reset. One breaker tripping, then holding, is fine. If the outlet still seems dead, try another bulb in the lamp and check whether that outlet is wired to a wall switch. A newer condo in the East End with a clean home inspection behind it doesn’t need more. Bring us in for the signs that point deeper: fuses, mostly two-prong outlets, cords pinned along walls as wiring, flicker on several circuits, a basement that took river water, or an older house you’re about to buy.',
       },
       {
         title: 'Inspection, Repair or Rewire in East End?',
-        body: 'Your report decides, not the build year. Connections corroded by damp, a breaker that’s failing or a bathroom outlet with no GFCI each get their own small repair. A panel that sat underwater, or one with no room for the house’s load, comes out and a new one goes in. When cloth or knob-and-tube cable still feeds an older East End house, you get a rewire price alongside the spot repairs. Duke Energy owns the meter and incoming line; our work starts at the meter base. Our visit is a safety inspection; permitted work also gets the official one, which we file for.',
+        body: 'Your report decides, not the build year. Connections corroded by damp, a breaker that’s failing or a bathroom outlet with no GFCI each get their own small repair. A panel that sat underwater, or one with no room for the house’s load, comes out and a new one goes in. When cloth or knob-and-tube cable still feeds an older East End house, you get a rewire price alongside the spot repairs. All of that work starts at the meter base, because Duke Energy owns the meter and incoming line. Our visit is a safety inspection, so any permitted work that follows also gets the official inspection, which we file for.',
       },
     ],
     whyTitle: 'Why East End Homeowners Call Us',
     whyParagraph:
-      'East End owners deal with old houses and a river that rises. We explain what flooding did to the wiring, put it in writing, and quote a flat price first. Licensed, insured, background-checked and drug-tested technicians.',
+      'East End owners deal with old houses and a river that rises. We explain what flooding did to the wiring, put it in writing, and quote a flat price first, and every technician who does that work is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in the East End?',
-        a: 'A flat rate we quote before starting. The house size and your reason set it: checking the circuits in one flooded basement is a smaller job than a full inspection of a three-story house before a sale. Nothing is added later for evening or weekend time.',
+        a: 'A flat rate we quote before starting. The house size and your reason set it, since checking the circuits in one flooded basement is a smaller job than a full inspection of a three-story house before a sale. Nothing is added later for evening or weekend time.',
       },
       {
         q: 'What does an East End inspection include?',

@@ -4,13 +4,13 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Corryville is mostly renters, so a water heater call here usually starts with a tenant and ends with the owner or manager approving the repair. Census figures show 92.7% of homes are rented. The housing is split: about a third went up before 1940, with basement tanks and old shutoffs, and 40.2% since 2000, much of it in large apartment buildings with heaters in closets. We tell whoever is paying exactly what failed and what it costs before we fix it.',
   emergencyParagraph:
-    'A tank pooling water on the floor gets the cold inlet valve shut first, then its gas or breaker. Gas odor or a carbon monoxide alarm means every roommate goes outside, nobody touches switches, and you call the gas company from the street. Say if a baby or older relative lives there. Most calls are same day, weekends included.',
+    'If the tank is pooling water on the floor, shut the cold inlet valve first to stop the flow, then turn off its gas or breaker. A gas odor or a carbon monoxide alarm is different: every roommate goes outside, nobody touches switches, and you call the gas company from the street. When you reach us, say if a baby or older relative lives there so we know who is affected. Most calls are same day, weekends included.',
   commonIntro:
     'Corryville water heater calls split between old houses with basement tanks and newer apartment buildings with closet units. These come up most:',
   localFaqs: [
     {
       q: 'My Corryville apartment has no hot water. Can I call you directly?',
-      a: 'Put it in writing to the landlord or property manager first. ORC 5321.04, Ohio’s landlord law, requires running water, reasonable amounts of hot water and supplied appliances kept in good order. Big Corryville buildings sometimes run a shared heater looked after by maintenance staff. We fix water heaters, not leases; owners can book us.',
+      a: 'Put it in writing to the landlord or property manager first. ORC 5321.04, Ohio’s landlord law, requires running water, reasonable amounts of hot water and supplied appliances kept in good order, so the owner is the one responsible for the fix. Big Corryville buildings sometimes run a shared heater looked after by maintenance staff, which is another reason to start with them. We fix water heaters, not leases, and owners can book us directly.',
     },
     {
       q: 'Does replacing a water heater in Corryville need a permit?',
@@ -33,12 +33,12 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Corryville?',
-        body: 'Go by the heater’s label. Corryville has a lot of heaters that went in with buildings put up since 2000, and a failed element, thermostat or anode rod on one of those is a repair. A tank weeping from its body has corroded through, and that unit gets replaced. Landlords see both prices and make the call. In a closet install we also check the drain pan and the space around the tank, since a leak there runs straight into the unit below. Tankless can suit a tight closet, and we’ll tell you plainly when it doesn’t.',
+        body: 'The heater’s label is the first thing we read, because its age shapes most of the advice. Corryville has a lot of heaters that went in with buildings put up since 2000, and a failed element, thermostat or anode rod on one of those is a repair. A tank weeping from its body has corroded through, and that unit gets replaced. Landlords see both prices and make the call. In a closet install we also check the drain pan and the space around the tank, since a leak there runs straight into the unit below. Tankless can suit a tight closet, and we’ll tell you plainly when it doesn’t.',
       },
     ],
     whyTitle: 'Why Corryville Landlords and Tenants Call Us for Water Heater Repair',
     whyParagraph:
-      'Most Corryville homes are rentals, so we work with owners and managers on the price and with tenants on access. Our technicians are licensed and background-checked, and nobody pays overtime on weekends.',
+      'Most homes in Corryville are rentals, so we work with owners and managers on the price and with tenants on access. Our technicians are licensed and background-checked, and nobody pays overtime on weekends.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Corryville?',
@@ -46,11 +46,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'Should a Corryville landlord repair or replace a water heater?',
-        a: 'Repair it if the tank is dry and one part failed. Many heaters here went in with buildings put up since 2000, so read the label rather than guessing. A tank leaking from the shell is a replacement. We quote both so the owner can compare.',
+        a: 'Repair it if the tank is dry and one part failed. Age matters too, and many heaters here went in with buildings put up since 2000, so read the label rather than guessing. A tank leaking from the shell is a replacement. We quote both so the owner can compare the two before deciding.',
       },
       {
         q: 'Why does the hot water run out so fast in my Corryville apartment?',
-        a: 'Closet heaters are often small, and back-to-back showers can empty one. If it runs out far faster than it used to, an electric heater may have a failed lower element, and a gas tank may be full of sediment. No hot water at all: check the breaker, then report it.',
+        a: 'Closet heaters are often small, and back-to-back showers can empty one. If it runs out far faster than it used to, something inside has changed: an electric heater may have a failed lower element, and a gas tank may be full of sediment. If there’s no hot water at all, check the breaker, then report it.',
       },
     ],
   },

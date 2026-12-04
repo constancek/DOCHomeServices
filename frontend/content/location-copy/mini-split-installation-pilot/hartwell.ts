@@ -35,11 +35,11 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Hartwell',
-        body: 'A single apartment or bedroom gets single-zone, an indoor unit high on the wall and an outdoor unit of its own. An old house with several bedrooms and no ducts goes multi-zone, one indoor unit per room on a shared outdoor unit. Every room’s heat gain is figured for a Cincinnati summer, since an oversized unit runs in short bursts and leaves the air sticky. Indoor units go clear of beds and curtains. Outside, a pad works, or a wall bracket where the yard is small. The line set and drain pass through a small covered hole, each system needs its own circuit, and older panels may need work.',
+        body: 'A single apartment or bedroom gets single-zone, an indoor unit high on the wall and an outdoor unit of its own. An old house with several bedrooms and no ducts goes multi-zone, one indoor unit per room on a shared outdoor unit. Whichever layout fits, every room’s heat gain is figured for a Cincinnati summer, since an oversized unit runs in short bursts and leaves the air sticky. Indoor units go clear of beds and curtains, and outside, a pad works, or a wall bracket where the yard is small. Connecting the two, the line set and drain pass through a small covered hole, and because each system needs its own circuit, older panels may need work.',
       },
       {
         title: 'Financing a Mini-Split in Hartwell',
-        body: 'Financing covers mini-splits in Hartwell, from a single bedroom to a whole building. You’ll know your credit decision moments after applying, and you can pay ahead with no penalty. The flat-rate quote is approved before any drilling, so the financed figure is the quoted figure. Landlords moving a building from window units to ductless can finance every apartment on one plan.',
+        body: 'Financing covers mini-splits in Hartwell, from a single bedroom to a whole building, and applying is quick: you’ll know your credit decision moments after you apply, and you can pay ahead with no penalty. Because the flat-rate quote is approved before any drilling, the financed figure is the quoted figure. For landlords moving a building from window units to ductless, every apartment can go on one plan.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Hartwell Choose Us for Mini-Split Installation',

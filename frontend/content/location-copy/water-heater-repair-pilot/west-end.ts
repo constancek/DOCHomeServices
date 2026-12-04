@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'In the West End most homes are rentals, 87.1% by Census figures, so a lost hot water call usually involves a landlord or manager. The housing ranges from Italianate rowhouses in Betts-Longworth to townhouses and apartment buildings from the 1960s, 1970s and later. Rowhouses keep the heater in a small basement with old valves; newer buildings tuck one tank per unit into a closet. Duke Energy Ohio supplies gas and power here. We diagnose the problem and give a flat price first.',
+    'In the West End most homes are rentals, 87.1% by Census figures, so a lost hot water call usually involves a landlord or manager. The housing ranges from Italianate rowhouses in Betts-Longworth to townhouses and apartment buildings from the 1960s, 1970s and later, and where the heater sits depends on which you have. Rowhouses keep the heater in a small basement with old valves; newer buildings tuck one tank per unit into a closet. Duke Energy Ohio supplies gas and power to both. Whichever building it is, we diagnose the problem and give a flat price first.',
   emergencyParagraph:
-    'For a leak, the cold-water valve over the tank closes first, then the gas or the breaker. Gas smell in a rowhouse basement: climb out, touch no switches, and phone the gas company from the sidewalk. Carbon monoxide alarm: out you go. Babies, older relatives and anyone ill can’t wait long. Same day on most calls, weekends included.',
+    'For a leak, close the cold-water valve over the tank first, then the gas or the breaker. If you smell gas in a rowhouse basement, climb out, touch no switches, and phone the gas company from the sidewalk. If a carbon monoxide alarm sounds, everyone goes out. Babies, older relatives and anyone ill can’t wait long, so most calls are handled the same day, weekends included.',
   commonIntro:
     'West End water heater calls come from rowhouse basements and apartment closets alike. These come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Sometimes the heater isn’t broken at all. After heavy hot water use, the tank has to catch up. In a rowhouse basement, the front dial gets bumped by stored boxes. On electric, a tripped breaker only needs resetting. On gas, someone may have closed the supply valve, or the pilot went out; the label explains relighting, which is fine as long as nothing smells of gas. Tenants still write to the landlord. We’re the next step for water pooling at the base, rusty or sulfur-smelling hot water, or a pilot that refuses to stay lit. Cause found, quote given, fix on approval, then a test.',
+        body: 'Sometimes the heater isn’t broken at all. After heavy hot water use, the tank simply has to catch up, and in a rowhouse basement the front dial can get bumped by stored boxes. On electric, a tripped breaker only needs resetting. On gas, someone may have closed the supply valve, or the pilot went out; the label explains relighting, which is fine as long as nothing smells of gas. Tenants should still write to the landlord. Water pooling at the base, rusty or sulfur-smelling hot water, or a pilot that refuses to stay lit means the heater really has failed, and that’s where we come in: we find the cause, give the quote, fix it on your approval and test it afterward.',
       },
       {
         title: 'Repair or Replace Your Water Heater in West End?',
@@ -42,11 +42,11 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in the West End?',
-        a: 'That depends on the part and the fuel. A thermocouple on a gas heater is a quicker job than electric elements, and a seized basement valve adds time. Owners get a flat rate after diagnosis and approve it first. No overtime fees.',
+        a: 'That depends on the part and the fuel. A thermocouple on a gas heater is a quicker job than electric elements, and a seized basement valve adds time. Owners get a flat rate after diagnosis and approve it first, with no overtime fees added.',
       },
       {
         q: 'Should a West End landlord repair or replace a water heater?',
-        a: 'Repair a tank that holds water and has one failed part. Replace one leaking from its body. With several units on separate tanks, we check each heater on the same visit and price them individually so you can plan replacements.',
+        a: 'Repair a tank that holds water and has one failed part, but replace one leaking from its body, because no part swap stops that. With several units on separate tanks, we check each heater on the same visit and price them individually, so you can plan replacements across the building.',
       },
       {
         q: 'Why does the hot water run out early, or not come at all?',

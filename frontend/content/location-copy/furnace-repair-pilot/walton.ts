@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Most Walton homes heat with electricity, not gas. Census figures show 59.3% electric and 36.8% gas, so a good share of our calls here are electric furnaces and heat pump air handlers rather than burners. The housing comes in two groups: older homes near Main Street, about one in five built before 1960, and the subdivisions that make up over half the city and went up after 2000. A few older houses still burn oil. We find what failed and price it before any work begins.',
+    'Most Walton homes heat with electricity, not gas. Census figures show 59.3% electric and 36.8% gas, so a good share of our calls here are electric furnaces and heat pump air handlers rather than burners. The age of the house adds another split, since the housing comes in two groups: older homes near Main Street, about one in five built before 1960, and the subdivisions that make up over half the city and went up after 2000. A few older houses still burn oil. Whatever the fuel, we find what failed and price it before any work begins.',
   emergencyParagraph:
-    'A furnace that fails in Walton is most serious when a baby, an older family member or someone sick is home. NOAA puts the normal January low at CVG near 23F, cold enough to threaten pipes in an unheated house. We repair electric and gas furnaces, and most calls get same-day service, weekends included.',
+    'A furnace that fails in Walton is most serious when a baby, an older family member or someone sick is home, and the cold brings a second risk: NOAA puts the normal January low at CVG near 23F, enough to threaten pipes in an unheated house. We repair electric and gas furnaces, and most calls get same-day service, weekends included.',
   commonIntro:
     'Walton furnaces split between electric systems in post-2000 subdivisions and older gas setups in the houses near Main Street. These calls come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'Why does my all-electric Walton heating bill jump in January?',
-      a: 'Electric heat works hardest in the coldest weeks, so some rise is normal. A big jump in an ordinary month is not. A burned-out element, a stuck relay or backup heat running constantly can all do it. Compare your Owen Electric or Duke Energy Kentucky bill against last winter, depending on which serves your street.',
+      a: 'Electric heat works hardest in the coldest weeks, so some rise is normal, but a big jump in an ordinary month is not. A burned-out element, a stuck relay or backup heat running constantly can all push the bill up. To spot the difference, compare your Owen Electric or Duke Energy Kentucky bill, depending on which serves your street, against last winter.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Check these before you book a visit. The thermostat should be on heat with batteries that aren’t dead. The switch at the furnace should be on, the breaker should be set, and the filter should be clean. Close the furnace door firmly, because most units stay off while it’s loose. If that restores heat, you don’t need us. Call when the breaker trips again, the air stays cool or the furnace makes a new noise. If you smell gas, leave without touching switches and call the gas company once you’re outside. Our technician tests the system, explains it, gets your price approved and runs a heating cycle after.',
+        body: 'Check these before you book a visit. The thermostat should be on heat with batteries that aren’t dead. At the furnace, the switch should be on, the breaker should be set, and the filter should be clean. Close the furnace door firmly too, because most units stay off while it’s loose. If that restores heat, you don’t need us. Call when the breaker trips again, the air stays cool or the furnace makes a new noise. If you smell gas, leave without touching switches and call the gas company once you’re outside. When we do come out, our technician tests the system, explains it, gets your price approved and runs a heating cycle after.',
       },
       {
         title: 'Repair or Replace Your Furnace in Walton?',
@@ -38,7 +38,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Walton Homeowners Call Us for Heating Repair',
     whyParagraph:
-      'Walton mixes electric heat in new subdivisions with gas and some oil in the old town, so we come ready for either. Technicians are licensed and background-checked, and you approve the price before work.',
+      'Walton mixes electric heat in new subdivisions with gas and some oil in the old town, so our technicians come ready for either. They are licensed and background-checked, and you approve the price before any work starts.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Walton?',
@@ -50,7 +50,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'Why is my Walton furnace blowing cold air?',
-        a: 'Check the thermostat is on heat, not fan, and look at the filter. Most Walton homes heat with electricity, and an electric furnace blowing cold usually has a failed element or relay. On a gas furnace, burners that light and quit usually mean a dirty flame sensor.',
+        a: 'Check the thermostat is on heat, not fan, and look at the filter, since either one can be the whole problem. If both are fine, the fuel tells you where to look next: most homes in Walton heat with electricity, and an electric furnace blowing cold usually has a failed element or relay. On a gas furnace, burners that light and quit usually mean a dirty flame sensor.',
       },
     ],
   },

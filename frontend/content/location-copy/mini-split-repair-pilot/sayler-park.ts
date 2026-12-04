@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'In Sayler Park, about half the houses predate 1940 by Census counts, and most were heated by a gas furnace or a boiler long before anyone cooled them. Ductless systems arrived later to cool upstairs bedrooms and attic rooms without tearing into plaster. That leaves copper line sets running up old siding and outdoor units squeezed between houses on hillside lots. We trace the fault, explain it in plain words and settle on a flat price with you first.',
   emergencyParagraph:
-    'Normal July highs reach 86F at CVG, by National Weather Service figures, and a second-floor bedroom here keeps that heat long after sunset. Grandparents and babies feel it first. If water is spreading across a plaster ceiling or a head gives off a burnt smell, switch off its breaker. Most calls get a technician the same day, weekends too.',
+    'Normal July highs reach 86F at CVG, by National Weather Service figures, and a second-floor bedroom here keeps that heat long after sunset, which grandparents and babies feel first when a mini split quits. A couple of failures call for action before we arrive: if water is spreading across a plaster ceiling or a head gives off a burnt smell, switch off its breaker. Most calls get a technician the same day, weekends too.',
   commonIntro:
     'Sayler Park is older, owner-occupied houses and a good number of two-family homes, with mini-splits added to cool the upper floors. Calls we get most:',
   localFaqs: [
@@ -38,11 +38,11 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Pre-war houses with ductless heads on the upper floors are routine work for us on the west side. You deal with a licensed, insured technician, a single flat price and no overtime fees on weekends.',
+      'Pre-war houses with ductless heads on the upper floors are routine work for us on the west side, so a setup like yours won’t be new to the technician. You deal with a licensed, insured technician, a single flat price and no overtime fees on weekends.',
     sharedFaqs: [
       {
         q: 'What does mini-split repair usually cost in Sayler Park?',
-        a: 'It varies with what failed and which part replaces it. A head mounted over a stairwell, or an outdoor unit perched on a steep slope, takes extra effort to reach. We pull the error code first. You get a single flat figure, and work begins only after you say yes.',
+        a: 'It varies with what failed and which part replaces it, so we pull the error code first to pin that down. Access matters too, since a head mounted over a stairwell, or an outdoor unit perched on a steep slope, takes extra effort to reach. Once we know both, you get a single flat figure, and work begins only after you say yes.',
       },
       {
         q: 'Should I fix or replace an aging mini-split in my house?',

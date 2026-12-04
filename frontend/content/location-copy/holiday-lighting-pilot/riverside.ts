@@ -12,7 +12,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'Renting in Riverside, whose permission do I need before holiday lights go up?',
-      a: 'Your landlord’s, before a clip touches roof, gutters or siding. Managed buildings route requests through the office. Unit owners under an association need its say on common exterior surfaces. After approval lands, we sketch the display, quote it and put both install and removal on our calendar.',
+      a: 'Your landlord’s, before a clip touches roof, gutters or siding. In a managed building the request goes through the office, and unit owners under an association need its say on common exterior surfaces. Once approval lands, we sketch the display, quote it and put both install and removal on our calendar.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Riverside',
-        body: 'Drivers on River Road look up at houses set into the bluff, so a sharp, level trace under the eaves carries most of the effect. Beyond that we work with whatever each house offers, perhaps framed windows, a lit porch rail, a front tree, or outdoor steps dropping toward the road. A glowing wreath and garland suit a door facing the river. Warm white or full color is your decision, as is which feature gets the spotlight. Gaps stay uniform corner to corner. Our commercial-grade bulbs outlast bargain sets, which often quit well before the season wraps up.',
+        body: 'Drivers on River Road look up at houses set into the bluff, so a sharp, level trace under the eaves carries most of the effect. Beyond that we work with whatever each house offers, perhaps framed windows, a lit porch rail, a front tree, or outdoor steps dropping toward the road, and a glowing wreath and garland suit a door facing the river. Warm white or full color is your decision, as is which feature gets the spotlight. Whatever you choose, gaps stay uniform corner to corner, and our commercial-grade bulbs outlast bargain sets, which often quit well before the season wraps up.',
       },
       {
         title: 'Safe Holiday Light Installation in Riverside',
-        body: 'Footing is the hard part on a bluff, and once ice coats the shingles, nobody belongs on that roof at all. Our installers handle every climb, sparing your household a cold, tilted ladder on uneven ground. First we visit the property and write up a quote, then settle the design together, and finally hang everything. Clips and fasteners are seated firmly enough to stay put through sleet and gusty storms. Most homes are a single day. Call early in autumn, since the calendar fills from November.',
+        body: 'Footing is the hard part on a bluff, and once ice coats the shingles, nobody belongs on that roof at all. Our installers handle every climb, sparing your household a cold, tilted ladder on uneven ground. First we visit the property and write up a quote, then settle the design together, and finally hang everything, with clips and fasteners seated firmly enough to stay put through sleet and gusty storms. Most homes take a single day, but call early in autumn, since the calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Riverside',
-        body: 'NOAA normals place the Cincinnati-area January low near 23°F, so our plugs and splices are rated for that cold and each exterior cord rides on GFCI-guarded outlets. Breakers share the draw, keeping the display steady. When a GFCI clicks off with each rain, or a plug turns warm, disconnect that strand. Mid-season failures bring a tech back, and removal is pinned down during booking.',
+        body: 'NOAA normals place the Cincinnati-area January low near 23°F, so our plugs and splices are rated for that cold and each exterior cord rides on GFCI-guarded outlets, with breakers sharing the draw to keep the display steady. If a GFCI still clicks off with each rain, or a plug turns warm, disconnect that strand and let us know, because mid-season failures bring a tech back. Removal is pinned down during booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Holiday Lighting',

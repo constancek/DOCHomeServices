@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'In Southgate, pre-1940 houses sit beside a long run of 1980s and 1990s homes, and apartment buildings hold about four of every ten units, Census figures show. More than half of homes heat with electricity, which leans on a panel hard on January mornings. Some older houses may still keep fuses or a first breaker box. We test each breaker, check what feeds them and look at the meter base before talking price. If one breaker is the culprit, that’s the repair we quote, at a fixed figure.',
+    'In Southgate, pre-1940 houses sit beside a long run of 1980s and 1990s homes, and apartment buildings hold about four of every ten units, Census figures show. More than half of homes heat with electricity, which leans on a panel hard on January mornings, and some older houses may still keep fuses or a first breaker box carrying that load. So before talking price, we test each breaker, check what feeds them and look at the meter base. If one breaker is the culprit, that’s the repair we quote, at a fixed figure.',
   emergencyParagraph:
-    'Phone us today about a panel that’s humming, scorched or warm, burning smells, sparks, or a breaker that won’t stay up after a reset. Keep hands off a wet panel. Shut a breaker off only when you’re dry and the box isn’t hot. Smoke means calling 911 from outside. We arrive same day on most calls, weekends included.',
+    'Phone us today about a panel that’s humming, scorched or warm, burning smells, sparks, or a breaker that won’t stay up after a reset. Until we get there, keep hands off a wet panel, and shut a breaker off only when you’re dry and the box isn’t hot. Smoke means calling 911 from outside. We arrive same day on most calls, weekends included.',
   commonIntro:
     'Southgate has old houses, newer ones and plenty of apartments, and these are the panel complaints we hear across all three:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Southgate',
-        body: 'Our test, not the building’s age, makes the call in Southgate. A failed breaker, one connection gone loose or brown from heat, or a single bad circuit is fixed and the panel stays. A box still on fuses, one with every slot taken, char or heat damage on the bus, or a model nobody stocks breakers for anymore should come out. Each option gets its own price, and the decision is yours. Before phoning, cycle any tripped breaker off and on to see if it holds. Then check the GFCI outlets in baths, the kitchen, the garage and outside, because a single trip can black out others.',
+        body: 'Our test, not the building’s age, makes the call in Southgate. A failed breaker, one connection gone loose or brown from heat, or a single bad circuit is fixed and the panel stays. A box still on fuses, one with every slot taken, char or heat damage on the bus, or a model nobody stocks breakers for anymore should come out. Each option gets its own price, and the decision is yours. Before phoning, run two quick checks: cycle any tripped breaker off and on to see if it holds, then check the GFCI outlets in baths, the kitchen, the garage and outside, because a single trip can black out others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Southgate',
-        body: 'We size from the load the house actually carries, electric heat counted in, plus anything new you have planned. The old panel’s rating is not the target. If the meter base or the service line coming in also needs replacing, the job gets bigger, and you’ll see that in writing first. The electric utility handles cutting and restoring power for the changeover. Our team pulls the permit and arranges the inspection.',
+        body: 'We size from the load the house actually carries, electric heat counted in, plus anything new you have planned, rather than matching the old panel’s rating. If the meter base or the service line coming in also needs replacing, the job gets bigger, and you’ll see that in writing first. For the changeover itself, the electric utility handles cutting and restoring power, while our team pulls the permit and arranges the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Electrical Panel Replacement',

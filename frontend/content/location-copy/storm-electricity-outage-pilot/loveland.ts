@@ -33,11 +33,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Loveland',
-        body: 'Give any wire across the lawn the respect you would give a live one. Keep the family and the dog well back, leave the fallen limb where it landed, and let 911 and the power company take the first calls. A portable generator works outdoors, far from windows, with cords run directly to a few appliances. Connected to an outlet or the panel without a transfer switch, it can energise the wire the line crew is handling and kill a lineworker. If the main breaker kicks off a second time, quit resetting it. Ring us about the mast before you haul brush.',
+        body: 'Give any wire across the lawn the respect you would give a live one. Keep the family and the dog well back, leave the fallen limb where it landed, and let 911 and the power company take the first calls. If you run a portable generator, it belongs outdoors, far from windows, with cords run directly to a few appliances, because connected to an outlet or the panel without a transfer switch, it can energize the wire the line crew is handling and kill a lineworker. If the main breaker kicks off a second time, quit resetting it, and ring us about the mast before you haul brush away from the house.',
       },
       {
         title: 'Surge Damage After a Storm in Loveland',
-        body: 'After lightning strikes close by, the outage is often cheaper than the damage it leaves indoors. Furnace controls, heat pump inverters, cooktops and televisions usually take the spike first. Since your service is being rebuilt anyway, that same visit is the moment for a whole-home surge protector at the panel, and it is the lowest-priced protection we put in, and it covers the whole house.',
+        body: 'After lightning strikes close by, the outage is often cheaper than the damage it leaves indoors, because furnace controls, heat pump inverters, cooktops and televisions usually take the spike first. Since your service is being rebuilt anyway, that same visit is the moment for a whole-home surge protector at the panel. It is the lowest-priced protection we put in, and it covers the whole house.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Call Us After a Storm',
@@ -50,11 +50,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Does my insurer need anything from you after a storm in Loveland?',
-        a: 'Yes, and we supply it. Damage on the homeowner’s side of the meter goes to your own insurance company, not the utility, and adjusters normally want photographs from before the repair plus an itemised invoice. Qualifying homeowners can also finance the work.',
+        a: 'Yes, and we supply it. Damage on the homeowner’s side of the meter goes to your own insurance company, not the utility, and adjusters normally want photographs from before the repair plus an itemized invoice, both of which we hand over. Qualifying homeowners in Loveland can also finance the work.',
       },
       {
         q: 'How quickly can you come out after a storm in Loveland?',
-        a: 'Quickest if you call first thing. The whole area tends to ring the same morning, and inspection appointments fill fast. We still reach most calls that same day, and the repair rarely takes more than a single day once begun.',
+        a: 'Quickest if you call first thing, because the whole area tends to ring the same morning after a storm and inspection appointments fill fast. Even with that rush, we still reach most calls that same day, and once begun, the repair rarely takes more than a single day.',
       },
     ],
   },

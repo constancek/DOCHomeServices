@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Golf Manor is a small village almost ringed by Pleasant Ridge and Roselawn, and its emergencies usually start in postwar plumbing shared between neighbors. Census figures put the median build year at 1954 and show nearly half the units in two-family or three-to-four-unit buildings, with renters in about half the homes. So this page is for owners, landlords and the tenants who report trouble to them, closing the fixture valve if water spreads. We halt the leak first, then agree one price before repairing anything.',
+    'Golf Manor is a small village almost ringed by Pleasant Ridge and Roselawn, and its emergencies usually start in postwar plumbing shared between neighbors. Census figures put the median build year at 1954 and show nearly half the units in two-family or three-to-four-unit buildings, with renters in about half the homes, so one failure can involve more than one household. This page is for owners, landlords and the tenants who report trouble to them, and a tenant can close the fixture valve if water spreads while the owner calls. We halt the leak first, then agree one price before repairing anything.',
   emergencyParagraph:
-    'Sewage seeping out of a tub drain in a unit where kids play, or a line splitting above a neighbor’s unit, gets costlier each hour. Cincinnati averages about 100 freezing nights a year, and 1950s pipe against an outside wall tends to go first. Most calls in Golf Manor get a plumber that day, weekends included.',
+    'Sewage seeping out of a tub drain in a unit where kids play, or a line splitting above a neighbor’s unit, gets costlier each hour. Splits are likeliest in deep cold: Cincinnati averages about 100 freezing nights a year, and 1950s pipe against an outside wall tends to go first. Most calls in Golf Manor get a plumber that day, weekends included.',
   commonIntro:
     'Postwar single houses sit beside doubles and fourplexes across Golf Manor, about half of them rented. The four calls below come up most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Golf Manor',
-        body: 'Shut the main valve first. In postwar houses in Golf Manor, it usually sits where the water line enters, and each apartment has stops under its sinks and behind the toilet. Leave the affected fixtures alone, move belongings off wet floors and keep kids and pets away from sewage. If you catch a whiff of gas, leave the building and call the gas utility or 911 from outside. We can stay on the line and guide you.',
+        body: 'Shut the main valve first. In postwar houses in Golf Manor, it usually sits where the water line enters, and each apartment has stops under its sinks and behind the toilet, so one fixture can be isolated if the main is out of reach. Then leave the affected fixtures alone, move belongings off wet floors and keep kids and pets away from sewage. If you catch a whiff of gas, leave the building and call the gas utility or 911 from outside. We can stay on the line and guide you through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Call Us for Emergency Plumbing',

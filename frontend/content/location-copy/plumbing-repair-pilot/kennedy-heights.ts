@@ -4,13 +4,13 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'Across Kennedy Heights, a plumbing fault often belongs to two households, upstairs and down. Barely half the homes are single houses. The remainder are doubles and modest apartment buildings, where a cracked toilet seal on one level stains the ceiling of the next. Census counts set the median house at 1944, and many stop valves and faucet bodies have been coaxed along by several owners since. Homeowners, landlords and renters all reach us. We pin down the fault, offer one fixed price and start after you approve.',
   emergencyParagraph:
-    'A failed supply connection or an overflowing toilet on the second story soaks the downstairs ceiling, widening by the hour. Close the main and walk older relatives around any puddle. National Weather Service records place the first freeze near October 25, when piping in exterior walls becomes vulnerable. We usually fix it the same day, weekends included.',
+    'A failed supply connection or an overflowing toilet on the second story soaks the downstairs ceiling, and the stain widens by the hour. Close the main and walk older relatives around any puddle. Cold weather brings its own risk, since National Weather Service records place the first freeze near October 25, when piping in exterior walls becomes vulnerable. In either case, we usually fix it the same day, weekends included.',
   commonIntro:
     'Among the doubles, small apartment buildings and single houses of Kennedy Heights, these signs bring most calls:',
   localFaqs: [
     {
       q: 'Water from the upstairs unit is staining my ceiling in Kennedy Heights. What happens next?',
-      a: 'Alert the owner or manager immediately, and close the upstairs fixture’s valve if someone can get to it. We follow the water back to the toilet, tub or line responsible, repair it at the source and show both households the worn part. For rentals, the landlord schedules and approves the work.',
+      a: 'Alert the owner or manager immediately, and close the upstairs fixture’s valve if someone can get to it so less water reaches your ceiling. We then follow the water back to the toilet, tub or line responsible, repair it at the source and show both households the worn part. In rentals, the landlord schedules and approves that work.',
     },
     {
       q: 'In Kennedy Heights, does the water make fixtures wear out faster?',
@@ -41,7 +41,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Kennedy Heights',
-        body: 'When one faucet in a double runs thin, unscrew and rinse its aerator. When flow is weak at every faucet, suspect the feed into the building. A sink that stops up again shortly after clearing usually has a gunked trap or a restriction deeper down. We determine which, even out pressure between upstairs and downstairs and offer preventive checkups, so neither unit calls us twice.',
+        body: 'When one faucet in a double runs thin, unscrew and rinse its aerator. Weak flow at every faucet is a bigger matter, and it points to the feed into the building. A sink that stops up again shortly after clearing usually has a gunked trap or a restriction deeper down. We determine which of these it is, even out pressure between upstairs and downstairs and offer preventive checkups, so neither unit calls us twice.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Plumbing Repair',
@@ -54,7 +54,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'How do you set the price for plumbing repair in Kennedy Heights?',
-        a: 'Diagnosis comes first. After that, you receive a single fixed figure reflecting the fixture or line and how hard it is to get at. Each unit of a double gets its own price. No work begins without approval, and Saturdays or Sundays carry no premium.',
+        a: 'We diagnose first, and after that you receive a single fixed figure reflecting the fixture or line and how hard it is to get at. In a double, each unit gets its own price. No work begins without approval, and that figure carries no premium on Saturdays or Sundays.',
       },
       {
         q: 'Do you repair toilets in Kennedy Heights or put in new ones?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Across the few hundred homes in Linwood, a fixture call usually follows a kitchen or bath redo that leaves the old ceiling light looking stranded. Census figures date the median house to 1938, and more than four in five went up by 1939, so lath plaster, iron boxes and two-wire circuits without a ground are what we plan for. Roughly three in ten are doubles, and just over half are rented. We open the box, test the circuit, then give a fixed price before any plaster is disturbed.',
+    'Across the few hundred homes in Linwood, a fixture call usually follows a kitchen or bath redo that leaves the old ceiling light looking stranded. Census figures date the median house to 1938, and more than four in five went up by 1939, so lath plaster, iron boxes and two-wire circuits without a ground are what we plan for. Roughly three in ten are doubles and just over half are rented, and every one gets the same process: we open the box, test the circuit, then give a fixed price before any plaster is disturbed.',
   commonIntro:
     'Around Linwood, nearly every light fixture call is one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const linwood: LocationServiceCopy = {
     },
     {
       q: 'Can both units of my double in Linwood get new lights at once?',
-      a: 'Yes, upstairs and downstairs together on one trip. Ohio’s ORC 5321.04 (A)(4) expects a landlord to keep furnished electrical fixtures in good and safe working order. Our part ends at the wiring, and leases remain your business. Tenants need your nod before swapping anything beyond a bulb.',
+      a: 'Yes, upstairs and downstairs together on one trip. Ohio’s ORC 5321.04 (A)(4) expects a landlord to keep furnished electrical fixtures in good and safe working order, so the lights in both units are yours to replace, and tenants need your nod before swapping anything beyond a bulb. Our part ends at the wiring, and leases remain your business.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Linwood',
-        body: 'Lowering an old fixture in a house built before the war reveals a lot about the ceiling. If the light isn’t working, try another bulb, flip the wall switch, look at the breaker, and confirm any dimmer is designed for LED bulbs. With the canopy down, we examine the iron box, how it’s anchored in lath or framing, the cloth or rubber insulation and whether grounding exists. Code shortfalls are corrected first. The replacement then goes up tight, splices are made properly, and we try it from the switch.',
+        body: 'Lowering an old fixture in a house built before the war reveals a lot about the ceiling. Before you call about a light that isn’t working, try another bulb, flip the wall switch, look at the breaker, and confirm any dimmer is designed for LED bulbs. When the fixture does come down, we examine the iron box with the canopy off, how it’s anchored in lath or framing, the cloth or rubber insulation and whether grounding exists. Code shortfalls are corrected first, and only then does the replacement go up tight, with splices made properly, before we try it from the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Linwood',
@@ -35,7 +35,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Linwood',
-        body: 'LED bulbs suit almost every fixture sold today, using little electricity, staying cool, lasting for years and shining steadily. A remodeled kitchen does best with ceiling light plus task light over the counters, or pendants above an island. A dining room wants the table lit. Narrow stairs and halls in these old doubles need fixtures placed so no step falls into shadow.',
+        body: 'LED bulbs suit almost every fixture sold today, using little electricity, staying cool, lasting for years and shining steadily. Where the light lands matters as much as the bulb. A remodeled kitchen does best with ceiling light plus task light over the counters, or pendants above an island, while a dining room wants the table itself lit. Narrow stairs and halls in these old doubles need fixtures placed so no step falls into shadow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Light Fixtures',

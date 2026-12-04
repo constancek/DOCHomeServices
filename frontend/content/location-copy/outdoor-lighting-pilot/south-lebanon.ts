@@ -12,7 +12,7 @@ export const southLebanon: LocationServiceCopy = {
     },
     {
       q: 'Does a rental home in South Lebanon need the landlord’s permission for new outdoor lights?',
-      a: 'Yes. Under Ohio’s ORC 5321.04 (A)(4), a landlord must keep supplied electrical fixtures in good and safe working order, which makes any new porch lamp, garden lighting or circuit a decision for whoever owns the house, and that person books it. Tenants may still replace bulbs. We install lights, not leases.',
+      a: 'Yes. Under Ohio’s ORC 5321.04 (A)(4), a landlord must keep supplied electrical fixtures in good and safe working order, which makes any new porch lamp, garden lighting or circuit a decision for whoever owns the house, and that person books it. Tenants may still replace bulbs themselves. Our part is the installation once the owner calls, not the lease.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in South Lebanon',
-        body: 'Cable trenched through a new lawn meets frost heave and string trimmers, and NOAA’s January low of about 23°F explains why every splice gets a sealed connector. We lay direct-burial cable only. Added outdoor receptacles carry GFCI, and a dedicated circuit appears only where the load demands one. On South Main and King Avenue, where the Little Miami has reached basements, keep any transformer mounted high on the wall. We pull a permit wherever one applies.',
+        body: 'Cable trenched through a new lawn meets frost heave and string trimmers, and NOAA’s January low of about 23°F explains why every splice gets a sealed connector and why we lay direct-burial cable only. Added outdoor receptacles carry GFCI, and a dedicated circuit appears only where the load demands one. On South Main and King Avenue, where the Little Miami has reached basements, high water is a real concern, so keep any transformer mounted high on the wall. We pull a permit wherever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const southLebanon: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does outdoor lighting installation cost in South Lebanon?',
-        a: 'The figure rests on how many lamps you want and which kind, house current on the siding or low voltage across the lawn, the length of cable from the nearest feed, how much gets trenched and whether a new circuit is required. One flat price comes first, and qualifying homeowners may finance it.',
+        a: 'The figure rests on how many lamps you want and which kind, house current on the siding or low voltage across the lawn. Beyond the fixtures, it depends on the length of cable from the nearest feed, how much gets trenched and whether a new circuit is required. We work through those details and give you one flat price first, and qualifying homeowners may finance it.',
       },
       {
         q: 'How long will my outdoor lighting project in South Lebanon take?',

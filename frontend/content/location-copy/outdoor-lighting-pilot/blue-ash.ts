@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'In Blue Ash, the median house dates from 1981, per Census figures, which usually means a wide lawn, shade trees planted when the place was new and only the lamps the builder screwed in beside each door. Those trees have grown tall since, and after sundown they and the beds beneath them simply vanish. Roughly one household in three rents, many inside big complexes whose managers look after shared grounds. Before a spade touches turf, we pace the property, load-test the circuit and give you a number.',
+    'In Blue Ash, the median house dates from 1981, per Census figures, which usually means a wide lawn, shade trees planted when the place was new and only the lamps the builder screwed in beside each door. Those trees have grown tall since, and after sundown they and the beds beneath them simply vanish. Roughly one household in three rents, many inside big complexes whose managers look after shared grounds, so some of our outdoor work here gets planned with a manager rather than an owner. Either way, before a spade touches turf, we pace the property, load-test the circuit and give you a number.',
   commonIntro:
     'Wide lots, grown-up trees and a back deck describe most of the properties we light in this city, and owners point us toward these problems first.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Blue Ash',
-        body: 'January nights here average about 23°F, per NOAA, and freeze-thaw cycles pry open any splice left unsealed. We bury outdoor-rated cable, seal every joint, put GFCI protection on the run and add a dedicated circuit if the new load calls for it. Trenching is priced before it starts. Permits for electrical work come from the City of Blue Ash Community Development department, and we file one whenever the job needs it.',
+        body: 'January nights here average about 23°F, per NOAA, and freeze-thaw cycles pry open any splice left unsealed. So we bury outdoor-rated cable, seal every joint, put GFCI protection on the run and add a dedicated circuit if the new load calls for it, with any trenching priced before it starts. Permits for electrical work come from the City of Blue Ash Community Development department, and we file one whenever the job needs it.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Outdoor Lighting',

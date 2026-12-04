@@ -8,7 +8,7 @@ export const glendale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you add a vent to a house in the historic district in Glendale?',
-      a: 'Usually. If the new cap would show from the street, we talk to the village before doing anything. We also try to tuck the vent where it won’t be seen, like a rear roof slope or a side wall near the back of the house.',
+      a: 'Usually. If the new cap would show from the street, we talk to the village before doing anything. To keep the house’s face unchanged, we also try to tuck the vent where it won’t be seen, like a rear roof slope or a side wall near the back of the house.',
     },
     {
       q: 'How do you install a bathroom fan without damaging plaster in Glendale?',
@@ -35,16 +35,16 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Glendale',
-        body: 'Older kitchens in Glendale were sometimes redone with a range hood that just filters and recirculates, or with nothing above the stove. Cooking still puts steam, heat and grease into the room, and the grease ends up as a film on cabinet doors and plaster. We repair the kitchen exhaust fan you have or replace it, and run its duct out of the house. A vented kitchen is cooler to cook in and easier to wipe down.',
+        body: 'Older kitchens in Glendale were sometimes redone with a range hood that just filters and recirculates, or with nothing above the stove. Cooking still puts steam, heat and grease into the room, and the grease ends up as a film on cabinet doors and plaster. We repair the kitchen exhaust fan you have or replace it, and run its duct out of the house, so the kitchen is cooler to cook in and the cabinets wipe down easier.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before anyone mentions a new fan, a licensed electrician finds where yours sends its air. Repair wins when it’s the better deal. A replacement gets code-compliant wiring and a sealed outdoor duct, at a figure you’ve agreed to.',
+      'Before anyone mentions a new fan, a licensed electrician finds where yours sends its air. If repair is the better deal, repair wins, and if not, the replacement gets code-compliant wiring and a sealed outdoor duct, at a figure you’ve agreed to.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a bathroom fan in Glendale?',
-        a: 'You get a fixed figure once we’ve seen where the air goes, and you agree to it before any plaster is cut. Wiring access, the route the duct takes outside, the fan you settle on and any repair to the exterior cap set the number. Careful work in old plaster can add to it. Qualifying homeowners can finance.',
+        a: 'You get a fixed figure once we’ve seen where the air goes, and you agree to it before any plaster is cut. The number comes from wiring access, the route the duct takes outside, the fan you settle on and any repair to the exterior cap, and careful work in old plaster can add to it. If the total is more than you want to pay at once, qualifying homeowners can finance.',
       },
       {
         q: 'How long does adding a bathroom fan take in Glendale?',

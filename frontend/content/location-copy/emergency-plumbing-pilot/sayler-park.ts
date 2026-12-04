@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park sits at the city’s western edge, hemmed in by steep hills and a busy highway, and about half its homes date from 1939 or earlier. In houses that old, a plumbing emergency usually means a line that froze and split in a cold snap or a drain that finally gave out. Close to two in three homes are detached houses, and others are split into upper and lower units, where a leak upstairs lands downstairs. We stop the water first and set a fixed price before repairing.',
   emergencyParagraph:
-    'Wastewater rising in the tub of a home with toddlers, or water cascading from a burst line into the room below, turns worse hour after hour. With about 100 freezing nights by NOAA normals, pipe along an outside wall can split on a bitter night. In Sayler Park, most calls end with a plumber there that day, Sundays included.',
+    'Wastewater rising in the tub of a home with toddlers, or water cascading from a burst line into the room below, turns worse hour after hour. Winter brings its own version, since with about 100 freezing nights by NOAA normals, pipe along an outside wall can split on a bitter night. In Sayler Park, most calls end with a plumber there that day, Sundays included.',
   commonIntro:
     'Houses built before the war, many of them owner-occupied and some split into upper and lower units, account for most of the emergencies we see in Sayler Park.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const saylerPark: LocationServiceCopy = {
     },
     {
       q: 'How quickly can an emergency plumber get out to Sayler Park?',
-      a: 'Yes. Being the westernmost neighborhood in the city doesn’t slow us down much. Most calls in Sayler Park get a plumber that day, often within hours, Saturdays and Sundays included, and we talk you through shutting the water off while the plumber is driving out.',
+      a: 'Usually that same day, often within hours, Saturdays and Sundays included. Being the westernmost neighborhood in the city doesn’t slow us down much, and while the plumber is driving out to Sayler Park, we talk you through shutting the water off so the damage stops spreading.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Sayler Park',
-        body: 'Drain trouble ranks second in Sayler Park. When an older drain line clogs or breaks, sewage can push up through a tub or floor drain, and slow drains in every room at once point to a blocked main. If it plugs up again after we clear it, we put a camera in to see why. A heater that leaks from the tank or stops heating gets fixed, or swapped for a new tank or tankless unit before we leave. A running toilet and a sudden drop in pressure all over the house count as emergencies too. Safety comes first, and the lasting repair follows.',
+        body: 'Drain trouble ranks second in Sayler Park. When an older drain line clogs or breaks, sewage can push up through a tub or floor drain, and slow drains in every room at once point to a blocked main. If it plugs up again after we clear it, we put a camera in to see why. Water heaters make up another share of the calls, and one that leaks from the tank or stops heating gets fixed, or swapped for a new tank or tankless unit before we leave. A running toilet and a sudden drop in pressure all over the house count as emergencies too. With every one of these, safety comes first, and the lasting repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Sayler Park',
-        body: 'Twist the valve on the incoming service pipe shut, usually found beside the meter in these older houses. If another household shares the house, tell them to stop running taps too. Leave sinks, tubs and toilets that are backing up alone, and keep kids and pets out of reach of sewage. Gas in the air means getting outside first and ringing the gas utility or 911 from the street. We stay on the call until the plumber knocks.',
+        body: 'Start by twisting the valve on the incoming service pipe shut; in these older houses it’s usually found beside the meter. If another household shares the house, tell them to stop running taps too, since their water feeds the same leak. Leave sinks, tubs and toilets that are backing up alone, and keep kids and pets out of reach of sewage. Gas in the air changes the order: get outside first and ring the gas utility or 911 from the street. Whatever you’re dealing with, we stay on the call until the plumber knocks.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sayler Park Call Us for Emergency Plumbing',

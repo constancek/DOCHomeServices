@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills was laid out starting in 1926, and its median home dates to 1953, by Census count. About a third of houses predate 1940 and nearly as many came in the two decades after, so plenty keep a panel chosen when a kitchen held a range, a fridge and little else. Owners of the one in five built after 2000 call about adding a charger or heat pump. We test the panel, each breaker, the feeders and the meter base before quoting. Sometimes the honest fix is one breaker.',
+    'Park Hills was laid out starting in 1926, and its median home dates to 1953, by Census count. About a third of houses predate 1940 and nearly as many came in the two decades after, so plenty keep a panel chosen when a kitchen held a range, a fridge and little else. Owners of the one in five built after 2000 call about adding a charger or heat pump. We test the panel, each breaker, the feeders and the meter base before quoting, and sometimes that testing shows the honest fix is one breaker.',
   emergencyParagraph:
-    'Get help today if the panel is warm, sizzles, smells charred, has blackened breakers or throws sparks, or a breaker won’t hold. Keep back from a wet panel. Switch off a breaker only while dry, and never a hot one. If there’s smoke or fire, get everyone out and call 911. Same day on most calls, weekends included.',
+    'Get help today if the panel is warm, sizzles, smells charred, has blackened breakers or throws sparks, or a breaker won’t hold. Keep back from a wet panel, and switch off a breaker only while you’re dry, never a hot one. If there’s smoke or fire, get everyone out and call 911. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'On the hillside streets of Park Hills, in houses from the 1920s to newer builds, these are the panel warnings we hear about:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Park Hills',
-        body: 'A house from the 1940s or 1950s here usually needs one thing from a new panel, and that’s space. Central air, an electric range, an EV charger in the garage, a hot tub out back or a heat pump each want their own circuit, and the new panel gives them that without the rest of the house going dark. Fuses get swapped for breakers. Every circuit is labeled in plain words. Many homes here are owner-occupied and eventually sold, and a buyer’s home inspector always opens the panel, so a new one saves a conversation.',
+        body: 'A house from the 1940s or 1950s here usually needs one thing from a new panel, and that’s space. Central air, an electric range, an EV charger in the garage, a hot tub out back or a heat pump each want their own circuit, and the new panel gives them that without the rest of the house going dark. While it goes in, fuses get swapped for breakers and every circuit is labeled in plain words. The new panel helps later too, because many homes here are owner-occupied and eventually sold, and a buyer’s home inspector always opens the panel, so a new one saves a conversation.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Park Hills',
-        body: 'A house built in 1953 can keep its panel for good if the panel itself is sound, so we judge the box, not the age of the street. Small faults get fixed in place. That covers a dead breaker, a lug that loosened and cooked, or a single bad run of wire. Bigger ones mean a swap. Think screw-in fuses, a box with zero spare slots and new circuits on the way, melted or scorched parts, or a make nobody stocks parts for. You see both prices. First, push the tripped handle fully off and back on, then test every GFCI, because one can quietly cut others.',
+        body: 'A house built in 1953 can keep its panel for good if the panel itself is sound, so we judge the box, not the age of the street. Small faults get fixed in place, such as a dead breaker, a lug that loosened and cooked, or a single bad run of wire. Bigger ones mean a swap, and those include screw-in fuses, a box with zero spare slots and new circuits on the way, melted or scorched parts, or a make nobody stocks parts for. Either way you see both prices. Before calling, push the tripped handle fully off and back on, then test every GFCI, because one can quietly cut others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Park Hills',
-        body: 'We add up what the house runs today and what you have planned, a garage charger, a heat pump, a finished basement, and pick the panel from that total, never from the label on the old box. A worn meter base or service drop adds to the scope. Duke Energy Kentucky owns that gear and kills and restores service for the swap. We pull the permit and meet the inspector at the end.',
+        body: 'We add up what the house runs today and what you have planned, a garage charger, a heat pump, a finished basement, and pick the panel from that total, never from the label on the old box. If the meter base or service drop is worn, that adds to the scope, and because Duke Energy Kentucky owns that gear, it kills and restores service for the swap. We pull the permit and meet the inspector at the end.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Electrical Panel Replacement',

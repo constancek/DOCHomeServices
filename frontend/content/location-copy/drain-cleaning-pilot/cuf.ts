@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'Drain cleaning across CUF is landlord work more than homeowner work. Census figures show over four in five homes here are rented, and roughly four in ten went up before 1940, especially in Fairview and the west side of Clifton Heights. Those older two-families and walk-ups often run several units into one cast-iron stack, so a grease plug from one kitchen can surface in another tenant’s tub. This page speaks to owners and managers, and to tenants, who should tell management. The owner approves a flat rate before any work.',
   emergencyParagraph:
-    'Raw sewage coming up a floor drain can make small kids and anyone with a weakened immune system sick, and it climbs into drywall as it sits. CUF is inside the city, so the Metropolitan Sewer District asks that backups be reported within 48 hours. The whole building should hold off on water. Most clear the same day, weekends included.',
+    'Raw sewage coming up a floor drain can make small kids and anyone with a weakened immune system sick, and it climbs into drywall as it sits. Until the line is open, the whole building should hold off on water. Because CUF is inside the city, the Metropolitan Sewer District asks that backups be reported within 48 hours. Most clear the same day, weekends included.',
   commonIntro:
     'Between the UC campus and the hillside streets toward McMicken, owners in CUF get these four drain complaints from tenants more than any others.',
   localFaqs: [

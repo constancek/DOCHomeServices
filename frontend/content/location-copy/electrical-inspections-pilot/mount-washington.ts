@@ -27,7 +27,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before you book, try the easy things. Push the reset button on any GFCI outlet in the bathroom, kitchen, garage or outside, since one of them can kill power to outlets in other rooms. If a breaker tripped once and holds after you flip it back, leave it. Check the bulb, and the wall switch, before blaming a fixture. You do want an inspection when there is no record of electrical work since the house was built, when lights flicker across several rooms, or when cords have become the wiring. Planning a heat pump, an addition or a charger in Mount Washington is a good reason too.',
+        body: 'A few easy checks come before booking. Push the reset button on any GFCI outlet in the bathroom, kitchen, garage or outside, since one tripped GFCI can kill power to outlets in other rooms too. If a breaker tripped once and holds after you flip it back, leave it be, and when a fixture goes dark, check the bulb and the wall switch before blaming the fixture itself. An inspection earns its keep in other situations: when there is no record of electrical work since the house was built, when lights flicker across several rooms at once, or when extension cords have quietly become the wiring. Planning a heat pump, an addition or a charger in Mount Washington is a good reason too, because each one adds load that the existing panel and circuits have to carry.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Washington?',
@@ -36,7 +36,7 @@ export const mountWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Washington Homeowners and Landlords Call Us',
     whyParagraph:
-      '40.6% of Mount Washington homes are rented, so we work for owners and landlords alike. Every one of our technicians is licensed, insured, background-checked and drug-tested, and nothing starts without your approval.',
+      'In Mount Washington, 40.6% of homes are rented, so we work for owners and landlords alike. Whoever books us, every one of our technicians is licensed, insured, background-checked and drug-tested, and nothing starts without your approval.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Mount Washington?',
@@ -48,7 +48,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Am I stuck hiring you for the fixes?',
-        a: 'Not at all. The paperwork is yours from the moment we leave, and a Mount Washington owner can pass it to whatever licensed contractor they trust. Prefer us? Every line item is priced flat in advance, you tick the ones to do, and panel jobs can be financed.',
+        a: 'Not at all. The paperwork is yours from the moment we leave, and a Mount Washington owner can pass it to whatever licensed contractor they trust. If you’d rather we do the work, every line item is priced flat in advance, you tick the ones to do, and panel jobs can be financed.',
       },
     ],
   },

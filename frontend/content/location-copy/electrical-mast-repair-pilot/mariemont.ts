@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mary Emery’s planned village broke ground in 1923, and much of it still stands. Census figures put upward of a third of the village’s homes at 1939 or earlier, with roughly another quarter added during the 1940s. Plenty of those roofs have a mast poking through them, with flashing and cable of the same vintage. Townhouses and some apartment blocks sit among the detached homes. Every job starts with a look at the full service entrance, and the flat price is yours to approve first.',
+    'Mary Emery’s planned village broke ground in 1923, and much of it still stands. Census figures put upward of a third of the village’s homes at 1939 or earlier, with roughly another quarter added during the 1940s, so plenty of those roofs have a mast poking through them, with flashing and cable of the same vintage. Townhouses and some apartment blocks sit among the detached homes, and we treat their service entrances the same way. Every job starts with a look at the full service entrance, and the flat price is yours to approve first.',
   emergencyParagraph:
     'A limb that has wrenched the mast off the wall, a weatherhead spitting sparks, or lights out in half the rooms means you want us there now. Wires down in the yard can still be energized, so keep your distance and phone Duke Energy Ohio. On the homeowner’s end, most calls get a same-day visit, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Mariemont',
-        body: 'When a storm rolls through the village, the mast usually takes the beating, not the pole. A branch resting on the overhead wires drags sideways on the pipe bolted to your roof. Gusts do the same work more slowly. Once the pipe leans far enough, the roof seal opens or the wire clamp loosens, rain finds its way in, and the power company refuses to reconnect until the damage is put right. On the homeowner’s portion, storm damage goes to your insurer instead of the utility. When the limbs stop falling, stand on the front walk and see whether the mast still points straight up.',
+        body: 'When a storm rolls through the village, the mast usually takes the beating, not the pole. A branch resting on the overhead wires drags sideways on the pipe bolted to your roof, and gusts do the same work more slowly. Once the pipe leans far enough, the roof seal opens or the wire clamp loosens, rain finds its way in, and the power company refuses to reconnect until the damage is put right. Because the mast sits on the homeowner’s portion of the service, that storm damage goes to your insurer instead of the utility. When the limbs stop falling, stand on the front walk and see whether the mast still points straight up.',
       },
       {
         title: 'The Utility’s Side and Yours in Mariemont',
@@ -54,7 +54,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'Is a storm likely to damage an older service mast?',
-        a: 'Storms are behind more mast calls than age is. A fallen limb resting on the overhead wires levers the pipe sideways, the roof flashing pulls loose, and rain runs inside the cable down to the meter. Steady wind can manage the same slowly. Damage on your side becomes an insurance question, never the utility’s.',
+        a: 'Storms are behind more mast calls than age is. A fallen limb resting on the overhead wires levers the pipe sideways, the roof flashing pulls loose, and rain runs inside the cable down to the meter, while steady wind can manage the same damage slowly. Because the mast sits on your side of the connection, damage there becomes an insurance question, never the utility’s.',
       },
     ],
   },

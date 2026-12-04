@@ -4,13 +4,13 @@ export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
     'Behind the Ohio River levee, Lawrenceburg is a town of apartment blocks as much as houses, and that shapes nearly every emergency we answer here. Over a third of its homes are in buildings with five or more units, where one cracked riser can wet several households. The rest stretch from prewar downtown blocks to recent townhomes, and Census figures give 1983 as the middle year. About four households in ten rent. We halt the leak, then agree a fixed price.',
   emergencyParagraph:
-    'Upstairs in an apartment block, a pipe that gives way spills into whoever lives underneath, and plaster and light fittings take more damage the longer the valve stays open. A ground-floor tub filling with sewage can’t wait either. Exposed lines crack once nights stay below freezing. Our plumbers reach most callers the same day, weekends too.',
+    'Upstairs in an apartment block, a pipe that gives way spills into whoever lives underneath, and plaster and light fittings take more damage the longer the valve stays open. A ground-floor tub filling with sewage can’t wait either, and exposed lines crack once nights stay below freezing, so our plumbers reach most callers the same day, weekends too.',
   commonIntro:
     'With old downtown houses, newer townhomes and plenty of apartments in Lawrenceburg, these four calls come in most:',
   localFaqs: [
     {
       q: 'Water is dripping through my apartment ceiling in Lawrenceburg. What should I do?',
-      a: 'Ring your landlord or the building office at once, because they hold the keys to the flat upstairs. Should the drip be coming from your own toilet or sink, close the little valve behind it. Set out pots, shift your things and steer clear of soaked light fittings. When the owner books us, we track the source and stop it.',
+      a: 'Call your landlord or the building office at once, because they hold the keys to the apartment upstairs where the water is likely coming from. Should the drip be coming from your own toilet or sink, close the little valve behind it. While you wait, set out pots, shift your things and steer clear of soaked light fittings. When the owner books us, we track the source and stop it.',
     },
     {
       q: 'I rent a townhome in Lawrenceburg. Who should call the emergency plumber?',
@@ -33,11 +33,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Lawrenceburg',
-        body: 'A plugged stack in one of the larger apartment buildings forces waste back up into the bottom-floor tubs and sinks, and we treat that as top priority in Lawrenceburg. In a house, when toilet, shower and kitchen sink all choke at once, the main is the culprit, so we open it and scope it with a camera if the blockage comes back. Heaters that leak from the tank or run cold get repaired or swapped, frequently that day. After a downpour in this river town, a sump pump that has quit deserves a call as well. Safety and working water first, then the permanent fix.',
+        body: 'A plugged stack in one of the larger apartment buildings forces waste back up into the bottom-floor tubs and sinks, and we treat that as top priority in Lawrenceburg. In a house, when toilet, shower and kitchen sink all choke at once, the main is the culprit, so we open it and scope it with a camera if the blockage comes back. Hot water failures get the same urgency, and heaters that leak from the tank or run cold get repaired or swapped, frequently that day. After a downpour in this river town, a sump pump that has quit deserves a call as well. In every case we restore safety and working water first, then make the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Lawrenceburg',
-        body: 'In a house you own, shut the main where the service pipe comes in, often close to the heater. Renters in a flat or townhome should twist off the stop valve beside the leaking toilet or sink, then phone the landlord. Hold off on flushing, and keep kids and pets away from any wastewater. If you smell gas, walk out of the building and contact the gas utility or 911 from the street. A plumber stays on the line.',
+        body: 'In a house you own, shut the main where the service pipe comes in, often close to the heater. Renters in a flat or townhome should twist off the stop valve beside the leaking toilet or sink, then phone the landlord. Once the water is off, hold off on flushing and keep kids and pets away from any wastewater. Gas is a separate danger, so if you smell it, walk out of the building and contact the gas utility or 911 from the street. A plumber stays on the line while you do all this.',
       },
     ],
     whyTitle: 'Why Homeowners, Landlords and Tenants in Lawrenceburg Call Us for Emergency Plumbing',

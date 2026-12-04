@@ -27,11 +27,11 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Springdale',
-        body: 'Filters come out first and get replaced if they’re clogged. We inspect the evaporator coil and clear the drain pan and line; in attached homes and apartments the air handler often lives in a hall closet, where a backed-up drain soaks carpet fast. At the condenser, the coil gets rinsed and grass clippings pulled away. Refrigerant pressure tells us about leaks, and a leak is quoted as its own repair, never a top-up. Capacitor, contactor and connections are checked with a meter, the blower and thermostat tested, and the AC runs a full cycle before we sign off. Repairs need your okay.',
+        body: 'Filters come out first and get replaced if they’re clogged. Next we inspect the evaporator coil and clear the drain pan and line, which matters more than it sounds: in attached homes and apartments the air handler often lives in a hall closet, where a backed-up drain soaks carpet fast. Out at the condenser, the coil gets rinsed and grass clippings pulled away. Refrigerant pressure tells us about leaks, and a leak is quoted as its own repair, never a top-up. The capacitor, contactor and connections are checked with a meter, the blower and thermostat tested, and the AC runs a full cycle before we sign off. Any repair we turn up waits for your okay.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A spring visit pays when the AC has no history, the house just sold, there’s water by the air handler, a squeal has started, or one bedroom never keeps up. Managers with many units gain most from doing them together. It doesn’t pay on a system serviced within the past year that runs fine. Warm air or ice on the piping is AC Repair work. If replacement is already planned, put the tune-up money toward it, and window units don’t need us. Between visits, keep filters fresh, registers open and the condenser free of clippings.',
+        body: 'A spring visit pays when the AC has no history, the house just sold, there’s water by the air handler, a squeal has started, or one bedroom never keeps up. Managers with many units gain most, since the units can all be done together in one round. It doesn’t pay on a system serviced within the past year that runs fine. Warm air or ice on the piping is past what a tune-up fixes and goes to AC Repair. If replacement is already planned, put the tune-up money toward it, and window units don’t need us. Between visits, keep filters fresh, registers open and the condenser free of clippings.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Springdale',

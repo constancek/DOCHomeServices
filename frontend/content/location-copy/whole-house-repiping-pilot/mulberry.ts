@@ -8,7 +8,7 @@ export const mulberry: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why would a fairly new house in Mulberry need repiping?',
-      a: 'Usually for one of two reasons. Polybutylene supply line tends to fail at its fittings, and some houses get leaks breaking out in room after room. If neither fits and one line has failed, we repair that line. The inspection shows which applies to your house.',
+      a: 'Usually for one of two reasons. Polybutylene supply line tends to fail at its fittings, and some houses get leaks breaking out in room after room, which says the whole system is giving way rather than one spot. If neither fits and only one line has failed, we repair that line instead of repiping. The inspection shows which applies to your house.',
     },
     {
       q: 'Who arranges a repipe for an apartment building in Mulberry?',
@@ -31,11 +31,11 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mulberry',
-        body: 'Every recommendation follows a look at the full system. Finding polybutylene, frequent leaks or corrosion on exposed pipe makes a whole-house repipe the better value over the years. If the pipe is modern and a single run has failed, a targeted repair is the fit, and we say that plainly. In a building with several units, we study how the lines branch so the plan works for every unit. A remodel is a sensible time to repipe while walls are open. The written estimate comes before work, and we pull the permit where code requires one.',
+        body: 'Every recommendation follows a look at the full system. Finding polybutylene, frequent leaks or corrosion on exposed pipe makes a whole-house repipe the better value over the years, because patching one section leaves the rest waiting to fail. If the pipe is modern and a single run has failed, a targeted repair is the fit, and we say that plainly. In a building with several units, we study how the lines branch so the plan works for every unit. Timing counts as well, and a remodel is a sensible moment to repipe while walls are open. The written estimate comes before work, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Mulberry',
-        body: 'Owners and tenants carry on at home while we work. We move one area at a time and keep water flowing except for short shutoffs to connect each new line, and in a multi-unit building the owner gets advance word to share. A repipe takes a few days to a week depending on home size. Updates come at each stage, and the work area is left clean.',
+        body: 'Owners and tenants carry on at home while we work. We move one area at a time and keep water flowing except for short shutoffs to connect each new line, and in a multi-unit building the owner gets advance word of those shutoffs to share with tenants. A repipe takes a few days to a week depending on home size, and through that stretch you get updates at each stage, with the work area left clean.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mulberry Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'How is the cost of repiping set in Mulberry?',
-        a: 'Three factors set it, namely the home’s size, its fixture count and PEX versus copper. You get the figure in writing after the inspection, never as a phone guess, and nothing starts until the owner signs it. Financing is available.',
+        a: 'The home’s size, its fixture count and whether you choose PEX or copper set it. Those only become clear on site, so you get the figure in writing after the inspection, never as a phone guess, and nothing starts until the owner signs it. Financing is available if the owner wants to spread the cost.',
       },
     ],
   },

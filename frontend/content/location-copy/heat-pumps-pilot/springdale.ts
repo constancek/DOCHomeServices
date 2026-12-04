@@ -37,7 +37,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Springdale?',
-        body: 'Judge it by the heat pump’s own age. About half of Springdale houses date from the 1960s and 1970s, but the heat pump outside may be its second or third, and a failed capacitor or defrost board on a younger unit is worth repairing. A compressor failure, or a leak that drains the refrigerant again after it was fixed, is where we price replacement alongside repair. We pull the city permit before any replacement. A Duke Energy Ohio bill that rises in an ordinary month usually means the heat strips are doing work the heat pump used to handle.',
+        body: 'Judge it by the heat pump’s own age. About half of Springdale houses date from the 1960s and 1970s, but the heat pump outside may be its second or third, and a failed capacitor or defrost board on a younger unit is worth repairing. A compressor failure, or a leak that drains the refrigerant again after it was fixed, is where we price replacement alongside repair, and we pull the city permit before any replacement. One sign of a struggling unit shows up on paper: a Duke Energy Ohio bill that rises in an ordinary month usually means the heat strips are doing work the heat pump used to handle.',
       },
     ],
     whyTitle: 'Why Springdale Homeowners and Landlords Call Us',
@@ -54,7 +54,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Why is my Springdale heat pump blowing cool air in winter?',
-        a: 'Some coolness is normal. Heat pumps deliver a long, steady stream of warm air rather than short bursts of hot air like a gas furnace. In a dual fuel home the furnace should step in when it gets very cold. If the vents blow cold and the outdoor unit is frozen or not running, something has failed.',
+        a: 'Some coolness is normal, because heat pumps deliver a long, steady stream of warm air rather than the short bursts of hot air a gas furnace gives, and that air can feel cool on your hand. In a dual fuel home the furnace should step in when it gets very cold. If the vents blow cold and the outdoor unit is frozen or not running, though, something has failed.',
       },
     ],
   },

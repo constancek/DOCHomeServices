@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Mount Carmel',
-        body: 'Paying over time is an option for ductless work in Mount Carmel. Credit approval is decided instantly, and clearing the balance sooner than planned never costs a penalty. You sign the flat-rate figure before we unload a single box, so a sunroom you’ve dodged all summer doesn’t have to sit idle another year. Landlords with units in the township’s apartment buildings can finance their installs the same way.',
+        body: 'Paying over time is an option for ductless work in Mount Carmel. Credit approval is decided instantly, and clearing the balance sooner than planned never costs a penalty. You sign the flat-rate figure before we unload a single box, so a sunroom you’ve dodged all summer doesn’t have to sit idle another year while you save up. Landlords with units in the township’s apartment buildings can spread the cost of their installs on the same terms.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a mini-split run me in Mount Carmel?',
-        a: 'It depends on the room, and you’ll see one flat rate before anything starts. Head count, single- or multi-zone, refrigerant line length, electrical work, how the condenser mounts and how easy the space is to reach all move it. Financing is available.',
+        a: 'It depends on the room, and you’ll see one flat rate before anything starts. Head count, single- or multi-zone, refrigerant line length, electrical work, how the condenser mounts and how easy the space is to reach all move it, and financing is available on the rate you approve.',
       },
       {
         q: 'How long is the install for a mini-split in Mount Carmel?',

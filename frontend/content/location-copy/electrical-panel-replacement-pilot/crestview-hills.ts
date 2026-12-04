@@ -33,11 +33,11 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Crestview Hills',
-        body: 'In a 1980s house, a new panel is one possible outcome of the check, not a given. When the trouble is a single breaker that wore out, a lug that loosened and ran hot, or one faulty run of wire, we fix that piece and leave the panel. We suggest a new one when you can’t fit the circuits you want, the bus bars are scorched, or that model’s breakers are scarce. Each route has its own number on the quote. Flip a tripped breaker off and on, and look for a popped GFCI outlet in a bath, the kitchen, the garage or outdoors, since one can feed several.',
+        body: 'In a 1980s house, a new panel is one possible outcome of the check, not a given. When the trouble is a single breaker that wore out, a lug that loosened and ran hot, or one faulty run of wire, we fix that piece and leave the panel. We suggest a new one when you can’t fit the circuits you want, the bus bars are scorched, or that model’s breakers are scarce, and each route has its own number on the quote. Before calling at all, flip a tripped breaker off and on, and look for a popped GFCI outlet in a bath, the kitchen, the garage or outdoors, since one can feed several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Crestview Hills',
-        body: 'Sizing follows the house you live in now plus the charger, spa or heat pump you have in mind, not the label on the old panel. If the meter base or the service drop can’t carry a bigger panel, that work joins the job and the quote. Duke Energy Kentucky owns the meter and handles the disconnect and reconnect. Permit filing and the inspection are part of our work.',
+        body: 'Sizing follows the house you live in now plus the charger, spa or heat pump you have in mind, not the label on the old panel. If the meter base or the service drop can’t carry a bigger panel, that work joins the job and the quote. Duke Energy Kentucky owns the meter and handles the disconnect and reconnect, while the permit filing and the inspection are part of our work.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Electrical Panel Replacement',

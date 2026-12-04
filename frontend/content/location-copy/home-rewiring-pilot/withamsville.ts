@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Withamsville has two building eras, by Census counts, with about three in ten homes from the 1940s and 1950s and about four in ten from the 1980s and 1990s. Just over half are rented. Post-war houses here often lack circuits and still have ungrounded two-prong outlets. In the apartment buildings, many on electric heat, the usual job is one circuit or one kitchen brought up to date. We test first, say if it’s sound, and put the scope and flat price in writing before a wall gets opened.',
+    'Withamsville has two building eras, by Census counts, with about three in ten homes from the 1940s and 1950s and about four in ten from the 1980s and 1990s, and just over half of them are rented. The post-war houses often lack circuits and still have ungrounded two-prong outlets. In the apartment buildings, many on electric heat, the usual job is smaller: one circuit or one kitchen brought up to date. Either way we test first, say if it’s sound, and put the scope and flat price in writing before a wall gets opened.',
   commonIntro:
     'Across the post-war houses and the apartment buildings in Withamsville, wiring that needs work tends to show it like this:',
   localFaqs: [
     {
       q: 'I rent an apartment in Withamsville. Who handles wiring problems?',
-      a: 'Your landlord, or the office running your building. Write the problem down, send it, and keep a copy. Ohio’s ORC 5321.04 (A)(4) makes owners keep the electrical fixtures they supply safe and in working order, so the owner books and approves the job. We stick to the wiring and work with whoever manages the property.',
+      a: 'Your landlord does, or the office running your building. Write the problem down, send it to them and keep a copy, because Ohio’s ORC 5321.04 (A)(4) makes owners keep the electrical fixtures they supply safe and in working order. That puts the owner in charge of booking and approving the job, and we stick to the wiring, working with whoever manages the property.',
     },
     {
       q: 'Should I have the wiring checked before selling a 1950s house in Withamsville?',
@@ -31,11 +31,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Withamsville',
-        body: 'Your results matter more than the deed. If testing finds three or four weak runs, a single room, a kitchen short on capacity, or two-prong outlets that need a ground, that’s a partial job. When the original wiring is tired in every room, or aluminum or knob-and-tube keeps appearing as covers come off, you’ll see a whole-house figure beside the partial, with new breakers, balanced loads and a panel upgrade where needed. You pick. Before calling, check for a popped GFCI near a sink, in a bath or garage, or outdoors, since one can kill several outlets downstream. One dead receptacle usually needs only replacing.',
+        body: 'Your test results matter more than the deed when we size the job. If testing finds three or four weak runs, a single room, a kitchen short on capacity, or two-prong outlets that need a ground, that’s a partial job. When the original wiring is tired in every room, or aluminum or knob-and-tube keeps appearing as covers come off, you’ll see a whole-house figure beside the partial, with new breakers, balanced loads and a panel upgrade where needed, and you pick which one goes ahead. Before calling about dead outlets, check for a popped GFCI near a sink, in a bath or garage, or outdoors, since one tripped device can kill several outlets downstream. If only one receptacle is dead and the rest work, it usually needs only replacing, not a rewire.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Withamsville',
-        body: 'Owners and tenants nearly always stay home while we rewire. We move through the house in stages and warn you ahead of each outage. Every opening in a wall or ceiling is listed plainly in the written scope. Clermont County Building Inspection covers electrical permits in unincorporated Union Township, so we file there, book the final inspection and leave you with the work on record.',
+        body: 'Owners and tenants nearly always stay home while we rewire, because we move through the house in stages and warn you ahead of each outage. Before any of that starts, every opening in a wall or ceiling is listed plainly in the written scope. On the paperwork side, Clermont County Building Inspection covers electrical permits in unincorporated Union Township, so we file there, book the final inspection and leave you with the work on record.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Home Rewiring',

@@ -44,7 +44,7 @@ export const wetherington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the quote for basement lighting in Wetherington?',
-        a: 'Fixture count, how they are laid out, bare joists versus finished drywall, and whether the panel needs a dedicated basement circuit. Those set one flat figure that you see and approve before any work. Financing is offered to qualifying homeowners.',
+        a: 'The quote comes from four things: how many fixtures you want, how they are laid out, whether the ceiling is bare joists or finished drywall, and whether the panel needs a dedicated basement circuit. Together those set one flat figure that you see and approve before any work begins, and financing is offered to qualifying homeowners who would rather spread the cost.',
       },
       {
         q: 'In Wetherington, can basement lights go in without a week of disruption?',

@@ -33,12 +33,12 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in East Walnut Hills?',
-        body: 'Check the date on the boiler label rather than the date over the front door. Many big East Walnut Hills houses run boilers installed long after the house, and a failed circulator, zone valve or expansion tank on those is a standard repair. A leak from the heat exchanger or a cast-iron section, or repairs every winter, is when we quote a new boiler beside the fix, with financing available. Annual service, about 60 to 90 minutes in early fall, covers pressure, the expansion tank, safety controls, burner and venting, leak checks and radiator bleeding.',
+        body: 'Check the date on the boiler label rather than the date over the front door. Many big houses in East Walnut Hills run boilers installed long after the house, and a failed circulator, zone valve or expansion tank on those is a standard repair. A leak from the heat exchanger or a cast-iron section, or repairs every winter, is when we quote a new boiler beside the fix, with financing available. Whichever way you go, annual service, about 60 to 90 minutes in early fall, covers pressure, the expansion tank, safety controls, burner and venting, leak checks and radiator bleeding.',
       },
     ],
     whyTitle: 'Why East Walnut Hills Homeowners Call Us',
     whyParagraph:
-      'East Walnut Hills owners want the old radiators kept and the boiler working. Our technicians are licensed, insured, background-checked and drug-tested, and every job gets a flat price you approve first.',
+      'East Walnut Hills owners want the old radiators kept and the boiler working, and the technicians we send to do that are licensed, insured, background-checked and drug-tested. Before any work on the boiler starts, you get a flat price to approve.',
     sharedFaqs: [
       {
         q: 'How much does an East Walnut Hills boiler repair cost?',
@@ -50,7 +50,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why is the top floor of my East Walnut Hills house cold?',
-        a: 'Air rises to the highest radiators, and low pressure leaves them short of water first. Bleed the top-floor radiators and top up a hot water system. If they stay cold, the cause is usually a stuck radiator valve, a zone valve or a weak pump.',
+        a: 'Air rises to the highest radiators, and low pressure leaves them short of water first, so the top floor is where the system shows trouble earliest. Bleed the top-floor radiators and top up a hot water system. If they stay cold after that, the cause is usually a stuck radiator valve, a zone valve or a weak pump.',
       },
     ],
   },

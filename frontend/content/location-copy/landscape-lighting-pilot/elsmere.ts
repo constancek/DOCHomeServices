@@ -27,7 +27,7 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Elsmere',
-        body: 'Walk lights and a few spots on the trees handle most front yards in the city. A mature maple may need a pair of uplights to read properly, while a fresh lot needs light along the walk and the beds well before the saplings need any. Riser lights help on a stoop or a sloping walk. We hang LED only, and its low draw keeps the last head on a long run as bright as the first. Controls come down to choice, with photocell, timer, motion for the side yard or phone-based smart control, plus zones and dimming.',
+        body: 'Walk lights and a few spots on the trees handle most front yards in the city. A mature maple may need a pair of uplights to read properly, while a fresh lot needs light along the walk and the beds well before the saplings need any. Riser lights help on a stoop or a sloping walk. We hang LED only, and its low draw keeps the last head on a long run as bright as the first. How it all switches on comes down to your choice of photocell, timer, motion for the side yard or phone-based smart control, with zones and dimming on top.',
       },
       {
         title: 'Landscape Lighting Design in Elsmere',
@@ -40,11 +40,11 @@ export const elsmere: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians plan the lights beside you, waterproof each joint on cable made for burial and size the transformer so a maturing yard can take more heads. You agree the flat price before anyone digs.',
+      'Licensed electricians plan the lights beside you, waterproof each joint on cable made for burial and size the transformer with room to spare, so a maturing yard can take more heads later. You agree the flat price before anyone digs.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Elsmere?',
-        a: 'It moves with the fixture count and the cable distance, not with lot size. A long walk out to trees along the back fence takes far more cable than a few heads by the porch. After walking the yard we quote one flat rate, and qualifying homeowners can finance.',
+        a: 'It moves with the fixture count and the cable distance, not with lot size, because every fixture needs cable run out to it. A long walk out to trees along the back fence takes far more cable than a few heads by the porch, whatever the size of the yard. After walking it we quote one flat rate, and qualifying homeowners can finance.',
       },
       {
         q: 'Is it worth putting in LED landscape lights in Elsmere?',
@@ -52,7 +52,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'What makes landscape lighting last through Kentucky winters?',
-        a: 'Watertight joints, burial-rated cable, fixtures built for wet ground and a transformer with headroom mounted above drifting snow. The CVG weather station logs about 100 nights a year at or below freezing (NOAA). Indoor wire nuts used outside are what quit first.',
+        a: 'Watertight joints, burial-rated cable, fixtures built for wet ground and a transformer with headroom mounted above drifting snow are what carry a system through. They have plenty to survive, since the CVG weather station logs about 100 nights a year at or below freezing (NOAA). Indoor wire nuts used outside are what quit first, because they can’t keep water out of the joints.',
       },
     ],
   },

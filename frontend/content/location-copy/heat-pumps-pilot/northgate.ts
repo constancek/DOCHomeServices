@@ -33,11 +33,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some Northgate heat calls end with a thermostat switch. Heat is the only mode that makes the heat pump warm the house. A filter clogged with dust slows everything down, so put a fresh one in. Two breakers serve the system, outdoor unit and air handler; a tripped one shuts it off. Sweep snow and leaves back from the outdoor unit. Steam rising off it, a thin frost and a fan that rests for a few minutes are defrost at work. Heat back after that, and you can cancel the call. Book us when the coil stays frozen, emergency heat won’t turn off or it keeps cooling.',
+        body: 'In Northgate, some heat calls end with a thermostat switch, because heat is the only mode that makes the heat pump warm the house. Put a fresh filter in if the old one is clogged with dust, since that slows everything down. The system has two breakers, one for the outdoor unit and one for the air handler, and either one tripping shuts it off. Sweep snow and leaves back from the outdoor unit. Steam rising off it, a thin frost and a fan that rests for a few minutes are defrost at work. Heat back after that, and you can cancel the call. Book us when the coil stays frozen, emergency heat won’t turn off or it keeps cooling.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Northgate?',
-        body: 'Judge the heat pump, not the 1960s house it serves. Many outdoor units here are much younger than the walls around them. A worn contactor, a bad fan motor or a failed defrost board is a repair on a sound unit. A refrigerant leak or dead compressor is where we price replacement beside repair. In an all-electric Northgate house, a heat pump that’s losing ground shows on the Duke Energy bill, since the backup strips are doing the heating. Hamilton County issues building permits here once Colerain Township clears zoning, and we take care of both on a replacement.',
+        body: 'Judge the heat pump, not the 1960s house it serves, since many outdoor units here are much younger than the walls around them. A worn contactor, a bad fan motor or a failed defrost board is a repair on a sound unit. A refrigerant leak or dead compressor is where we price replacement beside repair. In an all-electric house in Northgate, a heat pump that’s losing ground shows on the Duke Energy bill, since the backup strips are doing the heating. Hamilton County issues building permits here once Colerain Township clears zoning, and on a replacement we take care of both.',
       },
     ],
     whyTitle: 'Why Northgate Homeowners Call Us',
@@ -46,7 +46,7 @@ export const northgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for heat pump repair in Northgate?',
-        a: 'The price follows the fault, and we find the fault before we name a price. A failed capacitor or contactor is a quick fix. A refrigerant leak takes more work to locate and repair. You approve one flat-rate price before any work, and weekends carry no overtime charge.',
+        a: 'The price follows the fault, so we find the fault before naming a price. A failed capacitor or contactor is a quick fix, and a refrigerant leak takes more work to locate and repair. One flat-rate price comes to you for approval before any work, and weekends carry no overtime charge.',
       },
       {
         q: 'Is my Northgate heat pump worth repairing, or should I replace it?',

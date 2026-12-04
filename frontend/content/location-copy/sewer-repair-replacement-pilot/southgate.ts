@@ -33,11 +33,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Southgate',
-        body: 'Footage settles the choice between patching and replacing. A single root-damaged joint or one crack generally gets a targeted fix. Iron corroded from end to end, or clay broken in several spots, is usually worth replacing outright. Where the line allows, we feed new pipe through the old or reline it, so the yard and walkway stay largely untouched, although a collapsed run may still need digging. Any required permit is ours to pull, the price is in your hands before excavation, and the camera goes through again when we finish.',
+        body: 'The camera footage settles the choice between patching and replacing. A single root-damaged joint or one crack generally gets a targeted fix, while iron corroded from end to end, or clay broken in several spots, is usually worth replacing outright. Where the line allows, we feed new pipe through the old or reline it, so the yard and walkway stay largely untouched, although a collapsed run may still need digging. Either way, we pull any required permit, the price is in your hands before excavation starts, and the camera goes through again when we finish so you can see the new line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Southgate',
-        body: 'If your house predates 1940, a camera inspection every couple of years is sensible, and buyers here should get the line filmed before closing. After a repeat backup, filming is the fastest way to learn why. Expect clay to serve 50 to 60 years and iron 50 to 75 years. Regular cleanouts clear fat and soap before they narrow the bore.',
+        body: 'If your house predates 1940, a camera inspection every couple of years is sensible, and buyers here should get the line filmed before closing. After a repeat backup, filming is the fastest way to learn why. The pipe material explains that caution: expect clay to serve 50 to 60 years and iron 50 to 75 years, so an old line may be near the end of its run. Between inspections, regular cleanouts clear fat and soap before they narrow the bore.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Southgate Choose Us for Sewer Repair',
@@ -54,7 +54,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Can roots really crack a sewer line in Southgate?',
-        a: 'Yes, older clay above all. A root pushes into a joint after moisture, then fattens inside, snagging waste until the pipe splits. Clearing it brings back flow for a time, but the opening stays. Repairing or replacing that length is what ends it.',
+        a: 'Yes, older clay above all. A root follows moisture into a joint and then fattens inside, snagging waste until the pipe splits. Clearing it brings back flow for a time, but the opening in the joint stays, so the roots find their way back. Repairing or replacing that length of pipe is what ends it.',
       },
     ],
   },

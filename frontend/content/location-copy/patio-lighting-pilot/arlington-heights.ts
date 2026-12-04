@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Arlington Heights',
-        body: 'Pre-war houses in the village seldom have an exterior receptacle, so lighting a porch or patio generally means a new circuit from the panel, carried through a wall cavity, porch ceiling or soffit. Any lights you want switched indoors go on that run. GFCI protection guards it, joints sit inside gasketed boxes instead of tape, and the cost comes first. We file a permit wherever one is required.',
+        body: 'Pre-war houses in the village seldom have an exterior receptacle, so lighting a porch or patio generally means a new circuit from the panel, carried through a wall cavity, porch ceiling or soffit, and any lights you want switched indoors go on that same run. GFCI protection guards it, and joints sit inside gasketed boxes instead of tape. You see the cost before work starts, and we file a permit wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the cost of porch lighting in Arlington Heights?',
-        a: 'Fixtures are one factor. Others include whether any exterior receptacle exists near the porch or patio, how far a new circuit must travel from the panel, and whether you want an indoor switch. On these older houses, that new circuit is often the bigger share. We quote a flat rate first, with financing for qualifying homeowners.',
+        a: 'Fixtures are one factor, but the wiring can matter as much: whether any exterior receptacle exists near the porch or patio, how far a new circuit must travel from the panel, and whether you want an indoor switch. On these older houses, that new circuit is often the bigger share. We quote a flat rate before work starts, with financing for qualifying homeowners.',
       },
       {
         q: 'How long does porch or patio lighting work take in Arlington Heights?',

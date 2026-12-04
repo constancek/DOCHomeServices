@@ -10,7 +10,7 @@ export const clifton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The mast outside my apartment in Clifton is leaning. What should I do?',
-      a: 'Let your landlord or the building manager know in writing. Under ORC 5321.04, an Ohio landlord has to keep the electrical systems that came with the unit safe and working, so booking the repair is on them. We fix masts, not leases. Stay clear of any sparking or fallen wire and phone the utility about it.',
+      a: 'Let your landlord or the building manager know in writing. Under ORC 5321.04, an Ohio landlord has to keep the electrical systems that came with the unit safe and working, so booking the repair is on them. We fix masts, not leases. Until the repair happens, stay clear of any sparking or fallen wire and phone the utility about it.',
     },
     {
       q: 'Why would water at the meter box mean my old house in Clifton needs mast work?',
@@ -33,11 +33,11 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Clifton',
-        body: 'Storms bend more masts in Clifton than age does. A heavy limb resting on the overhead wires puts its weight on the house, since a pole can carry a load that would fold a mast. Wind can lean one gradually. Once it has moved, the boot where the pipe passes through the shingles or the hook the line hangs from can let go, rain gets down into the meter base, and Duke keeps the service off until we repair it. Owners take storm damage on their side up with their insurer, not Duke. After a storm, look over the front of the house from the sidewalk.',
+        body: 'Storms bend more masts in Clifton than age does. A heavy limb resting on the overhead wires puts its weight on the house, since a pole can carry a load that would fold a mast, and wind can lean one gradually over time. Once it has moved, the boot where the pipe passes through the shingles or the hook the line hangs from can let go, rain gets down into the meter base, and Duke keeps the service off until we repair it. Owners take storm damage on their side up with their insurer, not Duke. After a storm, look over the front of the house from the sidewalk, so a leaning mast gets caught before rain finds the meter base.',
       },
       {
         title: 'The Utility’s Side and Yours in Clifton',
-        body: 'In Clifton, Duke owns the wires strung from the pole to your house and the meter itself. Your end of the bargain starts where those wires are tied off, taking in the weatherhead, mast, riser, entrance cable and meter box. Duke kills the power, we repair, usually finishing inside a working day, Inspection Bureau, Inc. (IBI) inspects for the city, and Duke energizes the service again. Our office files the permit at booking.',
+        body: 'In Clifton, Duke owns the wires strung from the pole to your house and the meter itself. Your end of the bargain starts where those wires are tied off, taking in the weatherhead, mast, riser, entrance cable and meter box. A repair runs in a fixed order: Duke kills the power, we repair, usually finishing inside a working day, Inspection Bureau, Inc. (IBI) inspects for the city, and Duke energizes the service again. To keep that chain moving, our office files the permit at booking.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Clifton Choose Us for Mast Repair',

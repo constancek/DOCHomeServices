@@ -4,7 +4,7 @@ export const carthage: LocationServiceCopy = {
   localParagraph:
     'Census figures show about two-thirds of the houses in Carthage were built in 1939 or before, and four in five run on gas. Most replacements mean a cellar reached by a narrow stair, the old furnace vented into the original chimney beside the water heater. A high-efficiency unit abandons that chimney, sending exhaust through plastic pipe to a side wall and draining its condensate, so the water heater may need a liner. The price comes first, and if a repair is enough, we say so.',
   emergencyParagraph:
-    'About 100 nights a year freeze in Cincinnati, and a dead furnace endangers babies, the elderly and the ill. Smell gas and you should go outside to call the gas company, leaving switches and the pilot alone. A carbon monoxide alarm means everyone leaves. We keep a cracked heat exchanger off. Stocked furnaces usually go in same day, weekends included.',
+    'About 100 nights a year freeze in Cincinnati, and a dead furnace on one of them endangers babies, the elderly and the ill. If you smell gas, go outside to call the gas company and leave switches and the pilot alone, and if a carbon monoxide alarm sounds, everyone leaves. A cracked heat exchanger we keep off. When the right furnace is stocked, it usually goes in the same day, weekends included.',
   commonIntro:
     'Carthage is mostly pre-war houses and doubles along the Vine Street corridor, and these are the signs that bring us out for a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Carthage, and When a Repair Will Do',
-        body: 'In Carthage, the house is usually old but the furnace often isn’t, so we judge the furnace. When a later model has a single failed piece, say a flame sensor that won’t prove the flame or an igniter that cracked, we fix it. A cracked heat exchanger is another story. It can put carbon monoxide into the house, which means the furnace stays off and gets replaced. So do units that keep failing, units whose parts the supply houses no longer carry, and units that never heat the upstairs of a double. Many owners would rather replace in autumn than wait for January. Both options get a price.',
+        body: 'In Carthage, the house is usually old but the furnace often isn’t, so we judge the furnace. When a later model has a single failed piece, say a flame sensor that won’t prove the flame or an igniter that cracked, we fix it. A cracked heat exchanger is another story, because it can put carbon monoxide into the house, which means the furnace stays off and gets replaced. The same goes for units that keep failing, units whose parts the supply houses no longer carry, and units that never heat the upstairs of a double. Many owners facing that would rather replace in autumn than wait for January, so both options get a price.',
       },
       {
         title: 'Choosing the Right New Furnace in Carthage',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'In Evanston, replacing a furnace means a basement under a house built before 1940, which covers 70.9% of homes by Census figures. Those furnaces usually vent up a masonry chimney, push air through ducts laid out for an older system and come up narrow stairs. A high-efficiency unit vents through a wall and needs a condensate drain. Gas heats 73.7% of homes, so most stay gas. Above the Montgomery Road shops, owners decide. The price is yours to approve first, and we tell you if a repair is enough.',
+    'In Evanston, replacing a furnace means a basement under a house built before 1940, which covers 70.9% of homes by Census figures. Those furnaces usually vent up a masonry chimney, push air through ducts laid out for an older system and come up narrow stairs, so the new one has to suit all three. A high-efficiency unit changes the venting, going out through a wall and needing a condensate drain. Gas heats 73.7% of homes, so most stay gas, and in the units above the Montgomery Road shops, owners make that decision. The price is yours to approve first, and we tell you if a repair is enough.',
   emergencyParagraph:
-    'Lows near 23F are too much for anyone sick, a baby or an older relative. Anyone who smells gas should leave with the switches untouched and phone the gas company. Everybody clears out at the CO alarm. Leave a cracked heat exchanger switched off. We replace most furnaces the same day, weekends included, if stocked, or set out a plan.',
+    'Lows near 23F are too much for anyone sick, a baby or an older relative to sit through without heat. If anyone smells gas, leave with the switches untouched and phone the gas company, and if the CO alarm sounds, everybody clears out. A cracked heat exchanger should stay switched off. When the right furnace is stocked, we replace most the same day, weekends included, and when it isn’t, we set out a plan.',
   commonIntro:
     'From pre-1940 houses on narrow lots to two-family homes near Xavier University, these are the usual signs of a finished furnace in Evanston:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Evanston',
-        body: 'A new furnace in Evanston can go on financing. Credit decisions are instant once approved, and an early payoff carries no penalty. The flat-rate price is signed before work, so a furnace that died in a cold snap isn’t left waiting for the money to build up. Owners of two-family houses or the small apartment buildings near Xavier can finance every unit they replace, one by one.',
+        body: 'A new furnace in Evanston can go on financing, with instant credit decisions once approved and no penalty for an early payoff. Because the flat-rate price is signed before work, a furnace that died in a cold snap isn’t left waiting for the money to build up. The same terms stretch to landlords: owners of two-family houses or the small apartment buildings near Xavier can finance every unit they replace, one by one.',
       },
     ],
     whyTitle: 'Why Homeowners in Evanston Choose Us for Furnace Installation',
     whyParagraph:
-      'Pre-1940 basements, narrow stairs and old chimneys are the usual furnace work for us in Evanston. Family owned since 1993, with licensed, insured, background-checked and drug-tested technicians and a flat price approved before work.',
+      'Pre-1940 basements, narrow stairs and old chimneys are the usual furnace work for us in Evanston, handled by a business that has been family owned since 1993. Our technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price before work.',
     sharedFaqs: [
       {
         q: 'What will a new furnace cost me in Evanston?',

@@ -4,7 +4,7 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'In West Chester a dead water heater usually turns out to be a single failed part on a tank in a 1970s to 1990s house. Census figures put the median home at 1988, so most original heaters have already been swapped once, and many replacements are now reaching their own end. Most homes, 78.8%, are owner-occupied, and gas service is common across the township. We trace the fault, show you what broke and quote a flat price before we start.',
   emergencyParagraph:
-    'Shut the cold-water valve above the tank if it’s leaking in your West Chester basement, then turn off the gas valve or flip the breaker. A gas smell means get outside, don’t touch a light switch and call the gas company from the street. If the CO alarm sounds, everyone leaves first. Same day on most calls, weekends included.',
+    'If the tank in your basement in West Chester is leaking, shut the cold-water valve above it, then turn off the gas valve or flip the breaker. A gas smell means get outside, don’t touch a light switch and call the gas company from the street. If the CO alarm sounds, everyone leaves first. Once the house is safe, call us, because we come out the same day on most calls, weekends included.',
   commonIntro:
     'West Chester has a lot of second and third water heaters sitting in 1970s to 1990s basements and utility rooms. Here’s what we fix most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in West Chester?',
-        body: 'Read the install date on the heater’s label rather than guessing from the house, because a 1985 West Chester home may have a heater far younger than its walls. Small failures, like a worn thermocouple, a sticking gas control, a burned element, a dead thermostat, a weeping relief valve, an eaten-away anode or a split dip tube, are repairs we finish on the visit. Water coming through the tank’s steel wall is different: that heater is done. We write up a price for both routes, and the call is yours. We pull the permit where one is needed, and tankless only comes up if you raise it.',
+        body: 'Read the install date on the heater’s label rather than guessing from the house, because a 1985 West Chester home may have a heater far younger than its walls. Small failures, like a worn thermocouple, a sticking gas control, a burned element, a dead thermostat, a weeping relief valve, an eaten-away anode or a split dip tube, are repairs we finish on the visit. Water coming through the tank’s steel wall is different: that heater is done. We write up a price for both routes, and the call is yours. If replacement is the route you pick, we pull the permit where one is needed, and tankless only comes up if you raise it.',
       },
     ],
     whyTitle: 'Why West Chester Homeowners Call Us',
@@ -46,7 +46,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my West Chester water heater?',
-        a: 'Repair it if one part failed and the tank is dry. Replace it if the tank body leaks or it keeps breaking. Since most West Chester houses are on a later heater, the label date matters more than the house age. We price both and you choose.',
+        a: 'Repair it if one part failed and the tank is dry, and replace it if the tank body leaks or it keeps breaking. Most houses in West Chester are on a later heater than the one they started with, so the label date matters more than the house age. We price both and you choose.',
       },
       {
         q: 'Why is there no hot water in my West Chester house?',

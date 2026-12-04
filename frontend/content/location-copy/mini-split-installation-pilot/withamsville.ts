@@ -31,11 +31,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Withamsville',
-        body: 'Apartments add a step in Withamsville, since the owner or association generally rules on condenser placement. Then comes the choice of single-zone for a lone room or multi-zone, with several heads feeding one outdoor unit. We figure each room’s load for a Cincinnati afternoon in July, because a head that’s oversized quits before the air is dry. Heads sit high and away from curtains, the condenser goes level on a pad or bracket, and copper and drain exit through a small sleeved hole. Every system gets a dedicated circuit. Electric heat leads here, and mini-splits heat too.',
+        body: 'Apartments add a step in Withamsville, since the owner or association generally rules on condenser placement. Then comes the choice of single-zone for a lone room or multi-zone, with several heads feeding one outdoor unit. We figure each room’s load for a Cincinnati afternoon in July, because a head that’s oversized quits before the air is dry. Heads sit high and away from curtains, the condenser goes level on a pad or bracket, and copper and drain exit through a small sleeved hole. Every system gets a dedicated circuit. Since electric heat leads here, it helps that mini-splits heat too.',
       },
       {
         title: 'Financing a Mini-Split in Withamsville',
-        body: 'A mini-split in Withamsville can go on financing, start to finish. The credit decision is instant on approval, and nothing extra is charged if you pay ahead. You approve our flat rate before any work, so the amount borrowed equals the quote. A landlord doing several apartments, or a handful of rental houses in Union Township, can finance the whole set together.',
+        body: 'A mini-split in Withamsville can go on financing, start to finish. The credit decision is instant on approval, and nothing extra is charged if you pay ahead. Because you approve our flat rate before any work, the amount borrowed equals the quote, with no gap to cover later. The same plan works at a larger scale: a landlord doing several apartments, or a handful of rental houses in Union Township, can finance the whole set together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Mini-Split Installation',

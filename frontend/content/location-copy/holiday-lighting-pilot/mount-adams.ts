@@ -31,11 +31,11 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mount Adams',
-        body: 'Ladder work on a grade, in December, is the risky part of this job, and our crew carries all of it. First comes a walk around the house where we sketch the layout and agree the price. Install day follows, and most homes are a single day. Every fastener is chosen to ride out gusts and heavy snow without letting a run droop. Once ice glazes the shingles, nobody belongs up there, and National Weather Service normals put the first freeze near October 25. Dates go quickly from November, so get on our schedule early.',
+        body: 'Ladder work on a grade, in December, is the risky part of this job, and our crew carries all of it. It starts with a walk around the house, where we sketch the layout and agree the price. Install day follows, and most homes take a single day, with every fastener chosen to ride out gusts and heavy snow without letting a run droop. Timing matters, because once ice glazes the shingles nobody belongs up there, and National Weather Service normals put the first freeze near October 25. Dates go quickly from November, so get on our schedule early, before the roof turns slick.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Adams',
-        body: 'Older wiring on the hill rarely likes one huge load, so we spread the display over several circuits, put GFCI protection ahead of each outside run and seal every joint with weather-rated connectors. Should a stretch go dark, try the GFCI reset button and look at the breaker panel. Pull the plug on any string whose socket is cracked or whose plug feels warm. We return mid-season for fixes, and teardown is dated at booking.',
+        body: 'Older wiring on the hill rarely likes one huge load, so we spread the display over several circuits, put GFCI protection ahead of each outside run and seal every joint with weather-rated connectors. If a stretch still goes dark, try the GFCI reset button and look at the breaker panel, and pull the plug on any string whose socket is cracked or whose plug feels warm. We return mid-season for fixes, and teardown is dated at booking.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Mount Adams Choose Us for Holiday Lighting',

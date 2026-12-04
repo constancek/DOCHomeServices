@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'Most homes in Millvale are rented, and Census figures show electricity heats about two in three of them, so a heat pump or electric air handler is often the only heat in the unit. About a third of residents live in Cincinnati Metropolitan Housing Authority townhomes, built in the 1950s and many renovated recently. Those tenants report heat problems to the housing authority, not to us. For private landlords and owners along Beekman Street and Moosewood Avenue, we find the fault and quote it before any work.',
   emergencyParagraph:
-    'The Cincinnati area gets roughly 100 freezing nights each year, going by NOAA normals at CVG. When a Millvale townhome goes cold on a night like that, babies, older relatives and anyone who’s ill feel it first. Owners and landlords can book us for heat pump and electric air handler repairs, usually fixed the same day, Saturdays and Sundays included.',
+    'The Cincinnati area gets roughly 100 freezing nights each year, going by NOAA normals at CVG. When a townhome in Millvale goes cold on a night like that, babies, older relatives and anyone who’s ill feel it first, so owners and landlords can book us for heat pump and electric air handler repairs, usually fixed the same day, Saturdays and Sundays included.',
   commonIntro:
     'Millvale is mostly rented townhomes and small apartment buildings, many all-electric. These four heat pump problems come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start with what a tenant or owner can check without tools. Set the thermostat to heat; on cool or off, the system sits idle and looks broken. Swap a filter that’s grey and clogged. Look at the panel for a flipped breaker on the outdoor unit or the air handler. Whoever maintains the building should shovel snow and ice off the outdoor unit. During defrost the unit puffs steam, frosts lightly and the fan rests for a few minutes, which is normal. Heat that returns on its own means no visit. Owners should book us when the coil stays a block of ice or the backup light never goes out.',
+        body: 'Start with what a tenant or owner can check without tools. Set the thermostat to heat, since on cool or off the system sits idle and looks broken. Swap a filter that’s gray and clogged, and look at the panel for a flipped breaker on the outdoor unit or the air handler. Snow and ice on the outdoor unit get in its way too, so whoever maintains the building should shovel it clear. Don’t mistake defrost for a fault: the unit puffs steam, frosts lightly and the fan rests for a few minutes, which is normal. Heat that returns on its own means no visit. Owners should book us when the coil stays a block of ice or the backup light never goes out.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Millvale?',
-        body: 'Go by the heat pump itself. A 1950s townhome can hold a unit installed a few years ago, so check the date on the outdoor cabinet. When a contactor or fan motor fails on equipment that’s otherwise healthy, we swap the part and you’re done. A dead compressor, or refrigerant that leaks out again after we top it up, changes the math, and we put a replacement quote next to the repair quote so the owner can weigh them. Big winter bills in an all-electric Millvale rental usually point to the backup strips carrying the load. If the unit gets replaced, we pull the permit from the city.',
+        body: 'Go by the heat pump itself. A 1950s townhome can hold a unit installed a few years ago, so check the date on the outdoor cabinet. When a contactor or fan motor fails on equipment that’s otherwise healthy, we swap the part and you’re done. A dead compressor, or refrigerant that leaks out again after we top it up, changes the math, and we put a replacement quote next to the repair quote so the owner can weigh them. The bills tell a story too: big winter bills in an all-electric rental in Millvale usually point to the backup strips carrying the load. If the unit gets replaced, we pull the permit from the city.',
       },
     ],
     whyTitle: 'Why Millvale Landlords and Owners Call Us',
     whyParagraph:
-      'Our Millvale calls mostly come from owners of all-electric rentals who need tenants warm again. You get licensed, drug-tested technicians, a flat price you approve before we start, and no overtime fees.',
+      'Our calls in Millvale mostly come from owners of all-electric rentals who need tenants warm again. You get licensed, drug-tested technicians, a flat price you approve before we start, and no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost for a Millvale rental?',
@@ -54,7 +54,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Why does the heat pump in my Millvale home blow cool air?',
-        a: 'A heat pump puts out air that’s warm but gentler than a gas furnace’s, so it can feel cool on your hand. That part is normal. Air that’s truly cold points to an outdoor unit that’s frozen over or not running. Tenants should tell their landlord or the housing authority; owners can book us.',
+        a: 'A heat pump puts out air that’s warm but gentler than a gas furnace’s, so it can feel cool on your hand, and that part is normal. Air that’s truly cold points to an outdoor unit that’s frozen over or not running, which calls for a repair visit. Tenants should report it to their landlord or the housing authority, and owners can book us.',
       },
     ],
   },

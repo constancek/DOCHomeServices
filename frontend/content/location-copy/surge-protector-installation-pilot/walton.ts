@@ -31,11 +31,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Walton',
-        body: 'About a quarter of the homes in Walton are rented, and a tenant there, or an owner with just a television and a laptop worth worrying over, is usually fine with two or three surge strips. We’d say that to your face. Where the protector at the breaker box earns its price is a house running a heat pump, a newer furnace, a fridge with a display and a houseful of connected gadgets; the strips then stay behind the screens. Flicker or breakers popping in an old-town house may be a loose splice or a worn box instead, and we check. Strips that took a hard hit can die quietly.',
+        body: 'About a quarter of the homes in Walton are rented, and a tenant there, or an owner with just a television and a laptop worth worrying over, is usually fine with two or three surge strips. We’d say that to your face. Where the protector at the breaker box earns its price is a house running a heat pump, a newer furnace, a fridge with a display and a houseful of connected gadgets, and even then the strips stay behind the screens. Keep in mind that strips which took a hard hit can die quietly, so an old one may no longer be guarding anything. Flicker or breakers popping in an old-town house may point to a loose splice or a worn box instead of surges, and we check for that.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Walton',
-        body: 'Some old-town panels near South Main Street have no room left, and a protector wants a free slot right beside the breakers with leads kept short. If yours is maxed out or worn, fixing it comes first, and Electrical Panel Replacement is there if you want it. Mounting follows Kentucky’s electrical code and the maker’s sheet. When the job needs a permit, we file it and schedule the inspector.',
+        body: 'Some old-town panels near South Main Street have no room left, and a protector wants a free slot right beside the breakers with leads kept short. If yours is maxed out or worn, fixing the panel comes first, and Electrical Panel Replacement is there if you want it. Once there’s room, mounting follows Kentucky’s electrical code and the maker’s sheet, and when the job needs a permit, we file it and schedule the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Surge Protection',

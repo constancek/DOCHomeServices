@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, patio lighting usually starts at the slider of a 1960s or 1970s house, where a deck or slab got one lamp and, if you were lucky, one receptacle. The typical home in the city dates to 1978 on Census figures. Later subdivisions brought bigger decks with space for a grill or outdoor kitchen. A large share of residents rent apartments, so this page is for owners of houses and townhouses. We trace where power can reach the deck and quote the work before any digging.',
+    'In Fairfield, patio lighting usually starts at the slider of a 1960s or 1970s house, where a deck or slab got one lamp and, if you were lucky, one receptacle. The typical home in the city dates to 1978 on Census figures, and later subdivisions brought bigger decks with space for a grill or outdoor kitchen. A large share of residents rent apartments, so this page is written for owners of houses and townhouses. On any of those decks, we trace where power can reach and quote the work before any digging.',
   commonIntro:
     'Decks and slabs behind split-levels and ranches bring in most of our patio calls in Fairfield. These are the four we hear most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Fairfield',
-        body: 'Decks are the main thing behind houses here, so small lamps set into stair risers and posts are a common choice, along with under-rail strips that wash the boards without shining in anyone’s face. Low path lights take you from the bottom step across the lawn. On a concrete slab, bistro or hanging lights look best riding a tensioned cable, gripped where the cord lands so the bulbs carry no load. Anything under a solid roof or roofed pergola needs a damp listing, and open-air lamps need a wet listing. When an outdoor receptacle dies, press its GFCI reset and check the breaker.',
+        body: 'Decks are the main thing behind houses here, so small lamps set into stair risers and posts are a common choice, along with under-rail strips that wash the boards without shining in anyone’s face. Low path lights then carry you from the bottom step across the lawn. A concrete slab calls for a different approach: bistro or hanging lights look best riding a tensioned cable, gripped where the cord lands so the bulbs carry no load. Wherever the fixtures go, the listing has to match the exposure, with a damp listing for anything under a solid roof or roofed pergola and a wet listing for open-air lamps. If an outdoor receptacle dies on you, press its GFCI reset and check the breaker before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Fairfield',
@@ -39,12 +39,12 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Fairfield',
-        body: 'Builder decks from that era seldom have a receptacle where the grill ended up. A new circuit fixes that, routed along the rim joist, out a soffit or under a narrow slit in the turf, with route and cost explained first. A switch by the slider can run it. Ground-fault protection heads each run and joints are sealed, which matters with about 100 freezing nights a year by NOAA’s count.',
+        body: 'Builder decks from that era seldom have a receptacle where the grill ended up. A new circuit fixes that, routed along the rim joist, out a soffit or under a narrow slit in the turf, with route and cost explained first, and a switch by the slider can run the new lights. Ground-fault protection heads each run and the joints are sealed, which matters with about 100 freezing nights a year by NOAA’s count.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who start from where the grill, the table and the stairs sit. Ground-fault protection and weather-rated cable go on every circuit we add, each lamp is listed for its spot, and one price comes first.',
+      'Our licensed electricians start from where the grill, the table and the stairs sit, and plan the light around those spots. Ground-fault protection and weather-rated cable go on every circuit we add, each lamp is listed for its spot, and one price comes first.',
     sharedFaqs: [
       {
         q: 'What does patio lighting cost in Fairfield?',

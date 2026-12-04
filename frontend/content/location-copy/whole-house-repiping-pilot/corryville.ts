@@ -39,7 +39,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Corryville',
-        body: 'Residents keep living in their apartments. Crews finish one zone, restore it, then move along, stopping water only briefly while new pipe connects. Expect the job to span days rather than weeks for most buildings. Ownership gets plain updates to forward, permits get pulled by us whenever code requires them, and each work area is swept before the crew leaves.',
+        body: 'Residents keep living in their apartments while we work. Crews finish one zone, restore it, then move along, stopping water only briefly while new pipe connects, so for most buildings the job spans days rather than weeks. Along the way, ownership gets plain updates to forward, permits get pulled by us whenever code requires them, and each work area is swept before the crew leaves.',
       },
     ],
     whyTitle: 'Why Landlords in Corryville Choose Us for Repiping',
@@ -56,7 +56,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'How do you price a repipe for a rental in Corryville?',
-        a: 'The number depends on how big the building is, how many kitchens and baths it holds and whether ownership picks PEX or copper. After mapping every unit, we send one written figure to approve. Guessing over the phone helps nobody, though financing can be arranged.',
+        a: 'The number depends on how big the building is, how many kitchens and baths it holds and whether ownership picks PEX or copper. Guessing over the phone helps nobody, so we map every unit first and then send one written figure to approve. Financing can be arranged if the owner wants it.',
       },
     ],
   },

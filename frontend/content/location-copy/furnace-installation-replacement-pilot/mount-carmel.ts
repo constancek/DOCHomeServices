@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Most of Mount Carmel was built between the 1940s and the 1970s, a quarter of homes sit in apartment buildings, and Census figures count 38.7% as rented. In houses the furnace is a basement job, on ducts laid out for its predecessor and sometimes venting up a masonry chimney. In the apartments it’s usually a closet unit, and the landlord decides when it’s replaced. Gas heats half of homes. You get the price first, and an honest word if a repair will do.',
+    'Most of Mount Carmel was built between the 1940s and the 1970s, a quarter of homes sit in apartment buildings, and Census figures count 38.7% as rented. Gas heats half of homes, and in houses the furnace is a basement job, set on ducts laid out for its predecessor and sometimes venting up a masonry chimney. In the apartments it’s usually a closet unit, and the landlord decides when it’s replaced. Either way, you get the price first, and an honest word if a repair will do.',
   emergencyParagraph:
-    'About 100 nights a year freeze here, per the National Weather Service, too cold for an infant or grandparent. If you smell gas, clear out without flipping a switch and call the gas company from down the street. If the carbon monoxide alarm goes off, get people out, then call. Stocked furnaces mean same-day replacement on most calls, weekends included.',
+    'About 100 nights a year freeze here, per the National Weather Service, which is too cold for an infant or grandparent to sit out without heat. If you smell gas, clear out without flipping a switch and call the gas company from down the street, and if the carbon monoxide alarm goes off, get people out, then call. Because we keep furnaces stocked, most calls get a same-day replacement, weekends included.',
   commonIntro:
     'From 1950s basements to apartment closets in Mount Carmel, a worn-out furnace usually shows itself this way:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'Will a furnace replacement in Mount Carmel need a permit?',
-      a: 'Mount Carmel has no city hall of its own; it’s an unincorporated corner of Union Township in Clermont County. Where a permit is needed, we pull it and book any inspection, and the furnace is tested before we leave.',
+      a: 'It depends on the work, and Mount Carmel has no city hall of its own to ask; it’s an unincorporated corner of Union Township in Clermont County. You don’t have to sort that out yourself, because where a permit is needed, we pull it and book any inspection, and the furnace is tested before we leave.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const mountCarmel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Carmel Choose Us for Furnace Installation',
     whyParagraph:
-      'Basements under 1950s houses and apartment closets are routine work across Mount Carmel for our crews. Each one is licensed and insured, background-checked and drug-tested, and quotes a flat price that you approve before a tool comes out.',
+      'Basements under 1950s houses and apartment closets are routine work across Mount Carmel for our crews. Every installer is licensed and insured, background-checked and drug-tested, and you approve a flat price before a tool comes out.',
     sharedFaqs: [
       {
         q: 'How is a furnace replacement priced in Mount Carmel?',
@@ -54,7 +54,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'How quickly can a furnace be replaced in Mount Carmel?',
-        a: 'Most calls, yes, provided we carry the furnace your house needs; most replacements are done in a day. A few older houses here want chimney or vent work first. When the size has to be ordered, we say so on the spot and spell out what can safely keep the house warm in the meantime.',
+        a: 'Usually quickly, provided we carry the furnace your house needs; most replacements are done in a day. A few older houses here want chimney or vent work first, which can add to the job. When the size has to be ordered, we say so on the spot and spell out what can safely keep the house warm in the meantime.',
       },
     ],
   },

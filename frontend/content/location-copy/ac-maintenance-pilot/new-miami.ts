@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Coke ovens and later a steel mill shaped the village of New Miami, and its streets hold small detached houses, nearly all built before 1980. Census figures date the median home to 1960, and gas heats about eight in ten, so the usual AC is a coil perched on a gas furnace with a condenser tucked against the siding, bolted on years after the house went up. Landlords book for the rentals. We agree a figure first and won’t sell a tune-up nobody needs.',
+    'Coke ovens and later a steel mill shaped the village of New Miami, and its streets hold small detached houses, nearly all built before 1980. Census figures date the median home to 1960, and gas heats about eight in ten, so the usual AC is a coil perched on a gas furnace with a condenser tucked against the siding, bolted on years after the house went up. For the rentals, the landlords book. Owner or landlord, everyone gets a figure agreed first, and we won’t sell a tune-up nobody needs.',
   commonIntro:
     'In the older detached houses around the village, these are what usually get people to book:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in New Miami',
-        body: 'A dirty filter at the furnace gets pulled and replaced to start. Out by the siding, the condenser coil is hosed and the weeds, clippings and leaves hugging its base get trimmed back. Indoors, the coil riding on the furnace is eyeballed, its drain flushed, and its pan checked for rust or a slow drip onto the basement floor. Refrigerant gauges come next; a low reading points to a leak, quoted on its own and never simply recharged. Then come capacitor, contactor and wiring tests, a blower and airflow check, a thermostat check, and one uninterrupted cooling run. Every part is your call.',
+        body: 'A dirty filter at the furnace gets pulled and replaced to start. Out by the siding, the condenser coil is hosed and the weeds, clippings and leaves hugging its base get trimmed back. Indoors, the coil riding on the furnace is eyeballed, its drain flushed, and its pan checked for rust or a slow drip onto the basement floor. Refrigerant gauges come next; a low reading points to a leak, quoted on its own and never simply recharged. Then come capacitor, contactor and wiring tests, a blower and airflow check, a thermostat check, and one uninterrupted cooling run. Any part that turns up worn is quoted, and whether it gets replaced is your call.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Money spent on a checkup makes sense for an AC whose history nobody knows, a house fresh off the closing table, a pan that has dripped, a rattle or squeal that just started, or one room that never keeps up. Landlords holding a few rentals in the village save trips by grouping them. Hold onto the money if a technician went through it inside the past year and it cools fine. Warm air or frosted copper calls for AC Repair. A system we’ve already written off should get the cash toward its replacement. Window units aren’t ours. Annual service is what we suggest.',
+        body: 'Money spent on a checkup makes sense for an AC whose history nobody knows, a house fresh off the closing table, a pan that has dripped, a rattle or squeal that just started, or one room that never keeps up. Landlords holding a few rentals in the village save trips by grouping them into one visit. Hold onto the money if a technician went through it inside the past year and it cools fine. A tune-up won’t cure warm air or frosted copper, which call for AC Repair, and a system we’ve already written off should get the cash toward its replacement. Window units aren’t ours. For everything else, annual service is what we suggest.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in New Miami',
-        body: 'Because gas fires the heat in most houses, the setup we meet nearly everywhere here is central air paired with a gas furnace, and spring is its only appointment. Heat pumps are a rare sight in the village. A house that has one leans on it all winter too, so it comes back each autumn for a heating test, reversing valve and defrost board included.',
+        body: 'Because gas fires the heat in most houses, the setup we meet nearly everywhere here is central air paired with a gas furnace, and for that system spring is the only appointment. Heat pumps are a rare sight in the village, but a house that has one leans on it all winter too, so it comes back each autumn for a heating test, reversing valve and defrost board included.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Book AC Maintenance With Us',
     whyParagraph:
-      'Small detached houses with cooling bolted onto a gas furnace are most of our work in the village. Technicians hold licenses and insurance, all hires clear background and drug screening, and the flat price comes before tools.',
+      'Small detached houses with cooling bolted onto a gas furnace are most of our work in the village, and whoever shows up at the door meets one standard. Technicians hold licenses and insurance, all hires clear background and drug screening, and the flat price comes before tools.',
     sharedFaqs: [
       {
         q: 'How much is an AC tune-up in New Miami?',

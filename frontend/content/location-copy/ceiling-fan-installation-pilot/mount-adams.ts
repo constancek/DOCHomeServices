@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Plaster is the first thing we think about for a fan job in Mount Adams. The median home dates to 1938 by Census count, and roughly half were standing before 1940, which means many ceilings hold a box meant for a glass globe rather than a turning motor. Two homes out of every three are rentals, mostly doubles and smaller walk-ups. Our electrician opens that box before anything else, says when a loose bracket is the whole problem, and quotes a firm figure ahead of removing your light.',
+    'Plaster is the first thing we think about for a fan job in Mount Adams. The median home dates to 1938 by Census count, and roughly half were standing before 1940, which means many ceilings hold a box meant for a glass globe rather than a turning motor. Two homes out of every three are rentals, mostly doubles and smaller walk-ups, and the same old boxes turn up in those as in owner-occupied houses. In every case our electrician opens that box before anything else, says when a loose bracket is the whole problem, and quotes a firm figure ahead of removing your light.',
   commonIntro:
     'Old plaster ceilings and rented flats are behind most of the fan calls we get from Mount Adams.',
   localFaqs: [
     {
       q: 'Will a plaster ceiling in Mount Adams hold a ceiling fan?',
-      a: 'Usually, yes. We open up the existing light box first, because many boxes in houses this old were set for a light fixture and nothing heavier. If it isn’t fan-rated, we fit one that is and anchor it to the framing, with as little plaster damage as the room allows. You see the price before we start.',
+      a: 'Usually, yes. We open up the existing light box first, because many boxes in houses this old were set for a light fixture and nothing heavier. If it isn’t fan-rated, we fit one that is and anchor it to the framing, with as little plaster damage as the room allows, and because we know which of those jobs your ceiling needs before anything is touched, you see the price before we start.',
     },
     {
       q: 'Can a tenant in Mount Adams get a ceiling fan added?',
@@ -31,7 +31,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mount Adams',
-        body: 'Tighten each blade’s screws and the ones holding the bracket, then try the clip weight from the kit in the box until the sway stops. A remote that has gone quiet often just has a flat battery, and a dead fan may just have its pull chain on the off click. Slide the reversing switch on the housing when the season turns. Call us for a ceiling box with no fan rating, a new switch or cable run, a tall stair hall, or a motor that hums, smells hot or dims the room. We also put in recessed lighting and new light fixtures.',
+        body: 'Tighten each blade’s screws and the ones holding the bracket, then try the clip weight from the kit in the box until the sway stops. A remote that has gone quiet often just has a flat battery, and a dead fan may just have its pull chain on the off click. When the season turns, slide the reversing switch on the housing. Call us for a ceiling box with no fan rating, a new switch or cable run, a tall stair hall, or a motor that hums, smells hot or dims the room, and if the same room could use recessed lighting or new light fixtures, we put those in as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Mount Adams',

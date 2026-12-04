@@ -27,7 +27,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in East Westwood',
-        body: 'Start with the cheap suspects when a light won’t come on, so screw in another bulb, flick the wall switch, open the panel door for a tripped breaker and read the dimmer to see that it lists LED. When the old fixture really is worn or dated, we unscrew it and study what’s above, meaning the box, the conductors and whether a ground wire was ever run. Houses built around 1958 here tend to have a small round box and decent but ungrounded cable. We bring whatever falls short up to code, fasten the new fixture tight and flick it on and off with you watching.',
+        body: 'Start with the cheap suspects when a light won’t come on: screw in another bulb, flick the wall switch, open the panel door for a tripped breaker and read the dimmer to see that it lists LED. When the old fixture really is worn or dated, we unscrew it and study what’s above, meaning the box, the conductors and whether a ground wire was ever run. Houses built around 1958 here tend to have a small round box and decent but ungrounded cable, so we bring whatever falls short up to code, fasten the new fixture tight and flick it on and off with you watching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in East Westwood',

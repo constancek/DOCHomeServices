@@ -8,7 +8,7 @@ export const withamsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is Withamsville part of a city, and who signs off electrical work?',
-      a: 'No. It’s an unincorporated piece of Union Township, so electrical permits come from Clermont County Building Inspection rather than a city hall. What we do is a top-to-bottom safety look, written up for you. Repairs that call for a permit get one from us, and a county inspector then approves the finished job.',
+      a: 'No. Withamsville is an unincorporated piece of Union Township, so electrical permits come from Clermont County Building Inspection rather than a city hall. Our inspection itself is a top-to-bottom safety look, written up for you. If it turns up repairs that call for a permit, we get one from the county, and a county inspector then approves the finished job.',
     },
     {
       q: 'I rent an apartment in Withamsville and an outlet sparks. Who do I call?',
@@ -27,7 +27,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of calls end at the panel door. Bathrooms, kitchens and garages usually run several outlets off one GFCI, and one press of its reset button brings them all back. If a breaker tripped once and has held since you flipped it, leave it be. Where we do earn the visit: a Withamsville house from the 1950s still on two-prong outlets, cords stapled along baseboards as if they were wiring, flicker spread across rooms, or a closing, listing or big appliance on the calendar. A 1990s home that sailed through the buyer’s inspection rarely needs us.',
+        body: 'Plenty of calls end at the panel door. Bathrooms, kitchens and garages usually run several outlets off one GFCI, and one press of its reset button brings them all back. If a breaker tripped once and has held since you flipped it, leave it be. We do earn the visit for a house in Withamsville from the 1950s still on two-prong outlets, cords stapled along baseboards as if they were wiring, flicker spread across rooms, or a closing, listing or big appliance on the calendar. A 1990s home that sailed through the buyer’s inspection rarely needs us.',
       },
       {
         title: 'Inspection, Repair or Rewire in Withamsville?',
@@ -44,7 +44,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'What does a Withamsville electrical inspection cover?',
-        a: 'Inside the panel: each breaker or fuse, plus the ground and bond connections. Through the house: outlets, shock and arc-fault protection (GFCI and AFCI), any wiring exposed in the basement, garage or attic, and hard-wired smoke detectors. The written version goes room by room, so nothing is vague.',
+        a: 'It covers the panel and the house. Inside the panel we check each breaker or fuse, plus the ground and bond connections. Through the house we test outlets, shock and arc-fault protection (GFCI and AFCI), any wiring exposed in the basement, garage or attic, and hard-wired smoke detectors. The written report goes room by room, so nothing is vague.',
       },
       {
         q: 'Do I have to hire you for the repairs?',

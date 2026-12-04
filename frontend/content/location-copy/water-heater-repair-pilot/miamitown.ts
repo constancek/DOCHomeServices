@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'In Miamitown 80.3% of homes are rented, per the Census, and most sit in small apartment buildings, so a water heater call usually comes through the landlord or manager. Each unit often has its own tank in a closet. The rest are older houses, nearly a third of homes dating from before 1940, with the heater in a cellar on old valves. More than a quarter of households are one person 65 or older living alone. We find the fault and price it for the owner before work.',
+    'In Miamitown 80.3% of homes are rented, per the Census, and most sit in small apartment buildings, so a water heater call usually comes through the landlord or manager, and each unit often has its own tank in a closet. The rest are older houses, nearly a third of homes dating from before 1940, with the heater in a cellar on old valves. More than a quarter of households are one person 65 or older living alone, and for them a cold tap is more than an inconvenience. Whoever calls, we find the fault and price it for the owner before work.',
   emergencyParagraph:
-    'A leaking tank: close its cold valve on top, switch off the breaker or gas cock, tell the landlord. A gas smell: walk out, touch no switches, relight nothing, call the gas company outside. A carbon monoxide alarm: everybody out. Older residents, babies and the sick feel lost hot water most; owners get same-day visits on most calls, weekends too.',
+    'If the tank is leaking, close its cold valve on top, switch off the breaker or gas cock and tell the landlord. If you smell gas, walk out without touching any switches, relight nothing, and call the gas company from outside. If a carbon monoxide alarm goes off, everybody gets out. Older residents, babies and the sick feel lost hot water most, which is why owners get same-day visits on most calls, weekends too.',
   commonIntro:
     'Miamitown calls are mostly apartment tanks, plus cellar heaters in the older houses. Often seen:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const miamitown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Miamitown?',
-        a: 'We price it once we know the fault. The part, and whether the heater is gas or electric, set the flat rate, which the owner or manager approves before work. No overtime fees apply. Tenants should leave booking and billing to the landlord.',
+        a: 'We price it once we know the fault. The part involved, and whether the heater is gas or electric, set the flat rate, which the owner or manager approves before work, and no overtime fees apply. If you rent, leave booking and billing to the landlord, since that approval sits with them.',
       },
       {
         q: 'Should a Miamitown water heater be repaired or replaced?',

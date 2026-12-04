@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Evendale',
-        body: 'Where a basement takes on moisture, we fit fixtures rated for damp spots, and the circuit may need GFCI protection. A finished lower level often hangs every light on one circuit, and more fixtures can push it past its limit, so we open the panel and add capacity where needed. Mill Creek runs through the village, so lights or wiring that ever sat in high water get checked before power returns, with the cost explained first.',
+        body: 'Where a basement takes on moisture, we fit fixtures rated for damp spots, and the circuit may need GFCI protection. Adding lights raises a second question, because a finished lower level often hangs every light on one circuit and more fixtures can push it past its limit, so we open the panel and add capacity where needed. Mill Creek runs through the village, so lights or wiring that ever sat in high water get checked before power returns, with the cost explained first.',
       },
     ],
     whyTitle: 'Why Owners in Evendale Choose Us for Basement Lighting',

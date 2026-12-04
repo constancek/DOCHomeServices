@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Blue Ash',
-        body: 'Contractor-pack fixtures often still carry old incandescent or halogen bulbs. LED fixtures draw less power and outlast them, which counts in great rooms lit from dinner to bedtime. Kitchen cans burn longer than any other lights in these houses, so they’re the first to convert. A tall entry hall benefits too, since nobody enjoys hauling an extension ladder in for a bulb.',
+        body: 'Contractor-pack fixtures often still carry old incandescent or halogen bulbs. LED fixtures draw less power and outlast them, which counts in great rooms lit from dinner to bedtime. The kitchen cans are the place to begin, because they burn longer than any other lights in these houses. A tall entry hall benefits too, since nobody enjoys hauling an extension ladder in for a bulb.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Indoor Lighting',

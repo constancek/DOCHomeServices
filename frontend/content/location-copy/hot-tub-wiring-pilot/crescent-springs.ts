@@ -8,7 +8,7 @@ export const crescentSprings: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I add a hot tub at my condo in Crescent Springs?',
-      a: 'Often, once the association approves it in writing. Many boards set rules on patios, weight and anything fixed to outside walls. If you rent, the landlord has to agree first and book the work. With approval in hand, we check the panel and give a flat rate.',
+      a: 'Often, once the association approves it in writing, since many boards set rules on patios, weight and anything fixed to outside walls, and a spa can touch all three. If you rent, the landlord has to agree first and book the work. With approval in hand, we check the panel and give a flat rate for the job.',
     },
     {
       q: 'Will a house from the 1990s in Crescent Springs need panel work for a spa?',

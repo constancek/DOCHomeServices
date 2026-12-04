@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'In Evendale, pipe repair is usually about one fitting, valve or frozen line in a newer house, not a worn-out system. Census figures put the median home at 1982, more than half date from the 1980s and 1990s, and every home is a detached house, nearly all owner-occupied. Copper and plastic water lines from those years often have decades left, so a targeted repair is the normal result. You approve a written price before we start.',
   emergencyParagraph:
-    'If a pipe bursts in a house in Evendale, water spreads until the main valve is closed. Mold after a hidden leak is hardest on anyone with asthma. An outdoor spigot or a pipe in an exterior wall can split on a January night near 23°F. A plumber reaches most burst pipes the same day, weekends included.',
+    'If a pipe bursts in a house in Evendale, water spreads until the main valve is closed, so that valve comes first. The worst nights are in January, near 23°F, when an outdoor spigot or a pipe in an exterior wall can split, and a leak hidden in that wall can leave mold that is hardest on anyone with asthma. A plumber reaches most burst pipes the same day, weekends included.',
   commonIntro:
     'In the newer houses across Evendale, these are the pipe problems we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Evendale',
-        body: 'In Evendale, pipe damage comes mostly from wear and weather rather than old pipe. Stop valves seize and leak after decades, fittings loosen, and supply hoses to washers and dishwashers split. An outdoor spigot or a pipe in an exterior wall can freeze and burst in a cold snap. In the older houses, joints on the original copper can pinhole. Chemical drain cleaners used on a repeat clog wear on the drain line. Each cause has a different fix, so we find the actual one before we price it.',
+        body: 'In Evendale, pipe damage comes mostly from wear and weather rather than old pipe. Over decades, stop valves seize and leak, fittings loosen, and supply hoses to washers and dishwashers split. Weather does its part in a cold snap, when an outdoor spigot or a pipe in an exterior wall can freeze and burst. In the older houses, joints on the original copper can pinhole, and chemical drain cleaners used on a repeat clog wear on the drain line. Each cause has a different fix, so we find the actual one before we price it.',
       },
       {
         title: 'Pipe Repair or Replacement in Evendale',
@@ -50,7 +50,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'What does leak repair include in Evendale?',
-        a: 'We find the leak with detection tools, cut a small opening in exactly the right place, and replace the failed joint, valve or section of pipe. Then we turn the water back on, check for drips and leave the opening ready to close.',
+        a: 'We find the leak with detection tools first, so we can cut a small opening in exactly the right place, and then replace the failed joint, valve or section of pipe. Then we turn the water back on, check for drips and leave the opening ready to close.',
       },
       {
         q: 'Can chemical drain cleaner damage the pipes in a newer house?',

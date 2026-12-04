@@ -31,7 +31,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Westwood',
-        body: 'Layering is what a mid-century room in Westwood usually lacks. The living room wants a soft overhead layer plus light at eye level from a sconce or picture light, so the dome isn’t doing all the work. The kitchen wants cooking light right at the countertop. Halls and stairs want a light at each end. Bedrooms and baths want fixtures that match their finish, and basements and garages want brightness pushed to the walls. Apartment units take the same approach in fewer rooms. When something goes dark, change the bulb, then try the switch and the breaker.',
+        body: 'Layering is what a mid-century room in Westwood usually lacks. The living room wants a soft overhead layer plus light at eye level from a sconce or picture light, so the dome isn’t doing all the work. The kitchen wants cooking light right at the countertop. Halls and stairs want a light at each end. Bedrooms and baths want fixtures that match their finish, and basements and garages want brightness pushed to the walls. Apartment units take the same approach in fewer rooms. If one of those layers goes dark later, change the bulb first, then try the switch and the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Westwood',

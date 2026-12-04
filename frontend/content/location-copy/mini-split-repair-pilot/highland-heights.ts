@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Highland Heights is split almost evenly between apartment buildings of five units or more and everything else, and Northern Kentucky University sits inside the city. Census figures put the median house at 1985 and show close to two-thirds of homes on electric heat. Ductless heads here tend to serve a finished lower level, a sunroom or a converted apartment. Roughly three homes in eight are rented, so the owner or manager usually books. The fault gets found and the price agreed before any repair.',
   emergencyParagraph:
-    'Where a mini-split is a flat’s source of heat, losing it is urgent, and NOAA puts the January low near 23F. Babies, grandparents and anyone sick feel it first. Water in the unit downstairs, a burning odor or a breaker that won’t stay on means leave it off. Expect us the same day on most calls, weekends included.',
+    'Where a mini-split is a flat’s source of heat, losing it is urgent, because NOAA puts the January low near 23F and babies, grandparents and anyone sick feel the cold first. If water is showing up in the unit downstairs, you smell burning or a breaker won’t stay on, leave the system off. Expect us the same day on most calls, weekends included.',
   commonIntro:
     'From apartment buildings near the university to houses built in the 1980s and 1990s, these four ductless problems come up most in Highland Heights:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners and tenants can try four things before calling. First, put new batteries in the remote and set it to cool, heat or dry instead of fan. Second, look at the breaker and the wall switch beside the condensing unit. Third, pull the filters from behind the head’s cover, rinse them and let them dry. Fourth, if the power dropped, restart the system at the breaker after a short pause. Clear snow or leaves off the outside unit. If any of that brings it back, you’re finished. Dripping, a frozen condensing unit in cooling mode, grinding or flat room-temperature air means we come out, price it and test.',
+        body: 'Owners and tenants can try four things before calling. First, put new batteries in the remote and set it to cool, heat or dry instead of fan. Second, look at the breaker and the wall switch beside the condensing unit, and while you are out there, clear snow or leaves off it. Third, pull the filters from behind the head’s cover, rinse them and let them dry. Fourth, if the power dropped, restart the system at the breaker after a short pause. If any of that brings it back, you’re finished. Dripping, a frozen condensing unit in cooling mode, grinding or flat room-temperature air means we come out, price it and test.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Highland Heights',
-        body: 'Decide on the unit, not the building. Plenty of mini-splits here were added to houses and apartments years after they were built, and on those a tired indoor fan, a bad temperature sensor, a blocked drain or a board that’s still sold gets fixed. Compressor failure, refrigerant leaking from the coil, discontinued parts or a unit that keeps coming back are the cases where we price a new system too. One dead head on an old multi-zone outdoor unit can tip a landlord toward replacing. Duke Energy Kentucky handles outages that take down the whole building.',
+        body: 'Decide on the unit, not the building. Plenty of mini-splits here were added to houses and apartments years after they were built, and on those a tired indoor fan, a bad temperature sensor, a blocked drain or a board that’s still sold gets fixed. Compressor failure, refrigerant leaking from the coil, discontinued parts or a unit that keeps coming back are the cases where we price a new system too. One dead head on an old multi-zone outdoor unit can tip a landlord toward replacing. If the whole building has lost power rather than one unit, that is an outage for Duke Energy Kentucky, not a mini-split fault.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Highland Heights Choose Us for Mini-Split Repair',
@@ -50,7 +50,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'What makes a mini-split drip or blow warm air in Highland Heights?',
-        a: 'Dripping nearly always starts with a blocked drain or a filter caked with dust. Warm air in summer, or cool air in winter, comes from the mode setting, a dirty filter, a refrigerant leak or a failed part. Frost building on the copper means turn the unit off and call.',
+        a: 'Dripping nearly always starts with a blocked drain or a filter caked with dust, since either one backs condensate up until it spills from the indoor head. Warm air in summer, or cool air in winter, has a longer list of causes: the mode setting, a dirty filter, a refrigerant leak or a failed part. Frost building on the copper is the sign to stop, so turn the unit off and call.',
       },
     ],
   },

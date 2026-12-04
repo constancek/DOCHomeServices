@@ -31,11 +31,11 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Groesbeck',
-        body: 'Split-level roofs mean ladders at two heights, and on a frosty morning that is our crew’s problem rather than your family’s. We open with a walk around the house to hear what you picture. A drawn layout comes next, and after you sign off on it and the price, the lights go up. Every hanger is seated to ride out sleet and wind. Putting it off has a cost, since an iced roof halts all ladder work until spring. Dates through November get taken quickly, so book ahead.',
+        body: 'Split-level roofs mean ladders at two heights, and on a frosty morning that is our crew’s problem rather than your family’s. We open with a walk around the house to hear what you picture, then draw up a layout, and once you sign off on it and the price, the lights go up. Every hanger is seated to ride out sleet and wind. Timing matters as well, since an iced roof halts all ladder work until spring and dates through November get taken quickly, so book ahead.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Groesbeck',
-        body: 'Around Groesbeck, an eave line, a shrub bed and a front tree plugged into one receptacle is asking for a dark porch by dinnertime. We divide that draw between circuits and give each outdoor run its own GFCI guard. Plugs and splices are rated for a January low near 23°F. Press reset once if a GFCI pops. A set that dies before New Year gets swapped, and January removal is booked at the start.',
+        body: 'Around Groesbeck, an eave line, a shrub bed and a front tree plugged into one receptacle is asking for a dark porch by dinnertime, so we divide that draw between circuits and give each outdoor run its own GFCI guard. Plugs and splices are rated for a January low near 23°F, and if a GFCI pops, press reset once. A set that dies before New Year gets swapped, and January removal is booked at the start.',
       },
     ],
     whyTitle: 'Why Homeowners in Groesbeck Choose Us for Holiday Lighting',

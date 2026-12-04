@@ -27,15 +27,15 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Independence',
-        body: 'In Independence, decks behind the newer houses suit lights built right into the structure. Flush fixtures can sit in the boards or the face of each riser, and small units mounted under the top rail spill light across the floor without glare. Over a patio, a bulb strand belongs on a taut steel messenger cable so the cord never bears the load. Lights in the open carry a wet rating, and anything beneath a solid pergola cover or roofed porch needs a damp rating. An uplight on a young maple ties the yard in. If a fixture quits, the GFCI reset button is the first thing to try.',
+        body: 'In Independence, decks behind the newer houses suit lights built right into the structure. Flush fixtures can sit in the boards or the face of each riser, and small units mounted under the top rail spill light across the floor without glare. Over a patio, a bulb strand belongs on a taut steel messenger cable so the cord never bears the load. Lights in the open carry a wet rating, and anything beneath a solid pergola cover or roofed porch needs a damp rating. Out in the yard, an uplight on a young maple ties the rest of the design together. If a fixture quits later, the GFCI reset button is the first thing to try.',
       },
       {
         title: 'Patio Lighting Layouts in Independence',
-        body: 'In Independence, decks mostly host weeknight dinners and weekend cookouts, so we plan from the grill outward. The cooking surface and the table get the strongest light. Lounge chairs get gentler light from strings or sconces. Stair treads and deck edges get small markers so a kid running out after a ball doesn’t miss a step. We talk it through on the deck with you, choose fixtures and spots together, mount everything rated for weather and check it once night falls. Guests stay later, and most jobs this size are wrapped up in a single day.',
+        body: 'In Independence, decks mostly host weeknight dinners and weekend cookouts, so we plan from the grill outward. The cooking surface and the table get the strongest light, the lounge chairs get gentler light from strings or sconces, and stair treads and deck edges get small markers so a kid running out after a ball doesn’t miss a step. We talk it through on the deck with you, choose fixtures and spots together, mount everything rated for weather and check it once night falls. With the deck lit that way, guests stay later, and most jobs this size are wrapped up in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Independence',
-        body: 'Newer homes in Independence often have one exterior outlet, though rarely beside the chairs or grill. Where it can’t serve the deck, we bring a dedicated circuit out from the panel, through a soffit or beneath a strip of lawn, and quote that run first. GFCI protects each exterior circuit, splices sit in sealed gasketed boxes, and an inside switch handles control. Where a permit applies, we take care of it.',
+        body: 'Newer homes in Independence often have one exterior outlet, though rarely beside the chairs or grill. Where it can’t serve the deck, we bring a dedicated circuit out from the panel, through a soffit or beneath a strip of lawn, and quote that run first, so you know what reaching the deck costs before anything else is planned. Once power gets there, GFCI protects each exterior circuit, splices sit in sealed gasketed boxes, and an inside switch handles control. Where the new circuit needs a permit, we take care of that as part of the same job.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'What keeps deck lights safe in wet weather in Independence?',
-        a: 'GFCI cuts power the instant moisture creates a leakage path. Fixtures carry wet ratings in the open and damp ratings under cover, and splices stay sealed. Strands hang on steel cable, not on their cords. NOAA puts the average January low near 23°F, so all of that hardware is chosen to handle frost.',
+        a: 'GFCI cuts power the instant moisture creates a leakage path, and that is the first layer of protection. Fixtures carry wet ratings in the open and damp ratings under cover, splices stay sealed, and strands hang on steel cable rather than on their cords. NOAA puts the average January low near 23°F, so all of that hardware is chosen to handle frost as well as rain.',
       },
     ],
   },

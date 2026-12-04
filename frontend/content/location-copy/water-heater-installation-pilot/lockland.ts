@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'A new water heater in Lockland usually goes into an old house. Census figures show 47.9% of homes were built in 1939 or earlier, so the tank tends to sit in a basement corner with old venting, an old gas line and a steep set of stairs. About 43.3% of homes are rented, and some are in larger buildings with closet tanks. Not every dead heater needs replacing; a thermocouple or element may be the fix. We give you the installed price before any work.',
+    'A new water heater in Lockland usually goes into an old house. Census figures show 47.9% of homes were built in 1939 or earlier, so the tank tends to sit in a basement corner with old venting, an old gas line and a steep set of stairs. About 43.3% of homes are rented, and some are in larger buildings with closet tanks. Before replacing anything, we check whether a thermocouple or element would be the fix, since not every dead heater needs replacing. We give you the installed price before any work.',
   emergencyParagraph:
-    'A leak: close the valve on the cold pipe above the tank, then gas or breaker. Any gas smell: go outside, leave lights and pilot alone, call the gas company from a neighbor’s porch. A carbon monoxide alarm clears the house. Small children, older people and the sick come first. Replacement is same day on most calls, weekends too.',
+    'If the tank is leaking, close the valve on the cold pipe above it, then shut off the gas or flip the breaker. If you smell gas, go outside, leave the lights and pilot alone, and call the gas company from a neighbor’s porch. A carbon monoxide alarm means everyone leaves the house. Small children, older people and the sick come first. We replace the heater the same day on most calls, weekends too.',
   commonIntro:
     'Lockland has many pre-war houses and a good number of rentals. These are the signs that a tank there is due for replacement:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Lockland',
-        body: 'In houses this old, the tank is often the newest part of the system and still the weakest link. Replacing it gives you new shutoff and relief valves that actually work, new supply connections and a vent that’s been checked and refit to the chimney. The new tank recovers faster, so back-to-back showers stay warm, and it holds a more even temperature. A dry basement floor matters too, especially if you store things down there. We size it to the people who live in the house today, not to the last owner.',
+        body: 'In houses this old, the tank is often the newest part of the system and still the weakest link. Replacing it gives you new shutoff and relief valves that actually work, new supply connections and a vent that’s been checked and refit to the chimney. The new tank recovers faster, so back-to-back showers stay warm, and it holds a more even temperature. Swapping an aging tank before it gives out also keeps the basement floor dry, which matters if you store things down there. We size it to the people who live in the house today, not to the last owner.',
       },
       {
         title: 'Choosing the Right New Water Heater in Lockland',
-        body: 'Work out the household first: the head count, the bathrooms, and who showers when. Gas service is common in Lockland, and in a basement this old we inspect the flue connector and the gas piping before recommending a tank, because either may need replacing too. An electric house keeps electric unless you’d rather change. We pull the permit where one is needed and haul the old heater up the stairs and away. Some days the honest answer is a thermocouple, and we’ll give it. Tankless can be ruled out by venting in these houses.',
+        body: 'Work out the household first: the head count, the bathrooms, and who showers when. Gas service is common in Lockland, and in a basement this old we inspect the flue connector and the gas piping before recommending a tank, because either may need replacing too. Venting in these houses can also rule out tankless. An electric house keeps electric unless you’d rather change. Some days the honest answer is a thermocouple rather than a new heater, and we’ll give it. When a tank is the answer, we pull the permit where one is needed and haul the old heater up the stairs and away.',
       },
       {
         title: 'Financing a New Water Heater in Lockland',

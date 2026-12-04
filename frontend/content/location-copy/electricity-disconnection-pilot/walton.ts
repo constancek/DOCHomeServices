@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'When a house in Walton has its service cut, read the door hanger, because it usually gives the reason. The power stays off until a licensed electrician fixes that cause and, in most cases, an inspector passes the work. Census figures split housing here into two groups, with about one home in five from before 1960 and over half built since 2000. Older houses lean toward original panels and thin grounding, and the newer ones more often go dark from storm damage. Our price is written before work.',
   emergencyParagraph:
-    'No service at a house in Walton means no heat, no cooling and no sump pump, and the damage grows. Keep away from a meter box peeling off the wall. If a line is down, call 911, then Owen Electric or Duke Energy Kentucky, whichever serves your street. Most such calls see an electrician the same day, weekends included.',
+    'No service at a house in Walton means no heat, no cooling and no sump pump, and the damage grows the longer it lasts. Most such calls see an electrician the same day, weekends included. Until then, keep away from a meter box peeling off the wall, and if a line is down, call 911, then Owen Electric or Duke Energy Kentucky, whichever serves your street.',
   commonIntro:
     'From the older blocks to the subdivisions built since 2000, a house in Walton usually loses its service for one of these reasons:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Walton',
-        body: 'In Walton, the homeowner owns the meter box and everything behind it, from the mast and weatherhead to the cable and panel, while the utility’s role is disconnecting and reconnecting. A red tag hung on that equipment says it must not be energised, and it was put there over a real fault, perhaps an unsafe panel, no grounding or bare conductors. Tidying up won’t cancel it. Cancelling it takes a licensed electrician’s repair and an inspector’s sign-off. Save the tag or hanger for us. Leave a pulled or locked meter where it is, because breaking a utility lock is a criminal offence in Kentucky.',
+        body: 'In Walton, the homeowner owns the meter box and everything behind it, from the mast and weatherhead to the cable and panel, while the utility’s role is disconnecting and reconnecting. A red tag hung on that equipment says it must not be energized, and it was put there over a real fault, perhaps an unsafe panel, no grounding or bare conductors. Tidying up won’t cancel it, because only a licensed electrician’s repair and an inspector’s sign-off can do that. Save the tag or hanger for us, since it records what the utility found. Leave a pulled or locked meter where it is, because breaking a utility lock is a criminal offense in Kentucky.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Walton',
-        body: 'An older house in Walton that sat empty after a sale gets tested slowly before it is energised, since its panel or grounding may be a long way from code. Some need only a brief inspection, and some need a panel replacement, which you learn after we look. Refitting what’s there and upgrading to a properly sized service cost the same in labour, permit and inspection, so we lay both prices side by side.',
+        body: 'An older house in Walton that sat empty after a sale gets tested slowly before it is energized, since its panel or grounding may be a long way from code. What it needs only shows once we look: some houses pass with a brief inspection, and others need a panel replacement before power can safely come back. Refitting what’s there and upgrading to a properly sized service cost the same in labor, permit and inspection, so we lay both prices side by side and you choose with the full picture.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Disconnection Repair',

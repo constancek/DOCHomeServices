@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'A new water heater in Union usually goes into a house built this century. Census figures show 80.1% of homes here went up in 2000 or later, so the tank sits in a garage or unfinished basement with modern venting and a clear path out. Most installs are a same-spot swap. Gas service is common in Union, so many jobs are gas to gas. When the heater only needs a gas valve, thermostat or element, we’ll repair it and say so.',
+    'A new water heater in Union usually goes into a house built this century. Census figures show 80.1% of homes here went up in 2000 or later, so the tank sits in a garage or unfinished basement with modern venting and a clear path out. Most installs are a same-spot swap, and since gas service is common in Union, many of those jobs are gas to gas. When the heater only needs a gas valve, thermostat or element, we’ll repair it and say so.',
   emergencyParagraph:
-    'Water pooling under the tank: close the cold valve on top, then the gas valve or breaker. A gas smell: walk outside, flip nothing, leave the pilot be and ring Duke Energy from the yard. A carbon monoxide alarm: everyone leaves. Infants, elderly relatives and anyone sick need hot water most; we put in most replacements same day, weekends too.',
+    'If water is pooling under the tank, close the cold valve on top, then shut the gas valve or breaker. If you smell gas, walk outside, flip nothing, leave the pilot be and ring Duke Energy from the yard. If a carbon monoxide alarm sounds, everyone leaves the house. Infants, elderly relatives and anyone sick need hot water most, so we put in most replacements the same day, weekends too.',
   commonIntro:
     'Houses in Union are young, so the first tank failing usually looks like one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Union',
-        body: 'A new heater recovers quickly between showers and keeps an even temperature, which helps in a busy family house. The install replaces the shutoff and relief valves and the water connections, and on gas units we check or renew the vent. Fresh parts mean a lower chance of a leak, and plenty of heaters here stand beside a finished basement, where a leak costs the most to clean up. We also size it for how your household runs now, with however many kids and guests that includes.',
+        body: 'A new heater recovers quickly between showers and keeps an even temperature, which helps in a busy family house. The install also replaces the shutoff and relief valves and the water connections, and on gas units we check or renew the vent. Those fresh parts lower the chance of a leak, and that counts here because plenty of heaters stand beside a finished basement, where a leak costs the most to clean up. We also size the new heater for how your household runs now, with however many kids and guests that includes, so it keeps up on the busiest mornings.',
       },
       {
         title: 'Choosing the Right New Water Heater in Union',
@@ -42,11 +42,11 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Water Heater Installation',
     whyParagraph:
-      'Young houses with their first tanks make up most of our installs in Union. Technicians are licensed, insured, background-checked and drug-tested, and the flat figure you agree to before work is what you pay.',
+      'Most of our installs in Union replace the first tank a young house ever had. The technicians who do that work are licensed, insured, background-checked and drug-tested, and the flat figure you agree to before work is what you pay.',
     sharedFaqs: [
       {
         q: 'What affects the cost of a new water heater in Union?',
-        a: 'The type of tank, the fuel, what the venting needs and how easy it is to reach. A garage install is usually simple; a basement corner past finished rooms takes more care. We give you one flat price after looking, and work starts only once you approve. Weekend work has no overtime fee.',
+        a: 'The type of tank, the fuel, what the venting needs and how easy it is to reach. A garage install is usually simple, while a basement corner past finished rooms takes more care. We give you one flat price after looking, work starts only once you approve, and if that work lands on a weekend there’s no overtime fee.',
       },
       {
         q: 'Is a repair enough for the water heater in my house in Union?',
@@ -54,7 +54,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'What size water heater does my household need?',
-        a: 'Enough for your peak. Count who showers in the same hour, the bathrooms in use and whether laundry or a dishwasher runs then too. Families who moved into a new build often have more people now than the original tank was chosen for.',
+        a: 'Enough for your peak hour. Count who showers in the same hour, the bathrooms in use and whether laundry or a dishwasher runs then too. Sizing to today’s household matters, since families who moved into a new build often have more people now than the original tank was chosen for.',
       },
     ],
   },

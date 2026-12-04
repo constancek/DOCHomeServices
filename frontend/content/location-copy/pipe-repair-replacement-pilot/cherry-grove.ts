@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Up on the Anderson Township upland, Cherry Grove is a neighborhood of houses that all reached middle age together. Census figures show close to four in five homes were built between 1960 and 1979, and none since 2000, so most pipe calls involve copper water lines with decades of solder joints behind them and cast-iron waste pipe of the same vintage. Nearly every home is a detached house lived in by its owner. You see the fault and approve a flat written rate before we cut.',
+    'Up on the Anderson Township upland, Cherry Grove is a neighborhood of houses that all reached middle age together. Census figures show close to four in five homes were built between 1960 and 1979, and none since 2000, so most pipe calls involve copper water lines with decades of solder joints behind them and cast-iron waste pipe of the same vintage. Nearly every home is a detached house lived in by its owner, so the person who calls is usually the one who decides, and you see the fault and approve a flat written rate before we cut.',
   emergencyParagraph:
-    'Once a copper line splits in Cherry Grove, it keeps spilling into walls and carpet until somebody closes the main. Lines run through an exterior wall can freeze when January dips toward its 23°F average low. Drywall that stays wet grows mold, hardest on anyone with asthma. A licensed plumber usually reaches a burst pipe that same day, weekends included.',
+    'Once a copper line splits in Cherry Grove, it keeps spilling into walls and carpet until somebody closes the main. Lines run through an exterior wall are at risk each winter, since they can freeze when January dips toward its 23°F average low. The harm continues after the water stops, because drywall that stays wet grows mold, hardest on anyone with asthma. A licensed plumber usually reaches a burst pipe that same day, weekends included.',
   commonIntro:
     'Around Cherry Grove, houses from around 1970 usually warn us of pipe trouble in one of these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Cherry Grove',
-        body: 'Most failures here are age catching up with a neighborhood built mostly around 1970. Copper water lines from that era usually stay sound along their length but let go at a tired solder joint, a seized stop valve or a pinhole where the water ran fastest. Cast-iron waste pipe of the same age scales up, rusts along its belly and eventually cracks, so tubs drain slowly and a sour smell drifts up. A line run through an exterior wall can freeze in a long cold spell. Caustic openers from the hardware aisle eat at old cast iron. Each cause takes a different repair, so we identify it before pricing.',
+        body: 'Most failures here are age catching up with a neighborhood built mostly around 1970. Copper water lines from that era usually stay sound along their length but let go at a tired solder joint, a seized stop valve or a pinhole where the water ran fastest. Cast-iron waste pipe of the same age scales up, rusts along its belly and eventually cracks, so tubs drain slowly and a sour smell drifts up. A line run through an exterior wall can freeze in a long cold spell, and some damage is self-inflicted, since caustic openers from the hardware aisle eat at old cast iron. Each cause takes a different repair, so we identify it before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Cherry Grove',

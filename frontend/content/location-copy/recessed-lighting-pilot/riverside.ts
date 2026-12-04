@@ -31,7 +31,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Riverside',
-        body: 'When lamps are the only light, a living room in Riverside has bright puddles near the couch and dusk everywhere else. A replacement bulb, the wall switch, the breaker and an LED-ready dimmer are worth checking first. Once those pass, we review how the room and its ceiling are built, mark exactly where brightness should fall, select a housing suited to what’s overhead, run the circuit, mount every fixture and test it. Even spacing carries the result. Spread them out and dim stripes cross the carpet; cluster them and everything looks bleached. We recommend a quantity that keeps the room even.',
+        body: 'When lamps are the only light, a living room in Riverside has bright puddles near the couch and dusk everywhere else. A replacement bulb, the wall switch, the breaker and an LED-ready dimmer are worth checking first. Once those pass, we review how the room and its ceiling are built, mark exactly where brightness should fall, select a housing suited to what’s overhead, run the circuit, mount every fixture and test it. The result depends on even spacing: spread the cans too far and dim stripes cross the carpet, cluster them and everything looks bleached, so we recommend a quantity that keeps the room even.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Riverside',
@@ -39,7 +39,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Riverside',
-        body: 'LED fixtures match daily life in Riverside. Above a compact kitchen counter they light the prep space without anything hanging into it. A bath gets a fixture listed for damp locations. A corridor between bedrooms lights evenly from one end to the other, and a bookshelf can take its own accent. Owners appreciate that LEDs keep going for years and draw less electricity, so fewer maintenance requests come in.',
+        body: 'LED fixtures match daily life in Riverside, room by room. Above a compact kitchen counter they light the prep space without anything hanging into it, while a bath gets a fixture listed for damp locations. A corridor between bedrooms lights evenly from one end to the other, and a bookshelf can take its own accent. Owners appreciate that LEDs keep going for years and draw less electricity, which means fewer maintenance requests come in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price recessed lights for a building in Riverside?',
-        a: 'A layout comes first, then a flat rate. Fixture count, ceiling access and the cable required drive that number. An apartment opened up between tenants costs less to light than one with a finished ceiling and furniture in place. Qualifying homeowners can use financing.',
+        a: 'A layout comes first, then a flat rate. Fixture count, ceiling access and the cable required drive that number, which is why timing matters: an apartment opened up between tenants costs less to light than one with a finished ceiling and furniture in place. Qualifying homeowners can use financing for the work.',
       },
       {
         q: 'Can older bathrooms in Riverside take recessed lighting?',

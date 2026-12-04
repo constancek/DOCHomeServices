@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Ross is one of the few places near Cincinnati where an oil furnace is still a regular call. Census figures show 14.8% of homes heat with fuel oil, while gas and electricity split most of the rest almost evenly. Most houses here date from the 1960s and 1970s and stand on their own lots, so the furnace usually sits in a basement or utility room. Oil burners need nozzle and electrode work that gas furnaces never do. We find what failed and agree the price with you before work starts.',
+    'Ross is one of the few places near Cincinnati where an oil furnace is still a regular call. Census figures show 14.8% of homes heat with fuel oil, while gas and electricity split most of the rest almost evenly. Oil burners need nozzle and electrode work that gas furnaces never do, so an oil call is a different visit from a gas one. Most houses here date from the 1960s and 1970s and stand on their own lots, so the furnace usually sits in a basement or utility room. Whatever the fuel, we find what failed and agree the price with you before work starts.',
   emergencyParagraph:
-    'On about 100 nights a year, NOAA records show freezing temperatures at the CVG weather station. A Ross house with no heat on one of those nights is hard on babies and older relatives, and on anyone who is sick. We repair oil, gas and electric furnaces, same day on most calls, weekends included.',
+    'On about 100 nights a year, NOAA records show freezing temperatures at the CVG weather station, and a house in Ross with no heat on one of those nights is hard on babies, older relatives and anyone who is sick. Whether the furnace burns oil, gas or electricity, we repair it, same day on most calls, weekends included.',
   commonIntro:
     'Ross heating calls include far more oil furnaces than most of the area, mostly in 1960s and 1970s houses. These are the ones we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some no-heat calls end before we arrive. Confirm the thermostat says heat and has live batteries. Check the service switch near the furnace and look at the breaker panel. A filter caked with dust can shut a furnace down, so swap it. Make sure the access door is pushed fully closed; many units stay off when it isn’t. If heat comes back, skip the call. If you smell gas, get out without touching switches and call the gas company once you’re outside. A carbon monoxide alarm sounding means everyone leaves first. Otherwise we inspect the furnace, explain the fault, give you a price to approve and test the heat.',
+        body: 'Some no-heat calls end before we arrive. Confirm the thermostat says heat and has live batteries, then check the service switch near the furnace and look at the breaker panel. A filter caked with dust can shut a furnace down, so swap it, and make sure the access door is pushed fully closed, since many units stay off when it isn’t. If heat comes back, skip the call. If you smell gas, get out without touching switches and call the gas company once you’re outside, and if a carbon monoxide alarm sounds, everyone leaves first. Otherwise we inspect the furnace, explain the fault, give you a price to approve and test the heat.',
       },
       {
         title: 'Repair or Replace Your Furnace in Ross?',
-        body: 'Judge by the furnace. A 1970s Ross house may have a furnace from any decade, and swapping a gas valve or an oil burner motor on a sound unit is usually worth it. A cracked heat exchanger is a carbon monoxide hazard on oil and gas alike, so we shut that furnace down and quote a replacement. A furnace that sat in flood water usually needs replacing as well. If you replace, Butler County Building & Zoning handles the permit, and we file it. Oil customers often notice a struggling burner as more frequent fuel deliveries before they ever notice cold rooms.',
+        body: 'Judge by the furnace. A 1970s house in Ross may have a furnace from any decade, and swapping a gas valve or an oil burner motor on a sound unit is usually worth it. A cracked heat exchanger is a carbon monoxide hazard on oil and gas alike, so we shut that furnace down and quote a replacement. A furnace that sat in flood water usually needs replacing as well. If you replace, Butler County Building & Zoning handles the permit, and we file it. On oil, the first warning often shows up on the delivery schedule: customers notice a struggling burner as more frequent fuel deliveries before they ever notice cold rooms.',
       },
     ],
     whyTitle: 'Why Ross Homeowners Call Us',
@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'Why is my Ross furnace blowing cold air?',
-        a: 'Check that the thermostat fan is on auto rather than on, then check the filter. On an oil furnace, cold air with the blower running often means the burner locked out; on gas, a dirty flame sensor is common. Electric furnaces blow cool when elements fail. Call us before pressing an oil burner reset twice.',
+        a: 'Check that the thermostat fan is on auto rather than on, then check the filter. If both are fine, the fuel points to the likely cause: on an oil furnace, cold air with the blower running often means the burner locked out, on gas a dirty flame sensor is common, and electric furnaces blow cool when elements fail. Call us before pressing an oil burner reset twice.',
       },
     ],
   },

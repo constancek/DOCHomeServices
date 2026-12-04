@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Power cut at a house in Cleves stays cut until a licensed electrician puts the damaged part right and an inspector checks it, and we take on both. Census figures count 976 of the village’s 1,144 homes as detached houses, and half went up after 1972. So we see two kinds of call, an older service on prewar streets that has run hot for decades, and a newer one shut off after floodwater or a failed inspection. We diagnose it and agree the price on paper first.',
   emergencyParagraph:
-    'Without power in Cleves, a house loses its furnace or air conditioning and the sump pump, which is bad news on the low streets by the river. Give a meter box that has torn loose a wide berth. A line down calls for 911 and your utility first. Same-day help is normal for us on these, weekends included.',
+    'Without power in Cleves, a house loses its furnace or air conditioning and the sump pump, which is bad news on the low streets by the river. While you wait, give a meter box that has torn loose a wide berth, and if a line is down, call 911 and your utility first. Same-day help is normal for us on these, weekends included.',
   commonIntro:
     'In Cleves, the calls that end with a dead service tend to start with one of these.',
   localFaqs: [
@@ -37,11 +37,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Cleves',
-        body: 'A tag on a house in Cleves is the utility saying no to power until something is fixed, maybe a panel it doubts, grounding that is absent, conductors left live and open, or a socket going black from heat. Patching what shows won’t bring it down. It comes down when a licensed electrician has repaired the cause and an inspector has okayed the work. Hold on to whatever was hung on the door, since it names the problem. A locked or pulled meter stays untouched, because Ohio makes tampering with metering an offence and it would send power into a service already judged unsafe.',
+        body: 'A tag on a house in Cleves is the utility saying no to power until something is fixed, maybe a panel it doubts, grounding that is absent, conductors left live and open, or a socket going black from heat. Patching what shows won’t bring the tag down; it comes down when a licensed electrician has repaired the cause and an inspector has okayed the work. Hold on to whatever was hung on the door, since it names the problem. A locked or pulled meter stays untouched, because Ohio makes tampering with metering an offense and it would send power into a service already judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Cleves',
-        body: 'Houses that sat empty in Cleves through a sale or a flood season get a slower look before power goes back, because water and idle years both find the weak points. A short inspection is enough for some; others need a new panel, and we say which once we have seen it. Rebuilding the old service and fitting a modern one cost much the same in labour and permits, so we quote both.',
+        body: 'Houses that sat empty in Cleves through a sale or a flood season get a slower look before power goes back, because water and idle years both find the weak points. A short inspection is enough for some, while others need a new panel, and we say which once we have seen it. Rebuilding the old service and fitting a modern one cost much the same in labor and permits, so we quote both and you pick.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Disconnection Repair',
@@ -58,7 +58,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Am I allowed to reconnect the power myself in Cleves?',
-        a: 'No. The meter lock is your utility’s, and Ohio law makes tampering with it an offence. The cut was made over a fault, so live power pushed back in goes straight to that fault. Once our repair passes inspection, your utility brings the service back.',
+        a: 'No. The meter lock is your utility’s, and Ohio law makes tampering with it an offense. The cut was made over a fault, so live power pushed back in goes straight to that fault. Once our repair passes inspection, your utility brings the service back.',
       },
     ],
   },

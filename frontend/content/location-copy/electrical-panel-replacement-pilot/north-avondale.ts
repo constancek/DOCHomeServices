@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'By Census count, about two in three homes in North Avondale are from 1939 or earlier. The big houses on Rose Hill Avenue and Clinton Springs Avenue may still have fuses, or a small panel from decades back that now has to run central air and a remodeled kitchen. Roughly a third of homes sit in apartment buildings, where the owner books the work. We go through the breakers, feeders and meter base, say when a repair will do, and give a firm number before the old panel comes down.',
   emergencyParagraph:
-    'In a big old house, a burning smell from the basement, sparks, buzzing, scorching or a hot panel justify a visit that day, weekends included, as does a breaker that drops once reset. Keep clear of a panel a leak has dampened. Use dry hands, touching nothing hot, to shut a breaker off. If smoke appears, leave and dial 911.',
+    'In a big old house, a burning smell from the basement, sparks, buzzing, scorching or a hot panel justify a visit that day, weekends included, as does a breaker that drops again once reset. Keep clear of a panel a leak has dampened, and if you need to shut a breaker off, do it only with dry hands and without touching anything hot. If smoke appears, leave and dial 911.',
   commonIntro:
     'Behind the porches and down in the apartment basements of North Avondale, these are the panel problems owners usually describe:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in North Avondale',
-        body: 'Age alone doesn’t settle it, because plenty of prewar houses here just need one part. A failed breaker, a terminal that came loose and cooked, or a single faulty circuit gets repaired. Fuses, a panel too crowded for what a remodel adds, scorching or heat damage, or an obsolete model without parts gets replaced. We quote both and you pick. Before booking, reset the tripped breaker firmly and watch whether it stays. Push the reset on GFCI outlets in the baths, the kitchen, the basement and outside too, since a single GFCI can take down outlets on another wall.',
+        body: 'Age alone doesn’t settle it, because plenty of prewar houses here just need one part. A failed breaker, a terminal that came loose and cooked, or a single faulty circuit gets repaired. Fuses, a panel too crowded for what a remodel adds, scorching or heat damage, or an obsolete model without parts gets replaced. Where it could go either way, we quote both and you pick. Some outages never reach the panel at all, so before booking, reset the tripped breaker firmly and watch whether it stays. Push the reset on GFCI outlets in the baths, the kitchen, the basement and outside too, since a single GFCI can take down outlets on another wall.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in North Avondale',
-        body: 'We size for how the house lives today and what’s planned, perhaps a heat pump or a third-floor addition, not for whatever hung in the basement before. Should the meter base on the outside wall or the line from the street need work, the scope grows and the quote says so. Duke Energy Ohio owns its meter and wires and handles cutting and restoring power. We take care of the permit and the inspection.',
+        body: 'We size for how the house lives today and what’s planned, perhaps a heat pump or a third-floor addition, not for whatever hung in the basement before. Sometimes the work reaches past the panel: should the meter base on the outside wall or the line from the street need work, the scope grows and the quote says so. Duke Energy Ohio owns its meter and wires and handles cutting and restoring power, while we take care of the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Electrical Panel Replacement',
@@ -50,11 +50,11 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a panel in North Avondale?',
-        a: 'Expect one flat rate once we’ve seen the panel, and nothing happens until you approve it. The panel, how much service a house this size should carry, any meter base changes and the permit set it. Long runs to subpanels on the upper floors add labor, which the quote lists. Financing is available.',
+        a: 'Expect one flat rate once we’ve seen the panel, and nothing happens until you approve it. The panel, how much service a house this size should carry, any meter base changes and the permit set it, while long runs to subpanels on the upper floors add labor, which the quote lists. Financing is available on whatever total you approve.',
       },
       {
         q: 'Which signs mean a panel in North Avondale should be replaced?',
-        a: 'Fuses, frequent trips, lights that fade when the air conditioner kicks on, a burning smell or scorch marks. A box with every slot taken just as you redo a kitchen is another. If one breaker trips and the rest behave, that’s usually a repair.',
+        a: 'Fuses, frequent trips, lights that fade when the air conditioner kicks on, a burning smell or scorch marks all point to a replacement. A box with every slot taken just as you redo a kitchen is another sign, since the new circuits have nowhere to go. If one breaker trips and the rest behave, that’s usually a repair.',
       },
       {
         q: 'Can I replace an electrical panel myself in North Avondale?',

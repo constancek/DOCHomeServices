@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Kenwood is largely a 1960s and 70s place; Census figures give a median of 1967 and show over a fifth of homes inside condo or apartment buildings. Bedrooms from those decades were often lit by a lamp on a switched outlet, so plenty have no ceiling box, and the boxes that exist were sized for a fixture. Close to two households in five rent. Our first step is opening that box, and if your wobble is just loose blades, you hear that from us before any price.',
+    'Kenwood is largely a 1960s and 70s place; Census figures give a median of 1967 and show over a fifth of homes inside condo or apartment buildings, and close to two households in five rent. Bedrooms from those decades were often lit by a lamp on a switched outlet, so plenty have no ceiling box, and the boxes that exist were sized for a fixture. Our first step is opening that box, and if your wobble is just loose blades, you hear that from us before any price.',
   commonIntro:
     'Fixture boxes from the 1960s and rooms that never had a ceiling light shape most fan calls in Kenwood.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Kenwood',
-        body: 'Grab a screwdriver before you grab the phone. Each blade arm has screws that loosen with time, and so does the bracket; tighten them, then stick the packet weights on if a wobble lingers. Dead remotes are often dead batteries. A chain parked on off, or a wall switch somebody bumped, accounts for a lot of calls. The season switch on the housing is yours. We take over when the box isn’t fan-rated, a bedroom needs its first ceiling box and switch, the ceiling is cathedral, or the fan hums, smells hot or flickers the lights. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'Grab a screwdriver before you grab the phone. Each blade arm has screws that loosen with time, and so does the bracket, so tighten them, then stick the packet weights on if a wobble lingers. Dead remotes are often dead batteries, and a chain parked on off or a wall switch somebody bumped accounts for a lot of calls. The season switch on the housing is yours to flip. We take over when the box isn’t fan-rated, a bedroom needs its first ceiling box and switch, the ceiling is cathedral, or the fan hums, smells hot or flickers the lights, and we handle Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Kenwood',
-        body: 'Furnace heat climbs and loiters under the ceiling, which you notice most in a cathedral family room or upstairs bedrooms. Through the cold months, set the blades turning the other way at the slowest speed so they push that layer gently down the walls. Floors feel warmer, rooms stop splitting into warm and cool, and the furnace cycles a bit less. A properly hung fan is safe for both seasons.',
+        body: 'Furnace heat climbs and loiters under the ceiling, which you notice most in a cathedral family room or upstairs bedrooms. Through the cold months, set the blades turning the other way at the slowest speed so they push that layer gently down the walls. Floors feel warmer, rooms stop splitting into warm and cool, and the furnace cycles a bit less. Mounted on a box rated for it, the fan runs safely through winter and summer alike.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Choose Us for Ceiling Fans',
     whyParagraph:
-      'Sixties fixture boxes weren’t built for a load that spins. Licensed electricians open the box and trace the wiring before mounting, admit when a rebalance solves it, and anchor and wire to code for a price fixed ahead.',
+      'Sixties fixture boxes weren’t built for a load that spins, so our licensed electricians open the box and trace the wiring before mounting anything. They’ll admit when a rebalance solves it, and otherwise anchor and wire the fan to code for a price fixed ahead.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for a ceiling fan in Kenwood?',
@@ -52,7 +52,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'What causes a ceiling fan to start making noise?',
-        a: 'Suspect a mount that has crept loose, then blades out of true, then the motor. We cinch the bracket, balance the blades and listen through every setting. A motor that still growls is past saving, and swapping the fan beats paying to fix it.',
+        a: 'Suspect a mount that has crept loose, then blades out of true, then the motor. We work through them in that order: we cinch the bracket, balance the blades and listen through every setting. A motor that still growls after that is past saving, and swapping the fan beats paying to fix it.',
       },
     ],
   },

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'East Walnut Hills has two kinds of AC tune-up. About half the homes, 49.3% by Census figures, went up before 1940, and in those big older houses central air came much later, usually with an air handler in the attic feeding long duct runs to the upper floors. The rest are largely mid-century apartment and condo towers, where the building or the landlord handles the cooling. Before we start, you get a flat price, and if the system is in good shape we’ll tell you it needs nothing.',
+    'East Walnut Hills has two kinds of AC tune-up. About half the homes, 49.3% by Census figures, went up before 1940, and in those big older houses central air came much later, usually with an air handler in the attic feeding long duct runs to the upper floors. The rest are largely mid-century apartment and condo towers, where the building or the landlord handles the cooling. In either kind, you get a flat price before we start, and if the system is in good shape we’ll tell you it needs nothing.',
   commonIntro:
     'In East Walnut Hills, the tune-up calls we get usually start with one of these:',
   localFaqs: [
     {
       q: 'Does the historic district affect AC maintenance on my house?',
-      a: 'A tune-up changes nothing on the outside of the house, so it doesn’t come up. East Walnut Hills has a local historic district, and exterior changes there go through the city’s review. If a repair ever means moving or replacing the condenser, we check with the city first.',
+      a: 'A tune-up changes nothing on the outside of the house, so it doesn’t come up. East Walnut Hills has a local historic district, and the city reviews exterior changes there, while cleaning and testing an existing system isn’t one. If a repair ever means moving or replacing the condenser, that would change the outside, so we check with the city first.',
     },
     {
       q: 'I own a condo in one of the larger buildings. Do you maintain my unit’s AC?',
@@ -40,7 +40,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Book AC Maintenance With Us',
     whyParagraph:
-      'Spring brings us up into third-floor attics in the old houses and into condo closets in the towers. Licensed, insured technicians do the work, every employee is background-screened and drug-tested, and the flat price is settled with you first.',
+      'Spring brings us up into third-floor attics in the old houses and into condo closets in the towers, and the same licensed, insured technicians handle both. Every employee is background-screened and drug-tested, and the flat price is settled with you before the tune-up starts.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced in East Walnut Hills?',

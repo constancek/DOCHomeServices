@@ -4,7 +4,7 @@ export const woodlawn: LocationServiceCopy = {
   localParagraph:
     'A door hanger from Duke Energy Ohio saying it won’t reconnect a home in Woodlawn has one meaning: our licensed electrician must repair the owner’s equipment, and usually an inspector must approve that repair. Renters fill two of every three households here, roughly half the homes are in complexes of five units or more, and the median build year is 1987, by Census figures. On housing that new, a failed inspection or unpermitted work is a likelier cause than age. We diagnose; the owner approves a written price.',
   emergencyParagraph:
-    'A pulled meter in a home in Woodlawn means no furnace, no air conditioning and a sump pump that won’t kick on, with the damage growing daily. Walk wide around a meter box hanging off the building. If you see a wire down, 911 and the utility hear about it first. Most calls see an electrician that day, weekends too.',
+    'A pulled meter in a home in Woodlawn means no furnace, no air conditioning and a sump pump that won’t kick on, and the damage grows each day the power stays off. If a meter box is hanging off the building, walk wide around it. If you see a wire down, call 911 and the utility before anyone else. Most calls see an electrician that day, weekends too.',
   commonIntro:
     'With apartment buildings and newer houses making up most of Woodlawn, a cut service here usually comes back to one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Woodlawn',
-        body: 'Sitting in the dark in Woodlawn, you need the real fault found, not a guess at one loose wire. So the whole service gets traced, from the service head, riser and entrance conductors outside to the meter socket or bank, the panel, the grounding electrode and the bonding. That points to the repair and the permit. We correct what failed, and any grounding below current code since the inspector tests it, then file the permit and ask for the inspection the day the price is approved. After the reconnect, circuits go live one at a time and the owner receives notes.',
+        body: 'Sitting in the dark in Woodlawn, you need the real fault found, not a guess at one loose wire. So the whole service gets traced, from the service head, riser and entrance conductors outside to the meter socket or bank, the panel, the grounding electrode and the bonding. What that trace turns up tells us which repair you need and which permit to file. We correct what failed, along with any grounding below current code, since the inspector tests it, then file the permit and ask for the inspection the day the price is approved. After the reconnect, circuits go live one at a time and the owner receives notes.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Woodlawn',
@@ -37,7 +37,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Woodlawn',
-        body: 'Between leases, a flat or rented house in Woodlawn may stand unpowered long enough to warrant a fresh look at the service before any meter is set. Equipment from the 1980s onward usually clears with a brief inspection, and occasionally the answer is a new panel. Refitting the old gear and fitting a modern service of the right size cost the owner about the same in labour and permits, so owners get two prices.',
+        body: 'Between leases, a flat or rented house in Woodlawn may stand unpowered long enough to warrant a fresh look at the service before any meter is set. What that look turns up depends on the gear: equipment from the 1980s onward usually clears with a brief inspection, and occasionally the answer is a new panel. In that case, refitting the old gear and fitting a modern service of the right size cost the owner about the same in labor and permits, so owners get two prices and choose.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'Can a tenant or owner turn the power back on themselves?',
-        a: 'No. Breaking a utility lock or refitting a pulled meter is a criminal offence in Ohio, whoever does it. And the problem that got the service cut hasn’t moved, so early power simply re-energises it. Power comes back after the licensed repair and the inspector’s sign-off.',
+        a: 'No. Breaking a utility lock or refitting a pulled meter is a criminal offense in Ohio, whoever does it. On top of that, the problem that got the service cut hasn’t moved, so early power simply re-energizes it. Power comes back after the licensed repair and the inspector’s sign-off.',
       },
     ],
   },

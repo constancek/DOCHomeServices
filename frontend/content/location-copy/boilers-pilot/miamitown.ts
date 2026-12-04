@@ -4,17 +4,17 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Boilers in Miamitown are mostly a building question, not a house one. Census figures show 80.3% of homes here are rented and most sit in buildings of five or more units, while 31.8% were built in 1939 or earlier. Many units heat with electricity, so the boilers we see are in the older buildings, often one boiler heating several apartments. We work for the owner or manager, find the fault, and price it before any repair starts.',
   emergencyParagraph:
-    'When the boiler in a Miamitown apartment building stops, every unit on it loses heat at once. With about 100 nights a year at or below freezing (NOAA normals, CVG), that hits babies, older tenants and anyone ill hardest. Radiator pipes can freeze if it lasts. Most no-heat calls get a technician the same day, weekends included.',
+    'When the boiler in an apartment building in Miamitown stops, every unit on it loses heat at once. With about 100 nights a year at or below freezing (NOAA normals, CVG), that hits babies, older tenants and anyone ill hardest, and if the outage lasts, radiator pipes can freeze. Most no-heat calls get a technician the same day, weekends included.',
   commonIntro:
     'Miamitown boiler calls come mostly from owners and managers of older multi-unit buildings. The ones we see most:',
   localFaqs: [
     {
       q: 'I rent in Miamitown and the radiators are cold. Can I call you?',
-      a: 'Report it to your landlord or manager first, in writing; the building’s boiler is theirs to repair. Ohio law (ORC 5321.04) requires landlords to keep the heating they supply in good and safe working order. If the owner books us, we come out. We fix boilers, not leases, so we bill whoever books the work.',
+      a: 'Report it to your landlord or manager first, in writing; the building’s boiler is theirs to repair. Ohio law (ORC 5321.04) requires landlords to keep the heating they supply in good and safe working order, and cold radiators in a rental in Miamitown fall under that. If the owner books us, we come out. We fix boilers, not leases, so we bill whoever books the work.',
     },
     {
       q: 'The river flooded our Miamitown basement. Can we restart the boiler?',
-      a: 'No. A boiler that sat in floodwater can have wet controls, a damaged burner or a soaked gas valve, and firing it can be dangerous. Leave it off and have it inspected first. The National Weather Service says homes east of Front Street start to flood when the Great Miami reaches 30 feet at the Miamitown gauge.',
+      a: 'No. A boiler that sat in floodwater can have wet controls, a damaged burner or a soaked gas valve, and firing it can be dangerous, so leave it off and have it inspected first. The National Weather Service says homes east of Front Street start to flood when the Great Miami reaches 30 feet at the Miamitown gauge, so after any crest near that mark, treat the boiler the same way.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Owners and managers can rule out a few things first. A radiator cool along its top is holding air; open the bleed screw with a key until water comes. On a hot water boiler, add water if the dial sits low. Set the thermostat above room temperature and switch the boiler on. If another company holds a service contract on the building boiler, they look first. We’re the call when the dial keeps falling, water pools at the boiler or a radiator valve, a zone gets no heat, or the piping hammers. Smell gas? Walk out, flip nothing, and phone the gas company or 911 from outside.',
+        body: 'Owners and managers can rule out a few things first. A radiator cool along its top is holding air, so open the bleed screw with a key until water comes. On a hot water boiler, add water if the dial sits low, then set the thermostat above room temperature and make sure the boiler is switched on. If another company holds a service contract on the building boiler, they look first. We’re the call when the dial keeps falling, water pools at the boiler or a radiator valve, a zone gets no heat, or the piping hammers. If you smell gas, walk out, flip nothing, and phone the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Miamitown?',
@@ -38,7 +38,7 @@ export const miamitown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Miamitown Landlords and Residents Call Us',
     whyParagraph:
-      'Most Miamitown homes are rented apartments, so a boiler fault is often a whole-building problem. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves a flat-rate price before work starts.',
+      'Most homes in Miamitown are rented apartments, so a boiler fault there is often a whole-building problem. Our technicians are licensed, insured, background-checked and drug-tested, and the owner approves a flat-rate price before work starts.',
     sharedFaqs: [
       {
         q: 'How much is boiler repair for a Miamitown building?',
@@ -46,7 +46,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'Is it better to repair or replace an older Miamitown boiler?',
-        a: 'Repair, if the vessel holds water and one part has failed. Replace, if the sections or heat exchanger leak, or the building has needed boiler work every winter for a while. We put both prices on the table so an owner can compare the repair against a new boiler and its financing.',
+        a: 'Repair, if the vessel holds water and one part has failed. Replace, if the sections or heat exchanger leak, or the building has needed boiler work every winter for a while, because by then the repairs aren’t going to stop. We put both prices on the table so an owner can compare the repair against a new boiler and its financing.',
       },
       {
         q: 'Why are some radiators cold in our Miamitown apartment?',

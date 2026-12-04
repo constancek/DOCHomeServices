@@ -27,7 +27,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Mount Lookout',
-        body: 'A 1930s house with a 2015 bathroom tells you little about the fan, so we go by the fan itself. Check its age, measure the air it moves, and find where that air goes. If the housing is still tight, the duct already exits outside, and the issue is a weakening motor, a loose wire nut or a dodgy switch, repairing it is fine. If it’s aging, too small for the remodeled room, or venting into the attic, a properly sized new fan pays off in a drier bathroom. We weigh airflow, venting, safety and cost before advising you.',
+        body: 'A 1930s house with a 2015 bathroom tells you little about the fan, so we go by the fan itself: its age, the air it actually moves, and where that air ends up. If the housing is still tight, the duct already exits outside, and the trouble is a weakening motor, a loose wire nut or a dodgy switch, repairing it is fine. A fan that is aging, too small for the remodeled room, or venting into the attic is a different case, and a properly sized new fan pays off in a drier bathroom. Either way, we weigh airflow, venting, safety and cost before advising you.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mount Lookout',

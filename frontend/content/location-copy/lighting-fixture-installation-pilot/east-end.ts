@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in the East End',
-        body: 'Before deciding the old light is finished, put in a fresh bulb, flip the wall switch, peek at the panel for a tripped breaker, and confirm any dimmer is labelled for LED. Once a tired globe or cracked shade comes off a ceiling along Eastern Avenue, we look at three things behind the canopy, which are the box, the conductors feeding it and any bare copper ground. Rowhouses from the 1930s tend to show a shallow pan nailed to lath and cloth-wrapped wire gone stiff. Whatever misses code gets brought up to it, the new piece goes on snug, and we flip it on and off while you watch.',
+        body: 'Before deciding the old light is finished, put in a fresh bulb, flip the wall switch, peek at the panel for a tripped breaker, and confirm any dimmer is labeled for LED. If it really is done, then once a tired globe or cracked shade comes off a ceiling along Eastern Avenue, we look at three things behind the canopy: the box, the conductors feeding it and any bare copper ground. Rowhouses from the 1930s tend to show a shallow pan nailed to lath and cloth-wrapped wire gone stiff. Whatever misses code gets brought up to it, the new piece goes on snug, and we flip it on and off while you watch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in the East End',

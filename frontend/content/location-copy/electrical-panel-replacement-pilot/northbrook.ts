@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Most of Northbrook was built in the 1960s and 1970s, with a median year of 1970, and more than a third of homes heat with electricity, per the Census. Panels from those years were often too small for central air, an electric range and newer appliances, and electric heat piles a winter load on top. Some owners call ahead of a charger or hot tub. We go over the box, each breaker, the feeders and the meter base, flag it when one part will do, and fix the price first.',
+    'Most of Northbrook was built in the 1960s and 1970s, with a median year of 1970, and more than a third of homes heat with electricity, per the Census. Panels from those years were often too small for central air, an electric range and newer appliances, and electric heat piles a winter load on top. Other owners call before adding a charger or hot tub, wanting to know the panel can carry it. In every case we go over the box, each breaker, the feeders and the meter base, flag it when one part will do, and fix the price first.',
   emergencyParagraph:
-    'A split-level panel that smells of burning, spits sparks, buzzes, carries black scorch marks or warms the garage wall gets a same-day visit, weekends included, as does a breaker that snaps off after every reset. A wet panel stays untouched. Throw a breaker only with dry hands. Smoke means everybody out and a 911 call.',
+    'A split-level panel that smells of burning, spits sparks, buzzes, carries black scorch marks or warms the garage wall gets a same-day visit, weekends included, and so does a breaker that snaps off after every reset. Until we arrive, leave a wet panel untouched and throw a breaker only with dry hands. If there is smoke, everybody goes out and someone calls 911.',
   commonIntro:
     'In the ranches, split-levels and apartment buildings of Northbrook, we tend to hear about these panel problems:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northbrook: LocationServiceCopy = {
     },
     {
       q: 'Can I book panel work for my apartment in Northbrook?',
-      a: 'Not directly, since the owner of the building or its manager schedules us. Put the trips, warmth or smell in a note to the office and keep a copy. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for keeping the electrical fixtures they furnish safe and working. We replace panels, not leases.',
+      a: 'Not directly, since the owner of the building or its manager schedules us. Put the trips, warmth or smell in a note to the office and keep a copy, because Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for keeping the electrical fixtures they furnish safe and working. We replace panels, not leases, so the work starts once the owner calls.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Northbrook',
-        body: 'The check makes the call, not the age of the house. A dead breaker, a connection that loosened and overheated, or one failed circuit is a repair, and lots of 1970s panels here need only that. A box with no space left, scorching or heat damage, or a model whose parts nobody sells means a new one. You see both prices and pick. Start by resetting the breaker to find out if it holds. A GFCI outlet in the kitchen, a bath, the garage or outside may also have tripped, and one of those can switch off a run of other outlets.',
+        body: 'The check makes the call, not the age of the house. A dead breaker, a connection that loosened and overheated, or one failed circuit is a repair, and lots of 1970s panels here need only that. A box with no space left, scorching or heat damage, or a model whose parts nobody sells means a new one. You see both prices and pick. Before calling, reset the breaker to find out if it holds. If outlets are still dead, look for a tripped GFCI outlet in the kitchen, a bath, the garage or outside, since one of those can switch off a run of other outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Northbrook',
-        body: 'In Northbrook, our load math starts with a January morning, when the electric heat, the water heater and breakfast all pull at once, then adds whatever’s planned, maybe a charger. The rating on the old panel doesn’t enter into it. Trouble at the meter base or in the service line grows the job before you approve. Duke Energy owns its meter and wires and drops and restores power. Permit and inspection are ours.',
+        body: 'In Northbrook, our load math starts with a January morning, when the electric heat, the water heater and breakfast all pull at once, then adds whatever’s planned, maybe a charger, and the rating on the old panel doesn’t enter into it. If we find trouble at the meter base or in the service line, that work joins the job before you approve it. Duke Energy owns its meter and wires and handles dropping and restoring power, while the permit and inspection are ours.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Colerain Township ranches and split-levels, with their winter-heavy loads, are familiar ground for our crews. Every electrician is licensed and insured, each price is flat and approved ahead, and the family has owned the company since 1993.',
+      'Ranches and split-levels in Colerain Township, with their winter-heavy loads, are familiar ground for our crews. Every electrician is licensed and insured, each price is flat and approved ahead, and the family has owned the company since 1993.',
     sharedFaqs: [
       {
         q: 'How is a panel replacement priced in Northbrook?',

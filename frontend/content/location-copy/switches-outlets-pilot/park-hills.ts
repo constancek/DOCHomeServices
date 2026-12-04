@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills was laid out from 1926 beside Devou Park, and Census figures give a median build of 1953, with about a fifth of homes added since 2000. One street can hold a 1930s house running lamps off one receptacle per room beside a newer condo where the owner only wants USB ports by the bed. Two in three homes are owner-occupied. Each visit starts with the receptacle, its circuit and the panel; we say so if a reset did it, and quote before any screwdriver comes out.',
+    'Park Hills was laid out from 1926 beside Devou Park, and Census figures give a median build of 1953, with about a fifth of homes added since 2000. One street can hold a 1930s house running lamps off one receptacle per room beside a newer condo where the owner only wants USB ports by the bed, and with two in three homes owner-occupied, it’s usually the owner we meet at the door. Each visit starts with the receptacle, its circuit and the panel. We say so if a reset did it, and quote before any screwdriver comes out.',
   emergencyParagraph:
     'A hot, sooty or smoking receptacle is a same-day call, weekends included, and so is a burning smell from a switch, a shock off any plate, a plug welded in, or a breaker that snaps off on reset. Shut that circuit off only if you’re dry and clear of heat. Smoke or fire means leave and call 911.',
   commonIntro:
@@ -33,11 +33,11 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Park Hills',
-        body: 'Some outlet calls end before we arrive, and we’re happy when they do. GFCIs tend to hide in baths, the garage, the basement and on outside walls; press reset on each, since one tripped unit can starve receptacles in a different room. Scan the panel next for a handle that sits apart from its neighbours. Then work the light switches close by, because one might feed that receptacle. A USB receptacle or a smart switch makes life easier without repairing anything. Warmth, buzzing, scorch marks, sparks, or a breaker that won’t survive a reset are signs to stop and phone an electrician.',
+        body: 'Some outlet calls end before we arrive, and we’re happy when they do. Start with the GFCIs, which tend to hide in baths, the garage, the basement and on outside walls, and press reset on each, since one tripped unit can starve receptacles in a different room. If that doesn’t do it, scan the panel for a handle that sits apart from its neighbors. Then work the light switches close by, because one of them might feed that receptacle. A USB receptacle or a smart switch makes life easier, though neither repairs anything. Warmth, buzzing, scorch marks, sparks, or a breaker that won’t survive a reset are signs to stop and phone an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Park Hills',
-        body: 'No receptacle gets added until the panel and the cable already in the walls pass our tests. A panel without spare capacity, or cable too old to extend, is something you’ll hear about from us with its own price beside the outlet quote; our Electrical Panel Replacement and Home Rewiring pages explain each. It’s your decision. Work meets code, and we handle the permit and inspection when one applies.',
+        body: 'No receptacle gets added until the panel and the cable already in the walls pass our tests. If the panel lacks spare capacity, or the cable is too old to extend, you’ll hear about it from us with its own price beside the outlet quote, and our Electrical Panel Replacement and Home Rewiring pages explain each. Whether to take on that work is your decision. Whatever you choose meets code, and we handle the permit and inspection when one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Switches and Outlets',
@@ -46,7 +46,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the price for outlet work in Park Hills?',
-        a: 'Testing comes first, then a flat rate you sign before a cover plate comes off. The figure follows the device count, any GFCI or USB choices, and whatever cable or panel work the new load demands. A larger upgrade can be financed.',
+        a: 'Testing comes first, then a flat rate you sign before a cover plate comes off. The figure follows the device count, any GFCI or USB choices, and whatever cable or panel work the new load demands, so two jobs with the same number of outlets can price differently. If the testing points to a larger upgrade, that can be financed.',
       },
       {
         q: 'Why does a GFCI trip when nothing seems wet?',

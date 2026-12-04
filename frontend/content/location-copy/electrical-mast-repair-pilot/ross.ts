@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Census figures put about half the houses in Ross in the 1960s and 1970s and only a handful before 1940. Roughly eight in ten are detached, most lived in by their owners. Along Hamilton Cleves Road and the lanes off it, that age shows first in the cable jacket and the boot where the pipe meets the shingles, and any mast here can catch a limb on the drop. We go over each component, and nothing proceeds until you approve the price.',
+    'Census figures put about half the houses in Ross in the 1960s and 1970s and only a handful before 1940, and roughly eight in ten are detached, most lived in by their owners. Along Hamilton Cleves Road and the lanes off it, that age shows first in the cable jacket and the boot where the pipe meets the shingles. Age isn’t the only threat, since any mast here can catch a limb on the drop. We go over each component, and nothing proceeds until you approve the price.',
   emergencyParagraph:
     'A branch that has torn the mast loose, a weatherhead giving off sparks or a house where half the rooms went dark is an emergency in Ross. A downed line can still carry current, so keep well back and phone whichever electric utility bills you. On the house side, a same-day visit is the norm on most calls, weekends included.',
   commonIntro:
@@ -29,15 +29,15 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Ross',
-        body: 'If the mast on your house in Ross is still upright and anchored, we fix its weak point and leave the rest. That could be a strap that pulled out, a weatherhead seal dried and cracked by decades of sun, or flashing that has lifted off the shingles. A pipe that has bowed, rusted or taken a storm hit gets swapped out, along with any entrance cable showing cracked or chalky insulation, whatever else happens. Before ordering, we open the panel and meter socket and follow the cable, because a house from 1970 doesn’t always match a stock kit. If home rewiring would help, we’ll tell you why.',
+        body: 'If the mast on your house in Ross is still upright and anchored, we fix its weak point and leave the rest. That could be a strap that pulled out, a weatherhead seal dried and cracked by decades of sun, or flashing that has lifted off the shingles. A pipe that has bowed, rusted or taken a storm hit gets swapped out, along with any entrance cable showing cracked or chalky insulation, whatever else happens. Before ordering, we open the panel and meter socket and follow the cable, because a house from 1970 doesn’t always match a stock kit, and if what we find inside suggests home rewiring would help, we’ll tell you why.',
       },
       {
         title: 'Storm Damage to Service Masts in Ross',
-        body: 'Most masts we replace in Ross were bent by weather. A falling limb across the wires leans its weight on your mast, while the pole, set to carry that strain, barely notices. Wind can do it slowly. The risk lies in what the bending loosens, the boot at the roof or the bracket holding the drop, because rain gets inside and your utility leaves service off until it’s repaired. Homeowners take storm damage on their side to insurance rather than the utility. Afterward, a look from the end of the driveway should show an upright pipe, a weatherhead tight to the siding and a meter box lying flat.',
+        body: 'Most masts we replace in Ross were bent by weather. A falling limb across the wires leans its weight on your mast, while the pole, set to carry that strain, barely notices, and wind can do the same damage slowly. The real risk lies in what the bending loosens, the boot at the roof or the bracket holding the drop, because rain gets inside and your utility leaves service off until it’s repaired. Since that part sits on your side, homeowners take storm damage there to insurance rather than the utility. Once the work is done, a look from the end of the driveway should show an upright pipe, a weatherhead tight to the siding and a meter box lying flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Ross',
-        body: 'On a house in Ross, the homeowner owns the meter box, the riser and entrance cable, the weatherhead and the mast. Your utility controls the power itself, cutting it before our work and restoring it once the work has passed inspection. Our electrician usually needs just one day on site. Nothing gets switched back on before that inspection, so the permit is filed and the inspection requested as soon as you book.',
+        body: 'On a house in Ross, the homeowner owns the meter box, the riser and entrance cable, the weatherhead and the mast, so those are the parts our electrician repairs. Your utility controls the power itself, cutting it before our work and restoring it once the work has passed inspection. Our electrician usually needs just one day on site, but nothing gets switched back on before that inspection, so the permit is filed and the inspection requested as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Mast Repair',

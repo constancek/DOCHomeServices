@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is almost wall-to-wall owner-occupied single-family houses on a bluff above the Ohio River, and its plumbing emergencies belong to houses hitting middle age. Census tables place the median build year at 1971, with nearly half from the 1960s and 1970s. At that age the weak links are the water heater, the original stop valves and the sewer lateral running downhill to the street. Once we’ve shut things down and tracked the trouble to its source, you see a set price and okay it before any repair.',
   emergencyParagraph:
-    'Sewage welling up in a tub where little ones bathe, or a supply line giving way over a finished room, multiplies the cleanup hourly. Pipe in exposed hillside walls cracks below freezing. If you smell gas, leave and call the gas utility or 911 once clear of the house. Sundays included, a plumber usually reaches you that day.',
+    'Sewage welling up in a tub where little ones bathe, or a supply line giving way over a finished room, multiplies the cleanup hourly, and pipe in exposed hillside walls cracks below freezing. Gas is the one problem that comes ahead of us, so if you smell it, leave and call the gas utility or 911 once clear of the house. For the rest, Sundays included, a plumber usually reaches you that day.',
   commonIntro:
     'Houses in Delhi Hills are nearly all detached and lived in by their owners, built mostly in the 1960s and 1970s, and these four calls top the list:',
   localFaqs: [

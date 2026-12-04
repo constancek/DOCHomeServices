@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'Linwood is small and old, and a disconnected service here comes back only when a licensed electrician has repaired the owner’s side and, in most cases, an inspector has passed it. Census figures date more than eight in ten homes to before 1940, many of them two-family houses, and just over half are rented. Behind those walls we often meet a first-generation panel, grounding that never met modern code and a meter socket heated for decades. You see our findings and a written price before we start.',
   emergencyParagraph:
-    'Nearly every home here heats with gas, yet the furnace still needs electricity to fire and blow, so a dead service means no heat, cooling or sump pump. Stand back from a meter box peeling off the wall. Call 911 and Duke Energy Ohio about any downed line. Most calls in Linwood get an electrician the same day, weekends included.',
+    'Nearly every home here heats with gas, yet the furnace still needs electricity to fire and blow, so a dead service means no heat, cooling or sump pump. Most calls in Linwood get an electrician the same day, weekends included. Until then, stand back from a meter box peeling off the wall, and call 911 and Duke Energy Ohio about any downed line.',
   commonIntro:
     'In the prewar single and two-family houses of Linwood, the services we bring back were usually cut for one of these:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the cost of reconnecting a house in Linwood?',
-        a: 'The fault decides. Swapping a single cooked socket is light work next to rebuilding a whole prewar service. Once we have traced the problem, you get one flat price on paper and approve it before anything is touched. Utility fees stay with the utility. Qualifying homeowners can finance the work.',
+        a: 'The fault decides the cost. Swapping a single cooked socket is light work next to rebuilding a whole prewar service, so we trace the problem before naming a number. Then you get one flat price on paper and approve it before anything is touched. Any utility fees stay with the utility, separate from ours, and qualifying homeowners can finance the work.',
       },
       {
         q: 'How many days will a house in Linwood be without power?',

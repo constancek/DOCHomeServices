@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Census numbers show nearly all homes in Terrace Park are detached and owner-occupied. The middle house dates from 1954, and about a quarter predate 1940. On many pre-war houses the mast pokes through the shingles, and its flashing has shed decades of rain and wind. Wire feeding the meter can be just as aged. Our visit covers each part between the weatherhead and the meter base, and you sign off on a price before work begins.',
+    'Census numbers show nearly all homes in Terrace Park are detached and owner-occupied. The middle house dates from 1954, and about a quarter predate 1940, and those older houses are where the service entrance has taken the most weather. On many of them the mast pokes through the shingles, and its flashing has shed decades of rain and wind, while the wire feeding the meter can be just as aged. Our visit covers each part between the weatherhead and the meter base, and you sign off on a price before work begins.',
   emergencyParagraph:
     'Treat a mast ripped off by a limb, a sparking weatherhead or a house with half its lights out as an emergency. Anyone who sees a wire on the ground should keep well back and phone the utility, because it may still carry current. Our crew handles house-side damage the same day on most calls, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Terrace Park',
-        body: 'Bad weather is behind nearly all the mast work we see in Terrace Park. A limb draped over the overhead wires tugs on your pipe rather than the pole, which sits much deeper in the ground. Strong winds manage it over a season. Things get serious once the bend cracks the seal at the shingles or loosens the drop clamp, because rain follows and the utility holds off reconnecting. Any claim for storm damage to the pipe or meter box goes to your own insurer instead of the utility. Afterward, look back at the house from the driveway and make sure the pipe is plumb.',
+        body: 'Bad weather is behind nearly all the mast work we see in Terrace Park. A limb draped over the overhead wires tugs on your pipe rather than the pole, which sits much deeper in the ground, and strong winds manage the same thing over a season. Things get serious once the bend cracks the seal at the shingles or loosens the drop clamp, because rain follows and the utility holds off reconnecting. Any claim for storm damage to the pipe or meter box goes to your own insurer instead of the utility. After a storm passes, look back at the house from the driveway and make sure the pipe is plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Terrace Park',

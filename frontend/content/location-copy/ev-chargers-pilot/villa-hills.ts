@@ -27,15 +27,15 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Villa Hills',
-        body: 'Since most people here own their house, a charger is an improvement that stays with you. On Level 2 the battery comes back in a fraction of the time a household socket needs, so one night’s plug-in carries more of your week. Your own meter usually beats a public charger on price, and many utilities bill less late at night, so plugging in after dinner tends to pay. Nobody detours to a crowded public lot before work. A breaker, wire and ground sized to the charger keep the circuit from running hot. When the house eventually sells, a charger on the wall is the sort of extra buyers now notice.',
+        body: 'Since most people here own their house, a charger is an improvement that stays with you. On Level 2 the battery comes back in a fraction of the time a household socket needs, so one night’s plug-in carries more of your week. Charging at home saves money and time as well: your own meter usually beats a public charger on price, many utilities bill less late at night, so plugging in after dinner tends to pay, and nobody detours to a crowded public lot before work. A breaker, wire and ground sized to the charger keep the circuit from running hot. When the house eventually sells, a charger on the wall is the sort of extra buyers now notice.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Villa Hills',
-        body: 'A retiree making a few short trips a week may never need more than Level 1, the slow cord that came with the car, plugged into an ordinary 120-volt socket. If that’s you and the car sits within reach of a socket that works, we’ll tell you to save your money. A daily commute or a second EV is where Level 2 makes sense, on a 240-volt line nobody else shares. Meanwhile, make sure the socket isn’t also feeding a freezer, and keep extension cords and worn, loose or warm sockets out of the picture. A car that lives on the street can’t really use a home charger.',
+        body: 'A retiree making a few short trips a week may never need more than Level 1, the slow cord that came with the car, plugged into an ordinary 120-volt socket. If that’s you and the car sits within reach of a socket that works, we’ll tell you to save your money. A daily commute or a second EV is where Level 2 makes sense, on a 240-volt line nobody else shares. If you stay on Level 1, make sure the socket isn’t also feeding a freezer, and keep extension cords and worn, loose or warm sockets out of the picture, since the cord draws steady current for hours. A car that lives on the street can’t really use a home charger at all.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Villa Hills',
-        body: 'Age is a hint; the load calculation is the answer. When the totals leave room, the charger is fed by a 240-volt line nothing else shares, typically on a 40 to 60 amp breaker depending on the unit. When they don’t, a load-management price and a panel or service upgrade price land on the table together, and you decide. Filing the permit and booking the final inspection are on us.',
+        body: 'Age is a hint; the load calculation is the answer. When the totals leave room, the charger is fed by a 240-volt line nothing else shares, typically on a 40 to 60 amp breaker depending on the unit. When they don’t, a load-management price and a panel or service upgrade price land on the table together, and you decide. Either way, filing the permit and booking the final inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for EV Charger Installation',

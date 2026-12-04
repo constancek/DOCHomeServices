@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'The 1950s built more of Madeira than any other decade, and that sets the AC tune-up here. Census figures put 29.5% of homes in that one decade. Plenty of them got central air years afterward, as a coil set on top of the basement furnace feeding ducts first laid out for heat. Houses built since 2000 are a quicker check. We’ll quote the visit before starting, and if the system is in good shape we’ll just tell you.',
+    'The 1950s built more of Madeira than any other decade, and that sets the AC tune-up here: Census figures put 29.5% of homes in that one decade. Plenty of them got central air years afterward, as a coil set on top of the basement furnace feeding ducts first laid out for heat, and those setups get a closer look. Houses built since 2000 are a quicker check. Either way, we’ll quote the visit before starting, and if the system is in good shape we’ll just tell you.',
   commonIntro:
     'These are the usual reasons homeowners book a spring tune-up with us in Madeira.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book us when nobody can say who last serviced the system, when the deed is fresh, or when a puddle keeps forming beside the furnace. A hum or squeal you haven’t heard before, or back bedrooms that lag, are fair reasons too. You don’t need one if we were here within the year and it runs well. An AC that has stopped cooling, or has frost on its lines, needs AC Repair. Money for a system we’ve already called finished is better put toward AC Installation & Replacement. Window units we’d leave alone. Between visits, a clean filter and a clear condenser are your part.',
+        body: 'Book us when nobody can say who last serviced the system, when the deed is fresh, or when a puddle keeps forming beside the furnace, and a hum or squeal you haven’t heard before, or back bedrooms that lag, are fair reasons too. You don’t need one if we were here within the year and it runs well. Some problems belong to other services: an AC that has stopped cooling, or has frost on its lines, needs AC Repair, and money for a system we’ve already called finished is better put toward AC Installation & Replacement. Window units we’d leave alone. Between visits, a clean filter and a clear condenser are your part.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Madeira',
@@ -44,7 +44,7 @@ export const madeira: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does AC maintenance cost in Madeira?',
-        a: 'A flat rate, named before we lift a panel. Central air or heat pump makes a difference, and so does getting to the condenser past the shrubs and to the coil past basement storage. Any repair we spot is quoted separately, and what happens next is up to you.',
+        a: 'It\'s a flat rate, named before we lift a panel. The figure shifts with whether you have central air or a heat pump, and with how easy it is to reach the condenser past the shrubs and the coil past basement storage. Any repair we spot is quoted separately, and what happens next is up to you.',
       },
       {
         q: 'When is the right time for an AC tune-up?',

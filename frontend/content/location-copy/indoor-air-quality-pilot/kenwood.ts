@@ -8,11 +8,11 @@ export const kenwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can we put a whole-home purifier on our condo system in Kenwood?',
-      a: 'Usually, if your unit has its own furnace or air handler. Ask the association first about anything touching shared ducts or walls. We test the air, look at your equipment and quote the purifier or media filter before installing. A building on one central system needs management’s approval.',
+      a: 'Usually, if your unit has its own furnace or air handler, since the purifier then works only on your equipment. A building on one central system is different and needs management’s approval, and even with your own unit, ask the association first about anything touching shared ducts or walls. Once that is settled, we test the air, look at your equipment and quote the purifier or media filter before installing.',
     },
     {
       q: 'Does every 1960s split-level in Kenwood need a dehumidifier?',
-      a: 'No. Some lower levels from that decade stay dry for years; others go musty every July. The readings show humidity and any moisture on walls or slab. Damp air gets a dehumidifier on the system, which helps stop mold and mildew. Water seeping in gets fixed before that.',
+      a: 'No. Some lower levels from that decade stay dry for years, while others go musty every July, so we take readings of humidity and any moisture on walls or slab before suggesting anything. Damp air gets a dehumidifier on the system, which helps stop mold and mildew, but water seeping in gets fixed before that.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Kenwood',
-        body: 'Cincinnati summers are humid and winters dry with the heat running, and 1960s and 1970s houses feel both swings. A dehumidifier on the system keeps a split-level’s lower floor drier in the muggy months. A humidifier on the furnace puts moisture back through winter. A whole-home purifier or media filter then works in every room the ducts serve, removing pet dander and stale cooking odors.',
+        body: 'Cincinnati summers are humid and winters dry with the heat running, and 1960s and 1970s houses feel both swings. Each season gets its own fix: a dehumidifier on the system keeps a split-level’s lower floor drier in the muggy months, and a humidifier on the furnace puts moisture back through winter. Since both work through the ducts, a whole-home purifier or media filter on the same system reaches every room the ducts serve, removing pet dander and stale cooking odors.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Indoor Air Quality',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Highland Heights is half houses and half condo and apartment buildings, many within walking distance of Northern Kentucky University, and LED requests here follow that split. Census figures put the typical home at 1985, so most houses date from the 1970s and 1980s, often with a lone kitchen fixture and a living room that goes murky after dark. A few still have slide dimmers from the filament years. More than a third of homes are rented. We test the switches and boxes first, then hand over a fixed price.',
+    'Highland Heights is half houses and half condo and apartment buildings, many within walking distance of Northern Kentucky University, and LED requests here follow that split. Census figures put the typical home at 1985, so most houses date from the 1970s and 1980s, often with a lone kitchen fixture and a living room that goes murky after dark, and a few still have slide dimmers from the filament years. More than a third of homes are rented. Whichever kind of home it is, we test the switches and boxes first, then hand over a fixed price.',
   commonIntro:
     'From 1980s houses off Alexandria Pike to condos near campus, these LED requests reach us most in Highland Heights.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Highland Heights',
-        body: 'Houses and condos around Highland Heights usually come to LED for one of two complaints, a room that never feels bright enough or a bulb that dies again within the season. An LED lights up because current moves through a small semiconductor that glows by itself. Nothing has to heat up first, so the lamp stays cool, draws far less power and outlasts a stack of incandescents, which shows in a family room left on all evening. We study the room with you, pick fixtures and positions, plan the wiring, mount everything and check the brightness before signing off against code. One dead lamp sometimes needs only a new bulb.',
+        body: 'Houses and condos around Highland Heights usually come to LED for one of two complaints, a room that never feels bright enough or a bulb that dies again within the season. An LED lights up because current moves through a small semiconductor that glows by itself. Nothing has to heat up first, so the lamp stays cool, draws far less power and outlasts a stack of incandescents, which shows in a family room left on all evening. We study the room with you, pick fixtures and positions, plan the wiring, mount everything to code and check the brightness before signing off. When the complaint is a single dead lamp, sometimes a new bulb is all it needs.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Highland Heights',
-        body: 'Slide and rotary dimmers from the 1970s and 1980s are common in Highland Heights. They were built for the far heavier pull of filament bulbs, so LED lamps on them hum, pulse or quit at the bottom of the range. Fitting an LED-rated control is a short job and no mystery. Older switches and boxes sometimes need bringing up to current code before a new fixture goes up. Cabinet strips need a concealed feed, ceiling cans need a run to each hole, and a garage or kitchen may want a circuit of its own. You sign off the wiring price first, and we file the permit where one applies.',
+        body: 'Slide and rotary dimmers from the 1970s and 1980s are common in Highland Heights. They were built for the far heavier pull of filament bulbs, so LED lamps on them hum, pulse or quit at the bottom of the range, and fitting an LED-rated control is a short job and no mystery. The wiring behind them can take more, since older switches and boxes sometimes need bringing up to current code before a new fixture goes up. Cabinet strips need a concealed feed, ceiling cans need a run to each hole, and a garage or kitchen may want a circuit of its own. You sign off the wiring price first, and we file the permit where one applies.',
       },
       {
         title: 'LED Color Temperature by Room in Highland Heights',
-        body: 'In Highland Heights, amber light near 2700K lets a bedroom or family room settle down after a long day. A garage or basement workbench reads better at 4000K or above, where small parts and labels matter. Over a kitchen counter, a high-CRI lamp keeps bananas yellow and greens green. Dimmers earn their place in a condo where one open room covers both meals and movies.',
+        body: 'In Highland Heights, amber light near 2700K lets a bedroom or family room settle down after a long day. Work areas want the opposite, so a garage or basement workbench reads better at 4000K or above, where small parts and labels matter. Over a kitchen counter, how true the colors look matters more than warmth, and a high-CRI lamp keeps bananas yellow and greens green. Dimmers earn their place in a condo where one open room covers both meals and movies, since a single fixed level can’t suit both.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Highland Heights Choose Us for LED Lighting',

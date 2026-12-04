@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'About a third of homes in North Bend have been built since 2000, by Census figures, and close to one in six is a townhouse or condo. A mast that new seldom gives out from age. Most calls here come after a limb has landed on the wires running in from the pole. The village also has older houses, where cable and roof flashing may be as old as the house itself. We look over the whole service first and set the price before any work.',
+    'About a third of homes in North Bend have been built since 2000, by Census figures, and close to one in six is a townhouse or condo. A mast that new seldom gives out from age, so most calls here come after a limb has landed on the wires running in from the pole and bent or pulled the mast loose. The village also has older houses, and there the story can differ, because the cable and roof flashing may be as old as the house itself. Either way, we look over the whole service first and set the price before any work.',
   emergencyParagraph:
     'Phone us if a branch has shoved the mast crooked, the weatherhead is sparking or one end of the house has gone dark. Any wire on the ground could be live, so give it a wide berth and call your utility. When the damage sits on the house side, expect us the same day on most calls, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in North Bend',
-        body: 'A sound mast with light damage, such as a slack strap, a weatherhead that’s lost its seal or worn-out flashing, gets a targeted repair. Bent, corroded or wrecked pipe is replaced, and so is any cable with a cracked or chalky jacket. In North Bend, the newer houses usually need only the repair, while some older ones need everything replaced. Our electrician opens the panel and meter socket ahead of time so the plan suits the house. If old wiring shows up indoors, home rewiring is worth discussing.',
+        body: 'A sound mast with light damage, such as a slack strap, a weatherhead that’s lost its seal or worn-out flashing, gets a targeted repair. Bent, corroded or wrecked pipe is replaced, and so is any cable with a cracked or chalky jacket. In North Bend, the newer houses usually need only the repair, while some older ones need everything replaced. Our electrician opens the panel and meter socket ahead of time so the plan suits the house, and if old wiring shows up indoors along the way, home rewiring is worth discussing.',
       },
       {
         title: 'Storm Damage to Service Masts in North Bend',
@@ -37,7 +37,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in North Bend',
-        body: 'In North Bend, the homeowner owns the meter box, cable, riser, weatherhead and mast. The utility disconnects the service before we start and reconnects once the inspection is passed, so expect to see its crew twice, once on each side of our visit. Our part generally takes a single day in between. Because power can’t return before sign-off, the permit and inspection are booked the same day you book us.',
+        body: 'In North Bend, the homeowner owns the meter box, cable, riser, weatherhead and mast, so repairs to those parts fall to you rather than the utility. The utility does disconnect the service before we start and reconnects once the inspection is passed, which means you can expect to see its crew twice, once on each side of our visit, with our part generally taking a single day in between. Because power can’t return before sign-off, the permit and inspection are booked the same day you book us.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Mast Repair',

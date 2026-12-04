@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'In Millville, most repair visits start with a fixture that came with the house. Picture a decades-old kitchen faucet that no longer shuts off crisply, a toilet tank that gurgles at night, or a laundry tub spigot downstairs that weeps onto the basement floor. Census figures put the village’s median house at 1958, with about half built before 1960, and nearly nine in ten are detached. We pin down the worn piece and quote it, and you say yes before we work.',
+    'In Millville, most repair visits start with a fixture that came with the house. Census figures put the village’s median house at 1958, with about half built before 1960, and nearly nine in ten are detached, so plenty of original hardware is still in service. Picture a decades-old kitchen faucet that no longer shuts off crisply, a toilet tank that gurgles at night, or a laundry tub spigot downstairs that weeps onto the basement floor. We pin down the worn piece and quote it, and you say yes before we work.',
   emergencyParagraph:
-    'A washer hose that pops loose or a spilling commode sends water through the joists into the room below, worse by the hour. Turn the main valve off. Watch older family members on slick floors. Lines inside exterior walls are at risk from October 25, normal first-freeze timing per the National Weather Service. Most calls get same-day help, weekends too.',
+    'A washer hose that pops loose or a spilling commode sends water through the joists into the room below, and the damage grows by the hour, so turn the main valve off first and keep older family members off the slick floors while it drains. Lines inside exterior walls are at risk from October 25, normal first-freeze timing per the National Weather Service. Most calls get same-day help, weekends too.',
   commonIntro:
     'Inside the older houses scattered through Millville, these warning signs usually come before the phone call:',
   localFaqs: [
@@ -42,15 +42,15 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Plumbing Repair',
     whyParagraph:
-      'Our licensed plumbers explain why a fixture gave out before any repair starts. You agree to the price ahead of time, and here in Millville, nearly every job is done within one visit on the day you call.',
+      'Our licensed plumbers explain why a fixture gave out before any repair starts, so you know what you are paying to fix. You agree to the price ahead of time, and here in Millville, nearly every job is done within one visit on the day you call.',
     sharedFaqs: [
       {
         q: 'What kinds of plumbing repair do you do in Millville?',
-        a: 'Toilets that run, wobble or leak, dripping faucets and bathtub spouts, tub and shower controls, slow sinks, weak or jumpy pressure, unseen leaks, and laundry or dishwasher connections. Sump pumps and sewer lines are handled as separate services, and we let you know if either one is behind the trouble.',
+        a: 'We fix toilets that run, wobble or leak, dripping faucets and bathtub spouts, tub and shower controls, slow sinks, weak or jumpy pressure, unseen leaks, and laundry or dishwasher connections. Sump pumps and sewer lines are handled as separate services, and we let you know if either one is behind the trouble.',
       },
       {
         q: 'How will I know what a plumbing repair costs in Millville?',
-        a: 'We work out what failed before naming a price. That price reflects the house and how much work it takes, it stays put once you agree, and nothing gets taken apart beforehand. Rebuilding a faucet costs much less than replacing a bathtub valve inside the wall.',
+        a: 'We work out what failed before naming a price, and nothing gets taken apart beforehand. That price reflects the house and how much work the fix takes, which is why it varies: rebuilding a faucet costs much less than replacing a bathtub valve inside the wall. Once you agree to it, the price stays put.',
       },
       {
         q: 'Is toilet repair part of your plumbing service in Millville?',

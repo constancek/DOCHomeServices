@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Moisture often settles a lighting plan in Milford before the ceiling does, since the town grew up where the East Fork meets the Little Miami. Census figures put its middle house at 1968, with about a fifth dating from 1939 or earlier, so low-beamed stone cellars sit near Main Street and full 1950s and 1960s basements, later tiled over, fill streets farther out. Roughly half of households rent, many in big apartment blocks, so we speak to house owners and landlords. We read ceiling and circuit, then quote flat.',
+    'Moisture often settles a lighting plan in Milford before the ceiling does, since the town grew up where the East Fork meets the Little Miami. Census figures put its middle house at 1968, with about a fifth dating from 1939 or earlier, so low-beamed stone cellars sit near Main Street and full 1950s and 1960s basements, later tiled over, fill streets farther out. Roughly half of households rent, many in big apartment blocks, so we speak to house owners and landlords about the work. Whichever it is, we read the ceiling and the circuit, then quote a flat price.',
   commonIntro:
     'Owners and landlords around Milford tend to call about one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Milford',
-        body: 'Cellars under older houses in Milford often have beams chopping the ceiling into shallow bays, and recessed housings fit those bays because nothing drops below the beams. Light spreads evenly and the ceiling stays clean. LED inside each housing gives steady brightness, draws far less power than incandescent and stays cool in a closed stone room. We start by asking what that room is for, then measure clearance, map positions, plan cable routes, mount, test output and confirm code compliance. When a single lamp goes out, try another bulb and flip its switch first.',
+        body: 'Cellars under older houses in Milford often have beams chopping the ceiling into shallow bays, and recessed housings fit those bays because nothing drops below the beams. Light spreads evenly and the ceiling stays clean. LED inside each housing gives steady brightness, draws far less power than incandescent and stays cool in a closed stone room. We start by asking what that room is for, then measure clearance, map positions, plan cable routes, mount, test output and confirm code compliance. Later on, if a single lamp goes out, try another bulb and flip its switch before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Milford',
-        body: 'Finished cellars in Milford might combine a rec room, a homework desk and the washer, so lighting gets stacked in tiers. Recessed cans spread a general level overhead. Accent fixtures pick out a television wall, and a focused lamp sits above that desk or a sewing table. LED tape beneath storage shelving keeps bins readable. Old ceiling tiles lift out, giving easy access for cable. Bare joists are faster yet, while drywall means fishing wire above or opening patches. We finish most installs within a day, leaving no murky corners.',
+        body: 'Finished cellars in Milford might combine a rec room, a homework desk and the washer, so lighting gets stacked in tiers. Recessed cans spread a general level overhead, accent fixtures pick out a television wall, and a focused lamp sits above that desk or a sewing table. LED tape beneath storage shelving keeps bins readable. How the cable gets there depends on the ceiling: old tiles lift out for easy access, bare joists are faster yet, and drywall means fishing wire above or opening patches. We finish most installs within a day, leaving no murky corners.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Milford',
@@ -44,7 +44,7 @@ export const milford: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets basement lighting costs for a house in Milford?',
-        a: 'Fixture count, layout, a bare, tiled or drywalled ceiling, and whether a fresh circuit is needed. Those produce one flat figure, quoted before tools come out, so nothing surprises you. Qualifying homeowners can spread payments through financing.',
+        a: 'It comes down to the fixture count, the layout, whether the ceiling is bare, tiled or drywalled, and whether a fresh circuit is needed. Together they produce one flat figure, quoted before tools come out so nothing surprises you, and qualifying homeowners can spread payments through financing.',
       },
       {
         q: 'How long does lighting a cellar in Milford usually take?',

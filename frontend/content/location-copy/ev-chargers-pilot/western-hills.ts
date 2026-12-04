@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westernHills: LocationServiceCopy = {
   localParagraph:
-    'Western Hills is a name, not a town, and it spans parts of Cincinnati, Cheviot and Green Township, so we ask where your address falls. Census figures for its two ZIP codes show over half the homes are single detached houses, with the biggest share built from 1940 to 1969 and a quarter of homes in 45238 from the 1950s. Many of those panels are full. We check the panel and total its load, tell you if your plug-in cord will do, and fix the price before wire is pulled.',
+    'Western Hills is a name, not a town, and it spans parts of Cincinnati, Cheviot and Green Township, so we ask where your address falls. Census figures for its two ZIP codes show over half the homes are single detached houses, with the biggest share built from 1940 to 1969 and a quarter of homes in 45238 from the 1950s. Houses of that age were wired long before anyone planned for a car charger, and many of those panels are full. So we check the panel and total its load, tell you if your plug-in cord will do, and fix the price before wire is pulled.',
   commonIntro:
     'Across Western Hills, these are the situations that most often lead to a call about charging at home.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Western Hills',
-        body: 'A Level 2 unit puts range back much faster than a standard outlet, so the car gets more miles out of each charge and is ready when you head out. Home charging is often cheaper than public stations, and many utilities offer lower off-peak rates for power used overnight. You stop planning trips around where the next open charger might be, or waiting while someone else finishes. The breaker, wiring and grounding get sized to the charger so the line doesn’t strain or overheat. When you sell, buyers comparing one mid-century house with another notice the one that’s already set up for an EV.',
+        body: 'A Level 2 unit puts range back much faster than a standard outlet, so the car gets more miles out of each charge and is ready when you head out. Because it fills up at home, you stop planning trips around where the next open charger might be, or waiting while someone else finishes. Home charging is often cheaper than public stations too, and many utilities offer lower off-peak rates for power used overnight, exactly when the car sits parked. To carry that load, the breaker, wiring and grounding get sized to the charger so the line doesn’t strain or overheat. The work also counts when you sell, since buyers comparing one mid-century house with another notice the one that’s already set up for an EV.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Western Hills',
-        body: 'A good many drivers here never outgrow Level 1. If your trips stay local and the car rests near a sound receptacle, the cord sold with it runs off ordinary 120-volt power, charges slowly but steadily, and we’ll tell you it’s enough. Long commutes, or two EVs under one roof, are what usually justify Level 2 with a 240-volt breaker of its own. Check whether that receptacle shares a breaker, and keep power strips, extension cords and old, loose or warm receptacles out of the chain. A car kept at the curb usually can’t use a charger at the house.',
+        body: 'A good many drivers here never outgrow Level 1. If your trips stay local and the car rests near a sound receptacle, the cord sold with it runs off ordinary 120-volt power, charges slowly but steadily, and we’ll tell you it’s enough. Long commutes, or two EVs under one roof, are what usually justify Level 2 with a 240-volt breaker of its own. If you stay on Level 1, check whether that receptacle shares a breaker, and keep power strips, extension cords and old, loose or warm receptacles out of the chain, since the car pulls from that outlet for hours. A car kept at the curb usually can’t use a charger at the house, so either level assumes the car parks within reach.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Western Hills',

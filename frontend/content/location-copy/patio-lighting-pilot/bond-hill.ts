@@ -12,7 +12,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'I rent in Bond Hill. Who arranges new porch lighting?',
-      a: 'Your landlord does, because hardwired fixtures need the owner’s sign-off and booking. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order. Rental agreements sit outside our trade, so we wire lamps and the owner approves our quote.',
+      a: 'Your landlord does, because hardwired fixtures need the owner’s sign-off and booking. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order, so the porch lighting is theirs to look after. Rental agreements sit outside our trade; we wire the lamps once the owner approves our quote.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Bond Hill',
-        body: 'In Bond Hill, older porches suit a hanging lantern, often flanked by twin sconces at the entry, and because that roof stays overhead a damp rating covers them. Uncovered yard spots call for wet-rated gear. Across a narrow back lot, café strands running from house to a cedar post look natural, and we clip them onto a messenger wire with strain relief so sockets bear no load. A small riser lamp on porch stairs beats a harsher bulb overhead. When a porch outlet goes quiet, tap its GFCI button, reset the breaker and inspect strands for split sockets.',
+        body: 'In Bond Hill, older porches suit a hanging lantern, often flanked by twin sconces at the entry, and because that roof stays overhead a damp rating covers them. Uncovered yard spots are a different case and call for wet-rated gear. Across a narrow back lot, café strands running from house to a cedar post look natural, and we clip them onto a messenger wire with strain relief so sockets bear no load. On porch stairs, a small riser lamp lights the treads better than a harsher bulb overhead. If a porch outlet goes quiet later, tap its GFCI button, reset the breaker and inspect strands for split sockets.',
       },
       {
         title: 'Patio Lighting Layouts in Bond Hill',
-        body: 'Porch evenings here mean visiting with whoever walks by, so we keep chairs in a low, warm glow and steps in crisp light. A rear pad with a grill gets a fixture angled right at the cooking. Doubles can have each porch half on its own switch. We learn how you use the space, suggest lamp styles and spots, mount everything to code and check brightness before leaving. Bella Vista Street is a local historic district, so for a new fixture on a street-facing porch there we ask the city first, since it may need the district’s review.',
+        body: 'Porch evenings here mean visiting with whoever walks by, so we keep chairs in a low, warm glow and steps in crisp light. A rear pad with a grill gets a fixture angled right at the cooking, and on a double each porch half can have its own switch. We learn how you use the space, suggest lamp styles and spots, mount everything to code and check brightness before leaving. One street needs an extra step: Bella Vista Street is a local historic district, so for a new fixture on a street-facing porch there we ask the city first, since it may need the district’s review.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Bond Hill',
-        body: 'Lacking an exterior outlet, a porch needs a fresh circuit fed through its ceiling or a soffit, or a yard needs one slipped beneath a thin cut of sod, and you see that price up front. Indoor control means a toggle beside the door. GFCI guards each run, splices stay in sealed boxes, and January lows near 23°F punish sloppy joints. Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull the permit where one is needed.',
+        body: 'Lacking an exterior outlet, a porch needs a fresh circuit fed through its ceiling or a soffit, or a yard needs one slipped beneath a thin cut of sod, and you see that price up front. If you want to switch the lights from inside, that means a toggle beside the door. Every run is guarded by GFCI and splices stay in sealed boxes, because January lows near 23°F punish sloppy joints. Inspection Bureau, Inc. (IBI) handles electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'How much mess does porch and patio lighting make in Bond Hill?',
-        a: 'Very little, usually. Most patio installs are done in a single day. Feeding a fresh circuit is the untidy step, perhaps a small hole in the porch ceiling or a strip of sod lifted out back, and we mention it at the estimate. Lamps on a working exterior circuit go up quietly.',
+        a: 'Very little, usually, and most patio installs are done in a single day. Feeding a fresh circuit is the untidy step, perhaps a small hole in the porch ceiling or a strip of sod lifted out back, and we mention it at the estimate. Lamps going onto an exterior circuit that already works go up quietly.',
       },
       {
         q: 'In Bond Hill, how are porch and yard lights wired against weather?',

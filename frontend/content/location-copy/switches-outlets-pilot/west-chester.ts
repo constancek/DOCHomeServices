@@ -28,15 +28,15 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in West Chester',
-        body: 'A house from 1988 was wired under an older code, so it may lack GFCI protection in spots code now names, from the kitchen counter and bathrooms to the garage, the basement and the outside walls. Each GFCI weighs current out against current back. A shortfall means current is leaking, perhaps through a person, and it cuts the power fast. It reacts to the leak, never to water, though water usually starts it. In West Chester, we often add them in finished basements and beside the deck. USB outlets belong in kitchens, offices and kids’ rooms, where chargers multiply.',
+        body: 'A house from 1988 was wired under an older code, so it may lack GFCI protection in spots code now names, from the kitchen counter and bathrooms to the garage, the basement and the outside walls. Each GFCI weighs current out against current back, and a shortfall means current is leaking, perhaps through a person, so it cuts the power fast. It reacts to the leak, never to water, though water usually starts it. In West Chester, we often add them in finished basements and beside the deck, and USB outlets earn a spot in kitchens, offices and kids’ rooms, where chargers multiply.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in West Chester',
-        body: 'Three quick looks save a lot of service calls in West Chester. First, hunt down every GFCI, because subdivision builders liked to hang several rooms off one in the garage or a bathroom, and press each reset. Second, open the breaker box and look for a handle sitting crooked. Third, flip the wall switches, since a living room lamp outlet is often switched. USB faces and smart switches are upgrades, not repairs. A receptacle or switch that runs warm, hums, scorches or sparks, or a breaker that trips again straight after a reset, belongs to an electrician.',
+        body: 'Three quick looks save a lot of service calls in West Chester. First, hunt down every GFCI, because subdivision builders liked to hang several rooms off one in the garage or a bathroom, and press each reset. Second, open the breaker box and look for a handle sitting crooked. Third, flip the wall switches, since a living room lamp outlet is often switched. If the outlet is still dead after all three, a USB face or smart switch won’t revive it, because those are upgrades rather than repairs. A receptacle or switch that runs warm, hums, scorches or sparks, or a breaker that trips again straight after a reset, belongs to an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in West Chester',
-        body: 'In West Chester, every outlet we add starts with a meter on the panel and the circuit it’ll join. An office, a finished basement and a hot tub can use up a 1990s breaker box. If yours is full, or the cable can’t take more, Electrical Panel Replacement or Home Rewiring goes on the estimate as a separate line, and you pick. It’s wired to code, and Butler County Building & Zoning handles any required permit and inspection.',
+        body: 'In West Chester, every outlet we add starts with a meter on the panel and the circuit it’ll join, because an office, a finished basement and a hot tub can use up a 1990s breaker box. If yours is full, or the cable can’t take more, Electrical Panel Replacement or Home Rewiring goes on the estimate as a separate line, and you pick. The work is wired to code, and Butler County Building & Zoning handles any required permit and inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Switches and Outlets',

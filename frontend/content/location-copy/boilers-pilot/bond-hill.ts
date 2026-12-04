@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Much of Bond Hill was built before 1960. Census figures put 44.5% of homes at 1939 or earlier and another 28.7% at 1940 to 1959, the years when a boiler and radiators were a normal way to heat a house. Besides single houses there are hundreds of doubles and three- and four-unit buildings, some on one shared boiler. Most of our calls are cold radiators, lost pressure and failed pumps or zone valves, each priced and approved before we start.',
   emergencyParagraph:
-    'A cold house is hardest on babies, older relatives and anyone ill, and Bond Hill sees about 100 nights a year at or below freezing by NOAA’s count. If a boiler stays off through a cold snap, radiator pipes can be at risk as well. Most Bond Hill no-heat calls are handled the same day, Saturday and Sunday included.',
+    'A cold house is hardest on babies, older relatives and anyone ill, and Bond Hill sees about 100 nights a year at or below freezing by NOAA’s count. When a boiler stays off through a cold snap, the radiator pipes can be at risk along with the people. Most no-heat calls in Bond Hill are handled the same day for that reason, Saturday and Sunday included.',
   commonIntro:
     'Bond Hill boiler calls come from single houses, doubles and small three- and four-unit buildings. The usual problems:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a Bond Hill house or double, start with the radiators. One that’s warm low down and cold up top has air in it: open the bleed valve with a radiator key and close it once water appears. Bleeding lowers pressure, so look at the gauge and add water to a hot water boiler that now reads under its mark. The thermostat needs to be on heat, and the boiler’s switch on. Heat back after that means no visit. Book us when pressure keeps falling, water gathers by the boiler, the flame burns yellow, pipes bang, or it locks out. Gas smell: get out, then call the gas company.',
+        body: 'In a house or double in Bond Hill, start with the radiators. One that’s warm low down and cold up top has air in it, so open the bleed valve with a radiator key and close it once water appears. Bleeding lowers pressure, so look at the gauge afterward and add water to a hot water boiler that now reads under its mark. The thermostat needs to be on heat, and the boiler’s switch on. Heat back after that means no visit. Book us when pressure keeps falling, water gathers by the boiler, the flame burns yellow, pipes bang, or it locks out. If you smell gas, get out first, then call the gas company.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Bond Hill?',
-        body: 'What matters is the boiler’s age and condition, and its rating plate shows the install year. A Bond Hill house from the 1940s may have a boiler far newer than the house. A failed circulator, zone valve, igniter or expansion tank gets repaired; we price replacement beside the repair when the vessel, a section or the heat exchanger leaks, or when breakdowns come every winter. In a double or a four-unit building on one boiler, the yearly service matters more: about 60 to 90 minutes before the cold, covering pressure, expansion tank, safety controls, burner, venting and leaks, plus bleeding.',
+        body: 'What matters is the boiler’s age and condition, and its rating plate shows the install year, which is why a Bond Hill house from the 1940s may turn out to have a boiler far newer than the house. A failed circulator, zone valve, igniter or expansion tank gets repaired; we price replacement beside the repair when the vessel, a section or the heat exchanger leaks, or when breakdowns come every winter. In a double or a four-unit building where every household depends on one boiler, the yearly service matters more. It takes about 60 to 90 minutes before the cold and covers pressure, expansion tank, safety controls, burner, venting and leaks, plus bleeding.',
       },
     ],
     whyTitle: 'Why Bond Hill Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a Bond Hill boiler repair usually cost?',
-        a: 'There isn’t one price, because the fault drives it. Replacing an igniter or clearing air is a smaller job than replacing a circulator or fixing a leaking section. We find the problem, give you one flat-rate number, and do nothing until you approve it. No overtime fees on weekends.',
+        a: 'There isn’t one price, because the fault drives it. Replacing an igniter or clearing air is a smaller job than replacing a circulator or fixing a leaking section. We find the problem, give you one flat-rate number and do nothing until you approve it, with no overtime fees on weekends.',
       },
       {
         q: 'Repair or replace the boiler in my Bond Hill home?',

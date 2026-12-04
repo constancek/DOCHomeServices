@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Delhi Hills',
-        body: 'On raised decks in Delhi Hills, under-rail lights tucked beneath the top rail and recessed lights in the stair risers show each tread on the way down the slope. String lights hang best from a guide cable fixed to the posts with strain relief, not wrapped around the rail. A patio under a deck gets wet from the boards above unless there’s a sealed ceiling, so fixtures there usually need a wet-location rating, and damp-rated ones suit only a fully roofed spot. When a string fails, check the GFCI and look for a broken socket.',
+        body: 'On raised decks in Delhi Hills, under-rail lights tucked beneath the top rail and recessed lights in the stair risers show each tread on the way down the slope. String lights hang best from a guide cable fixed to the posts with strain relief, not wrapped around the rail. A patio under a deck gets wet from the boards above unless there’s a sealed ceiling, so fixtures there usually need a wet-location rating, and damp-rated ones suit only a fully roofed spot. When a string fails in that kind of exposure, check the GFCI and then look for a broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Delhi Hills',

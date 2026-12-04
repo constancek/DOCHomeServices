@@ -48,7 +48,7 @@ export const fairfax: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does exhaust fan work cost in Fairfax?',
-        a: 'Expect a single number, worked out after we’ve seen where the fan’s air ends up, and nothing gets cut until you say yes to it. Plaster around the ceiling box, how far the duct must travel, which fan you like and the shape the outside cap is in all push it up or down. Qualifying homeowners may finance.',
+        a: 'You get a single number, worked out after we’ve seen where the fan’s air ends up, and nothing gets cut until you say yes to it. Plaster around the ceiling box takes more care to open, a duct that must travel farther takes more time and material, the fan you like sets the equipment cost, and the shape of the outside cap decides whether it stays, so each of those moves the number. Qualifying homeowners may finance.',
       },
       {
         q: 'How long does a bathroom fan replacement take in Fairfax?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Most of Harrison was built recently, so a new water heater here usually means unhooking a builder tank in a garage or utility room. Census figures show 42.4% of homes went up in 2000 or later, and plenty of those original tanks are wearing out around the same time. Electric heat outnumbers gas across the city, which shapes what we load on the truck. Apartments and mobile homes each need their own fit. A new element or thermostat sometimes saves the tank, and we check that first.',
+    'Most of Harrison was built recently, so a new water heater here usually means unhooking a builder tank in a garage or utility room. Census figures show 42.4% of homes went up in 2000 or later, and plenty of those original tanks are wearing out around the same time. Electric heat outnumbers gas across the city, which shapes what we load on the truck, and apartments and mobile homes each need their own fit as well. Before any swap, we check whether a new element or thermostat can save the tank, since sometimes it does.',
   emergencyParagraph:
-    'Tank leaking: shut the cold valve up top, then the breaker or gas valve. Gas odor: get out, skip the light switches and pilot, and call the gas company from the sidewalk. Carbon monoxide alarm: clear the house, then call. Babies, older relatives and anyone ill feel it first; most tanks are swapped same day, weekends included.',
+    'If the tank is leaking, shut the cold valve up top, then the breaker or gas valve. If you smell gas, get out, skip the light switches and pilot, and call the gas company from the sidewalk. If a carbon monoxide alarm sounds, clear the house first and call once everyone is out. Babies, older relatives and anyone ill feel it first, and most tanks are swapped same day, weekends included.',
   commonIntro:
     'In Harrison, the tank we take out is usually a builder model from a house put up since 2000, and often an electric one. Watch for these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Harrison',
-        body: 'A builder tank tends to give out just as the family using it has grown. Its replacement reheats faster, so the shower after a dishwasher cycle stays hot, and it holds an even temperature from breakfast to bedtime. Fresh shutoff and relief valves and new connectors go in with it, replacing parts that have sat untouched since the drywall went up. Where the heater sits in an upstairs laundry closet or beside a finished lower level, a sound tank protects a lot of floor. Capacity is chosen for the people living there now.',
+        body: 'A builder tank tends to give out just as the family using it has grown. Its replacement reheats faster, so the shower after a dishwasher cycle stays hot, and it holds an even temperature from breakfast to bedtime. Fresh shutoff and relief valves and new connectors go in with it, replacing parts that have sat untouched since the drywall went up. Where the heater sits in an upstairs laundry closet or beside a finished lower level, a sound tank protects a lot of floor. And since the household has changed since the builder picked the old tank, capacity is chosen for the people living there now.',
       },
       {
         title: 'Choosing the Right New Water Heater in Harrison',
-        body: 'Census figures show 64.5% of homes in Harrison heat with electricity, so electric water heaters are a frequent install, though we confirm what your house actually runs before quoting. We size by headcount, bathrooms and the peak hour, not by the sticker on the old one. Gas installs get the vent and supply pipe looked at. A mobile home takes a heater rated for manufactured housing, and we check that up front. Tankless suits some houses; we’ll be plain if yours isn’t one. Removal of the old tank is included.',
+        body: 'Census figures show 64.5% of homes in Harrison heat with electricity, so electric water heaters are a frequent install, though we confirm what your house actually runs before quoting. We size by headcount, bathrooms and the peak hour, not by the sticker on the old one. Gas installs get the vent and supply pipe looked at, and a mobile home takes a heater rated for manufactured housing, which we check up front. Tankless suits some houses, and we’ll be plain if yours isn’t one. Whichever heater goes in, removal of the old tank is included.',
       },
       {
         title: 'Financing a New Water Heater in Harrison',
@@ -46,7 +46,7 @@ export const harrison: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Water Heater Installation',
     whyParagraph:
-      'From new subdivisions to the older blocks near downtown, we put in gas and electric heaters across Harrison. Licensed and insured, with background checks and drug tests on every employee, flat pricing, family owned since 1993.',
+      'From new subdivisions to the older blocks near downtown, we put in gas and electric heaters across Harrison. We have been family owned since 1993, we are licensed and insured, every employee passes a background check and drug test, and the price you see is flat.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Harrison?',
@@ -54,7 +54,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'Should I repair my water heater in Harrison or get a new one?',
-        a: 'One failed element or thermostat on a younger heater is worth fixing. Seepage from the tank shell, rusty hot water, a run of repairs or a family that outgrew it tips the call toward new. Both prices come to you and the decision stays yours.',
+        a: 'One failed element or thermostat on a younger heater is worth fixing, because the tank itself still has life in it. Seepage from the tank shell, rusty hot water, a run of repairs or a family that outgrew it tips the call toward new, since each of those points to a heater near its end. We bring you both prices, and the decision stays yours.',
       },
       {
         q: 'What size water heater does a home in Harrison need?',

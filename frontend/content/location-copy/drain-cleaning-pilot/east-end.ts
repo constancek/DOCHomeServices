@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Along the river in the East End, a stopped drain usually traces back to one of two eras. Census figures show more than half of the housing went up before 1940, and on Eastern Avenue cast iron carries everything out to a lateral that roots have had generations to reach. Riverside Drive is the other era, condos and houses mostly from the 1990s onward, and there the trouble starts at a greasy kitchen trap or a hair-choked shower. We name a flat price and wait for your yes.',
+    'Along the river in the East End, a stopped drain usually traces back to one of two eras. Census figures show more than half of the housing went up before 1940, and on Eastern Avenue cast iron carries everything out to a lateral that roots have had generations to reach. Riverside Drive is the other era, condos and houses mostly from the 1990s onward, and there the trouble starts at a greasy kitchen trap or a hair-choked shower. Whichever era your drain belongs to, we name a flat price and wait for your yes.',
   emergencyParagraph:
     'Sewage rising out of a basement floor drain on Eastern Avenue is not something to just mop up. It can sicken a crawling baby or a grandparent whose immune system is down, and drywall wicks it upward hour by hour. MSD wants a backup reported inside 48 hours. We clear most that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in the East End',
-        body: 'In the East End, an old frame house funnels every fixture into one cast-iron stack, so a toilet burping while the washer pumps out is telling you about something past the toilet. Kitchens come next on our call sheet, with fat, rice and coffee grounds caked inside the trap arm and the disposal outlet. Bathrooms choke on hair knotted with soap. Lift out the tub strainer, pick it clean and give the drain a few firm plunges before anything else. Once two or three fixtures misbehave together, the blockage lives in the sewer lateral, and we clear it wall to wall so water runs at full bore again.',
+        body: 'In the East End, an old frame house funnels every fixture into one cast-iron stack, so a toilet burping while the washer pumps out is telling you about something past the toilet. Kitchens come next on our call sheet, with fat, rice and coffee grounds caked inside the trap arm and the disposal outlet. Bathroom drains have their own culprit, hair knotted with soap, and that one is often within your reach: lift out the tub strainer, pick it clean and give the drain a few firm plunges before anything else. Once two or three fixtures misbehave together, though, the blockage lives in the sewer lateral, and we clear it wall to wall so water runs at full bore again.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in the East End',
@@ -41,7 +41,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in the East End',
-        body: 'Those jugs from the hardware aisle bore a skinny tunnel through a clog and leave the rest clinging, and on century-old cast iron each dose pits the metal a little more. City water from Greater Cincinnati Water Works runs 126 to 140 mg/L in hardness, and the scale it lays down gives hair a rough wall to snag. We take the whole deposit out mechanically instead.',
+        body: 'Those jugs from the hardware aisle bore a skinny tunnel through a clog and leave the rest clinging, and on century-old cast iron each dose pits the metal a little more. The water itself adds to the trouble: city water from Greater Cincinnati Water Works runs 126 to 140 mg/L in hardness, and the scale it lays down gives hair a rough wall to snag on. Rather than another dose, we take the whole deposit out mechanically.',
       },
     ],
     whyTitle: 'Why Riverfront Owners in the East End Choose Us for Drain Cleaning',
@@ -54,7 +54,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'How often do drains need cleaning near the river in the East End?',
-        a: 'For most houses, about once a year. An Eastern Avenue house with original cast iron, a crowded household, a big street tree over the lateral or a record of repeat stoppages earns a shorter interval, usually for the sewer line.',
+        a: 'For most houses, about once a year. Some houses earn a shorter interval, usually for the sewer line: an Eastern Avenue house with original cast iron, a crowded household, a big street tree over the lateral or a record of repeat stoppages all put more strain on that line than a yearly cleaning can keep up with.',
       },
       {
         q: 'What keeps bringing the same clog back in the East End?',

@@ -27,7 +27,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every outage means a wiring fault. A GFCI that tripped in a kitchen, bath or outside outlet can cut power to others downstream; press reset. A breaker that trips once and holds after reset is usually a one-off overload, and a dark light is often just the bulb. Tenants should report anything beyond that to the landlord. Owners should book an inspection for flickering across several circuits, two-prong outlets throughout, cords used as permanent wiring, or a Miamitown building being sold or bought with no recent electrical work.',
+        body: 'Not every outage means a wiring fault. A GFCI that tripped in a kitchen, bath or outside outlet can cut power to others downstream, so press reset first. A breaker that trips once and holds after reset is usually a one-off overload, and a dark light is often just the bulb. Anything beyond those simple causes is worth reporting: tenants should take it to the landlord, and owners should book an inspection for flickering across several circuits, two-prong outlets throughout, cords used as permanent wiring, or a building in Miamitown being sold or bought with no recent electrical work.',
       },
       {
         title: 'Inspection, Repair or Rewire in Miamitown?',

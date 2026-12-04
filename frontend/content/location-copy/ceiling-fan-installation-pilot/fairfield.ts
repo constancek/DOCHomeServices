@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'The box above the old light decides most fan jobs in Fairfield. Houses in the city mostly date from the 1960s through the 1990s, with a median of 1978 on Census figures, and builders then set shallow pancake boxes rated for a dome light. Subdivisions from the 1980s on added great rooms tall enough to need a down rod. Over a third of households rent. We check that box, admit it when a loose screw is the whole story, and price the job before the dome comes down.',
+    'The box above the old light decides most fan jobs in Fairfield. Houses in the city mostly date from the 1960s through the 1990s, with a median of 1978 on Census figures, and builders then set shallow pancake boxes rated for a dome light. Subdivisions from the 1980s on added great rooms tall enough to need a down rod. Over a third of households rent, so the owner often makes the call. Whoever books, we check that box, admit it when a loose screw is the whole story, and price the job before the dome comes down.',
   commonIntro:
     'Across the city’s 1960s and 70s streets and its newer subdivisions, these four fan problems bring in most of the calls we get from Fairfield.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'Can I get a ceiling fan put in my apartment in Fairfield?',
-      a: 'Not without a yes from whoever owns the building, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) leaves fixtures a landlord supplied, a fan among them, for the landlord to keep good and safe. We hang fans, not leases. Renters in Fairfield can still replace a dead remote battery or move the direction slider.',
+      a: 'Not without a yes from whoever owns the building, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) leaves fixtures a landlord supplied, a fan among them, for the landlord to keep good and safe, which is why the decision sits with them. We hang fans, while the lease terms stay between you and the owner. Renters in Fairfield can still replace a dead remote battery or move the direction slider on their own.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Fairfield',
-        body: 'In Fairfield, rooms split into two kinds. Bedrooms in a 1960s or 70s house are modest with flat, ordinary ceilings, so a mid-size fan on a short mount fits, and a hugger works where a tall person might brush the blades. Great rooms in the subdivisions from the 1980s on are a different job, with a wider blade span, a down rod and sometimes a sloped mount. A fan with a built-in light helps in a bedroom wired for one ceiling fixture. Patios and covered decks need a wet rated fan, and a higher airflow rating means more air moved.',
+        body: 'In Fairfield, rooms split into two kinds. Bedrooms in a 1960s or 70s house are modest with flat, ordinary ceilings, so a mid-size fan on a short mount fits, and a hugger works where a tall person might brush the blades. Great rooms in the subdivisions from the 1980s on are a different job, with a wider blade span, a down rod and sometimes a sloped mount. A fan with a built-in light helps in a bedroom wired for one ceiling fixture. Outside, patios and covered decks need a wet rated fan, and wherever a fan hangs, a higher airflow rating means more air moved.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Fairfield',
-        body: 'In Fairfield, a screwdriver solves more fan complaints than we do. Go round the blade irons and the bracket tightening anything loose, stick the balancing weight from the carton on the light side, and put new cells in the remote. A chain left on off or a wall switch flipped down fools many, and the slider on the motor sets the season. Leave it to a licensed electrician when a dome-light box would carry the fan, when no ceiling wiring exists, when the mount sits high, or when the motor hums, runs hot or dims the lights. Ask about Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'In Fairfield, a screwdriver solves more fan complaints than we do. Go around the blade irons and the bracket tightening anything loose, stick the balancing weight from the carton on the light side, and put new cells in the remote. A chain left on off or a wall switch flipped down fools many, and the slider on the motor sets the season. Leave it to a licensed electrician when a dome-light box would carry the fan, when no ceiling wiring exists, when the mount sits high, or when the motor hums, runs hot or dims the lights. While we’re up on the ladder, ask about Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Fairfield',

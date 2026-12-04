@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'In Williamsburg, garage lighting often starts at the wire feeding it. General William Lytle founded the village in 1796, and by Census count the typical house went up around 1961, with a good share older than 1940. Behind older houses near Main Street, garages more often stand apart at the rear of the yard, fed by an old run from the house, while mid-century houses lean toward a garage for one car on the side. We see how you use yours and where its power comes from, then quote.',
+    'In Williamsburg, garage lighting often starts at the wire feeding it, and the age of the house usually tells us what that wire looks like. General William Lytle founded the village in 1796, and by Census count the typical house went up around 1961, with a good share older than 1940. Behind older houses near Main Street, garages more often stand apart at the rear of the yard, fed by an old run from the house, while mid-century houses lean toward a garage for one car on the side. We see how you use yours and where its power comes from, then quote.',
   commonIntro:
     'Owners and landlords in Williamsburg, from Main Street to the edges of the village, usually call after one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Williamsburg',
-        body: 'Shop-style LEDs and plain utility fixtures suit most garages in Williamsburg. They throw more light across a bench for less electricity than incandescent bulbs, barely warm the room and seldom need changing. A freestanding garage behind the house rarely has heat, and at CVG a normal January night bottoms out near 23°F per NOAA’s 1991 to 2020 record, so we fit cold-rated models that won’t stall on a frosty morning. Expect color near 4000K. When one light dies, a fresh bulb and a look at the switch and breaker come before anything else. Then we work through use, wiring, placement, install and testing.',
+        body: 'Shop-style LEDs and plain utility fixtures suit most garages in Williamsburg. They throw more light across a bench for less electricity than incandescent bulbs, barely warm the room and seldom need changing. A freestanding garage behind the house rarely has heat, and at CVG a normal January night bottoms out near 23°F per NOAA’s 1991 to 2020 record, so we fit cold-rated models that won’t stall on a frosty morning, with color near 4000K. When one light dies, a fresh bulb and a look at the switch and breaker come before anything else, and if that doesn’t bring it back, we work through how you use the garage, the wiring, placement, install and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Williamsburg',

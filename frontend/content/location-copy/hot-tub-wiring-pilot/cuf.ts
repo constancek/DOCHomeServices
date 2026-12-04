@@ -40,11 +40,11 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in CUF Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'We approach every spa as safety work because people sit in water beside a heavy load. Licensed electricians check the panel first, and owners see the price for the GFCI circuit, cutoff and bonding before work.',
+      'We approach every spa as safety work because people sit in water beside a heavy load. So our licensed electricians check the panel first, and owners see the price for the GFCI circuit, cutoff and bonding before work begins.',
     sharedFaqs: [
       {
         q: 'What does an owner pay for spa wiring in CUF?',
-        a: 'A single fixed number, written after we’ve opened the panel and signed by the owner before work. It rises or falls with free slots and headroom in the box, the trench from the house to the tub, and whether the box needs replacing. Qualifying homeowners may finance.',
+        a: 'A single fixed number, written after we’ve opened the panel and signed by the owner before work. It rises or falls with how many free slots and how much headroom the box has, the trench from the house to the tub, and whether the box needs replacing. Qualifying homeowners may finance.',
       },
       {
         q: 'Can spa wiring in CUF be done in a day?',
@@ -52,7 +52,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Will a prewar house in CUF need a new panel for a spa?',
-        a: 'Some will. A box that old can be packed or light on headroom for a spa circuit. We go through it with the owner, explain each route, and put any upgrade on the quote first, so no cost shows up halfway through.',
+        a: 'Some will. A box that old can be packed full or light on headroom, and a spa circuit is a heavy load to add. We go through the panel with the owner, explain each route, and put any upgrade on the quote first, so no cost shows up halfway through.',
       },
     ],
   },

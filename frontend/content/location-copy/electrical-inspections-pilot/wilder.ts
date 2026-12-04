@@ -27,7 +27,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Dead outlets in a bath or on a balcony are often a GFCI that tripped in another room. Find each one and press reset. A breaker that trips once and holds after reset is no cause for a visit, and a light that won’t work may just want a bulb. If you bought a newer unit and the home inspector found nothing, you probably don’t need us. Call when breakers keep tripping, several circuits flicker, lights dim hard as the heat strips come on, or you are adding a big load and want to know it fits.',
+        body: 'Dead outlets in a bath or on a balcony are often a GFCI that tripped in another room, so find each one and press reset. A breaker that trips once and holds after reset is no cause for a visit, and a light that won’t work may just want a bulb. If you bought a newer unit and the home inspector found nothing, you probably don’t need us. The time to call is when breakers keep tripping, several circuits flicker, lights dim hard as the heat strips come on, or you are adding a big load and want to know it fits.',
       },
       {
         title: 'Inspection, Repair or Rewire in Wilder?',

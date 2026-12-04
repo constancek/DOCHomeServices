@@ -31,7 +31,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Lockland',
-        body: 'Patios in Lockland tend to be compact concrete pads right off the back door, so the fixtures stay close to the house and work hard. A wall lantern by the door, a short run of hanging lights over the table and a step light where the stoop drops to grade cover most yards. Any string we hang rides a taut steel cable anchored at both ends, so a gust never yanks on a socket. Fixtures under a solid porch roof carry a damp rating, and the ones under open sky carry a wet rating. When a light goes dead, press the outdoor GFCI reset and flip the breaker first.',
+        body: 'Patios in Lockland tend to be compact concrete pads right off the back door, so the fixtures stay close to the house and work hard. A wall lantern by the door, a short run of hanging lights over the table and a step light where the stoop drops to grade cover most yards. Any string we hang rides a taut steel cable anchored at both ends, so a gust never yanks on a socket. Fixtures under a solid porch roof carry a damp rating, and the ones under open sky carry a wet rating. Since the outdoor circuit sits behind a GFCI, the first check when a light goes dead is to press that reset and flip the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Lockland',
@@ -39,7 +39,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Lockland',
-        body: 'Many houses in the village were finished decades before anyone wanted power on the back step, so we often start with a new circuit out of the panel. It leaves through the foundation wall or a soffit, and reaching a post across the yard can mean cutting a narrow slot in the sod. GFCI covers every run and each splice sits sealed in a weatherproof box, because NOAA puts January lows near 23°F. You see the cost first.',
+        body: 'Many houses in the village were finished decades before anyone wanted power on the back step, so we often start with a new circuit out of the panel. It leaves through the foundation wall or a soffit, and reaching a post across the yard can mean cutting a narrow slot in the sod. Outdoors that circuit has to handle weather, with NOAA putting January lows near 23°F, so GFCI covers every run and each splice sits sealed in a weatherproof box. You see the cost of the circuit and the trench before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Patio Lighting',

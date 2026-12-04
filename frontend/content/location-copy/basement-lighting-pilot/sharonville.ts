@@ -16,7 +16,7 @@ export const sharonville: LocationServiceCopy = {
     },
     {
       q: 'I rent out a condo in Sharonville. Who books basement lighting work?',
-      a: 'The owner books it, and the association signs off where the work reaches common space. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. A tenant may still swap a bulb. Bylaws and leases are yours to sort out, and wiring is ours.',
+      a: 'The owner books it, and the association signs off where the work reaches common space. That follows from Ohio’s ORC 5321.04 (A)(4), which requires landlords to keep the electrical fixtures they supply in good and safe working order, though a tenant may still swap a bulb. Bylaws and leases are yours to sort out, and wiring is ours.',
     },
   ],
   overrides: {
@@ -31,15 +31,15 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Sharonville',
-        body: 'In Sharonville, most finished basements we light begin with recessed housings. Set up inside the ceiling, they look clean, throw brightness evenly over a sectional or a squat rack and let a poured basement feel every bit as tall as it is. LED keeps a consistent output, draws less power than older bulbs and adds little heat to a closed-in room, which is why it pairs with a recessed grid. The first question is what happens down there on a weeknight. After that we check ceiling height and layout, map each fixture, plan the runs, install, test with the room dark and confirm code.',
+        body: 'In Sharonville, most finished basements we light begin with recessed housings. Set up inside the ceiling, they look clean, throw brightness evenly over a sectional or a squat rack and let a poured basement feel every bit as tall as it is. LED keeps a consistent output, draws less power than older bulbs and adds little heat to a closed-in room, which is why it pairs with a recessed grid. Before any of that goes in, our first question is what happens down there on a weeknight. After that we check ceiling height and layout, map each fixture, plan the runs, install, test with the room dark and confirm code.',
       },
       {
         title: 'Basement Lighting Layouts in Sharonville',
-        body: 'A basement in Sharonville often doubles as an office by day and a movie room at night, and layered light handles the switch. A grid of flush cans covers the general light, an accent row picks out the projector screen, a pendant serves the desk or the model-train table, and LED tape tucked under the shelving fills the gaps. Dimmers let one room go from spreadsheets to films. Exposed joists let us run cable in a hurry, while drywall overhead has to be fished or opened in spots, yet most of these jobs are done within a day.',
+        body: 'A basement in Sharonville often doubles as an office by day and a movie room at night, and layered light handles the switch. A grid of flush cans covers the general light, an accent row picks out the projector screen, a pendant serves the desk or the model-train table, and LED tape tucked under the shelving fills the gaps. Putting the layers on dimmers lets one room go from spreadsheets to films. How fast the wiring goes depends on the ceiling, since exposed joists let us run cable in a hurry while drywall overhead has to be fished or opened in spots, yet most of these jobs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Sharonville',
-        body: 'Concrete that sweats in summer or seeps after storms wants fixtures labelled for damp locations, plus GFCI protection on the run if code asks for it. A basement that has since gained an office and a gym can overload the one circuit it started with. Our electrician checks the breaker panel, adds a dedicated circuit when the load justifies it and prices that up front. Electrical permits are handled by the City of Sharonville, and we pull one where required.',
+        body: 'Concrete that sweats in summer or seeps after storms wants fixtures labeled for damp locations, plus GFCI protection on the run if code asks for it. Load is the other issue, since a basement that has since gained an office and a gym can overload the one circuit it started with. Our electrician checks the breaker panel, adds a dedicated circuit when the load justifies it and prices that up front. Electrical permits are handled by the City of Sharonville, and we pull one where required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Basement Lighting',

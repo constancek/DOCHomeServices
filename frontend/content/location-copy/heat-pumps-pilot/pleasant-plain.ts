@@ -33,16 +33,16 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some heat pump calls end before we leave the shop. Check that the thermostat is set to heat and not cool or off. Put in a clean filter. Find the two breakers, one for the outdoor unit and one for the indoor air handler, and flip back any that tripped. Clear snow and ice away from the outdoor coil. Steam drifting off the unit, light frost and the fan stopping for a few minutes are part of defrost. If warm air returns, you don’t need us. Call if ice keeps building, the emergency heat light stays lit, or the outdoor fan won’t spin. We test, explain, price, repair and recheck.',
+        body: 'Some heat pump calls end before we leave the shop. Check that the thermostat is set to heat and not cool or off, put in a clean filter, and find the two breakers, one for the outdoor unit and one for the indoor air handler, flipping back any that tripped. Outside, clear snow and ice away from the coil. Steam drifting off the unit, light frost and the fan stopping for a few minutes are part of defrost, not a fault. If warm air returns, you don’t need us. Call if ice keeps building, the emergency heat light stays lit, or the outdoor fan won’t spin, and we’ll test, explain, price, repair and recheck.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Pleasant Plain?',
-        body: 'Base the decision on the heat pump, not on how old the house is. A pre-1940 Pleasant Plain house might have a heat pump only a few years old, and a failed fan motor or contactor on that unit is a repair. On an older heat pump, a refrigerant leak or a seized compressor is when we put repair and replacement prices next to each other. In an all-electric home the electric bill is the early warning: if it climbs sharply without colder weather, the backup heat is doing the work. With oil backup, the tank empties faster. We handle the permit on any replacement.',
+        body: 'Base the decision on the heat pump, not on how old the house is. A pre-1940 house in Pleasant Plain might have a heat pump only a few years old, and a failed fan motor or contactor on that unit is a repair. On an older heat pump, a refrigerant leak or a seized compressor is when we put repair and replacement prices next to each other. A struggling heat pump tends to show in your running costs before it quits. In an all-electric home the electric bill is the early warning: if it climbs sharply without colder weather, the backup heat is doing the work, and with oil backup the tank empties faster for the same reason. If it does come to a replacement, we handle the permit.',
       },
     ],
     whyTitle: 'Why Pleasant Plain Homeowners Call Us',
     whyParagraph:
-      'With almost no gas in the village, a failing heat pump here shows up fast on the electric bill or in the oil tank. We repair it and check the handoff to the backup. Financing is available.',
+      'With almost no gas in the village, a failing heat pump here shows up fast on the electric bill or in the oil tank. We repair it and check the handoff to the backup so the backup only runs when it should, and financing is available for the repair.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Pleasant Plain?',

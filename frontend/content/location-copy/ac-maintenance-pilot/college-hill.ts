@@ -8,7 +8,7 @@ export const collegeHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in College Hill and the AC came with the house. Who books the service?',
-      a: 'Your landlord handles that one. In Ohio, ORC 5321.04 (A)(4) leaves an owner who furnishes air conditioning in charge of keeping it in good and safe working order. Report any drip or rattle by email or letter so the complaint carries a date. Our work is the cooling equipment, not the lease.',
+      a: 'Your landlord handles that one. In Ohio, ORC 5321.04 (A)(4) leaves an owner who furnishes air conditioning in charge of keeping it in good and safe working order. Report any drip or rattle by email or letter so the complaint carries a date. We work on the cooling equipment itself and stay out of the lease.',
     },
     {
       q: 'Is it worth tuning up an older AC in College Hill?',
@@ -35,7 +35,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in College Hill',
-        body: 'In College Hill, 54.7% of homes burn gas for heat and 39.1% use electricity. Most houses therefore pair a gas furnace with a plain central air conditioner, which sleeps from October on and wants only an April or May visit. The electric side includes heat pumps, and since those cool and heat, we see them twice, testing the reversing valve and defrost board on the autumn trip. A ductless head needs its little mesh filters rinsed.',
+        body: 'In College Hill, 54.7% of homes burn gas for heat and 39.1% use electricity. Most houses therefore pair a gas furnace with a plain central air conditioner, which sleeps from October on and wants only an April or May visit. The electric side includes heat pumps, and since those cool and heat, we see them twice a year, testing the reversing valve and defrost board on the autumn trip. For homes with a ductless head, the visit includes rinsing its little mesh filters.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Book AC Maintenance With Us',

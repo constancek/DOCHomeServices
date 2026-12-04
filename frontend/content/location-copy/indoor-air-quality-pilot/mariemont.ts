@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, the air work follows the village’s age. Mary Emery’s planned village broke ground in 1923, and the median home, by Census figures, dates to 1945, with well over a third from 1939 or earlier. Those houses breathe through old sashes, sit over basements that turn damp by June, and push dust through aging duct runs. Apartment tenants here leave equipment to the owner. We take readings first, set a flat price before work, and admit it when a new filter is the whole fix.',
+    'In Mariemont, the air work follows the village’s age. Mary Emery’s planned village broke ground in 1923, and the median home, by Census figures, dates to 1945, with well over a third from 1939 or earlier. Those houses breathe through old sashes, sit over basements that turn damp by June, and push dust through aging duct runs. In the apartments, equipment decisions belong to the owner rather than the tenant. We take readings first, set a flat price before work, and admit it when a new filter is the whole fix.',
   commonIntro:
     'Bad air in the older houses and apartments of Mariemont tends to show itself in these ways.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Put money into equipment when there’s asthma or allergies at home, a basement that smells musty, pets indoors, or dust that resettles soon after cleaning. Dry winter air that splits knuckles and throws static is another reason. Keep the money if the filter is just clogged; a fresh one could end the complaint. A portable unit may cover one stuffy room. Mold from an active leak means repairing the leak before anything else. A gas smell or carbon monoxide alarm belongs to emergency service, not air quality work. Change dirty filters, run the bath fan and keep returns clear yourself.',
+        body: 'Put money into equipment when there’s asthma or allergies at home, a basement that smells musty, pets indoors, or dust that resettles soon after cleaning, and dry winter air that splits knuckles and throws static is another reason. Keep the money if the filter is just clogged; a fresh one could end the complaint, and a portable unit may cover one stuffy room. Some problems sit outside air quality work altogether: mold from an active leak means repairing the leak before anything else, and a gas smell or carbon monoxide alarm belongs to emergency service. Between visits, change dirty filters, run the bath fan and keep returns clear yourself.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mariemont',
@@ -52,7 +52,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'When is it time to change the HVAC filter?',
-        a: 'When it looks dirty. Pull it every so often and check; a grey filter clogged with dust is overdue. Pets, a full household and long runs of heating or cooling fill one faster, so look more often then. A clean filter also helps the purifier do its job.',
+        a: 'Change it when it looks dirty, so pull it every so often and check; a gray filter clogged with dust is overdue. Pets, a full household and long runs of heating or cooling fill one faster, so look more often during those stretches. A clean filter also helps the purifier do its job.',
       },
     ],
   },

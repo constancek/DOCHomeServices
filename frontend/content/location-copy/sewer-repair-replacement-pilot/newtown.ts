@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Newtown has two sewer stories under one village name. Roughly a fifth of its houses predate 1940, and their clay or iron laterals have had generations of roots and rust. Census figures place the median house at 1989, so most of the rest drain through plastic, where a sunken run or misset coupling is the likelier fault. When the river rose in 2018, homes on and north of Main Street got sewage up through drains, not river water. You review the recording and okay a written flat price first.',
+    'Newtown has two sewer stories under one village name. Roughly a fifth of its houses predate 1940, and their clay or iron laterals have had generations of roots and rust. Census figures place the median house at 1989, so most of the rest drain through plastic, where a sunken run or misset coupling is the likelier fault. The river is another risk, because when it rose in 2018, homes on and north of Main Street got sewage up through drains, not river water. Whatever the cause, our camera records the line, and you review the recording and okay a written flat price first.',
   emergencyParagraph:
     'If sewage rises onto a basement floor, babies, toddlers and anyone whose immunity is compromised are the first to protect, so keep them on upper floors and pause showers, laundry and flushing until the lateral drains. Most sewer calls in Newtown get a plumber on the doorstep the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -37,12 +37,12 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Newtown',
-        body: 'If you own one of the older houses in Newtown, plan on a recorded inspection every couple of years and after any backup that recurs. Clay generally runs 50 to 60 years and cast iron 50 to 75 years, with PVC exceeding both by a wide margin. Periodic cleanouts strip grease and soap buildup and lengthen the service life of the pipe.',
+        body: 'If you own one of the older houses in Newtown, plan on a recorded inspection every couple of years and after any backup that recurs. Clay generally runs 50 to 60 years and cast iron 50 to 75 years, with PVC exceeding both by a wide margin, which is why the older houses need the closer watch. Between inspections, periodic cleanouts strip grease and soap buildup and lengthen the service life of the pipe.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Newtown Choose Us for Sewer Repair',
     whyParagraph:
-      'Before quoting, a licensed plumber runs the inspection camera, takes you through the recording, flags which side of the property line holds the damage, and plans to local code. The completed lateral is recorded once more.',
+      'Before quoting, a licensed plumber runs the inspection camera, takes you through the recording, flags which side of the property line holds the damage, and plans the work to local code. Once the lateral is finished, the camera records it again so you can see the result.',
     sharedFaqs: [
       {
         q: 'How can I tell my main sewer is failing in Newtown?',

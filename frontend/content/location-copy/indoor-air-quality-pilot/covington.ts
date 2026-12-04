@@ -31,11 +31,11 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buy equipment if an inhaler lives on the nightstand, the cellar reeks after storms, a dog or cat sheds indoors, January leaves knuckles split, or the mantel needs dusting twice a week. Skip it if the filter is a grey mat, since swapping it costs little and might fix things outright. A lone stuffy bedroom often needs nothing beyond a portable cleaner. Mold under a leaking roof or pipe waits until that leak is patched. Gas odors and carbon monoxide alarms are emergencies, full stop. Between visits, keep filters fresh, actually run the bath and range fans, and leave registers unblocked.',
+        body: 'Equipment makes sense if an inhaler lives on the nightstand, the cellar reeks after storms, a dog or cat sheds indoors, January leaves knuckles split, or the mantel needs dusting twice a week, because each of those points to air the house can\'t clear by itself. Skip it if the filter is a gray mat, since swapping it costs little and might fix things outright. In the same way, a lone stuffy bedroom often needs nothing beyond a portable cleaner, and mold under a leaking roof or pipe waits until that leak is patched, or it simply comes back. Gas odors and carbon monoxide alarms sit outside all of this: they are emergencies, full stop. Between visits, the cheapest help is the routine kind, so keep filters fresh, actually run the bath and range fans, and leave registers unblocked so air can move.',
       },
       {
         title: 'Humidity and Filtration for Homes in Covington',
-        body: 'Muggy river summers soak brick cellars, then winter heat, gas or electric, parches rooms until floorboards open up. A dehumidifier fitted to the ductwork tackles July. A humidifier mounted at the furnace or air handler tackles January. Whole-home purifiers and media filters reach every room the ducts feed, eliminating airborne bacteria and stale odors in old houses where windows stay shut all winter.',
+        body: 'Muggy river summers soak brick cellars, then winter heat, gas or electric, parches rooms until floorboards open up, so a house in Covington needs help at both ends of the year. A dehumidifier fitted to the ductwork tackles July, and a humidifier mounted at the furnace or air handler tackles January. For the air itself, whole-home purifiers and media filters reach every room the ducts feed, eliminating airborne bacteria and stale odors in old houses where windows stay shut all winter.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Indoor Air Quality',
@@ -48,11 +48,11 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What clues point to unhealthy air in an older house?',
-        a: 'Sneezing that eases when you’re away, a cellar or stale smell drifting upstairs, dust resettling within a day, fogged glass on frosty mornings and constant static in winter. In a brick house by the river, a damp odor at the cellar door is usually the earliest clue.',
+        a: 'The usual clues are sneezing that eases when you’re away, a cellar or stale smell drifting upstairs, dust resettling within a day, fogged glass on frosty mornings and constant static in winter. In a brick house by the river, a damp odor at the cellar door is usually the earliest of them.',
       },
       {
         q: 'When does a furnace filter in an old house need replacing?',
-        a: 'Once it looks grey, replace it. Pets, allergies and stretches of hard heating or cooling load it faster. Leaky old ductwork also draws grit out of cellars and wall cavities, so filters in houses this age clog quicker than people expect and deserve a regular look.',
+        a: 'Once it looks gray, replace it. Pets, allergies and stretches of hard heating or cooling load it faster, and leaky old ductwork also draws grit out of cellars and wall cavities, so filters in houses this age clog quicker than people expect and deserve a regular look.',
       },
     ],
   },

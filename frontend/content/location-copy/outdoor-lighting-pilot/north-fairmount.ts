@@ -27,11 +27,11 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in North Fairmount',
-        body: 'Hillside houses need lighting of two sorts. On the house, line-voltage fittings light the porch, the kitchen door and a motion head where the yard falls off. Down the slope, a 12-volt transformer drives riser lights, path markers and an uplight on a tree or two. Wind and rain hit the valley side hard, so we hang only fittings listed for wet locations, because indoor ones corrode within a season or two. LED costs far less to run than the old porch bulbs. When a porch lamp quits, try a fresh bulb, then its switch, its breaker and any GFCI outlet.',
+        body: 'Hillside houses need lighting of two sorts. On the house, line-voltage fittings light the porch, the kitchen door and a motion head where the yard falls off. Down the slope, a 12-volt transformer drives riser lights, path markers and an uplight on a tree or two. Wind and rain hit the valley side hard, so we hang only fittings listed for wet locations, because indoor ones corrode within a season or two. Whatever goes up, LED costs far less to run than the old porch bulbs did. When a porch lamp does quit, work through the easy causes in order: a fresh bulb, then its switch, its breaker and any GFCI outlet.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in North Fairmount',
-        body: 'On a slope, light follows the feet. Our first priority is the stairs from sidewalk to porch, then the path round to the back door, so nobody misjudges a tread at night. Every fitting points down and is spaced so pools of light join up, with nothing glaring into the house opposite. A small back patio can take a soft glow for summer evenings. Lit porches and side paths help deter unwanted activity. We plan on site with you and check it after dark. Even with long stairs, most hillside jobs are complete within one day.',
+        body: 'On a slope, light follows the feet. Our first priority is the stairs from sidewalk to porch, then the path round to the back door, so nobody misjudges a tread at night. Every fitting points down and is spaced so pools of light join up, with nothing glaring into the house opposite. A small back patio can take a soft glow for summer evenings. The same lit porches and side paths that keep footing safe also help deter unwanted activity. We plan on site with you and check it after dark, and even with long stairs, most hillside jobs are complete within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in North Fairmount',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price outdoor lighting for a hillside house in North Fairmount?',
-        a: 'We count fittings and their kind, split them between the house and the low-voltage yard system, then look at how far power travels and whether the stairs need a trench or the panel a new circuit. Slopes add labour. One fixed figure comes first, and qualifying homeowners can finance.',
+        a: 'We count fittings and their kind, split them between the house and the low-voltage yard system, then look at how far power travels and whether the stairs need a trench or the panel a new circuit. Slopes add labor on top of that. One fixed figure comes first, and qualifying homeowners can finance.',
       },
       {
         q: 'Can lighting the stairs of a house in North Fairmount be finished in a day?',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Is low-voltage lighting right for stairs and paths in North Fairmount?',
-        a: 'Usually. A transformer-fed system for stairs and paths costs little to leave on and is gentler on a slope where people walk. Porch and back-door lamps stay line-voltage, wired into the house like an indoor fitting but listed for wet locations.',
+        a: 'Usually, for those spots. A transformer-fed system for stairs and paths costs little to leave on and is gentler on a slope where people walk. Porch and back-door lamps are a different case: they stay line-voltage, wired into the house like an indoor fitting but listed for wet locations.',
       },
     ],
   },

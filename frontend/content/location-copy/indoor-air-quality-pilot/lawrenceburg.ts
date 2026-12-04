@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'In Lawrenceburg, the median home was built in 1983, Census figures show, about a third since 2000, and more than a third of units sit in apartment buildings. Newer apartments and townhomes are sealed tight, so stale air and cooking smells linger. The fewer pre-war houses bring drafts and damp basements, and the river has topped the levees here before. Renters go through the owner or manager. We test first, price work before it begins, and say plainly when a filter will do.',
+    'In Lawrenceburg, the median home was built in 1983, Census figures show, with about a third built since 2000 and more than a third of units sitting in apartment buildings. Those newer apartments and townhomes are sealed tight, so stale air and cooking smells linger. The fewer pre-war houses bring the opposite trouble, drafts and damp basements, and the river has topped the levees here before. Renters go through the owner or manager to book. Whatever the building, we test first, price work before it begins, and say plainly when a filter will do.',
   commonIntro:
     'In Lawrenceburg, air complaints from apartments and houses usually look like these.',
   localFaqs: [
     {
       q: 'We had flood water in our basement in Lawrenceburg. What should we do about the air?',
-      a: 'Test before buying anything. Flood water can leave mold inside walls and old ducts long after the floor dries. Any moisture still getting in is fixed first. Once the space is dry, a dehumidifier on the HVAC system helps keep mold and mildew from coming back, and our Mold Prevention & Remediation service handles growth you can see.',
+      a: 'Test before buying anything, because flood water can leave mold inside walls and old ducts long after the floor dries. If moisture is still getting in, that gets fixed first. Once the space is dry, a dehumidifier on the HVAC system helps keep mold and mildew from coming back, and our Mold Prevention & Remediation service handles growth you can see.',
     },
     {
       q: 'My apartment in Lawrenceburg has stale air. Who should fix it?',
@@ -31,11 +31,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent for a family dealing with asthma or allergies, a basement that turns musty after heavy rain, winter heat that leaves throats raw, a sealed apartment that feels close, a cat or dog, or dust that’s back by the weekend. Skip it when the filter is choked; a new one may be the whole fix. A single stuffy bedroom can get by on a portable unit. Mold growing from an active leak waits for the leak repair. Gas odor and carbon monoxide alarms are emergencies, covered above. Between visits, swap dirty filters and leave the bath fan running after showers.',
+        body: 'Equipment is money well spent for a family dealing with asthma or allergies, a basement that turns musty after heavy rain, winter heat that leaves throats raw, a sealed apartment that feels close, a cat or dog, or dust that’s back by the weekend. Skip it when the filter is choked, since a new one may be the whole fix, and a single stuffy bedroom can get by on a portable unit. Mold growing from an active leak also waits until the leak is repaired. Gas odor and carbon monoxide alarms are emergencies, covered above. Between visits, swap dirty filters and leave the bath fan running after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Lawrenceburg',
-        body: 'Right on the Ohio River, Lawrenceburg gets heavy, damp summers and dry winter rooms once the heat runs. A dehumidifier on the HVAC system keeps riverside basements from smelling of mildew. Many homes here heat with electricity, and a humidifier on the heat pump or furnace puts moisture back through the cold months. A whole-home purifier or media filter cleans what each duct delivers, taking out germs and lingering odors.',
+        body: 'Right on the Ohio River, Lawrenceburg gets heavy, damp summers and dry winter rooms once the heat runs, so the air here needs help in both directions. In summer, a dehumidifier on the HVAC system keeps riverside basements from smelling of mildew. Through the cold months the problem flips, and since many homes here heat with electricity, a humidifier on the heat pump or furnace puts moisture back. All year, a whole-home purifier or media filter cleans what each duct delivers, taking out germs and lingering odors.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Lawrenceburg Choose Us for Indoor Air Quality',

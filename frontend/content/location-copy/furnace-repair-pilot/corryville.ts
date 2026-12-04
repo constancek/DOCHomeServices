@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'In Corryville the heating call usually comes from a renter, and the repair usually goes through a landlord or building manager. Census figures show 92.7% of homes are rented and 57.5% heat with electricity, with gas covering most of the rest. Large apartment buildings from the last few decades sit beside houses from before 1940, so one short walk can take us from a heat pump to an electric furnace to a gas furnace. Whoever pays agrees the price before any repair starts.',
   emergencyParagraph:
-    'Cincinnati’s NOAA normals count about 100 nights a year at freezing or colder. Tenants feel a dead furnace first in Corryville, and the ones most at risk are babies, older residents and anyone sick; an unheated apartment can also freeze its pipes. We repair electric furnaces, gas furnaces and heat pumps, usually the same day, weekends included.',
+    'Cincinnati’s NOAA normals count about 100 nights a year at freezing or colder, and in Corryville it’s tenants who feel a dead furnace first. Babies, older residents and anyone sick are most at risk, and an apartment left unheated can freeze its pipes as well. We repair electric furnaces, gas furnaces and heat pumps, usually the same day, weekends included, so one cold night doesn’t turn into several.',
   commonIntro:
     'Corryville is mostly rentals, from old houses split into units to large apartment buildings near the University of Cincinnati. The heating calls we see most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Corryville?',
-        body: 'The owner makes this call, and the furnace itself should drive it, not the building. Equipment in a newer apartment block may be original, while a pre-1940 house down the street can have a furnace only a few winters old. A single bad part usually justifies a repair; a unit that keeps failing earns a replacement quote, and owners get both figures. In a gas furnace, a cracked heat exchanger can release carbon monoxide, so safety decides it. When a CO alarm goes off, clear the unit first. Any permit Buildings & Inspections requires for a replacement is ours to take care of.',
+        body: 'The owner makes this call, and the furnace itself should drive it, not the building. Equipment in a newer apartment block in Corryville may be original, while a pre-1940 house down the street can have a furnace only a few winters old. A single bad part usually justifies a repair, a unit that keeps failing earns a replacement quote, and owners get both figures. Safety overrides all of that with a gas furnace, because a cracked heat exchanger can release carbon monoxide, and when a CO alarm goes off, clear the unit first. If the owner chooses replacement, any permit Buildings & Inspections requires is ours to take care of.',
       },
     ],
     whyTitle: 'Why Corryville Landlords and Property Managers Call Us',

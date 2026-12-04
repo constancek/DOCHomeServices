@@ -31,11 +31,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good candidates: a tank that heats fine yet has gone years untouched, a house bought last month with zero service history, a heater that only lately started crackling. A landlord with several houses around Cleves gets the best value, all tanks done in one run. Poor candidates: a tank weeping from its own shell, which no flush can cure, so we’d price a replacement; a heater pushing rusty water, or one plainly at the end of its working life, where we’d tell you to keep your money for the new tank. Annually is the normal advice.',
+        body: 'Maintenance pays off on a tank that heats fine yet has gone years untouched, in a house bought last month with zero service history, or on a heater that only lately started crackling. A landlord with several houses around Cleves gets the best value, with all the tanks done in one run. It does little for a tank weeping from its own shell, which no flush can cure, so there we’d price a replacement. The same goes for a heater pushing rusty water, or one plainly at the end of its working life, where we’d tell you to keep your money for the new tank. For a heater worth maintaining, annually is the normal advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Cleves',
-        body: 'Gas lines and all-electric houses are both common across Cleves, and the checks follow the fuel: flame and venting for one, elements and wiring for the other. A tank gets flushed and its anode inspected. Tankless units take a descale instead, a cleaning solution pumped round the heat exchanger, plus a rinse of the inlet screen. Curious about going tankless later? Raise it and we’ll talk.',
+        body: 'Gas lines and all-electric houses are both common across Cleves, and the checks follow the fuel: flame and venting for one, elements and wiring for the other. Whichever fuel heats it, a tank gets flushed and its anode inspected. Tankless units take a descale instead, a cleaning solution pumped round the heat exchanger, plus a rinse of the inlet screen. If you’re thinking about going tankless later, raise it during the visit and we’ll talk it through.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Book Water Heater Maintenance With Us',

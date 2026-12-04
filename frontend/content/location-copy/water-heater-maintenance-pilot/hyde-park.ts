@@ -8,7 +8,7 @@ export const hydePark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a tune-up worth it when the tank in Hyde Park sits below a finished room?',
-      a: 'More so than anywhere else in the house. A drip under carpet can run for weeks unnoticed. Along with the flush and anode check, we pay close attention to the shutoff, the supply connections and the pan if there is one. Rust showing at a seam means we’ll advise replacing before it lets go.',
+      a: 'More so than anywhere else in the house, because a drip under carpet can run for weeks before anyone notices. Along with the flush and anode check, we pay close attention to the shutoff, the supply connections and the pan if there is one. If rust is showing at a seam, we’ll advise replacing the tank before it lets go into the room below.',
     },
     {
       q: 'Renting near Hyde Park Square, can I schedule the water heater service?',
@@ -27,15 +27,15 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Hyde Park',
-        body: 'On a Hyde Park visit we open the drain spigot and run the tank until the water clears, flushing out the mineral grit that settles in any tank and that the burner must heat through. The anode rod, rusting away on purpose inside, gets pulled; if it’s down to bare wire, we quote a fresh one. We lift the relief valve lever to prove it opens and shuts, then trace its pipe. Gas tanks get the burner, pilot, flue and fitting inspected, electric ones their elements and thermostats. Beneath a finished room, the shutoff and supply lines get extra attention. Parts wait for your yes.',
+        body: 'On a visit in Hyde Park we open the drain spigot and run the tank until the water clears, flushing out the mineral grit that settles in any tank and that the burner must heat through. The anode rod, rusting away on purpose inside, gets pulled; if it’s down to bare wire, we quote a fresh one. We lift the relief valve lever to prove it opens and shuts, then trace its pipe. Gas tanks get the burner, pilot, flue and fitting inspected, electric ones their elements and thermostats. Beneath a finished room, the shutoff and supply lines get extra attention. Parts wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good candidates here: a working tank nobody has ever drained, a house bought this year with no paperwork on the heater, or a burner that has started to crackle. Above a finished lower level the case is stronger, because a slow seep ruins carpet and drywall before anyone sees it. Poor candidates: a shell already weeping, which only a replacement fixes, or a tank giving rusty hot water and plainly worn out; we’ll tell you to put the money toward its successor. For a healthy heater, yearly is what we suggest. Between visits, someone handy can draw off some water from the spigot.',
+        body: 'A visit makes good sense here for a working tank nobody has ever drained, a house bought this year with no paperwork on the heater, or a burner that has started to crackle. Above a finished lower level the case is stronger, because a slow seep ruins carpet and drywall before anyone sees it. It makes poor sense for a shell already weeping, which only a replacement fixes, or a tank giving rusty hot water and plainly worn out, and in those cases we’ll tell you to put the money toward its successor. For a healthy heater, yearly is what we suggest, and between visits someone handy can draw off some water from the spigot.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Hyde Park',
-        body: 'Tank or tankless changes the job. Tanks get drained and the anode judged. Tankless units are descaled: we circulate a cleaning solution through the heat exchanger, then rinse the screen on the inlet. Gas service is common in Hyde Park, so burner and flue checks come up often; electric models get elements and thermostats metered. Ask about tankless when this tank eventually retires, not before.',
+        body: 'Tank or tankless changes the job. A tank gets drained and its anode judged, while a tankless unit is descaled: we circulate a cleaning solution through the heat exchanger, then rinse the screen on the inlet. Fuel matters as well. Gas service is common in Hyde Park, so burner and flue checks come up often, and electric models get elements and thermostats metered. If tankless interests you, ask about it when this tank eventually retires, not before.',
       },
     ],
     whyTitle: 'Why Homeowners in Hyde Park Book Water Heater Maintenance With Us',

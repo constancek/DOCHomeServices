@@ -31,7 +31,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Millvale',
-        body: 'Testing settles the scope one unit at a time. A partial job is a few runs that keep failing, one apartment’s kitchen getting circuits of its own, or grounded receptacles going in where two-prong ones remain. Where a building still has its first wiring in every unit, or testing finds knob-and-tube or aluminum in unit after unit, the owner also gets a whole-building price that includes updated breakers, balanced circuits and a larger panel where the old one is full. Owners weigh both. Before calling, residents can press the reset on a tripped GFCI in the kitchen or bath, since one can knock out several outlets.',
+        body: 'Testing settles the scope one unit at a time. A partial job is a few runs that keep failing, one apartment’s kitchen getting circuits of its own, or grounded receptacles going in where two-prong ones remain. Where a building still has its first wiring in every unit, or testing finds knob-and-tube or aluminum in unit after unit, the owner also gets a whole-building price that includes updated breakers, balanced circuits and a larger panel where the old one is full, and can weigh the two side by side. When outlets go dead before any of that, residents can press the reset on a tripped GFCI in the kitchen or bath before calling, since one can knock out several outlets.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Millvale',

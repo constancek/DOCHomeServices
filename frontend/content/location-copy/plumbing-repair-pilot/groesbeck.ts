@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'In Groesbeck, our plumbing work splits in two. Houses from the fifties and sixties hand us grooved faucet stems, tank parts gone brittle and tub valves that won’t seal. Later houses and apartment complexes hand us slipped compression nuts, pressure that sags between floors and rushed washer boxes. Census figures put the middle build year at 1970, about two in three homes are detached and around a third are rented, so tenants call the owner. Our plumber names the fault, and you accept one set price first.',
+    'In Groesbeck, our plumbing work splits in two. Houses from the fifties and sixties hand us grooved faucet stems, tank parts gone brittle and tub valves that won’t seal. Later houses and apartment complexes hand us slipped compression nuts, pressure that sags between floors and rushed washer boxes. Census figures put the middle build year at 1970, and about two in three homes are detached; around a third are rented, and in those, tenants call the owner. Either way, our plumber names the fault, and you accept one set price first.',
   emergencyParagraph:
-    'A bursting washer hose or a toilet that won’t quit spilling soaks into flooring and the room underneath, getting worse by the hour. Kill the water at the main, and steer older relatives around any wet patch. Lines inside outside walls may freeze on nights that drop below freezing. We fix most of these same day, weekends too.',
+    'A bursting washer hose or a toilet that won’t quit spilling soaks into flooring and the room underneath, getting worse by the hour. Kill the water at the main, and steer older relatives around any wet patch so nobody slips. In winter, lines inside outside walls may freeze on nights that drop below freezing. We fix most of these same day in Groesbeck, weekends too.',
   commonIntro:
     'Across older houses, newer ones and apartment complexes in Groesbeck, these complaints keep coming back.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const groesbeck: LocationServiceCopy = {
     },
     {
       q: 'I live in an apartment in Groesbeck. Should I call you about a running toilet?',
-      a: 'Let the property manager or landlord know, since they schedule repairs. In Ohio, ORC 5321.04 (A)(4) makes owners responsible for keeping supplied fixtures safe and working. Lease questions stay between you and them, and once they book us we quote the owner a set price.',
+      a: 'Let the property manager or landlord know first, since they schedule repairs. In Ohio, ORC 5321.04 (A)(4) makes owners responsible for keeping supplied fixtures safe and working, and the toilet in your apartment is one of those fixtures. Lease questions stay between you and them, and once they book us we quote the owner a set price.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Groesbeck',
-        body: 'What breaks depends heavily on the decade a house was framed. Older houses here need new washers and cartridges, rebuilt tanks and tub trim that is long past its prime. Newer houses and apartments lean toward a nut that backed off, uneven pressure between two baths or a washer box set up carelessly. Either way, the same careful process applies. Typical spares travel with our plumber, so most stops close out the job, and you hear what failed plus how to keep it from failing again.',
+        body: 'What breaks depends heavily on the decade a house was framed. Older houses here need new washers and cartridges, rebuilt tanks and tub trim that is long past its prime, while newer houses and apartments lean toward a nut that backed off, uneven pressure between two baths or a washer box set up carelessly. Whichever list your house falls on, the typical spares for it travel with our plumber, so most stops close out the job in one visit, and you hear what failed plus how to keep it from failing again.',
       },
       {
         title: 'Plumbing Leak Repair in Groesbeck',
-        body: 'Slow leaks above a ceiling or inside a wall cavity tend to stay invisible until drywall softens or a blotch appears downstairs. Ignored, one can squander tens of thousands of gallons and weaken nearby studs and subfloor. In an apartment building, the neighbour below often notices first, usually as a drip from a light fixture or a bubble in the paint. We trace moisture back to the joint responsible, cut only the opening the fix needs, make the repair and test it, so mold never gains a foothold.',
+        body: 'Slow leaks above a ceiling or inside a wall cavity tend to stay invisible until drywall softens or a blotch appears downstairs. Ignored, one can squander tens of thousands of gallons and weaken nearby studs and subfloor. In an apartment building, the neighbor below often notices first, usually as a drip from a light fixture or a bubble in the paint. We trace moisture back to the joint responsible, cut only the opening the fix needs, make the repair and test it, so mold never gains a foothold.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Groesbeck',
-        body: 'Poor flow at one tap almost always means a grimy spout screen, and a cleaning often restores it. Poor flow everywhere means the service line into the home is struggling. Repeat clogs may live in the trap or farther down. We figure out which, level out pressure as needed and offer routine checkups, so the repair actually lasts through the years.',
+        body: 'Poor flow at one tap almost always means a grimy spout screen, and a cleaning often restores it. When the flow is poor everywhere, the problem sits further back, with the service line into the home struggling to keep up. Repeat clogs follow the same logic, since they may live in the trap or farther down the line. We figure out which it is, level out pressure as needed and offer routine checkups, so the repair actually lasts through the years.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'How do you set the price for a plumbing repair in Groesbeck?',
-        a: 'Every job receives one fixed figure, reflecting the home and the labour, and you sign off ahead of time. Tightening a laundry connection costs far less than reaching a valve behind tile. For rentals, the landlord or manager does the approving.',
+        a: 'Every job receives one fixed figure, reflecting the home and the labor involved, and you sign off ahead of time. That figure moves with how hard the part is to reach: tightening a laundry connection costs far less than reaching a valve behind tile. For rentals, the landlord or manager does the approving.',
       },
       {
         q: 'Do you handle toilet repair in Groesbeck?',

@@ -8,11 +8,11 @@ export const aurora: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does landscape lighting fall under historic district review in Aurora?',
-      a: 'Most landscape fixtures sit low in the yard. The Aurora Downtown Historic District requires a Certificate of Appropriateness for most exterior work besides painting and routine maintenance, so a fixture on the street face of a house inside it may need the preservation commission’s review. We ask the city before ordering anything there.',
+      a: 'Most landscape fixtures sit low in the yard, but where they sit still matters here. The Aurora Downtown Historic District requires a Certificate of Appropriateness for most exterior work besides painting and routine maintenance, so a fixture on the street face of a house inside it may need the preservation commission’s review. We ask the city before ordering anything there.',
     },
     {
       q: 'After the Ohio floods, can yard lighting go back on right away in Aurora?',
-      a: 'Not yet. Leave the transformer off. The weather service flags flooding of riverfront buildings in Aurora when the river climbs high, and silt works its way into lenses and joints. We open whatever was submerged, replace corroded parts, test the cable and only then restore power.',
+      a: 'Not yet. Leave the transformer off for now. The weather service flags flooding of riverfront buildings in Aurora when the river climbs high, and once that water recedes, silt has worked its way into lenses and joints. So we open whatever was submerged, replace corroded parts, test the cable and only then restore power.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Aurora',
-        body: 'On an old house, the masonry and the trees are the design. Accent light goes on the facade and the biggest tree, path light on the walk and steps, and a low feature light along any wall, so the yard gains depth without washing out what makes it historic. The light should look natural, warm and even, with nothing glaring at the street or next door. Lit steps and entries make the property safer and more secure and lift curb appeal on blocks full of older homes. We plan it on foot together, then hide the wiring and test after dark.',
+        body: 'On an old house in Aurora, the masonry and the trees are the design, so the lighting works around them. Accent light goes on the facade and the biggest tree, path light on the walk and steps, and a low feature light along any wall, so the yard gains depth without washing out what makes it historic. The light should look natural, warm and even, with nothing glaring at the street or next door. Lit steps and entries also make the property safer and more secure, and they lift curb appeal on blocks full of older homes. We plan it on foot together, then hide the wiring and test after dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Aurora',
-        body: 'Cost follows the fixture total and cable footage, spelled out first. Most systems run off a 12-volt transformer on a GFCI-protected receptacle, with line-voltage only for rare spots that need it. Cable rated for bare burial, sized per run, joins through gel-filled connectors, because twist-ons corrode in wet river-town ground. The transformer gets headroom and a mount above snow, given roughly 100 freezing nights a year at CVG on NOAA normals.',
+        body: 'Cost follows the fixture total and cable footage, and both are spelled out first. Most systems run off a 12-volt transformer on a GFCI-protected receptacle, with line voltage only for the rare spots that need it. Cable rated for bare burial, sized per run, joins through gel-filled connectors, because twist-ons corrode in wet river-town ground. With roughly 100 freezing nights a year at CVG on NOAA normals, the transformer also gets headroom and a mount above the snow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Landscape Lighting',

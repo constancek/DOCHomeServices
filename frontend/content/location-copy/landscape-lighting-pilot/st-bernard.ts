@@ -27,7 +27,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in St. Bernard',
-        body: 'On small lots in the village, cut cable is a common fault. A spade in a flower bed or a mower blade on a shallow line severs the run, and every lamp past the cut goes out. If yours stopped, check the timer or dusk sensor, the GFCI outlet and the breaker, then walk the line for a cut or a lamp knocked flat. New work gets path lights, step lights, compact spotlights and small wall fixtures, all LED, placed where tools seldom go. A timer, dusk sensor, phone app, motion or dimmable zones can run it.',
+        body: 'On small lots in the village, cut cable is a common fault. A spade in a flower bed or a mower blade on a shallow line severs the run, and every lamp past the cut goes out. If yours stopped, check the timer or dusk sensor, the GFCI outlet and the breaker first, then walk the line looking for a cut or a lamp knocked flat. When we lay out new work we keep that same hazard in mind, placing path lights, step lights, compact spotlights and small wall fixtures, all LED, where spades and mowers seldom go. The system can then run on a timer, a dusk sensor, a phone app, motion or dimmable zones, whichever suits how you use the yard.',
       },
       {
         title: 'Landscape Lighting Design in St. Bernard',

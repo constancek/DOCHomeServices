@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'In Hartwell, an old railroad suburb, drain calls split two ways. Either it’s an old house with a cast-iron stack and a floor drain down by the furnace, or it’s an apartment block where one stack serves a column of kitchens. Census figures date the typical home to 1949, a third predate 1940, and close to two households in three rent. Owners, landlords, associations and renters all land on this page, and renters tell management first. Nobody touches a drain until the price is signed off.',
+    'In Hartwell, an old railroad suburb, drain calls split two ways. Either it’s an old house with a cast-iron stack and a floor drain down by the furnace, or it’s an apartment block where one stack serves a column of kitchens. Census figures date the typical home to 1949, a third predate 1940, and close to two households in three rent. Owners, landlords, associations and renters all land on this page, and renters should tell management first, since the owner approves the work. Whoever calls, nobody touches a drain until the price is signed off.',
   emergencyParagraph:
-    'Brown water climbing out of a floor drain or tub is raw sewage, so keep toddlers and anybody fighting an illness well away. Quit flushing and shut off the washer. Inside Cincinnati, the Metropolitan Sewer District wants backups reported within 48 hours. Drywall wicks it upward, and most get cleared the day you call, Saturdays and Sundays too.',
+    'Brown water climbing out of a floor drain or tub is raw sewage, so keep toddlers and anybody fighting an illness well away. Quit flushing and shut off the washer so nothing adds to it, and keep in mind that drywall wicks it upward the longer it sits. Inside Cincinnati, the Metropolitan Sewer District wants backups reported within 48 hours, and most get cleared the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Most of the calls from the old houses and apartment blocks off Galbraith and Vine look like one of these.',
   localFaqs: [
     {
       q: 'Why would a floor drain by the furnace smell like a sewer in Hartwell?',
-      a: 'Two usual reasons. The water seal in its trap has evaporated, letting sewer gas drift up, or the main line is half blocked and waste is sitting in it. A pail of tap water poured in refills that seal. A smell that hangs on, or water surfacing on laundry day, means the main wants cleaning and a scope.',
+      a: 'There are two usual reasons. Either the water seal in its trap has evaporated, letting sewer gas drift up, or the main line is half blocked and waste is sitting in it. The first is easy to test, since a pail of tap water poured in refills that seal. A smell that hangs on after that, or water surfacing on laundry day, means the main wants cleaning and a scope.',
     },
     {
       q: 'Somebody upstairs clogs the stack and it comes out in my tub in Hartwell. Who deals with it?',
@@ -29,7 +29,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Hartwell',
-        body: 'Greater Cincinnati Water Works puts its water at 126 to 140 mg/L of hardness, and over decades that leaves a rough crust inside cast iron that hair and soap snag on. So tub and lavatory drains in the older houses here narrow sooner than people expect. Kitchen branches choke on fat, scraps and ground-up disposal waste. Lift the tub strainer, pick the hair off it, and give one sluggish sink some firm plunger strokes. If the kitchen, the toilet and a basement drain all misbehave together, the stack or the lateral is blocked, and opening it end to end restores every unit tied to it.',
+        body: 'Greater Cincinnati Water Works puts its water at 126 to 140 mg/L of hardness, and over decades that leaves a rough crust inside cast iron that hair and soap snag on, so tub and lavatory drains in the older houses here narrow sooner than people expect. Kitchen branches choke on fat, scraps and ground-up disposal waste instead. For a single sluggish fixture, lift the tub strainer and pick the hair off it, or give the sink some firm plunger strokes. If the kitchen, the toilet and a basement drain all misbehave together, the stack or the lateral is blocked, and opening it end to end restores every unit tied to it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Hartwell',
@@ -37,7 +37,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Hartwell',
-        body: 'Bottled drain openers punch a pencil-width hole and leave the crust and hair where they were. In an old cast-iron stack the stuff sits in the low spots and eats metal that has already been thinning for decades, and in an apartment block it travels past every flat below. Plenty of houses here still drain through their first iron. A cable or a jet takes the buildup out and leaves the pipe alone.',
+        body: 'Bottled drain openers punch a pencil-width hole and leave the crust and hair where they were. Plenty of houses here still drain through their first iron, and in an old cast-iron stack the chemical sits in the low spots and eats metal that has already been thinning for decades, while in an apartment block it travels past every flat below. A cable or a jet takes the buildup out and leaves the pipe alone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Drain Cleaning',

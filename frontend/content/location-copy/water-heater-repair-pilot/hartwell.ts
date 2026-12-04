@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was a railroad suburb before Cincinnati annexed it in 1912, and today its water heaters sit either in postwar basements or in apartment buildings, some of them large complexes. Census figures count 64.4% of Hartwell homes as rented and date the median house to 1949. In those houses, expect old venting and a shutoff nobody has touched in years. In the apartments, each unit often has a closet tank, or the building shares one big heater. We diagnose and quote first.',
+    'Hartwell was a railroad suburb before Cincinnati annexed it in 1912, and today its water heaters sit either in postwar basements or in apartment buildings, some of them large complexes. Census figures count 64.4% of homes in Hartwell as rented and date the median house to 1949. In those postwar houses, expect old venting and a shutoff nobody has touched in years. In the apartments, each unit often has a closet tank, or the building shares one big heater. We diagnose and quote first.',
   emergencyParagraph:
-    'Leaking tank: stop the water at the cold valve above it, then cut the gas or power. If you smell gas, touch no switches; get out and call Duke Energy from the street. When a carbon monoxide alarm sounds, everyone leaves first. Most Hartwell calls are same day, weekends included; infants and sick family feel a cold tap first.',
+    'If the tank is leaking, stop the water at the cold valve above it, then cut the gas or power. If you smell gas, touch no switches; get out and call Duke Energy from the street. When a carbon monoxide alarm sounds, everyone leaves first. Infants and sick family feel a cold tap first, and most calls in Hartwell are same day, weekends included.',
   commonIntro:
     'Hartwell water heaters work in basements of 1940s and 1950s houses and in apartment closets. Calls that come up again and again:',
   localFaqs: [
     {
       q: 'My Hartwell apartment has no hot water. Who’s responsible?',
-      a: 'Your landlord. ORC 5321.04 makes Ohio landlords supply hot water in reasonable amounts and keep their appliances safe. Send the request in writing. If the whole building runs on one large heater, that’s management’s job. We fix water heaters, not leases, and owners can book us directly.',
+      a: 'Your landlord. ORC 5321.04 makes Ohio landlords supply hot water in reasonable amounts and keep their appliances safe, so send the request in writing. If the whole building runs on one large heater, that’s management’s job to schedule. Owners can book us directly, and we stick to the water heater while the lease stays between you and them.',
     },
     {
       q: 'Hartwell touches Wyoming. Which city signs off a new water heater?',
@@ -29,7 +29,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'In Hartwell, rule out a few things first. Showers back to back can outrun any tank; it catches up on its own. Look for a dial knocked low, a tripped breaker on an electric unit, or a gas valve someone closed. With the pilot out and no gas odor in the room, follow the relight steps printed on the sticker. What needs us: water around the base, rust-colored or sulfur-smelling hot water, a relief valve that lets go twice, a pilot that won’t catch, or black soot marks at the burner. We inspect, price it, fix it and test the taps before we go.',
+        body: 'In Hartwell, rule out a few things first. Showers back to back can outrun any tank, and it catches up on its own. Look for a dial knocked low, a tripped breaker on an electric unit, or a gas valve someone closed, and with the pilot out and no gas odor in the room, follow the relight steps printed on the sticker. Call us for water around the base, rust-colored or sulfur-smelling hot water, a relief valve that lets go twice, a pilot that won’t catch, or black soot marks at the burner. We inspect, price it, fix it and test the taps before we go.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Hartwell?',
@@ -38,7 +38,7 @@ export const hartwell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Hartwell Residents and Landlords Call Us',
     whyParagraph:
-      'Hartwell mixes postwar houses with big apartment complexes, and we work on water heaters in both. Every technician is licensed and background-checked, and you approve our flat-rate price before work.',
+      'Hartwell mixes postwar houses with big apartment complexes, and we repair water heaters in both. Whichever one you call from, the technician who shows up is licensed and background-checked, and you approve our flat-rate price before work.',
     sharedFaqs: [
       {
         q: 'What does a Hartwell water heater repair run?',
@@ -46,7 +46,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace a Hartwell water heater?',
-        a: 'A dry tank with one failed part is usually a repair. A tank seeping through its shell is a replacement. In Hartwell apartment buildings we judge each heater by its own sticker, not the building’s age, and we price both ways so the owner decides.',
+        a: 'A dry tank with one failed part is usually a repair, while a tank seeping through its shell is a replacement. In apartment buildings in Hartwell we judge each heater by its own sticker, not the building’s age, and we price both ways so the owner decides.',
       },
       {
         q: 'Why does my Hartwell shower go cold halfway through?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Walnut Hills has crowded a century of building onto one hilltop, from prewar houses near McMillan Street to big towers by Peebles’ Corner, and its plumbing emergencies come from both. Census figures date almost half of the units to 1939 or earlier, and about a quarter of them are in buildings of fifty or more. Renters make up the large majority. Owners and managers book our repairs, and tenants report trouble to them. Our plumber contains the water first, then gets a flat price approved.',
+    'Walnut Hills has crowded a century of building onto one hilltop, from prewar houses near McMillan Street to big towers by Peebles’ Corner, and its plumbing emergencies come from both. Census figures date almost half of the units to 1939 or earlier, and about a quarter of them are in buildings of fifty or more. With renters making up the large majority, owners and managers book our repairs, and tenants report trouble to them. Once on site, our plumber contains the water first, then gets a flat price approved.',
   emergencyParagraph:
-    'A riser bursting above a lobby, or sewage rising in a ground-floor tub, spreads fast in a tall building, and each hour drags another apartment in. Cincinnati logs about 100 freezing nights a year, rough on pipe inside the outer wall of a prewar house. Calls near Peebles’ Corner usually get a plumber before day’s end, weekends included.',
+    'A riser bursting above a lobby, or sewage rising in a ground-floor tub, spreads fast in a tall building, and each hour drags another apartment in. Winter adds its own risk, since Cincinnati logs about 100 freezing nights a year, which is rough on pipe inside the outer wall of a prewar house. Calls near Peebles’ Corner usually get a plumber before day’s end, weekends included.',
   commonIntro:
     'Around Peebles’ Corner and along the hill’s older side streets, these four plumbing emergencies reach us most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const walnutHills: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Walnut Hills. Does my landlord have to fix a plumbing emergency?',
-      a: 'For plumbing the landlord supplies, yes. ORC 5321.04 says Ohio landlords must keep the plumbing fixtures they supply in good and safe working order. We fix plumbing, not leases. Report the problem in writing at once, and once the owner calls us, we stop the leak and give them the flat price.',
+      a: 'For plumbing the landlord supplies, yes. ORC 5321.04 says Ohio landlords must keep the plumbing fixtures they supply in good and safe working order, so report the problem to them in writing at once. Once the owner calls us, we stop the leak and give them the flat price. We fix plumbing, not leases.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Walnut Hills',
-        body: 'Apartment residents can usually kill the flow at a small fixture valve and then phone management to close the riser or main. A house owner turns the main beside the meter. Use none of the affected drains, raise rugs and boxes off the floor and keep little ones and animals clear of waste water. Any odor of gas means walking out and dialing the gas utility or 911 once outdoors. We can coach you meanwhile.',
+        body: 'Apartment residents can usually kill the flow at a small fixture valve and then phone management to close the riser or main. A house owner turns the main beside the meter. Use none of the affected drains, raise rugs and boxes off the floor and keep little ones and animals clear of waste water. Any odor of gas means walking out and dialing the gas utility or 911 once outdoors. While you wait for us, we can coach you through any of these steps.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Walnut Hills Call Us for Emergency Plumbing',

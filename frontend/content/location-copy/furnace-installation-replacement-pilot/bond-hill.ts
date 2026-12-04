@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Bond Hill was laid out as a railroad suburb in 1870, and Census figures show 44.5% of homes built before 1940, with most of the rest up by the late 1950s. Singles, doubles and three- or four-family buildings around Reading Road mostly keep the furnace in the basement, flued into an old chimney and feeding ducts arranged around the first heater. Gas heats 70.7% of homes, so gas follows gas. The figure is locked in before work, and a repair gets recommended whenever it’s enough.',
+    'Bond Hill was laid out as a railroad suburb in 1870, and Census figures show 44.5% of homes built before 1940, with most of the rest up by the late 1950s. Singles, doubles and three- or four-family buildings around Reading Road mostly keep the furnace in the basement, flued into an old chimney and feeding ducts arranged around the first heater. Gas heats 70.7% of homes, so a gas furnace usually gives way to another gas furnace. The figure is locked in before work, and a repair gets recommended whenever it’s enough.',
   emergencyParagraph:
-    'Close to 100 nights a year freeze, hitting infants, older parents and the sick first. Anyone smelling gas should exit before touching a switch or relighting, then call the gas company. Leave together when the CO alarm sounds. A cracked exchanger keeps the furnace off. With stock on hand, most calls get same-day replacement, weekends included, or we explain options.',
+    'Close to 100 nights a year freeze, and infants, older parents and the sick feel a dead furnace first. If you smell gas, get out before touching a switch or relighting anything, then call the gas company, and if the CO alarm sounds, everyone leaves together. A cracked exchanger means the furnace stays off until it is replaced. With stock on hand, most calls get same-day replacement, weekends included, or we explain options.',
   commonIntro:
     'From Dale Road to California Avenue, owners usually get to the replacement question by one of these routes:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Bond Hill',
-        body: 'Your furnace should match the heat your house loses on a hard Cincinnati night, which we work out before choosing, not copy from the old data plate. Oversized furnaces cycle on and off fast and leave cold pockets. Bond Hill is mostly on gas, so a gas home normally stays gas, and an electric home without a gas line stays electric. A house with radiators runs on a boiler, so that’s a boiler job. We check venting, gas line and ducts, pull the permit where one is needed and haul the old furnace away. A heat pump comes up once, only if it fits.',
+        body: 'Your furnace should match the heat your house loses on a hard Cincinnati night, which we work out before choosing rather than copy from the old data plate, because an oversized furnace cycles on and off fast and leaves cold pockets. Bond Hill is mostly on gas, so a gas home normally stays gas, and an electric home without a gas line stays electric. A house with radiators runs on a boiler, which makes it a boiler job instead. On a furnace swap, we check venting, gas line and ducts, pull the permit where one is needed and haul the old furnace away. A heat pump comes up once, and only if it fits the house.',
       },
       {
         title: 'Financing a New Furnace in Bond Hill',
@@ -50,7 +50,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'How do I know if my furnace in Bond Hill should be repaired or replaced?',
-        a: 'Judge it by the furnace. A newer one with a single dead part, a pressure switch, say, deserves a repair. Cracked heat exchanger, breakdown after breakdown, parts gone from the catalog, or rooms that never warm: replace. One visit gets you both numbers to weigh, and the call stays yours.',
+        a: 'Judge it by the furnace. A newer one with a single dead part, a pressure switch, say, deserves a repair. A cracked heat exchanger, breakdown after breakdown, parts gone from the catalog or rooms that never warm all point to replacement. One visit gets you both numbers to weigh, and the call stays yours.',
       },
       {
         q: 'Can you replace a furnace in Bond Hill on the same day I call?',

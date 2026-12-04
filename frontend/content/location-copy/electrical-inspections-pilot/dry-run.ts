@@ -8,7 +8,7 @@ export const dryRun: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We’re selling our Dry Run house. Do we need an electrical inspection first?',
-      a: 'Ohio doesn’t make sellers get one. Dry Run sellers who book us usually want the panel and outlets sorted before a buyer’s home inspector finds them mid-negotiation. If a buyer, lender or insurer asks for a written report, you’ll have one, and every fix carries its price up front.',
+      a: 'Ohio doesn’t make sellers get one. Sellers in Dry Run who book us usually want the panel and outlets sorted before a buyer’s home inspector finds them mid-negotiation. If a buyer, lender or insurer asks for a written report, you’ll have one, and every fix carries its price up front.',
     },
     {
       q: 'Who signs off permitted electrical work in Dry Run?',
@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Dry Run calls turn out to need no electrician. Outlets near water, in the garage or out on the patio usually sit behind a GFCI, and one tripped GFCI can leave a whole row of them dead; walk the house pushing every reset button. One breaker that flipped, went back on and stayed on has done its job. Check the bulb before blaming a fixture, and remember some wall switches only work a lamp outlet. A buyer’s home inspector who found no faults in a 1990s house is also good news. We’re worth booking for widespread flicker, cords doing the job of wiring, or a planned charger.',
+        body: 'Plenty of our calls in Dry Run turn out to need no electrician. Outlets near water, in the garage or out on the patio usually sit behind a GFCI, and one tripped GFCI can leave a whole row of them dead, so walk the house pushing every reset button. One breaker that flipped, went back on and stayed on has done its job. Check the bulb before blaming a fixture, and remember some wall switches only work a lamp outlet. A buyer’s home inspector who found no faults in a 1990s house is also good news. We’re worth booking for widespread flicker, cords doing the job of wiring, or a planned charger.',
       },
       {
         title: 'Inspection, Repair or Rewire in Dry Run?',
@@ -36,7 +36,7 @@ export const dryRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Dry Run Homeowners Call Us',
     whyParagraph:
-      'Almost every Dry Run home is a single-family house lived in by its owner, so our report goes to the person who pays for the fixes. Our electricians are licensed, insured, background-checked and drug-tested.',
+      'Almost every home in Dry Run is a single-family house lived in by its owner, so our report goes straight to the person who pays for the fixes. The electricians who write it are licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for an electrical inspection in Dry Run?',

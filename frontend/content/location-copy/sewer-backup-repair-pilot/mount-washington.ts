@@ -4,7 +4,7 @@ export const mountWashington: LocationServiceCopy = {
   localParagraph:
     'Cincinnati annexed Mount Washington in 1911, yet its houses are mostly postwar, about six in ten built from the 1940s through the 1970s, by Census figures. Laterals from those years run long, and every joint along them is a door for roots. Just over half the homes stand alone, while roughly a fifth are in buildings of five or more units, where one pipe carries several kitchens’ grease. The camera shows whether your lateral or the public main is plugged, and you sign off a fixed price first.',
   emergencyParagraph:
-    'A basement floor under sewage is a contamination risk, so children and pets stay upstairs. Nobody above should flush, bathe or start the dishwasher. Close the valve if the water is climbing and you can get to it dry. MSD wants a backup reported within 48 hours. East-side calls usually get a plumber that day, weekends as well.',
+    'A basement floor under sewage is a contamination risk, so children and pets stay upstairs, and nobody above should flush, bathe or start the dishwasher while it drains back down. Close the valve if the water is climbing and you can get to it dry. MSD wants a backup reported within 48 hours, so make that call too. East-side calls usually get a plumber that day, weekends as well.',
   commonIntro:
     'On the east edge of the city, these are the sewer warning signs in the postwar houses and apartment buildings of Mount Washington.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Washington',
-        body: 'Roots lead in Mount Washington because postwar laterals stretch a long way, and every joint on that stretch is an opening. Over decades such a run can settle into a sag where water pools and solids collect, and a cable through that sag only clears the symptom. In the apartment buildings, grease from many kitchens coats the shared pipe. Old clay and old iron both crack, and either can give way entirely. Sometimes the public main backs up while the lateral is clear. Since roots, sags, grease, breaks and the main each get treated differently, the camera leads.',
+        body: 'Roots lead in Mount Washington because postwar laterals stretch a long way, and every joint on that stretch is an opening. Over decades such a run can settle into a sag where water pools and solids collect, and a cable through that sag only clears the symptom. The apartment buildings add their own trouble, as grease from many kitchens coats the shared pipe. Age works on the pipe itself too: old clay and old iron both crack, and either can give way entirely. And sometimes the lateral is clear and it is the public main that backed up. Since roots, sags, grease, breaks and the main each get treated differently, the camera leads.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Washington',
-        body: 'Our plumber worms a camera in through the cleanout, and the lateral scrolls past on a screen beside you. What shows up, roots or grease or grit, picks the tool, either a cable or a water jetter, and afterward the camera goes down once more to look at pipe the clog was hiding. Failed pipe means a price on paper before any shovel bites. Pipe with healthy walls is often lined in place, and where a run slumped or split apart, new pipe goes in. The video marks where your line ends and the public sewer begins, and the permit gets pulled wherever code demands it.',
+        body: 'Our plumber worms a camera in through the cleanout, and the lateral scrolls past on a screen beside you. What shows up, roots or grease or grit, picks the tool, either a cable or a water jetter, and afterward the camera goes down once more to look at pipe the clog was hiding. If that pass shows failed pipe, you get a price on paper before any shovel bites. Pipe with healthy walls is often lined in place, and where a run slumped or split apart, new pipe goes in. The video marks where your line ends and the public sewer begins, and the permit gets pulled wherever code demands it.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Mount Washington',
@@ -46,7 +46,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do first if sewage is backing up in Mount Washington?',
-        a: 'Move the children and pets out, and stop every tap and toilet in the building, the apartments sharing the line included. Close the valve while it is still climbing if you can get there dry. Carpeting, wallboard and flooring underlayment soaked with sewage are contaminated through and through and have to come out.',
+        a: 'Move the children and pets out, and stop every tap and toilet in the building, the apartments sharing the line included, since all of it drains toward the backup. If the level is still climbing and you can reach the valve while staying dry, close it. Once the water is down, carpeting, wallboard and flooring underlayment soaked with sewage are contaminated through and through and have to come out.',
       },
       {
         q: 'How much is sewer backup repair in Mount Washington?',

@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Landlords book most of our panel work in Miamitown, since Census figures show four in five homes here are rented, mostly in buildings of five or more apartments. The median building dates from 1973, yet close to a third of homes went up before 1940. Two in three heat electrically, which leans hard on small apartment panels all winter. We test each unit’s breakers, feeders and meter socket, flag any unit where a repair will do, and the owner gets fixed prices before work starts.',
   emergencyParagraph:
-    'A burnt odor at the panel, heat through its door, buzzing, sparks, or a breaker that kicks back off all need us today. River water on a panel means keep away. Only switch circuits off when you’re dry and nothing feels hot. Fire or smoke means leave and call 911. We’re there same day on most calls, weekends too.',
+    'A burnt odor at the panel, heat through its door, buzzing, sparks, or a breaker that kicks back off all need us today. If river water has reached the panel, keep away from it, and only switch circuits off when you’re dry and nothing feels hot. Fire or smoke means leave and call 911. We’re there same day on most calls, weekends too.',
   commonIntro:
     'In apartment buildings and on the older riverside streets near Front Street, these problems show up most in Miamitown:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'What happens to a flooded panel in Miamitown?',
-      a: 'Leave it alone and reset nothing until it’s tested. The National Weather Service says that at about 30 feet on the river gauge, houses start flooding in Miamitown, east of Front Street first. A panel that sat underwater almost always gets replaced, priced once we’ve seen it.',
+      a: 'Leave it alone and reset nothing until it’s been tested. Flooding is a real risk here, since the National Weather Service says that once the river gauge reaches about 30 feet, houses start taking water in Miamitown, east of Front Street first. A panel that has sat underwater almost always gets replaced, and we price that job once we’ve seen it in person.',
     },
   ],
   overrides: {
@@ -29,20 +29,20 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Miamitown',
-        body: 'For owners with rentals in Miamitown, a new panel mostly means fewer tenant calls. Heat, range, dryer and window air units each get their own breaker inside the apartment, so one no longer drops another. A typed directory on the door lets a tenant or the maintenance person find the right handle quickly. Any fuses still in service come out. When a building sells, the buyer’s inspector lifts every cover, and current panels mean fewer line items. In the older houses, there’s room left for a heat pump later.',
+        body: 'For owners with rentals in Miamitown, a new panel mostly means fewer tenant calls. Heat, range, dryer and window air units each get their own breaker inside the apartment, so one no longer drops another, and a typed directory on the door lets a tenant or the maintenance person find the right handle quickly. Any fuses still in service come out. The payoff continues at sale time, since the buyer’s inspector lifts every cover and current panels mean fewer line items. In the older houses, there’s room left for a heat pump later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Miamitown',
-        body: 'Test results make the call. A worn breaker, a lug that’s loose or browned, or one faulty circuit gets fixed, and that panel stays in place. Fuses, a box with no room for what the unit needs, burn damage, or equipment so old nobody stocks parts means replacement. Owners get both numbers and choose. Before calling us, have someone push the tripped handle fully off and on again to see if it holds, and press reset on every GFCI receptacle in kitchens, baths and on the exterior, since one GFCI feeds others downline.',
+        body: 'Test results make the call. A worn breaker, a lug that’s loose or browned, or one faulty circuit gets fixed, and that panel stays in place. Replacement comes into it when the house still runs on fuses, the box has no room for what the unit needs, there’s burn damage, or the equipment is so old nobody stocks parts. Either way, owners get both numbers and choose. Before calling us, two quick checks are worth a minute: have someone push the tripped handle fully off and on again to see if it holds, and press reset on every GFCI receptacle in kitchens, baths and on the exterior, since one GFCI feeds others downline.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Miamitown',
-        body: 'Each new panel gets sized for what that unit or house actually pulls now, plus the owner’s plans, not for the old nameplate. Meter socket or service conductor work, when needed, widens the scope and the quote. The electric utility cuts and restores power on the day. Here in unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we file for you.',
+        body: 'Each new panel gets sized for what that unit or house actually pulls now, plus the owner’s plans, not for the old nameplate. When the meter socket or service conductors need work as well, the scope and the quote widen, and the electric utility cuts and restores power on the day. Here in unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we file for you.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Owners with several apartments under one roof in Miamitown use us because we stage the work so each unit loses power as briefly as possible. Quotes are flat, and we’ve been family owned since 1993.',
+      'Owners with several apartments under one roof in Miamitown use us because we stage the work so each unit loses power as briefly as possible. They also get flat quotes from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What do new panels cost for a building in Miamitown?',

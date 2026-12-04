@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'In Miamitown, plumbing repair is mainly apartment upkeep. One unit has a commode that never stops trickling, another has a bathtub draining at a crawl, and a third has water marks spreading across its ceiling from upstairs. Census figures say about four in five homes here are rented, and most sit inside buildings holding five or more units, some by the river and plenty from the 1980s and 1990s. This page serves owners and property managers, plus tenants, who should alert management. Owners see one fixed figure before we begin.',
+    'In Miamitown, plumbing repair is mainly apartment upkeep. One unit has a commode that never stops trickling, another has a bathtub draining at a crawl, and a third has water marks spreading across its ceiling from upstairs. Census figures say about four in five homes here are rented, and most sit inside buildings holding five or more units, some by the river and plenty from the 1980s and 1990s. We work for owners and property managers, and tenants should alert management when something goes wrong. Owners see one fixed figure before we begin.',
   emergencyParagraph:
-    'When an upper unit’s commode spills or its sink riser snaps, the tenant below often hears it first, and damage keeps growing. Close that unit’s stop or the building main. Plenty of residents here live alone, and soaked floors cause falls. National Weather Service records put the customary first freeze at October 25. Most calls get same-day service, Saturdays included.',
+    'When an upper unit’s commode spills or its sink riser snaps, the tenant below often hears it first, and the damage keeps growing until someone closes that unit’s stop or the building main. Plenty of residents here live alone, and soaked floors cause falls. Cold adds its own risk, since National Weather Service records put the customary first freeze at October 25. Most calls get same-day service, Saturdays included.',
   commonIntro:
     'Across Miamitown, building owners and the tenants who rent from them usually flag one of these:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const miamitown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers show owners which fixture quit and why before starting any work. Every fixed figure is approved beforehand, and in Miamitown, nearly all unit repairs wrap up during one visit today.',
+      'Our licensed plumbers show owners which fixture quit and why before starting any work. Every fixed figure is approved beforehand, and in Miamitown, nearly all unit repairs wrap up during that one visit.',
     sharedFaqs: [
       {
         q: 'Which apartment plumbing problems do your plumbers handle in Miamitown?',
-        a: 'Trickling or rocking commodes, dripping faucets, tub and shower valves, sluggish drains, sagging or surging pressure, ceiling leaks from above, and laundry or dishwasher connections. A failed sewer lateral or burst riser falls under other services, and our plumber tells the owner plainly.',
+        a: 'Our plumbers handle trickling or rocking commodes, dripping faucets, tub and shower valves, sluggish drains, sagging or surging pressure, ceiling leaks from above, and laundry or dishwasher connections. A failed sewer lateral or a burst riser falls under other services, and if that’s what we find, our plumber tells the owner plainly.',
       },
       {
         q: 'How do building owners learn what a unit repair costs in Miamitown?',

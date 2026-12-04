@@ -40,7 +40,7 @@ export const westwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before we quote, a licensed electrician measures the airflow and finds where the duct exits. If a repair keeps your fan going, that’s what we propose. A new fan gets code-compliant wiring and venting at a figure fixed in advance.',
+      'Before we quote, a licensed electrician measures the airflow and finds where the duct exits, since those two checks show whether your fan can be saved. If a repair keeps it going, that’s what we propose, and when a new fan is needed it gets code-compliant wiring and venting at a figure fixed in advance.',
     sharedFaqs: [
       {
         q: 'How much does a bathroom fan repair cost in Westwood?',

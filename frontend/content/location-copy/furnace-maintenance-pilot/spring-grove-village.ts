@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Gas furnaces in old basements are most of what we tune in Spring Grove Village. Census figures date 53.5% of homes to before 1940 and show 64.4% heating with gas, and nothing new has gone up since 2010. Many furnaces are the second or third in the house, venting through the original chimney, so the flue and heat exchanger get the most time. Two-family houses usually mean two furnaces on one visit. You hear the price first, and if the furnace is fine, we tell you.',
+    'Gas furnaces in old basements are most of what we tune in Spring Grove Village. Census figures date 53.5% of homes to before 1940 and show 64.4% heating with gas, and nothing new has gone up since 2010. Because the houses are that old, many furnaces are the second or third in the house and vent through the original chimney, so the flue and heat exchanger get the most time on each tune-up. Two-family houses usually mean two furnaces, and we tune both on one visit. You hear the price first, and if the furnace is fine, we tell you.',
   commonIntro:
     'In Spring Grove Village, owners of older houses usually call for a tune-up after one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Spring Grove Village',
-        body: 'Houses this old give the most trouble at the flue and the heat exchanger, so we begin there. The flue pipe is traced from the furnace to the chimney thimble, looking for rust-through, open joints and soot, and the heat exchanger is examined for cracks with the burners running. After that, the routine. Filter out, a new one in if needed. Blower wheel brushed clean, motor checked. Flame rod polished, igniter and burner flame watched, high-limit and pressure switches tested, wiring and the thermostat confirmed. The furnace then heats the house from start to blower-off. You approve any repair price before we touch it.',
+        body: 'Houses this old give the most trouble at the flue and the heat exchanger, so we begin there. The flue pipe is traced from the furnace to the chimney thimble, looking for rust-through, open joints and soot, and the heat exchanger is examined for cracks with the burners running. Once those are cleared, we move on to the standard tune-up. The filter comes out, and a new one goes in if needed. The blower wheel is brushed clean and the motor checked. The flame rod is polished, the igniter and burner flame watched, the high-limit and pressure switches tested, and the wiring and thermostat confirmed. The furnace then heats the house from start to blower-off. You approve any repair price before we touch it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth paying for: a furnace whose last service nobody can date, a house that just changed owners, a burnt-dust odor that’s still around after the heat has run a week, a new rattle or whine, or a furnace that now shuts off before the rooms are warm. Not worth paying for: a furnace tuned up within the year that behaves, one that has stopped producing heat (that’s Furnace Repair), or one already found with a cracked heat exchanger, where the money should go toward the next furnace. A boiler or heat pump needs its own service. A grey filter you can swap yourself.',
+        body: 'A tune-up is worth paying for when nobody can date the furnace’s last service, when the house just changed owners, when a burnt-dust odor is still around after the heat has run a week, when a new rattle or whine appears, or when the furnace now shuts off before the rooms are warm. It isn’t worth the money for a furnace tuned up within the year that behaves, or for one that has stopped producing heat, which is a Furnace Repair call. A furnace already found with a cracked heat exchanger is the same, since that money should go toward the next furnace. A boiler or heat pump needs its own service, and a gray filter is something you can swap yourself.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Spring Grove Village',
-        body: 'Gas is the main fuel in Spring Grove Village. On those furnaces we inspect the burners and igniter, clean the flame rod, check the gas fitting at the valve for leaks, study the heat exchanger and confirm the flue is drafting. Electricity covers a smaller share of homes, and that number counts heat pumps and baseboard heaters, not just furnaces. Electric furnaces get the elements and sequencers metered, the wiring checked and the airflow measured.',
+        body: 'Gas is the main fuel in Spring Grove Village, so most visits follow the gas routine: we inspect the burners and igniter, clean the flame rod, check the gas fitting at the valve for leaks, study the heat exchanger and confirm the flue is drafting. Electricity covers a smaller share of homes, and that number counts heat pumps and baseboard heaters, not just furnaces. Where we do find an electric furnace, the elements and sequencers get metered, the wiring checked and the airflow measured.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'What furnace care can I safely do myself?',
-        a: 'More than people think, within limits. A filter you can’t see light through gets replaced. Registers and the return grille stay uncovered. Thermostat batteries get changed before they die. Paint cans and boxes stay a few feet from the furnace. The burner compartment stays closed and the gas valve untouched; that part is ours.',
+        a: 'More than people think, within limits. Replace a filter you can’t see light through, keep the registers and return grille uncovered, and change the thermostat batteries before they die. Paint cans and boxes should stay a few feet from the furnace. The burner compartment stays closed and the gas valve untouched, because that part is ours.',
       },
     ],
   },

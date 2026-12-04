@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'Close to nine in ten homes in the West End are rented, Census figures show, so panel work here is usually an owner’s or manager’s call. The housing runs from Italianate rowhouses built before 1940, where a fuse box or small original panel can still turn up, to 1960s and 1970s apartment buildings whose unit panels may be too small for today’s appliances. We check the panel, its breakers, the wiring to them and the meter base, say when a repair is enough, and price it before anything comes out.',
   emergencyParagraph:
-    'If a tenant reports a burning smell, sparks, a scorched or hot cover, or a breaker that won’t stay on, treat it as urgent. Leave a leak-soaked panel alone. A breaker can be switched off if nothing you’d touch is hot or wet. With smoke, everyone gets out and calls 911. Expect a same-day visit on most calls, weekends included.',
+    'If a tenant reports a burning smell, sparks, a scorched or hot cover, or a breaker that won’t stay on, treat it as urgent. A panel soaked by a leak should be left alone, but otherwise a breaker can be switched off as long as nothing you’d touch is hot or wet. With smoke, everyone gets out and calls 911. Expect a same-day visit on most calls, weekends included.',
   commonIntro:
     'In the rowhouses and apartment buildings of the West End, these are the panel problems owners hear about most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in the West End',
-        body: 'In the West End, a new panel lets a rowhouse or an apartment run an electric range, air conditioning, laundry and electric heat without the breakers tripping every time two of them overlap. In the pre-1940 houses, it means breakers instead of fuses and circuits for rooms that never had enough outlets on them. Labeled circuits spare a maintenance call when a tenant needs to reset one. Owners also hear fewer repeat complaints from the same unit. When a building sells, the buyer’s inspector looks at every panel, and current ones don’t end up on the repair list.',
+        body: 'In the West End, a new panel lets a rowhouse or an apartment run an electric range, air conditioning, laundry and electric heat without the breakers tripping every time two of them overlap. In the pre-1940 houses, it also means breakers instead of fuses and circuits for rooms that never had enough outlets on them. For owners, the gains carry on well past install day. Labeled circuits spare a maintenance call when a tenant needs to reset one, and the same unit generates fewer repeat complaints. When a building sells, the buyer’s inspector looks at every panel, and current ones don’t end up on the repair list.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in the West End',
@@ -37,7 +37,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in the West End',
-        body: 'We size each panel for the unit’s load today and what the owner plans, like a heat pump or an in-unit washer and dryer, rather than copying what was there. Older buildings sometimes need a new meter base or service to get more capacity, which changes the scope. Duke Energy Ohio cuts and restores power for the swap. Inspection Bureau, Inc. reviews the electrical permit for the city and inspects the work; we pull the permit.',
+        body: 'We size each panel for the unit’s load today and what the owner plans, like a heat pump or an in-unit washer and dryer, rather than copying what was there. In older buildings, more capacity sometimes calls for a new meter base or service as well, which changes the scope. For the swap itself, Duke Energy Ohio cuts and restores power. Inspection Bureau, Inc. reviews the electrical permit for the city and inspects the work, and we pull that permit.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in the West End Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a new electrical panel cost in the West End?',
-        a: 'Each panel gets a flat rate after we’ve looked at it. What sets the number is the panel, the capacity the unit or building should have, a meter base change if one is needed, and the permit. Several units in one building each get their own line. The owner approves before we start.',
+        a: 'Each panel gets a flat rate after we’ve looked at it. The number is set by the panel itself, the capacity the unit or building should have, a meter base change if one is needed, and the permit. In a building with several units, each unit gets its own line on the quote so the owner can see what every one costs, and the owner approves before we start.',
       },
       {
         q: 'Which signs mean a panel in the West End should be replaced?',

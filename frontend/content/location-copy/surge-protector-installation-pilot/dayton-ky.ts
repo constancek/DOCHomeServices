@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'There are two housing stories in Dayton. By Census figures, close to half the homes went up in 1939 or earlier, and a breaker box in one of those has often been filled until there’s no slot left, so looking inside decides where a protector can go. Almost a fifth arrived after 2000, loaded with central air, smart gadgets and appliances run by boards. Around four homes in ten are rentals. You hear from us if strips will do, and the price is settled first.',
+    'There are two housing stories in Dayton. By Census figures, close to half the homes went up in 1939 or earlier, and a breaker box in one of those has often been filled until there’s no slot left, so looking inside decides where a protector can go. Almost a fifth arrived after 2000, loaded with central air, smart gadgets and appliances run by boards, the electronics a surge can damage. Around four homes in ten are rentals, so the owner usually makes the call. Whichever kind of house you have, you hear from us if strips will do, and the price is settled first.',
   commonIntro:
     'From prewar houses near Sixth Avenue to apartments built since 2000 in Dayton, these signs come up most before an owner calls about surge protection.',
   localFaqs: [
@@ -35,16 +35,16 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Dayton',
-        body: 'A protector needs room in the breaker box and the right spot there. Where an old box is out of space or wearing out, that repair gets its own price (see Electrical Panel Replacement), and you choose. The work meets local code and the maker’s directions. Dayton’s local historic district along Sixth Avenue reviews only exterior changes, and a protector in an indoor panel is interior work. We pull the permit and schedule the inspection.',
+        body: 'A protector needs room in the breaker box and the right spot there. Where an old box is out of space or wearing out, that repair gets its own price (see Electrical Panel Replacement), and you choose whether to go ahead. The work meets local code and the maker’s directions. A house in Dayton’s local historic district along Sixth Avenue is no exception, since the district reviews only exterior changes and a protector in an indoor panel is interior work. We pull the permit and schedule the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Surge Protection',
     whyParagraph:
-      'Before we quote, a licensed electrician looks inside your breaker box, then tells you in plain words which surges a panel unit stops and which it can’t. It goes in to code, at a price you approved beforehand.',
+      'Before we quote, a licensed electrician looks inside your breaker box, then explains in plain words which surges a panel unit stops and which it can’t, so you know what you’re paying for. The install goes in to code at the price you approved beforehand.',
     sharedFaqs: [
       {
         q: 'What does a whole-home surge protector cost in Dayton?',
-        a: 'One flat figure, quoted once we’ve opened the panel. How the box is arranged, where the protector has to sit and any work to free up space are what move it. You approve that number before anything happens, and qualifying homeowners can finance it.',
+        a: 'You get one flat figure, quoted once we’ve opened the panel, since how the box is arranged, where the protector has to sit and any work to free up space are what move it. You approve that number before anything happens, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can a single protector at the panel stop every surge in Dayton?',

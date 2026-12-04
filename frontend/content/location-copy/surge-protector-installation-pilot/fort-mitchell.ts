@@ -35,7 +35,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Fort Mitchell',
-        body: 'An older box has to have an empty slot and a spot near the incoming service before a surge unit can go in. When it’s packed or failing, Electrical Panel Replacement may need to come first, but that’s entirely your call. The install is done to code, the way the maker’s instructions lay out. We take care of any permit the job requires and set up the inspection.',
+        body: 'Before a surge unit goes into an older breaker box, we need to find an open slot and room close to where the service enters. A box that is full or wearing out may call for Electrical Panel Replacement first, and whether to do that is up to you alone. We wire the unit to code and follow the manufacturer’s instructions, and we handle whatever permit the work needs and book the inspection ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Will a surge unit in the breaker box save every electronic thing we own?',
-        a: 'Not every one. It’s built for jolts arriving through the meter, like grid switching or a strike close by, which tend to wreck several things together. It does less for a spike from a motor starting in the house, and nothing for a surge riding the cable line. Strips behind the TV and computer fill in.',
+        a: 'Not every one. The panel unit is designed to stop surges that come in through the meter, such as grid switching or nearby lightning, the kind that tends to take out several devices at once. A motor kicking on inside the house gets less of its attention, and a surge traveling the cable line gets none, so strips behind the TV and computer cover those gaps.',
       },
       {
         q: 'Why should an electrician handle a surge unit at the breaker box?',

@@ -10,7 +10,7 @@ export const southFairmount: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Did the Lick Run Greenway fix the private sewer lines in South Fairmount?',
-      a: 'No. MSD built the greenway to cut sewage overflowing into Mill Creek, so it changed the public system rather than anything on your lot. The lateral leaving your house still belongs to the property and keeps ageing. Our footage shows whether a break sits on your side of the property line or the public side.',
+      a: 'No. MSD built the greenway to cut sewage overflowing into Mill Creek, so it changed the public system rather than anything on your lot. The lateral leaving your house still belongs to the property and keeps aging. Our footage shows whether a break sits on your side of the property line or the public side.',
     },
     {
       q: 'As a renter in South Fairmount, how do I get a broken sewer line fixed?',
@@ -37,7 +37,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in South Fairmount',
-        body: 'Houses this old earn a camera look every couple of years, as does any purchase here or a backup that comes back. Cast iron usually manages 50 to 75 years and clay 50 to 60 years, and an untouched lateral in South Fairmount is past both. Scheduled cleanouts strip grease and soap film out of the bore before they choke an aging pipe.',
+        body: 'Houses this old earn a camera look every couple of years, as does any purchase here or a backup that comes back. Cast iron usually manages 50 to 75 years and clay 50 to 60 years, and an untouched lateral in South Fairmount is past both, which is why those regular looks make sense. Scheduled cleanouts strip grease and soap film out of the bore before they choke an aging pipe.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in South Fairmount Choose Us for Sewer Repair',

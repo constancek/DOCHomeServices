@@ -4,7 +4,7 @@ export const riverside: LocationServiceCopy = {
   localParagraph:
     'Houses and apartment blocks share a narrow strip along River Road, and which one you live in decides the job. Roughly a quarter of homes were standing by 1939, per Census figures, so any cooling was fitted afterwards through tight chases, and some still rely on window units. About half were built from 1970 to 1999 and came with ductwork. Renters outnumber owners six to four, which puts the replacement decision with the landlord. Expect a fixed quote, plus a word from us if a repair would do.',
   emergencyParagraph:
-    'A frail neighbor, an infant or someone with a lung condition shouldn’t be stuck without cooling in a heat wave. The National Weather Service counts about 21 days a year at 90F or above. Should water drip from a ceiling below the air handler, switch it off. With a matching unit in stock, most swaps happen that day, weekends included.',
+    'A frail neighbor, an infant or someone with a lung condition shouldn’t be stuck without cooling in a heat wave, and the National Weather Service counts about 21 days a year at 90F or above. If water drips from a ceiling below the air handler, switch the system off. With a matching unit in stock, most swaps happen that day, weekends included.',
   commonIntro:
     'Old riverfront houses and 1970s apartment blocks give out in their own ways. Here is what we tend to find before a replacement.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Riverside, and When a Repair Will Do',
-        body: 'Go by the unit, not by when the building went up. If a fairly recent system stopped because one part failed, perhaps a swollen capacitor, a burnt contactor or a fitting that weeps oil, it gets that part and nothing more. A new system becomes the sensible spend when the compressor is dead, the coil leaks refrigerant, the condenser needs a visit every July, or nobody makes its parts now. Upstairs rooms that stay hot after each fix say the same. Spring replacements spare owners a midsummer breakdown. Both a repair price and a replacement price go on the quote.',
+        body: 'Go by the unit, not by when the building went up. If a fairly recent system stopped because one part failed, perhaps a swollen capacitor, a burnt contactor or a fitting that weeps oil, it gets that part and nothing more. A new system becomes the sensible spend when the compressor is dead, the coil leaks refrigerant, the condenser needs a visit every July, or nobody makes its parts now, and upstairs rooms that stay hot after each fix point the same way. Owners who replace in spring spare themselves a midsummer breakdown. Whichever way it leans, both a repair price and a replacement price go on the quote.',
       },
       {
         title: 'Choosing the Right New AC in Riverside',
@@ -37,7 +37,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Riverside',
-        body: 'A heat wave is the wrong week to be told to save up. Financing is available, approval gets you a credit decision immediately, and early payoff carries no penalty. We agree the flat-rate price with you before anything is taken out. Owners with several apartments along River Road can finance their replacements together and plan the spending, instead of reacting to one dead unit at a time.',
+        body: 'A heat wave is the wrong week to be told to save up, so financing is available, approval gets you a credit decision immediately, and early payoff carries no penalty. We agree the flat-rate price with you before anything is taken out, which means you know exactly what you are financing. Owners with several apartments along River Road can finance their replacements together and plan the spending, instead of reacting to one dead unit at a time.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a new air conditioner run in Riverside?',
-        a: 'We see the place first, then quote one fixed figure. It moves with the cooling the home needs, the system you pick, the ductwork, any electrical upgrade and how tricky the indoor and outdoor units are to get to. Equipping a house that has no ducts costs more than swapping a unit. Financing is available.',
+        a: 'We see the place first, then quote one fixed figure. It moves with the cooling the home needs, the system you pick, the ductwork, any electrical upgrade and how tricky the indoor and outdoor units are to get to. Equipping a house that has no ducts costs more than swapping a unit, and for either job, financing is available.',
       },
       {
         q: 'Should the AC in my apartment in Riverside be repaired or replaced?',
@@ -54,7 +54,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'Can you replace an air conditioner the same day in Riverside?',
-        a: 'Usually. With the matching unit on our shelves, most calls get their new AC that day, and the work takes a single day. New ductwork takes longer. If we must order the unit, you’ll get a delivery date and a plan for getting through the heat in the meantime.',
+        a: 'Usually. When the matching unit is on our shelves, most calls get their new AC that day, since the swap itself takes a single day. New ductwork adds time, because the runs have to be built and fitted before the unit goes in. If we must order the unit, you’ll get a delivery date and a plan for getting through the heat in Riverside until it arrives.',
       },
     ],
   },

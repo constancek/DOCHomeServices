@@ -27,7 +27,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Westwood',
-        body: 'For an apartment owner, a repipe trades an endless trickle of leak tickets for one scheduled project. Aging lines in a mid-century building give out flat by flat, and every failure brings a repair bill, a stained ceiling below and a tenant waiting for an answer. New supply pipe stops that. Upper floors get even force again and the water loses the brown cast that old steel gives it. We fit PEX or copper sized to the building and made for decades of service. That supports rents, and for owner-occupied houses here it supports resale.',
+        body: 'For an apartment owner, a repipe trades an endless trickle of leak tickets for one scheduled project. Aging lines in a mid-century building give out flat by flat, and every failure brings a repair bill, a stained ceiling below and a tenant waiting for an answer. New supply pipe stops that. Upper floors get even force again and the water loses the brown cast that old steel gives it. We fit PEX or copper sized to the building and made for decades of service, and a building with steady pressure and clear water is easier to keep rented. For owner-occupied houses here, the same new pipe supports resale.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Westwood',
@@ -35,12 +35,12 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Westwood',
-        body: 'Residents stay in their homes. We work through one flat or one area at a time, keep water running most of the day and shut it off only while a new section is joined, with notice passed through the owner. A house takes a few days to a week depending on home size, and a building is done in phases. Crews keep to the plan, send progress notes and leave hallways swept. We pull the permit where code requires one.',
+        body: 'Residents stay in their homes while we work. We go through one flat or one area at a time, keep water running most of the day and shut it off only while a new section is joined, with notice passed through the owner. A house takes a few days to a week depending on home size, and a building is done in phases. Through each phase, crews keep to the plan, send progress notes and leave hallways swept, and we pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Apartment Owners and Homeowners in Westwood Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers walk every riser and reachable branch before pricing, route new lines to suit each building, install PEX or copper sized to the load, pressure-test the work and keep occupied units neat. Owners approve first.',
+      'Licensed plumbers walk every riser and reachable branch before pricing, then route new lines to suit each building, install PEX or copper sized to the load, pressure-test the work and keep occupied units neat. Owners approve the price before any of it begins.',
     sharedFaqs: [
       {
         q: 'What should an owner watch for before repiping a building in Westwood?',
@@ -52,7 +52,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'What determines the price of repiping in Westwood?',
-        a: 'The size of the house or building, how many units and fixtures it has, and PEX versus copper. We don’t price over the phone. Once we have walked the building, the owner receives an itemized figure to approve, and financing can help spread it out.',
+        a: 'It comes down to the size of the house or building, how many units and fixtures it has, and PEX versus copper, which is why we don’t price over the phone. Once we have walked the building, the owner receives an itemized figure to approve, and financing can help spread it out.',
       },
     ],
   },

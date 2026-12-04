@@ -27,20 +27,20 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Madeira',
-        body: 'Bedrooms in Madeira’s postwar houses are compact with ordinary ceilings, so a smaller fan mounted snug to the drywall works well there. Living rooms knocked through to the dining room want a broader blade sweep to reach both ends. The newer great rooms with higher ceilings take a down rod. A covered patio needs an outdoor-rated fan. In a den lit by one center fixture, choose a fan carrying a light kit so the room doesn’t go dark. A sunroom on the back of the house is where a higher airflow rating earns its keep.',
+        body: 'Bedrooms in Madeira’s postwar houses are compact with ordinary ceilings, so a smaller fan mounted snug to the drywall works well there. Living rooms knocked through to the dining room want a broader blade sweep to reach both ends, and the newer great rooms with higher ceilings take a down rod. In a den lit by one center fixture, choose a fan carrying a light kit so the room doesn’t go dark. Beyond the main rooms, a covered patio needs an outdoor-rated fan, and a sunroom on the back of the house is where a higher airflow rating earns its keep.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Madeira',
-        body: 'Owners in Madeira can sort a fair bit alone. Snug each blade screw plus the bracket under the canopy, then work the clip-on weights from that little balancing packet along each blade. Fresh batteries revive most silent remotes. Make sure the pull chain hasn’t clicked to off and the wall toggle is up, and slide the direction switch once the leaves turn. Bring us in for a dome-light box that was never built for a fan, fresh wiring or an added wall switch, a tall great room, or a fan that hums, smells hot or dims the lights. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Owners in Madeira can sort a fair bit alone. For a wobble, snug each blade screw plus the bracket under the canopy, then work the clip-on weights from the little balancing packet along each blade. Fresh batteries revive most silent remotes. If the fan won’t start, make sure the pull chain hasn’t clicked to off and the wall toggle is up, and once the leaves turn, slide the direction switch. Bring us in for a dome-light box that was never built for a fan, fresh wiring or an added wall switch, a tall great room, or a fan that hums, smells hot or dims the lights. We also do Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Madeira',
-        body: 'Gas furnaces heat nearly every house in Madeira, and the warm air it sends up gathers near the ceiling. Reverse the fan and set it to its lowest speed. It pushes that heat gently back down the walls, the room feels more even from floor to ceiling, and the furnace doesn’t cycle as often. Upstairs bedrooms in two-story houses notice it too. A properly anchored fan is fine running either way.',
+        body: 'Gas furnaces heat nearly every house in Madeira, and the warm air they send up gathers near the ceiling. Reverse the fan and set it to its lowest speed, and it pushes that heat gently back down the walls, so the room feels more even from floor to ceiling and the furnace doesn’t cycle as often. Upstairs bedrooms in two-story houses notice it too. A properly anchored fan is fine running either way, so flipping the direction each season does it no harm.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electrician checks the box and the circuit before unboxing your fan. If balancing weights solve it, you hear that from us. If not, we anchor, wire and balance it to code at a price settled first.',
+      'Before unboxing your fan, our licensed electrician checks the box and the circuit. If balancing weights solve the wobble, you hear that from us. If the problem runs deeper, we anchor, wire and balance the fan to code at a price settled first.',
     sharedFaqs: [
       {
         q: 'What sets the cost of a ceiling fan installation in Madeira?',

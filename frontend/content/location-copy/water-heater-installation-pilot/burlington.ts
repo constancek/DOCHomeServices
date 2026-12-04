@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Most water heater replacements in Burlington are in houses built since the 1980s. Census figures put the median home at 1998, so the old tank is usually in a garage or basement with modern venting, and the new one drops into the same place. 26.6% of homes are rented, many in apartment buildings where each unit has its own closet heater. The few older buildings in the historic district on the old town grid can take more work. If a part will fix it, we fix it.',
+    'Most water heater replacements in Burlington are in houses built since the 1980s. Census figures put the median home at 1998, so the old tank is usually in a garage or basement with modern venting, and the new one drops into the same place. Renters occupy 26.6% of homes, many in apartment buildings where each unit has its own closet heater. The few older buildings in the historic district on the old town grid can take more work. Whatever the building, if a part will fix the heater, we fix it.',
   emergencyParagraph:
-    'Leaks first: shut the cold line at the tank top, then the gas or breaker. Gas smell: leave, no switches, no relighting, and ring the gas company from the street. Carbon monoxide alarm: everyone outdoors. A baby, an older parent or someone ill needs hot water back, so most tanks get replaced same day, weekends included.',
+    'If the tank is leaking, shut the cold line at the tank top first, then the gas or the breaker. If you smell gas, leave the house without touching any switches or trying to relight anything, and ring the gas company from the street. If a carbon monoxide alarm sounds, everyone goes outdoors. A baby, an older parent or someone ill needs hot water back, so most tanks get replaced same day, weekends included.',
   commonIntro:
     'In houses and apartments in Burlington, these signs come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Burlington',
-        body: 'Hot water comes back faster with a new tank, so a full house doesn’t wait between showers. The temperature holds steady rather than drifting up and down. Every install includes new shutoff and relief valves and fresh supply lines, and gas units get their venting looked at and redone if needed. With new fittings the leak risk drops, which matters in an upstairs apartment closet or next to a finished basement. And the size fits the people living there today, not the first owners of a house from the late 1990s.',
+        body: 'A new tank brings hot water back faster, so a full house doesn’t wait between showers, and it holds the temperature steady rather than drifting up and down. Every install includes new shutoff and relief valves and fresh supply lines, and gas units get their venting looked at and redone if needed. Those new fittings lower the leak risk, which matters in an upstairs apartment closet or next to a finished basement. The tank is also sized for the people living there today, not the first owners of a house from the late 1990s.',
       },
       {
         title: 'Choosing the Right New Water Heater in Burlington',
@@ -37,16 +37,16 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Burlington',
-        body: 'A landlord with four tired tanks and one dead one can replace them in a single visit and spread the cost. Homeowners can too. Financing comes with an instant credit decision, and you can pay it down early without a penalty. We settle the flat-rate price with you first, so work starts on a figure you’ve already accepted, today rather than after saving up.',
+        body: 'A landlord with four tired tanks and one dead one can replace them in a single visit and spread the cost, and a homeowner with one failed heater can do the same. Financing comes with an instant credit decision, and you can pay it down early without a penalty. We settle the flat-rate price with you first, so work starts today on a figure you’ve already accepted, rather than after saving up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Choose Us for Water Heater Installation',
     whyParagraph:
-      'From subdivision garages to third-floor apartment closets, we install heaters all over Burlington. Licensed, insured, background-checked technicians, one flat price agreed up front, and if the job isn’t right, we make it right or you don’t pay.',
+      'From subdivision garages to third-floor apartment closets, we install heaters all over Burlington. The technicians are licensed, insured and background-checked, you agree one flat price up front, and if the job isn’t right, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price water heater installation in Burlington?',
-        a: 'Price follows the job: which tank you’re getting, whether it burns gas or runs on electric, what the vent needs and how tight the space is. A third-floor closet in an apartment building takes extra hands. You approve the single flat figure first. There’s no weekend premium.',
+        a: 'Price follows the job: which tank you’re getting, whether it burns gas or runs on electric, what the vent needs and how tight the space is. A third-floor closet in an apartment building takes extra hands, and the figure reflects that. You approve the single flat figure first, and there’s no weekend premium on it.',
       },
       {
         q: 'When does a water heater in Burlington need replacing instead of repair?',

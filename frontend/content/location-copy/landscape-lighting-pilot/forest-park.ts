@@ -27,15 +27,15 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Forest Park',
-        body: 'Short path lamps and small step fixtures handle the walk and the stoop. Ground spots suit the tall backyard trees, and a narrow beam can pick out the front brick without washing the whole street. Flush well lamps sit inside a bed, out of reach of a mower deck. Every fixture we fit is LED, so the far lamp by the back fence matches the one by the patio door. For control, pick a photocell, a timer, motion by the side door, an app on your phone or dimming by zone. When the whole yard goes black, try the timer, the GFCI outlet and the breaker.',
+        body: 'Short path lamps and small step fixtures handle the walk and the stoop, ground spots suit the tall backyard trees, and a narrow beam can pick out the front brick without washing the whole street. In the planting beds, flush well lamps sit out of reach of a mower deck. Every fixture we fit is LED, so the far lamp by the back fence matches the one by the patio door. You choose how it switches, whether by photocell, timer, motion by the side door, an app on your phone or dimming by zone. If the whole yard ever goes black at once, check the timer, the GFCI outlet and the breaker before anything else.',
       },
       {
         title: 'Landscape Lighting Design in Forest Park',
-        body: 'Lots built in the late fifties and sixties have a simple shape, which makes them easy to light well. We layer it, a soft upward glow on the trees and the house face, low light at shoe height from drive to door, and a gentle graze on a brick planter or stone border under a picture window. Some owners want it quiet and warm. Others want the side yard and back door brighter for security. In both cases nothing should glare. We plan it with you, hide the cable in the beds and aim every lamp once it is dark.',
+        body: 'Lots built in the late fifties and sixties have a simple shape, which makes them easy to light well. We layer it, a soft upward glow on the trees and the house face, low light at shoe height from drive to door, and a gentle graze on a brick planter or stone border under a picture window. Some owners want it quiet and warm, while others want the side yard and back door brighter for security, and in both cases nothing should glare. We plan it with you, hide the cable in the beds and aim every lamp once it is dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Forest Park',
-        body: 'You see the price for the whole plan before any work. Most setups step power down through a 12-volt transformer on a GFCI outlet, hung where drifting snow never reaches it. Lamps on household current or a new circuit are licensed work, with electrical permits handled by Inspection Bureau, Inc. (IBI) here, and we arrange that where required. Joints are sealed and the cable is rated for burial.',
+        body: 'Most setups step power down through a 12-volt transformer on a GFCI outlet, hung where drifting snow never reaches it, with every joint sealed and the cable rated for burial. Lamps on household current or a new circuit are licensed work, with electrical permits handled by Inspection Bureau, Inc. (IBI) here, and we arrange that where required. Either way, you see the price for the whole plan before any work.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Landscape Lighting',

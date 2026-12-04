@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Nearly three households in four rent their homes in Lincoln Heights, by Census counts, so this page speaks to property owners and managers first, and to tenants, whose job is to tell the owner or manager about a leak. A third of homes are in buildings of five or more units, and the median home was built in 1973. Hard daily use wears toilet flappers, faucet washers and sink traps quickly. We find the worn part and agree a firm price with the owner before any work.',
+    'Nearly three households in four rent their homes in Lincoln Heights, by Census counts, so this page speaks to property owners and managers first, and to tenants, whose job is to tell the owner or manager about a leak. A third of homes are in buildings of five or more units, and the median home was built in 1973. In rentals of that size and age, hard daily use wears toilet flappers, faucet washers and sink traps quickly. We find the worn part and agree a firm price with the owner before any work.',
   emergencyParagraph:
-    'When an upstairs toilet overflows or a supply line snaps, water rains through the ceiling of the apartment below, worsening hourly. Tenants can close the small valve behind the toilet or under the sink and then ring the manager. Keep grandparents away from slick floors. Hard freezes can split exterior-wall pipes. Same-day repair is typical, weekends included.',
+    'When an upstairs toilet overflows or a supply line snaps, water rains through the ceiling of the apartment below, worsening hourly. Tenants can close the small valve behind the toilet or under the sink and then ring the manager, keeping grandparents away from slick floors in the meantime. In winter, hard freezes can split exterior-wall pipes too. Same-day repair is typical, weekends included.',
   commonIntro:
     'Across the apartment buildings and houses of Lincoln Heights, these warning signs bring most calls:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Lincoln Heights',
-        body: 'Stacked units mean a leak in Lincoln Heights often surfaces one floor down, as a yellow ring on a tenant’s ceiling. Tenants rarely see it start. Dried-out wax rings, loose tub drains and supply joints behind drywall cause most of them. Unnoticed, a drip can waste tens of thousands of gallons and swell the owner’s water bill for months. We trace the source before cutting, running each fixture overhead and reading moisture, then fix it and patch only our access hole. Moving quickly keeps mold out of the cavity.',
+        body: 'Stacked units mean a leak in Lincoln Heights often surfaces one floor down, as a yellow ring on a tenant’s ceiling, and tenants rarely see it start. Dried-out wax rings, loose tub drains and supply joints behind drywall cause most of them. Left unnoticed, a drip can waste tens of thousands of gallons and swell the owner’s water bill for months. We trace the source before cutting, running each fixture overhead and reading moisture, then fix it and patch only our access hole, and moving quickly keeps mold out of the cavity.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Lincoln Heights',
-        body: 'A bathroom faucet barely dribbles while the kitchen runs strong, and that one usually has grit packed in its aerator, which a rinse sorts out. Every faucet in the apartment dribbling is different and points at a valve or the feed. Likewise, a kitchen sink stopping up week after week has a gummed trap or trouble farther down. We diagnose which, even out pressure and set up preventive rounds for owners, so tenants turn over without plumbing calls.',
+        body: 'A bathroom faucet barely dribbles while the kitchen runs strong, and that one usually has grit packed in its aerator, which a rinse sorts out. Every faucet in the apartment dribbling is different and points at a valve or the feed. A kitchen sink stopping up week after week splits the same way, with either a gummed trap or trouble farther down. We diagnose which it is, even out the pressure and set up preventive rounds for owners, so tenants turn over without plumbing calls.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lincoln Heights Choose Us for Plumbing Repair',

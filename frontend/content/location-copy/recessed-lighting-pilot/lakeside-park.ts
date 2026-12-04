@@ -27,15 +27,15 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Lakeside Park',
-        body: 'Basements and mid-century kitchens here share the same flaw, one light in the middle and dim edges everywhere else. If an existing light misbehaves, put in another bulb, check the switch and breaker, and make sure the dimmer is LED-friendly. A new layout follows the counters, the sofa, the bar or the play corner, and the stairs down. Too much space between cans leaves pockets of dark; too little turns the room harsh. We look at the room and ceiling, plan placement, pick housings, wire, install and test, then recommend the fixture count that balances it.',
+        body: 'Basements and mid-century kitchens here share the same flaw, one light in the middle and dim edges everywhere else. A new layout fixes that by following the counters, the sofa, the bar or the play corner, and the stairs down. Spacing matters here, because too much space between cans leaves pockets of dark, and too little turns the room harsh. We look at the room and ceiling, plan placement, pick housings, wire, install and test, then recommend the fixture count that balances it. If an existing light simply misbehaves, put in another bulb, check the switch and breaker, and make sure the dimmer is LED-friendly before planning anything new.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Lakeside Park',
-        body: 'Under an attic in Lakeside Park, every housing in contact with insulation must be IC-rated. A fire-rated ceiling, such as the one between an attached garage and a bedroom above, needs a plan before anyone opens it. New lights generally get a dedicated circuit, or at least a check of the existing load, and in a basement we handle that while the framing is bare. Existing cable in the ceiling stays protected throughout. A finished ceiling takes small, tidy openings and some patching, all included in the quote. We pull the permit where one is needed.',
+        body: 'Under an attic in Lakeside Park, every housing in contact with insulation must be IC-rated, and a fire-rated ceiling, such as the one between an attached garage and a bedroom above, needs a plan before anyone opens it. New lights generally get a dedicated circuit, or at least a check of the existing load, and in a basement we handle that while the framing is bare. Existing cable in the ceiling stays protected throughout. A finished ceiling takes small, tidy openings and some patching, all of it included in the quote, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Lakeside Park',
-        body: 'LED cans make the most sense in a finished basement, where a low ceiling leaves no room for anything hanging. Upstairs, they light the counters evenly from end to end. A bath gets a damp-listed trim. The hallway loses its dated center fixture. LEDs go years without a change and draw less power than the bulbs these houses started with.',
+        body: 'LED cans make the most sense in a finished basement, where a low ceiling leaves no room for anything hanging. Upstairs, they light the counters evenly from end to end, a bath gets a damp-listed trim to handle the steam, and the hallway can finally lose its dated center fixture. Wherever they go, LEDs run for years without a change and draw less power than the bulbs these houses started with.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const lakesidePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost for a basement or kitchen in Lakeside Park?',
-        a: 'We draw the layout, and you approve one flat rate before work. The fixture count, ceiling access and new cable decide it. Open basement framing is the less costly version. Financing is available for qualifying homeowners.',
+        a: 'We draw the layout, and you approve one flat rate before work. The fixture count, ceiling access and new cable decide it, so open basement framing, where the joists are still easy to reach, is the less costly version. Financing is available for qualifying homeowners.',
       },
       {
         q: 'Are there recessed lights made for a basement bathroom in Lakeside Park?',

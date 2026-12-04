@@ -31,11 +31,11 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Over-the-Rhine',
-        body: 'Long, narrow rooms never light well from one fixture hung in the middle. We size up the room, its ceiling height and the jobs done in each section, then set cans above counters, seating and the walking line. Thin them out and shadowy stretches gather along the walls; crowd them and you get glare without depth. From there you hear our suggested count, the housing that suits that ceiling, and we wire, mount and test. If one existing light has died, start with a fresh bulb, the switch and the breaker, and check that its dimmer handles LED.',
+        body: 'Long, narrow rooms never light well from one fixture hung in the middle. We size up the room, its ceiling height and the jobs done in each section, then set cans above counters, seating and the walking line. Thin them out and shadowy stretches gather along the walls; crowd them and you get glare without depth. From there you hear our suggested count and the housing that suits that ceiling, and we wire, mount and test. When the trouble is a single existing light that has died, start with a fresh bulb, the switch and the breaker, and check that its dimmer handles LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Over-the-Rhine',
-        body: 'Ceilings separating units may carry a fire rating, and such a ceiling stays closed until we know how each opening keeps that rating. Up on a top floor, any insulation pressing on a can calls for an insulation-contact housing. Fresh cans generally want a new circuit or at least a measured load check, often traced back to a basement panel serving the whole building, and we keep older cable shielded throughout. Bare joists during a rehab wire fast. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we secure ours before starting.',
+        body: 'Ceilings separating units may carry a fire rating, and such a ceiling stays closed until we know how each opening keeps that rating. Up on a top floor, any insulation pressing on a can calls for an insulation-contact housing. Fresh cans generally want a new circuit or at least a measured load check, often traced back to a basement panel serving the whole building, and we keep older cable shielded throughout. A rehab with the joists bare makes all of this faster, since the wiring goes in before the ceiling closes. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we secure ours before starting.',
       },
       {
         title: 'LED Recessed Lighting by Room in Over-the-Rhine',

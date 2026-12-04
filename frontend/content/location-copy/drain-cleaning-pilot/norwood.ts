@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'Norwood is a city of its own, ringed by Cincinnati, and much of it is doubles and four-family buildings where two or more kitchens feed one iron stack. A grease plug from the top flat can end up in the bottom flat’s tub. Census figures count about two in three homes as built in 1939 or earlier, and slightly more than half are rented. Plenty of houses also keep a basement floor drain and a long-serving lateral. The owner sees and approves a fixed price before we run a cable.',
+    'Norwood is a city of its own, ringed by Cincinnati, and much of it is doubles and four-family buildings where two or more kitchens feed one iron stack, so a grease plug from the top flat can end up in the bottom flat’s tub. The buildings are old, too: Census figures count about two in three homes as built in 1939 or earlier, and slightly more than half are rented. Plenty of houses also keep a basement floor drain and a long-serving lateral, which give a backup more places to surface. The owner sees and approves a fixed price before we run a cable.',
   emergencyParagraph:
-    'Sewage welling up through a basement floor drain spreads fast in a two-family, sometimes reaching the lowest fixtures in both units. Its germs hit infants, toddlers and people with a compromised immune system hardest, and the longer it stands, the more plaster and flooring soak in. We clear most of these the same day, weekends counted.',
+    'Sewage welling up through a basement floor drain spreads fast in a two-family, sometimes reaching the lowest fixtures in both units. Its germs hit infants, toddlers and people with a compromised immune system hardest, and the longer it stands, the more plaster and flooring soak in, so the clock matters. We clear most of these the same day, weekends counted, which keeps both the health risk and the damage short.',
   commonIntro:
     'Shared stacks and prewar basements shape the drain trouble we see around Norwood.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Norwood',
-        body: 'Kitchen lines in the older buildings here clog before anything else, since pan grease, disposal mash and rice cool and stick inside narrow iron. Bathrooms fill with hair and soap film, and in a double, two households pour into the same stack. The main carries all of it to the street, so when toilets and sinks on both floors slow at the same time, the trouble sits beneath them. On a lone slow shower, lift out the hair and try a plunger. We clear the pipe completely instead of poking a hole, which cuts down repeat complaints from tenants and the smell with them.',
+        body: 'Kitchen lines in the older buildings here clog before anything else, since pan grease, disposal mash and rice cool and stick inside narrow iron. Bathrooms fill with hair and soap film, and in a double, two households pour into the same stack. A lone slow shower is usually just hair, so lift it out and try a plunger. The main carries all of it to the street, though, so when toilets and sinks on both floors slow at the same time, the trouble sits beneath them. We clear the pipe completely instead of poking a hole, which cuts down repeat complaints from tenants and the smell with them.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Norwood',
-        body: 'We locate the cause before choosing a tool. In a shared stack, the camera shows which branch is plugged and how deep. A cable machine opens a clog sitting in one spot. Hydro jetting sends high-pressure water around the pipe walls, the right answer for fat-caked kitchen runs, main lines and stoppages that return. Roots, splits or a sagging length in an old lateral make it a repair job, and the owner gets to see the footage. Before leaving, we flush each fixture, check that it drains and suggest an optional yearly cleaning for buildings with more than one household.',
+        body: 'We locate the cause before choosing a tool. In a shared stack, the camera shows which branch is plugged and how deep, and that tells us what to bring to it. A cable machine opens a clog sitting in one spot, while hydro jetting sends high-pressure water around the pipe walls, the right answer for fat-caked kitchen runs, main lines and stoppages that return. If the camera finds roots, splits or a sagging length in an old lateral, it becomes a repair job, and the owner gets to see the footage. Before leaving, we flush each fixture, check that it drains and suggest an optional yearly cleaning for buildings in Norwood with more than one household.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Norwood',
-        body: 'Pour a store drain opener into a double and you’re treating one fixture while the clog spans the stack. It burns a narrow path, leaves the fat lining the walls and settles against old iron, where it keeps working on the metal. The next tenant often pours in another bottle. Mechanical cleaning takes the grease and hair out, and nothing caustic stays behind.',
+        body: 'Pour a store drain opener into a double and you’re treating one fixture while the clog spans the stack. It burns a narrow path, leaves the fat lining the walls and settles against old iron, where it keeps working on the metal. When the drain slows again, the next tenant often pours in another bottle, and the iron takes another dose. Mechanical cleaning takes the grease and hair out, and nothing caustic stays behind.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Drain Cleaning',
@@ -54,7 +54,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'How often does a two-family in Norwood need its drains cleaned?',
-        a: 'About once a year works for most homes here. A double with two households on one stack, original iron piping, big trees over the lateral or a record of repeat clogs can justify a shorter gap between visits.',
+        a: 'About once a year works for most homes here. A two-family can call for more, because two households on one stack send both kitchens and both sets of bathrooms down the same pipe. Original iron piping, big trees over the lateral or a record of repeat clogs are other reasons to shorten the gap between visits.',
       },
       {
         q: 'What keeps stopping up the same drain in a house in Norwood?',

@@ -37,7 +37,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Montgomery',
-        body: 'A camera goes in at the cleanout and the screen is turned your way, so you watch your 1970s lateral roll past. Roots come out under a spinning cutter on a cable, and a jetter blasts out buildup or grease. The camera makes a second trip to confirm what lies past the stoppage held up. Should the pipe have failed, the flat figure is written down before anyone breaks ground. If the pipe kept its shape it can be relined, while a collapsed or separated section gets swapped for new. You see which side of the property line the fault is on, and every photo and clip is yours.',
+        body: 'A camera goes in at the cleanout and the screen is turned your way, so you watch your 1970s lateral roll past. Roots come out under a spinning cutter on a cable, and a jetter blasts out buildup or grease, after which the camera makes a second trip to confirm what lies past the stoppage held up. Should the pipe have failed, there are two paths: if it kept its shape it can be relined, while a collapsed or separated section gets swapped for new, and either way the flat figure is written down before anyone breaks ground. You see which side of the property line the fault is on, and every photo and clip is yours.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Montgomery',
@@ -54,7 +54,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to fix a sewer backup in Montgomery?',
-        a: 'Two things set it, the cause and whether your lateral needs clearing or a section replaced. Cutting roots from a 1970s line costs a fraction of what replacing crushed pipe beneath a driveway does. Any phone quote would be invented. After the camera inspection you approve a flat figure in writing, and qualifying homeowners can use financing.',
+        a: 'Two things set it, the cause and whether your lateral needs clearing or a section replaced. Cutting roots from a 1970s line costs a fraction of what replacing crushed pipe beneath a driveway does, and only the camera shows which one you have, so any phone quote would be invented. After the camera inspection you approve a flat figure in writing, and qualifying homeowners can use financing.',
       },
       {
         q: 'Will fixing my sewer line in Montgomery mean digging up the yard?',

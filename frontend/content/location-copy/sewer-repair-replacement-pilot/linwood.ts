@@ -4,7 +4,7 @@ export const linwood: LocationServiceCopy = {
   localParagraph:
     'In Linwood, nearly every house is old enough that its lateral has endured generations of roots, settling and rust. Census figures date about eight in ten homes to 1939 or earlier, and two-family houses are common here. More than half of homes are rented, so this page is for owners and landlords as well as tenants, who should report backups to the owner. You watch the camera footage and approve a price before the ground is opened.',
   emergencyParagraph:
-    'Sewage pushed onto the cellar floor of a century-old house means the lateral has given out. Babies, toddlers and anyone in frail health belong upstairs, and nobody should flush or bathe for now. Because Linwood is a City of Cincinnati neighborhood, tell MSD about the backup within 48 hours. Most sewer calls get a plumber that same day.',
+    'Sewage pushed onto the cellar floor of a century-old house means the lateral has given out. Babies, toddlers and anyone in frail health belong upstairs, and nobody should flush or bathe for now, since every drain used adds to what comes back up. Because Linwood is a City of Cincinnati neighborhood, tell MSD about the backup within 48 hours. Most sewer calls get a plumber that same day.',
   commonIntro:
     'In the pre-war houses and doubles of this small east-side neighborhood, these clues lead back to the main sewer.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const linwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Owners in Linwood Choose Us for Sewer Repair',
     whyParagraph:
-      'Before quoting, a licensed plumber sends the camera down, replays it with you and marks which side of the property line holds the fault. The job is planned to city code and proven on video afterward.',
+      'Before quoting, a licensed plumber sends the camera down, replays the footage with you and marks which side of the property line holds the fault, so you know which part is yours to fix. The job is then planned to city code and proven on video afterward.',
     sharedFaqs: [
       {
         q: 'How do I know the main sewer is the problem in Linwood?',

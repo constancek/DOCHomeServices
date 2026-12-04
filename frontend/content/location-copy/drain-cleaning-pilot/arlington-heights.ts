@@ -4,7 +4,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'Most drain calls in Arlington Heights are old-house calls. The village sits inside the split lanes of I-75, and Census figures put nearly two in three homes before 1940, so we expect cast-iron drains, a basement floor drain and an aging lateral roots work into. More than half of households rent, and a share of homes are in small two- to four-unit buildings on a common stack. The owner approves a flat price before the cable goes in.',
   emergencyParagraph:
-    'Sewage welling up through a basement floor drain is a danger to health, hardest on infants, toddlers and anyone with a weak immune system. It wicks deeper into walls and floors with every hour it sits. Keep from using water until it is cleared. Most backups in Arlington Heights are opened the same day, weekends included.',
+    'Sewage welling up through a basement floor drain is a danger to health, hardest on infants, toddlers and anyone with a weak immune system, and it wicks deeper into walls and floors with every hour it sits. Keep from using water until the line is cleared, since anything you run adds to it. Most backups in Arlington Heights are opened the same day, weekends included.',
   commonIntro:
     'Among the pre-war houses and small rental buildings near Elliott Avenue in Arlington Heights, these signs show up most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent a place in Arlington Heights. Who pays for drain cleaning?',
-      a: 'The landlord does. Report the clog in writing and say which drains are acting up. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order, so the owner books and pays. We clear drains, not leases.',
+      a: 'The landlord does. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order, so the owner books and pays. Report the clog to them in writing and say which drains are acting up, since that tells them what the plumber is walking into. We clear drains, not leases, so anything beyond that stays between you and the owner.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Arlington Heights',
-        body: 'In the pre-war houses of Arlington Heights, we find clogs in three places. The kitchen line catches grease and food scraps, and a disposal added decades later sends more down than the old pipe was meant to carry. Bathroom drains gather hair and soap, which grips the rough inside of aging iron. The third place is the main line, where every fixture empties, and a slow tub, toilet and floor drain at once means the clog sits there. A complete clearing brings back the flow and cuts down on repeat clogs. For one slow sink, start with the strainer and a plunger.',
+        body: 'In the pre-war houses of Arlington Heights, we find clogs in three places. The kitchen line catches grease and food scraps, and a disposal added decades later sends more down than the old pipe was meant to carry. Bathroom drains gather hair and soap, which grips the rough inside of aging iron. The third place is the main line, where every fixture empties, and a slow tub, toilet and floor drain at once means the clog sits there. A complete clearing brings back the flow and cuts down on repeat clogs. If only one sink is slow while the rest of the house drains fine, the clog is close by, so start with the strainer and a plunger.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Arlington Heights',
@@ -54,7 +54,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'What causes repeat drain clogs in Arlington Heights?',
-        a: 'Mostly the grease, hair, soap and food left on the pipe walls by a quick clearing. Some come from roots in an old lateral or a broken, sagging piece of pipe. The camera tells the difference, and that decides between jetting and a repair.',
+        a: 'Mostly the grease, hair, soap and food that a quick clearing leaves on the pipe walls, where the next clog catches and builds. Some repeat clogs come from roots in an old lateral or a broken, sagging piece of pipe instead. The camera tells the difference, and that decides between jetting the line clean and repairing it.',
       },
     ],
   },

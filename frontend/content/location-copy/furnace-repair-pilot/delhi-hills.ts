@@ -46,7 +46,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Is my Delhi Hills furnace worth repairing?',
-        a: 'Usually yes, when the furnace is sound and only one part quit. Go by the date on the furnace label, since a 1970s Delhi Hills house often holds a far newer unit. The exception is a cracked heat exchanger, which can leak carbon monoxide, so we’d advise replacement. You’ll see both prices together.',
+        a: 'Usually yes, when the furnace is sound and only one part quit. Go by the date on the furnace label rather than the age of the house, since a house from the 1970s in Delhi Hills often holds a far newer unit. The exception is a cracked heat exchanger, which can leak carbon monoxide, so there we’d advise replacement. You’ll see both prices together.',
       },
       {
         q: 'Why is my Delhi Hills furnace blowing cold air?',

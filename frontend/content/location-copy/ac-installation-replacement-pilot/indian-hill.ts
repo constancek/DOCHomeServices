@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Across 18.7 square miles of Indian Hill, the houses run from pre-war to recent, and Census figures put the median year built at 1974, so no two AC replacements look alike. Almost every home is a detached house. Larger houses may run a separate system per floor or wing, and each gets assessed independently. Where cooling was retrofitted into an older house, long duct runs need checking. The price is settled before work begins, and a repair is recommended when it’s enough.',
+    'Across 18.7 square miles of Indian Hill, the houses run from pre-war to recent, and Census figures put the median year built at 1974, so no two AC replacements look alike. Almost every home is a detached house, and the larger ones may run a separate system per floor or wing, each assessed independently. Where cooling was retrofitted into an older house, long duct runs need checking too. Whatever we find, the price is settled before work begins, and a repair is recommended when it’s enough.',
   emergencyParagraph:
-    'Babies, older family members and anyone ill or short of breath suffer first when a house loses cooling. The National Weather Service tallies about 21 days a year at 90F or more. If the breaker keeps tripping, leave the unit off. Most calls in Indian Hill get a same-day replacement when the equipment is stocked, weekends included.',
+    'Babies, older family members and anyone ill or short of breath suffer first when a house loses cooling, and the National Weather Service tallies about 21 days a year at 90F or more. If the breaker keeps tripping, leave the unit off rather than resetting it again. Most calls in Indian Hill get a same-day replacement when the equipment is stocked, weekends included.',
   commonIntro:
     'Between the pre-war houses and the newer builds in Indian Hill, replacement usually begins with one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Indian Hill',
-        body: 'We run a cooling load for each zone of the house rather than reading the old nameplate, since an oversized unit cycles off early, leaves corners warm and the air muggy. Long duct runs get tested for leakage and adequate size. Each condenser is matched to its indoor coil and furnace, set on a level pad with open clearance. If the panel needs a dedicated circuit, we add one. Ductless heads can serve a wing or addition the ducts never reached. The old equipment is hauled off and its refrigerant recovered.',
+        body: 'We run a cooling load for each zone of the house rather than reading the old nameplate, since an oversized unit cycles off early, leaving corners warm and the air muggy. Long duct runs get tested for leakage and adequate size, and ductless heads can serve a wing or addition the ducts never reached. Each condenser is matched to its indoor coil and furnace and set on a level pad with open clearance, and if the panel needs a dedicated circuit to feed it, we add one. The old equipment is hauled off and its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Indian Hill',
-        body: 'Replacing two systems in one season is a real expense, and financing spreads it out. The credit decision comes back instantly once you’re approved, and there’s no penalty for retiring the balance early. We put the flat-rate price in writing before any equipment is pulled, so a midsummer failure gets dealt with promptly, not postponed. One system or both can go on the same arrangement.',
+        body: 'Replacing two systems in one season is a real expense, and financing spreads it out. The credit decision comes back instantly once you’re approved, and there’s no penalty for retiring the balance early. We put the flat-rate price in writing before any equipment is pulled, so you know the amount being financed and a midsummer failure gets dealt with promptly, not postponed. One system or both can go on the same arrangement.',
       },
     ],
     whyTitle: 'Why Owners in Indian Hill Choose Us for AC Installation',
     whyParagraph:
-      'From Shawnee Run Road to Drake Road in Indian Hill, the houses come from every era. Licensed, insured and background-checked technicians do the work, you approve a flat price first, and weekend visits carry no overtime.',
+      'From Shawnee Run Road to Drake Road in Indian Hill, the houses come from every era, and the same standards apply in each. Licensed, insured and background-checked technicians do the work, you approve a flat price first, and weekend visits carry no overtime.',
     sharedFaqs: [
       {
         q: 'What sets the cost of a new AC in Indian Hill?',

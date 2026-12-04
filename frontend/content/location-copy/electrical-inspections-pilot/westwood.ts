@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Most Westwood electrical inspections are booked by landlords and property managers, because 65.7% of homes here are rented and many of those sit in apartment buildings. The housing is mostly mid-century, so wiring is generally grounded, but panels and circuits were sized before electric heat and modern kitchens. Census figures show 48.4% of Westwood homes heat with electricity, which adds real load to older services. We check each unit or house, write up the findings and price repairs before any work.',
+    'Most electrical inspections in Westwood are booked by landlords and property managers, because 65.7% of homes here are rented and many of those sit in apartment buildings. The housing is mostly mid-century, so wiring is generally grounded, but panels and circuits were sized before electric heat and modern kitchens. That gap shows, since Census figures show 48.4% of homes in Westwood heat with electricity, which adds real load to older services. We check each unit or house, write up the findings and price repairs before any work.',
   commonIntro:
     'With so many apartments and rentals in Westwood, the problems we find often repeat from unit to unit:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Tenants and owners can rule out a few things first. A dead bathroom or kitchen outlet often traces back to a GFCI that tripped, maybe in another room; press reset on each one. One breaker that trips and then holds once reset is not a fault. A light that won’t come on may need only a bulb. Book an inspection for a Westwood building you are buying, a unit with flickering on several circuits, power strips and cords used as permanent wiring, or a house that still has two-prong outlets or a fuse box. Adding a large appliance to an older service is another reason.',
+        body: 'Tenants and owners can rule out a few things first. A dead bathroom or kitchen outlet often traces back to a GFCI that tripped, maybe in another room, so press reset on each one. One breaker that trips and then holds once reset is not a fault, and a light that won’t come on may need only a bulb. Other signs call for an inspection: a Westwood building you are buying, a unit with flickering on several circuits, power strips and cords used as permanent wiring, or a house that still has two-prong outlets or a fuse box. Adding a large appliance to an older service is another reason to book, since the service may not have the room.',
       },
       {
         title: 'Inspection, Repair or Rewire in Westwood?',
-        body: 'What we find in each unit sets the plan. A loose neutral, a breaker that has failed or a kitchen without GFCI protection is a repair. A unit panel with no room left, or a service that can’t carry electric heat and air conditioning together, is a panel or service upgrade. Rewiring is rare in Westwood’s mid-century buildings and comes up mainly in the older houses with cloth wiring throughout. Our check is separate from the permit inspection; for permit work we pull the permit and arrange the official one. Any licensed electrician can work from the report.',
+        body: 'What we find in each unit sets the plan. A loose neutral, a breaker that has failed or a kitchen without GFCI protection is a repair, while a unit panel with no room left, or a service that can’t carry electric heat and air conditioning together, calls for a panel or service upgrade. Rewiring is rare in Westwood’s mid-century buildings and comes up mainly in the older houses with cloth wiring throughout. Our check is separate from the permit inspection, so for permit work we pull the permit and arrange the official one as well. The written report stands on its own, and any licensed electrician can work from it.',
       },
     ],
     whyTitle: 'Why Westwood Residents and Landlords Call Us',
@@ -48,7 +48,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'Must I hire you for the repairs the report lists?',
-        a: 'No. Westwood owners can hand our report to their own maintenance electrician or another licensed contractor. If you want us to do it, you get a flat-rate price per item and approve the ones you want. Financing is available for bigger repairs.',
+        a: 'No. Owners in Westwood can hand our report to their own maintenance electrician or another licensed contractor. If you want us to do it, you get a flat-rate price per item and approve the ones you want, and financing is available for bigger repairs.',
       },
     ],
   },

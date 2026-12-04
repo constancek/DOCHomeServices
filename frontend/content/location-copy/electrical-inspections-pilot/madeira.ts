@@ -8,7 +8,7 @@ export const madeira: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who handles electrical permits in Madeira?',
-      a: 'The City of Madeira Building Department issues building permits, but electrical permits go through a separate office. For permit work, we pull the permit and arrange the official inspection. That sign-off is separate from our inspection, which is a safety check with a written report.',
+      a: 'The City of Madeira Building Department issues building permits, but electrical permits go through a separate office. When a job needs a permit, we pull it and arrange the official inspection ourselves. That official sign-off is a different thing from our own inspection, which is a safety check that ends with a written report.',
     },
     {
       q: 'We’re buying a 1950s house in Madeira. Is an electrical inspection worth it?',
@@ -27,7 +27,7 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Try the reset buttons before you call. Kitchens, bathrooms, garages and outdoor spots usually have a GFCI outlet, and one that trips can cut power to plugs elsewhere in the house. If a breaker trips, you reset it and it holds, the system did what it should. A dead fixture may be just the bulb. An inspection makes sense when you’re buying or selling a 1950s Madeira house, when most outlets have two prongs, when cords have turned into permanent wiring, or when lights flicker on several circuits. Planning a remodel, charger or heat pump is a good reason too.',
+        body: 'Try the reset buttons before you call. Kitchens, bathrooms, garages and outdoor spots usually have a GFCI outlet, and one that trips can cut power to plugs elsewhere in the house. If a breaker trips and holds once you reset it, the system did what it should, and a dead fixture may be nothing more than the bulb. A full inspection answers bigger questions, and it makes sense when you’re buying or selling a 1950s house in Madeira, when most outlets have two prongs, when cords have turned into permanent wiring, or when lights flicker on several circuits. Planning a remodel, charger or heat pump is a good reason too, since each one asks more of the old wiring.',
       },
       {
         title: 'Inspection, Repair or Rewire in Madeira?',
@@ -44,7 +44,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'What does the inspection look at?',
-        a: 'The panel and its main, each breaker, the grounding electrode and bonding, outlets checked for polarity, ground and GFCI or AFCI protection, visible wiring in the basement and attic, and whether smoke alarms are powered. In a 1950s house we pay close attention to the grounding.',
+        a: 'It covers the panel and its main, each breaker, the grounding electrode and bonding, outlets checked for polarity, ground and GFCI or AFCI protection, visible wiring in the basement and attic, and whether smoke alarms are powered. In a 1950s house we pay close attention to the grounding.',
       },
       {
         q: 'Is it required to hire you to fix what you find?',

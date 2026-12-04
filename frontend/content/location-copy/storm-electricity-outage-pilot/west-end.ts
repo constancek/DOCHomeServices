@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'In the West End, a lone dark rowhouse with lit neighbours on both sides is how storm damage to the owner’s equipment announces itself, whether at the meter box, the mast or the cable feeding in. Census figures show close to two homes in five here date from 1939 or earlier, and nearly nine households in ten rent. Masts that have stood for generations, original cable and elderly panels let a storm’s damage travel past the first break. Owners see the photos and approve a price before any work.',
+    'In the West End, a lone dark rowhouse with lit neighbors on both sides is how storm damage to the owner’s equipment announces itself, whether at the meter box, the mast or the cable feeding in. Census figures show close to two homes in five here date from 1939 or earlier, and nearly nine households in ten rent. In buildings that old, masts that have stood for generations, original cable and elderly panels let a storm’s damage travel past the first break, so owners see the photos and approve a price before any work.',
   emergencyParagraph:
-    'A storm outage can leave tenants shivering or sweltering in the West End, with the sump pump idle too, perhaps mid-rain. A wire lying on a sidewalk is for 911 and Duke Energy Ohio to deal with first. Every owner and manager rings the following morning, yet most still see our electrician that day, weekends included.',
+    'A storm outage can leave tenants shivering or sweltering in the West End, with the sump pump idle too, perhaps mid-rain. If a wire is lying on a sidewalk, that is for 911 and Duke Energy Ohio to deal with first. Every owner and manager rings the following morning, yet most still see our electrician that day, weekends included.',
   commonIntro:
     'In the West End, rowhouses, doubles and apartment buildings most often need these after a storm:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in the West End',
-        body: 'Through the shared wall you can hear next door’s television, while your half stays dark. A split like that says the fault is on hardware the owner looks after. The utility’s piece is the poles, the wire that reaches the house and the meter. From the panel back out through the meter box and mast to the weatherhead, the rest is the owner’s, and the meter box is the one that surprises people. No restoration crew will energise a box dangling from the front wall or a crumpled mast. We photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), have it inspected and set up the reconnect.',
+        body: 'Through the shared wall you can hear next door’s television while your half stays dark, and a split like that says the fault is on hardware the owner looks after. The utility’s piece is the poles, the wire that reaches the house and the meter. Everything from the panel back out through the meter box and mast to the weatherhead is the owner’s, and the meter box is the one that surprises people. No restoration crew will energize a box dangling from the front wall or a crumpled mast, so we photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), have it inspected and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in the West End',
@@ -42,11 +42,11 @@ export const westEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in the West End Call Us After a Storm',
     whyParagraph:
-      'Owners and landlords bring in our licensed electricians when a storm blacks out a rowhouse or building. Insurer photos, the mast, meter base or entrance cable rebuilt, the inspector met and a price fixed beforehand all come with the job.',
+      'Owners and landlords bring in our licensed electricians when a storm blacks out a rowhouse or building, and we handle the whole recovery. Insurer photos, the mast, meter base or entrance cable rebuilt, the inspector met and a price fixed beforehand all come with the job.',
     sharedFaqs: [
       {
         q: 'Why is my rowhouse in the West End without power when the rest of the row has it?',
-        a: 'Restoration crews put the utility’s own gear right and go no further than the meter. If the box was pulled off the front wall or the mast bent, that’s the owner’s equipment, and the crew won’t reconnect it until a licensed electrician has repaired it and it has passed inspection.',
+        a: 'Most often the problem is on the house itself. Restoration crews put the utility’s own gear right and go no further than the meter, so if the box was pulled off the front wall or the mast bent, that’s the owner’s equipment. The crew won’t reconnect it until a licensed electrician has repaired it and it has passed inspection, which is how the neighbors can have power while your unit stays dark.',
       },
       {
         q: 'What will the insurer want after storm damage in the West End?',

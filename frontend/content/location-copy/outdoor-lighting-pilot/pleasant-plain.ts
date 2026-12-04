@@ -31,11 +31,11 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Pleasant Plain',
-        body: 'In Pleasant Plain, most old houses end up with two kinds of outdoor lighting. The porch ceiling lamp, a back-door lantern and a motion head on the shed or garage wall all run on house current. Stakes along the walk, tread lights on the porch steps and an uplight under the big front tree run on low voltage from a 12-volt transformer. Each piece must be made for rain and frost, because an indoor lamp outdoors corrodes inside a season or two. We fit LED, which is cheap to run and long lived. If a lamp quits, try a bulb, the switch and the GFCI reset button.',
+        body: 'In Pleasant Plain, most old houses end up with two kinds of outdoor lighting. The porch ceiling lamp, a back-door lantern and a motion head on the shed or garage wall all run on house current. Stakes along the walk, tread lights on the porch steps and an uplight under the big front tree run on low voltage from a 12-volt transformer. Each piece must be made for rain and frost, because an indoor lamp outdoors corrodes inside a season or two. We fit LED, which is cheap to run and long lived, and when a lamp does quit, try a bulb, the switch and the GFCI reset button before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Pleasant Plain',
-        body: 'Village lots here have three main routes, which are the front walk and porch steps, the drive, and the path back to the shed or garage, so those get lit first. Lamps are spaced for an even wash, aimed low against glare and kept clear of the neighbours’ windows. A soft accent on the porch or a front tree adds curb appeal to an old house, and lamps at the doors help deter unwanted activity. A lit patio makes the yard usable after sunset. We pace it with you, sketch it, mount and wire each lamp, then test and tune it, and most projects are done within one day.',
+        body: 'Village lots here have three main routes, which are the front walk and porch steps, the drive, and the path back to the shed or garage, so those get lit first. Lamps are spaced for an even wash, aimed low against glare and kept clear of the neighbors’ windows. Beyond the routes, a soft accent on the porch or a front tree adds curb appeal to an old house, lamps at the doors help deter unwanted activity, and a lit patio makes the yard usable after sunset. We pace it with you, sketch it, mount and wire each lamp, then test and tune it, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Pleasant Plain',

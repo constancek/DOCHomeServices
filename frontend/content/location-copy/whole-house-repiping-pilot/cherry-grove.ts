@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Cherry Grove',
-        body: 'Households in Cherry Grove stay home through the job. The crew completes one section of the house, restores water there and then moves on, with only brief shutoffs while each fresh line is connected. Expect a few days to a week depending on home size. We call ahead before each stage, turn up when scheduled and sweep up as we go.',
+        body: 'Households in Cherry Grove stay home through the job, because the crew completes one section of the house, restores water there and then moves on, with only brief shutoffs while each fresh line is connected. Expect a few days to a week depending on home size. Over that stretch we call ahead before each stage, turn up when scheduled and sweep up as we go.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which signs say a house in Cherry Grove needs repiping?',
-        a: 'Leaks in more than one room, flow dropping at every faucet, visible rust on exposed lines, knocking pipes and water with a brown or yellow tint. In houses of this era, repeat leaks usually show first. Our plumber checks the whole supply and says whether a repipe or a repair fits.',
+        a: 'The signs are leaks in more than one room, flow dropping at every faucet, visible rust on exposed lines, knocking pipes and water with a brown or yellow tint. In houses of this era, repeat leaks usually show first, so a second or third one is the moment to have the system looked at. Our plumber checks the whole supply and says whether a repipe or a repair fits.',
       },
       {
         q: 'How long does repiping take in Cherry Grove, and is the water off?',
@@ -52,7 +52,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How is the price of a repipe set in Cherry Grove?',
-        a: 'By the size of the house, how many fixtures it serves and whether you choose PEX or copper. We won’t quote by phone. Once the inspection is done, you get a written estimate to approve before any work, and financing is available.',
+        a: 'By the size of the house, how many fixtures it serves and whether you choose PEX or copper. Because those details only show up in person, we won’t quote by phone. Once the inspection is done, you get a written estimate to approve before any work, and financing is available.',
       },
     ],
   },

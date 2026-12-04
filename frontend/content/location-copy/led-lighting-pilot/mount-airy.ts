@@ -27,11 +27,11 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mount Airy',
-        body: 'Houses from the 1960s often have the lighting they were built with, and it shows in dim basements, a lone kitchen fixture and bulbs that need changing far too often. Our visit starts with the room layout and what you need to see. Then we recommend LED fixtures and their placement, plan safe connections, install recessed lights or strip lighting where they suit, and test the brightness. The finished job meets electrical code. Inside an LED, current runs through a semiconductor and gives off light directly, so it wastes little as heat and outlasts the old bulbs by a long way.',
+        body: 'Houses from the 1960s often have the lighting they were built with, and it shows in dim basements, a lone kitchen fixture and bulbs that need changing far too often. LED answers that last complaint best: inside an LED, current runs through a semiconductor and gives off light directly, so it wastes little as heat and outlasts the old bulbs by a long way. Our visit starts with the room layout and what you need to see. Then we recommend LED fixtures and their placement, plan safe connections, install recessed lights or strip lighting where they suit, and test the brightness, leaving a finished job that meets electrical code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Airy',
-        body: 'Fresh LEDs that shimmer or whine usually point at the wall dimmer. Dimmers from the 1960s were meant to tame hefty incandescent loads, and replacing one with a dimmer rated for LED is a modest swap, never a hunt for a hidden fault. Some rooms want more than that. A tired fixture box, a loose switch or brittle runs from the original build may need updating, under-cabinet strips need their own feed, and a basement filled with new fixtures can earn a separate circuit. Everything we connect meets current code, and we pull the permit where one is needed. You okay the wiring figure first.',
+        body: 'Fresh LEDs that shimmer or whine usually point at the wall dimmer. Dimmers from the 1960s were meant to tame hefty incandescent loads, and replacing one with a dimmer rated for LED is a modest swap, never a hunt for a hidden fault. Some rooms want more than that. A tired fixture box, a loose switch or brittle runs from the original build may need updating, under-cabinet strips need their own feed, and a basement filled with new fixtures can earn a separate circuit. Everything we connect meets current code, we pull the permit where one is needed, and you okay the wiring figure before any of that work starts.',
       },
       {
         title: 'LED Color Temperature by Room in Mount Airy',
@@ -44,7 +44,7 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of LED lighting in Mount Airy?',
-        a: 'Labour and wire set it, since LED fixtures themselves are cheap now. Cutting in recessed housings, feeding cabinet strips, adding a basement circuit or replacing dimmers each nudge the total. One flat figure comes before we begin, worked out from how many lights, how tricky the room is and what style you pick. Qualifying homeowners can finance.',
+        a: 'Labor and wire set it, since LED fixtures themselves are cheap now. Cutting in recessed housings, feeding cabinet strips, adding a basement circuit or replacing dimmers each nudge the total. One flat figure comes before we begin, worked out from how many lights, how tricky the room is and what style you pick, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why are my new LEDs flickering in a room in Mount Airy?',
@@ -52,7 +52,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'What color of LED light works best in each room?',
-        a: 'Go warm, near 2700K, for bedrooms and the living room. Bathrooms and kitchens look right around 3000K, and a kitchen benefits from high-CRI lamps so meals look appetising. Push to 4000K or cooler only in the garage, the basement workbench or a workshop, where detail beats atmosphere.',
+        a: 'Go warm, near 2700K, for bedrooms and the living room. Bathrooms and kitchens look right around 3000K, and a kitchen benefits from high-CRI lamps so meals look appetizing. Push to 4000K or cooler only in the garage, the basement workbench or a workshop, where detail beats atmosphere.',
       },
     ],
   },

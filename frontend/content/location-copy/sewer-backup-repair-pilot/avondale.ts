@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale is home to the Cincinnati Zoo and to a lot of rented apartments, with about three in four households renting, by Census figures. In many of its buildings every unit drains through one line out, so a single plug can push sewage up through several lower units at once. More than four in ten homes date from 1939 or earlier, with old clay and cast-iron laterals. Tenants report to management, and the owner signs a flat price before we open a pipe.',
+    'Avondale is home to the Cincinnati Zoo and to a lot of rented apartments, with about three in four households renting, by Census figures. In many of its buildings every unit drains through one line out, so a single plug can push sewage up through several lower units at once. The pipes themselves are often old, since more than four in ten homes date from 1939 or earlier, with clay and cast-iron laterals. Tenants report to management, and the owner signs a flat price before we open a pipe.',
   emergencyParagraph:
-    'A backup in a lower unit in Avondale is raw sewage, so keep children and pets away. Nobody on that line should run water. Close the main valve if it keeps rising and is dry to reach. MSD wants a City of Cincinnati backup reported within 48 hours, so phone early. Most calls get a plumber that day, weekends too.',
+    'A backup in a lower unit in Avondale is raw sewage, so keep children and pets away, and nobody on that line should run water. If it keeps rising and the main valve is dry to reach, close it. MSD wants a City of Cincinnati backup reported within 48 hours, so phone early. Most calls get a plumber that day, weekends too.',
   commonIntro:
     'Across apartment buildings and older houses in Avondale, these signs point to the sewer.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Avondale',
-        body: 'In Avondale, shared lines and roots cause most backups. Apartment buildings send grease from many kitchens into one pipe until a busy evening closes it. Older houses and buildings have clay and cast-iron joints that roots work into, and old iron can crack or collapse. A sag where the ground has settled collects waste. Sometimes the plug is in the public main past the property line, and from a basement that looks identical to a blocked lateral. Each cause has a different fix, so the camera decides before anyone else does.',
+        body: 'In Avondale, shared lines and roots cause most backups. In apartment buildings, grease from many kitchens runs into one pipe until a busy evening finally closes it. Older houses and buildings have clay and cast-iron joints that roots work their way into, and the old iron itself can crack or collapse. Where the ground has settled, a sag forms in the line and collects waste. Sometimes the plug isn’t on your side at all but in the public main past the property line, and from a basement that looks identical to a blocked lateral. Because each of these causes has a different fix, the camera decides before anyone else does.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Avondale',
@@ -50,11 +50,11 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should happen right away when sewage backs up in a building in Avondale?',
-        a: 'Keep children and pets clear and get word to every unit on the line to stop flushing and running water. If it is climbing and the main valve is dry to reach, shut it. Tenants alert management right away. Carpet, drywall and subfloor that sewage soaked are porous and get hauled out, not cleaned. Then ring us.',
+        a: 'Keep children and pets clear and get word to every unit on the line to stop flushing and running water, with tenants alerting management right away. If it is climbing and the main valve is dry to reach, shut it, then ring us. Carpet, drywall and subfloor that sewage soaked are porous and get hauled out, not cleaned.',
       },
       {
         q: 'How much does sewer backup repair cost for a building in Avondale?',
-        a: 'The camera decides that, along with whether the line needs clearing or a broken length replaced. Jetting a common building line is a much lighter job than cutting out a collapsed stretch under the side yard. We skip phone quotes. The owner signs off on a flat price in writing before work, and qualifying homeowners can finance.',
+        a: 'The camera decides that, along with whether the line needs clearing or a broken length replaced. Jetting a common building line is a much lighter job than cutting out a collapsed stretch under the side yard, and that gap is why we skip phone quotes. Once the camera has shown the problem, the owner signs off on a flat price in writing before work, and qualifying homeowners can finance.',
       },
       {
         q: 'Does a sewer repair in Avondale mean digging up the yard?',

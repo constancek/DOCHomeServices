@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is two neighborhoods for a tankless job. The streets around Whetsel and Bramble Avenues are mostly pre-1940 houses, with basement walls to mount on but gas lines and flues sized for a tank and furnace, so the unit usually needs a bigger gas feed and its own vent. Toward Red Bank Road there’s a lot of building since 2000 and several large apartment complexes, where the owner decides. Census figures put owner-occupied homes at 50.3%. We set the price before work begins.',
+    'Madisonville is two neighborhoods for a tankless job. The streets around Whetsel and Bramble Avenues are mostly pre-1940 houses, with basement walls to mount on but gas lines and flues sized for a tank and furnace, so the unit usually needs a bigger gas feed and its own vent. Toward Red Bank Road there’s a lot of building since 2000 and several large apartment complexes, where the owner decides. That split shows in Census figures, which put owner-occupied homes at 50.3%. On either side, we set the price before work begins.',
   emergencyParagraph:
-    'In a pre-war basement or an apartment closet in Madisonville, a dripping unit gets its cold valve shut, then gas or breaker off. Gas smell: walk out, leave every switch alone, ring the gas company from the sidewalk. A carbon monoxide alarm empties the building. Infants, grandparents and the sick can’t wait long: same day on most calls, weekends included.',
+    'In a pre-war basement or an apartment closet in Madisonville, a dripping unit gets its cold valve shut first, then the gas or the breaker turned off. If you smell gas, walk out, leave every switch alone and ring the gas company from the sidewalk, and a carbon monoxide alarm empties the building. Infants, grandparents and the sick can’t wait long, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Madisonville, tankless calls tend to start with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Madisonville',
-        body: 'With nothing stored, the unit lights only when a faucet opens, which lets back-to-back showers keep going, and it hangs on a wall rather than squatting on the floor. Madisonville splits on fit. An older home near Bramble Avenue needs its gas feed upsized and a vent of its own; a townhouse off Red Bank Road can be nearly a straight swap. Sizing follows what your household runs together. A sound tank and a small household, or a long gas run for little gain, and we’ll tell you to stay with a tank. Financing is available, with an instant credit decision on approval.',
+        body: 'With nothing stored, the unit lights only when a faucet opens, which lets back-to-back showers keep going, and it hangs on a wall rather than squatting on the floor. How well it fits a house in Madisonville varies by street. An older home near Bramble Avenue needs its gas feed upsized and a vent of its own, while a townhouse off Red Bank Road can be nearly a straight swap. Sizing follows what your household runs at the same time. If you have a sound tank and a small household, or a long gas run for little gain, we’ll tell you to stay with a tank. Financing is available, with an instant credit decision on approval.',
       },
       {
         title: 'Tankless Water Heater Repair in Madisonville, and When You Don’t Need It',
-        body: 'Before anyone drives over, a homeowner off Whetsel or a manager near Red Bank Road can rule out the simple stuff. Gas handle turned back on? Breaker for an electric heater not tripped? Even gas models depend on house current, so a GFCI that popped or a short blackout leaves them dead. A grit-packed intake screen unscrews and rinses. Barely opened faucets may never ask enough of the burner to light it, and a cold blip between showers is ordinary. Codes that keep resurfacing, lukewarm or seesaw temperature, mid-shower quits, flame faults, scale or wet valves are our job. That unit gets two prices: fix it, or replace it.',
+        body: 'Before anyone drives over, a homeowner off Whetsel or a manager near Red Bank Road can rule out the simple stuff. Check that the gas handle is turned back on and that the breaker for an electric heater hasn’t tripped. Even gas models depend on house current, so a GFCI that popped or a short blackout leaves them dead. A grit-packed intake screen unscrews and rinses clean. Faucets opened only a little may never ask enough of the burner to light it, and a cold blip between showers is ordinary. Past those checks the work is ours: codes that keep resurfacing, lukewarm or seesaw temperature, mid-shower quits, flame faults, scale or wet valves. For that unit we give two prices, one to fix it and one to replace it.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Madisonville',
@@ -46,7 +46,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will tankless work cost in Madisonville?',
-        a: 'A single flat price arrives before we begin. Gas or electric shifts it, as do gas pipe, vent or panel work and the wall it hangs on. Townhouses off Red Bank Road with a utility wall usually come in below an older house near Bramble that needs a new vent. Repairs follow the fault.',
+        a: 'A single flat price arrives before we begin. Gas or electric shifts it, as do gas pipe, vent or panel work and the wall it hangs on. Townhouses off Red Bank Road with a utility wall usually come in below an older house near Bramble that needs a new vent. Repairs are priced on their own terms, following whatever fault we find.',
       },
       {
         q: 'Should I switch to tankless or stay with a tank?',

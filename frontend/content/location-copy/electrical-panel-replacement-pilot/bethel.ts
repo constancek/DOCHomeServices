@@ -4,13 +4,13 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Landlords place many of the panel calls we get from Bethel. Census figures show just over half the homes in this Tate Township village are rented, and roughly one in four predates 1940, so screw-in fuse boxes still hang in some basements. Houses from the 1950s tend to run out of breaker slots once central air joins an electric range. Our electrician tests every breaker, the feed wires and the meter base, and if one bad breaker explains it, that’s the quote. New panels are priced before removal.',
   emergencyParagraph:
-    'Phone us about a panel that smells scorched, hums, throws sparks or is warm, or a breaker that snaps off once you reset it. Leave a wet panel alone. Flip that breaker only while you’re dry and the box is cool. If you see smoke or flame, leave and call 911. Same-day visits cover most calls, weekends included.',
+    'Phone us about a panel that smells scorched, hums, throws sparks or is warm, or a breaker that snaps off once you reset it. If the panel is wet, leave it alone entirely, and flip that breaker only while you’re dry and the box is cool. If you see smoke or flame, leave and call 911. Same-day visits cover most calls, weekends included.',
   commonIntro:
     'Bethel has more renters than owners and a good number of small apartment buildings, and these are the panel troubles we find there:',
   localFaqs: [
     {
       q: 'Can a landlord replace several apartment panels in Bethel at once?',
-      a: 'Yes. We test every unit’s box, list them on one quote, and stagger the swaps so a single apartment is dark at a time while the neighbors keep power. Ohio’s ORC 5321.04 (A)(4) puts safe electrical fixtures on the landlord. We replace panels, not leases.',
+      a: 'Yes. We test every unit’s box, list them on one quote, and stagger the swaps so a single apartment is dark at a time while the neighbors keep power. Doing them together suits the landlord’s duty, since Ohio’s ORC 5321.04 (A)(4) puts safe electrical fixtures on the landlord. We replace panels, not leases.',
     },
     {
       q: 'I rent a unit in Bethel and my breakers keep tripping. Who do I call?',
@@ -29,15 +29,15 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Bethel',
-        body: 'Room is the main thing a new box buys. Central air, an electric range, a heat pump and a car charger can each sit on a dedicated breaker rather than fighting over one. Screw-in fuses go, and a tenant who loses a circuit just flips a handle. We write a label beside every breaker, so no tenant has to guess which switch serves their unit. When a building changes owners, the buyer’s home inspector opens each panel, and new ones pass that look quickly. Owners also field fewer late calls.',
+        body: 'Room is the main thing a new box buys: central air, an electric range, a heat pump and a car charger can each sit on a dedicated breaker rather than fighting over one. Screw-in fuses go as well, so a tenant who loses a circuit just flips a handle, and the label we write beside every breaker means no tenant has to guess which switch serves their unit. Owners field fewer late calls as a result. When a building changes owners, the buyer’s home inspector opens each panel, and new ones pass that look quickly.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Bethel',
-        body: 'Testing, not the deed, tells us whether the panel stays. If a single breaker has died, a lug has loosened or browned, or one circuit has a fault, we fix that part and leave the box. Fuses, a panel with every slot spoken for, heat damage or scorching, or a make with no parts left on the market call for a new one. Both prices go on paper and you pick. Try two things first. See if the tripped breaker stays on after a reset, and push the button on each GFCI outlet in kitchen, bath, garage and outdoors, because one GFCI often controls others downstream.',
+        body: 'Testing, not the deed, tells us whether the panel stays. If a single breaker has died, a lug has loosened or browned, or one circuit has a fault, we fix that part and leave the box. Fuses, a panel with every slot spoken for, heat damage or scorching, or a make with no parts left on the market call for a new one. Both prices go on paper and you pick. Before you call, try two quick checks. See if the tripped breaker stays on after a reset, and push the button on each GFCI outlet in kitchen, bath, garage and outdoors, because one GFCI often controls others downstream.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Bethel',
-        body: 'Sizing follows the load the building carries today and the one it will carry, such as a planned heat pump, not the label on the old box. A tired meter base or service line widens the job, and you hear why before signing off. Duke Energy Ohio owns its meter and the line, and its crew handles the disconnect and reconnect. We pull the permit and arrange the inspection.',
+        body: 'Sizing follows the load the building carries today and the one it will carry, such as a planned heat pump, not the label on the old box. A tired meter base or service line widens the job, and you hear why before signing off. That part brings in the utility, because Duke Energy Ohio owns its meter and the line, and its crew handles the disconnect and reconnect. We pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Electrical Panel Replacement',

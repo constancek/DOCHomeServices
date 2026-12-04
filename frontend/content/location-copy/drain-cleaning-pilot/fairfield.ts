@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Fairfield is mostly houses from the 1960s and 1970s. The kitchen line got a disposal early and decades of grease since, while the sewer lateral snakes out under a front yard whose sapling is now a shade tree. Census figures put the median home at 1978. About a quarter of homes sit in complexes of five or more units, sharing stacks, and over a third of households rent. Owners, landlords, associations and tenants, who tell management, all use this page. We name the price before the cable turns.',
+    'Fairfield is mostly houses from the 1960s and 1970s, and Census figures put the median home at 1978. In those houses the kitchen line got a disposal early and decades of grease since, while the sewer lateral snakes out under a front yard whose sapling is now a shade tree. About a quarter of homes sit in complexes of five or more units, sharing stacks, and over a third of households rent, so we hear from owners, landlords and associations, while tenants pass their clogs on to management. Whoever books, we name the price before the cable turns.',
   emergencyParagraph:
-    'A sewer main backing up in Fairfield tends to surface at the lowest point, a basement floor drain or the tub in a first-floor unit. Keep young kids and anyone with a fragile immune system clear, and stop using water. Wallboard and floors wick it up as it waits. Most are open again the same day, weekends included.',
+    'A sewer main backing up in Fairfield tends to surface at the lowest point, a basement floor drain or the tub in a first-floor unit. Keep young kids and anyone with a fragile immune system clear, and stop using water, because wallboard and floors wick it up the longer it sits. Most are open again the same day, weekends included.',
   commonIntro:
     'Subdivision houses and big apartment complexes make up much of Fairfield. Their drain trouble usually announces itself like this.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Fairfield',
-        body: 'Disposals arrived with many of the houses in Fairfield, and they taught a generation to send rice, peelings and pan drippings down the kitchen line, where it all hardens into a sleeve. Bathroom drains collect a different mat, hair braided with soap residue, until a shower turns into a footbath. A toilet that clogs alone is usually just the toilet. Drains on two floors faltering together means the main line, the one pipe they all empty into. Clearing that sleeve or mat completely restores full flow and buys a long stretch before the next clog.',
+        body: 'Disposals arrived with many of the houses in Fairfield, and they taught a generation to send rice, peelings and pan drippings down the kitchen line, where it all hardens into a sleeve. Bathroom drains collect a different mat, hair braided with soap residue, until a shower turns into a footbath. Where the clog shows up tells us which of these we’re facing. A toilet that clogs alone is usually just the toilet, while drains on two floors faltering together means the main line, the one pipe they all empty into. Clearing that sleeve or mat completely restores full flow and buys a long stretch before the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Fairfield',
@@ -58,7 +58,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'What keeps causing clogs in the same drain in Fairfield?',
-        a: 'Leftovers, mostly. A quick fix shoves through the grease, hair, soap and food but leaves the coating behind, and it regrows. Less often the culprit is roots or a cracked, sagging run of pipe where waste piles up. A camera look settles it.',
+        a: 'Leftover buildup, mostly. A quick fix shoves a path through the grease, hair, soap and food but leaves the coating on the pipe walls, and the clog regrows from it. Less often the culprit is roots or a cracked, sagging run of pipe where waste piles up, and since those look alike from the drain, a camera look settles which one you have.',
       },
     ],
   },

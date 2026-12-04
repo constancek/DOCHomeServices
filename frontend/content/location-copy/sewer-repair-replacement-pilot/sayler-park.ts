@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'At the western tip of Cincinnati, Sayler Park was half built before the Second World War, and Census figures date about half its homes to 1939 or earlier. A lateral from then is typically clay or cast iron, and close to a century of root growth and rust has gone to work on it. Most homes stand alone, each with a private pipe to the street, while four in ten households rent. Our plumber scopes the run before quoting, and you hold the written number before any yard is opened.',
   emergencyParagraph:
-    'Sewage creeping back across a basement floor in Sayler Park should empty the room, starting with infants, toddlers and anybody with a fragile immune system. Leave sinks and toilets unused. MSD wants backups inside City of Cincinnati limits reported within 48 hours. Most of our sewer calls get a plumber at the door that same day, Saturdays and Sundays included.',
+    'Sewage creeping back across a basement floor in Sayler Park should empty the room, starting with infants, toddlers and anybody with a fragile immune system. Leave sinks and toilets unused so no more water joins it. MSD wants backups inside City of Cincinnati limits reported within 48 hours, so make that call too. Most of our sewer calls get a plumber at the door that same day, Saturdays and Sundays included.',
   commonIntro:
     'In Sayler Park, houses from before the war usually show lateral trouble in one of these four ways.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Sewer Repair',
     whyParagraph:
-      'No price comes before a licensed plumber has threaded the scope, replayed it with you and pointed to where your stretch of pipe meets the public one. City code governs the work, and the scope gets the last look.',
+      'No price comes before a licensed plumber has threaded the scope, replayed it with you and pointed to where your stretch of pipe meets the public one. The repair is done to city code, and when it is finished the camera goes back down for the last look.',
     sharedFaqs: [
       {
         q: 'What are the signs my main sewer line in Sayler Park is going?',
-        a: 'Drains acting up together. A basement drain bubbling when the upstairs toilet flushes, or the tub backing up as the washer runs, points to the main. One slow sink alone is usually only that sink. A sewer smell outside is another main-line warning.',
+        a: 'Drains acting up together. A basement drain bubbling when the upstairs toilet flushes, or the tub backing up as the washer runs, points to the main, because those fixtures only meet in that one pipe. A sewer smell outside is another main-line warning. One slow sink alone, by contrast, is usually only that sink.',
       },
       {
         q: 'What does sewer line repair cost in Sayler Park?',

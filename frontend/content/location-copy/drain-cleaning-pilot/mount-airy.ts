@@ -14,7 +14,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'My apartment kitchen sink keeps backing up in Mount Airy. Whom do I tell?',
-      a: 'Tell the leasing office or landlord, who schedules and covers the visit. In Ohio, a landlord must keep supplied plumbing fixtures in good and safe working order under ORC 5321.04 (A)(4). Our work is drains, not leases. Leave the disposal and dishwasher off until the sink is cleared.',
+      a: 'Tell the leasing office or landlord, who schedules and covers the visit. In Ohio, a landlord must keep supplied plumbing fixtures in good and safe working order under ORC 5321.04 (A)(4), and our work is the drain, not the lease. While you wait, leave the disposal and dishwasher off, since both empty into that same sink and will only push more water up.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Airy',
-        body: 'Across Mount Airy, kitchens produce the most stoppages, as frying oil, rice and disposal slurry cling to the pipe. In a big complex, one riser may collect that waste from every kitchen stacked over it, so a neighbor’s supper can end up in your sink. Bathrooms follow, with hair and soap film tightening tub and vanity drains, and toilets that refuse to flush often hint at the main beyond. When several fixtures misbehave together, the house or building main is where the roots in older lots tend to settle. Lifting the shower strainer and plunging handles a hair clog. Professional cleaning returns full flow and wipes out the residue.',
+        body: 'Across Mount Airy, kitchens produce the most stoppages, as frying oil, rice and disposal slurry cling to the pipe. In a big complex, one riser may collect that waste from every kitchen stacked over it, so a neighbor’s supper can end up in your sink. Bathrooms follow, with hair and soap film tightening tub and vanity drains, and toilets that refuse to flush often hint at the main beyond. When several fixtures misbehave together, the house or building main is where the roots in older lots tend to settle. A slow shower on its own is often just hair, and lifting the strainer and plunging handles that. When the trouble runs deeper, professional cleaning returns full flow and wipes out the residue.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Airy',

@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Half the houses in Independence were built in 2000 or later, and Census figures put the typical one at 1999, so the pipe inside is rarely the weak point. Trouble usually starts at a crimp ring on plastic tubing, a push fitting, the connections on a water heater or an outdoor spigot that froze. More than eight in ten homes are detached houses, which means the owner is the one who calls us. We name the failed part and write down a flat rate before any drywall is touched.',
   emergencyParagraph:
-    'A plastic or copper supply line that lets go behind drywall keeps running until the main valve is shut. Soggy framing breeds mold, which people with asthma notice first. When January lows sit near 23°F, spigots and pipes along exterior walls are first to freeze. Most burst lines in Independence see a plumber that same day, weekends too.',
+    'A plastic or copper supply line that lets go behind drywall keeps running until the main valve is shut, and the soggy framing it leaves breeds mold, which people with asthma notice first. Winter raises the odds, because when January lows sit near 23°F, spigots and pipes along exterior walls are first to freeze. Most burst lines in Independence see a plumber that same day, weekends too.',
   commonIntro:
     'In the newer neighborhoods of Independence, a pipe problem usually begins small and close to a fixture.',
   localFaqs: [

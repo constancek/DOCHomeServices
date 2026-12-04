@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mount Auburn',
-        body: 'Climbing a towering Victorian front in the cold is where holiday decorating gets genuinely risky, which is why our crew handles every rung while your household watches from the sidewalk. We start on site, sketch the layout with you and agree the price. Install comes next, and most homes are a single day. Each anchor is set to stand up to wind and winter storms. NOAA puts the typical January low near 23°F, and with ice on the roof, roof work is off. Reserve ahead, because the calendar fills from November.',
+        body: 'Climbing a towering Victorian front in the cold is where holiday decorating gets genuinely risky, which is why our crew handles every rung while your household watches from the sidewalk. We start on site, sketch the layout with you and agree the price, and the install comes next, a single day for most homes. Each anchor is set to stand up to wind and winter storms. Weather sets limits for us too: NOAA puts the typical January low near 23°F, and with ice on the roof, roof work is off. Reserve ahead, because the calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Auburn',
-        body: 'Houses this old tend to have scarce exterior outlets, so the load gets divided over several circuits before a single clip goes up, each outdoor run gets GFCI protection and every joint is weather-rated. If a stretch goes black, press the GFCI reset and glance at the breaker, then unplug any string whose plug feels warm. Breakdowns mid-season bring us back, and teardown is booked at the outset.',
+        body: 'Houses this old tend to have scarce exterior outlets, so the load gets divided over several circuits before a single clip goes up, each outdoor run gets GFCI protection and every joint is weather-rated. If a stretch goes black later, press the GFCI reset and glance at the breaker, then unplug any string whose plug feels warm. A breakdown those checks don’t clear brings us back mid-season, and the teardown is booked at the outset so the lights come down on schedule.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Holiday Lighting',

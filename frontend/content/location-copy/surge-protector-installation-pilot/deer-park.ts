@@ -27,15 +27,15 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Deer Park',
-        body: 'In Deer Park, the argument for a protector at the breaker box rests on equipment far younger than the house, such as a replacement gas furnace, central air, a front-load washer and a fridge with an electronic control. Storms account for some damage. Most comes from routine spikes when the utility switches or a big appliance cycles, each one shaving a bit off those boards. Stopping that at the box keeps the equipment working longer and makes a fire from a voltage spike less likely, and a thunderstorm turns into something you can sleep through.',
+        body: 'In Deer Park, the argument for a protector at the breaker box rests on equipment far younger than the house, such as a replacement gas furnace, central air, a front-load washer and a fridge with an electronic control. Storms account for some damage, but most comes from routine spikes when the utility switches or a big appliance cycles, each one shaving a bit off those boards. Stopping that at the box keeps the equipment working longer and makes a fire from a voltage spike less likely, and a thunderstorm turns into something you can sleep through.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Deer Park',
-        body: 'Roughly one home in four in Deer Park is rented. For a tenant whose best electronics are a flat-screen and a work laptop, a heavy-duty strip does the job with no landlord involved. A protector in the panel is for the owner whose house holds central air, a gas furnace run by a control board, a newer washer and dryer and lots of connected gadgets, with strips left on the TV and desk. Flicker, or a breaker that won’t quit tripping, may come from a loose splice or a tired panel, and we hunt for that first. Old strips that took a big jolt may be done.',
+        body: 'Roughly one home in four in Deer Park is rented, and for a tenant whose best electronics are a flat-screen and a work laptop, a heavy-duty strip does the job with no landlord involved. A protector in the panel is for the owner whose house holds central air, a gas furnace run by a control board, a newer washer and dryer and lots of connected gadgets, with strips left on the TV and desk as a second layer. Flicker, or a breaker that won’t quit tripping, may come from a loose splice or a tired panel, and we hunt for that before fitting anything. Look over the strips you already own as well, because old ones that took a big jolt may be done.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Deer Park',
-        body: 'The box needs a vacant slot where the protector can sit properly, and older boxes in Deer Park are often packed. A full or failing one gets priced separately, and going ahead is up to you (see Electrical Panel Replacement). We follow local code and the manufacturer’s directions. In Deer Park, electrical permits and inspections run through Inspection Bureau, Inc. (IBI), and we take care of both.',
+        body: 'The box needs a vacant slot where the protector can sit properly, and older boxes in Deer Park are often packed full. If yours is full or failing, that work gets priced separately and going ahead is up to you (see Electrical Panel Replacement). The install itself follows local code and the manufacturer’s directions, and since electrical permits and inspections in Deer Park run through Inspection Bureau, Inc. (IBI), we take care of both.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Surge Protection',

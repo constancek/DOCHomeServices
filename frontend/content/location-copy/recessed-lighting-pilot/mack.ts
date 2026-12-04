@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'In Mack, the ridge-top streets filled in mostly during the 1980s and 1990s, which turns recessed lighting into an attic-down job. Census figures give a typical build year of 1981, and almost all homes are owner-occupied, detached houses. Expect drywall, insulation over the top floor and a basement still waiting to be finished. These ceilings open far more easily than plaster. Every can gets drawn on the ceiling, and a flat price is settled before we cut.',
+    'In Mack, the ridge-top streets filled in mostly during the 1980s and 1990s, which turns recessed lighting into an attic-down job. Census figures give a typical build year of 1981, and almost all homes are owner-occupied, detached houses. Expect drywall, insulation over the top floor and a basement still waiting to be finished, and those drywall ceilings open far more easily than plaster. Every can gets drawn on the ceiling, and a flat price is settled before we cut.',
   commonIntro:
     'Off Bridgetown Road, the houses in Mack are mostly from the eighties and nineties, and owners ask us to light these rooms:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mack',
-        body: 'Plenty of homes in Mack still have builder lighting, one dome a room and lamps for the rest. Swap the bulb, try the switch, check the breaker and see whether your dimmer is rated for LED. If the space stays dim, we watch how it’s used and peek into the attic, then plot the cans, choose housings, run cable, mount each light and test. Spacing is what people notice, since wide gaps leave dark patches and tight clusters bleach the room. We point the light at counters, couches and walkways, then suggest a fixture count.',
+        body: 'Plenty of homes in Mack still have builder lighting, one dome a room and lamps for the rest. Before blaming the layout, swap the bulb, try the switch, check the breaker and see whether your dimmer is rated for LED. If the space stays dim after that, we watch how it’s used and peek into the attic, then plot the cans, choose housings, run cable, mount each light and test. Spacing is what people notice, since wide gaps leave dark patches and tight clusters bleach the room, so we point the light at counters, couches and walkways and suggest a fixture count to match.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mack',
@@ -39,7 +39,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Mack',
-        body: 'With LED cans, a kitchen in Mack gets even light over the counters and range. Each one uses a small share of an old bulb’s power and runs for years, so the ladder can live in the garage. Downstairs, a new family room feels open. Stairs and halls get steady light underfoot. Bathrooms take a damp-listed trim, and a fireplace wall or cabinet top can get accent cans.',
+        body: 'With LED cans, a kitchen in Mack gets even light over the counters and range. Each one uses a small share of an old bulb’s power and runs for years, so the ladder can live in the garage. The same cans work through the rest of the house: downstairs they make a new family room feel open, and on stairs and in halls they give steady light underfoot. Bathrooms take a damp-listed trim, and a fireplace wall or cabinet top can get accent cans.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will recessed lighting cost in Mack?',
-        a: 'Once the layout is sketched, you get one flat rate. Can count, how easily we reach the attic or ceiling and the cable run set it. Lighting open basement joists costs less than cutting finished drywall, and qualifying homeowners can finance.',
+        a: 'You get one flat rate once the layout is sketched. That rate is set by the can count, how easily we can reach the attic or ceiling, and how far the cable has to run. In Mack, lighting open basement joists costs less than cutting into finished drywall, because the cable can run without opening a ceiling, and qualifying homeowners can finance.',
       },
       {
         q: 'Is it safe to put a recessed light over a shower in Mack?',

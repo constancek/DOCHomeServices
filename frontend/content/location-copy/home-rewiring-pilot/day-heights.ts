@@ -27,7 +27,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Day Heights',
-        body: 'Safety and headroom are what a rewire buys a house in Day Heights. Insulation from the 1950s and 1960s gets brittle and terminals loosen, so circuits that behaved for decades can begin to run hot, and bad wiring is one of the main reasons homes catch fire. New circuits carry a modern kitchen, a replacement furnace or heat pump, and bigger appliances with nothing overloaded. Trading aluminum for copper ends the loose, hot splices it causes. You come out on current code, wired for smart devices and new lighting, with a stronger listing when the house goes up for sale.',
+        body: 'Safety and headroom are what a rewire buys a house in Day Heights. Insulation from the 1950s and 1960s gets brittle and terminals loosen, so circuits that behaved for decades can begin to run hot, and bad wiring is one of the main reasons homes catch fire. Fresh wiring removes that risk, and trading aluminum for copper ends the loose, hot splices aluminum causes. The new circuits also carry a modern kitchen, a replacement furnace or heat pump, and bigger appliances with nothing overloaded. You come out on current code, wired for smart devices and new lighting, with a stronger listing when the house goes up for sale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Day Heights',
@@ -40,7 +40,7 @@ export const dayHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who bond each new circuit to ground and keep the load even across the panel take every job. Work follows current code, and you approve scope and a flat price first.',
+      'Every job is taken by licensed electricians who bond each new circuit to ground and keep the load even across the panel. The work follows current code, and before any of it starts you approve the scope and a flat price.',
     sharedFaqs: [
       {
         q: 'How is the price of rewiring set in Day Heights?',

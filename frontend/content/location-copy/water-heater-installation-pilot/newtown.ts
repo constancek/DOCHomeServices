@@ -4,13 +4,13 @@ export const newtown: LocationServiceCopy = {
   localParagraph:
     'Most replacements in Newtown are simple, but the house decides how simple. Census figures put the median home here at 1989, so a lot of tanks sit in a garage or utility room and swap out cleanly. Another 21.6% predate 1940, and those keep the heater in a basement with older venting, old shutoff valves and narrow stairs to carry a tank down. If a thermocouple or relief valve is the only problem, we’ll repair it instead. You approve the installed price before we start.',
   emergencyParagraph:
-    'Water pooling under the heater: close the cold line where it enters the top, and cut its gas or power. The faintest gas smell: outside you go, lights untouched, gas company called from the street. A sounding carbon monoxide alarm empties the house. Infants, older relatives and anyone sick are seen first. Same-day replacement on most calls, weekends too.',
+    'If water is pooling under the heater, close the cold line where it enters the top and cut its gas or power. If you catch even the faintest gas smell, go outside without touching any lights and call the gas company from the street, and if a carbon monoxide alarm sounds, everyone leaves the house. Calls involving infants, older relatives or anyone sick are seen first, and most calls get same-day replacement, weekends too.',
   commonIntro:
     'In Newtown the call usually comes from a newer garage install or an older basement one. These are the signs we see before a replacement:',
   localFaqs: [
     {
       q: 'My basement near Crull Street flooded. Does the water heater need replacing?',
-      a: 'If river or sewer water reached the burner, the controls or the jacket insulation, plan on a new one. The village saw about 80 homes take water in 2018, and tanks in those basements were the first casualty. Don’t relight it. We check the gas valve and burner and tell you straight.',
+      a: 'If river or sewer water reached the burner, the controls or the jacket insulation, plan on a new one. The village saw about 80 homes take water in 2018, and tanks in those basements were the first casualty. Until it has been checked, don’t relight it. We look over the gas valve and burner and tell you straight whether it can stay.',
     },
     {
       q: 'Who handles the permit for a new water heater in Newtown?',
@@ -29,7 +29,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Newtown',
-        body: 'Newer garage installs and pre-war basement ones gain different things from a replacement. In the garages, it’s mostly faster recovery, so the last shower of a busy morning stays hot, and a temperature that doesn’t wander. In the basements built before 1940, it’s valves: a shutoff that will actually close and a relief valve that hasn’t seized, plus connectors and a flue we’ve refit ourselves. If your basement took water in 2018, a new tank can go on a stand. Either way the leak risk drops.',
+        body: 'Newer garage installs and pre-war basement ones gain different things from a replacement. In the garages, it’s mostly faster recovery, so the last shower of a busy morning stays hot, and a temperature that doesn’t wander. In the basements built before 1940, it’s valves: a shutoff that will actually close and a relief valve that hasn’t seized, plus connectors and a flue we’ve refit ourselves, and if your basement took water in 2018, a new tank can go on a stand. In either setting the leak risk drops.',
       },
       {
         title: 'Choosing the Right New Water Heater in Newtown',
@@ -42,7 +42,7 @@ export const newtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Water Heater Installation',
     whyParagraph:
-      'We carry tanks down old basement stairs and swap them in tidy garages all over Newtown. Licensed, background-checked technicians, one flat price you approve, and a satisfaction guarantee on the job.',
+      'We carry tanks down old basement stairs and swap them in tidy garages all over Newtown. Either way, the job is done by licensed, background-checked technicians at one flat price you approve, and it comes with a satisfaction guarantee.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Newtown?',

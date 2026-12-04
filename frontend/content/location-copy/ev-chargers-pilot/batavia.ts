@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia has been the Clermont County seat since 1824, and its village housing shows that age, with a Census median of 1955 and about six homes in ten built before 1960. Houses from the 1940s and 50s were wired for far less than today’s kitchens, so many have had circuits tacked on until no slots remain. Roughly two households in five rent. We look inside that panel and tally the load first, admit it when a Level 1 cord is fine, and settle the price before a wire is run.',
+    'Batavia has been the Clermont County seat since 1824, and its village housing shows that age, with a Census median of 1955 and about six homes in ten built before 1960. Houses from the 1940s and 50s were wired for far less than today’s kitchens, so many have had circuits tacked on until no slots remain. Roughly two households in five rent, and whether you own the house or manage it, we look inside that panel and tally the load first, admit it when a Level 1 cord is fine, and settle the price before a wire is run.',
   commonIntro:
     'Older village houses and apartment buildings lead to charger calls like these in Batavia:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Batavia',
-        body: 'In Batavia, a Level 2 charger in the house means the morning drive starts on a full battery, because a night on a 240-volt circuit restores much more range than a cord on a wall outlet ever could. You skip the trip to a public station and the wait for an open plug. Charging at your own place is often less expensive than public charging, and many utilities set lower off-peak rates, so ask yours. A professional install puts the right breaker, wire size and grounding on the circuit so a 1950s panel isn’t strained. Chargers are also catching the eye of buyers.',
+        body: 'In Batavia, a Level 2 charger in the house means the morning drive starts on a full battery, because a night on a 240-volt circuit restores much more range than a cord on a wall outlet ever could. It also takes away the trip to a public station and the wait for an open plug. Charging at your own place is often less expensive than public charging, and many utilities set lower off-peak rates, so ask yours what it offers. The circuit still has to be right, and a professional install puts the correct breaker, wire size and grounding on it so a 1950s panel isn’t strained. A charger done properly also catches the eye of buyers when the house goes up for sale.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Batavia',
-        body: 'In Batavia, short-trip drivers sometimes never outgrow the Level 1 cord, as long as the car sleeps near a dependable outlet. That cord pulls ordinary 120-volt current and gives back only a few miles of range per hour, which is fine for errands around the village, and we’ll be upfront when that describes you. Daily commuters and families with two EVs generally need Level 2 on its own 240-volt circuit. Check whether the cord’s outlet shares its breaker with other rooms, and don’t feed the cord through an extension cord or an outlet that wobbles or warms. A car that lives at the curb usually can’t use a home charger.',
+        body: 'In Batavia, short-trip drivers sometimes never outgrow the Level 1 cord, as long as the car sleeps near a dependable outlet. That cord pulls ordinary 120-volt current and gives back only a few miles of range per hour, which is fine for errands around the village, and we’ll be upfront when that describes you. Daily commuters and families with two EVs generally need Level 2 on its own 240-volt circuit. If you stick with the cord, check whether its outlet shares a breaker with other rooms, and don’t feed it through an extension cord or an outlet that wobbles or warms, since it draws steadily through the night. Home charging of either kind assumes off-street parking, because a car that lives at the curb usually can’t use a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Batavia',
@@ -44,7 +44,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does one charger install cost more than another in Batavia?',
-        a: 'Our flat rate, quoted after an electrician has seen your panel, reflects which charger you want, the run of wire from the panel to where you park, and whether that panel needs work. In older village houses the panel tends to be the biggest variable. You approve the figure first, and financing is available.',
+        a: 'The price moves with which charger you want, how far the wire has to run from the panel to where you park, and whether that panel needs work before it can carry the load. In older village houses the panel tends to be the biggest variable, which is why an electrician looks at it before we give you a flat rate. You approve that figure first, and financing is available.',
       },
       {
         q: 'Does a charger install take all day in Batavia?',

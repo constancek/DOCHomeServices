@@ -14,7 +14,7 @@ export const mountRepose: LocationServiceCopy = {
     },
     {
       q: 'Do you work on oil furnaces in Mount Repose?',
-      a: 'Yes. A small share of Mount Repose houses still burn fuel oil, and those furnaces need different care than gas ones: the nozzle, oil filter and burner have to be clean to fire properly. If an oil furnace smokes or you smell fumes, shut it off at the switch and call us.',
+      a: 'Yes. A small share of houses in Mount Repose still burn fuel oil, and those furnaces need different care than gas ones: the nozzle, oil filter and burner have to be clean to fire properly. If an oil furnace smokes or you smell fumes, shut it off at the switch and call us.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some no-heat calls end before we arrive. Check that the thermostat says heat and has fresh batteries, the furnace switch is on, the breaker is up, the filter is clean and the blower door is seated, because a loose door stops most furnaces cold. Call us when the burners light and quit, an electric furnace blows tepid air, or an oil burner smokes. Gas smell: leave lights and switches alone, don’t relight it, get out and call the gas company. Carbon monoxide alarm: everyone outside before anything else. We diagnose, walk you through it, give a price you approve and run the heat to confirm.',
+        body: 'Some no-heat calls end before we arrive. Check that the thermostat says heat and has fresh batteries, the furnace switch is on, the breaker is up, the filter is clean and the blower door is seated, because a loose door stops most furnaces cold. Call us when the burners light and quit, an electric furnace blows tepid air, or an oil burner smokes. If you smell gas, leave lights and switches alone, don’t relight it, get out and call the gas company. If the carbon monoxide alarm sounds, get everyone outside before anything else. Once we’re there, we diagnose, walk you through it, give a price you approve and run the heat to confirm.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Repose?',
@@ -38,7 +38,7 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Repose Homeowners Call Us',
     whyParagraph:
-      'Most Mount Repose houses belong to the people living in them, and they heat with gas, electricity or oil. We work on all three, explain what failed in plain terms, and the flat price is yours to approve first.',
+      'Most houses in Mount Repose belong to the people living in them, and they heat with gas, electricity or oil. We work on all three, explain what failed in plain terms, and leave the flat price for you to approve first.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Mount Repose?',

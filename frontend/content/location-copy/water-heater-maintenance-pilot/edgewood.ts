@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Single-family houses are nearly the whole picture in Edgewood: Census figures count 94.3% of homes here as detached, with the median home built in 1976. So our visits usually mean a tank in the basement or garage of a 1960s or 1970s house, a drain spigot that hasn’t turned in a while, an anode to inspect and a relief valve to exercise. Rentals are scarce, so it’s nearly always the owner who books. The charge is agreed first, and if the tank isn’t worth the spend, we’ll tell you.',
+    'Single-family houses are nearly the whole picture in Edgewood: Census figures count 94.3% of homes here as detached, with the median home built in 1976. Our visits usually mean a tank in the basement or garage of a 1960s or 1970s house, with a drain spigot that hasn’t turned in a while, an anode to inspect and a relief valve to exercise. Because rentals are scarce, it’s nearly always the owner who books, and the owner is who we agree the charge with before any of that work starts. If the tank isn’t worth the spend, we’ll tell you at that point.',
   commonIntro:
     'Owners in Edgewood typically spot one of these before they book:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Edgewood',
-        body: 'The heart of it is emptying the tank and washing out the crust at the bottom. Every water supply deposits minerals there, and the burner or elements heat through that crust, which is where the popping and the shorter showers come from. Next we pull the anode rod, a piece designed to corrode so the steel shell holds up, and quote a new rod if it’s down to wire. We lift the relief valve and watch it reseat. Gas tanks get a look at burner, pilot, vent and gas joint; electric tanks get elements and thermostats tested. Shutoffs get turned to prove they still close. You approve every repair first.',
+        body: 'The heart of it is emptying the tank and washing out the crust at the bottom. Every water supply deposits minerals there, and the burner or elements have to heat through that crust, which is where the popping and the shorter showers come from. With the tank drained, we pull the anode rod, a piece designed to corrode so the steel shell holds up, and quote a new rod if it’s down to wire. We lift the relief valve and watch it reseat, because that valve is the tank’s release if pressure builds. The rest depends on the fuel: gas tanks get a look at burner, pilot, vent and gas joint, while electric tanks get elements and thermostats tested. Last, we turn the shutoffs to prove they still close, and you approve every repair before we make it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -52,7 +52,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'Could I just drain the water heater myself?',
-        a: 'You can open the spigot and let out some water between our visits if you’re comfortable doing it. We’d take over where there’s real risk: an aging drain valve that may not close again, anything near the gas burner, and the relief valve check.',
+        a: 'Yes, you can open the spigot and let out some water between our visits if you’re comfortable doing it. Where we’d take over is the part with real risk: an aging drain valve that may not close again, anything near the gas burner, and the relief valve check.',
       },
     ],
   },

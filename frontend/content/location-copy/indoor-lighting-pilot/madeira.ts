@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Madeira',
-        body: 'A house built around one center light per room can feel dim even with bright bulbs, so we plan the whole house together. The kitchen gets task light at the counters, which a lone ceiling fixture can never deliver. The living room gets layered light, an ambient layer for the room and accent light on artwork, a reading chair or built-in shelves. Recessed lights brighten the long hallway to the bedrooms without hot spots. Baths and bedrooms get fixtures in keeping with a mid-century house, and the basement gets even coverage. A light that quits is worth a new bulb and a breaker check first.',
+        body: 'A house built around one center light per room can feel dim even with bright bulbs, so we plan the whole house together. The kitchen gets task light at the counters, which a lone ceiling fixture can never deliver. The living room gets layered light, an ambient layer for the room and accent light on artwork, a reading chair or built-in shelves. Recessed lights brighten the long hallway to the bedrooms without hot spots. Baths and bedrooms get fixtures in keeping with a mid-century house, and the basement gets even coverage. In the meantime, a light that quits is worth a new bulb and a breaker check before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Madeira',
-        body: 'Eisenhower-era wiring usually still works in Madeira, though not with today’s lighting in mind. Pull an old fixture in the oldest houses and you may find a box with nothing to bond a ground to, which trims the fixture list. Open a switch box of that vintage and the neutral is often absent, leaving plenty of smart switches blank. Each problem is fixable, ideally before you shop. If a kitchen or basement wants a fresh circuit or updated wiring, you get the scope and price first. We study how the room gets used, plan the run, install, splice to current code, pull the permit where one is needed and test.',
+        body: 'Eisenhower-era wiring usually still works in Madeira, though not with today’s lighting in mind. Pull an old fixture in the oldest houses and you may find a box with nothing to bond a ground to, which trims the fixture list. Open a switch box of that vintage and the neutral is often absent, leaving plenty of smart switches blank. Each problem is fixable, and it’s better to learn about it before you shop. Bigger changes follow the same rule: if a kitchen or basement wants a fresh circuit or updated wiring, you get the scope and price first. Then we study how the room gets used, plan the run, install, splice to current code, pull the permit where one is needed and test.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Madeira',
-        body: 'Plenty of mid-century fixtures in Madeira still take inefficient bulbs, and the kitchen and family room usually stay lit through the evening. LED fixtures draw less electricity and outlast older bulbs, so they suit those rooms and shrink the upkeep. We pick LED fixtures that sit comfortably with the look of a mid-century house rather than fighting it. Kitchens and family rooms are usually where we begin.',
+        body: 'Plenty of mid-century fixtures in Madeira still take inefficient bulbs, and the kitchen and family room usually stay lit through the evening, so those rooms are usually where we begin. LED fixtures draw less electricity and outlast older bulbs, which shrinks the upkeep in the rooms that run longest. We pick LED fixtures that sit comfortably with the look of a mid-century house rather than fighting it.',
       },
     ],
     whyTitle: 'Why Mid-Century Homeowners in Madeira Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const madeira: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Madeira?',
-        a: 'Your fixture picks set part of it. The rest comes from how the boxes look once opened, any fresh circuit or rewiring, and how many rooms are on the list. After a look, one flat rate goes to you for approval before work starts, and qualifying homeowners can finance it.',
+        a: 'Your fixture picks set part of the cost. The rest comes from what we find once the boxes are opened, whether a fresh circuit or rewiring is needed, and how many rooms are on the list. After a look, we send one flat rate for your approval before work starts, and qualifying homeowners can finance it.',
       },
       {
         q: 'What lighting does each room of a mid-century house in Madeira need?',

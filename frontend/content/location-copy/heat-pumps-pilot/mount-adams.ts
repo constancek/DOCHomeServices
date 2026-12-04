@@ -37,7 +37,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mount Adams?',
-        body: 'Judge the equipment, not the building. Mount Adams houses are mostly far older than the heat pumps in them, so the address tells you little. On a recent unit, a contactor or a fan motor is a quick fix. A compressor that won’t restart, or refrigerant that seeps out again after a recharge, is when we hand the owner a replacement price next to the repair price. Landlords with several heat pumps of one age can stagger replacements instead of waiting for each to fail. On the electric bill, a jump during ordinary weather points to the backup strips. We pull the permit.',
+        body: 'Judge the equipment, not the building. Mount Adams houses are mostly far older than the heat pumps in them, so the address tells you little. On a recent unit, a contactor or a fan motor is a quick fix. A compressor that won’t restart, or refrigerant that seeps out again after a recharge, is when we hand the owner a replacement price next to the repair price, and landlords with several heat pumps of one age can stagger replacements instead of waiting for each to fail. The electric bill is worth watching too, since a jump during ordinary weather points to the backup strips. If you replace, we pull the permit.',
       },
     ],
     whyTitle: 'Why Mount Adams Landlords and Tenants Call Us',
@@ -54,7 +54,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'Why does my Mount Adams heat pump blow cool air?',
-        a: 'A heat pump’s air is warm rather than hot, which can feel cool if you grew up with a gas furnace. That’s expected. Cold air from the vents, with an iced or motionless outdoor unit, means a repair. Tenants should report it instead of opening the cabinet.',
+        a: 'Usually because a heat pump’s air is warm rather than hot, which can feel cool if you grew up with a gas furnace, and that is expected. Cold air from the vents, with an iced or motionless outdoor unit, is different and means a repair. Tenants should report it to the landlord instead of opening the cabinet.',
       },
     ],
   },

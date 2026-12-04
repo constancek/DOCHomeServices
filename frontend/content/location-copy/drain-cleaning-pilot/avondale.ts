@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Most drain calls in Avondale are in apartment buildings along Reading Road and Burnet Avenue, or in older houses on the side streets. By Census figures, three in four households rent and nearly two in three homes are in buildings of three or more units, where a clog in one unit can show up in another through a shared stack. Over four in ten homes predate 1940. This page is for owners, landlords, associations and tenants, who report to management. Owners approve our flat rate before work.',
+    'Most drain calls in Avondale are in apartment buildings along Reading Road and Burnet Avenue, or in older houses on the side streets. By Census figures, three in four households rent and nearly two in three homes are in buildings of three or more units, where a clog in one unit can show up in another through a shared stack. Over four in ten homes predate 1940. This page is for owners, landlords and associations, who approve our flat rate before work, and for tenants, who report problems to management.',
   emergencyParagraph:
-    'Sewage backing into a basement or ground-floor tub in Avondale is a health risk, worst for babies, young kids and people with weak immune systems, and it seeps into drywall and floors. Stop running water. MSD asks City of Cincinnati residents to report a sewer backup within 48 hours. Most are cleared the same day, weekends included.',
+    'Sewage backing into a basement or ground-floor tub in Avondale is a health risk, worst for babies, young kids and people with weak immune systems, and it seeps into drywall and floors. Stop running water so nothing more goes down the line, and keep in mind that MSD asks City of Cincinnati residents to report a sewer backup within 48 hours. Most are cleared the same day, weekends included.',
   commonIntro:
     'In the Reading Road apartment buildings and the older houses near the Zoo, these signs bring most of our calls in Avondale.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Avondale',
-        body: 'In Avondale, kitchen lines lead the list, because grease and food waste from several apartments can feed into one shared pipe. Bathrooms come next, as hair and soap cling to the walls of older drains. A single plugged toilet is usually just that fixture. When several drains act up at once, or the downstairs unit floods while the floor above runs water, the clog is in the main line or the shared stack. Clearing it fully restores the flow, removes the buildup and ends the odors. For one slow sink, clear the strainer and try a plunger first.',
+        body: 'In Avondale, kitchen lines lead the list, because grease and food waste from several apartments can feed into one shared pipe. Bathrooms come next, as hair and soap cling to the walls of older drains. A single plugged toilet is usually just that fixture. When several drains act up at once, or the downstairs unit floods while the floor above runs water, the clog is in the main line or the shared stack. Clearing it fully restores the flow, removes the buildup and ends the odors. If it’s only one slow sink, clear the strainer and try a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Avondale',

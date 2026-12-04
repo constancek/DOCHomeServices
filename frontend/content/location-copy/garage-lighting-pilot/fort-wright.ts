@@ -27,7 +27,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Fort Wright',
-        body: 'For a garage in Fort Wright, we tend to specify LED shop fixtures or low-profile ceiling panels above the parking and workout zones, plus a task lamp where bikes or tools get worked on. The January normal low at CVG sits near 23°F (NOAA 1991 to 2020 normals), and an unheated attached garage isn’t far behind, so cold-rated models are the only kind we hang. They’re bright on little power, stay cool next to equipment and comfortably outlive old incandescents. If one goes dark, test the bulb, the switch and the breaker before anything else. From there we plan around your routine and wiring, mount, test and confirm code.',
+        body: 'For a garage in Fort Wright, we tend to specify LED shop fixtures or low-profile ceiling panels above the parking and workout zones, plus a task lamp where bikes or tools get worked on. The January normal low at CVG sits near 23°F (NOAA 1991 to 2020 normals), and an unheated attached garage isn’t far behind, so cold-rated models are the only kind we hang. They’re bright on little power, stay cool next to equipment and comfortably outlive old incandescents. The layout follows your routine and the wiring already there, and once it’s planned we mount, test and confirm code. Later on, if one goes dark, test the bulb, the switch and the breaker before anything else.',
       },
       {
         title: 'Garage Lighting Layouts in Fort Wright',
@@ -35,7 +35,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Fort Wright',
-        body: 'Outside, a fixture built for rain and frost above the garage door and motion-triggered lighting along the drive and front walk get you parked and indoors after dark. A garage running a rowing machine, a spare fridge and fresh lights can overwhelm its circuit, so we add a dedicated one where it’s needed and quote it in advance. Equipment receptacles slot into that same trip, which avoids a return visit and permit. Where a permit applies, we pull it.',
+        body: 'Outside, a fixture built for rain and frost above the garage door, plus motion-triggered lighting along the drive and front walk, gets you parked and indoors after dark. Inside, a garage running a rowing machine, a spare fridge and fresh lights can overwhelm its circuit, so we add a dedicated one where it’s needed and quote it in advance. Equipment receptacles slot into that same trip, which avoids a return visit and a second permit, and where a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Garage Lighting',

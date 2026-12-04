@@ -27,7 +27,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Bond Hill',
-        body: 'On a basement furnace in Bond Hill, we work from the air side to the fire side. Air side: the filter, replaced if dirty, then the blower motor and wheel, checked and cleaned. Controls: the thermostat, the wiring connections, and the high-limit, flame rod and pressure switch, each proven. Fire side: igniter, burners and flame, the heat exchanger inspected for cracks, and the flue followed to the chimney. One complete heat call, thermostat to blower-off, proves it all works together. In a double, both furnaces get the same visit. Repairs are priced before anything is touched, and you choose which go ahead.',
+        body: 'On a basement furnace in Bond Hill, we work from the air side to the fire side. We start with the filter, replaced if dirty, then check and clean the blower motor and wheel. The controls come next, with the thermostat, the wiring connections, and the high-limit, flame rod and pressure switch each proven in turn. On the fire side we watch the igniter, burners and flame, inspect the heat exchanger for cracks and follow the flue to the chimney. One complete heat call, thermostat to blower-off, proves it all works together. In a double, both furnaces get the same visit. Repairs are priced before anything is touched, and you choose which go ahead.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',

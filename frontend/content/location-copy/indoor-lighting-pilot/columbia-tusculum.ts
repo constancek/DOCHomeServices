@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Columbia-Tusculum',
-        body: 'LED fixtures draw less electricity and outlast older bulbs. In Columbia-Tusculum that helps both kinds of house, the old one with fixtures still on inefficient bulbs and the newer one whose big rooms stay lit all evening. Lighter upkeep counts most where a fixture is hard to reach, over a stairwell or high on a tall ceiling. We choose LED fixtures that fit each room’s style.',
+        body: 'LED fixtures draw less electricity and outlast older bulbs, and in Columbia-Tusculum that helps both kinds of house: the old one with fixtures still on inefficient bulbs and the newer one whose big rooms stay lit all evening. Lighter upkeep counts most where a fixture is hard to reach, over a stairwell or high on a tall ceiling, because every bulb change there means hauling out a ladder. Saving power doesn’t mean giving up looks, since we choose LED fixtures that fit each room’s style.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Indoor Lighting',
@@ -48,7 +48,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'How should the lighting change from one room to the next?',
-        a: 'It should follow what you do in each. Kitchens need focused light where you prepare food, living rooms want ambient and accent light in layers, and basements and garages want even coverage. Bathrooms want clear light at the mirror. It all goes into one layout before anything is ordered.',
+        a: 'It should follow what you do in each. Kitchens need focused light where you prepare food, bathrooms want clear light at the mirror, living rooms want ambient and accent light in layers, and basements and garages want even coverage. We work every room into one layout before anything is ordered, so the fixtures and switching make sense together across the house.',
       },
       {
         q: 'What’s different about relighting an older house in Columbia-Tusculum?',

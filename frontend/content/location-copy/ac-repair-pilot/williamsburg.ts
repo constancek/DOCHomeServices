@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg houses range from before 1940 to the 2000s, and the repair depends on the system rather than the house. Census figures put the village’s median home at 1961, so many houses had central air added years after they were built, often with tight duct runs. Just over half heat with gas, which usually means a furnace with a cooling coil on top. And 37.6% of homes are rented, so renters should call the landlord first. We pin down the fault and tell you the price before touching anything.',
+    'Houses in Williamsburg range from before 1940 to the 2000s, and the repair depends on the system rather than the house. Census figures put the village’s median home at 1961, so many houses had central air added years after they were built, often with tight duct runs. Just over half heat with gas, which usually means a furnace with a cooling coil on top. Because 37.6% of homes are rented, renters should call the landlord first. Whoever calls, we pin down the fault and tell you the price before touching anything.',
   emergencyParagraph:
     'When the AC dies, the hardest-hit people in Williamsburg are older residents and those in the village’s upstairs apartments, where heat collects. By the National Weather Service’s count, Cincinnati reaches 90 degrees on about 21 days a year. We repair central air and heat pumps, the same day on most calls, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three checks can save you a visit: a fresh filter, a working thermostat and a breaker that hasn’t tripped. If one of those brings the cold back, you don’t need us. Renters should report the problem to the landlord before calling anyone. Call us when the outdoor unit hums with its fan still, or water pools near the furnace. Our technician looks at both halves of the system and tells you what failed. You approve a flat-rate price before work starts, and we check the vent temperature after the repair.',
+        body: 'Three checks can save you a visit: a fresh filter, a working thermostat and a breaker that hasn’t tripped. If one of those brings the cold back, you don’t need us. Renters should report the problem to the landlord before calling anyone, since the owner arranges the repair. Call us when the outdoor unit hums with its fan still, or water pools near the furnace, because those point past the simple checks. Our technician looks at both halves of the system and tells you what failed. You approve a flat-rate price before work starts, and we check the vent temperature after the repair to confirm the cold is back.',
       },
       {
         title: 'Repair or Replace Your AC in Williamsburg?',
-        body: 'Read the date on the condenser, not the house. A Williamsburg house from the 1960s may have a system that’s only a few summers old, and a failed capacitor or fan motor on that unit is worth fixing. A compressor failure on an old system usually isn’t. Clermont County Building Inspection serves as the village’s building department and issues the replacement permit; we take care of it. Short of replacement, compare this summer’s electric bill with last summer’s; a big jump with similar weather usually traces to a matted outdoor coil or refrigerant slowly leaking out.',
+        body: 'Read the date on the condenser, not the house. A house in Williamsburg from the 1960s may have a system that’s only a few summers old, and a failed capacitor or fan motor on that unit is worth fixing, while a compressor failure on an old system usually isn’t. If it comes to replacement, Clermont County Building Inspection serves as the village’s building department and issues the permit, and we take care of it. Short of replacement, compare this summer’s electric bill with last summer’s, since a big jump with similar weather usually traces to a matted outdoor coil or refrigerant slowly leaking out.',
       },
     ],
     whyTitle: 'Why Williamsburg Residents Call Us',

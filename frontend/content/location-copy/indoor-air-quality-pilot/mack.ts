@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is a good buy when a family member has asthma or allergies, when a dog or cat sheds indoors, or when the house smells stale even after a day with the windows open. Dust that returns within days, dry winter air that cracks knuckles and a musty lower level are fair reasons as well. It isn’t a good buy when a clogged filter is the cause; try a new one first. A portable unit can see to one stuffy room. Mold from an active leak waits for the leak repair. Meanwhile, run the kitchen hood and bath fan and keep returns uncovered.',
+        body: 'Equipment is a good buy when a family member has asthma or allergies, when a dog or cat sheds indoors, or when the house smells stale even after a day with the windows open. Dust that returns within days, dry winter air that cracks knuckles and a musty lower level are fair reasons as well. It isn’t a good buy when a clogged filter is the cause, so try a new one first, and if only one stuffy room bothers you, a portable unit can see to it. Mold from an active leak has to wait for the leak repair, because it keeps growing while the water does. Meanwhile, run the kitchen hood and bath fan and keep returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mack',
@@ -40,7 +40,7 @@ export const mack: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Almost every house here is owner-occupied, so we walk the owner through the readings and price each fix up front. Our technicians are licensed and insured, and every employee is background-checked and drug-tested.',
+      'Almost every house in Mack is owner-occupied, so we walk the owner through the readings and price each fix up front. The technicians doing that walk-through are licensed and insured, and every employee is background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality work cost in Mack?',

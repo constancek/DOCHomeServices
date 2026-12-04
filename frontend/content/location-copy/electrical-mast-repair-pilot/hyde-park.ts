@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Before 1940 is when half of Hyde Park’s housing went up, by the Census count, and a third of it is in apartment buildings of five or more units. On a prewar house, the service pipe often rises through the roof, so the flashing boot around it and the cable inside it have frequently never been replaced. Decades of freeze and thaw open those seams. We follow the service from the weatherhead to the breaker panel and hand you a fixed price before a single tool comes out.',
+    'Before 1940 is when half of Hyde Park’s housing went up, by the Census count, and a third of it is in apartment buildings of five or more units. On a prewar house, the service pipe often rises through the roof, and the flashing boot around it and the cable inside it have frequently never been replaced, so decades of freeze and thaw have had time to open those seams. To find where it’s failing, we follow the service from the weatherhead to the breaker panel and hand you a fixed price before a single tool comes out.',
   emergencyParagraph:
     'If a falling branch has wrenched the pipe sideways, the weatherhead is throwing off sparks or half your rooms just went dark, ring us. Anything lying across the yard or sidewalk should be treated as energized, so keep back from it and let Duke Energy Ohio know. On the house end, we’re usually there that day, weekend days counted.',
   commonIntro:
@@ -29,7 +29,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Hyde Park',
-        body: 'If the pipe is straight and the trouble is minor, the job stays small. A slack strap gets swapped, the weatherhead gets fresh sealant or a cracked roof boot gets replaced. Pipe that’s kinked, rusted thin or folded by a limb comes off entirely. So does any conductor run whose jacket has gone chalky or split, since nobody can tape that back to safe. Before quoting a full replacement, we open the meter socket and panel and check the cable, then size the new parts to this house instead of grabbing a stock kit. If what we find behind the panel is tired, we’ll bring up home rewiring.',
+        body: 'If the pipe is straight and the trouble is minor, the job stays small: a slack strap gets swapped, the weatherhead gets fresh sealant or a cracked roof boot gets replaced. Pipe that’s kinked, rusted thin or folded by a limb comes off entirely, and so does any conductor run whose jacket has gone chalky or split, since nobody can tape that back to safe. Before quoting a full replacement, we open the meter socket and panel and check the cable, then size the new parts to this house instead of grabbing a stock kit. If what we find behind the panel is tired, we’ll bring up home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in Hyde Park',
@@ -37,7 +37,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Hyde Park',
-        body: 'Ownership flips where the overhead wires clamp to your wall. The utility’s side covers those wires and the meter. Your side covers the conductors, riser, weatherhead, pipe and meter box. On repair day, the utility kills the service, we spend a single day on the electrical work as a rule, IBI (Inspection Bureau, Inc.) inspects, and then power returns. Putting the permit in at booking keeps that chain from stalling.',
+        body: 'Ownership flips where the overhead wires clamp to your wall: the utility’s side covers those wires and the meter, and your side covers the conductors, riser, weatherhead, pipe and meter box. Because both sides are involved, repair day runs in a set order. The utility kills the service, we spend a single day on the electrical work as a rule, IBI (Inspection Bureau, Inc.) inspects, and then power returns. Putting the permit in at booking keeps that chain from stalling.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Hyde Park Choose Us for Mast Repair',

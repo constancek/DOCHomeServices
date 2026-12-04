@@ -4,7 +4,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'Arlington Heights is a small village wedged between the lanes of I-75, and most of its houses are old. Census figures put the median home at 1938, and almost two of every three went up before 1940. Pre-war plumbing usually meant threaded galvanized supply and cast-iron stacks, and both are now well into old age. A bit over half of households rent, so owners, landlords and tenants who report leaks are all on this page. We quote in writing before a wall is touched.',
   emergencyParagraph:
-    'When old supply pipe gives way inside a plaster wall, water keeps coming until the main valve is turned. The mildew and mold that follow weigh most on people with asthma. Cincinnati’s January low averages near 23°F, cold enough for an exterior-wall pipe to split. Arlington Heights gets a plumber the same day on most bursts, weekends too.',
+    'When old supply pipe gives way inside a plaster wall, water keeps coming until the main valve is turned. Left to soak, the wall breeds mildew and mold, which weigh most on people with asthma. Winter raises the odds, because Cincinnati’s January low averages near 23°F, cold enough for an exterior-wall pipe to split. Arlington Heights gets a plumber the same day on most bursts, weekends too.',
   commonIntro:
     'Across the old houses and small rentals inside the I-75 split, these four signs point to failing pipe in Arlington Heights.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Arlington Heights',
-        body: 'Old metal explains most pipe damage in Arlington Heights. Threaded galvanized supply from the thirties rusts inward until pressure sags and the joints begin to seep. Cast-iron stacks of the same age scale up, crack at the hubs and catch hair and grease. Over the years, owners have patched in copper and plastic, and every spot where new meets old is a likely leak. Exterior walls in old houses can freeze a pipe during a hard cold spell. Caustic drain openers eat what remains of thin cast iron. Since every cause needs its own fix, we diagnose before quoting.',
+        body: 'Old metal explains most pipe damage in Arlington Heights. Threaded galvanized supply from the thirties rusts inward until pressure sags and the joints begin to seep, while cast-iron stacks of the same age scale up, crack at the hubs and catch hair and grease. Over the years, owners have patched in copper and plastic, and every spot where new meets old is a likely leak. Two outside forces add to the wear: exterior walls in old houses can freeze a pipe during a hard cold spell, and caustic drain openers eat what remains of thin cast iron. Since every cause needs its own fix, we diagnose before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Arlington Heights',

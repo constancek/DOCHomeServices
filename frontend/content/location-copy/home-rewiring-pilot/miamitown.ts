@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'A landlord books most rewiring work in Miamitown, since Census figures count four of every five homes as rentals, many in complexes of five units or more. The median building is from 1973. Units from the 1960s and 1970s often run modern kitchens on too few circuits, and a share of that era may carry aluminum branch wire. Houses predating 1940, about a third, may have ungrounded wire. Testing comes first, owners hear when nothing needs doing, and the flat price goes on paper ahead of any opened wall.',
+    'A landlord books most rewiring work in Miamitown, since Census figures count four of every five homes as rentals, many in complexes of five units or more. With the median building dating from 1973, the usual trouble is a unit from the 1960s or 1970s running a modern kitchen on too few circuits, and a share of that era may carry aluminum branch wire. Houses predating 1940, about a third, may have ungrounded wire. Testing comes first, owners hear when nothing needs doing, and the flat price goes on paper ahead of any opened wall.',
   commonIntro:
     'Across the apartment buildings and the older riverside houses of Miamitown, these are the warnings that bring us out:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'Floodwater got into our building in Miamitown. Is the wiring safe to use?',
-      a: 'Leave those circuits off until they’re tested. Water that reaches receptacles, wire or a panel leaves corrosion behind, and the failures can show up long after things dry. National Weather Service impact notes say homes east of Front Street start taking water once the Great Miami hits 30 feet.',
+      a: 'Leave those circuits off until they’re tested. Water that reaches receptacles, wire or a panel leaves corrosion behind, and the failures can show up long after things dry. In Miamitown that risk reaches a lot of buildings: National Weather Service impact notes say homes east of Front Street start taking water once the Great Miami hits 30 feet.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Miamitown',
-        body: 'Testing sets the plan, building by building. Replacing failing runs, adding dedicated kitchen circuits to one unit or putting grounded receptacles where two-prong ones sit counts as partial. If the original wire is still in every apartment, or the test finds knob-and-tube or aluminum spread through the building, owners also get a whole-building price, covering fresh breakers, an even spread of load and a panel upgrade when the panel is out of room. Owners pick between them. Tenants can first look for a tripped GFCI in a kitchen or bathroom, since one can kill power to other receptacles.',
+        body: 'Testing sets the plan, building by building. Replacing failing runs, adding dedicated kitchen circuits to one unit or putting grounded receptacles where two-prong ones sit counts as partial work. If the original wire is still in every apartment, or the test finds knob-and-tube or aluminum spread through the building, owners also get a whole-building price, covering fresh breakers, an even spread of load and a panel upgrade when the panel is out of room. Owners pick between the two. Before anyone calls about a dead outlet, tenants can look for a tripped GFCI in a kitchen or bathroom, since one can kill power to other receptacles.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Miamitown',

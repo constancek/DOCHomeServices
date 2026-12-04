@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Gas or electric is the first thing we need to know in Paddock Hills, because the neighborhood is split almost exactly in half. Census figures show 48.7% of homes on gas and 51.3% on electricity, since Tudor and Dutch Colonial houses stand next to large apartment buildings. The houses mostly have a basement gas furnace on Duke Energy Ohio gas. The apartments lean toward electric furnaces in closets, where heating elements and sequencers burn out. We name the failed part and its price before anything is removed.',
+    'Gas or electric is the first thing we need to know in Paddock Hills, because the neighborhood is split almost exactly in half. Census figures show 48.7% of homes on gas and 51.3% on electricity, since Tudor and Dutch Colonial houses stand next to large apartment buildings. The houses mostly have a basement gas furnace on Duke Energy Ohio gas. The apartments lean toward electric furnaces in closets, where heating elements and sequencers burn out. Whichever kind you have, we name the failed part and its price before anything is removed.',
   emergencyParagraph:
-    'January lows at CVG average around 23 degrees under NOAA normals, so a Paddock Hills house without a furnace gets cold quickly, and pipes inside outside walls can freeze. Babies, older relatives and sick family members are the ones to worry about first. Gas or electric, most Paddock Hills calls get a same-day repair, weekends included.',
+    'January lows at CVG average around 23 degrees under NOAA normals, so a Paddock Hills house without a furnace gets cold quickly, and pipes inside outside walls can freeze. Before the pipes, though, babies, older relatives and sick family members are the ones to worry about. Gas or electric, most calls here get a same-day repair, weekends included.',
   commonIntro:
     'Paddock Hills heat comes from basement gas furnaces in the older houses and electric furnaces in the apartments. Calls we get most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Try the quick fixes in a Paddock Hills house or apartment first. The thermostat belongs on heat, with batteries that work. The switch on or beside the furnace should be up, the breaker set, the filter clean. Push the furnace door closed too, because plenty of furnaces sit idle with it ajar. Got heat back? Then skip the service call. We are worth calling when an electric furnace breaker trips a second time, a gas furnace shuts down after lighting, or the blower pushes cold air. We test, explain the fault, get your yes on a flat price, then run a full heat cycle.',
+        body: 'Try the quick fixes in a Paddock Hills house or apartment first. Set the thermostat to heat and make sure its batteries work, then check that the switch on or beside the furnace is up, the breaker is set and the filter is clean. Push the furnace door closed too, because plenty of furnaces sit idle with it ajar. If the heat comes back after that, skip the service call. We are worth calling when an electric furnace breaker trips a second time, a gas furnace shuts down after lighting, or the blower pushes cold air. In those cases we test, explain the fault, get your yes on a flat price, then run a full heat cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Paddock Hills?',
@@ -50,7 +50,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Why is my Paddock Hills furnace blowing cold air?',
-        a: 'Read the thermostat: it should say heat, not cool or fan on. Then put in a clean filter. On gas, a dirty flame sensor or dead igniter lets the blower run with no flame behind it. On an electric furnace in a Paddock Hills apartment, a burned-out element or tripped breaker causes the same thing.',
+        a: 'Read the thermostat first: it should say heat, not cool or fan on. Then put in a clean filter. If it still blows cold on gas, a dirty flame sensor or dead igniter lets the blower run with no flame behind it, and on an electric furnace in an apartment in Paddock Hills, a burned-out element or tripped breaker causes the same thing.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Just east of I-275 in Mulberry, plumbing repair is mostly newer-house work. The median home dates from 1988 by Census count, and nearly three in four went up in 1980 or later, so trouble here is usually a loose fitting, a pressure imbalance or a leaky appliance hookup rather than worn-out pipe. Fewer than half the homes are detached, and two in five units sit in apartment buildings. Tenants should report problems to management. We diagnose, and you approve one fixed price before work starts.',
+    'Just east of I-275 in Mulberry, plumbing repair is mostly newer-house work. The median home dates from 1988 by Census count, and nearly three in four went up in 1980 or later, so trouble here is usually a loose fitting, a pressure imbalance or a leaky appliance hookup rather than worn-out pipe. Fewer than half the homes are detached, and two in five units sit in apartment buildings, where tenants should report problems to management first. Whoever books, we diagnose, and you approve one fixed price before work starts.',
   emergencyParagraph:
-    'In the attached homes and apartments of Mulberry, a toilet spilling over or a laundry hose letting go reaches the neighbor below quickly. Close the fixture’s stop or the main, and keep older relatives off the wet floor. Past October 25, the National Weather Service’s usual first freeze, outside-wall pipes can freeze. Most repairs are same-day, weekends included.',
+    'In the attached homes and apartments of Mulberry, a toilet spilling over or a laundry hose letting go reaches the neighbor below quickly, so close the fixture’s stop or the main right away and keep older relatives off the wet floor. Cold weather adds its own risk, because past October 25, the National Weather Service’s usual first freeze, pipes on outside walls can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'In the newer houses, attached homes and apartments of Mulberry, owners and managers call about these most.',
   localFaqs: [

@@ -31,20 +31,20 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly checkup pays off on a builder unit that works yet has sat untouched since closing day, and plenty in Monroe fit that. It’s also smart after buying a resale home, or once the first rumble shows up. Pass on it for a tank wet at the base from a seam or pinhole; flushing can’t seal steel, so that’s a replacement. Pass too if rust colors the hot water or the unit is clearly spent, and put the money toward a new heater. A handy owner can bleed some water off the bottom between visits.',
+        body: 'A yearly checkup pays off on a builder unit that works yet has sat untouched since closing day, and plenty of tanks in Monroe fit that description. It’s also smart after buying a resale home, since you can’t know how the last owner kept the heater, or once the first rumble shows up. Pass on it for a tank wet at the base from a seam or pinhole, because flushing can’t seal steel and that tank needs replacing. Pass too if rust colors the hot water or the unit is clearly spent, and put the money toward a new heater instead. Between visits, a handy owner can bleed some water off the bottom to keep the sediment down.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Monroe',
-        body: 'Tank models, gas or electric, get drained and their rod checked. Gas adds a look at combustion and the vent; electric adds element tests. A few newer houses in Monroe have tankless units, which get descaled with a cleaning fluid pumped through the exchanger and a rinse of the intake strainer. If tankless interests you for the future, ask, but a sound tank needs nothing more than its yearly visit.',
+        body: 'Tank models, gas or electric, get drained and their rod checked, and the rest of the visit depends on the fuel: gas adds a look at combustion and the vent, while electric adds element tests. A few newer houses in Monroe have tankless units, and those get descaled instead, with a cleaning fluid pumped through the exchanger and a rinse of the intake strainer. If tankless interests you for the future, ask during the visit, but a sound tank needs nothing more than its yearly service.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Builder-era heaters in garages and utility rooms fill most of our schedule in Monroe. Licensed, insured technicians who have passed background checks and drug tests, and one flat price agreed with you up front.',
+      'Builder-era heaters in garages and utility rooms fill most of our schedule in Monroe. Each one is serviced by licensed, insured technicians who have passed background checks and drug tests, at one flat price agreed with you up front.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Monroe?',
-        a: 'Flat, and you hear it first. Tank or tankless, gas or electric, and reach decide it; an open garage tank is fast, a closet unit wedged behind a door is slower. Should a part turn out worn, it gets its own quote, and it stays on the truck unless you agree.',
+        a: 'It’s a flat price, and you hear it first. What decides it is tank or tankless, gas or electric, and how easy the heater is to reach, since an open garage tank is fast and a closet unit wedged behind a door is slower. Should a part turn out worn, it gets its own quote, and it stays on the truck unless you agree.',
       },
       {
         q: 'How often does a water heater in Monroe need servicing?',

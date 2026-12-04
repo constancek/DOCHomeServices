@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Most South Lebanon houses are young: Census figures show 65.9% built in 2000 or later, and their wiring is usually sound. Those owners book inspections for a sale, a purchase or a big new load like an EV charger. The older homes are different. About a fifth of homes predate 1960, with smaller panels and ungrounded outlets, and some riverfront basements along South Main, South High and King Avenue take on water in a big flood. We inspect, report and price fixes first.',
+    'Most houses in South Lebanon are young: Census figures show 65.9% built in 2000 or later, and their wiring is usually sound, so those owners book inspections for a sale, a purchase or a big new load like an EV charger. The older homes are different. About a fifth of homes predate 1960, with smaller panels and ungrounded outlets, and some riverfront basements along South Main, South High and King Avenue take on water in a big flood. In either kind of house, we inspect, report and price fixes first.',
   commonIntro:
     'South Lebanon inspections split between subdivision homes from the 2000s and the older houses that came before them. The findings we write up most:',
   localFaqs: [
@@ -31,12 +31,12 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in South Lebanon?',
-        body: 'Base the decision on the findings. In the 2000s subdivisions, most of what we write up is repair work: a loose termination, a tired breaker, a missing GFCI. When electric heat plus a charger or hot tub overloads the panel, we price an upgrade. Older South Lebanon houses can need more, and if cloth-covered wiring runs through most of one, a rewire gets quoted beside spot repairs. You get the report and pick who does the work; we pull any permit and arrange the official inspection.',
+        body: 'Base the decision on the findings. In the 2000s subdivisions, most of what we write up is repair work: a loose termination, a tired breaker, a missing GFCI. The panel is the next question, and when electric heat plus a charger or hot tub overloads it, we price an upgrade. Older houses in South Lebanon can need more, and if cloth-covered wiring runs through most of one, a rewire gets quoted beside spot repairs. You get the report and pick who does the work; we pull any permit and arrange the official inspection.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners and Landlords Call Us',
     whyParagraph:
-      'South Lebanon has grown fast, and over a quarter of its homes are rented, many in apartment buildings. Licensed, insured electricians do our inspections, with background checks and drug tests on every employee.',
+      'South Lebanon has grown fast, and over a quarter of its homes are rented, many in apartment buildings. Whoever owns the building, the electricians who inspect it are licensed and insured, and every employee has passed a background check and a drug test.',
     sharedFaqs: [
       {
         q: 'What does a South Lebanon electrical inspection cost?',

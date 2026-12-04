@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'In Loveland Park, the answer depends on which street you’re on. In the 1920s the Cincinnati Enquirer handed out wooded lots along the Little Miami with newspaper subscriptions, and cottages from that era up through the 1950s now send their waste through laterals that old trees have crowded for generations. Houses built after 1979, more than half the total, mostly plug at the sink and the shower. Nearly every home is a detached house, owned by the family inside. Your yes on our quoted price comes before any work.',
   emergencyParagraph:
-    'A sewer main that heaves dirty water into a tub or onto a basement slab threatens newborns, preschoolers and people whose bodies can’t fight infection well. Paneling, drywall and rugs take up more of it with each passing hour. Skip the toilet and let laundry wait. Around Loveland Park, our plumbers reopen most such lines the same day, weekends included.',
+    'A sewer main that heaves dirty water into a tub or onto a basement slab threatens newborns, preschoolers and people whose bodies can’t fight infection well, and the damage keeps spreading as paneling, drywall and rugs take up more of it with each passing hour. Until it’s cleared, skip the toilet and let laundry wait, since anything sent down the line has nowhere to go. Around Loveland Park, our plumbers reopen most such lines the same day, weekends included.',
   commonIntro:
     'With original river-lot cottages beside newer builds in Loveland Park, a drain in trouble usually gives itself away like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Loveland Park',
-        body: 'Of every pipe in a home, the one under the kitchen sink plugs most, old cottage or new build alike, because fat, crumbs and ground-up scraps cling to it. Bath drains trap strands of hair glued by soap, and a commode starts to back up once that mess narrows the line past it. The building sewer collects all of it, and on the original lots it travels a good distance beneath lawns and trees. Two or more fixtures slowing together point to that sewer. On just one sluggish basin, pull the stopper, clear the hair and plunge. Cleaning the full pipe restores its flow and drives out the odor.',
+        body: 'Of every pipe in a home, the one under the kitchen sink plugs most, old cottage or new build alike, because fat, crumbs and ground-up scraps cling to it. Bath drains trap strands of hair glued by soap, and a commode starts to back up once that mess narrows the line past it. The building sewer collects all of it, and on the original lots it travels a good distance beneath lawns and trees. So when two or more fixtures slow together, the sewer is the likely spot rather than one drain. On just one sluggish basin, pull the stopper, clear the hair and plunge. When the trouble runs deeper, cleaning the full pipe restores its flow and drives out the odor.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Loveland Park',
@@ -37,7 +37,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Loveland Park',
-        body: 'Store chemicals only melt a slim passage, and the plug soon closes over it again. They also do nothing to roots in a cottage sewer. Whatever sits in the line eats at it, and the oldest laterals near the river have little metal left to give. Our cable or water jet lifts the deposits out, and nothing harsh stays in your pipes.',
+        body: 'Store chemicals only melt a slim passage, and the plug soon closes over it again, while roots in a cottage sewer don’t notice them at all. Worse, whatever sits in the line eats at the pipe, and the oldest laterals near the river have little metal left to give. Our cable or water jet lifts the deposits out instead, so nothing harsh stays in your pipes.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will clearing a drain cost me in Loveland Park?',
-        a: 'Expect the figure to follow the fixture, how deep the plug lies and which tool it takes, whether cable, jetter or camera. That figure is fixed and comes to you for approval before we start. Qualifying homeowners may finance it.',
+        a: 'Expect the figure to follow the fixture, how deep the plug lies and which tool it takes, whether cable, jetter or camera. Whatever those add up to, the figure is fixed and comes to you for approval before we start, and qualifying homeowners may finance it.',
       },
       {
         q: 'How often do drains need attention at a home in Loveland Park?',

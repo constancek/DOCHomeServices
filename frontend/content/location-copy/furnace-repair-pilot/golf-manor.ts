@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Most Golf Manor furnaces burn gas. Census figures put 73.4% of homes on it, and the bulk of the village’s houses were built from 1940 to 1959. Few still run their first furnace, so a newer cabinet is usually tied into older flue pipe and ductwork, and we look hard at that connection. Half the homes here are rented, plenty of them in two-family and four-unit buildings, so the owner often has to approve. We name the fault and the price before any repair begins.',
+    'Most Golf Manor furnaces burn gas, with Census figures putting 73.4% of homes on it, and the bulk of the village’s houses were built from 1940 to 1959. Few still run their first furnace, so a newer cabinet is usually tied into older flue pipe and ductwork, and we look hard at that connection. Half the homes here are rented, plenty of them in two-family and four-unit buildings, so the owner often has to approve the work, and we name the fault and the price before any repair begins.',
   emergencyParagraph:
     'NOAA normals for the CVG weather station put Golf Manor’s typical January low near 23 degrees. At that temperature a furnace that dies after dark turns into a problem quickly for infants, grandparents and anybody laid up sick. Gas or electric, we usually repair it the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Put the thermostat in heat mode and give it new batteries. Look for the furnace’s service switch, a plain light switch that’s easy to bump off, then check the breaker and the filter. Push the furnace door closed until it seats; plenty of models refuse to fire with that panel ajar. Once heat returns, you can skip the visit. A gas smell is different: leave every switch and the pilot alone, take everyone out, and ring the gas company from the curb. Past that point we examine the furnace, explain the fault, get your yes on a price and watch a complete heating cycle before leaving.',
+        body: 'A few checks come first. Put the thermostat in heat mode and give it new batteries, then look for the furnace’s service switch, a plain light switch that’s easy to bump off, and check the breaker and the filter. Push the furnace door closed until it seats, because plenty of models refuse to fire with that panel ajar. Once heat returns, you can skip the visit. A gas smell is different: leave every switch and the pilot alone, take everyone out, and ring the gas company from the curb. If the checks don’t bring the heat back, we examine the furnace, explain the fault, get your yes on a price and watch a complete heating cycle before leaving.',
       },
       {
         title: 'Repair or Replace Your Furnace in Golf Manor?',
-        body: 'Let the furnace decide, not the house. A 1950s Golf Manor home might hold a furnace installed only a few winters back, and a dead igniter or inducer motor in that one is a repair. A cracked heat exchanger puts things in another category. Carbon monoxide can work through the crack and into living space, making it a safety decision before a money one, and we’ll show you the evidence. If the carbon monoxide alarm sounds, clear the house and call from outdoors. A replacement requires a village permit, handled by us. Meanwhile, track the gas bill; longer run times in mild weather usually mean a fault worth tracing.',
+        body: 'Let the furnace decide, not the house. A home in Golf Manor from the 1950s might hold a furnace installed only a few winters back, and a dead igniter or inducer motor in that one is a repair. A cracked heat exchanger puts things in another category, because carbon monoxide can work through the crack and into living space, making it a safety decision before a money one, and we’ll show you the evidence. If the carbon monoxide alarm sounds, clear the house and call from outdoors. A replacement requires a village permit, which we handle. Meanwhile, track the gas bill, since longer run times in mild weather usually mean a fault worth tracing.',
       },
     ],
     whyTitle: 'Why Golf Manor Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'Is it time to replace my Golf Manor furnace?',
-        a: 'Repair when a single part has quit on a furnace that’s otherwise healthy. Replace when the heat exchanger has cracked or the same breakdowns return every winter. The house dating from the 1950s doesn’t settle anything; the furnace does. You get repair and replacement prices together, so comparing them is simple.',
+        a: 'Repair when a single part has quit on a furnace that’s otherwise healthy, and replace when the heat exchanger has cracked or the same breakdowns return every winter. A house dating from the 1950s doesn’t settle the question on its own, because the condition of the furnace is what decides it. You get repair and replacement prices together, so comparing them is simple.',
       },
       {
         q: 'Why is my Golf Manor furnace blowing cold air?',

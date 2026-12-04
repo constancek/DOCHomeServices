@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 51.7% of homes in Bethel are rented and over a third sit in buildings of three or more units, so many furnace jobs here begin with a landlord. Apartment furnaces usually stand in a closet, and replacing one is the owner’s call. Gas and electricity heat the village in near-equal shares. Older houses keep the furnace in a basement, often flued into an old chimney, with ductwork sized for whatever heated them before. We set the price first and quote a repair if that’s enough.',
+    'Census figures show 51.7% of homes in Bethel are rented and over a third sit in buildings of three or more units, so many furnace jobs here begin with a landlord. Apartment furnaces usually stand in a closet, and replacing one is the owner’s call. Gas and electricity heat the village in near-equal shares. Older houses are a different setup, with the furnace in a basement, often flued into an old chimney, and ductwork sized for whatever heated them before. Whatever the building, we set the price first and quote a repair if that’s enough.',
   emergencyParagraph:
-    'Bethel’s January lows near 23F (NOAA) make a dead furnace hardest on children, older tenants and the ill. If you smell gas, get everyone out without touching switches and call the gas company. A carbon monoxide alarm means you leave first. Most homes get a same-day replacement, weekends too, if the unit is stocked, or a plan that day.',
+    'Bethel’s January lows near 23F (NOAA) make a dead furnace hardest on children, older tenants and the ill. Even so, a gas smell outranks the cold, so get everyone out without touching switches and call the gas company, and treat a carbon monoxide alarm as a signal to leave first. Once the house is safe, most homes get a same-day replacement, weekends too, if the unit is stocked, or a plan that day.',
   commonIntro:
     'Across rented apartments and owner-occupied houses in Bethel, these are the signs that a furnace has reached replacement:',
   localFaqs: [

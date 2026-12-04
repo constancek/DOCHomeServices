@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is a neighborhood of hillside houses, and its water heaters are almost all in basements. Census figures show 88.8% of homes are single-family detached and 63.9% were built in 1939 or earlier, so a typical tank stands near the foundation wall on old vent pipe with a shutoff valve that may not turn. Homes split almost evenly between owners and renters. Gas service is common. We track down what failed and give a flat price before we pick up a tool.',
+    'North Fairmount is a neighborhood of hillside houses, and nearly all of its water heaters are in basements. Census figures show 88.8% of homes are single-family detached and 63.9% were built in 1939 or earlier, so the typical tank stands near the foundation wall on old vent pipe, with a shutoff valve that may not turn. Owners and renters split the homes almost evenly, and gas service is common. Before we pick up a tool, we track down what failed and give you a flat price.',
   emergencyParagraph:
-    'If a North Fairmount heater floods, close the cold inlet valve above it and cut the gas or power. Gas odor means walk out, flip nothing and phone the utility outside. A carbon monoxide alarm empties the house first. Anyone sick or very young needs hot water back soon, and most visits happen that day, weekends included.',
+    'If a heater in North Fairmount floods, close the cold inlet valve above it and cut the gas or power. A gas odor means walking out, flipping nothing and phoning the utility once you’re outside. When a carbon monoxide alarm sounds, the house empties first. Anyone sick or very young needs hot water back soon, and most visits happen that day, weekends included.',
   commonIntro:
     'North Fairmount water heaters are mostly gas tanks in the basements of pre-1940 houses on the hill. These problems come up most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const northFairmount: LocationServiceCopy = {
     ],
     whyTitle: 'Why North Fairmount Homeowners and Landlords Call Us',
     whyParagraph:
-      'We repair basement water heaters in North Fairmount’s older houses for owners and landlords alike. Licensed, drug-tested technicians, a flat rate you approve first and no overtime fees on weekend calls.',
+      'We repair basement water heaters in the older houses of North Fairmount for owners and landlords alike. Licensed, drug-tested technicians do the work at a flat rate you approve first, and a weekend call costs no overtime.',
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in North Fairmount?',

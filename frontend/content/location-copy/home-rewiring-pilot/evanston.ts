@@ -27,7 +27,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Evanston',
-        body: 'Most of what a rewire fixes in a prewar house is wear. Insulation dries and cracks, and connections work loose, which is where an overheating circuit gets its start; bad wiring ranks among the leading causes of house fires. New cable runs a ground to each receptacle, gives the kitchen and laundry their own circuits, and leaves enough headroom for central air or a heat pump. The lights hold steady and the breakers quit tripping. The house reaches current code, accepts smart switches and new fixtures without a fight, and shows better when it’s listed in Evanston.',
+        body: 'Most of what a rewire fixes in a prewar house is wear. Insulation dries and cracks, and connections work loose, which is where an overheating circuit gets its start; bad wiring ranks among the leading causes of house fires. New cable replaces all of that, running a ground to each receptacle, giving the kitchen and laundry their own circuits and leaving enough headroom for central air or a heat pump. Once it’s in, the lights hold steady and the breakers quit tripping. The house reaches current code, accepts smart switches and new fixtures without a fight, and shows better when it’s listed in Evanston.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Evanston',
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Evanston',
-        body: 'Families keep living at home. We move through a few rooms at a stretch and tell you before each spell without power, and the signed scope marks where walls and ceilings get opened and how the plaster gets patched. Electrical permits at city addresses are reviewed and inspected by Inspection Bureau, Inc. (IBI); we file ours and stand with the inspector at the final.',
+        body: 'Families keep living at home while we rewire. We move through a few rooms at a stretch and tell you before each spell without power, and the signed scope marks where walls and ceilings get opened and how the plaster gets patched afterward. The paperwork is ours as well: electrical permits at city addresses are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we file ours and stand with the inspector at the final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'Why is rewiring a prewar house a job for a licensed electrician in Evanston?',
-        a: 'Old houses can hide energized knob-and-tube next to newer circuits, and all of it has to meet strict code. Mistakes bring shocks, fires, failed inspections and insurance problems. A licensed electrician understands grounding and load balance, which an old system rarely got right.',
+        a: 'Old houses can hide energized knob-and-tube next to newer circuits, and all of it has to meet strict code, so the risk starts before the first wire is cut. Mistakes bring shocks, fires, failed inspections and insurance problems. A licensed electrician understands grounding and load balance, which is exactly what an old system rarely got right.',
       },
     ],
   },

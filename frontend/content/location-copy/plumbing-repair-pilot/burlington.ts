@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'Around Burlington, most plumbing repair is a young house misbehaving at a fitting, a valve or an appliance connection, not tired old pipe. Census figures put the median home at 1998, and close to half went up in 2000 or later. Townhouses and apartment blocks share walls and floors, so a drip in one unit can surface next door or underneath. Our plumber tracks down the loose joint or worn part, explains it, and you approve a fixed figure before any wrench turns.',
   emergencyParagraph:
-    'When a toilet tube or the icemaker line behind the fridge lets go, water creeps under laminate and into the ceiling below, and each hour adds to the bill. Close the main and keep older relatives off slick floors. Outside-wall lines can freeze during a hard cold snap. Most calls get a plumber that day.',
+    'When a toilet tube or the icemaker line behind the fridge lets go, water creeps under laminate and into the ceiling below, and each hour adds to the bill. Close the main and keep older relatives off slick floors. Hard cold snaps bring their own version of this trouble, since lines in outside walls can freeze. Most calls get a plumber that day.',
   commonIntro:
     'Across the newer houses, townhouses and apartments around Burlington, owners ring us about these four.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'Can you stop a dishwasher connection leaking in my townhouse in Burlington?',
-      a: 'Yes. We check the supply fitting, the drain hose and the high loop or air gap, replace whatever drips and run a full cycle to prove it stays dry. With a shared wall, we also look at the neighbour’s side if water could have crept through.',
+      a: 'Yes. We check the supply fitting, the drain hose and the high loop or air gap, replace whatever drips and run a full cycle to prove it stays dry. Because a townhouse shares a wall, we also look at the neighbor’s side if water could have crept through.',
     },
   ],
   overrides: {
@@ -37,16 +37,16 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Burlington',
-        body: 'A single thin tap usually means grit in its aerator, which we clear first. Thin flow everywhere sends us to the water service and the main valve. A shower that lurches between hot and cold needs its valve balanced or changed. A sink that backs up over and over gets checked at the trap, then further along. Chasing the real reason saves you a return visit.',
+        body: 'We start from the symptom and trace it back. A single thin tap usually means grit in its aerator, which we clear first, while thin flow everywhere sends us to the water service and the main valve. A shower that lurches between hot and cold needs its valve balanced or changed. A sink that backs up over and over gets checked at the trap, then further along the line. Finding the real reason the first time saves you a return visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Plumbing Repair',
     whyParagraph:
-      'A young house still leaks at its joints. Our licensed plumbers dig out the reason, walk you through it, name a fixed figure first, keep stock parts aboard and usually arrive that day.',
+      'Even a young house leaks at its joints. Our licensed plumbers dig out the reason and walk you through it, name a fixed figure first and keep stock parts aboard, and we usually arrive that day.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you take on in Burlington?',
-        a: 'Seeps, hissing toilets, weeping taps, slow basins, pressure that lurches or sags, tub and shower trim, and washer and dishwasher connections. In houses built since the 1990s, loose fittings and rushed appliance work are the usual calls, and most get sorted on one stop.',
+        a: 'We take on seeps, hissing toilets, weeping taps, slow basins, pressure that lurches or sags, tub and shower trim, and washer and dishwasher connections. Most houses in Burlington have gone up since the 1990s, and in those the calls usually trace back to fittings that worked loose or appliance hookups done in a hurry. Faults like that are small and reachable, so most get sorted on one stop.',
       },
       {
         q: 'How do you work out the price of plumbing work in Burlington?',

@@ -27,7 +27,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Florence',
-        body: 'Our plans start from what each room in your home does all day. In the kitchen, that means concentrated light down on the worktop, usually from recessed lights. In the living room, it means a calm base layer from above with accent light falling on a hearth, a set of shelves or a picture you love. Stairways get enough light to show every tread, and the basement or garage gets light pushed into every corner. Bedrooms and baths get fixtures that fit them. Inside a condo, we reuse sound ceiling boxes. A dead light first deserves a new bulb and a look at its switch and breaker.',
+        body: 'Our plans start from what each room in your home does all day. In the kitchen, that means concentrated light down on the worktop, usually from recessed lights. In the living room, it means a calm base layer from above with accent light falling on a hearth, a set of shelves or a picture you love. Stairways get enough light to show every tread, and the basement or garage gets light pushed into every corner. Bedrooms and baths get fixtures that fit them, and inside a condo, we reuse sound ceiling boxes. If a light goes dead in the meantime, it first deserves a new bulb and a look at its switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Florence',
@@ -35,7 +35,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Florence',
-        body: 'Plenty of older fixtures around Florence are still screwing in outdated bulbs, and apartment corridors burn well past midnight. Changing to LED fixtures trims the electricity they pull, and LEDs keep shining far beyond the life of the old bulbs, so landlords and owners spend less on replacements and upkeep. That holds in kitchens, living rooms and bedrooms alike. We choose LED pieces that sit well in each space.',
+        body: 'Plenty of older fixtures around Florence are still screwing in outdated bulbs, and apartment corridors burn well past midnight. Changing to LED fixtures trims the electricity they pull, and LEDs keep shining far beyond the life of the old bulbs, so landlords and owners spend less on replacements and upkeep. The same savings hold in kitchens, living rooms and bedrooms alike, though each of those rooms asks for a different kind of light, so we choose LED pieces that sit well in each space rather than one fixture for every ceiling.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Indoor Lighting',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'In Park Hills, many LED calls open with a complaint about tone, a sitting room gone icy blue or a worktop that looks flat and dull. The city was laid out from 1926 beside Devou Park, and Census figures give a median build year of 1953, so filament-era dimmers are common and cellars often get by on one ceiling lamp. Roughly a fifth of homes are from 2000 onward, with open kitchens that welcome strips under the cupboards. We test the fittings, controls and wiring and name a price first.',
+    'In Park Hills, many LED calls open with a complaint about tone, a sitting room gone icy blue or a worktop that looks flat and dull. The housing explains a lot of it. The city was laid out from 1926 beside Devou Park, and Census figures give a median build year of 1953, so filament-era dimmers are common and cellars often get by on one ceiling lamp. Roughly a fifth of homes are from 2000 onward, with open kitchens that welcome strips under the cupboards. Old or new, we test the fittings, controls and wiring and name a price first.',
   commonIntro:
     'These LED jobs come up most often with homeowners in Park Hills.',
   localFaqs: [
     {
       q: 'Can you make a dark basement easier to use in Park Hills?',
-      a: 'Usually. Cellars in houses from the 1940s or 1950s often have a lone fitting or a pull-chain socket, leaving the stair and laundry in gloom. We set LED fittings for even coverage, check that the circuit can take them and price the cable before we start. A cooler tone suits a workbench corner down there.',
+      a: 'Usually. Cellars in houses from the 1940s or 1950s often have a lone fitting or a pull-chain socket, leaving the stair and laundry in gloom. We set LED fittings for even coverage, check that the circuit can take them and price the cable before we start. If part of the basement doubles as a workshop, a cooler tone suits that workbench corner.',
     },
     {
       q: 'Does the historic district affect LED lighting in Park Hills?',
@@ -27,7 +27,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Park Hills',
-        body: 'In Park Hills, people generally come to LED for smaller bills and fewer bulb changes, then notice the biggest gain is how a room feels at night. An LED creates light as current moves through a semiconductor rather than by heating a filament, so it throws less heat, needs less power and keeps going far longer. We go through each room and how you live in it, suggest fittings and positions, lay out safe connections, install, check brightness and confirm code. Recessed lamps, cupboard strips and accent lighting can share one plan. Before booking, try a spare bulb and test the toggle and breaker.',
+        body: 'In Park Hills, people generally come to LED for smaller bills and fewer bulb changes, then notice the biggest gain is how a room feels at night. An LED creates light as current moves through a semiconductor rather than by heating a filament, so it throws less heat, needs less power and keeps going far longer. We go through each room and how you live in it, suggest fittings and positions, lay out safe connections, install, check brightness and confirm code. Recessed lamps, cupboard strips and accent lighting can share one plan. If an existing light has simply stopped, try a spare bulb and test the toggle and breaker before booking.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Park Hills',
@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Park Hills',
-        body: 'A soft 2700K is what most people picture in a sitting room or bedroom, and it’s usually the cure when new LEDs look icy. Kitchens and baths do well near 3000K, and a lamp with high color rendering over the worktop stops food from turning grey. Keep the cooler tones for a garage or workbench, and add dimming wherever evenings call for less light.',
+        body: 'A soft 2700K is what most people picture in a sitting room or bedroom, and it’s usually the cure when new LEDs look icy. Kitchens and baths do well near 3000K, and a lamp with high color rendering over the worktop stops food from turning gray. Keep the cooler tones for a garage or workbench, and add dimming wherever evenings call for less light.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'Why do my new LED bulbs look so cold?',
-        a: 'They’re likely a cool color temperature. Sitting rooms and bedrooms suit a soft 2700K, kitchens and baths about 3000K, and anything at 4000K or above belongs in a garage or workshop. In the kitchen, a lamp with high color rendering also keeps dinner looking appetising.',
+        a: 'They’re likely a cool color temperature, and the fix is matching that number to the room. Sitting rooms and bedrooms suit a soft 2700K, kitchens and baths about 3000K, and anything at 4000K or above belongs in a garage or workshop. In the kitchen, a lamp with high color rendering also keeps dinner looking appetizing.',
       },
     ],
   },

@@ -39,7 +39,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Pleasant Run',
-        body: 'Pricing comes first, then the parts. Nearly every system here runs low-voltage from a 12-volt transformer, cheaper to run and kinder to anyone digging later than line-voltage. The wire is burial-rated and heavy enough for its distance, and each joint is gel-sealed, since a plain twist-on in damp ground turns green fast. The transformer keeps headroom on ground-fault protection, above the snow. Line-voltage or a new circuit needs a permit through Inspection Bureau, Inc. (IBI), which we pull.',
+        body: 'We settle the price first, then choose the parts. Nearly every system here runs low-voltage from a 12-volt transformer, which is cheaper to run than line-voltage and kinder to anyone digging later. The wire is burial-rated and heavy enough for its distance, and each joint is gel-sealed, since a plain twist-on in damp ground turns green fast. The transformer itself keeps headroom, sits on ground-fault protection and is mounted above the snow. Line-voltage fixtures or a new circuit need a permit through Inspection Bureau, Inc. (IBI), which we pull.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Landscape Lighting',

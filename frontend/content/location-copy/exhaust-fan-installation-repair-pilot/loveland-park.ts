@@ -12,7 +12,7 @@ export const lovelandPark: LocationServiceCopy = {
     },
     {
       q: 'What happens when a bathroom fan in Loveland Park is vented into the attic?',
-      a: 'It is. That air carries moisture from every shower, and in the attic it settles into insulation and onto the roof framing, where mold can start. We extend the duct to an exterior vent, seal the joints and check that air comes out the far end. Often the fan itself can stay.',
+      a: 'The moisture ends up where it does damage. That air carries water vapor from every shower, and in the attic it settles into insulation and onto the roof framing, where mold can start. We extend the duct to an exterior vent, seal the joints and check that air comes out the far end, and often the fan itself can stay.',
     },
   ],
   overrides: {
@@ -40,7 +40,7 @@ export const lovelandPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians test the pull and find where the air exits before advising anything. Your fan is saved when it can be. Otherwise a new one is wired and vented to code, priced first.',
+      'Our licensed electricians test the pull and find where the air exits before advising anything, so your fan is saved when it can be. Otherwise a new one is wired and vented to code, priced first.',
     sharedFaqs: [
       {
         q: 'What sets the price of a bathroom fan job in Loveland Park?',

@@ -31,7 +31,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Greenhills',
-        body: 'Small rooms show bad light fast, and the planned rooms of Greenhills are small. An LED gives off light when current moves through a semiconductor, so it never needs a red-hot filament and wastes little energy as heat. Lamps last much longer, use less electricity and need far fewer trips up the step stool to the stair landing. We see how the room gets used, recommend fittings and their spots, work out safe connections, fit them and test the brightness. Each connection is left to current code. When a single lamp quits, a new bulb or a check of the breaker is the sensible first step.',
+        body: 'Small rooms show bad light fast, and the planned rooms of Greenhills are small. An LED gives off light when current moves through a semiconductor, so it never needs a red-hot filament and wastes little energy as heat. As a result the lamps last much longer, use less electricity and need far fewer trips up the step stool to the stair landing. We see how the room gets used, recommend fixtures and their spots, work out safe connections, fit them and test the brightness, and each connection is left to current code. Should a single lamp quit later, a new bulb or a check of the breaker is the sensible first step.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Greenhills',
@@ -48,11 +48,11 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Greenhills?',
-        a: 'The price is set as one flat number before work starts. LED fittings no longer cost much, so you are paying chiefly for time and wiring, perhaps recessed housings, counter lighting, an extra circuit or new dimmers. The count of fixtures, the difficulty of the route and the lighting type set the total. Financing suits qualifying homeowners.',
+        a: 'The price is set as one flat number before work starts. LED fittings no longer cost much, so you are paying chiefly for time and wiring, perhaps recessed housings, counter lighting, an extra circuit or new dimmers. The count of fixtures, the difficulty of the route and the lighting type set the total, and qualifying homeowners in Greenhills can spread it out with financing.',
       },
       {
         q: 'Why do LED bulbs buzz on my dimmer in Greenhills?',
-        a: 'The likely culprit is a dimmer designed for incandescent bulbs, which drew a good deal more power. Paired with LED, it buzzes or the light stutters instead of fading. Plenty of postwar houses in the village still have one. A dimmer made for LED is a small job and normally fixes it.',
+        a: 'The likely culprit is a dimmer designed for incandescent bulbs, which drew a good deal more power than LED does. Paired with an LED bulb, that older dimmer buzzes or the light stutters instead of fading, and plenty of postwar houses in the village still have one on the wall. Swapping it for a dimmer made for LED is a small job and normally fixes it.',
       },
       {
         q: 'What color temperature works best in rooms in Greenhills?',

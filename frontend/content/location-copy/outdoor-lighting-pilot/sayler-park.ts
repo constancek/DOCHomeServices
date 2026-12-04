@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Sayler Park',
-        body: 'On the older houses in Sayler Park, the first job is usually line-voltage, replacing a tired porch lamp or adding one at the side or rear door. Steps from the street and a rising back yard suit low-voltage step and path lights fed by a 12-volt transformer. Mature trees can carry uplights, and a deck can take rail lights. Rain and valley damp ruin indoor-rated fixtures in a season or two, so only wet-listed hardware goes on these porches. We fit LED. If a porch lamp dies, try a new bulb and look at the breaker before anything else.',
+        body: 'On the older houses in Sayler Park, the first job is usually line-voltage, replacing a tired porch lamp or adding one at the side or rear door. Steps from the street and a rising back yard suit low-voltage step and path lights fed by a 12-volt transformer, while mature trees can carry uplights and a deck can take rail lights. Rain and valley damp ruin indoor-rated fixtures in a season or two, so only wet-listed hardware goes on these porches, and we fit LED throughout. Before calling about a porch lamp that died, try a new bulb and look at the breaker.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Sayler Park',
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Sayler Park',
-        body: 'Before an old Home City house powers anything new outdoors, we open up its existing wiring and look. Fresh runs go in outdoor-rated cable with gasketed boxes and GFCI protection, and every splice is made for January lows near 23°F and the thaw that follows. On a sloping yard, buried cable gets pinned so frost and runoff leave it put. IBI, Inspection Bureau, Inc., reviews electrical permits across Cincinnati, and we file whatever this job needs.',
+        body: 'Before an old house in Home City powers anything new outdoors, we open up its existing wiring and look, since a new fixture is only as sound as the circuit feeding it. Fresh runs go in outdoor-rated cable with gasketed boxes and GFCI protection, and every splice is made for January lows near 23°F and the thaw that follows. On a sloping yard, buried cable gets pinned so frost and runoff leave it put. The permit side runs through IBI, Inspection Bureau, Inc., which reviews electrical permits across Cincinnati, and we file whatever this job needs.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Outdoor Lighting',

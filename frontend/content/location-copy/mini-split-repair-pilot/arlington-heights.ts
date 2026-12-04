@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights sits wrapped by I-75, and 64.7% of its homes went up in 1939 or earlier, by Census figures, while 53.5% of households rent. Those houses were framed decades before anyone ran cooling ducts, so a wall unit is often the only way an upstairs bedroom or finished attic ever got cool air. The outside unit hugs the house on a bracket or small pad. Landlords book most rental work. We work out what broke and agree the price up front.',
+    'Arlington Heights sits wrapped by I-75, and 64.7% of its homes went up in 1939 or earlier, by Census figures, while 53.5% of households rent. Those houses were framed decades before anyone ran cooling ducts, so a wall unit is often the only way an upstairs bedroom or finished attic ever got cool air, with the outside unit hugging the house on a bracket or small pad. With so many renters, landlords book most of that work. We work out what broke and agree the price up front.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or higher, and a pre-war attic bedroom in Arlington Heights holds that heat. Grandparents, babies and the chronically ill feel it first. A leak into the ceiling, or a breaker that keeps tripping, means leave it off. Most calls get a technician that day, weekends included.',
+    'The National Weather Service counts about 21 days a year at 90F or higher, and a pre-war attic bedroom in Arlington Heights holds that heat, so the grandparents, babies and chronically ill in the house feel it first. If the mini split is leaking into the ceiling or a breaker keeps tripping, leave it off until we see it. Most calls get a technician that day, weekends included.',
   commonIntro:
     'In Arlington Heights, a mini-split is often the only cooling the rooms it serves have ever had. These problems come up most.',
   localFaqs: [
@@ -38,7 +38,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We repair ductless systems in the pre-war houses and small rentals of Arlington Heights, inside the I-75 split. Each technician is licensed, insured, background-checked and drug-tested, and works to a flat price you approve.',
+      'We repair ductless systems in the pre-war houses and small rentals of Arlington Heights, inside the I-75 split, and each technician we send there is licensed, insured, background-checked and drug-tested. They work to a flat price you approve before anything starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a mini-split in Arlington Heights?',

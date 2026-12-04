@@ -27,15 +27,15 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Beckett Ridge',
-        body: 'Builders in Beckett Ridge were generous with fixtures, just not LED ones. An LED glows the moment current crosses its semiconductor chip, rather than heating a filament as the reflector lamps did, so it runs cool, draws less and goes a very long time between swaps. Kitchens and family rooms lit from dinner until bedtime show the difference most. If one light quits, try a fresh lamp, then check its switch and breaker. For a bigger change, our electrician reviews each room, proposes fixtures and placement, maps connections, installs, judges the brightness and confirms code.',
+        body: 'Builders in Beckett Ridge were generous with fixtures, just not LED ones. An LED glows the moment current crosses its semiconductor chip, rather than heating a filament as the reflector lamps did, so it runs cool, draws less and goes a very long time between swaps. Kitchens and family rooms lit from dinner until bedtime show the difference most. When the trouble is a single light that quits, try a fresh lamp, then check its switch and breaker. For a bigger change, our electrician reviews each room, proposes fixtures and placement, maps connections, installs, judges the brightness and confirms code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Beckett Ridge',
-        body: 'Slide dimmers the builders fitted were designed for filament loads, so LEDs on them crackle or flutter. A dimmer rated for LED cures that, and it’s quick work rather than a hunt for some hidden fault. Cabinet strips and staircase accents need new cable plus a switch, older cans may want new trims, and a remodeled kitchen can earn a dedicated circuit. Anything we open, whether box, switch or splice, gets brought to present code. We pull the permit where one is needed, and wiring costs wait for your approval.',
+        body: 'Slide dimmers the builders fitted in Beckett Ridge were designed for filament loads, so LEDs on them crackle or flutter. A dimmer rated for LED cures that, and it’s quick work rather than a hunt for some hidden fault. Extra light is a separate job: cabinet strips and staircase accents need new cable plus a switch, older cans may want new trims, and a remodeled kitchen can earn a dedicated circuit. Anything we open along the way, whether box, switch or splice, gets brought to present code. We pull the permit where one is needed, and wiring costs wait for your approval.',
       },
       {
         title: 'LED Color Temperature by Room in Beckett Ridge',
-        body: 'Color temperature changes a room more than most owners expect. In a builder kitchen here, 3000K reads clean and bright, and lamps with high color rendering keep a fruit bowl looking ripe. Baths can take the same setting. Family rooms and bedrooms want something warmer, and dimmers on the family room cans let the space drop from bright to cozy.',
+        body: 'Color temperature changes a room more than most owners expect. In a builder kitchen here, 3000K reads clean and bright, and lamps with high color rendering keep a fruit bowl looking ripe. Baths can take the same setting, since they need the same clear light at the mirror and counter. Family rooms and bedrooms are where people unwind, so they want something warmer, and dimmers on the family room cans let the space drop from bright to cozy as the evening goes on.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const beckettRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to change a house in Beckett Ridge to LED?',
-        a: 'LED fixtures sell cheaply now, so labor and cable make up most of the quote. Recessed trims, cabinet strips, a dedicated kitchen circuit and slide dimmers that must go are the main items. Fixture count, lighting style and how complex the job is set one flat figure, shared first. Qualifying homeowners can finance.',
+        a: 'LED fixtures sell cheaply now, so labor and cable make up most of the quote, and the main items are recessed trims, cabinet strips, a dedicated kitchen circuit and slide dimmers that must go. Fixture count, lighting style and how complex the job is set one flat figure, which we share first, and qualifying homeowners can finance.',
       },
       {
         q: 'Why do my new LEDs flicker on the dimmers in Beckett Ridge?',

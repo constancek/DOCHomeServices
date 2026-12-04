@@ -29,7 +29,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Bethel',
-        body: 'Roots lead the list in Bethel. The village’s older clay came in short lengths joined end to end, which hands roots many seams to probe, swell inside and finally crack. Cast iron put in through the postwar years rusts inward, so flakes and ridges build up until toilet tissue lodges there. Wipes and cooking fat pile onto those snags. Elsewhere a run settles, forming a dip where waste sits and re-blocks no matter how often someone clears it. Every one of these has its own remedy, so the recording comes before any figure.',
+        body: 'Roots lead the list in Bethel. The village’s older clay came in short lengths joined end to end, which hands roots many seams to probe, swell inside and finally crack. Cast iron put in through the postwar years fails differently, rusting inward so flakes and ridges build up until toilet tissue lodges there, and wipes and cooking fat pile onto those snags. Elsewhere a run settles, forming a dip where waste sits and re-blocks no matter how often someone clears it. Every one of these has its own remedy, so the recording comes before any figure.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Bethel',
@@ -37,7 +37,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Bethel',
-        body: 'Houses in Bethel from before 1960 merit a camera pass every couple of years, plus one ahead of a purchase and another after a backup repeats. Clay pipe often lasts 50 to 60 years and cast iron 50 to 75 years, so an untouched original house sewer here has spent most of that. A cleanout between visits scours away fat and soap scum before they harden.',
+        body: 'Houses in Bethel from before 1960 merit a camera pass every couple of years, plus one ahead of a purchase and another after a backup repeats. Clay pipe often lasts 50 to 60 years and cast iron 50 to 75 years, so an untouched original house sewer here has spent most of that. To slow the wear between camera visits, a cleanout scours away fat and soap scum before they harden.',
       },
     ],
     whyTitle: 'Why Village Homeowners and Landlords in Bethel Choose Us for Sewer Repair',

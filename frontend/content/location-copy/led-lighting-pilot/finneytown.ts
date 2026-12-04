@@ -31,11 +31,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Finneytown',
-        body: 'In 1950s houses here, the slide dimmer often goes first. It was built to choke back the heavy draw of incandescent lamps, so an LED, which takes very little, gets jagged power and buzzes or flutters. A dimmer rated for LED puts that right in a short visit. Kitchens can need more. Cabinet bars require a concealed feed, ceiling cans need space above the drywall, and a kitchen still sharing one old circuit may want another. Original toggles and boxes get updated to current code as we go. You approve wiring costs before we begin, and electrical permits here go through Inspection Bureau, Inc. (IBI).',
+        body: 'In 1950s houses here, the slide dimmer often goes first. It was built to choke back the heavy draw of incandescent lamps, so an LED, which takes very little, gets jagged power and buzzes or flutters. A dimmer rated for LED puts that right in a short visit. Kitchens can need more than a new dimmer: cabinet bars require a concealed feed, ceiling cans need space above the drywall, and a kitchen still sharing one old circuit may want another. Original toggles and boxes get updated to current code as we go. You approve wiring costs before we begin, and electrical permits here go through Inspection Bureau, Inc. (IBI).',
       },
       {
         title: 'LED Color Temperature by Room in Finneytown',
-        body: 'Kitchens and baths in these mid-century houses usually look best around 3000K, bright enough for chopping and shaving without feeling clinical. In a kitchen we also choose lamps with strong color rendering so a salad looks green, not grey. Living rooms and bedrooms want something warmer, plus a dimmer. A basement workbench or garage is the place for cool light, where detail matters more than mood.',
+        body: 'Kitchens and baths in these mid-century houses usually look best around 3000K, bright enough for chopping and shaving without feeling clinical. In a kitchen we also choose lamps with strong color rendering, so a salad on the counter looks green, not gray. Living rooms and bedrooms want something warmer, paired with a dimmer so the light can drop as the evening does. Cool light belongs at a basement workbench or in the garage, where seeing detail matters more than mood.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const finneytown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED installation priced in Finneytown?',
-        a: 'As a single flat rate, quoted before tools come out. LED fixtures cost little now, so most of the money covers labor and wire, such as ceiling cans, cabinet bars, a new circuit or slide dimmers that need replacing. Fixture count, how tricky the job is and the lighting style decide it. Qualifying homeowners can finance.',
+        a: 'It’s a single flat rate, quoted before tools come out. LED fixtures cost little now, so most of the money covers labor and wire, such as ceiling cans, cabinet bars, a new circuit or slide dimmers that need replacing. The final figure comes down to fixture count, how tricky the job is and the lighting style, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do LED bulbs buzz on my old dimmer?',

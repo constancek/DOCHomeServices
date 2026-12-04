@@ -31,7 +31,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'The visit pays off in Amberley for a house bought recently with no AC history, for a new buzz or rattle, or for bedrooms that lag well behind the rest. It doesn’t pay off on a system with a tune-up inside the past year that runs well. Once cooling has stopped or the copper lines frost over, call AC Repair. Where we’ve already advised replacing the system, save the tune-up money toward the new one. Between visits, homeowners can change filters, cut shrubs back from the condenser and keep registers open. One service a year is the usual advice.',
+        body: 'The visit pays off in Amberley for a house bought recently with no AC history, for a new buzz or rattle, or for bedrooms that lag well behind the rest. It doesn’t pay off on a system with a tune-up inside the past year that runs well. Once cooling has stopped or the copper lines frost over, call AC Repair. Where we’ve already advised replacing the system, save the tune-up money toward the new one. Between visits, homeowners can change filters, cut shrubs back from the condenser and keep registers open, and on top of that, one service a year is the usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Amberley',
@@ -40,11 +40,11 @@ export const amberley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Amberley Book AC Maintenance With Us',
     whyParagraph:
-      'Owner-occupied single-family houses are almost the whole picture in Amberley, and we know how their basement furnaces and add-on coils fit together. Our people are licensed, insured, background-checked and drug-tested, and the flat price comes before any work.',
+      'Owner-occupied single-family houses are almost the whole picture in Amberley, and we know how their basement furnaces and add-on coils fit together. The people we send to them are licensed, insured, background-checked and drug-tested, and the flat price comes before any work.',
     sharedFaqs: [
       {
         q: 'How do you price AC maintenance in Amberley?',
-        a: 'With a single flat rate, given up front. It depends on your system and how easy the parts are to get at; a coil over a basement furnace boxed in by storage takes extra time. Any repair turns into its own quote, and nothing moves forward without your agreement.',
+        a: 'We use a single flat rate, given up front. It depends on your system and how easy the parts are to get at, so a coil over a basement furnace boxed in by storage takes extra time and that shows in the price. If we find something that needs repair, it gets its own quote, and nothing moves forward without your agreement.',
       },
       {
         q: 'How often should central air be serviced, and when?',

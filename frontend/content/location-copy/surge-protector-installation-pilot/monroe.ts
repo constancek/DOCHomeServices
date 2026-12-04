@@ -27,15 +27,15 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Monroe',
-        body: 'Most surges are small and they happen far more often than lightning. Utility switching and big appliances turning on and off cause them, and the damage piles up in the electronics until a board fails. A house in a subdivision here built since 2000 is full of those boards, from the furnace and air conditioner to the oven and the smart home hub. A panel device keeps excess voltage off the heating and cooling equipment, cuts the risk of fire from a power spike, keeps smart home systems running and helps everything connected last longer. You can stop unplugging things before every storm.',
+        body: 'Most surges are small, and they happen far more often than lightning. Utility switching and big appliances turning on and off cause them, and the damage piles up in the electronics until a board fails. A house in a subdivision here built since 2000 is full of those boards, from the furnace and air conditioner to the oven and the smart home hub. A panel device keeps excess voltage off the heating and cooling equipment, cuts the risk of fire from a power spike, keeps smart home systems running and helps everything connected last longer, so you can stop unplugging things before every storm.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Monroe',
-        body: 'A renter in Monroe, or a household whose only fragile electronics are one TV and one computer, is covered by decent strips, and spending more makes no sense. The equation flips in a typical subdivision house with a condenser, a gas furnace with a control board, a fridge and washer that run on electronics and a router feeding cameras and speakers. Panel protection fits there, and the strips stay put. Flicker or frequent tripping in a house this new is worth a call on its own, since it often points to a loose connection or a panel fault, not surges. Strips that took a big hit can be spent.',
+        body: 'A renter in Monroe, or a household whose only fragile electronics are one TV and one computer, is covered by decent strips, and spending more makes no sense. The equation flips in a typical subdivision house with a condenser, a gas furnace with a control board, a fridge and washer that run on electronics and a router feeding cameras and speakers. Panel protection fits there, and the strips stay put as a second layer, though a strip that took a big hit can be spent. Flicker or frequent tripping in a house this new is worth a call on its own, since it often points to a loose connection or a panel fault, not surges.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Monroe',
-        body: 'Even a newer panel needs an open slot near the main and the right mounting spot for the device. If it’s packed or failing, that gets dealt with first, through Electrical Panel Replacement if it comes to that, and you choose. The device is fitted per code and the maker’s instructions and checked before we pack up. We pull the permit and set up the inspection.',
+        body: 'Even a newer panel needs an open slot near the main and the right mounting spot for the surge device, so we check both first. If the panel is packed or failing, that gets dealt with before anything else, through Electrical Panel Replacement if it comes to that, and the choice is yours. Once the panel is ready, the device is fitted per code and the maker’s instructions and checked before we pack up, and we pull the permit and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Does a whole-home surge protector stop every kind of surge?',
-        a: 'Not everything. It’s built for surges that arrive from the street on the power lines, the ones that take out a furnace board and a TV in one storm. A spike from your own air conditioner starting is harder for it, and coax or network cable isn’t covered. Keep strips on the electronics.',
+        a: 'Not everything. It’s built for surges that arrive from the street on the power lines, the ones that take out a furnace board and a TV in one storm. A spike from your own air conditioner starting is harder for it, and coax or network cable isn’t covered at all, so keep strips on the electronics as a second layer.',
       },
       {
         q: 'Could I install a surge protector at the panel myself?',

@@ -12,7 +12,7 @@ export const wilder: LocationServiceCopy = {
     },
     {
       q: 'What should happen to yard lights near the Licking River after a flood in Wilder?',
-      a: 'Keep the system switched off until it has been checked. Wilder has a FEMA flood map, and your street can be looked up on it. If water covered fixtures, joints or the transformer, we test each part and replace anything that soaked before power goes back on.',
+      a: 'Keep the system switched off until it has been checked. Wilder has a FEMA flood map, and looking your street up on it shows how exposed your yard is. If water covered fixtures, joints or the transformer, we test each part and replace anything that soaked before power goes back on.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'What helps buried lighting survive a Northern Kentucky winter in Wilder?',
-        a: 'Waterproof joints matter most. Bare wire nuts in damp clay corrode fast, and lamps quit one by one. CVG logs about 100 nights a year at or below freezing, per NOAA, so we use gel-filled connectors, cable rated for burial and a transformer mounted above the drifts.',
+        a: 'Waterproof joints matter most. Bare wire nuts in damp clay corrode fast, and the lamps on that run quit one by one. Winter here gives that corrosion plenty of chances, since CVG logs about 100 nights a year at or below freezing, per NOAA, so we use gel-filled connectors, cable rated for burial and a transformer mounted above the drifts.',
       },
     ],
   },

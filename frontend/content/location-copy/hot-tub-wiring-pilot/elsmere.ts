@@ -39,7 +39,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Elsmere',
-        body: 'In Elsmere, tubs usually land on a rear deck or a poured patio. We use weathertight conduit and in-use covers that shrug off rain, ice and August heat, mount the shutoff in view of the spa but well clear of the rim, and bond the metal near the water. On a deck, the conduit stays tucked under the boards. The finished wiring is inspected before the tub is filled for use.',
+        body: 'In Elsmere, tubs usually land on a rear deck or a poured patio, so the wiring has to live outdoors year round. We use weathertight conduit and in-use covers that shrug off rain, ice and August heat, mount the shutoff in view of the spa but well clear of the rim, and bond the metal near the water. On a deck, the conduit stays tucked under the boards, and the finished wiring is inspected before the tub is filled for use.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Hot Tub Wiring',

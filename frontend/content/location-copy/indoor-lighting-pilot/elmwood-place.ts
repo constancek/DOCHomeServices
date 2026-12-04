@@ -8,7 +8,7 @@ export const elmwoodPlace: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a tenant in half of a double in Elmwood Place, can I add lights?',
-      a: 'Only once the owner agrees, and the owner makes the booking. Ohio law, at ORC 5321.04 (A)(4), requires landlords to hold the electrical fixtures they provide in good and safe working order. Lease terms aren’t part of our trade, so bring a dead fixture or a lighting wish to your landlord.',
+      a: 'Only once the owner agrees, and the owner makes the booking. Ohio law, at ORC 5321.04 (A)(4), requires landlords to keep the electrical fixtures they provide in good and safe working order, so the lighting in a rented double is the owner’s to look after. Lease terms aren’t part of our trade, so bring a dead fixture or a lighting wish to your landlord, who can then book us.',
     },
     {
       q: 'Can new fixtures be mounted on old plaster ceilings in Elmwood Place?',
@@ -27,11 +27,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Elmwood Place',
-        body: 'In the older houses of Elmwood Place, good lighting comes down to putting light right where people use it. A kitchen wants concentrated light on the prep counter, something no single ceiling globe can manage. A front room settles down with two layers, a modest fixture overhead plus accent light on a wall or beside a reading chair. Stairs and upstairs halls want light at each end. A utility room used for laundry or storage wants coverage that reaches the corners. For every room we suggest fixtures that suit its character. If a light goes dark, try a new bulb and check the breaker.',
+        body: 'In the older houses of Elmwood Place, good lighting comes down to putting light right where people use it. A kitchen wants concentrated light on the prep counter, something no single ceiling globe can manage. A front room settles down with two layers, a modest fixture overhead plus accent light on a wall or beside a reading chair. Moving through the house, stairs and upstairs halls want light at each end, and a utility room used for laundry or storage wants coverage that reaches the corners. For every room we suggest fixtures that suit its character. If one of those lights later goes dark, try a new bulb and check the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Elmwood Place',
-        body: 'Most houses in the village went up before the war, and ceiling boxes from that era often have no bare copper ground. That trims the list of fixtures fit to hang. Switch boxes from then seldom include a neutral, so plenty of smart switches won’t wake until one is pulled in. Both have remedies. Next we learn how the room is used, run missing wire, hang the fixtures and test them. A room short of capacity may need a dedicated circuit, and you hear why and what it costs beforehand. Every joint is made to current code, and permits are ours to file when required.',
+        body: 'Most houses in the village went up before the war, and ceiling boxes from that era often have no bare copper ground, which trims the list of fixtures fit to hang. Switch boxes from then seldom include a neutral either, so plenty of smart switches won’t wake until one is pulled in. Both have remedies. With those sorted out, we learn how the room is used, run the missing wire, hang the fixtures and test them. A room short of capacity may need a dedicated circuit, and you hear why and what it costs beforehand. Every joint is made to current code, and permits are ours to file when required.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Elmwood Place',
@@ -40,11 +40,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Indoor Lighting',
     whyParagraph:
-      'Before anything goes up, a licensed electrician opens the old ceiling box looking for a ground. Light then follows how each room is really used, splices follow current code, and the flat price is agreed beforehand.',
+      'Before anything goes up, a licensed electrician opens the old ceiling box looking for a ground, because what can hang there depends on it. Light then follows how each room is really used, splices follow current code, and the flat price is agreed beforehand.',
     sharedFaqs: [
       {
         q: 'What sets the price of indoor lighting in Elmwood Place?',
-        a: 'Your fixture picks, the shape of the ceiling and switch boxes, any fresh cable or new circuit, and the count of rooms or units. After a walkthrough you get one flat figure, and the work waits for your yes. Financing is open to qualifying homeowners.',
+        a: 'The price comes from your fixture picks, the shape of the ceiling and switch boxes, any fresh cable or new circuit, and the count of rooms or units. We walk through first, then you get one flat figure, and the work waits for your yes. If you’d rather spread the cost, financing is open to qualifying homeowners.',
       },
       {
         q: 'What kind of lighting suits each room of an old house?',

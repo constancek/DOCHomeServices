@@ -27,7 +27,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Melbourne',
-        body: 'Moving an older house in Melbourne over to LED rarely means stripping out its character. Inside an LED, current crosses a semiconductor and the light comes straight out of it, so there is no filament burning off energy as heat. That is why the lamps sip electricity and outlast the old ones by a wide margin. Warm LED looks at home in period glass. A single dark fixture deserves a new bulb and a glance at its switch and breaker first. Our visit walks each room with you, proposes fixtures and spots for them, maps the wiring, then installs, judges how the light reads and checks it against code.',
+        body: 'Moving an older house in Melbourne over to LED rarely means stripping out its character. Inside an LED, current crosses a semiconductor and the light comes straight out of it, with no filament burning off energy as heat, which is why the lamps sip electricity and outlast the old ones by a wide margin. Warm LED also looks at home in period glass. If a single fixture has gone dark, it deserves a new bulb and a glance at its switch and breaker before anything else. For a fuller change, our visit walks each room with you, proposes fixtures and spots for them and maps the wiring, then we install, judge how the light reads and check it against code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Melbourne',
@@ -35,7 +35,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Melbourne',
-        body: 'In Melbourne, sitting rooms and bedrooms suit the warm glow of 2700K, which flatters old glass shades the way incandescent once did. Give the kitchen and the bathroom 3000K for clearer light, and pick a high-CRI lamp above the counter so tomatoes look red and bread looks golden rather than grey. Add LED-rated dimmers wherever you like the evening lighting turned low.',
+        body: 'In Melbourne, sitting rooms and bedrooms suit the warm glow of 2700K, which flatters old glass shades the way incandescent once did. Work rooms want something clearer, so give the kitchen and the bathroom 3000K, and pick a high-CRI lamp above the counter so tomatoes look red and bread looks golden rather than gray. Wherever you like the evening lighting turned low, add LED-rated dimmers.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for LED Lighting',

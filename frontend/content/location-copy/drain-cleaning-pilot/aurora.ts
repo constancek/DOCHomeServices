@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, a river city, drain cleaning usually means an older line. Census figures put nearly four in ten houses before 1940, and houses from those years tend to carry iron drains, a floor drain in the basement and a lateral roots can reach. About a fifth of homes are in two- to four-unit buildings sharing a stack, and over a third of households rent. Close to the river, high water can push up through a floor drain. You approve one flat price before we start.',
+    'In Aurora, a river city, drain cleaning usually means an older line. Census figures put nearly four in ten houses before 1940, and houses from those years tend to carry iron drains, a floor drain in the basement and a lateral roots can reach. Close to the river, that basement floor drain has another weakness, because high water can push up through it. About a fifth of homes are in two- to four-unit buildings sharing a stack, and over a third of households rent. Whoever books, you approve one flat price before we start.',
   emergencyParagraph:
-    'Sewage coming up into a basement or bathtub in Aurora is a health hazard, hardest on babies, little children and people with weak immune systems. The longer it stands, the deeper it goes into drywall and flooring. Hold off on toilets, laundry and the dishwasher. We get most backups cleared the same day, weekends included.',
+    'Sewage coming up into a basement or bathtub in Aurora is a health hazard, hardest on babies, little children and people with weak immune systems. The longer it stands, the deeper it goes into drywall and flooring, and every flush, laundry load or dishwasher run adds to it, so hold off on all three. We get most backups cleared the same day, weekends included.',
   commonIntro:
     'Along the older streets near the riverfront and in the small apartment buildings of Aurora, these are the signs we hear about most.',
   localFaqs: [

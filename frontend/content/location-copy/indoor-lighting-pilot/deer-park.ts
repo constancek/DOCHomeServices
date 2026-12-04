@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Off Blue Ash Road, a lighting call in Deer Park is usually about getting more out of small postwar rooms wired long ago. Census figures place the median home at 1947 and count 2,298 of 2,829 homes as detached houses, most of them owner-occupied. Rooms that age were often given a single pull-chain or center globe, with a lone bulb glowing over the basement stairs, and the oldest ceilings are plaster on lath. We drop the canopy, show you the conductors and settle a price before a screw turns.',
+    'Off Blue Ash Road, a lighting call in Deer Park is usually about getting more out of small postwar rooms wired long ago. Census figures place the median home at 1947 and count 2,298 of 2,829 homes as detached houses, most of them owner-occupied. Rooms that age were often given a single pull-chain or center globe, with a lone bulb glowing over the basement stairs, and the oldest ceilings are plaster on lath, which takes care to work in. We drop the canopy, show you the conductors and settle a price before a screw turns.',
   commonIntro:
     'Across Deer Park, owners bring us the same few complaints about their rooms, and these four lead the pile:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'Who arranges new lighting when I’m renting a house in Deer Park?',
-      a: 'Your landlord handles it. Brighter rooms or added fixtures are a choice for whoever owns the house, who would then hire us. A fixture that has died or keeps flickering is their duty too, since ORC 5321.04 (A)(4) says Ohio owners must keep supplied electrical fixtures in good and safe working order. We install lights, not leases.',
+      a: 'Your landlord handles it. Brighter rooms or added fixtures are a choice for whoever owns the house, and the owner would be the one to hire us for that work. A fixture that has died or keeps flickering is their duty too, since ORC 5321.04 (A)(4) says Ohio owners must keep supplied electrical fixtures in good and safe working order. We install lights rather than sort out leases, so the request goes to the owner first.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Deer Park',
-        body: 'In a compact postwar house, a few well-placed fixtures change a room more than one bright bulb. We plan each space by what happens there. A kitchen wants direct light on the cutting board and stove, so cans or under-cabinet strips beat a stronger globe. A front room works best with layers, a soft overall wash plus a pool of light on a bookcase or reading chair. Bedrooms take a fixture scaled to a small ceiling, and the basement, often a laundry or workshop, takes broad coverage. For a fixture that quits, a new bulb, the switch and the breaker come first.',
+        body: 'In a compact postwar house, a few well-placed fixtures change a room more than one bright bulb, so we plan each space by what happens there. A kitchen wants direct light on the cutting board and stove, which is why cans or under-cabinet strips beat a stronger globe. A front room works best with layers, a soft overall wash plus a pool of light on a bookcase or reading chair. Bedrooms take a fixture scaled to a small ceiling, and the basement, often a laundry or workshop, takes broad coverage. When an existing fixture quits, a new bulb, the switch and the breaker are the first things to check.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Deer Park',
@@ -35,7 +35,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Deer Park',
-        body: 'Plenty of glass domes and pull-chain fixtures in Deer Park still burn incandescent bulbs. LED fixtures draw less electricity and keep going far longer, which pays off in a kitchen that’s on through dinner or a basement where someone forgets the switch. Fewer burned-out bulbs over the stairs means less upkeep. We pick fixtures with a look that suits a postwar room.',
+        body: 'Plenty of glass domes and pull-chain fixtures in Deer Park still burn incandescent bulbs. Switching them to LED fixtures cuts the electricity they draw, and the new ones keep going far longer, which pays off in a kitchen that’s on through dinner or a basement where someone forgets the switch. That longer life also means fewer burned-out bulbs to change over the stairs and less upkeep overall. Because the old fixtures are part of the room’s character, we pick replacements with a look that suits a postwar room.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of new indoor lighting in Deer Park?',
-        a: 'Price follows what you pick from the showroom, plus anything tired behind the plaster that must be replaced, plus any bedroom or kitchen asking for a dedicated circuit, multiplied across however many rooms you include. Expect a written flat quote before tools come out; financing exists for qualifying homeowners.',
+        a: 'The price follows what you pick from the showroom, plus anything tired behind the plaster that must be replaced once the boxes are open, plus any bedroom or kitchen that needs a dedicated circuit. All of that is multiplied across however many rooms you include. You get a written flat quote before tools come out, and financing exists for qualifying homeowners who want to spread the cost.',
       },
       {
         q: 'How can I tell what sort of light each room of a postwar house needs?',

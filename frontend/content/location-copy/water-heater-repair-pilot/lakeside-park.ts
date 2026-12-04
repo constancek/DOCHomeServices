@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'A Lakeside Park water heater that quits usually lives in a basement under a house older than most in the 41017 suburbs: Census figures put 17.5% of homes here at 1939 or earlier, and the median at 1964. That age shows up around the tank more than in it, as a rusty flue connector or a gate valve that won’t budge. Gas lines are common on these streets, and we fix electric tanks as well. You see our price before a wrench turns.',
+    'A water heater that quits in Lakeside Park usually lives in a basement under a house older than most in the 41017 suburbs: Census figures put 17.5% of homes here at 1939 or earlier, and the median at 1964. That age shows up around the tank more than in it, as a rusty flue connector or a gate valve that won’t budge, so those parts get as much of our attention as the heater. Gas lines are common on these streets, and we fix electric tanks as well. You see our price before a wrench turns.',
   emergencyParagraph:
-    'When a Lakeside Park tank splits, shut the cold supply valve above it, then the gas knob or the heater’s breaker. Smelling gas, walk out, leave light switches alone and phone the gas company outdoors. A carbon monoxide alarm empties the house first. Infants and grandparents feel a cold tap soonest. Same-day visits on most calls, weekends too.',
+    'When the tank splits in a Lakeside Park house, shut the cold supply valve above it, then the gas knob or the heater’s breaker. If you smell gas, walk out, leave light switches alone and phone the gas company from outdoors, and if a carbon monoxide alarm sounds, empty the house first. Infants and grandparents feel a cold tap soonest, which is why we make same-day visits on most calls, weekends too.',
   commonIntro:
     'Around Lakeside Park, from Dixie Highway back into the side streets, these water heater calls come up most:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Lakeside Park?',
-        body: 'Judge the heater by its own label in Lakeside Park, because a house from 1925 might hold a tank installed last spring. Parts we routinely replace include thermocouples, gas control valves, upper and lower elements, thermostats, the relief valve, a spent anode rod and a cracked dip tube. One failure ends the discussion: water seeping from the steel shell itself, which means the lining is gone and only a new heater makes sense. Anything short of that, we price the repair next to a replacement and you pick. Older Lakeside Park basements often need a fresh shutoff and flue connector with a new tank. Permits get pulled wherever required.',
+        body: 'Judge the heater by its own label in Lakeside Park, because a house from 1925 might hold a tank installed last spring. Parts we routinely replace include thermocouples, gas control valves, upper and lower elements, thermostats, the relief valve, a spent anode rod and a cracked dip tube. One failure ends the discussion: water seeping from the steel shell itself, which means the lining is gone and only a new heater makes sense. Anything short of that, we price the repair next to a replacement and you pick. When a new tank does go in, older Lakeside Park basements often need a fresh shutoff and flue connector along with it, and we pull permits wherever they are required.',
       },
     ],
     whyTitle: 'Why Lakeside Park Homeowners Pick Us for Water Heater Repair',
     whyParagraph:
-      'In Lakeside Park, 83.2% of homes are owner-occupied, and owners here want the old basement handled with care. Our technicians are licensed, background-checked and drug-tested, and every flat-rate quote waits for your yes.',
+      'In Lakeside Park, 83.2% of homes are owner-occupied, and owners here want the old basement handled with care, so the technicians we send are licensed, background-checked and drug-tested. Every flat-rate quote waits for your yes before any work begins.',
     sharedFaqs: [
       {
         q: 'What will a Lakeside Park water heater repair cost?',
-        a: 'The failed part and the fuel set it. A thermocouple swap on a gas tank runs smaller than a full gas control valve, and electric elements price differently again. After testing, you get one flat number for the Lakeside Park job, and nothing happens until you approve it.',
+        a: 'The failed part and the fuel set it. A thermocouple swap on a gas tank runs smaller than a full gas control valve, and electric elements price differently again. After testing, you get one flat number for the job at your house in Lakeside Park, and nothing happens until you approve it.',
       },
       {
         q: 'Fix or replace: which makes sense for my Lakeside Park heater?',
-        a: 'If the tank holds water and one component quit, fix it. Wipe the dust off the label to find the install date, since plenty of these basements are on their second or third heater. Seepage through the shell means replace. Both prices land in front of you.',
+        a: 'If the tank holds water and one component quit, fix it; seepage through the shell means replace. To find the install date, wipe the dust off the label, since plenty of these basements are on their second or third heater and the house itself won’t tell you. Both prices land in front of you.',
       },
       {
         q: 'Why is my Lakeside Park hot water short, or gone completely?',

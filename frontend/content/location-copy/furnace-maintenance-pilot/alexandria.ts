@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Alexandria is a town of owner-occupied detached houses, 91.7% owned by Census figures, most of them built from the 1980s on. That usually puts the furnace in a basement or utility room with space to kneel beside it, and the tune-up becomes a matter of cleaning and proving parts rather than fighting access. Gas heats 44.1% of homes; the larger electric share also takes in heat pumps. You get the flat price before we begin, and an honest all-clear if the furnace needs nothing.',
+    'Alexandria is a town of owner-occupied detached houses, 91.7% owned by Census figures, most of them built from the 1980s on. That usually puts the furnace in a basement or utility room with space to kneel beside it, so the tune-up becomes a matter of cleaning and proving parts rather than fighting access. Gas heats 44.1% of homes, and the larger electric share also takes in heat pumps, so not every call here is a gas furnace. You get the flat price before we begin, and an honest all-clear if the furnace needs nothing.',
   commonIntro:
     'Owners in Alexandria tend to pick up the phone for one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Alexandria',
-        body: 'The filter is checked first and swapped if it’s dirty. Then the blower: motor inspected, wheel scraped clean, since a matted wheel chokes airflow. Thermostat and control board are tested. Electrical terminals get checked, along with the high limit, flame rod and pressure switch that shut the furnace down when something’s off. We light the burners, watch the igniter and flame, inspect the heat exchanger for cracks and follow the venting out. Basements in Alexandria tend to be roomy, so the visit usually runs about an hour. A full heating cycle closes it. Anything needing repair is quoted, never started without your yes.',
+        body: 'The filter is checked first and swapped if it’s dirty, and then we move to the blower: the motor is inspected and the wheel scraped clean, since a matted wheel chokes airflow. Next come the thermostat and control board, followed by the electrical terminals and the safeties, meaning the high limit, flame rod and pressure switch that shut the furnace down when something’s off. With those confirmed, we light the burners, watch the igniter and flame, inspect the heat exchanger for cracks and follow the venting out. Basements in Alexandria tend to be roomy, so the visit usually runs about an hour, and it closes with a full heating cycle. Anything needing repair is quoted, and none of it is started without your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'It’s money well placed for a furnace no one has serviced, right after you buy a house, or when a burning smell keeps returning past the first several days of heat. A squeal, a rattle or short cycling that just began counts too. It isn’t worth it for a furnace that had a proper tune-up within the past year and runs as it should. No heat at all goes to Furnace Repair. If we’ve already shown you a cracked heat exchanger, spend that money on the replacement instead. Heat pump and boiler owners have their own services. Once a year does it.',
+        body: 'It’s money well placed for a furnace no one has serviced, right after you buy a house, or when a burning smell keeps returning past the first several days of heat. A squeal, a rattle or short cycling that just began counts too. It isn’t worth it for a furnace that had a proper tune-up within the past year and runs as it should. A tune-up also isn’t the answer once something has failed: no heat at all goes to Furnace Repair, and if we’ve already shown you a cracked heat exchanger, that money belongs to the replacement. Heat pump and boiler owners have their own services. For a furnace, once a year does it.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Alexandria',
-        body: 'Both fuels are common in Alexandria, electric a little more so. Electric furnaces get each element metered, the sequencers watched as they bring elements online, the wire connections checked for heat damage and the blower’s airflow confirmed. On a gas furnace we clean and check burners, igniter and flame rod, leak-test the gas fitting, then inspect the heat exchanger and vent. An outdoor unit that heats means a heat pump visit.',
+        body: 'Both fuels are common in Alexandria, electric a little more so, and each gets its own checklist. Electric furnaces get each element metered, the sequencers watched as they bring elements online, the wire connections checked for heat damage and the blower’s airflow confirmed. On a gas furnace we clean and check burners, igniter and flame rod, leak-test the gas fitting, then inspect the heat exchanger and vent. If the outdoor unit heats as well as cools, the system is a heat pump, and that calls for a heat pump visit instead.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'What furnace upkeep is safe for a homeowner?',
-        a: 'Changing a dirty filter, moving rugs and furniture off the registers, and fitting fresh thermostat batteries. Keep the space around the furnace open. Opening the burner compartment or turning the gas valve isn’t on that list; leave those to a technician.',
+        a: 'Changing a dirty filter, moving rugs and furniture off the registers, and fitting fresh thermostat batteries are all safe, and so is keeping the space around the furnace open. Opening the burner compartment or turning the gas valve is another matter, and those jobs should be left to a technician.',
       },
     ],
   },

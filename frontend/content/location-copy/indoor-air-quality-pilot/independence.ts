@@ -12,7 +12,7 @@ export const independence: LocationServiceCopy = {
     },
     {
       q: 'Will you tell me if nothing is needed at our house in Independence?',
-      a: 'Yes. The readings, the filter and a look at the furnace or heat pump decide it. Plenty of newer houses test fine, or need a clean filter and a cleared return grille behind the couch. When that’s the result, we write it down, and that’s the end of the visit.',
+      a: 'Yes. The readings, the filter and a look at the furnace or heat pump decide it, and plenty of newer houses test fine or need nothing more than a clean filter and a cleared return grille behind the couch. When that’s the result, we write it down for you, and that’s the end of the visit.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend the money if someone in the family has asthma or allergies, if the finished basement smells damp, if winter leaves lips split and static on every blanket, if the house feels close by evening, or if the dog’s dander is everywhere. Hold off if the filter is filthy; a new one costs little and might end it. For one stuffy bonus room, a plug-in portable unit can be enough. Mold fed by a leaking pipe calls for a plumber before us. Gas odor and CO alarms are emergencies, covered above. Meanwhile, run range and bath fans and keep returns unblocked.',
+        body: 'Spend the money if someone in the family has asthma or allergies, if the finished basement smells damp, if winter leaves lips split and static on every blanket, if the house feels close by evening, or if the dog’s dander is everywhere. Hold off if the filter is filthy, because a new one costs little and might end the problem. For one stuffy bonus room, a plug-in portable unit can be enough, and mold fed by a leaking pipe calls for a plumber before us. Gas odor and CO alarms are a separate matter: those are emergencies, covered above. Meanwhile, run range and bath fans and keep returns unblocked.',
       },
       {
         title: 'Humidity and Filtration for Homes in Independence',
-        body: 'Independence sees the same swing as the rest of the Ohio Valley, sticky July air and bone-dry January air once the heat runs. Nearly half the homes here heat with electricity, and they dry out like any other. A dehumidifier on the system protects the basement and helps stop mold and mildew; a humidifier puts moisture back in winter. A whole-home purifier or media filter catches germs and dander everywhere the ducts go.',
+        body: 'Independence sees the same swing as the rest of the Ohio Valley, sticky July air and bone-dry January air once the heat runs, and the nearly half of homes here that heat with electricity dry out like any other. A dehumidifier on the system protects the basement in summer and helps stop mold and mildew, while a humidifier puts moisture back in winter. A whole-home purifier or media filter works all year, catching germs and dander everywhere the ducts go.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Independence, most of our air calls are about tight newer houses holding stale air. Technicians arrive licensed and insured, background-checked and drug-tested, with a flat price agreed before any work and no overtime fees.',
+      'In Independence, most of our air calls are about tight newer houses holding stale air. The technicians we send are licensed and insured, background-checked and drug-tested, and the flat price is agreed before any work, with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price air quality equipment for a house in Independence?',
@@ -48,7 +48,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean my home’s air needs testing?',
-        a: 'Allergy symptoms that get worse indoors, air that smells close or musty, dust you just wiped coming back, water beading on windows, and static shocks all winter. In a newer house, cooking smells that linger overnight are a strong clue that fresh air isn’t coming in.',
+        a: 'The usual signs are allergy symptoms that get worse indoors, air that smells close or musty, dust coming back right after you wipe it, water beading on windows, and static shocks all winter. In a newer house, cooking smells that linger overnight are a strong clue that fresh air isn’t coming in, since tighter construction holds onto whatever the kitchen puts out.',
       },
       {
         q: 'When should the filter on my furnace or heat pump be replaced?',

@@ -4,7 +4,7 @@ export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
     'Big old houses and mid-century apartment towers sit side by side in East Walnut Hills. About half the homes here, 49.3% by Census count, went up in 1939 or earlier, so a mini-split there was retrofitted into a third floor, an attic room or a rear wing the original system never kept comfortable. In the large buildings, where 22.1% of homes sit in blocks of 50 units or more, the condo board or manager often has a say. Either way you hear the diagnosis and the flat price first.',
   emergencyParagraph:
-    'Cincinnati gets about 21 days a year at 90F, by the National Weather Service’s count. A room cooled only by a failed head turns dangerous for babies, the elderly and people with lung or heart trouble. If the head is spraying water down a wall, switch off its breaker. We answer most calls on the day, weekends included.',
+    'Cincinnati gets about 21 days a year at 90F, by the National Weather Service’s count, and on those days a room cooled only by a failed head turns dangerous for babies, the elderly and people with lung or heart trouble. If the head is spraying water down a wall, switch off its breaker before anything else. We answer most calls on the day, weekends included.',
   commonIntro:
     'Calls here come from restored houses near DeSales Corner and from apartment and condo buildings along Madison Road. These four are the usual ones.',
   localFaqs: [
@@ -33,12 +33,12 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in East Walnut Hills',
-        body: 'We size this up from the unit, because a big house near DeSales Corner built before 1940 may hold a ductless system that went in recently. Common fixes on newer equipment are a loose flare nut, a fan motor that drags, a sensor out of range and a condensate pump that has quit. A compressor that won’t start, refrigerant escaping from the coil, a board you can’t buy now, or failure after failure is when a new system gets priced alongside. City addresses need a mechanical permit from Buildings & Inspections for a replacement, and the local historic districts add exterior review.',
+        body: 'We size this up from the unit, because a big house near DeSales Corner built before 1940 may hold a ductless system that went in recently. Common fixes on newer equipment are a loose flare nut, a fan motor that drags, a sensor out of range and a condensate pump that has quit. A compressor that won’t start, refrigerant escaping from the coil, a board you can’t buy now, or failure after failure is when a new system gets priced alongside the repair. If replacement comes out ahead, city addresses need a mechanical permit from Buildings & Inspections, and the local historic districts add exterior review.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Old houses and tall condo buildings each bring their own access problems, and we deal with both. Expect a licensed, insured technician with a clean background check, a flat price before work, and our promise to make it right.',
+      'In East Walnut Hills, old houses and tall condo buildings each bring their own access problems, and we deal with both. Whichever you live in, expect a licensed, insured technician with a clean background check, a flat price before work, and our promise to make it right.',
     sharedFaqs: [
       {
         q: 'How is mini-split repair priced in East Walnut Hills?',

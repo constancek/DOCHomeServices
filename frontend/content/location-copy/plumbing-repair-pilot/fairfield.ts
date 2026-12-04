@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, most homes went up after 1960, so the repair we’re called for tends to be a shower cartridge, a compression nut or a washer box, seldom the pipe itself. Census figures put the median home at 1978. Roughly one unit in four is inside an apartment complex, and well over a third of households rent. Owners, landlords and tenants all read this page, and tenants should tell management first. Our plumber pins down the culprit, then quotes one fixed price for you to okay up front.',
+    'In Fairfield, most homes went up after 1960, so the repair we’re called for tends to be a shower cartridge, a compression nut or a washer box, seldom the pipe itself. Census figures put the median home at 1978. Roughly one unit in four is inside an apartment complex, and well over a third of households rent, so owners, landlords and tenants all read this page, and tenants should tell management first. Whoever books, our plumber pins down the culprit, then quotes one fixed price for you to okay up front.',
   emergencyParagraph:
-    'Picture a washer hose bursting on a second floor in Fairfield. Water reaches the drywall overhead downstairs fast, and each hour widens the stain. Close the main shut-off, and steer grandparents clear of the slick tile. Past the normal first freeze near October 25, exterior-wall lines can freeze as well. Most calls are fixed that day, Saturdays and Sundays too.',
+    'Picture a washer hose bursting on a second floor in Fairfield. Water reaches the drywall overhead downstairs fast, and each hour widens the stain, so close the main shut-off right away and steer grandparents clear of the slick tile. Once the season passes the normal first freeze near October 25, lines in exterior walls can freeze as well. Most calls are fixed that day, Saturdays and Sundays too.',
   commonIntro:
     'Across the subdivisions and apartment complexes of Fairfield, four warning signs account for most bookings:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Fairfield',
-        body: 'Just one lavatory dribbling usually means grit inside that spout’s screen, which unscrews by hand for rinsing. Feeble flow throughout points upstream toward the incoming service, and our plumber gauges where it falls off. Repeat clogs get the same scrutiny, because a hair-packed P-trap and a sagging branch line need different fixes. Balancing pressure between two bathrooms often settles lurching showers for good.',
+        body: 'Just one lavatory dribbling usually means grit inside that spout’s screen, which unscrews by hand for rinsing. Feeble flow at every fixture is a different story, because it points upstream toward the incoming service, and our plumber gauges the line to find where the pressure falls off. Repeat clogs get the same scrutiny, since a hair-packed P-trap and a sagging branch line look alike from the sink but need different fixes. Pressure trouble also shows up as lurching showers, and balancing pressure between two bathrooms often settles them for good.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Plumbing Repair',

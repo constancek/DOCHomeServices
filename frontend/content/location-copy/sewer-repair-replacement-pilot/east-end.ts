@@ -33,11 +33,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in the East End',
-        body: 'The film settles whether a lateral is patched or renewed. One snapped joint or a single root-knotted length gets cut out and rejoined through a small pit. Clay or iron crumbling along most of its run, or a pipe that has caved in twice, is better renewed. If the old pipe can guide it, a new one is drawn along its path or a liner set inside, leaving lawn and drive mostly untouched, though a flattened length may still need a trench. Plumbing permits come from the City of Cincinnati Department of Buildings & Inspections. You see both prices on paper, and we film the result.',
+        body: 'The film settles whether a lateral is patched or renewed. One snapped joint or a single root-knotted length gets cut out and rejoined through a small pit, while clay or iron crumbling along most of its run, or a pipe that has caved in twice, is better renewed. If the old pipe can guide it, a new one is drawn along its path or a liner set inside, leaving lawn and drive mostly untouched, though a flattened length may still need a trench. Whichever way it goes, the plumbing permit comes from the City of Cincinnati Department of Buildings & Inspections, you see both prices on paper first, and we film the result.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in the East End',
-        body: 'Pre-war houses dominate here, so scoping the lateral every couple of years is reasonable, and doing it before signing for a house or after a repeat backup is smart. Clay pipe typically manages 50 to 60 years underground and cast iron around 50 to 75 years, with PVC outlasting both. Between scopings, a cleanout scours away grease, soap scum and debris so the line keeps moving.',
+        body: 'Clay pipe typically manages 50 to 60 years underground and cast iron around 50 to 75 years, with PVC outlasting both. Pre-war houses dominate here, so scoping the lateral every couple of years is reasonable, and doing it before signing for a house or after a repeat backup is smart. Between scopings, a cleanout scours away grease, soap scum and debris so the line keeps moving.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Sewer Repair',

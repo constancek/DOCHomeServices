@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in East Westwood and the apartment smells musty. What should I do?',
-      a: 'Write to your landlord or manager about it, adding dates and phone photos if you can. Ohio law, ORC 5321.04 (A)(2), says a landlord keeps the rental fit and habitable. We fix air, not leases, so the owner books us. Meanwhile, run the bath fan and keep the vents clear.',
+      a: 'Write to your landlord or manager about it, adding dates and phone photos if you can. Ohio law, ORC 5321.04 (A)(2), says a landlord keeps the rental fit and habitable, so the owner is the one who books us, since we fix air, not leases. Meanwhile, run the bath fan and keep the vents clear to cut down the damp.',
     },
     {
       q: 'Can you test every unit in my building in East Westwood?',
@@ -31,11 +31,11 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment makes sense in a unit where a tenant fights asthma or allergies, where cats or dogs live, where the walls smell musty, or where dust is back within days. Heated winter air that cracks hands and sparks static is another fair reason. It doesn’t make sense if the filter is clogged; change that first and the complaint may vanish. One stuffy bedroom may need nothing more than a portable purifier. Mold growing from a leak means stopping the leak before anything else. Tenants can help by running kitchen and bath fans and leaving supply vents and returns uncovered.',
+        body: 'Equipment makes sense in a unit where a tenant fights asthma or allergies, where cats or dogs live, where the walls smell musty, or where dust is back within days. Heated winter air that cracks hands and sparks static is another fair reason. It doesn’t make sense if the filter is clogged; change that first and the complaint may vanish. One stuffy bedroom may need nothing more than a portable purifier. Mold growing from a leak means stopping the leak before anything else. Between visits, tenants can help by running kitchen and bath fans and leaving supply vents and returns uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in East Westwood',
-        body: 'Summers around Cincinnati are humid and winters with the heat on are dry, and an apartment feels both swings. A dehumidifier on the system dries a damp lower-level unit or basement and helps keep mold off the walls. A humidifier added to the furnace or air handler eases the dry heating-season air. A media filter or purifier at the air handler traps dust, pet dander and germs wherever the ducts run.',
+        body: 'Summers around Cincinnati are humid and winters with the heat on are dry, and an apartment feels both swings, so the equipment we add works on each end. A dehumidifier on the system dries a damp lower-level unit or basement and helps keep mold off the walls, while a humidifier added to the furnace or air handler eases the dry heating-season air. Alongside either, a media filter or purifier at the air handler traps dust, pet dander and germs wherever the ducts run.',
       },
     ],
     whyTitle: 'Why Landlords in East Westwood Choose Us for Indoor Air Quality',

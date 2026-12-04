@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Gas edges out electric in Aurora, though not by a wide margin. Census figures show 60.8% of homes on gas heat and 38.3% on electricity, so electric furnaces turn up on our Aurora schedule all winter. A large share of the city’s houses predate 1940, which means the furnace came decades after the walls, usually wedged into a basement corner with ducts routed wherever there was room. The technician finds the part that failed and you hear the price before anything is taken apart.',
+    'Gas edges out electric in Aurora, though not by a wide margin. Census figures show 60.8% of homes on gas heat and 38.3% on electricity, so electric furnaces turn up on our schedule in Aurora all winter. A large share of the city’s houses predate 1940, which means the furnace came decades after the walls, usually wedged into a basement corner with ducts routed wherever there was room. The technician finds the part that failed and you hear the price before anything is taken apart.',
   emergencyParagraph:
-    'NOAA puts the average January low at CVG around 23F, and an Aurora house with a dead furnace gives up its warmth quickly at that temperature. Babies, older family members and anyone who is ill feel it first. A cold house can freeze its plumbing, too. Gas or electric, we usually repair Aurora furnaces the day you call, weekends included.',
+    'NOAA puts the average January low at CVG around 23F, and a house in Aurora with a dead furnace gives up its warmth quickly at that temperature. Babies, older family members and anyone who is ill feel it first, and as the rooms keep cooling, the plumbing can freeze too. Gas or electric, we usually repair furnaces in Aurora the day you call, weekends included.',
   commonIntro:
     'Aurora heating is a mix of gas furnaces in older basements and electric furnaces in smaller homes and flats. These faults come up most:',
   localFaqs: [

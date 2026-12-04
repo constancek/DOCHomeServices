@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is a small triangle of old rowhouses, carriage houses and tenement buildings between Over-the-Rhine and Mount Auburn, and its iron stacks often carry several units’ waste, so a clog upstairs can surface downstairs. Census figures say about four in five homes went up before 1940, then almost nothing until the last decade or so. Around six in ten households rent. This page serves owners, landlords and associations, and tenants, who report clogs to management. The owner approves a fixed price before any cable goes in.',
+    'Pendleton is a small triangle of old rowhouses, carriage houses and tenement buildings between Over-the-Rhine and Mount Auburn, and its iron stacks often carry several units’ waste, so a clog upstairs can surface downstairs. Census figures say about four in five homes went up before 1940, then almost nothing until the last decade or so, and around six in ten households rent. This page serves owners, landlords and associations, along with tenants, who report clogs to management so the owner can approve a fixed price before any cable goes in.',
   emergencyParagraph:
-    'If sewage climbs into a basement or a first-floor tub, keep babies, young children and anyone with a weak immune system out of the room. In a rowhouse or stacked building, it seeps into plaster and flooring, sometimes past the party wall. Stop flushing and notify MSD within 48 hours. We open most backups the same day, weekends included.',
+    'If sewage climbs into a basement or a first-floor tub, keep babies, young children and anyone with a weak immune system out of the room. In a rowhouse or stacked building, it seeps into plaster and flooring, sometimes past the party wall, so stop flushing right away and notify MSD within 48 hours. We open most backups the same day, weekends included.',
   commonIntro:
     'In Pendleton, old stacks and shared lines show trouble in a handful of ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Pendleton',
-        body: 'We assess first, lowering a camera into the stack or main when the cause isn’t obvious. A cable machine opens a clog at one fixture. Hydro jetting, high-pressure water across the pipe walls, scrubs fat out of a shared stack and handles mains and repeat clogs. When the old line to the street keeps stopping, the camera shows roots or a broken, sagging section. Damage means a repair, and the owner sees the footage. Then we run the affected fixtures, watch them drain and offer an optional yearly cleaning for the building.',
+        body: 'We assess first, lowering a camera into the stack or main when the cause isn’t obvious, because the cause decides the tool. A cable machine opens a clog at one fixture, while hydro jetting, high-pressure water across the pipe walls, scrubs fat out of a shared stack and handles mains and repeat clogs. When the old line to the street keeps stopping, the camera shows whether roots or a broken, sagging section is behind it. Damage means a repair, and the owner sees the footage. Then we run the affected fixtures, watch them drain and offer an optional yearly cleaning for the building.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Pendleton',

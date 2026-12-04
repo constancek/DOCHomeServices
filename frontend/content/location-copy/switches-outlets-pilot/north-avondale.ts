@@ -33,11 +33,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in North Avondale',
-        body: 'A GFCI is a current meter with a built-in shutoff. It compares the current headed out to whatever is plugged in against the current returning, and when part of it vanishes, that current is escaping, possibly through a person, so it drops the power fast. Dampness doesn’t set it off; dampness only gives current somewhere to go. Code requires GFCIs in kitchens and baths, basements and garages, and on exterior receptacles, and in North Avondale, many pre-1940 houses lack them at the kitchen or bathroom sink. USB outlets are handy in a bedroom or a study.',
+        body: 'A GFCI is a current meter with a built-in shutoff. It compares the current headed out to whatever is plugged in against the current returning, and when part of it vanishes, that current is escaping, possibly through a person, so it drops the power fast. Dampness doesn’t set it off; dampness only gives current somewhere to go. Code requires GFCIs in kitchens and baths, basements and garages, and on exterior receptacles, and in North Avondale, many pre-1940 houses lack them at the kitchen or bathroom sink. While we’re fitting those, USB outlets are a handy addition in a bedroom or a study.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in North Avondale',
-        body: 'For a dead outlet in North Avondale, the GFCIs come first. One by a bathroom sink, in the basement, in the garage or on the porch may be guarding receptacles two rooms away, and pushing its button brings them back. Next comes the breaker box, where a handle sitting out of line gives a tripped breaker away. Old houses here sometimes have a wall switch feeding an outlet, so flick those too. USB ports and smart switches are upgrades you pick, not repairs. Heat, a buzz, discoloring or sparks, or a breaker that won’t hold after a reset, means stop and call an electrician.',
+        body: 'For a dead outlet in North Avondale, the GFCIs come first. One by a bathroom sink, in the basement, in the garage or on the porch may be guarding receptacles two rooms away, and pushing its button brings them back. If that does nothing, open the breaker box, where a handle sitting out of line gives a tripped breaker away. Old houses here sometimes have a wall switch feeding an outlet, so flick those too before deciding anything is broken. USB ports and smart switches are upgrades you pick, and fitting one won’t cure a dead circuit. Heat, a buzz, discoloring or sparks, or a breaker that won’t hold after a reset, means stop and call an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in North Avondale',
@@ -50,7 +50,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for outlet work in North Avondale?',
-        a: 'Once testing is done, you sign off on a flat rate, and only then does work start. Receptacle and switch count, any GFCI or USB versions, and old wiring or panel repairs build the total. Financing helps with the larger jobs these big houses bring.',
+        a: 'Once testing is done, you sign off on a flat rate, and only then does work start. The total is built from the receptacle and switch count, any GFCI or USB versions, and any old wiring or panel repairs the testing turns up. Those repairs can make for larger jobs in these big houses, and financing helps when they do.',
       },
       {
         q: 'How does a GFCI keep someone from getting a shock?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Blue Ash grew fastest in the 1970s and 1980s, and Census figures put its median year built at 1981. That makes most calls here a basement or utility-room tank where one part has worn out, or a tank that has simply reached the end of its run. Another 27.7% of homes are in apartment buildings, where heaters often sit in closets. Gas service is common across Blue Ash. We locate the fault and price it before any work begins.',
+    'Blue Ash grew fastest in the 1970s and 1980s, and Census figures put its median year built at 1981. Houses from that stretch usually keep the water heater in a basement or utility room, so most calls here are a tank where one part has worn out, or a tank that has simply reached the end of its run. Another 27.7% of homes are in apartment buildings, where heaters often sit in closets. Gas service is common across Blue Ash, so the heater we are looking at is often a gas model. Whatever the setup, we locate the fault and price it before any work begins.',
   emergencyParagraph:
-    'For a Blue Ash tank that’s leaking, close its top cold valve, then switch off the gas or breaker. If you smell gas, don’t touch switches; get out and call the gas company from outdoors. A carbon monoxide alarm means everyone out first. Babies, elderly parents and anyone sick are hit hardest. We’re usually there same day, weekends included.',
+    'If a tank in Blue Ash is leaking, close its top cold valve, then switch off the gas or breaker. If you smell gas, don’t touch switches; get out and call the gas company from outdoors, and if a carbon monoxide alarm sounds, everyone gets out first. Losing hot water hits babies, elderly parents and anyone sick hardest, so we’re usually there same day, weekends included.',
   commonIntro:
     'Blue Ash water heater calls come mostly from 1970s and 1980s houses, with apartment closets close behind. The usual ones:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Blue Ash?',
-        body: 'The water heater’s rating plate shows its install date; check that before anything else. A Blue Ash house from 1981 might have its first tank or a far newer one, and only the plate tells you. A bad thermocouple, gas valve, element, thermostat or dip tube is worth repairing on a dry tank. A leak from the tank’s body ends its life, and we quote a replacement. We price both and you decide. Ask about tankless and we’ll explain it, without pushing. Any replacement includes the permit, which we pull.',
+        body: 'The water heater’s rating plate shows its install date, so check that before anything else. A house in Blue Ash from 1981 might have its first tank or a far newer one, and only the plate tells you which. On a dry tank, a bad thermocouple, gas valve, element, thermostat or dip tube is worth repairing, but a leak from the tank’s body ends its life, and then we quote a replacement. We price both and you decide. Ask about tankless and we’ll explain it without pushing, and any replacement includes the permit, which we pull.',
       },
     ],
     whyTitle: 'Why Blue Ash Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Blue Ash homes and apartments get a licensed, drug-tested technician, usually the same day, who explains the fault in plain terms. Work starts only after you approve the flat price.',
+      'Homes and apartments in Blue Ash get a licensed, drug-tested technician, usually the same day, who explains the fault in plain terms before anything is touched. Once you know what failed, you get a flat price, and work starts only after you approve it.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Blue Ash?',

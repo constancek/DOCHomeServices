@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Census figures put 60.5% of homes in Ludlow at 1939 or earlier, so most of Ludlow was finished decades before anyone cooled a house with ducts. Where central air came later, the runs were threaded through tight walls and the condenser ended up wherever a narrow lot left a gap. Plenty of attached houses never got ducts, and for them we price new runs against a ductless system. The newer homes are simple swaps. You get the figure before work, and when a repair will carry it, we say that.',
   emergencyParagraph:
-    'When the cooling dies in Ludlow on a 90F afternoon, older parents, babies and anyone ill or wheezing are the ones in danger. The National Weather Service puts roughly 21 such days in an average year here. Tell us who is home and we schedule around them. A same-day changeout is the norm with the unit stocked, weekends too.',
+    'When the cooling dies in Ludlow on a 90F afternoon, older parents, babies and anyone ill or wheezing are the ones in danger, and the National Weather Service puts roughly 21 such days in an average year here. Tell us who is home when you call, and we schedule around them. With the unit stocked, a same-day changeout is the norm, weekends too.',
   commonIntro:
     'Ludlow is an old river town where most houses were built long before central air, and these signs show up when an added-on system is finished.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Ludlow',
-        body: 'We size from the house outward. A heat-gain estimate for a Cincinnati summer tells us the capacity, because too much of it means short bursts of cooling and a clammy feel. Pre-war walls get their duct runs measured and leak-tested, and the panel gets checked for space for one more circuit; Duke Energy Kentucky comes in only if the electric service itself must grow. The condenser is paired with the coil and furnace, levelled on a pad that leaves it breathing room on a tight lot, and the retired one goes with us, refrigerant recovered. Where ducts can’t fit, ductless heads can.',
+        body: 'We size from the house outward. A heat-gain estimate for a Cincinnati summer tells us the capacity, because too much of it means short bursts of cooling and a clammy feel. Pre-war walls get their duct runs measured and leak-tested, and the panel gets checked for space for one more circuit; Duke Energy Kentucky comes in only if the electric service itself must grow. Where ducts can’t fit, ductless heads can. On a ducted system, the condenser is paired with the coil and furnace and leveled on a pad that leaves it breathing room on a tight lot, and the retired one goes with us, refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Ludlow',
@@ -42,7 +42,7 @@ export const ludlow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for AC Installation',
     whyParagraph:
-      'Squeezing condensers onto slim lots and cooling attached houses with no ducts is regular work in Ludlow. The technicians are licensed and insured, you sign off on the price first, and we put it right or you owe nothing.',
+      'Squeezing condensers onto slim lots and cooling attached houses with no ducts is regular work in Ludlow, so those tight jobs don’t slow us down. The technicians are licensed and insured, you sign off on the price first, and we put it right or you owe nothing.',
     sharedFaqs: [
       {
         q: 'What will a replacement AC run us in Ludlow?',

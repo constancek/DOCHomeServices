@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'For most homeowners in Elsmere, outdoor lighting starts behind the house, making a patio or deck worth sitting on once the sun drops. Census figures place the median home at 1970, with a sizable newer batch built since 2000. Mid-century houses usually came with one stoop light and a driveway, and their patios were poured later with no power run out. Newer builds carry stock fixtures by the doors. About a quarter of homes are rented. We walk the yard and test the circuit before pricing any digging.',
+    'For most homeowners in Elsmere, outdoor lighting starts behind the house, making a patio or deck worth sitting on once the sun drops. Census figures place the median home at 1970, with a sizable newer batch built since 2000. Mid-century houses usually came with one stoop light and a driveway, and their patios were poured later with no power run out, while newer builds carry stock fixtures by the doors. With about a quarter of homes rented, the person walking the yard with us may be an owner or a landlord, and either way we test the circuit before pricing any digging.',
   commonIntro:
     'South of Dixie Highway, back patios, decks and worn front fixtures drive most outdoor lighting calls. These four turn up again and again.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Elsmere',
-        body: 'Patio and deck lighting accounts for much of what we install in this city, from under-rail and riser lights on a deck to string lights above a patio and a wall fixture beside the back door. Anything mounted to the house draws line-voltage from a household circuit. Path and accent lights out in the yard run low-voltage through a 12-volt transformer. Every fixture facing weather needs a wet-location rating, because indoor hardware outdoors gives up within a season or two. All our lamps are LED. If a light you already own quits, check its bulb, the breaker and any GFCI outlet that may have tripped.',
+        body: 'Patio and deck lighting accounts for much of what we install in this city, from under-rail and riser lights on a deck to string lights above a patio and a wall fixture beside the back door. The power source depends on where the light sits: anything mounted to the house draws line-voltage from a household circuit, while path and accent lights out in the yard run low-voltage through a 12-volt transformer. Either way, every fixture facing weather needs a wet-location rating, because indoor hardware outdoors gives up within a season or two, and all our lamps are LED. If a light you already own quits, check its bulb, the breaker and any GFCI outlet that may have tripped before writing the fixture off.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Elsmere',
-        body: 'Patio light gets set by how you live out there, soft and warm around the chairs and stronger where the grill stands, with no fixture glaring at anyone seated. Deck stairs receive a light on each tread so every edge reads clearly. Out front, the drive and walk get even coverage, and a touch of accent light keeps the face of the house from vanishing at night. Safer stairs, a backyard usable after sunset and better curb appeal are the result. Most of these installs finish within one day.',
+        body: 'Patio light gets set by how you live out there, soft and warm around the chairs and stronger where the grill stands, with no fixture glaring at anyone seated. Deck stairs receive a light on each tread so every edge reads clearly. Out front, the drive and walk get even coverage, and a touch of accent light keeps the face of the house from vanishing at night. Put together, that gives you safer stairs, a backyard usable after sunset and better curb appeal, and most of these installs finish within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Elsmere',
-        body: 'A first patio light frequently means a new circuit, since nobody ever ran power that far back. We pull outdoor-rated cable, seal every joint and protect it with GFCI, built for January lows near 23°F, per NOAA. Cable trenched across the lawn and any switch added inside the back door get priced before work starts, and we pull the permit where one applies.',
+        body: 'A first patio light frequently means a new circuit, since nobody ever ran power that far back from the house. We pull outdoor-rated cable, seal every joint and protect the circuit with GFCI, so it holds up through January lows near 23°F, per NOAA. Any cable trenched across the lawn and any switch added inside the back door get priced before work starts, and we pull the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Outdoor Lighting',

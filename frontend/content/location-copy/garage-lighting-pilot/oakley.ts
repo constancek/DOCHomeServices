@@ -31,11 +31,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Oakley',
-        body: 'Even coverage is the goal when a garage in Oakley does double duty. We start with how the floor is split between car, gym, bench and storage, look at the existing wiring, and then set fixtures so light reaches each zone from more than one side. Spreading several fixtures beats hanging one brighter one, because a single source still casts hard shadows behind racks and shelving. Good light also cuts trips over plates, cords and the threshold into the house. Most installs take a few hours, depending on fixture count and wiring.',
+        body: 'Even coverage is the goal when a garage in Oakley does double duty. We start with how the floor is split between car, gym, bench and storage, look at the existing wiring, and then set fixtures so light reaches each zone from more than one side. Spreading several fixtures beats hanging one brighter one, because a single source still casts hard shadows behind racks and shelving. Good light also cuts trips over plates, cords and the threshold into the house. As for timing, most installs take a few hours, depending on fixture count and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Oakley',
-        body: 'Weather-rated fixtures over the garage door and motion-activated lights along the driveway make coming home after dark easier. Treadmills, heaters and power tools can overload the single circuit many garages here were given, so we add a new circuit where the load calls for it and fit extra outlets on the same visit, saving a second permit. Electrical permits are handled by Inspection Bureau, Inc. (IBI), and we pull one where needed and explain cost first.',
+        body: 'Weather-rated fixtures over the garage door and motion-activated lights along the driveway make coming home after dark easier. Inside, the load is the bigger question, because treadmills, heaters and power tools can overload the single circuit many garages here were given. We add a new circuit where the load calls for it and fit extra outlets on the same visit, saving a second permit. Electrical permits are handled by Inspection Bureau, Inc. (IBI), and we pull one where needed and explain the cost first.',
       },
     ],
     whyTitle: 'Why Homeowners in Oakley Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Which LED fixtures should go in a garage in Oakley?',
-        a: 'Shop-style or panel LED fixtures with a cold rating, so they start without flicker on a freezing morning. For colour we usually recommend around 4000K, which looks clean and workshop-like without the blue cast that higher numbers give a room with mirrors.',
+        a: 'Shop-style or panel LED fixtures with a cold rating, so they start without flicker on a freezing morning. For color we usually recommend around 4000K, which looks clean and workshop-like without the blue cast that higher numbers give a room with mirrors.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Most houses in North College Hill are postwar. Census figures date about half of them to 1940 through 1959, with another quarter older, and eight in ten are single houses. Their bedrooms are small with flat ceilings, fine for a flush-mount fan, but the box above the old dome light was meant for a fixture and seldom holds a fan well. Over four homes in ten are rented. We open that box first, say so if a snug mount or balanced blades will do, and quote before work.',
+    'Most houses in North College Hill are postwar. Census figures date about half of them to 1940 through 1959, with another quarter older, and eight in ten are single houses, though over four homes in ten are rented. Their bedrooms are small with flat ceilings, which suits a flush-mount fan, but the box above the old dome light was meant for a fixture and seldom holds a fan well. So we open that box first, say so if a snug mount or balanced blades will do, and quote before work.',
   commonIntro:
     'Postwar houses with small bedrooms and a good share of rentals shape the fan calls we get in North College Hill.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in North College Hill',
-        body: 'Much of this is owner work. Snug every blade screw and the bracket under the canopy, then if it still sways, stick the little clip weights packed with it onto the dipping blade. Remotes mostly die for want of batteries. A fan that won’t start may have its pull chain parked at off or the wall switch down. Slide the motor toggle each season. New fans on boxes with no fan rating, new circuits or switches, raised or sloped ceilings, and a fan that hums, smells hot or makes lamps flicker belong with a licensed electrician. We handle Lighting Fixture Installation and Recessed Lighting as well.',
+        body: 'Much of this is owner work. Snug every blade screw and the bracket under the canopy, then if it still sways, stick the little clip weights packed with it onto the dipping blade. A dead remote usually just wants batteries, and a fan that won’t start may have its pull chain parked at off or the wall switch down. Slide the motor toggle each season so the airflow suits the weather. New fans on boxes with no fan rating, new circuits or switches, raised or sloped ceilings, and a fan that hums, smells hot or makes lamps flicker belong with a licensed electrician. We handle Lighting Fixture Installation and Recessed Lighting as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in North College Hill',

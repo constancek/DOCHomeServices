@@ -27,7 +27,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Independence',
-        body: 'Here the outgoing fixture is often a plain frosted bowl or a chrome bath strip the builder chose, and it comes down for looks rather than failure. Should a light quit, a new bulb, a click of the switch, a glance at the breaker and a dimmer marked for LED use rule out the simple causes. With the old piece off, we test that the box is screwed tight to framing, the grounding wire is bonded, and every wire nut holds. Anything falling short gets brought to code on the spot. Then the new fixture is mounted square and tried at each switch controlling it.',
+        body: 'Here the outgoing fixture is often a plain frosted bowl or a chrome bath strip the builder chose, and it comes down for looks rather than failure. If a light has actually quit, a new bulb, a click of the switch, a glance at the breaker and a dimmer marked for LED use rule out the simple causes. With the old piece off, we test that the box is screwed tight to framing, the grounding wire is bonded and every wire nut holds, and anything falling short gets brought to code on the spot. Only then is the new fixture mounted square and tried at each switch controlling it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Independence',
@@ -35,7 +35,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Independence',
-        body: 'Nearly every fixture sold today runs on LED bulbs, which stay steady, sip current and give off little warmth. Open kitchens in these subdivisions work in layers, with ceiling light across the counters and pendants over the island. Family rooms pair an overhead fixture with wall sconces for the evening. A two-story entry needs a fixture scaled to its height so the staircase stays bright.',
+        body: 'Nearly every fixture sold today runs on LED bulbs, which stay steady, sip current and give off little warmth, so the real choices are about layout. Open kitchens in these subdivisions work in layers, with ceiling light across the counters and pendants over the island, while family rooms pair an overhead fixture with wall sconces for the evening. A two-story entry needs a fixture scaled to its height so the staircase stays bright.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Light Fixtures',

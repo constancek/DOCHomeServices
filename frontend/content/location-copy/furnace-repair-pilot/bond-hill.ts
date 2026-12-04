@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Bond Hill heat is mostly gas. Census figures show 70.7% of homes on utility gas, which Duke Energy supplies across the city. About 44.5% of the houses went up before 1940, and a lot of them are doubles or small multi-family buildings, so one Bond Hill address can hold two or more furnaces and a landlord who owns several units. Ductwork in those older houses was often added after the fact. We find what failed and quote the repair before anything is taken apart.',
+    'Bond Hill heat is mostly gas: Census figures show 70.7% of homes on utility gas, which Duke Energy supplies across the city. About 44.5% of the houses went up before 1940, and a lot of them are doubles or small multi-family buildings, so one Bond Hill address can hold two or more furnaces and a landlord who owns several units. Ductwork in those older houses was often added after the fact, so a heating complaint can trace back to the duct runs as easily as to the furnace. We find what failed and quote the repair before anything is taken apart.',
   emergencyParagraph:
-    'A dead furnace matters most in a Bond Hill household with an infant or an aging parent. The CVG weather station logs close to 100 freezing nights in a normal year, by NOAA’s count, and an unheated double can split its pipes. Our technicians usually get gas and electric furnaces running on the day you phone, weekends included.',
+    'A dead furnace matters most in a Bond Hill household with an infant or an aging parent, and the house itself is at risk too. The CVG weather station logs close to 100 freezing nights in a normal year, by NOAA’s count, and an unheated double can split its pipes. To head that off, our technicians usually get gas and electric furnaces running on the day you phone, weekends included.',
   commonIntro:
     'Bond Hill runs mostly on gas furnaces in prewar houses, doubles and small apartment buildings. These problems come up most:',
   localFaqs: [
     {
       q: 'My Bond Hill landlord hasn’t fixed the heat. What are the rules?',
-      a: 'Put the complaint to your landlord in writing first. In Bond Hill units where tenants can’t set their own heat, the Cincinnati Health Department wants at least 70 degrees inside once it has been under 60 outdoors for 24 hours, and Ohio law adds that supplied heating must be kept safe and working. We fix furnaces, not leases.',
+      a: 'Put the complaint to your landlord in writing first. For rentals in Bond Hill where tenants can’t set their own heat, the Cincinnati Health Department wants at least 70 degrees inside once it has been under 60 outdoors for 24 hours, and Ohio law adds that supplied heating must be kept safe and working. We fix furnaces, not leases.',
     },
     {
       q: 'Who issues the permit to replace a furnace in Bond Hill?',
@@ -33,7 +33,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Bond Hill?',
-        body: 'Plenty of 1920s Bond Hill doubles have a basement furnace that’s only a few winters old, so the age of the building tells you little. Igniters, flame sensors, inducer motors and limit switches wear out on schedule, and replacing them on a healthy furnace makes sense. A cracked heat exchanger is where we stop talking money, because carbon monoxide can work its way upstairs through the crack, and we’ll point it out to you before leaving. Should your carbon monoxide alarm sound, empty the house, then phone. Replacement means a city permit, and that’s our job. Months earlier, a gas bill rising in mild weather usually hints at trouble.',
+        body: 'Plenty of 1920s doubles in Bond Hill have a basement furnace that’s only a few winters old, so the age of the building tells you little. Igniters, flame sensors, inducer motors and limit switches wear out on schedule, and replacing them on a healthy furnace makes sense. A cracked heat exchanger is where we stop talking money, because carbon monoxide can work its way upstairs through the crack, and we’ll point it out to you before leaving. Should your carbon monoxide alarm sound, empty the house, then phone. Trouble often shows months earlier as a gas bill rising in mild weather. If it comes to replacement, that means a city permit, and filing it is our job.',
       },
     ],
     whyTitle: 'Why Bond Hill Homeowners and Landlords Call Us',

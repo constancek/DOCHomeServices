@@ -31,11 +31,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in West Chester',
-        body: 'Room count decides the layout. One room gets a single head on its own condenser, and two or three rooms can share one condenser in a multi-zone setup. We work out each room’s load by itself, since an oversized head short-cycles and leaves the space damp. Heads go high on a clear wall. Outside, the new condenser can sit on a pad next to the existing central unit, or on a bracket. Tubing and the drain run out through one small opening behind a cover, and the system gets a dedicated breaker. We pull the permit where one is needed.',
+        body: 'Room count decides the layout. One room gets a single head on its own condenser, and two or three rooms can share one condenser in a multi-zone setup. Either way we work out each room’s load by itself, since an oversized head short-cycles and leaves the space damp. Inside, heads go high on a clear wall. Outside, the new condenser can sit on a pad next to the existing central unit, or on a bracket. Between the two, tubing and the drain run out through one small opening behind a cover, and the system gets a dedicated breaker. We pull the permit where one is needed.',
       },
       {
         title: 'Financing a Mini-Split in West Chester',
-        body: 'Ductless in West Chester can be financed, with an instant credit answer and no fee for paying it down early. The fixed price is approved before work, so the financed number won’t move. That lets an owner tackle the lower level and the bonus room in one install instead of spreading them over two summers. It also means one crew visit and one approval instead of two.',
+        body: 'Ductless in West Chester can be financed, with an instant credit answer and no fee for paying it down early, and because the fixed price is approved before work, the financed number won’t move. That lets an owner tackle the lower level and the bonus room in one install instead of spreading them over two summers, with one crew visit and one approval instead of two.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Mini-Split Installation',

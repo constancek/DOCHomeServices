@@ -4,7 +4,7 @@ export const kenwood: LocationServiceCopy = {
   localParagraph:
     'Around the Kenwood Towne Centre, most emergency calls come from mid-century houses and the condo and apartment complexes beside them. The Census dates the middle house here to 1967, and over a fifth of Kenwood’s units are stacked in condo and apartment blocks of five units or more. With nearly four households in ten renting, the phone rings from boards, managers, renters and owners alike. Whoever calls, our plumber stems the leak before anything else, then names one set price for the repair.',
   emergencyParagraph:
-    'In a stacked condo or apartment building, a supply line that lets go on an upper floor drips into the unit beneath within minutes and keeps going until someone finds the valve. Supply pipe from that era can crack in a cold wall once nights stay below freezing. A plumber reaches most calls the same day, Saturdays and Sundays included.',
+    'In a stacked condo or apartment building, a supply line that lets go on an upper floor drips into the unit beneath within minutes and keeps going until someone finds the valve. Cold raises the odds, since supply pipe from that era can crack in a cold wall once nights stay below freezing. A plumber reaches most calls the same day, Saturdays and Sundays included.',
   commonIntro:
     'Between the mid-century houses and the condo and apartment buildings, these four calls come in most from Kenwood:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Kenwood',
-        body: 'Since much of the housing in Kenwood is from the 1960s and 1970s, the burst lines we fix are usually the original supply runs, still in place after all these years. Joints on those runs weaken, and any pipe pushed against an exterior wall can ice up during a long cold stretch and crack. In a condo the escaping water travels to the neighbours below, ruining drywall, flooring and light fixtures, with mold a risk if it sits. Our plumber stops the supply, opens just enough wall to reach the break, rebuilds that run and tests it under pressure before leaving, along with tips to keep it from freezing.',
+        body: 'Since much of the housing in Kenwood is from the 1960s and 1970s, the burst lines we fix are usually the original supply runs, still in place after all these years. Joints on those runs weaken, and any pipe pushed against an exterior wall can ice up during a long cold stretch and crack. In a condo the escaping water travels to the neighbors below, ruining drywall, flooring and light fixtures, with mold a risk if it sits. Our plumber stops the supply, opens just enough wall to reach the break, rebuilds that run and tests it under pressure before leaving, along with tips to keep it from freezing.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Kenwood',

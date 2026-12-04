@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Around Newtonsville, now part of Wayne Township, most houses went up between the 1960s and early 1980s, and hardly any burn natural gas. The Census shows more than half heating with electricity. Panels from those decades were rarely sized for central air, a heat pump and an electric water heater all at once, so a new heat pump or shop circuit often means a new panel. We go over it breaker by breaker, plus the meter base, flag it when a repair covers things, and set the price before removal.',
   emergencyParagraph:
-    'If the panel smells scorched, hums, throws a spark or feels hot, or a breaker clicks off again on reset, we usually come that day, weekends too. Leave a leak-soaked panel alone. Only shut a breaker off if nothing near it is wet or warm. With smoke, walk out and call 911.',
+    'If the panel smells scorched, hums, throws a spark or feels hot, or a breaker clicks off again on reset, call us, and we usually come that day, weekends too. Until we get there, leave a leak-soaked panel alone, and only shut a breaker off if nothing near it is wet or warm, because a damp or heated panel is not something to put your hand on. With smoke, walk out and call 911.',
   commonIntro:
     'Out here the houses are mostly owner-occupied and run on electricity, so these are the panel complaints we hear around Newtonsville:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Newtonsville',
-        body: 'We size for the house’s worst winter morning, when the electric heat runs flat out, and add what you’ve planned. If the meter base or the drop from the pole needs work too, the scope changes and you’ll know first. The electric utility owns the meter and the line and pulls and restores power for us. We handle the Clermont County permit and the inspection visit.',
+        body: 'We size for the house’s worst winter morning, when the electric heat runs flat out, and add what you’ve planned. If the meter base or the drop from the pole needs work too, the scope changes and you’ll know first. Because the electric utility owns the meter and the line, its crew pulls and restores power for us, while we handle the Clermont County permit and the inspection visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does panel replacement cost near Newtonsville?',
-        a: 'You hear a flat rate after the look-over, and nothing gets unbolted until you agree. The panel, how much service the house should have, any meter base changes and the county permit set the figure. Weekend work carries no overtime fee, and financing is there if you want it.',
+        a: 'You hear a flat rate after the look-over, and nothing gets unbolted until you agree. That figure comes from the panel itself, how much service the house should have, any meter base changes and the county permit. Weekend work carries no overtime fee, and financing is there if you want it.',
       },
       {
         q: 'Which signs mean my panel needs replacing in Newtonsville?',

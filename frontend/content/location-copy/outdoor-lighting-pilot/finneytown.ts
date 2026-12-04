@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'Most homes around Winton and Galbraith went up after the war, and the lights on them show it. Census figures date the median house in Finneytown to 1959, with over half built in the 1940s and 1950s, so the usual setup is one fixture over the stoop, a dark drive and a patio poured later with no wiring to it. Nearly all are detached. Outdoor work means better fixtures on the house and low-voltage lights across the yard, priced flat after we walk it and meter the circuit.',
+    'Most homes around Winton and Galbraith went up after the war, and the lights on them show it. Census figures date the median house in Finneytown to 1959, with over half built in the 1940s and 1950s, so the usual setup is one fixture over the stoop, a dark drive and a patio poured later with no wiring to it. Nearly all are detached. On houses like these, outdoor work means better fixtures on the house and low-voltage lights across the yard, priced flat after we walk it and meter the circuit.',
   commonIntro:
     'Postwar houses on settled lots in Springfield Township bring a familiar set of outdoor lighting calls from owners in Finneytown, and these are the four we hear most.',
   localFaqs: [

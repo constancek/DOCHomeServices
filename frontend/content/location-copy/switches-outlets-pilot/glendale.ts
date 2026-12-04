@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'Of the houses in Glendale, more than half went up before 1940, by Census figures, and plenty are Italianate or Second Empire, from the village’s early decades. Electricity reached those rooms long after the plaster did, as a ceiling fixture and perhaps a single plug, which is why lamp cords snake under rugs and some receptacles still lack a ground. No quote happens until we’ve metered the receptacle, its circuit and the panel; if a reset was the whole fix, we’ll tell you, and the price comes before work.',
   emergencyParagraph:
-    'In Glendale, a receptacle that’s hot, browned, smoking or crackling with sparks gets an electrician the same day on most calls, weekends too. A jolt from a switch, a melted plug or a breaker that keeps dropping after a reset counts too. Throw the breaker only from a dry floor. With flames or smoke, get out and call 911.',
+    'In Glendale, a receptacle that’s hot, browned, smoking or crackling with sparks gets an electrician the same day on most calls, weekends too, and so does a jolt from a switch, a melted plug or a breaker that keeps dropping after a reset. While you wait, throw the breaker only from a dry floor, and if there are flames or smoke, get out and call 911.',
   commonIntro: 'In Glendale, these four are the outlet and switch calls we take most often:',
   localFaqs: [
     {
@@ -32,7 +32,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Glendale',
-        body: 'Every GFCI in the house deserves a firm press of its reset before you book us, bathrooms and basement first, then any receptacle outdoors; one that’s tripped can kill power to a room down the hall. After that, look over the panel for a breaker out of line. Old parlors often have a wall switch wired to a lamp receptacle, so flip any near the dead one. Fitting USB ports or a smart switch makes life easier and fixes nothing. Warm, buzzing, browned or sparking devices, and any breaker that drops again after resetting, belong with an electrician.',
+        body: 'Every GFCI in the house deserves a firm press of its reset before you book us, bathrooms and basement first, then any receptacle outdoors, because one that’s tripped can kill power to a room down the hall. After that, look over the panel for a breaker out of line. Old parlors often have a wall switch wired to a lamp receptacle, so flip any switch near the dead one. Fitting USB ports or a smart switch is a different matter, since it makes life easier but fixes nothing. Warm, buzzing, browned or sparking devices, and any breaker that drops again after resetting, belong with an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Glendale',

@@ -35,7 +35,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Terrace Park',
-        body: 'We’ve opened 1930s panels with headroom and 1960s ones with none, so the house’s age proves little and the load calculation settles it. Room means a dedicated line. No room means two priced choices, a load-management device or a panel or service upgrade. Building permits here go through Hamilton County rather than the village, and we pull the permit and book the inspection.',
+        body: 'We’ve opened 1930s panels with headroom and 1960s ones with none, so the house’s age proves little and the load calculation settles it. If the panel has room, the charger gets a dedicated line. If it doesn’t, you get two priced choices, a load-management device or a panel or service upgrade. Building permits here go through Hamilton County rather than the village, so that is where we pull the permit, and we book the inspection as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is an EV charger installation priced in Terrace Park?',
-        a: 'Flat, and only after we’ve looked inside the panel. Three things shape the figure, namely the unit you choose, the cable distance to the spot where you park, and any work the panel itself requires. Older panels in the village sometimes need that last piece. Financing can help spread it out.',
+        a: 'Flat, and only after we’ve looked inside the panel. Three things shape the figure, namely the unit you choose, the cable distance to the spot where you park, and any work the panel itself requires, which older panels in the village sometimes need. Financing can help spread it out.',
       },
       {
         q: 'How long does an EV charger take to install in Terrace Park?',

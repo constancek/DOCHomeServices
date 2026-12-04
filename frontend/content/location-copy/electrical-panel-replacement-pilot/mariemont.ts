@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mary Emery’s planned village broke ground in 1923, and Census figures count 544 homes in Mariemont from 1939 or earlier out of 1,477, plus 388 from the 1940s. Many of those basements could still hold fuses or a modest early panel that now has central air, a renovated kitchen and an electric dryer hanging on it. We open the box, check breakers, feed and meter base, suggest a repair when that’s all it needs, and lock in the price beforehand.',
   emergencyParagraph:
-    'Don’t wait if the panel smells burnt, feels warm, buzzes, sparks or shows scorching, or if a breaker snaps off again once reset. Switch the breaker off only if you can avoid touching anything wet or hot. For smoke or fire, get everyone outside and call 911. Weekend or weekday, most calls get us at the door that day.',
+    'Don’t wait if the panel smells burnt, feels warm, buzzes, sparks or shows scorching, or if a breaker snaps off again once reset, because each of those means heat is building where it shouldn’t. Switch the breaker off only if you can do it without touching anything wet or hot, and for smoke or fire, get everyone outside and call 911. Weekend or weekday, most calls get us at the door that day.',
   commonIntro:
     'In a planned village of 1920s and 1940s houses, the panel problems in Mariemont tend to be these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mariemont',
-        body: 'A house in Mariemont from the 1920s can have a good panel someone fitted later, so the decision rests on what we find behind the cover. A single breaker gone bad, a hot, loose connection, or one shorted circuit is repaired and the panel kept. Fuses, every space taken with a remodel asking for more, scorch or heat damage, or a panel too old for replacement parts means a new one. You see both prices before deciding. Check whether a tripped breaker resets and holds, then press the reset on GFCI outlets in the kitchen, baths, basement and outdoors, since one tripped GFCI can switch off several others.',
+        body: 'A house in Mariemont from the 1920s can have a good panel someone fitted later, so the decision rests on what we find behind the cover. A single breaker gone bad, a hot, loose connection, or one shorted circuit is repaired and the panel kept. Fuses, every space taken with a remodel asking for more, scorch or heat damage, or a panel too old for replacement parts means a new one. You see both prices before deciding. Before you call, check whether a tripped breaker resets and holds, then press the reset on GFCI outlets in the kitchen, baths, basement and outdoors, since one tripped GFCI can switch off several others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mariemont',
-        body: 'The new panel is matched to the load the house will carry, central air or an EV charger included, not to whatever panel comes out. Should the outside meter base or the service line also be worn, the job grows, and the quote says so. Duke Energy Ohio takes the power down for the changeover and brings it back. We file the permit and arrange the electrical inspection.',
+        body: 'The new panel is matched to the load the house will carry, central air or an EV charger included, not to whatever panel comes out. Should the outside meter base or the service line also be worn, the job grows, and the quote says so. On the day of the changeover, Duke Energy Ohio takes the power down and brings it back, while we file the permit and arrange the electrical inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Electrical Panel Replacement',

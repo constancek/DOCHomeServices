@@ -31,11 +31,11 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buying equipment is sensible when a family member has asthma or hay fever, a basement smells like a wet towel, heated air leaves sinuses raw by February, rooms feel closed-in and stale, or a dog sheds faster than anyone vacuums. It isn’t sensible when lint has choked the filter, because a new one costs little and may end it. A stuffy bedroom can make do with a portable purifier. Mold fed by a dripping pipe waits until the pipe is fixed. Smelling gas or hearing a carbon monoxide alarm is a 911 or gas company matter. Run the kitchen and bath fans and keep sofas off the return grilles.',
+        body: 'Buying equipment is sensible when a family member has asthma or hay fever, a basement smells like a wet towel, heated air leaves sinuses raw by February, rooms feel closed-in and stale, or a dog sheds faster than anyone vacuums. It isn’t sensible when lint has choked the filter, because a new one costs little and may end it. Smaller problems in Pleasant Ridge have smaller answers, too: a stuffy bedroom can make do with a portable purifier, and mold fed by a dripping pipe waits until the pipe is fixed. Smelling gas or hearing a carbon monoxide alarm is a 911 or gas company matter. Day to day, run the kitchen and bath fans and keep sofas off the return grilles so the air keeps moving.',
       },
       {
         title: 'Humidity and Filtration for Homes in Pleasant Ridge',
-        body: 'On the ridge, as across the Ohio Valley, July air turns heavy and January air turns brittle once the furnace runs. A dehumidifier married to the system keeps the basement from souring in the sticky months. A furnace-mounted humidifier answers the winter dryness. To deal with dander and stale smells, a media filter or a whole-home purifier beside the blower treats every room the supply ducts reach.',
+        body: 'On the ridge, as across the Ohio Valley, July air turns heavy and January air turns brittle once the furnace runs, so each season calls for its own fix. In the sticky months, a dehumidifier married to the system keeps the basement from souring. When the winter dryness arrives, a furnace-mounted humidifier answers it. Dander and stale smells are a separate problem, and for those a media filter or a whole-home purifier beside the blower treats every room the supply ducts reach.',
       },
     ],
     whyTitle: 'Why Two-Family Owners and Homeowners in Pleasant Ridge Choose Us for Indoor Air Quality',

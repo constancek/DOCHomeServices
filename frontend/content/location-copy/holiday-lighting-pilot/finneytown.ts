@@ -31,11 +31,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Finneytown',
-        body: 'Low eaves still need a ladder, and the trees need a lot more ladder time, all of it in cold weather. Our crew covers every bit, so your family keeps both feet on the lawn. We visit, settle the design and price with you, and then install. Fasteners are snugged to hold through winter storms and wind working through the branches. A single day handles most homes. The National Weather Service gives October 25 as the normal first freeze, and frost on shingles or frozen ground under a ladder is a hazard, so early booking is smart. November fills our calendar quickly.',
+        body: 'Low eaves still need a ladder, and the trees need a lot more ladder time, all of it in cold weather. Our crew covers every bit of that climbing, so your family keeps both feet on the lawn. We visit first to settle the design and price with you, then install, snugging fasteners so the lights hold through winter storms and the wind working through the branches. A single day handles most homes. Timing matters as much as the hardware: the National Weather Service gives October 25 as the normal first freeze, and frost on shingles or frozen ground under a ladder is a hazard, so booking early is smart, especially since November fills our calendar quickly.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Finneytown',
-        body: 'Lighting trees and beds across a whole lot adds real load, so we plan it over several circuits and the breaker stays on. Cord laid across the lawn gets weather-rated connections, and every outdoor run gets GFCI protection. If part of the yard goes dark, reset the GFCI and look at the breaker. We schedule repairs during the season, and your takedown is booked with the install.',
+        body: 'In Finneytown, lighting trees and beds across a whole lot adds real load, so we plan it over several circuits and the breaker stays on. Cord laid across the lawn gets weather-rated connections, and every outdoor run gets GFCI protection, which is also the first thing to check: if part of the yard goes dark, reset the GFCI and look at the breaker. If that doesn’t bring it back, we schedule repairs during the season, and your takedown is booked with the install.',
       },
     ],
     whyTitle: 'Why Families in Finneytown Choose Us for Holiday Lighting',

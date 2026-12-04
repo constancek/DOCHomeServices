@@ -4,7 +4,7 @@ export const newtown: LocationServiceCopy = {
   localParagraph:
     'In Newtown, the emergency worth planning for is sewage rather than river water. Council minutes from the 2018 flood describe houses on and north of Main Street flooding through drain and sewer backups, while streets nearer the Little Miami took the river itself. Housing here runs newer than people guess, with a Census median of 1989, and renters fill nearly four households in ten. We plug the source first and agree on a flat price before any repair.',
   emergencyParagraph:
-    'Wastewater seeping over a basement where children play, or a pipe failing above a finished room, compounds by the hour. NOAA normals put about 100 freezing nights a year on Cincinnati, each one hard on exposed pipe. If you smell gas, leave and phone the gas utility or 911 outdoors. Most calls here get a plumber that day, weekends too.',
+    'Wastewater seeping over a basement where children play, or a pipe failing above a finished room, compounds by the hour. Winter adds frozen pipe to the list, since NOAA normals put about 100 freezing nights a year on Cincinnati, each one hard on exposed pipe. If you smell gas, leave and phone the gas utility or 911 outdoors. Most calls here get a plumber that day, weekends too.',
   commonIntro:
     'Old houses near the village center and newer streets alike send us these four calls more than any others.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Newtown',
-        body: 'Close the main valve, found in most houses here down in the basement or wherever the water line comes through the wall. When sewage is surfacing, stop every sink, tub and toilet, because anything you run has to drain somewhere. Keep kids and pets off the basement stairs, give wet outlets a wide margin and carry what you can upstairs. The dispatcher stays on the line throughout.',
+        body: 'Close the main valve, found in most houses here down in the basement or wherever the water line comes through the wall. When sewage is surfacing, stop every sink, tub and toilet, because anything you run has to drain somewhere. Keep kids and pets off the basement stairs, give wet outlets a wide margin and carry what you can upstairs. While you work through those steps, the dispatcher stays on the line.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Call Us for Emergency Plumbing',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'In Mount Lookout, a lot of patio lighting work revolves around adding an indoor switch for lights on a rear terrace or a deep front porch, on houses wired generations before anyone pictured outdoor power. Census figures put the median home at 1938, and owners live in 1,038 of 1,401 homes. On the hillier streets, a back deck often perches above a sloping yard. We survey the terrace or deck, work out how power can reach it, and price it before a single strip of sod is lifted.',
+    'In Mount Lookout, a lot of patio lighting work revolves around adding an indoor switch for lights on a rear terrace or a deep front porch, on houses wired generations before anyone pictured outdoor power. Census figures put the median home at 1938, and owners live in 1,038 of 1,401 homes, so most of these jobs are planned by the people who will use the patio. On the hillier streets, a back deck often perches above a sloping yard, which makes the route for new wiring less obvious. We survey the terrace or deck, work out how power can reach it, and price it before a single strip of sod is lifted.',
   commonIntro:
     'These four signs usually start the patio lighting conversation for houses in Mount Lookout.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Lookout',
-        body: 'Older houses here rarely have a switched outdoor circuit, so we route a new one through a soffit or the basement wall, with the switch indoors. Each outdoor circuit gets GFCI protection, and connections sit in weatherproof boxes, never wrapped in tape. The run is priced before work. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
+        body: 'Older houses here rarely have a switched outdoor circuit, so we route a new one through a soffit or the basement wall, with the switch indoors where you’d reach for it. Each outdoor circuit gets GFCI protection, and connections sit in weatherproof boxes, never wrapped in tape. You see the price of that run before work starts. Because Inspection Bureau, Inc. (IBI) reviews city electrical permits, we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Patio Lighting',

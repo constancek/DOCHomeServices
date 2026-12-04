@@ -27,7 +27,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in College Hill',
-        body: 'Deep lots in College Hill usually get a blend of fixtures. Low path lights trace the long front walk, step lights mark where it rises to the porch, uplights or flush well lights climb the big trees, and a spotlight picks out the facade. We fit LED, chiefly because it pulls such a small current that a long run carries no voltage drop worth noticing, which is exactly what dimmed old halogen setups. Switching can sit with a photocell, a timer or your phone, and dimmable zones let the backyard keep its own hours. If the whole yard dies, test the GFCI outlet and look at the breaker.',
+        body: 'Deep lots in College Hill usually get a blend of fixtures. Low path lights trace the long front walk, step lights mark where it rises to the porch, uplights or flush well lights climb the big trees, and a spotlight picks out the facade. We fit LED, chiefly because it pulls such a small current that a long run carries no voltage drop worth noticing, which is exactly what dimmed old halogen setups. Switching can sit with a photocell, a timer or your phone, and dimmable zones let the backyard keep its own hours. Because the whole system hangs off one feed, a yard that goes dark all at once usually points to the GFCI outlet or the breaker, so test those first.',
       },
       {
         title: 'Landscape Lighting Design in College Hill',

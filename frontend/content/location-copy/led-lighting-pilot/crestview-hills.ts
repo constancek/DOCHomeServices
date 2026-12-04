@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Crestview Hills',
-        body: 'Owners near Town Center Boulevard usually move to LED after one too many dim evenings or one too many lamp changes over a stairwell. Inside every LED is a tiny semiconductor that releases light directly as current passes, nothing glows red-hot, so the fixture barely warms and the electric meter turns slower. Lamps last years between swaps. We start with a conversation about how each room is used, then suggest fixtures and positions, lay out the connections, install, judge the brightness with you and confirm code compliance. When only one light dies, test a new lamp and the breaker before anything else.',
+        body: 'Owners near Town Center Boulevard usually move to LED after one too many dim evenings or one too many lamp changes over a stairwell. The appeal comes from how an LED works: a tiny semiconductor inside releases light directly as current passes and nothing glows red-hot, so the fixture barely warms, the electric meter turns slower, and lamps last years between swaps. We start with a conversation about how each room is used, then suggest fixtures and positions, lay out the connections, install, judge the brightness with you and confirm code compliance. When only one light dies, test a new lamp and the breaker before anything else.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Crestview Hills',
@@ -35,7 +35,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Crestview Hills',
-        body: 'Kelvin rating sets the mood more than most people expect. Family rooms and bedrooms feel snug around 2700K. Kitchens and baths look crisp at 3000K without drifting toward blue. Over the counter, a lamp with strong color rendering keeps salad and steak looking appetizing. In a condo great room that serves as dining space too, a dimmer lets one ceiling handle both jobs.',
+        body: 'Kelvin rating sets the mood more than most people expect. Family rooms and bedrooms feel snug around 2700K, while kitchens and baths look crisp at 3000K without drifting toward blue. Over the counter, rendering matters as much as warmth, and a lamp with strong color rendering keeps salad and steak looking appetizing. In a condo great room that serves as dining space too, a dimmer lets one ceiling handle both jobs.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for LED Lighting',

@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Crescent Springs is closer to an apartment town than a house town, and that decides where the water heater sits. Census figures place 49.8% of homes in buildings of five or more units and show 42.0% of households renting, so a lot of calls start in a hallway closet on an upper floor. With half the housing dating from 1993 or later, these are mostly mid-life tanks with one bad part, not crumbling basement plumbing. Tenants go through the landlord; owners and managers get our flat quote first.',
   emergencyParagraph:
-    'A leaking closet tank in Crescent Springs can reach the ceiling below, so shut its cold inlet valve and its breaker or gas knob. Gas odor: leave, no switches, no relighting, and phone the gas company outside. A carbon monoxide alarm clears the building first. Toddlers and elderly neighbors feel it soonest. Same day on most calls, weekends too.',
+    'A leaking closet tank in Crescent Springs can reach the ceiling below, so shut its cold inlet valve and its breaker or gas knob. If you smell gas, leave without touching switches or trying to relight anything, and phone the gas company from outside. A carbon monoxide alarm means clearing the building first, because toddlers and elderly neighbors feel it soonest. We come the same day on most calls, weekends too.',
   commonIntro:
     'Crescent Springs water heater work runs from apartment hallway closets to garages in 1980s and 1990s houses. The usual calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'In a Crescent Springs apartment the tank is often small, so two showers back to back can leave the third person waiting while it reheats. Someone shoving a vacuum into the closet may have rolled the dial lower. Electric heaters cut out with a tripped breaker, so look at your panel. On gas, a blown-out pilot or a closed supply knob does it; relight from the label instructions only with no gas odor. Tenants should keep covers on and tell management. We step in for pooling water, brown or sulfur-smelling water, rumbling, or a pilot that refuses to hold. Diagnosis first, price second.',
+        body: 'In an apartment in Crescent Springs the tank is often small, so two showers back to back can leave the third person waiting while it reheats. If that isn’t it, someone shoving a vacuum into the closet may have rolled the dial lower. Electric heaters cut out with a tripped breaker, so look at your panel; on gas, a blown-out pilot or a closed supply knob does it, and you should relight from the label instructions only with no gas odor. Tenants should keep covers on and tell management. We step in for pooling water, brown or sulfur-smelling water, rumbling, or a pilot that refuses to hold, and the diagnosis always comes before the price.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Crescent Springs?',
@@ -38,7 +38,7 @@ export const crescentSprings: LocationServiceCopy = {
     ],
     whyTitle: 'Why Crescent Springs Owners and Managers Call Us for Water Heater Repair',
     whyParagraph:
-      'Closet tanks in Crescent Springs apartment buildings and garage heaters in the newer houses both land on our schedule here. Each technician is licensed and drug-tested, and owners approve a flat-rate quote before work.',
+      'Closet tanks in apartment buildings in Crescent Springs and garage heaters in the newer houses both land on our schedule here, and the same licensed, drug-tested technicians handle each. Owners approve a flat-rate quote before work.',
     sharedFaqs: [
       {
         q: 'How is a Crescent Springs water heater repair priced?',
@@ -50,7 +50,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Why does hot water in my Crescent Springs unit run out so quickly?',
-        a: 'Electric tanks carry two elements, and when the lower one fails only the top portion heats. A broken dip tube blends cold water in early. If nothing warm arrives at all, the breaker or pilot is the first check, then call.',
+        a: 'Usually a fault inside the heater. Electric tanks carry two elements, and when the lower one fails only the top portion heats, so the hot water runs out early. A broken dip tube does something similar by blending cold water in too soon. If nothing warm arrives at all, the breaker or pilot is the first check, and if those are fine, call us.',
       },
     ],
   },

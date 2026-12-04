@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, landscape lighting means lighting old river houses on small village lots. Census figures say most homes went up before 1940, and almost every one is a detached house, usually lived in by whoever owns it. Expect worn porch steps, block or stone walls, one big tree shading half the yard, and ground near Water Street that the Ohio River can reach. So the transformer and splices go high. Our electrician paces the lot beside you, marks every fixture spot and fixes one flat price up front.',
+    'In Moscow, landscape lighting means lighting old river houses on small village lots. Census figures say most homes went up before 1940, and almost every one is a detached house, usually lived in by whoever owns it. Expect worn porch steps, block or stone walls, one big tree shading half the yard, and ground near Water Street that the Ohio River can reach, which is why the transformer and splices go high on these lots. Our electrician paces the lot beside you, marks every fixture spot and fixes one flat price up front.',
   commonIntro:
     'Owners along the river streets in Moscow tend to ring us about these four:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Moscow',
-        body: 'Narrow lots by the river rarely need many fixtures. A step light or two on the porch stairs, one wall-mounted lamp beside the door, a well light at the foot of the main tree and maybe a path light by the gate handle most yards in Moscow. Everything we fit is LED. Because each lamp sips current, even the farthest one on the cable glows as strongly as the nearest. A photocell wakes the system at dusk, a timer puts it to bed, and a dimmer or second zone can leave the back dark. When lights quit, try the GFCI reset, then the breaker, then the timer dial.',
+        body: 'Narrow lots by the river rarely need many fixtures. A step light or two on the porch stairs, one wall-mounted lamp beside the door, a well light at the foot of the main tree and maybe a path light by the gate handle most yards in Moscow. Everything we fit is LED, and because each lamp sips current, even the farthest one on the cable glows as strongly as the nearest. A photocell wakes the system at dusk, a timer puts it to bed, and a dimmer or second zone can leave the back dark. Those same controls are where to look when lights quit: try the GFCI reset, then the breaker, then the timer dial.',
       },
       {
         title: 'Landscape Lighting Design in Moscow',

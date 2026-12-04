@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'In Newtonsville, the first complaint is a garage that stays dim and cold on winter mornings, its one ceiling lamp by the opener buzzing before it catches. Cold-rated fixtures spread over the bays, on a circuit with spare room, settle it. Census figures show most houses around the old village and Wayne Township went up from the 1960s through the 1990s, so attached garages with builder wiring are the rule. We learn how yours gets used, test the circuit and price it first.',
+    'In Newtonsville, the first complaint is a garage that stays dim and cold on winter mornings, its one ceiling lamp by the opener buzzing before it catches. Census figures show most houses around the old village and Wayne Township went up from the 1960s through the 1990s, so attached garages with builder wiring are the rule, and that lone lamp is often what the builder left. Cold-rated fixtures spread over the bays, on a circuit with spare room, settle it. We learn how yours gets used, test the circuit and price it first.',
   commonIntro:
     'Out in Newtonsville and the surrounding township, owners usually reach out about garages like these.',
   localFaqs: [
@@ -52,7 +52,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Which garage fixtures handle winter best in Newtonsville?',
-        a: 'Sealed LED shop units with a cold-start rating. They light right away on a frozen morning, keep grit out of the housing and need almost no upkeep, and a neutral white shows wire colors, paint and engine parts true.',
+        a: 'Sealed LED shop units with a cold-start rating do best. They light right away on a frozen morning, keep grit out of the housing and need almost no upkeep, and a neutral white shows wire colors, paint and engine parts true.',
       },
     ],
   },

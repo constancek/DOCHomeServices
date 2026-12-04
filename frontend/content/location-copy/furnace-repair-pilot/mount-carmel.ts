@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'In Mount Carmel we split our furnace calls almost evenly between gas and electric units, mostly in detached houses from the postwar decades up to the 1970s. Census figures show gas heating 49.0% of homes and electricity 40.9%, and the median home dates to 1973, so the truck holds igniters and elements alike. Expect the furnace in a basement or utility room; the rest of the housing is largely apartment buildings. Once we pin down the failed part, you hear the price and decide.',
+    'In Mount Carmel we split our furnace calls almost evenly between gas and electric units, mostly in detached houses from the postwar decades up to the 1970s. Census figures show gas heating 49.0% of homes and electricity 40.9%, and the median home dates to 1973, so the truck holds igniters and elements alike. In those houses the furnace usually sits in a basement or utility room, while the rest of the housing is largely apartment buildings. Once we pin down the failed part, you hear the price and decide.',
   emergencyParagraph:
     'NOAA normals put January nights at CVG close to 23 degrees, so a dead furnace in Mount Carmel turns a house cold within hours. Infants, grandparents and anyone sick feel it first, and pipes on outside walls can freeze if it drags on. Most calls get a same-day visit for gas, electric or heat pump trouble, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Carmel?',
-        body: 'Go by the furnace you own, not the year on the deed. Lots of 1970s Mount Carmel homes swapped out the original long ago, so yours may be younger than the house, and a worn pressure switch or tired inducer on it is money well spent. A split in the heat exchanger ends the conversation: carbon monoxide can escape through it, so we turn that furnace off and leave it off. All-electric homes get the same honest look at elements and blower. If you go new, we take care of the permit. Watch the bill too; higher heating costs in a steady month mean the furnace is slipping.',
+        body: 'Go by the furnace you own, not the year on the deed. Lots of 1970s homes in Mount Carmel swapped out the original long ago, so yours may be younger than the house, and a worn pressure switch or tired inducer on it is money well spent. The bill gives early warning: higher heating costs in a steady month mean the furnace is slipping. A split in the heat exchanger ends the conversation, because carbon monoxide can escape through it, so we turn that furnace off and leave it off. All-electric homes get the same honest look at elements and blower. If you go new, we take care of the permit.',
       },
     ],
     whyTitle: 'Why Mount Carmel Homeowners Call Us',
@@ -50,7 +50,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'Why is my Mount Carmel furnace blowing cold air?',
-        a: 'Look at the thermostat first: heat mode, fan on auto rather than on. Swap a grey, clogged filter. Past that, gas and electric units differ. A gas burner that catches and quits within a minute points to a dirty flame sensor or blocked venting, and an electric unit blowing cool usually lost a heating element or its relay.',
+        a: 'Look at the thermostat first: it should be in heat mode, with the fan on auto rather than on. Swap a gray, clogged filter too. If neither helps, gas and electric units part ways. A gas burner that catches and quits within a minute points to a dirty flame sensor or blocked venting, while an electric unit blowing cool has usually lost a heating element or its relay.',
       },
     ],
   },

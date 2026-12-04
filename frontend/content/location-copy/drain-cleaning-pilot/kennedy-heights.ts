@@ -4,7 +4,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'In Kennedy Heights, drain calls vary from house to house, because the housing does. Census figures show close to half the homes were built by 1939 and nearly as many between 1940 and 1979, and more than four in ten households rent. A pre-war house may still run on its original cast-iron stack, while a two-family or small apartment building shares lines between units. We look at the line, and you approve a flat rate before the cable goes in.',
   emergencyParagraph:
-    'Dirty water rising from a floor drain or filling a tub means a blocked main and a health risk for little kids and anyone with a weak immune system. Flooring and drywall soak it up the longer it stays. Stop flushing, report the backup to MSD within 48 hours, and expect it cleared the same day, weekends included.',
+    'Dirty water rising from a floor drain or filling a tub means a blocked main and a health risk for little kids and anyone with a weak immune system, and flooring and drywall soak it up the longer it stays. Stop flushing, report the backup to MSD within 48 hours, and expect it cleared the same day, weekends included.',
   commonIntro:
     'In the older houses and doubles around Kennedy Heights, a drain problem tends to show itself in one of these ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Kennedy Heights',
-        body: 'The bathroom is where clogs start in the older houses here, as hair and soap scum snag inside cast-iron that has roughened over the decades. The city water runs 126 to 140 mg/L in hardness by Greater Cincinnati Water Works figures, and that scale gives the buildup more to hang on to. In kitchens, grease and food scraps narrow the line until a full sink stops draining. In a double, a main-line clog can back up into the other unit first. More than one fixture slowing at once points to the main. Clearing it fully restores flow and cuts down on future clogs.',
+        body: 'The bathroom is where clogs start in the older houses here, as hair and soap scum snag inside cast-iron that has roughened over the decades. The city water runs 126 to 140 mg/L in hardness by Greater Cincinnati Water Works figures, and that scale gives the buildup more to hang on to. In kitchens, grease and food scraps narrow the line until a full sink stops draining. In a double, a main-line clog can back up into the other unit first, so the neighbor may notice before you do. More than one fixture slowing at once points to the main, and clearing it fully restores flow and cuts down on future clogs.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Kennedy Heights',
-        body: 'First we find out what is blocking the line and where. For a clog that keeps coming back or sits beyond the fixture, a camera goes down so we can see it. The snake takes care of a single blockage. Hydro jetting, high-pressure water against the pipe walls, works on heavy grease and stubborn repeat clogs, and on main lines. In older sewer lines here, roots or a sag can be the real cause, and the camera makes it clear. Damaged pipe is a repair, and we explain it once. We flush the line to test it and can schedule a yearly cleaning.',
+        body: 'First we find out what is blocking the line and where. For a clog that keeps coming back or sits beyond the fixture, a camera goes down so we can see it, and what it shows decides the tool. The snake takes care of a single blockage, while hydro jetting, high-pressure water against the pipe walls, works on heavy grease, stubborn repeat clogs and main lines. In older sewer lines here, roots or a sag can be the real cause, and the camera makes that clear. Damaged pipe is a repair rather than a cleaning, and we explain it once. Afterward we flush the line to test it and can schedule a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Kennedy Heights',

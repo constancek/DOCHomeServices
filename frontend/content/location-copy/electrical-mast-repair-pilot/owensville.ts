@@ -33,7 +33,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Owensville',
-        body: 'Wind and falling limbs, not age, generate most mast calls in Owensville. Picture a branch coming to rest on the drop wires. Poles are engineered to shoulder that load, so the force hauls on your mast and folds it. Persistent gusts get there gradually. Trouble really starts when the bend unseats the roof boot or loosens the drop clamp, since rain then has a way in and the utility refuses to re-energize. Any claim for the homeowner’s side goes to your own insurer, not to the utility. After a storm drops branches, walk out to the driveway and see if the pipe still points straight up.',
+        body: 'Wind and falling limbs, not age, generate most mast calls in Owensville. Picture a branch coming to rest on the drop wires: poles are engineered to shoulder that load, so the force hauls on your mast instead and folds it, and persistent gusts get there gradually. Trouble really starts when the bend unseats the roof boot or loosens the drop clamp, since rain then has a way in and the utility refuses to re-energize. The homeowner’s side is yours to claim, so take it to your own insurer, not to the utility. After a storm drops branches, walk out to the driveway and see if the pipe still points straight up.',
       },
       {
         title: 'The Utility’s Side and Yours in Owensville',

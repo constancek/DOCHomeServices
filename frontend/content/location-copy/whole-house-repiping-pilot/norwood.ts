@@ -31,7 +31,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Norwood',
-        body: 'In a building with two or more units, every unit’s lines get checked before we recommend anything. Corrosion through the whole building, or leaks in several units, makes a full repipe the better long-term value. If one unit’s bathroom run is the only problem, we repair that run instead and say so plainly. Turnovers and remodels make good timing, because an empty unit with open walls means less disruption for everyone. The written estimate covers the building or the single unit, and you approve it before we begin.',
+        body: 'In a building with two or more units, every unit’s lines get checked before we recommend anything. Corrosion through the whole building, or leaks in several units, makes a full repipe the better long-term value. If one unit’s bathroom run is the only problem, we repair that run instead and say so plainly. When a bigger job is due, turnovers and remodels make good timing, because an empty unit with open walls means less disruption for everyone. The written estimate covers the building or the single unit, and you approve it before we begin.',
       },
       {
         title: 'Living at Home During a Repipe in Norwood',

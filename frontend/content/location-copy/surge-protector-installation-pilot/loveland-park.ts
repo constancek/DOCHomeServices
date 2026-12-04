@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park has two kinds of houses, and the surge job differs for each. Census figures put the median home at 1990, yet better than a third went up before 1960 on the old river lots, where a panel may lack a free slot. The newer houses in Loveland Park tend to heat with electricity, so there’s often a heat pump outside and smart thermostats inside. We read the panel first, say when strips are plenty, and fix the price up front.',
+    'Loveland Park has two kinds of houses, and the surge job differs for each. Census figures put the median home at 1990, yet better than a third went up before 1960 on the old river lots, where a panel may lack a free slot. The newer houses in Loveland Park tend to heat with electricity, so there’s often a heat pump outside and smart thermostats inside, both sensitive to a spike. Whichever kind you own, we read the panel first, say when strips are plenty, and fix the price up front.',
   commonIntro:
     'Older lot houses and newer builds share the streets of Loveland Park, and these signs turn up in both.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Loveland Park',
-        body: 'Lots of people don’t need a panel device. A renter in Loveland Park, or anyone whose concern is a TV and a laptop, should buy a few decent strips and keep their money. The whole-home unit pays its way with a heat pump or central air, kitchen appliances built around boards, and a house full of connected gadgets, and the strips stay by the TV anyway. Before calling, ask whether the flicker or the tripping lined up with a storm. If it didn’t, a wiring or panel fault may be behind it, and we look for that first. A strip that took one hard jolt may be done.',
+        body: 'Lots of people don’t need a panel device. A renter in Loveland Park, or anyone whose concern is a TV and a laptop, should buy a few decent strips and keep their money, bearing in mind that a strip that took one hard jolt may be done. The whole-home unit pays its way with a heat pump or central air, kitchen appliances built around boards, and a house full of connected gadgets, and the strips stay by the TV anyway. Before calling about flicker or tripping, ask whether it lined up with a storm. If it didn’t, a wiring or panel fault may be behind it, and we look for that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Loveland Park',

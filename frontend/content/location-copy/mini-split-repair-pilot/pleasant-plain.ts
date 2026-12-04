@@ -4,17 +4,17 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain is a village of 67 homes by Census count, and 76.1% of them were built in 1939 or earlier. Hardly any have piped gas, so they heat with oil or electricity. A mini-split in one of these houses came along long after it was built, usually for an upstairs bedroom, an addition or a room the old heating never kept comfortable, with the outdoor box set close to the foundation. Before any work, you see what failed and what the fix costs.',
   emergencyParagraph:
-    'Old upstairs rooms trap heat, and the National Weather Service logs about 21 days a year at 90F or above. When the cooling quits, an elderly parent, an infant or someone unwell is at risk. Water leaking from the head or a hot smell calls for flipping that breaker off. We come that day on most calls, weekends too.',
+    'Old upstairs rooms trap heat, and the National Weather Service logs about 21 days a year at 90F or above, so when the cooling quits, an elderly parent, an infant or someone unwell is at risk. If water is leaking from the head or you notice a hot smell, flip that breaker off before anything else. We come that day on most calls, weekends too.',
   commonIntro:
     'Nearly every ductless call in Pleasant Plain is a head added to an old house, and these four problems come up most:',
   localFaqs: [
     {
       q: 'In Pleasant Plain, is a mini-split in an old house harder to fix?',
-      a: 'The repair is the same, and the access is what changes. Heads added to houses built before 1940 tend to sit high in an upstairs room, with copper run along an outside wall or through an old attic. We walk the whole run before we quote, so the price matches the job.',
+      a: 'The repair is the same, and the access is what changes. Heads added to houses built before 1940 tend to sit high in an upstairs room, with copper run along an outside wall or through an old attic, which can take longer to reach. We walk the whole run before we quote, so the price matches the job.',
     },
     {
       q: 'Is lukewarm air from a mini-split in winter normal in Pleasant Plain?',
-      a: 'Often it is. Most homes in the village heat with oil or electricity, and a ductless head on heat feels milder than an oil furnace. It also pauses now and then to defrost the outdoor box. Call us if that box stays coated in ice or the room keeps losing ground.',
+      a: 'Often it is. Most homes in the village heat with oil or electricity, and a ductless head on heat blows air that feels milder than what comes out of an oil furnace, even while it warms the room. It also pauses now and then to defrost the outdoor box, so short spells of cooler air are part of normal winter running. Call us if that box stays coated in ice or the room keeps losing ground.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A remote with spent batteries, or one sitting on fan, is the most common false alarm, so start there and pick cool, heat or dry. Then try the system’s breaker and the pull-out block in the box beside the condenser. Open the head’s front panel, wash the screens under a tap and dry them. Keep leaves, snow and weeds off the outdoor box. When an outage knocks it out, cut the breaker, wait a little, and restore it. If the head drips, the copper ices up, a code reappears or the head smells musty, we’re needed. We find it, price it and test it.',
+        body: 'A remote with spent batteries, or one sitting on fan, is the most common false alarm, so start there and pick cool, heat or dry. If that changes nothing, try the system’s breaker and the pull-out block in the box beside the condenser. Then open the head’s front panel, wash the screens under a tap and dry them, and keep leaves, snow and weeds off the outdoor box. When an outage knocks it out, cut the breaker, wait a little, and restore it. If the head drips, the copper ices up, a code reappears or the head smells musty, we’re needed, and we find the fault, price it and test it.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Pleasant Plain',
@@ -42,7 +42,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a mini-split repair cost in Pleasant Plain?',
-        a: 'Not before we know what broke. Our technician reads the code on the head, tests the system, and gives a single flat rate for the part plus the labor of getting at the head and the outdoor box. Unclogging a drain is a small ticket, and a fan motor is a bigger one. Nothing starts without your go-ahead.',
+        a: 'We can’t name a figure before we know what broke. Our technician reads the code on the head and tests the system, then gives a single flat rate covering the part plus the labor of getting at the head and the outdoor box. The part makes a real difference, since unclogging a drain is a small ticket while a fan motor is a bigger one. Nothing starts without your go-ahead.',
       },
       {
         q: 'Should I repair or replace the mini-split in my house in Pleasant Plain?',

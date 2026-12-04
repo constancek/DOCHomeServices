@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'A display on a house in Hebron, Kentucky, is shaped by two things, the size of a newer front and where the power can come from. Census figures put the typical home at 2002, and nearly all are detached houses on subdivision lots. Expect stacked gables over a garage, a tall entry, mulched beds and trees still filling out. Most are owner-occupied. We start by circling the house, locating every outdoor receptacle and quoting the design before anyone leans a ladder on a gutter.',
+    'A display on a house in Hebron, Kentucky, is shaped by two things, the size of a newer front and where the power can come from. Census figures put the typical home at 2002, and nearly all are detached, mostly owner-occupied houses on subdivision lots. Expect stacked gables over a garage, a tall entry, mulched beds and trees still filling out. Because the outlets matter as much as the roofline, we start by circling the house, locating every outdoor receptacle and quoting the design before anyone leans a ladder on a gutter.',
   commonIntro:
     'In Hebron, a house built in the last few decades usually has more roof edges than its owner expects, and these are the reasons people hand the display to us.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Hebron',
-        body: 'Tall entries and high peaks are no place for a family ladder in the cold, so our crew takes the climbing. The process runs in order, starting with a visit to walk the lot, then a layout drawn for your house, then the install once you have approved the plan and the number. Most homes in this area need only a single day. Every fastener is set to survive sleet and gusts. An iced roof is off limits, and the first freeze normally comes near October 25, so book well ahead. Our November schedule goes fast.',
+        body: 'Tall entries and high peaks are no place for a family ladder in the cold, so our crew takes the climbing. The process runs in order, starting with a visit to walk the lot, then a layout drawn for your house, then the install once you have approved the plan and the number. Most homes in this area need only a single day, and every fastener is set to survive sleet and gusts. Timing matters as much as hardware, because an iced roof is off limits and the first freeze normally comes near October 25, so book well ahead, as our November schedule goes fast.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Hebron',
-        body: 'On a newer house in Hebron, a full display can still ask more of one circuit than it should give. We spread the strands across more than one, keep every outdoor run behind GFCI protection and use weather-rated plugs and splices. If a GFCI trips once, press its reset. If it keeps tripping, leave it off and phone us. Strands that fail in season get replaced, and the takedown date is set at booking.',
+        body: 'On a newer house in Hebron, a full display can still ask more of one circuit than it should give, so we spread the strands across more than one, keep every outdoor run behind GFCI protection and use weather-rated plugs and splices. If a GFCI trips once, press its reset, but if it keeps tripping, leave it off and phone us. Strands that fail in season get replaced, and the takedown date is set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'How long will my display take in Hebron, and when do I need to book?',
-        a: 'Expect a single day for most homes. Reserve a date early in the fall, since our schedule tightens through November and an icy roof halts everything. The January takedown is set in the same conversation, so it is handled.',
+        a: 'Expect a single day for most homes. Reserve a date early in the fall, since our schedule tightens through November and an icy roof halts everything. We set the January takedown in that same conversation, so both dates are on the calendar at once.',
       },
       {
         q: 'What changes when a pro hangs the holiday lights in Hebron?',

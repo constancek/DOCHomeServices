@@ -12,7 +12,7 @@ export const taylorMill: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Taylor Mill. Can I schedule the water heater service?',
-      a: 'The owner or manager schedules it, as the heater is theirs. Put any rumbling, short showers or a damp pan in a written message to them. We service water heaters, not leases. An owner with several apartments can have every tank done in one trip.',
+      a: 'The owner or manager schedules it, as the heater is theirs. If you notice rumbling, short showers or a damp pan, put it in a written message to them so they know the tank needs attention. We service water heaters, not leases, and an owner with several apartments can have every tank done in one trip.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Taylor Mill',
-        body: 'Gas service is common in Taylor Mill, and gas tanks get burner, pilot and flue checks with the flush and anode inspection. Electric tanks get elements and thermostats tested. Tankless units are descaled by pumping a cleaning solution through the heat exchanger, and the inlet filter gets cleaned. If you’re weighing tankless for later, ask, and we’ll explain how it would fit your house.',
+        body: 'Gas service is common in Taylor Mill, so many of our visits are to gas tanks, which get burner, pilot and flue checks along with the flush and anode inspection. On electric tanks, the elements and thermostats get tested instead. Tankless units are descaled by pumping a cleaning solution through the heat exchanger, and the inlet filter gets cleaned on the same visit. If you’re weighing tankless for later, ask while we’re there, and we’ll explain how it would fit your house.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Book Water Heater Maintenance With Us',
     whyParagraph:
-      'From 1950s basements to 1990s garages, we’ve worked on most kinds of water heater setups in Taylor Mill. Our people hold licenses and insurance and pass background checks and drug tests, and you approve the price first.',
+      'From 1950s basements to 1990s garages, we’ve worked on most kinds of water heater setups in Taylor Mill. The people who do that work hold licenses and insurance and pass background checks and drug tests, and you approve the price before they start.',
     sharedFaqs: [
       {
         q: 'What’s the cost of water heater maintenance in Taylor Mill?',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Should I flush my own water heater?',
-        a: 'Draining a bucket or two from the valve between visits is fine if you’re handy. The old valves in many basements here are the catch: some won’t reseal once opened. That, the gas burner and the relief valve check are where we take over.',
+        a: 'Draining a bucket or two from the valve between visits is fine if you’re handy. The catch is the old drain valves in many basements here, because some won’t reseal once opened and keep dripping afterward. That valve, the gas burner and the relief valve check are where we take over.',
       },
     ],
   },

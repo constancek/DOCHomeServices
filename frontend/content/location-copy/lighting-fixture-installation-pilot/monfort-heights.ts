@@ -27,7 +27,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Monfort Heights',
-        body: 'Brass vanity strips and amber glass domes tell everyone a bathroom has not changed since 1975, and replacing them is about the quickest update there is. When a light quits, try a fresh bulb first, then that wall switch and its breaker, and check whether any dimmer is labelled for LED. Removing the old fixture lets us inspect its box, the cable and the ground. Anything not meeting code is brought up to it, and your new fixture is then hung, connected and tested at the switch.',
+        body: 'Brass vanity strips and amber glass domes tell everyone a bathroom has not changed since 1975, and replacing them is about the quickest update there is. Not every dead light needs a new fixture, though: when one quits, try a fresh bulb first, then that wall switch and its breaker, and check whether any dimmer is labeled for LED. When we do swap a fixture, removing the old one lets us inspect its box, the cable and the ground. Anything not meeting code is brought up to it, and your new fixture is then hung, connected and tested at the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Monfort Heights',
@@ -35,7 +35,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Monfort Heights',
-        body: 'Most current fixtures run LED lamps, which put out bright, even light, use little power, stay cool and seldom need replacing. Bathrooms look best with light above or beside the mirror so faces are not shadowed. Kitchens with islands combine ceiling light and pendants. Dining tables get one fixture overhead, and living rooms layer a ceiling light with lamps or sconces.',
+        body: 'Most current fixtures run LED lamps, which put out bright, even light, use little power, stay cool and seldom need replacing, so the real planning goes into where the light lands in each room. Bathrooms look best with light above or beside the mirror so faces are not shadowed, while kitchens with islands combine ceiling light and pendants. Dining tables get one fixture overhead, and living rooms layer a ceiling light with lamps or sconces.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const monfortHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a vanity or ceiling light in Monfort Heights?',
-        a: 'A single flat figure comes after we inspect the box. Weight, fixture type, a box that must be replaced, a missing ground, and whether the location is new decide it. Updating bath, dining room and hall together is when financing helps qualifying homeowners most.',
+        a: 'A single flat figure comes after we inspect the box. It turns on the weight, the fixture type, whether the box must be replaced or a ground added, and whether the location is new. Updating bath, dining room and hall together is when financing helps qualifying homeowners most.',
       },
       {
         q: 'Can a new bathroom vanity light go up in one visit?',

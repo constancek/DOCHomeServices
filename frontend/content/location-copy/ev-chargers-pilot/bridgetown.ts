@@ -12,7 +12,7 @@ export const bridgetown: LocationServiceCopy = {
     },
     {
       q: 'Is an outdoor charger an option for a house in Bridgetown?',
-      a: 'Yes. Plenty of units are built for outdoor use. It needs an outdoor-rated charger, a sturdy mount and protection from rain and ice, and we handle all of that. If the outside wall sits far from the panel, the longer wire run will show in the quote.',
+      a: 'Yes, plenty of units are built for outdoor use. An outside install needs an outdoor-rated charger, a sturdy mount and protection from rain and ice, and we handle all of that. If the outside wall sits far from the panel, the longer wire run will show in the quote.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Bridgetown',
-        body: 'Light drivers who park near a good outlet can often live with the slow 120-volt cord that came with the car, and we say exactly that to plenty of owners in Bridgetown. Long commutes, daily mileage and two-EV households are where a dedicated 240-volt circuit earns its keep. One thing is worth checking before you call. See whether that outlet sits on a circuit of its own or shares with other rooms, and never run the cord from an extension cord or a receptacle that’s worn, loose or warm. If street parking is all you have, a home charger usually isn’t workable.',
+        body: 'Light drivers who park near a good outlet can often live with the slow 120-volt cord that came with the car, and we say exactly that to plenty of owners in Bridgetown. A dedicated 240-volt circuit earns its keep with long commutes, heavy daily mileage and two-EV households, where the slow cord struggles to keep up. If you plan to keep using the cord, check one thing before you call: see whether that outlet sits on a circuit of its own or shares with other rooms. Never run the cord from an extension cord or from a receptacle that’s worn, loose or warm. And if street parking is all you have, a home charger usually isn’t workable, because there’s no spot of your own to mount it beside.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Bridgetown',

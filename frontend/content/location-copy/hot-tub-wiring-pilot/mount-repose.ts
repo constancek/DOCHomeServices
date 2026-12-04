@@ -8,7 +8,7 @@ export const mountRepose: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do I need township zoning approval for a hot tub in Mount Repose?',
-      a: 'It may come up. Clermont County’s Permit Central issues the electrical permit here, and its checklist asks for Miami Township zoning approval on residential work, so a zoning certificate is often part of the paperwork. We sort out the permit side with you before work starts, and the county inspects the finished wiring.',
+      a: 'It may come up. Clermont County’s Permit Central issues the electrical permit here, and its checklist asks for Miami Township zoning approval on residential work, so a zoning certificate is often part of the paperwork. Because the two go together, we sort out the permit side with you before work starts, and the county inspects the finished wiring.',
     },
     {
       q: 'Can you run power to a hot tub far from the house in Mount Repose?',
@@ -27,7 +27,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Mount Repose',
-        body: 'A house built in Mount Repose since the 1970s usually has a panel with a spare position or two, but a slot is not the same thing as room for a spa heater and pumps. We check both. The service rating, what the household already pulls, and the breaker named on the spa’s sheet all get weighed before we quote. Where the math comes up short or the panel is full, the fix is priced right beside the tub circuit, and for some homes that means an Electrical Panel Replacement. The few older houses here need it more often. You pick from the options first.',
+        body: 'A house built in Mount Repose since the 1970s usually has a panel with a spare position or two, but a slot is not the same thing as room for a spa heater and pumps, so we check both. The service rating, what the household already pulls, and the breaker named on the spa’s sheet all get weighed before we quote. Where the math comes up short or the panel is full, the fix is priced right beside the tub circuit, and for some homes that means an Electrical Panel Replacement, which comes up more often in the few older houses here. You pick from the options before any work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Mount Repose',
@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Mount Repose',
-        body: 'In Mount Repose, a spa usually lands on a patio or deck behind a ranch or two-story, and now and then out near the back fence line. Our outdoor conduit and fittings are made for wet locations and shrug off freeze, thaw and July sun. You’ll see the tub from the shutoff, set back from the water, the tub’s metal gets bonded, and the county signs off.',
+        body: 'In Mount Repose, a spa usually lands on a patio or deck behind a ranch or two-story, and now and then out near the back fence line. Our outdoor conduit and fittings are made for wet locations, so they shrug off freeze, thaw and July sun on the way out there. The shutoff goes where you can see the tub but set back from the water, the tub’s metal gets bonded, and the county signs off on the finished work.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Hot Tub Wiring',

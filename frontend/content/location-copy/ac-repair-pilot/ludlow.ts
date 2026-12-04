@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Most Ludlow AC calls are in houses built long before anyone had central air. Census figures put 60.5% of homes here at 1939 or earlier, so the cooling went in later, with ducts squeezed into closets and attics, and the upstairs rooms fall behind first. Most of these houses are owner-occupied, so you usually make the call yourself, and the indoor coil normally sits on a gas furnace in the basement. We find what failed and tell you the price before any work starts.',
   emergencyParagraph:
-    'Ludlow’s pre-1940 houses trap heat in their upstairs rooms once the condenser stops, and the elderly and babies take it worst. CVG sees roughly 21 or 22 days of 90-plus heat a year, by National Weather Service counts. Central air or heat pump, we usually fix it the day you call, weekends as well.',
+    'Once the condenser stops, the pre-1940 houses in Ludlow trap heat in their upstairs rooms, and the elderly and babies take it worst. That happens often enough to plan for, since CVG sees roughly 21 or 22 days of 90-plus heat a year, by National Weather Service counts. Whether you have central air or a heat pump, we usually fix it the day you call, weekends as well.',
   commonIntro:
     'Ludlow is mostly pre-1940 houses retrofitted for cooling, plus a newer slice built since 2000. Here’s what breaks most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Spend a few minutes before you spend money. Put in a clean filter, set the thermostat to cool a few degrees under the room, and look at the condenser breaker in the panel. Cold air again means you can skip us. A Ludlow appointment makes sense once the outdoor unit hums with a motionless fan, or the breaker flips straight back off after a reset. Our technician goes over the condenser outside and the coil inside and names the failed part in everyday words. You accept or decline a fixed figure before any work. Repair done, we hold a thermometer to a supply vent with you watching.',
+        body: 'Spend a few minutes before you spend money. Put in a clean filter, set the thermostat to cool a few degrees under the room, and look at the condenser breaker in the panel. Cold air again means you can skip us. An appointment in Ludlow makes sense once the outdoor unit hums with a motionless fan, or the breaker flips straight back off after a reset. In that case our technician goes over the condenser outside and the coil inside and names the failed part in everyday words, and you accept or decline a fixed figure before any work. With the repair done, we hold a thermometer to a supply vent with you watching.',
       },
       {
         title: 'Repair or Replace Your AC in Ludlow?',
-        body: 'The sticker on the condenser matters more than the year the house was built, since a 1930s Ludlow home may be on its third air conditioner. Where the equipment still has life and a single motor or contactor quit, fix it. Where an old compressor has died or the indoor coil leaks for the second time, the next dollar belongs to new equipment. Swapping a condensing unit or heat pump takes a Kentucky permit, which Planning and Development Services of Kenton County issues for Ludlow, and our office files it. Slow refrigerant loss usually appears first on the Duke Energy Kentucky statement, climbing month over month through summer.',
+        body: 'The sticker on the condenser matters more than the year the house was built, since a home in Ludlow from the 1930s may be on its third air conditioner. Where the equipment still has life and a single motor or contactor quit, fix it. Where an old compressor has died or the indoor coil leaks for the second time, the next dollar belongs to new equipment. Swapping a condensing unit or heat pump takes a Kentucky permit, which Planning and Development Services of Kenton County issues for Ludlow, and our office files it. One clue worth watching while you decide: slow refrigerant loss usually appears first on the Duke Energy Kentucky statement, climbing month over month through summer.',
       },
     ],
     whyTitle: 'Why Ludlow Homeowners Call Us',
     whyParagraph:
-      'In a town where most houses are older than central air, Ludlow owners ask whether one more repair is sensible. We answer plainly. Every employee passes a background check and drug test, and we’ve stayed family owned since 1993.',
+      'In a town where most houses are older than central air, owners in Ludlow ask whether one more repair is sensible, and we answer plainly. Every employee passes a background check and drug test, and we’ve stayed family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Ludlow?',
-        a: 'It depends on what failed, and we won’t guess before we test. A burnt contactor is a small job. A leaking coil on top of an older gas furnace is a big one. The technician gives you one flat price, you say yes or no, and evening and weekend visits cost the same.',
+        a: 'It depends on what failed, and we won’t guess before we test. A burnt contactor is a small job, while a leaking coil on top of an older gas furnace is a big one. Once the test shows which you have, the technician gives you one flat price, you say yes or no, and evening and weekend visits cost the same.',
       },
       {
         q: 'Is it worth fixing the AC in an old Ludlow house?',

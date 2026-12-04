@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is almost all detached, owner-occupied houses, and Census figures put the median one at 1971, with nearly half built between 1960 and 1979. So the water heater we’re called to is usually a replacement tank in the basement, still hooked to shutoff valves from when the house went up, and those can stick when we try to close them. Most jobs are one failed part. We name the part and the price, and nothing happens until you agree.',
   emergencyParagraph:
-    'If the tank leaks, close the cold line above it and kill the gas or power. With gas in the air or a carbon monoxide alarm going, get out without flipping switches and call from the street. Same-day visits on most calls, weekends too, matter most with a newborn, an elderly parent or someone sick at home.',
+    'If the tank leaks, close the cold line above it and kill the gas or power. With gas in the air or a carbon monoxide alarm going, get out without flipping switches and call from the street. We make same-day visits on most calls, weekends too, and that speed matters most when there is a newborn, an elderly parent or someone sick at home.',
   commonIntro:
     'Most Delhi Hills water heater calls come from owner-occupied houses built in the 1960s and 1970s. These are the problems we see most:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Why does the hot water run out so fast in my Delhi Hills house?',
-        a: 'A busy morning in a Delhi Hills house can use up a tank, and that’s normal. If one shower does it, the bottom may be packed with sediment, or the tube that carries cold water down has broken. Electric tanks lose half their output when the lower element fails. No heat at all usually starts at the pilot.',
+        a: 'A busy morning in a Delhi Hills house can use up a tank, and that’s normal. If a single shower does it, though, the bottom may be packed with sediment, or the tube that carries cold water down has broken and cold is mixing in at the top. On an electric tank, a failed lower element cuts output in half, which feels much the same. No heat at all is a different problem, and that usually starts at the pilot.',
       },
     ],
   },

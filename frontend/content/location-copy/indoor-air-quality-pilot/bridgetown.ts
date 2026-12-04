@@ -31,7 +31,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In Bridgetown, the case for equipment rests on the house and the people in it, such as a child with asthma, allergies that flare once the windows close, a basement with a mildew smell, a dog, or dust that settles again within days. The case falls apart when the filter is simply choked, because a new one may be the whole fix, or when only one room feels stuffy and a portable unit would serve. An active leak gets repaired before mold work starts. Gas smells and carbon monoxide alarms are emergencies. Meanwhile, change a dirty filter, run the bath fan and range hood, and keep supply grilles open.',
+        body: 'In Bridgetown, the case for equipment rests on the house and the people in it, such as a child with asthma, allergies that flare once the windows close, a basement with a mildew smell, a dog, or dust that settles again within days. The case falls apart when the filter is simply choked, because a new one may be the whole fix, or when only one room feels stuffy and a portable unit would serve. Some problems also come ahead of any equipment: an active leak gets repaired before mold work starts, and gas smells and carbon monoxide alarms are emergencies to deal with first. Until a visit, change a dirty filter, run the bath fan and range hood, and keep supply grilles open.',
       },
       {
         title: 'Humidity and Filtration for Homes in Bridgetown',

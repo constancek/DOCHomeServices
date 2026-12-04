@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Up in Kennedy Heights, the dim spots people want fixed are mostly halls, staircases and back bedrooms that pre-war builders barely lit. Census figures place the median home at 1944, and nearly half date from 1939 or before. Much of the remainder is doubles and small multi-unit buildings, which landlords relight one apartment at a time. Expect a solitary ceiling globe per room and switch boxes that turn away app switches. We pull the faceplate, point out what’s inside and set a cost ahead of any work.',
+    'Up in Kennedy Heights, the dim spots people want fixed are mostly halls, staircases and back bedrooms that pre-war builders barely lit. Census figures place the median home at 1944, and nearly half date from 1939 or before. Much of the remainder is doubles and small multi-unit buildings, which landlords relight one apartment at a time. In those rooms, expect a solitary ceiling globe and switch boxes that turn away app switches, so we pull the faceplate, point out what’s inside and set a cost ahead of any work.',
   commonIntro:
     'Kennedy Heights has a mix of pre-war houses, postwar houses and doubles, and lighting complaints split along those same lines. Below are the ones we field most.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent one side of a double in Kennedy Heights. Who sorts out the lights?',
-      a: 'Your landlord. In Ohio, ORC 5321.04(A)(4) makes owners keep any fittings they supply sound and safe, so put a failed light in writing. Swapping or adding fixtures takes their consent. Lease arguments stay between you and them; we simply wire what the owner arranges.',
+      a: 'Your landlord does. In Ohio, ORC 5321.04(A)(4) makes owners keep any fittings they supply sound and safe, so a failed light is theirs to fix, and you should report it in writing. Swapping or adding fixtures changes their property, so that takes their consent as well. Any lease arguments stay between you and them; we simply wire what the owner arranges.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Kennedy Heights',
-        body: 'Older houses usually got a single ceiling light per room and nothing more. We start instead from what each space is for. Kitchen worktops get concentrated light along their length. Sitting rooms get tiers, a gentle overall glow with accents on a bookcase or a wall of family photos, so the room isn’t one flat brightness. Halls and staircases get light at each end. Bedrooms and baths get fittings in keeping with the house. Cellars get an even spread for laundry and storage. Recessed or surface LED fittings go wherever each suits the room best.',
+        body: 'Older houses usually got a single ceiling light per room and nothing more, so we start instead from what each space is for. Kitchen worktops get concentrated light along their length, and sitting rooms get tiers, a gentle overall glow with accents on a bookcase or a wall of family photos, so the room isn’t one flat brightness. Halls and staircases get light at each end, bedrooms and baths get fittings in keeping with the house, and cellars get an even spread for laundry and storage. Recessed or surface LED fittings go wherever each suits the room best.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Kennedy Heights',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Indoor Lighting',
     whyParagraph:
-      'A licensed electrician tests the ceiling box for a bond before recommending any fitting. We base the plan on how each room really gets used, finish every splice to today’s code and fix a cost with you upfront.',
+      'Before recommending any fitting, a licensed electrician tests the ceiling box for a bond, since a new light is only as safe as what it hangs from. We base the plan on how each room really gets used, finish every splice to today’s code and fix a cost with you upfront.',
     sharedFaqs: [
       {
         q: 'What goes into the price of new lighting in Kennedy Heights?',

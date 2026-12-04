@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'What time of year should I schedule an AC tune-up?',
-        a: 'Book in spring, ahead of the first hot week, while our calendar is open and there’s no wait. Central air needs that one service a year. A heat pump does the heating as well, so it earns a second service in the fall.',
+        a: 'Book in spring, ahead of the first hot week, while our calendar is open and there’s no wait. Central air needs that one service a year, but a heat pump does the heating as well, so it earns a second service in the fall.',
       },
       {
         q: 'Can I take care of anything on my AC myself?',

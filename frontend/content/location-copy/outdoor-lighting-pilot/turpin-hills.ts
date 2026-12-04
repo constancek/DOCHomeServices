@@ -31,11 +31,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Turpin Hills',
-        body: 'On sloping ground, light has to track the grade. We set stair lamps so every tread shows, place path lamps to mark each bend in the walk and aim tree spots so the canopy glows without glaring back at the house or the road. Over a raised deck, lamps on the stairs and under the rail make evenings outside practical. Clear stairs and drives mean fewer stumbles, and a lit facade adds curb appeal from the street. We walk the slope, plan, install and dim after dark, and most projects are done within one day.',
+        body: 'On sloping ground, light has to track the grade. We set stair lamps so every tread shows, place path lamps to mark each bend in the walk and aim tree spots so the canopy glows without glaring back at the house or the road. Over a raised deck, lamps on the stairs and under the rail make evenings outside practical. Put together, that means clear stairs and drives with fewer stumbles, and a lit facade adds curb appeal from the street. We start by walking the slope with you, then plan, install and dim the fixtures after dark, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Turpin Hills',
-        body: 'Cable laid down a slope has to hold through rain, runoff and thaw, with January lows near 23°F, per NOAA. We trench outdoor-listed cable, seal each splice and give outdoor receptacles GFCI, then size the transformer so the lowest lamp shines like the highest. An added circuit or indoor switch is quoted first. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one when needed.',
+        body: 'Cable laid down a slope in Turpin Hills has to hold through rain, runoff and thaw, with January lows near 23°F, per NOAA. So we trench outdoor-listed cable, seal each splice and give outdoor receptacles GFCI, then size the transformer so the lowest lamp shines like the highest. If the layout needs an added circuit or an indoor switch, that is quoted first. For unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one when needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Outdoor Lighting',

@@ -12,7 +12,7 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a duplex in Walton. Who books the water heater service?',
-      a: 'The owner books it, since the heater is theirs. Tell them in writing if it’s popping or running out of hot water early. We service water heaters, not leases. An owner with both halves of a duplex can have the pair of tanks done on one trip.',
+      a: 'The owner books it, since the heater is theirs, so tell them in writing if it’s popping or running out of hot water early. We service water heaters, not leases. If the owner has both halves of the duplex, they can have the pair of tanks done on one trip.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Walton',
-        body: 'Old-town basements in Walton start with the drain valve, tested before we trust it; newer houses rarely give trouble there. Then drain and flush. Minerals in the water sink and gather as grit, which the burner or elements must heat through, and that’s the knocking and the short showers. We pull the anode, a sacrificial rod that rusts instead of the tank, and price one if it’s gone. The relief valve is lifted by hand, and its outlet pipe traced. Gas tanks: burner, pilot, flue, gas connection. Electric: elements, thermostats. Shutoff and supply lines finish it. Every repair is priced and waits for your okay.',
+        body: 'In the old-town basements of Walton we start with the drain valve, testing it before we trust it; newer houses rarely give trouble there. Then we drain and flush. Minerals in the water sink and gather as grit, which the burner or elements must heat through, and that’s the knocking and the short showers. We pull the anode, a sacrificial rod that rusts instead of the tank, and price one if it’s gone. The relief valve is lifted by hand, and its outlet pipe traced. On a gas tank we go over the burner, pilot, flue and gas connection, and on an electric one the elements and thermostats. The shutoff and supply lines finish it, and every repair is priced and waits for your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking is worth it for a tank in Walton that works but has never been emptied, a house that changed hands without records, a knock that has only just started, or a duplex or two you rent out. It isn’t worth it for a tank weeping out of its own body; that needs a new heater, and flushing does nothing. If the hot water comes out rusty or the tank is worn to its last stretch, we’ll point the money toward a replacement. A handy owner can bleed a bucket off the drain valve between our visits. Our advice is a yearly service.',
+        body: 'Booking is worth it for a tank in Walton that works but has never been emptied, a house that changed hands without records, a knock that has only just started, or a duplex or two you rent out. It isn’t worth it for a tank weeping out of its own body; that needs a new heater, and flushing does nothing. If the hot water comes out rusty or the tank is worn to its last stretch, we’ll point the money toward a replacement. Between our visits, a handy owner can bleed a bucket off the drain valve, and for the rest, our advice is a yearly service.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Walton',
-        body: 'A tank in Walton gets a flush and a look at its anode. A tankless unit is descaled, meaning cleaning solution is pumped around the heat exchanger, after which we clear the inlet screen. Electric heat is common in Walton, so element and wiring tests come up about as often as burner and flue checks on gas models. Tankless is worth weighing only once a tank needs replacing.',
+        body: 'A tank in Walton gets a flush and a look at its anode, while a tankless unit is descaled, meaning cleaning solution is pumped around the heat exchanger, after which we clear the inlet screen. Electric heat is common in Walton, so element and wiring tests come up about as often as burner and flue checks on gas models. If you are thinking of switching from one type to the other, tankless is worth weighing only once a tank needs replacing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walton Book Water Heater Maintenance With Us',

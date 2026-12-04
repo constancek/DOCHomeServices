@@ -4,7 +4,7 @@ export const fairfax: LocationServiceCopy = {
   localParagraph:
     'If yours is the only house on the block in Fairfax that stays dark after a storm, the fault is almost always in equipment you own, from weatherhead to panel. Census figures put half the village’s homes at 1942 or older, close to half before 1940, so roof masts, aging entrance cable and small panels come up a lot. A branch across the drop usually does more harm than the break you can see. Everything gets photographed, and you agree a flat price before work starts.',
   emergencyParagraph:
-    'Storms that cut power in Fairfax often bring the cloudbursts that have flooded basements in Lower Fairfax, and once the house goes dark the sump pump can’t run. Heating and cooling stop too. A wire on the ground is for 911 and the utility. Even the busy morning after, an electrician reaches most callers that day, weekends too.',
+    'Storms that cut power in Fairfax often bring the cloudbursts that have flooded basements in Lower Fairfax, and once the house goes dark the sump pump can’t run, while the heating and cooling stop too. A wire on the ground is for 911 and the utility, not us. Even the busy morning after a storm, an electrician reaches most callers that day, weekends too.',
   commonIntro:
     'Older single-family houses line most streets in Fairfax, and storms leave these repairs behind:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Fairfax',
-        body: 'From the kitchen you can see the neighbors’ lights, and yours stay off. Usually Duke Energy Ohio has already put its own gear back, its poles, its service drop and its meter, and the job ends there. Everything past that point is the homeowner’s, from the weatherhead and mast to the meter box and panel, and a crew won’t energise any of it once it’s damaged. The fix has to come from a licensed electrician and then pass inspection. We photograph the damage, get the Zoning Certificate the village requires for any project, pull the permit, line up the inspection and make the repair so service can be restored.',
+        body: 'From the kitchen you can see the neighbors’ lights, and yours stay off. Usually Duke Energy Ohio has already put its own gear back, its poles, its service drop and its meter, and the utility’s job ends there. Everything past that point is the homeowner’s, from the weatherhead and mast to the meter box and panel, and a crew won’t energize any of it once it’s damaged. That fix has to come from a licensed electrician and then pass inspection, so we photograph the damage, get the Zoning Certificate the village requires for any project, pull the permit, line up the inspection and make the repair so service can be restored.',
       },
       {
         title: 'Storm Safety Before the Repair in Fairfax',
-        body: 'Treat any line on the ground in Fairfax as energised, and keep kids and pets well away from it. Branches lying on it stay there. Tell 911 and the utility before anyone else, not an electrician. Run a portable generator out in the driveway, cord the fridge and a lamp straight to it, and leave the house wiring out of it. Patched into a socket or the breakers with no transfer switch, it sends current up the street line, where it can kill a lineworker. One reset of a tripping main breaker is enough. Phone us about meter or mast damage before you start on the yard.',
+        body: 'Treat any line on the ground in Fairfax as energized, and keep kids and pets well away from it; if branches are lying on it, leave them where they are. The first calls go to 911 and the utility, not an electrician, since the line is theirs to shut off. If you need a portable generator while you wait, run it out in the driveway and cord the fridge and a lamp straight to it, leaving the house wiring out of it. Patched into a socket or the breakers with no transfer switch, it sends current up the street line, where it can kill a lineworker. If the main breaker keeps tripping, one reset is enough. Phone us about meter or mast damage before you start on the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Fairfax',
@@ -42,11 +42,11 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Call Us After a Storm',
     whyParagraph:
-      'Licensed electricians who drop everything for a dark, storm-hit house. We take the photographs your insurer will ask for, rebuild the mast, meter base or entrance cable, meet the inspector, and fix the price beforehand.',
+      'Our licensed electricians drop everything for a dark, storm-hit house. We take the photographs your insurer will ask for, rebuild the mast, meter base or entrance cable, meet the inspector, and fix the price beforehand.',
     sharedFaqs: [
       {
         q: 'Why does my house in Fairfax stay dark after the street comes back?',
-        a: 'The utility’s work stops at its meter. A meter box hanging by its conduit, a mast folded over or torn entrance cable is your equipment, and crews don’t connect damaged gear. Until a licensed electrician has repaired it and the inspection is passed, the house stays off.',
+        a: 'Because the utility’s work stops at its meter. A meter box hanging by its conduit, a mast folded over or torn entrance cable is your equipment, not theirs, and crews don’t connect damaged gear. Until a licensed electrician has repaired it and the inspection is passed, the house stays off even with the street lit.',
       },
       {
         q: 'What will an adjuster ask for after storm damage in Fairfax?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Mount Auburn holds some of the oldest plumbing around, because certain houses were framed in the 19th century and may still drain through iron from that period. By Census figures, over half the housing predates 1940, and roughly two households in three rent, many in two-family houses and small multi-unit buildings. A fifth of the units went up since 2010, where a loose fitting is the likelier culprit. Renters should notify the landlord. You see what failed and the flat price before any demolition.',
+    'Mount Auburn holds some of the oldest plumbing around, because certain houses were framed in the 19th century and may still drain through iron from that period. By Census figures, over half the housing predates 1940, and roughly two households in three rent, many in two-family houses and small multi-unit buildings. A fifth of the units went up since 2010, where a loose fitting is the likelier culprit. Whichever kind of building you’re in, renters should notify the landlord first, and you see what failed and the flat price before any demolition.',
   emergencyParagraph:
-    'Once a supply pipe ruptures upstairs in Mount Auburn, every floor beneath it takes water until the main is closed. Wet plaster that never dries invites mold, and residents with asthma feel it worst. With Cincinnati’s January low averaging about 23°F, a line inside an outer wall can freeze solid. Our plumbers reach most bursts that same day, weekends too.',
+    'Once a supply pipe ruptures upstairs in Mount Auburn, every floor beneath it takes water until the main is closed, and wet plaster that never dries invites mold, which residents with asthma feel worst. Winter raises the odds of a rupture, because with Cincinnati’s January low averaging about 23°F, a line inside an outer wall can freeze solid. Our plumbers reach most bursts that same day, weekends too.',
   commonIntro:
     'Whether the building is well over a century old or finished within the last decade, a pipe failing in Mount Auburn usually tips its hand through one of these four clues.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mount Auburn',
-        body: 'Two culprits dominate the oldest buildings. Iron drain pipe rusts inward, its bore turns rough and thin, clogs form, and eventually the wall cracks. Steel water pipe corrodes at its threads until joints weep and pressure fades. Roots sometimes push into an aged drain line near where it exits the foundation. Newer construction has different weak spots, mainly loosened fittings and shutoffs that stop sealing. Bottled drain openers poured into antique iron accelerate the damage. Since each culprit calls for its own repair, our plumber identifies which one is at work before writing up a price.',
+        body: 'Two culprits dominate the oldest buildings. Iron drain pipe rusts inward, its bore turns rough and thin, clogs form, and eventually the wall cracks, and bottled drain openers poured into that antique iron accelerate the damage. Steel water pipe corrodes at its threads until joints weep and pressure fades. Roots sometimes push into an aged drain line near where it exits the foundation. Newer construction has different weak spots, mainly loosened fittings and shutoffs that stop sealing. Since each culprit calls for its own repair, our plumber identifies which one is at work before writing up a price.',
       },
       {
         title: 'Pipe Repair or Replacement in Mount Auburn',
-        body: 'A split coupling, a worn valve or a single rotten length counts as a repair, and old pipe on either side keeps working. Where the camera finds an iron line broken or caved in along its course, or steel pipe rusted through at more than one joint, the entire stretch gets replaced. Beneath a basement floor, trenchless methods sometimes reduce digging if the layout cooperates. Talk of repiping a whole building only begins when failures are everywhere. Prices are written before work, and nothing is sealed back up until the new pipe passes a water test.',
+        body: 'A split coupling, a worn valve or a single rotten length counts as a repair, and old pipe on either side keeps working. Where the camera finds an iron line broken or caved in along its course, or steel pipe rusted through at more than one joint, the entire stretch gets replaced. Beneath a basement floor, trenchless methods sometimes reduce digging if the layout cooperates. Talk of repiping a whole building only begins when failures are everywhere, not after one bad joint. Whatever the scope, prices are written before work, and nothing is sealed back up until the new pipe passes a water test.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Mount Auburn',
@@ -50,7 +50,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'How does a leak repair unfold in a multi-unit building in Mount Auburn?',
-        a: 'Instruments find the leak, we shut the branch supplying it and cut a modest access opening. The damaged section leaves, new pipe goes in and we run water to confirm each joint stays dry. In buildings with several tenants, timing gets arranged through the owner so nobody loses water longer than necessary.',
+        a: 'Instruments find the leak first, then we shut the branch supplying it and cut a modest access opening. The damaged section comes out, new pipe goes in, and we run water to confirm each joint stays dry. In buildings with several tenants, timing gets arranged through the owner so nobody loses water longer than necessary.',
       },
       {
         q: 'Are bottled drain openers safe for the old pipes in Mount Auburn?',

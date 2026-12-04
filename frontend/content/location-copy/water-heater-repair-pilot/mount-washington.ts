@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington was mostly built after 1940, so its water heaters live in post-war basements and apartment closets rather than old cellars. Census figures put 30.7% of homes in the 1940s and 1950s and 29.0% in the 1960s and 1970s. Renters fill 40.6% of households, often in buildings where every unit keeps its own small tank. Gas service is common up here. We trace the failed part and hand you the price before any panel comes off.',
+    'Mount Washington was mostly built after 1940, so its water heaters live in post-war basements and apartment closets rather than old cellars. Census figures put 30.7% of homes in the 1940s and 1950s and 29.0% in the 1960s and 1970s. Renters fill 40.6% of households, often in buildings where every unit keeps its own small tank. Whether that tank runs on gas, which is common up here, or on electric, we trace the failed part and hand you the price before any panel comes off.',
   emergencyParagraph:
-    'Water running out from under the heater means closing its top cold valve, then the gas or the breaker. If the air smells of gas, leave with the lights untouched and call the gas company from outside. A carbon monoxide alarm sends everyone out first. Babies, older people and the sick struggle soonest; we’re usually there that day, weekends included.',
+    'If water is running out from under the heater, close its top cold valve, then shut off the gas or the breaker. If the air smells of gas, leave with the lights untouched and call the gas company from outside, and if a carbon monoxide alarm sounds, everyone goes out first. Babies, older people and the sick struggle soonest without hot water, and we’re usually there that day, weekends included.',
   commonIntro:
     'Post-war basements and apartment closets account for most Mount Washington hot water calls. Here’s the usual list:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountWashington: LocationServiceCopy = {
     },
     {
       q: 'Can a technician actually reach the closet water heater in my Mount Washington unit?',
-      a: 'Usually, yes. With 22.5% of homes in buildings of five or more units, closet heaters are a big part of the work up here. Besides the failed part, we look at the venting and the drain pan, since a cramped closet hides both. The owner approves the price before we begin.',
+      a: 'Usually, yes. With 22.5% of homes in buildings of five or more units, closet heaters are a big part of the work up here, and we are used to working in tight spaces. Besides the failed part, we look at the venting and the drain pan, since a cramped closet hides both. Once we know what failed, the owner approves the price before we begin.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Not every Mount Washington hot water problem needs a technician. Showers taken one after another drain the tank, and it recovers if you wait. Check for a dial turned down, a closed gas cock, or on electric units a breaker sitting in the middle position. A blown-out pilot can be relit by the instructions printed on the heater, as long as you smell nothing. We should come when water collects around the base, the tap smells like sulfur, or the tank knocks and rumbles. Tenants, tell the landlord. A flat price gets your okay before work.',
+        body: 'Not every Mount Washington hot water problem needs a technician. Showers taken one after another drain the tank, and it recovers if you wait. If the water stays cold, check for a dial turned down, a closed gas cock, or on electric units a breaker sitting in the middle position. A blown-out pilot can be relit by the instructions printed on the heater, as long as you smell nothing. We should come when water collects around the base, the tap smells like sulfur, or the tank knocks and rumbles, since those point to a failing part or a tank near its end. Tenants should pass any of those signs to the landlord. Whoever books us, a flat price gets your okay before work.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mount Washington?',
@@ -38,7 +38,7 @@ export const mountWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mount Washington Residents Call Us for Water Heater Repair',
     whyParagraph:
-      'Mount Washington owners and landlords get a technician who is licensed and drug-tested and who explains the fault without jargon. Most calls are same-day, and you agree to the flat price before we begin.',
+      'Owners and landlords in Mount Washington get a technician who is licensed and drug-tested and who explains what went wrong with the water heater without jargon. Most calls are handled the same day, and you agree to the flat price before we begin any work.',
     sharedFaqs: [
       {
         q: 'What does a Mount Washington water heater repair run?',
@@ -46,7 +46,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Is a Mount Washington water heater worth fixing?',
-        a: 'When one part is at fault and the tank is dry, generally yes. The rating plate gives the install year, useful when the repair is a big one. Water coming through the tank wall means replacement. Both prices are written up and the choice stays with you.',
+        a: 'When one part is at fault and the tank is dry, generally yes. For a big repair, read the rating plate first, since it gives the install year and shows whether the tank is young enough to justify the spend. Water coming through the tank wall is a different story and means replacement. Both prices are written up and the choice stays with you.',
       },
       {
         q: 'Why does my Mount Washington hot water give out early?',

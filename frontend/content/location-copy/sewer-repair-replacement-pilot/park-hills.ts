@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Sewer repair in Park Hills usually comes down to a pipe that has aged alongside the house. Census figures place roughly six in ten homes here before 1960, when clay and cast iron were the common choices, and around one in five in 2000 or later, where plastic is likelier to sag or have a badly seated joint. Close to three in ten homes sit in apartment buildings. You watch the scope video and sign off on a fixed price in writing before we dig.',
+    'Sewer repair in Park Hills usually comes down to a pipe that has aged alongside the house. Census figures place roughly six in ten homes here before 1960, when clay and cast iron were the common choices, and around one in five in 2000 or later, where plastic is likelier to sag or have a badly seated joint. Close to three in ten homes sit in apartment buildings. Whatever the age or material of the line, you watch the scope video and sign off on a fixed price in writing before we dig.',
   emergencyParagraph:
     'Sewage spilling across a basement floor in Park Hills is a health hazard before it is a plumbing job. Children and anyone with a compromised immune system should keep clear, and the house should stop flushing, washing and showering until the pipe is open. On most sewer calls our plumbers cross the river and arrive that same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Park Hills',
-        body: 'In Park Hills, ground movement can crack an older clay pipe or shove a joint out of line, and roots follow any gap that opens and keep widening it. Cast iron under the mid-century houses rusts from within until it flakes and catches debris. Newer plastic shrugs off roots and rust but can sink into a sag that holds water and clogs time after time. Pushed hard enough, a line can cave in. Grease and wipes clog all of them. Each cause has its own fix, so the scope goes in first.',
+        body: 'In Park Hills, ground movement can crack an older clay pipe or shove a joint out of line, and roots follow any gap that opens and keep widening it. Cast iron under the mid-century houses fails another way, rusting from within until it flakes and catches debris. Newer plastic shrugs off roots and rust but can sink into a sag that holds water and clogs time after time, and any of these lines, pushed hard enough, can cave in. Grease and wipes clog all of them, whatever the material. Because each cause has its own fix, the scope goes in first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Park Hills',
@@ -37,7 +37,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Park Hills',
-        body: 'In Park Hills, anything built before 1960 should be scoped every couple of years, as should any home you plan to buy or a lateral that has backed up twice. Booked cleanouts clear grease and debris so the pipe keeps draining, and comparing each recording with the last one shows change at the same joints. Apartment buildings need them more often.',
+        body: 'In Park Hills, anything built before 1960 should be scoped every couple of years, as should any home you plan to buy or a lateral that has backed up twice. Booked cleanouts clear grease and debris so the pipe keeps draining, and comparing each recording with the last one shows change at the same joints. Apartment buildings, with more kitchens and baths feeding one line, need those cleanouts more often.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Sewer Repair',

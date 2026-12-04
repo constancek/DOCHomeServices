@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'On the hilltop streets of Kennedy Heights, a ductless repair usually means a head somebody hung years ago to rescue an attic bedroom or the upper half of a two-family. Census figures date 46.4% of homes to 1939 or earlier, and 12.1% are two-unit buildings, many of them rented. The original heat came through radiators or old ducts sized for a furnace, never for cooling. Owners of rentals schedule us. The diagnosis and the flat cost come first, then the wrenches.',
+    'On the hilltop streets of Kennedy Heights, a ductless repair usually means a head somebody hung years ago to rescue an attic bedroom or the upper half of a two-family. Census figures date 46.4% of homes to 1939 or earlier, and 12.1% are two-unit buildings, many of them rented. The original heat came through radiators or old ducts sized for a furnace, never for cooling. When the unit is a rental, its owner schedules us, and the diagnosis and the flat cost come first, then the wrenches.',
   emergencyParagraph:
-    'In Kennedy Heights, an attic room with no cooling can feel like an oven by mid-afternoon, and Weather Service records show about 21 days a year reaching 90F. Grandparents, infants and anyone sick are the ones at risk up there. Water staining plaster or a scorched smell means that breaker goes off. Most calls get a same-day technician, weekends included.',
+    'In Kennedy Heights, an attic room with no cooling can feel like an oven by mid-afternoon, and Weather Service records show about 21 days a year reaching 90F. Grandparents, infants and anyone sick are the ones at risk up there, so a dead head in that room can’t wait. If water is staining the plaster or you notice a scorched smell, switch that breaker off before anything else. Most calls get a same-day technician, weekends included.',
   commonIntro:
     'Upper floors of older houses and two-families are where most ductless systems in Kennedy Heights do their work. These four calls come up most.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Pick up the remote before the phone. Weak batteries, or a display stuck on the fan icon, account for a surprising share of no-cooling calls, and dry mode is only for muggy days. Your breaker panel and the outdoor disconnect box both need to be on. The head’s hinged face lifts to reveal two mesh screens; wash them under the tap and let them dry completely. A summer storm outage can lock up the controls, so cycle the breaker. Tenants can try all this and still notify the owner. Persistent leaks, frosted lines, codes that return or air that stays warm need us.',
+        body: 'Pick up the remote before the phone. Weak batteries, or a display stuck on the fan icon, account for a surprising share of no-cooling calls, and dry mode is only for muggy days. If the remote looks right, check that your breaker panel and the outdoor disconnect box are both on, and since a summer storm outage can lock up the controls, cycle the breaker. Next, lift the head’s hinged face to reveal two mesh screens, wash them under the tap and let them dry completely. Tenants can try all this and still notify the owner. Persistent leaks, frosted lines, codes that return or air that stays warm need us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Kennedy Heights',
-        body: 'Houses in this neighborhood went up as early as the 1880s, yet the unit on the top floor may be recent, so the equipment gets judged on its own. On the repair list sit a weeping flare nut, a dead blower or outdoor fan motor, a misreading temperature probe, a stalled condensate pump, a matted coil, and boards still available from the maker. A seized compressor, refrigerant escaping through the coil, parts that have vanished from supply, or annual breakdowns is when we add a replacement quote. City permitting through Buildings & Inspections is on us. Both prices land in writing.',
+        body: 'In Kennedy Heights, houses went up as early as the 1880s, yet the unit on the top floor may be recent, so the equipment gets judged on its own. The repair list covers a weeping flare nut, a dead blower or outdoor fan motor, a misreading temperature probe, a stalled condensate pump, a matted coil, and boards the maker still supplies. When we find a seized compressor, refrigerant escaping through the coil, parts that have vanished from supply, or a unit that breaks down every year, we add a replacement quote alongside the repair. City permitting through Buildings & Inspections is on us, and both prices land in writing so you can weigh them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Mini-Split Repair',

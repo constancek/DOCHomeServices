@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'Most homes in Roselawn are from the 1960s and 1970s, per Census figures, and many sit in three- and four-unit buildings. In those, a row of small condensers usually stands behind the building, one per apartment, each tied to ducts the original builder laid out. Houses from before 1940 got central air later, if at all. Close to two-thirds of homes are rented, so the owner makes the call on a new system. We price it before work and say plainly when a repair will do.',
   emergencyParagraph:
-    'Lost cooling in an apartment becomes a health problem for a grandparent, a newborn or a tenant who’s ill. The National Weather Service gives 86F as the July normal high, and top-floor units run warmer. A burning smell or a breaker that won’t hold means leave it off. When we stock the unit, most replacements happen that day, weekends too.',
+    'Lost cooling in an apartment becomes a health problem for a grandparent, a newborn or a tenant who’s ill, especially with the National Weather Service giving 86F as the July normal high and top-floor units running warmer still. If you notice a burning smell or a breaker that won’t hold, leave the system off. When we stock the unit, most replacements happen that day, weekends too.',
   commonIntro:
     'Roselawn has a lot of small apartment buildings and mid-century houses, and these signs show up in both.',
   localFaqs: [

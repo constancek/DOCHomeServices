@@ -14,7 +14,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'Do Williamsburg home boilers need a state inspection?',
-      a: 'No, if it heats a single home or a building of five units or fewer. Ohio’s ORC 4104.04 leaves those out of state inspection, provided steam stays at 15 psi or less and hot water at 160 psi or less. Larger Williamsburg apartment buildings don’t get that pass.',
+      a: 'No, if it heats a single home or a building of five units or fewer. Ohio’s ORC 4104.04 leaves those out of state inspection, provided steam stays at 15 psi or less and hot water at 160 psi or less. Larger apartment buildings in Williamsburg don’t get that pass, so their boilers stay under state inspection.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls in Williamsburg end with a radiator key. Crack the bleed screw on any radiator with a cold top and close it when water appears. A hot water boiler whose needle has slipped below normal after that needs refilling. Next, the thermostat: set to heat, calling for it. Then the boiler switch. If warmth returns, you’ve saved yourself a visit. We should come when the needle falls again within days, the boiler or a valve leaks, it shuts down showing an error, or the burner flame turns yellow. A gas smell means leaving, not touching switches or relighting, and calling the gas company from outside.',
+        body: 'Plenty of no-heat calls in Williamsburg end with a radiator key. Crack the bleed screw on any radiator with a cold top and close it when water appears, and if the needle on a hot water boiler has slipped below normal after that, the system needs refilling. Next, make sure the thermostat is set to heat and calling for it, then check the boiler switch. If warmth returns, you’ve saved yourself a visit. We should come when the needle falls again within days, the boiler or a valve leaks, it shuts down showing an error, or the burner flame turns yellow. A gas smell means leaving without touching switches or relighting anything, and calling the gas company from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Williamsburg?',
@@ -42,7 +42,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will my Williamsburg boiler repair cost?',
-        a: 'That depends on what broke. Clearing a lockout and fitting a new sensor takes little time; a split cast-iron section takes a lot more. The technician tracks down the cause first, then gives you a single flat-rate price, and work begins once you agree. Our guarantee: we make it right, or you don’t pay.',
+        a: 'That depends on what broke. Clearing a lockout and fitting a new sensor takes little time, while a split cast-iron section takes a lot more. The technician tracks down the cause first, then gives you a single flat-rate price, and work begins once you agree, backed by our guarantee that we make it right, or you don’t pay.',
       },
       {
         q: 'Repair or replace: what’s right for a Williamsburg boiler?',

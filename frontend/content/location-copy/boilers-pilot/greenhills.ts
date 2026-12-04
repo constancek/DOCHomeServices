@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Greenhills boiler work has a twist: the original homes from the 1930s federal build were planned without basements, so the boiler may sit in a utility room or a crawl space instead. Census figures put 18.7% of homes at 1939 or earlier and the median at 1955, and the radiator systems we see are mostly in those older houses. We work in tight spaces, find the failed part and give you a flat price before starting.',
   emergencyParagraph:
-    'A Greenhills boiler that fails when nights fall toward January’s normal low of about 23F (NOAA, CVG station) puts babies, older relatives and anyone ill at risk first. Pipes in a cold crawl space can freeze when the heat stays off. We reach most no-heat calls the same day, weekends included.',
+    'A boiler in Greenhills that fails when nights fall toward January’s normal low of about 23F (NOAA, CVG station) puts babies, older relatives and anyone ill at risk first. The house isn’t the only thing that suffers, since pipes in a cold crawl space can freeze when the heat stays off. We reach most no-heat calls the same day, weekends included.',
   commonIntro:
     'Greenhills boiler calls come mostly from the village’s older homes. These are typical:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Some Greenhills no-heat calls need no technician. Set the thermostat to heat, above room temperature, and see that the boiler switch is on. Where a radiator is cool across its top, air is trapped; a radiator key lets it out. Hot water systems then need a look at the gauge, and a top-up if the needle is low. Warm rooms again mean no booking. Book us if pressure slips back down, a valve drips, the boiler kettles or locks out, or the flame shows yellow. Smell gas, and you leave without touching a switch, then call the gas company or 911 from the yard.',
+        body: 'Some no-heat calls in Greenhills need no technician. Set the thermostat to heat, above room temperature, and see that the boiler switch is on. Where a radiator is cool across its top, air is trapped, and a radiator key lets it out. Hot water systems then need a look at the gauge, and a top-up if the needle is low. If the rooms warm up again after that, there is nothing to book. Book us if pressure slips back down, a valve drips, the boiler kettles or locks out, or the flame shows yellow. If you smell gas, leave without touching a switch, then call the gas company or 911 from the yard.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Greenhills?',
@@ -42,7 +42,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Greenhills Homeowners Call Us',
     whyParagraph:
-      'Greenhills homes have no basements, so boilers sit in tighter spots than most. Our technicians are licensed, insured, background-checked and drug-tested, and they give you a flat price to approve before any repair begins.',
+      'Greenhills homes have no basements, so boilers sit in tighter spots than most and take careful work to reach. Our technicians are licensed, insured, background-checked and drug-tested, and they give you a flat price to approve before any repair begins.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Greenhills?',
@@ -54,7 +54,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Why are some radiators in my Greenhills home cold?',
-        a: 'Usually air, which leaves a radiator cool at the top. Bleed it and check the pressure. In two-story units, the upstairs radiators cool first when pressure is low. If a radiator still won’t heat, its valve may be stuck or the circulator may be weak.',
+        a: 'Usually it’s air, which collects at the top and leaves the radiator cool there, so bleed it and then check the pressure. In two-story units, low pressure shows up first as cool radiators upstairs. If a radiator still won’t heat after that, its valve may be stuck or the circulator may be weak.',
       },
     ],
   },

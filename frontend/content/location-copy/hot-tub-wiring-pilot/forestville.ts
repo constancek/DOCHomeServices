@@ -27,7 +27,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Forestville',
-        body: 'The breaker box settles how much a spa adds up to in Forestville. Plenty of houses here went up in the 1980s and 1990s, and their boxes more often carry spare capacity and an open slot, though one already feeding electric heat or a finished basement may not. Electric heat shows up in more than a third of homes. We read the service rating off the label, add every heavy appliance already on it, size the spa breaker from the tub’s nameplate and make sure a slot is free. If it falls short, Electrical Panel Replacement is priced beside the spa wiring, and you hear every option first.',
+        body: 'The breaker box settles how much a spa adds up to in Forestville. Plenty of houses here went up in the 1980s and 1990s, and their boxes more often carry spare capacity and an open slot, though one already feeding electric heat or a finished basement may not, and electric heat shows up in more than a third of homes. Because of that, we never assume, and instead we read the service rating off the label, add every heavy appliance already on it, size the spa breaker from the tub’s nameplate and make sure a slot is free. If the box falls short, Electrical Panel Replacement is priced beside the spa wiring on the same quote, and you hear every option before anything is decided.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Forestville',

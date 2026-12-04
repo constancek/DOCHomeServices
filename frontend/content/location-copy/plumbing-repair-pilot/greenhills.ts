@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'In Greenhills, the lone upstairs bathroom of a two-story unit does the heavy lifting, so its tank, tub spout and lavatory faucet are what we rebuild most. The village was laid out with no basements, and some units tuck their mechanicals into a crawl space, which leaves a leak few places to drain unseen. Census figures set the median home at 1955, and roughly a third of homes are rented. We isolate the worn part, then you or the owner okay one set price before anything is opened.',
   emergencyParagraph:
-    'Because many units here have only that one bath upstairs, an overflowing bowl or a snapped supply tube pours straight into the living room ceiling. Turn the main off and keep elderly family away from slick tile. Once the October 25 first freeze arrives, piping along outside walls can freeze. Most calls are fixed the same day, weekends included.',
+    'Because many units here have only that one bath upstairs, an overflowing bowl or a snapped supply tube pours straight into the living room ceiling, so turn the main off and keep elderly family away from slick tile. Winter brings its own trouble, because once the October 25 first freeze arrives, piping along outside walls can freeze. Most calls are fixed the same day, weekends included.',
   commonIntro:
     'Row townhomes, veterans’ houses and small apartment buildings in Greenhills usually flag trouble in one of these ways.',
   localFaqs: [
@@ -50,11 +50,11 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is covered by plumbing repair in Greenhills?',
-        a: 'Toilets, basins and faucets, tub and shower trim, sluggish drains, pressure complaints and connections for dishwashers or washers. In a townhome or apartment we also sort out whether the fault sits inside your unit or on a line shared with the neighbours, and tell you plainly.',
+        a: 'Toilets, basins and faucets, tub and shower trim, sluggish drains, pressure complaints and connections for dishwashers or washers all fall under it. In a townhome or apartment we also sort out whether the fault sits inside your unit or on a line shared with the neighbors, and tell you plainly which.',
       },
       {
         q: 'How much will a plumbing repair cost in Greenhills?',
-        a: 'That rests on your home and the work, so we inspect before quoting. Then you receive one fixed figure, and work begins only once you accept. Reaching a leak beneath a tiled cement floor naturally costs more than renewing a dripping faucet.',
+        a: 'That rests on your home and the work, since reaching a leak beneath a tiled cement floor naturally costs more than renewing a dripping faucet. So we inspect before quoting, then you receive one fixed figure, and work begins only once you accept it.',
       },
       {
         q: 'Will you repair a toilet as part of plumbing repair in Greenhills?',

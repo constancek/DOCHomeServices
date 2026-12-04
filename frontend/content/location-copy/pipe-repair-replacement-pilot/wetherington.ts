@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Wetherington has almost no old pipe to wear out. Homes here went up around a golf club that opened for play in 1992, and the Census median build year is 1998. That puts copper or plastic supply behind the walls, so the trouble we find is a fitting, a stop valve, a frost-split hose spigot or a joint that slowly gave up. Fewer than one household in twenty rents. We show you the source and write down a flat price before opening any drywall.',
+    'Wetherington has almost no old pipe to wear out. Homes here went up around a golf club that opened for play in 1992, and the Census median build year is 1998. That puts copper or plastic supply behind the walls, so the trouble we find is a fitting, a stop valve, a frost-split hose spigot or a joint that slowly gave up. Fewer than one household in twenty rents, so we’re nearly always talking with the owner, and we show you the source and write down a flat price before opening any drywall.',
   emergencyParagraph:
-    'A burst line floods a 1990s house as quickly as an old one, so close the main shutoff first. Soaked drywall grows mold, hard on asthmatics. Near January’s 23°F average low (NOAA normals), a hose left on an outdoor spigot can split the line in the wall. We get to most burst pipes the same day, weekends included.',
+    'A burst line floods a 1990s house as quickly as an old one, so close the main shutoff first, before the water soaks into drywall, which grows mold that is hard on asthmatics. Garden hoses deserve attention in winter, because near January’s 23°F average low (NOAA normals), a hose left on an outdoor spigot can split the line in the wall. We get to most burst pipes the same day, weekends included.',
   commonIntro:
     'Because the houses are young, damage in Wetherington tends to show up quietly, in places like these.',
   localFaqs: [

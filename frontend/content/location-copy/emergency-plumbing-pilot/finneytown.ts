@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'In Finneytown, emergencies tend to match the housing, which is mostly mid-century family homes: a water heater dying on a crowded Saturday, or supply pipe from the Eisenhower years finally splitting. Census figures put the median house at 1959, and nearly nine in ten homes stand detached, mostly owner-occupied, across this corner of Springfield Township. Pipe and drains of that vintage can still be original and crusted inside. We stem the leak or backup straight away, then quote a flat price you approve before repairs.',
   emergencyParagraph:
-    'Raw sewage rising where toddlers crawl, or a burst pipe pouring into a finished family room, compounds by the hour. NOAA normals give metro Cincinnati about 100 freezing nights each year, and supply line against a cold exterior wall can rupture overnight. We reach most homes in this township that same day, weekends and Sundays included.',
+    'Raw sewage rising where toddlers crawl, or a burst pipe pouring into a finished family room, compounds by the hour. Bursts come most often in winter: NOAA normals give metro Cincinnati about 100 freezing nights each year, and supply line against a cold exterior wall can rupture overnight. We reach most homes in this township that same day, weekends and Sundays included.',
   commonIntro:
     'Four emergencies come up again and again in the mid-century houses of Finneytown.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Finneytown',
-        body: 'Head for the main shutoff, generally where the service line enters beside the meter. Valves this old can stick, so lean on steady pressure rather than a hard yank. With a leaking heater, also close the cold inlet valve atop the tank. Leave affected fixtures idle, and shepherd kids and pets away from sewage. A whiff of gas means walking outdoors immediately and dialing the gas utility or 911 from the curb. We can coach you meanwhile by phone.',
+        body: 'Head for the main shutoff, generally where the service line enters beside the meter. Valves this old can stick, so lean on steady pressure rather than a hard yank, and with a leaking heater, also close the cold inlet valve atop the tank. Leave affected fixtures idle so they don’t add more water, and shepherd kids and pets away from any sewage. A whiff of gas changes the plan: walk outdoors immediately and dial the gas utility or 911 from the curb. We can coach you meanwhile by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Call Us for Emergency Plumbing',

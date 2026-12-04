@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Hamilton is one of the few places around here where both your electricity and your gas come from the city, not Duke Energy. Census figures show 35.2% of homes heat with electricity and 61.0% with gas, and 57.7% of the houses went up before 1960. So heat pumps here are split between all-electric homes and dual fuel systems added to older gas houses near German Village and Dayton Lane. Close to half the homes are rented. We find the fault and quote the repair before any work.',
+    'Hamilton is one of the few places around here where both your electricity and your gas come from the city, not Duke Energy. Census figures show 35.2% of homes heat with electricity and 61.0% with gas, and 57.7% of the houses went up before 1960. So heat pumps here are split between all-electric homes and dual fuel systems added to older gas houses near German Village and Dayton Lane. Close to half the homes are rented, which often puts the decision with the owner. Whichever kind of system you have, we find the fault and quote the repair before any work.',
   emergencyParagraph:
     'NOAA’s 1991-2020 normals show CVG averaging January lows of about 23F. Lose heat in a Hamilton house on a night like that and the people who suffer first are infants, grandparents and anyone fighting an illness. Our technicians fix heat pumps, air handlers and dual fuel controls, often that same day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,16 +29,16 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'On a narrow Hamilton lot, start outside. Clear snow and leaves from around the unit. Inside, the thermostat needs to read heat, and you should see light through the filter, or replace it. Find the two breakers in the panel, outside unit and air handler, and make sure neither tripped. A wisp of steam, a skin of frost and the fan going quiet for a few minutes is defrost doing its job. Warmth returning means no visit needed. Ice that stays, an emergency heat light that won’t go dark, a dead outside fan or a system stuck cooling all need us.',
+        body: 'On a narrow Hamilton lot, start outside and clear snow and leaves from around the unit. Inside, the thermostat needs to read heat, and you should see light through the filter, or replace it. Then find the two breakers in the panel, one for the outside unit and one for the air handler, and make sure neither tripped. Some winter behavior looks like a fault but isn’t: a wisp of steam, a skin of frost and the fan going quiet for a few minutes is defrost doing its job. Warmth returning means no visit needed. Ice that stays, an emergency heat light that won’t go dark, a dead outside fan or a system stuck cooling all need us.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Hamilton?',
-        body: 'Judge the equipment, not the address. A Hamilton house from the 1920s can have an outdoor unit put in a few years back. Changing out a fan motor, capacitor or defrost board on a system that’s otherwise healthy is a repair. Leaking refrigerant or a compressor that has died is when we write up both options, fix and replace, for you to compare. Your city utility bill helps here: if the electric charge jumps in a normal winter month, the backup heat strips are likely doing the work. In a historic area, a replacement in the same spot is simpler than a move. Financing is available.',
+        body: 'Judge the equipment, not the address, because a house in Hamilton from the 1920s can have an outdoor unit put in a few years back. Changing out a fan motor, capacitor or defrost board on a system that’s otherwise healthy is a repair, while leaking refrigerant or a compressor that has died is when we write up both options, fix and replace, for you to compare. Your city utility bill helps you spot trouble: if the electric charge jumps in a normal winter month, the backup heat strips are likely doing the work. If replacement wins and you live in a historic area, putting the new unit in the same spot is simpler than a move, and financing is available.',
       },
     ],
     whyTitle: 'Why Hamilton Homeowners and Landlords Call Us',
     whyParagraph:
-      'All-electric homes and older gas houses with dual fuel add-ons make up most Hamilton heat pump work, and we service both. Our technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
+      'All-electric homes and older gas houses with dual fuel add-ons make up most of our heat pump work in Hamilton, and we service both. Our technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Hamilton?',
@@ -50,7 +50,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'Why does my Hamilton heat pump blow cool air in winter?',
-        a: 'A heat pump sends out milder air than a gas furnace does, so the vents can seem cool while everything is working. Air that’s actually cold, with the outside unit frozen or not running, means a part has failed. Look at the thermostat mode and both breakers, then phone us.',
+        a: 'A heat pump sends out milder air than a gas furnace does, so the vents can seem cool while everything is working. Air that’s actually cold, with the outside unit frozen or not running, is a different matter and means a part has failed. Before you phone us, look at the thermostat mode and both breakers, since either one can stop the heat.',
       },
     ],
   },

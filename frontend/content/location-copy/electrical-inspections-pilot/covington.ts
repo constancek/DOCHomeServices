@@ -31,16 +31,16 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A dead bath or kitchen receptacle usually means a GFCI tripped further up the run, sometimes in the garage or out back. Reset it before calling. A breaker that dropped once and holds since is fine, and a switch that controls a lamp outlet isn’t broken. Book an inspection when the house still has fuses, the receptacles take two prongs only, cords are stapled along baseboards, or lights waver on several circuits. The same goes when you’re buying, selling or adding a big appliance to a rowhouse wired generations ago. We inspect, talk you through it and put it on paper.',
+        body: 'A dead bath or kitchen receptacle usually means a GFCI tripped further up the run, sometimes in the garage or out back, so reset it before calling. A few other things look worse than they are: a breaker that dropped once and has held since is fine, and a switch that controls a lamp outlet isn’t broken. An inspection makes sense when the house still has fuses, the receptacles take two prongs only, cords are stapled along baseboards, or lights waver on several circuits. The same goes when you’re buying, selling or adding a big appliance to a rowhouse wired generations ago, and in each case we inspect, talk you through what we found and put it on paper.',
       },
       {
         title: 'Inspection, Repair or Rewire in Covington?',
-        body: 'Findings set the plan, not the year carved over the door. An 1880s rowhouse may have been rewired decades back and need only a worn breaker or a few GFCI receptacles. A panel that is failing or too small for central air means a new one. Where knob-and-tube or cloth cable still feeds most rooms, a full rewire gets priced next to the spot repairs so both are in front of you. Duke Energy Kentucky owns the meter and service drop; we start at the meter base. Permits, we file and get inspected.',
+        body: 'Findings set the plan, not the year carved over the door. An 1880s rowhouse may have been rewired decades back and need only a worn breaker or a few GFCI receptacles, while a panel that is failing or too small for central air means a new one. Where knob-and-tube or cloth cable still feeds most rooms, a full rewire gets priced next to the spot repairs so both are in front of you. Duke Energy Kentucky owns the meter and service drop, so our work starts at the meter base. When permits apply, we file them and get the work inspected.',
       },
     ],
     whyTitle: 'Why Covington Homeowners and Landlords Call Us',
     whyParagraph:
-      'Covington is close to half rented, so landlords book many of our inspections, and tenants should report problems to them in writing. We inspect wiring, not leases. Every electrician is licensed, insured, background-checked and drug-tested.',
+      'Covington is close to half rented, so landlords book many of our inspections, and tenants should report problems to them in writing, since we inspect wiring, not leases. Whoever books, every electrician we send is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Covington?',

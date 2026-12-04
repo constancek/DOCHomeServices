@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Most houses in the city of Milford are older than the furnaces inside them. By Census figures, 69.7% went up before 1980 and nearly one in five before 1940, so a typical visit is a basement unit, a replacement of a replacement, still venting into the original chimney. That flue and the heat exchanger get our slowest look. About half of households rent, often in larger buildings where owners do the booking. Gas runs a little under half the heat. Price first; if nothing’s needed, you hear that.',
+    'Most houses in the city of Milford are older than the furnaces inside them. By Census figures, 69.7% went up before 1980 and nearly one in five before 1940, so a typical visit is a basement unit, a replacement of a replacement, still venting into the original chimney, and that flue and the heat exchanger get our slowest look. About half of households rent, often in larger buildings where owners do the booking, and gas runs a little under half the heat in town. We set the price first, and if nothing’s needed, you hear that.',
   commonIntro:
     'In Milford, fall tune-up requests tend to come from one of these:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Milford',
-        body: 'Old basements set the pace in Milford. First the filter, swapped for a clean one if it’s dusty. The blower wheel is brushed out and the motor listened to. A call for heat at the thermostat shows whether the controls respond. Connections are tightened, and the limit switch, flame sensor and pressure switch each have to prove themselves. Then the burners fire while we judge flame and igniter, and the heat exchanger is searched for cracks. Many older houses here still vent into brick chimneys, so the connector is checked for rust and draft. A full cycle finishes. Parts are priced first, on your yes.',
+        body: 'Old basements set the pace in Milford. We start with the filter, swapping it for a clean one if it’s dusty, then brush out the blower wheel and listen to the motor. A call for heat at the thermostat shows whether the controls respond, and once connections are tightened, the limit switch, flame sensor and pressure switch each have to prove themselves. Then the burners fire while we judge flame and igniter, and the heat exchanger is searched for cracks. Many older houses here still vent into brick chimneys, so the connector is checked for rust and draft before a full cycle finishes. Any parts are priced first and fitted only on your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money if the furnace has no paperwork, if you’ve just moved in, if a dusty burnt smell keeps returning past the first few days of heat, if a rattle or squeal has shown up, or if it’s begun short cycling. Owners of a whole building do better with one fall round than a string of single calls. Save the money if it was serviced last fall and runs right. No heat at all goes to Furnace Repair. A heat exchanger we’ve already found cracked means a tune-up only delays the replacement you’re saving for. Heat pump and boiler homes have their own services.',
+        body: 'Spend the money if the furnace has no paperwork, if you’ve just moved in, if a dusty burnt smell keeps returning past the first few days of heat, if a rattle or squeal has shown up, or if it’s begun short cycling. Owners of a whole building do better with one fall round than a string of single calls. Save the money if it was serviced last fall and runs right. A tune-up also isn’t the answer to every problem: no heat at all goes to Furnace Repair, and a heat exchanger we’ve already found cracked means a tune-up only delays the replacement you’re saving for. Homes heated by a heat pump or boiler have their own services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Milford',
-        body: 'Gas heats more of Milford than any other fuel, so most visits mean checking burners, the igniter and flame sensor, the gas line connection, the heat exchanger and the venting. Electricity covers a big share too, though that count folds in heat pumps and baseboard. On an electric furnace we meter the elements, watch the sequencers bring them on in turn, look over the wiring, and make sure enough air crosses the cabinet.',
+        body: 'Gas heats more of Milford than any other fuel, so most visits mean checking burners, the igniter and flame sensor, the gas line connection, the heat exchanger and the venting. Electricity covers a big share too, though that count folds in heat pumps and baseboard along with electric furnaces. When the furnace is electric, the checklist changes: we meter the elements, watch the sequencers bring them on in turn, look over the wiring, and make sure enough air crosses the cabinet.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Book Furnace Maintenance With Us',
     whyParagraph:
-      'Old basements, brick flues and apartment buildings are most of our furnace work in Milford. We’re a family business, here since 1993. Background checks and drug tests cover every employee, technicians carry licenses and insurance, and the price is flat.',
+      'Old basements, brick flues and apartment buildings are most of our furnace work in Milford, and we’ve done it as a family business since 1993. Background checks and drug tests cover every employee, technicians carry licenses and insurance, and the price is flat.',
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in Milford?',
-        a: 'You get one flat number before we start, and nothing happens until you accept it. What changes that number is fuel and access: a furnace at the bottom of a steep basement stair takes longer than one in a hall closet. Repairs we spot are priced on their own. No overtime charges.',
+        a: 'You get one flat number before we start, and nothing happens until you accept it. What changes that number is fuel and access, since a furnace at the bottom of a steep basement stair takes longer than one in a hall closet. Repairs we spot are priced on their own, and there are no overtime charges.',
       },
       {
         q: 'When should I schedule furnace maintenance in Milford?',

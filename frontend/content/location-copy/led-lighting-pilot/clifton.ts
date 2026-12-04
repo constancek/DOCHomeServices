@@ -12,7 +12,7 @@ export const clifton: LocationServiceCopy = {
     },
     {
       q: 'Who arranges new LED lighting in a rented apartment in Clifton?',
-      a: 'Your owner or building manager does. Tenants may change bulbs, though new fittings, dimmers or under-cabinet strips need landlord approval and landlord booking. Ohio’s ORC 5321.04 (A)(4) obliges owners to keep electrical fixtures they supply in good and safe working order. Our job is lights; your lease is a separate matter.',
+      a: 'Your owner or building manager does. Tenants may change bulbs, but new fittings, dimmers or under-cabinet strips need landlord approval and landlord booking, because Ohio’s ORC 5321.04 (A)(4) obliges owners to keep the electrical fixtures they supply in good and safe working order. Our job is lights; your lease is a separate matter.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Clifton',
-        body: 'Pre-war houses in Clifton were wired when families owned a handful of dim lamps, so calls usually start with a parlor that feels patchy or sockets that keep killing bulbs. LED produces light straight from current moving through a semiconductor chip rather than by heating a filament until it glows, which means little energy wasted as heat and far longer gaps between changes. Start with a quick test, trying another bulb and checking its switch and breaker. Our visit then reviews each room, picks fittings and spots, plans connections, installs, tests brightness and checks it all against code.',
+        body: 'Pre-war houses in Clifton were wired when families owned a handful of dim lamps, so calls usually start with a parlor that feels patchy or sockets that keep killing bulbs. Start with a quick test, trying another bulb and checking its switch and breaker. When the trouble is the room rather than the bulb, LED is the usual answer, because it produces light straight from current moving through a semiconductor chip rather than by heating a filament until it glows, which means little energy wasted as heat and far longer gaps between changes. Our visit then reviews each room, picks fittings and spots, plans connections, installs, tests brightness and checks it all against code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Clifton',
-        body: 'In houses of this age, wiring shapes a job more than fixtures do. Old dimmers were built for heavy filament loads, so LEDs on them buzz or stutter; an LED-rated dimmer fixes it quickly, and there’s nothing mysterious about it. Dated switches and fittings often need bringing to current code, a room with no spare capacity may need an added circuit, and under-cabinet strips or recessed housings both mean running fresh cable through plaster. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses, and you agree wiring costs beforehand.',
+        body: 'In houses of this age, wiring shapes a job more than fixtures do. Old dimmers were built for heavy filament loads, so LEDs on them buzz or stutter; an LED-rated dimmer fixes it quickly, and there’s nothing mysterious about it. Dated switches and fittings often need bringing to current code, a room with no spare capacity may need an added circuit, and under-cabinet strips or recessed housings both mean running fresh cable through plaster. Since that wiring is where the cost sits, you agree wiring costs beforehand, and Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses.',
       },
       {
         title: 'LED Color Temperature by Room in Clifton',
-        body: 'Across Clifton, old houses look best under warm light near 2700K in parlors, dining rooms and bedrooms, where it flatters plaster and oak trim. A kitchen or bathroom can run slightly crisper at 3000K, and a high-CRI lamp above a kitchen counter keeps food appetising. Dimmers earn their keep in tall rooms that feel bright by day yet harsh late at night.',
+        body: 'Across Clifton, old houses look best under warm light near 2700K in parlors, dining rooms and bedrooms, where it flatters plaster and oak trim. A kitchen or bathroom can run slightly crisper at 3000K, and a high-CRI lamp above a kitchen counter keeps food appetizing. Tall rooms bring one more need, since they feel bright by day yet harsh late at night, and dimmers earn their keep there by bringing the light down to suit the hour.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'What color temperature works best in the rooms of an older home in Clifton?',
-        a: 'Warm light around 2700K suits parlors and bedrooms and looks right in period glass. Kitchens and bathrooms take 3000K, with a high-CRI lamp over kitchen counters so food never turns grey. Cooler tones belong at a basement workbench, never in a front parlor.',
+        a: 'Warm light around 2700K suits parlors and bedrooms and looks right in period glass. Kitchens and bathrooms take 3000K, with a high-CRI lamp over kitchen counters so food never turns gray. Cooler tones belong at a basement workbench, never in a front parlor.',
       },
     ],
   },

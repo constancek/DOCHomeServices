@@ -31,7 +31,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Newport',
-        body: 'Plenty of wobbly fans in Newport need only a screwdriver. Tighten each blade’s screws, then the ones on the mounting plate, and if it still sways, clip on the weights from the little bag that came with the fan. A remote that ignores you usually wants a new battery. Pull chains get left at off, wall switches get bumped, and the direction slider on the housing needs moving twice a year. We take a box never rated for a fan, new wire or a switch, a high parlor ceiling, and a motor that hums, runs hot or dims the lights. Our crews also handle Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Plenty of wobbly fans in Newport need only a screwdriver. Tighten each blade’s screws, then the ones on the mounting plate, and if it still sways, clip on the weights from the little bag that came with the fan. Other quirks are just as simple: a remote that ignores you usually wants a new battery, pull chains get left at off, wall switches get bumped, and the direction slider on the housing needs moving twice a year. The jobs that call for us are a box never rated for a fan, new wire or a switch, a high parlor ceiling, and a motor that hums, runs hot or dims the lights. The same crews also handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Newport',
@@ -40,7 +40,7 @@ export const newport: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Newport Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians look into the box and its wiring before anything goes up. They’ll tell you when rebalancing settles it, and new fans get anchored, wired and balanced to code at a price set ahead of time.',
+      'Our licensed electricians look into the box and its wiring before anything goes up, and on a fan that already wobbles they’ll tell you when rebalancing settles it. New fans get anchored, wired and balanced to code at a price set ahead of time.',
     sharedFaqs: [
       {
         q: 'How do you figure the price of a ceiling fan in Newport?',

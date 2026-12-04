@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'Covedale is mostly owner-occupied brick and frame houses from the decades after the war. Census figures put the typical home in the Green Township part at 1959, a third of them from the 1950s, while the streets inside city limits run older. Those houses were wired for a radio, a toaster and a lamp per room. Basement rec rooms and garages added later often skipped GFCIs. We test every device, circuit and panel involved, tell you if a reset was enough, and price it before work.',
+    'Covedale is mostly owner-occupied brick and frame houses from the decades after the war. Census figures put the typical home in the Green Township part at 1959, a third of them from the 1950s, while the streets inside city limits run older. Those houses were wired for a radio, a toaster and a lamp per room, and the basement rec rooms and garages added later often skipped GFCIs. We test every device, circuit and panel involved, tell you if a reset was enough, and price any real work before it starts.',
   emergencyParagraph:
-    'Phone us that day about a cover you can feel heat through, a receptacle that has yellowed or puffed smoke, a plug welded in place, a jolt at a toggle, or a tripped breaker that snaps right back. With dry hands and safe footing, kill that circuit. Smoke or fire means everyone out and 911. Weekends get same-day visits too.',
+    'Phone us that day about a cover you can feel heat through, a receptacle that has yellowed or puffed smoke, a plug welded in place, a jolt at a toggle, or a tripped breaker that snaps right back. While you wait, kill that circuit at the panel, provided your hands are dry and your footing safe. If there is smoke or fire, everyone gets out and calls 911. Weekends get same-day visits too.',
   commonIntro:
     'Across the postwar streets of Covedale, on both sides of the city line, these four lead the list:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Covedale',
-        body: 'A GFCI has one job. Electricity sent down the hot conductor should all find its way home along the neutral, and when some fails to arrive, it has wandered off, possibly through someone standing barefoot on concrete. The device then shuts down within a fraction of a heartbeat. It never senses water directly; water is just the usual reason for the leak. Code wants GFCIs in kitchens, bathrooms, garages, basements and outdoors. In Covedale, the gaps are usually the original kitchen, the basement and the attached garage. USB outlets make charging easier at a desk, a nightstand or the kitchen counter.',
+        body: 'A GFCI has one job. Electricity sent down the hot conductor should all find its way home along the neutral, and when some fails to arrive, it has wandered off, possibly through someone standing barefoot on concrete. The device then shuts down within a fraction of a heartbeat. It never senses water directly; water is just the usual reason for the leak. Code wants GFCIs in kitchens, bathrooms, garages, basements and outdoors. In Covedale, the gaps are usually the original kitchen, the basement and the attached garage. If we’re already swapping outlets, USB outlets can go in too, making charging easier at a desk, a nightstand or the kitchen counter.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Covedale',
-        body: 'A little poking around can save a visit. Around Covedale, builders often hung garage, bath and porch receptacles off one GFCI, so track that down and push its reset. Next, head downstairs to the breaker box and spot any handle resting off or halfway. Bedroom lamps were often wired to a wall switch, so flick it. Working again means no visit. A USB outlet or smart switch is a convenience, not a repair. Warmth, buzzing, scorch marks or sparks, or a breaker that trips the moment it’s reset, mean call an electrician.',
+        body: 'A little poking around can save a visit. Around Covedale, builders often hung garage, bath and porch receptacles off one GFCI, so track that down and push its reset. Next, head downstairs to the breaker box and spot any handle resting off or halfway, and since bedroom lamps were often wired to a wall switch, flick that too. If the outlet works again, no visit is needed. A USB outlet or smart switch is a convenience, not a repair, so it can wait. Warmth, buzzing, scorch marks or sparks, or a breaker that trips the moment it’s reset, are the signs to call an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Covedale',
-        body: 'Postwar panels in Covedale were sized for postwar living. Before any added receptacle, both the breaker box and its branch runs are tested. No slot for another circuit, or tired wire unfit for more load, gets explained, and Electrical Panel Replacement or Home Rewiring appears as its own quote line. You decide. Everything goes in to code, permits included where they apply.',
+        body: 'Postwar panels in Covedale were sized for postwar living, so both the breaker box and its branch runs are tested before any receptacle is added. If there’s no slot for another circuit, or the wire is too tired for more load, we explain what we found, and Electrical Panel Replacement or Home Rewiring appears as its own quote line for you to decide on. Everything goes in to code, permits included where they apply.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Switches and Outlets',
@@ -46,7 +46,7 @@ export const covedale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for outlet work in Covedale?',
-        a: 'You’ll pay one fixed sum, worked out once testing ends and agreed before tools come out. How many receptacles or switches, whether they’re GFCI or USB, and what the wiring or panel needs set that sum. Overtime charges don’t exist, and financing covers bigger projects.',
+        a: 'You’ll pay one fixed sum, worked out once testing ends and agreed before tools come out. That sum depends on how many receptacles or switches you need, whether they’re GFCI or USB, and what the wiring or panel needs. There are no overtime charges, and financing covers bigger projects.',
       },
       {
         q: 'Why does a GFCI outlet trip when nothing seems wet?',
@@ -54,7 +54,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'Is replacing an old outlet a weekend project in Covedale?',
-        a: 'We’d say no. Postwar wiring hides shared neutrals, absent grounds and shallow metal boxes, and code changes from one room to the next. A licensed electrician sorts out all of that and tests the outlet before leaving.',
+        a: 'We’d say no, because what sits behind an old outlet is rarely simple. Postwar wiring hides shared neutrals, absent grounds and shallow metal boxes, and code changes from one room to the next. A licensed electrician sorts out all of that and tests the outlet before leaving, so the new one is safe as well as working.',
       },
     ],
   },

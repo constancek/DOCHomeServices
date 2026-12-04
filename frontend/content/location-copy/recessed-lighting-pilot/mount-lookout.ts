@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'A gut renovation is when a lot of recessed work in Mount Lookout gets done, with the old plaster already in a dumpster and the joists bare. Census figures date the median house to 1938, half were standing by 1939, and nearly four in five are detached, most lived in by their owners. That combination brings lath ceilings, tired cable and second floors tucked tight beneath the attic. Open framing makes the job easier. Either way, each can is marked and priced before anything gets cut.',
+    'A gut renovation is when a lot of recessed work in Mount Lookout gets done, with the old plaster already in a dumpster and the joists bare. Census figures date the median house to 1938, half were standing by 1939, and nearly four in five are detached, most lived in by their owners. That combination brings lath ceilings, tired cable and second floors tucked tight beneath the attic. Open framing makes the job easier, but whether the ceiling is bare or finished, each can is marked and priced before anything gets cut.',
   commonIntro:
     'Whole-house remodels near the Square and basements rebuilt after the summer storms bring most of our work here, and these four come first.',
   localFaqs: [
@@ -31,15 +31,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mount Lookout',
-        body: 'With the ceiling coming down regardless, planning costs nothing extra. We go over the room, the cabinet or furniture drawings and the framing, then put each can where it earns its place. In rooms staying intact, the cheap suspects come first, a fresh bulb, the switch, the breaker and an LED-rated dimmer. Spacing handles the rest. Set cans too far apart and stripes of shadow cross the counters and floor, and pack them in and a dining room looks flat and overexposed. We aim at where you cook, sit and walk, and size the can count to match.',
+        body: 'With the ceiling coming down regardless, planning costs nothing extra. We go over the room, the cabinet or furniture drawings and the framing, then put each can where it earns its place. In rooms staying intact, we rule out the cheap suspects first: a fresh bulb, the switch, the breaker and an LED-rated dimmer. In either case spacing handles the rest. Set cans too far apart and stripes of shadow cross the counters and floor, and pack them in and a dining room looks flat and overexposed. We aim at where you cook, sit and walk, and size the can count to match.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Lookout',
-        body: 'Second floors are the pinch point in many of these houses, with attic insulation lying right on the upstairs ceiling. Any housing it touches needs an insulation-contact rating. A fire-rated ceiling, under a room above an attached garage for instance, needs a plan before anyone cuts. Fresh cans usually mean a new circuit, or a panel load check at minimum. We preserve the original cable, select housings, and wire, mount and test every can. Intact plaster demands slow, careful access. Inspection Bureau, Inc. (IBI) reviews and inspects electrical work for the city, and we file that permit.',
+        body: 'Second floors are the pinch point in many of these houses, with attic insulation lying right on the upstairs ceiling, so any housing it touches needs an insulation-contact rating. A fire-rated ceiling, under a room above an attached garage for instance, needs a plan before anyone cuts. Fresh cans usually mean a new circuit, or a panel load check at minimum. Intact plaster demands slow, careful access, so we preserve the original cable, select housings, and then wire, mount and test every can. Inspection Bureau, Inc. (IBI) reviews and inspects electrical work for the city, and we file that permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Lookout',
-        body: 'LED cans suit older houses getting a full refresh. A remodeled kitchen gets even light over each counter, a rebuilt basement turns brighter and roomier, and a bath takes a damp-rated trim. Their lamps keep going for many years and draw far less than the incandescents they replace, which matters over a tall stairwell. A dining room can add accent cans over a built-in hutch.',
+        body: 'LED cans suit older houses getting a full refresh. A remodeled kitchen gets even light over each counter, a rebuilt basement turns brighter and roomier, a bath takes a damp-rated trim, and a dining room can add accent cans over a built-in hutch. Their lamps keep going for many years and draw far less than the incandescents they replace, which matters most over a tall stairwell where every bulb change means a long ladder.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Recessed Lighting',

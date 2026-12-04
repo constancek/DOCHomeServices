@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the largest neighbourhood in Cincinnati, and our light fixture calls here split between owners of walk-ups wanting new stairwell and unit lights and families swapping a fluorescent kitchen box during a remodel. Census counts show 7,128 of the 16,027 homes in buildings of five or more units, and 9,821 households renting. Houses along Harrison and Montana are mostly postwar, with one globe per room and small boxes, though older ones can have plaster and no ground. We open the ceiling and confirm a written price beforehand.',
+    'Westwood is the largest neighborhood in Cincinnati, and our light fixture calls here split between owners of walk-ups wanting new stairwell and unit lights and families swapping a fluorescent kitchen box during a remodel. Census counts show 7,128 of the 16,027 homes in buildings of five or more units, and 9,821 households renting, which explains the steady run of building work. Houses along Harrison and Montana are mostly postwar, with one globe per room and small boxes, though older ones can have plaster and no ground. Either way, we open the ceiling to see what is there and confirm a written price beforehand.',
   commonIntro:
     'Between Werk Road and Queen City Avenue, these are the usual requests.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const westwood: LocationServiceCopy = {
     },
     {
       q: 'I rent in Westwood. Who changes a broken light fixture?',
-      a: 'Your landlord or property manager approves and books that work, but replacing a bulb is up to you. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order. Leases are not our trade, light fixtures are, so report a dead or loose one to the office.',
+      a: 'Your landlord or property manager approves and books that work, though replacing a bulb is up to you. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied electrical fixtures in good and safe working order, so report a dead or loose fixture to the office and let them bring us in. Leases are not our trade, light fixtures are.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Westwood',
-        body: 'Postwar houses here often have small round boxes meant for a single globe, so a heavy pendant or chandelier needs a box rated for its weight before it is hung. Any light with blades must be on a fan-rated box. Plaster ceilings in houses from before 1940 can lack a ground, which gets resolved first. Putting light where a room or landing never had any calls for new cable, sometimes a switch, and a permit. Secure mounting, far more than the fixture you pick, is what keeps a light safe overhead.',
+        body: 'Postwar houses here often have small round boxes meant for a single globe, so a heavy pendant or chandelier needs a box rated for its weight before it is hung, and any light with blades must go on a fan-rated box. Older ceilings raise a different issue, since plaster ceilings in houses from before 1940 can lack a ground, which gets resolved before the new fixture goes up. Putting light where a room or landing never had any calls for new cable, sometimes a switch, and a permit. Through all of it, secure mounting, far more than the fixture you pick, is what keeps a light safe overhead.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Westwood',
-        body: 'LED fixtures run cool, draw little electricity and can last years between bulbs, which matters in a building with dozens of hallway lights. A remodelled kitchen typically pairs recessed light with pendants over an island or peninsula. Dining fixtures should light the table, and a long hall or stair is safer with lights spaced from one end to the other.',
+        body: 'LED fixtures run cool, draw little electricity and can last years between bulbs, which matters in a building with dozens of hallway lights. Beyond the bulbs, each room calls for its own layout. A remodeled kitchen typically pairs recessed light with pendants over an island or peninsula, dining fixtures should light the table, and a long hall or stair is safer with lights spaced from one end to the other.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to replace light fixtures?',
-        a: 'Most installs fit in one visit. A single kitchen light is quick. Every landing and vestibule in a walk-up, or a new ceiling light where none existed, takes more of the day because of the number of connections.',
+        a: 'Most installs fit in one visit, with the number of connections setting how long it runs. A single kitchen light is quick, while every landing and vestibule in a walk-up, or a new ceiling light where none existed, takes more of the day.',
       },
       {
         q: 'Do LED fixtures make sense for apartment buildings?',

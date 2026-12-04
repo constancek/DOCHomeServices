@@ -46,7 +46,7 @@ export const sedamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is our house in Sedamsville still dark when the street has power?',
-        a: 'Restoration crews bring their own equipment back and stop at the meter. A socket box hanging off a cottage wall or a snapped riser won’t be re-energised the way it is, so the house waits until a licensed electrician makes the repair and an inspector signs the paperwork.',
+        a: 'Restoration crews bring their own equipment back and stop at the meter, so anything on the house side stays as the storm left it. A socket box hanging off a cottage wall or a snapped riser won’t be re-energized the way it is, which means the house waits until a licensed electrician makes the repair and an inspector signs the paperwork.',
       },
       {
         q: 'What does the insurer want to see after storm damage in Sedamsville?',

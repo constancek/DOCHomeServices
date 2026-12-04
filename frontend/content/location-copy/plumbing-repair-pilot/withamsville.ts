@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Withamsville is an unincorporated part of Union Township in Clermont County, and its housing came in two waves, one after the war and one late in the century, for a median of 1980. About half the homes are detached houses and two in five units sit in apartment buildings. Just over half of households rent, so this page speaks to owners and landlords, and to tenants working out what to report. We pin down the failure and you approve a flat rate before work starts.',
   emergencyParagraph:
-    'A split washer hose or an overflowing toilet in an apartment upstairs drains straight into the unit below, and each hour adds to the cleanup. Shut the fixture’s valve or the main, and keep older relatives off slippery floors. Following the October 25 first freeze, outside-wall pipes can freeze. Most repairs get done the same day, weekends included.',
+    'A split washer hose or an overflowing toilet in an apartment upstairs drains straight into the unit below, and each hour adds to the cleanup. Shut the fixture’s valve or the main to stop it, and keep older relatives off slippery floors while you mop. Cold brings its own risk, since after the October 25 first freeze, outside-wall pipes can freeze. Whatever the cause, most repairs get done the same day, weekends included.',
   commonIntro:
     'Post-war houses, late-century houses and apartment blocks each send different warnings, and these four lead in Withamsville.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Withamsville',
-        body: 'One weak faucet on its own normally has a clogged aerator, and clearing it restores the flow. When every tap in the house or unit is weak, the supply feeding it is the likelier cause. A clog that comes back soon may sit in the trap or further down the drain. We figure out which, even out uneven pressure and offer preventive visits, because a repair aimed at the cause holds up.',
+        body: 'One weak faucet on its own normally has a clogged aerator, and clearing it restores the flow. When every tap in the house or unit is weak, though, the supply feeding it is the likelier cause, and a clog that comes back soon may sit in the trap or further down the drain rather than at the opening. We figure out which it is, even out uneven pressure and offer preventive visits, because a repair aimed at the cause is the one that holds up.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Plumbing Repair',

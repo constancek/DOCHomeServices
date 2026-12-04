@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'Heat pumps are the exception in Madeira, not the rule. Census figures show 88.1% of homes heat with gas and only 8.2% with electricity, so most heat pumps we see here were added beside a gas furnace as a dual fuel system, often when the old air conditioner wore out. The houses are mostly owner-occupied, and the 1950s were the city’s biggest building decade. When the heat pump fails, the furnace usually keeps the house warm, which buys you time. We diagnose it and quote the repair before any work.',
+    'Heat pumps are the exception in Madeira, not the rule. Census figures show 88.1% of homes heat with gas and only 8.2% with electricity, so most heat pumps we see here were added beside a gas furnace as a dual fuel system, often when the old air conditioner wore out. Most of those houses are owner-occupied, in a city whose biggest building decade was the 1950s. When the heat pump fails, the furnace usually keeps the house warm, which buys you time while we diagnose it and quote the repair before any work.',
   emergencyParagraph:
-    'January lows at CVG average about 23F, per NOAA normals. A Madeira dual fuel home whose heat pump quits still has the furnace, but an all-electric house has nothing behind it, and that’s where babies, older relatives and anyone ill are at risk. We repair both setups, usually the same day, weekends too.',
+    'January lows at CVG average about 23F, per NOAA normals. A dual fuel home in Madeira whose heat pump quits still has the furnace to fall back on, but an all-electric house has nothing behind it, and that’s where babies, older relatives and anyone ill are at risk. We repair both setups, usually the same day, weekends too.',
   commonIntro:
     'Madeira heat pump calls are mostly dual fuel systems in owner-occupied houses. These are the four we see most:',
   localFaqs: [
     {
       q: 'My Madeira heat pump stopped but the furnace still heats. Is that urgent?',
-      a: 'Usually not. In a dual fuel system the gas furnace can carry the house while the heat pump waits for a repair, so a weekday visit is fine if that suits you. It becomes urgent if the furnace is also struggling or the house won’t hold temperature. Check that the outdoor unit’s breaker hasn’t tripped first.',
+      a: 'Usually not. In a dual fuel system the gas furnace can carry the house while the heat pump waits for a repair, so a weekday visit is fine if that suits you. Before booking, check that the outdoor unit’s breaker hasn’t tripped. It becomes urgent if the furnace is also struggling or the house won’t hold temperature.',
     },
     {
       q: 'Do I need a permit to replace a heat pump in Madeira?',
-      a: 'Yes. Madeira runs its own building department, and its combined building and zoning permit covers heating and air replacements, including outdoor equipment. Hamilton County doesn’t issue it. We file the application with the city as part of the replacement. A repair to the existing heat pump is quoted and done on the visit.',
+      a: 'Yes. Madeira runs its own building department, so the permit comes from the city rather than Hamilton County, and its combined building and zoning permit covers heating and air replacements, including outdoor equipment. We file the application with the city as part of the replacement. A repair to the existing heat pump is simpler: it’s quoted and done on the visit.',
     },
     {
       q: 'Why is my Madeira heat pump sending up steam outside?',
@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some problems need only a minute of your time. If the thermostat got switched to cool or off, set it back to heat. Swap a dusty filter for a new one. Each half of the system has its own breaker, outdoor unit and air handler, so look for one that has tripped. Clear leaves or snow off the outdoor unit. Frost that melts off with a puff of steam, and a fan that rests while it does, is normal defrost. If that sorts it, no visit is needed. We should come for ice that won’t melt, loud grinding, or a furnace doing all the heating. We test after every repair.',
+        body: 'Some problems need only a minute of your time. If the thermostat got switched to cool or off, set it back to heat, and swap a dusty filter for a new one. The outdoor unit and the air handler each have their own breaker, so look for one that has tripped, then clear leaves or snow off the outdoor unit. Frost that melts off with a puff of steam, and a fan that rests while it does, is normal defrost. If that sorts it, no visit is needed. We should come for ice that won’t melt, loud grinding, or a furnace doing all the heating, and we test after every repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Madeira?',
@@ -42,7 +42,7 @@ export const madeira: LocationServiceCopy = {
     ],
     whyTitle: 'Why Madeira Homeowners Call Us',
     whyParagraph:
-      'Most Madeira heat pumps work beside a gas furnace, and we know how the two are meant to hand off. Our technicians are licensed, insured and drug-tested, you approve a flat price first, and we’ve been family owned since 1993.',
+      'Most heat pumps in Madeira work beside a gas furnace, and we know how the two are meant to hand off. Our technicians are licensed, insured and drug-tested, you approve a flat price first, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a heat pump in Madeira?',

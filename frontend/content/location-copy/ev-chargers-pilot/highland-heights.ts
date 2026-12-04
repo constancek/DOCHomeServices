@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Northern Kentucky University arrived in Highland Heights in 1971, and by Census counts nearly half of housing units sit in complexes of five or more, with better than a third of households renting. The bulk of homes went up between the 1960s and the 1990s, so a panel frequently has spare room or can pair with load management. Two homes in three heat electrically, a heavy January load. We do the panel and load math first, give a straight word on Level 1, and set a price before any wire.',
+    'Northern Kentucky University arrived in Highland Heights in 1971, and by Census counts nearly half of housing units sit in complexes of five or more, with better than a third of households renting. The bulk of homes went up between the 1960s and the 1990s, so a panel frequently has spare room or can pair with load management. That room matters, because two homes in three heat electrically, which already puts a heavy January load on the panel before any charger is added. We do the panel and load math first, give a straight word on Level 1, and set a price before any wire.',
   commonIntro:
     'Between the apartments near the university and the owner-occupied houses from the 1980s and 1990s, charger questions in Highland Heights tend to fall into these four.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Highland Heights',
-        body: 'Swapping the trickle cord for Level 2 changes how charging fits the week in Highland Heights. Overnight, the battery climbs back much higher than an ordinary outlet could manage, and the car spends fewer hours tethered. You plug in after work, unplug at breakfast, and stop planning errands around public stations. Running the car on your own meter is usually cheaper than paying a public charger, and some utilities price late-evening power lower, so phone yours. With breaker, conductors and grounding matched to the unit by a licensed electrician, an all-electric panel takes the new load without heating up. When you sell, a charger counts in your favor.',
+        body: 'Swapping the trickle cord for Level 2 changes how charging fits the week in Highland Heights. Overnight, the battery climbs back much higher than an ordinary outlet could manage, and the car spends fewer hours tethered. You plug in after work, unplug at breakfast, and stop planning errands around public stations. Running the car on your own meter is usually cheaper than paying a public charger, and some utilities price late-evening power lower, so phone yours. With breaker, conductors and grounding matched to the unit by a licensed electrician, an all-electric panel takes the new load without heating up, and that installed charger counts in your favor when you eventually sell.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Highland Heights',
@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Highland Heights',
-        body: 'In Highland Heights, whether a charger fits comes down to the load calculation rather than the decade a place was built. A panel with room takes a dedicated circuit. A panel that’s short gets two quotes side by side, load management and a panel or service upgrade, and you choose. Duke Energy Kentucky serves the city if a service upgrade is needed. We pull the permit and arrange the inspection.',
+        body: 'In Highland Heights, whether a charger fits comes down to the load calculation rather than the decade a place was built. A panel with room takes a dedicated circuit, while a panel that’s short gets two quotes side by side, load management and a panel or service upgrade, and you choose between them. If a service upgrade is needed, Duke Energy Kentucky is the utility that serves the city. Either way, we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Residents in Highland Heights Choose Us for EV Charger Installation',

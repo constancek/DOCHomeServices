@@ -8,7 +8,7 @@ export const madeira: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a 1950s house in Madeira have enough panel for a Level 2 charger?',
-      a: 'Plenty of them do, because a gas furnace doesn’t eat much panel capacity. Others have every slot filled by decades of additions. The load calculation settles it. Where there’s too little room, a controller that slows the charger when the house is busy often costs less than a new service, and we quote both.',
+      a: 'Plenty of them do, because a gas furnace doesn’t eat much panel capacity, while others have every slot filled by decades of additions. The load calculation settles which kind you have. Where there’s too little room, a controller that slows the charger when the house is busy often costs less than a new service, and we quote both.',
     },
     {
       q: 'Can I mount a charger outside my house in Madeira?',
@@ -31,11 +31,11 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Madeira',
-        body: 'Light drivers in Madeira may get by without us. When the car mostly does short local runs and parks beside a sound outlet overnight, the 120-volt cord it shipped with refills slowly, but slowly can be plenty. Commuting daily or adding a second EV generally justifies a 240-volt Level 2 line that serves only the charger. Before calling, find out whether the cord’s receptacle also feeds a fridge or freezer, never piggyback the cord on an extension cord, and swap out any outlet that’s loose, worn or warm. Street parking usually makes a home charger impractical.',
+        body: 'Light drivers in Madeira may get by without us. When the car mostly does short local runs and parks beside a sound outlet overnight, the 120-volt cord it shipped with refills slowly, but slowly can be plenty. Commuting daily or adding a second EV generally justifies a 240-volt Level 2 line that serves only the charger. If you stick with the cord, find out whether its receptacle also feeds a fridge or freezer, never piggyback the cord on an extension cord, and swap out any outlet that’s loose, worn or warm. Where the car sleeps matters too, since street parking usually makes a home charger impractical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Madeira',
-        body: 'Madeira’s mid-century panels get judged on the load calculation, not their age. Where it adds up, the charger gets its own circuit, typically on a 40 to 60 amp breaker depending on the unit. When space is tight, a load-management price sits beside an upgrade price, and you weigh the two. Our crew files the electrical permit with the right office and lines up the final inspection.',
+        body: 'Madeira’s mid-century panels get judged on the load calculation, not their age, so the first step is adding up what the house already draws. Where the numbers work, the charger gets its own circuit, typically on a 40 to 60 amp breaker depending on the unit. When the panel is tight on space, we price load management beside an upgrade so you can weigh the two side by side. Either way, our crew files the electrical permit with the right office and lines up the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'Can a charger install in Madeira be finished in one day?',
-        a: 'Usually, yes. Most installs take several hours. A panel upgrade can stretch the job, and we lay out the full timeline beforehand so the power being off doesn’t catch you by surprise. Outdoor mounts add a little time for weather sealing.',
+        a: 'Usually, yes, since most installs take several hours. Outdoor mounts add a little time for weather sealing, and a panel upgrade can stretch the job further, so we lay out the full timeline beforehand and the power being off doesn’t catch you by surprise.',
       },
       {
         q: 'Can a handy homeowner install a Level 2 charger in Madeira?',

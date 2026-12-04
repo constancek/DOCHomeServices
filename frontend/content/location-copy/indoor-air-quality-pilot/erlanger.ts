@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'A good share of the houses in Erlanger were built from 1950 to 1979, a newer third has gone up since 1990, and Census figures show about three in ten homes are rented. Mid-century basements tend to stay clammy, and their return ducts drag that cellar air and dust up to the bedrooms. Newer builds are snug, so cooking smells and paint fumes hang around. We take readings first, quote a flat figure before installing, and give you a frank word if a clean filter will do.',
+    'A good share of the houses in Erlanger were built from 1950 to 1979, a newer third has gone up since 1990, and Census figures show about three in ten homes are rented. Each era brings its own air problem. Mid-century basements tend to stay clammy, and their return ducts drag that cellar air and dust up to the bedrooms, while newer builds are snug, so cooking smells and paint fumes hang around with nowhere to go. Because the cause differs from house to house, we take readings first, quote a flat figure before installing, and give you a frank word if a clean filter will do.',
   commonIntro:
     'Whatever the age of the house in Erlanger, these four complaints come up most.',
   localFaqs: [
     {
       q: 'Our house in Erlanger is in the historic district. Does that affect air quality equipment?',
-      a: 'No. The Erlanger Proper Subdivision Historic District is a National Register listing, and that alone doesn’t restrict work on a private home. Purifiers, filters, humidifiers and dehumidifiers on the HVAC system sit indoors anyway. We test first and quote a flat price.',
+      a: 'No. The Erlanger Proper Subdivision Historic District is a National Register listing, and that alone doesn’t restrict work on a private home. Even if it did, purifiers, filters, humidifiers and dehumidifiers on the HVAC system sit indoors, out of view of the street. We test the air first and quote a flat price for whatever the readings call for.',
     },
     {
       q: 'Can you handle air quality for an apartment building in Erlanger?',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Erlanger',
-        body: 'Erlanger lies near the airport weather station, and it shares the Ohio Valley pattern of soupy summers and parched, heated winters. A dehumidifier wired into the system dries out the lower level and keeps mildew at bay. A humidifier at the furnace or air handler adds moisture through heating season. A purifier at the furnace grabs dust, germs and dander through the whole house, not just one room.',
+        body: 'Erlanger lies near the airport weather station and shares the Ohio Valley pattern of soupy summers and parched, heated winters, so the air indoors swings between two problems over a year. For the damp months, a dehumidifier wired into the system dries out the lower level and keeps mildew at bay. Through heating season, a humidifier at the furnace or air handler puts the moisture back. And all year, a purifier at the furnace grabs dust, germs and dander through the whole house, not just one room.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'How often should a home air filter be replaced?',
-        a: 'Swap it once it’s grey, whatever the date. Pets, sawdust from a remodel and long stretches of AC or heat fill it faster. Landlords with several units can fold a filter check into each walk-through so none gets missed between tenants.',
+        a: 'Swap it once it’s gray, whatever the date on the package says, because how fast it loads depends on the house. Pets, sawdust from a remodel and long stretches of AC or heat all fill it faster. Landlords with several units can fold a filter check into each walk-through so none gets missed between tenants.',
       },
     ],
   },

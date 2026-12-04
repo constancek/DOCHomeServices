@@ -27,7 +27,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Cherry Grove',
-        body: 'Each plan opens with how the room is used, maybe a family den, theater corner, office or gym, then headroom and footprint get measured. Rec rooms here most often gain recessed housings, which drop neatly into a suspended grid, look tidy and spread brightness without hanging into the room. LED versions hold steady output, pull less electricity than fluorescent tubes or older bulbs and stay cool below grade. With positions mapped around the furniture, we pull cable, mount fixtures, test brightness and check the work against code.',
+        body: 'Each plan opens with how the room is used, maybe a family den, theater corner, office or gym, and then we measure headroom and footprint. Rec rooms here most often gain recessed housings, which drop neatly into a suspended grid, look tidy and spread brightness without hanging down into the room. LED versions hold steady output, pull less electricity than fluorescent tubes or older bulbs and stay cool below grade. Once positions are mapped around the furniture, we pull cable, mount fixtures, test brightness and check the work against code.',
       },
       {
         title: 'Basement Lighting Layouts in Cherry Grove',
@@ -48,11 +48,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to put in basement lighting in Cherry Grove?',
-        a: 'Most installs are done within a day. Fixture totals and layout fine-tune it. Bare joists go quickest, suspended tiles nearly as fast, and drywall overhead takes longest because cable must run above it or through cut openings.',
+        a: 'Most installs are done within a day, with the fixture total and layout deciding where in that day we finish. Bare joists go quickest, suspended tiles nearly as fast, and drywall overhead takes longest because cable must run above it or through cut openings.',
       },
       {
         q: 'Does better basement lighting add value to a home in Cherry Grove?',
-        a: 'An appraiser rarely moves much for lighting alone. Buyers touring a bright rec room, though, see family space instead of storage. If the lower level remains unfinished, put money toward light your household will enjoy.',
+        a: 'An appraiser rarely moves much for lighting alone. Buyers touring a bright rec room, though, see family space instead of storage, and that first impression is where the lighting earns its keep. If the lower level remains unfinished, put the money toward light your household will enjoy now rather than counting on resale.',
       },
     ],
   },

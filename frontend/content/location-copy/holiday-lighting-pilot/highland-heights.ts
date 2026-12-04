@@ -31,11 +31,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Highland Heights',
-        body: 'Our crew carries the ladders and walks the roof so that nobody in your home has to do it in the cold. You get a site visit to talk through the look, then a design for your house, then the install once you are happy with the plan and its price. Most homes go up in a single day. Each hanger is set to hold through sleet and hard gusts. Ice on shingles is the line where ladder work ends for the year, so reserve a date ahead of time. November dates disappear quickly.',
+        body: 'Our crew carries the ladders and walks the roof so that nobody in your home has to do it in the cold. It starts with a site visit to talk through the look, then a design for your house, then the install once you are happy with the plan and its price. Most homes go up in a single day, with each hanger set to hold through sleet and hard gusts. Ice on shingles is where ladder work ends for the year, and November dates disappear quickly, so reserve a date ahead of time.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Highland Heights',
-        body: 'Here in Highland Heights, a roof edge plus a yard full of shrubs can overload one outlet, so we split the draw over separate circuits and keep each outdoor run on a GFCI. Every plug and splice is weather-rated for a January low near 23°F. When a strand gives out partway through the season, we return to fix it. Removal is scheduled during your booking call.',
+        body: 'Here in Highland Heights, a roof edge plus a yard full of shrubs can overload one outlet, so we split the draw over separate circuits and keep each outdoor run on a GFCI. Every plug and splice is weather-rated for a January low near 23°F. When a strand gives out partway through the season, we return to fix it, and the removal date gets set on the same call where you book the install.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Highland Heights Choose Us for Holiday Lighting',

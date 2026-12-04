@@ -31,11 +31,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Hyde Park',
-        body: 'Our crew handles the climbing, which on a steep prewar roof is the dangerous bit. The visit comes first, where we study the pitch, the porch roof and where a ladder can stand, and sketch a layout. You sign off on that design and its price. Hanging it fills a single day at most homes. Clips grip hard enough to ride out December wind and snow. Ice ends roof work for the year and our November openings disappear fast, so get on the schedule early, ideally before October 25, the usual first freeze according to the National Weather Service.',
+        body: 'Our crew handles the climbing, which on a steep prewar roof is the dangerous bit. The visit comes first, where we study the pitch, the porch roof and where a ladder can stand, and sketch a layout. You sign off on that design and its price, and hanging it then fills a single day at most homes, with clips that grip hard enough to ride out December wind and snow. Timing is the catch. Ice ends roof work for the year and our November openings disappear fast, so get on the schedule early, ideally before October 25, the usual first freeze according to the National Weather Service.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Hyde Park',
-        body: 'Prewar wiring rarely anticipated outdoor displays, so we divide the lights among several circuits and nothing kicks a breaker. GFCI guards each exterior run, and plugs and splices are rated for wet, frozen weather. Should a stretch go black, push the reset button on the GFCI and glance at the panel. We return for mid-season repairs, and your takedown date gets fixed at booking.',
+        body: 'Prewar wiring rarely anticipated outdoor displays, so we divide the lights among several circuits and nothing kicks a breaker. GFCI guards each exterior run, and plugs and splices are rated for wet, frozen weather. Should a stretch go black, push the reset button on the GFCI and glance at the panel; if that doesn’t bring it back, we return for mid-season repairs. Your takedown date gets fixed at booking, so the lights come down on schedule too.',
       },
     ],
     whyTitle: 'Why Homeowners in Hyde Park Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'What do I gain by hiring holiday light installers in Hyde Park?',
-        a: 'Nobody you love is perched on a ladder in December. Circuit loads and GFCI coverage get worked out alongside the design. And once January arrives, the display vanishes from the roof without a reminder. On a tall prewar facade, that ladder time is precisely what you want off your hands.',
+        a: 'Nobody you love is perched on a ladder in December, and on a tall prewar facade that ladder time is precisely what you want off your hands. Circuit loads and GFCI coverage get worked out alongside the design, so the display is planned around what the house can carry. Once January arrives, it comes off the roof without a reminder.',
       },
     ],
   },

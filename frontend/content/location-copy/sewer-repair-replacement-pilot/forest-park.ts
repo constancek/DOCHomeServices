@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park was built to a plan, starting with the first homes in 1956, and its laterals went in street by street. Census figures put the median home at 1969, so most of that pipe has spent half a century settling, rooting and wearing at the seams. About two in three homes are detached, yet nearly half of households rent, so landlords and tenants use this page too, and tenants report to management. You see the video and sign off on a fixed written quote before any excavation.',
+    'Forest Park was built to a plan, starting with the first homes in 1956, and its laterals went in street by street. Census figures put the median home at 1969, so most of that pipe has spent half a century settling, rooting and wearing at the seams. About two in three homes are detached, yet nearly half of households rent, so landlords and tenants use this page too, with tenants reporting problems to management. Since a repair on pipe this old can mean digging, you see the video and sign off on a fixed written quote before any excavation.',
   emergencyParagraph:
-    'When raw waste reaches a basement or a lower-level apartment in Forest Park, close that area off. Little ones and anyone whose body is already fighting illness are the most vulnerable to what it carries. Stop running water until the pipe clears. Expect a plumber the same day in most cases, weekend or not.',
+    'When raw waste reaches a basement or a lower-level apartment in Forest Park, close that area off, because little ones and anyone whose body is already fighting illness are the most vulnerable to what it carries. Stop running water until the pipe clears, since every drain you use adds to the backup. Expect a plumber the same day in most cases, weekend or not.',
   commonIntro:
     'Under the planned streets and rental buildings of Forest Park, a failing lateral tends to show up in these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Forest Park',
-        body: 'Pipe from the sixties and seventies gives us three recurring faults in Forest Park. Roots creep into aging seams and thicken until the wall splits. Decades of soil settling lower parts of the run into dips where wastewater sits and solids pile up, so the same blockage returns however often it is cabled. Where cast iron was used, rust scale roughens and narrows the bore. Larger rental buildings push grease and wipes from many households through one shared pipe. Since each fault needs its own remedy, the camera runs before any decision is made.',
+        body: 'Pipe from the sixties and seventies gives us three recurring faults in Forest Park. Roots creep into aging seams and thicken until the wall splits. Decades of soil settling lower parts of the run into dips where wastewater sits and solids pile up, so the same blockage returns however often it is cabled. Where cast iron was used, rust scale roughens and narrows the bore. Larger rental buildings make any of the three worse by pushing grease and wipes from many households through one shared pipe. Since each fault needs its own remedy, the camera runs before any decision is made.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Forest Park',
@@ -37,12 +37,12 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Forest Park',
-        body: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and many first-generation laterals under Forest Park are closing in on that mark. Scoping one every couple of years suits a house from the city’s early streets, as does a look before you sign purchase papers or after a backup repeats. For owners of rental buildings, routine cleanouts keep kitchen grease and soap scum from narrowing the shared pipe.',
+        body: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and many first-generation laterals under Forest Park are closing in on that mark. Scoping one every couple of years suits a house from the city’s early streets, as does a look before you sign purchase papers or after a backup repeats. For owners of rental buildings the bigger worry is what goes down the drain, so routine cleanouts keep kitchen grease and soap scum from narrowing the shared pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Sewer Repair',
     whyParagraph:
-      'Our licensed plumbers scope the pipe before quoting and show you exactly where the break sits relative to your property line. Each job is laid out to local code and checked on camera before we leave.',
+      'Our licensed plumbers scope the pipe before quoting, so you see exactly where the break sits relative to your property line before any price is set. Each job is then laid out to local code and checked on camera again before we leave.',
     sharedFaqs: [
       {
         q: 'How can I separate a main lateral problem from one blocked drain in Forest Park?',

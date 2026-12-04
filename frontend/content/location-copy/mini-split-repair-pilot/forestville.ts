@@ -4,7 +4,7 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Forestville is younger than most of Anderson Township, with a median home from 1981 by Census figures, and 28.4% of its housing sits in buildings of five units or more along the Beechmont and Five Mile corridor. In the houses, ductless heads tend to cool a bonus room, a walkout lower level or a sunroom tacked on after the builder left. In the big complexes, the management office books repairs. Either way, we figure out what broke, explain it, and give you the fixed price before work.',
   emergencyParagraph:
-    'Summer afternoons here peak near 86F in a normal July, the National Weather Service says, and a walkout or bonus room goes stale fast without its head. Watch grandparents, infants and asthmatic kids closely. Water seeping through drywall, or a breaker that pops right back, means shut the unit down. Expect a technician that day on most calls, weekends too.',
+    'Summer afternoons here peak near 86F in a normal July, the National Weather Service says, and a walkout or bonus room goes stale fast without its head, which is hardest on grandparents, infants and asthmatic kids, so watch them closely. If water is seeping through drywall, or a breaker pops right back, shut the unit down and leave it off until we arrive. Expect a technician that day on most calls, weekends too.',
   commonIntro:
     'In newer houses and the apartment communities off Beechmont Avenue, these ductless faults come up again and again in Forestville.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Some problems clear up without us. Check the handheld first, with fresh batteries and the setting on cool, heat or dry; fan alone won’t lower the temperature. Next, glance at the breaker panel and at the disconnect box on the exterior wall. Indoors, unclip the head’s cover and wash the filters, then let them air-dry. When storms knock out power, cut the system at its breaker for a short while and bring it back, which clears plenty of stuck codes. Otherwise, book us for dripping, ice on the lines, a code that returns, air that never turns cold or a musty odor from the head.',
+        body: 'Some problems clear up without us. Check the handheld first, with fresh batteries and the setting on cool, heat or dry, since fan alone won’t lower the temperature. Then glance at the breaker panel and at the disconnect box on the exterior wall. If storms knocked out power, cut the system at its breaker for a short while and bring it back, which clears plenty of stuck codes. Airflow is worth a look as well: indoors, unclip the head’s cover and wash the filters, then let them air-dry. If none of that works, book us for dripping, ice on the lines, a code that returns, air that never turns cold or a musty odor from the head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Forestville',
@@ -50,7 +50,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'Why is my ductless system blowing warm air or dripping?',
-        a: 'Begin with the remote setting and a dusty filter, the two everyday culprits behind warm air. Drips usually mean the condensate line has clogged. If the air stays warm after those checks, suspect a refrigerant leak or a failed component. Ice forming on the lines means turn the system off and get us out.',
+        a: 'Warm air usually traces back to the remote setting or a dusty filter, so check those two first, while drips usually mean the condensate line has clogged. If the air stays warm after those checks, suspect a refrigerant leak or a failed component. Ice forming on the lines is the sign to turn the system off and get us out.',
       },
     ],
   },

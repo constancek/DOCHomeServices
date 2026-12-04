@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Miamitown',
-        body: 'Mini-splits in Miamitown can be financed, and credit approval comes back instantly. Early payoff carries no penalty. The owner signs the flat price before the first bracket goes up, so the financed sum is fixed. A landlord cooling several apartments, in one building or spread across a few, can bundle them as one financed job and schedule the units around lease turnovers.',
+        body: 'Mini-splits in Miamitown can be financed, with credit approval coming back instantly and no penalty for paying it off early. Because the owner signs the flat price before the first bracket goes up, the financed sum is fixed from the start. A landlord cooling several apartments, in one building or spread across a few, can bundle them as one financed job and schedule the units around lease turnovers.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const miamitown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a mini-split cost an apartment owner in Miamitown?',
-        a: 'The owner receives one flat price after we see the unit and approves it before any work. It moves with the number of heads, a single- or multi-zone setup, line length, breaker or panel work, and how and where the condenser mounts, brackets included. Financing works for one unit or many.',
+        a: 'The owner receives one flat price after we see the unit and approves it before any work. That price moves with the number of heads, a single- or multi-zone setup, line length, breaker or panel work, and how and where the condenser mounts, brackets included. Financing works whether you are doing one unit or many.',
       },
       {
         q: 'How long will a mini-split install take in Miamitown?',

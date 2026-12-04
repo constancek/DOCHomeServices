@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Along Dixie Highway, Fort Mitchell mixes apartment buildings with older streets of single houses: Census figures show 41.7% of homes rented and a median build year of 1971. In the pre-war houses around Beechwood, a tankless heater needs its own flue, the chimney being the furnace’s, and frequently a bigger gas line. Apartment closets are tight, and the owner signs off on any change. Ranches from the 1960s give an easy wall. Pricing is fixed before the first fitting loosens.',
+    'Along Dixie Highway, Fort Mitchell mixes apartment buildings with older streets of single houses: Census figures show 41.7% of homes rented and a median build year of 1971. In the pre-war houses around Beechwood, a tankless heater needs its own flue, the chimney being the furnace’s, and frequently a bigger gas line. Apartment closets are tight, and the owner signs off on any change. The ranches from the 1960s are the easy case, with a wall that takes the unit and vent without fuss. Pricing is fixed before the first fitting loosens.',
   emergencyParagraph:
-    'Water escaping the heater or a joint: close its cold inlet, then gas or breaker. Gas smell: straight outside, flip nothing, relight nothing, reach the gas company from the curb. CO alarm ringing: everyone out before anything else. Babies, older relatives and the sick are most at risk without hot water. Same day on most calls, weekends included.',
+    'If water is escaping the heater or a joint, close its cold inlet, then shut off the gas or the breaker. If you smell gas, go straight outside, flip nothing, relight nothing and reach the gas company from the curb. A ringing CO alarm means everyone gets out before anything else. Babies, older relatives and the sick are most at risk without hot water, so we reach most calls the same day, weekends included.',
   commonIntro:
     'For owners, landlords and renters in Fort Mitchell, tankless calls tend to start from one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Fort Mitchell',
-        body: 'Since it warms water as it’s drawn, a tankless heater keeps up through showers in a row where a tank falls short, and its wall mounting frees a closet floor or basement corner. Around Fort Mitchell the deciding points are gas pipe and a separate flue in the older houses, or panel room for an electric unit, plus the number of fixtures in use at once. Financing gives an instant credit decision on approval and charges nothing for paying early, and landlords can spread it across units. A healthy tank in a small household, or a tight budget, still favors a tank.',
+        body: 'Since it warms water as it’s drawn, a tankless heater keeps up through showers in a row where a tank falls short, and its wall mounting frees a closet floor or basement corner. Around Fort Mitchell the deciding points are gas pipe and a separate flue in the older houses, or panel room for an electric unit, plus the number of fixtures in use at once. A healthy tank in a small household, or a tight budget, still favors a tank. Where tankless does fit, financing gives an instant credit decision on approval and charges nothing for paying early, and landlords can spread it across units.',
       },
       {
         title: 'Tankless Water Heater Repair in Fort Mitchell, and When You Don’t Need It',
-        body: 'Some checks cost nothing. Open the gas cock fully and make sure the breaker hasn’t tripped. Gas heaters rely on house current for ignition, so a GFCI trip or blackout takes them offline. Clear a clogged inlet screen under the tap. Barely opening a faucet may not move enough water to start it, and a blip of cold between back-to-back showers is normal. Call us for codes that won’t stay away, tepid or swinging heat, a cutoff mid-shower, igniter or flame-sensing faults, scale, or dampness at the valves. We price repair and replacement for that heater and let you pick.',
+        body: 'Some checks cost nothing. Open the gas cock fully and make sure the breaker hasn’t tripped, since gas heaters rely on house current for ignition and a GFCI trip or blackout takes them offline. If the flow seems weak, clear a clogged inlet screen under the tap. Barely opening a faucet may not move enough water to start the heater at all, and a blip of cold between back-to-back showers is normal for this kind of unit. Past those, call us for codes that won’t stay away, tepid or swinging heat, a cutoff mid-shower, igniter or flame-sensing faults, scale, or dampness at the valves. We price repair and replacement for that heater and let you pick.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Fort Mitchell',
@@ -42,11 +42,11 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We handle tankless heaters in Beechwood’s older houses and in the city’s apartment buildings alike. Family owned since 1993, licensed and insured, and you approve every price before work begins.',
+      'We handle tankless heaters in Beechwood’s older houses and in the city’s apartment buildings alike. We’ve been family owned since 1993, we’re licensed and insured, and you approve every price before work begins.',
     sharedFaqs: [
       {
         q: 'What does tankless work cost in Fort Mitchell?',
-        a: 'A flat rate, quoted ahead of the work. Fuel, any upgrade to gas pipe, flue or panel, and the mounting location set it. A tight apartment closet and a roomy old basement price differently. Repairs go by the fault found, with no overtime.',
+        a: 'A flat rate, quoted ahead of the work. It is set by the fuel, any upgrade to gas pipe, flue or panel, and the mounting location, which is why a tight apartment closet and a roomy old basement price differently. Repairs go by the fault found, with no overtime.',
       },
       {
         q: 'Does a tankless water heater make sense for my house in Fort Mitchell?',
@@ -54,7 +54,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'How often does a tankless unit need servicing?',
-        a: 'Annually, mostly to descale the exchanger. If you’re handy, wash the inlet screen yourself between visits. Pumping cleaner through the service valves and anything on the gas side are ours, and we run a tap to confirm the heat before leaving.',
+        a: 'Annually, and the visit is mostly about descaling the exchanger. If you’re handy, you can wash the inlet screen yourself between visits. Pumping cleaner through the service valves and anything on the gas side are ours to handle, and before leaving we run a tap to confirm the heat is coming through.',
       },
     ],
   },

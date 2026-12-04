@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a small village of old houses, most built before 1940, and slightly more than half of them are rented. Census figures show 35.7% of homes heat with electricity and most of the rest with gas. In a house that old, a heat pump arrived decades after it was built, usually feeding ducts first installed for a furnace, and the upper rooms are often where it falls short. We find the fault, explain it to the owner or tenant, and agree the price before any work.',
+    'Arlington Heights is a small village of old houses, most built before 1940, and slightly more than half of them are rented. Census figures show 35.7% of homes heat with electricity and most of the rest with gas. In a house that old, a heat pump arrived decades after it was built, usually feeding ducts first installed for a furnace, which is why the upper rooms are often where it falls short. Whoever calls, we find the fault, explain it to the owner or tenant, and agree the price before any work.',
   emergencyParagraph:
     'A January night at the Cincinnati airport drops to about 23F, going by NOAA normals. Lose the heat pump in an Arlington Heights home then and the rooms chill within hours, which hits babies, older relatives and sick family members hardest. Our technicians repair heat pumps and their electric backup heat, usually arriving the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Arlington Heights?',
-        body: 'Ignore the house and look at the heat pump. Census figures put 64.7% of Arlington Heights homes before 1940, but the unit outside one of them could be fairly new, and a bad contactor or defrost control on a young unit gets repaired. An older unit with a refrigerant leak or a compressor that has quit gets a replacement price beside the repair price, and we handle the permit if you replace. In an all-electric house, a weak heat pump shows up as a bigger electric bill because the backup strips take over. In a gas house, the furnace works harder and the gas bill climbs.',
+        body: 'Ignore the house and look at the heat pump. Census figures put 64.7% of Arlington Heights homes before 1940, but the unit outside one of them could be fairly new, and a bad contactor or defrost control on a young unit gets repaired. An older unit with a refrigerant leak or a compressor that has quit gets a replacement price beside the repair price, and we handle the permit if you replace. How a weak heat pump shows itself depends on the backup: in an all-electric house it shows up as a bigger electric bill because the backup strips take over, while in a gas house the furnace works harder and the gas bill climbs.',
       },
     ],
     whyTitle: 'Why Arlington Heights Residents and Landlords Call Us',

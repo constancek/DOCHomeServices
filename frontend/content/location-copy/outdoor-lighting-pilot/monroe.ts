@@ -31,7 +31,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Monroe',
-        body: 'Homes built here since 2000 usually need both kinds of lighting. Hardware fixed to the house is line-voltage, meaning the entry sconce, a side or patio-door fixture, and motion or security heads over the yard and drive. Gear in the lawn and beds is low-voltage on a 12-volt transformer, with walkway markers, sapling uplights, well lights at the foundation and soft patio fixtures. Rain reaches all of it, so every piece wears a wet-location rating, since indoor hardware fails outdoors in a season or two. LED throughout. When a sconce quits, test a new bulb, the switch and the breaker, then the timer or photocell.',
+        body: 'Homes built here since 2000 usually need both kinds of lighting. Hardware fixed to the house is line-voltage, meaning the entry sconce, a side or patio-door fixture, and motion or security heads over the yard and drive. Gear in the lawn and beds is low-voltage on a 12-volt transformer, with walkway markers, sapling uplights, well lights at the foundation and soft patio fixtures. Rain reaches all of it, so every piece wears a wet-location rating, since indoor hardware fails outdoors in a season or two, and all of it runs on LED. If a sconce quits later, test a new bulb, the switch and the breaker, then the timer or photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Monroe',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'How many days does a yard lighting install take in Monroe?',
-        a: 'Most finish within one day. Walk markers, sapling uplights and a fresh entry sconce fit inside a day. Lighting the front and the back with long trenches, or adding a breaker at the panel, runs longer, and you hear that along with the quote.',
+        a: 'Most finish within one day, since walk markers, sapling uplights and a fresh entry sconce all fit inside a day. Lighting both the front and the back with long trenches, or adding a breaker at the panel, runs longer, and you hear that along with the quote.',
       },
       {
         q: 'Should my yard in Monroe use line-voltage or low-voltage lighting?',

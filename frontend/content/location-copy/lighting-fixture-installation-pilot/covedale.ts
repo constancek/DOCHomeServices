@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'For a light fixture in Covedale, it comes down to the box overhead, a ground or none, and whether the spot already had a light. The neighbourhood straddles Green Township and the city, and the two halves hand us different ceilings. On the township side, Census figures date the median house to 1959, nearly all detached, usually with one ceiling light a room and a dim hall. On the city side the median is 1938, with plaster and ungrounded boxes. We look, then quote.',
+    'For a light fixture in Covedale, it comes down to the box overhead, a ground or none, and whether the spot already had a light. The neighborhood straddles Green Township and the city, and the two halves hand us different ceilings. On the township side, Census figures date the median house to 1959, nearly all detached, usually with one ceiling light a room and a dim hall. On the city side the median is 1938, with plaster and ungrounded boxes. Because the two sides differ that much, we look at your ceiling first, then quote.',
   commonIntro:
     'Houses from the 1950s make up much of Covedale, and they bring us these four light fixture jobs most often.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const covedale: LocationServiceCopy = {
     },
     {
       q: 'Does a landlord have to fix a broken light in Covedale?',
-      a: 'Yes, where the fixture came with the rental. Section 5321.04 (A)(4) of the Ohio Revised Code puts upkeep of landlord-supplied electrical fixtures on the owner, who has to keep them safe and working. We hang lights, not leases. Tenants report the fault, the owner books us, and a bulb change is still yours.',
+      a: 'Yes, where the fixture came with the rental. Section 5321.04 (A)(4) of the Ohio Revised Code puts upkeep of landlord-supplied electrical fixtures on the owner, who has to keep them safe and working. In practice, tenants report the fault, the owner books us, and a bulb change is still yours. We hang lights, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Covedale',
-        body: 'Lots of houses in Covedale still wear the flush mounts fitted when they were new in the 1950s, and trading them out brightens a bedroom by suppertime. When a light goes dark, try another bulb, flip the switch, peek at the breaker, and match LED bulbs with a dimmer made for them. With the old glass off, we inspect the box, the wire ends and the ground, since decades under a hot dome can leave insulation brittle. Wiring below code is corrected, then the new fixture is mounted, connected and tried at the wall switch with you watching.',
+        body: 'Lots of houses in Covedale still wear the flush mounts fitted when they were new in the 1950s, and trading them out brightens a bedroom by suppertime. If an old light simply goes dark first, try another bulb, flip the switch and peek at the breaker, and if you’re running LED bulbs on a dimmer, match them with a dimmer made for them. Once we take the old glass off, we inspect the box, the wire ends and the ground, since decades under a hot dome can leave insulation brittle. Wiring below code is corrected, then the new fixture is mounted, connected and tried at the wall switch with you watching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Covedale',
@@ -35,7 +35,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Covedale',
-        body: 'Modern fixtures are designed around LED bulbs, so the light holds steady, power use drops, the glass stays cool and burnt-out bulbs become rare. A mid-century kitchen in Covedale with one centre globe gets far easier to cook in once a fixture lights the sink and counters. Hang the dining light over the table, and give a lamp-lit living room a ceiling fixture with a couple of accents.',
+        body: 'Modern fixtures are designed around LED bulbs, so the light holds steady, power use drops, the glass stays cool and burnt-out bulbs become rare. A mid-century kitchen in Covedale with one center globe gets far easier to cook in once a fixture lights the sink and counters. The same thinking carries through the house: hang the dining light over the table, and give a lamp-lit living room a ceiling fixture with a couple of accents.',
       },
     ],
     whyTitle: 'Why Homeowners in Both Parts of Covedale Choose Us for Light Fixtures',

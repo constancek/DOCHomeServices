@@ -35,7 +35,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Monroe',
-        body: 'Your family can stay in the house. The crew works one area at a time, keeps water flowing most of the day and closes the main only briefly while new lines connect. Expect a few days to a week depending on home size. You hear from us before each shutoff, we pull the permit where code requires one, and we clean up as the work moves along.',
+        body: 'Your family can stay in the house while we repipe. The crew works one area at a time, keeps water flowing most of the day and closes the main only briefly while new lines connect, which keeps a job of a few days to a week, depending on home size, livable. You hear from us before each shutoff, we pull the permit where code requires one, and we clean up as the work moves along.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Repiping',

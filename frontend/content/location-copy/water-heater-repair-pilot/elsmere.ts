@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Elsmere water heaters turn up in very different places. Census figures count 344 mobile homes in town, where the heater often sits behind a small access panel, alongside basements in houses from every decade since the 1930s; 13.2% of homes date from 1939 or earlier. Older basements bring old valves and venting, and newer houses mostly need a failed part replaced. Renters make up 24.9% of households. Whatever the setup, we find the fault and you approve a flat price before work begins.',
+    'Elsmere water heaters turn up in very different places, and the setup shapes the repair. Census figures count 344 mobile homes in town, where the heater often sits behind a small access panel, alongside basements in houses from every decade since the 1930s; 13.2% of homes date from 1939 or earlier. Those older basements bring old valves and venting into the job, while newer houses mostly need a failed part replaced. Renters make up 24.9% of households, and owner or tenant, every setup gets the same approach: we find the fault and you approve a flat price before work begins.',
   emergencyParagraph:
-    'An Elsmere tank that’s leaking gets its cold inlet valve turned off, then its gas knob or breaker. Smelling gas, get outside, leave the switches and pilot alone, and call the gas company outside. A carbon monoxide alarm means everybody out first. Babies and older relatives feel no hot water soonest. Same day on most calls, weekends included.',
+    'If a tank in Elsmere is leaking, turn off its cold inlet valve, then its gas knob or breaker. If you smell gas, get outside, leave the switches and pilot alone, and call the gas company from out there, and if a carbon monoxide alarm sounds, everybody gets out first. Babies and older relatives feel the loss of hot water soonest, and we’re there the same day on most calls, weekends included.',
   commonIntro:
     'Elsmere water heater calls range from mobile homes to pre-war basements to houses built since 2000. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Mobile home tanks in Elsmere run small, so a couple of showers can empty one; give it time to reheat. See if the temperature control got turned down. Electric heaters go cold on a tripped breaker, and gas heaters go cold when the pilot blows out or the supply valve gets shut; relight following the label only if the air smells clean. We’re needed for water on the floor beneath the tank, rust-colored or sulfur-smelling hot water, a relief valve that has opened more than once, or burn marks at the burner opening. We inspect it, explain the fault and quote before any repair.',
+        body: 'Mobile home tanks in Elsmere run small, so a couple of showers can empty one, and the answer is to give it time to reheat. Next, see if the temperature control got turned down. Electric heaters go cold on a tripped breaker, and gas heaters go cold when the pilot blows out or the supply valve gets shut, in which case relight following the label only if the air smells clean. We’re needed for water on the floor beneath the tank, rust-colored or sulfur-smelling hot water, a relief valve that has opened more than once, or burn marks at the burner opening. We inspect it, explain the fault and quote before any repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Elsmere?',
-        body: 'Elsmere houses span every decade since the 1930s, so the house date tells you little; the heater label tells you when the tank went in. Thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes are all parts we replace on the heater you already have. A tank leaking from its body can’t be saved and comes out. Otherwise you see both prices and choose. Mobile homes need a heater built for them, and old basements may need a new shutoff with the tank. Some Elsmere mailing addresses sit inside Erlanger; plumbing is inspected by the state either way. We pull the permit where needed.',
+        body: 'Houses in Elsmere span every decade since the 1930s, so the house date tells you little; the heater label tells you when the tank went in. Thermocouples, gas valves, elements, thermostats, relief valves, anode rods and dip tubes are all parts we replace on the heater you already have, but a tank leaking from its body can’t be saved and comes out. Short of that, you see both prices and choose. A few setups need extra care: mobile homes need a heater built for them, and old basements may need a new shutoff with the tank. Some Elsmere mailing addresses sit inside Erlanger, but plumbing is inspected by the state either way, and we pull the permit where needed.',
       },
     ],
     whyTitle: 'Why Elsmere Residents Call Us for Water Heater Repair',
@@ -46,11 +46,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Elsmere water heater?',
-        a: 'Repair it when one part has failed and the tank is still sound. Replace it when water comes through the tank body. The install date is printed on the label. Elsmere customers get both prices from us before deciding.',
+        a: 'Repair it when one part has failed and the tank is still sound, and replace it when water comes through the tank body. The install date printed on the label helps with the cases in between, since it tells you how much life the tank has used. Customers in Elsmere get both prices from us before deciding.',
       },
       {
         q: 'Why does my Elsmere hot water run out quickly or stop?',
-        a: 'Running out fast usually points to sediment in the tank, a dip tube that broke or a dead electric element. Stopping altogether points to the pilot or breaker first. If those check out at your Elsmere home, we find the failed part.',
+        a: 'Running out fast usually points to sediment in the tank, a dip tube that broke or a dead electric element. Stopping altogether points to the pilot or breaker first, so check those before anything else. If both check out at your home in Elsmere, we find the failed part.',
       },
     ],
   },

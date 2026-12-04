@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Across the Ohio River from Mount Adams, Bellevue has housing that is old even for a river town. Census figures date the median home to 1938 and show upward of four in five built ahead of 1960, so the pipe below most yards here is clay or iron that roots and rust have been attacking for close to a century. A few split houses drain several flats through one pipe. Owners occupy seven in ten homes. You watch the scope video and sign a written price before anything is dug.',
+    'Across the Ohio River from Mount Adams, Bellevue has housing that is old even for a river town. Census figures date the median home to 1938 and show upward of four in five built ahead of 1960, so the pipe below most yards here is clay or iron that roots and rust have been attacking for close to a century. A few split houses drain several flats through one pipe, which means a single failure can back up more than one unit, and owners occupy seven in ten homes. Whoever makes the call, you watch the scope video and sign a written price before anything is dug.',
   emergencyParagraph:
     'When a broken lateral floods a basement in Bellevue with sewage, the danger falls first on little children and on anyone whose immune system is compromised, so keep them away from it. Running taps and flushing only push more water toward the break. A licensed plumber is usually at the door that same day, weekends as well.',
   commonIntro:
@@ -29,11 +29,11 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Bellevue',
-        body: 'Old age accounts for most broken sewer pipe in Bellevue. The clay under the earliest houses came in short sections, and roots find each seam, wedge in and spread it apart. Iron laid in the same years scales up inside until the opening shrinks or the bottom rusts out. In a river city the ground also settles over time, enough to crack an old pipe or sink a stretch into a dip that holds waste. Divided houses push extra fat and paper down one pipe. Any of these can end in a collapse, and each has its own fix, so we film before we recommend.',
+        body: 'Old age accounts for most broken sewer pipe in Bellevue. The clay under the earliest houses came in short sections, and roots find each seam, wedge in and spread it apart. Iron laid in the same years scales up inside until the opening shrinks or the bottom rusts out. In a river city the ground also settles over time, enough to crack an old pipe or sink a stretch into a dip that holds waste. Heavy use adds to the wear, since divided houses push extra fat and paper down one pipe. Any of these can end in a collapse, and each has its own fix, so we film before we recommend.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Bellevue',
-        body: 'In Bellevue, a lateral with one crack, one parted joint or one root-stuffed length gets just that piece renewed. Old clay or iron giving way at several points deserves a full new pipe, and you choose once both prices sit beside the scope video. If our camera judges the old pipe fit for it, a fresh line gets threaded through or a liner set inside, so the yard and front walk largely survive. Ground over a caved-in stretch still gets opened. The written price is yours before we start, any permit Kentucky code demands is pulled, and the new pipe is scoped.',
+        body: 'In Bellevue, a lateral with one crack, one parted joint or one root-stuffed length gets just that piece renewed. Old clay or iron giving way at several points deserves a full new pipe, and you choose once both prices sit beside the scope video. If our camera judges the old pipe fit for it, a fresh line gets threaded through or a liner set inside, so the yard and front walk largely survive, though ground over a caved-in stretch still gets opened. The written price is yours before we start, any permit Kentucky code demands is pulled, and once the new pipe is in, it gets scoped as well.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Bellevue',
@@ -46,7 +46,7 @@ export const bellevue: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs point to the main line rather than one drain in Bellevue?',
-        a: 'Problems in more than one room at the same time. A toilet that gurgles during the spin cycle, a tub and kitchen sink slowing together, or murky water rising through the basement floor drain all trace back to the main line. In a house divided into flats, the lowest unit hears about it first.',
+        a: 'The giveaway is problems in more than one room at the same time. A toilet that gurgles during the spin cycle, a tub and kitchen sink slowing together, or murky water rising through the basement floor drain all trace back to the main line. In a house divided into flats, the lowest unit hears about it first, because that’s where the backed-up water surfaces.',
       },
       {
         q: 'What decides the price of sewer pipe repair in Bellevue?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook, in Colerain Township, is largely single-family houses from the 1960s and 1970s, with a median build year of 1970 by Census count. Many were built with ducts and a slab for a condenser, so replacing is usually a direct swap, though some original ducts run tight. About 35.7% of homes heat with electricity, which means a fair number of air handlers and heat pumps to match. Apartment and condo buildings are the owners’ call. Prices are fixed beforehand, and we point out when a repair makes sense.',
+    'Northbrook, in Colerain Township, is largely single-family houses from the 1960s and 1970s, with a median build year of 1970 by Census count. Many were built with ducts and a slab for a condenser, so replacing is usually a direct swap, though some original ducts run tight and need a closer look. About 35.7% of homes heat with electricity, which means a fair number of air handlers and heat pumps the new equipment has to match. In apartment and condo buildings, replacement is the owners’ call. Whoever books us, prices are fixed beforehand, and we point out when a repair makes more sense.',
   emergencyParagraph:
-    'Colerain Township shares Cincinnati’s normal July high of 86F, per the National Weather Service, and a house with no cooling traps heat upstairs, where older relatives, babies or anyone ill suffer first. A breaker that keeps tripping or a burning smell means leave it off. With the unit in stock, most replacements are done that day, weekends included.',
+    'Colerain Township shares Cincinnati’s normal July high of 86F, per the National Weather Service, and a house with no cooling traps heat upstairs, where older relatives, babies or anyone ill suffer first. Even in that heat, a breaker that keeps tripping or a burning smell means leave the unit off and call us. With the unit in stock, most replacements are done that day, weekends included.',
   commonIntro:
     'Across the 1960s and 1970s streets of Northbrook, these are the four signs we most often see before a replacement:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Northbrook, and When a Repair Will Do',
-        body: 'A 1970 house can be on its third AC, so the equipment is what we assess. If a recent unit has one dead component, a capacitor, a contactor, an outdoor fan motor or a leak at a valve core, it gets fixed, and that is the price you see. If the compressor is shot, the indoor coil is leaking, repairs keep recurring, or parts have been discontinued, a new system usually comes out ahead. Upper bedrooms that won’t cool after repairs add to the case. Lots of owners prefer to replace in spring on their own schedule. We give you both figures.',
+        body: 'A 1970 house can be on its third AC, so the equipment is what we assess, not the age of the house. If a recent unit has one dead component, a capacitor, a contactor, an outdoor fan motor or a leak at a valve core, it gets fixed, and that is the price you see. If the compressor is shot, the indoor coil is leaking, repairs keep recurring, or parts have been discontinued, a new system usually comes out ahead, and upper bedrooms that won’t cool after repairs add to the case. When replacement is where things are heading, lots of owners prefer to do it in spring on their own schedule. We give you both figures.',
       },
       {
         title: 'Choosing the Right New AC in Northbrook',
-        body: 'Sizing starts with a heat-gain calculation on your house for a Cincinnati summer, never the old unit’s plate. Too big and it cycles quickly, leaving the upper level warm and the air clammy. Ducts in 1960s and 1970s houses were sometimes undersized, so we measure them and seal leaks we can reach. The new condenser has to match the indoor coil plus whatever moves the air, gas furnace or electric air handler. Where electric heat is already in place, a heat pump deserves a look. Bigger systems can call for panel work with Duke Energy. We remove the old unit and refrigerant.',
+        body: 'Sizing starts with a heat-gain calculation on your house for a Cincinnati summer, never the old unit’s plate, because a system that’s too big cycles quickly, leaving the upper level warm and the air clammy. Ducts in 1960s and 1970s houses were sometimes undersized, so we measure them and seal leaks we can reach. The new condenser has to match the indoor coil plus whatever moves the air, gas furnace or electric air handler, and where electric heat is already in place, a heat pump deserves a look. Bigger systems can call for panel work with Duke Energy. Once the new system is in, we take away the old unit and its refrigerant.',
       },
       {
         title: 'Financing a New AC in Northbrook',
-        body: 'Spreading the cost of a new AC is an option. Approval brings an instant credit decision, and early payoff isn’t penalized. Because the flat price is approved upfront, a family in Northbrook with no cooling in July doesn’t have to wait for savings, and the install can go on the calendar right away. Owners of the condo and apartment buildings can use it for several units.',
+        body: 'Spreading the cost of a new AC is an option, with an instant credit decision on approval and no penalty for paying it off early. Because the flat price is approved upfront, a family in Northbrook with no cooling in July doesn’t have to wait for savings, and the install can go on the calendar right away. Owners of the condo and apartment buildings can use the same financing for several units.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for AC Installation',
     whyParagraph:
-      'Original 1960s ducts, electric air handlers and condo slabs in Northbrook are standard work for us. Licensed and insured technicians, a fixed price you see first, no overtime charges, and our make-it-right guarantee.',
+      'Original 1960s ducts, electric air handlers and condo slabs in Northbrook are standard work for us. Our technicians are licensed and insured, you see a fixed price first with no overtime charges, and our make-it-right guarantee stands behind the job.',
     sharedFaqs: [
       {
         q: 'How much should a new AC cost in Northbrook?',

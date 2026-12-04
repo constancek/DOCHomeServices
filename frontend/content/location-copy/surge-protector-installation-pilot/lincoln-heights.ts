@@ -31,7 +31,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Lincoln Heights',
-        body: 'Most renters in Lincoln Heights can skip a panel unit. Good strips under the TV and computer protect what a tenant owns, with no one’s approval required. For an owner whose property supplies the heating, cooling and appliances, plus a few networked devices, guarding the whole service at the panel is worth it, and strips still sit behind the delicate gear. Frequent trips or flicker may trace to a wiring or panel fault instead of surges, and our electrician tests for that before quoting. A strip that took one hard hit may be protecting nothing.',
+        body: 'Most renters in Lincoln Heights can skip a panel unit. Good strips under the TV and computer protect what a tenant owns, with no one’s approval required. The picture changes for an owner whose property supplies the heating, cooling and appliances, plus a few networked devices: guarding the whole service at the panel is worth it there, and strips still sit behind the delicate gear. Before quoting, our electrician tests for wiring or panel faults, since frequent trips or flicker may trace to those instead of surges. A strip that took one hard hit may be protecting nothing.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Lincoln Heights',

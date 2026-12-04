@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Springdale',
-        body: 'Out goes that dome; in go linkable LED shop strips or slim panels, plus a task light above any hobby table. LEDs draw modest current for what they emit, give off hardly any warmth and outlive older tubes many times over. NOAA’s 1991 to 2020 normals show CVG averaging about 23°F for January lows, and unheated garages under split-levels follow suit, so we specify cold-rated units. If a fixture goes dark, try fresh bulbs, flip that wall switch, look at your breaker and press any tripped GFCI. After that we assess use, plan, wire and test.',
+        body: 'Out goes that dome; in go linkable LED shop strips or slim panels, plus a task light above any hobby table. LEDs draw modest current for what they emit, give off hardly any warmth and outlive older tubes many times over, but they do need the right rating for cold. NOAA’s 1991 to 2020 normals show CVG averaging about 23°F for January lows, and unheated garages under split-levels follow suit, so we specify cold-rated units. If a fixture goes dark, try fresh bulbs, flip that wall switch, look at your breaker and press any tripped GFCI. When none of that brings it back, we assess how the garage gets used, plan, wire and test.',
       },
       {
         title: 'Garage Lighting Layouts in Springdale',
@@ -35,7 +35,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Springdale',
-        body: 'Sealed, weatherproof lamps flanking that overhead door, plus motion sensors along your front walk, keep late arrivals from fumbling in dark driveways. Garages from that era commonly share a breaker with bedrooms or kitchen counters. Overloaded ones get a dedicated circuit, priced openly ahead of work. Workbench receptacles added during that trip spare you paying for another visit and permit.',
+        body: 'Sealed, weatherproof lamps flanking that overhead door, plus motion sensors along your front walk, keep late arrivals from fumbling in dark driveways. The wiring inside needs a look too, because garages from that era commonly share a breaker with bedrooms or kitchen counters. Overloaded ones get a dedicated circuit, priced openly ahead of work, and workbench receptacles added during that same trip spare you paying for another visit and permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const springdale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives garage lighting costs in Springdale?',
-        a: 'How many fixtures, where they mount, how much wiring that takes and whether a dedicated circuit is needed. You see one flat figure upfront. Driveway lamps or extra receptacles fold into that same quote, and qualifying homeowners can finance it.',
+        a: 'The cost comes down to how many fixtures you want, where they mount, how much wiring that takes and whether a dedicated circuit is needed. You see one flat figure upfront, and driveway lamps or extra receptacles fold into that same quote. Qualifying homeowners can finance it.',
       },
       {
         q: 'How quickly can garage lights go in at a house in Springdale?',
@@ -52,7 +52,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'Which garage fixtures do you suggest for houses around Springdale?',
-        a: 'Shop-style LEDs carrying a cold rating, so unheated garages light right up in January. Roughly 4000K reads neutral, avoiding that bluish glare, and makes socket sizes, drill bits and paint labels easy to read at a glance.',
+        a: 'Shop-style LEDs carrying a cold rating, so unheated garages light right up in January. A color around 4000K reads neutral, avoiding that bluish glare, and makes socket sizes, drill bits and paint labels easy to read at a glance.',
       },
     ],
   },

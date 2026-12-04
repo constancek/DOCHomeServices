@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in College Hill',
-        body: 'Beneath an attic, the insulation sets the rules, because every can it touches needs an insulation-contact rating. On a ground floor with a bedroom overhead, joist depth limits the options instead. A room above an attached garage may sit on a fire-rated ceiling, and that can’t be opened without a plan. We confirm whether the existing circuit can take the extra load or whether the lights need their own, and we shield older wiring as we go. Bare basement joists go fastest. Inspection Bureau, Inc. (IBI) handles electrical permits here, and we set that up.',
+        body: 'Beneath an attic, the insulation sets the rules, because every can it touches needs an insulation-contact rating. On a ground floor with a bedroom overhead, joist depth limits the options instead, and a room above an attached garage may sit on a fire-rated ceiling that can’t be opened without a plan. Whatever the ceiling, we confirm whether the existing circuit can take the extra load or whether the lights need their own, and we shield older wiring as we go. Bare basement joists go fastest. In College Hill, Inspection Bureau, Inc. (IBI) handles electrical permits, and we set that up.',
       },
       {
         title: 'LED Recessed Lighting by Room in College Hill',
-        body: 'In a finished basement in College Hill, thin LED cans hug a low ceiling and keep the room bright without stealing headroom. Kitchens get even light along the counters and over the sink. A bathroom takes a damp-listed trim. A hallway that ran on a single glass globe brightens end to end. LEDs use less power than older bulbs and last for years between changes.',
+        body: 'In a finished basement in College Hill, thin LED cans hug a low ceiling and keep the room bright without stealing headroom. Upstairs, the same approach fits each room’s job: kitchens get even light along the counters and over the sink, a bathroom takes a damp-listed trim, and a hallway that ran on a single glass globe brightens end to end. Throughout, the LEDs use less power than older bulbs and last for years between changes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Recessed Lighting',

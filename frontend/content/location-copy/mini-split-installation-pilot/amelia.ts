@@ -31,7 +31,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Amelia',
-        body: 'One wall unit with its own condenser handles one trouble room; multi-zone lets a single larger condenser feed several wall units across a floor or an entire apartment. We calculate each room’s load from the heat it collects in July, since an oversized unit cycles off early and leaves things sticky. Wall units hang near the ceiling, the condenser sits on a composite pad or bracket, and copper lines plus the drain exit through one modest opening. Townhouse associations sometimes restrict condenser spots, so ask the board. Each system gets its own breaker, and the permit is on us.',
+        body: 'One wall unit with its own condenser handles one trouble room, while multi-zone lets a single larger condenser feed several wall units across a floor or an entire apartment. Either way, we calculate each room’s load from the heat it collects in July, since an oversized unit cycles off early and leaves things sticky. Wall units hang near the ceiling, the condenser sits on a composite pad or bracket, and copper lines plus the drain exit through one modest opening. In a townhouse, ask the board before we settle on that condenser spot, because associations sometimes restrict where it can go. Each system gets its own breaker, and the permit is on us.',
       },
       {
         title: 'Financing a Mini-Split in Amelia',

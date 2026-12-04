@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Ridge is old housing on gas: 53.8% of homes were built in 1939 or earlier and 74% heat with gas, Census figures show. A replacement usually means a basement furnace, a brick chimney it vented into and ducts cut for an earlier heater. A high-efficiency model exhausts through plastic pipe out a wall and needs a drain, which can leave the water heater alone in the chimney needing a liner. In a two-family, each furnace is quoted separately. Price first, and a repair when that’s the honest answer.',
+    'Pleasant Ridge is old housing on gas: 53.8% of homes were built in 1939 or earlier and 74% heat with gas, Census figures show. A replacement usually means a basement furnace, a brick chimney it vented into and ducts cut for an earlier heater. A high-efficiency model exhausts through plastic pipe out a wall and needs a drain, which can leave the water heater alone in the chimney needing a liner. In a two-family, each furnace is quoted separately. You get the price first, and a repair instead of a new furnace when that’s the honest answer.',
   emergencyParagraph:
-    'January lows average about 23F, NOAA reports. If you smell gas, leave without touching a switch and call the gas company from outside. If the carbon monoxide alarm sounds, get everyone out. A furnace locked out over a cracked heat exchanger stays off. Young children and older neighbors suffer in that cold. Most calls get a same-day replacement, weekends too.',
+    'January lows average about 23F, NOAA reports, and young children and older neighbors suffer most in that cold. If you smell gas, leave without touching a switch and call the gas company from outside, and if the carbon monoxide alarm sounds, get everyone out. A furnace locked out over a cracked heat exchanger stays off until it’s replaced, and most calls get a same-day replacement, weekends too.',
   commonIntro:
     'On the side streets off Ridge Avenue and Montgomery Road, plenty of basement furnaces are near the end, and they tend to announce it like this:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Pleasant Ridge',
-        body: 'Financing is open to any homeowner or landlord replacing a furnace with us. The credit answer comes back immediately, and you can pay it down early without a penalty. Because the flat-rate price is agreed before installation, a family with no heat in a cold spell can have the furnace replaced now. Landlords with two-families or small apartment buildings can finance several units.',
+        body: 'Financing is open to any homeowner or landlord replacing a furnace with us in Pleasant Ridge, with an immediate credit answer and no penalty for paying it down early. Because the flat-rate price is agreed before installation, a family with no heat in a cold spell can have the furnace replaced now rather than waiting. Landlords with two-families or small apartment buildings can finance several units the same way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Furnace Installation',
     whyParagraph:
-      'Family owned since 1993, we’re used to basement stairs in old two-families and the jurisdiction lines around this neighborhood. Licensed, insured, background-checked, drug-tested technicians do the install, and you sign off on the price first.',
+      'Family owned since 1993, we’re used to basement stairs in old two-families and the jurisdiction lines around this neighborhood. The install is done by licensed, insured technicians who have passed background checks and drug tests, and you sign off on the price first.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of a new furnace in Pleasant Ridge?',

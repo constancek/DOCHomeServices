@@ -31,7 +31,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Pleasant Plain',
-        body: 'In a prewar house with no ducts, a multi-zone system is often the fit: one outdoor condenser serving a head in each room you want cooled. A lone bedroom or addition can run on single-zone instead. Every room gets its own load figure for a southwest Ohio summer, since an oversized head cools in bursts and leaves the air sticky. Heads go high on an inside wall, and the line set and drain leave through a small bored hole under a cover. The condenser sits on a pad. A dedicated circuit is needed, and older panels in the village may have no spare room, so we check that first.',
+        body: 'In a prewar house with no ducts, a multi-zone system is often the fit: one outdoor condenser serving a head in each room you want cooled. A lone bedroom or addition can run on single-zone instead. Every room gets its own load figure for a southwest Ohio summer, since an oversized head cools in bursts and leaves the air sticky. Heads go high on an inside wall, and the line set and drain leave through a small bored hole under a cover to reach the condenser, which sits on a pad outside. Each system also needs a dedicated circuit, and older panels in the village may have no spare room, so we check that first.',
       },
       {
         title: 'Financing a Mini-Split in Pleasant Plain',
@@ -44,7 +44,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of ductless worked out in Pleasant Plain?',
-        a: 'After a look through the house, you get one flat rate to approve before work begins. In a prewar home without ducts, the count of rooms you want cooled drives most of it, since every room adds a head and a line set. Panel work and mounting settle the rest. Financing is available.',
+        a: 'After a look through the house, you get one flat rate to approve before work begins. In a prewar home without ducts, the count of rooms you want cooled drives most of it, since every room adds a head and a line set, and panel work and mounting settle the rest. Financing is available on the total you approve.',
       },
       {
         q: 'How many days does ductless take in an old house in Pleasant Plain?',

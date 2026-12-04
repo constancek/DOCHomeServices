@@ -27,11 +27,11 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Amberley',
-        body: 'Basements in Amberley tend to be roomy, which helps. First the filter: if it’s grey, a new one goes in. The blower wheel collects dust that chokes airflow, so we clean it, then listen to the motor. Your thermostat has to call for heat and get it, and we confirm that it does. We tighten loose wiring and prove each safety switch: the high limit, the flame sensor, the draft pressure switch. Next we fire the burners, read the flame color, and shine a light into the heat exchanger looking for cracks. Old flue pipe gets traced to the chimney. A complete cycle ends it. Repairs are quoted; you choose.',
+        body: 'Basements in Amberley tend to be roomy, which helps, since we have space to work through every step. First the filter: if it’s gray, a new one goes in. The blower wheel collects dust that chokes airflow, so we clean it, then listen to the motor. Your thermostat has to call for heat and get it, and we confirm that it does. We tighten loose wiring and prove each safety switch, including the high limit, the flame sensor and the draft pressure switch. Next we fire the burners, read the flame color, and shine a light into the heat exchanger looking for cracks, then trace old flue pipe to the chimney. A complete cycle ends it, and repairs are quoted for you to choose.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for one if the paperwork on your furnace is blank, you’ve just moved in, a scorched-dust odor outlasts the first chilly days, a squeal or rattle is new, or the burners have begun firing in short bursts. Skip it if the furnace was looked at last fall and behaves. One blowing cold air is a Furnace Repair booking. After we’ve shown you a cracked heat exchanger, a tune-up is wasted; that money belongs to the replacement. Boilers and heat pumps are separate services. On your own: a fresh filter when the old one is dirty, registers unblocked, new thermostat batteries. One visit a year is the normal advice.',
+        body: 'Pay for one if the paperwork on your furnace is blank, you’ve just moved in, a scorched-dust odor outlasts the first chilly days, a squeal or rattle is new, or the burners have begun firing in short bursts. Skip it if the furnace was looked at last fall and behaves. Some problems need a different booking: a furnace blowing cold air is Furnace Repair, and boilers and heat pumps are separate services. After we’ve shown you a cracked heat exchanger, a tune-up is wasted, because that money belongs to the replacement. Between visits you can fit a fresh filter when the old one is dirty, keep registers unblocked and put new batteries in the thermostat. One visit a year is the normal advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Amberley',
@@ -44,7 +44,7 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a furnace tune-up cost in Amberley?',
-        a: 'We name one flat figure before touching the furnace. Two things move it: whether it burns gas or runs on electricity, and how open the path to it is. Most basements in Amberley are easy. Worn parts come with their own price, and you say yes or no.',
+        a: 'We name one flat figure before touching the furnace. Two things move it: whether it burns gas or runs on electricity, and how open the path to it is, though most basements in Amberley are easy. If we find worn parts, they come with their own price, and you say yes or no.',
       },
       {
         q: 'How often should my furnace be serviced, and in what season?',

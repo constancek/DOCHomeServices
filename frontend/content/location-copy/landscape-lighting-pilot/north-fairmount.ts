@@ -27,7 +27,7 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in North Fairmount',
-        body: 'On these lots the stairs come first, with step lights set into risers or the side wall so every tread stands out. A wall-mounted fixture or a well light at its base brings an old retaining wall back into view, and on a small lot one uplight is often plenty for the tree. We use LED heads, which pull so little current that the light at the top of the hill matches the one by the sidewalk. A photocell or timer handles the schedule, and dimming, zones or a motion sensor by the side door can be added. If lights quit, check the timer, the GFCI outlet and the breaker.',
+        body: 'On these lots the stairs come first, with step lights set into risers or the side wall so every tread stands out. A wall-mounted fixture or a well light at its base brings an old retaining wall back into view, and on a small lot one uplight is often plenty for the tree. We use LED heads, which pull so little current that the light at the top of the hill matches the one by the sidewalk. A photocell or timer handles the schedule, and dimming, zones or a motion sensor by the side door can be added. With a setup this simple, a dark yard usually traces to the controls, so if lights quit, check the timer, the GFCI outlet and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in North Fairmount',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'How does hillside yard lighting handle winter in North Fairmount?',
-        a: 'The January low at CVG averages about 23°F, per NOAA, and hillside soil stays wet into spring. Burial-rated cable, sealed joints and wet-location fixtures come through. Wire nuts in damp ground corrode within a season or two, and a transformer where snow collects gives trouble.',
+        a: 'It comes through fine when every part is rated for it. The January low at CVG averages about 23°F, per NOAA, and hillside soil stays wet into spring, so burial-rated cable, sealed joints and wet-location fixtures are what survive. Wire nuts left in that damp ground corrode within a season or two, and a transformer mounted where snow collects gives trouble too.',
       },
     ],
   },

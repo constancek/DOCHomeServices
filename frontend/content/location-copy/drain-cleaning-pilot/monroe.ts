@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Monroe has grown fast along I-75, and its drain calls show it. Census data puts the median house at 2001 and more than half of all homes in 2000 or later, almost all of them detached. In houses that new, the blockage is rarely a failing sewer pipe; it is a kitchen line gummed with grease or a primary shower knotted with hair. The original town on the old pike sees more main line work. We find the clog, name a flat price and wait for your yes.',
   emergencyParagraph:
-    'A sewage backup through a basement drain or tub in Monroe can make a young child, or anyone with a fragile immune system, seriously ill. Framing, drywall and carpet soak more up the longer it stands. Hold off on flushing and laundry until the line runs again. Most backups are gone the same day, weekends included.',
+    'A sewage backup through a basement drain or tub in Monroe can make a young child, or anyone with a fragile immune system, seriously ill, and framing, drywall and carpet soak more up the longer it stands. Hold off on flushing and laundry until the line runs again, since that water has nowhere to go but back up. Most backups are gone the same day, weekends included.',
   commonIntro:
     'From the newer subdivisions to the original blocks of Monroe, these signs bring most calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Monroe',
-        body: 'In the newer subdivisions, kitchen lines jam more than any other drain. Grease, food bits and disposal pulp cling to the pipe and shrink the opening a little more each week. Bathroom drains are next, with hair and soap residue twisting together in tubs and showers. Once two or more fixtures slow at the same time, the clog has moved into the main every drain empties through. On a single slow drain, lift the strainer, pull the hair and give the plunger a few pumps. A full cleaning clears the pipe completely, so it stays open longer and the smell of trapped waste goes away.',
+        body: 'In the newer subdivisions, kitchen lines jam more than any other drain. Grease, food bits and disposal pulp cling to the pipe and shrink the opening a little more each week. Bathroom drains are next, with hair and soap residue twisting together in tubs and showers. On a single slow drain, lift the strainer, pull the hair and give the plunger a few pumps. Once two or more fixtures slow at the same time, though, the clog has moved into the main every drain empties through. A full cleaning clears the pipe completely, so it stays open longer and the smell of trapped waste goes away.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Monroe',
@@ -37,7 +37,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Monroe',
-        body: 'Drain chemicals burn a small hole through a clog and leave the rest of the grease and hair in place, ready to snag the next rinse. The liquid also lingers in the line and attacks it, even fairly new pipe. We clear the buildup out of the drain itself, so the full width carries water. Start with a plunger and leave the bottle under the sink.',
+        body: 'Drain chemicals burn a small hole through a clog and leave the rest of the grease and hair in place, ready to snag the next rinse. The liquid also lingers in the line and attacks it, even fairly new pipe. When a drain slows, start with a plunger and leave the bottle under the sink. If the plunger doesn’t clear it, we take the buildup out of the drain itself, so the full width carries water again.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does drain cleaning cost for a house in Monroe?',
-        a: 'That depends on which drain is clogged, how far down the clog lies and whether it calls for a snake, jetter or camera. A kitchen line usually needs less work than a main. You get one flat rate to approve before work, and financing is open to qualifying homeowners.',
+        a: 'That depends on which drain is clogged, how far down the clog lies and whether it calls for a snake, jetter or camera. A kitchen line usually needs less work than a main, and the price follows the work. Whatever the job turns out to be, you get one flat rate to approve before work, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How often do drains in a newer house in Monroe need cleaning?',

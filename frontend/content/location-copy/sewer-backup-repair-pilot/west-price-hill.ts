@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'In West Price Hill, a sewer backup announces itself at the grate in the basement floor, since nothing in the house sits lower. Census figures put better than a third of the homes at 1939 or older, with close to half more built in the next three decades, so the lateral out to the street is often clay or iron with joints that roots work loose. Our camera settles whether the clog is yours or in the public main, and you sign a fixed price before any cutting.',
   emergencyParagraph:
-    'Treat anything rising out of that basement grate as raw sewage. Get kids and the dog upstairs and quit flushing or running the washer. If the level keeps climbing and the main valve is reachable without wading, close it. MSD wants city backups reported inside 48 hours. Most of these houses get a plumber the day you call, weekends too.',
+    'Treat anything rising out of that basement grate as raw sewage. Get kids and the dog upstairs and quit flushing or running the washer. If the level keeps climbing and the main valve is reachable without wading, close it. Then get the report in, because MSD wants city backups reported inside 48 hours. Most of these houses get a plumber the day you call, weekends too.',
   commonIntro:
     'Owners and renters in West Price Hill usually spot one of these well before the basement takes on water.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in West Price Hill',
-        body: 'We feed a camera in through the basement cleanout with the screen turned toward you. Roots get chewed out with a cutting head, and greasy buildup gets blasted off with a water jetter. Then the camera rides back through to show the pipe beyond the clog. When the old line has failed, the price arrives on paper before a shovel touches dirt. A line that’s cracked but holding shape can usually be relined from inside, and a caved or pulled-apart length gets dug and swapped. We mark whether the fault is on your land or the public side, file the permit if code calls for one, and save the video.',
+        body: 'We feed a camera in through the basement cleanout with the screen turned toward you. Roots get chewed out with a cutting head, and greasy buildup gets blasted off with a water jetter. Then the camera rides back through to show the pipe beyond the clog. If the old line has failed, the fix depends on its shape: a line that’s cracked but holding shape can usually be relined from inside, while a caved or pulled-apart length gets dug and swapped, and either way the price arrives on paper before a shovel touches dirt. We mark whether the fault is on your land or the public side, file the permit if code calls for one, and save the video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in West Price Hill',

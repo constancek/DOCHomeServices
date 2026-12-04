@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, the job is usually simple. Census figures put the median year built at 1996, so the furnace tends to sit in a basement or utility room, and the new one drops onto the same spot with flue and ducts waiting. Utility gas warms 60.3% of households. Another 36.6% run on electricity, which counts heat pumps and baseboard along with electric furnaces, so we look before we quote. The figure is fixed up front, and a repair gets recommended whenever it’s the honest answer.',
+    'In Mason, the job is usually simple. Census figures put the median year built at 1996, so the furnace tends to sit in a basement or utility room, and the new one drops onto the same spot with the flue and ducts already waiting. Fuel is what we check before anything else: utility gas warms 60.3% of households, while another 36.6% run on electricity, a share that counts heat pumps and baseboard along with electric furnaces, so we look before we quote. The figure is fixed up front, and a repair gets recommended whenever it’s the honest answer.',
   emergencyParagraph:
-    'January nights near 23F are hard on babies, grandparents and the sick. If you smell gas, leave without touching a switch and call the gas company. If the CO alarm sounds, everyone goes outside. A cracked heat exchanger keeps the furnace off. Most calls get a same-day swap, weekends too, when the furnace is stocked, or we say what’s workable.',
+    'Lows near 23F on January nights are hard on babies, grandparents and the sick, so a dead furnace can’t wait long. Gas odor means leaving without touching a switch and calling the gas company, and a sounding CO alarm sends everyone outside. If a cracked heat exchanger is found, the furnace stays off. Most calls get a same-day swap, weekends too, when we have the furnace in stock, and otherwise we say what’s workable.',
   commonIntro:
     'Furnaces that went in during the 1990s and 2000s building boom in Mason are wearing out, and these are the giveaways:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Mason',
-        body: 'The right size comes from your house, worked out from the heat it sheds through a Cincinnati January, and not from whatever is printed on the old cabinet. Finished basements and additions shift that math, and too much furnace fires in short blasts, overheats the hallway and leaves the bedrooms behind. Gas stays gas; electric stays electric unless a gas line already runs in. Owners with a heat pump may hear about dual fuel once, a gas furnace backing up the pump. Flue, gas piping and ducts get checked, the old unit leaves on our truck, and the permit with the City of Mason is ours to file.',
+        body: 'The right size comes from your house, worked out from the heat it sheds through a Cincinnati January, and not from whatever is printed on the old cabinet. Finished basements and additions shift that math, and too much furnace fires in short blasts, overheats the hallway and leaves the bedrooms behind. Fuel usually stays put, so gas stays gas, and electric stays electric unless a gas line already runs in. Owners with a heat pump may hear about dual fuel once, which means a gas furnace backing up the pump. Before the swap, the flue, gas piping and ducts get checked, and afterward the old unit leaves on our truck and the permit with the City of Mason is ours to file.',
       },
       {
         title: 'Financing a New Furnace in Mason',
-        body: 'Spreading the cost is possible on a new furnace in Mason. Credit decisions come back instantly on approval, and there’s no charge for settling early. The flat-rate quote is signed before anything is unbolted, which means a furnace that failed in a cold snap is swapped this week instead of after you’ve built up savings. Owners planning a fall swap on their own timetable use it as well.',
+        body: 'Spreading the cost is possible on a new furnace in Mason, with credit decisions that come back instantly on approval and no charge for settling early. The flat-rate quote is signed before anything is unbolted, which means a furnace that failed in a cold snap is swapped this week instead of after you’ve built up savings. Owners planning a fall swap on their own timetable use it as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const mason: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of a furnace replacement worked out in Mason?',
-        a: 'After a look at the house you get one flat figure, and work waits for your yes. Fuel type, the size your rooms truly need, venting, duct changes and how easy the unit is to get at decide it. Basement swaps here tend to be uncomplicated. Financing is there if it helps.',
+        a: 'After a look at the house you get one flat figure, and work waits for your yes. That figure is set by fuel type, the size your rooms truly need, venting, duct changes and how easy the unit is to get at, and basement swaps here tend to be uncomplicated. Financing is there if it helps.',
       },
       {
         q: 'How do I know if my furnace in Mason should be repaired or replaced?',

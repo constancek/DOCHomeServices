@@ -31,11 +31,11 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Madisonville',
-        body: 'Old porches around Whetsel and Bramble call for damp-rated ceiling lamps and wall lanterns, since the roof stops rain but not humid air. On an open slab or in the yard, every fixture needs a wet-location label instead. Strings over a skinny lot clip onto a tensioned steel line, so the bulbs never pull on their own cord. Step lights suit porch stairs and back stoops, and a small accent can graze a tree or fence. If a porch lamp quits, try the switch, the breaker and the GFCI reset, then check any string for a cracked socket.',
+        body: 'Old porches around Whetsel and Bramble call for damp-rated ceiling lamps and wall lanterns, since the roof stops rain but not humid air. On an open slab or in the yard, every fixture needs a wet-location label instead. Strings over a skinny lot clip onto a tensioned steel line, so the bulbs never pull on their own cord. Step lights suit porch stairs and back stoops, and a small accent can graze a tree or fence. Once the lights are up, most outages have a simple cause: if a porch lamp quits, try the switch, the breaker and the GFCI reset, then check any string for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Madisonville',
-        body: 'We plan from how the space actually gets used. On a pre-war front porch that tends to mean a soft glow over the swing and a clear light on every stair. On a newer slab out back it tends to mean a bright lamp aimed at the grill, a gentler one above the table and a faint line of light where the slab meets the grass. We walk it with you, propose fixtures and where each goes, and connect it all to code. The goal is fewer black corners and a spot you still want after sunset. Most patio installs are done in a single day, every lamp tested.',
+        body: 'We plan from how the space actually gets used. On a pre-war front porch that tends to mean a soft glow over the swing and a clear light on every stair. On a newer slab out back it tends to mean a bright lamp aimed at the grill, a gentler one above the table and a faint line of light where the slab meets the grass. We walk it with you, propose fixtures and where each goes, and connect it all to code, aiming for fewer black corners and a spot you still want after sunset. The work itself rarely stretches out: most patio installs are done in a single day, with every lamp tested before we leave.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Madisonville',

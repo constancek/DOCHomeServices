@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora mixes old river-town houses with two- to four-unit buildings, and Census figures show 38.3% of homes heat with electricity, the rest mostly with gas. Close to four in ten homes were built before 1940, so a heat pump here was usually fitted long after the house went up, sometimes as a ductless unit in a converted flat. We work on central heat pumps, ductless systems and dual fuel setups, and we give you the price before any repair starts.',
   emergencyParagraph:
-    'NOAA normals count about 100 nights a year at or below freezing at the Cincinnati airport. If an Aurora heat pump gives out on one of them, the people who suffer first are babies, older relatives and anyone ill. We fix heat pumps and the backup heat behind them, mostly the same day, Saturday and Sunday too.',
+    'NOAA normals count about 100 nights a year at or below freezing at the Cincinnati airport, which gives a heat pump in Aurora plenty of cold nights to give out on. When one does, the people who suffer first are babies, older relatives and anyone ill. We fix heat pumps and the backup heat behind them, mostly the same day, Saturday and Sunday too.',
   commonIntro:
     'Aurora heat pump calls run from riverfront houses to small multi-unit buildings with ductless systems. These four come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Aurora?',
-        body: 'Read the date on the heat pump, not the house. An Aurora house from before 1940 may sit beside an outdoor unit just a few years old, and a worn contactor or defrost board on it gets fixed. An older system with a leak in its refrigerant circuit or a compressor that has died is where both prices go on the table. The Dearborn County Building Department issues building permits in Aurora, and we take care of that for a replacement. In an all-electric flat, a struggling heat pump tends to show up first as a far larger electric bill.',
+        body: 'Read the date on the heat pump, not the house. A house in Aurora from before 1940 may sit beside an outdoor unit just a few years old, and a worn contactor or defrost board on it gets fixed. An older system with a leak in its refrigerant circuit or a compressor that has died is where both prices go on the table. The bill can be a clue too, because in an all-electric flat, a struggling heat pump tends to show up first as a far larger electric bill. If replacement wins, the Dearborn County Building Department issues building permits in Aurora, and we take care of that for you.',
       },
     ],
     whyTitle: 'Why Aurora Homeowners and Landlords Call Us',
     whyParagraph:
-      'Aurora has old houses, small rentals and a historic downtown, and we repair heat pumps in all of them. We are family owned since 1993, our technicians are licensed and insured, and financing is available.',
+      'Aurora has old houses, small rentals and a historic downtown, and we repair heat pumps in all of them. We have been family owned since 1993, and the technicians who come to those homes are licensed and insured. Financing is available if the bill is more than you want to pay at once.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Aurora?',

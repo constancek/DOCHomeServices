@@ -4,13 +4,13 @@ export const oakley: LocationServiceCopy = {
   localParagraph:
     'In Oakley, a cut service stays cut until our licensed electrician has fixed the owner’s share of the service and, as a rule, an inspector has signed off. Census figures place nearly half the homes in 1939 or earlier, and an eighth built since 2000, many of them apartments. Older houses carry the risk of an original panel or weak grounding; the newer buildings more often fail on fresh work. We find the fault, then write the price down for you.',
   emergencyParagraph:
-    'A cut service leaves a house in Oakley without heat or cooling and puts the sump pump out of action, which hurts most in a basement that takes water. Keep your distance from a meter box hanging loose. Phone 911 about a downed line before you phone Duke Energy Ohio. Same-day visits are normal on most calls, weekends too.',
+    'A cut service leaves a house in Oakley without heat or cooling and puts the sump pump out of action, which hurts most in a basement that takes water. Until help arrives, keep your distance from a meter box hanging loose, and if a line is down, phone 911 before you phone Duke Energy Ohio. Same-day visits are normal on most calls, weekends too.',
   commonIntro:
     'Older houses and the newer apartment blocks in Oakley tend to lose their service in one of these ways:',
   localFaqs: [
     {
       q: 'Can a panel that took water in Oakley be switched back on?',
-      a: 'It can’t. Water ruins a panel even when it looks dry afterwards, and the utility won’t energise one that has been under. When Duck Creek overflowed in the July 2026 flash flood, that was exactly the kind of soaking that ends a panel’s life. We fit a new one, get it inspected and arrange the reconnect.',
+      a: 'It can’t. Water ruins a panel even when it looks dry afterward, and the utility won’t energize one that has been under. When Duck Creek overflowed in the July 2026 flash flood, that was exactly the kind of soaking that ends a panel’s life. Instead of trying to dry it out, we fit a new one, get it inspected and arrange the reconnect.',
     },
     {
       q: 'What should a renter in Oakley do once the power has been cut?',
@@ -33,11 +33,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Oakley',
-        body: 'A tag on a house in Oakley means the utility found something it refuses to energise, often a scorched socket, an unsafe panel or conductors left bare. That’s a deliberate decision, and cleaning up the mess you can see doesn’t reverse it. The tag lifts only when a licensed electrician has corrected the cause and an inspector has approved the correction. Hold on to whatever the utility left at the door; it normally names the reason, which shortens our diagnosis. Leave any meter lock as it is. Breaking one counts as criminal tampering in Ohio, and on a faulted service it puts power back where the utility already said no.',
+        body: 'A tag on a house in Oakley means the utility found something it refuses to energize, often a scorched socket, an unsafe panel or conductors left bare. That’s a deliberate decision, and cleaning up the mess you can see doesn’t reverse it. The tag lifts only when a licensed electrician has corrected the cause and an inspector has approved the correction. Hold on to whatever the utility left at the door, since it normally names the reason and that shortens our diagnosis. Leave any meter lock as it is. Breaking one counts as criminal tampering in Ohio, and on a faulted service it puts power back where the utility already said no.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Oakley',
-        body: 'An older house in Oakley, or a flat waiting on its next tenant, needs a careful restart after a long dead spell, because its panel or ground may be decades out of step with code. That look ends in either a quick inspection or a panel replacement, and we say which straight after. Labour, permit and inspection cost no less for a like-for-like rebuild than for a right-sized new service, so both are priced.',
+        body: 'An older house in Oakley, or a flat waiting on its next tenant, needs a careful restart after a long dead spell, because its panel or ground may be decades out of step with code. That look ends in either a quick inspection or a panel replacement, and we say which straight after. If it comes to a rebuild, labor, permit and inspection cost no less for a like-for-like panel than for a right-sized new service, so we price both and let you compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Choose Us for Disconnection Repair',

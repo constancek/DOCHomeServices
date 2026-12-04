@@ -4,7 +4,7 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'Pipe repair in Turpin Hills is mostly about connections, not worn-out pipe. The typical home was built in 1977, by Census figures, and about eight in ten went up between the 1960s and the 1990s, so the supply pipe usually has life left while joints, shutoff valves and fixture lines start to fail. Nine in ten homes are single detached houses, and nearly all are owner-occupied. We find the leak first and agree a written flat rate with you before we cut into a wall.',
   emergencyParagraph:
-    'An outside faucet that froze or a supply line that split can pour water into a basement or wall until the main is shut, so close that valve first. By NOAA normals, January lows around Cincinnati average about 23 degrees. Most burst pipes in Turpin Hills get a plumber the same day, weekends included.',
+    'An outside faucet that froze or a supply line that split can pour water into a basement or wall until the main is shut, so close that valve first. Those freezes are a real risk here, since by NOAA normals January lows around Cincinnati average about 23 degrees. Once the water is off, call us: most burst pipes in Turpin Hills get a plumber the same day, weekends included.',
   commonIntro:
     'Houses in Turpin Hills from the 1960s through the 1990s usually show a damaged pipe in one of these four ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Turpin Hills',
-        body: 'A leak behind drywall can travel along a pipe or framing before it shows. Leak detection equipment traces it back to the source, such as a worn valve, a joint inside a wall or a corroded pipe in the basement, so the opening stays small. We fix that section, test it with the water on, and leave the wall ready to patch. That is quicker and cheaper than opening walls to search.',
+        body: 'A leak behind drywall can travel along a pipe or framing before it shows, so the wet spot is often some distance from where the trouble started. Leak detection equipment traces it back to the source, such as a worn valve, a joint inside a wall or a corroded pipe in the basement, which keeps the opening small. That is quicker and cheaper than opening walls to search. Once the source is found, we fix that section, test it with the water on, and leave the wall ready to patch.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Pipe Repair',
@@ -54,7 +54,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'Can chemical drain cleaners damage the pipes in a house in Turpin Hills?',
-        a: 'They can. A store-bought cleaner works by attacking the clog, and it attacks older metal drain pipe and worn joints too. Repeated doses can leave a drain leaking where it only used to clog. A clog that keeps returning points to a problem a camera can find.',
+        a: 'They can. A store-bought cleaner works by attacking the clog, and it attacks older metal drain pipe and worn joints too, so repeated doses can leave a drain leaking where it only used to clog. A clog that keeps returning is a sign the cause sits further down the line, and that is a problem a camera can find without pouring anything else into the pipe.',
       },
     ],
   },

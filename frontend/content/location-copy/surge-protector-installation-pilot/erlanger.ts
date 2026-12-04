@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Erlanger',
-        body: 'Lots of houses here have replaced their original equipment, and a new air conditioner or heat pump is worth protecting from its first summer. About two in five homes heat with electricity, adding a heat pump or electric furnace to what a surge can reach. Most damage builds from small, frequent spikes, from grid swings and big appliances starting, rather than from lightning alone. A panel device sends them to ground before they spread, helping the HVAC and kitchen appliances last and lowering the risk of a spike starting a fire. Smart home gear in the newer subdivisions gets the same cover.',
+        body: 'Lots of houses here have replaced their original equipment, and a new air conditioner or heat pump is worth protecting from its first summer. About two in five homes heat with electricity, which adds a heat pump or electric furnace to what a surge can reach. Most damage builds from small, frequent spikes, from grid swings and big appliances starting, rather than from lightning alone. A panel device sends them to ground before they spread, helping the HVAC and kitchen appliances last and lowering the risk of a spike starting a fire, and smart home gear in the newer subdivisions gets the same cover from that one device.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Erlanger',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Erlanger',
-        body: 'Opening the panel tells us whether there’s an unused space and a correct position for the device. If the panel is full or failing, you hear what it needs first, and fixing it is up to you. We install to code and the manufacturer’s instructions. The permit and inspection are ours to handle where required, and for addresses that mail as Elsmere but sit in Erlanger, we confirm the city before filing.',
+        body: 'Opening the panel tells us whether there’s an unused space and a correct position for the device. If the panel is full or failing, you hear what it needs first, and fixing it is up to you. Whatever you decide there, the device itself goes in to code and the manufacturer’s instructions, and we handle the permit and inspection where required. Some addresses mail as Elsmere but sit in Erlanger, so we confirm the city before filing.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Surge Protection',

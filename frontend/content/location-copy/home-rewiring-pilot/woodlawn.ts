@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Housing in Woodlawn is mostly recent, by Census counts, with the median home from 1987 and about a third built after 2000, so full rewires are rare here. Two in three households rent, and roughly half the units are in buildings of five or more, so landlords book most of our work. Older houses from the 1940s and 1950s can lack circuits and grounded outlets. We test first, tell you if it’s fine, and put scope and flat price on paper before any wall opens.',
+    'Housing in Woodlawn is mostly recent, by Census counts, with the median home from 1987 and about a third built after 2000, so full rewires are rare here. Two in three households rent, and roughly half the units are in buildings of five or more, which is why landlords book most of our work. The exceptions are the older houses from the 1940s and 1950s, which can lack circuits and grounded outlets. We test first, tell you if it’s fine, and put scope and flat price on paper before any wall opens.',
   commonIntro:
     'In the apartments and houses of Woodlawn, wiring that needs more than a quick fix usually shows up as one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Woodlawn',
-        body: 'Rewiring pays off differently depending on the building here. In older rental units it means fewer calls about trips and dead outlets, and a steadier system that carries electric heat and modern appliances. Pulling out worn insulation and overloaded runs cuts fire risk, and faulty wiring is one of the main reasons houses catch fire. In the mid-century houses every outlet gets a ground, and any aluminum branch wire is replaced. Newer homes gain circuits for a remodel, bigger appliances, new lighting or smart devices. All of it meets current code and helps at resale.',
+        body: 'Rewiring pays off differently depending on the building here. In older rental units it means fewer calls about trips and dead outlets, and a steadier system that carries electric heat and modern appliances. It also cuts fire risk, because pulling out worn insulation and overloaded runs removes faulty wiring, one of the main reasons houses catch fire. In the mid-century houses the gain shows up at the outlet, since every outlet gets a ground and any aluminum branch wire is replaced. Newer homes gain circuits for a remodel, bigger appliances, new lighting or smart devices. Whatever the building, all of it meets current code and helps at resale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Woodlawn',
-        body: 'The tester sets the scope, and in this village it usually lands on partial work. That can be two weak runs, one room, a kitchen needing more capacity, or grounded receptacles in place of two-prong ones. When an older house is worn out from end to end, or aluminum or knob-and-tube surfaces across it, we quote the whole house beside the partial job, with new breakers, balanced circuits and a panel upgrade if needed. The owner chooses. First, press reset on any GFCI that’s tripped, by a sink, in a bath or garage, or outdoors. A breaker that resets and stays on may have just been overloaded.',
+        body: 'The tester sets the scope, and in this village it usually lands on partial work. That can be two weak runs, one room, a kitchen needing more capacity, or grounded receptacles in place of two-prong ones. When an older house is worn out from end to end, or aluminum or knob-and-tube surfaces across it, we quote the whole house beside the partial job, with new breakers, balanced circuits and a panel upgrade if needed, and the owner chooses between them. Before any of that, press reset on any GFCI that’s tripped, by a sink, in a bath or garage, or outdoors, since a dead outlet can trace back to one. A breaker that resets and stays on may have just been overloaded.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Woodlawn',
-        body: 'Owners and tenants usually stay put. We work in stages and give notice before any cut to power. The written scope spells out each wall and ceiling we open. For occupied apartments, we set times with the manager early so tenants aren’t surprised. Pulling the permit and booking the inspection is our job, and the work isn’t finished until it passes.',
+        body: 'Owners and tenants usually stay put while we work, because we go in stages and give notice before any cut to power. The written scope spells out each wall and ceiling we open, so nobody finds a hole they weren’t expecting. For occupied apartments, we set times with the manager early so tenants aren’t surprised either. Pulling the permit and booking the inspection is our job, and the work isn’t finished until it passes.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Home Rewiring',

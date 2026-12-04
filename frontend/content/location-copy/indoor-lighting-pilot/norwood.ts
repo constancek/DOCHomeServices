@@ -27,7 +27,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Norwood',
-        body: 'Most rooms in Norwood were built around one overhead fixture, so the plan works room by room from the busiest first. Kitchens get task light above the counters and sink, often recessed, with the center fixture kept for general light. Living rooms get a layered mix of an overhead source plus accent light where people sit or display things. Halls and stair runs get enough light to see every tread. Bedrooms and baths get fixtures matched to the room’s style, and basements and garages get even LED coverage. If a single light goes out, try a new bulb and flip the wall switch first.',
+        body: 'Most rooms in Norwood were built around one overhead fixture, so the plan works room by room from the busiest first. Kitchens get task light above the counters and sink, often recessed, with the center fixture kept for general light. Living rooms get a layered mix of an overhead source plus accent light where people sit or display things, and halls and stair runs get enough light to see every tread. Bedrooms and baths get fixtures matched to the room’s style, and basements and garages get even LED coverage. If a single light you already have goes out, try a new bulb and flip the wall switch first, since a dead bulb or an off switch is the simplest cause.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Norwood',
@@ -52,7 +52,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'Is it harder to update lighting in a house built before the war?',
-        a: 'It adds two checks to our first visit. Pre-war ceiling boxes often went in without a grounding conductor, and their switch boxes often missed the neutral that many smart switches live on. Each can be put right. Knowing before you buy saves money, so we open the boxes straight away.',
+        a: 'It adds two checks to our first visit. Pre-war ceiling boxes often went in without a grounding conductor, and their switch boxes often missed the neutral that many smart switches live on. Each can be put right, but it is cheaper to know about them before you buy fixtures or switches, so we open the boxes straight away.',
       },
     ],
   },

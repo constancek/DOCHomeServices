@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'In College Hill, the box, the ground and whether the light is new decide a fixture job, and the neighbourhood mixes pre-war and post-war houses along Hamilton Avenue. By Census count, 1,659 of 4,692 homes were built in 1939 or earlier and another 1,708 went up between 1940 and 1969. The post-war houses often have one ceiling light per room and a gloomy hall, while the pre-war ones add plaster and no ground. Roughly half are rented. We look first, then quote a fixed price.',
+    'In College Hill, the box, the ground and whether the light is new decide a fixture job, and the neighborhood mixes pre-war and post-war houses along Hamilton Avenue. By Census count, 1,659 of 4,692 homes were built in 1939 or earlier and another 1,708 went up between 1940 and 1969. The post-war houses often have one ceiling light per room and a gloomy hall, while the pre-war ones add plaster and no ground. Roughly half are rented, so the call may come from an owner or a manager, and either way we look first, then quote a fixed price.',
   commonIntro:
     'Pre-war and post-war houses in College Hill keep us coming back for these four light fixture jobs.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const collegeHill: LocationServiceCopy = {
     },
     {
       q: 'Can I get my landlord to replace a broken fixture in College Hill?',
-      a: 'Put the request in writing to the owner or manager, who books the work, since tenants need their approval before any fixture changes. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they provide safe and operating. We hang lights, not leases. Dead bulbs are yours to swap.',
+      a: 'Put the request in writing to the owner or manager, who books the work, since tenants need their approval before any fixture changes. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the electrical fixtures they provide safe and operating, so a broken fixture is theirs to sort out, although dead bulbs are yours to swap. We hang lights, not leases, which is why the owner is the one who calls us.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in College Hill',
-        body: 'What the box can bear decides what hangs from it. A chandelier or any heavy fixture wants a box listed for that load, and one with fan blades wants a fan-listed box. Many pre-war ceilings in College Hill were wired with no ground at all, so some fixtures sit in the truck until one is added. Lighting a hall or bedroom that never had a ceiling light means pulling new cable, a switch where it’s handy and a permit in most places here. In College Hill, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits.',
+        body: 'What the box can bear decides what hangs from it. A chandelier or any heavy fixture wants a box listed for that load, and one with fan blades wants a fan-listed box. Many pre-war ceilings in College Hill were wired with no ground at all, so some fixtures sit in the truck until one is added. Lighting a hall or bedroom that never had a ceiling light means pulling new cable, a switch where it’s handy and a permit in most places here, with Inspection Bureau, Inc. (IBI) reviewing and inspecting electrical permits in College Hill.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in College Hill',
-        body: 'LED bulbs are what most new fixtures are built for, giving steady light on less electricity, running cooler and going years between changes. A post-war kitchen in College Hill with one centre light leaves the counters dim, so a fixture over the sink or lights under the cabinets help. Dining rooms want light on the table, and living rooms look best with overhead and accent light mixed.',
+        body: 'LED bulbs are what most new fixtures are built for, giving steady light on less electricity, running cooler and going years between changes. Where those fixtures go matters as much as the bulb. A post-war kitchen in College Hill with one center light leaves the counters dim, so a fixture over the sink or lights under the cabinets help. Dining rooms want light on the table, and living rooms look best with overhead and accent light mixed.',
       },
     ],
     whyTitle: 'Why Owners and Renters in College Hill Choose Us for Light Fixtures',

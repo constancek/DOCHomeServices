@@ -31,11 +31,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mount Airy',
-        body: 'Our inspection is what settles it. We map which runs are first-generation and which were replaced, then check bare pipe for rust and test how the flow holds when several fixtures open together. Leaks coming back often, corrosion that’s well along, or a house still mostly on galvanized point to replacing it all as the smarter buy over time. One failing run in sound pipe gets a targeted repair, and we’ll tell you. Building an addition or redoing the kitchen opens the walls anyway, so that’s when to repipe. The written figure comes first.',
+        body: 'Our inspection is what settles it. We map which runs are first-generation and which were replaced, then check bare pipe for rust and test how the flow holds when several fixtures open together. Leaks coming back often, corrosion that’s well along, or a house still mostly on galvanized point to replacing it all as the smarter buy over time. One failing run in sound pipe gets a targeted repair instead, and we’ll tell you. If an addition or a kitchen redo is on your list, the walls will be open anyway, which makes that the time to repipe. Either way, the written figure comes first.',
       },
       {
         title: 'Living at Home During a Repipe in Mount Airy',
-        body: 'No one has to clear out, owners or tenants. The crew works a room, or a unit in the bigger blocks, then moves along, and water stays available except for brief cutoffs while each new section is soldered or crimped in. A repipe takes a few days to a week depending on home size. Each stage ends with a quick rundown from us and a swept floor.',
+        body: 'No one has to clear out, owners or tenants. The crew works one room at a time, or one unit at a time in the bigger blocks, and water stays available except for brief cutoffs while each new section is soldered or crimped in. Depending on home size, the whole repipe takes a few days to a week, and each stage ends with a quick rundown from us and a swept floor.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Mount Airy Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'What decides what a repipe costs for a home in Mount Airy?',
-        a: 'Three things decide it. They are the size of the place, the count of fixtures on the supply and whether it’s PEX or copper. You get that figure on paper after we inspect, never as a phone guess, and nothing starts until it’s approved. Financing is there for owners who want it.',
+        a: 'The size of the place, the count of fixtures on the supply and whether it’s PEX or copper decide it. You get that figure on paper after we inspect, never as a phone guess, and nothing starts until it’s approved. Financing is there for owners who want it.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Census figures date half the homes in Ross to 1960 through 1979, and hardly any to before 1940. That leaves plenty of original panels in service, now asked to carry air conditioning and, in almost four in ten homes, electric heat. A few houses here burn fuel oil, and switching one to a heat pump puts new demand on the panel. Newer homes book us for EV chargers and additions. We inspect from the meter base in, say when a repair is enough, and fix the price before work.',
   emergencyParagraph:
-    'If the cover is warm, the box crackles, or there’s a smell like a hot iron, call us, and most of these calls get a same-day visit. A breaker that won’t stay on is the same kind of call. If it’s dry, switch that breaker off. If there’s smoke or fire, get out and call 911. Weekends are included.',
+    'If the cover is warm, the box crackles, or there’s a smell like a hot iron, call us, and the same goes for a breaker that won’t stay on. Most of these calls get a same-day visit, weekends included. While you wait, switch that breaker off if the area is dry, and if there’s smoke or fire, get out and call 911.',
   commonIntro:
     'Most houses in Ross are single-family homes from the 1960s and 1970s, and these are the panel problems they tend to show:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Ross',
-        body: 'A panel that went in with the house in the 1970s may still be fine, so the inspection decides, not the house’s age. One breaker that won’t latch, a lug darkened by heat, or a single shorted circuit is fixed where it sits. Replacement comes up when fuses are still in use, when every slot is taken and you need more, when the bus shows scorching, or when breakers for that model can’t be bought. You choose between the two prices. Before calling, see if the tripped breaker latches on a second try, and find any GFCI outlet with its button popped, since that one can shut off others.',
+        body: 'A panel that went in with the house in the 1970s may still be fine, so the inspection decides, not the house’s age. One breaker that won’t latch, a lug darkened by heat, or a single shorted circuit is fixed where it sits. Replacement comes up when fuses are still in use, when every slot is taken and you need more, when the bus shows scorching, or when breakers for that model can’t be bought. You choose between the two prices. Before calling, two quick checks are worth a minute: see if the tripped breaker latches on a second try, and find any GFCI outlet with its button popped, since that one can shut off others down the line.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Ross',
-        body: 'The size of the new panel comes from a load count that includes electric heat, any planned heat pump or charger, and the rest of the house, not from the old one’s label. Work on the meter base or the service line changes the scope, and it shows on the quote before you agree. The electric utility handles the disconnect and reconnect. We pull the permit and arrange the final inspection.',
+        body: 'The size of the new panel comes from a load count that includes electric heat, any planned heat pump or charger, and the rest of the house, not from the old one’s label. If the meter base or the service line needs work too, that changes the scope, and it shows on the quote before you agree. On the day of the swap, the electric utility handles the disconnect and reconnect, while we pull the permit and arrange the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Electrical Panel Replacement',

@@ -31,7 +31,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Delhi Hills',
-        body: 'In Delhi Hills, a spa job belongs with a licensed electrician, even for owners who built their own decks. Breakers get changed, a 240-volt line with GFCI protection runs out, a shutoff goes up near the tub, the metal gets bonded and grounded, and Inspection Bureau, Inc. (IBI) inspects the result. Those rules exist because bathers sit in water close to that current. Get it wrong and the tub keeps tripping, burns out pumps, the heater or the control board, and can shock whoever is soaking. We size the breaker, do the load math, test the GFCI, separate hot from neutral and tighten every ground.',
+        body: 'In Delhi Hills, a spa job belongs with a licensed electrician, even for owners who built their own decks, because bathers sit in water close to that current. The work means changing breakers, running a 240-volt line with GFCI protection, putting a shutoff up near the tub and bonding and grounding the metal, after which Inspection Bureau, Inc. (IBI) inspects the result. Get any of it wrong and the tub keeps tripping, burns out pumps, the heater or the control board, and can shock whoever is soaking. To keep that from happening, we size the breaker, do the load math, test the GFCI, separate hot from neutral and tighten every ground.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Delhi Hills',
@@ -44,7 +44,7 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of hot tub wiring in Delhi Hills?',
-        a: 'The panel and the route. After we check the panel, you get one flat rate to approve before work starts. It reflects the panel’s capacity and space, the distance from the panel to the tub, and any upgrade. Qualifying homeowners can finance it.',
+        a: 'Mostly the panel and the route the cable takes. After we check the panel, you get one flat rate to approve before work starts, and it reflects the panel’s capacity and space, the distance from the panel to the tub, and any upgrade needed. Qualifying homeowners can finance it.',
       },
       {
         q: 'How long does spa wiring usually take in Delhi Hills?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'After a hard storm in Reading, a waiting list forms by breakfast, and the houses left dark once the rest of the block is lit usually have trouble at the meter, mast or panel. Census figures put the typical house at 1956, and roughly one in four went up before 1940, so many keep an original roof mast and the entrance cable they were built with. Breaks there tend to spread past what you see. About four in ten households rent, and owners approve photos and a fixed price first.',
+    'After a hard storm in Reading, a waiting list forms by breakfast, and the houses left dark once the rest of the block is lit usually have trouble at the meter, mast or panel. Census figures put the typical house at 1956, and roughly one in four went up before 1940, so many keep an original roof mast and the entrance cable they were built with. Breaks there tend to spread past what you see. About four in ten households rent, so it is the owner who approves our photos and a fixed price before work starts.',
   emergencyParagraph:
-    'Lose power to a house in Reading in a storm and the furnace or AC quits with the sump pump, a worry near Mill Creek while rain keeps coming. A line lying on the ground goes to 911 and Duke Energy Ohio first. Next morning is packed, though most callers still see an electrician that day, weekends too.',
+    'Lose power to a house in Reading in a storm and the furnace or AC quits along with the sump pump, a real worry near Mill Creek while rain keeps coming. If a line is lying on the ground, call 911 and Duke Energy Ohio before anything else. The next morning’s schedule fills fast, though most callers still see an electrician that same day, weekends too.',
   commonIntro:
     'From pre-war houses and two-families to apartment blocks, here is what storms leave behind for us in Reading:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Reading',
-        body: 'Stand at your front window in Reading, porches lit again along the block, your own rooms black, and the cause is almost certainly yours. The utility answers for the poles, the overhead wires to your wall and the meter, and its crews halt at that meter. Past it, the weatherhead, mast, entrance conductors, the socket enclosure the meter clips into and the panel are the homeowner’s, and the enclosure is the bit nobody guesses. Nobody from the utility will energise a torn enclosure or buckled mast. We photograph, repair, file the permit, schedule the inspection and arrange reconnection.',
+        body: 'Stand at your front window in Reading, porches lit again along the block, your own rooms black, and the cause is almost certainly yours. The utility answers for the poles, the overhead wires to your wall and the meter, and its crews halt at that meter. Past it, the weatherhead, mast, entrance conductors, the socket enclosure the meter clips into and the panel are the homeowner’s, and the enclosure is the bit nobody guesses. Since the utility will not energize a torn enclosure or buckled mast, those parts have to be fixed before your lights return, and that is our work: we photograph, repair, file the permit, schedule the inspection and arrange reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Reading',
-        body: 'Whether it falls across Benson Street or a yard, a wire the storm drops in Reading gets treated as live. Stay off it, bring the kids and animals indoors, and don’t drag limbs off it; 911 and the utility hear about a fallen line before an electrician. A portable generator runs only in the open, away from doors and windows, with the freezer plugged into its own outlets. Backfeeding it through a house outlet or the panel, with no transfer switch, energises the wires on your street and can kill the person working on them. Stop if the main trips again. Call us about meter or mast damage first.',
+        body: 'Whether it falls across Benson Street or a yard, a wire the storm drops in Reading gets treated as live. Stay off it, bring the kids and animals indoors, and don’t drag limbs off it; 911 and the utility hear about a fallen line before an electrician. A portable generator runs only in the open, away from doors and windows, with the freezer plugged into its own outlets. Backfeeding it through a house outlet or the panel, with no transfer switch, energises the wires on your street and can kill the person working on them. If the main trips again, stop and leave it off, and call us first about any meter or mast damage.',
       },
       {
         title: 'Surge Damage After a Storm in Reading',
@@ -42,7 +42,7 @@ export const reading: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Call Us After a Storm',
     whyParagraph:
-      'Our licensed electricians answer a storm-dark house in Reading as an emergency. We take pictures for your insurance, rebuild whichever of the mast, meter base or entrance cable broke, stand with the inspector and fix the price first.',
+      'Our licensed electricians treat a storm-dark house in Reading as an emergency. We fix the price first, take pictures for your insurance before anything changes, rebuild whichever of the mast, meter base or entrance cable broke, and stand with the inspector when the work is checked.',
     sharedFaqs: [
       {
         q: 'The block in Reading has power again, so why hasn’t our house come back?',
@@ -50,7 +50,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'What proof does my insurance company want after a storm damages our house in Reading?',
-        a: 'Before-repair photos and an invoice naming each part and task are what most adjusters work from, whether it’s a two-family or a single house. Storm damage on the homeowner’s side is a claim on your own policy, separate from the utility. We take those photos when we arrive, and financing is open to qualifying homeowners.',
+        a: 'Most adjusters work from before-repair photos and an invoice naming each part and task, whether it’s a two-family or a single house. Storm damage on the homeowner’s side is a claim on your own policy, separate from the utility, so that paperwork has to come from you. We take those photos when we arrive, before anything is touched, and if the claim leaves a gap, financing is open to qualifying homeowners.',
       },
       {
         q: 'If a storm hits overnight in Reading, when could an electrician come?',

@@ -37,11 +37,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Hamilton',
-        body: 'Assume every fallen line is energised. Stay a long stride beyond reach, herd children and pets inside, and let a branch draped across a wire lie where it fell. Ring 911 and the municipal utility first, since a downed line is the city’s to handle before any electrician. Generators belong on the driveway or the lawn, far from any opening into the house, with cords run to the fridge and lamps. Hooked to a socket or the panel without a transfer switch, it sends power up the street’s wires and can kill a lineworker. Quit resetting a main breaker that keeps tripping, and report the damage before hauling brush.',
+        body: 'Assume every fallen line is energized. Stay a long stride beyond reach, herd children and pets inside, and let a branch draped across a wire lie where it fell. Ring 911 and the municipal utility first, since a downed line is the city’s to handle before any electrician. A generator belongs on the driveway or the lawn, far from any opening into the house, with cords run to the fridge and lamps, because hooked to a socket or the panel without a transfer switch, it sends power up the street’s wires and can kill a lineworker. Quit resetting a main breaker that keeps tripping, and report the damage before hauling brush.',
       },
       {
         title: 'Surge Damage After a Storm in Hamilton',
-        body: 'Sometimes the outage is the small bill. A good share of the city heats with electricity, so a lightning spike near the line often reaches heat pump inverters along with furnace boards, cooktops and TVs. Of all the protection we fit, a whole-home surge protector in the panel is the least expensive. Have it fitted during the storm rebuild, while the service is already apart.',
+        body: 'Sometimes the outage is the small bill. A good share of the city heats with electricity, so a lightning spike near the line often reaches heat pump inverters along with furnace boards, cooktops and TVs, and replacing those costs far more than riding out the dark. Of all the protection we fit, a whole-home surge protector in the panel is the least expensive, and the best time to add it is during the storm rebuild, while the service is already apart.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Call Us After a Storm',
@@ -54,7 +54,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'What does my insurance company need after storm damage in Hamilton?',
-        a: 'Expect your adjuster to request photos plus an itemised invoice. Whatever the storm broke on the owner’s side is between you and your homeowner’s insurer, and the city utility plays no part. Our photographs show the damage exactly as we found it, and the invoice separates every item. Financing is open to qualifying homeowners.',
+        a: 'Expect your adjuster to request photos plus an itemized invoice. Whatever the storm broke on the owner’s side is between you and your homeowner’s insurer, and the city utility plays no part. Our photographs show the damage exactly as we found it, and the invoice separates every item so the adjuster can match each repair to the damage. If the claim leaves part of the bill with you, financing is open to qualifying homeowners.',
       },
       {
         q: 'How soon can you come out after a storm in Hamilton?',

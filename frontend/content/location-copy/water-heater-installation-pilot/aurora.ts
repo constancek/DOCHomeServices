@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Old houses dominate the stock in Aurora. Census figures show 38.8% of homes predate 1940 and 21.9% are in buildings of two to four units. Putting in a water heater there tends to mean a basement corner with a tired flue, shutoffs that barely turn and a narrow stair, or a separate tank for each unit. The newer homes are mostly simple swaps. If a pilot blew out or one part failed, you don’t need a new heater at all, and we’ll tell you so.',
   emergencyParagraph:
-    'Stop a leaking heater by closing its cold supply valve, then shutting gas or breaker. Gas odor: get outside, don’t touch a switch or the pilot, call Aurora Utilities once you’re clear. A carbon monoxide alarm sends everyone out first. Babies, older relatives and the sick can’t go long without hot water. Same-day replacement on most calls, weekends included.',
+    'Stop a leaking heater by closing its cold supply valve, then shutting off the gas or the breaker. If you smell gas, get outside without touching a switch or the pilot, and call Aurora Utilities once you’re clear. A carbon monoxide alarm sends everyone out first. Babies, older relatives and the sick can’t go long without hot water, so most calls get a same-day replacement, weekends included.',
   commonIntro:
     'Most of what we replace in Aurora sits in prewar basements or in small apartment buildings. Signs the tank is finished:',
   localFaqs: [
@@ -41,12 +41,12 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Aurora',
-        body: 'You can finance a new water heater in Aurora. The credit decision is instant once you’re approved, and there’s no penalty for an early payoff. Because the flat-rate price is approved first, a dead tank gets replaced this week rather than next month. Landlords who own several units in older buildings can put more than one heater on the same financing at once.',
+        body: 'You can finance a new water heater in Aurora, which helps most when a tank dies without warning. The credit decision is instant once you’re approved, and there’s no penalty for an early payoff. Because the flat-rate price is approved first and the financing settled alongside it, a dead tank gets replaced this week rather than next month. Landlords who own several units in older buildings can put more than one heater on the same financing at once.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the old basements and small apartment buildings across Aurora. Technicians are licensed, insured and background-checked, you agree to a flat price before we start, weekends carry no overtime, and we’ve been family owned since 1993.',
+      'We know the old basements and small apartment buildings across Aurora, and the technicians who work in them are licensed, insured and background-checked. You agree to a flat price before we start, weekends carry no overtime, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Aurora?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'In Crescent Springs, basement lighting usually means turning a plain lower level into a room the household actually uses. Census figures put the median home at 1993 and count only 783 detached houses among 2,173 homes, with apartments filling much of the rest. Basements come with the houses and townhouses off Buttermilk Pike, so we write for the people who own them. Most are tall poured rooms, finished with a few builder cans and no plan or left with joists exposed. We size up ceiling and circuit, then quote flat.',
+    'In Crescent Springs, basement lighting usually means turning a plain lower level into a room the household actually uses. Census figures put the median home at 1993 and count only 783 detached houses among 2,173 homes, with apartments filling much of the rest. The basements come with the houses and townhouses off Buttermilk Pike, so this page is written for the people who own them. Most are tall poured rooms, either finished with a few builder cans and no plan or left with the joists exposed. We size up the ceiling and circuit, then quote flat.',
   commonIntro:
     'Most lower levels in Crescent Springs are newer, so these are the requests we hear.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const crescentSprings: LocationServiceCopy = {
     },
     {
       q: 'I own a townhouse in Crescent Springs. Can you light the basement?',
-      a: 'Yes. Townhouse basements often run long and narrow between shared walls, so spacing decides whether the far end stays dim. Check association rules on electrical work first. Renters need the owner’s approval for new fixtures or circuits, and the owner or manager books the job.',
+      a: 'Yes. Townhouse basements often run long and narrow between shared walls, so spacing decides whether the far end stays dim. Because those walls are shared, check your association’s rules on electrical work before we set a date. If you rent rather than own, new fixtures or circuits need the owner’s approval, and the owner or manager books the job.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Crescent Springs',
-        body: 'Recessed cans fit the taller basements in Crescent Springs, giving a flat, uncluttered ceiling and even brightness over offices, gyms and media rooms. Thoughtful spacing erases the shadows a couple of center-mounted builder lights leave behind. LED goes in those cans because its output never drifts, it pulls less power and outlives older bulbs, and it hardly warms the room. We ask how you will use the space, check dimensions and height, plan spots and cable, mount, test brightness and confirm code. A lamp that refuses to light may only need a new bulb or a GFCI reset.',
+        body: 'Recessed cans fit the taller basements in Crescent Springs, giving a flat, uncluttered ceiling and even brightness over offices, gyms and media rooms. Thoughtful spacing erases the shadows a couple of center-mounted builder lights leave behind. LED goes in those cans because its output never drifts, it pulls less power and outlives older bulbs, and it hardly warms the room. We ask how you will use the space, check dimensions and height, plan spots and cable, mount, test brightness and confirm code. Later on, if a lamp refuses to light, it may only need a new bulb or a GFCI reset.',
       },
       {
         title: 'Basement Lighting Layouts in Crescent Springs',

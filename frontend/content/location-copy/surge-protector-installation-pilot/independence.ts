@@ -35,7 +35,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Independence',
-        body: 'Even a young panel has to offer a free position in the right place before the protector goes in. Should it turn out crowded or worn, that gets corrected first, with panel replacement if it comes to that, and you’re the one who decides. We follow code and the maker’s installation instructions, then file the permit and line up the inspection wherever one is required.',
+        body: 'Even a young panel has to offer a free position in the right place before the protector goes in, since the unit connects through the panel itself. Should the panel turn out crowded or worn, that gets corrected first, with panel replacement if it comes to that, and you’re the one who decides whether to go ahead. Once the panel is ready, we follow code and the maker’s installation instructions, then file the permit and line up the inspection wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Surge Protection',

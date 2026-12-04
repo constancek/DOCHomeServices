@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Most LED jobs in Maineville are upgrades to fairly young houses still lit like older ones. The village dates to 1850, but Census figures put the median home at 2004, with close to nine in ten built from 1980 on. That means plenty of open kitchens whose upper cabinets are ready for a strip below, and builder recessed cans still running older bulbs. About one home in four is rented, some in larger buildings. We check the fixtures, dimmers and wiring, then agree a price with you.',
+    'Most LED jobs in Maineville are upgrades to fairly young houses still lit like older ones. The village dates to 1850, but Census figures put the median home at 2004, with close to nine in ten built from 1980 on. That means plenty of open kitchens whose upper cabinets are ready for a strip below, and builder recessed cans still running older bulbs. About one home in four is rented, some in larger buildings, so the call sometimes comes from an owner updating a unit rather than a family redoing its own kitchen. Either way, we check the fixtures, dimmers and wiring, then agree a price with you.',
   commonIntro:
     'In Maineville, most homes went up in the last few decades, so these four signs cover most of what we wire in the village.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Maineville',
-        body: 'For houses from the 1990s and 2000s the argument for LED is running cost and comfort. Cans needing new bulbs every so often, counters without enough light and family rooms that glow all evening are where it shows. A semiconductor inside an LED gives off light when current flows, with no filament warming up, so the electricity goes to light instead of heat and lamps go far longer between changes. We study the layout, recommend fixtures and placement for even light, plan the connections, install, test the brightness and confirm the code side. If a light goes out, try a new bulb and the breaker.',
+        body: 'For houses from the 1990s and 2000s the argument for LED is running cost and comfort. Cans needing new bulbs every so often, counters without enough light and family rooms that glow all evening are where it shows. A semiconductor inside an LED gives off light when current flows, with no filament warming up, so the electricity goes to light instead of heat and lamps go far longer between changes. We study the layout, recommend fixtures and placement for even light, plan the connections, install, test the brightness and confirm the code side. Once the new fixtures are up, a light that goes out is usually quick to sort: try a new bulb and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Maineville',
@@ -35,7 +35,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Maineville',
-        body: 'Open kitchens in the village do well around 3000K, bright over the counters, with a lamp that renders color faithfully so food looks like food. Where the kitchen flows into a family room, separate dimmers let the sitting side soften in the evening. A garage or workshop can take 4000K and above, where seeing detail beats atmosphere. Bedrooms want warmer light.',
+        body: 'Open kitchens in the village do well around 3000K, bright over the counters, with a lamp that renders color faithfully so food looks like food. Where the kitchen flows into a family room, separate dimmers let the sitting side soften in the evening. The color then shifts by room: a garage or workshop can take 4000K and above, where seeing detail beats atmosphere, while bedrooms want warmer light.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for LED Lighting',

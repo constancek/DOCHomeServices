@@ -12,7 +12,7 @@ export const milford: LocationServiceCopy = {
     },
     {
       q: 'Who books water heater service for an apartment in Milford?',
-      a: 'Whoever owns the building. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping the appliances they supply safe and in working order, and (A)(6) to supplying reasonable hot water. We handle heaters; lease terms are not ours to settle. Some larger buildings run one central heater, and management decides about that one.',
+      a: 'Whoever owns the building books it. Ohio’s ORC 5321.04 (A)(4) holds owners to keeping the appliances they supply safe and in working order, and (A)(6) to supplying reasonable hot water. We handle heaters; lease terms are not ours to settle. The same goes for larger buildings that run one central heater, where management decides about that one.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Milford',
-        body: 'Storage heaters get drained, rinsed and an anode inspection. Tankless units get descaled, which means pumping a cleaning solution through the heat exchanger, and the small inlet filter is cleaned. Gas is the most common way homes here are heated, so many heaters in Milford burn gas and need their flue looked at. Electric units get element and wiring checks. Tankless can be a fair choice later, if an old tank needs replacing.',
+        body: 'Storage heaters get drained, rinsed and an anode inspection, while tankless units get descaled, which means pumping a cleaning solution through the heat exchanger, and their small inlet filter is cleaned. The fuel decides the rest of the visit. Gas is the most common way homes here are heated, so many heaters in Milford burn gas and need their flue looked at, and electric units get element and wiring checks instead. When an old tank does need replacing, tankless can be a fair choice later.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Book Water Heater Maintenance With Us',

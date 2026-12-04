@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington is mostly young housing, which keeps a spring AC visit simple. Census figures show 46.3% of homes went up in 2000 or later, so the builder designed the cooling in, with the air handler in a basement or hall closet and the condenser on a slab by the garage. Our work is coils, filter, drain and the electrical side. Apartment complexes make up a real slice of town, booked by management. You see a flat price first, and a healthy system gets a clean bill.',
+    'Burlington is mostly young housing, which keeps a spring AC visit simple. Census figures show 46.3% of homes went up in 2000 or later, so the builder designed the cooling in, with the air handler in a basement or hall closet and the condenser on a slab by the garage. With equipment laid out that way, our work comes down to coils, filter, drain and the electrical side. Apartment complexes make up a real slice of town, and those visits are booked by management. Either way you see a flat price first, and a healthy system gets a clean bill.',
   commonIntro:
     'Across the subdivisions and apartment complexes of Burlington, these are the usual reasons for a spring call:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Money spent on a tune-up pays off in Burlington when a house has no service history, when you’ve only just got the keys, when water is turning up by the air handler, when a buzz or rattle is new, or when the bonus room never cools. Owners of several rentals can group them into one appointment. Where the system had a proper check a year ago and still behaves, skip it. If it has already quit, or the lines are iced, that’s AC Repair. Window units aren’t ours. Between visits, swap filters, keep the slab tidy and leave the cabinet panels on.',
+        body: 'Money spent on a tune-up pays off in Burlington when a house has no service history, when you’ve only just got the keys, when water is turning up by the air handler, when a buzz or rattle is new, or when the bonus room never cools, and owners of several rentals can group them into one appointment. Where the system had a proper check a year ago and still behaves, skip it. If it has already quit, or the lines are iced, that’s AC Repair rather than maintenance, and window units aren’t ours. Between visits, swap filters, keep the slab tidy and leave the cabinet panels on.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Burlington',
@@ -40,7 +40,7 @@ export const burlington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Burlington Book AC Maintenance With Us',
     whyParagraph:
-      'Builder-installed heat pumps and central air keep our spring schedule full in Burlington. Each technician is licensed and insured, everyone we hire clears a background check and drug test, and you okay the price before anything starts.',
+      'Builder-installed heat pumps and central air keep our spring schedule full in Burlington, and every one is handled by a licensed, insured technician. Everyone we hire clears a background check and drug test, and you okay the price before anything starts.',
     sharedFaqs: [
       {
         q: 'How much is a heat pump or AC tune-up in Burlington?',

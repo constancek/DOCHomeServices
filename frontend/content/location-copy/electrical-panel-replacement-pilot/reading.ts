@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Reading’s median home went up in 1956, Census figures show, but roughly a quarter predate 1940, and a few of those still have a fuse board in the basement. The postwar houses mostly have breakers, just not enough of them for air conditioning, an electric dryer and a full kitchen. About four in ten homes are rented. We begin at the panel and work back to the meter base. If one tightened lug fixes it, we say so, and the price is agreed before anything is removed.',
+    'Reading’s median home went up in 1956, Census figures show, but roughly a quarter predate 1940, and a few of those still have a fuse board in the basement. The postwar houses mostly have breakers, just not enough of them for air conditioning, an electric dryer and a full kitchen running at once. About four in ten homes are rented, so the call often comes from a landlord as well as an owner. Whoever rings, we begin at the panel and work back to the meter base, because the fault is not always inside the box. If one tightened lug fixes it, we say so, and the price is agreed before anything is removed.',
   emergencyParagraph:
-    'Mill Creek floods are why we ask whether water got near the panel; if it did, don’t touch it. A hum, a hot smell, sparks, scorch marks or a breaker that snaps back off means a same-day call, weekends included. If the panel is dry and cool, shut that breaker off. For smoke or fire, get out and call 911.',
+    'Mill Creek floods are why we ask whether water got near the panel, and if it did, don’t touch it. A hum, a hot smell, sparks, scorch marks or a breaker that snaps back off all mean a same-day call, weekends included. If the panel is dry and cool, shut that breaker off and leave it off until we get there. For smoke or fire, get out and call 911.',
   commonIntro:
     'In the postwar houses and older basements around Reading, these are the panel problems that bring us out:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Reading',
-        body: 'A postwar panel in Reading was installed for a household that owned far fewer appliances. Replacing it lets air conditioning, an electric dryer and a modern kitchen run side by side without trips, and frees spaces for an EV charger or heat pump later on. Where fuses are still in use, breakers take over, so a trip is a flip of a switch instead of a hunt for the right fuse. Each circuit is labeled. And a buyer’s inspector who finds a new, permitted panel has nothing to flag there.',
+        body: 'A postwar panel in Reading was installed for a household that owned far fewer appliances. Replacing it lets air conditioning, an electric dryer and a modern kitchen run side by side without trips, and frees spaces for an EV charger or heat pump later on. Where fuses are still in use, breakers take over, so a trip is a flip of a switch instead of a hunt for the right fuse. Each circuit is labeled as well, which helps anyone working in the house later, and a buyer’s inspector who finds a new, permitted panel has nothing to flag there.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Reading',
@@ -37,7 +37,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Reading',
-        body: 'We count the load the house carries now and add what’s planned, and that count sets the panel size, not the old label. When the meter base or service line is worn, the job gets bigger, and you’ll see why before approving. Duke Energy Ohio cuts and restores the service around the swap. The permit and inspection are ours to handle, so there’s no office for you to call.',
+        body: 'We count the load the house carries now and add what’s planned, and that count sets the panel size, not the old label. If the meter base or service line is worn, the job gets bigger, and you’ll see why before approving it. During the swap, Duke Energy Ohio cuts the service and restores it once the new panel is in. The permit and inspection are ours to handle, so there’s no office for you to call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Electrical Panel Replacement',

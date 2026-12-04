@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Sharonville splits two ways for tankless. Census figures show 42.9% of homes rented and about three in ten units in buildings of five or more, where the heater lives in a closet and any switch is the owner’s project. The rest are mostly houses from 1960 to 1999, median 1974, where a garage or basement wall and a short vent path make the install fairly direct. Electric heat is common here too, so we check panel room. Price is agreed first.',
+    'Sharonville splits two ways for tankless. Census figures show 42.9% of homes rented and about three in ten units in buildings of five or more, where the heater lives in a closet and any switch is the owner’s project. The rest are mostly houses from 1960 to 1999, median 1974, where a garage or basement wall and a short vent path make the install fairly direct. Electric heat is common here too, so before recommending a model we check how much room the panel has left. Whichever way it goes, the price is agreed first.',
   emergencyParagraph:
-    'Puddle forming beneath the wall-hung heater: the cold handle under it goes off, then gas or breaker. A gas smell in a closet or garage: leave, lights alone, gas company phoned from the parking lot. CO alarm: clear the unit first. Kids, elderly neighbors and the ill need hot water most. Same day on most calls, weekends included.',
+    'If a puddle forms beneath the wall-hung heater, turn off the cold handle under it, then the gas or breaker. If you smell gas in a closet or garage, leave the lights alone, get out and phone the gas company from the parking lot, and if a CO alarm sounds, clear the unit first. Kids, elderly neighbors and the ill need hot water most, so we come the same day on most calls, weekends included.',
   commonIntro:
     'Between the apartment buildings and the 1970s and 1980s houses in Sharonville, these calls come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Sharonville',
-        body: 'Instead of holding a tank of hot water, a tankless heater brings cold water up to temperature as it runs through, and it bolts to a wall. Whether it’s worth it in Sharonville depends on peak demand, meaning how many showers and appliances overlap, plus the gas pipe and vent route, or for the many electric-heated homes, panel capacity. In an apartment closet the vent path is usually the hard part. We pull the permit where one is needed. Financing: instant credit decision on approval, no prepayment penalties. A one-bedroom with a sound tank rarely gains enough to switch.',
+        body: 'Instead of holding a tank of hot water, a tankless heater brings cold water up to temperature as it runs through, and it bolts to a wall. Whether it’s worth it in Sharonville depends on peak demand, meaning how many showers and appliances overlap, plus the gas pipe and vent route, or for the many electric-heated homes, panel capacity. In an apartment closet the vent path is usually the hard part, and we pull the permit where one is needed. A one-bedroom with a sound tank rarely gains enough to switch. Where the numbers do work, financing comes with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Sharonville, and When You Don’t Need It',
@@ -42,11 +42,11 @@ export const sharonville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Apartment closets and 1970s garages make up most tankless work we do in Sharonville. Licensed and insured, family owned since 1993, no overtime fees, and our promise holds: we make it right, or you don’t pay.',
+      'Apartment closets and 1970s garages make up most tankless work we do in Sharonville. We’re licensed and insured, family owned since 1993 and charge no overtime fees, and our promise holds: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a tankless install or repair priced in Sharonville?',
-        a: 'With a flat rate, given before work. Gas or electric, any gas line, vent or panel upgrade, and where the unit mounts set an install price; a closet costs differently from a garage. For a repair the failed part decides it. Landlords can get a building priced unit by unit.',
+        a: 'With a flat rate, given before work. For an install, the price depends on gas or electric, any gas line, vent or panel upgrade, and where the unit mounts, since a closet costs differently from a garage. For a repair the failed part decides it. Landlords can get a building priced unit by unit.',
       },
       {
         q: 'When is a tank a better choice than tankless?',

@@ -8,7 +8,7 @@ export const saylerPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a tingle from a lamp a wiring problem in Sayler Park?',
-      a: 'It can. With no ground, cracked insulation or a loose splice, voltage can end up on a metal lamp or appliance case. If you feel a tingle, stop using the item, switch off the circuit if it’s safe, and call. We trace the cause before anything else.',
+      a: 'It can be. With no ground, cracked insulation or a loose splice, voltage can end up on a metal lamp or appliance case. If you feel a tingle, stop using the item, switch off the circuit if it’s safe, and call, and we trace the cause before anything else.',
     },
     {
       q: 'I’m buying an older house in Sayler Park. Should I have the wiring tested first?',
@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Sayler Park',
-        body: 'In Sayler Park, a rewire mostly means retiring wiring before it quits. Insulation from the first half of the last century crumbles, connections loosen with every heat cycle, and knob-and-tube was installed with no ground. New wiring lowers the fire risk, and faulty wiring ranks among the leading causes of house fires. It also brings grounded receptacles and enough circuits for central air and a modern kitchen. The house meets current code, takes smart devices and new lighting without strain, and keeps its resale value better than one still on its original wiring.',
+        body: 'In Sayler Park, a rewire mostly means retiring wiring before it quits. Insulation from the first half of the last century crumbles, connections loosen with every heat cycle, and knob-and-tube was installed with no ground. Faulty wiring ranks among the leading causes of house fires, so replacing it lowers that risk directly. New wiring also brings grounded receptacles and enough circuits for central air and a modern kitchen. Afterward the house meets current code, takes smart devices and new lighting without strain, and keeps its resale value better than one still on its original wiring.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Sayler Park',
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Sayler Park',
-        body: 'Nobody has to pack a bag. We take the house a room at a time and call out each outage ahead. Plaster gets slower, careful cuts, and the scope you sign maps every opening in walls and ceilings. Being inside Cincinnati, the neighborhood comes under Inspection Bureau, Inc. (IBI) for the electrical permit and the final look, and our office books that.',
+        body: 'Nobody has to pack a bag, because we take the house a room at a time and call out each outage ahead. Plaster gets slower, careful cuts, and the scope you sign maps every opening in walls and ceilings. Because Sayler Park sits inside Cincinnati, Inspection Bureau, Inc. (IBI) handles the electrical permit and the final look, and our office books that.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Home Rewiring',

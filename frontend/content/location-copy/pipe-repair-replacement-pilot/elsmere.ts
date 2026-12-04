@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'In Elsmere, homes span more than a century of building, so we see every kind of plumbing. Census figures put the median home at 1970, with about a third built before 1960 and one in five since 2000. Older houses may still have steel water lines and iron drains, and newer ones more often lose a fitting or a line that froze. The city also has a few hundred mobile homes, whose water lines run beneath the floor. You approve a written price before we start.',
   emergencyParagraph:
-    'When a pipe bursts in Elsmere, shut the main before calling. In a mobile home, the lines under the floor sit in cold air and can freeze when the January low reaches about 23°F. Mold from a soaked floor is hardest on anyone with asthma. Most burst pipes get a plumber that same day, weekends included.',
+    'When a pipe bursts in Elsmere, shut the main before calling. In a mobile home, the lines under the floor sit in cold air and can freeze when the January low reaches about 23°F. Even once the pipe is fixed, a soaked floor can grow mold, and that is hardest on anyone with asthma. Most burst pipes get a plumber that same day, weekends included.',
   commonIntro:
     'From pre-war houses to manufactured homes, these signs of pipe damage come up most in Elsmere:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Elsmere',
-        body: 'A bad joint, a worn valve or a short damaged length is a repair, and the sound pipe around it stays. A run that’s cracked, crushed or corroded through is a replacement. Under a slab, a no-dig method can spare concrete where the pipe’s path allows. A full repipe makes sense only when failure is widespread, most likely in the oldest houses. You get a written price before we cut, permits are pulled where code requires them, and the work is tested before we leave.',
+        body: 'A bad joint, a worn valve or a short damaged length is a repair, and the sound pipe around it stays. A run that’s cracked, crushed or corroded through is a replacement instead. When that run lies under a slab, a no-dig method can spare the concrete where the pipe’s path allows. A full repipe makes sense only when failure is widespread, most likely in the oldest houses. Whichever it turns out to be, you get a written price before we cut, permits are pulled where code requires them, and the work is tested before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Elsmere',

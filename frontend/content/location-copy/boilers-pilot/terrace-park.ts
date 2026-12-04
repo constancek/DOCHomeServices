@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'In Terrace Park, nearly every home is an owner-occupied single house, and about a quarter of them, 25.6% by Census figures, date from 1939 or earlier. Those older houses are where we find radiators and boilers; many homes from the 1940s and 1950s, the village’s biggest building period, run forced air instead. Boiler calls here tend to be a pump, a control or pressure that won’t hold, and you approve a set price before we fix it.',
   emergencyParagraph:
-    'A Terrace Park boiler that stops on a winter night, with about 100 nights a year at or below freezing at the CVG station (NOAA normals), is a risk for babies, older relatives and anyone ill. In a long cold spell, radiator pipes are at risk as well. Most no-heat calls are reached the same day, weekends included.',
+    'When a boiler stops on a winter night in Terrace Park, it is a risk for babies, older relatives and anyone ill, and the CVG station logs about 100 nights a year at or below freezing (NOAA normals). In a long cold spell, the radiator pipes are at risk as well. Most no-heat calls are reached the same day, weekends included.',
   commonIntro:
     'Terrace Park boiler calls come almost entirely from homeowners with older houses. These come up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Terrace Park?',
-        body: 'The boiler’s label shows its install year, and that is what to go on, not the age of the house. A worn circulator, a failed zone valve or igniter, or a dead expansion tank is a repair on a boiler with a sound vessel. When the heat exchanger or a section leaks, or each winter brings another repair, we price a new boiler next to fixing the old one, with financing available. Because owners here carry the upkeep themselves, a 60 to 90 minute fall service pays off: we check pressure, expansion tank, safety controls, burner, venting and leaks, and bleed radiators.',
+        body: 'The boiler’s label shows its install year, and that is what to go on, not the age of the house. On a boiler with a sound vessel, a worn circulator, a failed zone valve or igniter, or a dead expansion tank is a repair. When the heat exchanger or a section leaks, or each winter brings another repair, we price a new boiler next to fixing the old one, with financing available. Keeping a boiler out of that second group is mostly upkeep, and because owners here carry it themselves, a 60 to 90 minute fall service pays off: we check pressure, expansion tank, safety controls, burner, venting and leaks, and bleed radiators.',
       },
     ],
     whyTitle: 'Why Terrace Park Homeowners Call Us',
     whyParagraph:
-      'Almost every Terrace Park call comes from the owner of the house, and they want straight answers. Our technicians are licensed and insured, background-checked and drug-tested, and you approve the flat price before work starts.',
+      'Almost every Terrace Park call comes from the owner of the house, and they want straight answers, which is what our technicians give them. Each one is licensed and insured, background-checked and drug-tested, and you approve the flat price before work starts.',
     sharedFaqs: [
       {
         q: 'How is a Terrace Park boiler repair priced?',
-        a: 'By what’s wrong. Bleeding air or resetting a lockout is minor; a new circulator is more; a leaking cast-iron section is the larger end. We find the fault, give you one flat-rate number, and do the work after you agree to it. No overtime fees apply.',
+        a: 'It’s priced by what’s wrong. Bleeding air or resetting a lockout is minor, a new circulator is more, and a leaking cast-iron section is the larger end. We find the fault, give you one flat-rate number, and do the work after you agree to it, with no overtime fees.',
       },
       {
         q: 'Should I repair or replace the boiler in my Terrace Park home?',

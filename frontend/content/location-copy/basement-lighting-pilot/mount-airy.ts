@@ -27,7 +27,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mount Airy',
-        body: 'Under a finished ceiling in Mount Airy, recessed fixtures do the most good. They ride flush with the tile grid or the drywall, so nothing hangs into headroom, and a planned spread lights the carpet from wall to wall rather than in puddles. We fit LED trims because their output holds steady season after season, they draw far less power than the old incandescents and they give off little warmth in a room that already traps it. Ahead of any quote we learn how the space gets used, measure clearance, mark positions and plan cable. Installation, light-level testing and a code check finish the job.',
+        body: 'Under a finished ceiling in Mount Airy, recessed fixtures do the most good. They ride flush with the tile grid or the drywall, so nothing hangs into headroom, and a planned spread lights the carpet from wall to wall rather than in puddles. We fit LED trims because their output holds steady season after season, they draw far less power than the old incandescents and they give off little warmth in a room that already traps it. Before any quote we learn how the space gets used, measure clearance, mark positions and plan cable, and once the fixtures are in, light-level testing and a code check finish the job.',
       },
       {
         title: 'Basement Lighting Layouts in Mount Airy',
@@ -52,7 +52,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'Do better basement lights pay off when selling a house in Mount Airy?',
-        a: 'Hardly, on the appraisal sheet. Buyers walking through do react when a finished lower level near Mount Airy Forest feels like a den rather than storage. If yours is unfinished, light it for your own use and leave resale guessing aside.',
+        a: 'Hardly, on the appraisal sheet. Buyers walking through do react, though, when a finished lower level near Mount Airy Forest feels like a den rather than storage, so any payoff shows up in how the space feels on a tour. If yours is unfinished, light it for your own use and leave resale guessing aside.',
       },
     ],
   },

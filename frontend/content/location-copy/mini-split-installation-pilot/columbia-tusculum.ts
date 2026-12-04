@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Columbia-Tusculum',
-        body: 'For one attic room, a single-zone system pairs a head with a condenser of its own; a whole top floor can go multi-zone, with several heads sharing one. We work out each room’s summer heat gain separately, because a head larger than the room needs cycles off before the air is dry. Mount points sit near the ceiling with nothing in front. Hillside lots often favor a wall bracket over a pad for the condenser. Lines and drain pass through a small hole into a cover, preferably on a side or rear wall out of the street’s view. Every install includes a dedicated circuit.',
+        body: 'For one attic room under the roof, a single-zone system pairs a head with a condenser of its own, while a whole top floor can go multi-zone, with several heads sharing one. We figure each room’s summer heat gain separately, since a head larger than the room needs cycles off before the air has been dried. Inside, each head goes up near the ceiling with nothing standing in front of it. On these hillside lots a wall bracket often beats a pad for the condenser. The lines and drain exit through one small hole into a cover, ideally on a side or rear wall where the street can’t see it, and every install includes a dedicated circuit.',
       },
       {
         title: 'Financing a Mini-Split in Columbia-Tusculum',
@@ -48,7 +48,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Columbia-Tusculum?',
-        a: 'We give you a single flat rate after seeing the house, and work waits for your approval. Heads and zones drive it, along with the condenser run, wiring or panel work, bracket mounting on a slope and access. Financing is offered.',
+        a: 'We set one flat rate once we’ve walked the house, and nothing starts until you approve it. The number moves with how many heads and zones you want, how far the condenser run goes, any wiring or panel work, whether the slope means a bracket mount, and how easy the spot is to reach. Financing is offered for owners who want it.',
       },
       {
         q: 'How long does a mini-split install take in Columbia-Tusculum?',

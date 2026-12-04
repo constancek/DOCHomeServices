@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Most of Finneytown was built in the 1940s and 50s, and Census figures place its median house in 1959. The kitchens in those postwar houses got maybe two counter plugs, so today the kettle, the air fryer and the microwave take turns on one power strip, and a few bedrooms still carry two-slot, ungrounded outlets. Before quoting, we put a meter on the outlet, its circuit and the panel, say so if a flipped breaker was the cause, and agree the price up front.',
   emergencyParagraph:
-    'If a plate in Finneytown is warm, a socket browns or sparks, something smells scorched, or a switch gives you a jolt, stop using it. A welded plug and a breaker that refuses to reset count too. Cut that circuit only from a dry floor, and with smoke, leave and dial 911. Most get a same-day visit, weekends too.',
+    'If a plate in Finneytown is warm, a socket browns or sparks, something smells scorched, or a switch gives you a jolt, stop using it, and treat a welded plug or a breaker that refuses to reset the same way. Cut that circuit only from a dry floor, and if there is smoke, leave and dial 911. Most of these calls get a same-day visit, weekends too.',
   commonIntro: 'Here’s what usually brings us to Finneytown:',
   localFaqs: [
     {
@@ -32,7 +32,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Finneytown',
-        body: 'Three checks cost nothing. Press the reset on each GFCI you can find, bathroom, basement, garage and any outside wall included, since one tripped device in a postwar house can take a whole run of kitchen sockets with it. Then scan the panel for a breaker resting off or midway. Then test any wall switch near the dead socket, because one may control it. Power back means no visit. A USB socket or a smart switch is a nicety, not a repair. A socket or switch that’s hot, buzzing, browned or sparking, or a breaker that pops again straight after a reset, is one for an electrician.',
+        body: 'Three checks cost nothing. First, press the reset on each GFCI you can find, bathroom, basement, garage and any outside wall included, since one tripped device in a postwar house can take a whole run of kitchen sockets with it. Then scan the panel for a breaker resting off or midway, and test any wall switch near the dead socket, because one may control it. Power back means no visit. A socket or switch that’s hot, buzzing, browned or sparking, or a breaker that pops again straight after a reset, is one for an electrician. Upgrades are a separate matter, since a USB socket or a smart switch is a nicety, not a repair.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Finneytown',
@@ -41,7 +41,7 @@ export const finneytown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Switches and Outlets',
     whyParagraph:
-      'A licensed electrician tests the socket and follows its circuit back to the panel before you hear a number. When a reset or a replacement is the whole fix, you’ll hear that. Everything else is grounded to code.',
+      'Before you hear a number, a licensed electrician tests the socket and follows its circuit back to the panel, so the price rests on what the wiring actually shows. When a reset or a replacement is the whole fix, you’ll hear that, and anything beyond it is grounded to code.',
     sharedFaqs: [
       {
         q: 'What will I pay for outlet or switch repair in Finneytown?',

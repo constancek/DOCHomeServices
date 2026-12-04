@@ -35,7 +35,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Newport?',
-        body: 'The report settles it. A tired breaker, loose terminals or a bath with no GFCI protection get repaired. A panel too small for central air, a heat pump or a car charger gets replaced. If cloth or knob-and-tube cable still carries most of the load in an older building, you see a rewire price set against the spot repairs and pick. Duke Energy Kentucky is responsible for the meter and the line from the pole; our work starts at the meter base. Take the report to any electrician you like.',
+        body: 'The report settles it. A tired breaker, loose terminals or a bath with no GFCI protection get repaired. A panel too small for central air, a heat pump or a car charger gets replaced. If cloth or knob-and-tube cable still carries most of the load in an older building, you see a rewire price set against the spot repairs and pick. All of that work sits on your side of the meter: Duke Energy Kentucky is responsible for the meter and the line from the pole, and our work starts at the meter base. Take the report to any electrician you like.',
       },
     ],
     whyTitle: 'Why Newport Homeowners and Landlords Call Us',

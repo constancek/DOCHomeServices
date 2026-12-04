@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'In Greendale, most central air was added to a house built for a furnace. Census figures put the median home at 1958, so the ducts were sized for heat and the cooling came later. With 87.4% of homes on gas heat, the usual setup is a gas furnace with the AC coil on top, sharing the furnace blower. That means a weak blower motor can look like an AC problem. We find the actual fault and price it before starting.',
   emergencyParagraph:
-    'Heat is hardest on older residents who live alone and on families with infants, especially in the upstairs rooms of mid-century houses. The weather station at CVG, which the National Weather Service uses for this area, averages about 22 days a year at 90 degrees or more. We repair central air and heat pumps, usually the same day, weekends included.',
+    'Heat is hardest on older residents who live alone and on families with infants, especially in the upstairs rooms of mid-century houses, and hot days come often enough here: the weather station at CVG, which the National Weather Service uses for this area, averages about 22 days a year at 90 degrees or more. When the cooling quits on one of them, we repair central air and heat pumps, usually the same day, weekends included.',
   commonIntro:
     'Most Greendale cooling runs through a gas furnace in a house from the 1940s to the 1970s. These problems come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start at the furnace, because in most Greendale homes that’s where the filter lives, and a clogged one can ice the coil sitting above it. Then look at the thermostat and the breaker. When a fresh filter or a breaker reset brings the cooling back, skip the service call. Phone us if the breaker flips again or a puddle forms by the furnace. A technician checks the condenser outside and the blower inside, then hands you a flat price to approve. Once the repair is done, we read the vent temperature to prove it works.',
+        body: 'Start at the furnace, because in most Greendale homes that’s where the filter lives, and a clogged one can ice the coil sitting above it. Then look at the thermostat and the breaker. When a fresh filter or a breaker reset brings the cooling back, skip the service call. If the breaker flips again or a puddle forms by the furnace, phone us, because those signs point past the filter. A technician checks the condenser outside and the blower inside, then hands you a flat price to approve, and once the repair is done, we read the vent temperature to prove it works.',
       },
       {
         title: 'Repair or Replace Your AC in Greendale?',

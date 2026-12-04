@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Decks built in the 1980s and 1990s carry most of the patio lighting we do in Forestville, and the question is whether the builder ever ran power out to them. The Census median for when homes here went up is 1981. Those decks are usually wide enough for a grill and a table, yet the only light is a coach lamp by the door. Townhouses and apartment buildings line much of Beechmont and Five Mile. We find the nearest power and price the work before any sod is lifted.',
+    'Decks built in the 1980s and 1990s carry most of the patio lighting we do in Forestville, and the question is whether the builder ever ran power out to them. The Census median for when homes here went up is 1981. Those decks are usually wide enough for a grill and a table, yet the only light is a coach lamp by the door. Townhouses and apartment buildings line much of Beechmont and Five Mile, and their patios raise the same question. Either way, we find the nearest power and price the work before any sod is lifted.',
   commonIntro:
     'Around Forestville, in unincorporated Anderson Township, most patio calls come from wide decks and townhouse patios. Four requests come up again and again.',
   localFaqs: [
@@ -39,12 +39,12 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Forestville',
-        body: 'Few decks here got a circuit when the builder finished them. Without an outdoor receptacle, cable leaves the house through the soffit or a thin cut in the lawn, and you see that route, priced, before we begin. A switch by the back door can run the whole deck. We put a GFCI at the start of the run and make every joint in a weatherproof box, and Inspection Bureau, Inc. handles electrical permits, which we file where required.',
+        body: 'Few decks here got a circuit when the builder finished them. Without an outdoor receptacle, cable leaves the house through the soffit or a thin cut in the lawn, and you see that route, priced, before we begin. Once power reaches the deck, a switch by the back door can run all of it. We put a GFCI at the start of the run and make every joint in a weatherproof box, and where a permit is required we file it with Inspection Bureau, Inc., which handles electrical permits.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who sort out where you cook, eat and lounge before picking a lamp. Every new circuit starts at a GFCI on cable built for weather, ratings match each spot, and the price is set before we begin.',
+      'Our licensed electricians sort out where you cook, eat and lounge before picking a lamp. Every new circuit starts at a GFCI on cable built for weather, each fixture’s rating matches its spot, and the price is set before we begin.',
     sharedFaqs: [
       {
         q: 'How do you price deck lighting in Forestville?',
@@ -52,7 +52,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'How long does a deck lighting job in Forestville take?',
-        a: 'Most patio installs are done in a single day. Cable for a new circuit sometimes means a thin slice through the lawn or a soffit panel off for the afternoon, and we show you where first. Adding lamps where a working outdoor circuit already reaches stays quiet.',
+        a: 'Most patio installs are done in a single day. Cable for a new circuit sometimes means a thin slice through the lawn or a soffit panel off for the afternoon, and we show you where first. Adding lamps where a working outdoor circuit already reaches skips that step and stays quiet.',
       },
       {
         q: 'How do deck lights in Forestville stay safe in the rain?',

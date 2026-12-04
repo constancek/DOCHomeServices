@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Crestview Hills, home to Thomas More University, is a young city, with a median home from 1984 and fewer than one in twenty older than 1960, by Census figures. So grease and low spots outrank old roots here. About four in ten homes are detached, with townhouses and condos making up a quarter and apartment buildings a fifth, so a clog in a shared line can stop several households at once. The flat price is yours to approve in writing before we start on the line.',
+    'Crestview Hills, home to Thomas More University, is a young city, with a median home from 1984 and fewer than one in twenty older than 1960, by Census figures. With lines that young, grease and low spots outrank old roots here. About four in ten homes are detached, with townhouses and condos making up a quarter and apartment buildings a fifth, so a clog in a shared line can stop several households at once. The flat price is yours to approve in writing before we start on the line.',
   emergencyParagraph:
-    'What backs up from a sewer is dirty, germ-laden water, so keep children and pets away from it. Stop using water, and in an attached townhouse or apartment let the neighbours on your line know. If the water keeps rising and the shutoff can be reached safely, close it. Most backups get a plumber that day, weekends included.',
+    'What backs up from a sewer is dirty, germ-laden water, so keep children and pets away from it. Stop using water, since every flush or rinse adds to the backup, and in an attached townhouse or apartment let the neighbors on your line know so they stop too. If the water keeps rising and the shutoff can be reached safely, close it. Most backups get a plumber that day, weekends included.',
   commonIntro:
     'Townhouses, condos, apartment buildings and houses from the 1980s and 1990s make up Crestview Hills, and a sewer line in trouble usually shows it this way.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Crestview Hills',
-        body: 'Very little housing predates the 1960s in Crestview Hills, so old clay joints full of roots are less common here than in older river towns. Grease is what we expect first, laid down by years of cooking until a full household load closes the gap. Next comes the belly, where settled ground lets a run dip, hold water and trap solids. Townhouse rows and apartment buildings funnel grease from several kitchens into one line. Now and then the public sewer is where the clog sits. Each of those needs a different fix, so we start with the camera.',
+        body: 'Very little housing predates the 1960s in Crestview Hills, so old clay joints full of roots are less common here than in older river towns. Grease is what we expect first, laid down by years of cooking until a full household load closes the gap. The next most common cause is a belly, where settled ground lets a run dip, hold water and trap solids that pile up over time. In townhouse rows and apartment buildings the grease problem multiplies, since several kitchens funnel into one line. Now and then the clog sits out in the public sewer rather than your line. Each of those needs a different fix, so we start with the camera to see which one we’re dealing with.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Crestview Hills',
@@ -50,7 +50,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'What decides the cost of sewer backup repair in Crestview Hills?',
-        a: 'The cause, and whether the line needs opening or part of it replaced. Jetting grease out of a shared townhouse line is a smaller job than replacing a sagging run. We won’t guess a number by phone. After the camera you sign a written flat rate, and financing is open to qualifying homeowners.',
+        a: 'The cause decides most of it, along with whether the line only needs opening or part of it has to be replaced. Jetting grease out of a shared townhouse line is a smaller job than replacing a sagging run, and the two can look alike from the basement, so we won’t guess a number by phone. After the camera shows which one you have, you sign a written flat rate, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Is digging always part of sewer repair in Crestview Hills?',

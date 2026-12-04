@@ -44,7 +44,7 @@ export const campWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan work in Camp Washington?',
-        a: 'The rate is flat, given after the airflow is traced and approved before work starts. In buildings this old, it depends on getting to the wiring, the duct’s length and path, the fan selected and any fix the outside vent needs. Homeowners who qualify can finance the work.',
+        a: 'With a flat rate, given after the airflow is traced and approved before work starts. In buildings this old, that figure depends on getting to the wiring, the duct’s length and path, the fan selected and any fix the outside vent needs, which is why we trace first and price second. Homeowners who qualify can finance the work.',
       },
       {
         q: 'How long does a bathroom fan job in Camp Washington take?',

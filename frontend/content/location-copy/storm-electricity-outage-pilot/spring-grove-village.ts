@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Owners in Spring Grove Village who ring about meter or mast damage early, the morning after a storm, usually get their lights back first, because any house still dark on a lit street has damage on its own side. More than half the homes here date from 1939 or earlier, Census figures show, and two in three stand alone, so rooftop masts, first-generation service cable and aging panels turn up often. Damage there often spreads past the visible break. We photograph, then price.',
+    'Owners in Spring Grove Village who ring about meter or mast damage early, the morning after a storm, usually get their lights back first, because any house still dark on a lit street has damage on its own side. More than half the homes here date from 1939 or earlier, Census figures show, and two in three stand alone, so rooftop masts, first-generation service cable and aging panels turn up often. Damage on equipment that old often spreads past the visible break, so we photograph everything we find, then price the repair.',
   emergencyParagraph:
     'With the power gone, a house in Spring Grove Village has neither heat nor cooling, and the sump sits dead while rain is still falling. Report a fallen line to 911 and Duke Energy Ohio before anyone else. The day after a storm, repair calendars jam up, yet we still get to most homes by evening, weekends no exception.',
   commonIntro:
@@ -33,7 +33,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Spring Grove Village',
-        body: 'Whatever wire comes down in Spring Grove Village, assume current is flowing through it. Youngsters and the cat wait indoors, branches stay wherever they fell on it, and the first numbers dialled are 911 and the utility, ahead of any electrician. A portable generator earns its keep on the back patio or lawn, well clear of any open window, with cords running to each appliance. Wired into a socket or the panel minus a transfer switch, it backfeeds the line and can kill the crew member restoring it. Stop flipping a main breaker that keeps dropping out. Ask us about the meter before raking up.',
+        body: 'Whatever wire comes down in Spring Grove Village, assume current is flowing through it. Keep youngsters and the cat indoors, leave branches wherever they fell on it, and make 911 and the utility the first numbers dialed, ahead of any electrician. A portable generator earns its keep on the back patio or lawn, well clear of any open window, with cords running to each appliance; wired into a socket or the panel without a transfer switch, it backfeeds the line and can kill the crew member restoring it. Stop flipping a main breaker that keeps dropping out, because it is tripping for a reason, and ask us about the meter before you rake up.',
       },
       {
         title: 'Surge Damage After a Storm in Spring Grove Village',
@@ -50,11 +50,11 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'What should I hand my insurer after storm damage in Spring Grove Village?',
-        a: 'You’ll need two things. One is a set of photographs from before the repair began, the other an itemised invoice. Damage on the owner’s side is yours to raise with your insurance company, not the utility. We photograph on arrival and itemise every line, and qualifying homeowners can finance.',
+        a: 'You’ll need two things, a set of photographs from before the repair began and an itemized invoice. Damage on the owner’s side is yours to raise with your insurance company, not the utility, so we photograph on arrival and itemize every line. Qualifying homeowners can also finance the repair.',
       },
       {
         q: 'How soon after a storm can you reach Spring Grove Village?',
-        a: 'Each hour you wait pushes you further back, since electricians and inspectors book solid the same morning in strict call order. Most houses still see us that day. The fix normally takes a single day, while the queue is what drags.',
+        a: 'Most houses still see us that day, but each hour you wait pushes you further back, since electricians and inspectors book solid the same morning in strict call order. The fix itself normally takes a single day, and it’s the queue that drags, so call as soon as you see damage.',
       },
     ],
   },

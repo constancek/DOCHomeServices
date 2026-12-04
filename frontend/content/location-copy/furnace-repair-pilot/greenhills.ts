@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills furnace work is shaped by how the village was built. The original plans left out basements, so in some homes the furnace sits in a crawl space, and reaching it is part of the job. Census figures show 71.1% of homes heat with gas and 23.4% with electricity, so we carry parts for both. More than half the houses went up between 1940 and 1959, which means most furnaces have been replaced at least once. We find what failed, then give you the price before any work starts.',
+    'Furnace work in Greenhills is shaped by how the village was built. The original plans left out basements, so in some homes the furnace sits in a crawl space, and reaching it is part of the job. Census figures show 71.1% of homes heat with gas and 23.4% with electricity, so we carry parts for both. More than half the houses went up between 1940 and 1959, which means most furnaces have been replaced at least once. We find what failed, then give you the price before any work starts.',
   emergencyParagraph:
-    'NOAA normals at CVG show roughly 100 nights a year dropping to 32 degrees or lower, so a Greenhills furnace that quits in winter can’t wait. A newborn, an elderly parent or someone ill feels it first, and a cold row unit risks frozen pipes. Gas or electric, we usually fix it the day you call, weekends too.',
+    'NOAA normals at CVG show roughly 100 nights a year dropping to 32 degrees or lower, so a furnace in Greenhills that quits in winter can’t wait. A newborn, an elderly parent or someone ill feels it first, and a cold row unit risks frozen pipes. Gas or electric, we usually fix it the day you call, weekends too.',
   commonIntro:
     'Greenhills mixes 1940s and 1950s houses with the original row townhomes, and the furnace problems follow that housing:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Greenhills?',
-        body: 'The house’s age won’t settle this, because a 1950s Greenhills home has likely had more than one furnace. Check the unit’s own date. On a younger furnace, a new blower motor or pressure switch is a fair repair. A crack in the heat exchanger is not; it can let carbon monoxide into living space, and if the CO alarm sounds, get everybody out before you phone anyone. A replacement here requires a village building permit, which we pull, and in a crawl space the new unit has to fit, so we measure before quoting. Watch for gas bills creeping up in an ordinary winter.',
+        body: 'The house’s age won’t settle this, because a 1950s home in Greenhills has likely had more than one furnace, so check the unit’s own date. Gas bills creeping up in an ordinary winter are a sign that it is slipping. On a younger furnace, a new blower motor or pressure switch is a fair repair. A crack in the heat exchanger is not; it can let carbon monoxide into living space, and if the CO alarm sounds, get everybody out before you phone anyone. A replacement here requires a village building permit, which we pull, and in a crawl space the new unit has to fit, so we measure before quoting.',
       },
     ],
     whyTitle: 'Why Greenhills Homeowners and Landlords Call Us',

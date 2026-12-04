@@ -35,7 +35,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Amberley',
-        body: 'A weatherproof lamp above the overhead door plus a motion sensor aimed down the front walk spare you a dark arrival. Workshop tools and a garage freezer can push an old single circuit past its limit, so we add a new circuit where the existing one is overloaded and explain that cost up front. Outlets for tools can go in at the same visit, which saves a second permit. We pull the permit where one is needed.',
+        body: 'A weatherproof lamp above the overhead door plus a motion sensor aimed down the front walk spare you a dark arrival. Inside, workshop tools and a garage freezer can push an old single circuit past its limit, so we add a new circuit where the existing one is overloaded and explain that cost up front. Outlets for tools can go in at the same visit, which saves a second permit, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Garage Lighting',

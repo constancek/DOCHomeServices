@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg has river-town houses next to newer apartments, so jobs here range from a whole house to one unit. Census figures put roughly one home in six before 1940, while more than a third were built after 2000 and over a third are in complexes of five or more units. The oldest houses may still hide ungrounded cloth-covered wire. Mid-century homes often lack circuits, and some may have aluminum. After testing, we leave sound wiring alone, and anything we find gets a written scope and flat price before work.',
+    'Lawrenceburg has river-town houses next to newer apartments, so jobs here range from a whole house to one unit. Census figures put roughly one home in six before 1940, while more than a third were built after 2000 and over a third are in complexes of five or more units. Each age brings its own wiring: the oldest houses may still hide ungrounded cloth-covered wire, mid-century homes often lack circuits, and some may have aluminum. We test before deciding anything and leave sound wiring alone, and anything we find gets a written scope and flat price before work.',
   commonIntro:
     'In older houses near the river and in newer apartments in Lawrenceburg, wiring trouble usually surfaces in one of these forms.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Lawrenceburg',
-        body: 'Safety comes first for an older house in Lawrenceburg. Faulty wiring is among the top causes of house fires, and new runs with real grounds and an even load across the panel stop circuits from overheating. Over half the homes here heat with electricity, so steady circuits count in January, and a rewire leaves room for modern HVAC, a heat pump upgrade and larger appliances. Where aluminum turns up, copper replaces it. The house finishes on current code, wired for smart devices and new lighting, and easier to sell.',
+        body: 'Safety comes first for an older house in Lawrenceburg. Faulty wiring is among the top causes of house fires, and new runs with real grounds and an even load across the panel stop circuits from overheating. That steadiness counts in January, since over half the homes here heat with electricity, and a rewire also leaves room for modern HVAC, a heat pump upgrade and larger appliances. Where aluminum turns up, copper replaces it. The house finishes on current code, wired for smart devices and new lighting, and easier to sell.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Lawrenceburg',
-        body: 'Testing sets the scope, not the age of the building. Work is partial when it’s one apartment with tired circuits, a kitchen short on capacity, a couple of bad runs or two-prong receptacles that need grounded replacements. Finding original wire, aluminum or knob-and-tube across most of a house means a whole-home quote goes in beside the partial, with new breakers, balanced circuits and a bigger panel if the current one is too small for what’s added, and the owner picks. Check first for a popped GFCI at a kitchen, bath, garage or outdoor outlet. Old fuses over wiring that tests sound may call for just a panel swap.',
+        body: 'Testing sets the scope, not the age of the building. Work is partial when it’s one apartment with tired circuits, a kitchen short on capacity, a couple of bad runs or two-prong receptacles that need grounded replacements. Finding original wire, aluminum or knob-and-tube across most of a house means a whole-home quote goes in beside the partial, with new breakers, balanced circuits and a bigger panel if the current one is too small for what’s added, and the owner picks. Sometimes the answer is smaller than either: check first for a popped GFCI at a kitchen, bath, garage or outdoor outlet, and know that old fuses over wiring that tests sound may call for just a panel swap.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Lawrenceburg',
-        body: 'Nearly every family and tenant stays put through a rewire in Lawrenceburg. Work goes section by section, with a warning ahead of each shutoff. The signed scope names every wall and ceiling we open. We file for the permit and schedule the inspection. Where the job includes a new service, Lawrenceburg Municipal Utilities owns the meter, and we work out the changeover with them.',
+        body: 'Nearly every family and tenant stays put through a rewire in Lawrenceburg, because the work goes section by section, with a warning ahead of each shutoff. The signed scope names every wall and ceiling we open, and we file for the permit and schedule the inspection ourselves. Where the job includes a new service, Lawrenceburg Municipal Utilities owns the meter, and we work out the changeover with them.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lawrenceburg Choose Us for Home Rewiring',

@@ -12,7 +12,7 @@ export const hartwell: LocationServiceCopy = {
     },
     {
       q: 'I own a rental in Hartwell. Can recessed lights go in between tenants?',
-      a: 'Yes, and a vacant house makes it the simplest moment. Ohio’s ORC 5321.04 (A)(4) obliges landlords to maintain the electrical fixtures they supply in good and safe working order. Tenants hoping for downlights should ask their landlord, who books us; leases stay out of our work. Tenants can still swap a bulb.',
+      a: 'Yes, and the gap between tenants is the simplest moment to do it, because empty rooms let us cut and wire without working around anyone. Ohio’s ORC 5321.04 (A)(4) obliges landlords to maintain the electrical fixtures they supply in good and safe working order, so the decision sits with the owner. Tenants hoping for downlights should ask their landlord, who books us, and leases stay out of our work. Swapping a bulb is still something tenants can do.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Hartwell',
-        body: 'Rooms in older houses here were wired around one fixture, so corners stay murky and worktops catch your shadow. Downlights succeed only with spacing worked out ahead of time. Too much distance between them opens dark seams; too little bleaches the room flat. Our aim is the counter, the chairs and the route across the room. We look over the room and its ceiling structure, settle placement, choose suitable housings, run wiring, mount every light and test brightness. The number of fixtures a room needs is something we recommend after seeing it in person.',
+        body: 'Rooms in older houses here were wired around one fixture, so corners stay murky and worktops catch your shadow. Downlights fix that only with spacing worked out ahead of time, because too much distance between them opens dark seams and too little bleaches the room flat. We aim the light at the counter, the chairs and the route across the room. The work runs from looking over the room and its ceiling structure to settling placement, choosing suitable housings, running wiring, mounting every light and testing brightness. How many fixtures a room needs is something we recommend after seeing it in person.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Hartwell',
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Hartwell',
-        body: 'LED downlights suit older rooms that never enjoyed good light. Kitchen counters receive level light along their length. Over the tub, a damp-rated fixture stands up to bathroom steam. Finished basements get a clean, bright ceiling, and long hallways get even light. Landlords appreciate that these fixtures last many years and draw less electricity than old bulbs, which means fewer bulb complaints from tenants.',
+        body: 'LED downlights suit older rooms that never enjoyed good light, and each room gets the version that fits it. Kitchen counters receive level light along their length, and over the tub a damp-rated fixture stands up to bathroom steam. Finished basements get a clean, bright ceiling, and long hallways get even light from one end to the other. Landlords appreciate that these fixtures last many years and draw less electricity than old bulbs, which means fewer bulb complaints from tenants and fewer trips to answer them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Recessed Lighting',

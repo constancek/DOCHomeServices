@@ -31,7 +31,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Spring Grove Village',
-        body: 'However good you are with tools, a spa circuit is work for a licensed electrician. It means opening the panel, adding ground-fault protection, mounting an outdoor cutoff, bonding the tub’s metal and passing inspection, and each step has to be exact. A miss leaves you with a spa that trips, a failed heater, pump or control board, or a bather who gets shocked. We bring a proper load calculation, the right breaker, solid grounds and conductors kept where they belong. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Spring Grove Village.',
+        body: 'However good you are with tools, a spa circuit is work for a licensed electrician. It means opening the panel, adding ground-fault protection, mounting an outdoor cutoff, bonding the tub’s metal and passing inspection, and each step has to be exact. A miss leaves you with a spa that trips, a failed heater, pump or control board, or a bather who gets shocked. We bring a proper load calculation, the right breaker, solid grounds and conductors kept where they belong. Passing inspection is part of the job too, and in Spring Grove Village, Inspection Bureau, Inc. (IBI) is the office that reviews and inspects electrical permits.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Spring Grove Village',
@@ -48,7 +48,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'Is a spa hookup a one-day job in Spring Grove Village?',
-        a: 'Usually it is. A panel short on capacity, or a tub far down the yard, can add time. When an old panel must come out first, that work goes into the schedule we hand you with the quote.',
+        a: 'Usually it is. A panel short on capacity, or a tub far down the yard that needs a longer run, can add time. When an old panel must come out first, that work goes into the schedule we hand you with the quote, so you know the full timeline before we start.',
       },
       {
         q: 'Do prewar houses in Spring Grove Village need a new panel for a spa?',

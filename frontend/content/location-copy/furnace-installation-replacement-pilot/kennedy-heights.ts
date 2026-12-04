@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Kennedy Heights was laid out as an 1880s subdivision, and Census figures show nearly half its housing predates 1940. On streets like Davenant Avenue, the furnace usually lives in a cellar and exhausts up a masonry flue it shares with the water heater. Two homes in three burn gas. A high-efficiency model sends exhaust through PVC in a side wall and needs a condensate line, so the water heater left behind may need a flue liner. The figure is agreed first, and if a repair covers it, that’s our advice.',
+    'Kennedy Heights was laid out as an 1880s subdivision, and Census figures show nearly half its housing predates 1940. On streets like Davenant Avenue, the furnace usually lives in a cellar and exhausts up a masonry flue it shares with the water heater, and two homes in three burn gas. That shared flue shapes a replacement: a high-efficiency model sends exhaust through PVC in a side wall and needs a condensate line, so the water heater left behind may need a flue liner. The figure is agreed first, and if a repair covers it, that’s our advice.',
   emergencyParagraph:
-    'Around 23F is a typical January low, and a cold house is hardest on infants, grandparents and anyone unwell. Should you smell gas, step outside and phone the gas company, leaving switches and the pilot alone. Everyone gets out if a CO alarm sounds. A cracked heat exchanger retires the furnace. Most stocked calls get a same-day swap, weekends included.',
+    'Around 23F is a typical January low here, and a cold house is hardest on infants, grandparents and anyone unwell. Before anything else, rule out danger: should you smell gas, step outside and phone the gas company, leaving switches and the pilot alone, and if a CO alarm sounds, everyone gets out. A cracked heat exchanger can be behind that alarm, and it retires the furnace. When replacement is the answer, most stocked calls get a same-day swap, weekends included.',
   commonIntro:
     'Up on the ridge above the Little Miami valley, these are the furnace troubles in Kennedy Heights that usually end with a new unit:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Kennedy Heights, and When a Repair Will Do',
-        body: 'Old house, newer furnace is common here, so the decision rests on the equipment. One worn-out piece on a recent model, such as a flame sensor that keeps fouling, gets fixed, and you’ll see a repair quote, not a sales pitch. Different story if the heat exchanger has split: combustion gases, carbon monoxide among them, could reach the living space, so the burner stays off and replacement is the answer. A string of service calls, discontinued components, or a second floor that never catches up also make a new furnace sensible. Some owners book the swap in October to avoid a January scramble. You get both numbers.',
+        body: 'Old house, newer furnace is common here, so the decision rests on the equipment. One worn-out piece on a recent model, such as a flame sensor that keeps fouling, gets fixed, and you’ll see a repair quote, not a sales pitch. It’s a different story if the heat exchanger has split: combustion gases, carbon monoxide among them, could reach the living space, so the burner stays off and replacement is the answer. A string of service calls, discontinued components, or a second floor that never catches up also make a new furnace sensible. Some owners book the swap in October to avoid a January scramble, and whichever way you lean, you get both numbers.',
       },
       {
         title: 'Choosing the Right New Furnace in Kennedy Heights',
@@ -37,7 +37,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Kennedy Heights',
-        body: 'You can spread a furnace over time with financing. Approval gives you an instant answer on credit, and settling the account early adds nothing. The flat-rate figure is signed off before the old furnace is unbolted, so when one gives out mid-cold-snap, the replacement can go ahead now rather than once the money is put aside. Owners of a two-family on Kennedy Avenue or elsewhere can finance a furnace for each side.',
+        body: 'You can spread a furnace over time with financing, and approval gives you an instant answer on credit, with nothing added for settling the account early. Because the flat-rate figure is signed off before the old furnace is unbolted, a furnace that gives out mid-cold-snap can be replaced now rather than once the money is put aside. Owners of a two-family on Kennedy Avenue or elsewhere get the same terms and can finance a furnace for each side.',
       },
     ],
     whyTitle: 'Why Homeowners in Kennedy Heights Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of a new furnace in Kennedy Heights?',
-        a: 'We see the house, then write one flat number, and nothing happens until you agree to it. Fuel type, how much furnace the house really needs, flue or wall venting, duct changes and the trip down the cellar stairs drive it. Financing can cover it.',
+        a: 'We see the house first, then write one flat number, and nothing happens until you agree to it. That number is driven by fuel type, how much furnace the house really needs, flue or wall venting, duct changes and the trip down the cellar stairs. Financing can cover it if you’d rather not pay all at once.',
       },
       {
         q: 'Is a repair or a new furnace the better deal in Kennedy Heights?',

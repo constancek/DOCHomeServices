@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, the front porch drives a lot of fan calls. Census figures show two homes in five were standing by 1940, and those tend to have shallow boxes set in plaster for a lamp rather than a fan. About one in five has gone up since 2000, with tall rooms needing a down rod. Porch fans need a weather rating. Before any quote we look in the box, tell you if rebalancing is the entire fix, and fix the price with the old fixture still up.',
+    'In Columbia-Tusculum, the front porch drives a lot of fan calls, and a porch fan needs a weather rating. Census figures show two homes in five were standing by 1940, and those tend to have shallow boxes set in plaster for a lamp rather than a fan. About one in five has gone up since 2000, with tall rooms needing a down rod. Before any quote we look in the box, tell you if rebalancing is the entire fix, and fix the price with the old fixture still up.',
   commonIntro:
     'Old porches, plaster ceilings and a handful of new builds shape the fan calls we get from Columbia-Tusculum.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Columbia-Tusculum',
-        body: 'Start with where it’s going. A porch fan needs a damp or wet rating, and on an older front porch a plain design tends to suit the trim. Bedrooms in the older houses here run modest, so shorter blades fit. The newer builds bring open living rooms that want a wider sweep, and their high ceilings need a rod. A low ceiling keeps the fan tight to it. When the fan replaces the room’s one overhead light, pick one with a light built in, and lean toward a stronger mover for a stuffy upstairs room.',
+        body: 'Start with where it’s going. A porch fan needs a damp or wet rating, and on an older front porch a plain design tends to suit the trim. Inside, room size steers the blade length: bedrooms in the older houses here run modest, so shorter blades fit, while the newer builds bring open living rooms that want a wider sweep, and their high ceilings need a rod. A low ceiling goes the other way and keeps the fan tight to it. When the fan replaces the room’s one overhead light, pick one with a light built in, and lean toward a stronger mover for a stuffy upstairs room.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Columbia-Tusculum',
-        body: 'A loose blade or bracket screw explains plenty of wobbles, so snug them, then try the little adhesive weights packed with the fan. Remotes that go dead want batteries, and if nothing spins, the pull chain or the wall switch is often just off. Flip the housing’s direction slide when the heat comes on. Past that point, a licensed electrician should take it, whether the trouble is an old box with no fan rating, wire or a switch that isn’t there yet, a ceiling too high for a stepladder, or a motor that hums, gives off a hot smell or sets lights blinking. We fit Recessed Lighting too.',
+        body: 'A loose blade or bracket screw explains plenty of wobbles, so snug them, then try the little adhesive weights packed with the fan. Remotes that go dead want batteries, and if nothing spins, the pull chain or the wall switch is often just off. Flip the housing’s direction slide when the heat comes on. Past that point, a licensed electrician should take it, whether the trouble is an old box with no fan rating, wire or a switch that isn’t there yet, a ceiling too high for a stepladder, or a motor that hums, gives off a hot smell or sets lights blinking. If the room also needs more light, we fit Recessed Lighting too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Columbia-Tusculum',
@@ -40,11 +40,11 @@ export const columbiaTusculum: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Ceiling Fans',
     whyParagraph:
-      'Porch or parlor, every fan gets its box and wiring checked before it goes up. When balance is all it needs, we say so. Licensed electricians mount and wire to code at a price fixed before we begin.',
+      'Porch or parlor, every fan gets its box and wiring checked before it goes up, and when balance is all an old fan needs, we say so. Licensed electricians mount and wire to code at a price fixed before we begin.',
     sharedFaqs: [
       {
         q: 'What will a ceiling fan installation cost in Columbia-Tusculum?',
-        a: 'We name one flat rate once the box has had a look. Its fitness for a fan, the height of the ceiling, any added wire or switch, and a weather-rated porch model decide the figure. Where a permit is required, we pull it. Qualifying homeowners can spread the cost through financing, lighting or switch upgrades included.',
+        a: 'We name one flat rate once we’ve had a look at the box. Whether it’s fit for a fan, the height of the ceiling, any added wire or switch, and a weather-rated porch model decide the figure, and where a permit is required, we pull it. Qualifying homeowners can spread the cost through financing, lighting or switch upgrades included.',
       },
       {
         q: 'Is it safe to hang a fan on a high ceiling?',

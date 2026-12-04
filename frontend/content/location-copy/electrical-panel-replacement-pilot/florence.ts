@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Two in three homes in Florence were built before 1980, and Census figures put the median at 1972. Roughly half the households rent, and about half of all homes heat with electricity. A panel from that decade carrying a heat pump, an electric range and a stacked laundry runs out of room fast. We start by testing the breakers, the feed wiring and the meter base. A loose lug might be all that’s wrong, and we’d say so. Your fixed price comes before any work.',
+    'Two in three homes in Florence were built before 1980, and Census figures put the median at 1972. Roughly half the households rent, and about half of all homes heat with electricity, which is where an old panel feels the strain: one from that decade carrying a heat pump, an electric range and a stacked laundry runs out of room fast. We start by testing the breakers, the feed wiring and the meter base, because a loose lug might be all that’s wrong, and we’d say so. Your fixed price comes before any work.',
   emergencyParagraph:
-    'Burnt smells, heat, sparks or soot at the panel need us today, like a breaker that won’t stay reset. Water seeping in from the unit above is as serious. Leave the breakers alone unless you and the floor are dry and nothing feels warm. If smoke appears, walk out and phone 911. Most calls get same-day arrival, weekends included.',
+    'Burnt smells, heat, sparks or soot at the panel need us today, and so does a breaker that won’t stay reset. Water seeping in from the unit above is as serious. Until we arrive, leave the breakers alone unless you and the floor are dry and nothing feels warm, and if smoke appears, walk out and phone 911. Most calls get same-day arrival, weekends included.',
   commonIntro:
     'In Florence, between the apartment buildings and the houses from the sixties and seventies, these come up most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Florence',
-        body: 'About half the homes in Florence heat with electricity, which puts a heavy load on the panel all winter. A new panel gives the heat pump, range, water heater and dryer the circuits they need and leaves spare spaces for a car charger or a hot tub, so the cold-night trips stop. Leftover fuses come out. A typed directory inside the door helps the next tenant as much as the owner. When a unit sells, the buyer’s inspector will look behind the door, and clear labels on a current panel earn a short line in the report.',
+        body: 'About half the homes in Florence heat with electricity, which puts a heavy load on the panel all winter. A new panel gives the heat pump, range, water heater and dryer the circuits they need and leaves spare spaces for a car charger or a hot tub, so the cold-night trips stop. Any leftover fuses come out, and a typed directory inside the door helps the next tenant as much as the owner. When a unit sells, the buyer’s inspector will look behind the door, and clear labels on a current panel earn a short line in the report.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Florence',
-        body: 'The test meter tells us more than the building’s age does. A dead breaker, a lug that ran hot or a single circuit with a short can be fixed on its own, leaving the panel where it is. Old fuses, a box with nothing free for the circuits the home now needs, char marks, or a model with no parts left on the market point to a new one. We write up both and the owner picks. First, cycle the tripped breaker all the way off and on, and test any GFCI by a sink, in the garage or outdoors, since one GFCI can kill outlets two rooms away.',
+        body: 'The test meter tells us more than the building’s age does. A dead breaker, a lug that ran hot or a single circuit with a short can be fixed on its own, leaving the panel where it is. Old fuses, a box with nothing free for the circuits the home now needs, char marks, or a model with no parts left on the market point to a new one. We write up both and the owner picks. Before you call, though, cycle the tripped breaker all the way off and on, and test any GFCI by a sink, in the garage or outdoors, since one GFCI can kill outlets two rooms away.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Florence',
-        body: 'Panel size follows the real load in the unit or house, plus a charger, heat pump or addition if one is planned, never the label on the box coming out. A tired meter base or service drop adds to the work, and we flag it before you agree. The electric utility serving your street shuts the power off and back on around the swap. Permit and final inspection are ours to arrange.',
+        body: 'Panel size follows the real load in the unit or house, plus a charger, heat pump or addition if one is planned, never the label on the box coming out. A tired meter base or service drop adds to the work, and we flag it before you agree. Around the swap, the electric utility serving your street shuts the power off and turns it back on, and we arrange the permit and final inspection to fit that schedule.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Florence Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'What tells me the panel in my home in Florence needs replacing?',
-        a: 'Breakers that trip whenever the electric heat runs hard, lights that flicker or sag, a panel that’s hot or buzzing, a burnt smell, or a new appliance that won’t run at full power. A single trip that resets and holds usually means nothing more than one busy circuit.',
+        a: 'Watch for breakers that trip whenever the electric heat runs hard, lights that flicker or sag, a panel that’s hot or buzzing, a burnt smell, or a new appliance that won’t run at full power. Any of those is worth a look. A single trip that resets and holds, on the other hand, usually means nothing more than one busy circuit.',
       },
       {
         q: 'Should I try to replace my own electrical panel in Florence?',

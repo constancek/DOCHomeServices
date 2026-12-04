@@ -4,7 +4,7 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'In Melbourne, most plumbing calls involve a fixture that has simply served too long. Compression faucets need fresh washers, tub spouts trickle onto enamel, and toilet tanks hiss between flushes. Census figures place the typical house in this small riverside city at 1958, and roughly three in ten were standing before 1940. Nearly every home is a detached house occupied by whoever owns it, so decisions stay simple. Our plumber names the worn component, and you see one fixed figure before any wrench turns.',
   emergencyParagraph:
-    'If a kitchen riser snaps or the commode spills over, water heads straight into plaster below and keeps soaking in. Close the house shutoff. Grandparents can slip badly on a puddled floor. Exterior-wall lines become exposed once the National Weather Service’s customary first freeze, October 25, passes. Most homes in Melbourne get a visit today, Saturdays and Sundays too.',
+    'If a kitchen riser snaps or the commode spills over, water heads straight into plaster below and keeps soaking in, so close the house shutoff first. A puddled floor is a danger of its own, and grandparents can slip badly on one. In winter, exterior-wall lines become exposed once the National Weather Service’s customary first freeze, October 25, passes. Most homes in Melbourne get a visit today, Saturdays and Sundays too.',
   commonIntro:
     'Along the river streets of Melbourne, mid-century houses tend to reveal plumbing wear through these clues:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Melbourne',
-        body: 'In Melbourne, fixture wear drives our work because so many houses here were built generations ago. Toilets lead, usually from flappers gone stiff and ballcock valves that never fully close. Two-handle faucets and three-valve tub sets follow, their washers and seats ground down until drips persist. Basin stoppers that sluggishly drain come next, along with angle stops frozen open. Our trucks carry parts suited to older fixtures, so one trip normally finishes things. Your plumber shows you the worn piece and suggests how to stretch its replacement.',
+        body: 'In Melbourne, fixture wear drives our work because so many houses here were built generations ago. Toilets lead the list, usually from flappers gone stiff and ballcock valves that never fully close. Two-handle faucets and three-valve tub sets follow, their washers and seats ground down until drips persist, and after them come basin stoppers that drain sluggishly and angle stops frozen open. Because our trucks carry parts suited to older fixtures, one trip normally finishes things, and your plumber shows you the worn piece and suggests how to stretch the life of its replacement.',
       },
       {
         title: 'Plumbing Leak Repair in Melbourne',
@@ -37,12 +37,12 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Melbourne',
-        body: 'A bathroom basin running thin while other taps stay strong usually needs its aerator unscrewed and rinsed. Thin flow throughout points upstream to a valve or the service entering the house. Recurring basin clogs come from either a fouled trap or buildup farther along the drain. Our plumber tests each possibility until the answer is clear, so the correction sticks for good.',
+        body: 'A bathroom basin running thin while other taps stay strong usually just needs its aerator unscrewed and rinsed. When flow is thin throughout the house, the problem sits upstream, at a valve or the service entering the house. Basin clogs that keep coming back are a different question, caused either by a fouled trap or by buildup farther along the drain. Since these can look alike from the sink, our plumber tests each possibility until the answer is clear, so the correction sticks for good.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers explain the worn part and its cause before touching anything. You approve one fixed figure up front, and around Melbourne, most problems are solved during a single visit today.',
+      'Licensed plumbers explain the worn part and its cause before touching anything, and you approve one fixed figure up front. Around Melbourne, most problems are solved during that single visit.',
     sharedFaqs: [
       {
         q: 'Which household problems do your plumbers fix in Melbourne?',

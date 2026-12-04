@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Census counts put close to half of the housing in Newport at 1939 or older, with 1947 as the median. Houses from that era let drafts in up top and hold damp air in the cellar, while ductwork added later spreads cellar dust to the bedrooms. Renters fill just over half the homes, and in an apartment the owner or manager makes the equipment call. We take readings before quoting, fix the price before work, and if a clean filter solves it, that’s our answer.',
+    'Census counts put close to half of the housing in Newport at 1939 or older, with 1947 as the median. Houses from that era let drafts in up top and hold damp air in the cellar, while ductwork added later spreads cellar dust to the bedrooms. Renters fill just over half the homes, and in an apartment the owner or manager makes the equipment call. Whoever decides, we take readings before quoting and fix the price before work, and if a clean filter solves it, that’s our answer.',
   commonIntro:
     'In older houses and apartments around Newport, these are the complaints we hear most:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'The spending is justified for a household dealing with allergies or asthma, a cellar that won’t stop smelling musty, heating-season air dry enough to make every doorknob bite, or a cat whose hair turns up on every surface. It isn’t justified when the filter is packed solid; put in a fresh one and see how the week goes. A single stuffy room may only need a portable unit. Water getting in through a leak gets stopped before the air gets treated. A gas smell or carbon monoxide alarm is an emergency call, not an air quality booking.',
+        body: 'The spending is justified for a household dealing with allergies or asthma, a cellar that won’t stop smelling musty, heating-season air dry enough to make every doorknob bite, or a cat whose hair turns up on every surface. It isn’t justified when the filter is packed solid, so put in a fresh one and see how the week goes, and a single stuffy room may only need a portable unit. Where water is getting in through a leak, that gets stopped before the air gets treated. A gas smell or carbon monoxide alarm is different again: that is an emergency call, not an air quality booking.',
       },
       {
         title: 'Humidity and Filtration for Homes in Newport',
-        body: 'Ohio Valley summers leave cellar air thick and damp along the river here, and winter heat turns the upper floors dry. A dehumidifier fitted to the system wrings that dampness out of the cellar, so mold and mildew struggle to get going. Once the heat runs, a humidifier puts water back in the air. Germs and odors in every room on the ducts get caught by a whole-home purifier or media filter.',
+        body: 'Ohio Valley summers leave cellar air thick and damp along the river here, and winter heat turns the upper floors dry, so the house needs moisture taken out in one season and put back in the other. A dehumidifier fitted to the system wrings that dampness out of the cellar, so mold and mildew struggle to get going, and once the heat runs, a humidifier puts water back in the air. Germs and odors in every room on the ducts get caught by a whole-home purifier or media filter.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'What are the signs that indoor air needs attention?',
-        a: 'Sneezing that eases once you’re out the door, a stale or cellar smell, dust back on the shelves a day or two later, windows sweating on cold mornings, and winter air that dries out noses. In houses this old, the cellar is usually where it starts.',
+        a: 'The usual signs are sneezing that eases once you’re out the door, a stale or cellar smell, dust back on the shelves a day or two later, windows sweating on cold mornings, and winter air that dries out noses. In houses this old, the cellar is usually where the trouble starts, so that is where we look first.',
       },
       {
         q: 'How often does the furnace filter need changing?',

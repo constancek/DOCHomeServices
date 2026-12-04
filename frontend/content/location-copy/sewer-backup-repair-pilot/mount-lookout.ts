@@ -46,7 +46,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right away if sewage is coming up in Mount Lookout?',
-        a: 'Herd kids and pets out of the basement and switch off everything in the house that drains. Should the sewage keep coming and the valve be within dry reach, close it, then phone us. Rugs, wallboard and underlayment that sewage has soaked into are contaminated and must be stripped out.',
+        a: 'Herd kids and pets out of the basement and switch off everything in the house that drains, since every flush adds to what is coming up. Should the sewage keep coming and the valve be within dry reach, close it, then phone us. Once the flow stops, rugs, wallboard and underlayment that sewage has soaked into are contaminated and must be stripped out rather than dried and kept.',
       },
       {
         q: 'What does sewer backup repair cost in Mount Lookout?',

@@ -31,7 +31,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Crestview Hills',
-        body: 'Nobody should rip out a fan just because the house turned forty. What decides it is the fan in front of us: how many years it has run, how much steam it actually pulls, and whether its duct ends at a cap outdoors. Plenty of fans here only need a new motor, a tightened connector or a fresh switch, and if the housing is solid we’ll fix it and leave it in place. When the unit was undersized from the start or never got a real duct, a correctly matched replacement earns its keep. You hear our reasoning, airflow, venting, safety and price, before you say yes.',
+        body: 'Nobody should rip out a fan just because the house turned forty. What decides it is the fan in front of us: how many years it has run, how much steam it actually pulls, and whether its duct ends at a cap outdoors. Plenty of fans here only need a new motor, a tightened connector or a fresh switch, and if the housing is solid we’ll fix it and leave it in place. When the unit was undersized from the start or never got a real duct, a correctly matched replacement earns its keep. Either way, you hear our reasoning on airflow, venting, safety and price before you say yes.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Crestview Hills',
@@ -39,7 +39,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Crestview Hills',
-        body: 'Frying and boiling throw off moisture, heat and a haze of grease that ends up as a tacky coat on cabinet doors. We fix kitchen fans in Crestview Hills that rattle or have lost their draw, swap out ones beyond saving, and make sure the duct ends outside the building, not above the cabinets. A kitchen that vents properly stays cooler while dinner cooks and needs less scrubbing.',
+        body: 'Frying and boiling throw off moisture, heat and a haze of grease that ends up as a tacky coat on cabinet doors when the fan isn’t pulling it out. We fix kitchen fans in Crestview Hills that rattle or have lost their draw, swap out ones beyond saving, and make sure the duct ends outside the building, not above the cabinets. A kitchen that vents properly stays cooler while dinner cooks and needs less scrubbing.',
       },
     ],
     whyTitle: 'Why Condo and Home Owners in Crestview Hills Choose Us for Exhaust Fans',
@@ -48,7 +48,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a bathroom fan job in Crestview Hills?',
-        a: 'Once we know where the air goes, you get one fixed number to okay before any tools come out. Easy or awkward access to the wiring, the length of duct, the model you choose and the state of the roof or wall cap push it up or down. Qualifying homeowners can finance.',
+        a: 'Once we know where the air goes, you get one fixed number to okay before any tools come out. That number moves up or down with how easy the wiring is to reach, the length of duct, the model you choose and the state of the roof or wall cap. Qualifying homeowners can finance.',
       },
       {
         q: 'Can a bathroom fan be replaced in one visit in Crestview Hills?',

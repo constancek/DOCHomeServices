@@ -27,11 +27,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Bromley',
-        body: 'River towns add one step to the usual list. We start by asking where the water reached, then renew the filter. Outside, the condenser coil gets washed and its base scraped free of leaves, grass and dried silt. Downstairs, the evaporator coil gets a flashlight inspection, the condensate line is opened up and the pan checked for rust. If the gauges show low refrigerant, there’s a leak somewhere, and finding it is a separate quote rather than a top-up. Capacitor, contactor and wiring are metered for corrosion, then blower, airflow and thermostat, and finally the AC runs a complete cooling cycle. Parts need your yes.',
+        body: 'River towns add one step to the usual list, so we start by asking where the water reached, then renew the filter. Outside, the condenser coil gets washed and its base scraped free of leaves, grass and dried silt. Downstairs, the evaporator coil gets a flashlight inspection, the condensate line is opened up and the pan checked for rust. If the gauges show low refrigerant, there’s a leak somewhere, and finding it is a separate quote rather than a top-up. Capacitor, contactor and wiring are metered for corrosion, then blower, airflow and thermostat, and finally the AC runs a complete cooling cycle. Any part we find worn waits for your yes before it is replaced.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A spring check pays for itself on a system without service records, in a house you’ve just bought, where water collects by the indoor unit, where a hum or rattle is new, or where rooms cool unevenly. After any flood, have the equipment looked at before use. It isn’t worth it on an AC serviced last year that runs properly. One that has quit, or has frosted lines, needs AC Repair. A system we’ve already marked for replacing is better left, with the money kept for the new one. Owners can keep filters fresh and the ground around the condenser clear.',
+        body: 'A spring check pays for itself on a system without service records, in a house you’ve just bought, where water collects by the indoor unit, where a hum or rattle is new, or where rooms cool unevenly. After any flood, have the equipment looked at before it runs again. The check isn’t worth it on an AC serviced last year that runs properly, and it’s the wrong visit for one that has quit or has frosted lines, which needs AC Repair instead. A system we’ve already marked for replacing is better left alone, with the money kept for the new one. Between visits, owners can keep filters fresh and the ground around the condenser clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Bromley',
@@ -40,7 +40,7 @@ export const bromley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bromley Book AC Maintenance With Us',
     whyParagraph:
-      'Basement systems in old houses close to the Ohio make up most of our AC work in Bromley. Licensed, insured technicians, background checks and drug tests on all staff, and a flat price you sign off on first.',
+      'Basement systems in old houses close to the Ohio make up most of our AC work in Bromley. The technicians who reach those basements are licensed and insured, all staff pass background checks and drug tests, and you get a flat price to sign off on first.',
     sharedFaqs: [
       {
         q: 'What does a spring AC tune-up cost in Bromley?',
@@ -48,7 +48,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How regularly does an air conditioner need servicing?',
-        a: 'Once a year, in spring, before the heat sets in and appointments fill. A heat pump heats the house too, so it needs a fall visit as well. Whenever high water reaches the equipment, have it checked before running it again.',
+        a: 'Once a year, in spring, before the heat sets in and appointments fill. A heat pump heats the house too, so it keeps working through winter and needs a fall visit as well. Outside that schedule, whenever high water reaches the equipment, have it checked before running it again.',
       },
       {
         q: 'Is there AC upkeep I can safely handle myself?',

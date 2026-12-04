@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Highland Heights at 1985, and nearly half the units sit in apartment buildings near Northern Kentucky University. A house built in the 1980s or 1990s usually has a blank in the box, yet about two in three homes run on electric heat, and that winter draw eats the margin a spa breaker wants. Each tub hangs on its own GFCI-protected 240-volt line with a shutoff and bonding. Your panel gets weighed against the spa maker’s sheet, then priced, before any conduit.',
+    'Census figures put the median house in Highland Heights at 1985, and nearly half the units sit in apartment buildings near Northern Kentucky University. A house built in the 1980s or 1990s usually has a blank in the box for a new breaker, yet about two in three homes here run on electric heat, and that winter draw eats the margin a spa breaker wants. Because each tub hangs on its own GFCI-protected 240-volt line with a shutoff and bonding, we weigh your panel against the spa maker’s sheet and price the job before any conduit goes in.',
   commonIntro:
     'In Highland Heights, most spa calls trace back to one of these four.',
   localFaqs: [

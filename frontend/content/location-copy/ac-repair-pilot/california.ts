@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Most California AC calls are at owner-occupied houses built in the middle of the last century, where the Little Miami meets the Ohio. Census figures show half of them date from 1968 or earlier, and gas heats most homes, so the usual setup is a condenser out back feeding a coil on a gas furnace. When the furnace blower fails, the cooling stops with it. Low yards near the river also flood at high water. We find the fault and quote it before any work.',
+    'Most AC calls in California are at owner-occupied houses built in the middle of the last century, where the Little Miami meets the Ohio. Census figures show half of them date from 1968 or earlier, and gas heats most homes, so the usual setup is a condenser out back feeding a coil on a gas furnace, and when the furnace blower fails, the cooling stops with it. The river adds a second risk, since low yards near it flood at high water and a condenser out back can end up sitting in it. Whatever the cause, we find the fault and quote it before any work.',
   emergencyParagraph:
-    'Weather Service records from Wilmington show Cincinnati averaging 21 days a year that hit 90 degrees. Older residents and anyone living alone suffer first once cooling stops. Split systems over gas or propane furnaces, and the occasional heat pump, all get fixed by our crews, typically that day, Saturday or Sunday included.',
+    'Weather Service records from Wilmington show Cincinnati averaging 21 days a year that hit 90 degrees, and on those days older residents and anyone living alone suffer first once cooling stops. Our crews fix split systems over gas or propane furnaces, and the occasional heat pump, typically that day, Saturday or Sunday included.',
   commonIntro:
     'California’s homes are mostly mid-century single-family houses with gas heat, and no multi-unit buildings at all. These AC faults show up most:',
   localFaqs: [

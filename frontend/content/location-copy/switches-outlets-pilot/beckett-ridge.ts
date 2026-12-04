@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was started as a planned community in the 1970s and filled in through the 80s and 90s, by Census figures, and most of it is owner-occupied. Wiring of that vintage is generally sound, so visits lean toward wear and wish lists. Early GFCIs may be spent, and families ask for USB ports, more receptacles downstairs, or a line for the garage bench. A meter on the device, its circuit and the panel comes first, then a firm price, or word that a reset fixed it.',
+    'Beckett Ridge was started as a planned community in the 1970s and filled in through the 80s and 90s, by Census figures, and most of it is owner-occupied. Wiring of that vintage is generally sound, so our visits here lean toward worn devices and wish lists rather than repairs to the wiring itself. Early GFCIs from those first decades may be spent, and families ask for USB ports, more receptacles downstairs, or a line for the garage bench. Whatever the request, we put a meter on the device, its circuit and the panel first, and then you get a firm price, or word that a reset fixed it.',
   emergencyParagraph:
-    'In Beckett Ridge, a browned receptacle, a switch giving off sparks, a breaker that won’t latch after a reset, or a jolt from an appliance should reach us right away. Trip that breaker yourself only from a dry spot. Flames or smoke mean leaving the house before calling 911. Most visits happen the same day, weekends too.',
+    'In Beckett Ridge, a browned receptacle, a switch giving off sparks, a breaker that won’t latch after a reset, or a jolt from an appliance should reach us right away, since each one means heat or current is going where it shouldn’t. If you trip that breaker yourself, do it only from a dry spot, and if you see flames or smoke, leave the house before calling 911. Most visits happen the same day, weekends too.',
   commonIntro:
     'Among the 1980s and 90s houses and condos of Beckett Ridge, these are the usual requests.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Beckett Ridge',
-        body: 'Most houses in Beckett Ridge were built after code began asking for GFCIs in bathrooms and outdoors, but those first devices are aging, and lower levels finished later may have none. Here is the principle. A GFCI matches the current on its way out against the current on its way home, and if some goes astray, possibly through a person, it trips. That stray current is what it notices, not water. Code now covers kitchens, bathrooms, garages, basements and outdoor receptacles. USB ports earn their keep at a kitchen desk or in a home office where the chargers pile up.',
+        body: 'Most houses in Beckett Ridge were built after code began asking for GFCIs in bathrooms and outdoors, but those first devices are aging, and lower levels finished later may have none. The way a GFCI works explains why that matters. It matches the current on its way out against the current on its way home, and if some goes astray, possibly through a person, it trips. That stray current is what it notices, not water, and code now covers kitchens, bathrooms, garages, basements and outdoor receptacles. USB ports are a separate upgrade, and they earn their keep at a kitchen desk or in a home office where the chargers pile up.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Beckett Ridge',
-        body: 'A dead receptacle in this subdivision often revives with a single button. Every bathroom, the garage, the basement and the outside walls may hold a GFCI, and a tripped one can black out outlets well beyond its own box. Push its reset. Glance across the breaker rows for a handle out of step, and flick the room’s switches. When a GFCI flatly refuses to reset, the device has likely reached the end of its life. USB ports and smart switches count as extras. Warmth, buzzing, scorch marks, sparks, or a breaker that keeps dropping are ours to handle.',
+        body: 'A dead receptacle in this subdivision often revives with a single button. Every bathroom, the garage, the basement and the outside walls may hold a GFCI, and a tripped one can black out outlets well beyond its own box, so find it and push its reset. While you’re at it, glance across the breaker rows for a handle out of step and flick the room’s switches. When a GFCI flatly refuses to reset, the device has likely reached the end of its life. USB ports and smart switches count as extras. Warmth, buzzing, scorch marks, sparks, or a breaker that keeps dropping are ours to handle.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Beckett Ridge',
-        body: 'Panels in houses here often have room for another circuit, but a test proves it before a workshop line or a basement finish goes in. A full panel brings Electrical Panel Replacement onto the quote as a separate price, and Home Rewiring comes up only if the wiring tests poorly. You choose. Code governs the work, and we pull the permit and arrange the inspection where required.',
+        body: 'Panels in houses here often have room for another circuit, but a test proves it before a workshop line or a basement finish goes in. A full panel brings Electrical Panel Replacement onto the quote as a separate price, and Home Rewiring comes up only if the wiring tests poorly. Either way, the choice of what to do is yours. Code governs the work, and we pull the permit and arrange the inspection where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Switches and Outlets',

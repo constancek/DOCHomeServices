@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'In California, sewer pipe under most houses dates to the middle of the last century. Census figures put the median house at 1968, nearly every home stands detached, and close to nine in ten are owner-occupied, so the pipe and its repair usually fall to the household. High Ohio River stages push Little Miami backwater into basements here, and soaked ground settles around buried pipe as it drains. We film the pipe, and digging waits for your signature on a written flat figure.',
+    'In California, sewer pipe under most houses dates to the middle of the last century. Census figures put the median house at 1968, nearly every home stands detached, and close to nine in ten are owner-occupied, so the pipe and its repair usually fall to the household. Water adds to the strain here: high Ohio River stages push Little Miami backwater into basements, and soaked ground settles around buried pipe as it drains. We film the pipe, and digging waits for your signature on a written flat figure.',
   emergencyParagraph:
-    'If the pipe breaks, sewage may spread across the basement floor, and small children along with anyone whose immunity is low should stay away. Stop running water. California lies inside the City of Cincinnati, so MSD expects a sewer backup to be called in within 48 hours. A plumber arrives the same day on most calls, weekends included.',
+    'If the pipe breaks, sewage may spread across the basement floor, so small children and anyone whose immunity is low should stay away, and everyone should stop running water. California lies inside the City of Cincinnati, so MSD expects a sewer backup to be called in within 48 hours. A plumber arrives the same day on most calls, weekends included.',
   commonIntro:
     'In detached houses across California, a failing sewer pipe usually shows itself like this.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in California',
-        body: 'Settling and age top the causes in California. Ground this close to the Little Miami and the Ohio swells and shrinks, and over decades that motion can crack a clay seam, knock a length out of line or drop it into a dip where sewage pools. Cast iron from the 1950s and 1960s rusts inward until tissue and fat catch on it. Roots enter any open seam, and wipes and grease worsen each problem. Eventually a piece can cave in. Each cause needs its own fix, so filming comes before any figure.',
+        body: 'Settling and age top the causes in California. Ground this close to the Little Miami and the Ohio swells and shrinks, and over decades that motion can crack a clay seam, knock a length out of line or drop it into a dip where sewage pools. Cast iron from the 1950s and 1960s fails differently, rusting inward until tissue and fat catch on the rough walls. Roots find their way into any open seam, and wipes and grease make each of these problems worse, until eventually a piece can cave in. Because each cause needs its own fix, we film the line before giving any figure.',
       },
       {
         title: 'Sewer Line Repair or Replacement in California',
-        body: 'A lone cracked or offset seam usually calls for a section repair, dug only at that spot. Pipe rusted or broken in several places is better replaced entirely. When footage shows the pipe qualifies, we replace or line it trenchless and spare lawn and driveway, though a caved-in piece may still need digging. You approve a written flat figure before excavation, and our camera checks the pipe when we finish, before the soil goes back. For California, plumbing permits go through the City’s Department of Buildings & Inspections.',
+        body: 'A lone cracked or offset seam usually calls for a section repair, dug only at that spot, while pipe rusted or broken in several places is better replaced entirely. When the footage shows the pipe qualifies, we replace or line it trenchless and spare the lawn and driveway, though a caved-in piece may still need digging. Before excavation you approve a written flat figure, and in California, plumbing permits go through the City’s Department of Buildings & Inspections. When we finish, our camera checks the pipe again before the soil goes back.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in California',
-        body: 'For a house in California from before 1970, filming every couple of years is reasonable, as is a look before buying or after a repeat backup. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, so many original pipes here have reached that age. Cleanouts keep grease, soap and river silt from collecting between visits.',
+        body: 'For a house in California from before 1970, filming the sewer line every couple of years is reasonable, as is a look before buying or after a repeat backup. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, so many original pipes here have reached that age and are worth watching. In the stretch between filmings, cleanouts keep grease, soap and river silt from collecting in the line.',
       },
     ],
     whyTitle: 'Why Homeowners Near the River in California Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'How much is sewer pipe repair in California?',
-        a: 'Footage decides it. One bad seam is a smaller job than an entire new pipe, and the cause shapes the method, so we skip phone estimates. After filming, you receive a flat figure in writing and approve it before work. Financing is available through a short application.',
+        a: 'Footage decides it. One bad seam is a smaller job than an entire new pipe, and the cause shapes the repair method, so we skip phone estimates and film the line first. After filming, you receive a flat figure in writing and approve it before work, and financing is available through a short application.',
       },
       {
         q: 'Can tree roots break the sewer pipe under a house in California?',

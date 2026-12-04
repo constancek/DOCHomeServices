@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Census figures show 42.4% of homes in Terrace Park were built between 1940 and 1959 and another 25.6% before that. Central air came to most of them later, threaded through closets, attics and basement ceilings, with the condenser set wherever the yard allowed. Some older houses still run on window units, which means new duct runs or a ductless system. Later houses are usually a direct swap. We fix the price before starting and tell you when a repair is all you need.',
   emergencyParagraph:
-    'The very old, the very young and anyone with a heart or lung condition handle a hot house worst. National Weather Service records show about 21 days a year of 90F or more. If the indoor unit drips through a ceiling, switch it off at the thermostat. Same-day replacement is usual with the unit in stock, weekends too.',
+    'The very old, the very young and anyone with a heart or lung condition handle a hot house worst, and National Weather Service records show about 21 days a year of 90F or more. If the indoor unit drips through a ceiling, switch it off at the thermostat to stop the water. With the unit in stock, same-day replacement is usual, weekends too.',
   commonIntro:
     'When an older or postwar house in Terrace Park is ready for a new AC, it usually shows it in one of these ways.',
   localFaqs: [

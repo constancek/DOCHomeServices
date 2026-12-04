@@ -31,16 +31,16 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent where someone has asthma or allergies, where the lower level smells of mildew, where cats or dogs live indoors, or where dust reappears days after cleaning. Winter air dry enough to shock you at every doorknob is a good case too. It’s money wasted on a filter that just needs replacing. One stuffy room can lean on a portable unit. Mold fed by an active leak needs the leak repaired first. A gas smell or carbon monoxide alarm is an emergency, not an air quality booking. Change dirty filters, use the bath fan, and leave vents uncovered.',
+        body: 'Equipment is money well spent where someone has asthma or allergies, where the lower level smells of mildew, where cats or dogs live indoors, or where dust reappears days after cleaning, and winter air dry enough to shock you at every doorknob is a good case too. It’s money wasted on a filter that just needs replacing, and one stuffy room can lean on a portable unit. Certain problems need attention before any air quality work: mold fed by an active leak needs the leak repaired first, and a gas smell or carbon monoxide alarm is an emergency, not an air quality booking. Day to day, change dirty filters, use the bath fan, and leave vents uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Loveland Park',
-        body: 'Near the Little Miami, as across the Ohio Valley, summers are muggy and heating season dries the air out. A dehumidifier on the HVAC system takes care of the muggy months, especially under older houses, and a humidifier handles the dry ones. Houses with ductwork can add a whole-home purifier or media filter that removes pet dander and lingering odors room by room. Ductless houses are better served by a portable unit.',
+        body: 'Near the Little Miami, as across the Ohio Valley, summers are muggy and heating season dries the air out, so most houses need help in both directions. A dehumidifier on the HVAC system takes care of the muggy months, especially under older houses, and a humidifier handles the dry ones. What else fits depends on how the house is heated and cooled: houses with ductwork can add a whole-home purifier or media filter that removes pet dander and lingering odors room by room, while ductless houses are better served by a portable unit.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Some houses here burn oil and some have no ducts, so we look before we suggest. Licensed, insured technicians, all background-checked and drug-tested, do the work, and we make it right or you don’t pay.',
+      'Some houses here burn oil and some have no ducts, so we look before we suggest anything. The work is done by licensed, insured technicians, all background-checked and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is indoor air quality work priced in Loveland Park?',
@@ -52,7 +52,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         q: 'When should the air filter be replaced?',
-        a: 'When it’s dirty, which you can see. A new filter is white or pale; a spent one is grey and furred with dust. Long spells of heating or cooling and pets in the house fill it faster, so look at it more often then.',
+        a: 'Replace it when it’s dirty, which you can see. A new filter is white or pale, while a spent one is gray and furred with dust. Long spells of heating or cooling and pets in the house fill it faster, so look at it more often during those stretches.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const amelia: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who signs off on garage lighting at a rented house in Amelia?',
-      a: 'The owner. Ohio’s ORC 5321.04 (A)(4) says a landlord keeps the electrical fixtures he supplies in good and safe working order, so new fixtures, a circuit or driveway lights are the owner’s call to book. We stick to the wiring and stay clear of the lease. Renters may still replace a bulb.',
+      a: 'The owner does. Ohio’s ORC 5321.04 (A)(4) says a landlord keeps the electrical fixtures he supplies in good and safe working order, so new fixtures, a circuit or driveway lights are the owner’s call to book. Renters may still replace a bulb themselves, but anything past that goes through the landlord, and we stick to the wiring and stay clear of the lease.',
     },
     {
       q: 'Which township is my garage in now that Amelia has dissolved?',
@@ -27,7 +27,7 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Amelia',
-        body: 'Most garages around Amelia get LED shop lights or slim panels from us. More light comes out of them per unit of electricity than from the builder’s original bulb, they barely warm up, and years can pass before one needs replacing. Attached does not mean heated, though. NOAA’s normal January low at CVG is about 23°F, and some LEDs refuse to start that cold, so ours carry a cold rating. Near 4000K the light looks clean rather than blue. If one stops, try a new bulb, the switch, the breaker and any tripped GFCI. We plan from your uses through wiring, placement, mounting and testing.',
+        body: 'Most garages around Amelia get LED shop lights or slim panels from us. More light comes out of them per unit of electricity than from the builder’s original bulb, they barely warm up, and years can pass before one needs replacing. Attached does not mean heated, though. NOAA’s normal January low at CVG is about 23°F, and some LEDs refuse to start that cold, so ours carry a cold rating. Near 4000K the light looks clean rather than blue. Every job is planned from your uses, then carried through wiring, placement, mounting and testing. If a light stops later, try a new bulb, the switch, the breaker and any tripped GFCI.',
       },
       {
         title: 'Garage Lighting Layouts in Amelia',
@@ -52,7 +52,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'Which garage light holds up in an unheated garage in Amelia?',
-        a: 'An LED shop fixture with a cold rating, because a winter garage gets cold enough to stall cheaper ones. Neutral white suits both parking and projects. Plan on wiping garage dust off the lens occasionally, and when an integrated fixture wears out, the whole unit is changed.',
+        a: 'An LED shop fixture with a cold rating, because a winter garage gets cold enough to stall cheaper ones. For the light itself, neutral white suits both parking and projects. There is little upkeep beyond wiping garage dust off the lens occasionally, and when an integrated fixture wears out, the whole unit is changed, since the LEDs are built into it.',
       },
     ],
   },

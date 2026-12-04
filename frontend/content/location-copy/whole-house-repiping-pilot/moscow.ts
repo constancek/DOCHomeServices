@@ -44,7 +44,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which warning signs mean an old house in Moscow needs new supply piping?',
-        a: 'Drips that keep moving from room to room, tea-colored or yellowish water, weak flow at every faucet, knocking inside walls and rust you can see on the steel. Any one alone might be a simple fix. Several together in a pre-war house mean the galvanized has run its course.',
+        a: 'The signs are drips that keep moving from room to room, tea-colored or yellowish water, weak flow at every faucet, knocking inside walls and rust you can see on the steel. Any one alone might be a simple fix, but several together in a pre-war house mean the galvanized has run its course.',
       },
       {
         q: 'Will my family go without water while you repipe in Moscow?',

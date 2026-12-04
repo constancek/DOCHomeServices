@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Panel work here splits two ways. Around the old crossroads on Route 28, Census figures show about a third of houses went up before 1940, and a few still run on fuses. Out across the township the typical home dates from 1983, and owners call because a heat pump or car charger is coming. We look over the box, its breakers, the feeders and the meter socket first. A breaker swap may be enough, and we’ll say so before quoting a set price.',
+    'Panel work here splits two ways. Around the old crossroads on Route 28, Census figures show about a third of houses went up before 1940, and a few still run on fuses. Out across the township the typical home dates from 1983, and owners call because a heat pump or car charger is coming. Whichever kind of house it is, we look over the box, its breakers, the feeders and the meter socket first. A breaker swap may be enough, and we’ll say so before quoting a set price.',
   emergencyParagraph:
-    'Ring us for a box that smells scorched, feels hot, crackles or shows soot, for sparks, or for a breaker that won’t stay on. Leave a dripping panel alone. Shut a breaker off only when nothing around it is damp or warm. If you smell smoke, go outdoors and call 911. Most calls get a same-day visit, weekends too.',
+    'Ring us for a box that smells scorched, feels hot, crackles or shows soot, for sparks, or for a breaker that won’t stay on. Until we arrive, leave a dripping panel alone, and shut a breaker off only when nothing around it is damp or warm. If you smell smoke, go outdoors and call 911. Most calls in Goshen get a same-day visit, weekends too.',
   commonIntro:
     'From the older houses near the town center to newer places out in the township, these signs bring most owners in Goshen to us.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Goshen',
-        body: 'In the prewar houses by the crossroads, a new panel retires the last screw-in fuses and gives every circuit a name you can read on the door. Farther out, where many houses went up in the 1980s and after, the gain is spare capacity. A heat pump, a garage charger, a hot tub or a workshop can each take its own breaker without dropping the kitchen lights. Nuisance trips mostly stop. When the house sells, the buyer’s inspector will look behind the panel cover, and a current one with tidy labels keeps that line of the report short.',
+        body: 'In the prewar houses by the crossroads, a new panel retires the last screw-in fuses and gives every circuit a name you can read on the door. Farther out, where many houses went up in the 1980s and after, the gain is spare capacity. A heat pump, a garage charger, a hot tub or a workshop can each take its own breaker without dropping the kitchen lights, and with the load spread out, nuisance trips mostly stop. When the house sells, the buyer’s inspector will look behind the panel cover, and a current one with tidy labels keeps that line of the report short.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Goshen',
@@ -37,7 +37,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Goshen',
-        body: 'We size from your real load and your plans, such as an oil furnace giving way to a heat pump or a charger going in the garage, never from the old label. A rusted meter socket or a sagging service line can widen the job, and you’ll hear that before the quote. The utility handles the disconnect and reconnect. We pull the permit and book the inspection.',
+        body: 'We size from your real load and your plans, such as an oil furnace giving way to a heat pump or a charger going in the garage, never from the old label. The equipment outside counts too, since a rusted meter socket or a sagging service line can widen the job, and you’ll hear that before the quote. On the day of the swap, the utility handles the disconnect and reconnect, while we pull the permit and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'Can I swap out my own electrical panel in Goshen?',
-        a: 'Please don’t. Even with the main breaker off, the wires from the meter stay live, so the utility has to cut power first. The job also needs a permit and an inspection. Hire a licensed electrician. Plenty of chores around the house suit a homeowner, but this isn’t one of them.',
+        a: 'Please don’t. Even with the main breaker off, the wires from the meter stay live, so the utility has to cut power first, and the job also needs a permit and an inspection. Plenty of chores around the house suit a homeowner, but this isn’t one of them, so hire a licensed electrician.',
       },
     ],
   },

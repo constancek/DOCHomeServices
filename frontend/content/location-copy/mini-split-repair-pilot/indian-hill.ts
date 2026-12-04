@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'Indian Hill is almost entirely large detached houses, and ductless repairs here usually involve a wing, a pool house or a lower level the main system never covered. Census figures show 97.6% of homes are single-family detached, with a median build year of 1974 and a fairly even spread from the 1930s to the present. Line sets here can run a long way from head to condenser, which gives a leak more places to hide. Owners occupy 95.5% of homes. Diagnosis and a firm quote come before any work.',
+    'Indian Hill is almost entirely large detached houses, and ductless repairs here usually involve a wing, a pool house or a lower level the main system never covered. Census figures show 97.6% of homes are single-family detached, with a median build year of 1974 and a fairly even spread from the 1930s to the present, and owners occupy 95.5% of them. In houses this large, line sets can run a long way from head to condenser, which gives a leak more places to hide. So diagnosis and a firm quote come before any work.',
   emergencyParagraph:
-    'The July normal high is 86F on National Weather Service figures, and a glass-walled room or addition in Indian Hill gets uncomfortable quickly once its head stops. Older parents, babies and anyone ill matter most here. Water through a ceiling or a burning smell means switch off that breaker. Same-day visits cover most calls, weekends included.',
+    'The July normal high is 86F on National Weather Service figures, and a glass-walled room or addition in Indian Hill gets uncomfortable quickly once its head stops. That heat is hardest on older parents, babies and anyone ill in the house. If water comes through a ceiling or you notice a burning smell, switch off that head’s breaker before anything else. Same-day visits cover most calls, weekends included.',
   commonIntro:
     'In Indian Hill, mini-splits usually serve the rooms added on after the house was built. These problems come up most.',
   localFaqs: [

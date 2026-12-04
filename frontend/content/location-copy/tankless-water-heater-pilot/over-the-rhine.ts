@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Seven in ten homes in Over-the-Rhine were built before 1940 and seven in ten are rented, according to Census figures, most of them in buildings holding two or more units. A tankless unit there lands in a narrow closet or a shared cellar, its exhaust has to dodge the street facade, and an owner or condo association signs off. Electric heat is as common as gas, so a panel may need capacity added. Buildings from 2000 on are simpler. Price is settled before work.',
+    'Seven in ten homes in Over-the-Rhine were built before 1940 and seven in ten are rented, according to Census figures, most of them in buildings holding two or more units. A tankless unit there lands in a narrow closet or a shared cellar, its exhaust has to dodge the street facade, and an owner or condo association signs off. Power can be a hurdle as well, because electric heat is as common as gas and a panel may need capacity added. Buildings from 2000 on are simpler. Whatever the building, the price is settled before work.',
   emergencyParagraph:
-    'A leaking closet unit can soak the apartment below; shut the cold valve beneath it, then the gas or breaker. Gas odor: get out, don’t flip lights or relight anything, and call Duke Energy from the sidewalk. Carbon monoxide alarm: empty the apartment first. Babies, older relatives and anyone ill need hot water back. Most calls: same day, weekends too.',
+    'A leaking closet unit can soak the apartment below, so shut the cold valve beneath it, then the gas or breaker. If you smell gas, get out without flipping lights or relighting anything and call Duke Energy from the sidewalk, and if the carbon monoxide alarm sounds, empty the apartment first. Babies, older relatives and anyone ill need hot water back, and on most calls we get there the same day, weekends too.',
   commonIntro:
     'Owners, condo boards and tenants in Over-the-Rhine bring us tankless problems like these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Over-the-Rhine',
-        body: 'Hot water from a tankless unit is made as it’s used, so the last tenant up isn’t stuck with a cold rinse, and wall mounting reclaims closet inches that count in small apartments. In buildings this old, three things settle it: whether gas and an exhaust can reach the closet without breaking the street facade, or whether the panel can carry an electric unit, plus how many fixtures run at once. If it takes a long new gas run to serve one bathroom, a replacement tank wins, and we’ll say that. Financing is available, with an instant credit decision on approval.',
+        body: 'Hot water from a tankless unit is made as it’s used, so the last tenant up isn’t stuck with a cold rinse, and wall mounting reclaims closet inches that count in small apartments. In buildings this old, three things settle whether it works: whether gas and an exhaust can reach the closet without breaking the street facade, or whether the panel can carry an electric unit, plus how many fixtures run at once. If it takes a long new gas run to serve one bathroom, a replacement tank wins, and we’ll say that. When tankless does fit, financing is available, with an instant credit decision on approval.',
       },
       {
         title: 'Tankless Water Heater Repair in Over-the-Rhine, and When You Don’t Need It',
@@ -37,7 +37,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Over-the-Rhine',
-        body: 'Every tankless heat exchanger builds a layer of mineral scale over time. Once a year we tie a pump into the service valves and cycle descaling solution through it. We also wash the inlet strainer, inspect the exhaust and condensate drain on gas units, and run water to check flow and temperature. Owners can have a whole walk-up done in a single visit, floor by floor.',
+        body: 'Every tankless heat exchanger builds a layer of mineral scale over time, so once a year we tie a pump into the service valves and cycle descaling solution through it to clear that buildup. On the same visit we wash the inlet strainer, inspect the exhaust and condensate drain on gas units, and run water to check flow and temperature. Owners can have a whole walk-up done in a single visit, working floor by floor.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Choose Us for Tankless Water Heaters',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const union: LocationServiceCopy = {
   localParagraph:
-    'Union is a city of new houses. Census figures show 80.1% of homes built in 2000 or later, so ducts are nearly always in place and working, and a mini-split here goes where they come up short, such as a room above the garage, a finished basement or a sunroom. Ductless is also a clean way to give a basement in-law suite its own cooling. Most homes are owner-occupied. You approve the price before work, and if a mini-split isn’t the right answer, we’ll tell you.',
+    'Union is a city of new houses. Census figures show 80.1% of homes built in 2000 or later, so ducts are nearly always in place and working, and a mini-split here goes where they come up short, such as a room above the garage, a finished basement or a sunroom. Ductless is also a clean way to give a basement in-law suite its own cooling. Most homes are owner-occupied, so the decision usually rests with the people living there, and you approve the price before work. If a mini-split isn’t the right answer, we’ll tell you.',
   commonIntro:
     'In the newer subdivisions across Union, these are the rooms that usually bring a ductless call:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Union',
-        body: 'Owners in Union can finance ductless work. The lender tells you right away whether credit is approved, and settling early costs nothing extra. The flat price is signed before we start, so the borrowed amount matches it exactly. Many owners use financing to handle the garage room and the basement in one visit, rather than one now and the other later.',
+        body: 'Owners in Union can finance ductless work, and the lender tells you right away whether credit is approved, with nothing extra for settling early. Because the flat price is signed before we start, the borrowed amount matches it exactly. Many owners use financing to handle the garage room and the basement in one visit, rather than doing one now and the other later.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Across Union, garage rooms, basements and sunrooms in newer houses are our usual ductless jobs. Our installers hold licenses and insurance and pass drug and background screening, and we make it right or you don’t pay.',
+      'Across Union, garage rooms, basements and sunrooms in newer houses are our usual ductless jobs, and each one is handled by installers who hold licenses and insurance and have passed drug and background screening. If the work isn’t right, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Union?',
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install a mini-split in Union?',
-        a: 'Count on one day for a lone head and condenser. Each extra head brings its own copper and drain run, so multi-zone stretches longer. Unfinished basements and open attics in newer houses make routing easier than an older house would. The quote includes the schedule.',
+        a: 'Count on one day for a lone head and condenser. Multi-zone stretches longer, because each extra head brings its own copper and drain run. Routing is the other factor, and unfinished basements and open attics in newer houses make it easier than an older house would. The quote includes the schedule, so you know the timing before we start.',
       },
       {
         q: 'Does a mini-split heat in winter in Union?',

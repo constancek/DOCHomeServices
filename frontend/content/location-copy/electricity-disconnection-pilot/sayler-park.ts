@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park, the city’s westernmost neighborhood, hands us a lot of old houses that have sat dead after an inheritance, a sale or a gap between tenants. Before the utility will put power back on one, our licensed electrician repairs the owner’s side and the electrical inspector, nearly every time, approves it. About half the homes here date from 1939 or earlier, Census figures show, so first-generation panels, thin grounding and sockets that have run warm for decades are what that inspector studies. We diagnose, then quote on paper.',
   emergencyParagraph:
-    'Lose the service to a house in Sayler Park and the furnace, the air conditioner and the sump pump all fall silent. Give a meter box torn from the siding plenty of room. Downed wire between the hill and US-50 is for 911 and Duke Energy Ohio first. An electrician reaches most calls that day, including Saturday and Sunday.',
+    'Lose the service to a house in Sayler Park and the furnace, the air conditioner and the sump pump all fall silent at once. While you wait, give a meter box torn from the siding plenty of room, and leave any downed wire between the hill and US-50 to 911 and Duke Energy Ohio first. An electrician reaches most calls that day, including Saturday and Sunday.',
   commonIntro:
     'Between the old houses under the hill and the busy stretch of US-50, these are the disconnections we handle most in Sayler Park:',
   localFaqs: [
@@ -46,11 +46,11 @@ export const saylerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to fix a disconnected service in Sayler Park?',
-        a: 'The failure decides it. A burned socket on an old frame house is a small day; a whole new service on a pre-war house is a big one. After we diagnose, you see one flat number on paper before we touch anything, and the utility bills its own charges. Qualifying homeowners can finance.',
+        a: 'The failure decides it. A burned socket on an old frame house is a small day, while a whole new service on a pre-war house is a big one. Because the range is that wide, we diagnose first, and then you see one flat number on paper before we touch anything. The utility bills its own charges separately. Qualifying homeowners can finance.',
       },
       {
         q: 'How long until a house in Sayler Park has power again?',
-        a: 'Our repair often fits inside a single day. The inspection date, which the inspector controls, usually sets the overall wait, so the request goes in at booking. Of everything we can do, that step keeps an outage shortest in Sayler Park.',
+        a: 'Our repair often fits inside a single day, but the inspection date, which the inspector controls, usually sets the overall wait. The request therefore goes in at booking, because of everything we can do, that step keeps an outage shortest in Sayler Park.',
       },
       {
         q: 'Can I break the meter seal to get power back in Sayler Park?',

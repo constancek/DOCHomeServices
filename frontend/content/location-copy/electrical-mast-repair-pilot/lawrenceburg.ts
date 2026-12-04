@@ -37,11 +37,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Lawrenceburg',
-        body: 'The pole hardly feels a limb landing across the wires to your house. The mast does, because it gives first and bends. Wind wears on it in smaller tugs, season after season. Real trouble starts when that bend splits the roof flashing or loosens the bracket carrying the wires, letting rain run in, and the city utility won’t reconnect a house in that state. Storm damage on your side belongs with your homeowner’s insurer rather than the utility. After a storm drops limbs in Lawrenceburg, stand in the yard, look up, and check that the mast is straight, the weatherhead flat to the wall and the meter box level.',
+        body: 'The pole hardly feels a limb landing across the wires to your house, but the mast does, because it gives first and bends. Wind wears on it in smaller tugs, season after season, so that bend can build without any single big storm. Real trouble starts when it splits the roof flashing or loosens the bracket carrying the wires, letting rain run in, and the city utility won’t reconnect a house in that state. Storm damage on your side belongs with your homeowner’s insurer rather than the utility. After a storm drops limbs in Lawrenceburg, stand in the yard, look up, and check that the mast is straight, the weatherhead flat to the wall and the meter box level.',
       },
       {
         title: 'The Utility’s Side and Yours in Lawrenceburg',
-        body: 'On a house in Lawrenceburg, the owner holds everything from the meter box upward, including the cable, riser, weatherhead and pipe. The city utility only cuts the service before we start and restores it after. That order never changes. Service goes off, we finish the electrical work, usually in a single day, the inspection is done, and power comes back. Filing the permit at booking keeps it moving.',
+        body: 'On a house in Lawrenceburg, the owner holds everything from the meter box upward, including the cable, riser, weatherhead and pipe, while the city utility only cuts the service before we start and restores it after. That order never changes. Service goes off, we finish the electrical work, usually in a single day, the inspection is done, and power comes back. Because the inspection sits between our work and the power returning, we file the permit at booking to keep it moving.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Mast Repair',
@@ -50,7 +50,7 @@ export const lawrenceburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mast repair priced in Lawrenceburg?',
-        a: 'Once we’ve examined the mast, cable and meter, you get one flat rate. A reseal and a full new mast land far apart, and the cable and flashing to replace and the permit also count. Work starts only after you say yes. Qualifying homeowners can use financing.',
+        a: 'Once we’ve examined the mast, cable and meter, you get one flat rate. What goes into it depends mostly on the scope, since a reseal and a full new mast land far apart, and the cable and flashing to replace and the permit count as well. Work starts only after you say yes, and qualifying homeowners can use financing to spread the cost.',
       },
       {
         q: 'How long does mast repair take in Lawrenceburg?',

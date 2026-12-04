@@ -33,15 +33,15 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Blue Ash',
-        body: 'Every porch on your street in Blue Ash is lit again, and yours isn’t. The utility put its own poles, service line and meter right, and that’s where it stopped. What hangs on your wall below the meter, the box itself, plus the mast, the weatherhead and the panel inside, belongs to you, and that catches most owners off guard. A crew won’t energise a box that’s torn loose or a mast that’s leaning, so the house stays dark. We photograph it, rebuild it, get it through inspection and pass the utility what it needs to put the meter back in.',
+        body: 'Every porch on your street in Blue Ash is lit again, and yours isn’t. The utility fixed its own poles, service line and meter, and its work ended there. Everything mounted on your wall below the meter, the box itself, plus the mast, the weatherhead and the panel inside, belongs to you, which surprises most owners. A crew won’t energize a box that’s torn loose or a mast that’s leaning, so the lights stay off until that hardware is rebuilt. We photograph the damage, rebuild it, get it through inspection and hand the utility what it needs to set the meter back in.',
       },
       {
         title: 'Storm Safety Before the Repair in Blue Ash',
-        body: 'Assume every downed wire in Blue Ash is carrying current until the utility’s crew says it isn’t. Keep the household well back, and leave the branches on it alone; 911 and the utility get that call. Set a portable generator on the driveway or lawn, never inside the garage or beside an open window, and run cords to what matters. Connecting it to a wall outlet or the breaker panel without a transfer switch energises the street’s wire and can kill the lineman on the pole. Once the main breaker has tripped twice, quit resetting it. Report damage at the meter or mast first, then start the cleanup.',
+        body: 'Treat every downed wire in Blue Ash as carrying current until the utility’s crew says otherwise. Keep the household well back and leave any branches on it alone, since that call belongs to 911 and the utility. A portable generator goes on the driveway or lawn, never in the garage or beside an open window, with cords run to the things that matter. Hooked to a wall outlet or the breaker panel without a transfer switch, it energizes the wire on the street and can kill the lineman on the pole. When the main breaker has tripped twice, stop resetting it. Tell us about damage at the meter or mast first, and start the cleanup after that.',
       },
       {
         title: 'Surge Damage After a Storm in Blue Ash',
-        body: 'Electric heat is common in Blue Ash, which makes the heat pump inverter the priciest casualty when lightning lands near the line; the furnace board, the oven and the TVs suffer next. Those repairs can outrun the outage. A surge protector at the main panel covers every circuit, is the least costly protection we offer, and slots in easily while we have the service open after the storm.',
+        body: 'Electric heat is common in Blue Ash, so when lightning lands near the line the heat pump inverter is the priciest casualty, with the furnace board, the oven and the TVs close behind. Those repairs can run higher than anything the outage itself costs you. A surge protector at the main panel covers every circuit and is the least costly protection we offer, and it slots in easily while the service is open after the storm.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Call Us After a Storm',
@@ -54,7 +54,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'What does an adjuster want after a storm in Blue Ash?',
-        a: 'Two things, usually. Pictures showing the storm damage before any repair, and a bill that splits the job into parts and labour. Because it sits on your side of the meter, the claim goes to your own insurer instead of the utility. We take the pictures first, and qualifying homeowners can finance the work.',
+        a: 'Your insurer usually wants two things, pictures of the storm damage taken before any repair and a bill that splits the job into parts and labor. Because the damage sits on your side of the meter, the claim goes to your own insurer instead of the utility. Taking those pictures is our first step on site, and qualifying homeowners can finance the work.',
       },
       {
         q: 'How fast can you get out to Blue Ash after a storm?',

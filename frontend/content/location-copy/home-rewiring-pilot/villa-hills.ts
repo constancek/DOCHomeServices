@@ -31,11 +31,11 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Villa Hills',
-        body: 'Readings decide this, not the build year. Around here the usual outcome is partial, perhaps a kitchen wanting separate appliance circuits, a few runs that fail testing, or ungrounded receptacles swapped for grounded ones. If original wire turns up everywhere, or aluminum runs through most rooms, a whole-home price sits beside the partial one, including updated breakers and balanced circuits, and the choice is yours. First, look for a tripped GFCI in the kitchen, bathrooms, garage or outdoors, because one can kill several downstream. A lone dead outlet usually means a bad outlet, not bad wiring.',
+        body: 'Readings decide this, not the build year. Around here the usual outcome is partial, perhaps a kitchen wanting separate appliance circuits, a few runs that fail testing, or ungrounded receptacles swapped for grounded ones. If original wire turns up everywhere, or aluminum runs through most rooms, a whole-home price sits beside the partial one, including updated breakers and balanced circuits, and the choice is yours. Before assuming the worst, look for a tripped GFCI in the kitchen, bathrooms, garage or outdoors, because one can kill several downstream, and remember that a lone dead outlet usually means a bad outlet, not bad wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Villa Hills',
-        body: 'Families nearly always remain at home through the job in Villa Hills. We move through the house one section at a time and warn you before each outage. Your written scope marks every opening in the walls or ceilings. We obtain the permit and schedule the final inspection. Where a new service is involved, Duke Energy Kentucky owns the meter and the line coming in.',
+        body: 'Families nearly always remain at home through the job in Villa Hills, because we move through the house one section at a time and warn you before each outage. Your written scope marks every opening in the walls or ceilings, so the patching holds no surprises. We obtain the permit and schedule the final inspection, and where a new service is involved, Duke Energy Kentucky comes into it, since the utility owns the meter and the line coming in.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Home Rewiring',

@@ -27,11 +27,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Arlington Heights',
-        body: 'Rooms built before the war tend to be tight, so pick a fan with shorter blades that won’t crowd the light or the walls. If the plaster ceiling sits unusually high, a short down rod lowers the blades to where you’ll feel them. Bedrooms with just one overhead bulb can swap it for a fan that brings its own light. A front room that soaks up afternoon sun deserves a stronger airflow rating. Out back, a porch fan has to be weather-rated, or the damp will ruin it.',
+        body: 'Rooms built before the war tend to be tight, so pick a fan with shorter blades that won’t crowd the light or the walls. Height matters as much as width: if the plaster ceiling sits unusually high, a short down rod lowers the blades to where you’ll feel them. Bedrooms with just one overhead bulb can swap it for a fan that brings its own light, so the room keeps its lighting. A front room that soaks up afternoon sun deserves a stronger airflow rating than a shaded bedroom needs. Out back, a porch fan has to be weather-rated, or the damp will ruin it.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Arlington Heights',
-        body: 'Try these yourself first. Snug the blade screws and the hanger bracket, then work the balancing clips from the fan’s own kit. When nothing happens at the remote, swap the battery, and check that the pull chain and the wall switch are on. Change the direction switch each spring and fall. Renters can handle those checks, and the rest goes to the landlord. Call us if the box carries no fan rating, if fresh wiring or a switch is needed, if the ceiling outreaches a stepladder, or if the fan hums, smells hot or makes the lights blink. Lighting fixtures and recessed lighting are ours too.',
+        body: 'A few checks are worth trying yourself first. Snug the blade screws and the hanger bracket, then work the balancing clips from the fan’s own kit. When nothing happens at the remote, swap the battery and check that the pull chain and the wall switch are on, and remember to change the direction switch each spring and fall. Renters can handle those checks, and the rest goes to the landlord. Call us if the box carries no fan rating, if fresh wiring or a switch is needed, if the ceiling outreaches a stepladder, or if the fan hums, smells hot or makes the lights blink, and while we’re up there, lighting fixtures and recessed lighting are work we do too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Arlington Heights',
@@ -44,7 +44,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price ceiling fan installation in Arlington Heights?',
-        a: 'Each job gets one flat rate after we’ve opened the box. Replacing a box that isn’t fan-rated, working on a tall ceiling, running new wiring or adding a switch, and fitting an outdoor fan all push it up. Landlords can have every unit quoted on its own, and qualifying homeowners can finance.',
+        a: 'Each job gets one flat rate after we’ve opened the box and seen what the fan will hang from. Replacing a box that isn’t fan-rated, working on a tall ceiling, running new wiring or adding a switch, and fitting an outdoor fan all push it up. Landlords can have every unit quoted on its own, and qualifying homeowners can finance.',
       },
       {
         q: 'Can a fan hang safely from a tall plaster ceiling?',

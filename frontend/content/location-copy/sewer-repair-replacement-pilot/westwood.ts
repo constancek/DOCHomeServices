@@ -29,15 +29,15 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Westwood',
-        body: 'Roots and age cause most of the sewer failures in Westwood. Pipe laid during the 1940s and 1950s may be clay or cast iron, and by now roots have spent decades working into its joints and splitting it, while the iron rusts from within and narrows. Lines from the 1960s and 1970s can sag where soil settled, pooling water that catches waste. Apartment blocks push more fat, paper and wipes through a single lateral, so blockages build quicker. Any of these can end in collapse. Each needs its own fix, so the scope goes in first.',
+        body: 'Roots and age cause most of the sewer failures in Westwood. Pipe laid during the 1940s and 1950s may be clay or cast iron, and by now roots have spent decades working into its joints and splitting it, while the iron rusts from within and narrows. Lines from the 1960s and 1970s can sag where soil settled, pooling water that catches waste. Apartment blocks add their own strain, pushing more fat, paper and wipes through a single lateral, so blockages build quicker. Any of these can end in collapse, and because roots, sags and grease each call for a different fix, the scope goes in first so we know which one we’re dealing with.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Westwood',
-        body: 'Under a house in Westwood, one broken joint or a single root-choked length is usually patched in place. Mid-century pipe that the camera shows cracked or rusted in several spots is better swapped out entirely, and owners weigh both written options. Where the pipe allows, it can be replaced without a trench or relined from within, so lawns, drives and walks stay put. A caved stretch may still mean opening the ground. Plumbing permits in the City of Cincinnati come from the Department of Buildings & Inspections, and a last camera pass proves the pipe runs clean.',
+        body: 'Under a house in Westwood, one broken joint or a single root-choked length is usually patched in place. Mid-century pipe that the camera shows cracked or rusted in several spots is better swapped out entirely, and owners weigh both written options. Where the pipe allows, it can be replaced without a trench or relined from within, so lawns, drives and walks stay put, though a caved stretch may still mean opening the ground. Whichever route you pick, the plumbing permit in the City of Cincinnati comes from the Department of Buildings & Inspections, and a last camera pass proves the pipe runs clean.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Westwood',
-        body: 'In Westwood, an older house or apartment block is worth scoping about every couple of years, and again before purchase or after a backup that returns. Clay lines commonly reach 50 to 60 years and cast iron 50 to 75 years, and PVC well beyond. Scheduled cleanouts and jetting clear fat, soap and grit, which matters most on a lateral serving many units.',
+        body: 'In Westwood, an older house or apartment block is worth scoping about every couple of years, and again before purchase or after a backup that returns. Clay lines commonly reach 50 to 60 years and cast iron 50 to 75 years, with PVC lasting well beyond, and the scope shows how far along yours is. Scheduled cleanouts and jetting in between clear fat, soap and grit, which matters most on a lateral serving many units.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'How is a sewer repair priced in Westwood?',
-        a: 'By cause and scope, and a section repair costs far less than a new lateral. There are no phone quotes. After the camera, you get a single written total for approval before work. Financing is offered for larger jobs, with a simple application and terms you choose.',
+        a: 'By cause and scope, so a section repair costs far less than a new lateral. That is also why there are no phone quotes: after the camera shows what’s wrong, you get a single written total for approval before work. For larger jobs, financing is offered, with a simple application and terms you choose.',
       },
       {
         q: 'Do tree roots break sewer laterals in Westwood?',

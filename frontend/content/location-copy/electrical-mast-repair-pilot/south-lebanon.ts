@@ -29,20 +29,20 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in South Lebanon',
-        body: 'Most masts in South Lebanon can be saved with one fix. We might refasten a strap, renew a weatherhead seal that has dried out or redo flashing that has peeled off the shingles. When the pipe itself is kinked, rusted or flattened by a storm, we replace it instead. Wire with a cracked or chalky jacket gets pulled on any house, new or old. A full replacement starts with a look inside the panel, at the meter socket and along the cable, so the parts suit how this house was actually built. If the panel needs work too, home rewiring is worth raising.',
+        body: 'Most masts in South Lebanon can be saved with one fix. We might refasten a strap, renew a weatherhead seal that has dried out or redo flashing that has peeled off the shingles. When the pipe itself is kinked, rusted or flattened by a storm, we replace it instead, and wire with a cracked or chalky jacket gets pulled on any house, new or old. A full replacement starts with a look inside the panel, at the meter socket and along the cable, so the parts suit how this house was actually built, and if that look shows the panel needs work too, home rewiring is worth raising.',
       },
       {
         title: 'Storm Damage to Service Masts in South Lebanon',
-        body: 'Storms explain nearly every damaged mast we find in South Lebanon. A branch that drops across the overhead wires drags on your pipe, since the pole is far harder to pull over. Steady wind leans it the same way over several seasons. The trouble begins when that bend breaks the roof seal or loosens the bracket holding the wires, letting water in and keeping the utility from reconnecting. A claim for storm damage to your pipe or weatherhead belongs with your homeowner’s insurer, never the utility. When the wind dies down, walk to the curb and look back up at the mast.',
+        body: 'Storms explain nearly every damaged mast we find in South Lebanon. A branch that drops across the overhead wires drags on your pipe, since the pole is far harder to pull over, and steady wind leans it the same way over several seasons. The trouble begins when that bend breaks the roof seal or loosens the bracket holding the wires, letting water in and keeping the utility from reconnecting. A claim for storm damage to your pipe or weatherhead belongs with your homeowner’s insurer, never the utility. Once the wind dies down, walk to the curb and look back up at the mast, since a lean or a gap at the roof is easiest to spot from there.',
       },
       {
         title: 'The Utility’s Side and Yours in South Lebanon',
-        body: 'You own every part of the hookup on your house in South Lebanon, from the weatherhead and pipe to the riser, the cable inside it and the meter enclosure. Repairs go in steps. The utility cuts power, our crew does the electrical work, usually within a single day, and then the job gets inspected. Power comes back on from the utility once that passes, so we file the permit and request the inspection as soon as you book.',
+        body: 'You own every part of the hookup on your house in South Lebanon, from the weatherhead and pipe to the riser, the cable inside it and the meter enclosure. Repairs go in steps. The utility cuts power, our crew does the electrical work, usually within a single day, and then the job gets inspected. The utility turns power back on only once that inspection passes, which is why we file the permit and request the inspection as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Mast Repair',
     whyParagraph:
-      'Our licensed electricians trace the connection from the weatherhead cap to the meter, bring the mast up to code by repair or replacement and reseal the roof. The permit is filed at booking, and the price is agreed first.',
+      'Our licensed electricians trace the connection from the weatherhead cap to the meter, then bring the mast up to code by repair or replacement and reseal the roof where the pipe passes through. We file the permit at booking so the job isn’t left waiting on paperwork, and the price is agreed before anything starts.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of mast repair in South Lebanon?',
@@ -54,7 +54,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'Are storms what usually damage a service mast?',
-        a: 'They are. A falling branch on the overhead wires bends the pipe, which can loosen the roof flashing so rain seeps down inside the cable toward the meter. Hard wind does it gradually. Storm damage on your equipment is a homeowner’s insurance question, not one the utility answers.',
+        a: 'They are. A falling branch on the overhead wires bends the pipe, and hard wind does the same thing gradually, and either one can loosen the roof flashing so rain seeps down inside the cable toward the meter. Storm damage on your equipment is a homeowner’s insurance question, not one the utility answers.',
       },
     ],
   },

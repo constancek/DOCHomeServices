@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Most of Northbrook was built in the 1960s and 1970s, around Colerain Avenue and Pippin Road, and Census figures give a median of 1970. Around a third of homes heat with electricity. Many of those houses have replaced their original air conditioner since, so the newest equipment in the house is often hooked to the oldest panel. About one in five households rent, some in apartment buildings. We start at the panel, say plainly when strips are enough, and agree the price before we touch anything.',
+    'Most of Northbrook was built in the 1960s and 1970s, around Colerain Avenue and Pippin Road, and Census figures give a median of 1970. Many of those houses have replaced their original air conditioner since, and around a third heat with electricity, so the newest equipment in the house is often hooked to the oldest panel. About one in five households rent, some in apartment buildings, where the owner decides on protection. We start at the panel, say plainly when strips are enough, and agree the price before we touch anything.',
   commonIntro:
     'New equipment wired to old panels drives most of the signs we see in Northbrook.',
   localFaqs: [

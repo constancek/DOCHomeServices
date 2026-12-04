@@ -4,7 +4,7 @@ export const mountLookout: LocationServiceCopy = {
   localParagraph:
     'Half of Mount Lookout was standing by 1939, and Census figures give 1938 as the median year built. So a new heater here usually goes into an old basement, down stairs that turn halfway, next to a flue and a shutoff that have been there longer than anyone living in the house. We look at all of that before quoting. Sometimes the honest answer is a new thermocouple or relief valve, and then that’s what we sell you.',
   emergencyParagraph:
-    'A tank pouring water needs its cold supply shut at the top, then its gas valve or breaker. Gas in the air: get the family out, skip the light switches, ring the gas company from the sidewalk. A carbon monoxide alarm, same rule. Infants, grandparents and anyone ill suffer soonest. Replacement is same day on most calls, weekends included.',
+    'A tank pouring water needs its cold supply shut at the top, then its gas valve or breaker. If you smell gas, get the family out, skip the light switches and ring the gas company from the sidewalk, and do the same if a carbon monoxide alarm sounds. Infants, grandparents and anyone ill suffer soonest from either. Replacement is same day on most calls, weekends included.',
   commonIntro:
     'Basements under older houses produce most of our Mount Lookout calls. Here’s what tells us the tank itself has had it:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Lookout',
-        body: 'The label on the old heater tells us what someone picked years ago, not what you need. So we start with you: who showers when, how many bathrooms, whether there’s a soaking tub. Most houses in Mount Lookout are already on gas, and staying on gas is the usual choice once the flue and supply pipe pass our check. Tankless fits a few houses with the right venting. We pull the permit, handle the turn on those basement stairs and leave with the old tank.',
+        body: 'The label on the old heater tells us what someone picked years ago, not what you need now, so we start with you: who showers when, how many bathrooms the house has and whether there’s a soaking tub to fill. Most houses in Mount Lookout are already on gas, and staying on gas is the usual choice once the flue and supply pipe pass our check. Tankless fits the few houses with the right venting, and we’ll tell you whether yours is one of them. On install day we pull the permit, handle the turn on those basement stairs and leave with the old tank.',
       },
       {
         title: 'Financing a New Water Heater in Mount Lookout',
-        body: 'If the replacement lands at a bad time, financing is there. You get an instant credit decision when approved, and clearing it ahead of schedule costs you nothing. The flat-rate figure is signed off before we lift a wrench, so there’s no reason to live with cold showers while you save. A wet basement floor is a good reason not to wait.',
+        body: 'If the replacement lands at a bad time, financing is there, with an instant credit decision when approved and nothing extra to pay for clearing it ahead of schedule. The flat-rate figure is signed off before we lift a wrench, so there’s no reason to live with cold showers while you save, and if the basement floor around the heater is already wet, waiting only lets the water spread.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Water Heater Installation',
@@ -54,7 +54,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'What size water heater does a house in Mount Lookout need?',
-        a: 'Picture the worst hour of a weekday: two showers, the dishwasher, maybe a load of towels. That hour sets the size. A couple and a family of five land in different places even in the same house. We size it with you instead of reading the old label.',
+        a: 'Picture the worst hour of a weekday: two showers, the dishwasher, maybe a load of towels. The heater has to keep up with that hour, so that hour sets the size. A couple and a family of five land in different places even in the same house, which is why we size it with you instead of reading the old label.',
       },
     ],
   },

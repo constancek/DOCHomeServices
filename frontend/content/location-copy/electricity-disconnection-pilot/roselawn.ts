@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'Roselawn has a lot of small apartment buildings, and when one of them is red-tagged, the utility leaves it dark until our licensed electrician corrects the cause and the inspector, in nearly every case, approves the work. Census figures show close to two in three homes rented and about three in ten in three- and four-unit buildings, with median build years in the early 1960s. That puts owners and managers on most of these calls, alongside the older houses near Reading Road. We diagnose, then quote on paper.',
   emergencyParagraph:
-    'When the service to a building in Roselawn is cut, tenants lose heat or cooling and the sump pump stops. Keep everyone away from a meter box that has torn loose. If a wire is lying on the ground, 911 and Duke Energy Ohio hear about it first. Most calls get an electrician the same day, weekend calls too.',
+    'When the service to a building in Roselawn is cut, tenants lose heat or cooling and the sump pump stops, so the outage gets worse the longer it runs. Keep everyone away from a meter box that has torn loose, and if a wire is lying on the ground, 911 and Duke Energy Ohio hear about it first. Most calls get an electrician the same day, weekend calls too.',
   commonIntro:
     'From small walk-up buildings to the houses on the older streets, these are the disconnections that most often bring us to Roselawn:',
   localFaqs: [
@@ -54,7 +54,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Can a landlord or tenant reconnect a meter in Roselawn?',
-        a: 'No one but the utility should. A pulled or locked meter is theirs, and in Ohio tampering with it is a criminal offence. The service was disconnected for a fault as well, so bringing it back without the repair would power equipment that has been judged unsafe.',
+        a: 'No one but the utility should. A pulled or locked meter is theirs, and in Ohio tampering with it is a criminal offense. The service was also disconnected for a fault, so bringing it back without the repair would put power back into equipment that has been judged unsafe.',
       },
     ],
   },

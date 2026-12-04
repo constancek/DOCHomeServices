@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Ask around Beechmont Avenue and the lighting gripe is nearly always the same, a hallway lit by one weak ceiling globe. Brightening it depends on the box that globe hangs from, whether it’s grounded and whether new lights need new spots. Census counts show 2,175 of roughly 7,000 homes in Mount Washington date from 1940 to 1959, and only about one in nine is older, so boxes are usually workable. About four in ten homes are rented. We open things up and price the fix first.',
+    'Ask around Beechmont Avenue and the lighting gripe is nearly always the same, a hallway lit by one weak ceiling globe. Brightening it depends on the box that globe hangs from, whether it’s grounded and whether new lights need new spots. Census counts show 2,175 of roughly 7,000 homes in Mount Washington date from 1940 to 1959, and only about one in nine is older, so boxes are usually workable. About four in ten homes are rented, and whether the call comes from a landlord or an owner, we open things up and price the fix first.',
   commonIntro:
     'Along Beechmont, Sutton and Corbly, these four requests make up most of our light fixture work.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountWashington: LocationServiceCopy = {
     },
     {
       q: 'I rent a unit in Mount Washington. Can I ask for a new light?',
-      a: 'Put it to your landlord. A fixture swap needs the owner’s okay, and the owner arranges our visit. Under ORC 5321.04 (A)(4), Ohio owners must keep the electrical fixtures supplied with a rental in working, safe shape. Lease terms we leave alone; once approval comes through, we brighten the hallway.',
+      a: 'Put it to your landlord, because a fixture swap needs the owner’s okay and the owner arranges our visit. Under ORC 5321.04 (A)(4), Ohio owners must keep the electrical fixtures supplied with a rental in working, safe shape. Lease terms we leave alone; once approval comes through, we brighten the hallway.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Washington',
-        body: 'LED bulbs go in most modern fixtures, giving steady light from little electricity, running cool and lasting for ages. In a post-war house in Mount Washington, two or three lights spaced down a hallway beat one bright one every time. An island kitchen needs ceiling light plus pendants, the dining fixture belongs over the table, and a living room is easier on the eyes when lamps share the work.',
+        body: 'LED bulbs go in most modern fixtures, giving steady light from little electricity, running cool and lasting for ages, so placement matters more than wattage. In a post-war house in Mount Washington, two or three lights spaced down a hallway beat one bright one every time. The other rooms follow the same thinking: an island kitchen needs ceiling light plus pendants, the dining fixture belongs over the table, and a living room is easier on the eyes when lamps share the work.',
       },
     ],
     whyTitle: 'Why Owners and Renters in Mount Washington Choose Us for Light Fixtures',
     whyParagraph:
-      'We check the box, the ground and the cable before a fixture goes up, and our electricians are licensed. Each light is anchored to a properly rated box, wired to code, and priced before the ladder comes off the van.',
+      'Before a fixture goes up, our licensed electricians check the box, the ground and the cable. Each light is then anchored to a properly rated box, wired to code, and priced before the ladder comes off the van.',
     sharedFaqs: [
       {
         q: 'What does it cost to install a light fixture in Mount Washington?',
@@ -48,7 +48,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'How long does adding hallway lights take?',
-        a: 'Most installs are done in one visit. The fixture count and connections decide how long. Swapping a ceiling globe is quick, while splitting a hallway into two new lights with cable through the walls and a new switch takes more of the visit.',
+        a: 'Most installs are done in one visit, and the fixture count and connections decide how much of it the job takes. Swapping a ceiling globe is quick, while splitting a hallway into two new lights with cable through the walls and a new switch takes longer.',
       },
       {
         q: 'Do LED light fixtures really make a hallway brighter?',

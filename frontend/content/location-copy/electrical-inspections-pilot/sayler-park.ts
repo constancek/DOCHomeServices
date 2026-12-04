@@ -31,12 +31,12 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Sayler Park?',
-        body: 'What we find sets the answer, and a 1946 house can be in better shape than one from 1990. Scorched connections, a worn-out breaker and missing GFCI protection get repaired. A panel that’s maxed out or failing gets swapped, which is usually the deciding question before an EV charger or heat pump. Where cloth or knob-and-tube wiring is still spread through the house, we price a rewire beside the cheaper spot fixes. Any permitted work, we pull the permit and arrange the inspection. You have the report and the final say.',
+        body: 'What we find sets the answer, and a 1946 house can be in better shape than one from 1990. Scorched connections, a worn-out breaker and missing GFCI protection get repaired. A panel that’s maxed out or failing gets swapped, and that is usually the deciding question before an EV charger or heat pump goes in. Where cloth or knob-and-tube wiring is still spread through the house, we price a rewire beside the cheaper spot fixes so you can compare them. For any permitted work, we pull the permit and arrange the inspection, and you have the report and the final say.',
       },
     ],
     whyTitle: 'Why Sayler Park Homeowners Call Us',
     whyParagraph:
-      'Sayler Park is a neighborhood of owners who keep their houses for years, and we treat an inspection as advice, not a sales call. Licensed, insured, background-checked technicians, flat prices agreed first.',
+      'Sayler Park is a neighborhood of owners who keep their houses for years, and we treat an inspection as advice, not a sales call. The technicians who do it are licensed, insured and background-checked, and the flat price is agreed before they start.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Sayler Park?',

@@ -4,7 +4,7 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'In South Lebanon, the usual call is a young subdivision house with a kitchen sink gummed up by cooking fat or a shower drain matted with hair, while the pipes are nowhere near worn out. Census figures put the median home at 2007, and about two in three went up since 2000. The old core along South Main and South High streets is a different job, with original lines and basements that take river water when the Little Miami climbs. You sign off on the flat rate before we start.',
   emergencyParagraph:
-    'Once a blocked main sends sewage across a basement slab or up into a bathtub, it is a sanitation hazard, and babies, young kids and anyone whose immune defenses are low are most exposed. Carpet pad, drywall and subfloor keep drinking it in. Usually we have it flowing again that day, Saturday or Sunday included.',
+    'Once a blocked main sends sewage across a basement slab or up into a bathtub, it is a sanitation hazard, and babies, young kids and anyone whose immune defenses are low are most exposed. The damage grows the longer it sits, because carpet pad, drywall and subfloor keep drinking it in. Usually we have it flowing again that day, Saturday or Sunday included.',
   commonIntro:
     'Whether the address is a newer cul-de-sac or an older block by the river, homeowners in South Lebanon tend to notice one of these first.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in South Lebanon',
-        body: 'Newer construction here clogs at the kitchen first. Fat, egg shells and pasta water coat the line a little more with every dinner, and a disposal makes it worse, not better. Bathrooms follow, with hair bound up in soap scum inside shower and tub traps, and a toilet chokes when wipes go down it. If the lower fixtures gurgle while the washer drains, the trouble sits in the main line that the whole house empties through. Taking all of the buildup out, rather than poking through it, gets you real flow back and fewer repeat visits. A plunger and a cleared strainer are worth a try on one slow shower.',
+        body: 'Newer construction here clogs at the kitchen first. Fat, egg shells and pasta water coat the line a little more with every dinner, and a disposal makes it worse, not better. Bathrooms follow, with hair bound up in soap scum inside shower and tub traps, and a toilet chokes when wipes go down it. If the lower fixtures gurgle while the washer drains, the trouble sits in the main line that the whole house empties through. Taking all of the buildup out, rather than poking through it, gets you real flow back and fewer repeat visits. When it is only one slow shower, a plunger and a cleared strainer are worth a try first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in South Lebanon',

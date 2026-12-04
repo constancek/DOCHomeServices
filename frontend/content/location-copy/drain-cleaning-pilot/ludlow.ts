@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'On the streets off Elm in Ludlow, a backed-up drain usually traces to a house that has stood beside the Ohio for a century or more, with a cellar floor drain, an iron soil stack and a lateral that tree roots have worked at for generations. The median home here was built in 1938, and around three in five went up before 1940. Doubles and attached houses are common, so neighbors can share more sewer than they know. You get one firm price to approve first.',
+    'On the streets off Elm in Ludlow, a backed-up drain usually traces to a house that has stood beside the Ohio for a century or more, with a cellar floor drain, an iron soil stack and a lateral that tree roots have worked at for generations. The median home here was built in 1938, and around three in five went up before 1940. Doubles and attached houses are common, so neighbors can share more sewer than they know. Whatever is behind the backup, you get one firm price to approve before the work starts.',
   emergencyParagraph:
-    'Once sewage rises from a cellar drain or a bathtub, babies, small kids and anyone with a fragile immune system are at real risk. Every hour it stands, plaster, wallboard and floors drink more of it. Hold the flushing and the laundry until we arrive. Throughout Ludlow, we reopen most blocked sewers that same day, Saturday and Sunday as well.',
+    'Once sewage rises from a cellar drain or a bathtub, babies, small kids and anyone with a fragile immune system are at real risk, and every hour it stands, plaster, wallboard and floors drink more of it. Hold the flushing and the laundry until we arrive so nothing more goes down the line. Throughout Ludlow, we reopen most blocked sewers that same day, Saturday and Sunday as well.',
   commonIntro:
     'In the river-town houses and doubles of Ludlow, a drain or sewer in need of cleaning usually tips its hand like this.',
   localFaqs: [

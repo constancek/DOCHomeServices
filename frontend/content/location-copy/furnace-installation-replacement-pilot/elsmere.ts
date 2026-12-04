@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'Elsmere has a bit of everything: houses from before 1940, a median home built in 1970 per Census figures, a fair number of manufactured homes and plenty of newer builds. That mix decides the install. Older houses keep the furnace in a basement on a masonry flue, newer ones are usually a direct swap, and a manufactured home takes a furnace made for that use. Gas heats 45.7% of homes. We name a price before we start and will tell you if a repair covers it.',
   emergencyParagraph:
-    'Roughly 100 nights a year freeze here, rough on babies, elderly parents and anybody sick. If gas is what you smell, walk out without flipping a light and ring the gas company from the sidewalk. Get everyone outside if a CO alarm sounds. A cracked exchanger keeps the furnace off. Shelf units usually go in that day, weekends too.',
+    'Roughly 100 nights a year freeze here, which is rough on babies, elderly parents and anybody sick when the heat is out. If gas is what you smell, walk out without flipping a light and ring the gas company from the sidewalk, and get everyone outside if a CO alarm sounds. A cracked exchanger means the furnace stays off. Shelf units usually go in that day, weekends too.',
   commonIntro:
     'In houses, rentals and manufactured homes around Elsmere, a furnace ready for replacement tends to show it like this:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Elsmere, and When a Repair Will Do',
-        body: 'Housing in Elsmere runs from 1930s cottages to houses built last decade, so the furnace matters more than the house. A fairly recent unit with a dead igniter or a worn blower motor gets fixed, and that repair price is the first number you see. Replacing it is the better answer when the heat exchanger has split, because carbon monoxide can get into the air you breathe, so the furnace stays shut down. It’s also the better answer after a string of service calls, when a part is discontinued, or when bedrooms stay chilly despite the work. Some owners pick a fall install over a January emergency. We price each.',
+        body: 'Housing in Elsmere runs from 1930s cottages to houses built last decade, so the furnace matters more than the house. A fairly recent unit with a dead igniter or a worn blower motor gets fixed, and that repair price is the first number you see. Replacing it is the better answer when the heat exchanger has split, because carbon monoxide can get into the air you breathe, so the furnace stays shut down. It’s also the better answer after a string of service calls, when a part is discontinued, or when bedrooms stay chilly despite the work. Some owners pick a fall install over a January emergency, and whichever way you lean, we price both the repair and the replacement.',
       },
       {
         title: 'Choosing the Right New Furnace in Elsmere',
-        body: 'Capacity comes from the heat your home loses on a Cincinnati winter night, figured room by room, not from the old nameplate; an oversized unit cycles rapidly and leaves cold pockets. Gas houses keep gas. Electricity heats 49.2% of homes here, a figure that counts heat pumps and baseboard too, and any house without gas service stays electric. Manufactured homes get a furnace listed for them. Boiler-and-radiator houses need boiler work. We inspect venting, gas piping and ducts, pull the county permit and haul off the old unit.',
+        body: 'Capacity comes from the heat your home loses on a Cincinnati winter night, figured room by room, not from the old nameplate, because an oversized unit cycles rapidly and leaves cold pockets. The fuel follows what the house already has. Gas houses keep gas, while electricity heats 49.2% of homes here, a figure that counts heat pumps and baseboard too, and any house without gas service stays electric. Some houses need a different kind of equipment altogether: manufactured homes get a furnace listed for them, and boiler-and-radiator houses need boiler work. Whatever goes in, we inspect venting, gas piping and ducts, pull the county permit and haul off the old unit.',
       },
       {
         title: 'Financing a New Furnace in Elsmere',

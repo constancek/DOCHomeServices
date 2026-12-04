@@ -27,7 +27,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Cheviot',
-        body: 'Because lots in Cheviot run small, we lean on a short list of fixtures. Low path lights guide the front walk, a step light or two marks the stoop, and an uplight or a ground-set well light reaches into the biggest tree. All of them are LED, and the current an LED pulls is so small that voltage drop never starves the fixture farthest from the transformer. For control, pick a photocell, a timer, motion on the side yard, or zones with dimming. When everything goes dark at once, look at the timer, the GFCI outlet it plugs into and the breaker.',
+        body: 'Because lots in Cheviot run small, we lean on a short list of fixtures. Low path lights guide the front walk, a step light or two marks the stoop, and an uplight or a ground-set well light reaches into the biggest tree. All of them are LED, and the current an LED pulls is so small that voltage drop never starves the fixture farthest from the transformer. For control, pick a photocell, a timer, motion on the side yard, or zones with dimming. If everything goes dark at once, the trouble sits upstream of the fixtures, so look at the timer, the GFCI outlet it plugs into and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Cheviot',

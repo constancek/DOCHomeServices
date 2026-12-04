@@ -4,7 +4,7 @@ export const mason: LocationServiceCopy = {
   localParagraph:
     'In Mason, ductless heads mostly sit alongside central air rather than replace it. Census figures date half the housing to 1990 through 2009, and owners of those houses later put a head in the space the builder’s ducts shortchanged, whether that’s the room above the garage, a basement rec room or a closed-in three-season porch. Townhomes make up about one unit in six, and theirs often hang the condenser off the siding. Before a panel comes off, you know what broke and what fixing it costs.',
   emergencyParagraph:
-    'Rooms over garages trap heat in Mason, and the National Weather Service puts about 21 days a year at 90F or hotter. Someone elderly, an infant, or anyone sick or short of breath shouldn’t sleep through that. Kill the breaker if water reaches the floor or ceiling, or something smells scorched. Most calls get a same-day visit, weekends included.',
+    'Rooms over garages trap heat in Mason, and the National Weather Service puts about 21 days a year at 90F or hotter. Someone elderly, an infant, or anyone sick or short of breath shouldn’t sleep through that in a room whose mini split has quit. If water reaches the floor or ceiling, or something smells scorched, kill the breaker before anything else. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Nearly all of these are on heads added after the house was finished, and they’re the calls we take most in Mason.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A little time with the remote saves some owners a visit. New batteries go in first, then the mode button, since fan mode circulates air without conditioning it. Your panel breaker and the pull-out disconnect near the condenser both need to be on. Behind the hinged front of the head sit the mesh filters, so wash them in the sink and wait until they’re bone dry. Working again means you can cancel. Leave the call booked for a dripping head, frost along the copper in July, or a code that reappears. Our technician reads that code, names the fault, prices it, and runs each head afterward.',
+        body: 'A little time with the remote saves some owners a visit. New batteries go in first, then check the mode button, since fan mode circulates air without conditioning it. Your panel breaker and the pull-out disconnect near the condenser both need to be on. Behind the hinged front of the head sit the mesh filters, so wash them in the sink and wait until they’re bone dry before putting them back. If the system runs normally after that, you can cancel. Leave the call booked for a dripping head, frost along the copper in July, or a code that reappears, and our technician reads that code, names the fault, prices it, and runs each head afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mason',

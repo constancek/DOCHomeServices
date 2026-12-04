@@ -35,7 +35,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in New Richmond',
-        body: 'A Sunday pot roast or a pan of bacon leaves the kitchen full of steam, heat and airborne grease, and with a dead fan that grease turns into a gummy coat on the cupboards. Our electricians revive kitchen fans that have lost their pull, swap out the hopeless ones and route the exhaust outside the house in New Richmond. A stove that breathes outdoors keeps the cook cooler and the cabinets easier to wipe.',
+        body: 'A Sunday pot roast or a pan of bacon leaves the kitchen full of steam, heat and airborne grease, and with a dead fan that grease settles into a gummy coat on the cupboards. Our electricians revive kitchen fans in New Richmond that have lost their pull, swap out the hopeless ones and route the exhaust outside the house, so the stove breathes outdoors, the cook stays cooler and the cabinets wipe clean more easily.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Exhaust Fans',

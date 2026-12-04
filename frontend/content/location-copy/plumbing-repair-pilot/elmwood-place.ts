@@ -4,13 +4,13 @@ export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
     'Packed onto a small village footprint, houses in Elmwood Place need plumbing help mainly because their toilets, faucets and tub valves have simply worn out. Census figures put the middle home around 1938, with three in five built before 1940, and close to two in three homes rented. Many are doubles or small buildings, so a drip on one side often surfaces next door. Owners, landlords and tenants all call us, and tenants go through their landlord. We trace the failure, then the price is approved first.',
   emergencyParagraph:
-    'If a supply hose breaks or a toilet floods on the upper side of a double, the unit below catches it, and the soaking spreads hour after hour. Close the fixture stop or the main. A wet floor can topple older relatives. Freezing nights can split lines in exterior walls. Same-day help covers most repairs, weekends too.',
+    'If a supply hose breaks or a toilet floods on the upper side of a double, the unit below catches it, and the soaking spreads hour after hour until someone closes the fixture stop or the main. Keep older relatives off a wet floor, which can topple them, and remember that freezing nights can split lines in exterior walls. Same-day help covers most repairs, weekends too.',
   commonIntro:
     'Doubles and old single houses across the village of Elmwood Place usually signal trouble in these four ways.',
   localFaqs: [
     {
       q: 'I rent one half of a double in Elmwood Place. Who handles a leaky toilet?',
-      a: 'The landlord, so tell them in writing the moment water appears. Ohio’s ORC 5321.04 (A)(4) puts supplied fixtures on the owner to keep safe and working. Leases are between you and them; our job is the toilet itself. Closing the oval valve behind the tank stops the flow meanwhile.',
+      a: 'The landlord handles it, so tell them in writing the moment water appears. Ohio’s ORC 5321.04 (A)(4) puts supplied fixtures on the owner to keep safe and working. While you wait, closing the oval valve behind the tank stops the flow. Leases are between you and them; our job is the toilet itself.',
     },
     {
       q: 'In my old house in Elmwood Place, why do faucets take so much force to close?',
@@ -33,11 +33,11 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Elmwood Place',
-        body: 'Tight streets and split houses mean water rarely stays put. A worn wax ring upstairs can stain the neighbour’s ceiling, and a drip behind a tub surround may soak framing for weeks before anyone notices. Damp wood also invites mold. Our detection tools show where the leak really starts, behind drywall or above a ceiling, so we open a single small spot rather than several. Then the failed seal or fitting gets replaced, and we run the fixture and check the spot until it stays completely dry.',
+        body: 'Tight streets and split houses mean water rarely stays put. A worn wax ring upstairs can stain the neighbor’s ceiling, and a drip behind a tub surround may soak framing for weeks before anyone notices, long enough for the damp wood to invite mold. Our detection tools show where the leak really starts, behind drywall or above a ceiling, so we open a single small spot rather than several. Then the failed seal or fitting gets replaced, and we run the fixture and check the spot until it stays completely dry.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Elmwood Place',
-        body: 'Owners of doubles want a repair that sticks. A lone weak faucet usually just has grit in its aerator. A whole house running weak suggests an aging supply. A drain that chokes again soon after clearing may hold a packed trap or a deeper blockage. We work out which, even out pressure between the two units and offer periodic checkups that spot trouble early.',
+        body: 'Owners of doubles want a repair that sticks, and that starts with reading the symptom correctly. A lone weak faucet usually just has grit in its aerator, while a whole house running weak suggests an aging supply. A drain that chokes again soon after clearing may hold a packed trap or a deeper blockage. We work out which it is, even out pressure between the two units and offer periodic checkups that spot trouble early.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Plumbing Repair',

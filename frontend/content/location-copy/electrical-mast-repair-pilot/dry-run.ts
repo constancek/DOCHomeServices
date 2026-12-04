@@ -33,11 +33,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Dry Run',
-        body: 'In Dry Run, a mast gets hurt when a branch drops across the wires and pulls, and what it pulls on is the pipe on your roof, because the pole was set to take that strain. Wind tugs the same way, only gentler. Should the flashing at the roof crack or the wire hook loosen, rain heads for the meter, and the utility keeps you switched off until that’s fixed. Paying for storm damage on your side is a job for your homeowner’s policy, not the utility. Afterward, look up from the driveway. You want a plumb pipe, a weatherhead hugging the siding and a square meter.',
+        body: 'In Dry Run, a mast gets hurt when a branch drops across the wires and pulls, and what it pulls on is the pipe on your roof, because the pole was set to take that strain. Wind tugs the same way, only gentler. The trouble doesn’t always stop at a bent pipe: should the flashing at the roof crack or the wire hook loosen, rain heads for the meter, and the utility keeps you switched off until that’s fixed. Since the mast sits on your side of the connection, paying for storm damage there is a job for your homeowner’s policy, not the utility. Once the repair is finished, look up from the driveway to check it. You want a plumb pipe, a weatherhead hugging the siding and a square meter.',
       },
       {
         title: 'The Utility’s Side and Yours in Dry Run',
-        body: 'Homeowners own their whole service entrance in Dry Run, from the weatherhead and riser down through the conductors to the meter base. The utility’s part is the switch at each end of our visit. It shuts the service off, our electricians need a single day, Inspection Bureau, Inc. (IBI) gives it a look, and then the utility turns everything back on. Booking files the permit, so nothing waits on paperwork.',
+        body: 'Homeowners own their whole service entrance in Dry Run, from the weatherhead and riser down through the conductors to the meter base. The utility’s part is the switch at each end of our visit: it shuts the service off, our electricians need a single day for the repair, Inspection Bureau, Inc. (IBI) gives it a look, and then the utility turns everything back on. We file the permit when you book, so nothing waits on paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a mast repair usually cost in Dry Run?',
-        a: 'We quote a flat rate per job after seeing the service entrance. Whether it’s a repair or a replacement matters most, followed by the cable and flashing to renew and the permit. Qualifying homeowners can finance, and we start only once you’ve said yes.',
+        a: 'We quote a flat rate per job, and only after seeing the service entrance, because what’s up there sets the price. Whether the mast needs a repair or a full replacement matters most, followed by how much cable and flashing has to be renewed and the permit. If the figure is more than you want to pay at once, qualifying homeowners can finance, and we start only once you’ve said yes.',
       },
       {
         q: 'How long does a service mast replacement usually take?',

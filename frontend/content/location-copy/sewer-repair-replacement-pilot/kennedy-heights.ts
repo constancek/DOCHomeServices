@@ -37,12 +37,12 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Kennedy Heights',
-        body: 'Where so many laterals predate 1940, scoping on a regular cycle is sensible, as is a look before purchase or after any backup that recurs. Clay generally lasts 50 to 60 years and cast iron 50 to 75 years, and many original laterals on these streets have outlived both. Periodic cleanouts between visits keep soap, fat and grit from collecting.',
+        body: 'Where so many laterals predate 1940, scoping on a regular cycle is sensible, as is a look before purchase or after any backup that recurs. Clay generally lasts 50 to 60 years and cast iron 50 to 75 years, and many original laterals on these streets have outlived both, which is what makes the regular cycle worth keeping. Periodic cleanouts between visits keep soap, fat and grit from collecting in that aging pipe.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Kennedy Heights Choose Us for Sewer Repair',
     whyParagraph:
-      'Licensed plumbers scope before quoting, sit down with you over the recording and show where the fault falls relative to the property line. Every job is laid out to city code and confirmed on video at the end.',
+      'Licensed plumbers scope the line before quoting, then sit down with you over the recording and show where the fault falls relative to the property line. Every job is laid out to city code, and a final video at the end confirms the work.',
     sharedFaqs: [
       {
         q: 'What signals that the main sewer is failing in Kennedy Heights?',

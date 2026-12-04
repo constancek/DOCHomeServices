@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Sedamsville is a riverside hill of modest worker cottages and two-family houses, and Census figures put nearly three in four of its homes at 1939 or earlier. Plumbing repair there tends to mean aged faucets and tub valves, toilets that never quite stop filling, a trickle at every tap and water from an upper unit staining the ceiling of the lower one. About two in three homes are rented, so we work for owners and landlords, and tenants pass problems on. Every job gets a set price before work starts.',
   emergencyParagraph:
-    'A snapped supply line or an overflowing toilet upstairs in a two-family house pours into the unit below, and every hour widens the damage. Close the main. Older relatives slip on wet linoleum. On nights below freezing, an old cottage’s outer-wall pipes can freeze. A plumber reaches most homes the same day, weekends included.',
+    'A snapped supply line or an overflowing toilet upstairs in a two-family house pours into the unit below, and every hour widens the damage, so close the main first. Wet linoleum is where older relatives slip, and on nights below freezing, the pipes along an old cottage’s outer walls can freeze as well. A plumber reaches most homes the same day, weekends included.',
   commonIntro:
     'Across the cottages and doubles of Sedamsville, owners and tenants usually spot one of these.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Sedamsville',
-        body: 'In a double in Sedamsville, an upstairs leak usually reveals itself as a stain or bulge on the lower unit’s ceiling. Water follows old joists and drips out away from its source, so guessing where to cut wastes plaster. A building with a leak can waste tens of thousands of gallons of water. Leak detection marks the spot first, then we open one patch of plaster or drywall and renew the line or fitting that failed. Moving early protects both households and keeps mold out of the cavities.',
+        body: 'In a double in Sedamsville, an upstairs leak usually reveals itself as a stain or bulge on the lower unit’s ceiling. Water follows old joists and drips out away from its source, so guessing where to cut wastes plaster, and each day spent guessing adds to the loss, since a building with a leak can waste tens of thousands of gallons of water. Leak detection marks the spot first, then we open one patch of plaster or drywall and renew the line or fitting that failed. Moving early protects both households and keeps mold out of the cavities.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Sedamsville',
-        body: 'If a single faucet in Sedamsville runs weak, its aerator is the first thing we unscrew and clean. When every tap in an old cottage is weak, age has likely narrowed the supply line feeding the house. A drain that clogs again may need its trap cleaned or the run beyond it opened. We confirm which before working, and balancing pressure between units keeps the fix from slipping.',
+        body: 'If a single faucet in Sedamsville runs weak, its aerator is the first thing we unscrew and clean. When every tap in an old cottage is weak, the cause is bigger, since age has likely narrowed the supply line feeding the house. Drains get the same sorting, because one that clogs again may need its trap cleaned or the run beyond it opened. We confirm which before working, and balancing pressure between units keeps the fix from slipping.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Plumbing Repair',

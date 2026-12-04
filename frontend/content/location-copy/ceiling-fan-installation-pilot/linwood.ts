@@ -27,11 +27,11 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Linwood',
-        body: 'In a pre-war house, the bedrooms are often small and the ceilings vary from room to room. A compact fan suits a small bedroom, and a flush mount works where the ceiling is low, as it can be upstairs under the roofline. A front room with a taller ceiling may take a short rod. Front porches on houses of this age need a fan rated for damp air. If the room’s only overhead light is the one you’re replacing, choose a fan with a light kit. A higher airflow rating means the fan moves more air.',
+        body: 'In a pre-war house, the bedrooms are often small and the ceilings vary from room to room, so each fan is picked for its own space. A compact fan suits a small bedroom, and a flush mount works where the ceiling is low, as it can be upstairs under the roofline, while a front room with a taller ceiling may take a short rod. Front porches on houses of this age need a fan rated for damp air. If the room’s only overhead light is the one you’re replacing, choose a fan with a light kit, and compare airflow ratings, since a higher number means the fan moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Linwood',
-        body: 'Shut the fan off, then tighten the screws holding each blade and the bracket up at the ceiling. If it still rocks, press a weight from the balancing kit onto the blade riding lowest. A remote that went dead may just need a battery, and the pull chain and wall switch both have to be on. Use the reversing switch as the seasons turn. Renters can do the battery and that switch; the rest is the landlord’s to arrange. We handle plaster boxes without a fan rating, new wiring or switches, tall ceilings, and fans that hum, smell hot or flicker the lights, plus Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Shut the fan off, then tighten the screws holding each blade and the bracket up at the ceiling. If it still rocks, press a weight from the balancing kit onto the blade riding lowest. A remote that went dead may just need a battery, and the pull chain and wall switch both have to be on. As the seasons turn, flip the reversing switch. Renters can handle the battery and that switch, while the rest is the landlord’s to arrange. The jobs that come to us are plaster boxes without a fan rating, new wiring or switches, tall ceilings, and fans that hum, smell hot or flicker the lights, along with Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Linwood',
@@ -40,7 +40,7 @@ export const linwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician opens your ceiling box and checks its wiring first. You’ll hear plainly if a rebalance is enough. If not, you approve a price, and the fan is anchored, wired and balanced to code.',
+      'A licensed electrician opens your ceiling box and checks its wiring first, and you’ll hear plainly if a rebalance is enough. If it isn’t, you approve a price, and the fan is anchored, wired and balanced to code.',
     sharedFaqs: [
       {
         q: 'How much does a ceiling fan installation cost in Linwood?',

@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'Mount Repose is mostly owner-occupied houses, and Census figures show 40.4% went up between 1960 and 1979. In those houses the tank usually stands in a basement or utility room beside the furnace, sharing its flue. A tankless unit needs its own vent, often out through the rim joist, and sometimes a bigger gas run from the meter. Houses built since 1980 tend to be simpler, with a garage wall to mount on. We name the price before any work starts.',
   emergencyParagraph:
-    'Unit dripping: close the cold valve on the pipe beneath it, then gas or power. Gas you can smell: family outside, switches and burner left alone, gas company called from the driveway. Carbon monoxide alarm: out first. No hot water with a baby, grandparent or ill person home gets priority. We reach most calls the same day, weekends too.',
+    'When the unit drips, close the cold valve on the pipe beneath it, then turn off the gas or power. Gas you can smell means the family goes outside, nobody touches switches or the burner, and the gas company gets a call from the driveway. A carbon monoxide alarm sends everyone out first. A home left without hot water while a baby, grandparent or ill person is inside gets priority, and most calls are reached the same day, weekends too.',
   commonIntro:
     'In Mount Repose, tankless calls tend to come from one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Mount Repose',
-        body: 'In a 1970s house in Mount Repose, the old tank usually sits beside the furnace, venting up a shared flue. A wall-hung tankless heater needs a flue pipe of its own, often out through the rim joist, and sometimes a heavier fuel line from the meter. What you get back: water heated as it’s drawn, a free patch of floor, and showers that don’t fade for the last person. Fixture count at your busiest hour sets the size, or panel amps on an electric house. Financing is available, with an instant credit decision on approval. A small household with a sound tank should keep it.',
+        body: 'In a 1970s house in Mount Repose, the old tank usually sits beside the furnace and vents up a shared flue. A wall-hung tankless heater needs a flue pipe of its own, often run out through the rim joist, and sometimes a heavier fuel line from the meter. That work buys you water heated as it’s drawn, a free patch of floor, and showers that hold up for the last person in line. We size the unit by your fixture count at the busiest hour, or by panel amps on an electric house. Financing is available, with an instant credit decision on approval. For a small household with a sound tank, keeping it makes more sense.',
       },
       {
         title: 'Tankless Water Heater Repair in Mount Repose, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our tankless work in Mount Repose is in 1960s and 1970s houses with basement or utility room setups. Upfront flat-rate pricing, no overtime fees, and family owned since 1993.',
+      'Most of our tankless work in Mount Repose is in 1960s and 1970s houses with basement or utility room setups. Pricing is a flat rate given up front, we don’t charge overtime fees, and the business has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What will a tankless water heater cost me in Mount Repose?',

@@ -27,7 +27,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Bellevue',
-        body: 'Prewar houses near the river have the bones for a handsome display. We outline sharp roof edges and the front gable, spiral the porch columns and run the rail, then frame tall windows facing the street. Lit garland along the porch and a wreath on the door finish the entry. Even a small front yard can take a glowing shrub or the handrail along the stoop. Choose crisp white or a multi-color mix and say what should catch the eye. True lines and matched spacing matter on a narrow facade, and commercial-grade sets stand up to winters by the Ohio where bargain strands quit.',
+        body: 'Prewar houses near the river have the bones for a handsome display. We outline sharp roof edges and the front gable, spiral the porch columns and run the rail, then frame tall windows facing the street. Lit garland along the porch and a wreath on the door finish the entry, and even a small front yard can take a glowing shrub or the handrail along the stoop. The colors are your call, crisp white or a multi-color mix, and tell us what should catch the eye. On a narrow facade, true lines and matched spacing matter, and commercial-grade sets stand up to winters by the Ohio where bargain strands quit.',
       },
       {
         title: 'Safe Holiday Light Installation in Bellevue',
@@ -35,7 +35,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Bellevue',
-        body: 'A prewar front may offer a single weathered receptacle, often tied to a parlor or kitchen circuit. Our plan parcels the display among two or more circuits, routes each outside line through a GFCI and wraps every splice in weather-rated fittings. If a plug ever feels hot to the touch, pull it and wait for us. December failures get repaired, and your January takedown is pencilled in alongside the install.',
+        body: 'A prewar front may offer a single weathered receptacle, often tied to a parlor or kitchen circuit, which is too little to carry a display on its own. Our plan parcels the lights among two or more circuits, routes each outside line through a GFCI and wraps every splice in weather-rated fittings. If a plug ever feels hot to the touch, pull it and wait for us. December failures get repaired, and your January takedown is penciled in alongside the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'How early do homeowners in Bellevue need to get on the holiday schedule?',
-        a: 'September or October is ideal, since our November openings go quickly and frost on a sharp prewar pitch shuts down roof work. Hanging is usually finished in a single day at most homes, and the January takedown is booked in the same conversation.',
+        a: 'September or October is ideal, since our November openings go quickly and frost on a sharp prewar pitch shuts down roof work. Booking early also keeps the job simple: hanging is usually finished in a single day at most homes, and the January takedown is booked in the same conversation.',
       },
       {
         q: 'In Bellevue, what does a hired crew do that a family can’t easily do?',

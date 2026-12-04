@@ -35,7 +35,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Forestville',
-        body: 'Life at home carries on. Crews work area by area, leaving supply on except during brief tie-ins of fresh sections. Expect a few days to a week depending on home size. Inside apartment buildings, shutoff windows get set with management so residents see notices, daily progress gets shared, and debris leaves before we do. We pull the permit where code requires one.',
+        body: 'Life at home carries on while we repipe. Crews work area by area and leave the supply on except during the brief tie-ins of fresh sections, and the whole job takes a few days to a week depending on home size. Inside apartment buildings, we set shutoff windows with management so residents see notices, share progress daily and haul debris out before we leave. We also pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const forestville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What are the warning signs a house in Forestville needs repiping?',
-        a: 'Drips returning in new spots, tinted water, weaker flow at most faucets, knocking behind walls and crusty corrosion on visible pipe. Any single symptom could be a simple fix. Once several appear together, our survey of all supply shows whether replacing everything is the smarter choice.',
+        a: 'The usual signs are drips returning in new spots, tinted water, weaker flow at most faucets, knocking behind walls and crusty corrosion on visible pipe. Any single symptom could be a simple fix, but once several appear together, our survey of all the supply lines shows whether replacing everything is the smarter choice.',
       },
       {
         q: 'Is the water off for the whole repipe in Forestville?',
@@ -52,7 +52,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'How is whole-house repiping priced in Forestville?',
-        a: 'House size, fixture count and PEX versus copper determine it. A paper figure follows our survey, and crews wait for your approval. Repiping varies too much to price fairly by phone. Financing is an option for owners who want it.',
+        a: 'House size, fixture count and PEX versus copper determine it, and those vary too much from one house to the next to price fairly by phone. After our survey you get a figure on paper, and crews wait for your approval before starting. Financing is an option for owners who want it.',
       },
     ],
   },

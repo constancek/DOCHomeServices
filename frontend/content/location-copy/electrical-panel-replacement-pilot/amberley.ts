@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, about three in four houses in Amberley Village went up between 1940 and 1979, and the median dates from 1959. Many still carry the first owners’ panel, put in before central air and an electric oven were normal. We look at the meter base, every breaker and the cable feeding each before saying anything. Often one breaker or a snugged-down lug fixes it, and you’ll hear that. A replacement gets a fixed price before the old panel leaves.',
+    'By Census figures, about three in four houses in Amberley Village went up between 1940 and 1979, and the median dates from 1959. Many still carry the first owners’ panel, put in before central air and an electric oven were normal. We look at the meter base, every breaker and the cable feeding each before saying anything. The fix is often one breaker or a snugged-down lug, and if so, you’ll hear that. When the panel truly needs replacing, you get a fixed price before the old one leaves.',
   emergencyParagraph:
     'Phone today if your panel smells of hot plastic, hums, feels warm, spits a spark or shows scorching, or a breaker won’t stay up. If a pipe leaked onto it, leave it alone. Kill a breaker only with dry hands, never a hot one. For smoke or fire, leave and call 911. We usually make it same day, weekends too.',
   commonIntro:
@@ -33,16 +33,16 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Amberley',
-        body: 'Age alone doesn’t condemn a panel in Amberley. Plenty of the originals here keep working with one new breaker, a cleaned and retightened lug that had been running hot, or one bad circuit put right, and that’s the work we’d price. Replacement is the call for a fuse panel, a box with no empty spaces left for circuits the house needs, burned or heat-damaged parts, or a model whose breakers nobody makes now. Both prices go on paper. Before you phone, flip any tripped breaker back on and see whether it stays, and push the reset buttons on GFCI outlets in the kitchen, the baths, the garage and outside.',
+        body: 'Age alone doesn’t condemn a panel in Amberley. Plenty of the originals here keep working with one new breaker, a cleaned and retightened lug that had been running hot, or one bad circuit put right, and that’s the work we’d price. Replacement is the call for a fuse panel, a box with no empty spaces left for circuits the house needs, burned or heat-damaged parts, or a model whose breakers nobody makes now. Both prices go on paper. Some trips can be ruled out before you even phone: flip any tripped breaker back on and see whether it stays, and push the reset buttons on GFCI outlets in the kitchen, the baths, the garage and outside.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Amberley',
-        body: 'Size follows a load calculation, not the old panel’s label. We count what the house runs today and add what’s on your list, like central air in a house that never had it or a charger for a new car. A tired meter base or service line changes the scope, and you see it priced before saying yes. The electric utility handles the shutoff and the reconnect. Paperwork for the permit and the final inspection is ours.',
+        body: 'Size follows a load calculation, not the old panel’s label. We count what the house runs today and add what’s on your list, like central air in a house that never had it or a charger for a new car. A tired meter base or service line changes the scope, and you see it priced before saying yes. On the day of the swap, the electric utility handles the shutoff and the reconnect, while the paperwork for the permit and the final inspection is ours.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Amberley Village is almost all owner-occupied mid-century houses, a type we work on constantly. Each electrician is licensed and insured, cleared by a background check and a drug test, and works from a flat price you sign off on.',
+      'Amberley Village is almost all owner-occupied mid-century houses, a type we work on constantly, so its panels hold few surprises for us. Each electrician is licensed and insured, cleared by a background check and a drug test, and works from a flat price you sign off on.',
     sharedFaqs: [
       {
         q: 'How is a new electrical panel priced in Amberley?',

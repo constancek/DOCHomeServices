@@ -8,7 +8,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a tenant in a two-family house book an air test in Kennedy Heights?',
-      a: 'The owner has to book it. Send your landlord a written note about the musty smell or the dead bath fan first. Ohio’s ORC 5321.04 (A)(2) makes landlords keep rentals fit and habitable, which covers mold and moisture. We fix air, not leases. When the owner calls, we can test both sides.',
+      a: 'The owner has to book it, so send your landlord a written note about the musty smell or the dead bath fan first. Ohio’s ORC 5321.04 (A)(2) makes landlords keep rentals fit and habitable, which covers mold and moisture. We fix air, not leases, and when the owner calls, we can test both sides.',
     },
     {
       q: 'What helps a musty basement under a 1940s house in Kennedy Heights?',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will better indoor air cost in Kennedy Heights?',
-        a: 'Every fix carries its own flat rate, set after the readings. The equipment and the system it attaches to drive the number, and a cramped old basement can add labor. Each side of a two-family house is priced separately, and nothing goes in until the owner agrees.',
+        a: 'Every fix carries its own flat rate, set after the readings show what the air needs. The equipment and the system it attaches to drive the number, and a cramped old basement can add labor. In a two-family house, each side is priced separately, and nothing goes in until the owner agrees.',
       },
       {
         q: 'What usually gives away poor air in a 1940s house?',

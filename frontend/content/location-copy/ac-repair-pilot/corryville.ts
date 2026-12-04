@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'In Corryville, the person with the warm apartment usually isn’t the one who books the repair. Census figures show 92.7% of homes here are rented, so the landlord or management company makes the call and approves the price. Many buildings went up after 2000 and run on electric heat, which means heat pumps and closet air handlers rather than a basement furnace. Older houses split into apartments make up much of the rest. We find the fault and price it before anything is touched.',
   emergencyParagraph:
-    'In Corryville’s large apartment buildings, a failed unit on an upper floor heats up fast, and residents usually can’t fix it themselves. The National Weather Service counts 21 days in a typical Cincinnati year that hit 90 degrees or higher. We fix heat pumps and split systems for renters, landlords and owners, usually the day they call, weekends too.',
+    'In the large apartment buildings of Corryville, a failed unit on an upper floor heats up fast, and residents usually can’t fix it themselves. That heat is a regular threat here, since the National Weather Service counts 21 days in a typical Cincinnati year that hit 90 degrees or higher. We fix heat pumps and split systems for renters, landlords and owners, usually the day they call, weekends too.',
   commonIntro:
     'Most Corryville homes are apartments, many built since 2000 on electric heat, alongside a third that predate 1940. The faults we fix most:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC repair cost in a Corryville apartment?',
-        a: 'We can’t say honestly until we’ve tested it. A bad capacitor on a heat pump is a quick swap. A refrigerant leak inside a wall takes much longer to track down. Once we know, the landlord or owner gets one flat price to approve, and overtime fees never apply.',
+        a: 'We can’t say honestly until we’ve tested it, because the jobs differ so much: a bad capacitor on a heat pump is a quick swap, while a refrigerant leak inside a wall takes much longer to track down. Once we know, the landlord or owner gets one flat price to approve, and overtime fees never apply.',
       },
       {
         q: 'Should my Corryville landlord repair or replace the AC?',

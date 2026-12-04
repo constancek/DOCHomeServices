@@ -39,15 +39,15 @@ const commonSituations = [
 
 const faqs = [
   { q: 'What is a plumbing emergency?', a: 'Any situation that threatens your home, health, or safety due to water or sewer issues: burst pipes, overflowing water heaters, sewer backups, and major leaks.' },
-  { q: `How soon can your emergency plumbers arrive in ${site.serviceArea}?`, a: 'We prioritize speed. Our emergency plumbers aim to arrive the same day, often within hours of your call, to address urgent issues quickly.' },
+  { q: `How soon can your emergency plumbers arrive in ${site.serviceArea}?`, a: 'Speed comes first on an emergency call, because every hour a pipe runs or a drain backs up adds to the damage. Our emergency plumbers aim to arrive the same day, often within hours of your call, so the urgent problem gets dealt with quickly.' },
   { q: 'What should I do if a pipe bursts in my home?', a: 'Shut off the main water supply immediately to prevent flooding, avoid using affected fixtures, and call our team for emergency repair. Our licensed plumbers handle the rest.' },
-  { q: 'Can you fix clogged drains quickly?', a: 'Yes. We provide fast drain clearing and emergency service, getting your plumbing functional again without delay, and a camera inspection if clogs keep returning.' },
+  { q: 'Can you fix clogged drains quickly?', a: 'Yes. We provide fast drain clearing as an emergency service, getting your plumbing functional again without delay. If the same drain keeps clogging after it has been cleared, we follow up with a camera inspection to find what inside the line is causing it.' },
   { q: 'What services do you offer for water heaters?', a: 'We provide repair, replacement, and installation for all types of water heaters, including tankless and traditional models, and can handle urgent water heater issues the same day.' },
   { q: 'Do you charge extra for evenings or weekends?', a: 'No. Our flat-rate pricing is the same any day of the week, with no overtime surcharges.' },
 ];
 
 const relatedCards = [
-  { slug: 'leak-repair', title: 'Leak Repair' },
+  { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   { slug: 'sewer-repair-replacement', title: 'Sewer Repair & Replacement' },
   { slug: 'water-heater-repair', title: 'Water Heater Repair' },
   { slug: 'drain-cleaning', title: 'Drain Cleaning' },
@@ -117,9 +117,12 @@ export default function EmergencyPlumbingPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Sewage in a basement where children play, or a burst pipe over a finished room,
-            worsens every hour. NOAA normals put Cincinnati at about 100 freezing nights a year,
-            when exposed pipe can split. If you smell gas, leave and call the gas utility or 911
-            from outside first. Most calls get a plumber the same day, weekends included.
+            worsens every hour it is left. Cold weather makes the burst pipe far more likely,
+            since NOAA normals put Cincinnati at about 100 freezing nights a year, and on any of
+            those nights exposed pipe can split. For water and sewage problems like these, most
+            calls get a plumber the same day, weekends included. Gas is a different kind of
+            emergency and comes before any plumbing call: if you smell it, leave the house and
+            call the gas utility or 911 from outside first.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -161,7 +164,7 @@ export default function EmergencyPlumbingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/emergency-situations.webp)' }}
             role="img"
             aria-label="Burst pipe and water damage"
@@ -220,7 +223,7 @@ export default function EmergencyPlumbingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/emergency-expect.webp)' }}
             role="img"
             aria-label="Plumber reviewing the repair with a homeowner"
@@ -255,12 +258,14 @@ export default function EmergencyPlumbingPage() {
                 Emergency Plumbing Services in {site.serviceArea}{' '}&amp; Beyond
               </h2>
               <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-                Plumbing emergencies call for fast action, and our team is always ready to help.
-                Whether you are facing a water leak, a blocked pipe, or a sewer-line issue, we deliver
-                professional solutions and focus on restoring your home as quickly as possible. A
-                serious plumbing problem is stressful, so we are here to take the weight off your
-                shoulders. Our people are what make the difference. We approach every emergency with
-                genuine care and a focus on your well-being.
+                A plumbing emergency calls for fast action, and our team is always ready for it.
+                Whether the call is about a water leak, a blocked pipe or a sewer-line problem,
+                the repair is aimed at one thing: getting your home back to normal as quickly as
+                possible. While the water is still running or the drain is still backing up, the
+                stress of it lands on you, and part of our job is taking that weight off your
+                shoulders. How well that goes comes down to the plumbers we send, who treat a
+                flooded basement or a failed sewer line with genuine care for the household
+                living through it.
               </p>
             </div>
 
@@ -268,11 +273,13 @@ export default function EmergencyPlumbingPage() {
               <h2 className="section-title text-brand-700">Burst Pipes and Our Process</h2>
               <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
                 A burst pipe can release hundreds of gallons of water a day, so a fast response
-                prevents structural damage, electrical hazards, and mold growth. We respond
-                immediately, shut off the water supply to stop the damage, and make the repair
-                efficiently. We inspect the affected area, repair or replace the damaged piping, and
-                confirm your system is fully operational before we leave, plus tips to help you
-                prevent future bursts.
+                is what keeps it from turning into structural damage, electrical hazards and mold
+                growth. We respond immediately, and the first thing we do on arrival is shut off
+                the water supply so no more water reaches the walls or floors. With the flow
+                stopped, we inspect the affected area to see how far the damage runs, then repair
+                or replace the damaged piping. Before we leave, we confirm your system is fully
+                operational and share tips on keeping that pipe, and the others like it, from
+                bursting again.
               </p>
             </div>
 
@@ -280,10 +287,12 @@ export default function EmergencyPlumbingPage() {
               <h2 className="section-title text-brand-700">Plumber Open Every Day in {site.serviceArea}</h2>
               <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
                 Plumbing disasters do not wait for business hours, which is why we are available
-                7 days a week. As the plumber across {site.serviceArea} who picks up on Sundays too, we
-                respond promptly to minimize damage and restore comfort to your home. We arrive with
-                the tools, expertise, and dedication to fix the issue quickly, and the trust of
-                homeowners across the area backs up our work.
+                7 days a week. As the plumber across {site.serviceArea} who picks up on Sundays
+                too, we respond promptly, because every hour a pipe runs or a drain backs up
+                adds to the damage and keeps your home out of order. Speed only helps if the
+                repair can happen on the first visit, so we arrive with the tools and the
+                know-how to fix the issue quickly, and the homeowners across the area who have
+                called us before are the ones who back up that work.
               </p>
             </div>
 
@@ -306,7 +315,7 @@ export default function EmergencyPlumbingPage() {
             Why Choose {site.name} for Your Plumbing Emergencies
           </h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            We answer 7 days a week and reach most homes the same day, often within hours. You get a flat-rate quote before we start, and we fix the real cause so it stays fixed.
+            We answer 7 days a week and reach most homes the same day, often within hours, because an emergency is the one call that cannot wait for Monday. Once we have found what failed, you get a flat-rate quote before we start, and the repair goes after the real cause rather than the symptom, so the leak or backup stays fixed.
           </p>
 
         </div>
@@ -342,8 +351,9 @@ export default function EmergencyPlumbingPage() {
               Call Today for Emergency Plumbing Services
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Do not wait for a small leak to turn into a full-blown emergency. Call now for fast,
-              reliable service from licensed plumbers who put homeowners first.
+              Do not wait for a small leak to turn into a full-blown emergency, because water
+              that drips today can soak a ceiling or floor tomorrow. Call now for fast, reliable
+              service from licensed plumbers who put homeowners first.
             </p>
             <a href={site.primaryPhone.href} className="btn-pink mt-6 text-base">
               <Icon name="phone" className="h-5 w-5" />

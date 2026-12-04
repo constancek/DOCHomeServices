@@ -27,7 +27,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Dayton',
-        body: 'In Dayton, the panel sets the size of a spa job before anything else does. Since nearly half the houses here predate 1940, we often open a box that’s full or was never meant to feed a heater and pumps. We tally the current load, weigh it against the service, choose the breaker the tub maker calls for, and confirm there’s a free space. A house built after 2000 usually has the headroom. An older one may need an Electrical Panel Replacement, quoted beside the spa circuit, and you hear every option before work begins.',
+        body: 'In Dayton, the panel sets the size of a spa job before anything else does. Since nearly half the houses here predate 1940, we often open a box that’s full or was never meant to feed a heater and pumps. We tally the current load, weigh it against the service, choose the breaker the tub maker calls for, and confirm there’s a free space. A house built after 2000 usually has that headroom, but an older one may need an Electrical Panel Replacement, which we quote beside the spa circuit so you hear every option before work begins.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Dayton',
@@ -35,7 +35,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Dayton',
-        body: 'Most spas in Dayton sit on a patio or deck. We use outdoor-rated conduit and sealed fittings, put the shutoff in view of the tub but beyond arm’s reach of it, bond the nearby metal, and handle the permit and inspection. Never restart spa equipment that sat in floodwater until it’s checked. On Sixth Avenue, inside the local historic district, we check with the city first if the tub would show from the street.',
+        body: 'Most spas in Dayton sit on a patio or deck, so we use outdoor-rated conduit and sealed fittings, put the shutoff in view of the tub but beyond arm’s reach of it, bond the nearby metal, and handle the permit and inspection. If high water ever reaches the yard, never restart spa equipment that sat in floodwater until it’s checked. On Sixth Avenue, inside the local historic district, we check with the city first if the tub would show from the street.',
       },
     ],
     whyTitle: 'Why Homeowners in Dayton Choose Us for Hot Tub Wiring',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Fort Thomas is mid-century with an older core: the median house dates to 1955, per Census figures, and about a third went up before 1940. In the 1950s houses a tankless unit usually mounts on a basement or garage wall with an easy exhaust path. The pre-war houses near the old Army post tend to need a bigger gas pipe and an exhaust cut through the wall, since an old chimney can’t serve the unit. Apartments in Fort Thomas are the owner’s call. We agree the price before any work.',
+    'Fort Thomas is mid-century with an older core: the median house dates to 1955, per Census figures, and about a third went up before 1940. In the 1950s houses a tankless unit usually mounts on a basement or garage wall with an easy exhaust path. The pre-war houses near the old Army post tend to need a bigger gas pipe and an exhaust cut through the wall, since an old chimney can’t serve the unit. In an apartment, whether to switch is the owner’s call. Whoever books, we agree the price before any work.',
   emergencyParagraph:
-    'These get a same-day visit on most calls, weekends included. Leaking: shut the cold supply under the unit first, then its gas or power. Gas smell: everyone onto the lawn, lights left alone, nothing relit, the gas utility phoned from there. Carbon monoxide alarm: house cleared first. No hot water with a baby, aging parent or sick person home.',
+    'If the unit is leaking, shut the cold supply under it first, then its gas or power. If you smell gas, get everyone onto the lawn, leave the lights alone, relight nothing, and phone the gas utility from there. A carbon monoxide alarm means clearing the house first. Going without hot water with a baby, aging parent or sick person at home counts too, and these get a same-day visit on most calls, weekends included.',
   commonIntro:
     'Most tankless calls we take in Fort Thomas fall into one of these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Fort Thomas, and When You Don’t Need It',
-        body: 'Plenty of cold showers in Fort Thomas trace back to something you can fix. Look at the gas valve and the breaker. Then the outlet: a gas tankless unit still plugs in, so a tripped GFCI in the basement or a power cut stops it. If the strainer on the cold connection has grit in it, rinse it clean. Run the faucet fully open; a trickle may not fire the burner. A short cold patch between showers is normal. Codes that keep returning, tepid or surging water, mid-shower shutoffs, ignition or flame-sensor errors, scale, and leaking valves are ours. We price fixing it beside replacing it.',
+        body: 'Plenty of cold showers in Fort Thomas trace back to something you can fix yourself, so start with the gas valve and the breaker. Check the outlet next, because a gas tankless unit still plugs in, and a tripped GFCI in the basement or a power cut stops it. If the strainer on the cold connection has grit in it, rinse it clean, and run the faucet fully open, since a trickle may not fire the burner. A short cold patch between showers is normal. Past those checks the problems are ours: codes that keep returning, tepid or surging water, mid-shower shutoffs, ignition or flame-sensor errors, scale and leaking valves. For each one, we price fixing it beside replacing it.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Fort Thomas',
@@ -42,11 +42,11 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We know the mid-century basements and the older houses near the post in Fort Thomas. Licensed and insured, no overtime fees, family owned since 1993, and it’s put right or you don’t pay.',
+      'We know the mid-century basements and the older houses near the post in Fort Thomas. We’re licensed and insured, charge no overtime fees, have been family owned since 1993, and put it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a tankless water heater priced in Fort Thomas?',
-        a: 'One flat rate, approved before work starts. It’s set by gas or electric, whether the gas pipe, exhaust or panel needs work, and where the unit mounts. A garage install in Fort Thomas beside the meter is usually simplest; a pre-war basement with a long exhaust path costs more.',
+        a: 'One flat rate, approved before work starts. It’s set by whether the unit is gas or electric, whether the gas pipe, exhaust or panel needs work, and where the unit mounts. A garage install beside the meter is usually simplest in Fort Thomas, while a pre-war basement with a long exhaust path costs more.',
       },
       {
         q: 'Would tankless work in my house in Fort Thomas?',
@@ -54,7 +54,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'Is maintenance needed on a tankless water heater?',
-        a: 'Yearly. A descaling flush keeps the heat exchanger clear. A comfortable DIYer can turn off the water and rinse the inlet filter between visits; the pumped flush, burner and gas valve are ours to handle.',
+        a: 'Yes, once a year. A descaling flush keeps the heat exchanger clear of the scale that builds inside it. Between those visits, a comfortable DIYer can turn off the water and rinse the inlet filter, while the pumped flush, burner and gas valve are ours to handle.',
       },
     ],
   },

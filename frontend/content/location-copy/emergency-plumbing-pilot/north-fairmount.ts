@@ -4,7 +4,7 @@ export const northFairmount: LocationServiceCopy = {
   localParagraph:
     'For most houses in North Fairmount, an emergency means pipe that has sat in the walls for generations finally quitting, often in the season’s first real freeze. The Census median year built is 1938, and nearly nine homes in ten are detached houses stepping up the slope above the Mill Creek valley. Half the households rent, so tenants should tell the landlord the moment water appears. We shut the leak down first and price the fix before touching anything else.',
   emergencyParagraph:
-    'Water raining through the ceiling of a finished room, or sewage edging toward children, does more harm every hour it is ignored. NOAA normals give Cincinnati about 100 freezing nights a year, and an old hillside house feels each one in its outer-wall pipe. Most homes here get a plumber that same day, Sundays included.',
+    'Water raining through the ceiling of a finished room, or sewage edging toward children, does more harm every hour it is ignored. Winter piles on, since NOAA normals give Cincinnati about 100 freezing nights a year and an old hillside house feels each one in its outer-wall pipe. Most homes here get a plumber that same day, Sundays included.',
   commonIntro:
     'On a hillside of older detached houses, about half of them rented, these four lead our call sheet.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in North Fairmount',
-        body: 'Cast iron that has carried a hillside household’s waste for most of a century will eventually crack or scale shut. Then sewage surfaces in the lowest tub or toilet, and we clear the line and send a camera through if the blockage returns. A heater weeping from its tank, or one gone stone cold, gets repaired or traded the same day for a tank or tankless model. A toilet that will not quit filling, or pressure that collapses through the house, earns the same quick trip. First the home is made safe, and the permanent repair follows.',
+        body: 'Cast iron that has carried a hillside household’s waste for most of a century will eventually crack or scale shut, and when it does, sewage surfaces in the lowest tub or toilet. We clear the line and send a camera through if the blockage returns. Water heaters get the same urgency: one weeping from its tank, or one gone stone cold, gets repaired or traded the same day for a tank or tankless model. A toilet that will not quit filling, or pressure that collapses through the house, earns the same quick trip. In every case the home is made safe first, and the permanent repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in North Fairmount',

@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Mason',
-        body: 'A typical layout off Tylersville or Mason-Montgomery Road mixes path lights down the front walk, a well light tucked at the base of a grown tree, and step lights where the back stoop meets the grass. Spotlights pick out a bed; floods cover a broad back lawn. We only fit LED lamps; they pull so little current that the last one on a long cable glows like the first. A photocell switches everything on at dusk, a timer shuts it down late, and zones leave the backyard off. If a working setup goes dark, press the GFCI reset, then look at the breaker and the timer dial.',
+        body: 'A typical layout off Tylersville or Mason-Montgomery Road mixes path lights down the front walk, a well light tucked at the base of a grown tree, and step lights where the back stoop meets the grass, with spotlights picking out a bed and floods covering a broad back lawn. We only fit LED lamps, and they pull so little current that the last one on a long cable glows like the first. Once it’s in, the system runs itself, with a photocell switching everything on at dusk, a timer shutting it down late, and zones letting you leave the backyard off. If a working setup ever goes dark, start with the power side by pressing the GFCI reset, then look at the breaker and the timer dial.',
       },
       {
         title: 'Landscape Lighting Design in Mason',

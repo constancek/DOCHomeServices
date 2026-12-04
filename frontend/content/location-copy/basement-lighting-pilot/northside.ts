@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'The circuit decides most basement lighting jobs in Northside, since so many cellars here feed the washer, a workbench and every ceiling socket from one tired line. Census figures date more than half the homes to 1939 or earlier and a third to the decades from 1940 to 1979, which means stone foundations, beams low enough to duck and porcelain sockets nailed to the joists. Up Hamilton Avenue the houses run newer. We trace that line and study the ceiling, then name a price.',
+    'The circuit decides most basement lighting jobs in Northside, since so many cellars here feed the washer, a workbench and every ceiling socket from one tired line. Census figures date more than half the homes to 1939 or earlier and a third to the decades from 1940 to 1979, which means stone foundations, beams low enough to duck and porcelain sockets nailed to the joists. Up Hamilton Avenue the houses run newer, but the circuit is still the first thing we check. We trace that line and study the ceiling, then name a price.',
   commonIntro:
     'Owners and landlords around Hamilton and Spring Grove Avenues usually book us for one of these.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Northside',
-        body: 'A cellar in Northside usually has to be workshop, laundry and storage all at once, so a single fixture type never covers it. Ceiling downlights provide the base layer. Over the bench or a hobby table, a hard, focused task light shows the detail. LED tape along shelving turns the storage wall from a guess into a glance, and if a corner becomes a TV nook, an accent light dresses it. Bare joists, common in the older houses, take cable fast. Drywall or tiles mean working above or cutting in. Expect most jobs to finish within a day.',
+        body: 'A cellar in Northside usually has to be workshop, laundry and storage all at once, so a single fixture type never covers it. Ceiling downlights provide the base layer. Over the bench or a hobby table, a hard, focused task light shows the detail. LED tape along shelving turns the storage wall from a guess into a glance, and if a corner becomes a TV nook, an accent light dresses it. How fast it goes depends on the ceiling: bare joists, common in the older houses, take cable fast, while drywall or tiles mean working above or cutting in. Even so, expect most jobs to finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Northside',

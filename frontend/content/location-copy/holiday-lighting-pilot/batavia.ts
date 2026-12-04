@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In Batavia, the Clermont County seat on the East Fork, a holiday display gets planned around two kinds of house. Census figures show about a third of village homes went up before 1940 and much of the rest in the decades after the war. Older houses near Main and Market Streets often stand tall, with sharp roofs and front porches, while postwar ones stretch low behind foundation shrubs and a driveway. Many households rent. Our crew tours the house, tries each exterior plug and quotes before climbing.',
+    'In Batavia, the Clermont County seat on the East Fork, a holiday display gets planned around two kinds of house. Census figures show about a third of village homes went up before 1940 and much of the rest in the decades after the war. Older houses near Main and Market Streets often stand tall, with sharp roofs and front porches, while postwar ones stretch low behind foundation shrubs and a driveway. Many households rent here as well. Whichever kind of house it is, our crew tours it, tries each exterior plug and quotes before climbing.',
   commonIntro:
     'Older village houses near the courthouse and postwar ranches farther out make up most of our holiday work in Batavia. People reserve us for reasons like these:',
   localFaqs: [
@@ -48,7 +48,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to hang holiday lights in Batavia?',
-        a: 'A single day covers most homes. Timing matters more, because November fills fast and climbing turns unsafe once ice forms, so reserve early in the fall. Removal goes on the schedule during that same call.',
+        a: 'A single day covers most homes, so the hanging itself is rarely the hard part. Timing matters more, because November fills fast and climbing turns unsafe once ice forms, so reserve early in the fall. Removal goes on the schedule during that same call, which settles the takedown date before the first clip goes up.',
       },
       {
         q: 'In Batavia, what’s the point of paying professionals for holiday lights?',

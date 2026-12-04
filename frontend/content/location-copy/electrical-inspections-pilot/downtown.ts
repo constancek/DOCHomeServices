@@ -36,11 +36,11 @@ export const downtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Downtown Condo Owners and Landlords Call Us',
     whyParagraph:
-      'Downtown jobs happen inside occupied buildings, so we sort out access with management before the visit, not at the door. Licensed, insured, background-checked electricians and a flat price agreed before we start.',
+      'Downtown jobs happen inside occupied buildings, so we sort out access with management before the visit, not at the door. The electricians who arrive are licensed, insured and background-checked, and the flat price is agreed before we start.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection for a Downtown unit?',
-        a: 'A flat rate you hear before we begin. A studio costs less than a large corner unit, and the reason for the visit matters, whether you’re selling, buying or adding something like an induction range. Financing is available for any larger work.',
+        a: 'A flat rate you hear before we begin. Size and purpose shape it: a studio costs less than a large corner unit, and the reason for the visit matters, whether you’re selling, buying or adding something like an induction range. If the inspection turns up larger work, financing is available for it.',
       },
       {
         q: 'What does an inspection of a Downtown condo or apartment cover?',

@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Milford',
-        body: 'Half the households here rent, and for a renter the answer is a good strip behind the television and another under the desk. An owner with little more than a laptop to lose can stop there too. Once a house in Milford has a condenser outside, a furnace or heat pump, a range with a touch display and a dozen things on Wi-Fi, a panel device earns its place, and the strips stay. Flickering lights or breakers that keep tripping deserve a look first, since a loose connection or worn panel causes that and no surge device fixes it. Old strips also wear out quietly after a big hit.',
+        body: 'Half the households here rent, and for a renter the answer is a good strip behind the television and another under the desk, which is also enough for an owner with little more than a laptop to lose. The picture changes once a house in Milford has a condenser outside, a furnace or heat pump, a range with a touch display and a dozen things on Wi-Fi. All of that hangs off the same panel, so a panel device earns its place there, and the strips stay where they are as a second layer. Flickering lights or breakers that keep tripping deserve a look before any of that, since a loose connection or worn panel causes those symptoms and no surge device fixes it. The strips themselves need an occasional check too, because old ones wear out quietly after a big hit and keep looking fine.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Milford',
-        body: 'A crowded panel in a 1920s house near the river may have no room left, and that gets settled first, sometimes with Electrical Panel Replacement, always with your agreement. The device goes in per code and its maker’s directions and is tested once it’s on. The city contracts National Inspection Corporation (NIC) to administer electrical permits, and our office files the application and meets the inspector.',
+        body: 'A crowded panel in a 1920s house near the river may have no room left for a protector, and that gets settled first, sometimes with Electrical Panel Replacement, always with your agreement. Once there is space, the device goes in per code and its maker’s directions and is tested after it’s on. The permit is handled for you as well: the city contracts National Inspection Corporation (NIC) to administer electrical permits, and our office files the application and meets the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Surge Protection',

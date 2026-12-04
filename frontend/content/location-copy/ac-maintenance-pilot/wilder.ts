@@ -31,11 +31,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for a system with no service history, a condo or house you’ve just bought, water collecting by the indoor unit, or a fresh rattle. Uneven rooms are a reason too. It isn’t worth paying for if the AC had a tune-up within the past year and runs normally. An AC that has stopped cooling, or has ice on its lines, needs AC Repair. If we’ve told you the system should be replaced, keep the money for AC Installation & Replacement. Between visits, keep the filter clean and the pad around the condenser clear.',
+        body: 'Book one for a system with no service history, a condo or house you’ve just bought, water collecting by the indoor unit, a fresh rattle or rooms that cool unevenly. It isn’t worth paying for if the AC had a tune-up within the past year and runs normally. A tune-up also can’t rescue a system that has already failed: an AC that has stopped cooling, or has ice on its lines, needs AC Repair, and if we’ve told you the system should be replaced, keep the money for AC Installation & Replacement. Between visits, keep the filter clean and the pad around the condenser clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Wilder',
-        body: 'Electric heat is the majority here, at 62.4% of homes by Census count. Baseboard and electric furnaces sit inside that number too, yet it still points to more heat pumps than most of Northern Kentucky has. Because a heat pump keeps working through winter, it comes back each autumn for a defrost and reversing valve check on top of the spring cooling visit. Straight central air is spring only.',
+        body: 'Electric heat is the majority here, at 62.4% of homes by Census count. Baseboard and electric furnaces sit inside that number too, yet it still points to more heat pumps than most of Northern Kentucky has. Because a heat pump keeps working through winter, it comes back each autumn for a defrost and reversing valve check on top of the spring cooling visit, while straight central air needs only the spring visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'What can I do to look after my AC between visits?',
-        a: 'Swap in a clean filter whenever it greys over, sweep leaves off the condenser pad, and keep closet doors and returns unobstructed. New thermostat batteries each spring help. The condenser’s cabinet and the copper refrigerant lines are off limits to owners.',
+        a: 'Swap in a clean filter whenever it grays over, sweep leaves off the condenser pad, and keep closet doors and returns unobstructed so the system can pull air freely. Fresh thermostat batteries each spring keep the controls from quitting in the first hot spell. The condenser’s cabinet and the copper refrigerant lines are a different matter and stay off limits to owners.',
       },
     ],
   },

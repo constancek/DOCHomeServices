@@ -27,11 +27,11 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in California',
-        body: 'Owners in California tend to have the most money tied up in the furnace, the central air and whatever appliances run on circuit boards. With a protector bolted in at the panel, excess voltage gets dumped to ground before the circuits feeding that equipment ever see it. The heating and cooling gear stays shielded, electronics hold out longer, and a power spike has less chance of starting a fire. A thunderstorm is only one source. Switching on the grid and big motors starting and stopping send small surges through the house constantly, and those slowly wear sensitive parts down, so storm nights get less nerve-racking.',
+        body: 'Owners in California tend to have the most money tied up in the furnace, the central air and whatever appliances run on circuit boards. With a protector bolted in at the panel, excess voltage gets dumped to ground before the circuits feeding that equipment ever see it. The heating and cooling gear stays shielded, electronics hold out longer, and a power spike has less chance of starting a fire. A thunderstorm is only one source. Switching on the grid and big motors starting and stopping send small surges through the house constantly, and those slowly wear sensitive parts down, so the protector works on calm days too and storm nights get less nerve-racking.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in California',
-        body: 'We tell some owners in California to save their money. When the television and one computer are everything worth guarding, two quality strips do it. The panel unit is worth buying once the house has central air over a furnace, laundry and kitchen machines with touch controls and a crowd of connected gadgets, and even then the strips stay in front of the TV and computer. A warning first. Lights that flicker or breakers that drop often may be a loose connection or a worn panel rather than surges, and that gets checked before we quote. A strip that soaked up a hard surge may be done.',
+        body: 'We tell some owners in California to save their money. When the television and one computer are everything worth guarding, two quality strips do it. The panel unit is worth buying once the house has central air over a furnace, laundry and kitchen machines with touch controls and a crowd of connected gadgets, and even then the strips stay in front of the TV and computer. Before any of that, lights that flicker or breakers that drop often may be a loose connection or a worn panel rather than surges, and that gets checked before we quote. Keep in mind too that a strip that soaked up a hard surge may be done.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in California',
@@ -44,7 +44,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is surge protector pricing worked out in California?',
-        a: 'Once we’ve opened the panel, you get one flat number shaped by how it’s set up and where the protector has to go. Nothing is done until you approve it, and qualifying homeowners can pay it off through financing.',
+        a: 'Once we’ve opened the panel and seen how it’s set up and where the protector has to go, you get one flat number shaped by those two things. Nothing is done until you approve it, and qualifying homeowners who would rather not pay at once can pay it off through financing.',
       },
       {
         q: 'Does one device at the panel protect every electronic thing in the house?',

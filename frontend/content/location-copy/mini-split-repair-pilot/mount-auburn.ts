@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'In Mount Auburn, we see two very different mini-split jobs. The common one is the old house, since 56.6% of the housing dates to 1939 or earlier by Census figures, and there a head got squeezed into an attic room or a back addition, its copper clipped up the outside wall. The other is the newer apartment building, part of the 20.9% built since 2010. Two homes in three are rented, so owners and managers usually phone us. You hear what failed, and the cost, before we lift a cover.',
   emergencyParagraph:
-    'The National Weather Service logs about 21 days a year of 90F or more, and attic flats here trap that heat. Where an older tenant, an infant or someone chronically ill sleeps, a dead head is urgent. Shut off a leaking or scorched-smelling head at its breaker. We come the same day on most calls, weekends included.',
+    'The National Weather Service logs about 21 days a year of 90F or more, and attic flats here trap that heat, so a head that quits in summer leaves the top floor hot at night. Where an older tenant, an infant or someone chronically ill sleeps in that room, a dead head is urgent. If a head is leaking or smells scorched, shut it off at its breaker until we get there. We come the same day on most calls, weekends included.',
   commonIntro:
     'In Mount Auburn, the ductless faults split between old houses with added heads and newer apartment buildings. These four turn up most.',
   localFaqs: [

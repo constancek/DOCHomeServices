@@ -37,7 +37,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Cold Spring',
-        body: 'Most homes in Cold Spring are owner-occupied, but one that sat empty through a sale still gets a careful check before it is energised. Often a short inspection is enough; now and then it becomes a panel replacement, and we say which after looking. Renters report a dead service to the landlord. Rebuilding the old setup and fitting a properly sized new one cost similar labour and permits, so we quote both.',
+        body: 'Most homes in Cold Spring are owner-occupied, but one that sat empty through a sale still gets a careful check before it is energized, since nobody has been watching the service in the meantime. Often a short inspection is enough, and now and then it becomes a panel replacement, which we tell you after looking. Renters report a dead service to the landlord. When the old setup does need work, rebuilding it and fitting a properly sized new one cost similar labor and permits, so we quote both.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'Can I turn my own power back on in Cold Spring?',
-        a: 'No. Kentucky makes it a crime to break the utility’s meter lock, and the shutoff was made because the service is unsafe. Power restored without a repair runs straight into that fault. When the work passes inspection, the utility reconnects the house.',
+        a: 'No. Kentucky makes it a crime to break the utility’s meter lock, and the shutoff was made in the first place because the service is unsafe, so power restored without a repair runs straight into that fault. Once the work passes inspection, the utility reconnects the house.',
       },
     ],
   },

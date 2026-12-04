@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Taylor Mill is mostly owner-occupied houses from two building waves. Census figures show close to a third went up in the 1940s and 1950s and nearly four in ten between 1980 and 1999, with the median at 1975. The older group tends toward drafts, basement damp and ducts full of dust; the newer group is tighter and holds stale air. Heating is split between gas and electric, with some oil. We test first, quote a flat price, and tell you if a filter will do.',
+    'Taylor Mill is mostly owner-occupied houses from two building waves, and each wave brings its own air problems. Census figures show close to a third went up in the 1940s and 1950s and nearly four in ten between 1980 and 1999, with the median at 1975. The older group tends toward drafts, basement damp and ducts full of dust, while the newer group is built tighter and holds onto stale air. Heating is split between gas and electric, with some oil, which also shapes what we check. We test first so the fix matches the house, quote a flat price, and tell you if a filter will do.',
   commonIntro:
     'In the older and newer houses of Taylor Mill, most of the air problems we’re called about look like one of these.',
   localFaqs: [
     {
       q: 'We heat with oil in Taylor Mill. Does that affect the air inside?',
-      a: 'It can. An oil burner that’s out of adjustment may leave a faint fuel smell or soot near the registers. During the air test we look at the burner area and the ducts. A strong fuel smell, or any carbon monoxide alarm, means getting out and calling for help, not booking an air quality visit.',
+      a: 'It can. An oil burner that’s out of adjustment may leave a faint fuel smell or soot near the registers, so during the air test we look at the burner area and the ducts for signs of it. A strong fuel smell, or any carbon monoxide alarm, is a different situation: get out and call for help rather than booking an air quality visit.',
     },
     {
       q: 'Is ventilation worth adding to a newer house in Taylor Mill?',
-      a: 'In a house from the 1980s or 1990s that feels stale with the windows closed, often yes. Those houses hold moisture and odors in. A ventilation improvement on the HVAC system trades stale air for fresh. If the stuffiness is in one room only, a portable unit or a working bath fan may be enough.',
+      a: 'In a house from the 1980s or 1990s that feels stale with the windows closed, often yes, because houses from those decades hold moisture and odors in. A ventilation improvement on the HVAC system trades that stale air for fresh. If the stuffiness is in one room only, a portable unit or a working bath fan may be enough.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Taylor Mill',
-        body: 'Kentucky’s side of the Ohio Valley is humid in summer, and the older basements here take on that moisture; a whole-house dehumidifier connected to the HVAC system keeps them from going musty. Winter heat dries the house out, and a humidifier on the furnace eases it. A media filter or whole-home purifier cleans the air in every room on the ducts, removing germs and allergens.',
+        body: 'Kentucky’s side of the Ohio Valley is humid in summer, and the older basements here take on that moisture; a whole-house dehumidifier connected to the HVAC system keeps them from going musty. Winter brings the opposite problem, as heat dries the house out, and a humidifier on the furnace eases it. Whatever the month, a media filter or whole-home purifier cleans the air in every room on the ducts, removing germs and allergens.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Indoor Air Quality',

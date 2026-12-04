@@ -35,12 +35,12 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Lower Price Hill',
-        body: 'Electric heat and gas are close to even in Lower Price Hill, with electricity at 47.5%, so some buildings will have heat pumps, although baseboard and electric furnaces count in that figure too. A heat pump runs all year, so owners should book it twice, the fall trip covering its reversing valve and defrost controls. Central air paired with a gas furnace needs spring only.',
+        body: 'Electric heat and gas are close to even in Lower Price Hill, with electricity at 47.5%, so some buildings will have heat pumps, although baseboard and electric furnaces count in that figure too. The heating type decides the schedule. A heat pump runs all year, so owners should book it twice, with the fall trip covering its reversing valve and defrost controls, while central air paired with a gas furnace needs spring only.',
       },
     ],
     whyTitle: 'Why Landlords in Lower Price Hill Book AC Maintenance With Us',
     whyParagraph:
-      'Whole buildings at a time is how owners use us in Lower Price Hill, worked through flat by flat. Our technicians are licensed, insured, background-checked and drug-tested, and owners sign off on a flat price before we begin.',
+      'In Lower Price Hill, owners tend to have us service whole buildings at a time, working through them flat by flat. Our technicians are licensed, insured, background-checked and drug-tested, and owners sign off on a flat price before we begin.',
     sharedFaqs: [
       {
         q: 'How do you price AC maintenance for a rental building?',

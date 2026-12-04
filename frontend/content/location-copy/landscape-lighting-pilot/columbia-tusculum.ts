@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Columbia-Tusculum',
-        body: 'Fixture count and cable length set the price, and every flight of steps adds cable. Most systems here hang off a 12-volt transformer mounted with headroom on a GFCI-protected outlet above the drifts. Direct-burial cable and sealed splices carry it through about 100 freezing nights a year, per NOAA records at CVG. Line-voltage fixtures or a new circuit can need a permit through Inspection Bureau, Inc. (IBI), and we file any that apply.',
+        body: 'Fixture count and cable length set the price, and every flight of steps adds cable. Most systems here hang off a 12-volt transformer mounted with headroom on a GFCI-protected outlet above the drifts, and direct-burial cable with sealed splices carries the power through about 100 freezing nights a year, per NOAA records at CVG. Line-voltage fixtures or a new circuit can need a permit through Inspection Bureau, Inc. (IBI), and we file any that apply.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Landscape Lighting',

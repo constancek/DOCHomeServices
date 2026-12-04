@@ -27,7 +27,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Bellevue',
-        body: 'In Bellevue, the reasons usually pile up together. Galvanized steel in a pre-war house narrows as it rusts, so flow fades at every tap and the water picks up a yellow or brown tint. Thin, corroded pipe also leaks in one spot after another. Swapping it for PEX or copper, each line matched to what it feeds, settles all three at once. Steady pressure, clearer water and far fewer emergency calls follow. For anyone buying or selling an old house here, new supply lines add value and take a common inspection finding off the report.',
+        body: 'In Bellevue, the reasons usually pile up together. Galvanized steel in a pre-war house narrows as it rusts, so flow fades at every tap and the water picks up a yellow or brown tint. Thin, corroded pipe also leaks in one spot after another. Swapping it for PEX or copper, each line matched to what it feeds, settles all three at once, bringing steady pressure, clearer water and far fewer emergency calls. For anyone buying or selling an old house here, new supply lines add value and take a common inspection finding off the report.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Bellevue',
@@ -35,7 +35,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Bellevue',
-        body: 'Families in Bellevue usually keep living at home while the work happens. We move a room at a time and kill the water only for the brief splice each new line needs. In the two- to four-flat buildings, those shutoffs get scheduled with the owner and tenants. Expect a few days to a week depending on home size, with sweeping as we go.',
+        body: 'Families in Bellevue usually keep living at home while the work happens, because we move a room at a time and kill the water only for the brief splice each new line needs. In the two- to four-flat buildings, those shutoffs get scheduled with the owner and tenants so nobody is caught without water mid-shower. Expect a few days to a week depending on home size, and we sweep as we go so the rooms stay usable.',
       },
     ],
     whyTitle: 'Why Homeowners and Buyers in Bellevue Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'What sets the price of repiping in Bellevue?',
-        a: 'House size, how many fixtures the water reaches and your preference between PEX and copper drive it. We don’t price by phone. Once we have walked the house, you receive a firm figure in writing, and financing is available.',
+        a: 'House size, how many fixtures the water reaches and your preference between PEX and copper drive it, and since none of that can be judged over the phone, we don’t price that way. Once we have walked the house, you receive a firm figure in writing, and financing is available.',
       },
     ],
   },

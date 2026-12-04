@@ -8,7 +8,7 @@ export const westwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I get a charger at my apartment in Westwood?',
-      a: 'Only through your landlord or manager. The owner has to approve a charger in writing, and in a managed building the manager books the work and decides about chargers in shared lots. Send the request in writing and keep a copy. We wire chargers and leave leases to owners, so the call is theirs.',
+      a: 'Only through your landlord or manager. The owner has to approve a charger in writing, and in a managed building the manager books the work and decides about chargers in shared lots. Send your request in writing and keep a copy, since that approval is what lets the job go ahead. We wire chargers and leave leases to owners, so the call is theirs.',
     },
     {
       q: 'Does a house in Westwood from the 1960s have room for a charger?',
@@ -27,11 +27,11 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Westwood',
-        body: 'An EV is simpler to own once it refills where you sleep. Level 2 beats a household outlet by a wide margin, so each session adds more range and the car is ready when you head out. Crowded public chargers become optional, and you can plug in when it suits you, often on lower off-peak rates, which many utilities offer. Over a year, home charging usually costs less than paying at public stations. Breaker, wire and ground sized correctly keep the line from overheating. For landlords and sellers, a charger is turning into a feature renters and buyers ask about.',
+        body: 'An EV is simpler to own once it refills where you sleep. Level 2 beats a household outlet by a wide margin, so each overnight session adds more range and the car is ready when you head out. That puts crowded public chargers on the optional list, and you can plug in when it suits you, often on the lower off-peak rates many utilities offer, which is why home charging usually costs less over a year than paying at public stations. Those savings only hold if the line is built right, with breaker, wire and ground sized correctly so the circuit doesn’t overheat under a long nightly draw. For landlords and sellers in Westwood, a charger is also turning into a feature renters and buyers ask about.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Westwood',
-        body: 'Level 1 is the slow cord meant for an ordinary 120-volt receptacle. For a few short trips a week and a parking spot beside a sound receptacle, it may be all you need, and we’ll say so instead of selling you hardware. Daily drivers, long commutes and two-EV homes usually need Level 2 on a 240-volt line nothing else uses. Find out first whether that receptacle shares its breaker. Never daisy-chain the cord through an extension cord, and never plug it into a receptacle that’s loose, warm or worn. Cars parked along the street usually can’t charge from the house.',
+        body: 'Level 1 is the slow cord meant for an ordinary 120-volt receptacle. For a few short trips a week and a parking spot beside a sound receptacle, it may be all you need, and we’ll say so instead of selling you hardware. If you go that route, find out first whether that receptacle shares its breaker, never daisy-chain the cord through an extension cord, and never plug it into a receptacle that’s loose, warm or worn. Daily drivers, long commutes and two-EV homes usually need Level 2 on a 240-volt line nothing else uses. With either level, cars parked along the street usually can’t charge from the house.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Westwood',

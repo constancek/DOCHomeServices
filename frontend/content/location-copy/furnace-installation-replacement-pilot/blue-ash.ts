@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'The 1980s built more of Blue Ash than any other decade, and Census figures put the median home at 1981. So the furnace usually stands in a basement or utility room with flue, gas pipe and ducts already in place, and its successor drops into the same footprint. Heat runs 54.1% gas and 42.9% electric, a number that lumps heat pumps in with baseboard and furnaces. In apartment buildings the owner decides. Our price is fixed before work, and we’ll speak up if a repair beats a new furnace.',
   emergencyParagraph:
-    'NOAA tallies roughly 100 freezing nights a year, and toddlers and aging parents need heat back fastest. If you smell gas, walk outside without flipping anything and phone the gas company. A carbon monoxide alarm means you leave at once. We won’t relight a furnace with a cracked heat exchanger. Most calls get a new one that day, weekends too.',
+    'NOAA tallies roughly 100 freezing nights a year, and toddlers and aging parents need heat back fastest. If you smell gas, walk outside without flipping anything and phone the gas company, and if a carbon monoxide alarm sounds, leave at once. We won’t relight a furnace with a cracked heat exchanger, and most calls get a new one installed that day, weekends too.',
   commonIntro:
     'Most of the furnaces we take out in Blue Ash were put in when the house was new, in the 1970s and 1980s, and they usually let you know in one of these ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Blue Ash, and When a Repair Will Do',
-        body: 'A house from the mid-1980s might be on its first furnace or its third, which is why the paperwork on the house tells us little. A reasonably new unit with a dead pressure switch or control board gets repaired, and we’ll tell you flatly that’s all it needs. We’d point you to a new furnace for a heat exchanger with a crack in it, since carbon monoxide is the risk and the furnace stays off, and also for a long service history, parts the maker has dropped, or a room over the garage that won’t warm up however often it’s fixed. Two quotes, your call.',
+        body: 'A house from the mid-1980s might be on its first furnace or its third, which is why the paperwork on the house tells us little. A reasonably new unit with a dead pressure switch or control board gets repaired, and we’ll tell you flatly that’s all it needs. We’d point you to a new furnace for a heat exchanger with a crack in it, since carbon monoxide is the risk and the furnace stays off, and also for a long service history, parts the maker has dropped, or a room over the garage that won’t warm up however often it’s fixed. Either way you get two quotes, and the call is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Blue Ash',
@@ -37,7 +37,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Blue Ash',
-        body: 'Paying over time works for a new furnace here. The lender answers on the spot, and there’s no charge for paying the balance off sooner. The flat-rate figure is approved before anyone disconnects the old furnace, so a breakdown in a cold week isn’t stuck behind the savings account. Apply while we’re writing up the estimate, and the install date stays put.',
+        body: 'Paying over time works for a new furnace in Blue Ash. The lender answers on the spot, and there’s no charge for paying the balance off sooner, so the loan only lasts as long as you want it to. You approve the flat-rate figure before anyone disconnects the old furnace, which means a breakdown in a cold week isn’t stuck waiting on the savings account. Apply while we’re writing up the estimate, and the install date stays put.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace replacement cost in Blue Ash?',
-        a: 'One flat amount, given after we see the house; nothing begins until you accept it. Gas or electric, the capacity your rooms call for, vent changes, ductwork and how cramped the utility room is all shape it. Financing is available.',
+        a: 'One flat amount, given after we see the house, and nothing begins until you accept it. Gas or electric, the capacity your rooms call for, vent changes, ductwork and how cramped the utility room is all shape that amount, and financing is available if you want to spread it out.',
       },
       {
         q: 'Should I fix or replace an older furnace in Blue Ash?',

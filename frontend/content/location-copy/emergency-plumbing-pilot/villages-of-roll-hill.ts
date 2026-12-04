@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'The Villages of Roll Hill is essentially one large apartment community on a hilltop above the Mill Creek valley, so its plumbing emergencies run through management. Opened in the 1960s as Fay Apartments and rebuilt between 2010 and 2012, it holds garden apartments and townhome rows where units share walls, stacks and supply lines. Close to nine in ten homes in its Census area are rented. Tenants report problems to the management office, managers book us, and we stop the water before the owner approves a flat price.',
   emergencyParagraph:
-    'With so many children living here, sewage in a tub or an overflowing toilet beside a bedroom needs stopping fast, and a leak travels through shared walls into the next home within hours. Winter brings about 100 freezing nights a year to the hilltop. When management calls, a plumber usually arrives that same day, weekends included.',
+    'With so many children living here, sewage in a tub or an overflowing toilet beside a bedroom needs stopping fast, and a leak travels through shared walls into the next home within hours. Winter raises the stakes, bringing about 100 freezing nights a year to the hilltop. When management calls, a plumber usually arrives that same day, weekends included.',
   commonIntro:
     'In the garden apartments and townhome rows of the Villages of Roll Hill, these four plumbing emergencies reach the management office most often.',
   localFaqs: [

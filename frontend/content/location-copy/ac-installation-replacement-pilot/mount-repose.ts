@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'Census figures put 85.1% of homes in Mount Repose at 1960 or newer, with a median year built of 1978. Houses from that stretch were usually built with ductwork, a condenser slab and a dedicated circuit, so a new AC is normally a swap, with the ducts leak-checked and the outdoor unit paired to whatever furnace or air handler is inside. Detached, owner-occupied houses are the rule here. The fixed price comes before work, and if one repair would fix it, you’ll hear that first.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or higher here, and a closed house without cooling turns stifling. That’s dangerous for older relatives, infants and anyone ill. Smell burning, and the AC stays off. If your unit is in our stock, most calls end with it replaced that same day, Saturday and Sunday included.',
+    'The National Weather Service counts about 21 days a year at 90F or higher here, and on those days a closed house without cooling turns stifling, which is dangerous for older relatives, infants and anyone ill. If you smell burning, keep the AC off until we’ve seen it. When your unit is in our stock, most calls end with it replaced that same day, Saturday and Sunday included.',
   commonIntro:
     'In Mount Repose, most houses went up between the 1960s and the 2000s, and a failing AC there tends to show these signs:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Mount Repose, and When a Repair Will Do',
-        body: 'Lots of homes here are on a second or third air conditioner by now, so the deed’s date doesn’t settle anything; the machine does. A younger system that needs a fresh start capacitor, a condenser fan motor, a pitted contactor swapped or a pinhole brazed shut is worth repairing, and we’ll quote that and recommend it. A shorted compressor, a coil that keeps losing charge, a new failure every summer, parts the maker stopped making or a bonus room that never cools tip it toward replacement. An April install also beats a July surprise. You choose between two prices.',
+        body: 'Lots of homes here are on a second or third air conditioner by now, so the deed’s date doesn’t settle anything; the machine does. A younger system that needs a fresh start capacitor, a condenser fan motor, a pitted contactor swapped or a pinhole brazed shut is worth repairing, and we’ll quote that and recommend it. A shorted compressor, a coil that keeps losing charge, a new failure every summer, parts the maker stopped making or a bonus room that never cools tip it toward replacement, and if that’s where you land, an April install beats a July surprise. Either way, you choose between two prices.',
       },
       {
         title: 'Choosing the Right New AC in Mount Repose',
@@ -46,11 +46,11 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC replacement cost in Mount Repose?',
-        a: 'It hinges on the size your house needs, central air or heat pump, whether the ducts or wiring need work, and access to both units. Swapping onto an existing slab costs less than a first install. One fixed quote comes before work, with financing available.',
+        a: 'The price hinges on the size your house needs, whether you choose central air or a heat pump, whether the ducts or wiring need work, and how easy both units are to reach. Swapping onto an existing slab costs less than a first install, since the groundwork is already there. You get one fixed quote before work, with financing available.',
       },
       {
         q: 'When is replacing an AC smarter than repairing it in Mount Repose?',
-        a: 'When the compressor or coil has failed, repairs come round every summer, or parts aren’t made anymore. A fairly new unit with one bad part is a repair. We price both while we’re at the house so you can decide then or later.',
+        a: 'Replacing is smarter when the compressor or coil has failed, when repairs come around every summer, or when parts aren’t made anymore. A fairly new unit with one bad part is a repair. We price both while we’re at the house so you can decide then or later.',
       },
       {
         q: 'Can you replace my AC the same day in Mount Repose?',

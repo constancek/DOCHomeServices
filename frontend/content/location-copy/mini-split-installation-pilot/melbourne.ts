@@ -31,11 +31,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Melbourne',
-        body: 'For a single bedroom, one wall head and one condenser do the job. Cooling the whole upstairs of a 1950s two-story usually means a multi-zone condenser with a head in each room. We figure every room’s summer heat gain on its own; a head sized too big cools in short bursts, never dries the air and leaves sheets feeling damp. Heads hang high on an outside wall with open air in front of them. The condenser wants level ground or a wall bracket, and the lines and condensate drain exit together through a covered opening. Older panels sometimes need room made for the new breaker. We handle the permit.',
+        body: 'For a single bedroom, one wall head and one condenser do the job. Cooling the whole upstairs of a 1950s two-story usually means a multi-zone condenser with a head in each room. We figure every room’s summer heat gain on its own, because a head sized too big cools in short bursts, never dries the air and leaves sheets feeling damp. Placement comes after sizing. Heads hang high on an outside wall with open air in front of them, the condenser wants level ground or a wall bracket, and the lines and condensate drain exit together through a covered opening. On the electrical side, older panels sometimes need room made for the new breaker, and we handle the permit.',
       },
       {
         title: 'Financing a Mini-Split in Melbourne',
-        body: 'Paying for a mini-split in Melbourne over time is an option. Approval brings an instant credit decision, and settling the balance early never costs a fee. The flat price is signed before our van is unloaded, so the borrowed amount can’t creep. Owners doing every room of an older house at once can finance the full set of heads and the condenser together instead of cooling one room per summer.',
+        body: 'Paying for a mini-split in Melbourne over time is an option, and approval brings an instant credit decision with no fee for settling the balance early. Because the flat price is signed before our van is unloaded, the borrowed amount can’t creep. Financing suits owners doing every room of an older house at once, who can cover the full set of heads and the condenser together instead of cooling one room per summer.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const melbourne: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of a mini-split in Melbourne?',
-        a: 'We give you one flat number after seeing the rooms, and you agree to it before work. Head count, one zone or several, the distance the refrigerant lines travel, a new breaker or panel upgrade, and how the condenser mounts decide it. Financing is offered.',
+        a: 'We give you one flat number after seeing the rooms, and you agree to it before work starts. What decides it is how many indoor heads you need, whether that means one zone or several, how far the refrigerant lines have to travel, whether a new breaker or panel upgrade is required, and how the condenser mounts. Financing is offered if you’d rather spread the cost.',
       },
       {
         q: 'Can a mini-split go in within one day in Melbourne?',
@@ -52,7 +52,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'Will a mini-split heat my house in Melbourne in winter?',
-        a: 'It will, because ductless systems are heat pumps and simply reverse in cold weather. Owners who heat with oil or another fuel often keep it for the deepest cold. Power here comes from Duke Energy Kentucky, and we check the panel and service before adding a breaker so the extra load fits.',
+        a: 'It will, because ductless systems are heat pumps and simply reverse in cold weather, though owners who heat with oil or another fuel often keep it for the deepest cold. Heating with a mini-split does add electrical load, and since power here comes from Duke Energy Kentucky, we check the panel and service before adding a breaker so the extra load fits.',
       },
     ],
   },

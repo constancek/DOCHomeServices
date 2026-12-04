@@ -27,7 +27,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in White Oak, and Where It Doesn’t',
-        body: 'In White Oak, ductless earns its keep wherever the original duct runs end, and a garage conversion is the classic case. A room a person wants on its own setting qualifies too. Skip it if the warm room simply has a closed register, a filter packed with dust or a duct that has dropped loose in the basement ceiling, because we hunt for those before we quote. Seasonal use, like a guest room opened twice a summer, is window-unit work. A central AC that is wearing out points to AC Installation & Replacement instead. Each path gets a price, and you pick.',
+        body: 'In White Oak, ductless earns its keep wherever the original duct runs end, and a garage conversion is the classic case, along with any room a person wants on its own setting. Skip it if the warm room simply has a closed register, a filter packed with dust or a duct that has dropped loose in the basement ceiling, because we hunt for those before we quote. A few cases call for something else. Seasonal use, like a guest room opened twice a summer, is window-unit work, and a central AC that is wearing out points to AC Installation & Replacement instead. Each path gets a price, and you pick.',
       },
       {
         title: 'Choosing the Right Mini-Split in White Oak',
@@ -35,12 +35,12 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in White Oak',
-        body: 'In White Oak, ductless work can be financed rather than paid up front. Approval gives a credit answer right away, and clearing the debt early is penalty-free. We set the flat price, you sign it, then we drill, and the financed sum mirrors that signed number. Landlords with a few apartment units can roll all of them into one approval together.',
+        body: 'In White Oak, ductless work can be financed rather than paid up front. Approval gives a credit answer right away, and clearing the debt early is penalty-free. The order of steps protects you: we set the flat price, you sign it, and only then do we drill, so the financed sum mirrors that signed number. Landlords with a few apartment units can roll all of them into one approval together.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We’ve done ductless work in garage rooms, basements and porch additions around White Oak. Licensed, insured, background-checked and drug-tested technicians do it, for a family company dating to 1993 that makes it right or you don’t pay.',
+      'We’ve done ductless work in garage rooms, basements and porch additions around White Oak. The technicians doing it are licensed, insured, background-checked and drug-tested, and they work for a family company dating to 1993 that makes it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is the price of a mini-split set in White Oak?',

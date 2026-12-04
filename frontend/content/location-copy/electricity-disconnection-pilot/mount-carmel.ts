@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Half a house dark in Mount Carmel and half still lit usually points to a lost leg on the service. If the utility has cut it, the lights return once a licensed electrician repairs the homeowner’s side and an inspector approves. Census figures place the median home’s construction around 1973, and two of three are detached. On houses that age, cuts tend to follow storm damage, a meter socket that wore out or newer work that didn’t pass inspection. Expect a written price after the diagnosis.',
+    'Half a house dark in Mount Carmel and half still lit usually points to a lost leg on the service. If the utility has cut it, the lights return once a licensed electrician repairs the homeowner’s side and an inspector approves the work. Census figures place the median home’s construction around 1973, with two of three detached, and on houses that age, cuts tend to follow storm damage, a meter socket that wore out or newer work that didn’t pass inspection. Whatever the cause, expect a written price after the diagnosis.',
   emergencyParagraph:
-    'Once the service is cut, the furnace or air conditioning quits and so does the sump pump, which hurts most in a downpour. Treat a meter box dangling from the siding as off limits. Anyone seeing a wire on the ground should call 911 and Duke Energy Ohio first. We reach most disconnection calls the same day, weekends too.',
+    'Once the service is cut, the furnace or air conditioning quits and so does the sump pump, which hurts most in a downpour. While you wait, treat a meter box dangling from the siding as off limits, and if anyone sees a wire on the ground, they should call 911 and Duke Energy Ohio first. We reach most disconnection calls the same day, weekends too.',
   commonIntro:
     'Across the 1970s houses, condos and apartment buildings of Mount Carmel, a cut service tends to come from one of these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Carmel',
-        body: 'Now and then a house here stands empty after a sale or between renters, and a service dead that long gets examined before it’s energised, since faults hide in an idle panel. A brief inspection clears some. Others need a new panel, and you hear which after we look. Labour and county paperwork come out about even, so you get one price for rebuilding what’s there and one for a modern, correctly sized service.',
+        body: 'Now and then a house here stands empty after a sale or between renters, and a service dead that long gets examined before it’s energized, since faults hide in an idle panel. Some pass after a brief inspection, while others need a new panel, and you hear which after we look. Because labor and county paperwork come out about even either way, you get one price for rebuilding what’s there and one for a modern, correctly sized service.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Disconnection Repair',

@@ -31,15 +31,15 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in the East End',
-        body: 'Patchy light is what usually prompts the call: a dim counter right where knives come out, a hall with one tired dome, a sofa that needs two lamps to read by. Spacing solves it. Cans spread wide create murky bands between pools of light, while cans bunched tight give a flat, glary room. On the visit we ask where you cook, sit and walk, study the joist direction, sketch positions, choose housings, then wire, mount and test every one. You hear our fixture count and reasoning before any quote. A flickering existing light is often just a tired bulb or a dimmer never designed for LED.',
+        body: 'Patchy light is what usually prompts the call: a dim counter right where knives come out, a hall with one tired dome, a sofa that needs two lamps to read by. Spacing solves it. Cans spread wide create murky bands between pools of light, while cans bunched tight give a flat, glary room. On the visit we ask where you cook, sit and walk, study the joist direction, sketch positions, choose housings, then wire, mount and test every one. You hear our fixture count and reasoning before any quote. If one of your existing lights flickers in the meantime, the cause is often just a tired bulb or a dimmer never designed for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in the East End',
-        body: 'Whatever is overhead sets the rules. Beneath attic insulation, only IC-rated housings belong, since anything else needs clearance it won’t get. A fire-rated ceiling, say under a bedroom above an attached garage, stays sealed until we work out how to keep that protection whole. Fresh cans often want their own circuit, and at minimum we total up what the present one already carries. Old cable already in that ceiling gets shielded while new runs are fished past it. A gutted room makes for quick work. City addresses go through Inspection Bureau, Inc. (IBI) for electrical review and inspection, and we handle that filing.',
+        body: 'Whatever is overhead sets the rules. Beneath attic insulation, only IC-rated housings belong, since anything else needs clearance it won’t get. A fire-rated ceiling, say under a bedroom above an attached garage, stays sealed until we work out how to keep that protection whole. Fresh cans often want their own circuit, and at minimum we total up what the present one already carries. Old cable already in that ceiling gets shielded while new runs are fished past it, a job that goes quickly when the room is gutted. City addresses go through Inspection Bureau, Inc. (IBI) for electrical review and inspection, and we handle that filing.',
       },
       {
         title: 'LED Recessed Lighting by Room in the East End',
-        body: 'Kitchens near the river gain most, with LED cans aimed at counters so your head stops shading the cutting board. Bathrooms take a damp-listed trim above the tub. A finished lower level ends up evenly bright, with nothing dangling to bump. Hallways quit being the gloomy stretch. Modern LEDs draw less power than incandescent bulbs and keep going for years, so ladder trips grow scarce.',
+        body: 'Kitchens near the river gain most, with LED cans aimed at counters so your head stops shading the cutting board. Other rooms benefit in their own way: bathrooms take a damp-listed trim above the tub, a finished lower level ends up evenly bright with nothing dangling to bump, and hallways quit being the gloomy stretch. Modern LEDs draw less power than incandescent bulbs and keep going for years, so ladder trips grow scarce.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Recessed Lighting',
@@ -52,7 +52,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Do recessed cans belong over a tub or shower?',
-        a: 'Yes, provided each one is listed for damp or wet locations and goes in correctly. Above a shower we pick a gasketed trim, keep splices sealed and feed those cans from a circuit appropriate for a bathroom. A muggy lower level gets similar treatment.',
+        a: 'Yes, provided each one is listed for damp or wet locations and goes in correctly. Above a shower we pick a gasketed trim, keep the splices sealed and feed those cans from a circuit appropriate for a bathroom, since steam from the shower reaches the fixture. A muggy lower level gets similar treatment, because damp air there works on a light in much the same way.',
       },
       {
         q: 'Do buyers along the river care about recessed lighting?',

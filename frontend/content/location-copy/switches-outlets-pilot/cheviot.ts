@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'A lot of outlet work here begins with a house wired for a radio and a lamp. Going by Census figures, the median home in Cheviot was built in 1946, and close to half predate 1940, when a bedroom often got one receptacle. That is why cords run under rugs and some two-slot outlets have no ground. First we check the device, the wire behind it and the panel. If all it wanted was a reset, you hear that from us, and the price is fixed before anything is touched.',
   emergencyParagraph:
-    'Phone us without delay when plastic around a plug has gone soft, a faceplate is warm enough to notice, a receptacle has browned or is smoking, a toggle stung somebody, or a breaker flips straight back. Kill that circuit only from dry footing. Smoke or flame means everybody out and 911. Same-day visits are normal, weekends too.',
+    'Phone us without delay when plastic around a plug has gone soft, a faceplate is warm enough to notice, a receptacle has browned or is smoking, a toggle stung somebody, or a breaker flips straight back. While you wait, kill that circuit only from dry footing. Smoke or flame means everybody out and 911. Same-day visits are normal, weekends too.',
   commonIntro:
     'Between the older single houses, the two-families along Harrison Avenue and the larger apartment buildings in Cheviot, four problems lead the list:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Cheviot',
-        body: 'Think of a GFCI as a referee counting current. Whatever goes out along the hot wire ought to come home on the neutral, and when part of it doesn’t, it is leaking through something else, possibly someone’s hand. The device trips and stops the flow quickly. Water is the usual culprit, but the GFCI senses that missing current, not moisture. Kitchens, bathrooms, garages, basements and outdoor spots all need that protection under code. In Cheviot, the gaps tend to be an old kitchen counter, a basement laundry or a detached garage. USB receptacles just save hunting for a charger by the bed or desk.',
+        body: 'Think of a GFCI as a referee counting current. Whatever goes out along the hot wire ought to come home on the neutral, and when part of it doesn’t, it is leaking through something else, possibly someone’s hand. The device trips and stops the flow quickly. Water is the usual culprit, but the GFCI senses that missing current, not moisture. Kitchens, bathrooms, garages, basements and outdoor spots all need that protection under code. In Cheviot, the gaps tend to be an old kitchen counter, a basement laundry or a detached garage. While receptacles are being replaced anyway, a USB version by the bed or desk just saves hunting for a charger.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Cheviot',
@@ -37,7 +37,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Cheviot',
-        body: 'New outlets in Cheviot get fed from somewhere, so the panel and the circuit are tested before we add one. A full panel or old, brittle wire changes the job, and you hear that straight away, with a separate price for Electrical Panel Replacement or Home Rewiring next to the outlet quote. You pick. The work meets code, and any permit the job needs is ours to file, inspection included.',
+        body: 'New outlets in Cheviot get fed from somewhere, so the panel and the circuit are tested before we add one. A full panel or old, brittle wire changes the job, and you hear that straight away, with a separate price for Electrical Panel Replacement or Home Rewiring next to the outlet quote, and the choice is yours. The work meets code, and any permit the job needs is ours to file, inspection included.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Switches and Outlets',

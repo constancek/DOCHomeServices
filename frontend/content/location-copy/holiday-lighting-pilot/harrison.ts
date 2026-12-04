@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Harrison',
-        body: 'A tall peak on a cold morning is where ladder work turns dangerous, so our crew takes it and your family stays on the lawn. We start by walking the house with you, sketch the design, and install after you have approved both plan and price. Most homes are finished in a single day. Each clip is set to stand up to sleet and wind. An iced roof means the end of safe work up top, and the first freeze typically lands around October 25. Openings in November go quickly, so book early.',
+        body: 'A tall peak on a cold morning is where ladder work turns dangerous, so our crew takes it and your family stays on the lawn. We start by walking the house with you, sketch the design, and install after you have approved both plan and price, and most homes are finished in a single day. Each clip is set to stand up to sleet and wind. Timing counts because an iced roof means the end of safe work up top, and the first freeze typically lands around October 25. Openings in November go quickly, so book early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Harrison',
-        body: 'A big display on a newer house in Harrison often draws from more than one outdoor receptacle, and we plan the load over those circuits so none of them trips. Every outdoor run is GFCI protected, with weather-rated plugs and splices. If you notice a strand with a cracked socket, unplug it and tell us. We take care of repairs during the season and set the takedown date at booking.',
+        body: 'A big display on a newer house in Harrison often draws from more than one outdoor receptacle, and we plan the load over those circuits so none of them trips. Every outdoor run is GFCI protected, with weather-rated plugs and splices. Strands still take a beating over a season, so if you notice one with a cracked socket, unplug it and tell us, because we take care of repairs during the season. The takedown date gets set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Holiday Lighting',

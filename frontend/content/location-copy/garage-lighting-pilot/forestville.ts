@@ -8,7 +8,7 @@ export const forestville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who is responsible for garage lights in a rented house in Forestville?',
-      a: 'The landlord, in most cases. ORC 5321.04 (A)(4) says Ohio landlords keep the electrical fixtures they supply in good and safe working order. Leases are not our trade, wiring is. Tenants may change bulbs, but fresh fixtures or circuits need the landlord’s approval, and the landlord or manager books them.',
+      a: 'The landlord, in most cases. ORC 5321.04 (A)(4) says Ohio landlords keep the electrical fixtures they supply in good and safe working order. Tenants may change bulbs, but fresh fixtures or circuits need the landlord’s approval, and the landlord or manager books them. Our trade is the wiring, so lease questions stay between you and the owner.',
     },
     {
       q: 'Can sensor lights be added over the driveway in Forestville?',
@@ -31,7 +31,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Forestville',
-        body: 'Garages from the 1980s and 1990s around Forestville run large, and a fixture or a pair by the opener can’t carry the back wall and both bays. Setting fixtures in an even grid over the ceiling lights the cars, the storage racks and any hobby table, instead of leaving one bright patch near the door. We arrange them around how each part of the garage gets used. With the floor lit edge to edge, kids’ bikes, cords and the step into the house stop catching feet. Count on a few hours, a little more when a ceiling has been finished.',
+        body: 'Garages from the 1980s and 1990s around Forestville run large, and a fixture or a pair by the opener can’t carry the back wall and both bays. Setting fixtures in an even grid over the ceiling lights the cars, the storage racks and any hobby table, instead of leaving one bright patch near the door. We arrange that grid around how each part of the garage gets used, and with the floor lit edge to edge, kids’ bikes, cords and the step into the house stop catching feet. The work takes a few hours, a little more when a ceiling has been finished and cable has to travel above it.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Forestville',

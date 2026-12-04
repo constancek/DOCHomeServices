@@ -27,15 +27,15 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Beckett Ridge',
-        body: 'An upgrade works best as one plan for the whole house. The kitchen gets light at the worktops and island, often from recessed lights. The family room gets layered light, a soft wash from above with accents for a fireplace or built-ins, so it isn’t one flat brightness. Bedrooms and baths get fixtures with more style than the builder chose, and the basement and garage get light carried evenly to the walls. In condos and townhouses the same thinking fits a smaller footprint. If a light goes out, try a new bulb, the switch and the breaker first.',
+        body: 'An upgrade works best as one plan for the whole house. The kitchen gets light at the worktops and island, often from recessed lights. The family room gets layered light, a soft wash from above with accents for a fireplace or built-ins, so it isn’t one flat brightness. Bedrooms and baths get fixtures with more style than the builder chose, and the basement and garage get light carried evenly to the walls. In condos and townhouses the same thinking fits a smaller footprint. When a single light goes out rather than the whole plan falling short, try a new bulb, the switch and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Beckett Ridge',
-        body: 'Grounded ceiling boxes are normal in houses from the eighties and nineties, though we still look, since building here began in the seventies. Neutrals catch more owners out. Plenty of switch boxes in builder houses of that era have none, and many smart switches won’t wake up without one. Each is fixable, and it’s smarter to know before ordering. We talk through how each room gets used, plan the runs, install and test. A room wanting its own circuit gets the reason and cost first. Connections meet current code, and we handle the permit.',
+        body: 'Grounded ceiling boxes are normal in houses from the eighties and nineties, though we still look, since building here began in the seventies. Missing neutrals catch more owners out: plenty of switch boxes in builder houses of that era have none, and many smart switches won’t wake up without one. Each is fixable, but it’s smarter to know before ordering switches. The visit starts with how each room gets used, then we plan the runs, install and test. A room wanting its own circuit gets the reason and cost first, connections meet current code, and we handle the permit.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Beckett Ridge',
-        body: 'Builder fixtures from the eighties and nineties were made for older, inefficient bulbs. LED fixtures use less electricity and last much longer, which suits rooms that stay lit for hours, like the kitchen and family room. In a tall foyer or stairway, longer-lasting lights also mean fewer trips up a ladder, less upkeep and fixtures that look right for years in a house you plan to keep.',
+        body: 'Builder fixtures from the eighties and nineties were made for older, inefficient bulbs, and swapping them for LED fixtures changes what those rooms cost to light. LEDs use less electricity and last much longer, which suits rooms that stay lit for hours, like the kitchen and family room. In a tall foyer or stairway, the longer life also means fewer trips up a ladder and less upkeep, and the fixtures look right for years in a house you plan to keep.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Indoor Lighting',

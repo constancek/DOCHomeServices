@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Lakeside Park is mostly midcentury, but about one home in six dates from 1939 or earlier, Census figures show. Those older houses, including the big post-World War I ones on Dixie Highway, may still have a fuse box or a small original panel. The 1950s and 1960s houses usually have breakers but too few slots for central air and a newer kitchen. We test the breakers and inspect the feeder and meter base before quoting. A single bad breaker gets fixed alone, at a price set beforehand.',
+    'Lakeside Park is mostly midcentury, but about one home in six dates from 1939 or earlier, Census figures show. Those older houses, including the big post-World War I ones on Dixie Highway, may still have a fuse box or a small original panel. The 1950s and 1960s houses usually have breakers but too few slots for central air and a newer kitchen. We test the breakers and inspect the feeder and meter base before quoting, because the fix depends on which of them is at fault. If it turns out a single breaker is bad, it gets fixed alone, at a price set beforehand.',
   emergencyParagraph:
-    'Get same-day help when the panel gives off a burning odor, runs hot, buzzes, looks scorched or sparks, or when a breaker won’t stay on after a reset. Leave alone any panel that took on water. If that breaker can be shut off without touching anything wet or warm, shut it off. Smoke or flame means leave and call 911.',
+    'Get same-day help when the panel gives off a burning odor, runs hot, buzzes, looks scorched or sparks, or when a breaker won’t stay on after a reset. Any panel that took on water should be left alone. Otherwise, if that failing breaker can be shut off without touching anything wet or warm, shut it off while you wait. Smoke or flame means leave and call 911.',
   commonIntro:
     'Most of what we find here falls into a few patterns, mainly these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Lakeside Park',
-        body: 'For a midcentury house, a new panel mostly buys room to grow. Cooling, an electric range, a heat pump, a hot tub or a charger can each sit on its own breaker without knocking out the rest. Older houses near Dixie Highway finally retire their fuses. The new door lists every circuit, so the next trip takes seconds to trace. Buyers here, and the inspectors they bring, check the panel early, and a current one with a clear directory gives them one less thing to bargain over. Fewer repair calls tend to follow.',
+        body: 'For a midcentury house, a new panel mostly buys room to grow, since cooling, an electric range, a heat pump, a hot tub or a charger can each sit on its own breaker without knocking out the rest. Older houses near Dixie Highway finally retire their fuses. The new door lists every circuit, so the next trip takes seconds to trace, and fewer repair calls tend to follow. The panel also comes up at sale time: buyers here, and the inspectors they bring, check it early, and a current one with a clear directory gives them one less thing to bargain over.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Lakeside Park',
-        body: 'We don’t replace a panel because a house is old. We replace it because of what testing shows. A breaker that has died, a terminal that worked loose and overheated, or one circuit with a fault can be repaired without touching the rest. Fuse boxes, full panels with circuits still to add, burned or heat-marked panels, and models without available parts are replacements. You see both prices and choose. Start with the easy checks. If a breaker tripped, reset it and watch whether it stays on. If outlets in a bath, the kitchen, the garage or outside went dead, press the reset on their GFCI, since one can control several.',
+        body: 'We don’t replace a panel because a house is old; we replace it because of what testing shows. A breaker that has died, a terminal that worked loose and overheated, or one circuit with a fault can be repaired without touching the rest. Fuse boxes, full panels with circuits still to add, burned or heat-marked panels, and models without available parts are replacements, and you see both prices and choose. Before calling, start with the easy checks. If a breaker tripped, reset it and watch whether it stays on, and if outlets in a bath, the kitchen, the garage or outside went dead, press the reset on their GFCI, since one can control several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Lakeside Park',
@@ -42,7 +42,7 @@ export const lakesidePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We work on everything from fuse boxes in prewar basements to full panels in midcentury ranches across Kenton County. Our licensed, insured, background-checked electricians quote a flat price before any work begins.',
+      'We work on everything from fuse boxes in prewar basements to full panels in midcentury ranches across Kenton County, so the electrician who comes out has seen your kind of setup before. Our licensed, insured, background-checked electricians quote a flat price before any work begins.',
     sharedFaqs: [
       {
         q: 'How much is a new electrical panel in Lakeside Park?',
@@ -54,7 +54,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Why not replace the panel myself to save money?',
-        a: 'The wires from the meter can’t be shut off from inside the house, so the utility has to disconnect them first. It’s high-voltage work with a permit and inspection attached. A licensed electrician should do it, and the money saved isn’t worth the risk.',
+        a: 'The wires from the meter can’t be shut off from inside the house, so the utility has to disconnect them before anyone touches the panel, and the job is high-voltage work with a permit and inspection attached. A licensed electrician should do it, because the money saved isn’t worth the risk.',
       },
     ],
   },

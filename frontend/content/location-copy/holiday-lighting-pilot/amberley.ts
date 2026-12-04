@@ -31,11 +31,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Amberley',
-        body: 'A low roof still turns slick and cold by December, so climbing stays with our crew. It runs in three steps. We visit to study the house and yard, sketch a design with a price, and install once you approve. Every clip is anchored to survive winter wind and heavy snow without scuffing the gutters. A single day covers most homes. The National Weather Service puts the usual first freeze near October 25, so reserve in early fall, because November books up and an iced roof ends the season’s climbing.',
+        body: 'A low roof still turns slick and cold by December, so climbing stays with our crew, and the job runs in three steps. We visit to study the house and yard, sketch a design with a price, and install once you approve it. On install day every clip is anchored to survive winter wind and heavy snow without scuffing the gutters, and a single day covers most homes. Timing matters more than people expect. The National Weather Service puts the usual first freeze near October 25, so reserve in early fall, because November books up and an iced roof ends the season’s climbing.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Amberley',
-        body: 'Eaves, plantings and trees together can ask more of one exterior circuit than it should give, so we share the draw across circuits and guard every exterior run with GFCI. Joints are sealed against wet snow and thaw. If a section goes dark before Christmas, we return to repair it at no fuss to you. Booking the hanging also books the January removal.',
+        body: 'Eaves, plantings and trees together can ask more of one exterior circuit than it should give, so we share the draw across circuits and guard every exterior run with GFCI. Every joint is sealed against wet snow and thaw, and if a section still goes dark before Christmas, we return to repair it at no fuss to you. The same booking that covers the hanging also covers the January removal, so the display comes down without another call.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'Is professional holiday lighting worth it for a family in Amberley?',
-        a: 'For most families, yes, for two reasons. Nobody at home climbs a ladder in December, and the display vanishes in January with nobody arranging it. Circuits and GFCI protection get planned alongside the layout, so everything keeps glowing.',
+        a: 'For most families, yes, for two reasons. Nobody at home has to climb a ladder in December, and in January the display comes down without anyone arranging it. We also plan the circuits and GFCI protection alongside the layout, so the lights keep glowing through the season instead of tripping a breaker.',
       },
     ],
   },

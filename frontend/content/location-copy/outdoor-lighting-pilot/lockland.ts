@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Lockland',
-        body: 'Nearly everything we install here falls into two camps. House-mounted lights such as the porch lantern, a back-door sconce or a motion head above the parking pad are line-voltage, fed straight from your panel. Yard pieces such as stake-mounted path lights or step lights along the walk take low voltage from a 12-volt transformer through shallow cable. Any of them must be wet-location rated, since an indoor-only fixture bolted under a porch roof corrodes and quits inside a season or two. LED is our default. When an old one goes dark, try a fresh bulb, the switch, the breaker and the GFCI reset.',
+        body: 'Nearly everything we install here falls into two camps. House-mounted lights such as the porch lantern, a back-door sconce or a motion head above the parking pad are line-voltage, fed straight from your panel. Yard pieces such as stake-mounted path lights or step lights along the walk take low voltage from a 12-volt transformer through shallow cable. Any of them must be wet-location rated, since an indoor-only fixture bolted under a porch roof corrodes and quits inside a season or two, and LED is our default in both camps. When an existing light goes dark, try a fresh bulb, the switch, the breaker and the GFCI reset before writing the fixture off.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Lockland',
@@ -35,7 +35,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Lockland',
-        body: 'Around this village, NOAA normals count roughly 100 freezing nights each year, and each one pries at a poorly sealed splice. So cable goes in outdoor-rated, every joint gets sealed, GFCI guards the run, and a dedicated circuit appears only where the load justifies it. Trenching, a new wall switch indoors and the transformer size all sit on the quote before we dig. Wired fixtures and new circuits usually need a permit, which we pull where required.',
+        body: 'Around this village, NOAA normals count roughly 100 freezing nights each year, and each one pries at a poorly sealed splice. To stand up to that in Lockland, cable goes in outdoor-rated, every joint gets sealed, GFCI guards the run, and a dedicated circuit appears only where the load justifies it. Trenching, a new wall switch indoors and the transformer size all sit on the quote before we dig, and since wired fixtures and new circuits usually need a permit, we pull it where required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Outdoor Lighting',

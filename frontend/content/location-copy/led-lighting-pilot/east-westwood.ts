@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in East Westwood. Who sets up new LED lights?',
-      a: 'The landlord or building manager. Swapping a bulb is up to you, but a fixture, dimmer or cabinet strip has to be approved by them, and they make the booking. Ohio Revised Code 5321.04, division (A)(4), obliges landlords to keep supplied electrical fixtures safe and in working order. Your lease is between you and them; we handle wiring.',
+      a: 'The landlord or building manager. Swapping a bulb is up to you, but a fixture, dimmer or cabinet strip has to be approved by them, and they make the booking. Ohio Revised Code 5321.04, division (A)(4), obliges landlords to keep supplied electrical fixtures safe and in working order, which is why the decision sits with them. Your lease is between you and them, and our part is the wiring.',
     },
     {
       q: 'Does LED pay off in the stairwells of a rental building in East Westwood?',
@@ -31,11 +31,11 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in East Westwood',
-        body: 'Hallway globes and porcelain sockets from the 1950s usually get replaced outright instead of patched, and the toggles feeding them may go too. Dimmers designed for filament bulbs make LED lamps hum or blink, and fitting an LED-rated one is a routine swap. Cabinet strips and ceiling cans each want a fresh cable, and a big common-area upgrade can justify its own circuit. Inspection Bureau, Inc. (IBI) reviews electrical permits inside Cincinnati, and we take one out whenever the work calls for it. Nothing gets disconnected until the owner has signed off on the wiring figure.',
+        body: 'Hallway globes and porcelain sockets from the 1950s usually get replaced outright instead of patched, and the toggles feeding them may go too. Old dimmers designed for filament bulbs make LED lamps hum or blink, so fitting an LED-rated one is a routine part of the swap. Cabinet strips and ceiling cans each want a fresh cable, and a big common-area upgrade can justify a circuit of its own. New wiring like that is where the permit comes in: Inspection Bureau, Inc. (IBI) reviews electrical permits inside Cincinnati, and we take one out whenever the work calls for it. Nothing gets disconnected until the owner has signed off on the wiring figure.',
       },
       {
         title: 'LED Color Temperature by Room in East Westwood',
-        body: 'Inside the apartments and houses alike, a warm 2700K makes a living room or bedroom feel lived-in. Kitchens and bathrooms do better with a sharper 3000K, plus a high-CRI lamp at the counter so supper doesn’t look grey. Corridors and cellars can run cooler and brighter for sure footing on the steps. Dimmers belong mainly in living rooms that wind down at night.',
+        body: 'Inside the apartments and houses alike, a warm 2700K makes a living room or bedroom feel lived-in. Kitchens and bathrooms do better with a sharper 3000K, plus a high-CRI lamp at the counter so supper doesn’t look gray. Corridors and cellars can run cooler and brighter for sure footing on the steps. Dimmers belong mainly in living rooms, where the light gets turned down as the evening winds down.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Westwood Choose Us for LED Lighting',
@@ -48,11 +48,11 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'Why do LED lamps hum on an older dimmer switch?',
-        a: 'Older dimmers were built to handle the heavy draw of filament bulbs. The trickle an LED lamp needs confuses their circuitry, so the light hums or flutters. An LED-rated dimmer is a small job, and it doesn’t mean something worse is lurking in the walls.',
+        a: 'Older dimmers were built to handle the heavy draw of filament bulbs, and the trickle an LED lamp needs confuses their circuitry, so the light hums or flutters. Swapping in an LED-rated dimmer is a small job that usually ends the noise, and the hum on its own doesn’t mean something worse is lurking in the walls.',
       },
       {
         q: 'What LED color temperature suits apartments in East Westwood?',
-        a: 'Warm 2700K for living rooms and bedrooms, 3000K for kitchens and bathrooms, and cooler light only in utility spaces like a basement laundry or workshop. At a kitchen counter, a high-CRI lamp keeps food and surfaces true to life.',
+        a: 'Warm 2700K suits living rooms and bedrooms and 3000K suits kitchens and bathrooms, while cooler light belongs only in utility spaces like a basement laundry or workshop. At a kitchen counter, how true the light shows color matters as much as its warmth, so a high-CRI lamp keeps food and surfaces true to life.',
       },
     ],
   },

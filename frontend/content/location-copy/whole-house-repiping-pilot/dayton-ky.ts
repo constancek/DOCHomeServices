@@ -27,15 +27,15 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Dayton',
-        body: 'Inside the prewar houses of Dayton, results from new supply lines show up fast. Steel corroded within produces amber water and anemic flow, and fresh lines cure both. Kitchen sinks and top-floor baths finally get matching pressure. Owners quit paying for drip after drip across different rooms. Landlords see fewer complaints from tenants and a stronger hand whenever the building sells. We swap tired steel for PEX or copper, sized so each fixture draws dependable water. Tenants and owners alike notice the difference right away, starting with the morning shower.',
+        body: 'Inside the prewar houses of Dayton, results from new supply lines show up fast. Steel corroded within produces amber water and anemic flow, and fresh lines cure both, so kitchen sinks and top-floor baths finally get matching pressure. Owners quit paying for drip after drip across different rooms, and landlords see fewer complaints from tenants and a stronger hand whenever the building sells. To get there, we swap tired steel for PEX or copper, sized so each fixture draws dependable water. Tenants and owners alike notice the difference right away, starting with the morning shower.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Dayton',
-        body: 'Before suggesting full replacement, our plumbers follow every supply run start to finish. When drips keep surfacing elsewhere, galvanized shows deep scale, or outdated pipe still serves most fixtures, replacing it all wins over time. Among the newer houses in town, trouble often traces to one bad branch, so fixing only that branch fits better, and we say so. Kitchen overhauls and additions open walls anyway, making them sensible moments for fresh lines. An itemized quote reaches you ahead of any work, listing exactly which lines get replaced.',
+        body: 'Before suggesting full replacement, our plumbers follow every supply run from start to finish, because the answer depends on the whole system and not one leak. When drips keep surfacing in new places, galvanized shows deep scale, or outdated pipe still serves most fixtures, replacing it all wins over time. Among the newer houses in Dayton, trouble often traces back to one bad branch, and fixing only that branch fits better, which we say plainly. Timing counts as well, since kitchen overhauls and additions open walls anyway and make sensible moments for fresh lines. Whatever the scope, an itemized quote reaches you ahead of any work, listing exactly which lines get replaced.',
       },
       {
         title: 'Living at Home During a Repipe in Dayton',
-        body: 'Moving out is unnecessary. Our plumbers work through the house one space after another, keep water available nearly always and close the main only for short splices. Compact older houses finish ahead of larger ones or occupied multi-unit buildings. Plan around a few days to a week depending on home size. You get regular updates, on-time arrivals and swept floors.',
+        body: 'Moving out is unnecessary. Our plumbers work through the house one space after another, keeping water available nearly always and closing the main only for short splices. How long it takes depends on the house: compact older houses finish ahead of larger ones or occupied multi-unit buildings, so plan around a few days to a week depending on home size. Throughout the job you get regular updates, on-time arrivals and swept floors.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'What goes into pricing new supply lines in Dayton?',
-        a: 'House size, how many fixtures it feeds and your choice of PEX or copper. We skip phone quotes entirely. An itemized figure arrives in writing after our inspection, and you approve it before work begins. Financing is an option.',
+        a: 'The price comes down to house size, how many fixtures the new lines feed, and whether you choose PEX or copper. Those vary from house to house in Dayton, so we skip phone quotes entirely. After our inspection an itemized figure arrives in writing, and you approve it before work begins. Financing is an option too.',
       },
     ],
   },

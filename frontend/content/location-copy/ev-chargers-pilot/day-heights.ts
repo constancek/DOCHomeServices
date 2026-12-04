@@ -27,7 +27,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Day Heights',
-        body: 'Owners in Day Heights who switch to Level 2 spend less time thinking about range. The car plugs in at dinner, charges much faster than the 120-volt cord, and is ready before the school run. There’s no detour to a public charger and no line. Home power usually costs less than a public station, and a lot of utilities discount late-night use, so ask yours. A licensed install matches breaker, conductor and grounding to the unit, keeping a 1970s panel from straining. With nearly every house here detached, buyers will notice a charger already mounted.',
+        body: 'Owners in Day Heights who switch to Level 2 spend less time thinking about range. The car plugs in at dinner, charges much faster than the 120-volt cord, and is ready before the school run, with no detour to a public charger and no line. Home power usually costs less than a public station as well, and a lot of utilities discount late-night use, so ask yours. A licensed install matches breaker, conductor and grounding to the unit, which keeps a 1970s panel from straining under the new load. And with nearly every house here detached, buyers will notice a charger already mounted.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Day Heights',
@@ -48,11 +48,11 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'How long will installers be at my house in Day Heights?',
-        a: 'Usually several hours. Upgrading the panel first lengthens the visit. Before the work begins you’ll know the schedule and the window when power is off, so the freezer and the home office can be planned around.',
+        a: 'Usually several hours, though upgrading the panel first lengthens the visit. Before the work begins you’ll know the schedule and the window when power is off, so the freezer and the home office can be planned around it.',
       },
       {
         q: 'Can I wire my own Level 2 charger in Day Heights?',
-        a: 'We’d steer you away from it. The breaker and wire have to suit the charger, a load calculation has to account for the furnace and water heater already on the panel, and the county requires a permit with inspections. Errors show up later as heat. Leave it to a licensed electrician.',
+        a: 'We’d steer you away from it. The breaker and wire have to suit the charger, a load calculation has to account for the furnace and water heater already on the panel, and the county requires a permit with inspections. A mistake in any of that may not show right away, and when it does, it shows up as heat, so leave it to a licensed electrician.',
       },
     ],
   },

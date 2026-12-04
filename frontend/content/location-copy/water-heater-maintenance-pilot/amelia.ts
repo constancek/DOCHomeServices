@@ -31,24 +31,24 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking: a heater still going strong that nobody has drained, a recently purchased home missing records, ticking that just began, or a landlord with heaters in several units. Not worth booking: a shell already seeping, which calls for a new heater, since rinsing can’t patch steel. Likewise rust-stained hot water or a unit close to the end of its service, where we’ll suggest saving the fee toward replacement. A handy owner can open the drain and let some water run between our visits. Most households do well with service yearly.',
+        body: 'Service is worth booking for a heater still going strong that nobody has drained, a recently purchased home missing records, ticking that just began, or a landlord with heaters in several units. It is not worth booking for a shell already seeping, which calls for a new heater, since rinsing can’t patch steel. The same goes for rust-stained hot water or a unit close to the end of its service, where we’ll suggest saving the fee toward replacement. Between our visits, a handy owner can open the drain and let some water run, and most households do well with service yearly.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Amelia',
-        body: 'Storage tanks are drained and get the anode check. Tankless models get descaled, with cleaning solution pumped through the heat exchanger, and their inlet filter rinsed. Electric heat is the most common in Amelia, so plenty of heaters here are electric and get element and thermostat tests; gas models get burner and vent checks. Tankless can be one option once an older tank retires.',
+        body: 'Electric heat is the most common in Amelia, so plenty of heaters here are electric and get element and thermostat tests, while gas models get burner and vent checks. Storage tanks of either kind are drained and get the anode check. Tankless models get descaled, with cleaning solution pumped through the heat exchanger, and their inlet filter rinsed. For an older tank, tankless can be one option once it retires, and that is the point where we raise it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Garage heaters in newer subdivisions and closet units in apartment buildings fill most of our Amelia work. Licensed, insured, background checked and drug tested people, quoting a flat rate you okay first.',
+      'Garage heaters in newer subdivisions and closet units in apartment buildings fill most of our work in Amelia. The people who service them are licensed, insured, background checked and drug tested, and they quote a flat rate you okay first.',
     sharedFaqs: [
       {
         q: 'What does a water heater service visit cost in Amelia?',
-        a: 'We quote a single flat rate before starting. Tank versus tankless, electric versus gas, and the access involved shape it. A manufactured home compartment or a crowded apartment closet takes longer than an open garage. Weekend appointments never add overtime.',
+        a: 'We quote a single flat rate before starting, and what shapes it is tank versus tankless, electric versus gas, and the access involved. A manufactured home compartment or a crowded apartment closet takes longer than an open garage, and the rate reflects that. Weekend appointments never add overtime.',
       },
       {
         q: 'How often should a water heater in Amelia be maintained?',
-        a: 'Plan on a yearly visit. If ticking or rumbling arrives sooner, have us out then, as that’s grit building on the tank floor. Landlords often find it easiest to service every unit in the same week each year.',
+        a: 'Plan on a yearly visit. If ticking or rumbling arrives sooner, have us out then, because that sound is grit building on the tank floor. Landlords in Amelia with several units often find it easiest to service every one in the same week each year.',
       },
       {
         q: 'Is flushing a water heater a do-it-yourself job?',

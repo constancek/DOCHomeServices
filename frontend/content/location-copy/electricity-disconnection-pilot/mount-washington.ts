@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'A locked meter in Mount Washington stays locked until a licensed electrician repairs the homeowner’s equipment and, nearly always, an inspector approves. Only about one house in nine here predates 1940, per Census figures, and roughly four in ten homes are rented. On a service from the 1950s or 1960s, the culprit is usually a tired panel, an overheated socket or a mast levered over by a limb. The inspection is often the longest stretch, so we book it early and quote in writing first.',
+    'A locked meter in Mount Washington stays locked until a licensed electrician repairs the homeowner’s equipment and, nearly always, an inspector approves. Most houses here went up after 1940, with only about one in nine older than that, per Census figures, and roughly four in ten homes are rented. On a service from the 1950s or 1960s, the culprit is usually a tired panel, an overheated socket or a mast levered over by a limb. The inspection is often the longest stretch, so we book it early and quote in writing first.',
   emergencyParagraph:
-    'A dead service shuts down heat, cooling and the basement pump. Stay back from a meter box that has come loose from the wall. After the 2018 Beechmont Hill slide, Duke crews had to replace a pole, so treat any fallen wire as energised and phone 911 and Duke Energy Ohio. We reach most calls that day, weekends included.',
+    'A dead service shuts down heat, cooling and the basement pump, and the hardware itself can be dangerous, so stay back from a meter box that has come loose from the wall. After the 2018 Beechmont Hill slide, Duke crews had to replace a pole, a reminder to treat any fallen wire as energized and phone 911 and Duke Energy Ohio. We reach most calls that day, weekends included.',
   commonIntro:
     'From Beechmont Avenue to Corbly Road, the post-war houses and apartment buildings of Mount Washington usually lose service for one of these reasons:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Mount Washington',
-        body: 'Tags around here tend to follow a worn-out panel, grounding that was never there, exposed conductors or a scorched socket, and now and then unpermitted work that surfaced during a sale. Read the tag as an order to keep the service off. Only a licensed electrician’s correction and an inspector’s approval cancel it, and tidying up the worst damage doesn’t. The line and the meter are the utility’s. The meter box, mast and panel are the homeowner’s, and so is the repair. Keep whatever tag or hanger was left, since the reason is usually written there. The utility removes its own lock, and Ohio law makes tampering an offence.',
+        body: 'Tags around here tend to follow a worn-out panel, grounding that was never there, exposed conductors or a scorched socket, and now and then unpermitted work that surfaced during a sale. Read the tag as an order to keep the service off. Tidying up the worst damage doesn’t cancel it, and only a licensed electrician’s correction and an inspector’s approval do. The line and the meter are the utility’s, while the meter box, mast and panel are the homeowner’s, and so is the repair. Keep whatever tag or hanger was left, since the reason is usually written there and tells us where to start. The utility removes its own lock, and Ohio law makes tampering an offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Washington',
-        body: 'A unit between tenants or a house that sat unsold for a while gets tested before we energise it, particularly where the panel is original. Some clear after a short inspection. Others need a new panel, which you hear about once we’ve looked. With labour, permit and inspection about equal either way, a straight refit and a correctly sized new service are priced side by side.',
+        body: 'A unit between tenants or a house that sat unsold for a while gets tested before we energize it, particularly where the panel is original. Some clear after a short inspection, while others need a new panel, which you hear about once we’ve looked. With labor, permit and inspection about equal either way, a straight refit and a correctly sized new service are priced side by side.',
       },
     ],
     whyTitle: 'Why Residents and Property Owners in Mount Washington Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to get a locked meter reconnected in Mount Washington?',
-        a: 'The cost follows whatever failed. Replacing one meter socket and installing an entire new service sit far apart. We diagnose first, then hand over a flat written rate before work starts, and the utility’s own fees stay theirs, never folded into our total. Financing is open to qualifying homeowners.',
+        a: 'The cost follows whatever failed, and replacing one meter socket and installing an entire new service sit far apart. Because of that gap, we diagnose first, then hand over a flat written rate before work starts. The utility’s own fees stay theirs and are never folded into our total, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long will the house in Mount Washington be without power?',
@@ -54,7 +54,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Can I take the lock off the meter myself in Mount Washington?',
-        a: 'No. That lock belongs to the utility, and Ohio law makes tampering with metering equipment illegal. The service was cut because something on it was unsafe, so taking the lock off energises the very fault the utility found. We fix it and arrange the reconnect.',
+        a: 'No. That lock belongs to the utility, and Ohio law makes tampering with metering equipment illegal. The service was cut because something on it was unsafe, so taking the lock off energizes the very fault the utility found. The safe route is for us to fix that fault and then arrange the reconnect.',
       },
     ],
   },

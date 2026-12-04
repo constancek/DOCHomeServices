@@ -8,7 +8,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a two-family in Pleasant Ridge have a hot tub wired?',
-      a: 'Yes, with the owner’s say-so. Two-family buildings are common here, and the spa circuit comes from whichever unit’s panel has space and capacity. A tenant needs the landlord’s written approval first, and the owner books the work. We check both panels if that helps the plan.',
+      a: 'Yes, with the owner’s say-so. Two-family buildings are common here, and the spa circuit comes from whichever unit’s panel has space and capacity, so we check both panels if that helps the plan. A tenant needs the landlord’s written approval first, and the owner is the one who books the work.',
     },
     {
       q: 'Which office inspects hot tub wiring in Pleasant Ridge?',
@@ -35,7 +35,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Pleasant Ridge',
-        body: 'Up on the ridge, a spa tends to land on a deck behind the house or on a slab in the yard. Its conduit and fittings carry an outdoor rating so ice, rain and July sun don’t get inside them. The disconnect stands within sight of the water, a sensible step back from the shell, and every metal part close to the tub is bonded. An inspector signs off before anyone fills it.',
+        body: 'Up on the ridge, a spa tends to land on a deck behind the house or on a slab in the yard, so everything feeding it lives outdoors. Its conduit and fittings carry an outdoor rating so ice, rain and July sun don’t get inside them, and the disconnect stands within sight of the water, a sensible step back from the shell. Every metal part close to the tub is bonded, and an inspector signs off before anyone fills it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Hot Tub Wiring',

@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'Should I repipe while my bathroom in Reading is torn out?',
-      a: 'That is usually the moment. With the bath down to studs, running new PEX or copper on through the rest of the house is far less upheaval than coming back next year. We check the whole system first, so the fresh bath does not end up fed by crusty galvanized.',
+      a: 'That is usually the moment. With the bath down to studs, running new PEX or copper on through the rest of the house is far less upheaval than coming back next year and opening walls again. We check the whole system first, so the fresh bath does not end up fed by crusty galvanized.',
     },
   ],
   overrides: {

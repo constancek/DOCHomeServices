@@ -27,7 +27,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Blue Ash',
-        body: 'Around Blue Ash, many houses from the building boom kept the builder’s plan, one center fixture a room and shadowy counters. A diode produces light as current crosses a semiconductor chip rather than by heating a wire, so it holds a steady output on a fraction of the power and lasts far longer than any filament bulb. Our visit begins with how your family actually uses each room. We then propose fittings and their positions, map the wiring, mount the ceiling, cabinet or accent pieces and judge the result. A spare bulb and a glance at whether your dimmer carries an LED rating sometimes settle a single dead fixture.',
+        body: 'Around Blue Ash, many houses from the building boom kept the builder’s plan, one center fixture a room and shadowy counters. LED changes what a room like that can do: a diode produces light as current crosses a semiconductor chip rather than by heating a wire, so it holds a steady output on a fraction of the power and lasts far longer than any filament bulb. Our visit begins with how your family actually uses each room, and we then propose fittings and their positions, map the wiring, mount the ceiling, cabinet or accent pieces and judge the result. Not every call needs all that, since a spare bulb and a glance at whether your dimmer carries an LED rating sometimes settle a single dead fixture.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Blue Ash',
@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Blue Ash',
-        body: 'Kitchens in Blue Ash tend to look their best at 3000K, paired with high-CRI lamps so salad greens and countertops read true. Bedrooms and family rooms call for a softer, amber-leaning white. Bluish light feels clinical in a den and earns its keep in the garage or a hobby room instead. Fit a dimmer anywhere homework and movie nights share a space.',
+        body: 'Kitchens in Blue Ash tend to look their best at 3000K, paired with high-CRI lamps so salad greens and countertops read true, while bedrooms and family rooms call for a softer, amber-leaning white. Bluish light feels clinical in a den, so it earns its keep in the garage or a hobby room instead. Anywhere homework and movie nights share a space, a dimmer lets the same lights serve both.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for LED Lighting',

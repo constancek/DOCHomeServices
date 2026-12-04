@@ -36,7 +36,7 @@ export const riverside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Riverside Residents and Landlords Call Us',
     whyParagraph:
-      'We work on both the apartment blocks and the older river houses along Route 50. Licensed, insured electricians who pass background checks and drug tests, a written report, and a flat price you approve first.',
+      'We work on both the apartment blocks and the older river houses along Route 50 in Riverside. Every job gets licensed, insured electricians who pass background checks and drug tests, a written report, and a flat price you approve first.',
     sharedFaqs: [
       {
         q: 'How much does a Riverside electrical inspection cost?',

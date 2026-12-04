@@ -4,7 +4,7 @@ export const amelia: LocationServiceCopy = {
   localParagraph:
     'Here in Amelia, plenty of calls start with a Duke Energy Ohio door hanger that says the power stays dark until an electrician corrects a problem. Reconnection follows a licensed repair to the parts the homeowner owns, usually with an inspector’s approval on top. By Census figures, the typical home in Amelia dates to 1995 and roughly four in ten are rented, a lot of them in apartment complexes, so storm damage and newer work that failed inspection come up more than worn-out panels. We diagnose before quoting, in writing.',
   emergencyParagraph:
-    'Around Amelia, a dead service idles the heat pump or furnace, the air handler and the basement pump together, and each day costs more. Keep clear of a dangling meter box. If a line comes down, ring 911, then the utility. An electrician gets to most of these calls that day, Saturday and Sunday included.',
+    'Around Amelia, a dead service idles the heat pump or furnace, the air handler and the basement pump together, and each day costs more. Until help arrives, keep clear of a dangling meter box, and if a line comes down, ring 911 and then the utility. An electrician gets to most of these calls that day, Saturday and Sunday included.',
   commonIntro:
     'Subdivisions, apartment complexes and manufactured homes all lose power for their own reasons around Amelia, and these four lead the list.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Amelia',
-        body: 'Between tenants, a rental in Amelia can sit dead for some time, and a long-idle service gets extra scrutiny before we ask for power. Newer homes often pass after a short inspection, while an older one can turn into a panel replacement; you’ll know which after we look. Refit or upgrade, the labour, permit and inspection come to roughly the same, so the quote shows both options.',
+        body: 'Between tenants, a rental in Amelia can sit dead for some time, and a long-idle service gets extra scrutiny before we ask for power. Newer homes often pass after a short inspection, while an older one can turn into a panel replacement, and you’ll know which after we look. Refit or upgrade, the labor, permit and inspection come to roughly the same, so the quote shows both options.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Disconnection Repair',

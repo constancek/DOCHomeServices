@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'In Cheviot, most ductless jobs start with a house that never had ducts. Census figures date 44.9% of homes to 1939 or earlier, and the median year built is 1946, so plaster walls and cramped attics leave little space for ductwork. An indoor head needs a wall to hang on and a short line set out to the yard. With 45.8% of homes rented, many jobs are a landlord’s call. The quote is fixed before the drill comes out, and if ductless isn’t worth it, we say so plainly.',
+    'In Cheviot, most ductless jobs start with a house that never had ducts. Census figures date 44.9% of homes to 1939 or earlier, and the median year built is 1946, so plaster walls and cramped attics leave little space for ductwork. A ductless system sidesteps that, because an indoor head needs only a wall to hang on and a short line set out to the yard. With 45.8% of homes rented, many jobs are a landlord’s call. The quote is fixed before the drill comes out, and if ductless isn’t worth it, we say so plainly.',
   commonIntro:
     'Among the prewar houses, two-families and apartment buildings off Harrison Avenue, these are the rooms that usually bring us in for a ductless quote:',
   localFaqs: [
@@ -31,20 +31,20 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Cheviot, and Where It Doesn’t',
-        body: 'Ductless is worth paying for in Cheviot when the house has no ductwork, as with many prewar houses, or when an attic bedroom, an enclosed back porch or the upper flat of a two-family sits out of reach of the ducts. It isn’t worth it for one stuffy room in a house whose central air runs fine; a shut register, a blocked return or a crushed duct is to blame, and we test for that before quoting. A sewing room used a handful of summer days is fine on a window unit. Failing central air may point you to AC Installation & Replacement instead. We give you both figures.',
+        body: 'Ductless is worth paying for in Cheviot when the house has no ductwork, as with many prewar houses, or when an attic bedroom, an enclosed back porch or the upper flat of a two-family sits out of reach of the ducts. It isn’t worth it for one stuffy room in a house whose central air runs fine, because a shut register, a blocked return or a crushed duct is to blame there, and we test for those before quoting. A sewing room used a handful of summer days is fine on a window unit. If the central air itself is failing, AC Installation & Replacement may suit you better, and we give you both figures to weigh.',
       },
       {
         title: 'Choosing the Right Mini-Split in Cheviot',
-        body: 'Start with how many rooms need help. A lone attic bedroom gets single-zone, meaning a single head piped to its own condenser outside. Three or four rooms can hang off one shared condenser, which is multi-zone. We work out the load room by room for a Cincinnati July, since an oversized head cuts off before the moisture is pulled out and the bedroom feels muggy. Mount points are up near the ceiling where nothing blocks the airflow. A tight side yard often calls for a bracket on the wall rather than a pad. The new circuit may mean panel work, and Duke Energy only steps in for a service upgrade.',
+        body: 'Start with how many rooms need help. A lone attic bedroom gets single-zone, meaning a single head piped to its own condenser outside, while three or four rooms can hang off one shared condenser, which is multi-zone. Either way we work out the load room by room for a Cincinnati July, since an oversized head cuts off before the moisture is pulled out and the bedroom feels muggy. Each head mounts up near the ceiling where nothing blocks the airflow, and outside, a tight side yard often calls for a bracket on the wall rather than a pad. The new circuit may mean panel work on our end, and Duke Energy only steps in when a service upgrade is needed.',
       },
       {
         title: 'Financing a Mini-Split in Cheviot',
-        body: 'A ductless system in Cheviot can be financed rather than paid all at once. The credit decision comes back instantly when you apply, and paying it off early carries no penalty. The flat price is set and signed off before the first hole goes in the wall. A landlord adding heads to both halves of a two-family, or to several rentals in town, can put the whole job on one plan.',
+        body: 'A ductless system in Cheviot can be financed rather than paid all at once, with a credit decision that comes back instantly and no penalty for paying it off early. Because the flat price is set and signed off before the first hole goes in the wall, you know the full amount going on the plan. A landlord adding heads to both halves of a two-family, or to several rentals in town, can put the whole job on one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We’ve run line sets through brick and plaster all over Cheviot, and we treat a rental like the owner’s own house. Technicians are licensed, insured, background-checked and drug-tested, family owned since 1993, and the price comes first.',
+      'We’ve run line sets through brick and plaster all over Cheviot, and we treat a rental like the owner’s own house. Our technicians are licensed, insured, background-checked and drug-tested, the business has been family owned since 1993, and the price comes before any work.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Cheviot?',

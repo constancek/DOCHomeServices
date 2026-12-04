@@ -12,7 +12,7 @@ export const hartwell: LocationServiceCopy = {
     },
     {
       q: 'Who fixes the dead light outside my apartment door in Hartwell?',
-      a: 'Your landlord or the manager, if the light came with the unit. Under ORC 5321.04 (A)(4), what an owner supplies has to stay in good and safe working order, so send a dated note. Swapping a bulb is fine for a tenant. Anything wired or new waits for the owner, who calls us. Leases aren’t our trade, lights are.',
+      a: 'Your landlord or the manager does, if the light came with the unit. Under ORC 5321.04 (A)(4), what an owner supplies has to stay in good and safe working order, so send a dated note. Swapping a bulb is fine for a tenant, but anything wired or new waits for the owner, who calls us, since leases aren’t our trade and lights are.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Hartwell',
-        body: 'Porch, side door and back stoop are where the job starts in Hartwell, and each takes a house-mounted fixture on regular household current. A motion head can watch a detached garage or the gate. Out in the yard, short path and step lights run at low voltage from a 12-volt transformer tucked by an outdoor outlet. Whatever hangs outside has to be rated for wet locations, since a kitchen fixture bolted to a porch ceiling corrodes and quits within a season or two. LED keeps running costs small. A dead porch light deserves a fresh bulb, a look at the breaker and a press on any GFCI reset first.',
+        body: 'Porch, side door and back stoop are where the job starts in Hartwell, and each takes a house-mounted fixture on regular household current. A motion head can watch a detached garage or the gate. Out in the yard, short path and step lights run at low voltage from a 12-volt transformer tucked by an outdoor outlet. Whatever hangs outside has to be rated for wet locations, since a kitchen fixture bolted to a porch ceiling corrodes and quits within a season or two, and with LED in those fittings the running costs stay small. When a porch light does go dark, it deserves a fresh bulb, a look at the breaker and a press on any GFCI reset first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Hartwell',
@@ -35,12 +35,12 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Hartwell',
-        body: 'Porch circuits on prewar houses here weren’t planned with yard lights in mind, so we test that feed before tying anything in and run a dedicated circuit when it falls short. Freeze-thaw is the real test outside, and NOAA normals put January lows around 23°F. Our splices get sealed, cable is outdoor-rated and every outside run is GFCI-protected. Inside the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit where one is needed.',
+        body: 'Porch circuits on prewar houses here weren’t planned with yard lights in mind, so we test that feed before tying anything in and run a dedicated circuit when it falls short. Once the power is sorted, freeze-thaw is the real test outside, with NOAA normals putting January lows around 23°F, so our splices get sealed, cable is outdoor-rated and every outside run is GFCI-protected. Inside the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why House Owners and Landlords in Hartwell Choose Us for Outdoor Lighting',
     whyParagraph:
-      'On porches in Hartwell, we open the box before quoting. A licensed electrician places every light alongside you, picks fixtures rated for rain and cable that shrugs off freeze-thaw, wires it to code and fixes the price up front.',
+      'On porches in Hartwell, we open the box before quoting so the price reflects the wiring that is really there. A licensed electrician then places every light alongside you, picks fixtures rated for rain and cable that shrugs off freeze-thaw, wires it to code and fixes the price up front.',
     sharedFaqs: [
       {
         q: 'How do you price outdoor lighting for a house in Hartwell?',

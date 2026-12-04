@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Census figures show half the housing in Hyde Park was built before 1940, and about a third of homes are flats in larger buildings. Many of those older houses run on a modest panel with few open slots, which limits where a protector can be mounted. Remodels change that, because a new kitchen or retrofitted central air puts more delicate electronics behind the walls. We open the panel first. If a couple of power strips would serve you better, you’ll hear that, and the price is fixed up front.',
+    'Census figures show half the housing in Hyde Park was built before 1940, and about a third of homes are flats in larger buildings. Many of those older houses run on a modest panel with few open slots, which limits where a protector can be mounted. Remodels raise the stakes, because a new kitchen or retrofitted central air puts more delicate electronics behind the walls. Since the panel decides what’s possible, we open it before recommending anything, and if a couple of power strips would serve you better, you’ll hear that. Either way, the price is fixed up front.',
   commonIntro:
     'Owners in Hyde Park tend to notice one of these first, usually after a remodel or a rough storm.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'If I rent in Hyde Park, can I have a panel protector installed?',
-      a: 'Only through the owner, because the device wires into a panel the landlord controls. Under ORC 5321.04, Ohio landlords keep the electrical fixtures they supply in good and safe working order. We install surge protection, not leases. In the meantime, a quality strip under your desk and TV is yours to buy.',
+      a: 'Only through the owner, because the device wires into a panel the landlord controls. Under ORC 5321.04, Ohio landlords keep the electrical fixtures they supply in good and safe working order, so the request goes to them, and we install surge protection, not leases. While you wait on the owner, a quality strip under your desk and TV is yours to buy.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Hyde Park',
-        body: 'In a remodeled house in Hyde Park, the priciest electronics sit behind cabinet doors and up in the attic. Think of the induction range, the fridge with a touchscreen, the air handler for retrofitted cooling and the furnace control board. Mounting one protector where the service lands in the panel shields all of it, shunting the spike to ground before any branch wiring carries it. Lightning is the rare case. Grid switching and big motors cycling on and off throw countless minor spikes that age circuit boards quietly. Cutting those off means fewer dead appliances, a lower chance of a spike starting a fire, and calmer storm nights.',
+        body: 'In a remodeled house in Hyde Park, the priciest electronics sit behind cabinet doors and up in the attic: the induction range, the fridge with a touchscreen, the air handler for retrofitted cooling and the furnace control board. Mounting one protector where the service lands in the panel shields all of it, shunting the spike to ground before any branch wiring carries it. Lightning is the rare case, though, since grid switching and big motors cycling on and off throw countless minor spikes that age circuit boards quietly. Cutting those off means fewer dead appliances, a lower chance of a spike starting a fire, and calmer storm nights.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Hyde Park',
-        body: 'Plenty of people near Hyde Park Square can skip the panel unit. If you rent a flat and the electronics you care about fit on one desk, a good strip or two handles it, and we’ll tell you so. The case for protection at the panel is a house running central air, a furnace, a smart kitchen and a home network, and the strips stay put behind the TV and computer even then. Flickering or a breaker that trips often can mean a loose connection or a worn panel, which gets ruled out before we sell anything. A strip that once absorbed a big jolt may be spent.',
+        body: 'Plenty of people near Hyde Park Square can skip the panel unit. If you rent a flat and the electronics you care about fit on one desk, a good strip or two handles it, and we’ll tell you so. The case for protection at the panel is a house running central air, a furnace, a smart kitchen and a home network, and the strips stay put behind the TV and computer even then. Before we sell anything, we rule out the problems a protector won’t fix, since flickering or a breaker that trips often can mean a loose connection or a worn panel. Any strip that once absorbed a big jolt deserves a second look too, because it may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Hyde Park',
-        body: 'Many older panels here have no open position in the right part of the box for a protector. When the panel itself is overloaded or worn out, replacing it comes before any surge work, and that choice is yours. Our electricians install to code and the maker’s instructions. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections in Hyde Park, and we file the permit and meet their inspector.',
+        body: 'Many older panels here have no open position in the right part of the box for a protector, so the panel gets looked at before anything else. When the panel itself is overloaded or worn out, replacing it comes before any surge work, and that choice is yours. Whichever way it goes, our electricians install to code and the maker’s instructions. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections in Hyde Park, and we file the permit and meet their inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Surge Protection',

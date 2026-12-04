@@ -27,11 +27,11 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Greendale',
-        body: 'Postwar rooms here were usually built around a lone ceiling outlet, so their edges slide toward gray every evening. A sound layout puts brightness on the counter, the reading chair and the walkway, instead of pooling it mid-floor. Leave the downlights far apart and dim islands form between them; bunch them together and the room drowns in glare. We begin by studying the room and how its ceiling is framed, then fix each position, select the housing, run cable, set the fixtures and test them. After that visit, we suggest a fixture count that keeps the light balanced.',
+        body: 'Postwar rooms in Greendale were usually built around a lone ceiling outlet, so their edges slide toward gray every evening. A sound layout puts brightness on the counter, the reading chair and the walkway, instead of pooling it mid-floor. The spacing takes balance, because downlights left far apart form dim islands between them, and downlights bunched together drown the room in glare. We begin by studying the room and how its ceiling is framed, and from that visit we suggest a fixture count that keeps the light balanced. Then we fix each position, select the housing, run cable, set the fixtures and test them.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Greendale',
-        body: 'Top-floor ceilings in most houses here sit beneath an attic, and the insulation resting there means every housing needs approval for direct contact with it. A fire-rated ceiling, where one exists, receives a plan before anybody cuts. Usually the lights get their own new circuit, otherwise the current one is load-checked first. We route around old wiring in the ceiling and leave it shielded. Open framing during a remodel wires up fast, while finished plaster or drywall asks for careful entry. We pull the permit wherever the job needs one.',
+        body: 'Top-floor ceilings in most houses here sit beneath an attic, and the insulation resting there means every housing needs approval for direct contact with it. A fire-rated ceiling, where one exists, also gets a plan before anybody cuts. Power comes next. Usually the lights get their own new circuit, and otherwise the current one is load-checked first. We route around old wiring in the ceiling and leave it shielded. Speed depends on the ceiling, since open framing during a remodel wires up fast, while finished plaster or drywall asks for careful entry. We pull the permit wherever the job needs one.',
       },
       {
         title: 'LED Recessed Lighting by Room in Greendale',
@@ -44,7 +44,7 @@ export const greendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of recessed lighting worked out in Greendale?',
-        a: 'Once the layout is planned, one flat number comes back to you. It depends on fixture count, ease of reaching the ceiling and the wiring involved. Open basement joists come in cheaper than a finished ceiling upstairs. Financing exists for qualifying homeowners.',
+        a: 'Once the layout is planned, one flat number comes back to you. That number depends on fixture count, how easily we can reach the ceiling and the wiring involved, which is why open basement joists come in cheaper than a finished ceiling upstairs. If the total is more than you want to pay at once, financing exists for qualifying homeowners.',
       },
       {
         q: 'May I put recessed lights in the bathroom of a house in Greendale?',

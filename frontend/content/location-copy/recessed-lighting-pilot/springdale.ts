@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'In Springdale, the request we hear most is light on the kitchen counters. By Census figures the median home dates from 1971, with half built in the 1960s and 1970s, so many ranches and split-levels across the city still carry a fluorescent box over the sink and an attic right above it. That attic makes running cable far easier. About two in five homes are rented, many in large apartment complexes. We lay out each light and fix a flat price before any drywall is cut.',
+    'In Springdale, the request we hear most is light on the kitchen counters. By Census figures the median home dates from 1971, with half built in the 1960s and 1970s, so many ranches and split-levels across the city still carry a fluorescent box over the sink and an attic right above it, and that attic makes running cable far easier. About two in five homes are rented, many in large apartment complexes, so the call may come from an owner or a manager. Either way, we lay out each light and fix a flat price before any drywall is cut.',
   commonIntro:
     'Ranches, split-levels and a fair share of apartments make up most of our recessed lighting work in this city:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const springdale: LocationServiceCopy = {
     },
     {
       q: 'Can a renter arrange recessed lighting in Springdale?',
-      a: 'Only through the landlord, who approves ceiling work and books it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they supply in good and safe working order. We handle wiring, not leases. Swapping bulbs stays fine, and a failing fixture is a note to management.',
+      a: 'Only through the landlord, who approves ceiling work and books it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they supply in good and safe working order, so new lights cut into the ceiling are the owner’s decision. We handle wiring, not leases, which means the request goes through them. Swapping bulbs is still fine for you to do, and a failing fixture is something to report to management.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Springdale',
-        body: 'In a kitchen from this era, you usually stand between the ceiling light and the counter, so every cutting board sits in your shadow. If an existing light has gone dark, try a new bulb, flip the switch, check the breaker and make sure the dimmer is LED-rated. New layouts follow the room’s traffic, the sink, the stove, the couch, the hallway. Too much space between cans makes bright islands with dark water around them, and too little turns the den into a store aisle. We suggest how many fixtures suit the room, choose housings, run wire, mount them and test.',
+        body: 'In a kitchen from this era, you usually stand between the ceiling light and the counter, so every cutting board sits in your shadow until light comes from above the work itself. If an existing light has gone dark, first try a new bulb, flip the switch, check the breaker and make sure the dimmer is LED-rated. A new layout follows the room’s traffic: the sink, the stove, the couch, the hallway. Spacing matters as much as placement, since too much space between cans makes bright islands with dark water around them, and too little turns the den into a store aisle. We suggest how many fixtures suit the room, choose housings, run wire, mount them and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Springdale',
@@ -35,7 +35,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Springdale',
-        body: 'Replacing an old fluorescent box with LED downlights over the counters ends the flicker and the hum. The lower-level family room gets an even ceiling with nothing hanging, and a bathroom gets a trim listed for damp spaces. Small accent cans can light a bookcase or china cabinet. LEDs pull little power and last a long time, so high spots over the stairs need fewer bulb changes.',
+        body: 'Replacing an old fluorescent box with LED downlights over the counters ends the flicker and the hum. Recessed lights earn their place elsewhere too: the lower-level family room gets an even ceiling with nothing hanging, a bathroom gets a trim listed for damp spaces, and small accent cans can light a bookcase or china cabinet. Because LEDs pull little power and last a long time, high spots over the stairs need fewer bulb changes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Recessed Lighting',

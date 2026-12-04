@@ -29,16 +29,16 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A cold radiator in an older Monroe house is often air, not a breakdown. Open the bleed valve with a radiator key until water spits out. Then glance at the boiler gauge: a hot water system that dropped needs topping up to its normal reading. Confirm the thermostat says heat and nobody switched the boiler off. Warm again means you can skip us. Pressure that won’t recover, a wet floor by the boiler, knocking, a lockout code or a weak yellow flame do need a technician. A gas smell means everyone out, hands off switches, and a call to the gas company from the yard.',
+        body: 'A cold radiator in an older house in Monroe is often air, not a breakdown. Open the bleed valve with a radiator key until water spits out, then glance at the boiler gauge, because a hot water system that dropped needs topping up to its normal reading. Confirm the thermostat says heat and nobody switched the boiler off. If the radiator warms again, you can skip us. Pressure that won’t recover, a wet floor by the boiler, knocking, a lockout code or a weak yellow flame do need a technician. A gas smell means everyone out, hands off switches, and a call to the gas company from the yard.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Monroe?',
-        body: 'Monroe’s older houses don’t necessarily have old boilers; the date sticker on the boiler gives the year it was installed. Worn pumps, zone valves, igniters and expansion tanks get fixed on their own, with no need for a whole new boiler. When the cast iron, vessel or heat exchanger leaks, or the boiler wants another repair each winter, we write up both prices. A tune-up in early fall takes roughly 60 to 90 minutes: we test pressure and the expansion tank, look for leaks, check the safety controls, burner and vent, and bleed every radiator. With so few boilers in the city, pick a company that services them often.',
+        body: 'Monroe’s older houses don’t necessarily have old boilers; the date sticker on the boiler gives the year it was installed. Worn pumps, zone valves, igniters and expansion tanks get fixed on their own, with no need for a whole new boiler. When the cast iron, vessel or heat exchanger leaks, or the boiler wants another repair each winter, we write up both prices. Between repairs, the boiler should get a tune-up in early fall, which takes roughly 60 to 90 minutes: we test pressure and the expansion tank, look for leaks, check the safety controls, burner and vent, and bleed every radiator. With so few boilers in the city, pick a company that services them often.',
       },
     ],
     whyTitle: 'Why Monroe Homeowners Call Us',
     whyParagraph:
-      'Monroe is a fast-growing city where a boiler is the exception. When you have one, you get a licensed, insured, background-checked technician and a flat-rate price you approve before any work begins.',
+      'Monroe is a fast-growing city where a boiler is the exception, but when your house has one, it still gets a licensed, insured, background-checked technician and a flat-rate price you approve before any work begins.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Monroe?',
@@ -46,7 +46,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace a boiler in my Monroe home?',
-        a: 'Repair when one part has failed and the boiler itself is sound. A pump, valve or control rarely justifies a new boiler. When the vessel or heat exchanger leaks, or the same boiler needs repairs every heating season, we quote replacement next to the repair. Financing is available.',
+        a: 'Repair when one part has failed and the boiler itself is sound. A pump, valve or control rarely justifies a new boiler. When the vessel or heat exchanger leaks, or the same boiler needs repairs every heating season, we quote replacement next to the repair, and financing is available if you choose the new boiler.',
       },
       {
         q: 'Why are some radiators in my Monroe house colder than others?',

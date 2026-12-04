@@ -27,15 +27,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Norwood',
-        body: 'Plugged into Level 2, a car regains range at a pace a household outlet can’t touch, so a night’s charge stretches further and the car is tied up for less of the day. Back home in Norwood, you plug in and find the battery full at sunrise, with no public station to track down and no line. Power bought at home generally undercuts public charging, and plenty of utilities price the overnight hours lower. An electrician-sized breaker, the right gauge of wire and proper grounding keep heat out of the circuit. When a two-family or a house sells, buyers increasingly notice a charger.',
+        body: 'Plugged into Level 2, a car regains range at a pace a household outlet can’t touch, so a night’s charge stretches further and the car is tied up for less of the day. Back home in Norwood, you plug in and find the battery full at sunrise, with no public station to track down and no line. Power bought at home generally undercuts public charging, and plenty of utilities price the overnight hours lower. An electrician-sized breaker, the right gauge of wire and proper grounding keep heat out of the circuit. The charger keeps paying off later, too, because when a two-family or a house sells, buyers increasingly notice one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Norwood',
-        body: 'Short trips and a sound outlet nearby may be all a driver in Norwood needs, using the cord that came in the trunk. On 120 volts it trickles in only a few miles per hour, and if that covers your week we’ll leave it there. Long commutes or two EVs push most households to Level 2, wired on a 240-volt circuit with nothing else on it. Before booking, find out whether the cord’s outlet feeds other rooms too, and keep it off extension cords and away from tired, warm or wobbly outlets. Parking at the curb usually rules out a home charger.',
+        body: 'Short trips and a sound outlet nearby may be all a driver in Norwood needs, using the cord that came in the trunk. On 120 volts it trickles in only a few miles per hour, and if that covers your week we’ll leave it there. Long commutes or two EVs push most households to Level 2, wired on a 240-volt circuit with nothing else on it. Before booking, find out whether the cord’s outlet feeds other rooms too, and keep it off extension cords and away from tired, warm or wobbly outlets. Where you park matters as well, since parking at the curb usually rules out a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Norwood',
-        body: 'In Norwood, the year a house went up is a clue, not a verdict. The verdict comes from the load calculation, which sets the charger beside the heating, cooling and kitchen already on the panel. Room means its own circuit. No room means two prices on one sheet, a load-management device or a panel or service upgrade, and your choice. Norwood is its own city, outside Cincinnati, and we pull the permit and arrange the inspection there.',
+        body: 'In Norwood, the year a house went up is a clue, not a verdict. The verdict comes from the load calculation, which sets the charger beside the heating, cooling and kitchen already on the panel. If there’s room, the charger gets its own circuit. If there isn’t, you get two prices on one sheet, one for a load-management device and one for a panel or service upgrade, and the choice is yours. Norwood is its own city, outside Cincinnati, so we pull the permit and arrange the inspection there.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const norwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of an EV charger in Norwood?',
-        a: 'We see the panel first, then give a flat rate. That figure rises or falls with the charger model, the length of wire between the panel and the parking spot, and any panel work. Approve it and it holds. Financing is offered if you’d like to spread the cost.',
+        a: 'We see the panel first, then give a flat rate that rises or falls with the charger model, the length of wire between the panel and the parking spot, and any panel work. Once you approve it, that figure holds, and financing is offered if you’d like to spread the cost.',
       },
       {
         q: 'How much of the day does an EV charger install take in Norwood?',
@@ -52,7 +52,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'Why not run the charger circuit myself at a house in Norwood?',
-        a: 'Because the job is more than wire. The circuit needs sizing to the charger, the panel needs its loads totalled, and there’s a permit and inspection at the end. A small error can cook wiring out of sight, so it belongs with a licensed electrician.',
+        a: 'Because the job is more than wire. The circuit needs sizing to the charger, the panel needs its loads totaled, and there’s a permit and inspection at the end, and a small error anywhere in that chain can cook wiring out of sight, so it belongs with a licensed electrician.',
       },
     ],
   },

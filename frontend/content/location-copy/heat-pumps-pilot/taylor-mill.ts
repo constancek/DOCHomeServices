@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Taylor Mill heat pump calls mostly come from owner-occupied houses, split between 1940s and 1950s homes and subdivisions built from 1980 to 1999. Census figures show 40.5% of homes heat with electricity, which covers heat pumps, electric furnaces and baseboard alike, and 41.5% with gas, so some houses pair a heat pump with a gas furnace for backup. A few still have oil heat. We work out whether the outdoor unit, the air handler or the controls failed, then quote the repair before we start.',
   emergencyParagraph:
-    'January in Taylor Mill brings nights near 23F, the normal low NOAA lists for CVG. Losing heat at that point puts a newborn, a grandparent or a sick family member in a cold house. We fix the outside unit, the air handler and the controls between them, and we reach most homes on the day you phone, weekends too.',
+    'January in Taylor Mill brings nights near 23F, the normal low NOAA lists for CVG, and losing heat then puts a newborn, a grandparent or a sick family member in a cold house. We fix the outside unit, the air handler and the controls between them, and we reach most homes on the day you phone, weekends too.',
   commonIntro:
     'Most Taylor Mill heat pumps serve single-family houses, about four in five of the city’s homes. These four problems come up most often:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Look at the thermostat screen; heat is the only mode that helps in winter. A gray, matted filter chokes the airflow, so put in a fresh one. Your panel has a breaker labeled for the condenser outside and another for the air handler. Rake away snow or leaves piled on the outside unit. Frost that melts off with a puff of steam, and a fan that goes still while it does, is ordinary defrost behavior. If warmth returns, you don’t need a visit. Call us when ice keeps building or the emergency heat indicator never goes dark, and we’ll price the fix before touching it.',
+        body: 'Start with the thermostat screen, since heat is the only mode that helps in winter. A gray, matted filter chokes the airflow, so put in a fresh one, then check your panel, which has a breaker labeled for the condenser outside and another for the air handler. Outside, rake away snow or leaves piled on the unit. Frost that melts off with a puff of steam, and a fan that goes still while it does, is ordinary defrost behavior. If warmth returns, you don’t need a visit. Call us when ice keeps building or the emergency heat indicator never goes dark, and we’ll price the fix before touching it.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Taylor Mill?',
-        body: 'A heat pump is judged on its own, whatever the age of the house. A 1950s Taylor Mill house might sit beside an outdoor unit put in recently, and a sticking relay or a cracked fan blade there means a repair bill, not a new system. Compressor failure, or a coil that won’t hold refrigerant, is the point where you should weigh a new unit against fixing the old one, and we write up both. With a gas furnace as backup, a gas bill rising through mild weeks suggests the heat pump has quietly dropped out. Financing is available.',
+        body: 'A heat pump is judged on its own, whatever the age of the house. A 1950s Taylor Mill house might sit beside an outdoor unit put in recently, and a sticking relay or a cracked fan blade there means a repair bill, not a new system. Compressor failure, or a coil that won’t hold refrigerant, is the point where you should weigh a new unit against fixing the old one, and we write up both. If a gas furnace backs the heat pump up, keep an eye on the gas bill: one rising through mild weeks suggests the heat pump has quietly dropped out and the furnace is doing its work. Whichever way you go, financing is available.',
       },
     ],
     whyTitle: 'Why Taylor Mill Homeowners Call Us',
     whyParagraph:
-      'We repair heat pumps on Taylor Mill houses of every era, including dual fuel systems with a gas furnace as backup. Our technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
+      'We repair heat pumps on houses of every era in Taylor Mill, including dual fuel systems with a gas furnace as backup. Our technicians are licensed, insured, background-checked and drug-tested, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Taylor Mill?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Winton Hills home is rented, and most belong to the Cincinnati Metropolitan Housing Authority at Winton Terrace and Findlater Gardens. Census figures put 97.0% of occupied homes here as rented. CMHA residents get AC repairs through a work order to the authority or its property manager, not by hiring a contractor. The rest are two-family houses and modest buildings with private owners, and for those we pin down the fault and quote the landlord before any work starts.',
+    'Nearly every Winton Hills home is rented, and most belong to the Cincinnati Metropolitan Housing Authority at Winton Terrace and Findlater Gardens. Census figures put 97.0% of occupied homes here as rented, which changes who arranges the repair. CMHA residents get AC repairs through a work order to the authority or its property manager, not by hiring a contractor. The rest are two-family houses and modest buildings with private owners, and for those we pin down the fault and quote the landlord before any work starts.',
   emergencyParagraph:
     'Cincinnati sees about 21 days a year at 90 degrees or more, per the National Weather Service, and two-story townhomes trap that heat upstairs. Older residents and babies feel an outage first, so tenants should report it the day it happens. For private landlords, we fix condensers, heat pumps and air handlers, same day on most calls, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A few checks can save every Winton Hills renter a wait. The thermostat should read cool with a target below room temperature, no breaker should be tripped, and the filter can be changed only where the lease allows. Cold air coming back ends it there. Otherwise, CMHA residents should file a work order, and tenants of private owners should notify the landlord in writing. Neither should open the equipment. Private owners can send for us once the condenser fan refuses to turn, the copper line grows frost, or a pool of water spreads under the air handler. Tenants hear the fault, and owners get the price.',
+        body: 'A few checks can save every Winton Hills renter a wait. The thermostat should read cool with a target below room temperature, no breaker should be tripped, and the filter can be changed only where the lease allows. If cold air comes back, that ends it there. If it doesn’t, CMHA residents should file a work order and tenants of private owners should notify the landlord in writing, and neither should open the equipment. Private owners can send for us once the condenser fan refuses to turn, the copper line grows frost, or a pool of water spreads under the air handler. On that visit the tenant hears what the fault is, and the owner gets the price.',
       },
       {
         title: 'Repair or Replace a Rental AC in Winton Hills?',
-        body: 'For a private owner, the date stamped on the nameplate settles most of it. A younger system that lost a single capacitor or fan motor is a fair repair. When an aging one needs a compressor, or refrigerant has to be topped up every summer, new equipment is usually the cheaper path. Electric heat sharpens this here: most homes in Winton Hills heat with electricity, so many rentals rely on one heat pump for both seasons, and a weak one raises Duke Energy Ohio bills in each. New systems in the city require a Cincinnati Buildings & Inspections mechanical permit, which we take care of.',
+        body: 'For a private owner, the date stamped on the nameplate settles most of it. A younger system that lost a single capacitor or fan motor is a fair repair, since the rest of the equipment still has years left. When an aging one needs a compressor, or refrigerant has to be topped up every summer, new equipment is usually the cheaper path. Electric heat raises the stakes in Winton Hills: most homes here heat with electricity, so many rentals rely on one heat pump for both seasons, and a weak one raises Duke Energy Ohio bills in each. If replacement wins, new systems in the city require a Cincinnati Buildings & Inspections mechanical permit, which we take care of.',
       },
     ],
     whyTitle: 'Why Winton Hills Landlords Call Us',

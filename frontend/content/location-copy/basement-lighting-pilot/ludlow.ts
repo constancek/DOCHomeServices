@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'In Ludlow, lighting a basement starts with the moisture, because this is a river town and its houses are old. Census figures put the median one at 1938, and three in five went up in 1939 or earlier, so expect foundation walls that wick dampness, a short ceiling crossed by beams and fixtures someone screwed in generations ago. Most owners live in their own houses, a good number of them attached. We judge the ceiling, how wet the room runs and the circuit before naming a price.',
+    'In Ludlow, lighting a basement starts with the moisture, because this is a river town and its houses are old. Census figures put the median one at 1938, and three in five went up in 1939 or earlier, so expect foundation walls that wick dampness, a short ceiling crossed by beams and fixtures someone screwed in generations ago. Most of these houses are lived in by their owners, a good number of them attached, and for each one we judge the ceiling, how wet the room runs and the circuit before naming a price.',
   commonIntro:
     'These are the basement lighting trouble spots we run into most in Ludlow:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Ludlow',
-        body: 'Basement ceilings in the older houses here are often short, with beams crossing them, and a hanging fitting just gets bumped. Recessed units set flush between those beams keep the clearance and give even coverage without anything bulky. LED makes sense down there for its steady output, its small appetite for power next to old bulbs, its long life and the little heat it adds to a closed space. We start from how you use the room, then check ceiling height, choose spots, plan the cable, install, test the light level and review it against code. If a light dies, try a new bulb and reset any GFCI.',
+        body: 'Basement ceilings in the older houses here are often short, with beams crossing them, and a hanging fitting just gets bumped. Recessed units set flush between those beams keep the clearance and give even coverage without anything bulky. LED makes sense down there for its steady output, its small appetite for power next to old bulbs, its long life and the little heat it adds to a closed space. We start from how you use the room, then check ceiling height, choose spots, plan the cable, install, test the light level and review it against code. Once it’s done, if a light dies, try a new bulb and reset any GFCI before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Ludlow',
@@ -35,7 +35,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Ludlow',
-        body: 'Where old walls let moisture in, every fitting we hang carries a damp rating, and the circuit gets GFCI protection wherever it belongs. Older basements here frequently share one worn circuit for everything. We review the panel, add a line if the new load would be too much and quote it first. New circuits and wiring in a damp space usually call for a permit plus an inspection, and we file it where needed.',
+        body: 'Where old walls let moisture in, every fitting we hang carries a damp rating, and the circuit gets GFCI protection wherever it belongs. The wiring behind those fittings needs the same attention, since older basements here frequently share one worn circuit for everything. We review the panel, add a line if the new load would be too much, and quote that first. New circuits and wiring in a damp space usually call for a permit plus an inspection, and we file it where needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to light a basement in Ludlow?',
-        a: 'Expect the number to depend on how many fittings, where they go, a bare or finished ceiling and whether a new circuit joins in. After we look, you get one flat figure, and nothing starts until you sign off. Qualifying homeowners can finance it.',
+        a: 'Expect the number to depend on how many fittings you want, where they go, whether the ceiling is bare or finished and whether a new circuit joins in. Once we have looked at all of that, you get one flat figure, nothing starts until you sign off, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does a basement lighting job in Ludlow take?',

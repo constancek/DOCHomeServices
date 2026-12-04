@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Wilder are condos and apartments, more than half in buildings of five or more units by Census figures, so a disconnection here often begins at one jaw of a shared meter bank. Duke Energy Kentucky leaves that position dead until our licensed electrician corrects the owners’ equipment and, in most cases, an inspector clears it. With a median build year of 1992, worn-out gear is rare; impact damage, a cooked lug or work nobody permitted is likelier. We diagnose, then write the price down.',
+    'Most homes in Wilder are condos and apartments, more than half in buildings of five or more units by Census figures, so a disconnection here often begins at one jaw of a shared meter bank. Duke Energy Kentucky leaves that position dead until our licensed electrician corrects the owners’ equipment and, in most cases, an inspector clears it. With a median build year of 1992, worn-out gear is rare; impact damage, a cooked lug or work nobody permitted is likelier, and each of those calls for a different repair. So we diagnose the cause at that meter position first, then write the price down before the repair begins.',
   emergencyParagraph:
-    'When the meter bank goes dead in Wilder, every unit on it loses heat, cooling and the sump pump, and the damage grows daily. A meter box hanging loose from the wall is not something to inspect up close. For a fallen wire, 911 and the utility get the first call. Same-day visits cover most calls, weekends too.',
+    'When the meter bank goes dead in Wilder, every unit on it loses heat, cooling and the sump pump, and the damage grows daily. Keep your distance from a meter box hanging loose from the wall rather than inspecting it up close, and if a wire has fallen, 911 and the utility get the first call. Once the scene is safe, same-day visits cover most calls, weekends too.',
   commonIntro:
     'Across the condo buildings, apartments and houses of Wilder, these are the faults behind most cut services we see:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wilder: LocationServiceCopy = {
     },
     {
       q: 'Who handles a power cut in a rented condo in Wilder?',
-      a: 'The owner books it. Tenants in Kentucky should tell the landlord about the dead service, or the notice the utility left, by letter or text they can keep. Residents of a managed building go through the office instead. Whoever owns the unit hires us, and they see our price before we start.',
+      a: 'The owner of the unit books it. If you rent in Kentucky, tell your landlord about the dead service, or about the notice the utility left, by letter or text you can keep, so there is a record of when they heard. Residents of a managed building go through the office instead. Whoever owns the unit is the one who hires us, and they see our price before we start.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Wilder',
-        body: 'In Wilder, an owner calling about a dark condo wants the fix and the inspector lined up together, so our electrician surveys everything on the owner’s side. That covers the service head and riser, the conductors down to the meter bank, the jaws of the affected position, the unit panel and the ground clamps and bonding jumpers. It tells us whether the job is a riser, a meter position or a panel and which permit applies. Weak grounding gets corrected while we are there, since the inspector checks it, and the inspection is requested the day you approve. After the utility re-energises, we bring breakers up singly and leave notes.',
+        body: 'In Wilder, an owner calling about a dark condo wants the fix and the inspector lined up together, so our electrician surveys everything on the owner’s side. That covers the service head and riser, the conductors down to the meter bank, the jaws of the affected position, the unit panel and the ground clamps and bonding jumpers. The survey tells us whether the job is a riser, a meter position or a panel and which permit applies. Weak grounding gets corrected while we are there, since the inspector checks it, and the inspection is requested the day you approve. After the utility re-energizes, we bring breakers up singly and leave notes.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Wilder',
@@ -37,7 +37,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Wilder',
-        body: 'A condo in Wilder that changed hands slowly, or a house between owners, can sit without power long enough that the service needs a careful going-over before reconnection. Gear from the 1990s usually clears with a brief inspection. When a panel has to go anyway, putting back the same equipment and fitting a modern service sized for the unit cost close to the same labour and permit, and you see both figures.',
+        body: 'A condo in Wilder that changed hands slowly, or a house between owners, can sit without power long enough that the service needs a careful going-over before reconnection. How much work that turns into depends on the age of the gear. Equipment from the 1990s usually clears with a brief inspection. When a panel has to go anyway, putting back the same equipment and fitting a modern service sized for the unit cost close to the same labor and permit, and you see both figures before choosing.',
       },
     ],
     whyTitle: 'Why Condo Owners and Homeowners in Wilder Choose Us for Disconnection Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Down in the valley below Price Hill, next to the Mill Creek, the homes of Lower Price Hill are old and pressed close together. The Census median build year is 1938, roughly two homes in three were up by 1939, and nearly all are attached houses, two-family houses or small walk-ups. With more than eight in ten households renting, this page talks to tenants as much as owners. The water gets shut off first, and the owner signs off on a flat price before any repair.',
+    'Down in the valley below Price Hill, next to the Mill Creek, the homes of Lower Price Hill are old and pressed close together. The Census median build year is 1938, roughly two homes in three were up by 1939, and nearly all are attached houses, two-family houses or small walk-ups. With more than eight in ten households renting, this page talks to tenants as much as owners. Whoever calls, the water gets shut off first, and the owner signs off on a flat price before any repair.',
   emergencyParagraph:
-    'When one household lives over another, a split pipe or a clogged stack dumps water or sewage on the family underneath, worsening by the hour. Keep little ones clear of any backup. NOAA normals count about 100 freezing nights a year, rough on pipe this old. Most calls in Lower Price Hill get a plumber that day, Sundays too.',
+    'When one household lives over another, a split pipe or a clogged stack dumps water or sewage on the family underneath, and it gets worse by the hour, so keep little ones clear of any backup. Winter adds to the risk, with NOAA normals counting about 100 freezing nights a year, which is rough on pipe this old. Most calls in Lower Price Hill get a plumber that day, Sundays too.',
   commonIntro:
     'Between State Avenue, Eighth Street and Oyler Park, most homes in Lower Price Hill are rented units in old attached buildings, and these emergencies reach us most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Lower Price Hill',
-        body: 'Most homes in Lower Price Hill date from before the war, and supply pipe of that vintage gives way at rusted threads and tired joints, worst of all along outside walls in a freeze. With so many homes sharing floors and walls, a rupture rarely stays put. Water finds the ceiling underneath, the wiring and the next unit within hours. Our plumber shuts the supply, opens the wall where it broke, replaces that run and tests the lines, then tells the owner which stretches need insulation. Tenants hear plainly what went wrong.',
+        body: 'Most homes in Lower Price Hill date from before the war, and supply pipe of that vintage gives way at rusted threads and tired joints, worst of all along outside walls in a freeze. With so many homes sharing floors and walls, a rupture rarely stays put, and within hours the water finds the ceiling underneath, the wiring and the next unit. Our plumber shuts the supply, opens the wall where it broke, replaces that run and tests the lines, then tells the owner which stretches need insulation before the next freeze. Tenants caught up in it hear plainly what went wrong.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Lower Price Hill',
-        body: 'The typical backup in these walk-ups starts with a shared stack that plugs and pushes waste into the bottom unit’s tub or toilet. We open it up and send a camera along it when it keeps recurring. A heater leaking at its base, or a whole building without hot water, gets a repair or a same-day replacement. A toilet running nonstop and pressure vanishing through the building count as emergencies here as well. Safe, working water comes back first, and then the owner approves the lasting repair.',
+        body: 'The typical backup in these walk-ups starts with a shared stack that plugs and pushes waste into the bottom unit’s tub or toilet, and when it keeps recurring, we open the stack and send a camera along it to find out why. Water heaters bring the other big calls: a heater leaking at its base, or a whole building without hot water, gets a repair or a same-day replacement. A toilet running nonstop and pressure vanishing through the building count as emergencies here as well. Safe, working water comes back first, and then the owner approves the lasting repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Lower Price Hill',

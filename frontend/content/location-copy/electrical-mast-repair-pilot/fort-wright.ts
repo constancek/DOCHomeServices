@@ -32,11 +32,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Fort Wright',
-        body: 'In Fort Wright, calls about bent masts stack up after rough storms. The pole is planted to hold, so a limb lying across the service drop drags the house end downward and the mast takes the bend. Strong wind does it slowly. As the pipe goes out of plumb, it opens the roof seal and loosens the bracket carrying the drop, water seeps in, and the utility keeps it shut off. Storm damage to your side goes to your homeowner’s insurance company, not the utility. Afterward, check from the curb that the pipe is upright, the weatherhead hugs the wall and the meter box sits flush.',
+        body: 'In Fort Wright, calls about bent masts stack up after rough storms. The pole is planted to hold, so when a limb lies across the service drop, the house end gets dragged down and the mast takes the bend, and strong wind can bend it slowly too. As the pipe tips out of plumb, the roof seal opens and the bracket carrying the drop loosens, water seeps in, and the utility keeps the power off. Your homeowner’s insurance company, not the utility, is the one to contact about storm damage on your side. After the storm, stand at the curb and check that the pipe is upright, the weatherhead hugs the wall and the meter box sits flush.',
       },
       {
         title: 'The Utility’s Side and Yours in Fort Wright',
-        body: 'On every house here, ownership changes where the utility’s line from the pole ties on. The line and the meter are the utility’s. The mast, weatherhead, riser, cable and meter box belong to the person who owns the house. The utility switches the service off, we do the work in what’s usually a single day, an inspector looks it over, and then the utility switches it back on. The permit goes in when you book.',
+        body: 'On every house here, ownership changes where the utility’s line from the pole ties on. The line and the meter stay the utility’s, and the mast, weatherhead, riser, cable and meter box belong to whoever owns the house. Work on the owner’s part happens between two utility visits, one to switch the service off and one to switch it back on, with our repair, usually a single day, and an inspector’s look in the middle. The permit goes in when you book so the second visit isn’t held up.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Mast Repair',
@@ -45,7 +45,7 @@ export const fortWright: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a service mast in Fort Wright?',
-        a: 'Your price is one flat figure based on what the inspection finds. Repairing a sound mast is a much lighter job than replacing one, and the amount of cable and flashing involved and the permit adjust it. Homeowners who qualify can finance. You see and approve the figure before we start.',
+        a: 'Your price is one flat figure set by what the inspection finds, and nothing starts until you have seen and approved it. A sound mast that only needs repair is a much lighter job than a replacement, and the length of cable, the flashing and the permit move the figure from there. Homeowners who qualify can finance.',
       },
       {
         q: 'How long does it take to replace a mast in Fort Wright?',

@@ -4,7 +4,7 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'Arlington Heights is a small village wrapped by the lanes of I-75, and close to two in three of its homes date from 1939 or earlier, by Census figures. Under houses that age, the pipe to the street is often the clay or cast iron it started with, and roots, rust and settling have had generations of access. Just over half the households rent, so landlords call us often. Before any shovel goes in, you see what our camera saw and sign off on a fixed written price.',
   emergencyParagraph:
-    'Sewage spreading over a basement in Arlington Heights is a hazard first, and the people most at risk are infants, young kids and anyone with a weakened immune system, so keep them clear. Hold off on the dishwasher, showers and flushing until the blockage is out. We reach most sewer emergencies here that same day, weekend or not.',
+    'Sewage spreading over a basement in Arlington Heights is a hazard first, and the people most at risk are infants, young kids and anyone with a weakened immune system, so keep them clear of the area. Until the blockage is out, water from the dishwasher, a shower or a flush has nowhere to go but back into that basement, so hold off on all three. We reach most sewer emergencies here that same day, weekend or not.',
   commonIntro:
     'A worn-out lateral under an older house in Arlington Heights usually gives itself away like this:',
   localFaqs: [

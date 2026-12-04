@@ -35,12 +35,12 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Dent',
-        body: 'In a two-story room the warm air rises straight to the peak, and the sofa down below sits in the cool layer. Through winter, run the fan clockwise and slow. It sends that warmth down along the walls, the great room evens out, and the heat pump or furnace catches a break. Around four in ten homes in Dent heat with electricity, and it works the same way for either. A well-anchored fan runs safely in both directions.',
+        body: 'In a two-story room the warm air rises straight to the peak, and the sofa down below sits in the cool layer. Through winter, run the fan clockwise and slow, and it sends that warmth down along the walls, so the great room evens out and the heat pump or furnace catches a break. Around four in ten homes in Dent heat with electricity, and the trick works the same way whichever system you have. A well-anchored fan runs safely in both directions.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Ceiling Fans',
     whyParagraph:
-      'A tall room makes a small wobble big at the end of the rod. So our licensed electricians look behind the canopy first, say when balancing will do, and fasten and wire each fan to code at an agreed figure.',
+      'In a tall room, a small wobble grows big at the end of the rod, so our licensed electricians look behind the canopy first, say when balancing will do, and fasten and wire each fan to code at an agreed figure.',
     sharedFaqs: [
       {
         q: 'What does it cost to install a ceiling fan in Dent?',

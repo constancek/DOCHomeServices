@@ -4,7 +4,7 @@ export const kenwood: LocationServiceCopy = {
   localParagraph:
     'In Kenwood, a stubborn drain most often turns up in a house from the 1960s or 1970s whose sewer pipe has sat under the yard while the shade trees above it filled out. Census figures put the median home at 1967, and close to four in ten households rent, many in condo and apartment buildings sharing one riser. Owners tend to fight roots, and buildings fight a clog that wanders between units. We find the cause, and you okay a fixed price before any cable goes down.',
   emergencyParagraph:
-    'Once sewage reaches a basement or a ground-floor tub, keep toddlers and anyone with a fragile immune system well clear of it. Drywall and carpet wick it up more the longer it waits. Leave the dishwasher and toilets alone until the main is open. Most of these get cleared that same day in Kenwood, Saturday and Sunday calls included.',
+    'Once sewage reaches a basement or a ground-floor tub, keep toddlers and anyone with a fragile immune system well clear of it. Drywall and carpet wick it up more the longer it waits. Until the main is open, leave the dishwasher and toilets alone, since anything they send down adds to the backup. Most of these get cleared that same day in Kenwood, Saturday and Sunday calls included.',
   commonIntro:
     'Mid-century houses and condo buildings in Kenwood tend to signal drain trouble in these ways.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Kenwood',
-        body: 'In Kenwood, kitchen lines clog on grease, food scraps and whatever the disposal grinds, and in a condo building that buildup can sit in a branch several units share. Bathrooms clog on hair and soap scum, usually at the tub or shower first. The main line is the one every drain empties into, and in houses from this era it may run a fair way under the yard. If the sink, tub and toilet all slow together, look to the main. Pulling the hair out of the strainer and trying a plunger can help with one slow drain. A full cleaning takes the buildup out and keeps odors away.',
+        body: 'In Kenwood, kitchen lines clog on grease, food scraps and whatever the disposal grinds, and in a condo building that buildup can sit in a branch several units share. Bathrooms clog on hair and soap scum, usually at the tub or shower first. The main line is the one every drain empties into, and in houses from this era it may run a fair way under the yard, so if the sink, tub and toilet all slow together, look to the main. For a single slow drain, pulling the hair out of the strainer and trying a plunger can help, but a full cleaning is what takes the buildup out and keeps odors away.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Kenwood',
-        body: 'Diagnosis comes before any tool leaves the van. A stoppage that sits deep, returns or slows two fixtures at once earns a camera run so we can see what and where it is. The cable takes care of a plug at a single point. Jetting, a high-pressure water stream that scrapes the pipe wall, is our answer for greasy runs, chronic clogs and mains. Pipe of this vintage can admit roots or settle into a low spot, and the screen shows which. Broken pipe gets priced on its own as a repair. We test the flow and can book an annual cleaning.',
+        body: 'Diagnosis comes before any tool leaves the van. A stoppage that sits deep, returns or slows two fixtures at once earns a camera run so we can see what and where it is, and what we find decides the tool. The cable takes care of a plug at a single point, while jetting, a high-pressure water stream that scrapes the pipe wall, is our answer for greasy runs, chronic clogs and mains. Pipe of this vintage can admit roots or settle into a low spot, and the screen shows which. If the camera turns up broken pipe, that gets priced on its own as a repair. Once the line is clear, we test the flow and can book an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Kenwood',
-        body: 'Drain chemicals bought at a store cut only a small opening, so the clog that remains catches the next round of grease or hair. They also eat away at pipe over time, and the lines in a lot of houses here are already decades in. In a shared building, they can end up in a neighbor’s line. We clear clogs with a cable or with water and leave nothing corrosive behind.',
+        body: 'Drain chemicals bought at a store cut only a small opening, so the clog that remains catches the next round of grease or hair. They also eat away at pipe over time, which matters in Kenwood because the lines in a lot of houses here are already decades in, and in a shared building they can end up in a neighbor’s line. We clear clogs with a cable or with water instead, and leave nothing corrosive behind.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Kenwood Choose Us for Drain Cleaning',
@@ -50,7 +50,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How often should I schedule drain cleaning in Kenwood?',
-        a: 'About once a year is right for most homes. If your house dates from the 1960s with large trees near the sewer line, your household is big or one drain keeps clogging, plan on more often. We can set a yearly visit for you.',
+        a: 'About once a year is right for most homes. If your house dates from the 1960s with large trees near the sewer line, roots get a head start, and a big household or one drain that keeps clogging also calls for more frequent visits. We can set a yearly visit for you so it doesn’t slip.',
       },
       {
         q: 'What is behind clogs that keep coming back?',

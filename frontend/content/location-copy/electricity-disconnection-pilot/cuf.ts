@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Once a rental in CUF has a red tag on it, nobody gets power back until a licensed electrician puts the fault right and an inspector, nearly always, approves the job. By Census figures, roughly four homes in ten here were built in 1939 or earlier and better than eight in ten are rented. Old houses carved into flats tend to hide original panels, meter sockets that have run hot for years and grounding nobody has touched in decades. The owner gets our findings and a written figure first.',
+    'Once a rental in CUF has a red tag on it, nobody gets power back until a licensed electrician puts the fault right and an inspector, nearly always, approves the job. By Census figures, roughly four homes in ten here were built in 1939 or earlier and better than eight in ten are rented. Old houses carved into apartments tend to hide original panels, meter sockets that have run hot for years and grounding nobody has touched in decades. Since most of these buildings are rentals, the owner gets our findings and a written figure first.',
   emergencyParagraph:
-    'When the power goes off in a building in CUF, tenants lose heat, cooling and the sump pump all at once, and the bill for damage mounts quickly. Walk well around a meter box pulled off the brick. Downed wires call for 911 first and then Duke Energy Ohio. Our electricians reach most disconnection calls the same day, weekends included.',
+    'When the power goes off in a building in CUF, tenants lose heat, cooling and the sump pump all at once, and the bill for damage mounts quickly. Until we get there, walk well around a meter box pulled off the brick, and for downed wires call 911 first and then Duke Energy Ohio. Our electricians reach most disconnection calls the same day, weekends included.',
   commonIntro:
     'Across the two-families, small apartment buildings and older single houses of CUF, a service usually goes dead or stays dead for one of these reasons:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in CUF',
-        body: 'In a neighborhood this old, utility crews tag services for bare conductors, absent grounding, worn-out panels and sockets that have been running hot. The tag is a firm no to switching the building back on. Sweeping up burnt bits or screwing a cover back on changes nothing. Only a licensed electrician correcting the cause, followed by a passed inspection, gets it removed. Whatever the crew left on the door, a tag, hanger or note, give it to us, because the reason is normally written right there. Meter locks are off limits. Breaking one is a crime under Ohio law and sends power into a service already judged unsafe.',
+        body: 'In a neighborhood this old, utility crews tag services for bare conductors, absent grounding, worn-out panels and sockets that have been running hot, and the tag is a firm no to switching the building back on. Sweeping up burnt bits or screwing a cover back on changes nothing, since only a licensed electrician correcting the cause, followed by a passed inspection, gets it removed. Whatever the crew left on the door, a tag, hanger or note, give it to us, because the reason is normally written right there. Leave any meter lock alone as well: breaking one is a crime under Ohio law and sends power into a service already judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in CUF',
-        body: 'A flat or house that stayed empty for a long time between tenants gets extra care, because in housing this old the panel and grounding may be far from current code. Sometimes a brief inspection settles it, and sometimes it turns into a panel replacement. The permit, inspection and labour cost the same either way, so we quote a like-for-like rebuild and a modern service together.',
+        body: 'A flat or house that stayed empty for a long time between tenants gets extra care, because in housing this old the panel and grounding may be far from current code. Sometimes a brief inspection settles it, and sometimes it turns into a panel replacement. The permit, inspection and labor cost the same either way, so we quote a like-for-like rebuild and a modern service together and let you compare them.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in CUF Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const cuf: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to restore a disconnected service in CUF?',
-        a: 'The fault sets the price. A single scorched socket on a two-family is a small bill beside a new service for a whole building. Diagnosis first, then one fixed figure in writing before work, with utility charges left on the utility’s bill. Qualifying homeowners can finance.',
+        a: 'The fault sets the price, so the range is wide: a single scorched socket on a two-family is a small bill beside a new service for a whole building. We diagnose first, then give you one fixed figure in writing before work starts, and any utility charges stay on the utility’s bill rather than ours. Qualifying homeowners can finance.',
       },
       {
         q: 'How soon can the power come back to a building in CUF?',
@@ -54,7 +54,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to turn the service back on myself in CUF?',
-        a: 'No. Until the utility removes it, that lock stays, and Ohio counts breaking it as a criminal offence. The power was cut over equipment someone judged unsafe, so forcing it back on before a repair and inspection puts every tenant in the building at risk of a fire.',
+        a: 'No. That lock stays until the utility removes it, and Ohio counts breaking it as a criminal offense. The power was cut over equipment someone judged unsafe, so forcing it back on before a repair and inspection puts every tenant in the building at risk of a fire.',
       },
     ],
   },

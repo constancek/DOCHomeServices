@@ -31,16 +31,16 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Delhi Hills',
-        body: 'A single problem room gets its own wall unit and outside unit, which is single-zone. Two or more rooms can hang off one outside unit as multi-zone. Sizing is done room by room from the heat each one gains in a Cincinnati summer, because an oversized unit cycles too often and leaves the air damp. Wall units mount high on open wall. On a sloping lot, the outside unit needs a level pad or a bracket with clearance on all sides. The copper and drain run through a modest hole under trim, and the system is wired to its own breaker.',
+        body: 'A single problem room gets its own wall unit and outside unit, which is called single-zone, while two or more rooms hanging off one outside unit make a multi-zone system. Either way, sizing is done room by room from the heat each one gains in a Cincinnati summer, because an oversized unit cycles too often and leaves the air damp. Wall units mount high on open wall, and on a sloping lot the outside unit needs a level pad or a bracket with clearance on all sides. Between the two, the copper and drain run through a modest hole under trim, and the system is wired to its own breaker.',
       },
       {
         title: 'Financing a Mini-Split in Delhi Hills',
-        body: 'Financing covers a ductless system for a house in Delhi Hills. The credit answer is instant, and you can pay the balance down early at no extra cost. You accept one flat figure before any work, and the financed amount is exactly that figure. A single lower-level wall unit qualifies, and so does a multi-zone layout that runs from the walkout up to the bedrooms.',
+        body: 'Financing covers a ductless system for a house in Delhi Hills, whether that is a single lower-level wall unit or a multi-zone layout that runs from the walkout up to the bedrooms. The credit answer is instant, and you can pay the balance down early at no extra cost. Before any work, you accept one flat figure, and the financed amount is exactly that figure, so the loan matches the quote to the dollar.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Sloping lots and walkout basements across Delhi Hills are familiar ground for routing copper and setting outside units. Our technicians hold licenses and insurance and have cleared background checks and drug screens, and one family has run us since 1993.',
+      'Sloping lots and walkout basements across Delhi Hills are familiar ground for routing copper and setting outside units. The technicians who do it, sent by a business one family has run since 1993, hold licenses and insurance and have cleared background checks and drug screens.',
     sharedFaqs: [
       {
         q: 'How much does a ductless install cost in Delhi Hills?',

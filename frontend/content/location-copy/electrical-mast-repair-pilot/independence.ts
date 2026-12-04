@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Independence',
-        body: 'On newer houses too, the mast is the soft spot when a limb comes down across the wires. The pole shrugs it off and the pipe at your roofline folds. Hard wind gets there slowly. Once the seal where the mast passes through the shingles cracks, or the hook holding the wires pulls out, rain follows, and the utility stays away until it’s fixed. Your homeowner’s insurance, not the utility, is where storm damage on your side goes. After a blow in Independence, walk out front and make sure the mast is straight, the weatherhead hugs the wall and the meter box sits flat.',
+        body: 'Even on newer houses, the mast gives first when a limb comes down across the wires, because the pole shrugs it off and the pipe at your roofline folds. Hard wind gets there slowly. Once the seal where the mast passes through the shingles cracks, or the hook holding the wires pulls out, rain follows, and the utility stays away until the mast is fixed. If the storm damage is on your side, take it to your homeowner’s insurance, not the utility. After a blow in Independence, walk out front and make sure the mast is straight, the weatherhead hugs the wall and the meter box sits flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Independence',

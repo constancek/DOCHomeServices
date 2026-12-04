@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Much of Hyde Park, up on its plateau, was built before the Second World War. Just over half of its housing dates from 1939 or earlier, Census figures show, which means cast-iron soil stacks, galvanized risers spliced to copper by past owners and joints nobody has looked at in decades. A third of the units are in buildings with five or more apartments, so one failed riser can mark several ceilings. Our plumber shows you what gave out and prices it in writing before a single cut.',
   emergencyParagraph:
-    'When a copper or galvanized line splits inside an old wall in Hyde Park, it soaks floorboards and the room below until somebody turns the main. Soaked walls grow mold, and residents with asthma feel it first. Cincinnati’s January lows average about 23°F, so pipe along an exterior wall can freeze. Most burst pipes get same-day help, weekends included.',
+    'When a copper or galvanized line splits inside an old wall in Hyde Park, it soaks floorboards and the room below until somebody turns the main, and walls left soaked grow mold that residents with asthma feel first. Winter adds its own risk, because Cincinnati’s January lows average about 23°F and pipe along an exterior wall can freeze and split the same way. Most burst pipes get same-day help, weekends included.',
   commonIntro:
     'Owners of the older houses and apartment buildings in Hyde Park usually spot pipe failure through one of the following.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Hyde Park',
-        body: 'Time and rust do most of the damage. Cast-iron soil stacks in the pre-war houses scale up inside, thin along the bottom and eventually split at a seam or hub. Galvanized risers close down the same way, which is why an upstairs shower loses pressure before the kitchen does. Where past owners joined copper straight to galvanized, the junction corrodes faster than either metal. Harsh store-bought drain cleaners chew on old iron, too. In the apartment buildings, stiff shutoffs and joints buried in shared walls lead the list. We match the repair to the cause, so we confirm the cause first.',
+        body: 'Time and rust do most of the damage. Cast-iron soil stacks in the pre-war houses scale up inside, thin along the bottom and eventually split at a seam or hub. Galvanized risers close down the same way, which is why an upstairs shower loses pressure before the kitchen does. Where past owners joined copper straight to galvanized, the junction corrodes faster than either metal, and harsh store-bought drain cleaners speed up what rust has already started in old iron. In the apartment buildings, stiff shutoffs and joints buried in shared walls lead the list. A split hub and a corroded junction need different fixes, so we confirm the cause before matching the repair to it.',
       },
       {
         title: 'Pipe Repair or Replacement in Hyde Park',

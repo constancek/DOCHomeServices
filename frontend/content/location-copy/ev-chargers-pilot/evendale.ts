@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Evendale',
-        body: 'Build year doesn’t settle capacity, since the demand calculation does. Space to spare means one new breaker serving the charger alone. No spare space means pricing two answers, load management against a panel or service upgrade, and letting you pick. After we pull the permit, The Inspection Bureau, Inc. inspects the finished work for the village. The village’s contractor forms are on us as well.',
+        body: 'Build year doesn’t settle capacity; the demand calculation does. If the panel has space to spare, one new breaker serves the charger alone. If it doesn’t, we price two answers, load management against a panel or service upgrade, and let you pick. Either way we pull the permit and take care of the village’s contractor forms, and The Inspection Bureau, Inc. inspects the finished work for the village.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for EV Charger Installation',
@@ -48,11 +48,11 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'How long does an EV charger installation take in Evendale?',
-        a: 'Several hours covers a typical house in the village. Upgrading the service or the panel adds to that. Before tools come out, you get the day’s plan, power shutoff timing included, so the afternoon goes as expected.',
+        a: 'Several hours covers a typical house in the village, though upgrading the service or the panel adds to that. Before tools come out, you get the day’s plan, power shutoff timing included, so the afternoon goes as expected.',
       },
       {
         q: 'Why not install a Level 2 charger yourself in Evendale?',
-        a: 'Breaker and wire must suit the unit, the household’s full demand from furnace, AC and other big appliances has to be calculated, and an inspector must close out the permit. A licensed electrician handles each piece, so the circuit stays safe through long, steady charging.',
+        a: 'Because several things have to be right at once. Breaker and wire must suit the unit, the household’s full demand from furnace, AC and other big appliances has to be calculated, and an inspector must close out the permit. A licensed electrician handles each piece, so the circuit stays safe through long, steady charging.',
       },
     ],
   },

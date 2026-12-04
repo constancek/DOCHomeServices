@@ -4,13 +4,13 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'In Bethel, we meet two sorts of leak, tired galvanized supply in an old village house and a drip in a small apartment block that lands in the flat beneath. By Census figures the middle home dates to 1958, so cast-iron drains and threaded steel lines are routine finds. Renters slightly outnumber owners, and tenants tell management first. Nothing gets cut until you’ve seen the fault and signed off a written flat rate.',
   emergencyParagraph:
-    'Once a line splits, water sheets through plaster and subfloor until the main is turned, so tag that valve. In a block of flats it soaks the neighbours below. Soggy drywall grows mold, rough on anyone with asthma. A burst pipe in Bethel usually gets our plumber the same day, Saturdays and Sundays too.',
+    'Once a line splits, water sheets through plaster and subfloor until the main is turned, so tag that valve now and you’ll find it fast. In a block of flats the same water soaks the neighbors below, and the soggy drywall it leaves grows mold, which is rough on anyone with asthma. A burst pipe in Bethel usually gets our plumber the same day, Saturdays and Sundays too.',
   commonIntro:
     'Around Bethel, these are the giveaways we hear about most.',
   localFaqs: [
     {
       q: 'Who books the plumber when water drips from the flat above mine in Bethel?',
-      a: 'Your landlord or the building manager does. Send a short written note with a photo of the stain, and mention the date it appeared. We fix pipes, not leases. After the owner signs off our flat rate, we start upstairs, since the fault almost always sits in that unit or the riser between you.',
+      a: 'Your landlord or the building manager does. Send a short written note with a photo of the stain, and mention the date it appeared. We fix pipes, not leases, so the owner signs off our flat rate first, and then we start upstairs, since the fault almost always sits in that unit or the riser between you.',
     },
     {
       q: 'Why has the shower pressure faded in my older place in Bethel?',
@@ -29,7 +29,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Bethel',
-        body: 'Age explains most failures here. A quarter of the housing predates 1940 and another quarter came before 1960, so threaded galvanized supply that corrodes inward and cast-iron waste lines that scale and split are both common. In apartment blocks around Bethel, the weak points are compression nuts, angle stops and the odd riser joint, quietly wetting a ceiling below for weeks. A run tucked against an uninsulated exterior wall can freeze when January sinks toward its 23°F average low. Caustic cleaners from the store finish off thin drain pipe. Since each culprit wants a different remedy, we identify it before quoting.',
+        body: 'Age explains most failures here. A quarter of the housing predates 1940 and another quarter came before 1960, so threaded galvanized supply that corrodes inward and cast-iron waste lines that scale and split are both common. In apartment blocks around Bethel, the weak points are compression nuts, angle stops and the odd riser joint, quietly wetting a ceiling below for weeks. A run tucked against an uninsulated exterior wall can freeze when January sinks toward its 23°F average low. Drains have one more enemy, because caustic cleaners from the store finish off thin drain pipe. Each of these culprits wants a different remedy, so we identify it before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Bethel',

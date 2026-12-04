@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Elmwood Place was laid out in 1875, and Census figures say most of its homes went up in 1939 or earlier; nearly two in three are rented, so the owner usually decides. Furnaces sit in old cellars, exhausting into a masonry chimney. Gas is the usual fuel. A high-efficiency unit exhausts through a side wall, drains its condensate, and may leave the water heater needing a flue liner. The price is set first, and if a repair will do, we say so.',
+    'Elmwood Place was laid out in 1875, and Census figures say most of its homes went up in 1939 or earlier; nearly two in three are rented, so the owner usually decides. Gas is the usual fuel, and furnaces sit in old cellars, exhausting into a masonry chimney. That chimney matters when you upgrade, because a high-efficiency unit exhausts through a side wall and drains its condensate, which may leave the water heater needing a flue liner. The price is set first, and if a repair will do, we say so.',
   emergencyParagraph:
-    'A January night near 23F without heat hits babies, older relatives and the sick hardest. If gas is in the air, get out and ring the gas company, leaving switches and the pilot alone. If the CO alarm goes off, get everyone outside first. Cracked heat exchangers stay off. Most calls get same-day replacement when stocked, weekends too.',
+    'A January night near 23F without heat hits babies, older relatives and the sick hardest. If gas is in the air, get out and ring the gas company, leaving switches and the pilot alone, and if the CO alarm goes off, get everyone outside first. A furnace with a cracked heat exchanger stays off until it’s replaced. When the unit is stocked, most calls get same-day replacement, weekends too.',
   commonIntro:
     'Across the village’s pre-war houses and rented two-flats, these are the signs that a furnace in Elmwood Place has run its course:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Elmwood Place',
-        body: 'Paying for the furnace over time is an option. Approval brings an instant credit answer, and you can clear the balance early with no penalty. Since the flat-rate price is settled before work starts, the furnace doesn’t wait on savings when it quits in a cold week. Landlords in Elmwood Place with two or three rentals needing furnaces can roll them into one plan.',
+        body: 'Paying for the furnace over time is an option, with an instant credit answer on approval and no penalty for clearing the balance early. Since the flat-rate price is settled before work starts, the furnace doesn’t wait on savings when it quits in a cold week. Landlords in Elmwood Place with two or three rentals needing furnaces can roll them into one plan.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a new furnace in Elmwood Place?',
-        a: 'One flat figure, written once we’ve looked at the furnace and the cellar, and nothing starts until you agree. Gas or electric, how much heat the house loses, chimney or wall venting, duct changes and the tightness of the cellar stair set it. Owners and landlords can finance it.',
+        a: 'One flat figure, written once we’ve looked at the furnace and the cellar, and nothing starts until you agree. That figure is set by gas or electric, how much heat the house loses, chimney or wall venting, duct changes and the tightness of the cellar stair, since each one changes the work involved. If the total is more than you want to pay at once, owners and landlords can finance it.',
       },
       {
         q: 'When does a furnace in Elmwood Place need replacing instead of repair?',

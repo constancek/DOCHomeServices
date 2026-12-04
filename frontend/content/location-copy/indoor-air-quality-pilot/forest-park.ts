@@ -31,11 +31,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It pays off for households with allergies or asthma, a lower level that smells musty, winter air so dry you get shocks and cracked skin, stale air, pets, or dust that’s back right after cleaning. Skip it when the filter is the problem; swap it before spending more. One stuffy room may only need a portable purifier. If mold traces back to a leak that’s still active, fix the leak first. A gas smell or carbon monoxide alarm isn’t air quality work at all, it’s an emergency. Keeping returns and supply vents unblocked and running bath fans helps a lot between visits.',
+        body: 'It pays off for households with allergies or asthma, a lower level that smells musty, winter air so dry you get shocks and cracked skin, stale air, pets, or dust that’s back right after cleaning. Skip it when the filter is the problem, and swap that before spending more. Some problems call for a different step: one stuffy room may only need a portable purifier, and if mold traces back to a leak that’s still active, the leak gets fixed first. A gas smell or carbon monoxide alarm isn’t air quality work at all, it’s an emergency. Between visits, keeping returns and supply vents unblocked and running bath fans helps a lot.',
       },
       {
         title: 'Humidity and Filtration for Homes in Forest Park',
-        body: 'Forest Park sits in the humid Ohio Valley, and winter heat dries the air, while a split-level’s lower floor tends to stay damp through both. A dehumidifier on the HVAC system keeps that floor and the summer air drier. A humidifier on the furnace or air handler eases the heating season. A whole-home purifier or media filter removes airborne bacteria and mold spores from each ducted room.',
+        body: 'Forest Park sits in the humid Ohio Valley, and winter heat dries the air, while a split-level’s lower floor tends to stay damp through both. The fixes ride on the system you already have. A dehumidifier on the HVAC system keeps that floor and the summer air drier, and a humidifier on the furnace or air handler eases the heating season. On the same ducts, a whole-home purifier or media filter removes airborne bacteria and mold spores from each ducted room.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Indoor Air Quality',
@@ -48,11 +48,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'What are the warning signs of bad air at home?',
-        a: 'Allergies that act up indoors, a stale or musty smell, dust coming back fast, condensation on the inside of windows, and skin that dries and cracks once the heat is on. On a lower level, a damp smell that never leaves is usually the first one people notice.',
+        a: 'The common signs are allergies that act up indoors, a stale or musty smell, dust coming back fast, condensation on the inside of windows, and skin that dries and cracks once the heat is on. On a lower level, a damp smell that never leaves is usually the first one people notice.',
       },
       {
         q: 'How often should the filter on my system be changed?',
-        a: 'When it looks dirty. Pets, a stretch of hard heating or cooling, and a busy household all clog it faster. Pull it every so often and look at it against a light. Renters should check with the landlord, since some leases put the filter on the tenant.',
+        a: 'When it looks dirty. Pets, a stretch of hard heating or cooling, and a busy household all clog it faster, so there’s no fixed calendar. Pull it every so often and look at it against a light; if light barely comes through, it’s time. Renters should check with the landlord, since some leases put the filter on the tenant.',
       },
     ],
   },

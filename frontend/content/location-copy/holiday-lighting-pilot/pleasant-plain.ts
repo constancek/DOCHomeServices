@@ -31,7 +31,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Pleasant Plain',
-        body: 'Tall gables on old houses, cold rungs and wet shingles make up the risky part of decorating, and our crew carries that risk for you. When frost turns to ice along a roof edge, climbing ends for everyone, us included, so booking early pays off. NOAA counts about 100 nights a year at or below freezing across this region, and our schedule fills from November. First comes a visit and a sketch of the design, then a price for you to sign off on, then install day. Each clip gets fastened tight enough to ride out a winter storm.',
+        body: 'Tall gables on old houses, cold rungs and wet shingles make up the risky part of decorating, and our crew carries that risk for you. When frost turns to ice along a roof edge, climbing ends for everyone, us included, and NOAA counts about 100 nights a year at or below freezing across this region, so booking early pays off, especially with our schedule filling from November. Once you have a date, we come for a visit and a sketch of the design, then give you a price to sign off on, and then comes install day, when each clip gets fastened tight enough to ride out a winter storm.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Pleasant Plain',

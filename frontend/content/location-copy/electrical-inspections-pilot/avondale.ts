@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale inspections are mostly in two-families and three- and four-unit buildings, which make up a big share of the housing here. Census figures put 43.0% of homes at 1939 or earlier, with a lot more from the 1940s through the 1970s. In the oldest buildings we look for cloth wire and ungrounded outlets; in the mid-century ones, panels with too few circuits. With 49.6% of homes on electric heat, we check how hard each panel works in winter. Every finding goes in writing, and repairs are priced first.',
+    'Inspections in Avondale are mostly in two-families and three- and four-unit buildings, which make up a big share of the housing here. Census figures put 43.0% of homes at 1939 or earlier, with a lot more from the 1940s through the 1970s. In the oldest buildings we look for cloth wire and ungrounded outlets, and in the mid-century ones, panels with too few circuits. With 49.6% of homes on electric heat, we also check how hard each panel works in winter. Every finding goes in writing, and repairs are priced first.',
   commonIntro:
     'With 76.1% of Avondale homes rented, most of our inspections are for owners of small multi-unit buildings. The problems we find most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Avondale?',
-        body: 'The findings decide it, not the date on the cornerstone. Loose connections, a breaker that’s worn out, kitchens with no GFCI protection: those are repairs, and most Avondale buildings need some. A unit panel that can’t carry electric heat plus a modern kitchen is a panel replacement. When cloth or knob-and-tube wire still feeds most of a building, we lay a rewire price beside the spot repairs so you can plan by unit. The report belongs to you and any licensed electrician can use it. We pull the permit and arrange the inspection when work needs one.',
+        body: 'The findings decide it, not the date on the cornerstone. Loose connections, a breaker that’s worn out, kitchens with no GFCI protection: those are repairs, and most Avondale buildings need some. The answer changes when the equipment itself falls short. A unit panel that can’t carry electric heat plus a modern kitchen is a panel replacement, and when cloth or knob-and-tube wire still feeds most of a building, we lay a rewire price beside the spot repairs so you can plan by unit. Either way, the report belongs to you and any licensed electrician can use it. When the work you choose needs a permit, we pull it and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Avondale Landlords and Homeowners Call Us',
@@ -40,7 +40,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Avondale?',
-        a: 'We quote one flat rate before the visit. It rises with the number of units and panels, and with the reason: a purchase inspection of a four-family covers far more than checking one unit after a tenant complaint. Financing is available for repairs.',
+        a: 'We quote one flat rate before the visit. It rises with the number of units and panels, and with the reason: a purchase inspection of a four-family covers far more than checking one unit after a tenant complaint. If the inspection turns up repairs, financing is available for them.',
       },
       {
         q: 'What do you check in an Avondale inspection?',

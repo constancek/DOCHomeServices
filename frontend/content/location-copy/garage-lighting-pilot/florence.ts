@@ -27,7 +27,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Florence',
-        body: 'Garages around Florence take well to LED shop fixtures or ceiling panels, plus a utility lamp wherever work gets done. NOAA’s normals at CVG, which sits in Boone County too, count about 100 nights a year at or below freezing, and few garages here have heat, so cold-start ratings steer our choice. The LEDs give bright light on little power, stay cool beside gym gear and go ages between replacements. When one quits, try a new bulb, then the switch, the breaker and any tripped GFCI. Our visit covers how you use the garage, the wiring, placement, mounting, testing and a code check.',
+        body: 'Garages around Florence take well to LED shop fixtures or ceiling panels, plus a utility lamp wherever work gets done. NOAA’s normals at CVG, which sits in Boone County too, count about 100 nights a year at or below freezing, and few garages here have heat, so cold-start ratings steer our choice. The LEDs give bright light on little power, stay cool beside gym gear and go ages between replacements. If one of your existing garage lights quits before then, try a new bulb, then the switch, the breaker and any tripped GFCI. For a new setup, our visit covers how you use the garage, the wiring, placement, mounting, testing and a code check.',
       },
       {
         title: 'Garage Lighting Layouts in Florence',
@@ -35,7 +35,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Florence',
-        body: 'Outdoors, weatherproof lamps above the garage door and a sensor fixture by the walkway help with parking and reaching the door after dark. Should a treadmill keep tripping a circuit the garage shares with the house, we can add a dedicated one and quote that first. Equipment outlets can go in during the same visit, avoiding a second trip and permit. Where a permit applies, we pull it.',
+        body: 'Outdoors, weatherproof lamps above the garage door and a sensor fixture by the walkway help with parking and reaching the door after dark. Inside, a treadmill that keeps tripping a circuit the garage shares with the house is a sign the equipment needs its own, so we can add a dedicated one and quote that first. Equipment outlets can go in during the same visit, avoiding a second trip and permit, and where a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Florence Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the cost of garage lighting in Florence?',
-        a: 'The fixture count, where they mount, how much wiring the job takes and whether a new circuit is added decide it. One fixed figure comes first, and nothing happens until you say yes. Qualifying homeowners can lean on our financing.',
+        a: 'The fixture count, where they mount, how much wiring the job takes and whether a new circuit is added decide it. Once we’ve looked at those, one fixed figure comes first, and nothing happens until you say yes to it. If that figure is more than you want to pay at once, qualifying homeowners can lean on our financing.',
       },
       {
         q: 'How long is a garage lighting install in Florence?',

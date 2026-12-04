@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Most Dillonvale AC calls are in the postwar houses Dillon Builders started putting up in the 1940s. Census figures put nearly three in four homes in the 1940s and 1950s, so central air went in long after the house was framed, often through ducts sized for heat alone. Gas heats most of them, so the indoor coil usually sits on a basement furnace. Nearly every house is detached and owner-occupied, and you get the cause and a set price before any part is ordered.',
+    'Most AC calls in Dillonvale are in the postwar houses Dillon Builders started putting up in the 1940s. Census figures put nearly three in four homes in the 1940s and 1950s, so central air went in long after the house was framed, often through ducts sized for heat alone. Gas heats most of them, which means the indoor coil usually sits on a basement furnace, and that is where we start looking. Nearly every house is detached and owner-occupied, so the person who calls is usually the one paying, and you get the cause and a set price before any part is ordered.',
   emergencyParagraph:
-    'Twenty-one days in an average Cincinnati year reach 90 or above, the National Weather Service reports. Older residents and people with heart or lung trouble feel a dead AC first, and a compact 1950s Dillonvale house gives them no cooler room to move to. We repair central air and heat pumps, most calls the same day, Saturdays and Sundays too.',
+    'Twenty-one days in an average Cincinnati year reach 90 or above, the National Weather Service reports. Older residents and people with heart or lung trouble feel a dead AC first, and a compact 1950s house in Dillonvale gives them no cooler room to move to. So we get to most of those calls the same day, Saturdays and Sundays too, repairing central air and heat pumps alike.',
   commonIntro:
     'Nearly every Dillonvale home is a detached house from the 1940s or 1950s with cooling added later. These are the calls we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A Dillonvale owner can often fix the problem before we would even arrive. A filter gone gray, a thermostat knocked onto heat, or a tripped breaker in the basement panel causes many no-cool calls. Sort those, give it half an hour, and if cold air comes back you can cancel us. Pull grass clippings and branches off the outdoor unit while you’re out there. Book the repair when the outdoor unit buzzes but its blades stay still, or frost builds on the larger copper pipe. Our technician locates the fault, explains it plainly, and starts once you agree to a flat price. We run it afterward to confirm.',
+        body: 'An owner in Dillonvale can often fix the problem before we would even arrive. A filter gone gray, a thermostat knocked onto heat, or a tripped breaker in the basement panel causes many no-cool calls. Sort those, give it half an hour, and if cold air comes back you can cancel us, and while you’re outside, pull grass clippings and branches off the outdoor unit. Book the repair when the outdoor unit buzzes but its blades stay still, or frost builds on the larger copper pipe. Our technician locates the fault, explains it plainly, starts once you agree to a flat price and runs the system afterward to confirm.',
       },
       {
         title: 'Repair or Replace Your AC in Dillonvale?',
-        body: 'Since the 1950s, a typical Dillonvale house has gone through several air conditioners, so the nameplate on the condenser tells you more than the deed. Equipment with years left that lost one motor or switch is worth fixing. An older system needing a compressor, or an indoor coil leaking over the furnace, usually justifies a new one, sized to what the postwar ductwork can actually carry. We take care of the permit for that. Until then, a system short on refrigerant or with a dirty outdoor coil stays on longer each afternoon, and the extra hours land on your electric bill.',
+        body: 'Since the 1950s, a typical house in Dillonvale has gone through several air conditioners, so the nameplate on the condenser tells you more than the deed. Equipment with years left that lost one motor or switch is worth fixing. An older system needing a compressor, or an indoor coil leaking over the furnace, usually justifies a new one, sized to what the postwar ductwork can actually carry, and we take care of the permit for that replacement. Until the decision is made, a system short on refrigerant or with a dirty outdoor coil stays on longer each afternoon, and the extra hours land on your electric bill.',
       },
     ],
     whyTitle: 'Why Dillonvale Homeowners Call Us',

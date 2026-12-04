@@ -27,11 +27,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Forestville, and Where It Doesn’t',
-        body: 'Because houses in Forestville are mostly 1980s and 90s builds with central air, a mini-split here fixes the leftover spaces, like the room above the garage, a deck enclosed as a sunroom, a walk-out lower level, or a bedroom one person keeps cold. We decline the job when the real cause is a return grille starved by a closed door, a filter packed with lint or an attic duct that slipped off its boot, so airflow is checked before pricing. A guest room can rely on a window unit. A central AC near the end of its run may point to AC Installation & Replacement. Every option is priced.',
+        body: 'Because houses in Forestville are mostly 1980s and 90s builds with central air, a mini-split here fixes the leftover spaces, like the room above the garage, a deck enclosed as a sunroom, a walk-out lower level, or a bedroom one person keeps cold. We decline the job when the real cause is a return grille starved by a closed door, a filter packed with lint or an attic duct that slipped off its boot, so airflow is checked before pricing. A guest room can rely on a window unit, and a central AC near the end of its run may point to AC Installation & Replacement instead. Whichever way it goes, every option is priced.',
       },
       {
         title: 'Choosing the Right Mini-Split in Forestville',
-        body: 'For one sunroom or office, single-zone is typical, a lone wall head piped to its own condenser; several rooms can share one multi-zone condenser. Rooms in Forestville are each load-checked for a Cincinnati July, because an oversized head reaches the setpoint, shuts down and leaves humidity behind. Heads mount up near the ceiling, clear of shelving. Condensers sit on a pad or a bracket, and condo owners should confirm with their association where one may go. Copper and the drain exit through one small hole under a cover, and every system has a breaker of its own.',
+        body: 'For one sunroom or office, single-zone is typical, with a lone wall head piped to its own condenser, while several rooms can share one multi-zone condenser. Either way, rooms in Forestville are each load-checked for a Cincinnati July, because an oversized head reaches the setpoint, shuts down and leaves humidity behind. Heads mount up near the ceiling, clear of shelving, and condensers sit on a pad or a bracket; condo owners should confirm with their association where one may go. Between the two, copper and the drain exit through one small hole under a cover, and every system has a breaker of its own.',
       },
       {
         title: 'Financing a Mini-Split in Forestville',

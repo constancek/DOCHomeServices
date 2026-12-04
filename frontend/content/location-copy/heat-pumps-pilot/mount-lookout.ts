@@ -14,7 +14,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'My Mount Lookout basement flooded in July. Can I run the heat pump?',
-      a: 'Don’t turn it on until it has been checked. Mount Lookout was among the East Side neighborhoods hit hardest by the July 2026 flooding and sewer backups, and an air handler or furnace that sat in water can short out or hide damage. We inspect it, test the controls, and tell you plainly what has to be replaced.',
+      a: 'Don’t turn it on until it has been checked. Mount Lookout was among the East Side neighborhoods hit hardest by the July 2026 flooding and sewer backups, and an air handler or furnace that sat in water can short out or hide damage that only shows once it runs. We inspect it, test the controls, and tell you plainly what has to be replaced.',
     },
     {
       q: 'Will I need a permit to replace my Mount Lookout heat pump?',
@@ -37,12 +37,12 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mount Lookout?',
-        body: 'A 1938 house says nothing about the heat pump bolted to it, so read the outdoor unit’s label for its install year. On a younger Mount Lookout system, a pitted contactor or a dead defrost sensor gets fixed and you move on. Refrigerant escaping from a coil, or a compressor that has locked up, is a different conversation; on an older unit we put the replacement cost next to the repair cost and you pick. With dual fuel, a tired heat pump gives itself away when the furnace keeps lighting on mild days.',
+        body: 'A 1938 house says nothing about the heat pump bolted to it, so read the outdoor unit’s label for its install year. On a younger Mount Lookout system, a pitted contactor or a dead defrost sensor gets fixed and you move on. Refrigerant escaping from a coil, or a compressor that has locked up, is a different conversation; on an older unit we put the replacement cost next to the repair cost and you pick. Dual fuel homes get an early warning of their own, because a tired heat pump gives itself away when the furnace keeps lighting on mild days.',
       },
     ],
     whyTitle: 'Why Mount Lookout Homeowners Call Us',
     whyParagraph:
-      'Mount Lookout dual fuel houses need someone who understands both the heat pump and the gas furnace it hands off to, and we service the pair in one trip. Every technician is licensed, insured, background-checked and drug-tested.',
+      'Dual fuel houses in Mount Lookout need someone who understands both the heat pump and the gas furnace it hands off to, and we service the pair in one trip. Every technician is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How is heat pump repair priced in Mount Lookout?',

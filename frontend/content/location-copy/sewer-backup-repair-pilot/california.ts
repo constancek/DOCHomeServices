@@ -4,7 +4,7 @@ export const california: LocationServiceCopy = {
   localParagraph:
     'In California, where the Little Miami meets the Ohio, backups often trace to river silt left in a lateral or the MSD main after high water. A line carrying that sediment keeps draining slowly for weeks, then quits when the household runs a full load. Census figures put the middle house at 1968, and nearly every home is a single detached house with its own pipe out to the street. Footage shows which side of the boundary holds the plug, and you sign a fixed written price before work.',
   emergencyParagraph:
-    'Treat brown water on the basement slab as raw sewage, and send youngsters and animals to the upper floor. Nobody should flush or open a faucet. While it still climbs, shut the house water valve if getting there means no wading. Report it to MSD within 48 hours. Our plumbers reach most such calls the same day, weekends included.',
+    'Treat brown water on the basement slab as raw sewage, and send youngsters and animals to the upper floor. Nobody should flush or open a faucet, since anything sent down the drain adds to what comes up. While it still climbs, shut the house water valve if getting there means no wading, and report it to MSD within 48 hours. Our plumbers reach most such calls the same day, weekends included.',
   commonIntro:
     'Detached houses near the river in California usually show one of these hints before a lateral seals shut.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in California',
-        body: 'A cable spears a thin hole through silt, roots or fat and leaves the bulk behind, so the lateral seals again on the same schedule. A sag keeps holding water no matter how often it is cabled. Homeowners in California who have paid to snake one pipe again and again were really buying a diagnosis that never happened. Footage settles it.',
+        body: 'A cable spears a thin hole through silt, roots or fat and leaves the bulk behind, so the lateral seals again on the same schedule, and a sag keeps holding water no matter how often it is cabled. Homeowners in California who have paid to snake one pipe again and again were really buying a diagnosis that never happened. Camera footage is what settles which problem the line actually has.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Sewer Backup Repair',

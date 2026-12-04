@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the homes in Dayton were built in 1939 or earlier, Census figures show, and the median is 1943. In those houses we still find screw-in fuses, or a little first panel that a string of owners kept hanging circuits from. Homes built since 2000 usually call about a charger or a finished basement instead. About two in five homes are rented. We test the panel, its feed and the meter base, tell you if one breaker would do, and you get the price up front.',
+    'Nearly half the homes in Dayton were built in 1939 or earlier, Census figures show, and the median is 1943. In those houses we still find screw-in fuses, or a little first panel that a string of owners kept hanging circuits from. Homes built since 2000 tend to call for other reasons, usually a charger or a finished basement. About two in five homes are rented, so the call can come from a landlord as easily as an owner. Either way, we test the panel, its feed and the meter base, tell you if one breaker would do, and you get the price up front.',
   emergencyParagraph:
     'If the panel smells burnt, runs hot, hums, shows char or sparks, or a breaker won’t stay on after a reset, we come the same day on most calls, weekends included. Keep clear of a panel that leak or flood water has reached; switch breakers off from a dry spot. For smoke or flame, go outside and call 911.',
   commonIntro:
@@ -14,7 +14,7 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Dayton. Who should book the panel work?',
-      a: 'The owner or property manager books it, and tenants report problems to the landlord in writing. We replace panels, not leases, so we deal with whoever owns the panel. Every price is approved by the owner before the power goes off, and we work around the tenant’s schedule.',
+      a: 'The owner or property manager books it, and tenants report problems to the landlord in writing. Because we replace panels, not leases, we deal with whoever owns the panel, and every price is approved by that owner before the power goes off. The tenant still lives there through the job, so we plan the shutoff around their schedule.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Dayton',
-        body: 'We decide after testing, and the year the house went up doesn’t enter into it. Repairs cover a dead breaker, a single connection that has burned, or a shorted circuit, and the panel stays put. Screw-in fuses, a box crammed past capacity, corrosion left by an old basement leak, or a model nobody makes parts for are reasons to replace. You get both numbers and choose. Two tests are worth doing first. Push a tripped breaker off and back on to see if it holds. Then look for a popped GFCI, because one in a basement or bathroom can kill outlets in other rooms.',
+        body: 'We decide after testing, and the year the house went up doesn’t enter into it. A dead breaker, a single connection that has burned, or a shorted circuit can be repaired with the panel left in place. Screw-in fuses, a box crammed past capacity, corrosion left by an old basement leak, or a model nobody makes parts for are reasons to replace it. You get both numbers and choose between them. Before you call, two tests are worth doing: push a tripped breaker off and back on to see if it holds, then look for a popped GFCI, because one in a basement or bathroom can kill outlets in other rooms.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Dayton',
-        body: 'Size comes from the household’s current use plus what’s planned, like central air or a charger, not from the fuse box on its way out. Older houses here sometimes need a new meter socket or service entrance too, and that enlarges the job. The electric utility owns the meter and handles the disconnect and reconnect. We take out the permit and set up the inspection.',
+        body: 'Size comes from the household’s current use plus what’s planned, like central air or a charger, not from the fuse box on its way out. Older houses here sometimes need a new meter socket or service entrance too, and that enlarges the job. Because the electric utility owns the meter, it handles the disconnect and reconnect, and our side of the coordination is taking out the permit and setting up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We know the old houses, apartments and newer homes of Dayton and the rest of Campbell County. Our licensed, insured electricians are background-checked and drug-tested, and if the work isn’t right, we make it right or you don’t pay.',
+      'We know the old houses, apartments and newer homes of Dayton and the rest of Campbell County, and the electricians we send into them are licensed, insured, background-checked and drug-tested. If the work isn’t right, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a panel replacement cost in Dayton?',
@@ -50,7 +50,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'How can I tell my panel in Dayton is due for replacement?',
-        a: 'Fuses, frequent trips, lights that dim when the air or a big appliance starts, a burning smell, or a panel that’s warm, rusted or full. In houses from before 1940, we often find a panel that was fine for its day and has been stretched far past it.',
+        a: 'The usual signs are fuses, frequent trips, lights that dim when the air or a big appliance starts, a burning smell, or a panel that’s warm, rusted or full. In houses from before 1940, we often find a panel that was fine for its day and has been stretched far past it.',
       },
       {
         q: 'Why can’t I swap my own panel in Dayton?',

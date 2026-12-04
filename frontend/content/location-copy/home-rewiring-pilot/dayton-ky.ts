@@ -12,7 +12,7 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'I rent in Dayton and only have two-prong outlets. Who handles that?',
-      a: 'That falls to the landlord. Put the request in writing and hold onto a copy. A two-prong outlet means no ground on that circuit, which matters for computers and appliances. Owners or managers book us to test and price grounded outlets or a partial rewire; we stay out of lease matters.',
+      a: 'That falls to the landlord, so put the request in writing and hold onto a copy. A two-prong outlet means no ground on that circuit, which matters for computers and appliances. Owners or managers book us to test and price grounded outlets or a partial rewire; we stay out of lease matters.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Dayton',
-        body: 'Testing, not the calendar, settles it. One house in Dayton might need nothing beyond dedicated lines in the kitchen, grounded receptacles where the two-prong ones sit, or a few bad runs pulled out and replaced, all partial work. If the original cloth wire or knob-and-tube feeds most of the rooms, we write a whole-house rewire up beside the partial number, including fresh breakers, an evened-out load and a new panel where the old one can’t carry the extra circuits. A fuse box over healthy wire may need only a panel swap. You choose. Start by checking for a tripped GFCI and whether the breaker holds.',
+        body: 'Testing, not the calendar, settles it. One house in Dayton might need nothing beyond dedicated lines in the kitchen, grounded receptacles where the two-prong ones sit, or a few bad runs pulled out and replaced, all partial work. If the original cloth wire or knob-and-tube feeds most of the rooms, we write a whole-house rewire up beside the partial number, including fresh breakers, an evened-out load and a new panel where the old one can’t carry the extra circuits. A fuse box over healthy wire may need only a panel swap. The choice is yours, and before any testing, start by checking for a tripped GFCI and whether the breaker holds.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Dayton',

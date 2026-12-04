@@ -32,11 +32,11 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Fairfax',
-        body: 'In Fairfax, most of this work follows bad weather. Because the pole is set to hold, a branch dropping across the service drop puts the strain on the house end, and your mast bends. Wind does it gradually. Two places then give way, the seal around the roof hole and the hook where the drop is tied on, and water starts finding its way down. The utility keeps that connection dark. Damage on the homeowner’s side is for your insurer to handle, not the utility. Afterward, a glance from the curb shows whether the mast still stands plumb, the weatherhead sits tight and the meter box hangs level.',
+        body: 'In Fairfax, most of this work follows bad weather. The pole is set to hold, so when a branch drops across the service drop the strain lands on the house end and your mast bends; wind does the same thing gradually. Once the mast leans, two places give way, the seal around the roof hole and the hook where the drop is tied on, and water starts finding its way down. The utility keeps that connection dark, and because the damage sits on the homeowner’s side, your insurer handles the claim, not the utility. After a storm, a glance from the curb shows whether the mast still stands plumb, the weatherhead sits tight and the meter box hangs level.',
       },
       {
         title: 'The Utility’s Side and Yours in Fairfax',
-        body: 'Duke Energy Ohio owns the line from its pole to where it ties onto your house, and the meter. Everything below the tie point belongs to the homeowner, from the steel pipe and weatherhead to the riser, entrance cable and meter box. First the service is cut, then our electricians spend roughly a single day on the work, then the inspector passes it and the power comes back. So we file the permit at booking.',
+        body: 'Duke Energy Ohio owns the line from its pole to where it ties onto your house, and the meter. Everything below the tie point belongs to the homeowner, from the steel pipe and weatherhead to the riser, entrance cable and meter box. The work follows a set order: first the service is cut, then our electricians spend roughly a single day on the repair, then the inspector passes it and the power comes back. Since the power can’t return until that inspection, we file the permit at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Mast Repair',

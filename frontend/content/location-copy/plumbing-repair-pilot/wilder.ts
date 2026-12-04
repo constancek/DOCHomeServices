@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'Wilder sits on the Licking River side of Campbell County, and most of its housing went up in the 1980s and 1990s, with a median of 1992. About three in five units are in buildings of five or more, and most households own. Stacked bathrooms mean a worn toilet seal upstairs can stain a neighbor’s ceiling, so that kind of call is common, along with running toilets and drippy shower valves. We locate the source, show you, and set a flat rate before opening anything.',
+    'Wilder sits on the Licking River side of Campbell County, and most of its housing went up in the 1980s and 1990s, with a median of 1992. About three in five units are in buildings of five or more, and most households own. In those buildings the bathrooms stack one above another, so a worn toilet seal upstairs can stain a neighbor’s ceiling, and that kind of call is common here, along with running toilets and drippy shower valves. We locate the source, show you, and set a flat rate before opening anything.',
   emergencyParagraph:
-    'An overflowing toilet or a split supply line upstairs sends water into the home underneath, and the damage spreads hourly. Close the valve at the fixture or the main, and help elderly neighbors steer clear of wet floors. After the October 25 first freeze, exterior-wall lines are at risk. Most repairs are done the same day, weekend calls included.',
+    'An overflowing toilet or a split supply line upstairs sends water into the home underneath, and the damage spreads hourly, so close the valve at the fixture or the main and help elderly neighbors steer clear of wet floors. After the October 25 first freeze, exterior-wall lines are at risk as well. Most repairs are done the same day, weekend calls included.',
   commonIntro:
     'Shared walls and stacked floors shape the warnings we hear most from homes in Wilder.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Wilder',
-        body: 'A faucet that alone runs weak usually has a clogged aerator, which cleaning fixes. Weak flow everywhere in the home points to the shutoff or line feeding it, and we trace that. A drain that clogs again soon may have a fouled trap or a blockage farther along the shared line. We confirm which, balance pressure where it’s off and offer preventive visits, so the repair holds and the neighbors stay dry.',
+        body: 'When a single faucet runs weak, it usually has a clogged aerator, and cleaning fixes it. Weak flow everywhere in the home points instead to the shutoff or line feeding it, which we trace back. A drain that clogs again soon after clearing may have a fouled trap or a blockage farther along the shared line. We confirm which, balance pressure where it’s off and offer preventive visits, so the repair holds and the neighbors stay dry.',
       },
     ],
     whyTitle: 'Why Residents in Wilder Choose Us for Plumbing Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Most Ross AC calls are for central air in houses from the 1960s and 70s, which Census figures say make up about half the homes here. Those systems are often on their second or third outdoor unit, so we judge what’s sitting in the yard, not the year on the deed. Some homes still heat with fuel oil, and there the AC coil usually shares the furnace blower, so one bad motor stops both. We find the fault and give you the price before we start.',
+    'Most AC calls in Ross are for central air in houses from the 1960s and 70s, which Census figures say make up about half the homes here. Those systems are often on their second or third outdoor unit, so we judge what’s sitting in the yard, not the year on the deed. Some homes still heat with fuel oil, and there the AC coil usually shares the furnace blower, so one bad motor stops both heat and cooling. We find the fault and give you the price before we start.',
   emergencyParagraph:
-    'Heat builds fastest for older Ross residents living alone and for babies in upstairs bedrooms. The National Weather Service counts about 21 days a year at 90 degrees or higher in this area. We repair central air, heat pumps and the coils on oil and gas furnaces, same day on most calls, and Saturdays and Sundays are no different.',
+    'The National Weather Service counts about 21 days a year at 90 degrees or higher in this area, and heat builds fastest for older Ross residents living alone and for babies in upstairs bedrooms. We repair central air, heat pumps and the coils on oil and gas furnaces, same day on most calls, and Saturdays and Sundays are no different.',
   commonIntro:
     'Ross AC calls mostly come from 1960s and 70s houses with central air on a gas, electric or oil system. These problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Ross?',
-        body: 'Judge the equipment, not the house. A Ross ranch from 1972 may have a condenser that went in a few summers ago, and a worn part on that unit is worth fixing. A system well past ten years old with a dead compressor or a large leak is usually better replaced, and since Ross Township has no building department, we take care of the permit. Before it gets that far, the electric bill tells you a lot. A system low on refrigerant or choked with dirt runs much longer to keep up, so a summer bill that climbs while the weather stays steady means it’s time for a look.',
+        body: 'Judge the equipment, not the house. A ranch in Ross from 1972 may have a condenser that went in a few summers ago, and a worn part on that unit is worth fixing. A system well past ten years old with a dead compressor or a large leak is usually better replaced, and since Ross Township has no building department, we take care of the permit. Before it gets that far, the electric bill tells you a lot about how the system is holding up. A unit low on refrigerant or choked with dirt runs much longer to keep up, so a summer bill that climbs while the weather stays steady means it’s time for a look.',
       },
     ],
     whyTitle: 'Why Ross Homeowners Call Us',
@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'Why is my AC blowing warm air in Ross?',
-        a: 'Make sure the thermostat says cool and put in a clean filter. If the outdoor fan isn’t turning, a capacitor or contactor is the likely cause. Ice on the lines points to poor airflow or low refrigerant. In an oil-heat home, a furnace blower that won’t start leaves the coil cold and the rooms warm.',
+        a: 'Start by making sure the thermostat says cool and putting in a clean filter. If the outdoor fan isn’t turning, a capacitor or contactor is the likely cause, while ice on the lines points to poor airflow or low refrigerant. In an oil-heat home, the furnace blower is what moves air across the coil, so one that won’t start leaves the coil cold and the rooms warm.',
       },
     ],
   },

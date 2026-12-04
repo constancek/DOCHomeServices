@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Mount Washington can take a charger, though the panel deserves a careful look first. Census figures put 4,225 of 7,075 homes in the four decades after 1939, and panels from that stretch are often jammed with circuits by now. Overall, 3,992 homes are detached, which simplifies things when the car parks off the street, and 2,778 are rented, leaving owners to decide. Before any quote, we open the panel and run the load, say whether Level 1 covers you, and settle the price.',
+    'Most houses in Mount Washington can take a charger, though the panel deserves a careful look first. Census figures put 4,225 of 7,075 homes in the four decades after 1939, and panels from that stretch are often jammed with circuits by now. Overall, 3,992 homes are detached, which simplifies things when the car parks off the street, and 2,778 are rented, leaving owners to decide. Because the panel is the deciding piece, we open it and run the load before any quote, say whether Level 1 covers you, and settle the price.',
   commonIntro:
     'Post-war houses and apartment buildings make up most of the neighborhood, and these are the situations that usually start a conversation about charging.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mount Washington',
-        body: 'Plenty of drivers between Beechmont and Sutton can skip us. Modest mileage plus a sound outlet near the car means the factory Level 1 cord may keep pace, and we’ll be upfront about it. On 120 volts, it restores range slowly, a handful of miles for every hour. Someone driving downtown daily, heading out through Anderson Township, or parking two EVs at one address usually wants Level 2 with a 240-volt line all its own. Check which other outlets ride that breaker. Extension cords and sockets that are old, loose or warm have no place in a charging setup, and curbside parking rules a home charger out.',
+        body: 'Plenty of drivers between Beechmont and Sutton can skip us, and we’ll be upfront about it. Modest mileage plus a sound outlet near the car means the factory Level 1 cord may keep pace, even though on 120 volts it restores range slowly, a handful of miles for every hour. Someone driving downtown daily, heading out through Anderson Township, or parking two EVs at one address usually wants Level 2 with a 240-volt line all its own. If you stay on the cord, check which other outlets ride that breaker, and keep extension cords and sockets that are old, loose or warm out of the setup entirely. Curbside parking rules a home charger out.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Washington',
-        body: 'Load math decides what the panel can handle. The median build year runs from 1953 to 1976 depending on the part of the neighborhood, and that’s only a clue. Enough capacity earns the charger a circuit of its own, while a shortfall gets a load-management device and an Electrical Panel Replacement or service upgrade priced together for you to pick. IBI reviews and inspects electrical permits inside city limits, and we pull ours and see the final inspection through.',
+        body: 'Load math, not the age of the house, decides what the panel can handle. The median build year runs from 1953 to 1976 depending on the part of the neighborhood, and that only hints at what we’ll find behind the cover. When the calculation shows enough capacity, the charger earns a circuit of its own. When it comes up short, we price a load-management device and an Electrical Panel Replacement or service upgrade side by side so you can pick. Either way the job is permitted: IBI reviews and inspects electrical permits inside city limits, and we pull ours and see the final inspection through.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of a home charger worked out in Mount Washington?',
-        a: 'Pricing is flat, and it comes after we’ve opened the panel. The charger itself, the distance the wire travels from panel to parking spot, and anything the panel needs first determine the figure. Work waits for your approval, and financing can spread the cost for those who want it.',
+        a: 'Pricing is flat, and it comes after we’ve opened the panel, because what we find inside shapes the job. The charger itself, the distance the wire travels from panel to parking spot, and anything the panel needs first determine the figure. Work waits for your approval, and financing can spread the cost for those who want it.',
       },
       {
         q: 'How long will installing a charger take in Mount Washington?',

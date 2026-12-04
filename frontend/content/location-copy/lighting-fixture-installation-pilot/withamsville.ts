@@ -12,7 +12,7 @@ export const withamsville: LocationServiceCopy = {
     },
     {
       q: 'Who fixes a flickering light in my apartment in Withamsville?',
-      a: 'The property owner does, through the office. Put the problem in writing, because changes to fixtures need their okay and they schedule the electrician. Try a fresh bulb in the meantime. Ohio Revised Code section 5321.04 (A)(4) holds landlords to keeping supplied fixtures safe and in working order. We hang lights, not leases.',
+      a: 'The property owner does, through the office. Put the problem in writing, because changes to fixtures need their okay and they schedule the electrician. Ohio Revised Code section 5321.04 (A)(4) holds landlords to keeping supplied fixtures safe and in working order, so the flicker is theirs to fix. A fresh bulb is worth trying in the meantime, and the lease side stays between you and the owner while we handle the wiring.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Withamsville',
-        body: 'We hang first and wire second. Heavy pendants and chandeliers need boxes rated for what they weigh, and a light paired with a fan needs a fan-rated box. Ceilings in the 1940s and 1950s houses here may carry no ground, and some fixtures can’t go up until one is added. The 1980s houses usually have it, though their boxes can be the light-duty kind. Lighting a spot with no fixture means new cable, often a new switch, plus a permit. The finished job is held to code.',
+        body: 'We hang first and wire second, because the box has to carry the fixture before anything else matters. Heavy pendants and chandeliers need boxes rated for what they weigh, and a light paired with a fan needs a fan-rated box. Ceilings in the 1940s and 1950s houses here may carry no ground, and some fixtures can’t go up until one is added, while the 1980s houses usually have it, though their boxes can be the light-duty kind. Lighting a spot with no fixture means new cable, often a new switch, plus a permit. Whatever the house, the finished job is held to code.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Withamsville',
-        body: 'Almost any fixture sold now is built for LED bulbs, which give steady light on less electricity, outlast older bulbs many times over and run cool. An island kitchen does best with two layers, ceiling light for the room and pendants above the counter. Hang the dining light centered on the table, blend ambient and accent light in the living room and give the hallway enough light to see each step.',
+        body: 'Almost any fixture sold now is built for LED bulbs, which give steady light on less electricity, outlast older bulbs many times over and run cool. With the bulb settled, placement does the rest. An island kitchen does best with two layers, ceiling light for the room and pendants above the counter. In the dining room, hang the light centered on the table, blend ambient and accent light in the living room, and give the hallway enough light to see each step.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Light Fixtures',

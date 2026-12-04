@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale is mostly owner-occupied detached houses, and Census figures show more than half of them built before 1960, with a median of 1958. Those basements were finished long after the original wiring went in, so we see bare walls with one receptacle, washers on extension cords and no GFCI below grade. Some of the oldest houses still carry ungrounded two-slot outlets. We put a meter on the device, the circuit and the panel first, say so when a reset does the trick, and agree the price before starting.',
+    'Greendale is mostly owner-occupied detached houses, and Census figures show more than half of them built before 1960, with a median of 1958. Their basements were finished long after the original wiring went in, which is why we so often find bare walls with one receptacle, washers on extension cords and no GFCI below grade. Some of the oldest houses still carry ungrounded two-slot outlets. Before recommending anything, we put a meter on the device, the circuit and the panel, say so when a reset does the trick, and agree the price with you before starting.',
   emergencyParagraph:
-    'A cover plate gone hot, black soot at the slots, popping as a cord goes in, a tingle off a switch, a plug fused to the face or a breaker refusing to latch means we come today, usually same day, weekends included. Use the panel only on dry footing. For smoke or flames, leave the house and dial 911.',
+    'A cover plate gone hot, black soot at the slots, popping as a cord goes in, a tingle off a switch, a plug fused to the face or a breaker refusing to latch means we come today, usually same day, weekends included. Each of those signs points to heat building inside a box or the panel, so until we arrive, touch the panel only while standing on dry footing. For smoke or flames, leave the house and dial 911.',
   commonIntro:
     'In the basements, kitchens and older bedrooms of Greendale, these are the four we fix most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Greendale',
-        body: 'Every GFCI is doing simple bookkeeping. Electricity goes out along the hot wire and should come back along the neutral in the same amount. When less returns, some of it has found another route, and a human body is one possible route, so the receptacle shuts off almost instantly. It isn’t a moisture sensor; moisture is just the commonest cause of stray current. Code requires these in kitchens, bathrooms, garages, basements and outdoors, and a postwar ranch in Greendale was built before most of that applied. Basements and back patios top the list. USB outlets are purely handy, a good fit for a kitchen desk or a teenager’s room.',
+        body: 'Every GFCI is doing simple bookkeeping. Electricity goes out along the hot wire and should come back along the neutral in the same amount. When less returns, some of it has found another route, and a human body is one possible route, so the receptacle shuts off almost instantly. It isn’t a moisture sensor; moisture is just the commonest cause of stray current. Code requires these in kitchens, bathrooms, garages, basements and outdoors, and a postwar ranch in Greendale was built before most of that applied, so basements and back patios are usually first on the list. USB outlets are purely handy, a good fit for a kitchen desk or a teenager’s room.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Greendale',
-        body: 'Plenty of dead receptacles in ranch houses here come back to life without us. Track down every GFCI, which usually means the bath, the laundry corner downstairs and the patio, and push each reset; a single tripped one can black out outlets two rooms over. Then check the breaker box for any lever sitting crooked. Some living rooms here also have an outlet wired to the light switch beside the door. USB plates and smart switches are upgrades, never fixes. Call us instead if anything feels warm, hums, has gone brown or throws sparks, or if a breaker drops out a second time.',
+        body: 'Plenty of dead receptacles in ranch houses here come back to life without us. Track down every GFCI, which usually means the bath, the laundry corner downstairs and the patio, and push each reset; a single tripped one can black out outlets two rooms over. Then check the breaker box for any lever sitting crooked. Some living rooms here also have an outlet wired to the light switch beside the door, so flip that too. Swapping in USB plates or smart switches won’t bring a dead outlet back, since those are upgrades, never fixes. Call us instead if anything feels warm, hums, has gone brown or throws sparks, or if a breaker drops out a second time.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Greendale',
-        body: 'Finishing a basement piles new demand onto a panel from decades ago, which is why we measure its capacity and inspect the cable runs ahead of time. Where either comes up short, Electrical Panel Replacement or Home Rewiring gets its own price on the same sheet as the outlets, so you can weigh them. Code governs every connection. If the job calls for a permit, filing it and booking the inspector fall to us.',
+        body: 'Finishing a basement piles new demand onto a panel from decades ago, which is why we measure its capacity and inspect the cable runs ahead of time. Where either comes up short, Electrical Panel Replacement or Home Rewiring gets its own price on the same sheet as the outlets, so you can weigh them. Whichever you choose, code governs every connection we make, and if the job calls for a permit, filing it and booking the inspector fall to us.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Switches and Outlets',

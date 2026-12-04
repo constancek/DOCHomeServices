@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Half of Golf Manor rents, and 33.9% of its housing, by Census figures, sits in three- and four-family buildings, most put up in the 1940s and 1950s. So the landlord, not the cold tenant, signs off. The furnaces hide in basements, some still flued into a brick chimney, with ducts laid out for the first furnace. Gas heats most homes. A high-efficiency model exhausts through plastic pipe in a side wall and needs a drain. Pricing is settled before tools come out; if a repair covers it, we say so.',
+    'Half of Golf Manor rents, and by Census figures 33.9% of its housing sits in three- and four-family buildings, most put up in the 1940s and 1950s, so on a furnace replacement the landlord signs off, not the cold tenant. Those furnaces hide in basements, some still flued into a brick chimney, feeding ducts laid out for the first furnace the building had. Gas heats most homes, and moving to a high-efficiency model changes the venting: it exhausts through plastic pipe in a side wall and needs a drain. Pricing is settled before tools come out, and if a repair covers it, we say so.',
   emergencyParagraph:
-    'January lows average around 23F, per NOAA, which is hardest on infants, older tenants and the sick. If you smell gas, get everyone out without touching switches or relighting, then call the gas company. Treat a CO alarm the same way. Stocked furnaces usually go in that day, weekends included. If not, we say what’s possible before nightfall.',
+    'January lows average around 23F, per NOAA, and a house without heat in that cold is hardest on infants, older tenants and the sick. If you smell gas, get everyone out without touching switches or relighting anything, then call the gas company, and treat a CO alarm the same way. When the furnace is stocked, it usually goes in that day, weekends included, and if not, we say what’s possible before nightfall.',
   commonIntro:
     'Single houses, duplexes and fourplexes share the streets in Golf Manor, and furnace calls here tend to look like this:',
   localFaqs: [
     {
       q: 'What should a tenant do when the landlord hasn’t replaced a dead furnace in Golf Manor?',
-      a: 'Send the owner a dated, written notice and hold onto a copy. Under ORC 5321.04, an Ohio landlord has to keep the heating equipment they provide in good and safe working order. The repair-or-replace decision belongs to the owner, who schedules us. We install furnaces, not leases; managed buildings route it through the office.',
+      a: 'Send the owner a dated, written notice and hold onto a copy. Under ORC 5321.04, an Ohio landlord has to keep the heating equipment they provide in good and safe working order, so the repair-or-replace decision belongs to the owner, who schedules us. We install furnaces, not leases, and in managed buildings the request goes through the office.',
     },
     {
       q: 'Is a permit needed to replace a furnace in Golf Manor?',

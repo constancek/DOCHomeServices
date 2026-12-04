@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Cherry Grove sits in Anderson Township, and almost every home there is a detached house, nearly four in five of them built from 1960 to 1979, Census figures show. Those panels tend to be full by now. Close to half the households also heat with electricity, which can claim much of the service before a charger enters the picture. Some still have room, and some need a charging controller. We open the panel, total the load, tell you if the Level 1 cord covers you and quote before work.',
+    'Cherry Grove sits in Anderson Township, and almost every home there is a detached house, nearly four in five of them built from 1960 to 1979, Census figures show. Panels from that era tend to be full by now. Close to half the households also heat with electricity, which can claim much of the service before a charger enters the picture. Some panels still have room for a charger line, and others need a charging controller to share the load. To find out which you have, we open the panel, total the load, tell you if the Level 1 cord covers you and quote before work.',
   commonIntro:
     'In a neighborhood of 1960s and 1970s houses that owners tend to hold onto, charger calls usually begin like this in Cherry Grove.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Cherry Grove',
-        body: 'Light mileage in Cherry Grove, with the car parked beside a dependable outlet, may mean the 120-volt cord from the trunk is all you need, and we’ll say that plainly. Two EVs or a long commute generally call for Level 2 on its own 240-volt run. There are two checks worth making first. Find out whether that outlet’s breaker also feeds other rooms, and keep the cord away from extension cords and from any receptacle that’s tired, loose or warm. If street parking is the only option, a home charger rarely makes sense.',
+        body: 'Light mileage in Cherry Grove, with the car parked beside a dependable outlet, may mean the 120-volt cord from the trunk is all you need, and we’ll say that plainly. If you stay on that cord, two checks are worth making first: find out whether that outlet’s breaker also feeds other rooms, and keep the cord away from extension cords and from any receptacle that’s tired, loose or warm. Two EVs or a long commute generally call for Level 2 on its own 240-volt run. If street parking is the only option, a home charger rarely makes sense.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Cherry Grove',
-        body: 'Plenty of packed 1970s panels can still take a charger, and the load totals decide rather than the house’s age. With room, the charger gets a circuit to itself. Short of room, you weigh a controller that eases off charging while the heat runs against a larger panel or service, both priced. Inspection Bureau, Inc. (IBI) covers electrical permits and inspections in Anderson Township.',
+        body: 'Plenty of packed 1970s panels can still take a charger, and the load totals decide rather than the house’s age. With room, the charger gets a circuit to itself. Short of room, you weigh a controller that eases off charging while the heat runs against a larger panel or service, both priced. Whichever route you pick, permits and inspections in Anderson Township go through Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for a charger install in Cherry Grove?',
-        a: 'After a look inside the panel, we hand you one flat number. Which charger you pick, how many feet of wire run to the parking spot, and any panel work are what shape it. You okay it before we begin, and financing is offered.',
+        a: 'After a look inside the panel, we hand you one flat number. It reflects which charger you pick, how many feet of wire have to run to the parking spot, and any panel work the look turns up. You okay that number before we begin, and financing is offered if it helps.',
       },
       {
         q: 'How long will a charger install take at my house in Cherry Grove?',
@@ -52,7 +52,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I wire an EV charger myself in Cherry Grove?',
-        a: 'A weekend project can’t deliver a load calculation, correct circuit sizing, a permit and an IBI inspection. A licensed electrician handles all four, and a circuit sized wrong for the charger can overheat the wiring it feeds.',
+        a: 'A weekend project can’t deliver a load calculation, correct circuit sizing, a permit and an IBI inspection, and a licensed electrician handles all four. The sizing alone matters more than most people expect, because a circuit sized wrong for the charger can overheat the wiring it feeds.',
       },
     ],
   },

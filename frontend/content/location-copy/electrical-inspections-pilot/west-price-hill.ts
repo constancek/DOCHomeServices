@@ -35,12 +35,12 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in West Price Hill?',
-        body: 'The inspection tells us, not the age of the house on its own. Overloaded circuits are often solved by adding a few new ones. A worn breaker, a loose connection or a missing GFCI is a repair. A panel with no room and an old main breaker is a panel replacement, permitted through IBI. Full rewiring is uncommon in West Price Hill’s postwar houses; in a pre-1940 house still on cloth wire, we price it beside the targeted fixes. You keep the report, and the decision is yours.',
+        body: 'The inspection tells us, not the age of the house on its own. Overloaded circuits are often solved by adding a few new ones, and a worn breaker, a loose connection or a missing GFCI is a repair. A panel with no room and an old main breaker is a bigger step, a panel replacement permitted through IBI. Full rewiring is uncommon in the postwar houses of West Price Hill; in a pre-1940 house still on cloth wire, we price it beside the targeted fixes. Whatever we find, you keep the report, and the decision is yours.',
       },
     ],
     whyTitle: 'Why West Price Hill Homeowners Call Us',
     whyParagraph:
-      'If you own a postwar West Price Hill house, you get a straight answer on the old panel, not a sales pitch. Licensed, insured electricians who pass background checks and drug tests, and a flat price agreed before work.',
+      'If you own a postwar house in West Price Hill, you get a straight answer on the old panel, not a sales pitch. That answer comes from licensed, insured electricians who pass background checks and drug tests, and the flat price is agreed before work.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in West Price Hill?',

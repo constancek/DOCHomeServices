@@ -16,7 +16,7 @@ export const linwood: LocationServiceCopy = {
     },
     {
       q: 'I own a Linwood two-family. What do I owe tenants on the electrical side?',
-      a: 'Section (A)(4) of ORC 5321.04 makes an Ohio landlord answerable for the wiring, outlets and fixtures that come with each unit. A dated report covering upstairs and downstairs shows what was checked. Have tenants flag trouble on paper, by text or email. We inspect wiring, not leases.',
+      a: 'Section (A)(4) of ORC 5321.04 makes an Ohio landlord answerable for the wiring, outlets and fixtures that come with each unit. A dated report covering upstairs and downstairs shows what was checked, and having tenants flag trouble on paper, by text or email, keeps the rest of the record. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'With so many Linwood houses past 85 years old, an inspection makes sense before a sale or purchase, when a landlord takes over a two-family, or before a big new load like a heat pump. Fuses and two-prong outlets in most rooms also warrant one. Before calling, look for a tripped GFCI in the kitchen, bath, garage and outdoors and press reset, since one GFCI can kill power to others. If a breaker trips once, resets and holds, leave it. We test it all and leave a written report.',
+        body: 'With so many Linwood houses past 85 years old, an inspection makes sense before a sale or purchase, when a landlord takes over a two-family, or before a big new load like a heat pump, and fuses and two-prong outlets in most rooms warrant one too. Before calling about a dead outlet, look for a tripped GFCI in the kitchen, bath, garage and outdoors and press reset, since one GFCI can kill power to others. If a breaker trips once, resets and holds, leave it. Whatever brings us out, we test it all and leave a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Linwood?',

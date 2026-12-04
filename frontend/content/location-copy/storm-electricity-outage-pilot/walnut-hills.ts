@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Before a single screw comes out of a storm-damaged service in Walnut Hills, we photograph it, since those shots go to the insurer and tell us how far the rebuild has to go. Census figures show nearly half the homes on this hilltop date from 1939 or earlier, most of them in buildings with five or more units. An old roof mast, original cable and a tired panel can carry storm damage well past the bent pipe you see from the sidewalk. Owners sign off on the price before work.',
+    'Before a single screw comes out of a storm-damaged service in Walnut Hills, we photograph it, since those shots go to the insurer and tell us how far the rebuild has to go. Census figures show nearly half the homes on this hilltop date from 1939 or earlier, most of them in buildings with five or more units. An old roof mast, original cable and a tired panel can carry storm damage well past the bent pipe you see from the sidewalk, which is why the photos and the inspection come before the price. Owners sign off on that price before work.',
   emergencyParagraph:
-    'Tenants in a storm-dark building in Walnut Hills can go without heat or cooling while the sump pump idles, maybe mid-rain. Any line on the ground is for 911 and Duke Energy Ohio before any of us. By breakfast every landlord on the hill is ringing, yet our electricians still get round to most of them that day, weekends too.',
+    'Tenants in a storm-dark building in Walnut Hills can go without heat or cooling while the sump pump idles, maybe mid-rain. If a line is down, that goes to 911 and Duke Energy Ohio before any of us. By breakfast every landlord on the hill is ringing, and even with that queue our electricians still get round to most of them that day, weekends too.',
   commonIntro:
     'Apartment buildings and 19th-century houses up on the hill tend to need these after a storm in Walnut Hills:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Walnut Hills',
-        body: 'Over the road the porch light is burning again, and your place in Walnut Hills is the dark gap. Damage like that nearly always means something the owner looks after broke. Whatever sits on the street side of the meter, the poles and the line in included, is the utility’s. Everything on the house side, panel, meter box, mast, fittings and weatherhead, is the owner’s, which surprises most landlords. Line crews won’t energise a box hanging loose or a mast kinked over the roof edge. We photograph it, repair it, file with Inspection Bureau, Inc. (IBI), see it inspected and set up the reconnect.',
+        body: 'Over the road the porch light is burning again, and your place in Walnut Hills is the dark gap. Damage like that nearly always means something the owner looks after broke, because whatever sits on the street side of the meter, the poles and the line in included, is the utility’s, while everything on the house side, panel, meter box, mast, fittings and weatherhead, is the owner’s, which surprises most landlords. Line crews won’t energize a box hanging loose or a mast kinked over the roof edge, so we photograph it, repair it, file with Inspection Bureau, Inc. (IBI), see it inspected and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Walnut Hills',
-        body: 'Any line drooping over a sidewalk or fence on the hill is presumed live, so give it the whole street. Keep children and dogs behind a closed door and let the fallen branch lie. Call 911, then the utility. If there’s a generator, it runs in the open air, a fair stretch from the building, with appliances on extension cords. Rigged into a socket or the breaker panel minus a transfer switch, one feeds power back up the line and can kill a lineworker. If the main breaker trips a second time, stop there. Let the owner know about the meter or mast before branches get hauled away.',
+        body: 'Any line drooping over a sidewalk or fence on the hill is presumed live, so give it the whole street, keep children and dogs behind a closed door and let the fallen branch lie where it is. Call 911 first, then the utility. If you have a generator, run it in the open air a fair stretch from the building, with appliances plugged into it by extension cords. A generator rigged into a socket or the breaker panel without a transfer switch feeds power back up the line and can kill a lineworker working on it. If the main breaker trips a second time, stop there rather than resetting it again. Before branches get hauled away, let the owner know about the meter or mast, so the damage can be seen while it is still in plain view.',
       },
       {
         title: 'Surge Damage After a Storm in Walnut Hills',
@@ -42,7 +42,7 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in Walnut Hills Call Us After a Storm',
     whyParagraph:
-      'The landlords on this hill phone our licensed electricians once a storm has left a building dark. You get insurer photos, a rebuilt mast, meter base or service cable, our electrician beside the inspector and a firm price up front.',
+      'The landlords on this hill phone our licensed electricians once a storm has left a building dark, because one crew handles the whole recovery. You get insurer photos, a rebuilt mast, meter base or service cable, our electrician beside the inspector and a firm price up front.',
     sharedFaqs: [
       {
         q: 'Why is my building in Walnut Hills still without power when the block has it back?',

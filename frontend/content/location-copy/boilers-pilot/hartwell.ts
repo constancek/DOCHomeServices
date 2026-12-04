@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell boiler work is mostly in the neighborhood’s older houses. Hartwell was laid out in 1868 as a railroad suburb, and Census figures put 33.1% of its homes at 1939 or earlier, the years when radiators were how a house was heated. The median home here dates to 1949, and many of the later ones run forced air, so a ducted house needs furnace repair instead. For radiators or hot water baseboard, we find the fault and quote a fixed price before work begins.',
+    'Boiler work in Hartwell is mostly in the neighborhood’s older houses. Hartwell was laid out in 1868 as a railroad suburb, and Census figures put 33.1% of its homes at 1939 or earlier, the years when radiators were how a house was heated. The median home here dates to 1949, and many of the later ones run forced air, so a ducted house needs furnace repair instead. For radiators or hot water baseboard, we find the fault and quote a fixed price before work begins.',
   emergencyParagraph:
-    'NOAA’s normals give CVG about 100 nights a year at or below freezing. A Hartwell apartment that loses its boiler on one of those nights turns cold fast, and babies, older relatives and anyone ill feel it soonest. Radiator lines along outside walls can freeze in a long outage. Most no-heat calls are reached the same day, weekends included.',
+    'NOAA’s normals give CVG about 100 nights a year at or below freezing. An apartment in Hartwell that loses its boiler on one of those nights turns cold fast, and babies, older relatives and anyone ill feel it soonest. A long outage also puts the radiator lines along outside walls at risk of freezing. With that much at stake, we reach most no-heat calls the same day, weekends included.',
   commonIntro:
     'Hartwell calls split between older single houses and apartment buildings heated by one boiler. These are the usual faults:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In Hartwell, open the bleed screw on any radiator that’s warm below and cool on top, and close it when water replaces the hiss of air. Read the boiler’s dial next; if a hot water system has fallen, add water at the fill valve. Thermostat on heat, service switch on. Warm rooms mean no visit. Call us if the dial falls again, water gathers under the boiler or a valve, pipes bang or kettle, or the burner flame turns yellow. If you smell gas, leave the switches alone, get outside and call the gas company or 911.',
+        body: 'In Hartwell, start with any radiator that’s warm below and cool on top. Open its bleed screw, and close it when water replaces the hiss of air. Then read the boiler’s dial, and if a hot water system has fallen, add water at the fill valve. Check that the thermostat is on heat and the service switch is on, and if the rooms warm up after that, there’s no need for a visit. Call us if the dial falls again, water gathers under the boiler or a valve, the pipes bang or the boiler kettles, or the burner flame turns yellow. If you smell gas, leave the switches alone, get outside and call the gas company or 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Hartwell?',
@@ -38,7 +38,7 @@ export const hartwell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Hartwell Residents and Landlords Call Us',
     whyParagraph:
-      'Close to two in three Hartwell homes are rented, from doubles to large apartment buildings. Technicians are licensed, insured, background-checked and drug-tested, and the flat-rate price is approved before any work starts.',
+      'Close to two in three Hartwell homes are rented, from doubles to large apartment buildings, so much of our boiler work is for owners who want a clear number. Technicians are licensed, insured, background-checked and drug-tested, and the flat-rate price is approved before any work starts.',
     sharedFaqs: [
       {
         q: 'How much will my Hartwell boiler repair cost?',

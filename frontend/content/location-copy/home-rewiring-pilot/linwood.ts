@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Most of Linwood is prewar housing, so a rewire here usually means pulling wire that went in generations ago. By Census figures, roughly four homes in five date to 1939 or earlier, the median house to 1938, and renters fill more than half. Two-family houses are common. Wire that age may be knob-and-tube or cloth-covered, ungrounded behind two-prong outlets, and it was never meant for a modern kitchen. We test it, say plainly if it’s fine, and you get the scope and flat price in writing before plaster comes down.',
+    'Most of Linwood is prewar housing, so a rewire here usually means pulling wire that went in generations ago. By Census figures, roughly four homes in five date to 1939 or earlier, the median house to 1938, and renters fill more than half, with two-family houses a common sight. Wire that age may be knob-and-tube or cloth-covered, ungrounded behind two-prong outlets, and it was never meant for a modern kitchen. We test it first and say plainly if it’s fine, and if it isn’t, you get the scope and flat price in writing before plaster comes down.',
   commonIntro:
     'Older wiring in the prewar houses of Linwood tends to warn you in one of these ways.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Linwood',
-        body: 'With so many prewar houses in Linwood, whole-home rewires come up more often here, but testing still decides. Some houses were partly redone years ago and need only the leftover original runs, a single floor, separate kitchen circuits or grounded receptacles where two-prong ones sit now. When knob-and-tube or first-generation wire shows up in most rooms, both prices go on the table, partial and whole-home, and you pick; the larger job adds new breakers, balanced circuits and a panel upgrade if the old panel is too small. Fuses over wiring that tests sound may only need a new panel. Reset any tripped GFCI before calling.',
+        body: 'With so many prewar houses in Linwood, whole-home rewires come up more often here, but testing still decides. Some houses were partly redone years ago and need only the leftover original runs, a single floor, separate kitchen circuits or grounded receptacles where two-prong ones sit now. When knob-and-tube or first-generation wire shows up in most rooms, both prices go on the table, partial and whole-home, and you pick; the larger job adds new breakers, balanced circuits and a panel upgrade if the old panel is too small. Fuses over wiring that tests sound may only need a new panel. One quick check before you call: reset any tripped GFCI, since a dead outlet is sometimes only that.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Linwood',
@@ -44,7 +44,7 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a rewire in Linwood?',
-        a: 'Testing comes first, then one flat rate. A two-family runs more than a single house, and the figure also tracks how many circuits change, how much plaster has to open and whether the panel needs updating. You approve it before work starts.',
+        a: 'The price is one flat rate set after testing, and it follows the house: a two-family runs more than a single house, and the figure also tracks how many circuits change, how much plaster has to open and whether the panel needs updating. You see that number and approve it before work starts.',
       },
       {
         q: 'Is it possible to keep living in the house during a rewire in Linwood?',

@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment pays its way for a few kinds of household here. Think of a kid with asthma, a husky that sheds year round, a sealed-up two-story where last night’s fish is still in the air at breakfast, a finished basement with a faint musty edge, or winter hands cracking at the knuckles. It’s wasted on a filter nobody has touched since moving in, so start with a new one. A portable unit can deal with one stuffy bonus room. A leak that started the mold has to be repaired first. Swap the filter once it’s dirty, and keep sofas off the return grilles.',
+        body: 'Equipment pays its way for a few kinds of household here, such as a kid with asthma, a husky that sheds year round, a sealed-up two-story where last night’s fish is still in the air at breakfast, a finished basement with a faint musty edge, or winter hands cracking at the knuckles. Before buying anything, check the filter, since equipment is wasted behind one nobody has touched since moving in, and start with a new one. Smaller problems call for smaller answers, so a portable unit can deal with one stuffy bonus room, and where mold is the complaint, the leak that started it has to be repaired first. Once the right setup is running, upkeep is simple, so swap the filter once it’s dirty and keep sofas off the return grilles.',
       },
       {
         title: 'Humidity and Filtration for Homes in Alexandria',
-        body: 'Ohio Valley summers turn sticky, and electric heat leaves the winter air in a newer house drier still. A humidifier mounted on the ductwork puts moisture back from the first cold snap until spring. A dehumidifier keeps a finished lower level from feeling clammy in July. Filtration at the air handler, either a whole-home purifier or a media cabinet, reaches every room on the ducts and eliminates airborne germs and mold spores.',
+        body: 'Ohio Valley summers turn sticky, while in Alexandria, electric heat leaves the winter air in a newer house drier still, so the fix changes with the season. A humidifier mounted on the ductwork puts moisture back from the first cold snap until spring, and a dehumidifier keeps a finished lower level from feeling clammy in July. Filtration at the air handler, either a whole-home purifier or a media cabinet, works all year, reaching every room on the ducts and eliminating airborne germs and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Indoor Air Quality',

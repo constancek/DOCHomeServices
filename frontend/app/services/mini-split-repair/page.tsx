@@ -56,7 +56,7 @@ const faqs = [
   { q: 'Why is my mini-split leaking water?', a: 'A leak from the indoor head is most often a clogged condensate drain or a frozen coil that is thawing. We clear the drain, address the underlying cause, and confirm it drains properly.' },
   { q: 'Can you repair any brand of mini-split?', a: 'Yes. We service single- and multi-zone ductless systems from all major brands.' },
   { q: 'Do mini-splits need regular maintenance?', a: 'They do. Cleaning the filters regularly and having the system checked once a year keeps it efficient and prevents many of the repairs we get called for.' },
-  { q: 'Should I repair or replace my mini-split?', a: 'If the system is relatively new and the issue is isolated, a repair makes sense. If it is aging or failing repeatedly, a new system is often the better value. See our mini-split installation page, and we will advise honestly.' },
+  { q: 'Should I repair or replace my mini-split?', a: 'If the system is relatively new and the issue is isolated, a repair makes sense. If it is aging or failing repeatedly, a new system is often the better value. We will advise honestly on which side of that line yours falls, and our mini-split installation page covers what a replacement involves.' },
 ];
 
 const serviceSchema = {
@@ -115,8 +115,8 @@ export default function MiniSplitRepairPage() {
             coil, a failed sensor or a control board throwing an error code. Because the same
             system heats and cools, a fault can leave a room without heat in winter or without
             cooling in summer. We repair single-zone and multi-zone ductless systems from all
-            major brands. The diagnosis comes first, and the repair price is yours to approve
-            before any part is replaced.
+            major brands, and whichever of those faults has stopped yours, the diagnosis comes
+            first and the repair price is yours to approve before any part is replaced.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -124,9 +124,10 @@ export default function MiniSplitRepairPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A mini-split that quits matters most when it is the only heat or cooling in a room
-            where a baby or an older relative sleeps. NWS Wilmington counts about 21 days a year
-            at 90°F or higher at CVG, and NOAA normals add about 100 freezing nights. Most calls
-            are handled the same day, weekends included.
+            where a baby or an older relative sleeps, and both seasons here put that to the
+            test: NWS Wilmington counts about 21 days a year at 90°F or higher at CVG, and NOAA
+            normals add about 100 freezing nights. Since a dead unit in either season can’t sit
+            until Monday, most calls are handled the same day, weekends included.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -152,7 +153,7 @@ export default function MiniSplitRepairPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/mini-split-repair.webp)' }}
             role="img"
             aria-label="Ductless mini-split being repaired"
@@ -162,8 +163,9 @@ export default function MiniSplitRepairPage() {
               Signs Your Mini-Split Needs Repair
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Mini-split issues often start small. Subtle performance changes can signal a larger
-              problem if left unaddressed. Common signs your ductless system may need repair include:
+              Mini-split issues often start small, and a subtle change in how the indoor unit
+              performs can be the first hint of a larger problem that grows if it is left alone.
+              Common signs your ductless system may need repair include:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               {signs.map((s) => (
@@ -205,7 +207,7 @@ export default function MiniSplitRepairPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician explaining a mini-split repair to a homeowner"
@@ -276,8 +278,9 @@ export default function MiniSplitRepairPage() {
           {/* Benefits */}
           <h2 className="mt-12 section-title text-brand-700">Benefits of Prompt Mini-Split Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Even minor mini-split issues can impact comfort and efficiency if left unresolved. Prompt
-            repair protects system performance and prevents larger problems. Professional repair can
+            Even minor mini-split issues can cut into comfort and efficiency if left unresolved,
+            because a small fault keeps loading the rest of the system until something larger
+            fails. Catching it early protects system performance, and professional repair can
             help:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -293,13 +296,16 @@ export default function MiniSplitRepairPage() {
           <h2 className="mt-12 section-title text-brand-700">How Repair Supports Energy Efficiency</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             When a ductless mini-split is not working correctly, it often uses more energy than
-            necessary. Restricted airflow, electrical problems, or refrigerant loss can force the
-            system to work harder to maintain comfort.
+            necessary, because restricted airflow, electrical problems or refrigerant loss force
+            the system to work harder and run longer to hold the room at the temperature you
+            set.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Professional repair corrects these issues so the system operates as designed, reducing
-            component strain, improving efficiency, and supporting more stable energy use. Addressing
-            repairs early also helps prevent unnecessary energy waste and rising utility costs.
+            Professional repair corrects these issues so the system operates as designed. With
+            every part doing its own job again, components carry less strain, efficiency
+            improves and energy use becomes more stable. Addressing repairs early matters for
+            the same reason, because a small fault left running wastes energy and pushes utility
+            costs up month after month.
           </p>
 
           {/* Preventing future breakdowns */}

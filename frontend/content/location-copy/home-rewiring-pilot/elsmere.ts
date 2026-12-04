@@ -40,7 +40,7 @@ export const elsmere: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians check the grounding and balance the load across your panel on each job. The new wiring meets current code, and the price and scope are fixed in writing before we start.',
+      'On each job, licensed electricians check the grounding and balance the load across your panel, so the new circuits share the work evenly. The new wiring meets current code, and the price and scope are fixed in writing before we start, so you know what’s being rewired and what it costs.',
     sharedFaqs: [
       {
         q: 'How much will rewiring my house cost in Elsmere?',

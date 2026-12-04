@@ -4,13 +4,13 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Ross is in Butler County, and its houses are mostly the family kind, built through the 1960s and 1970s with a median of 1972 by Census count. About eight in ten are detached and three in four are owner-occupied, so a plumbing repair here usually means a hard-working kids’ bathroom, a kitchen faucet that weeps at the base or a washer valve that finally let go. Decades of family use wear out flappers, stems and hoses. We find the part that quit and you okay one set price first.',
   emergencyParagraph:
-    'A toilet feed that pops or an overflowing tank upstairs soaks the ceiling below, and each hour adds damage. Close the main first. Grandparents fall on wet floors. From about October 25, pipes running through outside walls can freeze. A plumber reaches most houses the same day, Saturdays and Sundays too.',
+    'A toilet feed that pops or an overflowing tank upstairs soaks the ceiling below, and each hour adds damage, so close the main first. Get the water off the floor quickly as well, since grandparents fall on wet floors. From about October 25, pipes running through outside walls in Ross can freeze, which brings burst lines into the picture. A plumber reaches most houses the same day, Saturdays and Sundays too.',
   commonIntro:
     'Families in Ross usually phone us about one of these first.',
   localFaqs: [
     {
       q: 'With kids in the house, why does our toilet in Ross keep running?',
-      a: 'A toilet flushed many times a day wears its flapper and fill valve faster, and once either stops sealing, the tank tops itself up over and over. You often see it on the water bill before you hear it. We fit new parts, reset the water line and check the tank bolts for seepage.',
+      a: 'A toilet flushed many times a day wears its flapper and fill valve faster, and once either stops sealing, the tank tops itself up over and over. That constant refilling often shows up on the water bill before you ever hear it running. To stop it, we fit new parts, reset the water line and check the tank bolts for seepage so the fix holds up to a busy household.',
     },
     {
       q: 'Do you connect new dishwashers and washing machines in Ross?',
@@ -37,7 +37,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Ross',
-        body: 'When only the bathroom faucet in Ross runs weak, unscrew and rinse its aerator before anything else. If every fixture is down, the restriction is further back, in a valve or the line coming into the house. A sink that clogs again soon after may only need its trap cleared, or the blockage may be deeper. We test until we know, even out the pressure and fix the actual source.',
+        body: 'When only the bathroom faucet in Ross runs weak, unscrew and rinse its aerator before anything else, since that small screen catches grit. If every fixture is down, the restriction is further back, in a valve or the line coming into the house. The same split applies to drains, since a sink that clogs again soon after may only need its trap cleared, or the blockage may sit deeper in the line. We test until we know which, even out the pressure and fix the actual source.',
       },
     ],
     whyTitle: 'Why Families in Ross Choose Us for Plumbing Repair',

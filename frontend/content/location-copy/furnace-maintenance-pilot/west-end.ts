@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'Rentals make up 87.1% of homes in the West End, by Census figures, so the owner usually books the tune-up. The housing spans eras. Italianate rowhouses from before 1940 keep the furnace in a basement venting into an old chimney, so the flue and heat exchanger get the closest look. Units from the 1960s and 1970s and newer townhouses usually have a closet furnace that needs the standard cleaning and control checks. Gas and electric heat run about even. We price first and say so if nothing’s needed.',
+    'Rentals make up 87.1% of homes in the West End, by Census figures, so the owner usually books the tune-up, and what we check depends on which era the building comes from. Italianate rowhouses from before 1940 keep the furnace in a basement venting into an old chimney, so the flue and heat exchanger get the closest look. Units from the 1960s and 1970s and newer townhouses usually have a closet furnace that needs the standard cleaning and control checks. Gas and electric heat run about even. We price first and say so if nothing’s needed.',
   commonIntro:
     'Across the rowhouses and apartment buildings of the West End, these usually lead an owner to book:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in the West End',
-        body: 'Age doesn’t change the checklist in the West End, only where we spend time. Rowhouse basements need a slow walk along the flue to the old chimney; closet units need their vent run checked. Then: dirty filter out, new one in; blower wheel cleaned; motor looked over; thermostat and controls tested against a call for heat; wiring tightened; pressure switch, limit switch and flame sensor each made to prove themselves. Burners and igniter are watched through a light-off, and the heat exchanger is examined for cracks. One full cycle ends the visit. Fixes come priced, and nothing is swapped without a yes.',
+        body: 'Age doesn’t change the checklist in the West End, only where we spend time. Rowhouse basements need a slow walk along the flue to the old chimney, and closet units need their vent run checked. After that comes the standard list: the dirty filter comes out and a new one goes in, the blower wheel is cleaned, the motor looked over, the thermostat and controls tested against a call for heat and the wiring tightened, and the pressure switch, limit switch and flame sensor each have to prove themselves. We watch the burners and igniter through a light-off and examine the heat exchanger for cracks. One full cycle ends the visit. Fixes come priced, and nothing is swapped without a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In the West End, a fall tune-up is worth it for furnaces with no service history, for a building you just took over, or where tenants mention short cycling, a new rattle, or a burning-dust smell that sticks around. Booking all the units in a building on one day is the practical way. It’s not worth paying for on a furnace serviced in the past year that runs properly, or one with a cracked heat exchanger we’ve already found; put that money toward replacing it. No heat at all is a Furnace Repair call. Between visits, keep filters changed and registers clear. We recommend once a year.',
+        body: 'In the West End, a fall tune-up is worth it for furnaces with no service history, for a building you just took over, or where tenants mention short cycling, a new rattle, or a burning-dust smell that sticks around, and booking all the units in a building on one day is the practical way to handle it. It’s not worth paying for on a furnace serviced in the past year that runs properly, or on one with a cracked heat exchanger we’ve already found, where the money should go toward replacing it. No heat at all is a Furnace Repair call rather than maintenance. Between visits, keep filters changed and registers clear, and plan on our visit once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in the West End',
@@ -44,15 +44,15 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you quote furnace maintenance in the West End?',
-        a: 'One flat rate per furnace, set before we start and shown to the owner. Gas or electric, basement or closet: those change it. If we turn up a worn part, it gets its own line on the quote, and it waits for the owner’s okay.',
+        a: 'One flat rate per furnace, set before we start and shown to the owner. Whether the furnace is gas or electric, and whether it sits in a basement or a closet, changes that rate. If we turn up a worn part, it gets its own line on the quote and waits for the owner’s okay.',
       },
       {
         q: 'How often should rental furnaces in the West End be serviced?',
-        a: 'Every year, in the fall. The National Weather Service lists the normal first freeze around October 25. Getting through every unit before then means a weak part shows up on a mild day, when a tenant can manage, rather than once nights turn freezing.',
+        a: 'Every year, in the fall, ahead of the National Weather Service’s normal first freeze around October 25. Getting through every unit before then means a weak part shows up on a mild day, when a tenant can manage, rather than once nights turn freezing.',
       },
       {
         q: 'Is there anything our building handyman can do between tune-ups?',
-        a: 'Change a dirty filter, keep vents and the return free of furniture, and replace thermostat batteries. Keep the closet or basement area around the furnace clear. Opening the burner compartment or touching the gas valve is for a licensed technician only; please leave both closed.',
+        a: 'Yes. Your handyman can change a dirty filter, keep vents and the return free of furniture, replace thermostat batteries and keep the closet or basement area around the furnace clear. Those small jobs keep air moving between visits and leave room to work at the next tune-up. Opening the burner compartment or touching the gas valve is another matter and is for a licensed technician only, so please leave both closed.',
       },
     ],
   },

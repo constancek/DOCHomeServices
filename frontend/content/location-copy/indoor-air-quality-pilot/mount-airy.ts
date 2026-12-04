@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Housing in Mount Airy is a mix of 1960s houses and big apartment blocks, and Census figures show roughly three households in five rent. In a rented unit, management chooses any new equipment. Many houses date from 1960 to 1979 and keep their first ductwork, which by now coughs dust into bedrooms, while their basements turn clammy every summer. We meter the air before proposing anything, attach a flat price to whatever the meter supports, and tell you plainly if a filter swap is the whole cure.',
+    'Housing in Mount Airy is a mix of 1960s houses and big apartment blocks, and Census figures show roughly three households in five rent, so in a rented unit, management chooses any new equipment. Many houses date from 1960 to 1979 and keep their first ductwork, which by now coughs dust into bedrooms, while their basements turn clammy every summer. We meter the air before proposing anything, attach a flat price to whatever the meter supports, and tell you plainly if a filter swap is the whole cure.',
   commonIntro:
     'We hear these most from owners, managers and residents in Mount Airy.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'Does electric heat dry out indoor air in homes in Mount Airy?',
-      a: 'Heat itself adds no dryness; cold outdoor air sneaking inside holds little moisture, and warming it makes rooms feel parched. Roughly half the homes here heat electrically, the rest mostly with gas, and both feel it. Ducted systems take a furnace-mounted humidifier well. Baseboard units lack ducts, so a room humidifier suits them.',
+      a: 'Heat itself adds no dryness. Cold outdoor air sneaking inside holds little moisture, and warming it is what makes rooms feel parched. Roughly half the homes here heat electrically and the rest mostly with gas, and both feel it, so the fix follows the system rather than the fuel. Ducted systems take a furnace-mounted humidifier well, while baseboard units lack ducts, so a room humidifier suits them.',
     },
   ],
   overrides: {
@@ -40,7 +40,7 @@ export const mountAiry: LocationServiceCopy = {
     ],
     whyTitle: 'Why Property Owners and Residents in Mount Airy Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Plenty of our air quality jobs in Mount Airy are for complex owners and the households renting from them. Technicians hold licenses and insurance, every hire passes background and drug screening, and we’ve stayed family owned since 1993.',
+      'Plenty of our air quality jobs in Mount Airy are for complex owners and the households renting from them, so the people opening those apartment doors deserve to know who is coming in. Technicians hold licenses and insurance, every hire passes background and drug screening, and we’ve stayed family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you quote an air purifier or dehumidifier in Mount Airy?',

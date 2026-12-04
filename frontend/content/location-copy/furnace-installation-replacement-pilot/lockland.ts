@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'The village grew up around the canal locks, and Census figures put 47.9% of homes in Lockland at 1939 or earlier. Expect a cellar furnace down a steep stair, flued into brick, on ducts drawn for an earlier heating plant. A high-efficiency replacement exits through PVC in a side wall and needs a condensate drain, and a water heater left in the old chimney may need a liner. Close to half the homes are rented. The price is set before work, and we quote a repair when one will do.',
+    'The village grew up around the canal locks, and Census figures put 47.9% of homes in Lockland at 1939 or earlier. In houses that old, expect a cellar furnace down a steep stair, flued into brick, on ducts drawn for an earlier heating plant. A high-efficiency replacement changes the venting: it exits through PVC in a side wall and needs a condensate drain, and a water heater left on its own in the old chimney may need a liner. Close to half the homes are rented. Whoever books it, the price is set before work, and we quote a repair when one will do.',
   emergencyParagraph:
-    'NOAA counts about 100 freezing nights a year, so a brick house goes cold overnight without its furnace. If gas reaches the cellar air, get out with every switch left alone and phone the gas company outside. A CO alarm means you get the babies and everyone else out. We replace same day on most calls when stocked, weekends included.',
+    'NOAA counts about 100 freezing nights a year, so a brick house goes cold overnight without its furnace. If gas reaches the cellar air, get out with every switch left alone and phone the gas company from outside, and if the CO alarm sounds, get the babies and everyone else out. When the furnace is in stock, we replace it the same day on most calls, weekends included.',
   commonIntro:
     'In the pre-war houses and apartment blocks of Lockland, the furnaces we end up replacing usually show one of these first:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Lockland',
-        body: 'Capacity is worked out for the house as it stands, plaster and old windows included, from its heat loss across a bitter Cincinnati night; the plate on the retiring furnace rarely fits it anymore. Oversize and the burner stutters on and off with warm and cold rooms side by side. Gas heats most homes in Lockland, so gas usually goes back in, and electric heat stays electric where no gas line runs. A house warmed by a boiler and radiators is a boiler job, since a furnace would mean all-new ducts. Chimney or vent path, gas piping and ducts get checked, permits handled, and the old unit hauled away.',
+        body: 'Capacity is worked out for the house as it stands, plaster and old windows included, from its heat loss across a bitter Cincinnati night, because the plate on the retiring furnace rarely fits the house anymore. Size it too large and the burner stutters on and off, leaving warm and cold rooms side by side. Fuel follows what the house already has. Gas heats most homes in Lockland, so gas usually goes back in, and electric heat stays electric where no gas line runs. A house warmed by a boiler and radiators is a boiler job, since a furnace would mean all-new ducts. Before the new unit goes in, the chimney or vent path, gas piping and ducts get checked, permits are handled, and the old unit is hauled away.',
       },
       {
         title: 'Financing a New Furnace in Lockland',
-        body: 'There’s financing for a new furnace in Lockland: an instant credit answer once approved, and no penalty for paying ahead. Since the flat price is agreed before anything gets disconnected, a furnace that dies in a deep freeze doesn’t have to wait on savings. Landlords with several units in the village can put more than one furnace through it at a time.',
+        body: 'There’s financing for a new furnace in Lockland, with an instant credit answer once approved and no penalty for paying ahead. Since the flat price is agreed before anything gets disconnected, a furnace that dies in a deep freeze doesn’t have to wait on savings, and landlords with several units in the village can put more than one furnace through it at a time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Furnace Installation',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'In Turpin Hills, most new furnaces drop straight into the old one’s spot. Census figures show close to half the houses here date from 1960 to 1979 and another third from the 1980s and 1990s, built with forced-air ducts from day one. Three in four homes run on gas. The part we study is the vent: a high-efficiency model needs PVC through an outside wall and somewhere to drain its condensate. Owners see the price before work and hear it when a repair will do.',
+    'In Turpin Hills, most new furnaces drop straight into the old one’s spot. Census figures show close to half the houses here date from 1960 to 1979 and another third from the 1980s and 1990s, built with forced-air ducts from day one, and three in four homes run on gas. With ducts and gas already in place, the part we study is the vent: a high-efficiency model needs PVC through an outside wall and somewhere to drain its condensate. Owners see the price before work and hear it when a repair will do.',
   emergencyParagraph:
-    'January lows near 23F (National Weather Service) make a dead furnace urgent with a baby or elderly parent home. If a CO alarm goes off, everybody gets out. If you smell gas, go out with the lights left as they are and dial the gas company outside. We replace same day on most calls when stocked, weekends too.',
+    'January lows near 23F (National Weather Service) make a dead furnace urgent with a baby or elderly parent home. Two situations come before anything else: if a CO alarm goes off, everybody gets out, and if you smell gas, go out with the lights left as they are and dial the gas company outside. When the right furnace is stocked, we replace same day on most calls, weekends too.',
   commonIntro:
     'Across the 1960s and 1970s houses that fill most of Turpin Hills, a replacement usually begins with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Turpin Hills, and When a Repair Will Do',
-        body: 'Begin with the furnace in front of us. A reasonably young one with one failure, a cracked igniter, say, or a stuck pressure switch, is a repair job, and that’s the quote you’ll see. A heat exchanger with a crack is a different animal: it can put carbon monoxide into the ductwork, so the unit is shut down and replacement is the answer. Likewise a furnace that breaks every heating season, one whose parts have gone obsolete, or one that can’t warm the bedrooms whatever is fixed. Lots of owners on these hills replace in early fall rather than risk January. Two prices, your pick.',
+        body: 'Begin with the furnace in front of us. A reasonably young one with one failure, a cracked igniter, say, or a stuck pressure switch, is a repair job, and that’s the quote you’ll see. A heat exchanger with a crack is a different animal: it can put carbon monoxide into the ductwork, so the unit is shut down and replacement is the answer. The same goes for a furnace that breaks every heating season, one whose parts have gone obsolete, or one that can’t warm the bedrooms whatever is fixed. Lots of owners on these hills replace in early fall rather than risk January. Wherever yours lands, you see two prices, and the pick is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Turpin Hills',
-        body: 'Sizing starts from the house itself. We calculate what your rooms shed on a hard Cincinnati night, counting windows, insulation and any addition, instead of copying the outgoing furnace’s plate; a unit that’s too big fires in short bursts and leaves cold corners. Gas heats most homes in Turpin Hills, so gas typically stays gas, and an all-electric house gets an electric furnace or, if you ask, a heat pump. Before quoting we inspect the flue, gas supply and duct connections. Permits are on us, and the old unit goes out on our dolly. Newer flame and pressure safeties come standard.',
+        body: 'Sizing starts from the house itself. We calculate what your rooms shed on a hard Cincinnati night, counting windows, insulation and any addition, instead of copying the outgoing furnace’s plate, because a unit that’s too big fires in short bursts and leaves cold corners. Gas heats most homes in Turpin Hills, so gas typically stays gas, and an all-electric house gets an electric furnace or, if you ask, a heat pump. Before quoting we inspect the flue, gas supply and duct connections. Permits are on us, the old unit goes out on our dolly, and the new one comes with newer flame and pressure safeties as standard.',
       },
       {
         title: 'Financing a New Furnace in Turpin Hills',
@@ -42,11 +42,11 @@ export const turpinHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Furnace Installation',
     whyParagraph:
-      'A family has owned and run us since 1993, and the basements and utility rooms of Turpin Hills are well known to us. Techs carry licenses and insurance and clear background checks and drug tests. No overtime fees.',
+      'A family has owned and run us since 1993, and the basements and utility rooms of Turpin Hills are well known to us. Our techs carry licenses and insurance and have cleared background checks and drug tests, and the work they do comes with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you set the price of a new furnace in Turpin Hills?',
-        a: 'After seeing the house we quote a single flat rate, and nothing starts until you agree. Fuel type, the capacity your home needs, the vent run, the ductwork and how reachable the furnace room is all push it. Most houses here sit at the simpler end. Financing is offered.',
+        a: 'We quote a single flat rate after seeing the house, and nothing starts until you agree. Fuel type, the capacity your home needs, the vent run, the ductwork and how reachable the furnace room is all push that figure, though most houses here sit at the simpler end. If spreading the cost helps, financing is offered.',
       },
       {
         q: 'When is a repair the better choice for a furnace in Turpin Hills?',

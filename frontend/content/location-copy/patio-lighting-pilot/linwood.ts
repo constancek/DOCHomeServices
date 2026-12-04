@@ -31,7 +31,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Linwood',
-        body: 'On a lot this narrow, the layout is about zones more than fixtures. The table or the grill gets the strongest light so you can see what you’re eating. The chairs sit under the warm string, a little dimmer. The porch treads and the drop at the edge of the yard each get a small light of their own. We stand out there with you, talk through what goes where, hang outdoor-rated pieces and come back after sunset to judge the brightness. A courtyard that once went black at dusk turns into a spot people linger, and most jobs like this wrap up in a single day.',
+        body: 'On a lot this narrow, the layout is about zones more than fixtures. The table or the grill gets the strongest light so you can see what you’re eating, while the chairs sit under the warm string, a little dimmer, and the porch treads and the drop at the edge of the yard each get a small light of their own. We stand out there with you, talk through what goes where, hang outdoor-rated pieces and come back after sunset to judge the brightness. Most jobs like this wrap up in a single day, and a courtyard that once went black at dusk turns into a spot people linger.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Linwood',
@@ -44,7 +44,7 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of porch or patio lights in Linwood?',
-        a: 'Four things move it most. Those are the fixtures you like, whether a usable outdoor outlet exists already, how long the new run from the panel is, and whether you want an indoor switch. We name one fixed figure before work begins, and qualifying homeowners can finance it.',
+        a: 'Four things move it most, beginning with the fixtures you like, then whether a usable outdoor outlet exists already, how long the new run from the panel is, and whether you want an indoor switch. We name one fixed figure before work begins, and qualifying homeowners can finance it.',
       },
       {
         q: 'How much mess does adding porch lights make in Linwood?',
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'How are porch lights protected from rain and frost in Linwood?',
-        a: 'GFCI on every outdoor circuit shuts the power off when moisture finds a path it shouldn’t. Each fixture carries the rating its spot calls for, splices are sealed, and strings hang on wire rather than cord. NOAA logs about 100 nights a year at or below freezing here, so the gaskets have to stay tight.',
+        a: 'NOAA logs about 100 nights a year at or below freezing here, so every part of a porch light in Linwood is chosen to keep water out through that cycle. GFCI on every outdoor circuit shuts the power off when moisture finds a path it shouldn’t. Each fixture carries the rating its spot calls for, splices are sealed so the gaskets stay tight, and strings hang on wire rather than cord.',
       },
     ],
   },

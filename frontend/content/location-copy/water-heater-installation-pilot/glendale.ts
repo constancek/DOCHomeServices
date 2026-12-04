@@ -4,7 +4,7 @@ export const glendale: LocationServiceCopy = {
   localParagraph:
     'A new water heater in Glendale usually goes into a basement older than anyone living above it. Census figures show 53.4% of homes in the village were built before 1940, so the tank sits at the foot of steep stairs, venting into an old chimney flue, with gas piping and shutoffs that predate the war. We plan the carry, the vent connection and the valves before install day. Some calls end with a new thermocouple or relief valve instead, and the tank stays. You approve the full figure first.',
   emergencyParagraph:
-    'Water pouring from the tank: close the cold valve up top, then the gas or the breaker. Gas odor: get outside without touching switches or the pilot, then phone the gas company outside. Carbon monoxide alarm: everybody out. Without hot water, babies, older relatives and anyone ill have it hardest. New tanks same day on most calls, weekends included.',
+    'If water is pouring from the tank, close the cold valve up top, then shut off the gas or the breaker. If you smell gas, get outside without touching switches or the pilot and phone the gas company from there, and if the carbon monoxide alarm sounds, everybody goes out. Going without hot water is hardest on babies, older relatives and anyone ill, so most calls get a new tank the same day, weekends included.',
   commonIntro:
     'Most homes in Glendale are older than their water heaters by generations, and the basement shows it. These signs point to a new tank:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Glendale',
-        body: 'Financing is available on a new water heater in Glendale, with an instant credit decision once approved and no prepayment penalties. It helps most when an old basement needs a chimney liner or new valves on top of the heater. One flat-rate figure covers the lot, approved before work starts, so the replacement can still go ahead the very same day.',
+        body: 'Financing is available on a new water heater in Glendale, with an instant credit decision once approved and no prepayment penalties. It helps most when an old basement needs a chimney liner or new valves on top of the heater, since those add to the bill. One flat-rate figure covers the lot and is approved before work starts, so even with financing in the mix, the replacement can still go ahead the very same day.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Water Heater Installation',

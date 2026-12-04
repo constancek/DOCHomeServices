@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Near DeSales Corner, a furnace swap means a big-house basement or a condo closet. Census figures put 49.3% of homes in East Walnut Hills before 1940, mostly large houses whose furnace still breathes through the chimney, and 22.1% in buildings of 50 or more units. Gas heats 57.9%. A condensing furnace needs a drain and a new exhaust through an outside wall, an exterior change in the local historic district. You see the full price first, and we say so when a repair does the job.',
+    'Near DeSales Corner, a furnace swap means either a big-house basement or a condo closet. Census figures put 49.3% of homes in East Walnut Hills before 1940, mostly large houses whose furnace still breathes through the chimney, and 22.1% in buildings of 50 or more units, while gas heats 57.9%. Replacing one of those chimney-vented furnaces with a condensing model needs a drain and a new exhaust through an outside wall, which counts as an exterior change in the local historic district. You see the full price first, and we say so when a repair does the job.',
   emergencyParagraph:
-    'January nights drop to about 23F, by National Weather Service normals, rough on a newborn, an elderly parent or anyone ill. If gas is in the air, keep away from the switches and pilot, get out and ring the gas company. Clear out when the CO alarm sounds. Tagged or dead furnaces usually get replaced that day, weekends too.',
+    'January nights drop to about 23F, by National Weather Service normals, which is rough on a newborn, an elderly parent or anyone ill when the furnace quits. If gas is in the air, keep away from the switches and pilot, get out and ring the gas company. When the CO alarm sounds, clear everyone out of the house. Tagged or dead furnaces usually get replaced that day, weekends too.',
   commonIntro:
     'In the large houses near Madison and Woodburn and the condo towers alike, a furnace usually reaches replacement through one of these:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in East Walnut Hills',
-        body: 'Spreading out payments on a new furnace in East Walnut Hills is possible. The lender replies the moment you apply, and an early payoff adds no charge. You agree the flat total ahead of the work, so losing heat in a hard freeze means a new furnace this week, not after a long stretch of saving. Investors holding a rental condo or two may use it as well.',
+        body: 'Spreading out payments on a new furnace in East Walnut Hills is possible. The lender replies the moment you apply, and an early payoff adds no charge. Since you agree the flat total ahead of the work, losing heat in a hard freeze means a new furnace this week, not after a long stretch of saving. Investors holding a rental condo or two may use the same terms.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for Furnace Installation',
     whyParagraph:
-      'Historic facades, deep stone basements and condo bylaws all shape how we plan a job up here. Every installer carries a license plus insurance and has passed screening for background and drugs. Your price is fixed beforehand.',
+      'Historic facades, deep stone basements and condo bylaws all shape how we plan a job up here, and the people doing it are vetted: every installer carries a license plus insurance and has passed screening for background and drugs. Your price is fixed beforehand.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a furnace in East Walnut Hills?',
-        a: 'Expect one fixed number after our walkthrough, approved by you ahead of any work. Fuel, required capacity, venting, possible historic review, the ducts and how hard access is will set it. Heating three stories naturally takes more furnace than one condo floor. Payment plans are offered.',
+        a: 'Expect one fixed number after our walkthrough, approved by you ahead of any work. It’s set by the fuel, the capacity the house needs, venting, possible historic review, the ducts and how hard access is. Capacity is the easiest to picture, since heating three stories naturally takes more furnace than one condo floor. Payment plans are offered.',
       },
       {
         q: 'Should I repair my old furnace or replace it in East Walnut Hills?',

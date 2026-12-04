@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'Covedale is really two places, a strip of Cincinnati on the city side and the larger Covedale in Green Township, and owners live in most of the houses on both. On the township side, Census figures show a median year built of 1959, with 33.1% of homes from the 1950s alone. Those mid-century houses often pick up a wall unit for a finished attic or an addition the furnace ducts never served. We read the fault code, name the problem and quote it before starting.',
+    'Covedale is really two places, a strip of Cincinnati on the city side and the larger Covedale in Green Township, and owners live in most of the houses on both. On the township side, Census figures show a median year built of 1959, with 33.1% of homes from the 1950s alone. Those mid-century houses often pick up a wall unit for a finished attic or an addition the furnace ducts never served. When one of those units acts up, we read the fault code, name the problem and quote it before starting.',
   emergencyParagraph:
     'About 21 days a year reach 90F, by National Weather Service counts, and an attic bedroom in Covedale with a dead wall unit is risky for grandparents, babies and anyone ill. Cut power at the breaker if water is pouring from the unit, something smells burnt, or the breaker trips again. We reach most calls the same day, weekends included.',
   commonIntro:
@@ -29,16 +29,16 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Many no-cool calls we get in Covedale are small things. A handset with weak batteries, or one switched to fan, won’t cool, so pick cool, heat or dry. The breaker in the basement panel and the disconnect beside the condenser both need to be on. The filters sit behind the indoor unit’s hinged face; rinse them in the laundry tub and let them air dry. Clear grass clippings and anything stacked against the condenser by the driveway. If it runs after that, keep your money. We’re the right call for water down the wall, iced copper, a fault code that returns or lukewarm air from a running head.',
+        body: 'Many no-cool calls we get in Covedale are small things. A handset with weak batteries, or one switched to fan, won’t cool, so pick cool, heat or dry. Next, make sure the breaker in the basement panel and the disconnect beside the condenser are both on. The filters sit behind the indoor unit’s hinged face, so rinse them in the laundry tub and let them air dry, then clear grass clippings and anything stacked against the condenser by the driveway. If it runs after that, keep your money. We’re the right call for water down the wall, iced copper, a fault code that returns or lukewarm air from a running head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Covedale',
-        body: 'Mid-century houses in Green Township often got their wall units long after the furnace, so the date on the condenser’s nameplate is what counts. Sticking points we repair include a joint weeping refrigerant at the head, a worn blower, a dead sensor, a board that can still be bought, a slimed-up drain or a dust-matted coil. When the compressor has failed, the coil itself leaks, breakdowns pile up or the parts are gone, a replacement is worth pricing. With one dead zone on a tired multi-head system, we’ll walk through both routes. You pick, and new systems go through our Mini-Split Installation team.',
+        body: 'Mid-century houses in Green Township often got their wall units long after the furnace, so the date on the condenser’s nameplate is what counts. Sticking points we repair include a joint weeping refrigerant at the head, a worn blower, a dead sensor, a board that can still be bought, a slimed-up drain or a dust-matted coil. When the compressor has failed, the coil itself leaks, breakdowns pile up or the parts are gone, a replacement is worth pricing alongside the repair. With one dead zone on a tired multi-head system, we’ll walk through both routes and you pick, and if you choose a new system, our Mini-Split Installation team takes it from there.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Owners live in most homes in Covedale, and we treat every repair as if it were our own house. Technicians are licensed, insured and background-checked, quote a flat price first, and charge no overtime on weekends.',
+      'Owners live in most homes in Covedale, and we treat every repair as if it were our own house, with licensed, insured and background-checked technicians doing the work. They quote a flat price first and charge no overtime on weekends.',
     sharedFaqs: [
       {
         q: 'What does a mini-split repair cost in Covedale?',

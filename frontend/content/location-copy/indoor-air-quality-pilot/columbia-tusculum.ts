@@ -35,16 +35,16 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Columbia-Tusculum',
-        body: 'Sitting where the Little Miami meets the Ohio, this part of the city gets heavy summer humidity, and furnace heat in winter dries old woodwork and skin alike. A dehumidifier tied into the ducts handles the wet season and the basement. A humidifier on the furnace handles the dry one. A whole-home purifier or media filter removes airborne germs and lingering odors in every room on the system.',
+        body: 'Sitting where the Little Miami meets the Ohio, this part of the city gets heavy summer humidity, and furnace heat in winter dries old woodwork and skin alike, so the air needs different help in each season. A dehumidifier tied into the ducts handles the wet season and the basement, while a humidifier on the furnace handles the dry one. Year round, a whole-home purifier or media filter removes airborne germs and lingering odors in every room on the system.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We work in the hillside houses and flood-prone basements of Columbia-Tusculum. Licensed and insured technicians, background checks and drug tests for every employee, and a flat price you approve first.',
+      'We work in the hillside houses and flood-prone basements of Columbia-Tusculum. Our technicians are licensed and insured, every employee passes background checks and drug tests, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does it cost to improve indoor air in Columbia-Tusculum?',
-        a: 'Flat, per item, and only after sampling tells us what the house wants. A media filter and a humidifier sit at different figures, and a cramped old cellar with low beams adds labor. Nobody lifts a wrench before you approve that number, and Saturday visits cost no overtime.',
+        a: 'The price is flat, set per item, and we only set it after sampling tells us what the house wants. A media filter and a humidifier sit at different figures, and a cramped old cellar with low beams adds labor, so the number follows your actual house. Nobody lifts a wrench before you approve that number, and Saturday visits cost no overtime.',
       },
       {
         q: 'What signs show a house has poor indoor air?',

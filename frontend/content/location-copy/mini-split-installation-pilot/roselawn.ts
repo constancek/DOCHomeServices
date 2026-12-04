@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Roselawn, and Where It Doesn’t',
-        body: 'Roselawn has plenty of buildings ductless was made for: prewar houses, small multi-family buildings with no ducts, attics turned into bedrooms, and rooms that need a separate setting. Not every hot room needs one, though. In a home whose central air runs fine, a lone warm room usually traces back to a blocked return, a clogged filter or a crushed run of duct, so we look there before quoting. Rooms in use a few weeks a year are cheaper with a window unit. A central system that’s failing may point to AC Installation & Replacement instead. You get a price for each option and the choice stays yours.',
+        body: 'Roselawn has plenty of buildings ductless was made for: prewar houses, small multi-family buildings with no ducts, attics turned into bedrooms, and rooms that need a separate setting. Not every hot room needs one, though. In a home whose central air runs fine, a lone warm room usually traces back to a blocked return, a clogged filter or a crushed run of duct, so we look there before quoting. Rooms in use a few weeks a year are cheaper to cool with a window unit, and a central system that’s failing may point to AC Installation & Replacement instead. You get a price for each option and the choice stays yours.',
       },
       {
         title: 'Choosing the Right Mini-Split in Roselawn',

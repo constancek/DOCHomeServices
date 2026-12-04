@@ -35,7 +35,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Cold Spring',
-        body: 'In Cold Spring, tubs mostly land on a back deck or a poured patio, and on some townhouse lots space is tight. The circuit runs in conduit and sealed fittings made for outdoor duty, so rain, snowmelt and August sun never reach the wires. You’ll be able to see the spa from the shutoff, yet the shutoff stays out of reach of anyone in the water. Bonding ties the nearby metal together, and an inspector signs the work off.',
+        body: 'In Cold Spring, tubs mostly land on a back deck or a poured patio, and on some townhouse lots space is tight. Wherever it sits, the circuit runs in conduit and sealed fittings made for outdoor duty, so rain, snowmelt and August sun never reach the wires. You’ll be able to see the spa from the shutoff, yet the shutoff stays out of reach of anyone in the water. Bonding ties the nearby metal together, and an inspector signs the work off.',
       },
     ],
     whyTitle: 'Why Homeowners and Townhouse Owners in Cold Spring Choose Us for Hot Tub Wiring',

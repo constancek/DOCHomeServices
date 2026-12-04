@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'In Northbrook, the slow part of getting a cut service back is rarely the wiring. It’s the inspection. Duke Energy won’t reinstall the meter until a licensed electrician corrects the owner’s side and, typically, an inspector approves it. Census figures put about half the houses off Colerain Avenue and Pippin Road in the 1960s and 1970s, mostly detached, with a handful of apartment buildings. Panels from those decades are often the originals, and grounding can trail code. We locate the fault and write the number down before work starts.',
+    'In Northbrook, the slow part of getting a cut service back is rarely the wiring; it’s the inspection, because Duke Energy won’t reinstall the meter until a licensed electrician corrects the owner’s side and, typically, an inspector approves it. Census figures put about half the houses off Colerain Avenue and Pippin Road in the 1960s and 1970s, mostly detached, with a handful of apartment buildings. Panels from those decades are often the originals, and grounding can trail code. We locate the fault and write the number down before work starts.',
   emergencyParagraph:
-    'Better than one home in three heats with electricity, so a dead meter in Northbrook can stop the furnace or heat pump along with the air conditioning and sump pump. Step back from a meter box dangling loose. A fallen wire means 911, then the utility. An electrician usually arrives that same day, weekends too.',
+    'Better than one home in three heats with electricity, so a dead meter in Northbrook can stop the furnace or heat pump along with the air conditioning and sump pump. If the meter box is dangling loose, step back from it, and if a wire has fallen, call 911, then the utility. An electrician usually arrives that same day, weekends too.',
   commonIntro:
     'Behind most dead services on the 1960s and 1970s streets of Northbrook, we find one of these:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Northbrook',
-        body: 'People are often surprised by where the utility’s ownership stops. It owns its line and the meter, but not the box that meter clips into. That box, the riser, weatherhead, entrance cable and breakers are the homeowner’s, so the repair falls to you. Tags around these streets mostly cite an unsafe panel, a missing ground, exposed conductors or a failed inspection, and each one says the service stays dead. Only a licensed fix of the cause plus an inspector’s sign-off clears it. Hold on to the hanger. Leave a locked meter alone; in Ohio, tampering with metering equipment is a criminal offence.',
+        body: 'People are often surprised by where the utility’s ownership stops. It owns its line and the meter, but not the box that meter clips into, and that box, the riser, weatherhead, entrance cable and breakers are the homeowner’s, so the repair falls to you. Tags around these streets mostly cite an unsafe panel, a missing ground, exposed conductors or a failed inspection, and each one says the service stays dead until a licensed fix of the cause plus an inspector’s sign-off clears it. Hold on to the hanger, since it states the reason, and leave a locked meter alone, because in Ohio tampering with metering equipment is a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Northbrook',
-        body: 'Houses sold after sitting empty, and apartments between leases, get extra caution here before power is restored, since a 1960s or 1970s panel may have drifted well out of code. A brief look sometimes does it; other times the panel must go, and you’ll know which once we’ve seen it. Putting the old equipment back and fitting a correctly sized new service cost the same labour, permit and inspection, so we quote each.',
+        body: 'Houses sold after sitting empty, and apartments between leases, get extra caution here before power is restored, since a 1960s or 1970s panel may have drifted well out of code. A brief look sometimes does it; other times the panel must go, and you’ll know which once we’ve seen it. Putting the old equipment back and fitting a correctly sized new service cost the same labor, permit and inspection, so we quote each.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Disconnection Repair',
     whyParagraph:
-      'When the service dies, the sump pump and often the heat die with it, so we answer quickly. Our licensed electricians fix what the utility flagged, handle the permit, meet the inspector on site and quote first.',
+      'When the service dies, the sump pump and often the heat die with it, so we answer quickly. Our licensed electricians quote first, then fix what the utility flagged, handle the permit and meet the inspector on site so the power can go back on.',
     sharedFaqs: [
       {
         q: 'What will reconnecting my service cost in Northbrook?',
@@ -58,7 +58,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Can I bypass the meter to get power back in Northbrook?',
-        a: 'No. A meter jumper or a broken lock is tampering with utility equipment, which is a crime in Ohio. It’s also dangerous, because the service was shut off over a fault and bypassing it would energise wiring already judged unsafe.',
+        a: 'No. A meter jumper or a broken lock is tampering with utility equipment, which is a crime in Ohio. It’s also dangerous, because the service was shut off over a fault, and bypassing the meter would energize wiring already judged unsafe.',
       },
     ],
   },

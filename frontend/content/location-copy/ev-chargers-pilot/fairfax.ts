@@ -8,7 +8,7 @@ export const fairfax: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a house built before 1940 able to take a Level 2 charger in Fairfax?',
-      a: 'It depends on what the house has been through. A few still run the service they were built with, and plenty were upgraded long ago. Our load calculation sorts out which you have. With headroom, the car gets its own 240-volt line. Without it, we quote a load manager alongside a bigger service.',
+      a: 'It depends on what the house has been through. A few still run the service they were built with, and plenty were upgraded long ago, so our load calculation starts by sorting out which you have. If there’s headroom, the car gets its own 240-volt line. If there isn’t, we quote a load manager alongside a bigger service so you can weigh the two.',
     },
     {
       q: 'Our basement has flooded before. Where should the charger go in Lower Fairfax?',
@@ -27,15 +27,15 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Fairfax',
-        body: 'Level 2 at home is the difference between topping up and filling up. Range flows back far quicker than from a kitchen outlet, so an evening plugged in covers much more driving and the car is tethered for less of the night. Park after dinner, and the battery is full by breakfast with no circling for a public plug. Electricity from your own meter usually undercuts what stations charge, and some utilities bill late-night use lower. In houses as old as these, the quiet win is a breaker, wire and ground matched to the load so nothing runs hot inside a wall. Buyers have begun asking about chargers.',
+        body: 'Level 2 at home is the difference between topping up and filling up. Range flows back far quicker than from a kitchen outlet, so an evening plugged in covers much more driving and the car is tethered for less of the night: park after dinner and the battery is full by breakfast, with no circling for a public plug. Electricity from your own meter usually undercuts what stations charge, and some utilities bill late-night use lower, so charging overnight at home saves money on top of the convenience. In houses as old as these, the quiet win is a breaker, wire and ground matched to the load so nothing runs hot inside a wall. That safe, permanent setup also counts when you sell, since buyers have begun asking about chargers.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Fairfax',
-        body: 'Plenty of drivers here never need us. A car doing short local trips that rests beside a sound outlet overnight can live on the cord it shipped with, trickling along at 120 volts. Level 2 earns its keep with a long commute, heavy mileage or a second EV, and it wants a 240-volt circuit nobody else touches. Before you ring, look at two things. Find out what else hangs on that outlet’s circuit, and never let the cord near an extension cord or a receptacle that’s cracked, loose or warm. Street parking alone rarely makes a home charger worth it.',
+        body: 'Plenty of drivers here never need us. A car doing short local trips that rests beside a sound outlet overnight can live on the cord it shipped with, trickling along at 120 volts. Level 2 earns its keep with a long commute, heavy mileage or a second EV, and it wants a 240-volt circuit nobody else touches. Street parking alone rarely makes a home charger worth it. Whichever way you lean, look at two things before you ring: find out what else hangs on that outlet’s circuit, and never let the cord near an extension cord or a receptacle that’s cracked, loose or warm.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Fairfax',
-        body: 'A deed date says little about a panel, so we measure. The arithmetic shows what’s left over. Enough headroom earns a circuit for the car alone, typically on a 40 to 60 amp breaker depending on the unit. A shortfall earns two quotes, a load manager versus more panel or service, and the pick is yours. The village wants its Zoning Certificate ahead of any work, and that paperwork is ours along with the permit and inspection.',
+        body: 'A deed date says little about a panel, so we measure the load instead, and the arithmetic shows what’s left over. Enough headroom earns a circuit for the car alone, typically on a 40 to 60 amp breaker depending on the unit. A shortfall earns two quotes, a load manager versus more panel or service, and the pick is yours. Either way, the village wants its Zoning Certificate ahead of any work, and that paperwork is ours to handle along with the permit and inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for EV Charger Installation',

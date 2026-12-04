@@ -8,7 +8,7 @@ export const cleves: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is an outdoor EV charger a good idea for a house in Cleves?',
-      a: 'Outside works, provided the unit is rated for it, bolted firmly and shielded from rain and snow. At its worst crests the Great Miami has put water on Route 50 in Cleves, so on low lots the charger goes higher up the wall. One that has sat in floodwater stays off until an electrician tests it.',
+      a: 'Outside works, provided the unit is rated for it, bolted firmly and shielded from rain and snow. On low ground, height matters too. At its worst crests the Great Miami has put water on Route 50 in Cleves, so on low lots the charger goes higher up the wall, and one that has sat in floodwater stays off until an electrician tests it.',
     },
     {
       q: 'If my house was built after 2000 in Cleves, does the panel have room for a charger?',
@@ -27,15 +27,15 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Cleves',
-        body: 'Leave a car on a Level 2 unit overnight in Cleves and it rolls out in the morning topped up, which a household outlet rarely manages for a busy driver. More range per session means fewer stops and less downtime between trips. There’s no detour to a public charger and no idling while someone else finishes. Electricity bought at home often undercuts public charging, and plenty of utilities bill less for power used off-peak. A careful install pairs breaker, wire gauge and grounding with the charger so nothing overheats, and later buyers increasingly expect to see a charger already mounted.',
+        body: 'Leave a car on a Level 2 unit overnight in Cleves and it rolls out in the morning topped up, which a household outlet rarely manages for a busy driver. More range per session means fewer stops and less downtime between trips, with no detour to a public charger and no idling while someone else finishes. Cost tips the same way, since electricity bought at home often undercuts public charging and plenty of utilities bill less for power used off-peak. A careful install pairs breaker, wire gauge and grounding with the charger so nothing overheats, and it counts later too, because buyers increasingly expect to see a charger already mounted.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Cleves',
-        body: 'For some households in Cleves, the honest advice is to keep the portable cord the car shipped with. Running off household 120-volt current, it trickles in a few miles of range per hour, enough for light driving if the car sits by a sound outlet. Big commutes, a lot of daily miles or two EVs in the family justify Level 2 and a 240-volt circuit nobody else shares. Worth checking first is whether anything else hangs on that outlet’s breaker. Extension cords are out, and so is any receptacle that’s loose in the wall or warm to the touch. Street-parked cars rarely suit a home charger.',
+        body: 'For some households in Cleves, the honest advice is to keep the portable cord the car shipped with. Running off household 120-volt current, it trickles in a few miles of range per hour, enough for light driving if the car sits by a sound outlet. Big commutes, a lot of daily miles or two EVs in the family justify Level 2 and a 240-volt circuit nobody else shares. Before settling on either, check whether anything else hangs on that outlet’s breaker. Extension cords are out, and so is any receptacle that’s loose in the wall or warm to the touch. Because the charger mounts at the house, street-parked cars rarely suit a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Cleves',
-        body: 'Old or new, every house in Cleves is judged by one thing, the load calculation, and the date it was built changes nothing. Headroom earns a dedicated run, typically on a 40 to 60 amp breaker depending on the unit. Without it, you get a load-management device priced against a panel or service upgrade, and you pick. We handle the permit and see the inspection through.',
+        body: 'Old or new, every house in Cleves is judged by one thing, the load calculation, and the date it was built changes nothing. If the panel has headroom, the charger earns a dedicated run, typically on a 40 to 60 amp breaker depending on the unit. If it doesn’t, you get a load-management device priced against a panel or service upgrade, and you pick between them. Either way, we handle the permit and see the inspection through.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const cleves: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price an EV charger installation in Cleves?',
-        a: 'A single flat rate follows a look inside your panel. It depends on the charger you pick, how far the cable must travel to reach the car, and any repair or upgrade the panel needs. You approve that figure first, and financing is offered.',
+        a: 'We give you a single flat rate after looking inside your panel. That figure depends on the charger you pick, how far the cable must travel from the panel to reach the car, and any repair or upgrade the panel needs before it can carry the load. You approve the number before any work starts, and financing is offered if you’d rather spread the cost.',
       },
       {
         q: 'How long is a typical EV charger installation day in Cleves?',
@@ -52,7 +52,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'Why not save money and install the EV charger myself in Cleves?',
-        a: 'Charging pulls serious current for hours on end. The circuit must suit the unit, the load calculation must show the house can spare the capacity, and a permit and inspection follow. That’s licensed-electrician territory, and mistakes show up as heat in the panel.',
+        a: 'Because charging pulls serious current for hours on end, and a mistake shows up as heat in the panel. The circuit must suit the unit, the load calculation must show the house can spare the capacity, and a permit and inspection follow, all of which puts the job in licensed-electrician territory.',
       },
     ],
   },

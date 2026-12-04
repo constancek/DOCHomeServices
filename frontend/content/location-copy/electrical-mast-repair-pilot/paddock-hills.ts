@@ -33,11 +33,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Paddock Hills',
-        body: 'Weather starts most of our mast work in Paddock Hills. When a branch drapes over the drop wires, the pole, sunk deep and built for it, passes the strain to the lighter pipe on your roof. Repeated gusts manage the same thing more slowly. Bending becomes serious once it breaks the seal around the roof hole or wrenches the drop fitting, letting rain inside and giving the utility reason to keep the power off. Repair of storm damage on your side is a question for your homeowner’s policy, not for the utility. When the wind dies, eyeball the mast from the driveway.',
+        body: 'Weather starts most of our mast work in Paddock Hills. When a branch drapes over the drop wires, the pole, sunk deep and built for it, passes the strain to the lighter pipe on your roof, and repeated gusts manage the same thing more slowly. Bending becomes serious once it breaks the seal around the roof hole or wrenches the drop fitting, letting rain inside and giving the utility reason to keep the power off. Repair of storm damage on your side is a question for your homeowner’s policy, not for the utility. When the wind dies, eyeball the mast from the driveway to see whether it has moved.',
       },
       {
         title: 'The Utility’s Side and Yours in Paddock Hills',
-        body: 'Follow the wires from the pole to the clamp on your wall. That span is the utility’s, along with the meter. From the clamp inward, the mast, weatherhead, riser, entrance cable and meter box are your property. The utility de-energizes, our crew finishes in a single day on most jobs, the inspector visits, and only then does the utility power the house again. Permits filed at booking keep those steps from stalling.',
+        body: 'Follow the wires from the pole to the clamp on your wall; that span is the utility’s, along with the meter. From the clamp inward, the mast, weatherhead, riser, entrance cable and meter box are your property, and that is the part we repair. The work then runs in order: the utility de-energizes, our crew finishes in a single day on most jobs, the inspector visits, and only then does the utility power the house again. Filing permits at booking keeps those steps from stalling.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const paddockHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does mast repair usually cost in Paddock Hills?',
-        a: 'Expect one flat number, quoted once your service entrance has been inspected. Spot repairs run lower than a brand-new mast. The footage of cable and flashing to renew, and permit costs, nudge it up or down. You approve before anything starts, and financing helps qualifying homeowners.',
+        a: 'Expect one flat number, quoted once your service entrance has been inspected. Spot repairs run lower than a brand-new mast, and the footage of cable and flashing to renew, along with permit costs, nudges it up or down from there. You approve before anything starts, and financing helps qualifying homeowners.',
       },
       {
         q: 'How long is the power out for mast work in Paddock Hills?',

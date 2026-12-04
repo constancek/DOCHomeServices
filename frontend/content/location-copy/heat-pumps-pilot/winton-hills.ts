@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Heat pump repair in Winton Hills is work we do for property owners, not tenants. Nearly every household here rents (97.0% by Census figures), and most of those homes are public housing at Winton Terrace and Findlater Gardens, which the Cincinnati Metropolitan Housing Authority repairs through its own work orders. The heat pumps we fix belong to private owners of two-family houses and small buildings, in a neighborhood where electricity heats more homes than gas. We diagnose the unit, and the owner approves a flat price before work.',
   emergencyParagraph:
-    'NOAA normals for CVG show January lows around 23F. A Winton Hills apartment without heat on a night like that is dangerous for babies and older tenants, and for anyone ill, so tenants should report it the same day to CMHA or their landlord. For private owners we repair heat pumps and air handlers, often the same day, weekends included.',
+    'NOAA normals for CVG show January lows around 23F, and a Winton Hills apartment without heat on a night like that is dangerous for babies, older tenants and anyone ill, so tenants should report it the same day to CMHA or their landlord. For private owners we repair heat pumps and air handlers, often the same day, weekends included.',
   commonIntro:
     'Private rentals in Winton Hills often run on electric heat. These are the heat pump faults owners call us about most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Tenants can rule out a few things without opening any equipment: the thermostat should be on heat, and a tripped breaker in a reachable panel is worth resetting once. Owners can also change the filter and clear snow or trash from around the outdoor unit. Light frost and steam with the fan paused is a defrost cycle, not a fault. If heat comes back, nobody needs us. If not, CMHA residents file a work order and private tenants notify the landlord in writing. Owners can send us when the coil stays iced or the aux heat light never goes out. We explain the fault and price it first.',
+        body: 'Tenants can rule out a few things without opening any equipment: the thermostat should be on heat, and a tripped breaker in a reachable panel is worth resetting once. Owners can also change the filter and clear snow or trash from around the outdoor unit. Light frost and steam with the fan paused is a defrost cycle, not a fault, so let it finish before worrying. If heat comes back, nobody needs us. If it doesn’t, the next step depends on who you are: CMHA residents file a work order and private tenants notify the landlord in writing. Owners can send us when the coil stays iced or the aux heat light never goes out, and we explain the fault and price it first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Winton Hills?',
-        body: 'For an owner, the heat pump’s own date matters, not the building’s, which here often goes back to the 1940s or 1950s. A sound unit with a bad capacitor, contactor or fan motor is worth repairing. An older unit with a seized compressor or a leak that keeps returning is where we price repair and replacement together, because each breakdown leaves a tenant without heat. Replacement work in the city needs a permit from Cincinnati Buildings & Inspections, and we pull it. A failing heat pump also shows up on the Duke Energy bill, wherever the owner pays for heat.',
+        body: 'For an owner, the heat pump’s own date matters, not the building’s, which here often goes back to the 1940s or 1950s. A sound unit with a bad capacitor, contactor or fan motor is worth repairing. An older unit with a seized compressor or a leak that keeps returning is where we price repair and replacement together, because each breakdown leaves a tenant without heat, and wherever the owner pays for heat, a failing heat pump also shows up on the Duke Energy bill. If replacement wins, the work in the city needs a permit from Cincinnati Buildings & Inspections, and we pull it.',
       },
     ],
     whyTitle: 'Why Winton Hills Landlords Call Us',

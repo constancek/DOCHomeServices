@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'Builders in Madeira were busiest in the 1950s, and that decade decides how recessed lighting goes in. Census figures set the median house at 1960, and almost every home is a detached house lived in by its owner. Many of those mid-century houses carry an insulated attic over the top floor and a basement finished decades ago or still bare. Some prewar homes have plaster, and the 2010s infill is drywall. Each can is marked and the flat price settled before cutting.',
+    'Builders in Madeira were busiest in the 1950s, and that decade decides how recessed lighting goes in. Census figures set the median house at 1960, and almost every home is a detached house lived in by its owner. Many of those mid-century houses carry an insulated attic over the top floor and a basement finished decades ago or still bare, while some prewar homes have plaster and the 2010s infill is drywall. Because each of those ceilings cuts differently, each can is marked and the flat price settled before cutting.',
   commonIntro:
     'In Madeira, mid-century houses send us more recessed lighting work than anything else, mostly these four jobs:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const madeira: LocationServiceCopy = {
     },
     {
       q: 'We plan to finish our basement in Madeira. Should the lights be planned now?',
-      a: 'Yes. Exposed joists let us run the circuit, hang housings and arrange cans around a TV corner, a bar or a play area in one pass. That beats reopening new drywall and repainting it later.',
+      a: 'Yes. While the joists are exposed, we can run the circuit, hang housings and arrange cans around a TV corner, a bar or a play area in one pass. That beats reopening new drywall and repainting it later.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Madeira',
-        body: 'Many rooms in Madeira are still lit the way the builder left them in the 1950s, with a single dome overhead and lamps in the corners. Run quick checks first, which means a fresh bulb, the switch, the breaker and an LED-rated dimmer. If the room is still dim, we size up the space and the ceiling, pick where each can lands, choose housings, wire, mount and test. Spacing makes or breaks it, because gaps too wide leave dark bands and cans too tight wash the room out. We base the fixture count on how your family actually uses the room.',
+        body: 'Many rooms in Madeira are still lit the way the builder left them in the 1950s, with a single dome overhead and lamps in the corners. Before deciding the room needs new lighting, run quick checks: a fresh bulb, the switch, the breaker and an LED-rated dimmer. If the room is still dim after that, we size up the space and the ceiling, pick where each can lands, choose housings, then wire, mount and test them. Spacing makes or breaks the result, because gaps too wide leave dark bands and cans too tight wash the room out, so we base the fixture count on how your family actually uses the room.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Madeira',
-        body: 'Climb into an attic in Madeira and you’ll usually find insulation lying across the ceiling, so any can touching it needs an IC rating. A garage ceiling beneath living space is fire-rated, and we cut it only with a plan to keep that rating. New lights mean a dedicated circuit or at least a load calculation on the current one, and wiring from the Eisenhower years gets inspected before we tie in. Existing cable stays protected. Open basement joists make simple work, finished drywall needs careful access, and we pull the permit where one is needed.',
+        body: 'Climb into an attic in Madeira and you’ll usually find insulation lying across the ceiling, so any can touching it needs an IC rating. A garage ceiling beneath living space is fire-rated, and we cut it only with a plan to keep that rating. New lights mean a dedicated circuit or at least a load calculation on the current one, and wiring from the Eisenhower years gets inspected before we tie in, with the existing cable kept protected throughout. Open basement joists make simple work, finished drywall needs careful access, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Madeira',
-        body: 'In a kitchen in Madeira, LED cans put steady light right where you chop and stir. They need a sliver of an incandescent bulb’s power and seldom need changing. A finished rec room downstairs turns bright and open. Bathrooms get a damp-listed trim by the tub. Over the sink or along a bookcase wall, extra accent cans can go in while the ceiling is open.',
+        body: 'In a kitchen in Madeira, LED cans put steady light right where you chop and stir, and they do it on a sliver of an incandescent bulb’s power while seldom needing a change. Downstairs, the same cans turn a finished rec room bright and open, and bathrooms get a damp-listed trim by the tub. If you’d like accent light over the sink or along a bookcase wall, extra cans can go in while the ceiling is open.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const madeira: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does adding recessed lights cost in Madeira?',
-        a: 'One flat rate, given after the room is laid out. The can count, access above the ceiling and the wiring decide the number. Lighting an open basement or a kitchen mid-remodel costs less than cutting finished drywall, and financing is there for qualifying homeowners.',
+        a: 'You get one flat rate, given after the room is laid out, and three things decide the number: the can count, access above the ceiling and the wiring. Lighting an open basement or a kitchen mid-remodel costs less than cutting finished drywall, since the ceiling is already open. Financing is there for qualifying homeowners.',
       },
       {
         q: 'Can recessed lights go in a bathroom or a damp basement in Madeira?',

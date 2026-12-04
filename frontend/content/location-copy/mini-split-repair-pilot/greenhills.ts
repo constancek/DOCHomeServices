@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Greenhills was built by the federal government as a Greenbelt town in the mid-1930s, and the village says its original homes never had basements, with some mechanicals in a crawl space. Add a median house from 1955, per Census figures, and you get mini-splits mounted upstairs in townhomes and postwar houses, copper running down an outside wall and an outdoor unit in a small yard. About a third of homes are rented, so tenants go through the owner. Every repair gets a flat price before we start.',
   emergencyParagraph:
-    'By National Weather Service figures, July afternoons average a high of 86F, and an upstairs townhome bedroom runs warmer than that once its head quits. Grandparents, infants and people with asthma suffer first. If water drips into the room below or something smells burnt, switch off the breaker. Usually a technician can come that same day, weekends as well.',
+    'By National Weather Service figures, July afternoons average a high of 86F, and an upstairs townhome bedroom runs warmer than that once its head quits, which grandparents, infants and people with asthma feel first. If water drips into the room below or something smells burnt, switch off the breaker and wait for us. Usually a technician can come that same day, weekends as well.',
   commonIntro:
     'In Greenhills, the ductless calls we get mostly come from townhomes and postwar houses without basements. These four top the list:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'With no basement to poke around in, the owner checks are short. Swap the handset’s batteries and choose cool, heat or dry, since fan alone won’t change the room. Check the panel for a breaker that has tripped, and make sure the disconnect box on the outside wall is closed. The filters under the head’s front cover wash clean in a sink, then need to dry. Keep mulch and snow off the outdoor unit. After a power cut, leave the breaker off briefly, then reset it. If that sorts it, skip the visit. Dripping, a stubborn code, grinding or a still outdoor fan means we diagnose, price and test.',
+        body: 'With no basement to poke around in, the owner checks are short. Start by swapping the handset’s batteries and choosing cool, heat or dry, since fan alone won’t change the room. If the head still sits idle, check the panel for a breaker that has tripped, and make sure the disconnect box on the outside wall is closed. The filters under the head’s front cover wash clean in a sink, though they need to dry before going back in. Keep mulch and snow off the outdoor unit so it can move air. After a power cut, leave the breaker off briefly, then reset it. If that sorts it, skip the visit. Dripping, a stubborn code, grinding or a still outdoor fan means a part has failed, and we diagnose, price and test.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Greenhills',
-        body: 'Judge the unit, not the 1930s or 1950s townhome it hangs in. An indoor fan motor, a temperature sensor, a clogged drain line or a weeping flare joint is ordinary repair work. Once the compressor quits, the coil springs a leak, the control board is discontinued or breakdowns become a habit, a new system gets priced as well. On an old multi-zone unit, one dead head can make replacing the better buy, and our Mini-Split Installation page covers that route. Duke Energy Ohio delivers power in the village, so a whole-street outage goes to them.',
+        body: 'Judge the unit, not the 1930s or 1950s townhome it hangs in. An indoor fan motor, a temperature sensor, a clogged drain line or a weeping flare joint is ordinary repair work. Once the compressor quits, the coil springs a leak, the control board is discontinued or breakdowns become a habit, a new system gets priced as well. On an old multi-zone unit, one dead head can make replacing the better buy, and our Mini-Split Installation page covers that route. Before any of this, rule out the grid: Duke Energy Ohio delivers power in the village, so a whole-street outage goes to them.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for Mini-Split Repair',

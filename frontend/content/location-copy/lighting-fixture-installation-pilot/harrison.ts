@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Right on the Indiana line, Harrison has grown fast, and Census counts put its median house at 1992, with a big share finished after 2000. That means tall foyers, open kitchens with islands and ceiling boxes that are normally grounded, though builders tended to leave plain domes and strip lights behind. Townhouses and apartment buildings make up a real slice of the city too. An electrician still looks inside each box and checks the feed before quoting one flat number, so nothing comes down on a guess.',
+    'Right on the Indiana line, Harrison has grown fast, and Census counts put its median house at 1992, with a big share finished after 2000. That means tall foyers, open kitchens with islands and ceiling boxes that are normally grounded, though builders tended to leave plain domes and strip lights behind. Townhouses and apartment buildings make up a real slice of the city too, and in every kind of home an electrician still looks inside each box and checks the feed before quoting one flat number, so nothing comes down on a guess.',
   commonIntro:
     'For houses and townhouses in Harrison, the calls usually sound like these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Harrison',
-        body: 'Builder fixtures from the 1990s and 2000s date a house faster than almost anything else, and swapping them makes a room look finished. When one stops working, put in a fresh bulb, flip its switch and peek at the panel for a tripped breaker. Dimmers on LED bulbs need to be LED-rated or they flicker. After the old fixture comes off, our electrician confirms the box is screwed tight to framing, checks the push-in connections and makes sure the ground is landed. Anything below code gets corrected, then the new light is hung, wired and switched on to test.',
+        body: 'Builder fixtures from the 1990s and 2000s date a house faster than almost anything else, and swapping them makes a room look finished. After the old fixture comes off, our electrician confirms the box is screwed tight to framing, checks the push-in connections and makes sure the ground is landed. Anything below code gets corrected, then the new light is hung, wired and switched on to test, and if it sits on a dimmer with LED bulbs, that dimmer needs to be LED-rated or it will flicker. Later on, when a light stops working, put in a fresh bulb, flip its switch and peek at the panel for a tripped breaker.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Harrison',
@@ -35,7 +35,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Harrison',
-        body: 'LED fixtures give clean, bright light for little electricity, run cool and rarely need a bulb, which counts in a foyer you can’t reach from a stepladder. Open kitchens here pair a ceiling fixture for the room with pendants for the island. Dining tables need light pooled on them, and great rooms look best when overhead light and lamps split the job.',
+        body: 'LED fixtures give clean, bright light for little electricity, run cool and rarely need a bulb, which counts in a foyer you can’t reach from a stepladder. Past the fixture itself, each room wants light matched to how it gets used. Open kitchens here pair a ceiling fixture for the room with pendants for the island, dining tables need light pooled on them, and great rooms look best when overhead light and lamps split the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Light Fixtures',

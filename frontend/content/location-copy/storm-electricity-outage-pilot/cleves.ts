@@ -37,11 +37,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Cleves',
-        body: 'Give any fallen wire the same distance you would a live one, and keep the children and the dog indoors. Pulling branches off it is a job for nobody but the line crew, so dial 911 and your utility before ringing an electrician. Park a generator outside, far from doors and windows, and run each appliance on its own cord to it. Patched into the panel or a socket with no transfer switch, it sends current up the line where a lineworker may be working, and that can kill. A main breaker that pops a second time should stay down. Report a wrecked mast before the chainsaw starts.',
+        body: 'Give any fallen wire the same distance you would a live one, and keep the children and the dog indoors. Pulling branches off it is a job for nobody but the line crew, so dial 911 and your utility before ringing an electrician. Park a generator outside, far from doors and windows, and run each appliance on its own cord to it. Patched into the panel or a socket with no transfer switch, it sends current up the line where a lineworker may be working, and that can kill. Inside, a main breaker that pops a second time should stay down, and outside, a wrecked mast should be reported before the chainsaw starts on the limbs around it.',
       },
       {
         title: 'Surge Damage After a Storm in Cleves',
-        body: 'Lightning that lands close to the wires can leave a bigger repair bill than the blackout. The jolt travels into whatever was plugged in, and it tends to finish off sump pump controls, the furnace board, the fridge and the TV. New builds suffer it as much as 1930s houses do in Cleves. With the service torn down, it makes sense to fit a whole-home surge protector at the panel, the lowest-cost protection on our van.',
+        body: 'Lightning that lands close to the wires can leave a bigger repair bill than the blackout. The jolt travels into whatever was plugged in, and it tends to finish off sump pump controls, the furnace board, the fridge and the TV. New builds suffer it as much as 1930s houses do in Cleves. While the service is torn down anyway, it makes sense to fit a whole-home surge protector at the panel, the lowest-cost protection on our van.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Call Us After a Storm',
@@ -54,7 +54,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does an insurer need for storm damage in Cleves?',
-        a: 'Clear photos taken before repairs start and an itemised invoice once we finish. Damage on the homeowner’s side is something to take up with your insurer, since the utility doesn’t pay for it. We give you both documents, and financing for qualifying homeowners can carry the cost while the claim is processed.',
+        a: 'Insurers want clear photos taken before repairs start and an itemized invoice once we finish, and we give you both documents. Damage on the homeowner’s side is something to take up with your insurer, since the utility doesn’t pay for it, and while the claim is processed, financing for qualifying homeowners can carry the cost.',
       },
       {
         q: 'How quickly can you come out after a storm hits Cleves?',

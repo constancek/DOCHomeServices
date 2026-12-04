@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Since the village dissolved in 2019, Newtonsville has been part of Wayne Township, and most houses around it are detached, owner-occupied and built in the 1970s or early 1980s, per Census figures. More than half heat with electricity, and some still burn fuel oil, so a heat pump or electric furnace is often the priciest thing a surge can reach. Panels from those years can be close to full. We open the panel first, say so if strips would be enough, and give the price before work.',
+    'Since the village dissolved in 2019, Newtonsville has been part of Wayne Township, and most houses around it are detached, owner-occupied and built in the 1970s or early 1980s, per Census figures. More than half heat with electricity, and some still burn fuel oil, so a heat pump or electric furnace is often the priciest thing a surge can reach. Panels from those years can be close to full, which limits where a protector can go. We open the panel first, say so if strips would be enough, and give the price before work.',
   commonIntro:
     'Electric heat on panels from the 1970s accounts for most of what we find around Newtonsville.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Newtonsville',
-        body: 'Lightning gets the headlines, yet the common surge is a small jolt from grid switching or a motor cycling, repeated over and over until the boards inside a heat pump, a furnace and modern appliances give out. Where electricity carries the heating, as it does in more than half the homes around Newtonsville, a device at the panel protects that system first. It also keeps the refrigerator, washer and TV in service longer, lowers the chance of fire from a power spike and keeps any smart thermostat or camera working. Storm season becomes less of a worry.',
+        body: 'Lightning gets the headlines, yet the common surge is a small jolt from grid switching or a motor cycling, repeated over and over until the boards inside a heat pump, a furnace and modern appliances give out. Where electricity carries the heating, as it does in more than half the homes around Newtonsville, a device at the panel protects that system first. It also keeps the refrigerator, washer and TV in service longer, lowers the chance of fire from a power spike and keeps any smart thermostat or camera working, so a storm rolling through becomes less of a worry.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Newtonsville',
@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Newtonsville',
-        body: 'A whole-home unit hangs on the panel itself, so we look for an empty slot and a mounting spot with short wire runs. If the panel is crammed or tired, it gets dealt with first, and replacing it stays your decision. Work follows the electrical code and the maker’s instructions. Clermont County Building Inspection issues permits for Wayne Township, and we pull ours there and set up the inspection.',
+        body: 'A whole-home unit hangs on the panel itself, so we look for an empty slot and a mounting spot with short wire runs. If the panel is crammed or tired, it gets dealt with first, though replacing it stays your decision. The install itself follows the electrical code and the maker’s instructions. Clermont County Building Inspection issues permits for Wayne Township, so we pull ours there and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Will a panel surge device protect everything in my house near Newtonsville?',
-        a: 'It covers the big outside events best, the ones that wreck several appliances in one go. It can’t do as much when a motor inside starts on the same circuit, and it does nothing for a TV cable or a network cable. Keep strips on those.',
+        a: 'Not everything. It covers the big outside events best, the ones that wreck several appliances in one go. Surges that start inside the house are harder, so when a motor starts on the same circuit it can’t do as much, and it does nothing for a surge coming in on a TV cable or a network cable. Keep strips on that gear so both paths are covered.',
       },
       {
         q: 'Is a whole-home surge protector a DIY job in Newtonsville?',

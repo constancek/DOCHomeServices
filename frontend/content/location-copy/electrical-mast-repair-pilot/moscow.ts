@@ -33,11 +33,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Moscow',
-        body: 'The March 2012 tornado showed the village what wind can do, and ordinary storms are still the main reason we’re out on masts. A bough that falls across the line between pole and house loads the house end, since a pole is set far deeper than any mast. Steady wind does it slowly. Real trouble comes once the roof boot splits or the clamp holding the line works loose, because rain gets inside and the utility will hold off on restoring power. Owner-side harm is for your homeowner’s insurer, not the utility. After limbs fall, check from the yard that the pipe is still plumb.',
+        body: 'The March 2012 tornado showed the village what wind can do, and ordinary storms are still the main reason we’re out on masts. A bough that falls across the line between pole and house loads the house end, since a pole is set far deeper than any mast, and steady wind does the same thing slowly. Real trouble comes once the roof boot splits or the clamp holding the line works loose, because rain gets inside and the utility will hold off on restoring power. Owner-side harm is for your homeowner’s insurer, not the utility. After limbs fall, check from the yard that the pipe is still plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Moscow',
-        body: 'In Moscow, all of it, from the cap and pipe to the riser, wiring and meter box, is yours. Sequence matters here. The utility kills the service, our electrician spends a single day on the work in most cases, and then the inspector visits. Not until that visit ends in a pass will the utility switch you back on, so the permit and the inspection get booked the same day you call us.',
+        body: 'In Moscow, all of it, from the cap and pipe to the riser, wiring and meter box, is yours, and the repair follows a set order. The utility kills the service, our electrician spends a single day on the work in most cases, and then the inspector visits. Not until that visit ends in a pass will the utility switch you back on, which is why the permit and the inspection get booked the same day you call us.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Mast Repair',

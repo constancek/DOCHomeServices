@@ -12,7 +12,7 @@ export const highlandHeights: LocationServiceCopy = {
     },
     {
       q: 'Does a house with electric heat in Highland Heights need surge protection more?',
-      a: 'It has more riding on it. A heat pump’s outdoor unit and air handler both run on control boards, and years of small spikes chip at them. One device in the breaker box guards that system plus the fridge, washer and everything else on the line. We look first, then give a fixed number.',
+      a: 'Yes, because it has more riding on it. A heat pump’s outdoor unit and air handler both run on control boards, and years of small spikes chip away at them. One device in the breaker box guards that system along with the fridge, washer and everything else on the line, so a single install covers the whole house. We look at the panel first, then give a fixed number.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Highland Heights',
-        body: 'Lots of people in Highland Heights can skip us. A student or renter whose valuables are a laptop and a game console should spend the money on two decent strip protectors, and we’ll say that. Owners with a heat pump, an air handler, appliances with electronic controls and a house full of connected devices are the ones a breaker-box device suits, and the strips stay on behind the TV and desk. If breakers keep tripping or lights flicker, the culprit may be a loose connection or a tired panel, so we test for that before selling anything. An old strip that soaked up a nasty surge may be spent.',
+        body: 'Lots of people in Highland Heights can skip us. A student or renter whose valuables are a laptop and a game console should spend the money on two decent strip protectors, and we’ll say that. Owners with a heat pump, an air handler, appliances with electronic controls and a house full of connected devices are the ones a breaker-box device suits, and the strips stay on behind the TV and desk, though an old strip that soaked up a nasty surge may be spent. If breakers keep tripping or lights flicker, the culprit may be a loose connection or a tired panel, so we test for that before selling anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Highland Heights',

@@ -27,7 +27,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Elmwood Place',
-        body: 'In houses this old, the biggest gain is flow. Steel from the village’s early decades has narrowed inside, so a shower fades whenever someone opens the kitchen tap. Fresh PEX or copper laid out for the house restores a strong stream at each fixture and ends leaks wandering from room to room. Residents also notice clear glasses once rusty lines are gone. For landlords, it means fewer midweek emergency calls and a building that commands more when it is sold or re-let. We take the old steel away with us.',
+        body: 'In houses this old, the biggest gain is flow. Steel from the village’s early decades has narrowed inside, so a shower fades whenever someone opens the kitchen tap. Fresh PEX or copper laid out for the house restores a strong stream at each fixture and ends the leaks that wander from room to room, and once the rusty lines are gone, residents notice their glasses come out clear. Landlords see the gain in other terms: fewer midweek emergency calls and a building that commands more when it is sold or re-let. When the job is done, we take the old steel away with us.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Elmwood Place',
@@ -35,7 +35,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Elmwood Place',
-        body: 'Smaller houses here rank among the quicker jobs, and the range runs a few days to a week depending on home size. Crews move a room at a time, keep water flowing as much as possible and limit shutoffs to brief tie-ins. Owners and tenants hear each step in advance, and floors are swept when we leave. Old steel goes out with the crew the same day.',
+        body: 'Smaller houses here rank among the quicker jobs, and the range runs a few days to a week depending on home size. Crews move a room at a time and keep water flowing as much as possible, limiting shutoffs to brief tie-ins. Owners and tenants hear each step in advance, so nobody is surprised by a dry tap, and when we leave the floors are swept and the old steel goes out with the crew the same day.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Repiping',

@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How do yard lights survive the winter at a house in Summerside?',
-        a: 'With wet-location fixtures, burial-rated cable and joints sealed against water. Clermont County sees about 100 nights a year at or below freezing (NOAA), so we give the transformer headroom and mount it where drifts can’t reach. Indoor connectors used outdoors are the usual weak spot.',
+        a: 'With wet-location fixtures, burial-rated cable and joints sealed against water, since indoor connectors used outdoors are the usual weak spot. Clermont County sees about 100 nights a year at or below freezing (NOAA), so we also give the transformer headroom and mount it where drifts can’t reach.',
       },
     ],
   },

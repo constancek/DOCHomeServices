@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'In Erlanger, the patio request we hear first is simple to say, a wall switch by the back door that turns the outside lights on. Census figures put the median house at 1976, and many mid-century streets have a patio or deck off the kitchen with one porch lamp and lights that plug in. Homes from the 1990s on often have a builder deck with space for a grill station. About a third of homes are rented. We trace the power, then quote it before the lawn is touched.',
+    'In Erlanger, the patio request we hear first is simple to say, a wall switch by the back door that turns the outside lights on. Census figures put the median house at 1976, and many mid-century streets have a patio or deck off the kitchen with one porch lamp and lights that plug in. Homes from the 1990s on often have a builder deck with space for a grill station. About a third of homes are rented, and for those the owner signs off on the work. In every case, we trace the power, then quote it before the lawn is touched.',
   commonIntro:
     'Mid-century streets and newer subdivisions in the city both send us these four patio lighting requests most often.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Erlanger',
-        body: 'In Erlanger, the spaces we light run from small concrete slabs to tall raised decks, so the fixtures change with them. Strung and hanging lights suit an open slab, as long as a taut support cable with strain relief holds them. Flush deck lights and under-rail strips fit the raised decks behind newer homes, and riser lights keep stairs readable. A spot on a maple or a garden bed beside the patio adds depth. Fixtures under a solid roof need damp-location ratings, and those out in the rain need wet-location ratings. If a patio receptacle stops working, push its GFCI reset and check the breaker.',
+        body: 'In Erlanger, the spaces we light run from small concrete slabs to tall raised decks, so the fixtures change with them. Strung and hanging lights suit an open slab, as long as a taut support cable with strain relief holds them. Flush deck lights and under-rail strips fit the raised decks behind newer homes, and riser lights keep stairs readable. Around either kind of space, a spot on a maple or a garden bed beside the patio adds depth. Fixtures under a solid roof need damp-location ratings, and those out in the rain need wet-location ratings. And when a patio receptacle stops working, push its GFCI reset and check the breaker before anything else.',
       },
       {
         title: 'Patio Lighting Layouts in Erlanger',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Erlanger',
-        body: 'Job one is finding out whether a weatherproof receptacle already lives near the chairs. Where there is none, or where a switch by the kitchen door is wanted, we feed a line out past the rim joist, up into a soffit or beneath a cut strip of turf. GFCI sits at the head of each line, and splices close inside weatherproof boxes, because January lows here hover about 23°F. That line’s cost comes first, with permits pulled as required.',
+        body: 'Job one is finding out whether a weatherproof receptacle already lives near the chairs. Where there is none, or where a switch by the kitchen door is wanted, we feed a line out past the rim joist, up into a soffit or beneath a cut strip of turf. Because January lows here hover about 23°F, GFCI sits at the head of each line and splices close inside weatherproof boxes. You see that line’s cost first, and we pull permits as required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Patio Lighting',

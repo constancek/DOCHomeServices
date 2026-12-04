@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'In Summerside, a home that’s fully or partly dark while the neighbours have power has usually taken storm damage past the meter, on gear the owner answers for, and that’s our repair. Census figures place most construction between the 1960s and the 1990s, with roughly a third of units in apartment buildings, so shared meter banks come up often. Even the younger houses catch limbs on the drop and surges through circuit boards. Everything gets photographed and priced before a tool comes out.',
+    'In Summerside, a home that’s fully or partly dark while the neighbors have power has usually taken storm damage past the meter, on gear the owner answers for, and that’s our repair. Census figures place most construction between the 1960s and the 1990s, with roughly a third of units in apartment buildings, so shared meter banks come up often. Being younger doesn’t spare a house, though, since even the newer ones catch limbs on the drop and surges through circuit boards. Everything gets photographed and priced before a tool comes out.',
   emergencyParagraph:
     'A storm that knocks out power in Summerside also stops furnaces and air conditioners and leaves sump pumps dead, sometimes as the rain keeps coming. Lines on the ground are for 911 and Duke Energy Ohio to deal with first. The next morning everyone books together, yet we still reach most homes before dark, Saturday and Sunday included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Summerside',
-        body: 'Picture standing in a dark kitchen in Summerside, watching the townhouses across the lot light back up. That pattern nearly always means damage to equipment you own. The utility’s property is the poles, the service line, overhead or buried, and the meter, and its crews stop at the meter. Weatherhead, riser, mounting hardware, meter box and panel are the owner’s, and the box is the one nobody expects. A damaged service stays unhooked. We photograph it, rebuild it, file the permit with Clermont County Building Inspection, book the inspection, then supply the utility with its release.',
+        body: 'Picture standing in a dark kitchen in Summerside, watching the townhouses across the lot light back up. When the neighbors have power and you don\'t, the damage is nearly always on equipment you own, because the utility’s crews stop at the meter. The utility’s property is the poles, the service line, overhead or buried, and the meter itself. Everything past that belongs to the owner: the weatherhead, riser, mounting hardware, meter box and panel, and the meter box is the piece nobody expects to be theirs. Until that damage is fixed, the service stays unhooked. We photograph what broke, rebuild it, file the permit with Clermont County Building Inspection and book the inspection, then supply the utility with the release it needs to reconnect you.',
       },
       {
         title: 'Storm Safety Before the Repair in Summerside',
-        body: 'Every wire that falls in Summerside should be treated as hot. Youngsters and pets stay behind closed doors, and the branch draped on it stays draped. Your first calls are to 911 and the utility, and we follow. If a portable generator carries you through the wait, give it a spot outdoors that’s nowhere near a door or window and run each appliance on its own cord. Plugged into a wall socket or the panel minus a transfer switch, a generator pushes current onto the street wires and can kill the line crew. A main that trips twice stays off. Call us before the yard work.',
+        body: 'Every wire that falls in Summerside should be treated as hot. Keep youngsters and pets behind closed doors, and leave any branch draped on a line where it is. Your first calls are to 911 and the utility, and we follow. If a portable generator carries you through the wait, give it a spot outdoors that’s nowhere near a door or window and run each appliance on its own cord, because a generator plugged into a wall socket or the panel without a transfer switch pushes current onto the street wires and can kill the line crew. A main that trips twice stays off, and you should call us before starting the yard work.',
       },
       {
         title: 'Surge Damage After a Storm in Summerside',
@@ -50,11 +50,11 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'What paperwork will my insurer want after storm damage in Summerside?',
-        a: 'Pictures of the damage from before the repair, and an invoice itemising the work. Homeowner-side storm damage is between you and your insurer rather than the utility. We photograph on day one and itemise everything, and qualifying homeowners can finance.',
+        a: 'Your insurer will want pictures of the damage from before the repair, and an invoice itemizing the work. Homeowner-side storm damage is between you and your insurer rather than the utility, so that paperwork carries the claim. We photograph on day one and itemize everything, and qualifying homeowners can finance.',
       },
       {
         q: 'How soon can you get to Summerside after a big storm?',
-        a: 'Phone early, even before the branches are cleared. Electricians and inspectors book the same morning in the order calls come in. Most homes are still reached that day, and the repair itself usually fits inside a single day.',
+        a: 'Phone early, even before the branches are cleared, because electricians and inspectors book the same morning in the order calls come in. Most homes are still reached that day, and once we’re there, the repair itself usually fits inside a single day.',
       },
     ],
   },

@@ -31,15 +31,15 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mulberry',
-        body: 'Builder lighting is the usual complaint here. One fixture centered over the kitchen or living room leaves the edges dull and throws your shadow across the counter. Run through the quick checks first, which are a replacement bulb, the switch, the breaker and a dimmer made for LED. Then we review the room, see how the ceiling is framed and sketch placement. Cans spread too thin leave dim pockets, and cans packed close glare. We steer light onto counters, sofas and walkways, and suggest the can count the room calls for.',
+        body: 'Builder lighting is the usual complaint here: one fixture centered over the kitchen or living room leaves the edges dull and throws your shadow across the counter. Run through the quick checks first, which are a replacement bulb, the switch, the breaker and a dimmer made for LED. If the room is still dim, we review it, see how the ceiling is framed and sketch placement, because spacing decides the result: cans spread too thin leave dim pockets, and cans packed close glare. We steer light onto counters, sofas and walkways, and suggest the can count the room calls for.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mulberry',
-        body: 'Builder drywall cuts cleanly, but what sits over it still decides the job. Below an attic, each housing touching insulation needs an insulation-contact rating. Between condo or townhouse units, the ceiling may be fire-rated and can’t be opened without a plan. Fresh cans usually need a dedicated circuit, or a load check at least, and with electric heat common here that check matters. We protect existing cable, select the housing, wire and mount each light, then test it. A ceiling already open for a remodel goes quickest. We pull the permit.',
+        body: 'Builder drywall cuts cleanly, but what sits over it still decides the job in Mulberry. Below an attic, each housing that touches insulation needs an insulation-contact rating, and between condo or townhouse units the ceiling may be fire-rated and can’t be opened without a plan. Fresh cans usually need a dedicated circuit, or at least a load check, and with electric heat common here that check matters because the heating already draws on the panel. Once those questions are settled we protect existing cable, select the housing, wire and mount each light, then test it. A ceiling already open for a remodel goes quickest, and we pull the permit either way.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mulberry',
-        body: 'LED cans fit the open plans of many newer units. Kitchen counters get even, glare-free light, a bath gets a trim listed for damp areas, and a finished lower level feels larger. The lamps run for many years and draw a fraction of an incandescent’s power, which helps a panel already carrying electric heat. Accent cans above a cabinet run can get a separate switch.',
+        body: 'LED cans fit the open plans of many newer units in Mulberry. Kitchen counters get even, glare-free light, a bath gets a trim listed for damp areas, and a finished lower level feels larger. The lamps run for many years and draw a fraction of an incandescent’s power, which helps a panel already carrying electric heat. Where cans light a feature rather than a work surface, such as accent cans above a cabinet run, they can go on a separate switch.',
       },
     ],
     whyTitle: 'Why Condo and Townhouse Owners in Mulberry Choose Us for Recessed Lighting',

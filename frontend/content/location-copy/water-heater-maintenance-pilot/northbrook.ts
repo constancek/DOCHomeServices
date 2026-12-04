@@ -27,24 +27,24 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Northbrook',
-        body: 'Our technician starts at the drain valve, hooks up a hose and lets the tank run until no more sediment rides out with the water. Those minerals have been sitting under the burner or elements, soaking up heat meant for you. Then the anode: a sacrificial rod, chewed up so the steel shell isn’t, priced for replacement when little remains. The relief valve gets lifted by hand, and its discharge pipe is traced to the floor. On gas, we check burner, pilot, flue and fitting; on electric, elements and thermostats. In a 1960s house we also test the old shutoff. Fixes are quoted first.',
+        body: 'Our technician starts at the drain valve, hooks up a hose and lets the tank run until no more sediment rides out with the water, since those minerals have been sitting under the burner or elements, soaking up heat meant for you. Next comes the anode, a sacrificial rod that gets chewed up so the steel shell isn’t, and we price a replacement when little of it remains. The relief valve gets lifted by hand, and its discharge pipe is traced to the floor. On gas heaters we check burner, pilot, flue and fitting, and on electric ones, elements and thermostats. In a 1960s house we also test the old shutoff, and any fixes are quoted first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three tanks earn a visit: one that heats fine but has never seen a hose on its drain, one in a house you closed on with no service history, and one that started popping this season. Owners with a few rentals in Northbrook get the most from a yearly round. A tank wet at its seams or shell is the opposite case: that heater is done, and draining it won’t seal anything. Rusty water from the hot tap, or a heater close to finished, gets the same advice: put the money toward its replacement. Handy owners can bleed some water off at the valve between visits.',
+        body: 'Three tanks earn a visit: one that heats fine but has never seen a hose on its drain, one in a house you closed on with no service history, and one that started popping this season. Owners with a few rentals in Northbrook get the most from a yearly round that takes in each of their tanks. A tank wet at its seams or shell is the opposite case: that heater is done, and draining it won’t seal anything. Rusty water from the hot tap, or a heater close to finished, gets the same advice, which is to put the money toward its replacement. For tanks still worth keeping, handy owners can bleed some water off at the valve between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Northbrook',
-        body: 'Tank heaters get drained and have the anode pulled for a look. Tankless heaters get a descale, a cleaning solution pushed around the heat exchanger for a while, and the little screen at the inlet filter gets rinsed. Gas lines run to plenty of houses in Northbrook, and many heat with electricity, so either fuel may be waiting. Tankless as an upgrade is worth one conversation if you want it, and that’s the end of it.',
+        body: 'Tank heaters get drained and have the anode pulled for a look. Tankless heaters get a descale, with a cleaning solution pushed around the heat exchanger for a while, and the little screen at the inlet filter gets rinsed. The fuel varies as well: gas lines run to plenty of houses in Northbrook, and many heat with electricity, so we come ready for either. If you’re curious about tankless as an upgrade, it’s worth one conversation, and that’s the end of it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northbrook Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Licensed, insured people who passed a background check and a drug test. They know the basements under 1970s houses in Northbrook and the closets in its apartment buildings, quote a flat price before starting, and add no overtime for Saturdays.',
+      'Our people are licensed and insured, and each one passed a background check and a drug test. They know the basements under 1970s houses in Northbrook and the closets in its apartment buildings, quote a flat price before starting, and add no overtime for Saturdays.',
     sharedFaqs: [
       {
         q: 'What will a water heater tune-up in Northbrook cost?',
-        a: 'One flat number, settled before the drain valve is touched. What moves it: tank or tankless, gas or electricity, and how much room we have to work. A heater squeezed behind a basement storage rack takes longer. Parts we turn up, like an anode, get their own price and wait for your yes.',
+        a: 'One flat number, settled before the drain valve is touched. It moves with tank or tankless, gas or electricity, and how much room we have to work, so a heater squeezed behind a basement storage rack takes longer. Parts we turn up, like an anode, get their own price and wait for your yes.',
       },
       {
         q: 'How often does a tank need a service?',

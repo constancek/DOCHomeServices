@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'In the East End, furnace work comes in two kinds. Census figures date 54.4% of homes to before 1940; those houses keep the furnace below grade, flued up an old chimney and often reached down a tight stair. Houses and condos built from the 1990s on are usually a straight swap with the vent already run. Gas heats 79.6% of homes, so the new furnace almost always burns gas too. The quote is fixed in advance, and if a repair covers it, we’ll tell you.',
+    'In the East End, furnace work comes in two kinds. Census figures date 54.4% of homes to before 1940, and those houses keep the furnace below grade, flued up an old chimney and often reached down a tight stair. Houses and condos built from the 1990s on are usually a straight swap with the vent already run. Gas heats 79.6% of homes, so the new furnace almost always burns gas too. The quote is fixed in advance, and if a repair covers it, we’ll tell you.',
   emergencyParagraph:
-    'Babies, older relatives and the ill suffer first when a furnace quits near 23F. Smelling gas means getting out with hands off every switch, then calling the gas company. A CO alarm means clearing the house. A cracked heat exchanger keeps it off. When it’s in stock, most furnaces get replaced same day, weekends included, or you hear what’s doable.',
+    'Babies, older relatives and the ill suffer first when a furnace quits near 23F in the East End. If you smell gas, get out with hands off every switch, then call the gas company. A CO alarm means clearing the house, and a cracked heat exchanger means the furnace stays off. When it’s in stock, most furnaces get replaced same day, weekends included, or you hear what’s doable.',
   commonIntro:
     'Along Eastern Avenue and Riverside Drive, in pre-1940 houses and newer condos alike, a furnace that’s due for replacement tends to show it like this:',
   localFaqs: [
     {
       q: 'Can a furnace be saved after floodwater gets into a basement in the East End?',
-      a: 'If the water reached the burners, gas controls or blower, don’t run it; flooded gas controls aren’t safe to restart, so the furnace gets replaced. We check what the water touched, ducts and vent included, and price it before work. The National Weather Service lists basement flooding in the East End at an Ohio River stage of 55.5 feet.',
+      a: 'If the water reached the burners, gas controls or blower, don’t run it; flooded gas controls aren’t safe to restart, so the furnace gets replaced. That risk is real in the East End, where the National Weather Service lists basement flooding at an Ohio River stage of 55.5 feet. We check what the water touched, ducts and vent included, and price it before work.',
     },
     {
       q: 'Who handles the permit for a furnace replacement in the East End?',
@@ -33,7 +33,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in the East End',
-        body: 'Before any model is picked, we tally how much heat the house loses on a Cincinnati winter night; whatever the old furnace’s plate says is beside the point. Overshoot it and the burner lights and quits in short bursts while far rooms lag. Most homes along the river burn gas, so a gas unit takes over from a gas unit, and all-electric houses keep electric. If a boiler and radiators do the heating, that calls for a boiler, as a furnace would need ducts run through the house. We check vent route, gas line and ducts, carry the old furnace off, and pull the city mechanical permit.',
+        body: 'Before any model is picked, we tally how much heat the house loses on a Cincinnati winter night; whatever the old furnace’s plate says is beside the point. Overshoot it and the burner lights and quits in short bursts while far rooms lag. Fuel generally stays the same. Most homes along the river burn gas, so a gas unit takes over from a gas unit, and all-electric houses keep electric. If a boiler and radiators do the heating, that calls for a boiler, as a furnace would need ducts run through the house. We check vent route, gas line and ducts, carry the old furnace off, and pull the city mechanical permit.',
       },
       {
         title: 'Financing a New Furnace in the East End',
@@ -42,7 +42,7 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Furnace Installation',
     whyParagraph:
-      'From cramped basement stairs in pre-1940 houses to utility closets in newer condos, we replace furnaces all along the East End. We are family owned since 1993, licensed, insured and background-checked, and you approve the flat price before work.',
+      'From cramped basement stairs in pre-1940 houses to utility closets in newer condos, we replace furnaces all along the East End, and we have done it as a family-owned company since 1993. Our technicians are licensed, insured and background-checked, and you approve the flat price before work.',
     sharedFaqs: [
       {
         q: 'What sets the price of a new furnace in the East End?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington is largely 19th-century: 44.0% of homes went up in 1939 or earlier, per Census figures, and nearly half are rented. In the old rowhouses and brick homes a tankless unit goes on a basement or back-room wall, usually with a larger gas pipe and an exhaust cut through masonry, because an old chimney can’t serve it. In apartments the heater sits in a closet and switching is the owner’s call. Duke Energy Kentucky supplies the gas in Covington. We quote before starting.',
+    'Covington is largely 19th-century: 44.0% of homes went up in 1939 or earlier, per Census figures, and nearly half are rented. In the old rowhouses and brick homes a tankless unit goes on a basement or back-room wall, usually with a larger gas pipe and an exhaust cut through masonry, because an old chimney can’t serve it. In apartments the heater sits in a closet and switching is the owner’s call. Duke Energy Kentucky supplies the gas in Covington, and whichever kind of home it is, we quote before starting.',
   emergencyParagraph:
-    'Water spreading from the unit: close the cold valve under it, then gas or breaker. With gas in the air, get people out the front, leave every switch alone, light nothing, and reach the gas company from the sidewalk. Carbon monoxide alarm: out before anything. Babies, elders and sick tenants feel it first. Same day on most, weekends included.',
+    'If water is spreading from the unit, close the cold valve under it, then shut off the gas or the breaker. With gas in the air, get people out the front, leave every switch alone, light nothing, and reach the gas company from the sidewalk. If a carbon monoxide alarm goes off, get out before doing anything else. Babies, elders and sick tenants feel it first, and we reach most calls the same day, weekends included.',
   commonIntro:
     'For houses and apartments in Covington, these are the usual reasons we’re called.',
   localFaqs: [
@@ -33,20 +33,20 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Covington',
-        body: 'In a narrow rowhouse basement in Covington, getting a tank off the floor is half the appeal; the other half is that a tankless unit heats water as it flows, so a long shower doesn’t drain it. Three things decide whether yours can take one: the gas pipe from the meter, a place where the exhaust can leave a brick wall, and the number of fixtures you run together. The state handles plumbing inspections in Kentucky, and we book that. Financing is offered, decided instantly on approval, with no penalty for early payoff. A small household with a working tank should keep it; we’ll say so.',
+        body: 'In a narrow rowhouse basement in Covington, getting a tank off the floor is half the appeal; the other half is that a tankless unit heats water as it flows, so a long shower doesn’t drain it. Three things decide whether yours can take one: the gas pipe from the meter, a place where the exhaust can leave a brick wall, and the number of fixtures you run together. If the house passes on all three, the state handles plumbing inspections in Kentucky, and we book that inspection for you. Financing is offered, decided instantly on approval, with no penalty for early payoff. A small household with a working tank should keep it; we’ll say so.',
       },
       {
         title: 'Tankless Water Heater Repair in Covington, and When You Don’t Need It',
-        body: 'Before booking, run through the basics. Gas valve open, breaker on. Even a gas unit needs electricity, so a GFCI that has tripped, or a power cut along the street, shuts it off. A clogged strainer at the cold connection starves it; unscrew and rinse. Turn the faucet well open, as a thin stream may not light it, and expect a moment of cold between showers. After that, the faults are ours: codes that won’t stay cleared, tepid or surging water, shutoffs mid-shower, ignition or flame sensor failures, scale, leaking valves. We quote a repair against a new unit, judged on the unit.',
+        body: 'Before booking, run through the basics and make sure the gas valve is open and the breaker is on. Even a gas unit needs electricity, so a GFCI that has tripped, or a power cut along the street, shuts it off. A clogged strainer at the cold connection starves the heater of water, and it unscrews for a rinse. Turn the faucet well open, since a thin stream may not light the burner, and expect a moment of cold between showers. Once those are ruled out, the faults are ours: codes that won’t stay cleared, tepid or surging water, shutoffs mid-shower, ignition or flame sensor failures, scale and leaking valves. We judge the unit itself and quote a repair against a new one.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Covington',
-        body: 'Minerals in the water leave scale in every tankless unit, so once a year we connect a pump to the service valves and push descaling fluid through the heat exchanger. The inlet filter is rinsed, a gas unit’s exhaust and condensate drain are inspected, and a tap is run to check flow and temperature. Landlords in Covington with several apartments can book them together, a short outage per unit.',
+        body: 'Minerals in the water leave scale in every tankless unit, so once a year we connect a pump to the service valves and push descaling fluid through the heat exchanger. The inlet filter is rinsed, a gas unit’s exhaust and condensate drain are inspected, and a tap is run to check flow and temperature. Landlords in Covington with several apartments can book them together, and each unit goes without hot water for only a short stretch.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old rowhouses, shared chimneys and closet units in rentals make up most of our tankless work in Covington. Licensed and insured technicians, no overtime fees, and a company family owned since 1993.',
+      'Old rowhouses, shared chimneys and closet units in rentals make up most of our tankless work in Covington. The technicians who handle them are licensed and insured, there are no overtime fees, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price a tankless water heater in Covington?',
@@ -58,7 +58,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'What maintenance does a tankless water heater need?',
-        a: 'Plan on a descaling every year. If you’re comfortable shutting off the water, you can rinse the inlet filter between visits. The pumped flush and the gas side of the unit should stay with us.',
+        a: 'Plan on a descaling every year, since that is the main job a tankless unit asks for. Between those visits, if you’re comfortable shutting off the water, you can rinse the inlet filter yourself. The pumped flush and anything on the gas side of the unit should stay with us, because both go well beyond closing a valve and rinsing a screen.',
       },
     ],
   },

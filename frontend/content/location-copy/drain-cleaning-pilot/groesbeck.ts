@@ -29,7 +29,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Groesbeck',
-        body: 'Kitchens top our list in Groesbeck, from fat, food bits and disposal slurry, and in an apartment complex a heavily used kitchen branch empties into a stack shared with the units around it. Bathrooms collect hair matted with soap, and toilets choke on too much paper. Clear the hair from the tub grate and plunge one stubborn sink as a first try. The worst backups start in the lateral that every drain empties into, and when several fixtures slow together, that’s where the blockage usually is. Cleaning it fully brings the flow back and removes the residue that starts the next clog.',
+        body: 'Kitchens top our list in Groesbeck, from fat, food bits and disposal slurry, and in an apartment complex a heavily used kitchen branch empties into a stack shared with the units around it. Bathrooms collect hair matted with soap, and toilets choke on too much paper. For those, clear the hair from the tub grate and plunge one stubborn sink as a first try. The worst backups, though, start in the lateral that every drain empties into, and when several fixtures slow together, that’s where the blockage usually is. Cleaning it fully brings the flow back and removes the residue that starts the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Groesbeck',
@@ -37,7 +37,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Groesbeck',
-        body: 'Retail drain chemicals carve a thin path through a clog and leave grease and hair lining the pipe. They also attack drain lines over the years, and many homes in Groesbeck are still on the piping installed when the house went up, decades ago. In an apartment complex, whatever one tenant pours flows through a shared stack. A cable or a jet removes the buildup itself.',
+        body: 'Retail drain chemicals carve a thin path through a clog and leave grease and hair lining the pipe, so the slow drain comes back. They also attack drain lines over the years, which matters because many homes in Groesbeck are still on the piping installed when the house went up, decades ago. In an apartment complex the harm spreads past one unit, since whatever one tenant pours flows through a shared stack. A cable or a jet removes the buildup itself instead of burning a path through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Drain Cleaning',
@@ -50,7 +50,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'How often should I have my drains cleaned in Groesbeck?',
-        a: 'About once a year keeps most lines open. A long or aging lateral, a crowded household, big trees over the sewer or a run of repeat stoppages mean scheduling it more often. We’ll book an optional yearly cleaning, so roots and fat are cleared before they close the line.',
+        a: 'About once a year keeps most lines open. Some houses need it more often: a long or aging lateral, a crowded household, big trees over the sewer or a run of repeat stoppages all point that way. We’ll book an optional yearly cleaning, so roots and fat are cleared before they close the line.',
       },
       {
         q: 'What usually causes repeat drain clogs?',

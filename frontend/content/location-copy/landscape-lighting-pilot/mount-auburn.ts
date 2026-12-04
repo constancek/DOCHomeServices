@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'In Mount Auburn, landscape lighting is mostly about the architecture. Platted in 1837 on the old Keys’ Hill above Over-the-Rhine, the neighborhood keeps Italianate, Greek Revival and Second Empire houses, and Census figures put more than half its homes at 1939 or earlier. Fronts along Auburn Avenue are short, often behind iron fencing, with stone steps up from the sidewalk. Two in three homes are rented. We study the facade and the yard with you, choose a spot for every fixture and put one fixed price in writing first.',
+    'In Mount Auburn, landscape lighting is mostly about the architecture. Platted in 1837 on the old Keys’ Hill above Over-the-Rhine, the neighborhood keeps Italianate, Greek Revival and Second Empire houses, and Census figures put more than half its homes at 1939 or earlier. Fronts along Auburn Avenue are short, often behind iron fencing, with stone steps up from the sidewalk, so every fixture has to earn its spot. Two in three homes are rented, and whoever owns the property works through the plan with us: we study the facade and the yard together, choose a spot for every fixture and put one fixed price in writing first.',
   commonIntro:
     'Nineteenth-century fronts and tight city yards drive almost every request on this hill. These come up again and again in Mount Auburn:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mount Auburn',
-        body: 'We price by fixtures and cable footage and quote before starting. These are almost always low-voltage, from a 12-volt transformer with capacity to spare on a GFCI outlet, mounted where snow won’t bury it. Cable meant for burial and watertight joints stand in for the twist caps that fail in damp ground. A line-voltage fixture or a new circuit usually needs a permit, which Inspection Bureau, Inc. (IBI) reviews for the city, and we pull it where needed.',
+        body: 'We price by fixtures and cable footage and quote before starting. These systems are almost always low-voltage, from a 12-volt transformer with capacity to spare on a GFCI outlet, mounted where snow won’t bury it. Down in the beds, cable meant for burial and watertight joints stand in for the twist caps that fail in damp ground. A line-voltage fixture or a new circuit usually needs a permit, which Inspection Bureau, Inc. (IBI) reviews for the city, and we pull it where needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'How do yard lights fare through winter in Mount Auburn?',
-        a: 'Fine, when the parts suit the ground. CVG sees about 100 nights a year at or below freezing, by NOAA figures. Burial cable, wet-rated fixtures and sealed joints handle it. A connector made for indoor use, or a transformer sitting under a snowbank, gives out first.',
+        a: 'Fine, when the parts suit the ground. CVG sees about 100 nights a year at or below freezing, by NOAA figures, and burial cable, wet-rated fixtures and sealed joints handle that cycle. The trouble comes from parts that were never meant to sit outdoors, so a connector made for indoor use, or a transformer sitting under a snowbank, gives out first.',
       },
     ],
   },

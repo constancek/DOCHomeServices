@@ -4,7 +4,7 @@ export const bromley: LocationServiceCopy = {
   localParagraph:
     'In Bromley, the river is behind a lot of dead services. A panel that floodwater reached stays off until it has been dealt with, and Duke Energy Kentucky leaves the meter out until a licensed electrician puts the homeowner’s equipment right and, in most cases, an inspector signs. Census figures show about half the houses in this little Kenton County city went up in 1939 or earlier, so many basements still hold a tired panel and a weak ground. Your written price comes before our tools come out.',
   emergencyParagraph:
-    'A house with no meter has no furnace or air conditioning, and its sump pump, the thing a river basement leans on, stops. A meter box that has dropped from the wall should be left alone. For a line on the ground, ring 911 and the utility first. Most calls in Bromley see us the same day, weekends too.',
+    'A house with no meter has no furnace or air conditioning, and its sump pump, the thing a river basement leans on, stops too, so every hour without power adds risk below the floor. If the meter box has dropped from the wall, leave it alone, and if a line is on the ground, ring 911 and the utility first. Once the scene is safe, most calls in Bromley see us the same day, weekends too.',
   commonIntro:
     'Bromley is mostly older single houses near the Ohio, and the services we find cut there usually come down to one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Bromley',
-        body: 'Pre-war services in this river city get tagged for predictable reasons, chiefly a panel past saving, a ground that was never installed or conductors left bare. Each one means the service stays dead, and a quick tidy-up won’t change the utility’s mind. A licensed electrician has to fix the cause, and an inspector has to approve the fix. Keep the tag, note or hanger, because the reason is printed on it. Locked or missing meters are the utility’s to deal with, since Kentucky law makes tampering with them a criminal offence, and early power would hit the same fault.',
+        body: 'Pre-war services in this river city get tagged for predictable reasons, chiefly a panel past saving, a ground that was never installed or conductors left bare. Each one means the service stays dead, and a quick tidy-up won’t change the utility’s mind, because a licensed electrician has to fix the cause and an inspector has to approve the fix. Keep the tag, note or hanger, since the reason is printed on it and tells us where to start. Locked or missing meters are the utility’s to deal with, because Kentucky law makes tampering with them a criminal offense, and power restored early would only hit the same fault.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Bromley',
-        body: 'Houses in a small city get inherited, and some stand unlived-in for a long while before anyone turns the power back on. We restart a service like that slowly. One brief inspection may be enough, or the old panel may need to go, and you’ll hear which after we look. Rebuilding what was there and fitting a correctly sized modern service carry the same labour, permit and inspection, so both prices go on the sheet.',
+        body: 'Houses in a small city get inherited, and some stand unlived-in for a long while before anyone turns the power back on, so we restart a service like that slowly. One brief inspection may be enough, or the old panel may need to go, and you’ll hear which after we look. Rebuilding what was there and fitting a correctly sized modern service carry the same labor, permit and inspection, so both prices go on the sheet.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Disconnection Repair',
     whyParagraph:
-      'A dead service in a river house means a cold room and a sump pump that can’t run, so we hurry. Licensed electricians make the repair the utility wants, file the paperwork, meet the inspector and give the number first.',
+      'A dead service in a river house means a cold room and a sump pump that can’t run, so we hurry. Our licensed electricians make the repair the utility wants, file the paperwork and meet the inspector, and you get the number before any of it starts.',
     sharedFaqs: [
       {
         q: 'What does disconnection repair usually cost in Bromley?',
@@ -54,7 +54,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'Can I take the meter lock off and turn the power on myself in Bromley?',
-        a: 'No. Kentucky treats tampering with utility metering equipment as a criminal offence, and only the utility takes its lock off. The fault that got the service cut is also still there, so power restored early goes straight into it. A portable generator should run outdoors, clear of doors and windows, with appliances plugged directly into it.',
+        a: 'No. Kentucky treats tampering with utility metering equipment as a criminal offense, and only the utility takes its lock off. Even setting the law aside, the fault that got the service cut is still there, so power restored early goes straight into it. If you need power in the meantime, a portable generator should run outdoors, clear of doors and windows, with appliances plugged directly into it.',
       },
     ],
   },

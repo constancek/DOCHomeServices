@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville inspections are mostly booked by landlords and property managers, because 92.7% of homes here are rented, according to Census figures. The housing is split. About a third went up before 1940, and those old houses and small walk-ups are where we find ungrounded outlets and tired panels. Another 40.2% was built in 2000 or later, mainly large apartment blocks whose wiring is usually sound. Either way, we go over the full system, put the findings in a report and price any repair before it starts.',
+    'Most inspections in Corryville are booked by landlords and property managers, because 92.7% of homes here are rented, according to Census figures. The housing splits two ways. About a third went up before 1940, and those old houses and small walk-ups are where we find ungrounded outlets and tired panels. Another 40.2% was built in 2000 or later, mainly large apartment blocks whose wiring is usually sound. Whichever kind you own, we go over the full system, put the findings in a report and price any repair before it starts.',
   commonIntro:
     'Near Short Vine, old student houses and newer apartment blocks sit on the same streets. What we find most in the older ones:',
   localFaqs: [
@@ -44,7 +44,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'What do you check during the inspection?',
-        a: 'In each unit we test outlets and their GFCI and AFCI protection and confirm the smoke alarms have power. Then the panel and every breaker or fuse, grounding and bonding, and whatever wiring is exposed in the basement, attic or common halls. It all goes into one report.',
+        a: 'In each unit we test outlets and their GFCI and AFCI protection and confirm the smoke alarms have power. From there we move to the panel and every breaker or fuse, then grounding and bonding, and whatever wiring is exposed in the basement, attic or common halls, and everything we find goes into one report.',
       },
       {
         q: 'Does using you for the inspection mean using you for repairs?',

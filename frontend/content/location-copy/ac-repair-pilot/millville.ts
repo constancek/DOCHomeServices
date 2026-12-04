@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'Most Millville houses were built before 1960, and Census figures show nearly a quarter went up before 1940, so central air came long after the house, often through ducts first sized for heat. Half the homes heat with electricity, so some outdoor units here are heat pumps. If your furnace or air handler sat in water during the March 2026 Indian Creek flood, have it checked before you run the AC. We find the fault and price it before work begins.',
   emergencyParagraph:
-    'A dead AC is hardest on older Millville residents and on small children in the upstairs rooms of older houses. The National Weather Service puts the area at about 21 days a year of 90 degrees or more. We repair central air and heat pumps, usually the same day, and weekend calls are handled the same way.',
+    'A dead AC is hardest on older Millville residents and on small children in the upstairs rooms of older houses, and the heat here is no small thing: the National Weather Service puts the area at about 21 days a year of 90 degrees or more. We repair central air and heat pumps, usually the same day, and weekend calls are handled the same way.',
   commonIntro:
     'Millville cooling is mostly central air added to older village houses. These are the repairs we see most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Try the simple fixes first. Put in a clean filter, set the thermostat to cool and reset the breaker once. If that brings cold air back, you don’t need us. In older Millville houses some upstairs warmth is normal, because the ducts were added later, so one warm bedroom doesn’t mean the AC failed. Call when the breaker trips again or the outdoor fan won’t spin. The technician checks the outdoor unit and the indoor coil, explains the fault, gives you a flat-rate price to approve, and tests the vents after the repair.',
+        body: 'Try the simple fixes first. Put in a clean filter, set the thermostat to cool and reset the breaker once. If that brings cold air back, you don’t need us. Keep in mind that in older Millville houses some upstairs warmth is normal, because the ducts were added later, so one warm bedroom doesn’t mean the AC failed. The time to call is when the breaker trips again or the outdoor fan won’t spin. The technician then checks the outdoor unit and the indoor coil, explains the fault, gives you a flat-rate price to approve, and tests the vents after the repair.',
       },
       {
         title: 'Repair or Replace Your AC in Millville?',
-        body: 'Look at the label on the outdoor unit. Plenty of Millville homes from the 1950s have air conditioners that are only a few years old, and one failed part on those is worth fixing. An outdoor unit well past ten years with a dead compressor usually isn’t. If you replace, we handle the permit. Short of that, watch the electric bill. In a house where the ducts are tight and the system already works hard, a refrigerant leak or a dirty coil adds a lot of run time, and the bill shows it before the rooms feel warm.',
+        body: 'Look at the label on the outdoor unit before deciding anything. Plenty of Millville homes from the 1950s have air conditioners that are only a few years old, and one failed part on those is worth fixing, while an outdoor unit well past ten years with a dead compressor usually isn’t. If you replace, we handle the permit. Short of an outright failure, the electric bill gives the early warning. In a house where the ducts are tight and the system already works hard, a refrigerant leak or a dirty coil adds a lot of run time, and the bill shows it before the rooms feel warm.',
       },
     ],
     whyTitle: 'Why Millville Homeowners Call Us',
     whyParagraph:
-      'Millville houses are mostly older, and cooling them takes judgment about ducts that weren’t built for central air. Our licensed technicians are background-checked, explain the repair and price it before starting. If it isn’t right, you don’t pay.',
+      'Most houses in Millville are older, and cooling them takes judgment about ducts that weren’t built for central air. Our licensed technicians are background-checked, explain the repair and price it before starting, and we stand behind that work: if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Millville?',
@@ -50,7 +50,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Why is my Millville AC blowing warm air?',
-        a: 'Check that the thermostat is on cool and the filter is clean. If the outdoor fan isn’t turning, the capacitor is the usual cause. On a heat pump, a stuck reversing valve sends warm air. In older houses, rooms far from the furnace can run warm even when nothing is broken.',
+        a: 'Start by checking that the thermostat is on cool and the filter is clean. If the outdoor fan isn’t turning, the capacitor is the usual cause, and on a heat pump, a stuck reversing valve sends warm air. In older houses, rooms far from the furnace can run warm even when nothing is broken.',
       },
     ],
   },

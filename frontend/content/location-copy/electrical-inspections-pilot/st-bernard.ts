@@ -16,7 +16,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'I rent in St. Bernard. Who fixes electrical problems?',
-      a: 'The owner. St. Bernard landlords, like all Ohio landlords, must keep supplied electrical fixtures in good and safe working order under ORC 5321.04 (A)(4). Write to them, and turn off any breaker feeding an outlet that’s hot. Scheduling us is the owner’s job; we inspect wiring, not leases.',
+      a: 'The owner. Landlords in St. Bernard, like all Ohio landlords, must keep supplied electrical fixtures in good and safe working order under ORC 5321.04 (A)(4). Write to them, and in the meantime turn off any breaker feeding an outlet that’s hot. Scheduling us is the owner’s job; we inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'In St. Bernard, a dead bathroom, kitchen or basement outlet usually comes back with the reset button on a GFCI, which may sit on a different outlet or outside. A breaker that trips one time and holds needs no visit, and a burned-out bulb is just a bulb. Get an inspection for fuses that blow often, two-prong outlets through the house, cords used in place of wiring, flicker across several circuits, or a sale or purchase on an older house with no electrical updates on record. We test the system and write up each finding.',
+        body: 'In St. Bernard, a dead bathroom, kitchen or basement outlet usually comes back with the reset button on a GFCI, which may sit on a different outlet or outside. In the same way, a breaker that trips one time and holds needs no visit, and a burned-out bulb is just a bulb. The signs that do call for an inspection are fuses that blow often, two-prong outlets through the house, cords used in place of wiring, flicker across several circuits, or a sale or purchase on an older house with no electrical updates on record. In those cases we test the system and write up each finding.',
       },
       {
         title: 'Inspection, Repair or Rewire in St. Bernard?',
-        body: 'What the St. Bernard inspection turns up decides it, not the year on the house. A connection working loose, a worn breaker or no GFCI near a sink means a repair. A fuse box, or a panel already full, that can’t take central air or a new dryer means a panel replacement. Where cloth-covered or knob-and-tube wire still feeds much of a pre-war house, the rewire quote sits beside the spot-fix quote so both numbers are in front of you. In a double, each side gets its own findings. The report is yours, and so is the choice of electrician.',
+        body: 'What the St. Bernard inspection turns up decides it, not the year on the house. A connection working loose, a worn breaker or no GFCI near a sink means a repair. Bigger findings lead to bigger work: a fuse box, or a panel already full, that can’t take central air or a new dryer means a panel replacement. Where cloth-covered or knob-and-tube wire still feeds much of a pre-war house, the rewire quote sits beside the spot-fix quote so both numbers are in front of you. In a double, each side gets its own findings. The report is yours, and so is the choice of electrician.',
       },
     ],
     whyTitle: 'Why St. Bernard Homeowners Call Us',
@@ -44,11 +44,11 @@ export const stBernard: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in St. Bernard?',
-        a: 'One flat rate, given before we begin. A St. Bernard double with two panels takes longer than a single house, and a sale report goes further than a check before one new appliance. You know the figure first, and repairs can be financed.',
+        a: 'One flat rate, given before we begin. The figure follows the job: a double in St. Bernard with two panels takes longer than a single house, and a sale report goes further than a check before one new appliance. You know the number first, and repairs can be financed.',
       },
       {
         q: 'What does an electrical inspection in St. Bernard include?',
-        a: 'Panel or fuse box, every breaker or fuse in it, grounding and bonding, outlets tested for ground and polarity, GFCI and AFCI coverage, the wiring showing in St. Bernard basements and attics, and smoke alarm power. Findings go in a written report, most urgent first.',
+        a: 'It covers the panel or fuse box and every breaker or fuse in it, grounding and bonding, outlets tested for ground and polarity, GFCI and AFCI coverage, the wiring showing in basements and attics around St. Bernard, and smoke alarm power. Findings go in a written report, most urgent first, so you can see which problems to deal with before the rest.',
       },
       {
         q: 'Will I have to hire you for the repairs?',

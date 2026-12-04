@@ -37,7 +37,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Carmel',
-        body: 'Houses from the Eisenhower and Nixon years have laterals old enough to scope every couple of years, and any house in Union Township earns a look before you buy it or after a backup repeats. Clay normally lasts 50 to 60 years and cast iron 50 to 75 years. Cleanouts on a schedule shave off fat, soap scum and silt before the bore narrows.',
+        body: 'Houses from the Eisenhower and Nixon years have laterals old enough to scope every couple of years, and any house in Union Township earns a look before you buy it or after a backup repeats. Clay normally lasts 50 to 60 years and cast iron 50 to 75 years, so pipe laid in those decades has used up much of its run. Cleanouts on a schedule shave off fat, soap scum and silt in the years between scopes, before the bore narrows.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Sewer Repair',

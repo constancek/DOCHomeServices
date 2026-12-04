@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Two things settle a holiday display in Bethel, the height of the roof our crew has to reach and the amount of power the outdoor outlets can give. The village mixes pre-war houses on its older blocks with mid-century homes under lower eaves, and just over half the households rent, often in small apartment buildings. A tenant asks the landlord before any clip touches the gutters. Our first visit maps every receptacle and puts a price on the layout while everyone still has feet on the grass.',
+    'Two things settle a holiday display in Bethel, the height of the roof our crew has to reach and the amount of power the outdoor outlets can give. The village mixes pre-war houses on its older blocks with mid-century homes under lower eaves, and just over half the households rent, often in small apartment buildings, so a tenant asks the landlord before any clip touches the gutters. Whoever books us, our first visit maps every receptacle and puts a price on the layout while everyone still has feet on the grass.',
   commonIntro:
     'Around the village and out into Tate Township, owners in Bethel tend to ring us for one of four reasons.',
   localFaqs: [

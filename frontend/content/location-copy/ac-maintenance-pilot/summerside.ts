@@ -8,7 +8,7 @@ export const summerside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent a condo or apartment in Summerside. Can I schedule the AC tune-up?',
-      a: 'When the owner supplied the AC, the owner or association arranges service. Tell them in writing about the drip, the noise or the rooms that won’t cool. Ohio’s ORC 5321.04 (A)(4) puts supplied air conditioning on the landlord. We service air conditioners, not leases. Owners with several condos can have every unit seen together.',
+      a: 'When the owner supplied the AC, the owner or association arranges service, so tell them in writing about the drip, the noise or the rooms that won’t cool. Ohio’s ORC 5321.04 (A)(4) puts supplied air conditioning on the landlord. We service air conditioners, not leases, and owners with several condos can have every unit seen together.',
     },
     {
       q: 'My AC in Summerside is from the 1990s. Is a tune-up still worth it?',
@@ -27,11 +27,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Summerside',
-        body: 'Condo closets come first in a lot of jobs here. An overflow from an air handler squeezed into one reaches the floor fast, so the drain pan, its float switch if fitted, and the condensate line all get cleared. The filter is swapped when it’s loaded, and the evaporator coil gets a look with a light. Out by the patio, shrubs are trimmed off the condenser and its coil rinsed. Refrigerant readings show any leak; fixing one is priced apart from the visit and never solved with a refill. Electrical parts get metered, the blower and thermostat proved, and one long cooling run ends it. Repairs wait for you.',
+        body: 'Condo closets come first in a lot of jobs here, because an overflow from an air handler squeezed into one reaches the floor fast, so the drain pan, its float switch if fitted, and the condensate line all get cleared. The filter is swapped when it’s loaded, and the evaporator coil gets a look with a light. Out by the patio, shrubs are trimmed off the condenser and its coil rinsed. Refrigerant readings show any leak, and fixing one is priced apart from the visit and never solved with a refill. Electrical parts get metered, the blower and thermostat proved, and one long cooling run ends the visit. Any repairs wait for you.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Systems that changed hands with the house, or never saw a gauge, are the best candidates here. So are closets with water in the pan, a condenser that has started to hum, and back bedrooms falling behind. Condo owners holding several units save trips by doing all of them in one spring round. Leave it if a technician went through it within the last year and nothing has changed. No cooling, or frost along the copper, is AC Repair work. Where replacement is already advised, keep the money for it. Between visits, filters and pruning are yours; panels and refrigerant stay ours.',
+        body: 'Systems that changed hands with the house, or never saw a gauge, are the best candidates here, along with closets with water in the pan, a condenser that has started to hum, and back bedrooms falling behind. Condo owners holding several units save trips by doing all of them in one spring round. Leave it if a technician went through it within the last year and nothing has changed. No cooling, or frost along the copper, is AC Repair work rather than maintenance, and where replacement is already advised, keep the money for it. Between visits, filters and pruning are yours, while panels and refrigerant stay ours.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Summerside',

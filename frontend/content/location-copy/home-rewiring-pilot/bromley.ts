@@ -8,7 +8,7 @@ export const bromley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My basement flooded in Bromley. Does the wiring need to be replaced?',
-      a: 'Not every time, but anything that was under water gets tested before it’s energized. Receptacles, junction boxes and the low runs along the basement walls take most of the damage. Leave those circuits off until we’ve checked them. We replace what the water ruined and tell you if the rest of the house is fine.',
+      a: 'Not every time, but anything that was under water gets tested before it’s energized, so leave those circuits off until we’ve checked them. Receptacles, junction boxes and the low runs along the basement walls take most of the damage. We replace what the water ruined and tell you if the rest of the house is fine.',
     },
     {
       q: 'Can someone get a shock from prewar wiring in a house in Bromley?',
@@ -27,11 +27,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Bromley',
-        body: 'In the oldest houses in Bromley, rewiring pulls out insulation that has crumbled and connections that have slackened over generations. Old circuits asked to run modern appliances get hotter than they were designed for, and faulty wiring is among the leading causes of house fires. Fresh wiring grounds every receptacle, spreads the load over enough circuits, and brings the house up to current code. It also opens the door to central air, larger appliances, better lighting and smart controls. After a flood, it swaps corroded runs for new ones, and updated wiring makes a house easier to sell.',
+        body: 'In the oldest houses in Bromley, rewiring pulls out insulation that has crumbled and connections that have slackened over generations. Old circuits asked to run modern appliances get hotter than they were designed for, and faulty wiring is among the leading causes of house fires. Fresh wiring grounds every receptacle, spreads the load over enough circuits, and brings the house up to current code. It also opens the door to central air, larger appliances, better lighting and smart controls. In a house that has taken floodwater, it swaps corroded runs for new ones, and in any of these houses, updated wiring makes the sale easier when the time comes.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Bromley',
-        body: 'We quote what the testing turns up. If the river reached the basement, or the kitchen needs its own circuits, or a few two-slot receptacles should become grounded ones, that’s a partial job. Knob-and-tube or original cloth wiring in every room calls for a second number, a full rewire, which takes in replacement breakers, circuits rebalanced at the panel, and a larger panel if the old one has no room. You weigh the two. Before calling, see whether a GFCI near the kitchen sink, bathroom or back door has popped. If the house has a fuse box but the wiring tests healthy, a new panel alone may do.',
+        body: 'We quote what the testing turns up. If the river reached the basement, or the kitchen needs its own circuits, or a few two-slot receptacles should become grounded ones, that’s a partial job. Knob-and-tube or original cloth wiring in every room calls for a second number, a full rewire, which takes in replacement breakers, circuits rebalanced at the panel, and a larger panel if the old one has no room. With both figures in hand, you weigh the two. Sometimes the job is smaller than feared: if the house has a fuse box but the wiring tests healthy, a new panel alone may do. Before calling, see whether a GFCI near the kitchen sink, bathroom or back door has popped.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Bromley',
@@ -40,11 +40,11 @@ export const bromley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Home Rewiring',
     whyParagraph:
-      'Licensed electricians who understand grounding and load balance handle the work, and in houses this old that matters. Every job is brought to current code, with the scope and price on paper first.',
+      'In houses this old, it matters that the work is handled by licensed electricians who understand grounding and load balance. Every job is brought to current code, with the scope and price on paper first.',
     sharedFaqs: [
       {
         q: 'How much does a rewire cost for a house in Bromley?',
-        a: 'You get a single flat figure once testing is done. A bigger house, more circuits, plaster that fights us, or a panel that has to go all push it up. Swapping just the circuits the floodwater reached is a much smaller bill than rewiring every floor.',
+        a: 'You get a single flat figure once testing is done. A bigger house, more circuits, plaster that fights us, or a panel that has to go all push it up. Scope matters most, since swapping just the circuits the floodwater reached is a much smaller bill than rewiring every floor.',
       },
       {
         q: 'Can we live in our house during the rewiring in Bromley?',

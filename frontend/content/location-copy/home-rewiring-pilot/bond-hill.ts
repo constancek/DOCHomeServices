@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Bond Hill',
-        body: 'Electrical permits and inspections for Bond Hill, like the rest of Cincinnati, go through Inspection Bureau, Inc. We file it and walk the inspector through the finished job. Families generally stay home the whole time. One part of the house is opened, wired and closed before the next, you hear from us before each shutoff, and the scope lists where plaster will come open.',
+        body: 'Electrical permits and inspections for Bond Hill, like the rest of Cincinnati, go through Inspection Bureau, Inc., and we file the permit and walk the inspector through the finished job. Families generally stay home the whole time, because one part of the house is opened, wired and closed before the next. You hear from us before each shutoff, and the scope lists where plaster will come open.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Home Rewiring',

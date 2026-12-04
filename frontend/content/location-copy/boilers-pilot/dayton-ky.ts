@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Nearly half of Dayton’s homes, 47.5% in Census figures, were built in 1939 or earlier, and that older housing is why we still find radiators across much of the city. Most Dayton households heat with gas, so the boilers we service here are mostly gas-fired. Typical calls are cold upper floors, pressure that won’t hold and circulator pumps that have worn out. We trace the cause, tell you what it is and give you a price before any part comes off.',
+    'Nearly half of Dayton’s homes, 47.5% in Census figures, were built in 1939 or earlier, and that older housing is why we still find radiators across much of the city. Most households in Dayton heat with gas, so the boilers we service here are mostly gas-fired. Typical calls are cold upper floors, pressure that won’t hold and circulator pumps that have worn out. On each one we trace the cause, tell you what it is and give you a price before any part comes off.',
   emergencyParagraph:
-    'At CVG, NOAA normals show January lows near 23F. When a Dayton boiler stops at that temperature, the risk falls hardest on babies, older relatives and anyone ill, and in an older house the radiator pipes in an unheated room can be next. We reach most no-heat calls the same day, weekends included.',
+    'At CVG, NOAA normals show January lows near 23F. When a boiler in Dayton stops at that temperature, the risk falls hardest on babies, older relatives and anyone ill, and in an older house the radiator pipes in an unheated room can be next to suffer. We reach most no-heat calls the same day, weekends included.',
   commonIntro:
     'Dayton’s boiler calls split between older houses near the river and apartment buildings on one central boiler. The common ones:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Dayton?',
-        body: 'Check the date on the boiler’s label; a 1920s Dayton house can have a boiler installed in the last decade. Replacing a pump, a valve, an igniter or an expansion tank keeps a good boiler running. We price replacement alongside the repair when the vessel or a section leaks, or when the boiler needs fixing every heating season. A yearly service before the cold, about 60 to 90 minutes, tests pressure and safety controls, checks the expansion tank, burner and venting, and bleeds the radiators. In a building where several units share one boiler, that visit matters even more.',
+        body: 'Check the date on the boiler’s label, because a 1920s house in Dayton can have a boiler installed in the last decade. Replacing a pump, a valve, an igniter or an expansion tank keeps a good boiler running. We price replacement alongside the repair when the vessel or a section leaks, or when the boiler needs fixing every heating season. Whichever way it goes, a yearly service before the cold, about 60 to 90 minutes, tests pressure and safety controls, checks the expansion tank, burner and venting, and bleeds the radiators. In a building where several units share one boiler, that visit matters even more.',
       },
     ],
     whyTitle: 'Why Dayton Homeowners and Landlords Call Us',
     whyParagraph:
-      'With 42.9% of Dayton homes rented, many of our boiler calls come from landlords with tenants waiting on heat. You get a licensed, insured, background-checked technician and a flat-rate price that you approve before work begins.',
+      'With 42.9% of homes in Dayton rented, many of our boiler calls come from landlords with tenants waiting on heat. You get a licensed, insured, background-checked technician at the door and a flat-rate price that you approve before work begins.',
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in Dayton?',

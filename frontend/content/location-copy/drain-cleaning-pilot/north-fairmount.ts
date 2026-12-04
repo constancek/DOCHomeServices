@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'In North Fairmount, most drain trouble traces to an older hillside house off Baltimore Avenue, its iron soil stack, the basement floor drain and a sewer pipe that has run downhill under the lawn for decades. By Census count the typical home here dates to 1938. Detached houses make up close to nine homes out of every ten, and renters occupy half, so landlords, owners and tenants who report clogs will all find this useful. Nothing gets cabled until the owner has okayed a fixed price.',
+    'In North Fairmount, most drain trouble traces to an older hillside house off Baltimore Avenue, its iron soil stack, the basement floor drain and a sewer pipe that has run downhill under the lawn for decades. By Census count the typical home here dates to 1938. Detached houses make up close to nine homes out of every ten, and renters occupy half, so a clog is as likely to be reported by a tenant as by an owner or landlord. Either way, nothing gets cabled until the owner has okayed a fixed price.',
   emergencyParagraph:
-    'A blocked main pushing sewage onto a basement floor puts babies, toddlers and people with weak immune systems most at risk, and drywall and flooring soak it up. The Metropolitan Sewer District asks residents to report basement backups within 48 hours. No flushing until it’s cleared, which we manage the same day on most calls, weekends included.',
+    'A blocked main pushing sewage onto a basement floor puts babies, toddlers and people with weak immune systems most at risk, and drywall and flooring soak it up the longer it sits. The Metropolitan Sewer District asks residents to report basement backups within 48 hours. Hold off on flushing until the line is cleared, which we manage the same day on most calls, weekends included.',
   commonIntro:
     'Along the steep streets of North Fairmount, where most houses predate the Second World War, a failing drain usually shows one of these signs.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in North Fairmount',
-        body: 'Most homes in North Fairmount are detached pre-war houses, each with a lateral of its own, and that main line is where the ugliest backups begin. If several fixtures slow together, look there. Kitchen drains still clog most often, from bacon fat, scraps and the disposal. Bathroom drains fill with hair held in soap scum, and toilets back up on paper and wipes. Pull the hair from the strainer and give the plunger a try first. A proper cleaning opens the pipe to its full width, cuts future clogs and clears out the debris that causes most smells.',
+        body: 'Most homes in North Fairmount are detached pre-war houses, each with a lateral of its own, and that main line is where the ugliest backups begin, so if several fixtures slow together, look there. Single-fixture clogs follow a pattern too. Kitchen drains still clog most often, from bacon fat, scraps and the disposal, while bathroom drains fill with hair held in soap scum and toilets back up on paper and wipes. Pull the hair from the strainer and give the plunger a try first. When that doesn’t hold, a proper cleaning opens the pipe to its full width, cuts future clogs and clears out the debris that causes most smells.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in North Fairmount',
@@ -37,7 +37,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in North Fairmount',
-        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale it builds inside old cast-iron drains gives soap and hair something to grip. A store chemical opens only a narrow passage through that crust, then corrodes the iron while it sits in the trap. Keep it off your shopping list on Baltimore Avenue. We scour the crusted buildup away instead.',
+        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale it builds inside old cast-iron drains gives soap and hair something to grip. A store chemical opens only a narrow passage through that crust, then corrodes the iron while it sits in the trap, so it is one thing to keep off your shopping list on Baltimore Avenue. We scour the crusted buildup away instead, clearing the whole pipe rather than a channel through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Drain Cleaning',

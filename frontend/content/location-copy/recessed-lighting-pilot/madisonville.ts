@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Two sorts of housing share Madisonville, and recessed lighting goes differently in each. By Census figures, the blocks around Whetsel and Bramble avenues are mostly houses from 1939 or earlier, largely owner-lived, while the area along Madison Road and Red Bank holds far more buildings from 2000 on, many rented. The old houses carry plaster and rooms built around one fixture. The newer units have drywall and open cavities. We mark each can and agree a flat price before cutting.',
+    'Two sorts of housing share Madisonville, and recessed lighting goes differently in each. By Census figures, the blocks around Whetsel and Bramble avenues are mostly houses from 1939 or earlier, largely owner-lived, while the area along Madison Road and Red Bank holds far more buildings from 2000 on, many rented. The old houses carry plaster and rooms built around one fixture, while the newer units have drywall and open cavities. In either, we mark each can and agree a flat price before cutting.',
   commonIntro:
     'In Madisonville, older houses near Whetsel and newer buildings near Red Bank both send us these four jobs:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'I rent a newer apartment in Madisonville. Can I get recessed lights?',
-      a: 'That request goes to your landlord, who decides on ceiling work and schedules our crew. Under ORC 5321.04 (A)(4), an Ohio landlord keeps supplied electrical fixtures in safe, working shape. Your lease is a matter for you and the owner, and our side is strictly the wiring. Replacing a bulb remains up to you.',
+      a: 'That request goes to your landlord, who decides on ceiling work and schedules our crew. Under ORC 5321.04 (A)(4), an Ohio landlord keeps supplied electrical fixtures in safe, working shape, so lighting changes in the ceiling start with them. Your lease is a matter for you and the owner, and our side is strictly the wiring, though replacing a bulb remains up to you.',
     },
     {
       q: 'Who inspects recessed lights installed in Madisonville?',
@@ -35,11 +35,11 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Madisonville',
-        body: 'Pre-war houses near Whetsel and Bramble have lath and plaster overhead, and their top floors often hide loose insulation in a shallow cavity. A can sitting in that insulation needs an IC rating. Newer apartment buildings near Red Bank may have fire-rated ceilings between units, which we open only with a plan to keep the rating. More lights typically need a fresh circuit or a load calculation on the old one. We protect wiring already in place and fasten housings to framing. A ceiling opened for remodeling is easiest, and the permit is included.',
+        body: 'Pre-war houses near Whetsel and Bramble have lath and plaster overhead, and their top floors often hide loose insulation in a shallow cavity, so a can sitting in that insulation needs an IC rating. Newer apartment buildings near Red Bank may have fire-rated ceilings between units, which we open only with a plan to keep the rating. Whatever the ceiling, more lights typically need a fresh circuit or a load calculation on the old one. We protect wiring already in place and fasten housings to framing. A ceiling opened for remodeling is easiest, and the permit is included.',
       },
       {
         title: 'LED Recessed Lighting by Room in Madisonville',
-        body: 'For a kitchen in Madisonville, LED cans put light on the counters instead of the floor. They use a small fraction of an old bulb’s power and rarely burn out. A long upstairs hall in a pre-war house gets even light from the stair to the back bedroom. Bathrooms take a damp-listed trim. A few accent cans over cabinets or built-ins give a flat room some depth.',
+        body: 'For a kitchen in Madisonville, LED cans put light on the counters instead of the floor, and because they use a small fraction of an old bulb’s power and rarely burn out, they can stay on through a long evening of cooking without a second thought. The same cans earn their place elsewhere in the house. A long upstairs hall in a pre-war house gets even light from the stair to the back bedroom, bathrooms take a damp-listed trim, and a few accent cans over cabinets or built-ins give a flat room some depth.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Recessed Lighting',
@@ -52,7 +52,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Are recessed lights okay in a bathroom in Madisonville?',
-        a: 'Yes. Pick a can listed for damp spaces, install it correctly, and steam won’t bother it. Beneath old plaster near Whetsel, we open the hole gently and fit a housing sized to that cavity. Right over a tub or shower, the trim must carry a wet-location listing.',
+        a: 'Yes. A can listed for damp spaces, installed correctly, won’t be bothered by steam. Right over a tub or shower the rule is stricter, and the trim must carry a wet-location listing. Beneath old plaster near Whetsel, we open each hole gently and fit a housing sized to the cavity behind it, so the ceiling around the new light stays sound.',
       },
       {
         q: 'Do recessed lights add resale value in Madisonville?',

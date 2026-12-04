@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'In Sharonville, 1970s and 1980s houses sit beside a large share of apartments, and air complaints follow that split. Houses built then seal better than pre-war ones, so stale air and cooking fumes linger. Roughly three units in ten are in larger complexes, where management picks the equipment. The city says about one property in five lies in the FEMA floodplain along Mill Creek, so damp basements turn up often. Testing comes first, every fix gets one flat price, and a filter swap gets recommended when that alone will do.',
+    'In Sharonville, 1970s and 1980s houses sit beside a large share of apartments, and air complaints follow that split. Houses built then seal better than pre-war ones, so stale air and cooking fumes linger inside them. Roughly three units in ten are in larger complexes, where management picks the equipment. Damp is the other common thread, since the city says about one property in five lies in the FEMA floodplain along Mill Creek, and wet basements turn up often. Testing comes first, every fix gets one flat price, and a filter swap gets recommended when that alone will do.',
   commonIntro:
     'Across the subdivisions and apartment complexes of Sharonville, these are the problems we see most:',
   localFaqs: [
     {
       q: 'Does living near Mill Creek affect the air inside a house in Sharonville?',
-      a: 'It can, mostly through the basement. Floodplain homes can see more ground moisture and the occasional wet floor, and the furnace draws that damp air through the house. A dehumidifier on the system keeps it in check. Don’t run equipment that sat in flood water until it has been checked.',
+      a: 'It can, mostly through the basement. Floodplain homes can see more ground moisture and the occasional wet floor, and the furnace draws that damp air through the house, which a dehumidifier on the system keeps in check. If the basement does take water, don’t run any equipment that sat in it until it has been checked.',
     },
     {
       q: 'As a renter in Sharonville, how do I get my apartment air checked?',
-      a: 'Write to the landlord or the complex manager about the smell, moisture or mold. Under ORC 5321.04 (A)(2), Ohio landlords must keep the unit fit and habitable. We fix air, not leases. In a managed complex, the request goes through management, and they book us.',
+      a: 'Write to the landlord or the complex manager about the smell, moisture or mold, since under ORC 5321.04 (A)(2), Ohio landlords must keep the unit fit and habitable. In a managed complex, the request goes through management, and they book us. We fix air, not leases, so the visit is arranged on their side.',
     },
   ],
   overrides: {
@@ -35,24 +35,24 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Sharonville',
-        body: 'Humid Ohio Valley summers and dry heating seasons both show up indoors. A dehumidifier on the system protects a basement near the creek and helps stop mold and mildew. A humidifier on the furnace or air handler eases dry winter air. Better ventilation clears stale air in tighter houses, and a whole-home purifier or media filter removes germs and lingering odors throughout the ducts.',
+        body: 'Humid Ohio Valley summers and dry heating seasons both show up indoors, and each calls for its own fix. In summer, a dehumidifier on the system protects a basement near the creek and helps stop mold and mildew. In winter, a humidifier on the furnace or air handler eases the dry air. Year round, better ventilation clears stale air in tighter houses, and a whole-home purifier or media filter removes germs and lingering odors throughout the ducts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Tight 1970s houses, apartment complexes and creekside basements are all regular work for us in Sharonville. Licensed and insured technicians, background checks and drug tests on every employee, and financing available on larger installs.',
+      'Tight 1970s houses, apartment complexes and creekside basements are all regular work for us in Sharonville. Our technicians are licensed and insured, every employee passes background checks and drug tests, and financing is available on larger installs.',
     sharedFaqs: [
       {
         q: 'How do you price indoor air quality work in Sharonville?',
-        a: 'Flat rate per fix, given once the test is finished. The equipment and whether it attaches to a gas furnace or an electric air handler set the number. Ventilation work in a tight house is priced on its own. Landlords get unit-by-unit pricing, and nothing starts until you approve it.',
+        a: 'Each fix gets a flat rate, given once the test is finished and we know what the house needs. The number depends on the equipment and whether it attaches to a gas furnace or an electric air handler. Ventilation work in a tight house is priced on its own, separate from the equipment. Landlords get unit-by-unit pricing, and nothing starts until you approve it.',
       },
       {
         q: 'What signs suggest our indoor air needs attention?',
-        a: 'Allergies or asthma flaring at home, air that smells stale or musty, cooking smells that hang around, dust returning quickly, condensation on windows in cold weather and dry skin or static once the heat runs. Any one may be minor, but a few together are worth a test.',
+        a: 'The usual signs are allergies or asthma flaring at home, air that smells stale or musty, cooking smells that hang around, dust returning quickly, condensation on windows in cold weather, and dry skin or static once the heat runs. Any one of these may be minor on its own, but a few together are worth a test.',
       },
       {
         q: 'How often should the HVAC filter be changed?',
-        a: 'As soon as it looks dirty, which you’ll only know by checking. Pets and a system that runs hard through summer cooling and winter heating fill filters faster. Apartment tenants should tell management when theirs looks grey. If a filter clogs unusually fast, a test can show why.',
+        a: 'As soon as it looks dirty, which you’ll only know by checking it regularly. Pets and a system that runs hard through summer cooling and winter heating fill filters faster, and apartment tenants should tell management when theirs looks gray. If a filter clogs unusually fast, a test can show why.',
       },
     ],
   },

@@ -31,7 +31,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Newtonsville',
-        body: 'Owners out here take on a lot of their own projects, and spa wiring is still one we’d talk you out of. The panel has to be opened and changed, the tub needs a ground-fault breaker of its own, a disconnect goes up nearby, the shell’s metal gets bonded and grounded, and Clermont County inspects the result. That much caution exists because bathers and 240 volts share the same small patch of yard. Get a step wrong and you’ll see repeat trips, burned-out heaters and pumps, a failed control board, or worse. We do it right.',
+        body: 'Owners out here take on a lot of their own projects, and spa wiring is still one we’d talk you out of. The panel has to be opened and changed, the tub needs a ground-fault breaker of its own, a disconnect goes up nearby, the shell’s metal gets bonded and grounded, and Clermont County inspects the result. That much caution exists because bathers and 240 volts share the same small patch of yard. Get a step wrong and you’ll see repeat trips, burned-out heaters and pumps, a failed control board, or worse, so we handle each of those steps ourselves and do them right.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Newtonsville',

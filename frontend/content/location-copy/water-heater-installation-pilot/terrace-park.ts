@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Almost every home in Terrace Park is a detached house lived in by its owner, so the decision and the schedule are yours. Census figures put the median home at 1954, and 25.6% were built in 1939 or earlier. In those older houses the tank sits in a basement with an older vent and gas line, and getting it in and out takes planning. Newer houses are usually a simple swap. Sometimes the answer is a new part, and we’ll tell you. Otherwise you approve the installed price before work.',
+    'Almost every home in Terrace Park is a detached house lived in by its owner, so the decision and the schedule are yours. Census figures put the median home at 1954, and 25.6% were built in 1939 or earlier. In those older houses the tank sits in a basement with an older vent and gas line, and getting it in and out takes planning, while newer houses are usually a simple swap. Sometimes the answer is a new part rather than a new heater, and we’ll tell you when it is. Otherwise you approve the installed price before work starts.',
   emergencyParagraph:
-    'A leak: turn off the cold feed at the top, then its gas or electric supply. A gas odor: get out, leave switches and the pilot be, and reach the gas company from outside. A carbon monoxide alarm: everyone out. Infants, older family and the sick get our first visit. Most tanks go in the same day, weekends too.',
+    'If the tank is leaking, turn off the cold feed at the top, then shut its gas or electric supply. If you smell gas, get out, leave the switches and the pilot alone, and reach the gas company from outside. If a carbon monoxide alarm sounds, everyone should leave the house. Homes with infants, older family or someone sick get our first visit, and most tanks go in the same day, weekends too.',
   commonIntro:
     'Homes in Terrace Park run from pre-war houses to 1950s homes, nearly all owner-occupied. These signs mean the tank should be replaced:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Terrace Park',
-        body: 'Ask how many people in the house shower before eight, and how many bathrooms they use, and you have most of the sizing answer. The old label isn’t the guide. Gas service is common in Terrace Park, so a gas tank usually replaces a gas tank, after we look over the flue and the gas pipe; an all-electric house keeps its fuel unless you want a change. We pull the permit where one is needed and leave with the old heater. Tankless suits a few houses. A tired thermocouple gets a repair quote, not a sales pitch.',
+        body: 'Ask how many people in the house shower before eight, and how many bathrooms they use, and you have most of the sizing answer, because the label on the old tank isn’t the guide. Gas service is common in Terrace Park, so a gas tank usually replaces a gas tank once we have looked over the flue and the gas pipe that will feed it; an all-electric house keeps its fuel unless you want a change. Tankless suits a few houses, and we will say so when yours is one of them. If the heater only needs a tired thermocouple, you get a repair quote, not a sales pitch for a new tank. When it is a replacement, we pull the permit where one is needed and leave with the old heater.',
       },
       {
         title: 'Financing a New Water Heater in Terrace Park',
@@ -42,7 +42,7 @@ export const terracePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in the older basements and 1950s houses of Terrace Park often. Licensed, background-checked technicians, a flat price you approve, and a family-owned company in the area since 1993.',
+      'We often work in the older basements and 1950s houses of Terrace Park, and the people you meet there are licensed, background-checked technicians from a family-owned company in the area since 1993. You approve a flat price before any work starts.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Terrace Park?',

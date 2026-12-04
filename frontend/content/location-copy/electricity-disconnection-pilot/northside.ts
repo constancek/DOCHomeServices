@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'In Northside, power comes back in a fixed order. Our licensed electricians repair the part of the service that belongs to the owner, an inspector normally signs the job, and the utility puts the meter back. Census figures date more than half the homes here to 1939 or earlier, and plenty may still run on the meter socket and panel they were wired with. Decades of heat brown a socket until it fails, and an inspector who sees that checks the grounding. You see a written price before we start.',
+    'In Northside, power comes back in a fixed order. Our licensed electricians repair the part of the service that belongs to the owner, an inspector normally signs the job, and the utility puts the meter back. The owner’s part is often old here: Census figures date more than half the homes to 1939 or earlier, and plenty may still run on the meter socket and panel they were wired with. Decades of heat brown a socket until it fails, and an inspector who sees that checks the grounding too. You see a written price before we start.',
   emergencyParagraph:
-    'With the meter out, there’s no furnace or air conditioner and the basement sump sits silent, so the losses mount. Don’t stand under or beside a meter box hanging off the siding. Any wire on the ground means 911, then Duke Energy Ohio. An electrician is usually at the door the same day, weekends included.',
+    'With the meter out, there’s no furnace or air conditioner and the basement sump sits silent, so the losses mount the longer it lasts. While you wait, don’t stand under or beside a meter box hanging off the siding, and if any wire is on the ground, call 911 first, then Duke Energy Ohio. An electrician is usually at the door the same day, weekends included.',
   commonIntro:
     'From the old frame houses off Hamilton Avenue to the newer blocks further up, the services we restore in Northside were cut for one of these reasons:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Northside',
-        body: 'A house in Northside that sat without power between tenants gets a slower restart, because a pre-war panel or ground can be well adrift of today’s code. A short look settles whether a quick inspection will do or the panel has to come out, and you hear the answer before we start. The labour, permit and inspection hardly change between refitting the old gear and a right-sized new service, so both land on the quote.',
+        body: 'A house in Northside that sat without power between tenants gets a slower restart, because a pre-war panel or ground can be well adrift of today’s code. A short look settles whether a quick inspection will do or the panel has to come out, and you hear the answer before we start. The labor, permit and inspection hardly change between refitting the old gear and a right-sized new service, so both land on the quote for you to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northside Choose Us for Disconnection Repair',

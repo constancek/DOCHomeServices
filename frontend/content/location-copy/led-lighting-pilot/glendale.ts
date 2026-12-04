@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, LED work usually means getting more light into a Victorian or early 1900s house without spoiling its rooms. Census figures date the middle home in the village to 1938, and more than half were built before 1940, many of them Italianate or Second Empire houses inside the 392-acre historic district. Expect gasolier-style pendants, push-button dimmers and aging wiring that may need care before anything new goes up. Almost every home is owner-lived and detached. We inspect each fixture and box, then agree a price.',
+    'In Glendale, LED work usually means getting more light into a Victorian or early 1900s house without spoiling its rooms. Census figures date the middle home in the village to 1938, and more than half were built before 1940, many of them Italianate or Second Empire houses inside the 392-acre historic district. Expect gasolier-style pendants, push-button dimmers and aging wiring that may need care before anything new goes up. Almost every home is detached and lived in by its owner, so the choices about those fixtures are yours to make. We inspect each fixture and box first, then agree a price before any work.',
   commonIntro:
     'Between the curving lanes of Glendale, the need for better LED lighting usually shows up like this:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Glendale',
-        body: 'Owners of the older houses here want brighter rooms without the rooms looking any different. LED can manage that. Warm lamps keep the glow of a pendant or sconce, while discreet downlights and cabinet strips brighten a kitchen or back hall without competing with the period pieces. Because an LED chip makes light without a burning filament, it stays cool inside delicate glass and old fittings and goes years between changes. We walk each room with you, pick fixtures and where they sit, plan how cable reaches them through plaster, mount them, compare light levels and confirm code. For one dark fixture, check its lamp and breaker first.',
+        body: 'Owners of the older houses here want brighter rooms without the rooms looking any different, and LED can manage that. Warm lamps keep the glow of a pendant or sconce, while discreet downlights and cabinet strips brighten a kitchen or back hall without competing with the period pieces. Because an LED chip makes light without a burning filament, it stays cool inside delicate glass and old fittings and goes years between changes. We walk each room with you, pick fixtures and where they sit, plan how cable reaches them through plaster, mount them, compare light levels and confirm code. If only one fixture has gone dark, check its lamp and breaker before booking a project like that.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Glendale',
@@ -35,7 +35,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Glendale',
-        body: 'Parlors, libraries and bedrooms in these older houses look right around 2700K, which flatters plaster, walnut and stained glass. Kitchens and baths do better near 3000K, and kitchen lamps with strong color rendering keep vegetables looking fresh rather than grey. A dimmer on a dining room chandelier lets a formal room suit a quiet weeknight supper and a crowded holiday table both.',
+        body: 'Parlors, libraries and bedrooms in these older houses look right around 2700K, which flatters plaster, walnut and stained glass. Kitchens and baths do better near 3000K, and there, lamps with strong color rendering keep vegetables looking fresh rather than gray. For a room that changes use, a dimmer on a dining room chandelier lets it suit a quiet weeknight supper and a crowded holiday table both.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const glendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of LED lighting set in Glendale?',
-        a: 'Mostly by labor and wiring, since the fixtures have become cheap. Ceiling cans, cabinet strips, a new circuit and push-button dimmers being replaced take the time, and lath and plaster can add to it. Fixture count, how tricky the house is and the lighting style set one flat quote. Financing is available for qualifying homeowners.',
+        a: 'Mostly by labor and wiring, since the fixtures themselves have become cheap. The time goes into ceiling cans, cabinet strips, a new circuit and replacing old push-button dimmers, and lath and plaster walls can add to it. We weigh the fixture count, how tricky the house is and the lighting style together to set one flat quote. Financing is available for qualifying homeowners.',
       },
       {
         q: 'Why do LEDs flicker on the dimmers in an old house?',

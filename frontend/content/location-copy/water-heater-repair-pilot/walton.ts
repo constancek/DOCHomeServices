@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton has two kinds of water heater call. Census figures show one home in five went up before 1960, mostly in the old town around Main Street, where the tank sits in a basement corner with older venting and valves. Over half the homes were built in 2000 or later, and there the job is usually a failed part or a builder tank wearing out. About a quarter of homes are rented, including some duplexes. We diagnose first and price the work before we start.',
+    'Walton has two kinds of water heater call. Census figures show one home in five went up before 1960, mostly in the old town around Main Street, where the tank sits in a basement corner with older venting and valves. Over half the homes were built in 2000 or later, and there the job is usually a failed part or a builder tank wearing out. About a quarter of homes are rented, including some duplexes, so the person we price with is sometimes the owner rather than whoever lives there. In either kind of house, we diagnose first and price the work before we start.',
   emergencyParagraph:
-    'Water pouring from the tank needs action now: turn the inlet handle up top, then the fuel or power. Smell gas and get outdoors, switches untouched, before calling the utility. A beeping CO detector means everyone out. Little ones, grandparents and anyone sick feel it hardest. Most homes get a visit that day, weekends too.',
+    'Water pouring from the tank needs action now, so turn the inlet handle up top, then the fuel or power. If you smell gas, get outdoors with switches untouched before calling the utility, and a beeping CO detector means everyone out. Little ones, grandparents and anyone sick feel it hardest, and most homes get a visit that day, weekends too.',
   commonIntro:
     'In Walton we work on old basement heaters near Main Street and newer tanks in the subdivisions. These calls come up most:',
   localFaqs: [
     {
       q: 'I rent half of a duplex in Walton. Who fixes the water heater?',
-      a: 'Your landlord, since the heater is theirs. Report the problem in writing, and note whether each side has its own tank or you share one. We fix water heaters, not leases. When the owner calls us, we come the same day on most calls and quote before any work.',
+      a: 'Your landlord fixes it, since the heater is theirs. Report the problem in writing, and note whether each side of the duplex has its own tank or you share one, because that tells the owner which heater and which tenants are affected. We fix water heaters, not leases. When the owner calls us, we come the same day on most calls and quote before any work.',
     },
     {
       q: 'Part of Walton is in Kenton County. Does that change anything?',
@@ -29,11 +29,11 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some Walton calls are over before the van leaves. After a houseful of showers, the tank just needs time to heat again. A dial bumped while someone stored things beside it gives tepid water. Electric heaters stop when the panel breaker flips. Gas heaters stop when the supply handle is closed or the pilot is out, and with no gas odor the printed steps on the jacket explain relighting. Ring us when the floor under it gets wet, the tap runs rust-brown, or the tank knocks and rumbles. A pilot that keeps dying is ours as well. We test, give a fixed quote, and repair only after your okay.',
+        body: 'Some Walton calls are over before the van leaves. After a houseful of showers, the tank just needs time to heat again, and a dial bumped while someone stored things beside it will give tepid water until it is turned back. An electric heater stops when its breaker in the panel flips. A gas heater stops when the supply handle is closed or the pilot is out, and as long as there is no gas odor, the printed steps on the jacket explain relighting. Ring us when the floor under it gets wet, the tap runs rust-brown or the tank knocks and rumbles, and call too if the pilot keeps dying after you relight it. We test, give a fixed quote and repair only after your okay.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Walton?',
-        body: 'Go by the heater’s sticker, not the house. A pre-1940 house near South Main can hold a tank from last year, and a 2005 subdivision house may still run its original. Swapping a thermocouple, control valve, element or thermostat is routine, and so is a new relief valve, anode rod or dip tube. A shell that rust has eaten through can’t be saved, so we quote a new heater next to the fix. Older Walton basements sometimes need a fresh vent connector or shutoff along with the tank, and we say so before quoting. Kentucky inspects plumbing statewide, and our office files any permit needed.',
+        body: 'Go by the heater’s sticker, not the house. A pre-1940 house near South Main can hold a tank from last year, and a 2005 subdivision house may still run its original. Swapping a thermocouple, control valve, element or thermostat is routine, and so is a new relief valve, anode rod or dip tube. A shell that rust has eaten through can’t be saved, so we quote a new heater next to the fix. Older basements in Walton sometimes need a fresh vent connector or shutoff along with the tank, and we say so before quoting. Kentucky inspects plumbing statewide, and our office files any permit needed.',
       },
     ],
     whyTitle: 'Why Walton Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Walton water heater?',
-        a: 'One worn part on a dry shell is worth fixing. A shell leaking through rusted steel isn’t. In old-town houses and new subdivisions alike, the heater’s own sticker tells you its year better than the house does. We hand you both quotes and you pick.',
+        a: 'One worn part on a dry shell is worth fixing, but a shell leaking through rusted steel isn’t, because the leak is in the tank itself. In old-town houses and new subdivisions alike, the heater’s own sticker tells you its year better than the house does. We hand you both quotes and you pick.',
       },
       {
         q: 'Why do we run out of hot water so fast, or get none?',

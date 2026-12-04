@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 73.6% of households in Lincoln Heights rent, so the person who calls us about a new water heater is usually the owner or a property manager. A third of homes sit in buildings of five or more units, and an apartment tank tends to live in a narrow closet the old unit has to come out of. Houses here mostly date from the 1960s and 1970s. Owners see a flat price first, and a repair when that’s enough.',
+    'Census figures show 73.6% of households in Lincoln Heights rent, so the person who calls us about a new water heater is usually the owner or a property manager. A third of homes sit in buildings of five or more units, and an apartment tank tends to live in a narrow closet the old unit has to come out of, while the houses here mostly date from the 1960s and 1970s. Whoever owns the building sees a flat price first, and a repair when that’s enough.',
   emergencyParagraph:
-    'Closet tank leaking: turn the inlet handle above it closed, cut gas or breaker, and notify the landlord. Gas odor: walk out, hands off switches and pilot, phone the gas company from the sidewalk. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill need hot water back first. Same-day replacement on most calls, weekends too.',
+    'If a closet tank is leaking, turn the inlet handle above it closed, cut the gas or breaker, and notify the landlord. If you smell gas, walk out with hands off the switches and pilot and phone the gas company from the sidewalk, and if a carbon monoxide alarm sounds, everyone goes out. Babies, older relatives and anyone ill need hot water back first, and we replace on the same day for most calls, weekends too.',
   commonIntro:
     'In Lincoln Heights a tank replacement usually starts with a tenant’s report to the landlord. These are the signs behind it:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Lincoln Heights',
-        body: 'Owners replacing a water heater in Lincoln Heights can finance it. The credit answer comes immediately, and paying the balance down early costs nothing extra. A landlord with several units needing tanks can spread that spending across the same plan. We agree the flat price before work begins, so a tenant isn’t waiting days for hot water while the owner lines up the money.',
+        body: 'Owners replacing a water heater in Lincoln Heights can finance it, so a tenant isn’t waiting days for hot water while the owner lines up the money. The credit answer comes immediately, and paying the balance down early costs nothing extra. A landlord with several units needing tanks can spread that spending across the same plan. As on every job, we agree the flat price before work begins.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Lincoln Heights Choose Us for Water Heater Installation',
     whyParagraph:
-      'Owners in Lincoln Heights bring us closet tanks in apartment blocks and basement heaters in houses from the 1960s and 1970s. Licensed, drug-tested technicians, a flat price before work, and same-day swaps on most calls.',
+      'Owners in Lincoln Heights bring us closet tanks in apartment blocks and basement heaters in houses from the 1960s and 1970s. Our technicians are licensed and drug-tested, the price is flat before work, and most calls get a same-day swap.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a water heater in Lincoln Heights?',

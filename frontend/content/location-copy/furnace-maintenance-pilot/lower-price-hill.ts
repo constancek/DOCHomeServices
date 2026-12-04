@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Landlords book most furnace tune-ups in Lower Price Hill, since 82.7% of homes are rented by Census figures. The buildings are old, many of them doubles and small apartment houses, and nearly two in three homes predate 1940. In those, a basement furnace usually vents into an old chimney and has been replaced before, so we look hardest at the flue and heat exchanger. Electric and gas heat are about even here. The price is agreed first, and we’ll say so if a furnace is fine.',
+    'Landlords book most furnace tune-ups in Lower Price Hill, since 82.7% of homes are rented by Census figures. The buildings are old, many of them doubles and small apartment houses, and nearly two in three homes predate 1940. Electric and gas heat are about even here, and in the old buildings a basement furnace usually vents into an old chimney and has been replaced before, so we look hardest at the flue and heat exchanger. The price is agreed first, and we’ll say so if a furnace is fine.',
   commonIntro:
     'In the old doubles and small apartment houses of Lower Price Hill, a fall visit usually follows one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For an owner in Lower Price Hill, a fall round pays when the furnaces have no records, when the building is newly yours, or when tenants complain of rattling, squealing, a burner that keeps cutting out and relighting, or a dusty smell that won’t go. Pass on a furnace looked after last fall that runs the way it should. Any unit without heat needs Furnace Repair, not maintenance. And once a heat exchanger has been found cracked, keep the tune-up money for its replacement. Between our visits, a handyman can change dirty filters and keep registers open. One round a year is our advice.',
+        body: 'For an owner in Lower Price Hill, a fall round pays when the furnaces have no records, when the building is newly yours, or when tenants complain of rattling, squealing, a burner that keeps cutting out and relighting, or a dusty smell that won’t go. A furnace looked after last fall that runs the way it should can be passed over. Any unit without heat needs Furnace Repair, not maintenance, and once a heat exchanger has been found cracked, the tune-up money is better kept for its replacement. Between our visits, a handyman can change dirty filters and keep registers open, and for the rest, one round a year is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Lower Price Hill',
-        body: 'Electricity edges out gas as the heating fuel in Lower Price Hill, and a few homes still run on oil. With an electric furnace we test each element and sequencer, look for heat-darkened wiring and make sure air moves freely. Gas units get the flame sensor cleaned, igniter and burners checked, the gas hookup tested, and the heat exchanger and flue inspected. Baseboard heaters don’t need a furnace tune-up, and heat pumps and boilers are booked separately.',
+        body: 'Electricity edges out gas as the heating fuel in Lower Price Hill, and a few homes still run on oil, so the tune-up depends on what heats your home. With an electric furnace we test each element and sequencer, look for heat-darkened wiring and make sure air moves freely. Gas units get the flame sensor cleaned, igniter and burners checked, the gas hookup tested, and the heat exchanger and flue inspected. Baseboard heaters don’t need a furnace tune-up at all, and heat pumps and boilers are booked as separate visits.',
       },
     ],
     whyTitle: 'Why Landlords in Lower Price Hill Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What can tenants or a handyman safely do between visits?',
-        a: 'Swapping a grimy filter, keeping registers and returns open, and fitting new thermostat batteries are all fine. Don’t let the furnace closet turn into storage. Only a technician should open the burner compartment or work the gas valve, because a small slip there can turn dangerous fast.',
+        a: 'Swapping a grimy filter, keeping registers and returns open, and fitting new thermostat batteries are all fine, and so is keeping the furnace closet clear instead of letting it turn into storage. Only a technician should open the burner compartment or work the gas valve, because a small slip there can turn dangerous fast.',
       },
     ],
   },

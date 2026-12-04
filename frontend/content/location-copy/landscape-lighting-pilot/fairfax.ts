@@ -27,7 +27,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Fairfax',
-        body: 'A typical front yard in Fairfax needs only a few kinds of lamp. Short path fixtures lead people from the sidewalk to the porch, small step lamps get recessed into concrete risers, and a ground spot behind the foundation shrubs throws light up a maple trunk. Every lamp we hang is LED, and because each one sips current, the far end of a run glows like the near end. A photocell switches everything on as the light fades, a timer cuts it late, and a second zone can handle the backyard. When it all goes black, try the timer, the GFCI outlet and the breaker.',
+        body: 'A typical front yard in Fairfax needs only a few kinds of lamp. Short path fixtures lead people from the sidewalk to the porch, small step lamps get recessed into concrete risers, and a ground spot behind the foundation shrubs throws light up a maple trunk. Every lamp we hang is LED, and because each one sips current, the far end of a run glows like the near end. A photocell switches everything on as the light fades, a timer cuts it late, and a second zone can handle the backyard. When it all goes black at once, check the controls before the lamps: try the timer, the GFCI outlet and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Fairfax',
@@ -35,7 +35,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Fairfax',
-        body: 'You get a price for the full plan first. Most systems hang off a 12-volt transformer plugged into a GFCI outdoor outlet, so they cost pennies to run and are far safer to work around. Lamps running on house current are a licensed job, and for those or a new circuit the village Zoning Officer issues a Zoning Certificate before anything else; we handle permits as needed. Cable goes underground and every joint gets sealed.',
+        body: 'You get a price for the full plan first. Most systems hang off a 12-volt transformer plugged into a GFCI outdoor outlet, so they cost pennies to run and are far safer to work around. Lamps running on house current are a different matter: they are a licensed job, and for those or a new circuit the village Zoning Officer issues a Zoning Certificate before anything else, with us handling permits as needed. Whichever kind you choose, cable goes underground and every joint gets sealed.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Landscape Lighting',

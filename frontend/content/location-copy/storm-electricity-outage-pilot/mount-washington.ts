@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Along Beechmont and the side streets off Sutton, the house still without power once its neighbours are lit has nearly always lost something it owns, a mast, a meter box or the cable between them. Housing here is mostly postwar, Census figures show, from 1940s cottages to 1970s apartments, and about four in ten households rent. Older places can pair a roof mast with an undersized panel; newer ones tend to lose control boards to surges. We photograph the damage and agree a fixed price with you before any work.',
+    'Along Beechmont and the side streets off Sutton, the house still without power once its neighbors are lit has nearly always lost something it owns, a mast, a meter box or the cable between them. Housing here is mostly postwar, Census figures show, from 1940s cottages to 1970s apartments, and about four in ten households rent. The age of the building shapes the damage we find: older places can pair a roof mast with an undersized panel, while newer ones tend to lose control boards to surges. We photograph whatever broke and agree a fixed price with you before any work.',
   emergencyParagraph:
-    'A hilltop house with the power knocked out loses heating and cooling together, and its sump goes quiet as water heads downhill into the basement. Wires on the ground are for 911 and Duke Energy Ohio, never a neighbour with a rake. Calls pour in the next morning, though most get an electrician there that day, Saturday or Sunday included.',
+    'A hilltop house with the power knocked out loses heating and cooling together, and its sump goes quiet as water heads downhill into the basement. Any wires on the ground are for 911 and Duke Energy Ohio, never a neighbor with a rake. Calls pour in the next morning, though most still get an electrician there that day, Saturday or Sunday included.',
   commonIntro:
     'From the postwar cottages to the apartment and condo buildings, these are the storm repairs we get asked for most around the neighbourhood:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'What will my insurance company need after storm damage in Mount Washington?',
-        a: 'Photographs showing the damage before cleanup, and an invoice that itemises parts and labour. You get both from us. A storm-damaged mast or meter box is handled under your own homeowner policy rather than by the utility, and the adjuster decides the payment. Qualifying homeowners can finance the work.',
+        a: 'Photographs showing the damage before cleanup, and an invoice that itemizes parts and labor, and you get both from us. Those go to your own homeowner policy, because a storm-damaged mast or meter box is handled there rather than by the utility, and the adjuster decides the payment. Qualifying homeowners can also finance the work.',
       },
       {
         q: 'How soon can an electrician get to Mount Washington after a bad storm?',

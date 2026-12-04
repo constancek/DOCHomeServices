@@ -37,7 +37,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Turpin Hills',
-        body: 'Nothing touches the pipe in Turpin Hills until a camera has crawled it from the cleanout, with you watching the feed. A glaze of fat comes away under the jetter’s spray, and roots surrender to a bladed cable. The lens then crawls back through, checking everything downstream of the old stoppage. If the pipe itself is finished, a flat price goes on paper for your signature before any turf is lifted. Sturdy walls can generally take a new lining. A crushed or disjointed run comes out and new pipe goes in. You keep photos and video, plus our verdict on whose side of the boundary the fault sat.',
+        body: 'Nothing touches the pipe in Turpin Hills until a camera has crawled it from the cleanout, with you watching the feed. Fat and roots each get their own tool: a glaze of fat comes away under the jetter’s spray, and roots surrender to a bladed cable. The lens then crawls back through, checking everything downstream of the old stoppage. If the pipe itself is finished, a flat price goes on paper for your signature before any turf is lifted, and sturdy walls can generally take a new lining, while a crushed or disjointed run comes out and new pipe goes in. You keep photos and video, plus our verdict on whose side of the boundary the fault sat.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Turpin Hills',

@@ -35,7 +35,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Over-the-Rhine',
-        body: 'The load calculation, not the year the building went up, sets the answer. Capacity to spare means a circuit just for the charger. Too little means the owner sees a load-management device priced beside a panel or service upgrade and picks one. Changes to an exterior wall may need historic review, so we ask the city first. Inspection Bureau, Inc. (IBI) handles review and inspection of the electrical permit we pull.',
+        body: 'The load calculation, not the year the building went up, sets the answer. With capacity to spare, the charger gets a circuit of its own. With too little, the owner sees a load-management device priced beside a panel or service upgrade and picks one. Any change to an exterior wall may need historic review, so we ask the city before drilling, and Inspection Bureau, Inc. (IBI) handles review and inspection of the electrical permit we pull.',
       },
     ],
     whyTitle: 'Why Residents and Building Owners in Over-the-Rhine Choose Us for EV Charger Installation',

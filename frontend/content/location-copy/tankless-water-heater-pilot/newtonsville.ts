@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Newtonsville, now part of Wayne Township, is mostly houses from the 1960s through the 1990s, and Census numbers show just 4.9% of them heat with natural gas. That makes nearly every tankless job here an electric one. Panels from those decades were sized for a tank, a range and a dryer, so adding a whole-house electric unit often means more amperage first. Most houses give us a clear utility-room or basement wall to mount on. We size up the panel and plumbing, then quote before touching anything.',
   emergencyParagraph:
-    'Water under the unit: turn the cold valve feeding it, then switch its breaker off. Gas in the air: step outside before phoning the gas company, flipping nothing, lighting nothing. With a carbon monoxide alarm sounding, everybody leaves first. A newborn or sick grandparent with no hot water gets us out same day on most calls, including weekends.',
+    'If water is pooling under the unit, turn the cold valve feeding it, then switch its breaker off. If you smell gas, step outside before phoning the gas company, flipping nothing and lighting nothing, and if a carbon monoxide alarm is sounding, everybody leaves first. A newborn or sick grandparent with no hot water in Newtonsville gets us out same day on most calls, including weekends.',
   commonIntro:
     'Around Newtonsville, tankless calls usually trace back to one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Newtonsville',
-        body: 'Instead of keeping a tank hot around the clock, a tankless model fires only when water moves through it, so hot water keeps pace with a full house. In Newtonsville the deciding factor is almost always the panel, because gas service is scarce. We add up the fixtures your family uses at the same time, size the unit to that, and check whether the panel and wiring can feed it. If a tank still works and only two people live in the house, a tank swap later is usually cheaper, and we’ll tell you. Financing is offered, with an instant decision on approval and no early-payoff penalty.',
+        body: 'Instead of keeping a tank hot around the clock, a tankless model fires only when water moves through it, so hot water keeps pace with a full house. In Newtonsville the deciding factor is almost always the panel, because gas service is scarce and most units here run on electricity. We add up the fixtures your family uses at the same time, size the unit to that, and check whether the panel and wiring can feed it. If a tank still works and only two people live in the house, a tank swap later is usually cheaper, and we’ll tell you. If you do go tankless, financing is offered, with an instant decision on approval and no early-payoff penalty.',
       },
       {
         title: 'Tankless Water Heater Repair in Newtonsville, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const newtonsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our tankless work in Newtonsville is mostly all-electric houses built from the 1960s to the 1990s. Family owned since 1993, every technician licensed, insured and background checked, with the figure agreed up front.',
+      'Our tankless work in Newtonsville is mostly all-electric houses built from the 1960s to the 1990s. We have been family owned since 1993, every technician is licensed, insured and background checked, and the figure is agreed up front.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Newtonsville?',
@@ -54,7 +54,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Do tankless water heaters need servicing?',
-        a: 'Once a year they should be descaled, which clears mineral deposits from the heat exchanger. A handy owner can shut the valves and rinse the inlet filter in between. The descaling flush and any electrical or gas work are the parts we handle.',
+        a: 'Once a year they should be descaled, which clears mineral deposits from the heat exchanger. In between, a handy owner can shut the valves and rinse the inlet filter, while the descaling flush and any electrical or gas work are the parts we handle.',
       },
     ],
   },

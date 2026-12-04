@@ -4,16 +4,16 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Eight in ten households in Miamitown rent, and Census figures show most live in buildings of five or more units, with nearly a third of the housing from before 1940. Prewar units were wired around a lamp per room, so tenants string cords to reach a bed or a desk. In the later buildings, a worn GFCI or a dead hallway switch is the usual complaint. Owners get the receptacle, circuit and panel tested, a straight word if a reset was all it took, and a fixed price first.',
   emergencyParagraph:
-    'A tenant who finds a scorched or hot receptacle, sees sparks at a switch, gets a jolt from a plate, or watches a breaker trip straight back off should tell the landlord that day. Leave the panel alone if anything is wet. If there’s smoke, leave and dial 911. An owner’s call usually gets us there that day, weekends included.',
+    'A tenant who finds a scorched or hot receptacle, sees sparks at a switch, gets a jolt from a plate, or watches a breaker trip straight back off should tell the landlord that day. Until someone looks at it, leave the panel alone if anything around it is wet, and if there’s smoke, leave the building and dial 911. Once the owner calls us, we usually get there that day, weekends included.',
   commonIntro: 'In Miamitown, most calls involve one of these four.',
   localFaqs: [
     {
       q: 'Who pays for a dead outlet in my rented apartment in Miamitown?',
-      a: 'Your landlord or the management company arranges it. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they provide in good and safe working order, so put the problem in writing. Resetting a GFCI or a breaker inside your unit is fine. We fix outlets, not leases.',
+      a: 'Your landlord or the management company arranges it, because Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they provide in good and safe working order. Put the problem in writing so there is a record of when you reported it. Resetting a GFCI or a breaker inside your unit is fine to try yourself, but the repair itself goes through the owner, and when they call us, we fix outlets, not leases.',
     },
     {
       q: 'Is it safe to use outlets after the Great Miami River floods an apartment in Miamitown?',
-      a: 'Not until an electrician has checked them. The National Weather Service names Route 128 and Front Street among the first places river water enters buildings. Any receptacle or switch that sat in floodwater gets replaced rather than dried and reused, so leave those circuits off and have the owner call us.',
+      a: 'Not until an electrician has checked them. In Miamitown, floodwater gets in early, since the National Weather Service names Route 128 and Front Street among the first places river water enters buildings. Any receptacle or switch that sat in floodwater gets replaced rather than dried and reused, so until that happens, leave those circuits off and have the owner call us.',
     },
   ],
   overrides: {
@@ -28,11 +28,11 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Miamitown',
-        body: 'The outlet with two small buttons, test and reset, is a GFCI. It keeps a running comparison between current sent out and current returned, and if part of it disappears, perhaps through a tenant’s hand on a faulty appliance, it drops the power in a blink. A wet counter doesn’t trigger it by itself. Wetness is just how leaks usually start. Code expects this protection in bathrooms, kitchens, garages, basements and at outdoor outlets, and in Miamitown, the prewar buildings went up long before anyone required it. Owners who add USB ports beside beds and counters spare tenants a drawer of adapters, but that’s comfort, not safety.',
+        body: 'The outlet with two small buttons, test and reset, is a GFCI. It keeps a running comparison between current sent out and current returned, and if part of it disappears, perhaps through a tenant’s hand on a faulty appliance, it drops the power in a blink. A wet counter doesn’t trigger it by itself, though wetness is how most of those stray paths for current get started. Code expects this protection in bathrooms, kitchens, garages, basements and at outdoor outlets, and in Miamitown, the prewar buildings went up long before anyone required it. Owners who add USB ports beside beds and counters spare tenants a drawer of adapters, but that’s a comfort upgrade, not a safety one.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Miamitown',
-        body: 'Tenants can bring back many dead outlets without anyone visiting. Look for the reset button on the bathroom or kitchen GFCI, or the one by the back door, and press it firmly. If your unit has its own breaker box, check for a tripped handle and push it off, then on. Flip the switch beside the room’s entry, since it may feed a lamp outlet. If power returns, there’s nothing to report. A USB outlet or smart switch is an owner’s upgrade, not a repair. Heat, buzzing, scorching, sparks, or a breaker that trips again straight away go to the landlord that day.',
+        body: 'Tenants can bring back many dead outlets without anyone visiting. Look for the reset button on the bathroom or kitchen GFCI, or the one by the back door, and press it firmly. If your unit has its own breaker box, check for a tripped handle and push it off, then on, and try the switch beside the room’s entry, since it may feed a lamp outlet. If power returns, there’s nothing to report. Heat, buzzing, scorching, sparks, or a breaker that trips again straight away go to the landlord that day. Wanting a USB outlet or smart switch is a different matter, since that’s an owner’s upgrade, not a repair.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Miamitown',

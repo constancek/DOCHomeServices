@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Squeezed between steep hills and US-50 at the western tip of the city, Sayler Park has about half its houses standing since 1939 or before, according to the Census. Hanging a dining light in one of them usually means working under lath and plaster, from a small old box that may not take much weight, often with no grounding wire. Most of these homes are lived in by their owners. Replacement or brand-new location, we look inside the box and price the job before starting.',
+    'Squeezed between steep hills and US-50 at the western tip of the city, Sayler Park has about half its houses standing since 1939 or before, according to the Census, and most of these homes are lived in by their owners. Hanging a dining light in one of them usually means working under lath and plaster, from a small old box that may not take much weight, often with no grounding wire. Since that box decides how the job goes, we look inside it and price the work before starting, whether it’s a replacement or a brand-new location.',
   commonIntro:
     'At this end of the west side, the lighting work we take on looks a lot like this.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Sayler Park',
-        body: 'In a house this old, whatever hangs there now may be the third or fourth fixture on the same box. When a light goes out, try a bulb you know is good, work the switch, see whether a breaker tripped, and make sure a dimmer on that circuit is rated for LED. As we bring the old one down, we note how the box is held up, whether cloth-covered wire feeds it, and whether a ground ever reached the ceiling. Whatever falls short of code is fixed first. The new piece is then fastened, connected and tested for light and switching.',
+        body: 'In a house this old, whatever hangs there now may be the third or fourth fixture on the same box. When a light goes out, try a bulb you know is good, work the switch, see whether a breaker tripped, and make sure a dimmer on that circuit is rated for LED. If we end up replacing the fixture, the old box gets a close look. As we bring the old one down, we note how the box is held up, whether cloth-covered wire feeds it, and whether a ground ever reached the ceiling. Whatever falls short of code is fixed first. The new piece is then fastened, connected and tested for light and switching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Sayler Park',
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Sayler Park',
-        body: 'An LED fixture gives steady light on a small draw, barely gets warm and goes years between bulbs. Rooms in these older houses tend to be modest, each with one light, so placement carries much of the load. Center the dining light above the table, aim kitchen light at the cutting board and stove, and line a narrow stair or hall with a sconce or two.',
+        body: 'An LED fixture gives steady light on a small draw, barely gets warm and goes years between bulbs, but in these older houses where it hangs matters as much as what it is. Rooms tend to be modest, each with one light, so placement carries much of the load: center the dining light above the table, aim kitchen light at the cutting board and stove, and line a narrow stair or hall with a sconce or two.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'Will a new light in an old plaster ceiling take more than a day?',
-        a: 'Rarely. Swapping onto a good box is quick. Cutting in a new box, adding a ground, or fishing cable through old walls to a fresh location takes longer, and the total turns on how many fixtures and connections there are.',
+        a: 'Rarely. Swapping onto a good box is quick. The longer jobs are cutting in a new box, adding a ground, or fishing cable through old walls to a fresh location, and the total turns on how many fixtures and connections there are.',
       },
       {
         q: 'Are LED fixtures a good fit for a house from before the war?',

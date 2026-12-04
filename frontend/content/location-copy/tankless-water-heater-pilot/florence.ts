@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'Florence is newer than the river towns: Census figures put the median home at 1972, and just over half are rented. Most houses and condos here put a tankless unit on a garage or utility-room wall with a short exhaust. Many homes in Florence heat with electricity, and an electric tankless model can ask more of a 1970s panel than it has spare. Apartment closets are tight, and switching in one is the owner’s decision. You see the price before we begin.',
+    'Florence is newer than the river towns: Census figures put the median home at 1972, and just over half are rented. Most houses and condos here put a tankless unit on a garage or utility-room wall with a short exhaust. The panel is the bigger question, because many homes in Florence heat with electricity, and an electric tankless model can ask more of a 1970s panel than it has spare. Apartments raise their own issues, since closets are tight and switching in one is the owner’s decision. In every case, you see the price before we begin.',
   emergencyParagraph:
-    'A unit leaking in a condo closet can reach the neighbors below, so shut its cold valve first, then gas or breaker. Any gas smell: walk out, touch no switch, relight nothing, and call the gas company outside. Carbon monoxide alarm: everyone out. No hot water hits babies, older relatives and the ill hardest. Same day on most, weekends too.',
+    'A unit leaking in a condo closet can reach the neighbors below, so shut its cold valve first, then the gas or breaker. If you smell gas, walk out without touching a switch or relighting anything, and call the gas company from outside. A carbon monoxide alarm means everyone leaves the house. Losing hot water hits babies, older relatives and the ill hardest, and we get there the same day on most calls, weekends too.',
   commonIntro:
     'Owners and landlords in Florence tend to call us for one of these.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Florence',
-        body: 'Plenty of households in Florence run the dishwasher while someone showers, and that’s where a tank comes up short. A tankless unit heats what passes through it and hangs on the wall, so the garage or closet floor comes back. The test for your home: how many fixtures run at once, and whether the gas pipe and exhaust, or for an electric model the panel, can support it. Most garage installs here are simple. Landlords doing several units can finance them, with credit decided instantly on approval and no charge for early payoff. A one-bedroom with a working tank should keep the tank.',
+        body: 'Plenty of households in Florence run the dishwasher while someone showers, and that’s where a tank comes up short. A tankless unit heats what passes through it instead of storing it, and because it hangs on the wall, the garage or closet floor comes back. Whether it suits your home depends on how many fixtures run at once, and whether the gas pipe and exhaust, or for an electric model the panel, can support it. Most garage installs here are simple. Landlords doing several units can finance them, with credit decided instantly on approval and no charge for early payoff. Not every home gains from the switch, though: a one-bedroom with a working tank should keep the tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Florence, and When You Don’t Need It',
-        body: 'In a condo or rental in Florence, cold water often traces back to power. Electric units sit on their own breaker, and gas units plug into an outlet, so a tripped breaker, a popped GFCI or an outage stops either kind. A closed gas valve does it too. Grit can choke the strainer on the cold line; unscrew it and rinse. A faucet opened only a little may not register, and a beat of cold water between showers is how they work. We’re for the rest: returning codes, tepid or swinging water, shutoffs mid-shower, ignition and flame-sensor errors, scale, or wet valves. Both repair and replacement get a price.',
+        body: 'In a condo or rental in Florence, cold water often traces back to power. Electric units sit on their own breaker, and gas units plug into an outlet, so a tripped breaker, a popped GFCI or an outage stops either kind, and so does a closed gas valve. Grit can also choke the strainer on the cold line, and unscrewing it for a rinse clears that. Some cold is normal: a faucet opened only a little may not register, and a beat of cold water between showers is how these units work. We’re for the rest, meaning returning codes, tepid or swinging water, shutoffs mid-shower, ignition and flame-sensor errors, scale, or wet valves, and both repair and replacement get a price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Florence',
@@ -46,7 +46,7 @@ export const florence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Garage installs, condo closets and electric panels at their limit are the everyday tankless work for us in Florence. Licensed and insured, background-checked staff, and a flat price approved up front.',
+      'Garage installs, condo closets and electric panels at their limit are the everyday tankless work for us in Florence. The people doing it are licensed, insured and background-checked, and they work to a flat price you approve up front.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Florence?',

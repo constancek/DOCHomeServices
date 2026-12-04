@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder a heat pump is often the only heat in the home, since Census figures show 62.4% of homes heat with electricity. That also counts electric furnaces. Most homes went up in the 1980s and 1990s, and 59.1% are in buildings of five or more units, so we work on heat pumps and air handlers in larger buildings as well as houses. When the outdoor unit fails, electric backup strips keep it warm at a higher cost. We test it and give you a flat price first.',
+    'In Wilder a heat pump is often the only heat in the home, since Census figures show 62.4% of homes heat with electricity, a share that also counts electric furnaces. Most homes went up in the 1980s and 1990s, and 59.1% are in buildings of five or more units, so we work on heat pumps and air handlers in larger buildings as well as houses. When the outdoor unit fails, electric backup strips keep the home warm at a higher cost until it’s repaired. We test it and give you a flat price first.',
   emergencyParagraph:
-    'CVG logs about 100 nights a year at or below freezing in NOAA’s 1991-2020 normals. Most Wilder homes have no gas furnace behind the heat pump, so when it stops on one of those nights, a baby, an aging parent or a sick relative feels it first. We fix heat pumps, air handlers and heat strips, often the same day.',
+    'CVG logs about 100 nights a year at or below freezing in NOAA’s 1991-2020 normals. Most homes in Wilder have no gas furnace behind the heat pump, so when it stops on one of those nights, a baby, an aging parent or a sick relative feels it first. We fix heat pumps, air handlers and heat strips, often the same day.',
   commonIntro:
     'Most Wilder heat pump calls come from all-electric homes built in the 1980s and 1990s. These four are the usual problems:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const wilder: LocationServiceCopy = {
     },
     {
       q: 'I rent in Wilder and the heat pump quit. Who handles it?',
-      a: 'Tell your landlord or property manager in writing and keep a copy. Before that, make sure the thermostat is on heat and nothing has tripped at the breaker panel. Kentucky has no statewide rule like Ohio’s on landlord heat, so your lease spells out the repair terms. We fix heat pumps, not leases.',
+      a: 'Your landlord or property manager, once you tell them in writing and keep a copy. Before you write, make sure the thermostat is on heat and nothing has tripped at the breaker panel, since either can look like a dead unit. Kentucky has no statewide rule like Ohio’s on landlord heat, so your lease spells out the repair terms. We fix heat pumps, not leases, so the owner books us.',
     },
     {
       q: 'The aux heat light in our Wilder home stays on all the time. Is that costing us money?',
@@ -33,16 +33,16 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try this first. A thermostat on cool or off mimics a dead system, so switch it to heat. Slide in a new filter. The panel has one breaker for the outdoor unit and one for the air handler; reset a tripped one a single time. Brush snow and wind-blown leaves off the outside cabinet. A hiss, a plume of steam and a thin frost while the fan stops are the defrost cycle at work. Warm air coming back means no visit. Ice that stays, an emergency heat light that won’t go out or a grinding fan means us. We look, explain, then quote.',
+        body: 'Try this first. A thermostat on cool or off mimics a dead system, so switch it to heat, and slide in a new filter while you’re at it. The panel has one breaker for the outdoor unit and one for the air handler; reset a tripped one a single time. Outside, brush snow and wind-blown leaves off the cabinet. A hiss, a plume of steam and a thin frost while the fan stops are only the defrost cycle at work. Warm air coming back means no visit. Ice that stays, an emergency heat light that won’t go out or a grinding fan means it’s our turn, and we look, explain, then quote.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Wilder?',
-        body: 'Go by the heat pump, not the building. A Wilder home from the 1980s or 1990s may run its original unit or a later one, and the date on the outdoor label tells you which. Small parts like a capacitor or contactor are repairs. On an older unit, a compressor failure or a refrigerant leak is the big decision, and we price both repair and replacement. Kentucky requires a permit for a replacement, which we file with Campbell County. With no gas backup, a struggling heat pump shows up fast as a higher electric bill.',
+        body: 'Go by the heat pump, not the building. A Wilder home from the 1980s or 1990s may run its original unit or a later one, and the date on the outdoor label tells you which. Small parts like a capacitor or contactor are repairs on any unit, but on an older one a compressor failure or a refrigerant leak is the big decision, so we price both repair and replacement side by side. If you replace, Kentucky requires a permit, which we file with Campbell County. Don’t let the choice drag, because with no gas backup a struggling heat pump shows up fast as a higher electric bill.',
       },
     ],
     whyTitle: 'Why Wilder Homeowners Call Us',
     whyParagraph:
-      'In all-electric Wilder homes the heat pump is the heat, so we treat a failure as urgent. Our technicians are licensed, insured, background-checked and drug tested, and you approve a flat price before any work.',
+      'In all-electric homes in Wilder the heat pump is the heat, so we treat a failure as urgent. Our technicians are licensed, insured, background-checked and drug tested, and you approve a flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Wilder?',

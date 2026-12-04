@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'About 77.2% of Fairfax homes burn gas for heat, according to Census figures, so the heat pumps we see here mostly sit in front of a furnace as dual fuel. Another 21.4% use electricity, which lumps heat pumps together with baseboard and electric furnaces. The median house went up in 1942. When the July 2026 flash flood overwhelmed the sewers and Duck Creek, basements filled, and an air handler or outdoor unit that sat in water needs checking before it runs. We find the fault and price it first.',
+    'About 77.2% of homes in Fairfax burn gas for heat, according to Census figures, so the heat pumps we see here mostly sit in front of a furnace as dual fuel. Another 21.4% use electricity, which lumps heat pumps together with baseboard and electric furnaces. The median house went up in 1942. Flooding is the other local concern: when the July 2026 flash flood overwhelmed the sewers and Duck Creek, basements filled, and an air handler or outdoor unit that sat in water needs checking before it runs. We find the fault and price it first.',
   emergencyParagraph:
-    'The National Weather Service lists a normal January low near 23F at the Cincinnati airport. Lose heat on a night like that in a 1940s Fairfax house and the rooms cool steadily, with infants, grandparents and anyone sick feeling it soonest. We repair heat pumps and their backup furnaces, usually the same day, weekends included.',
+    'The National Weather Service lists a normal January low near 23F at the Cincinnati airport. Lose heat on a night like that in a 1940s house in Fairfax and the rooms cool steadily, with infants, grandparents and anyone sick feeling it soonest. We repair heat pumps and their backup furnaces, usually the same day, weekends included.',
   commonIntro:
     'Fairfax heat pump calls come mostly from owner-occupied houses with a gas furnace as backup. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A short walk around can save Fairfax owners a service call. First the wall thermostat: heat mode, not cool or off. Then the filter: replace it if matted with dust. Then the electrical panel, where the condenser and the air handler each have their own breaker; reset a tripped one. Out back, pull leaves and snow off the condenser. Vapor drifting up while its fan rests for a few minutes is a defrost cycle. Heat restored? Keep your money. We should come out when the coil stays frozen or the gas furnace won’t fire when it should. Any gas odor: get outside, then call the gas company.',
+        body: 'A short walk around can save Fairfax owners a service call. Start at the wall thermostat and make sure it’s set to heat, not cool or off. Next, pull the filter and replace it if it’s matted with dust. Then open the electrical panel, where the condenser and the air handler each have their own breaker, and reset a tripped one. Out back, pull leaves and snow off the condenser. Vapor drifting up while its fan rests for a few minutes is only a defrost cycle. If the heat comes back after those checks, keep your money. We should come out when the coil stays frozen or the gas furnace won’t fire when it should. If you smell gas at any point, get outside, then call the gas company.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Fairfax?',
@@ -38,7 +38,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fairfax Homeowners Call Us',
     whyParagraph:
-      'In Fairfax the heat pump usually works beside a gas furnace in a house from around 1942. We repair either one. You sign off on one flat price first, and if we don’t make it right, you don’t pay.',
+      'In Fairfax the heat pump usually works beside a gas furnace in a house from around 1942, and we repair either one. You sign off on one flat price first, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Fairfax?',
@@ -46,11 +46,11 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an older Fairfax heat pump?',
-        a: 'One worn part and a strong compressor: fix it. A dead compressor, or refrigerant that keeps escaping after repairs: look at replacing it. Go by the install date on the condenser, because a Fairfax house from 1942 can hold a nearly new unit. You get both figures from us.',
+        a: 'If one part is worn and the compressor is strong, fix it. A dead compressor, or refrigerant that keeps escaping after repairs, is the point to look at replacing it. Go by the install date on the condenser rather than the age of the house, because a house in Fairfax from 1942 can hold a nearly new unit. You get both figures from us.',
       },
       {
         q: 'Why does my Fairfax heat pump blow cool air?',
-        a: 'Most Fairfax families grew up with gas heat, which blows hot. A heat pump’s output is milder, so the first winter it can seem cool; that is just how it works. On bitter days the furnace should take over. Cold vents and a condenser locked in ice or not running mean a fault.',
+        a: 'Most families in Fairfax grew up with gas heat, which blows hot. A heat pump’s output is milder, so the first winter it can seem cool even though nothing is wrong. On bitter days the furnace should take over. Cold vents and a condenser locked in ice or not running mean a fault.',
       },
     ],
   },

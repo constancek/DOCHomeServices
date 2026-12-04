@@ -33,7 +33,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Fort Thomas',
-        body: 'Treat a wire lying anywhere near your house in Fort Thomas as live until the utility clears it. Keep people and pets back, and let the branch that dragged it down stay where it landed. Phone 911 and the utility about it before any electrician. Generators go outside, well off from the house, with the fridge and a lamp plugged into them. Hooked up through a dryer receptacle or the panel with no transfer switch, one sends current up the street wire and can kill the lineworker on it. If the main breaker trips again after one reset, leave it off. Report mast or meter damage before you rake.',
+        body: 'Treat a wire lying anywhere near your house in Fort Thomas as live until the utility clears it. Keep people and pets back, let the branch that dragged it down stay where it landed, and phone 911 and the utility about it before any electrician. If you run a generator, it goes outside, well off from the house, with the fridge and a lamp plugged into it. Hooked up through a dryer receptacle or the panel with no transfer switch, it sends current up the street wire and can kill the lineworker on it. Inside, if the main breaker trips again after one reset, leave it off. When the cleanup starts, report mast or meter damage before you rake, so the damage is on record before anything gets moved.',
       },
       {
         title: 'Surge Damage After a Storm in Fort Thomas',
@@ -50,7 +50,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer need for storm damage in Fort Thomas?',
-        a: 'Good photos and an invoice itemised part by part. Storm damage on your side of the utility’s meter is a claim on your homeowner’s policy, nothing to do with the utility. We photograph before unbolting anything, which suits adjusters. Qualifying homeowners can spread the cost with our financing.',
+        a: 'Good photos and an invoice itemized part by part. Storm damage on your side of the utility’s meter is a claim on your homeowner’s policy, nothing to do with the utility, so the adjuster needs a clear record of what broke. We photograph before unbolting anything, which gives them exactly that. Qualifying homeowners can also spread the cost with our financing.',
       },
       {
         q: 'How soon can you reach Fort Thomas after a storm?',

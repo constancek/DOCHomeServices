@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Many Mount Airy homes cool with a heat pump, since Census figures put 50.1% of them on electric heat. That one machine runs summer and winter, so it wears harder than a plain condenser. And 39.1% of homes are in buildings of five or more apartments, which puts closet air handlers high on our list. Tenants should report a breakdown to the landlord or management first. We name the fault and agree a price before any repair.',
+    'Many homes in Mount Airy cool with a heat pump, since Census figures put 50.1% of them on electric heat. That one machine runs summer and winter, so it wears harder than a plain condenser. Apartments are the other big part of the picture: 39.1% of homes are in buildings of five or more apartments, which puts closet air handlers high on our list, and tenants there should report a breakdown to the landlord or management first. We name the fault and agree a price before any repair.',
   emergencyParagraph:
-    'A heat pump that stops in Mount Airy leaves the home with neither cooling now nor heat later, and NWS Wilmington counts about 21 days of 90-plus heat in a normal year. Older residents in upper-floor apartments are most exposed. We fix heat pumps, central systems and air handlers, on most calls that same day, weekends too.',
+    'A heat pump that stops in Mount Airy leaves the home with neither cooling now nor heat later, and NWS Wilmington counts about 21 days of 90-plus heat in a normal year. On those days, older residents in upper-floor apartments are most exposed, since heat collects at the top of a building. We fix heat pumps, central systems and air handlers, on most calls that same day, weekends too.',
   commonIntro:
     'Mount Airy’s largest share of housing dates from the 1960s and 1970s, and half of it runs on electric heat, so these AC faults come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Mount Airy?',
-        body: 'Mount Airy’s biggest building era was the 1960s and 1970s, but the heat pumps outside those homes are far younger, so go by the date printed on the outdoor unit. A unit with plenty of years left and one failed motor or capacitor gets repaired. A heat pump with a failed compressor and many winters behind it is usually better replaced, especially because it heats the home too. Swapping one out takes a Cincinnati Buildings & Inspections mechanical permit. Until then, grime on the outdoor coil makes a heat pump run longer in both seasons, and Duke Energy Ohio bills show it. Rinse it gently with the power off.',
+        body: 'Mount Airy’s biggest building era was the 1960s and 1970s, but the heat pumps outside those homes are far younger, so go by the date printed on the outdoor unit. A unit with plenty of years left and one failed motor or capacitor gets repaired. A heat pump with a failed compressor and many winters behind it is usually better replaced, especially because it heats the home too, and swapping one out takes a Cincinnati Buildings & Inspections mechanical permit. Whichever way you go, grime on the outdoor coil makes a heat pump run longer in both seasons, and Duke Energy Ohio bills show it, so rinse the coil gently with the power off.',
       },
     ],
     whyTitle: 'Why Mount Airy Homeowners and Landlords Call Us',
     whyParagraph:
-      'Half of Mount Airy heats with electricity, and our licensed, background-checked technicians service the heat pumps and air handlers that come with it. The fault is explained plainly, the figure is fixed upfront, and overtime never appears.',
+      'Half of Mount Airy heats with electricity, which means many AC calls here are really heat pump and air handler calls, and our licensed, background-checked technicians service both. They explain the fault plainly and give a fixed figure upfront, with no overtime ever added to it.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Mount Airy?',
@@ -46,7 +46,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an older heat pump in Mount Airy?',
-        a: 'Keep a heat pump with years left in it when a lone part fails. Once the compressor quits, or the service visits come every season, put the money into new equipment. In a Mount Airy home on electric heat, that choice also decides how the house stays warm next January.',
+        a: 'Keep a heat pump with years left in it when a lone part fails. Once the compressor quits, or the service visits come every season, put the money into new equipment. In a home in Mount Airy that runs on electric heat, that choice also decides how the house stays warm next January.',
       },
       {
         q: 'Why is my Mount Airy AC blowing warm air?',

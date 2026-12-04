@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Kitchen islands drive a lot of lighting work in Blue Ash, usually a run of two or three pendants where the builder left a single can or nothing. The 1980s were the city’s heaviest building decade, and Census figures put the typical house at 1981, so ceiling boxes tend to be modern and easy to reach. Two-story entries ask for bigger fixtures and taller ladders. More than a quarter of homes sit in large apartment complexes. Every job still starts with opening the box, then a firm price.',
+    'Kitchen islands drive a lot of lighting work in Blue Ash, usually a run of two or three pendants where the builder left a single can or nothing. The 1980s were the city’s heaviest building decade, and Census figures put the typical house at 1981, so ceiling boxes tend to be modern and easy to reach, though two-story entries ask for bigger fixtures and taller ladders. More than a quarter of homes sit in large apartment complexes, and whichever kind of home it is, every job still starts with opening the box, then a firm price.',
   commonIntro:
     'Islands, foyers, baths and builder-grade bedroom lights account for most of what we hang in Blue Ash.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Blue Ash',
-        body: 'Plenty of homes in Blue Ash still wear the fixtures they were sold with, and changing them is a quick way to make rooms feel current. When one goes dark first, swap the bulb, test the switch and glance at the breaker, and if a dimmer runs it, that dimmer should be LED-rated. With the old fixture down, we inspect the box, the wire ends and the ground. Anything below code gets corrected, the new light is set level and tight, and we switch it on before packing up.',
+        body: 'Plenty of homes in Blue Ash still wear the fixtures they were sold with, and changing them is a quick way to make rooms feel current. If one goes dark before you get to that, swap the bulb, test the switch and glance at the breaker, and if a dimmer runs it, make sure that dimmer is LED-rated. Once we take the old fixture down, we inspect the box, the wire ends and the ground. Anything below code gets corrected, the new light is set level and tight, and we switch it on before packing up.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Blue Ash',
@@ -35,7 +35,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Blue Ash',
-        body: 'LED fixtures shine bright on less power, run cool and outlast old bulbs by a wide margin, which trims lighting costs over the years. In Blue Ash, a kitchen works best layered, with general light for the room and pendants aimed at the island. Dining rooms want light on the table, family rooms a mix of overhead and accent, and long upstairs hallways an even spread end to end.',
+        body: 'LED fixtures shine bright on less power, run cool and outlast old bulbs by a wide margin, which trims lighting costs over the years. Where they go matters as much as what they are. In Blue Ash, a kitchen works best layered, with general light for the room and pendants aimed at the island, while dining rooms want light on the table, family rooms a mix of overhead and accent, and long upstairs hallways an even spread end to end.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Light Fixtures',

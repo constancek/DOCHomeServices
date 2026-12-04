@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Riverside',
-        body: 'In Riverside, each room gets light chosen for the work done in it. Counters need a bright, aimed source so you aren’t cooking in your own silhouette. A living room looks warmer with soft ceiling light and a second, lower glow on a shelf or painting. Recessed lights tuck into a hallway or an open room without hanging low. Bedrooms and baths get fixtures in keeping with the building. For a landlord, stairs and corridors that stay evenly lit and hold up to heavy use come first. If something goes dark, a new bulb, the switch and the breaker are your first checks.',
+        body: 'In Riverside, each room gets light chosen for the work done in it. Counters need a bright, aimed source so you aren’t cooking in your own silhouette. A living room looks warmer with soft ceiling light and a second, lower glow on a shelf or painting. Recessed lights tuck into a hallway or an open room without hanging low, and bedrooms and baths get fixtures in keeping with the building. A landlord weighs things differently, and for them stairs and corridors that stay evenly lit and hold up to heavy use come first. Whoever owns the fixtures, if something goes dark, a new bulb, the switch and the breaker are your first checks.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Riverside',

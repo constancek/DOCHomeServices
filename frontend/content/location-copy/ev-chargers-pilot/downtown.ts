@@ -35,7 +35,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Downtown Cincinnati',
-        body: 'Whether there’s room is a question for the load calculation, run on the unit’s panel or on the building’s service, depending on what feeds the space. Room means a dedicated circuit. No room means a load-management device and a panel or service upgrade, priced next to each other, and the owner or association decides. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for addresses in Downtown Cincinnati, and we handle that from filing to final.',
+        body: 'The load calculation answers whether there’s room, and it runs on either the unit’s panel or the building’s service, depending on what feeds the space. Room means a dedicated circuit for the charger. Without room, a load-management device and a panel or service upgrade get priced next to each other, and the owner or association makes the choice. For addresses in Downtown Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we carry that from filing to final.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Downtown Cincinnati Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         q: 'Can our building’s maintenance staff wire an EV charger in Downtown Cincinnati?',
-        a: 'Not unless they’re licensed electricians. The breaker and wire must match the charger, a load calculation has to show the service can carry it, and the city requires a permit and inspection. In a large building, the stakes are higher.',
+        a: 'Not unless they’re licensed electricians. The breaker and wire must match the charger, a load calculation has to show the service can carry it, and the city requires a permit and inspection. In a large building downtown, every one of those steps carries higher stakes.',
       },
     ],
   },

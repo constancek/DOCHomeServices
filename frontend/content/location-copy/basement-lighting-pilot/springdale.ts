@@ -31,7 +31,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Springdale',
-        body: 'When a light dies, check the obvious before anything else, which means a new bulb, the wall switch, the breaker and the reset button on a tripped GFCI outlet. Upgrades in these rec rooms usually begin with recessed lighting. Fixtures set flush into drop tiles or drywall keep the headroom intact and throw an even wash across the room. LED adds consistent brightness, a lighter draw on the electric bill than older bulbs and very little heat below grade. We learn how the room gets used, check the layout and ceiling height, plot the placement and wiring, install, test brightness and confirm the work meets code.',
+        body: 'When a light dies, check the obvious before anything else, which means a new bulb, the wall switch, the breaker and the reset button on a tripped GFCI outlet. When the room needs more than a fix, upgrades in these rec rooms usually begin with recessed lighting, because fixtures set flush into drop tiles or drywall keep the headroom intact and throw an even wash across the room. LED adds consistent brightness, a lighter draw on the electric bill than older bulbs and very little heat below grade. We learn how the room gets used, check the layout and ceiling height, plot the placement and wiring, install, test brightness and confirm the work meets code.',
       },
       {
         title: 'Basement Lighting Layouts in Springdale',
@@ -39,7 +39,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Springdale',
-        body: 'Any damp section of the basement needs fixtures listed for damp locations, and the circuit may need ground-fault protection. Piling new lights onto a rec room circuit from the 1970s can overload it, so we look at the panel, add capacity where the load requires and give you that cost first. The city’s Building Department takes the permit application and inspects electrical work, and we apply whenever a job requires it.',
+        body: 'Any damp section of the basement needs fixtures listed for damp locations, and the circuit feeding them may need ground-fault protection as well. The circuit itself matters too, because piling new lights onto a rec room circuit from the 1970s can overload it. We look at the panel before planning the layout, add capacity where the load requires it and give you that cost first, so the lighting price holds no surprises. The city’s Building Department takes the permit application and inspects electrical work, and we apply whenever a job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Basement Lighting',
@@ -48,11 +48,11 @@ export const springdale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of basement lighting in Springdale?',
-        a: 'The number of fixtures and how they’re laid out, whether we wire under open joists, above drop tiles or through drywall, and whether the panel needs another circuit. You approve one flat rate before work begins. Financing is offered to qualifying homeowners.',
+        a: 'The price rests on the number of fixtures and how they’re laid out, whether we wire under open joists, above drop tiles or through drywall, and whether the panel needs another circuit. Once those are settled, you approve one flat rate before work begins, and financing is offered to qualifying homeowners.',
       },
       {
         q: 'How long does basement lighting take to install in Springdale?',
-        a: 'For most jobs, one day. Most installs are done within a day, with the fixture count and layout setting the pace, and open joists or lift-out tiles move along faster than drywall we have to reach above or open up.',
+        a: 'For most jobs, one day. The fixture count and layout set the pace within that day, and open joists or lift-out tiles move along faster than drywall we have to reach above or open up, so a finished ceiling can stretch the visit.',
       },
       {
         q: 'Does new basement lighting help when selling a home in Springdale?',

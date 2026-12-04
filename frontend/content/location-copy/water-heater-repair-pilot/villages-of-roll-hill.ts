@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'Villages of Roll Hill is mostly one large apartment and townhome complex on the hill above the Mill Creek valley, so water heater repairs here go through property management. Census figures show 86.4% of homes in the area are rented and the median building dates from 1964. The complex was renovated from 2010 to 2012, and its homes are garden apartments and townhomes, where a heater usually sits in a closet. For managers and the few private owners nearby, we find the fault and quote it first.',
   emergencyParagraph:
-    'For a leaking tank, close the cold-water valve on top, switch off its breaker or gas valve, then tell management. With a gas smell, leave the unit, touch no switches and call the gas company from outside. A carbon monoxide alarm means everyone out first. Most residents are children, so we come the same day on most calls, weekends included.',
+    'For a leaking tank, close the cold-water valve on top and switch off its breaker or gas valve before telling management, so the leak stops growing while you wait. A gas smell calls for something else: leave the unit, touch no switches and call the gas company from outside, and if a carbon monoxide alarm sounds, get everyone out first. Because most residents are children, we come the same day on most calls, weekends included.',
   commonIntro:
     'Most Villages of Roll Hill water heaters sit in apartment and townhome closets, one per unit. The calls managers make most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some outages fix themselves. A household full of kids can empty a tank at bath time, so give it a while to reheat. A bumped dial turns the water lukewarm. An electric heater stops when its breaker trips, and a gas one stops with its supply handle off or its pilot out, which can be relit from the printed steps if there’s no gas odor. Residents report anything else to the office rather than open the heater. Managers call us for water at the base, brown or foul-smelling water, rumbling, or a pilot that won’t hold. We diagnose, quote, repair and test.',
+        body: 'Some outages fix themselves, so check a few things first. A household full of kids can empty a tank at bath time, and it just needs a while to reheat. A bumped dial turns the water lukewarm. An electric heater stops when its breaker trips, and a gas one stops with its supply handle off or its pilot out, which can be relit from the printed steps if there’s no gas odor. Past those checks, residents report anything else to the office rather than open the heater, and managers call us for water at the base, brown or foul-smelling water, rumbling, or a pilot that won’t hold. We diagnose, quote, repair and test.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Villages of Roll Hill?',
-        body: 'The sticker on each heater gives its install date, and units in the same building can differ. A pilot sensor, gas control, element, thermostat, pressure valve, anode or inlet tube is a repair on its own. A tank whose steel shell leaks gets replaced, since no part fixes that. For a complex this size, we price repair and replacement for each unit so management can plan, and the decision stays theirs. The City of Cincinnati’s Department of Buildings & Inspections permits replacement plumbing here, and we pull those permits.',
+        body: 'The sticker on each heater gives its install date, and units in the same building can differ, so we read every one rather than assuming. A pilot sensor, gas control, element, thermostat, pressure valve, anode or inlet tube is a repair on its own, but a tank whose steel shell leaks gets replaced, since no part fixes that. For a complex this size, we price repair and replacement for each unit so management can plan, and the decision stays theirs. The City of Cincinnati’s Department of Buildings & Inspections permits replacement plumbing here, and we pull those permits.',
       },
     ],
     whyTitle: 'Why Villages of Roll Hill Property Managers Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Should a unit’s water heater be repaired or replaced?',
-        a: 'Repair a heater when its tank is dry and one component has failed. Replace it when the tank shell leaks or the same unit keeps breaking down. The sticker shows when it went in. Management gets both prices so it can weigh one unit against the rest of the complex.',
+        a: 'Repair a heater when its tank is dry and one component has failed, and replace it when the tank shell leaks or the same unit keeps breaking down. The sticker shows when it went in, which helps settle a close call. Management gets both prices so it can weigh one unit against the rest of the complex.',
       },
       {
         q: 'Why does the hot water run out fast or not come at all?',

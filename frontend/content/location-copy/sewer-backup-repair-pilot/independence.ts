@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Grease, not roots, is the usual villain when a sewer backs up in Independence. Census figures give the median house a 1999 build date, with nearly half from 2000 onward, and most are detached homes on their own lines. Younger pipe offers roots few seams, yet years of bacon fat and dish rinse coat it until a holiday crowd tips it over. The jam can also sit out in the public main. A camera settles where, and a set price on paper gets your signature before anything is cleared.',
   emergencyParagraph:
-    'Anything bubbling out of a floor drain or tub is wastewater, so steer kids and pets elsewhere. Hold every flush, faucet, dishwasher and washer cycle, because the overflow only grows. When the level keeps climbing and the main valve sits within safe reach, close it. Most backup calls in Independence see one of our plumbers that day, weekends included.',
+    'Anything bubbling out of a floor drain or tub is wastewater, so steer kids and pets elsewhere. Then hold every flush, faucet, dishwasher and washer cycle, because each one feeds an overflow that only grows. If the level keeps climbing and the main valve sits within safe reach, close it. Most backup calls in Independence see one of our plumbers that day, weekends included.',
   commonIntro:
     'Newer construction dominates Independence, and its sewer trouble usually creeps in before it bursts out, like this.',
   localFaqs: [

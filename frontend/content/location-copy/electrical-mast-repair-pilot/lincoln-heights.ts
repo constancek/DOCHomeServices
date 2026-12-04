@@ -33,7 +33,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Lincoln Heights',
-        body: 'Rental owners in Lincoln Heights see the same storm pattern as everyone. A limb lands across the service wires, the pole holds, and the mast on the building takes the pull and bends. Wind does it in slow motion. Once that bend cracks the flashing at the roof or drags the line’s tie-point loose, rain gets in and the utility won’t reconnect. Storm damage to the house side goes to the owner’s homeowner’s insurance, not the utility. After branches come down, a glance from the curb tells you a lot. The mast should be plumb, the weatherhead flush to the wall and the meter box level.',
+        body: 'Rental owners in Lincoln Heights see the same storm pattern as everyone else. A limb lands across the service wires, the pole holds, and the mast on the building takes the pull and bends; steady wind can do the same damage in slow motion. The bend is only the start. Once it cracks the flashing at the roof or drags the line’s tie-point loose, rain gets in and the utility won’t reconnect until it is fixed. Because this is storm damage to the house side, it goes to the owner’s homeowner’s insurance, not the utility. After branches come down, a glance from the curb tells you a lot: the mast should be plumb, the weatherhead flush to the wall and the meter box level.',
       },
       {
         title: 'The Utility’s Side and Yours in Lincoln Heights',

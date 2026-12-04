@@ -27,11 +27,11 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mason',
-        body: 'In Mason, composite and pressure-treated decks from the 1990s and 2000s suit riser lights in the stairs, a slim strip beneath each top rail and small caps glowing on the corner posts. Above pavers, café bulbs clip to a tensioned steel messenger with a strain-relief grip at each anchor, so no socket bears the load. Anything open to sky carries a wet listing, while lights under a solid pergola roof or covered porch need only a damp listing. When an existing string quits, press the outlet’s GFCI reset, check the breaker and look for a single cracked socket.',
+        body: 'In Mason, composite and pressure-treated decks from the 1990s and 2000s suit riser lights in the stairs, a slim strip beneath each top rail and small caps glowing on the corner posts. Above pavers, café bulbs clip to a tensioned steel messenger with a strain-relief grip at each anchor, so no socket bears the load. Anything open to sky carries a wet listing, while lights under a solid pergola roof or covered porch need only a damp listing. Once the lights are up, a string that quits usually has a simple cause, so press the outlet’s GFCI reset, check the breaker and look for a single cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Mason',
-        body: 'A typical yard here has three zones, a deck, a patio below it and an outdoor kitchen off to one side, and each wants its own level of light. The grill counter and table get the crispest light, the sectional gets a soft glow and every tread and deck edge gets a marker. We ask how you host first, propose fixture spots, wire them to code and adjust the aim with you after sundown. A light on a nearby tree ties the patio to the yard. Most jobs wrap up in a single day.',
+        body: 'A typical yard here has three zones, a deck, a patio below it and an outdoor kitchen off to one side, and each wants its own level of light. The grill counter and table get the crispest light, the sectional gets a soft glow and every tread and deck edge gets a marker, while a light on a nearby tree ties the patio to the rest of the yard. We ask how you host first, propose fixture spots, wire them to code and adjust the aim with you after sundown. Most jobs wrap up in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mason',
@@ -52,7 +52,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'What keeps wired deck lights safe through a wet spring in Mason?',
-        a: 'GFCI protection sits on each outdoor run and cuts it the moment moisture creates a leakage path. Fixtures in the open carry a wet listing, those under a roof a damp listing, and joins are sealed in boxes rather than taped. NOAA logs about 100 freezing nights a year here.',
+        a: 'GFCI protection sits on each outdoor run and cuts it the moment moisture creates a leakage path. Fixtures in the open carry a wet listing, those under a roof a damp listing, and joins are sealed in boxes rather than taped. Sealing matters here because NOAA logs about 100 freezing nights a year, and water that works into a taped join freezes and pries it open.',
       },
     ],
   },

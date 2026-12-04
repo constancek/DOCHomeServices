@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Northgate is mostly houses from the 1960s and 1970s, 54.5% of homes by Census count, and that age shapes the work. The heater is usually a later tank sitting on original shutoffs and flue pipe, so we inspect those too, not just the unit. Gas and electric tanks both turn up, and a few hundred homes are in big apartment complexes where the heater hides in a utility closet. Before anything gets opened up, you hear the cause and the cost.',
   emergencyParagraph:
-    'A tank spilling water needs its cold inlet closed, then the gas or power cut. Smelling gas, everyone goes; skip the switches, leave the pilot dark, and dial the gas company outdoors. A carbon monoxide alarm means out first. Most Northgate calls get a technician that day, weekends included, since babies, seniors and the sick can’t go long.',
+    'If the tank is spilling water, close its cold inlet, then cut the gas or power. If you smell gas, everyone goes: skip the switches, leave the pilot dark, and dial the gas company outdoors, and if a carbon monoxide alarm sounds, get out first. Babies, seniors and the sick can’t go long without hot water, and most Northgate calls get a technician that day, weekends included.',
   commonIntro:
     'Northgate calls mostly involve 1960s and 1970s houses, along with some apartment closets. Watch for:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Northgate?',
-        body: 'Read the plate on the tank, not the year on the house. A Northgate ranch from 1969 may hold a much newer water heater. Thermocouples, gas controls, elements and dip tubes are all replaceable parts. Once the tank body leaks, nothing saves it, and a new heater goes in. Both prices come to you in writing, and you pick the one that suits. On a new heater we pull any permit required and inspect the old shutoff, since a seized valve is worth swapping while the water is already off.',
+        body: 'Read the plate on the tank, not the year on the house, because a ranch in Northgate from 1969 may hold a much newer water heater. Thermocouples, gas controls, elements and dip tubes are all replaceable parts, but once the tank body leaks, nothing saves it, and a new heater goes in. Both prices come to you in writing, and you pick the one that suits. On a new heater we pull any permit required and inspect the old shutoff, since a seized valve is worth swapping while the water is already off.',
       },
     ],
     whyTitle: 'Why Northgate Homeowners Call Us for Water Heater Repair',

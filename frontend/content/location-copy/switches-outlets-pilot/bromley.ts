@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley sits low beside the Ohio, and Census figures put more than half its single houses before 1940. Wiring from that era fed a few bulbs and a radio, so living rooms lean on cords and strips, and some receptacles have no ground at all. The river brings its own work. Any receptacle or switch that sat in floodwater gets replaced, never dried out and reused. Our electrician meters the device, its circuit and the panel, says when a reset solves it, and fixes the price first.',
+    'Bromley sits low beside the Ohio, and Census figures put more than half its single houses before 1940. Wiring from that era fed a few bulbs and a radio, so living rooms lean on cords and strips, and some receptacles have no ground at all. The river adds work of its own, because any receptacle or switch that sat in floodwater gets replaced, never dried out and reused. On every call our electrician meters the device, its circuit and the panel, says when a reset solves it, and fixes the price first.',
   emergencyParagraph:
     'After high water, or any time a receptacle scorches, sparks or heats up, a switch gives a jolt, or a breaker refuses to hold, phone us. Shut that circuit off only from dry ground, and never wade into a flooded basement. Smoke or fire means leaving first and ringing 911. Most calls get a same-day visit, weekends included.',
   commonIntro: 'In the older houses close to the river in Bromley, these four problems bring most of our outlet and switch calls.',
@@ -28,11 +28,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Bromley',
-        body: 'A GFCI keeps two tallies, current out on the hot wire and current home on the neutral. Any gap means electricity is leaking, possibly through somebody standing on a wet basement floor, and the device cuts power at once. It has no water sensor. Water just hands current the easiest way out. Code calls for GFCIs in bathrooms, garages, kitchens, outdoors and basements. Along the river in Bromley, the damp basement, an older bathroom and the receptacle by the back door come first. USB outlets are a simple convenience wherever the family charges phones.',
+        body: 'A GFCI keeps two tallies, current out on the hot wire and current home on the neutral. Any gap means electricity is leaking, possibly through somebody standing on a wet basement floor, and the device cuts power at once. It has no water sensor, though, since water simply hands current the easiest way out and the imbalance does the rest. Code calls for GFCIs in bathrooms, garages, kitchens, outdoors and basements, and along the river in Bromley, the damp basement, an older bathroom and the receptacle by the back door come first. USB outlets are a simpler upgrade, a convenience wherever the family charges phones.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Bromley',
-        body: 'Where the basement stayed dry, try three things. Hunt down each GFCI, whether it’s by a sink, in the garage, below stairs or outdoors, and push its button, because a single tripped GFCI can starve a bedroom across the house. Peek at the breakers for one sitting crooked. Toggle the wall switches near the door, since some receptacles answer to them. Water changes everything, so if floodwater touched that receptacle, leave the circuit dead. Swapping to USB ports or a smart switch is about convenience, never repair. A plate that’s hot, a hum, char, sparks, or a breaker that won’t stay set mean a licensed electrician in Bromley.',
+        body: 'Where the basement stayed dry, try three things. Hunt down each GFCI, whether it’s by a sink, in the garage, below stairs or outdoors, and push its button, because a single tripped GFCI can starve a bedroom across the house. Peek at the breakers for one sitting crooked, and toggle the wall switches near the door, since some receptacles answer to them. If floodwater touched that receptacle, skip all of that and leave the circuit dead. Swapping to USB ports or a smart switch is about convenience, never repair. A plate that’s hot, a hum, char, sparks, or a breaker that won’t stay set mean a licensed electrician in Bromley.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Bromley',
@@ -45,11 +45,11 @@ export const bromley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does outlet and switch repair cost in Bromley?',
-        a: 'We won’t guess over the phone. Once we’ve metered the circuit, you see one flat figure and sign off before work. It grows with the number of devices, which ones are GFCI or USB, and whether flood damage, aging wire or the panel needs attention. Financing is available, and overtime fees aren’t charged.',
+        a: 'We won’t guess over the phone, because the price depends on what metering finds. Once we’ve metered the circuit, you see one flat figure and sign off before work. It grows with the number of devices, which ones are GFCI or USB, and whether flood damage, aging wire or the panel needs attention. Financing is available, and overtime fees aren’t charged.',
       },
       {
         q: 'What exactly does a GFCI outlet protect against?',
-        a: 'It protects you from current taking a path through your body. The GFCI measures what flows out and what flows back, and if part of it disappears, it shuts off quickly. It isn’t reacting to water. Water, which Bromley has seen plenty of, is just the likeliest way that leak happens.',
+        a: 'It protects you from current taking a path through your body. The GFCI measures what flows out and what flows back, and if part of it disappears, it shuts off quickly. It reacts to that missing current, not to water itself, although water, which Bromley has seen plenty of, is the likeliest way that leak happens.',
       },
       {
         q: 'Is it safe to replace a flood-damaged outlet myself?',

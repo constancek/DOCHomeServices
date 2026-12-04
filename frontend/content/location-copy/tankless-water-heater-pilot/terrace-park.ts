@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Terrace Park is an owner-occupied single-family house, and most are older: Census figures give a median of 1954, with 25.6% built before 1940. In those basements, a tankless unit usually needs its own vent out the foundation, because the furnace keeps the chimney, plus gas pipe sized up from the meter. The 1950s houses often have an easier wall and vent path. Electric models can outgrow an older panel. You approve one flat price before we start.',
   emergencyParagraph:
-    'For a drip from the wall heater, close the cold valve below it, then the gas cock or breaker. Gas smell: walk outside, lights untouched, phone the gas company from the lawn. With a CO alarm sounding, nobody stays in. Babies, older parents and anyone ill can’t wait. Same day on most calls, Saturdays and Sundays too.',
+    'If the wall heater is dripping, close the cold valve below it, then the gas cock or breaker. If you smell gas, walk outside without touching the lights and phone the gas company from the lawn, and with a CO alarm sounding, nobody stays in. Babies, older parents and anyone ill can’t wait, so we come the same day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'In Terrace Park, tankless calls usually begin with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Terrace Park',
-        body: 'Think of a tankless heater as a burner wrapped around a coil of pipe. Open a faucet upstairs, a flow sensor notices, the burner lights, and the coil warms whatever passes; shut the faucet and it rests. Nothing sits in storage, so a house full of weekend guests won’t drain it, and it rides on the wall. Our survey covers your heaviest hour of use, the gas pipe and where a vent could exit, or panel space. For a couple with a tank in good order, waiting makes more sense, and we’ll say so. Financing comes with an instant credit decision on approval and no prepayment penalties.',
+        body: 'Think of a tankless heater as a burner wrapped around a coil of pipe. Open a faucet upstairs, a flow sensor notices, the burner lights, and the coil warms whatever passes; shut the faucet and it rests. Nothing sits in storage, so a house full of weekend guests won’t drain it, and the unit rides on the wall. Whether it suits your house in Terrace Park comes down to our survey of your heaviest hour of use, the gas pipe and where a vent could exit, or panel space. For a couple with a tank in good order, waiting makes more sense, and we’ll say so. If you do go ahead, financing comes with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Terrace Park, and When You Don’t Need It',
-        body: 'Glance at the gas handle on the pipe below the heater: lined up with the pipe means open. Then the breaker. Even a gas heater rides on a plug, so a GFCI that tripped during a storm can leave it blank. Grit can clog the strainer where cold water enters; unscrew and rinse it. Barely cracking a faucet may never light the burner, and a cool second or two when one shower follows another is by design. Persistent codes, wandering temperature, a heater quitting mid-shower, flame sensing trouble, scale or wet drywall below mean book us. Fixing and replacing get priced together.',
+        body: 'Start by glancing at the gas handle on the pipe below the heater, since lined up with the pipe means open. Then check the breaker: even a gas heater rides on a plug, so a GFCI that tripped during a storm can leave it blank. Grit can also clog the strainer where cold water enters, and unscrewing and rinsing it often brings the flow back. Barely cracking a faucet may never light the burner, and a cool second or two when one shower follows another is by design, not a fault. Persistent codes, wandering temperature, a heater quitting mid-shower, flame sensing trouble, scale or wet drywall below mean it’s time to book us, and we price fixing and replacing together so you can compare.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Terrace Park',
@@ -42,7 +42,7 @@ export const terracePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Stone basements, old chimneys and 1950s utility rooms are familiar ground for us in Terrace Park. Family owned since 1993, licensed and insured, with background checks and drug tests on every technician.',
+      'Stone basements, old chimneys and 1950s utility rooms are familiar ground for us in Terrace Park. We’ve been family owned since 1993, we’re licensed and insured, and every technician has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Terrace Park?',

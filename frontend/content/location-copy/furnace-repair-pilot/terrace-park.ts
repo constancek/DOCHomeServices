@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Nearly every Terrace Park house is detached and owner-occupied, and about three in four heat with gas, so most of our calls here are basement gas furnaces. Census figures put the median house at 1954, with a quarter built before 1940. Many of those homes have had their heating changed more than once, so today’s furnace often feeds ductwork that was added or rerouted over the years, and upstairs rooms can run cooler. We find the fault and tell you the price before we begin.',
   emergencyParagraph:
-    'A furnace failure is a real problem for babies, older parents and anyone who is unwell. NOAA normals at CVG count about 100 nights a year at or below freezing, and a large older house cools quickly once the burners stop. We repair gas and electric furnaces, and most calls get a technician the same day, weekends included.',
+    'A furnace failure is a real problem for babies, older parents and anyone who is unwell, and winter here gives it plenty of openings: NOAA normals at CVG count about 100 nights a year at or below freezing, and a large older house cools quickly once the burners stop. We repair gas and electric furnaces, and most calls get a technician the same day, weekends included.',
   commonIntro:
     'Terrace Park heating is mostly gas furnaces in older detached houses. These problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Most no-heat calls start with something simple. The thermostat should be on heat with good batteries. The furnace switch, often at the top of the basement stairs, should be on, and the breaker shouldn’t be tripped. Change the filter if it’s gray and matted, and make sure the front panel is fully closed. Fix one of those and you don’t need us. A gas odor is different: leave the lights and switches as they are, don’t relight anything, and call the gas company from the front lawn. If a carbon monoxide alarm goes off, get everyone out first, then call. We inspect, explain what failed, and you approve the price.',
+        body: 'Most no-heat calls start with something simple. The thermostat should be on heat with good batteries, the furnace switch, often at the top of the basement stairs, should be on, and the breaker shouldn’t be tripped. Change the filter if it’s gray and matted, and make sure the front panel is fully closed. Fix one of those and you don’t need us. A gas odor is different: leave the lights and switches as they are, don’t relight anything, and call the gas company from the front lawn. If a carbon monoxide alarm goes off, get everyone out first, then call. Otherwise we inspect, explain what failed, and you approve the price.',
       },
       {
         title: 'Repair or Replace Your Furnace in Terrace Park?',
-        body: 'Decide by the furnace, not the age of the house. A 1940s Terrace Park home might have a furnace installed recently, and a new igniter or flame sensor on that is money well spent. The case for replacing is strongest when the heat exchanger is cracked, because that can put carbon monoxide into the house, or when repair after repair keeps coming. A replacement here needs a county building permit, which we handle. Your gas bill gives an early warning: a furnace that cycles on and off, or runs much longer than it used to, costs more well before it finally stops.',
+        body: 'Decide by the furnace, not the age of the house. A 1940s Terrace Park home might have a furnace installed recently, and a new igniter or flame sensor on that is money well spent. The case for replacing is strongest when the heat exchanger is cracked, because that can put carbon monoxide into the house, or when repair after repair keeps coming. A replacement here needs a county building permit, which we handle. Long before a furnace reaches that point, your gas bill often gives an early warning: one that cycles on and off, or runs much longer than it used to, costs more well before it finally stops.',
       },
     ],
     whyTitle: 'Why Terrace Park Homeowners Call Us',

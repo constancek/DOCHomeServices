@@ -8,7 +8,7 @@ export const groesbeck: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I live in a complex in Groesbeck. Can I schedule a fan repair on my own?',
-      a: 'Tell your management office in writing, since they run the building and schedule its repairs. Ohio’s ORC 5321.04 has landlords keep the fixtures they furnish, a bathroom fan among them, working and safe. We repair fans rather than settle lease questions, and we coordinate with management.',
+      a: 'Tell your management office in writing, since they run the building and schedule its repairs. Ohio’s ORC 5321.04 has landlords keep the fixtures they furnish, a bathroom fan among them, working and safe, so a dead fan in your unit is theirs to put right. We repair fans rather than settle lease questions, and once management books the visit we coordinate access with them.',
     },
     {
       q: 'The bathroom fan in my 1970s house in Groesbeck is loud. Is that a repair?',

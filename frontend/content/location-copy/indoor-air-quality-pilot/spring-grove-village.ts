@@ -31,11 +31,11 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a family dealing with asthma or allergies, a Winton Place basement that smells like a cellar, a shedding dog or dust that’s back by the weekend, equipment earns its cost. Dry winter air that crackles with static counts too. A choked filter is a different matter; change it before buying anything, because that may be the end of the problem. A portable unit can look after one stuffy room. When a leak is still feeding mold, a plumber or roofer comes before we do. Owners can help in between by keeping a fresh filter in and leaving registers and returns free.',
+        body: 'Equipment earns its cost for a family dealing with asthma or allergies, a Winton Place basement that smells like a cellar, a shedding dog or dust that’s back by the weekend, and dry winter air that crackles with static counts too. A choked filter is a different matter; change it before buying anything, because that may be the end of the problem. If only one room feels stuffy, a portable unit can look after it. When a leak is still feeding mold, a plumber or roofer comes before we do, because the water has to stop first. Owners can help in between by keeping a fresh filter in and leaving registers and returns free.',
       },
       {
         title: 'Humidity and Filtration for Homes in Spring Grove Village',
-        body: 'Mill Creek valley summers are as muggy as the rest of the Ohio Valley, and a basement dug before 1940 takes that moisture straight in. A dehumidifier connected to the furnace and ductwork pulls it back out before mildew starts. The heating months swing the other way, so a furnace humidifier restores some moisture. Filtration at the air handler, by media filter or purifier, cleans every duct-served room of allergens.',
+        body: 'Mill Creek valley summers are as muggy as the rest of the Ohio Valley, and a basement dug before 1940 takes that moisture straight in. A dehumidifier connected to the furnace and ductwork pulls it back out before mildew starts. The heating months swing the other way and dry the house out, so a furnace humidifier restores some moisture. Through both seasons, filtration at the air handler, by media filter or purifier, cleans every duct-served room of allergens.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'How often do I need a new furnace filter?',
-        a: 'Replace it when it looks dirty. In an older house, or with pets, or with the system running hard in summer and winter, that comes sooner. Slide it out and look; a filter you can’t see light through needs changing.',
+        a: 'Replace it when it looks dirty. In an older house, with pets, or with the system running hard in summer and winter, that day comes sooner. The easy test is to slide it out and hold it up to a light, because a filter you can’t see light through needs changing.',
       },
     ],
   },

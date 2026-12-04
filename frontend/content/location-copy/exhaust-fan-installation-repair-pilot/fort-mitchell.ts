@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, the housing splits roughly in two. Beechwood, Fort Mitchell Heights and the other old sections hold many pre-1940 houses, built with a bathroom window instead of a fan, and whatever fan came later may blow into the attic. The rest skews newer, with a median build year of 1971 by Census figures, and about four in ten households rent, often in apartment buildings that still have their first fans. We follow the air to its exit and price the work before cutting in.',
+    'In Fort Mitchell, the housing splits roughly in two. Beechwood, Fort Mitchell Heights and the other old sections hold many pre-1940 houses, built with a bathroom window instead of a fan, and whatever fan came later may blow into the attic. The rest skews newer, with a median build year of 1971 by Census figures, and about four in ten households rent, often in apartment buildings that still have their first fans. In either kind of building, we follow the air to its exit and price the work before cutting in.',
   commonIntro:
     'Between the prewar streets off Dixie Highway and the apartment buildings around Fort Mitchell, these are the signs we hear about most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Fort Mitchell',
-        body: 'In older kitchens in Fort Mitchell, the range fan is often missing or ducted into a cabinet, so the steam, heat and grease from cooking stay in the room. The grease ends up on cabinet faces and the ceiling. We fix failing kitchen exhaust fans or replace them, and we run the duct to an outside vent. With real ventilation the kitchen stays more comfortable at the stove and the surfaces stay cleaner.',
+        body: 'In older kitchens in Fort Mitchell, the range fan is often missing or ducted into a cabinet, so the steam, heat and grease from cooking stay in the room, and the grease ends up on cabinet faces and the ceiling. We fix failing kitchen exhaust fans or replace them, and we run the duct to an outside vent. With real ventilation the kitchen stays more comfortable at the stove and the surfaces stay cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Exhaust Fans',

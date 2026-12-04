@@ -35,11 +35,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Norwood',
-        body: 'One room takes a single-zone setup, one wall head with its own outdoor unit. Cooling a whole floor calls for multi-zone, where several heads run off a shared condenser. Every room gets its own load figure for Cincinnati summers, because a head that’s too big shuts off before it pulls moisture out, leaving the room clammy. Heads go near the ceiling, clear of drapes and bookcases, and brackets keep the outdoor unit off a tight side yard. Refrigerant lines and the condensate tube exit through a small wall hole under a cover. A dedicated circuit is required, plus panel work in some older houses. We pull the city permit.',
+        body: 'One room takes a single-zone setup, one wall head with its own outdoor unit, while cooling a whole floor calls for multi-zone, where several heads run off a shared condenser. Either way, every room gets its own load figure for Cincinnati summers, because a head that’s too big shuts off before it pulls moisture out, leaving the room clammy. Heads go near the ceiling, clear of drapes and bookcases, and brackets keep the outdoor unit off a tight side yard. Refrigerant lines and the condensate tube exit through a small wall hole under a cover. A dedicated circuit is required, plus panel work in some older houses, and we pull the city permit.',
       },
       {
         title: 'Financing a Mini-Split in Norwood',
-        body: 'Paying over time is an option for ductless work in Norwood. Credit decisions come back instantly, and early payoff costs nothing extra. Before any drilling, you sign off on the flat-rate figure, which is exactly what gets financed, and nothing is added later. An owner putting heads in both units of a two-family, or in a handful of rentals around town, can roll everything into a single plan.',
+        body: 'Paying over time is an option for ductless work in Norwood, with credit decisions that come back instantly and no extra cost for paying early. Before any drilling, you sign off on the flat-rate figure, and that figure is exactly what gets financed, with nothing added later. The plan stretches to bigger jobs too: an owner putting heads in both units of a two-family, or in a handful of rentals around town, can roll everything into a single plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Mini-Split Installation',

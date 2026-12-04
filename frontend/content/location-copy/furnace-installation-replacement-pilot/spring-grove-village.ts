@@ -4,7 +4,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
     'Until 2007 Spring Grove Village was Winton Place, and the houses are older than the name: Census figures put the median at 1938, with 53.5% built before 1940. On Derby, McMakin and East Epworth, expect a basement furnace venting up a masonry chimney, ducts laid out for an earlier unit, and steps the new cabinet must come down. Gas heats 64.4% of homes, so most swaps are gas for gas. The price is agreed before starting, and if a repair is all you need, you’ll hear that.',
   emergencyParagraph:
-    'Close to 100 freezing nights a year hit the sick, infants and elderly relatives hardest. Leave right away on smelling gas, without touching switches or relighting, and phone the gas utility. Everybody gets out at a CO alarm. Cracked exchangers stay shut down. A stocked furnace usually goes in that day, weekends too, or we suggest a plan.',
+    'Close to 100 freezing nights a year hit the sick, infants and elderly relatives hardest. If you smell gas, leave right away without touching switches or relighting, and phone the gas utility, and if a CO alarm sounds, everybody gets out. A furnace with a cracked exchanger stays shut down. When a replacement is stocked, it usually goes in that day, weekends too, and if not, we suggest a plan.',
   commonIntro:
     'In the older houses off Winton Road, a replacement conversation usually starts with one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Spring Grove Village',
-        body: 'Heat loss through the walls, windows and attic of your house in a Cincinnati winter sets the size. The old label doesn’t. A furnace that’s too big fires in short bursts, so rooms swing between warm and cool. Most houses here are on gas, and a gas furnace normally gets a gas replacement; a home without a gas line stays electric. Radiators and a boiler mean boiler work, since a furnace there needs ductwork added. Before quoting, we check the flue, gas piping and duct runs. We pull the mechanical permit and haul the old furnace off. Expect steadier, quieter heat afterward.',
+        body: 'Heat loss through the walls, windows and attic of your house in a Cincinnati winter sets the size, not the old label. Size matters here because a furnace that’s too big fires in short bursts, so rooms swing between warm and cool. Most houses here are on gas, and a gas furnace normally gets a gas replacement, while a home without a gas line stays electric. Radiators and a boiler mean boiler work, since a furnace there needs ductwork added. Before quoting, we check the flue, gas piping and duct runs, then we pull the mechanical permit and haul the old furnace off. Expect steadier, quieter heat afterward.',
       },
       {
         title: 'Financing a New Furnace in Spring Grove Village',
-        body: 'Owners in Spring Grove Village can finance a replacement instead of waiting until savings catch up. Approval comes with an instant credit decision, and you can pay ahead of schedule with no penalty. The flat-rate price is fixed and approved before work begins. If the old furnace failed on a cold night, that means heat back in the house now, with the cost handled over time.',
+        body: 'Owners in Spring Grove Village can finance a replacement instead of waiting until savings catch up, with an instant credit decision on approval and no penalty for paying ahead of schedule. The flat-rate price is fixed and approved before work begins, so the financing covers a number you already know. If the old furnace failed on a cold night, that means heat back in the house now, with the cost handled over time.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const springGroveVillage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a furnace replacement in Spring Grove Village?',
-        a: 'As one flat figure you approve before work. Gas or electric matters, as does the size the house truly needs, whether the vent uses the chimney or a sidewall, duct fixes, and how tight the basement stairs are. Weekends cost the same as weekdays, and financing is available.',
+        a: 'As one flat figure you approve before work. Several things shape that figure, starting with gas or electric, then the size the house truly needs, whether the vent uses the chimney or a sidewall, duct fixes, and how tight the basement stairs are for carrying equipment down. Weekends cost the same as weekdays, and financing is available.',
       },
       {
         q: 'Is it worth repairing an old furnace in Spring Grove Village?',

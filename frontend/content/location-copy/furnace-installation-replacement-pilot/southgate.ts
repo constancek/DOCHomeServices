@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Housing in Southgate runs to two extremes. Census figures date 28.9% of homes to 1939 or earlier, and put 41% in buildings of five or more units, with about four in ten households renting. Under a prewar house, a new furnace goes in the basement beside a masonry chimney that may need a liner or a wall vent instead. In apartments it’s usually a closet unit, and the owner decides. Electric heat, heat pumps included, covers most homes. We price it first, and tell you if a repair works.',
+    'Housing in Southgate runs to two extremes. Census figures date 28.9% of homes to 1939 or earlier and put 41% in buildings of five or more units, with about four in ten households renting. Under a prewar house, a new furnace goes in the basement beside a masonry chimney that may need a liner, or a wall vent in its place. In the apartment buildings it’s usually a closet unit, and the owner makes that decision. Electric heat, heat pumps included, covers most homes in town. Whichever you have, we price the job first, and tell you if a repair works.',
   emergencyParagraph:
-    'Around 100 nights a year dip below freezing in Campbell County, hard on infants, elderly neighbors and anyone sick. If you smell gas, go outdoors before you flip anything and call the gas company. A CO alarm clears the building. A furnace shut down for a cracked exchanger stays down. Sizes we carry usually go in that day, weekends too.',
+    'Around 100 nights a year dip below freezing in Campbell County, which is hard on infants, elderly neighbors and anyone sick when the furnace quits. If you smell gas, go outdoors before you flip anything and call the gas company, and if a CO alarm sounds, everyone clears the building. A furnace shut down for a cracked exchanger stays down rather than being restarted. Sizes we carry usually go in that day, weekends too.',
   commonIntro:
     'Between the prewar houses and the apartment buildings in Southgate, replacement usually comes down to one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Southgate',
-        body: 'A top-floor apartment with neighbors below and a drafty two-story house from the 1930s need very different amounts of heat, so we calculate yours for a Cincinnati winter night rather than reading the old nameplate. Oversize a furnace and it starts and stops constantly while rooms drift apart in temperature. A gas home gets gas again; a unit without a gas line gets electric. If a heat pump suits the space, it comes up once. Boilers with radiators need boiler work. We check the flue, gas piping and ducts, file the Campbell County permit and remove the old furnace.',
+        body: 'A top-floor apartment with neighbors below and a drafty two-story house from the 1930s need very different amounts of heat, so we calculate yours for a Cincinnati winter night rather than reading the old nameplate. Oversize a furnace and it starts and stops constantly while rooms drift apart in temperature. Fuel follows the house, so a gas home gets gas again, a unit without a gas line gets electric, and if a heat pump suits the space, it comes up once. Boilers with radiators need boiler work instead. Before the swap we check the flue, gas piping and ducts, then file the Campbell County permit and remove the old furnace.',
       },
       {
         title: 'Financing a New Furnace in Southgate',
@@ -42,7 +42,7 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Furnace Installation',
     whyParagraph:
-      'Prewar basements and cramped apartment closets are ordinary work for us in Southgate. Family owned since 1993, licensed and insured, every installer background-checked and drug tested, and if we don’t make it right, you don’t pay.',
+      'Prewar basements and cramped apartment closets are ordinary work for us in Southgate, and we’ve done it as a family-owned business since 1993. Every installer is licensed, insured, background-checked and drug tested, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace a furnace in Southgate?',
@@ -50,7 +50,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Should a furnace in Southgate be repaired or replaced?',
-        a: 'A younger unit with one failed component should be repaired. A split heat exchanger, a furnace that breaks every few weeks, parts nobody carries anymore, or rooms that never reach temperature say replace. One visit gets you both quotes; for a rental, the owner decides.',
+        a: 'A younger unit with one failed component should be repaired. Replacement is the answer once you see a split heat exchanger, a furnace that breaks every few weeks, parts nobody carries anymore, or rooms that never reach temperature. One visit gets you both quotes, and for a rental, the owner decides.',
       },
       {
         q: 'Can you replace a furnace on the same day in Southgate?',

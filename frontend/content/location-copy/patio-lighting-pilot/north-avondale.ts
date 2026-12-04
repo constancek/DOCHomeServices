@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'In North Avondale, most patio lighting goes on a big front porch. Census figures put the median house at 1938, and roughly two in three homes rose before 1940, many of them grand Queen Anne and Shingle houses with deep porches, one ceiling lamp and wiring that never reached outdoors. Apartment buildings along Reading Road are a job for their owners and associations. For a house, we study the porch or rear terrace, find a path for a new branch line, and price it before opening anything up.',
+    'In North Avondale, most patio lighting goes on a big front porch. Census figures put the median house at 1938, and roughly two in three homes rose before 1940, many of them grand Queen Anne and Shingle houses with deep porches, one ceiling lamp and wiring that never reached outdoors. Apartment buildings along Reading Road are a job for their owners and associations. For a house, the work starts with the porch or rear terrace itself: we study it, find a path for a new branch line, and price it before opening anything up.',
   commonIntro:
     'Most porch and patio calls come from the big pre-war houses off Clinton Springs and Rose Hill in North Avondale, plus a few shared courtyards, and four needs keep recurring.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in North Avondale',
-        body: 'A large porch in North Avondale usually wants more than one fixture. Several smaller ceiling lamps spaced down the porch, or wall lanterns between the windows, light its full length instead of just the door. Beneath the porch roof each needs a damp-location rating, and a lamp out on an open terrace needs wet-location. Low step lights set into the stair cheeks reveal the treads. Bulb strings over a rear terrace hang from galvanized wire rope with strain relief. An accent lamp on a mature oak carries the porch glow into the yard. Try the GFCI reset and breaker on any dark light.',
+        body: 'A large porch in North Avondale usually wants more than one fixture. Several smaller ceiling lamps spaced down the porch, or wall lanterns between the windows, light its full length instead of just the door. Beneath the porch roof each needs a damp-location rating, and a lamp out on an open terrace needs wet-location. Low step lights set into the stair cheeks reveal the treads. Bulb strings over a rear terrace hang from galvanized wire rope with strain relief. An accent lamp on a mature oak carries the porch glow into the yard. Once all that is in, a light that goes dark is usually a tripped GFCI or breaker, so try the reset and the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in North Avondale',
@@ -39,7 +39,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in North Avondale',
-        body: 'Pre-war houses here rarely have an outdoor receptacle, so a porch or terrace job often adds a new branch line, run through the basement, the porch ceiling or a soffit, with an indoor switch if you like. You hear the cost before work begins. The line gets GFCI protection and sealed weatherproof boxes, and Inspection Bureau, Inc. (IBI) handles the electrical permit we pull where needed.',
+        body: 'Pre-war houses here rarely have an outdoor receptacle, so a porch or terrace job often adds a new branch line, run through the basement, the porch ceiling or a soffit, with an indoor switch if you like. That line gets GFCI protection and sealed weatherproof boxes, and Inspection Bureau, Inc. (IBI) handles the electrical permit we pull where needed. You hear the cost of the whole run before work begins.',
       },
     ],
     whyTitle: 'Why Homeowners in North Avondale Choose Us for Patio Lighting',

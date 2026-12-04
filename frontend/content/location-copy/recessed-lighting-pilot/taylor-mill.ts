@@ -31,11 +31,11 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Taylor Mill',
-        body: 'Up in the attic, any insulation touching the ceiling means the housing must carry a listing for that contact. Under a bedroom built over the garage, the drywall frequently doubles as a fire barrier, and we pick fixtures that leave that barrier working. Additional lights generally get their own breaker, or we add up what the present circuit already powers before tying in. Old cable stays guarded and new runs are kept apart from it. Bare basement joists make the quickest work of all, while a painted ceiling gets small, patient openings. We pull the permit where one is needed.',
+        body: 'Up in the attic, any insulation touching the ceiling means the housing must carry a listing for that contact. Under a bedroom built over the garage, the drywall frequently doubles as a fire barrier, and we pick fixtures that leave that barrier working. The wiring gets the same attention as the ceiling. Additional lights generally get their own breaker, or we add up what the present circuit already powers before tying in, and old cable stays guarded with new runs kept apart from it. How fast it goes depends on what’s overhead: bare basement joists make the quickest work of all, while a painted ceiling gets small, patient openings. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Taylor Mill',
-        body: 'In a finished basement, LED downlights keep a low ceiling clear and spread light evenly to the walls. Kitchen cans sit over the counters and island, and the bathroom gets a trim sealed for damp spaces. Small accent cans can pick out a mantel or the cabinet run. LEDs sip power compared with old bulbs and keep working for years, so trips up a ladder get rare.',
+        body: 'In a finished basement, LED downlights keep a low ceiling clear and spread light evenly to the walls. Elsewhere in the house, kitchen cans sit over the counters and island, the bathroom gets a trim sealed for damp spaces, and small accent cans can pick out a mantel or the cabinet run. Because LEDs sip power compared with old bulbs and keep working for years, trips up a ladder get rare.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Recessed Lighting',

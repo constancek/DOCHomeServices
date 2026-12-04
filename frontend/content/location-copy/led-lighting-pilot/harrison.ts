@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Across Harrison, the LED calls we take are mostly about adding light, not rescuing it, since the city is mostly new. Census figures put the median home at 1992, and more than four in ten went up after 2000, leaving open kitchens with cabinets begging for under-cabinet strips and recessed cans already in the ceiling. Older houses near the old center are the exception, with switches and dimmers that need replacing first. Three in four homes are owner-occupied. We test what is on the walls and price it before starting.',
+    'Across Harrison, the LED calls we take are mostly about adding light, not rescuing it, since the city is mostly new. Census figures put the median home at 1992, and more than four in ten went up after 2000, leaving open kitchens with cabinets begging for under-cabinet strips and recessed cans already in the ceiling. Older houses near the old center are the exception, with switches and dimmers that need replacing first. Three in four homes are owner-occupied, so it’s usually the person living there who books. We test what is on the walls and price it before starting.',
   commonIntro:
     'Subdivisions from the last thirty years and a smaller old center near the Indiana line give us these LED jobs in Harrison.',
   localFaqs: [
@@ -48,7 +48,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'Why do my LED lights buzz or flicker in Harrison?',
-        a: 'Usually because the dimmer on the wall was built for incandescent bulbs and the bigger current they pull. LEDs on it buzz or tremble. Even some newer houses still have the builder’s original control. A replacement rated for LED is a modest job and usually settles the noise.',
+        a: 'Usually because the dimmer on the wall was built for incandescent bulbs and the bigger current they pull, so LEDs on it buzz or tremble. Even some newer houses still have the builder’s original control. A replacement rated for LED is a modest job and usually settles the noise.',
       },
       {
         q: 'What color temperature should I use in rooms in Harrison?',

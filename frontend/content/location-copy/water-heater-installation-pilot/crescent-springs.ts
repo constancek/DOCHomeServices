@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Half the work in Crescent Springs is getting the old tank out of a closet. Census figures show 49.8% of homes sit in buildings of five or more units and 42.0% are rented, so many heaters live in a narrow utility closet, one to each apartment, with inches to spare. Houses here mostly went up from the 1980s on and usually allow a plain swap in the garage. When one part has failed and the tank is sound, we repair it rather than sell you a new one.',
   emergencyParagraph:
-    'Upstairs, a leaking tank soon becomes the downstairs tenant’s problem. Close the cold supply valve at the top, then the breaker or gas valve. Smell gas? Leave, switches untouched, and phone the gas company from the parking lot. A carbon monoxide alarm means everybody out. Infants, older tenants and anyone ill suffer most. Same-day swaps on most calls, weekends too.',
+    'Upstairs, a leaking tank soon becomes the downstairs tenant’s problem, so close the cold supply valve at the top, then the breaker or gas valve. If you smell gas, leave without touching switches and phone the gas company from the parking lot. A carbon monoxide alarm means everybody out, and infants, older tenants and anyone ill suffer most. On most calls we can swap the tank the same day, weekends too.',
   commonIntro:
     'Crescent Springs has a lot of apartment closets and newer houses. A replacement usually starts with one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Crescent Springs',
-        body: 'Ignore the old tank’s size and ask who’s showering. One person in a studio and three roommates sharing one bath on the same schedule need very different heaters. An electric unit stays electric and a gas unit stays gas unless the owner wants otherwise, and on gas we test the line and the draft. In closets we tape-measure the door frame and the clearance before ordering, because a tank that won’t clear the jamb is a wasted trip. Tankless almost never fits these closets. Hauling off the old one is included.',
+        body: 'Ignore the old tank’s size and ask who’s showering, because one person in a studio and three roommates sharing one bath on the same schedule need very different heaters. An electric unit stays electric and a gas unit stays gas unless the owner wants otherwise, and on gas we test the line and the draft. In closets we tape-measure the door frame and the clearance before ordering, since a tank that won’t clear the jamb is a wasted trip. Tankless almost never fits these closets. Hauling off the old one is included.',
       },
       {
         title: 'Financing a New Water Heater in Crescent Springs',
@@ -46,7 +46,7 @@ export const crescentSprings: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Crescent Springs?',
-        a: 'Tank style, fuel, vent route and how cramped the space is. A closet behind a narrow bifold door in a second-floor unit takes more labor than a garage with room on all sides. We look, then quote a single flat figure, and work begins only when you or the owner says yes.',
+        a: 'It comes down to tank style, fuel, vent route and how cramped the space is. A closet behind a narrow bifold door in a second-floor unit takes more labor than a garage with room on all sides, so we look first and then quote a single flat figure. Work begins only when you or the owner says yes.',
       },
       {
         q: 'Repair or replace a water heater in a rental in Crescent Springs?',

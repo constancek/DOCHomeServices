@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'In Clifton, the emergency is usually old pipe giving up inside an old building, be it a house on a gaslit street or a flat near Ludlow Avenue. The typical home here dates to 1938 by Census count. Over a third are stacked in buildings of ten or more units, and renters fill nearly two of every three households. This page is for owners, landlords and managers, plus tenants, who should tell management fast and shut the fixture valve. We stop the water, then you okay a flat price.',
+    'In Clifton, the emergency is usually old pipe giving up inside an old building, be it a house on a gaslit street or a flat near Ludlow Avenue. The typical home here dates to 1938 by Census count, over a third are stacked in buildings of ten or more units, and renters fill nearly two of every three households, so the person who spots the leak often isn’t the one who owns the pipe. This page is for owners, landlords and managers, plus tenants, who should tell management fast and shut the fixture valve. When we arrive, we stop the water first, then you okay a flat price for the repair.',
   emergencyParagraph:
-    'A split line or a choked stack two floors up drains through every ceiling under it, adding rooms to the damage hourly. Cincinnati logs about 100 freezing nights a year, per NOAA normals. If you smell gas, get outside and phone the gas utility or 911. Most callers here see a plumber that day, Saturdays and Sundays included.',
+    'A split line or a choked stack two floors up drains through every ceiling under it, adding rooms to the damage hourly, and Cincinnati’s cold adds to the risk, with about 100 freezing nights a year per NOAA normals. If you smell gas, get outside and phone the gas utility or 911 before anything else. Most callers here see a plumber that day, Saturdays and Sundays included.',
   commonIntro:
     'The same handful of emergencies keeps turning up in the old houses and flats of Clifton.',
   localFaqs: [

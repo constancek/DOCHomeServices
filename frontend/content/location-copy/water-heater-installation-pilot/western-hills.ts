@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Replacing a water heater in Western Hills usually means a 1950s or early 1960s basement. Census figures put the median home at 1958 in ZIP 45211 and 1962 in 45238, so most tanks sit near the floor drain by the furnace, with a flue that may need resizing and a shutoff valve that hasn’t been turned in years. The pre-1940 houses in 45211 add tighter stairs. If a thermocouple or element is all that failed, we’ll tell you a repair will do. Otherwise you approve the price first.',
   emergencyParagraph:
-    'Water pooling under the tank: twist the cold line’s valve shut above it, then kill the burner’s gas or the breaker. Smell gas: out to the lawn, no switches, no relight, then ring the gas company. Carbon monoxide detector sounding: everyone on the lawn. Same-day swaps on most calls, weekends too, for homes with babies, elderly parents or anyone sick.',
+    'If water is pooling under the tank, twist the cold line’s valve shut above it, then kill the burner’s gas or the breaker. If you smell gas, go out to the lawn without touching switches or relighting anything, then ring the gas company, and if the carbon monoxide detector sounds, everyone goes out to the lawn. We do same-day swaps on most calls, weekends too, for homes with babies, elderly parents or anyone sick.',
   commonIntro:
     'Most new tanks we fit in Western Hills replace one that went in decades after the house did. These are the signs it’s time:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const westernHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace water heaters on both sides of the city line in Western Hills and know which office signs off each one. Installers are licensed and background-checked, and you approve a flat price before work. Family owned since 1993.',
+      'We replace water heaters on both sides of the city line in Western Hills and know which office signs off each one. The installers we send are licensed and background-checked, the company has been family owned since 1993, and you approve a flat price before work.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Western Hills?',
@@ -50,7 +50,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'Should I repair my water heater in Western Hills or replace it?',
-        a: 'One worn part on a younger heater, a thermocouple say, or an element, is a repair, and we’ll tell you rather than sell a tank. Leaks through the steel, rust-tinted hot water, a third or fourth service call, or a family bigger than the heater was bought for mean it’s time to replace. Check the date on the label.',
+        a: 'One worn part on a younger heater, a thermocouple say, or an element, is a repair, and we’ll tell you rather than sell a tank. Leaks through the steel, rust-tinted hot water, a third or fourth service call, or a family bigger than the heater was bought for mean it’s time to replace, and the date on the label tells you how young the heater really is.',
       },
       {
         q: 'What size water heater does a house in Western Hills need?',

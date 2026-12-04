@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Most yard lighting we plan in Evanston sits in front of an old house on a slim grass lot. Census figures date the median home to 1938, and roughly seven in ten went up before 1940, which is why so many have front stairs, a deep porch and a street tree or two out by the curb. A good number are rentals, so landlords phone as often as residents. A short layout does a lot here. We pace the yard, place each fixture and name a flat price first.',
+    'Most yard lighting we plan in Evanston sits in front of an old house on a slim grass lot. Census figures date the median home to 1938, and roughly seven in ten went up before 1940, which is why so many have front stairs, a deep porch and a street tree or two out by the curb. A good number are rentals, so landlords phone as often as residents. On a lot that size a short layout does a lot, so we pace the yard, place each fixture and name a flat price first.',
   commonIntro:
     'In Evanston, old houses on small lots bring the same handful of requests. These four top the list.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Evanston',
-        body: 'Heads and cable length decide the price, and slim lots keep cable short. Low-voltage off a 12-volt transformer suits nearly every yard here. Household-voltage fixtures or a new circuit at a city address are inspected by Inspections Bureau, Inc. (IBI), and we pull the permit where one is needed. We bury rated cable sized to its reach, seal each joint and hang a transformer with headroom on a GFCI receptacle clear of snow.',
+        body: 'Heads and cable length decide the price, and slim lots keep cable short. Low-voltage off a 12-volt transformer suits nearly every yard here, and we bury rated cable sized to its reach, seal each joint and hang a transformer with headroom on a GFCI receptacle clear of snow. Household-voltage fixtures or a new circuit at a city address are inspected by Inspections Bureau, Inc. (IBI), and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'Will landscape lights hold up through winter in Evanston?',
-        a: 'Proper parts will. CVG averages about 100 nights a year at or under freezing (NOAA). Fixtures rated for wet ground, burial-rated cable and sealed joints handle that easily. What gives out is an indoor wire nut pushed into the soil, or a transformer mounted so low that snow buries it.',
+        a: 'Proper parts will, even though CVG averages about 100 nights a year at or under freezing (NOAA). Fixtures rated for wet ground, burial-rated cable and sealed joints handle that easily. The failures come from shortcuts instead: an indoor wire nut pushed into the soil, or a transformer mounted so low that snow buries it.',
       },
     ],
   },

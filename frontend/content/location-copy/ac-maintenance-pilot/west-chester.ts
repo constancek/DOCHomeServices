@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'West Chester is mostly subdivisions from the 1970s, 1980s and 1990s, and Census figures put the median house at 1988. After that many summers, plenty of homes are on their second or third condenser while the ducts and the copper line set are still the originals, so our spring check follows the whole run from the outdoor unit to the coil on the furnace. Condos and townhomes add cramped closet air handlers. The flat price comes first, and a system that needs nothing gets left alone.',
+    'West Chester is mostly subdivisions from the 1970s, 1980s and 1990s, and Census figures put the median house at 1988. After that many summers, plenty of homes are on their second or third condenser while the ducts and the copper line set are still the originals, so our spring check follows the whole run from the outdoor unit to the coil on the furnace. Condos and townhomes add cramped closet air handlers, which get the same attention. The flat price comes first, and a system that needs nothing gets left alone.',
   commonIntro:
     'Across the subdivisions of West Chester, these are what usually prompt an owner to book a spring visit.',
   localFaqs: [
     {
       q: 'Is it worth servicing a 1990s AC in West Chester?',
-      a: 'Go by what the condenser’s data plate says, not the age of the subdivision. A system nobody has serviced but that still cools is worth a visit. One that has been recharged more than once has a leak, and if we’ve already quoted its replacement, we’ll say the tune-up money is better saved.',
+      a: 'It can be, so go by what the condenser’s data plate says, not the age of the subdivision. A system nobody has serviced but that still cools is worth a visit. One that has been recharged more than once has a leak, and if we’ve already quoted its replacement, we’ll say the tune-up money is better saved.',
     },
     {
       q: 'Can you service a closet air handler in a condo in West Chester?',
@@ -35,7 +35,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in West Chester',
-        body: 'Census figures show 42.3% of homes in West Chester heat with electricity. Electric furnaces sit in that share too, but it still points to a lot of heat pumps, where one outdoor unit handles both seasons. Plain central air rests through the winter and is serviced once each spring. A heat pump works year-round, so it gets a second look in autumn, aimed at the valve that switches modes and the defrost controls.',
+        body: 'Census figures show 42.3% of homes in West Chester heat with electricity. Electric furnaces sit in that share too, but it still points to a lot of heat pumps, where one outdoor unit handles both seasons, and that changes the maintenance schedule. Plain central air rests through the winter and is serviced once each spring, while a heat pump works year-round, so it gets a second look in autumn, aimed at the valve that switches modes and the defrost controls.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Book AC Maintenance With Us',

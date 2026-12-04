@@ -40,7 +40,7 @@ export const wilder: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents in Wilder Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Units in shared buildings from the 1980s and 90s are most of what we see in Wilder, so we know closet air handlers well. Our technicians are licensed, insured, background-checked and drug-tested, with flat prices approved up front.',
+      'Units in shared buildings from the 1980s and 90s are most of what we see in Wilder, so we know closet air handlers well. The technicians who work on them are licensed, insured, background-checked and drug-tested, and every flat price is approved up front.',
     sharedFaqs: [
       {
         q: 'What decides the price of air quality equipment in Wilder?',

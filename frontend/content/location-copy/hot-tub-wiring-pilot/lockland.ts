@@ -31,11 +31,11 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Lockland',
-        body: 'Lockland has plenty of capable do-it-yourselfers, and spa wiring is still the job we’d keep them away from. A spa circuit starts at a breaker box that’s live, then adds ground-fault protection, a disconnect within the bather’s view, a bonding conductor tying the metal together and an inspection at the end. Soaking water sharing space with 240-volt current leaves no slack for guesses. The usual results of a guess are a breaker that refuses to latch, a heater or circulation pump that fails early, a scorched control board, or a shock. We bring proper sizing, real load arithmetic and neutrals kept off the ground.',
+        body: 'Lockland has plenty of capable do-it-yourselfers, and spa wiring is still the job we’d keep them away from. A spa circuit starts at a breaker box that’s live, then adds ground-fault protection, a disconnect within the bather’s view, a bonding conductor tying the metal together and an inspection at the end. Soaking water sharing space with 240-volt current leaves no slack for guesses. The usual results of a guess are a breaker that refuses to latch, a heater or circulation pump that fails early, a scorched control board, or a shock. Avoiding those comes down to proper sizing, real load arithmetic and neutrals kept off the ground, and that is what we bring to every spa circuit.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Lockland',
-        body: 'In Lockland, tubs usually land on a rear patio or a compact deck tucked against the house. We fit wet-location conduit and fittings, which keep sleet, spring downpours and muggy July nights away from the conductors. The disconnect must be in the bather’s line of sight while staying out of arm’s reach, and a bonding wire links the nearby metal. Permit and inspection are our job, and the tub stays dark until it passes.',
+        body: 'In Lockland, tubs usually land on a rear patio or a compact deck tucked against the house, which leaves the wiring out in the weather all year. We fit wet-location conduit and fittings so sleet, spring downpours and muggy July nights stay away from the conductors. The disconnect must sit in the bather’s line of sight while staying out of arm’s reach, and a bonding wire links the nearby metal. Permit and inspection are our job, and the tub stays dark until it passes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Hot Tub Wiring',

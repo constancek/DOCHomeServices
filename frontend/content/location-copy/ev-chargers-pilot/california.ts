@@ -27,15 +27,15 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in California',
-        body: 'For a house in California, Level 2 means the car refills overnight at home, far faster than any wall outlet manages. Each charge adds more range, and less of the day goes to waiting. Home power is often cheaper than a public station, and many utilities discount off-peak hours, so ask yours what timing works. There’s no detour to find a free charger and no line once you arrive. Done properly, the breaker, wire and ground match the charger and the circuit stays cool. A charger is also turning into a selling point when a house is listed.',
+        body: 'For a house in California, Level 2 means the car refills overnight at home, far faster than any wall outlet manages, so each charge adds more range and less of the day goes to waiting. It can cost less too, because home power is often cheaper than a public station, and many utilities discount off-peak hours, so ask yours what timing works. Charging in your own driveway also means no detour to find a free charger and no line once you arrive. Done properly, the breaker, wire and ground match the charger, and the circuit stays cool through those long overnight sessions. A charger installed that way is turning into a selling point as well when a house is listed.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in California',
-        body: 'In California, plenty of owners never need more than Level 1. Light mileage and a parking spot near a dependable receptacle can make the trickle cord in the trunk enough, slow as it is on 120 volts, and we’ll tell you that. People with a daily commute or two EVs usually end up wanting Level 2 fed by a 240-volt circuit of its own. Ask yourself what else hangs on that receptacle’s breaker. Extension cords don’t belong anywhere in the setup, and neither does an outlet that’s worn, loose or warm. Cars kept on the street are tough to charge from a house.',
+        body: 'In California, plenty of owners never need more than Level 1. Light mileage and a parking spot near a dependable receptacle can make the trickle cord in the trunk enough, slow as it is on 120 volts, and we’ll tell you that. People with a daily commute or two EVs usually end up wanting Level 2 fed by a 240-volt circuit of its own. If you stay on the trunk cord, check what else hangs on that receptacle’s breaker, and keep extension cords out of the setup entirely, along with any outlet that’s worn, loose or warm. Cars kept on the street are the harder case, because they are tough to charge from a house at all.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in California',
-        body: 'How much the panel can spare comes from adding up its real load, and the age of the house is only part of that. If there’s headroom, the charger gets a circuit of its own. If not, a controller that slows charging under heavy use and a bigger panel or service both get quoted, and you pick. In California, as across the city, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we arrange.',
+        body: 'How much the panel can spare comes from adding up its real load, and the age of the house is only part of that. If there’s headroom, the charger gets a circuit of its own. If not, there are two routes, a controller that slows charging under heavy use or a bigger panel or service, and we quote both so you can pick. The permit side is covered as well: in California, as across the city, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, which we arrange.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of a charger install in California?',
-        a: 'Charger model, footage of wire between the panel and the parking spot, and any panel work are the three pieces. They become one flat quote after we’ve opened the panel, and nothing starts until you approve it. Financing is there for anyone who wants it.',
+        a: 'The price comes from three pieces, namely the charger model, the footage of wire between the panel and the parking spot, and any panel work. We put those together into one flat quote after we’ve opened the panel and seen what it can carry, and nothing starts until you approve it. If spreading the cost helps, financing is there for anyone who wants it.',
       },
       {
         q: 'Can a charger install be done in a day in California?',

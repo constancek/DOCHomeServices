@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before calling, tenants and owners can rule out the easy causes. One tripped GFCI near a sink or in the basement can knock out outlets on the other side of the house; its reset button brings them back. A breaker that trips a single time and then holds is normal. Change the bulb, try the wall switch. Tenants report anything more to the landlord in writing. Owners should book us for houses with two-prong outlets in most rooms, a fuse panel, cords standing in for wiring, flickering in several rooms, or a sale coming.',
+        body: 'Before calling, tenants and owners can rule out the easy causes. One tripped GFCI near a sink or in the basement can knock out outlets on the other side of the house, and its reset button brings them back. A breaker that trips a single time and then holds is normal. If one light is out, change the bulb and try the wall switch before suspecting the wiring. Anything beyond those checks, tenants report to the landlord in writing. Owners should book us for houses with two-prong outlets in most rooms, a fuse panel, cords standing in for wiring, flickering in several rooms, or a sale coming.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Healthy?',
@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'What does your inspection include?',
-        a: 'Panels, breakers or fuses, and the service grounding first. Then receptacles, tested for ground and for GFCI or AFCI protection, any wiring we can see, and power to every smoke alarm. In apartment buildings, the common hallways and laundry too. If a buyer, lender or insurer asks for a written report, you’ll have one.',
+        a: 'We start with the panel, the breakers or fuses, and the service grounding. Then we test the receptacles for ground and for GFCI or AFCI protection, look over any wiring we can see and confirm power to every smoke alarm. In apartment buildings, the common hallways and laundry are covered too. If a buyer, lender or insurer asks for a written report, you’ll have one.',
       },
       {
         q: 'Once you have the report, are you locked in?',

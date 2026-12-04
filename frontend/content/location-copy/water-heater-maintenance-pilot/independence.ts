@@ -12,7 +12,7 @@ export const independence: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Independence. Who should arrange the water heater service?',
-      a: 'The owner, since the heater is theirs. Let them know in writing if it rumbles or the hot water fades early, and they can schedule us. We service water heaters, not leases. Apartment managers can book all their units in one go.',
+      a: 'The owner, since the heater is theirs. Let them know in writing if it rumbles or the hot water fades early, and they can schedule us. We service water heaters, not leases, and the same goes for apartments, where managers can book all their units in one go.',
     },
   ],
   overrides: {
@@ -40,7 +40,7 @@ export const independence: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Independence Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of our calls in Independence come from subdivision houses, and many of those heaters are getting drained for the first time. Every technician carries a license and insurance and passed a background check and drug test.',
+      'Most of our calls in Independence come from subdivision houses, and many of those heaters are getting drained for the first time when we arrive. The technician doing that first drain carries a license and insurance and has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Independence?',

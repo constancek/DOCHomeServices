@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'More than half of Mount Auburn was built by 1939, Census figures show, and two in three households rent, often inside Italianate and Second Empire houses carved into several apartments. Those conversions hang several kitchens off a fuse block or one-family panel. Newer buildings mostly call to add circuits or a charger. We test the box, every breaker, the feeder wires and the meter base, and if one breaker or connection is at fault, that’s the repair. A replacement is priced before anything is unbolted.',
+    'More than half of Mount Auburn was built by 1939, Census figures show, and two in three households rent, often inside Italianate and Second Empire houses carved into several apartments. Those conversions hang several kitchens off a fuse block or one-family panel, and that load is where the trouble usually starts. Newer buildings mostly call us to add circuits or a charger. Whatever the building, we test the box, every breaker, the feeder wires and the meter base, and if one breaker or connection is at fault, that’s the repair. A replacement is priced before anything is unbolted.',
   emergencyParagraph:
-    'Panel trouble in a split-up house can hit every unit. Call us for a scorched smell, sparks, buzzing, a hot box or a breaker that won’t hold. If a leak above wets the panel, keep clear. Touch a breaker only when dry and it’s cool, and with smoke, get out and phone 911. Most calls are same day, weekends included.',
+    'Panel trouble in a split-up house in Mount Auburn can hit every unit at once. Call us for a scorched smell, sparks, buzzing, a hot box or a breaker that won’t hold. If a leak above wets the panel, keep clear of it. Touch a breaker only when you are dry and the box is cool, and if there is smoke, get out and phone 911. Most calls are same day, weekends included.',
   commonIntro:
     'Along Auburn Avenue and the side streets near the top of the old Main Street Incline, these four panel problems come up more than any others in Mount Auburn.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mount Auburn',
-        body: 'We let the inside of the box decide, not the age of the house. A dead breaker, a loose or heat-browned connection, or a single faulty circuit is a repair, and the panel stays. A fuse block, a panel with no room for the circuits the units need, scorched or melted parts, or a discontinued box we can’t buy breakers for gets replaced. The owner sees both prices and chooses. Tenants and owners can try two things first. Reset the tripped breaker and watch whether it stays on, and press reset on each GFCI near a sink, tub, garage door or outdoor outlet, since one can darken several rooms.',
+        body: 'We let the inside of the box decide, not the age of the house. A dead breaker, a loose or heat-browned connection, or a single faulty circuit is a repair, and the panel stays. A fuse block, a panel with no room for the circuits the units need, scorched or melted parts, or a discontinued box we can’t buy breakers for gets replaced. The owner sees both prices and chooses. Before anyone calls, tenants and owners can try two things. Reset the tripped breaker and watch whether it stays on, and press reset on each GFCI near a sink, tub, garage door or outdoor outlet, since one can darken several rooms.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mount Auburn',
@@ -58,7 +58,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'Is replacing an electrical panel a do-it-yourself job?',
-        a: 'It isn’t. The service conductors are high-voltage and stay live until the utility disconnects them, and the swap needs a permit plus a final inspection. Bring in a licensed electrician. On a rental, the owner will want that permit record on file too.',
+        a: 'It isn’t. The service conductors are high-voltage and stay live until the utility disconnects them, and the swap needs a permit plus a final inspection, so bring in a licensed electrician. On a rental, the owner will want that permit record on file too, as proof the work was done and passed.',
       },
     ],
   },

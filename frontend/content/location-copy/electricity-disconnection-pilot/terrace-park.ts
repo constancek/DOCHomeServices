@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Power the utility has cut to a home in Terrace Park stays off until our licensed electrician has fixed the owner’s equipment and, nearly always, an inspector has approved the job. The median home went up in 1954, going by Census figures, and nearly every one is a detached house its owner lives in. Plenty still run on the breaker box or fuse panel they had from new, and an inherited place that sat empty gives an inspector a lot to study. Expect a written quote from us before work.',
   emergencyParagraph:
-    'A cut service leaves the furnace or AC dead and the sump pump unable to run, so a long wait gets costly. Give a meter box hanging off the wall a wide berth. For a line on the ground, ring 911 and the utility first. Most calls in Terrace Park get an electrician that day, weekend or not.',
+    'A cut service leaves the furnace or AC dead and the sump pump unable to run, so a long wait gets costly. Until help arrives, give a meter box hanging off the wall a wide berth, and for a line on the ground, ring 911 and the utility first. Most calls in Terrace Park get an electrician that day, weekend or not.',
   commonIntro:
     'Among the postwar houses of Terrace Park, most dead services we see begin with one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Terrace Park',
-        body: 'Every red tag has a cause behind it, most often a panel that can’t be trusted, a missing ground or conductors exposed where hands can reach, and while it hangs there the power stays off. Neatening up the obvious hazard leaves it in place. Our licensed electrician has to fix the underlying fault, and an inspector has to pass the work, before it’s removed. Hand us the tag when we arrive, since it cuts the diagnosis short. Leave a pulled or locked meter as the utility left it. Tampering with one is a criminal offence in Ohio, and forcing power back into a faulted service energises equipment ruled unsafe.',
+        body: 'Every red tag has a cause behind it, most often a panel that can’t be trusted, a missing ground or conductors exposed where hands can reach, and while it hangs there the power stays off. Neatening up the obvious hazard leaves the tag in place; our licensed electrician has to fix the underlying fault, and an inspector has to pass the work, before it’s removed. Hand us the tag when we arrive, since it cuts the diagnosis short. Until then, leave a pulled or locked meter as the utility left it. Tampering with one is a criminal offense in Ohio, and forcing power back into a faulted service energizes equipment ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Terrace Park',
-        body: 'A postwar house still on its first service is the classic case for pricing two ways. Bolting the old arrangement back together runs up the same labour, permit and inspection as a correctly sized modern service, and the old one will want that bill paid again before long. So you get both numbers. An inherited house that sat empty also gets a slower, more careful look before anyone energises it.',
+        body: 'A postwar house still on its first service is the classic case for pricing two ways. Bolting the old arrangement back together runs up the same labor, permit and inspection as a correctly sized modern service, and the old one will want that bill paid again before long, so you get both numbers to weigh side by side. An inherited house that sat empty also gets a slower, more careful look before anyone energizes it.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Disconnection Repair',

@@ -27,20 +27,20 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Turpin Hills',
-        body: 'Kitchens from the 1970s usually got one fixture in the middle, so the counters along the walls stay dim no matter the bulb. When an existing light quits, start with the bulb, the switch, the breaker and an LED-rated dimmer. A new plan follows how the room works, the counter run, the island, the seating and the path to the patio door. Lights spaced too wide leave dim stretches between them, and lights spaced too tight make a great room feel flat. We recommend the count from that, then select housings, wire, install and test.',
+        body: 'Kitchens from the 1970s usually got one fixture in the middle, so the counters along the walls stay dim no matter the bulb. If an existing light simply quits, start with the bulb, the switch, the breaker and an LED-rated dimmer. A new plan is a different job and follows how the room works: the counter run, the island, the seating and the path to the patio door. Spacing counts, since lights set too wide leave dim stretches between them and lights set too tight make a great room feel flat. We recommend the count from that, then select housings, wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Turpin Hills',
-        body: 'In most attics we open here, blown-in insulation means each housing has to be listed to sit in direct contact with it. The drywall below a bonus room over the garage may double as a fire barrier, and we choose fixtures that leave it doing that job. Added lights normally get a breaker of their own, or we total what the present circuit already carries. Original wiring stays guarded. Joists left bare by demolition make the quickest work, and a finished ceiling gets small, careful cuts. In unincorporated Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we take care of the filing.',
+        body: 'In most attics we open here, blown-in insulation means each housing has to be listed to sit in direct contact with it. The drywall below a bonus room over the garage may double as a fire barrier, and we choose fixtures that leave it doing that job. Power is the next question, so added lights normally get a breaker of their own, or we total what the present circuit already carries, and original wiring stays guarded throughout. How fast the work goes depends on the ceiling: joists left bare by demolition make the quickest work, and a finished ceiling gets small, careful cuts. In unincorporated Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we take care of the filing.',
       },
       {
         title: 'LED Recessed Lighting by Room in Turpin Hills',
-        body: 'In a remodeled kitchen, LED downlights over the counters and island put light where knives and pans are. A finished basement gains an even ceiling with nothing hanging, and the bathroom gets a trim sealed against steam. Accent cans can graze cabinets or a stone fireplace. LEDs use little power and keep going for years, which matters in a great room with a tall ceiling.',
+        body: 'In a remodeled kitchen, LED downlights over the counters and island put light where knives and pans are. Other rooms ask for other things: a finished basement gains an even ceiling with nothing hanging, the bathroom gets a trim sealed against steam, and accent cans can graze cabinets or a stone fireplace. In a great room with a tall ceiling, where reaching a bulb means hauling out a ladder, it matters that LEDs use little power and keep going for years.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Recessed Lighting',
     whyParagraph:
-      'Our licensed electricians check the attic and the panel before cutting, and on a remodel we plan the lights with you while the ceiling is open. Every light is spaced, wired to code and priced first.',
+      'Our licensed electricians check the attic and the panel before cutting a single hole, so we know what the ceiling and the circuit can take. On a remodel we plan the lights with you while the ceiling is open, and every light is spaced, wired to code and priced before work begins.',
     sharedFaqs: [
       {
         q: 'How do you price recessed lighting in Turpin Hills?',

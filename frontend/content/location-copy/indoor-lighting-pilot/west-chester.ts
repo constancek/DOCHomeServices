@@ -31,7 +31,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in West Chester',
-        body: 'For houses across West Chester, the strongest plan covers the whole floor plan at once instead of trading one fixture at a time. The kitchen wants strong task light along the counters and over the island. The family room looks better in layers, with a ceiling wash for general light and accent light on built-ins, artwork or the fireplace. Recessed cans suit hallways and open rooms, LED fixtures suit bedrooms, and baths need even light at the vanity mirror. Basements and garages want coverage that reaches the far corners. If one light quits, test a fresh bulb, then the switch and the breaker.',
+        body: 'For houses across West Chester, the strongest plan covers the whole floor plan at once instead of trading one fixture at a time. The kitchen wants strong task light along the counters and over the island. The family room looks better in layers, with a ceiling wash for general light and accent light on built-ins, artwork or the fireplace. Recessed cans suit hallways and open rooms, LED fixtures suit bedrooms, and baths need even light at the vanity mirror. Basements and garages want coverage that reaches the far corners. If one light quits while you are sorting out the plan, test a fresh bulb first, then the switch and the breaker, so a simple fault doesn’t get mistaken for a fixture that needs replacing.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in West Chester',

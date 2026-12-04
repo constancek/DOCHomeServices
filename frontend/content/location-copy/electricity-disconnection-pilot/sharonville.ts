@@ -4,7 +4,7 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'Mill Creek runs through Sharonville, and the city handles its own electrical permits, so flooded basements and a local inspector both figure in how fast a cut-off house is reconnected. The utility does that only once our licensed electrician has fixed what the owner owns and the inspector has signed. Census figures date the median home to 1974 and put roughly three in ten in buildings of five or more units, so we see storm-bent masts and failed inspections more than worn-out originals. A written price comes first.',
   emergencyParagraph:
-    'Sharonville is a bad place to lose a sump pump, and a cut service takes the furnace or AC down with it. Stay back from a meter box that has broken away from the siding. A fallen line gets reported to 911 and Duke Energy Ohio first. Saturday or Sunday, most calls still get an electrician the same day.',
+    'In Sharonville, losing the sump pump is a serious problem, and a cut service takes it down along with the furnace or AC. While you wait, stay back from a meter box that has broken away from the siding, and report a fallen line to 911 and Duke Energy Ohio before anything else. Saturday or Sunday, most calls still get an electrician the same day.',
   commonIntro:
     'From floodplain basements near Mill Creek to apartment buildings, these are the disconnections we handle most in Sharonville:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Sharonville',
-        body: 'Across Sharonville, tags cite unsafe panels, missing grounding, exposed conductors, storm damage on the homeowner’s side, or a job that skipped its permit. Treat the tag as a ban on energizing that the utility means seriously. Cosmetic fixes leave it hanging there. It comes down when our licensed electrician has dealt with the root cause and the inspector has signed for the work. Keep the notice from the door; its printed reason speeds up diagnosis. Never touch a pulled or locked meter, because Ohio law makes meter tampering a crime and it would energize a service already refused.',
+        body: 'Across Sharonville, tags cite unsafe panels, missing grounding, exposed conductors, storm damage on the homeowner’s side, or a job that skipped its permit. Treat the tag as a ban on energizing that the utility means seriously, because cosmetic fixes leave it hanging there. It comes down only when our licensed electrician has dealt with the root cause and the inspector has signed for the work. Keep the notice from the door, since its printed reason speeds up diagnosis. Never touch a pulled or locked meter, because Ohio law makes meter tampering a crime and it would energize a service already refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Sharonville',

@@ -46,7 +46,7 @@ const faqs = [
   { q: 'How do I know if I need plumbing repiping services?', a: 'Low water pressure, rusty water, frequent leaks, or unusual sounds indicate aging pipes. Galvanized steel and polybutylene systems particularly benefit from repiping.' },
   { q: 'What is residential repiping, and how long does it take?', a: 'It is the complete replacement of old water supply pipes with modern materials like PEX or copper, typically taking a few days to a week depending on home size.' },
   { q: 'Is whole home repiping really necessary?', a: 'It becomes worthwhile when pipes leak frequently, show heavy corrosion, or use outdated materials, and replacing them improves water quality and property value.' },
-  { q: 'How much does it cost to repipe a house?', a: 'Pricing depends on home size, fixture count, and materials. Our specialists provide an upfront estimate during the inspection.' },
+  { q: 'How much does it cost to repipe a house?', a: 'Pricing depends on home size, fixture count, and materials, so the number comes once we have seen the house. Our specialists provide an upfront estimate during the inspection.' },
 ];
 
 const serviceSchema = {
@@ -103,32 +103,35 @@ export default function WholeHouseRepipingPage() {
             steel or polybutylene supply lines that leak in more than one place. Galvanized pipe
             in 1920s to 1950s homes corrodes from the inside until pressure drops at every tap,
             and houses in Sedamsville and Clifton carry older pipe still. We replace it with PEX
-            or copper, typically over a few days to a week depending on home size. One leak on
-            otherwise sound pipe is a repair, not a repipe. The estimate comes before any wall
-            is opened.
+            or copper, typically over a few days to a week depending on home size. What
+            separates a repair from a repipe is how much of the system has failed: one leak on
+            otherwise sound pipe is a repair, not a repipe. Whichever it turns out to be, the
+            estimate comes before any wall is opened.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Whole-House Repiping
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Whether you are dealing with repeat leaks or planning ahead, a repipe restores reliable water
-            throughout your home.
+            Some homeowners call us after repeat leaks, and others call before the old
+            pipe gives out at all. In both cases a repipe swaps every worn supply line at once, so it
+            restores reliable water throughout your home instead of fixing one spot at a time.
           </p>
         </MainWithSidebar>
       </section>
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/repiping-signs.webp)' }} role="img" aria-label="Old corroded pipes" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/repiping-signs.webp)' }} role="img" aria-label="Old corroded pipes" />
           <div>
             <h2 className="section-title">
               Signs You Need to Repipe Your House
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Your home’s plumbing works hard every day, and over time, wear and tear can lead to issues
-              that signal it’s time for a repipe. Recognizing these signs early can save you from more
-              significant problems down the line:
+              Your home’s plumbing works hard every day, and over time, wear and tear can lead
+              to issues that signal it’s time for a repipe. Catching those signs early lets you
+              replace the pipe on your own schedule instead of after a leak forces the decision,
+              so watch for these:
             </p>
             <ul className="mt-4 space-y-2">
               {signs.map((s) => (
@@ -152,18 +155,20 @@ export default function WholeHouseRepipingPage() {
               Schedule Your Repiping Installation Today
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Plumbing work can feel disruptive, but it doesn’t have to be. Our team treats every home
-              like it’s our own. We arrive on time, communicate clearly, and always clean up before we
-              leave.
+              Plumbing work can feel disruptive, but it doesn’t have to be, and that matters
+              most on a repipe, when our crew is working inside your walls. Our team treats
+              every home like it’s our own: we arrive on time, communicate clearly, and always
+              clean up before we leave.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              A repiping installation is a big job, but our crew knows how to do it right while keeping
-              things manageable. If you’ve been dealing with low water pressure, discolored water, or
-              constant pipe leaks, it might be time to take that step. We offer professional repiping
-              services throughout {site.serviceArea}.
+              Low water pressure, discolored water and constant pipe leaks are the usual signs
+              that the old lines are wearing out, and if you’ve been dealing with them, it might
+              be time to take that step. A repiping installation is a big job, but our crew knows
+              how to do it right while keeping things manageable for the people living in the
+              house, and we offer professional repiping services throughout {site.serviceArea}.
             </p>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a repiping plan with a homeowner" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a repiping plan with a homeowner" />
         </div>
       </section>
 
@@ -215,7 +220,7 @@ export default function WholeHouseRepipingPage() {
               pipe repair and replacement
             </Link>{' '}
             and{' '}
-            <Link href="/services/leak-repair" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
+            <Link href="/services/leak-detection-repair" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               leak repair
             </Link>
             .
@@ -223,7 +228,10 @@ export default function WholeHouseRepipingPage() {
 
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Repiping</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Repiping pays off most in homes still on galvanized steel or polybutylene. If your copper is sound, you probably do not need one. A typical repipe takes a few days to a week.
+            Repiping pays off most in homes still on galvanized steel or polybutylene, because
+            those materials keep failing in new places once the first leaks start. If your
+            copper is sound, you probably do not need one. When the pipe is one of the older
+            materials and a repipe is the right call, a typical job takes a few days to a week.
           </p>
 
         </div>
@@ -249,8 +257,8 @@ export default function WholeHouseRepipingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Whole-House Repiping Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to put leaks and rusty water behind you? {site.name} repipes homes across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If you’re ready to put leaks and rusty water behind you, {site.name} repipes homes
+              across {site.serviceArea}. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

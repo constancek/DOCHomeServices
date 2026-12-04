@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'Most houses in Lockland were standing before air conditioning existed. Census figures place 47.9% of them at 1939 or earlier, so cooling came later as a retrofit, usually a coil bolted above the basement furnace, heating ducts asked to carry cold air, and a condenser wedged against the siding. A handful never got ducts; for those we weigh new runs against ductless heads. Renters occupy 43.3% of homes, which makes replacement the owner’s decision. Your quote is fixed up front, and a cheaper fix gets offered first when one exists.',
   emergencyParagraph:
-    'When a heat wave meets a dead AC in Lockland, older relatives, infants and anyone ill are the ones who suffer first. Cincinnati averages roughly 21 days a year at 90F or more, the National Weather Service says. Those homes go first. Most calls end with a same-day swap if the unit is stocked, weekends too.',
+    'When a heat wave meets a dead AC in Lockland, older relatives, infants and anyone ill are the ones who suffer first. Cincinnati averages roughly 21 days a year at 90F or more, the National Weather Service says, and homes with those people inside go to the front of our list. Most calls end with a same-day swap if the unit is stocked, weekends too.',
   commonIntro:
     'An add-on system squeezed into an old house in Lockland tends to give out in familiar ways, and these four lead the list.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Lockland',
-        body: 'Before picking equipment, we run a heat-gain calculation for the house through a Cincinnati summer; the nameplate on the old condenser is ignored. Too much capacity makes a system cycle in short spurts, cool in patches and leave a clammy feel. Old houses in Lockland tend to carry heating-era ductwork, so we measure it and seal the leaks. The outdoor unit is paired to the indoor coil and the furnace it sits on, set level with space around it. Houses without ducts get new runs or ductless heads. The old condenser leaves on our truck, refrigerant recovered by the book.',
+        body: 'Before picking equipment, we run a heat-gain calculation for the house through a Cincinnati summer and ignore the nameplate on the old condenser, because too much capacity makes a system cycle in short spurts, cool in patches and leave a clammy feel. The ducts get the same attention: old houses in Lockland tend to carry heating-era ductwork, so we measure it and seal the leaks. The outdoor unit is paired to the indoor coil and the furnace it sits on, then set level with space around it, and houses without ducts get new runs or ductless heads. When we finish, the old condenser leaves on our truck with its refrigerant recovered by the book.',
       },
       {
         title: 'Financing a New AC in Lockland',
@@ -46,7 +46,7 @@ export const lockland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to put in a new AC in Lockland?',
-        a: 'We set one flat figure after a walk-through. The size the house calls for, central air versus ductless or a heat pump, how the old ducts hold up, any panel work and how cramped the basement and side yard are all move it. A first-time install with new ductwork lands higher than a swap. Financing is on offer.',
+        a: 'We set one flat figure after a walk-through. The size the house calls for, central air versus ductless or a heat pump, how the old ducts hold up, any panel work and how cramped the basement and side yard are all move it. A first-time install with new ductwork lands higher than a swap, and financing is on offer for either.',
       },
       {
         q: 'For an old AC in Lockland, is fixing it smarter than replacing it?',

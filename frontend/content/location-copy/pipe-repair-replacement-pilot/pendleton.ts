@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton, the small triangle east of Over-the-Rhine, is overwhelmingly old housing. By Census figures roughly eight in ten homes date to 1939 or earlier and almost nothing went up from 1940 through 2009, so the pipe is either very old or quite new. Three in four homes share a building with other units, and about six in ten households rent. Owners, landlords and tenants use this page, and tenants hand a leak to the landlord. The fault and a written price come before any opening.',
+    'Pendleton, the small triangle east of Over-the-Rhine, is overwhelmingly old housing. By Census figures roughly eight in ten homes date to 1939 or earlier and almost nothing went up from 1940 through 2009, so the pipe we meet is either very old or quite new. Three in four homes share a building with other units and about six in ten households rent, which means owners, landlords and tenants all use this page, and tenants hand a leak to the landlord. Whoever makes the call, we find the fault and put a written price in front of them before any opening.',
   emergencyParagraph:
-    'In Pendleton, a split supply line in a building of several units sends water down through ceiling after ceiling until the shutoff is turned. Damp plaster that lingers can turn moldy, worst for anyone with asthma. A January low around 23°F can freeze pipe in an exterior wall. Most bursts get a plumber that same day, Saturday or Sunday alike.',
+    'In Pendleton, a split supply line in a building of several units sends water down through ceiling after ceiling until the shutoff is turned, and damp plaster that lingers can turn moldy, worst for anyone with asthma. Winter raises the odds of a burst, since a January low around 23°F can freeze pipe in an exterior wall. Most bursts get a plumber that same day, Saturday or Sunday alike.',
   commonIntro:
     'In the rowhouses and older multi-unit buildings of Pendleton, these four signs show up most.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Pendleton',
-        body: 'Age is behind most pipe damage in Pendleton. In buildings from before 1940, cast-iron stacks rust through from the inside and galvanized supply pipe narrows and leaks at its threads. Where older buildings have been partly replumbed, the connections between new and old pipe can work loose. Pipes in outside walls freeze in a cold January. Chemical drain cleaner poured into an old stack speeds the damage. In the newer buildings, it’s usually a valve or a fitting. We pin down the cause before quoting, because each one needs a different repair.',
+        body: 'Age is behind most pipe damage in Pendleton. In buildings from before 1940, cast-iron stacks rust through from the inside while galvanized supply pipe narrows and leaks at its threads, and where those older buildings have been partly replumbed, the connections between new and old pipe can work loose. Weather and habits add to it: pipes in outside walls freeze in a cold January, and chemical drain cleaner poured into an old stack speeds the damage. In the newer buildings, the trouble is usually a valve or a fitting. Because each cause needs a different repair, we pin it down before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Pendleton',
-        body: 'When one joint, a valve or a short piece has failed, that piece is all we touch. A cracked iron stack or a steel line rusted through gets that full length replaced, and in a building shared by several households we time the shutoff so neighbours lose water as briefly as possible. Replumbing a whole building only comes up when failures are everywhere. Owners have a written figure before work starts, and the new pipe is pressure-checked before we leave. We pull the permit where code requires one.',
+        body: 'When one joint, a valve or a short piece has failed, that piece is all we touch. A cracked iron stack or a steel line rusted through gets that full length replaced, and in a building shared by several households we time the shutoff so neighbors lose water as briefly as possible. Replumbing a whole building only comes up when failures are everywhere. Whatever the scope, owners have a written figure before work starts, we pull the permit where code requires one, and the new pipe is pressure-checked before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Pendleton',

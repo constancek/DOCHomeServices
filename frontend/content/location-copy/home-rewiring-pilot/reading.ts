@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, the median house went up in 1956, Census figures show, and close to a quarter predate 1940. Prewar places can hide knob-and-tube or cloth-jacketed wire with no ground. The postwar majority were built with few circuits, which is why a space heater or window unit flips breakers. Roughly four in ten homes are rentals, and many owners schedule us between tenants. Testing happens before any quote. If the wiring checks out, you hear that, or else the scope and flat price are on paper before drywall is cut.',
+    'In Reading, the median house went up in 1956, Census figures show, and close to a quarter predate 1940. Prewar places can hide knob-and-tube or cloth-jacketed wire with no ground. The postwar majority were built with few circuits, which is why a space heater or window unit flips breakers. Roughly four in ten homes are rentals, and many owners schedule us between tenants. Whoever books, testing happens before any quote: if the wiring checks out, you hear that, and if not, the scope and flat price are on paper before drywall is cut.',
   commonIntro:
     'Prewar and postwar houses in Reading tend to give the same handful of warnings:',
   localFaqs: [
     {
       q: 'I rent out a house in Reading. What do I owe tenants on the wiring?',
-      a: 'As the owner, you carry the duty under ORC 5321.04 (A)(4) for keeping supplied electrical fixtures in good and safe working order. Get tenant complaints in writing and schedule the repair. We rewire houses, not leases, and any disagreement stays between landlord and tenant.',
+      a: 'As the owner, you carry the duty under ORC 5321.04 (A)(4) to keep supplied electrical fixtures in good and safe working order. When a tenant complains about the wiring, get the complaint in writing so there is a record, then schedule the repair. We rewire houses, not leases, and any disagreement stays between landlord and tenant.',
     },
     {
       q: 'After a basement flood in Reading, does the wiring need replacing?',
@@ -31,7 +31,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Reading',
-        body: 'We let the meter readings decide. A partial job in Reading could be the basement circuits that took flood water, a kitchen that needs its own lines, or a few upstairs runs that test bad. If the original wiring is still in place across the house, or knob-and-tube turns up in several rooms, we quote the whole house too, with new breakers, balanced loads and a larger panel if the current one is full. Then you pick. First look for a tripped GFCI that may have cut other outlets, and see whether a reset breaker holds. Sound wiring under a fuse box may only need the panel swapped.',
+        body: 'We let the meter readings decide. A partial job in Reading could be the basement circuits that took flood water, a kitchen that needs its own lines, or a few upstairs runs that test bad. If the original wiring is still in place across the house, or knob-and-tube turns up in several rooms, we quote the whole house too, with new breakers, balanced loads and a larger panel if the current one is full, and then you pick. Before calling, look for a tripped GFCI that may have cut other outlets, and see whether a reset breaker holds. Where the wiring itself is sound under a fuse box, the panel may be the only thing that needs swapping.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Reading',

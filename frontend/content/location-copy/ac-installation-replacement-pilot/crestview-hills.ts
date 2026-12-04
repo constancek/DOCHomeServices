@@ -4,7 +4,7 @@ export const crestviewHills: LocationServiceCopy = {
   localParagraph:
     'Pulling an old condenser rarely turns into a rebuild in Crestview Hills. Census figures date the typical house to 1984, by which time builders here ran supply ducts and a dedicated outdoor circuit for cooling. Roughly one home in four is a condo or townhome, where outdoor units line up close together, so association rules get confirmed before anyone touches a pad. Electric heat leads the fuel mix, which turns many of these jobs into heat pump swaps. When a single part would do instead, we say so first.',
   emergencyParagraph:
-    'Heat lands hardest on grandparents, infants and anyone with breathing trouble, and roughly 21 afternoons a year hit 90F, per the National Weather Service. If something smells scorched or a breaker trips twice, leave it off. Weekends included, we usually install a replacement that day when the matching unit is stocked, and if it isn’t, we say what’s next.',
+    'Heat lands hardest on grandparents, infants and anyone with breathing trouble, and roughly 21 afternoons a year hit 90F, per the National Weather Service, so a dead air conditioner in those homes can’t wait long. If something smells scorched or a breaker trips twice, leave the unit off until we look at it. Weekends included, we usually install a replacement that day when the matching unit is stocked, and if it isn’t, we say what’s next.',
   commonIntro:
     'Townhome rows and 1980s houses in Crestview Hills tend to show these replacement signals first:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Crestview Hills, and When a Repair Will Do',
-        body: 'Start from the equipment’s history rather than the build year on the deed. Newer outdoor units with a single dead component, perhaps a swollen capacitor, a fan motor with worn bearings, a pitted contactor or one weeping flare joint, get fixed, and we say exactly that to owners in Crestview Hills. A locked compressor, a coil leaking across many tubes, service visits stacking up, or parts no distributor carries change the math. Upstairs rooms that never catch up belong on that list. Plenty of people here choose an April install over a July gamble. Both quotes go on paper, and you pick.',
+        body: 'Start from the equipment’s history rather than the build year on the deed. Newer outdoor units with a single dead component, perhaps a swollen capacitor, a fan motor with worn bearings, a pitted contactor or one weeping flare joint, get fixed, and we say exactly that to owners in Crestview Hills. A locked compressor, a coil leaking across many tubes, service visits stacking up, parts no distributor carries, or upstairs rooms that never catch up change the math. When those signs show, plenty of people here choose an April install over a July gamble. Both quotes go on paper, and you pick.',
       },
       {
         title: 'Choosing the Right New AC in Crestview Hills',
-        body: 'Matching the old nameplate can simply repeat an old sizing mistake. We run a load calculation for the actual rooms, windows and insulation, because too much capacity short-cycles, leaves corners muggy and pulls little moisture out. Duct sizing and leakage get measured. The condenser, the indoor coil and the air handler or furnace beneath it are paired as a set. In tight townhome rows we confirm clearance between neighboring units before the pad is set. With electric heat so common in Crestview Hills, a heat pump often replaces a heat pump. Old refrigerant is recovered before the unit leaves.',
+        body: 'Matching the old nameplate can simply repeat an old sizing mistake. We run a load calculation for the actual rooms, windows and insulation, because too much capacity short-cycles, leaves corners muggy and pulls little moisture out. Duct sizing and leakage get measured too, and the condenser, the indoor coil and the air handler or furnace beneath it are paired as a set. In tight townhome rows we confirm clearance between neighboring units before the pad is set. With electric heat so common in Crestview Hills, a heat pump often replaces a heat pump, and the old refrigerant is recovered before the unit leaves.',
       },
       {
         title: 'Financing a New AC in Crestview Hills',
@@ -46,7 +46,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you figure the price of a new AC in Crestview Hills?',
-        a: 'Capacity, system type, duct condition, any wiring upgrade and how easily we reach both units decide it. Swapping a heat pump on an existing pad costs less than adding cooling where none existed. After a walk-through you receive one flat figure, and financing is available if that helps.',
+        a: 'Capacity, system type, duct condition, any wiring upgrade and how easily we reach both units decide it, so swapping a heat pump on an existing pad costs less than adding cooling where none existed. After a walk-through you receive one flat figure, and financing is available if that helps.',
       },
       {
         q: 'Is repairing an older AC ever smarter than replacing it in Crestview Hills?',
@@ -54,7 +54,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Could a dead AC in Crestview Hills be replaced on the same day?',
-        a: 'Often, yes, when we have the matching unit on hand, and a typical changeout wraps up within one working day. Adding ductwork for a first-time system takes longer. If your size needs ordering, you hear that afternoon what we can arrange to keep the house livable.',
+        a: 'Often, yes, when we have the matching unit on hand, and a typical changeout wraps up within one working day. Adding ductwork for a first-time system takes longer, since the ducts have to be run before the new equipment can go in. If your size needs ordering, you hear that afternoon what we can arrange while it ships to keep the house livable in Crestview Hills.',
       },
     ],
   },

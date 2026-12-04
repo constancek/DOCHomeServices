@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dryRun: LocationServiceCopy = {
   localParagraph:
-    'Dry Run is a suburb of detached family houses built mostly from the 1970s into the 2000s, so a plumbing crisis here usually traces to a heater, a hookup or a drain, not crumbling pipe. The Census places the median build year at 1986, and owners live in very nearly every house. A tank worn down by a big household, or a hose that finally splits, can swamp a finished floor fast. We cut the supply and set a price for you to okay before repairing.',
+    'Dry Run is a suburb of detached family houses built mostly from the 1970s into the 2000s, and the Census places the median build year at 1986, with owners living in very nearly every house. Pipe that young rarely crumbles, so a plumbing crisis here usually traces to a heater, a hookup or a drain instead. A tank worn down by a big household, or a hose that finally splits, can swamp a finished floor fast, which is why our first move is cutting the supply. Once the water stops, we set a price for you to okay before any repair starts.',
   emergencyParagraph:
-    'Wastewater bubbling into the children’s tub, or a joint giving out above a carpeted room, gets pricier to undo hourly. Outside-wall pipe still cracks below freezing, newer house or not. If you smell gas, leave and dial the gas utility or 911 from the driveway. A plumber pulls in that day on most calls, Sundays too.',
+    'Wastewater bubbling into the children’s tub, or a joint giving out above a carpeted room, gets pricier to undo with every hour it runs. Pipe in an outside wall still cracks below freezing, newer house or not. If you smell gas, that comes first: leave and dial the gas utility or 911 from the driveway. For the plumbing itself, a plumber pulls in that day on most calls, Sundays too.',
   commonIntro:
     'Houses in Dry Run are almost all detached and owner-occupied, built from the 1970s on, and these four problems bring most of the urgent calls:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const dryRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dry Run Call Us for Emergency Plumbing',
     whyParagraph:
-      'Seven days a week, a licensed plumber who has cleared a background check heads to most houses here the day you call. The leak gets stopped, you see one figure that ignores the weekend, and the failed part gets replaced.',
+      'Seven days a week, a licensed plumber who has cleared a background check heads to most houses here the day you call. Stopping the leak comes first, then you see one figure that ignores the weekend, and the failed part gets replaced once you agree to it.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in a house in Dry Run?',

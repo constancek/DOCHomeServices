@@ -12,7 +12,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'Is a window enough to vent a bathroom in Amberley, or should I add a fan?',
-      a: 'Yes. A window helps in summer but does little in January, when nobody opens it. We find a duct route from the ceiling to a roof or wall vent, add a switch where you want it and wire it to code. You approve the full quote before we cut anything.',
+      a: 'Add the fan. A window helps in summer but does little in January, when nobody opens it and the steam has nowhere to go. We find a duct route from the ceiling to a roof or wall vent, add a switch where you want it and wire it to code, and you approve the full quote before we cut anything.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Amberley',
-        body: 'Moisture that goes into the attic doesn’t leave the house. It settles into the insulation, dampens the rafters and roof sheathing, and gives mold a place to start. In older houses in Amberley, we often find a fan that blows against the attic floor or into the gap between joists. We connect it to a sealed duct that ends at a roof or wall vent with a damper. For a first-floor powder room under a bedroom, we route the duct through the joists to an outside wall instead of across the attic.',
+        body: 'Moisture that goes into the attic doesn’t leave the house. It settles into the insulation, dampens the rafters and roof sheathing, and gives mold a place to start. That is what happens in many older houses in Amberley, where we often find a fan that blows against the attic floor or into the gap between joists. We fix it by connecting the fan to a sealed duct that ends at a roof or wall vent with a damper. A first-floor powder room under a bedroom has no attic to cross, so there we route the duct through the joists to an outside wall instead.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Amberley',
-        body: 'Steam, heat and grease rise each time you cook, and without a good fan they settle onto cabinets, the backsplash and the ceiling. Some range fans only filter the air and blow it back into the room, which leaves the moisture behind. We repair and replace kitchen exhaust fans and run them to an exterior vent. The kitchen stays more comfortable and surfaces stay cleaner.',
+        body: 'Steam, heat and grease rise each time you cook, and without a good fan they settle onto cabinets, the backsplash and the ceiling. Some range fans only filter the air and blow it back into the room, which leaves the moisture behind, so we repair and replace kitchen exhaust fans and run them to an exterior vent. With the steam and grease going outside, the kitchen stays more comfortable and the surfaces stay cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Exhaust Fans',

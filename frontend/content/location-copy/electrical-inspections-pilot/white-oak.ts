@@ -27,16 +27,16 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Begin with what you can do yourself. In a White Oak house a dead patio, garage, bath or kitchen receptacle usually means some GFCI tripped, sometimes one on another wall feeding it, so press every reset you can find. A breaker that dropped, went back on and stays on isn’t a problem. Nor is a fixture that just needs a fresh bulb. Get an inspection when two-slot ungrounded outlets fill most rooms, power strips and cords have replaced proper outlets, or lights waver on more than one circuit. Buying a 1960s ranch with no record of electrical updates is another good reason.',
+        body: 'Begin with what you can do yourself. In a house in White Oak, a dead patio, garage, bath or kitchen receptacle usually means some GFCI tripped, sometimes one on another wall feeding it, so press every reset you can find. A breaker that dropped, went back on and stays on isn’t a problem, and neither is a fixture that just needs a fresh bulb. Get an inspection when two-slot ungrounded outlets fill most rooms, power strips and cords have replaced proper outlets, or lights waver on more than one circuit. Buying a 1960s ranch with no record of electrical updates is another good reason.',
       },
       {
         title: 'Inspection, Repair or Rewire in White Oak?',
-        body: 'What we find decides it, not the 1968 median. Loose connections, a worn breaker, a sink with no GFCI protection: those are repairs, usually done in one visit. A small original panel now feeding central air, a dryer and a home office can be undersized, and then a panel replacement is the honest answer. Rewiring the whole house rarely comes up here; we price it only if old wiring turns up throughout, and we show it beside the spot repairs. You get the report and choose, and nobody has to hire us for the repairs.',
+        body: 'What we find decides it, not the 1968 median. Loose connections, a worn breaker or a sink with no GFCI protection are repairs, usually done in one visit. A small original panel now feeding central air, a dryer and a home office can be undersized, and then a panel replacement is the honest answer. Rewiring the whole house rarely comes up here, so we price it only if old wiring turns up throughout, and we show it beside the spot repairs. You get the report and choose, and nobody has to hire us for the repairs.',
       },
     ],
     whyTitle: 'Why White Oak Homeowners and Landlords Call Us',
     whyParagraph:
-      'In White Oak, 70.9% of homes are owner-occupied and the rest are rentals, in houses and apartment buildings. Whoever books gets a licensed, insured electrician who has passed a background check and a drug test.',
+      'In White Oak, 70.9% of homes are owner-occupied and the rest are rentals, in houses and apartment buildings. Whether the person booking is an owner or a landlord, they get a licensed, insured electrician who has passed a background check and a drug test.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in White Oak?',

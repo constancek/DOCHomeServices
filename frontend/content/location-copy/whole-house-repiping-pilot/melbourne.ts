@@ -31,7 +31,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Melbourne',
-        body: 'What we find during the walk-through decides it. Our plumber follows each line through the house and judges its condition, not only the spot that dripped. Corrosion spread across most runs, or pipe made of an outdated material, makes full replacement the better buy over time. A single failed stretch surrounded by sound pipe gets mended on its own. Opening a kitchen or bathroom for a remodel is a good occasion to go further. The scope and price arrive in writing, and we pull the permit where code requires one.',
+        body: 'What we find during the walk-through decides it. Our plumber follows each line through the house and judges its condition, not only the spot that dripped. Corrosion spread across most runs, or pipe made of an outdated material, makes full replacement the better buy over time, while a single failed stretch surrounded by sound pipe gets mended on its own. Timing plays a part too, since opening a kitchen or bathroom for a remodel is a good occasion to go further while the walls are already open. Either way, the scope and price arrive in writing, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Melbourne',
@@ -44,7 +44,7 @@ export const melbourne: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which symptoms suggest a house in Melbourne needs repiping?',
-        a: 'Leaks that wander from room to room, rusty or amber water, poor flow at more than one faucet, banging in the walls and scaly corrosion on exposed steel. One by itself may just be a repair. Several at once in a house this old usually point to the whole supply system.',
+        a: 'The signs are leaks that wander from room to room, rusty or amber water, poor flow at more than one faucet, banging in the walls and scaly corrosion on exposed steel. One by itself may just be a repair, but several at once in a house this old usually point to the whole supply system.',
       },
       {
         q: 'Do we go without running water during a repipe in Melbourne?',
@@ -52,7 +52,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'What goes into the price of a repipe in Melbourne?',
-        a: 'House size, the count of sinks, tubs, toilets and appliances, and copper versus PEX. We never guess a number over the phone. After seeing the plumbing, our plumber writes the figure down, you approve it before any work, and financing is offered.',
+        a: 'House size, the count of sinks, tubs, toilets and appliances, and copper versus PEX set it. A phone number would only be a guess, so we never give one. After seeing the plumbing, our plumber writes the figure down, you approve it before any work, and financing is offered.',
       },
     ],
   },

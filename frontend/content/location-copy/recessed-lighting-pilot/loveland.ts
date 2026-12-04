@@ -31,7 +31,7 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Loveland',
-        body: 'Plenty of rooms in Loveland have one bright spot beneath a fan or dome and dim corners everywhere else. Try a fresh bulb, the wall switch and the breaker, and confirm the dimmer says LED on it. If the gloom stays, we ask how the room is used, look at what the ceiling is built from, lay out the cans, pick housings, wire them, mount each one and check the brightness. Too much distance between cans paints dark bands across the floor, and too little floods the room and flattens it. Our layout follows where you cook, sit and walk.',
+        body: 'Plenty of rooms in Loveland have one bright spot beneath a fan or dome and dim corners everywhere else. Before calling, try a fresh bulb, the wall switch and the breaker, and confirm the dimmer says LED on it. If the gloom stays, the room needs more light sources, and we start by asking how it is used and looking at what the ceiling is built from. Then we lay out the cans, pick housings, wire them, mount each one and check the brightness. Spacing is where layouts go wrong: too much distance between cans paints dark bands across the floor, and too little floods the room and flattens it, so ours follows where you cook, sit and walk.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Loveland',
@@ -39,7 +39,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Loveland',
-        body: 'In an open kitchen in Loveland, LED cans throw clean light straight onto the counters. They run on a fraction of what old bulbs used and keep going for years. Down in a finished basement, they brighten the whole space with nothing dangling. A hallway gets a steady line of light, and a bathroom gets a damp-listed trim. Accent cans over a mantel or bookcase are simple to add on the same visit.',
+        body: 'In an open kitchen in Loveland, LED cans throw clean light straight onto the counters, run on a fraction of what old bulbs used and keep going for years. Down in a finished basement, they brighten the whole space with nothing dangling to catch a head. A hallway gets a steady line of light, a bathroom gets a damp-listed trim, and accent cans over a mantel or bookcase are simple to add on the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Recessed Lighting',

@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'Cheviot is a small city just west of Westwood, and its pipe failures mostly come down to what plumbers installed when the houses were new. The Census places the median home at 1946, with close to half dating from 1939 or before, so threaded galvanized water lines and hub-jointed cast-iron drains are what we expect to open up. About one home in eight is a two-family, where one burst can wet two kitchens. Before a saw touches anything, you sign off on a fixed written figure.',
   emergencyParagraph:
-    'When a water line lets go, it keeps dumping into the plaster and subfloor until the main is turned off. Lingering wet brings mold, roughest on anyone with asthma. The average January low near 23°F is plenty to crack a line against an exterior wall. Most burst-pipe calls in Cheviot get a plumber that same day, Saturdays and Sundays too.',
+    'When a water line lets go, it keeps dumping into the plaster and subfloor until the main is turned off, and the lingering wet brings mold, roughest on anyone with asthma. The average January low near 23°F is plenty to crack a line against an exterior wall, and when one splits, most burst-pipe calls in Cheviot get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'These four symptoms tend to show first in the older houses and two-families of Cheviot.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         q: 'How many years do old water and drain pipes in Cheviot hold out?',
-        a: 'Material decides it. As rough guides, cast iron drain lines commonly reach 50 to 75 years, clay pipe 50 to 60 years and copper often 50 to 80 years, while plain galvanized steel quits well before any of those and PVC may outlive them all. Original 1940s galvanized has used up its time.',
+        a: 'Material decides it. As rough guides, cast iron drain lines commonly reach 50 to 75 years, clay pipe 50 to 60 years and copper often 50 to 80 years, and PVC may outlive them all. Plain galvanized steel quits well before any of those, so original 1940s galvanized has already used up its time.',
       },
     ],
   },

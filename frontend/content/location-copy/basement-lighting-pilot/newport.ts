@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Under an old house in Newport, the first question is what the joists hide. Census figures say close to half the housing here went up in 1939 or earlier, which usually means a cellar with rubble-stone or brick walls, beams low enough to duck, old porcelain sockets nailed to the timbers. Most homes are rented and apartments make up a big share, so this is written for whoever owns the house or townhouse with the basement. We read the ceiling and the circuit, then you hear a fixed figure.',
+    'Under an old house in Newport, the first question is what the joists hide. Census figures say close to half the housing here went up in 1939 or earlier, which usually means a cellar with rubble-stone or brick walls, beams low enough to duck and old porcelain sockets nailed to the timbers. Most homes are rented and apartments make up a big share, so this is written for whoever owns the house or townhouse with the basement. We read the ceiling and the circuit, then you hear a fixed figure.',
   commonIntro:
     'Calls from Newport usually start with one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Newport',
-        body: 'Flush lighting is what turns a cramped cellar in Newport into a usable room. Recessed housings tuck up between the joists, so the headroom stays and brightness falls evenly across the floor rather than in one hot circle. LED suits a closed basement. It holds steady, draws far less than the incandescent bulbs it replaces and adds hardly any warmth to the air. We begin with what you want the room to do, then judge the beam height and floor plan, pick spots, plan the wiring, install, test and check the result against code. When a single light quits, look at the bulb, the wall switch and the breaker first.',
+        body: 'Flush lighting is what turns a cramped cellar in Newport into a usable room. Recessed housings tuck up between the joists, so the headroom stays and brightness falls evenly across the floor rather than in one hot circle. LED suits a closed basement because it holds steady, draws far less than the incandescent bulbs it replaces and adds hardly any warmth to air that has nowhere to go. We begin with what you want the room to do, then judge the beam height and floor plan, pick spots, plan the wiring, install, test and check the result against code. Once the lights are in, a single fixture that quits is usually something simple, so look at the bulb, the wall switch and the breaker first.',
       },
       {
         title: 'Basement Lighting Layouts in Newport',
-        body: 'Many basements in Newport are chopped up by beams, posts and an old chimney base, which is why one fixture never does the whole job. Layers help. We set recessed lights wherever the ceiling leaves room, hang a task light above the washtub or bench, and run LED strip under the shelving so the canned goods are easy to find. A finished den for guests or a TV gets warmer accent light near the seating. Exposed joists wire up fast, while plaster, drywall or a grid ceiling means working above it or opening it in places. Most installs are done within a day.',
+        body: 'Many basements in Newport are chopped up by beams, posts and an old chimney base, which is why one fixture never does the whole job and layered light works better. We set recessed lights wherever the ceiling leaves room, hang a task light above the washtub or bench, and run LED strip under the shelving so the canned goods are easy to find. A finished den for guests or a TV gets warmer accent light near the seating. Exposed joists wire up fast, while plaster, drywall or a grid ceiling means working above it or opening it in places, though most installs are still done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Newport',
@@ -44,7 +44,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the cost of basement lighting in Newport?',
-        a: 'After a walk through the cellar you get one flat number, ahead of any work. How many lights, where they hang, exposed timbers or a covered ceiling, and any breaker we add decide it. Low beams or old walls sometimes add labor, and we flag that in the quote. Financing is open to qualifying homeowners.',
+        a: 'After a walk through the cellar you get one flat number, ahead of any work. It depends on how many lights, where they hang, exposed timbers or a covered ceiling, and any breaker we add, and because low beams or old walls sometimes add labor, we flag that in the quote. Financing is open to qualifying homeowners.',
       },
       {
         q: 'Can a basement in Newport be relit in a single visit?',

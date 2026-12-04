@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Kenwood',
-        body: 'A panel that has gained circuits since the 1960s may have no good position left for the protector. If it’s crowded or worn out, replacing it would come first, and whether to do that is your decision. We work to code and the maker’s instructions. Sycamore Township is covered by Inspection Bureau, Inc. (IBI) for electrical permits and inspections, so we file with them and meet their inspector.',
+        body: 'A panel that has gained circuits since the 1960s may have no good position left for the protector. If it’s crowded or worn out, replacing it would come first, and whether to do that is your decision. Once there’s a proper spot, we install to code and the maker’s instructions. Sycamore Township is covered by Inspection Bureau, Inc. (IBI) for electrical permits and inspections, so we file with them and meet their inspector.',
       },
     ],
     whyTitle: 'Why Owners in Kenwood Choose Us for Surge Protection',

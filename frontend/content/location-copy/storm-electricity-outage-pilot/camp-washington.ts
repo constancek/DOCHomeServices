@@ -14,7 +14,7 @@ export const campWashington: LocationServiceCopy = {
     },
     {
       q: 'I own a double in Camp Washington. Do both meters get repaired at once?',
-      a: 'If both were damaged, yes, in one visit, each photographed and itemised for the insurer. If only one side was hit, we repair that side and check the shared parts, the mast and the weatherhead, before the utility reconnects the building.',
+      a: 'If both were damaged, yes, in one visit, each photographed and itemized for the insurer. If only one side was hit, we repair that side and check the shared parts, the mast and the weatherhead, before the utility reconnects the building.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Camp Washington',
-        body: 'Across the street the lights are back, and your building in Camp Washington is still dark from the basement up. The utility’s crew has been and gone, having set right its poles, the drop to the building and the meter. The owner is responsible for the weatherhead, the mast, the meter base and the panel behind them. No crew will connect to a meter base hanging off the brick or a mast bent back, so the building waits. We photograph the damage and rebuild it, the city’s electrical inspector, Inspection Bureau, Inc. (IBI), checks it, and we send the utility the release it needs.',
+        body: 'Across the street the lights are back, and your building in Camp Washington is still dark from the basement up. The utility’s crew has been and gone, having set right its poles, the drop to the building and the meter, but its work stops there. The owner is responsible for the weatherhead, the mast, the meter base and the panel behind them, and no crew will connect to a meter base hanging off the brick or a mast bent back, so the building waits on those repairs. We photograph the damage and rebuild it, the city’s electrical inspector, Inspection Bureau, Inc. (IBI), checks it, and we send the utility the release it needs.',
       },
       {
         title: 'Storm Safety Before the Repair in Camp Washington',
-        body: 'In Camp Washington, a fallen wire across a sidewalk or a back lot counts as live until the utility’s crew says otherwise. Tenants, kids and pets keep their distance, nobody tugs branches off it, and somebody rings 911 and the utility straight away. A generator has to sit outdoors, clear of windows, doors and any basement stairwell, with cords run to the fridge. Plugged into a socket or the building’s panel without a transfer switch, it puts current back on the street and can kill the lineman fixing it. A main breaker that trips twice gets left alone. Tell us about the meter or mast before sweeping.',
+        body: 'In Camp Washington, a fallen wire across a sidewalk or a back lot counts as live until the utility’s crew says otherwise. Tenants, kids and pets keep their distance, nobody tugs branches off it, and somebody rings 911 and the utility straight away. If the outage drags on and a generator comes out, it has to sit outdoors, clear of windows, doors and any basement stairwell, with cords run to the fridge. Plugged into a socket or the building’s panel without a transfer switch, it puts current back on the street and can kill the lineman fixing it. Inside, a main breaker that trips twice gets left alone. Tell us about the meter or mast before sweeping up, so we see the damage as the storm left it.',
       },
       {
         title: 'Surge Damage After a Storm in Camp Washington',
@@ -50,7 +50,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'What will the insurer need after storm damage in Camp Washington?',
-        a: 'Before any work, the adjuster wants a photo of each damaged meter and of the mast, and a bill that lists parts and labour unit by unit. Storm damage on the owner’s side is claimed through the building’s insurer, not the utility. Financing is available to qualifying homeowners who own a double or a house here.',
+        a: 'Before any work, the adjuster wants a photo of each damaged meter and of the mast, and a bill that lists parts and labor unit by unit. Storm damage on the owner’s side is claimed through the building’s insurer, not the utility. If the claim leaves a gap, financing is available to qualifying homeowners who own a double or a house here.',
       },
       {
         q: 'How soon can you come to Camp Washington after a storm?',

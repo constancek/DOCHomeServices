@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'California calls are mostly a crusted faucet, a toilet that hisses or a stiff shower valve in a house from the postwar decades. Census figures place the median home at 1968, nearly every home is a detached single house, and close to nine in ten belong to the people living in them. When the Ohio climbs, low basements by the river can take water, which is rough on washer valves and the main shutoff. We name the worn part, and you approve a fixed figure before we start.',
+    'Calls in California are mostly a crusted faucet, a toilet that hisses or a stiff shower valve in a house from the postwar decades. Census figures place the median home at 1968, nearly every home is a detached single house, and close to nine in ten belong to the people living in them. The river adds its own wear: when the Ohio climbs, low basements by the river can take water, which is rough on washer valves and the main shutoff. Whatever has failed, we name the worn part, and you approve a fixed figure before we start.',
   emergencyParagraph:
-    'Down by the Little Miami, a burst toilet tube or a tank that won’t stop filling sends water across the tile and through the room beneath, worse every hour. Turn the house valve off and help older family past the wet patch. After the first freeze, near October 25 per the National Weather Service, exterior-wall pipes can freeze.',
+    'Down by the Little Miami, a burst toilet tube or a tank that won’t stop filling sends water across the tile and through the room beneath, and it gets worse every hour. Turn the house valve off first, then help older family past the wet patch. Cold brings its own risk, because after the first freeze, near October 25 per the National Weather Service, pipes on exterior walls can freeze too.',
   commonIntro:
     'These warning signs come up most often in the houses between the Little Miami and the Ohio in California.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in California',
-        body: 'Hard water steers much of the work in California. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, which crusts faucet cartridges and toilet fill valves until they weep or hiss. Houses built in the 1960s and 1970s also hang on to original tub valves and stop valves that have seized. We rebuild tanks, change cartridges, refit tub and shower trim and sort out thin pressure. Washer connections in the basement come up too. Stock parts ride in the van, so most calls wrap up on one stop, and you see the crusted part we pulled.',
+        body: 'Hard water steers much of the work in California. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, which crusts faucet cartridges and toilet fill valves until they weep or hiss. Houses built in the 1960s and 1970s also hang on to original tub valves and stop valves that have seized. So we rebuild tanks, change cartridges, refit tub and shower trim and sort out thin pressure, and washer connections in the basement come up on many of the same calls. Stock parts ride in the van, so most calls wrap up on one stop, and you see the crusted part we pulled.',
       },
       {
         title: 'Plumbing Leak Repair in California',
@@ -37,7 +37,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in California',
-        body: 'If one sink near the river has gone weak, mineral grit in the aerator screen is the first thing we rinse out. If the whole house has gone weak, the service line from the street gets a pressure test. Repeat backups get a look at the trap, then further into the drain line. A yearly once-over finds a crusted fill valve or a seeping stop long before a ceiling shows it.',
+        body: 'If one sink near the river has gone weak, mineral grit in the aerator screen is the first thing we rinse out, but if the whole house has gone weak, the service line from the street gets a pressure test instead. Repeat backups get a look at the trap first, then further into the drain line. Between problems, a yearly once-over finds a crusted fill valve or a seeping stop long before a ceiling shows it.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing jobs do you handle in California?',
-        a: 'Toilets that hiss or rock, faucets that weep, slow kitchen and bath drains, weak pressure, scaled shower valves, hidden seeps and laundry or dishwasher hookups. With hard water in houses from the 1960s, crusted cartridges and fill valves are the parts we swap most in this neighbourhood.',
+        a: 'We handle toilets that hiss or rock, faucets that weep, slow kitchen and bath drains, weak pressure, scaled shower valves, hidden seeps and laundry or dishwasher hookups. Hard water runs through houses from the 1960s here, so crusted cartridges and fill valves are the parts we swap most in this neighborhood.',
       },
       {
         q: 'How do you set the price of plumbing work in California?',

@@ -31,11 +31,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spring service earns its keep on a system no one has touched since closing, in a house you just bought, or where the basement drain or pump has started leaking. A new click or hum, a loft that won’t cool, or a house you rent out are good reasons as well. If we serviced it in the past year and it behaves, wait. A unit that has quit cooling or iced over is a job for AC Repair. A system we’ve already advised replacing is better served by AC Installation & Replacement. Window units aren’t worth a visit. Mulch kept off the condenser and clean filters are the homeowner’s share.',
+        body: 'Spring service earns its keep on a system no one has touched since closing, in a house you just bought, or where the basement drain or pump has started leaking. A new click or hum, a loft that won’t cool, or a house you rent out are good reasons as well. If we serviced it in the past year and it behaves, wait. Some problems belong to a different service: a unit that has quit cooling or iced over is a job for AC Repair, and a system we’ve already advised replacing is better served by AC Installation & Replacement. Window units aren’t worth a visit. Between visits, keeping mulch off the condenser and the filters clean is the homeowner’s share.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Maineville',
-        body: 'More homes in Maineville heat with electricity than gas, 52.6% of them, so heat pumps are probably common, though that share also counts electric furnaces. A heat pump cools all summer and heats all winter, which is why it gets two visits, spring and fall, with its defrost controls tested before cold weather. Central air on a gas furnace only needs spring. Our Heat Pumps page has more.',
+        body: 'More homes in Maineville heat with electricity than gas, 52.6% of them, so heat pumps are probably common, though that share also counts electric furnaces. A heat pump cools all summer and heats all winter, which is why it gets two visits, spring and fall, with its defrost controls tested before cold weather. Central air on a gas furnace only runs in the warm months, so it needs just the spring visit. Our Heat Pumps page goes further into that equipment.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How often does a heat pump or AC need servicing?',
-        a: 'Central air needs us once a year, each spring, before the hot weather. A heat pump works in both seasons and needs a spring and a fall visit. The National Weather Service gives Cincinnati a normal July high of 86F, which is why spring is the time to have it done.',
+        a: 'Central air needs us once a year, each spring, before the hot weather. A heat pump heats as well as cools, so it works in both seasons and needs a spring and a fall visit. Spring timing matters because the National Weather Service gives Cincinnati a normal July high of 86F, and a system checked before that heat arrives is ready for it.',
       },
       {
         q: 'Which AC maintenance can I do without a technician?',

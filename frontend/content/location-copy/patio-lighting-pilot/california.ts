@@ -35,7 +35,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in California',
-        body: 'With no exterior outlet near the seating, we bring out a fresh circuit through a soffit or under a sliver of sod, and you see that cost first. Indoor control means a toggle by the door. GFCI covers each run, and every splice closes inside a sealed box. Electrical permits here go through Inspection Bureau, Inc. (IBI), and we pull the permit where one is needed.',
+        body: 'With no exterior outlet near the seating, we bring out a fresh circuit through a soffit or under a sliver of sod, and you see that cost first. That new circuit can be run to a toggle just inside the door, so the lights are controlled from indoors. GFCI covers each run, and every splice closes inside a sealed box. Electrical permits here go through Inspection Bureau, Inc. (IBI), and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Patio Lighting',

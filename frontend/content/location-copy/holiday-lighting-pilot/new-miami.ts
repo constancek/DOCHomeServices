@@ -35,7 +35,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in New Miami',
-        body: 'Before hanging a thing, we divide the draw over several circuits, keep GFCI protection on every outside run and seal joints with weather-rated fittings so the display stays bright. If a stretch goes black, hit the GFCI reset and check the breaker, and unplug any string with a split socket or a warm plug. We handle repairs mid-season, and teardown is dated at signup.',
+        body: 'Before hanging a thing, we divide the draw over several circuits, keep GFCI protection on every outside run and seal joints with weather-rated fittings so the display stays bright. Even so, a stretch can go black mid-season. When it does, hit the GFCI reset and check the breaker, and unplug any string with a split socket or a warm plug. If that doesn’t bring it back, we handle repairs mid-season, and the teardown is dated at signup so the lights come down on time.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Why hire a pro for holiday lights in New Miami?',
-        a: 'Nobody in the household climbs in December, and the display disappears in January without anyone giving it a thought. Circuit and GFCI planning come with the layout, so the porch plug stops tripping each evening.',
+        a: 'Hiring us means nobody in the household climbs in December, and the display disappears in January without anyone giving it a thought. The layout also comes with circuit and GFCI planning, so the porch plug stops tripping each evening once the lights are up.',
       },
     ],
   },

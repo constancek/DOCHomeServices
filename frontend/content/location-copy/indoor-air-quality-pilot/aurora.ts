@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, old riverfront houses sit beside mid-century ones. The Census median house dates to 1952, and more than one in five homes are in buildings of two to four units. The old houses run drafty, with low basements near the Ohio River that hold moisture and ducts that carry dust between rooms. In small multi-unit buildings and other rentals, the owner decides on equipment. We test first, agree a price before anything is fitted, and we’ll say so if a new filter is the whole answer.',
+    'In Aurora, old riverfront houses sit beside mid-century ones, with the Census median house dating to 1952 and more than one in five homes in buildings of two to four units. The old houses run drafty, with low basements near the Ohio River that hold moisture and ducts that carry dust between rooms. In small multi-unit buildings and other rentals, the owner decides on equipment. Whoever makes that call, we test first, agree a price before anything is fitted, and we’ll say so if a new filter is the whole answer.',
   commonIntro:
     'In Aurora, most calls start with one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth it in an old river house when a child wheezes at night, the basement never quite smells dry, a beagle sheds on every rug, dust is back on the mantel within days, or January air splits your knuckles. It isn’t for a filter caked with lint, so slide a fresh one in and give it a week. A single stuffy attic bedroom may just want a portable unit. If old flood water or a dripping pipe is feeding mold, the source gets dealt with first. A gas smell or carbon monoxide alarm is an emergency. Between visits, change dirty filters and keep returns clear.',
+        body: 'Equipment is worth it in an old river house when a child wheezes at night, the basement never quite smells dry, a beagle sheds on every rug, dust is back on the mantel within days, or January air splits your knuckles. It isn’t the fix for a filter caked with lint, so slide a fresh one in and give it a week first, and a single stuffy attic bedroom may just want a portable unit. If old flood water or a dripping pipe is feeding mold, the source gets dealt with before any equipment goes in. A gas smell or carbon monoxide alarm is another matter and counts as an emergency. Between visits, change dirty filters and keep returns clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Aurora',
-        body: 'Along this stretch of the Ohio, summers turn muggy and winters dry out once the furnace starts. Low riverfront basements hold damp air, and a dehumidifier wired into the furnace and AC draws it out through the warm months and helps stop mildew. A humidifier reverses that job in winter. Filtration at the air handler treats the air in each room on the ducts, eliminating germs and lingering odors.',
+        body: 'Along this stretch of the Ohio, summers turn muggy and winters dry out once the furnace starts, so the air needs different help in each season. Low riverfront basements hold damp air, and a dehumidifier wired into the furnace and AC draws it out through the warm months and helps stop mildew. In winter a humidifier reverses that job, putting back the moisture the furnace dries out. Year round, filtration at the air handler treats the air in each room on the ducts, eliminating germs and lingering odors.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Indoor Air Quality',

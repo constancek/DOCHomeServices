@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the city’s largest neighborhood, and most of it was built after 1940, so boilers aren’t the norm here. Census figures put 20.1% of homes at 1939 or earlier, and 48.4% heat with electricity. Where we do find boilers is in those older houses and in apartment buildings that run one boiler for the whole building. Homes with ducts belong with our furnace repair team. For radiator systems, we diagnose the fault and quote it before work starts.',
+    'Westwood is the city’s largest neighborhood, and most of it was built after 1940, so boilers aren’t the norm here. Census figures put 20.1% of homes at 1939 or earlier, and 48.4% heat with electricity. Where we do find boilers is in those older houses and in apartment buildings that run one boiler for the whole building. If your home has ducts and vents rather than radiators, the heat comes from a furnace, and our furnace repair team is the right crew to send. For radiator systems, we diagnose the fault and quote it before work starts.',
   emergencyParagraph:
     'When Westwood drops toward a normal January low of about 23F (NOAA, CVG), a building with a dead boiler can leave dozens of households cold, and babies, older residents and anyone sick feel it first. Radiator pipes can also be at risk if a cold snap drags on. Most calls get a technician the same day, weekends included.',
   commonIntro:

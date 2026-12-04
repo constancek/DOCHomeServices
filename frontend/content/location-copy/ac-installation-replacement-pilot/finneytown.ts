@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'Finneytown is mostly single houses from the postwar years. Census figures put the median house at 1959, and 52.5% went up between 1940 and 1959, usually with a gas furnace in the basement and ducts meant for heat. Central air was bolted onto that furnace later, with the coil sitting on top and the condenser along the side of the house. Replacing it is normally a clean swap. You see one price before we unhook anything, and a repair gets quoted when that’s enough.',
+    'Finneytown is mostly single houses from the postwar years. Census figures put the median house at 1959, and 52.5% went up between 1940 and 1959, usually with a gas furnace in the basement and ducts meant for heat. Central air was bolted onto that furnace later, with the coil sitting on top and the condenser along the side of the house. Because that layout is so familiar, replacing it is normally a clean swap. You see one price before we unhook anything, and when a repair is enough, that gets quoted instead.',
   emergencyParagraph:
-    'The National Weather Service averages about 21 days a year at or above 90F. A ranch with a dead air conditioner gets stuffy by lunch, which hits older parents, children and anyone with breathing trouble hardest. Leave a breaker that keeps tripping off. We can usually replace that same afternoon if the unit is stocked, weekends too.',
+    'The National Weather Service averages about 21 days a year at or above 90F, and on those days a ranch with a dead air conditioner gets stuffy by lunch, which hits older parents, children and anyone with breathing trouble hardest. If the breaker keeps tripping, leave it off rather than resetting it again. We can usually replace that same afternoon if the unit is stocked, weekends too.',
   commonIntro:
     'Most air conditioners in Finneytown sit on top of a basement furnace, and these are the signs one is ready to be replaced:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Finneytown',
-        body: 'Load comes first. We add up what the house soaks up through its roof, walls and windows on a hot Cincinnati afternoon, then pick a size, because an oversized unit cycles on and off and the air never dries out. Duct runs in 1950s houses were drawn for a furnace, so we measure whether they move enough air for cooling. The new condenser is paired with a coil that fits the furnace below it and the blower inside, and it sits level on its pad. Hamilton County handles the permit, and the old unit and its refrigerant go with us.',
+        body: 'Load comes first. We add up what the house soaks up through its roof, walls and windows on a hot Cincinnati afternoon, then pick a size, because an oversized unit cycles on and off and the air never dries out. The ducts get the same scrutiny: runs in 1950s houses were drawn for a furnace, so we measure whether they move enough air for cooling. The new condenser is paired with a coil that fits the furnace below it and the blower inside, and it sits level on its pad. Hamilton County handles the permit, and the old unit and its refrigerant go with us.',
       },
       {
         title: 'Financing a New AC in Finneytown',
-        body: 'The AC rarely picks a convenient month to die, so financing is on the table. Approval comes back with a credit decision on the spot, and paying ahead carries no penalty. The flat price is settled before anything is unhooked, so the swap doesn’t wait for fall. We bring it up at the quote and leave the choice with you, and nobody leans on you to sign.',
+        body: 'The AC rarely picks a convenient month to die, so financing is on the table, with a credit decision on the spot at approval and no penalty for paying ahead. Because the flat price is settled before anything is unhooked, the swap doesn’t have to wait for fall. We bring financing up at the quote and leave the choice with you, and nobody leans on you to sign.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for AC Installation',
     whyParagraph:
-      'We’ve put new cooling on a lot of basement furnaces in Springfield Township. Each technician is licensed, insured and background-checked, you approve the flat price first, and if the work isn’t right, you don’t pay.',
+      'We’ve put new cooling on a lot of basement furnaces in Springfield Township, and every one of those jobs runs the same way: a licensed, insured and background-checked technician, a flat price you approve first, and no charge if the work isn’t right.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced in Finneytown?',
-        a: 'We look first, then give a single flat price that you approve before anything is disconnected. What moves it is the capacity needed, the kind of system, the condition of the basement ducts, any wiring or panel work, and how tight the side yard is. Adding ducts costs extra. Financing is available.',
+        a: 'We look first, then give a single flat price that you approve before anything is disconnected. What moves it is the capacity needed, the kind of system, the condition of the basement ducts, any wiring or panel work, and how tight the side yard is. If the house needs ducts added, that costs extra, and financing is available to spread the total.',
       },
       {
         q: 'Is our AC worth repairing, or should we replace it?',

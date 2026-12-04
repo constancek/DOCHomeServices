@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A dead bathroom outlet in a Crescent Springs unit is usually a GFCI that tripped somewhere else, often in the kitchen or on the patio. Press reset on each one. A breaker that trips once and holds after you reset it is not a reason to call, and neither is a lamp plugged into a switched outlet. Call when breakers trip on several circuits, lights dim hard when the heat comes on, or extension cords are doing the job of wiring. For a newer place where the buyer’s home inspector found nothing, you probably don’t need us.',
+        body: 'A dead bathroom outlet in a unit in Crescent Springs is usually a GFCI that tripped somewhere else, often in the kitchen or on the patio, so press reset on each one. A breaker that trips once and holds after you reset it is not a reason to call, and neither is a lamp plugged into a switched outlet. Call when breakers trip on several circuits, lights dim hard when the heat comes on, or extension cords are doing the job of wiring. For a newer place where the buyer’s home inspector found nothing, you probably don’t need us.',
       },
       {
         title: 'Inspection, Repair or Rewire in Crescent Springs?',

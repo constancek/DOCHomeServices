@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Hallway globes that chew through bulbs bring most LED calls in Spring Grove Village, the neighbourhood known as Winton Place until 2007. Census figures count 970 homes, with 519 built by 1939 and 641 standing detached, along streets like Winton Road, McMakin and Derby. Those older ceilings often hold enclosed fittings that trap heat, sockets gone loose and wall controls meant for filament lamps. With 353 of 881 occupied homes rented, landlords call as often as owners. We inspect, explain, then fix a price.',
+    'Hallway globes that chew through bulbs bring most LED calls in Spring Grove Village, the neighborhood known as Winton Place until 2007. Census figures count 970 homes, with 519 built by 1939 and 641 standing detached, along streets like Winton Road, McMakin and Derby. Those older ceilings often hold enclosed fittings that trap heat, sockets gone loose and wall controls meant for filament lamps, any of which can shorten a bulb’s life. With 353 of 881 occupied homes rented, landlords call as often as owners, and each gets the same visit: we inspect, explain, then fix a price.',
   commonIntro:
     'Houses from before 1940 line most streets in Spring Grove Village, and the LED work they need usually starts with one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Spring Grove Village',
-        body: 'Owners in Spring Grove Village usually go LED to stop climbing a ladder every month and to get light that holds steady. Old filament bulbs wasted most of their power as heat, whereas a diode produces light straight from current in a semiconductor, so it runs cool, needs less electricity and lasts far longer. Warm diode lamps also suit the vintage glass many of these houses kept. Swap a lamp and check the breaker and switch before ringing. Our visit covers each room, fitting choices and positions, the circuit plan, installation, a brightness check and a code check.',
+        body: 'Owners in Spring Grove Village usually go LED to stop climbing a ladder every month and to get light that holds steady. Old filament bulbs wasted most of their power as heat, whereas a diode produces light straight from current in a semiconductor, so it runs cool, needs less electricity and lasts far longer. Warm diode lamps also suit the vintage glass many of these houses kept. If an existing light goes out, swap the lamp and check the breaker and switch before ringing us. When we do come, the visit covers each room, fitting choices and positions, the circuit plan, installation, a brightness check and a code check.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Spring Grove Village',
-        body: 'In Spring Grove Village, most diode trouble starts at a dimmer made for heavy filament lamps, which stutters and buzzes once it carries a lighter LED load. Fitting an LED-rated replacement is a brief, ordinary job. Century-old houses can also need brittle cable, worn switches or loose fittings modernised to current code, and a kitchen strip or basement cans sometimes need a fresh circuit. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits inside the city, and we file one when the work calls for it. Wiring costs are agreed with you first.',
+        body: 'In Spring Grove Village, most diode trouble starts at a dimmer made for heavy filament lamps, which stutters and buzzes once it carries a lighter LED load, and fitting an LED-rated replacement is a brief, ordinary job. The wiring behind the dimmer can be another matter. Century-old houses can need brittle cable, worn switches or loose fittings modernized to current code, and a kitchen strip or basement cans sometimes need a fresh circuit. When the work calls for a permit, we file one with Inspection Bureau, Inc. (IBI), which reviews and inspects electrical permits inside the city. Any wiring costs are agreed with you first.',
       },
       {
         title: 'LED Color Temperature by Room in Spring Grove Village',
-        body: 'In Spring Grove Village, front rooms and bedrooms look right near 2700K, matching the glow those old glass shades were made for. A bathroom or kitchen wants something crisper, and in the kitchen a high-CRI lamp keeps bread golden rather than beige. A cellar workbench can take bright cool white. Put LED-rated dimmers on the rooms you sit in after dark.',
+        body: 'In Spring Grove Village, front rooms and bedrooms look right near 2700K, matching the glow those old glass shades were made for. Rooms where you work want something crisper, so a bathroom or kitchen gets a brighter tone, and in the kitchen a high-CRI lamp keeps bread golden rather than beige. A cellar workbench can take bright cool white. Whatever the color, put LED-rated dimmers on the rooms you sit in after dark so they can come down in the evening.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const springGroveVillage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the cost of LED in Spring Grove Village?',
-        a: 'LED fittings are cheap today, so the money goes on labour and wiring, like adding a circuit, cutting in cans, feeding a cabinet strip or changing a dimmer. The flat figure comes before work and reflects how many lights, how difficult the old plaster makes it and which lighting type. Financing is offered to qualifying homeowners.',
+        a: 'LED fittings are cheap today, so the money goes on labor and wiring, like adding a circuit, cutting in cans, feeding a cabinet strip or changing a dimmer. The flat figure comes before work and reflects how many lights, how difficult the old plaster makes it and which lighting type you choose. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Why do diode lamps flicker on my old parlour dimmer?',
@@ -52,7 +52,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         q: 'What LED colour should each room of my house get?',
-        a: 'Living rooms and bedrooms suit 2700K warmth. Kitchens and baths sit nicely at 3000K, with high colour rendering at the counter. Cellars with a workbench and garages can go cooler. Houses this old in Spring Grove Village usually look most at home with warm light in the main rooms.',
+        a: 'Living rooms and bedrooms suit 2700K warmth, while kitchens and baths sit nicely at 3000K, with high color rendering at the counter where you prep food. Cellars with a workbench and garages can go cooler, since those are work spaces. In houses this old in Spring Grove Village, warm light in the main rooms usually looks most at home.',
       },
     ],
   },

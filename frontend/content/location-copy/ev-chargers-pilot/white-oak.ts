@@ -27,15 +27,15 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in White Oak',
-        body: 'Level 2 at home refills the battery much faster than a household outlet, so each session yields more range and the car sits idle less. For a family in a detached house in White Oak, that turns charging into a habit, plugged in at bedtime and full when the coffee’s on. Trips planned around public stations stop. Home power usually undercuts public charging, and many utilities price off-peak electricity lower, so ask yours. A professional install sizes the breaker and wire and grounds the circuit, so a mid-century panel isn’t strained or heated. More buyers now look for a charger when they walk through a house.',
+        body: 'Level 2 at home refills the battery much faster than a household outlet, so each session yields more range and the car sits idle less. For a family in a detached house in White Oak, that turns charging into a habit, plugged in at bedtime and full when the coffee’s on, and trips planned around public stations stop. It usually costs less as well, since home power undercuts public charging and many utilities price off-peak electricity lower, so ask yours. A professional install sizes the breaker and wire and grounds the circuit, so a mid-century panel isn’t strained or heated. The charger counts when you sell too, as more buyers now look for one when they walk through a house.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in White Oak',
-        body: 'In White Oak, some drivers never need us. Short daily distances and an outlet near the car can make the Level 1 cord supplied with the car enough, even though it gains only a handful of miles each hour on 120 volts. Long commutes and two-EV households usually outgrow it and move to Level 2 on a separate 240-volt circuit. Before calling, flip breakers to learn what else shares the cord’s outlet. An extension cord is never acceptable, and an outlet that wobbles, looks old or feels warm should be retired from charging. With street parking only, a home charger usually isn’t practical.',
+        body: 'In White Oak, some drivers never need us. Short daily distances and an outlet near the car can make the Level 1 cord supplied with the car enough, even though it gains only a handful of miles each hour on 120 volts, while long commutes and two-EV households usually outgrow it and move to Level 2 on a separate 240-volt circuit. If you plan to stay on the cord, flip breakers before calling to learn what else shares its outlet. An extension cord is never acceptable, and an outlet that wobbles, looks old or feels warm should be retired from charging. With street parking only, a home charger usually isn’t practical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in White Oak',
-        body: 'A 1968 build date settles nothing in White Oak, so the load calculation rules. Spare capacity earns the charger a circuit of its own, typically on a 40 to 60 amp breaker depending on the unit. A shortfall brings two quotes, one for a controller that slows the charger at busy times and one for a bigger panel or service. In unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit.',
+        body: 'A 1968 build date settles nothing in White Oak, because the panel and the load inside the house matter more than its age, so the load calculation rules. If it shows spare capacity, the charger earns a circuit of its own, typically on a 40 to 60 amp breaker depending on the unit. If it shows a shortfall, you get two quotes, one for a controller that slows the charger at busy times and one for a bigger panel or service. Either way the job needs an electrical permit, and in unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects it.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const whiteOak: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of an EV charger installation in White Oak?',
-        a: 'Three things move it. One is the charger you choose, another is how much wire separates the panel from your parking spot, and the last is whether the panel needs work to carry the new load. After the panel check you get a single flat rate, with financing if you would rather spread the cost.',
+        a: 'The charger you choose, how much wire separates the panel from your parking spot and whether the panel needs work to carry the new load are what move it. After the panel check you get a single flat rate, with financing if you would rather spread the cost.',
       },
       {
         q: 'How long will installing a home charger take in White Oak?',

@@ -4,7 +4,7 @@ export const mulberry: LocationServiceCopy = {
   localParagraph:
     'With I-275 on its western edge, Mulberry has some of the newest housing we work in. Census figures date the median home to 1988, and a large part of it is condos, townhouses and apartments. Houses that new seldom need rewiring, so calls are more about worn receptacles, a GFCI that won’t stop tripping, USB outlets, or a fresh circuit for a home office. A meter goes on the device, then its circuit and the panel, and if a reset is all it takes, you hear that before any price.',
   emergencyParagraph:
-    'Newer wiring still fails. In Mulberry, a discolored or hot receptacle, a crackling switch, a burnt smell at a plate or a shock means phoning us now. Turn that breaker off only if nothing around the panel is wet. Should smoke appear, leave the unit and dial 911. Most calls get a same-day visit, weekends included.',
+    'Newer wiring in Mulberry still fails. A discolored or hot receptacle, a crackling switch, a burnt smell at a plate or a shock means phoning us now. Turn that breaker off only if nothing around the panel is wet, and if smoke appears, leave the unit and dial 911. Most calls get a same-day visit, weekends included.',
   commonIntro: 'In the condos, townhouses and houses near the State Route 28 exit, these are the four calls we get most.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Mulberry',
-        body: 'In Mulberry, the GFCI question is often a worn unit rather than a missing one, though an older condo can still lack them. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors. The device watches the hot and neutral wires for any difference in current, and if some current fails to return, it assumes a person may be the path and drops the power quickly. Water itself never trips it. USB receptacles fit a home office, a kitchen island or a bedside table, and they’re a convenience, nothing more.',
+        body: 'In Mulberry, the GFCI question is often a worn unit rather than a missing one, though an older condo can still lack them. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors. The device watches the hot and neutral wires for any difference in current, and if some current fails to return, it assumes a person may be the path and drops the power quickly, which is why water itself never trips it. While receptacles are being replaced, USB versions can go in at a home office, a kitchen island or a bedside table, and they’re a convenience, nothing more.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mulberry',
-        body: 'In Mulberry, one press often brings a dead receptacle back. Each GFCI on a bathroom, kitchen, garage or patio wall may protect outlets elsewhere, so push every reset. At the breaker box, a handle that has flipped toward the middle has tripped, so throw it off and back on. The wall switch may also control that outlet. A USB receptacle or a smart switch is a nicety, not a repair. Warmth, buzzing, browning or sparks, or a breaker that keeps tripping after a reset, mean the next step is a call to us.',
+        body: 'In Mulberry, one press often brings a dead receptacle back, since each GFCI on a bathroom, kitchen, garage or patio wall may protect outlets elsewhere. Push every reset you can find. If that doesn’t do it, go to the breaker box, where a handle that has flipped toward the middle has tripped, and throw it off and back on. The wall switch may also control that outlet, so try it too. A USB receptacle or a smart switch is a nicety, not a repair. Warmth, buzzing, browning or sparks, or a breaker that keeps tripping after a reset, mean the next step is a call to us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mulberry',

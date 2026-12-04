@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southgate: LocationServiceCopy = {
   localParagraph:
-    'Three housing eras overlap in Southgate. Census figures put 28.9% of homes before 1940, plaster-walled and built without ductwork, so a head high on the bedroom wall gets cool air in without cutting a chase. The houses from 1980 to 1999 usually came with ducts and call about a lower level or an addition. Apartment buildings of five units or more hold a big share of homes, and their owners make the choice. You get the price before we drill, and an honest no if ductless won’t suit.',
+    'Three housing eras overlap in Southgate, and each calls for something different. Census figures put 28.9% of homes before 1940, plaster-walled and built without ductwork, so a head high on the bedroom wall gets cool air in without cutting a chase. The houses from 1980 to 1999 usually came with ducts and call about a lower level or an addition. Apartment buildings of five units or more hold a big share of homes, and their owners make the choice. You get the price before we drill, and an honest no if ductless won’t suit.',
   commonIntro:
     'Pre-war plaster, 1990s lower levels and apartment blocks each bring their own ductless call in Southgate, and these are the usual ones:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Southgate',
-        body: 'Single-zone means one head for one room. Multi-zone hangs several heads off a single outdoor unit, a good match for a whole floor of a house or a small apartment. Each room’s cooling load is worked out separately against a Cincinnati summer, since a head that’s too big runs in quick spurts and leaves the room sticky. In an apartment building, outdoor units need a spot the owner or association approves, settled before the quote. Heads mount high, where a bookcase or drapes won’t smother them. Every system wants its own dedicated circuit, and an older panel sometimes needs work first.',
+        body: 'Single-zone means one head for one room, while multi-zone hangs several heads off a single outdoor unit, a good match for a whole floor of a house or a small apartment. Each room’s cooling load is worked out separately against a Cincinnati summer, since a head that’s too big runs in quick spurts and leaves the room sticky. In an apartment building, outdoor units need a spot the owner or association approves, settled before the quote, and indoors the heads mount high, where a bookcase or drapes won’t smother them. Power is the last piece, since every system wants its own dedicated circuit, and an older panel sometimes needs work first.',
       },
       {
         title: 'Financing a Mini-Split in Southgate',
-        body: 'There’s financing for a mini-split in Southgate. Credit decisions are instant on approval, and early payoff carries no penalty. The flat price is agreed before any drilling, so the loan and the quote match line for line. A landlord fitting ductless heads into several apartments, in one building or a few around the city, can put the whole group on one plan rather than unit by unit.',
+        body: 'There’s financing for a mini-split in Southgate, with credit decisions that are instant on approval and no penalty for early payoff. Because the flat price is agreed before any drilling, the loan and the quote match line for line. The same plan stretches for a landlord fitting ductless heads into several apartments, in one building or a few around the city, who can put the whole group on one plan rather than unit by unit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mini-split priced in Southgate?',
-        a: 'By the job. After seeing the space we give one flat rate, and nothing starts until you approve it. Head count, single- or multi-zone, the distance from each head to the outdoor unit, circuit or panel work, and pad versus bracket mounting all move it, and tight apartment stairwells add labor. Financing is available.',
+        a: 'By the job. After seeing the space we give one flat rate, and nothing starts until you approve it. That figure moves with the head count, single- or multi-zone, the distance from each head to the outdoor unit, any circuit or panel work, and pad versus bracket mounting, and tight apartment stairwells add labor on top. Financing is available if you would rather spread the cost.',
       },
       {
         q: 'How long will a mini-split install take in Southgate?',

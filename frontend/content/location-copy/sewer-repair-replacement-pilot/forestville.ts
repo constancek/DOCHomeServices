@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Along the Beechmont and Five Mile corridor, housing in Forestville is young by local standards. Census figures put the median home at 1981, with the largest share built in the eighties and nineties, so the typical lateral is plastic and trouble comes from how it was bedded, a sag or a poorly seated joint. More than a quarter of homes are in buildings of five or more units, and about a third of households rent. You review the video and approve one fixed written price before we excavate.',
+    'Along the Beechmont and Five Mile corridor, housing in Forestville is young by local standards. Census figures put the median home at 1981, with the largest share built in the eighties and nineties, so the typical lateral is plastic, and trouble comes from how it was bedded: a sag or a poorly seated joint. More than a quarter of homes are in buildings of five or more units and about a third of households rent, so the person approving the work may be an owner, a landlord or a manager. Whoever it is, you review the video and approve one fixed written price before we excavate.',
   emergencyParagraph:
     'If wastewater is surfacing in a basement or a first-floor apartment in Forestville, treat the room as off limits. Babies, preschoolers and anyone recovering from illness or with weakened immunity are at greatest risk from it. Turn off the dishwasher and skip showers until the pipe drains. We usually get a plumber there the same day, weekends no exception.',
   commonIntro:
@@ -14,7 +14,7 @@ export const forestville: LocationServiceCopy = {
     },
     {
       q: 'Who books the sewer repair when I rent at an apartment complex in Forestville?',
-      a: 'Management does, after you report the problem in writing. We arrange access with the office directly. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they supply in good and safe working order, and our part is the pipe, not the lease agreement.',
+      a: 'Management does, after you report the problem in writing. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they supply in good and safe working order, so once the office books us, we arrange access with them directly. Our part is the pipe, not the lease agreement.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Forestville',
-        body: 'Even a fairly young lateral deserves a video look before you buy, after a second backup or when one fixture keeps clogging. Houses here from before the eighties benefit from a check every couple of years. Complexes on a shared pipe do well with scheduled cleanouts that scour out grease, soap residue and debris from many kitchens before it hardens.',
+        body: 'Even a fairly young lateral deserves a video look before you buy, after a second backup or when one fixture keeps clogging, since each of those can point to trouble below ground. Age raises the odds, and houses here from before the eighties benefit from a check every couple of years. Complexes on a shared pipe face a different problem, with grease, soap residue and debris coming from many kitchens, so they do well with scheduled cleanouts that scour it out before it hardens.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Sewer Repair',

@@ -40,7 +40,7 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Exhaust Fans',
     whyParagraph:
-      'Ahead of any advice, a licensed electrician clocks the fan’s draw and hunts down where its duct comes out. Savable fans are saved. Fresh ones go in to code, wired and vented, at a figure you’ve accepted.',
+      'Ahead of any advice, a licensed electrician clocks the fan’s draw and hunts down where its duct comes out. If the fan can be saved, it is saved. If not, a fresh one goes in to code, wired and vented, at a figure you’ve accepted.',
     sharedFaqs: [
       {
         q: 'How do you price a bathroom fan job in Addyston?',

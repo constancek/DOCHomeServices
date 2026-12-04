@@ -8,7 +8,7 @@ export const taylorMill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'How should a two-car garage workshop in Taylor Mill be lit?',
-      a: 'Spread several LED fittings over the bench and the parking bays rather than hanging one lamp dead centre. Cool white near 4000K or above helps with close work out there. If saws and compressors already load the garage circuit, a new one may be needed, and you approve that price first.',
+      a: 'Spread several LED fittings over the bench and the parking bays rather than hanging one lamp dead center, so neither you nor the car throws a shadow over the work. Cool white near 4000K or above helps with close work out there. If saws and compressors already load the garage circuit, a new one may be needed, and you approve that price first.',
     },
     {
       q: 'Could the cellar of my 1950s house in Taylor Mill be brighter?',
@@ -27,11 +27,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Taylor Mill',
-        body: 'Owners in Taylor Mill often go LED one space at a time, starting wherever they squint most. Diode fittings hold steady output on less electricity because a semiconductor gives off light the instant current flows, with no filament to heat. They also stay cool and keep working for years, handy for a garage lamp perched up high. Try a spare lamp and reset the breaker before you book. We look over the space, suggest fittings and positions, plan safe feeds, mount everything, judge the brightness and confirm code.',
+        body: 'Owners in Taylor Mill often go LED one space at a time, starting wherever they squint most. Diode fittings hold steady output on less electricity because a semiconductor gives off light the instant current flows, with no filament to heat. They also stay cool and keep working for years, which is handy for a garage lamp perched up high that nobody wants to climb to. When we come out, we look over the space, suggest fittings and positions, plan safe feeds, mount everything, judge the brightness and confirm code. For a light that has simply gone out, try a spare lamp and reset the breaker before you book.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Taylor Mill',
-        body: 'Dimmers in the 1940s and 1950s houses around Taylor Mill were often fitted for heavy filament bulbs, so diode lamps on them chatter or flicker until an LED-rated control goes in, a quick swap rather than a mystery. A garage workshop can call for its own circuit, kitchens take strip feeds under the cabinets and finished cellars take cans. Worn switches, fittings and cable get updated to current code. Where a permit applies, we pull it, and the wiring price waits for your approval before any cable is touched.',
+        body: 'Dimmers in the 1940s and 1950s houses around Taylor Mill were often fitted for heavy filament bulbs, so diode lamps on them chatter or flicker until an LED-rated control goes in, a quick swap rather than a mystery. Beyond the dimmers, the work follows the room: a garage workshop can call for its own circuit, kitchens take strip feeds under the cabinets and finished cellars take cans. In houses of that age, worn switches, fittings and cable get updated to current code along the way. Where a permit applies, we pull it, and the wiring price waits for your approval before any cable is touched.',
       },
       {
         title: 'LED Color Temperature by Room in Taylor Mill',
@@ -44,7 +44,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of LED lighting in Taylor Mill?',
-        a: 'The diode fittings cost little now, so the bill is chiefly labour and wiring, like a fresh garage circuit, cellar cans, a cabinet strip feed or a swapped dimmer. A flat rate comes first, built from the light count, the lighting type and how tricky the install is. Financing is open to qualifying homeowners.',
+        a: 'The diode fittings cost little now, so the bill is chiefly labor and wiring, like a fresh garage circuit, cellar cans, a cabinet strip feed or a swapped dimmer. A flat rate comes first, built from the light count, the lighting type and how tricky the install is, and financing is open to qualifying homeowners.',
       },
       {
         q: 'Why do diode lamps flicker on my 1950s dimmer?',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Which LED colour should a kitchen in Taylor Mill have?',
-        a: 'Roughly 3000K suits most kitchens, bright and clean without a cold cast. A high-CRI lamp pays off, because food looks true instead of grey. Match the cabinet strip to the ceiling fittings, and save the warmer tones for the lounge and bedrooms.',
+        a: 'Roughly 3000K suits most kitchens, bright and clean without a cold cast. A high-CRI lamp pays off too, because food on the counter looks true instead of gray. Match the cabinet strip to the ceiling fittings so the room reads as one color, and save the warmer tones for the lounge and bedrooms.',
       },
     ],
   },

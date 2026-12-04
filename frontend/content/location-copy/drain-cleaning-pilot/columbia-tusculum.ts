@@ -29,7 +29,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Columbia-Tusculum',
-        body: 'Kitchen sinks keep us busiest in Columbia-Tusculum, as cooking fat and food bits harden inside pipe that has been in place a long time. Bathroom drains follow, with hair knotting onto the scale in cast iron. A toilet might plug alone or simply be the first fixture to reveal a narrowing main. That main takes everything the house sends to the street, so tub, toilet and floor drain slowing together means the blockage lives there. Lifting the strainer and using a plunger are fair first steps on one sink. A thorough cleaning scrapes the walls bare, ends the odor and spaces out the next clog.',
+        body: 'Kitchen sinks keep us busiest in Columbia-Tusculum, as cooking fat and food bits harden inside pipe that has been in place a long time. Bathroom drains follow, with hair knotting onto the scale in cast iron. A toilet might plug alone or simply be the first fixture to reveal a narrowing main. That main takes everything the house sends to the street, so tub, toilet and floor drain slowing together means the blockage lives there. On a single slow sink, lifting the strainer and using a plunger are fair first steps, but a thorough cleaning scrapes the walls bare, ends the odor and spaces out the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Columbia-Tusculum',
@@ -46,7 +46,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Columbia-Tusculum?',
-        a: 'A main buried under the basement slab of a house near Delta Avenue is more involved than a slow kitchen sink up the hill, and how far down the blockage is, plus snaking versus jetting or a camera inspection, moves the total. You approve a flat rate in writing first, with financing for qualifying homeowners.',
+        a: 'It depends on where the blockage is and how we clear it. A main buried under the basement slab of a house near Delta Avenue is more involved than a slow kitchen sink up the hill, and how far down the blockage sits, plus snaking versus jetting or a camera inspection, moves the total. You approve a flat rate in writing first, with financing for qualifying homeowners.',
       },
       {
         q: 'How often do older houses in Columbia-Tusculum need drain cleaning?',

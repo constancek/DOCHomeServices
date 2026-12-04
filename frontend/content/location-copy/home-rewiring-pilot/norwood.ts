@@ -27,15 +27,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Norwood',
-        body: 'Old circuits in Norwood were never meant to run a modern kitchen and laundry. Rewiring removes tired insulation and loose terminals, two of the conditions behind wiring fires, and wiring faults are one of the leading causes of house fires. In a two-family, each side can get its own properly sized circuits, which ends the problem of one tenant’s dryer dimming the neighbor’s lamps. Grounded receptacles, current code, room for a replacement furnace or central air, better resale and wiring that’s ready for smart thermostats all come with it.',
+        body: 'Old circuits in Norwood were never meant to run a modern kitchen and laundry, and the strain lands on tired insulation and loose terminals. Rewiring removes both, and they are two of the conditions behind wiring fires, which rank among the leading causes of house fires. In a two-family, each side can get its own properly sized circuits, which ends the problem of one tenant’s dryer dimming the neighbor’s lamps. The new wiring also brings grounded receptacles and current code, leaves room for a replacement furnace or central air, helps at resale and is ready for smart thermostats.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Norwood',
-        body: 'The building’s age is a clue, but test results set the size of the job. Dedicated circuits for a kitchen, a single floor with bad runs, or two-slot receptacles traded for grounded ones counts as partial. If cloth-sheathed wire or knob-and-tube runs through the whole place, we quote a full rewire beside the partial, including updated breakers, balanced circuits and a new panel if the old one can’t take the added load. Before calling, press reset on any tripped GFCI and see if the breaker stays on. A single dead receptacle is usually just a worn device.',
+        body: 'The building’s age is a clue, but test results set the size of the job. Dedicated circuits for a kitchen, a single floor with bad runs, or two-slot receptacles traded for grounded ones counts as partial. If cloth-sheathed wire or knob-and-tube runs through the whole place, we quote a full rewire beside the partial, including updated breakers, balanced circuits and a new panel if the old one can’t take the added load. Some problems are smaller than any of that, so before calling, press reset on any tripped GFCI and see if the breaker stays on, and keep in mind that a single dead receptacle is usually just a worn device.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Norwood',
-        body: 'Owners and tenants usually stay put during a rewire in Norwood. We finish one unit or one room before starting the next and give notice before any shutoff, and tenants keep the rest of their unit powered while we work. The signed scope shows where plaster and ceilings get opened, which lets a landlord brief tenants properly. Permit, final inspection and the inspector’s visit are on us.',
+        body: 'Owners and tenants usually stay put during a rewire in Norwood. We finish one unit or one room before starting the next and give notice before any shutoff, so tenants keep the rest of their unit powered while we work. The signed scope shows where plaster and ceilings get opened, which lets a landlord brief tenants properly ahead of time. The permit, final inspection and the inspector’s visit are on us, so nobody in the building has to arrange them.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Norwood Choose Us for Home Rewiring',

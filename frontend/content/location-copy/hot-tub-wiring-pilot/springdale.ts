@@ -39,7 +39,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Springdale',
-        body: 'In Springdale, spas usually go on a back patio or deck, and townhouse tubs often sit tight against a shared wall. Conduit, fittings and the cutoff box are weather-rated to keep out rain, ice and summer humidity. The box hangs in view of the tub but beyond reach from it, the metal nearby is bonded, and the inspector sees it all. Some parcels lie in a mapped flood area, so flooded spa equipment stays off until we test it.',
+        body: 'In Springdale, spas usually go on a back patio or deck, and townhouse tubs often sit tight against a shared wall. Wherever the tub lands, the conduit, fittings and cutoff box are weather-rated to keep out rain, ice and summer humidity. The box hangs in view of the tub but beyond reach from it, the metal nearby is bonded, and the inspector sees it all. Because some parcels lie in a mapped flood area, spa equipment that has been flooded stays off until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Hot Tub Wiring',

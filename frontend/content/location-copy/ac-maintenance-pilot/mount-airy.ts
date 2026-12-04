@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Apartment complexes from the 1960s and 1970s supply most of our cooling work in Mount Airy. Census figures give a median build year of 1964, and close to four homes in ten are in buildings of five units or more, so a normal day is a hallway of closet air handlers plus a slab of condensers out back. Renters occupy most homes, so owners schedule. Houses near the forest get a shorter coil-and-drain check. Prices are agreed in advance, and equipment needing nothing gets left be.',
+    'Apartment complexes from the 1960s and 1970s supply most of our cooling work in Mount Airy. Census figures give a median build year of 1964, and close to four homes in ten are in buildings of five units or more, so a normal day is a hallway of closet air handlers plus a slab of condensers out back. Since renters occupy most homes, owners do the scheduling. The houses near the forest get a shorter coil-and-drain check of their own. Prices are agreed in advance, and equipment needing nothing gets left be.',
   commonIntro:
     'Across the apartment complexes and houses on this side of town, these are the signs that come up most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for it when nobody can say when the AC was last touched, a building or house has just changed hands, a closet keeps getting wet, a squeal appears, or one apartment lags its neighbors. Owners of many units see the clearest return from one yearly sweep. Hold off if a technician went through it inside the year and it runs right. Warm air or ice is an AC Repair job. Where we’ve already called for replacement, save that money, and window units aren’t our line. Annual service is what we advise.',
+        body: 'Pay for it when nobody can say when the AC was last touched, a building or house has just changed hands, a closet keeps getting wet, a squeal appears, or one apartment lags its neighbors, and owners of many units see the clearest return from one yearly sweep. Hold off if a technician went through it inside the year and it runs right. Warm air or ice makes it an AC Repair job, and where we’ve already called for replacement, save that money for the new system. Window units aren’t our line. For the rest, annual service is what we advise.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mount Airy',

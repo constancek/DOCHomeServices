@@ -35,7 +35,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Dry Run',
-        body: 'Price follows the fixture count and how far cable runs, and big lots mean longer runs, so we measure on the walk. Most systems use a 12-volt transformer with direct-burial cable sized for the distance and sealed splices. NOAA records about 100 freezing nights a year, so the transformer sits on a GFCI outlet, clear of drifts, with spare capacity. A new circuit or line-voltage fixtures go through Inspection Bureau, Inc. (IBI), and we pull that permit.',
+        body: 'Price follows the fixture count and how far cable runs, and big lots mean longer runs, so we measure on the walk. Most systems use a 12-volt transformer with direct-burial cable sized for the distance and sealed splices. Winter decides where that transformer goes: NOAA records about 100 freezing nights a year, so it sits on a GFCI outlet, clear of drifts, with spare capacity. A new circuit or line-voltage fixtures go through Inspection Bureau, Inc. (IBI), and we pull that permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Landscape Lighting',

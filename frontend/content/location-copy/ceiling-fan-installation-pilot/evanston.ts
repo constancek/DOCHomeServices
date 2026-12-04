@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'About seven homes in ten in Evanston were put up in 1939 or earlier, per Census figures, mostly detached houses and two-families on narrow lots, plus apartments over the shops on Montgomery Road. Some parts are mostly rented, others mostly owned. Rooms that old usually have plaster ceilings with a pancake box hung for one bulb, and it won’t carry a turning fan. Our electrician opens it up before quoting, tells you if the wobble is just a backed-out screw, and sets the cost before your old fixture leaves.',
+    'About seven homes in ten in Evanston were put up in 1939 or earlier, per Census figures, mostly detached houses and two-families on narrow lots, plus apartments over the shops on Montgomery Road, with some parts mostly rented and others mostly owned. Rooms that old usually have plaster ceilings with a pancake box hung for one bulb, and that box won’t carry a turning fan. Our electrician opens it up before quoting, tells you if the wobble is just a backed-out screw, and sets the cost before your old fixture leaves.',
   commonIntro:
     'In Evanston, the usual fan call involves an old plaster ceiling and a box sized for a single bulb.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Evanston',
-        body: 'Houses on Evanston’s narrow lots tend to have compact rooms, so a modest fan with a flush mount works in most bedrooms, where older ceilings aren’t always tall. A front room opening to a dining room can take a wider blade span and a stronger airflow rating. Where the original fixture is the room’s only light, a fan with a light kit keeps it lit. A front porch, even a covered one, needs a weather-rated fan. Upstairs flats under a roof slope may need an angled mount.',
+        body: 'Houses on narrow lots in Evanston tend to have compact rooms, and older ceilings aren’t always tall, so a modest fan with a flush mount works in most bedrooms. A front room opening to a dining room has more air to move and can take a wider blade span and a stronger airflow rating. Where the original fixture is the room’s only light, a fan with a light kit keeps it lit. Outside, a front porch, even a covered one, needs a weather-rated fan, and upstairs flats under a roof slope may need an angled mount.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Evanston',
-        body: 'Owners in Evanston can settle plenty of fan complaints alone. Snug each blade iron and the hanger, then stick the little weights from the fan’s balancing kit where the wobble says to. Try a new remote battery before writing off the motor. Look at whether the chain or the wall switch got left off, and remember the season slider on the motor housing. We step in for a one-bulb box that can’t hold a fan, any new wire or switch, a stairwell or high ceiling, and a fan that hums, smells hot or flickers lights. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Owners in Evanston can settle plenty of fan complaints alone. For a wobble, snug each blade iron and the hanger, then stick the little weights from the fan’s balancing kit where the wobble says to. If the fan won’t start, try a new remote battery before writing off the motor, look at whether the chain or the wall switch got left off, and remember the season slider on the motor housing. We step in for a one-bulb box that can’t hold a fan, any new wire or switch, a stairwell or high ceiling, and a fan that hums, smells hot or flickers lights. Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Evanston',
-        body: 'Pre-war houses with plaster walls tend to keep their heat high and their floors cool through the winter. Set the slider to reverse and leave the fan on its slowest speed. Air rises through the blades and rolls the warmth down toward the floor, so the front room stops feeling cold at foot level and the furnace can ease off. A fan fastened to a proper box is safe turning either way.',
+        body: 'Pre-war houses with plaster walls tend to keep their heat high and their floors cool through the winter. The ceiling fan you already have can help with that: set the slider to reverse and leave the fan on its slowest speed. Air then rises through the blades and rolls the warmth down toward the floor, so the front room stops feeling cold at foot level and the furnace can ease off. A fan fastened to a proper box is safe turning in either direction, so the box is the first thing we check.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Ceiling Fans',

@@ -33,7 +33,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Covedale',
-        body: 'Footage showing one failed joint or a single cracked length means we repair that spot and leave sound pipe alone. Where clay or iron is breaking down at several points, replacement is usually the better value, and you choose once both are explained. If the camera shows the line qualifies, we draw new pipe through the old or line it, keeping lawn, driveway and walks largely untouched, though a caved-in stretch may still need excavation. We pull the permit wherever code requires one and agree the figure in writing before digging. A last recording confirms the job.',
+        body: 'Footage showing one failed joint or a single cracked length means we repair that spot and leave sound pipe alone. Where clay or iron is breaking down at several points, replacement is usually the better value, and you choose once both are explained. If the camera shows the line qualifies, we draw new pipe through the old or line it, keeping lawn, driveway and walks largely untouched, though a caved-in stretch may still need excavation. We pull the permit wherever code requires one and agree the figure in writing before digging, and when the work is finished, a last recording of the line confirms the job.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Covedale',
@@ -50,7 +50,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'How much should I expect to pay for sewer line repair in Covedale?',
-        a: 'Cause and extent decide it. Repairing one joint is a far smaller job than renewing a long lateral, so we won’t quote over the phone. After filming, you receive a flat written figure to approve, and financing through a quick application helps with bigger work.',
+        a: 'Cause and extent decide it. Repairing one joint is a far smaller job than renewing a long lateral, and nobody can tell which one you have by listening on the phone, so we won’t quote that way. After filming, you receive a flat written figure to approve, and if it turns out to be the bigger work, financing through a quick application helps with the cost.',
       },
       {
         q: 'Can roots crack a sewer line in Covedale?',

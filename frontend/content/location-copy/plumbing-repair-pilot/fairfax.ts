@@ -4,7 +4,7 @@ export const fairfax: LocationServiceCopy = {
   localParagraph:
     'Around Fairfax, our plumbers mostly meet bathroom hardware that has quit before the house did. Tanks hiss between flushes, lavatory spouts weep and old tubs drain sluggishly. Census figures place the village’s median house at 1942, with close to half dating from 1939 or earlier, so many fixtures here have been patched by several owners already. Almost every home in the village is a detached house, and most are owner-occupied. We identify the worn part, then you okay one fixed price before tools come out.',
   emergencyParagraph:
-    'Say a toilet tank cracks upstairs in Fairfax. Water seeps toward the ceiling underneath, and the stain grows by the hour. Turn the main off, and walk Grandma around the puddle, since slick boards cause falls. After the usual October 25 first freeze, exterior-wall lines can split too. Our plumbers handle most calls that very day, Saturdays and Sundays included.',
+    'Say a toilet tank cracks upstairs in Fairfax: water seeps toward the ceiling underneath, and the stain grows by the hour. Turn the main off right away, and walk Grandma around the puddle, since slick boards cause falls. Cold weather adds its own risk, because after the usual October 25 first freeze, lines in exterior walls can split too. Our plumbers handle most calls that very day, Saturdays and Sundays included.',
   commonIntro:
     'Around the village of Fairfax, these four clues usually prompt the phone call:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Fairfax',
-        body: 'A single feeble tap often hides grit inside its screen, which unscrews for rinsing. Poor flow at every fixture points toward the incoming service, which our plumber gauges. Clogs returning monthly might lodge in a trap or much farther along, so we locate which. Pressure balancing and periodic checkups handle the remainder. Fixes aimed at root causes last, sparing you a second invoice.',
+        body: 'A single feeble tap often hides grit inside its screen, which unscrews for rinsing. When the flow is poor at every fixture instead, the trouble points toward the incoming service, and our plumber gauges the pressure there. Clogs that return monthly might lodge in a trap or much farther along the line, so we locate which before clearing anything. Pressure balancing and periodic checkups handle whatever remains. Aiming each fix at the root cause is what makes it last and spares you a second invoice.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Plumbing Repair',

@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'Two kinds of plumbing emergency dominate in North Avondale. A drain stack plugs and floods the lowest unit of an apartment building near Reading Road, or a worn supply line bursts in one of the big older houses on Rose Hill or Clinton Springs. By the Census median, half the buildings were up by 1938, about four homes in ten sit in larger apartment buildings and nearly four households in ten rent. We cut off the water, then fix one flat price with whoever pays.',
   emergencyParagraph:
-    'When a line lets go above a finished room, or sewage spreads where small children crawl, the bill climbs by the hour. NOAA normals record about 100 freezing nights a year for Cincinnati, and old pipe beside outside walls is what those nights crack. Most calls here see a plumber the same day, Sundays counted.',
+    'When a line lets go above a finished room, or sewage spreads where small children crawl, the bill climbs by the hour. Old pipe beside outside walls is what cracks in winter, and NOAA normals record about 100 freezing nights a year for Cincinnati. Most calls here see a plumber the same day, Sundays counted.',
   commonIntro:
     'Between the large older houses and the apartment buildings, these four make up most of what we answer here.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in North Avondale',
-        body: 'Shut the main valve, or in an apartment, the small valve beneath the leaking fixture. Tenants should tell the manager immediately. Leave drains and toilets that are backing up alone, and keep children and pets away from sewage. Lift what you can off the floor. If you smell gas, leave and call the gas utility or 911 from the street. We keep you on the phone and walk you through it.',
+        body: 'Shut the main valve, or in an apartment, the small valve beneath the leaking fixture, and if you rent, tell the manager immediately. Leave drains and toilets that are backing up alone so nothing more comes up, and keep children and pets away from sewage. While you wait, lift what you can off the floor. If you smell gas, leave and call the gas utility or 911 from the street. We keep you on the phone and walk you through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Call Us for Emergency Plumbing',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville has two kinds of housing. Census figures put 33.4% of homes at 1939 or earlier and 40.2% at 2000 or later, and 92.7% are rented. In old houses off Short Vine, a swap means a basement, a chimney flue and ducts sized for an earlier unit. In the newer blocks, heat is a closet unit or a building system, and replacing it falls to the owner. Electricity heats 57.5% of homes, heat pumps and baseboard included. Owners see the price before work starts, or a repair if that’s enough.',
+    'Corryville has two kinds of housing. Census figures put 33.4% of homes at 1939 or earlier and 40.2% at 2000 or later, and 92.7% are rented. In the old houses off Short Vine, a swap means working with a basement, a chimney flue and ducts sized for an earlier unit. In the newer blocks, heat comes from a closet unit or a building system, and replacing it falls to the owner. Electricity heats 57.5% of homes, heat pumps and baseboard included, so not every heating job here involves a furnace. Owners see the price before work starts, or a repair price if a repair is enough.',
   emergencyParagraph:
-    'Cincinnati logs about 100 nights a year at or under freezing (NOAA normals), rough on anyone sick, very young or old. If you smell gas, leave the building without touching switches or relighting anything, then call the gas company. Everyone goes out on a CO alarm. A dead or red-tagged furnace is usually swapped same day, weekends too, if stocked.',
+    'Cincinnati logs about 100 nights a year at or under freezing (NOAA normals), and a dead furnace on one of them is rough on anyone sick, very young or old. If you smell gas, leave the building without touching switches or relighting anything, then call the gas company, and everyone goes out on a CO alarm. A dead or red-tagged furnace is usually swapped the same day, weekends too, if the unit is stocked.',
   commonIntro:
     'In student rentals, small conversions and the older owner-occupied houses near Short Vine, a new furnace usually comes up because of one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Corryville, and When a Repair Will Do',
-        body: 'Landlords here often ask us to replace when a repair will do the job. A furnace that isn’t old, with a single bad igniter, flame sensor, blower motor, control board or pressure switch, should be repaired, and we’ll quote it that way. Replacement is right for a cracked heat exchanger, which can release carbon monoxide, so the unit is shut off until it’s gone. It also fits a furnace that fails between tenants every year, one with parts that are no longer made, or rooms that stay cold after each fix. Swapping it in summer beats a January callout. We price both.',
+        body: 'Landlords here often ask us to replace when a repair will do the job. A furnace that isn’t old, with a single bad igniter, flame sensor, blower motor, control board or pressure switch, should be repaired, and we’ll quote it that way. Replacement is right for a cracked heat exchanger, which can release carbon monoxide, so the unit is shut off until it’s gone. It also fits a furnace that fails between tenants every year, one with parts that are no longer made, or rooms that stay cold after each fix, and when replacement is coming anyway, swapping it in summer beats a January callout. Either way, we price both.',
       },
       {
         title: 'Choosing the Right New Furnace in Corryville',

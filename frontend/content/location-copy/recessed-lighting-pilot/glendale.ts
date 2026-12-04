@@ -31,15 +31,15 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Glendale',
-        body: 'Older houses in Glendale tend to have one fixture per room and lamps for the rest, so the edges stay dim. If a light you have flickers, put in a fresh bulb, try the switch and breaker, and make sure the dimmer is made for LED. When we plan downlights, we look at the room and the plaster, mark each can over a counter, a seat or a walkway, and work out spacing so you don’t get dark gaps or a washed-out ceiling. Then we pick housings, run wire, mount and test, and tell you how many fixtures we’d use.',
+        body: 'Older houses in Glendale tend to have one fixture per room and lamps for the rest, so the edges stay dim. Before planning anything new, check the light you have: if it flickers, put in a fresh bulb, try the switch and breaker, and make sure the dimmer is made for LED. When we plan downlights, we look at the room and the plaster, mark each can over a counter, a seat or a walkway, and work out spacing so you don’t get dark gaps or a washed-out ceiling. That plan tells you how many fixtures we’d use, and then we pick housings, run wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Glendale',
-        body: 'Cutting plaster on lath is slow work, and above a first-floor ceiling in an old house the joist bays are often shallow and crossed by old wiring that we leave protected. On the top floor, any can touching attic insulation needs an insulation-contact rating. A fire-rated ceiling, over an attached garage for example, gets a plan before a cut. Fresh lights normally mean a new circuit or a load check. When a renovation has the plaster down, wiring is fast; through finished plaster, it takes careful access and sometimes extra wiring. Most jurisdictions here want a permit for new recessed lights, and we file one wherever it applies.',
+        body: 'Cutting plaster on lath is slow work, and above a first-floor ceiling in an old house the joist bays are often shallow and crossed by old wiring that we leave protected. On the top floor, any can touching attic insulation needs an insulation-contact rating. A fire-rated ceiling, over an attached garage for example, gets a plan before a cut. Beyond the ceiling itself, fresh lights normally mean a new circuit or at least a load check on the one you have. The state of the plaster sets the pace: when a renovation has it down, wiring is fast, while through finished plaster it takes careful access and sometimes extra wiring. Most jurisdictions here want a permit for new recessed lights, and we file one wherever it applies.',
       },
       {
         title: 'LED Recessed Lighting by Room in Glendale',
-        body: 'In an older kitchen in Glendale, LED downlights light the counters without a fixture hanging over the work. The bathroom gets a trim built for damp spaces. A long center hall can be lit from the front door to the stairs, and accent cans can light bookshelves or a painting. LEDs last for years between changes and draw less power than older bulbs.',
+        body: 'In an older kitchen in Glendale, LED downlights light the counters without a fixture hanging over the work, and the same idea carries through the rest of the house. The bathroom gets a trim built for damp spaces, a long center hall can be lit from the front door to the stairs, and accent cans can light bookshelves or a painting. Wherever they go, the LEDs last for years between changes and draw less power than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Recessed Lighting',

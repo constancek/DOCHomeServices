@@ -33,11 +33,11 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Silverton',
-        body: 'Storms send us to more masts in Silverton than any other cause. When a branch lands across a drop, the pole shrugs and your mast takes the yank. Wind can do the same damage more slowly. The worry is a roof seal that cracks or a drop anchor that loosens, either of and either one gives rain a path in, after which the utility holds off on reconnecting. Storm repairs on the owner’s side go through insurance, not the utility. Afterward, a quick look from the sidewalk should show a vertical pipe, a weatherhead hugging the wall and a meter box flush with the siding.',
+        body: 'Storms send us to more masts in Silverton than any other cause. When a branch lands across a drop, the pole shrugs and your mast takes the yank, and wind can do the same damage more slowly. The worry is a roof seal that cracks or a drop anchor that loosens, because either one gives rain a path in, after which the utility holds off on reconnecting. Since that equipment belongs to the owner, storm repairs on that side go through insurance, not the utility. Once the storm has passed, a quick look from the sidewalk should show a vertical pipe, a weatherhead hugging the wall and a meter box flush with the siding.',
       },
       {
         title: 'The Utility’s Side and Yours in Silverton',
-        body: 'Here the dividing point is the clamp holding the pole’s wires to the building. Up to that clamp, plus the meter, it’s the utility’s equipment. Below it, the owner answers for the meter box, the riser and entrance cable, the weatherhead and the mast itself. Power is cut, our electrician spends roughly a day on it, the inspector passes the job and service returns. Because nobody re-energizes the building before that pass, we file the permit at booking.',
+        body: 'Here the dividing point is the clamp holding the pole’s wires to the building. Up to that clamp, plus the meter, it’s the utility’s equipment, and below it the owner answers for the meter box, the riser and entrance cable, the weatherhead and the mast itself. The repair runs in a fixed order: power is cut, our electrician spends roughly a day on it, the inspector passes the job and service returns. Because nobody re-energizes the building before that pass, we file the permit at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Mast Repair',

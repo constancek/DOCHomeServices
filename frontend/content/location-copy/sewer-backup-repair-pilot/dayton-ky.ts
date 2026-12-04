@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'In Dayton, across the Ohio from Cincinnati, close to half the homes were standing by 1939, by Census count. Sewer laterals from that time were clay or cast iron, so roots in the joints are our usual find. Nearly a quarter of homes sit in apartment buildings that empty through one shared line, and renters make up four in ten households. SD1 handles the public sewer, and our camera shows whether the blockage is past your property. You sign the flat price before anyone touches the pipe.',
   emergencyParagraph:
-    'Water from a backed-up sewer is contaminated, so children and pets stay upstairs. In a divided house, ask the other households to stop flushing and running taps too. Close the shutoff if it is safe to reach and the water is still rising. A plumber usually reaches Dayton on the same day, weekends too.',
+    'Water from a backed-up sewer is contaminated, so children and pets stay upstairs. In a divided house, ask the other households to stop flushing and running taps too, since what they send down heads for the same blocked line. If the water is still rising and the shutoff is safe to reach, close it. Help is rarely far behind, because a plumber usually reaches Dayton on the same day, weekends too.',
   commonIntro:
     'In Dayton, pre-war houses sit beside apartment buildings and homes built since 2000, and a blocked sewer gives itself away like this.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Dayton',
-        body: 'Running a cable through a root-choked lateral bores one hole and leaves the roots holding on, so they regrow and close it again on schedule. Grease does the same. Owners in Dayton who have paid more than once to snake the same line have paid for repeat visits instead of an answer. In an apartment building, every repeat floods a tenant. The camera gives you the answer.',
+        body: 'Running a cable through a root-choked lateral bores one hole and leaves the roots holding on, so they regrow and close it again on schedule, and grease builds back the same way. Owners in Dayton who have paid more than once to snake the same line have paid for repeat visits instead of an answer, and in an apartment building every repeat floods a tenant. The camera gives you the answer.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Dayton Choose Us for Sewer Backup Repair',

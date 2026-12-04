@@ -12,7 +12,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a double in Elmwood Place. Can I get a fan installed?',
-      a: 'Only through your landlord, who has to approve it and book it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order. We hang fans, not leases. A tenant can still replace a remote battery or flip the direction slider.',
+      a: 'Only through your landlord, who has to approve it and book it. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order, so a new fan is their decision. A tenant can still replace a remote battery or flip the direction slider on an existing fan, and we hang fans, not leases.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Elmwood Place',
-        body: 'Owners and tenants can try a short list first. Run a screwdriver over the blade screws and the canopy screws, since old fans loosen with years of use. Most fans ship with a little packet of balancing weights, and a clip on the low blade often settles a wobble. Check the remote battery, the chain and the wall switch. The reverse slider is safe to flip for the season. Anything past that is ours, including a box never meant for a fan, new wiring or switches, a high stairwell ceiling, or a fan that hums, gets hot or dims the lights. Where a permit is required, we pull it.',
+        body: 'Owners and tenants can try a short list first. Old fans loosen with years of use, so run a screwdriver over the blade screws and the canopy screws, and if it still wobbles, reach for the little packet of balancing weights most fans ship with, since a clip on the low blade often settles it. A fan that won’t respond may only need a fresh remote battery, a tug on the chain or a look at the wall switch, and the reverse slider is safe to flip for the season. Anything past that is ours, including a box never meant for a fan, new wiring or switches, a high stairwell ceiling, or a fan that hums, gets hot or dims the lights. Where a permit is required, we pull it.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Elmwood Place',
-        body: 'Old frame houses leak heat through windows and walls, and what warmth the furnace makes drifts straight up into the plaster ceiling. Reverse the fan and let it turn at the lowest speed. The upward draft rolls that warm air back down the walls to the living space. The floor feels less cold and the heating runs a little less. A securely mounted fan handles this all season.',
+        body: 'Old frame houses leak heat through windows and walls, and what warmth the furnace makes drifts straight up into the plaster ceiling. Reversing the fan at its lowest speed sends a gentle upward draft that rolls that warm air back down the walls into the living space, so the floor feels less cold and the heating runs a little less. A securely mounted fan handles this all season.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians look at the box, the bar and the wiring before a fan goes up. A fan that just needs balancing gets balanced. The rest is braced, wired to code and set level, at a price agreed beforehand.',
+      'Our licensed electricians look at the box, the bar and the wiring before a fan goes up, because a wobble usually starts there. A fan that just needs balancing gets balanced. The rest is braced, wired to code and set level, at a price agreed beforehand.',
     sharedFaqs: [
       {
         q: 'How is a ceiling fan job priced in Elmwood Place?',
@@ -52,7 +52,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'What is that clicking or humming from my ceiling fan?',
-        a: 'Clicking usually means a loose blade, canopy or mount. Wobble-related noise comes from blades out of balance. A steady hum or grind points at a worn motor. We tighten and rebalance first, and if the motor is the source, we’ll tell you replacing the fan is the sensible call.',
+        a: 'Clicking usually means a loose blade, canopy or mount, while noise that comes with a wobble points to blades out of balance. A steady hum or grind is a different story, and it points at a worn motor. We tighten and rebalance first, since that cures most of the noise, and if the motor turns out to be the source, we’ll tell you replacing the fan is the sensible call.',
       },
     ],
   },

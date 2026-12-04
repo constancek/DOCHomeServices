@@ -31,7 +31,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Three kinds of owner here get real value. Someone with a working tank that has gone its whole life unflushed. A buyer who moved in last month with no paperwork. A household that just started hearing crackling from the basement. Who shouldn’t bother: anyone whose tank is seeping through its steel jacket, since that calls for a new heater and no flush seals it, and anyone getting brown water or nursing a heater near retirement, where we’d tell you to bank the money for its replacement. Handy people can bleed off a pail from the spigot between our visits. Yearly suits most households.',
+        body: 'Three kinds of owner here get real value: someone with a working tank that has gone its whole life unflushed, a buyer who moved in last month with no paperwork, and a household that just started hearing crackling from the basement. Others shouldn’t bother. A tank seeping through its steel jacket calls for a new heater, and no flush seals it, and if you’re getting brown water or nursing a heater near retirement, we’d tell you to bank the money for its replacement. Between our visits, handy people can bleed off a pail from the spigot, and yearly service suits most households.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Delhi Hills',

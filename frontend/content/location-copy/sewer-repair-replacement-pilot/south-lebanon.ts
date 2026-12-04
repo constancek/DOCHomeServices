@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Below South Lebanon lie two very different sewer stocks. Census figures give the median home a 2007 date, so subdivision houses usually drain through PVC, and when it fails, the culprit is a dip in the bedding or a coupling that never seated. Near the Little Miami, the older core still has clay and cast-iron laterals that decades of roots and rust have chewed at. Around a quarter of households rent. Either way you see the camera recording, then a firm quote in writing, before excavation.',
+    'Below South Lebanon lie two very different sewer stocks. Census figures give the median home a 2007 date, so subdivision houses usually drain through PVC, and when it fails, the culprit is a dip in the bedding or a coupling that never seated. Near the Little Miami, the older core still has clay and cast-iron laterals that decades of roots and rust have chewed at. Around a quarter of households rent, so the person approving the work may be a landlord rather than the one living there. Either way you see the camera recording, then a firm quote in writing, before excavation.',
   emergencyParagraph:
-    'Sewage creeping over a basement floor is unsafe in a twenty-year-old house just as in a century-old one. Keep little ones and anyone with low immunity away, and pause laundry and flushing. Across South Lebanon, most sewer calls get a plumber on site before day’s end, weekend dates included.',
+    'Sewage creeping over a basement floor is unsafe in a twenty-year-old house just as in a century-old one, so keep little ones and anyone with low immunity away from it. Pause laundry and flushing as well, since that water has nowhere to go but the floor. Across South Lebanon, most sewer calls get a plumber on site before day’s end, weekend dates included.',
   commonIntro:
     'New subdivision or old core, the line usually warns you in one of these four ways in South Lebanon.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in South Lebanon',
-        body: 'Here, the culprit tracks the age of the house. Subdivisions built since 2000 laid plastic pipe that seldom fails on its own, so repeat blockages there point to a sag where bedding compressed or a coupling that slipped. Wipes and grease pile up quickly in a dip like that. In the older core, clay joints admit roots, and cast iron scales inside until its wall thins and splits. Any of these can end with a caved section. Because the remedy changes with the cause, we film before advising anything in South Lebanon.',
+        body: 'Here, the culprit tracks the age of the house. Subdivisions built since 2000 laid plastic pipe that seldom fails on its own, so repeat blockages there point to a sag where bedding compressed or a coupling that slipped, and wipes and grease pile up quickly in a dip like that. In the older core, the trouble is the pipe itself: clay joints admit roots, and cast iron scales inside until its wall thins and splits. Left long enough, any of these can end with a caved section. Because the remedy changes with the cause, we film before advising anything in South Lebanon.',
       },
       {
         title: 'Sewer Line Repair or Replacement in South Lebanon',
@@ -37,7 +37,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in South Lebanon',
-        body: 'In the older core, a camera look every couple of years makes sense. Anywhere in town, book one before buying and after a backup repeats. Clay typically holds up for 50 to 60 years and cast iron for 50 to 75 years, whereas PVC outlasts both, so the build date tells you which worry is yours. Periodic cleanouts stop grease and soap from accumulating.',
+        body: 'How often to scope comes down to what the pipe is made of and how old it is. Clay typically holds up for 50 to 60 years and cast iron for 50 to 75 years, whereas PVC outlasts both, so the build date tells you which worry is yours. In the older core, a camera look every couple of years makes sense, and anywhere in town it is worth booking one before buying and after a backup repeats. Between looks, periodic cleanouts stop grease and soap from accumulating.',
       },
     ],
     whyTitle: 'Why Families in South Lebanon Choose Us for Sewer Repair',

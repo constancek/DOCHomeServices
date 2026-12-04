@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'Reading is mostly 1940s and 1950s houses, and Census figures show nearly a quarter were standing before 1940. Central air reached most of them later, so supply runs snake through closets and joist bays, and the condenser often squeezes into a strip of side yard. A few of the oldest never got ductwork. About two in five homes are rented, which leaves the owner deciding on a new system. The flat price comes before any work, and if a repair would carry you another summer, you’ll hear that first.',
   emergencyParagraph:
-    'An elderly parent, a baby or someone with asthma can’t sit through July in a house with no cooling. The National Weather Service puts the normal July high at 86F, and upstairs rooms run hotter. Shut the system down if it smells scorched or the breaker won’t hold. Same-day replacement is normal when we stock your unit, weekends included.',
+    'An elderly parent, a baby or someone with asthma can’t sit through July in a house with no cooling, not when the National Weather Service puts the normal July high at 86F and upstairs rooms run hotter still. If the system smells scorched or the breaker won’t hold, shut it down and leave it off. When we stock your unit, same-day replacement is normal, weekends included.',
   commonIntro:
     'The older houses in Reading tend to show the same handful of signs when an air conditioner is near the end.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Reading, and When a Repair Will Do',
-        body: 'A 1950s house can easily have a nearly new system, so judge the AC, not the address. One worn part on a newer unit, whether a capacitor, an outdoor fan motor, a contactor or a fitting seeping oil, means we repair it and say so. Replacement wins when the compressor has died, refrigerant is leaking from the coil, the unit breaks down every summer, parts are discontinued, or the second floor stays hot whatever gets fixed. Some owners pick spring for the swap rather than wait for a heat wave to decide for them. Both prices sit on one sheet.',
+        body: 'A 1950s house can easily have a nearly new system, so judge the AC, not the address. When a newer unit has one worn part, whether a capacitor, an outdoor fan motor, a contactor or a fitting seeping oil, we repair it and say so. Replacement wins when the compressor has died, refrigerant is leaking from the coil, the unit breaks down every summer, parts are discontinued, or the second floor stays hot whatever gets fixed. When it does come to a new system, some owners pick spring for the swap rather than wait for a heat wave to decide for them. Either way, both prices sit on one sheet, so you can weigh the repair against the replacement before choosing.',
       },
       {
         title: 'Choosing the Right New AC in Reading',
@@ -37,7 +37,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Reading',
-        body: 'A system that quits mid-July rarely picks a convenient moment, so financing is available. You get an instant credit answer on approval, and paying ahead of schedule carries no penalty. The flat-rate price is agreed before installation starts, so the new unit doesn’t wait on your savings. A landlord in Reading with several units needing new air conditioners can finance them together.',
+        body: 'A system that quits mid-July rarely picks a convenient moment, which is why financing is available. You get an instant credit answer on approval, and paying ahead of schedule carries no penalty. Because the flat-rate price is agreed before installation starts, the new unit doesn’t have to wait on your savings, and a landlord in Reading with several units needing new air conditioners can finance them together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for AC Installation',

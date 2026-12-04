@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'This Butler County township filled with houses in one long wave, so many of its water heaters, valves and washer hoses wear out on a similar timetable. Census figures place the median home in 1988 and count the 1990s as its peak building decade. Detached single-family homes make up roughly seven in ten, and owners occupy most. When something bursts, our plumber cuts off the water, tracks the failure down and agrees a flat figure with you before fixing it.',
+    'This Butler County township filled with houses in one long wave: Census figures place the median home in 1988 and count the 1990s as its peak building decade. Because so many went up together, their water heaters, valves and washer hoses tend to wear out on a similar timetable. Detached single-family homes make up roughly seven in ten, and owners occupy most, so the person calling is usually the one deciding on the repair. When something bursts, our plumber cuts off the water, tracks the failure down and agrees a flat figure with you before fixing it.',
   emergencyParagraph:
-    'Sewage rising in the tub where your children bathe, or a split hose pouring over a finished family room, gets costlier with every hour of running water. Each year the region sits through about 100 freezing nights, and pipe in exterior walls takes the hit. Plumbers reach most township homes before nightfall, weekends included.',
+    'Sewage rising in the tub where your children bathe, or a split hose pouring over a finished family room, gets costlier with every hour of running water. Cold brings a separate danger, since the region sits through about 100 freezing nights each year and pipe in exterior walls takes the hit. Plumbers reach most township homes before nightfall, weekends included.',
   commonIntro:
     'Across West Chester, subdivision houses from the township’s big building years throw these four plumbing emergencies most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westChester: LocationServiceCopy = {
     },
     {
       q: 'How fast can an emergency plumber reach my subdivision in West Chester?',
-      a: 'On most calls a plumber reaches houses anywhere in the township that same day, Saturday and Sunday included. Shutting the main while you wait limits what we have to fix. On arrival, the plumber stops the water before anything else and quotes the repair.',
+      a: 'On most calls a plumber reaches houses anywhere in the township that same day, Saturday and Sunday included. While you wait, shutting the main valve keeps more water from spreading through the house, which limits what we have to fix later. Once the plumber arrives, stopping the water comes before anything else, and only then do you get a quote for the repair.',
     },
   ],
   overrides: {

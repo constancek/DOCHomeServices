@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Hyde Park has plenty of brick and frame houses that predate central air, and that shapes most ductless repairs we do here. Census figures show 51.6% of homes went up in 1939 or earlier, so owners added a head to cool a third floor, an attic bedroom or a back sunroom, with copper lines clipped down the outside wall. A third of the housing is in apartment buildings, where management schedules us. We pin down the failed part and quote it, and nothing gets ordered until you agree.',
   emergencyParagraph:
-    'Third floors in Hyde Park hold the afternoon heat, and Weather Service records show 90F or hotter on roughly 21 days a year. An older parent, a newborn or someone with asthma shouldn’t ride that out. Water soaking a ceiling or a scorched smell means flip the breaker off. Same-day help reaches most addresses, Saturday and Sunday included.',
+    'Third floors in Hyde Park hold the afternoon heat, and Weather Service records show 90F or hotter on roughly 21 days a year, so a dead mini split up there is more than a nuisance. An older parent, a newborn or someone with asthma shouldn’t ride that out. If water is soaking a ceiling or you smell something scorched, flip the breaker off before you call. Same-day help reaches most addresses, Saturday and Sunday included.',
   commonIntro:
     'Most ductless calls in Hyde Park are for rooms the original ductwork never reached. These four show up most often.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Hyde Park',
-        body: 'An old house in Hyde Park can easily carry a ductless unit installed last spring, so the house’s age decides nothing. The equipment does. Fixable jobs include a weeping flare connection at the head, a seized outdoor fan motor, a bad thermistor, a backed-up condensate pump and boards the manufacturer still stocks. Once the compressor quits, the coil itself leaks, or every summer brings another breakdown, we write up a replacement next to the repair quote. A multi-zone system where one head dies on a worn outdoor unit can go either way. You pick, and the installation side lives on our Mini-Split Installation page.',
+        body: 'An old house in Hyde Park can easily carry a ductless unit installed last spring, so the house’s age decides nothing; the equipment does. Fixable jobs include a weeping flare connection at the head, a seized outdoor fan motor, a bad thermistor, a backed-up condensate pump and boards the manufacturer still stocks. Once the compressor quits, the coil itself leaks, or every summer brings another breakdown, we write up a replacement next to the repair quote. A multi-zone system where one head dies on a worn outdoor unit can go either way. In every case you pick, and if replacement wins, the installation side lives on our Mini-Split Installation page.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Mini-Split Repair',

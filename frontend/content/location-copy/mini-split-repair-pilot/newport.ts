@@ -4,7 +4,7 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'In Newport, the mini-split that has stopped is usually hanging in a house that predates ductwork altogether. Census figures place 46.5% of the city’s housing in 1939 or earlier, so heads were fixed to plaster walls decades later and their copper snakes down the back of the building to a bracket or a slim gap between houses. Renters fill just over half the homes, which leaves the repair call with owners and managers. The code gets read, the cause confirmed, and a flat figure agreed before any cover comes off.',
   emergencyParagraph:
-    'Cincinnati’s normal July high is 86F per the National Weather Service, and attic flats soak it up all evening. Elderly tenants, infants and anyone with asthma shouldn’t ride that out. Should water come through the ceiling, or the head smell scorched, flip its breaker off. We get to most calls on the day you phone, weekends too.',
+    'Cincinnati’s normal July high is 86F per the National Weather Service, and in Newport, attic flats soak that heat up all evening, so elderly tenants, infants and anyone with asthma shouldn’t ride out a broken mini split there. Should water come through the ceiling, or the head smell scorched, flip its breaker off before anything else. We get to most calls on the day you phone, weekends too.',
   commonIntro:
     'From rowhouses on the East Row to flats in the larger buildings, these ductless faults bring most of our calls in Newport.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Spend a few minutes before spending money. New batteries in the remote, and a mode of cool, heat or dry, cure more stalled units than you’d guess. Then the breaker, then the little disconnect beside the condenser outside. Raise the head’s front cover, pull the mesh filters, and rinse and dry them. A narrow passage between houses collects trash around the outdoor unit, so clear it. Past that, a head that drips, keeps flashing, or smells musty is ours to fix. Musty usually means the coil and blower wheel are dirty. Every fault is priced before work, and each head gets tested afterward.',
+        body: 'Spend a few minutes before spending money, because new batteries in the remote and a mode set to cool, heat or dry cure more stalled units than you’d guess. If that doesn’t do it, check the breaker, then the little disconnect beside the condenser outside. Back indoors, raise the head’s front cover, pull the mesh filters, and rinse and dry them. A narrow passage between houses collects trash around the outdoor unit, so clear that too. Past those checks, a head that drips, keeps flashing or smells musty is ours to fix, and musty usually means the coil and blower wheel are dirty. Every fault is priced before work, and each head gets tested afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Newport',
-        body: 'Ignore how old the building is; the ductless system was hung long after. A leaky flare nut, a blower motor, a sensor, or a condensate pump that’s stuck in a closet gets repaired. Compressor failure, a coil that won’t hold refrigerant, a board the maker dropped, or breakdown after breakdown is when a replacement price sits beside the repair. An aging multi-zone system that loses one head may be in that group too. The owner chooses. Because the city issues its own HVAC permits, our Mini-Split Installation team files a replacement with the city building department.',
+        body: 'Ignore how old the building is; the ductless system was hung long after. A leaky flare nut, a blower motor, a sensor, or a condensate pump that’s stuck in a closet gets repaired. Compressor failure, a coil that won’t hold refrigerant, a board the maker dropped, or breakdown after breakdown is when a replacement price sits beside the repair, and an aging multi-zone system that loses one head may belong in that group too. The owner chooses between them. If it’s replacement, our Mini-Split Installation team files it with the city building department, because the city issues its own HVAC permits.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Mini-Split Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Across the river in Newport, backups mostly begin in a worn-out lateral. Census figures show nearly half of local housing standing since 1939 or before, and pipe of that vintage tends toward clay or cast iron, its joints open to roots, with the cellar floor drain as the lowest exit. Renters fill more than half of homes, many inside buildings carved into several flats sharing one outlet. Sometimes SD1’s sewer, not yours, is blocked. Your signature on a written flat rate precedes any pipe work.',
+    'Across the river in Newport, backups mostly begin in a worn-out lateral. Census figures show nearly half of local housing standing since 1939 or before, and pipe of that vintage tends toward clay or cast iron with joints open to roots, so sewage finds the cellar floor drain as the lowest exit. Renters fill more than half of homes, many inside buildings carved into several flats sharing one outlet, where one blockage reaches every unit. Sometimes the blockage sits in SD1’s sewer rather than yours, and in every case your signature on a written flat rate precedes any pipe work.',
   emergencyParagraph:
-    'Sewage pooling in a cellar is a health hazard, so keep little ones and animals upstairs. In a split building, ask neighbors to pause flushing, sinks and washers. If the level keeps creeping up and the main valve is within dry reach, turn it off. Most backup calls get a plumber that same day, Saturdays and Sundays as well.',
+    'Sewage pooling in a cellar is a health hazard, so keep little ones and animals upstairs. In a split building the other unit drains into the same line, so ask neighbors to pause flushing, sinks and washers. If the level keeps creeping up and the main valve is within dry reach, turn it off. Most backup calls get a plumber that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Pre-war houses and divided buildings across Newport tend to betray a choking sewer through one of these four clues.',
   localFaqs: [
@@ -18,7 +18,7 @@ export const newport: LocationServiceCopy = {
     },
     {
       q: 'Does a Kentucky homeowners policy pay for sewage cleanup in Newport?',
-      a: 'Only with a sewer or water backup endorsement attached, an extra that many basic policies skip. Ring your agent about it this month, well before anything floods. We photograph the cause and record the pipe, giving your claim solid evidence.',
+      a: 'Only with a sewer or water backup endorsement attached, an extra that many basic policies skip. The time to find out is before a backup, so ring your agent about it this month, well before anything floods. If one does happen, we photograph the cause and record the pipe, giving your claim solid evidence.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Newport',
-        body: 'Our plumber slides a camera into the cleanout and you watch the pipe’s interior right beside us. Roots get cut with a cable and heavy sludge gets blasted by a jetter, depending on what appears. A second pass afterward confirms healthy pipe past the blockage. Broken pipe means a written flat-rate quote before shovels come out. Lines still structurally solid can often be relined rather than excavated, while caved or separated runs get replaced. We show which side of the boundary holds the defect and file every photo and video for you.',
+        body: 'Our plumber slides a camera into the cleanout and you watch the pipe’s interior right beside us. What appears on screen decides the tool, so roots get cut with a cable and heavy sludge gets blasted by a jetter, and a second pass afterward confirms healthy pipe past the blockage. If the pipe is broken, you get a written flat-rate quote before shovels come out. Lines still structurally solid can often be relined rather than excavated, while caved or separated runs get replaced. We show which side of the boundary holds the defect and file every photo and video for you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Newport',
-        body: 'Running a snake through an old lateral pokes a hole and quits. Roots resprout from that joint, grease stays caked along the walls, and any belly keeps trapping solids, so the clog returns like clockwork. Landlords in Newport who keep paying to snake one building’s line have been funding repeat visits without anyone ever diagnosing it. Footage from a camera reveals the real culprit.',
+        body: 'Running a snake through an old lateral pokes a hole in the clog and quits. Roots resprout from that joint, grease stays caked along the walls, and any belly keeps trapping solids, so the clog returns like clockwork. Landlords in Newport who keep paying to snake one building’s line have been funding repeat visits without anyone ever diagnosing it. A camera breaks that cycle, because the footage shows which of those is the real culprit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Sewer Backup Repair',

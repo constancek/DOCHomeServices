@@ -35,7 +35,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Union',
-        body: 'Kentucky winters are hard on splices; the airport logs about 100 nights a year at or below freezing in NOAA normals. Every run gets outdoor-rated cable, gel-filled connectors and upstream GFCI protection. A lantern controlled from a switch indoors, or fresh power out to a new patio, can call for its own breaker. Transformer size matches the load so no fixture glows dimmer than its neighbor, and we file any permit and quote it all before digging.',
+        body: 'Kentucky winters are hard on splices, and NOAA normals show the airport logging about 100 nights a year at or below freezing, so every run in Union gets outdoor-rated cable, gel-filled connectors and upstream GFCI protection to keep moisture and frost out of the connections. A lantern controlled from a switch indoors, or fresh power out to a new patio, can call for its own breaker, which we plan in from the start. Transformer size matches the load so no fixture glows dimmer than its neighbor, and we file any permit and quote it all before digging.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Outdoor Lighting',

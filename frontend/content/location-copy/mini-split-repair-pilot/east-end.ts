@@ -4,7 +4,7 @@ export const eastEnd: LocationServiceCopy = {
   localParagraph:
     'In the East End, most mini-split calls come from one of two kinds of house. Census figures date 54.4% of homes here before 1940, and in those older rowhouses and two-family houses the ductless unit was usually added later to cool a top floor or a back addition the ductwork never reached. Newer houses along Riverside Drive, many built since 1990, usually have one in a bonus room or above the garage. We read the code, trace the fault and settle the price with you before a panel comes off.',
   emergencyParagraph:
-    'On about 21 days a year the temperature here hits 90F, by National Weather Service figures, and top floors in rowhouses hold onto it. That is dangerous for a baby, a grandparent or anyone who struggles to breathe if their room has no working head. Kill the breaker on a head spraying water. Same-day visits cover most calls, including weekends.',
+    'On about 21 days a year the temperature here hits 90F, by National Weather Service figures, and top floors in rowhouses hold onto that heat. For a baby, a grandparent or anyone who struggles to breathe, a room with no working head is dangerous, so same-day visits cover most calls, including weekends. If a head is spraying water, kill its breaker while you wait.',
   commonIntro:
     'Ductless calls here run from add-on heads in pre-war rowhouses to systems in newer homes near the river. The faults below turn up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners along Eastern Avenue can rule out a lot before booking. Put new batteries in the remote and choose cool, heat or dry, since the fan setting only circulates. Reset a tripped breaker once, and make sure the outdoor shutoff reads on. Each head hides mesh filters under its lid that come clean with a rinse and must dry before going back. A power blip can confuse the board, so cut the breaker briefly and restore it. If cooling returns, save the fee. Water down the plaster, white frost on the copper or a light that won’t stop flashing is our cue.',
+        body: 'Owners along Eastern Avenue can rule out a lot before booking. Put new batteries in the remote and choose cool, heat or dry, since the fan setting only circulates. Reset a tripped breaker once, and make sure the outdoor shutoff reads on. Each head also hides mesh filters under its lid that come clean with a rinse and must dry before going back. If a power blip has confused the board, cut the breaker briefly and restore it. Should cooling return after any of this, save the fee. Water down the plaster, white frost on the copper or a light that won’t stop flashing is our cue to come out.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in the East End',
@@ -38,11 +38,11 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Mini-Split Repair',
     whyParagraph:
-      'From an add-on head in a pre-war rowhouse to a newer system on Riverside Drive, we repair both kinds here. Our technicians are licensed, insured and drug-tested with background checks, and the flat price is yours to approve first.',
+      'We repair both kinds of ductless system found here, from an add-on head in a pre-war rowhouse to a newer system on Riverside Drive. The technicians who come to your door are licensed, insured and drug-tested with background checks, and they hand you the flat price to approve before any work starts.',
     sharedFaqs: [
       {
         q: 'How much does mini-split repair cost in the East End?',
-        a: 'Nobody can price it honestly before the code is read and the fault found, so we do that first. Unclogging a condensate line is a modest job next to a new fan motor, and a head high on a third-floor wall needs ladders and time. One flat figure comes to you for approval, weekends included.',
+        a: 'Nobody can price it honestly before the code is read and the fault found, so we do that first. What we find sets the cost: unclogging a condensate line is a modest job next to a new fan motor, and a head high on a third-floor wall adds ladders and time. Once we know, one flat figure comes to you for approval, weekends included.',
       },
       {
         q: 'Should I repair or replace an older mini-split in the East End?',

@@ -35,7 +35,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Dent',
-        body: 'By Census figures, 40.9% of homes in Dent heat with electricity. Electric furnaces and baseboard are counted in that too, yet it makes a heat pump a likely find in the newer houses and condos. Because it handles winter as well as summer, a heat pump is seen in spring for cooling and again in fall for heating. Plain central air next to a gas furnace sits idle in winter and needs only the spring visit.',
+        body: 'By Census figures, 40.9% of homes in Dent heat with electricity. Electric furnaces and baseboard are counted in that too, yet the share still makes a heat pump a likely find in the newer houses and condos. Because a heat pump handles winter as well as summer, it is seen in spring for cooling and again in fall for heating, while plain central air next to a gas furnace sits idle in winter and needs only the spring visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Book AC Maintenance With Us',
@@ -48,11 +48,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'How often should my AC be maintained in Dent?',
-        a: 'Annually, ideally in spring, while technicians have open dates. The National Weather Service counts about 21 days a year at or above 90F in this area, and the goal is a system checked well before the first of those. Owners of a heat pump should add a fall appointment.',
+        a: 'Once a year, ideally in spring, while technicians still have open dates. The National Weather Service counts about 21 days a year at or above 90F in this area, and a spring visit gets the system checked well before the first of those arrives. If you own a heat pump, add a fall appointment as well, because it carries the heating load through winter too.',
       },
       {
         q: 'What can I do myself to keep my AC running well?',
-        a: 'Swap the filter when it greys over, keep a clear ring of ground around the condenser free of grass and mulch, keep registers and returns uncovered, and put new batteries in the thermostat when its screen dims. Leave panel screws, copper line sets and coil fins for whoever we send.',
+        a: 'Swap the filter when it grays over, keep a clear ring of ground around the condenser free of grass and mulch, keep registers and returns uncovered, and put new batteries in the thermostat when its screen dims. Leave panel screws, copper line sets and coil fins for whoever we send.',
       },
     ],
   },

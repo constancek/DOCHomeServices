@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'In Norwood, most central air was added to a house that was never built for it. Census figures show two out of three homes went up before 1940, so ducts run through attics and closets, and the old wiring sometimes needs a new circuit before a condenser can go in. Just over half of households rent, many in brick two-families with a condenser for each unit side by side on a small lot. We track down which unit failed and why, and you see the price before we start.',
   emergencyParagraph:
-    'Heat builds fastest in Norwood’s top-floor apartments and the upstairs of old two-families, and older tenants living alone are most at risk. The National Weather Service counts about 21 days a year at 90 degrees or higher in Cincinnati. We repair central air, heat pumps and ductless mini-splits, and most calls get same-day service, weekends included.',
+    'Heat builds fastest in Norwood’s top-floor apartments and the upstairs of old two-families, and older tenants living alone are most at risk when it does. Those spells come often enough to plan for, since the National Weather Service counts about 21 days a year at 90 degrees or higher in Cincinnati. When the cooling quits, we repair central air, heat pumps and ductless mini-splits, and most calls get same-day service, weekends included.',
   commonIntro:
     'Most Norwood cooling was added to pre-war houses and two-families long after they were built. These are the repairs we make most often:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const norwood: LocationServiceCopy = {
     },
     {
       q: 'Do you work on Norwood two-families with two separate systems?',
-      a: 'Yes. About a quarter of Norwood homes are in buildings with two to four units, and most have a separate furnace, coil and condenser for each one. We confirm which condenser serves which apartment before testing, and we price each unit’s repair separately so the owner can see where the money goes.',
+      a: 'Yes. About a quarter of homes in Norwood are in buildings with two to four units, and most have a separate furnace, coil and condenser for each one. We confirm which condenser serves which apartment before testing, and we price each unit’s repair separately so the owner can see where the money goes.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Swap the filter and look at the breaker first. If the breaker tripped once and holds after a reset, or a clean filter brings the cold air back, you don’t need a technician. In a two-family, make sure you’re checking your own thermostat and breaker, because labels in older buildings aren’t always right. Renters should report the problem to the landlord before anyone books. Call us if the breaker keeps tripping or the condenser hums without the fan turning. We inspect the indoor and outdoor sides and explain the cause. You approve a flat price before work begins, and we run the system and check the vents afterward.',
+        body: 'Swap the filter and look at the breaker first. If the breaker tripped once and holds after a reset, or a clean filter brings the cold air back, you don’t need a technician. In a two-family, make sure you’re checking your own thermostat and breaker, because labels in older buildings aren’t always right, and renters should report the problem to the landlord before anyone books. Call us if the breaker keeps tripping or the condenser hums without the fan turning. We inspect the indoor and outdoor sides and explain the cause, then you approve a flat price before work begins, and we run the system and check the vents afterward.',
       },
       {
         title: 'Repair or Replace Your AC in Norwood?',
-        body: 'Judge the equipment, not the house. A Norwood home from the 1920s can have a condenser that went in last decade, and that one deserves a repair. A worn-out system with a failed compressor usually doesn’t. In old houses, replacement can mean an electrical upgrade, since the original wiring may not carry a new condenser circuit, and some rooms are better served by a ductless mini-split. The City of Norwood Building Department issues the replacement permit, and we file it. Keep an eye on the electric bill too. If it climbs while the weather stays the same, a slow leak or a matted outdoor coil is the usual reason.',
+        body: 'Judge the equipment, not the house. A Norwood home from the 1920s can have a condenser that went in last decade, and that one deserves a repair, while a worn-out system with a failed compressor usually doesn’t. The electric bill helps you tell them apart: if it climbs while the weather stays the same, a slow leak or a matted outdoor coil is the usual reason. In old houses, replacement can mean an electrical upgrade, since the original wiring may not carry a new condenser circuit, and some rooms are better served by a ductless mini-split. The City of Norwood Building Department issues the replacement permit, and we file it.',
       },
     ],
     whyTitle: 'Why Norwood Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const norwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Norwood?',
-        a: 'It depends on the fault, so we test before we price. Replacing a contactor on a side-by-side condenser is quick. Tracing a leak in ducts or line sets run through plaster walls takes longer. You get a flat-rate price to approve before work starts, and evening or weekend visits carry no overtime fees.',
+        a: 'It depends on the fault, so we test before we price. Replacing a contactor on a side-by-side condenser is quick, while tracing a leak in ducts or line sets run through plaster walls takes longer, and the price follows that difference. You get a flat-rate price to approve before work starts, and evening or weekend visits carry no overtime fees.',
       },
       {
         q: 'Is it worth repairing an older AC in Norwood?',

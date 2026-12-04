@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'In Ludlow, an old lateral giving out is behind most sewer backups. Going by Census figures, six in ten homes in the city date from 1939 or earlier, so the lateral is often clay or cast iron with joints roots love, and the cellar floor drain shows trouble before any toilet does. Attached houses and doubles may share one way out. In the low-lying north end, a high Ohio can leave silt in the main. The price is written down and yours to approve before a wrench comes out.',
+    'In Ludlow, an old lateral giving out is behind most sewer backups. Going by Census figures, six in ten homes in the city date from 1939 or earlier, so the lateral is often clay or cast iron with joints roots love, and the cellar floor drain shows trouble before any toilet does. Attached houses and doubles may share one way out, so a blockage can reach more than one household, and in the low-lying north end, a high Ohio can leave silt in the main. The price is written down and yours to approve before a wrench comes out.',
   emergencyParagraph:
-    'Whatever comes up through a basement drain is raw sewage, so kids and pets keep their distance. Every flush and rinse makes it worse, so the house goes dry. Close the main valve if the level still climbs and you can reach it safely. Most of these calls in Ludlow see a plumber that same day, weekends too.',
+    'Whatever comes up through a basement drain is raw sewage, so kids and pets keep their distance. Every flush and rinse adds to it, so the house goes dry until the line is clear, and if the level still climbs, close the main valve if you can reach it safely. Most of these calls in Ludlow see a plumber that same day, weekends too.',
   commonIntro:
     'Older houses and doubles in Ludlow usually give a few warnings before the basement floods with sewage.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const ludlow: LocationServiceCopy = {
     },
     {
       q: 'If I rent a house in Ludlow, who calls the plumber?',
-      a: 'Your landlord does. Let the owner or manager know fast, in writing if possible, and run no water until the problem is sorted. The owner signs off on our flat price, and we pick a time to get into the basement while you’re home.',
+      a: 'Your landlord does. Let the owner or manager know fast, in writing if possible, and run no water until the problem is sorted, since every flush or shower can push more sewage into the basement. The owner signs off on our flat price, and we pick a time to get into the basement while you’re home.',
     },
   ],
   overrides: {
@@ -54,7 +54,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Will a sewer repair tear up my yard in Ludlow?',
-        a: 'Not necessarily. When the camera shows a lateral that has cracked but kept its round, we can usually line it from inside. A slumped or separated stretch has to be replaced. Which of those your pipe needs is something we show you on video before you decide.',
+        a: 'Not necessarily. When the camera shows a lateral that has cracked but kept its round, we can usually line it from inside without digging a trench. A slumped or separated stretch has to be replaced. Which of those your pipe needs is something we show you on video before you decide.',
       },
     ],
   },

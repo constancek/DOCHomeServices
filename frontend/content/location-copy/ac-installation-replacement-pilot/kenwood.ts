@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the housing in Kenwood was built in the 1960s and 1970s (the Census median is 1967), and it mixes houses with condos and apartment complexes. Houses of that age often have ducts already, but they were laid out for the first system, so we test whether they can feed a new one. Condensers often sit on narrow slabs between houses. In a condo or apartment, the replacement belongs to the owner or management. You’ll see a fixed price before work, and a repair quote when that solves it.',
+    'Nearly half the housing in Kenwood was built in the 1960s and 1970s (the Census median is 1967), and it mixes houses with condos and apartment complexes. Houses of that age often have ducts already, but they were laid out for the first system, so we test whether they can feed a new one, and we look at where the condenser sits, since many are on narrow slabs between houses. In a condo or apartment, the replacement belongs to the owner or management. Either way you’ll see a fixed price before work, and a repair quote when that solves it.',
   emergencyParagraph:
-    'Roughly 21 days a year hit 90F, according to the National Weather Service, and a condo or house with a dead AC on one of them is hard on elderly residents, newborns and people with heart or lung conditions. If you smell burning, leave the system off. Same-day replacement handles most calls when the unit is stocked, including weekends.',
+    'Roughly 21 days a year hit 90F, according to the National Weather Service, and a condo or house with a dead AC on one of them is hard on elderly residents, newborns and people with heart or lung conditions. If you smell burning, leave the system off until we’ve looked at it. When the unit is stocked, same-day replacement handles most calls, including weekends.',
   commonIntro:
     'In Kenwood, between the 1960s houses, the condos and the larger complexes, these are the prompts for a replacement quote:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Kenwood',
-        body: 'We run the cooling load for the house or condo as it stands today, not the figure printed on the old equipment. Oversized, an AC cycles in short bursts, cools patchily and leaves the air damp. Ducts laid out in the 1960s get measured and leak-tested, particularly where a basement has since been finished. The condenser is matched to the existing coil and furnace and leveled with clearance on its slab. Condo installs follow building rules on placement. The old unit and its refrigerant are handled and removed properly.',
+        body: 'We run the cooling load for the house or condo in Kenwood as it stands today, not the figure printed on the old equipment, because an oversized AC cycles in short bursts, cools patchily and leaves the air damp. Ducts laid out in the 1960s get measured and leak-tested, particularly where a basement has since been finished and the house asks more of them. The condenser is matched to the existing coil and furnace and leveled with clearance on its slab, and condo installs follow building rules on placement. Once the new system is running, the old unit and its refrigerant are handled and removed properly.',
       },
       {
         title: 'Financing a New AC in Kenwood',
@@ -42,7 +42,7 @@ export const kenwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Kenwood Choose Us for AC Installation',
     whyParagraph:
-      'Condo closets, tight slabs between houses and apartment complexes make up much of our work in Kenwood. We’re licensed and insured, you approve a flat price first, and if the result isn’t right, we fix it or you don’t pay.',
+      'Condo closets, tight slabs between houses and apartment complexes make up much of our work in Kenwood, and each one changes where the new system can sit. We’re licensed and insured, you approve a flat price first, and if the result isn’t right, we fix it or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a replacement AC in Kenwood?',
@@ -54,7 +54,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Is a same-day AC replacement possible in Kenwood?',
-        a: 'On most calls, if the matching unit is stocked, and most changeouts finish within the working day. Ordered equipment changes that, and we explain the timing the same day. Condos sometimes need building notice first, which can push the start back.',
+        a: 'On most calls, yes, as long as the matching unit is stocked, and most changeouts finish within the working day. When the equipment has to be ordered, the timing changes, and we explain it the same day. Condos sometimes need building notice first, which can push the start back.',
       },
     ],
   },

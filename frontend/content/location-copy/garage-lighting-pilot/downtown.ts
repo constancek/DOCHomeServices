@@ -27,7 +27,7 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Downtown Cincinnati',
-        body: 'Townhouse garages tend to be compact, so slim LED panels or low-profile ceiling fixtures fit better than long shop strips, with a utility light over any storage wall. LEDs give strong light for little electricity, stay cool under a low ceiling and rarely need replacing. NOAA 1991 to 2020 normals put the January low at CVG near 23°F, and a garage on an exterior wall gets cold, so we buy cold-rated fixtures. A 4000K color keeps things crisp. We look at how the garage is used, its layout and wiring, then position, mount and test every light to code.',
+        body: 'Townhouse garages tend to be compact, so slim LED panels or low-profile ceiling fixtures fit better than long shop strips, with a utility light over any storage wall. LEDs give strong light for little electricity, stay cool under a low ceiling and rarely need replacing. They also have to handle the cold: NOAA 1991 to 2020 normals put the January low at CVG near 23°F, and a garage on an exterior wall gets cold, so we buy cold-rated fixtures, set at a 4000K color that keeps things crisp. Before any of it goes up, we look at how the garage is used, its layout and wiring, then position, mount and test every light to code.',
       },
       {
         title: 'Garage Lighting Layouts in Downtown Cincinnati',

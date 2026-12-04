@@ -8,7 +8,7 @@ export const elsmere: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why is my garage light slow to come on in winter in Elsmere?',
-      a: 'Many LED fixtures flicker or stay dim below their rated temperature, and NOAA normals set the January low at CVG near 23°F. Try a new bulb, look at the switch and breaker, and reset any tripped GFCI outlet. If it still lags, a cold-rated fixture cures it.',
+      a: 'Many LED fixtures flicker or stay dim below their rated temperature, and NOAA normals set the January low at CVG near 23°F, so an unheated garage can sit below that rating for weeks. Before blaming the cold, try a new bulb, look at the switch and breaker, and reset any tripped GFCI outlet. If it still lags, a cold-rated fixture cures it.',
     },
     {
       q: 'Can a renter in Elsmere have new garage lighting put in?',
@@ -35,7 +35,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Elsmere',
-        body: 'Weatherproof lights over the garage door and a motion fixture covering the drive make it easier to unload after dark. Power tools tend to push a garage beyond its single circuit, and if yours is maxed out we add a new one and tell you its cost before starting. Receptacles for tools can go in on the same trip under one permit, which we file whenever the work requires it.',
+        body: 'Weatherproof lights over the garage door and a motion fixture covering the drive make it easier to unload after dark. Inside, power tools tend to push a garage beyond its single circuit, and if yours is maxed out we add a new one and tell you its cost before starting. Receptacles for those tools can go in on the same trip under one permit, which we file whenever the work requires it.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Garage Lighting',

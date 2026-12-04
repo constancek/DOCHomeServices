@@ -31,16 +31,16 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Delhi Hills',
-        body: 'An attic is not outdoors. Steam sent there condenses on the cold side of the roof, soaks the insulation, wets the framing and starts mold. In some houses in Delhi Hills, the original fan was hooked to a short, flimsy hose that ends on the attic floor. We replace that with a sealed duct to a roof or wall cap. An upstairs bath exits through the roof; a basement bath on a sloping lot leaves through the wall with the most height above grade. Every joint is taped.',
+        body: 'An attic is not outdoors. Steam sent there condenses on the cold side of the roof, soaks the insulation, wets the framing and starts mold. In some houses in Delhi Hills, the original fan was hooked to a short, flimsy hose that ends on the attic floor, and we replace that with a sealed duct to a roof or wall cap. Where the duct exits depends on the bath: an upstairs bath goes out through the roof, while a basement bath on a sloping lot leaves through the wall with the most height above grade. Every joint is taped so the moist air reaches the cap.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Delhi Hills',
-        body: 'A busy cooktop clouds the air with moisture, warmth and a fine grease haze, and if the hood just recirculates, that haze ends up on cabinet doors, counters and the ceiling. In Delhi Hills, we restore pull to kitchen fans that have weakened or turned loud, replace those that can’t be saved, and vent them out through a wall or the roof. Cooking is more comfortable that way, and wiping down takes less time.',
+        body: 'A busy cooktop clouds the air with moisture, warmth and a fine grease haze, and if the hood just recirculates, that haze ends up on cabinet doors, counters and the ceiling. In Delhi Hills, we fix that by restoring pull to kitchen fans that have weakened or turned loud, replacing those that can’t be saved, and venting them out through a wall or the roof so the moisture and grease leave the house. Cooking is more comfortable that way, and wiping down takes less time.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our electricians are licensed, and the first thing they do is check airflow and venting. A fan that can be repaired gets repaired. A new one is wired and vented to code, at a price you approved beforehand.',
+      'Our electricians are licensed, and the first thing they do is check airflow and venting, since that shows whether the fan itself is at fault. A fan that can be repaired gets repaired, and a new one is wired and vented to code, at a price you approved beforehand.',
     sharedFaqs: [
       {
         q: 'How much does a new bathroom fan cost in Delhi Hills?',

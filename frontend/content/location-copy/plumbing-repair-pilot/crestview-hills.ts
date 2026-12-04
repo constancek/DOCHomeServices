@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Crestview Hills is mostly 1980s and 1990s housing, with a Census median year of 1984, so the plumbing repair we do here starts at fixtures and fittings far more often than at pipe. About a quarter of homes are attached townhomes and another fifth are apartments, which means a seeping toilet base or a washer hose can wet the unit beside you. Roughly one household in four rents and goes through the landlord. We locate the fault and you sign off on a fixed price first.',
+    'Crestview Hills is mostly 1980s and 1990s housing, with a Census median year of 1984, so the plumbing repair we do here starts at fixtures and fittings far more often than at pipe. About a quarter of homes are attached townhomes and another fifth are apartments, which means a seeping toilet base or a washer hose can wet the unit beside you as well as your own. Roughly one household in four rents, and those repairs go through the landlord. Either way, we locate the fault and you sign off on a fixed price first.',
   emergencyParagraph:
-    'A blown washer hose or a tank overflowing in a townhome can soak through a party wall or the ceiling below, and the damage climbs every hour. Close the main shutoff. Wet flooring is a fall hazard for older relatives. Lines in outside walls can freeze in weather below freezing. Most calls are handled the same day, weekends included.',
+    'A blown washer hose or a tank overflowing in a townhome can soak through a party wall or the ceiling below, and the damage climbs every hour, so close the main shutoff first. Keep older relatives off the wet flooring, which is a fall hazard while you wait. In weather below freezing, lines in outside walls can freeze as well. Most calls are handled the same day, weekends included.',
   commonIntro:
     'With most homes here built in the eighties and nineties, these signs in Crestview Hills usually trace to a worn part or a loose connection.',
   localFaqs: [
@@ -18,7 +18,7 @@ export const crestviewHills: LocationServiceCopy = {
     },
     {
       q: 'Can I book a plumbing repair directly as a renter in Crestview Hills?',
-      a: 'Start with your landlord or manager, preferably in writing, since the owner books and pays. We settle the flat price with the owner. While you wait, the oval valve behind the toilet or under the sink stops the water if something starts to overflow.',
+      a: 'Start with your landlord or manager, preferably in writing, since the owner books and pays, and we settle the flat price with them. While you wait, the oval valve behind the toilet or under the sink stops the water if something starts to overflow.',
     },
   ],
   overrides: {
@@ -41,7 +41,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Crestview Hills',
-        body: 'If a single bathroom faucet runs thin, the aerator has probably caught grit, and rinsing it is the starting point. If every faucet runs thin, the cause sits upstream, at a half-closed valve or the line coming in. A drain that keeps clogging means a dirty trap or a blockage further along. We pin down which, even out the pressure that newer houses often get wrong and offer upkeep visits.',
+        body: 'If a single bathroom faucet runs thin, the aerator has probably caught grit, and rinsing it is the starting point. If every faucet runs thin, the cause sits upstream, at a half-closed valve or the line coming in. A drain that keeps clogging is a separate problem, pointing to a dirty trap or a blockage further along. We pin down which one you have, even out the pressure that newer houses often get wrong, and offer upkeep visits to keep it that way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crestview Hills Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does plumbing repair include for a townhome in Crestview Hills?',
-        a: 'It includes the everyday faults inside your home, from toilets that run or leak and dripping faucets to shower and tub valves, slow drains, uneven pressure and washer or dishwasher hookups. Sewer lines and repiping are separate services, and we tell you if we see signs pointing that way.',
+        a: 'It includes the everyday faults inside your home, from toilets that run or leak and dripping faucets to shower and tub valves, slow drains, uneven pressure and washer or dishwasher hookups. Bigger work outside that list, such as sewer lines and repiping, comes under separate services, and we tell you if we see signs pointing that way.',
       },
       {
         q: 'How do you set a price for plumbing repair in Crestview Hills?',

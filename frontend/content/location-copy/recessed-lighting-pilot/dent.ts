@@ -27,15 +27,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Dent',
-        body: 'A builder’s single light per room, with dark corners left over, is the usual starting point in newer houses along Harrison Avenue. Swap in a fresh bulb and look at the switch, the panel breaker and whether the dimmer handles LED. If that changes nothing, we pay attention to where the cooking, sitting and walking happen and send light there. Cans spread too far apart open shadows between them, and too many make the place look bleached out. Then the room and ceiling get looked over, placement mapped, a fixture count suggested and a quote written.',
+        body: 'A builder’s single light per room, with dark corners left over, is the usual starting point in newer houses along Harrison Avenue. If a light has simply quit, swap in a fresh bulb and look at the switch, the panel breaker and whether the dimmer handles LED. When that changes nothing, or the room was always too dim, we pay attention to where the cooking, sitting and walking happen and send light there. Spacing matters, since cans spread too far apart open shadows between them, and too many make the place look bleached out. Then the room and ceiling get looked over, placement mapped, a fixture count suggested and a quote written.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Dent',
-        body: 'Drywall from the 1990s onward cuts cleanly, but the space above still runs the show. Below an attic, every housing in contact with insulation must be IC-rated. Condo ceilings between units are often fire-rated, and one gets opened only with a plan that leaves the rating whole. The cans typically want a circuit of their own or a load calculation, and the cable already overhead stays protected. Open joists in a lower level make life easy. Here in Green Township, Inspection Bureau, Inc. (IBI) issues the electrical permit, and our office applies.',
+        body: 'Drywall from the 1990s onward cuts cleanly, but the space above still runs the show. Below an attic, every housing in contact with insulation must be IC-rated, and condo ceilings between units are often fire-rated, so one gets opened only with a plan that leaves the rating whole. Power needs its own check, since the cans typically want a circuit of their own or a load calculation, and the cable already overhead stays protected. Open joists in a lower level make life easy by comparison. Here in Green Township, Inspection Bureau, Inc. (IBI) issues the electrical permit, and our office applies.',
       },
       {
         title: 'LED Recessed Lighting by Room in Dent',
-        body: 'In an open kitchen, LED cans above the island and the counter run spread even light across cooking, reading and homework. A condo bathroom gets a damp-rated can. Downstairs, a finished level keeps an uncluttered ceiling. Small accent trims can pick out cabinets or a photo wall. Power use falls compared with older bulbs, and replacements come rarely in a busy house.',
+        body: 'In an open kitchen, LED cans above the island and the counter run spread even light across cooking, reading and homework. In other rooms the can changes with the job, a damp-rated one in a condo bathroom and an uncluttered ceiling on a finished lower level, while small accent trims can pick out cabinets or a photo wall. Power use falls compared with older bulbs, and replacements come rarely in a busy house.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Recessed Lighting',

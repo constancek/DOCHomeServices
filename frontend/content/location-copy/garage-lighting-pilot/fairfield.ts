@@ -27,7 +27,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Fairfield',
-        body: 'In Fairfield, attached garages mostly get LED shop strips or thin panel fixtures, with a utility lamp wherever the hands-on work happens. Hardly anyone heats them, and NOAA’s normals tally about 100 nights a year at or below freezing, so cold-start ratings decide what we buy. Compared with the old fluorescent tubes, LEDs pour out more light on less current, stay cool and seldom need attention. Garages breed dust, so give the lenses a wipe when they look grey. We begin with your habits and the existing wiring, then settle placement, mount everything and test it against code.',
+        body: 'In Fairfield, attached garages mostly get LED shop strips or thin panel fixtures, with a utility lamp wherever the hands-on work happens. Hardly anyone heats them, and NOAA’s normals tally about 100 nights a year at or below freezing, so cold-start ratings decide what we buy. Compared with the old fluorescent tubes, LEDs pour out more light on less current, stay cool and seldom need attention beyond a wipe of the lenses when garage dust turns them gray. We begin with your habits and the existing wiring, then settle placement, mount everything and test it against code.',
       },
       {
         title: 'Garage Lighting Layouts in Fairfield',
@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Fairfield',
-        body: 'Weatherproof lamps beside the garage door and a sensor light over the walk make parking and finding the door easier at night. When the garage circuit already trips under new lights, we run a separate one and price it first. Compressor outlets can be added during that visit, sparing a second trip and permit. Electrical contractors must register with the City of Fairfield, whose Building & Zoning Division issues the permit we pull where one is needed.',
+        body: 'Weatherproof lamps beside the garage door and a sensor light over the walk make parking and finding the door easier at night. Adding them sometimes shows the garage circuit is already at its limit, and when it trips under new lights, we run a separate one and price it first. Compressor outlets can be added during that same visit, sparing a second trip and permit. Electrical contractors must register with the City of Fairfield, whose Building & Zoning Division issues the permit we pull where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Garage Lighting',

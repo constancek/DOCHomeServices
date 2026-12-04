@@ -4,7 +4,7 @@ export const madeira: LocationServiceCopy = {
   localParagraph:
     'In Madeira, most plumbing emergencies trace back to the postwar building boom. The 1950s alone produced about three in ten homes here, Census figures show, and plenty more went up in the years around them. Nine in ten are detached houses, most of them owner-occupied, with supply lines and drain stacks that have served several families by now. When one gives out, the leak gets shut down first and you approve a flat price before we repair anything.',
   emergencyParagraph:
-    'A pipe cracking above a finished room, or sewage pushing up where kids play, does more harm by the hour. NOAA normals give Cincinnati about 100 freezing nights a year, and a run hugging an outside wall in an Eisenhower-era house can rupture. Calls in Madeira usually put a plumber in the driveway that day, weekends included.',
+    'A pipe cracking above a finished room, or sewage pushing up where kids play, does more harm by the hour. Cold adds to the risk, since NOAA normals give Cincinnati about 100 freezing nights a year, and a run hugging an outside wall in an Eisenhower-era house can rupture on one of them. Calls in Madeira usually put a plumber in the driveway that day, weekends included.',
   commonIntro:
     'From South Kenwood to the streets near the old depot, most houses in Madeira date from the postwar decades, and they call us out for these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const madeira: LocationServiceCopy = {
     },
     {
       q: 'Why would water pressure suddenly fall off across my whole house in Madeira?',
-      a: 'A sudden drop at every tap usually points to a broken service line, a main valve that has failed inside, or old supply pipe that has narrowed. About half of Madeira is on Indian Hill Water Works, so ask a neighbor on your own street whether their water is normal, then call us.',
+      a: 'A sudden drop at every tap usually points to a broken service line, a main valve that has failed inside, or old supply pipe that has narrowed. About half of Madeira is on Indian Hill Water Works, so first ask a neighbor on your own street whether their water is normal, which tells you whether the drop is on the street or inside your house, then call us.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Madeira',
-        body: 'Sewage creeping up through a tub or shower drain almost always means the line to the street is blocked, and a gurgle from several fixtures at once confirms it. We clear it quickly, and a camera goes down the line when a clog keeps coming back. A tank that leaks from its base, or simply quits on a weeknight, gets fixed or replaced that same day if we can, tank or tankless. A toilet stuck refilling and a pressure drop through the house count too. Safety and working fixtures come back first, and the permanent repair follows.',
+        body: 'Sewage creeping up through a tub or shower drain almost always means the line to the street is blocked, and a gurgle from several fixtures at once confirms it. We clear it quickly, and a camera goes down the line when a clog keeps coming back. Water heaters are the other common call: a tank that leaks from its base, or simply quits on a weeknight, gets fixed or replaced that same day if we can, tank or tankless. A toilet stuck refilling and a pressure drop through the house count as emergencies too. On all of these, safety and working fixtures come back first, and the permanent repair follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Madeira',

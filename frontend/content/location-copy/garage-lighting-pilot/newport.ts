@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Plenty of the brick and frame houses in Newport keep their garage out back on the alley, and inside hangs a single porcelain socket wired off a line strung from the house generations ago. Real light there takes a row of fixtures and a feed that can stand the load. Census counts put the median home at 1947, close to half from 1939 or before, and renters fill more than half the homes. We find out what the garage holds, test the old feed and name a price up front.',
+    'Plenty of the brick and frame houses in Newport keep their garage out back on the alley, and inside hangs a single porcelain socket wired off a line strung from the house generations ago. Real light there takes a row of fixtures and a feed that can stand the load. Garages like that are common because the housing is old: Census counts put the median home at 1947, close to half from 1939 or before, and renters fill more than half the homes. We find out what the garage holds, test the old feed and name a price up front.',
   commonIntro:
     'Around Newport, these garage problems are the ones we hear about most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Newport',
-        body: 'In Newport, old alley garages mostly get LED shop units along the ceiling and maybe a flat panel over the bench. Measured against that porcelain socket, they give far more light from far less electricity, run cool near the rafters and burn so long that lamp changes nearly stop. Heat is rare out there, and NOAA normals log roughly 100 nights a year at or below freezing at CVG, so our fixtures carry a cold-start rating. Close to 4000K, the light looks like a clear workshop daylight. We go from how you use the space and the wiring we find to placement, install and a full code test.',
+        body: 'In Newport, old alley garages mostly get LED shop units along the ceiling and maybe a flat panel over the bench. Measured against that porcelain socket, they give far more light from far less electricity, run cool near the rafters and burn so long that lamp changes nearly stop. The other test is cold, because heat is rare out there and NOAA normals log roughly 100 nights a year at or below freezing at CVG, so our fixtures carry a cold-start rating. Close to 4000K, the light looks like a clear workshop daylight. The job runs from how you use the space and the wiring we find, through placement and install, to a full code test.',
       },
       {
         title: 'Garage Lighting Layouts in Newport',
@@ -44,7 +44,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of garage lighting in Newport?',
-        a: 'Fixture count, layout, the cable path from the house and whether the garage gets its own circuit all shape the number, and you see a flat rate first. The City of Newport Building Department handles electrical permits, and we pull the permit where one is needed.',
+        a: 'Fixture count, layout, the cable path from the house and whether the garage gets its own circuit all shape the number, and you see a flat rate first. A new circuit can bring a permit with it, and since the City of Newport Building Department handles electrical permits, we pull one there where it’s needed.',
       },
       {
         q: 'How much time does a garage lighting job usually take in Newport?',
@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'What kind of garage lights hold up in Newport?',
-        a: 'Sealed LED shop units come first for most garages here, rated for cold starts when there is no heat, in a neutral white that works for parking and projects alike. Qualifying homeowners can finance larger lighting jobs.',
+        a: 'Sealed LED shop units come first for most garages here. They are rated for cold starts when there is no heat, and their neutral white works for parking and projects alike. When the plan grows past a fixture or two, qualifying homeowners can finance the larger lighting job.',
       },
     ],
   },

@@ -28,11 +28,11 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Hyde Park',
-        body: 'Picture two meters inside a GFCI, one on the wire feeding your hair dryer and one on the wire bringing current home. If the readings part company, the shortfall is going somewhere it shouldn’t, possibly through your hand to a wet tile floor, and the device cuts out. It reacts to the imbalance, never to water. Bathrooms, kitchen counters, garages, basements and outdoor receptacles all need this protection under code, and a lot of original bathrooms in Hyde Park were finished decades before the rule. A USB receptacle by the bed or the kitchen desk saves hunting for adapters.',
+        body: 'Picture two meters inside a GFCI, one on the wire feeding your hair dryer and one on the wire bringing current home. If the readings part company, the shortfall is going somewhere it shouldn’t, possibly through your hand to a wet tile floor, and the device cuts out. It reacts to the imbalance, never to water. Bathrooms, kitchen counters, garages, basements and outdoor receptacles all need this protection under code, and a lot of original bathrooms in Hyde Park were finished decades before the rule. While those receptacles are being updated, a USB receptacle by the bed or the kitchen desk saves hunting for adapters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Hyde Park',
-        body: 'First, go room to room hunting for a GFCI with its reset button sticking out; a single one in a bath, down in the basement, out in the garage or by the porch door can feed receptacles two rooms away. Push it in. Then open the panel door and find any handle resting halfway. In Hyde Park, pre-war living rooms often have a receptacle run from the wall switch by the door, so try that too. Swapping in USB charging or a smart switch is a nicety and fixes nothing. A plate that’s warm or brown, a hum, a spark, or a breaker that won’t stay put is for us.',
+        body: 'Start by going room to room hunting for a GFCI with its reset button sticking out, because a single one in a bath, down in the basement, out in the garage or by the porch door can feed receptacles two rooms away. Push it in, then open the panel door and look for any handle resting halfway. In Hyde Park, pre-war living rooms often have a receptacle run from the wall switch by the door, so flip that switch too before deciding the outlet is dead. Swapping in USB charging or a smart switch is a nicety and fixes nothing. A plate that’s warm or brown, a hum, a spark, or a breaker that won’t stay put is for us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Hyde Park',
@@ -49,11 +49,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'What is a GFCI checking for, exactly?',
-        a: 'A leak. Current that leaves on one conductor should all return on the other, and when a sliver goes missing, it may be travelling through whoever is holding the appliance. The GFCI drops power almost instantly. Water isn’t the trigger, only the usual reason for the leak.',
+        a: 'A leak. Current that leaves on one conductor should all return on the other, and when a sliver goes missing, it may be traveling through whoever is holding the appliance, so the GFCI drops power almost instantly. Water isn’t the trigger, only the usual reason for the leak.',
       },
       {
         q: 'Is it safe to change a receptacle myself in Hyde Park?',
-        a: 'The screws are easy; the judgement isn’t. Which circuit the box sits on, whether a ground actually exists, and whether code now wants GFCI protection there all decide if the new device is safe, and the mistakes stay hidden behind the plate. A licensed electrician settles each one and tests it.',
+        a: 'The screws are easy, but the judgment isn’t. Which circuit the box sits on, whether a ground actually exists, and whether code now wants GFCI protection there all decide if the new device is safe, and the mistakes stay hidden behind the plate. A licensed electrician settles each one and tests it.',
       },
     ],
   },

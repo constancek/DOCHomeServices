@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was begun in the 1970s but mostly built in the 1980s and 90s; the median house dates to 1990, by Census figures. Gas and electricity heat almost equal shares. About a quarter of homes are condos or townhomes, often with the furnace tucked in a utility closet, and the rest keep it in a basement. That makes the tune-up a filter, blower, burner and safety-control job rather than chimney work. We agree the price first and tell you if it needs nothing.',
+    'Beckett Ridge was begun in the 1970s but mostly built in the 1980s and 90s, and the median house dates to 1990, by Census figures. Gas and electricity heat almost equal shares. About a quarter of homes are condos or townhomes, often with the furnace tucked in a utility closet, and the rest keep it in a basement. In houses this young, the tune-up is a filter, blower, burner and safety-control job rather than chimney work. We agree the price first and tell you if it needs nothing.',
   commonIntro:
     'In detached houses and townhomes alike in Beckett Ridge, these tend to come before a fall booking:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Beckett Ridge',
-        body: 'Townhome closet or basement, a visit in Beckett Ridge, Ohio, covers the same ground. We pull the filter and fit a fresh one if it’s dirty, brush the blower wheel clean and look the motor over. A heating call from the thermostat shows whether the controls answer properly. Terminals get snugged, and each safety device, pressure switch, flame sensor, limit, is made to trip. On gas, we watch the burners light, check the igniter and read the flame before scanning the heat exchanger for cracks. Townhome vent pipe can run a long way through walls, so we follow it out. Then a full cycle. Repairs get priced; you decide.',
+        body: 'Whether the furnace sits in a townhome closet or a basement, a visit in Beckett Ridge, Ohio, covers the same ground. We pull the filter and fit a fresh one if it’s dirty, brush the blower wheel clean and look the motor over. A heating call from the thermostat then shows whether the controls answer properly. Terminals get snugged, and each safety device, the pressure switch, flame sensor and limit, is made to trip. On gas, we watch the burners light, check the igniter and read the flame before scanning the heat exchanger for cracks. Townhome vent pipe can run a long way through walls, so we follow it out. The visit finishes with a full heating cycle, and any repair gets priced for you to decide on.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money in Beckett Ridge when the furnace has no paper trail, when you’ve just moved in, when that dusty first-week smell refuses to clear, or when a rattle, squeal or short cycling shows up out of nowhere. A condo you rent out deserves the same. Save it if the furnace had service within the past year and behaves. A furnace that won’t heat at all goes to Furnace Repair, and a heat pump or boiler home books that service instead. What’s on you: dirty filters, vents kept open, thermostat batteries, a closet without clutter. One visit a year handles it.',
+        body: 'Spend the money in Beckett Ridge when the furnace has no paper trail, when you’ve just moved in, when that dusty first-week smell refuses to clear, or when a rattle, squeal or short cycling shows up out of nowhere, and a condo you rent out deserves the same attention. Save it if the furnace had service within the past year and behaves. A furnace that won’t heat at all needs Furnace Repair rather than a tune-up, and a heat pump or boiler home books that service instead. Between visits, a few things are on you: dirty filters, vents kept open, thermostat batteries and a closet without clutter. Beyond that, one visit a year handles it.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Beckett Ridge',
@@ -52,7 +52,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'What upkeep can I handle myself between furnace visits?',
-        a: 'A fair amount. Fresh filter when the old one’s dirty, return grille and vents unblocked, new thermostat batteries, and no boxes piled in the closet or basement corner by the furnace. What stays off limits: the burner compartment and the gas valve. Those are technician work.',
+        a: 'A fair amount. Put in a fresh filter when the old one’s dirty, keep the return grille and vents unblocked, replace the thermostat batteries, and don’t pile boxes in the closet or basement corner by the furnace. The burner compartment and the gas valve stay off limits, because those are technician work.',
       },
     ],
   },

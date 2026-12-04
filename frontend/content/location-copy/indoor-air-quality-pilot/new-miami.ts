@@ -31,16 +31,16 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a house in New Miami, buying makes sense if a family member coughs through pollen season or uses an inhaler, if the cellar has a sour smell, or if the dresser goes gray with dust by supper. A cat, a dog, or January air brittle enough to split lips also justify it. Pass on it when a plugged filter explains everything, since replacing that may be the cure, or when a lone bedroom feels close and a tabletop purifier would cope. A leak behind mold gets fixed before anything else, and gas odors belong to the gas company, not an air quality visit. Swap gray filters between visits.',
+        body: 'For a house in New Miami, buying makes sense if a family member coughs through pollen season or uses an inhaler, if the cellar has a sour smell, or if the dresser goes gray with dust by supper. A cat, a dog, or January air brittle enough to split lips also justify it. Pass on it when a plugged filter explains everything, since replacing that may be the cure, or when a lone bedroom feels close and a tabletop purifier would cope. Some problems come ahead of air quality altogether: a leak behind mold gets fixed first, and gas odors belong to the gas company, not an air quality visit. Between visits, swap gray filters.',
       },
       {
         title: 'Humidity and Filtration for Homes in New Miami',
-        body: 'The Great Miami River valley shares the Ohio Valley’s sticky summers, and winter furnace heat leaves air parched, so the village’s older houses get both. A dehumidifier plumbed into the furnace ductwork dries out muggy months and basements. A humidifier bolted to the furnace restores moisture once heating starts. A ducted purifier or deep pleated media cabinet scrubs every duct-fed room and eliminates airborne bacteria and germs.',
+        body: 'The Great Miami River valley shares the Ohio Valley’s sticky summers, and winter furnace heat leaves air parched, so the village’s older houses get both problems in turn. For the muggy months, a dehumidifier plumbed into the furnace ductwork dries out the rooms and the basement. Once heating starts, a humidifier bolted to the furnace restores the moisture the heat strips away. Through every season, a ducted purifier or deep pleated media cabinet scrubs every duct-fed room and eliminates airborne bacteria and germs.',
       },
     ],
     whyTitle: 'Why Homeowners in New Miami Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Nearly every job we take in New Miami is a detached house from the 1940s to 1970s. Technicians carry licenses and insurance, staff are background-screened and drug-tested, and you get a flat figure first.',
+      'Nearly every job we take in New Miami is a detached house from the 1940s to 1970s, so we know the furnaces and ductwork those homes tend to have. Technicians carry licenses and insurance, staff are background-screened and drug-tested, and you get a flat figure first.',
     sharedFaqs: [
       {
         q: 'How do you price air quality equipment in New Miami?',
@@ -48,7 +48,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Which signs tell me an older house has bad air?',
-        a: 'Hay fever that’s worse at home, a mildew or stale smell, and dust back quickly top the list. Condensation streaming down windows says the air is too damp. Static and cracked skin in January say it’s too dry, and a reading shows which problem you have.',
+        a: 'Hay fever that’s worse at home, a mildew or stale smell, and dust that comes back quickly top the list. Moisture gives other clues, since condensation streaming down windows says the air is too damp, while static and cracked skin in January say it’s too dry. A reading shows which problem you have.',
       },
       {
         q: 'How often should the filter in a gas furnace be changed?',

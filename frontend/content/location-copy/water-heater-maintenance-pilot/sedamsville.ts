@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Down a cottage stair off River Road is where most tune-ups in Sedamsville happen. Census figures count 72.8% of the housing here as built before 1940, so we plan on a stone or block corner, a flue gone dull with age, a brass drain spigot nobody has cracked open in decades and a gas cock to inspect. Roughly 65.1% of homes are rented, plenty of them doubles with one heater per side. The figure is agreed before any wrench turns, and a tank not worth servicing gets an honest no.',
+    'Down a cottage stair off River Road is where most tune-ups in Sedamsville happen. Census figures count 72.8% of the housing here as built before 1940, so we plan on a stone or block corner, a flue gone dull with age, a brass drain spigot nobody has cracked open in decades and a gas cock to inspect. Roughly 65.1% of homes are rented, and plenty of them are doubles with one heater per side, each needing its own look. The figure is agreed before any wrench turns, and a tank not worth servicing gets an honest no.',
   commonIntro:
     'Most heaters we get called to along River Road and up Steiner Avenue still make hot water. A visit starts to make sense when you notice:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const sedamsville: LocationServiceCopy = {
     },
     {
       q: 'I rent one side of a double in Sedamsville. Can I set up the water heater service?',
-      a: 'That call belongs to the owner, since the heater is theirs. Under Ohio’s ORC 5321.04, division (A)(4) makes landlords keep the appliances they supply safe and working, and (A)(6) requires reasonable hot water. Leases are between you two; heaters are our side. Hearing pops or getting short showers? Email the landlord so it’s on record.',
+      a: 'That call belongs to the owner, since the heater is theirs. Under Ohio’s ORC 5321.04, division (A)(4) makes landlords keep the appliances they supply safe and working, and (A)(6) requires reasonable hot water. The lease is between you two, and the heater is our side. If you’re hearing pops from the tank or getting short showers, email the landlord so it’s on record.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Sedamsville',
-        body: 'First the tank is drained and the grit flushed out. Water carries minerals, they settle as a bed on the tank floor, and the burner or elements have to fight through it, which is the popping and the short showers. Next comes the anode: a magnesium or aluminum rod that corrodes so the steel shell stays whole. A worn one gets a quote. We lift the pressure-relief lever, then follow its pipe down. Gas heaters get burner, pilot, flue and gas cock checked; electric ones get each element and thermostat. In a cottage cellar, the old shutoff and supply lines get handled gently. You approve every repair price.',
+        body: 'First the tank is drained and the grit flushed out. Water carries minerals, they settle as a bed on the tank floor, and the burner or elements have to fight through it, which is the popping and the short showers. Next comes the anode, a magnesium or aluminum rod that corrodes so the steel shell stays whole, and if yours is worn we quote a new one. We lift the pressure-relief lever, then follow its pipe down. Gas heaters get burner, pilot, flue and gas cock checked; electric ones get each element and thermostat. In a cottage cellar, the old shutoff and supply lines get handled gently. You approve every repair price.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Sedamsville',
-        body: 'Gas service is common in Sedamsville, so a typical visit here means a gas tank: flush, anode, then burner, pilot and flue. Electric tanks swap that last part for a meter on each element and its thermostat. Tankless heaters get descaled instead; we pump a cleaning solution around the heat exchanger and rinse the inlet screen. Thinking about tankless for the next replacement? Ask us, and we won’t push.',
+        body: 'Gas service is common in Sedamsville, so a typical visit here means a gas tank: flush, anode, then burner, pilot and flue. Electric tanks swap that last part for a meter on each element and its thermostat. Tankless heaters get descaled instead, with a cleaning solution pumped around the heat exchanger and the inlet screen rinsed. If you’re weighing tankless for the next replacement, ask us about it, and we won’t push.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Sedamsville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar corners, tired flues and doubles with two heaters are the pattern in Sedamsville, and we work on them often. Licensed, insured technicians, every one background-checked and drug-tested, and a flat figure you okay first.',
+      'Cellar corners, tired flues and doubles with two heaters are the pattern in Sedamsville, and we work on them often. The technicians we send are licensed and insured, every one background-checked and drug-tested, and they give you a flat figure to okay first.',
     sharedFaqs: [
       {
         q: 'How is a water heater tune-up priced in Sedamsville?',

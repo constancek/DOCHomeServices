@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Scorch marks or melted plastic at the meter socket are a frequent reason for a cut service in Bond Hill, and Duke Energy Ohio will not set a meter back into a socket like that. A licensed electrician repairs the socket and anything behind it, and in most cases an inspector approves it. Census figures date close to half the homes here to before 1940, and many are doubles, so sockets and ground connections have had decades to wear. You see a written price before we start.',
   emergencyParagraph:
-    'With no service, the basement sump pump quits along with the furnace or the air conditioning, and each day adds to the damage. A meter box hanging off the wall should be left alone. Report a downed wire to 911 and the utility first. Most disconnection calls in Bond Hill get an electrician the same day, weekends included.',
+    'With no service, the basement sump pump quits along with the furnace or the air conditioning, and each day adds to the damage. While you wait, leave a meter box hanging off the wall alone, and report a downed wire to 911 and the utility first. Most disconnection calls in Bond Hill get an electrician the same day, weekends included.',
   commonIntro:
     'In Bond Hill, pre-war single houses sit beside doubles and small apartment buildings, and cut services usually trace to these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'What should a tenant in a double in Bond Hill do after a disconnection?',
-      a: 'Let the landlord know in a dated letter or text, and photograph the hanger the utility left. In a double, both units may share the problem, so your neighbour may want to sign too. ORC 5321.04 holds Ohio landlords to keeping supplied wiring and fixtures safe and working. The owner hires the electrician; we fix services, not leases.',
+      a: 'Let the landlord know in a dated letter or text, and photograph the hanger the utility left so the timing is on record. In a double, both units may share the problem, so your neighbor may want to sign too. That notice carries weight because ORC 5321.04 holds Ohio landlords to keeping supplied wiring and fixtures safe and working. The owner hires the electrician; we fix services, not leases.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Bond Hill',
-        body: 'In the doubles and pre-war houses here, the line between the utility’s equipment and yours is the meter itself. Its wires and the meter are theirs, while the socket box, mast, riser, weatherhead and panel are the owner’s, so a red tag lands on you to sort out. The tag bars anyone from energising the service. Scrubbing off a scorch mark or taping loose wires won’t shift it, but a corrected cause and a passed inspection will. Hang on to the tag or hanger, since the fault is usually named on it. And a locked meter stays shut, because Ohio law makes tampering with one a crime.',
+        body: 'In the doubles and pre-war houses here, the line between the utility’s equipment and yours is the meter itself. Its wires and the meter are theirs, while the socket box, mast, riser, weatherhead and panel are the owner’s, so a red tag lands on you to sort out. The tag bars anyone from energizing the service, and scrubbing off a scorch mark or taping loose wires won’t shift it; only a corrected cause and a passed inspection will. Hang on to the tag or hanger, since the fault is usually named on it and tells us where to start. And a locked meter stays shut, because Ohio law makes tampering with one a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Bond Hill',
-        body: 'Some older houses here are inherited and stand vacant a good while, and we restart a service that has been dead that long with more care. One brief inspection might do. The visit might also end in a panel replacement, and you hear which after we have looked. Rebuilding the original service or fitting a correctly sized modern one costs the same in labour, permit and inspection, so both get quoted.',
+        body: 'Some older houses here are inherited and stand vacant a good while, and we restart a service that has been dead that long with more care. One brief inspection might do, or the visit might end in a panel replacement, and you hear which after we have looked. Rebuilding the original service or fitting a correctly sized modern one costs the same in labor, permit and inspection, so both get quoted.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is disconnection repair priced in Bond Hill?',
-        a: 'By the fault we find. Swapping one charred socket costs far less than rebuilding the service from the weatherhead down, so the number comes after diagnosis. It arrives as a written flat rate you approve before work, with utility charges kept off our invoice entirely. Qualifying homeowners may finance.',
+        a: 'By the fault we find. Swapping one charred socket costs far less than rebuilding the service from the weatherhead down, so the number comes after diagnosis, as a written flat rate you approve before work. Utility charges stay off our invoice entirely, and qualifying homeowners may finance our part.',
       },
       {
         q: 'How long before the power comes back in Bond Hill?',

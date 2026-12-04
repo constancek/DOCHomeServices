@@ -31,11 +31,11 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a big old house where a child wheezes, where the basement smells of damp earth after rain, where heat dries the woodwork until it gaps and the skin until it cracks, or where two cats roam the stairs, equipment earns its cost. Where the only problem is a filter nobody changed, start with a new filter. A small purifier can handle one close bedroom. Mold won’t stay gone while water is still getting in, so the leak gets fixed first. Gas smells and carbon monoxide alarms are emergencies for 911 or the gas company. Keep registers clear and run the bath fans.',
+        body: 'In a big old house where a child wheezes, where the basement smells of damp earth after rain, where heat dries the woodwork until it gaps and the skin until it cracks, or where two cats roam the stairs, equipment earns its cost. Where the only problem is a filter nobody changed, start with a new filter, and a small purifier can handle one close bedroom. Mold won’t stay gone while water is still getting in, so the leak gets fixed before anything else. Day to day, keep registers clear and run the bath fans. Gas smells and carbon monoxide alarms are another matter entirely and are emergencies for 911 or the gas company.',
       },
       {
         title: 'Humidity and Filtration for Homes in Glendale',
-        body: 'Ohio Valley summers bring humid air into old houses, and winter heat dries them out, which plaster, woodwork and people all notice. A dehumidifier on the HVAC system keeps the summer and the basement drier. A humidifier on the furnace puts moisture back during heating season. A whole-home purifier or media filter clears germs, mold spores and dust from every room the ducts reach.',
+        body: 'Ohio Valley summers bring humid air into old houses, and winter heat dries them out, which plaster, woodwork and people all notice. Each season gets its own fix: a dehumidifier on the HVAC system keeps the summer and the basement drier, and a humidifier on the furnace puts moisture back during heating season. Year round, a whole-home purifier or media filter clears germs, mold spores and dust from every room the ducts reach.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Indoor Air Quality',

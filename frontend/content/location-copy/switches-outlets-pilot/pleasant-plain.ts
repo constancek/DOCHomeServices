@@ -29,15 +29,15 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Pleasant Plain',
-        body: 'Put plainly, a GFCI checks that every bit of current sent out returns. When some goes missing, it treats the shortfall as possibly passing through a person and shuts off quickly. It cannot sense water; wet hands, wet floors and damp basements are just the usual cause of the shortfall. Code expects GFCIs in kitchens, bathrooms, garages, basements and outdoors, and most of the houses in Pleasant Plain are generations older than that rule, so the original kitchen, the bath, the cellar stairs and the garage are typical places to add one. USB receptacles are a comfort item for bedrooms and counters.',
+        body: 'Put plainly, a GFCI checks that every bit of current sent out returns. When some goes missing, it treats the shortfall as possibly passing through a person and shuts off quickly. It cannot sense water; wet hands, wet floors and damp basements are just the usual cause of the shortfall. Code expects GFCIs in kitchens, bathrooms, garages, basements and outdoors, and most of the houses in Pleasant Plain are generations older than that rule, so the original kitchen, the bath, the cellar stairs and the garage are typical places to add one. USB receptacles are a different kind of upgrade, a comfort item for bedrooms and counters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Pleasant Plain',
-        body: 'Living out in Harlan Township, it pays to rule out the easy fixes before anyone drives over. A dead receptacle is often downstream of a GFCI that tripped in the bath, kitchen, cellar, garage or on the porch, so press every reset button you can find. Older homes may still have a fuse box, and a blown fuse or a flipped breaker explains a lot. Remember that a receptacle tied to a wall switch looks dead with the switch off. A USB receptacle or smart switch is a convenience, not a repair. Warmth, buzzing, scorching, sparks, or a breaker that won’t reset need a licensed electrician.',
+        body: 'Living out in Harlan Township, it pays to rule out the easy fixes before anyone drives over. A dead receptacle is often downstream of a GFCI that tripped in the bath, kitchen, cellar, garage or on the porch, so press every reset button you can find. Older homes may still have a fuse box, and a blown fuse or a flipped breaker explains a lot. A receptacle tied to a wall switch also looks dead with the switch off. Once those are ruled out, warmth, buzzing, scorching, sparks, or a breaker that won’t reset need a licensed electrician. Upgrades are a separate matter, since a USB receptacle or smart switch is a convenience, not a repair.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Pleasant Plain',
-        body: 'Ahead of any new receptacle, our electrician puts a tester on the panel and on the cable it would hang from. Some panels here simply have no room, and some old cable shouldn’t be extended at all. You’ll hear which applies, with a separate price laid next to the outlet quote, and our Electrical Panel Replacement and Home Rewiring pages go further. Your call. Work follows code, and we take care of any required permit and inspection.',
+        body: 'Ahead of any new receptacle, our electrician puts a tester on the panel and on the cable it would hang from. Some panels here simply have no room, and some old cable shouldn’t be extended at all. You’ll hear which applies, with a separate price laid next to the outlet quote, and our Electrical Panel Replacement and Home Rewiring pages go further into both. The decision is yours, and whichever way you go, the work follows code and we take care of any required permit and inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Switches and Outlets',
@@ -46,7 +46,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price switch and outlet jobs in Pleasant Plain?',
-        a: 'Once we’ve tested, you receive a flat quote to approve before work begins. Its size depends on how many receptacles or switches, whether they’re GFCI or USB, and whether the old house needs wiring or panel work to carry them. Financing is offered.',
+        a: 'Once we’ve tested, you receive a flat quote to approve before work begins. Its size depends on how many receptacles or switches, whether they’re GFCI or USB, and whether the old house needs wiring or panel work to carry them. If the total is more than you want to pay at once, financing is offered.',
       },
       {
         q: 'How is a GFCI different from a regular outlet?',

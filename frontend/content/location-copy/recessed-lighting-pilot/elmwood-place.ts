@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'This village was laid out in 1875, so recessed lighting here mostly means working with plaster and rooms planned around one fixture. Census figures give a 1938 median, with around three in five homes dating from 1939 or before, and close to two in three are rented. Houses stand shoulder to shoulder on small lots, and the cavity above an upstairs ceiling can be tight, so we measure depth before picking a housing. Each spot gets pencilled overhead and priced before any cut.',
+    'This village was laid out in 1875, so recessed lighting here mostly means working with plaster and rooms planned around one fixture. Census figures give a 1938 median, with around three in five homes dating from 1939 or before, and close to two in three are rented. Houses stand shoulder to shoulder on small lots, and the cavity above an upstairs ceiling can be tight, so we measure depth before picking a housing. Each spot gets penciled overhead and priced before any cut.',
   commonIntro:
     'Old frame houses and two-families around Vine Street hand us these four jobs most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Elmwood Place',
-        body: 'Narrow rooms light poorly from one centre fixture, and counters along a side wall end up shaded. Placement cures that, provided spacing is thought through. Cans set wide leave murky bands, and cans crowded close make a small room glare. We ask how each room gets used, check whether it’s plaster or drywall, sketch positions, choose housings, wire, mount and test every can. You hear our suggested fixture count, with reasons. If a light quits now, try a fresh bulb and look at the wall switch.',
+        body: 'Narrow rooms light poorly from one center fixture, and counters along a side wall end up shaded. Placement cures that, provided the spacing is thought through, since cans set wide leave murky bands and cans crowded close make a small room glare. We ask how each room gets used and check whether the ceiling is plaster or drywall, then sketch positions, choose housings, and wire, mount and test every can. You hear our suggested fixture count along with the reasons for it. If a light in the room quits before then, try a fresh bulb and look at the wall switch first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Elmwood Place',
-        body: 'Houses of this vintage tend to have plaster keyed into lath, cloth-wrapped cable here and there and, below the roof, insulation where only a housing labeled IC may sit. A two-family can have a fire-separating ceiling between flats, and we won’t pierce it before agreeing how its protection survives. A run of new cans frequently earns a fresh circuit from the panel, and failing that we add up every load the old one carries. Original wiring stays protected while we snake cable through. Bare studs make it quick, and finished plaster makes it slow. Wherever a permit applies, we pull it.',
+        body: 'Houses of this vintage tend to have plaster keyed into lath, cloth-wrapped cable here and there and, below the roof, insulation where only a housing labeled IC may sit. A two-family can have a fire-separating ceiling between flats, and we won’t pierce it before agreeing how its protection survives. A run of new cans frequently earns a fresh circuit from the panel, and failing that we add up every load the old one carries. Original wiring stays protected while we snake cable through, which goes quickly past bare studs and slowly behind finished plaster. Wherever a permit applies, we pull it.',
       },
       {
         title: 'LED Recessed Lighting by Room in Elmwood Place',
-        body: 'Along a slim kitchen counter, a row of LED cans lights the cutting board the old fixture missed. Over the bathtub, a can listed for wet locations stays bright through the steam. Stairs and halls finally show each step. LED lamps sip electricity next to old bulbs and burn for many years, handy for an owner who would sooner skip burnout calls between leases.',
+        body: 'Each room gets cans placed for its own problem. Along a slim kitchen counter, a row of LED cans lights the cutting board the old fixture missed. Over the bathtub, a can listed for wet locations stays bright through the steam. On stairs and in halls, the light finally shows each step. LED lamps sip electricity next to old bulbs and burn for many years, which suits an owner who would sooner skip burnout calls between leases.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Recessed Lighting',

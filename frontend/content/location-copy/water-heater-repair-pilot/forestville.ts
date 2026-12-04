@@ -4,13 +4,13 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Forestville mixes 1980s and 1990s houses with large apartment complexes, and a no-hot-water call can come from either. Census figures show 44.2% of Forestville homes went up between 1980 and 1999, and about a third of households rent, many in buildings of 50 or more units. A house tank here is often the second one in that basement; an apartment heater is usually a small closet tank, one per unit. We test gas and electric heaters alike and set the price first.',
   emergencyParagraph:
-    'Leaking Forestville tank: shut the cold supply into it, then the gas handle or the heater’s breaker. Gas in the air: leave, touch no switches, call the gas company from the lot. A CO alarm sends everyone outside first. Homes with infants, older relatives or someone sick feel a cold tap fastest. Same-day visits on most calls, weekends included.',
+    'If a tank in Forestville is leaking, shut the cold supply into it, then the gas handle or the heater’s breaker. If there’s gas in the air, leave, touch no switches and call the gas company from the lot. A CO alarm sends everyone outside first. Homes with infants, older relatives or someone sick feel a cold tap fastest, and we make same-day visits on most calls, weekends included.',
   commonIntro:
     'Forestville water heaters range from house tanks on their second install to closet units in big complexes. These calls come in most:',
   localFaqs: [
     {
       q: 'My Forestville apartment has no hot water. Who fixes it?',
-      a: 'Your landlord or the complex office. Ohio’s landlord law, section 5321.04, has Forestville owners keep furnished appliances working and furnish reasonable hot water. Put it in writing. Some complexes share one large heater, which is management’s call. We fix water heaters, not leases, and we work for the owner.',
+      a: 'Your landlord or the complex office fixes it. Ohio’s landlord law, section 5321.04, has owners in Forestville keep furnished appliances working and furnish reasonable hot water, so put your request in writing. Some complexes share one large heater, which is management’s call. We fix water heaters, not leases, and we work for the owner.',
     },
     {
       q: 'Do I need a permit to replace a water heater in Forestville?',
@@ -29,7 +29,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy causes before you call. A Forestville household that just ran the washer plus several showers can drain a tank, and it simply needs time. The front dial gets knocked lower. Electric heaters sit idle with their breaker off, and gas ones with the supply handle closed. Pilot out and no gas odor? The tank’s printed instructions cover the relight. Book us when water collects under it, the pilot refuses to hold, electric heat only manages lukewarm, or the burner opening shows scorch marks. We test before quoting and again after.',
+        body: 'Rule out the easy causes before you call. A Forestville household that just ran the washer plus several showers can drain a tank, and it simply needs time to recover. The front dial also gets knocked lower, and some heaters sit idle for plain reasons: an electric one with its breaker off, a gas one with the supply handle closed. If the pilot is out and you smell no gas, the tank’s printed instructions cover the relight. Book us when water collects under it, the pilot refuses to hold, electric heat only manages lukewarm, or the burner opening shows scorch marks. We test before quoting and again after the repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Forestville?',
@@ -46,7 +46,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'Is it better to repair or replace a Forestville water heater?',
-        a: 'Repair while the tank stays dry and only a part has failed. Replace when the shell leaks. The sticker gives the install year, which matters far more than when your Forestville house went up. You get both prices, laid side by side, before committing.',
+        a: 'Repair while the tank stays dry and only a part has failed, and replace when the shell leaks. The sticker gives the install year, which matters far more than when your house in Forestville went up. You get both prices, laid side by side, before committing.',
       },
       {
         q: 'Why does my Forestville water heater run out of hot water fast?',

@@ -27,7 +27,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Arlington Heights',
-        body: 'Pre-war houses in the village were wired for filament lamps, and a shade that burns through them every few weeks is a frequent complaint. LED sidesteps most of it, since current lights a semiconductor chip directly instead of cooking a wire, leaving little heat and a lamp that lasts for years. When one light quits, fit a new lamp and look at its switch and breaker. If a parlor or bedroom feels patchy, our electrician sees how it’s used, picks fixtures and spots, plots each connection, installs, judges the brightness and confirms everything to code.',
+        body: 'Pre-war houses in the village were wired for filament lamps, and a shade that burns through them every few weeks is a frequent complaint. LED sidesteps most of it, since current lights a semiconductor chip directly instead of cooking a wire, leaving little heat and a lamp that lasts for years. When one light quits, start by fitting a new lamp, and if that doesn’t bring it back, look at its switch and breaker. A parlor or bedroom that feels patchy needs a plan rather than brighter bulbs, so our electrician sees how the room is used, picks fixtures and spots, plots each connection, installs, judges the brightness and confirms everything to code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Arlington Heights',
@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Arlington Heights',
-        body: 'In a parlor or bedroom from the thirties, 2700K lamps sit closest to the mellow light the house first had, and they flatter old glass shades. Kitchens and baths can go crisper. By the stove, lamps with high color rendering keep a pot roast looking browned rather than grey. A dimmer in the front room handles both quiet evenings and spring cleaning.',
+        body: 'In a parlor or bedroom from the thirties, 2700K lamps sit closest to the mellow light the house first had, and they flatter old glass shades. Kitchens and baths can go crisper, and by the stove, lamps with high color rendering keep a pot roast looking browned rather than gray. In the front room, a dimmer lets the same lamps handle both quiet evenings and spring cleaning.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Arlington Heights?',
-        a: 'LED fixtures cost little these days, so labor and cable carry the quote. Recessed housings, cabinet strips, fresh circuits and dimmers that must be replaced are the main pieces. One flat figure comes first, driven by fixture count, the lighting style and how fiddly the pre-war ceilings are. Qualifying homeowners can finance.',
+        a: 'LED fixtures cost little these days, so labor and cable carry most of the quote. The main pieces are recessed housings, cabinet strips, fresh circuits and any dimmers that must be replaced. You get one flat figure first, driven by fixture count, the lighting style and how fiddly the pre-war ceilings in Arlington Heights are to work through, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do LEDs flicker on the old dimmers in Arlington Heights?',

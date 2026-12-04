@@ -35,12 +35,12 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Winton Hills',
-        body: 'Electricity heats 58.4% of homes here by Census count. That figure lumps heat pumps in with electric furnaces and baseboard, but it does mean heat pumps turn up more than in most neighborhoods. Those units cool in summer and heat in winter, so they need a spring visit plus a fall one for the reversing valve and defrost. Central air alone needs spring.',
+        body: 'Electricity heats 58.4% of homes here by Census count. That figure lumps heat pumps in with electric furnaces and baseboard, but it does mean heat pumps turn up more than in most neighborhoods, and that changes the maintenance schedule. Because those units cool in summer and heat in winter, they need a spring visit plus a fall one for the reversing valve and defrost, while central air alone needs only spring.',
       },
     ],
     whyTitle: 'Why Landlords in Winton Hills Book AC Maintenance With Us',
     whyParagraph:
-      'Our clients in Winton Hills are private owners renting out a house or two. Our technicians are licensed and insured, every employee has passed a background check and drug test, and the flat price is agreed in advance.',
+      'Our clients in Winton Hills are private owners renting out a house or two, so the people we send into those rentals are vetted: our technicians are licensed and insured, every employee has passed a background check and drug test, and the flat price is agreed in advance.',
     sharedFaqs: [
       {
         q: 'How is AC maintenance priced for rentals in Winton Hills?',

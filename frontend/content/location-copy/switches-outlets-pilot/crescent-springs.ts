@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Crescent Springs sit in buildings of five or more units, Census figures show, and the median one dates from 1993. That means grounded wiring is normal and ancient two-slot outlets are rare. What we see instead are worn GFCIs in condo kitchens, receptacles too loose to grip a plug, and townhouse offices begging for more outlets. About four in ten households rent. Each visit starts by testing the device, the circuit and the panel, and if a reset fixes it, you hear that before any price.',
+    'Half the homes in Crescent Springs sit in buildings of five or more units, Census figures show, and the median one dates from 1993. That means grounded wiring is normal and ancient two-slot outlets are rare. What we see instead are worn GFCIs in condo kitchens, receptacles too loose to grip a plug, and townhouse offices begging for more outlets. About four in ten households rent, so the call may come from an owner or a manager. Each visit starts by testing the device, the circuit and the panel, and if a reset fixes it, you hear that before any price.',
   emergencyParagraph:
-    'Ring us that day if a cover radiates warmth, a socket browns or trails smoke, melted plastic grips a plug, a toggle bites, or a breaker pops straight back off. Kill it at the panel only while standing dry. Smoke or flames mean everyone out and 911. Most urgent calls see us that day, weekends included.',
+    'Ring us that day if a cover radiates warmth, a socket browns or trails smoke, melted plastic grips a plug, a toggle bites, or a breaker pops straight back off. Until we get there, kill the circuit at the panel, but only while standing on a dry floor. Smoke or flames mean everyone out and a call to 911. Most urgent calls see us that day, weekends included.',
   commonIntro:
     'In the condos, apartments and houses of Crescent Springs, four calls outnumber the rest:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Crescent Springs',
-        body: 'A GFCI keeps two numbers in balance, the current it pushes out and the current that returns. If the second drops below the first, the missing piece is leaking through another path, possibly a person at the sink, and power cuts off quickly. Water never registers on its own; it’s simply the most likely way the leak begins. Code calls for this protection in kitchens, bathrooms, garages, basements and outdoors. Most homes in Crescent Springs were built with GFCIs, and many of those first devices from the 1980s and 1990s are now tired. USB outlets are a convenience by beds, desks and kitchen counters.',
+        body: 'A GFCI keeps two numbers in balance, the current it pushes out and the current that returns. If the second drops below the first, the missing piece is leaking through another path, possibly a person at the sink, and power cuts off quickly. Water never registers on its own; it’s simply the most likely way the leak begins, which is why code calls for this protection in kitchens, bathrooms, garages, basements and outdoors. Most homes in Crescent Springs were built with GFCIs, and many of those first devices from the 1980s and 1990s are now tired. When they get replaced, USB outlets are a convenience worth adding by beds, desks and kitchen counters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Crescent Springs',
-        body: 'Newer homes often hide a no-cost answer. Builders like to hang a whole bath, a garage wall or the patio behind one GFCI, so go round pushing every reset button you spot. Then check your unit’s breaker panel, often in a hall or utility closet, for a breaker resting off or midway. Also try the switch by the door, which may control a lamp outlet. If that brings it back, skip the service call. USB outlets and smart switches are conveniences, not repairs. A device that’s warm, buzzing, scorched or sparking, or a breaker that trips again right after a reset, needs an electrician.',
+        body: 'Newer homes often hide a no-cost answer to a dead outlet. Builders like to hang a whole bath, a garage wall or the patio behind one GFCI, so go round pushing every reset button you spot. Then check your unit’s breaker panel, often in a hall or utility closet, for a breaker resting off or midway, and try the switch by the door, which may control a lamp outlet. If that brings it back, skip the service call. A device that’s warm, buzzing, scorched or sparking, or a breaker that trips again right after a reset, is another matter and needs an electrician. USB outlets and smart switches belong in a separate category, since they are conveniences rather than repairs.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Crescent Springs',
-        body: 'Condo and townhouse panels in Crescent Springs are often compact, so before adding outlets we test the panel and the wiring. If spare breaker space is gone or a circuit is already near its limit, you see it on the quote, with Electrical Panel Replacement priced apart from the outlet work. You decide. Work goes in to code, and we file the permit and arrange the inspection.',
+        body: 'Condo and townhouse panels in Crescent Springs are often compact, so before adding outlets we test the panel and the wiring. If spare breaker space is gone or a circuit is already near its limit, you see it on the quote, with Electrical Panel Replacement priced apart from the outlet work so you can decide whether to do both. Whatever you choose goes in to code, and we file the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Crescent Springs Choose Us for Switches and Outlets',

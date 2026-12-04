@@ -27,7 +27,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Summerside',
-        body: 'A typical visit in Summerside opens at the burner, since gas heat is the more common here: pilot, flame, flue and the gas connection, or on electric tanks, the elements and thermostats. After that comes the sediment. Minerals in the water drift to the tank floor, the heat has to work through them, and you get rumbling and showers that cool early. A flush clears it. The anode, a rod that sacrifices itself so the tank doesn’t rust through, gets inspected and priced if worn out. Its relief valve is lifted to prove it reseats. A condo closet adds a look at the pan. Nothing gets replaced without your say-so.',
+        body: 'A typical visit in Summerside opens at the burner, since gas heat is the more common here, so we check the pilot, flame, flue and the gas connection, or on electric tanks, the elements and thermostats. After that comes the sediment. Minerals in the water drift to the tank floor, the heat has to work through them, and you get rumbling and showers that cool early, all of which a flush clears. The anode, a rod that sacrifices itself so the tank doesn’t rust through, gets inspected and priced if worn out, and the relief valve is lifted to prove it reseats. A heater in a condo closet adds a look at the pan. Nothing gets replaced without your say-so.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Summerside',
-        body: 'For a tank: flush and anode. For tankless: descaling, where cleaning solution is pumped round the heat exchanger, then the inlet screen is cleared. Electric models get elements and wiring tested, gas models their burner and flue. When a tank in Summerside finally gives out, tankless might come up, and that’s the only moment we’d mention it. Condos with a closet heater rarely have room to change type anyway.',
+        body: 'A tank gets flushed and its anode checked. A tankless unit is descaled instead, with cleaning solution pumped around the heat exchanger, and then the inlet screen is cleared. On top of that, electric models get their elements and wiring tested, and gas models their burner and flue. When a tank in Summerside finally gives out, tankless might come up, and that’s the only moment we’d mention it, though condos with a closet heater rarely have room to change type anyway.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Summerside Book Water Heater Maintenance With Us',

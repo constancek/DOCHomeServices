@@ -32,11 +32,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mount Lookout',
-        body: 'Plenty of dead receptacles in this neighborhood are really a GFCI that tripped in another room, on a bathroom wall, in the basement, the garage or out on the porch. Press each reset. Then find the breaker whose handle sits out of line, and push it hard to off, then on. The switch beside the door may control the receptacle, so try it. Swapping in a USB receptacle or smart switch is an upgrade, not a repair. If you feel warmth, hear a buzz, see scorching or sparks, or the breaker trips again at once, leave it to us.',
+        body: 'Plenty of dead receptacles in this neighborhood are really a GFCI that tripped in another room, on a bathroom wall, in the basement, the garage or out on the porch, so press each reset first. If that doesn’t do it, find the breaker whose handle sits out of line, and push it hard to off, then on. The switch beside the door may also control the receptacle, so try it. Swapping in a USB receptacle or smart switch is an upgrade, not a repair. If you feel warmth, hear a buzz, see scorching or sparks, or the breaker trips again at once, leave it to us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mount Lookout',
-        body: 'A kitchen remodel in Mount Lookout can ask more of an older panel than it was built to give. Panel and wiring are metered before we add receptacles, and if either can’t keep up, Electrical Panel Replacement or Home Rewiring is quoted on its own line so you can weigh it against the outlet job. Code covers every device. Inspection Bureau, Inc. (IBI) handles city electrical permits and inspections, and we file where needed.',
+        body: 'A kitchen remodel in Mount Lookout can ask more of an older panel than it was built to give, so panel and wiring are metered before we add receptacles. If either can’t keep up, Electrical Panel Replacement or Home Rewiring is quoted on its own line so you can weigh it against the outlet job. Code covers every device, and Inspection Bureau, Inc. (IBI) handles city electrical permits and inspections, which we file where needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Switches and Outlets',

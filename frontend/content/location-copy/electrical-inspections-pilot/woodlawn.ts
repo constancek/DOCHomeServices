@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Most newer Woodlawn homes need less from us than people expect. A dead bath, kitchen, garage or outdoor outlet usually means a GFCI tripped; reset each one, since one can control several. A breaker that trips once and holds after reset is fine. A dark light may be a bulb, or a switch for a lamp outlet. Call us if lights flicker on several circuits, outlets feel warm, cords have become permanent wiring, or you own one of the village’s older houses with no electrical work on record and a sale coming up.',
+        body: 'Most newer Woodlawn homes need less from us than people expect. A dead bath, kitchen, garage or outdoor outlet usually means a GFCI tripped, and since one GFCI can control several outlets, reset each one you find. A breaker that trips once and holds after reset is fine, and a dark light may simply be a bulb, or a switch that feeds a lamp outlet. The calls worth making are the ones those checks can’t settle: lights flickering on several circuits, outlets that feel warm, cords that have become permanent wiring, or one of the village’s older houses with no electrical work on record and a sale coming up.',
       },
       {
         title: 'Inspection, Repair or Rewire in Woodlawn?',

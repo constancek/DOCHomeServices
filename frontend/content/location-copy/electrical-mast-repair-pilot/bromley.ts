@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Bromley is a small Kenton County city tucked against the Ohio beside Ludlow, and Census figures show over half its houses date from 1939 or earlier. Nearly all of them stand alone on their lots. A pre-war house like that commonly has its pipe coming straight up through the roof, and the cable and flashing may be first-generation. The handful of newer houses still lose a pipe to a falling limb from time to time. We look the entrance over top to bottom and you approve a price first.',
+    'Bromley is a small Kenton County city tucked against the Ohio beside Ludlow, and Census figures show over half its houses date from 1939 or earlier, nearly all of them standing alone on their lots. A pre-war house like that commonly has its pipe coming straight up through the roof, and the cable and flashing may be first-generation. Age isn’t the only risk, though, since the handful of newer houses still lose a pipe to a falling limb from time to time. We look the entrance over top to bottom and you approve a price first.',
   emergencyParagraph:
     'A mast hanging by its wires after a limb strike, sparks spitting from the weatherhead or a string of dead circuits means call us straight away. Give any downed line a wide berth and let the utility handle it, since it may still be energized. Our electricians reach the house side same day on most calls, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Bromley',
-        body: 'In Bromley, we judge the mast on its own condition, whatever year is on the deed. A solid pipe with one tired part, a strap that has slid, a weatherhead begging for new sealant or flashing gone thin, gets that one part fixed. A pipe that is bent, rusted or battered by a storm is replaced, and cable whose jacket has cracked or turned chalky is never left in. A swap is drawn up after our electrician looked inside the panel, at the meter socket and along the cable, which keeps the new parts true to the house. Old wiring indoors may make home rewiring worth a word.',
+        body: 'In Bromley, we judge the mast on its own condition, whatever year is on the deed. A solid pipe with one tired part, such as a strap that has slid, a weatherhead begging for new sealant or flashing gone thin, gets that one part fixed. A pipe that is bent, rusted or battered by a storm is replaced, and cable whose jacket has cracked or turned chalky is never left in. A replacement is drawn up only after our electrician has looked inside the panel, at the meter socket and along the cable, which keeps the new parts true to the house. That look sometimes shows old wiring indoors as well, and if it does, home rewiring may be worth a word.',
       },
       {
         title: 'Storm Damage to Service Masts in Bromley',
@@ -37,7 +37,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Bromley',
-        body: 'Duke Energy Kentucky’s piece is the line off the pole plus the meter. Everything else on the house, from the weatherhead and pipe down the riser and cable to the meter box, is the owner’s. Duke drops the service, our electricians wrap up in a single day as a rule, the inspector has a look, and Duke brings the power back only after a pass. So the permit is lodged on the day you book.',
+        body: 'Duke Energy Kentucky’s piece is the line off the pole plus the meter. Everything else on the house, from the weatherhead and pipe down the riser and cable to the meter box, is the owner’s, and that is the part we repair. The job runs in a set order: Duke drops the service, our electricians wrap up in a single day as a rule, the inspector has a look, and Duke brings the power back only after a pass. Because the inspection is the step that holds the power off, the permit is lodged on the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Mast Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Erlanger’s housing mostly dates from the 1950s through the 1970s, with a solid share since 1990; Census figures put the median at 1976. So a replacement is often a straight swap in a basement or utility room with venting already in place. An older furnace venting into a chimney needs a wall exhaust and a condensate drain if a high-efficiency unit goes in. Gas heats 56.4% of homes and electricity 39.3%. You’ll see the price before work, and if a repair will do, you’ll hear it from us.',
+    'Erlanger’s housing mostly dates from the 1950s through the 1970s, with a solid share since 1990; Census figures put the median at 1976. So a replacement is often a straight swap in a basement or utility room with venting already in place. Fuel is fairly split, with gas heating 56.4% of homes and electricity 39.3%, and on the gas side an older furnace venting into a chimney needs a wall exhaust and a condensate drain if a high-efficiency unit goes in. You’ll see the price before work, and if a repair will do, you’ll hear it from us.',
   emergencyParagraph:
-    'Near 23F on a January night, a baby, grandparent or sick person can’t go long without heat. When the house smells like gas, step outdoors without flipping anything and reach the gas company. Everyone leaves when the carbon monoxide detector chirps. Our crew shuts down a split heat exchanger. Most calls end with a same-day swap from stock, Saturdays too.',
+    'Near 23F on a January night, a baby, grandparent or sick person can’t go long without heat. Gas and carbon monoxide still come before comfort, so if the house smells like gas, step outdoors without flipping anything and reach the gas company, and if the carbon monoxide detector chirps, everyone leaves. When we find a split heat exchanger, our crew shuts the furnace down. Most calls end with a same-day swap from stock, Saturdays too.',
   commonIntro:
     'Basement or utility room, 1950s or 1990s, the furnaces we replace in Erlanger tend to show one of these first:',
   localFaqs: [

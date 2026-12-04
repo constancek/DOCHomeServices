@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Most of the houses we service in Ludlow are older than home air conditioning. Census figures date 60.5% of them to 1939 or earlier, so cooling arrived decades later, with ducts snaked through closets and an air handler parked in the attic or the cellar. Outside, the condenser usually shares a slim gap with the neighbour’s wall. Homes built since 2000 are quicker. Before a screwdriver comes out you’ll know the price, and an AC with nothing wrong gets a clean bill and no upsell.',
+    'Most of the houses we service in Ludlow are older than home air conditioning. Census figures date 60.5% of them to 1939 or earlier, so cooling arrived decades later, with ducts snaked through closets and an air handler parked in the attic or the cellar. Outside, the condenser usually shares a slim gap with the neighbor’s wall. Homes built since 2000 go quicker by comparison. Whatever the house, you’ll know the price before a screwdriver comes out, and an AC with nothing wrong gets a clean bill and no upsell.',
   commonIntro:
     'Most of the spring calls we get from Ludlow are about one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const ludlow: LocationServiceCopy = {
     },
     {
       q: 'Who issues permits if our AC in Ludlow needs replacing?',
-      a: 'A replacement in Kentucky needs one; the state rule covers swapping a condensing unit or heat pump. For homes in Ludlow, that permit comes from Planning and Development Services of Kenton County, in Covington. Cleaning and testing during a tune-up need nothing filed. We pull the permit ourselves if a replacement follows.',
+      a: 'For homes in Ludlow, the permit comes from Planning and Development Services of Kenton County, in Covington. Kentucky requires one for a replacement, since the state rule covers swapping a condensing unit or heat pump, but cleaning and testing during a tune-up need nothing filed. If a replacement follows the tune-up, we pull the permit ourselves.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Ludlow',
-        body: 'An old house tells us where to start. If the air handler is in the attic, we go up there first, since a clogged pan drips onto plaster; we flush the drain and look the pan over for rust or standing water. The filter is swapped if it’s grey. Down in the side gap, the condenser is hosed through and cleared of leaves. Gauges tell us whether the charge is holding, and a low one means a leak to quote, never a refill. Capacitor, contactor, terminals, blower and thermostat each get tested before the system runs a complete cycle. You okay any part before it’s fitted.',
+        body: 'An old house tells us where to start. If the air handler is in the attic, we go up there first, since a clogged pan drips onto plaster; we flush the drain, look the pan over for rust or standing water, and swap the filter if it’s gray. Then we head down to the side gap, where the condenser is hosed through and cleared of leaves. Gauges tell us whether the charge is holding, and a low one means a leak to quote, never a refill. Capacitor, contactor, terminals, blower and thermostat each get tested before the system runs a complete cycle, and you okay any part before it’s fitted.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for a visit if you can’t find any record of the last one, if you moved in this year, or if water has turned up near the indoor unit. A grinding or buzzing noise that’s new, or a top floor that never catches up, also justifies it. Don’t pay for one when we serviced the system within a year and it behaves. Once the AC has stopped cooling or the lines are icing, the call you want is AC Repair. A system we’ve already condemned should get the money through AC Installation & Replacement instead. Window units aren’t worth our trip.',
+        body: 'Pay for a visit if you can’t find any record of the last one, if you moved in this year, or if water has turned up near the indoor unit. A grinding or buzzing noise that’s new, or a top floor that never catches up, also justifies it. Don’t pay for one when we serviced the system within a year and it behaves. Some problems are past what a tune-up can do: once the AC has stopped cooling or the lines are icing, the call you want is AC Repair, and a system we’ve already condemned should get the money through AC Installation & Replacement instead. Window units aren’t worth our trip.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Ludlow',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'How can I look after my AC myself?',
-        a: 'Plenty of it is yours. Slide in a new filter once the old one looks grey, pull leaves out of the gap around the condenser, and keep rugs and furniture off the floor registers. Thermostat batteries are an easy swap. The outdoor cabinet panels, copper lines and coil fins are ours.',
+        a: 'Plenty of it is yours. Slide in a new filter once the old one looks gray, pull leaves out of the gap around the condenser, and keep rugs and furniture off the floor registers. Thermostat batteries are an easy swap too. The outdoor cabinet panels, copper lines and coil fins are ours.',
       },
     ],
   },

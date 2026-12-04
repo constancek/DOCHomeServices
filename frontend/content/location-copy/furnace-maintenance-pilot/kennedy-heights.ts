@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up pays off in Kennedy Heights for a furnace with no history anyone can show you, your first fall in a house just bought, scorched-dust air lingering after the heat has run a few days, or a rattle, squeal or chopped-short cycle you haven’t heard before. Owners of doubles save a trip by booking both units together. Skip it for a furnace tuned last fall that’s working properly. One that’s stopped heating needs Furnace Repair. If we’ve already found a cracked heat exchanger, the money belongs toward replacement. Boilers and heat pumps each have their own service.',
+        body: 'A tune-up pays off in Kennedy Heights for a furnace with no history anyone can show you, your first fall in a house just bought, scorched-dust air lingering after the heat has run a few days, or a rattle, squeal or chopped-short cycle you haven’t heard before. Owners of doubles save a trip by booking both units together. Skip it for a furnace tuned last fall that’s working properly. Other cases belong elsewhere: one that’s stopped heating needs Furnace Repair, and if we’ve already found a cracked heat exchanger, the money belongs toward replacement. Boilers and heat pumps each have their own service.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Kennedy Heights',
@@ -40,7 +40,7 @@ export const kennedyHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Kennedy Heights Book Furnace Maintenance With Us',
     whyParagraph:
-      'Old basements and older chimneys are what we work around here most. Our technicians are licensed and insured, background-checked and drug-tested, and family owned since 1993 means we answer for the work. Prices are flat and approved first.',
+      'Old basements and older chimneys are what we work around most in Kennedy Heights. The technicians who handle them are licensed and insured, background-checked and drug-tested, and being family owned since 1993 means we answer for the work, at flat prices you approve first.',
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Kennedy Heights?',

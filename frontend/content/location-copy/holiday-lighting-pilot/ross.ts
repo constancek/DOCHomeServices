@@ -31,11 +31,11 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Ross',
-        body: 'Cold rungs and frosty shingles make ladder work the dangerous piece of any display, and once ice sets in, roof work is off the table. Our installers handle all climbing, so no one in your family has to. Work moves from a property visit and written quote, through a design you approve, to installation. Each fastener is seated to hold through blizzards, from the first snow until the January thaw. Most homes are a single day. Phone early in autumn, since the calendar fills from November.',
+        body: 'Cold rungs and frosty shingles make ladder work the dangerous piece of any display, and once ice sets in, roof work is off the table. Our installers handle all climbing, so no one in your family has to. The work moves from a property visit and written quote, through a design you approve, to installation, where each fastener is seated to hold through blizzards from the first snow until the January thaw. Most homes take a single day, but the calendar fills from November, so phone early in autumn to get a date before the ice arrives.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Ross',
-        body: 'NOAA normals count about 100 nights a year at or below freezing near Cincinnati, so our plugs and splices carry cold ratings, and each outside cord feeds from a GFCI-guarded receptacle. Draw gets shared between breakers, letting trees and eaves glow together. When a GFCI cuts out, push its reset button first. A tech returns mid-season for failures, and removal is booked alongside installation.',
+        body: 'NOAA normals count about 100 nights a year at or below freezing near Cincinnati, so our plugs and splices carry cold ratings, and each outside cord feeds from a GFCI-guarded receptacle. We share the draw between breakers, which lets trees and eaves glow together without overloading one circuit. If a GFCI does cut out, push its reset button first; when that doesn’t solve it, a tech returns mid-season for failures, and removal is booked alongside installation.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a holiday lighting install run at a house in Ross?',
-        a: 'Home size, design complexity and materials drive it, and lit trees spread across a yard add to the design. Pricing happens in person once we’ve walked your property, and you sign off on a flat figure before work starts.',
+        a: 'Home size, design complexity and materials drive it, and lit trees spread across a yard add to the design. Because those vary so much from one property in Ross to the next, pricing happens in person once we’ve walked your property, and you sign off on a flat figure before work starts.',
       },
       {
         q: 'How many days does a holiday light install take in Ross?',

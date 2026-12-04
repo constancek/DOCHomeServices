@@ -27,7 +27,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Taylor Mill',
-        body: 'Some houses here still heat with oil, and moving to a heat pump means giving that equipment the circuits it needs. A rewire handles that and more. Replacing worn cable reduces the fire risk, since faulty and overloaded wiring is a leading reason houses catch fire. New runs carry today’s loads without overheating, postwar rooms finally get grounded receptacles, and the work meets current code. Afterward the system is steadier and ready for larger appliances, smart devices and better lighting, and a buyer will count updated wiring in the house’s favor.',
+        body: 'Some houses here still heat with oil, and moving to a heat pump means giving that equipment the circuits it needs, which is one job a rewire handles. The other gains come along with it. Replacing worn cable reduces the fire risk, since faulty and overloaded wiring is a leading reason houses catch fire. New runs carry today’s loads without overheating, postwar rooms finally get grounded receptacles, and the work meets current code. Afterward the system is steadier and ready for larger appliances, smart devices and better lighting, and a buyer will count updated wiring in the house’s favor.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Taylor Mill',
@@ -35,7 +35,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Taylor Mill',
-        body: 'Families nearly always stay. We wire the house in stages, warn you before each outage, and the scope lists the walls and ceilings we’ll open. We secure the permit and arrange the inspection. If a whole-house job includes a new service, the meter and the line to the house belong to the electric utility, and we coordinate the timing with them.',
+        body: 'Families nearly always stay home through the work. We wire the house in stages and warn you before each outage, and the scope lists the walls and ceilings we’ll open, so nothing about the mess comes as a surprise. We also secure the permit and arrange the inspection. If a whole-house job includes a new service, the meter and the line to the house belong to the electric utility, and we coordinate the timing with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to rewire my own house in Taylor Mill?',
-        a: 'It isn’t. Old cable can still be live, and new work must meet code and get through an inspection. Errors lead to shocks, fires, a failed inspection and problems with your insurer. A licensed electrician knows how to ground the system and keep the load balanced.',
+        a: 'It isn’t. Old cable can still be live, and new work must meet code and get through an inspection, so a mistake can mean a shock, a fire, a failed inspection or problems with your insurer. A licensed electrician knows how to ground the system and keep the load balanced.',
       },
     ],
   },

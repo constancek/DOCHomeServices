@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville sits just east of the University of Cincinnati, and almost every home here is rented, so owners, landlords and managers book most fixture work. The box a light hangs from, whether its circuit has a ground and whether the spot is new decide the job. Census figures count 756 of 2,263 homes from 1939 or earlier and 910 from 2000 on. The old houses bring plaster and ungrounded boxes, while the big newer blocks are straightforward. We check, then quote a fixed price.',
+    'Corryville sits just east of the University of Cincinnati, and almost every home here is rented, so owners, landlords and managers book most fixture work. The housing comes in two ages: Census figures count 756 of 2,263 homes from 1939 or earlier and 910 from 2000 on. The old houses bring plaster and ungrounded boxes, while the big newer blocks are straightforward. In both, the box a light hangs from, whether its circuit has a ground and whether the spot is new decide the job, so we check those, then quote a fixed price.',
   commonIntro:
     'Landlords around Short Vine and the campus edge ask us for these four light fixture jobs again and again.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Corryville',
-        body: 'Fresh fixtures between tenancies are a cheap way to show a rental in Corryville is looked after. When a light simply stops, test a new bulb, then the switch and breaker, and be sure any dimmer is rated for LED bulbs. As each old fixture comes down, we check the box, the state of the insulation and the ground. Anything short of code gets updated right then. The new fixture is screwed tight to its box, connected and tested at the switch before we carry the ladder to the next unit.',
+        body: 'Fresh fixtures between tenancies are a cheap way to show a rental in Corryville is looked after. Not every dark light needs replacing, though: when one simply stops, test a new bulb, then the switch and breaker, and be sure any dimmer is rated for LED bulbs. For the fixtures that do get swapped, we check the box, the state of the insulation and the ground as each old one comes down, and anything short of code gets updated right then. The new fixture is screwed tight to its box, connected and tested at the switch before we carry the ladder to the next unit.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Corryville',
@@ -35,7 +35,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Corryville',
-        body: 'LED bulbs fit most fixtures made now, and they give steady light, use less power, stay cool and burn for ages, so landlords field fewer dead-bulb calls. A small rental kitchen in Corryville is well served by a ceiling light and a fixture over the sink. Bathrooms need light at the mirror, and a long stairwell or hall needs more than one fixture.',
+        body: 'LED bulbs fit most fixtures made now, and they give steady light, use less power, stay cool and burn for ages, so landlords field fewer dead-bulb calls. Where the fixtures go matters as much as the bulbs. A small rental kitchen in Corryville is well served by a ceiling light and a fixture over the sink, bathrooms need light at the mirror, and a long stairwell or hall needs more than one fixture.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Corryville Choose Us for Light Fixtures',

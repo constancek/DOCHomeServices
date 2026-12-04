@@ -27,7 +27,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Winton Hills',
-        body: 'For owners and landlords in Winton Hills, we light a rental the way tenants live in it. The kitchen gets light aimed at the counters, so nobody preps dinner in shade. A living room does better with a plain overall fixture plus a second source on a wall or near a reading chair. Recessed lights brighten a narrow hall without anything hanging low. Bedrooms and bathrooms get simple, sturdy fixtures that stand up to turnover. Basements and shared halls need even coverage with no black corners. Before you book, try a fresh bulb and look at the breaker.',
+        body: 'For owners and landlords in Winton Hills, we light a rental the way tenants live in it. The kitchen gets light aimed at the counters, so nobody preps dinner in shade. A living room does better with a plain overall fixture plus a second source on a wall or near a reading chair, and recessed lights brighten a narrow hall without anything hanging low. Bedrooms and bathrooms get simple, sturdy fixtures that stand up to turnover, while basements and shared halls need even coverage with no black corners. A single dark room often has a simpler cause, so before you book, try a fresh bulb and look at the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Winton Hills',

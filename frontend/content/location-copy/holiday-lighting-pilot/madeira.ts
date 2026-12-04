@@ -31,11 +31,11 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Madeira',
-        body: 'Low roofs fool people, because a short ladder on frozen turf still slips, so our crew does that part. A walk-through and quote come first, then a plan for you to approve, then the hanging, which wraps up in one day at most houses. Every clip is chosen to keep the gutter line from sagging under sleet. Our calendar fills through November, and roof work ends once the shingles ice over. The area averages about 100 nights a year at or below freezing, by NOAA figures, so sets and joints have to be built for the cold.',
+        body: 'Low roofs fool people, because a short ladder on frozen turf still slips, so our crew does that part. A walk-through and quote come first, then a plan for you to approve, then the hanging, which wraps up in one day at most houses. The cold shapes the rest of the job. The area averages about 100 nights a year at or below freezing, by NOAA figures, so sets and joints have to be built for it, and every clip is chosen to keep the gutter line from sagging under sleet. Roof work ends once the shingles ice over, and our calendar fills through November, so an early booking gets the better date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Madeira',
-        body: 'A long eave plus lit shrubs and trees adds up to a heavy draw, so we split it between circuits and run each outdoor leg through GFCI protection. Every joint is sealed against snow and thaw. If a run goes dark, push the GFCI reset and check the breaker, and retire any strand with a cracked socket. We fix problems mid-season, and removal is booked alongside the install.',
+        body: 'A long eave plus lit shrubs and trees adds up to a heavy draw, so we split it between circuits and run each outdoor leg through GFCI protection. Every joint is sealed against snow and thaw, since water in a connection is what usually trips those outdoor legs. If a run goes dark anyway, push the GFCI reset and check the breaker, and retire any strand with a cracked socket. When that doesn’t bring it back, we fix problems mid-season, and removal is booked alongside the install so there’s no second call to arrange.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Holiday Lighting',

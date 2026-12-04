@@ -27,7 +27,7 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Newtown',
-        body: 'Weak flow tops the complaints from older houses here. Galvanized steel closes in on itself across decades, and once that happens no faucet manages a proper stream. Fresh lines restore it at each fixture and clear away rust-tinted water. In rentals the gain lies mostly in fewer leaks and fewer frantic service visits mid-lease. Our plumbers fit PEX or copper sized to the house and made to endure. Owners planning a sale in Newtown also gain resale value, since updated supply plumbing hands buyers one less item to question.',
+        body: 'Weak flow tops the complaints from older houses here. Galvanized steel closes in on itself across decades, and once that happens no faucet manages a proper stream. Fresh lines restore it at each fixture and clear away rust-tinted water. For rentals the payoff looks different, coming mostly as fewer leaks and fewer frantic service visits mid-lease. Our plumbers fit PEX or copper sized to the house and made to endure, and owners planning a sale in Newtown also gain resale value, since updated supply plumbing hands buyers one less item to question.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Newtown',
@@ -35,7 +35,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Newtown',
-        body: 'Owners and renters usually stay. Plumbers finish one room’s pipe at a time and keep water available elsewhere, with short shutoffs only while each new line gets joined. The whole job takes a few days to a week depending on home size. We walk you through every step as it arrives and tidy as we go, keeping the house livable.',
+        body: 'Owners and renters usually stay in the house. Plumbers finish one room’s pipe at a time and keep water available elsewhere, with short shutoffs only while each new line gets joined in. The whole job takes a few days to a week depending on home size, and we walk you through every step as it arrives and tidy as we go, so the house stays livable throughout.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Repiping',

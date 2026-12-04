@@ -8,7 +8,7 @@ export const mariemont: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Mariemont and the heat feels weak. Can I book a tune-up?',
-      a: 'That booking belongs to your landlord or building manager, since the furnace is theirs. Under ORC 5321.04, Ohio landlords must keep the heating equipment they supply working and provide reasonable heat. We service furnaces, not leases. Write management a note describing the weak heat.',
+      a: 'That booking belongs to your landlord or building manager, since the furnace is theirs. Under ORC 5321.04, Ohio landlords must keep the heating equipment they supply working and provide reasonable heat, so write management a note describing the weak heat. We service furnaces, not leases, and the visit gets booked through them.',
     },
     {
       q: 'Does an old chimney change what a furnace tune-up covers in Mariemont?',
@@ -27,11 +27,11 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mariemont',
-        body: 'Expect about an hour in Mariemont. We slide the filter out and replace it if it’s clogged. Blower door off, the motor gets inspected and the wheel brushed clean. A call for heat lets us watch the thermostat and control board work, and every wire terminal gets snugged. Then the safety devices, one by one: limit switch, flame sensor, pressure switch. The igniter lights the burners while we read the flame, and the heat exchanger is searched for cracks. Most houses here exhaust into old chimneys, so the flue joint at the masonry gets checked, and the draft. A full cycle wraps up, with repairs priced first.',
+        body: 'Expect about an hour in Mariemont. We slide the filter out first and replace it if it’s clogged, then take the blower door off to inspect the motor and brush the wheel clean. A call for heat lets us watch the thermostat and control board work, and every wire terminal gets snugged along the way. The safety devices come next, one by one, starting with the limit switch, then the flame sensor and the pressure switch. When the igniter lights the burners, we read the flame and search the heat exchanger for cracks. Most houses here exhaust into old chimneys, so we also check the flue joint at the masonry and the draft. We finish by running a full cycle, and any repair is priced before it happens.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Mariemont, a visit earns its keep on a furnace with an unknown past, in a house just closed on, or once something new appears: a squeal as the blower starts, a cabinet rattle, heat cycles that end before rooms are warm. It’s not worth booking for a furnace we tuned within the past year that runs properly. No heat at all calls for Furnace Repair instead. Some older homes here heat with a boiler, and a heat pump has its own service too; book those by name. Your part between visits is a clean filter and open floor around the furnace. Once a year does it.',
+        body: 'In Mariemont, a visit earns its keep on a furnace with an unknown past, in a house just closed on, or once something new appears: a squeal as the blower starts, a cabinet rattle, heat cycles that end before rooms are warm. It’s not worth booking for a furnace we tuned within the past year that runs properly, and no heat at all calls for Furnace Repair instead. Other equipment gets its own visit: some older homes here heat with a boiler, and a heat pump has its own service too, so book those by name. Your part between visits is a clean filter and open floor around the furnace, and once a year does it for the rest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mariemont',
@@ -52,7 +52,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'Is there furnace upkeep I can do on my own?',
-        a: 'A few things. Swap the filter once it greys, keep rugs and chairs off the floor registers, put new batteries in the thermostat every fall, and don’t stack paint cans or boxes near the furnace. The burner compartment and gas valve stay shut to anyone but a technician.',
+        a: 'A few things. Swap the filter once it grays, keep rugs and chairs off the floor registers, put new batteries in the thermostat every fall, and don’t stack paint cans or boxes near the furnace. The burner compartment and gas valve stay shut to anyone but a technician.',
       },
     ],
   },

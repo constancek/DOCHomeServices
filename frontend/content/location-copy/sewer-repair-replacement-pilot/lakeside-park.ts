@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, the usual question about the sewer is how much service the original lateral has left. By Census figures the median house dates from 1964, and close to one in five dates to 1939 or earlier, older housing than the neighboring cities sharing its ZIP. Nearly eight in ten are detached houses, many still on clay or cast-iron pipe that roots and settling have attacked. You view the scope video and agree to a price before any excavation.',
+    'In Lakeside Park, the usual question about the sewer is how much service the original lateral has left. By Census figures the median house dates from 1964, and close to one in five dates to 1939 or earlier, older housing than the neighboring cities sharing its ZIP. Nearly eight in ten are detached houses, many still on clay or cast-iron pipe that roots and settling have attacked. With pipe that age, the camera goes in first, and you view the scope video and agree to a price before any excavation.',
   emergencyParagraph:
-    'Sewage surfacing through a basement drain means the lateral has failed. Keep small kids and anyone whose immune system is run down well back from it, and stop using water until it’s cleared. For most sewer calls in Lakeside Park, a plumber arrives the same day, weekends no different.',
+    'Sewage surfacing through a basement drain means the lateral has failed, and whatever goes down your pipes will come back up the same way. Stop using water until it’s cleared, and keep small kids and anyone whose immune system is run down well back from it. For most sewer calls in Lakeside Park, a plumber arrives the same day, weekends no different.',
   commonIntro:
     'In the detached houses that make up most of this small Kenton County city, these clues point to the lateral, not one drain.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Lakeside Park',
-        body: 'Once the scope is done, the path is usually obvious. A lone break or a single root-packed section gets a localized repair. Rust along the whole run, repeated cave-ins or clay failing in several spots points to full renewal. Where the old pipe allows, we thread new line through it or reline it rather than trenching, which goes faster and leaves the yard largely as it was. A collapsed section may still need opening there. We pull the permit where code requires one, put the price on paper before excavation and verify the new work on camera.',
+        body: 'Once the scope is done, the path is usually obvious. A lone break or a single root-packed section gets a localized repair, while rust along the whole run, repeated cave-ins or clay failing in several spots points to full renewal. Where the old pipe allows, we thread new line through it or reline it rather than trenching, which goes faster and leaves the yard largely as it was, though a collapsed section may still need opening there. We pull the permit where code requires one, put the price on paper before excavation and verify the new work on camera.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Lakeside Park',
-        body: 'For a house from the 1960s or earlier, a scope every other year is reasonable, and it’s the first move after a backup that returns. Clay usually serves 50 to 60 years and cast iron 50 to 75 years, which puts many original laterals in Lakeside Park at that stage now. Cleanouts between visits remove grease and soap film from the pipe.',
+        body: 'For a house from the 1960s or earlier, a scope every other year is reasonable, and it’s the first move after a backup that returns. With clay usually serving 50 to 60 years and cast iron 50 to 75 years, many original laterals in Lakeside Park are at that stage now. Cleanouts between visits remove grease and soap film from the pipe so it keeps draining.',
       },
     ],
     whyTitle: 'Why Households in Lakeside Park Choose Us for Sewer Repair',

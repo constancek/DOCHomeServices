@@ -48,7 +48,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'How long will lighting a basement in Highland Heights take?',
-        a: 'Most installs are done within a day. More fixtures or a tricky layout stretch it. Open joists go fastest, and a drywall ceiling slows things, because cable has to travel above it or through a few neat openings.',
+        a: 'Most installs are done within a day, though more fixtures or a tricky layout stretch it. Open joists go fastest, while a drywall ceiling slows things, because cable has to travel above it or through a few neat openings.',
       },
       {
         q: 'Will brighter basement lighting matter when we sell in Highland Heights?',

@@ -4,7 +4,7 @@ export const ludlow: LocationServiceCopy = {
   localParagraph:
     'Ask what we find first in Ludlow and it’s usually a basement with no GFCI. By Census count, the median house dates from 1938 and about six in ten predate 1940, wired when a basement held a coal bin and a single bulb. Upstairs, rooms come up short on outlets and some still lack a ground. We check the device, its feed and the breaker box before quoting, tell you if a reset or a breaker is the real answer, and set the price first.',
   emergencyParagraph:
-    'Heat, crackling or scorch marks at a switch or outlet, a plug melted into its socket, or a shock from a plate means calling us that day. With dry hands and a safe path to the panel, shut that circuit off. Smoke or fire means getting outside and calling 911. Most calls are seen same day, weekends included.',
+    'Heat, crackling or scorch marks at a switch or outlet, a plug melted into its socket, or a shock from a plate means calling us that day. While you wait, shut that circuit off at the panel if your hands are dry and the path there is safe. Smoke or fire means getting outside and calling 911 instead. Most calls are seen same day, weekends included.',
   commonIntro: 'In the older houses and rowhouses of Ludlow, these four account for most calls:',
   localFaqs: [
     {
@@ -28,20 +28,20 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Ludlow',
-        body: 'A GFCI does its job by counting current both ways. It sends power out to the appliance and expects the same amount back, and when some doesn’t return because it’s running through a person instead, it shuts the circuit quickly. It doesn’t sense water. Water is just how those leaks usually begin. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors, and in Ludlow, older houses often have none in the basement laundry or by the back steps. A USB outlet is a convenience we’re happy to add where phones and tablets charge, usually the kitchen or a bedroom.',
+        body: 'A GFCI does its job by counting current both ways. It sends power out to the appliance and expects the same amount back, and when some doesn’t return because it’s running through a person instead, it shuts the circuit quickly. It doesn’t sense water at all, though water is usually how those leaks begin. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors, and in Ludlow, older houses often have none in the basement laundry or by the back steps. While we’re working on receptacles, a USB outlet is a convenience we’re happy to add where phones and tablets charge, usually the kitchen or a bedroom.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Ludlow',
-        body: 'In Ludlow, a dead outlet is often the victim of a GFCI that tripped somewhere else, and in these older houses that might be a basement laundry, a bathroom or the back porch. Find the button marked reset and push it. Next stop is the breaker panel, to look for anything tripped. Then flip each wall switch in the room, because one may feed that outlet. Power back means no visit needed. USB outlets and smart switches make life easier, but they don’t repair a fault. Warmth, buzzing, scorching, sparks, or a breaker that trips again at once are the signs to call us.',
+        body: 'In Ludlow, a dead outlet is often the victim of a GFCI that tripped somewhere else, and in these older houses that might be a basement laundry, a bathroom or the back porch, so find the button marked reset and push it. If nothing changes, the next stop is the breaker panel to look for anything tripped, and after that each wall switch in the room, because one may feed that outlet. Power back means no visit needed. USB outlets and smart switches make life easier, but they don’t repair a fault. Warmth, buzzing, scorching, sparks, or a breaker that trips again at once are the signs to call us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Ludlow',
-        body: 'Houses built before 1940 can hit the ceiling of their breaker panel or their cable long before you run out of uses for new outlets. So we measure both first. If either can’t cope, Electrical Panel Replacement or Home Rewiring appears on the quote as its own line beside the outlet job, and you decide. The work follows code, and if the job needs a permit, we pull it and set up the inspection.',
+        body: 'Houses built before 1940 can hit the ceiling of their breaker panel or their cable long before you run out of uses for new outlets, so we measure both before adding anything. If either can’t cope, Electrical Panel Replacement or Home Rewiring appears on the quote as its own line beside the outlet job, and you decide. The work follows code, and if the job needs a permit, we pull it and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Switches and Outlets',
     whyParagraph:
-      'Every job starts with a licensed electrician testing what’s there. If a reset or one new device fixes it, you’ll hear so. Whatever we fit is grounded and wired to code, at a price you’ve already agreed.',
+      'Every job starts with a licensed electrician testing the switch or outlet and what feeds it. If a reset or one new device fixes it, you’ll hear so, and whatever we do fit is grounded and wired to code at a price you’ve already agreed.',
     sharedFaqs: [
       {
         q: 'How do you price outlet and switch repairs in Ludlow?',

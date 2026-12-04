@@ -40,7 +40,7 @@ const config: ServiceLocationConfig = {
     { slug: 'water-heater-installation', title: 'Water Heater Installation' },
     { slug: 'plumbing-repair', title: 'Plumbing Repair' },
     { slug: 'faucet-repair-replacement', title: 'Faucet Repair & Replacement' },
-    { slug: 'leak-repair', title: 'Leak Repair' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   ],
   band1Image: '/services/wq-signs.webp',
   band1Heading: 'Signs of Poor Water Quality in Your {neighborhood} Home',
@@ -82,7 +82,7 @@ const config: ServiceLocationConfig = {
     { label: 'Water Heater Installation', href: '/services/water-heater-installation' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
     { label: 'Faucet Repair & Replacement', href: '/services/faucet-repair-replacement' },
-    { label: 'Leak Repair', href: '/services/leak-repair' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
   ],
 };
 

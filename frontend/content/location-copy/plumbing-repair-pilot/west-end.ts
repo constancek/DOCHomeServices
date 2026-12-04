@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'Just west of downtown, old rowhouses sit beside apartment buildings of every size in the West End, and that shapes nearly every plumbing call. Nearly two in five homes were already standing by 1939, Census counts show, and close to nine in ten are rented. A toilet seal giving way in one home often shows up as a brown ring in the next one or the one beneath. Owners, landlords and associations book with us directly, and renters tell their landlord. You see a fixed price before we start.',
   emergencyParagraph:
-    'Once a toilet spills over or a sink feed line snaps, water travels through shared floors, and every hour widens the mess next door. Twist the fixture’s shutoff or the main, and help older relatives off slippery boards. Exterior-wall pipes are at risk after the first freeze, around October 25. Most get fixed that day, Saturdays and Sundays too.',
+    'Once a toilet spills over or a sink feed line snaps, water travels through shared floors, and every hour widens the mess next door. Twist the fixture’s shutoff or the main to stop it, and help older relatives off slippery boards while it drains. Pipes in exterior walls join the risk after the first freeze, around October 25. Most of these get fixed that day, Saturdays and Sundays too.',
   commonIntro:
     'In rowhouses and flats across the West End, these are the warning signs people mention first.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in the West End',
-        body: 'Most visits here involve a toilet or faucet. The city water carries enough minerals to crust cartridges and fill valves, and in rowhouses built before the war those parts have usually been patched several times already. Tub spouts and shower handles from decades back often need replacing outright. Older kitchens tend toward slow drains. The newer buildings bring their own set, like supply nuts never tightened properly and pressure that drops on upper floors. Our vans carry the usual spares, so one trip covers most jobs, and the owner hears exactly what failed and why.',
+        body: 'Most visits here involve a toilet or faucet. The city water carries enough minerals to crust cartridges and fill valves, and in rowhouses built before the war those parts have usually been patched several times already. Tub spouts and shower handles from decades back often need replacing outright, and older kitchens tend toward slow drains. The newer buildings bring their own set, like supply nuts never tightened properly and pressure that drops on upper floors. Because the same handful of parts turns up again and again, our vans carry the usual spares, so one trip covers most jobs, and the owner hears exactly what failed and why.',
       },
       {
         title: 'Plumbing Leak Repair in the West End',
@@ -42,15 +42,15 @@ export const westEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in the West End Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who ask why the leak started rather than just mopping where it lands. Owners get the explanation and a set price before tools come out, and most jobs wrap up on the first visit.',
+      'Our licensed plumbers ask why the leak started rather than just mopping where it lands. Owners get that explanation and a set price before tools come out, and because the cause is found first, most jobs wrap up on the first visit.',
     sharedFaqs: [
       {
         q: 'Which problems count as plumbing repair in the West End?',
-        a: 'Toilets and sinks, shower and tub fittings, poor or uneven water pressure, slow or blocked drains, and connecting washers and dishwashers. With so many shared walls here, it also covers tracing which home a leak truly starts in, so the right fixture gets opened.',
+        a: 'Plumbing repair covers toilets and sinks, shower and tub fittings, poor or uneven water pressure, slow or blocked drains, and connecting washers and dishwashers. With so many shared walls here, it also covers tracing which home a leak truly starts in, so the right fixture gets opened.',
       },
       {
         q: 'How do you work out the price of a plumbing repair in the West End?',
-        a: 'From the home and the job it needs, and you hear the number before any work begins. The owner gets our diagnosis first. Landlords with several flats sign off unit by unit, which means nothing extra turns up on the invoice later.',
+        a: 'We price it from the home and the job it needs, and you hear the number before any work begins. The owner gets our diagnosis first, so the decision rests with whoever pays. Landlords with several flats sign off unit by unit, which means nothing extra turns up on the invoice later.',
       },
       {
         q: 'Should a leaking toilet in the West End be repaired or swapped out?',

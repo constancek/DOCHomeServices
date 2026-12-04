@@ -12,7 +12,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Ross. Can I have the patio lit?',
-      a: 'That decision sits with whoever owns the place, and the owner or their property manager would schedule us. Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for fixtures they provided staying safe and in working order. Leases are outside our trade, so send the owner a short written note when a back light dies.',
+      a: 'That decision sits with whoever owns the place, so the owner or their property manager would schedule us. Ohio’s ORC 5321.04 (A)(4) holds landlords responsible for keeping the fixtures they provided safe and in working order, and that includes the lights already on the patio. Leases are outside our trade, so if a back light dies, send the owner a short written note and let them book the repair.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Ross',
-        body: 'Large decks in Ross can carry several kinds of light without looking busy. Recessed lights in posts or fascia outline the edge, under-rail strips lay a soft line along the railing, and riser lights mark the stairs. Over a grill island, brighter wet-rated fixtures aim down at the counter. A paver patio out in the lawn suits short posts or string lights on a tensioned steel wire with strain relief. Anything open to rain takes a wet-location rating, and lights under a covered pavilion or solid pergola need damp-location. When a string goes dark, try the GFCI reset and the breaker.',
+        body: 'Large decks in Ross can carry several kinds of light without looking busy. Recessed lights in posts or fascia outline the edge, under-rail strips lay a soft line along the railing, and riser lights mark the stairs. Over a grill island, brighter wet-rated fixtures aim down at the counter. A paver patio out in the lawn suits short posts or string lights on a tensioned steel wire with strain relief. Anything open to rain takes a wet-location rating, and lights under a covered pavilion or solid pergola need damp-location. Since these outdoor circuits sit behind a GFCI, when a string goes dark the first things to try are the GFCI reset and the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Ross',

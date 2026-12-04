@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Day Heights',
-        body: 'Our crew handles every rung, so no one from your house reaches along a frozen gutter. It begins with a walk around to inspect the eave, the yard and the power. Then you approve a drawn plan and price, and after that we hang everything. Most houses here finish inside one working day. Fasteners are set to ride out winter gusts and heavy snow, keeping every line level until takedown. Once a roof ices over, climbing it is no longer safe, so book in early fall, because open dates grow scarce through November.',
+        body: 'Our crew handles every rung, so no one from your house reaches along a frozen gutter. It begins with a walk around to inspect the eave, the yard and the power, then you approve a drawn plan and price, and after that we hang everything. Most houses here finish inside one working day. Fasteners are set to ride out winter gusts and heavy snow, keeping every line level until takedown. Once a roof ices over, climbing it is no longer safe, and open dates grow scarce through November, so book in early fall.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Day Heights',

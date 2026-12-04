@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'Mount Auburn has two sewer stories. Over half its homes date to 1939 or earlier, per Census figures, and those Italianate and Second Empire houses can still drain through cast iron or clay worn by a century of rust and roots. Roughly one in five units is new since 2010, on PVC, where a sag matters more than age. Two in three households rent, so landlords book repairs and tenants inform management. Before any digging, you watch the scope video and approve a written price.',
   emergencyParagraph:
-    'A split main can send waste up a basement drain and across the floor. Its germs most endanger little children and anyone with a compromised immune system, so keep them upstairs and stop using water. MSD wants City of Cincinnati backups reported within 48 hours. Most sewer calls get our plumber that same day, weekends no different.',
+    'A split main can send waste up a basement drain and across the floor, and the germs in it most endanger little children and anyone with a compromised immune system, so keep them upstairs and stop using water. Inside the City of Cincinnati, MSD wants backups reported within 48 hours. Most sewer calls get our plumber out that same day, weekends no different.',
   commonIntro:
     'From converted 19th-century houses to newer apartment buildings, these warnings come up most in Mount Auburn:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const mountAuburn: LocationServiceCopy = {
     },
     {
       q: 'Should a gut renovation in Mount Auburn include a new sewer lateral?',
-      a: 'Check it first, since open floors make it the cheapest moment. We send the camera through the old lateral. A sound pipe stays put. A cracked or root-choked one gets replaced with quality material, to code, before finished flooring goes back down.',
+      a: 'Check it first, since open floors make this the cheapest moment to deal with it. We send the camera through the old lateral, and what it shows decides the rest: a sound pipe stays put, while a cracked or root-choked one gets replaced with quality material, to code, before finished flooring goes back down.',
     },
   ],
   overrides: {

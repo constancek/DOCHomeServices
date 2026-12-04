@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Newtonsville, part of Wayne Township since the village dissolved in 2019, has very little natural gas: Census figures put gas heat at 4.9% of homes. Most houses here went up between the 1960s and 1990s, so a no-hot-water call usually means a tank in a utility room or basement with a failed element, thermostat or relief valve. The area also counts 96 mobile homes, where the heater sits in a small closet. We find the fault and tell you the cost before any work.',
   emergencyParagraph:
-    'A Newtonsville tank dumping water needs its cold inlet closed, then its circuit switched off, or the gas if it burns gas. Any whiff of gas sends everyone outdoors, switches untouched, to ring the supplier from the driveway. With a carbon monoxide alarm, everyone out. Babies, grandparents and anyone sick suffer most; we usually arrive that day, weekends too.',
+    'A Newtonsville tank dumping water needs its cold inlet closed, then its circuit switched off, or the gas if it burns gas. Any whiff of gas sends everyone outdoors, switches untouched, to ring the supplier from the driveway, and a carbon monoxide alarm means the same thing: everyone out. Babies, grandparents and anyone sick suffer most, and we usually arrive that day, weekends too.',
   commonIntro:
     'Most Newtonsville water heater calls come from tanks in 1970s and 1980s houses and in manufactured homes. These are the ones we see most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const newtonsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Newtonsville Homeowners Call Us',
     whyParagraph:
-      'Out in Wayne Township the homes lean electric and most date from the 1960s through the 1990s. Every technician is licensed and drug-tested, and you approve a flat price before anything gets replaced.',
+      'Out in Wayne Township the homes lean electric and most date from the 1960s through the 1990s, and the technicians who work on those heaters are licensed and drug-tested. Whatever the repair turns out to be, you approve a flat price before anything gets replaced.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Newtonsville?',

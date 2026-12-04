@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Vanity lights over bathroom mirrors are a top request in Pendleton, the small triangle between Liberty, Sycamore and Reading Road, and in an Italianate town home the box hidden behind that mirror sets the plan. Census figures count four in five homes here as pre-1940, mostly in buildings of two or more units, and most are rented. Walls that old can hold shallow boxes and no ground. Units built since 2010 are simpler. We open the box, test the cable and give a fixed price before anything is unscrewed.',
+    'Vanity lights over bathroom mirrors are a top request in Pendleton, the small triangle between Liberty, Sycamore and Reading Road, and in an Italianate town home the box hidden behind that mirror sets the plan. Census figures count four in five homes here as pre-1940, mostly in buildings of two or more units, and most are rented. Walls that old can hold shallow boxes with no ground, which limits what can safely hang there, while units built since 2010 are simpler to work with. In either kind of home, we open the box, test the cable and give a fixed price before anything is unscrewed.',
   commonIntro:
     'Along Broadway, 13th Street and Pendleton Street, these four fixture jobs make up most of our work.',
   localFaqs: [
     {
       q: 'Can you replace the vanity light in my town home bathroom in Pendleton?',
-      a: 'Yes. Once the old bar is off we check the box in the wall and look for a ground. A box that’s too shallow or loose gets swapped, and the new vanity light is centred over the mirror and tested. Bathroom fixtures must suit a damp room, which we confirm as well.',
+      a: 'Yes. Once the old bar is off we check the box in the wall and look for a ground, and a box that’s too shallow or loose gets swapped. The new vanity light is centered over the mirror and tested, and because bathroom fixtures must suit a damp room, we confirm that as well.',
     },
     {
       q: 'Can my landlord in Pendleton have the fixtures in my unit updated?',
@@ -27,7 +27,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Pendleton',
-        body: 'Most buildings here have been partly rewired at some point, and dropping an old fixture reveals how far that went. We check the box, the cable and the ground. Where something misses code, it gets brought up to it, and only then is the new fixture secured, connected and switched on to test. Replacing dated fixtures between tenants is among the fastest ways to freshen a flat. Before booking, swap in a new bulb, try the switch and check the breaker, and make sure a dimmer is listed for LED bulbs.',
+        body: 'Most buildings here have been partly rewired at some point, and dropping an old fixture is how we find out how far that work went. Before anything new goes up, we check the box, the cable and the ground behind it. Where something misses code, it gets brought up to it, and only then is the new fixture secured, connected and switched on to test. That care pays off for owners, since replacing dated fixtures between tenants is among the fastest ways to freshen a flat. If a light has simply stopped working, swap in a new bulb, try the switch and check the breaker before booking, and if a dimmer is on the circuit, make sure it is listed for LED bulbs.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Pendleton',
@@ -35,7 +35,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Pendleton',
-        body: 'Most fixtures sold now take LED bulbs, giving strong, steady light with less electricity, cool running and very few replacements, which owners of several flats appreciate. A small kitchen works with a ceiling light and a pendant above the counter. Long stairwells and hallways in these buildings light better with two or three fixtures than with one, leaving no dark stretch between floors.',
+        body: 'Most fixtures sold now take LED bulbs, which give strong, steady light with less electricity, run cool and need very few replacements, something owners of several flats appreciate. Placement matters as much as the bulb. A small kitchen works with a ceiling light and a pendant above the counter, while the long stairwells and hallways in these buildings light better with two or three fixtures than with one, leaving no dark stretch between floors.',
       },
     ],
     whyTitle: 'Why Building Owners and Landlords in Pendleton Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a light fixture install priced in Pendleton?',
-        a: 'You’ll see one flat number once the box is open. Heavier or ornate fixtures, a crumbling box, no ground, and a spot that has never held a light each push it higher. Owners refitting a whole floor of flats, if they qualify as homeowners, can spread payments through financing.',
+        a: 'You’ll see one flat number once the box is open, since what we find inside helps decide it. Heavier or ornate fixtures, a crumbling box, no ground, and a spot that has never held a light each push it higher. For owners refitting a whole floor of flats, financing can spread the payments, provided they qualify as homeowners.',
       },
       {
         q: 'How long do fixture installs across several flats take?',

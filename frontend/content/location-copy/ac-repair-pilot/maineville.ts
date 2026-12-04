@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville is mostly newer homes, so repairs usually involve the original equipment. Census figures show 54.5% of the village’s homes were built in 2000 or later, which puts many first systems near 20 years old. Just over half heat with electricity, so many homes run a heat pump that cools in July and heats in January. There are some apartments too, where the landlord usually books the repair. We find the problem and give you the price before work starts.',
+    'Maineville is mostly newer homes, so repairs usually involve the original equipment. Census figures show 54.5% of the village’s homes were built in 2000 or later, which puts many first systems near 20 years old. Just over half heat with electricity, so many homes run a heat pump that cools in July and heats in January. In the village’s apartments, the landlord usually books the repair. Either way, we find the problem and give you the price before work starts.',
   emergencyParagraph:
-    'A failed AC is hardest on older residents and infants, especially in upstairs bedrooms where heat collects. The National Weather Service records an average of about 21 days a year at 90 degrees or higher around Cincinnati. In Maineville we repair heat pumps and central air, most of the time on the day you call, weekends included.',
+    'A failed AC is hardest on older residents and infants, especially in upstairs bedrooms where heat collects, and around Cincinnati the National Weather Service records an average of about 21 days a year at 90 degrees or higher. On those days in Maineville we repair heat pumps and central air, most of the time on the day you call, weekends included.',
   commonIntro:
     'Most Maineville AC calls involve heat pumps and central air that went in when the village’s newer subdivisions were built. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const maineville: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Maineville. Who fixes the AC?',
-      a: 'Your landlord, in most cases. Ohio’s landlord law, ORC 5321.04, requires owners to keep the air conditioning they supply in good and safe working order. Check the thermostat and your unit’s breaker, then report the problem to management in writing. They can call us. We fix air conditioners, not leases.',
+      a: 'Your landlord, in most cases. Ohio’s landlord law, ORC 5321.04, requires owners to keep the air conditioning they supply in good and safe working order. Check the thermostat and your unit’s breaker first, then report the problem to management in writing so they can call us. We fix air conditioners, not leases.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'You may not need a technician at all. Swap the filter, check the thermostat mode and batteries, and reset the breaker once. If that brings back steady cooling, you’re done. Call us when the breaker won’t stay on or the outdoor unit clicks without starting. A heat pump that blows warm air in cooling mode needs a visit too. In an apartment, report it to management instead. The technician checks the outdoor and indoor sides and explains the fault. You approve a flat price before any work, and we test the cooling again before we go.',
+        body: 'You may not need a technician at all. Swap the filter, check the thermostat mode and batteries, and reset the breaker once, and if that brings back steady cooling, you’re done. Call us when the breaker won’t stay on, when the outdoor unit clicks without starting, or when a heat pump blows warm air in cooling mode. In an apartment, report it to management instead, since the repair goes through them. On the visit, the technician checks the outdoor and indoor sides and explains the fault, you approve a flat price before any work, and we test the cooling again before we go.',
       },
       {
         title: 'Repair or Replace Your AC in Maineville?',
@@ -42,7 +42,7 @@ export const maineville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Maineville?',
-        a: 'We give the price once we know the cause. A failed contactor on a heat pump is a quick repair, but a refrigerant leak in an original 2000s coil has to be found and fixed before recharging. You approve a single flat price before anything starts, and weekend calls don’t carry overtime.',
+        a: 'We give the price once we know the cause, because the jobs differ so much. A failed contactor on a heat pump is a quick repair, but a refrigerant leak in an original 2000s coil has to be found and fixed before recharging. Either way, you approve a single flat price before anything starts, and weekend calls don’t carry overtime.',
       },
       {
         q: 'Should I repair or replace my Maineville heat pump?',

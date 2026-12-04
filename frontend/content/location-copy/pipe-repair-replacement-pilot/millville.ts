@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'In Millville, most pipe repairs trace back to age. By Census figures, the typical house in this Butler County village dates to 1958 and roughly half predate 1960, so threaded steel supply and iron drains still carry water in a lot of basements here. Close to nine in ten homes are detached, most of them owner-occupied. We find the leak, say whether that piece can be mended, and give you a written price before any cutting.',
   emergencyParagraph:
-    'Pipe that splits in a basement or an exterior wall keeps spilling until someone shuts the main, so do that before anything else. This March, Indian Creek flooding put water in basements across Millville, and damp that hangs around invites mold, which hits asthmatic lungs hardest. Most burst pipes get a plumber the same day, weekends included.',
+    'Pipe that splits in a basement or an exterior wall keeps spilling until someone shuts the main, so do that before anything else. Standing water does more harm the longer it sits: this March, Indian Creek flooding put water in basements across Millville, and damp that hangs around invites mold, which hits asthmatic lungs hardest. To keep a burst from turning into that, most burst pipes get a plumber the same day, weekends included.',
   commonIntro:
     'In Millville, older houses show pipe damage in a few familiar ways, and these four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Millville',
-        body: 'Millville’s housing is old, with half of it built before 1960, and age does most of the damage. Threaded steel supply rusts from within, choking flow until pressure falls and the joints begin to seep. Iron drains thin along the bottom and split. Stop valves left untouched for decades seize and drip at the stem. Pipe in an exterior wall can freeze on a cold January night. Caustic drain products speed the wear on old metal. Because each cause takes its own fix, we confirm it before quoting.',
+        body: 'Millville’s housing is old, with half of it built before 1960, and age does most of the damage. Threaded steel supply rusts from within, choking flow until pressure falls and the joints begin to seep, while iron drains thin along the bottom and split. Stop valves left untouched for decades seize and drip at the stem. Not every failure is pure age, though: pipe in an exterior wall can freeze on a cold January night, and caustic drain products speed the wear on old metal. Because each cause takes its own fix, we confirm it before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Millville',
-        body: 'If just one joint or valve has quit, mending it is the sensible choice, and sound pipe stays where it is. Threaded steel that leaks in one place tends to leak somewhere else soon after, so for houses from the 1950s or before we often quote both a spot fix and re-running the whole steel branch, and you decide. Cracked or collapsed iron drain sections are cut out and replaced. A buried line may allow trenchless work, depending on the layout. Re-piping the entire house only makes sense when failure is everywhere. Each job comes with a written price and a test.',
+        body: 'If just one joint or valve has quit, mending it is the sensible choice, and sound pipe stays where it is. Threaded steel is the exception, because steel that leaks in one place tends to leak somewhere else soon after, so for houses from the 1950s or before we often quote both a spot fix and re-running the whole steel branch, and you decide. On the drain side, cracked or collapsed iron sections are cut out and replaced, and a buried line may allow trenchless work, depending on the layout. Re-piping the entire house only makes sense when failure is everywhere. Each job comes with a written price and a test.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Millville',

@@ -12,7 +12,7 @@ export const taylorMill: LocationServiceCopy = {
     },
     {
       q: 'I rent out a house in Taylor Mill. Should I have the wiring inspected?',
-      a: 'Between tenants is a good time, especially in an older house. Ask tenants to report electrical problems to you in writing so nothing gets missed. You or your manager books the visit, and you get a report on file. We inspect wiring, not leases.',
+      a: 'Between tenants is a good time, especially in an older house, since the rooms are empty and anything we find can be fixed before the next lease. Ask tenants to report electrical problems to you in writing so nothing gets missed. You or your manager books the visit, and you get a report on file. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Start with the GFCI outlets in the kitchen, baths, garage and outside; one tripped GFCI can shut off outlets in other rooms. Reset a tripped breaker once. If it stays on, there is nothing to inspect. A lamp outlet controlled by a wall switch is working as designed. It is time to book us when the house still has a fuse box, two-prong outlets run through most rooms, lights flicker across several circuits, or you are about to sell or buy and the house has had no electrical work in years.',
+        body: 'Start with the GFCI outlets in the kitchen, baths, garage and outside, since one tripped GFCI can shut off outlets in other rooms. Reset a tripped breaker once, and if it stays on, there is nothing to inspect. An outlet that only works with the wall switch on is a lamp outlet, working as designed. It is time to book us when the house still has a fuse box, two-prong outlets run through most rooms, lights flicker across several circuits, or you are about to sell or buy and the house has had no electrical work in years.',
       },
       {
         title: 'Inspection, Repair or Rewire in Taylor Mill?',
@@ -36,7 +36,7 @@ export const taylorMill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Taylor Mill Homeowners Call Us',
     whyParagraph:
-      'Most Taylor Mill homes are owned by the families in them, and they want to know what they have before spending money. Our electricians are licensed, insured, background-checked and drug-tested.',
+      'Most homes in Taylor Mill are owned by the families in them, and they want to know what they have before spending money, so the findings come before any price. Our electricians are licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Taylor Mill?',

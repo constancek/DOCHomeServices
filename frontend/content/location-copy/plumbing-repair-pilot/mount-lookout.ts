@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'In Mount Lookout, the neighborhood named for the Cincinnati Observatory, plumbing trouble often starts with a trickle at every tap or a toilet that has hissed since spring. The houses are old, with a median year of 1938 by Census count and roughly half standing by 1939, so supply lines and stops in many are original or close to it. Nearly four in five are detached, and three in four are owner-occupied. We pin down what failed, and you approve one fixed price first.',
+    'In Mount Lookout, the neighborhood named for the Cincinnati Observatory, plumbing trouble often starts with a trickle at every tap or a toilet that has hissed since spring. The houses are old, with a median year of 1938 by Census count and roughly half standing by 1939, so supply lines and stops in many are original or close to it. Nearly four in five are detached, and three in four are owner-occupied, so the person approving the repair usually lives with the plumbing. We pin down what failed, and you approve one fixed price first.',
   emergencyParagraph:
-    'When a vanity supply bursts or an upstairs toilet spills over, water can come through the dining room ceiling, and the repair bill grows hourly. Shut the main and steer older relatives away from the slick boards. After October 25, the National Weather Service’s usual first freeze, pipes against outside walls can freeze. Most repairs are same-day, weekends included.',
+    'When a vanity supply bursts or an upstairs toilet spills over, water can come through the dining room ceiling and the repair bill grows hourly, so shut the main and steer older relatives away from the slick boards. Pipes against outside walls face a separate threat after October 25, the National Weather Service’s usual first freeze, when they can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'In the pre-war family houses around the Observatory in Mount Lookout, these signs bring most calls.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'Can an old shower valve in Mount Lookout be replaced without ripping out the tile?',
-      a: 'Often. Many valves take a new cartridge from the front, and some can be swapped through an access panel on the other side of the wall. If tile must come out, we tell you first and keep the opening small. Scale from the local water is a common reason these valves seize.',
+      a: 'Often. Scale from the local water is a common reason these valves seize, but many take a new cartridge from the front, and some can be swapped through an access panel on the other side of the wall. If tile must come out, we tell you first and keep the opening small.',
     },
   ],
   overrides: {

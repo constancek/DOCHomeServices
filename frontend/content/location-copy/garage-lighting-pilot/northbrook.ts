@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Shelving packed with bins, holiday boxes and sports gear is what fills a lot of garages in Northbrook, and one ceiling light leaves the back rows in the dark. Spreading fixtures along the walls and over the car bays fixes that. Census figures show the median house dates to 1970 and roughly half were built in the 1960s and 1970s, mostly single detached homes, so attached two-car garages wired when the house went up are the norm. We ask what the garage holds, check its circuit and quote first.',
+    'Shelving packed with bins, holiday boxes and sports gear fills a lot of garages in Northbrook, and one ceiling light leaves the back rows in the dark. Census figures show the median house dates to 1970 and roughly half were built in the 1960s and 1970s, mostly single detached homes, so the norm here is an attached two-car garage wired when the house went up. Spreading fixtures along the walls and over the car bays brings light to those back rows. We ask what the garage holds, check its circuit and quote first.',
   commonIntro:
     'Around Northbrook in Colerain Township, people tend to ask us about garages like these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Northbrook',
-        body: 'We generally fit LED shop-style fixtures over the bays and bench, and slim panel or utility lights along the shelving. LEDs put out strong light on less electricity than the original fixture, stay cool near stored boxes and outlast older bulbs by years, so fewer replacements. An attached garage without heat still gets cold, with January lows at CVG near 23°F in NOAA normals, so the fixtures we choose start in that cold. Around 4000K gives a clean white. Wipe the dust off the lenses now and then, and they keep shining.',
+        body: 'We generally fit LED shop-style fixtures over the bays and bench, and slim panel or utility lights along the shelving. LEDs put out strong light on less electricity than the original fixture, stay cool near stored boxes and outlast older bulbs by years, so fewer replacements. An attached garage without heat still gets cold, with January lows at CVG near 23°F in NOAA normals, so the fixtures we choose start in that cold. For color we aim around 4000K, which gives a clean white for working at the bench. Wipe the dust off the lenses now and then, and they keep shining.',
       },
       {
         title: 'Garage Lighting Layouts in Northbrook',
-        body: 'A two-car garage from this era usually got one fixture near the opener, which lights the hood of the car and little else. Instead of a stronger lamp in that spot, we spread several fixtures over the bays, the bench and the shelving so each part has its own light. Planning starts with how the garage is used, then the layout and the wiring in place, then placement and fixture choice. Good coverage keeps tools and boxes easy to see, cuts trips and lights the step into the house. Most installs take a few hours.',
+        body: 'A two-car garage from this era usually got one fixture near the opener, which lights the hood of the car and little else. Instead of a stronger lamp in that spot, we spread several fixtures over the bays, the bench and the shelving so each part has its own light. Getting there starts with how you use the garage, then the layout and the wiring already in place, and only then placement and fixture choice. Spread out that way, the light keeps tools and boxes easy to see, cuts down on trips over things on the floor and lights the step into the house. Most installs in Northbrook take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Northbrook',

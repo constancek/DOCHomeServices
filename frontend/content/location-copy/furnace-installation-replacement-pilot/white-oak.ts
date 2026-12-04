@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'In White Oak, a new furnace almost always goes in the basement. Census figures give a median year built of 1968, and 66.8% of homes burn gas. Ducts in those houses were cut for the original furnace, so we size around them. Go high-efficiency and the flue becomes plastic pipe through the rim joist, which can strand the water heater in a masonry chimney that needs a liner. You get a flat figure before any work, or we tell you to keep the furnace and fix it.',
+    'In White Oak, a new furnace almost always goes in the basement. Census figures give a median year built of 1968, and 66.8% of homes burn gas. Ducts in those houses were cut for the original furnace, so we size the new one around them. Going high-efficiency changes the venting too, since the flue becomes plastic pipe through the rim joist, which can strand the water heater in a masonry chimney that needs a liner. You get a flat figure before any work, or we tell you to keep the furnace and fix it.',
   emergencyParagraph:
-    'About 100 nights a year here reach freezing, per NOAA, so a dead furnace is urgent for infants and the elderly. If you notice a gas smell, head outdoors, flipping no switches, and call the gas company. When a CO detector goes off, the family leaves before anything else. Most calls get a same-day install, weekends too, when stocked.',
+    'About 100 nights a year here reach freezing, per NOAA, so a dead furnace is urgent, most of all for infants and the elderly. Some failures are more dangerous than cold, though. If you notice a gas smell, head outdoors without flipping any switches and call the gas company, and when a CO detector goes off, the family leaves before anything else. For a furnace that has simply quit, most calls get a same-day install, weekends too, when stocked.',
   commonIntro:
     'From postwar houses off Cheviot Road to the apartment blocks, these are what usually bring a replacement in White Oak:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in White Oak',
-        body: 'Financing a new furnace in White Oak is an option. Approval brings an instant credit decision, and paying off ahead of schedule carries no penalty. The flat-rate price is yours to accept before we disconnect a thing, so a furnace lost in a cold week doesn’t have to wait on your savings account. Landlords with a few rentals here can finance each furnace the same way.',
+        body: 'Financing a new furnace in White Oak is an option, with an instant credit decision on approval and no penalty for paying off ahead of schedule. The flat-rate price is yours to accept before we disconnect a thing, so a furnace lost in a cold week doesn’t have to wait on your savings account. Landlords with a few rentals here can finance each furnace the same way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Furnace Installation',
     whyParagraph:
-      'On the Green Township side or the Colerain side, basements across White Oak are regular work for us. Family owned since 1993. Our technicians are licensed, insured, background-checked and drug-tested, and the flat price comes first.',
+      'On the Green Township side or the Colerain side, basements across White Oak are regular work for us, and we’ve been family owned since 1993. Our technicians are licensed, insured, background-checked and drug-tested, and the flat price comes first.',
     sharedFaqs: [
       {
         q: 'How is a furnace replacement priced in White Oak?',
-        a: 'Flat, and before anything is touched. The figure follows the fuel, the capacity the house needs, how much the venting changes, and what shape the ducts are in. A clear basement stair keeps labor down; a cramped one adds to it. Financing is available.',
+        a: 'Flat, and before anything is touched. The figure follows the fuel, the capacity the house needs, how much the venting changes, and what shape the ducts are in. A clear basement stair keeps labor down, while a cramped one adds to it. Once you have that flat number, financing is available if you’d rather spread it out.',
       },
       {
         q: 'When does a repair make more sense than a new furnace in White Oak?',

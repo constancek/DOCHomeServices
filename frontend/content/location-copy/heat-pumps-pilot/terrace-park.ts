@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'In Terrace Park a heat pump is most often half of a dual fuel system, with a gas furnace behind it. Census figures show 73.8% of homes heat with gas and 22.6% with electricity, and nearly every home is an owner-occupied house, many built in the 1940s and 1950s. In a house that age, a heat pump is a later addition, sharing the ducts and thermostat with the furnace. We check both halves of the system and give you a price before the repair starts.',
   emergencyParagraph:
-    'Around 100 nights a year, the temperature at CVG falls to freezing or lower, per NOAA. If a Terrace Park heat pump and the furnace behind it both give out, an infant, an elderly parent or a sick family member is most at risk. Our technicians handle both halves and the switchover controls, usually that day, weekends included.',
+    'Around 100 nights a year, the temperature at CVG falls to freezing or lower, per NOAA. If the heat pump in a house in Terrace Park and the furnace behind it both give out on one of those nights, an infant, an elderly parent or a sick family member is most at risk. Our technicians handle both halves and the switchover controls, usually that day, weekends included.',
   commonIntro:
     'Terrace Park heat pump calls come almost entirely from owner-occupied houses near the Little Miami. Here are the four we see most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'The thermostat must be in heat mode; cool or off does nothing in January. A clogged filter starves the coil of air, so slide in a new one. Look in the panel for the condenser breaker and the air handler breaker and flip back any that tripped. Pull wet leaves and snow off the outside cabinet. Brief frost, a plume of vapor and a silent fan for a few minutes mean defrost is running. If heat comes back, no visit is needed. Ice that thickens instead of melting, or an auxiliary heat lamp glowing all afternoon, is our cue. We quote before any repair.',
+        body: 'Start with a few checks. The thermostat must be in heat mode, since cool or off does nothing in January. A clogged filter starves the coil of air, so slide in a new one. Then look in the panel for the condenser breaker and the air handler breaker and flip back any that tripped, and pull wet leaves and snow off the outside cabinet. Brief frost, a plume of vapor and a silent fan for a few minutes are no cause for alarm, because they mean defrost is running. If heat comes back, no visit is needed. Ice that thickens instead of melting, or an auxiliary heat lamp glowing all afternoon, is our cue, and we quote before any repair.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Terrace Park?',
@@ -42,7 +42,7 @@ export const terracePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Terrace Park Homeowners Call Us',
     whyParagraph:
-      'Terrace Park is a village of owner-occupied houses, and we repair the heat pumps and dual fuel systems in them. Technicians are licensed, insured and background-checked, and you approve a flat-rate price before work.',
+      'Terrace Park is a village of owner-occupied houses, and when the heat pump or dual fuel system in one of them fails, we repair it. Our technicians are licensed, insured and background-checked, and you approve a flat-rate price before work.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Terrace Park?',

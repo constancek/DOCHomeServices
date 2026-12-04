@@ -18,7 +18,7 @@ const relatedCards = [
   { slug: 'drain-cleaning', title: 'Drain Cleaning' },
   { slug: 'sewer-repair-replacement', title: 'Sewer Repair & Replacement' },
   { slug: 'sump-pumps', title: 'Sump Pumps' },
-  { slug: 'leak-detection', title: 'Leak Detection' },
+  { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
 ];
 
 const signs = [
@@ -165,7 +165,7 @@ export default function DrainsPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/drains-signs.webp)' }}
             role="img"
             aria-label="Plumber inspecting and clearing a drain line"
@@ -230,7 +230,7 @@ export default function DrainsPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/drains-install.webp)' }}
             role="img"
             aria-label="Plumber discussing a drain installation with a homeowner"

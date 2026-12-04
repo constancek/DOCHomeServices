@@ -27,11 +27,11 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Monroe',
-        body: 'Floor plans in Monroe tend to run the kitchen, eating area and family room together, and one fan has to cover all of it, so go wide on the blades there and keep the bedrooms modest. The tall foyer or great room needs a rod that brings the blades down to where people sit. A finished basement with a low ceiling takes a fan that hugs the drywall. Patios want a model rated for outdoors. If a bedroom has a single ceiling fixture, a fan with a light keeps it lit, and in the biggest rooms, read the airflow rating before you buy.',
+        body: 'Floor plans in Monroe tend to run the kitchen, eating area and family room together, and one fan has to cover all of it, so go wide on the blades there and keep the bedrooms modest. Ceiling height settles the next choices. The tall foyer or great room needs a rod that brings the blades down to where people sit, a finished basement with a low ceiling takes a fan that hugs the drywall, and patios want a model rated for outdoors. If a bedroom has a single ceiling fixture, a fan with a light keeps it lit, and in the biggest rooms, read the airflow rating before you buy.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Monroe',
-        body: 'Builder fans often just need some attention. Go around with a screwdriver on the blade and mounting screws, and use the balancing clips if a sway remains. A weak remote battery causes plenty of skipped speeds, so try a new one, and make sure the pull chain and wall switch are where they should be. Leave it to a licensed electrician when the box isn’t fan-rated, when a switch or wire run is new, when the fan hangs in a two-story room, or when it hums, smells hot or makes lights flicker. We do recessed lighting and lighting fixture installation too.',
+        body: 'Builder fans often just need some attention. Go around with a screwdriver on the blade and mounting screws, and use the balancing clips if a sway remains. A weak remote battery causes plenty of skipped speeds, so try a new one, and make sure the pull chain and wall switch are where they should be. Leave it to a licensed electrician when the box isn’t fan-rated, when a switch or wire run is new, when the fan hangs in a two-story room, or when it hums, smells hot or makes lights flicker. If the room’s lighting needs updating at the same time, we do recessed lighting and lighting fixture installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Monroe',

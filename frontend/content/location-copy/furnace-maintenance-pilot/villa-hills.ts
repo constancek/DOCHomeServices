@@ -27,11 +27,11 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Villa Hills',
-        body: 'Here the visit is a cleaning and a set of proofs. Filter checked, and replaced if loaded. Blower wheel cleaned; motor listened to and checked. A heat call from the thermostat lets us watch the control board sequence the start, and each safety device has to show it trips when it should: high limit, flame sensor, and the pressure switch on induced-draft models. With gas, the burners and igniter are inspected lit, the heat exchanger checked for cracks and the vent followed outside. Electric furnaces get elements and sequencers metered. A full heating cycle, then a plain summary. Repairs get quoted; you decide.',
+        body: 'Here the visit is a cleaning and a set of proofs. We check the filter and replace it if it’s loaded, clean the blower wheel, and listen to and check the motor. A heat call from the thermostat lets us watch the control board sequence the start, and each safety device has to show it trips when it should: the high limit, the flame sensor, and the pressure switch on induced-draft models. With gas, the burners and igniter are inspected lit, the heat exchanger checked for cracks and the vent followed outside, while electric furnaces get their elements and sequencers metered. A full heating cycle follows, then a plain summary. Any repairs get quoted, and you decide.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Villa Hills, owners make this call, so here it is straight. Pay for a tune-up when there’s nothing on file for the furnace, when the closing papers are still fresh, when the registers smell scorched past the first heating days, when a squeal or tick starts, or when run times get short. Don’t pay for one when the last service was under a year ago and the furnace behaves. A furnace gone cold wants Furnace Repair. Once a crack in the heat exchanger has turned up, keep the money for the replacement. Heat pumps and boilers have separate services. Filters are yours. Book once a year.',
+        body: 'In Villa Hills, owners make this call, so here it is straight. Pay for a tune-up when there’s nothing on file for the furnace, when the closing papers are still fresh, when the registers smell scorched past the first heating days, when a squeal or tick starts, or when run times get short. Don’t pay for one when the last service was under a year ago and the furnace behaves. A tune-up also won’t fix every problem: a furnace gone cold wants Furnace Repair, and once a crack in the heat exchanger has turned up, keep the money for the replacement. Heat pumps and boilers have separate services. Between visits the filters are yours to change, and the tune-up itself is worth booking once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Villa Hills',
@@ -44,11 +44,11 @@ export const villaHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Villa Hills?',
-        a: 'We set one flat price before starting. The fuel and the access decide it, and a clear basement is the easy case. A worn part found along the way gets its own quote, and stays as it is unless you say yes.',
+        a: 'We set one flat price before starting, and two things decide it: the fuel the furnace burns and how easy it is to reach, with a clear basement being the easy case. If we find a worn part along the way, it gets its own quote and stays as it is unless you say yes.',
       },
       {
         q: 'How often does a furnace need servicing, and when should I book?',
-        a: 'Each fall, once a year. Around October 25 is when the first freeze normally arrives, going by the National Weather Service, so our technicians aim for September and early October in Villa Hills. That way a tired igniter turns up before the furnace runs nightly. Later is fine; skipping isn’t ideal.',
+        a: 'Once a year, each fall. The first freeze normally arrives around October 25, going by the National Weather Service, so our technicians aim for September and early October in Villa Hills, which lets a tired igniter turn up before the furnace runs nightly. Booking later is still fine, but skipping the visit altogether isn’t ideal.',
       },
       {
         q: 'What can I do myself to look after my furnace?',

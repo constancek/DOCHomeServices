@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'In Cold Spring, a stopped drain is usually about what went down it, not how old it is. The city has grown fast along Alexandria Pike, Census figures put its median home at 1999, and close to half of all homes date from 2000 or later, so cooking grease and shower hair do most of the clogging. About one home in four is a townhouse or other attached unit, and nearly nine in ten are owner-occupied. You agree to our price before a cable goes in.',
+    'In Cold Spring, a stopped drain is usually about what went down it, not how old it is. The city has grown fast along Alexandria Pike, Census figures put its median home at 1999, and close to half of all homes date from 2000 or later, so the pipes are young and cooking grease and shower hair do most of the clogging. About one home in four is a townhouse or other attached unit, and nearly nine in ten are owner-occupied, so the person who calls is usually the person who decides. You agree to our price before a cable goes in.',
   emergencyParagraph:
     'When dirty water climbs into a tub or out of a floor drain, quit flushing and leave the washer off. Sewage on the floor is a hazard for toddlers and anyone whose immunity is weak, and drywall wicks it higher hour by hour. Most backups in Cold Spring are open again before evening, Saturdays and Sundays included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const coldSpring: LocationServiceCopy = {
     },
     {
       q: 'In a townhouse in Cold Spring, can my clog affect the unit next door?',
-      a: 'It can, since some attached homes tie into a shared main or stack and a deep blockage shows up wherever the lowest fixture sits. If drains act up on both sides of the wall, tell your association or neighbor, and our camera finds exactly where the plug is.',
+      a: 'It can. Some attached homes tie into a shared main or stack, and a deep blockage in that shared pipe shows up at whichever fixture sits lowest, which may be on your neighbor’s side. If drains act up on both sides of the wall, tell your association or neighbor, and our camera finds exactly where the plug is so the right line gets cleared.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Cold Spring',
-        body: 'In Cold Spring, most of our work starts at the kitchen sink, where bacon fat, rice and disposal pulp cool and coat the pipe. Showers rank next, because long hair ropes up with soap film right below the strainer. A toilet can plug by itself, or it may just be the first fixture to show that the main is narrowing. When toilet, tub and kitchen slow as a group, look to that main, which carries the whole house to the sewer. A plunger and a cleared strainer are worth a try on one drain. We scrape the line back to full width, so the next blockage takes longer to build.',
+        body: 'In Cold Spring, most of our work starts at the kitchen sink, where bacon fat, rice and disposal pulp cool and coat the pipe. Showers rank next, because long hair ropes up with soap film right below the strainer. Toilets are harder to read, since one can plug by itself or may just be the first fixture to show that the main is narrowing. When toilet, tub and kitchen slow as a group, look to that main, which carries the whole house to the sewer. On a single slow drain, a plunger and a cleared strainer are worth a try first. When we clean a line, we scrape it back to full width, so the next blockage takes longer to build.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Cold Spring',
-        body: 'We look before we cut, sending a camera down whenever the cause isn’t plain or the clog keeps returning. A single plug near a trap comes out with a snake. Kitchen runs glazed with grease, repeat offenders and main lines get hydro jetting, a high-pressure stream that scrubs the pipe walls bare. Roots turn up less often in lines this young, but a joint that has shifted or a run that has sagged still shows on screen, and that becomes a repair you hear about first. Then every fixture gets run, and we leave tips plus an optional annual cleaning.',
+        body: 'We look before we cut, sending a camera down whenever the cause isn’t plain or the clog keeps returning. A single plug near a trap comes out with a snake, but kitchen runs glazed with grease, repeat offenders and main lines get hydro jetting, a high-pressure stream that scrubs the pipe walls bare. Roots turn up less often in lines this young, yet a joint that has shifted or a run that has sagged still shows on screen, and that becomes a repair you hear about first. Once the line is clear, every fixture gets run to prove it, and we leave tips plus an optional annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Cold Spring',

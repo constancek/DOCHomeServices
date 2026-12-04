@@ -31,7 +31,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Norwood',
-        body: 'In Norwood, plenty of people can skip us entirely. A tenant whose valuables are a game console and a laptop is fine with a couple of decent strips, and no landlord has to sign off on those. The math changes in a house with a retrofit condenser, a furnace, a smart range and a router feeding every room, and strips still belong behind the electronics there. Repeated flicker or a breaker that won’t behave may be a wiring or panel defect, which we look into before selling a protector. An old strip that has eaten a big surge may be doing nothing at all.',
+        body: 'In Norwood, plenty of people can skip us entirely. A tenant whose valuables are a game console and a laptop is fine with a couple of decent strips, and no landlord has to sign off on those. The math changes in a house with a retrofit condenser, a furnace, a smart range and a router feeding every room, and strips still belong behind the electronics there. Repeated flicker or a breaker that won’t behave may be a wiring or panel defect, which we look into before selling a protector. Whatever the setup, check how old those strips are, because one that has eaten a big surge may be doing nothing at all.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Norwood',
@@ -40,7 +40,7 @@ export const norwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Surge Protection',
     whyParagraph:
-      'Every quote starts with a licensed electrician reading your panel. Then you hear which surges the device will stop and which it can’t, and the install meets code at the price you agreed to.',
+      'Every quote starts with a licensed electrician reading your panel, because the panel decides how the device goes in. Then you hear which surges it will stop and which it can’t, and the install meets code at the price you agreed to.',
     sharedFaqs: [
       {
         q: 'What does a whole-home surge protector cost in Norwood?',

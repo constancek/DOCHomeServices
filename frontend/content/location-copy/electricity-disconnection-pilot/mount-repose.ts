@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'Storm limbs coming through the overhead line are a typical reason a house in Mount Repose is left dark, and the utility restores power only after a licensed electrician has fixed the owner’s side and an inspector has signed off. By Census figures the median house dates from 1978, and more than eight in ten are owner-occupied and nearly all detached. Houses this new lose service to storm damage or to recent work that failed inspection more often than to worn equipment. You get a written price after the diagnosis.',
   emergencyParagraph:
-    'Out here a cut service idles the furnace, the air conditioner and the sump pump, and a dark house costs more by the day. After a storm, leave any branch resting on a wire right where it fell. Downed lines call for 911 and Duke Energy Ohio before anyone. Same-day electricians cover most calls like this, weekends included.',
+    'Out here a cut service idles the furnace, the air conditioner and the sump pump, so a dark house costs more the longer it stays that way. After a storm, leave any branch resting on a wire right where it fell, and if a line is down, call 911 and Duke Energy Ohio before anyone else. Once the lines are safe, our same-day electricians cover most calls like this, weekends included.',
   commonIntro:
     'For the mostly detached, owner-occupied houses of Mount Repose along State Route 28, a cut service usually follows one of these:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Mount Repose',
-        body: 'After a storm we look past the obvious break. A bent mast can also strain the meter base and loosen the entrance cable, so the service gets checked as a whole, from the weatherhead and attachment down to the panel and grounding. The findings decide whether this is a mast repair, a new meter base or more, and what the county permit covers. We repair the damage and bring grounding and bonding up to current code. The county inspection is requested with the work. Once the meter is in, circuits come on one by one, and we leave a written note of anything worth watching.',
+        body: 'After a storm we look past the obvious break. A bent mast can also strain the meter base and loosen the entrance cable, so the service gets checked as a whole, from the weatherhead and attachment down to the panel and grounding. The findings decide whether this is a mast repair, a new meter base or more, and what the county permit covers. We repair the damage, bring grounding and bonding up to current code and request the county inspection along with the work. Once the meter is in, circuits come on one by one, and we leave a written note of anything worth watching.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Mount Repose',
-        body: 'Storm damage is the usual reason a service here gets tagged, followed by a failed inspection on newer work, an unsafe panel or exposed conductors. A tag means nobody energises that service until a licensed electrician corrects the cause and an inspector passes it, and propping up a bent mast doesn’t count. The utility owns the line and the meter, and the meter box and everything up to the weatherhead belong to the homeowner. Keep any tag or hanger left behind, since it often states the reason. Never touch a locked meter, because Ohio makes tampering with one a criminal offence.',
+        body: 'Storm damage is the usual reason a service here gets tagged, followed by a failed inspection on newer work, an unsafe panel or exposed conductors. A tag means nobody energizes that service until a licensed electrician corrects the cause and an inspector passes it, and propping up a bent mast doesn’t count as a correction. The utility owns the line and the meter, while the meter box and everything up to the weatherhead belong to the homeowner. Keep any tag or hanger left behind, since it often states the reason and tells the electrician where to start. Whatever the tag says, never touch a locked meter, because Ohio makes tampering with one a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Repose',
-        body: 'A house that sat empty after a sale gets checked before power comes back, even on a newer street. Often a short inspection covers it. Sometimes the panel needs replacing, and we tell you which after looking. Where the service is being rebuilt after storm damage anyway, labour, permit and inspection cost the same for a like-for-like repair or a properly sized upgrade, so we price both.',
+        body: 'A house that sat empty after a sale gets checked before power comes back, even on a newer street. Often a short inspection covers it, though sometimes the panel needs replacing, and we tell you which after looking. Where storm damage means the service is being rebuilt anyway, labor, permit and inspection cost the same for a like-for-like repair or a properly sized upgrade, so we price both.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Disconnection Repair',
     whyParagraph:
-      'Losing power to a storm is an emergency in our book. Licensed electricians repair whatever the utility flagged, file with the county, are present for the inspector and set the price with you before work starts.',
+      'Losing power to a storm is an emergency in our book, so we treat it that way from the first call. Licensed electricians set the price with you before work starts, repair whatever the utility flagged, file with the county and are present for the inspector.',
     sharedFaqs: [
       {
         q: 'What will it cost to fix storm damage to the service on my house in Mount Repose?',
-        a: 'That depends on what the storm broke. Refitting a weatherhead and straightening a mast takes far less than rebuilding the entire service. Once diagnosed, the price comes to you flat and in writing before work, and any utility charge is billed by them, apart from ours. Qualifying homeowners can finance the repair.',
+        a: 'That depends on what the storm broke. Refitting a weatherhead and straightening a mast takes far less than rebuilding the entire service, so the price waits on the diagnosis. Once we know, the price comes to you flat and in writing before work, and any utility charge arrives on their bill, separate from ours. Qualifying homeowners can finance the repair.',
       },
       {
         q: 'After a storm cut, how long until power returns in Mount Repose?',

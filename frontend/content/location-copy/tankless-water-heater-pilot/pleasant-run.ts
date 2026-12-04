@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Pleasant Run is owner-occupied houses for the most part, 86.1% by Census figures, with no homes from before 1940 and a median of 1974. Most are 1960s and 1970s houses with a basement or garage wall ready for a tankless unit, though the gas line often needs upsizing and the vent must be separate from the furnace. The 18.2% built since 2000 are usually simpler. Heating is close to half gas, half electric, so we confirm the fuel first. Your quote comes before work.',
   emergencyParagraph:
-    'Drips running down from the heater: twist the cold handle beneath it shut, then its gas or circuit. Rotten-egg odor: walk to the yard, leave every switch alone, reach the gas company there. CO alarm: family outside before calls. Infants, grandparents and anyone recovering from illness feel it first. Same day on most calls, weekends included.',
+    'If water is dripping down from the heater, twist the cold handle beneath it shut, then turn off its gas or circuit. If you smell rotten eggs, walk out to the yard, leave every switch alone and reach the gas company from there. When a CO alarm sounds, get the family outside before making any calls, because infants, grandparents and anyone recovering from illness feel it first. We handle most calls the same day, weekends included.',
   commonIntro:
     'Around Pippin Rd in Pleasant Run, owners usually call about tankless for one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Pleasant Run',
-        body: 'Picture a heater roughly the shape of a briefcase, screwed to the basement block, lighting its burner only when somebody turns a hot tap. That’s tankless: nothing stored, so a third shower in Pleasant Run comes out like the first. Three things settle whether your house is a candidate. Simultaneous demand, meaning dishwasher plus two showers on a school morning. Supply, meaning a fatter gas pipe and an exit for a dedicated flue, or on all-electric houses, amps to spare. And cost against gain. You can finance, with credit decided instantly on approval and no penalty for early payoff. A small household with a healthy tank should keep it.',
+        body: 'Picture a heater roughly the shape of a briefcase, screwed to the basement block, lighting its burner only when somebody turns a hot tap. That’s tankless: nothing is stored, so a third shower in Pleasant Run comes out like the first. Three things settle whether your house is a candidate. The first is simultaneous demand, meaning dishwasher plus two showers on a school morning. The second is supply, meaning a fatter gas pipe and an exit for a dedicated flue, or on all-electric houses, amps to spare. The third is cost against gain, and financing helps there, with credit decided instantly on approval and no penalty for early payoff. A small household with a healthy tank should keep it.',
       },
       {
         title: 'Tankless Water Heater Repair in Pleasant Run, and When You Don’t Need It',
-        body: 'Plenty of service calls in Pleasant Run never needed us. Glance at the little yellow gas lever; crosswise means closed. Check for a flipped breaker. Remember these heaters plug in even when gas-fired, so a tripped GFCI in the basement or a Duke outage leaves them dead. The filter screen where cold water enters gathers grit; unscrew and rinse it under the sink. A faucet barely cracked can’t wake the burner, and a cool slug after one shower hands off to the next is expected. Recurring fault codes, hot-cold surges, mid-shower shutoffs, ignition or flame-sensing failures, scale, and wet fittings are our territory. We price fixing versus replacing.',
+        body: 'Plenty of service calls in Pleasant Run never needed us. Start with the little yellow gas lever, since crosswise means closed, and check for a flipped breaker. These heaters plug in even when gas-fired, so a tripped GFCI in the basement or a Duke outage leaves them dead as well. The filter screen where cold water enters gathers grit, so unscrew it and rinse it under the sink. A faucet barely cracked can’t wake the burner, and a cool slug after one shower hands off to the next is expected. Recurring fault codes, hot-cold surges, mid-shower shutoffs, ignition or flame-sensing failures, scale, and wet fittings are our territory, and for those we price fixing against replacing.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Pleasant Run',
@@ -42,7 +42,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Upsizing gas pipe in 1970s basements and checking panels in all-electric houses is our usual tankless work in Pleasant Run. A family company since 1993, licensed and insured, with a make-it-right-or-don’t-pay promise.',
+      'Upsizing gas pipe in 1970s basements and checking panels in all-electric houses is our usual tankless work in Pleasant Run. We’ve been a family company since 1993, licensed and insured, and we back the work with a make-it-right-or-don’t-pay promise.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Pleasant Run?',
@@ -50,11 +50,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'Is a tankless water heater a good fit for my house?',
-        a: 'Families who stack showers, laundry and dishes in the same hour usually benefit, if the house can feed a unit with gas and a flue or with panel amps. Couples with a tank that still behaves, or homes needing a long pipe run, are better off replacing like for like. We’ll be honest.',
+        a: 'Families who stack showers, laundry and dishes in the same hour usually benefit, if the house can feed a unit with gas and a flue or with panel amps. Couples with a tank that still behaves, or homes needing a long pipe run, are better off replacing like for like, and we’ll tell you plainly which side of that line your house falls on.',
       },
       {
         q: 'What maintenance does a tankless water heater need?',
-        a: 'One scale-clearing flush annually. Between our visits, unscrewing that cold-water screen and rinsing it is a reasonable owner job. Circulating descaler through the service ports and inspecting gas parts and the flue should stay with a technician.',
+        a: 'It needs one scale-clearing flush annually. Between our visits, unscrewing the cold-water screen and rinsing it is a reasonable owner job, while circulating descaler through the service ports and inspecting gas parts and the flue should stay with a technician.',
       },
     ],
   },

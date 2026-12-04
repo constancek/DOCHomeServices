@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale is a gas-heat town of mid-century houses. Census figures put the median home at 1958 and show 87.4% of households heating with gas, mostly through furnaces and ducts. Boilers turn up in the older part of the housing, the 18.5% built before 1940, where radiators were the standard when the house went up. If your Greendale home has ductwork, our furnace repair page is the better fit. If it has radiators, we find what stopped the heat and give you the price before we start.',
+    'Greendale is a gas-heat town of mid-century houses. Census figures put the median home at 1958 and show 87.4% of households heating with gas, mostly through furnaces and ducts. Boilers turn up in the older part of the housing, the 18.5% built before 1940, where radiators were the standard when the house went up. If your home in Greendale has ductwork, our furnace repair page is the better fit. If it has radiators, we find what stopped the heat and give you the price before we start.',
   emergencyParagraph:
-    'Greendale averages about 100 nights a year at or below freezing, going by National Weather Service records at the CVG station. A boiler that fails on one of those nights puts babies, older family members and anyone sick at risk, and radiator piping along outside walls can freeze. Most no-heat calls get a visit the same day, including weekends.',
+    'Greendale averages about 100 nights a year at or below freezing, going by National Weather Service records at the CVG station, and a boiler that fails on one of those nights puts babies, older family members and anyone sick at risk, while radiator piping along outside walls can freeze. Most no-heat calls get a visit the same day, including weekends.',
   commonIntro:
     'Greendale boiler calls come almost entirely from owner-occupied pre-war houses. The problems we see most:',
   localFaqs: [
     {
       q: 'My Greendale house has radiators upstairs and ducts downstairs. Who should I call?',
-      a: 'Us, for either. Older Greendale houses were sometimes updated room by room, so one home can have a boiler and a furnace side by side. Tell us which rooms are cold when you book, and the technician will look at the system that serves them first.',
+      a: 'Call us for either. Older houses in Greendale were sometimes updated room by room, so one home can have a boiler and a furnace side by side. Tell us which rooms are cold when you book, and the technician will look first at the system that serves them.',
     },
     {
       q: 'Is my Greendale boiler safe to run after a loud bang or a gas smell?',
@@ -29,16 +29,16 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a Greendale house, a few checks come before the phone call. Raise the thermostat in heat mode and confirm nobody has turned off the power switch on the boiler. Where a radiator warms near the floor but stays cool along its top, let the air out with a radiator key. For hot water heat, read the gauge after that and add water if it has dropped. If warmth comes back, save the call. Ring us when the gauge falls again, water shows at a valve or under the boiler, the flame turns yellow, the pipes kettle, or lockout codes keep coming. Repeated tripping always has a cause.',
+        body: 'In a house in Greendale, a few checks come before the phone call. Raise the thermostat in heat mode and confirm nobody has turned off the power switch on the boiler. Where a radiator warms near the floor but stays cool along its top, let the air out with a radiator key, and for hot water heat, read the gauge after that and add water if it has dropped. If warmth comes back, save the call. Ring us when the gauge falls again, water shows at a valve or under the boiler, the flame turns yellow, the pipes kettle, or lockout codes keep coming, because repeated tripping always has a cause.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Greendale?',
-        body: 'The boiler’s data label gives its install date, and that date matters more than when your Greendale house was built. Pumps, zone valves, igniters, relief valves and expansion tanks are all ordinary repairs. A leaking section, vessel or heat exchanger is different, and so is a boiler that needs something every winter; in those cases we price replacement alongside the repair so you can choose. If you mean to keep the boiler, book a yearly service of about 60 to 90 minutes before the heat goes on. We read pressure and the expansion tank, look for leaks, test the safety controls, inspect burner and venting, and bleed each radiator.',
+        body: 'The boiler’s data label gives its install date, and that date matters more than when your house in Greendale was built. Pumps, zone valves, igniters, relief valves and expansion tanks are all ordinary repairs. A leaking section, vessel or heat exchanger is different, and so is a boiler that needs something every winter, so in those cases we price replacement alongside the repair and let you choose. If you mean to keep the boiler, book a yearly service of about 60 to 90 minutes before the heat goes on, during which we read pressure and the expansion tank, look for leaks, test the safety controls, inspect burner and venting, and bleed each radiator.',
       },
     ],
     whyTitle: 'Why Greendale Homeowners Call Us',
     whyParagraph:
-      'Nearly nine in ten Greendale homes are owner-occupied, and the owners who still heat with radiators want them kept running. Our technicians are licensed, insured, background-checked and drug-tested, and you approve the price first.',
+      'Nearly nine in ten Greendale homes are owner-occupied, and the owners who still heat with radiators want them kept running for years to come. The technicians who work on those boilers are licensed, insured, background-checked and drug-tested, and you approve the price before any of them starts.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Greendale?',

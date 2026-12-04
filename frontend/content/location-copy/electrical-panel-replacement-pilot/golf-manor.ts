@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'In Golf Manor, most panel calls come from houses and small apartment buildings put up after the war. Census figures date the typical home to 1954, so the original box was never meant to carry central air and an electric range. Half the homes are rented. We open the cover, check each breaker, the feed wires and the meter socket, and say so if one loose lug is the whole fault. You approve a set price before the old box comes off the wall.',
+    'In Golf Manor, most panel calls come from houses and small apartment buildings put up after the war. Census figures date the typical home to 1954, so the original box was never meant to carry central air and an electric range. When we come out, we open the cover, check each breaker, the feed wires and the meter socket, and say so if one loose lug is the whole fault. Half the homes here are rented, and whoever owns the building approves a set price before the old box comes off the wall.',
   emergencyParagraph:
-    'Smoky odors, heat through the cabinet door, humming, soot, sparks, or a handle that snaps back the instant it’s pushed all mean a same-day call. Keep clear of a soaked panel. Flip that switch only if it’s dry and cool. If you see smoke, get out and call 911. Same day on most calls, weekends included.',
+    'Smoky odors, heat through the cabinet door, humming, soot, sparks, or a handle that snaps back the instant it’s pushed all mean a same-day call. Keep clear of a soaked panel, and flip that switch only if it’s dry and cool. If you see smoke, get out and call 911. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'In the postwar houses and two- to four-unit buildings of Golf Manor, these are the signs we see most often.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const golfManor: LocationServiceCopy = {
     },
     {
       q: 'I rent in Golf Manor and my breakers keep tripping. Who should book the work?',
-      a: 'That call belongs to the owner. Write down which breaker trips and when, then send it to them. Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. Once they hear from you, they book us, approve the quote and let us in. We replace panels, not leases.',
+      a: 'That call belongs to the owner. Write down which breaker trips and when, then send it to them, since Ohio law, ORC 5321.04 (A)(4), requires landlords to keep supplied electrical fixtures in good and safe working order. Once they hear from you, they book us, approve the quote and let us in. From there the panel is our concern, and anything in your lease is for you and them to work out.',
     },
   ],
   overrides: {

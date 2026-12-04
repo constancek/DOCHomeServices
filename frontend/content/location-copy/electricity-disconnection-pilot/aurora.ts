@@ -4,13 +4,13 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Floodwater, a scorched meter socket or a tag on the door can all leave a house in Aurora without power, and your utility reconnects only after a licensed electrician repairs the owner’s equipment, generally with an inspector’s sign-off. Census figures date almost four in ten homes in the city to before 1940, and about one in five sit in two-to-four-unit buildings, so riverfront houses often keep original panels and grounding nobody has updated. We find the cause first, then quote it on paper.',
   emergencyParagraph:
-    'Close to the Ohio, a house in Aurora without power has no sump pump on top of no heat or cooling. Keep the family away from a dangling meter box. A wire down in the yard is a 911 call, then one to your utility. An electrician reaches most of these calls that day, weekends included.',
+    'Close to the Ohio, a house in Aurora without power has no sump pump on top of no heat or cooling, so the outage threatens the basement as well as comfort. Keep the family away from a dangling meter box, and treat a wire down in the yard as a 911 call first, then one to your utility. An electrician reaches most of these calls that day, weekends included.',
   commonIntro:
     'In the old riverfront houses and two-to-four-unit buildings of Aurora, a cut service tends to follow one of these.',
   localFaqs: [
     {
       q: 'After a flood in Aurora, can a panel that sat under water be used again?',
-      a: 'Not in that state. Equipment that has sat under floodwater can’t be re-energised, since corrosion creeps into the connections out of sight and keeps going. We replace the panel or meter base the water reached, handle the permit and inspection, and then ask your utility to restore service.',
+      a: 'Not in that state. Equipment that has sat under floodwater can’t be re-energized, since corrosion creeps into the connections out of sight and keeps going. We replace the panel or meter base the water reached, handle the permit and inspection, and then ask your utility to restore service.',
     },
     {
       q: 'Does service work on a house downtown in Aurora need historic approval?',
@@ -33,7 +33,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Aurora',
-        body: 'In Aurora a red tag usually traces to a panel someone judged dangerous, grounding that was never there, bare live conductors, or work that never had a permit or didn’t pass. Read the tag as a firm do-not-energise. Tidying the worst bit leaves it in force. It comes off only after a licensed electrician corrects the cause and an inspector signs off. Hang on to whatever the utility left on the door, because the reason is usually written there. If the meter has been pulled or locked, leave it. In Indiana that lock is the utility’s to take off, and the service behind it was already ruled unsafe.',
+        body: 'In Aurora a red tag usually traces to a panel someone judged dangerous, grounding that was never there, bare live conductors, or work that never had a permit or didn’t pass. Read the tag as a firm do-not-energize order, and know that tidying the worst bit leaves it in force: it comes off only after a licensed electrician corrects the cause and an inspector signs off. Hang on to whatever the utility left on the door, because the reason is usually written there and it shows us where to start. If the meter has been pulled or locked, leave it alone. In Indiana that lock is the utility’s to take off, and the service behind it was already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Aurora',
@@ -54,7 +54,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'May a homeowner remove the meter lock to restore power in Aurora?',
-        a: 'No. In Indiana the lock is the utility’s to remove, and nobody else’s. The service was also cut because something on it was unsafe, so power that returns before the repair and inspection goes straight into that fault.',
+        a: 'No. In Indiana the lock is the utility’s to remove, and nobody else’s. There is a safety reason behind the rule too, because the service was cut when something on it was found unsafe, so power that returns before the repair and inspection goes straight into that fault in your home in Aurora.',
       },
     ],
   },

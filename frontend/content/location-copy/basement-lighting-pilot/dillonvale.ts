@@ -27,7 +27,7 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Dillonvale',
-        body: 'In Dillonvale, low ceilings make recessed housings the obvious choice, since they ride flush between joists and give nobody anything to duck. Light spreads wall to wall instead of throwing a single bulb’s shadows across the floor. We fill them with LED, which holds the same output from season to season, draws less than the incandescent bulbs it replaces and keeps an enclosed block basement from warming up. Our steps go from what the room is for, to headroom and spacing on the ceiling, to wiring, mounting, a brightness test and a code check. When one goes dark, try a new bulb and the breaker first.',
+        body: 'In Dillonvale, low ceilings make recessed housings the obvious choice, since they ride flush between joists and give nobody anything to duck. Set in a pattern, they spread light wall to wall instead of throwing a single bulb’s shadows across the floor. We fill them with LED, which holds the same output from season to season, draws less than the incandescent bulbs it replaces and keeps an enclosed block basement from warming up. The work runs in order, from what the room is for, to headroom and spacing on the ceiling, to wiring, mounting, a brightness test and a code check. When one goes dark later, try a new bulb and the breaker before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Dillonvale',

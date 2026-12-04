@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dryRun: LocationServiceCopy = {
   localParagraph:
-    'Dry Run is a newer slice of Anderson Township; Census figures put its median home at 1986, and barely one house in twelve predates 1960. Almost all are single detached houses with their own laterals, so a backup in Dry Run usually begins and ends in one pipe. Grease and settled, sagging runs explain more of them than roots. If the camera finds the blockage out in the public sewer, we say so before anything else. The flat rate gets your signature before we start.',
+    'Dry Run is a newer slice of Anderson Township; Census figures put its median home at 1986, and barely one house in twelve predates 1960. Almost all are single detached houses with their own laterals, so a backup in Dry Run usually begins and ends in one pipe. Grease and settled, sagging runs explain more of them than roots. Now and then the camera finds the blockage out in the public sewer instead, and when it does, we say so before anything else. When the trouble is in your own lateral, the flat rate gets your signature before we start.',
   emergencyParagraph:
-    'Treat backed-up sewer water as contaminated; children and pets stay off the lower level. Hold off on flushing, showers and laundry, since there is only one way out and it is shut. If the water is still climbing and the valve is dry to reach, turn the supply off. A plumber typically reaches Dry Run that day, weekends too.',
+    'Treat backed-up sewer water as contaminated, and keep children and pets off the lower level. Hold off on flushing, showers and laundry, since the water has only one way out and it is shut. If the water is still climbing and the valve is dry to reach, turn the supply off. A plumber typically reaches Dry Run that day, weekends too.',
   commonIntro:
     'Most houses went up after 1980 in Dry Run, and when the sewer line under one of them starts closing, it usually shows these signs.',
   localFaqs: [
     {
       q: 'Why would a sewer line back up in a 1990s house in Dry Run?',
-      a: 'Grease and settling account for most of them. Fat from the kitchen cools and builds up on the pipe wall season by season until one busy day plugs what remains. If the soil beneath a run sank, the dip it leaves holds water and snags solids. Roots can still reach a joint. The camera tells us which first.',
+      a: 'Grease and settling account for most of them. Fat from the kitchen cools and builds up on the pipe wall season by season until one busy day plugs what remains. If the soil beneath a run sank, the dip it leaves holds water and snags solids. Even in a house that young, roots can still find a joint. Each cause gets a different fix, so the camera goes in first to show us which one it is.',
     },
     {
       q: 'Does a homeowners policy pay for sewer backup damage in Dry Run?',
@@ -33,11 +33,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Dry Run',
-        body: 'The cleanout is our way in; the camera goes down and you watch on a monitor beside us. Grease washes out under a jetter, while roots and tougher clogs are cut by a bladed cable. A second camera run follows to make sure the pipe past the clog is whole. When a run has bellied deeply, separated or caved in, you see that repair priced on paper before the lawn is cut, and the length is replaced. Pipe that is still solid can often be lined. The video makes plain whether the fault is on your property or the public side, and it is yours to keep with the photos.',
+        body: 'The cleanout is our way in; the camera goes down and you watch on a monitor beside us. Grease washes out under a jetter, while roots and tougher clogs are cut by a bladed cable. A second camera run follows to make sure the pipe past the clog is whole. When a run has bellied deeply, separated or caved in, that length is replaced, and you see the repair priced on paper before the lawn is cut. Pipe that is still solid can often be lined instead. The video also makes plain whether the fault is on your property or the public side, and it is yours to keep with the photos.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Dry Run',
-        body: 'A snake pokes through a grease plug and leaves the coating behind, so the line closes down to the same point on the same timetable. It does nothing about a sag. Homeowners in Dry Run who have paid to have one line snaked again and again have been treating a symptom nobody diagnosed. One camera inspection shows what is really in there.',
+        body: 'A snake pokes through a grease plug and leaves the coating behind, so the line closes down to the same point on the same timetable, and it does nothing at all about a sag. Homeowners in Dry Run who have paid to have one line snaked again and again have been treating a symptom nobody diagnosed. One camera inspection shows what is really in there, so the next repair is aimed at the cause.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Sewer Backup Repair',

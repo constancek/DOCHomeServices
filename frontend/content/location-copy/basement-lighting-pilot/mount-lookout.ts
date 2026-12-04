@@ -8,7 +8,7 @@ export const mountLookout: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We’re building a media room in our basement in Mount Lookout. How should it be lit?',
-      a: 'Dimmable recessed lights for the main ceiling, plus low accent light along the side walls so the screen never picks up glare. LED fits a closed room because it hardly warms the air. We plot the layout around seating and screen position, and you approve the price first.',
+      a: 'Use dimmable recessed lights for the main ceiling, plus low accent light along the side walls so the screen never picks up glare. LED fits a closed room like that because it hardly warms the air. We plot the layout around seating and screen position, and you approve the price first.',
     },
     {
       q: 'Our basement in Mount Lookout has an old tile ceiling. Can new fixtures go into it?',
@@ -27,7 +27,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mount Lookout',
-        body: 'Under the low ceilings typical of a 1930s house in Mount Lookout, recessed fixtures keep a lower level from feeling cramped, since they nest in the ceiling and lay down even light from wall to wall. We put LED in each, chosen for consistent output, modest running cost and very little heat, which matters in a media room where people settle in for a whole film. The process starts with how you plan to use the room. Next come layout and clearance, marked positions and a cable plan, then installation, a brightness test and a code check.',
+        body: 'Under the low ceilings typical of a 1930s house in Mount Lookout, recessed fixtures keep a lower level from feeling cramped, since they nest in the ceiling and lay down even light from wall to wall. We put LED in each, chosen for consistent output, modest running cost and very little heat, which matters in a media room where people settle in for a whole film. Every job starts with how you plan to use the room, because that decides where the light needs to fall. Next come layout and clearance, marked positions and a cable plan, then installation, a brightness test and a code check.',
       },
       {
         title: 'Basement Lighting Layouts in Mount Lookout',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price basement lighting for a house in Mount Lookout?',
-        a: 'By fixture count, layout, the ceiling we’re working in and the circuit behind it. Bare joists cost less to wire than drywall we must work above, and a dedicated circuit adds to the total. The figure is flat and agreed beforehand, and qualifying homeowners can finance it.',
+        a: 'We price it by fixture count, layout, the ceiling we’re working in and the circuit behind it. Bare joists cost less to wire than drywall we must work above, and a dedicated circuit adds to the total. Once we’ve seen your basement in Mount Lookout, the figure is flat and agreed beforehand, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does a basement lighting install run in Mount Lookout?',

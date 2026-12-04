@@ -31,11 +31,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Florence',
-        body: 'Light drivers who park by a sound receptacle may get along with the portable cord the car shipped with, and we’d rather tell you that than sell hardware. That cord trickles power at 120 volts. Level 2 rides a dedicated 240-volt run and fits daily drivers and two-EV households. Find out what else the cord’s receptacle feeds, and keep the cord clear of extension cords and of anything warm or loose. If the car lives on the street, or in a shared lot someone else controls, a home charger usually isn’t on the table.',
+        body: 'Light drivers who park by a sound receptacle may get along with the portable cord the car shipped with, and we’d rather tell you that than sell hardware. That cord trickles power at 120 volts, while Level 2 rides a dedicated 240-volt run and fits daily drivers and two-EV households. If you stay on the cord, find out what else its receptacle feeds, and keep the cord clear of extension cords and of anything warm or loose. If the car lives on the street, or in a shared lot someone else controls, a home charger usually isn’t on the table.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Florence',
-        body: 'Spare capacity is a number we work out, not a guess from the building’s age. Headroom means the car gets its own circuit. A shortfall means a load manager priced beside more panel or service, and the call is yours. A bigger service brings in the utility, which in Florence is Duke Energy Kentucky or Owen Electric, depending on the street. We arrange the permit and the final inspection ourselves.',
+        body: 'Spare capacity is a number we work out, not a guess from the building’s age. If the panel has headroom, the car gets its own circuit. If it falls short, a load manager is priced beside more panel or service, and the call is yours. Choosing a bigger service brings in the utility, which in Florence is Duke Energy Kentucky or Owen Electric, depending on the street. Whichever way you go, we arrange the permit and the final inspection ourselves.',
       },
     ],
     whyTitle: 'Why Residents in Florence Choose Us for EV Charger Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Around Newtonsville, almost no homes have natural gas. Census figures put electricity at 54.2% and fuel oil at 16.2%, with gas under 5%. So a heat pump here is usually backed up by electric strips or, in some houses, an oil furnace, and when it fails there is no gas furnace to fall back on. Most homes are owner-occupied houses built from the 1960s on, plus a fair number of mobile homes. We find the fault and price it before starting.',
+    'Around Newtonsville, almost no homes have natural gas. Census figures put electricity at 54.2% and fuel oil at 16.2%, with gas under 5%. So a heat pump here is usually backed up by electric strips or, in some houses, an oil furnace, and when it fails there is no gas furnace to fall back on, which makes a quick diagnosis count for more. The homes themselves are mostly owner-occupied houses built from the 1960s on, with a fair number of mobile homes mixed in, so the setup we open up varies from one call to the next. Whatever we find, we track down the fault and price it before starting.',
   emergencyParagraph:
     'Normal January lows at CVG are around 23F, according to NOAA. Out in Wayne Township, a house that loses its heat pump on a night like that is cold well before morning, and that is hard on babies, older relatives and anyone ill. We repair heat pumps and their backup heat the same day on most calls, weekends included.',
   commonIntro:
@@ -37,12 +37,12 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Newtonsville?',
-        body: 'Go by the unit itself. Newtonsville houses date mostly from the 1960s through the 1990s, and the heat pump may be far newer than the house; check the outdoor label. A burned contactor or failed defrost control on a younger unit is a repair. A compressor that has quit or refrigerant that keeps leaking out is when we put a replacement price beside the repair price. Because most homes here have no gas, a weak heat pump hands its work to electric strips, and a winter electric bill well above last year’s is often the first clue.',
+        body: 'Go by the unit itself. Houses in Newtonsville date mostly from the 1960s through the 1990s, and the heat pump may be far newer than the house, so check the outdoor label. A burned contactor or failed defrost control on a younger unit is a repair. A compressor that has quit or refrigerant that keeps leaking out is when we put a replacement price beside the repair price. Keep an eye on the bills meanwhile: because most homes here have no gas, a weak heat pump hands its work to electric strips, and a winter electric bill well above last year’s is often the first clue.',
       },
     ],
     whyTitle: 'Why Newtonsville Homeowners Call Us',
     whyParagraph:
-      'Most Newtonsville homes have no gas line, so a working heat pump matters more here than in town. We repair heat pumps on houses and mobile homes, with licensed, insured, background-checked and drug-tested technicians and a price you approve first.',
+      'Most homes in Newtonsville have no gas line, so a working heat pump matters more here than in town. We repair heat pumps on houses and mobile homes, and the technicians who come out are licensed, insured, background-checked and drug-tested, working to a price you approve first.',
     sharedFaqs: [
       {
         q: 'How much will a heat pump repair cost in Newtonsville?',

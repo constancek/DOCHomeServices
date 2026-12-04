@@ -27,15 +27,15 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Evendale',
-        body: 'Many rooms in Evendale’s 1980s and 1990s houses are generous, so the family room deserves a broad blade sweep and a high airflow rating rather than the builder’s small fan. Sloped ceilings take an angled mount and a rod that drops the fan to a comfortable height. Standard bedrooms suit an ordinary fan. Where the ceiling sits low, go flush. Sunrooms get hot afternoons, and screened porches need a weather-rated fan. If a bedroom has a single overhead fixture, pick a fan with a light so you keep it.',
+        body: 'Many rooms in Evendale’s 1980s and 1990s houses are generous, so the family room deserves a broad blade sweep and a high airflow rating rather than the builder’s small fan. Sloped ceilings in those rooms take an angled mount and a rod that drops the fan to a comfortable height. Standard bedrooms suit an ordinary fan, and where the ceiling sits low, a flush mount keeps the blades well above anyone’s head. Sunrooms get hot afternoons and earn a fan of their own, while screened porches need a weather-rated model. If a bedroom has a single overhead fixture, pick a fan with a light so you keep it.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Evendale',
-        body: 'In Evendale, an owner with a stepladder can try a good deal first. Run a screwdriver over the blade screws and the ceiling bracket. Clip the balancing weights from the fan’s kit to the blade that dips. Replace the remote’s battery, check the pull chain and the switch by the door, and use the direction toggle on the motor between seasons. A licensed electrician should take a box not made for a fan, new wire or a switch, a sloped or high ceiling, or a fan that hums, smells hot or flickers the lights. We do Recessed Lighting and Lighting Fixture Installation as well.',
+        body: 'In Evendale, an owner with a stepladder can try a good deal first. Run a screwdriver over the blade screws and the ceiling bracket, since loose ones let a fan wobble, and clip the balancing weights from the fan’s kit to the blade that dips. If the fan won’t respond, replace the remote’s battery and check the pull chain and the switch by the door, and between seasons use the direction toggle on the motor. A licensed electrician should take a box not made for a fan, new wire or a switch, a sloped or high ceiling, or a fan that hums, smells hot or flickers the lights. Since that work already has us up at the ceiling, we do Recessed Lighting and Lighting Fixture Installation as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Evendale',
-        body: 'Sloped family rooms collect furnace heat at the high end while the low side and the floor stay cool. In winter, switch the fan to reverse and run it slowly. It pulls air up through the middle and spills the warm air down the walls, so the room evens out and the furnace has less to do. A securely mounted, balanced fan runs safely in reverse.',
+        body: 'Sloped family rooms collect furnace heat at the high end while the low side and the floor stay cool. In winter, switch the fan to reverse and run it slowly, and it pulls air up through the middle and spills the warm air down the walls, so the room evens out and the furnace has less to do. Running in reverse is safe for the fan as long as it’s securely mounted and balanced.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Ceiling Fans',

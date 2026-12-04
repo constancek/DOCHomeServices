@@ -31,11 +31,11 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Millvale',
-        body: 'For residents, this is usually a strip question, not a panel one. A good surge strip under the TV and another by the computer and game console protect what a tenant owns, and they need nobody’s permission. A panel device belongs to the building, so it’s for owners and managers, and it fits units with central cooling, electric heat, newer appliances and lots of chargers and smart gear. Before we price one, we look for the plainer cause of flicker or a breaker that keeps tripping, which is often loose wiring or a worn panel. A strip that took a big surge may have stopped working without any sign.',
+        body: 'For residents, this is usually a strip question, not a panel one. A good surge strip under the TV and another by the computer and game console protect what a tenant owns, and they need nobody’s permission. A panel device belongs to the building, so it’s for owners and managers, and it fits units with central cooling, electric heat, newer appliances and lots of chargers and smart gear. Before we price one, we look for the plainer cause of flicker or a breaker that keeps tripping, which is often loose wiring or a worn panel. Tenants relying on strips should know that one which took a big surge may have stopped working without any sign, so it is worth replacing after a hit.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Millvale',
-        body: 'Each building’s panels need open room and a spot near the main before a device can go in. Crowded or failing panels are repaired or replaced first, possibly through Electrical Panel Replacement, and the owner picks the route. Devices are fitted per code and the maker’s directions and tested one by one. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses, and we file it.',
+        body: 'Each building’s panels need open room and a spot near the main before a device can go in. Where a panel is crowded or failing, it gets repaired or replaced first, possibly through Electrical Panel Replacement, and the owner picks the route. After that, devices are fitted per code and the maker’s directions and tested one by one. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses, and we file the permit.',
       },
     ],
     whyTitle: 'Why Property Owners and Managers in Millvale Choose Us for Surge Protection',

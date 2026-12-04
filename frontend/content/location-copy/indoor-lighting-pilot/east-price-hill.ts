@@ -31,11 +31,11 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in East Price Hill',
-        body: 'Each room in a house in East Price Hill gets a plan of its own, worked out from what goes on inside it. Where food gets chopped, concentrated light lands on the work surface, usually from recessed cans. A front parlor feels warmer when a general glow from overhead meets a couple of accent lights aimed at a mantel or a wall of photos. Stairs and corridors need light that carries to both ends. Laundry corners in a basement get coverage with no gloomy pockets. Rentals do better with tough LED fixtures that survive tenant turnover. Try a fresh bulb and the breaker before anything else.',
+        body: 'Each room in a house in East Price Hill gets a plan of its own, worked out from what goes on inside it. Where food gets chopped, concentrated light lands on the work surface, usually from recessed cans. A front parlor feels warmer when a general glow from overhead meets a couple of accent lights aimed at a mantel or a wall of photos, while stairs and corridors need light that carries to both ends so nobody steps into shadow. Down in the basement, laundry corners get coverage with no gloomy pockets. In rentals, tough LED fixtures do better because they survive tenant turnover. If a light has simply gone out, though, try a fresh bulb and the breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in East Price Hill',
-        body: 'Houses here that date from before the war frequently hide a ceiling box with no grounding conductor, which restricts safe fixtures. Beside the doorway, the switch box tends to be missing a neutral, so a smart switch just sits there dark. Both are curable, cheaper sorted before you shop. We study the room, lay out new runs where needed, install and test. When a space needs its own circuit or rewiring, you hear what and how much first, and every splice meets current code. Electrical permits for city addresses pass through Inspection Bureau, Inc. (IBI), and we file one if the work requires it.',
+        body: 'Houses here that date from before the war frequently hide a ceiling box with no grounding conductor, which restricts which fixtures can safely go up. Beside the doorway, the switch box tends to be missing a neutral, so a smart switch just sits there dark. Both are curable, and both are cheaper sorted before you shop. We study the room, lay out new runs where needed, install and test, and when a space needs its own circuit or rewiring, you hear what and how much first. Every splice meets current code, and since electrical permits for city addresses pass through Inspection Bureau, Inc. (IBI), we file one there if the work requires it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in East Price Hill',
@@ -44,7 +44,7 @@ export const eastPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Indoor Lighting',
     whyParagraph:
-      'Our licensed electricians open the ceiling box hunting for a grounding conductor before any planning starts. Light gets placed where each room needs it, the wiring meets current code, and owners agree to the firm price beforehand.',
+      'Before any planning starts, our licensed electricians open the ceiling box hunting for a grounding conductor, since what’s inside decides how the new fixture can be wired. Light then gets placed where each room needs it, the wiring meets current code, and owners agree to the firm price beforehand.',
     sharedFaqs: [
       {
         q: 'What drives the cost of indoor lighting in East Price Hill?',
@@ -56,7 +56,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'What do electricians find inside older homes in East Price Hill?',
-        a: 'Two usual suspects. One is a ceiling box with no grounding conductor, and the other is a switch box with no neutral, which keeps smart switches from starting. We can cure both. It is cheaper to learn about them before you shop, so we check first and include any repair in the quote.',
+        a: 'Usually one of two things. One is a ceiling box with no grounding conductor, and the other is a switch box with no neutral, which keeps smart switches from starting. We can cure both, and it is cheaper to learn about them before you shop, so we check first and include any repair in the quote.',
       },
     ],
   },

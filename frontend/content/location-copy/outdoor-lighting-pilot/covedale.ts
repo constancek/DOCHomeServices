@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'On the Green Township side of Covedale, Census figures put the median home at 1959, with a third built during the 1950s alone. Nearly every one is a detached house its owner lives in, typically with a stoop, a side driveway and a patio slab added out back years after the house. Along Glenway on the city side, houses run older, with porches and front steps. Either way, one lamp by the door rarely covers the drive. We tour it, check the circuit and quote before any trench.',
+    'On the Green Township side of Covedale, Census figures put the median home at 1959, with a third built during the 1950s alone. Nearly every one is a detached house its owner lives in, typically with a stoop, a side driveway and a patio slab added out back years after the house. Along Glenway on the city side, houses run older, with porches and front steps. Either way, one lamp by the door rarely reaches the drive, the steps or the slab out back, so we tour the yard, check the circuit and quote before any trench.',
   commonIntro:
     'Off Glenway and Cleves Warsaw Pike, the same 1950s layout shows up again and again, and so do its dark corners. Owners mention these most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Covedale',
-        body: 'On a 1950s house, we usually start by replacing the original wall lamps at the stoop, the side door and over the garage with LED lanterns marked for wet locations, since any indoor fixture left outdoors breaks down within a season or two. A motion flood can watch the side driveway. Out in the yard, path lights down the front walk, uplights under the old shade trees and fixtures around the patio slab share a 12-volt transformer. LED draws less and lasts longer than the old bulbs. When a lamp stops, try the bulb, the breaker and the GFCI reset.',
+        body: 'On a 1950s house, we usually start by replacing the original wall lamps at the stoop, the side door and over the garage with LED lanterns marked for wet locations, since any indoor fixture left outdoors breaks down within a season or two. A motion flood can watch the side driveway. Out in the yard, path lights down the front walk, uplights under the old shade trees and fixtures around the patio slab share a 12-volt transformer. Because LED draws less and lasts longer than the old bulbs, those lamps seldom need attention, and when one does stop, try the bulb, the breaker and the GFCI reset first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Covedale',

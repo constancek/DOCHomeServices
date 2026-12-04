@@ -27,7 +27,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Cheviot',
-        body: 'Owners around Cheviot usually feel a repipe in the shower before anything else. Steel line from the twenties, thirties and forties slowly scales up inside, so flow upstairs collapses once a dishwasher kicks on. Swapping that steel for new PEX or copper, matched to how much the household draws, restores strong flow at sinks, tubs and hose bibs alike. Tinted water fades because rusty steel no longer touches it. Duplex landlords mainly value quiet, meaning no more midnight texts about a dripping ceiling. Buyers browsing older listings in Cheviot also pay attention when the plumbing has been modernized.',
+        body: 'Owners around Cheviot usually feel a repipe in the shower before anything else. Steel line from the twenties, thirties and forties slowly scales up inside, so flow upstairs collapses once a dishwasher kicks on. Swapping that steel for new PEX or copper, matched to how much the household draws, restores strong flow at sinks, tubs and hose bibs alike, and tinted water fades because rusty steel no longer touches it. For duplex landlords the main gain is quiet, meaning no more midnight texts about a dripping ceiling. Buyers browsing older listings in Cheviot, too, notice when the plumbing has been modernized.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Cheviot',
@@ -35,7 +35,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Cheviot',
-        body: 'Nobody needs to pack a suitcase. Our crew finishes one area, restores it, then moves on, so taps elsewhere keep flowing. Water gets cut only for brief stretches when fresh lines join the system. Most jobs span a few days to a week depending on home size. Duplex owners get shutoff times ahead so both households can plan showers. Each evening we report progress and sweep up dust.',
+        body: 'Nobody needs to pack a suitcase. Our crew finishes one area, restores it, then moves on, so taps elsewhere keep flowing, and water gets cut only for brief stretches when fresh lines join the system. Most jobs span a few days to a week depending on home size. In a duplex, owners get the shutoff times ahead so both households can plan showers around them, and each evening we report progress and sweep up the dust.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Repiping',

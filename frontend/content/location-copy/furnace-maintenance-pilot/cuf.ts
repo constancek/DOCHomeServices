@@ -31,7 +31,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For landlords in CUF, the visit pays off on a furnace nobody has paperwork for, a property just bought, a batch of units done in one trip, or a tenant reporting a new squeal, rattle, short cycling or a scorched smell that won’t fade. It’s a waste on a furnace serviced inside the past year that runs right. No heat at all needs Furnace Repair. A cracked heat exchanger we’ve already found means saving for replacement instead. Boiler buildings and heat pumps need their own service. Between visits, change dirty filters and keep vents clear. Yearly is the usual advice.',
+        body: 'For landlords in CUF, the visit pays off on a furnace nobody has paperwork for, a property just bought, a batch of units done in one trip, or a tenant reporting a new squeal, rattle, short cycling or a scorched smell that won’t fade. It’s a waste on a furnace serviced inside the past year that runs right. A unit with no heat at all needs Furnace Repair instead, and a cracked heat exchanger we’ve already found means saving for replacement. Boiler buildings and heat pumps need their own service. Yearly is the usual advice, and between visits, change dirty filters and keep vents clear.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in CUF',
@@ -48,7 +48,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'When is the right time for landlords in CUF to book furnace tune-ups?',
-        a: 'Once a year, before the cold. The National Weather Service lists the normal first freeze near October 25, and heat complaints start that first chilly week, so a September round works best. Units where tenants mention noise or odor go first.',
+        a: 'Once a year, before the cold arrives. The National Weather Service lists the normal first freeze near October 25, and heat complaints start that first chilly week, so a September round gets every unit checked before tenants turn up the thermostat. Within that round, units where tenants have mentioned noise or odor go first.',
       },
       {
         q: 'Which furnace tasks can a tenant in CUF do safely?',

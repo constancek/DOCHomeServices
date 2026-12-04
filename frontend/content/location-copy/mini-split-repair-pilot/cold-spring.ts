@@ -4,7 +4,7 @@ export const coldSpring: LocationServiceCopy = {
   localParagraph:
     'Cold Spring has grown fast along Alexandria Pike, and most homes here are young. Census figures give a median year built of 1999, and 47.5% of homes went up in 2000 or later, with townhouses making up a big share. That puts the ductless units we fix in bonus rooms, finished lower levels, sunrooms and garages turned into home gyms, usually with the condenser on a pad against the side wall. We test the system, name the failed part and give you a price to approve.',
   emergencyParagraph:
-    'July’s normal high is 86F, says the National Weather Service, and a bonus room in Cold Spring holds that heat. If a grandparent, a newborn or someone with asthma sleeps there, a dead unit can’t wait. Water through the drywall or a breaker tripping twice means leave it off. We’re there the same day on most calls, weekends included.',
+    'July’s normal high is 86F, says the National Weather Service, and a bonus room in Cold Spring holds that heat. If a grandparent, a newborn or someone with asthma sleeps there, a dead unit can’t wait, and we’re there the same day on most calls, weekends included. Until we arrive, water coming through the drywall or a breaker tripping twice means leave it off.',
   commonIntro:
     'In Cold Spring, most ductless systems we service went into homes built since the 1990s, and the same four complaints keep coming in.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A lot of our no-cool calls turn out to be the handset. Fresh batteries and the right setting, which means cool, heat or dry and never just fan, bring many units back. Next, check the breaker and the disconnect beside the condenser, and wash the indoor filters with plain water. Rake mulch and leaves away from the outdoor unit’s coil. If that does it, you don’t need a visit. Call us for water running from the indoor unit, ice on the lines in summer, an error light that won’t clear, or air that feels like the room. We diagnose, quote, repair on your okay, and test before leaving.',
+        body: 'A lot of our no-cool calls turn out to be the handset, and fresh batteries and the right setting, which means cool, heat or dry and never just fan, bring many units back. If that doesn’t work, check the breaker and the disconnect beside the condenser, wash the indoor filters with plain water, and rake mulch and leaves away from the outdoor unit’s coil. If that does it, you don’t need a visit. Call us for water running from the indoor unit, ice on the lines in summer, an error light that won’t clear, or air that feels like the room. On those calls we diagnose, quote, repair on your okay, and test before leaving.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Cold Spring',

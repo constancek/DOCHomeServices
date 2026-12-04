@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Delhi Hills',
-        body: 'Set up at home, a Level 2 charger lets you plug in after work and pull away the next morning with a full battery and no side trip to a public station. It charges much faster than the cord packed with the car, so every session restores more range. Plenty of utilities price overnight power lower, which can make home charging cheaper than paying at a public station. An electrician who sizes the breaker and checks the wiring and grounding keeps a panel already carrying electric heat from overheating. Buyers increasingly ask whether a house in Delhi Hills has one.',
+        body: 'Set up at home, a Level 2 charger lets you plug in after work and pull away the next morning with a full battery and no side trip to a public station. It charges much faster than the cord packed with the car, so every session restores more range while you sleep. The savings follow from the same habit, since plenty of utilities price overnight power lower, which can make home charging cheaper than paying at a public station. Adding that load takes care in a house whose panel already carries electric heat, and an electrician who sizes the breaker and checks the wiring and grounding keeps it from overheating. The charger counts when you sell as well, because buyers increasingly ask whether a house in Delhi Hills has one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Delhi Hills',
@@ -35,7 +35,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Delhi Hills',
-        body: 'Age doesn’t settle the panel question in Delhi Hills; the load calculation does. Capacity to spare means a dedicated circuit. Too little means we price load management and a panel or service upgrade side by side so you can decide. In unincorporated Delhi Township, IBI (Inspection Bureau, Inc.) handles electrical permits and inspections, and we take care of both for you.',
+        body: 'Age doesn’t settle the panel question in Delhi Hills; the load calculation does. If it shows capacity to spare, the charger gets a dedicated circuit. If it shows too little, we price load management and a panel or service upgrade side by side so you can decide. In unincorporated Delhi Township, IBI (Inspection Bureau, Inc.) handles electrical permits and inspections, and we take care of both for you.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for EV Charger Installation',

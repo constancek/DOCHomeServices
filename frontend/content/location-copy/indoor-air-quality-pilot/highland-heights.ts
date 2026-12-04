@@ -8,7 +8,7 @@ export const highlandHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Highland Heights. Can I book an air quality visit?',
-      a: 'The equipment belongs to your landlord, so report musty air, dampness or a broken bath fan to the landlord or management in writing. They decide who comes out and approve the work. We fix air, not leases, and we’re glad to test and quote for the owner.',
+      a: 'The equipment belongs to your landlord, so report musty air, dampness or a broken bath fan to the landlord or management in writing. They decide who comes out and approve the work, and when the owner calls, we’re glad to test the air and quote the fix for them; the lease itself stays between you and the landlord.',
     },
     {
       q: 'Our house in Highland Heights has electric heat. Is a humidifier worth it?',
@@ -27,20 +27,20 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Highland Heights',
-        body: 'Every visit opens with an air test. We check dust and particle levels, take humidity readings and look for moisture on windows, bathroom walls and the lower level. The filter comes out next, then we inspect the ducts and the heat pump or furnace that drives the air. Houses from the 1980s and 1990s usually have ductwork in fair shape, so findings often point to dry winter air or stale air. For apartments, we report to the owner or manager. Each item we suggest comes from the test and carries a price you approve first.',
+        body: 'Every visit opens with an air test. We check dust and particle levels, take humidity readings and look for moisture on windows, bathroom walls and the lower level. The filter comes out next, then we inspect the ducts and the heat pump or furnace that drives the air. Houses from the 1980s and 1990s usually have ductwork in fair shape, so findings often point to dry winter air or stale air. In apartments, those findings go to the owner or manager. Whoever receives the report, each item we suggest comes from the test and carries a price you approve first.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For allergies or asthma at home, a musty lower level, pets, or winter air that splits the skin on your knuckles, equipment is money well spent. Stale air in a sealed-up house and dust that returns fast belong there too. A dirty filter by itself doesn’t justify anything; a clean one may end the complaint. A single stuffy room might suit a portable unit better. Water getting in and feeding mold has to be stopped before any air equipment goes in. Between visits, run the kitchen and bath fans and keep furniture off the vents and returns.',
+        body: 'Equipment is money well spent for allergies or asthma at home, a musty lower level, pets, or winter air that splits the skin on your knuckles, and the same goes for stale air in a sealed-up house and dust that returns fast. A dirty filter by itself doesn’t justify anything, since a clean one may end the complaint, and a single stuffy room might suit a portable unit better. Where water is getting in and feeding mold, that has to be stopped before any air equipment goes in. Between visits, run the kitchen and bath fans and keep furniture off the vents and returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Highland Heights',
-        body: 'Campbell County summers are humid, and long heating seasons leave the winter air dry. A dehumidifier on the HVAC system lowers summer moisture in apartments and lower levels, and a humidifier raises it once the heat starts running. A whole-home purifier or media filter cleans the air in each room on the ducts, removing pet dander, germs and leftover cooking odors from the whole living space.',
+        body: 'Campbell County summers are humid, and long heating seasons leave the winter air dry. A dehumidifier on the HVAC system lowers summer moisture in apartments and lower levels, and a humidifier raises it once the heat starts running, so the house stays in a comfortable range through both seasons. Moisture control doesn’t touch what floats in the air, though. That job falls to a whole-home purifier or media filter, which cleans the air in each room on the ducts, removing pet dander, germs and leftover cooking odors from the whole living space.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Highland Heights, homeowners and apartment owners see the test readings before they see any price. Our licensed, insured technicians are background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'In Highland Heights, homeowners and apartment owners see the test readings before they see any price, so every suggestion traces back to what the house measured. Our licensed, insured technicians are background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does an indoor air quality fix cost in Highland Heights?',
@@ -52,7 +52,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'How often does an apartment or house filter need changing?',
-        a: 'Change it when it is dirty, not by a set schedule. Pets and long runs of heating or cooling load it faster. In apartments, tenants can check theirs and tell the landlord when it starts to look gray and dusty.',
+        a: 'Change it when it is dirty, not by a set schedule, because how fast a filter loads depends on the home. Pets and long runs of heating or cooling fill it faster. In apartments, tenants can check theirs and tell the landlord when it starts to look gray and dusty.',
       },
     ],
   },

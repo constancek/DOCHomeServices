@@ -35,7 +35,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Terrace Park',
-        body: 'Nobody has to move out. The crew finishes one room before starting the next, leaves the water running whenever it can, and closes the main only for short tie-ins. Plan on a few days to a week depending on home size. Each morning you hear what is coming that day, the crew turns up when promised, and the floors are swept before they leave. With almost no shared walls in the village, only your own household feels each shutoff.',
+        body: 'Nobody has to move out. The crew finishes one room before starting the next, leaves the water running whenever it can, and closes the main only for short tie-ins. Plan on a few days to a week depending on home size. To keep the days predictable, each morning you hear what is coming that day, the crew turns up when promised, and the floors are swept before they leave. With almost no shared walls in the village, only your own household feels each shutoff.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Terrace Park Choose Us for Repiping',

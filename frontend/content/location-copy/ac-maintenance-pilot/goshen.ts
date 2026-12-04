@@ -12,7 +12,7 @@ export const goshen: LocationServiceCopy = {
     },
     {
       q: 'Does a spring tune-up in Goshen need a county permit?',
-      a: 'Cleaning and testing isn’t permit work. Replacement is different. Clermont County Building Inspection takes HVAC replacement permits for the township, so if the checkup ends with a new system, we handle that paperwork as part of the install.',
+      a: 'Cleaning and testing isn’t permit work, but replacement is different. Clermont County Building Inspection takes HVAC replacement permits for the township, so if the checkup ends with a new system, we handle that paperwork as part of the install.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A checkup makes sense in Goshen for a system with no known history, a house you closed on recently, a drain line that overflows, a fresh squeal, or one bedroom that won’t keep pace. Pass on it if a technician serviced the unit inside the past twelve months and it cools fine. Pass on it, too, when cooling has already stopped or frost has formed; schedule AC Repair instead. If we’ve already said replacement is coming, spend the money on AC Installation & Replacement, not a tune-up. Window units never need us. You can keep the filter fresh and the condenser clear yourself.',
+        body: 'A checkup makes sense in Goshen for a system with no known history, a house you closed on recently, a drain line that overflows, a fresh squeal, or one bedroom that won’t keep pace. Pass on it if a technician serviced the unit inside the past twelve months and it cools fine. Pass on it, too, when cooling has already stopped or frost has formed, because that calls for AC Repair instead. If we’ve already said replacement is coming, spend the money on AC Installation & Replacement, not a tune-up. Window units never need us. Between visits, you can keep the filter fresh and the condenser clear yourself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Goshen',

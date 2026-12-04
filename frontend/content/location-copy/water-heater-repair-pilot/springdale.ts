@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale is close to half rented, 40.9% of homes by Census count, so plenty of water heater calls come from apartments, where the tank is squeezed into a closet, and from townhouses with the heater in a utility room. The houses are mostly 1960s and 1970s builds, the tank down in a basement on aging valves. Gas service is common in the city. Whoever calls, owner or landlord, gets the problem explained and a price agreed before work starts.',
+    'Springdale is close to half rented, 40.9% of homes by Census count, so plenty of water heater calls come from apartments, where the tank is squeezed into a closet, and from townhouses with the heater in a utility room. The houses are mostly 1960s and 1970s builds, with the tank down in a basement on aging valves, and gas service is common in the city, so many of the heaters we see are gas-fired. Whoever calls, owner or landlord, gets the problem explained and a price agreed before work starts.',
   emergencyParagraph:
     'When the tank leaks, close the cold supply on top, then its gas or breaker. With a gas smell, leave without using switches or relighting, and phone the gas company outdoors. With a carbon monoxide alarm, clear the house. No hot water is hardest on babies, older family and anyone ill; most calls are seen that day, weekends included.',
   commonIntro:
@@ -29,16 +29,16 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'If hot water ran out after a busy morning, the tank needs time. A dial turned down, a breaker off on an electric heater, or a closed gas cock can each stop the hot water, and none of those needs us. A pilot that went out can be relit from the printed steps when the room smells normal. Tenants should pass anything beyond that to the landlord. Book us for a puddle under the tank, a rotten-egg smell from the hot tap, a relief valve that discharges twice, or a pilot that won’t stay lit. We test, explain and quote before work.',
+        body: 'If hot water ran out after a busy morning, the tank simply needs time to recover. A dial turned down, a breaker off on an electric heater, or a closed gas cock can each stop the hot water, and none of those needs us, while a pilot that went out can be relit from the printed steps when the room smells normal. Tenants should pass anything beyond that to the landlord. Book us for a puddle under the tank, a rotten-egg smell from the hot tap, a relief valve that discharges twice, or a pilot that won’t stay lit, and we test, explain and quote before work.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Springdale?',
-        body: 'Go by the tank, not the building. Its plate shows when the water heater went in, and in a Springdale complex from the 1970s that date may be recent. Replacing a gas control, element, thermostat or anode rod is a repair job. Water seeping from the tank shell is the one fault that always means a new heater. We price both for the owner or manager, and nothing gets ordered until they choose. A shared building heater is management’s decision, quoted exactly the same way.',
+        body: 'Go by the tank, not the building. Its plate shows when the water heater went in, and in a complex in Springdale from the 1970s that date may be recent. Replacing a gas control, element, thermostat or anode rod is a repair job, while water seeping from the tank shell is the one fault that always means a new heater. We price both for the owner or manager, and nothing gets ordered until they choose. A shared building heater is management’s decision too, quoted exactly the same way.',
       },
     ],
     whyTitle: 'Why Springdale Landlords and Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'We repair water heaters in Springdale apartments and houses alike, for owners and property managers. Technicians are licensed and background-checked, the flat rate is approved first, and we make it right or you don’t pay.',
+      'We repair water heaters in apartments and houses alike across Springdale, for owners and property managers. Technicians are licensed and background-checked, the flat rate is approved first, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a water heater repair cost in Springdale?',

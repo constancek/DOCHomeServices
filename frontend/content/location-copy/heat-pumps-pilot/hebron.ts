@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Most Hebron heat pumps we see went in with the house, and a lot of houses here went up between 2000 and 2009, so those original outdoor units are now 17 years old or more. Census figures show 35.1% of homes heat with electricity, and most of the rest burn gas, so some heat pumps here run with a gas furnace as backup. Nearly all are detached houses with a ground-level outdoor unit. We trace the fault and give you a firm price before any work begins.',
+    'Most heat pumps we see in Hebron went in with the house, and a lot of houses here went up between 2000 and 2009, so those original outdoor units are now 17 years old or more. Census figures show 35.1% of homes heat with electricity, and most of the rest burn gas, so some heat pumps here run with a gas furnace as backup. Nearly all are detached houses with a ground-level outdoor unit. We trace the fault and give you a firm price before any work begins.',
   emergencyParagraph:
-    'Hebron sits about 3 miles from the CVG weather station, where NOAA counts roughly 100 nights a year at or below freezing. A heat pump that quits on one of those nights is hardest on infants, elderly parents and anyone who is sick. We repair heat pumps and their air handlers, most often the same day, Saturdays and Sundays too.',
+    'Hebron sits about 3 miles from the CVG weather station, where NOAA counts roughly 100 nights a year at or below freezing, and a heat pump that quits on one of those nights is hardest on infants, elderly parents and anyone who is sick. We repair heat pumps and their air handlers, most often the same day, Saturdays and Sundays too.',
   commonIntro:
     'Hebron calls are mostly builder-installed heat pumps in 1990s and 2000s subdivisions, some paired with a gas furnace. These four come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const hebron: LocationServiceCopy = {
     },
     {
       q: 'My electric bill doubled in January. Is my Hebron heat pump to blame?',
-      a: 'It could be. Depending on your address, the bill comes from Duke Energy Kentucky or Owen Electric, and both will show it when backup heat strips carry the house. A frozen outdoor coil or an aux heat light that never goes off are the usual clues. We check it and explain what we find.',
+      a: 'It could be. Depending on your address, the bill comes from Duke Energy Kentucky or Owen Electric, and either one will show the jump when backup heat strips are carrying the house instead of the heat pump. A frozen outdoor coil or an aux heat light that never goes off are the usual clues that this is happening. We check it and explain what we find.',
     },
   ],
   overrides: {
@@ -33,12 +33,12 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Hebron?',
-        body: 'Judge the heat pump, not the house. A Hebron home built in 2004 may still have its first outdoor unit, or it may have a replacement from a few years ago; the label tells you which. On a newer unit, a bad contactor or defrost board is a straightforward repair. A refrigerant leak or a failed compressor on an original 2000s unit is where we put a repair price next to a replacement price. We handle the permit on a replacement. A unit that’s losing ground shows up on the electric bill first, as the backup strips run longer each week.',
+        body: 'Judge the heat pump, not the house. A Hebron home built in 2004 may still have its first outdoor unit, or it may have a replacement from a few years ago; the label tells you which. On a newer unit, a bad contactor or defrost board is a straightforward repair. A refrigerant leak or a failed compressor on an original 2000s unit is where we put a repair price next to a replacement price, and if you replace, we handle the permit. A unit that’s losing ground shows up on the electric bill first, as the backup strips run longer each week.',
       },
     ],
     whyTitle: 'Why Hebron Homeowners Call Us',
     whyParagraph:
-      'We know the builder-grade heat pumps that went into Hebron’s subdivisions and the gas furnaces some of them pair with. Technicians are licensed, insured and drug-tested, and the family business has run since 1993.',
+      'We know the builder-grade heat pumps that went into Hebron’s subdivisions and the gas furnaces some of them pair with. The people we send are licensed, insured and drug-tested technicians, and the family business behind them has run since 1993.',
     sharedFaqs: [
       {
         q: 'How is heat pump repair priced in Hebron?',

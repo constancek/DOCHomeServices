@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville is a village of ranches, and Census figures show about half of them were built between 1960 and 1979, with only a handful older. Ceiling fixtures from that era hang on a shallow plastic box made for a globe light, which a fan’s constant spin slowly loosens. Most homes in Owensville are rented, and the landlord decides. We test that box before quoting, admit it when one loose screw is the entire problem, and price the work while the old light is still up.',
+    'Owensville is a village of ranches, and Census figures show about half of them were built between 1960 and 1979, with only a handful older. Ceiling fixtures from that era hang on a shallow plastic box made for a globe light, which a fan’s constant spin slowly loosens. So we test that box before quoting, admit it when one loose screw is the entire problem, and price the work while the old light is still up. Most homes in Owensville are rented, and in those the landlord decides whether the fan goes in.',
   commonIntro:
     'Houses from the 1960s and 1970s, a lot of rentals and bedrooms framed without any ceiling light shape the fan calls we get from Owensville.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Owensville',
-        body: 'Owners can handle more than they think. A wobble is usually a blade screw or the ceiling bracket backing out, so tighten each one, then press a weight from the balancing kit onto the low blade. A remote that quit may just want a battery. If the fan seems dead, check the pull chain and the wall switch first. Flip the direction toggle on the motor housing in spring and again in fall. Call us when the box isn’t fan-rated, when the room needs new wire or a switch, or when the fan hums, runs hot or makes the lights blink. Recessed lighting fits the same trip.',
+        body: 'Owners can handle more than they think. A wobble is usually a blade screw or the ceiling bracket backing out, so tighten each one, then press a weight from the balancing kit onto the low blade. A remote that quit may just want a battery, and a fan that seems dead deserves a look at the pull chain and the wall switch before anything else. Flip the direction toggle on the motor housing in spring and again in fall. Call us when the box isn’t fan-rated, when the room needs new wire or a switch, or when the fan hums, runs hot or makes the lights blink, and if recessed lighting is on your list, it fits the same trip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Owensville',
@@ -40,7 +40,7 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians open the ceiling box and trace its wire before hanging anything. When a few balancing weights are the fix, we say it. Otherwise the fan is anchored, wired and balanced to code at the quoted price.',
+      'Our licensed electricians open the ceiling box and trace its wire before hanging anything, and when a few balancing weights are the fix, we say it. Otherwise the fan is anchored, wired and balanced to code at the quoted price.',
     sharedFaqs: [
       {
         q: 'How much does it cost to install a ceiling fan in Owensville?',

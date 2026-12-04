@@ -27,15 +27,15 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Millville',
-        body: 'When a basement or kitchen stays dreary with every switch flipped, one fixture is usually carrying the whole room. Patchy counters, lamps in each corner and a dated globe you would happily lose tell the story. We decide where light must fall, over prep surfaces, chairs and walk paths, then set the gaps so nothing goes dusky or bleached. A visit here reviews the ceiling and framing, chooses housings, then wires, hangs and switches on each can. If an existing light stutters, try a new bulb first and make sure the dimmer on that switch is LED-compatible.',
+        body: 'When a basement or kitchen stays dreary with every switch flipped, one fixture is usually carrying the whole room. Patchy counters, lamps in each corner and a dated globe you would happily lose tell the story. We decide where light must fall, over prep surfaces, chairs and walk paths, then set the gaps so nothing goes dusky or bleached. A visit here reviews the ceiling and framing, chooses housings, then wires, hangs and switches on each can. Until then, if an existing light stutters, try a new bulb first and make sure the dimmer on that switch is LED-compatible.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Millville',
-        body: 'Open basement joists make wiring quick, while a finished ceiling upstairs calls for patient access. Where attic insulation lies across the drywall, housings must carry an insulation-contact listing. A ceiling shared between an attached garage and living space works as a fire barrier, and we keep it one through housing choice. Extra cans normally get a dedicated run home to the panel, or at least a tally of the existing circuit’s load, and older cable already in place stays shielded. We pull the permit where one is needed, which covers most jobs adding new lights.',
+        body: 'How the wiring reaches each can depends on the ceiling. Open basement joists make it quick, while a finished ceiling upstairs calls for patient access. Where attic insulation lies across the drywall, the housings must carry an insulation-contact listing so they can sit under it safely. A ceiling shared between an attached garage and living space works as a fire barrier, and we keep it one through the housings we choose. Extra cans normally get a dedicated run home to the panel, or at least a tally of the existing circuit’s load, and any older cable already in place stays shielded while we work around it. We pull the permit where one is needed, which covers most jobs that add new lights.',
       },
       {
         title: 'LED Recessed Lighting by Room in Millville',
-        body: 'Inside a rebuilt lower level, LED downlights spread bright, even light with nothing hanging into headroom. Kitchen counters receive sharp task light for supper prep. Bathrooms get housings listed for steam, and a hallway sheds its lonely globe. LEDs run for years between changes and draw far less than older bulbs, a real gain in basements where lights stay on through long evenings.',
+        body: 'Inside a rebuilt lower level, LED downlights spread bright, even light with nothing hanging into headroom, and they serve the rest of the house just as well. Kitchen counters receive sharp task light for supper prep, bathrooms get housings listed for steam, and a hallway sheds its lonely globe. LEDs run for years between changes and draw far less than older bulbs, a real gain in basements where lights stay on through long evenings.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const millville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets recessed lighting prices for a house in Millville?',
-        a: 'A flat quote follows the layout sketch. Can count, how we reach above each ceiling and wire runs to your panel drive it, and a basement with bare joists costs less than old plaster upstairs. Financing helps qualifying homeowners spread it out.',
+        a: 'A flat quote follows the layout sketch. Can count, how we reach above each ceiling and the wire runs to your panel drive it, which is why a basement with bare joists costs less than old plaster upstairs. Financing helps qualifying homeowners spread it out.',
       },
       {
         q: 'Can bathrooms take downlights near the tub in Millville?',

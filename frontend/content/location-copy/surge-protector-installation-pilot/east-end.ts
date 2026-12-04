@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in the East End',
-        body: 'Renting a flat here, or owning nothing more fragile than a television and a laptop, usually means a pair of decent plug-in strips does it, and we’ll tell you so. The panel unit makes sense once a house carries central air, a gas furnace with its own circuit board and kitchen appliances full of electronics. Strips stay on the TV and computer regardless, because a compressor spike from inside the house or a surge riding in on the cable line can slip past the panel. Constant flicker can be a loose termination we’d find first, and a strip that once absorbed a heavy surge may be spent.',
+        body: 'Renting a flat here, or owning nothing more fragile than a television and a laptop, usually means a pair of decent plug-in strips does it, and we’ll tell you so. The panel unit makes sense once a house carries central air, a gas furnace with its own circuit board and kitchen appliances full of electronics. Strips stay on the TV and computer regardless, because a compressor spike from inside the house or a surge riding in on the cable line can slip past the panel. Before blaming surges for constant flicker, we’d look for a loose termination first, and a strip that once absorbed a heavy surge may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in the East End',
@@ -40,7 +40,7 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in the East End Choose Us for Surge Protection',
     whyParagraph:
-      'Before anyone quotes you, our licensed electricians look inside the panel. They explain where a panel device helps and where it falls short, wire it to code, and hold to the price you approved. We’ve been family owned since 1993.',
+      'Before anyone quotes you, our licensed electricians look inside the panel. They explain where a panel device helps and where it falls short, wire it to code, and hold to the price you approved, which is how we have worked as a family-owned company since 1993.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a panel surge device in the East End?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was begun in the 1970s as a planned community and mostly filled in during the 1980s and 90s. Census figures put the median build year at 1990 and show 85% of homes owner-occupied. Those houses came with ductwork, so a wall unit usually handles a bonus room, sunroom or finished basement the central air never kept up with. Condos and townhomes, common here, squeeze their outdoor units into tight spots. We pin down the fault and price it with you first.',
+    'Beckett Ridge was begun in the 1970s as a planned community and mostly filled in during the 1980s and 90s. Census figures put the median build year at 1990 and show 85% of homes owner-occupied. Those houses came with ductwork, so a wall unit usually handles a bonus room, sunroom or finished basement the central air never kept up with. Condos and townhomes are common here too, and they squeeze their outdoor units into tight spots that take some care to work in. We pin down the fault and price it with you first.',
   emergencyParagraph:
-    'On about 21 days a year at 90F or higher (National Weather Service), a bonus room over a garage in Beckett Ridge, without cooling, climbs fast. Grandparents, babies and anyone with lung trouble shouldn’t sleep there. A leak through the ceiling or a repeat breaker trip means leave it off. We come that day on most calls, weekends too.',
+    'On about 21 days a year at 90F or higher (National Weather Service), once the cooling fails in a bonus room over a garage in Beckett Ridge, the heat climbs fast, and grandparents, babies and anyone with lung trouble shouldn’t sleep there until it works again. If water is leaking through the ceiling or the breaker keeps tripping, leave the system off rather than forcing it. We come that day on most calls, weekends too.',
   commonIntro:
     'In Beckett Ridge, a mini-split usually serves the one room the ducts struggle with. These problems bring us out.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners in Beckett Ridge can clear a lot of these calls themselves. A remote with fresh batteries, set to cool, heat or dry rather than fan, is the first fix. The panel breaker and the outdoor disconnect come next. The indoor unit’s mesh filters unclip from behind its front panel for a rinse and a dry. Clippings, mulch or snow piled against the outdoor unit should be cleared away. After an outage, leave the circuit off for a short while, then switch it on. Dripping, frost along the copper, grinding, or a code that won’t clear means book us, and we price first and test after.',
+        body: 'Owners in Beckett Ridge can clear a lot of these calls themselves, starting with the remote: give it fresh batteries and set it to cool, heat or dry rather than fan. If that changes nothing, check the panel breaker and then the outdoor disconnect. The indoor unit’s mesh filters unclip from behind its front panel for a rinse and a dry, and any clippings, mulch or snow piled against the outdoor unit should be cleared away. After an outage, leave the circuit off for a short while before switching it back on. Dripping, frost along the copper, grinding, or a code that won’t clear go beyond those checks, so book us, and we price first and test after.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Beckett Ridge',

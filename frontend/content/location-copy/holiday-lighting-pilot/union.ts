@@ -31,16 +31,16 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Union',
-        body: 'Cold aluminum, frosty shingles and a gusty afternoon are where holiday lighting turns dangerous, so that part stays with our crew. First comes a walk around the house in Union to plan the design and set a flat price. Install day follows, and most homes wrap up in a single day. Clips are matched to the gutter or shingle they grip, so nothing lets go in a January storm. The National Weather Service marks the normal first freeze near October 25, and once ice glazes a roof we stop climbing it, so early booking matters. By November the schedule is filling.',
+        body: 'Cold aluminum, frosty shingles and a gusty afternoon are where holiday lighting turns dangerous, so that part stays with our crew. It starts with a walk around the house in Union to plan the design and set a flat price, then install day follows, and most homes wrap up in a single day. Clips are matched to the gutter or shingle they grip, so nothing lets go in a January storm. Booking early matters because the National Weather Service marks the normal first freeze near October 25, and once ice glazes a roof we stop climbing it. By November the schedule is filling.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Union',
-        body: 'A gable outline, lit saplings and a glowing walk can add up to more than one outdoor circuit should feed, so we divide the display between circuits before anything is plugged in. Each outdoor run lands on a GFCI, and every joint gets a weather-rated connector. When one stretch goes dark, push the GFCI reset and look at the breaker. We return for in-season fixes, and your takedown date is fixed the same day as the install.',
+        body: 'A gable outline, lit saplings and a glowing walk can add up to more than one outdoor circuit should feed, so we divide the display between circuits before anything is plugged in. Each outdoor run lands on a GFCI, and every joint gets a weather-rated connector. Those GFCIs are the first place to look when one stretch goes dark: push the reset, then check the breaker. If that doesn’t bring it back, we return for in-season fixes, and your takedown date is fixed the same day as the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Holiday Lighting',
     whyParagraph:
-      'Crews here are licensed and insured, and they sketch the display around your gables and yard before hanging commercial-grade sets that stay clipped tight. Circuits are balanced, the flat price comes first, and the January takedown is on the books.',
+      'Crews here are licensed and insured, and they sketch the display around your gables and yard before hanging commercial-grade sets that stay clipped tight. They balance the circuits as they hang, you get the flat price before anything goes up, and the January takedown is on the books from the start.',
     sharedFaqs: [
       {
         q: 'What sets the price of holiday lighting for a house in Union?',
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'How soon should I get on the holiday lighting schedule in Union?',
-        a: 'Earlier than feels necessary. Openings thin out from November, and icy roofs end safe climbing for the season. Most homes take a single day to light, and the removal visit is pencilled in while we set the install, so January needs nothing from you.',
+        a: 'Earlier than feels necessary, because openings thin out from November and icy roofs end safe climbing for the season. Most homes take a single day to light, and the removal visit is penciled in while we set the install, so January needs nothing from you.',
       },
       {
         q: 'What do I gain by having a pro light my house in Union?',

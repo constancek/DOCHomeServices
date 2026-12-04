@@ -31,11 +31,11 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mount Lookout',
-        body: 'A big house doesn’t automatically need a panel unit. If the TV and a home office computer are the only things you’d grieve over, a quality strip at each covers them, and we’ll say so. Plenty of owners near the Observatory run central air, a furnace, smart appliances and a long list of gadgets, and for them the whole-home device makes sense, with strips kept on the touchiest pieces. Rule out two things before you call. Flicker or repeat trips may point to a loose splice or a worn-out panel, which we look for before quoting. A strip that took one heavy surge may have given all it had.',
+        body: 'A big house doesn’t automatically need a panel unit. If the TV and a home office computer are the only things you’d grieve over, a quality strip at each covers them, and we’ll say so. Plenty of owners near the Observatory run central air, a furnace, smart appliances and a long list of gadgets, and for them the whole-home device makes sense, with strips kept on the touchiest pieces. Before you call about surges, rule out two other things. Flicker or repeat trips may point to a loose splice or a worn-out panel, which we look for before quoting, and a strip that took one heavy surge may simply have given all it had.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mount Lookout',
-        body: 'For the protector to work, it needs an empty breaker space and a short path to where the service conductors land. When the panel in a renovated 1930s house is packed or failing, we price Electrical Panel Replacement as a separate line and you make the call. We follow code and the unit’s printed instructions, then test it. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses, and we handle the filing and scheduling.',
+        body: 'For the protector to work, it needs an empty breaker space and a short path to where the service conductors land. When the panel in a renovated 1930s house is packed or failing, we price Electrical Panel Replacement as a separate line and you make the call. Once there’s room, we install to code and the unit’s printed instructions, then test it. The work also goes through a permit: Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for Cincinnati addresses, and we handle the filing and scheduling.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Surge Protection',

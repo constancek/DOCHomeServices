@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton is a small village of narrow lots, many laid out with 25-foot frontages, and that shapes every ductless repair here. The outdoor unit is often jammed into a slim side yard or hung on a bracket against the house. Census figures put the median home at 1959, with nearly six in ten rented, many in three- and four-unit buildings, so landlords place a lot of our calls. We work out the fault, give the owner a fixed price and only then start.',
+    'Silverton is a small village of narrow lots, many laid out with 25-foot frontages, and that shapes every ductless repair here, because the outdoor unit is often jammed into a slim side yard or hung on a bracket against the house. The housing shapes who calls us too. Census figures put the median home at 1959, with nearly six in ten rented, many in three- and four-unit buildings, so landlords place a lot of our calls. We work out the fault, give the owner a fixed price and only then start.',
   emergencyParagraph:
-    'About 21 days a year top 90F around Cincinnati, by National Weather Service counts, and a top-floor flat with its only head dead turns stifling. Elderly tenants and small children suffer first. Water seeping into a ceiling, or a breaker that won’t stay reset, means switch it off. We arrive the same day on most calls, weekends included.',
+    'About 21 days a year top 90F around Cincinnati, by National Weather Service counts, and a top-floor flat with its only head dead turns stifling. Elderly tenants and small children suffer first in that heat. If water is seeping into a ceiling, or the breaker won’t stay reset, switch the unit off and leave it off. We arrive the same day on most calls, weekends included.',
   commonIntro:
     'In Silverton, we mostly repair mini-splits in mid-century houses on tight lots and in small apartment buildings. These problems lead the list:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Silverton',
-        body: 'Condition beats age here. Plenty of 1950s houses in the village had a ductless unit fitted only lately, and on one of those a dead indoor blower, a sensor reading wrong, a flare fitting that seeps or a drain line plugged with slime gets repaired. We quote a new system alongside the fix when the compressor is shot, the coil leaks internally, the board has been discontinued, or a multi-zone setup on its last legs loses another head. Either way you see both figures. Village rules list replacement air conditioners as permit work, and we file that paperwork.',
+        body: 'Condition beats age here. Plenty of 1950s houses in the village had a ductless unit fitted only lately, and on one of those a dead indoor blower, a sensor reading wrong, a flare fitting that seeps or a drain line plugged with slime gets repaired. A new system enters the quote when the failure is in the expensive parts: the compressor is shot, the coil leaks internally, the board has been discontinued, or a multi-zone setup on its last legs loses another head. Either way you see both figures. Village rules list replacement air conditioners as permit work, and we file that paperwork.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Silverton Choose Us for Mini-Split Repair',
@@ -42,7 +42,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a mini-split repair run in Silverton?',
-        a: 'Three things drive it, which are the failure, the replacement part and how cramped the space is around each unit. Our technician pulls the stored fault code before quoting. You get one fixed figure, and nothing gets unbolted until the owner agrees to it.',
+        a: 'The price depends on three things: the failure, the replacement part and how cramped the space is around each unit. Before quoting, our technician pulls the stored fault code so the figure rests on what actually failed. You get one fixed figure, and nothing gets unbolted until the owner agrees to it.',
       },
       {
         q: 'Is it a waste of money to repair an older mini-split in Silverton?',

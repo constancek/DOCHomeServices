@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'In Bethel, the house or small apartment building still dark after the rest of the village lights up nearly always has a broken part on the owner’s side, from the weatherhead to the breakers. Just over half of homes here are rented, so that owner is often a landlord. Census figures date the median home to 1958, with more than a quarter older than 1940, which means original cable and tired panels turn up a lot. Photos come before tools, and the price before both.',
+    'In Bethel, the house or small apartment building still dark after the rest of the village lights up nearly always has a broken part on the owner’s side, from the weatherhead to the breakers. Just over half of homes here are rented, so that owner is often a landlord. Census figures date the median home to 1958, with more than a quarter older than 1940, which means original cable and tired panels turn up a lot. Whatever we find, you hear the price first, the photos come next, and only then do the tools come out.',
   emergencyParagraph:
     'Out in Bethel, losing power to a storm means the furnace or the AC goes quiet and the sump pit starts filling with nobody pumping it. Leave any wire on the ground to 911 and Duke Energy Ohio, and keep well back. Calls pile up the next morning, yet most get a visit that same day, weekday or weekend.',
   commonIntro:
@@ -10,11 +10,11 @@ export const bethel: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Bethel has been dark since the storm. What should I do?',
-      a: 'Email your landlord the date the power went and photos of the meter or mast. ORC 5321.04, the Ohio rule for rentals, leaves the owner answerable for keeping the wiring they supplied safe and working, so booking us is the landlord’s job, not the tenant’s. Our job is the wiring; the lease is between the two of you.',
+      a: 'Email your landlord the date the power went out, with photos of the meter or mast. ORC 5321.04, the Ohio rule for rentals, leaves the owner answerable for keeping the wiring they supplied safe and working, so booking us is the landlord’s job, not yours. We handle the wiring, and the lease stays between the two of you.',
     },
     {
       q: 'Does a storm repair in Bethel need a permit?',
-      a: 'It does. A new mast, meter base or run of entrance cable gets a permit and an inspection before anyone turns the power back on, and we file the permit and book the inspection for you. We can usually start the emergency work first, but the paperwork still follows, because the utility won’t energise an uninspected repair.',
+      a: 'It does. A new mast, meter base or run of entrance cable gets a permit and an inspection before anyone turns the power back on, and we file the permit and book the inspection for you. We can usually start the emergency work first, but the paperwork still follows, because the utility won’t energize an uninspected repair.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Bethel',
-        body: 'Across the road the neighbours have their kitchen lights on, while your place in Bethel is still in the dark. That tells you the utility has finished the part it owns, which is the poles, the service line to your house and the meter, and moved on. The box behind the meter belongs to you, and so do the mast, the weatherhead and the panel. When that box is hanging loose or the mast has folded, the crew won’t reconnect it. We handle the rest, from the photographs and the repair to the inspection and the paperwork the utility wants before the meter goes back.',
+        body: 'Across the road the neighbors have their kitchen lights on, while your place in Bethel is still in the dark. That tells you the utility has finished the part it owns, which is the poles, the service line to your house and the meter, and moved on. The box behind the meter belongs to you, and so do the mast, the weatherhead and the panel. When that box is hanging loose or the mast has folded, the crew won’t reconnect it. We handle the rest, from the photographs and the repair to the inspection and the paperwork the utility wants before the meter goes back.',
       },
       {
         title: 'Storm Safety Before the Repair in Bethel',
-        body: 'Bethel’s back roads can hide a fallen wire in long grass, so assume anything that looks like one is energised. Bring kids and pets inside, leave any limb resting on it, and call 911 and the utility first. Park a portable generator on open ground, away from every window, door and crawlspace vent, and run cords inside to the fridge. If it gets tied into a socket or the breaker box with no transfer switch, current flows back up the service wire and can kill whoever is repairing it. Reset the main once, no more. Ring us about the meter or mast before the raking starts.',
+        body: 'Bethel’s back roads can hide a fallen wire in long grass, so assume anything that looks like one is energized. Bring kids and pets inside, leave any limb resting on it, and call 911 and the utility first. If you run a portable generator, park it on open ground, away from every window, door and crawlspace vent, and run cords inside to the fridge. Never tie it into a socket or the breaker box without a transfer switch, because current then flows back up the service wire and can kill whoever is repairing it. Reset the main once, no more. If the meter or mast took damage, ring us about it before the raking starts.',
       },
       {
         title: 'Surge Damage After a Storm in Bethel',

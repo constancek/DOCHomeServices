@@ -29,7 +29,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Millvale',
-        body: 'Where townhomes share a run, kitchen lines carry fat and scraps from more than one household, so the overflow often appears in whichever unit sits closest to the blockage, not the one responsible. Bath drains narrow with hair and soap film. When tubs and toilets along a row back up together, the fault lies in the main that the entire row empties into. With a lone slow shower, lift the cover and plunge. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and scale inside older drains gives soap and hair something to cling to.',
+        body: 'Where townhomes share a run, kitchen lines carry fat and scraps from more than one household, so the overflow often appears in whichever unit sits closest to the blockage, not the one responsible. Bath drains narrow with hair and soap film, and the water here helps that along: Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and scale inside older drains gives soap and hair something to cling to. When tubs and toilets along a row back up together, the fault lies in the main that the entire row empties into. With a lone slow shower, lift the cover and plunge.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Millvale',

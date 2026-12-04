@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const indianHill: LocationServiceCopy = {
   localParagraph:
-    'An Indian Hill water heater call can put us in a 1930s cellar one day and a house finished after 2000 the next. Census numbers show the housing spread almost evenly by decade, with a median of 1974. In the older houses the tank often stands in a far corner, tied to old flue pipe and gate valves that may not seal. Newer houses mostly want a single failed part, or a tank that has reached the end. Either way, the fault and its price come first.',
+    'A water heater call in Indian Hill can put us in a 1930s cellar one day and a house finished after 2000 the next, since Census numbers show the housing spread almost evenly by decade, with a median of 1974. In the older houses the tank often stands in a far corner, tied to old flue pipe and gate valves that may not seal, which adds steps to any repair. Newer houses mostly want a single failed part, or a tank that has reached the end. Either way, you see the fault and its price first.',
   emergencyParagraph:
-    'If the tank leaks, turn the valve on its cold inlet, then shut its gas or power. If you notice gas, walk out, leave every switch alone, relight nothing, and phone the utility once clear. A carbon monoxide alarm means people out first. Same day on most calls, weekends included, matters for infants, elderly parents and the sick.',
+    'If the tank leaks, turn the valve on its cold inlet, then shut its gas or power. If you notice gas, walk out, leave every switch alone, relight nothing, and phone the utility once clear. A carbon monoxide alarm means people out first. Infants, elderly parents and the sick feel a lost water heater soonest, which is why we come the same day on most calls, weekends included.',
   commonIntro:
     'In Indian Hill we see everything from old cellar tanks to heaters in houses built since 2000. Worth booking:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Indian Hill?',
-        body: 'Ignore the year the house was built. A 1930s Indian Hill house may hold a heater installed a few winters ago, and the data plate says so. Thermocouples, gas controls, elements, thermostats, anode rods and dip tubes can all be replaced on their own. Corrosion that lets water out of the tank wall cannot, and at that point a new heater is the answer. Both figures land in front of you before deciding. If you ask about tankless we will price it, but a sound tank with one bad part seldom needs to go.',
+        body: 'Ignore the year the house was built. A house in Indian Hill from the 1930s may hold a heater installed a few winters ago, and the data plate says so. Thermocouples, gas controls, elements, thermostats, anode rods and dip tubes can all be replaced on their own, but corrosion that lets water out of the tank wall cannot, and at that point a new heater is the answer. Both figures land in front of you before deciding. If you ask about tankless we will price it, but a sound tank with one bad part seldom needs to go.',
       },
     ],
     whyTitle: 'Why Indian Hill Homeowners Call Us for Water Heater Repair',

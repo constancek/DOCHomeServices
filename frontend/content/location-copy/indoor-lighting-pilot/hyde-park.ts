@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Hyde Park’s lighting jobs mostly begin above a plaster ceiling that has carried the same lone fixture since before the war. By Census figures, 3,655 of its 7,089 homes were finished by 1939. Boxes from that era were often left ungrounded, and switch loops seldom carry a neutral, so a showroom chandelier or smart switch may not match the wiring at home. A third of units sit in bigger buildings whose owners relight corridors. We drop the canopy, let you see the wiring and quote it before anything gets altered.',
+    'Hyde Park’s lighting jobs mostly begin above a plaster ceiling that has carried the same lone fixture since before the war. By Census figures, 3,655 of its 7,089 homes were finished by 1939. Boxes from that era were often left ungrounded, and switch loops seldom carry a neutral, so a showroom chandelier or smart switch may not match the wiring at home. The same old wiring turns up in the bigger buildings that hold a third of units, whose owners call us to relight corridors. We drop the canopy, let you see the wiring and quote it before anything gets altered.',
   commonIntro:
     'Around Hyde Park, owners usually ring us about rooms that grew up around a single overhead lamp and never got a second one. Here is what tends to prompt that call.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'Can my landlord in Hyde Park be asked to fix a dead fixture?',
-      a: 'Yes. Ohio’s ORC 5321.04(A)(4) puts upkeep of any lighting a landlord provides on that landlord, keeping it sound and safe. Send your request by email or letter so it’s dated. Swapping or adding fixtures takes the owner’s sign-off. Leases are their business; wiring is ours, once they schedule us.',
+      a: 'Yes. Ohio’s ORC 5321.04(A)(4) puts upkeep of any lighting a landlord provides on that landlord, keeping it sound and safe, so send your request by email or letter so it’s dated. Swapping or adding fixtures, as opposed to repairing one, takes the owner’s sign-off. Leases are their business and wiring is ours, once they schedule us.',
     },
   ],
   overrides: {

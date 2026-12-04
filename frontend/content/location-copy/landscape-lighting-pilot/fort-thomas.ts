@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Landscape lighting in Fort Thomas often has to deal with hills. Hillside lots here commonly have retaining walls, terraced beds and steps between levels, and those are what disappear first at night. Census figures put the median home at 1955, and about a third were built before 1940, so mature trees and old stonework are common. Most homes are owner-occupied houses. We walk the slope with you, plan where each light and cable run goes and quote a flat rate before we start.',
+    'Landscape lighting in Fort Thomas often has to deal with hills. Hillside lots here commonly have retaining walls, terraced beds and steps between levels, and those are what disappear first at night. Census figures put the median home at 1955, and about a third were built before 1940, so mature trees and old stonework are common features to light around. Most homes are owner-occupied houses, so the person walking the slope with us is usually the one who will live with the result. We plan where each light and cable run goes and quote a flat rate before we start.',
   commonIntro:
     'On the hills of Fort Thomas, these four come up again and again:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Fort Thomas',
-        body: 'Steps on a slope are where lighting earns its keep, so step lights in the risers or path lights alongside come first. Wall-mounted fixtures under the cap of a retaining wall wash the stone below, uplights go under the big trees and a spotlight can pick out the house from the street. We fit LED, so cable climbing a long slope doesn’t leave the top fixtures dim. Timers and photocells handle the schedule, and you can add smart home control, motion at the side stairs, a zone for each terrace and dimming. If it goes out, check the GFCI outlet, the breaker and the timer.',
+        body: 'Steps on a slope are where lighting earns its keep, so step lights in the risers or path lights alongside come first. Wall-mounted fixtures under the cap of a retaining wall wash the stone below, uplights go under the big trees and a spotlight can pick out the house from the street. We fit LED, so cable climbing a long slope doesn’t leave the top fixtures dim. Timers and photocells handle the schedule, and you can add smart home control, motion at the side stairs, a zone for each terrace and dimming. If the system goes dark one evening, check the GFCI outlet, the breaker and the timer before calling.',
       },
       {
         title: 'Landscape Lighting Design in Fort Thomas',
@@ -35,7 +35,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Fort Thomas',
-        body: 'You get the flat price before work starts. Most systems run from a 12-volt transformer on a GFCI-protected outlet, mounted where snow won’t pile against it. On a slope, the cable is rated for direct burial and the splices are sealed. Line-voltage fixtures or a new circuit usually need a permit from the city’s General Services Department, with the inspection done by a state electrical inspector, and we pull the permit where one is needed.',
+        body: 'Most systems run from a 12-volt transformer on a GFCI-protected outlet, mounted where snow won’t pile against it. On a slope, the cable is rated for direct burial and the splices are sealed. Line-voltage fixtures or a new circuit usually need a permit from the city’s General Services Department, with the inspection done by a state electrical inspector, and we pull the permit where one is needed. Whichever setup your yard calls for, you get the flat price before work starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Landscape Lighting',

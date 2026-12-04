@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in South Fairmount',
-        body: 'Plugging in at your own wall means no circling for an open public charger and no standing around while someone else finishes. A Level 2 unit fills the battery far quicker than a household socket, so an overnight top-up has you ready by morning. Paying for power at home tends to beat public station prices, and many utilities offer cheaper off-peak rates if you charge late. In houses from the 1930s, the quieter win is safety, because a correctly sized breaker and new grounded wire stop an old circuit from cooking under a load it never expected. Buyers increasingly ask about chargers, too.',
+        body: 'Plugging in at your own wall means no circling for an open public charger and no standing around while someone else finishes. A Level 2 unit fills the battery far quicker than a household socket, so an overnight top-up has you ready by morning. Cost is in your favor as well, since paying for power at home tends to beat public station prices, and many utilities offer cheaper off-peak rates if you charge late. In houses from the 1930s, the quieter win is safety, because a correctly sized breaker and new grounded wire stop an old circuit from cooking under a load it never expected. And when the house goes on the market, a charger is one more thing buyers increasingly ask about.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in South Fairmount',
@@ -44,7 +44,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an EV charger installation cost in South Fairmount?',
-        a: 'It’s a flat figure we give after seeing the panel. The unit itself matters, as does the length of cable from the panel to your parking spot, and any panel work the house needs. Older houses here lean toward that last item more often. Financing is on offer.',
+        a: 'It’s a flat figure we give after seeing the panel, because three things set it: the unit itself, the length of cable from the panel to your parking spot, and any panel work the house needs. Older houses here lean toward that last item more often. Financing is on offer for whatever the total comes to.',
       },
       {
         q: 'How long does it take to install an EV charger in South Fairmount?',

@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Roselawn',
-        body: 'Almost every garage we rewire in Roselawn gets LED fixtures now. They pour out bright, steady light while drawing far less power than tubes or incandescent globes, barely warm up, and go years between swaps, a big plus for landlords juggling several houses. Shop-style strips belong over benches, slim panels over gym mats, and a utility light handles whatever corner holds paint cans. NOAA tallies roughly 100 nights yearly at or under freezing at CVG, so an unheated garage there wants fixtures certified for cold starts. Near 4000K looks crisp. Our sequence runs from your use, through layout and existing wire, to placement, mounting and testing against code.',
+        body: 'Almost every garage we rewire in Roselawn gets LED fixtures now. They pour out bright, steady light while drawing far less power than tubes or incandescent globes, barely warm up, and go years between swaps, a big plus for landlords juggling several houses. Shop-style strips belong over benches, slim panels over gym mats, and a utility light handles whatever corner holds paint cans. NOAA tallies roughly 100 nights yearly at or under freezing at CVG, so an unheated garage there wants fixtures certified for cold starts, and a color near 4000K looks crisp for that kind of work. Our sequence runs from your use, through layout and existing wire, to placement, mounting and testing against code.',
       },
       {
         title: 'Garage Lighting Layouts in Roselawn',
@@ -35,7 +35,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Roselawn',
-        body: 'Outdoors, sealed fixtures flanking the overhead door plus a sensor lamp near the side entry make the driveway readable after sunset. Garages now powering a freezer, treadmill and lamps together can overwhelm a 1960s circuit, so we run a fresh one where warranted and spell out its price beforehand. Inspection Bureau, Inc. (IBI) reviews and inspects Cincinnati electrical permits, and we file whatever permit your project requires.',
+        body: 'Outdoors, sealed fixtures flanking the overhead door plus a sensor lamp near the side entry make the driveway readable after sunset. Inside, the load matters as much as the light: garages now powering a freezer, treadmill and lamps together can overwhelm a 1960s circuit, so we run a fresh one where warranted and spell out its price beforehand. A new circuit brings paperwork, and since Inspection Bureau, Inc. (IBI) reviews and inspects Cincinnati electrical permits, we file whatever permit your project requires.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures would you put in my garage in Roselawn?',
-        a: 'Shop-style LED strips above a workbench, flat panels above gym flooring, each certified for cold starts when the garage goes unheated, in a neutral white. Integrated LED units contain no bulb, so once one eventually quits, you replace that entire fixture.',
+        a: 'We’d put shop-style LED strips above a workbench and flat panels above gym flooring, each certified for cold starts when the garage goes unheated, in a neutral white. Integrated LED units contain no bulb, so once one eventually quits, you replace that entire fixture.',
       },
     ],
   },

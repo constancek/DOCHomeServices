@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'Miamitown is mostly renters, so whoever owns the building normally orders a repipe. Census figures show about eight in ten households rent, and most units are in complexes of five or more apartments. Owners and property managers are who this page serves, and tenants seeing rusty water or recurring drips should tell management. Roughly a third of the housing predates 1940 and may still carry corroding galvanized risers, while the 1980s and 1990s complexes rarely do. We survey every reachable unit and quote the owner in writing.',
+    'Miamitown is mostly renters, so whoever owns the building normally orders a repipe. Census figures show about eight in ten households rent, and most units are in complexes of five or more apartments, which is why this page speaks to owners and property managers. Tenants seeing rusty water or recurring drips should tell management. Roughly a third of the housing predates 1940 and may still carry corroding galvanized risers, while the 1980s and 1990s complexes rarely do. We survey every reachable unit and quote the owner in writing.',
   commonIntro:
     'On the west bank of the Great Miami, apartment owners in Miamitown usually learn their supply piping is failing through these four complaints:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Miamitown',
-        body: 'Before recommending a scope, our plumbers check the main, the risers and the branch lines in each unit they can get into. Leaks spreading across apartments, heavy rust on the risers or obsolete material throughout make replacing the whole system the wiser long-term spend. A lone failing branch in an otherwise healthy building gets repaired by itself, and we say plainly which way the numbers lean. Renovating units between leases is an ideal window. The owner receives the scope and price in writing before anyone starts.',
+        body: 'Before recommending a scope, our plumbers check the main, the risers and the branch lines in every unit they can get into. Leaks spreading across apartments, heavy rust on the risers or obsolete material throughout make replacing the whole system the wiser long-term spend, since patching would only chase the next failure. A lone failing branch in an otherwise healthy building gets repaired by itself, and we say plainly which way the numbers lean. When a full repipe does make sense, renovating units between leases is an ideal window, because walls can be opened without working around tenants. The owner receives the scope and price in writing before anyone starts.',
       },
       {
         title: 'Living at Home During a Repipe in Miamitown',
-        body: 'Tenants stay put throughout. The crew works through one section of the building at a time, closing valves only briefly while new lines join in, with notices taped up beforehand. A small building takes a few days to a week depending on home size and unit count. Hallways and apartments get tidied as we go, and the owner receives progress updates at every stage.',
+        body: 'Tenants stay put throughout. The crew works through one section of the building at a time, closing valves only briefly while new lines join in, and notices go up beforehand so nobody is caught without water by surprise. A small building takes a few days to a week depending on home size and unit count. Hallways and apartments get tidied as we go, and the owner receives progress updates at every stage.',
       },
     ],
     whyTitle: 'Why Landlords in Miamitown Choose Us for Repiping',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Half the housing in Lockland was standing by 1944, by Census figures, and nearly as much predates 1940, which shows at the panel. Old boxes in Lockland are often crowded, so we settle where the protector lands by opening yours. Remodeled houses carry the pricier targets, like central air, a gas furnace’s control board and a modern fridge. Nothing gets quoted until we’ve seen the panel, you’ll hear it when a few good strips would do, and the price is locked before work.',
+    'Half the housing in Lockland was standing by 1944, by Census figures, and nearly as much predates 1940, which shows at the panel. Those old boxes are often crowded, so we settle where the protector lands by opening yours. Remodeled houses also carry the pricier targets worth guarding, like central air, a gas furnace’s control board and a modern fridge. Nothing gets quoted until we’ve seen the panel, you’ll hear it when a few good strips would do, and the price is locked before work.',
   commonIntro:
     'Lockland holds older single houses and a fair share of apartment buildings, and owners in both usually spot these first.',
   localFaqs: [
     {
       q: 'As a renter in Lockland, can I get a whole-home surge protector?',
-      a: 'You can raise it, but the owner or manager signs off and schedules it, since the device lives in their panel. Ohio law, ORC 5321.04, puts the landlord on the hook for keeping the electrical fixtures they provide in good and safe working order. We install surge protection, not leases. Your own strips are yours to buy.',
+      a: 'You can raise it, but the owner or manager signs off and schedules it, since the device lives in their panel. Ohio law, ORC 5321.04, puts the landlord on the hook for keeping the electrical fixtures they provide in good and safe working order. Plug-in strips for your own gear are a different matter and yours to buy. We install surge protection, not leases.',
     },
     {
       q: 'Will a surge device fit the cramped old panel in our house in Lockland?',
@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Lockland',
-        body: 'Lightning gets blamed, yet the steady damage comes from little jolts, the grid switching and big motors in the house starting and stopping over and over. Each one ages the electronics a bit, and eventually a furnace board or a TV quits without warning. A protector bolted into the panel bleeds that excess into the grounding system before a single branch circuit feels it. For a house in Lockland that gained central air or a new kitchen in a remodel, the expensive gear is shielded, the TVs and computers keep working longer, and a power spike has less chance to start a fire. Summer thunderstorms feel less tense.',
+        body: 'Lightning gets blamed, yet the steady damage comes from little jolts, the grid switching and big motors in the house starting and stopping over and over. Each one ages the electronics a bit, and eventually a furnace board or a TV quits without warning. A protector bolted into the panel bleeds that excess into the grounding system before a single branch circuit feels it. For a house in Lockland that gained central air or a new kitchen in a remodel, the expensive gear is shielded, the TVs and computers keep working longer, and a power spike has less chance to start a fire, which takes some of the worry out of summer thunderstorms.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Lockland',
@@ -48,7 +48,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Does a panel surge protector guard everything in a house in Lockland?',
-        a: 'Its real strength is the surge that comes down the utility wire into Lockland from grid switching or a strike close by, the one that fries several appliances in an afternoon. A jolt from your own furnace motor gets past it more easily, and the cable TV and network lines bypass it entirely. Strips by the electronics cover that.',
+        a: 'Its real strength is the surge that comes down the utility wire into Lockland from grid switching or a strike close by, the one that fries several appliances in an afternoon. A jolt from your own furnace motor gets past it more easily, and the cable TV and network lines bypass it entirely, so strips by the electronics still cover what the panel device misses.',
       },
       {
         q: 'Why can’t a handyman fit a surge protector in my panel?',

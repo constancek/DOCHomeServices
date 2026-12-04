@@ -4,7 +4,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
     'Much of Spring Grove Village is old housing, and more than half its homes predate 1940, by Census figures. In houses like that, the clay or cast-iron lateral has had generations for roots to find its joints, and the basement floor drain is the lowest opening, so it’s where sewage shows first. A smaller share of trouble comes from MSD’s main instead of your line, and our camera separates the two. You okay a written flat price before we touch the pipe.',
   emergencyParagraph:
-    'Bacteria ride along with sewage on a basement floor, so children and pets go upstairs. Pause every flush, shower and load. If it keeps coming in and the main shutoff is within safe reach, shut it. MSD asks to hear about a backup within 48 hours. Most backup calls get one of our plumbers that day.',
+    'Bacteria ride along with sewage on a basement floor, so children and pets go upstairs. Pause every flush, shower and load so nothing more drains toward the backup, and if it keeps coming in and the main shutoff is within safe reach, shut it. MSD asks to hear about a backup within 48 hours. Most backup calls get one of our plumbers that day.',
   commonIntro:
     'In the older houses of Spring Grove Village, a lateral on its way to closing usually sends one of these signals first.',
   localFaqs: [
@@ -41,7 +41,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Spring Grove Village',
-        body: 'On a pre-war lateral, the cable carves a path through the root ball and leaves the rest rooted in the joint, ready to regrow. So the line closes again on about the same timetable. Homeowners in Spring Grove Village who have paid for snaking on one line again and again were never given a diagnosis. The camera supplies one, plainly, on screen.',
+        body: 'On a pre-war lateral, the cable carves a path through the root ball but leaves the rest rooted in the joint, ready to regrow, so the line closes again on about the same timetable. Homeowners in Spring Grove Village who have paid for snaking on one line again and again were never given a diagnosis of why it keeps happening. The camera supplies one, plainly, on screen, showing the roots the cable left behind.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Sewer Backup Repair',

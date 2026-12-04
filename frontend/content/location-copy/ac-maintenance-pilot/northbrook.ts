@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook, in Colerain Township, was mostly built in the 1960s and 1970s; Census figures put the median house at 1970. Houses from that era usually had ductwork from the start, so a tune-up here is mostly routine work on a condenser by the patio and a coil over the furnace. The apartment buildings are booked through their managers. We still check how well air reaches the end rooms. You agree to a flat price first, and a healthy AC gets left as is.',
+    'Northbrook, in Colerain Township, was mostly built in the 1960s and 1970s, and Census figures put the median house at 1970. Houses from that era usually had ductwork from the start, so a tune-up here is mostly routine work on a condenser by the patio and a coil over the furnace. Even with ducts that were planned in, we still check how well air reaches the end rooms, since those sit farthest from the blower. In the apartment buildings, the visit is booked through the manager. Either way, you agree to a flat price first, and a healthy AC gets left as is.',
   commonIntro:
     'Across the 1960s and 1970s streets of Northbrook, a spring tune-up usually starts with one of these.',
   localFaqs: [
     {
       q: 'Our house in Northbrook has a heat pump. Does it need more than a spring tune-up?',
-      a: 'It does. By Census figures, electricity is the heating fuel for 35.7% of homes here, though that count lumps heat pumps in with electric furnaces and baseboard. Since your unit works summer and winter, book it twice. The autumn trip is for the heating side, where we prove the reversing valve shifts and the defrost board does its job.',
+      a: 'It does. Since your unit works summer and winter, it needs two visits a year rather than one, and you are far from alone in that: by Census figures, electricity is the heating fuel for 35.7% of homes here, though that count lumps heat pumps in with electric furnaces and baseboard. Spring covers cooling, and the autumn trip is for the heating side, where we prove the reversing valve shifts and the defrost board does its job.',
     },
     {
       q: 'Will a permit or zoning certificate be needed for AC work in Northbrook?',
@@ -31,7 +31,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one when the system’s history is a blank, after you’ve moved in, when the drain pan holds standing water, when a new buzz or rattle starts, or when the top floor lags behind. Managers with several apartments can do a whole building in one spring round. It isn’t money well spent on an AC that had a full service last year and runs right. Nor will it rescue a system that already blows warm or ices up; book AC Repair for that. If we’ve recommended replacing it, keep the cash for AC Installation & Replacement. Window units go without.',
+        body: 'Book one when the system’s history is a blank, after you’ve moved in, when the drain pan holds standing water, when a new buzz or rattle starts, or when the top floor lags behind. Managers with several apartments can do a whole building in one spring round. It isn’t money well spent on an AC that had a full service last year and runs right. Nor will it rescue a system that already blows warm or ices up; book AC Repair for that. If we’ve recommended replacing it, keep the cash for AC Installation & Replacement. Window units don’t get this service at all.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Northbrook',
@@ -40,7 +40,7 @@ export const northbrook: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northbrook Book AC Maintenance With Us',
     whyParagraph:
-      'Much of our spring work in Northbrook is heat pumps and 1970s patio condensers. Each technician holds a license and insurance, each hire clears a background check and drug test, and prices come before work.',
+      'Much of our spring work in Northbrook is heat pumps and 1970s patio condensers, and the people sent to do it are vetted: each technician holds a license and insurance, and each hire clears a background check and drug test. You also see the price before any work starts.',
     sharedFaqs: [
       {
         q: 'How is the price of an AC tune-up set in Northbrook?',

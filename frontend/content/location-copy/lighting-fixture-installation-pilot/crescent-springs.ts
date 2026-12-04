@@ -31,11 +31,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Crescent Springs',
-        body: 'A chandelier or other weighty piece belongs on a box listed for that weight, and anything that includes a fan calls for a fan-listed box. In condo ceilings, the builder often fitted a box meant for a modest light, so a bigger fixture can mean swapping it. The handful of older homes in Crescent Springs can be missing a ceiling ground, which some fixtures require first. Putting a light where none existed takes new cable, a switch where it makes sense and a permit in most places here. That permit is ours to pull.',
+        body: 'A chandelier or other weighty piece belongs on a box listed for that weight, and anything that includes a fan calls for a fan-listed box. In condo ceilings, the builder often fitted a box meant for a modest light, so a bigger fixture can mean swapping it. The handful of older homes in Crescent Springs can be missing a ceiling ground, which some fixtures require first. Putting a light where none existed takes new cable, a switch where it makes sense and a permit in most places here, and that permit is ours to pull.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Crescent Springs',
-        body: 'Almost every fixture now is built for LED bulbs, which keep the light even, trim the electric bill, stay cool and go a long while between changes. In an island kitchen in Crescent Springs, overhead lights carry the room while pendants drop over the counter. Put the bathroom light at the mirror, the dining light over the table, and layer a living room with a ceiling fixture plus lamps.',
+        body: 'Almost every fixture now is built for LED bulbs, which keep the light even, trim the electric bill, stay cool and go a long while between changes. With the bulbs settled, the real question is where each fixture goes. In an island kitchen in Crescent Springs, overhead lights carry the room while pendants drop over the counter. The bathroom light belongs at the mirror and the dining light over the table, and a living room works best layered, with a ceiling fixture plus lamps.',
       },
     ],
     whyTitle: 'Why Condo Owners and Landlords in Crescent Springs Choose Us for Light Fixtures',

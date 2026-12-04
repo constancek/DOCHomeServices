@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Most Cold Spring AC repairs are worn parts on systems that still have years left, because the homes are young. Census figures show 47.5% of homes built in 2000 or later. Heat is split almost evenly between gas and electric, so heat pumps that also run all winter are common. Townhouses make up a good share of homes, and with neighbors on both sides they heat up fast. Nearly every home is owner-occupied. We find the failed part and you approve the price before any repair.',
+    'Most Cold Spring AC repairs are worn parts on systems that still have years left, because the homes are young: Census figures show 47.5% of homes built in 2000 or later. Heat is split almost evenly between gas and electric, so heat pumps that also run all winter are common. Townhouses make up a good share of homes, and with neighbors on both sides they heat up fast once the cooling quits. Nearly every home is owner-occupied, so the person who calls is usually the one deciding, and we find the failed part and you approve the price before any repair.',
   emergencyParagraph:
-    'Townhouses with neighbors on both sides trap heat once the cooling quits, and Cold Spring has plenty of them. National Weather Service normals for CVG show about 21 afternoons a year reaching 90. Split systems and heat pumps here get fixed the same day on most calls, and Saturday and Sunday visits are included.',
+    'Townhouses with neighbors on both sides trap heat once the cooling quits, and Cold Spring has plenty of them, in a climate where National Weather Service normals for CVG show about 21 afternoons a year reaching 90. Split systems and heat pumps here get fixed the same day on most calls, and Saturday and Sunday visits are included.',
   commonIntro:
     'Because half of Cold Spring’s homes went up after 1999, the repairs here are mostly wear parts on mid-life equipment. Here’s what we see:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const coldSpring: LocationServiceCopy = {
     ],
     whyTitle: 'Why Cold Spring Homeowners Call Us',
     whyParagraph:
-      'With nearly every Cold Spring home owner occupied, we mostly talk to the person paying. You see a flat price before work, and if a fix isn’t worth it on your system, we say so plainly.',
+      'Nearly every home in Cold Spring is owner occupied, so the person we talk to is usually the one paying for the repair. You see a flat price before work starts, and if a fix isn’t worth it on your system, we tell you so plainly.',
     sharedFaqs: [
       {
         q: 'What will a Cold Spring AC repair cost?',

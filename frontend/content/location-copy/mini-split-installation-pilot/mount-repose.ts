@@ -40,11 +40,11 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Added rooms and finished basements in Miami Township are exactly what a ductless head handles well. Technicians are licensed, insured and background-checked, no Saturday job costs extra, and we’ve been family owned since 1993.',
+      'Added rooms and finished basements in Miami Township are exactly what a ductless head handles well, and the people installing yours are licensed, insured and background-checked technicians. We’ve been family owned since 1993, and a Saturday job costs no more than a weekday one.',
     sharedFaqs: [
       {
         q: 'What should I budget for a mini-split in Mount Repose?',
-        a: 'Seeing the space comes first, and then a single flat figure lands in front of you to approve. Head count, one zone or more, how far refrigerant lines travel, electrical work, the condenser’s mounting and how hard the room is to reach all tip it. Financing is on the table as well.',
+        a: 'It starts with seeing the space, and then a single flat figure lands in front of you to approve. The number of heads, one zone or more, how far the refrigerant lines travel, electrical work, the condenser’s mounting and how hard the room is to reach all tip it one way or the other. Financing is on the table as well.',
       },
       {
         q: 'How long does a mini-split installation take in Mount Repose?',

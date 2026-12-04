@@ -27,15 +27,15 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Moscow',
-        body: 'Houses this old were wired for a bulb per room, so corners sulk and counters sit in shade. Lamps everywhere, or a fixture that throws harsh light straight down, point toward a planned layout. Gaps settle it. Downlights set sparse leave murky bands; packed close, they flatten everything. We put light where you read, cook and walk. The visit studies plaster and framing, chooses shallow housings, then wires, hangs and switches on each can. If an existing light dies, try a fresh bulb, the wall switch and the breaker, and confirm any dimmer is LED-compatible.',
+        body: 'Houses this old were wired for a bulb per room, so corners sulk and counters sit in shade. If you’ve ended up with lamps everywhere, or a fixture that throws harsh light straight down, that points toward a planned layout, and the gaps between cans decide whether it works. Downlights set sparse leave murky bands, while packed close they flatten everything, so we put light where you read, cook and walk. The visit studies plaster and framing, chooses shallow housings, then wires, hangs and switches on each can. If an existing light dies, try a fresh bulb, the wall switch and the breaker, and confirm any dimmer is LED-compatible.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Moscow',
-        body: 'Thin plaster cavities beneath upper floors are normal along the river, so housings get picked to fit what little room exists. Wherever an attic holds insulation, anything buried in it must be insulation-contact listed. A ceiling acting as a fire barrier stays one through housing choice. Additional cans typically need their own run to the panel, or at least a load tally on the old circuit, and original cable stays shielded as we go. A ceiling already opened during repairs is simplest. We pull the permit where one is needed.',
+        body: 'Thin plaster cavities beneath upper floors are normal along the river, so housings get picked to fit what little room exists. Where an attic above holds insulation, anything buried in it must be insulation-contact listed, and a ceiling acting as a fire barrier stays one through the housing we choose. The wiring gets the same care: additional cans typically need their own run to the panel, or at least a load tally on the old circuit, and original cable stays shielded as we go. A ceiling already opened during repairs is simplest, since the joists are right there. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Moscow',
-        body: 'In a small prewar kitchen, LED cans throw clear light across the counters. Bathrooms take housings listed for steam. Upstairs rooms under a low roof slope gain brightness with nothing dangling at head height, and a front parlor no longer depends on one bulb and a lamp. LEDs last years between changes and draw much less power than older bulbs.',
+        body: 'In a small prewar kitchen, LED cans throw clear light across the counters, and in the bathroom we use housings listed for steam. Upstairs rooms under a low roof slope gain brightness with nothing dangling at head height, and a front parlor no longer depends on one bulb and a lamp. Across all of those rooms, the LEDs last years between changes and draw much less power than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much do recessed lights cost for an older house in Moscow?',
-        a: 'After the layout sketch, you get one flat figure. Can count, how we reach above old plaster and the wire run to your panel shape it, and a ceiling already open for repairs costs less than intact plaster. Financing helps qualifying homeowners.',
+        a: 'You get one flat figure once the layout sketch is done. It is shaped by how many cans go in, how we reach the space above old plaster and the wire run back to your panel, and a ceiling already open for repairs costs less than intact plaster because there is less to cut and patch. Financing helps qualifying homeowners spread the cost.',
       },
       {
         q: 'Are downlights suitable over a tub in Moscow?',

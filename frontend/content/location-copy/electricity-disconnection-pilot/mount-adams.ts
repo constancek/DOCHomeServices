@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Scorched plastic around the meter is a familiar sight on a cut service in Mount Adams, and the utility keeps it dark until a licensed electrician swaps that socket and an inspector approves it. Half the homes on this hill date from 1939 or before, per Census figures, and two in every three are let to tenants, mostly in doubles and small apartment buildings. Decades of heat cook those sockets, and the grounding beside them seldom meets today’s code. Our written number comes after the fault is traced.',
   emergencyParagraph:
-    'A cut service lets the house go cold while the sump pump sits idle, and costs climb daily. Keep everyone clear of a meter box that has peeled off the brick. Where a wire is down, ring 911, then Duke Energy Ohio. An electrician gets to most of these calls the day you phone, Saturdays and Sundays included.',
+    'A cut service lets the house go cold while the sump pump sits idle, and the costs climb for as long as it stays off. Until it’s fixed, keep everyone clear of a meter box that has peeled off the brick, and where a wire is down, ring 911, then Duke Energy Ohio. An electrician gets to most of these calls the day you phone, Saturdays and Sundays included.',
   commonIntro:
     'On the hill in Mount Adams, where doubles and small apartment buildings outnumber detached houses, these are the faults we find behind a cut service:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mount Adams',
-        body: 'In 2017 two houses on Baum Street were ordered vacated after a neighbour’s dig brought a wall down, and any home here that sits empty for a long stretch earns a careful look before power returns. A brief inspection may clear it, or the panel may need replacing, and we say which once we’ve seen it. Putting back old gear carries the same labour and paperwork as a modern service sized for the house, so we price both.',
+        body: 'In 2017 two houses on Baum Street were ordered vacated after a neighbor’s dig brought a wall down, and with that history, any home here that sits empty for a long stretch earns a careful look before power returns. A brief inspection may clear it, or the panel may need replacing, and we say which once we’ve seen it. Since putting back old gear carries the same labor and paperwork as a modern service sized for the house, we price both.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Adams Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will it cost to fix a disconnected service in Mount Adams?',
-        a: 'What failed sets the figure. A burned socket on a double is a modest job next to a full new service. You approve one flat written number after we diagnose and before any tool comes out, and utility charges are billed by them, never by us. Qualifying homeowners can finance.',
+        a: 'What failed sets the figure, and a burned socket on a double is a modest job next to a full new service. Once we diagnose, you approve one flat written number before any tool comes out. Utility charges are billed by them, never by us, and qualifying homeowners can finance.',
       },
       {
         q: 'How many days will my house in Mount Adams sit without power?',

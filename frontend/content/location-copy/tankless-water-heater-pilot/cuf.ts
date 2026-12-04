@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'CUF is a rental neighborhood: Census figures show 84.5% of occupied homes are rented, so most tankless questions here come from owners with several units. Housing is mixed. About 42.3% predates 1940, mostly in Fairview and western Clifton Heights, where a unit needs a vent of its own and often a larger gas line. Larger 1970s buildings put heaters in tight closets, and an electric model can outrun the panel. Tenants report problems; owners decide on a switch. Every job is priced before we begin.',
+    'CUF is a rental neighborhood: Census figures show 84.5% of occupied homes are rented, so most tankless questions here come from owners with several units. The housing is mixed, and that shapes each install. About 42.3% predates 1940, mostly in Fairview and western Clifton Heights, where a unit needs a vent of its own and often a larger gas line, while larger 1970s buildings put heaters in tight closets, where an electric model can outrun the panel. Tenants report problems, but owners decide on a switch, and every job is priced before we begin.',
   emergencyParagraph:
-    'Leak at a closet unit: close its cold supply, then gas or breaker. Gas smell in the hall: everybody to the sidewalk, no light switches, the gas company phoned from there. Carbon monoxide alarm: the apartment empties first. A student flat with a sick roommate and no hot water still gets priority. Same day on most calls, weekends included.',
+    'If a closet unit is leaking, close its cold supply first, then shut off the gas or the breaker. If you smell gas in the hall, get everybody out to the sidewalk without touching light switches and phone the gas company from there. When a carbon monoxide alarm sounds, the apartment empties before anything else. A student flat with a sick roommate and no hot water still gets priority, and most calls are seen the same day, weekends included.',
   commonIntro:
     'Landlords and managers in CUF usually call us about tankless units for one of these reasons:',
   localFaqs: [
     {
       q: 'I rent near UC and my tankless heater keeps going cold. What do I do?',
-      a: 'Message your landlord or manager in writing; booking the repair is on them. In Ohio, ORC 5321.04 (A)(4) and (A)(6) say an owner keeps the appliances they supply safe and working and provides reasonable hot water. We install and fix tankless water heaters, not leases. A tenant can safely rinse the little inlet screen, nothing more.',
+      a: 'Message your landlord or manager in writing, because booking the repair is on them. In Ohio, ORC 5321.04 (A)(4) and (A)(6) say an owner keeps the appliances they supply safe and working and provides reasonable hot water. We install and fix tankless water heaters, not leases, so the owner arranges our visit. Until then, a tenant can safely rinse the little inlet screen, nothing more.',
     },
     {
       q: 'Can one visit cover tankless units across a building in CUF?',
-      a: 'Yes. We go door to door, descaling and testing, then leave the owner a sheet of what each heater needs. Every repair is priced alone, so the urgent ones get done today and others can wait. New installs are permitted through the City of Cincinnati Department of Buildings & Inspections.',
+      a: 'Yes. We go door to door, descaling and testing, then leave the owner a sheet of what each heater needs. Every repair is priced alone, so the urgent ones get done today and others can wait. Where a unit needs replacing rather than repair, the new install is permitted through the City of Cincinnati Department of Buildings & Inspections.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in CUF, and When You Don’t Need It',
-        body: 'Plenty of cold-shower texts from tenants in CUF trace to something small. The gas handle may be off or the breaker tripped. Gas tankless units run on household current too, so a kicked-out plug, a GFCI in the closet or a power blip leaves them silent. The cold-inlet screen gathers grit and rinses clean. A bathroom sink turned on gently may not pass enough water to fire the burner, and a short cold stretch when the next roommate starts is normal. Owners need us for codes that return, water that won’t hold heat, units cutting out mid-shower, ignition faults, scale or leaks. We price repair against replacement.',
+        body: 'Plenty of cold-shower texts from tenants in CUF trace to something small, like a gas handle turned off or a tripped breaker. Gas tankless units run on household current too, so a kicked-out plug, a GFCI in the closet or a power blip leaves them silent even with the gas on. If flow drops, the cold-inlet screen may have gathered grit, and it rinses clean. A bathroom sink turned on gently may not pass enough water to fire the burner, and a short cold stretch when the next roommate starts is normal. Owners need us for codes that return, water that won’t hold heat, units cutting out mid-shower, ignition faults, scale or leaks, and on those calls we price repair against replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in CUF',
@@ -42,11 +42,11 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Property Managers in CUF Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our tankless work in CUF comes from owners running several rental units, old and new. Background checks and drug tests on every employee, licensed and insured technicians, and flat prices the owner approves first.',
+      'Most of our tankless work in CUF comes from owners running several rental units, old and new. Every employee passes a background check and a drug test, our technicians are licensed and insured, and the owner approves a flat price before we start.',
     sharedFaqs: [
       {
         q: 'How do you price tankless work for rentals in CUF?',
-        a: 'Per unit, as a set number agreed before we start. Fuel type matters, and so does whether the gas piping, exhaust or electrical panel needs an upgrade and where the heater will hang. A closet in a 1970s block runs cheaper than a basement in an old Fairview house.',
+        a: 'Per unit, as a set number agreed before we start. That number depends on the fuel type, on whether the gas piping, exhaust or electrical panel needs an upgrade, and on where the heater will hang, which is why a closet in a 1970s block runs cheaper than a basement in an old Fairview house.',
       },
       {
         q: 'Should a landlord switch rental units to tankless?',

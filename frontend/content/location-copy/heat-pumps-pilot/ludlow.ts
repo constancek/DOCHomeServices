@@ -18,7 +18,7 @@ export const ludlow: LocationServiceCopy = {
     },
     {
       q: 'My Ludlow house has a gas furnace and a heat pump. Which one should be running?',
-      a: 'On milder days the outdoor unit ought to be doing the heating, with the gas burner lighting only in hard freezes. A furnace firing daily all winter, beside a silent outdoor unit, suggests a thermostat set wrong or a fault in the heat pump. The house stays warm, so book at your convenience; just expect higher gas use meanwhile.',
+      a: 'On milder days the outdoor unit ought to be doing the heating, with the gas burner lighting only in hard freezes. A furnace firing daily all winter, beside a silent outdoor unit, suggests a thermostat set wrong or a fault in the heat pump. The house stays warm in the meantime, so book at your convenience, but expect higher gas use until it\'s fixed.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Ludlow no-heat calls turn out to need no technician. Look at the thermostat display; someone may have flipped it to cool in October and never switched back. A filter you can’t see light through is choking the airflow, so replace it. Heat pumps run on two circuits, the outside unit and the inside blower, and either breaker can trip on its own. Rake leaves and snow off the outdoor cabinet. Vapor rising off it, with the fan stopped briefly, is defrost. Once heat returns, you’re done. Ice that never melts off the coil, or a grinding sound, means book us. You approve every price first.',
+        body: 'Plenty of Ludlow no-heat calls turn out to need no technician. Start at the thermostat display, since someone may have flipped it to cool in October and never switched back. Then pull the filter, and if you can’t see light through it, it’s choking the airflow and should be replaced. Heat pumps run on two circuits, the outside unit and the inside blower, and either breaker can trip on its own, so check both. Outside, rake leaves and snow off the cabinet; vapor rising off it with the fan stopped briefly is just defrost. Once heat returns, you’re done. Ice that never melts off the coil, or a grinding sound, means book us, and you approve every price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Ludlow?',
@@ -54,7 +54,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why does my Ludlow heat pump blow cool air in winter?',
-        a: 'If your Ludlow house also has a gas furnace, you’re used to hot air, and a heat pump’s steady, lower-temperature output feels weak by comparison. That’s how it works. Truly cold air while the outdoor coil is buried in ice, or the outside fan is still, is a fault worth a visit.',
+        a: 'If your house in Ludlow also has a gas furnace, you’re used to hot air, and a heat pump’s steady, lower-temperature output feels weak by comparison. That’s simply how a heat pump works. Truly cold air while the outdoor coil is buried in ice, or while the outside fan is still, is a different matter and a fault worth a visit.',
       },
     ],
   },

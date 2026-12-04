@@ -35,7 +35,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Goshen?',
-        body: 'What turns up during the visit decides it, not the year the house went up. Tight terminals, a dead breaker or a missing GFCI are fixes. Fuse boxes, and panels too small or heat-damaged, get a replacement price. When cloth-covered or knob-and-tube runs reach most rooms of an older Goshen house, rewiring gets quoted beside the patch-by-patch cost. Township homes from the 1980s on seldom go beyond small fixes. Who does the work is your call, with the report in hand. We arrange permits when they apply.',
+        body: 'What turns up during the visit decides it, not the year the house went up. Tight terminals, a dead breaker or a missing GFCI are fixes, while fuse boxes and panels too small or heat-damaged get a replacement price. When cloth-covered or knob-and-tube runs reach most rooms of an older Goshen house, rewiring gets quoted beside the patch-by-patch cost, though township homes from the 1980s on seldom go beyond small fixes. With the report in hand, who does the work is your call, and we arrange permits when they apply.',
       },
     ],
     whyTitle: 'Why Goshen Homeowners Call Us',
@@ -48,7 +48,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'What does a Goshen inspection cover?',
-        a: 'Breakers or fuses in the panel, the ground and bond connections, outlets along with their shock and arc-fault protection, exposed wiring in a basement, crawlspace or attic, and power to hard-wired smoke detectors. Each finding is written down next to what we’d suggest doing about it.',
+        a: 'It covers the breakers or fuses in the panel, the ground and bond connections, outlets along with their shock and arc-fault protection, exposed wiring in a basement, crawlspace or attic, and power to hard-wired smoke detectors. Each finding is written down next to what we’d suggest doing about it.',
       },
       {
         q: 'Do I have to hire you for the repairs?',

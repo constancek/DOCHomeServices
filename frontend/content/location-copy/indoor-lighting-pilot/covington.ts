@@ -35,7 +35,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Covington',
-        body: 'Older fixtures in Covington still often run inefficient bulbs. LED fixtures draw less electricity and last longer, which helps in a kitchen or front room lit every evening and in the shared halls of a small building. Lighter upkeep matters to landlords with several units. We choose LED fixtures that keep an older house’s character or give it a fresh look, as you prefer.',
+        body: 'Older fixtures in Covington still often run inefficient bulbs. LED fixtures draw less electricity and last longer, which adds up in a kitchen or front room lit every evening and in the shared halls of a small building where lights burn for hours. Fewer bulb changes also matter to landlords with several units to keep up. The fixtures themselves can go either way, and we choose LED fixtures that keep an older house’s character or give it a fresh look, as you prefer.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor lighting installation cost in Covington?',
-        a: 'In Covington, four things set the quote, the fixtures, what the boxes need, whether a room wants new wiring or its own circuit, and how many rooms are on the list. It’s one flat rate, settled before work begins, with financing for homeowners who qualify.',
+        a: 'In Covington, four things set the quote, which are the fixtures, what the boxes need, whether a room wants new wiring or its own circuit, and how many rooms are on the list. We add those up into one flat rate, settled before work begins, and homeowners who qualify can spread it out with financing.',
       },
       {
         q: 'How do I choose lighting for each room of an older house?',

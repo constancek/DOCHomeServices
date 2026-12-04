@@ -37,7 +37,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Newtonsville',
-        body: 'Once a changeover lateral has had a season to settle, a video look confirms the trench held its grade. Older houses outside the old village merit one every couple of years, plus before a sale and after a backup that repeats. Clay tends to give 50 to 60 years and cast iron 50 to 75 years, while PVC outlasts both. Occasional cleanouts strip soap and grease before they crust on the pipe walls.',
+        body: 'Once a changeover lateral has had a season to settle, a video look confirms the trench held its grade. After that, older houses outside the old village merit a camera check every couple of years, plus one before a sale and another after a backup that repeats, because the pipe material sets how long a line can be expected to last. Clay tends to give 50 to 60 years and cast iron 50 to 75 years, while PVC outlasts both. Between those checks, occasional cleanouts strip soap and grease before they crust on the pipe walls and start narrowing the line.',
       },
     ],
     whyTitle: 'Why Owners in Newtonsville Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'What should I budget for sewer work around Newtonsville?',
-        a: 'It hinges on what broke and how many lengths are involved, neither of which anyone can see over the phone. After the video we write up one flat figure, and digging waits for your signature. For a full new lateral or a changeover, financing with a quick application spreads the outlay.',
+        a: 'It hinges on what broke and how many lengths are involved, and neither can be seen over the phone, so the camera goes in first. After the video we write up one flat figure, and digging waits for your signature. For a full new lateral or a changeover, financing with a quick application spreads the outlay.',
       },
       {
         q: 'Do tree roots damage sewer lines around Newtonsville?',

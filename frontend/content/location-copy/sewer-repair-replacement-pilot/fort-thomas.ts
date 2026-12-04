@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'In Fort Thomas, much of the sewer pipe is cast iron or clay that has carried waste for the better part of a century. Census figures put the median home at 1955 and close to a third at 1939 or earlier, and about seven in ten are detached houses with their own run down to the street. Pipe that old rusts through, admits roots and settles. Nothing gets dug until you have seen the footage and signed a fixed price in writing.',
+    'In Fort Thomas, much of the sewer pipe is cast iron or clay that has carried waste for the better part of a century. Census figures put the median home at 1955 and close to a third at 1939 or earlier, and about seven in ten are detached houses with their own run down to the street. Pipe that old rusts through, admits roots and settles, and since each of those calls for a different fix, nothing gets dug until you have seen the footage and signed a fixed price in writing.',
   emergencyParagraph:
-    'Dirty water pooling on the basement floor in Fort Thomas means the lateral has quit. Babies, young children and anyone with poor immune defenses should be kept well away. Hold off on showers, flushing and the washer until the pipe runs free. Most of these calls in our area get a plumber that same day, weekends treated the same.',
+    'Dirty water pooling on the basement floor in Fort Thomas means the lateral has quit, and babies, young children and anyone with poor immune defenses should be kept well away from it. Anything that drains will only add to the pool, so hold off on showers, flushing and the washer until the pipe runs free. Most of these calls in our area get a plumber that same day, weekends treated the same.',
   commonIntro:
     'Beneath the older houses of Fort Thomas, a worn-out lateral usually announces itself in one of these four ways.',
   localFaqs: [

@@ -27,7 +27,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Wetherington',
-        body: 'Age of the house tells us little in Wetherington, since every home is newer than 1980. The fan itself decides it. When its housing is screwed tight to the joist and the duct leaves the house, a worn motor, a loose wire nut or a flaky switch can be swapped. When the original unit was too weak for the bathroom from the start, or its duct quits in the attic, we put in a correctly sized fan and run it outside. That helps keep mold off the ceiling. Our electrician weighs airflow, venting, safety and price and gives you one recommendation.',
+        body: 'Age of the house tells us little in Wetherington, since every home is newer than 1980, so the fan itself decides it. When its housing is screwed tight to the joist and the duct leaves the house, a worn motor, a loose wire nut or a flaky switch can be swapped. When the original unit was too weak for the bathroom from the start, or its duct quits in the attic, we put in a correctly sized fan and run it outside, which helps keep mold off the ceiling because the damp air finally leaves the house. Our electrician weighs airflow, venting, safety and price and gives you one recommendation.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Wetherington',
@@ -40,7 +40,7 @@ export const wetherington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before quoting, our licensed electricians measure what the fan pulls and find where its duct ends. A fan with life left gets fixed. A replacement is wired to code and ducted outdoors, for a figure you sign off on first.',
+      'Before quoting, our licensed electricians measure what the fan pulls and find where its duct ends. A fan with life left gets fixed rather than replaced, and a replacement is wired to code and ducted outdoors, for a figure you sign off on first.',
     sharedFaqs: [
       {
         q: 'What decides the price of a new bath fan in Wetherington?',

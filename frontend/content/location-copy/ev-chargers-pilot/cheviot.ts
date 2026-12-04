@@ -12,7 +12,7 @@ export const cheviot: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Cheviot get a Level 2 charger?',
-      a: 'Only with the owner’s written OK, and the owner sets up the job with us, not the tenant. Close to half the households in town rent, so this question comes up a lot. We put in chargers, and lease questions stay between you and whoever owns the house.',
+      a: 'Only with the owner’s written OK, and the owner sets up the job with us, not the tenant. The question comes up a lot here, since close to half the households in town rent. We put in chargers, and lease questions stay between you and whoever owns the house.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Cheviot',
-        body: 'Plugged into a Level 2 unit overnight in Cheviot, a car goes from low to full long before the alarm, where the slow cord would leave it short. That means more range on each charge and fewer mornings stuck waiting. Power at home often beats the bill at a public charger, and many utilities price off-peak electricity lower, which suits plugging in after the late news. Nobody queues behind a stranger for a turn. Correct breaker sizing, wire gauge and grounding stop the circuit from cooking an older panel, and a charger already on the wall leaves a future buyer one less project.',
+        body: 'Plugged into a Level 2 unit overnight in Cheviot, a car goes from low to full long before the alarm, where the slow cord would leave it short. That means more range on each charge, fewer mornings stuck waiting and no queuing behind a stranger for a turn at a public charger. Power at home often beats the bill there anyway, and many utilities price off-peak electricity lower, which suits plugging in after the late news. Correct breaker sizing, wire gauge and grounding stop the circuit from cooking an older panel, and a charger already on the wall leaves a future buyer one less project.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Cheviot',

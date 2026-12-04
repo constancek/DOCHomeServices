@@ -27,11 +27,11 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, a Level 2 unit fills a battery much sooner than a household socket ever could, so a charge goes further and the car spends less of the week parked. Plug in after supper and the morning drive is covered, with no detour to a public plug. Electricity at home generally costs less than public stations, and plenty of utilities discount off-peak power, which suits late charging. When breaker, wire and ground are sized by a licensed electrician, nothing overheats or strains an old panel. Future buyers increasingly treat a charger already in place as a selling point.',
+        body: 'In Columbia-Tusculum, a Level 2 unit fills a battery much sooner than a household socket ever could, so a charge goes further and the car spends less of the week parked. Plug in after supper and the morning drive is covered, with no detour to a public plug. Electricity at home generally costs less than public stations, and plenty of utilities discount off-peak power, which suits late charging. When breaker, wire and ground are sized by a licensed electrician, nothing overheats or strains an old panel. And when the house is eventually sold, buyers increasingly treat a charger already in place as a selling point.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Columbia-Tusculum',
-        body: 'Some owners in Columbia-Tusculum can stay on the portable cord, and we’ll tell you when that’s you. Short trips and a sound outlet near where the car sleeps are the recipe. That cord draws ordinary 120-volt power and adds just a few miles per hour of charging. Two EVs, a long commute or heavy daily use usually calls for Level 2 on a separate 240-volt line. Find out whether the cord’s outlet shares a breaker, keep extension cords out entirely, and stop using worn or warm outlets. With street parking, a home charger generally isn’t workable.',
+        body: 'Some owners in Columbia-Tusculum can stay on the portable cord, and we’ll tell you when that’s you. Short trips and a sound outlet near where the car sleeps are the recipe, because that cord draws ordinary 120-volt power and adds just a few miles per hour of charging. Two EVs, a long commute or heavy daily use usually calls for Level 2 on a separate 240-volt line. If you stay on the cord, find out whether its outlet shares a breaker, keep extension cords out entirely, and stop using worn or warm outlets. With street parking, a home charger generally isn’t workable.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Columbia-Tusculum',

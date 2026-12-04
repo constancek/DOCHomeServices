@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue is one of the older towns we cover, and that is why boilers still turn up here. Census figures put the median home at 1938, with 63.7% of homes built in 1939 or earlier and barely any built since 2010. Plenty of those houses were piped for radiators from the start, and most homes here heat with gas. Typical calls are a boiler that will not hold pressure, a noisy pump or upstairs rooms that never warm up. You get a firm price before we touch anything.',
+    'Bellevue is one of the older towns we cover, and that is why boilers still turn up here. Census figures put the median home at 1938, with 63.7% of homes built in 1939 or earlier and barely any built since 2010. Plenty of those houses were piped for radiators from the start, and most homes here heat with gas, so the old systems have stayed in service. Typical calls are a boiler that will not hold pressure, a noisy pump or upstairs rooms that never warm up. Whichever it is, you get a firm price before we touch anything.',
   emergencyParagraph:
     'The area sees about 100 nights a year at or below freezing (NOAA normals, CVG station), so a boiler that stops in midwinter is not something to wait out. Babies, older relatives and anyone who is unwell feel it first, and radiator pipes can suffer in a hard freeze. Most no-heat calls are answered the same day, including weekends.',
   commonIntro:
@@ -29,11 +29,11 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Three checks and a gauge reading clear up a fair number of Bellevue calls. Is the thermostat set to heat and above room temperature, and is the boiler switch on? Then open the bleed valve on any radiator that is cold up top, and close it once water comes out. On a hot water boiler, look at the gauge afterward and refill if it reads low. Heat back on means you don’t need us. Book us if the pressure sinks again, water collects under a valve, the flame looks yellow or the boiler shows a lockout code. A carbon monoxide alarm means everyone out, then call 911.',
+        body: 'Three checks and a gauge reading clear up a fair number of Bellevue calls. First, make sure the thermostat is set to heat and above room temperature, and that the boiler switch is on. Next, open the bleed valve on any radiator that is cold up top and close it once water comes out, since trapped air is what keeps that top section cold. Bleeding a hot water boiler lets some pressure go, so look at the gauge afterward and refill if it reads low. Heat back on means you don’t need us. Book us if the pressure sinks again, water collects under a valve, the flame looks yellow or the boiler shows a lockout code. A carbon monoxide alarm means everyone out, then call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Bellevue?',
-        body: 'The boiler’s own condition decides this, and a Bellevue house from 1938 may hold a fairly new boiler or a very old one. Check the label for the install date. Circulators, relief valves, igniters and expansion tanks are parts we replace and move on. A cracked section, a leaking vessel, or a boiler that needs a repair every winter is when we quote replacement alongside the fix, with financing if it helps. To avoid most of that, book a 60 to 90 minute service each fall: we test pressure and safety controls, check the burner and venting, and bleed the system.',
+        body: 'The boiler’s own condition decides this, and a house in Bellevue from 1938 may hold a fairly new boiler or a very old one, so check the label for the install date. Circulators, relief valves, igniters and expansion tanks are parts we replace and move on. A cracked section, a leaking vessel, or a boiler that needs a repair every winter is when we quote replacement alongside the fix, with financing if it helps. To avoid most of that, book a 60 to 90 minute service each fall: we test pressure and safety controls, check the burner and venting, and bleed the system.',
       },
     ],
     whyTitle: 'Why Bellevue Homeowners Call Us',

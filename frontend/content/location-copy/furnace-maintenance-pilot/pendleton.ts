@@ -8,7 +8,7 @@ export const pendleton: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I’m a tenant in Pendleton. Am I the one who books furnace maintenance?',
-      a: 'No, your landlord is, because the furnace is part of the building. Send them a written note about any odd noise, smell or weak heat. Cincinnati’s rule for rentals is heat that can hold 70F. We service furnaces, not leases, and we check everything once the owner books.',
+      a: 'No, your landlord is, because the furnace is part of the building. Send them a written note about any odd noise, smell or weak heat, since Cincinnati’s rule for rentals is heat that can hold 70F and a struggling furnace may fall short of it. We service furnaces, not leases, and we check everything once the owner books.',
     },
     {
       q: 'My building in Pendleton has its original brick chimney. Does the tune-up treat it differently?',
@@ -31,7 +31,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Pendleton, the visit pays its way on a furnace with no paper trail, a building that just sold, or a landlord’s run of closet units booked on one trip. A fresh squeal or rattle, short cycling, or a scorched smell that stays are good reasons too. Pass on it if the furnace was serviced in the past year and behaves. If there’s no heat, book Furnace Repair. Once we’ve found a cracked heat exchanger, save for the replacement. Boiler buildings and heat pumps have their own pages. Between visits, owners can change dirty filters and keep registers clear. Once a year does it.',
+        body: 'In Pendleton, the visit pays its way on a furnace with no paper trail, a building that just sold, or a landlord’s run of closet units booked on one trip. A fresh squeal or rattle, short cycling, or a scorched smell that stays are good reasons too. Pass on it if the furnace was serviced in the past year and behaves. Some situations call for a different service: if there’s no heat, book Furnace Repair, and once we’ve found a cracked heat exchanger, save for the replacement. Boiler buildings and heat pumps have their own pages. Between visits, owners can change dirty filters and keep registers clear, and a professional visit once a year does the rest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Pendleton',
@@ -48,7 +48,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'How often should a landlord in Pendleton have furnaces serviced?',
-        a: 'Yearly, in the fall. The National Weather Service gives the normal first freeze as about October 25. Book every unit together so the records line up, and put first on the list any unit where a tenant has mentioned noise or smell.',
+        a: 'Yearly, in the fall, ahead of the normal first freeze, which the National Weather Service gives as about October 25. Book every unit together so the records line up, and put first on the list any unit where a tenant has mentioned noise or smell.',
       },
       {
         q: 'What can a tenant or building handyman do about the furnace?',

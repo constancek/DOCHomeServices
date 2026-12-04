@@ -27,24 +27,24 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Burlington',
-        body: 'Many homes in Burlington heat with electricity, so half the visit is often electrical: both elements and both thermostats metered. Gas tanks get burner, pilot, flue and fitting instead. Then the grit. Minerals drop out of the water onto the bottom, heat must cross that layer, and you get crackling and a shower that goes cold early. We drain until it runs clean. The anode, a rod that corrodes so the shell is spared, is pulled and priced if spent. The relief valve gets lifted and its line followed. Closets add the pan and supply lines. Fixes are quoted and wait for a yes.',
+        body: 'Many homes in Burlington heat with electricity, so half the visit is often electrical, with both elements and both thermostats metered. Gas tanks get the burner, pilot, flue and fittings checked instead. Either type then gets the grit cleared. Minerals drop out of the water onto the bottom of the tank, heat must cross that layer to reach the water, and you get crackling and a shower that goes cold early, so we drain until it runs clean. The anode, a rod that corrodes so the shell is spared, is pulled and priced if it’s spent. The relief valve gets lifted and its line followed. Heaters in closets add a look at the pan and supply lines. Any fixes are quoted and wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking pays off in Burlington on a working tank nobody has drained, on a house that came without paperwork, on a heater that just started crackling, or across a building full of closet units. It stops paying once water seeps from the tank body itself; at that point replacement is the answer, and flushing can’t help. Rusty hot water, or a heater close to retirement, gets the same steer from us toward a new one. Between our visits a handy owner can fill a bucket at the drain valve. We advise yearly service.',
+        body: 'Booking pays off in Burlington on a working tank nobody has drained, on a house that came without paperwork, on a heater that just started crackling, or across a building full of closet units. It stops paying once water seeps from the tank body itself; at that point replacement is the answer, because flushing can’t seal steel that has rusted through. Rusty hot water, or a heater close to retirement, gets the same steer from us toward a new one. For the tanks worth keeping we advise yearly service, and between our visits a handy owner can fill a bucket at the drain valve to pull off some of the sediment.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Burlington',
-        body: 'In Burlington, a tank gets its flush and anode check, and a tankless unit gets descaled: cleaning solution is pumped round the heat exchanger, then the screen on the inlet is cleared. Electric models get element and wiring tests, gas models a look at burner and flue. Where a tank is due for replacement anyway, tankless can be discussed, and that’s as far as we take it.',
+        body: 'In Burlington, a tank gets its flush and anode check, and a tankless unit gets descaled, with cleaning solution pumped round the heat exchanger before the screen on the inlet is cleared. The rest of the visit depends on fuel, so electric models get element and wiring tests and gas models get a look at the burner and flue. Where a tank is due for replacement anyway, tankless can be discussed, and that’s as far as we take it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Newer houses and apartment closets are most of our maintenance in Burlington. Our technicians carry licenses and insurance and have cleared background checks and drug tests; there are no overtime fees; the price waits for your approval.',
+      'Newer houses and apartment closets make up most of our maintenance in Burlington. Our technicians carry licenses and insurance and have cleared background checks and drug tests, there are no overtime fees, and the price waits for your approval.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in Burlington?',
-        a: 'A single flat price, which you approve before work. What sets it: tank or tankless, the fuel, and how easily we reach the heater. A garage with open floor is quicker than a closet behind a stacked washer and dryer. Owners with several units in Burlington get one quote for all of them.',
+        a: 'You pay a single flat price, and you approve it before any work starts. That price depends on whether the heater is a tank or tankless, which fuel it burns and how easily we can reach it, since a heater in a garage with open floor around it is quicker to service than one in a closet behind a stacked washer and dryer. Owners with several units in Burlington get one quote that covers all of them.',
       },
       {
         q: 'How often should a water heater in Burlington be maintained?',

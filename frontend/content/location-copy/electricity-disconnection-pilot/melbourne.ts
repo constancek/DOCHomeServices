@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'In Melbourne, a scorched meter socket is one of the most frequent reasons the utility pulls a meter, and it stays pulled until our licensed electrician replaces the socket and an inspector passes it. Census figures put the median house in this small Campbell County city at 1958, with roughly three in ten built before 1940 and nearly all of them standing on their own lots. Original panels and thin grounding hand the inspector a longer list. We find the fault, then give you a figure in writing.',
+    'In Melbourne, a scorched meter socket is one of the most frequent reasons the utility pulls a meter, and it stays pulled until our licensed electrician replaces the socket and an inspector passes it. Census figures put the median house in this small Campbell County city at 1958, with roughly three in ten built before 1940 and nearly all of them standing on their own lots, and in houses that age, original panels and thin grounding hand the inspector a longer list. We find the fault, then give you a figure in writing.',
   emergencyParagraph:
-    'More than half the homes in Melbourne heat with electricity, so losing the service leaves a cold house and a sump pump that won’t start, and costs pile up. Give a hanging meter box room. Treat a wire on the ground as live and call 911, then Duke Energy Kentucky. Our electricians get to most calls that day, weekends too.',
+    'More than half the homes in Melbourne heat with electricity, so losing the service leaves a cold house and a sump pump that won’t start, and costs pile up. While you wait, give a hanging meter box plenty of room, and treat any wire on the ground as live: call 911, then Duke Energy Kentucky. Our electricians get to most calls that day, weekends too.',
   commonIntro:
     'Between the river and the hillside streets of Melbourne, a service usually goes dark for one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Melbourne',
-        body: 'Once the meter is out, the question is every reason the service can’t go back, not only the first. Our electrician checks mast, weatherhead, entrance cable, meter base, panel, ground and bond, and on a house built around 1958 that check often finds more than the burned socket on the tag. Whatever we find decides the permit, and we file it. The ground gets brought up to current rules with the main repair. The inspection is requested as the repair is scheduled. At reconnection, breakers come back one at a time and you get a short written list of anything to keep an eye on.',
+        body: 'Once the meter is out, the question is every reason the service can’t go back, not only the first. Our electrician checks mast, weatherhead, entrance cable, meter base, panel, ground and bond, and on a house built around 1958 that check often finds more than the burned socket on the tag. Whatever we find decides the permit, which we file, and the ground gets brought up to current rules along with the main repair. We request the inspection as soon as the repair is scheduled, so the two line up. At reconnection, breakers come back one at a time and you get a short written list of anything to keep an eye on.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Melbourne',
-        body: 'In Melbourne, old services tend to draw red tags for a panel the crew didn’t trust, grounding that was never put in, or conductors with the insulation gone. A tag is an instruction to keep the service cold, and tidying the obvious mess won’t lift it. The fix that lifts it is a licensed correction of the cause plus an inspector’s approval. Hold on to the tag or door hanger, because its wording speeds our search. Leave a pulled or sealed meter exactly as it is. In Kentucky, tampering with metering equipment is a criminal offence, and it would put current into wiring the crew already rejected.',
+        body: 'In Melbourne, old services tend to draw red tags for a panel the crew didn’t trust, grounding that was never put in, or conductors with the insulation gone. A tag is an instruction to keep the service cold, and tidying the obvious mess won’t lift it. What lifts it is a licensed correction of the cause plus an inspector’s approval. Hold on to the tag or door hanger, because its wording speeds our search. Leave a pulled or sealed meter exactly as it is: in Kentucky, tampering with metering equipment is a criminal offense, and it would put current into wiring the crew already rejected.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Melbourne',
-        body: 'Houses in Melbourne that spent a long spell unoccupied get a slower going-over before anything is energised, since a 1950s panel or ground may lag far behind what an inspector accepts now. A brief look clears some of them. Others end in a panel swap, and we tell you which after looking. Labour, permit and inspection add up to much the same bill for a straight refit or a modern service sized for the house, so both are quoted.',
+        body: 'Houses in Melbourne that spent a long spell unoccupied get a slower going-over before anything is energized, since a 1950s panel or ground may lag far behind what an inspector accepts now. A brief look clears some of them, while others end in a panel swap, and we tell you which after looking. If it does come to a swap, labor, permit and inspection add up to much the same bill for a straight refit or a modern service sized for the house, so both are quoted.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Disconnection Repair',

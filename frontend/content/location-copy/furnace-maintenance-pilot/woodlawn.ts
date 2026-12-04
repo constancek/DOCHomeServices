@@ -27,11 +27,11 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Woodlawn',
-        body: 'Apartment closets and the utility rooms of newer houses hold most furnaces in Woodlawn, and tight quarters are normal. We swap a dirty filter, inspect the blower motor and clean its wheel, and run the thermostat and controls through a test. Wiring connections get tightened. Safety controls follow: the limit switch on every unit, plus the flame sensor and pressure switch on gas ones. A gas furnace also has its igniter, burners and flame watched, its heat exchanger checked for cracks and its vent traced out. An electric furnace gets its elements metered. Each one runs a complete heating cycle. Any repair is priced first and waits for a yes.',
+        body: 'Apartment closets and the utility rooms of newer houses hold most furnaces in Woodlawn, and tight quarters are normal. We swap a dirty filter, inspect the blower motor and clean its wheel, and run the thermostat and controls through a test, tightening wiring connections as we go. Safety controls follow: the limit switch on every unit, plus the flame sensor and pressure switch on gas ones. A gas furnace also has its igniter, burners and flame watched, its heat exchanger checked for cracks and its vent traced out, while an electric furnace gets its elements metered instead. Whichever type it is, each one finishes with a complete heating cycle. Any repair is priced first and waits for a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Woodlawn, the visit is worth booking for furnaces with no records, a unit or house just bought, or any furnace newly short cycling, rattling or squealing. A hot-dust smell still lingering after the season’s first days qualifies too. Landlords get the most from it by doing the whole building at once. A furnace serviced within the past year that runs normally can wait. If the heat has quit, book Furnace Repair. A cracked heat exchanger we’ve already found means putting the money toward a replacement, and a heat pump needs heat pump service. One visit a year is our advice.',
+        body: 'In Woodlawn, the visit is worth booking for furnaces with no records, a unit or house just bought, or any furnace newly short cycling, rattling or squealing, and a hot-dust smell still lingering after the season’s first days qualifies too. Landlords get the most from it by doing the whole building at once. A furnace serviced within the past year that runs normally can wait. Other problems belong to other services: if the heat has quit, book Furnace Repair, a cracked heat exchanger we’ve already found means putting the money toward a replacement, and a heat pump needs heat pump service. For everything else, one visit a year is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Woodlawn',
@@ -40,7 +40,7 @@ export const woodlawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Book Furnace Maintenance With Us',
     whyParagraph:
-      'Woodlawn has more renters than owners, and landlords here need several furnaces done on one visit with a price per unit. Each technician is licensed, insured, background-checked and drug-tested, and weekends carry no overtime fees.',
+      'Woodlawn has more renters than owners, so landlords here often need several furnaces done on one visit, with a price for each unit. Every technician we send into those homes is licensed, insured, background-checked and drug-tested, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How is a furnace tune-up priced in Woodlawn?',

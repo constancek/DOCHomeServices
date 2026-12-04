@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Newer houses dominate North Bend. Census figures date a third of them to 2000 or later and set the median at 1991, so many panels have spare room for a Level 2 circuit or can lean on load management. Roughly one home in six is a townhouse or condo, putting an association in the loop. Prewar houses may still have a small original service. We check panel and load first, say when the trickle cord suffices, and agree on the price before starting.',
+    'Newer houses dominate North Bend. Census figures date a third of them to 2000 or later and set the median at 1991, so many panels have spare room for a Level 2 circuit or can lean on load management. Roughly one home in six is a townhouse or condo, putting an association in the loop, and at the other end of the range, prewar houses may still have a small original service. We check panel and load first, say when the trickle cord suffices, and agree on the price before starting.',
   commonIntro:
     'Newer houses, townhouses and a slice of far older homes account for the charger questions arriving from North Bend.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in North Bend',
-        body: 'Home charging suits how people here get around. Plug in at night, wake to a charged car, and skip the public station line entirely. A Level 2 unit far outpaces a wall outlet, so each charge buys more driving with less downtime. Public charging generally costs more, and many utilities discount off-peak hours, making overnight sessions better value still. Professional installation matches breaker, wiring and grounding to the panel so nothing overheats. More and more future buyers expect a charger, in North Bend as anywhere.',
+        body: 'Home charging suits how people here get around: plug in at night, wake to a charged car, and skip the public station line entirely. A Level 2 unit far outpaces a wall outlet, so each charge buys more driving with less downtime. The overnight habit saves money too, since public charging generally costs more and many utilities discount off-peak hours. Professional installation matches breaker, wiring and grounding to the panel so nothing overheats, and the charger keeps paying off at sale time, because more and more future buyers expect one, in North Bend as anywhere.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in North Bend',
@@ -52,7 +52,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'Do I really need a licensed electrician for an EV charger in North Bend?',
-        a: 'It does. Getting a Level 2 unit right means sizing the circuit, running a load calculation and passing a permit inspection. A licensed electrician makes the work meet safety standards, and the paperwork stands up later when you sell or refinance.',
+        a: 'Yes. Getting a Level 2 unit right means sizing the circuit, running a load calculation and passing a permit inspection, which is licensed work. With a licensed electrician, the work meets safety standards, and the paperwork stands up later when you sell or refinance.',
       },
     ],
   },

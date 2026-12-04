@@ -4,7 +4,7 @@ export const northbrook: LocationServiceCopy = {
   localParagraph:
     'Swapping a furnace in Northbrook means a house put up around 1970, Census figures show, with the old unit tucked into a basement or utility room off Colerain Avenue or Pippin Road and its vent in place. Gas heats 59.4% of homes. Another 35.7% heat with electricity, though that count lumps heat pumps and baseboard in with electric furnaces. We keep you on the fuel you have unless you ask. Our price lands on paper ahead of any wrench work, and a one-part fix gets quoted as exactly that.',
   emergencyParagraph:
-    'January lows near 23F hit babies and grandparents hardest. If you smell gas, walk out without flipping switches and phone the gas company from outside. If the carbon monoxide alarm beeps, get people out first. A cracked heat exchanger keeps it off. Most calls get a new furnace that day, weekends too, when the right one is stocked.',
+    'January lows near 23F hit babies and grandparents hardest, so a dead furnace can’t wait long. If you smell gas, walk out without flipping switches and phone the gas company from outside, and if the carbon monoxide alarm beeps, get people out first. A cracked heat exchanger keeps the furnace off for good. Most calls get a new furnace that day, weekends too, when the right one is stocked.',
   commonIntro:
     'Across Northbrook, where most houses went up in the 1960s and 1970s, these tend to be the last straws before a new furnace:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Northbrook',
-        body: 'Sizing starts with the house, not the old furnace’s data plate. We figure how much heat your rooms give up on a hard Cincinnati winter night, then size to that number. Oversize it and the furnace fires in short spurts, leaving the far bedrooms behind. If gas comes into the house, the new furnace burns gas; no gas line, and it stays electric. Dual fuel, a heat pump with gas backup, gets one sentence from us if it fits, no push. Gas piping, flue and ducts get looked at before the quote. We pull the permit where one is needed and the old furnace leaves on our truck.',
+        body: 'Sizing starts with the house, not the old furnace’s data plate. We figure how much heat your rooms give up on a hard Cincinnati winter night, then size to that number, because an oversized furnace fires in short spurts and leaves the far bedrooms behind. The fuel follows what the house already has: if gas comes into the house, the new furnace burns gas, and with no gas line it stays electric. Dual fuel, a heat pump with gas backup, gets one sentence from us if it fits, no push. Gas piping, flue and ducts get looked at before the quote, we pull the permit where one is needed, and the old furnace leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in Northbrook',

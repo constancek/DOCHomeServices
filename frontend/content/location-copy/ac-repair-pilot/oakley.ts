@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley AC calls split two ways, and the building usually tells us which. Census figures date close to half the homes here to before 1940, and most heat with gas, so the cooling coil usually sits on top of a gas furnace. The newer apartment buildings lean electric, which usually means a heat pump air handler in a closet. More than half of homes are rented, so the owner often approves the repair. We find what failed and quote it before any work starts.',
+    'AC calls in Oakley split two ways, and the building usually tells us which. Census figures date close to half the homes here to before 1940, and most heat with gas, so the cooling coil usually sits on top of a gas furnace. The newer apartment buildings lean electric, which usually means a heat pump air handler in a closet. More than half of homes are rented, so the owner often approves the repair. We find what failed and quote it before any work starts.',
   emergencyParagraph:
-    'Top-floor apartments and the upper rooms of pre-1940 Oakley houses heat up first when the cooling stops. The National Weather Service counts about 21 days past 90 in a typical year. We tell the tenant what broke and the owner what it costs, and most calls get fixed within the day, Saturdays and Sundays too.',
+    'Top-floor apartments and the upper rooms of pre-1940 houses in Oakley heat up first when the cooling stops, and the National Weather Service counts about 21 days past 90 in a typical year. When it happens, we tell the tenant what broke and the owner what it costs, and most calls get fixed within the day, Saturdays and Sundays too.',
   commonIntro:
     'Oakley’s housing splits between pre-1940 houses and newer apartment buildings, and its AC faults split the same way:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Oakley?',
-        body: 'Judge the equipment, not the address. A pre-1940 Oakley house may be on its third or fourth air conditioner, while a 2010s apartment can already have a tired heat pump. Below about 12 years, a failed capacitor or fan motor is a repair. Beyond that, a dead compressor or a leaking indoor coil makes new equipment the smarter buy. Size it to the ducts, which in an older house were often laid out for heat rather than cooling. Until you decide, a grimy outdoor coil or a slow leak lengthens every cycle, and you pay for those hours on the Duke Energy Ohio bill.',
+        body: 'Judge the equipment, not the address. A pre-1940 Oakley house may be on its third or fourth air conditioner, while a 2010s apartment can already have a tired heat pump. Below about 12 years, a failed capacitor or fan motor is a repair. Beyond that, a dead compressor or a leaking indoor coil makes new equipment the smarter buy, and it should be sized to the ducts, which in an older house were often laid out for heat rather than cooling. Until you decide, a grimy outdoor coil or a slow leak lengthens every cycle, and you pay for those hours on the Duke Energy Ohio bill.',
       },
     ],
     whyTitle: 'Why Oakley Homeowners Call Us',
     whyParagraph:
-      'Oakley calls swing between 1930s basements and apartment closets, and our licensed, background-checked technicians handle both. You see a flat-rate figure and approve it before anything starts, and overtime is never added.',
+      'Calls in Oakley swing between 1930s basements and apartment closets, and our licensed, background-checked technicians handle both. You see a flat-rate figure and approve it before anything starts, and overtime is never added.',
     sharedFaqs: [
       {
         q: 'What will AC repair cost me in Oakley?',

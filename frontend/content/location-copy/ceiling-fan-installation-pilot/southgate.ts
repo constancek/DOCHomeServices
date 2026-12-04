@@ -8,7 +8,7 @@ export const southgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I get a ceiling fan in an apartment I rent in Southgate?',
-      a: 'Ask the landlord or property manager, who has to approve it and arrange our visit. We hang fans, not leases, so we can’t take the booking from a tenant. What you can do now is replace the remote battery or switch the blade direction on the fan already up there.',
+      a: 'Ask the landlord or property manager first, because they have to approve a new fan and arrange our visit. We hang fans, not leases, so we can’t take the booking from a tenant. While you wait on their answer, you can still replace the remote battery or switch the blade direction on the fan already up there.',
     },
     {
       q: 'Our room in Southgate has no ceiling light. Can a fan still go in?',
@@ -27,11 +27,11 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Southgate',
-        body: 'In Southgate, a low condo ceiling calls for a flush-mount fan so nobody tall clips a blade. The bigger living rooms in the older houses want a broad span to push air corner to corner. A room lit by one ceiling fixture and nothing else is a good place for a fan with its own light. If you’re putting one over a deck or under a porch roof, buy a weather-rated model. For a stuffy bedroom, the airflow rating tells you more than the size of the fan does.',
+        body: 'In Southgate, the right fan depends on the room. A low condo ceiling calls for a flush-mount fan so nobody tall clips a blade, while the bigger living rooms in the older houses want a broad span to push air corner to corner. A room lit by one ceiling fixture and nothing else is a good place for a fan with its own light, so you don’t trade light for air. If you’re putting one over a deck or under a porch roof, buy a weather-rated model. For a stuffy bedroom, the airflow rating tells you more than the size of the fan does.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Southgate',
-        body: 'Several fan headaches are owner fixes. Work a screwdriver around the blade mounts and the canopy bracket, since loose screws cause most mild wobbles. Then use the clip-and-weight kit that comes in most fan boxes to even the blades. A remote that won’t respond often has a flat battery, and a pull chain or wall switch left in the off position fools people regularly. Each season, slide the direction switch. Leave to a licensed electrician a box with no fan rating, new circuit work or a new switch, a high or vaulted ceiling, and any fan that hums, gets hot or makes the lights blink. Renters start with the landlord.',
+        body: 'Several fan headaches are owner fixes. Most mild wobbles come from loose screws, so work a screwdriver around the blade mounts and the canopy bracket first, then use the clip-and-weight kit that comes in most fan boxes to even out the blades. A remote that won’t respond often just has a flat battery, and a pull chain or wall switch left in the off position fools people regularly. Each season, slide the direction switch so the airflow suits the weather. Past that point the job belongs to a licensed electrician: a box with no fan rating, new circuit work or a new switch, a high or vaulted ceiling, and any fan that hums, gets hot or makes the lights blink. Renters start with the landlord.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Southgate',

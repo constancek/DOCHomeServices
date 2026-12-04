@@ -33,7 +33,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in CUF',
-        body: 'Testing decides it. When one breaker has failed, a single connection has scorched, or one circuit has a fault, we fix that and the panel stays. In the oldest doubles, a fuse box, a panel with every space spoken for, heat damage, or a make nobody stocks parts for means a new panel. The owner sees both figures and makes the call. A tenant can save everyone a trip by switching a tripped breaker fully off and on once, and by pressing reset on any GFCI outlet in the kitchen or bathroom, since one of those can kill several outlets down the line.',
+        body: 'Testing decides it. When one breaker has failed, a single connection has scorched, or one circuit has a fault, we fix that and the panel stays. In the oldest doubles, a fuse box, a panel with every space spoken for, heat damage, or a make nobody stocks parts for means a new panel. The owner sees both figures and makes the call. Before anyone books, a tenant can save everyone a trip by switching a tripped breaker fully off and on once, and by pressing reset on any GFCI outlet in the kitchen or bathroom, since one of those can kill several outlets down the line.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in CUF',
@@ -42,7 +42,7 @@ export const cuf: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We work on hillside doubles, three-families and larger blocks across CUF, and we schedule around tenants. Licensed and insured electricians, background-checked and drug-tested, with a flat price the owner approves first.',
+      'We work on hillside doubles, three-families and larger blocks across CUF, and we schedule the work around the tenants who live there. The electricians are licensed, insured, background-checked and drug-tested, and the owner approves a flat price first.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost for a building in CUF?',

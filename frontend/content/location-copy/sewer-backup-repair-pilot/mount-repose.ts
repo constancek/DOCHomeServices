@@ -29,15 +29,15 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Repose',
-        body: 'Grease leads in the newer houses of Mount Repose. Cooking fat cools on the pipe wall, the crust thickens year on year, and one full load from the dishwasher and washer finally seals it. In the older houses, a long lateral offers roots seam after seam, and a long run may settle into a dip that holds water and gathers solids. Aging pipe now and then cracks or flattens. Once in a while the public main is blocked instead. Each of those calls for its own repair, so the camera comes before the cable.',
+        body: 'Grease leads in the newer houses of Mount Repose. Cooking fat cools on the pipe wall, the crust thickens year on year, and one full load from the dishwasher and washer finally seals it. The older houses have a different weak point: a long lateral offers roots seam after seam, and a long run may settle into a dip that holds water and gathers solids. Aging pipe now and then cracks or flattens, and once in a while the blockage isn’t in your line at all but in the public main. Each of those calls for its own repair, so the camera comes before the cable and the fix matches what the camera finds.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Repose',
-        body: 'The camera goes in through the cleanout and its picture is yours to watch. Grease usually lifts off best under a water jetter and roots give way to a cutting cable, after which the lens makes a second pass over the pipe beyond the clog. Pipe that has failed is quoted in writing before any digging. A sound line often takes a liner, while a slumped or split section is cut out and renewed. The footage pins the defect to your lot or the public line, and the photos help with a claim or a sale.',
+        body: 'The camera goes in through the cleanout and its picture is yours to watch. What it shows decides the tool: grease usually lifts off best under a water jetter and roots give way to a cutting cable, after which the lens makes a second pass over the pipe beyond the clog. If that pass finds pipe that has failed, the repair is quoted in writing before any digging. A sound line often takes a liner, while a slumped or split section is cut out and renewed. The same footage pins the defect to your lot or the public line, and the photos help with a claim or a sale.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Mount Repose',
-        body: 'Snaking cuts a slot through the grease or roots and leaves the rest clinging to the pipe. The coating stays, the root mass stays, a sag stays low, and the backup returns about as often as before. Homeowners in Mount Repose who have paid for the same line to be rodded more than once have been treating a symptom with nobody naming the cause. A camera inspection names it.',
+        body: 'Snaking cuts a slot through the grease or roots and leaves the rest clinging to the pipe. The coating stays, the root mass stays, a sag stays low, and so the backup returns about as often as before. Homeowners in Mount Repose who have paid for the same line to be rodded more than once have been treating a symptom while nobody named the cause, and a camera inspection is what finally names it.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'What will sewer backup repair cost in Mount Repose?',
-        a: 'It depends on the cause. Jetting a grease coat out of a newer line is different work from replacing a crushed section under the driveway. There is no phone figure that changes once we pull up. A written flat rate follows the camera inspection, you approve it before work, and qualifying homeowners can finance.',
+        a: 'It depends on the cause. Jetting a grease coat out of a newer line is different work from replacing a crushed section under the driveway, which is why we won’t give a phone figure that changes once we pull up. A written flat rate follows the camera inspection instead, you approve it before work, and qualifying homeowners can finance.',
       },
       {
         q: 'Will the yard in Mount Repose need to be dug up?',

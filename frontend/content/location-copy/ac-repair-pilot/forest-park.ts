@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Most Forest Park AC repairs are in houses and apartments built in one planned wave during the 1960s and 1970s, so a lot of equipment and ductwork ages together. Census figures put 46.2% of homes on electric heat, which means a heat pump or electric air handler in nearly half the homes we visit. Plenty of households rent, so the landlord often books the visit. Whoever calls, we find the fault and price it before a wrench comes out.',
+    'Most of the AC repairs we do in Forest Park are in houses and apartments built in one planned wave during the 1960s and 1970s, so a lot of equipment and ductwork ages together. Census figures put 46.2% of homes on electric heat, which means a heat pump or electric air handler in nearly half the homes we visit. Plenty of households rent, so the landlord often books the visit. Whoever calls, we find the fault and price it before a wrench comes out.',
   emergencyParagraph:
-    'In Forest Park, heat piles up fastest on the top floor of a larger apartment building, so seniors and babies up there need checking first. By National Weather Service figures, Cincinnati sees roughly 21 afternoons a year reach 90 degrees. Heat pump or gas-furnace central air, most get fixed the same day, Saturdays and Sundays too.',
+    'In Forest Park, heat piles up fastest on the top floor of a larger apartment building, so seniors and babies up there need checking first. That matters on the roughly 21 afternoons a year Cincinnati reaches 90 degrees, by National Weather Service figures. Whether the building runs heat pump or gas-furnace central air, most get fixed the same day, Saturdays and Sundays too.',
   commonIntro:
     'Forest Park homes are mostly 1960s and 1970s builds, nearly half on electric heat, with a big share of apartments. The repairs that come up again and again:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Forest Park?',
-        body: 'Forget the house’s age and read the nameplate on the outdoor unit. Few Forest Park homes from 1969 still run their original condenser. A younger system with one tired part, a contactor say, gets repaired. An aging unit with a seized compressor, or a coil that leaks a second time, is better replaced. Heat pumps here carry the winter as well, so they wear out ahead of a summer-only condenser. The Forest Park Building Department permits replacement air conditioners and heat pumps, and we apply for you. Rising electric costs at an unchanged thermostat setting often come before the breakdown, so watch the bill.',
+        body: 'Forget the house’s age and read the nameplate on the outdoor unit, since few homes in Forest Park from 1969 still run their original condenser. A younger system with one tired part, a contactor say, gets repaired, while an aging unit with a seized compressor, or a coil that leaks a second time, is better replaced. Heat pumps here carry the winter as well, so they wear out ahead of a summer-only condenser. Watch the electric bill too, because rising costs at an unchanged thermostat setting often come before the breakdown. If replacement is the answer, the Forest Park Building Department permits replacement air conditioners and heat pumps, and we apply for you.',
       },
     ],
     whyTitle: 'Why Forest Park Homeowners and Landlords Call Us',
@@ -46,11 +46,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the AC in my Forest Park home?',
-        a: 'Fix it if the equipment still has years left and only one piece let go. Replace it when an aging compressor has died or a leak returns after repair. Because so many Forest Park homes heat with that same heat pump, ask yourself how much faith you’d put in it come January.',
+        a: 'Fix it if the equipment still has years left and only one piece let go. Replace it when an aging compressor has died or a leak returns after repair. Heating belongs in this choice as well, because so many homes in Forest Park heat with that same heat pump, so ask yourself how much faith you’d put in it come January.',
       },
       {
         q: 'Why is my Forest Park AC blowing warm air?',
-        a: 'Confirm cool mode and an untripped breaker. Next, step outside. When the condenser hums and its fan never moves, suspect a dead start capacitor or fan motor. When the fan turns and the vents still blow warm, refrigerant has probably leaked out. Either one is technician work, and our gauges go on before any price.',
+        a: 'Start by confirming the thermostat is on cool and the breaker hasn’t tripped, then step outside to the condenser. When it hums and its fan never moves, suspect a dead start capacitor or fan motor. When the fan turns and the vents still blow warm, refrigerant has probably leaked out. Either one is technician work, and our gauges go on before we name any price.',
       },
     ],
   },

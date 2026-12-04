@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg is more mixed than its old downtown suggests. Census figures put the median year built at 1983, and over a third of homes are in buildings of five or more units. So an inspection here might be a pre-1940 house with ungrounded outlets and an undersized panel, or a townhome where electric heat already fills much of the panel. Lawrenceburg Municipal Utilities owns the meter and service line; we work from the meter base in, test every circuit, and price fixes first.',
+    'Lawrenceburg is more mixed than its old downtown suggests. Census figures put the median year built at 1983, and over a third of homes are in buildings of five or more units. So an inspection here might be a pre-1940 house with ungrounded outlets and an undersized panel, or a townhome where electric heat already fills much of the panel. Lawrenceburg Municipal Utilities owns the meter and service line, so our part starts at the meter base and runs inward: we test every circuit and price any fixes before doing them.',
   commonIntro:
     'Lawrenceburg calls come from older houses, townhomes and apartment buildings, and each has its own pattern. What we find most:',
   localFaqs: [
     {
       q: 'I rent an apartment in Lawrenceburg. Can I book an electrical inspection?',
-      a: 'Report the problem in writing to your landlord or property manager, and they book the visit. If you see sparks or smell burning, turn the breaker off and tell them right away. We inspect wiring, not leases, and we work with whoever manages the building.',
+      a: 'You can ask for one, but your landlord or property manager books the visit, so report the problem to them in writing. If you see sparks or smell burning, turn the breaker off and tell them right away. We inspect wiring, not leases, and we work with whoever manages the building.',
     },
     {
       q: 'Water got into my Lawrenceburg basement. Should the wiring be inspected?',
-      a: 'Yes, if it reached outlets, wiring or the panel. Leave that power off until it’s checked. The levee protects the city from the Ohio River, but heavy rain and plumbing leaks still wet basements. Parts that sat in water usually get replaced, and we price them first.',
+      a: 'Yes, if it reached outlets, wiring or the panel, and leave that power off until it’s checked. The levee protects the city from the Ohio River, but heavy rain and plumbing leaks still wet basements, so the levee alone is no guarantee your wiring stayed dry. Parts that sat in water usually get replaced, and we price them first.',
     },
   ],
   overrides: {

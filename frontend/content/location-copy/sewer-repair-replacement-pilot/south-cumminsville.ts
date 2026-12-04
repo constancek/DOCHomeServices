@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'In South Cumminsville, laterals fall into two camps. Census figures show nearly half the homes date from 1939 or earlier, and under those the pipe tends to be clay or cast iron that roots and rust have chewed at for most of a century. Roughly one in six homes went up in 2010 or later, on plastic pipe that fails differently, through a sag or a poorly glued joint. Seven in ten households own their house. Our scope maps the fault first, and the figure goes on paper first.',
+    'In South Cumminsville, laterals fall into two camps. Census figures show nearly half the homes date from 1939 or earlier, and under those the pipe tends to be clay or cast iron that roots and rust have chewed at for most of a century. Roughly one in six homes went up in 2010 or later, on plastic pipe that fails differently, through a sag or a poorly glued joint. Seven in ten households own their house, so the decision usually rests with the person living there, and for them our scope maps the fault first and the figure goes on paper first.',
   emergencyParagraph:
-    'Once sewage is standing on a basement floor in South Cumminsville, treat the room as off-limits, above all for infants, toddlers and anybody with a fragile immune system. MSD wants a backup inside City of Cincinnati limits reported within 48 hours. Our plumbers reach most sewer calls the day the phone rings, Saturdays and Sundays included.',
+    'Once sewage is standing on a basement floor in South Cumminsville, treat the room as off-limits, above all for infants, toddlers and anybody with a fragile immune system. MSD wants a backup inside City of Cincinnati limits reported within 48 hours, so make that report even while you wait for us. Our plumbers reach most sewer calls the day the phone rings, Saturdays and Sundays included.',
   commonIntro:
     'In South Cumminsville, older and newer houses show a failing lateral in these four ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in South Cumminsville',
-        body: 'Clay often holds out 50 to 60 years and cast iron 50 to 75 years, and the pre-1940 houses in South Cumminsville have outlived both. Scope those every couple of years, scope any house before you buy it, and scope again whenever a backup returns. Periodic cleanouts strip off soap scum, grease and grit, whether the lateral is a century old or brand new.',
+        body: 'Clay often holds out 50 to 60 years and cast iron 50 to 75 years, and the pre-1940 houses in South Cumminsville have outlived both. Lines that old deserve a camera every couple of years, and any house should be scoped before you buy it and again whenever a backup returns. Age is not the only enemy, since soap scum, grease and grit build up in any lateral, so periodic cleanouts strip them off whether the pipe is a century old or brand new.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Sewer Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Houses in Hartwell run older than the city’s northern edge might suggest. Census figures put the median home at 1949, with a third built before 1940, so a maintenance visit often starts beside a rusting flue connector, an original drain valve and gas lines worth tracing. Renters make up 64.4% of households, some of them in larger complexes where a tank sits in each unit’s closet. The quote comes before any work, and if a tank is past saving, we’ll say it.',
+    'Houses in Hartwell run older than the city’s northern edge might suggest. Census figures put the median home at 1949, with a third built before 1940, so a maintenance visit often starts beside a rusting flue connector, an original drain valve and gas lines worth tracing. Renters make up 64.4% of households, some of them in larger complexes where a tank sits in each unit’s closet. Whether the tank is in a basement or a rented closet, the quote comes before any work, and if a tank is past saving, we’ll say it.',
   commonIntro:
     'Houses and apartments in Hartwell show a familiar handful of signs when a tank is due:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Hartwell',
-        body: 'Minerals in the water coat the bottom of every tank. Heat from the burner or elements has to pass through that coating, hence popping and short hot water. We drain the tank, flush the coating away and make sure an older basement drain valve stops cleanly. The anode rod, there to corrode ahead of the tank, is pulled and quoted if it’s used up. We open the relief valve to see that it snaps shut again, then follow its pipe. Gas models get burner, pilot, flue and gas fitting checked, electric models their elements and thermostats, and every model its shutoff. Repairs wait for your approval.',
+        body: 'Minerals in the water coat the bottom of every tank, and heat from the burner or elements has to pass through that coating, which is what causes the popping and the short hot water. We drain the tank, flush the coating away and make sure an older basement drain valve stops cleanly. The anode rod, there to corrode ahead of the tank, is pulled and quoted if it’s used up. We open the relief valve to see that it snaps shut again, then follow its pipe. Gas models get the burner, pilot, flue and gas fitting checked, electric models their elements and thermostats, and every model its shutoff. Repairs wait for your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -48,7 +48,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater in an older house in Hartwell be serviced?',
-        a: 'Yearly, whatever the age of the house. What changes in a 1940s basement is how closely we watch the original drain valve and the flue connector. If popping or rumbling starts before the year is up, book sooner.',
+        a: 'Yearly, whatever the age of the house. What changes in a 1940s basement is not the schedule but how closely we watch the original drain valve and the flue connector, since those older parts get extra attention on every visit. If popping or rumbling starts before the year is up, book sooner.',
       },
       {
         q: 'Can I drain some water out of the tank between your visits?',

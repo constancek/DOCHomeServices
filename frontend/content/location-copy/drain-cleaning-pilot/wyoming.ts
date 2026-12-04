@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Wyoming has a median house dating from 1954, and about a quarter of its houses stood before 1940, going by Census figures. A house that age often drains through cast iron to a basement floor drain, then sends everything down a lateral that runs past trees grown tall over the decades, and roots find their way into old joints. Nearly nine in ten homes are owner-occupied detached houses. We look before we quote, and the cable stays coiled on the truck until you say yes.',
+    'Wyoming has a median house dating from 1954, and about a quarter of its houses stood before 1940, going by Census figures. A house that age often drains through cast iron to a basement floor drain, then sends everything down a lateral that runs past trees grown tall over the decades, and roots find their way into old joints. Nearly nine in ten homes are owner-occupied detached houses, so that lateral and the call on fixing it are usually yours. We look before we quote, and the cable stays coiled on the truck until you say yes.',
   emergencyParagraph:
     'In a basement in Wyoming, sewage welling up from the floor drain puts small kids and anyone with a weakened immune system at real risk, and it seeps further into drywall, rugs and stored boxes every hour it sits. Hold off on flushing, showers and laundry. We usually have the line running again by evening, weekend calls included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Wyoming',
-        body: 'Around Wyoming, kitchen sinks back up on bacon fat and pan grease that set like candle wax once they cool, and disposal scraps bed into it. Bathroom traps gather hair bound up in soap film, and toilets stall on wipes. All of it rides down to the main, where roots and old buildup wait in a house this age. Bubbling in a toilet while the tub drains, or water rising at the cellar drain, says look at the main. For one slow fixture, lift the stopper, pull out the hair and give it a few plunges. Full cleaning removes the coating itself.',
+        body: 'Around Wyoming, kitchen sinks back up on bacon fat and pan grease that set like candle wax once they cool, and disposal scraps bed into it. Bathroom traps gather hair bound up in soap film, and toilets stall on wipes. All of it rides down to the main, where roots and old buildup wait in a house this age. Bubbling in a toilet while the tub drains, or water rising at the cellar drain, says look at the main. A single slow fixture is a smaller matter: lift the stopper, pull out the hair and give it a few plunges. That clears the plug, but only a full cleaning removes the coating itself.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Wyoming',
@@ -37,7 +37,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Wyoming',
-        body: 'Bottled drain chemicals cut a thin path through a clog and leave the crust behind, so the trouble returns. Whatever sits in the trap keeps working on the metal, and prewar and post-war houses in Wyoming have drains that have already carried decades of water. We remove buildup with cable and water instead, and nothing corrosive is left lying in the pipe.',
+        body: 'Bottled drain chemicals cut a thin path through a clog and leave the crust behind, so the trouble returns. Whatever sits in the trap also keeps working on the metal, and that matters in Wyoming, where prewar and post-war houses have drains that have already carried decades of water. We remove buildup with cable and water instead, so the pipe is cleared wall to wall and nothing corrosive is left lying in it.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Drain Cleaning',

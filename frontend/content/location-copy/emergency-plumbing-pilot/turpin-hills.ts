@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Up on the Anderson Township hill ground of Turpin Hills, an urgent plumbing call nearly always means a family house, since Census figures count close to nine in ten homes as detached and more than nine in ten as owner-occupied. Most were framed between the 1960s and the 1990s, so heaters, supply connectors and drain lines from those decades are reaching the end at roughly the same time. A tank splitting on a Sunday morning with a full house is typical. We halt the water, then quote one flat price.',
+    'Up on the Anderson Township hill ground of Turpin Hills, an urgent plumbing call nearly always means a family house, since Census figures count close to nine in ten homes as detached and more than nine in ten as owner-occupied. Most were framed between the 1960s and the 1990s, so heaters, supply connectors and drain lines from those decades are reaching the end at roughly the same time, and a tank splitting on a Sunday morning with a full house is a typical call. When it happens, we halt the water first, then quote one flat price.',
   emergencyParagraph:
-    'Toddlers face the worst of it when sewage spreads across a family room, and a line tearing overhead can drop drywall. Cincinnati logs about 100 freezing nights a year in NOAA normals. Catch a whiff of gas and you should herd everyone out, then ring the gas utility or 911. Most calls bring a plumber that day, weekends included.',
+    'Toddlers face the worst of it when sewage spreads across a family room, and a line tearing overhead can drop drywall. Burst lines get more likely in winter, since Cincinnati logs about 100 freezing nights a year in NOAA normals. If you catch a whiff of gas, herd everyone out first, then ring the gas utility or 911. Most calls bring a plumber that day, weekends included.',
   commonIntro:
     'Family houses from the same few decades mean Turpin Hills sees a fairly predictable set of emergencies, and these four lead it.',
   localFaqs: [
     {
       q: 'Why did every faucet in our house lose pressure at once in Turpin Hills?',
-      a: 'The usual suspects are a hidden leak on the supply side, a pressure regulator that has failed or a main valve that has partly closed. Ask a neighbour whether their water is fine; if it is not, the water utility is the place to start. If only your house is affected, we trace where the water is going.',
+      a: 'The usual suspects are a hidden leak on the supply side, a pressure regulator that has failed or a main valve that has partly closed. Ask a neighbor whether their water is fine first; if it isn’t, the water utility is the place to start, and if only your house is affected, we trace where the water is going.',
     },
     {
       q: 'Our water heater gave out with the whole family home. Can it be replaced that day?',

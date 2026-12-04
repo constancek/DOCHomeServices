@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Replacing a water heater in Columbia-Tusculum depends a lot on which street you’re on. Census figures show close to half the homes date from 1939 or earlier, many of them up on the Tusculum hills, while houses down near Delta Avenue sit on low ground that has flooded. Older basements mean tight stairs, aging gas pipe and vents that may need work before a new tank can go in. If the old heater only needs a part, we’ll tell you.',
+    'Replacing a water heater in Columbia-Tusculum depends a lot on which street you’re on. Census figures show close to half the homes date from 1939 or earlier, many of them up on the Tusculum hills, while houses down near Delta Avenue sit on low ground that has flooded. Older basements mean tight stairs, aging gas pipe and vents that may need work before a new tank can go in. We look at all of that before quoting, and if the old heater only needs a part, we’ll tell you.',
   emergencyParagraph:
-    'Leaks first: the cold line on top of the heater stops it, then gas or power. With gas in the air, everybody walks out, nobody flips a light or relights anything, and Duke Energy is called from outside. A carbon monoxide alarm means everyone out. Infants, elders and the ill suffer first. Same day on most calls, weekends too.',
+    'With a leak, close the cold line on top of the heater first, then shut off its gas or power. If there is gas in the air, everybody walks out, nobody flips a light or relights anything, and Duke Energy is called from outside. A carbon monoxide alarm means everyone out too, since infants, elders and the ill suffer first. We come the same day on most calls, weekends too.',
   commonIntro:
     'Columbia-Tusculum mixes century-old houses with newer ones, but the signs of a tank at the end are the same:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Columbia-Tusculum',
-        body: 'Financing is available on new water heaters in Columbia-Tusculum. The credit decision is instant on approval, and paying it off early costs nothing extra. The flat-rate price is agreed before work begins, so a failed tank can be replaced today rather than after you’ve saved up. Owners of the neighborhood’s two-family houses can use it for each unit. It works for a single tank or several.',
+        body: 'Financing is available on new water heaters in Columbia-Tusculum, so a failed tank can be replaced today rather than after you’ve saved up. The credit decision is instant on approval, paying it off early costs nothing extra, and the flat-rate price is agreed before work begins. It works for a single tank or several, which lets owners of the neighborhood’s two-family houses use it for each unit.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in old basements from the Tusculum hills to the low streets by Delta Avenue, and we know how to get a tank in and out of them. Licensed, background-checked technicians and an upfront price you approve.',
+      'We work in old basements from the Tusculum hills to the low streets by Delta Avenue, and we know how to get a tank in and out of them. The work is done by licensed, background-checked technicians at an upfront price you approve.',
     sharedFaqs: [
       {
         q: 'What does water heater replacement cost in Columbia-Tusculum?',
@@ -50,7 +50,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an old water heater in Columbia-Tusculum?',
-        a: 'Fixable: a heater with some years left and one failed thermocouple or element. Not worth fixing: water through the tank wall, rusty hot water, a third repair bill, or a household that has grown past what it holds. Both prices come to you in writing, and the choice is yours.',
+        a: 'It depends on the heater. One with some years left and a single failed thermocouple or element is worth fixing. Water through the tank wall, rusty hot water, a third repair bill, or a household that has grown past what it holds all point to replacing it instead. Both prices come to you in writing, and the choice is yours.',
       },
       {
         q: 'How big a water heater do I need for a house in Columbia-Tusculum?',

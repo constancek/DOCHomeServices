@@ -12,7 +12,7 @@ export const cherryGrove: LocationServiceCopy = {
     },
     {
       q: 'Who inspects electrical permits in Cherry Grove?',
-      a: 'Cherry Grove belongs to Anderson Township, but permitted electrical work here is inspected by Inspection Bureau, Inc. (IBI). That official inspection signs off a specific job. Ours is a safety check of the whole house with a written report you keep. When a repair needs a permit, we file it.',
+      a: 'Cherry Grove belongs to Anderson Township, but permitted electrical work here is inspected by Inspection Bureau, Inc. (IBI). That official inspection signs off a specific job, which is different from ours, a safety check of the whole house with a written report you keep. When a repair needs a permit, we file it.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Cherry Grove problems end without a visit. Outlets in wet areas, the garage and outdoors share GFCI protection, and a single tripped unit can leave several receptacles dark, so test each reset button. When a breaker trips, goes back on and keeps holding, it’s doing exactly what it should. Try a new bulb, and check whether that wall switch only feeds a lamp plug. An inspection makes sense with a fuse box still in service, ungrounded outlets in most rooms, flicker spread across circuits, or a purchase of a 1970s house whose wiring nobody has touched since.',
+        body: 'Plenty of electrical problems in Cherry Grove end without a visit. Outlets in wet areas, the garage and outdoors share GFCI protection, and a single tripped unit can leave several receptacles dark, so test each reset button. When a breaker trips, goes back on and keeps holding, it’s doing exactly what it should. Try a new bulb, and check whether that wall switch only feeds a lamp plug. An inspection makes sense with a fuse box still in service, ungrounded outlets in most rooms, flicker spread across circuits, or a purchase of a 1970s house whose wiring nobody has touched since.',
       },
       {
         title: 'Inspection, Repair or Rewire in Cherry Grove?',
@@ -36,7 +36,7 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Cherry Grove Homeowners Call Us',
     whyParagraph:
-      'Cherry Grove is 91.4% owner-occupied, so most of our reports go to homeowners planning a project or a sale. Our electricians are licensed and insured, and every one has passed a background check and drug test.',
+      'Cherry Grove is 91.4% owner-occupied, so most of our reports go to homeowners planning a project or a sale, and the electricians who write them are licensed and insured. Every one has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'What will an electrical inspection cost for my Cherry Grove house?',

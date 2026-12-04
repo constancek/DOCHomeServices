@@ -31,20 +31,20 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Oakley',
-        body: 'Cans look right only when their layout follows real habits in the room. We begin by studying the space and its framing, then map light onto counters, chairs and the paths people walk. Leave wide gaps and dim stripes run across the floor; crowd them and the room goes harsh and shadowless. Once that map is settled, we recommend a can count, match each housing to the ceiling, run the wiring, mount everything and test. For an existing light that quit, swap in a new bulb, try the switch and breaker, and make sure the dimmer is LED-friendly.',
+        body: 'Cans look right only when their layout follows real habits in the room. We begin by studying the space and its framing, then map light onto counters, chairs and the paths people walk. Leave wide gaps and dim stripes run across the floor; crowd them and the room goes harsh and shadowless. Once that map is settled, we recommend a can count, match each housing to the ceiling, run the wiring, mount everything and test. If a light you already have has quit, swap in a new bulb, try the switch and breaker, and make sure the dimmer is LED-friendly before you book.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Oakley',
-        body: 'Whatever rests above the drywall or plaster picks the housing. If insulation will touch a can, that can needs an insulation-contact listing, and a fire-rated ceiling waits for a plan before anyone saws into it. Fresh cans typically get their own circuit, or at minimum a measured review of the present load, and the original cable over a bungalow in Oakley stays protected. Open framing during a remodel wires quickly; finished plaster asks for patient access from below. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in the city, and we file yours.',
+        body: 'Whatever rests above the drywall or plaster picks the housing. If insulation will touch a can, that can needs an insulation-contact listing, and a fire-rated ceiling waits for a plan before anyone saws into it. The wiring gets the same care: fresh cans typically get their own circuit, or at minimum a measured review of the present load, so the original cable over a bungalow in Oakley stays protected. How quickly it goes depends on the ceiling, since open framing during a remodel wires fast while finished plaster asks for patient access from below. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in the city, and we file yours.',
       },
       {
         title: 'LED Recessed Lighting by Room in Oakley',
-        body: 'In a renovated kitchen in Oakley, LED cans spread clean light along every counter, and a few more can graze cabinet fronts or a painting. Bathrooms get damp-listed trims. Finished basements feel larger and airier with nothing dangling from a low ceiling. Because LEDs sip far less power than incandescent bulbs and keep going for years, bulb changes become a rare event.',
+        body: 'In a renovated kitchen in Oakley, LED cans spread clean light along every counter, and a few more can graze cabinet fronts or a painting. Bathrooms get damp-listed trims, and finished basements feel larger and airier with nothing dangling from a low ceiling. In any of those rooms, LEDs sip far less power than incandescent bulbs and keep going for years, so bulb changes become a rare event.',
       },
     ],
     whyTitle: 'Why Homeowners in Oakley Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians climb into the attic, check the insulation and measure your circuit before any hole is cut. Spacing follows how you use each room, wiring meets code and the price is fixed up front.',
+      'Licensed electricians climb into the attic, check the insulation and measure your circuit before any hole is cut, so the cans and wiring suit what is already there. Spacing follows how you use each room, wiring meets code and the price is fixed up front.',
     sharedFaqs: [
       {
         q: 'How much does recessed lighting cost in Oakley?',
@@ -56,7 +56,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Will recessed lights help me sell a house in Oakley?',
-        a: 'Modestly, though nowhere near what a fresh kitchen or bath does. Buyers do respond to bright, current-looking rooms, and cans provide that without claiming floor or wall space. Consider it a comfort upgrade that looks good in listing photos, rather than money returned.',
+        a: 'Modestly, though nowhere near what a fresh kitchen or bath does. Buyers do respond to bright, current-looking rooms, and cans provide that without claiming floor or wall space. So think of it as a comfort upgrade that looks good in listing photos, rather than money returned.',
       },
     ],
   },

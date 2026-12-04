@@ -35,16 +35,16 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Walton',
-        body: 'You can keep living there. The crew handles one part of the house at a time, so taps keep working for most of each visit and only go dry while a finished section is spliced in. Plan on a few days to a week depending on home size. We show up when promised, tell you what tomorrow looks like and leave each area swept. We pull the permit where code requires one.',
+        body: 'You can keep living there. The crew handles one part of the house at a time, so taps keep working for most of each visit and only go dry while a finished section is spliced in. Plan on a few days to a week depending on home size. Through all of it we show up when promised, tell you what tomorrow looks like and leave each area swept, and where code requires a permit, we pull it.',
       },
     ],
     whyTitle: 'Why Families and Landlords in Walton Choose Us for Repiping',
     whyParagraph:
-      'A licensed plumber checks each reachable supply run before any figure. New pipe is plotted around your rooms, sized PEX or copper goes in, each line holds test pressure and the floors get swept. You okay the price first.',
+      'Before we give any figure, a licensed plumber checks each reachable supply run. New pipe is then plotted around your rooms, sized PEX or copper goes in, each line holds test pressure and the floors get swept. You okay the price before any of it starts.',
     sharedFaqs: [
       {
         q: 'Which signs mean a house in Walton is ready for a repipe?',
-        a: 'Drips that move from room to room, rust-colored or yellow water, weak flow at every faucet, banging lines when a valve shuts and scaly rust on any pipe you can see. In an old-town house, soft pressure everywhere tends to show up before anything else.',
+        a: 'The signs are drips that move from room to room, rust-colored or yellow water, weak flow at every faucet, banging lines when a valve shuts and scaly rust on any pipe you can see. They rarely arrive all at once. In an old-town house in Walton, soft pressure everywhere tends to show up before anything else, and the rest follow as the pipe keeps aging.',
       },
       {
         q: 'Does repiping a house in Walton mean days without running water?',

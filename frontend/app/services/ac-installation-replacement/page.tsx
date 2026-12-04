@@ -61,7 +61,7 @@ const costFactors = [
 
 const faqs = [
   { q: 'How long does AC installation take?', a: 'A standard system replacement usually takes most of a day, roughly 4–8 hours. New installations that involve ductwork or electrical upgrades take longer, and we will give you a clear time estimate up front.' },
-  { q: 'How often should AC systems be replaced?', a: 'Most air conditioners last about 12–15 years. It is worth replacing sooner if your unit uses old R-22 refrigerant, needs frequent repairs, or is driving up your energy bills.' },
+  { q: 'How often should AC systems be replaced?', a: 'Most air conditioners last about 12 to 15 years, but age is only part of the picture. It is worth replacing sooner if your unit uses old R-22 refrigerant, needs frequent repairs, or is driving up your energy bills.' },
   { q: 'Will a new air conditioner lower energy bills?', a: 'Usually, yes. Modern high-efficiency systems use significantly less energy than older units, so a properly sized replacement often pays back part of its cost in lower monthly bills.' },
   { q: 'Are heat pumps a good option for my home?', a: 'Often, yes. A heat pump cools in summer and heats in winter efficiently, and it can pair with a furnace for the coldest days. We help you decide based on your home and goals.' },
   { q: 'Do you offer estimates for AC installation?', a: 'Yes. We provide estimates and clear recommendations so you understand your options before moving forward.' },
@@ -119,12 +119,14 @@ export default function ACInstallationPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             AC installation across {site.serviceArea} usually comes down to matching a new
-            system to the home’s layout and cooling load. An older unit on R-22 refrigerant is a
-            strong case for replacement, and some homes need ductwork or electrical updates.
-            Inside Cincinnati city limits, a new or replacement air conditioner needs a
-            mechanical permit from the Department of Buildings &amp; Inspections. NWS Wilmington
-            counts about 21 days a year at 90°F or higher, so an undersized unit shows quickly.
-            You approve the price before installation begins.
+            system to the home’s layout and cooling load. That match gets tested every summer,
+            because NWS Wilmington counts about 21 days a year at 90°F or higher, and an
+            undersized unit shows quickly on those afternoons. An older unit on R-22 refrigerant
+            is a strong case for replacement, and the same look at the house that sizes the new
+            system also shows whether the home needs ductwork or electrical updates before the
+            equipment goes in. Inside Cincinnati city limits, a new or replacement air conditioner
+            also needs a mechanical permit from the Department of Buildings &amp; Inspections.
+            All of that goes into one price, and you approve it before installation begins.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -136,9 +138,10 @@ export default function ACInstallationPage() {
             across {site.serviceArea}.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A new system improves comfort, reduces energy use, and delivers more reliable cooling.
-            Whether you are installing in a new home or replacing an older unit, proper installation
-            plays a major role in long-term performance.
+            A new system improves comfort, reduces energy use and cools more reliably. That
+            holds for a new home and for the replacement of an older unit alike, and in both
+            cases the quality of the installation has a large effect on how well the system
+            performs over the years.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             As part of our complete air conditioning services, our team installs cooling systems
@@ -151,7 +154,7 @@ export default function ACInstallationPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/ac-installation-replacement.webp)' }}
             role="img"
             aria-label="Technician working on an air conditioner"
@@ -161,8 +164,8 @@ export default function ACInstallationPage() {
               Signs It May Be Time to Replace Your Air Conditioner
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Some air conditioning systems show changes as they age. These changes are often
-              noticeable during normal use and can affect comfort inside the home. Common signs an AC
+              Air conditioning systems change as they age, and those changes usually show up
+              during normal use, in how well the house stays comfortable. Common signs an AC
               system may be nearing the end of its lifespan include:
             </p>
             <ul className="mt-4 space-y-1.5">
@@ -174,7 +177,8 @@ export default function ACInstallationPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              These signs reflect how the system operates during everyday use.
+              Each of these shows up in everyday use, so you can spot them well before a
+              breakdown forces the decision.
             </p>
           </div>
         </div>
@@ -204,7 +208,7 @@ export default function ACInstallationPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician discussing AC installation with a homeowner"
@@ -330,8 +334,8 @@ export default function ACInstallationPage() {
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for AC Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A new AC cools evenly when it fits the house, so we size the system to your home before
-            we quote it. {site.name} gives you an upfront price to approve, and we test the install
-            before we leave.
+            we quote it. That sizing sets the upfront price {site.name} gives you to approve, and
+            once the new system is in, we test the install before we leave.
           </p>
 
         </div>
@@ -367,8 +371,8 @@ export default function ACInstallationPage() {
               Schedule Your AC Installation Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              If your current system no longer meets your cooling needs, we are ready to help with a
-              estimate, proper sizing, and financing options. Call now or request your estimate.
+              If your current system no longer meets your cooling needs, we can help with an
+              estimate, proper sizing and financing options. Call now or request your estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

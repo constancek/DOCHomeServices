@@ -27,7 +27,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in North Bend',
-        body: 'In North Bend, we give each room its own lighting plan. Over a kitchen island and counters we aim focused light down, and recessed lights can carry an even layer across an open great room. Living spaces gain depth from ambient light overhead plus accent light on shelves or a feature wall. A tall entry often needs a hanging fixture and wall lights together to reach the stairs and landing. Bedrooms and baths take fixtures that fit the house, and a finished lower level gets light carried right out to the walls. If a light quits, try a spare bulb, toggle the switch and look over the breaker panel.',
+        body: 'In North Bend, we give each room its own lighting plan. Over a kitchen island and counters we aim focused light down, and recessed lights can carry an even layer across an open great room. Living spaces gain depth from ambient light overhead plus accent light on shelves or a feature wall. A tall entry often needs a hanging fixture and wall lights together to reach the stairs and landing. Bedrooms and baths take fixtures that fit the house, and a finished lower level gets light carried right out to the walls. When a light in any of those rooms quits, try a spare bulb, toggle the switch and look over the breaker panel before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in North Bend',

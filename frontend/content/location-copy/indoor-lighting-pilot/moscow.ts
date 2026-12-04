@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Moscow',
-        body: 'Since a pre-war house in Moscow got one light per room, we rethink the house as a whole instead of trading fixture for fixture. Over the kitchen counters, where you slice and rinse, we add task light, from fixtures or recessed lights if the plaster allows. The front room gets layers, a general glow from overhead and accent light down by the chairs. Bedrooms and baths get fixtures that look at home in an old house, and the cellar gets light spread to every wall. When a light dies, a new bulb, the wall switch and the breaker are worth a look first.',
+        body: 'Since a pre-war house in Moscow got one light per room, we rethink the house as a whole instead of trading fixture for fixture. Over the kitchen counters, where you slice and rinse, we add task light, from fixtures or recessed lights if the plaster allows. The front room gets layers, a general glow from overhead and accent light down by the chairs. Bedrooms and baths get fixtures that look at home in an old house, and the cellar gets light spread to every wall. If one of the existing lights dies before any of that happens, a new bulb, the wall switch and the breaker are worth a look first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Moscow',

@@ -4,7 +4,7 @@ export const parkHills: LocationServiceCopy = {
   localParagraph:
     'Incorporated in 1927, Park Hills is a hillside city hugging Devou Park, and houses from those decades often keep their first water lines. Census figures put the median home at 1953, most households own, and a sizable share of homes sit in larger apartment buildings. So the emergency may be a family water heater quitting on a weekend or a leak dripping through a stack of flats. We stem the flow, then present a flat price for approval.',
   emergencyParagraph:
-    'Water raining through the ceiling of a finished room, or sewage seeping up where children play, never improves by waiting. Northern Kentucky shares the Cincinnati count of about 100 freezing nights a year in NOAA normals, and hillside houses catch the worst of the wind. We get plumbers up these slopes the same day on most calls, Sunday included.',
+    'Water raining through the ceiling of a finished room, or sewage seeping up where children play, never improves by waiting. Cold brings more of these calls: Northern Kentucky shares the Cincinnati count of about 100 freezing nights a year in NOAA normals, and hillside houses catch the worst of the wind. We get plumbers up these slopes the same day on most calls, Sunday included.',
   commonIntro:
     'From older slope-side houses to the newer apartment blocks, these four come up most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Park Hills',
-        body: 'Turn off the main valve, typically next to the meter where the line comes in. For a leaking heater, also close the cold-water valve above it and switch off its power or fuel. Stay away from the fixtures in question and keep youngsters and pets away from any sewage. A gas smell means leaving the house first and calling the gas utility or 911 from the street. We coach you through it by phone.',
+        body: 'Turn off the main valve first, typically next to the meter where the line comes in. For a leaking heater, also close the cold-water valve above it and switch off its power or fuel. Then stay away from the fixtures in question and keep youngsters and pets away from any sewage. A gas smell changes the order: leave the house first and call the gas utility or 911 from the street. Whatever you are facing, we coach you through it by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Call Us for Emergency Plumbing',
@@ -54,7 +54,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'Do you bill evening and weekend plumbing visits higher in Park Hills?',
-        a: 'They are not. A Sunday visit costs the same flat rate as a Wednesday one, without overtime or weekend markups. We diagnose the fault, give you the number and begin the repair only after you approve it.',
+        a: 'We don’t. A Sunday visit costs the same flat rate as a Wednesday one, without overtime or weekend markups. We diagnose the fault, give you the number and begin the repair only after you approve it.',
       },
     ],
   },

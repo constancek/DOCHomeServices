@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley Village is almost entirely detached, owner-occupied houses, and Census figures put the median at 1959, with most built from the 1940s through the 1970s. A new water heater here usually goes in a basement or utility room with room to work, though older installs often still have the original shutoff valves and vent pipe, which we replace or correct as part of the job. Gas service is common in Amberley. If a part would fix your tank, you’ll hear that from us first.',
+    'Amberley Village is almost entirely detached, owner-occupied houses, and Census figures put the median at 1959, with most built from the 1940s through the 1970s. A new water heater here usually goes in a basement or utility room with room to work, though older installs often still have the original shutoff valves and vent pipe, which we replace or correct as part of the job. Gas service is common in Amberley, and on a gas heater that old vent pipe is the part that matters most. If a part would fix your tank, you’ll hear that from us first.',
   emergencyParagraph:
-    'Water running from the tank: turn the cold inlet handle, then shut the gas cock or kill its circuit. Any whiff of gas: head out, leave the lights be, ring the gas utility once outside. Carbon monoxide detector sounding: people out first. Elderly parents and sick relatives come first; most new tanks go in the day you call, weekends too.',
+    'If water is running from the tank, turn the cold inlet handle, then shut the gas cock or kill its circuit. At any whiff of gas, head out, leave the lights be and ring the gas utility once outside. If a carbon monoxide detector sounds, get people out first. Elderly parents and sick relatives come first with us too, and most new tanks go in the day you call, weekends included.',
   commonIntro:
     'These are the signs we look for in Amberley Village that point to a new tank:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Amberley Village',
-        body: 'Pick the heater by your household’s peak hot water use, not by what the old tank was. People and bathrooms are the starting point. Most homes here have gas service, and we install the fuel your house already has, checking the gas line and vent first. Amberley has its own zoning review for covered projects; we confirm what applies and pull the permit where one is needed. The old tank leaves with us. Tankless is available if you ask for it, never as the default.',
+        body: 'Pick the heater by your household’s peak hot water use, not by what the old tank was, which makes people and bathrooms the starting point. Most homes here have gas service, and we install the fuel your house already has, checking the gas line and vent first. Amberley has its own zoning review for covered projects, so we confirm what applies and pull the permit where one is needed. When the new heater is in, the old tank leaves with us. Tankless is available if you ask for it, never as the default.',
       },
       {
         title: 'Financing a New Water Heater in Amberley Village',
@@ -42,7 +42,7 @@ export const amberley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Amberley Village Choose Us for Water Heater Installation',
     whyParagraph:
-      'Family owned since 1993, we’ve fitted new water heaters across the northern suburbs. Licensed, insured technicians who’ve cleared background checks, one set price agreed before work, and a plain promise: we make it right or you don’t pay.',
+      'Family owned since 1993, we’ve fitted new water heaters across the northern suburbs. Our technicians are licensed, insured and cleared through background checks, you agree to one set price before work, and the promise is plain: we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is water heater installation in Amberley Village?',
@@ -54,7 +54,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'What size water heater is right for a house in Amberley Village?',
-        a: 'Look at how many people live there, how many bathrooms are in regular use, and what happens in the busiest hour. Guests over the holidays count too. We size to that peak so the last shower in line still gets hot water.',
+        a: 'Size it to the busiest hour in the house. Look at how many people live there, how many bathrooms are in regular use, and what happens when everyone is getting ready at once. Guests over the holidays count too, since a full house draws on the tank hardest. We size to that peak so the last shower in line still gets hot water.',
       },
     ],
   },

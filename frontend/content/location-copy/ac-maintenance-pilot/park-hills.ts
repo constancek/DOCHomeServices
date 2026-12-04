@@ -31,7 +31,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for it when the AC came with the house and no paperwork, when you moved in over the winter, when the basement floor by the air handler is damp, or when a squeal has joined the hum. A top floor that gives up by late afternoon is another reason. An owner of a building on the hill saves time with one spring booking for all units. Pass on it if we serviced the system inside a year and nothing has changed. A dead or iced AC is AC Repair territory. If we’ve told you the condenser is done, put that money toward AC Installation & Replacement.',
+        body: 'Pay for it when the AC came with the house and no paperwork, when you moved in over the winter, when the basement floor by the air handler is damp, or when a squeal has joined the hum. A top floor that gives up by late afternoon is another reason, since the system is struggling to keep up. An owner of a building on the hill saves time with one spring booking for all units. Pass on it if we serviced the system inside a year and nothing has changed. A tune-up also isn’t the answer to every problem: a dead or iced AC is AC Repair territory, and if we’ve told you the condenser is done, put that money toward AC Installation & Replacement.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Park Hills',
@@ -40,7 +40,7 @@ export const parkHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Park Hills Book AC Maintenance With Us',
     whyParagraph:
-      'We know hillside pads, basement air handlers and the leaf load on hillside lots in Park Hills. Licensed and insured technicians, background checks and drug tests for every employee, and a family business since 1993.',
+      'We know hillside pads, basement air handlers and the leaf load on hillside lots in Park Hills. The technicians who come out are licensed and insured, every employee passes background checks and drug tests, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How is the price of an AC tune-up set in Park Hills?',
@@ -52,7 +52,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'What can I safely do for my AC between visits?',
-        a: 'Put in a fresh filter when the old one turns grey, sweep leaves and twigs off the pad and away from the coil, keep registers and return grilles uncovered, and give the thermostat new batteries. The cabinet panels and copper lines stay untouched until a technician arrives.',
+        a: 'Put in a fresh filter when the old one turns gray, sweep leaves and twigs off the pad and away from the coil, keep registers and return grilles uncovered, and give the thermostat new batteries. The cabinet panels and copper lines stay untouched until a technician arrives.',
       },
     ],
   },

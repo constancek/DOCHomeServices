@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Old pipe is behind nearly every backup in Elmwood Place. The village was laid out in 1875, and more than six in ten homes predate 1940, by Census count, so we expect clay or cast-iron laterals with joints roots like and a basement floor drain sitting lowest. About a quarter of homes are doubles or small apartment buildings on one shared line, and over six in ten are rented. Owners, landlords and tenants all use this page. You approve a written flat rate before we work on the pipe.',
+    'Old pipe is behind nearly every backup in Elmwood Place. The village was laid out in 1875, and more than six in ten homes predate 1940, by Census count, so we expect clay or cast-iron laterals with joints roots like and a basement floor drain sitting lowest. About a quarter of homes are doubles or small apartment buildings on one shared line, and over six in ten are rented, which is why owners, landlords and tenants all end up reading this page. Whoever calls, you approve a written flat rate before we work on the pipe.',
   emergencyParagraph:
     'Basement sewage here is contaminated water, so children and pets keep upstairs. Hold the toilets and the washing machine until the line is open, since it all comes back. Close the main valve if the water keeps rising and it is safe to reach. Backups in Elmwood Place usually get reached the day you call, weekend days too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Elmwood Place',
-        body: 'A village laid out this long ago puts roots first on our list. They slip into clay and cast-iron joints and thicken until little passes. Old pipe also cracks and sometimes caves, and a caved section will not reopen for any cable. In doubles and small apartment buildings, several kitchens send grease down the one line they share. A sagging run collects solids. Once in a while the blockage sits in the public sewer, not on the lot. Each cause asks for different work, so the camera leads.',
+        body: 'A village laid out this long ago puts roots first on our list, because they slip into clay and cast-iron joints and thicken until little passes. Pipe that old also cracks and sometimes caves, and a caved section will not reopen for any cable. In doubles and small apartment buildings, several kitchens send grease down the one line they share, and a sagging run collects solids wherever it dips. Once in a while the blockage sits in the public sewer, not on the lot at all. Each cause asks for different work, so the camera leads.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Elmwood Place',
@@ -46,7 +46,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What do I do right now if sewage is backing up in Elmwood Place?',
-        a: 'Get children and pets out first, then stop all water use, including in the other half of a double. If it keeps climbing and the main valve is safe to reach, close it. Tenants phone the landlord, and owners phone us. Carpet and drywall the sewage soaked are porous and have to come out.',
+        a: 'Get children and pets out first, then stop all water use, including in the other half of a double. If it keeps climbing and the main valve is safe to reach, close it. Tenants phone the landlord, and owners phone us. Once it’s cleared, expect some cleanup: carpet and drywall the sewage soaked are porous and have to come out.',
       },
       {
         q: 'What does it cost to fix a sewer backup in Elmwood Place?',

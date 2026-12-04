@@ -27,7 +27,7 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Bond Hill',
-        body: 'Nearly everything we mount in this neighborhood is line-voltage hardware screwed to the house, like the lantern beside a front door, a sconce at the side entrance or a motion-sensing lamp over the back steps. Old houses often need a new junction box too. Yard pieces, from step markers to accent spots, draw low voltage off a transformer, so a small city lot costs little to keep lit. Each outdoor fixture is wet-location rated, and LED keeps usage modest. A lamp that has died may need only a new bulb, the switch or breaker, a GFCI reset or a timer or photocell tweak.',
+        body: 'Nearly everything we mount in this neighborhood is line-voltage hardware screwed to the house, like the lantern beside a front door, a sconce at the side entrance or a motion-sensing lamp over the back steps, and old houses often need a new junction box to carry it. Yard pieces, from step markers to accent spots, draw low voltage off a transformer, so a small city lot costs little to keep lit. Each outdoor fixture is wet-location rated, and LED keeps usage modest. Before replacing anything, we check the simple causes, because a lamp that has died may need only a new bulb, the switch or breaker, a GFCI reset or a timer or photocell tweak.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Bond Hill',
@@ -35,7 +35,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Bond Hill',
-        body: 'Rain soaks into exterior connections and frost pries them apart, roughly 100 nights a year around Cincinnati, according to NOAA. Our crews pull outdoor-rated cable, seal each joint against seepage, guard exterior runs with GFCI and add a dedicated circuit when the new load is heavy. Trenching and any new indoor switch get priced first. Within city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull one whenever the job requires it.',
+        body: 'Rain soaks into exterior connections and frost pries them apart, roughly 100 nights a year around Cincinnati, according to NOAA, so outdoor wiring has to hold up to both. Our crews pull outdoor-rated cable, seal each joint against seepage, guard exterior runs with GFCI and add a dedicated circuit when the new load is heavy. Any trenching and any new indoor switch get priced before work starts. Within city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull one whenever the job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Outdoor Lighting',

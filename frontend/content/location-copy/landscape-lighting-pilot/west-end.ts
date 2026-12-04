@@ -12,7 +12,7 @@ export const westEnd: LocationServiceCopy = {
     },
     {
       q: 'I rent in the West End. Can I get the yard lit?',
-      a: 'Take it to the owner, because stakes and buried wire become part of the building and only the owner can approve them. Ohio’s ORC 5321.04 (A)(4) makes a landlord keep the electrical fixtures that come with a rental safe and working. We install lights, not leases, so the owner books us.',
+      a: 'Take it to the owner, because stakes and buried wire become part of the building and only the owner can approve them. Ohio law points the same way: ORC 5321.04 (A)(4) makes a landlord keep the electrical fixtures that come with a rental safe and working, which is one more reason the decision sits with the owner. We install lights, not leases, so the owner is the one who books us.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in the West End',
-        body: 'On a narrow lot the brick and stone are the show, so we light the surfaces. A soft graze up a garden wall, a warm accent on the porch columns and the trim, and path light only where people walk. Layered like that, a tiny yard looks deliberate instead of floodlit. Fixtures stay low and dark so they vanish in daylight, and nothing glares toward the street. The result is steps you can see, entry points and dark corners lit for better security, a front that holds up after sunset and a back garden you’ll actually sit in after dark.',
+        body: 'On a narrow lot the brick and stone are the show, so we light the surfaces: a soft graze up a garden wall, a warm accent on the porch columns and the trim, and path light only where people walk. Layered like that, a tiny yard looks deliberate instead of floodlit. Fixtures stay low and dark so they vanish in daylight, and nothing glares toward the street. The result is steps you can see, entry points and dark corners lit for better security, a front that holds up after sunset and a back garden you’ll actually sit in after dark.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in the West End',
-        body: 'A rowhouse lot near Betts-Longworth seldom needs much wire, and the bill rises mainly with each head added. Nearly all of it runs at 12 volts from a small transformer, on wire built for burial, with joints sealed watertight so damp garden soil can’t corrode them. The transformer gets more capacity than the first plan needs, a GFCI outlet and a bracket above snow shoveled off the stoop. Line-voltage work means a permit, and we pull it.',
+        body: 'A rowhouse lot near Betts-Longworth seldom needs much wire, so the bill rises mainly with each head added. Nearly all of it runs at 12 volts from a small transformer, on wire built for burial, with joints sealed watertight so damp garden soil can’t corrode them. The transformer itself gets more capacity than the first plan needs, a GFCI outlet and a bracket above the snow shoveled off the stoop. Line-voltage work is a different matter, since it means a permit, and we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the West End Choose Us for Landscape Lighting',

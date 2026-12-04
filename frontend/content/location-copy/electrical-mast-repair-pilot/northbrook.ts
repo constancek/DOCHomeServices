@@ -29,15 +29,15 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Northbrook',
-        body: 'When the conduit is still solid and the fault is a strap working free, a weatherhead seal that’s dried out or flashing worn thin, we make a targeted repair. Conduit that has bent, rusted or been flattened in a storm is replaced, and any cable with a split or chalky jacket comes out with it every time. Houses built in Northbrook in the 1960s and 1970s may still carry their first cable. Before planning, our electrician checks the panel and meter socket so the new parts suit the actual service. Aging wiring inside can lead to a talk about home rewiring.',
+        body: 'When the conduit is still solid and the fault is a strap working free, a weatherhead seal that’s dried out or flashing worn thin, we make a targeted repair. Conduit that has bent, rusted or been flattened in a storm is replaced, and any cable with a split or chalky jacket comes out with it every time, which matters because houses built in Northbrook in the 1960s and 1970s may still carry their first cable. Before planning, our electrician checks the panel and meter socket so the new parts suit the actual service, and if the wiring inside is aging too, that can lead to a talk about home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in Northbrook',
-        body: 'Storms account for most of the bent masts in Northbrook. Say a limb catches the overhead service on its way down. The pole sits firm, so the mast gets yanked instead. Strong wind does the same, year after year. Real trouble starts once that lean splits the roof seal or pries the service bracket off the wall. Water follows, and the utility leaves the service off until we’ve repaired it. Whatever the storm did to the homeowner’s side is for your own insurance to look at. Once it has gone, stand in the driveway and check the mast is straight, the weatherhead snug and the meter box in place.',
+        body: 'Storms account for most of the bent masts in Northbrook. When a limb catches the overhead service on its way down, the pole sits firm, so the mast is what gets yanked, and strong wind does the same thing slowly, year after year. The real trouble starts once that lean splits the roof seal or pries the service bracket off the wall, because water follows, and the utility leaves the service off until we’ve repaired it. Whatever the storm did to the homeowner’s side is for your own insurance to look at. Once the storm has passed, stand in the driveway and check that the mast is straight, the weatherhead snug and the meter box in place.',
       },
       {
         title: 'The Utility’s Side and Yours in Northbrook',
-        body: 'The utility’s ownership covers the overhead service from the pole to its bracket on your house, plus the meter. Your share is the meter box, cable, weatherhead, riser and mast. Jobs here follow one order. The utility disconnects, our electrician completes the work, usually in one day, the inspector visits, and then power is restored. That’s the reason we file the permit when you book.',
+        body: 'The utility’s ownership covers the overhead service from the pole to its bracket on your house, plus the meter, and your share is the meter box, cable, weatherhead, riser and mast. Because both sides are involved, jobs here follow one order: the utility disconnects, our electrician completes the work, usually in one day, the inspector visits, and then power is restored. Reconnection waits on that inspection, which is the reason we file the permit when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Mast Repair',
@@ -54,7 +54,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'Is storm damage the main reason masts fail in Northbrook?',
-        a: 'Yes, it’s the most common reason we’re called out. A falling limb on the wires pulls the mast over, which can loosen the roof flashing and let rain reach the meter base by way of the cable. Wind bends masts gradually too.',
+        a: 'Yes, it’s the most common reason we’re called out. A falling limb on the wires pulls the mast over, which can loosen the roof flashing and let rain reach the meter base by way of the cable. Not every failure is that sudden, though, because wind also bends masts gradually.',
       },
     ],
   },

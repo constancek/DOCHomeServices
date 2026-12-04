@@ -27,24 +27,24 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in West Chester',
-        body: 'We open the drain at the foot of the tank, run the hose to the floor drain, and flush until the grit stops coming. That grit is minerals out of the water, piled on the tank bottom, and the burner or elements have to fire through it. Next, the anode: the rod that gives itself up to corrosion so the shell holds out. Worn thin, it gets a quote. We trip the relief valve and confirm its discharge pipe runs where it should. Gas models get burner, pilot, vent and gas fitting checked; electric, elements and thermostats. In older basements we try the shutoff. No part goes in without approval.',
+        body: 'We open the drain at the foot of the tank, run the hose to the floor drain, and flush until the grit stops coming. That grit is minerals out of the water, piled on the tank bottom, and the burner or elements have to fire through it. With the tank clean, we turn to the anode, the rod that gives itself up to corrosion so the shell holds out, and if it is worn thin, it gets a quote. We trip the relief valve and confirm its discharge pipe runs where it should. On gas models we check the burner, pilot, vent and gas fitting, on electric ones the elements and thermostats, and in older basements we try the shutoff as well. No part goes in without your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In the township, the best candidates are healthy tanks that have never seen a flush, and houses that just changed hands without a service record. A rumble that started this winter is another. Pass on it when the steel is already leaking; you’re past maintenance and into a replacement, which a flush won’t delay. Brown water from the hot side, or a heater at the tail of its run, gets the same honest note from us before we charge for anything. Handy owners can drain a pail or two between visits. A yearly appointment is what we’d book in your shoes.',
+        body: 'In the township, the best candidates are healthy tanks that have never seen a flush, houses that just changed hands without a service record, and heaters with a rumble that started this winter. Pass on it when the steel is already leaking; you’re past maintenance and into a replacement, which a flush won’t delay. Brown water from the hot side, or a heater at the tail of its run, gets the same honest note from us before we charge for anything. Between visits, handy owners can drain a pail or two, though a yearly appointment is what we’d book in your shoes.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in West Chester',
-        body: 'Tanks in West Chester get the flush and the anode inspection. Tankless units get descaling, where we circulate a cleaning solution through the heat exchanger, plus a cleaned inlet screen. Gas service is common here, so venting and burners take up most of a gas visit; electric heaters get their elements and wiring checked. Tankless as a future upgrade comes up only if you raise it.',
+        body: 'Tanks in West Chester get the flush and the anode inspection, while tankless units get descaling, where we circulate a cleaning solution through the heat exchanger, plus a cleaned inlet screen. The fuel shapes the rest of the visit. Gas service is common here, so venting and burners take up most of a gas visit, and electric heaters get their elements and wiring checked instead. Tankless as a future upgrade comes up only if you raise it.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Every technician is licensed, insured, background-checked and drug-tested. Quotes are flat and approved in advance, there’s no overtime on weekends, and the company has been family run since 1993. Not right? You don’t pay.',
+      'Every technician is licensed, insured, background-checked and drug-tested. Quotes are flat and approved in advance, weekends carry no overtime, and the company has been family run since 1993. If the work isn’t right, you don’t pay for it.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance run in West Chester?',
-        a: 'A flat price, quoted on the spot and approved before work. What sets it: tank or tankless, the fuel, and how reachable the heater is. Open basement floor is quick; a condo closet with the door frame tight around the tank takes longer. Weekends are billed the same.',
+        a: 'It runs a flat price, quoted on the spot and approved before any work starts. The figure depends on whether you have a tank or tankless heater, the fuel it burns and how easy it is to reach. A heater on an open basement floor is quick to service, while a condo closet with the door frame tight around the tank takes longer. Weekends are billed the same as weekdays.',
       },
       {
         q: 'How often should I book water heater service?',

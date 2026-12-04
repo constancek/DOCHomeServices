@@ -60,7 +60,7 @@ const winter = [
 const faqs = [
   { q: 'Do you offer financing for ceiling fan installation?', a: 'Yes. We offer financing for qualifying homeowners, which is handy when you are combining a fan with other electrical work like lighting or a switch upgrade.' },
   { q: 'Is ceiling fan installation safe on vaulted or high ceilings?', a: 'Yes. We use proper extension (down) rods and fan-rated anchoring suited to the height and the fan’s weight, and we bring the right equipment to install safely on vaulted and high ceilings.' },
-  { q: 'How do I choose the right ceiling fan size for my room?', a: 'Match the blade span to the room: larger rooms need wider blades, and ceiling height affects whether you need a down rod or a flush mount. We help you pick the right size and style for the space.' },
+  { q: 'How do I choose the right ceiling fan size for my room?', a: 'Match the blade span to the room, because larger rooms need wider blades to move enough air. Ceiling height is the second factor, since it decides whether you need a down rod or a flush mount. We help you pick the right size and style for the space.' },
   { q: 'What should I do if my ceiling fan starts making noise?', a: 'Noise usually means loose mounting, unbalanced blades, or a worn motor. We can rebalance the blades, resecure the mount, or replace the fan if the motor is failing.' },
 ];
 
@@ -117,24 +117,27 @@ export default function CeilingFanPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Ceiling fan installation across {site.serviceArea} usually depends on the box in the
             ceiling. A standard light fixture box is often not built for a fan’s weight or motion, so we
-            check it and fit a fan-rated box when needed. Vaulted ceilings may need a down rod, and
-            porches need a weather-rated model. If an existing fan only wobbles, rebalancing the blades
-            or tightening the mount may be all it needs. You know the cost before the old fixture comes
-            down.
+            check it first and fit a fan-rated box when needed. The rest of the job follows the room
+            itself: vaulted ceilings may need a down rod to bring the blades down to a useful height,
+            and porches need a weather-rated model that can handle damp air. Not every call ends in a
+            new fan, either. If an existing fan only wobbles, rebalancing the blades or tightening the
+            mount may be all it needs, and whichever way it goes, you know the cost before the old
+            fixture comes down.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Ceiling Fan Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A professionally installed ceiling fan improves comfort, airflow, and energy efficiency
-            throughout your home. Whether you are upgrading an outdated fixture or adding a new fan in
-            a bedroom, living room, or outdoor space, proper installation ensures safe wiring and
-            secure support.
+            A professionally installed ceiling fan improves comfort, airflow and energy
+            efficiency throughout your home. Upgrading an outdated fixture and adding a new fan
+            in a bedroom, living room or outdoor space both depend on the same two things, safe
+            wiring and secure support, and proper installation gets both right.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Hanging a fan for the first time or replacing an older unit, our ceiling fan installation
-            service makes the process simple and stress-free.
+            Hanging a fan where there was never one before and replacing an older unit call for the
+            same checks on the box and the wiring, so our ceiling fan installation service handles
+            both the same way and keeps the process simple and stress-free for you.
           </p>
         </MainWithSidebar>
       </section>
@@ -143,7 +146,7 @@ export default function CeilingFanPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/ceiling-fan-installation.webp)' }}
             role="img"
             aria-label="Ceiling fan"
@@ -165,8 +168,9 @@ export default function CeilingFanPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              A new installation can improve airflow, refresh the appearance of a room, and enhance
-              overall comfort.
+              Most of these signs point to a worn motor, a loose mount or tired controls, and once a
+              fan reaches that stage a new installation usually does more than another repair. It
+              improves airflow, refreshes the look of the room and makes the space more comfortable.
             </p>
           </div>
         </div>
@@ -194,12 +198,13 @@ export default function CeilingFanPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Whether you need a new installation or a ceiling fan replacement, we focus on safety and
-              long-term performance.
+              We follow these same steps for a new installation and for a ceiling fan replacement,
+              because a fan that is wired safely and anchored to the right box stays safe and keeps
+              performing well over the long term.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing a ceiling fan installation with a homeowner"
@@ -285,7 +290,9 @@ export default function CeilingFanPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Proper installation ensures the fan operates safely in both heating and cooling seasons.
+            Running in reverse all winter and forward all summer puts the mount and motor to work
+            year round, so proper installation is what keeps the fan operating safely through both
+            the heating and cooling seasons.
           </p>
 
           {/* Why us */}
@@ -327,8 +334,9 @@ export default function CeilingFanPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule a Ceiling Fan Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to upgrade your space or replace an outdated unit? Enjoy improved airflow and
-              comfort. Call now or request an estimate.
+              If you want to upgrade a room or replace an outdated unit, a new ceiling fan
+              improves airflow and comfort from the day it goes up. Call now or request an
+              estimate to get started.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

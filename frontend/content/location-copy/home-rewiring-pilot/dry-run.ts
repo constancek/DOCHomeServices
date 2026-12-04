@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dryRun: LocationServiceCopy = {
   localParagraph:
-    'Dry Run is a newer suburb, with a median year built of 1986 in Census figures and almost every home a single-family house. Its wiring is usually grounded copper in fine shape, so a whole-house rewire is seldom the answer. Owners call when a sale is coming and an inspector flags something, when an addition needs circuits, or when one circuit keeps failing. Some 1960s and 1970s houses may have aluminum branch wiring. We test, tell you if nothing needs changing, and agree a written scope and flat price.',
+    'Dry Run is a newer suburb, with a median year built of 1986 in Census figures and almost every home a single-family house. Its wiring is usually grounded copper in fine shape, so a whole-house rewire is seldom the answer. Owners call when a sale is coming and an inspector flags something, when an addition needs circuits, or when one circuit keeps failing, and in some 1960s and 1970s houses, the call may be about aluminum branch wiring. We test, tell you if nothing needs changing, and agree a written scope and flat price.',
   commonIntro:
     'In the 1970s through 2000s houses along Clough Pike in Dry Run, these signs usually lead to a call:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Dry Run',
-        body: 'In Dry Run, the readings mostly call for partial work, like separate kitchen circuits, new lines for an addition or finished basement, or a circuit or two that keep failing. When a 1960s or 1970s house turns out to have aluminum or worn original wire everywhere, a whole-house rewire gets priced beside the partial job, with circuits balanced, breakers updated and a panel upgrade only where the panel can’t carry what’s added. You decide. Before booking, check the GFCI outlets in the garage, baths and outside, since one can kill several others, and see if the breaker holds.',
+        body: 'In Dry Run, the readings mostly call for partial work, like separate kitchen circuits, new lines for an addition or finished basement, or a circuit or two that keep failing. A whole-house rewire comes into it only when a 1960s or 1970s house turns out to have aluminum or worn original wire everywhere, and then it gets priced beside the partial job, with circuits balanced, breakers updated and a panel upgrade only where the panel can’t carry what’s added. You decide between them. Before booking, check the GFCI outlets in the garage, baths and outside, since one tripped GFCI can kill several other outlets, and see if the breaker holds.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Dry Run',
-        body: 'There’s no need to move out. Our electricians finish one part of the house before starting the next, give notice before power goes off, and the scope lists the walls and ceilings that will be opened. In unincorporated Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections. We pull the permit and attend the final, so the paperwork is ready if you’re selling.',
+        body: 'There’s no need to move out during a rewire. Our electricians finish one part of the house before starting the next and give notice before the power goes off, and the written scope lists the walls and ceilings that will be opened, so you know which rooms to clear. In unincorporated Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we pull the permit and attend the final ourselves, so the paperwork is ready if you’re selling.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Home Rewiring',

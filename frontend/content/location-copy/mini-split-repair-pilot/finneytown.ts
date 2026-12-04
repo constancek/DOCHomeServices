@@ -4,17 +4,17 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'In Finneytown, the typical house is a postwar one, and Census figures show 52.5% went up between 1940 and 1959. Ductwork from that era rarely reached a basement rec room or a family room built on later, so that is where most of the mini-splits we service hang. The condenser usually sits on a small pad by the patio, its line set climbing the siding to the head. We work out which part quit and quote it, and the job waits for your go-ahead.',
   emergencyParagraph:
-    'Roughly 21 days a year pass 90F in National Weather Service records, and a family room or back bedroom goes stuffy once its head quits. Grandparents, babies and sick children feel it first. Pouring water, a scorched smell or a tripping breaker means kill it at the panel. We usually make it out the same day, weekends too.',
+    'Roughly 21 days a year pass 90F in National Weather Service records, and a family room or back bedroom goes stuffy once its head quits, which grandparents, babies and sick children feel first. If you see pouring water, smell scorching or the breaker keeps tripping, kill the system at the panel. On most calls in Finneytown, we make it out the same day, weekends too.',
   commonIntro:
     'Most ductless heads in this part of Springfield Township cool a room the 1950s ducts missed, and these are the faults they develop.',
   localFaqs: [
     {
       q: 'Who issues the permit to replace a mini-split in Finneytown?',
-      a: 'There’s no city or village government here, only Springfield Township, and the township’s permit guide sends furnace and AC permits to Hamilton County. Repairs to the unit you own are quoted and finished during the visit. If the system gets replaced, we pull the permit and set up the inspection.',
+      a: 'There’s no city or village government here, only Springfield Township, and the township’s permit guide sends furnace and AC permits to Hamilton County. That permit comes into play when the system gets replaced, in which case we pull it and set up the inspection. Repairs to the unit you own are simpler, quoted and finished during the visit.',
     },
     {
       q: 'Can a mini-split in Finneytown heat the room in winter too?',
-      a: 'It does both jobs, since the outdoor unit can move heat in either direction. Gas furnaces warm most houses in Finneytown, so the furnace still carries the coldest nights. Cold air from the head in heat mode, or an outdoor unit crusted in ice that won’t clear, is a fault we should look at.',
+      a: 'It does both jobs, since the outdoor unit can move heat in either direction. Gas furnaces warm most houses in Finneytown, though, so in those homes the furnace still carries the coldest nights. Cold air from the head in heat mode, or an outdoor unit crusted in ice that won’t clear, is a fault we should look at.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace a mini-split in Finneytown?',
-        a: 'A sound system with one failed part that’s still available deserves the fix. Weigh a new one for a failed compressor, a leaking coil or a unit that lets you down every season. The data plate on the outdoor unit shows the install year. We price both options.',
+        a: 'A sound system with one failed part that’s still available deserves the fix. A failed compressor, a leaking coil or a unit that lets you down every season is the point to weigh a new one, and the data plate on the outdoor unit shows the install year to help you judge. We price both options.',
       },
       {
         q: 'Why does my mini-split drip water or blow warm air?',

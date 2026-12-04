@@ -12,7 +12,7 @@ export const mountWashington: LocationServiceCopy = {
     },
     {
       q: 'Can my landlord upgrade the garage lights in my rental in Mount Washington?',
-      a: 'Yes, though that choice belongs to the owner. Under Ohio’s ORC 5321.04 (A)(4), a landlord must see that the electrical fixtures he or she provides remain in good and safe working order. Email or text them about a dark garage. Swapping a burnt bulb stays on your side. Wiring is our end of it; the lease isn’t.',
+      a: 'Yes, though that choice belongs to the owner. Under Ohio’s ORC 5321.04 (A)(4), a landlord must see that the electrical fixtures he or she provides remain in good and safe working order, so email or text them about a dark garage. Swapping a burnt bulb stays on your side, and anything past that goes through the owner. Wiring is our end of it; the lease isn’t.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Washington',
-        body: 'Outdoors, sealed lamps rated for weather, some on motion sensors, cover the overhead door, the sloping drive and the path to the front step. A postwar garage may borrow one circuit from the kitchen or basement, and added lights can tip it over. Then we pull a dedicated line, price it first, and fit tool outlets during that trip to avoid another visit and permit. Inspection Bureau, Inc. (IBI) reviews city electrical permits.',
+        body: 'Outdoors, sealed lamps rated for weather, some on motion sensors, cover the overhead door, the sloping drive and the path to the front step. Inside, the circuit is the question, because a postwar garage may borrow one circuit from the kitchen or basement and added lights can tip it over. When that happens we pull a dedicated line, price it first, and fit tool outlets during that trip to avoid another visit and permit, with the permit reviewed by Inspection Bureau, Inc. (IBI), which handles city electrical permits.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of garage lighting worked out in Mount Washington?',
-        a: 'On Beechmont-area jobs, the bill tracks fixture count, their layout, how much wire gets pulled and whether the garage earns a dedicated circuit. A flat-rate quote comes first, and we file the permit wherever one applies. Homeowners on the ridge who qualify can finance the work.',
+        a: 'On Beechmont-area jobs, the bill tracks fixture count, their layout, how much wire gets pulled and whether the garage earns a dedicated circuit. You see a flat-rate quote built from those before work begins, and we file the permit wherever one applies. Homeowners on the ridge who qualify can finance the work.',
       },
       {
         q: 'How long does a garage lighting installation take?',

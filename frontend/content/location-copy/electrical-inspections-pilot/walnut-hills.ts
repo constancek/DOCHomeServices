@@ -8,7 +8,7 @@ export const walnutHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The heat in my Walnut Hills apartment keeps tripping the breaker. Who handles it?',
-      a: 'Your landlord. Report it in writing, with dates. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures supplied with the unit in good and safe working order. We inspect wiring, not leases; building management calls us, and we find out whether it’s the heater, the breaker or the circuit.',
+      a: 'Your landlord handles it, so report it in writing and note the dates. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures supplied with the unit in good and safe working order. We inspect wiring, not leases, so building management is the one who calls us, and then we find out whether the trouble is the heater, the breaker or the circuit.',
     },
     {
       q: 'I’m buying a rowhouse in Walnut Hills. Should I get an electrical inspection?',
@@ -27,7 +27,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every dead outlet is a wiring fault. Check the GFCI outlets in kitchens, baths and any laundry room first, since one trip can take others down with it; press reset. A breaker that tripped during a cold snap and has held since probably just carried too much heat for a moment. If that’s the whole story, you don’t need us. Owners should book an inspection when units still have two-prong outlets, fuses, extension cords doing permanent duty, or flickering on several circuits. Buying an older building with no recent electrical work is a good reason to call us in Walnut Hills too.',
+        body: 'Not every dead outlet is a wiring fault. Check the GFCI outlets in kitchens, baths and any laundry room first, since one trip can take others down with it, and press reset. A breaker that tripped during a cold snap and has held since probably just carried too much heat for a moment. If that’s the whole story, you don’t need us. Trouble that shows up across a building is different, and owners should book an inspection when units still have two-prong outlets, fuses, extension cords doing permanent duty, or flickering on several circuits. Buying an older building with no recent electrical work is a good reason to call us in Walnut Hills too, since the wiring’s condition is hard to judge from a walk-through.',
       },
       {
         title: 'Inspection, Repair or Rewire in Walnut Hills?',
@@ -36,7 +36,7 @@ export const walnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Walnut Hills Landlords and Owners Call Us',
     whyParagraph:
-      'We inspect whole buildings here, not just single units, and write findings an owner can budget from. Our electricians are licensed and insured, background-checked and drug-tested, with flat-rate prices agreed first.',
+      'We inspect whole buildings here, not just single units, and write findings an owner can budget from. The electricians doing it are licensed and insured, background-checked and drug-tested, and the flat-rate prices are agreed first.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Walnut Hills?',

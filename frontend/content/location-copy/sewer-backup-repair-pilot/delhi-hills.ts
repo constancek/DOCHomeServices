@@ -29,7 +29,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Delhi Hills',
-        body: 'About seven in ten houses in Delhi Hills date from the 1950s through the 1970s, and that puts roots at the head of the list. They feel for any loose joint, slip in and grow into a mat. Grease is close behind, built up layer on layer by decades of cooking. A section that sagged holds standing water and traps solids, and an aging pipe can split or cave in. The public sewer is occasionally the culprit rather than your lateral. Each cause has a different remedy, so we look before we quote.',
+        body: 'About seven in ten houses in Delhi Hills date from the 1950s through the 1970s, and pipe of that age puts roots at the head of the list. They feel for any loose joint, slip in and grow into a mat. Grease is close behind, built up layer on layer by decades of cooking. Age brings trouble of its own as well: a section that sagged holds standing water and traps solids, and an aging pipe can split or cave in. Occasionally the public sewer is the culprit rather than your lateral. Each cause has a different remedy, so we look before we quote.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Delhi Hills',
@@ -37,7 +37,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Delhi Hills',
-        body: 'Snaking leaves the job half done. The cable cuts one clear lane through a root mat or a grease plug, and what it leaves on the pipe wall rebuilds the blockage on the same calendar. It cannot lift a sag at all. Homeowners who keep paying to snake one line in Delhi Hills are really paying for a missing diagnosis. A camera shows the real cause.',
+        body: 'Snaking leaves the job half done. The cable cuts one clear lane through a root mat or a grease plug, and what it leaves on the pipe wall rebuilds the blockage on the same calendar. If the real trouble is a sag where the pipe has settled, the cable cannot lift it at all, and the low spot keeps collecting waste. Homeowners who keep paying to snake one line in Delhi Hills are really paying for a missing diagnosis, and a camera shows the real cause.',
       },
     ],
     whyTitle: 'Why Homeowners on the Bluff in Delhi Hills Choose Us for Sewer Backup Repair',

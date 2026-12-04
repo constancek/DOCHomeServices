@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Building peaked in Blue Ash in the 1980s, and Census figures put the median home at 1981. Wiring from that era is usually fine. What runs short is room in the box, once an owner adds a charger in the garage, a hot tub or a finished lower level. We start by testing every breaker, the conductors in from the meter and the meter base itself. Sometimes one new circuit solves it and we’ll say so. Otherwise the replacement price is fixed before work begins.',
+    'Building peaked in Blue Ash in the 1980s, and Census figures put the median home at 1981. Wiring from that era is usually fine. What runs short is room in the box, once an owner adds a charger in the garage, a hot tub or a finished lower level. To tell which problem you have, we start by testing every breaker, the conductors in from the meter and the meter base itself. Sometimes one new circuit solves it and we’ll say so. Otherwise the replacement price is fixed before work begins.',
   emergencyParagraph:
     'Book a same-day call for a panel that’s hot, crackling, scorched, sparking or giving off a burning odor, or a breaker that refuses to stay on. Don’t touch a box with water on it. With dry hands and a cool panel, switch the breaker off. Smoke or flames mean go outside and dial 911. Weekends work the same way.',
   commonIntro:
@@ -33,11 +33,11 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Blue Ash',
-        body: 'A crowded panel isn’t necessarily a bad one. Test results decide, because a 1981 house can have a sound box or a worn one. Where a breaker has quit, a terminal has loosened or overheated, or a single circuit is faulty, we repair just that. Heat damage, scorching, no slots for the circuits you want, or a discontinued model with no parts point to replacement. You’ll see a price for each and make the call. Before booking, reset the tripped breaker and watch it for a while, and press the reset on garage, bathroom, kitchen and exterior GFCI outlets, as one can kill several.',
+        body: 'A crowded panel isn’t necessarily a bad one. Test results decide, because a 1981 house can have a sound box or a worn one. Where a breaker has quit, a terminal has loosened or overheated, or a single circuit is faulty, we repair just that. Heat damage, scorching, no slots for the circuits you want, or a discontinued model with no parts point to replacement. You’ll see a price for each and make the call. Some outages turn out simpler than they look, so before booking, reset the tripped breaker and watch it for a while, and press the reset on garage, bathroom, kitchen and exterior GFCI outlets, as one can kill several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Blue Ash',
-        body: 'Capacity is set by today’s load plus what’s on your list, an addition or a heat pump perhaps, not by the rating on the box coming out. Work on the meter base or service line enlarges the job, and we explain that before you agree. Duke Energy Ohio owns the meter and the line in, so its crew disconnects and later reconnects. Our office files for the permit and books the city inspection.',
+        body: 'Capacity is set by today’s load plus what’s on your list, an addition or a heat pump perhaps, not by the rating on the box coming out. If the meter base or service line also needs work, the job grows, and we explain that before you agree. That part brings in the utility, because Duke Energy Ohio owns the meter and the line in, so its crew disconnects and later reconnects. Our office files for the permit and books the city inspection around those visits.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'What tells me my panel in Blue Ash is due for replacement?',
-        a: 'Breakers that keep tripping, flicker as the air conditioner cycles, a warm breaker or a smell like scorched plastic, and appliances that seem to run weak. For most houses here, though, the giveaway is a box with every position already filled.',
+        a: 'The usual signs are breakers that keep tripping, flicker as the air conditioner cycles, a warm breaker or a smell like scorched plastic, and appliances that seem to run weak. For most houses here, though, the giveaway is a box with every position already filled.',
       },
       {
         q: 'Could I install a new panel myself in Blue Ash?',

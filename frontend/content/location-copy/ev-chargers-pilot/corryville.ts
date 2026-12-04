@@ -31,11 +31,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Corryville',
-        body: 'A resident who mostly walks to campus and drives only now and then may never outgrow the car’s portable cord, and we’ll tell the owner that. The cord takes household 120-volt current and restores a few miles hourly. Commuters in Corryville and two-EV households are the ones who usually need Level 2 with a 240-volt line to itself. Ask management whether the outlet the cord uses sits alone on its breaker, never bridge the gap with an extension cord, and report any receptacle that wobbles or feels warm. Without off-street parking, a home charger usually isn’t practical.',
+        body: 'A resident who mostly walks to campus and drives only now and then may never outgrow the car’s portable cord, and we’ll tell the owner that. The cord takes household 120-volt current and restores a few miles hourly. Commuters in Corryville and two-EV households are the ones who usually need Level 2 with a 240-volt line to itself. Ask management whether the outlet the cord uses sits alone on its breaker, never bridge the gap with an extension cord, and report any receptacle that wobbles or feels warm. Parking decides things too, because without off-street parking a home charger usually isn’t practical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Corryville',
-        body: 'In Corryville, capacity in an apartment building comes down to the load calculation, never to the building’s age. If it’s there, each charger runs on its own circuit, typically on a 40 to 60 amp breaker depending on the unit. If not, the owner sees load management and a panel or service upgrade priced side by side and decides. The electrical permit we pull is reviewed and inspected by Inspection Bureau, Inc.',
+        body: 'In Corryville, capacity in an apartment building comes down to the load calculation, never to the building’s age. If the capacity is there, each charger runs on its own circuit, typically on a 40 to 60 amp breaker depending on the unit. If not, the owner sees load management and a panel or service upgrade priced side by side and decides between them. Whichever route the owner picks, the electrical permit we pull is reviewed and inspected by Inspection Bureau, Inc.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Corryville Choose Us for EV Charger Installation',

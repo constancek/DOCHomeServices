@@ -4,7 +4,7 @@ export const southFairmount: LocationServiceCopy = {
   localParagraph:
     'South Fairmount housing is old and largely rented. Census figures put 72.6% of homes before 1940 and about six in ten homes in renters’ hands, many of them in two-family houses and apartment buildings along Queen City and Harrison Avenues. Gas heats most of them; a quarter use electricity, which covers heat pumps as well as electric furnaces and baseboard. A heat pump here is often a later addition working with a gas furnace and old ductwork. We find the fault and price it before any work.',
   emergencyParagraph:
-    'NOAA’s normals for the Cincinnati airport show roughly 100 nights a year at 32F or below. When a South Fairmount heat pump stops on one, an old house or upstairs unit cools quickly, and infants, older relatives and anyone sick are most exposed. We repair heat pumps and their backup heat, mostly the same day, Saturdays and Sundays included.',
+    'NOAA’s normals for the Cincinnati airport show roughly 100 nights a year at 32F or below. When a heat pump in South Fairmount stops on one of them, an old house or upstairs unit cools quickly, and infants, older relatives and anyone sick are most exposed. We repair heat pumps and their backup heat, mostly the same day, Saturdays and Sundays included.',
   commonIntro:
     'South Fairmount calls mostly come from rental units and old two-family houses. These four are the regulars:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southFairmount: LocationServiceCopy = {
     },
     {
       q: 'I own a two-family in South Fairmount with a heat pump for each floor. Can you check both on one visit?',
-      a: 'Yes. Tell us when you book, and we’ll look at both systems while we’re there. In older doubles, one floor’s heat pump sometimes runs on backup heat for weeks before a tenant notices. We price each repair separately so you can approve them one at a time.',
+      a: 'Yes. Tell us when you book, and we’ll look at both systems while we’re there. Checking both is worth it, because in older doubles one floor’s heat pump sometimes runs on backup heat for weeks before a tenant notices. If both need work, we price each repair separately so you can approve them one at a time.',
     },
     {
       q: 'Do I need a permit to replace a heat pump in South Fairmount?',
@@ -33,16 +33,16 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'In a South Fairmount rental, a tenant can try a few things before the landlord calls us. Set the thermostat to heat. Fit a clean filter if the old one is gray. Find both breakers, outdoor unit and air handler, and reset a tripped one once. Keep snow and trash clear of the outdoor unit. Steam, frost and a stopped fan for a few minutes during defrost are normal. If heat returns, nobody needs us. If the outdoor unit is buried in ice that won’t melt, or it grinds, the owner should call. We inspect, quote, repair after approval and test.',
+        body: 'In a rental in South Fairmount, a tenant can try a few things before the landlord calls us. Set the thermostat to heat, and fit a clean filter if the old one is gray. Find both breakers, one for the outdoor unit and one for the air handler, and reset a tripped one once. Keep snow and trash clear of the outdoor unit, and don’t worry about steam, frost or a fan that stops for a few minutes, since those are normal during defrost. If heat returns, nobody needs us. If the outdoor unit is buried in ice that won’t melt, or it grinds, the owner should call, and we inspect, quote, repair after approval and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in South Fairmount?',
-        body: 'The heat pump’s age decides this, not the building’s. Most South Fairmount buildings went up before 1940, but the heat pump in the yard may be fairly new, and a cracked defrost sensor or worn fan motor on it is worth repairing. When the compressor quits or refrigerant leaks again, we quote replacement next to repair so the owner can compare. We take care of the city permit. On an all-electric unit, a Duke Energy Ohio bill that spikes in a normal week usually means the heat strips are doing the work the heat pump should.',
+        body: 'The heat pump’s age decides this, not the building’s. Most buildings in South Fairmount went up before 1940, but the heat pump in the yard may be fairly new, and a cracked defrost sensor or worn fan motor on it is worth repairing. When the compressor quits or refrigerant leaks again, we quote replacement next to repair so the owner can compare, and if replacement wins, we take care of the city permit. The bill can be the first warning: on an all-electric unit, a Duke Energy Ohio bill that spikes in a normal week usually means the heat strips are doing the work the heat pump should.',
       },
     ],
     whyTitle: 'Why South Fairmount Landlords and Residents Call Us',
     whyParagraph:
-      'Most South Fairmount homes are rented, and many are old doubles with a heat pump added years after they were built. We work for owners and managers, price every repair up front and stand behind the work.',
+      'Most South Fairmount homes are rented, and many are old doubles with a heat pump added years after they were built. Since owners and managers are usually the ones calling, we work for them, price every repair up front and stand behind the work.',
     sharedFaqs: [
       {
         q: 'How much is heat pump repair in South Fairmount?',

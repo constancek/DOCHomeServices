@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is mostly 1960s and 70s houses, with 1971 the median year in Census figures. For a tankless heater that’s mostly good news, since a 1970s basement or attached garage tends to have open wall space and an outside wall a few feet off. The catch here is fuel. Roughly as many houses heat with electricity as with gas, so some have a panel to size up instead of a gas line. Your price is fixed before the first tool comes out.',
   emergencyParagraph:
-    'Spraying or dripping at the heater: turn the cold valve feeding it, then its gas or power. Any whiff of gas: out the door, switches untouched, nothing relit, then ring the gas utility. Carbon monoxide alarm: clear the house first. A newborn, a grandparent or a sick person can’t wait long. Same day on most calls, Saturdays and Sundays too.',
+    'If the heater is spraying or dripping, turn the cold valve feeding it, then its gas or power. At any whiff of gas, go out the door without touching switches or relighting anything, then ring the gas utility, and if the carbon monoxide alarm sounds, clear the house first. A newborn, a grandparent or a sick person can’t wait long for hot water, so we reach most calls the same day, Saturdays and Sundays too.',
   commonIntro:
     'In Delhi Hills, the tankless calls we take mostly trace back to one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Delhi Hills',
-        body: 'Picture a box about the size of a suitcase on the wall, warming water only while a faucet is open. Nothing sits stored, so a teenager’s long shower doesn’t leave the next person short, and the corner a tank used is yours again. In Delhi Hills three things settle whether it makes sense: how many showers, sinks and appliances overlap in your house, what the gas pipe or breaker panel can feed, and where a flue can exit. We pull the permit where one is needed. For a couple whose present tank is fine, we’d leave it alone. Financing is offered, with a credit answer on the spot.',
+        body: 'Picture a box about the size of a suitcase on the wall, warming water only while a faucet is open. Because nothing sits stored, a teenager’s long shower doesn’t leave the next person short, and the corner a tank used is yours again. In Delhi Hills three things settle whether it makes sense: how many showers, sinks and appliances overlap in your house, what the gas pipe or breaker panel can feed, and where a flue can exit. For a couple whose present tank is fine, we’d leave it alone. When the switch does make sense, we pull the permit where one is needed, and financing is offered, with a credit answer on the spot.',
       },
       {
         title: 'Tankless Water Heater Repair in Delhi Hills, and When You Don’t Need It',
@@ -37,12 +37,12 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Delhi Hills',
-        body: 'Scale is the slow enemy. Minerals carried in any supply crust the inside of the exchanger, so yearly we hook a small pump to the isolation valves and cycle a descaling fluid until it runs clean. The intake screen is washed, and on gas models we check the flue and the condensate line. Last, we run a tap and read the outlet temperature. Most heaters in Delhi Hills hang where we can reach them easily.',
+        body: 'Scale is the slow enemy. Minerals carried in any supply crust the inside of the exchanger, so yearly we hook a small pump to the isolation valves and cycle a descaling fluid until it runs clean. Most heaters in Delhi Hills hang where we can reach them easily, which keeps that hookup simple. The intake screen is washed, and on gas models we check the flue and the condensate line. Last, we run a tap and read the outlet temperature.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Nine of every ten houses in Delhi Hills belong to whoever lives there, so the person we quote is the person who decides. Family run since 1993, licensed, insured, and if it isn’t right, you owe nothing.',
+      'Nine of every ten houses in Delhi Hills belong to whoever lives there, so the person we quote is the person who decides. We have been family run since 1993, we are licensed and insured, and if it isn’t right, you owe nothing.',
     sharedFaqs: [
       {
         q: 'How much does a tankless water heater cost in Delhi Hills?',

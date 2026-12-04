@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'In Evendale, almost every household owns a detached house, and most date from the 1980s and 1990s, so the emergencies here are rarely about worn-out pipe. More often a water heater tank gives way, an upstairs supply line splits or a toilet floods a finished floor. Census figures put the median home at 1982. Mill Creek crosses the village, and the National Weather Service gauges it here, so heavy rain matters on low ground. We stop the water, then set a flat price for you to approve.',
+    'In Evendale, almost every household owns a detached house, and most date from the 1980s and 1990s, with Census figures putting the median home at 1982, so the emergencies here are rarely about worn-out pipe. More often a water heater tank gives way, an upstairs supply line splits or a toilet floods a finished floor. Mill Creek also crosses the village, and the National Weather Service gauges it here, so heavy rain matters on low ground. Whatever the cause, we stop the water first, then set a flat price for you to approve.',
   emergencyParagraph:
     'Water coming through the ceiling below an upstairs bath, or sewage across a floor where children play, ruins more with each hour. When temperatures stay below freezing, a hose bib or a line in an outside wall can split even in a newer house. Most homes in Evendale see a plumber the day they call, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Evendale',
-        body: 'Close the main. Houses in the village usually have it next to the heater or where the supply pipe enters on the street side. Leave leaking or backed-up fixtures unused, shepherd children and pets away from dirty water and roll rugs back from the wet. Should you notice a gas odour, walk out and call the gas utility or 911 once you are outside. The dispatcher can coach you until the plumber pulls up.',
+        body: 'Close the main first; houses in the village usually have it next to the heater or where the supply pipe enters on the street side. Leave leaking or backed-up fixtures unused, shepherd children and pets away from dirty water and roll rugs back from the wet. Should you notice a gas odor, walk out and call the gas utility or 911 once you are outside. The dispatcher can coach you until the plumber pulls up.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'What should I do first when a pipe bursts in Evendale?',
-        a: 'Spin the main closed, open the lowest faucet in the house to empty the pipes and keep out of any water near sockets. If a room’s circuits need cutting, do it from a dry spot. Then ring us. A plumber finds the break, quotes the repair and starts when you agree.',
+        a: 'Spin the main closed, then open the lowest faucet in the house to empty what’s left in the pipes, and keep out of any water near sockets. If a room’s circuits need cutting, do it from a dry spot. Once the water is stopped, ring us, and a plumber finds the break, quotes the repair and starts when you agree.',
       },
       {
         q: 'Will I pay a weekend premium for a plumber in Evendale?',

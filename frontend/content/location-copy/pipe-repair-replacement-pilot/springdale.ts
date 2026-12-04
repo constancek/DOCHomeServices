@@ -29,7 +29,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Springdale',
-        body: 'In houses built around 1970, the pipe is middle-aged and its connections give out first. Soldered joints develop pinholes and seep, angle stops lose their seal, and a toilet or washer hose can burst with no warning. Drain lines of that era gather scale, and a bottle of supermarket drain opener can turn that scale into a leak by eating the metal under it. The older minority of houses, from before 1940, add rusted galvanized and cracked iron. Spigots left with a hose on can freeze. We identify which of these you have before quoting.',
+        body: 'In houses built around 1970, the pipe is middle-aged and its connections give out first. Soldered joints develop pinholes and seep, angle stops lose their seal, and a toilet or washer hose can burst with no warning. Drain lines of that era gather scale, and a bottle of supermarket drain opener can turn that scale into a leak by eating the metal under it. The older minority of houses, from before 1940, add rusted galvanized and cracked iron, and an outdoor spigot left with a hose on can freeze. We identify which of these you have before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Springdale',

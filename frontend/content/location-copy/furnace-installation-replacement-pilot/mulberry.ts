@@ -4,7 +4,7 @@ export const mulberry: LocationServiceCopy = {
   localParagraph:
     'Most homes in Mulberry are newer than people expect. Census figures put the median year built at 1988, and electricity heats 61.5% of them, so replacement here is often an electric furnace or a heat pump air handler swapped in a utility closet or basement where the venting and ducts already fit. Condos and townhomes make up a big share, and the association rules can decide who replaces what. Your price is fixed before work starts, and we’ll say so if a repair will do.',
   emergencyParagraph:
-    'January nights here drop near 23F (National Weather Service). A dead furnace in Mulberry is typically replaced the same day, weekends too, if we have the model. Anyone who notices a gas smell should step out, leave every switch alone and phone the gas company. Once the carbon monoxide detector starts sounding, bring infants and ill relatives outside right away.',
+    'January nights here drop near 23F (National Weather Service), so a dead furnace can’t wait long. In Mulberry, we typically replace one the same day, weekends too, if we have the model. Anyone who notices a gas smell should step out, leave every switch alone and phone the gas company. Once the carbon monoxide detector starts sounding, bring infants and ill relatives outside right away.',
   commonIntro:
     'Condos, townhomes and houses from the 1980s and 1990s make up most of Mulberry, and these are the signs that usually mean a new furnace:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mulberry, and When a Repair Will Do',
-        body: 'Many furnaces we see in Mulberry are original to houses built in the 1980s and 1990s, while others are recent replacements. A recent one with a single fault, a control board or a pressure switch, is a repair job, and our quote will say so. A cracked heat exchanger is not: it can put carbon monoxide in the air, so the furnace remains off and comes out. An original unit that keeps failing, whose parts have dried up, or that can’t heat the upstairs of a two-story condo is also due. Replacing in fall spares you a January scramble. Both prices come first.',
+        body: 'Many furnaces we see in Mulberry are original to houses built in the 1980s and 1990s, while others are recent replacements. A recent one with a single fault, a control board or a pressure switch, is a repair job, and our quote will say so. A cracked heat exchanger is not: it can put carbon monoxide in the air, so the furnace remains off and comes out. An original unit that keeps failing, whose parts have dried up, or that can’t heat the upstairs of a two-story condo is also due, and if you can see that coming, replacing it in fall spares you a January scramble. Whichever way it goes, both prices come first.',
       },
       {
         title: 'Choosing the Right New Furnace in Mulberry',
@@ -46,11 +46,11 @@ export const mulberry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of a new furnace set in Mulberry?',
-        a: 'It’s a single flat rate, agreed before we start. Electric heat or gas comes first, then how much heat the home really needs, the vent route, duct fixes and how snug the closet is; townhome closets can be tight. Financing is available on approval.',
+        a: 'It’s a single flat rate, agreed before we start. Whether the house runs on electric heat or gas comes first, then how much heat the home really needs, the vent route, duct fixes and how snug the closet is, since townhome closets can be tight. Financing is available on approval.',
       },
       {
         q: 'When does a furnace in Mulberry need replacing instead of repair?',
-        a: 'Once the heat exchanger cracks, the breakdowns turn into a pattern, the parts dry up or the upstairs never warms. Short of that, a newer furnace with a failed igniter or flame sensor is worth fixing, and we’ll tell you as much. You’ll have both prices to compare.',
+        a: 'It needs replacing once the heat exchanger cracks, the breakdowns turn into a pattern, the parts dry up or the upstairs never warms. Short of that, a newer furnace with a failed igniter or flame sensor is worth fixing, and we’ll tell you as much. Either way, you’ll have both prices to compare.',
       },
       {
         q: 'Can a furnace in Mulberry be replaced the same day?',

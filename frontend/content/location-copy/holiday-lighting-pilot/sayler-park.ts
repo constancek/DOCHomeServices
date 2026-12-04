@@ -12,7 +12,7 @@ export const saylerPark: LocationServiceCopy = {
     },
     {
       q: 'Could you light my porch and front steps on an old house in Sayler Park?',
-      a: 'Happily. Front steps, porch columns and balusters all take light beautifully, and a lit stairway helps guests find the door after dark. Wraps follow the spacing used along the gable, so the front reads as one display, and those bulbs enter breaker planning first.',
+      a: 'Happily. Front steps, porch columns and balusters all take light beautifully, and a lit stairway helps guests find the door after dark. The wraps follow the spacing used along the gable so the front reads as one display, and because those extra bulbs add load, they go into the breaker planning first.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Sayler Park',
-        body: 'A tall prewar facade hands the design a bold silhouette. Tracing the steep gable pulls eyes upward, the porch contributes columns and balusters, and lit front steps lead visitors in from the sidewalk. Windows can be framed, a yard tree spiraled, and a glowing wreath and garland hung by the door. Warm white flatters many of these old fronts, though full color works equally well if your family prefers it. You decide on palette and focal points. Gaps stay matched and traces stay level, using commercial-grade bulbs in place of bargain sets.',
+        body: 'A tall prewar facade hands the design a bold silhouette to work with. Tracing the steep gable pulls eyes upward, the porch contributes columns and balusters, and lit front steps lead visitors in from the sidewalk. Around those, windows can be framed, a yard tree spiraled, and a glowing wreath and garland hung by the door. Warm white flatters many of these old fronts, though full color works equally well if your family prefers it, and you decide on palette and focal points. Whatever you choose, gaps stay matched and traces stay level, using commercial-grade bulbs in place of bargain sets.',
       },
       {
         title: 'Safe Holiday Light Installation in Sayler Park',
-        body: 'National Weather Service records set the normal first freeze close to October 25, and a steep prewar roof grows far less forgiving afterward. After ice coats the shingles, roof work stops being safe. Book in early autumn, then, since the calendar fills from November. Things begin with a walk around your house and a written quote, move on to a design we settle together, and end with installation, every climb handled by our installers. Fasteners are seated to stay put through January storms. Most homes are a single day, tall ones too.',
+        body: 'National Weather Service records set the normal first freeze close to October 25, and a steep prewar roof grows far less forgiving afterward, because once ice coats the shingles, roof work stops being safe. Book in early autumn, then, since the calendar fills from November. The process begins with a walk around your house and a written quote, moves on to a design we settle together, and ends with installation, with every climb handled by our installers. They seat fasteners to stay put through January storms, and most homes are finished in a single day, tall ones too.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Sayler Park',
-        body: 'Prewar houses seldom have many exterior outlets, so draw gets split over several breakers and each outdoor cord runs from a GFCI-guarded receptacle on sealed, cold-rated plugs. Where no outside outlet exists, one can be added on that visit, quoted ahead. Unplug any strand with a split socket. A tech returns mid-season for failures, and January removal is reserved while you book.',
+        body: 'Prewar houses seldom have many exterior outlets, so draw gets split over several breakers and each outdoor cord runs from a GFCI-guarded receptacle on sealed, cold-rated plugs. Where no outside outlet exists, one can be added on that visit, quoted ahead. Once the lights are up, unplug any strand with a split socket, and a tech returns mid-season for failures. The January removal is reserved while you book, so the takedown is already on the calendar.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What makes holiday light installers worth hiring in Sayler Park?',
-        a: 'No family member should stand on a steep prewar roof in December, and January teardown happens without anybody remembering it. Breaker loads get worked out along with the layout, sharing the draw and keeping each outside cord on GFCI protection.',
+        a: 'Mostly safety and follow-through. No family member should stand on a steep prewar roof in December, and the January teardown happens without anybody having to remember it. We also work out breaker loads along with the layout, sharing the draw across circuits and keeping each outside cord on GFCI protection, so the display doesn’t trip a breaker halfway through the evening.',
       },
     ],
   },

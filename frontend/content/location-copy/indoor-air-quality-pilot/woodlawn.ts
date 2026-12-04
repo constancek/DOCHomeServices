@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Woodlawn',
-        body: 'An air test comes before any recommendation. We check dust and particle levels, humidity in the main rooms and any moisture around windows, bathrooms and the air handler. Then we look at the filter and the ducts, and run the heating and cooling, which is electric in many units in Woodlawn. Tight, newer apartments often point us to ventilation. For a landlord, we do this unit by unit and hand over a list. Each fix carries a flat price, and nothing is installed until the owner says yes.',
+        body: 'An air test comes before any recommendation. We check dust and particle levels, humidity in the main rooms and any moisture around windows, bathrooms and the air handler. Then we look at the filter and the ducts, and run the heating and cooling, which is electric in many units in Woodlawn. Tight, newer apartments often point us to ventilation, because so little outside air finds its way in. For a landlord, we do this unit by unit and hand over a list with a flat price on each fix, and nothing is installed until the owner says yes.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const woodlawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Woodlawn Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Apartments, many with electric heat, make up most of our air quality work in Woodlawn, and every unit is tested before we price it. Our technicians are licensed and insured and pass background checks and drug tests.',
+      'Apartments, many with electric heat, make up most of our air quality work in Woodlawn, and every unit is tested before we price it by technicians who are licensed and insured and have passed background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'What does it cost a landlord in Woodlawn to improve the air?',
@@ -48,11 +48,11 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'How can renters tell the air in their unit is bad?',
-        a: 'Itchy eyes or a cough that let up when you leave, a sour smell in the bathroom, dust back on the TV stand in a day or two, water on the inside of the glass in winter and static on every blanket. Report those to the landlord in writing.',
+        a: 'Most of the signs are physical, such as itchy eyes or a cough that let up when you leave, a sour smell in the bathroom, dust back on the TV stand in a day or two, water on the inside of the glass in winter and static on every blanket. If you notice those, report them to the landlord in writing so there’s a record.',
       },
       {
         q: 'When does an apartment air filter need changing?',
-        a: 'Change it when it’s visibly dirty. Small closet units with pets nearby or heat running for weeks load up quickly. If the landlord supplies filters, ask for a spare so you can swap it yourself when it starts to look gray.',
+        a: 'Change it when it’s visibly dirty, which can come sooner than you’d guess, since small closet units with pets nearby or heat running for weeks load up quickly. If the landlord supplies filters, ask for a spare so you can swap it yourself when it starts to look gray.',
       },
     ],
   },

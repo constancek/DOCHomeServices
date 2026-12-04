@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Paddock Hills',
-        body: 'Period houses in Paddock Hills call for narrow spots and wall-washing floods across the facade, flush well lights in the lawn under the old trees, markers on the front walk and step lights where it reaches the porch. We install LED only, because its tiny draw stops the far end of a line from fading. Control comes from a photocell, a timer or smart home control, with zones, a separate dimmer for the facade and motion by the side door. A dead fixture is often a stake knocked flat or a cable cut while someone edged the beds.',
+        body: 'Period houses in Paddock Hills call for narrow spots and wall-washing floods across the facade, flush well lights in the lawn under the old trees, markers on the front walk and step lights where it reaches the porch. We install LED only, because its tiny draw stops the far end of a line from fading. Control comes from a photocell, a timer or smart home control, with zones, a separate dimmer for the facade and motion by the side door. Once the system is in, a dead fixture is often a stake knocked flat or a cable cut while someone edged the beds, so look there first.',
       },
       {
         title: 'Landscape Lighting Design in Paddock Hills',

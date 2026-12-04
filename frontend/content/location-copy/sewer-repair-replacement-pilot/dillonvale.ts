@@ -37,7 +37,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Dillonvale',
-        body: 'With laterals this old in Dillonvale, filming every couple of years catches roots and cracks while a short repair still handles them, and a repeat backup is reason to film right away. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and many here are at that age now. Routine cleanouts keep grease and soap film from narrowing an older pipe.',
+        body: 'With laterals this old in Dillonvale, filming every couple of years catches roots and cracks while a short repair still handles them, and a repeat backup is reason to film right away. Age is what drives that schedule: clay lines often last 50 to 60 years and cast iron 50 to 75 years, and many here are at that age now. Between filmings, routine cleanouts keep grease and soap film from narrowing an older pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Sewer Repair',

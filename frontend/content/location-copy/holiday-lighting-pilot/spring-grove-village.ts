@@ -31,7 +31,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Spring Grove Village',
-        body: 'The steep roofs on houses from the 1930s and earlier are the dangerous part of a display, and we keep that danger with our crew. Ice on the roof means we climb down and come back another day. NOAA puts the January low near 23°F in Cincinnati, so we hang early and set each fastener to grip through winter storms. You can expect three steps, a visit with a quote, a design you approve and then the hanging. Bookings pile up from November, so reach us well before Thanksgiving.',
+        body: 'The steep roofs on houses from the 1930s and earlier are the dangerous part of a display, and we keep that danger with our crew: if there is ice on the roof, we climb down and come back another day. Winter weather shapes the rest of the plan too. NOAA puts the January low near 23°F in Cincinnati, so we hang early and set each fastener to grip through winter storms. The process runs in three steps, a visit with a quote, a design you approve and then the hanging, and because bookings pile up from November, reach us well before Thanksgiving.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Spring Grove Village',

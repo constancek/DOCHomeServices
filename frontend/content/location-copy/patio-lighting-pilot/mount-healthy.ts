@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Healthy',
-        body: 'If nothing outside can feed the lights, a dedicated line runs through a soffit to the porch, or along a slim trench beneath the lawn to the back slab, and its price comes before the shovel. A switch for it can sit by the back door. GFCI protection heads every outdoor line, and joints close inside weatherproof boxes. NOAA’s January low of about 23°F ruins taped joints. We handle the permit.',
+        body: 'If nothing outside can feed the lights, a dedicated line runs through a soffit to the porch, or along a slim trench beneath the lawn to the back slab, and its price comes before the shovel. A switch for it can sit by the back door. GFCI protection heads every outdoor line, and joints close inside weatherproof boxes rather than under tape, because NOAA’s January low of about 23°F ruins taped joints. We handle the permit as well.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Patio Lighting',

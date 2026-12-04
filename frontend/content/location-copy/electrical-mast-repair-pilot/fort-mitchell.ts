@@ -4,7 +4,7 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'The housing in Fort Mitchell is a real mix. Half the homes are newer than 1971 by Census figures, yet the blocks off Dixie Highway keep two-story houses from the 1890s to the 1930s whose masts poke up through the roof, often still on original cable and flashing. Roughly four households in ten rent, a lot of them in small apartment buildings. We go through the service entrance before quoting and agree a figure with you up front.',
   emergencyParagraph:
-    'If a fallen limb has left the mast hanging, the weatherhead is arcing or half the house has no power, get someone out that day. Downed lines can stay energized, so don’t go near one and report it to Duke Energy Kentucky. We fix the house side the same day on most calls, and weekends count.',
+    'If a fallen limb has left the mast hanging, the weatherhead is arcing or half the house has no power, get someone out that day. Downed lines can stay energized, so don’t go near one, and report it to Duke Energy Kentucky so the line itself is dealt with. On the house side, we make the fix the same day on most calls, and weekends count.',
   commonIntro: 'On the older two-story houses and apartment buildings in Fort Mitchell, these signs come up again and again:',
   localFaqs: [
     {
@@ -32,11 +32,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Fort Mitchell',
-        body: 'In Fort Mitchell, a busy week for mast work nearly always follows a storm. Limbs that fall on the service drop drag the mast over, since the pole is built to stand firm. A windy winter bends it more slowly. A mast out of line pulls its roof flashing open and loosens the hook holding the drop, so rain gets in and the utility keeps the power off. The homeowner’s insurer, rather than the utility, handles storm damage to your side. Once things calm down, stand by the curb and look up. The mast should be plumb, the weatherhead tight and the meter box flush with the siding.',
+        body: 'In Fort Mitchell, a busy week for mast work nearly always follows a storm. Limbs that fall on the service drop drag the mast over, since the pole is built to stand firm and the mast is the part that gives, while a windy winter bends it more slowly. A mast out of line pulls its roof flashing open and loosens the hook holding the drop, so rain gets in and the utility keeps the power off. Because that damage sits on your side, the homeowner’s insurer handles it rather than the utility. Once things calm down, stand by the curb and look up: the mast should be plumb, the weatherhead tight and the meter box flush with the siding.',
       },
       {
         title: 'The Utility’s Side and Yours in Fort Mitchell',
-        body: 'Ownership changes hands at the wall. The utility’s line runs from its pole to the attachment on your house, and the meter is theirs. From the weatherhead down, the pipe, riser, cable and meter box are yours. The job runs disconnect, our work, inspection, reconnect, and our part is normally a single day. Since the reconnect waits on the inspector, we file for the permit as soon as you book.',
+        body: 'Ownership changes hands at the wall. The utility’s line runs from its pole to the attachment on your house, and the meter is theirs, but from the weatherhead down, the pipe, riser, cable and meter box are yours. A repair on your side runs in order: disconnect, our work, inspection, reconnect, and our part is normally a single day. Since the reconnect waits on the inspector, we file for the permit as soon as you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Mast Repair',

@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Downtown AC call is inside one unit of a large building. Census figures put about seven in ten homes in buildings of 50 or more units, and close to nine in ten are rented, so the first step is often approval from a landlord, condo association or building manager. Most units heat with electricity, which usually means an in-unit heat pump or an electric air handler in a closet. We work inside your unit, find the fault and price the repair before starting.',
+    'Nearly every AC call Downtown is inside one unit of a large building. Census figures put about seven in ten homes in buildings of 50 or more units, and close to nine in ten are rented, so the first step is often approval from a landlord, condo association or building manager. Most units heat with electricity, which usually means an in-unit heat pump or an electric air handler in a closet. Once we’re cleared to work inside your unit, we find the fault and price the repair before starting.',
   emergencyParagraph:
-    'On the 21 days a year the Cincinnati area reaches 90 degrees, per the National Weather Service, an apartment with a dead cooling system warms up quickly, and older residents feel it first. We repair in-unit heat pumps, split systems and air handlers, and most urgent Downtown calls get a technician the same day, weekends included.',
+    'On the 21 days a year the Cincinnati area reaches 90 degrees, per the National Weather Service, an apartment with a dead cooling system warms up quickly, and older residents feel it first. We repair in-unit heat pumps, split systems and air handlers, and most urgent calls Downtown get a technician the same day, weekends included.',
   commonIntro:
     'Downtown cooling trouble usually sits inside one unit’s equipment closet, not in the whole building. The four we see most:',
   localFaqs: [
     {
       q: 'Do I need building approval for AC repair in a Downtown condo?',
-      a: 'Often, yes. Most Downtown homes are in large buildings, and many associations set rules for contractor access and proof of insurance. Check with your manager or association before the visit. Our technicians are licensed and insured, and we can send the building what it asks for.',
+      a: 'Often, yes. Most Downtown homes are in large buildings, and many associations set rules for contractor access and proof of insurance before anyone works on a unit. Check with your manager or association before the visit so the technician isn’t held up at the front desk. Our technicians are licensed and insured, and we can send the building whatever paperwork it asks for.',
     },
     {
       q: 'My Downtown apartment has electric heat. Is that the same system as my AC?',
-      a: 'Usually. Most Downtown apartments heat with electricity, and most of those run a heat pump that also cools. That heat pump works all winter, so a summer cooling failure can trace back to wear from the cold months. We test both modes before we quote.',
+      a: 'Usually. Most apartments Downtown heat with electricity, and most of those run a heat pump that also cools. Because that heat pump works all winter too, a summer cooling failure can trace back to wear from the cold months, so we test both modes before we quote.',
     },
   ],
   overrides: {
@@ -38,7 +38,7 @@ export const downtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Downtown Condo Owners and Renters Call Us',
     whyParagraph:
-      'A Downtown repair often involves a tenant, an owner and a building manager. We work within the building’s rules, explain the fault to whoever approves the cost, and set the price first. If it isn’t right, you don’t pay.',
+      'A repair Downtown often involves a tenant, an owner and a building manager, so we work within the building’s rules and explain the fault to whoever approves the cost. The price is set first, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in a Downtown apartment?',

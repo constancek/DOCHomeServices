@@ -27,11 +27,11 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Cherry Grove',
-        body: 'Lighting in houses in Cherry Grove was laid out when one fixture per room was the norm, so owners moving to LED usually want more light in better places, not just new bulbs. A light-emitting diode makes light from a chip as current passes through it, wasting very little as heat, so it uses less electricity and lasts far longer than old bulbs, which adds up in a family room lit after dinner. If a light dies, test with a bulb you know is good and check the switch and breaker. We then study how you use the room, recommend fixtures and placement, plan the hookups, install and test.',
+        body: 'Lighting in houses in Cherry Grove was laid out when one fixture per room was the norm, so owners moving to LED usually want more light in better places, not just new bulbs. A light-emitting diode makes light from a chip as current passes through it, wasting very little as heat, so it uses less electricity and lasts far longer than old bulbs, which adds up in a family room lit after dinner. Our planning starts with how you use the room; we then recommend fixtures and placement, plan the hookups, install and test. If an existing light dies before then, try a bulb you know is good and check the switch and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Cherry Grove',
-        body: 'Dimmers added to these houses over the decades were mostly made for incandescent bulbs and the bigger current they pulled. Paired with LED, they hum or flicker, and a dimmer listed for LED solves it as a quick job, not a mystery. New ceiling housings, under-cabinet strips and garage fixtures each need their own run, brought to present code. A finished basement or a kitchen getting much more light can call for a circuit of its own. Electrical permits in unincorporated Hamilton County go through Inspection Bureau, Inc. (IBI), and we take one out where required. You okay the wiring cost first.',
+        body: 'Dimmers added to these houses over the decades were mostly made for incandescent bulbs and the bigger current they pulled. Paired with LED, they hum or flicker, and a dimmer listed for LED solves it as a quick job, not a mystery. Adding fixtures is a bigger step than swapping bulbs, because new ceiling housings, under-cabinet strips and garage fixtures each need their own run, brought to present code. A finished basement or a kitchen getting much more light can call for a circuit of its own. Electrical permits in unincorporated Hamilton County go through Inspection Bureau, Inc. (IBI), and we take one out where required, with the wiring cost okayed by you first.',
       },
       {
         title: 'LED Color Temperature by Room in Cherry Grove',
@@ -40,11 +40,11 @@ export const cherryGrove: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians test your fixtures, dimmers and circuits before giving a price. Dimmers listed for LED go in, recessed, strip and under-cabinet runs are wired to code, and the fixed price is yours to approve first.',
+      'Before giving a price, our licensed electricians test your fixtures, dimmers and circuits, so the quote reflects what is actually on your walls. Dimmers listed for LED go in, recessed, strip and under-cabinet runs are wired to code, and you approve the fixed price first.',
     sharedFaqs: [
       {
         q: 'How is LED lighting priced in Cherry Grove?',
-        a: 'A fixed price given before we start. Diode fixtures themselves are inexpensive, so most of it covers time on site and materials like recessed housings, under-cabinet strips, an added circuit or LED-listed dimmers. The number of fixtures, how tricky the install is and the lighting style decide the total. Financing is offered to qualifying homeowners.',
+        a: 'You get a fixed price before we start. The diode fixtures themselves are inexpensive, so most of that price covers time on site and the materials that go with the install, such as recessed housings, under-cabinet strips, an added circuit or LED-listed dimmers. The total then rises or falls with the number of fixtures, how tricky the install is and the lighting style you pick. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Why are my new LED bulbs flickering on my old dimmer?',

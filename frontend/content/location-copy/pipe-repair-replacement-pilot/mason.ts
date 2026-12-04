@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'In Mason, a drip usually means one crimp ring, stop valve or frozen hose bib has quit, not that the plumbing is worn out. Census figures put the middle home in this Warren County city at 1996, and roughly half went up between 1990 and 2009, so the pipe behind the drywall is still young. In a finished basement, a seep can stay hidden for weeks. We trace it, show you the failed part, and you sign off on a written flat figure before any wall is opened.',
+    'In Mason, a drip usually means one crimp ring, stop valve or frozen hose bib has quit, not that the plumbing is worn out. Census figures put the middle home in this Warren County city at 1996, and roughly half went up between 1990 and 2009, so the pipe behind the drywall is still young. The harder part is finding the failure, since in a finished basement a seep can stay hidden for weeks. We trace it, show you the failed part, and you sign off on a written flat figure before any wall is opened.',
   emergencyParagraph:
-    'A fitting that lets go behind a finished basement wall or a line that splits in an outside wall can soak carpet and drywall, so shut the main valve. The mold afterward hits anyone with asthma hardest. When January drops toward its 23°F average low, a burst pipe in Mason gets a plumber the same day, weekends included.',
+    'A fitting that lets go behind a finished basement wall or a line that splits in an outside wall can soak carpet and drywall, so shut the main valve first. The harm doesn’t end when the water stops, because the mold that follows hits anyone with asthma hardest. When January drops toward its 23°F average low, a burst pipe in Mason gets a plumber the same day, weekends included.',
   commonIntro:
     'In Mason, most pipe calls start with one of these four signs, and the newer the house, the more often the fault is a single joint:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mason',
-        body: 'Age is rarely the cause in Mason. Half the houses here date from the 1990s and 2000s, so the failures we find are worn joints, a supply valve under a sink or toilet that has started weeping, and outside spigots that froze because a hose stayed attached in winter. Plastic and copper both hold up well, but a fitting that was crimped or soldered poorly on day one can let go decades later. The handful of houses that predate 1940 are a different job, with galvanized supply pipe and cast-iron drains that rust from the inside. Store-bought drain cleaners eat at old pipe. Each cause calls for a different fix.',
+        body: 'Age is rarely the cause in Mason. Half the houses here date from the 1990s and 2000s, so the failures we find are worn joints, a supply valve under a sink or toilet that has started weeping, and outside spigots that froze because a hose stayed attached in winter. Plastic and copper both hold up well, but a fitting that was crimped or soldered poorly on day one can let go decades later. The handful of houses that predate 1940 are a different job, with galvanized supply pipe and cast-iron drains that rust from the inside, and store-bought drain cleaners poured into that old pipe eat at it further. Each cause calls for a different fix, so we find which one you have first.',
       },
       {
         title: 'Pipe Repair or Replacement in Mason',
-        body: 'Houses this young mostly get a mend, not a new run. We snip out the failed crimp, fitting or stop valve, couple in fresh pipe and leave the remaining line be. Swapping a length makes sense when frost has split it along its seam, or when one of the few pre-1940 houses in Mason has galvanized rusted clean through. If a line passes under a slab or lawn, trenchless work may avoid a trench where the route permits. Repiping the house only enters the conversation once leaks pop up room after room. The figure is on paper before we cut, and the line is pressure-checked before we pack the van.',
+        body: 'Houses this young mostly get a mend, not a new run, because the failure is usually one part rather than the whole pipe. We snip out the failed crimp, fitting or stop valve, couple in fresh pipe and leave the remaining line be. Swapping a full length makes sense when frost has split it along its seam, or when one of the few pre-1940 houses in Mason has galvanized rusted clean through. If that line passes under a slab or lawn, trenchless work may avoid a trench where the route permits. Repiping the house only enters the conversation once leaks pop up room after room. Whatever the scope, the figure is on paper before we cut, and the line is pressure-checked before we pack the van.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Mason',
-        body: 'A leak you can hear but can’t see is common in finished basements and second-floor bathrooms in Mason. Our leak detection equipment narrows it to a spot, whether that’s a valve behind an access panel or a joint inside a wall, before we open anything. Then we repair just that area, so the opening stays small. It saves you from a plumber cutting holes along a whole wall to go looking.',
+        body: 'A leak you can hear but can’t see is common in finished basements and second-floor bathrooms in Mason. Our leak detection equipment narrows it to a spot, whether that’s a valve behind an access panel or a joint inside a wall, before we open anything. Then we repair just that area, so the opening stays small and you don’t end up with holes cut along a whole wall while someone goes looking.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Pipe Repair',

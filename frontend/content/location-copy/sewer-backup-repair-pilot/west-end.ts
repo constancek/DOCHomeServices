@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'Just west of downtown and Over-the-Rhine, the West End is mostly rented, close to nine homes in ten by Census figures, and rowhouses outnumber detached houses. Nearly four units in ten date from 1939 or earlier. MSD counts the private building sewer as the owner’s right up to the public connection, sidewalk stretch included, so it matters where a blockage sits. The camera settles whose pipe holds the clog. Tenants go through management, and owners see a fixed figure in writing first.',
+    'Just west of downtown and Over-the-Rhine, the West End is mostly rented, close to nine homes in ten by Census figures, and rowhouses outnumber detached houses. Nearly four units in ten date from 1939 or earlier. When one of those lines blocks, where the clog sits matters, because MSD counts the private building sewer as the owner’s right up to the public connection, sidewalk stretch included. The camera settles whose pipe holds the clog. Tenants go through management, and owners see a fixed figure in writing first.',
   emergencyParagraph:
-    'In the West End, sewage rising into a basement carries disease, so keep kids and pets away. Stop the taps and flushing and warn neighbors tied to the same line. Shut the main if you can reach it dry. MSD wants city backups reported within 48 hours. Most calls get a plumber the same day, weekends too.',
+    'In the West End, sewage rising into a basement carries disease, so keep kids and pets away. Stop the taps and flushing so nothing more goes down, warn neighbors tied to the same line, and shut the main if you can reach it dry. Report it as well, since MSD wants city backups reported within 48 hours. Most calls get a plumber the same day, weekends too.',
   commonIntro:
     'In rowhouses and older apartment buildings, these warnings usually come before the basement drain spills over.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in the West End',
-        body: 'With so much housing from before 1940, roots in clay or cast-iron joints are a frequent cause in the West End, and pipe that old can crack or crush under the sidewalk. Grease ranks close behind, since apartment buildings send many kitchens into a single line. A settled low spot can pool water and gather sludge. Sometimes the blockage is in the public sewer, and since the owner’s responsibility runs right up to the public connection, knowing which matters. Different causes need different repairs, so the camera goes in first.',
+        body: 'With so much housing from before 1940, roots in clay or cast-iron joints are a frequent cause in the West End, and pipe that old can crack or crush under the sidewalk. Grease ranks close behind, since apartment buildings send many kitchens into a single line, and a settled low spot in that line can pool water and gather the sludge. Sometimes the blockage is in the public sewer instead, and because the owner’s responsibility runs right up to the public connection, knowing which side it sits on matters. Each of these causes needs a different repair, so the camera goes in first to show which one is behind the backup.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in the West End',
@@ -50,7 +50,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'How is sewer backup repair priced in the West End?',
-        a: 'The cause decides. Cutting roots from an aging lateral is one kind of job, while rebuilding a crushed stretch under the sidewalk is another entirely, so phone quotes help nobody. Following the camera inspection, the owner receives a fixed figure in writing to approve. Qualifying homeowners may finance.',
+        a: 'The cause decides. Cutting roots from an aging lateral is one kind of job, while rebuilding a crushed stretch under the sidewalk is another entirely, so phone quotes help nobody. Following the camera inspection, the owner receives a fixed figure in writing to approve, and qualifying homeowners may finance it.',
       },
       {
         q: 'Does fixing a sewer line in the West End mean opening the sidewalk?',

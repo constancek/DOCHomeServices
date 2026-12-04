@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Amelia is young housing. The median home dates from 1995 in Census figures, with 43.1% built since 2000, so most tune-ups here are a builder’s furnace or air handler, in a closet, garage or basement, that nobody has opened. That visit is filter, blower, burner and safety controls, no chimney hunt. A quarter of homes sit in larger buildings and nearly four in ten are rented, so landlords book plenty. Electricity leads gas for heat. Price is fixed first, and we’ll say if nothing is needed.',
+    'Amelia is young housing. The median home dates from 1995 in Census figures, with 43.1% built since 2000, so most tune-ups here are a builder’s furnace or air handler, in a closet, garage or basement, that nobody has opened. That visit covers the filter, blower, burner and safety controls, with no chimney to hunt down. Electricity leads gas for heat, so plenty of those systems are electric. A quarter of homes sit in larger buildings and nearly four in ten are rented, which means landlords book plenty of the visits. The price is fixed first, and we’ll say if nothing is needed.',
   commonIntro:
     'Between the subdivisions and the apartment complexes, tune-up calls in Amelia tend to begin with one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const amelia: LocationServiceCopy = {
     },
     {
       q: 'I rent a unit in Amelia. Should I call you about the furnace?',
-      a: 'Talk to your landlord or the management office; servicing the furnace is their job. Put a new smell, a noise or a dirty filter in writing. Ohio’s ORC 5321.04 makes reasonable heat the landlord’s duty. We look after furnaces, not leases, and we arrange fall visits with owners.',
+      a: 'Talk to your landlord or the management office, because servicing the furnace is their job, and Ohio’s ORC 5321.04 makes reasonable heat the landlord’s duty. Put a new smell, a noise or a dirty filter in writing so there’s a record of when you raised it. We look after furnaces, not leases, and we arrange fall visits with owners.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Amelia',
-        body: 'Closed since the builder left, a furnace mostly needs the basics done carefully. The filter is inspected and swapped when dirty. We clean the blower wheel, check its motor, and have the thermostat call for heat to see the controls respond. Wiring gets snugged. Then each safety control has to show it works: limit, flame sensor, pressure switch. On gas, burners, igniter and flame are watched and the heat exchanger is checked for cracks. Newer high-efficiency furnaces often vent through plastic pipe out a side wall, so we walk that run to its outside end. A full cycle proves the lot. Fixes get a price first; your yes starts them.',
+        body: 'A furnace that has stayed closed up since the builder left mostly needs the basics done carefully. We inspect the filter and swap it when it\'s dirty, clean the blower wheel and check its motor, then have the thermostat call for heat to see that the controls respond, snugging the wiring as we go. Each safety control then has to show it works, from the limit to the flame sensor and pressure switch. On gas furnaces we watch the burners, igniter and flame and check the heat exchanger for cracks. Newer high-efficiency furnaces often vent through plastic pipe out a side wall, so we walk that run to its outside end. A full cycle at the end proves everything works together, and any fix gets a price first, with your yes starting it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Money spent here makes sense when the furnace’s history is a blank, when the house is a recent purchase, when a burnt-dust smell is still drifting from the registers days into the season, when a squeal or rattle shows up, or when cycles get short. Landlords do best servicing every unit on a single fall day. It makes no sense for a furnace tuned up last fall that runs right. No heat at all means Furnace Repair. A heat exchanger we’ve already found cracked means save toward a replacement. Homes in Amelia on a heat pump have their own service.',
+        body: 'Money spent here makes sense when the furnace’s history is a blank, when the house is a recent purchase, when a burnt-dust smell is still drifting from the registers days into the season, when a squeal or rattle shows up, or when cycles get short. Landlords do best servicing every unit on a single fall day. It makes no sense for a furnace tuned up last fall that runs right. Some problems call for a different visit altogether: no heat at all means Furnace Repair, and a heat exchanger we’ve already found cracked means saving toward a replacement. Homes in Amelia on a heat pump have their own service.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Amelia',
@@ -40,7 +40,7 @@ export const amelia: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Book Furnace Maintenance With Us',
     whyParagraph:
-      'Builder furnaces in subdivisions and units in apartment complexes fill most of our calendar in Amelia. Technicians are licensed and insured, all staff background-checked and drug-tested, financing is available, and the flat price comes first.',
+      'Builder furnaces in subdivisions and units in apartment complexes fill most of our calendar in Amelia. Our technicians are licensed and insured, all staff are background-checked and drug-tested, and the flat price comes first, with financing available.',
     sharedFaqs: [
       {
         q: 'How much does a furnace tune-up cost in Amelia?',
@@ -48,7 +48,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'How often does a furnace need maintenance in Amelia?',
-        a: 'Yearly, and fall is the time. Normal first freeze, per the National Weather Service, comes near October 25. A September or early October slot leaves room to fix anything before the furnace is running hard, and a newer furnace benefits from that yearly look too.',
+        a: 'Yearly, and fall is the time. The normal first freeze, per the National Weather Service, comes near October 25, so a September or early October slot leaves room to fix anything before the furnace is running hard. A newer furnace benefits from that yearly look too.',
       },
       {
         q: 'What furnace care can I do on my own in Amelia?',

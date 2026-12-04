@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'In Independence, the AC we repair is often the one the builder installed. Census figures show 49.0% of homes went up in 2000 or later, and those first systems are now at the age when fan motors and coils start to give out. Electric heat is a little more common than gas here, so a heat pump is about as likely as a furnace and condenser. Most homes are owner-occupied detached houses, so you make the call yourself. We find the fault and price it before any work.',
   emergencyParagraph:
-    'Upstairs bedrooms in a two-story Independence house can turn stuffy within an afternoon once the cooling stops, and infants and older relatives sleeping there feel it first. National Weather Service data puts Cincinnati at roughly 21 days a year of 90-degree heat. Most Independence heat pump and central air breakdowns get fixed the day we hear about them, weekends too.',
+    'Upstairs bedrooms in a two-story house in Independence can turn stuffy within an afternoon once the cooling stops, and infants and older relatives sleeping there feel it first. National Weather Service data puts Cincinnati at roughly 21 days a year of 90-degree heat, so a breakdown seldom picks a mild week. Most heat pump and central air breakdowns in Independence get fixed the day we hear about them, weekends too.',
   commonIntro:
     'Independence is mostly owner-occupied subdivision houses from the 1990s on, with heat pumps in nearly half of them. The faults we see most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Independence?',
-        body: 'Go by the date on the equipment. In Independence that date is often close to the house’s, since a 1999 or 2005 house may still run the system the builder put in. That equipment is now old enough that each repair should be weighed against the next one. One failed part on a sound unit is worth fixing. A worn compressor or a leaking coil points toward replacement. The City of Independence is its own building and HVAC inspector for homes up to three stories, so the city issues the replacement permit, and we file it. A system running longer each afternoon usually shows up first on the electric bill.',
+        body: 'Go by the date on the equipment. In Independence that date is often close to the house’s, since a 1999 or 2005 house may still run the system the builder put in, and that equipment is now old enough that each repair should be weighed against the next one. One failed part on a sound unit is worth fixing, while a worn compressor or a leaking coil points toward replacement. A system running longer each afternoon usually shows up first on the electric bill, often before anything else seems wrong. If it does come to replacement, the City of Independence is its own building and HVAC inspector for homes up to three stories, so the city issues the replacement permit, and we file it.',
       },
     ],
     whyTitle: 'Why Independence Homeowners Call Us',
     whyParagraph:
-      'Independence owners with builder-installed systems want an honest call on repair or replace, and they get one. Family owned since 1993, we send licensed, insured technicians and can arrange financing for bigger jobs.',
+      'Independence owners with builder-installed systems want an honest call on repair or replace, and they get one. We have been family owned since 1993, we send licensed, insured technicians, and when the answer is a bigger job we can arrange financing.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Independence?',

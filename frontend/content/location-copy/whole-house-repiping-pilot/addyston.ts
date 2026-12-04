@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'In Addyston, a village that grew up around a pipe foundry, most repiping calls come from landlords. Census counts put six homes in ten as rentals, and better than a quarter of units sit in buildings with five or more apartments. The median place was built in 1965, yet close to three in ten predate 1940; those older ones are where corroded galvanized lines turn up. Mid-century houses tend to have steel spliced to later copper. We trace every run, then the owner gets a firm price to sign.',
+    'In Addyston, a village that grew up around a pipe foundry, most repiping calls come from landlords, which fits Census counts that put six homes in ten as rentals and better than a quarter of units in buildings with five or more apartments. The median place was built in 1965, yet close to three in ten predate 1940, and those older ones are where corroded galvanized lines turn up. Mid-century houses tend to have steel spliced to later copper instead. Because both can sit in the same building, we trace every run before pricing anything, and the owner then gets a firm price to sign.',
   commonIntro:
     'The village’s older rentals and houses usually announce worn-out supply pipe in one of these ways.',
   localFaqs: [

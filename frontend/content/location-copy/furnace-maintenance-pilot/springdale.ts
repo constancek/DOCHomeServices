@@ -27,11 +27,11 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Springdale',
-        body: 'In Springdale, the checklist goes wherever the furnace is: basement, townhouse closet or apartment closet. The filter comes first and gets replaced if it’s dirty, then we brush the blower wheel and check the motor. The thermostat and controls are run through a call for heat, terminals tightened, and the high limit, pressure switch and flame sensor proved. On gas, we light the burners, watch the igniter, judge the flame, mirror-check the heat exchanger and follow the flue. A closet furnace also gets its combustion air checked, because a sealed closet starves a burner. A full cycle closes it. Repairs are priced for your approval.',
+        body: 'In Springdale, the checklist travels to wherever the furnace sits, a basement, a townhouse closet or an apartment closet. The filter comes first and gets replaced if it’s dirty, then we brush the blower wheel and check the motor. The thermostat and controls are run through a call for heat, terminals tightened, and the high limit, pressure switch and flame sensor proved. On gas, we light the burners, watch the igniter, judge the flame, mirror-check the heat exchanger and follow the flue. A closet furnace also gets its combustion air checked, because a sealed closet starves a burner. A full cycle closes it, and repairs come to you priced for approval.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Springdale, a landlord gets the best value booking every unit in one autumn round, rather than waiting for tenants to complain. A homeowner should book for a furnace without records, a house just purchased, or a change in behavior: a clatter, a burning smell that hangs around, cycles cut short. Skip it on a furnace tuned within the year that runs normally. No heat means Furnace Repair. A cracked heat exchanger already on record means the money belongs in a replacement. Heat pump and boiler homes have their own services. Filters, open registers and thermostat batteries you can do; we come yearly.',
+        body: 'In Springdale, a landlord gets the best value booking every unit in one autumn round, rather than waiting for tenants to complain. A homeowner should book for a furnace without records, a house just purchased, or a change in behavior such as a clatter, a burning smell that hangs around or cycles cut short. Skip it on a furnace tuned within the year that runs normally. No heat means Furnace Repair, a cracked heat exchanger already on record means the money belongs in a replacement, and heat pump and boiler homes have their own services. Filters, open registers and thermostat batteries are in your hands, and we come yearly.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Springdale',
@@ -44,7 +44,7 @@ export const springdale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should owners expect to pay for a furnace tune-up in Springdale?',
-        a: 'Per furnace, a flat price given before we start. Fuel and access shape it, and a tight closet takes longer than an open basement; landlords can put several units on one quote. Repairs are priced separately and wait for your yes. Weekend visits cost no more.',
+        a: 'Per furnace, a flat price given before we start. Fuel and access shape it, and a tight closet takes longer than an open basement, while landlords can put several units on one quote. Repairs are priced separately and wait for your yes, and weekend visits cost no more.',
       },
       {
         q: 'When should I book my yearly furnace maintenance?',

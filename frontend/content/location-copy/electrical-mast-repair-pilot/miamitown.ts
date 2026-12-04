@@ -33,11 +33,11 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Miamitown',
-        body: 'Most of the mast failures we’re called to start with bad weather. A limb that drops onto the drop wires drags on the building’s end, which gives long before the pole does. Persistent wind can do it too. Once that lean splits the roof seal or pries loose the hook the wires hang from, rain finds its way in, and the utility leaves the building dark until it’s corrected. Damage on the owner’s side is for the building’s insurer, not the utility. After branches fall, look back from across the street to see if the mast stands true.',
+        body: 'Most of the mast failures we’re called to start with bad weather. A limb that drops onto the drop wires drags on the building’s end, which gives long before the pole does. Persistent wind can do it too. Once that lean splits the roof seal or pries loose the hook the wires hang from, rain finds its way in, and the utility leaves the building dark until it’s corrected. Damage on the owner’s side is for the building’s insurer, not the utility. Because a lean can start small, it is worth stepping across the street after branches fall and looking back to see if the mast stands true.',
       },
       {
         title: 'The Utility’s Side and Yours in Miamitown',
-        body: 'In Miamitown, the property owner holds everything from the cap down, including the mast, riser, conductors and meter box. Unincorporated Hamilton County electrical work is inspected by Inspection Bureau, Inc. (IBI). The utility pulls the service, we do our part in a single day, IBI looks it over, and power comes back once it passes. For that reason we file for the permit the day the owner books.',
+        body: 'In Miamitown, the property owner holds everything from the cap down, including the mast, riser, conductors and meter box. Because the area is unincorporated Hamilton County, the electrical work is inspected by Inspection Bureau, Inc. (IBI). The utility pulls the service first, we do our part in a single day, IBI looks it over, and power comes back once it passes. Since the inspection is the step that waits on someone else, we file for the permit the day the owner books.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Mast Repair',

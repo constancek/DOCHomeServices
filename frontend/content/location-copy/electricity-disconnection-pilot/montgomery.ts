@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'When a house in Montgomery has sat empty for a long stretch, the utility may want the service checked before setting the meter, and nothing comes back on until the owner’s equipment is put right by one of our licensed electricians and signed off by the inspector. Census figures put the median home at 1976, and the 1970s were the busiest building decade here, so plenty of houses off Montgomery Road still have their first panel and grounding. You get a written price after we look.',
   emergencyParagraph:
-    'Once the service is off, a house in Montgomery has no furnace or air conditioner and its sump pump sits idle, so each day costs more. Don’t stand close to a meter box that has sagged off the house. For a wire down, call 911 and Duke Energy first. Most calls get an electrician that day, including weekends.',
+    'Once the service is off, a house in Montgomery has no furnace or air conditioner and its sump pump sits idle, so each day costs more. Stay back from a meter box that has sagged off the house, and for a wire down, call 911 and Duke Energy first. Most calls get an electrician that day, including weekends.',
   commonIntro:
     'Along Montgomery Road and the 1970s streets around it, a disconnection usually comes from one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Montgomery',
-        body: 'Tags on 1970s services in Montgomery usually come from an unsafe panel or missing grounding, sometimes from conductors a remodel left open. The tag means power stays off, full stop. Sweeping away what looks dangerous doesn’t remove it; fixing the actual cause does, once our licensed electrician has done the work and the inspector has signed. Keep the tag or hanger handy, as it normally spells out the reason. Whatever seal the utility put on the meter stays put. Interfering with metering equipment is a criminal offence in Ohio, and it would push current into a service already ruled unsafe.',
+        body: 'Tags on 1970s services in Montgomery usually come from an unsafe panel or missing grounding, sometimes from conductors a remodel left open. The tag means power stays off, full stop, and sweeping away what looks dangerous doesn’t remove it. Fixing the actual cause does, once our licensed electrician has done the work and the inspector has signed. Keep the tag or hanger handy, as it normally spells out the reason and tells us where to start. Whatever seal the utility put on the meter stays put as well: interfering with metering equipment is a criminal offense in Ohio, and it would push current into a service already ruled unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Montgomery',
-        body: 'Many houses in Montgomery still run on the service they got in the 1970s, and rebuilding that same setup means buying the labour and sign-off a second time before long. The bill for refitting old and installing a modern service matched to the house is close to identical, so we quote them together. An empty house gets inspected with care first, and it either passes as it is or needs a fresh panel, which you hear before we start.',
+        body: 'Many houses in Montgomery still run on the service they got in the 1970s, and rebuilding that same setup means buying the labor and sign-off a second time before long. Since refitting the old service costs close to the same as installing a modern one matched to the house, we quote them together. An empty house gets inspected with care first, and whether it passes as it is or needs a fresh panel, you hear that before we start.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'Can I put the meter back in myself in Montgomery?',
-        a: 'No. The meter, plus any lock or seal, is the utility’s, and Ohio treats tampering with it as a criminal act. The service was cut because something was faulty, so forcing power back would energise equipment already ruled unsafe. The repair and inspection have to come before any reconnect.',
+        a: 'No. The meter, plus any lock or seal, is the utility’s, and Ohio treats tampering with it as a criminal act. The service was cut because something was faulty, so forcing power back would energize equipment already ruled unsafe. The repair and inspection have to come before any reconnect.',
       },
     ],
   },

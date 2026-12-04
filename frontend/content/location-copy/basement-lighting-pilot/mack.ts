@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Up on the ridge the old maps called Dry Ridge, most basements in Mack were finished long after the house was framed, and a lot of them hide under a suspended tile ceiling. By Census count the typical house dates to 1981, and owner-occupied single houses are close to the whole street. Over the years those lower levels became rec rooms, gyms and playrooms, with lights spliced onto whatever circuit was handy. We pop a tile, trace that circuit and quote before work starts.',
+    'Up on the ridge the old maps called Dry Ridge, most basements in Mack were finished long after the house was framed, and a lot of them hide under a suspended tile ceiling. By Census count the typical house dates to 1981, and owner-occupied single houses are close to the whole street. Over the years those lower levels became rec rooms, gyms and playrooms, with lights spliced onto whatever circuit was handy, so what feeds them is rarely obvious. We pop a tile, trace that circuit and quote before work starts.',
   commonIntro:
     'In Mack, most basement lighting calls from homeowners come down to one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Mack',
-        body: 'Lower levels in Mack often double as a gym, a TV room and a homework spot, so stacking layers of light makes sense. Recessed trims give the whole ceiling an even base. Accent fixtures frame the television or a wet bar, a task lamp or pendant covers the desk or hobby table, and LED strips along shelving or a wall fill the edges. Good spacing gets rid of dim pockets. A tile grid is easy to work above, drywall asks for more care and any unfinished stretch of joists goes quickest. Most homes here are finished in one day.',
+        body: 'Lower levels in Mack often double as a gym, a TV room and a homework spot, so stacking layers of light makes sense. Recessed trims give the whole ceiling an even base. Accent fixtures frame the television or a wet bar, a task lamp or pendant covers the desk or hobby table, and LED strips along shelving or a wall fill the edges, with the spacing worked out so no dim pockets are left. What’s overhead sets the pace of the job: a tile grid is easy to work above, drywall asks for more care and any unfinished stretch of joists goes quickest. Even so, most homes here are finished in one day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mack',
-        body: 'Lower levels that stay humid get damp-rated fittings, with GFCI protection on any circuit that calls for it. Decades of lights tacked onto a builder’s branch can leave it straining, so we size up the breaker box, add a fresh run if the gym or bar needs one and quote it up front. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file wherever one applies.',
+        body: 'Lower levels that stay humid get damp-rated fittings, with GFCI protection on any circuit that calls for it. The circuit itself matters too, since decades of lights tacked onto a builder’s branch can leave it straining, so we size up the breaker box, add a fresh run if the gym or bar needs one and quote it up front. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, and we file wherever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Basement Lighting',

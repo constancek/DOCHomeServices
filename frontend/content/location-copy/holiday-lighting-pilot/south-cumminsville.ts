@@ -27,15 +27,15 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in South Cumminsville',
-        body: 'Each plan grows from the facade itself. A tall old front gets a crisp trace up its steep rake, glowing porch posts and spindles, plus a lit wreath and swag of garland framing the door. On newer builds, we outline every gable, spiral the saplings and run a soft border beside the front path. Warm white and full color both fit these blocks, and some owners blend them. Colors, layout and focal points are your decisions, while we keep gaps even so the whole facade hangs together. We skip big-box sets, which dim and die by midwinter, and use commercial-grade bulbs.',
+        body: 'Each plan grows from the facade itself. A tall old front gets a crisp trace up its steep rake, glowing porch posts and spindles, plus a lit wreath and swag of garland framing the door. On newer builds, we outline every gable, spiral the saplings and run a soft border beside the front path. Warm white and full color both fit these blocks, and some owners blend them. Colors, layout and focal points are your decisions, while we keep gaps even so the whole facade hangs together. That even look only lasts if the bulbs do, so we use commercial-grade bulbs rather than big-box sets, which dim and die by midwinter.',
       },
       {
         title: 'Safe Holiday Light Installation in South Cumminsville',
-        body: 'Climbing is our crew’s job, since a cold ladder against a steep old rake is where things go wrong, and nobody should be up there once ice glazes the shingles. National Weather Service records put the normal first freeze near October 25, so call early in autumn; the calendar fills from November. First comes a walk-around with a written quote, next a design you sign off on, then hanging day. Every clip grips gutters and shingles firmly enough to ride out January storms. We hang every strand level and keep the bulb spacing even.',
+        body: 'Climbing is our crew’s job, since a cold ladder against a steep old rake is where things go wrong, and nobody should be up there once ice glazes the shingles. National Weather Service records put the normal first freeze near October 25, so call early in autumn; the calendar fills from November. First comes a walk-around with a written quote, next a design you sign off on, then hanging day. On that day every clip grips gutters and shingles firmly enough to ride out January storms, and we hang every strand level with the bulb spacing kept even.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in South Cumminsville',
-        body: 'Roofline and yard draw from separate breakers, so both glow at once without a trip. Outside, each cord feeds from a ground-fault (GFCI) outlet through plugs rated for snow and sleet. When a ground-fault outlet cuts out, push its reset button and peek at your panel. Should a strand fail mid-season, we swing back to fix it, and January teardown is pencilled in alongside hanging day.',
+        body: 'Roofline and yard draw from separate breakers, so both glow at once without a trip. Outside, each cord feeds from a ground-fault (GFCI) outlet through plugs rated for snow and sleet, and if one of those outlets cuts out, push its reset button and peek at your panel. Should a strand fail mid-season anyway, we swing back to fix it, and January teardown is penciled in alongside hanging day.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Is a hired crew really worth it for holiday lights in South Cumminsville?',
-        a: 'Mostly it keeps relatives off ladders through December and gets everything packed away come January with zero reminders. We also map out breakers together with the layout, dividing the draw sensibly, and each outdoor cord runs from a ground-fault (GFCI) outlet.',
+        a: 'Mostly it keeps relatives off ladders through December and gets everything packed away come January with zero reminders. Beyond the ladder work, we map out breakers together with the layout so the draw is divided sensibly across circuits, and each outdoor cord runs from a ground-fault (GFCI) outlet.',
       },
     ],
   },

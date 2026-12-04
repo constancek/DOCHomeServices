@@ -48,7 +48,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'How many hours does a charger install usually take in Dent?',
-        a: 'Several, for most houses built since the 1990s. Panel upgrades and condo-board scheduling add time. Before day one you get the schedule and a heads-up on when the power goes out, so nobody is caught mid-shower.',
+        a: 'Several hours, for most houses built since the 1990s, though panel upgrades and condo-board scheduling add time. Before day one you get the schedule and a heads-up on when the power goes out, so nobody is caught mid-shower.',
       },
       {
         q: 'Can a handy owner wire a Level 2 charger safely in Dent?',

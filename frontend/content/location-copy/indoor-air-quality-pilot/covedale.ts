@@ -31,16 +31,16 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Worth it if anyone in the house has asthma or allergies, the finished basement smells like mildew, dogs or cats share the couch, winter leaves lips and knuckles split, or dust settles back almost overnight. Not worth it if the filter is grey and caked, because a new one may be the entire fix. A portable purifier can handle one stuffy room. Mold growing from a leaking pipe or gutter needs the water stopped first. A gas smell or carbon monoxide alarm is an emergency for the gas company or 911. Clean filters, working exhaust fans and open vents go a long way.',
+        body: 'Air quality work is worth it if anyone in the house has asthma or allergies, the finished basement smells like mildew, dogs or cats share the couch, winter leaves lips and knuckles split, or dust settles back almost overnight. It is not worth it if the filter is gray and caked, because a new one may be the entire fix, and a portable purifier can handle one stuffy room. Mold growing from a leaking pipe or gutter needs the water stopped first. A gas smell or carbon monoxide alarm is an emergency for the gas company or 911. Day to day, clean filters, working exhaust fans and open vents go a long way.',
       },
       {
         title: 'Humidity and Filtration for Homes in Covedale',
-        body: 'Summers on the west side are humid enough to dampen any basement, and gas heat dries a house out by midwinter. A dehumidifier on the ductwork handles the first half of that; a humidifier on the furnace handles the second. A whole-home purifier or media filter cleans the air in every room on the system, catching mold spores and pet dander that portable units miss.',
+        body: 'Summers on the west side are humid enough to dampen any basement in Covedale, and gas heat dries a house out by midwinter, so the air swings from one problem to the other through the year. A dehumidifier on the ductwork handles the first half of that, and a humidifier on the furnace handles the second. On top of moisture control, a whole-home purifier or media filter cleans the air in every room on the system, catching mold spores and pet dander that portable units miss.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We work on 1950s houses in Green Township and prewar houses inside the city, both of them part of Covedale. Licensed, insured technicians, background-checked and drug-tested staff, and flat prices approved before work.',
+      'We work on 1950s houses in Green Township and prewar houses inside the city, both of them part of Covedale. Our technicians are licensed and insured, our staff are background-checked and drug-tested, and every flat price is approved before work starts.',
     sharedFaqs: [
       {
         q: 'How much does air quality equipment cost for a house in Covedale?',
@@ -52,7 +52,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'How often should a gas furnace filter be changed?',
-        a: 'Change it whenever it looks dirty. Check sooner if you have pets, someone with allergies or a long cold snap with the furnace running constantly. A clogged filter starves the furnace of air and lets dust slip by, so pulling it out for a look each season is worth the habit.',
+        a: 'Change it whenever it looks dirty, and check sooner if you have pets, someone with allergies or a long cold snap with the furnace running constantly, since each of those loads it faster. A clogged filter starves the furnace of air and lets dust slip by, so pulling it out for a look each season is worth the habit.',
       },
     ],
   },

@@ -31,7 +31,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord in Sharonville, one fall pass through every unit beats waiting for tenant calls, especially in buildings where someone has mentioned an odor or a noise. Owners of houses should book with no service record, after buying, or when short cycling, a new squeal or a scorched smell that outlasts the first days of heat shows up. Don’t spend it on a furnace serviced within the year that behaves. Quit heating altogether: Furnace Repair. Cracked heat exchanger already known: save toward replacing it. Heat pump homes need heat pump service. Clean filters and unblocked vents between visits; annual service covers the rest.',
+        body: 'For a landlord in Sharonville, one fall pass through every unit beats waiting for tenant calls, especially in buildings where someone has mentioned an odor or a noise. Owners of houses should book when there is no service record, after buying, or when short cycling, a new squeal or a scorched smell that outlasts the first days of heat shows up. Don’t spend it on a furnace serviced within the year that behaves. Some situations call for something other than a tune-up: a furnace that has quit heating altogether needs Furnace Repair, a cracked heat exchanger you already know about means saving toward replacing it, and heat pump homes need heat pump service. Between visits, clean filters and keep vents unblocked, and annual service covers the rest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Sharonville',
@@ -52,7 +52,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'What can tenants or owners do between furnace visits?',
-        a: 'Tenants: keep registers and returns uncovered and tell management in writing about noises or smells. Owners and maintenance staff: swap dirty filters, change thermostat batteries and keep furnace closets free of storage. Nobody but a licensed technician opens a burner compartment or turns a gas valve.',
+        a: 'Tenants can keep registers and returns uncovered and tell management in writing about noises or smells. Owners and maintenance staff can swap dirty filters, change thermostat batteries and keep furnace closets free of storage. Nobody but a licensed technician should open a burner compartment or turn a gas valve.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const mulberry: LocationServiceCopy = {
   localParagraph:
     'Mulberry is young by local standards. Census figures put the median home at 1988, with 73.2% built in 1980 or later, and most of it is townhouses, condos and apartments rather than detached houses. That means the person who decides on a broken mini-split may be a landlord or a condo association, not you. In the detached houses, a ductless head usually cools a bonus room, a lower level or a sunroom. We pin down the fault and give you the price before we start.',
   emergencyParagraph:
-    'The normal July high is 86F by National Weather Service figures, and an upstairs condo without a working head climbs past it. Call us if an older relative, a baby or anyone ill sleeps there. We come the same day on most calls, weekends included. If water drips toward a neighbor’s ceiling or you smell burning, cut the breaker.',
+    'The normal July high is 86F by National Weather Service figures, and an upstairs condo without a working head climbs past it, so call us if an older relative, a baby or anyone ill sleeps there. We come the same day on most calls, weekends included. Until we arrive, if water drips toward a neighbor’s ceiling or you smell burning, cut the breaker.',
   commonIntro:
     'In Mulberry, most mini-splits sit in newer homes, condos and apartments, and these faults turn up most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mulberry: LocationServiceCopy = {
     },
     {
       q: 'My mini-split heats my home in Mulberry. Is cool air in heat mode a fault?',
-      a: 'Electricity heats 61.5% of homes in Mulberry, Census figures show, and a ductless heat pump is one way that happens. Its air can feel lukewarm, which is normal. Air that stays cold while the outdoor unit is iced over or sitting idle is a fault. Check the mode and the filters, then call us.',
+      a: 'Not always. Electricity heats 61.5% of homes in Mulberry, Census figures show, and a ductless heat pump is one way that happens, so its air can feel lukewarm, which is normal. Air that stays cold while the outdoor unit is iced over or sitting idle is a fault, though. Check the mode and the filters first, then call us.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Some faults are fixed with no visit at all. If the remote is dead or set to fan, change the batteries and pick cool, heat or dry. Check whether the breaker tripped and whether the disconnect beside the outdoor unit is on. Rinse the filters from inside the head’s front panel and let them dry. In a townhouse row, make sure nobody has stacked bikes or bins against the outdoor unit. After a power cut, switch off at the breaker for a short spell, then on. If it drips, ices up, rattles, smells musty or repeats a code, we come out, find the fault, price it and test.',
+        body: 'Some faults are fixed with no visit at all, so start with the simple checks. If the remote is dead or set to fan, change the batteries and pick cool, heat or dry. Then check whether the breaker tripped and whether the disconnect beside the outdoor unit is on. Rinse the filters from inside the head’s front panel and let them dry before they go back. In a townhouse row, make sure nobody has stacked bikes or bins against the outdoor unit, since it needs open air around it. After a power cut, switch off at the breaker for a short spell, then on, to let the system reset. If it still drips, ices up, rattles, smells musty or repeats a code, we come out, find the fault, price it and test.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mulberry',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Kennedy Heights has a lot of two-family and small apartment buildings mixed in with its houses, and that shapes most of our furnace calls here. Census figures show 42.9% of homes are rented, so we often work for a landlord while a tenant waits in a cold unit. Gas heats 65.4% of homes, and most of the rest run on electric heat. Plenty of buildings date from before 1940, with basements to match. We find the fault and quote it before work starts.',
+    'Kennedy Heights has a lot of two-family and small apartment buildings mixed in with its houses, and that shapes most of our furnace calls here. Census figures show 42.9% of homes are rented, so we often work for a landlord while a tenant waits in a cold unit. Gas heats 65.4% of homes and most of the rest run on electric heat, and plenty of the buildings date from before 1940, so the furnace often sits in a basement just as old. We find the fault and quote it before work starts.',
   emergencyParagraph:
-    'NOAA’s normals for CVG put about 100 nights a year at or below freezing. In a Kennedy Heights duplex or apartment, a dead furnace is hardest on a family with a newborn or an older parent, and an unheated unit risks frozen pipes. We repair gas and electric furnaces, the same day on most calls, weekends too.',
+    'NOAA’s normals for CVG put about 100 nights a year at or below freezing, and that cold is what makes a dead furnace urgent. In a duplex or apartment in Kennedy Heights, it hits hardest on a family with a newborn or an older parent, and an unheated unit risks frozen pipes. We repair gas and electric furnaces, the same day on most calls, weekends too.',
   commonIntro:
     'Kennedy Heights mixes older single homes with duplexes and small apartment buildings. These furnace problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Checking first can save the visit. Put the thermostat on heat and give it fresh batteries. In a duplex, find the right furnace, then check its wall switch and breaker. A filter packed with dust makes the furnace overheat and shut itself off, so put in a clean one. The front panel has to sit tight, or many units refuse to start. Heat back on means you’re set. Gas smell: leave without flipping switches or relighting anything and phone the gas company once outside. A carbon monoxide alarm means everyone out first. Beyond that, we find the failed part and fix it at the price you approved.',
+        body: 'Checking first can save the visit. Put the thermostat on heat and give it fresh batteries. In a duplex, find the right furnace, then check its wall switch and breaker. A filter packed with dust makes the furnace overheat and shut itself off, so put in a clean one, and make sure the front panel sits tight, or many units refuse to start. If the heat comes back on, you’re set. If you smell gas, leave without flipping switches or relighting anything and phone the gas company once outside, and if a carbon monoxide alarm sounds, get everyone out first. Beyond that, we find the failed part and fix it at the price you approved.',
       },
       {
         title: 'Repair or Replace Your Furnace in Kennedy Heights?',
-        body: 'Look at the furnace, not the building. A Kennedy Heights house from before 1940 may have a furnace put in a few winters ago, and a bad igniter or draft motor on that one is a straightforward repair. A cracked heat exchanger is another matter. It can push carbon monoxide into the living space, so we shut it down and recommend replacement. The city’s Department of Buildings & Inspections handles permits here, and we file ours. Between visits, your Duke Energy Ohio bill is worth watching: an electric furnace whose elements cycle constantly shows up there first.',
+        body: 'Look at the furnace, not the building. A house in Kennedy Heights from before 1940 may have a furnace put in a few winters ago, and a bad igniter or draft motor on that one is a straightforward repair. A cracked heat exchanger is another matter, because it can push carbon monoxide into the living space, so we shut that furnace down and recommend replacement. The city’s Department of Buildings & Inspections handles permits here, and we file ours. Between visits, your Duke Energy Ohio bill is worth watching, since an electric furnace whose elements cycle constantly shows up there before anywhere else.',
       },
     ],
     whyTitle: 'Why Kennedy Heights Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a furnace in Kennedy Heights?',
-        a: 'There’s no honest number until we’ve found the problem. A dirty flame sensor takes minutes, and a blower motor in a cramped basement takes longer. Either way, the flat-rate price comes before the work, and you approve it. Evening and weekend visits don’t carry overtime fees.',
+        a: 'There’s no honest number until we’ve found the problem, because furnace faults vary so much. A dirty flame sensor takes minutes, while a blower motor in a cramped basement takes longer. Either way, the flat-rate price comes before the work and you approve it, and evening and weekend visits don’t carry overtime fees.',
       },
       {
         q: 'Is it better to repair or replace my Kennedy Heights furnace?',

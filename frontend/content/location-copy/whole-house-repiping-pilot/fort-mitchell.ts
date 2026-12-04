@@ -27,15 +27,15 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Fort Mitchell',
-        body: 'Resale value carries real weight here. A house in Fort Mitchell with fresh supply lines lists without a plumbing fight, and a rental with them leases without recurring drip complaints. Daily living improves as well. Threaded steel from the 1940s and before scales up inside, so replacement restores strong flow at each fixture and clears orange tint from tap water. Drips that kept wandering between rooms stop showing up. We install PEX or copper sized for that house or building, routed to suit its particular layout.',
+        body: 'Resale value carries real weight here: a house in Fort Mitchell with fresh supply lines lists without a plumbing fight, and a rental with them leases without recurring drip complaints. The difference shows up in daily living as well. Threaded steel from the 1940s and before scales up inside, so replacing it restores strong flow at each fixture and clears the orange tint from tap water, and the drips that kept wandering between rooms stop showing up. We install PEX or copper sized for that house or building, routed to suit its particular layout.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Fort Mitchell',
-        body: 'Our plumber surveys all supply before advising anything, including spots where past owners mixed steel with copper. Complete replacement wins over time when drips recur, corrosion runs deep or tubing is obsolete. If a single branch is failing while its neighbors hold up, mending that branch is our honest advice. Sellers heading toward a listing get both options explained, so each can be weighed against sale price and timing. An addition or remodel that already opens walls makes a natural window for redoing everything. Paperwork with your figure precedes work.',
+        body: 'Our plumber surveys all supply before advising anything, including spots where past owners mixed steel with copper. Complete replacement wins over time when drips recur, corrosion runs deep or tubing is obsolete, but if a single branch is failing while its neighbors hold up, mending that branch is our honest advice. Sellers heading toward a listing get both options explained, so each can be weighed against sale price and timing. An addition or remodel that already opens walls makes a natural window for redoing everything, and in every case the paperwork with your figure comes before any work.',
       },
       {
         title: 'Living at Home During a Repipe in Fort Mitchell',
-        body: 'Owners and renters both stay put. Crews handle one area at a time, with faucets running apart from short tie-in breaks. One house needs a few days to a week depending on home size. For small apartment buildings, shutoff times get agreed with owners so renters see notices early, progress reports go out, and debris leaves daily. We pull the permit where code requires one.',
+        body: 'Owners and renters both stay put during the work. Crews handle one area at a time, so faucets keep running apart from short tie-in breaks, and one house needs a few days to a week depending on home size. Small apartment buildings take more coordination: shutoff times get agreed with owners so renters see notices early, progress reports go out, and debris leaves daily. We pull the permit where code requires one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs mean a house in Fort Mitchell needs repiping?',
-        a: 'Drips recurring in new places over months, rusty or yellowish water, weak flow at most faucets, banging behind walls and flaking rust on visible steel. Any lone symptom might be one fix. Several together usually mean a worn network, and our survey tells you which applies.',
+        a: 'Drips recurring in new places over months, rusty or yellowish water, weak flow at most faucets, banging behind walls and flaking rust on visible steel are the signs to watch. Any one symptom on its own might be a single fix, but several together usually mean the whole network is worn, and our survey tells you which applies.',
       },
       {
         q: 'Do we lose water for the whole repipe in Fort Mitchell?',
@@ -52,7 +52,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'How much will a repipe cost in Fort Mitchell?',
-        a: 'Building size, fixture count and PEX versus copper decide it. After surveying, we hand over a paper figure, and crews wait for your approval. Guessing a repiping price by phone would not be fair to you. Financing is an option.',
+        a: 'Building size, fixture count and PEX versus copper decide it. Guessing a repiping price by phone would not be fair to you, so we survey first, then hand over a paper figure, and crews wait for your approval. Financing is an option.',
       },
     ],
   },

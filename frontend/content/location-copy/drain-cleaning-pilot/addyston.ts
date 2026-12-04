@@ -33,7 +33,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Addyston',
-        body: 'Kitchens account for more of our calls in Addyston than any other room. Cooking fat and food scraps settle along the bottom of the pipe and harden, and a disposal sends down more than an old line likes. Bathroom drains are the next most common, with hair and soap forming a felt-like plug in the tub trap. If a toilet, the tub and the floor drain all slow together, the clog is in the main line out to the street. A full cleaning brings back real flow and removes the smell of trapped waste. Start a slow shower with the strainer and a plunger.',
+        body: 'Kitchens account for more of our calls in Addyston than any other room, because cooking fat and food scraps settle along the bottom of the pipe and harden, and a disposal sends down more than an old line likes. Bathroom drains are the next most common, with hair and soap forming a felt-like plug in the tub trap, and for a slow shower the strainer and a plunger are the place to start. If a toilet, the tub and the floor drain all slow together, though, the clog is in the main line out to the street. A full cleaning brings back real flow and removes the smell of trapped waste.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Addyston',

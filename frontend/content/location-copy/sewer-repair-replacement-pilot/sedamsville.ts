@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Sedamsville has some of the oldest sewer laterals we scope. Census figures put nearly three in four homes at 1939 or earlier, most of them modest worker cottages from the 19th and early 20th centuries, so the original pipe is usually clay or cast iron. Houses here sit on narrow river flats and a steep hillside, where soil movement cracks pipe. About two in three households rent, so this page speaks to owners, landlords and tenants. We scope first, and you approve a written price before any digging.',
+    'Sedamsville has some of the oldest sewer laterals we scope. Census figures put nearly three in four homes at 1939 or earlier, most of them modest worker cottages from the 19th and early 20th centuries, so the original pipe is usually clay or cast iron. Age is only half of it, because houses here sit on narrow river flats and a steep hillside, where soil movement cracks that old pipe. About two in three households rent, so this page speaks to owners, landlords and tenants alike. Whoever is reading, the order stays the same: we scope first, and you approve a written price before any digging.',
   emergencyParagraph:
     'In Sedamsville, sewage on a basement floor is a danger first to babies, young children and anyone whose immune system is weak, so keep them out. MSD asks for City of Cincinnati backups to be reported within 48 hours. Most sewer calls get a plumber from us the same day they come in, weekends too.',
   commonIntro:
@@ -41,7 +41,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Sedamsville',
-        body: 'A clay lateral generally lasts 50 to 60 years and a cast-iron one 50 to 75 years, and most houses in Sedamsville are well past that. Scope one before buying, after any repeat backup and every couple of years for an older cottage. Cleanouts clear grease, soap and grit and help a worn lateral keep carrying waste until it can be fixed.',
+        body: 'A clay lateral generally lasts 50 to 60 years and a cast-iron one 50 to 75 years, and most houses in Sedamsville are well past that, so the line deserves a scope before buying, after any repeat backup and every couple of years for an older cottage. Between scopes, cleanouts clear grease, soap and grit and help a worn lateral keep carrying waste until it can be fixed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Sewer Repair',
@@ -54,7 +54,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'How is sewer repair priced in Sedamsville?',
-        a: 'Splicing one bell behind a cottage and running a fresh lateral down a sloping yard are very different bills, so nobody here guesses on the phone. The recording comes first, then a single written figure for the owner to accept. Financing is on offer, with a quick application and flexible terms.',
+        a: 'Splicing one bell behind a cottage and running a fresh lateral down a sloping yard are very different bills, so nobody here guesses on the phone. We record the line with a camera first, and once the work is plain to see, the owner gets a single written figure to accept. Financing is on offer, with a quick application and flexible terms.',
       },
       {
         q: 'Can roots break a sewer line under an old cottage in Sedamsville?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'The worst plumbing emergency in Winton Hills is wastewater welling up through a floor drain below the living space, and most of the townhouse-style units at Winton Terrace sit over basements. Almost every household rents, and many live in public housing, where repairs start with a work order to the housing authority. We wrote this for those residents and for the owners and managers of the neighborhood’s private buildings. The Census median is 1955. Our plumber contains the damage, then the owner signs off on a flat price.',
+    'The worst plumbing emergency in Winton Hills is wastewater welling up through a floor drain below the living space, and most of the townhouse-style units at Winton Terrace sit over basements, with the Census median year at 1955. Almost every household rents, and many live in public housing, where repairs start with a work order to the housing authority. We wrote this for those residents and for the owners and managers of the neighborhood’s private buildings. Once we’re called, our plumber contains the damage first, then the owner signs off on a flat price for the repair.',
   emergencyParagraph:
-    'Raw sewage in a basement where kids spend time grows more dangerous with each hour, and so does a split pipe dripping into an occupied room. Old supply line can crack below freezing. Smell gas, and everyone goes outdoors before anyone phones 911 or the gas utility. Owners and managers here mostly get a plumber that day, weekends too.',
+    'Raw sewage in a basement where kids spend time grows more dangerous with each hour, and so does a split pipe dripping into an occupied room, which becomes more likely in a cold snap because old supply line can crack below freezing. If anyone smells gas, everyone goes outdoors before phoning 911 or the gas utility. Owners and managers here mostly get a plumber that day, weekends too.',
   commonIntro:
     'Attached, two-family and apartment buildings, nearly all of them rented, make these four the usual calls.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Winton Hills',
-        body: 'Backed-up drains are the other serious call. If a building drain plugs, sewage comes out of the lowest opening it can find, a basement floor drain at Winton Terrace or a first-floor tub elsewhere, and in joined buildings it may reach several homes. We clear the line, scope it with a camera if it plugs again and explain the cause to the owner. Leaking or dead water heaters get repaired or replaced, frequently on the same visit. A toilet that won’t quit filling or a building without water gets a fast response too. Safety and basic use come back first.',
+        body: 'Backed-up drains are the other serious call. If a building drain plugs, sewage comes out of the lowest opening it can find, a basement floor drain at Winton Terrace or a first-floor tub elsewhere, and in joined buildings it may reach several homes. We clear the line, scope it with a camera if it plugs again and explain the cause to the owner. Water heaters that leak or quit get repaired or replaced, frequently on the same visit, and a toilet that won’t quit filling or a building without water gets a fast response too. On each of these calls, we bring back safety and basic use first.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Winton Hills',
-        body: 'Housing authority residents should file a work order or phone the maintenance line at once. If water is spreading, turn the small valve beneath the leaking toilet or sink to the right until it stops. Tenants in private rentals should let the landlord know immediately. Owners should close the building’s main where the water line comes in. Keep children and pets clear of sewage. We talk owners through it by phone.',
+        body: 'Housing authority residents should file a work order or phone the maintenance line at once, and if water is spreading, turn the small valve beneath the leaking toilet or sink to the right until it stops. Tenants in private rentals should let the landlord know immediately, while owners should close the building’s main where the water line comes in. In every case, keep children and pets clear of sewage. Owners who call us get talked through it by phone.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Winton Hills Call Us for Emergency Plumbing',
@@ -46,7 +46,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which situations are plumbing emergencies in Winton Hills?',
-        a: 'Any case where water or sewage endangers a home or the health of the people living there. Sewage rising from a floor drain, a split pipe, a heater tank leaking, a toilet that won’t stop overflowing and a building without water all count. Tenants tell management first.',
+        a: 'Any case where water or sewage endangers a home or the health of the people living there. Sewage rising from a floor drain, a split pipe, a heater tank leaking, a toilet that won’t stop overflowing and a building without water all count, and if you rent, tell management first so they can get us in.',
       },
       {
         q: 'What should tenants and owners in Winton Hills do when a pipe bursts?',

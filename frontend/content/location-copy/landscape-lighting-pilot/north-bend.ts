@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'In North Bend, the village rises off the river bend toward Mount Nebo, so lighting here is mostly about climbing a sloped yard safely once the sun is gone. Census figures put the median home at 1991, with roughly a third built since 2000, which means plenty of young trees, plus condos and townhouses whose grounds an association runs. Older houses by Taylor and Harrison avenues add grown trees and some stonework. We climb the slope with you, place each light on a sketch and agree a flat rate first.',
+    'In North Bend, the village rises off the river bend toward Mount Nebo, so lighting here is mostly about climbing a sloped yard safely once the sun is gone. Census figures put the median home at 1991, with roughly a third built since 2000, which means plenty of young trees, plus condos and townhouses whose grounds an association runs. Older houses by Taylor and Harrison avenues add grown trees and some stonework, which change where a light can sit and what it should show. Whichever kind of yard you have, we climb the slope with you, place each light on a sketch and agree a flat rate before any cable goes in.',
   commonIntro:
     'Hillside lots and shared grounds shape most of the yard lighting we plan in North Bend, and these four lead the list.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in North Bend',
-        body: 'The fixture count and the run of cable set the cost, and we quote it flat after climbing the yard. Most systems here hang off a 12-volt transformer, cheap to run and safe. Burial-rated cable, joints crimped and sealed against hillside runoff, and a transformer with headroom on a GFCI outlet, set where snow won’t bank against it, keep it working. Line-voltage fixtures or a new circuit get a permit where one is needed, and we pull it.',
+        body: 'The fixture count and the run of cable set the cost, and we quote it flat after climbing the yard. Most systems here hang off a 12-volt transformer, which is cheap to run and safe. What keeps one working on a hillside is burial-rated cable, joints crimped and sealed against runoff, and a transformer with headroom on a GFCI outlet, set where snow won’t bank against it. Line-voltage fixtures or a new circuit get a permit where one is needed, and we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in North Bend Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of yard lighting set in North Bend?',
-        a: 'By the number of fixtures and how much cable links them, not by how big the lot is. Steps and walls on a slope get planned light by light, so we look over the hill first and quote one flat rate. Qualifying homeowners can finance the job.',
+        a: 'By the number of fixtures and how much cable links them, not by how big the lot is. Steps and walls on a slope get planned light by light, so we look over the hill first and then quote one flat rate for the whole layout, and qualifying homeowners can finance that amount.',
       },
       {
         q: 'Should a hillside yard in North Bend get LED fixtures?',
@@ -52,7 +52,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'What lets yard lighting survive winter on a hill in North Bend?',
-        a: 'January lows at CVG average about 23°F, according to NOAA, and wet hillside soil freezes hard. Joints sealed with gel or heat shrink, burial-rated cable and wet-location fixtures get through it. Wire nuts buried in clay corrode within a season or two, and a transformer under a drift causes trouble.',
+        a: 'Sealed joints, burial-rated cable and wet-location fixtures are what get it through. January lows at CVG average about 23°F, according to NOAA, and wet hillside soil freezes hard, so every joint is sealed with gel or heat shrink. Wire nuts buried in clay corrode within a season or two, and a transformer under a drift causes trouble, which is why neither has a place in the build.',
       },
     ],
   },

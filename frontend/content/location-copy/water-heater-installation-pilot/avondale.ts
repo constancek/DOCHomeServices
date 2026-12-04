@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Most new water heaters in Avondale go into rentals, and the owner or manager books them. Census figures show 76.1% of homes here are rented, and 24.5% sit in three- and four-unit buildings, often with a tank for each apartment in a cellar or closet. And 43.0% were built in 1939 or earlier, so seized shutoffs and old flue pipe are common finds. Tenants, report a dead heater to your landlord in writing. When a thermostat or gas valve is the real fault, we repair it instead.',
+    'Most new water heaters in Avondale go into rentals, and the owner or manager books them. Census figures show 76.1% of homes here are rented, and 24.5% sit in three- and four-unit buildings, often with a tank for each apartment in a cellar or closet. And 43.0% were built in 1939 or earlier, so seized shutoffs and old flue pipe are common finds. Tenants should report a dead heater to the landlord in writing, and once the owner calls, we check whether the tank really has to go, because when a thermostat or gas valve is the real fault, we repair it instead.',
   emergencyParagraph:
-    'Leak from the tank: turn the cold-water valve on top off, then the gas valve or breaker. A whiff of gas means get outside, don’t touch a switch or relight the pilot, and call Duke Energy. A carbon monoxide alarm: everyone out first. Babies, older relatives and the sick can’t wait. Same-day replacement on most calls, weekends too.',
+    'If the tank is leaking, turn off the cold-water valve on top, then the gas valve or the breaker. If you catch a whiff of gas, get outside without touching a switch or relighting the pilot, and call Duke Energy. If a carbon monoxide alarm sounds, get everyone out first, because babies, older relatives and anyone sick can’t wait while you look around. We replace heaters same-day on most calls, weekends too.',
   commonIntro:
     'Most of what we replace in Avondale serves one apartment in a two- to four-unit building, with cellar heaters in older single houses too. Owners tend to see these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const avondale: LocationServiceCopy = {
     },
     {
       q: 'Who issues the permit for a new water heater in Avondale?',
-      a: 'Avondale is inside Cincinnati, so the city’s Department of Buildings & Inspections handles permits. We pull one where it’s needed and book the inspection. An owner changing tanks in several units files nothing; it comes with the job.',
+      a: 'Avondale is inside Cincinnati, so the city’s Department of Buildings & Inspections handles permits. We pull one where it’s needed and book the inspection as part of the job, so even an owner changing tanks in several units files nothing.',
     },
   ],
   overrides: {
@@ -29,20 +29,20 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Avondale',
-        body: 'Tenants get hot water that recovers between showers and holds one temperature. Owners get fewer service calls. Each swap brings new shutoff and relief valves, new water fittings and, on gas, new venting where the old flue has corroded. On gas units, a sound new vent also keeps exhaust going where it should. Leak risk falls, and that counts in a stacked building where a failed tank on the second floor drips into the first. We size every heater for the household in that apartment today, not for whoever lived there when the old tank went in.',
+        body: 'A new heater pays off on both sides of the lease: tenants get hot water that recovers between showers and holds one temperature, and owners get fewer service calls. Part of that comes from what each swap includes, which is new shutoff and relief valves, new water fittings and, on gas, new venting where the old flue has corroded, so exhaust keeps going where it should. Leak risk falls too, and that counts in a stacked building where a failed tank on the second floor drips into the first. We size every heater for the household in that apartment today, not for whoever lived there when the old tank went in.',
       },
       {
         title: 'Choosing the Right New Water Heater in Avondale',
-        body: 'Choose by people and bathrooms. A one-bedroom with a single tenant and a three-bedroom with a family need different heaters, even under one roof. Gas service is common in Avondale, and most units keep the fuel they have, since switching adds piping or wiring. Before quoting, we check the vent, the gas line and the space around the tank. We pull the city permit and haul each old tank away, one unit after another. Tankless rarely suits these buildings, so it only comes up when it fits.',
+        body: 'Choose by people and bathrooms, because a one-bedroom with a single tenant and a three-bedroom with a family need different heaters, even under one roof. Gas service is common in Avondale, and most units keep the fuel they have, since switching adds piping or wiring. Before quoting, we check the vent, the gas line and the space around the tank. We pull the city permit and haul each old tank away, one unit after another. Tankless rarely suits these buildings, so it only comes up when it fits.',
       },
       {
         title: 'Financing a New Water Heater in Avondale',
-        body: 'Owners can finance new heaters, with an immediate credit answer and no penalty for paying early. That lets a landlord replace aging tanks across several units together rather than waiting for each to fail. The flat-rate price is approved before work starts, so a unit with no hot water gets its heater now. Owner-occupants of a two-family house can use the same financing.',
+        body: 'Owners can finance new heaters, with an immediate credit answer and no penalty for paying early. For a landlord, that makes it practical to replace aging tanks across several units together rather than waiting for each to fail. Because the flat-rate price is approved before work starts, a unit with no hot water gets its heater now, whether or not the cash is on hand. Owner-occupants of a two-family house can use the same financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Avondale Choose Us for Water Heater Installation',
     whyParagraph:
-      'Owners in Avondale call us for a single tank or for several units at once. Licensed, background-checked technicians, a flat price approved before work, and no overtime when a tank dies on a weekend.',
+      'Owners in Avondale call us for a single tank or for several units at once. Our technicians are licensed and background-checked, the flat price is approved before work, and there’s no overtime when a tank dies on a weekend.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Avondale?',
@@ -54,7 +54,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How big should the water heater be for an apartment in Avondale?',
-        a: 'Go by the people and bathrooms it serves and the busiest hour of use. Five people on one bathroom still run showers back to back. Each unit gets sized for who lives there, and for a shared building heater we look at the whole building’s demand.',
+        a: 'Go by the people and bathrooms it serves and the busiest hour of use, since five people on one bathroom still run showers back to back and the tank has to keep up with all of them. Each unit gets sized for who lives there, and when a building shares one heater, we look at the whole building’s demand instead.',
       },
     ],
   },

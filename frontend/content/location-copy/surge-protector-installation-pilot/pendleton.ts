@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Census figures show four in five homes in Pendleton were built in 1939 or earlier, and roughly one in seven since 2010. Most units sit in rowhouses and multi-unit buildings, and most households rent. The old panels are often small or full, and space for a device is the first thing we look for. Rehabs and new builds carry more of what surges damage, like heat pumps and smart locks. An electrician opens the panel first, says if strips are enough, and agrees the price before work begins.',
+    'Census figures show four in five homes in Pendleton were built in 1939 or earlier, and roughly one in seven since 2010. Most units sit in rowhouses and multi-unit buildings, and most households rent. In the old buildings the panels are often small or full, so space for a device is the first thing we look for, while rehabs and new builds carry more of what surges damage, like heat pumps and smart locks. Either way, an electrician opens the panel first, says if strips are enough, and agrees the price before work begins.',
   commonIntro:
     'Rowhouses, tenement buildings and new construction all show up on our calls, and these are the usual signs in Pendleton.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Pendleton',
-        body: 'Each device protects one panel, and buildings here may have several, so we check each one for space and placement before quoting. A panel that is full or failing gets replaced first through Electrical Panel Replacement, if the owner chooses. Work follows code and the manufacturer’s guidelines. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Pendleton, and we handle the permit where one applies.',
+        body: 'Each device protects one panel, and buildings here may have several, so we check each one for space and placement before quoting. A panel that is full or failing gets replaced first through Electrical Panel Replacement, if the owner chooses, since the surge device mounts on it. The work follows code and the manufacturer’s guidelines. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Pendleton, and we handle the permit where one applies.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Pendleton Choose Us for Surge Protection',

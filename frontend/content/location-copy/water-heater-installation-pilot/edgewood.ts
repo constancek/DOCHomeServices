@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Edgewood is a city of owner-occupied houses, and a water heater replacement here is usually straightforward. Census figures show 53.0% of homes were built from 1960 to 1979, mostly detached houses with the heater in a basement or garage that leaves space to work. A house from that era may still have its original gas shutoff or flue connector, and we replace those if they’re worn. If your heater only needs a part, we’ll repair it and leave the tank alone.',
   emergencyParagraph:
-    'A leaking tank means a wet basement or garage floor. Close the cold-water valve on top, then the gas or breaker. Smelling gas is different: go outdoors, touch no switches, and call the gas company. A carbon monoxide alarm sends everyone outside first. Young children, older family and anyone ill suffer most. Same-day swaps on most calls, weekends too.',
+    'A leaking tank means a wet basement or garage floor, so close the cold-water valve on top first, then the gas or breaker. Smelling gas is different: go outdoors, touch no switches, and call the gas company. A carbon monoxide alarm sends everyone outside before anything else, since young children, older family and anyone ill suffer most from it. We do same-day swaps on most calls, weekends too.',
   commonIntro:
     'Replacements in Edgewood mostly come down to one of these four:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a water heater in Edgewood?',
-        a: 'A gas heater in a basement with an old flue connector costs more to install than an electric unit in an open garage. Tank style, fuel, vent route and access are the variables. Once we’ve seen yours, you get one flat figure to approve before any work.',
+        a: 'The cost depends on tank style, fuel, vent route and access. A gas heater in a basement with an old flue connector, for example, costs more to install than an electric unit in an open garage. Once we’ve seen yours, you get one flat figure to approve before any work.',
       },
       {
         q: 'When should I replace my water heater instead of repairing it?',

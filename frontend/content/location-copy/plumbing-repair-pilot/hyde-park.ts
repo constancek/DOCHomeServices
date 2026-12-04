@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Around Hyde Park, our plumbers spend most visits on fixtures, such as a tank that hisses all evening or a tub spout that won’t quit. Census counts date just over half the housing stock to 1939 or before, so stop valves and supply piping have often served three or four families. Roughly a third of households live in buildings with five or more apartments, and a drip upstairs lands on someone else’s plaster. We locate the failure and name a fixed price, and nothing starts until you agree.',
   emergencyParagraph:
-    'Should a supply hose split or a bowl spill over upstairs, the plaster below starts to sag, and each hour enlarges the bill. Close the main shutoff and keep grandparents off slick tile. Exterior-wall piping can freeze after about October 25, per National Weather Service records. Expect us the same day for most jobs, Saturdays and Sundays too.',
+    'Should a supply hose split or a bowl spill over upstairs, the plaster below starts to sag, and each hour enlarges the bill, so close the main shutoff and keep grandparents off the slick tile while the water is dealt with. Exterior-wall piping can freeze after about October 25, per National Weather Service records. Expect us the same day for most jobs, Saturdays and Sundays too.',
   commonIntro:
     'Plaster ceilings, original stop valves and stacked apartments shape what goes wrong around Hyde Park. Watch for these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Hyde Park',
-        body: 'In Hyde Park, a lone weak faucet nearly always has a clogged aerator, and unscrewing and rinsing it is sound advice. When the whole house trickles, the feed pipe or a tired valve is to blame. Clogs that return within weeks come from a fouled trap or something lodged farther along the drain, and we find out which. Pressure gets balanced between floors, and a yearly check-up catches the next worn washer early, which is why our fixes stay fixed.',
+        body: 'In Hyde Park, a lone weak faucet nearly always has a clogged aerator, and unscrewing and rinsing it is sound advice. When the whole house trickles, the feed pipe or a tired valve is to blame, and once that’s fixed we balance the pressure between floors. Clogs that return within weeks come from a fouled trap or something lodged farther along the drain, and we find out which rather than clearing the same spot again. A yearly check-up then catches the next worn washer early, which is why our fixes stay fixed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Plumbing Repair',

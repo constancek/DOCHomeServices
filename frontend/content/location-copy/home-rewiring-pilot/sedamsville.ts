@@ -27,15 +27,15 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Sedamsville',
-        body: 'For the old cottages here, a rewire swaps out wiring that has outlived its own insulation. Cloth and rubber jackets crack, connections loosen, and knob-and-tube never carried a ground. New wiring reduces fire risk, and house fires are often traced to faulty wiring, one of the leading causes. It adds grounded receptacles and circuits for air conditioning and a modern kitchen, something tenants notice quickly. It also brings the house to current code, makes room for smart devices and new lighting, and supports the value of a rehabbed cottage when it sells or rents.',
+        body: 'For the old cottages here, a rewire swaps out wiring that has outlived its own insulation. Over the decades cloth and rubber jackets crack and connections loosen, and knob-and-tube never carried a ground in the first place. Replacing it reduces fire risk, since house fires are often traced to faulty wiring, one of the leading causes. The new circuits also add grounded receptacles and capacity for air conditioning and a modern kitchen, which tenants notice quickly. With the house brought to current code, there is room for smart devices and new lighting, and the work supports the value of a rehabbed cottage when it sells or rents.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Sedamsville',
-        body: 'Testing tells us more than the date over the door. In Sedamsville, a smaller job could be one apartment, a kitchen wanting its own lines, or old two-slot receptacles made grounded. When knob-and-tube or untouched first wiring runs through the whole cottage, a whole-house figure sits next to the partial one, covering replacement breakers, loads split evenly across circuits and a panel upgrade if the old one has no room. The owner decides. Ahead of a call, press reset on any GFCI and try the breaker once. One receptacle gone dead is normally a worn receptacle, a small repair.',
+        body: 'Testing tells us more than the date over the door. In Sedamsville, a smaller job could be one apartment, a kitchen wanting its own lines, or old two-slot receptacles made grounded. When knob-and-tube or untouched first wiring runs through the whole cottage, a whole-house figure sits next to the partial one, covering replacement breakers, loads split evenly across circuits and a panel upgrade if the old one has no room, and the owner decides between them. Not every dead outlet points to rewiring, though. Ahead of a call, press reset on any GFCI and try the breaker once, and keep in mind that one receptacle gone dead is normally a worn receptacle, a small repair.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Sedamsville',
-        body: 'Tenants and owners in Sedamsville can stay home through a rewire. We work through a room at a time, warn everyone before each outage and, in rentals, set the timing with landlord and tenants together. The written scope lists which walls and ceilings come open. As part of Cincinnati, the neighborhood falls under Inspection Bureau, Inc. (IBI) for the electrical permit and final inspection, which we line up.',
+        body: 'Tenants and owners in Sedamsville can stay home through a rewire. We work through a room at a time, warn everyone before each outage and, in rentals, set the timing with landlord and tenants together. Nobody is caught off guard by the opened walls either, because the written scope lists which walls and ceilings come open. As part of Cincinnati, the neighborhood falls under Inspection Bureau, Inc. (IBI) for the electrical permit and final inspection, which we line up.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I rewire an old cottage myself in Sedamsville?',
-        a: 'Old wiring hides surprises, and rewiring means live circuits held to strict code. Errors can cause shocks or fires, fail inspection and bring insurance problems. A licensed electrician gets grounding and load balance right, pulls the permit and sees the work through inspection.',
+        a: 'Old wiring hides surprises, and rewiring means working around live circuits held to strict code. A mistake in a cottage that age can cause a shock or a fire, and work that fails inspection can bring insurance problems later. A licensed electrician gets grounding and load balance right, pulls the permit and sees the work through inspection, so the new wiring is on record as done properly.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Mariemont',
-        body: 'In Mariemont, older houses usually look their best with a restrained, orderly display. We trace the steep eaves and gables, frame the front door with garland and a lit wreath, outline the windows and add the foundation plantings and a front tree if you want more. Warm white suits many of these fronts, though color is just as easy. Colors and highlights are your call. Level runs and matched spacing matter on streets this tidy, where any droop stands out. Our commercial-grade sets hold a steady glow all winter, while bargain strings fade and drop sections.',
+        body: 'In Mariemont, older houses usually look their best with a restrained, orderly display. We trace the steep eaves and gables, frame the front door with garland and a lit wreath, outline the windows and add the foundation plantings and a front tree if you want more. Warm white suits many of these fronts, though color is just as easy, and the colors and highlights are your call. Level runs and matched spacing matter on streets this tidy, where any droop stands out, so we hang commercial-grade sets that hold a steady glow all winter, while bargain strings fade and drop sections.',
       },
       {
         title: 'Safe Holiday Light Installation in Mariemont',
-        body: 'Steep pitches in freezing weather are precisely the part we take off your hands. We tour the house, work out the plan with you, settle a fixed price and then hang it, with one day covering most houses. Every clip is chosen to hold through sleet and wind. On an attached house, our work stays on your side of the party wall. January lows sit around 23°F, ice builds on steep shingles, and safe climbing stops when it does, so an early call matters. Our calendar packs tight through November.',
+        body: 'Steep pitches in freezing weather are precisely the part we take off your hands. We tour the house, work out the plan with you, settle a fixed price and then hang it, with one day covering most houses. Every clip is chosen to hold through sleet and wind, and on an attached house, our work stays on your side of the party wall. January lows sit around 23°F, and once ice builds on steep shingles, safe climbing stops, so an early call matters, especially since our calendar packs tight through November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mariemont',
-        body: 'Houses from this era often have few outdoor plugs, so we share the display between circuits and run each outdoor leg through GFCI protection with sealed, weather-rated joints. When a run goes dark, try the GFCI reset and the breaker. Retire any strand with a split socket or a plug that feels warm. We handle mid-season fixes, and your January takedown is reserved the day you book.',
+        body: 'Houses from this era often have few outdoor plugs, so we share the display between circuits and run each outdoor leg through GFCI protection with sealed, weather-rated joints. If a run goes dark during the season, try the GFCI reset and the breaker, and retire any strand with a split socket or a plug that feels warm. We handle mid-season fixes too, and your January takedown is reserved the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Holiday Lighting',

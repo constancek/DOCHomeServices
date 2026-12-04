@@ -39,7 +39,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Winton Hills',
-        body: 'Plenty of houses here lack any outside outlet. A fresh circuit might leave through a basement wall, climb into a soffit or slip beneath a strip of sod, with its switch just inside the door. GFCI guards each outdoor circuit, and splices sit in gasketed boxes. Inspection Bureau, Inc. (IBI) reviews electrical permits across Cincinnati, and we pull one where required. The circuit cost is shared up front.',
+        body: 'Plenty of houses here lack any outside outlet, so patio lights usually start with new power. A fresh circuit might leave through a basement wall, climb into a soffit or slip beneath a strip of sod, with its switch just inside the door. GFCI guards each outdoor circuit, and splices sit in gasketed boxes that keep rain out. Inspection Bureau, Inc. (IBI) reviews electrical permits across Cincinnati, and we pull one where required, with the circuit cost shared up front so you know it before anything is drilled.',
       },
     ],
     whyTitle: 'Why Owners and Managers in Winton Hills Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does patio lighting cost for a rental in Winton Hills?',
-        a: 'Fixtures, any existing outside outlet, the length of a new circuit and an indoor switch all move the number. Owners get one flat figure after our visit. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied fixtures safe and working; we wire the lights and leave the lease alone.',
+        a: 'The number moves with the fixtures, any existing outside outlet, the length of a new circuit and an indoor switch, and owners get one flat figure after our visit. The owner is the one to book it, since Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied fixtures safe and working; we wire the lights and leave the lease alone.',
       },
       {
         q: 'How long does patio lighting installation take in Winton Hills?',

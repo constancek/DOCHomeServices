@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, about half the homes in Erlanger date from 1950 through 1979, and most are single-family houses. In those mid-century houses the bathroom fan is often the original, loud and weak, or a later replacement whose duct runs only into the attic. Houses built from the 1990s on mostly have fans that can’t keep up with the bathroom. About three in ten households rent, many in apartment buildings. Before any ceiling gets opened, we chase the air to its exit and quote.',
+    'By Census figures, about half the homes in Erlanger date from 1950 through 1979, and most are single-family houses. In those mid-century houses the bathroom fan is often the original, loud and weak, or a later replacement whose duct runs only into the attic. Houses built from the 1990s on have a different problem, mostly fans that can’t keep up with the bathroom. About three in ten households rent, many in apartment buildings. Whatever the house, before any ceiling gets opened, we chase the air to its exit and quote.',
   commonIntro:
     'Across the mid-century houses, newer subdivisions and apartment buildings in Erlanger, these signs come up again and again.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const erlanger: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Erlanger Choose Us for Exhaust Fans',
     whyParagraph:
-      'On every call in Erlanger, a licensed electrician measures the fan’s airflow and follows its vent first. When fixing your fan is the smarter move, it gets fixed. Anything new is wired and vented to code at an agreed price.',
+      'On every call in Erlanger, a licensed electrician measures the fan’s airflow and follows its vent first, so the fix matches what is actually wrong. When fixing your fan is the smarter move, it gets fixed. Anything new is wired and vented to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'What will an exhaust fan replacement cost in Erlanger?',

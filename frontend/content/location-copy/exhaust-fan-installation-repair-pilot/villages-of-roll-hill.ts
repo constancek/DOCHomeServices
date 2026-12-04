@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in the Villages of Roll Hill',
-        body: 'A compact kitchen fills fast when a pot boils or a pan fries, and the vapor and grease drift onto cabinet doors, the walls and the top of the fridge in no time. We get sluggish kitchen fans drawing again, replace ones that have quit, and duct them outdoors where the unit’s layout allows. The kitchen stays cooler and wipes down easier.',
+        body: 'A compact kitchen fills fast when a pot boils or a pan fries, and the vapor and grease drift onto cabinet doors, the walls and the top of the fridge in no time. We get sluggish kitchen fans drawing again, replace ones that have quit, and duct them outdoors where the unit’s layout allows. With the steam and grease leaving through that duct instead of settling on every surface, the kitchen stays cooler and wipes down easier.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Exhaust Fans',

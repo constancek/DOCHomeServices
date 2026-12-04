@@ -31,7 +31,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Florence',
-        body: 'Slide and rotary dimmers from the 1970s were built to throttle heavy incandescent loads. An LED barely draws anything, so the old control feeds it ragged power and you get a hum or a flutter. Fitting a dimmer rated for LED cures it without much fuss. In Florence, bigger jobs involve strips beneath kitchen cabinets, new ceiling cans, or a separate circuit for a room that never had enough light. Tired switches and fixture leads get brought up to current code along the way. Wiring costs come to you for approval before we begin, and we pull the permit where one is needed.',
+        body: 'Slide and rotary dimmers from the 1970s were built to throttle heavy incandescent loads. An LED barely draws anything, so the old control feeds it ragged power and you get a hum or a flutter, and fitting a dimmer rated for LED cures it without much fuss. In Florence, bigger jobs involve strips beneath kitchen cabinets, new ceiling cans, or a separate circuit for a room that never had enough light, and tired switches and fixture leads get brought up to current code along the way. Wiring costs come to you for approval before we begin, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Color Temperature by Room in Florence',
@@ -48,7 +48,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'What makes new LED bulbs flicker or buzz?',
-        a: 'Usually it’s an old dimmer. Controls built for incandescent lamps expect a much heavier load, so LEDs on them hum, flutter or refuse to dim smoothly. Replacing it with a dimmer rated for LED is a short job, and many 1960s and 1970s houses here still have originals.',
+        a: 'Usually it’s an old dimmer. Controls built for incandescent lamps expect a much heavier load, so LEDs on them hum, flutter or refuse to dim smoothly. That comes up a lot in Florence, because many 1960s and 1970s houses here still have their original dimmers, and replacing one with a dimmer rated for LED is a short job.',
       },
       {
         q: 'Which LED color temperature should I use in each room?',

@@ -33,11 +33,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in CUF',
-        body: 'One split seam or a single root-choked section gets a targeted repair, and the rest of the lateral stays. Pipe that is rusted end to end, has caved in before or is failing at several points needs replacing. Where the camera shows the pipe qualifies, we replace it trenchless or line it from inside, sparing the yard a long open trench; a crushed or offset section may still need a pit dug there. We get the plumbing permit from the City of Cincinnati Department of Buildings & Inspections. Owners approve a written figure first, and the camera rides through the finished pipe.',
+        body: 'One split seam or a single root-choked section gets a targeted repair, and the rest of the lateral stays. Pipe that is rusted end to end, has caved in before or is failing at several points needs replacing. Where the camera shows the pipe qualifies, we replace it trenchless or line it from inside, sparing the yard a long open trench, though a crushed or offset section may still need a pit dug there. Either way, we get the plumbing permit from the City of Cincinnati Department of Buildings & Inspections before work starts. Owners approve a written figure first, and when the job is done the camera rides through the finished pipe.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in CUF',
-        body: 'An owner of a pre-war lateral in CUF should book a camera look every couple of years, catching roots while a short repair still handles them, plus one before buying a double here and after a repeat stoppage. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, so an untouched pre-1940 line has outlived both. Routine cleanouts scrape fat and soap film off the walls.',
+        body: 'An owner of a pre-war lateral in CUF should book a camera look every couple of years, catching roots while a short repair still handles them, plus one before buying a double here and after a repeat stoppage. That schedule is driven by age, since clay lines often last 50 to 60 years and cast iron 50 to 75 years, so an untouched pre-1940 line has outlived both. Routine cleanouts fill the gaps, scraping fat and soap film off the walls.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Sewer Repair',

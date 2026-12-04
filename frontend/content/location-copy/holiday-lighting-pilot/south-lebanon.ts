@@ -31,11 +31,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in South Lebanon',
-        body: 'Fronts this tall call for long extension ladders, and a long ladder on a frosty lawn is where a family display goes wrong. We bring the ladders and the people to climb them. Nobody belongs on shingles with ice on them, and NOAA records about 100 nights a year at or below freezing in this region, so we try to finish before the deep cold arrives. You get a walk-around with a price, then a design to approve, then the hanging, with fasteners chosen to stay put through winter storms. A single day handles most homes. Our calendar fills from November, so reach us early.',
+        body: 'Fronts this tall call for long extension ladders, and a long ladder on a frosty lawn is where a family display goes wrong, so we bring the ladders and the people to climb them. Nobody belongs on shingles with ice on them, and NOAA records about 100 nights a year at or below freezing in this region, so we try to finish before the deep cold arrives. You get a walk-around with a price, then a design to approve, then the hanging, with fasteners chosen to stay put through winter storms, and a single day handles most homes. Since our calendar fills from November, reach us early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in South Lebanon',
-        body: 'Newer houses usually do have outdoor receptacles, but a front with many peaks plus lit beds can still outrun one circuit. We share the draw out between circuits, keep GFCI protection on each outdoor line and seal every joint against snowmelt. When an outlet goes dead, press the reset on the GFCI and look at the breaker first. We handle any mid-season fix, and the removal date is chosen when you book.',
+        body: 'Newer houses usually do have outdoor receptacles, but a front with many peaks plus lit beds can still outrun one circuit, so we share the draw out between circuits, keep GFCI protection on each outdoor line and seal every joint against snowmelt. When an outlet goes dead, press the reset on the GFCI and look at the breaker first; if that doesn’t solve it, we handle the mid-season fix. The removal date is chosen when you book.',
       },
     ],
     whyTitle: 'Why Families in South Lebanon Choose Us for Holiday Lighting',

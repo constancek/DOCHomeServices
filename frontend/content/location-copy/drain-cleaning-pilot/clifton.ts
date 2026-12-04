@@ -4,13 +4,13 @@ export const clifton: LocationServiceCopy = {
   localParagraph:
     'The drains in Clifton are old, and that drives most of what we find. Census figures put the median home at 1938, so the big houses near Ludlow Avenue and the walk-ups around them mostly drain through cast iron, and Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, which leaves a crust that snags hair and soap. Close to two in three households rent. We write this for owners, landlords and associations; tenants, tell your manager first. Owners sign off on one fixed price before we begin.',
   emergencyParagraph:
-    'In Clifton, sewage pooling on a basement floor endangers toddlers and anyone with lowered immunity, and plaster and drywall soak it up the longer it waits. Stop the toilets, the laundry and the dishwasher. The Metropolitan Sewer District wants a backup reported inside 48 hours, and most of ours are open again that same day, Saturdays and Sundays too.',
+    'In Clifton, sewage pooling on a basement floor endangers toddlers and anyone with lowered immunity, and plaster and drywall soak it up the longer it waits. Stop running the toilets, the laundry and the dishwasher, since anything they send down ends up on that floor. The Metropolitan Sewer District wants a backup reported inside 48 hours, and most of ours are open again that same day, Saturdays and Sundays too.',
   commonIntro:
     'Around the Gaslight District and the apartment blocks near Burnet Woods, these are what owners and managers hear about:',
   localFaqs: [
     {
       q: 'Why does my sink back up when the neighbors run water in Clifton?',
-      a: 'In plenty of older apartment buildings and doubles here, every unit empties into one shared stack. A blockage low in that stack makes water climb out of the fixture sitting lowest, which might be yours. Plunging your sink changes nothing. Let the manager know, and we open the stack for the building.',
+      a: 'Because in plenty of older apartment buildings and doubles here, every unit empties into one shared stack. A blockage low in that stack makes water climb out of the fixture sitting lowest, which might be yours, so plunging your sink changes nothing. Let the manager know, and we open the stack for the whole building.',
     },
     {
       q: 'Who books drain cleaning when I rent in Clifton?',
@@ -29,7 +29,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Clifton',
-        body: 'Kitchens produce the bulk of our work orders in Clifton, as cooking fat congeals on cast iron that has served since the 1930s or earlier. Tub and lavatory drains slow next, with hair wrapped around the scale. A toilet may plug by itself or be the first fixture to reveal a choked main. Whenever a whole column of apartments or every fixture in a house goes sluggish at once, the trouble lies in that main or stack. Working a plunger and clearing the strainer are fine first moves on one drain. A proper cleaning scrapes the pipe back to full width and takes the stink with it.',
+        body: 'Kitchens produce the bulk of our work orders in Clifton, as cooking fat congeals on cast iron that has served since the 1930s or earlier. Tub and lavatory drains slow next, with hair wrapped around the scale. A toilet may plug by itself or be the first fixture to reveal a choked main, and whenever a whole column of apartments or every fixture in a house goes sluggish at once, the trouble lies in that main or stack. On a single slow drain, working a plunger and clearing the strainer are fine first moves. When those don’t hold, a proper cleaning scrapes the pipe back to full width and takes the stink with it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Clifton',
@@ -37,7 +37,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Clifton',
-        body: 'A jug of drain opener melts a slim tunnel through the blockage, and the remainder stays glued in place. Whatever liquid lingers keeps attacking the pipe, and cast iron in Clifton has carried water for generations already. Poured on an upper floor, it can settle in a stack that several neighbors share. Our crews pull the deposit out by cable or by water instead.',
+        body: 'A jug of drain opener melts a slim tunnel through the blockage, and the remainder stays glued in place. Whatever liquid lingers keeps attacking the pipe, which matters in Clifton, where the cast iron has carried water for generations already, and poured on an upper floor it can settle in a stack that several neighbors share. Our crews pull the deposit out by cable or by water instead, so nothing caustic is left sitting in the line.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Clifton Choose Us for Drain Cleaning',
@@ -50,7 +50,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'How often should drains in Clifton be cleaned?',
-        a: 'About once a year covers most buildings. Houses from before the war, apartment blocks feeding many kitchens into one stack, lots shaded by big trees over the sewer and any drain with a habit of stopping up deserve a shorter interval.',
+        a: 'About once a year covers most buildings, though houses from before the war, apartment blocks feeding many kitchens into one stack, lots shaded by big trees over the sewer and any drain with a habit of stopping up deserve a shorter interval.',
       },
       {
         q: 'What causes repeat drain clogs in apartments in Clifton?',

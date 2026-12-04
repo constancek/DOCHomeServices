@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Summerside home went up between 1960 and 1999, so the heat pump outside is rarely the house’s first system. Census figures show 38.2% of homes heat with electricity, which takes in electric furnaces and baseboard too, and most of the rest use gas. About a third of homes are in apartment buildings of five or more units, where the call often goes through management. We find the fault, explain it and give you a price before any work.',
+    'Nearly every Summerside home went up between 1960 and 1999, so the heat pump outside is rarely the house’s first system. Census figures show 38.2% of homes heat with electricity, which takes in electric furnaces and baseboard too, and most of the rest use gas. About a third of homes are in apartment buildings of five or more units, where the call often goes through management rather than the person living there. Whoever books, we find the fault, explain it and give a price before any work.',
   emergencyParagraph:
-    'Freezing nights are routine here: NOAA’s Cincinnati airport normals show close to 100 a year at 32F or lower. If a Summerside heat pump dies on one, keep an eye on infants, grandparents and anyone unwell while the rooms cool. We fix heat pumps and their electric or gas backup, same day on most calls, weekends too.',
+    'Freezing nights are routine here: NOAA’s Cincinnati airport normals show close to 100 a year at 32F or lower. If a heat pump in Summerside dies on one, keep an eye on infants, grandparents and anyone unwell while the rooms cool. We fix heat pumps and their electric or gas backup, same day on most calls, weekends too.',
   commonIntro:
     'Summerside calls come from houses and townhomes off Summerside Road and from the larger apartment buildings. These four lead:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A Summerside owner or tenant can rule out the easy stuff first. Switch the thermostat to heat if someone left it on cool or off. Slide out the filter and replace it if it’s gray. Look at the panel: the outdoor unit and the air handler are on separate breakers, so check both. Kick snow and leaves away from the outdoor cabinet. Steam and light frost with the fan resting a few minutes is the defrost cycle at work. When heat comes back, you don’t need us. A unit that stays iced or a fan that won’t spin means call. We price first, and nothing starts until you approve.',
+        body: 'A Summerside owner or tenant can rule out the easy stuff first. Switch the thermostat to heat if someone left it on cool or off, then slide out the filter and replace it if it’s gray. Next, look at the panel: the outdoor unit and the air handler are on separate breakers, so check both. Outside, kick snow and leaves away from the outdoor cabinet. Steam and light frost with the fan resting a few minutes is the defrost cycle at work, not a fault. When heat comes back, you don’t need us. A unit that stays iced or a fan that won’t spin means call, and since we price first, nothing starts until you approve.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Summerside?',
-        body: 'The heat pump’s condition decides it, not the house’s age. A Summerside house from 1975 may have a heat pump installed recently, and a failed capacitor or reversing valve coil on that unit is a repair. A dead compressor, or refrigerant leaking again after a recharge, is when we price replacement next to repair so you can compare. We handle the permit. If your Duke Energy Ohio bill climbs during a month of ordinary weather, the electric backup heat is probably doing what the heat pump no longer can.',
+        body: 'The heat pump’s condition decides it, not the house’s age. A house in Summerside from 1975 may have a heat pump installed recently, and a failed capacitor or reversing valve coil on that unit is a repair. A dead compressor, or refrigerant leaking again after a recharge, is when we price replacement next to repair so you can compare, and if you replace, we handle the permit. Your bill can tip you off early: if your Duke Energy Ohio bill climbs during a month of ordinary weather, the electric backup heat is probably doing what the heat pump no longer can.',
       },
     ],
     whyTitle: 'Why Summerside Homeowners and Residents Call Us',
@@ -50,11 +50,11 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Summerside heat pump?',
-        a: 'Repair it when one part has failed on an otherwise healthy unit. Replacement is worth pricing when the compressor fails or refrigerant keeps leaking on an older system. Houses here mostly date from 1960 to 1999, but the heat pump’s own label shows its age. We quote both.',
+        a: 'Repair it when one part has failed on an otherwise healthy unit, because a single fix buys more years from equipment that still runs well. Replacement is worth pricing when the compressor fails or refrigerant keeps leaking on an older system. Houses here mostly date from 1960 to 1999, but the age of the house says little about the equipment, so we read the heat pump’s own label and quote both.',
       },
       {
         q: 'Why does my Summerside heat pump blow cool air?',
-        a: 'Many Summerside families moved to a heat pump after years of gas heat, and its supply air runs lukewarm by comparison. That alone is fine. With dual fuel, the gas furnace ought to kick in on the coldest days. Truly cold vents while the outside unit sits frozen or silent point to a fault.',
+        a: 'Many Summerside families moved to a heat pump after years of gas heat, and its supply air runs lukewarm by comparison, which on its own is fine. With dual fuel, the gas furnace ought to kick in on the coldest days to make up the difference. Truly cold vents while the outside unit sits frozen or silent point to a fault.',
       },
     ],
   },

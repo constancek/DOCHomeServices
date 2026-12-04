@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Census figures show most houses in Villa Hills were built between the 1960s and the 1990s, and more than four households in five own their home. Plenty of those houses have had the air conditioner and furnace pulled out, and the replacements carry control boards a 1975 unit never had. The breaker box is often the one the builder put in, and it may be short on spaces. We look inside first, tell you when a strip or two would cover it, and fix the price before any work.',
+    'Census figures show most houses in Villa Hills were built between the 1960s and the 1990s, and more than four households in five own their home. Over the years plenty of owners have pulled out the original air conditioner and furnace, and the replacements carry control boards a 1975 unit never had, which are the parts a surge puts at risk. The breaker box is often still the one the builder put in, and it may be short on spaces. We look inside first, tell you when a strip or two would cover it, and fix the price before any work.',
   commonIntro:
     'Owner-occupied houses from the 1960s through the 1990s make up most of Villa Hills, and these signs come up there more than any others.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Villa Hills',
-        body: 'In most houses in Villa Hills, the priciest things are a replacement heat pump or condenser, a furnace with a control board, and a kitchen and laundry full of electronics. A surge doesn’t need a lightning bolt. Every time the utility switches a line or a big motor starts, a small spike runs through the wiring, and over the years those add up. A protector mounted beside the breakers sends the extra to the grounding conductor before the room circuits see it. That guards the heat pump and air conditioner, helps the electronics keep going, trims the fire risk from spikes, and makes July storms less worrying.',
+        body: 'In most houses in Villa Hills, the priciest things are a replacement heat pump or condenser, a furnace with a control board, and a kitchen and laundry full of electronics, and every one of them sits on the same wiring a surge travels. A surge doesn’t need a lightning bolt. Every time the utility switches a line or a big motor starts, a small spike runs through the wiring, and over the years those add up. A protector mounted beside the breakers sends the extra to the grounding conductor before the room circuits see it. That guards the heat pump and air conditioner, helps the electronics keep going, trims the fire risk from spikes, and makes July storms less worrying.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Villa Hills',

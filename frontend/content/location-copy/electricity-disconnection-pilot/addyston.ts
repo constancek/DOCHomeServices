@@ -4,13 +4,13 @@ export const addyston: LocationServiceCopy = {
   localParagraph:
     'Power that the utility has shut off at a house in Addyston stays off until the parts the owner is answerable for have had a licensed repair, usually followed by an inspector’s approval. The median home in the village dates to 1965 by Census figures, yet the small company houses along Main and Church Streets date from before 1930, so we expect early panels, grounding older than today’s rules and sockets cooked by decades of load. You hear what failed and get the price on paper before work begins.',
   emergencyParagraph:
-    'Along the river in Addyston, a house that has lost its service also loses the pump keeping the basement dry, besides heat and cooling. Children belong indoors and away from a meter box ripped from the siding. Phone 911 about a fallen wire before you phone the utility. Most calls get an electrician that day, Saturdays and Sundays too.',
+    'Along the river in Addyston, a house that has lost its service also loses the pump keeping the basement dry, besides heat and cooling. Keep children indoors and away from a meter box ripped from the siding, and if a wire has fallen, phone 911 before you phone the utility. Most calls get an electrician that day, Saturdays and Sundays too.',
   commonIntro:
     'Company cottages from the pipe-works era and later apartment blocks share the village of Addyston, and their services fail in these four ways more than any other.',
   localFaqs: [
     {
       q: 'After river water reaches the basement in Addyston, can the panel go back into use?',
-      a: 'No, it has to be replaced first. Water gets into breakers and bus connections and keeps corroding them after the basement dries, which is why a soaked panel or meter base is never re-energised. We swap out whatever the water touched, take care of the permit and the inspector, and then ask the utility for the reconnect.',
+      a: 'No, it has to be replaced first. Water gets into breakers and bus connections and keeps corroding them after the basement dries, which is why a soaked panel or meter base is never re-energized. We swap out whatever the water touched, take care of the permit and the inspector, and then ask the utility for the reconnect.',
     },
     {
       q: 'My rented house in Addyston has no service. Whose job is the repair?',
@@ -33,11 +33,11 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Addyston',
-        body: 'Whoever hung the red tag in Addyston saw something specific, perhaps a panel cover hiding scorched breakers, a ground clamp rusted off its rod, bare conductors, or a job done with no permit. That paper means no energising, and sweeping up the visible mess leaves it exactly where it is. Only a licensed electrician’s correction of the cause, approved afterwards by an inspector, gets it removed. The door hanger usually names the reason, so keep it for us. Leave a pulled or locked meter be. Ohio treats meddling with utility metering as a crime, and it would push current into gear already found unsafe.',
+        body: 'Whoever hung the red tag in Addyston saw something specific, perhaps a panel cover hiding scorched breakers, a ground clamp rusted off its rod, bare conductors, or a job done with no permit. That paper means no energizing, and sweeping up the visible mess leaves the problem exactly where it is. Only a licensed electrician’s correction of the cause, approved afterward by an inspector, gets it removed, and since the door hanger usually names the reason, keep it for us. Leave a pulled or locked meter be, too. Ohio treats meddling with utility metering as a crime, and it would push current into gear already found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Addyston',
-        body: 'Between tenants, a rented house in Addyston can sit without power for a while, and we treat a long-dead service with extra care, especially where an old panel or its grounding falls far behind current rules. A brief inspection may be enough, or the panel may need replacing, and we decide that after looking. Labour, permit and inspection run the same for a like-for-like refit as for a correctly sized new service, so you see both prices.',
+        body: 'Between tenants, a rented house in Addyston can sit without power for a while, and we treat a long-dead service with extra care, especially where an old panel or its grounding falls far behind current rules. A brief inspection may be enough, or the panel may need replacing, and we decide that after looking. Labor, permit and inspection run the same for a like-for-like refit as for a correctly sized new service, so you see both prices side by side before choosing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Disconnection Repair',

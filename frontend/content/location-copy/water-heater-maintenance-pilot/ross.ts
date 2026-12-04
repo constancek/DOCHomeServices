@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Ross filled out in the 1960s and 1970s; Census figures put 49.4% of its homes in those two decades, and hardly any are older. The heater tends to stand in a garage, utility room or basement with room to drain it, which keeps the visit to a flush, an anode look and a relief valve trial. Renters live in 26.1% of homes, mostly houses and small buildings. Extras get priced before we begin, and if the tank isn’t worth the visit, we’ll say.',
+    'Ross filled out in the 1960s and 1970s; Census figures put 49.4% of its homes in those two decades, and hardly any are older. The heater tends to stand in a garage, utility room or basement with room to drain it, which keeps the visit to a flush, an anode look and a relief valve trial. Renters live in 26.1% of homes, mostly houses and small buildings, so some of those visits are booked by landlords. Any extras get priced before we begin, and if the tank isn’t worth the visit, we’ll say.',
   commonIntro:
     'Around Ross Township, a heater that still works often signals it’s due like this:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Houses in Ross that gain most are the ones where the heater still runs but nobody has ever drained it, often because it came with the purchase. Fresh popping, or a rental or two with tanks to keep track of, also justify a visit. We’ll steer you away if the tank already leaks from its shell, since that’s a replacement and flushing won’t help, or if hot water comes out rust-colored, or the heater is plainly at its end; that money belongs to the new one. Handy owners can drain some through the spigot between visits. Yearly is the usual advice.',
+        body: 'Houses in Ross that gain most are the ones where the heater still runs but nobody has ever drained it, often because it came with the purchase. Fresh popping, or a rental or two with tanks to keep track of, also justify a visit. There are times we’ll steer you away instead: if the tank already leaks from its shell, since that’s a replacement and flushing won’t help, or if hot water comes out rust-colored, or the heater is plainly at its end, because that money belongs to the new one. Between visits, handy owners can drain some through the spigot. Yearly is the usual advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Ross',
-        body: 'Storage tanks in Ross get emptied, flushed and their anode checked; that’s the core of it. A tankless unit is descaled instead, by hooking up hoses and pumping a cleaning solution around the heat exchanger, and the strainer at its water inlet gets cleaned. Burner and flue tests go with gas units, element and thermostat readings with electric ones. Tankless may come up when a tank finally gives out, and the choice stays yours.',
+        body: 'The core of maintenance on a storage tank in Ross is emptying it, flushing it and checking its anode. A tankless unit has no tank to drain, so it is descaled instead, by hooking up hoses and pumping a cleaning solution around the heat exchanger, and the strainer at its water inlet gets cleaned. The fuel adds its own checks: burner and flue tests go with gas units, element and thermostat readings with electric ones. Tankless may come up as an option when a tank finally gives out, and the choice stays yours.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of our work in Ross is in houses from the 1960s and 1970s, the heater in a garage or basement. Licensed and insured technicians, an upfront flat price, and no overtime fees, even on a Saturday.',
+      'Most of our work in Ross is in houses from the 1960s and 1970s, with the heater in a garage or basement. Whichever spot yours sits in, our technicians are licensed and insured, the flat price is set upfront, and there are no overtime fees, even on a Saturday.',
     sharedFaqs: [
       {
         q: 'What does water heater upkeep cost in Ross?',

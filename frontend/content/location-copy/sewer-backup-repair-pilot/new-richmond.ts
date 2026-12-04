@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newRichmond: LocationServiceCopy = {
   localParagraph:
-    'Most homes in New Richmond are younger than people expect. Census figures put the village’s median house at 1986, with a third finished in 2000 or later, so congealed kitchen grease is what we usually pull from these lines. Only about one house in eight goes back to 1939 or earlier, and those are where roots worm into old joints. Now and then the clog lies out in the public sewer instead. A written flat rate, agreed by you, comes before any pipe work.',
+    'Most homes in New Richmond are younger than people expect. Census figures put the village’s median house at 1986, with a third finished in 2000 or later, so congealed kitchen grease is what we usually pull from these lines. Only about one house in eight goes back to 1939 or earlier, and those are where roots worm into old joints. Now and then the clog turns out to lie past your line, out in the public sewer, which is one more reason we find the blockage before naming a price. A written flat rate, agreed by you, comes before any pipe work.',
   emergencyParagraph:
     'Whatever surfaced on the basement floor is contaminated, so kids and pets stay away. Hold off on flushing, showers, laundry and dishes, because the drain hands it all back. If sewage keeps climbing and the main valve sits within easy, dry reach, close it. Most backup calls bring a plumber out that same day, Saturdays and Sundays too.',
   commonIntro:

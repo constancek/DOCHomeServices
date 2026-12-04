@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'In Montgomery, most plumbing calls come down to fixtures crusted with scale: a single-handle faucet that stiffens and drips, a fill valve that never quite shuts, a shower valve that has lost its balance. More houses here were built in the 1970s than in any other decade, and Census figures put the median at 1976. Close to nine in ten homes are owner-occupied, so many houses carry a second or third set of fixtures. We find the culprit and agree a flat rate with you first.',
+    'In Montgomery, most plumbing calls come down to fixtures crusted with scale: a single-handle faucet that stiffens and drips, a fill valve that never quite shuts, a shower valve that has lost its balance. More houses here were built in the 1970s than in any other decade, and Census figures put the median at 1976. Close to nine in ten homes are owner-occupied, and owners tend to update fixtures as they go, so many houses carry a second or third set, each gathering its own scale. We find the culprit and agree a flat rate with you before any repair starts.',
   emergencyParagraph:
-    'An overflowing toilet or a vanity supply line that lets go can pour through the ceiling below, and costs climb hourly. Shut the main. A wet floor is a fall hazard for older parents. Lines in outside walls can freeze after October 25, the usual first freeze per the National Weather Service. Most repairs are same day, weekends included.',
+    'An overflowing toilet or a vanity supply line that lets go can pour through the ceiling below, and costs climb hourly, so shut the main first. Keep older parents off the wet floor, since it’s a fall hazard. Cold brings its own risk, as lines in outside walls can freeze after October 25, the usual first freeze per the National Weather Service. Most repairs are same day, weekends included.',
   commonIntro:
     'In houses from the 1970s and later in Montgomery, these are the warning signs owners mention most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Montgomery',
-        body: 'Leaks in a well-kept house still hide. A worn toilet seal can wet the subfloor, a drain joint can drip inside a vanity, and a remodel fitting can seep behind tile for months before the first stain on a ceiling. An unnoticed leak can waste tens of thousands of gallons of water. Our plumbers use leak detection to find the source behind drywall or in the ceiling, open the least amount of finish possible, and repair the joint. Early work keeps the damage small and stops mold before it starts.',
+        body: 'Leaks in a well-kept house still hide. A worn toilet seal can wet the subfloor, a drain joint can drip inside a vanity, and a remodel fitting can seep behind tile for months before the first stain shows on a ceiling. All that time the water keeps running, and an unnoticed leak can waste tens of thousands of gallons. Rather than opening walls to hunt for it, our plumbers use leak detection to find the source behind drywall or in the ceiling, open the least amount of finish possible, and repair the joint. Catching it early keeps the damage small and stops mold before it starts.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Montgomery',
@@ -50,7 +50,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'How do you set the price for plumbing repair in Montgomery?',
-        a: 'We find the cause, then give you a flat rate built on your house and the work involved. Work starts only after you approve it. Swapping a scaled cartridge and rebuilding a shower valve behind tile are priced differently, and the quote shows which you have.',
+        a: 'We find the cause, then give you a flat rate built on your house and the work involved. Swapping a scaled cartridge and rebuilding a shower valve behind tile are priced differently, and the quote shows which you have. Work starts only after you approve it.',
       },
       {
         q: 'Do you repair or replace toilets in Montgomery?',

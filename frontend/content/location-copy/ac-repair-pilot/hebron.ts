@@ -4,7 +4,7 @@ export const hebron: LocationServiceCopy = {
   intro:
     'AC repair in Hebron often comes down to systems installed when the newer subdivisions near CVG were built in the 2000s. Those original units are reaching the age when capacitors, coils and compressors start to fail. We repair central air and heat pumps, usually the same day.',
   localParagraph:
-    'In Hebron the AC we fix is usually the one the builder put in. Census figures show close to half the homes here went up between 2000 and 2009, so those original condensers are now wearing out around the same time, mostly through weak capacitors and leaking coils. About a third of homes heat with electricity, which usually means a heat pump. Hebron is unincorporated, so a replacement permit comes from the Boone County Building Department. We find the fault and price it before any work starts.',
+    'In Hebron the AC we fix is usually the one the builder put in. Census figures show close to half the homes here went up between 2000 and 2009, so those original condensers are now wearing out around the same time, mostly through weak capacitors and leaking coils. About a third of homes heat with electricity, which usually means a heat pump is doing the cooling as well. When a system is past repair, the replacement permit comes from the Boone County Building Department, since Hebron is unincorporated. Either way, we find the fault and price it before any work starts.',
   emergencyParagraph:
     'Cincinnati’s official weather station sits at CVG, about 3 miles from Hebron, and NOAA records there average 22 days a year at 90 degrees or higher. Many homes here run heat pumps, so we repair central air and heat pumps alike and handle most emergency calls the same day, weekends included.',
   relevance: [
@@ -16,7 +16,7 @@ export const hebron: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Do I need a permit to replace an AC in Hebron?',
-      a: 'Yes. Hebron is unincorporated, so the Boone County Building Department issues the HVAC replacement permit, not a city hall. Kentucky issues those permits to a licensed master HVAC contractor, with an exception for homeowners. We pull the permit before any replacement starts.',
+      a: 'Yes. Hebron is unincorporated, so the Boone County Building Department issues the HVAC replacement permit, not a city hall. Kentucky issues those permits to a licensed master HVAC contractor, with an exception for homeowners, so on our jobs we pull the permit before any replacement starts.',
     },
     {
       q: 'My Hebron heat pump quit in July. Will I still have heat this winter?',
@@ -27,7 +27,7 @@ export const hebron: LocationServiceCopy = {
     ctaLine: 'Hebron AC repair, same day on most calls',
     introHeading: 'AC Repair in Hebron, KY',
     introParagraphs: [
-      'In Hebron the usual problem is age. Most systems went in with the house between 1990 and 2009, and those original condensers are wearing out together. Capacitors weaken and coils leak. About a third of homes heat with electricity, so many outdoor units here are heat pumps that also carry the winter.',
+      'In Hebron the usual problem is age. Most systems went in with the house between 1990 and 2009, and those original condensers are wearing out together, with capacitors weakening and coils starting to leak. Heating adds to the load as well: about a third of homes heat with electricity, so many outdoor units here are heat pumps that also carry the winter.',
     ],
     sidebarSections: [
       {
@@ -39,7 +39,7 @@ export const hebron: LocationServiceCopy = {
       {
         title: 'Emergency AC Repair Near CVG',
         body: [
-          'The weather station at CVG, 3 miles from Hebron, averages 22 days a year at 90 degrees or higher. On those days, call early if an older relative or a baby is in a house that keeps warming up. Most calls get same-day service, weekends included.',
+          'The weather station at CVG, 3 miles from Hebron, averages 22 days a year at 90 degrees or higher, and a house that keeps warming up on one of those days is hard on an older relative or a baby. If either one is home with you, call early rather than waiting to see whether the evening cools things off. Most calls get same-day service, weekends included.',
         ],
       },
     ],
@@ -54,11 +54,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Check three things before you call: the filter, the thermostat batteries and the breaker. If a fresh filter or a reset breaker brings cold air back, you don’t need us. Call when the breaker trips again or the outdoor unit hums without starting, which in Hebron’s 2000s homes often means a worn capacitor. The technician inspects the outdoor unit on its pad and the indoor coil, gives you a flat-rate price to approve before anything starts, and tests the air at the vents after the repair.',
+        body: 'Check three things before you call: the filter, the thermostat batteries and the breaker. If a fresh filter or a reset breaker brings cold air back, you don’t need us. Call when the breaker trips again or the outdoor unit hums without starting, which in the 2000s homes around Hebron often means a worn capacitor. The technician inspects the outdoor unit on its pad and the indoor coil, gives you a flat-rate price to approve before anything starts, and tests the air at the vents after the repair.',
       },
       {
         title: 'Repair or Replace a 2000s AC System?',
-        body: 'A system from Hebron’s 2000 to 2009 building wave is now 17 to 26 years old, at or past the usual replacement point. A new capacitor or contactor is still worth doing. A failed compressor or a big refrigerant leak usually isn’t, and replacement needs a permit from the Boone County Building Department. Before that point, watch the electric bill. A dirty outdoor coil and a slow leak both make the system run longer, so if your Duke Energy Kentucky or Owen Electric bill jumps and the weather didn’t, the coil is the first thing we check.',
+        body: 'A system from Hebron’s 2000 to 2009 building wave is now 17 to 26 years old, at or past the usual replacement point. A new capacitor or contactor is still worth doing. A failed compressor or a big refrigerant leak usually isn’t, and replacement needs a permit from the Boone County Building Department. Before a system reaches that point, the electric bill can warn you something is slipping. A dirty outdoor coil and a slow leak both make the system run longer, so if your Duke Energy Kentucky or Owen Electric bill jumps and the weather didn’t, the coil is the first thing we check.',
       },
     ],
     whyTitle: 'Why Hebron Homeowners Call Us',
@@ -71,7 +71,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Hebron AC?',
-        a: 'Go by the date on the outdoor unit. A Hebron system that went in with a 2000s house is now close to or past 20 years old, so a new capacitor or contactor is worth doing, but a dead compressor or a big refrigerant leak usually isn’t. We price the repair and a replacement side by side.',
+        a: 'Go by the date on the outdoor unit. A system in Hebron that went in with a 2000s house is now close to or past 20 years old, so a new capacitor or contactor is worth doing, but a dead compressor or a big refrigerant leak usually isn’t. We price the repair and a replacement side by side.',
       },
       {
         q: 'Why is my Hebron AC blowing warm air?',

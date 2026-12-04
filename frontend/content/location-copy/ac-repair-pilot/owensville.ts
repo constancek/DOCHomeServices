@@ -4,7 +4,7 @@ export const owensville: LocationServiceCopy = {
   localParagraph:
     'Most cooling calls in Owensville, a small Stonelick Township village, are heat pumps, because Census figures show most homes here heat with electricity. The sample is small, so the shares are rough, but they also show more renters than owners. That means a repair here often involves a landlord as well as the tenant. The typical house went up in the 1970s, though the heat pump on it is usually much younger. We figure out what failed and quote it before any work starts.',
   emergencyParagraph:
-    'Older residents and small children in Owensville need watching when cooling fails, upstairs apartments most of all. National Weather Service records give the Cincinnati area close to 21 days yearly at 90 degrees or warmer. We repair village heat pumps and central air units, fixing most of them the day you call, Saturdays and Sundays too.',
+    'Older residents and small children in Owensville need watching when cooling fails, upstairs apartments most of all, since that is where the heat builds. National Weather Service records give the Cincinnati area close to 21 days yearly at 90 degrees or warmer, and a breakdown on one of those days can’t wait for next week. We repair heat pumps and central air units in the village, fixing most of them the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Owensville is mostly 1960s and 1970s housing on electric heat, a lot of it rented. The calls that come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Not every Owensville AC problem needs a technician. Start with the filter, since a clogged one starves the system of air. Heat pumps are common here, so check that the thermostat isn’t set to heat or emergency heat. A tripped breaker gets one reset. If cool air comes out again, keep your money. Tenants should hand the problem to the landlord at that stage. Call for service when the breaker trips twice or frost forms on the outdoor copper. The technician finds the cause on site, talks you through it and sets a flat price before any work, then tests the system after the repair.',
+        body: 'Not every AC problem in Owensville needs a technician. Start with the filter, since a clogged one starves the system of air, and because heat pumps are common here, check that the thermostat isn’t set to heat or emergency heat. A tripped breaker gets one reset. If cool air comes out again, keep your money; if it doesn’t, tenants should hand the problem to the landlord at that stage. Call for service when the breaker trips twice or frost forms on the outdoor copper. The technician finds the cause on site, talks you through it and sets a flat price before any work, then tests the system after the repair.',
       },
       {
         title: 'Repair or Replace Your AC in Owensville?',
-        body: 'An Owensville house built in 1974 may be past 50 while the heat pump on it is far younger. Read the outdoor unit’s nameplate. A newer system with one bad part, perhaps a capacitor, gets repaired. An aging heat pump with a weak compressor or repeat leaks is ready to go, since it carries the heating too. Clermont County Building Inspection permits replacements in the village, and we file for you. A heat pump on its way out raises the electric bill in summer and winter alike.',
+        body: 'A house in Owensville built in 1974 may be past 50 while the heat pump on it is far younger, so read the outdoor unit’s nameplate before deciding anything. A newer system with one bad part, perhaps a capacitor, gets repaired. An aging heat pump with a weak compressor or repeat leaks is ready to go, since it carries the heating too, and a heat pump on its way out raises the electric bill in summer and winter alike. Clermont County Building Inspection permits replacements in the village, and we file for you.',
       },
     ],
     whyTitle: 'Why Owensville Residents and Landlords Call Us',

@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Deer Park was largely built out in the 1940s and 1950s, with a median house from 1947 in Census figures, and gas furnaces warm most of it. That’s why the mini-splits we fix here were added to cool, or to help a room the ducts shortchange, such as a bedroom tucked under the roof, a closed-in porch or a finished basement. Many outdoor units sit in the narrow strip between two houses. We test it, tell you what broke, and give a price before a single screw comes out.',
   emergencyParagraph:
-    'An upstairs bedroom under a 1940s roof can stay warm after sunset, and the National Weather Service’s CVG normal high for July is 86F. When its head stops, babies, older relatives and anyone with breathing trouble struggle most. Leaks, a burning smell or a breaker that trips twice mean turn that breaker off. Same-day service covers most calls, weekends too.',
+    'An upstairs bedroom under a 1940s roof can stay warm after sunset, and the National Weather Service’s CVG normal high for July is 86F, so when its head stops, babies, older relatives and anyone with breathing trouble struggle most. If you see leaks, smell burning or the breaker trips twice, turn that breaker off. Same-day service covers most calls, weekends too.',
   commonIntro:
     'Older detached houses with gas heat fill most streets in Deer Park, and the ductless systems in them usually cool a room or two the furnace ducts can’t. Here’s what we fix most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Deer Park. Who fixes the mini-split?',
-      a: 'It falls to your landlord when they supplied it, since section 5321.04 (A)(4) of Ohio’s landlord law requires good and safe working order. Write to them about the problem and keep a copy. We fix mini-splits, not leases, so the landlord books the visit and sees our price before anything is repaired.',
+      a: 'It falls to your landlord when they supplied it, since section 5321.04 (A)(4) of Ohio’s landlord law requires good and safe working order. Write to them about the problem and keep a copy for your records. We fix mini-splits, not leases, so the landlord books the visit and sees our price before anything is repaired.',
     },
   ],
   overrides: {

@@ -35,11 +35,11 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in CUF',
-        body: 'Single-zone pairs one wall unit with one outside unit, which suits a studio or one bedroom. Multi-zone runs several wall units from a shared outside unit for a whole flat. Every room is sized by its own summer heat load in Cincinnati, since an oversized unit flicks on and off and leaves damp air behind. Wall units sit up near the ceiling, away from bookshelves. On steep, cramped lots we often hang the outside unit on a bracket. Copper and drain go out through a modest hole under trim, each system gets its own breaker, older panels may need upgrading, and the city permit is ours to file.',
+        body: 'Single-zone pairs one wall unit with one outside unit, which suits a studio or one bedroom, while multi-zone runs several wall units from a shared outside unit for a whole flat. Either way, every room is sized by its own summer heat load in Cincinnati, since an oversized unit flicks on and off and leaves damp air behind. Wall units sit up near the ceiling, away from bookshelves, and on steep, cramped lots we often hang the outside unit on a bracket. Copper and drain go out through a modest hole under trim. On the electrical side, each system gets its own breaker, older panels may need upgrading, and the city permit is ours to file.',
       },
       {
         title: 'Financing a Mini-Split in CUF',
-        body: 'Owners in CUF can finance ductless work. Credit decisions come back instantly, and an early payoff carries no fee. The flat figure is signed before any drilling, which means the loan equals the quote. A landlord outfitting several flats in one building, or a handful of rentals on different streets, can roll the lot into one application instead of applying unit by unit.',
+        body: 'Owners in CUF can finance ductless work, with credit decisions that come back instantly and no fee for an early payoff. Because the flat figure is signed before any drilling, the loan equals the quote. A landlord outfitting several flats in one building, or a handful of rentals on different streets, can roll the lot into one application instead of applying unit by unit.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Mini-Split Installation',

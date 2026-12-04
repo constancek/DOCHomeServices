@@ -27,11 +27,11 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Madeira',
-        body: 'For yards in Madeira, path lights along the walk, uplights and well lights at the big trees, and a couple of wall-mounted or spot fixtures on the house front do most of the job. Step lights help where a patio sits a few steps below the back door. LED matters here because older halogen runs lost voltage along the cable, and the far fixtures showed it. Controls include a photocell for dusk, a timer for shutoff, motion on the side of the garage and zones you can dim separately. If a section goes dark, check the GFCI outlet and look for a cable a spade has nicked.',
+        body: 'For yards in Madeira, path lights along the walk, uplights and well lights at the big trees, and a couple of wall-mounted or spot fixtures on the house front do most of the job, with step lights where a patio sits a few steps below the back door. LED matters here because older halogen runs lost voltage along the cable, and the far fixtures showed it. Controls include a photocell for dusk, a timer for shutoff, motion on the side of the garage and zones you can dim separately. If one section goes dark while the rest stay lit, check the GFCI outlet and look for a cable a spade has nicked.',
       },
       {
         title: 'Landscape Lighting Design in Madeira',
-        body: 'A mid-century yard in Madeira has good bones for layered light. Accent light goes up into the mature trees and across the front of the house, path light leads from the driveway to the door, and feature light can sit on a stone planter or bed edge. We keep it subtle, so the house looks lived in rather than floodlit, and save brighter light for the back of the house where you entertain or want security. Safer walking and a stronger look from the street come with it. We plan on site, place and secure each fixture, conceal the cable and test brightness at night.',
+        body: 'A mid-century yard in Madeira has good bones for layered light. Accent light goes up into the mature trees and across the front of the house, path light leads from the driveway to the door, and feature light can sit on a stone planter or bed edge. We keep it subtle, so the house looks lived in rather than floodlit, and save brighter light for the back of the house where you entertain or want security. Lit that way, the yard is safer to walk and the house shows better from the street. We plan on site, place and secure each fixture, conceal the cable and test brightness at night.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Madeira',

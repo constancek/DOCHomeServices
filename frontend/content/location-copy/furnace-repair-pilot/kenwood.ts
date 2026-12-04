@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Most Kenwood furnace calls involve gas furnaces in houses and condos from the 1960s and 1970s. Census figures show 75.5% of homes heat with gas and 46.7% went up between 1960 and 1979, so the ducts are often original even where the furnace has been replaced. That matters, because an undersized return or a leaky duct can make a good furnace look broken. We test furnace and ducts, point to the one at fault, and price the fix before starting.',
+    'Most furnace calls in Kenwood involve gas furnaces in houses and condos from the 1960s and 1970s. Census figures show 75.5% of homes heat with gas and 46.7% went up between 1960 and 1979, so the ducts are often original even where the furnace has been replaced. That matters, because an undersized return or a leaky duct can make a good furnace look broken. We test furnace and ducts, point to the one at fault, and price the fix before starting.',
   emergencyParagraph:
-    'NOAA normals at CVG put an average January night around Kenwood at about 23 degrees. Babies, older residents and anyone unwell feel a dead furnace first in that cold, and an unheated home can put pipes at risk. Gas or electric, most Kenwood furnace calls get a same-day visit, weekends included.',
+    'NOAA normals at CVG put an average January night around Kenwood at about 23 degrees. In that cold, babies, older residents and anyone unwell feel a dead furnace first, and an unheated home can put pipes at risk as well. So whether the furnace runs on gas or electricity, most furnace calls in Kenwood get a same-day visit, weekends included.',
   commonIntro:
     'Kenwood runs mostly on gas, in houses and condos built through the 1960s and 1970s. Repeat calls look like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A simple cause sits behind plenty of Kenwood no-heat calls. Confirm the thermostat says heat and has live batteries. Look at the breaker, then the switch near the furnace, which usually looks like an ordinary light switch. Put in a new filter and press the furnace door in all the way; many models stay off with it loose. If the heat returns, you don’t need us. With a gas smell, use no switches, relight nothing, leave and call the gas company from outdoors. A CO alarm means get everyone out, then call. Otherwise our technician finds the fault and prices it for your approval.',
+        body: 'A simple cause sits behind plenty of Kenwood no-heat calls, so a few checks are worth a minute first. Confirm the thermostat says heat and has live batteries, then look at the breaker and at the switch near the furnace, which usually looks like an ordinary light switch. Put in a new filter and press the furnace door in all the way, since many models stay off with it loose. If the heat returns, you don’t need us. With a gas smell, use no switches, relight nothing, leave and call the gas company from outdoors, and if a CO alarm sounds, get everyone out, then call. Otherwise our technician finds the fault and prices it for your approval.',
       },
       {
         title: 'Repair or Replace Your Furnace in Kenwood?',
-        body: 'Decide by the furnace. Plenty of 1960s and 1970s Kenwood homes are already on a replacement furnace, so the house’s age won’t settle whether yours deserves a repair. One failed part on a healthy unit usually does. A cracked heat exchanger usually doesn’t: carbon monoxide can leak through it, and we’ll shut the furnace down until it’s replaced. Whatever Sycamore Township wants filed for a replacement, we file. Watch the gas bill as well. A furnace running far longer than it used to in mild weather often has a fault we can track down and fix.',
+        body: 'Decide by the furnace, not the house. Plenty of 1960s and 1970s Kenwood homes are already on a replacement furnace, so the house’s age won’t settle whether yours deserves a repair. One failed part on a healthy unit usually does. A cracked heat exchanger usually doesn’t, because carbon monoxide can leak through it, and we’ll shut the furnace down until it’s replaced; whatever Sycamore Township wants filed for that replacement, we file. The gas bill is another clue worth watching, since a furnace running far longer than it used to in mild weather often has a fault we can track down and fix.',
       },
     ],
     whyTitle: 'Why Kenwood Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Why is my Kenwood furnace blowing cold air?',
-        a: 'Put the thermostat fan on auto and pull the filter to look at it. Burners that light and then die often point to a dirty flame sensor. An inducer motor running with no flame after it suggests a failed igniter. Both of those need a technician and the right tools.',
+        a: 'Start with two checks you can do yourself: put the thermostat fan on auto and pull the filter to look at it. If the burners light and then die, a dirty flame sensor is the usual cause, while an inducer motor running with no flame after it suggests a failed igniter. Both of those need a technician and the right tools.',
       },
     ],
   },

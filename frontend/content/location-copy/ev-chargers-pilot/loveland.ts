@@ -27,11 +27,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Loveland',
-        body: 'Since three in four homes in Loveland are owner-occupied, a charger here usually stays put for the long haul. Level 2 refills the pack far quicker than a kitchen outlet, so every session buys more range and the car sits idle less. Come morning, both vehicles can be full without anyone driving to a public plug and waiting for a stall. Home power often runs cheaper than public charging, and many utilities discount late-night use. A properly sized breaker with correct wire and a solid ground keeps heat out of the circuit, and listings with a charging station are getting noticed.',
+        body: 'Since three in four homes in Loveland are owner-occupied, a charger here usually stays put for the long haul. Level 2 refills the pack far quicker than a kitchen outlet, so every session buys more range and the car sits idle less. Come morning, both vehicles can be full without anyone driving to a public plug and waiting for a stall. It tends to save money too, since home power often runs cheaper than public charging, and many utilities discount late-night use. A properly sized breaker with correct wire and a solid ground keeps heat out of the circuit, and listings with a charging station are getting noticed.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Loveland',
-        body: 'For a light driver in Loveland whose car sits beside a healthy outlet, the cord packed with the car may cover it, and we’ll be upfront about that. On 120 volts it adds only a handful of miles for each hour on the plug. Two commuters, long weekday drives or a pair of EVs usually justify Level 2 on a circuit that serves nothing else. Before booking, confirm the cord’s receptacle isn’t shared with a freezer or a space heater, and keep it off extension cords and tired, loose or warm outlets. If the car lives at the curb, wiring the house won’t help.',
+        body: 'For a light driver in Loveland whose car sits beside a healthy outlet, the cord packed with the car may cover it, and we’ll be upfront about that, even though on 120 volts it adds only a handful of miles for each hour on the plug. Two commuters, long weekday drives or a pair of EVs usually justify Level 2 on a circuit that serves nothing else. Either way, before booking, confirm the cord’s receptacle isn’t shared with a freezer or a space heater, and keep it off extension cords and tired, loose or warm outlets. If the car lives at the curb, though, wiring the house won’t help.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Loveland',
@@ -48,7 +48,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to put in a home charger in Loveland?',
-        a: 'A typical install fills several hours of one day. A panel upgrade stretches it beyond that. The quote comes with a schedule, including the window when the power will be shut off, so nobody is caught off guard.',
+        a: 'A typical install fills several hours of one day, and a panel upgrade stretches it beyond that. Either way, the quote comes with a schedule that includes the window when the power will be shut off, so nobody is caught off guard.',
       },
       {
         q: 'Why should a licensed electrician install my charger in Loveland?',

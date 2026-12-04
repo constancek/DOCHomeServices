@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'East Price Hill has two kinds of housing, and the repair follows which one you’re in. Census figures put 40.1% of homes at 1939 or earlier, and in those the mini-split was added for an attic bedroom or rear room the original ducts skipped, with the outdoor unit on a bracket or in a slim side yard on the slope. Much of the rest went up in the 1960s, and 63.2% of homes are rented. We diagnose first, then quote a single figure for you or the owner to accept.',
+    'East Price Hill has two kinds of housing, and the repair follows which one you’re in. Census figures put 40.1% of homes at 1939 or earlier, and in those the mini-split was added for an attic bedroom or rear room the original ducts skipped, with the outdoor unit on a bracket or in a slim side yard on the slope. Much of the rest went up in the 1960s, and with 63.2% of homes rented, the owner is often the one approving the work. We diagnose first, then quote a single figure for you or the owner to accept.',
   emergencyParagraph:
-    'July afternoons here average 86F by National Weather Service normals, and upper-floor apartments hold that heat. A dead head where a baby, an older relative or someone who struggles to breathe sleeps should not wait. If water comes through a ceiling from the unit upstairs, cut that head’s breaker. Most calls are seen the same day, weekends as well.',
+    'July afternoons here average 86F by National Weather Service normals, and upper-floor apartments hold that heat, so a dead head where a baby, an older relative or someone who struggles to breathe sleeps should not wait. Water brings a different danger, and if it comes through a ceiling from the unit upstairs, cut that head’s breaker. Most calls are seen the same day, weekends as well.',
   commonIntro:
     'Here the work splits between pre-war houses on the hillside and apartment buildings from the 1960s on. The four calls below are the regulars.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A few causes need no technician. Check the remote first, since a dead battery or a fan-only setting fools plenty of people, and choose cooling, heating or dry. Then look for a tripped breaker or an outdoor disconnect pulled to off. Behind the head’s hinged panel sit two screens, and a rinse under the tap clears most airflow trouble once they’ve dried. After an outage, leaving the breaker off briefly lets the board reset. Tenants should still report the fault. We are needed for a head that drips, lines that ice over in summer, a stopped outdoor fan, or a code that won’t clear.',
+        body: 'A few causes need no technician. Check the remote first, since a dead battery or a fan-only setting fools plenty of people, and choose cooling, heating or dry. Then look for a tripped breaker or an outdoor disconnect pulled to off. Behind the head’s hinged panel sit two screens, and a rinse under the tap clears most airflow trouble once they’ve dried. If the trouble started after an outage, leaving the breaker off briefly lets the board reset. Tenants should still report the fault even when one of these works. We are needed for a head that drips, lines that ice over in summer, a stopped outdoor fan, or a code that won’t clear.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in East Price Hill',
-        body: 'A mini-split hung on a hillside house that predates 1940 might be only a few years in service, so the equipment gets judged by itself. Our usual repairs on a unit like that are a cracked flare nut, a blower motor on its way out, a sensor reading wrong or a drain line packed with sludge. Once the compressor fails, refrigerant leaks from the coil, the board is discontinued, or a multi-zone system starts losing heads one by one, we add a replacement quote. The decision stays yours. Replacements need a city mechanical permit, and on Warsaw Avenue the city also reviews outside changes.',
+        body: 'A mini-split hung on a hillside house that predates 1940 might be only a few years in service, so the equipment gets judged by itself. Our usual repairs on a unit like that are a cracked flare nut, a blower motor on its way out, a sensor reading wrong or a drain line packed with sludge. Once the compressor fails, refrigerant leaks from the coil, the board is discontinued, or a multi-zone system starts losing heads one by one, we add a replacement quote, though the decision stays yours. If you do replace, the job needs a city mechanical permit, and on Warsaw Avenue the city also reviews changes to the outside of the house.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in East Price Hill Choose Us for Mini-Split Repair',

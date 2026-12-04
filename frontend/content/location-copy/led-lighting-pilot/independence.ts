@@ -27,7 +27,7 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Independence',
-        body: 'In Independence, where most houses are only a few decades old, moving to LED is more about layout than age. Family rooms feel patchy, finished basements stay dull and kitchen worktops want more light than a single center fixture throws. A diode produces light the moment current crosses its semiconductor, while an incandescent bulb burned most of its energy as heat, so LED lamps stay cooler and outlast the old ones by a wide margin. We walk through the space, propose fixtures and positions, lay out the wiring, mount everything, measure how bright it reads and confirm code. When one light quits, check a spare bulb and the breaker.',
+        body: 'In Independence, where most houses are only a few decades old, moving to LED is more about layout than age. Family rooms feel patchy, finished basements stay dull and kitchen worktops want more light than a single center fixture throws, so the fix is fixtures in better positions rather than new bulbs in the old ones. The switch also changes how the light is made: a diode produces light the moment current crosses its semiconductor, while an incandescent bulb burned most of its energy as heat, so LED lamps stay cooler and outlast the old ones by a wide margin. We walk through the space, propose fixtures and positions, lay out the wiring, mount everything, measure how bright it reads and confirm code. Later on, if one light quits, check a spare bulb and the breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Independence',
@@ -52,7 +52,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature should I choose for each room in Independence?',
-        a: 'Try 3000K over kitchen islands and bathroom vanities, with high-CRI lamps where food gets prepared. Family rooms and bedrooms read better in warmer light. A garage or basement workbench can run cooler. In rooms that switch from homework to movies, an LED-rated dimmer gives that range.',
+        a: 'Try 3000K over kitchen islands and bathroom vanities, with high-CRI lamps where food gets prepared so colors look true. Family rooms and bedrooms read better in warmer light, while a garage or basement workbench can run cooler. For rooms that switch from homework to movies, an LED-rated dimmer gives you that whole range from the same fixtures.',
       },
     ],
   },

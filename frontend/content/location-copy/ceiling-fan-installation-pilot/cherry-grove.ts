@@ -31,11 +31,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Cherry Grove',
-        body: 'Take a screwdriver to the fan first. Blade screws and the bracket under the canopy back out over time, so snug them. If it still rocks, the balancing kit in the fan’s box has stick-on weights for that. Dead remotes mostly mean a dead battery. A silent fan often has its pull chain on off or its wall switch down. Reverse the rotation with the slide on the housing as seasons change. Our licensed electricians take over for a box with no fan rating, new cable or a switch, a vaulted ceiling, or a fan that hums, smells hot or dims the lights. We fit Recessed Lighting as well.',
+        body: 'Take a screwdriver to the fan first, since blade screws and the bracket under the canopy back out over time and just need snugging. If it still rocks after that, the balancing kit in the fan’s box has stick-on weights for the job. A dead remote mostly means a dead battery, and a silent fan often has its pull chain on off or its wall switch down. As seasons change, reverse the rotation with the slide on the housing. Our licensed electricians take over for a box with no fan rating, new cable or a switch, a vaulted ceiling, or a fan that hums, smells hot or dims the lights, and we fit Recessed Lighting as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Cherry Grove',
-        body: 'In Cherry Grove, roughly half the houses heat with gas and nearly as many with electricity, and either way warm air pools under the ceiling. Flip the fan to reverse for winter and keep it slow. It nudges that layer down the walls and back across the floor, closing the gap between head and toe and giving the heat a lighter load. A fan hung properly runs safely all year.',
+        body: 'In Cherry Grove, roughly half the houses heat with gas and nearly as many with electricity, and either way warm air pools under the ceiling. Flip the fan to reverse for winter and keep it slow, and it nudges that layer down the walls and back across the floor, closing the gap between head and toe and giving the heat a lighter load. Hung properly, the same fan runs safely all year, moving air in summer and spreading heat in winter.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Ceiling Fans',

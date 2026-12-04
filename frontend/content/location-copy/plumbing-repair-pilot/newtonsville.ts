@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Around Newtonsville, in Wayne Township, most plumbing repair is a part wearing out in a house from the 1970s or 1980s, such as a flapper, a shower cartridge or a washer valve that won’t quite close. Census numbers show roughly nine in ten homes are detached houses and nearly as many are lived in by their owners, so the person calling is usually the person who hears the drip at night. You get the cause and a set price, and nothing starts until you agree.',
   emergencyParagraph:
-    'A washing machine line that splits or a toilet tank that cracks can put water across a floor in minutes, and each hour makes the cleanup bigger. Grandparents and anyone unsteady should stay off wet vinyl. Close the main, then phone. In weather below freezing, pipes in exterior walls can burst. We handle most the same day, weekends too.',
+    'A washing machine line that splits or a toilet tank that cracks can put water across a floor in minutes, and each hour makes the cleanup bigger. Close the main, then phone, and keep grandparents and anyone unsteady off the wet vinyl while you wait. Cold weather adds another risk, since pipes in exterior walls can burst once it drops below freezing. We handle most of these the same day, weekends too.',
   commonIntro:
     'Around Newtonsville, families most often get in touch about one of these:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Newtonsville',
-        body: 'One tap running thin points to a plugged mesh cap on the spout, so unscrew it and rinse it. Every tap running thin means a shutoff or a line upstream is giving out. A drain that keeps choking may be holding debris in its trap or deeper in. We sort out which, so the fix stays fixed, and a checkup visit can spot the next worn part before it drips.',
+        body: 'One tap running thin points to a plugged mesh cap on the spout, so unscrew it and rinse it. When every tap runs thin, a shutoff or a line upstream is giving out instead. A drain that keeps choking is a separate question, since the debris may sit in its trap or deeper in. We sort out which it is so the fix stays fixed, and a checkup visit can spot the next worn part before it drips.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a toilet, valve or fitting quit, show you before work begins and price it up front. Most calls get a visit that day, and most repairs finish in one trip.',
+      'Our licensed plumbers work out why a toilet, valve or fitting quit, show you before work begins and price it up front. Most calls get a visit that day, and because the cause is pinned down first, most repairs finish in one trip.',
     sharedFaqs: [
       {
         q: 'What kinds of plumbing repair do you handle in Newtonsville?',
-        a: 'We take on running toilets, worn sink and tub valves, uneven shower pressure, sluggish drains, leaks hiding in walls and new dishwasher or washer connections. In family houses like these, the usual call is one worn part in a toilet or valve. Sewer work is its own service.',
+        a: 'We take on running toilets, worn sink and tub valves, uneven shower pressure, sluggish drains, leaks hiding in walls and new dishwasher or washer connections. In family houses like these, the usual call is one worn part in a toilet or valve. Sewer work falls under a separate service of ours.',
       },
       {
         q: 'How do you price plumbing repair in Newtonsville?',

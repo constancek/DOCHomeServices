@@ -33,16 +33,16 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Pleasant Plain',
-        body: 'Size is calculated from the house itself, how much heat these old walls and windows let in on a hot afternoon, while the old unit’s label is ignored. An AC with too much capacity runs in short spurts, shuts off before the air dries, and leaves some rooms behind. We measure ducts, seal leaks, and choose a condenser that suits the coil and the oil furnace, electric furnace or air handler indoors. Houses with no ducts can take new runs or wall-mounted ductless heads. Older wiring may need a fresh circuit. We pull the permit where one is needed and haul the old unit off.',
+        body: 'Size is calculated from the house itself, how much heat these old walls and windows let in on a hot afternoon, while the old unit’s label is ignored. An AC with too much capacity runs in short spurts, shuts off before the air dries, and leaves some rooms behind. We measure ducts, seal leaks, and choose a condenser that suits the coil and the oil furnace, electric furnace or air handler indoors, and houses with no ducts can take new runs or wall-mounted ductless heads instead. The electrical side gets checked as well, since older wiring may need a fresh circuit for the new unit. We pull the permit where one is needed and haul the old unit off.',
       },
       {
         title: 'Financing a New AC in Pleasant Plain',
-        body: 'Financing lets you pay for a new air conditioner in installments. Approval is decided immediately, and an early payoff adds nothing. You sign off on the flat price before work starts, so a system that gave out in the middle of a heat wave can be replaced now instead of after the savings catch up. Landlords with a rental house in the village can use it too.',
+        body: 'Financing lets you pay for a new air conditioner in installments, with approval decided immediately and nothing added for an early payoff. Because you sign off on the flat price before work starts, a system that gave out in the middle of a heat wave can be replaced now instead of after the savings catch up. Landlords with a rental house in the village can use the same terms.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for AC Installation',
     whyParagraph:
-      'Older detached houses, oil furnaces and homes with no ducts are all work we take on in Pleasant Plain. Licensed, insured technicians, flat-rate pricing approved before work, and no overtime fees on weekend jobs.',
+      'Older detached houses, oil furnaces and homes with no ducts are all work we take on in Pleasant Plain. Our technicians are licensed and insured, you approve a flat-rate price before work starts, and weekend jobs carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does a new AC cost in Pleasant Plain?',

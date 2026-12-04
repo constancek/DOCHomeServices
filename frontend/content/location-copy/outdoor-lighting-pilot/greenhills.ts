@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, outdoor lighting splits between the federal row townhomes of the late 1930s and the veterans’ houses that followed on streets like Damon Road and Gambier Circle. Census figures put the village median at 1955. Row units share walls, so an entry light sits right beside the neighbor’s door, and the later houses add a driveway and a backyard to light. About a third of homes are rented. We check the street front and the yard with you, test the circuit and price the work before drilling.',
+    'In Greenhills, outdoor lighting splits between the federal row townhomes of the late 1930s and the veterans’ houses that followed on streets like Damon Road and Gambier Circle. Census figures put the village median at 1955. Row units share walls, so an entry light sits right beside the neighbor’s door, and the later houses add a driveway and a backyard to light. About a third of homes are rented, so some of these calls come from landlords. Whoever calls, we check the street front and the yard with you, test the circuit and price the work before drilling.',
   commonIntro:
     'Greenbelt row homes and postwar houses across the village bring us the same four requests again and again.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'I rent a townhome in Greenhills. Can the porch light be replaced?',
-      a: 'Put the request to your landlord in writing. ORC 5321.04 (A)(4) makes an Ohio landlord keep supplied electrical fixtures in good and safe working order, the entry light among them. Changing the bulb is fine for you. A new fixture or circuit needs the owner’s approval, and the owner books us. Lights we do, leases we leave alone.',
+      a: 'Put the request to your landlord in writing, since ORC 5321.04 (A)(4) makes an Ohio landlord keep supplied electrical fixtures in good and safe working order, the entry light among them. Changing the bulb is fine for you to do yourself, but a new fixture or circuit needs the owner’s approval, and the owner books us. Lights we do, leases we leave alone.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Greenhills',
-        body: 'Townhome entries, rear doors and the garage on a postwar house all take fixtures mounted to the building on household current, and a motion head can cover a driveway. Path, step and accent lights sit low in the yard and draw low voltage from a 12-volt transformer. Each outdoor light needs a wet-location rating, or the first wet season or two finishes it. LED draws little and outlasts older bulbs. When an entry goes dark, try a new bulb, the wall switch, the breaker and the reset button on any GFCI outlet.',
+        body: 'Townhome entries, rear doors and the garage on a postwar house all take fixtures mounted to the building on household current, and a motion head can cover a driveway. Path, step and accent lights sit low in the yard and draw low voltage from a 12-volt transformer. Each outdoor light needs a wet-location rating, or the first wet season or two finishes it, and LED is the sensible lamp inside it, since it draws little and outlasts older bulbs. When an entry goes dark, try a new bulb, the wall switch, the breaker and the reset button on any GFCI outlet.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Greenhills',
-        body: 'The superblocks put townhome doors almost elbow to elbow, so we hood each fixture and tip it toward your own threshold, leaving the next unit’s window alone. On the veterans’ houses, a lit walk runs from the drive, a low glow crosses the facade and every door gets its own light. Out back, the steps and patio get brightness matched to how the family actually sits there. Careful spacing keeps glare off and closes dark gaps, and lit doorways help deter unwanted activity. Every spot gets chosen with you standing there, and most projects are done within one day.',
+        body: 'The superblocks put townhome doors almost elbow to elbow, so we hood each fixture and tip it toward your own threshold, leaving the next unit’s window alone. The veterans’ houses get a different plan: a lit walk runs from the drive, a low glow crosses the facade and every door gets its own light. Out back, the steps and patio get brightness matched to how the family actually sits there. Across all of it, careful spacing keeps glare off and closes the dark gaps between lights, and those lit doorways also help deter unwanted activity. We choose every spot with you standing there in the yard, and even with that walk-through, most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Greenhills',
-        body: 'Village history records that the original plans never included basements, and some units keep their mechanicals in a crawl space, so a new outdoor circuit needs a careful route. Cable here faces about 100 nights a year at or below freezing, by NOAA normals, so we seal splices and use outdoor-rated wire on GFCI protection. Buried runs and inside switches are priced first. Electrical permits come from the Village of Greenhills, and we pull the permit where one is needed.',
+        body: 'Village history records that the original plans never included basements, and some units keep their mechanicals in a crawl space, so a new outdoor circuit needs a careful route from the panel. Once outside, cable here faces about 100 nights a year at or below freezing, by NOAA normals, which is why we seal splices and use outdoor-rated wire on GFCI protection. Buried runs and inside switches are priced first, before anything is dug. Electrical permits come from the Village of Greenhills, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Outdoor Lighting',

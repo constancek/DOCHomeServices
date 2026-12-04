@@ -10,7 +10,7 @@ export const norwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent half of a two-family in Norwood. Who arranges the storm repair?',
-      a: 'Arranging it falls to the owner. Text or email them a dated note and some photos of whatever the storm tore loose outside. Ohio’s landlord law, ORC 5321.04, puts upkeep of the wiring and electrical fixtures an owner supplied on that owner, so it must be kept safe and working. We handle the power, not the lease.',
+      a: 'Arranging it falls to the owner. Ohio’s landlord law, ORC 5321.04, puts upkeep of the wiring and electrical fixtures an owner supplied on that owner, so it must be kept safe and working. Your part is to tell them: text or email a dated note with some photos of whatever the storm tore loose outside. We handle the power, not the lease.',
     },
     {
       q: 'Can you start the repair in Norwood before the permit is filed?',
@@ -29,15 +29,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Norwood',
-        body: 'The neighbours have their porch light burning and your switches are useless. In Norwood, a single dark house after a storm usually means the utility has repaired its own poles, line and meter, then found something on your side it won’t attach to. Your side covers the weatherhead, the mast, the meter box and the panel, and most owners are surprised the box is theirs. Until that gear is repaired and an inspector approves it, the crew keeps the service off. We take photographs, do the repair, and pass the utility the paperwork it needs to put the meter back.',
+        body: 'The neighbors have their porch light burning and your switches are useless. In Norwood, a single dark house after a storm usually means the utility has repaired its own poles, line and meter, then found something on your side it won’t attach to. Your side covers the weatherhead, the mast, the meter box and the panel, and most owners are surprised the box is theirs. Until that gear is repaired and an inspector approves it, the crew keeps the service off, and that is where we come in: we take photographs, do the repair, and pass the utility the paperwork it needs to put the meter back.',
       },
       {
         title: 'Storm Safety Before the Repair in Norwood',
-        body: 'Nobody in Norwood should walk up to a line lying in the street or the yard, because it may well be live. Get the children and the pets indoors, and don’t drag a fallen branch off a wire. Report it to 911 and the utility first. Set a portable generator up outside, far from the doors and windows, and give each appliance its own extension cord. Connected to a wall outlet or the panel without a transfer switch, it sends current back toward the pole and can kill a lineworker. One reset on the main breaker is plenty. Call in the mast before you rake.',
+        body: 'Nobody in Norwood should walk up to a line lying in the street or the yard, because it may well be live. Get the children and the pets indoors, don’t drag a fallen branch off a wire, and report it to 911 and the utility first. If you bring out a portable generator, set it up outside, far from the doors and windows, and give each appliance its own extension cord. Connected to a wall outlet or the panel without a transfer switch, it sends current back toward the pole and can kill a lineworker. One reset on the main breaker is plenty, and if the storm bent the mast, call us about it before you start raking.',
       },
       {
         title: 'Surge Damage After a Storm in Norwood',
-        body: 'In Norwood, a lightning strike near the service often ruins more indoors than the wind broke outdoors. Whatever was plugged in takes the spike, and the parts we end up replacing are furnace boards, heat pump inverters, ranges and televisions. One whole-home protector at the panel covers the lot and is the cheapest protection we install. Fit it while the service is apart and you avoid a return visit.',
+        body: 'In Norwood, a lightning strike near the service often ruins more indoors than the wind broke outdoors. Whatever was plugged in takes the spike, and the parts we end up replacing are furnace boards, heat pump inverters, ranges and televisions. One whole-home protector at the panel covers the lot and is the cheapest protection we install, and if you fit it while the service is already apart, you avoid a return visit.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Norwood Call Us After a Storm',

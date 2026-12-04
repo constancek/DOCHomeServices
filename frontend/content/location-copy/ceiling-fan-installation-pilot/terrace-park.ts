@@ -12,7 +12,7 @@ export const terracePark: LocationServiceCopy = {
     },
     {
       q: 'We want a fan on our screened porch in Terrace Park. What do we need?',
-      a: 'You need a weather-rated fan, a fan-rated box fixed to the porch framing, and a switch you can reach from the door. Damp porch air ruins indoor fans. We look at the porch ceiling, check whether wiring is already there, and price the whole job before starting.',
+      a: 'You need a weather-rated fan, since damp porch air ruins indoor fans, plus a fan-rated box fixed to the porch framing and a switch you can reach from the door. We look at the porch ceiling, check whether wiring is already there, and price the whole job before starting.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Terrace Park',
-        body: 'A handful of fan problems are homeowner work. Each blade hangs from a few screws, as does the bracket; a quarter turn on each quiets a mild shimmy. Most fans come with a little bag holding a balancing clip and adhesive weights. A remote that has gone silent usually wants a battery. Confirm the pull chain sits on a speed, the wall switch is on, and the direction switch suits the month. Hire a licensed electrician for a box with no fan rating, new circuit wiring or a switch, a ceiling out of reach, or a fan that hums, smells scorched or flickers the lights. We do recessed lighting too.',
+        body: 'A handful of fan problems are homeowner work. Each blade hangs from a few screws, as does the bracket; a quarter turn on each quiets a mild shimmy. Most fans come with a little bag holding a balancing clip and adhesive weights. A remote that has gone silent usually wants a battery. Confirm the pull chain sits on a speed, the wall switch is on, and the direction switch suits the month. Hire a licensed electrician for a box with no fan rating, new circuit wiring or a switch, a ceiling out of reach, or a fan that hums, smells scorched or flickers the lights. The same electrician can also put in recessed lighting while working on your ceilings.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Terrace Park',
-        body: 'A house from the 1940s or 1950s often has a few rooms that never quite warm up, and the upstairs can run warmer than the floor below. In winter, set the fan to reverse and run it low; the blades draw air upward and the heat gathered at the ceiling rolls back down. The furnace gets some help, and the room feels steadier. A well-anchored fan runs safely both ways.',
+        body: 'A house from the 1940s or 1950s often has a few rooms that never quite warm up, and the upstairs can run warmer than the floor below. A ceiling fan helps with that in winter: set it to reverse and run it low, and the blades draw air upward so the heat gathered at the ceiling rolls back down. The furnace gets some help, and the room feels steadier. A well-anchored fan runs safely both ways.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Ceiling Fans',

@@ -4,7 +4,7 @@ export const cheviot: LocationServiceCopy = {
   localParagraph:
     'Cheviot’s housing is old enough that radiators are a regular part of our work there. Census figures put 44.9% of homes in the city at 1939 or earlier, and 95.7% before 1980. Most boiler calls come from those early houses and two-families, where we find air-locked radiators, worn pumps, leaking valves and controls patched over the years. We trace the fault, explain what we found, and give you a price before any part is replaced.',
   emergencyParagraph:
-    'Freezing nights are routine here: NOAA normals count about 100 a year at the CVG airport. If a Cheviot boiler dies on one, the people who suffer first are infants, grandparents and anyone sick, and water in radiator piping can freeze in a long cold spell. We send someone the same day on most calls, Saturday and Sunday included.',
+    'Freezing nights are routine here: NOAA normals count about 100 a year at the CVG airport. If a boiler in Cheviot dies on one, the people who suffer first are infants, grandparents and anyone sick, and water in radiator piping can freeze in a long cold spell. We send someone the same day on most calls, Saturday and Sunday included.',
   commonIntro:
     'Cheviot boiler calls come mostly from pre-1940 houses and two-unit homes, plus some apartment buildings. The ones we see most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const cheviot: LocationServiceCopy = {
     },
     {
       q: 'Does the boiler in my Cheviot two-family need a state inspection?',
-      a: 'Not for a two-family. ORC 4104.04 leaves boilers in private homes, and in buildings with under six units, out of state inspection, as long as a steam boiler runs at 15 psi or below and a hot water boiler at 160 psi or below. The bigger Cheviot apartment blocks are a different matter.',
+      a: 'Not for a two-family. ORC 4104.04 leaves boilers in private homes, and in buildings with under six units, out of state inspection, as long as a steam boiler runs at 15 psi or below and a hot water boiler at 160 psi or below. The bigger apartment blocks in Cheviot are a different matter, since they fall outside that exemption.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A few minutes with a radiator key settles a lot of Cheviot calls. Where a radiator’s top section stays cold, open its bleeder until water dribbles out. Then, on a hot water system, refill if the gauge sits under its normal reading. Thermostat set to heat, boiler switch on: if both are right and the rooms warm, you can skip the visit. Get us out for a gauge that keeps falling, a puddle under the boiler, a burner flame gone yellow, or a lockout. Gas smell: out of the house, hands off the switches, then call Duke Energy or 911 from the street.',
+        body: 'A few minutes with a radiator key settles a lot of Cheviot calls. Where a radiator’s top section stays cold, open its bleeder until water dribbles out, and then, on a hot water system, refill if the gauge sits under its normal reading. Check that the thermostat is set to heat and the boiler switch is on; if both are right and the rooms warm, you can skip the visit. Get us out for a gauge that keeps falling, a puddle under the boiler, a burner flame gone yellow, or a lockout. If you smell gas, get out of the house, keep your hands off the switches, then call Duke Energy or 911 from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Cheviot?',
-        body: 'Cheviot houses are mostly old; their boilers often aren’t. The install date on the boiler’s data plate is what we go by. On a healthy boiler, a worn circulator, sticking zone valve, weak igniter or waterlogged expansion tank is a parts job. Once the vessel, a section or the heat exchanger starts leaking, or the repair bills arrive every winter, we write a replacement quote and set it beside the repair quote. A 60 to 90 minute tune-up each fall means a pressure and leak check, a look at the expansion tank, flue, burner and safety limits, and bleeding. One visit keeps both floors of a two-family warm.',
+        body: 'Cheviot houses are mostly old, but their boilers often aren’t, so we go by the install date on the boiler’s data plate rather than the age of the house. On a healthy boiler, a worn circulator, sticking zone valve, weak igniter or waterlogged expansion tank is a parts job. Once the vessel, a section or the heat exchanger starts leaking, or the repair bills arrive every winter, we write a replacement quote and set it beside the repair quote. To keep a boiler in the first group, a 60 to 90 minute tune-up each fall covers a pressure and leak check, a look at the expansion tank, flue, burner and safety limits, and bleeding, and one visit keeps both floors of a two-family warm.',
       },
     ],
     whyTitle: 'Why Cheviot Homeowners and Landlords Call Us',

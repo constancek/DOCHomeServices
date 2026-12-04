@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Postwar building defines North College Hill. Census tables show 51% of homes going up between 1940 and 1959, and the median sits at 1952. Those modest houses were ducted for a gas furnace in the basement, with short trunk lines and small returns, and cooling was bolted on later. Upstairs bedrooms under a low roof are where that shows. Rentals make up 43.6% of homes, so plenty of replacements are a landlord’s decision. Our quote is locked before work, and a single cheap part gets called out honestly.',
+    'Postwar building defines North College Hill. Census tables show 51% of homes going up between 1940 and 1959, with the median at 1952. Those modest houses were ducted for a gas furnace in the basement, with short trunk lines and small returns, and cooling was bolted on later, which shows most in the upstairs bedrooms under a low roof. Rentals make up 43.6% of homes, so plenty of replacements are a landlord’s decision. Whoever decides gets a quote that’s locked before work, and if a single cheap part is the real problem, we call that out honestly.',
   emergencyParagraph:
-    'July here peaks at a normal high of 86F (National Weather Service), and a sealed-up house with no cooling weighs most on grandparents, babies and anyone with asthma or heart trouble. A scorched odor or a breaker that won’t stay on means leave it off. Stocked units usually go in on the day of the call, weekends too.',
+    'July here peaks at a normal high of 86F (National Weather Service), and a sealed-up house in North College Hill with no cooling weighs most on grandparents, babies and anyone with asthma or heart trouble. If the old unit gives off a scorched odor or trips a breaker that won’t stay on, leave it off rather than forcing it to run. Stocked units usually go in on the day of the call, weekends too.',
   commonIntro:
     'On the postwar streets of North College Hill, these four tend to push owners from repair toward a new AC:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in North College Hill',
-        body: 'A load calculation for your house in Cincinnati summer weather sets capacity, while the prior unit’s sticker is ignored. Oversized systems run short, choppy cycles and leave the air muggy. In a 1950s house, the basement trunk and returns often need enlarging so the new coil gets enough air, and we test for leaks too. The condenser is matched to that coil and the gas furnace most homes here use, and set level with proper clearance beside the house. Heat pumps can be mentioned. The city permit is ours to file, and old refrigerant is recovered.',
+        body: 'A load calculation for your house in Cincinnati summer weather sets capacity, and the prior unit’s sticker is ignored, because oversized systems run short, choppy cycles and leave the air muggy. In a 1950s house, the basement trunk and returns often need enlarging so the new coil gets enough air, and we test the ducts for leaks while we’re at it. The condenser is matched to that coil and to the gas furnace most homes here use, then set level with proper clearance beside the house. A heat pump is an option we can talk through as well. The city permit is ours to file, and the old refrigerant is recovered rather than vented.',
       },
       {
         title: 'Financing a New AC in North College Hill',
-        body: 'Financing is available on every system we install. You’ll have a credit decision immediately once approved, and paying early never triggers a penalty. The fixed price is approved before we touch anything, so nobody sweats through a July week waiting to save up. Landlords replacing air conditioners in several rental houses across North College Hill can bundle the work into one plan.',
+        body: 'Financing is available on every system we install, so nobody sweats through a July week waiting to save up for a new air conditioner. You’ll have a credit decision immediately once approved, and paying early never triggers a penalty. The fixed price is approved before we touch anything, so you know exactly what the plan covers. Landlords replacing air conditioners in several rental houses across North College Hill can bundle the work into one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for AC Installation',
     whyParagraph:
-      'Undersized basement returns, hot upstairs bedrooms and rental turnovers in North College Hill are everyday installs for us. Licensed, insured, drug-tested technicians, no overtime fees, and if the work isn’t right, you owe nothing.',
+      'Undersized basement returns, hot upstairs bedrooms and rental turnovers in North College Hill are everyday installs for us. The technicians who handle them are licensed, insured and drug-tested, there are no overtime fees, and if the work isn’t right, you owe nothing.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced for a house in North College Hill?',

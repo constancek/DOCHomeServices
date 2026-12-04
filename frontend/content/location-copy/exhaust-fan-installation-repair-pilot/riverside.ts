@@ -40,7 +40,7 @@ export const riverside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Residents in Riverside Choose Us for Exhaust Fans',
     whyParagraph:
-      'Every electrician we send is licensed and follows a duct all the way to its end before suggesting anything. Saveable fans get fixed. New ones are wired and vented to code at a price the owner has signed off on.',
+      'Every electrician we send is licensed and follows a duct all the way to its end before suggesting anything, so the advice matches what the whole run is doing. Saveable fans get fixed, and new ones are wired and vented to code at a price the owner has signed off on.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan repair cost for a building in Riverside?',

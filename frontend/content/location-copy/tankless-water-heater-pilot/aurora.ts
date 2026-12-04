@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Aurora is an old river city: Census figures show about 39% of its homes were built before 1940, and around a fifth sit in two- to four-unit buildings. In those older houses a tankless heater means a stone or brick basement wall, often a bigger gas pipe, and a new exhaust route, since it can’t vent up the old chimney with the furnace. In a converted duplex the owner decides on any switch. Gas service is common here. Pricing is settled before work starts.',
+    'Aurora is an old river city: Census figures show about 39% of its homes were built before 1940, and around a fifth sit in two- to four-unit buildings. Gas service is common here, and in those older houses a tankless heater means a stone or brick basement wall, often a bigger gas pipe, and a new exhaust route, since it can’t vent up the old chimney with the furnace. In a converted duplex the owner decides on any switch, and pricing is settled before work starts.',
   emergencyParagraph:
-    'Water trickling below the heater: close the cold valve beneath it, then its fuel or breaker. Gas smell in a stone cellar: climb out, keep switches untouched, call the gas company from the street. CO alarm: empty the house. No hot water with an infant, a frail parent or someone ill: same day on most calls, weekends included.',
+    'If water is trickling below the heater, close the cold valve beneath it, then shut off its fuel or breaker. If you smell gas in a stone cellar, climb out without touching any switches and call the gas company from the street. A carbon monoxide alarm means everyone leaves the house. When there’s no hot water and the household includes an infant, a frail parent or someone ill, we get there the same day on most calls, weekends included.',
   commonIntro:
     'Across Aurora, from the riverfront to the hill streets, tankless calls usually start like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Aurora',
-        body: 'There’s no stored supply in a tankless heater; the burner lights when someone opens a faucet, which keeps a busy evening of baths from emptying it, and the cabinet bolts to masonry instead of sitting on a damp floor. For a river-town house built before the war, fit hinges on the household’s busiest overlap, the size of the old gas pipe, and an exhaust route that avoids the chimney entirely. Inside the downtown district, the preservation commission may want to see that vent first. Two people with a healthy tank should keep it, we’ll say. Building permits come through Dearborn County. Financing: instant credit decision, no prepayment penalties.',
+        body: 'There’s no stored supply in a tankless heater: the burner lights when someone opens a faucet, so a busy evening of baths can’t empty it, and the cabinet bolts to masonry instead of sitting on a damp floor. For a river-town house built before the war, the fit hinges on the household’s busiest overlap of hot water use, the size of the old gas pipe, and an exhaust route that avoids the chimney entirely. That vent route matters more inside the downtown district, where the preservation commission may want to see it first, and building permits come through Dearborn County. We’ll also say plainly when two people with a healthy tank should keep it. If the switch does make sense, financing comes with an instant credit decision and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Aurora, and When You Don’t Need It',
-        body: 'Somebody bumped the gas handle closed, or the breaker dropped. Gas-burning models plug into an outlet, so a GFCI that popped during a storm leaves them dead. Rust flakes from old pipes clog the screen on the cold connection; unthread it and flush it under a tap. Water dribbling from a faucet may not register, and a cool moment between two people’s showers is expected. Ring us when a code returns, heat drifts or flips, the burner quits partway, ignition or flame sensing fails, scale has built up, fittings drip, or floodwater reached it. Fix or replace is weighed on the heater alone; you choose.',
+        body: 'When a tankless unit stops making hot water, the cause is often simple: somebody bumped the gas handle closed, or the breaker dropped. Gas-burning models plug into an outlet too, so a GFCI that popped during a storm leaves them dead. Rust flakes from old pipes can also clog the screen on the cold connection; unthread it and flush it under a tap. Some things aren’t faults at all, since water dribbling from a faucet may not register and a cool moment between two people’s showers is expected. Ring us when a code returns, heat drifts or flips, the burner quits partway, ignition or flame sensing fails, scale has built up, fittings drip, or floodwater reached it. Fix or replace is weighed on the heater alone, and you choose.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Aurora',
@@ -42,11 +42,11 @@ export const aurora: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old basements, duplexes and river-level flood checks are regular work for us in Aurora. Licensed and insured technicians, background checks and drug tests on every employee, family owned since 1993.',
+      'Old basements, duplexes and river-level flood checks are regular work for us in Aurora. Our technicians are licensed and insured, every employee has passed a background check and drug test, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does a tankless heater cost in Aurora?',
-        a: 'One number, approved by you before work. Fuel, pipe upgrades, exhaust or panel work and the mounting spot push it up or down. A stone foundation with the exhaust traveling far costs more than a 1970s house on the hill where an outside wall sits right there.',
+        a: 'One number, approved by you before work. Fuel, pipe upgrades, exhaust or panel work and the mounting spot push it up or down, so the house itself matters: a stone foundation with the exhaust traveling far costs more than a 1970s house on the hill where an outside wall sits right there.',
       },
       {
         q: 'Is a tankless water heater right for my house?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Crestview Hills is mostly houses and townhomes from the 1980s and 1990s. Census figures put the median at 1984, and about one home in four is an attached unit. Houses of that era often have a cathedral ceiling over the living room, which calls for a longer rod, and decks want a damp-rated outdoor fan. We open the canopy to see what the box is screwed to. If snugging the mount cures it, we say so, and the price is fixed before the fixture comes off.',
+    'Crestview Hills is mostly houses and townhomes from the 1980s and 1990s. Census figures put the median at 1984, and about one home in four is an attached unit. Houses of that era often have a cathedral ceiling over the living room, which calls for a longer rod, and decks want a damp-rated outdoor fan. When an existing fan acts up, we open the canopy to see what the box is screwed to, and if snugging the mount cures it, we say so. On any job, the price is fixed before the fixture comes off.',
   commonIntro:
     'Cathedral ceilings and attached units shape most fan calls we get from Crestview Hills.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Crestview Hills',
-        body: 'A lot of wobble is just loose hardware. Go round the blade irons and the canopy bracket, then clip on the weight from the balancing kit until the shake stops. A remote that ignores you often has a flat battery. Also look at the chain by the light, the wall switch, and the slide switch on the motor that sets the direction. Call us if the box is a light-only box, if you want a new switch or cable, if the fan is going up under a cathedral ceiling, or if it hums, smells hot or dims the lights. We also handle Recessed Lighting and Lighting Fixture Installation.',
+        body: 'A lot of wobble is just loose hardware, so start by going around the blade irons and the canopy bracket, then clip on the weight from the balancing kit until the shake stops. A remote that ignores you often has a flat battery, and if a fresh one doesn’t help, look at the chain by the light, the wall switch, and the slide switch on the motor that sets the direction. The jobs that need us begin where the loose screws end: a light-only box, a new switch or cable, a fan going up under a cathedral ceiling, or one that hums, smells hot or dims the lights. While we’re up the ladder, we also handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Crestview Hills',

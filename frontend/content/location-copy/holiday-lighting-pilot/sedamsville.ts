@@ -27,15 +27,15 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Sedamsville',
-        body: 'A small cottage hides nothing, so its trace along the eave and up the peak has to stay perfectly level with matched gaps. Front windows can be framed, a stoop railing spiraled, and a glowing wreath and garland hung beside the door. Two-family houses get treated as a single facade, never as halves that clash. Warm white looks crisp on these Italianate fronts, and full color is just as simple to do. Palette and focal points are your call. Our displays rely on commercial-grade bulbs, unlike bargain sets that tend to quit before Christmas.',
+        body: 'A small cottage hides nothing, so its trace along the eave and up the peak has to stay perfectly level with matched gaps. Front windows can be framed, a stoop railing spiraled, and a glowing wreath and garland hung beside the door. Two-family houses get treated as a single facade, never as halves that clash. Warm white looks crisp on these Italianate fronts, and full color is just as simple to do, so the palette and focal points are your call. Whichever you pick, our displays rely on commercial-grade bulbs, unlike bargain sets that tend to quit before Christmas.',
       },
       {
         title: 'Safe Holiday Light Installation in Sedamsville',
-        body: 'Sharp peaks over sloping sidewalks turn the ladder into the hazard here, and roof work stops being safe after ice forms. So our installers handle every climb, and we push residents to book in early autumn, because the calendar fills from November. Each job opens with a look at the cottage and a written quote, then a design, then installation. Fasteners are seated to hold through sleet and January storms, keeping that short eave trace level until removal day. Most homes are a single day, cottages included.',
+        body: 'Sharp peaks over sloping sidewalks turn the ladder into the hazard here, and roof work stops being safe after ice forms, so our installers handle every climb. Because the calendar fills from November, we push residents to book in early autumn. Each job opens with a look at the cottage and a written quote, then a design, then installation, and most homes, cottages included, are done in a single day. Fasteners are seated to hold through sleet and January storms, keeping that short eave trace level until removal day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Sedamsville',
-        body: 'NOAA puts the January low around Cincinnati near 23°F, so plugs and splices must carry cold ratings, and each outside cord feeds from a GFCI-guarded receptacle. Draw is shared between breakers. Where a cottage lacks a working exterior outlet, one can be fixed during that visit, quoted ahead. A tech returns mid-season if needed, and January removal is reserved when you book.',
+        body: 'NOAA puts the January low around Cincinnati near 23°F, so plugs and splices must carry cold ratings, and each outside cord feeds from a GFCI-guarded receptacle. The draw is shared between breakers so no single circuit carries the whole display. Where a cottage lacks a working exterior outlet, one can be fixed during that visit, quoted ahead. If something fails, a tech returns mid-season, and January removal is reserved when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Holiday Lighting',

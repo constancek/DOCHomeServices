@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'South of Summerside in Union Township, most holiday jobs we take are split-levels and ranches with an attached garage, where commercial-grade lights trace the eaves, the hedges and the drive without leaning on one garage plug. Census figures put the median home at 1973, and two of every three homes stand detached. Apartment buildings make up much of the rest, and there the property owner decides. We circle the house with you, test the exterior outlets and write a price before setting a ladder.',
+    'South of Summerside in Union Township, most holiday jobs we take are split-levels and ranches with an attached garage, where commercial-grade lights trace the eaves, the hedges and the drive without leaning on one garage plug. Census figures put the median home at 1973, and two of every three homes stand detached, which is where nearly all of that work happens. Apartment buildings make up much of the rest, and there the property owner decides what goes up. Before setting a ladder, we circle the house with you, test the exterior outlets and write a price.',
   commonIntro:
     'Split-levels, attached garages and driveways off Mount Carmel Tobasco Road describe most of the holiday requests we see. Owners in Mount Carmel usually name one of these four.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mount Carmel',
-        body: 'An attached-garage plug can’t carry eaves, hedges and a tree alone, so we split the display among several circuits, guard every outdoor run with GFCI and use weather-rated joints. If things go dark, try the GFCI reset button and look at the breaker before anything else. Retire any string with a cracked socket. Mid-season failures bring us back, and removal is dated at booking.',
+        body: 'An attached-garage plug can’t carry eaves, hedges and a tree alone, so we split the display among several circuits, guard every outdoor run with GFCI and use weather-rated joints. If things go dark, try the GFCI reset button and look at the breaker before anything else, and retire any string with a cracked socket rather than plugging it back in. Should something fail mid-season, we come back for it, and the removal date is set when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Holiday Lighting',

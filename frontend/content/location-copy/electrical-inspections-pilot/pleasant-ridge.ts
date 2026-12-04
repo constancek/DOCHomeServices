@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Start at the GFCI outlets. Kitchens, bathrooms, basements and outdoor spots usually have one, and a single tripped GFCI can knock out outlets further down the line. Reset it before calling anyone. A breaker that trips one time and stays on after you reset it is normal. A dead ceiling light is often the bulb. Call for an inspection when most outlets in a Pleasant Ridge house are two-prong, when the panel is a fuse box, or when extension cords are doing permanent duty. Flickering across several rooms, or buying a pre-war house, belongs on the list.',
+        body: 'Start at the GFCI outlets. Kitchens, bathrooms, basements and outdoor spots usually have one, and a single tripped GFCI can knock out outlets further down the line, so reset it before calling anyone. As for breakers, one that trips one time and stays on after you reset it is normal, and a dead ceiling light is often just the bulb. Call for an inspection when most outlets in a house in Pleasant Ridge are two-prong, when the panel is a fuse box, or when extension cords are doing permanent duty. Flickering across several rooms, or buying a pre-war house, belongs on that list too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Pleasant Ridge?',
@@ -36,7 +36,7 @@ export const pleasantRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Pleasant Ridge Homeowners and Landlords Call Us',
     whyParagraph:
-      'Owners and landlords split Pleasant Ridge close to evenly, and many own two-families with a unit on each floor. Our technicians are licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
+      'Owners and landlords split Pleasant Ridge close to evenly, and many own two-families with a unit on each floor. Whichever unit we walk into, the technician is licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a Pleasant Ridge electrical inspection cost?',

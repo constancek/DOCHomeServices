@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton has two kinds of houses, and a hot tub plays out differently in each. Census figures show over half were built after 2000 and about one in five before 1960. Either way the spa gets a 240-volt GFCI circuit of its own, a disconnect box the bather can see but not touch from the water, and bonded hardware. Old-town panels often need sorting first; newer ones usually have room. The maker’s install guide sets the breaker, and you approve a price before we pull any wire.',
+    'Walton has two kinds of houses, and a hot tub plays out differently in each. Census figures show over half were built after 2000 and about one in five before 1960. Old-town panels often need sorting first, while newer ones usually have room. Either way the spa gets a 240-volt GFCI circuit of its own, a disconnect box the bather can see but not touch from the water, and bonded hardware. The maker’s install guide sets the breaker, and you approve a price before we pull any wire.',
   commonIntro:
     'From the older blocks near Main Street to the subdivisions built since 2000, these four bring spa owners in Walton to us most often:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'Do older houses near Main Street in Walton need a panel upgrade for a spa?',
-        a: 'Some do, because their panels filled up long ago. Newer houses here usually have the room. We check space and capacity against the tub’s requirements before any work, explain the options plainly, and price an upgrade only when it’s needed.',
+        a: 'Some do, because their panels filled up long ago, while newer houses here usually still have the room. Since the answer changes from one house to the next, we check space and capacity against the tub’s requirements before any work, explain the options plainly, and price an upgrade only when it’s needed.',
       },
     ],
   },

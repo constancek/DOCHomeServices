@@ -10,7 +10,7 @@ export const ross: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Did the March flash flooding put silt into sewer lines around Ross?',
-      a: 'It may have. Storm water carries grit into laterals and mains, and the grit settles low and hardens while a thin stream still gets past, so the drains look normal until a houseful of guests or a laundry day overwhelms them. The camera shows a grey bed along the pipe floor, and jetting lifts it out.',
+      a: 'It may have. Storm water carries grit into laterals and mains, and the grit settles low and hardens while a thin stream still gets past, so the drains look normal until a houseful of guests or a laundry day overwhelms them. The camera shows a gray bed along the pipe floor, and jetting lifts it out.',
     },
     {
       q: 'Who is responsible for the main sewer under the road in Ross?',
@@ -29,7 +29,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Ross',
-        body: 'Most of the houses here went up after the Second World War, so their laterals are old enough for roots to have worked into the joints, and roots lead our list. Next is storm silt, which lies along the bottom of the pipe and narrows it without sealing it. Grease from years of dishwashing builds a skin on the pipe wall. A stretch that has settled lower than the rest pools water and gathers solids. Old pipe can split or cave in. Now and then the stoppage is in the county’s main, which is why the camera answers the question before anyone picks a fix.',
+        body: 'Most of the houses here went up after the Second World War, so their laterals are old enough for roots to have worked into the joints, and roots lead our list. Storm silt comes next, lying along the bottom of the pipe and narrowing it without sealing it, while grease from years of dishwashing builds a skin on the pipe wall. The pipe itself can be the problem too: a stretch that has settled lower than the rest pools water and gathers solids, and old pipe can split or cave in. Now and then the stoppage is in the county’s main, which is why the camera answers the question before anyone picks a fix.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Ross',
@@ -42,7 +42,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Households in Ross Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Digging is plumbing’s most oversold job. Our licensed plumbers play you the recording, point out whether the fault lies in your pipe or the county’s, split what needs replacing from what clears and settle the price first.',
+      'Digging is plumbing’s most oversold job, so our licensed plumbers start with proof: they play you the recording, point out whether the fault lies in your pipe or the county’s, split what needs replacing from what clears and settle the price first.',
     sharedFaqs: [
       {
         q: 'Sewage is coming up in my basement in Ross, so what do I do this minute?',

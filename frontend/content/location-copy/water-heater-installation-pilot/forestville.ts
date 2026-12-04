@@ -4,7 +4,7 @@ export const forestville: LocationServiceCopy = {
   localParagraph:
     'Replacing a water heater in Forestville depends on which half of the housing you live in. Census figures put the median build year at 1981, and the detached houses from the 1980s and 1990s usually have the tank in a garage or basement, an easy swap. More than a quarter of homes are in apartment buildings, some very large, where the heater sits in a tight closet. Either way we quote one price first, and if a new element would do, we’ll recommend that.',
   emergencyParagraph:
-    'With neighbors above or below, a leak can’t wait. Shut the cold inlet on the tank, then gas or breaker. Gas odor: walk out, no light switches, no relighting, and phone the gas company once clear. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill suffer most. Most swaps happen that day, weekends too.',
+    'With neighbors above or below, a leak can’t wait, so shut the cold inlet on the tank, then the gas or breaker. If you smell gas, walk out without touching light switches or relighting anything, and phone the gas company once you’re clear. If a carbon monoxide alarm sounds, get everyone out, since babies, older relatives and anyone ill suffer most. Most swaps happen that day, weekends too.',
   commonIntro:
     'Tank replacements in Forestville split between garage heaters in houses and closet units in apartment complexes. These are the usual signs:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Forestville',
-        body: 'Paying for a new water heater in Forestville can be spread out through financing. The credit answer comes back immediately, and there’s no charge for finishing payments early. The flat price is settled before the old tank is disconnected, so no one is left heating water on the stove. Landlords handling several units in the larger complexes can finance each replacement the same way. Ask at the quote.',
+        body: 'Paying for a new water heater in Forestville can be spread out through financing, with an immediate credit answer and no charge for finishing payments early. The flat price is settled before the old tank is disconnected, so no one is left heating water on the stove while the money gets sorted. Landlords handling several units in the larger complexes can finance each replacement the same way, and you can ask about it at the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Water Heater Installation',
     whyParagraph:
-      'From the houses near Anderson Center to the big apartment complexes, we replace tanks all over Forestville. Licensed, background-checked technicians, a flat price before work, and no overtime fees on weekends.',
+      'From the houses near Anderson Center to the big apartment complexes, we replace tanks all over Forestville. Every one is handled by licensed, background-checked technicians who give a flat price before work, with no overtime fees on weekends.',
     sharedFaqs: [
       {
         q: 'How is the price of a new water heater set in Forestville?',

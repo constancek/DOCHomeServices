@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Between Reading Road and Section Road, basement lighting in Roselawn means two kinds of building. The Census median for a home here is 1961, and about three in ten homes sit in three- and four-unit buildings, many sharing one basement for laundry and storage lockers. The houses usually have full basements finished after the fact, often under a drop ceiling and still on the first circuit. Close to two homes in three are rented. We look above the tiles, test the circuit, then quote.',
+    'Between Reading Road and Section Road, basement lighting in Roselawn means two kinds of building. The Census median for a home here is 1961, and about three in ten homes sit in three- and four-unit buildings, many of them sharing one basement for laundry and storage lockers. The houses usually have full basements that were finished after the fact, often under a drop ceiling and still running on the first circuit. Close to two homes in three are rented. In either kind of building, what sits above the ceiling decides the job, so we look above the tiles and test the circuit before we quote.',
   commonIntro:
     'In Roselawn, owners of houses and small buildings mostly ask about these four.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Roselawn',
-        body: 'Damp basements want fixtures carrying a damp-location label, and the run may need a GFCI breaker. A shared basement often hangs off one old circuit that also feeds the washers, so more lights can push it over. Our electrician checks the breaker panel, adds capacity where the load calls for it and tells you the figure first. Nothing gets added until you’ve seen that number.',
+        body: 'Damp basements want fixtures carrying a damp-location label, and the run may need a GFCI breaker. Power is the other concern, because a shared basement often hangs off one old circuit that also feeds the washers, so more lights can push it over. Our electrician checks the breaker panel, adds capacity where the load calls for it and tells you the figure first. Nothing gets added until you’ve seen that number.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Basement Lighting',

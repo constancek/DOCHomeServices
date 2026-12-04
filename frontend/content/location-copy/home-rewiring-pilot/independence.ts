@@ -31,7 +31,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Independence',
-        body: 'Most jobs we price in Independence are partial ones. One failing run, a kitchen that’s outgrown its circuits or a handful of outlets to swap is targeted work. A full rewire gets quoted only when testing turns up tired original wire or aluminum on most circuits, and even then it sits beside the partial price so you can compare. Before calling, press reset on the GFCI outlets in the kitchen, baths, garage and outdoors, because one popped GFCI can take out others downstream. If a breaker goes back on and stays on, it may simply have been overloaded.',
+        body: 'Most jobs we price in Independence are partial ones. One failing run, a kitchen that’s outgrown its circuits or a handful of outlets to swap is targeted work. A full rewire gets quoted only when testing turns up tired original wire or aluminum on most circuits, and even then it sits beside the partial price so you can compare. A few problems that sound like wiring trouble have a quicker cause, so before calling, press reset on the GFCI outlets in the kitchen, baths, garage and outdoors, because one popped GFCI can take out others downstream. If a breaker goes back on and stays on, it may simply have been overloaded.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Independence',
@@ -44,7 +44,7 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price for rewiring set in Independence?',
-        a: 'You get one flat number after testing. Square footage, the count of circuits being changed, how much finished drywall sits between us and the wiring, and any panel work set it. A partial job in a newer house is usually modest. Nothing proceeds until you say yes.',
+        a: 'You get one flat number after testing. Square footage, the count of circuits being changed, how much finished drywall sits between us and the wiring, and any panel work set it, so a partial job in a newer house is usually modest. Nothing proceeds until you say yes.',
       },
       {
         q: 'Will my family have to leave home during rewiring in Independence?',

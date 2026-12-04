@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a disconnection repair cost in Ross?',
-        a: 'Mostly on what failed. A single meter socket is a modest bill; a whole service rebuilt after storm or flood damage is much larger. After we diagnose it, you approve one flat written figure before we begin, and the utility charges whatever it charges separately. Homeowners who qualify can finance.',
+        a: 'The cost depends mostly on what failed. A single meter socket is a modest bill, while a whole service rebuilt after storm or flood damage is much larger. After we diagnose it, you approve one flat written figure before we begin, and the utility charges whatever it charges separately. Homeowners who qualify can finance.',
       },
       {
         q: 'How long will a house in Ross be without power?',

@@ -4,7 +4,7 @@ export const wilder: LocationServiceCopy = {
   localParagraph:
     'Census figures show 69.4% of homes in Wilder were built from 1980 to 1999, so a lot of heaters here are reaching the end of their run at once. And 59.1% of homes are in buildings of five or more units, though most households own, so the typical job is an owner replacing the heater in a closet or utility room. That is usually a straight swap, with care taken over the space and the floor below. If a thermostat or element is the only problem, we repair it instead.',
   emergencyParagraph:
-    'A leaking tank above another unit must be shut off fast: cold-water valve on top, then gas or breaker. Gas smell? Get outside, leave the switches, call the gas company. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill need hot water most. Same-day swaps on most calls, weekends included.',
+    'A leaking tank above another unit must be shut off fast, starting with the cold-water valve on top and then the gas or the breaker. If you smell gas, get outside without touching the switches and call the gas company from there, and if a carbon monoxide alarm sounds, get everyone out of the house. Babies, older relatives and anyone ill need hot water most, which is why most calls get a same-day swap, weekends included.',
   commonIntro:
     'In Wilder, most new water heaters replace tanks from the 1980s and 1990s. These are the usual signs:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Wilder',
-        body: 'Choose by the people in the home, the bathrooms and how much hot water is used at the busiest time, rather than copying the old tank. We keep the same fuel, gas or electric, and on gas installs check the line and the vent. In a closet we measure the space and the doorway before ordering. Plumbing work in Kentucky is inspected by the state, and we pull the permit. Tankless comes up now and then; we’ll only suggest it where it fits. We take the old heater away.',
+        body: 'Choose by the people in the home, the bathrooms and how much hot water is used at the busiest time, rather than copying the old tank. We keep the same fuel, gas or electric, and on gas installs check the line and the vent, while in a closet we measure the space and the doorway before ordering. Plumbing work in Kentucky is inspected by the state, and we pull the permit. Tankless comes up now and then, though we’ll only suggest it where it fits. Either way, we take the old heater away.',
       },
       {
         title: 'Financing a New Water Heater in Wilder',
-        body: 'Financing is available on new water heaters in Wilder. Approval comes with an instant credit decision, and early payoff carries no prepayment penalties. The flat-rate price is approved before any work begins, so a tank that failed in a closet upstairs can be swapped right away instead of waiting for the budget to catch up. We’ll go through it on the visit.',
+        body: 'Financing is available on new water heaters in Wilder, with an instant credit decision and no prepayment penalties if you pay it off early. The flat-rate price is still approved before any work begins, and paying over time means a tank that failed in a closet upstairs can be swapped right away instead of waiting for the budget to catch up. We’ll go through the terms with you on the visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Choose Us for Water Heater Installation',

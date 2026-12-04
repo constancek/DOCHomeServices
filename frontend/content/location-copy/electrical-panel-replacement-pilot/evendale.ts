@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Evendale is a single-family house owned by the family in it, and most were built between 1960 and 1999, Census figures show. Wiring that age is usually sound, so calls are rarely about fuses. More often the panel has no room for a car charger, hot tub, heat pump or addition, or a breaker keeps tripping. We check the panel, breakers, feed wiring and meter base. If it only needs a breaker, we say so, and the price is fixed before removal.',
+    'Nearly every home in Evendale is a single-family house owned by the family in it, and most were built between 1960 and 1999, Census figures show. Wiring that age is usually sound, so calls are rarely about fuses. More often the panel has no room for a car charger, hot tub, heat pump or addition, or a breaker keeps tripping. To find which it is, we check the panel, breakers, feed wiring and meter base. If it only needs a breaker, we say so, and either way the price is fixed before anything is removed.',
   emergencyParagraph:
-    'A burning smell, heat or smoke at the panel means call us today. So does a breaker that snaps off again, or a panel Mill Creek water has reached, which nobody should touch. Flip a breaker only if everything around it is dry. If there’s fire, get out and call 911. Most calls are same day, weekends too.',
+    'A burning smell, heat or smoke at the panel means call us today. So does a breaker that snaps off again, or a panel that Mill Creek water has reached, which nobody should touch. Flip a breaker only if everything around it is dry, and if there’s fire, get out and call 911. Most calls are seen same day, weekends too.',
   commonIntro:
     'In the 1980s and 1990s houses that make up most of Evendale, these are the panel problems owners usually call about:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Evendale',
-        body: 'For a house built in the 1980s or 1990s, a new panel is mostly about room. It opens slots for the charger, the hot tub, a heat pump or the addition, and none of them has to share a circuit that trips at dinner. A label goes on every breaker, so the next project starts without a flashlight and guesswork. Fresh breakers trip when they should and not because they’re worn. And buyers bring home inspectors who always look in the panel, so a new one is a plus when you list the house.',
+        body: 'For a house built in the 1980s or 1990s, a new panel is mostly about room. It opens slots for the charger, the hot tub, a heat pump or the addition, so none of them has to share a circuit that trips at dinner. A label goes on every breaker, so the next project starts without a flashlight and guesswork, and fresh breakers trip when they should and not because they’re worn. The benefit carries over to resale as well, because buyers bring home inspectors who always look in the panel, and a new one is a plus when you list the house.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Evendale',
-        body: 'Houses in the village are young enough that the panel is often worth keeping. A breaker that has gone weak, a lug that ran hot, or a single circuit with a fault gets fixed in place. Replacement comes up when every slot is taken, when we find scorching behind the cover, or when the maker stopped supplying parts. The quote shows the repair and the new panel side by side. Before booking, give the tripped breaker one firm reset. Also look for a GFCI outlet that has popped in a bathroom, the kitchen, the garage or outdoors, because one of those can leave other outlets dead.',
+        body: 'Houses in the village are young enough that the panel is often worth keeping. A breaker that has gone weak, a lug that ran hot, or a single circuit with a fault gets fixed in place. Replacement comes up when every slot is taken, when we find scorching behind the cover, or when the maker stopped supplying parts. The quote shows the repair and the new panel side by side. A quick check before booking sometimes finds the cause: give the tripped breaker one firm reset, and look for a GFCI outlet that has popped in a bathroom, the kitchen, the garage or outdoors, because one of those can leave other outlets dead.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Evendale',
-        body: 'Capacity gets worked out from the loads in the house today and the project you have in mind, a charger or a heat pump, say. The old panel’s size isn’t the starting point. A tired meter base or service line adds to the job, and we flag that early. Duke Energy Ohio cuts and restores power, since the meter is theirs. Electrical permits here go through The Inspection Bureau, Inc., and we file and meet the inspector.',
+        body: 'We work out capacity from the loads in the house today and the project you have in mind, a charger or a heat pump, say, rather than starting from the old panel’s size. A tired meter base or service line adds to the job, so we flag that early. Because the meter belongs to Duke Energy Ohio, they cut and restore the power. Electrical permits here go through The Inspection Bureau, Inc., and we file them and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Before a bigger project, most owners call us from Evendale to make room in the panel. Each electrician we send is licensed and insured and has passed a background check and drug test, and the flat price comes first.',
+      'In Evendale, most owners call us when a bigger project needs room in the panel. Every electrician we send for that work is licensed and insured and has passed a background check and drug test, and you see the flat price before the panel is touched.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace an electrical panel in Evendale?',

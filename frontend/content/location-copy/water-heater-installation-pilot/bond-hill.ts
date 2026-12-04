@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Most tanks we replace in Bond Hill are in houses from the first half of the last century. By Census figures, 44.5% of homes predate 1940 and another 28.7% date from 1940 to 1959, so a heater usually means a basement, an aging vent and gas pipe that has been in place for decades. Plenty of doubles and small buildings have a tank per unit. Owners and landlords both call us, and if a repair is enough, that’s what we recommend.',
   emergencyParagraph:
-    'Leaking tank: the valve on its cold supply first, then the gas or the breaker. Gas in the air: step outside, no switches, no relighting, and call the gas company from the street. Carbon monoxide alarm: everybody leaves. Infants and older family members have the hardest time without hot water. Most tanks are replaced same day, weekends too.',
+    'A leaking tank needs the valve on its cold supply closed first, then the gas or the breaker. If there’s gas in the air, step outside, leave switches alone, relight nothing, and call the gas company from the street. Everybody leaves when a carbon monoxide alarm sounds. Infants and older family members have the hardest time without hot water, and most tanks are replaced the same day, weekends too.',
   commonIntro:
     'Across Bond Hill’s houses, doubles and small apartment buildings, these signs come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Bond Hill',
-        body: 'Pick the size by people and bathrooms and by the busiest hour for hot water, not by the old label. Gas service is common in Bond Hill, so most houses stick with gas; electric homes stay electric unless there’s good reason to switch. Older chimneys don’t always suit a new heater, which is why vent and gas line get checked before we quote. The permit is handled through the City of Cincinnati Department of Buildings & Inspections, and we pull it on your behalf. We take the old tank when we leave.',
+        body: 'Size the new heater by the people, the bathrooms and the busiest hour for hot water rather than by what the old label says. Gas service is common in Bond Hill, so most houses stay on gas, and electric homes stay electric unless there’s good reason to switch. A new heater doesn’t always suit an older chimney, so we check the vent and gas line before quoting. We pull the permit on your behalf through the City of Cincinnati Department of Buildings & Inspections, and the old tank leaves with us.',
       },
       {
         title: 'Financing a New Water Heater in Bond Hill',
@@ -42,11 +42,11 @@ export const bondHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Water Heater Installation',
     whyParagraph:
-      'From Bella Vista Street to the doubles off Paddock Road, we know the basements of Bond Hill. Licensed, insured, background-checked technicians, a flat price approved before work, and a family business since 1993.',
+      'From Bella Vista Street to the doubles off Paddock Road, we know the basements of Bond Hill. We send licensed, insured and background-checked technicians, you approve a flat price before work, and the business has stayed in the family since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Bond Hill?',
-        a: 'Mostly it rests on the type of tank, gas or electric, the vent work and how the old heater gets out. A basement swap with a chimney hookup is more work than a garage install. One flat price, approved by you before we start, and weekends cost no more.',
+        a: 'It rests mostly on the type of tank, gas or electric, the vent work and how the old heater gets out. Swapping a basement tank with a chimney hookup takes more work than a garage install. You approve one flat price before we start, and weekends cost no more.',
       },
       {
         q: 'Should a water heater in Bond Hill be repaired or replaced?',

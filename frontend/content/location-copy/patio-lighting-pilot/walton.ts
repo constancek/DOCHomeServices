@@ -12,11 +12,11 @@ export const walton: LocationServiceCopy = {
     },
     {
       q: 'We rent a house in Walton. Who arranges new patio lights?',
-      a: 'The owner does, because permanent wiring changes the house and needs their go-ahead, and the owner or manager books and approves the job. If a porch or patio light they supplied stops working, report it to them in writing so it gets fixed.',
+      a: 'The owner does. Permanent wiring changes the house, so it needs their go-ahead, and the owner or manager is the one who books and approves the job. If a porch or patio light they supplied stops working, report it to them in writing so there’s a record of the request and it gets fixed.',
     },
     {
       q: 'Can an older front porch near the town center in Walton get better lighting?',
-      a: 'Yes. Porches on the older houses near South Main often have one ceiling fixture on aging wiring, and a few have none. A porch roof means a damp-rated fixture is the right call. We check the circuit we’d tie into, add an indoor switch if you want it, and price everything first.',
+      a: 'Yes. Porches on the older houses near South Main often have one ceiling fixture on aging wiring, and a few have none. Because the porch roof keeps rain off, a damp-rated fixture is the right call there. We check the circuit we’d tie into, add an indoor switch if you want it, and price everything first.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const walton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to light a patio in Walton?',
-        a: 'The fixtures set part of it. After that it comes down to whether a live outdoor receptacle sits near the patio, how far a new circuit must travel, and whether you want an indoor switch. Once we’ve seen the space you approve a flat-rate quote, and qualifying homeowners can finance.',
+        a: 'The fixtures set part of it, and the rest comes down to the wiring: whether a live outdoor receptacle sits near the patio, how far a new circuit must travel, and whether you want an indoor switch. Once we’ve seen the space you approve a flat-rate quote, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does it take to put in patio lights in Walton?',

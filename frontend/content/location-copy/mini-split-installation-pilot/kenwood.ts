@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Kenwood',
-        body: 'Ductless work in Kenwood can be financed. Lenders give a credit answer on the spot, and you’re free to pay the balance off early with no charge for doing it. Since the flat price is signed before work starts, the loan amount is known before the first hole. Landlords with several rented condos or houses can roll all of them into one financed job and one schedule.',
+        body: 'Ductless work in Kenwood can be financed, and the terms are simple: lenders give a credit answer on the spot, and you’re free to pay the balance off early with no charge for doing it. Because the flat price is signed before work starts, the loan amount is known before the first hole goes through the wall. Landlords with several rented condos or houses can roll all of them into one financed job and one schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Mini-Split Installation',
@@ -48,7 +48,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How long does a mini-split install take in Kenwood?',
-        a: 'A single-zone install is usually wrapped up in a day. Multi-zone takes longer, depending on the number of heads and how the line sets reach them. Condos can add a step if the association wants to approve placement first. We give you dates with the quote.',
+        a: 'A single-zone install is usually wrapped up in a day. Multi-zone work takes longer, and how much longer depends on the number of heads and how far the line sets have to run to reach them. In a condo there can be one more step, because the association may want to approve placement before we start. Either way, we give you dates along with the quote.',
       },
       {
         q: 'Do mini-splits work as heat in Kenwood?',

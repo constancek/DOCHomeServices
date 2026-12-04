@@ -28,11 +28,11 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in the West End',
-        body: 'The GFCI is the outlet with two buttons on its face, and code wants that protection beside kitchen sinks, in bathrooms, basements and garages, and outside. It keeps measuring current going out and current coming back, and the moment the two disagree, it assumes the gap is passing through somebody and shuts the power off. It can’t sense water; water just causes most of those gaps. In the West End, older kitchens, rowhouse basements and back-yard outlets are where we find it missing. In studios and one-bedroom units, USB outlets by the bed earn their keep.',
+        body: 'The GFCI is the outlet with two buttons on its face, and code wants that protection beside kitchen sinks, in bathrooms, basements and garages, and outside. It keeps measuring current going out and current coming back, and the moment the two disagree, it assumes the gap is passing through somebody and shuts the power off. It can’t sense water; water just causes most of those gaps. In the West End, older kitchens, rowhouse basements and back-yard outlets are where we find it missing. While we are adding that protection in studios and one-bedroom units, USB outlets by the bed earn their keep too.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in the West End',
-        body: 'A tenant in the West End can often save a visit before filing a repair request for a dead outlet. Push reset on every GFCI in the unit, since the one in the bathroom or by the kitchen sink may feed a bedroom. If the unit has a breaker panel, look for a handle out of line and set it back once. Flip the wall switches too, because one may run that receptacle. USB ports or a smart switch are comforts, not cures. Heat, buzzing, a scorch mark or sparks, or a breaker that won’t latch, goes to the landlord and then to us.',
+        body: 'A tenant in the West End can often save a visit before filing a repair request for a dead outlet. Push reset on every GFCI in the unit, since the one in the bathroom or by the kitchen sink may feed a bedroom. If the unit has a breaker panel, look for a handle out of line and set it back once. Flip the wall switches too, because one may run that receptacle. If none of that brings it back, swapping in USB ports or a smart switch won’t fix it, since those are comforts, not cures. Heat, buzzing, a scorch mark or sparks, or a breaker that won’t latch, goes to the landlord and then to us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in the West End',
@@ -45,7 +45,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an owner pay for outlet work in the West End?',
-        a: 'After testing, the owner receives one flat figure to approve before anything starts. The number of devices, GFCI or USB versions, and any rowhouse wiring or panel work make up the total. Financing helps with bigger jobs, and overtime never shows up on the bill.',
+        a: 'After testing, the owner receives one flat figure to approve before anything starts. The total is made up of the number of devices, whether they’re GFCI or USB versions, and any rowhouse wiring or panel work the job turns up. Financing helps with bigger jobs, and overtime never shows up on the bill.',
       },
       {
         q: 'What is a GFCI outlet protecting tenants from in the West End?',
@@ -53,7 +53,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'Can a handyman replace outlets in a rental in the West End?',
-        a: 'An outlet in an old rowhouse may sit on a circuit with no ground, brittle wire or a neighbor’s load on it, and code decides what can go there. A licensed electrician works that out and tests every device, which protects both the tenant and the owner.',
+        a: 'It should be a licensed electrician, because an outlet in an old rowhouse may sit on a circuit with no ground, brittle wire or a neighbor’s load on it, and code decides what can go there. A licensed electrician works that out and tests every device, which protects both the tenant and the owner.',
       },
     ],
   },

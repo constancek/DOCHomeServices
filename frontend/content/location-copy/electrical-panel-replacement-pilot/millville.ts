@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'Houses in Millville tend to be older than they look from US 27. Census figures put the median at 1958, with about a quarter built by 1939, so screw-in fuses and small first breaker panels still turn up. Half of households heat electrically, a heavy load for that equipment. After the March 2026 flash flood on Indian Creek, some panels also sat in wet basements. We test breakers, feeders and the meter socket first, say so if a repair covers it, and set the price before anything comes out.',
   emergencyParagraph:
-    'Burning odors, a panel too hot to touch, crackling, sparks, black streaks, or a breaker that flips off after reset mean call us. A panel water has touched stays untouched. Throw a breaker only while dry, and never one that’s hot. Smoke or flames mean get out and phone 911. Most calls are seen same day, weekends included.',
+    'Burning odors, a panel too hot to touch, crackling, sparks, black streaks, or a breaker that flips off after reset all mean call us. Until we arrive, leave alone any panel water has touched, and throw a breaker only while you’re dry and never one that’s hot. If there’s smoke or flames, get out and phone 911. Most calls are seen same day, weekends included.',
   commonIntro:
     'In the older single-family houses of Millville, here is what owners usually notice first:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Millville',
-        body: 'The biggest gain goes to older houses around Millville, which can then carry electric heat, central air, a range and a dryer at once, each on its own circuit, so starting one no longer trips another. Breakers take over from fuses, meaning a reset handle instead of a spare fuse kept in a drawer. We write up every circuit on the door. There’s room left over for a car charger, a heat pump or a shop out back. At sale time, a buyer’s inspector opens the panel, so a modern one is one less item to haggle over.',
+        body: 'The biggest gain goes to older houses around Millville, which can then carry electric heat, central air, a range and a dryer at once, each on its own circuit, so starting one no longer trips another. Breakers take over from fuses, meaning a reset handle instead of a spare fuse kept in a drawer, and we write up every circuit on the door so you know which handle is which. There’s room left over for a car charger, a heat pump or a shop out back. At sale time, a buyer’s inspector opens the panel, so a modern one is one less item to haggle over.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Millville',
-        body: 'Whatever the test shows sets the answer here, whatever the deed says. If a single breaker has died, one lug has worked loose and cooked its insulation, or one circuit misbehaves, that part gets fixed and your existing panel keeps working. Screw-in fuses, no free positions, heat-blackened bus bars, or a model whose parts went out of production years ago push it toward a full swap. Both numbers land on one quote. Two quick checks come first. Snap the tripped handle hard off and then on, and press reset on GFCI outlets near sinks, in the garage and outside, since one tripped GFCI can silence outlets in other rooms.',
+        body: 'The test result sets the answer here, not the date on the deed. If a single breaker has died, one lug has worked loose and cooked its insulation, or one circuit misbehaves, that part gets fixed and your existing panel keeps working. Screw-in fuses, no free positions, heat-blackened bus bars, or a model whose parts went out of production years ago push it toward a full swap, and when both are possible, both numbers land on one quote. Two quick checks come first, before anyone opens the panel. Snap the tripped handle hard off and then on, and press reset on GFCI outlets near sinks, in the garage and outside, since one tripped GFCI can silence outlets in other rooms.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Millville',
@@ -46,7 +46,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Houses near Indian Creek and along Ross Hanover Road make up much of our panel work out here. Our technicians are licensed, insured and drug tested, you approve a flat price first, and if it isn’t right, you don’t pay.',
+      'Houses near Indian Creek and along Ross Hanover Road make up much of our panel work out here, and the technicians we send to them are licensed, insured and drug tested. You approve a flat price first, and if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in Millville?',

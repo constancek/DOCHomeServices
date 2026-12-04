@@ -26,11 +26,11 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Highland Heights',
-        body: 'In attached garages around Highland Heights, our usual layout pairs LED strip lights or low-profile panels with a bench lamp and a motion-sensing fixture where grocery bags come in from the car. Next to the 1980s incandescent globes they replace, diodes put out more light for the current, stay cool and seldom burn out. Housings certified for cold belong in any unheated garage, since NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F. If a fixture goes dark, try another bulb, flip the switch, look at the breaker and press reset on a tripped GFCI outlet.',
+        body: 'In attached garages around Highland Heights, our usual layout pairs LED strip lights or low-profile panels with a bench lamp and a motion-sensing fixture where grocery bags come in from the car. Next to the 1980s incandescent globes they replace, diodes put out more light for the current, stay cool and seldom burn out. Housings certified for cold belong in any unheated garage, since NOAA’s 1991 to 2020 normals put the January low at CVG near 23°F. Should one of these fixtures ever go dark, try another bulb, flip the switch, look at the breaker and press reset on a tripped GFCI outlet before anything else.',
       },
       {
         title: 'Garage Lighting Layouts in Highland Heights',
-        body: 'One lamp means your body sits between light and work, so spreading fixtures across the ceiling wins. We plan spots from your habits in the garage and the wiring already there, lighting the parking bay, the bench and the storage wall each on its own. Good coverage keeps tools, cords and gym gear visible and shows the step up into the laundry room or kitchen, so stumbles drop off. Everything gets connected and tested to electrical safety standards, and jobs like this here usually take a few hours.',
+        body: 'With one lamp in the middle of the ceiling, your body sits between the light and the work, so spreading fixtures across the ceiling wins. We plan spots from your habits in the garage and the wiring already there, lighting the parking bay, the bench and the storage wall each on its own. Good coverage keeps tools, cords and gym gear visible and shows the step up into the laundry room or kitchen, so stumbles drop off. Everything gets connected and tested to electrical safety standards, and a job like this in Highland Heights usually takes a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Highland Heights',

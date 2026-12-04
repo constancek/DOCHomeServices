@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Spa wiring in Forest Park is a single 240-volt circuit run for the tub and nothing else, with GFCI protection, a shutoff mounted where the bather sees it but can’t touch it from the water, and bonded hardware around the tub. Census figures show the median house went up in 1969, and well over half were built in the 1960s and 1970s. A box from that stretch may already be full, so that gets solved first. We compare it to the spa’s requirements and quote before conduit goes in.',
+    'Spa wiring in Forest Park is a single 240-volt circuit run for the tub and nothing else, with GFCI protection, a shutoff mounted where the bather sees it but can’t touch it from the water, and bonded hardware around the tub. Census figures show the median house went up in 1969, and well over half were built in the 1960s and 1970s. A box from that stretch may already be full, so the panel gets solved first: we compare it to the spa’s requirements and quote before any conduit goes in.',
   commonIntro:
     'Forest Park was mostly built out in the 1960s and 1970s, and in those houses and the city’s townhouses, these four problems usually start a spa job.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const forestPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'A spa puts water beside a heavy electrical load, so we treat the job as safety work in Forest Park. The breaker box gets checked first. The GFCI circuit, shutoff and bonding follow, to code and at a settled price.',
+      'A spa puts water beside a heavy electrical load, so we treat the job as safety work in Forest Park. The breaker box gets checked first to see what it can carry, and only then do the GFCI circuit, shutoff and bonding follow, all to code and at a settled price.',
     sharedFaqs: [
       {
         q: 'What goes into the cost of hot tub wiring in Forest Park?',

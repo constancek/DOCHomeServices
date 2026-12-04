@@ -8,7 +8,7 @@ export const northside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Water got into our basement in Northside. Can the heater just be serviced?',
-      a: 'Get it checked for repair first. Burner parts or electric controls that sat in water shouldn’t be fired or relit until a technician has been. Some homes near Kirby and Virginia Avenues flooded in June 2019. If yours did and the heater still runs, book a repair visit and we’ll tell you if it’s safe.',
+      a: 'Get it checked for repair first, because burner parts or electric controls that sat in water shouldn’t be fired or relit until a technician has been. That applies in Northside, where some homes near Kirby and Virginia Avenues flooded in June 2019. If yours did and the heater still runs, book a repair visit and we’ll tell you if it’s safe.',
     },
     {
       q: 'Renting half a double in Northside, who arranges water heater upkeep?',
@@ -27,7 +27,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Northside',
-        body: 'In Northside we start at the drain cock, running the tank out until the water stops clouding. What comes out is mineral silt; all water sheds it as it heats, and it beds down right where the flame hits. The anode rod is next. It’s a sacrificial rod, there to be eaten first, and if little is left we name a price for a fresh one. The pressure relief valve gets lifted and released, its pipe traced to the floor. On gas, burner, pilot, flue and fitting; on electric, both elements and their thermostats. Old drain cocks are coaxed, never forced. Parts wait for your yes.',
+        body: 'In Northside we start at the drain cock, running the tank out until the water stops clouding. What comes out is mineral silt; all water sheds it as it heats, and it beds down right where the flame hits, so flushing it clears the bottom of the tank. The anode rod is next. It’s a sacrificial rod, there to be eaten first so the tank isn’t, and if little is left we name a price for a fresh one. Then the pressure relief valve gets lifted and released, and its pipe is traced to the floor. The heat source comes after that: on gas we check burner, pilot, flue and fitting, and on electric both elements and their thermostats. Old drain cocks are coaxed, never forced, and any parts wait for your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Northside',
-        body: 'Tanks: drained, flushed and the anode inspected. Tankless: no silt to flush, but scale builds in the heat exchanger, so we circulate a descaling solution through it and clear the strainer on the water inlet. Gas service is widespread in Northside, which means plenty of burner and flue checks; electric units have elements and thermostats tested. Weigh tankless when this tank finally goes, not before.',
+        body: 'On a tank, we drain and flush it and inspect the anode. A tankless unit has no silt to flush, but scale builds in its heat exchanger, so we circulate a descaling solution through it and clear the strainer on the water inlet. Gas service is widespread in Northside, which means plenty of burner and flue checks, while electric units have their elements and thermostats tested. If tankless appeals to you, weigh it when this tank finally goes, not before.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Book Water Heater Maintenance With Us',
@@ -48,7 +48,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Should a water heater really be serviced yearly?',
-        a: 'Yes, for most houses in Northside. A tank that starts to pop or grumble mid-year deserves an earlier visit, since the mineral bed is growing. A steady record of service also makes the repair-or-replace call easier when it eventually comes.',
+        a: 'Yes, for most houses in Northside, since a yearly visit keeps the mineral bed on the tank floor in check. A tank that starts to pop or grumble mid-year deserves an earlier visit, because that noise means the bed is growing. A steady record of service also makes the repair-or-replace call easier when it eventually comes.',
       },
       {
         q: 'Can I flush the tank myself between visits?',

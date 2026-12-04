@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Four out of five households in Miamitown rent, Census figures show, and most homes are apartments in buildings of five units or more, so new furnaces are mostly a landlord’s purchase. Electricity heats 67.4% of homes, a number that includes heat pumps and baseboard, and apartment units often have a closet air handler. About a third of homes were built in 1939 or earlier; those older houses keep the furnace in a basement. The owner approves our price before work, and a repair gets quoted when that’s enough.',
   emergencyParagraph:
-    'Miamitown sees about 100 freezing nights a year, and many older residents live alone. If you smell gas, leave the switches and pilot alone and call the gas company outdoors. When the carbon monoxide alarm sounds, get out first. A cracked heat exchanger stays off. Most calls get a same-day replacement, weekends too, if your size is stocked.',
+    'Miamitown sees about 100 freezing nights a year, and many older residents live alone, so a furnace that quits on one of those nights can leave someone in the cold. If you smell gas, leave the switches and pilot alone and call the gas company from outdoors; when the carbon monoxide alarm sounds, get out first. A cracked heat exchanger stays off. If your size is stocked, most calls get a same-day replacement, weekends too.',
   commonIntro:
     'Closet units in rentals and old basement furnaces make up most of the work in Miamitown, and these are the warning signs:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'Can a furnace in Miamitown be restarted after a flood?',
-      a: 'No. A furnace that had river water in its burners, controls or blower should be replaced, not dried out and switched back on, and wet ductwork needs looking at too. The Great Miami has reached homes east of Front Street before. We check what got wet and price the new furnace from there.',
+      a: 'No. A furnace that had river water in its burners, controls or blower should be replaced, not dried out and switched back on, and wet ductwork needs looking at too. The risk is real here, since the Great Miami has reached homes east of Front Street before. We check what got wet and price the new furnace from there.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Miamitown, and When a Repair Will Do',
-        body: 'We judge the unit, not the address. A furnace that’s still fairly new and lost one part, say a control board or blower motor, gets a repair price and that’s all. A new one is worth it once the heat exchanger cracks, because carbon monoxide can slip through and the unit stays shut off; also after a winter of breakdowns, when parts are discontinued, when rooms stay cold through repairs, or when the Great Miami put water in it. Owners sometimes replace in the fall rather than lose heat on a tenant in January. The owner gets both prices and makes the call.',
+        body: 'We judge the unit, not the address. A furnace that’s still fairly new and lost one part, say a control board or blower motor, gets a repair price and that’s all. A new one is worth it once the heat exchanger cracks, because carbon monoxide can slip through and the unit stays shut off. Replacement also makes sense after a winter of breakdowns, when parts are discontinued, when rooms stay cold through repairs, or when the Great Miami put water in it. Owners sometimes replace in the fall rather than lose heat on a tenant in January. Either way, the owner gets both prices and makes the call.',
       },
       {
         title: 'Choosing the Right New Furnace in Miamitown',
@@ -37,7 +37,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Miamitown',
-        body: 'An owner can finance a new furnace in Miamitown. The credit decision is immediate on approval, and paying the balance off sooner costs nothing extra. Because the flat price is signed before work starts, a furnace that dies during a freeze gets replaced now instead of after the money comes together. A landlord facing several tired units in one building can finance each of them.',
+        body: 'An owner can finance a new furnace in Miamitown, with an immediate credit decision on approval and nothing extra for paying the balance off sooner. Because the flat price is signed before work starts, a furnace that dies during a freeze gets replaced now instead of after the money comes together. A landlord facing several tired units in one building can finance each of them on the same terms.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Furnace Installation',

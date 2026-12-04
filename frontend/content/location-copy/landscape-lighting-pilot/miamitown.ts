@@ -27,7 +27,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Miamitown',
-        body: 'Around apartment blocks here, path lights and step lights do the heavy lifting, since the point is getting residents from car to door with no stumbles, and plenty of them live alone. A well light at a trunk and one spotlight on the building face add curb appeal for little money. Wall-mounted heads suit a walk that hugs a foundation. Every lamp we fit is LED, so the far end of a long cable stays bright on a trickle of current. Owners usually pick a photocell for automatic dusk switching, plus a timer or extra zones. When it all goes dark, try the GFCI reset, the breaker and the timer.',
+        body: 'Around apartment blocks here, path lights and step lights do the heavy lifting, since the point is getting residents from car to door with no stumbles, and plenty of them live alone. A well light at a trunk and one spotlight on the building face add curb appeal for little money, and wall-mounted heads suit a walk that hugs a foundation. Every lamp we fit is LED, so the far end of a long cable stays bright on a trickle of current. Owners usually pick a photocell for automatic dusk switching, plus a timer or extra zones. If the whole system goes dark one night, try the GFCI reset, the breaker and the timer first.',
       },
       {
         title: 'Landscape Lighting Design in Miamitown',

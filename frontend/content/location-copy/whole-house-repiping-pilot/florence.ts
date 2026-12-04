@@ -27,7 +27,7 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Florence',
-        body: 'In Florence, landlords and condo boards mostly want the water damage to stop. A single failing network can soak a ceiling below, trigger call after call and keep units empty during cleanup. Replacing it ends that cycle. Inside mid-century houses where threaded steel may linger inside walls, fresh lines restore strong flow at each fixture and flush out orange tint. We install PEX or copper sized to the building’s real demand, so a far bathroom runs as well as one beside the main shutoff. Buyers and incoming tenants also read upgraded plumbing as a plus.',
+        body: 'In Florence, landlords and condo boards mostly want the water damage to stop. A single failing network can soak a ceiling below, trigger call after call and keep units empty during cleanup, and replacing it ends that cycle. Inside mid-century houses, where threaded steel may linger inside walls, fresh lines also restore strong flow at each fixture and flush out orange tint. We install PEX or copper sized to the building’s real demand, so a far bathroom runs as well as one beside the main shutoff. The work keeps paying after it’s done, since buyers and incoming tenants read upgraded plumbing as a plus.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Florence',
@@ -52,7 +52,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'How do you price a repipe in Florence?',
-        a: 'Building size, how many fixtures draw supply and PEX versus copper decide it. Following our survey, owners receive a paper figure and approve it before crews begin. Nobody can fairly price repiping by phone. Financing remains an option.',
+        a: 'Building size, how many fixtures draw supply and PEX versus copper decide it, which is why nobody can fairly price repiping by phone. Following our survey, owners receive a paper figure and approve it before crews begin, and financing remains an option.',
       },
     ],
   },

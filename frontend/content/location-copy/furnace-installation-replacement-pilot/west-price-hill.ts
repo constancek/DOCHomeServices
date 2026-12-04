@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'In West Price Hill, the typical new furnace goes into the basement of a detached house built between 1940 and 1969; Census figures put 48.1% of homes in those decades. Those swaps tend to be clean, with venting in place. The prewar houses, a little over a third of the stock, may still exhaust into a masonry chimney. Gas heats 69.5% of homes and half are rented, so a landlord decides many of these jobs. We agree the price before work, and if a repair is enough, you’ll hear it.',
   emergencyParagraph:
-    'January nights near 23F make a house without heat urgent, and toddlers, elders and the sick feel it first. If gas is what you smell, get out before you touch a switch and phone the gas company. A sounding CO alarm empties the house. We mostly replace dead or cracked furnaces same day, weekends too, when stocked; otherwise we explain.',
+    'January nights near 23F make a house without heat urgent, and toddlers, elders and the sick feel it first. If gas is what you smell, get out before you touch a switch and phone the gas company. A sounding CO alarm means everyone leaves the house. Once the house is safe, we mostly replace dead or cracked furnaces the same day when stocked, weekends too, and when we can’t, we explain why.',
   commonIntro:
     'In basements across West Price Hill, prewar and postwar alike, a furnace near the end usually gives these signs:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in West Price Hill, and When a Repair Will Do',
-        body: 'A postwar basement can hold a furnace with plenty left in it, so the furnace gets judged on its own. One worn part in a younger unit, an igniter, pressure switch, blower motor or control board, means a repair, quoted as one and left at that. A crack in its heat exchanger lets carbon monoxide find the bedrooms, so that furnace stays shut off until the new one arrives. Failures every winter, parts the maker has dropped, or bedrooms stuck cold through fix after fix push toward new as well. Replacing on a mild fall afternoon beats a January scramble. You see both numbers and pick.',
+        body: 'A postwar basement can hold a furnace with plenty left in it, so the furnace gets judged on its own. One worn part in a younger unit, an igniter, pressure switch, blower motor or control board, means a repair, quoted as one and left at that. A crack in its heat exchanger lets carbon monoxide find the bedrooms, so that furnace stays shut off until the new one arrives. Failures every winter, parts the maker has dropped, or bedrooms stuck cold through fix after fix push toward new as well. Replacing on a mild fall afternoon beats a January scramble, and whichever way it leans, you see both numbers and pick.',
       },
       {
         title: 'Choosing the Right New Furnace in West Price Hill',
-        body: 'Heat loss sets the size. We figure what your house gives up on a bitter Cincinnati night, floor by floor, and ignore the old furnace’s plate. An oversized furnace lights, shuts off, lights again, and the far bedrooms never catch up. Most homes on this side of Price Hill burn gas, which normally means gas again; a house with no gas service stays on electric heat. Radiators and a boiler point to a new boiler instead. A heat pump backed by a gas furnace is worth a single conversation. Flue, gas piping and ducts get checked, the city permit gets pulled, and the old furnace rides off on our truck.',
+        body: 'Heat loss sets the size. We figure what your house gives up on a bitter Cincinnati night, floor by floor, and ignore the old furnace’s plate, because an oversized furnace lights, shuts off, lights again, and the far bedrooms never catch up. Most homes on this side of Price Hill burn gas, which normally means gas again, and a house with no gas service stays on electric heat, though a heat pump backed by a gas furnace is worth a single conversation. Radiators and a boiler point to a new boiler instead. Flue, gas piping and ducts get checked, the city permit gets pulled, and the old furnace rides off on our truck.',
       },
       {
         title: 'Financing a New Furnace in West Price Hill',

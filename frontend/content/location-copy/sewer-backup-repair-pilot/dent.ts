@@ -4,7 +4,7 @@ export const dent: LocationServiceCopy = {
   localParagraph:
     'Dent takes its name from a valley that drains toward Taylor Creek, and its housing is young, with a median home from 1995 and about four in ten built since 2000, by Census figures. So grease and sagging runs turn up more often in Dent than old roots do. A quarter of homes are in apartment buildings and some are attached, so one shared line can carry a blockage into several units. You approve the written price after the camera and before the pipe is touched.',
   emergencyParagraph:
-    'Whatever rises from a sewer line carries germs, so children and pets keep their distance. If you share a building in Dent, tell your neighbours to stop using water too; your drains meet in one pipe. With the level still rising and the shutoff dry and within reach, close it. A plumber reaches most backups that day, weekends included.',
+    'Whatever rises from a sewer line carries germs, so children and pets keep their distance. If you share a building in Dent, tell your neighbors to stop using water too, because your drains meet in one pipe. With the level still rising and the shutoff dry and within reach, close it. A plumber reaches most backups that day, weekends included.',
   commonIntro:
     'Newer houses, attached homes and apartment buildings make up most of Dent, and a closing sewer line in any of them tends to show up like this.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Dent',
-        body: 'Our plumber lowers a camera into the cleanout and turns the monitor toward you. A jetter strips out grease and sludge; a cutter on a cable chews through roots. Next the camera goes back in to inspect the pipe beyond the clog. If a run in Dent has bellied badly, split or caved in, the flat repair price is in writing before a shovel moves, and the bad length comes out. Solid-walled pipe often takes a liner. The footage marks whose side of the property line the problem is on, and the photos and video stay with you.',
+        body: 'Our plumber lowers a camera into the cleanout and turns the monitor toward you, so you see the clog for yourself. Then the right tool clears it: a jetter strips out grease and sludge, and a cutter on a cable chews through roots. Next the camera goes back in to inspect the pipe beyond the clog. If a run in Dent has bellied badly, split or caved in, the flat repair price is in writing before a shovel moves, and the bad length comes out. Solid-walled pipe often takes a liner instead. The footage also marks whose side of the property line the problem is on, and the photos and video stay with you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Dent',
-        body: 'A cable makes a hole in a grease plug and leaves the rest of the coating stuck to the pipe, so the line narrows back up on about the same timeline. Running it through a belly does nothing to the belly. Owners in Dent who have paid to snake one line repeatedly have been paying for the symptom while the cause went undiagnosed. The camera finds the cause.',
+        body: 'A cable makes a hole in a grease plug and leaves the rest of the coating stuck to the pipe, so the line narrows back up on about the same timeline, and running it through a belly does nothing to the belly. Owners in Dent who have paid to snake one line repeatedly have been paying for the symptom while the cause went undiagnosed, and finding that cause is the camera’s job.',
       },
     ],
     whyTitle: 'Why Owners and Landlords of Newer Homes in Dent Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the right first move when sewage backs up in Dent?',
-        a: 'Get children and pets out of reach of it, and shut off taps, toilets and appliances, along with any neighbour on your line. Close the main valve if the level still climbs and it is dry to reach. Then ring us; a plumber is normally at your door in Dent that same day.',
+        a: 'Get children and pets out of reach of it, shut off taps, toilets and appliances, and ask any neighbor on your line to do the same. Close the main valve if the level still climbs and it is dry to reach. Then ring us; a plumber is normally at your door in Dent that same day.',
       },
       {
         q: 'What goes into the price of a sewer backup repair in Dent?',

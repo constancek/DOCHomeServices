@@ -31,7 +31,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Hebron',
-        body: 'A bonus room alone is a single-zone install, one indoor unit with a condenser beside the house to match. Doing the bonus room, a basement office and the sunroom together calls for multi-zone, three indoor units sharing one condenser. Each one is sized to its own room’s heat gain in a Cincinnati summer, since too much capacity cycles off fast and leaves the air humid. Indoor units go high on a wall, clear of furniture. The condenser sits on a level pad with clearance around it. A small covered hole carries the line set and drain, and a dedicated circuit feeds the system.',
+        body: 'A bonus room alone is a single-zone install, one indoor unit with a condenser beside the house to match. Doing the bonus room, a basement office and the sunroom together calls for multi-zone, three indoor units sharing one condenser. Each one is sized to its own room’s heat gain in a Cincinnati summer, since too much capacity cycles off fast and leaves the air humid. Placement takes the same care, with indoor units going high on a wall, clear of furniture, and the condenser sitting on a level pad with clearance around it. A small covered hole carries the line set and drain, and a dedicated circuit feeds the system.',
       },
       {
         title: 'Financing a Mini-Split in Hebron',
@@ -40,7 +40,7 @@ export const hebron: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Mini-Split Installation',
     whyParagraph:
-      'From Petersburg Road to North Bend Road, we’ve cooled the rooms the builder’s system missed in Hebron. Each technician holds a license and insurance and has cleared a background check and drug test. We’re family owned, since 1993.',
+      'From Petersburg Road to North Bend Road, we’ve cooled the rooms the builder’s system missed in Hebron. Each technician holds a license and insurance and has cleared a background check and drug test, and the company behind them has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What will a mini-split cost in Hebron?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside is a narrow strip between River Road and the Ohio. The utility restores nothing here until the owner’s equipment is repaired by one of our licensed electricians and, almost always, approved by the electrical inspector. Census figures put over a third of homes in buildings of ten units or more, with a median build year of 1971 and some much older houses mixed in. So meter banks, tired original panels and flood exposure all come up. We diagnose before we quote, and the quote is written.',
+    'Riverside is a narrow strip between River Road and the Ohio, and the utility restores nothing here until the owner’s equipment is repaired by one of our licensed electricians and, almost always, approved by the electrical inspector. Census figures put over a third of homes in buildings of ten units or more, with a median build year of 1971 and some much older houses mixed in, so meter banks, tired original panels and flood exposure all come up. We diagnose before we quote, and the quote is written.',
   emergencyParagraph:
-    'When power fails at a building in Riverside, heat, air conditioning and sump pumps all quit together. Children and pets should stay well away from any meter box hanging loose. If wire is down, the calls go to 911 and Duke Energy Ohio ahead of us. Most callers see an electrician that day, Saturday or Sunday included.',
+    'When power fails at a building in Riverside, heat, air conditioning and sump pumps all quit together. While you wait, keep children and pets well away from any meter box hanging loose. If wire is down, the calls go to 911 and Duke Energy Ohio ahead of us. Most callers see an electrician that day, Saturday or Sunday included.',
   commonIntro:
     'Between the apartment buildings on the river side and the older houses below the hillside, these are the disconnections we handle most in Riverside:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Riverside',
-        body: 'Around Riverside, tags tend to go on for exposed conductors at a meter bank, missing grounding, an unsafe panel, or wiring changed during a rehab without a permit. The tag is the utility’s order not to energize, and it stays until the cause is fixed by a licensed electrician and an inspector approves the fix. Making the hazard look tidier changes nothing. Keep the door hanger or notice they left, since it normally names the reason and saves diagnosis. If the meter is locked or missing, don’t touch the lock or the socket. That is a criminal offence in Ohio, and it would feed power to equipment judged unsafe.',
+        body: 'Around Riverside, tags tend to go on for exposed conductors at a meter bank, missing grounding, an unsafe panel, or wiring changed during a rehab without a permit. The tag is the utility’s order not to energize, and it stays until the cause is fixed by a licensed electrician and an inspector approves the fix, so making the hazard look tidier changes nothing. Keep the door hanger or notice they left, since it normally names the reason and saves diagnosis. If the meter is locked or missing, don’t touch the lock or the socket. That is a criminal offense in Ohio, and it would feed power to equipment judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Riverside',
-        body: 'An apartment in Riverside that sat empty for a while, or an older house below the hill, gets careful handling before power returns, since its panel or ground may be well short of code. Sometimes a brief look clears it; sometimes a panel replacement follows, and you hear which only after we look. Rebuilding what was there or fitting a correctly sized new service costs about the same in labor and inspection, so both go on the quote.',
+        body: 'An apartment in Riverside that sat empty for a while, or an older house below the hill, gets careful handling before power returns, since its panel or ground may be well short of code. Sometimes a brief look clears it and sometimes a panel replacement follows, and you hear which only after we look. If it does need work, rebuilding what was there or fitting a correctly sized new service costs about the same in labor and inspection, so both go on the quote for you to choose between.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to restore a disconnected service in Riverside?',
-        a: 'It hinges on what gave out. One burned spot on a meter bank is a modest repair; rebuilding the service in a building that took river water is not. You approve one flat number, written down after the diagnosis and before work, and any utility charge stays on their bill. Qualifying homeowners may finance.',
+        a: 'It hinges on what gave out. One burned spot on a meter bank is a modest repair; rebuilding the service in a building that took river water is not. You approve one flat number, written down after the diagnosis and before work, and any utility charge stays on their bill. Qualifying homeowners may finance our figure.',
       },
       {
         q: 'How soon can the power come back on in Riverside?',

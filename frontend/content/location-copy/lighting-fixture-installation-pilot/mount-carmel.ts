@@ -27,15 +27,15 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mount Carmel',
-        body: 'A brass-and-frosted-glass fixture from the 1970s comes down in short order. Before booking, swap in a fresh bulb, flip the wall switch and the breaker, and make sure a dimmer on that circuit is LED-rated. With the old fixture off, we inspect the box, how the wire insulation has held up and whether a ground conductor is present. If something falls short of code, it’s fixed then and there. The new fixture is pulled snug and level, and we cycle the light, switch and dimmer before packing up.',
+        body: 'A brass-and-frosted-glass fixture from the 1970s comes down in short order. Before booking, a few quick checks are worth doing: swap in a fresh bulb, flip the wall switch and the breaker, and make sure a dimmer on that circuit is LED-rated. Once the old fixture is off, we inspect the box, how the wire insulation has held up and whether a ground conductor is present, since those decide whether the new light can go straight up. If something falls short of code, it’s fixed then and there. The new fixture is pulled snug and level, and we cycle the light, switch and dimmer before packing up.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mount Carmel',
-        body: 'Boxes set in the 1970s were meant for a simple light, not a chandelier. Hang something heavy and it needs a box rated for the load, and any light that shares a housing with a fan needs a fan-listed box. A few older ceilings in Mount Carmel, mostly in the houses from the 1940s and 1950s, lack a ground, which we correct before certain fixtures go up. New locations, from island pendants to a basement rec room light, take fresh wiring, possibly a switch, and in most places here a permit, which we pull.',
+        body: 'Boxes set in the 1970s were meant for a simple light, not a chandelier. Hang something heavy and it needs a box rated for the load, and any light that shares a housing with a fan needs a fan-listed box. Grounding can be an issue too: a few older ceilings in Mount Carmel, mostly in the houses from the 1940s and 1950s, lack a ground, which we correct before certain fixtures go up. New locations, from island pendants to a basement rec room light, take fresh wiring, possibly a switch, and in most places here a permit, which we pull.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Carmel',
-        body: 'LED bulbs come standard in most fixtures now, giving firm, even light for less electricity, staying cool and seldom needing replacement. For a 1970s kitchen in Mount Carmel, a ceiling fixture plus pendants above the island means you can see what you’re chopping. Center the dining fixture on the table, layer lamps and ceiling light in the family room, and space hallway fixtures so no stretch goes dim.',
+        body: 'LED bulbs come standard in most fixtures now, giving firm, even light for less electricity, staying cool and seldom needing replacement, so the choice that matters more is where each fixture goes. For a 1970s kitchen in Mount Carmel, a ceiling fixture plus pendants above the island means you can see what you’re chopping. In the dining room, center the fixture on the table; in the family room, layer lamps with ceiling light; and along the hallway, space fixtures so no stretch goes dim.',
       },
     ],
     whyTitle: 'Why Families in Mount Carmel Choose Us for Light Fixtures',

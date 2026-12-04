@@ -16,7 +16,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'My rented townhome in Greenhills has warm outlets. Who fixes them?',
-      a: 'The owner does. Write to them about it, date the letter and hold onto a copy. Ohio’s landlord statute, ORC 5321.04 (A)(4), places upkeep of supplied electrical fixtures on the property owner, who then books an electrician. We rewire houses, not leases, so anything about the rental agreement stays with the two of you.',
+      a: 'The owner does. Ohio’s landlord statute, ORC 5321.04 (A)(4), places upkeep of supplied electrical fixtures on the property owner, who then books an electrician. Warm outlets shouldn’t wait, so write to the owner about them, date the letter and hold onto a copy. We rewire houses, not leases, so anything about the rental agreement stays with the two of you.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Greenhills',
-        body: 'New grounded cable replaces the most worn runs, which lowers the chance of fire, since bad wiring ranks among the top causes of house fires and both brittle insulation and overworked lines push that chance up. A small townhome kitchen gains capacity for a modern range and dishwasher, and the system can carry central air or a heat pump without straining. The work finishes at current code, so you can add smart controls and new light fixtures, and a buyer sees wiring that won’t need explaining. That shows up at resale.',
+        body: 'New grounded cable replaces the most worn runs, which lowers the chance of fire, since bad wiring ranks among the top causes of house fires and both brittle insulation and overworked lines push that chance up. A small townhome kitchen gains capacity for a modern range and dishwasher, and the system can carry central air or a heat pump without straining. Because the work finishes at current code, you can add smart controls and new light fixtures later, and when you sell, a buyer sees wiring that won’t need explaining, which shows up at resale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Greenhills',
-        body: 'Readings choose the scope, not the date the unit was finished. A handful of weak runs, one room, separate kitchen lines or ungrounded plugs changed to grounded ones make a smaller project, and in a compact townhome that’s frequently all the work there is. When original cable fills the whole unit, a complete quote sits next to the smaller one, covering new breakers, a balanced load and a larger panel if the existing one can’t take extra circuits. Before booking, press reset on any GFCI in the bathroom or kitchen and see whether a tripped breaker stays on. A single dead receptacle is usually just worn out.',
+        body: 'Readings choose the scope, not the date the unit was finished. A handful of weak runs, one room, separate kitchen lines or ungrounded plugs changed to grounded ones make a smaller project, and in a compact townhome that’s frequently all the work there is. When original cable fills the whole unit, a complete quote sits next to the smaller one, covering new breakers, a balanced load and a larger panel if the existing one can’t take extra circuits. Some dead outlets turn out to need no project at all, so before booking, press reset on any GFCI in the bathroom or kitchen and see whether a tripped breaker stays on. A single dead receptacle is usually just worn out.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Greenhills',

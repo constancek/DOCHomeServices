@@ -12,7 +12,7 @@ export const aurora: LocationServiceCopy = {
     },
     {
       q: 'When the Ohio floods in Aurora, what happens to outdoor lights?',
-      a: 'Leave any lamp the water touched switched off. The National Weather Service names riverfront buildings in Aurora as some of the first to take water as the river climbs. We open every soaked fixture, box or buried splice, dry and test it, and replace the corroded pieces before the power returns.',
+      a: 'Leave any lamp the water touched switched off. Riverfront property gets hit early here, since the National Weather Service names riverfront buildings in Aurora as some of the first to take water as the river climbs. Before the power returns, we open every soaked fixture, box or buried splice, dry and test it, and replace the corroded pieces.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Aurora',
-        body: 'Fittings on the building carry most of the load in Aurora, whether that is a porch ceiling globe, a pair of lanterns flanking the door, a motion head over the back stair or a lamp on a rear garage. A 12-volt transformer handles the garden side, running path and step lamps or an uplight beneath a tree. Everything we mount outdoors bears a wet-location listing, since an indoor fitting corrodes within a season or two, and LED keeps the running cost low. For a dark lamp, try a new bulb, then the switch, the breaker and the timer or photocell, then reset any tripped GFCI.',
+        body: 'Fittings on the building carry most of the load in Aurora, whether that is a porch ceiling globe, a pair of lanterns flanking the door, a motion head over the back stair or a lamp on a rear garage. A 12-volt transformer handles the garden side, running path and step lamps or an uplight beneath a tree. Everything we mount outdoors bears a wet-location listing, since an indoor fitting corrodes within a season or two, and LED keeps the running cost low. If a lamp goes dark, work through the easy causes in order: try a new bulb, then the switch, the breaker and the timer or photocell, then reset any tripped GFCI.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Aurora',

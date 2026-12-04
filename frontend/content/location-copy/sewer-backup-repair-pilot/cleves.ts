@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Cleves lies between the Great Miami and the Ohio, and once the Great Miami has run high, backups in the village often trace to silt settled in the main or the lateral. Otherwise age decides it. Census figures put the median house at 1972; about a quarter predate 1940 and invite roots at their joints, while roughly one in five went up after 2000 and tends to clog with grease. MSD owns the public sewer, billed by the village with your water. Your fixed price comes in writing first.',
+    'Cleves lies between the Great Miami and the Ohio, and once the Great Miami has run high, backups in the village often trace to silt settled in the main or the lateral. Otherwise age decides it. Census figures put the median house at 1972; about a quarter predate 1940 and invite roots at their joints, while roughly one in five went up after 2000 and tends to clog with grease. MSD owns the public sewer, billed by the village with your water, and whatever we find on your side, your fixed price comes in writing first.',
   emergencyParagraph:
     'During a backup, floor-drain water in Cleves is sewage, so children and pets stay upstairs. Stop the toilets, sinks, washer and dishwasher, since each one feeds what is rising. If it keeps coming and the main valve is a safe reach, shut it. Most backups in Cleves see a plumber that same day, weekends no exception.',
   commonIntro:
@@ -37,11 +37,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Cleves',
-        body: 'A camera enters at the cleanout and the homeowner in Cleves, standing beside us, watches it. Packed silt and grease want a water jetter; roots come free with a cutting cable. A second trip with the camera looks past the blockage at the pipe walls themselves. If those have broken, the figure for replacing them is written and approved before anyone digs. Pipe still round can often be relined from inside, while a crushed or separated piece gets swapped for new. We show whether the fault is on your side of the lot line or MSD’s, and you keep the photos and video.',
+        body: 'A camera enters at the cleanout, and the homeowner, standing beside us in Cleves, watches it. What it finds decides the tool, since packed silt and grease want a water jetter, while roots come free with a cutting cable. Once the line is open, a second trip with the camera looks past the blockage at the pipe walls themselves. Pipe still round can often be relined from inside, while a crushed or separated piece gets swapped for new, and if the walls have broken, the figure for replacing them is written and approved before anyone digs. The footage also shows whether the fault is on your side of the lot line or MSD’s, and you keep the photos and video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Cleves',
-        body: 'In Cleves, running a snake through grease or roots just drills a hole. The rest stays stuck to the pipe or anchored in the seam, and the backup returns on the old timetable. An owner who has paid for that drilling twice has paid twice for a diagnosis nobody gave. The camera shows what the line really holds and where it holds it.',
+        body: 'In Cleves, running a snake through grease or roots just drills a hole. The rest stays stuck to the pipe or anchored in the seam, and the backup returns on the old timetable. An owner who has paid for that drilling twice has paid twice for a diagnosis nobody gave. A camera is how that diagnosis gets made: it shows what the line really holds and where it holds it, so the cleaning goes after the actual blockage.',
       },
     ],
     whyTitle: 'Why Village Homeowners in Cleves Choose Us for Sewer Backup Repair',

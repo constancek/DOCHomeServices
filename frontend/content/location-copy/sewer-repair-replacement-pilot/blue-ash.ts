@@ -29,7 +29,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Blue Ash',
-        body: 'In Blue Ash, which cause wins depends on the decade. Across the 1970s and 1980s neighborhoods, it’s usually a sag. Soil beneath part of the run compacts, the PVC dips, and waste settles in that low spot until it plugs again. A seam seated poorly lets roots in even through plastic. Homes from the 1950s and 1960s, fewer in number, lean toward clay with rooted seams or cast iron rusting inward. Wipes and fat aggravate all of it. Since each needs a separate repair, filming precedes any figure.',
+        body: 'In Blue Ash, which cause wins depends on the decade the house went up. Across the 1970s and 1980s neighborhoods it’s usually a sag: soil beneath part of the run compacts, the PVC dips, and waste settles in that low spot until it plugs again. Even plastic isn’t safe from roots, since a seam seated poorly lets them in. Homes from the 1950s and 1960s, fewer in number, lean toward clay with rooted seams or cast iron rusting inward. Wipes and fat aggravate all of it. Since each of these needs a separate repair, filming the line comes before any figure.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Blue Ash',
@@ -37,7 +37,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Blue Ash',
-        body: 'Younger plastic pipe needs checking less often, though filming pays off ahead of any purchase in Blue Ash and after a second backup within the year. Older homes deserve a look every couple of years. Clay commonly lasts 50 to 60 years and cast iron 50 to 75 years. Scheduled cleanouts strip grease and soap film before they choke the run.',
+        body: 'Younger plastic pipe needs checking less often, though filming pays off ahead of any purchase in Blue Ash and after a second backup within the year. Older homes deserve a look every couple of years, since clay commonly lasts 50 to 60 years and cast iron 50 to 75 years, and the pipe under an older house may have used up much of that span. Between filmings, scheduled cleanouts strip grease and soap film before they choke the run.',
       },
     ],
     whyTitle: 'Why Families in Blue Ash Choose Us for Sewer Repair',

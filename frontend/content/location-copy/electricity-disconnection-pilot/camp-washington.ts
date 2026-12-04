@@ -10,7 +10,7 @@ export const campWashington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in Camp Washington has no power. Who do I tell?',
-      a: 'Write to whoever runs the building, the landlord or the management office, and date the note. Keep a copy and a photo of anything on the door. In Ohio, ORC 5321.04 puts the duty on the landlord to keep supplied electrical fixtures and systems safe and working. They book the repair; we bring the power back, not settle leases.',
+      a: 'Write to whoever runs the building, the landlord or the management office, and date the note. Keep a copy and a photo of anything on the door, so there’s a record of when you reported it. In Ohio, ORC 5321.04 puts the duty on the landlord to keep supplied electrical fixtures and systems safe and working, which means they book the repair. Our part is bringing the power back, not settling leases.',
     },
     {
       q: 'Who issues the permit for service repairs in Camp Washington?',
@@ -29,15 +29,15 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Camp Washington',
-        body: 'Tenants are calling, the building is dark, and the tag names one problem. We still test the lot, because pre-war services hide more than one. That covers the weatherhead and mast, the entrance cable, the meter base or bank, every unit’s panel and each ground and bond, and the results fix the scope, from mast to meter bank to panels, and the permit. Grounding and bonding are corrected to current code, since the inspector will check, and we book that inspection with the job. Once reconnected, each unit comes back a circuit at a time, panels are labelled and the owner gets written notes, overloaded subpanels included.',
+        body: 'Tenants are calling, the building is dark, and the tag names one problem. We still test the lot, because pre-war services hide more than one. That testing covers the weatherhead and mast, the entrance cable, the meter base or bank, every unit’s panel and each ground and bond. The results then fix the scope, whether it runs from mast to meter bank to panels, along with the permit that goes with it. Grounding and bonding are corrected to current code, since the inspector will check, and we book that inspection with the job. Once reconnected, each unit comes back a circuit at a time, panels are labeled and the owner gets written notes, overloaded subpanels included.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Camp Washington',
-        body: 'On a two-family or a small apartment building, the utility’s part stops at its line and the meters themselves. The bank or box they plug into, the mast, the weatherhead, the riser and every unit’s panel are the building owner’s, so a red tag is the owner’s to clear. It stays on, keeping the service dead, until a licensed electrician corrects the cause, be it an unsafe panel, a missing ground or exposed conductors, and an inspector signs. Sweeping up the obvious hazard won’t count. Pass the tag or hanger to us. Locked meters remain locked, as Ohio makes tampering with one a crime.',
+        body: 'On a two-family or a small apartment building, the utility’s part stops at its line and the meters themselves. The bank or box they plug into, the mast, the weatherhead, the riser and every unit’s panel are the building owner’s, so a red tag is the owner’s to clear. It stays on, keeping the service dead, until a licensed electrician corrects the cause, be it an unsafe panel, a missing ground or exposed conductors, and an inspector signs. Sweeping up the obvious hazard won’t count, so pass the tag or hanger to us and we’ll work from what it lists. Locked meters remain locked, as Ohio makes tampering with one a crime.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Camp Washington',
-        body: 'Rentals here turn over, and a flat or an entire double may go unpowered for a long spell before the next lease. When power returns to a pre-war service after that, we take it slowly, since the panel and ground are often well behind code. Some pass a short inspection; some need a new panel. Putting the old service back and fitting a properly sized one cost the same labour, permit and inspection, so the owner sees two quotes.',
+        body: 'Rentals here turn over, and a flat or an entire double may go unpowered for a long spell before the next lease. When power returns to a pre-war service after that, we take it slowly, since the panel and ground are often well behind code. Some pass a short inspection, and some need a new panel. Putting the old service back and fitting a properly sized one cost the same labor, permit and inspection, so the owner sees two quotes and can weigh them.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Camp Washington Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'Can anyone reconnect the meter themselves in Camp Washington?',
-        a: 'No one should. The meters and locks are the utility’s, and Ohio makes tampering with them a criminal offence. The service also came off over a fault that is still in the equipment. And a generator should never feed the building through an outlet or a panel, because that pushes power back onto the line.',
+        a: 'No one should. The meters and locks are the utility’s, and Ohio makes tampering with them a criminal offense. Beyond the law, the service came off over a fault that is still in the equipment, so reconnecting would put power straight back onto it. The same caution applies to generators, which should never feed the building through an outlet or a panel, because that pushes power back onto the line.',
       },
     ],
   },

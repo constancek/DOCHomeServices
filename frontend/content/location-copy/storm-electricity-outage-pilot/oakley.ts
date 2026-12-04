@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Before we touch a torn meter or a leaning mast in Oakley, we photograph it, because your insurer will ask how it looked and the pictures show whether a mast repair will do or the whole service needs replacing. One dark house on a lit block points at equipment the owner holds. Census counts show nearly half the homes around here predate 1940, and many still run on original entrance cable and older panels behind the obvious break. You approve the price before work starts.',
+    'Before we touch a torn meter or a leaning mast in Oakley, we photograph it, because your insurer will ask how it looked and the pictures show whether a mast repair will do or the whole service needs replacing. If yours is the one dark house on a lit block, that points at equipment the owner holds, and around here that equipment is often old: Census counts show nearly half the homes predate 1940, and many still run on original entrance cable and older panels behind the obvious break. You approve the price before work starts.',
   emergencyParagraph:
-    'A storm that leaves a house off Madison Road without power also stops the furnace or AC and the sump pump, with rain pouring into the yard. Leave any wire on the ground for 911 and Duke Energy Ohio. Calls bunch up the next morning, yet we reach most homes in Oakley that day, weekends as well.',
+    'A storm that leaves a house off Madison Road without power also stops the furnace or AC and the sump pump, just as rain is pouring into the yard. If a wire is down, leave it on the ground for 911 and Duke Energy Ohio to handle. Calls bunch up the next morning, yet we reach most homes in Oakley that day, weekends as well.',
   commonIntro:
     'Pre-war houses and two-families sit beside newer apartment buildings in Oakley, and storm calls here tend to fall into these four:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const oakley: LocationServiceCopy = {
     },
     {
       q: 'Will the inspector need to see the repair in Oakley?',
-      a: 'Yes. A rebuilt mast, meter socket or entrance cable can’t be energised until the work is inspected, and inside Cincinnati, including Oakley, electrical permits go through Inspection Bureau, Inc. (IBI). We can begin emergency work before the paperwork lands, but we file it and get the inspection booked, because the utility won’t reconnect without it.',
+      a: 'Yes. A rebuilt mast, meter socket or entrance cable can’t be energized until the work is inspected, and inside Cincinnati, including Oakley, electrical permits go through Inspection Bureau, Inc. (IBI). We can begin emergency work before the paperwork lands, but we file it and get the inspection booked, because the utility won’t reconnect without it.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Oakley',
-        body: 'Look out of the front window in Oakley and you’ll see the lamp next door on and the streetlight working, while nothing in your rooms responds. By then the utility is finished. Its crews have restored the poles, the drop to your house and the meter, which is where their responsibility ends. Behind that point sit the meter box, weatherhead, riser and panel, all the owner’s, and the box is the one that catches people off guard. A box dangling off the wall or a kinked riser stays de-energised. We photograph, repair, book the inspection and hand the utility the release it wants.',
+        body: 'Look out of the front window in Oakley and you’ll see the lamp next door on and the streetlight working, while nothing in your rooms responds. By then the utility is finished. Its crews have restored the poles, the drop to your house and the meter, which is where their responsibility ends. Behind that point sit the meter box, weatherhead, riser and panel, all the owner’s, and the box is the one that catches people off guard. Because those parts are yours, a box dangling off the wall or a kinked riser stays de-energized until it is repaired. We photograph the damage, make the repair, book the inspection and hand the utility the release it wants.',
       },
       {
         title: 'Storm Safety Before the Repair in Oakley',
@@ -50,7 +50,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does my insurer want after a storm in Oakley?',
-        a: 'Insurers generally look for dated photos of the storm damage and an invoice listing each part and the labour. We photograph before the first screw comes out and itemise the bill accordingly. Owner-side damage is claimed on your own homeowner’s policy rather than through the utility, and financing is offered to qualifying homeowners.',
+        a: 'Insurers generally look for dated photos of the storm damage and an invoice listing each part and the labor. We photograph before the first screw comes out and itemize the bill to match. That paperwork goes to your own homeowner’s policy, since owner-side damage is claimed there rather than through the utility, and financing is offered to qualifying homeowners.',
       },
       {
         q: 'How soon after a storm can you be in Oakley?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Squeezed between the Ohio and the hillside, with River Road and the rail line along its length, Riverside has more apartments than houses, so patio lighting here is mainly for homeowners and for building owners lighting a shared yard. Census figures date the middle home to 1971, and about six in ten units are rented. The houses usually have a short back yard tilting up toward the slope and one fixture at the door. We work out a feed from the panel and agree the price before turning any soil.',
+    'Squeezed between the Ohio and the hillside, with River Road and the rail line along its length, Riverside has more apartments than houses, so patio lighting here is mainly for homeowners and for building owners lighting a shared yard. The Census numbers bear that out: they date the middle home to 1971, and about six in ten units are rented. The houses themselves usually have a short back yard tilting up toward the slope, with one fixture at the door as the only light out there. Before turning any soil, we work out a feed from the panel and agree the price with you.',
   commonIntro:
     'Along the riverfront strip in Riverside, these four patio lighting problems come up from house owners and building owners alike.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Riverside',
-        body: 'On a riverfront lot in Riverside, the plan begins at the back door and follows the path uphill. Every change in level gets low, steady light first. The grill or table then gets a brighter, downward fixture, and the seating keeps a softer glow so the yard feels calm rather than floodlit. For a building with several units, we light each entrance and walkway evenly and leave sitting areas gentle. We walk the space, suggest fixture types and positions, and fix the plan before ordering. Fewer dark corners make the yard usable in the evening.',
+        body: 'On a riverfront lot in Riverside, the plan begins at the back door and follows the path uphill, with low, steady light at every change in level first. The grill or table then gets a brighter, downward fixture, and the seating keeps a softer glow so the yard feels calm rather than floodlit. For a building with several units, we light each entrance and walkway evenly and leave sitting areas gentle. Laid out that way, fewer dark corners remain and the yard becomes usable in the evening. We walk the space, suggest fixture types and positions, and fix the plan before ordering.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Riverside',
-        body: 'Most houses and older buildings in Riverside have no receptacle out back, so new lights normally take a dedicated circuit from the panel, carried through a soffit, the foundation wall or a narrow trench in the yard, with an indoor switch if wanted. GFCI protects every circuit we add, and joints sit in gasketed boxes, never wrapped tape. Inspection Bureau, Inc. (IBI) handles the electrical permit, which we pull where required. We explain the cost first.',
+        body: 'Most houses and older buildings in Riverside have no receptacle out back, so new lights normally take a dedicated circuit from the panel, carried through a soffit, the foundation wall or a narrow trench in the yard, with an indoor switch if wanted. GFCI protects every circuit we add, and joints sit in gasketed boxes, never wrapped tape. Inspection Bureau, Inc. (IBI) handles the electrical permit, which we pull where required, and we explain the cost before any of that work starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Patio Lighting',

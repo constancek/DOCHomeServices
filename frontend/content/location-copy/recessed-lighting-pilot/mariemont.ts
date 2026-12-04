@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mary Emery’s planned village broke ground in 1923, and plaster from its first decades steers nearly every recessed lighting job in Mariemont. Going by Census numbers, the typical house dates to 1945, and well over half predate 1950. Expect lath overhead, a squeezed cavity above the second floor and rooms drawn around one fixture. Apartment buildings and newer houses here bring different ceilings. Each can gets penciled on the plaster, and you approve one flat price before any cutting.',
+    'Mary Emery’s planned village broke ground in 1923, and plaster from its first decades steers nearly every recessed lighting job in Mariemont. Going by Census numbers, the typical house dates to 1945, and well over half predate 1950, so expect lath overhead, a squeezed cavity above the second floor and rooms drawn around one fixture. The apartment buildings and newer houses here bring different ceilings, and we plan those on their own terms. Each can gets penciled on the plaster, and you approve one flat price before any cutting.',
   commonIntro:
     'Plaster ceilings from the Nolen-era houses shape most of our work in Mariemont, usually these four jobs:',
   localFaqs: [
@@ -31,15 +31,15 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mariemont',
-        body: 'A typical room in Mariemont was drawn with one center light, so its corners have been dim for nearly a century. Swap the bulb, test the switch, look at the breaker and confirm the dimmer is LED-rated before anything else. When the gloom persists, we study the room and its plaster, choose where each can lands, match housings to the cavity, wire, install and test. Placement is everything here, because wide spacing leaves dark pools and tight spacing makes walls look flat. We aim the light at reading chairs, counters and doorways, and the can count follows from that.',
+        body: 'A typical room in Mariemont was drawn with one center light, so its corners have been dim for nearly a century. Before planning anything, swap the bulb, test the switch, look at the breaker and confirm the dimmer is LED-rated, in case the existing light is simply failing. When the gloom persists, we study the room and its plaster and choose where each can lands. Placement is everything here, because wide spacing leaves dark pools and tight spacing makes walls look flat, so we aim the light at reading chairs, counters and doorways and let the can count follow from that. Then we match housings to the cavity, wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mariemont',
-        body: 'Under the plaster in Mariemont, wood lath is the norm, and openings get scored first so a crack never runs past the trim. Upstairs, the space beneath the roof can be shallow and buried in insulation, meaning every can must be IC-rated. Apartment buildings in the village may have fire-rated ceilings between units, and those get opened only with a plan that preserves the rating. Added lights usually need a fresh circuit or a load calculation on the one in place. Original wiring stays protected. Kitchens gutted for a remodel are much easier than finished plaster.',
+        body: 'Under the plaster in Mariemont, wood lath is the norm, and openings get scored first so a crack never runs past the trim. Upstairs, the space beneath the roof can be shallow and buried in insulation, meaning every can must be IC-rated. Apartment buildings in the village may have fire-rated ceilings between units, and those get opened only with a plan that preserves the rating. The wiring needs the same care, since added lights usually need a fresh circuit or a load calculation on the one in place, and the original wiring stays protected. Kitchens gutted for a remodel are much easier than finished plaster, because the ceiling is already open.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mariemont',
-        body: 'Over a remodeled kitchen counter in Mariemont, LED cans spread light without glare. Their draw is a sliver of an old bulb’s, and replacements come rarely. Long upstairs halls lose the single hot spot and gain an even wash. Bathrooms take a trim listed for damp spaces. Accent cans aimed at built-in shelving or a fireplace show off the craftsmanship these houses were built with.',
+        body: 'Over a remodeled kitchen counter in Mariemont, LED cans spread light without glare, and they do it on a sliver of an old bulb’s draw, with replacements coming rarely. The same fixtures improve other rooms in these houses too. Long upstairs halls lose the single hot spot and gain an even wash, and bathrooms take a trim listed for damp spaces. Accent cans aimed at built-in shelving or a fireplace show off the craftsmanship these houses were built with.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const mariemont: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price recessed lighting for an older home in Mariemont?',
-        a: 'Pricing comes after the layout. How many cans, how hard the cavity is to reach and how much wire must run set one flat figure. A kitchen opened for remodeling costs less to light than intact plaster, and qualifying homeowners may finance.',
+        a: 'Pricing comes after the layout, because how many cans, how hard the cavity is to reach and how much wire must run together set one flat figure. A kitchen opened for remodeling costs less to light than intact plaster, and qualifying homeowners may finance.',
       },
       {
         q: 'Can a bathroom with a plaster ceiling in Mariemont take recessed lights?',

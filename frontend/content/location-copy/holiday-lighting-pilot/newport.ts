@@ -31,11 +31,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Newport',
-        body: 'Height plus pitch is what makes these roofs dangerous, and our crew takes every climb. NOAA normals set the January low near 23°F, and an iced shingle ends roof work for that day, so we aim to finish your house well ahead of the deep cold. Reserve early, because November bookings go fast. You get a walkthrough with a quote, then a plan to approve, then the install, with fasteners chosen to hold through wind and winter storms. Most homes here finish in a single day.',
+        body: 'Height plus pitch is what makes these roofs dangerous, and our crew takes every climb. NOAA normals set the January low near 23°F, and an iced shingle ends roof work for that day, so we aim to finish your house well ahead of the deep cold. That timing is also the reason to reserve early, since November bookings go fast. Once you book, you get a walkthrough with a quote, then a plan to approve, then the install, with fasteners chosen to hold through wind and winter storms. Most homes here finish in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Newport',
-        body: 'Older facades tend to have scarce exterior outlets, so we spread the display across separate circuits and the breaker holds. Each outside run sits behind GFCI protection and weather-rated connectors. If one stretch goes black, hit the GFCI reset, check the breaker and unplug any set with a warm plug. Where no outdoor outlet exists, we can add one on the same trip, quoted first. Repairs during the season and the January removal are already arranged.',
+        body: 'Older facades tend to have scarce exterior outlets, so we spread the display across separate circuits and the breaker holds. Each outside run sits behind GFCI protection and weather-rated connectors, and if one stretch goes black, that protection is the first place to look: hit the GFCI reset, check the breaker and unplug any set with a warm plug. Where no outdoor outlet exists, we can add one on the same trip, quoted first. Once the display is up, repairs during the season and the January removal are already arranged.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Holiday Lighting',

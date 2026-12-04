@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Hyde Park boiler work is mostly in single-family houses from the early 1900s, plus older apartment buildings near the Square. Census figures show 51.6% of homes here were built in 1939 or earlier, and about 62% heat with gas, so a gas boiler feeding cast-iron radiators is common. The usual calls are a cold bedroom, pressure that won’t hold or a worn pump or control. Our technician finds the cause and quotes it, and nothing is replaced until you agree.',
   emergencyParagraph:
-    'With January lows averaging close to 23F at CVG (NOAA normals), losing a boiler in a Hyde Park house is more than an inconvenience for a newborn, an elderly parent or someone who is sick. In a long freeze, radiator piping in unheated rooms can be at risk too. We reach most calls the same day, Saturdays and Sundays included.',
+    'With January lows averaging close to 23F at CVG (NOAA normals), losing a boiler in a house in Hyde Park is more than an inconvenience for a newborn, an elderly parent or someone who is sick. In a long freeze, radiator piping in unheated rooms can be at risk too, so the cold costs more the longer it lasts. We reach most calls the same day, Saturdays and Sundays included.',
   commonIntro:
     'In Hyde Park most boiler calls come from 1920s and 1930s single houses, with some from older apartment buildings. Frequent problems:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A cold Hyde Park radiator often costs nothing to fix. If only its top is cool, bleed the air out with a radiator key. Then read the boiler pressure and refill a hot water system that has dropped low. See that the thermostat wants heat and the boiler switch is on. Heat back means you don’t need us. Send for us when pressure won’t hold, water sits under the boiler or at a valve, the pipes bang or kettle, the flame runs yellow, or the boiler locks out. If you smell gas, walk out, leave every switch alone, and phone the gas company or 911 once outside.',
+        body: 'A cold radiator in Hyde Park often costs nothing to fix. If only its top is cool, bleed the air out with a radiator key, then read the boiler pressure and refill a hot water system that has dropped low. Also see that the thermostat wants heat and the boiler switch is on. Heat back means you don’t need us. Send for us when pressure won’t hold, water sits under the boiler or at a valve, the pipes bang or kettle, the flame runs yellow, or the boiler locks out. If you smell gas, walk out, leave every switch alone, and phone the gas company or 911 once outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Hyde Park?',
-        body: 'Ignore the age of the house and read the boiler’s data plate. Many Hyde Park homes have had their boiler replaced at least once, and a bad circulator, zone valve, igniter or expansion tank on a sound one is a repair. A leaking heat exchanger or section, or a boiler that needs work every winter, is when replacement gets priced beside the repair; financing is available. A yearly tune-up, around 60 to 90 minutes before heating season, checks pressure, the expansion tank, safety controls, burner and venting, hunts for leaks and bleeds the radiators.',
+        body: 'Ignore the age of the house and read the boiler’s data plate. Many Hyde Park homes have had their boiler replaced at least once, and a bad circulator, zone valve, igniter or expansion tank on a sound one is a repair. A leaking heat exchanger or section, or a boiler that needs work every winter, is when replacement gets priced beside the repair, with financing available if you go that way. Whichever boiler you keep, a yearly tune-up of around 60 to 90 minutes before heating season checks pressure, the expansion tank, safety controls, burner and venting, hunts for leaks and bleeds the radiators.',
       },
     ],
     whyTitle: 'Why Hyde Park Homeowners Call Us',
@@ -50,7 +50,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'Why does one room in my Hyde Park house stay cold?',
-        a: 'Start by bleeding that radiator; trapped air is the most common cause. If it stays cold, check the radiator valve is fully open. A room added later, like an enclosed porch, may simply have too little radiator for its size, which we can assess.',
+        a: 'Trapped air is the most common cause, so start by bleeding that radiator. If it stays cold after that, check the radiator valve is fully open. When neither helps, the room itself may be the issue: one added later, like an enclosed porch, may simply have too little radiator for its size, which we can assess.',
       },
     ],
   },

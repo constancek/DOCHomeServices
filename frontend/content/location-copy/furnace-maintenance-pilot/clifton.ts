@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'Most fall tune-ups we do in Clifton are in houses older than anyone living in them. Census figures show 62.2% of homes were built in 1939 or earlier and almost nothing since 2000, so the furnace usually sits in a basement, on its second or third replacement, venting into a chimney that predates it. Gas heats close to two-thirds of homes. Big single houses share the streets with apartment buildings. You get a set price before we begin, and an honest word if nothing needs doing.',
+    'Most fall tune-ups we do in Clifton are in houses older than anyone living in them. Census figures show 62.2% of homes were built in 1939 or earlier and almost nothing since 2000, so the furnace usually sits in a basement, on its second or third replacement, venting into a chimney that predates it. Gas heats close to two-thirds of homes, and those furnaces serve big single houses as well as the apartment buildings that share the streets with them. You get a set price before we begin, and an honest word if nothing needs doing.',
   commonIntro:
     'In the big old houses and the apartment blocks near Ludlow Avenue, owners tend to call about:',
   localFaqs: [
     {
       q: 'We bought an old house in Clifton with no furnace records. Where do you start?',
-      a: 'With the venting and the heat exchanger, since an older basement setup hides most of its problems there. Then the filter, blower, burners and safety controls, and a full cycle at the end. You get a plain list of what we saw, and any repair comes with a price before we touch it.',
+      a: 'We start with the venting and the heat exchanger, since an older basement setup hides most of its problems there. After that we move on to the filter, blower, burners and safety controls, and we finish by running the furnace through a full cycle. You get a plain list of what we saw, and any repair comes with a price before we touch it.',
     },
     {
       q: 'I own a small apartment building in Clifton. Can you service every furnace in one visit?',
-      a: 'Yes. We work through the units on one day, one flat price per furnace, quoted up front. Tenants only need to give access. The city’s 70F rental heat rule sits with you as the owner, and we service furnaces, not leases. Anything we find gets priced unit by unit for your approval.',
+      a: 'Yes. We work through the units on one day, at one flat price per furnace quoted up front, and tenants only need to give access. Anything we find gets priced unit by unit for your approval. The city’s 70F rental heat rule sits with you as the owner, and we service furnaces, not leases.',
     },
   ],
   overrides: {
@@ -27,20 +27,20 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Clifton',
-        body: 'A visit here runs about an hour and usually starts at the chimney end, because a basement from the 1930s hides its problems in the flue. We trace the connector pipe, check draft, and inspect the heat exchanger for cracks. Then comes the routine half: the filter swapped, the blower wheel cleaned and its motor checked, the thermostat and control board put through a call for heat, wire connections tightened. Limit switch, flame sensor and pressure switch each get proven. Burners, igniter and flame are watched on light-off, and a full heating cycle closes it. Parts needing replacement are quoted; your answer decides.',
+        body: 'A visit here runs about an hour and usually starts at the chimney end, because a basement from the 1930s hides its problems in the flue. We trace the connector pipe, check draft, and inspect the heat exchanger for cracks. Then comes the routine half: the filter swapped, the blower wheel cleaned and its motor checked, the thermostat and control board put through a call for heat, and wire connections tightened. The safeties follow, with the limit switch, flame sensor and pressure switch each proven, and then burners, igniter and flame are watched on light-off before a full heating cycle closes it. Any parts needing replacement are quoted, and your answer decides.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Ring us if the furnace arrived with the house and nothing on paper, if you’ve moved in since spring, if the hot-dust smell from first firing still lingers several days on, if the cabinet picked up a rattle or whine, or if run times have shrunk. Apartment owners do best handling all units on one appointment. Spare yourself the bill if someone gave it a proper service within the year and it heats normally. A furnace blowing cold is a Furnace Repair booking. Once we’ve found a cracked heat exchanger, save that money for replacement. Boilers and heat pumps belong to other services.',
+        body: 'Ring us if the furnace arrived with the house and nothing on paper, if you’ve moved in since spring, if the hot-dust smell from first firing still lingers several days on, if the cabinet picked up a rattle or whine, or if run times have shrunk. Apartment owners do best handling all units on one appointment. If someone gave it a proper service within the year and it heats normally, spare yourself the bill. Some problems call for a different visit: a furnace blowing cold is a Furnace Repair booking, and once we’ve found a cracked heat exchanger, that money is better saved for replacement. Boilers and heat pumps belong to other services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Clifton',
-        body: 'Close to two homes in three burn gas in Clifton, so most visits center on burners, igniter, flame sensor, the gas shutoff and union, heat exchanger and flue. Electric heat takes most of the remainder, and that figure blends electric furnaces with heat pumps and baseboard. A real electric furnace gets its elements and sequencers metered, wiring tightened and airflow measured. Heat pumps go to heat pump service.',
+        body: 'Close to two homes in three burn gas in Clifton, so most visits center on burners, igniter, flame sensor, the gas shutoff and union, heat exchanger and flue. Electric heat takes most of the remainder, and that figure blends electric furnaces with heat pumps and baseboard. A real electric furnace gets its elements and sequencers metered, wiring tightened and airflow measured. Heat pumps go to heat pump service instead, because their checklist is different.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Book Furnace Maintenance With Us',
     whyParagraph:
-      'We know the basements under the old houses in Clifton and the closets in its apartments. Licensed, insured technicians who pass background checks and drug tests, upfront flat pricing, and a family business since 1993.',
+      'We know the basements under the old houses in Clifton and the closets in its apartments, and the people we send into them are licensed, insured technicians who pass background checks and drug tests. Pricing is flat and upfront, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Clifton?',

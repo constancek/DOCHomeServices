@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'On the east side of Cincinnati, Oakley has streets that pair pre-war houses near Madison Road with big, newer apartment buildings. Census figures show nearly half the homes dating from 1939 or earlier, and renters make up the larger share of households. The emergency we expect most arrives with heavy rain. In the July flash flood Duck Creek overflowed, and sewer backups and wet basements were reported across the city. Our plumber contains the water first and settles a flat rate with you before the lasting repair.',
+    'On the east side of Cincinnati, Oakley has streets that pair pre-war houses near Madison Road with big, newer apartment buildings. Census figures show nearly half the homes dating from 1939 or earlier, and renters make up the larger share of households, so an emergency here can mean an old basement or a stack of units. The one we expect most arrives with heavy rain: in the July flash flood Duck Creek overflowed, and sewer backups and wet basements were reported across the city. When water is coming in, our plumber contains it first and then settles a flat rate with you before the lasting repair.',
   emergencyParagraph:
-    'Sewage spreading over a basement floor where kids play, or a split line raining onto a finished family room, gets costlier with each hour. Cincinnati averages about 100 freezing nights per winter in NOAA normals, plenty of chances for exposed pipe to crack. We get a plumber to most streets off Madison Road the same day, including Sundays.',
+    'Sewage spreading over a basement floor where kids play, or a split line raining onto a finished family room, gets costlier with each hour it runs. Winter brings its share of these calls, since Cincinnati averages about 100 freezing nights per winter in NOAA normals, plenty of chances for exposed pipe to crack. Whatever the cause, we get a plumber to most streets off Madison Road the same day, including Sundays.',
   commonIntro:
     'Storm-season backups and cold-snap splits lead the list here, alongside two more:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Oakley',
-        body: 'Burst pipes cluster in the older half of the neighborhood. Water lines in pre-1940 houses have thinned over generations, and runs along an outer wall or in a chilly basement corner freeze when temperatures hold below freezing. A broken line can dump hundreds of gallons of water a day indoors, warping flooring and reaching outlets and wiring. Our plumber isolates the supply, inspects the line and repairs or replaces the damaged piece. We then bring pressure back, watch for weeping joints and explain how to keep that run warm through the next cold stretch.',
+        body: 'Burst pipes cluster in the older half of Oakley. Water lines in pre-1940 houses have thinned over generations, and runs along an outer wall or in a chilly basement corner freeze when temperatures hold below freezing. Once a line breaks, it can dump hundreds of gallons of water a day indoors, warping flooring and reaching outlets and wiring, so every hour counts. Our plumber isolates the supply, inspects the line and repairs or replaces the damaged piece. We then bring pressure back, watch for weeping joints and explain how to keep that run warm through the next cold stretch.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Oakley',
@@ -37,7 +37,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Oakley',
-        body: 'Shut the main valve. In older houses it usually sits in the basement where the service line passes through the front wall. With sewage on the floor, send kids and pets upstairs and stop using every drain. Raise valuables off the floor only if you can stay out of the dirty water. Should there be any smell of gas, leave first and call the gas utility or 911 outside. Phone help is available.',
+        body: 'Shut the main valve first. In older houses it usually sits in the basement where the service line passes through the front wall, so head there before anything else. With sewage on the floor, send kids and pets upstairs and stop using every drain, since each flush or rinse adds to what is already backing up. Raise valuables off the floor only if you can stay out of the dirty water. Should there be any smell of gas, leave first and call the gas utility or 911 from outside. Phone help is available while you wait for us.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Oakley Call Us for Emergency Plumbing',

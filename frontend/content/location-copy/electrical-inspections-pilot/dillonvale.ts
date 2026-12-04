@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale began as a 1940s subdivision, and Census figures put 73.2% of its homes in the 1940s and 1950s. Houses of that era were wired with few circuits per room and small panels or fuse boxes, and many have been added to piece by piece since. That patchwork is what most inspections here turn up. People book before a sale or purchase, or before adding central air or a car charger. We find the faults and price each repair before work starts.',
+    'Dillonvale began as a 1940s subdivision, and Census figures put 73.2% of its homes in the 1940s and 1950s. Houses of that era were wired with few circuits per room and small panels or fuse boxes, and many have been added to piece by piece since, so that patchwork is what most inspections here turn up. People usually book before a sale or purchase, or before adding central air or a car charger that the old wiring would have to carry. We find the faults and price each repair before work starts.',
   commonIntro:
     'Dillonvale’s postwar houses were built close together in time, so their wiring tends to age the same way. Common findings:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'Who signs off electrical work in Dillonvale?',
-      a: 'Dillonvale is in unincorporated Sycamore Township, next to Deer Park, and Inspection Bureau, Inc. (IBI) inspects permitted electrical work there. That’s the official check on one job. Ours covers the whole house and ends with a written report. When a repair needs a permit, we apply for it.',
+      a: 'Inspection Bureau, Inc. (IBI) inspects permitted electrical work there, because Dillonvale is in unincorporated Sycamore Township, next to Deer Park. That inspection is the official check on one job, while ours covers the whole house and ends with a written report. When a repair needs a permit, we apply for it.',
     },
   ],
   overrides: {
@@ -31,12 +31,12 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Dillonvale?',
-        body: 'The findings decide, though age counts for more here than in newer suburbs. Loose connections, a failing breaker, a missing GFCI: repairs. A fuse box or a small 1950s panel that can’t take central air or a charger: panel replacement. If we find cloth-covered wiring through most of the house, we price rewiring beside spot repairs so you can compare the two. You keep the report and decide, and you don’t need to hire us for the repairs. For permitted work we pull the permit and arrange the inspection.',
+        body: 'The findings decide, though age counts for more here than in newer suburbs. Loose connections, a failing breaker or a missing GFCI call for repairs. A fuse box or a small 1950s panel that can’t take central air or a charger calls for panel replacement. If we find cloth-covered wiring through most of the house, we price rewiring beside spot repairs so you can compare the two. You keep the report and decide, and you don’t need to hire us for the repairs. For permitted work we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Dillonvale Homeowners Call Us',
     whyParagraph:
-      'Dillonvale is 84.6% owner-occupied, mostly families in the original postwar houses. They get a licensed, insured electrician who has passed a background check and drug test, and a flat price before any work.',
+      'Dillonvale is 84.6% owner-occupied, mostly families in the original postwar houses, so the person who calls is usually the one living with the wiring. They get a licensed, insured electrician who has passed a background check and drug test, and a flat price before any work.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Dillonvale?',

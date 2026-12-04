@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage was a village long before Cincinnati annexed it in 1911, and the houses show it: Census figures date 68.5% of homes before 1940. So a new tank usually goes down steep basement stairs to a corner by the chimney, where the flue pipe, the gas cock and the water shutoffs are often as old as the plumbing. Rentals make up 43.4% of homes, many of them doubles off Vine Street. If one thermocouple is the whole problem, we’ll fix that. Otherwise you approve a flat price first.',
+    'Carthage was a village long before Cincinnati annexed it in 1911, and the houses show it, with Census figures dating 68.5% of homes before 1940. A new tank usually goes down steep basement stairs to a corner by the chimney, where the flue pipe, the gas cock and the water shutoffs are often as old as the plumbing. Rentals make up 43.4% of homes, many of them doubles off Vine Street. Whoever owns the house, we look at the old heater before talking about a new one: if one thermocouple is the whole problem, we’ll fix that, and otherwise you approve a flat price first.',
   emergencyParagraph:
-    'Water spreading from the base: turn the cold handle above the tank off, then its gas cock or breaker. Gas odor: out the front door, hands off switches, no relight, Duke Energy called from the curb. Carbon monoxide alarm going: everyone leaves. Babies, grandparents and anyone ill can’t wait; most tanks are swapped same day, weekends too.',
+    'If water is spreading from the base, turn off the cold handle above the tank, then its gas cock or breaker. If you smell gas, go out the front door without touching switches, don’t try a relight, and call Duke Energy from the curb. When a carbon monoxide alarm goes off, everyone leaves the house. Babies, grandparents and anyone ill can’t wait long for hot water, and most tanks are swapped same day, weekends too.',
   commonIntro:
     'Most heaters we replace in Carthage sit in basements far older than the tank itself. These are the signs the tank is done:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Carthage',
-        body: 'Start with the household. A double needs a heater sized for each unit’s tenants; a single house needs one sized for the family and the bathrooms, not a copy of the old label. Gas service is common in Carthage, so a gas heater usually connects to the existing line once we’ve tested it and confirmed the chimney or flue can vent the new unit. Electric is the option where gas isn’t there. Inside city limits the Department of Buildings & Inspections issues the permit; we pull it and haul the old tank off.',
+        body: 'Start with the household. A double needs a heater sized for each unit’s tenants, while a single house needs one sized for the family and the bathrooms, not a copy of the old label. Gas service is common in Carthage, so a gas heater usually connects to the existing line once we’ve tested it and confirmed the chimney or flue can vent the new unit, and where gas isn’t there, electric is the option. Whichever fuel it runs on, inside city limits the Department of Buildings & Inspections issues the permit, and we pull it and haul the old tank off.',
       },
       {
         title: 'Financing a New Water Heater in Carthage',

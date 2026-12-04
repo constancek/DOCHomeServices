@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 48.5% of homes in Erlanger were built between 1950 and 1979, so ducts tend to be there already, though they were sized for older equipment and often leak at the joints. Houses from 1990 on, 32.9% of the stock, are mostly a pad-and-lineset swap. Plenty of households rent, many in mid-size apartment buildings, where the owner decides on replacements. We price the job before touching it and mention a repair whenever it would get you through.',
+    'Census figures show 48.5% of homes in Erlanger were built between 1950 and 1979, so ducts tend to be there already, though they were sized for older equipment and often leak at the joints. Houses from 1990 on, 32.9% of the stock, are mostly a pad-and-lineset swap. Plenty of households rent, many in mid-size apartment buildings, and there the owner decides on replacements. Whoever makes the call, we price the job before touching it and mention a repair whenever it would get you through.',
   emergencyParagraph:
-    'In a July that normally peaks at 86F, according to the National Weather Service, a house without cooling wears hardest on babies, older parents and anyone ill or with lung trouble. If the air handler drips through a ceiling, switch it off. Stocked equipment usually goes in the same day, weekends included; otherwise you’ll know our fallback before we leave.',
+    'In a July that normally peaks at 86F, according to the National Weather Service, a house without cooling wears hardest on babies, older parents and anyone ill or with lung trouble. If the air handler drips through a ceiling, switch it off to stop the water. When the equipment you need is stocked on our truck, it usually goes in the same day, weekends included; otherwise you’ll know our fallback before we leave.',
   commonIntro:
     'Ranches, split-levels and apartment buildings all show the same few warning signs before an AC is past repair.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Erlanger',
-        body: 'We size from scratch, using the heat your house takes on through a Cincinnati summer, because the old label proves nothing. A system that’s oversized hits the thermostat setting fast and shuts off before the moisture comes out, so the house feels cool and clammy at once. Ducts from the 1950s through 1970s get a leak test and a size check, the condenser is matched to the indoor coil and furnace, and the pad is leveled with clearance. A full panel may need a service upgrade with Duke Energy Kentucky. Some all-electric houses suit a heat pump. We pull the permit and recover the old refrigerant.',
+        body: 'We size from scratch, using the heat your house takes on through a Cincinnati summer, because the old label proves nothing. A system that’s oversized hits the thermostat setting fast and shuts off before the moisture comes out, so the house feels cool and clammy at once. Ducts from the 1950s through 1970s get a leak test and a size check, the condenser is matched to the indoor coil and furnace, and the pad is leveled with clearance. On the electrical side, a full panel may need a service upgrade with Duke Energy Kentucky, and some all-electric houses suit a heat pump better. We pull the permit and recover the old refrigerant.',
       },
       {
         title: 'Financing a New AC in Erlanger',

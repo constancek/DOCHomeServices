@@ -27,15 +27,15 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Dry Run',
-        body: 'First the filter, swapped if it has gone grey. Then the cooling coil above the basement furnace gets a look, and we pour water down its drain to be sure it empties, since a spill in a finished basement soaks carpet. Out on the pad, the condenser fins are rinsed and the mulch, leaves and clippings around it raked back. A meter checks the capacitor, contactor and wiring, and the blower, airflow and thermostat are tested. Gauges then tell us about the charge, and a low one means a leak we quote, not a quick refill. One complete cooling cycle closes things out, and repairs wait for your yes.',
+        body: 'The visit starts with the filter, swapped if it has gone gray. Then the cooling coil above the basement furnace gets a look, and we pour water down its drain to be sure it empties, since a spill in a finished basement soaks carpet. Out on the pad, the condenser fins are rinsed and the mulch, leaves and clippings around it raked back. A meter checks the capacitor, contactor and wiring, and the blower, airflow and thermostat are tested. Gauges then tell us about the charge, and a low one means a leak we quote, not a quick refill. One complete cooling cycle closes things out, and repairs wait for your yes.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Plenty of houses from the 1980s and 1990s in Anderson Township still run equipment nobody has opened, and that is the clearest case for a spring visit. A recent move, damp concrete by the furnace, a fresh squeal, or a second floor slower to cool than it once was count as well. Pass if a technician serviced the system last spring and nothing has changed since. Lukewarm air at the registers or frost riding the copper makes it an AC Repair call. Equipment we’ve already said to replace is better handled by AC Installation & Replacement. Window units never need us. Keep a fresh filter in between visits.',
+        body: 'Plenty of houses from the 1980s and 1990s in Anderson Township still run equipment nobody has opened, and that is the clearest case for a spring visit. A recent move, damp concrete by the furnace, a fresh squeal, or a second floor slower to cool than it once was count as well. Pass if a technician serviced the system last spring and nothing has changed since. Some problems belong to other services: lukewarm air at the registers or frost riding the copper makes it an AC Repair call, and equipment we’ve already said to replace is better handled by AC Installation & Replacement. Window units never need us. Whatever you have, keep a fresh filter in between visits.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Dry Run',
-        body: 'Gas is the heating fuel in most homes here, by Census figures, and their central air conditioner hangs its coil on the furnace and rests through winter, so one spring visit covers it. A smaller group of homes heat with electricity, and some of those run a heat pump. It works through every season, so it comes back for a fall visit, when the reversing valve and defrost controls are tested.',
+        body: 'Gas is the heating fuel in most homes here, by Census figures, and their central air conditioner hangs its coil on the furnace and rests through winter, so one spring visit covers it. A smaller group of homes heat with electricity, and some of those run a heat pump, which works through every season and so comes back for a fall visit as well, when the reversing valve and defrost controls are tested.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'When should I book an AC tune-up in Dry Run?',
-        a: 'Spring is the season, and one visit a year is enough for central air. Book before the hot stretch, while the calendar has openings. Heat pump owners add a fall visit for the heating side. An early booking also means any repair we find gets done before you need the cooling.',
+        a: 'Spring is the season, and one visit a year is enough for central air. Booking before the hot stretch, while the calendar has openings, also means any repair we find gets done before you need the cooling. Heat pump owners add a fall visit, since the same outdoor unit carries the heating side through winter.',
       },
       {
         q: 'How can I take care of my AC between visits?',

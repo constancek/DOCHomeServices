@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Ask what fails underground in Turpin Hills and the answer splits by decade. Census figures date the median house to 1977, so the earlier half of the area leans toward clay or cast-iron laterals where roots have crept into joints, while the later half drains through plastic that more often dips or slips at a coupling. Much of the area sits on hill ground over the Little Miami. Our plumber runs a camera, plays back what it saw and prices the job on paper before a spade touches dirt.',
+    'Ask what fails underground in Turpin Hills and the answer splits by decade. Census figures date the median house to 1977, so the earlier half of the area leans toward clay or cast-iron laterals where roots have crept into joints, while the later half drains through plastic that more often dips or slips at a coupling. Since much of the area sits on hill ground over the Little Miami, the surface tells you little about which problem you have. Our plumber runs a camera, plays back what it saw and prices the job on paper before a spade touches dirt.',
   emergencyParagraph:
-    'Raw sewage on a basement floor is a health problem before it is a plumbing one. Toddlers, and anyone whose immunity is low, should stay upstairs until it’s cleaned, and nobody should flush or shower in the meantime. Most sewer calls from Turpin Hills see a plumber arrive that same day, Saturdays and Sundays too.',
+    'Raw sewage on a basement floor is a health problem before it is a plumbing one. Toddlers, and anyone whose immunity is low, should stay upstairs until it’s cleaned, and nobody should flush or shower in the meantime, since every drop sent down the line can push more back up through the floor drain. The wait is usually short, since most sewer calls from Turpin Hills see a plumber arrive that same day, Saturdays and Sundays too.',
   commonIntro:
     'Four warnings tend to show up first around Turpin Hills.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Turpin Hills',
-        body: 'For a house from the Sixties or Seventies, a camera run every couple of years keeps surprises small. Do the same before buying and after any backup that comes back. Cast iron tends to give out after 50 to 75 years and clay after 50 to 60 years, and the oldest laterals in Turpin Hills are closing in on that. A cleanout between visits scours away grease and soap film.',
+        body: 'For a house from the Sixties or Seventies, a camera run every couple of years keeps surprises small, and the same goes before buying and after any backup that comes back. That timing comes from age, since cast iron tends to give out after 50 to 75 years and clay after 50 to 60 years, and the oldest laterals in Turpin Hills are closing in on that. A cleanout between visits scours away grease and soap film.',
       },
     ],
     whyTitle: 'Why Households in Turpin Hills Choose Us for Sewer Repair',

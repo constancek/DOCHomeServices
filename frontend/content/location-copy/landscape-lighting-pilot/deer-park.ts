@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'In Deer Park, plenty of our yard lighting calls begin with a tired old kit, its twist-ons gone green underground and half its stakes dark. Census figures put the median house at 1947, and most went up before 1960, so a typical lot is snug: a short walk, a stoop, foundation shrubs and a maple or oak older than anyone on the street. Roughly one home in four is rented. We stroll the lot together, pin down each fixture spot and hand you one fixed price ahead of any trenching.',
+    'In Deer Park, plenty of our yard lighting calls begin with a tired old kit, its twist-ons gone green underground and half its stakes dark. Census figures put the median house at 1947, and most went up before 1960, so a typical lot is snug: a short walk, a stoop, foundation shrubs and a maple or oak older than anyone on the street. Roughly one home in four is rented, so the call may come from an owner who lives there or one who doesn’t. In both cases we stroll the lot together, pin down each fixture spot and hand you one fixed price ahead of any trenching.',
   commonIntro:
     'Deer Park is mostly 1940s and 1950s houses on snug lots under big old trees. Owners there tend to phone us over one of these:',
   localFaqs: [
@@ -48,7 +48,7 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost for a yard in Deer Park?',
-        a: 'Light count and wire length drive it, and lot size barely matters. Snug lots here keep the wire short, which helps. After a walk around the house we name one fixed number before digging, and financing is open to homeowners who qualify.',
+        a: 'The price depends on how many lights you want and how much wire it takes to reach them, and lot size barely matters. Snug lots here keep the wire runs short, which helps hold the cost down. After a walk around the house with you, we name one fixed number before any digging, and financing is open to homeowners who qualify.',
       },
       {
         q: 'Are LED landscape lights better than the halogen ones we have now?',

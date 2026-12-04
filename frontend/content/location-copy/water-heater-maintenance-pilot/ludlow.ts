@@ -8,11 +8,11 @@ export const ludlow: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Water came into our basement in the north end of Ludlow. Can we keep using the heater?',
-      a: 'Not until someone has opened it up. Wet burners, gas valves and controls make it a repair inspection before any relighting, and the tank is often replaced. Flushing is for a heater behaving itself. The low north end went under in April 2025; tell us how high the water got in your basement when you call.',
+      a: 'Not until someone has opened it up. Floodwater on the burners, gas valves and controls makes it a repair inspection before any relighting, and the tank is often replaced. A flush is upkeep for a heater behaving itself, so it won’t help here. The low north end went under in April 2025, so when you call, tell us how high the water got in your basement, since that shows which parts sat underwater.',
     },
     {
       q: 'I rent one side of a two-family house in Ludlow. Who handles the water heater?',
-      a: 'The owner, because the heater is theirs. Put noise or short hot water to them in writing. We service water heaters, not leases. Landlords with a two-family house usually have us do both sides together, one trip down the cellar steps rather than two.',
+      a: 'The owner, because the heater is theirs, so put noise or short hot water to them in writing. We service water heaters, not leases, and the owner is who books us. Landlords with a two-family house usually have us do both sides together, one trip down the cellar steps rather than two.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A service makes sense when the heater runs but nobody has ever drained it, when you bought the house with no paperwork, or when crackling or rumbling has just started. With a two-family house in Ludlow, both tanks fit one visit. It doesn’t make sense once the tank is seeping from its shell; that tank is done, and we’d quote the replacement. Rust in the hot water, or a heater obviously at the end, earns the same blunt advice: hold onto the money for the new one. Yearly is the rhythm we recommend.',
+        body: 'A service makes sense when the heater runs but nobody has ever drained it, when you bought the house with no paperwork, or when crackling or rumbling has just started, and in a two-family house in Ludlow both tanks fit one visit. It doesn’t make sense once the tank is seeping from its shell, because that tank is done and we’d quote the replacement instead. Rust in the hot water, or a heater obviously at the end, earns the same blunt advice: hold onto the money for the new one. For a heater still worth keeping, yearly is the rhythm we recommend.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Ludlow',
-        body: 'Gas service is the norm in Ludlow, so a tank there usually gets a flame and flue check on top of the flush and rod inspection, while electric tanks get element tests. Tankless units are descaled instead, cleaning solution pumped round the heat exchanger, and their inlet screen is rinsed. In a tight cellar, tankless can free up floor; we’ll raise it once if it fits.',
+        body: 'Gas service is the norm in Ludlow, so a tank there usually gets a flame and flue check on top of the flush and rod inspection, while electric tanks get element tests. Tankless units are descaled instead, with cleaning solution pumped around the heat exchanger, and their inlet screen is rinsed. Because a tankless unit hangs on the wall, it can free up floor in a tight cellar, and we’ll raise that option once if it fits.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Can I drain the heater myself in an old basement?',
-        a: 'Running off a few gallons between our visits is fine if you’re handy. Pre-war basements here, though, often have a decades-old valve that drips for good once disturbed. Leave that valve, the gas burner and the relief valve test to us.',
+        a: 'Running off a few gallons between our visits is fine if you’re handy. The catch in pre-war basements here is the drain valve itself, which is often decades old and drips for good once disturbed. Leave that valve, the gas burner and the relief valve test to us.',
       },
     ],
   },

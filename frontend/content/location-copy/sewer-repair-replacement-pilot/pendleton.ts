@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'In Pendleton, sewer work divides between very old laterals and brand-new ones. Census figures put about eight in ten homes here at 1939 or earlier, and almost nothing was built between then and 2010, when construction picked up again. The older buildings more often have clay or cast-iron pipe worn by roots and rust, while the new ones need a lateral laid right the first time. Roughly six in ten households rent. You approve a fixed written price after the scope, before anyone digs.',
+    'In Pendleton, sewer work divides between very old laterals and brand-new ones. Census figures put about eight in ten homes here at 1939 or earlier, and almost nothing was built between then and 2010, when construction picked up again. The older buildings more often have clay or cast-iron pipe worn by roots and rust, while the new ones need a lateral laid right the first time. Roughly six in ten households rent, so the owner is often the one signing off, and that approval comes as a fixed written price after the scope, before anyone digs.',
   emergencyParagraph:
-    'Raw sewage on a basement floor in Pendleton calls for clearing the room. Toddlers and any neighbor whose immune system is run down should stay out, and every flat on the lateral should pause its taps and toilets. MSD expects backups inside City of Cincinnati limits logged within 48 hours. We reach most sewer calls that same day, Sundays too.',
+    'Raw sewage on a basement floor in Pendleton calls for clearing the room. Toddlers and any neighbor whose immune system is run down should stay out, and every flat on the lateral should pause its taps and toilets so nothing more comes up. Report it promptly too, since MSD expects backups inside City of Cincinnati limits logged within 48 hours. We reach most sewer calls that same day, Sundays too.',
   commonIntro:
     'In the rowhouses and small apartment buildings of Pendleton, a worn lateral usually shows up in one of these ways.',
   localFaqs: [
@@ -37,16 +37,16 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Pendleton',
-        body: 'In Pendleton, an older building should have its lateral scoped every couple of years, and buyers should watch the video before closing. A repeat backup is reason enough as well. Scheduled cleanouts keep grease and debris from building up in a pipe that several flats share, and each recording gives the next scope a baseline to compare against. New laterals benefit too.',
+        body: 'In Pendleton, an older building should have its lateral scoped every couple of years, and buyers should watch the video before closing, as should anyone dealing with a repeat backup. Between scopes, scheduled cleanouts keep grease and debris from building up in a pipe that several flats share, and each recording gives the next scope a baseline to compare against. New laterals benefit from that baseline too.',
       },
     ],
     whyTitle: 'Why Building Owners in Pendleton Choose Us for Sewer Repair',
     whyParagraph:
-      'A licensed plumber puts the scope down before any figure, plays owners the recording and names the side of the property line where the break sits. Plans follow Cincinnati code, and the finished lateral gets its own scope.',
+      'A licensed plumber puts the scope down before giving any figure, plays owners the recording and names which side of the property line the break sits on. The plans follow Cincinnati code, and once the work is done, the finished lateral gets a scope of its own.',
     sharedFaqs: [
       {
         q: 'How can a landlord tell the lateral is failing in Pendleton?',
-        a: 'Problems appear in several places at once. If the lowest flat’s floor drain backs up when others run water, or toilets in different units gurgle together, the lateral is the likely cause rather than a fixture. Tenants who notice should report it to management that day.',
+        a: 'When the lateral is failing, problems appear in several places at once rather than at one fixture. If the lowest flat’s floor drain backs up when others run water, or toilets in different units gurgle together, the shared line is the likely cause, since a single bad fixture would only trouble its own unit. Tenants who notice either sign should report it to management that day.',
       },
       {
         q: 'What decides the price of sewer work in Pendleton?',

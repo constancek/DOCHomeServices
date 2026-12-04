@@ -12,7 +12,7 @@ export const florence: LocationServiceCopy = {
     },
     {
       q: 'Do electric furnaces in Florence need yearly maintenance too?',
-      a: 'They do, though the visit looks different. No flame and no flue, but heating elements burn out, sequencers stick and wire connections loosen, and a clogged filter or dusty blower makes the elements run hot. A yearly check catches that before a cold night does.',
+      a: 'They do, though the visit looks different. There’s no flame and no flue, but heating elements burn out, sequencers stick and wire connections loosen, and a clogged filter or dusty blower makes the elements run hot. A yearly check catches that before a cold night does.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const florence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Florence',
-        body: 'In Florence, a tune-up opens at the filter, swapped if it’s loaded. The blower motor gets inspected and its wheel brushed out. A call for heat from the thermostat lets us watch the control board work, and every wire terminal gets snugged. On gas units the safety trio, limit switch, flame sensor, pressure switch, is tested one by one, the igniter lights the burners while we read the flame, the heat exchanger is examined for cracks and the vent is followed out. Condo closets get a look at clearance and return air. One complete cycle on heat, then quotes for any repair, done only with approval.',
+        body: 'In Florence, a tune-up opens at the filter, which gets swapped if it’s loaded. Next the blower motor gets inspected and its wheel brushed out. A call for heat from the thermostat lets us watch the control board work, and every wire terminal gets snugged. Gas units get more attention: the safety trio of limit switch, flame sensor and pressure switch is tested one by one, the igniter lights the burners while we read the flame, the heat exchanger is examined for cracks and the vent is followed out. In condo closets we also look at clearance and return air. The visit ends with one complete cycle on heat, then quotes for any repair, done only with your approval.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking makes sense in Florence for a furnace with no paperwork, a condo or ranch you’ve just closed on, or any new squeal, rattle, short cycling or burning smell that outstays the opening days of heat. Landlords save trips by running every unit in one fall round. It’s wasted money on a furnace we serviced within the year that still runs normally. No heat at all is a Furnace Repair call. Many homes here run heat pumps, and those want heat pump service instead. Between visits: clean filters, unblocked vents, fresh thermostat batteries. Once a year is plenty.',
+        body: 'Booking makes sense in Florence for a furnace with no paperwork, a condo or ranch you’ve just closed on, or any new squeal, rattle, short cycling or burning smell that outstays the opening days of heat. Landlords save trips by running every unit in one fall round. It’s wasted money on a furnace we serviced within the year that still runs normally, and a house with no heat at all needs a Furnace Repair call rather than a tune-up. Many homes here run heat pumps, and those want heat pump service instead. Between visits, keep the filters clean, the vents unblocked and fresh batteries in the thermostat, and once a year is plenty for the service itself.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Florence',

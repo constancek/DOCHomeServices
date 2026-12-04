@@ -48,7 +48,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Will we have running water during a repipe in Batavia?',
-        a: 'For almost the whole job. The supply goes off only in brief spells while a new line is joined, with a heads-up first. Start to finish, the work fills somewhere between a few days and roughly a week.',
+        a: 'Yes, for almost the whole job. The supply goes off only in brief spells while a new line is joined, and you get a heads-up before each one. Those spells are short next to the full length of the work, which runs somewhere between a few days and roughly a week from start to finish.',
       },
       {
         q: 'How do you price repiping a house in Batavia?',

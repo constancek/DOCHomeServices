@@ -27,7 +27,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in East Walnut Hills',
-        body: 'Tall rooms soak up light, and a single fixture seldom reaches the corners. Good placement begins with where light ought to fall: counters, the reading chair, the path from door to stair. Cans spread too wide leave dim bands between pools, and cans packed close make a room glare. We study the layout and the plaster, sketch positions with you, choose suitable housings, run cable, mount each can and test it. You hear how many fixtures we suggest, and why, before any quote. If a current light flickers, check whether its dimmer was built with LED in mind.',
+        body: 'Tall rooms soak up light, and a single fixture seldom reaches the corners. Good placement begins with where light ought to fall: counters, the reading chair, the path from door to stair. Cans spread too wide leave dim bands between pools, and cans packed close make a room glare. We study the layout and the plaster, sketch positions with you, choose suitable housings, run cable, mount each can and test it, and you hear how many fixtures we suggest, and why, before any quote. If a light you already have flickers, the first thing to check is whether its dimmer was built with LED in mind.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in East Walnut Hills',
@@ -35,7 +35,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in East Walnut Hills',
-        body: 'LED cans set above an island or counter run throw light onto the work rather than onto your back. A damp-listed can keeps a bathroom bright without fogging. Over built-ins or paintings, adjustable trims add a gentle wash. Hallways lose their single dim globe. LEDs draw less power than incandescent bulbs and last for years, so a lofty ceiling stops meaning ladder season.',
+        body: 'LED cans set above an island or counter run throw light onto the work rather than onto your back. In a bathroom, a damp-listed can keeps the room bright without fogging, and over built-ins or paintings, adjustable trims add a gentle wash. Hallways lose their single dim globe for light that reaches the whole length. Because LEDs draw less power than incandescent bulbs and last for years, a lofty ceiling stops meaning ladder season.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for Recessed Lighting',

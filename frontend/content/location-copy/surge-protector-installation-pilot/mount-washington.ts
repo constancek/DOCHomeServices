@@ -31,11 +31,11 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Mount Washington',
-        body: 'Lots of people in the neighborhood rent, and if a TV, a computer and a router are what you need guarded, two decent strips handle it without an electrician. Homeowners with central air, a gas furnace, a kitchen of electronic appliances and a house full of connected gadgets are the ones the whole-home unit is built for, and they’d still keep strips behind the TV and computers. Weigh two things. A breaker that keeps tripping or lights that waver can mean a bad splice or a worn panel, and we look for that before anyone mentions surge protection. An old strip that once took a beating may be shot.',
+        body: 'Lots of people in the neighborhood rent, and if a TV, a computer and a router are what you need guarded, two decent strips handle it without an electrician. The whole-home unit is built for homeowners with central air, a gas furnace, a kitchen of electronic appliances and a house full of connected gadgets, and they’d still keep strips behind the TV and computers. Two more things are worth weighing before you decide. A breaker that keeps tripping or lights that waver can mean a bad splice or a worn panel, and we look for that before anyone mentions surge protection. And an old strip that once took a beating may be shot, so it may not be guarding anything now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Mount Washington',
-        body: 'Not every 1950s box on the hill has a free breaker space and a sensible place to mount a protector near the main. When yours is full or failing, Electrical Panel Replacement is priced separately, and whether to go ahead is up to you. The protector is installed to code and per the maker’s instructions, then tested. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city addresses, and we take that paperwork off your hands.',
+        body: 'Not every 1950s box on the hill has a free breaker space and a sensible place to mount a protector near the main. When yours is full or failing, Electrical Panel Replacement is priced separately, and whether to go ahead is up to you. Once there is room, the protector is installed to code and per the maker’s instructions, then tested. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city addresses, and we take that paperwork off your hands.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Surge Protection',

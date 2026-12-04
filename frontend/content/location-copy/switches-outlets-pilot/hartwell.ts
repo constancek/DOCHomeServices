@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was platted in 1868 as a railroad suburb, and Census figures show a median build of 1949, with about one home in three dating before 1940. Rooms of that age were given very few places to plug in, so you see cords under rugs and two-slot receptacles without a ground. Most homes here are rentals. Before quoting, we test the receptacle, its circuit and the panel; if a reset or a breaker solved it, that’s what we report, and the price is set up front.',
+    'Hartwell was platted in 1868 as a railroad suburb, and Census figures show a median build of 1949, with about one home in three dating before 1940. Rooms of that age were given very few places to plug in, which is why you see cords under rugs and two-slot receptacles without a ground. Most homes here are rentals, and those old receptacles have often stayed in place through years of use. Before quoting, we test the receptacle, its circuit and the panel; if a reset or a breaker solved it, that’s what we report, and any price is set up front.',
   emergencyParagraph:
-    'A receptacle that’s warm, charred or smoky, a switch crackling inside the wall, a tingle off a lamp, a plug welded in, or a breaker that won’t hold after one reset are today problems. We reach most of them same day, weekends too. Only touch the panel from a dry floor. Smoke or fire means getting out, then 911.',
+    'A receptacle that’s warm, charred or smoky, a switch crackling inside the wall, a tingle off a lamp, a plug welded in, or a breaker that won’t hold after one reset are today problems, and we reach most of them same day, weekends too. While you wait, only touch the panel from a dry floor. If there is smoke or fire, get out, then call 911.',
   commonIntro:
     'In the older doubles, apartment buildings and single houses around Hartwell, these four are the regulars:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Hartwell',
-        body: 'A good share of the no-power calls from Hartwell get solved by a GFCI reset somewhere unexpected, a bathroom upstairs, the basement by the tubs or an outdoor box, and one trip there can darken a bedroom. Push every reset you find. Then go to the breakers and look for one that sits halfway. Try any switch near the door in case it feeds that receptacle. Power back means skip the call. USB plates and smart switches don’t fix anything; they’re extras. Warmth, buzzing, scorch marks, sparks, or a breaker that won’t hold after one reset are electrician territory.',
+        body: 'A good share of the no-power calls from Hartwell get solved by a GFCI reset somewhere unexpected, a bathroom upstairs, the basement by the tubs or an outdoor box, and one trip there can darken a bedroom. Push every reset you find, then go to the breakers and look for one that sits halfway. Try any switch near the door too, in case it feeds that receptacle. Power back means skip the call. Swapping in USB plates or smart switches won’t fix a dead outlet, since they’re extras rather than repairs. Warmth, buzzing, scorch marks, sparks, or a breaker that won’t hold after one reset are electrician territory.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Hartwell',
@@ -54,7 +54,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I rewire an outlet myself in Hartwell?',
-        a: 'In older houses in Hartwell, boxes can hold crumbling insulation, no ground wire and a circuit feeding half the floor. A replacement has to be grounded, matched to its circuit and installed to code. A licensed electrician catches what a quick swap would bury behind a new plate.',
+        a: 'In older houses in Hartwell, an outlet box can hold crumbling insulation, no ground wire and a circuit feeding half the floor, and none of that shows until the cover plate comes off. A replacement has to be grounded, matched to its circuit and installed to code, so the job is more than trading one device for another. A licensed electrician catches what a quick swap would bury behind a new plate.',
       },
     ],
   },

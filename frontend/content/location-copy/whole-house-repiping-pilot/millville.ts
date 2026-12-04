@@ -31,7 +31,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Millville',
-        body: 'We look over the entire system before suggesting a thing. Houses of this age have often had pieces swapped during earlier repairs. If a single run is failing and the rest is newer copper in good shape, our plumber repairs that run alone. If galvanized still makes up most of the supply lines, drips keep returning or the corrosion runs deep, replacing everything is the stronger value. A kitchen or bathroom remodel opens the walls at a convenient time. The written scope always comes before any work.',
+        body: 'We look over the entire system before suggesting a thing, because houses of this age have often had pieces swapped during earlier repairs. If a single run is failing and the rest is newer copper in good shape, our plumber repairs that run alone. If galvanized still makes up most of the supply lines, drips keep returning or the corrosion runs deep, replacing everything is the stronger value. Timing can help too, since a kitchen or bathroom remodel opens the walls at a convenient moment for new pipe. Whichever way it goes, the written scope always comes before any work.',
       },
       {
         title: 'Living at Home During a Repipe in Millville',

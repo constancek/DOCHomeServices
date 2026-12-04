@@ -31,7 +31,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spring service earns its keep on an AC with no records, a house bought in the last few months, a damp patch by the indoor unit, a buzz that’s new, or an upstairs that never catches up. Landlords in Carthage with several rentals save a trip by grouping them. If a technician went through the AC last year and it runs the same, the visit can wait. An AC that has stopped cooling or frozen up belongs with AC Repair. Once we’ve said a system is due for replacing, tuning it wastes money. We don’t service window units. Changing filters and clearing the gap beside the condenser are owner jobs.',
+        body: 'Spring service earns its keep on an AC with no records, a house bought in the last few months, a damp patch by the indoor unit, a buzz that’s new, or an upstairs that never catches up, and landlords in Carthage with several rentals save a trip by grouping them. If a technician went through the AC last year and it runs the same, the visit can wait. Other cases call for something else: an AC that has stopped cooling or frozen up belongs with AC Repair, once we’ve said a system is due for replacing, tuning it wastes money, and window units aren’t something we service. Between visits, changing filters and clearing the gap beside the condenser are owner jobs.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Carthage',

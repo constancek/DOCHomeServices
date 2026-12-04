@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville was a village called Madison until Cincinnati took it in during 1911, and its lighting jobs split along that history. Around Whetsel and Bramble Avenues, about two of every three houses predate 1940, with plaster ceilings, small pans and often no ground. Near Red Bank and Madison Roads, much of the housing has gone up since 2000, including large apartment buildings, and about half of all homes in the neighborhood are rented. We size up the box and old splices, then quote.',
+    'Madisonville was a village called Madison until Cincinnati took it in during 1911, and its lighting jobs split along that history. Around Whetsel and Bramble Avenues, about two of every three houses predate 1940, with plaster ceilings, small pans and often no ground. Near Red Bank and Madison Roads, much of the housing has gone up since 2000, including large apartment buildings, and about half of all homes in the neighborhood are rented. Whichever side of that history your place sits on, we size up the box and old splices before we quote.',
   commonIntro:
     'From the old frame houses on the Whetsel side to the newer townhomes, these four requests reach us most in Madisonville.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'Who books light fixture work for an apartment in Madisonville?',
-      a: 'Whoever runs the building. Ask the owner or leasing office, who signs off and puts you on our schedule. Under ORC 5321.04(A)(4), an Ohio landlord owes tenants supplied electrical fixtures kept in good and safe working order. Our crew deals in wire and boxes, never lease terms. Bulbs are fair game for tenants.',
+      a: 'Whoever runs the building. Ask the owner or leasing office, who signs off and puts you on our schedule, since under ORC 5321.04(A)(4) an Ohio landlord owes tenants supplied electrical fixtures kept in good and safe working order. Tenants can still swap their own bulbs. Our crew deals in wire and boxes, never lease terms.',
     },
     {
       q: 'Who signs off on a new light location in Madisonville?',
@@ -31,7 +31,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Madisonville',
-        body: 'Around Madisonville, owners of the older houses often tell us the kitchen was redone but the lights never were. Before blaming the fixture, put in a fresh lamp, toggle the switch, look for a tripped handle in the panel and confirm the dimmer says LED. Once the old fixture is lowered, the pan, its screws and the wire jackets tell the story, and we also meter for ground. Brittle conductors get cut back or replaced to meet code. The new light is then bolted up, spliced and flicked on in front of you.',
+        body: 'Around Madisonville, owners of the older houses often tell us the kitchen was redone but the lights never were. Before blaming the fixture, put in a fresh lamp, toggle the switch, look for a tripped handle in the panel and confirm the dimmer says LED. Once the old fixture is lowered, the pan, its screws and the wire jackets tell the story, and we also meter for ground. Any brittle conductors get cut back or replaced to meet code, and only then is the new light bolted up, spliced and flicked on in front of you.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Madisonville',
@@ -39,7 +39,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Madisonville',
-        body: 'LED is now standard in fixtures, and it brings a clean glow, small electric draw, cool glass and bulbs that seldom fail. For a pre-war kitchen with one ceiling box, pendants and a sink light change everything. Townhome living rooms look best with a ceiling light and wall sconces working together, and dining tables want a fixture hung right over the middle.',
+        body: 'LED is now standard in fixtures, and it brings a clean glow, small electric draw, cool glass and bulbs that seldom fail, which makes it easy to add light where a room has always gone without. For a pre-war kitchen with one ceiling box, pendants and a sink light change everything. Townhome living rooms look best with a ceiling light and wall sconces working together, and dining tables want a fixture hung right over the middle.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of a light fixture set in Madisonville?',
-        a: 'With one flat figure, written once the ceiling box has been opened. Inputs are how heavy and elaborate the fixture is, a pan too weak to keep, an absent ground, and reuse versus a fresh location. Homeowners who qualify can finance a multi-room relight.',
+        a: 'It’s one flat figure, written once the ceiling box has been opened. What goes into it is how heavy and elaborate the fixture is, whether a pan is too weak to keep, whether a ground is missing, and whether we reuse the old spot or wire a fresh location. Homeowners who qualify can finance a multi-room relight.',
       },
       {
         q: 'How long will it take to install a light in a plaster ceiling?',
@@ -56,7 +56,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Why do new light fixtures come with LED bulbs?',
-        a: 'Makers moved to LED because it lights steadily on far less electricity, stays cool, and goes ages between replacements. Households end up spending less to light rooms. Pair LED fixtures with a dimmer built for them, since older dimmers can cause flicker.',
+        a: 'Makers moved to LED because it lights steadily on far less electricity, stays cool, and goes ages between replacements, so households end up spending less to light rooms. To keep that light steady, pair LED fixtures with a dimmer built for them, since older dimmers can cause flicker.',
       },
     ],
   },

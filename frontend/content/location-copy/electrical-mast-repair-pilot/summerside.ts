@@ -33,7 +33,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Summerside',
-        body: 'Weather drives most mast calls in Summerside. When a branch comes to rest on the overhead wires, its pull lands on the pipe above your roof while the pole, sunk deep, stays put. A windy stretch tips a mast gradually too. A lean becomes a repair once it cracks the roof seal or tugs the drop clamp loose, opening a path for water and keeping the utility from reconnecting. Questions about storm damage to the pipe, weatherhead or meter go to your own insurance company, not the utility. Once the weather clears, stand on the driveway and see whether the weatherhead still hugs the wall.',
+        body: 'Weather drives most mast calls in Summerside. When a branch comes to rest on the overhead wires, its pull lands on the pipe above your roof while the pole, sunk deep, stays put, and a windy stretch tips a mast gradually too. A lean becomes a repair once it cracks the roof seal or tugs the drop clamp loose, opening a path for water and keeping the utility from reconnecting. Once the weather clears, stand on the driveway and see whether the weatherhead still hugs the wall. If storm damage has reached the pipe, weatherhead or meter, questions about it go to your own insurance company, not the utility.',
       },
       {
         title: 'The Utility’s Side and Yours in Summerside',

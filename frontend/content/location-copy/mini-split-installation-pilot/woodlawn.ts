@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Woodlawn, and Where It Doesn’t',
-        body: 'Because most houses in the village came with ducts, a mini-split usually plugs a gap in Woodlawn, such as a bonus room, a lower level or an apartment bedroom forever behind the thermostat. A room someone wants to run on its own fits too. We hold back when something cheaper is to blame, like a shut register, a filthy filter or a split duct, and those get tested first. Seldom-used rooms can keep a window unit. A central AC at the end of the road may justify AC Installation & Replacement instead. Owners see each route priced, then pick.',
+        body: 'Because most houses in the village came with ducts, a mini-split usually plugs a gap in Woodlawn, such as a bonus room, a lower level or an apartment bedroom forever behind the thermostat, and a room someone wants to run on its own fits too. We hold back when something cheaper is to blame, like a shut register, a filthy filter or a split duct, so those get tested first. Seldom-used rooms can keep a window unit, and a central AC at the end of the road may justify AC Installation & Replacement instead. Owners see each route priced, then pick.',
       },
       {
         title: 'Choosing the Right Mini-Split in Woodlawn',
@@ -40,7 +40,7 @@ export const woodlawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We quote each apartment separately, plan around tenants and keep managers posted in Woodlawn. Technicians hold licenses and insurance and have cleared background checks and drug tests, and one family has owned the company since 1993.',
+      'In Woodlawn, we quote each apartment separately, plan the installs around tenants and keep managers posted as each unit is finished. Our technicians hold licenses and insurance and have cleared background checks and drug tests, and one family has owned the company since 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in an apartment in Woodlawn?',

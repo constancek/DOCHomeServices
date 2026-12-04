@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'Most panel jobs in Downtown Cincinnati are one unit at a time. Census figures show about seven in ten homes here heat with electricity, so each unit panel carries the heat, the cooling and the cooking. Older converted buildings often have a small unit panel that a renovation pushed to its limit. In the towers built since 2010, owners call when they remodel or add circuits. We check your unit panel, its breakers and the feeder first, say if a breaker will do, and set the price before work.',
   emergencyParagraph:
-    'Call us and management if your unit panel smells burnt, feels hot, crackles or shows scorch marks, or a breaker shuts off after a reset. Don’t touch a panel that water from upstairs has reached, and flip breakers when dry. With smoke or fire, take the stairs out and call 911. Most calls get a same-day visit, weekends included.',
+    'Call us and management if your unit panel smells burnt, feels hot, crackles or shows scorch marks, or if a breaker shuts off again after a reset. Don’t touch a panel that water from upstairs has reached, and flip breakers only when you and the floor are dry. With smoke or fire, take the stairs out and call 911. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Downtown Cincinnati runs from converted older buildings to towers built since 2010, and these are the unit panel signs we see in both:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Downtown Cincinnati',
-        body: 'In an all-electric unit, a new panel gives the heat, cooling and kitchen the capacity to run together without breakers dropping on a cold night. Owners renovating a condo get room for an induction range, a second bathroom or a home office. Every circuit gets a clear label, which helps when a unit changes tenants or owners. For a condo sale, the buyer’s inspector opens the unit panel, and a current one keeps it off the report. A new panel also means fewer service calls for the owner and fewer problems later.',
+        body: 'In an all-electric unit, a new panel gives the heat, cooling and kitchen the capacity to run together without breakers dropping on a cold night. Owners renovating a condo get room for an induction range, a second bathroom or a home office. Every circuit gets a clear label, which helps when a unit changes tenants or owners, and a sale is where a current panel earns its keep: the buyer’s inspector opens the unit panel, and a new one stays off the report. In the years after, it also means fewer service calls for the owner and fewer problems later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Downtown Cincinnati',
-        body: 'The building’s age tells us little; the unit panel itself tells us what it needs. A breaker that trips under normal use, one lug that has heated and darkened, or a single circuit with a fault is fixed in place. When a renovation has used every space, when there’s scorching, or when breakers for that panel are no longer stocked, a replacement makes more sense. Owners see both costs before choosing. In a unit with no power to part of the kitchen or bath, first look for a GFCI outlet that has tripped and press reset, and try the breaker once to see if it holds.',
+        body: 'The building’s age tells us little; the unit panel itself tells us what it needs. A breaker that trips under normal use, one lug that has heated and darkened, or a single circuit with a fault is fixed in place. When a renovation has used every space, when there’s scorching, or when breakers for that panel are no longer stocked, a replacement makes more sense. Owners see both costs before choosing. Not every dead circuit points to the panel, though: in a unit with no power to part of the kitchen or bath, first look for a GFCI outlet that has tripped and press reset, and try the breaker once to see if it holds.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Downtown Cincinnati',
@@ -42,7 +42,7 @@ export const downtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Condo Owners and Landlords in Downtown Cincinnati Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Panel work in occupied buildings means planning access, elevators and shutoffs with management ahead of time, and we do that before we arrive. Licensed, insured electricians and a flat price agreed in advance.',
+      'Panel work in occupied buildings means planning access, elevators and shutoffs with management ahead of time, and we do that before we arrive. The work itself is done by licensed, insured electricians at a flat price agreed in advance.',
     sharedFaqs: [
       {
         q: 'How much does a unit panel replacement cost in Downtown Cincinnati?',

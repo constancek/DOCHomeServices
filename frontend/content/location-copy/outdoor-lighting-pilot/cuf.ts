@@ -35,7 +35,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in CUF',
-        body: 'Pre-war houses on these hills often have tired wiring, so we inspect whatever a new lantern will hang from first. Exterior runs get burial-rated cable, weatherproof boxes and GFCI protection, and an added circuit goes in if the load warrants. CVG’s January low sits near 23°F in NOAA normals, which is what the splices must survive. Inspection Bureau, Inc. reviews city electrical permits, and we pull ours.',
+        body: 'Pre-war houses on these hills often have tired wiring, so we inspect whatever a new lantern will hang from first. Exterior runs get burial-rated cable, weatherproof boxes and GFCI protection, and an added circuit goes in if the load warrants. The splices have to survive winter as well, and CVG’s January low sits near 23°F in NOAA normals. Inspection Bureau, Inc. reviews city electrical permits, and we pull ours as part of the job.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Outdoor Lighting',

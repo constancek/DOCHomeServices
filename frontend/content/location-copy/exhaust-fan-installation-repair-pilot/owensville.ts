@@ -31,7 +31,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Owensville',
-        body: 'A duct that stops at the soffit looks finished from the yard, but the wet air it pushes out often gets pulled back up through the soffit vents into the attic. There it soaks insulation and framing and grows mold on the roof boards. In a one-story house in Owensville, the bath sits right below the attic, so a roof cap is the simplest fix. In a split-level or two-story, the first-floor bath may run through the joists to a side-wall hood. Joints get sealed, and the cap gets a damper.',
+        body: 'A duct that stops at the soffit looks finished from the yard, but the wet air it pushes out often gets pulled back up through the soffit vents into the attic. There it soaks insulation and framing and grows mold on the roof boards. In a one-story house in Owensville, the bath sits right below the attic, so a roof cap is the simplest fix. In a split-level or two-story, the first-floor bath may run through the joists to a side-wall hood instead. Whichever route we take, every joint gets sealed so the moist air actually reaches the outdoors, and the cap gets a damper.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Owensville',
@@ -40,7 +40,7 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Exhaust Fans',
     whyParagraph:
-      'Licensed electricians from our team begin by checking how hard the fan pulls and where it vents. Fixing your fan comes first when that’s smarter. If not, the new one is wired and vented to code at an agreed price.',
+      'Licensed electricians from our team begin by checking how hard the fan pulls and where it vents. When fixing your fan is the smarter move, that comes first, and if not, the new one is wired and vented to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'How is exhaust fan work priced in Owensville?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting on the slopes of Mount Adams usually means a cramped deck or a brick terrace perched above the next roofline, reached by stairs that vanish once the city lights come on. Census figures put the median home at 1938, and renters occupy 672 of 1,016 homes, so we mostly work for owners of houses and doubles and for associations with a shared roof deck. Old wiring up here almost never reaches outside. We study the deck, trace a path for power, and quote it before opening anything.',
+    'Patio lighting on the slopes of Mount Adams usually means a cramped deck or a brick terrace perched above the next roofline, reached by stairs that vanish once the city lights come on. Census figures put the median home at 1938, and renters occupy 672 of 1,016 homes, so we mostly work for owners of houses and doubles and for associations with a shared roof deck. Old wiring up here almost never reaches outside, so power usually has to be brought out to the deck. We study the deck, trace a path for that power, and quote it before opening anything.',
   commonIntro:
     'Four lighting gripes reach us from Mount Adams, again and again, on a hill this steep.',
   localFaqs: [
@@ -31,15 +31,15 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mount Adams',
-        body: 'Up on this hill, decks and terraces face open sky, so their fixtures must be wet-location listed, while anything sheltered beneath a balcony overhead or a solid porch roof may be damp-location listed. Under-rail lighting suits a perched deck because it washes the planks and leaves the skyline view untouched. Recessed lights in stair treads or risers outline each step down. Strings stretched over a narrow terrace should ride a taut support cable with strain relief, never their own cord. If one blinks out, hit the GFCI reset, try the wall switch, glance at the breaker and look for a split socket.',
+        body: 'Up on this hill, decks and terraces face open sky, so their fixtures must be wet-location listed, while anything sheltered beneath a balcony overhead or a solid porch roof may be damp-location listed. The view shapes the rest of the plan. Under-rail lighting suits a perched deck because it washes the planks and leaves the skyline untouched, and recessed lights in stair treads or risers outline each step down. Strings stretched over a narrow terrace should ride a taut support cable with strain relief, never their own cord. If a light blinks out later, hit the GFCI reset, try the wall switch, glance at the breaker and look for a split socket.',
       },
       {
         title: 'Patio Lighting Layouts in Mount Adams',
-        body: 'Space on these lots is tight, so each fixture has to justify itself. Whoever is grilling or serving gets the strongest light, the chairs get a mellow wash, and stair noses and deck edges stay visible so no one misreads the drop toward the neighbor’s yard. We ask how your evenings go, pin down fixture styles and positions, keep everything low enough that downtown still sparkles past the rail, then fine-tune brightness alongside you once it’s energized. A single accent on a wall or tree downslope trims the dark patches around the house.',
+        body: 'Space on these lots is tight, so each fixture has to justify itself. Whoever is grilling or serving gets the strongest light, the chairs get a mellow wash, and stair noses and deck edges stay visible so no one misreads the drop toward the neighbor’s yard. We ask how your evenings go, pin down fixture styles and positions, keep everything low enough that downtown still sparkles past the rail, then fine-tune brightness alongside you once it’s energized. Where dark patches remain around the house, a single accent on a wall or tree downslope trims them.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Adams',
-        body: 'Older houses on the hill rarely have a receptacle by the deck, so we fish a new circuit through a soffit or along the joists, switched indoors. GFCI protects every outdoor circuit, and connections sit in sealed weatherproof boxes instead of tape. NOAA logs about 100 nights a year at or below freezing, rough on any splice. The run is priced first. Inspection Bureau, Inc. (IBI) handles city electrical permits, and we pull the permit where one is needed.',
+        body: 'Older houses on the hill rarely have a receptacle by the deck, so we fish a new circuit through a soffit or along the joists, switched indoors. GFCI protects every outdoor circuit, and connections sit in sealed weatherproof boxes instead of tape, because NOAA logs about 100 nights a year at or below freezing, which is rough on any splice. The run is priced before we begin. Inspection Bureau, Inc. (IBI) handles city electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Patio Lighting',

@@ -31,7 +31,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Cheviot',
-        body: 'We light a patio in Cheviot from the busiest spot outward. The grill or the table gets the strongest fixture, the chairs get a dimmer, warmer wash so faces stay soft, and the slab’s edge and the back steps get a low glow, since a short drop off old concrete catches people every summer. Before ordering anything, we stand in the yard with you, hear how evenings actually go, and chalk where each light lands. Brightness gets tested once it’s live. Afterward, the yard stays in use past sundown instead of emptying at dusk.',
+        body: 'We light a patio in Cheviot from the busiest spot outward. The grill or the table gets the strongest fixture, the chairs get a dimmer, warmer wash so faces stay soft, and the slab’s edge and the back steps get a low glow, since a short drop off old concrete catches people every summer. Before ordering anything, we stand in the yard with you, hear how evenings actually go, and chalk where each light lands. Once it’s live, we test the brightness at each of those marks, and the result is a yard that stays in use past sundown instead of emptying at dusk.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Cheviot',
@@ -52,7 +52,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         q: 'How do you connect patio lights to power safely in Cheviot?',
-        a: 'A GFCI guards every outdoor circuit we add and drops the power the moment current starts leaking toward water. Fixtures are labeled damp or wet to match where they hang, splices live in weatherproof boxes, and strings ride a cable. NOAA puts the January low near 23°F, and that hardware is made for frost.',
+        a: 'A GFCI guards every outdoor circuit we add and drops the power the moment current starts leaking toward water. Fixtures are labeled damp or wet to match where they hang, splices live in weatherproof boxes, and strings ride a cable. All of that hardware is made for frost, which counts here, since NOAA puts the January low near 23°F.',
       },
     ],
   },

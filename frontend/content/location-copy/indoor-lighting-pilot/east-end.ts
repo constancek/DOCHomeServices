@@ -27,11 +27,11 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in the East End',
-        body: 'Riverfront living in the East End means rooms that each do a different job, so our plans start there rather than at the fixture aisle. Cooks want strong light falling right on the cutting board, usually from cans tucked near the upper cabinets. Sitting rooms relax under a soft overhead layer while accent beams pick out exposed brick or a bookcase. Bedrooms and baths get fixtures chosen for how people use them. Basements get light spread evenly into each corner. When something goes dark, swap in a fresh bulb and look at the breaker panel.',
+        body: 'Riverfront living in the East End means rooms that each do a different job, so our plans start there rather than at the fixture aisle. Cooks want strong light falling right on the cutting board, usually from cans tucked near the upper cabinets. Sitting rooms relax under a soft overhead layer while accent beams pick out exposed brick or a bookcase. Bedrooms and baths get fixtures chosen for how people use them, and basements get light spread evenly into each corner. Once the plan is in, if a fixture goes dark, swap in a fresh bulb and look at the breaker panel before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in the East End',
-        body: 'Rowhouses near Eastern Avenue that predate the war often hold ceiling boxes without bare copper, which shrinks the menu of safe fixtures. Their switch boxes seldom got a white neutral conductor, so smart switches tend to stay blank. Electricians cure both regularly, and catching them before ordering saves hassle. First we learn how you use the room. Then come routing, mounting and a live test. Where a dedicated circuit or newer cable is called for, expect a straight explanation and a dollar amount ahead of time, with every joint to current code. Inspection Bureau, Inc. (IBI) reviews the city permit, and our office files it.',
+        body: 'Rowhouses near Eastern Avenue that predate the war often hold ceiling boxes without bare copper, which shrinks the menu of safe fixtures, and their switch boxes seldom got a white neutral conductor, so smart switches tend to stay blank. Electricians cure both regularly, and catching them before you order fixtures saves hassle. The job itself starts with learning how you use the room, then moves to routing, mounting and a live test. Where a dedicated circuit or newer cable is called for, expect a straight explanation and a dollar amount ahead of time, with every joint to current code. Inspection Bureau, Inc. (IBI) reviews the city permit, and our office files it.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in the East End',
@@ -44,7 +44,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of indoor lighting work in the East End?',
-        a: 'Fixture choices drive part of it. Worn ceiling or switch boxes, dedicated circuits, newer cable and the total room count drive the rest. An electrician visits, then writes down a single flat price that you can accept or set aside. Homeowners who qualify can pay through financing.',
+        a: 'Fixture choices drive part of it, and the rest comes from worn ceiling or switch boxes, dedicated circuits, newer cable and the total room count. An electrician visits to see all of that, then writes down a single flat price that you can accept or set aside. Homeowners who qualify can pay through financing.',
       },
       {
         q: 'How do you match lighting to each room in a house?',

@@ -41,7 +41,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Western Hills',
-        body: 'Where a house in Western Hills still runs on its original 1950s lateral, a scope roughly every other year is sensible, along with one ahead of a purchase or after any backup that comes round again. Clay usually gives 50 to 60 years and cast iron 50 to 75 years, while modern PVC outlasts both. Jetting the line now and then strips fat, soap and grit off the pipe walls before they choke it.',
+        body: 'Where a house in Western Hills still runs on its original 1950s lateral, a scope roughly every other year is sensible, along with one ahead of a purchase or after any backup that comes round again. Clay usually gives 50 to 60 years and cast iron 50 to 75 years, and an original 1950s line has been in the ground about that long, while modern PVC outlasts both. Jetting the line now and then strips fat, soap and grit off the pipe walls before they choke it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Western Hills Choose Us for Sewer Repair',

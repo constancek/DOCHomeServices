@@ -8,7 +8,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is it safe to add new lights to an old detached garage in Kennedy Heights?',
-      a: 'That depends on the cable. Feeds from that period were frequently sized for a single lamp and may be brittle or crowded by later add-ons. We inspect both ends, measure what is already on it and report whether it can carry new fixtures or should be replaced first.',
+      a: 'That depends on the cable feeding it. Lines run out to older detached garages were frequently sized for a single lamp, and by now they may be brittle or crowded by later add-ons. Before adding anything, we inspect both ends, measure what is already on the line and report whether it can carry new fixtures or should be replaced first.',
     },
     {
       q: 'I rent out a two-family house in Kennedy Heights, so who handles the garage lights?',
@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Kennedy Heights',
-        body: 'An unheated freestanding garage punishes older fixtures, and NOAA normals for CVG average about 100 nights a year at or below freezing, so we mount only LEDs rated to start cold. Shop lights belong over a bench, utility fixtures handle shelving and a low-profile panel works under a short ceiling. These stay cool, need less power than incandescent bulbs and seldom wear out. If a light quits on you, try a replacement bulb, flip the wall switch, look at the breaker and push reset on any tripped GFCI receptacle in the garage.',
+        body: 'An unheated freestanding garage punishes older fixtures, and NOAA normals for CVG average about 100 nights a year at or below freezing, so we mount only LEDs rated to start cold. Shop lights belong over a bench, utility fixtures handle shelving and a low-profile panel works under a short ceiling. These stay cool, need less power than incandescent bulbs and seldom wear out. When one does quit on you, try a replacement bulb first, then flip the wall switch, look at the breaker and push reset on any tripped GFCI receptacle in the garage.',
       },
       {
         title: 'Garage Lighting Layouts in Kennedy Heights',
-        body: 'A dim garage is cured by spreading light around, not by forcing more out of one socket. Inside a compact building behind a prewar house that may mean a fixture above the bench, another over the shelves and a third beside the door, so light reaches your hands from the side and front. Use it for a hobby table or a rowing machine, and that corner gets its own light too. Clear light across the slab and toward the yard door keeps cords from catching feet. Most installs take a few hours.',
+        body: 'A dim garage is cured by spreading light around, not by forcing more out of one socket. Inside a compact building behind a prewar house that may mean a fixture above the bench, another over the shelves and a third beside the door, so light reaches your hands from the side and front. If you use the space for a hobby table or a rowing machine, that corner gets its own light too. Clear light across the slab and toward the yard door keeps cords from catching feet, and even with several fixtures, most installs take only a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Kennedy Heights',
-        body: 'Outdoor-rated fixtures above the garage door and along the path to the house ease the walk in after dark, and sensor lamps light up as you approach. When the garage shares one elderly circuit with the house, we can install a dedicated one and quote it beforehand. Receptacles for tools added in that same visit spare you a return trip and permit. We pull permits where needed, and IBI inspects electrical work here.',
+        body: 'Outdoor-rated fixtures above the garage door and along the path to the house ease the walk in after dark, and sensor lamps light up as you approach. Inside, many garages share one elderly circuit with the house, and in that case we can install a dedicated one and quote it beforehand. Adding receptacles for tools in that same visit spares you a return trip and a second permit. We pull permits where needed, and IBI inspects electrical work here.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Garage Lighting',

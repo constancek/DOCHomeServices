@@ -31,11 +31,11 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Western Hills',
-        body: 'In Western Hills, owners fix a good share of fan gripes themselves. With the breaker off, go over the screws on each blade iron and the ceiling bracket. If the wobble stays, the stick-on weights in the fan’s balancing kit go on one blade at a time. A silent remote often needs only a new battery, and a fan that won’t run may be off at its chain or at the wall. The season’s direction is a slide switch on the housing. Call an electrician for an unrated box, new wire or a new switch, a cathedral ceiling, or a fan that hums, smells hot or dims the lights.',
+        body: 'In Western Hills, owners fix a good share of fan gripes themselves, and nearly all of those fixes start with the breaker off. Go over the screws on each blade iron and the ceiling bracket first. If the wobble stays after that, the stick-on weights in the fan’s balancing kit go on one blade at a time until the fan settles. A silent remote often needs only a new battery, and a fan that won’t run may simply be off at its chain or at the wall. Changing the direction for the season is a slide switch on the housing. Call an electrician when the job needs an unrated box, new wire or a new switch, when the fan hangs from a cathedral ceiling, or when it hums, smells hot or dims the lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Western Hills',
-        body: 'Many houses in Western Hills heat with a furnace that pushes warm air up from floor registers, and in the living room it collects near the ceiling. Once the heat is on, switch the fan to reverse and run it slow. The blades lift cooler air and push the warm layer down the walls, so the room evens out without a draft and the furnace or heat pump works a little less.',
+        body: 'Many houses in Western Hills heat with a furnace that pushes warm air up from floor registers, and in the living room it collects near the ceiling, where nobody sits. A ceiling fan can bring it back down. Once the heat is on, switch the fan to reverse and run it slow. The blades lift cooler air and push the warm layer down the walls, so the room evens out without a draft and the furnace or heat pump works a little less.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Ceiling Fans',

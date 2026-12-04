@@ -117,20 +117,22 @@ export default function LandscapeLightingPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Landscape lighting across {site.serviceArea} is usually a low-voltage system on a
-            12-volt transformer, feeding path lights, tree uplights and step lights. The weak point
-            is the connections: twist-on connectors buried in wet soil corrode within a season or
-            two. Winters are hard on cheap parts, with about 100 nights a year at or below freezing
-            at CVG in NOAA’s normals, so we use direct-burial cable and sealed splices. Solar stake
-            lights need no electrician. We walk the yard and quote a flat rate first.
+            12-volt transformer, feeding path lights, tree uplights and step lights. The weak
+            point is the connections, because twist-on connectors buried in wet soil corrode
+            within a season or two and the fixtures past them start to fail. Winters add to the
+            wear, with about 100 nights a year at or below freezing at CVG in NOAA’s normals, so
+            we use direct-burial cable and sealed splices that stand up to it. Solar stake
+            lights need no electrician, but a wired system does, and for those we walk the yard
+            and quote a flat rate first.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Landscape Lighting Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A professionally designed landscape lighting installation transforms your property after
-            sunset. It improves safety, enhances curb appeal, and creates a warm, inviting atmosphere
-            around your home.
+            A professionally designed landscape lighting installation changes how your property
+            looks after sunset. Lit paths and steps improve safety, the house gains curb appeal,
+            and the area around your home takes on a warm, inviting feel.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Well-placed lighting highlights trees, defines walkways, and brings architectural details
@@ -152,7 +154,7 @@ export default function LandscapeLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/landscape-benefits.webp)' }}
             role="img"
             aria-label="Illuminated garden trees and landscaping"
@@ -173,8 +175,9 @@ export default function LandscapeLightingPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              A well-designed system improves safety and comfort without creating glare or uneven
-              brightness.
+              Getting those benefits depends on the design as much as the fixtures, because a
+              well-planned system improves safety and comfort without creating glare in your eyes or
+              uneven brightness across the yard.
             </p>
             <p className="mt-3 text-sm font-bold uppercase tracking-wide text-white">
               Your Local &amp; Trusted Landscape Lighting Service Pros
@@ -203,12 +206,13 @@ export default function LandscapeLightingPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Our team ensures every system is installed safely, performs reliably, and meets electrical
-              code requirements.
+              Following those steps in order, from the layout to the final test, is how our team makes
+              sure every system is installed safely, performs reliably, and meets electrical code
+              requirements.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a landscape lighting layout"
@@ -243,9 +247,11 @@ export default function LandscapeLightingPage() {
             lighting, while others want brighter illumination for entertaining or added security.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We design layered systems that create balance and visual depth. Accent lighting highlights
-            trees and architectural features. Path lighting improves navigation. Feature lighting adds
-            dimension to stonework and landscaping. Lighting should feel natural, not overwhelming.
+            We design layered systems that create balance and visual depth, with each layer
+            doing its own job. Accent lighting highlights trees and architectural features, path
+            lighting makes the walk easier to follow after dark, and feature lighting adds
+            dimension to stonework and landscaping. Together they should feel natural, never
+            overwhelming.
           </p>
 
           {/* Specialized features */}
@@ -260,13 +266,15 @@ export default function LandscapeLightingPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            These features let you adjust brightness and energy use based on season or preference.
+            With controls like these, the lights follow your schedule rather than the other way
+            around, so you can adjust brightness and energy use based on season or preference.
           </p>
 
           {/* Lights we install */}
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Lights We Install</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            We install a wide range of landscape lights, including:
+            Different parts of a yard call for different fixtures, so the landscape lights we install
+            include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {lights.map((l) => (
@@ -277,19 +285,21 @@ export default function LandscapeLightingPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Each fixture is selected for durability, brightness, and long-term outdoor performance.
+            Since every one of them sits outside through rain and freezing nights, each fixture is
+            selected for durability, brightness, and long-term outdoor performance.
           </p>
 
           {/* Low vs line voltage */}
           <h2 className="mt-12 section-title text-brand-700">Low Voltage vs. Line Voltage Lighting</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Low-voltage systems use a transformer to reduce power levels. They are energy efficient and
-            ideal for most residential properties.
+            Low-voltage systems use a transformer to reduce power levels, which makes them
+            energy efficient and ideal for most residential properties.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Line-voltage lighting operates at standard household voltage. Because it involves more
-            complex electrical work, installation should always be handled by a licensed electrician. Our
-            team reviews both options and helps you choose the right system for your property.
+            Line-voltage lighting skips the transformer and operates at standard household voltage.
+            That makes the electrical work more complex, so installation should always be handled by a
+            licensed electrician. Since each type suits different yards, our team reviews both options
+            with you and helps you choose the right system for your property.
           </p>
 
           {/* Why us */}
@@ -331,8 +341,8 @@ export default function LandscapeLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Landscape Lighting Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to light up your landscape? {site.name} designs and installs landscape lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If you are ready to light up your landscape, {site.name} designs and installs landscape lighting across {site.serviceArea},
+              so call now or request an estimate and we will walk the yard with you first.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

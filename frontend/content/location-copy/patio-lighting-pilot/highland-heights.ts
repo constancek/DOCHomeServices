@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Houses, not dorms or apartment blocks, generate the patio lighting work we do in Highland Heights, and the opening check is always whether any receptacle sits within reach of the deck. Census figures put the median home at 1985, so plenty of houses carry a kitchen deck with a single lamp beside the door. Close to half of all housing sits in apartment buildings near NKU, where owners and associations decide about shared spaces. We look over the deck, find power, and quote it before sod lifts.',
+    'Houses, not dorms or apartment blocks, generate the patio lighting work we do in Highland Heights, and the opening check is always whether any receptacle sits within reach of the deck. Census figures put the median home at 1985, so plenty of houses carry a kitchen deck with a single lamp beside the door and little else outside. Close to half of all housing sits in apartment buildings near NKU, where owners and associations decide about shared spaces. On a house, we look over the deck, find power, and quote it before sod lifts.',
   commonIntro:
     'Decks on 1980s and 1990s houses between Fort Thomas and Cold Spring bring in most patio lighting calls from Highland Heights. These four keep turning up:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const highlandHeights: LocationServiceCopy = {
     },
     {
       q: 'Who schedules deck lighting at a rental close to NKU in Highland Heights?',
-      a: 'The landlord or property manager schedules it. Permanent wiring changes the building, so owner approval comes first. Renters hoping for brighter steps or a lit deck should mention it to the owner, and we will hand them a plan along with one flat price.',
+      a: 'The landlord or property manager schedules it, because permanent wiring changes the building and owner approval has to come first. Renters hoping for brighter steps or a lit deck should mention it to the owner, and once the owner reaches out, we will hand them a plan along with one flat price.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Highland Heights',
-        body: 'Decks built in the 1980s and 1990s pair well with lights tucked beneath the rail cap, washing the boards, plus recessed riser lights so every tread shows. Strings across a deck need a support cable with strain relief, because cord stapled to a railing sags and eventually wears through. A fixture aimed at the grill delivers task light for cooking. Covered patios and porches take damp-rated fixtures, while open decks take wet-rated ones. A corroded old lamp gets replaced with something rated for its spot. If a deck light quits, press the GFCI reset and check the breaker.',
+        body: 'Decks built in the 1980s and 1990s pair well with lights tucked beneath the rail cap, washing the boards, plus recessed riser lights so every tread shows. If you want strings across the deck, they need a support cable with strain relief, because cord stapled to a railing sags and eventually wears through. A fixture aimed at the grill delivers task light for cooking. Covered patios and porches take damp-rated fixtures, open decks take wet-rated ones, and a corroded old lamp gets replaced with something rated for its spot. Later, if a deck light quits, press the GFCI reset and check the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Highland Heights',
@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Highland Heights',
-        body: 'On most decks in this city, power ends at the back door, so a fresh circuit has to be threaded through the rim joist, up into a soffit or beneath a sliver of lawn, priced first. One wall switch inside can light everything. GFCI protection rides on each run, and splices sit boxed against weather, since about 100 nights a year at or below freezing will find any taped joint. Where a permit applies, we pull it.',
+        body: 'On most decks in this city, power ends at the back door, so a fresh circuit has to be threaded through the rim joist, up into a soffit or beneath a sliver of lawn, and that route is priced first. Once it is in, one wall switch inside can light everything. GFCI protection rides on each run, and splices sit boxed against weather, since about 100 nights a year at or below freezing will find any taped joint. Where a permit applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const highlandHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the price of deck lighting in Highland Heights?',
-        a: 'Lamp choices matter, and so does the distance from your panel to the deck, whether an outside receptacle is already handy to the seating, and whether you want a switch by the slider. One flat figure arrives before work, and financing is open to qualifying homeowners.',
+        a: 'A few things set the price of deck lighting: the lamps you choose, the distance from your panel to the deck, whether an outside receptacle is already handy to the seating, and whether you want a switch by the slider. Once those are settled you get one flat figure before work, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How much disruption does deck lighting bring in Highland Heights?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale, home to the Cincinnati Zoo, is mostly rented, with about three in four households renting by Census figures. Much of the housing is two-family homes, small three- and four-unit buildings and larger apartment blocks, where one lateral can carry waste from many kitchens and baths. More than four in ten units went up in 1939 or earlier, so clay and cast iron are common under them. Tenants report backups to management. Owners watch the footage and approve a set written price before excavation.',
+    'Avondale, home to the Cincinnati Zoo, is mostly rented, with about three in four households renting by Census figures. Much of the housing is two-family homes, small three- and four-unit buildings and larger apartment blocks, where one lateral can carry waste from many kitchens and baths. More than four in ten units went up in 1939 or earlier, so clay and cast iron are common under them. When a shared line backs up, tenants report it to management, and owners watch the footage and approve a set written price before excavation.',
   emergencyParagraph:
-    'Sewage on a basement floor in Avondale can make people sick. Infants, small kids and anyone with a fragile immune system are most exposed, so keep them out. MSD wants backups in City of Cincinnati neighborhoods reported within 48 hours. Most sewer calls get a plumber the day they come in, Saturdays and Sundays included.',
+    'Sewage on a basement floor in Avondale can make people sick, and infants, small kids and anyone with a fragile immune system are most exposed, so keep them out of the basement. Report it promptly too, because MSD wants backups in City of Cincinnati neighborhoods reported within 48 hours. Most sewer calls get a plumber the day they come in, Saturdays and Sundays included.',
   commonIntro:
     'In the apartment blocks and older two-family houses of Avondale, a failing building sewer tends to announce itself this way:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Avondale',
-        body: 'For an older building in Avondale, filming the lateral every couple of years spots roots and cracks while they are small, and it should come before any purchase and after any repeat backup. Clay generally runs 50 to 60 years and cast iron 50 to 75 years, so a pipe from before the war may be past both. In buildings with many units, routine cleanouts scour grease and soap out before they close the pipe.',
+        body: 'For an older building in Avondale, filming the lateral every couple of years spots roots and cracks while they are small, and a camera run should also come before any purchase and after any repeat backup. That schedule follows from how long the pipe lasts, since clay generally runs 50 to 60 years and cast iron 50 to 75 years, so a pipe from before the war may be past both. In buildings with many units, routine cleanouts add a second layer of protection, scouring grease and soap out before they close the pipe.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Avondale Choose Us for Sewer Repair',

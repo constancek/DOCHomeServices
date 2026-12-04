@@ -4,7 +4,7 @@ export const campWashington: LocationServiceCopy = {
   localParagraph:
     'In Camp Washington, one backed-up lateral rarely bothers just one household, since most buildings beside the Mill Creek send every unit through a single pipe. Census figures show roughly four in five homes are rented and only about a third are detached houses, so this page speaks to owners and landlords, while tenants should alert management. Close to nine in ten homes date from 1939 or earlier, and pipe that old cracks, sags and invites roots. The owner approves a fixed written price before our plumber cuts anything.',
   emergencyParagraph:
-    'Raw sewage from a floor drain is contaminated, so children and pets keep clear. Every flat on that line should stop flushing and draining. If it is still rising and the building’s main valve is reachable dry, turn it off. MSD wants backups here reported within 48 hours. Most calls get a licensed plumber the same day, weekends included.',
+    'Raw sewage from a floor drain is contaminated, so children and pets keep clear, and every flat on that line should stop flushing and draining. If it is still rising and the building’s main valve is reachable dry, turn it off. MSD wants backups here reported within 48 hours, and most calls get a licensed plumber the same day, weekends included.',
   commonIntro:
     'In the old houses, doubles and apartment blocks of Camp Washington, a shared lateral close to failing usually sends one of these signals.',
   localFaqs: [

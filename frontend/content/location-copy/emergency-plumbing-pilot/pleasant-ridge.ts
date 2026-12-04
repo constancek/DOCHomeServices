@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Ridge sits high on the northeast side, but height does nothing for a tired main drain, and that drain is the emergency we expect here most. Just over half the homes around Montgomery Road and Ridge Avenue predate 1940 by Census figures, and doubles and small apartment houses are mixed in among the detached ones, so a single blockage can foul two kitchens. Nearly half of households rent. Our first job is halting the overflow, and the flat price comes before any wrench turns on the real fix.',
+    'Pleasant Ridge sits high on the northeast side, but height does nothing for a tired main drain, and that drain is the emergency we expect here most. Just over half the homes around Montgomery Road and Ridge Avenue predate 1940 by Census figures, and doubles and small apartment houses are mixed in among the detached ones, so a single blockage can foul two kitchens. With nearly half of households renting, an owner and tenants may both be waiting on the call. Our first job is halting the overflow, and the flat price comes before any wrench turns on the real fix.',
   emergencyParagraph:
-    'When sewage creeps across a floor where toddlers crawl, or a ceiling bellies down under a burst line above a finished den, each hour costs more. The region logs about 100 freezing nights in a typical winter, NOAA normals say, and outside-wall pipe here cracks on them. Plumbers reach most addresses that same day, Saturdays and Sundays too.',
+    'When sewage creeps across a floor where toddlers crawl, or a ceiling bellies down under a burst line above a finished den, each hour costs more, so plumbers reach most addresses that same day, Saturdays and Sundays too. Burst lines are a real winter risk here: the region logs about 100 freezing nights in a typical winter, NOAA normals say, and pipe along outside walls cracks on them.',
   commonIntro:
     'Four calls keep coming from the older streets of this ridge-top neighborhood:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Pleasant Ridge',
-        body: 'Find the main shutoff, which in older homes on this ridge usually sits by the meter at the front, and turn it clockwise until it stops. Leave every drain alone while sewage is up. Toddlers and dogs belong in another room for now. Should you catch a smell of gas, walk outside first, then phone the gas utility or 911 from the sidewalk. Our dispatcher can coach you while the truck rolls.',
+        body: 'Find the main shutoff, which in older homes on this ridge usually sits by the meter at the front, and turn it clockwise until it stops. While sewage is up, leave every drain alone, because running water anywhere in the house only pushes more of it out. Move toddlers and dogs to another room for now. Should you catch a smell of gas, walk outside first, then phone the gas utility or 911 from the sidewalk. Our dispatcher can coach you through any of this while the truck rolls.',
       },
     ],
     whyTitle: 'Why Families and Landlords in Pleasant Ridge Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'What can I do in the minutes before your plumber reaches Pleasant Ridge?',
-        a: 'Close the main valve, crack open a faucet on the lowest floor so the lines drain, and keep clear of any outlet or ceiling light the water touches. Renters should alert the landlord too. Towels and buckets buy time. We usually pull up the day you call.',
+        a: 'Close the main valve first, then crack open a faucet on the lowest floor so the lines drain, and keep clear of any outlet or ceiling light the water touches. Towels and buckets buy time against what has already escaped, and renters should alert the landlord while they wait. We usually pull up the day you call.',
       },
       {
         q: 'Does a Saturday night plumbing emergency cost more in Pleasant Ridge?',

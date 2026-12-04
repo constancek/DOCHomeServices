@@ -35,12 +35,12 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Greendale?',
-        body: 'Let the findings steer it, not the 1950s date on the deed. Loose terminals, a breaker that’s worn out or a kitchen counter outlet lacking GFCI protection get repaired. A panel too small for central air plus a modern kitchen, or one that runs warm, gets replaced. Cloth-covered or knob-and-tube wiring across most of the house is the point where we price a rewire, shown beside the spot-repair cost. Any licensed electrician can work from your report. If permits apply, we pull them and the official inspector checks the work.',
+        body: 'Let the findings steer it, not the 1950s date on the deed. Small faults such as loose terminals, a breaker that’s worn out or a kitchen counter outlet lacking GFCI protection get repaired. The panel is the next step up: one too small for central air plus a modern kitchen, or one that runs warm, gets replaced. Cloth-covered or knob-and-tube wiring across most of the house is the point where we price a rewire, shown beside the spot-repair cost so you can compare. Any licensed electrician can work from your report. If permits apply, we pull them and the official inspector checks the work.',
       },
     ],
     whyTitle: 'Why Greendale Homeowners Call Us',
     whyParagraph:
-      'Greendale is a city of owners, many of them living with the same wiring for years. We send licensed, insured electricians, each background-checked and drug-tested, and quote a flat rate before work starts.',
+      'Greendale is a city of owners, many of them living with the same wiring for years, and they want to know who is coming in to look at it. We send licensed, insured electricians, each background-checked and drug-tested, and quote a flat rate before work starts.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Greendale?',

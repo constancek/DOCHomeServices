@@ -35,7 +35,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Dent',
-        body: 'Picking between single-zone and multi-zone comes down to room count. One wall unit with its own outside unit handles a single space, and a shared outside unit can run two or three. Each room’s heat load is worked out for a Cincinnati summer, because an oversized unit cycles on and off and leaves damp air. Wall units go high, clear of furniture. The outside unit sits on a pad or a bracket, wherever the association allows in a condo. Tubing and drain leave through a modest hole under trim, each system gets a breaker of its own, and a newer panel usually has the room.',
+        body: 'Picking between single-zone and multi-zone comes down to room count. One wall unit with its own outside unit handles a single space, and a shared outside unit can run two or three. Each room’s heat load is worked out for a Cincinnati summer, because an oversized unit cycles on and off and leaves damp air. With the sizing done, wall units go high, clear of furniture, and the outside unit sits on a pad or a bracket, wherever the association allows in a condo. Tubing and drain leave through a modest hole under trim, each system gets a breaker of its own, and a newer panel usually has the room.',
       },
       {
         title: 'Financing a Mini-Split in Dent',

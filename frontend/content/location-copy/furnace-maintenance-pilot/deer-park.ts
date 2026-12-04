@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Deer Park',
-        body: 'In Deer Park, the furnace is usually gas and in the basement. First the filter: if it’s caked, out it goes. The blower wheel gets cleaned and the motor checked. We set the thermostat to call for heat and watch the controls respond, then go over the wiring and test the high-limit switch, pressure switch and flame sensor. Ignition and burner flame get watched closely, the heat exchanger gets a flashlight pass for cracks, and the connector pipe into the chimney is checked for draft. A whole heating cycle finishes. Fixes are quoted; your answer comes first.',
+        body: 'In Deer Park, the furnace is usually gas and in the basement, and we start with the filter: if it’s caked, out it goes. The blower wheel gets cleaned and the motor checked. Then we set the thermostat to call for heat and watch the controls respond, go over the wiring and test the high-limit switch, pressure switch and flame sensor. Ignition and burner flame get watched closely, the heat exchanger gets a flashlight pass for cracks, and the connector pipe into the chimney is checked for draft. We let a whole heating cycle finish before wrapping up. Any fixes are quoted, and your answer comes before we touch them.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a furnace in Deer Park with no service paper trail, a house you just moved into, or a fresh squeal, rattle or short cycling, the visit earns its keep. Same for a scorched-dust odor that refuses to burn off once the heat has run a few days. It doesn’t earn it on a furnace that had a service inside the last year and behaves. No heat at all is a Furnace Repair booking. A heat exchanger we’ve already found cracked means the tune-up money should go toward a new furnace. Boiler and heat pump owners have their own pages. Once a year does it.',
+        body: 'For a furnace in Deer Park with no service paper trail, a house you just moved into, or a fresh squeal, rattle or short cycling, the visit earns its keep, and the same goes for a scorched-dust odor that refuses to burn off once the heat has run a few days. It doesn’t earn it on a furnace that had a service inside the last year and behaves. Some problems belong under a different booking: no heat at all is a Furnace Repair call, and a heat exchanger we’ve already found cracked means the tune-up money should go toward a new furnace. Boiler and heat pump owners have their own pages. For a furnace that fits, once a year does it.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Deer Park',

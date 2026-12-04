@@ -29,15 +29,15 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Fairfax',
-        body: 'Wiring in a house in Fairfax from the 1930s was laid out for a few lamps and a radio. Swapping the panel lets that house take on central air, an electric range, a garage charger or a heat pump, and the lights stay on when two of them start together. Breakers replace the fuses, so a trip is a flick of a handle and not a drive to the hardware store. We write a label for each circuit. Buyers and the inspector they hire will look behind that panel door before almost anything else.',
+        body: 'Wiring in a house in Fairfax from the 1930s was laid out for a few lamps and a radio. Swapping the panel lets that house take on central air, an electric range, a garage charger or a heat pump, and the lights stay on when two of them start together. Breakers replace the fuses, so a trip is a flick of a handle and not a drive to the hardware store. We write a label for each circuit, which pays off when you sell, because buyers and the inspector they hire will look behind that panel door before almost anything else.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Fairfax',
-        body: 'One part saves plenty of panels in Fairfax, and testing decides that, not the age of the house. A breaker that’s quit, a lug that’s worked loose or browned from heat, or one circuit with a fault gets fixed. Fuses, a box with no slot left for a new circuit, scorching, or a model with no parts to be had are the cases for a new one. We price each and you pick. Before calling, flip the tripped breaker fully off and back on, then press reset on any GFCI outlet near water or outdoors, because one of those can cut a whole run of outlets.',
+        body: 'One part saves plenty of panels in Fairfax, and testing decides that, not the age of the house. A breaker that’s quit, a lug that’s worked loose or browned from heat, or one circuit with a fault gets fixed. The cases for a new panel are fuses, a box with no slot left for a new circuit, scorching, or a model with no parts to be had. Where it could go either way, we price each and you pick. Before calling, though, flip the tripped breaker fully off and back on, then press reset on any GFCI outlet near water or outdoors, because one of those can cut a whole run of outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Fairfax',
-        body: 'A panel for a house in Fairfax gets sized around the load it carries now and anything planned, an EV charger or an addition say, and not around the box being removed. If the meter base or the line from the pole is worn, the job is bigger, and you’ll know before agreeing. Duke Energy Ohio handles the disconnect and reconnect. Our side covers the permit and the final inspection.',
+        body: 'A panel for a house in Fairfax gets sized around the load it carries now and anything planned, an EV charger or an addition say, and not around the box being removed. If the meter base or the line from the pole is worn, the job is bigger, and you’ll know before agreeing. Duke Energy Ohio handles the disconnect and reconnect, while our side covers the permit and the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const fairfax: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of a panel replacement in Fairfax?',
-        a: 'Four things decide it once we’ve looked. They are the panel, the amount of service the house should have, any work on the meter base and the permit. You get one flat number and say yes before a single wire is loosened. Weekend visits carry no overtime fees.',
+        a: 'Four things decide it once we’ve looked: the panel, the amount of service the house should have, any work on the meter base and the permit. From those you get one flat number and say yes before a single wire is loosened, and weekend visits carry no overtime fees.',
       },
       {
         q: 'What are the signs my panel in Fairfax needs replacing?',

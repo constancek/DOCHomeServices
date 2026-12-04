@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most Lower Price Hill AC repairs start with a landlord, because 82.7% of households here rent, by Census figures. Many of the houses date from the 1850s, so cooling went in generations later, often one small system per apartment, and close to half the homes heat with electricity, which usually means a heat pump. Tenants should report the problem to the owner first. We find the fault, explain it to tenant and owner, and price it before work starts.',
+    'Most AC repairs in Lower Price Hill start with a landlord, because 82.7% of households here rent, by Census figures. Many of the houses date from the 1850s, so cooling went in generations later, often one small system per apartment, and close to half the homes heat with electricity, which usually means a heat pump. Tenants should report the problem to the owner first. We find the fault, explain it to tenant and owner, and price it before work starts.',
   emergencyParagraph:
-    'Upper-floor tenants in Lower Price Hill’s attached houses take the worst of it when a heat pump or central air quits, and older residents and babies most of all. Cincinnati reaches 90 degrees on about 21 days a year, by National Weather Service counts. Most emergency calls get a technician the same day, weekends included.',
+    'Upper-floor tenants in the attached houses of Lower Price Hill take the worst of it when a heat pump or central air quits, and older residents and babies most of all. Hot days are not rare here either: Cincinnati reaches 90 degrees on about 21 days a year, by National Weather Service counts. Most emergency calls get a technician the same day, weekends included.',
   commonIntro:
     'Lower Price Hill is mostly 19th-century attached houses and small apartment buildings with cooling added generations later. The problems we see most:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Why is my Lower Price Hill AC blowing warm air?',
-        a: 'Check that the thermostat is on cool and the filter isn’t clogged. A heat pump’s reversing valve stuck in heat mode can blow warm air in July, and many homes here use heat pumps. Otherwise a worn capacitor or a refrigerant leak is the likely cause, and the owner should send a licensed technician.',
+        a: 'Start by checking that the thermostat is on cool and the filter isn’t clogged. If both look right, the equipment is the next suspect. Many homes here use heat pumps, and a reversing valve stuck in heat mode can blow warm air in July. Otherwise a worn capacitor or a refrigerant leak is the likely cause, and the owner should send a licensed technician.',
       },
     ],
   },

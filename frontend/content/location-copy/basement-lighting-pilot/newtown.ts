@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'In Newtown, the ceiling usually settles what a basement lighting job involves. By Census figures the median house in the village dates to 1989, so many lower levels are poured concrete finished later under a suspended grid, lit by a handful of fluorescent panels nobody really planned. Roughly a fifth of the houses predate 1940 and keep low timbers and walls that pick up damp. Over a third of homes are rented. We look above the ceiling, judge how dry the room stays, trace the circuit, then quote a number.',
+    'In Newtown, the ceiling usually settles what a basement lighting job involves. By Census figures the median house in the village dates to 1989, so many lower levels are poured concrete finished later under a suspended grid, lit by a handful of fluorescent panels nobody really planned. Roughly a fifth of the houses predate 1940, and those keep low timbers and walls that pick up damp. Over a third of homes are rented. Whatever the house, we look above the ceiling, judge how dry the room stays, trace the circuit, then quote a number.',
   commonIntro:
     'Homeowners and landlords in Newtown tend to bring us one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const newtown: LocationServiceCopy = {
     },
     {
       q: 'Who is responsible for basement lights in a rental in Newtown?',
-      a: 'Normally the owner. Ohio’s ORC 5321.04 (A)(4) says landlords must keep the electrical fixtures they supply in good and safe working order. We install lights, not leases. A tenant can swap a bulb, while new fixtures, circuits or ceiling work get booked by the owner.',
+      a: 'Normally the owner. Ohio’s ORC 5321.04 (A)(4) says landlords must keep the electrical fixtures they supply in good and safe working order, so a tenant can swap a bulb, while new fixtures, circuits or ceiling work get booked by the owner. We install lights, not leases.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Newtown',
-        body: 'Recessed lighting suits finished basements in Newtown because it keeps the ceiling plane flat, so the room looks taller than it would under a row of surface globes. Placed with care, those trims also erase the striped shadows a grid ceiling leaves behind. LED holds its brightness, uses less electricity than fluorescent tubes or old bulbs and stays cool to the touch. We start with how the space gets used, measure the ceiling and the plan, map placement and the wiring route, install the lights and test them against code. Swapping the bulb and pressing reset on a tripped GFCI downstairs come first.',
+        body: 'Recessed lighting suits finished basements in Newtown because it keeps the ceiling plane flat, so the room looks taller than it would under a row of surface globes. Placed with care, those trims also erase the striped shadows a grid ceiling leaves behind. LED holds its brightness, uses less electricity than fluorescent tubes or old bulbs and stays cool to the touch. We start with how the space gets used, measure the ceiling and the plan, map placement and the wiring route, install the lights and test them against code. If an existing light downstairs has gone out, swapping the bulb and pressing reset on a tripped GFCI come before any of that.',
       },
       {
         title: 'Basement Lighting Layouts in Newtown',
-        body: 'A typical basement in Newtown holds a family room at one end and the washer, water heater and storage at the other, and a layered plan treats each on its own terms. Across the living side, recessed trims lay down an even base, accent lights beside the TV cut screen glare, and a focused lamp hangs over the desk or puzzle table. At the utility end, LED along shelves and a fixture over the washer end the flashlight hunts. Lifting grid tiles makes wiring simple, drywall may need small cutouts, and bare joists beat both. Most installs are done within a day.',
+        body: 'A typical basement in Newtown holds a family room at one end and the washer, water heater and storage at the other, and a layered plan treats each on its own terms. Across the living side, recessed trims lay down an even base, accent lights beside the TV cut screen glare, and a focused lamp hangs over the desk or puzzle table. At the utility end, LED along shelves and a fixture over the washer end the flashlight hunts. How easy the wiring is depends on the ceiling: lifting grid tiles makes it simple, drywall may need small cutouts, and bare joists beat both. Most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Newtown',
-        body: 'Lower levels this close to the Little Miami can run damp, which is why our fixtures there carry a damp rating and the run gets GFCI protection when code asks. Hanging more lights on an aging basement circuit can tip it over. The panel tells us whether a fresh circuit is warranted, and that cost is on paper before work begins. Jobs like this usually involve a permit and an inspection, which we arrange where one applies.',
+        body: 'Lower levels this close to the Little Miami can run damp, which is why our fixtures there carry a damp rating and the run gets GFCI protection when code asks. The circuit matters as much as the fixtures, because hanging more lights on an aging basement circuit can tip it over. The panel tells us whether a fresh circuit is warranted, and that cost is on paper before work begins. Jobs like this usually involve a permit and an inspection, which we arrange where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const newtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of basement lighting in Newtown?',
-        a: 'How many lights, where they go, whether we’re working under bare joists, a grid or drywall, and whether the panel needs an added circuit. After a look downstairs, one flat price comes before any work, without overtime fees. Qualifying homeowners may finance.',
+        a: 'The cost comes down to how many lights you want, where they go, whether we’re working under bare joists, a grid or drywall, and whether the panel needs an added circuit. After a look downstairs, we give you one flat price before any work, without overtime fees, and qualifying homeowners may finance it.',
       },
       {
         q: 'How long should we expect basement lighting work to take in Newtown?',

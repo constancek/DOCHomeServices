@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'In Mount Carmel, the job is often the sewer lateral behind a ranch or split-level, where shade trees planted with the house have had decades to send roots toward its joints. Census figures give a median build year of 1973, and roughly a quarter of the housing is apartment units, whose shared kitchen runs choke on cooled fat. Union Township owners, landlords and condo boards make the booking, and renters alert their landlord. A flat price gets your yes before the cable feeds in.',
+    'In Mount Carmel, the job is often the sewer lateral behind a ranch or split-level, where shade trees planted with the house have had decades to send roots toward its joints. Census figures give a median build year of 1973, and roughly a quarter of the housing is apartment units, whose shared kitchen runs choke on cooled fat. Owners, landlords and condo boards in Union Township make the booking, and renters alert their landlord. Either way, a flat price gets your yes before the cable feeds in.',
   emergencyParagraph:
-    'Raw sewage pooling on a basement floor in Mount Carmel, or burping up into a tub, is dirty water nobody should wade through, least of all toddlers or a relative recovering from chemo whose defenses are down. Drywall wicks it upward fast. Leave the toilets and washer alone, and expect most backups cleared that same day, Saturdays and Sundays too.',
+    'Raw sewage pooling on a basement floor in Mount Carmel, or burping up into a tub, is dirty water nobody should wade through, least of all toddlers or a relative recovering from chemo whose defenses are down. It spreads, too, because drywall wicks it upward fast. Leave the toilets and washer alone so no more water goes down the line, and expect most backups cleared that same day, Saturdays and Sundays too.',
   commonIntro:
     'Behind the ranch houses and inside the apartment blocks of Mount Carmel, these four warnings turn up again and again.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountCarmel: LocationServiceCopy = {
     },
     {
       q: 'Can a renter hire you directly for a clogged sink in Mount Carmel?',
-      a: 'Go through whoever owns the unit, since they arrange and pay for the visit. Ohio Revised Code section 5321.04 (A)(4) puts upkeep of landlord-supplied plumbing fixtures on the owner, in good and safe working order. Our trade is drains, not leases. Mention which fixture backs up and since when.',
+      a: 'Go through whoever owns the unit, since they arrange and pay for the visit. Ohio Revised Code section 5321.04 (A)(4) puts upkeep of landlord-supplied plumbing fixtures on the owner, in good and safe working order. When you write to them, mention which fixture backs up and since when, so we arrive knowing where to start once they book. Our trade is drains, not leases.',
     },
   ],
   overrides: {

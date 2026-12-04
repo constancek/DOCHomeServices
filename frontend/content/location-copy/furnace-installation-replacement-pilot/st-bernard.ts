@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Around the Ivorydale plant, St. Bernard has houses from before 1940 through the post-war years, with a median year built of 1955 in Census figures, and plenty of doubles. Roughly seven homes in ten use gas, most with the furnace in a basement venting into the chimney. Moving to a high-efficiency model means PVC exhaust through an outside wall and a line for the condensate. Each job gets a fixed price before the old furnace is disconnected, plus a repair recommendation when that covers it.',
+    'Around the Ivorydale plant, St. Bernard has houses from before 1940 through the post-war years, with a median year built of 1955 in Census figures, and plenty of doubles. Roughly seven homes in ten use gas, most with the furnace in a basement venting into the chimney, so moving to a high-efficiency model means PVC exhaust through an outside wall and a line for the condensate. Each job gets a fixed price before the old furnace is disconnected, plus a repair recommendation when that covers it.',
   emergencyParagraph:
-    'Losing heat on a 23F January night puts an infant, elderly parent or sick relative at risk. Smell gas, and you should leave, then call the gas company without touching switches or the pilot. When the CO alarm sounds, everybody goes out first. A cracked heat exchanger benches the furnace. We usually install stocked units that day, weekends too.',
+    'Losing heat on a 23F January night puts an infant, elderly parent or sick relative at risk. If you smell gas, leave first, then call the gas company without touching switches or the pilot, and when the CO alarm sounds, everybody goes out before anything else. A cracked heat exchanger keeps the furnace off. When the unit is stocked, we usually install it that day, weekends too.',
   commonIntro:
     'In the doubles and single-family houses of the Village of St. Bernard, the furnace usually tells us it’s finished in one of these ways:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in St. Bernard, and When a Repair Will Do',
-        body: 'We judge by the furnace. Say a recent unit’s igniter cracked or its control board quit: that’s a part, and the quote will be for a repair. A heat exchanger crack is the opposite case, since carbon monoxide could leak into the rooms, and the furnace can’t safely run again. Constant callbacks, components no supplier stocks anymore and upstairs rooms that stay chilly despite repairs are also signs the money belongs in a new furnace. A lot of owners in the village would rather replace in fall than gamble on a January breakdown. We lay out the repair figure next to the replacement figure.',
+        body: 'We judge by the furnace. Say a recent unit’s igniter cracked or its control board quit: that’s a part, and the quote will be for a repair. A heat exchanger crack is the opposite case, since carbon monoxide could leak into the rooms, and the furnace can’t safely run again. Constant callbacks, components no supplier stocks anymore and upstairs rooms that stay chilly despite repairs are also signs the money belongs in a new furnace. A lot of owners in the village would rather replace in fall than gamble on a January breakdown, and to help them weigh it, we lay out the repair figure next to the replacement figure.',
       },
       {
         title: 'Choosing the Right New Furnace in St. Bernard',
-        body: 'Nameplates on old furnaces are a poor guide, so we run a heat-loss figure on the house for a Cincinnati cold spell and size to that. Too much capacity means quick on-off cycles and uneven rooms. Most houses in St. Bernard are on gas and stay on gas; if there’s no gas line, an electric furnace goes back in. Homes heated by radiators from a boiler need a boiler, because a furnace would require ducts. Before the price is final we look at the chimney or vent, gas piping and ducts, then file the building permit with the Hamilton County Building Department and remove the old furnace.',
+        body: 'Nameplates on old furnaces are a poor guide, so we run a heat-loss figure on the house for a Cincinnati cold spell and size to that, because too much capacity means quick on-off cycles and uneven rooms. The fuel follows what the house already has: most houses in St. Bernard are on gas and stay on gas, and if there’s no gas line, an electric furnace goes back in. Homes heated by radiators from a boiler need a boiler, because a furnace would require ducts. Before the price is final we look at the chimney or vent, gas piping and ducts, then file the building permit with the Hamilton County Building Department and remove the old furnace.',
       },
       {
         title: 'Financing a New Furnace in St. Bernard',
-        body: 'Financing covers a new furnace, and approval returns an instant credit answer. If you want to clear it ahead of time, there’s no penalty. The flat-rate price is agreed before we shut off the gas to the old unit, so a breakdown in a cold stretch gets dealt with this week, not after months of saving. Owners of doubles in St. Bernard who need two furnaces can put both under one financing plan.',
+        body: 'Financing covers a new furnace, and the application returns an instant credit answer, with no penalty if you want to clear the balance ahead of time. The flat-rate price is agreed before we shut off the gas to the old unit, so the financed amount is set and a breakdown in a cold stretch gets dealt with this week, not after months of saving. Owners of doubles in St. Bernard who need two furnaces can put both under one financing plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Furnace Installation',
     whyParagraph:
-      'We keep up with how permits work in St. Bernard, including the county change in 2026. Family owned since 1993; technicians are licensed, insured, background-checked and drug-tested, and the flat price is agreed first.',
+      'We keep up with how permits work in St. Bernard, including the county change in 2026. We have been family owned since 1993, our technicians are licensed, insured, background-checked and drug-tested, and the flat price is agreed first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a furnace in St. Bernard?',
-        a: 'A single flat figure, written after we look at the house and the furnace, and approved by you before work. Gas or electric, how big a furnace the house calls for, flue changes, duct changes and the basement route are what move it. Financing is available.',
+        a: 'It comes to a single flat figure, written after we look at the house and the furnace, and approved by you before work. What moves that figure is whether you choose gas or electric, how big a furnace the house calls for, any flue or duct changes and the route through the basement. Financing is available.',
       },
       {
         q: 'Is it better to repair or replace a furnace in St. Bernard?',

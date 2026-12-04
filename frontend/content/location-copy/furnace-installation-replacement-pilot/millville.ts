@@ -4,7 +4,7 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'Indian Creek flooding in March 2026 put water in almost every basement in Millville, by the mayor’s account, and that’s where furnaces in older houses usually sit. Census figures put the median year built at 1958, with 23.4% of homes built before 1940, so expect an old chimney flue and ducts first laid out for a different furnace. We stay with your fuel, check the flue and ducts, and quote a flat price before any work. If a repair will see you through, that’s our advice.',
   emergencyParagraph:
-    'Millville runs about 100 nights a year at or below freezing (NOAA), so losing the furnace is dangerous for the youngest, the oldest and the sick. Anyone who smells gas should leave the switches alone, go out and phone the gas company. A carbon monoxide alarm sends everyone outside. We replace most furnaces the same day, weekends too, when stocked.',
+    'Millville runs about 100 nights a year at or below freezing (NOAA), so losing the furnace is dangerous for the youngest, the oldest and the sick. Anyone who smells gas should leave the switches alone, go out and phone the gas company, and a carbon monoxide alarm sends everyone outside. When the furnace is in stock, we replace most the same day, weekends too.',
   commonIntro:
     'Around Millville, most furnaces we end up replacing give one of these warnings first:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Millville',
-        body: 'Your house sets the size, and the old nameplate doesn’t. We estimate how much heat the place bleeds on a frigid Cincinnati night, since a furnace that’s too large keeps clicking on and off and some rooms stay behind. Gas houses keep gas and electric houses keep electric unless you want a change. A boiler with radiators calls for another boiler; a furnace would mean new ducts. In a 1950s basement we also look up the chimney, because a high-efficiency gas furnace exhausts sideways through plastic pipe and any water heater left on that flue may need a liner. Permits where required, and the old furnace leaves with us.',
+        body: 'Your house sets the size, and the old nameplate doesn’t. We estimate how much heat the place bleeds on a frigid Cincinnati night, since a furnace that’s too large keeps clicking on and off and some rooms stay behind. The fuel usually stays put too: gas houses keep gas and electric houses keep electric unless you want a change. The same thinking applies to the system itself, so a boiler with radiators calls for another boiler, because a furnace would mean new ducts. In a 1950s basement we also look up the chimney, because a high-efficiency gas furnace exhausts sideways through plastic pipe and any water heater left on that flue may need a liner. We pull permits where required, and the old furnace leaves with us.',
       },
       {
         title: 'Financing a New Furnace in Millville',
@@ -54,7 +54,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Can you replace a furnace the same day in Millville?',
-        a: 'Frequently, and Saturday or Sunday calls are no exception, provided the matching model is in our warehouse. Most replacements are done in a day. When it’s out, we spell out before leaving how the house gets by in the meantime and when your furnace arrives.',
+        a: 'Frequently, and Saturday or Sunday calls are no exception, provided the matching model is in our warehouse; most replacements are done in a day. When that model is out of stock, we spell out before leaving how the house gets by in the meantime and when your furnace arrives.',
       },
     ],
   },

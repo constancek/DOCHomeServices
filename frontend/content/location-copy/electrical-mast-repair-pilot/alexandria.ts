@@ -37,7 +37,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Alexandria',
-        body: 'Whichever utility serves your address, you own the meter box, the riser, the cable inside it, the weatherhead and the mast pipe. The utility shuts the service off first. We fix or replace the damaged parts, usually in a single day, and an inspector checks our work before the utility turns power back on. Because of that order, we book the inspection the same day you book us.',
+        body: 'Whichever utility serves your address, you own the meter box, the riser, the cable inside it, the weatherhead and the mast pipe, so repairing them falls to you. The utility shuts the service off first, then we fix or replace the damaged parts, usually in a single day, and an inspector checks our work before the utility turns power back on. Because of that order, we book the inspection the same day you book us.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Mast Repair',

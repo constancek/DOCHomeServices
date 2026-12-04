@@ -31,7 +31,7 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in South Lebanon',
-        body: 'Decks on these newer homes take riser lights in each stair and short under-rail strips that graze the boards without anyone squinting. Concrete slabs get a pair of wet-rated sconces flanking the slider, plus a downlight dedicated to the grill. On open lots a few runs of café strings above the table look good, clipped to a tensioned steel messenger so the cord never takes weight. When the outdoor outlet stops giving power, push its GFCI reset button, check that breaker and look over each socket on the strand.',
+        body: 'Decks on these newer homes take riser lights in each stair and short under-rail strips that graze the boards without anyone squinting. Concrete slabs get a pair of wet-rated sconces flanking the slider, plus a downlight dedicated to the grill. On open lots a few runs of café strings above the table look good, clipped to a tensioned steel messenger so the cord never takes weight. Those strings usually draw from an outdoor outlet, so when it stops giving power, push its GFCI reset button, check that breaker and look over each socket on the strand.',
       },
       {
         title: 'Patio Lighting Layouts in South Lebanon',
@@ -39,7 +39,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in South Lebanon',
-        body: 'When the rear-wall outlet sits on the wrong side, fresh wiring goes to where the furniture actually lives, under a strip of lawn or along the soffit, and that cost comes first. A wall switch beside the slider is an easy add. GFCI protects each outdoor circuit, and splices sit inside gasketed boxes. We pull the permit where one is needed.',
+        body: 'When the rear-wall outlet sits on the wrong side, fresh wiring goes to where the furniture actually lives, under a strip of lawn or along the soffit, and you see that cost first. While that wiring is being run, a wall switch beside the slider is an easy add. GFCI protects each outdoor circuit, splices sit inside gasketed boxes, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Patio Lighting',
@@ -56,7 +56,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'How do you connect patio lights to power safely in South Lebanon?',
-        a: 'GFCI shuts down an outdoor circuit as soon as dampness lets current stray. Open slabs get wet-rated fixtures; spots beneath a roof get damp-rated ones. NOAA counts roughly 100 nights a year at or below freezing here, so every splice goes in a weatherproof box, never tape.',
+        a: 'GFCI shuts down an outdoor circuit as soon as dampness lets current stray. The fixtures are matched to their spot, with wet-rated ones on open slabs and damp-rated ones beneath a roof. Winter makes its own demands too, because NOAA counts roughly 100 nights a year at or below freezing here, so every splice goes in a weatherproof box, never tape.',
       },
     ],
   },

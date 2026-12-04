@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'Most homes in Downtown Cincinnati are apartments and condos in large buildings: Census figures place 71.6% of units in buildings of 50 or more, and 87.3% are rented. Many rely on a building system or an electric unit in a closet, and replacing it is the owner’s or association’s call. Where a unit has its own furnace, it sits in a closet or small mechanical room, and the job turns on access, venting and building rules. We quote it first and say so if a repair is enough.',
   emergencyParagraph:
-    'January lows around 23F make a condo with no heat urgent for babies, older residents and anyone ill. If you pick up a gas odor, leave without touching switches and ring the gas company. Everyone leaves on a CO alarm. A furnace shut off for a cracked heat exchanger stays off until a stocked replacement goes in, usually that day.',
+    'January lows around 23F make a condo with no heat urgent for babies, older residents and anyone ill. If you pick up a gas odor, leave without touching switches and ring the gas company, and if a CO alarm sounds, everyone leaves. A furnace shut off for a cracked heat exchanger stays off until a stocked replacement goes in, which usually happens that day.',
   commonIntro:
     'From converted lofts to newer towers in Downtown Cincinnati, an in-unit furnace on its way out usually shows one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Downtown Cincinnati',
-        body: 'Sizing comes from the unit, not the old label: we work out how much heat your condo or apartment gives up in a Cincinnati winter, since an oversized furnace fires in short bursts and leaves rooms uneven. Fuel matches the unit, and downtown that’s more often electric than gas. Gas replaces gas only where the line and vent already exist. A unit warmed by a building boiler isn’t a furnace job. We check the venting and any gas piping, look at the duct connections, pull the mechanical permit with Buildings & Inspections, and take the old furnace out through the building.',
+        body: 'Sizing comes from the unit, not the old label: we work out how much heat your condo or apartment gives up in a Cincinnati winter, since an oversized furnace fires in short bursts and leaves rooms uneven. Fuel matches the unit too, and downtown that’s more often electric than gas, with gas replacing gas only where the line and vent already exist. A unit warmed by a building boiler isn’t a furnace job at all. Once the furnace is chosen, we check the venting and any gas piping, look at the duct connections, pull the mechanical permit with Buildings & Inspections, and take the old furnace out through the building.',
       },
       {
         title: 'Financing a New Furnace in Downtown Cincinnati',

@@ -27,24 +27,24 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in New Richmond',
-        body: 'Draining comes first. Dissolved minerals ride in with every gallon from the main, sink, and pile up as a crust underneath the water, and the flame or elements must cook through it, which is the origin of rumbling and short showers. We rinse until clear. After that, the anode, a rod that sacrifices itself to slow rust on the steel, is unthreaded and examined; worn thin means you get a quote. The relief valve lever is lifted by hand and its outlet traced. Gas models get burner, pilot, flue and gas joint inspection; electric models get elements and thermostats metered. Nothing is fixed until you agree.',
+        body: 'Draining comes first. Dissolved minerals ride in with every gallon from the main, sink to the bottom and pile up as a crust underneath the water, and the flame or elements must cook through it, which is the origin of rumbling and short showers. We rinse until the water runs clear. After that, the anode, a rod that sacrifices itself to slow rust on the steel, is unthreaded and examined, and if it’s worn thin you get a quote. The relief valve lever is lifted by hand and its outlet traced. Gas models get the burner, pilot, flue and gas joint inspected, while electric models get their elements and thermostats metered. Nothing is fixed until you agree.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend on it when the heater runs fine yet has never been emptied, when a recent purchase came with zero paperwork, or as soon as a rumble appears. Village landlords holding several rentals can line them up for one day. Hold off if steel is already seeping; replacement is the only cure there. Discolored hot water, or a heater plainly near retirement, earns the same honest answer from us: bank that money for its successor. Between our visits, an owner with a bucket can bleed some water off the spout. A yearly service is what we normally suggest.',
+        body: 'Spend on it when the heater runs fine yet has never been emptied, when a recent purchase came with zero paperwork, or as soon as a rumble appears, and village landlords holding several rentals can line them all up for one day. Hold off if steel is already seeping, because replacement is the only cure there. Discolored hot water, or a heater plainly near retirement, earns the same honest answer from us: bank that money for its successor. For a healthy tank, a yearly service is what we normally suggest, and between our visits an owner with a bucket can bleed some water off the spout to carry out loose sediment.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in New Richmond',
-        body: 'Storage heaters get drained and their anode pulled. On a tankless model we descale instead, cycling a cleaning solution through its heat exchanger, and we clear the inlet screen. Electric heat leads in New Richmond, so a lot of heaters here are electric, which means metering elements; gas models get flame and vent checks. Going tankless later is possible; we just won’t sell it hard.',
+        body: 'Storage heaters get drained and their anode pulled. On a tankless model we descale instead, cycling a cleaning solution through its heat exchanger, and we clear the inlet screen. Because electric heat leads in New Richmond, a lot of heaters here are electric, and those get their elements metered, while gas models get flame and vent checks. Going tankless later is possible if you want it, and we just won’t sell it hard.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Richmond Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar heaters in river-town houses and electric models in newer subdivisions both land on our list in New Richmond. Family owned since 1993, licensed and insured, with the flat rate agreed beforehand.',
+      'Cellar heaters in river-town houses and electric models in newer subdivisions both land on our list in New Richmond, and the family that has owned the company since 1993 looks after both. We’re licensed and insured, and the flat rate is agreed beforehand.',
     sharedFaqs: [
       {
         q: 'How much is water heater maintenance in New Richmond?',
-        a: 'A single flat number, quoted before anything starts. Storage or tankless, gas or electric, and the route to the heater determine it. Hauling hose and pump down a cramped cellar stair takes more time than standing beside a garage heater. Weekends cost no more.',
+        a: 'A single flat number, quoted before anything starts. Storage or tankless, gas or electric, and the route to the heater determine it, since hauling hose and pump down a cramped cellar stair takes more time than standing beside a garage heater. Weekends cost no more.',
       },
       {
         q: 'How often should I have my water heater maintained?',

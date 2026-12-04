@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage was its own village until Cincinnati annexed it in 1911, and over two-thirds of today’s homes date from 1939 or earlier, Census figures say. A service from that era may still be the small one the house was wired with. Gas furnaces heat most homes here, so electric heat rarely crowds a charger out. Over four in ten households rent, often in doubles. Expect us to open the panel and add up its load before quoting, and to mention it if the trickle cord already covers you.',
+    'Carthage was its own village until Cincinnati annexed it in 1911, and over two-thirds of today’s homes date from 1939 or earlier, Census figures say, so a service from that era may still be the small one the house was wired with. Gas furnaces heat most homes here, which means electric heat rarely crowds a charger out. Over four in ten households rent, often in doubles, where the owner makes the call on a charger. Expect us to open the panel and add up its load before quoting, and to mention it if the trickle cord already covers you.',
   commonIntro:
     'Along Vine Street and the side streets, mostly pre-war houses and doubles, charger calls usually start one of these ways in Carthage.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Carthage',
-        body: 'A house from 1925 can have more spare capacity than one from 1965, so we go by the load figures. Spare capacity means a dedicated circuit. Too little means a price for a charging controller and another for a larger panel or service, and you pick. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city neighborhoods like Carthage, and we schedule it.',
+        body: 'A house from 1925 can have more spare capacity than one from 1965, so we go by the load figures rather than the age. If there is spare capacity, the charger gets a dedicated circuit. If there is too little, you get one price for a charging controller and another for a larger panel or service, and you pick between them. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city neighborhoods like Carthage, and we schedule that inspection once the work is in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const carthage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a home charger install cost in Carthage?',
-        a: 'The quote is a single flat number, written after the panel has been opened. What pushes it around is the charger itself, the footage of wire between panel and parking spot, and any panel work. Financing exists if spreading it out helps, and nothing starts until you’ve okayed the figure.',
+        a: 'The quote is a single flat number, written after the panel has been opened, and what pushes it around is the charger itself, the footage of wire between panel and parking spot, and any panel work. Nothing starts until you’ve okayed the figure, and financing exists if spreading it out helps.',
       },
       {
         q: 'How long does a charger installation take in Carthage?',

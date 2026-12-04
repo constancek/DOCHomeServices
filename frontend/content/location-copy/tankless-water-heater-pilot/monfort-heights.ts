@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'Monfort Heights is a patchwork. The median home dates to 1975 in Census figures, yet nearly a quarter went up after 2000, and about one unit in six sits in a bigger apartment building. The post-2000 houses usually hand us a garage wall and a short vent run. The older ones may need a heavier gas pipe brought over and a flue of their own, since the furnace chimney isn’t usable. Apartment heaters belong to the owner, who makes the call. The price is settled before we start.',
   emergencyParagraph:
-    'A leak at the heater means closing its cold-water valve, then the gas or breaker. Smelling gas means going outdoors with every switch untouched, nothing relit, and calling the gas utility from the street. A carbon monoxide alarm means clearing the house. Infants, elders and anyone ill feel cold water first; we’re out same day on most calls, weekends too.',
+    'A leak at the heater means closing its cold-water valve, then the gas or breaker. Smelling gas means going outdoors with every switch untouched, nothing relit, and calling the gas utility from the street. A carbon monoxide alarm means clearing the house. Even without any of those, losing hot water is hard on infants, elders and anyone ill, who feel cold water first, and we’re out same day on most calls, weekends too.',
   commonIntro:
     'Owners and property managers in Monfort Heights usually bring us one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Monfort Heights',
-        body: 'In a tankless heater, water is warmed during the few seconds it takes to pass through, so nothing is stored and nothing runs down; the unit mounts on a wall. Whether one suits your house in Monfort Heights hinges on how many fixtures overlap and on supply: gas pipe and flue, or panel headroom for electric. Green Township plumbing permits come from Hamilton County Public Health, and we file it. Landlords decide apartment by apartment. With a sound tank and a small household, or a long gas run ahead, another tank is the smarter purchase.',
+        body: 'In a tankless heater, water is warmed during the few seconds it takes to pass through, so nothing is stored and nothing runs down, and the unit itself mounts on a wall. Whether one suits your house in Monfort Heights hinges on how many fixtures overlap and on supply, meaning gas pipe and flue for a gas model or panel headroom for electric. If it does suit, the Green Township plumbing permit comes from Hamilton County Public Health, and we file it. Landlords decide apartment by apartment. With a sound tank and a small household, or a long gas run ahead, another tank is the smarter purchase.',
       },
       {
         title: 'Tankless Water Heater Repair in Monfort Heights, and When You Don’t Need It',
@@ -42,11 +42,11 @@ export const monfortHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Monfort Heights Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our work in Monfort Heights runs from post-2000 houses to apartment buildings, for owners and managers alike. Licensed and insured technicians, background checks and drug tests on all staff, and flat prices approved first.',
+      'Our work in Monfort Heights runs from post-2000 houses to apartment buildings, for owners and managers alike. Every technician we send is licensed and insured, all staff pass background checks and drug tests, and flat prices are approved before work starts.',
     sharedFaqs: [
       {
         q: 'How is a tankless installation priced in Monfort Heights?',
-        a: 'With a fixed figure before work. Fuel, any new gas pipe, flue or panel upgrade, and the mounting wall shape it. Landlords with several apartments get each unit as its own line, so replacements can be spread out to match the budget.',
+        a: 'With a fixed figure before work, shaped by the fuel, any new gas pipe, flue or panel upgrade, and the wall it mounts on. Landlords with several apartments get each unit as its own line on the quote, so replacements can be spread out to match the budget.',
       },
       {
         q: 'Is tankless worth it, or should I stay with a tank?',
@@ -54,7 +54,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'How much upkeep does a tankless water heater need?',
-        a: 'A single descale each year to clear scale that forms in every exchanger. A handy owner can rinse the cold inlet screen between visits. Pushing descaler through the isolation valves and checking the gas side are why we come out, and both go quicker on an easy-to-reach wall.',
+        a: 'Once a year, a descale clears the scale that forms in every exchanger. A handy owner can rinse the cold inlet screen between visits, but pushing descaler through the isolation valves and checking the gas side are why we come out, and both go quicker when the unit hangs on an easy-to-reach wall.',
       },
     ],
   },

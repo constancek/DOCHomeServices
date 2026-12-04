@@ -12,7 +12,7 @@ export const fortThomas: LocationServiceCopy = {
     },
     {
       q: 'Can you repipe an older house in Fort Thomas without tearing it apart?',
-      a: 'Fresh runs get routed around your layout through closets, chases and existing gaps wherever possible, keeping openings as few as that particular house allows. Before you approve anything, the plan marks every spot where a wall gets opened, so nothing comes as a surprise later.',
+      a: 'Yes. Fresh runs get routed around your layout through closets, chases and existing gaps wherever possible, keeping openings as few as that particular house allows. Before you approve anything, the plan marks every spot where a wall gets opened, so nothing comes as a surprise later.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Fort Thomas',
-        body: 'Moving out is unnecessary, even with kids or older relatives at home. Crews handle one area at a time, faucets keep running wherever possible, and supply pauses only briefly for each new connection. Depending on home size, expect a few days to a week. Every morning you hear which rooms are next, and every evening those spaces are swept, tools are stacked aside and the path through the house is clear.',
+        body: 'Moving out is unnecessary, even with kids or older relatives at home, because crews handle one area at a time. Faucets keep running wherever possible, and supply pauses only briefly for each new connection. Depending on home size, expect the work to take a few days to a week. Every morning you hear which rooms are next, and every evening those spaces are swept, tools are stacked aside and the path through the house is clear.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'What does whole-house repiping cost in Fort Thomas?',
-        a: 'House size, fixture count and PEX versus copper decide it. Our survey comes first, then a paper figure, and crews begin only after you approve. Repiping varies too much to price honestly by phone. Financing is available for anyone who wants it.',
+        a: 'House size, fixture count and PEX versus copper decide it, and those vary too much from one house to the next to price honestly by phone. Our survey comes first, then a figure on paper, and crews begin only after you approve it. Financing is available for anyone who wants it.',
       },
     ],
   },

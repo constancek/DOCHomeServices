@@ -12,7 +12,7 @@ export const loveland: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Loveland. Can I book the tank service myself?',
-      a: 'It’s the landlord’s tank, so management books it. Ohio law (ORC 5321.04, divisions (A)(4) and (A)(6)) makes owners keep supplied appliances working safely and supply reasonable hot water. We service water heaters, not leases. Managers here often line up a whole floor of units, and a few buildings run a single shared heater.',
+      a: 'It’s the landlord’s tank, so management books it. Ohio law (ORC 5321.04, divisions (A)(4) and (A)(6)) makes owners keep supplied appliances working safely and supply reasonable hot water, and we service water heaters, not leases. Managers here often line up a whole floor of units at once, and a few buildings run a single shared heater, so a word to the office about your tank gets it onto that list.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Loveland',
-        body: 'Homes in Loveland split between gas and electric service. A tank of either kind gets drained and its anode checked; gas units add burner and vent checks, electric units an element and wiring test. Tankless units need descaling instead, with cleaning solution pumped through the heat exchanger, and a cleaned inlet filter. If tankless is on your list for later, we can cover it during the visit.',
+        body: 'Homes in Loveland split between gas and electric service, and the visit changes with each. A tank of either kind gets drained and its anode checked, then gas units add burner and vent checks while electric units get an element and wiring test. Tankless units need descaling instead, with cleaning solution pumped through the heat exchanger and the inlet filter cleaned. If tankless is on your list for later, we can cover it during the visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Our jobs in Loveland split between garage tanks in 1980s and 1990s houses and closet heaters in condo buildings. All employees pass background checks and drug tests, technicians are licensed and insured, and you approve prices first.',
+      'Our jobs in Loveland split between garage tanks in 1980s and 1990s houses and closet heaters in condo buildings, and the same standards apply to both. All employees pass background checks and drug tests, technicians are licensed and insured, and you approve prices first.',
     sharedFaqs: [
       {
         q: 'How much does a water heater service cost in Loveland?',

@@ -35,7 +35,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Groesbeck',
-        body: 'Decks and patios behind the house take most tubs in Groesbeck, and a few sit on a pad farther back. Sun, rain and ice all wear on outdoor wiring, so the conduit and its fittings are rated for weather. The tub stays in view of the disconnect, mounted back from the water. Bonding ties the metal around the spa together, and an inspection comes before regular use.',
+        body: 'Decks and patios behind the house take most tubs in Groesbeck, and a few sit on a pad farther back. Either way the wiring lives outdoors, where sun, rain and ice all wear on it, so the conduit and its fittings are rated for weather. The disconnect is mounted back from the water with the tub in view, bonding ties the metal around the spa together, and an inspection comes before regular use.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Hot Tub Wiring',

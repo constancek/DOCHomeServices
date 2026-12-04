@@ -31,7 +31,7 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Union?',
-        body: 'In Union, rewiring is off the table for nearly every house; the question is repair or a bigger panel. Small findings, such as a loose lug, a GFCI that no longer trips or a breaker the wrong size for its wire, get fixed. If the panel can’t take the load you’re planning, we quote a panel replacement. Our inspection ends with a written report for you. Permitted work gets its own official inspection, and we pull the permit and arrange it. Use the report with us or anyone else.',
+        body: 'In Union, rewiring is off the table for nearly every house; the question is repair or a bigger panel. Small findings, such as a loose lug, a GFCI that no longer trips or a breaker the wrong size for its wire, get fixed, and if the panel can’t take the load you’re planning, we quote a panel replacement. Our inspection ends with a written report that is yours to use with us or anyone else. Permitted work still gets its own official inspection, and we pull the permit and arrange it.',
       },
     ],
     whyTitle: 'Why Union Homeowners Call Us',
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'Must I use you to fix what you find?',
-        a: 'No, the report is yours. Some owners fix small items with another licensed electrician and call us for the panel; that’s your call. If we do the work, it’s flat-rate, with financing for larger jobs. Renters: report problems to your landlord in writing; we inspect wiring, not leases.',
+        a: 'No, the report is yours. Some owners fix small items with another licensed electrician and call us for the panel; that’s your call. If we do the work, it’s flat-rate, with financing for larger jobs. If you rent, report problems to your landlord in writing, because we inspect wiring, not leases.',
       },
     ],
   },

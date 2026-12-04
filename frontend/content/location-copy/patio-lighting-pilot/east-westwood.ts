@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in East Westwood is mostly about the single houses, for the families in them and for the landlords who own many of them. Census figures put the median home at 1958, which usually means a poured slab or a short deck off a postwar kitchen, a lone fixture over the back door and no weatherproof receptacle out by the lawn chairs. Renters outnumber owners here. We size up the slab, pick the wall the new run will exit and quote it before a shovel goes in.',
+    'Patio lighting in East Westwood is mostly about the single houses, for the families in them and for the landlords who own many of them, since renters outnumber owners here. Census figures put the median home at 1958, which usually means a poured slab or a short deck off a postwar kitchen, a lone fixture over the back door and no weatherproof receptacle out by the lawn chairs. We size up the slab, pick the wall the new run will exit and quote it before a shovel goes in.',
   commonIntro:
     'From postwar homeowners and from landlords in East Westwood, four lighting requests keep arriving.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in East Westwood',
-        body: 'Our plan begins with the evening routine. A household that grills often gets a focused light over the cooker, a calmer glow at the picnic table and the back steps lit for anyone with their hands full. A landlord often wants durable, weather-listed lanterns at the door and stairs that nobody has to think about between tenants. We suggest the fixture style and spot for each, connect them safely and test them in real darkness. Flower beds could pair with landscape lighting later on. Most back slab projects are done in a single day.',
+        body: 'Our plan begins with the evening routine. A household that grills often gets a focused light over the cooker, a calmer glow at the picnic table and the back steps lit for anyone with their hands full. A landlord often wants durable, weather-listed lanterns at the door and stairs that nobody has to think about between tenants. We suggest the fixture style and spot for each, connect them safely and test them in real darkness. If the flower beds start to look dim beside a lit patio, they could pair with landscape lighting later on, and most back slab projects are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in East Westwood',

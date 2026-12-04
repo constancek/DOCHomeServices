@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Crescent Springs is newer than its reputation. Census figures give a median year built of 1993, nearly half the homes are in buildings of five or more units, and about four in ten households rent. Ductless work here almost never means a house without ducts. Expect a glassed-in sunroom, a lower-level den or a room over the garage in a detached house, or a condo where the association controls outdoor equipment. You approve the price before we start, and if a mini-split won’t fix it, we tell you.',
+    'Crescent Springs is newer than its reputation. Census figures give a median year built of 1993, nearly half the homes are in buildings of five or more units, and about four in ten households rent, so ductless work here almost never means a house without ducts. Instead, expect a glassed-in sunroom, a lower-level den or a room over the garage in a detached house, or a condo where the association controls outdoor equipment. You approve the price before we start, and if a mini-split won’t fix it, we tell you.',
   commonIntro:
     'Across the condos, apartment communities and newer houses off Buttermilk Pike, these are the spaces that usually bring a ductless quote:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Crescent Springs, and Where It Doesn’t',
-        body: 'In Crescent Springs, most homes came with ducts, so a mini-split pays off in the spaces those ducts serve badly, like a glassed-in sunroom, a room over the garage, a basement den or an addition. Don’t buy one if the main system is healthy and the warm room is down to a shut register, a dirty filter or a flattened duct; we test for those first. A room that sits unused most summers can keep a window unit. If the central AC or heat pump is on its way out, AC Installation & Replacement may be the better spend. You’ll see both prices.',
+        body: 'In Crescent Springs, most homes came with ducts, so a mini-split pays off in the spaces those ducts serve badly, like a glassed-in sunroom, a room over the garage, a basement den or an addition. Don’t buy one if the main system is healthy and the warm room is down to a shut register, a dirty filter or a flattened duct; we test for those first. A room that sits unused most summers can keep a window unit, and if the central AC or heat pump is on its way out, AC Installation & Replacement may be the better spend. Whichever direction the house points, you’ll see both prices.',
       },
       {
         title: 'Choosing the Right Mini-Split in Crescent Springs',
-        body: 'For a sunroom or a garage room, single-zone does it, a lone head tied to its own condenser. A basement with a den, an office and a guest room may justify multi-zone, three heads feeding one condenser. Every room’s load is worked out for a Cincinnati summer on its own terms; walls of glass push a sunroom’s needs up, while a head that’s oversized chills the room quickly and leaves the humidity behind. We mount heads near the ceiling with clear airflow. Condo installs follow the association’s placement rules. A dedicated circuit comes with each system, and Duke Energy Kentucky only gets a call for a service upgrade.',
+        body: 'For a sunroom or a garage room, single-zone does it, a lone head tied to its own condenser. A basement with a den, an office and a guest room may justify multi-zone, three heads feeding one condenser. Either way, every room’s load is worked out for a Cincinnati summer on its own terms; walls of glass push a sunroom’s needs up, while a head that’s oversized chills the room quickly and leaves the humidity behind. We mount heads near the ceiling with clear airflow, and condo installs follow the association’s placement rules. On the electrical side, a dedicated circuit comes with each system, and Duke Energy Kentucky only gets a call if the house needs a service upgrade.',
       },
       {
         title: 'Financing a Mini-Split in Crescent Springs',
@@ -44,7 +44,7 @@ export const crescentSprings: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Ductwork gets checked before we suggest ductless, and condo bylaws are familiar to us. Our technicians are licensed and insured, and each cleared a background screening and drug test. One family has owned the business since 1993.',
+      'Ductwork gets checked before we suggest ductless, and condo bylaws are familiar to us, so the plan suits both the building and its rules. The technicians doing the work are licensed and insured, and each cleared a background screening and drug test. One family has owned the business since 1993.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Crescent Springs?',

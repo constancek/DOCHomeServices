@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia was settled a month before Cincinnati, and today many sewer laterals in Columbia-Tusculum have been underground about as long as the houses above them. Census figures show nearly half the homes in the area went up in 1939 or earlier, with a median of 1942, so clay and iron worn by roots and rust are a regular find. Most homes are owner-occupied, with about a third rented. Our plumber films the line from cleanout toward the street and sets a written price before anyone digs.',
+    'Columbia was settled a month before Cincinnati, and today many sewer laterals in Columbia-Tusculum have been underground about as long as the houses above them. Census figures show nearly half the homes in the area went up in 1939 or earlier, with a median of 1942, so clay and iron worn by roots and rust are a regular find when we look inside these lines. Most homes are owner-occupied, with about a third rented, so the call can come from a homeowner or a landlord. Either way, our plumber films the line from cleanout toward the street and sets a written price before anyone digs.',
   emergencyParagraph:
     'If a broken lateral puts raw sewage on a basement floor in Columbia-Tusculum, send young children and anyone with a weak immune system elsewhere in the house and stop running water. As a city neighborhood, it falls under the MSD request that backups be reported inside 48 hours. Our plumbers handle most sewer calls here that same day, weekends included.',
   commonIntro:

@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills is known for Tudor Revival, Dutch Colonial and bungalow houses, and Census figures show about four in ten homes date from 1939 or earlier. Those houses got central air as an afterthought, with ducts tucked behind closet walls and an air handler in the basement or attic. The 1960s and 1970s apartment buildings nearby are a different job, where the owner or manager decides. You see a fixed figure before a wrench turns, and if fixing the old unit makes more sense, we say it.',
   emergencyParagraph:
-    'Upstairs in a Tudor gets hot fast, hardest on the elderly, infants and anyone ill; the July normal high is 86F (National Weather Service). Leave the AC off if it smells of burning, re-trips a breaker, or leaks through a ceiling. With the unit in stock we normally replace it that day, weekends too, or else explain our plan.',
+    'The upstairs of a Tudor gets hot fast when the July normal high is 86F (National Weather Service), and that heat is hardest on the elderly, infants and anyone ill. Leave the AC off if it smells of burning, re-trips a breaker, or leaks through a ceiling. With the unit in stock we normally replace it that day, weekends too, and if it isn’t in stock, we explain our plan.',
   commonIntro:
     'Across the period houses and the apartment buildings around Paddock Road, these are the signs a new system is due:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Paddock Hills, and When a Repair Will Do',
-        body: 'A 1920s house can hide a fairly new AC, so the verdict rests on the equipment, not the architecture. When a newer system has lost a single piece, perhaps a capacitor, a contactor, the outdoor fan motor or a flare connection weeping oil, we mend it and say plainly that’s enough. Replacing wins once the compressor dies, the coil develops a major leak, service calls keep piling up, the parts are discontinued, or bedrooms stay hot whatever gets fixed. Doing it in spring also spares you a July scramble. We show both prices and you choose.',
+        body: 'A 1920s house can hide a fairly new AC, so the verdict rests on the equipment, not the architecture. When a newer system has lost a single piece, perhaps a capacitor, a contactor, the outdoor fan motor or a flare connection weeping oil, we mend it and say plainly that’s enough. Replacing wins once the compressor dies, the coil develops a major leak, service calls keep piling up, the parts are discontinued, or bedrooms stay hot whatever gets fixed, and if a replacement is coming, doing it in spring spares you a July scramble. We show both prices and you choose.',
       },
       {
         title: 'Choosing the Right New AC in Paddock Hills',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Most Blue Ash houses went up in the 1970s and 1980s, and Census figures put the median home at 1981. A furnace may have been swapped since then, so we read the date on the furnace label rather than guessing from the house. Gas heats 54.1% of homes here and electricity 42.9%, so electric furnaces and heat pumps are a regular part of our Blue Ash work, especially in the larger apartment buildings. We diagnose the problem and give you the price before we start.',
+    'Most houses in Blue Ash went up in the 1970s and 1980s, and Census figures put the median home at 1981. A furnace may have been swapped since then, so we read the date on the furnace label rather than guessing from the house. Gas heats 54.1% of homes here and electricity 42.9%, which makes electric furnaces and heat pumps a regular part of our work in Blue Ash, especially in the larger apartment buildings. Whatever the system, we diagnose the problem and give you the price before we start.',
   emergencyParagraph:
     'If a Blue Ash furnace quits with a baby or an older parent in the house, call sooner rather than later. NOAA’s January normal low at CVG sits around 23 degrees, which is cold enough to freeze the plumbing in an unheated home overnight. Gas or electric, our technicians usually fix it on the day you phone, weekends included.',
   commonIntro:
@@ -10,7 +10,7 @@ export const blueAsh: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Blue Ash and the heat is out. Can I hire you?',
-      a: 'Go to your building’s management first. In a managed Blue Ash apartment community the owner picks who touches the equipment, and ORC 5321.04, Ohio’s landlord law, obliges them to keep the heating they supply safe and working. Property managers and owners can schedule us directly. We fix furnaces, not leases.',
+      a: 'Go to your building’s management first. In a managed apartment community in Blue Ash, the owner picks who touches the equipment, and ORC 5321.04, Ohio’s landlord law, obliges them to keep the heating they supply safe and working. Property managers and owners can schedule us directly. We fix furnaces, not leases.',
     },
     {
       q: 'Who handles the permit to replace a furnace in Blue Ash?',
@@ -29,7 +29,7 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A few Blue Ash no-heat calls end with the homeowner fixing it. Put the thermostat on heat and replace tired batteries. Flip on the furnace’s service switch, mounted on the cabinet or close by, and reset a tripped breaker. Slide in a fresh filter and seat the blower door snugly, because a loose door holds many furnaces off. Warm air again means you can cancel. We’re worth calling when the furnace short-cycles, the inducer grinds, or an electric unit won’t keep its breaker set. A gas odor means no switches, no relighting, everyone out, then a call to the gas company. We inspect, explain, quote for approval and retest.',
+        body: 'A few no-heat calls in Blue Ash end with the homeowner fixing it. Put the thermostat on heat and replace tired batteries. Flip on the furnace’s service switch, mounted on the cabinet or close by, and reset a tripped breaker. Slide in a fresh filter and seat the blower door snugly, because a loose door holds many furnaces off. If warm air comes back, you can cancel. We’re worth calling when the furnace short-cycles, the inducer grinds, or an electric unit won’t keep its breaker set. If you smell gas, touch no switches, don’t relight anything and get everyone out before calling the gas company. On our visit we inspect, explain, quote for approval and retest.',
       },
       {
         title: 'Repair or Replace Your Furnace in Blue Ash?',
@@ -42,11 +42,11 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Blue Ash?',
-        a: 'The failed part sets the price, so testing comes first. A new pressure switch on a 1980s Blue Ash gas furnace is a quick job, and an inducer or blower motor costs more. You see one flat-rate number and approve it before we begin, and there’s no overtime on nights or weekends.',
+        a: 'The failed part sets the price, so testing comes first. A new pressure switch on a 1980s gas furnace in Blue Ash is a quick job, while an inducer or blower motor costs more. Either way you see one flat-rate number and approve it before we begin, and there’s no overtime on nights or weekends.',
       },
       {
         q: 'Is my older Blue Ash furnace worth repairing?',
-        a: 'Frequently, if a single part broke and the heat exchanger checks out. A lot of Blue Ash houses date from the 1980s, though the furnace inside can be far newer than the house. If the exchanger has cracked or big parts keep failing, we price the repair and a replacement side by side.',
+        a: 'Frequently, if a single part broke and the heat exchanger checks out. A lot of houses in Blue Ash date from the 1980s, though the furnace inside can be far newer than the house, so its own condition is what counts. If the exchanger has cracked or big parts keep failing, we price the repair and a replacement side by side.',
       },
       {
         q: 'Why is my Blue Ash furnace blowing cold air?',

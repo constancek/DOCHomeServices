@@ -4,7 +4,7 @@ export const bellevue: LocationServiceCopy = {
   localParagraph:
     'Most water heaters we install in Bellevue go into houses from before 1940. Census figures show 63.7% of homes date from 1939 or earlier, and the median house was built in 1938, so the basement is often tight, the stair is steep, and the vent connector, gas line and shutoff valve are old enough to replace along with the tank. If a single part is the problem, a repair may be the better buy, and we’ll say that. You get a flat price before we start.',
   emergencyParagraph:
-    'Leaking tank: close the cold valve on top, then turn the gas off or trip the breaker. A gas smell means everyone leaves, no switches, no relighting, and a call to Duke Energy from outside. Carbon monoxide alarm: people out first. Babies, older relatives and anyone ill have it hardest; most tanks are replaced same day, weekends included.',
+    'For a leaking tank, close the cold valve on top, then turn the gas off or trip the breaker. A gas smell sends everyone out without touching switches or relighting, and someone calls Duke Energy from outside. When a carbon monoxide alarm goes off, people leave first. Babies, older relatives and anyone ill have the hardest time, and most tanks get replaced the same day, weekends included.',
   commonIntro:
     'Bellevue installs are mostly in pre-1940 basements with little room to spare. These signs usually mean the tank should go:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Bellevue',
-        body: 'Choose by the household. We ask about headcount, bathrooms used together and the busiest hour. Gas service is common in Bellevue, so most homes stay with gas. Before we quote, we check the flue, the gas line and whether a new tank will make the turn on the basement stair. We pull the permit where the job needs one and haul the old tank away. A tankless unit can free floor space in a cramped basement, though it isn’t the right fit for every house.',
+        body: 'Choose by the household, which is why we ask about headcount, bathrooms used together and the busiest hour. Gas service is common in Bellevue, so most homes stay with gas. Before we quote, we check the flue, the gas line and whether a new tank will make the turn on the basement stair, and on install day we pull the permit where the job needs one and haul the old tank away. A tankless unit can free floor space in a cramped basement, though it isn’t the right fit for every house.',
       },
       {
         title: 'Financing a New Water Heater in Bellevue',
@@ -42,11 +42,11 @@ export const bellevue: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Water Heater Installation',
     whyParagraph:
-      'Old basements in Bellevue are often tight, and we measure the stair and the space before we bring a tank in. Licensed and insured, family owned since 1993, and we make it right, or you don’t pay.',
+      'Old basements in Bellevue are often tight, and we measure the stair and the space before bringing a tank in. We’re licensed and insured, family owned since 1993, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a water heater replacement in Bellevue?',
-        a: 'By the tank style, the fuel, the vent work and the carry. Getting a new tank down a steep stair in a house from 1900 takes longer than a garage swap. We quote one flat figure on the visit and start only once you approve it, weekends included at the same rate.',
+        a: 'By the tank style, the fuel, the vent work and the carry. A new tank going down a steep stair in a house from 1900 takes longer than a swap in a garage. We quote one flat figure on the visit, start only after you approve it, and charge the same rate on weekends.',
       },
       {
         q: 'Is my water heater worth repairing?',

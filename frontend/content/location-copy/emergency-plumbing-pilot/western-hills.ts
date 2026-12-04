@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Nobody draws an official line around Western Hills, and the name stretches from the plaza on Glenway Avenue across Cheviot into Green Township. What ties it together is housing from the postwar boom. Census figures put the median home in its two main ZIP codes at 1958 and 1962. That means water heaters, supply lines and drains that have worked hard for decades, in houses still full of families. We shut off the flow, find the failure and give you a flat price before starting.',
   emergencyParagraph:
-    'Picture a supply line splitting above a family room, or waste rising from a drain where toddlers crawl, and the cost climbing each hour. The area sits through about 100 freezing nights a year, when outside-wall pipe can give way. Most homes see a plumber the same day, weekends included.',
+    'Picture a supply line splitting above a family room, or waste rising from a drain where toddlers crawl, with the cost climbing each hour it runs. Winter makes the first more likely, since the area sits through about 100 freezing nights a year, when outside-wall pipe can give way. Most homes see a plumber the same day, weekends included.',
   commonIntro:
     'In Western Hills, from Ferguson Road to the far end of Glenway Avenue, postwar houses produce these four plumbing emergencies more than any others.',
   localFaqs: [

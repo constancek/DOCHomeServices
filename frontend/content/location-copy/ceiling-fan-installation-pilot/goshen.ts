@@ -31,11 +31,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Goshen',
-        body: 'Some of this is homeowner work. Wobble often goes away once you snug the blade screws and the bracket, then add weights from the pack in the fan’s box. When the remote stops responding, swap its battery. Check that the wall switch and pull chain are both on, and slide the direction switch over each fall. Hand it to us where the box was built for a light, new wiring or a switch is needed, the ceiling is beyond your ladder, or a fan hums, smells hot or makes lights flicker. Recessed Lighting can go in the same day.',
+        body: 'Some of this is homeowner work. Wobble often goes away once you snug the blade screws and the bracket, then add weights from the pack in the fan’s box, and a remote that stops responding usually just needs a new battery. Check that the wall switch and pull chain are both on, and slide the direction switch over each fall. Hand it to us where the box was built for a light, new wiring or a switch is needed, the ceiling is beyond your ladder, or a fan hums, smells hot or makes lights flicker. If you’re also planning Recessed Lighting, it can go in on the same day as the fan.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Goshen',
-        body: 'Heat rises into the peak of a great room and stays there all winter while the couch sits cool. Set the blades turning clockwise on their gentlest speed. That spill of warm air rolls off the ceiling and settles over the sofa, and the heating equipment gets a lighter load. About half the houses in the township heat with electricity, so taking strain off the system matters here. A fan on a rated box handles both seasons safely.',
+        body: 'Heat rises into the peak of a great room and stays there all winter while the couch sits cool. Set the blades turning clockwise on their gentlest speed, and that spill of warm air rolls off the ceiling and settles over the sofa, giving the heating equipment a lighter load. About half the houses in the township heat with electricity, so taking strain off the system matters here. Mounted on a rated box, the same fan handles both seasons safely.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Ceiling Fans',

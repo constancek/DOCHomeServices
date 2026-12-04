@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton’s housing comes from two eras with almost nothing in between: old town homes and tenements from before 1940, and condos built since 2010. Census figures put 80.4% of homes in the older group, where cooling was squeezed in long after the walls went up. Most homes sit in buildings with two or more units and most households rent, so a repair often answers to both a tenant and an owner. We diagnose and price every Pendleton job before the toolbox opens.',
+    'Pendleton’s housing comes from two eras with almost nothing in between: old town homes and tenements from before 1940, and condos built since 2010. Census figures put 80.4% of homes in the older group, where cooling was squeezed in long after the walls went up. Most homes sit in buildings with two or more units and most households rent, so a repair often answers to both a tenant and an owner. Whichever one calls, we diagnose and price every job in Pendleton before the toolbox opens.',
   emergencyParagraph:
-    'A Pendleton tenement or rowhouse flat without cooling warms floor by floor, the top unit first. The National Weather Service counts 21 days in an average year reaching 90 or hotter at CVG. Split systems and heat pumps in Pendleton’s old and new buildings alike get same-day attention on most calls, Saturdays and Sundays included.',
+    'A tenement or rowhouse flat in Pendleton without cooling warms floor by floor, the top unit first, and hot spells come often enough to matter: the National Weather Service counts 21 days in an average year reaching 90 or hotter at CVG. Split systems and heat pumps in the neighborhood’s old and new buildings alike get same-day attention on most calls, Saturdays and Sundays included.',
   commonIntro:
     'Pendleton’s cooling ranges from systems retrofitted into 19th-century town homes to equipment installed with condos built since 2010. The jobs that keep coming back:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Pendleton?',
-        body: 'Pendleton’s two building eras give two different answers. In a condo built since 2010, the system is at most about 16 years old, and one failed part is normally worth repairing. In a building from 1939 or earlier, cooling arrived later, so read the date on the equipment label instead. Beyond roughly 12 years with a seized compressor, new equipment is typically wiser, and the city mechanical permit applies. Before reaching that point, watch the Duke Energy Ohio bill: a slow leak or a matted outdoor coil forces longer compressor runs for the same indoor temperature.',
+        body: 'Pendleton’s two building eras give two different answers. In a condo built since 2010, the system is at most about 16 years old, and one failed part is normally worth repairing. In a building from 1939 or earlier, cooling arrived later than the walls, so the date on the equipment label tells you more than the building’s age does. Beyond roughly 12 years with a seized compressor, new equipment is typically the wiser spend, and the city mechanical permit applies to that swap. Before a system reaches that point, the Duke Energy Ohio bill often gives early warning, because a slow leak or a matted outdoor coil forces longer compressor runs to hold the same indoor temperature.',
       },
     ],
     whyTitle: 'Why Pendleton Renters and Owners Call Us',
     whyParagraph:
-      'Pendleton repairs often have two audiences, the tenant who is warm and the owner who pays. Both hear one plain explanation and one fixed price, and every technician has passed a background check and drug test.',
+      'Repairs in Pendleton often have two audiences, the tenant who is warm and the owner who pays. Both hear one plain explanation and one fixed price, and every technician has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in a Pendleton home?',
@@ -50,7 +50,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Why does my Pendleton AC blow warm air?',
-        a: 'Make sure the thermostat isn’t on heat, then check the breaker and filter. Many Pendleton flats rely on heat pumps, which can lock into heating mode midsummer. Short refrigerant or a burned-out capacitor explains most other cases, and both need a technician.',
+        a: 'Start by making sure the thermostat isn’t on heat, then check the breaker and filter. Many flats in Pendleton rely on heat pumps, which can lock into heating mode midsummer and blow warm air for that reason alone. Past those, short refrigerant or a burned-out capacitor explains most other cases, and both need a technician.',
       },
     ],
   },

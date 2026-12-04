@@ -12,7 +12,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Can landlords add lighting for tenants in Lower Price Hill?',
-      a: 'Yes, and the request should come from the landlord or manager, since a tenant can’t sign off on work in the yard. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. Our job is the lights and the wire, while rent and repairs stay between you.',
+      a: 'Yes, and the request should come from the landlord or manager, since a tenant can’t sign off on work in the yard. Ohio law points the same way, because ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. Our job is the lights and the wire, while rent and repairs stay between you.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Lower Price Hill',
-        body: 'Lots off State Avenue and West Eighth in Lower Price Hill call for small, careful fixtures. A step light beside the stoop, a short run of path lights and a narrow spot or wall fixture across the front usually covers a house. A flush well light in a bed can lift a small tree without throwing light into the street. Being LED, each lamp barely draws, so the whole system stays even. A photocell wakes it at dusk, a timer puts it to bed, and a landlord can zone a shared walk apart from a private yard. If it quits, look at the timer, the GFCI and the breaker.',
+        body: 'Lots off State Avenue and West Eighth in Lower Price Hill call for small, careful fixtures. A step light beside the stoop, a short run of path lights and a narrow spot or wall fixture across the front usually covers a house, and a flush well light in a bed can lift a small tree without throwing light into the street. Because each LED lamp barely draws, the whole system stays even from the first fixture to the last. A photocell wakes it at dusk and a timer puts it to bed, and a landlord can zone a shared walk apart from a private yard. If it quits, look at the timer, the GFCI and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Lower Price Hill',
@@ -44,7 +44,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Lower Price Hill?',
-        a: 'Mostly two things, the fixture count and how much wire it takes to reach them, and a narrow city yard rarely needs much of either. We look it over in person, agree the layout and give you one set price. Homeowners who qualify can use financing.',
+        a: 'The price comes down mostly to two things, the fixture count and how much wire it takes to reach them, and a narrow city yard rarely needs much of either. We look the yard over in person, agree on the layout with you and then give you one set price for it. Homeowners who qualify can pay through financing.',
       },
       {
         q: 'Should I pick LED for landscape lights in Lower Price Hill?',
@@ -52,7 +52,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Can landscape lights handle the cold in Lower Price Hill?',
-        a: 'The right parts can. About 100 nights a year dip to freezing or lower (NOAA), so we choose wet-location fixtures, wire made for burial and sealed joints. What gives out is a transformer left in a snow pile or an indoor connector somebody buried.',
+        a: 'The right parts can. About 100 nights a year dip to freezing or lower (NOAA), so we choose wet-location fixtures, wire made for burial and sealed joints that keep water out through each freeze. When a system does give out, the culprit is usually a transformer left in a snow pile or an indoor connector somebody buried, not the cold itself.',
       },
     ],
   },

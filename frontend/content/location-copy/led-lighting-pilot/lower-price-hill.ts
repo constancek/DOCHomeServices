@@ -8,7 +8,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The hall light in my rental in Lower Price Hill keeps burning out. Who do I tell?',
-      a: 'Tell the landlord or whoever manages the building, in writing. Swapping the bulb is fine for you, but a new fixture or dimmer is the owner’s call to book. In Ohio, ORC 5321.04 (A)(4) makes the landlord keep the electrical fixtures they supply in good and safe working order. Leases are between you two; lights are our end.',
+      a: 'Tell the landlord or whoever manages the building, in writing. Swapping the bulb is fine for you, but a new fixture or dimmer is the owner’s call to book, because in Ohio, ORC 5321.04 (A)(4) makes the landlord keep the electrical fixtures they supply in good and safe working order. We handle the light once the owner books it, and the lease stays between the two of you.',
     },
     {
       q: 'Will LED bulbs work in the old fixtures of a house in Lower Price Hill?',
@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Lower Price Hill',
-        body: 'For an owner here, LED means fewer ladder trips and smaller lighting costs in halls and landings that stay lit for hours. The light comes from current moving through a semiconductor chip, not from a filament heated until it glows, so little energy leaks away as heat and each lamp keeps going much longer. Across several units that adds up to less upkeep. We walk the building first, choose fixtures and positions for even light on every step and landing, plan the connections, install, test the brightness and check the work against electrical code. Tenants can try a new bulb and the wall switch before reporting a dead light.',
+        body: 'For an owner here, LED means fewer ladder trips and smaller lighting costs in halls and landings that stay lit for hours. The light comes from current moving through a semiconductor chip, not from a filament heated until it glows, so little energy leaks away as heat and each lamp keeps going much longer. Across several units that adds up to less upkeep. We walk the building first, choose fixtures and positions for even light on every step and landing, plan the connections, install, test the brightness and check the work against electrical code. When a light does go dark later, tenants can try a new bulb and the wall switch before reporting it, which settles the simple cases without a call.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Lower Price Hill',

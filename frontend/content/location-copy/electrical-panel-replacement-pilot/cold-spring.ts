@@ -33,7 +33,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Cold Spring',
-        body: 'On a house built since the 1990s, a fix is often enough, and the check tells us which way to go. A breaker that’s failed, a connection with heat marks, or one circuit that keeps dropping out gets repaired. We recommend a new panel when there’s no space for the circuits you’re adding, when parts are scorched, when an older house still has fuses, or when replacement breakers can’t be found. You see what each option costs and decide. Before calling, reset a tripped breaker all the way, and try the test and reset buttons on GFCI outlets in the garage, kitchen and baths.',
+        body: 'On a house built since the 1990s, a fix is often enough, and the check tells us which way to go. A breaker that’s failed, a connection with heat marks, or one circuit that keeps dropping out gets repaired. We recommend a new panel when there’s no space for the circuits you’re adding, when parts are scorched, when an older house still has fuses, or when replacement breakers can’t be found. You see what each option costs and decide. Some outages turn out simpler than either, so before calling, reset a tripped breaker all the way, and try the test and reset buttons on GFCI outlets in the garage, kitchen and baths.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Cold Spring',
@@ -42,7 +42,7 @@ export const coldSpring: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Garages, basements and townhouse utility closets in Cold Spring and across Campbell County are where we put in panels. Our technicians are licensed, insured and background-checked, and there are no overtime fees.',
+      'Garages, basements and townhouse utility closets in Cold Spring and across Campbell County are where we put in panels, and each space brings its own clearance and access to plan around. Our technicians are licensed, insured and background-checked, and there are no overtime fees on any of it.',
     sharedFaqs: [
       {
         q: 'What does a panel upgrade cost in Cold Spring?',
@@ -50,7 +50,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean a newer panel in Cold Spring needs replacing?',
-        a: 'Frequent trips, lights that dip when the dryer or heat pump kicks on, a burnt smell, scorch marks, or appliances that seem short on power. In the newer houses here, the reason is often plainer than any of that, and it’s simply that the panel is full.',
+        a: 'A panel needs replacing when you see frequent trips, lights that dip when the dryer or heat pump kicks on, a burnt smell, scorch marks, or appliances that seem short on power. In the newer houses here, the reason is often plainer than any of that, and it’s simply that the panel is full.',
       },
       {
         q: 'Why shouldn’t I install a new panel myself in Cold Spring?',

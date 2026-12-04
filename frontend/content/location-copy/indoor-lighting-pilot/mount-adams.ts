@@ -31,7 +31,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Adams',
-        body: 'Plaster ceilings up here often hold metal boxes with nothing to bond a fixture to ground, so certain metal fixtures are off the table until that changes. Switch boxes from that era rarely carry a white neutral conductor, and most connected switches simply sit dark without one. Neither problem is permanent, and both are better learned about before ordering. We start with how the room is lived in, then plan the wiring, install and test. When a room needs its own new circuit or fresh cable, the reason and the cost come first. Work is built to today’s code, and Inspection Bureau, Inc. (IBI) inspects any permit we pull.',
+        body: 'Plaster ceilings up here often hold metal boxes with nothing to bond a fixture to ground, so certain metal fixtures are off the table until that changes. Switch boxes from that era rarely carry a white neutral conductor either, and without one most connected switches simply sit dark. Neither problem is permanent, but both are better learned about before you order a fixture or a smart switch the box can’t support. So we start with how the room is lived in, then plan the wiring around it, install and test. When a room needs its own new circuit or fresh cable, you hear the reason and the cost before any of it happens. Work is built to today’s code, and Inspection Bureau, Inc. (IBI) inspects any permit we pull.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Adams',
@@ -44,7 +44,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Mount Adams?',
-        a: 'Several things move the number most, namely the pieces you choose, the state of the boxes behind the plaster, and whether any room calls for a fresh circuit or new cable. The count of rooms matters too. You see one flat figure before work begins, and financing exists for homeowners who qualify.',
+        a: 'The number moves most with the pieces you choose, the state of the boxes behind the plaster, and whether any room calls for a fresh circuit or new cable. The count of rooms matters too, since each one adds its own fixtures and wiring. You see one flat figure before work begins, and financing exists for homeowners who qualify.',
       },
       {
         q: 'How should I light each room of my home in Mount Adams?',

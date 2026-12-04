@@ -27,24 +27,24 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Monfort Heights',
-        body: 'Downlights only look deliberate when their gaps are planned. Spread them wide and gloomy bands form between each pair; bunch them and walls and furniture go bleached. Light belongs where life happens, over counters, sofas and the path through. Lamp-dependent rooms, patchy work surfaces and a tired flush-mount are where most homeowners start. Our visit reviews layout and ceiling, decides placement, selects housings, then wires, mounts and powers up each fixture to check its brightness. You come away with a firm count of how many cans that room calls for.',
+        body: 'Downlights only look deliberate when their gaps are planned. Spread them wide and gloomy bands form between each pair; bunch them and walls and furniture go bleached. Light belongs where life happens, over counters, sofas and the path through. Most homeowners start from a room that depends on lamps, a patchy work surface or a tired flush-mount, and our visit takes it from there: we review layout and ceiling, decide placement, select housings, then wire, mount and power up each fixture to check its brightness. You come away with a firm count of how many cans that room calls for.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Monfort Heights',
-        body: 'Start by checking above. Attic insulation resting on drywall requires housings with an insulation-contact listing, and a ceiling dividing an attached garage from a bedroom above serves as a fire barrier we keep intact through housing choice. New cans generally want a separate home run to the panel, or at minimum a load tally on whatever circuit already feeds that room. Existing cable stays guarded throughout. Bare basement joists or a remodel with drywall off make the gentlest version, while a finished ceiling asks for patience.',
+        body: 'Start by checking above the ceiling. Attic insulation resting on drywall requires housings with an insulation-contact listing, and a ceiling dividing an attached garage from a bedroom above serves as a fire barrier, which we keep intact through our choice of housing. Then comes the wiring. New cans generally want a separate home run to the panel, or at minimum a load tally on whatever circuit already feeds that room, and existing cable stays guarded throughout. How much work all that takes depends on access: bare basement joists or a remodel with drywall off make the gentlest version, while a finished ceiling asks for patience.',
       },
       {
         title: 'LED Recessed Lighting by Room in Monfort Heights',
-        body: 'Through a typical house in Monfort Heights, LED cans earn their keep room by room. Kitchen counters get sharp task light, and bathrooms take housings listed for steam. A finished lower level feels larger, accent cans pick out a fireplace or bookcase, and hallways light evenly. LED fixtures run for years between changes and pull much less power than the incandescent bulbs they replace.',
+        body: 'Through a typical house in Monfort Heights, LED cans earn their keep room by room. Kitchen counters get sharp task light, and bathrooms take housings listed for steam. Downstairs, cans make a finished lower level feel larger, accent cans pick out a fireplace or bookcase, and hallways light evenly from end to end. In every one of those rooms, LED fixtures run for years between changes and pull much less power than the incandescent bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Recessed Lighting',
     whyParagraph:
-      'We inspect the attic, joists and circuit before making any opening. Licensed electricians space each can for even coverage, wire it to code and settle a flat price with you beforehand.',
+      'We inspect the attic, joists and circuit before making any opening, so each can lands where the framing allows. Our licensed electricians then space every can for even coverage, wire it to code and settle a flat price with you beforehand.',
     sharedFaqs: [
       {
         q: 'How are recessed lights priced in Monfort Heights?',
-        a: 'After sketching the layout, we give one flat figure. Can count, reach above the ceiling and the wire run back to your panel shape it, and open joists or a gutted remodel cost less than threading through finished drywall. Qualifying homeowners may finance.',
+        a: 'After sketching the layout, we give one flat figure. The can count, how easily we can reach above the ceiling and the wire run back to your panel shape it, so open joists or a gutted remodel cost less than threading through finished drywall. Qualifying homeowners may finance.',
       },
       {
         q: 'Do recessed lights belong in bathrooms in Monfort Heights?',

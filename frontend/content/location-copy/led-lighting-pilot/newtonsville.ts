@@ -27,7 +27,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Newtonsville',
-        body: 'LED is short for light-emitting diode, a semiconductor that glows when current passes through it. There’s no filament to heat, so nearly all the power becomes light rather than warmth, the draw on the meter falls and the lamps outlast incandescent ones many times over. That adds up in a shop or basement where the lights stay on through a long project. Out here, we look at the space and how you use it, suggest fixtures and positions, plan the wiring, install, check the brightness and confirm the work is to code. For a light that’s quit, try a known-good bulb and check the breaker.',
+        body: 'LED is short for light-emitting diode, a semiconductor that glows when current passes through it. There’s no filament to heat, so nearly all the power becomes light rather than warmth, the draw on the meter falls and the lamps outlast incandescent ones many times over. That adds up in a shop or basement where the lights stay on through a long project. On a job out here in Newtonsville, we look at the space and how you use it, suggest fixtures and positions, plan the wiring, install, check the brightness and confirm the work is to code. If a light you already have has quit, try a known-good bulb and check the breaker before calling.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Newtonsville',
@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Newtonsville',
-        body: 'At 4000K and above, light reads cool and sharp, which suits a garage or workshop where you need to see fine detail, but it feels cold in a living room. Bedrooms and living rooms want warmer lamps. A kitchen usually sits at 3000K, and high-CRI lamps there keep food looking fresh. A dimmer helps in a family room, bright for cards and lower once the evening winds down.',
+        body: 'Color temperature changes how a room feels. At 4000K and above, light reads cool and sharp, which suits a garage or workshop where you need to see fine detail, but it feels cold in a living room, so bedrooms and living rooms want warmer lamps. A kitchen usually sits at 3000K, and high-CRI lamps there keep food looking fresh. In a family room, a dimmer lets the same lamps do both jobs, bright for cards and lower once the evening winds down.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for LED Lighting',
@@ -44,15 +44,15 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED work in Newtonsville?',
-        a: 'Buying LED fixtures is the small part of the bill now. Labour and wiring make up most of it, say a circuit to the garage, a feed under the cabinets, recessed housings or a dimmer replacement. You hear a flat figure first, set by fixture count, how involved the install is and the lighting type. Qualifying homeowners can use financing.',
+        a: 'Buying LED fixtures is the small part of the bill now. Labor and wiring make up most of it, say a circuit to the garage, a feed under the cabinets, recessed housings or a dimmer replacement. You hear a flat figure first, set by fixture count, how involved the install is and the lighting type, and qualifying homeowners can use financing.',
       },
       {
         q: 'Why are my new LED lights buzzing or flickering?',
-        a: 'The usual culprit is an old dimmer built for incandescent bulbs, which expects more load than LEDs give it. The lights hum or flicker as a result. A dimmer rated for LED is a small replacement that usually ends it. Flicker on several circuits at once needs a same-day visit.',
+        a: 'The usual culprit is an old dimmer built for incandescent bulbs, which expects more load than LEDs give it, so the lights hum or flicker. A dimmer rated for LED is a small replacement that usually ends it. Flicker on several circuits at once is a different problem and needs a same-day visit.',
       },
       {
         q: 'What colour temperature works in a garage versus a living room?',
-        a: 'A garage or shop does well with cool light at 4000K and above, so you can see what you’re doing. A living room or bedroom wants warm light instead. Kitchens and bathrooms land in between at 3000K, and high-CRI lamps in the kitchen keep colours natural.',
+        a: 'A garage or shop does well with cool light at 4000K and above, so you can see what you’re doing. A living room or bedroom wants warm light instead, since those are the rooms where you wind down. Kitchens and bathrooms land in between at 3000K, and high-CRI lamps in the kitchen keep colors natural.',
       },
     ],
   },

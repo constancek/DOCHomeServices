@@ -29,7 +29,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Edgewood',
-        body: 'Grease tops the list in houses this age, layering onto pipe walls for years until a crowded weekend closes the line. Roots rank second, finding the joints of older laterals. A bellied stretch keeps water standing and catches solids, which explains a line that clogs again soon after clearing. Cracked pipe shows up less in houses of this vintage but does turn up. Sometimes the blockage is out in the public sewer beyond the lot. Each cause needs its own fix, so the camera leads.',
+        body: 'Grease tops the list in houses this age, layering onto pipe walls for years until a crowded weekend closes the line. Roots rank second, working into the joints of older laterals. A bellied stretch keeps water standing and catches solids, which explains a line that clogs again soon after clearing. Cracked pipe shows up less in houses of this vintage but does turn up, and sometimes the blockage isn’t in your line at all but out in the public sewer beyond the lot. Since each of those causes needs its own fix, the camera leads and the repair follows what it shows.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Edgewood',
@@ -37,7 +37,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Edgewood',
-        body: 'In Edgewood, snaking a grease-coated lateral opens a narrow tunnel, and the coating, roots or sag around it stay put. That is why the same backup returns on roughly the same calendar. A second or third snaking only buys the same tunnel again. The camera finds what is actually inside, so the repair can deal with the cause this time.',
+        body: 'In Edgewood, snaking a grease-coated lateral opens a narrow tunnel through the blockage, while the coating, roots or sag around it stay put. Because the cause is still sitting there, the same backup returns on roughly the same calendar, and a second or third snaking only buys the same tunnel again. The camera finds what is actually inside the pipe, so the repair can deal with the cause this time.',
       },
     ],
     whyTitle: 'Why Families in Edgewood Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do immediately if sewage is backing up in Edgewood?',
-        a: 'Move the kids and pets away from the backup and keep every toilet, sink and appliance in the house idle. If it is still rising and the main valve is safe to reach, shut it off. Then give us a call. Carpet and drywall that soaked up sewage are porous, so they are removed rather than cleaned.',
+        a: 'Move the kids and pets away from the backup and keep every toilet, sink and appliance in the house idle. If it is still rising and the main valve is safe to reach, shut it off, then give us a call. Once the line is clear, whatever the sewage touched needs sorting too: carpet and drywall that soaked it up are porous, so they are removed rather than cleaned.',
       },
       {
         q: 'What does a sewer backup repair cost in Edgewood?',

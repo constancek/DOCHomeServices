@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'Three generations of housing share the streets of Southgate. Nearly three in ten homes went up before 1940, almost a third between 1980 and 1999, and the Census median sits at 1968, while about four in ten units are in apartment buildings. The oldest rooms often have two receptacles and some lack a ground, and the later buildings mostly need GFCIs checked or added. We test the receptacle, its circuit and the panel, own up when a reset does it, and settle the cost first.',
   emergencyParagraph:
-    'Treat a receptacle or switch as urgent if it runs hot, smoking, sparking or smelling scorched, if a plate jolted someone, if a plug melted, or if a breaker kicks off again after a reset. Most of those see us the same day, weekends too. Shut the circuit down only with dry hands. For any smoke, leave and ring 911.',
+    'Treat a receptacle or switch as urgent if it runs hot, smoking, sparking or smelling scorched, if a plate jolted someone, if a plug melted, or if a breaker kicks off again after a reset, and most of those see us the same day, weekends too. In the meantime, shut the circuit down only with dry hands, and if there is any smoke, leave and ring 911.',
   commonIntro:
     'Across the old houses and newer apartment blocks of Southgate, calls tend to start with one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Southgate',
-        body: 'In Southgate, GFCI jobs split by age. In the pre-war houses, kitchens and baths often never got one, and in apartment buildings from the 1980s and 1990s, the originals may have worn out and stopped tripping on test. By code, ground-fault protection belongs outdoors and in every bathroom, garage, basement and kitchen. The device keeps a running tally of what leaves on the hot wire and what returns, and the moment part of it vanishes, which is what a shock through someone looks like, it breaks the circuit. Water isn’t what it senses. A USB receptacle at the desk or nightstand saves hunting for a charging brick.',
+        body: 'In Southgate, GFCI jobs split by age. In the pre-war houses, kitchens and baths often never got one, and in apartment buildings from the 1980s and 1990s, the originals may have worn out and stopped tripping on test. By code, ground-fault protection belongs outdoors and in every bathroom, garage, basement and kitchen, and it works by keeping a running tally of what leaves on the hot wire and what returns. The moment part of it vanishes, which is what a shock through someone looks like, it breaks the circuit, so water itself isn’t what it senses. USB receptacles are a separate, simpler upgrade, and one at the desk or nightstand saves hunting for a charging brick.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Southgate',
@@ -46,7 +46,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of outlet work in Southgate?',
-        a: 'We quote a flat rate after testing, and you sign off before anything starts. Device count drives it, then whether they’re standard, GFCI or USB receptacles, then any circuit or panel work needed. In a rental the owner approves it. There’s no overtime charge, and financing is offered.',
+        a: 'We quote a flat rate after testing, and you sign off before anything starts. The number depends first on how many devices are involved, then on whether they’re standard, GFCI or USB receptacles, and then on any circuit or panel work the testing turns up. In a rental the owner approves it. There’s no overtime charge, and financing is offered.',
       },
       {
         q: 'Why does a bathroom need a GFCI outlet in Southgate?',

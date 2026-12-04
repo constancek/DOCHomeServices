@@ -27,15 +27,15 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in South Lebanon',
-        body: 'Builders in the newer neighborhoods tended to hang a single fixture over the dinette and leave the family room to table lamps. When a light just quits, swap the bulb, flip the switch, look at the breaker and confirm the dimmer is an LED type before assuming anything worse. Planning new lights starts with your routine, where pots get stirred, where homework happens, where people cross the room. Space the cans wide and you get pools of light with dim moats between them, and pack them in and the room feels like a showroom. We size the count from that walk-through, then choose housings, wire, set and test.',
+        body: 'Builders in the newer neighborhoods tended to hang a single fixture over the dinette and leave the family room to table lamps. If one of those lights just quits, swap the bulb, flip the switch, look at the breaker and confirm the dimmer is an LED type before assuming anything worse. Adding new lights is a bigger plan, and it starts with your routine: where pots get stirred, where homework happens, where people cross the room. Space the cans wide and you get pools of light with dim moats between them, while packing them in makes the room feel like a showroom. We size the count from that walk-through, then choose housings, wire, set and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in South Lebanon',
-        body: 'Over the top floor of a subdivision house, insulation usually sits deep, so every housing has to be one listed for burial in it. The drywall under a bonus room above the garage often acts as a fire barrier, and piercing it calls for fixtures and a plan that keep it intact. Many builders hung a whole floor of lights on one breaker, so we either total that load or run a dedicated line from the panel. Existing cable stays untouched. Open basement joists wire up fast, while a taped and painted ceiling needs careful small openings. We pull the permit where one is needed.',
+        body: 'Over the top floor of a subdivision house, insulation usually sits deep, so every housing has to be one listed for burial in it. The drywall under a bonus room above the garage often acts as a fire barrier, and piercing it calls for fixtures and a plan that keep that barrier intact. Many builders hung a whole floor of lights on one breaker, so we either total that load or run a dedicated line from the panel, leaving the existing cable untouched. The ceiling sets the pace from there: open basement joists wire up fast, while a taped and painted ceiling needs careful small openings. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in South Lebanon',
-        body: 'Above an island, LED downlights land on the counter where knives and mixing bowls actually are. A finished basement keeps a flat, uncluttered ceiling, and over the shower a trim sealed for damp locations does the job. Small accent cans can graze a stone fireplace or a cabinet wall. In a two-story foyer, the long life of LED matters most, since every bulb change there means hauling in the tall ladder.',
+        body: 'Above an island, LED downlights land on the counter where knives and mixing bowls actually are. Down in a finished basement, the same kind of can keeps the ceiling flat and uncluttered, and over the shower a trim sealed for damp locations does the job. Smaller accent cans can graze a stone fireplace or a cabinet wall to pull the eye there. In a two-story foyer, the long life of LED matters most, since every bulb change at that height means hauling in the tall ladder.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         q: 'Are recessed lights safe over a shower in a newer house?',
-        a: 'Yes, when the fixture is listed for damp or wet locations and installed right. Builders sometimes put a standard can over the tub, and we point it out if we spot one. Basements that run humid in July get the same damp-rated treatment.',
+        a: 'Yes, when the fixture is listed for damp or wet locations and installed right. Builders sometimes put a standard can over the tub, and if we spot one we point it out so you know it isn’t rated for that spot. Basements that run humid in July get the same damp-rated treatment, since the moisture works on a fixture the same way.',
       },
       {
         q: 'Do downlights raise resale value for a house in South Lebanon?',

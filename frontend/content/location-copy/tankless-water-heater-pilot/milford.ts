@@ -4,13 +4,13 @@ export const milford: LocationServiceCopy = {
   localParagraph:
     'Milford splits two ways. Census figures put the median home at 1968 and about one in five before 1940, and those older houses near Main Street usually need a bigger gas line run to the unit plus a vent of its own, since a tankless heater can’t share the furnace’s chimney flue. About half of households rent, many in large apartment buildings, where the unit fits a closet and the owner decides on any switch. Either way, the price is fixed before we start.',
   emergencyParagraph:
-    'In an older house in Milford, a dripping unit means the cold valve below it closes, then the gas cock or breaker. A rotten-egg smell: out you go, switches and pilot untouched, the gas company reached from the sidewalk. Carbon monoxide alarm: everybody out. An infant or frail parent without hot water: same day on most calls, weekends included.',
+    'In an older house in Milford, a dripping unit means closing the cold valve below it, then the gas cock or breaker. A rotten-egg smell sends you out, with switches and pilot untouched, to reach the gas company from the sidewalk. When the carbon monoxide alarm sounds, everybody goes out. If an infant or frail parent has no hot water, we come the same day on most calls, weekends included.',
   commonIntro:
     'Tankless work in Milford usually begins with one of these:',
   localFaqs: [
     {
       q: 'Our basement near the Little Miami took on water. Can we still use the tankless unit?',
-      a: 'Not until it’s checked. Leave it off if water reached the unit, its wiring or its gas controls; flood water ruins igniters, sensors and circuit boards. We test what survived and price the repair beside a replacement. Low streets between Main Street and the river are where this comes up most.',
+      a: 'Not until it’s checked. If water reached the unit, its wiring or its gas controls, leave it off, because flood water ruins igniters, sensors and circuit boards. We test the parts that survived and price the repair next to a replacement. Most of these calls come from the low streets between Main Street and the river.',
     },
     {
       q: 'I rent in Milford and the hot water keeps cutting out. Who do I call?',
@@ -29,11 +29,11 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Milford',
-        body: 'Older houses near the river get the most out of a wall unit, because the tank in the basement is often the item a flood ruins, and a tankless heater can hang high. It heats water as it flows, so long showers don’t empty anything. Whether yours suits one depends on fixtures in use together, then the gas supply and a vent through the wall, or the electric panel. Older homes in Milford often need a new vent and a larger gas run. Clermont County Public Health issues the plumbing permit, and we file it. A small household whose tank still works is better off waiting.',
+        body: 'Older houses near the river get the most from a wall unit, because a flood often ruins the tank sitting in the basement, and a tankless heater can hang high. It heats water as it flows, so long showers have nothing to empty. Whether your house suits one depends on the fixtures you use together, then on the gas supply and a vent through the wall, or on the electric panel. Older homes in Milford often need a new vent and a larger gas run. The plumbing permit comes from Clermont County Public Health, and we file it. If a small household still has a working tank, waiting is the better choice.',
       },
       {
         title: 'Tankless Water Heater Repair in Milford, and When You Don’t Need It',
-        body: 'Plenty of calls near Main Street end with a reset, not a repair. A gas tankless unit has no flame without electricity for its controls, so a power blink, a loose plug or a popped GFCI shuts it down, and so does a gas cock left closed or an electric model’s breaker. Grit on the cold inlet strainer chokes flow and rinses off. A faucet barely cracked can fall below the flow that wakes the burner, and a cold burst between uses is a design quirk. Recurring codes, wandering temperature, a heater dying mid-shower, ignition or flame sensor faults, scale, or water at the unit need us. We quote both.',
+        body: 'Plenty of calls near Main Street end with a reset rather than a repair. A gas tankless unit can’t make a flame without electricity for its controls, so a power blink, a loose plug or a popped GFCI shuts it down; a gas cock left closed does the same, as does a tripped breaker on an electric model. Grit on the cold inlet strainer chokes the flow and rinses off. A faucet barely cracked can drop below the flow that wakes the burner, and the cold burst between uses is a quirk of the design. Recurring codes, wandering temperature, a heater dying mid-shower, ignition or flame sensor faults, scale, or water at the unit need us, and we quote both the repair and the replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Milford',
@@ -42,7 +42,7 @@ export const milford: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Older houses by the river and newer apartment buildings both keep us busy in Milford. We’ve been family owned since 1993, and the promise is simple: we make it right, or you don’t pay.',
+      'Both older houses by the river and newer apartment buildings keep us busy in Milford. As a family-owned company since 1993, we keep the promise simple, which is that we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Milford?',
@@ -54,7 +54,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'How much maintenance does a tankless unit need?',
-        a: 'Yearly. Minerals coat the inside of every unit, and the descale clears them. Between visits, someone comfortable with a wrench can pull the inlet screen and rinse it at the sink. Pumping cleaner through the service valves and checking the gas parts we leave to our technicians.',
+        a: 'Yearly. Every unit gets a mineral coating inside, and the descale clears it away. Someone comfortable with a wrench can pull the inlet screen between visits and rinse it at the sink, but pumping cleaner through the service valves and checking the gas parts is work for our technicians.',
       },
     ],
   },

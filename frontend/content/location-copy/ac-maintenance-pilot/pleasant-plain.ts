@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a village of old houses in Harlan Township, and Census figures date 76.1% of them to 1939 or earlier. Nearly all are detached houses, so cooling came as a retrofit, with ducts through a cellar or a borrowed closet, an attic air handler for the bedrooms, and the condenser wherever the yard had room. Many homes burn fuel oil for heat, so the AC coil often rides on an oil furnace. The flat price comes first, and an AC needing nothing is told so.',
+    'Pleasant Plain is a village of old houses in Harlan Township, and Census figures date 76.1% of them to 1939 or earlier. Nearly all are detached houses, so cooling came as a retrofit, with ducts through a cellar or a borrowed closet, an attic air handler for the bedrooms, and the condenser wherever the yard had room. Many homes burn fuel oil for heat, so the AC coil often rides on an oil furnace, and the tune-up covers that coil along with the condenser outside. The flat price comes first, and if an AC needs nothing, we tell you so.',
   commonIntro:
     'In the older houses around the village, these are the signs we usually hear about first:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Pleasant Plain',
-        body: 'Piped gas is rare here. Electricity heats 43.3% of homes, so a heat pump is a likely find, and that machine works every season, cooling in July and heating in January. It gets two visits, spring and fall, and the fall one adds reversing valve and defrost tests. Where central air sits on an oil furnace, the AC only cools, and one spring trip is enough for it.',
+        body: 'Piped gas is rare here. Electricity heats 43.3% of homes, so a heat pump is a likely find, and that machine works every season, cooling in July and heating in January. Because it never really rests, it gets two visits, spring and fall, and the fall one adds reversing valve and defrost tests. Where central air sits on an oil furnace, the AC only cools, so one spring trip is enough for it.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'What can I do myself to keep my AC running well?',
-        a: 'Put a new filter in once the old one looks grey, run the mower and string trimmer away from the condenser rather than toward it, keep registers and returns uncovered, and replace the thermostat batteries. Cabinet panels and refrigerant lines are ours.',
+        a: 'Put a new filter in once the old one looks gray, run the mower and string trimmer away from the condenser rather than toward it, keep registers and returns uncovered, and replace the thermostat batteries. Those are yours, while the cabinet panels and refrigerant lines are ours.',
       },
     ],
   },

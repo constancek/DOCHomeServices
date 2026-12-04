@@ -40,11 +40,11 @@ export const mountCarmel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Book AC Maintenance With Us',
     whyParagraph:
-      'Basement coils above the furnace and condensers on back pads are what we service most in this part of Clermont County. Licensed and insured technicians, every employee background-checked and drug-tested, and the price set before work.',
+      'Basement coils above the furnace and condensers on back pads are what we service most in this part of Clermont County. Each visit goes to a licensed, insured technician, every employee has passed a background check and drug test, and the price is set before work.',
     sharedFaqs: [
       {
         q: 'How much is AC maintenance in Mount Carmel?',
-        a: 'A single flat figure, named before we unpack. It turns on whether you have central air or a heat pump and on reaching the basement coil and back-pad condenser, which in an open yard is simple. Problems we turn up get separate quotes, each needing your yes.',
+        a: 'One flat figure, named before we unpack our tools. What it comes to turns on central air versus heat pump, and on reaching the basement coil and back-pad condenser, which is simple in an open yard. If we turn up a problem, it gets its own quote and waits for your yes.',
       },
       {
         q: 'What time of year is best for an AC tune-up?',
@@ -52,7 +52,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'Which AC maintenance jobs can a homeowner do?',
-        a: 'Trade a grimy filter for a fresh one, pull mulch and clippings back from the condenser pad, keep furniture off registers and returns, and refresh the thermostat batteries. The outdoor cabinet’s panels, its refrigerant tubing and any flattened fins are ours to handle.',
+        a: 'Trade a grimy filter for a fresh one, pull mulch and clippings back from the condenser pad, keep furniture off registers and returns, and refresh the thermostat batteries. Leave the outdoor cabinet’s panels, its refrigerant tubing and any flattened fins to us.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Pleasant Run is an unincorporated corner of Colerain Township where Census figures show no homes from before 1940 and a median of 1974. Nearly nine in ten are detached houses, so plumbing repair here turns on hardware the builder installed and nobody touched since, such as a toilet fill valve that sighs all night, a tub spout that weeps or a single-handle shower that jumps hot when the washer kicks on. Pipe is rarely the story. We name the failed part and you approve one set price before work begins.',
   emergencyParagraph:
-    'A cracked toilet supply or a tank spilling over upstairs will soak the ceiling below, and the stain grows by the hour. Close the main valve first. Older parents fall on wet bathroom floors. After the first freeze, around October 25, outside-wall pipes can freeze. Most houses get a plumber that same day, weekends too.',
+    'A cracked toilet supply or a tank spilling over upstairs will soak the ceiling below, and the stain grows by the hour, so close the main valve first. Keep older parents off the wet bathroom floor, since that is where falls happen. Cold weather brings another risk after the first freeze, around October 25, when outside-wall pipes can freeze. Most houses get a plumber that same day, weekends too.',
   commonIntro:
     'Owners in Pleasant Run tend to notice one of these before they call.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Pleasant Run',
-        body: 'In Pleasant Run, a leak rarely announces itself until a ceiling spots or the bottom of a sink cabinet swells. Seepage at a toilet base, a shower valve inside the wall or a dishwasher line under the counter can go on quietly for a long stretch. A house with a leak can waste tens of thousands of gallons of water. Leak detection lets us find the spot before cutting, so we open one small section of drywall and replace the fitting or line that gave out. Early repairs keep the subfloor sound and mold out of the house.',
+        body: 'In Pleasant Run, a leak rarely announces itself until a ceiling spots or the bottom of a sink cabinet swells. Seepage at a toilet base, a shower valve inside the wall or a dishwasher line under the counter can go on quietly for a long stretch, and over that time a house with a leak can waste tens of thousands of gallons of water. Leak detection lets us find the spot before cutting, so we open one small section of drywall and replace the fitting or line that gave out. Catching it early keeps the subfloor sound and mold out of the house.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Pleasant Run',
@@ -46,11 +46,11 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which household plumbing problems do you fix in Pleasant Run?',
-        a: 'Toilets that refill, rock or clog, dripping faucets, worn tub and shower valves, sinks slow to drain, pressure that sags or swings, concealed leaks and dishwasher or washer hookups. Burst pipes, sewer lines and repiping each have their own service, and after looking we tell you which fits.',
+        a: 'We fix toilets that refill, rock or clog, dripping faucets, worn tub and shower valves, sinks slow to drain, pressure that sags or swings, concealed leaks and dishwasher or washer hookups. Burst pipes, sewer lines and repiping each have their own service, and after looking we tell you which one fits your problem.',
       },
       {
         q: 'What sets the cost of a plumbing repair in Pleasant Run?',
-        a: 'Your house and the work involved. We diagnose first, then give you one set price, and nothing begins until you say yes. The number holds if the repair takes longer than planned, and a Sunday call costs the same as a weekday one.',
+        a: 'It comes down to your house and the work involved. We diagnose first, then give you one set price, and nothing begins until you say yes. That number holds even if the repair takes longer than planned, and a Sunday call costs the same as a weekday one.',
       },
       {
         q: 'Do you handle toilet repairs and replacements in Pleasant Run?',

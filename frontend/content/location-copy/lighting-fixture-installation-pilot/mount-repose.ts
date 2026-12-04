@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Many owners in Mount Repose call because the original fixtures from the 1970s are still up and they want LED lights. The job depends on the box, the ground and whether each light goes where an old one was. Census figures put the median home at 1978, and most houses are detached and owner-occupied, so boxes are usually sound and grounded, with one ceiling light per room and plain hallways. We check the box and wiring, and you get a price before the old fixture comes down.',
+    'Many owners in Mount Repose call because the original fixtures from the 1970s are still up and they want LED lights. How the job goes depends on the box, the ground and whether each light goes where an old one was. Census figures put the median home at 1978, and most houses are detached and owner-occupied, so the boxes are usually sound and grounded, with one ceiling light per room and plain hallways. Before the old fixture comes down, we check the box and the wiring behind it, and you get a price based on what we find.',
   commonIntro:
     'In Mount Repose, these light fixture jobs are the ones we see most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountRepose: LocationServiceCopy = {
     },
     {
       q: 'Who issues the permit for a new light location in Mount Repose?',
-      a: 'Clermont County Permit Central issues electrical permits for unincorporated Miami Township, which includes Mount Repose, and the township’s zoning sign-off may come first. Adding a light where none existed typically needs one. We handle both steps and set up the inspection, so the paperwork never lands on your kitchen table.',
+      a: 'Clermont County Permit Central issues electrical permits for unincorporated Miami Township, which includes Mount Repose, and adding a light where none existed typically needs one. The township’s zoning sign-off may have to come first. We handle both steps and set up the inspection, so the paperwork never lands on your kitchen table.',
     },
     {
       q: 'I rent in Mount Repose. Can I get a fixture swapped?',
@@ -31,7 +31,7 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mount Repose',
-        body: 'Original fixtures from the 1970s and early 1980s, frosted domes and brass, are the most common things we take down here. If one has quit, check a new bulb, the wall switch and the breaker, and if it’s dimmed, whether the dimmer handles LED. With the power off and the fixture down, we read the box, the wire ends and the ground, since years of heat from incandescent bulbs can leave insulation stiff and cracked. Anything below code gets set right, the new light is snugged to the ceiling, and we try it before moving to the next room.',
+        body: 'Original fixtures from the 1970s and early 1980s, frosted domes and brass, are the most common things we take down here. Before calling about one that has quit, check a new bulb, the wall switch and the breaker, and if it’s on a dimmer, whether the dimmer handles LED. Once the power is off and the fixture is down, we read the box, the wire ends and the ground, since years of heat from incandescent bulbs can leave insulation stiff and cracked. Anything below code gets set right, the new light is snugged to the ceiling, and we try it before moving to the next room.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mount Repose',
@@ -39,7 +39,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Repose',
-        body: 'Moving a house in Mount Repose over to LED is the simplest lighting gain going. Those bulbs throw strong, even light on a small electric draw, hardly warm up and almost never burn out. An island kitchen wants pendants plus one ceiling fixture, the dining light belongs centered on the table, and a tall foyer needs something sized so its light actually reaches the floor.',
+        body: 'Moving a house in Mount Repose over to LED is the simplest lighting gain going, since those bulbs throw strong, even light on a small electric draw, hardly warm up and almost never burn out. Where the fixtures go matters as much as the bulbs. An island kitchen wants pendants plus one ceiling fixture, the dining light belongs centered on the table, and a tall foyer needs something sized so its light actually reaches the floor.',
       },
     ],
     whyTitle: 'Why Families in Mount Repose Choose Us for Light Fixtures',
@@ -56,7 +56,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'Will LED light fixtures make a difference in my house?',
-        a: 'You will. Today’s fixtures take LED bulbs, which give strong, steady light on less electricity, run cooler and last far longer than the bulbs in fixtures from the 1970s. Rooms that seemed dim for decades usually brighten up the day the new lights go in.',
+        a: 'They will. Today’s fixtures take LED bulbs, which give strong, steady light on less electricity, run cooler and last far longer than the bulbs in fixtures from the 1970s. Rooms that seemed dim for decades usually brighten up the day the new lights go in.',
       },
     ],
   },

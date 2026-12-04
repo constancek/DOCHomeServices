@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Installing a water heater in Greenhills often means working without a basement. The village’s original plans never included basements, so in the 1930s townhomes the tank sits in a ground-floor utility space or a crawl space set aside for mechanicals. Census figures put the median home at 1955, and the postwar houses have their own older valves and venting. That access sets the job more than anything. We quote one flat price before starting, and if a thermocouple will do, we’ll replace just that.',
   emergencyParagraph:
-    'No basement means a leak lands on the living floor. Close the cold-water valve on top, then gas or breaker. Gas odor: go outside, flip nothing, relight nothing, and phone the gas company. Carbon monoxide alarm: everyone out. Babies, older relatives and anyone ill feel it most. Most tanks are replaced that same day, weekends too.',
+    'With no basement, a leak lands on the living floor, so close the cold-water valve on top, then the gas or breaker. If you smell gas, go outside, flip nothing, relight nothing, and phone the gas company. If the carbon monoxide alarm sounds, everyone gets out. Babies, older relatives and anyone ill feel it most, and most tanks are replaced that same day, weekends too.',
   commonIntro:
     'In Greenhills the heater due for replacement is in an original townhome, a postwar house or a crawl space. These signs come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Greenhills',
-        body: 'Because these homes have no basement, a leak lands on the living floor or in a crawl space, so lower leak risk is the first benefit. The new tank also gets fresh shutoff and relief valves, new water connections and a vent checked to the flue. It recovers faster, which helps in a townhome where everyone shares the one bathroom upstairs, and it holds a steadier temperature. Postwar houses get the same renewal of valves and connections that have been in place since the 1950s. We size it for the household living there today.',
+        body: 'Because these homes have no basement, a leak lands on the living floor or in a crawl space, so lower leak risk is the first benefit of a new tank. It also comes with fresh shutoff and relief valves, new water connections and a vent checked to the flue. Once it’s running, it recovers faster, which helps in a townhome where everyone shares the one bathroom upstairs, and it holds a steadier temperature. In the postwar houses, the same work renews valves and connections that have been in place since the 1950s. Whichever kind of home it goes into, we size the tank for the household living there today.',
       },
       {
         title: 'Choosing the Right New Water Heater in Greenhills',
@@ -37,12 +37,12 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Greenhills',
-        body: 'Financing covers a new water heater in Greenhills, with the credit answer given immediately and no charge for paying early. We agree the flat price before any work, so a townhome without hot water gets its new tank now, not after payday. Owners renting out a unit in the village can use it as well. Bring it up with the technician at the quote.',
+        body: 'Financing covers a new water heater in Greenhills, with the credit answer given immediately and no charge for paying early. We agree the flat price before any work, so a townhome without hot water gets its new tank now, not after payday, and owners renting out a unit in the village can use the same terms. If you want it, bring it up with the technician at the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the crawl spaces and utility closets in the original townhomes of Greenhills and the postwar houses around them. Licensed, insured technicians, a flat price first, and village permits handled for you.',
+      'We know the crawl spaces and utility closets in the original townhomes of Greenhills and the postwar houses around them. Our licensed, insured technicians give you a flat price first and handle the village permits for you.',
     sharedFaqs: [
       {
         q: 'How much does a new water heater cost in Greenhills?',

@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Northgate, in Colerain Township, is mostly built from the 1960s and 1970s, with a Census median of 1969 and eight homes in ten detached. Plumbing that age usually leaks at soldered joints, stop valves and lines that freeze in exterior walls rather than through the pipe itself. A few large apartment buildings add a different call, water from one unit coming through the ceiling of the next, and tenants there should report it to management. We hand you a fixed written price before cutting.',
   emergencyParagraph:
-    'Shut off the water the moment a pipe bursts, since a split line keeps soaking walls and floors until the supply stops. Apartment residents should alert management right away. Mold follows wet drywall and is hardest on people with asthma. In Northgate, we get a plumber to most burst lines that same day, weekends included.',
+    'Shut off the water the moment a pipe bursts, since a split line keeps soaking walls and floors until the supply stops, and in an apartment, alert management right away, because a leak in one unit rarely stays there. The longer drywall stays wet, the more likely mold follows, and that is hardest on people with asthma. In Northgate, we get a plumber to most burst lines that same day, weekends included, so the drying can start sooner.',
   commonIntro:
     'Across Northgate’s houses and apartment buildings, most of them from the 1960s and 1970s, damaged pipe shows up like this.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Northgate',
-        body: 'We fix a single failed joint, valve or short span and leave sound pipe alone. If a branch is split, crushed or corroded through, the branch gets replaced. Where a damaged line runs under a floor, a low-dig replacement can sometimes spare excavation, but only certain routes allow it and we check first. Repiping an entire house is worth it only when failures are spread throughout. You see a fixed price before cutting, we pull any permit code requires, and the line is pressure-tested before we leave.',
+        body: 'We fix a single failed joint, valve or short span and leave sound pipe alone, because cutting out good pipe only adds to the bill. If a branch is split, crushed or corroded through, the branch gets replaced. Where a damaged line runs under a floor, a low-dig replacement can sometimes spare excavation, but only certain routes allow it and we check first. Repiping an entire house is worth it only when failures are spread throughout rather than clustered on one run. Whatever the scope turns out to be, you see a fixed price before cutting, we pull any permit code requires, and the line is pressure-tested before we leave.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Northgate',
-        body: 'Water inside a wall almost never surfaces where it escaped. Our detection tools narrow it to the real source, perhaps a stop under a vanity, a sweated joint in a stud bay or a corroded fitting in the basement. We open that spot, repair it and test it. In an apartment building, fewer units get disturbed and less drywall needs replacing.',
+        body: 'Water inside a wall almost never surfaces where it escaped, so the stain you see is rarely the place to cut. Our detection tools narrow it to the real source, perhaps a stop under a vanity, a sweated joint in a stud bay or a corroded fitting in the basement, and we open only that spot, repair it and test it. Finding it this precisely pays off most in an apartment building, where it means fewer units get disturbed and less drywall needs replacing.',
       },
     ],
     whyTitle: 'Why Homeowners and Property Managers in Northgate Choose Us for Pipe Repair',
@@ -50,7 +50,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'How does a leak repair go in Northgate?',
-        a: 'Detection equipment finds the exact spot first. You approve a fixed price, then we open a small section, replace the damaged piece and pressure-test it. In an apartment building, we arrange the water shutoff with management before starting.',
+        a: 'Detection equipment finds the exact spot first, so the repair starts in the right place. You approve a fixed price, then we open a small section, replace the damaged piece and pressure-test it. In an apartment building, we arrange the water shutoff with management before starting, so neighbors aren’t caught off guard.',
       },
       {
         q: 'Do chemical drain cleaners damage pipes in Northgate?',

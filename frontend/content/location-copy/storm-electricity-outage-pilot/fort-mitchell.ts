@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'When the porch lights come back along a street in Fort Mitchell and one house stays dark, the trouble is almost always the owner’s equipment. Housing here is mixed. Beechwood and Fort Mitchell Heights hold houses older than the 1930s with masts poking through the roof, while Census figures put the median home at 1971 and about four in ten households rent. Before anything is unbolted, we photograph the damage and you accept a price.',
+    'When the porch lights come back along a street in Fort Mitchell and one house stays dark, the trouble is almost always the owner’s equipment, and what that equipment looks like depends on the house. Housing here is mixed. Beechwood and Fort Mitchell Heights hold houses older than the 1930s with masts poking through the roof, while Census figures put the median home at 1971 and about four in ten households rent, so the call may come from an owner or a landlord. Whoever calls, we photograph the damage before anything is unbolted, and you accept a price before the repair begins.',
   emergencyParagraph:
     'A house left without power in Fort Mitchell has no heating or cooling, and its sump pump goes idle just when the basement needs it. Whatever is lying across the lawn belongs to 911 and the utility, not us. Storm mornings get busy, yet most callers have one of our electricians there before the day is out, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Fort Mitchell',
-        body: 'Nobody can tell by looking whether a fallen wire is carrying current, so act as though it is. Everyone, the dog too, stays well off, and branches tangled in it are left alone. The first calls go to 911 and the utility, and an electrician comes later. Set a generator up out on the lawn with the fridge and lamps on cords. Wired to a wall outlet or the panel with no transfer switch, it pushes current out toward the street and can kill a lineworker. When the main breaker trips again after a reset, stop. Phone us about the mast or meter before the raking starts.',
+        body: 'Nobody can tell by looking whether a fallen wire is carrying current, so act as though it is. Everyone, the dog too, stays well off, and branches tangled in it are left alone. The first calls go to 911 and the utility; an electrician comes later, once the line itself is handled. If you run a generator, set it up out on the lawn with the fridge and lamps on cords. Wired to a wall outlet or the panel with no transfer switch, it pushes current out toward the street and can kill a lineworker. Back inside, if the main breaker trips again after a reset, stop there. Phone us about the mast or meter before the raking starts.',
       },
       {
         title: 'Surge Damage After a Storm in Fort Mitchell',
@@ -50,11 +50,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer want after storm damage in Fort Mitchell?',
-        a: 'Anything the storm broke past the utility’s part is a claim between you and your carrier. Adjusters generally ask for photographs and an itemised invoice. Ours are taken before a single part is touched, and every part appears on the invoice. Qualifying homeowners can use our financing.',
+        a: 'Anything the storm broke past the utility’s part is a claim between you and your carrier, and adjusters generally ask for photographs and an itemized invoice. Our photos are taken before a single part is touched, and every part appears on the invoice, so both are ready when the adjuster asks. Qualifying homeowners can also use our financing.',
       },
       {
         q: 'How fast can an electrician get to Fort Mitchell after a storm?',
-        a: 'Call us early. After a big storm, every damaged house across Kenton County seems to phone the next morning, and electricians and inspectors fill in the order calls land. We still reach most of them before the day ends, weekends included, and the job is usually finished in a single day.',
+        a: 'Call us early. After a big storm, every damaged house across Kenton County seems to phone the next morning, and electricians and inspectors work through calls in the order they land. Even so, we reach most of them before the day ends, weekends included, and the job is usually finished in a single day.',
       },
     ],
   },

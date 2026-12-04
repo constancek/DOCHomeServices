@@ -8,7 +8,7 @@ export const goshen: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you put an EV charger at a mobile home in Goshen?',
-      a: 'Often, yes. About one in seven homes across the township is a mobile home, and each one gets the same look at how power reaches it and what the panel can carry. If the load calculation comes up short, we price load management or a service upgrade and let you choose.',
+      a: 'Often, yes. About one in seven homes across the township is a mobile home, so we see them regularly, and each one gets the same look at how power reaches it and what the panel can carry. That load calculation decides the job: if it comes up short, we price load management or a service upgrade and let you choose between them.',
     },
     {
       q: 'My house in Goshen heats with electricity. Is there room left for a charger?',
@@ -31,7 +31,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Goshen',
-        body: 'Someone in Goshen who drives little, and leaves the car beside an outlet in good shape, may get along fine with the Level 1 cord packed with the car, and we’d rather tell you that than sell a charger. It draws on everyday 120-volt household power and adds back only a few miles an hour. Keep that outlet free of other loads. Plug the cord in directly, with no extension cord between, and stop using any outlet that’s worn, loose or warm. A long daily commute, or a second EV parked beside the first, is where Level 2 with a separate 240-volt line becomes the better buy.',
+        body: 'Someone in Goshen who drives little, and leaves the car beside an outlet in good shape, may get along fine with the Level 1 cord packed with the car, and we’d rather tell you that than sell a charger. It draws on everyday 120-volt household power and adds back only a few miles an hour, so the outlet itself has to be sound. Keep it free of other loads, plug the cord in directly with no extension cord between, and stop using any outlet that’s worn, loose or warm. A long daily commute, or a second EV parked beside the first, is where Level 2 with a separate 240-volt line becomes the better buy.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Goshen',

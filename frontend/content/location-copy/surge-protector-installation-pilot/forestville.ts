@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'The median home in Forestville was built in 1981, and the 1980s and 1990s account for a big slice of the rest, by Census figures. Those houses carry plenty of what a jolt can ruin, from heat pumps and electric furnaces to mesh routers and touch-panel ovens. Over a third of households rent, many in large complexes. The breaker box usually has room, but we still open it to pick the spot, say if a power strip will do, and quote before starting.',
+    'The median home in Forestville was built in 1981, and the 1980s and 1990s account for a big slice of the rest, by Census figures. Those houses carry plenty of what a jolt can ruin, from heat pumps and electric furnaces to mesh routers and touch-panel ovens. Over a third of households rent, many in large complexes, so some of these jobs begin with the owner. The breaker box usually has room, but we still open it to pick the spot, say if a power strip will do, and quote before starting.',
   commonIntro:
     'Houses from the 1980s and 1990s in this part of Anderson Township are full of connected equipment, and surge trouble shows up like this.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Forestville',
-        body: 'In Forestville, a typical house carries a long list of electronics, and every one of them has a board that small, repeated surges slowly wear down. A unit at the breaker box catches that excess where power first splits into circuits and sends it to ground. The heating and cooling system gets shielded from overvoltage, and smart home hubs and cameras keep working instead of failing one by one. Appliances tend to last longer, and the risk of a spike causing a fire goes down. Lightning season becomes a lot less nerve-racking.',
+        body: 'In Forestville, a typical house carries a long list of electronics, and every one of them has a board that small, repeated surges slowly wear down. A unit at the breaker box catches that excess where power first splits into circuits and sends it to ground before it reaches any of those boards. With that in place, the heating and cooling system is shielded from overvoltage, and smart home hubs and cameras keep working instead of failing one by one. Appliances tend to last longer, the risk of a spike causing a fire goes down, and lightning season becomes a lot less nerve-racking.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Forestville',
@@ -40,7 +40,7 @@ export const forestville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Choose Us for Surge Protection',
     whyParagraph:
-      'You get a licensed electrician who looks in the breaker box first and tells you what a panel unit stops and what still needs a power strip. It goes in to code, at a flat price you okayed beforehand.',
+      'You get a licensed electrician who looks in the breaker box first and tells you what a panel unit stops and what still needs a power strip, so you know what the protector will and won’t cover. It then goes in to code, at a flat price you okayed beforehand.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a panel surge device in Forestville?',

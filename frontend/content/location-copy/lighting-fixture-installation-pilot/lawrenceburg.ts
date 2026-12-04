@@ -8,7 +8,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I get a new light fixture put in at my rental in Lawrenceburg?',
-      a: 'Only once your landlord agrees, and the landlord or property manager arranges the visit. The fixture belongs with the building, so the owner makes the call. A dead bulb you can change yourself. For owners, we price a single unit or every fixture across a building.',
+      a: 'Only once your landlord agrees, and the landlord or property manager arranges the visit, because the fixture belongs with the building and the owner makes the call. A dead bulb you can change yourself. For owners, we price a single unit or every fixture across a building.',
     },
     {
       q: 'Can you replace the porch light on a historic house in Lawrenceburg?',
@@ -27,7 +27,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Lawrenceburg',
-        body: 'Cracked glass, a nicotine-yellow shade or plain tired styling is why owners here usually call. If one has quit, try a spare bulb, flip the switch, check the breaker, and see whether the dimmer is labeled for LED bulbs. Once the old fixture is unscrewed, we look over the box and how it’s anchored, every conductor’s insulation and whether grounding exists. Whatever falls short of code is fixed before the replacement goes up. Then we fasten it firmly, splice it properly and try it from the switch.',
+        body: 'Cracked glass, a nicotine-yellow shade or plain tired styling is why owners here usually call. If one has simply quit, try a spare bulb, flip the switch, check the breaker, and see whether the dimmer is labeled for LED bulbs. When a fixture does get replaced, we look over the box and how it’s anchored, every conductor’s insulation and whether grounding exists as soon as the old one is unscrewed. Whatever falls short of code is fixed before the replacement goes up. Then we fasten it firmly, splice it properly and try it from the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Lawrenceburg',
@@ -35,7 +35,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Lawrenceburg',
-        body: 'Most current fixtures take LED bulbs, which hold a steady glow on modest current, last for years and stay cool. A bathroom vanity wants light right at the mirror, not only overhead. Kitchens with an island work best with ceiling light and pendants together. Dining rooms need the table lit, and apartment corridors need fixtures spaced so no stretch goes dark.',
+        body: 'Most current fixtures take LED bulbs, which hold a steady glow on modest current, last for years and stay cool, so the real decision is where the light lands in each room. A bathroom vanity wants light right at the mirror, not only overhead, while kitchens with an island work best with ceiling light and pendants together. Dining rooms need the table itself lit, and apartment corridors need fixtures spaced so no stretch goes dark.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Light Fixtures',

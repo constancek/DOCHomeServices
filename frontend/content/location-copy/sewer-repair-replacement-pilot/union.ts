@@ -37,16 +37,16 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Union',
-        body: 'Most jobs in Union are a spot repair, where we open the ground over the belly or the bad joint, reset or replace that piece and leave the rest alone. If the camera finds damage in several places, we lay out replacement as well, and where the line allows we pull a new pipe through the old one or reline it, so the lawn and driveway stay put. A section that has separated may still need digging. You get a written price before any ground is opened, and we pull the permit where code requires one. Afterward the camera goes back through to confirm the repair.',
+        body: 'Most jobs in Union are a spot repair, where we open the ground over the belly or the bad joint, reset or replace that piece and leave the rest alone. If the camera finds damage in several places, we lay out replacement as well, and where the line allows we pull a new pipe through the old one or reline it, so the lawn and driveway stay put. A section that has separated may still need digging, since there is no continuous pipe left to work through. You get a written price before any ground is opened, we pull the permit where code requires one, and afterward the camera goes back through to confirm the repair.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Union',
-        body: 'Book a camera inspection before you buy a house in Union, after any backup that comes back, and whenever drains start acting up in more than one room. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and PVC well beyond both, so age is rarely what fails here. A cleanout that clears grease and soap film keeps a young line flowing and can reveal a sag early.',
+        body: 'Book a camera inspection before you buy a house in Union, after any backup that comes back, and whenever drains start acting up in more than one room. Clay lines often last 50 to 60 years and cast iron 50 to 75 years, and PVC well beyond both, so age is rarely what fails here. A cleanout that clears grease and soap film keeps a young line flowing, and the same visit can reveal a sag early.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Sewer Repair',
     whyParagraph:
-      'Licensed plumbers camera the line before quoting, play you the footage and tell you which side of the property line the damage sits on. We plan each repair around local code and camera-test the finished work before calling it done.',
+      'Our licensed plumbers camera the line before quoting, play you the footage and tell you which side of the property line the damage sits on. Each repair is planned around local code, and we camera-test the finished work before calling it done.',
     sharedFaqs: [
       {
         q: 'How do I know the main sewer line is the problem in Union?',
@@ -58,7 +58,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'Can tree roots break a newer sewer line in Union?',
-        a: 'They can, though they need an opening first. Roots chase moisture, so a PVC joint that was set loose or has shifted lets them in, and once inside they thicken and can split the joint further. Trees in the yard keep reaching toward the lateral as they grow. A camera pass shows whether roots have found a joint.',
+        a: 'They can, though they need an opening first. Roots chase moisture, so a PVC joint that was set loose or has shifted lets them in, and once inside they thicken and can split the joint further. Because trees in the yard keep reaching toward the lateral as they grow, the risk builds over the years, and a camera pass shows whether roots have already found a joint.',
       },
     ],
   },

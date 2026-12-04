@@ -27,15 +27,15 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Withamsville',
-        body: 'For a workbench garage in Withamsville, shop-style LEDs carry most of the load, backed by ceiling-mounted utility lights above storage and slim panels wherever a gym claims a bay. They make strong light from less electricity than incandescent bulbs, stay cool and outlive them, so the ladder can stay on its hooks. With no heat in the garage, cold-rated units are the rule, since a normal January low at CVG sits near 23°F per NOAA 1991 to 2020 normals and some LEDs stutter below their rating. Color stays near 4000K. We start from the garage’s purpose, then wiring, placement, install and testing.',
+        body: 'For a workbench garage in Withamsville, shop-style LEDs carry most of the load, backed by ceiling-mounted utility lights above storage and slim panels wherever a gym claims a bay. They make strong light from less electricity than incandescent bulbs, stay cool and outlive them, so the ladder can stay on its hooks, and we keep their color near 4000K. With no heat in the garage, cold-rated units are the rule, since a normal January low at CVG sits near 23°F per NOAA 1991 to 2020 normals and some LEDs stutter below their rating. We start from the garage’s purpose, then work through wiring, placement, install and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Withamsville',
-        body: 'A brighter single bulb just throws a harder shadow. Several fixtures spread out light the bench from the front and both sides, so a tape measure is readable and the blade is in plain view. In a two-car garage in Withamsville, we light each bay plus the bench and the storage wall, and in a one-car garage we run a line down the center. Good coverage keeps cords, tools and the step into the house in sight, which is how garage trips get avoided. Most installs wrap up in a few hours.',
+        body: 'A brighter single bulb just throws a harder shadow. Several fixtures spread out light the bench from the front and both sides, so a tape measure is readable and the blade is in plain view. How many depends on the garage: in a two-car garage in Withamsville, we light each bay plus the bench and the storage wall, and in a one-car garage we run a line down the center. Good coverage keeps cords, tools and the step into the house in sight, which is how garage trips get avoided. Even with several fixtures, most installs wrap up in a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Withamsville',
-        body: 'Weatherproof lights above the overhead door and down the drive help you park after dark and find the front step, and a motion sensor brings them up as the car turns in. A shop or home gym can swamp the circuit the garage shares with the house, so a dedicated one goes in when needed, priced before we pick up a tool. Outlets for tools fitted then spare you a return trip.',
+        body: 'Weatherproof lights above the overhead door and down the drive help you park after dark and find the front step, and a motion sensor brings them up as the car turns in. A shop or home gym can swamp the circuit the garage shares with the house, so a dedicated one goes in when needed, priced before we pick up a tool. Adding outlets for tools while that circuit is going in spares you a return trip later.',
       },
     ],
     whyTitle: 'Why Homeowners in Withamsville Choose Us for Garage Lighting',

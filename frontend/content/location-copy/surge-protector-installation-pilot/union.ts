@@ -12,7 +12,7 @@ export const union: LocationServiceCopy = {
     },
     {
       q: 'We added smart switches and outdoor cameras to our house in Union. Are they at risk from surges?',
-      a: 'They are. Smart switches sit inside the wall on ordinary circuits, and the small spikes a big appliance or the grid throws off wear their electronics slowly. A protector at the breaker box trims those. The cameras’ network cable and the router are a separate path, so give the router a strip with an ethernet jack.',
+      a: 'They are. Smart switches sit inside the wall on ordinary circuits, and the small spikes a big appliance or the grid throws off wear their electronics slowly. A protector at the breaker box trims those before they reach the switches. The cameras are another matter, since their network cable and the router form a separate path, so give the router a strip with an ethernet jack.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const union: LocationServiceCopy = {
       },
       {
         q: 'If I install a surge protector at the panel in Union, is every gadget covered?',
-        a: 'Most of the risk from outside is, but not everything. Spikes that ride in from the utility, from switching or a strike nearby, are its specialty, and those are the ones that fry several things at once. A compressor starting in the house is harder to catch, and the cable and internet wiring isn’t touched, so keep strips.',
+        a: 'Most of the risk from outside is covered, but not everything. A panel protector specializes in spikes that ride in from the utility, from switching or a strike nearby, and those are the ones that fry several things at once. A compressor starting inside the house is harder to catch, and the cable and internet wiring isn’t touched at all, so keep your plug-in strips too.',
       },
       {
         q: 'Is putting in a surge protector at my breaker box a weekend project in Union?',

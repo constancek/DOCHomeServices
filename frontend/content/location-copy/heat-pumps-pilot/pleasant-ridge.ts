@@ -4,7 +4,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'Gas still heats most of Pleasant Ridge, which makes the typical heat pump here one half of a dual fuel pair, with the furnace handling the bitter nights. Census figures count 74.0% of homes on gas and 23.4% on electricity, and that electric number covers baseboard and electric furnaces too. Over half the houses predate 1940 and two-family homes turn up on many streets, so heat pumps often push air through old ducts the furnace also uses. Once we know what broke, you get the price before any work.',
   emergencyParagraph:
-    'January’s normal low at the Cincinnati airport is about 23F, according to NOAA. If the heat pump in a Pleasant Ridge house gives out and the gas furnace doesn’t step in, a baby, an older parent or anyone who’s unwell is the first concern. We fix heat pumps and dual fuel setups the same day on most calls, weekends included.',
+    'January’s normal low at the Cincinnati airport is about 23F, according to NOAA, so a house in Pleasant Ridge cools down fast when the heat pump gives out and the gas furnace doesn’t step in. In that situation, a baby, an older parent or anyone who’s unwell is the first concern. We fix heat pumps and dual fuel setups the same day on most calls, weekends included.',
   commonIntro:
     'Most Pleasant Ridge heat pump calls involve a dual fuel system in an early 1900s house or a two-family. These come up most:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Pleasant Ridge?',
-        body: 'Look at the heat pump’s own age, not the house’s. A 1920s Pleasant Ridge house can have a heat pump that’s only a few years old, and a failed defrost board or capacitor on that unit is a repair. If an older outdoor unit has a refrigerant leak or a seized compressor, we price both options and let you decide. Inside the city, the Department of Buildings & Inspections issues the mechanical permit, and we pull it. In a dual fuel home a weak heat pump hides behind the furnace, so higher gas use during mild weather is the clue.',
+        body: 'Look at the heat pump’s own age, not the house’s. A 1920s house in Pleasant Ridge can have a heat pump that’s only a few years old, and a failed defrost board or capacitor on that unit is a repair. If an older outdoor unit has a refrigerant leak or a seized compressor, we price both options and let you decide, and should you replace it, the Department of Buildings & Inspections issues the mechanical permit inside the city, and we pull it. A weak heat pump is harder to spot in a dual fuel home, because it hides behind the furnace, so higher gas use during mild weather is the clue.',
       },
     ],
     whyTitle: 'Why Pleasant Ridge Homeowners and Landlords Call Us',
     whyParagraph:
-      'Pleasant Ridge heat pumps usually share the work with a gas furnace, and we repair both halves of that system on one visit. Licensed, drug-tested technicians, an upfront flat-rate price, and no overtime fees.',
+      'Heat pumps in Pleasant Ridge usually share the work with a gas furnace, and we repair both halves of that system on one visit. The technicians who do it are licensed and drug-tested, the flat-rate price comes up front, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Pleasant Ridge?',
-        a: 'A capacitor swap at the outdoor unit is a small job. Finding a leak in a coil or line set takes longer. Either way, we diagnose first and give you one flat-rate price to approve, and no work starts until you say so. Weekends carry no overtime charge.',
+        a: 'It depends on what failed. A capacitor swap at the outdoor unit is a small job, while finding a leak in a coil or line set takes longer. Either way, we diagnose first and give you one flat-rate price to approve, no work starts until you say so, and weekends carry no overtime charge.',
       },
       {
         q: 'Is it worth repairing an older heat pump in Pleasant Ridge?',

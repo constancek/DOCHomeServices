@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'In Silverton, drain calls split between postwar houses on narrow lots and the small apartment buildings beside them. Census figures date the median home to 1959, and nearly six in ten households rent, many in three- and four-unit buildings where one clogged stack reaches several kitchens. Postwar laterals can draw roots from mature trees. This page speaks to owners, landlords and tenants who report a clog to them. We find the cause, then the owner okays a flat rate.',
+    'In Silverton, drain calls split between postwar houses on narrow lots and the small apartment buildings beside them. Census figures date the median home to 1959, and nearly six in ten households rent, many in three- and four-unit buildings where one clogged stack reaches several kitchens at once. Out in the yard, postwar laterals can draw roots from mature trees, so a clog can start well beyond the building. With so many buildings rented, this page speaks to owners, landlords and tenants who report a clog to them. We find the cause first, and then the owner okays a flat rate.',
   emergencyParagraph:
     'Sewage spilling into a basement or a ground-floor flat endangers babies, small children and anyone whose immune system is weak, and drywall and flooring absorb more the longer it stands. Until the pipe is open, skip flushing and leave the washer off. Most backups in Silverton are opened the day you phone, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Silverton',
-        body: 'Of all the drains in a home, the kitchen sink clogs most often, as grease hardens in the pipe and food from the disposal piles onto it. Bathroom drains fill with hair and soap scum, and showers and tubs slow first. For a slow shower, empty the strainer and try a plunger. In a building with shared lines, a clog in one kitchen can reach the others. If more than one fixture slows at once, look to the main line. Clearing the whole clog restores flow and stops odors, and removing the buildup means the next clog takes much longer to form.',
+        body: 'Of all the drains in a home, the kitchen sink clogs most often, as grease hardens in the pipe and food from the disposal piles onto it. Bathroom drains fill with hair and soap scum, and showers and tubs slow first, so for a slow shower, empty the strainer and try a plunger. In a building with shared lines, a clog in one kitchen can reach the others, which is why more than one fixture slowing at once points to the main line. Clearing the whole clog restores flow and stops odors, and removing the buildup means the next clog takes much longer to form.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Silverton',
@@ -41,12 +41,12 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Silverton',
-        body: 'A chemical cleaner from the store leaves most of the clog in place and clears only a small opening. The rest sits in the trap and eats at the pipe, and lines from the 1940s and 1950s have worn enough already. In apartment buildings it ends up in a line other tenants depend on. We remove the buildup instead, so the drain opens fully.',
+        body: 'A chemical cleaner from the store clears only a small opening and leaves most of the clog in place. The rest sits in the trap and eats at the pipe, which hurts here because lines from the 1940s and 1950s have worn enough already, and in apartment buildings that chemical ends up in a line other tenants depend on. We remove the buildup instead, so the drain opens fully.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Drain Cleaning',
     whyParagraph:
-      'Before deciding anything, our licensed plumbers look down the pipe on camera. They open the clog edge to edge, show up the same day for most calls and quote a fixed price you accept first.',
+      'Before deciding anything, our licensed plumbers look down the pipe on camera, so they know what they’re clearing, and then they open the clog edge to edge. They show up the same day for most calls in Silverton, and they quote a fixed price you accept first.',
     sharedFaqs: [
       {
         q: 'How much is drain cleaning in Silverton?',
@@ -58,7 +58,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'What keeps causing clogs in the same drain?',
-        a: 'Usually it’s grease, hair, soap and food that earlier clearings left behind on the pipe. Other times roots have entered the sewer line, or a damaged section sags and collects waste. A camera inspection shows which.',
+        a: 'Usually it’s grease, hair, soap and food that earlier clearings left behind on the pipe. Other times the cause sits farther out: roots have entered the sewer line, or a damaged section sags and collects waste. Since each of those calls for a different fix, a camera inspection shows which one you have.',
       },
     ],
   },

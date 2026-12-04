@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'In Blue Ash, repiping splits along the calendar. The 1980s were the city’s biggest building decade, Census figures show, and a house from then usually keeps sound supply pipe unless polybutylene was used and its fittings have started to weep. Roughly one home in four predates 1970, and those are where corroded galvanized steel or a quilt of past fixes turns up. About two in three homes are owner-occupied. Nothing begins until our inspection is done and you have signed a written price.',
+    'In Blue Ash, repiping splits along the calendar. The 1980s were the city’s biggest building decade, Census figures show, and a house from then usually keeps sound supply pipe unless polybutylene was used and its fittings have started to weep. Roughly one home in four predates 1970, and those are where corroded galvanized steel or a quilt of past fixes turns up. About two in three homes are owner-occupied, so the decision usually rests with the person living there. In every case, nothing begins until our inspection is done and you have signed a written price.',
   commonIntro:
     'In Blue Ash, which warning shows up first depends mostly on the decade a house went up.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const blueAsh: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Repiping',
     whyParagraph:
-      'A licensed plumber surveys the supply before any figure is written and routes new lines to suit the house. The tubing is matched to the fixtures, each joint is leak-tested, and cleanup is part of the job.',
+      'A licensed plumber surveys the supply before any figure is written and routes the new lines to suit the house. Along that route, the tubing is matched to the fixtures it feeds, each joint is leak-tested, and cleanup is part of the job.',
     sharedFaqs: [
       {
         q: 'Which signs tell me a house in Blue Ash needs repiping?',
@@ -52,7 +52,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'How do you arrive at a repipe price in Blue Ash?',
-        a: 'We look at floor area, the tally of fixtures and your pick of PEX or copper. No figure comes over the phone. Once the survey is done, you receive a written number to approve before anything starts, and financing is an option.',
+        a: 'We look at floor area, the tally of fixtures and your pick of PEX or copper, so no figure comes over the phone. Once the survey is done, you receive a written number to approve before anything starts, and financing is an option.',
       },
     ],
   },

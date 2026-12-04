@@ -8,7 +8,7 @@ export const owensville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you brighten a dark garage in Owensville for hobby work?',
-      a: 'Yes. Plenty of garages built in the 1960s and 1970s rely on one socket in the middle of the ceiling,, leaving the bench in shade. We position LED fixtures over the spots you actually work, usually in a cooler tone, and check whether the garage circuit can carry them or wants its own. You okay the price first.',
+      a: 'Yes. Plenty of garages built in the 1960s and 1970s rely on one socket in the middle of the ceiling, leaving the bench in shade. We position LED fixtures over the spots you actually work, usually in a cooler tone, and check whether the garage circuit can carry them or wants its own. Whatever that adds up to, you okay the price first.',
     },
     {
       q: 'I rent a house in Owensville. Can I upgrade the lights to LED?',
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Owensville',
-        body: 'Folks in Owensville usually want more light in the right places, not just a different bulb. LED is short for light-emitting diode. Current running through a semiconductor gives off light on its own, so hardly any becomes heat, which is why these lamps draw less power and outlast the old ones by years. We walk through the garage, cellar or kitchen with you, suggest fixtures and where they mount for even coverage, map the connections, install, check brightness and confirm code. If a single lamp quits before then, try a spare bulb and look at the toggle and the breaker.',
+        body: 'Folks in Owensville usually want more light in the right places, not just a different bulb, and LED fixtures make that practical. LED is short for light-emitting diode: current running through a semiconductor gives off light on its own, so hardly any becomes heat, which is why these lamps draw less power and outlast the old ones by years. We walk through the garage, cellar or kitchen with you, suggest fixtures and where they mount for even coverage, map the connections, install, check brightness and confirm code. If a single lamp quits later on, try a spare bulb and look at the toggle and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Owensville',
@@ -44,7 +44,7 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Owensville?',
-        a: 'LED fixtures are inexpensive now, so the money goes to labour and cable, say a garage circuit, a cupboard strip, recessed housings or dimmers that must change. We give a flat price up front, driven by the fixture count, how fiddly the install is and the lighting type. Qualifying homeowners can finance the work.',
+        a: 'LED fixtures are inexpensive now, so most of the money goes to labor and cable, say a garage circuit, a cabinet strip, recessed housings or dimmers that must change. We give a flat price up front, driven by the fixture count, how fiddly the install is and the lighting type, and qualifying homeowners can finance the work.',
       },
       {
         q: 'Why do my new LED bulbs pulse on the dimmer?',
@@ -52,7 +52,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'What color temperature should I pick for the garage and the house?',
-        a: 'Cool light at 4000K or above for a garage or hobby shop, near 3000K for the kitchen and bath, and a warm 2700K for family rooms and bedrooms. Choose a lamp with high color rendering for the kitchen so dinner looks appetising on the plate.',
+        a: 'Cool light at 4000K or above suits a garage or hobby shop, near 3000K works for the kitchen and bath, and a warm 2700K fits family rooms and bedrooms. In the kitchen, also choose a lamp with high color rendering so dinner looks appetizing on the plate.',
       },
     ],
   },

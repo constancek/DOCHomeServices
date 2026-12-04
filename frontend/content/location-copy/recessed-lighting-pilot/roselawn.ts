@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Roselawn',
-        body: 'Landlords in Roselawn tend to hear the same complaint from tenants, a dim kitchen or a hall lit at only one end. Start with the basics, meaning the bulb, the switch on the wall, the breaker and whether the dimmer suits LED. If the space stays murky, layout is the real problem. We walk through, check the cavity above, aim the light at counters, chairs and the path people walk, choose a housing, pull the cable, mount the fixtures and test. Lights set wide apart throw shadows between themselves, and lights jammed together wash everything flat. Our recommendation gives the exact number the space needs.',
+        body: 'Landlords in Roselawn tend to hear the same complaint from tenants, a dim kitchen or a hall lit at only one end. Start with the basics, meaning the bulb, the switch on the wall, the breaker and whether the dimmer suits LED. If the space stays murky after that, layout is the real problem, because lights set wide apart throw shadows between themselves and lights jammed together wash everything flat. We walk through, check the cavity above, aim the light at counters, chairs and the path people walk, choose a housing, pull the cable, mount the fixtures and test. Our recommendation gives the exact number the space needs.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Roselawn',
@@ -35,7 +35,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Roselawn',
-        body: 'LED recessed lights pay off in the rooms that landlords refresh most in Roselawn. Kitchen counters pick up light from directly overhead, and a long hall stays steady from end to end. Bathrooms need a fixture rated for damp rooms. A dining nook or a cabinet can hold a small accent light. These fixtures go many years between bulb changes and draw less power, which suits a rental.',
+        body: 'LED recessed lights pay off in the rooms that landlords refresh most in Roselawn. Kitchen counters pick up light from directly overhead, a long hall stays steady from end to end, and a dining nook or a cabinet can hold a small accent light, while bathrooms need a fixture rated for damp rooms. Because these fixtures go many years between bulb changes and draw less power, they suit a rental well.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Are recessed lights allowed in a bathroom in Roselawn?',
-        a: 'They are, provided each fixture is rated for damp rooms and installed correctly. Plenty of bathrooms in 1950s and 1960s buildings here rely on a lone light above the mirror. A damp-rated can over the tub area brightens the room evenly and copes with shower steam.',
+        a: 'They are, provided each fixture is rated for damp rooms and installed correctly. Plenty of bathrooms in 1950s and 1960s buildings here rely on a lone light above the mirror, which leaves the tub in shadow. A damp-rated can over the tub area brightens the room evenly and copes with shower steam.',
       },
       {
         q: 'Do recessed lights help a unit rent or a house sell in Roselawn?',

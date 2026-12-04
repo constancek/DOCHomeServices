@@ -40,7 +40,7 @@ export const covington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Book AC Maintenance With Us',
     whyParagraph:
-      'Attic air handlers and cramped back-yard condensers in older houses are everyday work for us in Covington. Our technicians are licensed and insured, every employee is background-checked and drug-tested, and the business has been family owned since 1993.',
+      'Attic air handlers and cramped back-yard condensers in older houses are everyday work for us in Covington, and the technicians who climb into those attics are licensed and insured. Every employee is background-checked and drug-tested, and the business doing that maintenance has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in Covington?',

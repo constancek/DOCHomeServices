@@ -12,7 +12,7 @@ export const terracePark: LocationServiceCopy = {
     },
     {
       q: 'Do you need a permit to service an AC in Terrace Park?',
-      a: 'No. A tune-up is maintenance and needs no permit. Replacing a system can need a building permit, which Hamilton County Buildings & Inspections issues here, not the village. The village guide says HVAC work doesn’t need a village zoning certificate. If replacement ever comes up, we handle the permit.',
+      a: 'No. A tune-up is maintenance and needs no permit. Replacing a system is different and can need a building permit, which Hamilton County Buildings & Inspections issues here rather than the village, and the village guide says HVAC work doesn’t need a village zoning certificate on top of that. If replacement ever comes up, we handle the permit.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good reasons to book include an AC whose history is a mystery, a house you’ve just moved into, damp spots near the basement coil, a new squeal or an upstairs that won’t keep pace with the ground floor. A system a technician went over in the last twelve months, and that cools as it should, can be left alone this year. One that no longer cools, or has ice along its lines, needs AC Repair instead. If we’ve already recommended replacing it, the tune-up money is better saved. Window units don’t need us. Owners can keep filters fresh and leaves off the condenser; panels and refrigerant lines stay closed.',
+        body: 'Good reasons to book include an AC whose history is a mystery, a house you’ve just moved into, damp spots near the basement coil, a new squeal or an upstairs that won’t keep pace with the ground floor. A system a technician went over in the last twelve months, and that cools as it should, can be left alone this year. One that no longer cools, or has ice along its lines, needs AC Repair instead. If we’ve already recommended replacing it, the tune-up money is better saved. Window units don’t need us. Between visits, owners can keep filters fresh and leaves off the condenser, while panels and refrigerant lines stay closed.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Terrace Park',
@@ -48,7 +48,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'When should I book AC maintenance each year?',
-        a: 'Book once a year, in spring, before the heat comes and appointments fill. That gives the system a check before it does its hardest work. Heat pumps also need a fall visit. If you see water near the air handler before then, call.',
+        a: 'Book once a year, in spring, before the heat comes and appointments fill, so the system gets a check before it does its hardest work. Heat pumps also need a fall visit, since they carry the heating season too. If you see water near the air handler before then, call.',
       },
       {
         q: 'Which AC chores are safe for a homeowner in Terrace Park?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Before the utility reconnects a house in West Price Hill that has stood empty, the service often needs a check, and the reconnect waits on a licensed electrician’s repair and, in most cases, an inspector’s sign-off. Census figures date over a third of homes here to 1939 or earlier and nearly half to 1940 through 1969, with about half rented, from doubles on Glenway Avenue to houses off Rapid Run Road. Panels and grounding from those decades often miss present code. We look first, then price in writing.',
+    'Before the utility reconnects a house in West Price Hill that has stood empty, the service often needs a check, and the reconnect waits on a licensed electrician’s repair and, in most cases, an inspector’s sign-off. The check matters here because Census figures date over a third of homes to 1939 or earlier and nearly half to 1940 through 1969, with about half rented, from doubles on Glenway Avenue to houses off Rapid Run Road, and panels and grounding from those decades often miss present code. So we look first, then price in writing.',
   emergencyParagraph:
-    'In West Price Hill, a lost service stops the furnace, cooling and sump pump, so each dark day piles on damage. Avoid any meter box swinging loose from the siding. For a wire on the ground, Duke Energy Ohio and 911 get the first calls. Most of these calls get a same-day electrician, weekends included.',
+    'In West Price Hill, a lost service stops the furnace, cooling and sump pump, so each dark day piles on damage. While you wait, stay clear of any meter box swinging loose from the siding, and if a wire is down on the ground, Duke Energy Ohio and 911 get the first calls. Most of these calls get a same-day electrician, weekends included.',
   commonIntro:
     'Doubles, older single houses and the odd apartment block in West Price Hill tend to lose their service in one of these ways:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in West Price Hill',
-        body: 'Here is the split that surprises most owners in West Price Hill. The power company’s gear ends at the meter, so the can it sits in, the mast, weatherhead, service cable and panel all belong to you. Any red tag on that equipment says do not energise, and somebody hung it for cause, such as a dangerous panel, an absent ground or bare conductors. A cleanup leaves it in force. It lifts once our licensed electrician has put the problem right and an inspector has approved. Keep the tag or door hanger. Ohio law makes tampering with a locked or pulled meter a crime, so it stays untouched.',
+        body: 'Here is the split that surprises most owners in West Price Hill. The power company’s gear ends at the meter, so the can it sits in, the mast, weatherhead, service cable and panel all belong to you. Any red tag on that equipment says do not energize, and somebody hung it for cause, such as a dangerous panel, an absent ground or bare conductors. A cleanup leaves it in force; it lifts only once our licensed electrician has put the problem right and an inspector has approved. Keep the tag or door hanger, since it shows what was found. Ohio law makes tampering with a locked or pulled meter a crime, so it stays untouched.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in West Price Hill',
-        body: 'Older doubles and houses in West Price Hill that have sat empty between tenants or after a sale get tested slowly before power returns. A brief inspection passes some of them, and others need a new panel, which you hear about once we’ve looked. Labour, permit and inspection are the same price either way, and on a house still running original equipment a like-for-like refit means paying them again soon, so we quote both.',
+        body: 'Older doubles and houses in West Price Hill that have sat empty between tenants or after a sale get tested slowly before power returns. A brief inspection passes some of them, and others need a new panel, which you hear about once we’ve looked. When it is a panel, the labor, permit and inspection cost the same whether we refit like for like or upgrade, and on a house still running original equipment a like-for-like refit means paying them again soon. So we quote both and let you compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Disconnection Repair',

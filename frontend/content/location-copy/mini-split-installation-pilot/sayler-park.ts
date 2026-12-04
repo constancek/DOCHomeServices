@@ -11,7 +11,7 @@ export const saylerPark: LocationServiceCopy = {
     },
     {
       q: 'Can each floor of a two-family in Sayler Park run separate ductless systems?',
-      a: 'Yes, and it usually works better that way. Each floor gets its own condenser and heads, so upstairs and downstairs set their own temperature. If a floor is rented, the owner decides, and ORC 5321.04 (A)(4) covers air conditioning an Ohio landlord supplies. Leases are between you; installs are ours.',
+      a: 'Yes, and it usually works better that way. Each floor gets its own condenser and heads, so upstairs and downstairs set their own temperature instead of sharing one. If a floor is rented, the owner decides, and ORC 5321.04 (A)(4) covers air conditioning an Ohio landlord supplies. Leases are between you; installs are ours.',
     },
   ],
   overrides: {
@@ -30,7 +30,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Sayler Park',
-        body: 'A lone bedroom typically gets a single-zone system, one head to one condenser. Cooling an older house floor by floor usually means multi-zone, with several heads sharing a condenser. Each room gets its own heat-gain calculation for a Cincinnati summer, because an oversized head shuts off before pulling the moisture out. We mount heads high, away from drapes. On a sloped lot, the condenser can hang on a wall bracket rather than sit on a pad. A small hole carries the copper under a cover. Older panels sometimes need an upgrade first, and Duke Energy steps in only if the service itself must change.',
+        body: 'A lone bedroom typically gets a single-zone system, one head to one condenser, while cooling an older house floor by floor usually means multi-zone, with several heads sharing a condenser. Either way, each room gets its own heat-gain calculation for a Cincinnati summer, because an oversized head shuts off before pulling the moisture out. We mount heads high, away from drapes, and a small hole carries the copper outside under a cover. On a sloped lot, the condenser can hang on a wall bracket rather than sit on a pad. Older panels sometimes need an upgrade first, and Duke Energy steps in only if the service itself must change.',
       },
       {
         title: 'Financing a Mini-Split in Sayler Park',

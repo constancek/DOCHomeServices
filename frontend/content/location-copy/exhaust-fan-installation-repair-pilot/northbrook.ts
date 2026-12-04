@@ -44,11 +44,11 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out what a bath fan job costs in Northbrook?',
-        a: 'Once we’ve traced the airflow, we quote a flat price. Attic access for the wiring, the length of the duct to a roof or wall, the fan you select and whether the outside cap needs replacing all factor in. You approve before we start, and qualifying homeowners can finance.',
+        a: 'We quote a flat price once we’ve traced the airflow, because the route the air takes decides most of the work. Attic access for the wiring, the length of duct out to a roof or wall, the fan you pick and whether the outside cap needs replacing all go into that figure. You approve it before we start, and qualifying homeowners can finance the job.',
       },
       {
         q: 'How long will it take to replace a bathroom fan in Northbrook?',
-        a: 'Fitting a new fan into the old opening, with a duct worth keeping, is typically a couple of hours. Swapping out a torn foil duct, or installing a fan where none was before, adds time. The quote includes the timing.',
+        a: 'Fitting a new fan into the old opening, with a duct worth keeping, is typically a couple of hours. Swapping out a torn foil duct, or installing a fan where none was before, adds time. Either way, the quote includes the timing so you can plan around it.',
       },
       {
         q: 'Why does my bathroom in Northbrook stay damp after showers?',

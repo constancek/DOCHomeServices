@@ -40,7 +40,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster walls, shallow attics and creekside basements in Fairfax are familiar ground. Each technician holds a license and insurance and has cleared a background check plus drug screening. A family company since 1993, we fix anything wrong at our expense.',
+      'Plaster walls, shallow attics and creekside basements in Fairfax are familiar ground for our technicians, who each hold a license and insurance and have cleared a background check plus drug screening. We’ve been a family company since 1993, and we fix anything wrong at our expense.',
     sharedFaqs: [
       {
         q: 'What does a mini-split installation cost in Fairfax?',
@@ -48,7 +48,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'How long will a mini-split install take at my house in Fairfax?',
-        a: 'Count on roughly one working day when a single head connects to one condenser. Add heads and the job grows, since each one gets separate copper and drain routing. Old plaster can slow us while we find a tidy route. You’ll have dates in writing alongside the quote.',
+        a: 'Count on roughly one working day when a single head connects to one condenser. Add heads and the job grows, since each one gets separate copper and drain routing, and old plaster can slow us further while we find a tidy route through it. Whatever the layout, you’ll have dates in writing alongside the quote.',
       },
       {
         q: 'Can a mini-split heat my house in Fairfax in winter?',

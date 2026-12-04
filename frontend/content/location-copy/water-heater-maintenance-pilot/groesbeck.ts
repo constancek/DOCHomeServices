@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Most heaters we service in Groesbeck sit in a basement or utility room of a house from the 1950s through the 1970s; Census figures put the median at 1970. In those, the flue and gas piping can be older than the tank. Renters hold 33.9% of homes, many in apartment complexes where closet units rest on drain pans, and 225 manufactured homes add tight compartments. Post-2000 houses are a quick drain and anode pull. A flat price comes first, along with honesty when a tank isn’t worth servicing.',
+    'Most heaters we service in Groesbeck sit in a basement or utility room of a house from the 1950s through the 1970s; Census figures put the median at 1970. In those houses the flue and gas piping can be older than the tank, so they get a look along with the heater. Renters hold 33.9% of homes, many in apartment complexes where closet units rest on drain pans, and 225 manufactured homes add tight compartments to the mix. Post-2000 houses are simpler, usually a quick drain and anode pull. A flat price comes first, along with honesty when a tank isn’t worth servicing.',
   commonIntro:
     'Groesbeck holds 1950s to 1970s houses, newer builds, apartments and manufactured homes, and in every one of them these signs mean a tank is due:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Groesbeck',
-        body: 'Gas or power off, hose attached, and the tank drained and rinsed till the water runs clean of mineral grit. Every heater builds that layer, and the burner or elements must fire through it. We pull the anode, the rod designed to wear away so your tank’s steel doesn’t, and quote one if it’s spent. The relief valve gets its lever lifted and its discharge pipe inspected. On gas models we look at burner, pilot, vent and fitting; on electric ones, each element and thermostat. Shutoff and supply connections get checked, and in manufactured homes so do the access panel and compartment. Repairs are quoted before anything happens.',
+        body: 'We shut the gas or power off, attach a hose, and drain and rinse the tank till the water runs clean of mineral grit. Every heater builds that layer, and the burner or elements must fire through it, which is why flushing comes first. Next we pull the anode, the rod designed to wear away so your tank’s steel doesn’t, and quote a new one if it’s spent. The relief valve gets its lever lifted and its discharge pipe inspected. On gas models we look at burner, pilot, vent and fitting; on electric ones, each element and thermostat. Shutoff and supply connections get checked, and in manufactured homes so do the access panel and compartment. Any repairs are quoted before anything happens.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking: a heater that works but has never been drained, a house just bought in Groesbeck without any records, a tank that’s started to pop, or a group of rentals where a single trip covers every unit. Not worth booking: a tank leaking out of its body, which no flush repairs and which calls for a replacement. Rust in the hot water or a heater that’s clearly worn out gets the same answer: keep that money for the next one. Between our visits, letting some water out of the drain spigot does no harm if you’re handy.',
+        body: 'A visit is worth booking for a heater that works but has never been drained, a house just bought in Groesbeck without any records, a tank that’s started to pop, or a group of rentals where a single trip covers every unit. It isn’t worth booking for a tank leaking out of its body, which no flush repairs and which calls for a replacement. Rust in the hot water or a heater that’s clearly worn out gets the same answer: keep that money for the next one. Between our visits, letting some water out of the drain spigot does no harm if you’re handy.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Groesbeck',
-        body: 'Storage tanks get the drain and anode work above. A tankless unit is descaled: a pump pushes cleaning solution through its heat exchanger, after which we rinse it and clear the inlet filter. Gas models get burner and venting checks; electric models get element and thermostat tests. Gas service is widespread in Groesbeck. Some newer houses here could suit tankless, and if yours does we’ll mention it, nothing further.',
+        body: 'Storage tanks get the drain and anode work above. A tankless unit is descaled instead: a pump pushes cleaning solution through its heat exchanger, after which we rinse it and clear the inlet filter. Gas models get burner and venting checks, and electric models get element and thermostat tests. With gas service widespread in Groesbeck, some newer houses here could suit tankless, and if yours does we’ll mention it, nothing further.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Book Water Heater Maintenance With Us',

@@ -12,7 +12,7 @@ export const covington: LocationServiceCopy = {
     },
     {
       q: 'I rent in Covington. Can my landlord be asked to switch the lights to LED?',
-      a: 'Certainly ask; the landlord or manager then decides and books it. Tenants may still swap a bulb, but fresh fittings, dimmers or under-cabinet strips need the owner’s sign-off. When something flickers or a switch warms up, report it in writing and keep a copy for yourself.',
+      a: 'Certainly ask; the landlord or manager then decides and books it. Tenants may still swap a bulb themselves, but fresh fittings, dimmers or under-cabinet strips need the owner’s sign-off. Problems go the same route, so when something flickers or a switch warms up, report it in writing and keep a copy for yourself.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Covington',
-        body: 'In older houses across Covington, hall, stair and parlor lights often burn for most of an evening, and that’s where LED repays itself. Light from an LED leaves a semiconductor directly as current flows, whereas each filament bulb had to heat up first and gave away most of its energy as warmth. As a result LED pulls less from Duke Energy, keeps cool and seldom needs replacing. Whenever a fitting stops, test a spare bulb, then its switch and breaker. Our visit reviews every room, proposes fittings and spots, plans connections, installs, checks brightness and verifies code.',
+        body: 'In older houses across Covington, hall, stair and parlor lights often burn for most of an evening, and that’s where LED repays itself. Light from an LED leaves a semiconductor directly as current flows, whereas each filament bulb had to heat up first and gave away most of its energy as warmth. As a result LED pulls less from Duke Energy, keeps cool and seldom needs replacing. Our visit reviews every room, proposes fittings and spots, plans connections, installs, checks brightness and verifies code. Later on, whenever a fitting stops, test a spare bulb first, then its switch and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Covington',
@@ -48,7 +48,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'Why do new LED bulbs buzz or flicker in older houses in Covington?',
-        a: 'Most often, an old dimmer causes it. Sized for hefty filament loads, it hums or lets LEDs waver. Replacing it with one meant for LED is a modest fix. Flicker on fittings with no dimmer at all sends us hunting through old cable for a loose joint.',
+        a: 'Most often, an old dimmer causes it, because a dimmer sized for hefty filament loads hums or lets LEDs waver. Replacing it with one meant for LED is a modest fix. Flicker on fittings with no dimmer at all is a different problem, and it sends us hunting through old cable for a loose joint.',
       },
       {
         q: 'What color temperature should I choose for each room in Covington?',

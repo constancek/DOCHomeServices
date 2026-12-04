@@ -29,7 +29,7 @@ export const cheviot: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Cheviot',
-        body: 'Grease does the most damage here, because it leaves a kitchen sink warm and sets up cold inside a drain line that has been taking it since the 1940s. Upstairs, hair binds with soap residue in tub traps. A toilet that won’t clear may be blocked at the bowl, or it may be the first fixture to show a choked main. That main, the single pipe leaving the house for the street, is the suspect whenever the tub, the toilet and the floor drain all misbehave together. A plunger is a fair first try on one sink. Our job is scraping the pipe clean so water moves at full bore.',
+        body: 'Grease does the most damage here, because it leaves a kitchen sink warm and sets up cold inside a drain line that has been taking it since the 1940s. Upstairs, hair binds with soap residue in tub traps. A toilet that won’t clear may be blocked at the bowl, or it may be the first fixture to show a choked main. That main, the single pipe leaving the house for the street, is the suspect whenever the tub, the toilet and the floor drain all misbehave together. A plunger is a fair first try on one sink. When it doesn’t hold, our job is scraping the pipe clean so water moves at full bore.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Cheviot',

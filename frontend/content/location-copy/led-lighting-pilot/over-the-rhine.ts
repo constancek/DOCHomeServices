@@ -31,7 +31,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Over-the-Rhine',
-        body: 'In Over-the-Rhine, owners mostly go LED to stop climbing for bulbs and to shrink bills in walk-ups where corridor lamps hardly ever go dark. An LED makes its light when current crosses a semiconductor, skipping the hot filament entirely, so it stays cooler, draws less and lasts far longer. Our survey covers each flat or shared hall, then a proposal for fixtures and positions, from warm lamps in antique pendants to strips along bare brick or floating shelves. After that comes the wiring plan, the install, a brightness check and code sign-off.',
+        body: 'In Over-the-Rhine, owners mostly go LED to stop climbing for bulbs and to shrink bills in walk-ups where corridor lamps hardly ever go dark. An LED makes its light when current crosses a semiconductor, skipping the hot filament entirely, so it stays cooler, draws less and lasts far longer, which suits a hallway that is rarely dark. The work starts with a survey of each flat or shared hall, followed by a proposal for fixtures and positions, from warm lamps in antique pendants to strips along bare brick or floating shelves. Once you approve it, we draw up the wiring plan, install, check the brightness and get code sign-off.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Over-the-Rhine',
@@ -48,7 +48,7 @@ export const overTheRhine: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting cost in a building in Over-the-Rhine?',
-        a: 'Fittings are inexpensive now, so labour and cable make up most of it, whether recessed housings, cupboard strips, fresh circuits or old dimmers that must go. One flat figure comes first, set by the fixture count, how tangled the install is and the lighting style. Financing is open to qualifying homeowners.',
+        a: 'Fittings are inexpensive now, so labor and cable make up most of the cost, whether that means recessed housings, cupboard strips, fresh circuits or old dimmers that must go. One flat figure comes first, set by the fixture count, how tangled the install is and the lighting style. Financing is open to qualifying homeowners.',
       },
       {
         q: 'Why do new LED bulbs buzz in an old building?',
@@ -56,7 +56,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'What color temperature should each room in my unit have?',
-        a: 'Amber light near 2700K in sitting rooms and bedrooms, about 3000K in the kitchen and bath, and the cooler tones only in storage or utility spaces. A lamp of high color rendering above the worktop keeps food looking appetising, and dimming suits street-facing rooms at night.',
+        a: 'Use amber light near 2700K in sitting rooms and bedrooms, about 3000K in the kitchen and bath, and the cooler tones only in storage or utility spaces. A lamp of high color rendering above the worktop keeps food looking appetizing, and dimming suits street-facing rooms at night.',
       },
     ],
   },

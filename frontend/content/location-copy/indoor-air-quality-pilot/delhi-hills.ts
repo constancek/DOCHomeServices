@@ -31,16 +31,16 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is money well spent for a family living with allergies or asthma, a lower level that smells clammy, a dog or cat indoors, or furniture that needs dusting again by the weekend. Winter dryness counts on gas or electric alike. Spending is wrong when the filter is simply packed full, so put a new one in and give it a week. One closed-up room may only want a plug-in air cleaner. When a pipe or the roof is still dripping, the water gets stopped first and mold comes after. Your side of it is a clean filter, exhaust fans running, and return grilles left uncovered.',
+        body: 'Equipment is money well spent for a family living with allergies or asthma, a lower level that smells clammy, a dog or cat indoors, or furniture that needs dusting again by the weekend. Winter dryness counts too, on gas or electric heat alike. Spending is wrong when the filter is simply packed full, so put a new one in and give it a week. One closed-up room may only want a plug-in air cleaner. When a pipe or the roof is still dripping, the water gets stopped first and mold comes after. Your side of it is a clean filter, exhaust fans running, and return grilles left uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Delhi Hills',
-        body: 'Hamilton County summers feel sticky, and the heating season turns the air dry. Up here, a whole-house dehumidifier wired into the ductwork keeps the lower level from going sour, which stops mold and mildew getting started. In winter, a humidifier fitted beside the gas furnace or electric air handler adds moisture back. Mounting a purifier or media cabinet at the return lets every ducted room share cleaner air, free of airborne germs.',
+        body: 'Hamilton County summers feel sticky, and the heating season turns the air dry, so the equipment changes with the season. Up here, a whole-house dehumidifier wired into the ductwork keeps the lower level from going sour through the humid months, which stops mold and mildew getting started. In winter, a humidifier fitted beside the gas furnace or electric air handler adds moisture back. Cleaner air is a year-round job: mounting a purifier or media cabinet at the return lets every ducted room share cleaner air, free of airborne germs.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Delhi Hills, most calls we take come from owners of 1960s and 1970s houses, heated by gas or electric. Since 1993 we’ve been a family business with licensed, insured people, and if it isn’t right, you don’t pay.',
+      'In Delhi Hills, most calls we take come from owners of 1960s and 1970s houses, heated by gas or electric, and we’ve answered them as a family business since 1993. Our people are licensed and insured, and if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will indoor air quality work in Delhi Hills run me?',
@@ -48,7 +48,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'How do I know whether the air in my house is the problem?',
-        a: 'Allergies that act up at home, a stale or clammy smell, dust back within a day or two, condensation on windows, and winter air dry enough for static and nosebleeds. Any one of these may be minor, but several together deserve a test.',
+        a: 'The usual clues are allergies that act up at home, a stale or clammy smell, dust back within a day or two, condensation on windows, and winter air dry enough for static and nosebleeds. Any one of these may be minor, but several together deserve a test.',
       },
       {
         q: 'How often should I put in a new furnace filter?',

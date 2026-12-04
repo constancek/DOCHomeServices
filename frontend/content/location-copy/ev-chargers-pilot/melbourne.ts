@@ -8,7 +8,7 @@ export const melbourne: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will a 1930s house in Melbourne have space for a Level 2 charger?',
-      a: 'Some will and some won’t, and the date on the deed can’t tell us which. We add the charger to the electric heat, the water heater and the rest of the service. If it fits, it gets a dedicated circuit. If it doesn’t, we price load management next to a service upgrade, handled with Duke Energy Kentucky.',
+      a: 'Some will and some won’t, and the date on the deed can’t tell us which. Instead we run the numbers, adding the charger to the electric heat, the water heater and the rest of what the service already carries. If it fits, it gets a dedicated circuit. If it doesn’t, we price load management next to a service upgrade, which we handle with Duke Energy Kentucky.',
     },
     {
       q: 'Can a charger be mounted outdoors at a house in Melbourne?',
@@ -27,11 +27,11 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Melbourne',
-        body: 'On a Level 2 unit the battery comes back far faster than on a household plug, so each night buys more driving and the car is rarely stuck waiting on itself. Plug in when you get home off KY 8 and it’s topped up before breakfast, with no public station involved. Charging off your own meter usually beats public prices, and plenty of utilities drop the rate after hours, so ask yours. A correctly sized breaker, the right gauge of wire and a solid ground keep the whole circuit from running hot. Sellers in Melbourne may find buyers asking about one, too.',
+        body: 'On a Level 2 unit the battery comes back far faster than on a household plug, so each night buys more driving and the car is rarely stuck waiting on itself. Plug in when you get home off KY 8 and it’s topped up before breakfast, with no public station involved. Charging off your own meter usually beats public prices, and plenty of utilities drop the rate after hours, so ask yours. A correctly sized breaker, the right gauge of wire and a solid ground keep the whole circuit from running hot. The charger stays with the house, too, and sellers in Melbourne may find buyers asking about one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Melbourne',
-        body: 'With a few short errands each week and a sound outlet within reach of the car, the 120-volt cord packed with it might be all the charging you ever do. Slow suits light driving fine, and we’d say so before taking a dime. Long commutes into Cincinnati, or a second EV in the household, are where Level 2 on its own 240-volt run belongs. Start by confirming that outlet serves nothing else, and never let the cord ride an extension or sit in an aging receptacle that’s gone loose or warm. Where a car spends its nights curbside, a home charger usually won’t work.',
+        body: 'With a few short errands each week and a sound outlet within reach of the car, the 120-volt cord packed with it might be all the charging you ever do. Slow suits light driving fine, and we’d say so before taking a dime. Long commutes into Cincinnati, or a second EV in the household, are where Level 2 on its own 240-volt run belongs. If you stay on the cord, start by confirming that outlet serves nothing else, and never let the cord ride an extension or sit in an aging receptacle that’s gone loose or warm. Where a car spends its nights curbside, a home charger usually won’t work.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Melbourne',

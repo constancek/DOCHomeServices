@@ -27,7 +27,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Hebron',
-        body: 'In Hebron, most finished basements already have a few recessed cans, and the cure is usually more of them in better spots. Recessed fixtures stay up out of sight, light a theater or playroom evenly and leave the ceiling clean. With LED in them, brightness holds steady, running costs drop below the old bulbs, and a shut-in room stays cool through a long movie. We learn how the family uses the space, measure ceiling height, plot the spots, route the wire, mount, test the light and check against code. Before you call, try a fresh bulb and reset any tripped GFCI.',
+        body: 'In Hebron, most finished basements already have a few recessed cans, and the cure is usually more of them in better spots. Recessed fixtures stay up out of sight, light a theater or playroom evenly and leave the ceiling clean. With LED in them, brightness holds steady, running costs drop below the old bulbs, and a shut-in room stays cool through a long movie. We learn how the family uses the space, measure ceiling height, plot the spots, route the wire, mount, test the light and check against code. If one of the cans you already have goes dark, try a fresh bulb and reset any tripped GFCI before you call.',
       },
       {
         title: 'Basement Lighting Layouts in Hebron',

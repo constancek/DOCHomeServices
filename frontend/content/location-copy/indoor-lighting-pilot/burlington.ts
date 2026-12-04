@@ -12,7 +12,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'Can I change the lights in a townhouse I rent in Burlington?',
-      a: 'Check with your landlord or property manager first. Any new fixture or wiring in a rental needs the owner’s okay, and the owner or manager schedules it. Townhouse and condo owners should read the association rules on shared walls and ceilings. Inside the unit, we plan the layout either way.',
+      a: 'Check with your landlord or property manager first, because any new fixture or wiring in a rental needs the owner’s okay, and the owner or manager schedules it. Townhouse and condo owners should also read the association rules on shared walls and ceilings. Inside the unit, we plan the layout either way.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Burlington',
-        body: 'Open floor plans make lighting a whole-house question, so we go room by room and then check how they read together. Kitchens need worktop light over the counters and island, usually recessed cans or pendants. The great room needs layers, ambient light from above with accent light on a fireplace, a gallery wall or built-ins. Bedrooms and baths get fixtures with your style rather than the builder’s default, and lower levels and garages get even coverage without black corners. For a light that has quit, try a new bulb, flick its switch and look at the panel for a tripped breaker.',
+        body: 'Open floor plans make lighting a whole-house question, so we go room by room and then check how they read together. Kitchens need worktop light over the counters and island, usually recessed cans or pendants. The great room needs layers, ambient light from above with accent light on a fireplace, a gallery wall or built-ins. Bedrooms and baths get fixtures with your style rather than the builder’s default, and lower levels and garages get even coverage without black corners. If a light has simply quit, try a new bulb, flick its switch and look at the panel for a tripped breaker before we plan anything.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Burlington',
@@ -35,7 +35,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Burlington',
-        body: 'Contractor-pack fixtures were often shipped with incandescent or halogen bulbs. LED fixtures draw less power and outlast them, which suits a great room or kitchen lit from dinner until bedtime and a basement rec room used most evenings. They also spare you hauling a tall ladder into a two-story entry. We can convert one room at a time or the whole house as one plan.',
+        body: 'Contractor-pack fixtures were often shipped with incandescent or halogen bulbs, and LED fixtures draw less power and outlast them. That suits a great room or kitchen lit from dinner until bedtime and a basement rec room used most evenings, and the longer life also spares you hauling a tall ladder into a two-story entry. We can convert one room at a time or the whole house as one plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Indoor Lighting',

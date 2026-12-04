@@ -27,15 +27,15 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Roselawn',
-        body: 'Relying on public chargers gets old quickly, and a Level 2 unit at home ends that. It pushes range back into the battery much faster than a wall outlet, so each charge goes further and the car sits idle less. Hook it up at night and it’s full by morning, with no line at a station. Electricity at home tends to undercut public charging, and many utilities discount overnight power. A licensed install pairs the right breaker, wire and ground with the charger so nothing runs hot. For owners, it’s also a feature renters and buyers notice.',
+        body: 'Relying on public chargers gets old quickly, and a Level 2 unit at home ends that. It pushes range back into the battery much faster than a wall outlet, so each charge goes further and the car sits idle less. Hook it up at night and it’s full by morning, with no line at a station, and the overnight habit saves money too, since electricity at home tends to undercut public charging and many utilities discount overnight power. A charger that size needs the right breaker, wire and ground behind it, and a licensed install pairs them with the charger so nothing runs hot. For owners who rent out or later sell, it’s also a feature renters and buyers notice.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Roselawn',
-        body: 'Level 2 isn’t for everybody. A resident who runs a few errands each week and parks within reach of a healthy outlet can usually stick with the cord that shipped with the car and keep the money. On 120 volts, that cord wins back only a handful of miles each hour. Commuters, long-distance drivers and anyone sharing the house with a second EV usually need Level 2 wired on its own 240-volt line. Make sure no other loads share the cord’s outlet, and never reach it through an extension cord or plug into a worn, loose or warm receptacle. Street parking generally rules out home charging.',
+        body: 'Level 2 isn’t for everybody. A resident who runs a few errands each week and parks within reach of a healthy outlet can usually stick with the cord that shipped with the car and keep the money, even though on 120 volts that cord wins back only a handful of miles each hour. Commuters, long-distance drivers and anyone sharing the house with a second EV usually need Level 2 wired on its own 240-volt line. If you do stay with the cord, make sure no other loads share its outlet, and never reach it through an extension cord or plug into a worn, loose or warm receptacle. Street parking generally rules out home charging either way.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Roselawn',
-        body: 'The building’s age hints at the answer, and the load calculation gives it. In a three- or four-unit building, that means checking whichever panel would feed the charger. With spare capacity, the charger runs from its own circuit. Without it, we price load management, which eases charging while the building is busy, next to a panel or service upgrade. You pick, and we pull the permit.',
+        body: 'The building’s age hints at the answer, but the load calculation gives it. In a three- or four-unit building, that means checking whichever panel would feed the charger. With spare capacity, the charger runs from its own circuit. Without it, we price two routes side by side: load management, which eases charging while the building is busy, and a panel or service upgrade. You pick the route, and we pull the permit.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Roselawn Choose Us for EV Charger Installation',

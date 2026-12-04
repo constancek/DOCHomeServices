@@ -39,7 +39,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Paddock Hills',
-        body: 'Where stone or block holds moisture, the fixtures we choose carry a damp-location rating, and the circuit picks up GFCI protection if code asks for it. A furnace, a washer and the basement lights hanging off one old line will complain as soon as more light joins them, so the panel gets opened before we commit. Any new circuit is priced first. For permits, the city uses Inspection Bureau, Inc. (IBI), and our office handles that filing.',
+        body: 'Where stone or block holds moisture, the fixtures we choose carry a damp-location rating, and the circuit picks up GFCI protection if code asks for it. Load comes next, since a furnace, a washer and the basement lights hanging off one old line will complain as soon as more light joins them, so the panel gets opened before we commit, and any new circuit is priced first. For permits, the city uses Inspection Bureau, Inc. (IBI), and our office handles that filing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Basement Lighting',

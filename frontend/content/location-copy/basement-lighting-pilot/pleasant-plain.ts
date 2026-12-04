@@ -16,7 +16,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'If I rent out a house in Pleasant Plain, who maintains the basement lights?',
-      a: 'The landlord does, for anything that came with the house. Ohio spells that out in ORC 5321.04 (A)(4), which asks owners to keep the electrical fixtures they provide in good, safe repair. Leases are a lawyer’s department, not ours. A tenant replacing a burnt-out bulb is fine, while fresh fixtures or circuits are yours to book.',
+      a: 'The landlord does, for anything that came with the house. Ohio spells that out in ORC 5321.04 (A)(4), which asks owners to keep the electrical fixtures they provide in good, safe repair. In practice a tenant replacing a burnt-out bulb is fine, while fresh fixtures or circuits are yours to book. The lease itself is a lawyer’s department, not ours.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'How long will basement lighting take in Pleasant Plain?',
-        a: 'Usually a day or less. Most installs here finish within a day, with fixture count and room shape setting the pace. Open joists, which most old cellars in the village still have, wire up faster than a finished ceiling we’d have to work above or open.',
+        a: 'Usually a day or less, with fixture count and room shape setting the pace. Open joists, which most old cellars in the village still have, wire up faster than a finished ceiling we’d have to work above or open, so an unfinished basement tends to land at the short end.',
       },
       {
         q: 'Would an appraiser credit new basement lighting on a house in Pleasant Plain?',

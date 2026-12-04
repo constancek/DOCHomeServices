@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'In Walnut Hills, outdoor lighting jobs begin at the porch of an old house. Census figures date nearly half the housing to 1939 or before, and most households rent, many in apartment blocks near Peebles’ Corner. On the houses, doubles and rowhouses, that adds up to a porch lamp on tired wiring, steps up from the sidewalk, a slot of a side passage and a back gate nobody can see. Building owners deal with shared entries and lots. We walk it, test the circuit and price it before drilling.',
+    'In Walnut Hills, outdoor lighting jobs begin at the porch of an old house. Census figures date nearly half the housing to 1939 or before, and most households rent, many in apartment blocks near Peebles’ Corner. On the houses, doubles and rowhouses, that adds up to a porch lamp on tired wiring, steps up from the sidewalk, a slot of a side passage and a back gate nobody can see, while the owners of the apartment blocks deal with shared entries and lots instead. We walk it, test the circuit and price it before drilling.',
   commonIntro:
     'On this hilltop, calls come from old houses and small buildings far more than from new yards, and these four lead the list.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Walnut Hills',
-        body: 'A narrow city lot leaves little margin, so light has to cover the routes people walk without pouring into the bedroom window next door. We begin at the sidewalk and trace the way in, up the steps, over the porch, through the side passage and back to the gate, noting where each riser and turn falls. Fixtures are placed and shielded for even light with no glare and no black gaps. A lit entry and passage improves visibility, helps deter unwanted activity and brings out the brick and trim on an old facade. Most jobs end within one day.',
+        body: 'A narrow city lot leaves little margin, so light has to cover the routes people walk without pouring into the bedroom window next door. We begin at the sidewalk and trace the way in, up the steps, over the porch, through the side passage and back to the gate, noting where each riser and turn falls. Fixtures are placed and shielded for even light with no glare and no black gaps. A lit entry and passage improves visibility, helps deter unwanted activity and brings out the brick and trim on an old facade, and on most of these lots the whole job ends within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Walnut Hills',

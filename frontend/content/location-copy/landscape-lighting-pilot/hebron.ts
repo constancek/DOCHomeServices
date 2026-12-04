@@ -27,7 +27,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Hebron',
-        body: 'Broad, open lots here usually get a run of low walk fixtures from drive to door, a small uplight at each sapling and a pair of well lights in the mulch to wash the siding. We fit only LED, because a fixture drawing next to nothing keeps the end of a long line as bright as its start, and no bulb is ever buried in the mulch. Switching runs from a dusk sensor and clock to app control, motion by the side yard and dimmable front and back zones. A dead section usually means the GFCI tripped, the breaker went or an edger found a cable.',
+        body: 'Broad, open lots here usually get a run of low walk fixtures from drive to door, a small uplight at each sapling and a pair of well lights in the mulch to wash the siding. We fit only LED, because a fixture drawing next to nothing keeps the end of a long line as bright as its start, and no bulb is ever buried in the mulch. Switching runs from a dusk sensor and clock to app control, motion by the side yard and dimmable front and back zones. If a section goes dark later, the usual causes are a tripped GFCI, a breaker that went or an edger that found a cable.',
       },
       {
         title: 'Landscape Lighting Design in Hebron',
@@ -35,7 +35,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Hebron',
-        body: 'The cost tracks fixture count and cable footage, given as one fixed number. A 12-volt transformer powers most systems in these subdivisions, mounted up on the wall clear of drifting snow, plugged into a weatherproof GFCI receptacle and sized with headroom. We use cable built for burial and seal every joint with gel. In Hebron, the Boone County Building Department handles permits for line-voltage work, and we file the one the job needs.',
+        body: 'The cost tracks fixture count and cable footage, and you get it as one fixed number. A 12-volt transformer powers most systems in these subdivisions, mounted up on the wall clear of drifting snow, plugged into a weatherproof GFCI receptacle and sized with headroom. The cable we lay is built for burial, and every joint is sealed with gel to keep water out. In Hebron, the Boone County Building Department handles permits for line-voltage work, and we file the one the job needs.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Landscape Lighting',

@@ -27,11 +27,11 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Norwood',
-        body: 'Since most porches in Norwood have a roof overhead, the rating choice is easy. A lamp tucked beneath that roof wants a damp-location label; one on a fence, a post or the yard steps wants a wet-location label. In a slim side or rear yard, café or hanging strings give the most light for the money once they hang from a taut messenger cable with strain relief. Sconces flanking the back door, riser lights and one spot aimed up a tree round it out. When a lamp quits, press the GFCI reset, check the breaker, and look for a cracked socket on the string.',
+        body: 'Since most porches in Norwood have a roof overhead, the rating choice is easy. A lamp tucked beneath that roof wants a damp-location label, while one on a fence, a post or the yard steps sits out in the rain and wants a wet-location label. In a slim side or rear yard, café or hanging strings give the most light for the money, provided they hang from a taut messenger cable with strain relief. Sconces flanking the back door, riser lights and one spot aimed up a tree round out the yard. When a lamp quits, start with the simple causes: press the GFCI reset, check the breaker, and look for a cracked socket on the string.',
       },
       {
         title: 'Patio Lighting Layouts in Norwood',
-        body: 'Yards here are compact, so the trick is a little light placed exactly. One brighter lamp sits over the grill or the card table, the chairs get a gentle glow, and the walk, gate and porch stairs get enough that nobody stumbles carrying a tray in. On a double, each porch level gets even light aimed away from the neighbour’s bedroom window. We look at how both households use the space, mark spots for fixtures, hang outdoor-rated lamps and come back after sundown to judge them. A single day covers most of these installs.',
+        body: 'Yards here are compact, so the trick is a little light placed exactly where it does its job. One brighter lamp sits over the grill or the card table, the chairs get a gentle glow, and the walk, gate and porch stairs get enough that nobody stumbles carrying a tray in. On a double, each porch level gets even light aimed away from the neighbor’s bedroom window. To get that balance, we look at how both households use the space, mark spots for fixtures, hang outdoor-rated lamps and come back after sundown to judge them. A single day covers most of these installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Norwood',
@@ -52,7 +52,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'How do porch and yard lights stand up to wet weather in Norwood?',
-        a: 'GFCI protection covers each outdoor run and drops the power the moment moisture finds a way to ground. NOAA has the January low near 23°F, so splices sit in gasketed weatherproof boxes, lamps carry damp or wet labels for where they hang, and strings ride a steel support wire.',
+        a: 'Each outdoor run gets GFCI protection, which drops the power the moment moisture finds a way to ground. The cold puts the rest of the setup to the test, since NOAA has the January low near 23°F, so splices sit in gasketed weatherproof boxes, lamps carry damp or wet labels for where they hang, and strings ride a steel support wire.',
       },
     ],
   },

@@ -35,12 +35,12 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Dillonvale',
-        body: 'This corner of Ohio swings from sticky summers to dry, heated winters, and a basement house feels both swings. A whole-house dehumidifier connected to the ducts dries out summer dampness before mold and mildew can settle in. When the gas furnace takes over for winter, a humidifier on its plenum adds moisture back. A media cabinet or purifier at the return filters every room the ducts reach and eases asthma.',
+        body: 'This corner of Ohio swings from sticky summers to dry, heated winters, and a basement house feels both swings. In summer, a whole-house dehumidifier connected to the ducts dries out the dampness before mold and mildew can settle in. When the gas furnace takes over for winter, a humidifier on its plenum adds moisture back so the air doesn’t turn parched. Cleaning the air works year round through the same ducts, since a media cabinet or purifier at the return filters every room they reach and eases asthma.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Our air quality jobs in Dillonvale are mostly in gas-heated, owner-occupied houses from the 1940s and 1950s. A family business since 1993, we send licensed, insured technicians who quote a flat price first.',
+      'Our air quality jobs in Dillonvale are mostly in gas-heated, owner-occupied houses from the 1940s and 1950s. We’ve been a family business since 1993, and we send licensed, insured technicians who quote a flat price before any work.',
     sharedFaqs: [
       {
         q: 'How is indoor air quality work priced in Dillonvale?',
@@ -52,7 +52,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'How often should the filter in my furnace be changed?',
-        a: 'Pull it out and look, and swap it when it’s grey. Dogs, cats, a full house and long heating or cooling spells clog it sooner. If you hold it to a lamp and barely see any light through it, that filter is finished.',
+        a: 'Pull it out and look, and swap it when it’s gray. Dogs, cats, a full house and long heating or cooling spells clog it sooner, so check more often then. If you hold it to a lamp and barely see any light through it, that filter is finished.',
       },
     ],
   },

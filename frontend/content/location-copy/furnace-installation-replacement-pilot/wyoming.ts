@@ -4,13 +4,13 @@ export const wyoming: LocationServiceCopy = {
   localParagraph:
     'In Wyoming, more houses went up in the 1950s than in any other decade, and Census figures show 86.9% of homes on gas. So the typical job is a gas unit carried down to a mid-century basement. Houses near the Village are older and often exhaust up a brick flue. Pick a high-efficiency model there and it exhausts sideways through PVC instead, which can leave the water heater alone in that flue and needing a liner. You’ll see our number first, and if one part fixes it, we’ll say so.',
   emergencyParagraph:
-    'If you smell gas, get everybody out without touching the lights or pilot, and phone the gas utility outside. A carbon monoxide alarm empties the house too. A furnace we’ve red-tagged for a split heat exchanger stays dark. January lows near 23F are hard on infants, grandparents and sick family. Most calls get a stocked furnace that day, weekends too.',
+    'If you smell gas, get everybody out without touching the lights or pilot, and phone the gas utility from outside; a carbon monoxide alarm empties the house the same way. A furnace we’ve red-tagged for a split heat exchanger stays dark, and January lows near 23F are hard on infants, grandparents and sick family while it does. On most calls a stocked furnace goes in that day, weekends too.',
   commonIntro:
     'Around Wyoming, from the Village streets to the Hills, a replacement quote usually starts with one of these:',
   localFaqs: [
     {
       q: 'Is a permit needed to replace a furnace in Wyoming?',
-      a: 'It does. Furnaces are on the city’s own list of work needing a zoning certificate or building permit, issued by Community Development, and we take care of that application. The Village Historic District carries additional requirements the city doesn’t spell out, so a sidewall vent on one of those roughly 300 homes gets cleared at city hall first.',
+      a: 'Yes. Furnaces are on the city’s own list of work needing a zoning certificate or building permit, issued by Community Development, and we take care of that application. The Village Historic District carries additional requirements the city doesn’t spell out, so a sidewall vent on one of those roughly 300 homes gets cleared at city hall first.',
     },
     {
       q: 'Can a ranch house in the Wyoming Hills take a high-efficiency furnace?',

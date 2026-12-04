@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'In East Price Hill, a leaking pipe is rarely one household’s private problem. Close to two in three homes are rented, and many sit in three- and four-family buildings or larger blocks where one burst line drips through to the neighbours. Census counts show roughly four in ten homes date to 1939 or before, so threaded steel supply and heavy iron stacks are still in service here and there. Tenants should tell management first. Owners and landlords get a firm written number before any plaster comes down.',
+    'In East Price Hill, a leaking pipe is rarely one household’s private problem. Close to two in three homes are rented, and many sit in three- and four-family buildings or larger blocks where one burst line drips through to the neighbors. Census counts show roughly four in ten homes date to 1939 or before, so threaded steel supply and heavy iron stacks are still in service here and there. Because the owner controls those pipes, tenants should tell management first, and owners and landlords get a firm written number before any plaster comes down.',
   emergencyParagraph:
-    'One cracked riser in a multi-family building can rain through two or three apartments before anybody finds the shutoff. Wet drywall left to sit turns to mold, which bothers asthmatic lungs the most. Deep freezes split pipes in exterior walls. Burst lines in East Price Hill usually see a plumber that same day, weekends as well.',
+    'One cracked riser in a multi-family building can rain through two or three apartments before anybody finds the shutoff, and deep freezes split pipes in exterior walls the same way. Wet drywall left to sit turns to mold, which bothers asthmatic lungs the most, so the clock matters. Burst lines in East Price Hill usually see a plumber that same day, weekends as well.',
   commonIntro:
     'Across the walk-ups and older family houses of East Price Hill, these are the warning signs tenants and owners report to us:',
   localFaqs: [
     {
       q: 'What should I do when water drips into my apartment from upstairs?',
-      a: 'Get a bucket under it, keep clear of any wet light fixture, and call your landlord or building manager straight away. If you can safely reach the main valve, or the neighbour can close theirs, do it. The owner sends us in, and we start tracing in the unit overhead.',
+      a: 'Get a bucket under it, keep clear of any wet light fixture, and call your landlord or building manager straight away. If you can safely reach the main valve, or the neighbor can close theirs, do it. The owner sends us in, and we start tracing in the unit overhead.',
     },
     {
       q: 'Does a landlord in East Price Hill have to pay for leaking pipe repair?',

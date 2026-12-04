@@ -39,7 +39,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in East Walnut Hills',
-        body: 'Here a tub usually goes on a back patio behind an older house, or on a condo terrace. We fit gasketed boxes and wet-location conduit that stand up to soggy springs and icy Januarys, place the shutoff in view of the tub but well beyond reach from the water, and bond the metal close to the spa. Then the job gets its inspection.',
+        body: 'Here a tub usually goes on a back patio behind an older house, or on a condo terrace, out in the weather all year. For that reason we fit gasketed boxes and wet-location conduit that stand up to soggy springs and icy Januarys, place the shutoff in view of the tub but well beyond reach from the water, and bond the metal close to the spa. Once the wiring is in, the job gets its inspection.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for Hot Tub Wiring',

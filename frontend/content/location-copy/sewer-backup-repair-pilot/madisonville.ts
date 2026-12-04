@@ -10,7 +10,7 @@ export const madisonville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Madisonville and sewage backed up. Who calls you?',
-      a: 'Your landlord or the building manager handles it once you report it, ideally in writing. ORC 5321.04 (A)(4) leaves an Ohio owner responsible for keeping the plumbing fixtures that come with a unit safe and usable. Since we deal in sewers and not leases, the owner okays our price and we work out a time to get in.',
+      a: 'Your landlord or the building manager handles it once you report it, ideally in writing. ORC 5321.04 (A)(4) leaves an Ohio owner responsible for keeping the plumbing fixtures that come with a unit safe and usable, so the call to us comes from them. We deal in sewers and not leases, which means the owner okays our price and then we work out a time to get in.',
     },
     {
       q: 'How do I know whether the MSD sewer or my own lateral is blocked in Madisonville?',
@@ -29,7 +29,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Madisonville',
-        body: 'Roots come first in the older half of Madisonville. They squeeze into clay and cast-iron joints and pry them wider every growing season, and pipe that age may also crack or slump shut. In the newer housing and the large apartment buildings, grease is likelier, laid down by kitchen after kitchen sharing one outlet until a busy weekend closes it. A sagging section snares solids in either half. Some backups start in the MSD main, nowhere near your property. Since each needs a different repair, the camera goes down first.',
+        body: 'Roots come first in the older half of Madisonville. They squeeze into clay and cast-iron joints and pry them wider every growing season, and pipe that age may also crack or slump shut. In the newer housing and the large apartment buildings, grease is likelier, laid down by kitchen after kitchen sharing one outlet until a busy weekend closes it. A sagging section snares solids in either half, and some backups start in the MSD main, nowhere near your property. Since each of those needs a different repair, the camera goes down first to show which one we’re facing.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Madisonville',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Fairfax homes run old, and Lower Fairfax floods. Census figures show 46.5% of the village’s houses were built before 1940, with a median of 1942. Behind those walls we still find cloth-wrapped cable, porcelain knob-and-tube, two-slot receptacles and the odd fuse box. Then there’s Little Duck Creek, which has sent water into basements more than once, soaking panels and circuits down there. An inspection here sorts out what’s safe to keep using. Every repair gets priced before anyone picks up a tool.',
+    'Homes in Fairfax run old, and Lower Fairfax floods. Census figures show 46.5% of the village’s houses were built before 1940, with a median of 1942, and behind those walls we still find cloth-wrapped cable, porcelain knob-and-tube, two-slot receptacles and the odd fuse box. On top of age there’s Little Duck Creek, which has sent water into basements more than once, soaking panels and circuits down there. An inspection here sorts out what’s safe to keep using, and every repair gets priced before anyone picks up a tool.',
   commonIntro:
     'Two things shape what we find in Fairfax: houses from before 1940, and basements that have taken on creek water:',
   localFaqs: [
     {
       q: 'Our Fairfax basement flooded. Should we have the wiring inspected?',
-      a: 'Yes, and before anything down there is switched back on. The July 2026 flash flood put water in basements across Lower Fairfax, where many panels, outlets and appliance circuits live. Leave those breakers off. We test what got wet, tell you what can be dried and kept, and price what has to come out.',
+      a: 'Yes, and before anything down there is switched back on. The July 2026 flash flood put water in basements across Lower Fairfax, where many panels, outlets and appliance circuits live, so leave those breakers off until they’re checked. We test what got wet, tell you what can be dried and kept, and price what has to come out.',
     },
     {
       q: 'I rent in Fairfax and some outlets don’t work. Who fixes it?',
@@ -27,11 +27,11 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some dead outlets aren’t a wiring problem at all. Press reset on the GFCI receptacles in the kitchen, baths, garage and on the porch; one tripped unit can cut power elsewhere. A breaker that clicked off once and has stayed on since, or a lamp outlet tied to a wall switch, doesn’t need us. Book a visit if the house still uses fuses, has two-slot outlets in most rooms, flickers on several circuits, or hasn’t had electrical work in decades and is about to sell. After creek water reaches a Fairfax basement, get it checked before restoring power.',
+        body: 'Some dead outlets aren’t a wiring problem at all. Press reset on the GFCI receptacles in the kitchen, baths, garage and on the porch, because one tripped unit can cut power elsewhere. A breaker that clicked off once and has stayed on since, or a lamp outlet tied to a wall switch, doesn’t need us. Book a visit if the house still uses fuses, has two-slot outlets in most rooms, flickers on several circuits, or hasn’t had electrical work in decades and is about to sell. And after creek water reaches a basement in Fairfax, get it checked before restoring power.',
       },
       {
         title: 'Inspection, Repair or Rewire in Fairfax?',
-        body: 'Age starts the conversation; testing finishes it. Loose terminals, a breaker that’s gone bad and kitchens without GFCI protection are repairs even in a prewar Fairfax home. A fuse box, or a panel that can’t feed central air plus a modern kitchen, calls for a panel replacement. If cloth or knob-and-tube still runs through most walls, you get a rewire figure alongside the targeted fixes and choose between them. We take care of permits and the follow-up inspection. The written findings stay with you, whoever does the work.',
+        body: 'Age starts the conversation, and testing finishes it. Loose terminals, a breaker that’s gone bad and kitchens without GFCI protection are repairs even in a prewar Fairfax home. A fuse box, or a panel that can’t feed central air plus a modern kitchen, calls for a panel replacement. If cloth or knob-and-tube still runs through most walls, you get a rewire figure alongside the targeted fixes and choose between them. Whichever you pick, we take care of permits and the follow-up inspection, and the written findings stay with you, whoever does the work.',
       },
     ],
     whyTitle: 'Why Fairfax Homeowners Call Us',

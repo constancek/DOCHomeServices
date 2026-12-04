@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'South Cumminsville is mostly owner-occupied detached houses, so the person booking the repair is usually the person paying for it. The ages swing widely. Census figures date 45.5% of homes to before 1940, where central air came later through ducts sized for a furnace, while a newer group built since 2010 may still have equipment under warranty. A pre-war house and a new build can share a street, so we read the equipment’s date first. Our technician names the fault and its price before any work.',
   emergencyParagraph:
-    'When a South Cumminsville system quits in July, older residents and infants feel the heat first. The National Weather Service counts about 21 days a year at 90 degrees or hotter around Cincinnati. Central air, heat pump and furnace blower failures here mostly get fixed the day you reach us, weekends too.',
+    'When the air conditioning quits in South Cumminsville in July, older residents and infants feel the heat first, and hot spells are common here: the National Weather Service counts about 21 days a year at 90 degrees or hotter around Cincinnati. Since a few days of waiting can mean several of those, central air, heat pump and furnace blower failures here mostly get fixed the day you reach us, weekends too.',
   commonIntro:
     'South Cumminsville houses range from before 1940 to after 2010, and the AC faults we see line up with the year the house was built:',
   localFaqs: [
@@ -46,11 +46,11 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an older South Cumminsville AC?',
-        a: 'Repair it when it is younger than about a dozen years and one part failed. Replace it when the compressor has gone on an older unit. In a pre-1940 South Cumminsville house, plan for the furnace and ducts as part of any replacement, because a new condenser can only cool as well as they let it.',
+        a: 'Repair it when it is younger than about a dozen years and one part failed. Replace it when the compressor has gone on an older unit, since that is the heart of the system. In a house in South Cumminsville built before 1940, plan for the furnace and ducts as part of any replacement, because a new condenser can only cool as well as they let it.',
       },
       {
         q: 'Why is my South Cumminsville AC blowing warm air?',
-        a: 'Start with the filter and breaker. A still outdoor fan most often means the capacitor has failed. A spinning fan with warm air at the vents points to a refrigerant leak. About 29.8% of homes here heat with electricity, and a heat pump stuck in heating mode blows warm air in August too.',
+        a: 'Start with the filter and breaker, since either one can stop the cooling. If those check out, look at the outdoor fan: a still fan most often means the capacitor has failed, while a spinning fan with warm air at the vents points to a refrigerant leak. One more cause is local. About 29.8% of homes here heat with electricity, and a heat pump stuck in heating mode blows warm air in August too.',
       },
     ],
   },

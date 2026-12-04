@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Riverside, and Where It Doesn’t',
-        body: 'For Riverside, the strongest ductless cases are pre-1940 houses, apartments a landlord wants cooled unit by unit, a room central air never got to, and any space wanting its own thermostat. Sometimes we advise against it. If a working central system leaves one room stuffy, the fix may be as small as reopening a damper, replacing a matted filter or resealing a duct joint, and we test for those before quoting. Rooms in occasional use do fine with a window unit. Where the central AC itself is dying, see AC Installation & Replacement, which may be the smarter spend. Owners get prices for each route.',
+        body: 'For Riverside, the strongest ductless cases are pre-1940 houses, apartments a landlord wants cooled unit by unit, a room central air never got to, and any space wanting its own thermostat. Sometimes we advise against it. If a working central system leaves one room stuffy, the fix may be as small as reopening a damper, replacing a matted filter or resealing a duct joint, and we test for those before quoting, while rooms in occasional use do fine with a window unit. Where the central AC itself is dying, AC Installation & Replacement may be the smarter spend, and owners get prices for each route so they can weigh them.',
       },
       {
         title: 'Choosing the Right Mini-Split in Riverside',
@@ -35,7 +35,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Riverside',
-        body: 'In Riverside, financing for ductless works for a single house or a whole building. Credit decisions are instant on approval, and nobody fines you for clearing the balance early. We lock the flat rate with you before the brackets go up, so the borrowed amount holds steady. An owner with apartments in a ten-unit building can phase installs and fund each one the same way.',
+        body: 'In Riverside, financing for ductless works for a single house or a whole building. Credit decisions are instant on approval, and nobody fines you for clearing the balance early. Because we lock the flat rate with you before the brackets go up, the amount you borrow holds steady. An owner with apartments in a ten-unit building can phase installs and fund each one the same way.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Choose Us for Mini-Split Installation',

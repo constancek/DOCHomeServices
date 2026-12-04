@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'About half the homes in Florence are rentals, and Census figures date two in three before 1980, so our outlet work splits two ways. In the 1960s and 70s houses, it’s kitchens and bedrooms living on cords. In apartments and condos, it’s a worn plug-in that won’t grip and an owner or manager who books the repair. Either way, nothing gets quoted until the outlet, its circuit and the breaker panel have been tested; you’re told when a reset was enough, and the price is settled first.',
   emergencyParagraph:
-    'In Florence, stop using an outlet that’s scorched, sparking, smoking or warm. A switch that zaps you, a fused plug and a breaker that trips again after a reset count too. Cut the circuit only if nothing nearby is wet or hot. With smoke or fire, get out and dial 911. Most of these get same-day help, weekends included.',
+    'In Florence, stop using an outlet that’s scorched, sparking, smoking or warm. The same goes for a switch that zaps you, a fused plug or a breaker that trips again after a reset. Cut the circuit at the panel only if nothing nearby is wet or hot. With smoke or fire, get out and dial 911. Most of these calls get same-day help, weekends included.',
   commonIntro: 'Florence keeps us busy with these four:',
   localFaqs: [
     {
@@ -32,7 +32,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Florence',
-        body: 'In Florence, a dead plug-in often comes back without us. Track down whichever GFCI it’s chained to, likely in a bathroom, the garage or outside, and hit reset. Open the breaker panel next and find any handle sitting crooked. Flip the wall switch by the door, too, because it may feed half that outlet. Renters can try every one of these. Putting in USB ports or a smart switch makes life easier without fixing a fault. Warmth, buzzing, scorch marks, sparks or a breaker that won’t stay on are past the point of a homeowner or tenant fix.',
+        body: 'In Florence, a dead plug-in often comes back without us. Track down whichever GFCI it’s chained to, likely in a bathroom, the garage or outside, and hit reset. If that does nothing, open the breaker panel and find any handle sitting crooked. Flip the wall switch by the door too, because it may feed half that outlet. Renters can try every one of these. Some calls are about upgrades rather than faults, and putting in USB ports or a smart switch makes life easier without fixing anything broken. Warmth, buzzing, scorch marks, sparks or a breaker that won’t stay on are another matter, because they are past the point of a homeowner or tenant fix.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Florence',

@@ -35,7 +35,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Lower Price Hill',
-        body: 'Hang a single fixture in the middle of an old back-lot garage and the walls, the far corner and anyone working at a bench all end up in shadow. A row of fixtures fixes what a stronger bulb can’t. In Lower Price Hill, where a garage might hold a tenant’s car on one side and the owner’s ladders and paint on the other, we light both halves and the door out to the yard. Seeing the floor clearly means fewer stumbles over stored gear. Most installs take a few hours, though an old feed can add time.',
+        body: 'Hang a single fixture in the middle of an old back-lot garage and the walls, the far corner and anyone working at a bench all end up in shadow. A row of fixtures fixes what a stronger bulb can’t. In Lower Price Hill, where a garage might hold a tenant’s car on one side and the owner’s ladders and paint on the other, we light both halves and the door out to the yard, and with the floor clearly lit, there are fewer stumbles over stored gear. Most installs take a few hours, though an old feed can add time.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Lower Price Hill',

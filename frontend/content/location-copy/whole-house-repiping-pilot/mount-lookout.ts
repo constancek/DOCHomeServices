@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Mount Lookout is named for the observatory that moved here in 1873, and repiping here usually means a prewar house whose galvanized has narrowed until the upstairs shower sputters. Census figures put the median year built at 1938, and nearly eight in ten homes are detached, three in four lived in by their owners. Owners planning a kitchen or bath remodel often fold the repipe in. We look over every line, and you approve a written price before work.',
+    'Mount Lookout takes its name from the observatory that moved here in 1873. Repiping here usually means a prewar house whose galvanized has narrowed inside until the upstairs shower sputters, and the numbers fit: Census figures put the median year built at 1938, nearly eight in ten homes are detached, and three in four are lived in by their owners. Owners planning a kitchen or bath remodel often fold the repipe in while the walls are open. We look over every line, and you approve a written price before work.',
   commonIntro:
     'Prewar houses on this hillside tend to show these warnings before a repipe.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const mountLookout: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers walk the whole system first, route new runs around the house as it stands, put in PEX or copper sized to it, leak-test every joint and keep each room tidy. You approve the price before work.',
+      'Licensed plumbers walk the whole system first, then route new runs around the house as it stands, put in PEX or copper sized to it and leak-test every joint, keeping each room tidy as they go. You approve the price before any of that work begins.',
     sharedFaqs: [
       {
         q: 'What signs show a house in Mount Lookout needs a repipe?',
@@ -52,7 +52,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'How is a repipe priced for a house in Mount Lookout?',
-        a: 'The price rests on the house’s size, its number of fixtures and whether you choose PEX or copper. After walking the system, we give you the estimate on paper instead of a phone guess, and nothing begins until you sign off. Financing is available.',
+        a: 'The price rests on the house’s size, its number of fixtures and whether you choose PEX or copper. After walking the system, we give you the estimate on paper instead of a phone guess, and nothing begins until you sign off, with financing available if you’d rather spread the cost.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Mount Healthy is its own small city north of Cincinnati, founded in 1817. The median house in town was built in 1956, by Census figures, and close to three in ten went up before 1940, so many panels are already crowded, and that gets sorted ahead of the spa. The tub rides on a 240-volt circuit with GFCI protection, a visible shutoff and bonding, and newer houses usually only need the run planned. We quote once your panel has been compared with the spa maker’s numbers.',
+    'Mount Healthy is its own small city north of Cincinnati, founded in 1817. The median house in town was built in 1956, by Census figures, and close to three in ten went up before 1940, so many panels are already crowded and get sorted ahead of the spa, while newer houses usually only need the run planned. In either case the tub rides on a 240-volt circuit with GFCI protection, a visible shutoff and bonding. We quote once your panel has been compared with the spa maker’s numbers.',
   commonIntro:
     'From Compton Road to the side streets off Harrison Avenue, these four start almost every spa call we take in Mount Healthy.',
   localFaqs: [

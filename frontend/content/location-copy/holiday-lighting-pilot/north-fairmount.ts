@@ -31,11 +31,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in North Fairmount',
-        body: 'A steep pitch over sloping ground on a frosty morning is the worst setup a homeowner can face, and our crew takes it instead. We brace ladders for uneven footing, anchor each attachment to ride out winter storms and stay off the roof whenever ice is on it. By NOAA normals the area sees about 100 nights a year at or below freezing, so getting on the calendar early pays off, especially once November fills. A consultation and estimate lead to a design you approve, then the install. Most homes need a single day.',
+        body: 'A steep pitch over sloping ground on a frosty morning is the worst setup a homeowner can face, and our crew takes it instead. We brace ladders for uneven footing, anchor each attachment to ride out winter storms and stay off the roof whenever ice is on it. By NOAA normals the area sees about 100 nights a year at or below freezing, so getting on the calendar early pays off, especially once November fills. A consultation and estimate lead to a design you approve, then the install itself, which takes a single day at most homes.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in North Fairmount',
-        body: 'An eave and a lit handrail on an older house can be too much for a lone outside circuit, so we split the load. Outdoor runs carry GFCI protection and weather-rated connectors. If part of the display goes dark, press the GFCI reset and check the breaker before anything else. A tired outdoor receptacle can be replaced during the same visit, with the price given first. Upkeep through the season and the January takedown are booked with the install.',
+        body: 'An eave and a lit handrail on an older house can be too much for a lone outside circuit, so we split the load, and every outdoor run carries GFCI protection and weather-rated connectors. If part of the display goes dark, press the GFCI reset and check the breaker before anything else. When the outlet itself is the weak link, a tired outdoor receptacle can be replaced during the same visit, with the price given first. Upkeep through the season and the January takedown are booked along with the install.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Holiday Lighting',

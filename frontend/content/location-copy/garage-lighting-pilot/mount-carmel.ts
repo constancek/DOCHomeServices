@@ -8,7 +8,7 @@ export const mountCarmel: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why do my garage lights struggle to come on in winter in Mount Carmel?',
-      a: 'Chances are the fixture was never rated for cold. January at CVG averages a low around 23°F, per NOAA’s 1991 to 2020 normals, and plenty of LEDs flutter or refuse to start below their rating. Swapping in a cold-rated fixture cures it. Rule out a spent bulb, the wall switch and the breaker first.',
+      a: 'Chances are the fixture was never rated for cold. January at CVG averages a low around 23°F, per NOAA’s 1991 to 2020 normals, and plenty of LEDs flutter or refuse to start below their rating. Rule out a spent bulb, the wall switch and the breaker first, and if those check out, swapping in a cold-rated fixture cures it.',
     },
     {
       q: 'Can you add tool outlets when you put lights in my garage in Mount Carmel?',
@@ -31,15 +31,15 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Mount Carmel',
-        body: 'Attached garages on 1970s houses here take well to shop-style LED bars or flush ceiling panels, with a utility fixture wherever tools come out. LEDs throw strong light while drawing less power than the bulbs they replace, and they outlast them by a wide margin, so changing lamps nearly stops. These garages swing from August heat to January frost and collect dust, so we fit sealed housings, cold-rated anywhere without heat. A tone near 4000K looks crisp. Our sequence runs from how you use the space to the existing wire, positions, mounting and testing against electrical safety standards.',
+        body: 'Attached garages on 1970s houses here take well to shop-style LED bars or flush ceiling panels, with a utility fixture wherever tools come out. LEDs throw strong light while drawing less power than the bulbs they replace, and they outlast them by a wide margin, so changing lamps nearly stops. The housings matter as much as the bulbs, since these garages swing from August heat to January frost and collect dust, so we fit sealed housings, cold-rated anywhere without heat. For color, a tone near 4000K looks crisp over a workbench. The job runs in sequence, from how you use the space to the existing wire, then positions, mounting and testing against electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in Mount Carmel',
-        body: 'That single centered fixture leaves you hunched in your own shade at the bench, and a hotter lamp in the same box only sharpens it. We scatter fixtures over the ceiling so the parking bay, the shelving and whatever corner holds the table saw or treadmill each get light of their own. Extension cords, chisels and the step up into the kitchen stop hiding, so fewer ankles turn and fewer parts roll under the car. A garage gym gets even coverage wall to wall. Most installs here wrap up inside a few hours.',
+        body: 'That single centered fixture leaves you hunched in your own shade at the bench, and a hotter lamp in the same box only sharpens it. We scatter fixtures over the ceiling so the parking bay, the shelving and whatever corner holds the table saw or treadmill each get light of their own. Extension cords, chisels and the step up into the kitchen stop hiding, so fewer ankles turn and fewer parts roll under the car, and a garage gym gets even coverage wall to wall. Spreading the light out sounds like a big job, but most installs here wrap up inside a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Carmel',
-        body: 'Out front, a sealed fixture rated for weather above the door and a motion sensor lamp by the walk make the drive far easier to manage once it’s dark. If that garage circuit already runs a chest freezer and a compressor, new lights may want a line of their own, priced before work. Clermont County Permit Central reviews electrical work for Union Township, after township zoning signs off, and we handle that filing.',
+        body: 'Out front, a sealed fixture rated for weather above the door and a motion sensor lamp by the walk make the drive far easier to manage once it’s dark. Those lights draw on the garage circuit, and if that circuit already runs a chest freezer and a compressor, they may want a line of their own, which we price before any work starts. Once the plan is set, Clermont County Permit Central reviews the electrical work for Union Township after township zoning signs off, and we handle that filing for you.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Garage Lighting',

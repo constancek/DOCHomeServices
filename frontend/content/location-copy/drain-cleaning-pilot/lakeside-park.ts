@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, most drain calls come from houses built after the war, where the sewer line runs under a yard that has had decades to grow trees. Census figures put the median home at 1964 and show close to one in five predates 1940, more than in the neighboring cities that share its ZIP. Those older houses add cast-iron stacks and basement floor drains to the mix. Nearly eight in ten homes are single houses. We locate the clog, and you approve the flat rate before work begins.',
+    'In Lakeside Park, most drain calls come from houses built after the war, where the sewer line runs under a yard that has had decades to grow trees. Census figures put the median home at 1964 and show close to one in five predates 1940, more than in the neighboring cities that share its ZIP, and those older houses add cast-iron stacks and basement floor drains to the mix in a town where nearly eight in ten homes are single houses. We locate the clog, and you approve the flat rate before work begins.',
   emergencyParagraph:
     'Sewage pushed up into a basement floor drain or a bathtub needs quick attention, because it carries germs that hit small children and people with weak immune systems hardest. Every hour, more of it works into drywall and flooring. Keep from flushing or running the washer until the line is open. Most backups are cleared the same day, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Lakeside Park',
-        body: 'Bathroom drains in these houses clog on hair and soap scum, and a tub that has drained slowly for years usually has a thick coat of it. Kitchen sinks collect grease, food and disposal waste, which is why they back up more often than any other drain. The main line carries everything to the street, and when several fixtures go slow together, that is where the clog sits. A plunger and a clean strainer are fine first steps on a single sink. Clearing the line properly restores full flow, takes out the buildup that causes smells and costs less than a cleanup after a full blockage.',
+        body: 'Bathroom drains in these houses clog on hair and soap scum, and a tub that has drained slowly for years usually has a thick coat of it. Kitchen sinks collect grease, food and disposal waste, which is why they back up more often than any other drain. The main line carries everything to the street, and when several fixtures go slow together, that is where the clog sits. On a single sink, a plunger and a clean strainer are fine first steps. When those don’t do it, clearing the line properly restores full flow, takes out the buildup that causes smells and costs less than a cleanup after a full blockage.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Lakeside Park',
-        body: 'Picking a tool waits until we know the cause, and the camera rides down whenever a stoppage sits deep or keeps returning. A snake cuts through a blockage at one spot. Hydro jetting uses high-pressure water to wash grease and old buildup off the pipe walls, and it is what we use on main lines that clog again. In sewer lines this age, roots or a sag in the pipe are both possible, and the camera shows which one you have. A broken section is a repair. We finish by running water through each drain we cleared and suggesting a yearly cleaning.',
+        body: 'Picking a tool waits until we know the cause, and the camera rides down whenever a stoppage sits deep or keeps returning. A snake cuts through a blockage at one spot. Hydro jetting uses high-pressure water to wash grease and old buildup off the pipe walls, and it is what we use on main lines that clog again. In sewer lines this age, roots or a sag in the pipe are both possible, and the camera shows which one you have. If it shows a broken section instead, cleaning won’t fix it, and that becomes a repair. We finish by running water through each drain we cleared and suggesting a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Lakeside Park',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'Glendale was laid out beside the railroad in 1851, and just over half its houses still date from 1939 or earlier, according to Census figures. Behind the plaster of an Italianate or Second Empire house there may be knob-and-tube or cloth-sheathed wire, ungrounded, often spliced into newer runs by owners decades apart. Postwar houses in the village mostly lack circuits. We trace and test each circuit before recommending a thing, say so if the wiring is healthy, and write scope and flat price out before opening any plaster.',
+    'Glendale was laid out beside the railroad in 1851, and just over half its houses still date from 1939 or earlier, according to Census figures. Behind the plaster of an Italianate or Second Empire house there may be knob-and-tube or cloth-sheathed wire, ungrounded, often spliced into newer runs by owners decades apart. The postwar houses in the village raise a different issue, since they mostly lack circuits. We trace and test each circuit before recommending a thing, say so if the wiring is healthy, and write scope and flat price out before opening any plaster.',
   commonIntro:
     'In the nineteenth-century houses and later homes of Glendale, wiring that needs replacing usually announces itself like this:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Glendale',
-        body: 'Test readings, never the cornerstone date, set the scope. A handful of tired runs, new kitchen lines, one parlor, or ungrounded receptacles exchanged for grounded ones count as partial work. If knob-and-tube or first-generation wire threads through most of the house, a whole-home figure sits beside the partial, with modern breakers, evened loads and a larger panel where the present one can’t host more. You make the call. First press reset on any GFCI near a sink or downstairs, as one can silence others, and keep in mind that a fuse box over healthy wire might just want a new panel.',
+        body: 'Test readings, never the cornerstone date, set the scope. A handful of tired runs, new kitchen lines, one parlor, or ungrounded receptacles exchanged for grounded ones count as partial work. If knob-and-tube or first-generation wire threads through most of the house, a whole-home figure sits beside the partial, with modern breakers, evened loads and a larger panel where the present one can’t host more. You make the call. Before booking, press reset on any GFCI near a sink or downstairs, as one can silence others and make a working circuit look dead. Keep in mind too that a fuse box over healthy wire might just want a new panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Glendale',
-        body: 'Households nearly always stay put while we rewire in Glendale. One room is completed before the next is opened, any outage gets flagged in advance, and the written scope pins down each plaster cut. Permit and final inspection are our job, and exterior changes get cleared with the village first. Should a new service go in, the electric utility owns the meter and service line.',
+        body: 'Households nearly always stay put while we rewire in Glendale. We finish one room before opening the next, flag any outage in advance, and pin down each plaster cut in the written scope, so you know exactly where the walls will be opened. The permit and final inspection are our job, and any exterior change gets cleared with the village before we make it. Should a new service go in, the electric utility owns the meter and service line, so that piece is coordinated with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Home Rewiring',

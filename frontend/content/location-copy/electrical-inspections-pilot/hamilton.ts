@@ -31,7 +31,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Not every dead outlet in Hamilton is a wiring problem. In older houses that had GFCIs added later, one of them in the kitchen, a bath, the basement or outdoors may be feeding outlets two rooms away; find it and reset. A breaker that trips once and then holds was just overloaded. Call us when the house still runs on two-prong outlets, a fuse box is in the basement, cords run along walls as wiring, or flicker shows on more than one circuit. Buying or listing an old Hamilton house, or adding a charger or heat pump, is a good reason too.',
+        body: 'Not every dead outlet in Hamilton is a wiring problem. In older houses that had GFCIs added later, one of them in the kitchen, a bath, the basement or outdoors may be feeding outlets two rooms away; find it and reset. A breaker that trips once and then holds was just overloaded. Call us when the house still runs on two-prong outlets, a fuse box is in the basement, cords run along walls as wiring, or flicker shows on more than one circuit. Buying or listing an old house in Hamilton, or adding a charger or heat pump, is a good reason too.',
       },
       {
         title: 'Inspection, Repair or Rewire in Hamilton?',
@@ -40,7 +40,7 @@ export const hamilton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Hamilton Homeowners and Landlords Call Us',
     whyParagraph:
-      'Old houses and a big rental market mean we work for Hamilton owners and landlords alike. Each technician holds a license and insurance and has passed a background check and drug test, and the flat price comes first.',
+      'Old houses and a big rental market mean we work for owners and landlords in Hamilton alike. Each technician holds a license and insurance and has passed a background check and drug test, and the flat price comes first.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Hamilton?',
@@ -48,7 +48,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'What does a Hamilton electrical inspection cover?',
-        a: 'At the panel, every breaker or fuse and the grounding and bonding. Through the house, outlets with their GFCI and AFCI protection, any wiring exposed in the basement or attic, and smoke alarm power. In older Hamilton houses we also trace where knob-and-tube is still live.',
+        a: 'At the panel, we check every breaker or fuse and the grounding and bonding. Through the house, we test outlets with their GFCI and AFCI protection, look at any wiring exposed in the basement or attic, and confirm smoke alarm power. In older houses in Hamilton we also trace where knob-and-tube is still live.',
       },
       {
         q: 'Do I have to hire you to fix what the report finds?',

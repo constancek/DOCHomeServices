@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Nearly half the houses in Fairfax, 46.5% by Census figures, were built before 1940, and 77.2% of homes heat with gas. The usual job here: a gas furnace down in the basement, probably the house’s second or third, its flue running into an old masonry chimney. That flue, the chimney joint and the heat exchanger get the longest look, after the filter and blower. You agree to the price before anything starts, and a furnace that needs nothing is left alone.',
+    'Nearly half the houses in Fairfax, 46.5% by Census figures, were built before 1940, and 77.2% of homes heat with gas. The usual job here is a gas furnace down in the basement, probably the house’s second or third, with its flue running into an old masonry chimney. After the filter and blower, that flue, the chimney joint and the heat exchanger get the longest look, since that is where a newer furnace meets an old house. You agree to the price before anything starts, and a furnace that needs nothing is left alone.',
   commonIntro:
     'Older gas furnaces in pre-war basements make up most of our fall work in Fairfax. Owners tend to book after noticing:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Fairfax',
-        body: 'In pre-war houses around Fairfax, the furnace sits deep in the basement, often beside the old chimney, and that venting is where we spend extra time: flue pipe joints, the spot where it enters the brick, and whether the draft pulls. Before that come the basics. The filter is changed if dirty. The blower wheel is cleaned and the motor checked. Thermostat, wiring and the limit switch, flame sensor and pressure switch are each tested. The burners fire while we watch the igniter and flame, and the heat exchanger gets a crack inspection. One full heating cycle ends the visit, which runs about an hour. Repairs need your yes first.',
+        body: 'In pre-war houses around Fairfax, the furnace sits deep in the basement, often beside the old chimney, and that venting is where we spend extra time: flue pipe joints, the spot where it enters the brick, and whether the draft pulls. The basics come before that. We change the filter if it’s dirty, clean the blower wheel and check the motor, then test the thermostat, wiring, limit switch, flame sensor and pressure switch one by one. The burners fire while we watch the igniter and flame, and the heat exchanger gets a crack inspection. One full heating cycle ends the visit, which runs about an hour, and any repair needs your yes first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Book Furnace Maintenance With Us',
     whyParagraph:
-      'A pre-war basement with a brick chimney beside the furnace is normal work for us in Fairfax. Each technician holds a license and insurance and passed drug and background screening. No overtime; you sign off on a flat price first.',
+      'A pre-war basement with a brick chimney beside the furnace is normal work for us in Fairfax. Each technician holds a license and insurance and has passed drug and background screening, and there’s no overtime charge: you sign off on a flat price first.',
     sharedFaqs: [
       {
         q: 'How do you price a furnace tune-up in Fairfax?',
@@ -48,7 +48,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'When is the best time to book furnace maintenance?',
-        a: 'Annually, and in autumn. The National Weather Service puts the normal first freeze close to October 25, so we suggest booking ahead of that date, while a slow repair costs you nothing but a cool afternoon.',
+        a: 'Annually, and in the fall. The National Weather Service puts the normal first freeze close to October 25, so we suggest booking ahead of that date, while a slow repair costs you nothing but a cool afternoon.',
       },
       {
         q: 'Is there furnace maintenance I can do on my own?',

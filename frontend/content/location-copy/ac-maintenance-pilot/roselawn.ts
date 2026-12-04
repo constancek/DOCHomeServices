@@ -31,16 +31,16 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Roselawn get real value when units have no history, when a building has just changed hands, when a closet air handler drips, or when a system has started buzzing or cooling some rooms and not others. A unit we went through in the past year that behaves normally gets nothing from another visit. An AC that won’t cool or has iced lines is an AC Repair call. If we’ve already said a unit is worn out, the money does more toward AC Installation & Replacement. Window units are outside our work. One visit a year is the usual advice.',
+        body: 'Owners in Roselawn get real value from a maintenance visit when units have no history, when a building has just changed hands, when a closet air handler drips, or when a system has started buzzing or cooling some rooms and not others. One visit a year is the usual advice, so a unit we went through in the past year that behaves normally gets nothing from another. An AC that won’t cool or has iced lines is an AC Repair call instead, and if we’ve already said a unit is worn out, the money does more toward AC Installation & Replacement. Window units are outside our work.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Roselawn',
-        body: 'Many apartments in Roselawn heat electrically, so heat pumps sit beside the more common gas furnaces with central air. Because a heat pump handles winter too, it needs the spring visit plus a fall one, where we test the reversing valve and defrost controls. A plain air conditioner beside a gas furnace only works in summer, so spring alone covers it. Ductless heads get their screens washed.',
+        body: 'Many apartments in Roselawn heat electrically, so heat pumps sit beside the more common gas furnaces with central air. Because a heat pump handles winter too, it needs the spring visit plus a fall one, where we test the reversing valve and defrost controls. A plain air conditioner beside a gas furnace only works in summer, so spring alone covers it. Any ductless heads in the building get their screens washed during the same visit.',
       },
     ],
     whyTitle: 'Why Landlords in Roselawn Book AC Maintenance With Us',
     whyParagraph:
-      'Most of our spring work in Roselawn is multi-unit buildings, done in one trip with a written sheet. Licensed and insured technicians, background checks and drug tests on every employee, and a flat price before work.',
+      'Most of our spring work in Roselawn is multi-unit buildings, done in one trip with a written sheet. Our technicians are licensed and insured, every employee passes background checks and drug tests, and you get a flat price before work.',
     sharedFaqs: [
       {
         q: 'What sets the price of AC maintenance in Roselawn?',
@@ -48,7 +48,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'When is the best time to book an AC tune-up?',
-        a: 'Spring, before the first hot spell, once a year. The schedule has room then, and anything we find can be fixed before tenants need cooling. Heat pumps come back for a second look in the fall.',
+        a: 'Spring, before the first hot spell, once a year. The schedule has room then, and anything we find can be fixed before tenants need cooling. Heat pumps also carry the heating load, so they come back for a second look in the fall.',
       },
       {
         q: 'What AC upkeep can I do without a technician?',

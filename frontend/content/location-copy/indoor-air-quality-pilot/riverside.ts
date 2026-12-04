@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside is mostly renters and mostly apartments. Census figures count 326 of 533 occupied homes as rented, and 199 units sit in buildings of ten or more, so the equipment decision usually belongs to an owner or manager. The 142 houses from before 1940 tend to be drafty, with basements prone to damp. In the 1970s blocks, smells can drift between neighbouring units. We test first, quote a flat price per fix once the readings are in, and tell you if a fresh filter will do.',
+    'Riverside is mostly renters and mostly apartments. Census figures count 326 of 533 occupied homes as rented, and 199 units sit in buildings of ten or more, so the equipment decision usually belongs to an owner or manager. The 142 houses from before 1940 tend to be drafty, with basements prone to damp, while in the 1970s blocks smells can drift between neighboring units. We test first, quote a flat price per fix once the readings are in, and tell you if a fresh filter will do.',
   commonIntro:
     'For tenants, owners and managers along River Road in Riverside, these are the usual reasons we get called:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'Should we have the air tested after the river floods a basement in Riverside?',
-      a: 'Yes, once the water is gone and the space has dried out. The National Weather Service says a major flood covers most property between Route 50 and the river downstream of the city. Don’t run a furnace that sat in flood water until it’s been checked, and send visible mold growth to Mold Prevention & Remediation.',
+      a: 'Yes, once the water is gone and the space has dried out. Flooding is a real prospect here, since the National Weather Service says a major flood covers most property between Route 50 and the river downstream of the city. In the meantime, don’t run a furnace that sat in flood water before it’s been checked, and if mold is already growing where you can see it, send that to Mold Prevention & Remediation.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Owners get real value from equipment in a river house whose basement stays wet, in an apartment where a tenant has asthma or allergies, in units where a neighbour’s smoke drifts through, or wherever dust settles again by the next morning. They get little from it when the real culprit is a clogged filter, which costs almost nothing to replace. A single stuffy bedroom may only need a portable unit. Mold under a leaking roof or pipe calls for that repair first. Tenants can help by running bath and kitchen fans, leaving vents uncovered and telling management when a filter looks grey.',
+        body: 'Owners get real value from equipment in a river house whose basement stays wet, in an apartment where a tenant has asthma or allergies, in units where a neighbor’s smoke drifts through, or wherever dust settles again by the next morning. They get little from it when the real culprit is a clogged filter, which costs almost nothing to replace, and a single stuffy bedroom may only need a portable unit. Where mold is growing under a leaking roof or pipe, that repair has to come first. Tenants can help between visits by running bath and kitchen fans, leaving vents uncovered and telling management when a filter looks gray.',
       },
       {
         title: 'Humidity and Filtration for Homes in Riverside',
-        body: 'Riverfront summers bring thick, damp air that soaks into basements and ground-floor units, and heated winters pull it right back out. A dehumidifier on the system keeps a basement near the river from feeding mold and mildew. A humidifier answers the dry heating season. A whole-home purifier or media filter cleans every room the ducts serve, clearing lingering odors and pet dander.',
+        body: 'Riverfront summers bring thick, damp air that soaks into basements and ground-floor units, and heated winters pull it right back out, so the house swings between too wet and too dry. A dehumidifier on the system keeps a basement near the river from feeding mold and mildew, while a humidifier answers the dry heating season. Alongside either one, a whole-home purifier or media filter cleans every room the ducts serve, clearing lingering odors and pet dander.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We know the damp river basements and the older apartment buildings found in Riverside. Licensed and insured technicians, every employee background-checked and drug-tested, and upfront flat-rate pricing approved before work starts.',
+      'We know the damp river basements and the older apartment buildings found in Riverside, and the people we send into them are licensed and insured technicians, every one background-checked and drug-tested. Pricing is upfront and flat-rate, approved before work starts.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality service cost in Riverside?',
@@ -52,7 +52,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'How often should the filter be changed in a rental?',
-        a: 'When it looks dirty, which means checking it rather than trusting a date. A unit with pets or a system running through long summers and winters clogs faster. In most rentals the landlord or manager owns that job, so tenants should report a grey, dusty filter instead of waiting.',
+        a: 'When it looks dirty, which means checking it rather than trusting a date. A unit with pets or a system running through long summers and winters clogs faster. In most rentals the landlord or manager owns that job, so tenants should report a gray, dusty filter instead of waiting.',
       },
     ],
   },

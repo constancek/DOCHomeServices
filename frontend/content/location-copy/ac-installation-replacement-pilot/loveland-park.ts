@@ -33,7 +33,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Loveland Park',
-        body: 'Every house soaks up a different amount of heat over a Cincinnati summer, so we calculate yours and size from that, not from the last installer’s pick. Oversizing makes a system run in brief bursts, chill some rooms and miss others, and leave the air muggy. Leaky or undersized duct runs get found and fixed first. The condenser is matched to the coil and the furnace or air handler indoors. With electricity heating so many homes in Loveland Park, a heat pump is worth one honest look. On the narrow old lots, the pad spot gets planned early, and the old equipment leaves with us.',
+        body: 'Every house soaks up a different amount of heat over a Cincinnati summer, so we calculate yours and size from that, not from the last installer’s pick. Oversizing makes a system run in brief bursts, chill some rooms and miss others, and leave the air muggy. The ducts matter as much as the unit, so leaky or undersized runs get found and fixed first, and the condenser is matched to the coil and the furnace or air handler indoors. With electricity heating so many homes in Loveland Park, a heat pump is worth one honest look. On the narrow old lots, the pad spot gets planned early, and when the job is done the old equipment leaves with us.',
       },
       {
         title: 'Financing a New AC in Loveland Park',
@@ -42,11 +42,11 @@ export const lovelandPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for AC Installation',
     whyParagraph:
-      'Duct-free cottages by the Little Miami and newer houses alike land on our schedule in Loveland Park. Our technicians are licensed and insured, you approve one flat price first, and we make it right or you don’t pay.',
+      'Duct-free cottages by the Little Miami and newer houses alike land on our schedule in Loveland Park, and both get the same standards. Our technicians are licensed and insured, you approve one flat price first, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a new AC cost in Loveland Park?',
-        a: 'The house decides more than the equipment does. Capacity, the type of system, the condition of any ducts, electrical work and how easily we can reach both units all feed the flat price you see before work. Adding cooling to a cottage with no ducts costs more than a swap. Financing is available.',
+        a: 'The house decides more than the equipment does. Capacity, the type of system, the condition of any ducts, electrical work and how easily we can reach both units all feed the flat price you see before work, which is why adding cooling to a cottage with no ducts costs more than a swap. Whatever the figure, financing is available.',
       },
       {
         q: 'Is it better to repair or replace an AC in Loveland Park?',

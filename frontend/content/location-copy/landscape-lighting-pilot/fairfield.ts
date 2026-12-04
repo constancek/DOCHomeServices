@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Fairfield',
-        body: 'The flat price for fixtures, cable and transformer comes first. Almost every yard here runs on a 12-volt transformer hung on a GFCI outdoor outlet, well above where plowed snow lands. House-current lamps or a new circuit generally call for a permit, and the city Building & Zoning Division on Pleasant Avenue issues electrical permits and registers the contractors; we take care of it where needed. Joints are sealed and buried.',
+        body: 'You get the flat price for fixtures, cable and transformer before anything else. Almost every yard here runs on a 12-volt transformer hung on a GFCI outdoor outlet, mounted well above where plowed snow lands, and the joints along the cable are sealed and buried. House-current lamps or a new circuit generally call for a permit, and the city Building & Zoning Division on Pleasant Avenue issues electrical permits and registers the contractors; we take care of that where needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Landscape Lighting',

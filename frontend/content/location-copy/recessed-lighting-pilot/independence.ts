@@ -27,15 +27,15 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Independence',
-        body: 'Builders here often lit an open kitchen with one fixture over the table, so dinner prep happens in your own shadow. For an existing light that quits, swap the bulb, test the switch and breaker, and confirm the dimmer is LED-compatible. A new plan starts from the island, the counters and the path between them. Rows set wide apart throw dark patches across the floor; packed tight, they flood everything and the room loses depth. Our sequence is reviewing the ceiling and room, placement, housing selection, wiring, mounting and a brightness check, and we tell you how many fixtures suit the space.',
+        body: 'Builders here often lit an open kitchen with one fixture over the table, so dinner prep happens in your own shadow. If an existing light simply quits, swap the bulb, test the switch and breaker, and confirm the dimmer is LED-compatible. A new plan starts from the island, the counters and the path between them, and spacing is where it works or fails: rows set wide apart throw dark patches across the floor, while rows packed tight flood everything and the room loses depth. We review the ceiling and room, then work through placement, housing selection, wiring, mounting and a brightness check, and we tell you how many fixtures suit the space.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Independence',
-        body: 'Most top floors in Independence have an attic overhead with a thick layer of insulation, so each housing it touches needs an IC rating. A bonus room over an attached garage usually means the garage ceiling is fire-rated, and we won’t open that drywall without a way to keep its protection. Fresh lights normally get their own circuit or, at the least, a check of the load already on the one they join. We steer clear of existing cable in the joist bays. Finished ceilings get small, careful access holes. We pull the permit where one is needed.',
+        body: 'Most top floors in Independence have an attic overhead with a thick layer of insulation, so each housing it touches needs an IC rating. A bonus room over an attached garage usually means the garage ceiling is fire-rated, and we won’t open that drywall without a way to keep its protection. Fresh lights normally get their own circuit or, at the least, a check of the load already on the one they join. While running that cable we steer clear of existing wiring in the joist bays, and finished ceilings get small, careful access holes. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Independence',
-        body: 'LED cans fit how families here use their houses. The island and counters get flat, even light for homework and cooking alike. A finished basement feels open instead of cave-like, with nothing dangling from a low ceiling. Upstairs baths take a damp-listed trim over the tub. Down a long stair or upstairs hall, shadows disappear, and the LEDs themselves seldom need replacing.',
+        body: 'LED cans fit how families here use their houses. The island and counters get flat, even light for homework and cooking alike, and a finished basement feels open instead of cave-like, with nothing dangling from a low ceiling. Upstairs baths take a damp-listed trim over the tub. Down a long stair or upstairs hall, the cans clear away shadows, and the LEDs themselves seldom need replacing.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Recessed Lighting',

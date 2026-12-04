@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'Off Buttermilk Pike in Crescent Springs, holiday lighting serves the houses, the townhouses and their owners, plus associations caring for shared buildings. Much of the housing is fairly new, and a big share sits in apartment and condo buildings. Houses lean toward broad gabled roofs, tall fronts, mulched beds and young trees, which rise well past a family ladder. Renters and condo owners need a yes first. We tour the property, check the exterior receptacles and their circuits, and quote the design before anybody climbs.',
+    'Off Buttermilk Pike in Crescent Springs, holiday lighting serves the houses, the townhouses and their owners, plus associations caring for shared buildings. Much of the housing is fairly new, and a big share sits in apartment and condo buildings. Houses lean toward broad gabled roofs, tall fronts, mulched beds and young trees, which rise well past a family ladder. With so many homes in shared buildings, renters and condo owners need a yes from the owner or board first. Then we tour the property, check the exterior receptacles and their circuits, and quote the design before anybody climbs.',
   commonIntro:
     'Tall gables on newer houses bring most of our holiday calls in this Kenton County city, along with townhouse and condo owners.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Crescent Springs',
-        body: 'Newer houses in Crescent Springs often stack gables at differing heights, and good design knits them into one silhouette. We chase each peak and eave, frame the windows and the tall entry, wrap young trees, light the shrubs in mulched beds and set a wreath and garland on the door. On a condo or townhouse building, every unit can match. Choose white, color or a blend, plus whatever deserves the spotlight. Runs stay level with even gaps, and we use commercial-grade sets, since retail strands have a habit of fading by mid-winter.',
+        body: 'Newer houses in Crescent Springs often stack gables at differing heights, and good design knits them into one silhouette. We chase each peak and eave, frame the windows and the tall entry, wrap young trees, light the shrubs in mulched beds and set a wreath and garland on the door. On a condo or townhouse building, every unit can match. The color call is yours, white, color or a blend, along with whatever deserves the spotlight. On the install side, runs stay level with even gaps, and we use commercial-grade sets, since retail strands have a habit of fading by mid-winter.',
       },
       {
         title: 'Safe Holiday Light Installation in Crescent Springs',
@@ -35,12 +35,12 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Crescent Springs',
-        body: 'Light up a cluster of gables and the outlet by the garage may give up, so the draw goes onto more than one circuit, each outside run hides behind a GFCI and every connector is rated for wet weather. Should that GFCI click off, hit its reset and peek at the breaker. Retire any set with a split socket. Our crew tends the display until the holidays end, and your takedown day is chosen when you first book.',
+        body: 'Light up a cluster of gables and the outlet by the garage may give up, so we spread the draw across more than one circuit, put each outside run behind a GFCI and use connectors rated for wet weather. Should that GFCI click off anyway, hit its reset and peek at the breaker, and retire any set with a split socket. Our crew tends the display until the holidays end, and your takedown day is chosen when you first book.',
       },
     ],
     whyTitle: 'Why Homeowners in Crescent Springs Choose Us for Holiday Lighting',
     whyParagraph:
-      'Crews here are licensed and insured. They shape each design to the gables in front of them, anchor commercial-grade sets so wind can’t lift them and divide the draw between circuits. Your flat quote arrives first, removal date with it.',
+      'Our crews here are licensed and insured, and they shape each design to the gables in front of them. They anchor commercial-grade sets so wind can’t lift them and divide the draw between circuits. Your flat quote arrives first, with the removal date written on it.',
     sharedFaqs: [
       {
         q: 'What does holiday lighting cost in Crescent Springs?',

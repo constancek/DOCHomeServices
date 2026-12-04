@@ -31,11 +31,11 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in East Price Hill',
-        body: 'Cold-weather ladder work on a hillside is the dangerous bit of holiday lighting, and our crew takes it on so your family doesn’t. We start with a consultation and an estimate, agree the design, then install, and most homes are a single day. Attachments are fixed firmly enough to hold through winter storms and winter gusts. NOAA puts the January low at about 23°F, and ice on the shingles ends roof work, which is why the calendar fills from November. Call early for your pick of dates.',
+        body: 'Cold-weather ladder work on a hillside is the dangerous bit of holiday lighting, and our crew takes it on so your family doesn’t. We start with a consultation and an estimate, agree the design, then install, and most homes are done in a single day. Attachments are fixed firmly enough to hold through winter storms and gusts. Weather also sets the schedule, since NOAA puts the January low at about 23°F and ice on the shingles ends roof work, which is why the calendar fills from November. Call early if you want your pick of dates.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in East Price Hill',
-        body: 'In a two-family, the front receptacle can sit on either unit’s circuit, so we trace each one before planning the load. The display is divided across circuits so nothing trips, each outdoor run carries GFCI protection, and the joints are weather-rated. A plug that feels warm should be unplugged right away. We handle fixes during the season, and removal is booked alongside the install.',
+        body: 'In a two-family, the front receptacle can sit on either unit’s circuit, so we trace each one before planning the load. The display is then divided across circuits so nothing trips, each outdoor run carries GFCI protection, and the joints are weather-rated. Even so, a plug that feels warm should be unplugged right away. We handle fixes during the season, and removal is booked alongside the install so the lights come down without another call.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in East Price Hill Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'How far in advance do I need to book holiday lights in East Price Hill?',
-        a: 'As far as you can manage. The calendar fills from November, and icy roofs make the climbing riskier for everyone. Most homes are a single day. The January removal is written down when you book, so there’s no second call to make.',
+        a: 'As far as you can manage, since the calendar fills from November and icy roofs make the climbing riskier for everyone. Most homes in East Price Hill take a single day, and the January removal is written down when you book, so there’s no second call to make.',
       },
       {
         q: 'Why have a crew put up holiday lights in East Price Hill?',

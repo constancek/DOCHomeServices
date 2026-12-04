@@ -35,7 +35,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Greenhills',
-        body: 'Lots of fixtures in the older units still screw in bulbs that waste power as heat. LED fixtures run on less electricity and keep going much longer, which suits a stair or hall light left on all evening and a kitchen busy from breakfast through the late dishes. In a townhome, fewer bulb changes means fewer climbs up a ladder perched over the stairs. We pick fixtures that fit each room.',
+        body: 'Lots of fixtures in the older units still screw in bulbs that waste power as heat. LED fixtures run on less electricity and keep going much longer, which suits a stair or hall light left on all evening and a kitchen busy from breakfast through the late dishes. In a townhome, fewer bulb changes also means fewer climbs up a ladder perched over the stairs. When we make the swap, we pick an LED fixture that fits each room rather than one style for the whole unit.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for Indoor Lighting',

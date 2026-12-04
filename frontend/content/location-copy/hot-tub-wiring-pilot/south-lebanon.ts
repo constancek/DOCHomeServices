@@ -35,7 +35,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in South Lebanon',
-        body: 'In the newer parts of South Lebanon, spas often go well out on a long lot, so the conduit run is the main outdoor job. We bury it properly, use fittings and a cutoff box rated for weather, and keep moisture out through wet springs and hard freezes. The box sits where the tub is in view but beyond reach, the frame and rails are bonded, and the inspector sees it all. Near the river, keep flooded equipment switched off.',
+        body: 'In the newer parts of South Lebanon, spas often go well out on a long lot, so the conduit run is the main outdoor job. We bury it properly, use fittings and a cutoff box rated for weather, and keep moisture out through wet springs and hard freezes. The box sits where the tub is in view but beyond reach, the frame and rails are bonded, and the inspector sees it all. Standing water is the one thing that wiring can’t take, so near the river, keep any flooded equipment switched off.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Hot Tub Wiring',

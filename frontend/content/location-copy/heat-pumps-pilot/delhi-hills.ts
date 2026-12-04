@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills splits almost evenly on heating fuel, so we see plenty of all-electric heat pump homes alongside gas furnaces. Census figures show 48.5% of homes heat with electricity and 48.1% with gas, and the electric count also takes in electric furnaces and baseboard. Nearly every home is a single-family house, most built between 1960 and 1979, which means the heat pump is often a replacement on ducts and line sets from decades ago. We check both units, find the fault and quote it before starting.',
   emergencyParagraph:
-    'Delhi Hills gets the same winters as CVG, where NOAA normals record roughly 100 freezing nights a year. In a house with no gas line, a dead heat pump plus failed backup strips leaves no heat source at all. That lands hardest on infants, grandparents and anyone who is unwell. Most calls get a same-day visit, Saturdays and Sundays too.',
+    'Delhi Hills gets the same winters as CVG, where NOAA normals record roughly 100 freezing nights a year, and in a house with no gas line, a dead heat pump plus failed backup strips leaves no heat source at all on those nights. That lands hardest on infants, grandparents and anyone who is unwell, so most calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'Delhi Hills heat pump calls mostly come from 1960s and 1970s houses on the bluff, many of them heated by electricity alone. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A few no-heat problems need nothing from us. Put the thermostat on heat; cool or off won’t warm anything. Swap a filter that has gone grey. Look at the panel for the outdoor unit breaker and the air handler breaker, since a heat pump has both. Pull back drifted snow or leaves from the outdoor unit. Steam, a dusting of frost and the fan stopping briefly all happen in a defrost cycle. If that clears it up, save the call. Call us when the ice stays, auxiliary heat runs constantly, or the outdoor fan grinds. We diagnose, explain, price for your approval and test.',
+        body: 'A few no-heat problems need nothing from us. Put the thermostat on heat, because cool or off won’t warm anything, and swap a filter that has gone gray. Look at the panel for the outdoor unit breaker and the air handler breaker, since a heat pump has both, and pull back drifted snow or leaves from the outdoor unit. Steam, a dusting of frost and the fan stopping briefly all happen in a defrost cycle and aren’t a fault. If that clears it up, save the call. Call us when the ice stays, auxiliary heat runs constantly, or the outdoor fan grinds, and we diagnose, explain, price for your approval and test.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Delhi Hills?',
-        body: 'Check the heat pump’s age before the house’s. Plenty of Delhi Hills homes from 1972 now carry an outdoor unit only a few years old, and if its capacitor or defrost board fails, we fix it. Refrigerant leaks and compressor failures are the tougher calls; on an older system you get a repair figure and a replacement figure together. All-electric homes give an early warning on the electric bill, which jumps in an ordinary January once the backup strips take over the heating. Financing is available.',
+        body: 'Check the heat pump’s age before the house’s. Plenty of homes in Delhi Hills from 1972 now carry an outdoor unit only a few years old, and if its capacitor or defrost board fails, we fix it. Refrigerant leaks and compressor failures are the tougher calls, so on an older system you get a repair figure and a replacement figure together, with financing available if you replace. All-electric homes give an early warning on the electric bill, which jumps in an ordinary January once the backup strips take over the heating.',
       },
     ],
     whyTitle: 'Why Delhi Hills Homeowners Call Us',

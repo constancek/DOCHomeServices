@@ -14,7 +14,7 @@ export const newport: LocationServiceCopy = {
     },
     {
       q: 'The radiators in my Newport apartment are cold. Who do I call?',
-      a: 'Tell your landlord or building manager first, in writing, because a central boiler belongs to the owner and they book the repair. Before you do, bleed any radiator that is cold at the top. We fix boilers, not leases, and we work with Newport owners on shared systems.',
+      a: 'Tell your landlord or building manager first, in writing, because a central boiler belongs to the owner and they book the repair. Before you do, bleed any radiator that is cold at the top. We fix boilers, not leases, and we work with building owners in Newport on shared systems.',
     },
   ],
   overrides: {
@@ -42,15 +42,15 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in Newport?',
-        a: 'The fault sets the price. Bleeding a radiator or clearing a lockout is a short visit; a new circulator pump or a leaking section is more. We find the cause, quote a flat rate and wait for your yes before any work begins. There are no overtime fees.',
+        a: 'The fault sets the price. Bleeding a radiator or clearing a lockout is a short visit, while a new circulator pump or a leaking section is more. We find the cause, quote a flat rate and wait for your yes before any work begins, and the rate you approve carries no overtime fees.',
       },
       {
         q: 'Is it worth repairing my Newport boiler?',
-        a: 'Usually, if the vessel is sound. Pumps, valves and controls wear out around a vessel that can keep going. If the heat exchanger or a section leaks, or you are calling us every winter, we show the replacement price beside the repair. Financing is available.',
+        a: 'Usually, if the vessel is sound, because pumps, valves and controls wear out around a vessel that can keep going. If the heat exchanger or a section leaks, or you are calling us every winter, we show the replacement price beside the repair, and financing is available if replacement wins.',
       },
       {
         q: 'Why are only some radiators cold in my Newport house?',
-        a: 'Air rises to the top floors first, so upstairs radiators go cold before the rest. Bleed them, then check the pressure. If one floor still has no heat, a zone valve or the circulator pump is the likely cause, and that is a job for us.',
+        a: 'Air in the system rises to the top floors first, which is why the upstairs radiators go cold before the rest of the house. Bleed those radiators to let the trapped air out, and then check the pressure gauge on the boiler. If one floor still has no heat after the air is gone and the pressure looks right, a zone valve or the circulator pump is the likely cause, and that is a job for us.',
       },
     ],
   },

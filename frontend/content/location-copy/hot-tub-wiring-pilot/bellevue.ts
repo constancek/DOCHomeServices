@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue sits across the Ohio from Mount Adams, and its housing is some of the oldest around. Census figures show the median house dates to 1939 or earlier, and most are owner-occupied. When a panel has been in service that long, there’s rarely a slot going spare, let alone room for a heater and pumps. We deal with that first. Next comes a spa circuit in conduit with GFCI protection, a cutoff by the tub and a bonding wire. The price is fixed on paper before any digging.',
+    'Bellevue sits across the Ohio from Mount Adams, and its housing is some of the oldest around. Census figures show the median house dates to 1939 or earlier, and most are owner-occupied. When a panel has been in service that long, there’s rarely a slot going spare, let alone room for a heater and pumps, so we deal with the panel first. Once it can carry the load, we run a spa circuit in conduit with GFCI protection, set a cutoff by the tub and add a bonding wire. The price is fixed on paper before any digging.',
   commonIntro:
     'From the side streets off Fairfield Avenue to the blocks near the river, these are the signs that call for spa wiring.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Bellevue',
-        body: 'Spa hookups are where we draw a firm line with DIY, whatever your skill. The work reaches from the bus bars in the panel out to a GFCI-protected 240-volt run, a cutoff by the tub, the grounding and a bonding wire, and it finishes with an inspector’s review. Water a hand’s width from that much current is why. Mistakes leave you with breakers that won’t hold, heaters and pump motors that cook, dead circuit boards in the control pack, and a real shock hazard. Our licensed electricians size the breaker from a proper load calculation, set the GFCI right and keep the panel connections tight.',
+        body: 'Spa hookups are where we draw a firm line with DIY, whatever your skill, because water sits a hand’s width from that much current. The work reaches from the bus bars in the panel out to a GFCI-protected 240-volt run, a cutoff by the tub, the grounding and a bonding wire, and it finishes with an inspector’s review. Mistakes leave you with breakers that won’t hold, heaters and pump motors that cook, dead circuit boards in the control pack, and a real shock hazard. Our licensed electricians size the breaker from a proper load calculation, set the GFCI right and keep the panel connections tight.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Bellevue',
-        body: 'Lots in Bellevue are city-sized, so most tubs land on a patio or deck near the back door. Being close doesn’t spare the wiring from rain, ice or July storms, so the boxes are wet-location rated, the fittings sealed and the conduit made for outdoor use. The cutoff hangs in view of the tub yet out of reach from it, and metal around the spa gets bonded. An inspector signs off on each job.',
+        body: 'Lots in Bellevue are city-sized, so most tubs land on a patio or deck near the back door. Being close doesn’t spare the wiring from rain, ice or July storms, so the boxes are wet-location rated, the fittings sealed and the conduit made for outdoor use. The cutoff hangs in view of the tub yet out of reach from it, and metal around the spa gets bonded, and an inspector checks all of it and signs off on each job.',
       },
     ],
     whyTitle: 'Why Owners in Bellevue Choose Us for Hot Tub Wiring',

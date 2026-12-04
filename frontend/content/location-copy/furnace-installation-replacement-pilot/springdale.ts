@@ -4,7 +4,7 @@ export const springdale: LocationServiceCopy = {
   localParagraph:
     'Four in ten households in Springdale rent, by Census figures, and nearly a quarter of homes sit in buildings with five or more units, so the furnace question often lands on a landlord’s desk. The houses, mostly from 1960 to 1979 with a median of 1971, keep the furnace downstairs or in a utility closet with the flue and gas pipe roughed in. Gas heats 57.7% of homes. Whoever is paying approves a set price first, and a repair is what we quote when that’s the honest fix.',
   emergencyParagraph:
-    'About 100 freezing nights a year are hard on babies and anyone frail. If you smell gas, leave the switches untouched and call the gas company once you’re clear. A carbon monoxide alarm empties the place first. A cracked heat exchanger means no restart. Most calls get a same-day replacement, weekends included, when we have your size.',
+    'About 100 freezing nights a year make a dead furnace hard on babies and anyone frail. If you smell gas, leave the switches untouched and call the gas company once you’re clear of the house. A carbon monoxide alarm means everyone gets out first. When we find a cracked heat exchanger, the furnace stays off and isn’t restarted. Most calls get a same-day replacement, weekends included, when we have your size.',
   commonIntro:
     'Townhouses, closet units and basement furnaces all turn up in Springdale, and these are the signs that usually mean it’s time:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Springdale, and When a Repair Will Do',
-        body: 'Start with the furnace, not the building. One that’s still young with a single bad part, a blower motor say, or a dirty flame sensor that keeps failing, gets a repair quote and we leave it there. A replacement starts to pay when the heat exchanger has split, since carbon monoxide can escape and the unit can’t be fired again; when the service calls won’t stop; when nobody makes the parts; or when the upstairs of a townhouse stays cold every time it’s fixed. Fall replacements beat January surprises for some owners. Landlords with several closet units feel the tenant calls too. Two prices, your pick.',
+        body: 'Start with the furnace, not the building. One that’s still young with a single bad part, a blower motor say, or a dirty flame sensor that keeps failing, gets a repair quote and we leave it there. A replacement starts to pay when the heat exchanger has split, since carbon monoxide can escape and the unit can’t be fired again; when the service calls won’t stop; when nobody makes the parts; or when the upstairs of a townhouse stays cold every time it’s fixed. Timing weighs on some owners, who would rather replace in fall than face a January surprise, and landlords with several closet units also count the tenant calls each breakdown brings. In every case you get two prices, and the pick is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in Springdale',
-        body: 'Nameplates on old furnaces are a poor guide, so we calculate how much heat the home bleeds on a Cincinnati winter night and size to that. An oversized unit fires, quits and fires again, and rooms swing between warm and cool. Gas service in the house means a gas replacement; no gas line means electric, whether electric furnace or heat pump. Dual fuel comes up in one sentence if the home suits it. Flue, gas pipe and duct runs get checked before quoting. Then we pull the city Building Department permit, install, and take the old furnace away.',
+        body: 'Nameplates on old furnaces are a poor guide, so we calculate how much heat the home bleeds on a Cincinnati winter night and size the new unit to that. Getting the size right matters because an oversized unit fires, quits and fires again, leaving rooms swinging between warm and cool. Fuel comes next. Gas service in the house means a gas replacement, and no gas line means electric, either an electric furnace or a heat pump. If the home suits dual fuel, we mention it in one sentence. Before quoting, we check the flue, gas pipe and duct runs so the price covers what the install really needs. Then we pull the city Building Department permit, install the furnace and take the old one away.',
       },
       {
         title: 'Financing a New Furnace in Springdale',
-        body: 'A new furnace in Springdale can go on financing. Approval comes back instantly, and paying ahead of schedule carries no penalty. The fixed price gets your signature before work, so a dead furnace in a stretch of hard cold doesn’t sit waiting while you save. A landlord replacing furnaces in two or three units can put each on its own plan. Cash or financing, the price doesn’t change.',
+        body: 'A new furnace in Springdale can go on financing, with approval coming back instantly and no penalty for paying ahead of schedule. The fixed price gets your signature before work, and cash or financing, that price doesn’t change, so a dead furnace in a stretch of hard cold doesn’t sit waiting while you save. A landlord replacing furnaces in two or three units can put each on its own plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Furnace Installation',
     whyParagraph:
-      'Townhouse closets, rental units and basements across Springdale are standard ground for us, and the city permit comes before the wrench. We’ve been a family business since 1993, with licensed, insured technicians who pass background checks and drug tests.',
+      'Townhouse closets, rental units and basements across Springdale are standard ground for us, and the city permit is pulled before the wrench comes out. The technicians doing that work are licensed and insured, pass background checks and drug tests, and work for a family business that has run since 1993.',
     sharedFaqs: [
       {
         q: 'What should I budget for a new furnace in Springdale?',

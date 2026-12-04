@@ -4,7 +4,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'Pleasant Ridge has almost no new housing, so its water heaters sit in the basements of old single homes and two-families. Census figures put 53.8% of units at 1939 or earlier and just 0.7% at 2000 or later. That age shows up around the tank: brittle shutoffs, aging gas connectors, flue pipe from another era. Many two-families run a pair of tanks side by side. We trace which part quit and price it before we start.',
   emergencyParagraph:
-    'With a Pleasant Ridge tank leaking, close its cold feed valve, then shut the gas or breaker. A gas smell means out, no switches, and a call to the gas company from the yard. A carbon monoxide alarm means people out first. Little ones, grandparents and anyone unwell suffer most; most calls are same day, weekends too.',
+    'When a water heater in Pleasant Ridge starts leaking, close its cold feed valve, then shut the gas or breaker. A gas smell changes the order: get out, touch no switches, and call the gas company from the yard. A carbon monoxide alarm likewise means people out first. Little ones, grandparents and anyone unwell suffer most when a heater fails, and most calls are same day, weekends too.',
   commonIntro:
     'Old basements and two-family buildings make up nearly every Pleasant Ridge water heater call. These lead the list:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'Which permit office covers my Pleasant Ridge address?',
-      a: 'Most addresses fall within the city. Near the edges, an address may actually belong to Norwood, Golf Manor, Amberley Village or Columbia Township, and each has its own permit office. We check the jurisdiction before a replacement and pull the permit where one is needed. Repairs on your current heater usually happen that visit.',
+      a: 'Most addresses fall within the city. Near the edges, an address may actually belong to Norwood, Golf Manor, Amberley Village or Columbia Township, and each has its own permit office. We check the jurisdiction before a replacement and pull the permit where one is needed. That check only matters for a replacement, since repairs on your current heater usually happen that visit.',
     },
   ],
   overrides: {
@@ -33,12 +33,12 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Pleasant Ridge?',
-        body: 'The heater’s rating plate tells you when it went in, and a Pleasant Ridge house from 1938 tells you nothing about that. Thermocouples, gas valves, dip tubes, anode rods and relief valves are all repair items. A tank leaking from its body can’t be saved, so we quote a new one. You weigh the two prices and decide. Two-family owners sometimes replace both tanks together for convenience; it’s your choice, never a requirement, and we price it either way. Where a permit is needed, we pull it.',
+        body: 'The heater’s rating plate tells you when it went in, and a Pleasant Ridge house from 1938 tells you nothing about that. Thermocouples, gas valves, dip tubes, anode rods and relief valves are all repair items, but a tank leaking from its body can’t be saved, so we quote a new one and you weigh the two prices. Two-family owners sometimes replace both tanks together for convenience; it’s your choice, never a requirement, and we price it either way. Where a permit is needed, we pull it.',
       },
     ],
     whyTitle: 'Why Pleasant Ridge Homeowners and Landlords Call Us for Water Heater Repair',
     whyParagraph:
-      'Pleasant Ridge basements mean old valves and tight flues, and in two-families a second tank to keep track of. Our licensed, drug-tested technicians usually come the same day, and you approve the price first.',
+      'Pleasant Ridge basements mean old valves and tight flues, and in two-families a second tank to keep track of. Our licensed, drug-tested technicians know those basements, usually come the same day, and have you approve the price before anything is touched.',
     sharedFaqs: [
       {
         q: 'What does Pleasant Ridge water heater repair cost?',

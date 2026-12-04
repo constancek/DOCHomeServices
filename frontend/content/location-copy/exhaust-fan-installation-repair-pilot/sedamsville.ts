@@ -27,15 +27,15 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Sedamsville',
-        body: 'Houses in Sedamsville can date to the 1800s, yet what we judge is the fan. How old it is, how much air it moves and where its duct ends tell the story. A fairly recent fan in a solid housing with a duct to daylight usually bounces back with a new motor, a new switch or a retightened wire. One that’s old, undersized for the bathroom or wrongly installed, such as a fan puffing into the attic, should give way to a model sized for the room. Owners get our recommendation with airflow, venting, safety and cost explained.',
+        body: 'Houses in Sedamsville can date to the 1800s, yet what we judge is the fan, not the house. Its age, how much air it moves and where its duct ends tell the story. A fairly recent fan in a solid housing with a duct to daylight usually bounces back with a new motor, a new switch or a retightened wire. One that’s old, undersized for the bathroom or wrongly installed, such as a fan puffing into the attic, should give way to a model sized for the room. Either way, owners get our recommendation with airflow, venting, safety and cost explained before they choose.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Sedamsville',
-        body: 'Run a fan duct into the attic or a wall and the moisture stays home, soaking insulation and framing and breeding mold that only shows once it stains the paint. Lots of cottages in Sedamsville have the bathroom tucked beneath the roof, so a taped duct up to a roof cap usually solves it. A first-floor bathroom in a two-family needs a route between the joists out to an exterior wall. On a hillside lot, we pick the wall that keeps the cap clear of the slope. After that, we confirm air exits where it should.',
+        body: 'Run a fan duct into the attic or a wall and the moisture stays home, soaking insulation and framing and breeding mold that only shows once it stains the paint. Lots of cottages in Sedamsville have the bathroom tucked beneath the roof, so a taped duct up to a roof cap usually solves it. A first-floor bathroom in a two-family has no roof above it, so it needs a route between the joists out to an exterior wall, and on a hillside lot we pick the wall that keeps the cap clear of the slope. Once the duct is in, we confirm air exits where it should.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Sedamsville',
-        body: 'When someone cooks, the steam, heat and grease have to go somewhere, and in the small kitchens of Sedamsville, they land on the cabinets and ceiling. Many of these older houses never had a kitchen fan to begin with. We repair kitchen exhaust fans, put in new ones where the old fans are finished and vent them outdoors. A vented kitchen is more pleasant to cook in, and its surfaces stay cleaner.',
+        body: 'When someone cooks, the steam, heat and grease have to go somewhere, and in the small kitchens of Sedamsville, they land on the cabinets and ceiling, all the more because many of these older houses never had a kitchen fan to begin with. We repair kitchen exhaust fans, put in new ones where the old fans are finished, and vent them outdoors. A vented kitchen is more pleasant to cook in, and its surfaces stay cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Exhaust Fans',

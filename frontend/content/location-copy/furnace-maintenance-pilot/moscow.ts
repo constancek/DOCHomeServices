@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, most homes in Moscow were built before 1940, and few burn natural gas; electricity heats most, with fuel oil next. So a tune-up here usually means an old house with the furnace down in a basement on low river ground. An electric furnace gets its elements and wiring tested. A fuel-burning one in a house this age often vents into an old chimney, so flue and heat exchanger get our hardest look. The price comes before we start, and so does a plain answer if nothing’s needed.',
+    'By Census figures, most homes in Moscow were built before 1940, and few burn natural gas; electricity heats most, with fuel oil next. So a tune-up here usually means an old house with the furnace down in a basement on low river ground. What we check depends on the fuel: an electric furnace gets its elements and wiring tested, while a fuel-burning one in a house this age often vents into an old chimney, so the flue and heat exchanger get our hardest look. The price comes before we start, and so does a plain answer if nothing’s needed.',
   commonIntro:
     'Along the river in Moscow, where most houses are old, owners usually book a fall visit after one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Moscow',
-        body: 'In Moscow, visits start in the basement with the filter, swapped if it’s choked with dust. Then the blower: motor checked, wheel scraped clean. The thermostat gets a heating call, and the wiring is tightened at every terminal. On an electric furnace the high limit and each element are tested; on a gas one, the flame sensor, pressure switch, burners, igniter and flame too, plus a crack inspection of the heat exchanger. In houses this old the flue often runs into a chimney decades older than the furnace, so we follow it. One full cycle, then a price for any repair, done only with your yes.',
+        body: 'In Moscow, visits start in the basement with the filter, which gets swapped if it’s choked with dust. Next comes the blower, where we check the motor and scrape the wheel clean. The thermostat gets a heating call, and the wiring is tightened at every terminal. On an electric furnace the high limit and each element are tested; on a gas one, we test the flame sensor, pressure switch, burners, igniter and flame, and inspect the heat exchanger for cracks. In houses this old the flue often runs into a chimney decades older than the furnace, so we follow it all the way. After one full cycle, you get a price for any repair, done only with your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Moscow',
-        body: 'Electric heat is the common case in Moscow, so many of our visits mean testing heating elements and sequencers, looking for wiring scorched by heat and confirming the blower moves enough air. Gas furnaces are rare in the village, but when we find one, its burners, igniter, flame sensor, gas connection, heat exchanger and venting all get checked. Fuel oil heats some houses here too; mention it when you book.',
+        body: 'Electric heat is the common case in Moscow, so many of our visits mean testing heating elements and sequencers, looking for wiring scorched by heat and confirming the blower moves enough air. Gas furnaces are rare in the village, but when we find one, its burners, igniter, flame sensor, gas connection, heat exchanger and venting all get checked. Fuel oil heats some houses here too, so mention it when you book and we can plan the visit around it.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Book Furnace Maintenance With Us',
     whyParagraph:
-      'Most of our work in Moscow is in houses built before 1940, on low ground, with the heat down in the basement. Technicians are licensed and insured, background-checked and drug-tested, and you approve the flat price first.',
+      'Most of our work in Moscow is in houses built before 1940, on low ground, with the heat down in the basement. The technicians who go down there are licensed and insured, background-checked and drug-tested, and you approve the flat price first.',
     sharedFaqs: [
       {
         q: 'What sets the price of furnace maintenance in Moscow?',
@@ -48,7 +48,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'What’s the right time of year to book a tune-up in Moscow?',
-        a: 'Early fall, yearly. National Weather Service data puts a normal first freeze near October 25; get on the calendar before that and a worn part can be swapped while a cold night is still weeks off. Wait for the first hard cold and the fix happens in a hurry.',
+        a: 'Early fall, yearly. National Weather Service data puts a normal first freeze near October 25, so get on the calendar before that and a worn part can be swapped while a cold night is still weeks off. Wait for the first hard cold, and the same fix happens in a hurry.',
       },
       {
         q: 'Which furnace chores can I take on myself?',

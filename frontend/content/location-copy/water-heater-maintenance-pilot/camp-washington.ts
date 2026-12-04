@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Almost everything in Camp Washington is old housing. Census figures put 88.9% of homes at 1939 or earlier and record nothing built after 1980, so the heater tends to stand in a cellar by the foundation, flue overhead, gas line beside it, drain spigot untouched for years. Roughly four in five homes are rented, and a two-family house often has two tanks. The rinse and valve test are the heart of it. Price first, and if the tank isn’t worth servicing, we say so.',
+    'Almost everything in Camp Washington is old housing. Census figures put 88.9% of homes at 1939 or earlier and record nothing built after 1980, so the heater tends to stand in a cellar by the foundation with the flue overhead, the gas line beside it and a drain spigot nobody has opened in years. Roughly four in five homes are rented, and a two-family house often has two tanks. The rinse and the valve test are the heart of each visit to these cellars. The price comes before any work, and if a tank isn’t worth servicing, we say so.',
   commonIntro:
     'Housing this old, and mostly rented, brings a familiar set of reasons to book:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Camp Washington',
-        body: 'The drain comes first, and in a cellar this old we test that drain valve before trusting it with a full tank. Then we empty the heater and rinse until the grit is gone. As water heats, its minerals settle out and form a bed under the burner; the burner works through it, which explains the growl and the short showers. The anode, a rod that rusts in the tank’s place, is pulled and judged. The relief valve is opened and its pipe followed. Gas units: flame, pilot, flue, gas fitting. Electric: elements. The shutoff gets tried. Repairs are priced first.',
+        body: 'The drain comes first, and in a cellar this old we test that drain valve before trusting it with a full tank. Then the heater is emptied and rinsed until the grit is gone. Heating pulls minerals out of the water, they settle into a bed under the burner, and the burner has to fire through it, which is where the growl and the short showers come from. The anode, a rod that rusts in the tank’s place, is pulled and judged. We open the relief valve and follow its pipe. A gas unit gets its flame, pilot, flue and gas fitting checked, an electric unit its elements, and the shutoff gets tried on both. Repairs are priced before we start them.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Camp Washington',
-        body: 'A tank heater in Camp Washington gets drained, rinsed and its anode inspected. Tankless units need descaling: a cleaning solution circulates through the heat exchanger, and then the inlet screen gets cleared of debris. Gas service is common here, so gas units get burner and vent attention; electric heaters, element and thermostat tests. We leave tankless alone unless you ask about it at replacement time.',
+        body: 'A tank heater in Camp Washington gets drained, rinsed and its anode inspected. Tankless units need descaling, so a cleaning solution circulates through the heat exchanger, and afterward we clear debris from the inlet screen. Gas service is common in the neighborhood, so gas units get their burner and vent looked after, while electric heaters get element and thermostat tests. Tankless stays off the table unless you raise it at replacement time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Camp Washington Book Water Heater Maintenance With Us',
@@ -44,11 +44,11 @@ export const campWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a water heater service cost in Camp Washington?',
-        a: 'Flat, quoted to you and approved before we begin. The heater sets it: tank or tankless, gas or electric, and the route to it. Hauling hoses down worn cellar steps takes longer than walking into a first-floor utility room, and the price reflects that.',
+        a: 'Flat, quoted to you and approved before we begin. What sets it is the heater, tank or tankless, gas or electric, and the route down to it. Carrying hoses down worn cellar steps takes longer than walking into a first-floor utility room, and the price reflects that.',
       },
       {
         q: 'How often should my water heater get maintenance?',
-        a: 'We recommend once a year. If the tank starts popping or growling before then, call sooner. That’s sediment on the bottom, and it rinses out more easily early on than after it has packed hard.',
+        a: 'We recommend once a year. Popping or growling from the tank before then is a reason to call sooner, since that noise is sediment on the bottom, and sediment rinses out more easily early on than after it has packed hard.',
       },
       {
         q: 'Can I flush a water heater myself?',

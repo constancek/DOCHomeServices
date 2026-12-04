@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'For a storm repair in Erlanger, the photographs come before the tools, because your insurer will ask what the mast, meter box and entrance cable looked like before we touched them. Census figures show more than half the homes here went up before 1980, so many panels and entrance cables carry decades of wear, and a storm can do more than the obvious damage. About three in ten homes are rented. You approve the price before any repair begins.',
+    'For a storm repair in Erlanger, the photographs come before the tools, because your insurer will ask what the mast, meter box and entrance cable looked like before we touched them. Census figures show more than half the homes here went up before 1980, so many panels and entrance cables carry decades of wear, and a storm can do more than the obvious damage. About three in ten homes are rented, and whether you own the house or manage it for someone else, you approve the price before any repair begins.',
   emergencyParagraph:
-    'No power means the furnace and air conditioning stop and the sump pump sits idle, and in Erlanger that can happen while the storm is still going. Phone 911 and Duke Energy Kentucky about any line that is down, and keep clear. Diaries fill quickly by morning, but most homes here still get one of us that day, weekends included.',
+    'No power means the furnace and air conditioning stop and the sump pump sits idle, and in Erlanger that can happen while the storm is still going. Phone 911 and Duke Energy Kentucky about any line that is down, and keep clear of it. Schedules fill quickly by morning, but most homes here still get one of us that day, weekends included.',
   commonIntro:
     'Mid-century houses and apartment buildings here tend to need these repairs after a storm:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Erlanger',
-        body: 'Handle a downed wire as though it’s live. People and pets stay in, everyone keeps their distance, and nobody pulls at the branches on it. The first two numbers you dial are 911 and the utility. A portable generator can sit on the lawn, nowhere close to a window or a door, feeding each appliance through its own heavy cord. Tie it into a receptacle or the panel with no transfer switch and current flows back out to the street, where it can kill a lineworker. A main breaker that trips again is left alone. Report the mast or meter before you finish the yard.',
+        body: 'Handle a downed wire as though it’s live. People and pets stay in, everyone keeps their distance, nobody pulls at the branches on it, and the first two numbers you dial are 911 and the utility. If you run a portable generator while you wait, it sits on the lawn, nowhere close to a window or a door, feeding each appliance through its own heavy cord. Tie it into a receptacle or the panel with no transfer switch and current flows back out to the street, where it can kill a lineworker. A main breaker that trips again is left alone, and damage to the mast or meter gets reported before you finish clearing the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Erlanger',
@@ -50,7 +50,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'What should I send my insurer after storm damage in Erlanger?',
-        a: 'Send the adjuster photographs showing the damage before any repair, with an invoice that lists every item separately. Storm damage on the homeowner’s side goes to your insurer, and the utility has no part in paying for it. We provide both with the job, and qualifying homeowners can finance it.',
+        a: 'Send the adjuster photographs showing the damage before any repair, along with an invoice that lists every item separately. Storm damage on the homeowner’s side goes to your insurer, and the utility has no part in paying for it, so those two documents carry the claim. We provide both with the job, and qualifying homeowners can finance it.',
       },
       {
         q: 'How quickly can you reach Erlanger after a storm?',

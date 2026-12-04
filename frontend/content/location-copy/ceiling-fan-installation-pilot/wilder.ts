@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Wilder',
-        body: 'Begin with the floor plan. In a unit where the living room runs straight into the kitchen, a wide blade span pushes air across both, while a spare bedroom gets by with a compact fan. Standard ceilings take a flush mount for headroom. Top-floor units with a vaulted ceiling need a down rod and an angled canopy instead. On a balcony or covered patio, only a weather-rated fan survives the damp. If a bedroom has one ceiling fixture, keep the light by choosing a fan that has one, and lean toward the higher airflow rating when two fans look alike.',
+        body: 'Begin with the floor plan. In a unit where the living room runs straight into the kitchen, a wide blade span pushes air across both, while a spare bedroom gets by with a compact fan. Standard ceilings take a flush mount for headroom, while top-floor units with a vaulted ceiling need a down rod and an angled canopy instead. Outdoors is its own case, since on a balcony or covered patio only a weather-rated fan survives the damp. If a bedroom has one ceiling fixture, keep the light by choosing a fan that has one, and lean toward the higher airflow rating when two fans look alike.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Wilder',
-        body: 'In a condo in Wilder, plenty of fan trouble never needs us. A wobble is often blade or bracket screws that have backed out, and the little balancing kit packed with the fan handles the rest. Try a battery in a remote that has gone dead. A fan that won’t start may be sitting on the pull chain’s off click or on a wall switch someone turned down. The reverse switch on the motor sets the season. Bring us in for a box that isn’t fan-rated, new wiring or a switch, a vaulted ceiling, or a fan that hums, runs hot or makes the lights flicker.',
+        body: 'In a condo in Wilder, plenty of fan trouble never needs us. A wobble is often blade or bracket screws that have backed out, and the little balancing kit packed with the fan handles the rest. A remote that has gone dead may only want a battery, and a fan that won’t start may be sitting on the pull chain’s off click or on a wall switch someone turned down. If the airflow feels wrong for the season, the reverse switch on the motor sets it. Bring us in for a box that isn’t fan-rated, new wiring or a switch, a vaulted ceiling, or a fan that hums, runs hot or makes the lights flicker.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Wilder',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Woodlawn was platted in 1876, yet Census figures put its median home at 1987, with nearly a third built since 2000. A full repipe here tends to mean one of the postwar houses still fed by galvanized steel, or a rental complex where leaks keep hopping between units. Two in three households rent and about half of homes are in buildings of five or more units. This page covers owners, landlords and tenants, who report problems to management. Each quote is itemized and approved first.',
+    'Woodlawn was platted in 1876, yet Census figures put its median home at 1987, with nearly a third built since 2000. A full repipe here tends to mean one of the postwar houses still fed by galvanized steel, or a rental complex where leaks keep hopping between units. Rentals weigh heavily in the work, since two in three households rent and about half of homes are in buildings of five or more units, so this page covers owners, landlords and tenants, who report problems to management. Whoever makes the call, each quote is itemized and approved first.',
   commonIntro:
     'Calls from Woodlawn, whether a landlord or a homeowner is on the line, usually start with one of these:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'What affects the cost of repiping in Woodlawn?',
-        a: 'The size of the house or building, how many faucets and appliances draw water, and copper versus PEX. Phone quotes aren’t something we give. After looking over the system you get an itemized quote, and work starts only once you approve. Owners can ask about financing.',
+        a: 'The size of the house or building, how many faucets and appliances draw water, and copper versus PEX all move the price. Because those vary so much, phone quotes aren’t something we give; after looking over the system you get an itemized quote, and work starts only once you approve. Owners can ask about financing at that point.',
       },
     ],
   },

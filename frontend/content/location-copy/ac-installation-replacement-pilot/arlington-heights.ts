@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a tiny village wedged between the lanes of I-75, and Census figures show 64.7% of its homes date from 1939 or earlier. Those houses predate home cooling entirely, so any central air there was retrofitted, often with ductwork tucked into closets or an attic. Others never got ducts and run on window units, which makes ductless heads the practical route. With 53.5% of homes rented, the landlord usually decides. Newer houses are a simpler swap, and if a fix will do, you hear it first.',
+    'Arlington Heights is a tiny village wedged between the lanes of I-75, and Census figures show 64.7% of its homes date from 1939 or earlier. Those houses predate home cooling entirely, so any central air there was retrofitted, often with ductwork tucked into closets or an attic. Others never got ducts and run on window units, which makes ductless heads the practical route. With 53.5% of homes rented, the landlord usually makes that choice. Newer houses are a simpler swap, and if a fix will do instead of a new system, you hear it first.',
   emergencyParagraph:
-    'Grandparents, babies and anyone with a breathing condition take the brunt when cooling dies on one of the roughly 21 days a year that the National Weather Service records at 90F or above. A breaker that refuses to reset, or a scorched smell, means the unit stays off. Stock allowing, we can often swap it that same day, Sundays too.',
+    'Grandparents, babies and anyone with a breathing condition take the brunt when cooling dies on one of the roughly 21 days a year that the National Weather Service records at 90F or above. Before anyone tries to restart it, watch for two warning signs: a breaker that refuses to reset, or a scorched smell, means the unit stays off. Stock allowing, we can often swap it that same day, Sundays too.',
   commonIntro:
     'In a village of old houses and rentals like Arlington Heights, these are the usual signs a new system is due:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for AC Installation',
     whyParagraph:
-      'Pre-war houses with ducts snaked through closets, plus small rentals, fill our usual week in this village. All our people clear background checks and drug tests, and no work starts until the owner okays a fixed figure.',
+      'Our usual week in this village is pre-war houses with ducts snaked through closets, plus small rentals. Because we spend those days inside lived-in homes, all our people clear background checks and drug tests, and no work starts until the owner okays a fixed figure.',
     sharedFaqs: [
       {
         q: 'How much is a new air conditioner in Arlington Heights?',

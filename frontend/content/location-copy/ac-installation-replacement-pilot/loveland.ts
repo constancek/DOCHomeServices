@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Most new AC work in Loveland is a swap, not a first install. Census figures put the median home at 1985, with 58.6% built from 1980 on, so hilltop subdivisions here already have ducts, a concrete pad and a dedicated circuit waiting. The small share of older houses near the river downtown asks for more planning. Renters fill 25.4% of homes, many in complexes, and those owners make the replacement call. Every quote is locked in before anyone lifts a wrench, and a cheaper repair gets named when it fits.',
+    'Most new AC work in Loveland is a swap, not a first install. Census figures put the median home at 1985, with 58.6% built from 1980 on, so hilltop subdivisions here already have ducts, a concrete pad and a dedicated circuit waiting for the new unit. The small share of older houses near the river downtown asks for more planning. Renters fill 25.4% of homes, many in complexes, and in those buildings the owners make the replacement call. Whoever books, every quote is locked in before anyone lifts a wrench, and a cheaper repair gets named when it fits.',
   emergencyParagraph:
     'Grandparents, newborns and anyone ill take the worst of a heat wave, and the National Weather Service records about 21 days a year at 90F or higher. With one of them home and the AC dead in Loveland, we come first. Same-day replacement is typical with the unit in stock, weekends included; if not, we explain the plan.',
   commonIntro:
@@ -37,7 +37,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Loveland',
-        body: 'If the AC quits before the budget is ready, financing fills that gap. Approval comes with an instant credit decision, and paying the balance off ahead of schedule costs no penalty. The flat-rate price gets agreed before work begins, so nobody sweats out a week waiting on savings. Owners of condos or rental houses in Loveland can finance replacements for several units through the same arrangement.',
+        body: 'If the AC quits before the budget is ready, financing fills that gap. Approval comes with an instant credit decision, and paying the balance off ahead of schedule costs no penalty. Because the flat-rate price gets agreed before work begins, you know exactly what is being financed, and nobody sweats out a week waiting on savings. Owners of condos or rental houses in Loveland can finance replacements for several units through the same arrangement.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for AC Installation',

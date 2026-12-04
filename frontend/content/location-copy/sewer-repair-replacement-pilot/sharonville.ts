@@ -4,7 +4,7 @@ export const sharonville: LocationServiceCopy = {
   localParagraph:
     'In Sharonville, sewer laterals skew young. Census figures put the median home at 1974, and building peaked from the 1960s into the 1990s, so plenty of these lines are plastic that fails by drooping or by a badly glued coupling rather than by crumbling. Three in ten homes are in complexes of five units or more, and four in ten households rent, which is why landlords and tenants get their own answers below. The scope tells the story first, and the number is in writing before a trench is cut.',
   emergencyParagraph:
-    'Sewage spreading through a basement, or into a lowest-floor apartment, in Sharonville is a health problem first, so infants, toddlers and anybody with a fragile immune system belong elsewhere until it’s cleaned. Stop flushing and running taps upstairs. Most sewer calls get a plumber at the door the day they come in, Saturdays and Sundays included.',
+    'Sewage spreading through a basement, or into a lowest-floor apartment, in Sharonville is a health problem first, so infants, toddlers and anybody with a fragile immune system belong elsewhere until it’s cleaned. To keep more from coming up, stop flushing and running taps upstairs. Most sewer calls get a plumber at the door the day they come in, Saturdays and Sundays included.',
   commonIntro:
     'Houses and apartment buildings in Sharonville tend to show these four signs.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Sharonville',
-        body: 'Book a scope before buying a house in Sharonville, after a backup that returns and every couple of years once the house is older. Apartment buildings, where many kitchens feed one lateral, build up grease, soap and grit fastest, and scheduled cleanouts keep that line flowing freely between scopes. The recording also gives an owner a record of the pipe’s condition.',
+        body: 'Book a scope before buying a house in Sharonville, after a backup that returns and every couple of years once the house is older. Some buildings need more than a camera: apartment buildings, where many kitchens feed one lateral, build up grease, soap and grit fastest, and scheduled cleanouts keep that line flowing freely between scopes. Each scope is recorded, and the recording gives an owner a record of the pipe’s condition.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Sewer Repair',

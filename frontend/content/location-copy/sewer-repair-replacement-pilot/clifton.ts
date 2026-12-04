@@ -37,7 +37,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Clifton',
-        body: 'If footage shows one cracked bell or a single root-packed length, a spot repair usually settles it. Clay or iron failing at several joints, or a line that has caved in before, is better renewed, and you choose after we lay out both. Where the pipe qualifies, we pull a new line through or line the old one, sparing garden and walks, though a parted or collapsed length still needs a dig. In this neighborhood, plumbing permits come from the Department of Buildings & Inspections. Your written price comes before any spade, and a camera run proves the work.',
+        body: 'If footage shows one cracked bell or a single root-packed length, a spot repair usually settles it. Clay or iron failing at several joints, or a line that has caved in before, is better renewed, and you choose after we lay out both. Renewing doesn’t always mean tearing up the yard: where the pipe qualifies, we pull a new line through or line the old one, sparing garden and walks, though a parted or collapsed length still needs a dig. In this neighborhood, plumbing permits for that work come from the Department of Buildings & Inspections. Your written price comes before any spade, and a camera run afterward proves the work.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Clifton',

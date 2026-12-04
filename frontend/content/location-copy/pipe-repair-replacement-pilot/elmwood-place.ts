@@ -4,7 +4,7 @@ export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
     'Elmwood Place was laid out in 1875, and about three in five of its homes were built before 1940, so threaded steel water lines and old iron drains turn up in house after house. The village is compact and closely built, with nearly two in three homes rented and many two-family houses where an upstairs leak lands in the downstairs flat. Tenants should tell their landlord first, and owners and landlords book us. Every job starts with a firm written price, approved before we cut.',
   emergencyParagraph:
-    'In a two-family house in Elmwood Place, a burst line upstairs soaks the lower flat until someone turns the main. Plaster left wet grows mold, roughest on asthmatic lungs. Near 23°F on a January night, pipe in an exterior wall can freeze. Most of these calls get a plumber that day, weekends included.',
+    'In a two-family house in Elmwood Place, a burst line upstairs soaks the lower flat until someone turns the main, and plaster left wet grows mold, which is roughest on asthmatic lungs. Cold weather makes a burst more likely, because near 23°F on a January night, pipe in an exterior wall can freeze. Most of these calls get a plumber that day, weekends included.',
   commonIntro:
     'Across the closely built streets of Elmwood Place, a struggling pipe usually shows up in one of these ways:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Elmwood Place',
-        body: 'Age drives most pipe trouble in Elmwood Place. Steel supply pipe put in before 1940 rusts inward until flow drops and the threads begin to seep, and iron drains corrode and crack after many decades. Pipe close to an outside wall can freeze in a hard cold. In the two-family houses and small apartment buildings, valves and joints take extra wear from two or more households. Caustic drain cleaners make an old line fail sooner. Because each cause has a different fix, we confirm it before giving a price.',
+        body: 'Age drives most pipe trouble in Elmwood Place. Steel supply pipe put in before 1940 rusts inward until flow drops and the threads begin to seep, and iron drains corrode and crack after many decades, sooner if caustic drain cleaners have gone down them, since those make an old line fail faster. Pipe close to an outside wall can freeze in a hard cold. In the two-family houses and small apartment buildings, valves and joints take extra wear from two or more households. Because each cause has a different fix, we confirm it before giving a price.',
       },
       {
         title: 'Pipe Repair or Replacement in Elmwood Place',
@@ -42,7 +42,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Choose Us for Pipe Repair',
     whyParagraph:
-      'A licensed plumber finds the source before cutting plaster, tells you whether a splice will hold or a fresh run is wiser, and puts a fixed figure on paper. Burst pipes usually see us within the day.',
+      'A licensed plumber finds the source before cutting plaster, tells you whether a splice will hold or a fresh run is wiser, and puts a fixed figure on paper. When a pipe has burst, we usually get there within the day.',
     sharedFaqs: [
       {
         q: 'When should old steel pipe in Elmwood Place be replaced rather than repaired?',

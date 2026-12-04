@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'The bulk of West Price Hill went up between 1940 and 1969, 48.1% of homes by Census figures, around an older pre-war core. Those postwar basements are friendly to tankless: a clear wall to mount on, a reachable rim joist for the exhaust, a gas meter not far off. Pre-war houses tend to need the gas line upsized. Owners and renters split almost exactly in half here, so for rentals the landlord chooses. Your price is fixed before we start.',
   emergencyParagraph:
-    'A leaking cabinet: close the cold shutoff under it, then the gas cock or breaker. Gas in the air: the house empties, no switch flipped, no pilot lit, the gas company called from the curb. A carbon monoxide alarm: out you go. Babies, older relatives and anyone ill are why most calls are same day, weekends included.',
+    'If the cabinet is leaking, close the cold shutoff under it, then the gas cock or breaker. If there’s gas in the air, empty the house without flipping a switch or lighting a pilot and call the gas company from the curb, and if a carbon monoxide alarm sounds, get out. Babies, older relatives and anyone ill can’t sit through a cold house, which is why most calls are same day, weekends included.',
   commonIntro:
     'In West Price Hill, the tankless jobs we’re called for usually look like one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westPriceHill: LocationServiceCopy = {
     },
     {
       q: 'I own a rental double in West Price Hill. Is tankless worth it for my tenants?',
-      a: 'Where each side has its own gas line and a sensible wall, it can be. Under Ohio’s ORC 5321.04 (A)(4) and (A)(6) you owe tenants working appliances and reasonable hot water, so dependability matters most. Tenants should report faults to you in writing. We install and fix tankless water heaters, not leases.',
+      a: 'Where each side has its own gas line and a sensible wall, it can be. Dependability matters most in a rental, because under Ohio’s ORC 5321.04 (A)(4) and (A)(6) you owe tenants working appliances and reasonable hot water, and a tankless unit only earns its place if it keeps delivering. Tenants should report faults to you in writing. We install and fix tankless water heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in West Price Hill',
-        body: 'Tankless heaters work on demand, firing as water moves through them, so a crowded bathroom schedule stops depending on what’s left in a tank, and the unit lives on a wall. Plenty of postwar houses in West Price Hill are good candidates. What settles it is how many fixtures overlap, whether the meter-to-basement gas line has the size for it, and where the exhaust can leave; an electric model swaps those for panel space. Empty nesters with a sound tank won’t see much gain, and we’ll say that. Financing has an instant credit decision on approval and no prepayment penalties.',
+        body: 'Tankless heaters work on demand, firing as water moves through them, so a crowded bathroom schedule stops depending on what’s left in a tank, and the unit lives on a wall. Plenty of postwar houses in West Price Hill are good candidates. What settles it is how many fixtures overlap, whether the meter-to-basement gas line has the size for it, and where the exhaust can leave; an electric model swaps those for panel space. Empty nesters with a sound tank won’t see much gain, and we’ll say that. For households where it does fit, financing has an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in West Price Hill, and When You Don’t Need It',
-        body: 'Gas tankless units still plug in, so a dead outlet, a tripped GFCI on that circuit or a blackout keeps them from firing; a gas valve someone bumped closed does the same. With electric units, go to the panel and look at the breaker. Grit in the cold-side strainer chokes flow, and rinsing it fixes that. One tap barely cracked may not wake the burner, and a quick cool spell between showers is normal. Book us for a code that won’t stay gone, hot water that comes and goes, a unit that quits mid-shower, ignition trouble or a wet wall below it. Repair and replacement are both priced.',
+        body: 'Some tankless troubles have simple causes worth checking first. Gas tankless units still plug in, so a dead outlet, a tripped GFCI on that circuit or a blackout keeps them from firing, and a gas valve someone bumped closed does the same. With electric units, go to the panel and look at the breaker. If flow seems weak, grit in the cold-side strainer may be choking it, and rinsing the strainer fixes that. A tap barely cracked open may not wake the burner, and a quick cool spell between showers is normal for these units. Book us for a code that won’t stay gone, hot water that comes and goes, a unit that quits mid-shower, ignition trouble or a wet wall below it, and we’ll price both repair and replacement.',
       },
       {
         title: 'Tankless Water Heater Maintenance in West Price Hill',
-        body: 'Scale is the reason for a yearly visit: minerals in heated water coat the inside of every heat exchanger. We valve the unit off at its service ports, connect a pump and loop descaling solution through. The inlet screen gets cleaned, gas units have their exhaust and condensate drain checked, and a running tap proves flow and temperature. Landlords can bundle every unit on one trip.',
+        body: 'Scale is the reason for a yearly visit: minerals in heated water coat the inside of every heat exchanger, and descaling is what clears them. We valve the unit off at its service ports, connect a pump and loop descaling solution through. After that the inlet screen gets cleaned, gas units have their exhaust and condensate drain checked, and a running tap proves flow and temperature. Landlords can bundle every unit on one trip.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Tankless Water Heaters',
@@ -54,7 +54,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Do tankless units need yearly maintenance?',
-        a: 'It does, and the main job is an annual descale. Between visits, an owner with a wrench can unthread the strainer on the cold inlet and wash it. Pumping descaling solution through the service valves, and anything on the gas side, should wait for a technician.',
+        a: 'They do, and the main job is an annual descale. Between visits, an owner with a wrench can unthread the strainer on the cold inlet and wash it. Pumping descaling solution through the service valves, and anything on the gas side, should wait for a technician.',
       },
     ],
   },

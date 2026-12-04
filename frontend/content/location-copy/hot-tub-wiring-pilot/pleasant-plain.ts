@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Plain, hot tub wiring usually means fitting a spa line into a house close to a century old. Census figures put three in four homes in the village at 1939 or earlier, and many heat with electricity, so the panel is often short on space and capacity before a spa breaker is even added. That gets sorted first. Then comes the GFCI-protected 240-volt line, a shutoff the bather can see, and bonding around the shell. The whole job is priced before conduit goes in.',
+    'In Pleasant Plain, hot tub wiring usually means fitting a spa line into a house close to a century old. Census figures put three in four homes in the village at 1939 or earlier, and many heat with electricity, so the panel is often short on space and capacity before a spa breaker is even added, and it gets sorted first. Once it can take the load, we run the GFCI-protected 240-volt line, set a shutoff the bather can see and bond around the shell. The whole job is priced before conduit goes in.',
   commonIntro:
     'In Pleasant Plain, spa wiring questions usually start with one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Pleasant Plain',
-        body: 'For hot tub wiring in Pleasant Plain, the panel sets the scope. We see whether a space is open, what service the house has, and how much the electric heat and everything else already use, then run a load calculation for the breaker the spa’s paperwork calls for. Panels in the village’s older houses often have nothing left. In that case, the panel job is priced beside the spa through Electrical Panel Replacement, and you hear each option before anything is touched. A house with a newer panel may need only the circuit.',
+        body: 'For hot tub wiring in Pleasant Plain, the panel sets the scope. We see whether a space is open, what service the house has, and how much the electric heat and everything else already use, then run a load calculation for the breaker the spa’s paperwork calls for. Panels in the village’s older houses often have nothing left, while a house with a newer panel may need only the circuit. When the panel is full, the panel job is priced beside the spa through Electrical Panel Replacement, and you hear each option before anything is touched.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Pleasant Plain',
@@ -44,7 +44,7 @@ export const pleasantPlain: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a hot tub hookup cost in Pleasant Plain?',
-        a: 'After a look inside the panel, we write one fixed price, and nothing begins until you agree. An old panel already loaded with electric heat, a tub out across the yard, or an upgrade ahead of the spa line will each add to it. Qualifying homeowners can finance it.',
+        a: 'After a look inside the panel, we write one fixed price, and nothing begins until you agree to it. What moves that price is the work around the tub: an old panel already loaded with electric heat, a tub out across the yard, or an upgrade needed ahead of the spa line will each add to it. Qualifying homeowners can finance the total.',
       },
       {
         q: 'How long will it take to wire a spa in Pleasant Plain?',

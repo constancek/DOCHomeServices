@@ -12,7 +12,7 @@ export const bridgetown: LocationServiceCopy = {
     },
     {
       q: 'Finishing our basement in Bridgetown, when should lighting be wired?',
-      a: 'Before drywall or tiles close things up. With joists exposed, each fixture can land precisely where furniture and activities need it, and cable runs neatly. Describe how the family plans to use the room, and we will lay out positions and fix a flat price.',
+      a: 'Before drywall or tiles close things up. While the joists are exposed, each fixture can land precisely where furniture and activities need it, and the cable runs neatly between them instead of being fished through a finished ceiling later. Describe how the family plans to use the room, and we will lay out positions to match and fix a flat price.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Bridgetown',
-        body: 'We ask what happens in the room, measure headroom, sketch the floor and only then plan fixture spots and cable paths. Recessed lighting is the go-to upgrade for finished lower levels, and it drops neatly into a suspended grid. Each housing sits inside the ceiling plane, keeps things tidy and spreads brightness without stealing inches overhead. LED versions keep steady output, use less power than old tubes or bulbs and run cool where air barely moves. After mounting, brightness gets tested and the job gets checked against electrical safety codes.',
+        body: 'We ask what happens in the room, measure headroom, sketch the floor and only then plan fixture spots and cable paths. For finished lower levels, recessed lighting is the go-to upgrade, and it drops neatly into a suspended grid. Each housing sits inside the ceiling plane, which keeps things tidy and spreads brightness without stealing the inches we just measured. LED versions keep steady output, use less power than old tubes or bulbs and run cool where air barely moves. After mounting, we test the brightness and check the job against electrical safety codes.',
       },
       {
         title: 'Basement Lighting Layouts in Bridgetown',
@@ -35,7 +35,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Bridgetown',
-        body: 'If moisture shows up, damp-rated fixtures go in and GFCI protection is added where that circuit calls for it. Rec rooms still feeding off their original line can overload once a full layout arrives, so the panel gets reviewed and capacity added when needed, priced beforehand. For unincorporated Green Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we pull permits where required.',
+        body: 'If moisture shows up, damp-rated fixtures go in and GFCI protection is added where that circuit calls for it. Capacity needs the same attention, since rec rooms still feeding off their original line can overload once a full layout arrives, so the panel gets reviewed and capacity added when needed, priced beforehand. For unincorporated Green Township, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections, and we pull permits where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Basement Lighting',

@@ -4,7 +4,7 @@ export const greenhills: LocationServiceCopy = {
   localParagraph:
     'Greenhills was built by the federal government as a Greenbelt town in the late 1930s, and its original plans left out basements. So a sewer backup here often appears in a ground-floor tub or toilet rather than a floor drain. By Census figures the median home dates to 1955 and about a third are rented, many in attached rows that may share a lateral. Most lines are old clay or iron that roots can find. You approve a written price before the pipe is touched.',
   emergencyParagraph:
-    'Sewage welling up in a ground-floor tub is dirty water, so shut that bathroom door on kids and pets. Turn off the washer and dishwasher, and if your row shares a lateral, knock on the neighbors’ doors. Should it keep creeping up with the shutoff close at hand, close it. A plumber usually arrives the same day, weekends too.',
+    'Sewage welling up in a ground-floor tub is dirty water, so shut that bathroom door to keep kids and pets away from it. Turn off the washer and dishwasher, since whatever they send down has nowhere to go but back up into that tub, and if your row shares a lateral, knock on the neighbors’ doors so they hold off too. Should it keep creeping up with the shutoff close at hand, close it. A plumber usually arrives the same day, weekends too.',
   commonIntro:
     'Homes without basements give different warnings than most, and in Greenhills, they usually start on the ground floor.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'Who arranges the sewer repair when I rent a townhome in Greenhills?',
-      a: 'The landlord or manager books it, so send them a dated note or email. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the plumbing fixtures they supply in good and safe working order. Lease quarrels are outside our trade, while the lateral is squarely in it. The owner signs off on the price.',
+      a: 'The landlord or manager books it, so send them a dated note or email. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the plumbing fixtures they supply in good and safe working order. Lease quarrels are outside our trade, while the lateral is squarely in it, so we work for the owner, who signs off on the price.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Greenhills',
-        body: 'Through the cleanout goes a lens on a cable, and the picture plays on a screen beside you. Root growth is sawn back by a cable head, and a jetter scours off grease and sludge. The lens then travels the line again to inspect what the clog had concealed. Failed pipe means a flat price on paper before a spade comes out. Pipe still holding its round shape is a candidate for a liner, while a flattened or parted length gets swapped. You hear whose side of the boundary the defect lies on and keep the recording, and in an attached row every owner on that lateral can view it.',
+        body: 'Through the cleanout goes a lens on a cable, and the picture plays on a screen beside you. Root growth is sawn back by a cable head and a jetter scours off grease and sludge, then the lens travels the line again to inspect what the clog had concealed. If that second pass shows failed pipe, its shape decides the fix: pipe still holding its round shape is a candidate for a liner, while a flattened or parted length gets swapped, and you get a flat price on paper before a spade comes out. You hear whose side of the boundary the defect lies on and keep the recording, and in an attached row every owner on that lateral can view it.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Greenhills',
@@ -46,7 +46,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right away when sewage backs up in Greenhills?',
-        a: 'Get everyone, kids and pets above all, away from the fixture that is overflowing, and let nothing in the house drain. If it keeps creeping and the shutoff is easy to get at, close it. Carpet, drywall or subfloor that drank in sewage is contaminated and comes out instead of being cleaned.',
+        a: 'Get everyone, kids and pets above all, away from the fixture that is overflowing, and let nothing in the house drain, because every flush or sink adds to what comes back up. If it keeps creeping and the shutoff is easy to get at, close it. Once the flow stops, treat soaked materials as lost: carpet, drywall or subfloor that drank in sewage is contaminated and comes out instead of being cleaned.',
       },
       {
         q: 'What does sewer backup repair cost in Greenhills?',

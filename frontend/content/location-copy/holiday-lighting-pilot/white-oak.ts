@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'Across White Oak, the typical holiday job is a ranch with a long, low eave that has to look straight. Census figures date the median house to 1968, and most are detached homes on their own lots, split between the Green and Colerain township sides. That era brings foundation shrubs, a big front tree and a driveway beside the garage. Apartment complexes are here too, so renters ask the landlord first. Our crew walks the yard, counts the outside receptacles and quotes the layout before unloading a ladder.',
+    'Across White Oak, the typical holiday job is a ranch with a long, low eave that has to look straight. Census figures date the median house to 1968, and most are detached homes on their own lots, split between the Green and Colerain township sides. That era brings foundation shrubs, a big front tree and a driveway beside the garage, all of which shape the layout. Apartment complexes are here too, and renters in them ask the landlord first. On any property, our crew walks the yard, counts the outside receptacles and quotes the layout before unloading a ladder.',
   commonIntro:
     'On both township sides of White Oak, owners of mid-century houses tend to come to us with one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in White Oak',
-        body: 'A low roof still means ladder work on cold, slick shingles, so our installers handle it in White Oak. A visit to look at the house and give an estimate starts things off, the design is agreed next, and the install usually takes a single day for most homes. Fasteners are placed to hang on through sleet and wind. With the January low averaging about 23°F by NOAA figures and frost on the roof ending safe work, booking early is smart. The schedule tightens fast once November starts.',
+        body: 'A low roof still means ladder work on cold, slick shingles, so our installers handle it in White Oak. A visit to look at the house and give an estimate starts things off, the design is agreed next, and the install usually takes a single day for most homes, with fasteners placed to hang on through sleet and wind. The weather sets the calendar as well: with the January low averaging about 23°F by NOAA figures and frost on the roof ending safe work, booking early is smart, and the schedule tightens fast once November starts.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in White Oak',
-        body: 'Eaves, a wrapped tree and shrub nets together can overload one garage outlet, so we run them on separate circuits. Every outside connection is weather-rated and protected by GFCI. When a stretch goes out, try the GFCI reset button first and then the breaker. Unplug any set with a broken socket or a plug that feels hot. We return for fixes during the season, and the takedown is fixed when you book.',
+        body: 'Eaves, a wrapped tree and shrub nets together can overload one garage outlet, so we run them on separate circuits. Every outside connection is weather-rated and protected by GFCI, and that GFCI is where to start when a stretch goes out: try its reset button first and then the breaker. Unplug any set with a broken socket or a plug that feels hot. We return for fixes during the season in White Oak, and the takedown is fixed when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const whiteOak: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a holiday lighting quote worked out in White Oak?',
-        a: 'We look at the size of the house, how elaborate the design is and the materials. Outlining a ranch eave on its own sits at the low end, and adding a wrapped tree, shrub nets and a lit drive moves it up. The flat figure is yours to approve first.',
+        a: 'We look at the size of the house, how elaborate the design is and the materials it takes. Outlining a ranch eave on its own sits at the low end, while adding a wrapped tree, shrub nets and a lit drive moves the figure up. Whatever you settle on, the flat figure is yours to approve first.',
       },
       {
         q: 'Is November too late to book holiday lights in White Oak?',

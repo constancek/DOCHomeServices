@@ -12,7 +12,7 @@ export const mountAdams: LocationServiceCopy = {
     },
     {
       q: 'My flat in Mount Adams has an ugly hall light. Can my landlord let you change it?',
-      a: 'Yes, as long as the owner or the manager arranges the visit, because the fixture belongs to them. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts upkeep of the electrical fixtures an owner supplies on the owner. Leases aren’t our trade. A dead bulb, though, you can swap tonight.',
+      a: 'Yes, as long as the owner or the manager arranges the visit, because the fixture belongs to them. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts upkeep of the electrical fixtures an owner supplies on the owner, and since leases aren’t our trade, we take the booking from them. A dead bulb in that hall light, though, you can swap tonight.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Adams',
-        body: 'Almost any fixture you buy today runs LED bulbs, which throw steady light, draw less from the panel, stay cool and rarely burn out. In a galley kitchen on the hill, one ceiling light leaves your hands in shadow, so a second fixture over the sink earns its place. Over a dining table, aim the chandelier at the plates rather than the corners, and let a lamp or two handle the rest of the room.',
+        body: 'Almost any fixture you buy today runs LED bulbs, which throw steady light, draw less from the panel, stay cool and rarely burn out, so the real choice is where the light lands. In a galley kitchen on the hill, one ceiling light leaves your hands in shadow, and a second fixture over the sink earns its place. Over a dining table the same thinking applies: aim the chandelier at the plates rather than the corners, and let a lamp or two handle the rest of the room.',
       },
     ],
     whyTitle: 'Why Owners of Older Flats in Mount Adams Choose Us for Light Fixtures',

@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Paddock Hills',
-        body: 'The fan’s condition decides this, not the age of the house. Some older houses in Paddock Hills have a fairly new fan from a remodel, and if its housing is secure and the duct exits outdoors, a worn motor, a loose connection or a bad switch is a simple repair. The fans in many 1960s and 1970s apartment buildings are another story. Older, undersized or blowing into the attic, they usually call for a correctly rated replacement. Landlords get both prices. Our electricians weigh cost, safety, venting and airflow before recommending either.',
+        body: 'The fan’s condition decides this, not the age of the house. Some older houses in Paddock Hills have a fairly new fan from a remodel, and if its housing is secure and the duct exits outdoors, a worn motor, a loose connection or a bad switch is a simple repair. The fans in many 1960s and 1970s apartment buildings are another story, since older, undersized units or ones blowing into the attic usually call for a correctly rated replacement. Landlords get both prices, and our electricians weigh cost, safety, venting and airflow before recommending either.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Paddock Hills',
@@ -40,7 +40,7 @@ export const paddockHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents in Paddock Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians first check how the fan moves air and where it vents. Repairing your fan is our first choice when it makes sense. A new one is wired and vented to code for a price you’ve approved.',
+      'Our licensed electricians first check how the fan moves air and where it vents, since that shows whether a repair will hold. Repairing your fan is our first choice when it makes sense, and a new one is wired and vented to code for a price you’ve approved.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for bathroom fan work in Paddock Hills?',

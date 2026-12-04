@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Villa Hills sits along the Ohio River in Kenton County, and Census figures show its houses are mostly owner-occupied and went up between the Kennedy years and the end of the last century. Holiday displays here mostly mean a wide eave line stretching past the garage, evergreen shrubs hugging the foundation, and a driveway that wants edging. Long eaves eat lights and load in equal measure. So the first visit covers the yard, every exterior receptacle and the panel behind it, with a flat quote before anyone goes up.',
+    'Villa Hills sits along the Ohio River in Kenton County, and Census figures show its houses are mostly owner-occupied and went up between the Kennedy years and the end of the last century. Holiday displays here mostly mean a wide eave line stretching past the garage, evergreen shrubs hugging the foundation, and a driveway that wants edging. Those long eaves eat lights and electrical load in equal measure, so the first visit covers the yard, every exterior receptacle and the panel behind it, with a flat quote before anyone goes up.',
   commonIntro:
     'Wide eaves and established yards explain most calls from Villa Hills. The reasons we hear:',
   localFaqs: [
     {
       q: 'Why does my outdoor outlet keep tripping once the lights are on in Villa Hills?',
-      a: 'Usually because the whole eave line, the shrubs and the driveway all hang off one receptacle. A wide house in Villa Hills needs a lot of bulbs. We split the runs between separate circuits and put each on GFCI coverage, so evenings stay lit without a trip to the panel.',
+      a: 'Usually because the whole eave line, the shrubs and the driveway all hang off one receptacle, and a wide house in Villa Hills needs a lot of bulbs to cover. We split the runs between separate circuits and put each on GFCI coverage, so evenings stay lit without a trip to the panel.',
     },
     {
       q: 'Can the evergreens along my foundation in Villa Hills be lit too?',
@@ -31,7 +31,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Villa Hills',
-        body: 'A low roof still turns slick on a December morning in Villa Hills, and keeping your family off it is the point of hiring us. The sequence is a walk-around with you, a design and flat price you approve, then one install visit, which most homes need for only a single day. Our clips are chosen for the gutter and shingle type, so a winter gust doesn’t peel a run loose. NOAA puts the normal January low near 23°F, and ice on shingles ends safe climbing, which is why openings from November go quickly. Book early.',
+        body: 'A low roof still turns slick on a December morning in Villa Hills, and keeping your family off it is the point of hiring us. The sequence starts with a walk-around with you, then a design and flat price you approve, then one install visit, which most homes need for only a single day. Our clips are chosen for the gutter and shingle type, so a winter gust doesn’t peel a run loose once it is up. NOAA puts the normal January low near 23°F, and ice on shingles ends safe climbing, so openings from November go quickly and an early booking is the surest way to get a date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Villa Hills',

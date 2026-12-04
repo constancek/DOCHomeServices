@@ -31,11 +31,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth it for management when several units report allergy or asthma trouble, when ground-floor homes smell musty, when tenants complain of dust that returns fast, or when bath fans can’t keep up with steam. It isn’t worth it when the real problem is filters nobody has changed; new filters may be all a building needs. One stuffy unit may only need a portable purifier. Mold from a leaking pipe or roof is a repair first. Tenants can help by running fans, keeping vents clear and reporting dirty filters to the office in writing.',
+        body: 'Equipment is worth it for management when several units report allergy or asthma trouble, when ground-floor homes smell musty, when tenants complain of dust that returns fast, or when bath fans can’t keep up with steam. It isn’t worth it when the real problem is filters nobody has changed, since new filters may be all a building needs, and one stuffy unit may only need a portable purifier. Mold from a leaking pipe or roof is a repair first. Day to day, tenants can help by running fans, keeping vents clear and reporting dirty filters to the office in writing.',
       },
       {
         title: 'Humidity and Filtration for Homes in the Villages of Roll Hill',
-        body: 'Cincinnati summers are humid, and a hilltop apartment with the windows shut still holds that moisture in closets and bathrooms. Winter heat dries the same rooms out. A dehumidifier or humidifier on the HVAC system evens that out, and a whole-home purifier or media filter at each air handler removes airborne germs, bacteria and mold spores from every room on the duct run.',
+        body: 'Cincinnati summers are humid, and a hilltop apartment with the windows shut still holds that moisture in closets and bathrooms, then winter heat dries the same rooms out. A dehumidifier or humidifier on the HVAC system evens out both seasons. The same system can carry a whole-home purifier or media filter at each air handler, which removes airborne germs, bacteria and mold spores from every room on the duct run.',
       },
     ],
     whyTitle: 'Why Residents and Managers in the Villages of Roll Hill Choose Us for Indoor Air Quality',

@@ -4,17 +4,17 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'Before your utility puts power back on at a house in Williamsburg, the owner’s equipment has to be repaired by a licensed electrician and, typically, passed by an inspector. In this old village, a little over one home in four predates 1940 by Census figures, with the median at 1961. That age shows when the meter comes out, since original fuse boxes, grounding below modern code and sockets warmed for decades give the inspector more to examine. You see our price in writing after the diagnosis.',
   emergencyParagraph:
-    'In Williamsburg, a pulled meter shuts down the furnace or air conditioner and idles the sump pump, and each extra day adds to the bill. Give a meter box swinging off an old wall plenty of room. Wires on the ground go to 911 and your utility first. Most calls get a same-day electrician, weekends included.',
+    'In Williamsburg, a pulled meter shuts down the furnace or air conditioner and idles the sump pump, and each extra day adds to the bill. While you wait, give a meter box swinging off an old wall plenty of room, and if wires are on the ground, call 911 and your utility before anyone else. Most calls get a same-day electrician, weekends included.',
   commonIntro:
     'Among the older and newer houses of Williamsburg, a cut service usually begins with one of these:',
   localFaqs: [
     {
       q: 'I inherited an older house in Williamsburg with the power off. What happens next?',
-      a: 'We begin outside at the service and work toward the panel, because equipment that has sat dead for a long time earns a slower look before anything is energised. Plenty pass with a short inspection; a few become a panel replacement. We tell you which once we have looked, and the written price comes before the work.',
+      a: 'We begin outside at the service and work toward the panel, because equipment that has sat dead for a long time earns a slower look before anything is energized. Plenty pass with a short inspection; a few become a panel replacement. We tell you which once we have looked, and the written price comes before the work.',
     },
     {
       q: 'Who books the repair when a rented house in Williamsburg has no power?',
-      a: 'Its owner. Under ORC 5321.04, an Ohio landlord has to keep the wiring and electrical equipment supplied with a rental safe and repaired. A tenant should tell the owner about the cut, or about the utility’s notice, in a dated note and keep a copy. We restore power, not leases, and the owner approves our quote.',
+      a: 'Its owner. Under ORC 5321.04, an Ohio landlord has to keep the wiring and electrical equipment supplied with a rental safe and repaired, so the call is theirs to make. A tenant should tell the owner about the cut, or about the utility’s notice, in a dated note and keep a copy. We restore power, not leases, and the owner approves our quote before work starts.',
     },
     {
       q: 'What parts of the electric service belong to a homeowner in Williamsburg?',
@@ -37,11 +37,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Williamsburg',
-        body: 'Bare conductors, a scorched socket, an unsafe panel or grounding that simply isn’t there will each earn a service in Williamsburg a tag from the crew. Covering the damage won’t persuade anyone to lift it. That happens after our licensed electrician fixes what caused it and the repair passes inspection. Hand us whatever paper was left at the door, because the reason written on it shortens the search. A locked or empty meter socket is the utility’s business; the state treats meter tampering as a criminal offence, and power on a faulted service just restarts the danger.',
+        body: 'Bare conductors, a scorched socket, an unsafe panel or grounding that simply isn’t there will each earn a service in Williamsburg a tag from the crew. Covering the damage won’t persuade anyone to lift it. That happens only after our licensed electrician fixes what caused it and the repair passes inspection. Hand us whatever paper was left at the door, because the reason written on it shortens the search. A locked or empty meter socket is the utility’s business, so leave it alone: the state treats meter tampering as a criminal offense, and power on a faulted service just restarts the danger.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Williamsburg',
-        body: 'An older house in Williamsburg that was left dark through a long estate settlement, or a rental waiting on its next lease, may carry a panel and grounding well behind code. After that long without power, it is looked over closely before any meter goes back. Refitting the old equipment and fitting a modern, right-sized service take roughly equal labour and permit costs, and refitting original gear means paying again before long. We quote both.',
+        body: 'An older house in Williamsburg that was left dark through a long estate settlement, or a rental waiting on its next lease, may carry a panel and grounding well behind code, so after that long without power it is looked over closely before any meter goes back. Refitting the old equipment and fitting a modern, right-sized service take roughly equal labor and permit costs, and refitting original gear means paying again before long. We quote both so you can see that difference on paper.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for disconnection repair in Williamsburg?',
-        a: 'Whatever broke sets the figure. Replacing a melted socket on a house in Williamsburg is modest next to rebuilding the whole service on a pre-war home. You get one flat number on paper after the diagnosis and say yes or no before we touch anything. Your utility handles its own charges. Qualifying homeowners can finance the work.',
+        a: 'Whatever broke sets the figure. Replacing a melted socket on a house in Williamsburg is modest next to rebuilding the whole service on a pre-war home. You get one flat number on paper after the diagnosis and say yes or no before we touch anything. That figure covers our work only, since your utility handles its own charges, and qualifying homeowners can finance it.',
       },
       {
         q: 'How quickly can power come back to a house in Williamsburg?',
@@ -58,7 +58,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'Is it legal to put the meter back in myself?',
-        a: 'No. Any lock and the meter itself belong to the utility, and in Ohio tampering with either counts as a criminal offence. Leaving the law aside, the problem that got the service cut is still unrepaired, and early power simply lands on it. Repair and inspection have to happen first.',
+        a: 'No. Any lock and the meter itself belong to the utility, and in Ohio tampering with either counts as a criminal offense. Leaving the law aside, the problem that got the service cut is still unrepaired, so power restored early simply lands on it again. Repair and inspection have to happen first.',
       },
     ],
   },

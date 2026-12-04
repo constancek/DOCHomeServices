@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'Plumbing repair in Moscow means working on some of the oldest houses we visit. Census figures show most homes in the village predate 1940, and almost all are detached houses with owners living in them. In houses that age, fixtures have usually been replaced piecemeal, so a newer toilet may sit beside a tub valve from decades back, and flow that has weakened at every tap is a common first complaint. We find which part let go, and you okay a flat rate before work starts.',
   emergencyParagraph:
-    'If a commode overflows or a lavatory riser cracks, water sinks through old floors into the plaster beneath, spreading hourly. Twist the main valve shut. Mop up so an aging parent won’t slip. From October 25 on, typical first-freeze timing in National Weather Service records, exterior-wall lines are vulnerable. We arrive the same day on most calls, weekends too.',
+    'If a commode overflows or a lavatory riser cracks, water sinks through old floors into the plaster beneath and spreads further every hour, so twist the main valve shut first. Then mop up so an aging parent won’t slip. From October 25 on, typical first-freeze timing in National Weather Service records, lines in exterior walls are vulnerable as well. We arrive the same day on most calls in Moscow, weekends too.',
   commonIntro:
     'In the pre-war houses along the river in Moscow, plumbing trouble usually announces itself like this:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Moscow',
-        body: 'When only the bathroom basin has gone feeble, unscrew the aerator at its tip and rinse the grit out. If the kitchen, tub and basin have all faded, an old gate valve or the incoming line is choking the house. A drain that refills with gunk weeks after clearing might hide a fouled trap or a deeper snag. Our plumber sorts out which, and patches in a pre-war house stop piling up.',
+        body: 'When only the bathroom basin has gone feeble, unscrew the aerator at its tip and rinse the grit out. If the kitchen, tub and basin have all faded together, the trouble sits upstream, where an old gate valve or the incoming line is choking the house. A drain that refills with gunk weeks after clearing might hide a fouled trap or a deeper snag. Our plumber sorts out which it is and fixes the cause, so the patches in a pre-war house stop piling up.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What counts as plumbing repair for a house in Moscow?',
-        a: 'Hissing commodes, leaky spouts on clawfoot or built-in tubs, shower controls, sluggish basins, feeble or erratic pressure, concealed drips and new washer or dishwasher connections. Swapping out old supply pipe or a sewer lateral is separate work, and our plumber says so when that turns out to be the culprit.',
+        a: 'Plumbing repair covers hissing commodes, leaky spouts on clawfoot or built-in tubs, shower controls, sluggish basins, feeble or erratic pressure, concealed drips and new washer or dishwasher connections. Swapping out old supply pipe or a sewer lateral is separate work, and if that turns out to be the culprit behind one of these problems, our plumber says so.',
       },
       {
         q: 'How is the price of a plumbing repair set in Moscow?',

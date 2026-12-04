@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington is a river city of rowhouses and brick doubles, and that shapes nearly every outlet call we take there. Census figures put the median home at 1947, with about six in ten built before 1960, when a parlor got a receptacle or two. So people string cords along baseboards, and plenty of outlets have no ground. Nearly half of homes are rented. We test the device, whatever feeds it and the panel, tell you when a reset cures it, and quote before touching anything.',
+    'Covington is a river city of rowhouses and brick doubles, and that shapes nearly every outlet call we take there. Census figures put the median home at 1947, with about six in ten built before 1960, when a parlor got a receptacle or two. Rooms wired that sparsely leave people stringing cords along baseboards, and plenty of outlets have no ground. Nearly half of homes are rented, and whether you own or rent, we test the device, whatever feeds it and the panel, tell you when a reset cures it, and quote before touching anything.',
   emergencyParagraph:
-    'Treat as urgent any wall plate giving off heat, a receptacle with tan streaks or a scorched odor, a plug fused into the wall, a tingle through a toggle, or a breaker refusing to stay set. Standing somewhere dry, shut off that breaker. With smoke or flame, leave and call 911. Most such visits happen that day, weekends included.',
+    'Treat as urgent any wall plate giving off heat, a receptacle with tan streaks or a scorched odor, a plug fused into the wall, a tingle through a toggle, or a breaker refusing to stay set. Until we arrive, stand somewhere dry and shut off that breaker, and if there is smoke or flame, leave and call 911. In Covington, most such visits happen that day, weekends included.',
   commonIntro:
     'From MainStrasse to Licking Riverside and the blocks between, these four keep turning up in Covington:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Covington',
-        body: 'Think of a GFCI as a bookkeeper for electrons. Whatever leaves along the hot conductor ought to return along the neutral. A missing amount means a leak, maybe through someone gripping a damp faucet, and the device trips at once. Moisture itself goes unnoticed, though it causes most of those leaks. Code expects this protection in kitchens, bathrooms, garages, basements and outside. Around Covington, we find gaps in old basements, rowhouse kitchens and baths remodeled decades back. USB receptacles are simply handy beside a bed or desk where phones and tablets charge.',
+        body: 'Think of a GFCI as a bookkeeper for electrons. Whatever leaves along the hot conductor ought to return along the neutral, and a missing amount means a leak, maybe through someone gripping a damp faucet, so the device trips at once. Moisture itself goes unnoticed, though it causes most of those leaks. Code expects this protection in kitchens, bathrooms, garages, basements and outside. Around Covington, we find gaps in old basements, rowhouse kitchens and baths remodeled decades back. On the convenience side, USB receptacles are simply handy beside a bed or desk where phones and tablets charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Covington',
-        body: 'Do some legwork before booking anyone in Covington. A lone GFCI can guard receptacles rooms away, so hunt for one near a tub, a laundry sink, a kitchen counter or a back step, and push its reset. Apartment units usually hide a small breaker box in a closet or hall; look for a lever pointing the wrong way. Old parlors sometimes had a doorway toggle running a lamp receptacle, so flip it. Power back means no visit. Adding USB ports or a smart switch is an upgrade, never a cure. Heat, humming, scorch marks, sparks, or a breaker that drops again right after resetting call for an electrician.',
+        body: 'Do some legwork before booking anyone in Covington. A lone GFCI can guard receptacles rooms away, so hunt for one near a tub, a laundry sink, a kitchen counter or a back step, and push its reset. Apartment units usually hide a small breaker box in a closet or hall, where you’re looking for a lever pointing the wrong way. Old parlors sometimes had a doorway toggle running a lamp receptacle, so flip it too. If power comes back, no visit is needed. Adding USB ports or a smart switch is an upgrade, never a cure. Heat, humming, scorch marks, sparks, or a breaker that drops again right after resetting call for an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Covington',
-        body: 'Behind fresh paint, rowhouses in Covington can still hide original circuits. So before a receptacle gets added, the breaker box and its branch runs get tested. A full box, or wire too tired for more load, goes on the estimate in plain words, with Electrical Panel Replacement or Home Rewiring priced as a separate line. You pick. Work meets code, and we file whatever permit applies and book the inspector.',
+        body: 'Behind fresh paint, rowhouses in Covington can still hide original circuits, so before a receptacle gets added, the breaker box and its branch runs get tested. A full box, or wire too tired for more load, goes on the estimate in plain words, with Electrical Panel Replacement or Home Rewiring priced as a separate line so you can pick what to do. Work meets code, and we file whatever permit applies and book the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Switches and Outlets',

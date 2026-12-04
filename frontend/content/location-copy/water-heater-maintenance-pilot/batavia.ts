@@ -27,20 +27,20 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Batavia',
-        body: 'Job one is emptying the heater and chasing the grit out with fresh water. Every tap water supply carries minerals that drop and harden into a bed below the water; the flame or elements then fight through that bed, and the tank pops, or showers fade early. Job two is the anode, a rod that rusts on purpose to spare the shell; if it’s nearly gone, you get a price. Then we yank the relief valve lever and follow its pipe down. Gas units: burner, pilot, flue, gas cock. Electric units: elements and thermostats. A brittle cellar spigot gets eased, never forced. Repairs happen only with your nod.',
+        body: 'Job one is emptying the heater and chasing the grit out with fresh water. Every tap water supply carries minerals that drop and harden into a bed below the water, and the flame or elements then fight through that bed, so the tank pops or showers fade early. Job two is the anode, a rod that rusts on purpose to spare the shell; if it’s nearly gone, you get a price. Then we yank the relief valve lever and follow its pipe down. On a gas unit we check the burner, pilot, flue and gas cock, and on an electric one the elements and thermostats. A brittle cellar spigot gets eased, never forced, and repairs happen only with your nod.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Here’s when it pays: a heater that works yet has sat undrained for years, keys to a home that came with no service history, or the first pops of sediment. Owners of apartment buildings in the village gain most, getting each closet done on one trip. Here’s when it doesn’t: steel already leaking, which no rinse can seal, so a new heater is next. Brown hot water, or a heater limping toward its end, gets the same answer from us, which is to keep your money for the swap. Owners comfortable with a hose can run a little off the spigot between visits. We usually recommend yearly.',
+        body: 'Here’s when it pays: a heater that works yet has sat undrained for years, keys to a home that came with no service history, or the first pops of sediment. Owners of apartment buildings in the village gain most, since each closet gets done on one trip. Here’s when it doesn’t: steel already leaking, which no rinse can seal, so a new heater is next. Brown hot water, or a heater limping toward its end, gets the same answer from us, which is to keep your money for the swap. For a heater worth keeping, we usually recommend a yearly visit, and owners comfortable with a hose can run a little off the spigot in between.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Batavia',
-        body: 'Storage models get emptied and their anode inspected. Tankless models get descaled: we circulate cleaning solution through the heat exchanger and pick debris off the inlet screen. Gas is the leading heat source in Batavia, so lots of village heaters have a burner and flue for us to examine; electric ones get element readings. Tankless could make sense when a storage tank finally goes.',
+        body: 'Storage models get emptied and their anode inspected, while tankless models get descaled: we circulate cleaning solution through the heat exchanger and pick debris off the inlet screen. The fuel shapes the rest of the visit. Gas is the leading heat source in Batavia, so lots of village heaters have a burner and flue for us to examine, and electric ones get element readings instead. When a storage tank finally goes, tankless could make sense as its replacement.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellars beneath pre-war houses and closets in apartment buildings are where we spend our time in Batavia. Each technician is licensed, insured, screened and drug tested, and you okay the flat rate up front.',
+      'Cellars beneath pre-war houses and closets in apartment buildings are where we spend our time in Batavia. Whichever one your heater sits in, the technician who comes is licensed, insured, screened and drug tested, and you okay the flat rate up front.',
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Batavia?',

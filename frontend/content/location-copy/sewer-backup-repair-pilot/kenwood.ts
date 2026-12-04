@@ -33,11 +33,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Kenwood',
-        body: 'Our plumber lowers a camera through the cleanout and you ride along on the monitor. Roots get trimmed by a cable head, grease and silt by the jetter, and then the lens travels the run once more to prove the pipe behind the old blockage holds. Where the pipe has failed, you get a quoted price in writing before any excavation. Intact pipe can often take a liner, and a folded or separated length is replaced. We show you which side of the property boundary the fault occupies and hand over the photos and video.',
+        body: 'Our plumber lowers a camera through the cleanout and you ride along on the monitor. Roots get trimmed by a cable head, grease and silt by the jetter, and then the lens travels the run once more to prove the pipe behind the old blockage holds. Where the pipe has failed, the type of damage sets the fix: intact pipe can often take a liner, and a folded or separated length is replaced, with a quoted price in writing before any excavation. We also show you which side of the property boundary the fault occupies and hand over the photos and video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Kenwood',
-        body: 'A snake punches through and retreats, and the seam keeps its roots, the walls keep their grease and the belly keeps its pool. So the run closes up again at much the old rhythm. Owners in Kenwood who keep paying for repeat snakings are mostly paying for a diagnosis nobody made. Video from the line puts a stop to that.',
+        body: 'A snake punches through the blockage and retreats, but the seam keeps its roots, the walls keep their grease and the belly keeps its pool, so the run closes up again at much the old rhythm. Owners in Kenwood who keep paying for repeat snakings are mostly paying for a diagnosis nobody made. Video from the line puts a stop to that, because it shows which of those causes is actually there.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How much should I expect to pay for sewer backup repair in Kenwood?',
-        a: 'The cause sets it, plus whether any pipe has failed. Trimming roots out of a 1960s lateral is a lighter bill than renewing a sunken run beneath the driveway. Nobody here quotes by phone. After the camera, you see a quoted price in writing and approve it before work, with financing for qualifying homeowners.',
+        a: 'The cause sets it, plus whether any pipe has failed. Trimming roots out of a 1960s lateral is a lighter bill than renewing a sunken run beneath the driveway, which is why nobody here quotes by phone. After the camera, you see a quoted price in writing and approve it before work, with financing for qualifying homeowners.',
       },
       {
         q: 'Is trenching always needed for a broken sewer in Kenwood?',

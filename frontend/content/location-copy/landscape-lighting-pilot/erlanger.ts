@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'A lot of landscape lighting work in Erlanger is fixing or replacing a system someone put in years ago, where the lights nearest the transformer still glow and the far ones have faded to a weak yellow. Census figures put the median home at 1976, with much of the city built in the 1950s through the 1970s, so the shade trees are tall now and the foundation beds are deep. Complexes add shared lawns. We walk the yard, plan the runs and quote a flat price before work starts.',
+    'A lot of landscape lighting work in Erlanger is fixing or replacing a system someone put in years ago, where the lights nearest the transformer still glow and the far ones have faded to a weak yellow. Census figures put the median home at 1976, with much of the city built in the 1950s through the 1970s, so the shade trees are tall now and the foundation beds are deep. The city’s complexes add shared lawns that need light as well. We walk the yard, plan the runs and quote a flat price before work starts.',
   commonIntro:
     'Most owners in Erlanger call about an old system that has given up or a yard that never had one. These four are the usual reasons.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Erlanger',
-        body: 'Shade trees planted across Erlanger in the 1960s now reach well over the roofline, so a narrow spot or an in-ground well light aimed up the trunk, often from two sides, is how they come back at night. Short walk lights handle the front path, low heads can trace the driveway, and a flood can wash the facade. We hang LED only, whose small draw keeps the back fence as bright as the front stoop. Schedule it by photocell, timer, motion or phone-based smart control, with zones and dimming. If the yard goes dark, try the timer, the GFCI receptacle and the breaker, then look for a cut cable.',
+        body: 'Shade trees planted across Erlanger in the 1960s now reach well over the roofline, so a narrow spot or an in-ground well light aimed up the trunk, often from two sides, is how they come back at night. Short walk lights handle the front path, low heads can trace the driveway, and a flood can wash the facade. We hang LED only, whose small draw keeps the back fence as bright as the front stoop. Schedule it by photocell, timer, motion or phone-based smart control, with zones and dimming. Whatever control you pick, if the yard goes dark, try the timer, the GFCI receptacle and the breaker first, then look for a cut cable.',
       },
       {
         title: 'Landscape Lighting Design in Erlanger',
-        body: 'Mid-century yards often have the bones for good lighting already, with mature trees, a long front bed and a walk to the door. We layer the light, starting with accent light on the trees and the front of the house, then path light along the walk and driveway, then feature light on any stonework or edging. It should look natural and even, never glaring. The benefits are a safer walk, lit entries for security, more curb appeal and a backyard you can use after sunset. We work out the layout with you on site before setting the price.',
+        body: 'Mid-century yards in Erlanger often have the bones for good lighting already, with mature trees, a long front bed and a walk to the door. We layer the light on those features, starting with accent light on the trees and the front of the house, then path light along the walk and driveway, then feature light on any stonework or edging. Built up in that order, it looks natural and even, never glaring. The layers do practical work as well: the walk is safer, the entries are lit for security, the house gains curb appeal and the backyard stays usable after sunset. We work out the layout with you on site before setting the price.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Erlanger',
@@ -40,7 +40,7 @@ export const erlanger: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Property Owners in Erlanger Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians plan each run with you, make sealed splices on direct-burial cable and size the transformer with capacity left over. That is how we fix dim old systems for good. The flat price comes first.',
+      'Licensed electricians plan each run with you, make sealed splices on direct-burial cable and size the transformer with capacity left over, which is how we fix dim old systems for good. The flat price comes before any of that work starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to light a yard in Erlanger?',
@@ -52,7 +52,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'How do you protect landscape lighting from winter in Erlanger?',
-        a: 'January lows at CVG average about 23°F (NOAA). We bury cable rated for it, use fixtures built for wet ground and waterproof each joint, and the transformer goes where snow will not drift over it. What fails here is the indoor wire nut buried in a bed and the transformer left sitting in the grass.',
+        a: 'January lows at CVG average about 23°F (NOAA), and two things fail in that cold: the indoor wire nut buried in a bed and the transformer left sitting in the grass. So we bury cable rated for it, use fixtures built for wet ground and waterproof each joint, and the transformer goes where snow will not drift over it.',
       },
     ],
   },

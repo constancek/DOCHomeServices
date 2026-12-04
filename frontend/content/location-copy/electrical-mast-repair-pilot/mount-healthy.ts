@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Mount Healthy is its own small city, and the Census puts its middle home at 1956, with roughly three in ten built before 1940. Half of households rent, many of them in small apartment buildings tucked between houses. On the oldest roofs, the boot around the service pipe has usually been patched over and over, and each patch buys less time. Postwar homes have younger hardware, though branches still find their wires. We go through the whole entrance and settle a price with you before starting.',
+    'Mount Healthy is its own small city, and the Census puts its middle home at 1956, with roughly three in ten built before 1940. Half of households rent, many of them in small apartment buildings tucked between houses. The age of the roof shapes what we find. On the oldest ones, the boot around the service pipe has usually been patched over and over, and each patch buys less time, while postwar homes have younger hardware, though branches still find their wires. We go through the whole entrance and settle a price with you before starting.',
   emergencyParagraph:
     'If a limb has torn the pipe from your house, sparks are coming off the cap, or half the rooms lost power, call us. Keep everyone away from a line lying in the yard or street and let Duke Energy Ohio know, because it can still be live. Most house-side calls get a same-day crew, weekends too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Mount Healthy',
-        body: 'Picture a line at the clamp on your wall. Toward the pole, plus the meter, it’s the utility’s. On the house side, the cap, pipe, riser, conductors and meter box are the homeowner’s. Work happens in four steps. Power gets cut, our electricians finish up, usually within a single day, an inspector looks it over, and the feed returns once it passes.',
+        body: 'Picture a line at the clamp on your wall. Everything toward the pole, plus the meter, is the utility’s, while on the house side the cap, pipe, riser, conductors and meter box are the homeowner’s, and that house side is what we repair. The work happens in four steps: power gets cut, our electricians finish the repair, usually within a single day, an inspector looks it over, and the feed returns once it passes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Mast Repair',

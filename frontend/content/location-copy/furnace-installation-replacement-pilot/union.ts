@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'Union has grown from 5,379 people in 2010 to 7,416 in 2020, and Census figures show 80.1% of its homes built since 2000. Most furnaces here sit in basements or utility rooms of newer houses, with venting already in place, so a replacement is usually a straight swap. Gas heats a little over half of homes. If yours is the original unit and only one part has failed, we’ll say a repair will do. Either way, the price is set before work starts.',
   emergencyParagraph:
-    'With January lows near 23F by National Weather Service records, a dead furnace in Union needs same-day work, more so with an infant or grandparent home. If you smell gas, get everyone outside before anyone flips a switch, then call the gas company. A carbon monoxide alarm empties the house. We manage it on most calls when stocked, weekends included.',
+    'With January lows near 23F by National Weather Service records, a dead furnace in Union needs same-day work, more so with an infant or grandparent home. A gas smell means everyone gets outside before anyone flips a switch, and the gas company gets the call from there, while a carbon monoxide alarm empties the house. We manage it on most calls when stocked, weekends included.',
   commonIntro:
     'Most houses in Union are from the 2000s, and their furnaces tend to show their age in the same few ways:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Union, and When a Repair Will Do',
-        body: 'Age of the subdivision doesn’t decide this; the furnace does. Plenty of units here are young enough that one failed igniter or pressure switch is the whole problem, and that’s a repair we’ll price as one. Replacing makes sense once the heat exchanger has cracked, since carbon monoxide is the risk and the furnace stays off. It also makes sense with repeat breakdowns, parts no longer made, or a second floor that stays cold after every fix, and for owners who’d rather replace in fall than gamble on January. You see both prices.',
+        body: 'Age of the subdivision doesn’t decide this; the furnace does. Plenty of units here are young enough that one failed igniter or pressure switch is the whole problem, and that’s a repair we’ll price as one. Replacing makes sense once the heat exchanger has cracked, since carbon monoxide is the risk and the furnace stays off. It also makes sense with repeat breakdowns, parts no longer made, or a second floor that stays cold after every fix, and for owners who’d rather replace in fall than gamble on January. The repair figure and the replacement figure both land in front of you.',
       },
       {
         title: 'Choosing the Right New Furnace in Union',
-        body: 'A furnace for a house in Union gets sized from a heat-loss calculation for that house, not from the sticker on the old one. Oversize it and it runs in spurts, overheating the basement while the second floor lags. Gas homes stay gas, all-electric homes stay electric, and a heat pump might earn one mention. Our check covers venting, the gas line and the ducts; then the old furnace leaves with us and the Boone County permit goes in. Afterward the heat feels even and the house sounds quieter.',
+        body: 'A furnace for a house in Union gets sized from a heat-loss calculation for that house, not from the sticker on the old one. Oversize it and it runs in spurts, overheating the basement while the second floor lags. Gas homes stay gas, all-electric homes stay electric, and a heat pump might earn one mention. Our check covers venting, the gas line and the ducts, and once the new furnace is in, the old one rides away with us and the Boone County permit goes in. Afterward the heat feels even and the house sounds quieter.',
       },
       {
         title: 'Financing a New Furnace in Union',
@@ -42,7 +42,7 @@ export const union: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Furnace Installation',
     whyParagraph:
-      'Newer houses in Union get the same care as old ones. Expect a technician with a license, insurance, a clean background check and a passed drug test, plus a flat price you approve and no overtime fees.',
+      'Newer houses in Union get the same care as old ones. The technician who shows up holds a license and insurance and has passed a background check and a drug test, and the flat price you approve comes with no overtime fees.',
     sharedFaqs: [
       {
         q: 'What should I budget for a new furnace in Union?',

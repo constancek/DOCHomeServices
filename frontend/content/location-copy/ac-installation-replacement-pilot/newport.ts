@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Close to half the housing in Newport is from before 1940, 46.5% by Census count, built long before anyone planned for ductwork. Cooling went in later, through chases cut between floors to a blower in the attic, with the condenser parked in a narrow side passage. Some flats never got ducts, so it’s add them or go ductless. About half the units are rented, which makes it the owner’s call. You see the price before any tools come out, and hear it from us if a repair will do.',
+    'Close to half the housing in Newport is from before 1940, 46.5% by Census count, built long before anyone planned for ductwork. Cooling went in later, through chases cut between floors to a blower in the attic, with the condenser parked in a narrow side passage. Some flats never got ducts at all, so the choice there is to add them or go ductless. About half the units are rented, which makes that choice the owner’s call. You see the price before any tools come out, and hear it from us if a repair will do.',
   emergencyParagraph:
-    'Around Cincinnati, the National Weather Service counts about 21 days a year at 90F or above, and a top-floor flat without cooling turns risky for elderly neighbors, babies and anyone with heart or lung trouble. If water drips through a ceiling from the air handler, shut it down. Stocked units usually go in that day, weekends included.',
+    'Around Cincinnati, the National Weather Service counts about 21 days a year at 90F or above, and on those days a top-floor flat without cooling turns risky for elderly neighbors, babies and anyone with heart or lung trouble. If the old air handler is also dripping water through a ceiling, shut it down so the leak stops while you wait. When we have the unit in stock, it usually goes in that day, weekends included.',
   commonIntro:
     'From pre-war houses to newer apartment buildings, these are the cases in Newport that lead to pricing new equipment:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Newport',
-        body: 'Tall, narrow houses gain heat unevenly, so we calculate the cooling load room by room for a Cincinnati summer and ignore the old nameplate. Oversizing gives quick, choppy cycles, a hot top floor and sticky air. We inspect every duct run for leaks and undersized branches, then match the condenser to the coil and blower. In a gangway or small yard, it needs a level pad and room to breathe. Ductless heads suit flats where ducts won’t fit. Panel or service work may involve Duke Energy Kentucky. We recover the old refrigerant and take everything away.',
+        body: 'In Newport, tall, narrow houses gain heat unevenly from floor to floor, so we calculate the cooling load room by room for a Cincinnati summer and ignore the old nameplate. An oversized unit runs quick, choppy cycles that leave a hot top floor and sticky air. We inspect every duct run for leaks and undersized branches, then match the condenser to the coil and blower so they work as a set. Squeezed into a gangway or small yard, the condenser still needs a level pad and room to breathe, and in flats where ducts won’t fit, ductless heads do the job instead. If the panel or service needs work, Duke Energy Kentucky may be involved. Once the new system runs, we recover the old refrigerant and take everything away.',
       },
       {
         title: 'Financing a New AC in Newport',
@@ -50,7 +50,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new AC cost for a house in Newport?',
-        a: 'It depends on how much cooling the building needs, whether it’s central or ductless, how much duct or electrical work is involved, how hard the attic and outdoor spot are to reach, and whether there was central air before. You approve one flat number first. Financing is available.',
+        a: 'It depends on how much cooling the building needs, whether it’s central or ductless, how much duct or electrical work is involved, how hard the attic and outdoor spot are to reach, and whether there was central air before. Whatever those add up to, you approve one flat number first, and financing is available.',
       },
       {
         q: 'When is it smarter to replace than repair an AC?',

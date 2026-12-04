@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Holiday lighting in Reading means planning for a prewar gable on one lot and a postwar cottage on the next. Census figures put the median home at 1956, so steep-roofed houses with porches and stoop steps share blocks east of Mill Creek with compact 1950s houses and their driveways. Prewar fronts seldom offer more than a lone exterior outlet. About four in ten homes are rentals, and tenants need the owner’s okay before clips touch gutters. We inspect the house, locate each plug and quote the plan before any climbing.',
+    'Holiday lighting in Reading means planning for a prewar gable on one lot and a postwar cottage on the next. Census figures put the median home at 1956, so steep-roofed houses with porches and stoop steps share blocks east of Mill Creek with compact 1950s houses and their driveways. Power is the usual limit, since prewar fronts seldom offer more than a lone exterior outlet. About four in ten homes are rentals, and tenants need the owner’s okay before clips touch gutters. We inspect the house, locate each plug and quote the plan before any climbing.',
   commonIntro:
     'Porches from before the war and modest postwar fronts set the tone for holiday work in Reading. Calls there tend to begin with one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Reading',
-        body: 'Steep prewar pitches are where holiday work turns dangerous, especially after ice glazes the shingles. That explains why our installers own every ladder and roof task, and why an autumn booking beats a December scramble; the calendar fills from November. Things open with an at-home consultation plus a written quote, followed by a design session and then installation. Each fastener is set firmly enough to stay through winter storms. NOAA normals log about 100 nights a year at or below freezing near Cincinnati, and clips need to outlast every one. Most homes are a single day.',
+        body: 'Steep prewar pitches are where holiday work turns dangerous, especially after ice glazes the shingles, so our installers handle every ladder and roof task themselves. It is also why an autumn booking beats a December scramble, since the calendar fills from November. The job opens with an at-home consultation and a written quote, followed by a design session and then installation, which takes a single day at most homes. Each fastener is set firmly enough to stay through winter storms, because NOAA normals log about 100 nights a year at or below freezing near Cincinnati, and the clips need to outlast every one.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Reading',
@@ -52,7 +52,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         q: 'In Reading, does paying professionals to hang holiday lights make sense?',
-        a: 'For many households, it hinges on ladders and teardown day. No relative scales a steep prewar roof in December, and January cleanup happens without anybody remembering it. Breaker loads and GFCI guarding also get mapped with the layout, so the porch outlet keeps working.',
+        a: 'For many households, it hinges on ladders and teardown day. When we hang the lights, no relative scales a steep prewar roof in December, and January cleanup happens without anybody having to remember it. We also map breaker loads and GFCI guarding along with the layout, so the porch outlet keeps working through the season.',
       },
     ],
   },

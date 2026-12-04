@@ -44,7 +44,7 @@ export const hartwell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for hot tub wiring in Hartwell?',
-        a: 'You get one flat number after we’ve had the panel cover off. Free breaker spaces, reserve capacity, how long the run to the tub is and whether the box needs replacing first are what move it, and work waits for your yes. Qualifying homeowners can spread the cost with financing.',
+        a: 'You get one flat number after we’ve had the panel cover off, because what’s inside sets the job. Free breaker spaces, reserve capacity, the length of the run out to the tub and whether the box needs replacing first are what move the figure, and no work starts until you say yes to it. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How long does hot tub wiring take in Hartwell?',

@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Camp Washington',
-        body: 'Summer air here is muggy and winter air dries out once the heat is on, and both seasons show indoors in Camp Washington. A dehumidifier tied into the system dries damp basements and the floors above, and a humidifier adds moisture through the cold months. A whole-house air cleaner on the return strips germs, dust and odors from every ducted room, which helps tenants with allergies.',
+        body: 'Summer air here is muggy and winter air dries out once the heat is on, and both seasons show indoors in Camp Washington. Each has its own fix, with a dehumidifier tied into the system drying damp basements and the floors above, and a humidifier adding moisture through the cold months. For what floats in the air year round, a whole-house air cleaner on the return strips germs, dust and odors from every ducted room, which helps tenants with allergies.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'How often should the filter be changed in a rental?',
-        a: 'When it looks dirty, and pets or long heating and cooling stretches make that sooner. The lease says who changes it. Landlords with several units should check every filter on one round, so none get skipped.',
+        a: 'When it looks dirty, and pets or long heating and cooling stretches make that sooner. Who does the changing depends on the lease, so check yours. Landlords with several units should check every filter on one round, so none get skipped.',
       },
     ],
   },

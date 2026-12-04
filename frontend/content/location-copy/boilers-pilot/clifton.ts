@@ -15,7 +15,7 @@ export const clifton: LocationServiceCopy = {
     },
     {
       q: 'Does the boiler in my Clifton home need a state inspection?',
-      a: 'A house or a building with five units or fewer doesn’t. ORC 4104.04 leaves those out of Ohio’s inspection program, provided a steam boiler stays at or under 15 psi and a hot water boiler at or under 160 psi. Bigger Clifton apartment buildings don’t get that pass, and their owners keep the state inspections up to date.',
+      a: 'A house or a building with five units or fewer doesn’t. ORC 4104.04 leaves those out of Ohio’s inspection program, provided a steam boiler stays at or under 15 psi and a hot water boiler at or under 160 psi. Bigger apartment buildings in Clifton don’t get that pass, so their owners keep the state inspections up to date.',
     },
   ],
   overrides: {
@@ -30,11 +30,11 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a Clifton house or apartment, a cold radiator is often just air. Feel the top: if it’s cold there and warm lower down, let the air out with a radiator key until water shows. Bleeding can pull the gauge down on a hot water system, and a low reading then needs a refill. The thermostat has to be set to heat and the boiler’s switch left on. If the rooms warm again, we aren’t needed. We are when pressure won’t hold, water collects beneath the boiler, a lockout code appears, or the burner flame looks yellow. Gas smell: get out of the building, then phone the gas company.',
+        body: 'In a Clifton house or apartment, a cold radiator is often just air. Feel the top: if it’s cold there and warm lower down, let the air out with a radiator key until water shows. Bleeding can pull the gauge down on a hot water system, and a low reading then needs a refill. Check too that the thermostat is set to heat and the boiler’s switch is left on. If the rooms warm again, we aren’t needed. We are when pressure won’t hold, water collects beneath the boiler, a lockout code appears, or the burner flame looks yellow. If you smell gas, get out of the building first, then phone the gas company.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Clifton?',
-        body: 'Judge the boiler, not the house. A 1938 house can have a boiler that is ten years old, and a failed circulator pump, zone valve or expansion tank on it is a repair. A leaking cast-iron section or vessel is where replacement comes up, and we price both side by side. Yearly service, about 60 to 90 minutes before heating season, keeps small faults from becoming a January no-heat call: we check pressure, the expansion tank, safety controls and the burner, and bleed the radiators. Clifton apartment owners with one boiler for many units get the most from that visit.',
+        body: 'Judge the boiler, not the house. A 1938 house can have a boiler that is ten years old, and a failed circulator pump, zone valve or expansion tank on it is a repair. A leaking cast-iron section or vessel is where replacement comes up, and we price both side by side. Whichever boiler you have, yearly service, about 60 to 90 minutes before heating season, keeps small faults from becoming a January no-heat call: we check pressure, the expansion tank, safety controls and the burner, and bleed the radiators. Apartment owners in Clifton with one boiler for many units get the most from that visit, since a single failure there reaches every unit.',
       },
     ],
     whyTitle: 'Why Clifton Residents and Landlords Call Us',
@@ -47,7 +47,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Clifton boiler?',
-        a: 'Repair it if one part failed and the vessel is sound. Pumps, valves, igniters and expansion tanks are parts, not a new boiler. A leaking heat exchanger, or repair bills every winter, is when we price replacement, and financing is available.',
+        a: 'Repair it if one part failed and the vessel is sound, because pumps, valves, igniters and expansion tanks are parts, and losing one doesn\'t mean you need a new boiler. A leaking heat exchanger, or repair bills every winter, is when we price replacement, and financing is available for that bigger job.',
       },
       {
         q: 'Why are some radiators cold in my Clifton house?',

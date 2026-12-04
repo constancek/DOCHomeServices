@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'In Oakley, the housing comes from two eras. Census figures show 47.7% of homes were built in 1939 or earlier and 12.5% in 2000 or later. The prewar houses were framed without ducts, so a wall-mounted head is the tidy way to cool an upstairs bedroom. Newer buildings call us for sunrooms and finished basements. Over half the homes are rented, and there the owner decides. You approve a fixed price before we drill, and we’ll point you somewhere else if a mini-split won’t solve it.',
+    'In Oakley, the housing comes from two eras. Census figures show 47.7% of homes were built in 1939 or earlier and 12.5% in 2000 or later. The prewar houses were framed without ducts, so a wall-mounted head is the tidy way to cool an upstairs bedroom, while newer buildings call us for sunrooms and finished basements. Over half the homes are rented, and in those the owner decides. Whoever signs, you approve a fixed price before we drill, and we’ll point you somewhere else if a mini-split won’t solve it.',
   commonIntro:
     'Four situations account for most ductless calls we take in Oakley:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Oakley, and Where It Doesn’t',
-        body: 'Oakley gets the most from ductless in prewar houses with no ducts upstairs, attics turned into bedrooms, enclosed porches, and home offices on their own schedule. It’s money poorly spent when the central system runs and a single bedroom lags. A return blocked by furniture, a filter nobody has changed since spring or a leaking joint in the basement duct usually explains that, and we check before we quote. A room opened for a few summer weekends can keep its window unit. If your central AC is close to finished, AC Installation & Replacement may cost you less overall. You see both prices side by side.',
+        body: 'Oakley gets the most from ductless in prewar houses with no ducts upstairs, attics turned into bedrooms, enclosed porches, and home offices on their own schedule. It’s money poorly spent when the central system runs and a single bedroom lags, because the cause is usually in the ductwork: a return blocked by furniture, a filter nobody has changed since spring or a leaking joint in the basement duct. We check for those before we quote. A room opened for a few summer weekends can keep its window unit. And if your central AC is close to finished, AC Installation & Replacement may cost you less overall, so you see both prices side by side.',
       },
       {
         title: 'Choosing the Right Mini-Split in Oakley',
-        body: 'In Oakley, a lone bedroom or sunroom takes a single-zone system, with a wall head inside and one condenser out by the foundation. A full second floor typically goes multi-zone, with a head per bedroom plumbed back to a shared condenser. Every room gets its own load calculation for a Cincinnati July; oversize a head and it blasts, quits and leaves the room sticky. Heads hang high, clear of bookshelves. The condenser lands on a level pad or a wall bracket, and the line set leaves through one small opening under a cover. A dedicated circuit comes with it, and we file the city’s mechanical permit.',
+        body: 'In Oakley, a lone bedroom or sunroom takes a single-zone system, with a wall head inside and one condenser out by the foundation, while a full second floor typically goes multi-zone, with a head per bedroom plumbed back to a shared condenser. Either way, every room gets its own load calculation for a Cincinnati July, because an oversized head blasts, quits and leaves the room sticky. Inside, heads hang high, clear of bookshelves. Outside, the condenser lands on a level pad or a wall bracket, and the line set leaves through one small opening under a cover. A dedicated circuit comes with the install, and we file the city’s mechanical permit.',
       },
       {
         title: 'Financing a Mini-Split in Oakley',

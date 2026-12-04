@@ -14,7 +14,7 @@ export const bellevue: LocationServiceCopy = {
     },
     {
       q: 'Who issues the permit for a new AC at a Bellevue address?',
-      a: 'Campbell County’s Planning, Zoning and Building Inspection Department, which the state lists as Bellevue’s HVAC office. Kentucky requires a permit whenever a condensing unit or heat pump is replaced. For a replacement, we file it before installation day, so you don’t have to deal with the county.',
+      a: 'Campbell County’s Planning, Zoning and Building Inspection Department issues it, since the state lists that office as Bellevue’s HVAC authority. Kentucky requires a permit whenever a condensing unit or heat pump is replaced, so for a replacement we file it before installation day, and you don’t have to deal with the county.',
     },
   ],
   overrides: {
@@ -29,16 +29,16 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'A lot of Bellevue cooling trouble starts and ends at the furnace filter. Pull it, and if it’s gray and matted, put in a new one. Older houses often have one return grille, so clear anything blocking it. Flip a tripped breaker back on one time. Cool air within the hour means you can skip the service visit. Bring us in if the breaker trips again or the condenser buzzes while its fan sits idle. We look over the furnace, coil and outdoor unit and tell you plainly what broke. Nothing proceeds until you accept the flat price, and we confirm cold air afterward.',
+        body: 'A lot of Bellevue cooling trouble starts and ends at the furnace filter, so pull it, and if it’s gray and matted, put in a new one. Older houses often have one return grille, so clear anything blocking it, and flip a tripped breaker back on one time. Cool air within the hour means you can skip the service visit. Bring us in if the breaker trips again or the condenser buzzes while its fan sits idle. We look over the furnace, coil and outdoor unit and tell you plainly what broke, nothing proceeds until you accept the flat price, and we confirm cold air afterward.',
       },
       {
         title: 'Repair or Replace AC in a Pre-1940 Home in Bellevue?',
-        body: 'Most Bellevue homes went up before 1960, so the house tells you almost nothing about the air conditioner. The data plate on the condenser does. A unit from roughly 2014 onward with a burned-out capacitor is a repair job. One from the early 2000s with a seized compressor or a coil that keeps losing charge is usually better replaced, and we handle the county permit. Inside the two historic districts, outdoor moves get cleared with the city first. Whatever you decide, a leaking line or clogged condenser fins adds hours of runtime, visible on your Duke Energy Kentucky statement.',
+        body: 'Most Bellevue homes went up before 1960, so the house tells you almost nothing about the air conditioner. The data plate on the condenser does. A unit from roughly 2014 onward with a burned-out capacitor is a repair job. One from the early 2000s with a seized compressor or a coil that keeps losing charge is usually better replaced, and we handle the county permit. If that new condenser would sit in a different spot inside the two historic districts, the move gets cleared with the city first. Whatever you decide, a leaking line or clogged condenser fins adds hours of runtime, visible on your Duke Energy Kentucky statement.',
       },
     ],
     whyTitle: 'Why Bellevue Homeowners Call Us',
     whyParagraph:
-      'Ask us whether a Bellevue system still deserves a repair and you’ll get the real answer, even when it’s no. Every technician is background-checked and drug-tested. When a job falls short, we make it right or it costs nothing.',
+      'Ask us whether a system in Bellevue still deserves a repair and you’ll get the real answer, even when it’s no. The technicians giving that answer are background-checked and drug-tested, and when a job falls short, we make it right or it costs nothing.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Bellevue, KY?',
@@ -50,7 +50,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'Why would my Bellevue AC blow warm air?',
-        a: 'Rule out a choked filter and a tripped breaker first. Older Bellevue houses often have a single return grille, so make sure nothing blocks it. Past those, a weak capacitor or lost refrigerant is the common cause, and a few homes here have heat pumps that can get stuck on heat. We test before pricing.',
+        a: 'Rule out a choked filter and a tripped breaker first. Older houses in Bellevue often have a single return grille, so make sure nothing blocks it. Past those, a weak capacitor or lost refrigerant is the common cause, and a few homes here have heat pumps that can get stuck on heat. We test before pricing.',
       },
     ],
   },

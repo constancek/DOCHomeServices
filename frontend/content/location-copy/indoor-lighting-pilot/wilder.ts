@@ -27,7 +27,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Wilder',
-        body: 'For a townhouse, a detached house or a unit in a larger building in Wilder, we plan the light by what goes on in each room. Counter work needs focused light right over it, more than a bigger ceiling fixture can give. A living and dining area reads best with a soft overall layer, a fixture centered over the table and accent light on art or shelving. Recessed lights fit narrow entries and halls where a hanging fixture would crowd the ceiling. Bedrooms and baths get fixtures that suit them, and a basement or garage gets even light. If a light fails, try a good bulb and check the switch.',
+        body: 'For a townhouse, a detached house or a unit in a larger building in Wilder, we plan the light by what goes on in each room. Counter work needs focused light right over it, more than a bigger ceiling fixture can give. A living and dining area reads best with a soft overall layer, a fixture centered over the table and accent light on art or shelving. Recessed lights fit narrow entries and halls where a hanging fixture would crowd the ceiling. Bedrooms and baths get fixtures that suit them, and a basement or garage gets even light. Before calling about a light that has failed, try a good bulb and check the switch.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Wilder',
@@ -35,7 +35,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Wilder',
-        body: 'In Wilder, LED fixtures earn their keep in the kitchen and living area that stay on through the evening, and in any hallway or entry that rarely goes dark. They use less electricity than older bulbs and last far longer, so you climb the stepladder less often. If your building’s association or management looks after shared halls, the same fixtures cut upkeep there too. We match the color of the light to each room.',
+        body: 'In Wilder, LED fixtures earn their keep in the kitchen and living area that stay on through the evening, and in any hallway or entry that rarely goes dark. They use less electricity than older bulbs and last far longer, so you climb the stepladder less often. If your building’s association or management looks after shared halls, the same fixtures cut upkeep there too. Since each of those rooms does a different job, we match the color of the light to each one.',
       },
     ],
     whyTitle: 'Why Homeowners and Unit Owners in Wilder Choose Us for Indoor Lighting',

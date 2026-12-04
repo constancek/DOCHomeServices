@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Summerside, once called East Mount Carmel, is where lighting gets judged in the kitchen after supper. Its median home went up in 1981, per the Census, and close to nine homes in ten date from the 1960s through the 1990s, with about a third in larger buildings. Builders then often hung one fixture mid-ceiling and fed the kitchen from one spot. We work for homeowners, owners of units in larger buildings and landlords, and every job opens with the cover off and a price before anything moves.',
+    'Summerside, once called East Mount Carmel, is where lighting gets judged in the kitchen after supper. Its median home went up in 1981, per the Census, and close to nine homes in ten date from the 1960s through the 1990s, with about a third in larger buildings. Builders in those decades often hung one fixture mid-ceiling and fed the kitchen from one spot, so the kitchen is where the dim corners show. We work for homeowners, owners of units in larger buildings and landlords, and every job opens with the cover off and a price before anything moves.',
   commonIntro:
     'Across this part of Union Township, calls come from houses, townhouses and apartments, and these are the signs behind most of them.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Summerside',
-        body: 'We start where the household actually spends its hours and give each room light that fits its job. Above an island or a run of cabinets, recessed cans or pendants land brightness right on the chopping. A family room wants a soft fill from overhead and a few accent points on a bookcase or the hearth. Bedrooms and bathrooms take fixtures chosen for their finish and scale, while a lower level or garage needs light spread wall to wall so nobody trips over storage. Everything is drawn as one plan. If a fixture stops, try a bulb you know works, work the switch, then check the breakers.',
+        body: 'We start where the household actually spends its hours and give each room light that fits its job. Above an island or a run of cabinets, recessed cans or pendants land brightness right on the chopping. A family room wants a soft fill from overhead and a few accent points on a bookcase or the hearth. Bedrooms and bathrooms take fixtures chosen for their finish and scale, while a lower level or garage needs light spread wall to wall so nobody trips over storage. Everything is drawn as one plan, so the rooms work together. If a fixture stops later, try a bulb you know works, work the switch, then check the breakers.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Summerside',
-        body: 'In Summerside, most surprises turn up at the wall switch. A box from those decades may hold no neutral, and smart switches mostly refuse to work without one. An older ceiling box sometimes has no grounding conductor, which shortens the list of fixtures allowed there. Both are cheaper to cure before buying. If a room needs its own circuit or fresh cable, the price comes before any drilling. After learning how you use the room, we pull cable, hang, test and leave every connection to current code. Clermont County Building Inspection reviews electrical work in Union Township, and any permit the job calls for is ours to file.',
+        body: 'In Summerside, most surprises turn up at the wall switch. A box from those decades may hold no neutral, and smart switches mostly refuse to work without one. An older ceiling box sometimes has no grounding conductor, which shortens the list of fixtures allowed there. Both are cheaper to cure before you buy fixtures than after, and if a room needs its own circuit or fresh cable, the price comes before any drilling. Once we have learned how you use the room, we pull cable, hang, test and leave every connection to current code. Clermont County Building Inspection reviews electrical work in Union Township, and any permit the job calls for is ours to file.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Summerside',

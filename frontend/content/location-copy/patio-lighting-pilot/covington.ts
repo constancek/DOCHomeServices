@@ -27,7 +27,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Covington',
-        body: 'Most porches in Covington sit under a roof, so the ceiling or wall fixture there needs a damp-location rating, while a courtyard open to the sky takes wet-rated fittings. Narrow back yards suit string lights running from the house to a fence post or the garage, clipped to a steel guy wire with strain relief so the cord carries nothing. Old stone steps take low riser lights, and a brick wall or a climbing vine can host a small accent. A deck added later works well with under-rail strips. Before booking, press the outdoor GFCI reset and check the breaker and the switch.',
+        body: 'Most porches in Covington sit under a roof, so the ceiling or wall fixture there needs a damp-location rating, while a courtyard open to the sky takes wet-rated fittings. Narrow back yards suit string lights running from the house to a fence post or the garage, clipped to a steel guy wire with strain relief so the cord carries nothing. Old stone steps take low riser lights, a brick wall or a climbing vine can host a small accent, and a deck added later works well with under-rail strips. If an outdoor light you already have has stopped, press the outdoor GFCI reset and check the breaker and the switch before booking.',
       },
       {
         title: 'Patio Lighting Layouts in Covington',
@@ -35,7 +35,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Covington',
-        body: 'In Covington, plenty of old brick houses have no outdoor outlet near the stoop or courtyard. If yours lacks one, or an indoor switch appeals, a new circuit travels through the basement, across the porch ceiling or out a soffit. Ground-fault protection and gasketed boxes come on every run, never taped joints. NOAA puts the January low near 23°F, so weather-rated parts matter. We go over the cost first and handle the permit where one is needed.',
+        body: 'In Covington, plenty of old brick houses have no outdoor outlet near the stoop or courtyard. If yours lacks one, or an indoor switch appeals, a new circuit travels through the basement, across the porch ceiling or out a soffit. Ground-fault protection and gasketed boxes come on every run, never taped joints, and the parts are weather-rated because NOAA puts the January low near 23°F. We go over the cost first and handle the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does patio or porch lighting cost in Covington?',
-        a: 'The fittings you pick matter, and so does whether a weatherproof outlet already sits close to the stoop or courtyard, how far fresh wiring has to wind through an old brick house, and whether you want an indoor switch. One flat rate comes first, and qualifying homeowners can finance.',
+        a: 'It depends on the fittings you pick, whether a weatherproof outlet already sits close to the stoop or courtyard, how far fresh wiring has to wind through an old brick house, and whether you want an indoor switch. Once we’ve looked at those, you get one flat rate before any work, and qualifying homeowners can finance it.',
       },
       {
         q: 'How disruptive is porch lighting on an old house in Covington?',

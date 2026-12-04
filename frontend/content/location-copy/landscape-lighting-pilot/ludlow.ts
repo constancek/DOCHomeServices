@@ -31,11 +31,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Ludlow',
-        body: 'Most evenings in Ludlow, a yard gets used two ways, the trip from the sidewalk up to the porch and an hour or so out back once it cools off. The design follows that. Trees and the house front take accent light, the walk and steps take path light, and old stone or brick, where a lot has it, takes a little feature light. Nothing should glare or leave a hot spot on the siding. Done right, steps are safer, the door is easier to see, and the house looks cared for at night. We plan it with you, install, hide the cable and test.',
+        body: 'Most evenings in Ludlow, a yard gets used two ways, the trip from the sidewalk up to the porch and an hour or so out back once it cools off, and the design follows those two uses. Trees and the house front take accent light, the walk and steps take path light, and old stone or brick, where a lot has it, takes a little feature light. Nothing should glare or leave a hot spot on the siding. Done right, steps are safer, the door is easier to see, and the house looks cared for at night. We plan it with you, install, hide the cable and test.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Ludlow',
-        body: 'Fixture count and the stretch of cable back to the transformer set the cost in Ludlow. A 12-volt transformer runs nearly every system here. We hang it on a GFCI outlet, out of the drifts, with capacity in reserve. The wire is made for burial and thick enough for the run, and every joint is sealed, because a twist-on cap sitting in wet river-town soil fails. Line-voltage or a new circuit usually needs a permit, which we pull.',
+        body: 'Fixture count and the stretch of cable back to the transformer set the cost in Ludlow, where a 12-volt transformer runs nearly every system. We hang it on a GFCI outlet, out of the drifts, with capacity in reserve. The wire is made for burial and thick enough for the run, and every joint is sealed, because a twist-on cap sitting in wet river-town soil fails. Line-voltage or a new circuit usually needs a permit, which we pull.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Landscape Lighting',
@@ -48,11 +48,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why choose LED landscape lights for a home in Ludlow?',
-        a: 'An LED lamp asks so little of the wire that the far end of a run stays as bright as the near end. On the old halogen sets we pull out of yards here, the last few lamps had gone amber. And with LED, nobody is digging up bulbs in the flower bed any more.',
+        a: 'An LED lamp asks so little of the wire that the far end of a run stays as bright as the near end, unlike the old halogen sets we pull out of yards here, where the last few lamps had gone amber. LEDs also last, so nobody is digging up bulbs in the flower bed any more.',
       },
       {
         q: 'How do landscape lights survive winter in Ludlow?',
-        a: 'Winter here means January lows near 23°F on average at CVG (NOAA), and wet ground that keeps freezing cracks cheap connectors open. Our cable is rated for burial, the fixtures for wet locations and the joints are sealed, and the transformer stays above the snow. Indoor connectors put underground are the usual failure.',
+        a: 'They survive on parts rated for it. Winter here means January lows near 23°F on average at CVG (NOAA), and wet ground that keeps freezing cracks cheap connectors open, so indoor connectors put underground are the usual failure. Our cable is rated for burial, the fixtures for wet locations and the joints are sealed, and the transformer stays above the snow.',
       },
     ],
   },

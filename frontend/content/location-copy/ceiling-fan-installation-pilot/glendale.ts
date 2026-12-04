@@ -27,15 +27,15 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Glendale',
-        body: 'Plan for height first in a nineteenth-century house in Glendale. A longer down rod lowers the blades to where people actually sit, and a big parlor or dining room needs wide blades to stir its corners. Bedrooms in the later, smaller houses take a compact fan, tucked flush if the ceiling is low. Any porch fan must carry a weather rating. Where a single center fixture lights the room, pick a fan carrying its own light, and read the airflow rating to compare how hard each one pushes air.',
+        body: 'Plan for height first in a nineteenth-century house in Glendale, because the ceiling decides how the fan has to hang. A longer down rod lowers the blades to where people actually sit, and a big parlor or dining room needs wide blades to stir its corners. Bedrooms in the later, smaller houses take a compact fan, tucked flush if the ceiling is low. Any porch fan must carry a weather rating. Where a single center fixture lights the room, pick a fan carrying its own light so the room doesn\'t go dark, and read the airflow rating to compare how hard each one pushes air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Glendale',
-        body: 'Some of this is yours to try in Glendale. Work a screwdriver over every blade screw and the bracket, move the clip weight from the balancing kit blade by blade until the wobble fades, put a fresh battery in the remote, and confirm neither chain nor wall switch is left off. Turning the direction slider is fine too. Nobody should climb to a tall Victorian ceiling on a stepladder, though, and we take over for any box meant only for a light, any new cable or switch, or a fan that hums, gives off heat or makes nearby lights dip. We also do Lighting Fixture Installation in older rooms.',
+        body: 'Some of this is yours to try in Glendale. Work a screwdriver over every blade screw and the bracket, move the clip weight from the balancing kit blade by blade until the wobble fades, put a fresh battery in the remote, and confirm neither chain nor wall switch is left off. Turning the direction slider is fine too. Nobody should climb to a tall Victorian ceiling on a stepladder, though, and we take over for any box meant only for a light, any new cable or switch, or a fan that hums, gives off heat or makes nearby lights dip. In older rooms where the light fixture itself needs changing, our Lighting Fixture Installation covers that as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Glendale',
-        body: 'In Glendale, a parlor with a high ceiling stores plenty of furnace heat well above anyone’s head, while old windows chill the floor. Once it turns cold, set the fan in reverse and run it slow. The heat slides back down the walls, the room feels steadier, and the furnace gets a small break. Anchored to a box built for fans, it runs safely through every season.',
+        body: 'In Glendale, a parlor with a high ceiling stores plenty of furnace heat well above anyone’s head, while old windows chill the floor. Once it turns cold, set the fan in reverse and run it slow, and the heat slides back down the walls, so the room feels steadier and the furnace gets a small break. Because the fan works through every season that way, we anchor it to a box built for fans so it runs safely all year.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Ceiling Fans',

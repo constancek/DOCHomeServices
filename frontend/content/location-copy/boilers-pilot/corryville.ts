@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Boiler calls in Corryville come from the older part of the housing, not the big apartment blocks. Census figures show 40.2% of homes here were built in 2000 or later, and most of the neighborhood heats with electricity. The boilers we work on sit in the third of buildings from 1939 or earlier: brick houses and three- and four-unit buildings near Short Vine. If your place has ducts and vents, you want furnace repair instead. For boilers, we diagnose the problem and price the job before any work.',
+    'Boiler calls in Corryville come from the older part of the housing, not the big apartment blocks. Census figures show 40.2% of homes here were built in 2000 or later, and most of the neighborhood heats with electricity, so the newer buildings rarely have a boiler at all. The ones we work on sit in the third of buildings from 1939 or earlier: brick houses and three- and four-unit buildings near Short Vine. If your place has ducts and vents, you want furnace repair instead. For boilers, we diagnose the problem and price the job before any work starts.',
   emergencyParagraph:
     'With January lows near 23F at the CVG weather station (NOAA normals), an older Corryville building with a failed boiler gets cold within hours. Babies, older relatives and anyone who is ill feel it first, and radiator pipes along outside walls can be at risk in a hard freeze. We reach most no-heat calls the same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Tenants: before reporting a fault, bleed any radiator that is cold at the top and confirm your thermostat is set to heat. Owners can also check the boiler switch and the pressure gauge, and top up a hot water system that reads low once the air is out. If the heat returns, there is no repair to pay for. Pressure that drops again, a puddle at the boiler, rumbling or kettling, an error-code lockout or a yellow flame all need a technician. A carbon monoxide alarm means getting everyone outside before anything else, then calling 911.',
+        body: 'If you rent, bleed any radiator that is cold at the top and confirm your thermostat is set to heat before reporting a fault. Owners can go a step further and check the boiler switch and the pressure gauge, then top up a hot water system that reads low once the air is out. If the heat returns after that, there is no repair to pay for. When the pressure drops again, or you see a puddle at the boiler, hear rumbling or kettling, get an error-code lockout or notice a yellow flame, the boiler needs a technician. A carbon monoxide alarm is different: get everyone outside before anything else, then call 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Corryville?',
@@ -38,7 +38,7 @@ export const corryville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Corryville Landlords and Property Managers Call Us',
     whyParagraph:
-      'Nearly every Corryville home is rented, so our customer is usually the owner or manager. You get a licensed, insured technician with a clean background check and drug test, and a flat price agreed first.',
+      'Nearly every Corryville home is rented, so our customer is usually the owner or manager, and what they get is a licensed, insured technician with a clean background check and drug test, plus a flat price agreed before any work.',
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in Corryville?',

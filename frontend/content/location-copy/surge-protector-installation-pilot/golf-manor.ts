@@ -8,7 +8,7 @@ export const golfManor: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a renter in Golf Manor get a surge protector added to the panel?',
-      a: 'Only through the landlord, since the device ties into the building’s wiring and the owner approves and books it. Under Ohio’s ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order. We install surge protection, not leases. Strips for your own gear need nobody’s permission.',
+      a: 'Only through the landlord, since the device ties into the building’s wiring and the owner approves and books it. Under Ohio’s ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order, so the panel is theirs to decide on. We do the install once they book, and the lease is a matter for you and them. Strips for your own gear need nobody’s permission.',
     },
     {
       q: 'Is it worth guarding a new furnace in Golf Manor with a surge protector?',
@@ -31,7 +31,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Golf Manor',
-        body: 'Plenty of tenants in Golf Manor are better off skipping us. If your rental holds a television and a game console, two quality strips will do the job, and we’ll tell you that. The panel unit makes sense for the owner of a house or building with central air, a furnace, a newer washer and a pile of connected devices, with strips kept on at the desk and TV as backup. First ask whether the flicker is really surges. Loose connections and a tired panel cause the same symptoms, and we test for those first. Swap any strip that went through a bad storm, since it may be spent.',
+        body: 'Plenty of tenants in Golf Manor are better off skipping us. If your rental holds a television and a game console, two quality strips will do the job, and we’ll tell you that. The panel unit makes sense for the owner of a house or building with central air, a furnace, a newer washer and a pile of connected devices, with strips kept on at the desk and TV as backup. Before buying anything, ask whether the flicker you’re seeing is really surges, because loose connections and a tired panel cause the same symptoms, and we test for those first. Any strip that went through a bad storm should be swapped, since it may be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Golf Manor',

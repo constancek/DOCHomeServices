@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'Monfort Heights has water heaters of every age. Census figures show about a quarter of homes built since 2000 and a median of 1975, and about one unit in six in a building of five or more. In the newer houses the call is usually a failed control or element on a builder-grade tank. Older ones put the heater in a basement with decades-old venting and valves. In apartments it’s often a small tank in a closet. We diagnose it and quote a flat rate first.',
   emergencyParagraph:
-    'Puddle at the heater: close its cold handle, then its fuel or power. If gas is in the air or a carbon monoxide alarm sounds, walk out touching no lights, then call from the curb. Babies, grandparents and sick relatives feel it first; most calls here get a same-day visit, weekends too.',
+    'If you find a puddle at the heater, close its cold handle first, then shut off its fuel or power. If gas is in the air or a carbon monoxide alarm sounds, walk out without touching any lights and call from the curb. Babies, grandparents and sick relatives feel carbon monoxide first, so make sure they are out with you. Most calls here get a same-day visit, weekends too.',
   commonIntro:
     'Monfort Heights mixes newer houses, older basements and apartment closets, and each has its own water heater faults. These are the usual ones:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'In Monfort Heights, a no-hot-water morning is often a setting, not a failure. Look at the knob on the front, the heater’s breaker, and the gas cock on the pipe. A tank drained by a run of showers recovers by itself. If the pilot is out and there’s no gas odor, the lighting instructions on the jacket are safe to follow. Tenants tell management. Bring us in when water seeps from the base, the hot side runs orange or smells of sulfur, the side valve has vented twice, or the burner is scorched. Diagnosis comes first, then a price you approve, then a test.',
+        body: 'In Monfort Heights, a no-hot-water morning is often a setting, not a failure, so look at the knob on the front, the heater’s breaker and the gas cock on the pipe before anything else. A tank drained by a run of showers recovers by itself, given time. If the pilot is out and there’s no gas odor, the lighting instructions on the jacket are safe to follow. Tenants tell management rather than working on the heater themselves. Bring us in when water seeps from the base, the hot side runs orange or smells of sulfur, the side valve has vented twice, or the burner is scorched. On those calls, diagnosis comes first, then a price you approve, then a test.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Monfort Heights?',
-        body: 'Start with the date on the heater’s label. A house from the 1960s can have a fairly new tank, and one from 2005 can still have its first. Small parts on a sound tank get replaced: the thermocouple that holds the pilot, the gas control, an element or its thermostat, the relief valve, the anode rod, the dip tube. A tank that leaks through its own wall can’t be patched, so that’s a new heater. You see both prices and pick. Closet heaters in apartments and townhouses can be tight to swap, so we measure the space before quoting and the number holds.',
+        body: 'Start with the date on the heater’s label, because a house from the 1960s can have a fairly new tank, and one from 2005 can still have its first. On a sound tank, small parts get replaced: the thermocouple that holds the pilot, the gas control, an element or its thermostat, the relief valve, the anode rod, the dip tube. A tank that leaks through its own wall can’t be patched, so that’s a new heater, and when both routes are open you see both prices and pick. Closet heaters in apartments and townhouses can be tight to swap, so we measure the space before quoting and the number holds.',
       },
     ],
     whyTitle: 'Why Monfort Heights Homeowners and Landlords Call Us for Water Heater Repair',
     whyParagraph:
-      'We repair water heaters in Monfort Heights houses old and new, and in apartment closets. Technicians are licensed and background-checked, prices are flat and agreed first, and weekends carry no overtime fees.',
+      'We repair water heaters in houses old and new across Monfort Heights, and in apartment closets too. Our technicians are licensed and background-checked, prices are flat and agreed first, and weekends carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'What will my Monfort Heights water heater repair cost?',

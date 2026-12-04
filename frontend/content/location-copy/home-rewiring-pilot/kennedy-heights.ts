@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Grounding is the big rewiring question in Kennedy Heights. Census figures place the median house at 1944, and almost half predate 1940, so plenty may still run on two-wire circuits with nothing to carry a fault away. More than one home in five is a two-family or a small building of three or four units, and more than two in five households rent. Postwar houses were wired for far fewer appliances. Testing comes before any quote, sound wiring gets left alone, and the scope and flat price are agreed first.',
+    'Grounding is the big rewiring question in Kennedy Heights. Census figures place the median house at 1944, and almost half predate 1940, so plenty may still run on two-wire circuits with nothing to carry a fault away. Even the postwar houses were wired for far fewer appliances than a household plugs in now. More than one home in five is a two-family or a small building of three or four units, and more than two in five households rent. Whoever owns the building, testing comes before any quote, sound wiring gets left alone, and the scope and flat price are agreed first.',
   commonIntro:
     'Two-wire circuits and patched-in additions in Kennedy Heights tend to announce themselves this way.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Kennedy Heights',
-        body: 'Test results set the scope here, never the house’s age alone. Partial work covers a kitchen that wants circuits of its own, one tired run upstairs, or ungrounded outlets traded for grounded receptacles. Finding original wire in every room is when a whole-home price goes next to the partial one and you decide; that option brings new breakers, evenly balanced circuits and a replacement panel if the current one can’t take the load. Ahead of calling, look at the GFCI outlets in kitchens, baths, the garage and outside, since a popped one can kill power further along. A lone dead outlet tends to be just a worn device.',
+        body: 'Test results set the scope here, never the house’s age alone. Partial work covers a kitchen that wants circuits of its own, one tired run upstairs, or ungrounded outlets traded for grounded receptacles. Finding original wire in every room is when a whole-home price goes next to the partial one and you decide; that option brings new breakers, evenly balanced circuits and a replacement panel if the current one can’t take the load. Some dead outlets have simpler causes, so before calling, look at the GFCI outlets in kitchens, baths, the garage and outside, since a popped one can kill power further along, and a lone dead outlet tends to be just a worn device.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Kennedy Heights',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a rewire in Kennedy Heights?',
-        a: 'A flat rate, set after testing. The house’s size, the count of circuits, how stubborn the plaster or finished walls are and whether the panel needs work all move it. Owners of a two-family can have it priced per floor or as one job.',
+        a: 'It’s a flat rate, set after we test the wiring. The house’s size, the count of circuits, how stubborn the plaster or finished walls are and whether the panel needs work all move that number, since each one changes how long it takes to pull new cable. Owners of a two-family can have it priced per floor or as one job.',
       },
       {
         q: 'Is it possible to stay home during rewiring in Kennedy Heights?',

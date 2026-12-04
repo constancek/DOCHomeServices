@@ -29,7 +29,7 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Milford',
-        body: 'Across the older streets of Milford, roots get first look. Clay and cast-iron joints in houses built before 1980 have had decades to drift apart, and feeder roots follow the moisture in. Pipe that age can also crack or slump, and a crushed stretch will not open for any cable. In the bigger complexes the usual culprit is fat, with many kitchens pouring into one shared lateral. A sag anywhere holds standing water and collects waste, and once in a while the stoppage is out in the public main. One cause, one repair, which is why we look before quoting.',
+        body: 'Across the older streets of Milford, roots get first look. Clay and cast-iron joints in houses built before 1980 have had decades to drift apart, and feeder roots follow the moisture in. Pipe that age can also crack or slump, and a crushed stretch will not open for any cable. In the bigger complexes the usual culprit is fat, with many kitchens pouring into one shared lateral. A sag anywhere holds standing water and collects waste, and once in a while the stoppage is out in the public main. Each of those causes takes its own repair, which is why we look before quoting.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Milford',

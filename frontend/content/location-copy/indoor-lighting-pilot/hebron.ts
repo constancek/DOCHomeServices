@@ -31,15 +31,15 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Hebron',
-        body: 'Subdivision houses from the last few decades have big open rooms, and a lone ceiling fixture can’t cover them. We plan one room at a time, starting with how the family spends its days there. In the kitchen, recessed housings and pendants over the island put working light right on the counters. The family room gets general light from above with wall brackets or picture lights for accent on a mantel or built-ins. Bedrooms and baths get fixtures fitting their purpose, and a basement or garage gets light carried edge to edge. If a single light quits, change its bulb, then look at the switch and the breaker.',
+        body: 'Subdivision houses from the last few decades have big open rooms, and a lone ceiling fixture can’t cover them. We plan one room at a time, starting with how the family spends its days there. In the kitchen, recessed housings and pendants over the island put working light right on the counters. The family room gets general light from above with wall brackets or picture lights for accent on a mantel or built-ins. Bedrooms and baths get fixtures fitting their purpose, and a basement or garage gets light carried edge to edge. A single dark fixture is a smaller matter: if one light quits, change its bulb, then look at the switch and the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Hebron',
-        body: 'Most houses here are too young for ungrounded ceiling boxes, though the handful of homes from before the subdivisions can still have them, and that limits which fixtures will hang safely. Switch boxes in houses framed before the code started requiring a neutral at most switches may not have one, so certain smart switches stay off. Both can be corrected, and it’s better to learn which you have before buying. We see how the room is used, plan the cable, install and test. A dedicated circuit is explained and priced first, every connection meets present electrical code, and we pull the permit where one is needed.',
+        body: 'Most houses here are too young for ungrounded ceiling boxes, though the handful of homes from before the subdivisions can still have them, and that limits which fixtures will hang safely. Switch boxes in houses framed before the code started requiring a neutral at most switches may not have one, which keeps certain smart switches off the list. Both can be corrected, and it’s better to learn which you have before buying a fixture or switch. Our visit starts with how the room is used, then we plan the cable, install and test. If the room needs a dedicated circuit, that is explained and priced first, every connection meets present electrical code, and we pull the permit where one is needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Hebron',
-        body: 'Around Hebron, many builder fixtures went up holding older, wasteful bulbs. Swap them for LED fixtures and those rooms draw less electricity, with lamps that keep going far longer, which suits an open kitchen lit through supper and a basement that works as a second family room. A high foyer fixture on LED means the tall ladder stays in the garage. We pick fixtures to fit each room.',
+        body: 'Around Hebron, many builder fixtures went up holding older, wasteful bulbs. Swap them for LED fixtures and those rooms draw less electricity, with lamps that keep going far longer, which suits an open kitchen lit through supper and a basement that works as a second family room. The longer life pays off most where a bulb is hard to reach: a high foyer fixture on LED means the tall ladder stays in the garage. Since each of those rooms asks something different of its light, we pick fixtures to fit each room.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Indoor Lighting',
@@ -56,7 +56,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'What should I know about lighting an older home in Hebron?',
-        a: 'Mostly that Hebron has few of them. Where one survives from before the subdivisions, its ceiling box may lack a ground and its switches may lack a neutral. New cable cures both, and it’s wise to know before a fixture is ordered. We open things up and let you see.',
+        a: 'Mostly that Hebron has few of them. Where one survives from before the subdivisions, its ceiling box may lack a ground and its switches may lack a neutral. New cable cures both, and it’s wise to know about either one before a fixture is ordered, so we open things up and let you see what is there.',
       },
     ],
   },

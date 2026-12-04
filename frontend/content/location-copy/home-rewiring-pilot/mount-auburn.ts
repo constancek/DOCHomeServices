@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'More than half of the housing in Mount Auburn was standing by 1939, according to Census figures, and plenty of it is Italianate or Second Empire houses since divided into apartments. Wiring from then may be knob-and-tube or cloth-sheathed, without a ground, ending at two-prong outlets. The large buildings finished after 2010 seldom need more than a single repair. Testing happens first, sound wiring gets left alone, and the owner signs a scope and flat price before we cut anything.',
+    'More than half of the housing in Mount Auburn was standing by 1939, according to Census figures, and plenty of it is Italianate or Second Empire houses since divided into apartments. Wiring from then may be knob-and-tube or cloth-sheathed, without a ground, ending at two-prong outlets. The large buildings finished after 2010 are a different story and seldom need more than a single repair. Since a building’s age only hints at what is inside its walls, testing happens first, sound wiring gets left alone, and the owner signs a scope and flat price before we cut anything.',
   commonIntro:
     'Inside old houses that now hold two, three or four apartments, these warnings come up again and again.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Auburn',
-        body: 'A converted house doesn’t automatically need all new cable, and the meter tells us which kind of house yours is. Rewiring one apartment, a few dead runs, a kitchen without dedicated appliance circuits, or grounding the old two-prong receptacles is partial work. Original wire on every floor, or knob-and-tube discovered all through the place, means two quotes side by side, partial and whole-house, the larger one with updated breakers, a balanced load and a new panel if the old one can’t take more. Ahead of our visit, push reset on any GFCI and see if the breaker holds. A fuse box over healthy wiring may need only a panel swap.',
+        body: 'A converted house doesn’t automatically need all new cable, and the meter tells us which kind of house yours is. Rewiring one apartment, a few dead runs, a kitchen without dedicated appliance circuits, or grounding the old two-prong receptacles is partial work. Original wire on every floor, or knob-and-tube discovered all through the place, means two quotes side by side, partial and whole-house, the larger one with updated breakers, a balanced load and a new panel if the old one can’t take more. Sometimes the wiring is healthy and only the fuse box is the problem, and then a panel swap may be all it needs. Ahead of our visit, push reset on any GFCI and see if the breaker holds.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Auburn',
-        body: 'People generally stay in their apartments while the house is rewired. Crews move unit by unit and room by room, with a heads-up before every shutoff. Any wall or ceiling we plan to open appears in the written scope, so plaster work surprises nobody. IBI, Inspection Bureau, Inc., reviews and inspects electrical permits for Cincinnati, and filing it plus meeting their inspector is our job.',
+        body: 'People generally stay in their apartments while the house is rewired, because crews move unit by unit and room by room, with a heads-up before every shutoff. Any wall or ceiling we plan to open appears in the written scope, so plaster work surprises nobody. The permit side is ours as well: IBI, Inspection Bureau, Inc., reviews and inspects electrical permits for Cincinnati, and filing it plus meeting their inspector is our job.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Mount Auburn Choose Us for Home Rewiring',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills was built out between the late 1920s and the 1950s; by Census figures the median home dates from 1953, and gas heats 69.2% of them. In the houses along those curving streets beside Devou Park, the furnace sits downstairs, rarely the first one installed, often vented through a masonry chimney, so the venting and heat exchanger come under the closest look. Apartment buildings, 30.1% of homes, are booked by their owners. We price the visit up front and tell you plainly when nothing needs doing.',
+    'Park Hills was built out between the late 1920s and the 1950s; by Census figures the median home dates from 1953, and gas heats 69.2% of them. In the houses along those curving streets beside Devou Park, the furnace sits downstairs, is rarely the first one installed and is often vented through a masonry chimney, so the venting and heat exchanger come under the closest look. Not every furnace here belongs to the person living with it, since apartment buildings make up 30.1% of homes and their owners book those visits. Whoever calls, we price the visit up front and tell you plainly when nothing needs doing.',
   commonIntro:
     'Basement furnaces under houses from the 1920s to the 1950s, and unit furnaces in the apartment buildings, make up most visits in Park Hills. What usually prompts one:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Park Hills',
-        body: 'About an hour per furnace. A loaded filter is swapped out first. The blower wheel comes out for cleaning when it’s caked, and we listen to the motor for bearing noise. Your thermostat is asked for heat while we watch the controls respond, and the wiring, limit switch, flame sensor and pressure switch are tested. We check ignition and the flame pattern across the burners, look over the heat exchanger for cracks, and trace the flue to the chimney, where houses from the 1920s and 1930s here can hide gaps. One complete heating cycle closes the visit. Repairs are quoted and wait for your yes.',
+        body: 'Plan on about an hour per furnace. A loaded filter is swapped out first. The blower wheel comes out for cleaning when it’s caked, and we listen to the motor for bearing noise. Your thermostat is asked for heat while we watch the controls respond, and the wiring, limit switch, flame sensor and pressure switch are tested. We check ignition and the flame pattern across the burners, look over the heat exchanger for cracks, and trace the flue to the chimney, where houses from the 1920s and 1930s here can hide gaps. One complete heating cycle closes the visit. Repairs are quoted and wait for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for the visit when the furnace came with no paperwork, when you just bought the house, when a scorched-dust smell keeps coming back after the first heating days, when a rattle or squeal appears, when the burners begin short cycling, or when you own an apartment building full of furnaces. Save your money if it was serviced within the year and runs well. A furnace putting out no heat at all wants Furnace Repair. Once we’ve found a cracked heat exchanger, that money belongs to a replacement. Boilers and heat pumps have their own services. Swap dirty filters and keep vents open yourself. We suggest yearly.',
+        body: 'Pay for the visit when the furnace came with no paperwork, when you just bought the house, when a scorched-dust smell keeps coming back after the first heating days, when a rattle or squeal appears, when the burners begin short cycling, or when you own an apartment building full of furnaces. Save your money if it was serviced within the year and runs well. Other problems belong elsewhere: a furnace putting out no heat at all wants Furnace Repair, and once we’ve found a cracked heat exchanger, that money belongs to a replacement. Boilers and heat pumps have their own services. Between visits, swap dirty filters and keep vents open yourself, and book a tune-up yearly, which is what we suggest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Park Hills',
-        body: 'Gas runs most furnaces in Park Hills, so a visit usually means watching the burners light, checking the igniter and flame sensor, testing the gas connection for leaks, then the heat exchanger and the vent run to the chimney. Some apartments and newer houses heat with electricity, which may be a heat pump. For an electric furnace we check the heating elements and sequencers, look over the wiring and measure airflow at the registers.',
+        body: 'Gas runs most furnaces in Park Hills, so a visit usually means watching the burners light, checking the igniter and flame sensor and testing the gas connection for leaks, then moving on to the heat exchanger and the vent run to the chimney. Some apartments and newer houses heat with electricity instead, sometimes through a heat pump, and those get a different checklist. For an electric furnace we check the heating elements and sequencers, look over the wiring and measure airflow at the registers.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Park Hills Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Park Hills?',
-        a: 'Flat, per furnace, and quoted before we start. The fuel and the route to the furnace set it; a basement down a steep stair takes more than a utility closet. Landlords get one quote for several units. Anything we find is priced on its own and waits for your approval.',
+        a: 'Flat, per furnace, and quoted before we start. The fuel and the route to the furnace set it, since a basement down a steep stair takes more time than a utility closet. Landlords with several units get one quote covering all of them. Anything we find along the way is priced on its own and waits for your approval.',
       },
       {
         q: 'How often should my furnace be tuned up, and when?',
@@ -52,7 +52,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'What furnace care can I handle between visits?',
-        a: 'Plenty, as long as it stops at the filter. Slide out a dirty one and fit a new one, keep rugs and furniture off registers and returns, and replace thermostat batteries. Keep boxes away from the furnace. The burner compartment and gas valve are ours to open.',
+        a: 'Plenty, as long as it stops at the filter. Slide out a dirty one and fit a new one, keep rugs and furniture off registers and returns so air can move, and replace thermostat batteries. Storage counts too, so keep boxes away from the furnace cabinet. The burner compartment and gas valve are ours to open.',
       },
     ],
   },

@@ -31,11 +31,11 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in New Richmond',
-        body: 'Subdivision lots here usually give us a front walk, a drive and planting along the foundation, with a patio or deck behind. Our layout starts on foot with you, marking where people actually walk and which trees deserve to be seen. Light lands on the paving, not in a neighbour’s bedroom, and uplights hug the trunks so nothing glares. The deck gets something low and warm for long summer evenings. Lit steps mean surer footing, a lit side gate helps deter unwanted activity, and the house finally shows from the road at night. We finish most of these within one day.',
+        body: 'Subdivision lots here usually give us a front walk, a drive and planting along the foundation, with a patio or deck behind. Our layout starts on foot with you, marking where people actually walk and which trees deserve to be seen. Light lands on the paving, not in a neighbor’s bedroom, and uplights hug the trunks so nothing glares. The deck gets something low and warm for long summer evenings. Lit steps mean surer footing, a lit side gate helps deter unwanted activity, and the house finally shows from the road at night. We finish most of these within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in New Richmond',
-        body: 'Winters by the river bring sleet, thaw and about 100 nights a year at or below freezing, per NOAA, and outdoor splices give out first. So connections get sealed in gel-filled connectors, cable is rated for burial, and every wet circuit has GFCI protection. Trenching, any new circuit from the panel and a switch by the back door all get priced up front. Clermont County Building Inspection covers permits in the village, and we file whatever the job calls for.',
+        body: 'Winters by the river bring sleet, thaw and about 100 nights a year at or below freezing, per NOAA, and outdoor splices are the first thing to give out under that cycle. To hold up, connections get sealed in gel-filled connectors, cable is rated for burial, and every wet circuit has GFCI protection. Trenching, any new circuit from the panel and a switch by the back door all get priced up front, along with the paperwork: Clermont County Building Inspection covers permits in the village, and we file whatever the job calls for.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Outdoor Lighting',

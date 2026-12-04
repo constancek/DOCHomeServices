@@ -44,7 +44,7 @@ export const northside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Northside?',
-        a: 'We don’t guess over the phone. Once we’ve followed the duct and felt how much the fan pulls, you get a single flat figure. Hard-to-reach wiring behind plaster, a long duct route, the model you choose and a cracked or missing outside cap push it up. Qualifying homeowners can finance, and nothing happens until you say yes.',
+        a: 'We don’t guess over the phone. Once we’ve followed the duct and felt how much the fan pulls, you get a single flat figure. What pushes that figure up is hard-to-reach wiring behind plaster, a long duct route, the model you choose or a cracked or missing outside cap. Qualifying homeowners can finance, and nothing happens until you say yes.',
       },
       {
         q: 'How long does a bathroom fan job take in Northside?',

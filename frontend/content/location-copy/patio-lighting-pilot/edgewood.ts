@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'In Edgewood, patio lighting nearly always means the deck. Census figures put the median house at 1976, and almost every home is a detached house on its own lot, so the typical yard has a raised timber deck or a paver patio off the family room. Most came with a coach light by the slider and perhaps one exterior outlet on the siding. Some owners have since built a grill island. We inspect the deck, locate a power source and quote the job before any turf is disturbed.',
+    'In Edgewood, patio lighting nearly always means the deck. Census figures put the median house at 1976, and almost every home is a detached house on its own lot, so the typical yard has a raised timber deck or a paver patio off the family room. Most came with a coach light by the slider and perhaps one exterior outlet on the siding, and since then some owners have added a grill island. We inspect the deck, locate a power source and quote the job before any turf is disturbed.',
   commonIntro:
     'Across Edgewood, deck owners bring us these four lighting jobs more than any others.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Edgewood',
-        body: 'A big deck reads best with light in tiers. The grill island gets the brightest, the dining table gets a mellower level, and stair edges get a low wash so the drop to the yard is obvious. Summer evenings out here tend to move from the kitchen slider to the grill and then down to the lawn, so we follow that path when placing fixtures. Our electrician recommends fixture types and spots, installs outdoor-listed hardware and tests it once the sky is dark. The yard itself could tie into landscape lighting down the road. Most deck lighting projects here finish in a single day.',
+        body: 'A big deck reads best with light in tiers. The grill island gets the brightest, the dining table gets a mellower level, and stair edges get a low wash so the drop to the yard is obvious. Summer evenings out here tend to move from the kitchen slider to the grill and then down to the lawn, so we follow that path when placing fixtures. Our electrician recommends fixture types and spots, installs outdoor-listed hardware and tests it once the sky is dark. If you later want the lawn itself lit, the deck lighting could tie into landscape lighting down the road. Most deck lighting projects here finish in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Edgewood',

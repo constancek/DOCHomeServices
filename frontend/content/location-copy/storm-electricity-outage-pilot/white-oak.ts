@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const whiteOak: LocationServiceCopy = {
   localParagraph:
-    'Get your name on our list early, because after a storm in White Oak, the dark houses all need the same riser, socket or cable work on the same morning. Census figures put the typical home at 1968, and a good share went up in the 1950s, so many still carry an old roof mast, first-generation service cable and a tired panel behind the obvious break. About a fifth of units sit in apartment buildings. We take photos before touching anything and you sign off on the price first.',
+    'Get your name on our list early, because after a storm in White Oak, the dark houses all need the same riser, socket or cable work on the same morning. Census figures put the typical home at 1968, and a good share went up in the 1950s, so many still carry an old roof mast, first-generation service cable and a tired panel behind the obvious break. About a fifth of units sit in apartment buildings rather than houses, and the same routine applies there: we take photos before touching anything, and you sign off on the price first.',
   emergencyParagraph:
-    'Ripping the service off a house in White Oak takes the furnace, the cooling and the sump pump down together, frequently while the storm is still dumping rain. Wires on the ground are for 911 and Duke Energy Ohio before anyone. The next morning our board fills, and still most callers see us that day, weekends too.',
+    'Ripping the service off a house in White Oak takes the furnace, the cooling and the sump pump down together, frequently while the storm is still dumping rain. Wires on the ground are for 911 and Duke Energy Ohio before anyone. Our board fills the morning after a storm, and still most callers see us that day, weekends too.',
   commonIntro:
     'On the houses and apartment buildings across the Green and Colerain sides, storms most often leave these behind:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does my insurer want after storm damage in White Oak?',
-        a: 'Your adjuster will want to see the torn socket or bent pipe as the storm left it, then a bill showing each part and the labour. Anything past the meter is your homeowner’s claim to make, and the utility stays out of it. Our electrician snaps those pictures on arrival. Qualifying homeowners can spread the cost with financing.',
+        a: 'Your adjuster will want to see the torn socket or bent pipe as the storm left it, so our electrician snaps those pictures on arrival, before anything is moved. After that comes a bill showing each part and the labor. Anything past the meter is your homeowner’s claim to make in White Oak, and the utility stays out of it. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How quickly can you come out to White Oak after a big storm?',

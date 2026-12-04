@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Off Springdale Road and Colerain Avenue in Northgate, most drain calls come from houses of the 1960s and 1970s, the decades that produced more than half the homes here, with a Census median of 1969. Kitchen lines in those houses have absorbed decades of fat, and sewer laterals pass under trees planted when the streets were fresh. More than four homes in five are detached. Residents of the bigger apartment complexes report clogs to the office, and owners approve the flat rate before we begin.',
   emergencyParagraph:
-    'Dirty water or sewage spreading through a lower level or rising in a tub can sicken infants, young children and anyone whose immune system is weak. Carpet, drywall and baseboards keep absorbing it until it’s gone. Stop flushing and leave the laundry for later. In most cases a plumber has the line open that day, Saturdays and Sundays included.',
+    'Dirty water or sewage spreading through a lower level or rising in a tub can sicken infants, young children and anyone whose immune system is weak, and the longer it sits, the more the carpet, drywall and baseboards soak up. Until the line is open, stop flushing and leave the laundry for later, since whatever goes down the drain only adds to the backup. In most cases a plumber has the line open that day, Saturdays and Sundays included.',
   commonIntro:
     'Around Northgate, in Colerain Township, these are the drain warnings that bring houses and apartment buildings to us most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Northgate',
-        body: 'Detached houses from the 1960s and 1970s fill most of Northgate, and the kitchen line is where their clogs usually begin. Pan grease, starchy scraps and disposal pulp coat the pipe year after year until the sink lingers. Showers and vanities collect hair glued with soap, and toilets snag on wipes. Clear the strainer by hand and give a plunger a fair go first. If the tub, toilet and kitchen sink all lag together, the trouble sits in the main sewer line. Cleaning the full width brings back the flow, removes the smell with the debris and holds off future clogs.',
+        body: 'Detached houses from the 1960s and 1970s fill most of Northgate, and the kitchen line is where their clogs usually begin. Pan grease, starchy scraps and disposal pulp coat the pipe year after year until the sink lingers. Elsewhere, showers and vanities collect hair glued with soap, and toilets snag on wipes. For a single slow drain, clear the strainer by hand and give a plunger a fair go first. If the tub, toilet and kitchen sink all lag together, though, the trouble sits in the main sewer line. Cleaning the full width brings back the flow, removes the smell with the debris and holds off future clogs.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Northgate',
@@ -41,7 +41,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Northgate',
-        body: 'Store-bought drain chemicals bore only a small hole through hardened grease, so the sink slows again before long. Left sitting, they corrode a line that may have served its house since the late 1960s, and they leave roots untouched. Skip them in favor of a plunger and the strainer. Our cleaning takes the coating off the pipe wall so the line runs fully open.',
+        body: 'Store-bought drain chemicals bore only a small hole through hardened grease, so the sink slows again before long. Left sitting, they corrode a line that may have served its house since the late 1960s, and they leave roots untouched. A plunger and the strainer do more good between visits, and when the line needs more than that, our cleaning takes the coating off the pipe wall so it runs fully open.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northgate Choose Us for Drain Cleaning',

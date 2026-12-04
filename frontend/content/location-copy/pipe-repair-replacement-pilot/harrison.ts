@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'Harrison has mostly newer houses. Census figures put the median home at 1992, with roughly four in ten finished in 2000 or later, so the pipe itself is young. What fails instead is a fitting under a sink, a shutoff that stops sealing or an outdoor faucet left with a hose attached through a hard freeze. A smaller group of older houses may still carry galvanized. Whatever the cause, we show you the problem and put the price in writing before cutting anything.',
   emergencyParagraph:
-    'A frost-split line will keep pouring until the main is shut, so learn where that valve lives before the first cold snap. NOAA puts the average January low near Cincinnati at about 23°F. Mold in waterlogged drywall bothers asthmatic lungs most. For most burst pipes, a plumber can reach you in Harrison that same day, weekends too.',
+    'A frost-split line will keep pouring until the main is shut, so learn where that valve lives before the first cold snap. NOAA puts the average January low near Cincinnati at about 23°F, well below freezing. The water that escapes does lasting harm too, because mold in waterlogged drywall bothers asthmatic lungs most. For most burst pipes, a plumber can reach you in Harrison that same day, weekends too.',
   commonIntro:
     'Newer plumbing fails in its own ways. These are the warnings we see most often in Harrison.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Harrison',
-        body: 'Since most houses here went up after 1980, damage tends to come from connections and cold rather than corrosion. Fittings crack or slip, shutoffs under sinks and toilets wear, and lines in exterior walls or feeding hose bibs freeze during a cold spell. Washer hoses and water heater connections can let go too. Older houses in the city may still have galvanized narrowing with rust, or tired drain pipe. Caustic drain openers used repeatedly can damage almost any drain. The cause determines the remedy, so we identify it before pricing.',
+        body: 'Since most houses here went up after 1980, damage tends to come from connections and cold rather than corrosion. Fittings crack or slip, shutoffs under sinks and toilets wear, and lines in exterior walls or feeding hose bibs freeze during a cold spell. Washer hoses and water heater connections can let go too. The older houses in the city are a different case, since they may still have galvanized narrowing with rust, or tired drain pipe. In any house, caustic drain openers used repeatedly can damage almost any drain. The cause determines the remedy, so we identify it before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Harrison',
-        body: 'Newer houses almost always need a repair rather than replacement. A failed fitting, a length split by frost or a worn valve comes out, new parts go in, and the rest of the plumbing stays untouched. Replacing a full run comes up when damage stretches along it, more common in the city’s older houses with galvanized or aging drains. For a line under a slab, trenchless work may be possible where the layout allows. Whole-house repipes are uncommon here. You see a written price before cutting begins, and everything is pressure-tested afterward.',
+        body: 'Newer houses almost always need a repair rather than replacement. A failed fitting, a length split by frost or a worn valve comes out, new parts go in, and the rest of the plumbing stays untouched. Replacing a full run comes up when damage stretches along it, which is more common in the city’s older houses with galvanized or aging drains, and for a line under a slab, trenchless work may be possible where the layout allows. Whole-house repipes are uncommon here. Whatever the scope, you see a written price before cutting begins, and everything is pressure-tested afterward.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Harrison',
@@ -54,7 +54,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'Can drain openers from the store damage pipes in Harrison?',
-        a: 'Over time they can. Caustic openers keep working on whatever drain they sit in, and the older houses in Harrison have the most to lose. When the clog doesn’t budge, the chemical lingers in the trap. A camera inspection finds the real blockage so it can be removed properly.',
+        a: 'Over time they can. Caustic openers keep working on whatever drain they sit in, and the older houses in Harrison have the most to lose. The worst case is a clog that doesn’t budge, because then the chemical lingers in the trap with nowhere to go. A camera inspection finds the real blockage so it can be removed properly instead.',
       },
     ],
   },

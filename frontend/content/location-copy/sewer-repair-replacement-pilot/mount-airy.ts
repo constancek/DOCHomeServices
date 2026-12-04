@@ -4,7 +4,7 @@ export const mountAiry: LocationServiceCopy = {
   localParagraph:
     'Across Mount Airy, a typical sewer complaint traces back to a lateral laid during the building boom of the 1960s. Census figures give a median construction date of 1964, and pipe from that decade often runs a good distance to the street, offering roots plenty of seams to probe. Apartment buildings hold nearly as many homes as detached houses, and about six in ten households rent, so landlords usually hire us and tenants notify management. You see the video and sign off on a written price before excavation.',
   emergencyParagraph:
-    'When the main fails, wastewater climbs out of the lowest drain and pools there. Its bacteria threaten babies, young kids and anyone with weakened defenses most, so keep them away and halt water use. MSD asks City of Cincinnati residents to report a backup within 48 hours. Our plumber usually arrives that same day, Saturdays and Sundays too.',
+    'When the main fails, wastewater climbs out of the lowest drain and pools there. Its bacteria threaten babies, young kids and anyone with weakened defenses most, so keep them away and halt water use. There is a clock on reporting it as well, since MSD asks City of Cincinnati residents to report a backup within 48 hours. Our plumber usually arrives that same day, Saturdays and Sundays too.',
   commonIntro:
     'Mid-century houses and apartment blocks around Mount Airy usually give these warnings before a lateral fails:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Airy',
-        body: 'A house from the 1960s merits a scope every couple of years, and so does any home you’re about to buy or one that keeps backing up. Clay commonly serves 50 to 60 years and cast iron 50 to 75 years, which puts a lateral from the Kennedy years near the end of its run. Routine cleanouts clear fat, soap residue and grit before they harden.',
+        body: 'A house from the 1960s merits a scope every couple of years, and so does any home you’re about to buy or one that keeps backing up. Clay commonly serves 50 to 60 years and cast iron 50 to 75 years, which puts a lateral from the Kennedy years near the end of its run. Between those scopes, routine cleanouts clear fat, soap residue and grit before they harden in an aging line.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Airy Choose Us for Sewer Repair',

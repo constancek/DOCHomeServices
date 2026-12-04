@@ -27,7 +27,7 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Edgewood',
-        body: 'Since so many homes in Edgewood date from the 1960s and 1970s, plenty of bathroom fans here are original. Judge the fan anyway, not the house. With a secure housing, a duct that runs outdoors and a fault in the motor, a connection or the switch, a repair is the right answer. With that original small unit, a fan too weak for a remodeled bath, or one installed with no real duct, replacement with a fan sized for the room wins. It clears humidity faster and protects drywall and ceilings. We look at airflow, venting, safety and cost and tell you which we’d pick.',
+        body: 'Since so many homes in Edgewood date from the 1960s and 1970s, plenty of bathroom fans here are original, but we judge the fan, not the house. With a secure housing, a duct that runs outdoors and a fault in the motor, a connection or the switch, a repair is the right answer. With that original small unit, a fan too weak for a remodeled bath, or one installed with no real duct, replacement with a fan sized for the room wins, because it clears humidity faster and protects drywall and ceilings. We look at airflow, venting, safety and cost and tell you which we’d pick.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Edgewood',

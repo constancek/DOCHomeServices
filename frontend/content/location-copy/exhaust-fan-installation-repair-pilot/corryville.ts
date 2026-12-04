@@ -44,7 +44,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan work for a rental in Corryville?',
-        a: 'After we trace each fan’s airflow, the owner gets a flat rate. It depends on access to the wiring, the duct run, the fan selected and whether the exterior vent needs work. Financing is available to qualifying homeowners, and the scope is explained before we start.',
+        a: 'After we trace each fan’s airflow, the owner gets a flat rate, and the scope is explained before we start. The price depends on access to the wiring, the duct run, the fan selected and whether the exterior vent needs work. Financing is available to qualifying homeowners.',
       },
       {
         q: 'How long does a bathroom fan replacement take in Corryville?',

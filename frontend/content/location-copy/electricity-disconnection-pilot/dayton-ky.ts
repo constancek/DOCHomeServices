@@ -4,13 +4,13 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'In Dayton, a cut service or a dead half of the house stays that way until a licensed electrician puts right the owner’s equipment, with an inspector’s approval in most cases before the utility returns. Census figures date nearly half of the homes to 1939 or earlier, and those tend to carry old panels and grounding below today’s code. Houses built after 2000 lose power more from limbs and wind than from age. You hear what failed, then see a written price, before work starts.',
   emergencyParagraph:
-    'A house with its meter pulled sits without furnace, AC or sump pump, and those costs pile up by the day. Treat a meter box peeling away from the brick as dangerous and stay back. Downed wires get a 911 call first, the utility second. Most of these jobs get an electrician the same day, weekends included.',
+    'A house with its meter pulled sits without furnace, AC or sump pump, and those costs pile up by the day. A meter box peeling away from the brick is dangerous, so stay back from it. If wires are down, phone 911 first and the utility second. Most of these jobs get an electrician the same day, weekends included.',
   commonIntro:
     'In the pre-war houses near Sixth Avenue, the apartment buildings and the newer homes of Dayton, the service is usually off for one of these reasons:',
   localFaqs: [
     {
       q: 'Why does only half my house in Dayton have power?',
-      a: 'Nearly always one of the two hot legs has failed, on the drop outside or at a lug in the panel. Have it traced soon. Motors and control boards don’t like running on a half supply, and the voltages it creates can damage a furnace, a fridge or a washer. We find the failed side and quote before fixing it.',
+      a: 'Nearly always one of the two hot legs has failed, either on the drop outside or at a lug in the panel. Get it traced soon. Motors and control boards don’t like running on a half supply, and the voltages it creates can damage a furnace, a fridge or a washer. We find the failed side and quote before fixing it.',
     },
     {
       q: 'Does work on the meter or mast need approval on Sixth Avenue in Dayton?',
@@ -33,11 +33,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Dayton',
-        body: 'Pre-war wiring is behind many tags in this city, from tired panels and bare conductors to grounding that never existed and sockets that have overheated. A red tag tells the utility to leave the service off for a stated reason. Covering scorch marks won’t move it. It is removed after a licensed electrician corrects what caused it and the inspector signs off. Hand us any tag, hanger or note that was left, since the reason on it shortens our search. Don’t break or remove a meter lock. Kentucky law makes tampering with utility meters a criminal offence, and it powers equipment already judged unsafe.',
+        body: 'Pre-war wiring is behind many tags in this city, from tired panels and bare conductors to grounding that never existed and sockets that have overheated. A red tag tells the utility to leave the service off for a stated reason, and covering scorch marks won’t move it. The tag comes off after a licensed electrician corrects what caused it and the inspector signs off. Hand us any tag, hanger or note that was left, since the reason on it shortens our search. Leave a meter lock alone too. Kentucky law makes tampering with utility meters a criminal offense, and breaking the lock powers equipment already judged unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Dayton',
-        body: 'Older houses and rentals in Dayton that stood empty for a long while get a slower check before power returns, because the panel and ground may lag far behind today’s code. A short inspection clears some; others need a panel. The permit, inspection and labour come to the same whether we rebuild the old setup or fit a modern, properly sized one, so we price the two together.',
+        body: 'Older houses and rentals in Dayton that stood empty for a long while get a slower check before power returns, because the panel and ground may lag far behind today’s code. Some clear with a short inspection and others need a panel. Rebuilding the old setup and fitting a modern, properly sized one carry the same permit, inspection and labor, so we price the two together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Disconnection Repair',
@@ -50,11 +50,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'How long does disconnection repair take in Dayton?',
-        a: 'Expect our side to take a single day in most cases. The inspection happens when the building department can fit it in, and that usually sets the length of the outage. We ask for it the day you book, which takes the most time off.',
+        a: 'Our side takes a single day in most cases. The inspection is what usually sets the length of the outage, since it happens when the building department can fit it in, and asking for it the day you book takes the most time off.',
       },
       {
         q: 'Am I allowed to put the meter back or reset the power myself in Dayton?',
-        a: 'No. The meter and lock are the utility’s property, and Kentucky treats tampering as a criminal offence. The service was shut off because something was unsafe, and restoring it before the repair passes inspection could start a fire. Renters should take it to the landlord.',
+        a: 'No. The meter and lock belong to the utility, and Kentucky treats tampering as a criminal offense. The service was shut off because something was unsafe, and turning it back on before the repair passes inspection could start a fire. Renters should take it to the landlord.',
       },
     ],
   },

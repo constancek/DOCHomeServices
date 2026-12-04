@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Over a ranch or split-level in Pleasant Run, the attic is what we study first, because that is where a recessed light really lives. Colerain Township built most of this place between 1960 and 1979, the median house dates to 1974 by Census figures, and owners live in 86 of every 100 homes. So expect insulation lying across the drywall and joists you can crawl to. Lower levels here often wait years to be finished. Before the hole saw touches anything, the layout is penciled and your price is fixed.',
+    'Over a ranch or split-level in Pleasant Run, the attic is what we study first, because that is where a recessed light really lives. Colerain Township built most of this place between 1960 and 1979, the median house dates to 1974 by Census figures, and owners live in 86 of every 100 homes, so overhead we expect insulation lying across the drywall and joists you can crawl to. Lower levels are their own case, since many here wait years to be finished. Wherever the lights go, the layout is penciled and your price is fixed before the hole saw touches anything.',
   commonIntro:
     'In Pleasant Run, our recessed lighting requests come mostly from 1960s and 1970s houses and tend to look like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Pleasant Run',
-        body: 'Up in the attics of Pleasant Run, insulation usually covers the ceiling drywall, so we only use IC housings, the kind insulation can touch. Should any ceiling be fire-rated, we work out a method before cutting rather than improvising. Fresh lights generally earn a dedicated circuit; at minimum we add up what the existing breaker already carries before tying in. Old cable already in the joists gets protected, not yanked. An unfinished basement is the easy version of all this. A finished, painted ceiling means smaller, careful openings and occasionally additional wire. Expect a permit for new recessed lights in most jurisdictions nearby; that paperwork comes with us.',
+        body: 'Up in the attics of Pleasant Run, insulation usually covers the ceiling drywall, so we only use IC housings, the kind insulation can touch. Should any ceiling be fire-rated, we work out a method before cutting rather than improvising. The wiring gets the same care: fresh lights generally earn a dedicated circuit, and at minimum we add up what the existing breaker already carries before tying in, while old cable already in the joists gets protected, not yanked. An unfinished basement is the easy version of all this. A finished, painted ceiling means smaller, careful openings and occasionally additional wire. Expect a permit for new recessed lights in most jurisdictions nearby, and that paperwork comes with us.',
       },
       {
         title: 'LED Recessed Lighting by Room in Pleasant Run',
-        body: 'Around Pleasant Run, LED cans earn their keep first over kitchen counters, where they put light on the cutting board instead of behind you. Down in a finished lower level they keep a low ceiling clear of hanging glass. Bathrooms take a fixture listed for damp locations, and a bookcase or hutch can carry a small accent light. LEDs go years between changes and draw less power than incandescent bulbs did.',
+        body: 'Around Pleasant Run, LED cans earn their keep first over kitchen counters, where they put light on the cutting board instead of behind you. Down in a finished lower level they keep a low ceiling clear of hanging glass. Bathrooms take a fixture listed for damp locations, and a bookcase or hutch can carry a small accent light. Wherever they go, the LEDs last years between changes and draw less power than incandescent bulbs did.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of recessed lights in Pleasant Run?',
-        a: 'Three things move it, namely how many lights the room takes, how reachable the ceiling is from the attic or below, and how much new cable has to run. Bare basement joists keep it lower than a painted ceiling. Once the layout is drawn you get a flat rate, and qualifying homeowners may finance.',
+        a: 'Three things move it, namely how many lights the room takes, how reachable the ceiling is from the attic or below, and how much new cable has to run. Reach often makes the biggest difference, since bare basement joists keep the cost lower than a painted ceiling we have to work through. Once the layout is drawn you get a flat rate, and qualifying homeowners may finance.',
       },
       {
         q: 'Can a recessed light be used over a bathroom vanity in Pleasant Run?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Most houses around Newtonsville were built between the 1960s and 1990s; Census figures count only 7.6% from before 1940. That puts the heater in a garage, laundry room or ranch basement with space to run a hose, so a visit is mostly flush, anode, relief valve. Gas heat is rare out here, and on an electric unit we test elements and thermostats. Manufactured homes tuck the heater into its own narrow closet. You get a fixed quote first, and a straight answer if the tank isn’t worth it.',
+    'Most houses around Newtonsville were built between the 1960s and 1990s; Census figures count only 7.6% from before 1940. That puts the heater in a garage, laundry room or ranch basement with space to run a hose, so a visit is mostly a flush, an anode check and a relief valve test. Gas heat is rare out here, and on an electric unit we also test the elements and thermostats. Manufactured homes tuck the heater into its own narrow closet, which we work around. You get a fixed quote first, and a straight answer if the tank isn’t worth it.',
   commonIntro:
     'Out along the back roads of Wayne Township, these are what usually prompt a service call near Newtonsville:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one when the heater works but has never been emptied, when you’ve bought in Wayne Township and inherited a tank with no history, or when it has just begun to growl. Don’t bother if the tank body is weeping water; replacement is the only fix, and a flush won’t buy time. The same goes for rust-colored hot water or a heater obviously worn out, and we’ll tell you to bank that money for a new one. Someone handy can drain a little through the spigot into a pail between visits. Plan on yearly service as the norm.',
+        body: 'Book one when the heater works but has never been emptied, when you’ve bought in Wayne Township and inherited a tank with no history, or when it has just begun to growl. Don’t bother if the tank body is weeping water; replacement is the only fix, and a flush won’t buy time. The same goes for rust-colored hot water or a heater obviously worn out, and we’ll tell you to bank that money for a new one. Between visits, someone handy can drain a little through the spigot into a pail, and alongside that, plan on yearly service as the norm.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Newtonsville',
@@ -44,7 +44,7 @@ export const newtonsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a water heater service near Newtonsville?',
-        a: 'With a single flat rate, set before we start. Tank or tankless, electric or gas, and getting at it decide the figure. Reaching a heater squeezed into a manufactured home closet takes more doing than one standing in a garage. If it needs parts, those come as a separate quote.',
+        a: 'We use a single flat rate, set before we start. The figure depends on whether it’s tank or tankless, electric or gas, and how hard the heater is to get at, since one squeezed into a manufactured home closet takes more doing than one standing in a garage. If the service turns up a need for parts, those come as a separate quote.',
       },
       {
         q: 'How regularly does a water heater need servicing?',

@@ -27,15 +27,15 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Cherry Grove',
-        body: 'Our routine for a house in Cherry Grove runs top to bottom. Filter first, replaced if dirty. Blower next: motor checked, wheel cleaned. Thermostat and controls get tried, wiring connections tightened, and each safety control proven, from limit switch to flame sensor to pressure switch. Gas units then get their igniter, burners and flame watched, the heat exchanger searched for cracks, and the flue followed, which in a 1960s house often ends in a masonry chimney. Electric furnaces get their elements metered. A full heating cycle comes last. Repairs carry a price before they start, and none happen without your yes.',
+        body: 'Our routine for a house in Cherry Grove runs top to bottom. The filter is the first thing out, and a dirty one gets replaced. At the blower we check the motor and clean the wheel, then try the thermostat and controls, tighten wiring connections and prove each safety control in turn, the limit switch, the flame sensor and the pressure switch. A gas unit then has its igniter, burners and flame watched, its heat exchanger searched for cracks and its flue followed, which in a 1960s house often ends in a masonry chimney. An electric furnace has its elements metered instead. The last step is a full heating cycle. If something needs repair, the price comes before the work, and no repair happens until you say yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A visit makes sense for a house in Cherry Grove when the furnace’s history is blank, when you’ve only just moved in, or when it starts acting differently: short cycling, a new rattle or squeal, a burned-dust smell that sticks after the first days of heat. It makes no sense on a furnace serviced within the past year that runs normally. If yours has quit, call for Furnace Repair. If we’ve found a cracked heat exchanger, keep the tune-up money for its replacement, and if a heat pump or boiler heats the house, book that service. Each fall, once, is enough.',
+        body: 'A visit makes sense for a house in Cherry Grove when the furnace’s history is blank, when you’ve only just moved in, or when it starts acting differently, such as short cycling, a new rattle or squeal, or a burned-dust smell that sticks after the first days of heat. It makes no sense on a furnace serviced within the past year that runs normally. A furnace that has quit needs Furnace Repair rather than a tune-up. If we’ve found a cracked heat exchanger, keep the tune-up money for its replacement, and if a heat pump or boiler heats the house, book that service. Each fall, once, is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Cherry Grove',
-        body: 'Cherry Grove is split almost evenly on fuel, gas just ahead of electricity. On gas, we go over burners and igniter, clean the flame sensor, check the gas connection, look into the heat exchanger and confirm the vent draws. On electric, the heating elements and sequencers get tested, the wiring inspected and airflow confirmed at the registers. A label photo tells us which.',
+        body: 'Cherry Grove is split almost evenly on fuel, gas just ahead of electricity, and a photo of the furnace label tells us which side of that split your house is on. On gas, we go over burners and igniter, clean the flame sensor, check the gas connection, look into the heat exchanger and confirm the vent draws. On electric, the heating elements and sequencers get tested, the wiring inspected and airflow confirmed at the registers.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a furnace tune-up in Cherry Grove?',
-        a: 'You see a flat rate before we start. Gas or electric and how easy the furnace is to get at decide it. Whatever we find gets priced item by item, and none of it is done unless you say yes.',
+        a: 'You see a flat rate before we start. It is set by whether the furnace burns gas or runs on electric, and by how easy it is to get at. Anything else we find gets its own price, item by item, and none of it is done unless you say yes.',
       },
       {
         q: 'How often does a furnace in Cherry Grove need maintenance?',

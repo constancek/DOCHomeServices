@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'In Taylor Mill, sewer laterals fall into two age groups. By Census figures, about three in ten homes went up in the two decades after 1940 and about four in ten between 1980 and 1999, so older clay or cast-iron pipe sits beside newer plastic that tends to give at a dip or a coupling. Eight in ten homes are detached houses, and most are owner-occupied. Our plumber films the lateral, and nothing is dug until you have okayed the quoted figure.',
+    'In Taylor Mill, sewer laterals fall into two age groups. By Census figures, about three in ten homes went up in the two decades after 1940 and about four in ten between 1980 and 1999, so older clay or cast-iron pipe sits beside newer plastic that tends to give at a dip or a coupling. Eight in ten homes are detached houses, and most are owner-occupied, so the lateral is usually the homeowner’s own to sort out. Our plumber films it, and nothing is dug until you have okayed the quoted figure.',
   emergencyParagraph:
     'Sewage backing into a basement in Taylor Mill means the lateral below has broken or plugged. Keep the youngest in the house and anyone with weak defenses against infection away from it, and leave the taps off until it is cleared. Our plumbers get to most sewer calls the same day, and weekends are no different.',
   commonIntro:
@@ -29,7 +29,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Taylor Mill',
-        body: 'In older houses in Taylor Mill, rootlets and rust do most of the harm. Clay from the Forties and Fifties has bells that roots slip into and pry wider until the pipe cracks, and iron of that age scales inside until it narrows and snags waste. Houses from the Eighties and Nineties more often have plastic laterals that don’t corrode, so repeat clogs there usually mean a belly where soil settled or a coupling that shifted. Grease and wipes worsen every one of these. A weak length can eventually cave. Footage shows which cause you have before we recommend a fix.',
+        body: 'In older houses in Taylor Mill, rootlets and rust do most of the harm. Clay from the Forties and Fifties has bells that roots slip into and pry wider until the pipe cracks, and iron of that age scales inside until it narrows and snags waste. Houses from the Eighties and Nineties more often have plastic laterals that don’t corrode, so repeat clogs there usually mean a belly where soil settled or a coupling that shifted. Grease and wipes make every one of these worse, and left alone, a weakened length can eventually cave. The camera footage shows which cause you have before we recommend a fix.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Taylor Mill',
@@ -37,12 +37,12 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Taylor Mill',
-        body: 'For a house built in the Forties or Fifties, filming the lateral every couple of years is sensible. It is also worth booking before buying here and after a backup returns. A clay sewer line commonly survives 50 to 60 years and cast iron 50 to 75 years, so many older laterals in Taylor Mill have reached that age. Routine cleanouts shift fat and soap before they build up.',
+        body: 'A clay sewer line commonly survives 50 to 60 years and cast iron 50 to 75 years, so many older laterals in Taylor Mill have reached that age, and for a house built in the Forties or Fifties, filming the lateral every couple of years is sensible. The same camera run is worth booking before buying here and after a backup returns. Between those checks, routine cleanouts shift fat and soap before they build up.',
       },
     ],
     whyTitle: 'Why Households in Taylor Mill Choose Us for Sewer Repair',
     whyParagraph:
-      'Before naming a figure, a licensed plumber films the lateral, reviews the footage beside you and shows which side of the property line the damage is on. We follow Kentucky code and refilm the finished work.',
+      'Before naming a figure, a licensed plumber films the lateral, reviews the footage beside you and shows which side of the property line the damage is on. The work itself follows Kentucky code, and once it’s finished we film the line again so you can see the repair.',
     sharedFaqs: [
       {
         q: 'How can I tell the main sewer line is at fault in Taylor Mill?',

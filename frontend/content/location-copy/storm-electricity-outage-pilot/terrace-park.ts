@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'We photograph a storm-damaged mast or meter in Terrace Park before touching it, since the insurer will ask, and the pictures tell us whether it’s a mast repair or a full service rebuild. Nearly every home in the village is detached, Census figures date the median one to 1954, and about a quarter predate 1940. Older houses here more often carry a rooftop mast and dated panel, so harm can run deeper than it looks. A price comes next for your approval.',
   emergencyParagraph:
-    'A storm that cuts the power in Terrace Park also silences the furnace or AC and stalls the sump pump, maybe with rain still drumming on the roof. A downed line goes straight to 911 and your utility. Phones ring nonstop the next morning, yet most homes still have an electrician of ours by day’s end, weekends included.',
+    'A storm that cuts the power in Terrace Park also silences the furnace or AC and stalls the sump pump, maybe with rain still drumming on the roof. If you see a downed line, report it straight to 911 and your utility and keep well away from it. Phones ring nonstop the next morning, yet most homes still have an electrician of ours by day’s end, weekends included.',
   commonIntro:
     'Nearly all homes here are detached houses from before or just after the war, and these are storm repairs we carry out in Terrace Park:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'What will my insurer ask for after storm damage in Terrace Park?',
-        a: 'An adjuster will want two pieces of evidence, photographs of the damage before anyone touched it and an itemised invoice. Damage on your side of the service is for your own policy to settle, not the utility’s. We provide both on every storm job, and qualifying homeowners can finance.',
+        a: 'An adjuster will want two pieces of evidence: photographs of the damage before anyone touched it and an itemized invoice. Damage on your side of the service is for your own policy to settle, not the utility’s, so that paperwork carries the claim. We provide both on every storm job, and qualifying homeowners can finance the repair itself.',
       },
       {
         q: 'How soon can you come to Terrace Park after a storm?',

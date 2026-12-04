@@ -12,7 +12,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Hyde Park, may I get my dining light changed?',
-      a: 'That’s the owner’s decision, so get written permission and let the landlord or manager book us. Ohio’s ORC 5321.04 (A)(4) puts fixtures a landlord provides under a duty of good and safe working order. Leases aren’t our trade, lights are. A dead bulb you can still replace yourself.',
+      a: 'That’s the owner’s decision, so get written permission and let the landlord or manager book us. Ohio’s ORC 5321.04 (A)(4) puts fixtures a landlord provides under a duty of good and safe working order, which is why the swap goes through them. Leases aren’t our trade, lights are, though a dead bulb is still yours to replace yourself.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Hyde Park',
-        body: 'Everything rides on the box. Chandeliers and other heavy pieces need one listed for their load, and any fixture carrying fan blades needs a fan-rated box, never the shallow pancake hidden in so much old plaster here. Ceilings from before the war frequently lack a grounding conductor, which must be solved before a metal fixture is hung. Lighting a room that never had a ceiling fixture means fishing fresh cable, often a new toggle by the door, and a permit, which inside city limits Inspection Bureau, Inc. (IBI) reviews and inspects. Filing it is our job.',
+        body: 'Everything rides on the box, because it is what actually holds the fixture to the ceiling. Chandeliers and other heavy pieces need a box listed for their load, and any fixture carrying fan blades needs a fan-rated box, never the shallow pancake hidden in so much old plaster here. Ceilings from before the war frequently lack a grounding conductor as well, and that has to be solved before a metal fixture goes up. Lighting a room that never had a ceiling fixture is a bigger job: it means fishing fresh cable, often adding a new toggle by the door, and pulling a permit, which inside city limits Inspection Bureau, Inc. (IBI) reviews and inspects. Filing that permit is our job, not yours.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Hyde Park',
-        body: 'LED bulbs fit nearly every new fixture we hang, giving even light on little current, with hardly any heat and years between changes. Dining rooms in these older houses look right with a chandelier centered on the table and two sconces on the side wall. Island kitchens want ceiling light for prep plus pendants low over the stone. A long entry hall wants fixtures spaced so the stair landing never sits in gloom.',
+        body: 'LED bulbs fit nearly every new fixture we hang, giving even light on little current, with hardly any heat and years between changes, so the real choice is where each fixture goes. Dining rooms in these older houses look right with a chandelier centered on the table and two sconces on the side wall. Island kitchens want ceiling light for prep plus pendants low over the stone, and a long entry hall wants fixtures spaced so the stair landing never sits in gloom.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Light Fixtures',

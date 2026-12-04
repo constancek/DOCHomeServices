@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'In Fort Mitchell, housing spans a century. Houses on the Beechwood and Fort Mitchell Heights streets date from the 1890s to the 1930s, drafty and often damp below, though the Census median is 1971. About four households in ten rent, and over a third of homes sit in buildings of three or more units, where the owner decides on equipment. We test first, fix a flat price before work, and tell you if a new filter is all it takes.',
+    'In Fort Mitchell, housing spans a century. Houses on the Beechwood and Fort Mitchell Heights streets date from the 1890s to the 1930s, drafty and often damp below, though the Census median is 1971. About four households in ten rent, and over a third of homes sit in buildings of three or more units, where the owner decides on equipment. Since the air problems vary that much from one house to the next, we test first, fix a flat price before work, and tell you if a new filter is all it takes.',
   commonIntro:
     'From the old houses near Dixie Highway to the apartment buildings around them, these are the signs we see most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'If someone at home carries an inhaler, the basement of an old Beechwood house smells like a root cellar, the heat leaves everyone’s skin tight and itchy by January, or the dog sheds year-round, equipment is a sound buy. If the filter is simply clogged, it isn’t; start with a new one. A small purifier often handles one close bedroom. Where a leak is feeding mold, the leak gets repaired first. Gas smells and carbon monoxide alarms go straight to 911 or the gas company. Between our visits, open the returns and run the bath fan after every shower.',
+        body: 'Equipment is a sound buy when someone at home carries an inhaler, when the basement of an old Beechwood house smells like a root cellar, when the heat leaves everyone’s skin tight and itchy by January, or when the dog sheds year-round. It isn’t when the filter is simply clogged, and a new filter is the place to start. For one close bedroom, a small purifier often handles the job. If a leak is feeding mold, the leak gets repaired before any equipment goes in, since the air won’t stay clean while the source stays wet. A gas smell or a carbon monoxide alarm is a different matter and goes straight to 911 or the gas company. Between our visits, keep the returns open and run the bath fan after every shower so damp air leaves the house.',
       },
       {
         title: 'Humidity and Filtration for Homes in Fort Mitchell',
@@ -40,7 +40,7 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Fort Mitchell, our air work splits between old basements and apartment buildings. Our technicians hold licenses and insurance, have passed background checks and drug tests, and won’t start until you’ve okayed a flat price.',
+      'In Fort Mitchell, our air work splits between old basements and apartment buildings, and either way it means a technician inside someone’s home. Ours hold licenses and insurance, have passed background checks and drug tests, and won’t start until you’ve okayed a flat price.',
     sharedFaqs: [
       {
         q: 'How much does air quality work cost in Fort Mitchell?',

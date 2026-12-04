@@ -27,7 +27,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Fort Mitchell',
-        body: 'Old porches in Fort Mitchell usually take one good ceiling lantern, or two sconces flanking the door, and anything mounted under that roof should be listed for damp locations. Step out past the roofline onto an open slab and the listing changes to wet locations. For bistro strings across a narrow yard, we stretch a steel messenger wire between solid anchors so the bulbs ride on it and the cord carries no weight. Riser lights can mark the handful of stairs most older houses drop to the yard. When an outdoor receptacle goes quiet, push its GFCI button, flip the wall switch and look at the breaker.',
+        body: 'Old porches in Fort Mitchell usually take one good ceiling lantern, or two sconces flanking the door, and anything mounted under that roof should be listed for damp locations. Step out past the roofline onto an open slab and the listing changes to wet locations. For bistro strings across a narrow yard, we stretch a steel messenger wire between solid anchors so the bulbs ride on it and the cord carries no weight, and riser lights can mark the handful of stairs most older houses drop to the yard. If an outdoor receptacle you already have goes quiet, push its GFCI button, flip the wall switch and look at the breaker before calling.',
       },
       {
         title: 'Patio Lighting Layouts in Fort Mitchell',
@@ -40,11 +40,11 @@ export const fortMitchell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who ask how you spend evenings on the porch before choosing a fixture. Every new run goes behind a GFCI with wire made for outdoor use, ratings match each spot, and the price is fixed first.',
+      'Our licensed electricians ask how you spend evenings on the porch before choosing a fixture. Every new run goes behind a GFCI with wire made for outdoor use, ratings match each spot, and the price is fixed first.',
     sharedFaqs: [
       {
         q: 'What decides the price of porch lighting in Fort Mitchell?',
-        a: 'A handful of things decide it. There are the fixtures you choose, whether a working outdoor receptacle sits close by, how long a new run from the panel has to be, and whether you want an inside switch. You hear one flat rate before work, and qualifying homeowners can finance it.',
+        a: 'A handful of things decide it: the fixtures you choose, whether a working outdoor receptacle sits close by, how long a new run from the panel has to be, and whether you want an inside switch. You hear one flat rate covering all of that before work, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does porch or patio lighting take in Fort Mitchell?',

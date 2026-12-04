@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'Over half of Monroe’s housing dates from 2000 on, and close to nine in ten homes are detached, Census figures show. A panel that young usually has the slack for a 240-volt charger circuit, and when it doesn’t, load management tends to bridge the gap. About a third of homes heat with electricity, and that goes into the math. We open the panel and run the load numbers first, say so if your cord already does the job, and settle the price ahead of any wiring.',
+    'Over half of Monroe’s housing dates from 2000 on, and close to nine in ten homes are detached, Census figures show. A panel that young usually has the slack for a 240-volt charger circuit, and when it doesn’t, load management tends to bridge the gap. Heating enters that math too, because about a third of homes heat with electricity. We open the panel and run the load numbers first, say so if your cord already does the job, and settle the price ahead of any wiring.',
   commonIntro:
     'In a city of mostly newer houses, the charger calls we field usually boil down to these four in Monroe.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Monroe',
-        body: 'Young panels often have space, yet it’s the load calculation that rules, never the build date. Ample capacity earns the charger a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit. Thin capacity brings two quotes, load management and a panel or service upgrade, for you to weigh. Permit, inspection and a live test with your own car are all part of our job.',
+        body: 'Young panels often have space, yet it’s the load calculation that rules, never the build date. When capacity is ample, the charger earns a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit, and when it is thin, you get two quotes to weigh, one for load management and one for a panel or service upgrade. Permit, inspection and a live test with your own car are all part of our job on either path.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price an EV charger installation in Monroe?',
-        a: 'A flat figure, quoted after the panel visit. The charger model, the distance from panel to parking spot, and any panel work drive it. Houses here often need no panel work at all, so the total tends to stay modest. Financing is available.',
+        a: 'We give a flat figure, quoted after the panel visit. The charger model, the distance from panel to parking spot, and any panel work drive it, and since houses here often need no panel work at all, the total tends to stay modest. Financing is available if you’d rather spread that total out.',
       },
       {
         q: 'How long will a charger installation take at my house in Monroe?',

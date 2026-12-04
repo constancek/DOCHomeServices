@@ -31,7 +31,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Melbourne',
-        body: 'Hardware fastened to the house runs at line voltage, meaning the porch lantern, a fixture over the side or kitchen door, and a motion head aimed down the drive or across the yard. Fixtures staked in the lawn are usually low-voltage, fed by a 12-volt transformer, for walk markers, riser lights and uplights on a tree. Anything rain can reach must be wet-location rated, because indoor fixtures hung outside give out in a season or two. We install LED, which draws less power and outlasts old bulbs. If a light already up stops working, start with its bulb, its switch and the breaker.',
+        body: 'Hardware fastened to the house runs at line voltage, meaning the porch lantern, a fixture over the side or kitchen door, and a motion head aimed down the drive or across the yard. Fixtures staked in the lawn are usually low-voltage, fed by a 12-volt transformer, for walk markers, riser lights and uplights on a tree. Anything rain can reach must be wet-location rated, because indoor fixtures hung outside give out in a season or two. Whichever type goes up, we install LED, which draws less power and outlasts old bulbs. For a light already up that has stopped working, start with its bulb, its switch and the breaker.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Melbourne',
@@ -39,7 +39,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Melbourne',
-        body: 'Cable along the river side of Campbell County sits through January lows near 23°F, by NOAA normals, then thaws and refreezes. We run outdoor-rated cable, gasket each connection, add GFCI protection and put a heavy load on a breaker of its own. Trenching and any added indoor switch are priced before work starts. We file the permit wherever one is required, and the transformer is sized so every fixture glows evenly.',
+        body: 'Cable along the river side of Campbell County sits through January lows near 23°F, by NOAA normals, then thaws and refreezes, so every part of the run is chosen for that. We run outdoor-rated cable, gasket each connection, add GFCI protection and put a heavy load on a breaker of its own. Trenching and any added indoor switch are priced before work starts, and we file the permit wherever one is required. The transformer is sized so every fixture glows evenly, the far ones as bright as the near.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Outdoor Lighting',

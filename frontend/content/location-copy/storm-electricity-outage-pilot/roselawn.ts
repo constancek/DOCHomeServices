@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'A generator can tide a home in Roselawn over after a storm, but when the street is lit and your place isn’t, the fault usually sits on equipment the owner holds, and it needs repairing. Census figures put the median home in Roselawn around 1961, and almost two households in three rent, many in three- and four-unit buildings. Older buildings may still have a roof mast and their first entrance cable, so storm damage often runs further than the obvious break. Owners get photographs and a fixed price before work.',
+    'A generator can tide a home in Roselawn over after a storm, but when the street is lit and your place isn’t, the fault usually sits on equipment the owner holds, and it needs repairing. Census figures put the median home in Roselawn around 1961, and almost two households in three rent, many in three- and four-unit buildings. Buildings of that age may still have a roof mast and their first entrance cable, so storm damage often runs further than the obvious break, and we trace it back before quoting. Owners get photographs of what we found and a fixed price before work.',
   emergencyParagraph:
-    'When a storm takes out power to a home in Roselawn, there’s no heating, no cooling and no sump pump, perhaps with rain still blowing sideways. Phone 911 and the utility about a line on the ground before anyone else. Every damaged building calls the next morning, yet most still have an electrician there that day, weekends included.',
+    'When a storm takes out power to a home in Roselawn, there’s no heating, no cooling and no sump pump, perhaps with rain still blowing sideways. If a line is on the ground, phone 911 and the utility about it before anyone else. The morning after, every damaged building calls at once, yet most still have an electrician there that day, weekends included.',
   commonIntro:
     'Across the three- and four-unit buildings and the single houses along Reading Road, storm damage in Roselawn tends to look like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Roselawn',
-        body: 'Picture a dark flat in Roselawn with the four-family next door lit up again. Almost always that split means storm damage on gear the building owner is answerable for. Duke Energy Ohio keeps the poles, the overhead service conductors and the meter itself, and once those are restored its crews are done. The weatherhead, the riser pipe, the entrance conductors, the socket enclosure and the breaker panel all sit on the owner’s ledger, and the enclosure is the one owners never guess. A ripped enclosure or folded riser stays unpowered. We photograph it, rebuild it, pass inspection, then arrange reconnection.',
+        body: 'Picture a dark flat in Roselawn with the four-family next door lit up again. Almost always that split means storm damage on gear the building owner is answerable for. Duke Energy Ohio keeps the poles, the overhead service conductors and the meter itself, and once those are restored its crews are done. The weatherhead, the riser pipe, the entrance conductors, the socket enclosure and the breaker panel all sit on the owner’s ledger, and the enclosure is the one owners never guess. Until a ripped enclosure or folded riser is rebuilt it stays unpowered, so we photograph it, rebuild it, pass inspection, then arrange reconnection.',
       },
       {
         title: 'Storm Safety Before the Repair in Roselawn',
@@ -37,7 +37,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Roselawn',
-        body: 'Over a third of homes in Roselawn heat with electricity, so when lightning lands close to the line along Reading Road, the costly part of the storm often happens indoors. The surge pours through anything with a plug, and furnace boards, heat pump inverters, cooktops and TVs go first. Of all the protection we fit, a whole-home surge protector at the panel is the cheapest, and the rebuild of a damaged service is when one belongs in.',
+        body: 'Over a third of homes in Roselawn heat with electricity, so when lightning lands close to the line along Reading Road, the costly part of the storm often happens indoors. The surge pours through anything with a plug, and furnace boards, heat pump inverters, cooktops and TVs go first. Of all the protection we fit, a whole-home surge protector at the panel is the cheapest, and if the storm has already damaged the service, the rebuild is the right moment to put one in.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Roselawn Call Us After a Storm',
@@ -50,11 +50,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'What does an adjuster usually want after storm damage to a home in Roselawn?',
-        a: 'Pre-repair photographs and a bill broken out by part and labour, whether it’s a single house or a four-unit building. Storm damage on the owner’s side is a claim on the owner’s policy, and the utility isn’t part of it. We take the pictures before touching anything, and qualifying homeowners can spread the repair over financing.',
+        a: 'Pre-repair photographs and a bill broken out by part and labor, whether it’s a single house or a four-unit building. Storm damage on the owner’s side is a claim on the owner’s policy, and the utility isn’t part of it. We take the pictures before touching anything, and qualifying homeowners can spread the repair over financing.',
       },
       {
         q: 'After a storm, how quickly can you get someone to Roselawn?',
-        a: 'Ring as soon as damage shows at the meter or mast. The morning after a storm along Reading Road, the phones and the inspectors’ diaries fill in the order people call. Even so, most callers have an electrician at the door that day, Saturdays and Sundays too, and the repair rarely runs past one day.',
+        a: 'Ring as soon as damage shows at the meter or mast. The morning after a storm along Reading Road, the phones and the inspectors’ calendars fill in the order people call. Even so, most callers have an electrician at the door that day, Saturdays and Sundays too, and the repair rarely runs past one day.',
       },
     ],
   },

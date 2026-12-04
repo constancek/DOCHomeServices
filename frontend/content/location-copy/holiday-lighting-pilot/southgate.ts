@@ -31,11 +31,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Southgate',
-        body: 'Every rung and every step on the roof belongs to our crew, so nobody at the property works aloft in the cold. The National Weather Service puts our normal first freeze at about October 25, and frozen shingles end roof work for the year, which is why we get displays hung early. Each job moves through a site visit with a price, a design you okay, and the installation. Clips are fastened to hang on through Kentucky wind and snow. A single day covers most homes, and with our calendar filling from November, an early call gets a better date.',
+        body: 'Every rung and every step on the roof belongs to our crew, so nobody at the property works aloft in the cold. The cold also sets our schedule. The National Weather Service puts our normal first freeze at about October 25, and frozen shingles end roof work for the year, which is why we get displays hung early. Each job moves through a site visit with a price, a design you okay, and the installation, with clips fastened to hang on through Kentucky wind and snow. A single day covers most homes, but our calendar fills from November, so an early call gets a better date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Southgate',
-        body: 'A big display can ask more of one outdoor outlet than it should give, so we parcel the load across circuits and run every outdoor line through GFCI protection with weather-rated connections. If you spot a strand with a cracked socket or a plug that feels warm, unplug it. Anything that fails in December, we repair. Removal gets booked alongside the install, so nobody has to remember it later.',
+        body: 'A big display can ask more of one outdoor outlet than it should give, so we parcel the load across circuits and run every outdoor line through GFCI protection with weather-rated connections. Once the lights are up, keep an eye on the strands, and if you spot one with a cracked socket or a plug that feels warm, unplug it, since anything that fails in December, we repair. Removal gets booked alongside the install, so nobody has to remember it later.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Southgate Choose Us for Holiday Lighting',

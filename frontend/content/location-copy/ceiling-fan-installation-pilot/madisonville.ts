@@ -12,7 +12,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Madisonville. Who decides on a ceiling fan?',
-      a: 'The building owner does, through the leasing office in the big complexes. Nothing gets mounted without their sign-off, and they schedule us. When a fan they put in quits, Ohio law (ORC 5321.04 (A)(4)) puts its upkeep on them. We hang fans, not leases. A fresh remote battery or flipping the motor’s direction slider is yours to do.',
+      a: 'The building owner does, through the leasing office in the big complexes. Nothing gets mounted without their sign-off, and they schedule us. When a fan they put in quits, Ohio law (ORC 5321.04 (A)(4)) puts its upkeep on them, since we hang fans, not leases. Small things stay yours, like a fresh remote battery or flipping the motor’s direction slider.',
     },
   ],
   overrides: {
@@ -27,20 +27,20 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Madisonville',
-        body: 'The older houses around Whetsel and Bramble often have modest rooms, so a compact fan, set flush where the ceiling is low, fits better than a showpiece. Newer condos and apartments with open living areas need broader blades to cover the floor. A two-story foyer or stairwell takes a down rod. A front porch calls for a weather-rated model. If the ceiling fixture is the only light in a bedroom, pick a fan with a light built in. For a hot upstairs room, compare airflow ratings, because the higher one moves more air through the night.',
+        body: 'The older houses around Whetsel and Bramble often have modest rooms, so a compact fan, set flush where the ceiling is low, fits better than a showpiece. Newer condos and apartments with open living areas are the opposite case and need broader blades to cover the floor. Height and weather change the choice too: a two-story foyer or stairwell takes a down rod, and a front porch calls for a weather-rated model. If the ceiling fixture is the only light in a bedroom, pick a fan with a light built in. For a hot upstairs room, compare airflow ratings, because the higher one moves more air through the night.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Madisonville',
-        body: 'Plenty of fan complaints here end before we’re called. With the fan stopped, snug every blade screw and the bracket screws. If it still rocks, most fans ship with a clip-and-weight kit that finds the light blade. A dead remote usually wants a fresh battery, and a fan stuck on one speed is often a pull chain left on low. The slider on the motor sets summer or winter. Mounting on a box nobody rated for a fan, running a new line or switch, working over the stairwell, or chasing a hum, a hot smell or dipping lights is our job. We also handle Recessed Lighting and Lighting Fixture Installation.',
+        body: 'In Madisonville, plenty of fan complaints end before we’re called. With the fan stopped, snug every blade screw and the bracket screws, and if it still rocks, use the clip-and-weight kit most fans ship with to find the light blade. A dead remote usually wants a fresh battery, a fan stuck on one speed is often a pull chain left on low, and the slider on the motor sets summer or winter. Beyond those fixes, mounting on a box nobody rated for a fan, running a new line or switch, working over the stairwell, or chasing a hum, a hot smell or dipping lights is our job, and the same electricians handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Madisonville',
-        body: 'In Madisonville, the pre-war houses can be drafty, and whatever warmth stays in drifts up to the ceiling. Turn the fan’s direction around for winter and keep it on the lowest setting. That pushes the warm air back down, evens out the temperature between rooms and floors, and eases the strain on the furnace or heat pump. Apartment renters can do this too. A properly hung fan runs safely through both seasons.',
+        body: 'In Madisonville, the pre-war houses can be drafty, and whatever warmth stays in drifts up to the ceiling. Turn the fan’s direction around for winter and keep it on the lowest setting, and that warm air gets pushed back down, evening out the temperature between rooms and floors and easing the strain on the furnace or heat pump. Changing direction takes a slider or a remote button, so apartment renters can do it too. Hung on the right support, the same fan runs safely through both seasons.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Madisonville Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians check the box and wiring on every job before mounting a thing. Owners hear it straight when balancing will fix it, and new fans are anchored, wired and balanced to code at a price set before work.',
+      'Licensed electricians check the box and wiring on every job before mounting a thing. If balancing will fix a wobbly fan, owners hear it straight, and when a new fan does go up, it is anchored, wired and balanced to code at a price set before work.',
     sharedFaqs: [
       {
         q: 'How much is ceiling fan installation in Madisonville?',

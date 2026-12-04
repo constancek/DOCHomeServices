@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hydePark: LocationServiceCopy = {
   localParagraph:
-    'Storm repair in Hyde Park often means working on an old service. More than half the homes here predate 1940 by the Census count, so the mast frequently pokes through the roof, the entrance cable is the one first installed and the panel belongs to another era, and a branch yanking on the drop can damage far more than you can see from the curb. Newer houses and apartment buildings nearby tend to take surge hits instead. Photos first, a price you accept, then the work.',
+    'Storm repair in Hyde Park often means working on an old service. More than half the homes here predate 1940 by the Census count, so the mast frequently pokes through the roof, the entrance cable is the one first installed and the panel belongs to another era. A branch yanking on the drop can damage far more of that aging equipment than you can see from the curb. Newer houses and apartment buildings nearby tend to take surge hits instead. Either way, we photograph the damage first, give you a price to accept, and then do the work.',
   emergencyParagraph:
-    'With the power gone in Hyde Park, the furnace or air conditioner quits and the sump pump falls silent, sometimes mid-downpour. A line on the ground is for 911 and Duke Energy Ohio. The diary fills quickly once a storm passes, though most callers still see an electrician that same day, Saturdays and Sundays too.',
+    'With the power gone in Hyde Park, the furnace or air conditioner quits and the sump pump falls silent, sometimes mid-downpour. Anyone who spots a line on the ground should stay well back from it and call 911 and Duke Energy Ohio. The diary fills quickly once a storm passes, though most callers still see an electrician that same day, Saturdays and Sundays too.',
   commonIntro:
     'Hyde Park has everything from pre-war houses to two-families to apartment blocks, and this is the damage storms leave on them:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Hyde Park',
-        body: 'Picture the branch across your front walk with a wire tangled in it. Leave both where they are, keep the family and the dog indoors, and treat that wire as energised. Your calls go to 911 and the utility, and an electrician comes later. Should you run a generator, it lives outdoors, far from any opening, with the freezer on an extension cord. A generator wired into the panel or a socket without a transfer switch pushes current up the line and can kill the lineworker. Once the main breaker trips twice, quit. Then let us know about the mast or meter before the rake comes out.',
+        body: 'Picture the branch across your front walk with a wire tangled in it. Leave both where they are, keep the family and the dog indoors, and treat that wire as energized. Your calls go to 911 and the utility, and an electrician comes later. If you run a generator in the meantime, it lives outdoors, far from any opening, with the freezer on an extension cord, because a generator wired into the panel or a socket without a transfer switch pushes current up the line and can kill the lineworker. Once the main breaker trips twice, quit trying it, and let us know about the mast or meter before the rake comes out.',
       },
       {
         title: 'Surge Damage After a Storm in Hyde Park',
-        body: 'Often the outage is the cheap part. A strike near the line drives a spike down the wiring into whatever happens to be plugged in, and that’s often a TV, a range, a heat pump inverter or the control board in a gas furnace. Older panels in Hyde Park can lose breakers too. A whole-home surge protector at the panel is the least expensive protection we fit, and rebuild day is the day to add it.',
+        body: 'Often the outage is the cheap part. A strike near the line drives a spike down the wiring into whatever happens to be plugged in, and that’s often a TV, a range, a heat pump inverter or the control board in a gas furnace, while older panels in Hyde Park can lose breakers to the same surge. A whole-home surge protector at the panel is the least expensive protection we fit, and rebuild day, with the service already open, is the day to add it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Call Us After a Storm',
@@ -46,7 +46,7 @@ export const hydePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why did my neighbours get power back while my house in Hyde Park is still out?',
-        a: 'The utility’s side ends at the meter. Poles, the overhead or buried line to your house and the meter itself are the utility’s. The weatherhead, riser, meter box and panel are yours, and the box surprises people. If any of your parts are damaged, the crew won’t energise them until they’re repaired and passed by an inspector.',
+        a: 'The utility’s side ends at the meter. Poles, the overhead or buried line to your house and the meter itself are the utility’s, while the weatherhead, riser, meter box and panel are yours, and the box surprises people. If any of your parts are damaged, the crew won’t energize them until they’re repaired and passed by an inspector, so neighbors with undamaged gear come back first.',
       },
       {
         q: 'What paperwork does an insurance adjuster want for storm damage in Hyde Park?',

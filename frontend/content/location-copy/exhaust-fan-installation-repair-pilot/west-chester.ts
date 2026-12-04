@@ -31,7 +31,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in West Chester',
-        body: 'A duct that ends in the attic keeps the moisture in the house. It soaks the insulation and the roof deck and can grow mold on the trusses. In West Chester, second-floor bathrooms under an attic are the usual case, and each fan there gets its own sealed duct and a dampered roof cap. A first-floor powder room or a bathroom in a finished basement needs a route between joists to an outside wall. In a townhouse, we plan the exit around shared walls and any association rules.',
+        body: 'A duct that ends in the attic keeps the moisture in the house, where it soaks the insulation and the roof deck and can grow mold on the trusses. In West Chester, second-floor bathrooms under an attic are the usual case, and each fan there gets its own sealed duct and a dampered roof cap so the damp air actually leaves. Rooms without an attic overhead need a different path, so a first-floor powder room or a bathroom in a finished basement gets a route between joists to an outside wall. In a townhouse, we plan the exit around shared walls and any association rules.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in West Chester',

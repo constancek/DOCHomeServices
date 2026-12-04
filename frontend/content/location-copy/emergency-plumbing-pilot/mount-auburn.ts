@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'On Mount Auburn, the urgent calls cluster in the old Italianate and Second Empire houses that were cut up into apartments decades ago. More than half the homes here were built in 1939 or earlier, and about two in three are rented, by Census figures, so a single tired supply line can serve several households. This page covers owners, landlords and the tenants who report trouble to them. We stop the water and agree a flat repair price with whoever is paying before we start.',
   emergencyParagraph:
-    'When an old line lets go above a finished room in a converted house, ceilings, wiring and the apartment downstairs take the water, and each hour adds cost. Outside walls on this hill stay cold, and NOAA counts about 100 freezing nights over a typical Cincinnati year. A plumber usually gets to you in Mount Auburn that day, Sunday included.',
+    'When an old line lets go above a finished room in a converted house, ceilings, wiring and the apartment downstairs take the water, and each hour adds cost. Cold makes those breaks more likely, because outside walls on this hill stay cold and NOAA counts about 100 freezing nights over a typical Cincinnati year. A plumber usually gets to you in Mount Auburn that day, Sunday included.',
   commonIntro:
     'Nineteenth-century houses split into flats, plus a few big newer buildings, give us these calls.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Auburn',
-        body: 'Shut the water at the main. In older houses here, look along the front wall where the service line enters, and in a converted building the owner may be the only one with access. Stay off the leaking fixtures, lift anything valuable off the floor and keep children well clear of sewage. If there is a smell of gas, go outside first and call the gas utility or 911. We will talk you through it.',
+        body: 'Shut the water at the main first. In older houses here, look along the front wall where the service line enters, and in a converted building the owner may be the only one with access, so reach them quickly. Stay off the leaking fixtures, lift anything valuable off the floor and keep children well clear of sewage. A smell of gas changes the order: go outside first and call the gas utility or 911. We will talk you through each step on the phone.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in Mount Auburn Call Us for Emergency Plumbing',
@@ -54,7 +54,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         q: 'Does emergency plumbing cost more on weekends in Mount Auburn?',
-        a: 'It is not. The flat rate is identical on a Saturday, a holiday or a weekday evening, with no overtime surcharge. You see the price after we find the cause, and work begins only once you or the owner approve.',
+        a: 'No, it does not. The flat rate is identical on a Saturday, a holiday or a weekday evening, with no overtime surcharge. You see the price after we find the cause, and work begins only once you or the owner approve.',
       },
     ],
   },

@@ -40,7 +40,7 @@ export const cheviot: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians look at airflow and the duct route before quoting. When your fan only needs a part, it gets the part. A replacement is wired to code, vented outside and priced up front.',
+      'Our licensed electricians look at airflow and the duct route before quoting, because those decide whether the fan itself is at fault. When your fan only needs a part, it gets the part, and when it needs replacing, the new one is wired to code, vented outside and priced up front.',
     sharedFaqs: [
       {
         q: 'What decides the price of exhaust fan work in Cheviot?',

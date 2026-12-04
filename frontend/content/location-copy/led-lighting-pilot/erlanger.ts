@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'In Erlanger, the LED job we see most is a rec room or basement finished back in the 1970s that never had enough light, just a few dim fixtures and murky corners near the furnace. Census figures put the median home at 1976, and nearly half went up between 1950 and 1979, so wall dimmers and single ceiling fixtures from that era are everywhere. Houses from 1990 on more often have cans already. We look over the fixtures, dimmers and circuit, and you agree the price before we begin.',
+    'In Erlanger, the LED job we see most is a rec room or basement finished back in the 1970s that never had enough light, just a few dim fixtures and murky corners near the furnace. That fits the housing, since Census figures put the median home at 1976, and nearly half went up between 1950 and 1979, so wall dimmers and single ceiling fixtures from that era are everywhere, while houses from 1990 on more often have cans already. Whichever you have, we look over the fixtures, dimmers and circuit first, and you agree the price before we begin.',
   commonIntro:
     'Postwar ranches and split-levels make up much of Erlanger, with newer subdivisions and apartment buildings mixed in.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Erlanger',
-        body: 'The lights that run longest cost the most, and here that often means the family room and the basement rec room. Inside an LED, electrons crossing a semiconductor release light, and nothing has to glow red-hot, which is why these lamps sip power, stay cool and go years between changes. Basement ceiling cans, a strip below the kitchen cupboards and a glow behind a wet bar are popular. We size up the room, propose fittings and positions, map cable routes, mount it all, judge the result and make sure it satisfies code. A lone dark lamp deserves a fresh bulb plus a glance at its switch and breaker first.',
+        body: 'The lights that run longest cost the most, and here that often means the family room and the basement rec room. Inside an LED, electrons crossing a semiconductor release light, and nothing has to glow red-hot, which is why these lamps sip power, stay cool and go years between changes. In those long-running rooms, basement ceiling cans, a strip below the kitchen cupboards and a glow behind a wet bar are popular choices. We size up the room, propose fittings and positions, map cable routes, mount it all, judge the result and make sure it satisfies code. If only one lamp has gone dark, it deserves a fresh bulb plus a glance at its switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Erlanger',
@@ -35,7 +35,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Erlanger',
-        body: 'Living rooms and bedrooms feel right in warm light near 2700K. A kitchen is better at 3000K, bright enough to cook by, and a high-CRI lamp keeps food from looking grey. A basement rec room used for movies should stay warm as well, while a workbench corner can go cooler. Dimmers are worth having in a family room or basement where the TV lives.',
+        body: 'Living rooms and bedrooms feel right in warm light near 2700K. A kitchen is better at 3000K, bright enough to cook by, and a high-CRI lamp keeps food from looking gray. A basement rec room used for movies should stay warm as well, while a workbench corner can go cooler. In a family room or basement where the TV lives, a dimmer is worth having so the same lights can go from bright to low when the screen comes on.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for LED Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In Batavia, lighting a shop bench, laundry corner or rec room downstairs turns on three questions, namely ceiling type, dampness and circuit capacity. Census figures set the median house in this Clermont County seat at 1955, with many older than 1940. Prewar homes sit over short stone or block cellars, while postwar ones have full basements, often paneled later and still wired off the first lighting circuit. Rentals are common, so landlords phone as often as owners. A ceiling check and panel check produce your price.',
+    'In Batavia, lighting a shop bench, laundry corner or rec room downstairs turns on three questions, namely ceiling type, dampness and circuit capacity. Census figures set the median house in this Clermont County seat at 1955, with many older than 1940. Prewar homes sit over short stone or block cellars, while postwar ones have full basements, often paneled later and still wired off the first lighting circuit. Rentals are common, so landlords phone as often as owners. Either way, the answers come from a look at the ceiling and the panel, and that check is what produces your price.',
   commonIntro:
     'Below the prewar and postwar houses near Main Street in Batavia, these requests come up most:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Batavia',
-        body: 'In Batavia, finished lower levels look cleanest with recessed cans. Every housing sits flush, spreading light evenly, and no bulky dome hangs down making a short room feel shorter. For an unfinished basement or workshop, LED fixtures fastened to joists carry the load, giving constant brightness, smaller draw than incandescent bulbs, long life and cool running. Start by trying a new bulb, the switch and the breaker, then pressing reset on any tripped GFCI. On our visit, we ask about use, measure height and layout, place and wire fixtures, test them and verify code.',
+        body: 'In Batavia, finished lower levels look cleanest with recessed cans, because every housing sits flush and spreads light evenly, with no bulky dome hanging down to make a short room feel shorter. An unfinished basement or workshop calls for something plainer: LED fixtures fastened to joists, which give constant brightness, a smaller draw than incandescent bulbs, long life and cool running. If an existing light has quit, start by trying a new bulb, the switch and the breaker, then press reset on any tripped GFCI. On our visit, we ask about use, measure height and layout, place and wire fixtures, test them and verify code.',
       },
       {
         title: 'Basement Lighting Layouts in Batavia',
-        body: 'Many basements under village houses combine a workshop, washer and shelving with a paneled family room, so lighting goes in layers. Strong task lamps cover the bench and folding table, LED tape lines the shelves, and cans spread across the finished side, with accent glow near a television if wanted. Open joists over a workshop take cable fast, while drywall or tile means working overhead or cutting access. Most installs are done within a day, varying with fixture count. In a rental, the landlord settles the plan and books us, while tenants keep changing their own bulbs.',
+        body: 'Many basements under village houses combine a workshop, washer and shelving with a paneled family room, so lighting goes in layers. Strong task lamps cover the bench and folding table, LED tape lines the shelves, and cans spread across the finished side, with accent glow near a television if wanted. The ceiling decides how the work goes: open joists over a workshop take cable fast, while drywall or tile means working overhead or cutting access. Most installs are done within a day, varying with fixture count. Rentals follow a different path, since the landlord settles the plan and books us, while tenants keep changing their own bulbs.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Batavia',
-        body: 'Stone cellars and laundry corners stay clammy, so fixtures there carry a damp listing, and GFCI joins the circuit when code requires. Postwar basements often run every bulb from the circuit original to the house, and additions can overload it. We check the panel and quote any new circuit first. Clermont County Building Inspection handles permits in the village, and we file one whenever needed.',
+        body: 'Stone cellars and laundry corners stay clammy, so fixtures there carry a damp listing, and GFCI joins the circuit when code requires. Load is the other concern, since postwar basements often run every bulb from the circuit original to the house and additions can overload it, so we check the panel and quote any new circuit first. Clermont County Building Inspection handles permits in the village, and we file one whenever needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Basement Lighting',

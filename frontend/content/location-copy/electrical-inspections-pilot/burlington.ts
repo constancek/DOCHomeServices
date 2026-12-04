@@ -27,11 +27,11 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Some calls end before they start. A dead bathroom or garage outlet is often a GFCI that tripped in another room; find it and press reset. A breaker that holds after one reset can be left alone, and a dark lamp may just be on a switched outlet. Book us when tripping keeps coming back, lights flicker in several rooms, extension cords have become fixtures, or you’re buying, selling or adding a big electric load. We inspect the panel and circuits, show you what we see, and put it in a written report.',
+        body: 'Some calls end before they start. A dead bathroom or garage outlet is often a GFCI that tripped in another room, so find it and press reset. A breaker that holds after one reset can be left alone, and a dark lamp may just be on a switched outlet. Book us when tripping keeps coming back, lights flicker in several rooms, extension cords have become fixtures, or you’re buying, selling or adding a big electric load. We inspect the panel and circuits, show you what we see, and put it in a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Burlington?',
-        body: 'What the inspection finds decides it. In a Burlington house from the 1990s or 2000s, expect repairs: a loose connection, a breaker that’s failing, a basement outlet without GFCI protection. If the panel can’t take an EV charger on top of electric heat, a larger panel is the fix. Rewiring only comes up in the few older homes, and then we price it beside spot repairs. When work needs a permit, we pull it and arrange the official inspection. Ours comes first and is written for you, not the county. You decide who does the work.',
+        body: 'What the inspection finds decides it. In a Burlington house from the 1990s or 2000s, expect repairs: a loose connection, a breaker that’s failing, a basement outlet without GFCI protection. If the panel can’t take an EV charger on top of electric heat, a larger panel is the fix. Rewiring only comes up in the few older homes, and then we price it beside spot repairs. Our inspection comes first and is written for you, not the county, and you decide who does the work it points to. When that work needs a permit, we pull it and arrange the official inspection.',
       },
     ],
     whyTitle: 'Why Burlington Homeowners and Landlords Call Us',

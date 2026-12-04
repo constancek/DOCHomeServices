@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Almost every home in Terrace Park is a detached house its owner lives in. The Census puts the median build at 1954, and roughly two in three predate 1960, when a living room might get two receptacles. That’s where extension cords behind sofas and ungrounded upstairs outlets come from. Kitchens and baths redone since then may still need ground-fault protection or a new circuit. We open the box, test the line and inspect the panel, tell you if a reset was the whole answer, and fix the price before work.',
   emergencyParagraph:
-    'Any receptacle or switch that’s warm, crackling, smoking or smelling scorched needs looking at that same day, and on most calls we manage it, weekends included. So does a shock, a fused plug or a breaker that refuses to reset. Switch it off at a dry panel, never near heat. Smoke or flame means leaving and calling 911.',
+    'Any receptacle or switch that’s warm, crackling, smoking or smelling scorched needs looking at that same day, and so does a shock, a fused plug or a breaker that refuses to reset. On most calls we manage it, weekends included. Until we arrive, switch the circuit off at the panel, standing somewhere dry and never near the heat. Smoke or flame means leaving and calling 911.',
   commonIntro:
     'In the pre-1960 houses that make up most of Terrace Park, these four are what we see:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Terrace Park',
-        body: 'Plenty of kitchens and baths in Terrace Park have been redone over the decades, and we check that ground-fault protection reached every counter and vanity. Code also wants it in garages, basements and on outdoor receptacles. The GFCI keeps an eye on the hot and neutral conductors, which should carry equal current, and when a bit goes unaccounted for, perhaps through someone touching a faulty mixer, it opens the circuit almost at once. Moisture isn’t something it can feel; moisture just invites the leak. A basement laundry or porch receptacle is worth a look as well. USB receptacles at a bedside table or kitchen desk keep chargers tidy.',
+        body: 'Plenty of kitchens and baths in Terrace Park have been redone over the decades, and we check that ground-fault protection reached every counter and vanity during those projects. Code also wants it in garages, basements and on outdoor receptacles, so a basement laundry or porch receptacle is worth a look as well. The GFCI keeps an eye on the hot and neutral conductors, which should carry equal current, and when a bit goes unaccounted for, perhaps through someone touching a faulty mixer, it opens the circuit almost at once. Moisture isn’t something it can feel; moisture just invites the leak. While we’re working on the receptacles, USB versions at a bedside table or kitchen desk keep chargers tidy.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Terrace Park',
-        body: 'Plenty of dead outlets in Terrace Park need no visit. Somewhere in the house there’s probably a GFCI, perhaps in a bath or by the porch, and every receptacle it protects goes dark when it trips, so press its reset. Next, open the breaker panel and look for a handle out of step with the rest. Living rooms from the 1950s often have a receptacle on the wall switch, so flip that. Fitting a USB port or a smart switch is an upgrade, not a repair. A plate warm to the touch, crackling, black marks, sparks or a breaker that won’t reset belong to an electrician.',
+        body: 'Plenty of dead outlets in Terrace Park need no visit. Somewhere in the house there’s probably a GFCI, perhaps in a bath or by the porch, and every receptacle it protects goes dark when it trips, so press its reset. Next, open the breaker panel and look for a handle out of step with the rest. Living rooms from the 1950s often have a receptacle on the wall switch, so flip that as well. Signs of real trouble are different: a plate warm to the touch, crackling, black marks, sparks or a breaker that won’t reset belong to an electrician. Fitting a USB port or a smart switch, by contrast, is an upgrade rather than a repair.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Terrace Park',

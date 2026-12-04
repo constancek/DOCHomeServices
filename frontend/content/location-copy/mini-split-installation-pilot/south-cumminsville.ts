@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in South Cumminsville',
-        body: 'A lone bedroom gets a single-zone pairing, one head indoors and one condenser outside. A prewar house cooled floor by floor tends toward multi-zone, with three or four heads tied to a shared condenser. Each room gets its own number for the heat a Cincinnati summer pushes in, because an oversized head quits before it has dried the air. Heads ride high on the wall where a dresser won’t choke them. The condenser rests on a pad or a bracket with open space around it, copper threads through one small opening behind a cover, and a dedicated breaker feeds it. When the Duke Energy service needs upgrading, we coordinate it.',
+        body: 'A lone bedroom gets a single-zone pairing, one head indoors and one condenser outside, while a prewar house cooled floor by floor tends toward multi-zone, with three or four heads tied to a shared condenser. Either way, each room gets its own number for the heat a Cincinnati summer pushes in, because an oversized head quits before it has dried the air. Placement follows from that sizing. Heads ride high on the wall where a dresser won’t choke them, and the condenser rests on a pad or a bracket with open space around it. Copper threads through one small opening behind a cover, and a dedicated breaker feeds it. When the Duke Energy service needs upgrading to carry that breaker, we coordinate it.',
       },
       {
         title: 'Financing a Mini-Split in South Cumminsville',

@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in New Miami',
-        body: 'Two things change the day the old pipe comes out of a mill-era house in New Miami. The water stops picking up rust, so the tub no longer fills orange, and the pressure that years of scale had choked off returns at the far bathroom as well as the kitchen. The leak-a-season habit ends too, because PEX or copper cut to the house’s needs doesn’t corrode from within like galvanized. Landlords hear from tenants less. Owners who later list the house can tell buyers the supply side is new, which adds real value in a village of older homes.',
+        body: 'Two things change the day the old pipe comes out of a mill-era house in New Miami. The water stops picking up rust, so the tub no longer fills orange, and the pressure that years of scale had choked off returns at the far bathroom as well as the kitchen. The leak-a-season habit ends too, because PEX or copper cut to the house’s needs doesn’t corrode from within like galvanized, so landlords hear from tenants less. Owners who later list the house can tell buyers the supply side is new, which adds real value in a village of older homes.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in New Miami',
@@ -40,7 +40,7 @@ export const newMiami: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners in New Miami Choose Us for Repiping',
     whyParagraph:
-      'A licensed plumber walks every line before pricing, lays out new runs to suit the house, cuts in PEX or copper sized for it and pressure-checks each joint. Floors get swept. You sign off on the price first.',
+      'A licensed plumber walks every line before pricing, lays out new runs to suit the house, cuts in PEX or copper sized for it and pressure-checks each joint, then sweeps the floors before leaving. You sign off on the price before any of it starts.',
     sharedFaqs: [
       {
         q: 'Which warning signs point to a repipe for a house in New Miami?',

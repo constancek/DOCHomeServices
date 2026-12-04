@@ -31,24 +31,24 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for a visit when the furnace’s history is a blank or when something has changed: a hot-dust odor that hangs on well past the first cold week, a squeal or rattle that’s new this fall, or a furnace that has begun clicking off before the rooms warm up. Don’t pay for one if the furnace had a tune-up within the past year and behaves. A furnace that already won’t heat belongs to Furnace Repair, and with a cracked heat exchanger already found, save the money for the next furnace. Boilers and heat pumps have their own services. Swapping a grey filter is yours to do.',
+        body: 'Pay for a visit when the furnace’s history is a blank or when something has changed: a hot-dust odor that hangs on well past the first cold week, a squeal or rattle that’s new this fall, or a furnace that has begun clicking off before the rooms warm up. Don’t pay for one if the furnace had a tune-up within the past year and behaves. A furnace that already won’t heat belongs to Furnace Repair, and with a cracked heat exchanger already found, save the money for the next furnace. Boilers and heat pumps aren’t covered here either, since they have their own services. The one job that stays with you is swapping a gray filter.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in South Cumminsville',
-        body: 'Most of South Cumminsville is on gas, so the usual visit is a gas one: we look over the burners and the hot-surface igniter, clean the flame rod, test the joint at the gas valve for leaks, and check the heat exchanger and the draft up the flue. Roughly three in ten homes heat with electricity, a count that takes in heat pumps and baseboard too. An electric furnace gets its elements, sequencers and wiring tested and its airflow measured.',
+        body: 'Most of South Cumminsville is on gas, so the usual visit is a gas one: we look over the burners and the hot-surface igniter, clean the flame rod, test the joint at the gas valve for leaks, and check the heat exchanger and the draft up the flue. Electric homes get their own checklist. Roughly three in ten homes heat with electricity, a count that takes in heat pumps and baseboard too, and an electric furnace gets its elements, sequencers and wiring tested and its airflow measured.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Book Furnace Maintenance With Us',
     whyParagraph:
-      'Detached, owner-occupied houses on gas are most of our furnace work in South Cumminsville. We’ve been family owned since 1993, every technician has cleared a background check and drug test, and you approve a flat price before we start.',
+      'Detached, owner-occupied houses on gas are most of our furnace work in South Cumminsville, and the same standards apply to every one. We’ve been family owned since 1993, every technician has cleared a background check and drug test, and you approve a flat price before we start.',
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in South Cumminsville?',
-        a: 'One flat figure, given before we start. What moves it: whether the furnace burns gas or runs on electricity, and how awkward the trip down to it is. Any repair we turn up gets a separate price, written down, and waits for your go-ahead. Weekends carry no overtime fee.',
+        a: 'You get one flat figure, given before we start. Two things move it: whether the furnace burns gas or runs on electricity, and how awkward the trip down to it is. If the tune-up turns up a repair, that gets its own written price and waits for your go-ahead rather than landing on the bill. Weekends carry no overtime fee.',
       },
       {
         q: 'How often should I have the furnace looked at, and what time of year?',
-        a: 'Once a year, in early fall. The normal first freeze lands around October 25 in National Weather Service records, and a furnace checked a few weeks ahead of that leaves room to fix whatever we find before cold nights start.',
+        a: 'Once a year, in early fall. The normal first freeze lands around October 25 in National Weather Service records, and booking a few weeks ahead of that date leaves room to fix whatever we find before cold nights start.',
       },
       {
         q: 'Which bits of furnace upkeep are mine to handle?',

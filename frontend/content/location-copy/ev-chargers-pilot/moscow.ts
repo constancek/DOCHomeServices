@@ -27,15 +27,15 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Moscow',
-        body: 'Living this far up the river, a Level 2 unit at home means every drive out starts on a full battery. It replenishes a pack far faster than an ordinary outlet, adding more range per session and wasting less of your evening. Connect at night and it’s topped up by morning, no public station or line involved. Power from your own meter usually undercuts public stations, and many utilities price off-peak hours lower. A licensed install sizes breaker and wire and grounds the circuit, sparing an older house the strain, and buyers increasingly want a charger already in place.',
+        body: 'Living this far up the river, a Level 2 unit at home means every drive out starts on a full battery. It replenishes a pack far faster than an ordinary outlet, adding more range per session and wasting less of your evening, so if you connect at night it’s topped up by morning, with no public station or line involved. It usually costs less as well, since power from your own meter undercuts public stations and many utilities price off-peak hours lower. A licensed install sizes breaker and wire and grounds the circuit, sparing an older house the strain, and when you sell, buyers increasingly want a charger already in place.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Moscow',
-        body: 'When trips seldom go past the village limits and a sound outlet sits near where you park, the cord that came with the car can probably manage on 120 volts at its own unhurried pace. You’ll hear that from us first. Commuting into the city, or keeping two EVs, usually justifies Level 2 on a dedicated 240-volt line. Pre-war wiring makes the checks matter more. Confirm the cord’s outlet sits alone on its circuit, and never lean on an extension cord or a receptacle that’s loose, tired or warm. A car parked on the street usually can’t use a home charger, which is better learned before spending.',
+        body: 'When trips seldom go past the village limits and a sound outlet sits near where you park, the cord that came with the car can probably manage on 120 volts at its own unhurried pace, and you’ll hear that from us first. Commuting into the city, or keeping two EVs, usually justifies Level 2 on a dedicated 240-volt line. Either way, pre-war wiring makes the checks matter more: confirm the cord’s outlet sits alone on its circuit, and never lean on an extension cord or a receptacle that’s loose, tired or warm. Parking counts as well, since a car parked on the street usually can’t use a home charger, which is better learned before spending.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Moscow',
-        body: 'House age alone proves nothing, because the load calculation is what rules. Room on the service means a circuit set aside for the charger. A shortfall means two written figures, load management against a panel or service upgrade, and your choice of the two. Clermont County Building Inspection issues permits in the village, so we pull ours there, book the inspection and walk the inspector through it.',
+        body: 'House age alone proves nothing, because the load calculation is what rules. If the service has room, the charger gets a circuit set aside for it. A shortfall brings two written figures, load management against a panel or service upgrade, and the pick between them is yours. Clermont County Building Inspection issues permits in the village, so we pull ours there, book the inspection and walk the inspector through it.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const moscow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the price for an EV charger in Moscow?',
-        a: 'A single flat price, set after the panel visit. The unit, the length of wire from the panel to where you park, and the state of the old service all feed into it. Financing is available, so a needed service upgrade doesn’t have to stall the charger.',
+        a: 'It’s a single flat price, set after the panel visit. The unit, the length of wire from the panel to where you park, and the state of the old service all feed into it. If that visit shows the service needs upgrading, financing is available, so the upgrade doesn’t have to stall the charger.',
       },
       {
         q: 'How long does an EV charger installation take in Moscow?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Most Mack AC calls are in owner-occupied detached houses from the 1980s and 1990s, so the system has often been replaced already and the question is how old the current one is. Gas heats 66.3% of homes here, by Census figures, so the usual setup is an indoor coil on a gas furnace with a condenser in the yard, while electrically heated houses run a heat pump or electric furnace. We find what failed and agree the price with you before any work.',
+    'Most AC calls in Mack are in owner-occupied detached houses from the 1980s and 1990s, so the system has often been replaced already and the question is how old the current one is. Gas heats 66.3% of homes here, by Census figures, so the usual setup is an indoor coil on a gas furnace with a condenser in the yard, while electrically heated houses run a heat pump or electric furnace. We find what failed and agree the price with you before any work.',
   emergencyParagraph:
     'Upper bedrooms in Mack’s 1980s and 1990s houses are the first to get stuffy, and older owners and babies suffer most during the roughly 21 days of 90-degree heat the National Weather Service counts in a normal year. We service central air and heat pumps, reach most homes the day you call, and work weekends.',
   commonIntro:
@@ -14,7 +14,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'My Mack house has electric heat. Does that change the AC repair?',
-      a: 'It can. An electrically heated Mack house usually has a heat pump or an electric furnace with a cooling coil on top. A heat pump heats and cools through the same outdoor unit, so a summer breakdown can leave you cold in winter too. We check which one you have before we quote.',
+      a: 'It can. A house in Mack with electric heat usually has a heat pump or an electric furnace with a cooling coil on top. A heat pump heats and cools through the same outdoor unit, so a summer breakdown can leave you cold in winter too. We check which one you have before we quote.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Mack AC complaints don’t need us. Confirm the thermostat shows cooling and has good batteries, slide a new filter into the furnace, and cycle the condenser’s breaker one time. If the house starts cooling, you’re finished. While you’re in the yard, pull grass clippings and mulch away from the outdoor coil. Get in touch when the breaker trips over and over, or the condenser buzzes while its fan stays still. A technician checks the furnace coil and outdoor unit, explains the fault without jargon, names a flat price, and begins once you agree. Afterward we measure how cold the supply air runs.',
+        body: 'Plenty of AC complaints in Mack don’t need us. Confirm the thermostat shows cooling and has good batteries, slide a new filter into the furnace, and cycle the condenser’s breaker one time; if the house starts cooling, you’re finished. While you’re in the yard, pull grass clippings and mulch away from the outdoor coil so it can move air freely. Get in touch when the breaker trips over and over, or the condenser buzzes while its fan stays still, because those point to a fault inside the equipment. A technician checks the furnace coil and outdoor unit, explains the fault without jargon, names a flat price, and begins once you agree. After the repair we measure how cold the supply air runs to confirm it worked.',
       },
       {
         title: 'Repair or Replace Your AC in Mack?',
-        body: 'In Mack, the year the house went up matters less than the date on your own equipment. A system ten or so years in that lost one part, maybe a fan motor or contactor, makes a sensible repair. An aging condenser whose compressor has died, or one that wants refrigerant every summer, belongs on the replacement list. Mack is unincorporated Green Township; if new equipment calls for a permit, that’s on us to arrange. Until you replace, a weak system takes longer to hit the thermostat setting, and the extra hours pile onto the Duke Energy statement in July and August.',
+        body: 'In Mack, the year the house went up matters less than the date on your own equipment. A system ten or so years in that lost one part, maybe a fan motor or contactor, makes a sensible repair. An aging condenser whose compressor has died, or one that wants refrigerant every summer, belongs on the replacement list, and because Mack is unincorporated Green Township, any permit the new equipment calls for is ours to arrange. Putting the replacement off has its own cost: a weak system takes longer to hit the thermostat setting, and the extra hours pile onto the Duke Energy statement in July and August.',
       },
     ],
     whyTitle: 'Why Mack Homeowners Call Us',

@@ -27,15 +27,15 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Terrace Park',
-        body: 'Owners in Terrace Park usually want LED for nicer light first and a smaller bill second, and they end up with both. Inside a diode, current crossing a semiconductor makes light directly, so little turns into heat, the electricity used falls and replacements become rare. Warm diode lamps keep the character of an older room, and many fittings let you tune brightness and warmth. Check the switch, reset the breaker and try a spare lamp before booking. We study the room, suggest fittings and where they sit, plan the feeds, install, test brightness and confirm code.',
+        body: 'Owners in Terrace Park usually want LED for nicer light first and a smaller bill second, and they end up with both. Inside a diode, current crossing a semiconductor makes light directly, so little turns into heat, the electricity used falls and replacements become rare. Warm diode lamps keep the character of an older room, and many fittings let you tune brightness and warmth to suit it. If an existing light has simply gone out, check the switch, reset the breaker and try a spare lamp before booking. For a full change, we study the room, suggest fittings and where they sit, plan the feeds, install, test brightness and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Terrace Park',
-        body: 'In Terrace Park, dimmers fitted during the 1950s and 1960s were sized for heavy filament bulbs, so diode lamps on them hum or flutter. Swapping in an LED-rated control is a short, ordinary job rather than a mystery. Prewar houses may also need brittle cable, worn switches or old fittings modernised to current code before new lights go up. Cabinet strip feeds, a ring of living room cans and a separate circuit for a room that’s run short are the larger jobs. We pull the permit where one is needed, and the wiring price is yours to approve first.',
+        body: 'In Terrace Park, dimmers fitted during the 1950s and 1960s were sized for heavy filament bulbs, so diode lamps on them hum or flutter. Swapping in an LED-rated control is a short, ordinary job rather than a mystery. Prewar houses can ask for more, since brittle cable, worn switches or old fittings may need to be modernized to current code before new lights go up. The larger jobs are cabinet strip feeds, a ring of living room cans and a separate circuit for a room that’s run short. On any of them, we pull the permit where one is needed, and the wiring price is yours to approve first.',
       },
       {
         title: 'LED Color Temperature by Room in Terrace Park',
-        body: 'In Terrace Park, living rooms and bedrooms look right near 2700K, the mellow tone that flatters older plaster and wood trim. Kitchens and baths want something brighter and a shade cooler, and a high-CRI kitchen lamp keeps fruit looking fresh rather than grey. An LED-rated dimmer in the living room lets the evening light sink low. We balance every room on its own.',
+        body: 'In Terrace Park, living rooms and bedrooms look right near 2700K, the mellow tone that flatters older plaster and wood trim. Kitchens and baths want something brighter and a shade cooler, and a high-CRI kitchen lamp keeps fruit looking fresh rather than gray. Back in the living room, an LED-rated dimmer lets the evening light sink low. Because each room asks for something different, we balance every one on its own instead of running one bulb through the whole house.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of LED lighting set in Terrace Park?',
-        a: 'Diode fittings are cheap now, so labour and wiring form the bill, such as cutting in living room cans, a cabinet strip feed, a new circuit or a swapped dimmer. The flat rate we give first reflects how many lights, how awkward the plaster is and the lighting type. Qualifying homeowners can use financing.',
+        a: 'Diode fittings are cheap now, so labor and wiring form the bill, whether that means cutting in living room cans, feeding a cabinet strip, adding a new circuit or swapping a dimmer. The flat rate we give first reflects how many lights, how awkward the plaster is and the lighting type. Qualifying homeowners can use financing.',
       },
       {
         q: 'Why do LED lamps hum on my living room dimmer?',

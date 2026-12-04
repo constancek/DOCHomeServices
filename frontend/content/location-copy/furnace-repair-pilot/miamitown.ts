@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Most heating calls in Miamitown come through landlords and property managers, because Census figures show 80.3% of homes here are rented and most sit in apartment buildings. Electricity heats 67.4% of homes, so the usual job is an electric furnace or air handler in an apartment closet, not a gas furnace in a basement. Many buildings date from the 1980s and 1990s, and others from before 1940. We find what failed, then give the owner a price to approve before work begins.',
   emergencyParagraph:
-    'Many Miamitown households are older people living alone, and for them a cold apartment is a real danger. NOAA normals put January lows at CVG around 23 degrees. Babies and anyone ill are at risk too, and pipes can freeze in an empty unit. We repair electric and gas furnaces, usually the same day, with Saturday and Sunday calls taken.',
+    'Many households in Miamitown are older people living alone, and for them a cold apartment is a real danger when NOAA normals put January lows at CVG around 23 degrees. Babies and anyone ill are at risk too, and pipes can freeze in an empty unit. We repair electric and gas furnaces, usually the same day, with Saturday and Sunday calls taken.',
   commonIntro:
     'Miamitown heat is mostly electric and mostly in rented apartments, so these are the furnace calls we see most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'Our Miamitown building took on floodwater. Can we run the furnace?',
-      a: 'Not until it’s checked. National Weather Service flood notes say homes east of Front Street begin to flood when the Great Miami reaches 30 feet at the Miamitown gauge. A furnace or air handler that sat in water can short out or, on gas, leak, so keep it off and have it inspected first.',
+      a: 'Not until it’s checked. National Weather Service flood notes say homes east of Front Street begin to flood when the Great Miami reaches 30 feet at the Miamitown gauge, and equipment sitting low in a building there is the first to take water. A furnace or air handler that sat in water can short out or, on gas, leak, so keep it off and have it inspected first.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Miamitown?',
-        body: 'Read the furnace label, not the building’s age. A Miamitown complex from the 1980s may still run its original electric furnaces, or units that went in a few winters back, and only the unit’s own date tells you which. A single dead element, sequencer or blower motor generally earns a repair. Gas units are different when the heat exchanger cracks: carbon monoxide can leak through, so we lock that furnace out and tell the owner before any talk of money. Landlords with a building full of aging units can have us rank them worst first, and any replacement permit is handled by us.',
+        body: 'Read the furnace label, not the building’s age. A complex in Miamitown from the 1980s may still run its original electric furnaces, or units that went in a few winters back, and only the unit’s own date tells you which. A single dead element, sequencer or blower motor generally earns a repair. Gas units are different when the heat exchanger cracks, because carbon monoxide can leak through, so we lock that furnace out and tell the owner before any talk of money. Landlords with a building full of aging units can have us rank them worst first, and we handle any replacement permit.',
       },
     ],
     whyTitle: 'Why Miamitown Landlords and Property Managers Call Us for Heating',

@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Mount Repose is a place of owner-occupied, detached houses, 1,439 of its 1,704 homes by Census counts, and the median one was built in 1978. Houses that young nearly always came with bathroom fans. The catch is the size. Builders installed the smallest model that passed, so a primary bath with a big walk-in shower often outruns it, and some ducts were dropped near a soffit vent instead of fastened to a cap. We check the pull, trace the duct, and tell you the price before cutting into your ceiling.',
+    'Mount Repose is a place of owner-occupied, detached houses, 1,439 of its 1,704 homes by Census counts, and the median one was built in 1978. Houses that young nearly always came with bathroom fans, but the catch is the size. Builders installed the smallest model that passed, so a primary bath with a big walk-in shower often outruns it, and some ducts were dropped near a soffit vent instead of fastened to a cap. We check the pull, trace the duct, and tell you the price before cutting into your ceiling.',
   commonIntro:
     'Along the subdivisions off State Route 28 and Buckwheat Road, owners usually call about one of these four problems:',
   localFaqs: [
     {
       q: 'Our primary bath in Mount Repose has a big shower. Is the fan too small?',
-      a: 'Often, yes. Builders tended to fit the same small fan in every bathroom, whatever its size. If the mirror fogs and the walls sweat after a long shower, we size a fan to that room and ceiling height, then reuse or upgrade the duct so it pushes all the way outside.',
+      a: 'Often, yes. Builders tended to fit the same small fan in every bathroom, whatever its size, so a large primary bath with a big shower got the same fan as the smallest room. If the mirror fogs and the walls sweat after a long shower, the fan is not keeping up. We size a new one to that room and ceiling height, then reuse or upgrade the duct so it pushes all the way outside.',
     },
     {
       q: 'In Mount Repose, how can I tell if my bathroom fan vents outdoors?',
@@ -40,7 +40,7 @@ export const mountRepose: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Exhaust Fans',
     whyParagraph:
-      'Every visit starts with a licensed electrician gauging your fan’s pull and finding its duct’s far end. Repairable fans stay and get fixed. Any new one goes in wired and vented to code, with the price agreed beforehand.',
+      'Every visit starts with a licensed electrician gauging how well your fan pulls and finding where its duct ends. If the fan can be repaired, it stays and gets fixed. Any new one goes in wired and vented to code, with the price agreed beforehand.',
     sharedFaqs: [
       {
         q: 'How much does exhaust fan work cost in Mount Repose?',

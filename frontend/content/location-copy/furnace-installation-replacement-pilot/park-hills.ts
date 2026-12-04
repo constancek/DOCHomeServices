@@ -4,7 +4,7 @@ export const parkHills: LocationServiceCopy = {
   localParagraph:
     'Most furnaces in Park Hills sit in the basements of houses from the 1920s to the 1950s beside Devou Park; Census figures put the median year built at 1953. Plenty still vent into the original chimney through ducts drawn for an earlier furnace, so a high-efficiency model brings plastic vent pipe through a side wall and a condensate line. In apartment buildings (30.1% of units), the furnace sits in a closet or the building runs one system, and the owner decides. You see a flat price first.',
   emergencyParagraph:
-    'In Park Hills, January lows near 23F (NOAA) are rough on babies, older parents and the ill. Gas in the air means stepping outdoors with every switch left alone, then phoning the gas company. CO alarms send everyone out. We won’t refire a cracked heat exchanger. We usually install a stocked furnace that day, weekends too, or plan with you.',
+    'In Park Hills, January lows near 23F (NOAA) are rough on babies, older parents and the ill. Gas in the air means stepping outdoors, leaving every switch alone, and phoning the gas company from there. A CO alarm sends everyone out. We never refire a cracked heat exchanger, so the usual answer is a stocked furnace installed that day, weekends too, or a replacement plan worked out with you.',
   commonIntro:
     'Between the 1920s houses and the apartment buildings of Park Hills, replacement usually starts with one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const parkHills: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Park Hills and the furnace died. What should I do?',
-      a: 'Tell the landlord or building management in writing and keep a copy. Replacing a furnace is the owner’s call, so the owner or manager books us and approves the price. If the whole building shares one heating system, management handles it. Smell gas or hear a carbon monoxide alarm, and get out first.',
+      a: 'Tell the landlord or building management in writing and keep a copy. Since replacing a furnace is the owner’s call, the owner or manager books us and approves the price, and where one heating system serves the whole building, management handles it. A gas smell or a carbon monoxide alarm changes the order, so get out first and deal with the landlord after.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Park Hills',
-        body: 'Sizing from an old nameplate is guesswork, and these houses have changed since: finished attics, added baths, new windows. We work out the heat your house loses, wall by wall, through a Cincinnati January, because a furnace that’s too large cycles hard and leaves rooms uneven. Gas is the usual fuel in Park Hills, so most homes stay on gas, and electric apartments stay electric. Radiator heat is a boiler job, not a furnace one. A heat pump paired with gas gets a mention only where it suits. We inspect the chimney, gas piping and ducts, haul out the old unit, and file the permit with Kenton County PDS.',
+        body: 'Sizing from an old nameplate is guesswork, because these houses have changed since, with finished attics, added baths and new windows. We tally the heat your house loses, wall by wall, through a Cincinnati January, since a furnace that’s too large cycles hard and leaves rooms uneven. Gas is the usual fuel in Park Hills, so most homes stay on gas, and electric apartments stay electric. Radiator heat calls for a boiler, not a furnace, and a heat pump paired with gas comes up only where it suits. Before the swap we inspect the chimney, gas piping and ducts, then haul out the old unit and file the permit with Kenton County PDS.',
       },
       {
         title: 'Financing a New Furnace in Park Hills',
@@ -46,11 +46,11 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of a new furnace in Park Hills?',
-        a: 'Fuel type, the heat your house actually loses, the venting, the ducts and how hard the furnace is to reach. Trading an old chimney vent for PVC adds work; a closet unit in a newer apartment usually costs less. You see the flat rate first, and financing is on the table.',
+        a: 'The number comes from fuel type, the heat your house actually loses, the venting, the ducts and how hard the furnace is to reach. Venting is the piece that swings most, since trading an old chimney vent for PVC adds work, while a closet unit in a newer apartment usually costs less. Once we have seen the furnace and its vent, the flat rate is written down before anything starts, and financing is on the table.',
       },
       {
         q: 'When should I fix rather than replace a furnace in Park Hills?',
-        a: 'Fix it when it’s a younger furnace and one component failed. Replace it when the heat exchanger has a crack, the breakdowns don’t stop, nobody makes the parts now or certain rooms stay cold no matter what. For renters, that call belongs to the owner. We price both options.',
+        a: 'A younger furnace with one failed component is worth fixing. A cracked heat exchanger, breakdowns that don’t stop, parts nobody makes now, or certain rooms that stay cold no matter what all point to replacing it. We write up a price for each option, and in a rented house both numbers go to the owner, since that call belongs to them.',
       },
       {
         q: 'Can you replace a furnace in Park Hills on the same day?',

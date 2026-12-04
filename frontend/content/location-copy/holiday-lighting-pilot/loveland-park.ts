@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park has its roots in the 1920s, when small wooded lots by the Little Miami were given away with a Cincinnati newspaper subscription, and that history still decides how a holiday display goes up. Some cottages from those early decades sit low under tall old trees. Newer houses, about half the stock by Census figures, bring steep gables and planted beds. Nearly all are houses, mostly owner-occupied. We stroll the property with you, locate each exterior plug and put a number on the plan first.',
+    'Loveland Park has its roots in the 1920s, when small wooded lots by the Little Miami were given away with a Cincinnati newspaper subscription, and that history still decides how a holiday display goes up. Some cottages from those early decades sit low under tall old trees, while newer houses, about half the stock by Census figures, bring steep gables and planted beds. Nearly all are houses, mostly owner-occupied. Whatever the house, we stroll the property with you, locate each exterior plug and put a number on the plan first.',
   commonIntro:
     'Big trees and a blend of early cottages and recent builds shape most holiday work in Loveland Park. These requests top the list.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Loveland Park',
-        body: 'Climbing into a cold tree or onto a frosted roof is the part we take on, so nobody at home has to. First comes a walk around the house and lot, then a sketch with a fixed price, then the hanging, which fits into one day at most houses. Every clip and tie is set to survive sleet, wind and falling twigs. With January lows around 23°F, ice forms on shingles and branches, and work up there ends once it does. Our book fills through November, so an autumn call wins you a better date.',
+        body: 'Climbing into a cold tree or onto a frosted roof is the part we take on, so nobody at home has to. First comes a walk around the house and lot, then a sketch with a fixed price, then the hanging, which fits into one day at most houses. Every clip and tie is set to survive sleet, wind and falling twigs. With January lows around 23°F, ice forms on shingles and branches, and work up there ends once it does, which is part of why our book fills through November. An autumn call wins you a better date.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Loveland Park',
-        body: 'Outdoor plugs on a wooded lot can sit far from the trees you want lit, so we map the power before hanging a thing. The load is shared between circuits, each outdoor leg runs through GFCI protection and every joint is weather-rated. A dark section often returns after a GFCI reset. A strand with a cracked socket or a warm plug should be pulled. We handle mid-season fixes, and January removal is booked at the start.',
+        body: 'Outdoor plugs on a wooded lot can sit far from the trees you want lit, so we map the power before hanging a thing. The load is shared between circuits, each outdoor leg runs through GFCI protection and every joint is weather-rated. Even so, a section can go dark during the season, and it often returns after a GFCI reset, though a strand with a cracked socket or a warm plug should be pulled. We handle mid-season fixes, and January removal is booked at the start.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Holiday Lighting',

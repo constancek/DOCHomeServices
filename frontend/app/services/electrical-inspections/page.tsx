@@ -81,9 +81,9 @@ const whenToSchedule = [
 const faqs = [
   { q: 'What is an electrical safety inspection?', a: 'It is a thorough check of your electrical system (panel, wiring, outlets, grounding, and protective devices) to find hazards and confirm code compliance. You receive a written report on the system’s condition.' },
   { q: 'How often should I have a home electrical inspection?', a: 'Every few years is reasonable for most homes, and it is smart to inspect before buying or selling, after major renovations, after a severe storm, or if your home is more than 25 years old.' },
-  { q: 'What does a certified inspection include?', a: 'A panel inspection, wiring and circuit review, outlet and switch testing, GFCI/AFCI verification, and a code-and-permit review of any recent work.' },
+  { q: 'What does a certified inspection include?', a: 'It covers the whole system, starting with a panel inspection and a review of the wiring and circuits. We then test outlets and switches, verify GFCI/AFCI protection, and finish with a code-and-permit review of any recent work.' },
   { q: 'What are the signs my home needs an inspection?', a: 'Flickering or dimming lights, frequent breaker trips, burning smells near outlets, warm or discolored wall plates, or a buzzing panel are all good reasons to schedule one.' },
-  { q: 'How much will an inspection cost?', a: 'It depends on your home’s size and the scope of the inspection. We provide flat-rate pricing up front, so you know the cost before we begin.' },
+  { q: 'How much will an inspection cost?', a: 'It depends on your home’s size and how much the inspection covers, since a bigger house or a wider scope takes more time to go through. Either way, we give you a flat-rate price up front, so you know the cost before we begin.' },
 ];
 
 const serviceSchema = {
@@ -138,32 +138,36 @@ export default function ElectricalInspectionsPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             An electrical inspection across {site.serviceArea} usually starts at the panel and what has
-            been added to it over the years. We open the panel, check the grounding, test outlets and
-            switches, and confirm GFCI and AFCI protection where code calls for it. Homes more than 25
-            years old get the closest look, along with any wiring that went in during a renovation
-            without permits. You get a written report on what we found, and any repair on it is priced
-            before we touch it.
+            been added to it over the years, because every new circuit changes the load the panel
+            carries. We open the panel, check the grounding, then work out through the house testing
+            outlets and switches and confirming GFCI and AFCI protection where code calls for it.
+            Homes more than 25 years old get the closest look, since their wiring went in under older
+            rules, and so does any wiring that went in during a renovation without permits. Everything
+            we find goes into a written report, and any repair on it is priced before we touch it.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Electrical Inspections
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Your home’s electrical system powers everything you use each day. Lights, appliances,
-            HVAC, and smart devices all depend on safe wiring and a working panel.
+            Your home’s electrical system powers everything you use each day, from lights and
+            appliances to HVAC and smart devices, and every one of them depends on safe wiring
+            and a working panel.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Over time, wiring and breakers wear down, connections loosen, and panels age. Small issues
-            can grow into serious safety risks if they are not found early.
+            Over time, wiring and breakers wear down, connections loosen, and panels age, mostly
+            out of sight behind walls and panel covers. Because nobody sees that wear happening, a
+            loose connection or a tired breaker can keep getting worse until it becomes a serious
+            safety risk, and an inspection is how those small issues get found early.
           </p>
 
           <h3 className="mt-8 font-display text-2xl font-black uppercase leading-tight text-brand-600">
             Benefits of Routine Electrical Inspections
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Routine checks reduce safety risks. Electrical failures are a leading cause of house fires,
-            and many begin with small problems that build up over time. Scheduling regular service
-            helps you:
+            Electrical failures are a leading cause of house fires, and many of them begin with small
+            problems that build up over time, which is why routine checks do so much to reduce safety
+            risks. Scheduling regular service helps you:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {benefits.map((b) => (
@@ -186,7 +190,7 @@ export default function ElectricalInspectionsPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/electrical-inspections.webp)' }}
             role="img"
             aria-label="Electrician performing an inspection"
@@ -196,8 +200,9 @@ export default function ElectricalInspectionsPage() {
               Signs You Need an Electrical Inspection
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Some warning signs should never be ignored. They often point to deeper concerns inside
-              your system. Schedule service if you notice:
+              Some warning signs should never be ignored, because what you see at a light or an
+              outlet often points to a deeper concern inside the panel or the walls. Schedule service
+              if you notice:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               {signs.map((s) => (
@@ -243,7 +248,7 @@ export default function ElectricalInspectionsPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing inspection findings with a homeowner"
@@ -275,10 +280,10 @@ export default function ElectricalInspectionsPage() {
           {/* Pro vs DIY */}
           <h2 className="section-title text-brand-700">Professional vs. DIY Electrical Inspection</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            It can be tempting to check outlets or breakers yourself. A quick look may spot obvious
-            damage, but it cannot uncover deeper problems. A licensed electrician checks internal panel
-            components and grounding systems that require training and safety precautions, along with
-            code issues and hidden risks. DIY reviews often miss:
+            It can be tempting to check outlets or breakers yourself, and a quick look may spot
+            obvious damage, but it cannot uncover deeper problems. A licensed electrician checks
+            the internal panel components and grounding systems that require training and safety
+            precautions, along with code issues and hidden risks. DIY reviews often miss:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {diyMisses.map((d) => (
@@ -289,7 +294,9 @@ export default function ElectricalInspectionsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Professional service keeps you safe and provides written documentation.
+            Each of these hides behind the panel cover or inside the circuit itself, so a
+            professional inspection finds them safely and gives you written documentation of what
+            was checked.
           </p>
 
           {/* Potential risks of DIY */}
@@ -307,7 +314,9 @@ export default function ElectricalInspectionsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Electrical systems are complex, and professional service keeps you safe.
+            The first three can hurt you in a moment, and the last one leaves the real problem in
+            place even after all that risk. Electrical systems are complex, and leaving the panel to
+            a licensed electrician keeps you safe from both.
           </p>
 
           {/* Common issues */}
@@ -322,13 +331,17 @@ export default function ElectricalInspectionsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Correcting these issues improves safety and system reliability.
+            Most of these start small and give little warning until a breaker trips or a plate
+            turns warm, so correcting them once the inspection turns them up improves both the
+            safety and the reliability of the whole system.
           </p>
 
           {/* When to schedule */}
           <h2 className="mt-12 section-title text-brand-700">When Should You Schedule an Inspection?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Inspections are not only for emergencies. They are helpful in many situations:
+            Inspections are not only for emergencies. Any time the house changes hands or the
+            electrical load changes, a check confirms the system can handle it, which makes an
+            inspection helpful in many situations:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {whenToSchedule.map((w) => (
@@ -339,17 +352,18 @@ export default function ElectricalInspectionsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Real estate transactions often require proof that systems are safe, and insurers may
-            request documentation. A professional review provides clarity, confidence, and a proactive
-            way to protect your investment.
+            Real estate transactions often require proof that the electrical system is safe, and
+            insurers may ask for documentation as well. A professional review puts that proof in
+            writing and catches problems early, which protects the money you have in the house.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Electrical Inspections</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             An inspection only helps if you understand the result, so our licensed electricians
-            explain what they found in plain terms and put it in writing. {site.name} tells you what
-            needs fixing now and what can wait.
+            explain what they found in plain terms and put it in writing. With that written
+            report, {site.name} lays out what needs fixing now and what can wait, so you can
+            plan the repairs in order.
           </p>
 
         </div>
@@ -383,8 +397,8 @@ export default function ElectricalInspectionsPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule an Electrical Inspection Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Noticing warning signs, or simply want reassurance? Our team is ready to help. Call now or
-              request an estimate.
+              If you have noticed warning signs, or you simply want reassurance about the wiring
+              in your home, call now or request an estimate and we will set up the inspection.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

@@ -27,7 +27,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Summerside',
-        body: 'The first choice on most jobs here is white or multi-color. Classic white looks crisp on a gabled front or along a townhouse row, while multi-color suits a family house with trees and shrubs to wrap. Mixing works too, with white on the roof and color in the yard. From there we outline the eaves and gables, frame the front windows, hang a wreath and lit garland by the entry and edge the walk or driveway. The colors and the features are yours to pick. Lines run true with even spacing, and every light is commercial grade instead of a retail strand.',
+        body: 'The first choice on most jobs here is white or multi-color. Classic white looks crisp on a gabled front or along a townhouse row, while multi-color suits a family house with trees and shrubs to wrap, and mixing works too, with white on the roof and color in the yard. Once the palette is set, we outline the eaves and gables, frame the front windows, hang a wreath and lit garland by the entry and edge the walk or driveway, with the colors and the features yours to pick. Whatever you choose, the lines run true with even spacing, and every light is commercial grade instead of a retail strand.',
       },
       {
         title: 'Safe Holiday Light Installation in Summerside',
@@ -35,7 +35,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Summerside',
-        body: 'Townhouses and detached houses here alike may have just one outdoor outlet on the front, so we split the draw across circuits and keep every exterior run on GFCI protection, with connections rated for wet weather. Should a strand show a cracked socket, unplug it and leave it for us. We keep the display working through the season, and removal is booked with the install.',
+        body: 'Townhouses and detached houses here alike may have just one outdoor outlet on the front, so we split the draw across circuits and keep every exterior run on GFCI protection, with connections rated for wet weather. Because we keep the display working through the season, a strand that shows a cracked socket should simply be unplugged and left for us. Removal is booked at the same time as the install, so the lights come down without another call.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Summerside Choose Us for Holiday Lighting',

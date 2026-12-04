@@ -50,7 +50,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace a mini-split in Fort Mitchell?',
-        a: 'A newer system with one bad part deserves the repair. A burned-out compressor, a coil that leaks or a unit that keeps calling for service deserves a replacement quote too. The condenser’s label gives the install date, a better guide than the year the house went up. You see both figures.',
+        a: 'A newer system with one bad part deserves the repair. A burned-out compressor, a coil that leaks or a unit that keeps calling for service deserves a replacement quote too. To judge which camp yours falls in, check the condenser’s label for the install date, a better guide than the year the house went up. Either way, you see both figures.',
       },
       {
         q: 'Why is my mini-split dripping or blowing air that isn’t cold?',

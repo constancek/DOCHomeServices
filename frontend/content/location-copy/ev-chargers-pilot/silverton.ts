@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Close to six in ten homes in Silverton are rented, and about a quarter sit in three- and four-unit buildings, according to Census figures, so the landlord often decides on a charger. The typical home went up in 1959. Postwar panels were small and most filled up long ago, while newer buildings may have room or can use load management. An electrician reads the panel and tallies the load first, tell you if the cord that came with the car covers your driving, and set the price before wiring.',
+    'Close to six in ten homes in Silverton are rented, and about a quarter sit in three- and four-unit buildings, according to Census figures, so the landlord often decides on a charger. The typical home went up in 1959. Postwar panels were small and most filled up long ago, while newer buildings may have room or can use load management. Before any wiring, an electrician reads the panel and tallies the load, tells you if the cord that came with the car covers your driving, and sets the price.',
   commonIntro:
     'In a village of fourplexes, apartments and postwar houses, these four situations lead most of our charger calls.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Silverton',
-        body: 'A landlord can offer a charger as one more reason for an EV driver to sign and stay. An owner gets to stop scheduling the week around public stations. Level 2 refills the battery much faster than an ordinary receptacle, so the car is plugged in for less time and starts each morning ready. Charging at home usually comes in cheaper than public charging, and many utilities price off-peak power lower. A breaker, wire run and ground sized correctly keep the circuit cool and spare an older panel the strain. Buyers have also started asking whether a charger comes with the house.',
+        body: 'A charger pays off whether you rent the house out or live in it: a landlord can offer one as one more reason for an EV driver to sign and stay, and an owner gets to stop scheduling the week around public stations. Level 2 refills the battery much faster than an ordinary receptacle, so the car is plugged in for less time and starts each morning ready. The convenience comes with lower costs, since charging at home usually comes in cheaper than public charging and many utilities price off-peak power lower. The circuit behind it has to be right, and a breaker, wire run and ground sized correctly keep it cool and spare an older panel the strain. Buyers in Silverton have also started asking whether a charger comes with the house.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Silverton',

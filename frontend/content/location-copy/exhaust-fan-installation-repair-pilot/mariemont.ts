@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Exhaust fan work in Mariemont usually means a bathroom in one of the planned village’s older houses. Census figures put the median home at 1945, and more than a third were built before 1940, when a bathroom typically had a window where a fan would go today. Plenty of those got a fan later, now and then ducted into the attic. Townhouses and apartment buildings make up a real share of the village. We trace where the air ends up and quote the job before a ceiling is cut.',
+    'Exhaust fan work in Mariemont usually means a bathroom in one of the planned village’s older houses. Census figures put the median home at 1945, and more than a third were built before 1940, when a bathroom typically had a window where a fan would go today. Plenty of those got a fan later, now and then ducted into the attic. The village isn’t all houses, either, since townhouses and apartment buildings make up a real share of it. Wherever the fan is, we trace where the air ends up and quote the job before a ceiling is cut.',
   commonIntro:
     'In the Tudor and Colonial houses and the townhouses alike, these four signs are what usually bring us to Mariemont.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mariemont',
-        body: 'Air dumped into an attic doesn’t leave. Its moisture soaks into insulation and framing, and mold takes hold unseen. Our electricians carry a sealed duct out through the roof or a sidewall to a proper cap, and hold a hand to the cap to feel air moving before packing up. Since the village has local historic districts, if new exterior hardware would be seen from the road, we check with the village first and look for a quieter spot, like a back slope of the roof or the wall facing next door.',
+        body: 'Air dumped into an attic doesn’t leave; its moisture soaks into insulation and framing, and mold takes hold unseen. So our electricians carry a sealed duct out through the roof or a sidewall to a proper cap, and hold a hand to the cap to feel air moving before packing up. Where that cap goes takes some thought here, since the village has local historic districts: if new exterior hardware would be seen from the road, we check with the village first and look for a quieter spot, like a back slope of the roof or the wall facing next door.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Mariemont',
@@ -44,7 +44,7 @@ export const mariemont: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a bathroom fan job priced in Mariemont?',
-        a: 'After tracing the airflow, we hand you a flat rate. Reaching the wiring through an older plaster ceiling, the length of the duct, the fan the bathroom calls for and any work on the outside vent all figure in. Financing is open to qualifying homeowners, and the price is fixed beforehand.',
+        a: 'After tracing the airflow, we hand you a flat rate that is fixed before any work begins. Reaching the wiring through an older plaster ceiling, the length of the duct, the fan the bathroom calls for and any work on the outside vent all figure into it. Financing is open to qualifying homeowners.',
       },
       {
         q: 'How long does a bathroom fan replacement take in Mariemont?',

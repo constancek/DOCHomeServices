@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Close to three in four homes in Sedamsville were built in 1939 or earlier, per Census figures, mostly worker cottages on the flats and the hillside. None of them were built for central air. Where it was added, ducts run through closets and chases cut into plaster, and where it wasn’t, a ductless system is often the practical choice. Older panels may need an upgrade first. Most homes are rented, so the owner decides. The price is settled before work, along with whether a repair would do instead.',
+    'Close to three in four homes in Sedamsville were built in 1939 or earlier, per Census figures, mostly worker cottages on the flats and the hillside, and none of them were built for central air. Where it was added, ducts run through closets and chases cut into plaster, and where it wasn’t, a ductless system is often the practical choice, though an older panel may need an upgrade first. Most homes are rented, so the owner makes the decision. The price is settled before work, along with whether a repair would do instead.',
   emergencyParagraph:
-    'A heat wave without cooling is hardest on a newborn, an older parent or anyone with a weak heart. The National Weather Service counts about 21 days a year at 90F or above. If the breaker trips again or something smells burnt, keep it off. With the right equipment stocked, we usually replace it the same day, weekends included.',
+    'A heat wave without cooling is hardest on a newborn, an older parent or anyone with a weak heart, and the National Weather Service counts about 21 days a year at 90F or above. If the breaker trips again or something smells burnt, keep the system off until we get there. With the right equipment stocked, we usually replace it the same day, weekends included.',
   commonIntro:
     'Prewar cottages and small rentals make up most of the neighborhood, and these signs usually mean the next step is a new AC.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Sedamsville',
-        body: 'Financing works for a single cottage owner and for a landlord replacing systems across several rentals as one project. Credit decisions come back immediately for approved customers, and nothing extra is charged for paying early. Since the flat-rate price is settled first, a unit that died mid-heat wave can be replaced now instead of after the savings build back up. Ask about it during the estimate.',
+        body: 'Financing works for a single cottage owner and for a landlord replacing systems across several rentals as one project. Credit decisions come back immediately for approved customers, and nothing extra is charged for paying early. Because the flat-rate price is settled first, a unit that died mid-heat wave can be replaced now instead of after the savings build back up, so ask about financing during the estimate.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for AC Installation',

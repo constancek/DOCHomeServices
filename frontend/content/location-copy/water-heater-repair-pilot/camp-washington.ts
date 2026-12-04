@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Camp Washington houses are old, and so are the spaces their water heaters sit in. Census figures put 88.9% of homes at 1939 or earlier, with no new homes reported since 1980, so a typical tank stands in a low basement beside a tired flue and a shutoff valve nobody has touched in years. Some 79.4% of homes are rented, many in doubles and small apartment buildings. We work out what failed and give the price before any part comes off.',
+    'Houses in Camp Washington are old, and so are the spaces their water heaters sit in. Census figures put 88.9% of homes at 1939 or earlier, with no new homes reported since 1980, so a typical tank stands in a low basement beside a tired flue and a shutoff valve nobody has touched in years. Some 79.4% of homes are rented, many in doubles and small apartment buildings, so the owner approving the repair is often not the person waiting on hot water. We work out what failed and give the price before any part comes off.',
   emergencyParagraph:
-    'Stop a Camp Washington leak at the cold supply handle above the tank, then turn the gas or breaker off. Smelling gas, go outside, touch no switches and phone the utility from the sidewalk. A CO alarm sends everyone outdoors first. Small children and elderly relatives feel it soonest; most calls get a technician that day, weekends too.',
+    'If a tank in Camp Washington is leaking, stop it at the cold supply handle above the tank, then turn the gas or breaker off. If you smell gas, go outside, touch no switches and phone the utility from the sidewalk, and if a CO alarm sounds, everyone goes outdoors first. Small children and elderly relatives feel it soonest, which is why most calls get a technician that day, weekends too.',
   commonIntro:
     'Camp Washington water heaters sit mostly in pre-1940 basements of houses, doubles and small apartment buildings. These are the calls that come in most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Camp Washington?',
-        body: 'In a neighborhood with almost nothing built since 1980, it’s easy to assume the heater is ancient too. Check the tank label instead. Pilot sensors, gas controls, electric elements, thermostats, relief valves, anode rods and dip tubes all come out and go back in new. A shell that has rusted through and leaks can’t be fixed, so that heater gets replaced. Owners see both prices and pick. Replacement in these basements is also when we fix a rotted vent connector or a valve frozen in place, and we pull the permit where one is needed. Tankless only on request.',
+        body: 'In a neighborhood with almost nothing built since 1980, it’s easy to assume the heater is ancient too, so check the tank label instead of guessing. Pilot sensors, gas controls, electric elements, thermostats, relief valves, anode rods and dip tubes all come out and go back in new. A shell that has rusted through and leaks can’t be fixed, so that heater gets replaced, and owners see both prices and pick. Replacement in these basements is also when we fix a rotted vent connector or a valve frozen in place, and we pull the permit where one is needed. We install tankless only on request.',
       },
     ],
     whyTitle: 'Why Camp Washington Landlords and Residents Call Us',
     whyParagraph:
-      'Old basements with tight access are routine for us in Camp Washington. Licensed, insured technicians, background checks on every employee, a flat price agreed before work and same-day visits on most calls.',
+      'Old basements with tight access are routine for us in Camp Washington. Our technicians are licensed and insured, every employee has passed a background check, the flat price is agreed before work, and most calls get a visit the same day.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a water heater in Camp Washington?',
@@ -46,7 +46,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the water heater in my Camp Washington house?',
-        a: 'Fix it if the tank is dry and just one component quit. Swap it out if water is coming from the tank body or you’re calling for repairs every few months. Your Camp Washington house is likely a century old, but the heater’s label tells its real age. We price both ways.',
+        a: 'Fix it if the tank is dry and just one component quit. Swap it out if water is coming from the tank body or you’re calling for repairs every few months. Your Camp Washington house is likely a century old, but the heater’s label tells its real age, and since we price both ways, you can weigh repair against replacement with real numbers.',
       },
       {
         q: 'Why do we run out of hot water so fast in our Camp Washington double?',

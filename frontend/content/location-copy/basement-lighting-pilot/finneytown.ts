@@ -35,11 +35,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Finneytown',
-        body: 'Most lower levels here get carved into zones, so the light goes in layers. Recessed cans across the ceiling give the general cover. The home office gets a task light trained on the desk, the rowing or weights corner gets brighter overhead light, and the TV wall gets a soft accent light so nobody squints. LED strip along the storage shelves keeps the bins and tools readable. Bare joists let the cable run straight through quickly, and drywall means fishing above it or small openings. Most installs are done within a day.',
+        body: 'Most lower levels here get carved into zones, so the light goes in layers. Recessed cans across the ceiling give the general cover. The home office gets a task light trained on the desk, the rowing or weights corner gets brighter overhead light, and the TV wall gets a soft accent light so nobody squints. LED strip along the storage shelves keeps the bins and tools readable. How the cable reaches all of it depends on the ceiling: bare joists let it run straight through quickly, while drywall means fishing above it or cutting small openings. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Finneytown',
-        body: 'A lower level that picks up moisture gets damp-rated fixtures, plus GFCI protection where that run needs it. An overloaded breaker gets a partner circuit, with the figure given first. New circuits, cuts into a finished ceiling and damp-basement wiring usually bring a permit and an inspection. Electrical permits in Springfield Township go through Inspection Bureau, Inc. (IBI), and we file it whenever one applies.',
+        body: 'A lower level that picks up moisture gets damp-rated fixtures, plus GFCI protection where that run needs it, and an overloaded breaker gets a partner circuit, with the figure given first. That kind of work, from new circuits to cuts into a finished ceiling and damp-basement wiring, usually brings a permit and an inspection. Electrical permits in Springfield Township go through Inspection Bureau, Inc. (IBI), and we file it whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Basement Lighting',

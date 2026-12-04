@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge started in the 1970s but filled in mostly during the 80s and 90s; Census figures put the median at 1990. Detached houses there usually give a tankless unit an easy home on a garage or basement wall, a few feet from an outside wall for venting. About one unit in four is a condo or townhome, where the heater hides in an interior closet and the vent route takes more planning. Gas and electric heat split almost evenly. You get a fixed price before work starts.',
+    'Beckett Ridge started in the 1970s but filled in mostly during the 80s and 90s, and Census figures put the median at 1990. Detached houses there usually give a tankless unit an easy home on a garage or basement wall, a few feet from an outside wall for venting. Condos and townhomes, about one unit in four, take more work, since the heater hides in an interior closet and the vent route needs more planning. Gas and electric heat split almost evenly, so we confirm which fuel your house uses before choosing a model, and you get a fixed price before work starts.',
   emergencyParagraph:
-    'Treat these as same-day, weekends too. Leak at the unit: cold valve under it off, then gas or breaker. Gas in the air: leave by the nearest door, flip nothing, relight nothing, call the gas company outside. Carbon monoxide alarm: out first, questions later. And a dead heater where a baby or ailing parent lives. Most calls qualify.',
+    'Treat these as same-day, weekends too. If the unit leaks, turn off the cold valve under it, then the gas or breaker. If you smell gas, leave by the nearest door, flip nothing, relight nothing, and call the gas company from outside. If a carbon monoxide alarm sounds, get out first and ask questions later. A dead heater where a baby or ailing parent lives counts as well, and most calls qualify.',
   commonIntro:
     'Around Beckett Ridge, these are the usual reasons someone calls about a tankless unit:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Beckett Ridge',
-        body: 'Picture the heater as a burner or element that only switches on while water moves past it. That means no reheating a stored tank between showers, and a compact wall unit in place of a floor tank. For houses in Beckett Ridge, three things settle it: how many showers and appliances you run together, the gas pipe and an exit for the vent, or panel space for an electric model. Most detached houses here pass easily. Financing is available with an instant decision once approved and no prepayment penalty. We pull the permit where one is needed.',
+        body: 'Picture the heater as a burner or element that only switches on while water moves past it. With no stored tank to reheat between showers, a compact wall unit takes the place of a floor tank. For houses in Beckett Ridge, three things settle whether it fits: how many showers and appliances you run together, the gas pipe and an exit for the vent, or panel space for an electric model. Most detached houses here pass easily. If yours does, financing is available with an instant decision once approved and no prepayment penalty, and we pull the permit where one is needed.',
       },
       {
         title: 'Tankless Water Heater Repair in Beckett Ridge, and When You Don’t Need It',
-        body: 'Check the obvious before you ring us. Look for a shut gas valve or a breaker in the off position. Gas tankless heaters plug in, and a tripped garage GFCI is a classic culprit. A clogged inlet screen can be rinsed. If you barely open a tap the unit may not sense demand, and a quick cold patch between showers is normal behavior. Call us when the code comes back, the water drifts warm to cool or spikes, it cuts out mid-shower, the igniter or flame sensor fails, the exchanger is scaled, or a fitting leaks. We price repairing that unit and replacing it, side by side.',
+        body: 'Check the obvious before you ring us, starting with a shut gas valve or a breaker in the off position. Gas tankless heaters plug in, so a tripped garage GFCI is a classic culprit, and a clogged inlet screen can be rinsed clean. If you barely open a tap the unit may not sense demand, and a quick cold patch between showers is normal behavior. Call us when the code comes back, the water drifts warm to cool or spikes, it cuts out mid-shower, the igniter or flame sensor fails, the exchanger is scaled, or a fitting leaks. We price repairing that unit and replacing it, side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Beckett Ridge',
@@ -42,7 +42,7 @@ export const beckettRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Garage installs in 80s and 90s houses and tight townhome closets fill most of our calendar in Beckett Ridge. Family owned since 1993, no overtime fees, and we make it right or you don’t pay.',
+      'Garage installs in 80s and 90s houses and tight townhome closets fill most of our calendar in Beckett Ridge. We’ve been family owned since 1993, we charge no overtime fees, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What should I budget for a tankless water heater in Beckett Ridge?',

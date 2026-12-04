@@ -27,15 +27,15 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Lakeside Park',
-        body: 'Buy for the room, not the showroom. A ranch bedroom is compact and its ceiling is ordinary, so a modest span on a flush mount does the job. A living room running front to back, or a finished basement, needs longer blades and a stronger airflow rating to reach the corners. Rooms added later with a sloped or vaulted ceiling call for a down rod. Prewar rooms usually have one ceiling fixture, and a fan with a light kit means you lose nothing. A covered deck takes a weather-rated model.',
+        body: 'Buy for the room, not the showroom. A ranch bedroom is compact and its ceiling is ordinary, so a modest span on a flush mount does the job. A living room running front to back, or a finished basement, needs longer blades and a stronger airflow rating to reach the corners. Rooms added later with a sloped or vaulted ceiling call for a down rod so the blades hang level. Prewar rooms usually have one ceiling fixture, so a fan with a light kit takes its place and you lose nothing. Out on a covered deck, the same thinking points to a weather-rated model.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Lakeside Park',
-        body: 'Start on a step stool. With the power off at the wall, tighten the screws on every blade arm and on the hanging bracket, and clip the spare weights from the carton onto a blade that still rocks. Put a new battery in the remote and make sure the pull chain and wall switch are both on. Reversing the spin each season is yours too. Leave us a pan box tacked to lath, a bedroom getting its first ceiling cable, a high sloped ceiling, or a fan that buzzes, runs hot or makes other lights dip. Recessed Lighting and Lighting Fixture Installation are ours as well.',
+        body: 'Start on a step stool. With the power off at the wall, tighten the screws on every blade arm and on the hanging bracket, then clip the spare weights from the carton onto any blade that still rocks. Put a new battery in the remote and make sure the pull chain and wall switch are both on, and reversing the spin each season is a job you can handle as well. Leave us a pan box tacked to lath, a bedroom getting its first ceiling cable, a high sloped ceiling, or a fan that buzzes, runs hot or makes other lights dip. Recessed Lighting and Lighting Fixture Installation are ours as well, if the room needs more than a fan.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Lakeside Park',
-        body: 'Prewar rooms leak heat at the windows, and what the furnace makes floats to the ceiling while your feet stay cold. Once the heat comes on, run the blades backward at their slowest. That slow turn rolls warm air down the walls without a breeze. The room feels steadier and the heating gets a small break. On a sound box, a fan is safe year round.',
+        body: 'Prewar rooms leak heat at the windows, and what the furnace makes floats to the ceiling while your feet stay cold. Once the heat comes on, run the blades backward at their slowest, and that slow turn rolls warm air down the walls without a breeze. The room feels steadier and the heating gets a small break, and as long as the fan hangs on a sound box, it is safe year round.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Choose Us for Ceiling Fans',

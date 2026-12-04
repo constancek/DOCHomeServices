@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dayHeights: LocationServiceCopy = {
   localParagraph:
-    'Day Heights is all detached houses, and Census figures place the median at 1969, with the 1960s and 1970s accounting for just over half. Duct runs installed then have carried decades of dust, and basements of that age tend to feel clammy in July. A noticeable share of homes still burn fuel oil and many others rely on electric heat, and both leave winter rooms dry. Our first job is measuring the air. The fixed price follows, and if a fresh filter would solve it, that’s what we’ll tell you.',
+    'Day Heights is all detached houses, and Census figures place the median at 1969, with the 1960s and 1970s accounting for just over half. Duct runs installed then have carried decades of dust, and basements of that age tend to feel clammy in July. The winter months turn the trouble around, since a noticeable share of homes still burn fuel oil and many others rely on electric heat, and both leave rooms dry. With that many possible causes, our first job is measuring the air, and the fixed price follows from what we find. If a fresh filter would solve it, that’s what we’ll tell you.',
   commonIntro:
     'Here’s what owners of houses in Day Heights tend to notice first:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const dayHeights: LocationServiceCopy = {
     },
     {
       q: 'Each summer our basement smells musty. Is that common in Day Heights?',
-      a: 'Humid summer air settles in a cool basement, and that dampness feeds mold and mildew. A dehumidifier tied into the system dries it out. If you can see growth or water seeping in, that comes first, and we’d point you to Mold Prevention & Remediation. Then we size the dehumidifier.',
+      a: 'Yes, it’s common. Humid summer air settles in a cool basement, and that dampness feeds mold and mildew, which is where the musty smell comes from. A dehumidifier tied into the system dries it out. If you can see growth or water seeping in, that comes first, and we’d point you to Mold Prevention & Remediation before we size the dehumidifier.',
     },
   ],
   overrides: {
@@ -31,20 +31,20 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Adding equipment is a good call when somebody in the family has allergies or asthma, when the basement smells clammy, when pets live indoors, or when winters bring static and cracked lips. It’s a poor call when a choked filter is the only culprit, so replace it and wait a week. A plug-in air cleaner may be enough for one closed-up room. Mold fed by a pipe or roof that’s still leaking needs the leak repaired before anything else. Between our visits, put in a new filter when the old one greys, run exhaust fans, and keep the return grille unblocked.',
+        body: 'Adding equipment is a good call when somebody in the family has allergies or asthma, when the basement smells clammy, when pets live indoors, or when winters bring static and cracked lips. It’s a poor call when a choked filter is the only culprit, so replace it and wait a week before deciding, and for one closed-up room a plug-in air cleaner may be enough. Mold fed by a pipe or roof that’s still leaking needs the leak repaired before anything else. Between our visits, put in a new filter when the old one grays, run exhaust fans, and keep the return grille unblocked.',
       },
       {
         title: 'Humidity and Filtration for Homes in Day Heights',
-        body: 'Southwest Ohio swings from sticky summers to dry, heated winters. In Day Heights, a dehumidifier attached to the system dries out the basement and the rest of the house in warm months and helps stop mold and mildew. A humidifier on the furnace restores moisture once heating season arrives. A purifier or media filter at the furnace treats every room on the ducts and pulls out lingering odors.',
+        body: 'Southwest Ohio swings from sticky summers to dry, heated winters, so in Day Heights, a house usually needs help both ways. In warm months, a dehumidifier attached to the system dries out the basement and the rest of the house and helps stop mold and mildew, and once heating season arrives, a humidifier on the furnace restores moisture. A purifier or media filter at the furnace then treats every room on the ducts and pulls out lingering odors.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Detached, owner-occupied houses from the 1960s and 1970s, some still heated by oil, are most of our air quality work in Day Heights. We’re family owned since 1993, and every technician is licensed and insured.',
+      'Detached, owner-occupied houses from the 1960s and 1970s, some still heated by oil, are most of our air quality work in Day Heights. The technicians who come out to those houses work for a company that’s been family owned since 1993, and every one of them is licensed and insured.',
     sharedFaqs: [
       {
         q: 'How are air quality fixes priced for a house in Day Heights?',
-        a: 'After testing, every fix gets one flat price. The figure depends on what’s going in and on whether your furnace burns gas or oil or runs on electricity. You approve it first. We don’t charge overtime, so a Saturday visit costs the same.',
+        a: 'After testing, every fix gets one flat price, which you approve first. The figure depends on what’s going in and on whether your furnace burns gas or oil or runs on electricity. We don’t charge overtime, so a Saturday visit costs the same as a weekday one.',
       },
       {
         q: 'Which signs say a house has an air quality problem?',

@@ -27,15 +27,15 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Summerside',
-        body: 'The typical room we’re asked about has one builder fixture and dim counters and corners. If a light has gone out, try another bulb, check the switch and the breaker, and make sure the dimmer is meant for LED. New lighting starts with how the family moves, prep at the counter, reading on the couch, the trip down the hall. Cans placed far apart leave dim spots between them, and placed close they make the room feel flat and overlit. Once we know the room, we recommend a number, pick housings, run wire, set each trim and test the circuit.',
+        body: 'The typical room we’re asked about has one builder fixture and dim counters and corners. New lighting starts with how the family moves through it: prep at the counter, reading on the couch, the trip down the hall. Spacing is the balance to strike, because cans placed far apart leave dim spots between them, and placed close they make the room feel flat and overlit. Once we know the room, we recommend a number, pick housings, run wire, set each trim and test the circuit. If an existing light has simply gone out, try another bulb, check the switch and the breaker, and make sure the dimmer is meant for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Summerside',
-        body: 'Insulation over a top-floor ceiling calls for housings listed for direct contact. In a townhouse or condo, the ceiling between units may serve as a fire separation, so openings there need fixtures and methods that keep it intact. Additional lights usually call for their own circuit or a count of what the current one already handles, and existing wiring stays protected as we pull new cable. A remodel with the drywall off is simplest, and a painted ceiling needs careful openings. Clermont County Building Inspection reviews electrical work in Union Township, and we file the permit.',
+        body: 'Insulation over a top-floor ceiling calls for housings listed for direct contact. In a townhouse or condo, the ceiling between units may serve as a fire separation, so openings there need fixtures and methods that keep it intact. Additional lights usually call for their own circuit, or at least a count of what the current one already handles, and existing wiring stays protected as we pull new cable. The state of the ceiling sets how involved that is: a remodel with the drywall off is simplest, while a painted ceiling needs careful openings. In Union Township, Clermont County Building Inspection reviews the electrical work, and we file the permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Summerside',
-        body: 'Over the counters, LED downlights give the prep area even light. A finished basement under a 1970s house gets a smooth ceiling with nothing to duck, and the bathroom gets a trim sealed for damp locations. A long hallway or split-level entry lights evenly from end to end. LEDs use little power and last for years, so bulb changes become rare.',
+        body: 'Over the counters, LED downlights give the prep area even light, and the same approach works through the rest of the house. A finished basement under a 1970s house gets a smooth ceiling with nothing to duck, the bathroom gets a trim sealed for damp locations, and a long hallway or split-level entry lights evenly from end to end. Because LEDs use little power and last for years, bulb changes become rare.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Summerside Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const summerside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of recessed lighting set in Summerside?',
-        a: 'Expect one flat figure once the layout is drawn. It grows with each added fixture, with ceilings that are hard to reach and with longer wire runs, and it drops when a kitchen remodel already has the drywall down. Condo ceilings built as fire separations take extra care. Qualifying homeowners can finance.',
+        a: 'Expect one flat figure once the layout is drawn. It grows with each added fixture, with ceilings that are hard to reach and with longer wire runs, and it drops when a kitchen remodel already has the drywall down. Condo ceilings built as fire separations take extra care, and that care is part of the figure too. If the total is more than you want to pay at once, qualifying homeowners can finance it.',
       },
       {
         q: 'Is it safe to put a downlight above a shower?',

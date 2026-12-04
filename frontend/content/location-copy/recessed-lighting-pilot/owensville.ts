@@ -8,7 +8,7 @@ export const owensville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is it hard to add recessed lights to a ranch house in Owensville?',
-      a: 'Seldom. A single-storey home from the 1960s or 1970s often has an open attic spanning every room, letting us reach joists, inspect insulation and drop new cable from above. Near the eaves, the roof pitch squeezes things tight, so we plan cans along the outer walls with that in mind.',
+      a: 'Seldom. A single-story home from the 1960s or 1970s often has an open attic spanning every room, letting us reach joists, inspect insulation and drop new cable from above. The one tight spot is near the eaves, where the roof pitch squeezes things, so we plan cans along the outer walls with that in mind.',
     },
     {
       q: 'I rent an apartment in Owensville. Can I get recessed lighting put in?',
@@ -27,15 +27,15 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Owensville',
-        body: 'Shadowy counters, a den lit from its corners or a ceiling still carrying that chunky 1970s fixture all lead to the same answer. If a current light died, swap the bulb, try its switch, glance at the breaker and confirm any dimmer is LED-ready. For a room needing more light overall, we look over the space and the attic above it, chart where each can should land above counters, chairs and walkways, and suggest a count for balanced coverage. Sparse cans leave dark gaps; tight clusters wash everything out. After that, we pick housings, run cable, mount and test.',
+        body: 'Shadowy counters, a den lit from its corners or a ceiling still carrying that chunky 1970s fixture all lead to the same answer. If a current light simply died, though, start small: swap the bulb, try its switch, glance at the breaker and confirm any dimmer is LED-ready. For a room needing more light overall, we look over the space and the attic above it, chart where each can should land above counters, chairs and walkways, and suggest a count for balanced coverage, because spacing decides how the room feels. Sparse cans leave dark gaps between them, while tight clusters wash everything out. Once the layout is settled, we pick housings, run cable, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Owensville',
-        body: 'When batts or loose fill blanket the attic floor, each housing must be listed for insulation contact, and we tuck that insulation neatly back afterward. A fire-rated ceiling, say beneath a bonus room above the garage or between apartments, stays uncut until a plan protects its rating. New cans usually get their own circuit or a measured load check, and existing cable stays guarded. Clermont County Building Inspection handles permits in the village, and we take out the electrical permit. Ceilings with no attic above mean slower, careful work from underneath.',
+        body: 'When batts or loose fill blanket the attic floor, each housing must be listed for insulation contact, and we tuck that insulation neatly back afterward. Ceilings with no attic above mean slower, careful work from underneath. A fire-rated ceiling, say beneath a bonus room above the garage or between apartments, stays uncut until a plan protects its rating. New cans usually get their own circuit or a measured load check, and existing cable stays guarded while we work. Clermont County Building Inspection handles permits in the village, and we take out the electrical permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Owensville',
-        body: 'LED cans retire that buzzing kitchen fluorescent and spread even light along every counter. Over a fireplace or bookcase, they serve as accent light. Bathrooms get a damp-listed trim, and a hallway brightens from end to end. Since LEDs draw far less power than old bulbs and keep shining for years, the attic hatch stays closed much longer between changes.',
+        body: 'LED cans retire that buzzing kitchen fluorescent and spread even light along every counter, and the same fixtures earn their place elsewhere in the house. Over a fireplace or bookcase they serve as accent light, a bathroom gets them with a damp-listed trim, and a hallway brightens from end to end. Since LEDs draw far less power than old bulbs and keep shining for years, the attic hatch stays closed much longer between changes.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Recessed Lighting',

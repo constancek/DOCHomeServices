@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Lincoln Heights is a compact village where renters fill close to three homes out of every four, so a pipe job here usually begins with a tenant’s message to the landlord. The page serves owners, managers and tenants, who should send leaks to management first. The median home dates from 1973 by Census figures, old enough for worn joints and stuck shutoffs, and a third of the units are in buildings of five or more. We show the owner the problem and a written flat rate before we cut.',
+    'Lincoln Heights is a compact village where renters fill close to three homes out of every four, so a pipe job here usually begins with a tenant’s message to the landlord. Owners, managers and tenants all have a part, and tenants should send leaks to management first. The median home dates from 1973 by Census figures, old enough for worn joints and stuck shutoffs, and a third of the units are in buildings of five or more. Whoever makes the call, we show the owner the problem and a written flat rate before we cut.',
   emergencyParagraph:
-    'Tenants in Lincoln Heights should know where their unit shutoff is, because a burst pipe pours into the walls and the flat below until someone closes it. Wet drywall can grow mold, which hits residents with asthma hardest. January lows near 23°F can freeze pipe in an outside wall. Most burst pipes get a plumber that same day, weekends included.',
+    'Tenants in Lincoln Heights should know where their unit shutoff is, because a burst pipe pours into the walls and the flat below until someone closes it. The harm continues after the water stops, too, since wet drywall can grow mold, which hits residents with asthma hardest. Winter raises the odds, as January lows near 23°F can freeze pipe in an outside wall. Most burst pipes get a plumber that same day, weekends included.',
   commonIntro:
     'Tenants and owners in Lincoln Heights usually first notice pipe damage through one of these.',
   localFaqs: [

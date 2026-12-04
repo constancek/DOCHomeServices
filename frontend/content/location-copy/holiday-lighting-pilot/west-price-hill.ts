@@ -31,11 +31,11 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in West Price Hill',
-        body: 'A ladder on a slope in freezing weather is the riskiest part of holiday lighting, and our crew is there to take it on. We walk the house and the grade with you, agree on a design and flat price, then install, and most homes are a single day. Each clip is chosen for its surface and set to hold through winter storms. The National Weather Service puts the first freeze around October 25, and once a steep roof ices over, nobody should be on it, so book early. Dates go fast from November.',
+        body: 'A ladder on a slope in freezing weather is the riskiest part of holiday lighting, and our crew is there to take it on. We walk the house and the grade with you, agree on a design and flat price, then install, and most homes are a single day. Each clip is chosen for its surface and set to hold through winter storms. Timing matters as much as the clips: the National Weather Service puts the first freeze around October 25, and once a steep roof ices over, nobody should be on it. Dates go fast from November, so booking early keeps your install ahead of the ice.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in West Price Hill',
-        body: 'Sharing the load among separate circuits keeps a big display from cutting out halfway through the evening. Outdoor runs plug into GFCI-protected receptacles, and each splice gets a weather-rated connector. When a GFCI pops after every shower, water has found a joint, so switch that run off and phone us. Through the season we keep it working, and the takedown date is chosen the day you book.',
+        body: 'Sharing the load among separate circuits keeps a big display from cutting out halfway through the evening. Outdoor runs plug into GFCI-protected receptacles, and each splice gets a weather-rated connector. When a GFCI pops after every shower, water has found a joint, so switch that run off and phone us, since keeping the display working through the season is part of our job. The takedown date is chosen the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in West Price Hill Choose Us for Holiday Lighting',

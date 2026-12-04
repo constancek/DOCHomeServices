@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Most Finneytown AC repairs are in midcentury houses owned by the people who live in them, so the caller usually decides on the repair. Census figures date the typical house to 1959, which means most homes are on their second or third system. Gas heats most of them, so the cooling coil usually sits on a furnace, but 23.9% use electric heat, often a heat pump that cools and heats with one outdoor unit. We name the fault and a firm price before any work begins.',
   emergencyParagraph:
-    'The National Weather Service gives Cincinnati 21 days of 90-plus heat in a typical year. A Finneytown house with a single system has no fallback if it quits during one, so older residents and small children should head somewhere cool while waiting. Heat pumps and central air are both our work, and most calls get same-day service, weekends included.',
+    'The National Weather Service gives Cincinnati 21 days of 90-plus heat in a typical year. A Finneytown house with a single system has no fallback if it quits during one, so older residents and small children should head somewhere cool while waiting for the repair. Heat pumps and central air are both our work, and most calls get same-day service, weekends included.',
   commonIntro:
     'Finneytown is mostly detached houses from the 1940s through the 1970s, heated by gas or a heat pump. These faults come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Finneytown calls turn out to be a setting, not a failure. On a heat pump, the thermostat has to read cool, because auto or heat will keep it blowing warm. Next, change a gray filter and give a tripped breaker a single reset. Cold air within thirty minutes means no visit is needed. Bring us in when the condenser drones but its blades won’t turn, or the heat pump pushes warm air through July. Our technician checks both units, walks you through what failed, and holds off until you okay a flat price. Afterward we read the supply temperature to confirm the fix.',
+        body: 'Plenty of calls in Finneytown turn out to be a setting, not a failure. On a heat pump, the thermostat has to read cool, because auto or heat will keep it blowing warm. After that, change a gray filter and give a tripped breaker a single reset. Cold air within thirty minutes means no visit is needed. Bring us in when the condenser drones but its blades won’t turn, or the heat pump pushes warm air through July. Our technician checks both units, walks you through what failed, and holds off until you okay a flat price. Afterward we read the supply temperature to confirm the fix.',
       },
       {
         title: 'Repair or Replace Your AC in Finneytown?',
-        body: 'A Finneytown house from 1959 has probably gone through a few systems, so check the manufacture date stamped on the outdoor unit. Newer equipment with a single failed motor or electrical component is a repair. An older condenser whose compressor has died, or a heat pump that has logged many winters and started leaking, is time to price a new one. Have it sized to your ducts rather than copied from the old tonnage. We handle the permit when you replace. Meanwhile an undercharged system runs longer for the same comfort, and your Duke Energy Ohio statement climbs.',
+        body: 'A house in Finneytown from 1959 has probably gone through a few systems, so check the manufacture date stamped on the outdoor unit. Newer equipment with a single failed motor or electrical component is a repair. An older condenser whose compressor has died, or a heat pump that has logged many winters and started leaking, is time to price a new one, sized to your ducts rather than copied from the old tonnage, and we handle the permit when you replace. Don’t let a leak ride in the meantime: an undercharged system runs longer for the same comfort, and your Duke Energy Ohio statement climbs.',
       },
     ],
     whyTitle: 'Why Finneytown Homeowners Call Us',
@@ -46,7 +46,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Finneytown AC?',
-        a: 'Keep a system with plenty of life left and one failed component. If it’s older and facing a compressor or coil, put the money toward a new one. A Finneytown house from the 1950s has almost always changed systems already, so the outdoor unit’s label beats the house’s age.',
+        a: 'Keep a system that has plenty of life left and only one failed component. If it’s older and facing a compressor or coil, put the money toward a new one instead. A 1950s house in Finneytown has almost always changed systems already, so the outdoor unit’s label tells you more than the house’s age.',
       },
       {
         q: 'Why does my Finneytown AC blow warm air?',

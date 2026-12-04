@@ -14,7 +14,7 @@ export const westEnd: LocationServiceCopy = {
     },
     {
       q: 'Does the Betts-Longworth historic district affect boiler work?',
-      a: 'A boiler swap inside a Betts-Longworth rowhouse isn’t something the district reviews. Because it is a locally designated district, outside alterations go to the Historic Conservation Board for a Certificate of Appropriateness. If the new boiler would need a fresh vent through a wall, we talk to the city about it before anything is ordered.',
+      a: 'Not for the boiler itself. A boiler swap inside a Betts-Longworth rowhouse isn’t something the district reviews, since the review that comes with a locally designated district covers outside alterations, which go to the Historic Conservation Board for a Certificate of Appropriateness. The one case that could bring the board in is a new boiler needing a fresh vent through a wall, so if that comes up, we talk to the city about it before anything is ordered.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a West End rowhouse, the owner or a tenant with permission can try the radiator key first: crack the bleed valve on any radiator cold along its top and shut it when water dribbles out. Next, the gauge. A hot water boiler reading below its usual point after bleeding takes a top-up. Then the thermostat setting and the boiler’s on/off switch. Radiators warming up means you can skip us. Pressure that sinks again, puddles, kettling, a yellow flame, lockouts or a cold zone are ours. If you smell gas, leave, skip the switches, and phone the gas company once you’re out.',
+        body: 'In a West End rowhouse, the owner, or a tenant with permission, can start with the radiator key: crack the bleed valve on any radiator that is cold along its top and shut it when water dribbles out. Bleeding lets water out of the system, so check the gauge next. A hot water boiler reading below its usual point after bleeding needs a top-up. After that, look at the thermostat setting and the boiler’s on/off switch. Radiators warming up means you can skip us. If the pressure sinks again, or you find puddles, hear kettling, see a yellow flame, get lockouts or have a zone that stays cold, those are ours to fix. If you smell gas, leave, skip the switches, and phone the gas company once you’re out.',
       },
       {
         title: 'Boiler Maintenance or Replacement in West End?',
@@ -42,7 +42,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in the West End?',
-        a: 'West End jobs are priced by the failed part. Air or a lockout is short work; a pump or zone valve costs more, and a leaking section on an old boiler more again. We name a flat rate once the cause is known and wait for approval. Weekends carry no overtime charge.',
+        a: 'Boiler repairs in the West End are priced by the failed part. Clearing air or a lockout is short work, a pump or zone valve costs more, and a leaking section on an old boiler more again. We name a flat rate once the cause is known and wait for your approval, and weekend visits carry no overtime charge.',
       },
       {
         q: 'Is an old West End boiler worth repairing?',

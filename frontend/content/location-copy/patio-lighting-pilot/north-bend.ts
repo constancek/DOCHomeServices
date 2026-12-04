@@ -35,7 +35,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in North Bend',
-        body: 'Lots of decks here lack a single outdoor receptacle within reach of the chairs. Then we pull a dedicated line from your service panel, out through an eave soffit or beneath a narrow trench of lifted turf, with a wall switch indoors if you’d like one. That line rides GFCI protection, every splice lives in a gasketed box rather than under tape, and you see its price before digging. We pull the permit where one is needed.',
+        body: 'Lots of decks here lack a single outdoor receptacle within reach of the chairs, so the first job is usually getting power out there. We pull a dedicated line from your service panel, out through an eave soffit or beneath a narrow trench of lifted turf, with a wall switch indoors if you’d like one. That line rides GFCI protection, every splice lives in a gasketed box rather than under tape, and we pull the permit where one is needed. You see the price before any digging starts.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will deck or patio lighting cost in North Bend?',
-        a: 'Four things move the number. They are the fixtures you choose, whether a weatherproof receptacle already sits close to the deck, how many feet a new line travels from the breaker box, and whether an indoor switch runs it. You get one flat quote up front, and qualifying homeowners can use our financing.',
+        a: 'Four things move the number, namely the fixtures you choose, whether a weatherproof receptacle already sits close to the deck, how many feet a new line travels from the breaker box, and whether an indoor switch runs it. You get one flat quote up front, and qualifying homeowners can use our financing.',
       },
       {
         q: 'How long until the deck lights are working in North Bend?',

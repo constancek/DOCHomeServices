@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'When every drain in a house backs up at once, the call often comes from Montgomery, and the housing explains it. Census figures put the median house at 1976, and about a third went up in the 1970s alone, so drain and supply lines there have had decades to scale up, crack or pinhole. The city is mostly detached houses, and close to nine in ten are owner-occupied. We contain the water or sewage, and nothing gets repaired until you approve the flat price.',
+    'When every drain in a house backs up at once, the call often comes from Montgomery, and the housing explains it. Census figures put the median house at 1976, and about a third went up in the 1970s alone, so drain and supply lines there have had decades to scale up, crack or pinhole. The city is mostly detached houses, and close to nine in ten are owner-occupied, so the person who calls is usually the one who approves the work. We contain the water or sewage first, and nothing gets repaired until you approve the flat price.',
   emergencyParagraph:
-    'Sewage edging toward a play area, or a broken line raining into a finished room, does more damage with each hour it is left. Cincinnati sees about 100 freezing nights in an ordinary year by NOAA’s count, and older supply pipe against an exterior wall can crack on one. Montgomery usually gets a plumber that day, Sundays too.',
+    'Sewage edging toward a play area, or a broken line raining into a finished room, does more damage with each hour it is left. Winter makes a break more likely, since Cincinnati sees about 100 freezing nights in an ordinary year by NOAA’s count, and older supply pipe against an exterior wall can crack on any one of them. For calls like these, Montgomery usually gets a plumber that day, Sundays too.',
   commonIntro:
     'Houses from the 1950s through the 1970s make up most of Montgomery, and they bring us these four emergencies most.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Montgomery',
-        body: 'In Montgomery, drain lines show their age most. Pipe laid when these subdivisions were new has had decades to gather grease and scale or to crack at a joint, so a blocked main announces itself as tubs, toilets and sinks backing up together, or as sewage at the lowest opening in the house. Clearing that blockage comes first, and a camera goes down the line if the problem keeps returning. Next on the list are water heaters dripping at the base or giving no hot water, and we fix, swap or newly install a tank or tankless heater that day if possible. Overflowing toilets rank just as high.',
+        body: 'In Montgomery, drain lines show their age most. Pipe laid when these subdivisions were new has had decades to gather grease and scale or to crack at a joint, so a blocked main announces itself as tubs, toilets and sinks backing up together, or as sewage at the lowest opening in the house. Clearing that blockage comes first, and a camera goes down the line if the problem keeps returning. Next on the list, ranked level with each other, come overflowing toilets and water heaters dripping at the base or giving no hot water, and for the heaters we fix, swap or newly install a tank or tankless unit that day if possible.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Montgomery',
-        body: 'Your first move is the main water valve, usually on the incoming line next to the meter. One misbehaving fixture can be shut at the valve right under it. Leave any drain that is backing up untouched, and keep children and pets far from sewage. Anyone who can smell gas should leave the house at once and phone the gas utility or 911 from outside. Stay on the line while we help you find it.',
+        body: 'Your first move is the main water valve, usually on the incoming line next to the meter, and if you can’t spot it, stay on the line while we help you find it. When only one fixture is misbehaving, you can shut the valve right under it instead. Leave any drain that is backing up untouched, and keep children and pets far from sewage. Anyone who can smell gas should leave the house at once and phone the gas utility or 911 from outside.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Call Us for Emergency Plumbing',

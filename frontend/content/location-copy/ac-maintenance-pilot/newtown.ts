@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'In Newtown, the house’s age decides how the tune-up goes. Census figures date the median home to 1989, and on those the ducts were laid out for central air from the start, with both units easy to reach. The 21.6% built before 1940 are another job, since cooling came later and the air handler went wherever it fit, often a basement corner. For rented homes, owners do the booking. A flat price comes first, and if the AC needs nothing, we tell you.',
+    'In Newtown, the house’s age decides how the tune-up goes. Census figures date the median home to 1989, and on those the ducts were laid out for central air from the start, with both units easy to reach. The 21.6% built before 1940 are another job, since cooling came later and the air handler went wherever it fit, often a basement corner. On rented homes of either kind, owners do the booking, and a flat price comes first; if the AC needs nothing, we tell you.',
   commonIntro:
     'Calls for a spring tune-up from around the village usually start with one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for an AC whose history nobody knows, a house you’ve just bought, a drain pan holding water, or a new rattle or uneven cooling. Landlords with a few rentals in the village are better off scheduling them together. Pass on it if the AC had its service last spring and still runs well. A tune-up won’t revive an AC that has stopped cooling or iced over, and that’s for AC Repair. Once we’ve said a system is finished, put the money toward replacing it. Window units don’t need us. Between visits, replace dirty filters and keep vents clear of furniture.',
+        body: 'Book one for an AC whose history nobody knows, a house you’ve just bought, a drain pan holding water, or a new rattle or uneven cooling, since each of those points to something worth catching early. Landlords with a few rentals in the village are better off scheduling them together. Pass on it if the AC had its service last spring and still runs well. A tune-up also won’t revive an AC that has stopped cooling or iced over, and that’s a job for AC Repair. Once we’ve said a system is finished, put the money toward replacing it rather than another visit. Window units don’t need us at all. Between visits, the upkeep is simple: replace dirty filters and keep vents clear of furniture.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Newtown',
@@ -40,7 +40,7 @@ export const newtown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtown Book AC Maintenance With Us',
     whyParagraph:
-      'In Newtown, we service everything from basement units in older houses near the river to systems put in during the 1990s. Licensed and insured technicians, background-checked and drug-tested employees, and a price you agree to first.',
+      'In Newtown, we service everything from basement units in older houses near the river to systems put in during the 1990s. Whichever you have, the technician is licensed and insured, our employees are background-checked and drug-tested, and you agree to the price first.',
     sharedFaqs: [
       {
         q: 'How much is an AC tune-up in Newtown?',

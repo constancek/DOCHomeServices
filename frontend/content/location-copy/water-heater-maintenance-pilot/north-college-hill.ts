@@ -31,11 +31,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Landlords see the clearest return. A single round across the rentals sorts the healthy tanks from the ones a tenant will be calling about in winter. For owner-occupied houses, book if the heater works but has never been drained, if you closed on the place with no records, or if the knocking is new. Don’t spend the money on a tank with water escaping through its jacket; that one is due for replacement. Rusty water or a unit at the end of its days gets the same honest advice from us. Between visits, a handy owner can bleed a pail off the spigot. Yearly is our standard advice.',
+        body: 'Landlords see the clearest return, because a single round across the rentals sorts the healthy tanks from the ones a tenant will be calling about in winter. For owner-occupied houses, book if the heater works but has never been drained, if you closed on the place with no records, or if the knocking is new. Don’t spend the money on a tank with water escaping through its jacket; that one is due for replacement, and rusty water or a unit at the end of its days gets the same honest advice from us. Our standard advice is a yearly visit, and between visits a handy owner can bleed a pail off the spigot.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in North College Hill',
-        body: 'A tank in North College Hill is drained and flushed, with the anode pulled for a look. Tankless heaters need descaling, so we pump cleaning solution through the heat exchanger and rinse the screen at the water inlet. Since gas service is common in the city, venting and burner checks are routine, and the occasional electric unit gets its elements metered. Tankless comes up at replacement time only if you ask.',
+        body: 'A tank in North College Hill is drained and flushed, with the anode pulled for a look. Tankless heaters need descaling instead, so we pump cleaning solution through the heat exchanger and rinse the screen at the water inlet. Since gas service is common in the city, venting and burner checks are routine, and the occasional electric unit gets its elements metered. Switching to tankless comes up at replacement time only if you ask.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Book Water Heater Maintenance With Us',

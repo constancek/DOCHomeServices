@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, a fall tune-up often means two furnaces under one roof. Two-family and small apartment buildings are common, and by Census figures 53.8% of homes date from 1939 or earlier, so each unit tends to have its own basement furnace venting into an old chimney. Those flues and heat exchangers get our longest look. Gas heats 74.0% of homes, which keeps the burner side busy. You agree to a flat price before we start, and if a furnace doesn’t need anything, we say so.',
+    'In Pleasant Ridge, a fall tune-up often means two furnaces under one roof. Two-family and small apartment buildings are common, and by Census figures 53.8% of homes date from 1939 or earlier, so each unit tends to have its own basement furnace venting into an old chimney. Because an aging flue and a worn heat exchanger are where trouble hides in buildings like these, they get our longest look. Gas heats 74.0% of homes, which keeps the burner side of the visit busy as well. You agree to a flat price before we start, and if a furnace doesn’t need anything, we say so.',
   commonIntro:
     'In the two-families and older houses off Montgomery Road and Ridge Avenue, owners usually book after one of these:',
   localFaqs: [
     {
       q: 'I own a two-family in Pleasant Ridge. Should both furnaces be serviced at once?',
-      a: 'Yes, book them together. Both units usually went in around the same time and often share a basement, so one visit covers both, each with its own flat price. Cincinnati’s 70F rental heat rule applies to your tenant’s unit. We service furnaces, not leases.',
+      a: 'Yes, book them together. Both units usually went in around the same time and often share a basement, so one visit covers both, each with its own flat price. Servicing the tenant’s furnace before winter also helps with Cincinnati’s 70F rental heat rule, which applies to that unit, though we service furnaces, not leases.',
     },
     {
       q: 'My address in Pleasant Ridge is near the Norwood or Amberley line. Does that matter?',
@@ -31,16 +31,16 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a visit for a furnace with nothing on file, for your first fall in the house, or for a two-family where both units should be ready before the tenant cranks the thermostat. A new rattle or squeal, cycles that end early, or a burnt-dust smell that won’t clear after the heat has run a while are reasons too. Skip it for a furnace we serviced in the last year that runs right, or one that has stopped heating, which is Furnace Repair. If we’ve already found a cracked heat exchanger, steer the money to a new furnace. Boilers and heat pumps have separate services. Yearly is our advice.',
+        body: 'Book a visit for a furnace with nothing on file, for your first fall in the house, or for a two-family where both units should be ready before the tenant cranks the thermostat. A new rattle or squeal, cycles that end early, or a burnt-dust smell that won’t clear after the heat has run a while are reasons too. Skip it for a furnace we serviced in the last year that runs right, or one that has stopped heating, which is Furnace Repair. If we’ve already found a cracked heat exchanger, a tune-up won’t change that, so steer the money to a new furnace. Boilers and heat pumps have separate services, and for a furnace, yearly is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Pleasant Ridge',
-        body: 'Pleasant Ridge runs mostly on gas. Gas furnaces get their burners brushed, igniter and flame sensor checked, fitting leak-tested, and heat exchanger and vent inspected. Some homes heat with electricity, a share that also counts heat pumps and baseboard. On an electric furnace we meter the elements and sequencers, inspect the wiring and confirm airflow. Either kind is priced before we start.',
+        body: 'Pleasant Ridge runs mostly on gas, so most visits mean a gas furnace getting its burners brushed, igniter and flame sensor checked, fitting leak-tested, and heat exchanger and vent inspected. Some homes heat with electricity instead, a share that also counts heat pumps and baseboard, and on an electric furnace we meter the elements and sequencers, inspect the wiring and confirm airflow. Either kind is priced before we start.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Book Furnace Maintenance With Us',
     whyParagraph:
-      'Old basements and side-by-side units in two-families are routine for us in Pleasant Ridge. Licensed, insured technicians who pass background checks do the work, prices are approved first, and there are no overtime fees.',
+      'Old basements and side-by-side units in two-families are routine for us in Pleasant Ridge, and the work in them is done by licensed, insured technicians who pass background checks. Prices are approved first, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is a furnace tune-up in Pleasant Ridge?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Height is usually the puzzle in Mason. Census figures show about half its houses were finished between 1990 and 2009, when two-story family rooms were in fashion. A fan that high rides on a long down rod, with its box tied into framing. A covered patio wants a fan built for damp air. Many bedrooms were handed a basic light box and no fan. We inspect that box, admit when a loose screw is the whole story, and quote while the old fixture still hangs.',
+    'Height is usually the puzzle in Mason. Census figures show about half its houses were finished between 1990 and 2009, when two-story family rooms were in fashion, and a fan that high rides on a long down rod, with its box tied into framing. Other spots bring their own needs: a covered patio wants a fan built for damp air, and many bedrooms were handed a basic light box and no fan. We inspect that box, admit when a loose screw is the whole story, and quote while the old fixture still hangs.',
   commonIntro:
     'Off Tylersville Road and Mason-Montgomery Road, four fan complaints top the list in Mason.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Mason',
-        body: 'Great rooms and open kitchens in houses from the 1990s and 2000s need a broad sweep of blade, while a kid’s bedroom does better with something compact. Where the ceiling climbs two stories, a down rod brings the moving air back to head level, and a basement rec room with a low ceiling needs a hugger, or flush mount, that sits tight to the drywall. Anything on a patio has to carry an outdoor rating. A bedroom lit only from overhead can get a fan with a light kit so you aren’t adding a lamp. A higher airflow rating on the carton means more air moved.',
+        body: 'Great rooms and open kitchens in houses from the 1990s and 2000s need a broad sweep of blade, while a kid’s bedroom does better with something compact. Where the ceiling climbs two stories, a down rod brings the moving air back to head level, and a basement rec room with a low ceiling needs a hugger, or flush mount, that sits tight to the drywall. Anything on a patio has to carry an outdoor rating. A bedroom lit only from overhead can get a fan with a light kit so you aren’t adding a lamp. Whatever the room, compare the airflow rating on the carton, since a higher number means more air moved.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Mason',
@@ -48,7 +48,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         q: 'Are fans on vaulted ceilings safe in houses around Mason?',
-        a: 'Yes, when they’re hung properly. A sloped ceiling takes an angled canopy and a down rod long enough for the pitch, and the box must be fixed to framing that can carry the fan at that height. We work from proper staging. The fans that fall or wobble up high were usually screwed into a light box.',
+        a: 'Yes, when they’re hung properly. A sloped ceiling takes an angled canopy and a down rod long enough for the pitch, and the box must be fixed to framing that can carry the fan at that height, which we set from proper staging. The fans that fall or wobble up high were usually screwed into a light box.',
       },
       {
         q: 'What is that grinding or ticking noise from my fan?',

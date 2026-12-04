@@ -27,20 +27,20 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mount Lookout',
-        body: 'Order matters on a 1930s furnace. First the filter, replaced if dusty. Then the blower: motor checked, wheel cleaned, because a dirty wheel starves old ductwork of air. The thermostat is tested by calling for heat and watching the furnace answer. We prove the pressure switch, limit switch and flame sensor each trip, tighten loose wiring, then watch the burners light and read the flame. The heat exchanger gets a crack inspection, and the flue gets followed from the furnace to the chimney, where old masonry hides most problems. A full heating cycle ends it. Any fix gets a price, and only your yes starts it.',
+        body: 'Order matters on a 1930s furnace. The filter comes first and gets replaced if it’s dusty. Then we check the blower motor and clean the wheel, because a dirty wheel starves old ductwork of air. The thermostat is tested by calling for heat and watching the furnace answer. We prove the pressure switch, limit switch and flame sensor each trip, tighten loose wiring, then watch the burners light and read the flame. The heat exchanger gets a crack inspection, and the flue gets followed from the furnace to the chimney, where old masonry hides most problems. A full heating cycle ends the visit. Any fix gets a price, and only your yes starts it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money on a visit when the furnace has no paperwork, when the house changed hands this year, or when a rattle, a squeal or short cycling appears out of nowhere. Same goes for a dusty burning odor still hanging around once the first days of heat are over. Save it when we were out within the last year and the furnace behaves. A furnace that won’t heat at all is a Furnace Repair booking. One we’ve already found cracked inside isn’t worth tuning; put that money toward its replacement. Boiler and heat pump houses belong with those services. Filters and clear registers are yours between visits.',
+        body: 'Spend the money on a visit when the furnace has no paperwork, when the house changed hands this year, or when a rattle, a squeal or short cycling appears out of nowhere, and the same goes for a dusty burning odor still hanging around once the first days of heat are over. Save it when we were out within the last year and the furnace behaves. Some problems call for a different booking altogether: a furnace that won’t heat at all is a Furnace Repair job, and one we’ve already found cracked inside isn’t worth tuning, so put that money toward its replacement. Boiler and heat pump houses belong with those services. Between visits, filters and clear registers are yours to keep up.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mount Lookout',
-        body: 'Gas is what most furnaces burn in Mount Lookout, and on those we go over the burner tray, igniter, flame sensor and the gas fitting, then the heat exchanger and the vent pipe. Electric furnaces are the minority here. Theirs is a different list: heating elements, sequencers, the wiring that feeds them, and enough air moving across them. You see the flat price before we begin on either.',
+        body: 'Gas is what most furnaces burn in Mount Lookout, and on those we go over the burner tray, igniter, flame sensor and the gas fitting, then the heat exchanger and the vent pipe. Electric furnaces are the minority here, and theirs is a different list: heating elements, sequencers, the wiring that feeds them, and enough air moving across them. Whichever one you have, you see the flat price before we begin.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Book Furnace Maintenance With Us',
     whyParagraph:
-      'Most of our fall work in Mount Lookout is under prewar houses with steep basement stairs. Whoever we send holds a license, carries insurance and has cleared a background check and drug test. Family owned since 1993.',
+      'Most of our fall work in Mount Lookout is under prewar houses with steep basement stairs, and whoever we send down them holds a license, carries insurance and has cleared a background check and drug test. We’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does furnace maintenance cost in Mount Lookout?',

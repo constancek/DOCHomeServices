@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'In Newtonsville, ever since the old village core started trading septic tanks for the new county sewer, a fresh tie-in that shoves waste back into a toilet or tub has been one of the emergencies we watch for. Out here in Wayne Township, most houses were framed between the 1960s and the 1990s, and about nine in ten are detached, nearly all lived in by the people who own them. Backup or broken pipe, we stop it first and hand you a flat figure to approve before the repair.',
+    'Out here in Wayne Township, most houses in Newtonsville were framed between the 1960s and the 1990s, and about nine in ten are detached, nearly all lived in by the people who own them. Ever since the old village core started trading septic tanks for the new county sewer, a fresh tie-in that shoves waste back into a toilet or tub has been one of the emergencies we watch for. Whether it’s a backup or a broken pipe, we stop it first and hand you a flat figure to approve before the repair.',
   emergencyParagraph:
-    'Sewage fanning out where youngsters play, or water gushing above a finished room, does more harm each hour. NOAA normals tally about 100 freezing nights a year around Cincinnati, and a line in the outer wall of a country house can split on any of them. Most homes here have a plumber by day’s end, Sundays too.',
+    'Sewage fanning out where youngsters play, or water gushing above a finished room, does more harm with each hour it runs. Freezing is the other risk out here: NOAA normals tally about 100 freezing nights a year around Cincinnati, and a line in the outer wall of a country house can split on any of them. For calls like these, most homes here have a plumber by day’s end, Sundays too.',
   commonIntro:
     'In and around the old village, these four are what bring our trucks out to Wayne Township most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Newtonsville',
-        body: 'Find the main shutoff, often near the heater or wherever the supply pipe enters the house, and close it. Give every toilet and drain that is backing up a rest, and keep youngsters and pets out of any sewage. Carry belongings away from the water and stay clear of damp outlets. If you smell gas or heating oil, leave and call the gas utility or 911 from outside. We stay on the phone with you.',
+        body: 'Start by closing the main shutoff, which is often near the heater or wherever the supply pipe enters the house. With the water off, give every toilet and drain that is backing up a rest so nothing more comes up, and keep youngsters and pets out of any sewage. Carry belongings away from the water, but stay clear of damp outlets while you do it. If you smell gas or heating oil, leave the house and call the gas utility or 911 from outside. We stay on the phone with you through all of it.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Call Us for Emergency Plumbing',

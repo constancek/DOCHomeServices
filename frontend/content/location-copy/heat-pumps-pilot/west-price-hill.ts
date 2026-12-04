@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'Gas heats most of West Price Hill, so a heat pump on this hillside usually shares the job with a gas furnace that steps in on the bitter nights. By Census figures, 69.5% of homes burn gas for heat and 27.7% use electricity, the latter lumping electric furnaces and baseboard in with heat pumps. Owners and renters are roughly even here, in housing that runs from pre-war houses to postwar homes and two-family buildings. We pin the failure to one half of the system and give you the price first.',
   emergencyParagraph:
-    'NOAA normals at CVG put the typical January low around 23F. When a West Price Hill heat pump and its backup both fail on a night like that, babies, older family members and anyone ill are at the most risk. We fix both halves of a dual fuel system, mostly the same day, weekends included.',
+    'NOAA normals at CVG put the typical January low around 23F. When a heat pump in West Price Hill and its backup both fail on a night like that, the house has nothing left to heat it, and babies, older family members and anyone ill are at the most risk. We fix both halves of a dual fuel system, mostly the same day, weekends included.',
   commonIntro:
     'West Price Hill heat pump calls come from owners and landlords alike, mostly in older gas-heated houses where the heat pump was added later. The four we see most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Do I need a permit to replace a heat pump in West Price Hill?',
-      a: 'Yes. West Price Hill is inside Cincinnati, and the Department of Buildings & Inspections requires a mechanical permit to install or replace air conditioning equipment, which includes a heat pump. We get it before the old unit comes out. Repairs to your existing unit are quoted while we’re there.',
+      a: 'Yes. West Price Hill is inside Cincinnati, and the Department of Buildings & Inspections requires a mechanical permit to install or replace air conditioning equipment, which includes a heat pump. We get it before the old unit comes out. If you would rather keep the existing unit running, we quote that repair while we’re there.',
     },
     {
       q: 'I own a two-family in West Price Hill. Can you fix the heat pump for one unit without disturbing the other?',
@@ -37,7 +37,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in West Price Hill?',
-        body: 'Decide by the heat pump’s condition, not the house’s age. A pre-war West Price Hill house may carry a heat pump installed a few years back, and a bad defrost control or outdoor fan motor on it is a repair. When the compressor fails, or refrigerant needs adding again and again, we price a replacement next to the repair. In a dual fuel house, the gas bill gives it away: if the furnace runs through mild weather, the heat pump has likely stopped heating. Financing is available if you replace.',
+        body: 'Decide by the heat pump’s condition, not the house’s age. A pre-war house in West Price Hill may carry a heat pump installed a few years back, and a bad defrost control or outdoor fan motor on it is a repair. When the compressor fails, or refrigerant needs adding again and again, we price a replacement next to the repair, and financing is available if you replace. In a dual fuel house, the gas bill gives a failing heat pump away: if the furnace runs through mild weather, the heat pump has likely stopped heating.',
       },
     ],
     whyTitle: 'Why West Price Hill Homeowners and Landlords Call Us',

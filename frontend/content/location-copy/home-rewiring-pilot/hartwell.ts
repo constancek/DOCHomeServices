@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was platted beside a railroad depot in 1868, and its median house went up in 1949 by Census figures. One home in three is older than 1940, so a fair number may still hide knob-and-tube or cloth-sheathed cable that never had a ground wire. Close to two in three homes are rented. We start by metering each circuit, admit it when the wiring is in decent shape, and give you a written scope and a fixed price before a single wall is cut.',
+    'Hartwell was platted beside a railroad depot in 1868, and its median house went up in 1949 by Census figures. One home in three is older than 1940, so a fair number may still hide knob-and-tube or cloth-sheathed cable that never had a ground wire. Close to two in three homes are rented, so our findings often go to a landlord. We start by metering each circuit, admit it when the wiring is in decent shape, and give you a written scope and a fixed price before a single wall is cut.',
   commonIntro:
     'In the older houses, doubles and apartment buildings around Hartwell, tired wiring usually gives itself away with one of these:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Hartwell',
-        body: 'New grounded cable is the headline. It ends the shock risk that comes with ungrounded wiring, and it replaces insulation that crumbles once it gets old. Wiring faults rank among the leading reasons houses catch fire, and overloaded lines in an old double are a classic way it happens. More circuits mean nothing runs hot when the window units, laundry and kitchen all draw at once. Owners come away with wiring that meets current code, a calmer electrical system, capacity for modern heating and cooling, bigger appliances and smart thermostats, and a stronger listing at resale.',
+        body: 'New grounded cable is the headline, because it ends the shock risk that comes with ungrounded wiring and replaces insulation that crumbles once it gets old. Fire is the bigger worry, since wiring faults rank among the leading reasons houses catch fire, and overloaded lines in an old double are a classic way it happens. Rewiring answers that with more circuits, so nothing runs hot when the window units, laundry and kitchen all draw at once. Owners come away with wiring that meets current code and a calmer electrical system, with capacity for modern heating and cooling, bigger appliances and smart thermostats, plus a stronger listing at resale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Hartwell',
-        body: 'Readings, not the year on the cornerstone, settle the scope. Small jobs look like a couple of tired lines, one apartment or bedroom, a kitchen begging for appliance circuits, or ungrounded plugs traded for grounded ones. If knob-and-tube or cloth cable snakes through the entire building, a second price for doing everything lands next to the small one, bundling new breakers, evenly shared load and a larger panel if the old one has no slots left. First, hit reset on any GFCI in a kitchen, bath, basement or outside wall, because one tripped device can black out several. A fuse box over solid wiring may only need swapping itself.',
+        body: 'Readings, not the year on the cornerstone, settle the scope. Small jobs look like a couple of tired lines, one apartment or bedroom, a kitchen begging for appliance circuits, or ungrounded plugs traded for grounded ones. If knob-and-tube or cloth cable snakes through the entire building, a second price for doing everything lands next to the small one, bundling new breakers, evenly shared load and a larger panel if the old one has no slots left. Before either price, a couple of simple checks can shrink the job. Hit reset on any GFCI in a kitchen, bath, basement or outside wall, because one tripped device can black out several, and if a fuse box sits over solid wiring, the box may only need swapping itself.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Hartwell',
-        body: 'Tenants and owners usually keep living there. We agree which rooms come first, give warning before each outage, and the paperwork lists any plaster we’ll open. Because Hartwell sits inside Cincinnati, the electrical permit is reviewed and inspected by Inspection Bureau, Inc. (IBI). We pull it and stay until the inspector signs off. Tenants hear about outages ahead of time through the owner.',
+        body: 'Tenants and owners usually keep living there through the job. We agree which rooms come first, the paperwork lists any plaster we’ll open, and tenants hear about each outage ahead of time through the owner. Because Hartwell sits inside Cincinnati, the electrical permit is reviewed and inspected by Inspection Bureau, Inc. (IBI), so we pull it and stay until the inspector signs off.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Hartwell Choose Us for Home Rewiring',

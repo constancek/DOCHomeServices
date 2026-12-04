@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'West Price Hill sits on the hillsides above the Ohio valley, and the call we get most there is a basement floor drain or main in an older detached house. Over a third of homes date to 1939 or earlier, and nearly half went up between 1940 and 1969, so cast-iron stacks and aging laterals are the norm. Half the households rent, often in two-family houses where both units share one main. We find the plug, and the owner okays the price before we clear it.',
   emergencyParagraph:
-    'Sewage seeping up through a basement floor drain can make small children ill, along with anyone with a weakened immune system. It works deeper into drywall every hour, so hold off on flushing. MSD asks for backups to be reported within 48 hours, and most of ours on the west side are cleared that same day, weekends too.',
+    'Sewage seeping up through a basement floor drain can make small children ill, along with anyone with a weakened immune system, and it works deeper into the drywall with every hour it sits. Hold off on flushing so you don’t add to it. MSD asks for backups to be reported within 48 hours, and most of the ones we handle on the west side are cleared that same day, weekends too.',
   commonIntro:
     'Older houses and two-families on the slopes of West Price Hill tend to show drain trouble the same few ways.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in West Price Hill',
-        body: 'Every job begins with an assessment, and an older main usually gets a camera so we can see where the clog sits and what caused it. A snake takes care of a clog in one spot. Hydro jetting, high-pressure water that scrubs the pipe walls, handles grease, decades of crust and repeat clogs in the main. If a clog keeps returning, the camera reveals whether roots or a cracked, sagging length of lateral is behind it, and that kind of damage is a repair. Afterward we test each drain and leave simple tips and an optional yearly cleaning.',
+        body: 'Every job begins with an assessment, and an older main usually gets a camera so we can see where the clog sits and what caused it. The tool follows from that. A snake takes care of a clog in one spot. Hydro jetting, high-pressure water that scrubs the pipe walls, handles grease, decades of crust and repeat clogs in the main. If a clog keeps returning, the camera reveals whether roots or a cracked, sagging length of lateral is behind it, and that kind of damage is a repair. Afterward we test each drain and leave simple tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in West Price Hill',

@@ -4,7 +4,7 @@ export const amelia: LocationServiceCopy = {
   localParagraph:
     'Amelia is mostly newer houses. Half the homes here postdate 1995 and more than four in ten went up after 2000, by Census figures, while about six in ten heat with electricity. What those panels lack is spare capacity once a heat pump, a car charger or a hot tub joins the electric heat. We check the panel, each breaker, the feeder wires and the meter base. A bad breaker gets swapped; a new panel gets a fixed price before the old one is unbolted.',
   emergencyParagraph:
-    'The panel is urgent if it smells burnt, runs warm, hums, sparks or has black marks, or if a breaker won’t hold. Keep your hands off a panel a leak has reached. Shut a breaker only from dry ground, away from heat. Smoke or flame means everyone out and a 911 call. We’re usually there the same day, weekends too.',
+    'Treat the panel as urgent if it smells burnt, runs warm, hums, sparks or has black marks, or if a breaker won’t hold. If a leak has reached it, keep your hands off entirely, and if you need to shut a breaker, do it from dry ground away from any heat. Smoke or flame means everyone out and a 911 call. For everything short of that, we’re usually there the same day, weekends too.',
   commonIntro:
     'Most houses in Amelia are young, so the signs usually point to load rather than age:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Amelia',
-        body: 'For most houses in Amelia, a new panel is about headroom. Electric heat already takes a big share of what the panel can carry, so adding a car charger, a hot tub or a bigger heat pump on the old one invites trips on cold days. A larger panel carries all of it at once. Each breaker gets a clear label, which helps when the person resetting it is a tenant or a babysitter. Apartments get the same benefit in each unit. And buyers’ home inspectors write up crowded or doubled-up panels, so a new one keeps that off the list.',
+        body: 'For most houses in Amelia, a new panel is about headroom. Electric heat already takes a big share of what the panel can carry, so adding a car charger, a hot tub or a bigger heat pump on the old one invites trips on cold days, while a larger panel carries all of it at once. Each breaker gets a clear label, which helps when the person resetting it is a tenant or a babysitter, and apartments get the same benefit in each unit. A new panel also helps at sale time, since buyers’ home inspectors write up crowded or doubled-up panels.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Amelia',
-        body: 'Judge the panel, not the house. Something built after 2000 usually has one specific fault, and we fix that fault, whether it’s a breaker that quit, a terminal that loosened and overheated, or a circuit with a short. We’d only suggest a new panel if every space is taken, if there’s scorching or heat damage, if a fuse box is somehow still running, or if breakers for it can’t be bought. You get both prices and make the call. First, though, reset any tripped breaker and see if it sticks, and check the GFCI outlets in the kitchen, baths, garage and outside.',
+        body: 'Judge the panel, not the house. Before calling, reset any tripped breaker and see if it sticks, and check the GFCI outlets in the kitchen, baths, garage and outside, since a tripped one can pass for a panel problem. Something built after 2000 usually has one specific fault, and we fix that fault, whether it’s a breaker that quit, a terminal that loosened and overheated, or a circuit with a short. We’d only suggest a new panel if every space is taken, if there’s scorching or heat damage, if a fuse box is somehow still running, or if breakers for it can’t be bought. You get both prices and make the call.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Amelia',
-        body: 'Sizing here starts with the electric heat, since it’s often the biggest load in the house, then adds what’s planned, a car charger perhaps or a room over the garage. The old panel’s rating doesn’t count. If the meter base or service line also needs attention, the scope grows, and the quote breaks it out. Duke Energy Ohio handles the disconnect and reconnect. We pull the permit and book the final inspection.',
+        body: 'Sizing here starts with the electric heat, since it’s often the biggest load in the house, then adds what’s planned, a car charger perhaps or a room over the garage; the old panel’s rating doesn’t count. If the meter base or service line also needs attention, the scope grows, and the quote breaks that part out. On the day of the swap, Duke Energy Ohio handles the disconnect and reconnect, while we pull the permit and book the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We see a lot of electric heat and newer panels around Amelia, and we size upgrades for houses and apartment buildings alike. Licensed, insured electricians do the work, each background-checked and drug-tested, at a flat price set first.',
+      'We see a lot of electric heat and newer panels around Amelia, and we size upgrades for houses and apartment buildings alike, based on the load each one actually carries. Licensed, insured electricians do the work, each background-checked and drug-tested, at a flat price set first.',
     sharedFaqs: [
       {
         q: 'How do you price a panel replacement in Amelia?',

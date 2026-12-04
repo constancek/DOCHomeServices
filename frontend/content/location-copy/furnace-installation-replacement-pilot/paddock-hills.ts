@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Furnace work in Paddock Hills runs two ways. The Tudor Revival and Dutch Colonial houses, often pre-1940, keep the furnace in a basement with a chimney flue and ducts planned around an older unit. Apartment buildings, many of them from the 1960s and 1970s, hold 491 of the 723 homes Census figures count here, and 69.3% of homes are rented, so replacements there are the owner’s call. Gas and electric heat split almost evenly. You hear the price before work, and you hear it when a repair will do.',
   emergencyParagraph:
-    'A newborn, a frail parent or a feverish child can’t wait out 23F in January. If you smell gas, leave without using switches or the pilot and ring the gas company. If the CO alarm goes off, get out first. A cracked heat exchanger keeps it off. Stock permitting, most calls get same-day replacement, weekends included, or we explain options.',
+    'A newborn, a frail parent or a feverish child can’t wait out 23F in January, so a dead furnace in Paddock Hills is urgent. Safety still comes first. If you smell gas, leave without using switches or the pilot and ring the gas company, and if the CO alarm goes off, get out first. A cracked heat exchanger keeps the furnace off. Stock permitting, most calls get same-day replacement, weekends included, or we explain options.',
   commonIntro:
     'Around Paddock Road, homeowners and apartment owners usually start talking replacement after one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Paddock Hills, and When a Repair Will Do',
-        body: 'We decide by the furnace in front of us. A newer furnace in Paddock Hills with one worn part, a pressure switch or an inducer motor, gets repaired, and we’ll say that before quoting anything bigger. A heat exchanger with a crack is a carbon monoxide hazard, so we shut that furnace down and it stays off until replaced. Replacement also earns its cost when calls keep coming, when the parts are discontinued, or when a bedroom stays cold despite everything. Some owners plan ahead and replace in the fall. Both prices come to you, and you decide.',
+        body: 'We decide by the furnace in front of us. A newer furnace in Paddock Hills with one worn part, a pressure switch or an inducer motor, gets repaired, and we’ll say that before quoting anything bigger. A heat exchanger with a crack is a carbon monoxide hazard, so we shut that furnace down and it stays off until replaced. Replacement also earns its cost when calls keep coming, when the parts are discontinued, or when a bedroom stays cold despite everything, and owners who see those signs building sometimes plan ahead and replace in the fall. Either way, both prices come to you, and you decide.',
       },
       {
         title: 'Choosing the Right New Furnace in Paddock Hills',
-        body: 'Sizing a furnace for a Dutch Colonial on Paddock Road is a different exercise from sizing one for a third-floor apartment, so each gets its own heat-loss math against a Cincinnati winter. The old cabinet’s sticker plays no part. Go too big and the burner lights, quits and lights again, and some rooms never even out. Gas and electric each heat about half of Paddock Hills, and the new furnace keeps whichever fuel the home has. Radiator houses are boiler jobs, because ducts would have to be added. A condensing furnace vents PVC through a side wall and needs a drain. Permit and haul-away included.',
+        body: 'Sizing a furnace for a Dutch Colonial on Paddock Road is a different exercise from sizing one for a third-floor apartment, so each gets its own heat-loss math against a Cincinnati winter, and the old cabinet’s sticker plays no part. Go too big and the burner lights, quits and lights again, and some rooms never even out. Gas and electric each heat about half of Paddock Hills, and the new furnace keeps whichever fuel the home has, while radiator houses are boiler jobs, because ducts would have to be added. If a condensing furnace is the pick, it vents PVC through a side wall and needs a drain. The permit and haul-away are included in the price.',
       },
       {
         title: 'Financing a New Furnace in Paddock Hills',
-        body: 'Owners in Paddock Hills can finance a new furnace. The credit decision is instant on approval, and paying early costs nothing extra. You sign the flat-rate price before anyone starts, so the number doesn’t move. A landlord replacing furnaces across several apartments can put them all through the same financing, which keeps tenants warm without waiting on next quarter’s budget.',
+        body: 'Owners in Paddock Hills can finance a new furnace, with an instant credit decision on approval and nothing extra for paying early. Since you sign the flat-rate price before anyone starts, the amount you finance is a number that doesn’t move. A landlord replacing furnaces across several apartments can put them all through the same financing, which keeps tenants warm without waiting on next quarter’s budget.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Furnace Installation',
@@ -50,7 +50,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'When should a furnace in Paddock Hills be repaired rather than replaced?',
-        a: 'When the furnace is young and a single piece quit, the inducer or a control board, a repair wins. A cracked exchanger, a no-heat call every winter, a part the maker dropped, or bedrooms that stay cool through every fix all favor a new one. One visit, both numbers.',
+        a: 'When the furnace is young and a single piece quit, such as the inducer or a control board, a repair wins. A cracked exchanger, a no-heat call every winter, a part the maker dropped, or bedrooms that stay cool through every fix all favor a new one. You don’t have to guess between them, because one visit gets you both numbers.',
       },
       {
         q: 'Do you offer same-day furnace replacement in Paddock Hills?',

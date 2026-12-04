@@ -35,7 +35,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Lawrenceburg',
-        body: 'We map the draw over separate circuits, so nothing pops a breaker or overloads an exterior receptacle. GFCI guards every outdoor run, and all plugs are weather-rated. When a GFCI trips with each rain shower, leave it off and give us a ring. Our crew returns for repairs while the lights are up, and the January removal is reserved during that first booking.',
+        body: 'We map the draw over separate circuits, so nothing pops a breaker or overloads an exterior receptacle, and GFCI guards every outdoor run, with all plugs weather-rated. If a GFCI still trips with each rain shower, leave it off and give us a ring, because our crew returns for repairs while the lights are up. The January removal is reserved during that first booking, so taking the display down is settled from the start.',
       },
     ],
     whyTitle: 'Why Homeowners in Lawrenceburg Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'Why use a pro for holiday lights in Lawrenceburg?',
-        a: 'Your relatives stay off ladders in December. Circuit planning and GFCI coverage are part of the layout from the start. Come January, everything is unclipped and carted away without you arranging it. On a sharp prewar roof, keeping the family on the ground is reason enough.',
+        a: 'Mainly so your relatives stay off ladders in December, and on a sharp prewar roof, keeping the family on the ground is reason enough. Beyond the climbing, circuit planning and GFCI coverage are part of the layout from the start, so the display doesn’t overload the outlets it runs from. Come January, everything is unclipped and carted away without you arranging it.',
       },
     ],
   },

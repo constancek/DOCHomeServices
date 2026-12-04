@@ -37,7 +37,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Fairfield',
-        body: 'A cable only bores a hole through a fat plug or a root wad. The coating stays on the walls, the roots stay in the joints, and the line chokes again on about the same timeline. Owners and landlords in Fairfield who book the same snaking job over and over are paying for a guess. A camera pass ends the guessing and shows the real cause.',
+        body: 'A cable only bores a hole through a fat plug or a root wad. The coating stays on the walls and the roots stay in the joints, so the line chokes again on about the same timeline as before. Owners and landlords in Fairfield who book the same snaking job over and over are paying for a guess each time. A camera pass ends the guessing by showing the real cause, which is where the repair should be aimed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right away when sewage backs up in Fairfield?',
-        a: 'Herd kids and pets away and shut off every faucet, flush and appliance that drains into the line. Should the level still be climbing and the main valve be reachable with dry feet, turn it. Tenants ought to ring the manager straight away. Our plumbers generally reach Fairfield that same day.',
+        a: 'Herd kids and pets away from the backup, then shut off every faucet, flush and appliance that drains into the line so nothing adds to it. Should the level still be climbing and the main valve be reachable with dry feet, turn it. Tenants ought to ring the manager straight away. Our plumbers generally reach Fairfield that same day.',
       },
       {
         q: 'How is the price worked out for sewer backup repair in Fairfield?',

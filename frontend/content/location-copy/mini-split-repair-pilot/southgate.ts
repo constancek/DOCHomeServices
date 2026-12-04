@@ -4,7 +4,7 @@ export const southgate: LocationServiceCopy = {
   localParagraph:
     'In Southgate, ductless work comes in two kinds. Census figures date 28.9% of homes to before 1940, and in those houses a head usually went into a room the old heating never served, with the condenser bracketed to the siding or wedged beside the driveway. Another 41 percent of units sit in apartment buildings, where the owner or management company handles the call. Either way, our technician reads the code, finds the fault and quotes it before touching a tool.',
   emergencyParagraph:
-    'In Southgate, plenty of rooms rely on a mini-split for winter heat, and NOAA normals put January lows near 23F. Losing that head overnight is hard on infants, elderly parents and anyone sick. If water runs into the apartment underneath or a breaker refuses to hold, kill the power. A technician reaches most calls the same day, weekends counted.',
+    'In Southgate, plenty of rooms rely on a mini-split for winter heat, and NOAA normals put January lows near 23F, so losing that head overnight is hard on infants, elderly parents and anyone sick. If water is running into the apartment underneath or a breaker refuses to hold, kill the power to the unit before you call. A technician reaches most calls the same day, weekends counted, so the room doesn’t sit cold for long.',
   commonIntro:
     'Around Southgate, the calls we take divide between retrofits in prewar houses and systems in apartment buildings. These four make up most of them.',
   localFaqs: [
@@ -38,7 +38,7 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Tenants in Southgate Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Old Campbell County houses and apartment buildings make up a lot of our ductless work, heating as well as cooling. Licensed, insured technicians arrive the same day on most calls, and you agree to the flat price first.',
+      'Old Campbell County houses and apartment buildings make up a lot of our ductless work, heating as well as cooling. When one of those systems quits, licensed, insured technicians arrive the same day on most calls, and you agree to the flat price first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to fix a mini-split in Southgate?',

@@ -12,7 +12,7 @@ export const madisonville: LocationServiceCopy = {
     },
     {
       q: 'I’m a landlord in Madisonville. Can you light the walks for my tenants?',
-      a: 'Yes. The landlord or manager is the one to book it, and they decide what goes in the yard. Ohio’s ORC 5321.04 (A)(4) says landlords must keep the electrical fixtures they supply in good and safe working order. Leases aren’t our department, but a lit walk and doorway help every tenant getting home after dark.',
+      a: 'Yes. The landlord or manager is the one to book it, and they decide what goes in the yard. Once the lights are in, they become fixtures the landlord supplies, and Ohio’s ORC 5321.04 (A)(4) says landlords must keep the electrical fixtures they supply in good and safe working order. Leases aren’t our department, but a lit walk and doorway help every tenant getting home after dark.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Madisonville',
-        body: 'Fixtures and wire length set the price in Madisonville. Most homes run on a 12-volt transformer, which we leave with room to grow, plug into a GFCI outlet and mount above the drifts. Wire goes in burial-rated and sized to the distance, and every joint is sealed, since twist-on caps rot in wet ground. Inspection Bureau, Inc. (IBI) handles electrical review for the city on line-voltage or a new circuit, and we pull that permit.',
+        body: 'Fixtures and wire length set the price in Madisonville. Most homes run on a 12-volt transformer, which we leave with room to grow, plug into a GFCI outlet and mount above the drifts. Wire goes in burial-rated and sized to the distance, and every joint is sealed, since twist-on caps rot in wet ground. Line-voltage work or a new circuit is a different matter: Inspection Bureau, Inc. (IBI) handles electrical review for the city on those, and we pull that permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Landscape Lighting',
@@ -48,11 +48,11 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Are LED landscape lights a good choice in Madisonville?',
-        a: 'They are. An LED fixture draws so little current that the lights at the end of a long cable stay as bright as the first, which halogen never managed. And you won’t be digging burnt-out bulbs out of the beds every couple of seasons.',
+        a: 'They are. An LED fixture draws so little current that the lights at the far end of a long cable run stay as bright as the first one, something halogen never managed. The bulbs also last far longer than halogen, so you won’t be digging burnt-out ones out of the beds every couple of seasons.',
       },
       {
         q: 'How do you make landscape lighting last through winters in Madisonville?',
-        a: 'We start with sealed connections and direct-burial cable, then mount a transformer with spare capacity where snow won’t drift over it. With about 100 nights a year at or below freezing (NOAA), an indoor connector used underground or a loose splice shows up fast.',
+        a: 'We start with sealed connections and direct-burial cable, then mount a transformer with spare capacity where snow won’t drift over it. Those choices matter in Madisonville, which sees about 100 nights a year at or below freezing (NOAA), and with that many freezes an indoor connector used underground or a loose splice shows up fast.',
       },
     ],
   },

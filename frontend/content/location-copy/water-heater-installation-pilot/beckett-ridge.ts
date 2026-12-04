@@ -4,7 +4,7 @@ export const beckettRidge: LocationServiceCopy = {
   localParagraph:
     'Beckett Ridge began in the 1970s, but Census figures show 59.5% of homes were built from 1980 to 1999, so many original tanks have already been replaced once. A new water heater usually goes in a basement, garage or utility closet with decent access. About 1 in 4 units are townhomes or condos, where the heater often sits in a closet and a leak can reach a neighbor. If yours only needs a thermocouple or element, we’ll repair it. Replacement gets a fixed figure you approve first.',
   emergencyParagraph:
-    'A leak at the tank calls for the cold supply shutoff over it, then the gas cock or breaker. A gas odor calls for leaving, switches and pilot untouched, and ringing the gas company outdoors. A carbon monoxide alarm calls for everyone out. A newborn or elderly parent at home can’t wait; most tanks get swapped same day, weekends too.',
+    'If the tank is leaking, close the cold supply shutoff over it, then the gas cock or breaker. If you smell gas, leave without touching switches or the pilot and ring the gas company from outdoors, and if a carbon monoxide alarm sounds, get everyone out. With a newborn or elderly parent at home, a dead heater can’t wait, and most tanks get swapped same day, weekends too.',
   commonIntro:
     'In Beckett Ridge we mostly replace tanks in 1980s and 90s houses and in condo closets. Look for these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Beckett Ridge',
-        body: 'Headcount comes first, then bathrooms, then when the house wants its hot water. The fuel doesn’t change: a gas tank gets a new gas tank after we test the line and inspect the flue, and an electric one gets a matching heater once the breaker and wiring pass. Townhome and condo closets get measured so there’s still room to service the new unit. We pull the permit where one is needed and take the old heater with us. Tankless earns one honest line if your house suits it. And when a sound tank has one bad part, we fix the part.',
+        body: 'We size the heater by headcount first, then bathrooms, then when the house wants its hot water. The fuel stays the same: a gas tank gets a new gas tank after we test the line and inspect the flue, and an electric one gets a matching heater once the breaker and wiring pass. In townhome and condo closets we measure before ordering, so there’s still room to service the new unit once it’s in. We pull the permit where one is needed and take the old heater with us when we leave. If your house suits tankless, it earns one honest line in the conversation. And when a sound tank has only one bad part, we fix the part instead of replacing the heater.',
       },
       {
         title: 'Financing a New Water Heater in Beckett Ridge',

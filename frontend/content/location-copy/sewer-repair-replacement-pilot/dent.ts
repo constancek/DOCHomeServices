@@ -4,7 +4,7 @@ export const dent: LocationServiceCopy = {
   localParagraph:
     'In Dent, much sewer trouble turns up in pipe that is barely middle-aged. By Census count, half the homes are newer than 1995, and over four in ten went up in 2000 or later, so laterals are more often plastic and fail where the bedding settled or a joint went in crooked. Roughly one home in four is an apartment in a building of five units or more, where a single outlet may serve many kitchens. You review the camera video and approve a written flat price before excavation.',
   emergencyParagraph:
-    'When a lateral breaks, raw waste surfaces at the lowest drain, and in an apartment building every unit tied to that pipe can feel it. Keep babies, and anyone with a fragile immune system, well away, and pause showers, laundry and flushing. In Dent, most sewer calls bring a plumber out the same day, Saturdays and Sundays included.',
+    'When a lateral breaks, raw waste surfaces at the lowest drain, and in an apartment building every unit tied to that pipe can feel it, since they all empty through the same line. Keep babies, and anyone with a fragile immune system, well away from the spill, and pause showers, laundry and flushing so no more water pushes up through it. In Dent, most sewer calls bring a plumber out the same day, Saturdays and Sundays included.',
   commonIntro:
     'In Dent, young plastic laterals and older clay ones fail for different reasons, yet both tend to give these four signs.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Dent',
-        body: 'In Dent, settling and installation faults turn up often, because so much of the housing is recent. Trench soil can compact after a lateral is buried, leaving a belly where water stands and paper and fat collect. A joint never seated true can slide apart, and roots creep into the gap until the pipe cracks. The older houses here can face different trouble, rusting cast iron and root-split clay. A lateral that has lost its bedding can cave in. Since every fault takes its own fix, filming the pipe comes first.',
+        body: 'In Dent, settling and installation faults turn up often, because so much of the housing is recent. Trench soil can compact after a lateral is buried, leaving a belly where water stands and paper and fat collect, and a lateral that has lost its bedding can eventually cave in. A joint never seated true can slide apart, and roots creep into the gap until the pipe cracks. The older houses here can face different trouble, rusting cast iron and root-split clay. Since every fault takes its own fix, filming the pipe comes first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Dent',
@@ -37,7 +37,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Dent',
-        body: 'Have the lateral filmed before buying in Dent, whether the home is new or not, and again whenever a backup comes back. Owners of the older houses here are wise to repeat it every couple of years. For new homes and renovations, we lay a new line in quality pipe, built to code. Periodic cleanouts scour grease and soap film and keep any lateral moving freely.',
+        body: 'Have the lateral filmed before buying in Dent, whether the home is new or not, and again whenever a backup comes back, since a returning clog points to something inside the pipe. Owners of the older houses here are wise to repeat the camera check every couple of years. When the film shows a line past saving, and for new homes and renovations, we lay a new line in quality pipe, built to code. Between those checks, periodic cleanouts scour grease and soap film and keep any lateral moving freely.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dent Choose Us for Sewer Repair',

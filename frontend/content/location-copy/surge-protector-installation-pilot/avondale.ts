@@ -31,11 +31,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Avondale',
-        body: 'Most renters here are better off with a few quality plug-in strips, and that’s what we tell them. In a managed complex, take electrical complaints to management. The panel device is for owners, and it pays off in a building with central air, gas or electric furnaces, appliances with control boards and lots of connected equipment. Strips still go on the TVs and computers. First, in a pre-war building, flicker and repeated trips more often mean a loose neutral or a worn panel than a surge, and we sort that out before quoting protection. An old strip that took one big hit may be done.',
+        body: 'Most renters here are better off with a few quality plug-in strips, and that’s what we tell them. In a managed complex, take electrical complaints to management. The panel device is for owners, and it pays off in a building with central air, gas or electric furnaces, appliances with control boards and lots of connected equipment, with strips still going on the TVs and computers. Before quoting protection in a pre-war building, though, we check whether the problem is a surge at all, because flicker and repeated trips there more often mean a loose neutral or a worn panel, and we sort that out first. An old strip that took one big hit may be done.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Avondale',
-        body: 'Each protector needs a free position and a short, direct connection inside its panel. Where a panel is crowded or failing, replacing it comes first, which our Electrical Panel Replacement page explains, and the owner chooses. We install to code and to the manufacturer’s instructions. In the City of Cincinnati, electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of both.',
+        body: 'Each protector needs a free position and a short, direct connection inside its panel, so where a panel is crowded or failing, replacing it comes first, which our Electrical Panel Replacement page explains, and the owner chooses. We install to code and to the manufacturer’s instructions. In the City of Cincinnati, electrical permits are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we take care of both.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Avondale Choose Us for Surge Protection',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Can a landlord’s maintenance person install a whole-home surge protector?',
-        a: 'It belongs with a licensed electrician. The device connects inside a live panel, and in older buildings that panel may hide worn parts. Short, tight leads in the right position are what make it work. We install to code and test each one before closing the panel.',
+        a: 'It belongs with a licensed electrician. The device connects inside a live panel, and in older buildings that panel may hide worn parts. Placement matters too, since short, tight leads in the right position are what make the protector work. We install to code and test each one before closing the panel.',
       },
     ],
   },

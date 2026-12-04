@@ -52,7 +52,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'What goes into the cost of repiping in Western Hills?',
-        a: 'House size, the number of fixtures that need new feeds and your pick of material. A phone quote would be a guess, so we don’t give one. After the walkthrough you get an itemized price, and nothing starts until you approve it. Financing is available.',
+        a: 'The cost comes down to house size, the number of fixtures that need new feeds and your pick of material. Because those vary so much from house to house, a phone quote would be a guess, so we don’t give one. After the walkthrough you get an itemized price, nothing starts until you approve it, and financing is available.',
       },
     ],
   },

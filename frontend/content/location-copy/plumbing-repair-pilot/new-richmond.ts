@@ -4,7 +4,7 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'Along the river in New Richmond, the plumbing calls we get are mostly about what sits at the end of the pipes, such as a toilet tank that sighs and refills, a kitchen faucet with a sticky handle or a washer valve weeping onto the laundry floor. The Census Bureau dates the typical house to 1986, with a third of them finished in 2000 or later, so fittings and hookups outnumber worn-out plumbing. You hear the cause and a fixed figure, and you say yes before anything is opened.',
   emergencyParagraph:
-    'If a toilet spills over or a supply hose lets go, water finds the room underneath and the soaked patch grows hour by hour. Shut the house valve, and keep grandparents away from the slick floor. Once nights dip below freezing, a line inside an outside wall can split. Most get fixed the day you call, Saturdays and Sundays too.',
+    'If a toilet spills over or a supply hose lets go, water finds the room underneath and the soaked patch grows hour by hour, so shut the house valve and keep grandparents away from the slick floor. Freezing nights bring their own risk, since a line inside an outside wall can split once temperatures dip that low. Most get fixed the day you call, Saturdays and Sundays too.',
   commonIntro:
     'Owners along the river and up the hill in New Richmond usually phone us about one of these four:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in New Richmond',
-        body: 'Hidden water does its damage quietly. A dishwasher connection seeping under the cabinet can soften the subfloor for a whole season, and a toilet that cycles all night can run through tens of thousands of gallons before the bill gives it away. We track the source behind drywall, above a bathroom ceiling or down in the basement where there is one, then mend it. After the Ohio climbs, look over the valves and hookups in a basement that took water before anything is switched back on. Caught early, a drip never gets the chance to grow mold.',
+        body: 'Hidden water does its damage quietly. A dishwasher connection seeping under the cabinet can soften the subfloor for a whole season, and a toilet that cycles all night can run through tens of thousands of gallons before the bill gives it away. We track the source behind drywall, above a bathroom ceiling or down in the basement where there is one, then mend it. Rising river water brings its own risk, so after the Ohio climbs, look over the valves and hookups in a basement that took water before anything is switched back on. Whatever the source, a drip caught early never gets the chance to grow mold.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in New Richmond',
@@ -50,7 +50,7 @@ export const newRichmond: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing jobs count as repair work in New Richmond?',
-        a: 'Tanks that refill on their own, sinks, tub and shower trim, sagging pressure, sluggish drains, leaks you can’t see and the connections behind dishwashers and washers all fall under it. In the newer houses here, loose fittings and appliance lines fill most of the calendar. A sewer line belongs to another service.',
+        a: 'Tanks that refill on their own, sinks, tub and shower trim, sagging pressure, sluggish drains, leaks you can’t see and the connections behind dishwashers and washers all fall under it. In the newer houses here, loose fittings and appliance lines fill most of the calendar. Trouble in the sewer line itself is handled as a separate service rather than repair work.',
       },
       {
         q: 'How do you set the price of a plumbing repair in New Richmond?',

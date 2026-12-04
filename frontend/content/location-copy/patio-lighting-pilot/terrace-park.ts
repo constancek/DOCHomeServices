@@ -27,15 +27,15 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Terrace Park',
-        body: 'Screened and roofed porches take damp-rated gear, typically a ceiling fixture plus sconces flanking each door. Open terraces need wet-rated fixtures, and lights mounted on the house wall usually beat anything set into old stone. Hanging lanterns or café strands above a dining table look at home in these yards, always clipped to a tensioned steel messenger for strain relief. Small step lights help where a terrace drops toward the lawn, and soft accent light on a nearby tree or bed rounds it out. When a terrace outlet goes dead, push its GFCI reset button, check the breaker, and inspect the strand for a cracked socket.',
+        body: 'Screened and roofed porches take damp-rated gear, typically a ceiling fixture plus sconces flanking each door. Open terraces need wet-rated fixtures, and lights mounted on the house wall usually beat anything set into old stone. Hanging lanterns or café strands above a dining table look at home in these yards, always clipped to a tensioned steel messenger for strain relief. Small step lights help where a terrace drops toward the lawn, and soft accent light on a nearby tree or bed rounds it out. Once the lights are in, a dead terrace outlet is usually simple to sort out: push its GFCI reset button, check the breaker, and inspect the strand for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Terrace Park',
-        body: 'Everything begins with how your household uses porch and terrace. A dining table or grill receives bright, useful light, the chairs get something lower, and steps plus edges are lit so nobody misjudges a drop. Aim for a warm place to sit at night that suits both house and garden. We review the space alongside you, suggest fixtures and positions, wire outdoor-rated hardware to code and test brightness after dark. Terrace light blends easily with garden lighting farther out. Most patio installs are done in a single day.',
+        body: 'Everything begins with how your household uses porch and terrace. A dining table or grill receives bright, useful light, the chairs get something lower, and steps plus edges are lit so nobody misjudges a drop, with the aim of a warm place to sit at night that suits both house and garden. Terrace light also blends easily with garden lighting farther out. We review the space alongside you, suggest fixtures and positions, wire outdoor-rated hardware to code and test brightness after dark. Most patio installs are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Terrace Park',
-        body: 'Lacking an outlet near the seating, we bring new wiring out through a soffit, the porch ceiling or beneath a strip of turf, and that price reaches you first. A wall switch inside the kitchen door is an easy extra. GFCI covers each circuit and splices are sealed in weatherproof boxes. NOAA’s January low near 23°F is exactly what tape fails against. We pull the permit where one is needed.',
+        body: 'Lacking an outlet near the seating, we bring new wiring out through a soffit, the porch ceiling or beneath a strip of turf, and that price reaches you first. While the cable is going in, a wall switch inside the kitchen door is an easy extra. Every circuit gets GFCI protection, and splices are sealed in weatherproof boxes, because NOAA’s January low near 23°F is exactly the kind of cold that tape fails against. Where the job needs a permit, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Patio Lighting',

@@ -31,7 +31,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It pays to book if nobody knows when the AC was last serviced, the house is newly yours, water has appeared by the basement unit, the drain has backed up or a noise is new. It doesn’t pay for a system we looked at within twelve months that still runs well. Once cooling has quit or the copper has iced, the job belongs to AC Repair, and a system we’ve said needs replacing deserves the money more than a tune-up does. Window units never need us. Between visits, keep a clean filter in, the condenser clear, the vents open and the thermostat batteries fresh. Once a year is plenty.',
+        body: 'It pays to book if nobody knows when the AC was last serviced, the house is newly yours, water has appeared by the basement unit, the drain has backed up or a noise is new, since each of those leaves a question only a look inside can answer. It doesn’t pay for a system we looked at within twelve months that still runs well. Once cooling has quit or the copper has iced, the job belongs to AC Repair, and a system we’ve said needs replacing deserves the money more than a tune-up does. Window units never need us. Between visits, keep a clean filter in, the condenser clear, the vents open and the thermostat batteries fresh, and once a year is plenty for the tune-up itself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Millville',
@@ -40,7 +40,7 @@ export const millville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Millville Book AC Maintenance With Us',
     whyParagraph:
-      'Millville is small, and most of what we service is central air retrofitted into older houses with basements. Licensed, insured technicians who pass background checks and drug tests, and a flat price that you approve before we begin.',
+      'Millville is small, and most of what we service is central air retrofitted into older houses with basements. The technicians who do that work are licensed and insured and pass background checks and drug tests, and you approve a flat price before we begin.',
     sharedFaqs: [
       {
         q: 'How much is an AC tune-up in Millville?',
@@ -52,7 +52,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'What can I safely do for my AC between visits?',
-        a: 'Put in a clean filter when the old one turns grey, keep mulch, leaves and weeds off the condenser, leave the supply registers and return grille open and change the thermostat batteries. Panels, wiring and refrigerant lines stay with a technician, since that’s where a homeowner can get hurt or start a leak.',
+        a: 'Put in a clean filter when the old one turns gray, keep mulch, leaves and weeds off the condenser, leave the supply registers and return grille open and change the thermostat batteries. Panels, wiring and refrigerant lines stay with a technician, since that’s where a homeowner can get hurt or start a leak.',
       },
     ],
   },

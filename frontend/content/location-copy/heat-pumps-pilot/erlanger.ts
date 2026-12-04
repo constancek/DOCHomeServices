@@ -29,7 +29,7 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Erlanger owners can rule out a few things in ten minutes. A thermostat left on cool or off needs to go to heat. A gray filter chokes airflow; change it. Walk to the panel: the condenser and the air handler have separate breakers, and one can trip alone. Shovel snow off the condenser. A puff of vapor while the fan rests briefly is defrost doing its job. Warm again? Then no visit is needed. Ice that keeps thickening, or an emergency heat light that won’t go out, means call. Smell gas near the backup furnace? Leave the house and phone the gas company outside.',
+        body: 'Owners in Erlanger can rule out a few things in ten minutes. A thermostat left on cool or off needs to go to heat, and a gray filter chokes airflow, so change it. Then walk to the panel, because the condenser and the air handler have separate breakers and one can trip alone. Shovel any snow off the condenser. A puff of vapor while the fan rests briefly is defrost doing its job, and if the house warms up again, no visit is needed. Ice that keeps thickening, or an emergency heat light that won’t go out, means call. If you smell gas near the backup furnace, leave the house and phone the gas company from outside.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Erlanger?',
@@ -46,11 +46,11 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'When should I replace my Erlanger heat pump instead of repairing it?',
-        a: 'When the compressor has failed or the same refrigerant leak returns on a unit that’s already getting on in years. If one part failed and the rest is healthy, repair it. The install date on the unit’s label tells you more than the house’s age. We price both.',
+        a: 'When the compressor has failed or the same refrigerant leak returns on a unit that’s already getting on in years. If one part failed and the rest is healthy, repair it. To judge which side of that line you’re on, the install date on the unit’s label tells you more than the house’s age, and we price both options so you can compare.',
       },
       {
         q: 'Why does my Erlanger heat pump blow cool air in winter?',
-        a: 'Most Erlanger homes heat with gas, so people expect furnace-hot air. A heat pump puts out milder warmth, and that is how it is built. Cold air at the vents with a frozen or motionless condenser is a different story; book a visit. On a dual fuel setup, a furnace that never lights is also broken.',
+        a: 'Most Erlanger homes heat with gas, so people expect furnace-hot air. A heat pump puts out milder warmth, and that is how it is built, so gentler air at the vents is normal. Cold air at the vents with a frozen or motionless condenser is a different story, and that calls for a visit. On a dual fuel setup, a furnace that never lights is also broken.',
       },
     ],
   },

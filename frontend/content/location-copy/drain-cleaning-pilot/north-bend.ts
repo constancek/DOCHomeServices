@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'Where the Ohio bends north, most drain calls in North Bend are kitchen and bathroom stoppages in fairly young houses. Census figures put the median home at 1991, with a third built in 2000 or later. More than a quarter predates 1940, bringing cast-iron drains and laterals roots can enter. Roughly one home in six is an attached townhouse, where a shared line lets a neighbor’s clog slow your sink. You approve a flat price before the cable comes off the truck.',
   emergencyParagraph:
-    'Wastewater coming up into a basement or tub carries germs that hit infants, small children and people with weakened immunity hardest. It also keeps working into drywall, baseboards and flooring until it’s cleaned up. Skip flushing, showers and the dishwasher for now. Our plumbers clear most backups that same day, and Saturday or Sunday calls are no exception.',
+    'Wastewater coming up into a basement or tub carries germs that hit infants, small children and people with weakened immunity hardest, and it keeps working into drywall, baseboards and flooring until it’s cleaned up. Skip flushing, showers and the dishwasher for now so you don’t add to it. Our plumbers clear most backups that same day, and Saturday or Sunday calls are no exception.',
   commonIntro:
     'From Taylor Avenue to the townhouse rows and newer streets on the hills, these are the drain warnings we hear most in North Bend.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in North Bend',
-        body: 'Since much of the village went up in the last few decades, the kitchen sink leads our list, with cooking fat, food scraps and disposal slurry clinging to the run under the counter. Showers and vanities collect hair glued together by soap, and toilets snag on wipes. Lift out the strainer, pull the hair and give the plunger a real effort. The pre-war houses add the main sewer line, which carries every fixture and causes the nastiest backups. When three or four drains slow together, that main is the culprit, and a full cleaning restores flow and stops the odor.',
+        body: 'Since much of the village went up in the last few decades, the kitchen sink leads our list, with cooking fat, food scraps and disposal slurry clinging to the run under the counter. Showers and vanities collect hair glued together by soap, and toilets snag on wipes. For any of those, lift out the strainer, pull the hair and give the plunger a real effort before calling. The pre-war houses add a bigger suspect, the main sewer line, which carries every fixture and causes the nastiest backups. When three or four drains slow together, that main is the culprit, and a full cleaning restores flow and stops the odor.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in North Bend',
-        body: 'Every job starts with working out the cause. A repeat clog or a lazy main gets a camera, so we see the problem and how far along the pipe it lies. A cable machine opens one stubborn tub or toilet. Hydro jetting, which shoots high-pressure water around the pipe wall, flushes out grease, sludge and buildup from mains and from drains that block again and again. In the oldest homes the video sometimes turns up roots or a dropped joint, a repair we describe straight. We finish by running each drain and leave care tips with an optional yearly cleaning.',
+        body: 'Every job starts with working out the cause. A repeat clog or a lazy main gets a camera, so we see the problem and how far along the pipe it lies, and that picture decides the tool. A cable machine opens one stubborn tub or toilet, while hydro jetting, which shoots high-pressure water around the pipe wall, flushes grease, sludge and buildup out of mains and drains that block again and again. In the oldest homes the video sometimes turns up roots or a dropped joint, a repair we describe straight. We finish by running each drain and leave care tips along with the option of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in North Bend',
-        body: 'Caustic drain openers from a store eat a skinny hole through the clog and leave most of it, so it rebuilds quickly. Whatever settles in the trap keeps corroding the pipe, and cast iron under the pre-war homes takes it worst. They do nothing for roots either. Leave those bottles where they are. Cabling and jetting actually remove the deposit.',
+        body: 'Caustic drain openers from a store eat a skinny hole through the clog and leave most of it, so it rebuilds quickly. Whatever settles in the trap keeps corroding the pipe, and cast iron under the pre-war homes takes it worst, while roots aren’t touched at all. Those bottles are best left on the shelf, because cabling and jetting actually remove the deposit.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Drain Cleaning',

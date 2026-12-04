@@ -8,11 +8,11 @@ export const campWashington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Camp Washington. Who arranges a new ceiling fan?',
-      a: 'Usually it isn’t you. The landlord or the building office approves the fan and books the visit. Under ORC 5321.04 (A)(4), Ohio landlords keep the electrical fixtures they supply, a fan they put up included, in good and safe working order. Our job is the fan, not the lease. A remote battery you can change yourself.',
+      a: 'Usually it isn’t you. The landlord or the building office approves the fan and books the visit, because under ORC 5321.04 (A)(4), Ohio landlords keep the electrical fixtures they supply, a fan they put up included, in good and safe working order. We handle the fan itself once they call, and the lease sits outside our work. A remote battery, though, you can change yourself.',
     },
     {
       q: 'Can you hang a fan in a loft apartment in Camp Washington?',
-      a: 'Yes, with management’s okay. Loft ceilings in the old factory buildings run tall, with beams, pipe and duct overhead, so we look for solid framing where a box can be anchored for a fan before pricing anything. Expect a down rod and scaffold. The manager sees the price before we start.',
+      a: 'Yes, with management’s okay. Loft ceilings in the old factory buildings run tall, with beams, pipe and duct overhead, so before pricing anything we look for solid framing where a box can be anchored for a fan. At that height, expect a down rod and scaffold. The manager sees the price before we start.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Camp Washington',
-        body: 'Bedrooms in the prewar two-families here tend to be narrow, and an oversized fan just crowds them, so match the fan to the room. The Oesterlein lofts go the other way, wide open and tall, where a down rod drops the blades to head height and a longer sweep with more airflow reaches the far wall. Low back bedrooms suit a flush mount. A room lit by a lone ceiling fixture is a good spot for a fan carrying its own light. Covered stoops call for a weather-rated model. Many of these rooms never had a fan, so we often start from a plain light.',
+        body: 'Bedrooms in the prewar two-families here tend to be narrow, and an oversized fan just crowds them, so match the fan to the room. The Oesterlein lofts go the other way, wide open and tall, where a down rod drops the blades to head height and a longer sweep with more airflow reaches the far wall. Low back bedrooms suit a flush mount instead, and a room lit by a lone ceiling fixture is a good spot for a fan carrying its own light. Outside, covered stoops call for a weather-rated model. Many of these rooms never had a fan at all, so we often start from a plain light.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Camp Washington',
-        body: 'Start with the cheap fixes. Tighten every blade screw and the bracket under the canopy, and if the fan keeps rocking, clip on its balancing kit weights. A dead fan is sometimes nothing more than a pull chain left on off or a wall switch someone knocked down. Tenants may change the remote battery or move the direction slider, and should hand everything else to the landlord. Hire a licensed electrician once the box isn’t built to carry a fan, new wire or a new switch is involved, the ceiling is lofty, or the motor hums, smells hot or makes lights flutter. Recessed Lighting is something we install too.',
+        body: 'Start with the cheap fixes. Tighten every blade screw and the bracket under the canopy, and if the fan keeps rocking, clip on its balancing kit weights. A dead fan is sometimes nothing more than a pull chain left on off or a wall switch someone knocked down. Tenants may change the remote battery or move the direction slider, and should hand everything else to the landlord. Hire a licensed electrician once the box isn’t built to carry a fan, new wire or a new switch is involved, the ceiling is lofty, or the motor hums, smells hot or makes lights flutter. If the room needs more light as well, Recessed Lighting is something we install too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Camp Washington',
-        body: 'In Camp Washington, prewar houses lose heat through old sash and doors, and whatever warmth is left drifts up under the plaster. Come winter, flip the motor to reverse and keep it on low. That slow draft rolls the warm air off the ceiling and down the walls, which evens the room and gives the furnace or electric heat a little less work. A fan that’s anchored and balanced is safe all year.',
+        body: 'In Camp Washington, prewar houses lose heat through old sash and doors, and whatever warmth is left drifts up under the plaster. Come winter, flip the motor to reverse and keep it on low. That slow draft rolls the warm air off the ceiling and down the walls, which evens the room and gives the furnace or electric heat a little less work. Running it through the cold months is no worry, since a fan that’s anchored and balanced is safe all year.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Camp Washington Choose Us for Ceiling Fans',

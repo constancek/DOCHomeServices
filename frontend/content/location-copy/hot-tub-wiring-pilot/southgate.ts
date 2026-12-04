@@ -40,7 +40,7 @@ export const southgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Water and a heavy load share a small space in any spa, so our licensed electricians handle it as safety work. They read the panel, then wire the ground-fault circuit, cutoff and bonding to code for a price agreed first.',
+      'Water and a heavy electrical load share a small space in any spa, so our licensed electricians treat the job as safety work. They read the panel first to see what it can carry, then wire the ground-fault circuit, cutoff and bonding to code, all for a price you agree to before they start.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of hot tub wiring in Southgate?',

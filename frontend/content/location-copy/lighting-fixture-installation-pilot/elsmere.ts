@@ -35,7 +35,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Elsmere',
-        body: 'Fixtures in stores now are nearly all built for LED bulbs, which keep a room bright on less power, hardly heat up and seldom burn out. A kitchen getting new cabinets works best with one ceiling light for the room and pendants over the counter. Centre a dining fixture over the table, give a family room both ceiling and accent light, and add a second fixture or sconces so the far end of a long hall isn’t left dark.',
+        body: 'Fixtures in stores now are nearly all built for LED bulbs, which keep a room bright on less power, hardly heat up and seldom burn out, so the real choice is placement. A kitchen getting new cabinets works best with one ceiling light for the room and pendants over the counter. In a dining room, center the fixture over the table; a family room wants both ceiling and accent light; and a long hall needs a second fixture or sconces so the far end isn’t left dark.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'How long does a light fixture install take in Elsmere?',
-        a: 'Most jobs are one visit, paced by how many fixtures and connections there are. A dome swapped on a good box goes fast. Extra hallway lights or a first ceiling light in a room take longer, since cable and a switch have to go in.',
+        a: 'Most jobs take one visit, and the pace depends on how many fixtures and connections there are. A dome swapped onto a good box goes fast. Extra hallway lights or a first ceiling light in a room take longer, since cable and a switch have to go in before the fixture does.',
       },
       {
         q: 'Is it worth switching to LED light fixtures in Elsmere?',

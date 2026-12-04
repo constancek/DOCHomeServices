@@ -31,7 +31,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mount Carmel',
-        body: 'Before recommending anything, our plumber walks every supply run in the house. Galvanized from end to end, leaks that keep recurring or heavy rust on exposed pipe point to replacing it all as the better value over time. A house partly redone by an earlier owner may need only its leftover galvanized replaced, and a single bad run gets a targeted repair. Planning an addition or a new kitchen opens walls anyway, so repipe then. You see the estimate in writing first, and nothing starts until you approve it.',
+        body: 'Before recommending anything, our plumber walks every supply run in the house. Galvanized from end to end, leaks that keep recurring or heavy rust on exposed pipe point to replacing it all as the better value over time. A house partly redone by an earlier owner may need only its leftover galvanized replaced, and a single bad run gets a targeted repair. Planning an addition or a new kitchen opens walls anyway, so that is the moment to repipe. You see the estimate in writing first, and nothing starts until you approve it.',
       },
       {
         title: 'Living at Home During a Repipe in Mount Carmel',

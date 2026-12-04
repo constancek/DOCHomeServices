@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Kitchens around Mount Lookout Square get remodelled often, and the ceiling fixture left behind rarely matches the new cabinets. Replacing it, or trading it for pendants, depends on the box overhead, whether a ground runs to it and whether the new light lands somewhere the old wire never went. Of 1,454 homes Census counts at the neighborhood’s core, 740 predate 1940 and about three in four are owner-occupied houses. Plaster, shallow boxes and ungrounded cable come with that age. We look first and quote second.',
+    'Kitchens around Mount Lookout Square get remodeled often, and the ceiling fixture left behind rarely matches the new cabinets. Of 1,454 homes Census counts at the neighborhood’s core, 740 predate 1940 and about three in four are owner-occupied houses, and plaster, shallow boxes and ungrounded cable come with that age. So replacing the old fixture, or trading it for pendants, depends on the box overhead, whether a ground runs to it and whether the new light lands somewhere the old wire never went. We look at all three first and quote second.',
   commonIntro:
     'Light fixture work in Mount Lookout usually starts with one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Mount Lookout. Can I change the dining room light?',
-      a: 'That needs your landlord’s go-ahead, and the owner or a manager makes the booking. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for the electrical fixtures that come with the house staying safe and working. Sorting lease terms isn’t our line; hanging the light is. Bulbs are fine to replace on your own.',
+      a: 'That needs your landlord’s go-ahead, and the owner or a manager makes the booking. Ohio’s ORC 5321.04 (A)(4) leaves landlords responsible for the electrical fixtures that come with the house staying safe and working. Bulbs are fine to replace on your own, but the fixture is the owner’s decision: sorting lease terms isn’t our line, while hanging the light is.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mount Lookout',
-        body: 'A new look for a remodelled room often starts overhead. If the current light has simply quit, test the cheap fixes before anything else, meaning a new bulb, the wall switch, the breaker, and whether any dimmer is LED-rated. Once the old fixture is off, we check the box, the cloth-wrapped conductors common in pre-1940 houses, and whether a ground exists, which matters because half the houses here are that old. Whatever misses code gets corrected, then the new fixture is fastened, connected and tried on its switch while you watch.',
+        body: 'A new look for a remodeled room often starts overhead. If the current light has simply quit, test the cheap fixes before anything else, meaning a new bulb, the wall switch, the breaker, and whether any dimmer is LED-rated. Once the old fixture is off, we check the box, the cloth-wrapped conductors common in pre-1940 houses, and whether a ground exists, which matters because half the houses here are that old. Whatever misses code gets corrected, then the new fixture is fastened, connected and tried on its switch while you watch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mount Lookout',
-        body: 'Pendants, chandeliers and big drum shades all pull on one point in the ceiling, so the box there has to be rated to carry that particular fixture, and anything with a fan needs a fan-listed box. Many ceilings in Mount Lookout still run ungrounded cable, which we resolve before some fixtures go up. A light in a new spot, such as an island that never had power overhead, means new cable, a switch where you’ll want it, and a permit in most places here. For Cincinnati addresses, Inspection Bureau, Inc. (IBI) does the electrical inspection, and we file.',
+        body: 'Pendants, chandeliers and big drum shades all pull on one point in the ceiling, so the box there has to be rated to carry that particular fixture, and anything with a fan needs a fan-listed box. What feeds that box matters as well, since many ceilings in Mount Lookout still run ungrounded cable, which we resolve before some fixtures go up. A light in a new spot, such as an island that never had power overhead, means new cable, a switch where you’ll want it, and a permit in most places here. For Cincinnati addresses, Inspection Bureau, Inc. (IBI) does the electrical inspection, and we file.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mount Lookout',
-        body: 'LED bulbs now fit almost every fixture, giving even light on little electricity, running cool and lasting a long time. After a kitchen remodel in Mount Lookout, a ceiling fixture plus pendants over the island lights both the stove and the homework at the counter. Hang the dining chandelier for the table, and pair a ceiling light with lamps or sconces in the living room so it isn’t lit from one point.',
+        body: 'LED bulbs now fit almost every fixture, giving even light on little electricity, running cool and lasting a long time, which leaves you free to plan each room around how it’s used. After a kitchen remodel in Mount Lookout, a ceiling fixture plus pendants over the island lights both the stove and the homework at the counter. In the dining room, hang the chandelier for the table, and in the living room pair a ceiling light with lamps or sconces so the space isn’t lit from one point.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in Mount Lookout Choose Us for Light Fixtures',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the typical house in Fairfax at 1942, and nearly half the village was built before 1940. Almost nine in ten homes stand alone on their own lot. Breaker boxes from that era tend to be small or packed tight, so only the panel can answer where a surge device gets mounted. Many of these houses have since gained central air. We open the panel before quoting, say so plainly when a few good strips would do, and fix the price ahead of the job.',
+    'Census figures put the typical house in Fairfax at 1942, and nearly half the village was built before 1940. Almost nine in ten homes stand alone on their own lot, and many of these houses have since gained central air, which runs on electronics worth protecting. Breaker boxes from that era tend to be small or packed tight, so only the panel can answer where a surge device gets mounted. We open the panel before quoting, say so plainly when a few good strips would do, and fix the price ahead of the job.',
   commonIntro:
     'Older houses in Fairfax that took on central air, newer furnaces and sump pumps over the decades usually warn their owners like this.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Fairfax',
-        body: 'A surge device needs free room in the box and a spot near where the service lands. Boxes from the 1940s often have neither, which is why we look first. When the panel is crowded or failing, Electrical Panel Replacement comes ahead of the surge work, if you want it. The install follows code and the maker’s instructions. We confirm with the village what it needs, then take out any required permit and book the inspection.',
+        body: 'A surge device needs free room in the box and a spot near where the service lands, and boxes from the 1940s often have neither, which is why we look first. When the panel is crowded or failing, Electrical Panel Replacement comes ahead of the surge work, if you want it. Either way, the install follows code and the maker’s instructions, and we confirm with the village what it needs before taking out any required permit and booking the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Surge Protection',
     whyParagraph:
-      'Our electricians are licensed, and they look inside the breaker box before suggesting a thing. They’ll be straight about what a panel unit stops and what slips past it. The install meets code, at a price you’ve already agreed.',
+      'Our electricians are licensed, and they look inside the breaker box before suggesting a thing, so they can be straight about what a panel unit stops and what slips past it. The install then meets code, at a price you’ve already agreed.',
     sharedFaqs: [
       {
         q: 'How do you settle the price of surge protection in Fairfax?',

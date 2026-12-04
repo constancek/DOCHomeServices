@@ -27,7 +27,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in CUF',
-        body: 'In CUF the flush happens one of two ways: a hose from a basement tank to the floor drain, or a hose run from a closet unit to the nearest drain or bucket. Either way, we rinse until the grit stops. That grit is mineral matter released as water heats, and it crusts under the burner or elements, which is the popping tenants report. We pull the anode, the rod that rusts so the steel doesn’t, and quote one if it’s gone. The relief valve gets lifted and its pipe followed. Gas: flame, pilot, vent, gas line. Electric: elements, thermostats, pan, supply connections. Approval first.',
+        body: 'In CUF the flush happens one of two ways: a hose from a basement tank to the floor drain, or a hose run from a closet unit to the nearest drain or bucket. Either way, we rinse until the grit stops. That grit is mineral matter released as water heats, and it crusts under the burner or elements, which is the popping tenants report. Next we pull the anode, the rod that rusts so the steel doesn’t, and quote a new one if it’s gone. The relief valve gets lifted and its pipe followed to where it ends. On a gas unit we check the flame, pilot, vent and gas line, and on an electric one the elements, thermostats, pan and supply connections. Any repair waits for approval first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -44,7 +44,7 @@ export const cuf: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to maintain water heaters in rentals in CUF?',
-        a: 'Each heater is a flat rate, quoted and approved before we start. Tank or tankless, gas or electric, and access set it. A basement tank at the bottom of a steep hillside stair takes longer than a closet unit. Multiple units come as one combined quote.',
+        a: 'Each heater is a flat rate, quoted and approved before we start. The figure depends on tank or tankless, gas or electric, and on access, since a basement tank at the bottom of a steep hillside stair takes longer than a closet unit. When you have multiple units, they come as one combined quote.',
       },
       {
         q: 'How often should rental water heaters get serviced?',
@@ -52,7 +52,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'Can I flush the heaters at my rentals myself?',
-        a: 'A handy owner can draw off some water from the drain valve, and that’s fine. We’d rather take on an old drain valve that might weep once opened, especially over a tenant’s ceiling, plus the gas burner and the relief valve test.',
+        a: 'Yes, a handy owner can draw off some water from the drain valve, and that’s fine between visits. We’d rather take on the parts that carry more risk: an old drain valve that might weep once opened, especially over a tenant’s ceiling, plus the gas burner and the relief valve test.',
       },
     ],
   },

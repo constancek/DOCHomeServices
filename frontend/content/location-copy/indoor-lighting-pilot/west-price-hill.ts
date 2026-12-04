@@ -27,7 +27,7 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in West Price Hill',
-        body: 'Begin where the family actually spends its evenings. In most homes on this hill, that means a kitchen that wants light aimed down at the counter rather than a dome behind the cook, and a front room that settles down once a wall sconce or lamp circuit joins the ceiling light. Hallways and stairways need light bright enough to see each tread on the climb. Bedrooms and baths deserve fixtures in keeping with the house’s era, and a basement doubling as a den or shop deserves light out to its corners. For a dead light, try a new bulb, then the breaker.',
+        body: 'Begin where the family actually spends its evenings. In most homes on this hill, that means a kitchen that wants light aimed down at the counter rather than a dome behind the cook, and a front room that settles down once a wall sconce or lamp circuit joins the ceiling light. Hallways and stairways need light bright enough to see each tread on the climb. Bedrooms and baths deserve fixtures in keeping with the house’s era, and a basement doubling as a den or shop deserves light out to its corners. If an existing light has simply gone dead, try a new bulb first, then the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in West Price Hill',

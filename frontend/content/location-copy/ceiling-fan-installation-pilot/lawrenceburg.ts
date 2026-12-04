@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'In Lawrenceburg, ceilings come in two ages. Census figures put about a third of homes at 2000 or newer, and more than a third of units are in apartment buildings. Newer units often bring tall living rooms and patios. Roughly one in six houses predate 1940, with plaster ceilings and a box hung for a glass globe. Either way the box gets tested before a fan goes up. If rebalancing will do, you’ll hear it, and you’ll have the price before the old fixture comes off.',
+    'In Lawrenceburg, ceilings come in two ages. Census figures put about a third of homes at 2000 or newer, and more than a third of units are in apartment buildings; those newer homes often bring tall living rooms and patios. At the other end, roughly one in six houses predate 1940, with plaster ceilings and a box hung for a glass globe. In either kind the box gets tested before a fan goes up. If rebalancing will do, you’ll hear it, and you’ll have the price before the old fixture comes off.',
   commonIntro:
     'In Lawrenceburg, our fan calls split between plaster-ceiling houses and newer apartment buildings.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Lawrenceburg',
-        body: 'Turn the fan off at the wall, take a screwdriver to each blade arm and the mounting bracket, and if a wobble survives that, the adhesive weights in the balancing kit go on the low blade. A remote that stopped answering usually needs a battery. Make sure the chain and the wall switch aren’t fighting each other, and move the reversing switch twice a year. We take the job when the box isn’t fan-rated, wiring or a switch is new, the ceiling is out of reach, or the motor hums, smells hot or flickers the lights. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Before booking a fan repair in Lawrenceburg, a few checks are worth a try. Turn the fan off at the wall, take a screwdriver to each blade arm and the mounting bracket, and if a wobble survives that, the adhesive weights in the balancing kit go on the low blade. A remote that stopped answering usually needs a battery, and if the fan still ignores you, make sure the chain and the wall switch aren’t fighting each other. Move the reversing switch twice a year as the seasons turn. We take the job when the box isn’t fan-rated, wiring or a switch is new, the ceiling is out of reach, or the motor hums, smells hot or flickers the lights, and Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Lawrenceburg',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Most of Fairfield was built between 1960 and 1999, and Census figures put the median home at 1978, so the typical job is lifting a tired unit off a pad that has sat in the side yard for decades and setting a new one. Over half the homes heat with electricity, so heat pumps are common. Apartments make up about a quarter of the housing, and there the owner signs off. Expect a written figure before we start, and an honest word if a part would do.',
+    'Most of Fairfield was built between 1960 and 1999, and Census figures put the median home at 1978, so the typical job is lifting a tired unit off a pad that has sat in the side yard for decades and setting a new one. Over half the homes heat with electricity, so heat pumps are common. Apartments make up about a quarter of the housing, and in those the owner signs off on the replacement rather than the tenant. Whoever approves it can expect a written figure before we start, and an honest word if a part would do.',
   emergencyParagraph:
-    'The National Weather Service puts the normal July high at 86F. A house without cooling at that temperature tells on older parents, babies and anyone sick first. Water raining from a ceiling below the air handler means switch everything off. When we carry the matching unit, the replacement usually happens that day, Saturday or Sunday included.',
+    'The National Weather Service puts the normal July high at 86F, and a house without cooling at that temperature tells on older parents, babies and anyone sick first. If water is raining from a ceiling below the air handler, switch everything off before anything else. When we carry the matching unit, the replacement usually happens that day, Saturday or Sunday included.',
   commonIntro:
     'Fairfield has a lot of air conditioners and heat pumps installed when its subdivisions were new, and these are the signs one has run its course:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Fairfield, and When a Repair Will Do',
-        body: 'Look at the unit rather than the year on the deed. Say the system is fairly recent and one piece gave out, maybe the start capacitor, the condenser fan, a burned contactor or a flare nut weeping refrigerant. That’s a repair, and we’ll price it as one. Pricing a replacement makes sense after a compressor failure, a big leak inside the coil, a third or fourth call in two summers, or once the maker stops supplying parts. Same goes for a split-level whose bedrooms upstairs stay warm whatever we fix. Some families here replace in March or April on purpose. You see both prices together.',
+        body: 'Look at the unit rather than the year on the deed. Say the system is fairly recent and one piece gave out, maybe the start capacitor, the condenser fan, a burned contactor or a flare nut weeping refrigerant; that’s a repair, and we’ll price it as one. Pricing a replacement makes sense after a compressor failure, a big leak inside the coil, a third or fourth call in two summers, or once the maker stops supplying parts. The same goes for a split-level whose bedrooms upstairs stay warm whatever we fix. Some families here replace in March or April on purpose, ahead of the cooling season. Either way, you see both prices together.',
       },
       {
         title: 'Choosing the Right New AC in Fairfield',
@@ -37,7 +37,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Fairfield',
-        body: 'Few people budget for a heat pump dying in July, so we offer financing on new equipment. The credit answer arrives the moment you’re approved, and nothing is charged for paying the loan off ahead of schedule. The flat price is fixed while the old unit still sits on its pad, which means the new one goes in now. Landlords with a complex to re-equip can fold several apartments into one agreement and move through it building by building.',
+        body: 'Few people budget for a heat pump dying in July, so we offer financing on new equipment. The credit answer arrives the moment you’re approved, and nothing is charged for paying the loan off ahead of schedule. Because the flat price is fixed while the old unit still sits on its pad, you aren’t left waiting on numbers, and the new one can go in now. Landlords with a complex to re-equip can fold several apartments into one agreement and move through it building by building, with the whole job under one set of terms.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for AC Installation',

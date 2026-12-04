@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Ranch houses from the 1950s through the 1970s make up most of Groesbeck, with apartment buildings and newer homes mixed in. The Census median for a home here is 1970. In houses of that age the indoor coil rides on the furnace and the condenser sits on a slab, so the checkup centers on the coil, the drain and the electrical parts. Renters occupy roughly a third of homes, and their landlords schedule. A flat price is fixed in advance, and if your AC needs nothing, we say so.',
+    'Ranch houses from the 1950s through the 1970s make up most of Groesbeck, with apartment buildings and newer homes mixed in, and the Census median for a home here is 1970. In houses of that age the indoor coil rides on the furnace and the condenser sits on a slab, so the checkup centers on the coil, the drain and the electrical parts. Renters occupy roughly a third of homes, and in those the landlord schedules the visit. Whoever books, a flat price is fixed in advance, and if your AC needs nothing, we say so.',
   commonIntro:
     'Around Groesbeck, owners and landlords calling for a spring visit usually mention one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Groesbeck, a spring visit is money well spent on a system with no service record, a house you’ve just bought, a pan that fills with water, a new rattle, or a room that never cools like the others. Landlords catch problems early by having every unit seen in one round. It’s wasted on an AC serviced last year that runs normally, and on window units. Book AC Repair if cooling has stopped or the lines have frosted. If we’ve already told you replacement is due, keep the money for a new system. Filters and a clear condenser are jobs you can handle.',
+        body: 'In Groesbeck, a spring visit is money well spent on a system with no service record, a house you’ve just bought, a pan that fills with water, a new rattle, or a room that never cools like the others, and landlords catch problems early by having every unit seen in one round. It’s wasted on an AC serviced last year that runs normally, and on window units. If cooling has stopped or the lines have frosted, book AC Repair instead. If we’ve already told you replacement is due, keep the money for a new system. Between visits, changing filters and keeping the condenser clear are jobs you can handle.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Groesbeck',

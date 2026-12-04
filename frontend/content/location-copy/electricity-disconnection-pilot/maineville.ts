@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Newer houses lose service too, and in Maineville that tends to follow storm or vehicle damage, a socket that cooked itself, or a finished basement that flunked inspection. Whatever started it, current cut by your utility comes back once our licensed electrician has put the homeowner’s gear right and, nearly every time, an inspector has approved it. Census figures place the median home in the village at 2004, so pre-war panels are rare. We test the whole service, then hand over a written figure.',
+    'Newer houses lose service too, and in Maineville that tends to follow storm or vehicle damage, a socket that cooked itself, or a finished basement that flunked inspection. Census figures place the median home in the village at 2004, so pre-war panels are rare and age is seldom the cause. Whatever started it, current cut by your utility comes back once our licensed electrician has put the homeowner’s gear right and, nearly every time, an inspector has approved it. We test the whole service, then hand over a written figure.',
   emergencyParagraph:
-    'Losing the service means a cold or hot house and a sump pump doing nothing, and that grows costlier daily. Give a meter box torn from the siding a wide berth. If a line drops in Maineville, ring 911, then your utility, and keep children and pets indoors. We reach most callers that day, weekends included.',
+    'Losing the service means a cold or hot house and a sump pump doing nothing, and that grows costlier with each day it lasts. Until help arrives, give a meter box torn from the siding a wide berth. If a line drops in Maineville, ring 911, then your utility, and keep children and pets indoors while it is down. Once it is safe, we reach most callers that day, weekends included.',
   commonIntro:
     'Across the subdivisions and apartment buildings of Maineville, most disconnections start with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Maineville',
-        body: 'Once the lights have gone, our electrician starts up at the weatherhead and tracks every piece down to the rod driven beside the foundation, bonding jumpers included, to learn whether a riser, a socket or the panel failed and what permit covers it. Permit and inspection request get filed together, because the inspector’s date governs your wait. Grounding is corrected to current code while everything is open. After approval, the utility receives its paperwork, breakers come back singly, and anything worth watching reaches you on paper.',
+        body: 'Once the lights have gone, our electrician starts up at the weatherhead and tracks every piece down to the rod driven beside the foundation, bonding jumpers included, to learn whether a riser, a socket or the panel failed and what permit covers it. We file the permit and the inspection request together, because the inspector’s date governs your wait, and while everything is open, the grounding is corrected to current code. After approval, the utility receives its paperwork, the breakers come back one at a time, and anything worth watching reaches you on paper.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Maineville',
-        body: 'Fairly new houses here get tagged as well, most often after a storm leaves conductors bare, a socket burns or someone wires an addition with no permit. That tag forbids energising. Raking up debris won’t lift it; curing the fault and passing inspection will. Keep the tag or hanger, which usually spells out the utility’s reason. Should the meter be pulled or locked, leave it, because Ohio treats tampering with utility metering as a crime and current would flow into gear the crew already declined to serve.',
+        body: 'Fairly new houses here get tagged as well, most often after a storm leaves conductors bare, a socket burns or someone wires an addition with no permit. That tag forbids energizing the house, and raking up debris won’t lift it; only curing the fault and passing inspection will. Keep the tag or hanger, since it usually spells out the utility’s reason and shows us where to start. Should the meter be pulled or locked, leave it, because Ohio treats tampering with utility metering as a crime and current would flow into gear the crew already declined to serve.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Maineville',
-        body: 'Even across a village of mostly 2000s houses, one left empty between owners or tenants for months gets extra caution before current returns. A brief inspection often clears it; occasionally the panel must go. You hear which once we’ve looked. Labour, permit and inspection barely shift between a like-for-like refit and a service sized for today, so both options get priced.',
+        body: 'Even across a village of mostly 2000s houses, one left empty between owners or tenants for months gets extra caution before current returns. A brief inspection often clears it, though occasionally the panel must go, and you hear which once we’ve looked. Labor, permit and inspection barely shift between a like-for-like refit and a service sized for today, so both options get priced.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Can I reconnect my own power in Maineville?',
-        a: 'No. Refitting a meter the utility pulled or locked is for its crew alone, and Ohio law makes tampering with one a criminal offence. A fault caused the cutoff too, so bringing power back without our repair would energise gear that remains unsafe.',
+        a: 'No. Refitting a meter the utility pulled or locked is for its crew alone, and Ohio law makes tampering with one a criminal offense. The cutoff also happened because of a fault, so bringing power back without our repair would energize gear that remains unsafe.',
       },
     ],
   },

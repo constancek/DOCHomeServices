@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Cheviot’s sewer laterals are mostly as old as its houses. Census figures put the median house at 1946, nearly half from 1939 or earlier, so expect vitrified clay or cast iron buried long enough for roots to crowd every seam. Detached houses make up roughly six in ten homes, two-family buildings a smaller slice, and renters fill close to half. Our plumber feeds a camera from the cleanout toward the street tap, plays you the recording and writes a flat figure you sign off on before anyone breaks ground.',
+    'Sewer laterals in Cheviot are mostly as old as its houses. Census figures put the median house at 1946, nearly half from 1939 or earlier, so expect vitrified clay or cast iron buried long enough for roots to crowd every seam. Detached houses make up roughly six in ten homes, two-family buildings a smaller slice, and renters fill close to half. Our plumber feeds a camera from the cleanout toward the street tap, plays you the recording and writes a flat figure you sign off on before anyone breaks ground.',
   emergencyParagraph:
     'Once sewage starts spreading across a basement in Cheviot, shut the door on that room and keep toddlers, babies and anyone whose immune system is weak well clear of it. Hold off on flushing, laundry and baths so nothing more drains down. On most sewer calls a plumber pulls up that same day, Saturday and Sunday included.',
   commonIntro:

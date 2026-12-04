@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Along this river strip, a plumbing call can land in a house older than the Depression or one built in the last few decades. Census figures put the typical house here at 1938, with more than half older than 1940, where threaded steel water lines and heavy iron drains are still around. Riverside Drive leans newer, and there the culprit is more often a single fitting. Close to half the households rent. Before any saw touches drywall, you get a fixed written figure to sign off on.',
+    'Along this river strip, a plumbing call can land in a house older than the Depression or one built in the last few decades. Census figures put the typical house here at 1938, with more than half older than 1940, where threaded steel water lines and heavy iron drains are still around. Riverside Drive leans newer, and there the culprit is more often a single fitting. Close to half the households rent, so a landlord or manager is often the one booking. Before any saw touches drywall, whoever books gets a fixed written figure to sign off on.',
   emergencyParagraph:
-    'Once a line splits inside a wall, the flow keeps coming until somebody turns the house valve off. Soaked plaster grows mold, rough on anyone with asthma. In the East End, January nights near 23°F can ice up a pipe on an exterior wall. Burst-pipe calls usually get a plumber that same day, Saturdays and Sundays too.',
+    'Once a line splits inside a wall, the flow keeps coming until somebody turns the house valve off, and the soaked plaster that follows grows mold, which is rough on anyone with asthma. In the East End, January nights near 23°F can ice up a pipe on an exterior wall and start the whole thing. Burst-pipe calls usually get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'Down by the river, from the pre-war rows to the newer riverside houses, a failing pipe tends to give one of these clues:',
   localFaqs: [
     {
       q: 'How can I tell if my older house in the East End has steel water pipe?',
-      a: 'Scratch a pipe near the water meter with a coin. Steel stays a dull grey and a magnet sticks to it, while copper shows a penny-bright line. Many older houses have a mix, with copper patched into a mostly steel system. We map which runs are which on the first visit.',
+      a: 'Scratch a pipe near the water meter with a coin. Steel stays a dull gray and a magnet sticks to it, while copper shows a penny-bright line. Many older houses have a mix, with copper patched into a mostly steel system, so one test rarely tells the whole story. We map which runs are which on the first visit.',
     },
     {
       q: 'Who should I contact about a leak in a rented flat near the river?',
@@ -37,7 +37,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in the East End',
-        body: 'Water rarely drips straight down. It rides along a joist or a pipe and surfaces somewhere unexpected. Acoustic and moisture tools let us hear and read where it’s really escaping, be that a packing nut on a tired valve, a seeping fitting buried in plaster, or a rusted length of pipe down in the cellar. One small opening and one repair follow, and the rest of your plaster stays whole.',
+        body: 'Water rarely drips straight down. It rides along a joist or a pipe and surfaces somewhere unexpected, so the stain on the ceiling is seldom right under the leak. Acoustic and moisture tools let us hear and read where it’s really escaping, be that a packing nut on a tired valve, a seeping fitting buried in plaster, or a rusted length of pipe down in the cellar. Knowing the exact spot means one small opening and one repair, and the rest of your plaster stays whole.',
       },
     ],
     whyTitle: 'Why Owners and Renters in the East End Choose Us for Pipe Repair',

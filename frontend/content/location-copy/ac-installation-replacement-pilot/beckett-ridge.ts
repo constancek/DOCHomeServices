@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was laid out in the 1970s as a planned community around its golf course, and Census figures put the median year built at 1990. That usually means a new condenser drops onto the existing pad and connects to ductwork and a circuit that already suit it. Heating splits close to evenly between gas and electricity, so the replacement is either a coil matched to a gas furnace or a heat pump. If a repair will do, you’ll hear that.',
+    'Beckett Ridge was laid out in the 1970s as a planned community around its golf course, and Census figures put the median year built at 1990. That usually means a new condenser drops onto the existing pad and connects to ductwork and a circuit that already suit it. Heating splits close to evenly between gas and electricity, so the replacement is either a coil matched to a gas furnace or a heat pump. Not every call has to end in new equipment, though, and if a repair will do, you’ll hear that.',
   emergencyParagraph:
-    'Upstairs rooms in a two-story house turn stifling soon after cooling fails, putting infants, older relatives and anyone with asthma at risk. The National Weather Service counts about 21 days a year at 90F or higher. Leave it off if it trips twice or smells hot. Stock allowing, our crew swaps it that day, weekends too.',
+    'Upstairs rooms in a two-story house turn stifling soon after cooling fails, putting infants, older relatives and anyone with asthma at risk, and the National Weather Service counts about 21 days a year at 90F or higher. If the system trips twice or smells hot, leave it off rather than forcing it. Stock allowing, our crew swaps it that day, weekends too, so the upstairs is not left baking.',
   commonIntro:
     'Across the two-story houses, condos and townhomes of Beckett Ridge, the replacement calls usually start like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Beckett Ridge, and When a Repair Will Do',
-        body: 'Plenty of houses here still run the condenser the builder set around 1990, while their neighbors swapped theirs recently, so the serial tag is where we begin. A swollen capacitor or a contactor stuck closed is a cheap fix, and we’ll say the system has more seasons in it. A compressor that has seized, a coil we keep finding low on refrigerant, a fourth service ticket in two summers, a part the maker dropped years ago, or an upstairs that never drops below sticky are reasons to retire it. Spring replacements spare you a midsummer outage. Both figures land on one quote.',
+        body: 'Plenty of houses here still run the condenser the builder set around 1990, while their neighbors swapped theirs recently, so the serial tag is where we begin. A swollen capacitor or a contactor stuck closed is a cheap fix, and we’ll say the system has more seasons in it. A compressor that has seized, a coil we keep finding low on refrigerant, a fourth service ticket in two summers, a part the maker dropped years ago, or an upstairs that never drops below sticky are reasons to retire it. When replacement is the answer, doing it in spring spares you a midsummer outage, and both figures land on one quote so you can weigh the repair against the new system.',
       },
       {
         title: 'Choosing the Right New AC in Beckett Ridge',
@@ -37,12 +37,12 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Beckett Ridge',
-        body: 'A new heat pump or condenser can be financed, and the lender’s answer on credit comes back on the spot. Nothing extra is charged if you clear it early. Since the fixed price is signed before a single line is cut, nobody waits out a sweltering week for the money to line up. It suits one house or an owner replacing equipment in a couple of rental condos.',
+        body: 'A new heat pump or condenser can be financed, and the lender’s answer on credit comes back on the spot, with nothing extra charged if you clear it early. Since the fixed price is signed before a single line is cut, nobody waits out a sweltering week for the money to line up. The same terms suit one house or an owner replacing equipment in a couple of rental condos.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for AC Installation',
     whyParagraph:
-      'Builder-grade systems from the 1980s and 1990s, in houses, condos and townhomes, fill most of our calendar in Beckett Ridge. We’re licensed and insured, family owned since 1993, and the fixed figure we write is what you pay.',
+      'Builder-grade systems from the 1980s and 1990s, in houses, condos and townhomes, fill most of our calendar in Beckett Ridge, so we know those units well. We’re licensed and insured, family owned since 1993, and the fixed figure we write is what you pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace an AC in Beckett Ridge?',

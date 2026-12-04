@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Addyston',
-        body: 'Picture how an evening actually goes in your house. Somebody cooks, somebody reads, a kid does homework and somebody climbs the stairs hauling laundry. Each of those jobs wants different light. Worktops get bright, focused light aimed where hands are busy. A sitting room gets a soft overall glow with an accent picking out a picture or a shelf. Bathrooms want light on your face at the mirror, and bedrooms want something gentler. We sketch all of it together so the rooms feel like one house. Should a light die, swap the bulb, flip its switch and peek at the breaker first.',
+        body: 'Picture how an evening actually goes in your house: somebody cooks, somebody reads, a kid does homework and somebody climbs the stairs hauling laundry, and each of those jobs wants different light. Worktops get bright, focused light aimed where hands are busy, while a sitting room gets a soft overall glow with an accent picking out a picture or a shelf. Bathrooms want light on your face at the mirror, and bedrooms want something gentler. We sketch all of it together so the rooms feel like one house rather than a string of separate fixtures. If one of those lights dies later, swap the bulb, flip its switch and peek at the breaker first, before deciding the fixture itself has failed.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Addyston',
@@ -35,7 +35,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Addyston',
-        body: 'Old incandescent bulbs still glow in plenty of fixtures around Addyston. An LED fixture draws less power for the same job and keeps going far longer, which matters in a kitchen or front room that stays lit after supper. Landlords notice it most in hallways, where a burned-out lamp means another tenant phoning. Fewer replacements also mean less climbing on chairs and less upkeep over time.',
+        body: 'Old incandescent bulbs still glow in plenty of fixtures around Addyston. An LED fixture draws less power for the same job and keeps going far longer, which matters in a kitchen or front room that stays lit after supper. That longer life is what landlords notice most in hallways, where a burned-out lamp means another tenant phoning, and in any house it means less climbing on chairs and less upkeep over time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Indoor Lighting',

@@ -40,7 +40,7 @@ export const covedale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Ceiling Fans',
     whyParagraph:
-      'A fan outweighs a light and keeps moving, so in Covedale, our licensed electricians open the box and test the wiring first. If balancing fixes it, you hear that. Otherwise it goes up to code at a fixed price.',
+      'A fan outweighs a light and keeps moving, so in Covedale, our licensed electricians open the box and test the wiring before anything goes up. If balancing alone fixes a wobble, you hear that. Otherwise the fan goes up to code at a fixed price.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a ceiling fan in Covedale?',

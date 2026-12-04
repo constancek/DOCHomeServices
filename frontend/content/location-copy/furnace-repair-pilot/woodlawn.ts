@@ -4,7 +4,7 @@ export const woodlawn: LocationServiceCopy = {
   localParagraph:
     'Woodlawn heats more with electricity than with gas, 56.4% against 41.7% by Census figures, and much of that electric heat is likely in the village’s apartment buildings. So many of our calls here are electric furnaces with a failed element or a blower that won’t start. The housing is newer than people expect, with a median home built in 1987, so the gas furnaces are mostly modern units where pressure switches and control boards give out. We track down the fault and quote it before we touch anything.',
   emergencyParagraph:
-    'January nights in Woodlawn average a low around 23F, by NOAA normals for CVG. A dead furnace at that temperature is hardest on babies, older relatives and anyone who is sick, and a long outage can freeze pipes in any building. We repair gas and electric furnaces the same day on most calls, weekends included.',
+    'January nights in Woodlawn average a low around 23F, by NOAA normals for CVG, and a furnace that quits at that temperature is hardest on babies, older relatives and anyone who is sick. A long outage can also freeze pipes in any building, so we repair gas and electric furnaces the same day on most calls, weekends included.',
   commonIntro:
     'Two-thirds of Woodlawn households rent, so many heating calls start with a tenant and end with a manager’s approval. These are the problems we see most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Woodlawn?',
-        body: 'Judge the furnace itself, not the building. 31.9% of Woodlawn homes went up in 2000 or later, but a newer building can still have a furnace that has worked hard. Most failures, an element or a pressure switch or an igniter, are repairs. A cracked heat exchanger on a gas furnace is a safety problem first, since it can let carbon monoxide into the home. If a CO alarm sounds, get everyone out, then call. On electric heat, a jump in the Duke Energy bill without colder weather often means elements, or a heat pump’s backup heat, are running more than they should.',
+        body: 'Judge the furnace itself, not the building. In Woodlawn, 31.9% of homes went up in 2000 or later, but a newer building can still have a furnace that has worked hard, and most failures, an element or a pressure switch or an igniter, are repairs. A cracked heat exchanger on a gas furnace is a safety problem first, since it can let carbon monoxide into the home, so if a CO alarm sounds, get everyone out, then call. On electric heat, a jump in the Duke Energy bill without colder weather often means elements, or a heat pump’s backup heat, are running more than they should.',
       },
     ],
     whyTitle: 'Why Woodlawn Residents and Landlords Call Us',

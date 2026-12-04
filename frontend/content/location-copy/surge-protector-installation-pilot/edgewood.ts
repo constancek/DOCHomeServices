@@ -31,11 +31,11 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Edgewood',
-        body: 'Owners who only care about a television and a desktop can stop at good power strips, and we’d sooner say that than talk anyone into a panel device. Things change in a ranch in Edgewood with a heat pump, a kitchen of touchscreen appliances and a garage full of tools, where the panel unit guards it all while strips keep watch over the computer. Pay attention to whether the flicker or tripping follows one particular appliance first, because that usually means a wiring or panel fault for us to find. Any strip that once took a heavy surge may be finished.',
+        body: 'Owners who only care about a television and a desktop can stop at good power strips, and we’d sooner say that than talk anyone into a panel device. Things change in a ranch in Edgewood with a heat pump, a kitchen of touchscreen appliances and a garage full of tools, where the panel unit guards it all while strips keep watch over the computer. Before booking anything, pay attention to whether the flicker or tripping follows one particular appliance, because that usually means a wiring or panel fault for us to find. Any strip that once took a heavy surge may be finished as well.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Edgewood',
-        body: 'Before the device goes anywhere, it needs an unused space and a correct position inside your panel. A full or ageing panel gets an explanation and a separate price first, and going ahead is your call. Our electricians follow code and the maker’s guidelines, then confirm the device is working and tightly connected. Permits and the inspection are ours to arrange wherever one applies in Kenton County.',
+        body: 'Before the device goes anywhere, it needs an unused space and a correct position inside your panel. If the panel is full or aging, we explain why and give a separate price first, and going ahead is your call. Our electricians follow code and the maker’s guidelines, then confirm the device is working and tightly connected. Permits and the inspection are ours to arrange wherever one applies in Kenton County.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of a surge protector for a house in Edgewood?',
-        a: 'Your panel decides it. Once we’ve seen how it’s laid out and where the device can sit, we quote a single fixed figure, and you agree to it before any work begins. Qualifying homeowners can spread the payments through financing.',
+        a: 'Your panel decides it, because its layout and the spot where the device can sit set how much work the install takes. Once we’ve seen both, we quote a single fixed figure, and you agree to it before any work begins. If you’d rather not pay that figure at once, qualifying homeowners can spread the payments through financing.',
       },
       {
         q: 'Can a surge protector at the panel guard all my devices in Edgewood?',

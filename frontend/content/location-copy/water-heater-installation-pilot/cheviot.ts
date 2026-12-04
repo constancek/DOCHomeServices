@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'In Cheviot, a replacement heater usually goes into a basement under a pre-war house or a two-family. Census figures put 44.9% of homes before 1940, so the gas piping, the valves and the flue connector may all be due along with the tank, and the stair down is rarely wide. With 45.8% of homes rented, many calls come from landlords, and the bigger apartment buildings keep a heater in each unit’s closet. If a part would fix it, we say so. Price first, always.',
+    'In Cheviot, a replacement heater usually goes into a basement under a pre-war house or a two-family. Census figures put 44.9% of homes before 1940, so the gas piping, the valves and the flue connector may all be due along with the tank, and the stair down is rarely wide. With 45.8% of homes rented, many calls come from landlords, and the bigger apartment buildings keep a heater in each unit’s closet. Not every call needs a new heater, and if a part would fix it, we say so, with the price first, always.',
   emergencyParagraph:
-    'Water coming out of the tank: close the valve on its cold feed pipe, then cut the heater’s gas or breaker. A gas smell means leaving now, touching no switch or pilot, and phoning Duke Energy from the sidewalk. CO detector sounding: everyone outside. Infants and grandparents feel it most; most new tanks go in the same day, Saturdays too.',
+    'If water is coming out of the tank, close the valve on its cold feed pipe, then cut the heater’s gas or breaker. A gas smell means leaving now, touching no switch or pilot, and phoning Duke Energy from the sidewalk, and a sounding CO detector means everyone goes outside. Infants and grandparents feel the loss of hot water most, so most new tanks go in the same day, Saturdays too.',
   commonIntro:
     'From pre-war basements to closet units in apartment blocks, these are the replacement calls Cheviot sends us:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Cheviot',
-        body: 'Financing is open on a new water heater in Cheviot. The credit decision is instant on approval, and paying the balance early carries no penalty. You approve the flat-rate figure before anything is disconnected, so a heater that dies on a Saturday can be replaced that weekend. Landlords facing several dead tanks at once can finance the lot instead of spacing them out.',
+        body: 'Financing is open on a new water heater in Cheviot, with an instant credit decision on approval and no penalty for paying the balance early. Because you approve the flat-rate figure before anything is disconnected, a heater that dies on a Saturday can be replaced that weekend instead of waiting on paperwork. Landlords facing several dead tanks at once can finance the lot instead of spacing them out.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of a new water heater in Cheviot?',
-        a: 'The style of tank, gas or electric, the venting and how tight the spot is. A third-floor closet and an open basement are priced as different jobs. After a look, we give one flat figure, the owner agrees to it, and only then do we start. There’s no weekend surcharge.',
+        a: 'The cost comes from the style of tank, gas or electric, the venting and how tight the spot is, which is why a third-floor closet and an open basement are priced as different jobs. After a look, we give one flat figure, the owner agrees to it, and only then do we start, with no weekend surcharge on top.',
       },
       {
         q: 'Fix the old water heater or replace it?',
@@ -54,7 +54,7 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         q: 'How big should the new water heater be?',
-        a: 'Start with the people. A single tenant in a one-bedroom needs much less than a two-family with kids on both floors. Then think about when showers, laundry and dishes pile up. That peak, not the old tank, decides what we recommend.',
+        a: 'Start with the people. A single tenant in a one-bedroom needs much less than a two-family with kids on both floors. Then think about when showers, laundry and dishes pile up, because the heater has to cover that busiest stretch of the day. That peak, not the size of the old tank, decides what we recommend.',
       },
     ],
   },

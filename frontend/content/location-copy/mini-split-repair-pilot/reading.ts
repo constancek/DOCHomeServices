@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'In Reading, the ductless unit is usually a fix for one room the gas furnace’s ducts never served well. The median house dates from 1956 and nearly a quarter went up before 1940, per Census figures, so we find heads in attic bedrooms, rear additions and enclosed porches. About four in ten homes are rented, which puts many repair calls with a landlord. Once we know which part failed, you get a flat price to approve, and nothing comes apart before that.',
   emergencyParagraph:
-    'Reading gets about 21 days a year at 90F or above by National Weather Service counts, and an attic bedroom over a dead head becomes an oven. Grandparents and infants can’t sleep through that. When water stains spread on the ceiling, or a breaker refuses to hold, shut the system down. Most calls get a same-day visit, weekends too.',
+    'Reading gets about 21 days a year at 90F or above by National Weather Service counts, and an attic bedroom over a dead head becomes an oven that grandparents and infants can’t sleep through. If water stains spread on the ceiling, or a breaker refuses to hold, shut the system down before calling. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'Mini-splits here mostly cool rooms in mid-century and pre-war houses, plus units in rented doubles and small apartment buildings. These come up again and again:',
   localFaqs: [

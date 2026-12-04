@@ -37,7 +37,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Melbourne',
-        body: 'Our plumber opens the cleanout, lowers the camera in and turns the live picture your way. A rotating blade on a cable clears roots, and a jetter washes out heavier buildup. Next, the camera travels the line once more to prove the pipe past the clog survived. If the pipe has broken, the flat price comes in writing before any ground is disturbed. An old lateral that is cracked but whole can often be lined in place, while a crushed or separated piece is replaced. We show which side of the property line the problem lies on and leave you the recording.',
+        body: 'Our plumber opens the cleanout, lowers the camera in and turns the live picture your way. A rotating blade on a cable clears roots, and a jetter washes out heavier buildup, after which the camera travels the line once more to prove the pipe past the clog survived. If it has broken, the flat price comes in writing before any ground is disturbed. An old lateral that is cracked but whole can often be lined in place, while a crushed or separated piece is replaced. Either way, we show which side of the property line the problem lies on and leave you the recording.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Melbourne',
@@ -54,7 +54,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'How do you price sewer backup repair in Melbourne?',
-        a: 'Two questions settle it, what the camera turns up and whether the line wants clearing or a new piece. Trimming roots from a lateral laid in the 1950s is a lighter job than excavating crushed pipe beneath a driveway. You will not get a phone quote. You approve a flat written figure, and qualifying homeowners can use financing.',
+        a: 'It comes down to what the camera turns up and whether the line wants clearing or a new piece. Trimming roots from a lateral laid in the 1950s is a lighter job than excavating crushed pipe beneath a driveway, which is why we don’t give quotes over the phone. Once we have seen the line, you approve a flat written figure, and qualifying homeowners can use financing.',
       },
       {
         q: 'Will the yard in Melbourne need to be dug up?',

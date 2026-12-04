@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Elmwood Place was laid out in 1875, and its housing has stayed old: Census figures show 62.3% of homes built in 1939 or earlier, with a median of 1938. That puts a lot of radiators in a very small village, about 946 homes on a third of a square mile. Most of them burn gas. Our usual work here is air in the system, lost pressure, and pumps or controls that have worn out, and we price the repair before anything is changed.',
+    'Elmwood Place was laid out in 1875, and its housing has stayed old: Census figures show 62.3% of homes built in 1939 or earlier, with a median of 1938. That puts a lot of radiators in a very small village, about 946 homes on a third of a square mile, and most of the systems feeding them burn gas. Our usual work here is air in the system, lost pressure, and pumps or controls that have worn out, and we price the repair before anything is changed.',
   emergencyParagraph:
-    'NOAA’s normals put January lows around 23F at CVG. In Elmwood Place, where most homes are rented, a boiler that quits on a night like that leaves babies, older relatives and anyone who is ill in a cold house. Pipes to the radiators can be at risk in a cold snap. Most calls get a same-day visit, weekends included.',
+    'NOAA’s normals put January lows around 23F at CVG, and in Elmwood Place, where most homes are rented, a boiler that quits on a night like that leaves babies, older relatives and anyone who is ill in a cold house. The longer it sits off, the more the pipes to the radiators are at risk in a cold snap, and for that reason most calls get a same-day visit, weekends included.',
   commonIntro:
     'Most Elmwood Place boiler calls come from pre-war houses and doubles, many of them rented. The usual problems:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Elmwood Place no-heat calls can wait while you try a few things. Feel along the top of each radiator; a cool upper edge means trapped air, so ease the bleed screw open with a radiator key and shut it at the first dribble of water. Read the dial on the boiler, and if a hot water system has dropped, add water at the fill valve. Thermostat in heating mode, service switch flipped on. If warmth returns, keep your money. Persistent pressure loss, puddles, knocking pipes, a lockout code or a yellow burner flame are ours. If a CO alarm sounds, get out first.',
+        body: 'Plenty of no-heat calls in Elmwood Place can wait while you try a few things. Feel along the top of each radiator; a cool upper edge means trapped air, so ease the bleed screw open with a radiator key and shut it at the first dribble of water. Then read the dial on the boiler, and if a hot water system has dropped, add water at the fill valve. Make sure the thermostat is in heating mode and the service switch is flipped on. If warmth returns, keep your money. Persistent pressure loss, puddles, knocking pipes, a lockout code or a yellow burner flame are ours to handle. If a CO alarm sounds, get out first.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Elmwood Place?',
-        body: 'A 1930s Elmwood Place house may be on its second or third boiler, so we read the nameplate and look at the iron before giving advice. Circulators, zone valves, igniters and expansion tanks get replaced as repairs. Seepage from the vessel or heat exchanger, or a boiler that brings us back each January, puts a replacement quote on the table beside the fix. Landlords get the most from a fall tune-up, roughly an hour to an hour and a half spent hunting seeps, testing the expansion tank and pressure, cleaning the burner, proving safety controls, checking the flue and bleeding radiators.',
+        body: 'A 1930s house in Elmwood Place may be on its second or third boiler, so we read the nameplate and look at the iron before giving advice. Circulators, zone valves, igniters and expansion tanks get replaced as repairs. Seepage from the vessel or heat exchanger, or a boiler that brings us back each January, puts a replacement quote on the table beside the fix. Whichever way that goes, landlords get the most from a fall tune-up, roughly an hour to an hour and a half spent hunting seeps, testing the expansion tank and pressure, cleaning the burner, proving safety controls, checking the flue and bleeding radiators.',
       },
     ],
     whyTitle: 'Why Elmwood Place Residents and Landlords Call Us',

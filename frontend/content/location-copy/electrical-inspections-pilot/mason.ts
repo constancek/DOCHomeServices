@@ -8,7 +8,7 @@ export const mason: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I’m selling my Mason house. Do I need an electrical inspection?',
-      a: 'No state law makes a Mason seller get one. Some book it before listing so the buyer’s home inspector doesn’t surprise them with a list, and if a buyer, lender or insurer asks for a written report, you’ll have one. Homes built here in the 1990s and 2000s often come back with a short list.',
+      a: 'No state law makes a seller in Mason get one. Some book it before listing so the buyer’s home inspector doesn’t surprise them with a list, and if a buyer, lender or insurer asks for a written report, you’ll have one. Homes built here in the 1990s and 2000s often come back with a short list.',
     },
     {
       q: 'We’re adding a hot tub to our Mason home. Will the panel cope?',
@@ -36,11 +36,11 @@ export const mason: LocationServiceCopy = {
     ],
     whyTitle: 'Why Mason Homeowners Call Us',
     whyParagraph:
-      'Most Mason owners call before a project or a sale, not after a failure. We give a straight report on a newer house, including when it needs nothing, and our licensed, insured techs quote a flat price first.',
+      'Most owners in Mason call before a project or a sale, not after a failure. We give a straight report on a newer house, including when it needs nothing, and our licensed, insured techs quote a flat price first.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Mason?',
-        a: 'Mason inspections are a flat rate, and you hear the figure before we start. Two things move it: square footage, and the job you need done. Looking over a townhome before it goes on the market takes less than a full load review on a four-bedroom adding a charger and hot tub. No overtime fees.',
+        a: 'Inspections in Mason are a flat rate, and you hear the figure before we start. Two things move it, square footage and the job you need done, so looking over a townhome before it goes on the market takes less than a full load review on a four-bedroom adding a charger and hot tub. Either way, there are no overtime fees.',
       },
       {
         q: 'What does a Mason electrical inspection cover?',

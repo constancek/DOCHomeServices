@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Nearly three in four occupied homes in Lincoln Heights are rented (73.6%, Census figures), so replacing an AC is usually the owner’s or manager’s decision, not the tenant’s. The median building dates from 1973, and a third of units sit in apartment buildings, which means ducts and pads already exist and a replacement is mostly a changeout. Close to half the homes heat with electricity, so heat pumps turn up often. Owners see a fixed price before work, and we say plainly when a repair will carry the system.',
   emergencyParagraph:
-    'If an elderly relative, a baby or someone ill lives with you, report a dead AC to the landlord or manager the same hour, because the National Weather Service averages about 21 days a year at 90F. If you smell burning, keep the system off. For owners, most calls get a same-day replacement when the unit is stocked, weekends included.',
+    'If an elderly relative, a baby or someone ill lives with you, report a dead AC to the landlord or manager the same hour, because the National Weather Service averages about 21 days a year at 90F. If you smell burning, keep the system off until it’s checked. For owners, most calls get a same-day replacement when the unit is stocked, weekends included.',
   commonIntro:
     'In Lincoln Heights, tenants usually notice these first, and owners call us to price the replacement:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Lincoln Heights, and When a Repair Will Do',
-        body: 'We judge the equipment, whether it’s in a 1970s house or an apartment block. When a younger system loses one part, a capacitor or blower motor say, or a fitting leaks a little, that’s a repair, and the owner hears it straight. A dead compressor, a large coil leak, failure after failure, parts no longer manufactured, or rooms that stay hot through repairs all favor replacement. Landlords often replace in spring instead of fielding tenant calls in July. Owners see both prices before deciding anything.',
+        body: 'We judge the equipment itself, whether it serves a 1970s house or an apartment block. When a younger system loses one part, a capacitor or blower motor say, or a fitting leaks a little, that’s a repair, and the owner hears it straight. Replacement starts to make sense with a dead compressor, a large coil leak, failure after failure, parts no longer manufactured, or rooms that stay hot through repairs. Landlords who see those signs often replace in spring instead of fielding tenant calls in July. Either way, owners see both prices before deciding anything.',
       },
       {
         title: 'Choosing the Right New AC in Lincoln Heights',
-        body: 'Every replacement starts with a load calculation for the specific home or apartment, so the outgoing unit’s label never decides the size. Oversized equipment cycles in short bursts and leaves rooms muggy. The ducts get leak-tested, the new condenser is matched to its coil and the furnace or air handler, and since electric heat is common in Lincoln Heights, a replacement heat pump is paired with the backup heat it relies on. We pull the permit where one is needed, and the old refrigerant is recovered before the unit leaves.',
+        body: 'Every replacement starts with a load calculation for the specific home or apartment, so the outgoing unit’s label never decides the size, because oversized equipment cycles in short bursts and leaves rooms muggy. The ducts get leak-tested, the new condenser is matched to its coil and the furnace or air handler, and since electric heat is common in Lincoln Heights, a replacement heat pump is paired with the backup heat it relies on. We pull the permit where one is needed, and the old refrigerant is recovered before the unit leaves.',
       },
       {
         title: 'Financing a New AC in Lincoln Heights',
-        body: 'Owners can spread the cost of a new AC through financing. The credit decision is instant once approved, and an early payoff is never penalized. With the flat-rate price approved up front, a tenant sweating through a heat wave isn’t waiting on the owner’s cash flow. Landlords in Lincoln Heights with several tired units can finance the lot as one project instead of absorbing breakdowns one by one.',
+        body: 'Owners can spread the cost of a new AC through financing, with an instant credit decision and no penalty for paying it off early. Because the flat-rate price is approved up front and the money is lined up the same way, a tenant sweating through a heat wave isn’t left waiting on the owner’s cash flow. Landlords in Lincoln Heights with several tired units can go further and finance the lot as one project instead of absorbing breakdowns one by one.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lincoln Heights Choose Us for AC Installation',

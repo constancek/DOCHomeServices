@@ -4,7 +4,7 @@ export const clifton: LocationServiceCopy = {
   localParagraph:
     'A red tag on the service is the usual reason the lights go out at a house in Clifton, and Duke Energy Ohio won’t lift it until a licensed electrician corrects the cause and an inspector agrees. We do the correcting. Census figures put 2,799 of the area’s 4,500 homes at 1939 or earlier, so original panels and grounding that predate current code turn up often, and inspectors look hard at them. You get the price after the diagnosis and before any work, in writing.',
   emergencyParagraph:
-    'Once the service is dead in Clifton, the heat or air conditioning quits and so does the sump pump, and that damage piles up. A meter box curling off the wall is one to keep away from. Any downed wire calls for 911, then the utility. Most of these get our electrician the same day, Saturday and Sunday included.',
+    'Once the service is dead in Clifton, the heat or air conditioning quits and so does the sump pump, and that damage piles up the longer it lasts. While you wait, keep away from a meter box curling off the wall, and for any downed wire call 911 first, then the utility. Most of these calls get our electrician the same day, Saturday and Sunday included.',
   commonIntro:
     'Old houses and apartment buildings lose power to these causes more than any others in Clifton.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Clifton',
-        body: 'Around Clifton, tags mostly land on tired original panels and on grounding that was skipped decades ago, and either one means the utility won’t send power. Sweeping away the obvious danger leaves the tag where it is. A licensed electrician has to correct the cause, and an inspector has to pass it, before it lifts. Keep whatever notice came, because it saves us hunting. The meter itself is the utility’s, yet the box it plugs into, the mast and the panel belong to the house, which is why the bill is the owner’s. Ohio law forbids tampering with a locked meter, so it stays locked.',
+        body: 'Around Clifton, tags mostly land on tired original panels and on grounding that was skipped decades ago, and either one means the utility won’t send power. Sweeping away the obvious danger leaves the tag where it is, because it only lifts once a licensed electrician has corrected the cause and an inspector has passed it. Keep whatever notice came, since it saves us hunting for the reason. The meter itself is the utility’s, yet the box it plugs into, the mast and the panel belong to the house, which is why the bill is the owner’s. Ohio law forbids tampering with a locked meter, so it stays locked.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Clifton',
-        body: 'A long empty spell between tenants or during a sale is common enough for rentals in Clifton, and a service that has sat dead that long is treated with suspicion, more so on a prewar panel. A quick inspection sometimes clears it. Other times the panel has to go, which we decide after a look. Rebuilding the original and fitting a correctly sized upgrade cost roughly the same in labour and permits, so the quote shows both.',
+        body: 'A long empty spell between tenants or during a sale is common enough for rentals in Clifton, and a service that has sat dead that long is treated with suspicion, more so on a prewar panel. A quick inspection sometimes clears it, while other times the panel has to go, which we decide after a look. Rebuilding the original and fitting a correctly sized upgrade cost roughly the same in labor and permits, so the quote shows both.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Clifton Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is disconnection repair priced in Clifton?',
-        a: 'By what failed. A scorched socket and a full rebuild of a prewar service sit at opposite ends. Once diagnosed, the job gets one fixed figure in writing, before any work and itemised apart from whatever the utility charges. Qualifying homeowners can finance, and landlords receive the same written quote.',
+        a: 'The price follows what failed, and a scorched socket and a full rebuild of a prewar service sit at opposite ends. Once we’ve diagnosed it, the job gets one fixed figure in writing before any work, itemized apart from whatever the utility charges. Qualifying homeowners can finance, and landlords receive the same written quote.',
       },
       {
         q: 'How long does it take to get the power back in Clifton?',

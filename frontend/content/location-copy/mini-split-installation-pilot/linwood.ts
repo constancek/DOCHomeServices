@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Linwood is a small neighborhood of old houses, and 82.1% of them were built in 1939 or earlier, by Census figures. Many are two-families, and 54.9% of homes are rented. Houses that old went up long before central air, and their plaster walls and tight attics leave nowhere easy to run a duct. A ductless head needs only a small hole in an outside wall. Landlords decide on rentals. The price is flat and set before work, and if a mini-split is the wrong fit, we’ll say that.',
+    'Linwood is a small neighborhood of old houses, and 82.1% of them were built in 1939 or earlier, by Census figures. Many are two-families, and 54.9% of homes are rented, so on rentals the landlord makes the call. Houses that old went up long before central air, and their plaster walls and tight attics leave nowhere easy to run a duct, while a ductless head needs only a small hole in an outside wall. The price is flat and set before work, and if a mini-split is the wrong fit, we’ll say that.',
   commonIntro:
     'In the old houses and two-families of Linwood, these are what usually lead to a call about ductless:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'How long does a mini-split installation take in Linwood?',
-        a: 'Most single-zone jobs are done in a day. Multi-zone takes longer, and in old houses we allow time to find clean routes for each line set past plaster and old framing. A two-family can be done one unit at a time. Dates come with the quote.',
+        a: 'Most single-zone jobs are done in a day. Multi-zone takes longer, and in old houses we allow extra time to find clean routes for each line set past plaster and old framing. A two-family can be done one unit at a time, and either way the dates come with the quote.',
       },
       {
         q: 'Will a mini-split heat in winter in Linwood?',

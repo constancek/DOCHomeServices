@@ -31,11 +31,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Elsmere',
-        body: 'Some fixes need no electrician at all. Work a screwdriver round the blade irons and the hanger bracket, and use the clip-on weights from the fan’s balance kit. A remote that stops answering may only want a battery, and a pull chain or wall switch left off fools plenty of people. The winter-summer slider on the housing is safe to flip. Licensed work starts with a box not made to hold a fan, an anchor in a manufactured-home ceiling, new wire or a switch, or a tall ceiling. So does any fan that hums, smells hot or dims the lights. We do Lighting Fixture Installation too.',
+        body: 'Some fixes need no electrician at all. A wobble often starts with loose screws, so work a screwdriver round the blade irons and the hanger bracket, then use the clip-on weights from the fan’s balance kit. A remote that stops answering may only want a battery, and a pull chain or wall switch left off fools plenty of people. The winter-summer slider on the housing is safe to flip too. Licensed work starts where mounting and wiring come in: a box not made to hold a fan, an anchor in a manufactured-home ceiling, new wire or a switch, or a tall ceiling. So does any fan that hums, smells hot or dims the lights. If other fixtures in Elsmere need changing while we’re there, we do Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Elsmere',
-        body: 'Warm air from any heater climbs and pools at the ceiling, while the floor of a manufactured home or an older house can stay cool. In winter, set the fan to spin the other way and keep it slow. It nudges the pooled heat down the walls, and the heat doesn’t run as long. With a low ceiling, low speed matters so nobody feels a draft. Properly anchored and balanced, a fan is safe year-round.',
+        body: 'Warm air from any heater climbs and pools at the ceiling, while the floor of a manufactured home or an older house can stay cool. In winter, set the fan to spin the other way and keep it slow, so it nudges the pooled heat down the walls and the heat doesn’t have to run as long. With a low ceiling, that low speed matters even more, because it keeps anyone from feeling a draft. Properly anchored and balanced, a fan is safe to run year-round.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elsmere Choose Us for Ceiling Fans',
@@ -44,7 +44,7 @@ export const elsmere: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will I pay to have a ceiling fan put up in Elsmere?',
-        a: 'A single flat figure, set after the box check. It rises if the box must be replaced with one that can carry a fan, if the ceiling is high, if wire or a switch is added, or if it’s a porch fan. In a manufactured home, what we find above the panel matters. Financing is offered to qualifying homeowners.',
+        a: 'A single flat figure, set after we check the box. It rises if the box must be replaced with one that can carry a fan, if the ceiling is high, if wire or a switch is added, or if it’s a porch fan. In a manufactured home, what we find above the ceiling panel matters as well, since the fan needs something solid to hang from. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Is a fan safe on the tall ceiling of a newer great room?',

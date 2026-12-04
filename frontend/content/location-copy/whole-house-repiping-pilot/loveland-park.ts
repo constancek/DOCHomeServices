@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'In Loveland Park, the first houses sat on wooded lots a newspaper gave away with subscriptions in the 1920s, and subdivisions came later. Census figures give a median build year of 1990, yet almost four in ten houses predate 1960, and those lot houses are where corroded steel hides. The later houses rarely call for a full repipe unless polybutylene or a string of joint failures shows up. Nine in ten homes stand alone and most are owner-occupied, so after our walk-through you decide on a written price.',
+    'In Loveland Park, the first houses sat on wooded lots a newspaper gave away with subscriptions in the 1920s, and subdivisions came later. Census figures give a median build year of 1990, yet almost four in ten houses predate 1960, and those lot houses are where corroded steel hides. The later houses rarely call for a full repipe unless polybutylene or a string of joint failures shows up, so the age of yours shapes what we look for. Nine in ten homes stand alone and most are owner-occupied, so after our walk-through you decide on a written price.',
   commonIntro:
     'Whether the house sits on one of the original wooded lots or in a later subdivision changes which symptoms show up first.',
   localFaqs: [

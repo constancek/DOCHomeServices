@@ -4,7 +4,7 @@ export const northbrook: LocationServiceCopy = {
   localParagraph:
     'Off Colerain Avenue and Pippin Road, most tank replacements happen in a basement beside the furnace. Census figures put Northbrook’s median home at 1970, with about half built from 1960 through 1979, so expect a heater that may share a flue with the furnace and supply valves gone stiff with age. More than a third of homes heat with electricity, so plenty of jobs are electric swaps with no vent at all. When just a thermocouple or element has quit, we replace that part. You okay the installed figure first.',
   emergencyParagraph:
-    'Tank dripping: turn the cold feed handle above it, then switch off its gas or breaker. Gas smell: get out, leave the lights and pilot alone, and call the gas company from outside. Carbon monoxide detector beeping: everyone outside first. Babies, older relatives and anyone ill can’t wait long. Tanks replaced same day on most calls, weekends too.',
+    'If the tank is dripping, turn the cold feed handle above it, then switch off its gas or breaker. If you smell gas, get out, leave the lights and pilot alone, and call the gas company from outside. If a carbon monoxide detector is beeping, get everyone outside first. Babies, older relatives and anyone ill can’t wait long for a fix, so on most calls we replace the tank the same day, weekends too.',
   commonIntro:
     'Northbrook calls tend to come from basements in houses built around 1970. Here’s what tells us a tank is ready to retire:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Northbrook',
-        body: 'Figure out who showers in the morning and how many bathrooms are in play, and forget the number stamped on the old tank. Fuel normally follows the house: electric homes stay electric, gas homes stay gas, unless you’d like to switch and the house allows it. Before quoting, our technician checks the flue, gas piping or breaker. The permit and removal of the old tank are included. If a partly finished basement means moving the tank a few feet, we flag that in the quote. Tankless works in some houses here, and we’ll give you a straight answer about yours.',
+        body: 'Figure out who showers in the morning and how many bathrooms are in play, and forget the number stamped on the old tank. Fuel normally follows the house: electric homes stay electric, gas homes stay gas, unless you’d like to switch and the house allows it. Before quoting, our technician checks the flue, gas piping or breaker, and if a partly finished basement means moving the tank a few feet, we flag that in the quote. The permit and removal of the old tank are included. Tankless works in some houses here, and we’ll give you a straight answer about yours.',
       },
       {
         title: 'Financing a New Water Heater in Northbrook',
@@ -46,7 +46,7 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Northbrook?',
-        a: 'Tank type, gas versus electric, venting and the carry all count. An electric unit in an open basement is the quickest install; a gas tank needing a new flue connector takes longer. Your technician writes down one number before starting, and Saturday work carries no surcharge.',
+        a: 'The price depends on tank type, gas versus electric, venting and the carry to where the heater sits. An electric unit in an open basement is the quickest install, while a gas tank needing a new flue connector takes longer. Your technician writes down one number before starting, and Saturday work carries no surcharge.',
       },
       {
         q: 'Is it worth repairing my water heater in Northbrook, or should I replace it?',

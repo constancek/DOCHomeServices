@@ -27,15 +27,15 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Melbourne',
-        body: 'Houses near the Ohio were wired for one bulb per room, and evenings show it, with lamps on every end table, murky counters and a pendant that only lights the floor beneath it. Placement repairs that. Leave downlights too far apart and dusky bands appear; jam extras in and the space goes glaring and flat. We note where you read, cook and walk, then aim light at those spots. The visit takes in the plaster and framing, picks a housing, then wires, hangs and tests each can. Before blaming wiring on a dead light, try a fresh bulb, the wall switch and the breaker.',
+        body: 'Houses near the Ohio were wired for one bulb per room, and evenings show it, with lamps on every end table, murky counters and a pendant that only lights the floor beneath it. Placement is what repairs that. Leave downlights too far apart and dusky bands appear between them; jam extras in and the space goes glaring and flat. So we note where you read, cook and walk, then aim light at those spots. The visit takes in the plaster and framing and picks a housing to suit them, then we wire, hang and test each can. If a light you already have goes dead, try a fresh bulb, the wall switch and the breaker before blaming the wiring.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Melbourne',
-        body: 'Insulation lying on upstairs drywall or plaster means each housing must be insulation-contact listed. Plaster under a tight roof line calls for a shallow can and slow, careful openings. Where an attached garage shares a ceiling with a bedroom, that ceiling acts as a fire barrier, and we only open it with a housing plan that keeps it one. More cans typically need a separate run back to the panel, or at minimum a tally of the load already on the circuit, and any old cable up there stays shielded. A ceiling already opened for repairs speeds everything up. We pull the permit where one is needed.',
+        body: 'Insulation lying on upstairs drywall or plaster means each housing must be insulation-contact listed. Plaster under a tight roof line calls for a shallow can and slow, careful openings. Where an attached garage shares a ceiling with a bedroom, that ceiling acts as a fire barrier, and we only open it with a housing plan that keeps it one. The circuit matters as much as the ceiling: more cans typically need a separate run back to the panel, or at minimum a tally of the load already on the circuit, and any old cable up there stays shielded. A ceiling already opened for repairs speeds everything up. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Melbourne',
-        body: 'In Melbourne, LED cans over a kitchen counter put even light right where vegetables get chopped. Bathrooms receive a housing listed for steam. That long upstairs hall finally reads clearly from one end to the other, and a favorite armchair gets proper reading light without a lamp cord. LEDs run for years between changes and pull noticeably less from the meter.',
+        body: 'In Melbourne, LED cans over a kitchen counter put even light right where vegetables get chopped, and bathrooms receive a housing listed for steam. Upstairs, that long hall finally reads clearly from one end to the other, and a favorite armchair gets proper reading light without a lamp cord trailing to it. All of them run for years between changes and pull noticeably less from the meter.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const melbourne: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price recessed lights for a house in Melbourne?',
-        a: 'After we sketch the layout you get one flat figure. How many cans the room wants, how we get above that ceiling and the run back to your panel set it, and open joists cost less to wire than old plaster. Qualifying homeowners can finance it.',
+        a: 'After we sketch the layout you get one flat figure. It rests on how many cans the room wants, how we get above that ceiling and the run back to your panel. Access is why open joists cost less to wire than old plaster. Qualifying homeowners can finance the job.',
       },
       {
         q: 'Is a downlight over the tub safe in a bathroom in Melbourne?',

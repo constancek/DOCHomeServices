@@ -4,7 +4,7 @@ export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
     'Pleasant Plain is a small Harlan Township village, laid out in 1852 as New Columbia, and nearly every home in it is a detached house. By Census figures, about three in four went up in 1939 or earlier, so the water lines are likely threaded steel and the drains old iron. Roughly a third of households rent, though shares this small are rough. In an old village house, whatever pipe hugs an outer wall is what freezes. You see the trouble and agree a written price before anything is cut.',
   emergencyParagraph:
-    'When a frozen line bursts in Pleasant Plain, the water keeps coming until somebody turns the house shutoff. January lows around 23°F hit pipes in exterior walls first, and in crawl spaces where a house has one. Wet floors left to sit can grow mold, rough on asthmatic lungs. Most bursts get a plumber that same day, weekends too.',
+    'When a frozen line bursts in Pleasant Plain, the water keeps coming until somebody turns the house shutoff. January lows around 23°F hit pipes in exterior walls first, and in crawl spaces where a house has one. Floors left to sit wet can grow mold, which is rough on asthmatic lungs, so every hour the leak runs matters. Most bursts get a plumber that same day, weekends too.',
   commonIntro:
     'In the older houses of Pleasant Plain, these four signs usually point to a failing pipe.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'Can chemical drain cleaner damage old drains in Pleasant Plain?',
-        a: 'Yes, it can. Store-bought drain cleaners attack old cast-iron and galvanized drain pipe as well as the clog, and on worn pipe they can do more harm than good. In a house built before 1940, a camera look inside the drain tells us what’s really blocking it.',
+        a: 'Yes, it can. Store-bought drain cleaners attack old cast-iron and galvanized drain pipe as well as the clog, and on worn pipe they can do more harm than good. In a house built before 1940, a camera look inside the drain is the safer first step, because it tells us what’s really blocking it.',
       },
     ],
   },

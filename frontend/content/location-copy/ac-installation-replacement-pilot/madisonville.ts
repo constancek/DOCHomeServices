@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'In Madisonville, a new AC means one of two different jobs. On the older side streets around Whetsel and Bramble avenues, 65.9% of homes date from 1939 or earlier, so cooling was added late through cramped duct runs, and some houses have none. Nearer Madison and Red Bank roads the buildings are newer and mostly rented, including large apartment complexes where replacement is the owner’s call. Census figures put the rented share at 49.7%. The price is pinned down before work, and we’ll flag it when a repair is enough.',
+    'In Madisonville, a new AC means one of two different jobs. On the older side streets around Whetsel and Bramble avenues, 65.9% of homes date from 1939 or earlier, so cooling was added late through cramped duct runs, and some houses have none. Nearer Madison and Red Bank roads the buildings are newer and mostly rented, including large apartment complexes where replacement is the owner’s call, and across the neighborhood Census figures put the rented share at 49.7%. On either side, the price is pinned down before work, and we’ll flag it when a repair is enough.',
   emergencyParagraph:
-    'Heat lands hardest on elderly relatives, infants and anyone ill or asthmatic, and Cincinnati logs about 21 days a year at 90F or above, by National Weather Service records. If the indoor unit is dripping through a ceiling, shut the system off at the thermostat. In Madisonville, same-day changeouts happen on most calls when stock allows, weekends included.',
+    'Heat lands hardest on elderly relatives, infants and anyone ill or asthmatic, and Cincinnati logs about 21 days a year at 90F or above, by National Weather Service records. If the indoor unit is dripping through a ceiling during one of those stretches, shut the system off at the thermostat to stop the damage spreading. In Madisonville, same-day changeouts happen on most calls when stock allows, weekends included.',
   commonIntro:
     'The trouble looks different on the pre-war side streets than in the newer apartment buildings, and these are the cases that come up most in Madisonville.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Madisonville',
-        body: 'We start from a heat-gain workup for the specific house or apartment over a Cincinnati summer and ignore the old sticker. An oversized unit runs in short bursts and leaves the air damp. Pre-war houses get their ducts measured and sealed, or a ductless setup where runs won’t fit. In the newer buildings, where many homes heat with electricity, a heat pump is worth one look. If the panel or electric service needs an upgrade, we coordinate with Duke Energy. The old condenser leaves with us, its refrigerant recovered.',
+        body: 'We size from a heat-gain workup for the specific house or apartment over a Cincinnati summer and ignore the old sticker, because an oversized unit runs in short bursts and leaves the air damp. The ductwork gets the same attention: pre-war houses get their ducts measured and sealed, or a ductless setup where runs won’t fit. In the newer buildings, where many homes heat with electricity, a heat pump is worth one look. If the panel or electric service needs an upgrade to carry the new equipment, we coordinate with Duke Energy. When the job is done, the old condenser leaves with us, its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Madisonville',

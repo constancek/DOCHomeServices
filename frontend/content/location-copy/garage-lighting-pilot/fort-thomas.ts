@@ -27,11 +27,11 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Fort Thomas',
-        body: 'For garages in Fort Thomas, we usually mount LED shop fixtures or ceiling panels, with a utility lamp over the bench and a motion-sensing fixture by the door. Detached garages here go unheated, and NOAA’s CVG normals log around 100 nights each year that dip to freezing or lower, so cold-start ratings are non-negotiable for us. Modern LEDs are bright on a trickle of power, barely warm and can go many winters untouched. Garages gather grit, so give the lenses a rub with a dry cloth each spring. We plan from your use, the layout and the feed supplying it, then mount, test and confirm code.',
+        body: 'For garages in Fort Thomas, we usually mount LED shop fixtures or ceiling panels, with a utility lamp over the bench and a motion-sensing fixture by the door. Detached garages here go unheated, and NOAA’s CVG normals log around 100 nights each year that dip to freezing or lower, so cold-start ratings are non-negotiable for us. Modern LEDs are bright on a trickle of power and barely warm, and they can go many winters untouched, though garages gather grit, so give the lenses a rub with a dry cloth each spring. Before any fixture goes up, we plan from your use, the layout and the feed supplying it, then mount, test and confirm code.',
       },
       {
         title: 'Garage Lighting Layouts in Fort Thomas',
-        body: 'One stronger fixture still leaves the bench under your shadow, so we spread several across the ceiling instead. In Fort Thomas, an old detached garage often keeps a car up front and tools, bikes or a potting bench at the rear, and each part gets light of its own. Seeing the floor, the tools and the walk back to the house clearly means fewer trips and bumped shins in a tight space. Plan on a few hours, longer when the feed from the house must be replaced before new fixtures go up.',
+        body: 'One stronger fixture still leaves the bench under your shadow, so we spread several across the ceiling instead. In Fort Thomas, an old detached garage often keeps a car up front and tools, bikes or a potting bench at the rear, and each part gets light of its own. Seeing the floor, the tools and the walk back to the house clearly means fewer trips and bumped shins in a tight space. The install itself takes a few hours, and longer when the feed from the house must be replaced before the new fixtures can go up.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Fort Thomas',

@@ -4,13 +4,13 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'At the Villages of Roll Hill, a broken furnace goes to the leasing office before it comes to us. The neighborhood is essentially one apartment complex of townhouse rows and garden apartments, and Census figures show 86.4% of homes in the area are rented. Gas heats about half of them and electricity most of the rest, so we work on gas and electric furnaces here. When management sends us, we find what failed and price it before any work starts.',
   emergencyParagraph:
-    'About two in three residents here are under 18, so a furnace that quits in winter usually leaves children in a cold apartment. The normal January low at CVG is about 23F, per NOAA. Tell the leasing office at once if a baby or someone ill lives there. Once we’re sent, most repairs happen the same day, weekends included.',
+    'About two in three residents here are under 18, so a furnace that quits in winter usually leaves children in a cold apartment, and the normal January low at CVG is about 23F, per NOAA. If a baby or someone ill lives there, tell the leasing office at once so the request goes out quickly. Once we’re sent, most repairs happen the same day, weekends included.',
   commonIntro:
     'Homes here are 1960s townhouse rows and garden apartments, renovated from 2010 to 2012. These are the heating faults we expect in buildings like these:',
   localFaqs: [
     {
       q: 'My furnace stopped at the Villages of Roll Hill. Can I call you directly?',
-      a: 'Report it to the leasing office first, in writing, and keep a copy. Management owns the furnace and picks who repairs it. In the City of Cincinnati, rentals where tenants don’t control their own heat must stay at 70F or more once it’s below 60F outside for 24 hours. We fix furnaces, not leases.',
+      a: 'Report it to the leasing office first, in writing, and keep a copy, because management owns the furnace and picks who repairs it. That written note also matters for the heat rule: in the City of Cincinnati, rentals where tenants don’t control their own heat must stay at 70F or more once it’s below 60F outside for 24 hours. We fix furnaces, not leases, so the repair call comes from management.',
     },
     {
       q: 'Did the 2010 to 2012 renovation put in new furnaces?',
@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         q: 'Should a Villages of Roll Hill furnace be repaired or replaced?',
-        a: 'That is the owner’s decision. Repair a furnace that is reasonably young and lost one part. Replace one with a cracked heat exchanger, because that is a carbon monoxide risk, not just an expense. We give managers both prices on the same visit so they can plan across the rows.',
+        a: 'That is the owner’s decision, and we give them what they need to make it. Repair a furnace that is reasonably young and lost one part. Replace one with a cracked heat exchanger, because that is a carbon monoxide risk, not just an expense. We give managers both prices on the same visit so they can plan across the rows.',
       },
       {
         q: 'Why is my Villages of Roll Hill furnace blowing cold air?',

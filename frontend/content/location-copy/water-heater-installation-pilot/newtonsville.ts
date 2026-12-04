@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Most water heater replacements around Newtonsville are electric. Census figures put natural gas heat in fewer than 1 in 20 homes here, so few houses have a gas line to run a tank on. The housing is mostly 1960s to 1990s, detached and owner-occupied, with a fair number of manufactured homes that need a heater rated for them. Usually it’s a straight swap in a utility room or basement. You get the price first, flat, and you say yes before we start.',
   emergencyParagraph:
-    'Water on the floor: close the cold feed above the tank, then kill its breaker or gas valve. Gas smell: go outside, flip nothing, relight nothing, phone the gas company from the yard. Carbon monoxide alarm: everybody out. A baby or frail parent at home can’t wait long; we swap most tanks that day, weekends too.',
+    'If water is on the floor, close the cold feed above the tank, then switch off its breaker or close its gas valve. If you smell gas, go outside without flipping any switch or relighting anything, and phone the gas company from the yard. If the carbon monoxide alarm sounds, get everybody out of the house. A baby or frail parent at home can’t wait long without hot water, and we swap most tanks that day, weekends too.',
   commonIntro:
     'Out in Wayne Township, replacement calls tend to be electric tanks in houses from the 1970s and 80s. Here’s what tells you it’s time:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Newtonsville',
-        body: 'Most houses here were built between the 1960s and the 1990s, and many still have a second or third tank sitting on the original connections. A new heater comes with new shutoff and relief valves and new supply lines, so the weak points get replaced along with the tank. Recovery is quicker, which helps a full house where everyone showers before work. Temperatures hold steadier between uses. Over a finished basement, a sound new tank is far less likely to soak the carpet. And we size it to the household you have now.',
+        body: 'Most houses here were built between the 1960s and the 1990s, and many still have a second or third tank sitting on the original connections. A new heater comes with new shutoff and relief valves and new supply lines, so the weak points get replaced along with the tank. Recovery is quicker too, which helps a full house where everyone showers before work, and temperatures hold steadier between uses. Over a finished basement, a sound new tank is far less likely to soak the carpet. To get all of that, we size the new heater to the household you have now rather than the one the old tank was bought for.',
       },
       {
         title: 'Choosing the Right New Water Heater in Newtonsville',
-        body: 'Size comes from your household: how many people, how many bathrooms, and when the hot water gets used hardest. Since most homes near Newtonsville run on electricity, we usually fit electric for electric, checking the breaker and wiring as we go. Manufactured homes get a heater made for them. We pull the plumbing permit with Clermont County Public Health and take the old tank with us. Tankless comes up only if it truly suits the house. Sometimes the answer is no new heater at all: a bad element or thermostat is a repair, and we’ll say so.',
+        body: 'Size comes from your household: how many people, how many bathrooms, and when the hot water gets used hardest. Since most homes near Newtonsville run on electricity, we usually fit electric for electric, checking the breaker and wiring as we go, and manufactured homes get a heater made for them. Tankless comes up only if it truly suits the house. Sometimes the answer is no new heater at all, since a bad element or thermostat is a repair, and we’ll say so. When a replacement does go in, we pull the plumbing permit with Clermont County Public Health and take the old tank with us.',
       },
       {
         title: 'Financing a New Water Heater in Newtonsville',
@@ -42,7 +42,7 @@ export const newtonsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Water Heater Installation',
     whyParagraph:
-      'We know the electric tanks, utility closets and manufactured homes of Wayne Township. Our technicians are licensed and drug tested, prices are flat and approved first, and if it isn’t right, you don’t pay.',
+      'We know the electric tanks, utility closets and manufactured homes of Wayne Township, and the technicians who work on them are licensed and drug tested. Prices are flat and approved before any work begins, and if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Newtonsville?',

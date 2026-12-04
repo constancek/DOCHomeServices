@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Reading is an inner suburb with the Mill Creek on its western edge, and six in ten of its homes predate 1960, by Census figures. Nearly a quarter are from 1939 or earlier, and about seven in ten are detached houses. On those older roofs the mast often pokes straight through the shingles, its flashing perhaps never replaced. Roughly four in ten households rent, so landlords make a lot of our calls here. Our electrician checks the cap, riser, cable and meter socket and gives you a price first.',
+    'Reading is an inner suburb with the Mill Creek on its western edge, and six in ten of its homes predate 1960, by Census figures. Nearly a quarter are from 1939 or earlier, and about seven in ten are detached houses. On those older roofs the mast often pokes straight through the shingles, its flashing perhaps never replaced, so our electrician checks the cap, riser, cable and meter socket and gives you a price first. Roughly four in ten households rent, which means landlords make a lot of our calls here.',
   emergencyParagraph:
     'Call at once if a limb has peeled the mast off the house, the weatherhead is sparking or only some of the outlets still work. Any wire on the ground should be treated as energized, so keep everyone well back and phone Duke Energy Ohio. Most house-side damage gets our visit that same day, and weekends don’t change that.',
   commonIntro:
@@ -33,11 +33,11 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Reading',
-        body: 'Weather is behind most bent masts we see in Reading. Say a limb falls across the wires from the street. The pole, set deep for that pull, gives a little, and your mast gives a lot. Wind works slower. What the bend opens up matters more than the bend, a gap at the roof boot or a loose bracket for the drop, because rain gets in and the utility leaves the power off until it’s sorted. Your insurer, rather than the utility, takes the claim for storm damage on the homeowner’s side. Afterward, a look from the curb should find the pipe upright and the meter box sitting flush.',
+        body: 'Weather is behind most bent masts we see in Reading. Say a limb falls across the wires from the street: the pole, set deep for that pull, gives a little, and your mast gives a lot. Wind does the same damage more slowly. Either way, what the bend opens up matters more than the bend itself, whether that is a gap at the roof boot or a loose bracket for the drop, because rain gets in and the utility leaves the power off until it’s sorted. Storm damage on the homeowner’s side is a claim for your insurer, not the utility. Once the repair is finished, a look from the curb should find the pipe upright and the meter box sitting flush.',
       },
       {
         title: 'The Utility’s Side and Yours in Reading',
-        body: 'The clamp holding the incoming wires to your siding works as a property line. The utility owns everything between the pole and that clamp, meter included. Yours are the meter box, the conduit and cable running down to it, the weatherhead and the mast. The utility cuts service, our electrician needs about one day, an inspector looks it over and the utility powers you back up. We file the permit and request the inspection the day you schedule.',
+        body: 'The clamp holding the incoming wires to your siding works as a property line. The utility owns everything between the pole and that clamp, meter included, and yours is the equipment on the house side: the meter box, the conduit and cable running down to it, the weatherhead and the mast. Because the work touches both sides of that line, it runs in order: the utility cuts service, our electrician needs about one day, an inspector looks it over and the utility powers you back up. We file the permit and request the inspection the day you schedule, so that sequence starts right away.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Mast Repair',

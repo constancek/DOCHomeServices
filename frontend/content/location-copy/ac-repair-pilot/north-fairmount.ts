@@ -4,7 +4,7 @@ export const northFairmount: LocationServiceCopy = {
   localParagraph:
     'North Fairmount is a hillside of mostly pre-1940 detached houses above the Mill Creek valley, and the cooling in them came later. Census figures put the typical home at 1938, and gas heats 71.5% of them, so most AC here depends on the furnace fan to push cold air through ducts built for heat. Renters and owners are close to even, so the landlord often approves the job. We check the furnace and the condenser together, name the fault, and give its price before any work.',
   emergencyParagraph:
-    'Second-floor bedrooms in North Fairmount’s pre-1940 houses take the heat first, and the Cincinnati area sees about 21 days a year at 90 degrees or higher, per the National Weather Service. Elderly residents feel those days most. We fix split systems, heat pumps and the furnace blowers that push cooled air, and handle most calls the same day, weekends included.',
+    'Second-floor bedrooms in North Fairmount’s pre-1940 houses take the heat first, and the Cincinnati area sees about 21 days a year at 90 degrees or higher, per the National Weather Service, with elderly residents feeling those days most. When the cooling stops, we fix split systems, heat pumps and the furnace blowers that push cooled air, and handle most calls the same day, weekends included.',
   commonIntro:
     'Most North Fairmount homes are detached houses from before 1940, with a smaller group from the 1960s and 1970s. The cooling faults we find most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start at the furnace, because in most North Fairmount homes its fan pushes the cold air through the house. A clogged filter there starves the coil, so put in a fresh one and let the system run sixty minutes on cool. Check the breaker too. Cool rooms after that mean no visit is needed. Tenants should let the landlord know before booking. A technician is worth it when the outside unit buzzes with a motionless fan, or frost forms on the pipe entering the condenser. We inspect furnace, coil and condenser together, explain the cause, and agree a flat-rate price with you ahead of the work.',
+        body: 'Start at the furnace, because in most North Fairmount homes its fan pushes the cold air through the house. A clogged filter there starves the coil, so put in a fresh one, check the breaker, and let the system run sixty minutes on cool. Cool rooms after that mean no visit is needed. Tenants should let the landlord know before booking. A technician is worth it when the outside unit buzzes with a motionless fan, or frost forms on the pipe entering the condenser, since both point past the filter. We inspect furnace, coil and condenser together, explain the cause, and agree a flat-rate price with you ahead of the work.',
       },
       {
         title: 'Repair or Replace Your AC in North Fairmount?',
-        body: 'Start with the manufacture date on the condenser’s label. A machine still in its first decade that lost a capacitor or fan motor deserves the repair. One in its teens with the compressor gone is usually cheaper to replace over time, and a replacement here is permitted through Cincinnati’s Buildings & Inspections office. Check the furnace too. Gas heat is the norm in North Fairmount, and pairing a new condenser with a tired furnace fan leaves upstairs rooms short of air. Grime in the outdoor fins or a pinhole leak adds run time to the Duke Energy Ohio bill, and a garden hose clears the fins with the power off.',
+        body: 'Start with the manufacture date on the condenser’s label. A machine still in its first decade that lost a capacitor or fan motor deserves the repair. One in its teens with the compressor gone is usually cheaper to replace over time, and a replacement here is permitted through Cincinnati’s Buildings & Inspections office. Check the furnace too, because gas heat is the norm in North Fairmount, and pairing a new condenser with a tired furnace fan leaves upstairs rooms short of air. Whichever way you go, keep the outdoor unit clean: grime in its fins or a pinhole leak adds run time to the Duke Energy Ohio bill, and a garden hose clears the fins with the power off.',
       },
     ],
     whyTitle: 'Why North Fairmount Homeowners Call Us',
@@ -50,7 +50,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Why does my North Fairmount AC blow warm air?',
-        a: 'Rule out a clogged filter and a tripped breaker. Then watch the outside unit. A motionless fan usually means the capacitor quit. A spinning fan with warm air at the vents points to a leak. In homes on electric heat, the reversing valve in a heat pump sometimes jams in heating mode.',
+        a: 'Start by ruling out a clogged filter and a tripped breaker, then go outside and watch the unit. If its fan sits motionless, the capacitor has usually quit. If the fan spins but the vents still blow warm air, a leak is the likely cause. Homes on electric heat have one more suspect, because the reversing valve in a heat pump sometimes jams in heating mode.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Sedamsville is mostly modest worker cottages from the 1800s and early 1900s, and Census figures date 72.8% of its homes to 1939 or earlier. Under those cottages, the furnace we’re replacing often feeds an old masonry chimney, pushes air through ductwork sized for the house’s first furnace, and sits at the foot of a cellar stair. Gas heats close to two-thirds of households. Before a fitting comes loose you’ll have the price, and if a new igniter or motor is all the furnace wants, that’s what we’ll quote.',
+    'Sedamsville is mostly modest worker cottages from the 1800s and early 1900s, and Census figures date 72.8% of its homes to 1939 or earlier. Gas heats close to two-thirds of households. Under those cottages, the furnace we’re replacing often feeds an old masonry chimney, pushes air through ductwork sized for the house’s first furnace, and sits at the foot of a cellar stair, all of which shape the install. You’ll have the price before a fitting comes loose, and if a new igniter or motor is all the furnace wants, that’s what we’ll quote.',
   emergencyParagraph:
-    'January nights near 23F hit infants and frail grandparents hardest, so a dead furnace, or one tagged for a cracked heat exchanger, goes first. If you smell gas, leave without touching a switch and call the gas company outside. A CO alarm means everybody leaves. We usually install a stocked furnace that day, weekends too, or explain the options.',
+    'January nights near 23F hit infants and frail grandparents hardest, so a dead furnace, or one tagged for a cracked heat exchanger, goes to the front of our line. If you smell gas, leave without touching a switch and call the gas company once you are outside, and if a CO alarm sounds, everybody leaves. Once the house is safe, we usually install a stocked furnace that day, weekends too, or walk you through the options.',
   commonIntro:
     'Cottages along River Road and the two-family houses climbing toward Price Hill tend to show these warnings before a furnace gives out for good:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Sedamsville, and When a Repair Will Do',
-        body: 'A cottage from 1900 can hold a sound furnace, so we judge the equipment itself. If a younger unit has one worn-out piece, such as the igniter, the inducer’s pressure switch, the flame sensor or the blower motor, you’ll get a repair price and our plain view that it’s enough. Different story with a cracked heat exchanger: carbon monoxide can escape, so the furnace remains off and comes out. We also lean toward new when a furnace keeps failing, when its parts have dried up, or when the far rooms won’t warm no matter what’s fixed. Fall is the calm time to replace. Both prices go in writing.',
+        body: 'A cottage from 1900 can hold a sound furnace, so we judge the equipment itself. If a younger unit has one worn-out piece, such as the igniter, the inducer’s pressure switch, the flame sensor or the blower motor, you’ll get a repair price and our plain view that it’s enough. Different story with a cracked heat exchanger: carbon monoxide can escape, so the furnace remains off and comes out. We also lean toward new when a furnace keeps failing, when its parts have dried up, or when the far rooms won’t warm no matter what’s fixed. If replacement is coming, fall is the calm time to do it, and either way both prices go in writing.',
       },
       {
         title: 'Choosing the Right New Furnace in Sedamsville',
@@ -46,7 +46,7 @@ export const sedamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a new furnace cost for my house in Sedamsville?',
-        a: 'You’ll see one flat number before we touch anything. It depends on the fuel, the heat your house actually needs, the exhaust route through the chimney or a side wall, any duct rework, and how tight the cellar stair is. A chimney liner, if needed, is in that number. Financing is there if you want it.',
+        a: 'You’ll see one flat number before we touch anything, and it already includes a chimney liner if one is needed. The figure depends on the fuel, the heat your house actually needs, the exhaust route through the chimney or a side wall, any duct rework, and how tight the cellar stair is. Financing is there if you want it.',
       },
       {
         q: 'In Sedamsville, when is a furnace worth fixing rather than replacing?',

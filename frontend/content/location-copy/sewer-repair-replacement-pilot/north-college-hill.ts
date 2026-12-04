@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'In North College Hill, most sewer calls involve laterals installed when the houses were new and never replaced. By Census figures the median house dates from 1952, and about half went up from 1940 through 1959, so the pipe typically runs a long way beneath an established yard where roots have had decades to work into it. Some eight in ten homes stand detached, and more than four in ten are rentals. Owners see the recorded run and agree to a written flat price before excavation begins.',
+    'In North College Hill, most sewer calls involve laterals installed when the houses were new and never replaced. By Census figures the median house dates from 1952, and about half went up from 1940 through 1959, so the pipe typically runs a long way beneath an established yard where roots have had decades to work into it. Some eight in ten homes stand detached, and more than four in ten are rentals, so the person approving the dig is often the landlord. Owners see the recorded run and agree to a written flat price before excavation begins.',
   emergencyParagraph:
     'A ruptured lateral can push sewage across a basement floor, and babies, small children and people with fragile immune systems are exposed first, so close the basement off to them and stop all water use. Most sewer calls in North College Hill are answered by a plumber the same day, weekend calls included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in North College Hill',
-        body: 'At this age, an inspection camera every couple of years catches problems early, as does one before you buy and after any repeat backup. Clay generally lasts 50 to 60 years and cast iron 50 to 75 years, and PVC substantially longer. Cleanouts between inspections strip grease and soap scale so the line keeps flowing freely and a mid-century lateral stays in service longer.',
+        body: 'At this age, a lateral benefits from an inspection camera every couple of years to catch problems early, and from one before you buy and after any repeat backup. The timing follows the materials, since clay generally lasts 50 to 60 years and cast iron 50 to 75 years, and PVC substantially longer. Cleanouts between inspections strip grease and soap scale, so the line keeps flowing freely and a mid-century lateral stays in service longer.',
       },
     ],
     whyTitle: 'Why Rental Owners and Residents in North College Hill Choose Us for Sewer Repair',

@@ -31,20 +31,20 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Bond Hill',
-        body: 'Prewar bedrooms here are rarely large, and an oversized fan looks crowded and churns more than it cools. Go compact. On a ceiling that sits close overhead, a hugger keeps fingers and blades apart. Some newer houses near the edges of Bond Hill have taller rooms, and those take a down rod. Front porches under a roof want a damp or wet listing on the carton. Upstairs bedrooms that rely on one centered fixture do well with a fan carrying its own light. Read the airflow figure on each carton as well, since the bigger it is, the more air the fan throws.',
+        body: 'Prewar bedrooms here are rarely large, and an oversized fan looks crowded and churns more than it cools, so go compact. On a ceiling that sits close overhead, a hugger keeps fingers and blades apart, while some newer houses near the edges of Bond Hill have taller rooms, and those take a down rod. Front porches under a roof want a damp or wet listing on the carton. Upstairs bedrooms that rely on one centered fixture do well with a fan carrying its own light, so the room keeps its overhead lamp. Whatever the room, read the airflow figure on each carton as well, since the bigger it is, the more air the fan throws.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Bond Hill',
-        body: 'A wobble is often a job for you and a screwdriver. Work around every blade arm and the ceiling bracket, then clip the little weights from the balancing kit onto whichever blade rides low. Check the remote’s battery, cycle the pull chain, confirm the wall switch is on, and set the reverse switch to suit the season. Past that, old wiring makes it our job. A light-only box, a new switch or cable, a high ceiling, and a motor that hums, smells hot or makes lamps flicker all need a licensed electrician. Recessed Lighting and Lighting Fixture Installation are work we do as well.',
+        body: 'A wobble is often a job for you and a screwdriver. Tighten the screws around every blade arm and the ceiling bracket, then clip the little weights from the balancing kit onto whichever blade rides low. If the fan won’t behave, check the remote’s battery, cycle the pull chain, confirm the wall switch is on, and set the reverse switch to suit the season. Past that, old wiring makes it our job: a light-only box, a new switch or cable, a high ceiling, or a motor that hums, smells hot or makes lamps flicker all need a licensed electrician. While we’re in Bond Hill for the fan, we can also take on recessed lighting and lighting fixture installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Bond Hill',
-        body: 'In a house built before the war, January often means a toasty second floor and cold feet downstairs. Reverse the fan and run it slow. Instead of blowing down on you, it draws air up the middle and rolls the warmth hugging the plaster back down the walls. Each room evens out and the furnace cycles a bit less. A fan hung on a proper box is safe year round.',
+        body: 'In a house built before the war, January often means a toasty second floor and cold feet downstairs, because the furnace’s heat rises and lingers up high. Reversing the fan and running it slow fixes much of that. Instead of blowing down on you, it draws air up the middle and rolls the warmth hugging the plaster back down the walls, so each room evens out and the furnace cycles a bit less. A fan hung on a proper box is safe to run this way year round.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Ceiling Fans',
     whyParagraph:
-      'Before anything is mounted in Bond Hill, we see what is hiding behind the plaster. Fans that only need balancing get balanced, and we say so. Everything else is braced and wired to code by licensed electricians, priced beforehand.',
+      'Before anything is mounted in Bond Hill, we see what is hiding behind the plaster, because the box and wiring decide what the job needs. Fans that only need balancing get balanced, and we say so. Everything else is braced and wired to code by licensed electricians and priced beforehand.',
     sharedFaqs: [
       {
         q: 'What does it cost to install a ceiling fan in Bond Hill?',

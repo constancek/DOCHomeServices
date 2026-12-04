@@ -28,15 +28,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Dent',
-        body: 'Many homes went up in Dent after GFCI rules were in place, so the upgrade here is often replacing a worn GFCI or adding one where a patio or garage outlet was missed. The device checks that current going out matches current coming back. When some is missing, it may be passing through a person, and the outlet shuts off fast. It never senses water as such. Code requires GFCIs in garages, bathrooms, kitchens, basements and outdoors. USB outlets earn their keep by beds, desks and the kitchen island.',
+        body: 'Many homes went up in Dent after GFCI rules were in place, so the upgrade here is often replacing a worn GFCI or adding one where a patio or garage outlet was missed. The device works by checking that current going out matches current coming back. When some is missing, it may be passing through a person, and the outlet shuts off fast, even though it never senses water as such. Code requires GFCIs in garages, bathrooms, kitchens, basements and outdoors. While we’re changing devices, USB outlets are worth a thought too, since they earn their keep by beds, desks and the kitchen island.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Dent',
-        body: 'In a newer house in Dent, a dead outlet traces back to a GFCI more often than to anything broken. The protecting GFCI may sit in the nearest bath, the garage, the basement or out on the patio; push its button. No luck means opening the panel and finding the handle that moved. Builders sometimes put one bedroom or living-room receptacle on a wall switch, so flick those. Any of these could spare you a visit. A USB receptacle or smart switch is an upgrade, never a repair. Warmth, a hum, scorching or sparks at a device, or a breaker that trips again after one reset, is ours.',
+        body: 'In a newer house in Dent, a dead outlet traces back to a GFCI more often than to anything broken. The protecting GFCI may sit in the nearest bath, the garage, the basement or out on the patio, so find it and push its button. If that does nothing, open the panel and look for the handle that moved. Builders sometimes put one bedroom or living-room receptacle on a wall switch, so flick those too. Any of these could spare you a visit. A USB receptacle or smart switch is an upgrade, never a repair. Warmth, a hum, scorching or sparks at a device, or a breaker that trips again after one reset, is ours to handle.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Dent',
-        body: 'Even in a newer home in Dent, the panel and wiring get tested before we add a circuit or outlets. A townhome panel may be small, and when one has no room, the quote shows Electrical Panel Replacement next to the outlet work. Wiring that’s damaged or too light for the load is quoted as Home Rewiring. You decide. We work to code, and where a permit is required, we pull it through Inspection Bureau, Inc. (IBI).',
+        body: 'Even in a newer home in Dent, the panel and wiring get tested before we add a circuit or outlets. A townhome panel may be small, and when one has no room, the quote shows Electrical Panel Replacement next to the outlet work. Wiring that’s damaged or too light for the load is quoted as Home Rewiring. Each sits on its own line, so you decide what goes ahead. We work to code, and where a permit is required, we pull it through Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Switches and Outlets',
@@ -45,7 +45,7 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will outlet or switch work cost in Dent?',
-        a: 'Testing comes before any figure. After it, you get one flat rate, approved by you before work begins. It depends on how many devices go in, whether each is standard, GFCI or USB, and whether a circuit or the panel needs work. A home-office circuit can be financed.',
+        a: 'Testing comes before any figure, and after it you get one flat rate, approved by you before work begins. That rate depends on how many devices go in, whether each is standard, GFCI or USB, and whether a circuit or the panel needs work. A home-office circuit can be financed.',
       },
       {
         q: 'How is a GFCI outlet different from a regular one?',

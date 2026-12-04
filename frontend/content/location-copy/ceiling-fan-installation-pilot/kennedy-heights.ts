@@ -12,7 +12,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'If I rent half a double in Kennedy Heights, who books the fan?',
-      a: 'Your landlord does. The ceiling and its wiring belong to the owner, so ask first and let them call us. Ohio’s ORC 5321.04 (A)(4) puts any fan they supplied on them to keep safe and working. We hang fans, not leases. Flipping the direction slider for the season is something you can still do yourself.',
+      a: 'Your landlord does. The ceiling and its wiring belong to the owner, so ask first and let them call us, and Ohio’s ORC 5321.04 (A)(4) puts any fan they supplied on them to keep safe and working. We hang fans, not leases, though flipping the direction slider for the season is still something you can do yourself.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Kennedy Heights',
-        body: 'Start with the cheap checks. With the fan off, snug the blade screws and the canopy bracket; a fan that still shimmies after that settles with the stick-on weights from its carton. A remote that ignores you may need a battery, and a fan that won’t run may have its chain on off or the wall switch flipped down. Changing the spin for winter is a one-finger job. Hand us an old plaster box with no fan rating, any new cable or switch, a sloped attic ceiling, and a fan that hums, runs warm or dims the lights. Our crews also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Start with the cheap checks. With the fan off, snug the blade screws and the canopy bracket, and if it still shimmies after that, the stick-on weights from its carton settle it. A remote that ignores you may need a battery, and a fan that won’t run may have its chain on off or the wall switch flipped down. Changing the spin for winter is a one-finger job. The jobs to hand us are an old plaster box with no fan rating, any new cable or switch, a sloped attic ceiling, and a fan that hums, runs warm or dims the lights. The same crews also handle Recessed Lighting and Lighting Fixture Installation when the ceiling needs more than a fan.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Kennedy Heights',
-        body: 'Furnace heat climbs to the plaster and pools there, while old windows keep the floor cold. Through the heating months, flip the fan to reverse and run it slowest. The gentle updraft nudges that trapped heat back down along the walls without a breeze on anyone. Upstairs bedrooms and cold corners even out, and the furnace cycles less. A fan on a sound box is safe in any season.',
+        body: 'Furnace heat climbs to the plaster and pools there, while old windows keep the floor cold. Through the heating months, flip the fan to reverse and run it slowest, so the gentle updraft nudges that trapped heat back down along the walls without a breeze on anyone. Upstairs bedrooms and cold corners even out, and the furnace cycles less. Mounted on a sound box, the fan is safe to run this way in any season.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Ceiling Fans',
@@ -52,7 +52,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Why does the old fan in my bedroom rattle or hum?',
-        a: 'On a fan that’s been up for years, the screws holding the mount usually loosen first, then a blade sags and throws the spin off. Motor wear comes last. We tighten, rebalance and try each speed in turn. If the hum or grind is coming from the motor itself, we’ll quote a new fan rather than chase it.',
+        a: 'On a fan that’s been up for years, the screws holding the mount usually loosen first, then a blade sags and throws the spin off, and motor wear comes last. We work through it in that order: tighten, rebalance and try each speed in turn. If the hum or grind is still coming from the motor itself, we’ll quote a new fan rather than chase it.',
       },
     ],
   },

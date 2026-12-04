@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'Furnace work in Newtown is split by house age. 21.6% of houses, on Census figures, predate 1940; in those basements we usually find a replacement furnace, often the second or third, tied to an old masonry chimney, which is why the flue and heat exchanger get the longest look. The median house is from 1989, and there the job is mostly filter, blower, burner and safety switches. Gas warms 70.2% of homes. Price comes before any wrench turns, and if the furnace needs nothing, you’ll hear that from us.',
+    'Furnace work in Newtown is split by house age. On Census figures, 21.6% of houses predate 1940, and in those basements we usually find a replacement furnace, often the second or third, tied to an old masonry chimney, which is why the flue and heat exchanger get the longest look. The median house is from 1989, and there the job is mostly filter, blower, burner and safety switches. Either way it is usually a gas furnace, since gas warms 70.2% of homes. Price comes before any wrench turns, and if the furnace needs nothing, you’ll hear that from us.',
   commonIntro:
     'Owners usually reach for the phone in Newtown over one of these:',
   localFaqs: [
     {
       q: 'Floodwater got into our basement in Newtown in 2018. Should the furnace still be checked?',
-      a: 'Yes, and if water ever covers the gas valve, burners or control board again, leave the furnace off until we see it. Parts that have been under river water tend to fail later, so they’re usually swapped, and that’s repair work, quoted first. Crull Street and Turpin Lane took the worst of the 2018 water.',
+      a: 'Yes. Crull Street and Turpin Lane took the worst of the 2018 water, and if water ever covers the gas valve, burners or control board again, leave the furnace off until we see it. Parts that have been under river water tend to fail later, so they’re usually swapped, and that’s repair work, quoted first.',
     },
     {
       q: 'I rent out a house in Newtown. Is the furnace service my job or the tenant’s?',
-      a: 'Yours, if the furnace came with the rental. Under ORC 5321.04, Ohio expects a landlord to provide reasonable heat and keep the appliances he supplies in working order. That’s as far as we go on law; our trade is furnaces, not leases. Booking each fall gives you a dated record of the visit.',
+      a: 'Yours, if the furnace came with the rental. Under ORC 5321.04, Ohio expects a landlord to provide reasonable heat and keep the appliances he supplies in working order. That’s as far as we go on law, since our trade is furnaces, not leases, but booking each fall does give you a dated record of the visit.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking makes the most sense in Newtown for a furnace with no service history, a home that just changed owners, or a new squeal, rattle or short cycling. A dusty smell that hasn’t burned off days after the heat first ran counts too. Save your money if a technician went through the furnace within the past year and it behaves. A furnace putting out no heat needs Furnace Repair. A cracked heat exchanger we’ve already found means the tune-up money belongs in a replacement fund. Heat pump or boiler homes should use those service pages. Yearly is enough.',
+        body: 'Booking makes the most sense in Newtown for a furnace with no service history, a home that just changed owners, or a new squeal, rattle or short cycling. A dusty smell that hasn’t burned off days after the heat first ran counts too. Save your money if a technician went through the furnace within the past year and it behaves. Some problems call for a different service altogether: a furnace putting out no heat needs Furnace Repair, and a cracked heat exchanger we’ve already found means the tune-up money belongs in a replacement fund. Heat pump or boiler homes should use those service pages instead. For everyone else, a yearly visit is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Newtown',

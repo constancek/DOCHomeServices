@@ -27,15 +27,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in North Fairmount',
-        body: 'Charging where you live saves the drive down the hill and the wait beside a busy public plug. Level 2 pushes power far faster than an ordinary receptacle, so each overnight session covers more driving and downtime shrinks. Many owners find home charging cheaper than the public kind, and many utilities set lower off-peak rates besides. In a house built before 1940, the strongest argument for a professional install is safety, because a correctly sized breaker, matched wire and a sound ground keep old circuits from overheating. Some future buyers will also see a charger as a point in the house’s favor.',
+        body: 'Charging where you live saves the drive down the hill and the wait beside a busy public plug. Level 2 pushes power far faster than an ordinary receptacle, so each overnight session covers more driving and downtime shrinks. The savings tend to follow, since many owners find home charging cheaper than the public kind and many utilities set lower off-peak rates besides. In a house built before 1940, though, the strongest argument for a professional install is safety, because a correctly sized breaker, matched wire and a sound ground keep old circuits from overheating. Some future buyers will also see a charger as a point in the house’s favor.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in North Fairmount',
-        body: 'Light driving and an outlet near the car might be all you need, paired with the cord the car shipped with. That cord sips plain 120-volt power and charges slowly, fine for short hops to the store. Find out whether the outlet’s breaker serves anything else. Never route the cord through an extension, and never trust a receptacle that’s aged, cracked or warm. In houses from this era, the outlet itself is often the weak link. Daily drivers and two-EV homes usually want Level 2 on its own 240-volt circuit. Parking on the street usually rules a home charger out.',
+        body: 'Light driving and an outlet near the car might be all you need, paired with the cord the car shipped with. That cord sips plain 120-volt power and charges slowly, which is fine for short hops to the store. Before relying on it, find out whether the outlet’s breaker serves anything else, never route the cord through an extension, and never trust a receptacle that’s aged, cracked or warm, since in houses from this era the outlet itself is often the weak link. Daily drivers and two-EV homes usually want Level 2 on its own 240-volt circuit, though parking on the street usually rules a home charger out.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in North Fairmount',
-        body: 'We read capacity off the load calculation, not off the house’s age. Headroom earns the charger a dedicated line. A shortfall gets two quotes, one for a load-management device and one for a bigger panel or a service upgrade, and you weigh them. Inside the City of Cincinnati, Inspection Bureau, Inc. reviews and inspects electrical permits, and we file ours and meet the inspector for the final.',
+        body: 'We read capacity off the load calculation, not off the house’s age. If the panel has headroom, the charger earns a dedicated line of its own. If it comes up short, you get two quotes, one for a load-management device and one for a bigger panel or a service upgrade, and you weigh them side by side. Inside the City of Cincinnati, Inspection Bureau, Inc. reviews and inspects electrical permits, and we file ours and meet the inspector for the final.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I wire an EV charger myself in North Fairmount?',
-        a: 'Sizing the circuit for the charger, proving the panel can carry it and getting a permit and inspection are all part of the job. In a house built before 1940, there’s little room for error. A licensed electrician handles each piece correctly.',
+        a: 'Because the job is more than hooking up a charger: sizing the circuit for it, proving the panel can carry it and getting a permit and inspection are all part of the work. In a house built before 1940, there’s little room for error, so a licensed electrician handles each piece correctly.',
       },
     ],
   },

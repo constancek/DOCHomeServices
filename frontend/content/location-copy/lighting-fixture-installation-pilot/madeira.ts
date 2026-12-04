@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'In Madeira, more homes went up in the 1950s than in any other decade, and the middle house dates from 1960. That shows in the lighting. A center hallway with one small dome, a kitchen with a single box over the sink and living rooms lit by lamps are the standard Eisenhower-era layout. Some of those ceilings were wired without a ground, and the South Kenwood streets added later vary. We check each box and splice, and the agreed figure is set before the old fixture drops.',
+    'In Madeira, more homes went up in the 1950s than in any other decade, and the middle house dates from 1960. That shows in the lighting. A center hallway with one small dome, a kitchen with a single box over the sink and living rooms lit by lamps are the standard Eisenhower-era layout. Some of those ceilings were wired without a ground, and the South Kenwood streets added later vary from house to house, so we check each box and splice, and the agreed figure is set before the old fixture drops.',
   commonIntro:
     'Behind the front doors of mid-century Madeira, these four lighting jobs show up again and again.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const madeira: LocationServiceCopy = {
     },
     {
       q: 'If I rent a house in Madeira, can the light fixtures be changed?',
-      a: 'Yes, with the owner’s consent, and the owner arranges our visit. Ohio’s ORC 5321.04(A)(4) has landlords maintain the electrical fixtures they supply in good and safe working order. We work on lights and leave lease matters to the parties. Replacing a bulb needs no one’s permission.',
+      a: 'Yes, with the owner’s consent, and the owner arranges our visit. That follows from Ohio’s ORC 5321.04(A)(4), which has landlords maintain the electrical fixtures they supply in good and safe working order. We work on lights and leave lease matters to the parties. Replacing a bulb needs no one’s permission.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Madeira',
-        body: 'The fixtures in a house from the 1950s are often the originals or a cheap swap from decades back, and changing them modernizes a room faster than paint. When a light dies, screw in a bulb from another lamp, work the switch, see whether a breaker has tripped and make sure the dimmer is an LED type. With the old fixture removed, we inspect the box mounting, the age of the insulation and whether a ground conductor is present. We correct what code requires, then hang the new fixture, splice it and test the switch with you watching.',
+        body: 'The fixtures in a house from the 1950s are often the originals or a cheap swap from decades back, and changing them modernizes a room faster than paint. If one has simply died, first screw in a bulb from another lamp, work the switch, see whether a breaker has tripped and make sure the dimmer is an LED type. Once the old fixture is removed, we inspect the box mounting, the age of the insulation and whether a ground conductor is present, correct what code requires, then hang the new fixture, splice it and test the switch with you watching.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Madeira',
@@ -52,7 +52,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'How much time does a light fixture project take?',
-        a: 'Most installs wrap up in one visit. The length depends on the number of fixtures and connections. Swapping a fixture on a sound box is fast, while kitchen pendants on new cable with new switches take more of the day. The quote spells out which you’re getting.',
+        a: 'Most installs wrap up in one visit, and how long that visit runs depends on the number of fixtures and connections. Swapping a fixture on a sound box is fast, while kitchen pendants on new cable with new switches take more of the day, and the quote spells out which you’re getting.',
       },
       {
         q: 'Will LED light fixtures be bright enough over a kitchen counter?',

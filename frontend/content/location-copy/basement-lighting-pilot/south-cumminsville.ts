@@ -31,7 +31,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in South Cumminsville',
-        body: 'Both kinds of basement in South Cumminsville take recessed lighting well. Under a low, beamed cellar ceiling, the housings sit flush and give up no headroom. In a taller new basement, they spread a clean, even wash with nothing dangling. LED stays bright without flicker, draws less power than incandescent bulbs and keeps a shut-in room from warming up, so it fits a recessed plan. We open with how the room will be used, then look at height and layout, plan positions and cable, install, test after dark and check the work against code.',
+        body: 'Both kinds of basement in South Cumminsville take recessed lighting well. Under a low, beamed cellar ceiling, the housings sit flush and give up no headroom. In a taller new basement, they spread a clean, even wash with nothing dangling. LED stays bright without flicker, draws less power than incandescent bulbs and keeps a shut-in room from warming up, so it fits a recessed plan. Getting that result starts with how the room will be used; then we look at height and layout, plan positions and cable, install, test after dark and check the work against code.',
       },
       {
         title: 'Basement Lighting Layouts in South Cumminsville',
@@ -44,7 +44,7 @@ export const southCumminsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Basement Lighting',
     whyParagraph:
-      'Licensed electricians match the light to how the basement gets used, under a 1930s beam or a new poured ceiling. We use damp-labelled fixtures and GFCI breakers where moisture shows, keep every connection to code and quote one firm price.',
+      'Licensed electricians match the light to how the basement gets used, whether it sits under a 1930s beam or a new poured ceiling. Where moisture shows, we use damp-labeled fixtures and GFCI breakers, and every connection is kept to code under one firm price.',
     sharedFaqs: [
       {
         q: 'How much does basement lighting cost in South Cumminsville?',

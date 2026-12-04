@@ -27,7 +27,7 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Landen',
-        body: 'Plenty of houses here came with one big fluorescent kitchen box and lamps for everything else, leaving the counters and corners murky. When an existing light dies, try a new bulb, then the wall switch, the breaker and whether that dimmer handles LED. A new plan begins with where you chop, eat and sit, and the route from the garage to the family room. Spread the cans wide and shadows creep in; bunch them and the room turns flat. We go over the ceiling, plan placement, choose housings, wire, install and test, and suggest how many fixtures fit.',
+        body: 'Plenty of houses here came with one big fluorescent kitchen box and lamps for everything else, leaving the counters and corners murky. Before planning anything new, if an existing light dies, try a new bulb, then the wall switch, the breaker and whether that dimmer handles LED. A new plan begins with where you chop, eat and sit, and the route from the garage to the family room. Spacing is the balance to get right: spread the cans wide and shadows creep in, but bunch them and the room turns flat. We go over the ceiling and suggest how many fixtures fit, then plan placement, choose housings, wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Landen',
@@ -35,7 +35,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Landen',
-        body: 'LED cans draw very little, which counts on a panel already feeding electric heat. In a 1980s kitchen they spread even light down the counters. A finished media room gets soft, dimmable light without glare on the screen. Bathrooms take damp-listed trims over the tub. Accent cans can light a bar or shelves. They go years between changes and keep the ceiling clean.',
+        body: 'LED cans draw very little, which counts on a panel already feeding electric heat, and that light load lets you put them where each room needs them. In a 1980s kitchen they spread even light down the counters, and a finished media room gets soft, dimmable light without glare on the screen. Bathrooms take damp-listed trims over the tub, and accent cans can light a bar or shelves. Because they go years between changes and sit flush, they also keep the ceiling clean.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Recessed Lighting',

@@ -52,7 +52,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'Why do landscape lights fail after a few winters in Groesbeck?',
-        a: 'Almost always it’s the joints. A bare twist-on buried in wet soil corrodes, and the lights quit in order from the far end. Gel-sealed joints, cable rated for burial and a transformer with headroom hung above the snow hold up. NOAA counts about 100 freezing nights a year at the airport.',
+        a: 'Almost always it’s the joints. A bare twist-on buried in wet soil corrodes, and the lights quit in order from the far end. NOAA counts about 100 freezing nights a year at the airport, and that much freezing is hard on any connection left exposed, so gel-sealed joints, cable rated for burial and a transformer with headroom hung above the snow are what hold up.',
       },
     ],
   },

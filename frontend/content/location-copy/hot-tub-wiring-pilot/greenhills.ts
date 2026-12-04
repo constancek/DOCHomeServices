@@ -12,7 +12,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'Can you wire a hot tub at a townhouse in Greenhills?',
-      a: 'Often, yes. Townhouses here usually have a patio or small yard out back, so the line to the tub tends to be short, and the panel is the bigger question. If your building has an association, get its approval first. Renters need the owner to book the job.',
+      a: 'Often, yes. Townhouses here usually have a patio or small yard out back, so the line to the tub tends to be short, and the panel is the bigger question. If your building has an association, get its approval first, and renters need the owner to book the job.',
     },
     {
       q: 'Does hot tub wiring change for a house with no basement in Greenhills?',

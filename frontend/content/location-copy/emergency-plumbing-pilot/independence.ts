@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Independence',
-        body: 'Busy family homes wear out water heaters, and that ranks among the commonest weekend calls we get from Independence. A tank dripping from the bottom gets replaced, often the same day, and a heater that simply stopped heating may only need a part. Drains are the other big one. When the kitchen, laundry and a lower toilet all gurgle and back up together, the blockage sits in the main, and we clear it and look with a camera if it returns. Toilets that run nonstop or overflow get sorted too. We make things safe first, then complete the permanent fix.',
+        body: 'Busy family homes wear out water heaters, and that ranks among the commonest weekend calls we get from Independence. A tank dripping from the bottom gets replaced, often the same day, while a heater that simply stopped heating may only need a part. Drains are the other big one. When the kitchen, laundry and a lower toilet all gurgle and back up together, the blockage sits in the main, and we clear it and look with a camera if it returns. Toilets that run nonstop or overflow get sorted too. On every one of these calls, we make things safe first, then complete the permanent fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Independence',

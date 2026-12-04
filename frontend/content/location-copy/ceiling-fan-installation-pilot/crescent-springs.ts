@@ -31,7 +31,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Crescent Springs',
-        body: 'Several fixes in Crescent Springs need nothing but a screwdriver. Work around the fan tightening each blade screw and the canopy screws. Use the balancing clip that ships with most fans, moving it from blade to blade until the shake stops, and stick a weight where it worked. Try new batteries before blaming a remote, and check that the pull chain isn’t parked on off. Call us for a box never rated for a fan, any new circuit, cable or switch, a great-room ceiling past ladder height, and a motor that hums, smells warm or makes other lights flicker. We fit Recessed Lighting and Lighting Fixture Installation as well.',
+        body: 'Several fixes in Crescent Springs need nothing but a screwdriver. Work around the fan tightening each blade screw and the canopy screws. Use the balancing clip that ships with most fans, moving it from blade to blade until the shake stops, and stick a weight where it worked. Try new batteries before blaming a remote, and check that the pull chain isn’t parked on off. Call us for a box never rated for a fan, any new circuit, cable or switch, a great-room ceiling past ladder height, and a motor that hums, smells warm or makes other lights flicker, and if the room’s lighting is changing too, we fit Recessed Lighting and Lighting Fixture Installation as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Crescent Springs',

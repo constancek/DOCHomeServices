@@ -31,7 +31,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money if the AC has no service history, if you’ve just bought the place, if the drain has backed up or the floor gets wet near the indoor unit, or if a new rattle or squeal starts. Owners renting out a townhouse here should book too. Save it if the system was serviced last spring and nothing has changed. A tune-up also can’t revive an AC that blows warm or has frozen lines; that needs AC Repair. If we’ve already told you to replace the system, keep the money for AC Installation & Replacement. Window units don’t need us.',
+        body: 'Spend the money if the AC has no service history, if you’ve just bought the place, if the drain has backed up or the floor gets wet near the indoor unit, or if a new rattle or squeal starts, and owners renting out a townhouse here should book too. Save it if the system was serviced last spring and nothing has changed. Some problems are past what a tune-up can do: it can’t revive an AC that blows warm or has frozen lines, which needs AC Repair, and if we’ve already told you to replace the system, keep the money for AC Installation & Replacement. Window units don’t need us.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in North Bend',
@@ -40,11 +40,11 @@ export const northBend: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in North Bend Book AC Maintenance With Us',
     whyParagraph:
-      'Newer houses, townhouse rows and a handful of pre-war homes make up our work in North Bend. Every technician is licensed and insured, every hire is background-checked and drug-tested, and the price comes first.',
+      'Newer houses, townhouse rows and a handful of pre-war homes make up our work in North Bend, and the same crew standards apply to each. Every technician is licensed and insured, every hire is background-checked and drug-tested, and the price comes first.',
     sharedFaqs: [
       {
         q: 'What decides the cost of AC maintenance in North Bend?',
-        a: 'You pay one flat rate, quoted before we lift a tool. Central air or heat pump, plus where the indoor and outdoor units sit and how easy they are to reach, sets that rate. A worn part we spot is priced as a separate line, and it’s your call whether we replace it.',
+        a: 'You pay one flat rate, quoted before we lift a tool. That rate is set by whether you have central air or a heat pump, and by where the indoor and outdoor units sit and how easy they are to reach. A worn part we spot along the way is priced as a separate line, and it’s your call whether we replace it.',
       },
       {
         q: 'How many times a year does an AC need servicing?',

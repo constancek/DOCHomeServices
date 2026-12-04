@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'In East Walnut Hills, plumbing failures split two ways. In the big apartment and condo buildings, a blocked stack sends waste up into the lowest units, and in the older houses a supply pipe splits in hard cold. Census figures date about half the homes to 1939 or earlier and put a little over four in ten households in rentals. Associations, owners, landlords and tenants all call us. Our first job is stopping the water, and the price is fixed and agreed before repairs.',
+    'In East Walnut Hills, plumbing failures split two ways. In the big apartment and condo buildings, a blocked stack sends waste up into the lowest units, and in the older houses a supply pipe splits in hard cold. Census figures date about half the homes to 1939 or earlier and put a little over four in ten households in rentals, so our calls come from associations, owners, landlords and tenants alike. Whoever calls, our first job is stopping the water, and the price is fixed and agreed before repairs.',
   emergencyParagraph:
-    'A ceiling dripping from the flat overhead, or sewage spreading across a lower floor where children play, gets harder to undo each hour. About 100 freezing nights reach Cincinnati in a NOAA normal year, and an uninsulated line by an outer wall can give way on any. We reach most of the neighbourhood within the day, weekends no different.',
+    'A ceiling dripping from the flat overhead, or sewage spreading across a lower floor where children play, gets harder to undo each hour. Winter adds burst pipes to the list: about 100 freezing nights reach Cincinnati in a NOAA normal year, and an uninsulated line by an outer wall can give way on any of them. We reach most of the neighborhood within the day, weekends no different.',
   commonIntro:
     'Tall apartment buildings and pre-war houses share these streets, and these four emergencies make up most of what we fix in East Walnut Hills.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in East Walnut Hills',
-        body: 'About half the homes in East Walnut Hills were built before 1940, and their original supply pipe tends to corrode from the inside until a cold night finishes it off. In the large buildings, one cracked line can feed water through several ceilings before anyone finds the source. The damage spreads into joists, wiring and drywall quickly, and mold follows wet plaster. Our plumber isolates the line, opens only the wall or ceiling the leak needs, puts in new pipe and pressure-tests it before leaving. We then mark which lines run near cold exterior walls.',
+        body: 'About half the homes in East Walnut Hills were built before 1940, and their original supply pipe tends to corrode from the inside until a cold night finishes it off. In the large buildings, one cracked line can feed water through several ceilings before anyone finds the source. The damage spreads into joists, wiring and drywall quickly, and mold follows wet plaster. Our plumber isolates the line, opens only the wall or ceiling the leak needs, puts in new pipe and pressure-tests it, and before leaving we mark which lines run near cold exterior walls, since those are the ones the next cold night is most likely to find.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in East Walnut Hills',
@@ -37,12 +37,12 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in East Walnut Hills',
-        body: 'Close the main. In the older houses it usually sits where the service pipe enters the front of the house, and in apartment buildings the manager or association knows the riser valve. Tenants should close the valve under the leaking fixture and then report it. Keep away from the fixture, move rugs and electronics clear, and keep children well back from sewage. If you notice a gas odour, get outside and call the gas utility or 911.',
+        body: 'Start by closing the main. In the older houses it usually sits where the service pipe enters the front of the house, and in apartment buildings the manager or association knows where the riser valve is. Tenants should close the valve under the leaking fixture and then report it. Once the water is stopped, keep away from the fixture, move rugs and electronics clear, and keep children well back from any sewage. If you notice a gas odor at any point, get outside and call the gas utility or 911.',
       },
     ],
     whyTitle: 'Why Owners and Tenants in East Walnut Hills Call Us for Emergency Plumbing',
     whyParagraph:
-      'Our plumbers hold licences, pass background checks and answer seven days a week. Owners, associations and tenants here get one the day they call, a leak stopped first, a flat price with no weekend extra and a lasting repair.',
+      'Our plumbers hold licenses, pass background checks and answer seven days a week. Owners, associations and tenants here get one the day they call, with the leak stopped first, a flat price with no weekend extra and a repair that lasts.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in East Walnut Hills?',

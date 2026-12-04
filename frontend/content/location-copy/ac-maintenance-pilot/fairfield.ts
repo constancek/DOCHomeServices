@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Fairfield',
-        body: 'Electric heat leads gas in Fairfield by Census figures, which hints at a lot of heat pumps, though that count also folds in electric furnaces and baseboard. A heat pump runs in both seasons, so it’s seen twice, in spring for cooling and again in fall, when its reversing valve and defrost cycle are tested. Central air paired with a gas furnace only needs the spring trip. Mini-split heads get washed along with their filters.',
+        body: 'Census figures show electric heat ahead of gas in Fairfield, which suggests plenty of heat pumps here, though that count also takes in electric furnaces and baseboard heaters. The kind of system decides how often we visit. A heat pump cools in summer and heats in winter, so we see it twice: in spring for the cooling side, and again in fall, when we test its reversing valve and defrost cycle. Central air paired with a gas furnace only needs the spring trip, because the air conditioner sits idle all winter. Mini-split heads get washed along with their filters on the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'How often should a heat pump or AC be serviced?',
-        a: 'Plain central air needs a yearly visit, best booked in spring before summer heat and while openings are easy to find. Heat pumps work through winter as well, so they also get a fall appointment. Landlords often line up every unit on one day.',
+        a: 'Plain central air needs a yearly visit, best booked in spring before summer heat arrives and while appointment openings are easy to find. Heat pumps keep working through winter to heat the house, so they also get a fall appointment. Landlords with several units often line up every one of them on a single day.',
       },
       {
         q: 'What AC upkeep can I safely handle?',

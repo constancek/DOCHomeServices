@@ -31,7 +31,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Cleves',
-        body: 'An honest walk-through decides it. Our plumber follows supply lines from where water enters to every fixture, notes scale, aging materials and old leak stains, and asks what you and your family have spotted yourselves. Widespread rust, recurring drips, or galvanized and polybutylene throughout make complete replacement the smarter investment. A single bad branch inside otherwise healthy plumbing gets repaired by itself. Families planning additions frequently combine both projects while framing sits open. Code-required permits are pulled by us, and your signed price sheet precedes any cutting.',
+        body: 'An honest walk-through decides it. Our plumber follows supply lines from where water enters to every fixture, notes scale, aging materials and old leak stains, and asks what you and your family have spotted yourselves. Widespread rust, recurring drips, or galvanized and polybutylene throughout make complete replacement the smarter investment, while a single bad branch inside otherwise healthy plumbing gets repaired by itself. Families planning additions frequently combine both projects while framing sits open. Whichever way it goes, code-required permits are pulled by us, and your signed price sheet precedes any cutting.',
       },
       {
         title: 'Living at Home During a Repipe in Cleves',

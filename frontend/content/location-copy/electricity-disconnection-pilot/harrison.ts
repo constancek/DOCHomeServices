@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'After the Whitewater River flooded in August 2026, some houses in Harrison were left with panels that had been under water, and those stay dead until a licensed electrician replaces what the water reached and an inspector signs it off. The housing here is young, and by Census figures half the homes went up in 1992 or later, so on most streets a cut service follows storm or impact damage, or recent work that failed inspection. The price is set in writing after we find the fault.',
   emergencyParagraph:
-    'Floodwater or not, a house with its meter pulled loses the heat pump or furnace, the cooling and the sump pump, which turns expensive quickly. Don’t let anyone near a meter box wrenched off its wall. A downed line is for 911 and Duke Energy Ohio before anything else. We reach most of these the same day, weekends too.',
+    'Floodwater or not, a house with its meter pulled loses the heat pump or furnace, the cooling and the sump pump, which turns expensive quickly. Some of these situations are dangerous as well: don’t let anyone near a meter box wrenched off its wall, and a downed line is for 911 and Duke Energy Ohio before anything else. We reach most of these the same day, weekends too.',
   commonIntro:
     'In the subdivisions, apartment buildings and older streets of Harrison, these are the causes we run into most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'If my apartment in Harrison has no power, who arranges the repair?',
-      a: 'Your landlord or the management company handles it, so put the problem to them in writing. Under ORC 5321.04, an Ohio landlord has to keep the wiring they provide safe and usable. We restore power, not leases. If the failed part sits on a shared meter bank, the condo or apartment association may need to approve the work.',
+      a: 'Your landlord or the management company handles it, so put the problem to them in writing. Under ORC 5321.04, an Ohio landlord has to keep the wiring they provide safe and usable, and we restore power, not leases, so the call to us comes from them. If the failed part sits on a shared meter bank, the condo or apartment association may need to approve the work as well.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Harrison',
-        body: 'In Harrison, newer houses mostly get tagged after a failed inspection or work that skipped the permit, older ones for an unsafe panel, absent grounding or bare conductors. Either way the message is to keep the power off, and a tidy-up won’t change it. The tag goes once a licensed electrician has put the cause right and an inspector has passed the job. Keep the tag or door hanger, since the reason is usually on it. Never take a lock off a meter yourself. In Ohio that is a crime, and it would put current into equipment already condemned.',
+        body: 'In Harrison, newer houses mostly get tagged after a failed inspection or work that skipped the permit, and older ones for an unsafe panel, absent grounding or bare conductors. Either way the message is to keep the power off, and a tidy-up won’t change it; the tag goes only once a licensed electrician has put the cause right and an inspector has passed the job. Keep the tag or door hanger, since the reason is usually on it. Never take a lock off a meter yourself, because in Ohio that is a crime, and it would put current into equipment already condemned.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Harrison',
-        body: 'A rental waiting for its next tenant, or a house left empty after the August flood, gets checked with extra care before the service goes live again. Sometimes a quick inspection covers it, sometimes it ends with a replacement panel, and you hear which once we’ve looked. On an older house still running its original gear, rebuilding the same setup costs about as much in labour, permit and inspection as a correctly sized modern service, so both get priced.',
+        body: 'A rental waiting for its next tenant, or a house left empty after the August flood, gets checked with extra care before the service goes live again. Sometimes a quick inspection covers it and sometimes it ends with a replacement panel, and you hear which once we’ve looked. On an older house still running its original gear, rebuilding the same setup costs about as much in labor, permit and inspection as a correctly sized modern service, so we price both for you to compare.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Harrison Choose Us for Disconnection Repair',
@@ -50,11 +50,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'How long will I be without power in Harrison?',
-        a: 'Most of our repairs here wrap up before the day is out. The inspector’s calendar governs what follows, and we have no say over it, so the inspection request goes in with your booking. Of everything we can do, that brings the lights back soonest.',
+        a: 'Most of our repairs here wrap up before the day is out, so the part we control is usually short. What comes next is the inspector’s visit, and the inspector’s calendar sets that date, not us. For that reason the inspection request goes in at the same time as your booking, which is the quickest way we have to bring the lights back.',
       },
       {
         q: 'Is it legal to plug the meter back in myself in Harrison?',
-        a: 'No. Ohio makes it a criminal offence to tamper with the utility’s lock or meter. There was also a fault behind the cut, and power that comes back before the repair and inspection lands straight in equipment that already failed.',
+        a: 'No. Ohio makes it a criminal offense to tamper with the utility’s lock or meter. It wouldn’t fix anything either, because there was a fault behind the cut, and power that comes back before the repair and inspection lands straight in equipment that already failed.',
       },
     ],
   },

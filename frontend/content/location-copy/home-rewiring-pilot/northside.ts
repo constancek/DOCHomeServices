@@ -31,11 +31,11 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Northside',
-        body: 'Plenty of calls here end smaller than people expect. Once testing shows where the trouble lives, a few bad runs, a single room or a set of two-slot receptacles getting grounded replacements counts as partial work. If original cable or knob-and-tube shows up across most of the house, a full rewire gets priced next to that partial option, and the choice stays yours. GFCI receptacles in a bathroom, kitchen, garage or on the porch can trip and take other outlets down with them. A lone dead receptacle is normally the device, and a fuse box sitting on healthy wire may only call for swapping the panel.',
+        body: 'Plenty of calls here end smaller than people expect. Once testing shows where the trouble lives, a few bad runs, a single room or a set of two-slot receptacles getting grounded replacements counts as partial work. If original cable or knob-and-tube shows up across most of the house, a full rewire gets priced next to that partial option, and the choice stays yours. Some problems turn out smaller still. GFCI receptacles in a bathroom, kitchen, garage or on the porch can trip and take other outlets down with them, a lone dead receptacle is normally the device, and a fuse box sitting on healthy wire may only call for swapping the panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Northside',
-        body: 'Nobody has to move out. We take the house in sections, and you know in advance which part loses power and when. Exactly which plaster gets cut is listed in your signed scope, and owners with an upstairs tenant get a schedule they can share. Cincinnati contracts electrical plan review and inspection to Inspection Bureau, Inc. (IBI). We file the permit and stand with the inspector at the final walk-through.',
+        body: 'Nobody has to move out. We take the house in sections, and you know in advance which part loses power and when. Exactly which plaster gets cut is listed in your signed scope, and owners with an upstairs tenant get a schedule they can share. On the permit side, Cincinnati contracts electrical plan review and inspection to Inspection Bureau, Inc. (IBI), so we file the permit with them and stand with the inspector at the final walk-through.',
       },
     ],
     whyTitle: 'Why Families and Landlords in Northside Choose Us for Home Rewiring',

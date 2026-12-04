@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Milford has old river-town houses and big apartment buildings. By Census count, half the households rent, the median home dates to 1968, and about one in five predates 1940. Near the Little Miami, the old houses keep wet basements, leaky window frames and ductwork that hauls dust upstairs. In the apartment buildings, the owner signs off on any equipment. A test always happens before a quote, the price is settled before we lift a tool, and a filter swap gets recommended when that’s all it needs.',
+    'Milford has old river-town houses and big apartment buildings, and the air problems differ between them. By Census count, half the households rent, the median home dates to 1968, and about one in five predates 1940. Near the Little Miami, the old houses keep wet basements, leaky window frames and ductwork that hauls dust upstairs, while in the apartment buildings the owner signs off on any equipment. In both, a test always happens before a quote, the price is settled before we lift a tool, and a filter swap gets recommended when that’s all it needs.',
   commonIntro:
     'In houses and apartments in Milford, the air complaints we hear most are these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const milford: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Milford',
-        body: 'We take readings before we suggest anything. That means airborne dust and particles, humidity, and any signs of moisture on walls, floors or ceilings. In the older houses in Milford, we spend extra time in the basement and on the ductwork, since that is where damp and dust usually start. In apartments we look at the unit’s filter and air handler. Afterward you get a plain list of what the readings support, perhaps a whole-home purifier, a media filter, a dehumidifier or extra ventilation, each with a flat price. Nothing goes in until you agree to it.',
+        body: 'We take readings before we suggest anything, covering airborne dust and particles, humidity, and any signs of moisture on walls, floors or ceilings. Where we look depends on the home. In the older houses in Milford, we spend extra time in the basement and on the ductwork, since that is where damp and dust usually start, while in apartments we look at the unit’s filter and air handler. Afterward you get a plain list of what the readings support, perhaps a whole-home purifier, a media filter, a dehumidifier or extra ventilation, each with a flat price. Nothing goes in until you agree to it.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend the money when the readings and the household agree. A teenager with asthma, a cat that sheds on every couch, a basement that smells like a root cellar, or January air dry enough to split knuckles all justify equipment. A filter packed with grey fuzz doesn’t; replace it and see. Seepage through a foundation wall or a dripping pipe has to be fixed before a dehumidifier makes sense. For one stale back bedroom, a portable purifier does the job. Gas smells and carbon monoxide alarms are emergencies to call in, not air-quality appointments. Between visits, swap filters once they look dirty and run the bath fan during showers.',
+        body: 'Spend the money when the readings and the household agree. A teenager with asthma, a cat that sheds on every couch, a basement that smells like a root cellar, or January air dry enough to split knuckles all justify equipment. A filter packed with gray fuzz doesn’t; replace it and see whether the air changes. In the same way, seepage through a foundation wall or a dripping pipe has to be fixed before a dehumidifier makes sense, and for one stale back bedroom a portable purifier does the job. Gas smells and carbon monoxide alarms sit in another category altogether: they are emergencies to call in, not air-quality appointments. Between visits, swap filters once they look dirty and run the bath fan during showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Milford',

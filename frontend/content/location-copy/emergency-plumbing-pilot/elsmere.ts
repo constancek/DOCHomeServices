@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Elsmere has a few hundred mobile homes, and when a deep cold snap arrives, the water line running under one of them is often the first thing in the city to split. Census figures put the median house at 1970, with about one in five built since 2000, so the rest of the call list mixes worn fittings in older houses with failed fixtures in newer ones. Three households in four own their home. We stop the water first and settle a flat price with you before the repair.',
+    'Elsmere has a few hundred mobile homes, and when a deep cold snap arrives, the water line running under one of them is often the first thing in the city to split. Census figures put the median house at 1970, with about one in five built since 2000, so the rest of the call list mixes worn fittings in older houses with failed fixtures in newer ones. Three households in four own their home, so most calls come straight from the person living there. We stop the water first and settle a flat price with you before the repair.',
   emergencyParagraph:
-    'Sewage near a bedroom where children sleep, or a burst line over a finished room, does more harm every hour. Below freezing, a line under a mobile home can crack. If there is a gas smell, get out and call the gas company or 911 from the yard. Most calls in Elsmere see a plumber the same day, Sundays included.',
+    'Sewage near a bedroom where children sleep, or a burst line over a finished room, does more harm every hour it is left. Cold brings its own risk, because below freezing a line under a mobile home can crack. If there is a gas smell, get out and call the gas company or 911 from the yard. Most calls in Elsmere see a plumber the same day, Sundays included.',
   commonIntro:
     'Mobile homes, mid-century houses and newer builds all sit inside Elsmere, and these four emergencies cover most of our calls there.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Elsmere',
-        body: 'Close the main shutoff. In a mobile home it is often on the line where it comes up from the ground beneath the home, and in a house it usually sits near the heater or the front wall. Stop using the fixture that failed. Keep children away from dirty water, unplug what you can safely reach and move belongings off the wet floor. We talk you through the rest on the phone.',
+        body: 'Close the main shutoff first. In a mobile home it is often on the line where it comes up from the ground beneath the home, and in a house it usually sits near the heater or the front wall. Then stop using the fixture that failed, so no more water goes into a line that can’t carry it. Keep children away from dirty water, unplug what you can safely reach and move belongings off the wet floor. We talk you through the rest on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Call Us for Emergency Plumbing',
     whyParagraph:
-      'Our plumbers carry licences and clean background checks, answer seven days a week and reach most of Elsmere within the day. Each one stops the water, prices the job before work, charges the same on Sunday and fixes the cause.',
+      'Our plumbers carry licenses and clean background checks, answer seven days a week and reach most of Elsmere within the day. Each one stops the water, prices the job before work, charges the same on Sunday and fixes the cause.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in Elsmere?',

@@ -4,13 +4,13 @@ export const melbourne: LocationServiceCopy = {
   localParagraph:
     'Electric heat runs more homes in Melbourne than gas does. Census figures put electricity at more than half and utility gas near one home in seven, and close to a third of the houses were standing by 1939. That combination means a ductless head here often warms a bedroom in January as well as cooling it in July, usually in a room the original house never piped for air. Our technician pins down the failure and tells you the flat rate before taking anything apart.',
   emergencyParagraph:
-    'NOAA normals put the January low near 23F, so a mini-split heating a bedroom in Melbourne is urgent when it fails. Infants, older relatives and anyone sick or short of breath feel it first. A head spilling water, a scorched smell or a repeat-tripping breaker means the breaker stays off. We reach most calls that day, weekends too.',
+    'NOAA normals put the January low near 23F, so a mini-split heating a bedroom in Melbourne is urgent when it fails, and infants, older relatives and anyone sick or short of breath feel it first. If a head is spilling water, you smell scorching or the breaker keeps tripping, leave that breaker off. We reach most calls that day, weekends too.',
   commonIntro:
     'Many of these ductless systems carry the winter heat as well as the summer cooling, which shapes the calls we get from Melbourne.',
   localFaqs: [
     {
       q: 'Which office handles a mini-split replacement permit for Melbourne?',
-      a: 'Kentucky requires a permit whenever a heat pump or condensing unit is replaced, and a ductless system counts as a heat pump. The state names Campbell County Planning, Zoning and Building Inspection as the HVAC office covering Melbourne. Repairs skip the permit entirely. For a replacement, we file it.',
+      a: 'Kentucky requires a permit whenever a heat pump or condensing unit is replaced, and a ductless system counts as a heat pump. The state names Campbell County Planning, Zoning and Building Inspection as the HVAC office covering Melbourne. A repair skips the permit entirely, so this only comes up when the system needs replacing, and in that case we file it with the county.',
     },
     {
       q: 'Why does the mini-split heating my upstairs blow cool air in Melbourne?',
@@ -33,7 +33,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Melbourne',
-        body: 'A house from the 1930s says little about the mini-split on its wall, which went in decades later, so size up the unit instead. Blower motors, thermistors, condensate pumps and flare fittings that weep refrigerant are everyday repairs. When the compressor quits, the coil itself is leaking or breakdowns become a habit, we price a new system next to the fix. A control board nobody stocks anymore settles it. You choose between the two prices. Kentucky requires a permit for the replacement, and we file it with the county office.',
+        body: 'A house from the 1930s says little about the mini-split on its wall, which went in decades later, so size up the unit instead. Blower motors, thermistors, condensate pumps and flare fittings that weep refrigerant are everyday repairs. When the compressor quits, the coil itself is leaking or breakdowns become a habit, we price a new system next to the fix, and a control board nobody stocks anymore settles the question outright. You choose between the two prices. If you choose replacement, Kentucky requires a permit for it, and we file it with the county office.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Mini-Split Repair',
@@ -50,7 +50,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'What causes a mini-split to leak water or blow warm air?',
-        a: 'Leaks at the indoor head almost always trace to a blocked or kinked condensate line, or a dirty filter that let the coil ice up. Warm air in cooling mode starts with the remote setting and the filters. After that, suspect refrigerant loss or a failed part. Ice on the lines means switch it off.',
+        a: 'Leaks at the indoor head almost always trace to a blocked or kinked condensate line, or a dirty filter that let the coil ice up. Warm air in cooling mode starts with the remote setting and the filters, and once those check out, suspect refrigerant loss or a failed part. If you see ice on the lines, switch the unit off and call us.',
       },
     ],
   },

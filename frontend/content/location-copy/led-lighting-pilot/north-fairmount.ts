@@ -27,15 +27,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in North Fairmount',
-        body: 'Incandescent bulbs make light the wasteful way, by heating a thin filament white-hot, and most of what you pay for leaves as heat. LED skips that step. Current crosses a semiconductor and the chip glows, staying cool, drawing far less electricity and outlasting the old bulbs many times over. Our visit goes room by room. We see how you use the space, suggest fixtures and where each should hang, map out the connections, put it all in, then check the light level and make sure it passes code. A quick test first is worth it, with a bulb you know works and a look at the breaker.',
+        body: 'Incandescent bulbs make light the wasteful way, by heating a thin filament white-hot, and most of what you pay for leaves as heat. LED skips that step, because current crosses a semiconductor and the chip glows, staying cool, drawing far less electricity and outlasting the old bulbs many times over. Our visit goes room by room. We see how you use the space, suggest fixtures and where each should hang, map out the connections, put it all in, then check the light level and make sure it passes code. If a light has simply stopped working, a quick test is worth doing before you call, with a bulb you know works and a look at the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in North Fairmount',
-        body: 'A dimmer from the incandescent days expects a big, steady load. LED lamps ask for very little, so you get humming or a nervous flicker. A dimmer designed around LED loads cures it, a modest job and no hidden wiring fault. Hillside houses here often need cloth-covered leads or worn switch boxes brought up to today’s code. Lighting under kitchen cabinets, recessed housings and an extra circuit count as real wiring work. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file for one where needed. Nothing gets cut into until you’ve okayed the wiring price.',
+        body: 'A dimmer from the incandescent days expects a big, steady load, and LED lamps ask for very little, so you get humming or a nervous flicker. A dimmer designed around LED loads cures it, a modest job and no sign of a hidden wiring fault. Bigger jobs are another matter, since hillside houses here often need cloth-covered leads or worn switch boxes brought up to today’s code, and lighting under kitchen cabinets, recessed housings and an extra circuit count as real wiring work. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file for one where needed. Nothing gets cut into until you’ve okayed the wiring price.',
       },
       {
         title: 'LED Color Temperature by Room in North Fairmount',
-        body: 'Pick warm lamps, near 2700K, for the parlour and bedrooms, since they look right inside the glass shades these older houses still have. A bathroom or kitchen wants a step crisper, at 3000K. For the kitchen, read the CRI on the box too, because a high-CRI lamp makes tomatoes look red and bread golden while a cheap one turns dinner grey. Put a dimmer on the front room so one light can go from homework to late television.',
+        body: 'Pick warm lamps, near 2700K, for the parlor and bedrooms, since they look right inside the glass shades these older houses still have. A bathroom or kitchen wants a step crisper, at 3000K. For the kitchen, read the CRI on the box too, because a high-CRI lamp makes tomatoes look red and bread golden while a cheap one turns dinner gray. Put a dimmer on the front room so one light can go from homework to late television.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for LED work in North Fairmount?',
-        a: 'LED fixtures are cheap now. You pay mainly for labour and wiring, such as recessed housings, a run beneath the kitchen cabinets, a fresh circuit or a dimmer swap. We set a flat price before starting, based on the fixture count, how tricky the install gets and which lighting you choose. Qualifying homeowners can use financing.',
+        a: 'Most of the bill is labor and wiring rather than fixtures, because LED fixtures are cheap now. That labor covers work such as recessed housings, a run beneath the kitchen cabinets, a fresh circuit or a dimmer swap. We set a flat price before starting, based on the fixture count, how tricky the install gets and which lighting you choose, and qualifying homeowners can use financing.',
       },
       {
         q: 'Why are the LEDs I just put in flickering on the dimmer?',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'What colour temperature goes in a kitchen versus a bedroom?',
-        a: 'Bedrooms and living rooms feel right in warm light around 2700K. Kitchens and bathrooms suit 3000K, and in the kitchen a high-CRI lamp keeps food colours honest. A workbench in the basement can go cooler still. A dimmer earns its place anywhere one room does two jobs.',
+        a: 'Bedrooms and living rooms feel right in warm light around 2700K. Kitchens and bathrooms suit 3000K, and in the kitchen a high-CRI lamp keeps food colors honest. A workbench in the basement can go cooler still. Wherever one room does two jobs, a dimmer earns its place by letting the same lamps cover both.',
       },
     ],
   },

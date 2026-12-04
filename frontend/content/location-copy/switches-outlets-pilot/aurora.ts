@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Duplexes and small four-unit buildings make up more than a fifth of the housing in Aurora, alongside old river-town houses. Census figures place the median build at 1952, with close to four in ten homes from before 1940. Those decades wired rooms sparingly, so cords wander from one handy receptacle and a few boxes carry no ground. A meter goes on the outlet, the line feeding it and the panel before any quote. If a reset settles it, you’ll know, and the price is fixed before anyone starts.',
+    'Duplexes and small four-unit buildings make up more than a fifth of the housing in Aurora, alongside old river-town houses. Census figures place the median build at 1952, with close to four in ten homes from before 1940, and those decades wired rooms sparingly. The result is cords wandering from one handy receptacle and a few boxes that carry no ground. Before any quote, a meter goes on the outlet, the line feeding it and the panel. If a reset settles it, you’ll know, and if it takes more, the price is fixed before anyone starts.',
   emergencyParagraph:
-    'A scorched or hot receptacle, a switch throwing sparks, or anyone shocked by a fixture in Aurora means a call to us right away. Snap that breaker off only if you’re standing somewhere dry. At the first whiff of smoke, everyone leaves the house and someone dials 911. We usually arrive the same day, Saturdays and Sundays included.',
+    'A scorched or hot receptacle, a switch throwing sparks, or anyone shocked by a fixture in Aurora means a call to us right away. While you wait, snap that circuit’s breaker off, but only if you’re standing somewhere dry, since water and a live panel don’t mix. If you smell smoke at any point, forget the panel: everyone leaves the house and someone dials 911. We usually arrive the same day, Saturdays and Sundays included.',
   commonIntro:
     'From the old riverfront houses to the two-family buildings in Aurora, these jobs come up most.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Aurora',
-        body: 'In Aurora, the receptacles we check first for GFCI protection sit in older basements, laundry corners and on outside walls near the river. A GFCI listens for a mismatch between current departing and current returning. Any shortfall means some is slipping out, possibly through a person, and the device opens the circuit quickly. That leak is what it reacts to, not water, though water is usually behind it. Code wants GFCIs in basements, garages, bathrooms, kitchens and outdoors. USB receptacles help in a rental kitchen or a bedroom where phones and tablets charge overnight.',
+        body: 'In Aurora, the receptacles we check first for GFCI protection sit in older basements, laundry corners and on outside walls near the river. A GFCI listens for a mismatch between current departing and current returning, and any shortfall means some is slipping out, possibly through a person, so the device opens the circuit quickly. That leak is what it reacts to, not water, though water is usually behind it, and those damp spots are why code wants GFCIs in basements, garages, bathrooms, kitchens and outdoors. While we’re working through the outlets, a rental kitchen or a bedroom where phones and tablets charge overnight is a good place for a USB receptacle.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Aurora',
-        body: 'Before the van rolls in Aurora, try three easy things. A popped reset on a GFCI, often in a bath, basement or garage, can darken receptacles elsewhere, so press it. A breaker that flipped can be pushed back once. A wall switch may also rule the dead outlet, so work it. USB receptacles and smart switches are niceties rather than repairs. Hands off, though, when an outlet or switch feels warm, buzzes, shows scorching or throws sparks, or when the breaker falls straight back off; that’s licensed electrician work.',
+        body: 'Before the van rolls in Aurora, try three easy things. A popped reset on a GFCI, often in a bath, basement or garage, can darken receptacles elsewhere, so press it. A breaker that flipped can be pushed back once. A wall switch may also rule the dead outlet, so work it. Beyond those checks, USB receptacles and smart switches are niceties rather than repairs. An outlet or switch that feels warm, buzzes, shows scorching or throws sparks, or a breaker that falls straight back off, is a different matter: hands off, because that’s licensed electrician work.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Aurora',
-        body: 'In older houses and two-family buildings in Aurora, the panel and the wiring are tested before new receptacles go in. If the panel has no capacity left, Electrical Panel Replacement goes on its own line. If the wiring is too worn to take more load, Home Rewiring does too. You choose what happens. Everything is installed to code, and we pull the permit and arrange the inspection where one is required.',
+        body: 'In older houses and two-family buildings in Aurora, the panel and the wiring are tested before new receptacles go in, because new outlets only help if what feeds them can carry more. If the panel has no capacity left, Electrical Panel Replacement goes on its own line of the quote, and if the wiring is too worn to take more load, Home Rewiring does too, so you choose what happens. Everything is installed to code, and we pull the permit and arrange the inspection where one is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Switches and Outlets',

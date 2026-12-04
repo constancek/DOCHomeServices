@@ -12,7 +12,7 @@ export const mountRepose: LocationServiceCopy = {
     },
     {
       q: 'Who issues electrical permits for yard lighting in Mount Repose?',
-      a: 'Line-voltage fixtures or a new circuit usually need one. The area is unincorporated Miami Township, so electrical permits come from Clermont County Permit Central, often after township zoning approval. We pull the permit whenever one applies.',
+      a: 'Clermont County Permit Central issues them, often after township zoning approval, because the area is unincorporated Miami Township. A permit usually comes into play when the job adds line-voltage fixtures or a new circuit, and we pull the permit whenever one applies.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mount Repose',
-        body: 'Before any digging you get the price, figured from fixture count and cable distance. Most systems run low-voltage on a 12-volt transformer with spare capacity, so lamps can be added as trees grow, on a GFCI outlet away from drifting snow. Ground-rated cable matched to each run and sealed joints replace twist caps that corrode in damp soil within a season or two.',
+        body: 'Before any digging you get the price, figured from fixture count and cable distance. Most systems run low-voltage on a 12-volt transformer, plugged into a GFCI outlet away from drifting snow and sized with spare capacity so lamps can be added as trees grow. The cable is ground-rated and matched to each run, and every joint is sealed, replacing the twist caps that corrode in damp soil within a season or two.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Landscape Lighting',

@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'Out in Miami Township, Mount Repose gets plumbing calls for a toilet that won’t stop running, a tap that drips or a shower valve worn past saving. The median house dates from 1978 by Census count, and two in five went up in the 1960s and 1970s, so many still carry their first stop valves and flush parts. More than four in five homes are detached, and nearly nine in ten are owner-occupied. We work out the cause, and you approve one fixed price before we begin.',
   emergencyParagraph:
-    'If a washer hose splits or a toilet overflows upstairs, water heads for the ceiling below and every hour it runs makes the fix bigger. Close the main valve and keep elderly relatives off the wet floor. From around October 25, the National Weather Service’s first-freeze date, pipes along outside walls can freeze. Most repairs are same-day, weekends included.',
+    'If a washer hose splits or a toilet overflows upstairs, water heads for the ceiling below, and every hour it runs makes the fix bigger. Close the main valve and keep elderly relatives off the wet floor. Cold weather brings its own leaks, because from around October 25, the National Weather Service’s first-freeze date, pipes along outside walls can freeze. Most repairs are same-day, weekends included.',
   commonIntro:
     'In the 1960s and 1970s houses off State Route 28 in Mount Repose, owners most often call about these.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Repose',
-        body: 'A single faucet in Mount Repose that loses its push usually has grit in the aerator, so rinse it first. When the kitchen, baths and laundry all weaken together, a stop valve or the supply line feeding the house is failing. A tub that clogs again soon after clearing holds hair in the trap or something further down, and we sort out which before fixing it. Preventive visits catch worn stops and flappers early.',
+        body: 'A single faucet in Mount Repose that loses its push usually has grit in the aerator, so rinse it first. When the kitchen, baths and laundry all weaken together, a stop valve or the supply line feeding the house is failing. A tub that clogs again soon after clearing holds hair in the trap or something further down, and we sort out which before fixing it. Worn parts like these tend to give warning, and preventive visits catch tired stops and flappers early.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Plumbing Repair',

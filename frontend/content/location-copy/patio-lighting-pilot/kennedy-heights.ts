@@ -31,11 +31,11 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Kennedy Heights',
-        body: 'In Kennedy Heights, back yards host supper on warm nights, a grill on weekends and neighbors lingering on the stoop, so each use gets its own kind of light. The picnic table and the grill take brighter light. The lawn chairs sit under a warmer strand. The steps and the patio edge get low markers. We pace the yard with you, decide on fixtures and spots, hang everything rated for weather and come back after sunset to adjust. People stay out longer and the house has fewer black corners. A yard this size usually wraps up in a single day.',
+        body: 'In Kennedy Heights, back yards host supper on warm nights, a grill on weekends and neighbors lingering on the stoop, so each use gets its own kind of light. The picnic table and the grill take brighter light, the lawn chairs sit under a warmer strand, and the steps and the patio edge get low markers. We pace the yard with you, decide on fixtures and spots, hang everything rated for weather and come back after sunset to adjust. A yard this size usually wraps up in a single day, and afterward people stay out longer and the house has fewer black corners.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Kennedy Heights',
-        body: 'In Kennedy Heights, older homes seldom have any exterior outlet near the seating, so a new line usually exits through the foundation or a soffit and sometimes crosses under turf. That run is priced first. GFCI guards it, splices sit in sealed gasketed boxes, and a switch inside controls it. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we file whenever one applies.',
+        body: 'In Kennedy Heights, older homes seldom have any exterior outlet near the seating, so a new line usually exits through the foundation or a soffit and sometimes crosses under turf. That run is priced first, and once it is in, GFCI guards it, its splices sit in sealed gasketed boxes and a switch inside controls it. Inspection Bureau, Inc. (IBI) reviews electrical permits for the city, and we file whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'How do yard lights stay safe through rain and frost in Kennedy Heights?',
-        a: 'GFCI trips the moment moisture creates a leakage path. Fixtures carry wet ratings in the open and damp ratings under cover, connections are sealed instead of taped, and strands hang from steel wire. NOAA logs about 100 nights a year at or below freezing, so seals and boxes are chosen to last.',
+        a: 'Protection starts at the GFCI, which trips the moment moisture creates a leakage path. Fixtures carry wet ratings in the open and damp ratings under cover, connections are sealed instead of taped, and strands hang from steel wire. NOAA logs about 100 nights a year at or below freezing, so seals and boxes are chosen to last through all of them.',
       },
     ],
   },

@@ -4,13 +4,13 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Seven in ten homes in Evanston were built before 1940, Census figures show, mostly single houses and doubles on narrow lots. Some of those houses still run on fuses, or on a small breaker panel added decades back that runs out of room once central air or a new kitchen goes in. Some streets are mostly owner-occupied and others mostly rented. Our electrician opens the panel, traces the feed and checks the meter base, tells you if a repair is enough, and fixes the price before anything is removed.',
   emergencyParagraph:
-    'We want to hear today about a panel that smells like burning, feels hot, buzzes or sparks, or a breaker that won’t reset. If a leak has wet the panel, leave it untouched. Only touch a breaker if the area is dry. With smoke or fire, leave and call 911. Most calls get a same-day visit, weekends included.',
+    'We want to hear today about a panel that smells like burning, feels hot, buzzes or sparks, or a breaker that won’t reset. If a leak has wet the panel, leave it untouched, and only touch a breaker if the floor and the area around it are dry. With smoke or fire, leave the house and call 911. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Across the older houses and doubles of Evanston, from the streets near Xavier to the blocks off Montgomery Road, these are the signs that come up most:',
   localFaqs: [
     {
       q: 'I rent near Xavier in Evanston and my power keeps tripping. What should I do?',
-      a: 'Write to your landlord, noting when it happens and what was running. In Ohio, ORC 5321.04 (A)(4) says supplied electrical fixtures must be kept in good and safe working order by the landlord, so the owner books the work. We replace panels, not leases. A hot smell from the panel should go to the landlord that day.',
+      a: 'Write to your landlord, noting when it happens and what was running at the time. In Ohio, ORC 5321.04 (A)(4) says supplied electrical fixtures must be kept in good and safe working order by the landlord, so the owner books the work. We replace panels, not leases, which is why the request has to start with them. A hot smell from the panel is more serious and should go to the landlord that day.',
     },
     {
       q: 'Does the historic district on Montgomery Road change panel work in Evanston?',
@@ -33,11 +33,11 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Evanston',
-        body: 'Nothing gets replaced just because the house is old. A breaker that no longer latches, a terminal that has blackened its wire, or one failed circuit is fixable, and a sound panel stays on the wall. Screw-in fuses, a panel with no slot for the circuits a remodeled kitchen needs, char marks, or a panel nobody makes parts for gets replaced. You see both prices. Before calling, try the breaker once and watch it. Then walk round the bathroom, kitchen, basement and outdoor GFCIs, because one that has tripped can cut several others.',
+        body: 'Nothing gets replaced just because the house is old. A breaker that no longer latches, a terminal that has blackened its wire, or one failed circuit is fixable, and a sound panel stays on the wall. Screw-in fuses, a panel with no slot for the circuits a remodeled kitchen needs, char marks, or a panel nobody makes parts for gets replaced, and either way you see both prices. Before calling, try the breaker once and watch it, then walk round the bathroom, kitchen, basement and outdoor GFCIs, because one that has tripped can cut several others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Evanston',
-        body: 'Capacity matches the house as it’s used now and what’s coming, perhaps central air, not the label on the panel coming out. If the meter base or service line is worn, the job widens, and the quote shows it. Duke Energy Ohio cuts power at its meter for the day of the swap. Inside city limits, IBI inspects electrical permits, and we file ours.',
+        body: 'We size capacity to the house as it’s used now and to what’s coming, perhaps central air, not to the label on the panel coming out. If the meter base or service line turns out to be worn, the job widens to cover it, and the quote shows that before we start. On the day of the swap, Duke Energy Ohio cuts power at its meter, and inside city limits IBI inspects the electrical permit afterward, which we file for you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         q: 'What signs say my panel in Evanston needs replacing?',
-        a: 'With so many homes here built before 1940, screw-in fuses, or a panel that trips whenever central air runs, are what owners call about most. Breakers that trip often, dimming lights, a burning smell, scorch marks and a warm cover all point the same way.',
+        a: 'With so many homes here built before 1940, screw-in fuses, or a panel that trips whenever central air runs, are what owners call about most, because those boxes were never meant for that kind of load. Beyond those, breakers that trip often, dimming lights, a burning smell, scorch marks and a warm cover all point the same way, toward a panel due for replacement.',
       },
       {
         q: 'Can I replace my own electrical panel in Evanston?',

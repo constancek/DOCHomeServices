@@ -31,11 +31,11 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Owensville',
-        body: 'Even a low roof means ladder time in the cold, and our crew handles it so no one in your household has to. With ice on the shingles, roof work stops being safe, which is reason enough to book ahead. The National Weather Service gives October 25 as the normal first freeze for greater Cincinnati, and our openings dwindle from November. We visit, sketch a design, agree on a price with you and then install. Clips and runs get secured to ride through snow and gusts.',
+        body: 'Even a low roof means ladder time in the cold, and our crew handles it so no one in your household has to. Once there is ice on the shingles, roof work stops being safe, which is reason enough to book ahead of it. The National Weather Service gives October 25 as the normal first freeze for greater Cincinnati, and our openings dwindle from November, so the earlier you call, the more dates are open. We visit, sketch a design, agree on a price with you and then install, securing the clips and runs so they ride through snow and gusts.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Owensville',
-        body: 'A long eave plus lit shrubs and a driveway adds up fast, so we divide that load across more than one circuit instead of leaning on one garage receptacle. Outside runs carry GFCI protection with sealed, weather-rated plugs. When the display drops out, try the GFCI reset and then your breaker. Unplug any strand with a cracked socket. We service the lights all season, and removal gets a date at booking.',
+        body: 'A long eave plus lit shrubs and a driveway adds up fast, so we divide that load across more than one circuit instead of leaning on one garage receptacle. Every outside run carries GFCI protection with sealed, weather-rated plugs, so a wet night trips the display off instead of leaving a live fault in the yard. When the display drops out, try the GFCI reset and then your breaker, and unplug any strand with a cracked socket, because moisture in that socket will keep tripping it. We service the lights all season, and removal gets a date at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Owensville Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'How soon should I book holiday lighting in Owensville?',
-        a: 'Book early in fall. Openings go quickly from November, and an iced-over roof stops safe work. Most homes are a single day. Your removal date gets chosen alongside the install date, which brings the lights down after the holidays right on schedule.',
+        a: 'Book early in fall. Openings go quickly from November, and an iced-over roof stops safe work, so a fall booking keeps both problems off your schedule. Most homes take a single day, and your removal date gets chosen alongside the install date, which brings the lights down after the holidays right on schedule.',
       },
       {
         q: 'Is it worth paying a pro for holiday lights in Owensville?',

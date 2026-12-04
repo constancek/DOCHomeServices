@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville has grown fast, and its plumbing emergencies come from builder-grade fittings more than from old age. Census figures put the median year built at 2004, with more than half the homes put up since 2000, so lots of households still run the original tank and the braided connectors fitted at move-in. Most are detached houses, and a little under a quarter of households rent. The first thing we do is stop the water, and you approve a flat price before any repair.',
+    'Maineville has grown fast, and its plumbing emergencies come from builder-grade fittings more than from old age. Census figures put the median year built at 2004, with more than half the homes put up since 2000, so lots of households still run the original tank and the braided connectors fitted at move-in. Most are detached houses, and a little under a quarter of households rent, so the call comes from an owner more often than a landlord. Whoever calls, the first thing we do is stop the water, and you approve a flat price before any repair.',
   emergencyParagraph:
-    'When a tank ruptures next to a carpeted family room, or sewage wells into a bathtub children use, the cleanup grows hour by hour. Cincinnati sees about 100 freezing nights a year by NOAA normals, enough chances for a line in an exterior wall to crack. Most homes in the village get a plumber that same day, weekends included.',
+    'When a tank ruptures next to a carpeted family room, or sewage wells into a bathtub children use, the cleanup grows hour by hour. Winter adds burst pipes to the list, since Cincinnati sees about 100 freezing nights a year by NOAA normals, enough chances for a line in an exterior wall to crack. Most homes in the village get a plumber that same day, weekends included.',
   commonIntro:
     'Newer subdivision houses around the village of Maineville, most of them built in the 1990s or later, run into these emergencies most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Maineville',
-        body: 'Young houses are no guarantee, and burst pipes still turn up in Maineville. Supply lines routed through exterior walls or over unheated spaces can ice up and crack in a hard freeze, and the connectors and hoses fitted when the subdivisions went in are reaching the age where they fail without notice. A split line soaks subfloor, warps flooring and can reach the wiring before anyone sees it. We kill the supply, find the failure, replace the damaged run and test every fixture before leaving, plus a few pointers on keeping that wall warm.',
+        body: 'Young houses are no guarantee, and burst pipes still turn up in Maineville. Supply lines routed through exterior walls or over unheated spaces can ice up and crack in a hard freeze, and the connectors and hoses fitted when the subdivisions went in are reaching the age where they fail without notice. Either way, a split line soaks subfloor, warps flooring and can reach the wiring before anyone sees it. When we arrive, we kill the supply, find the failure, replace the damaged run and test every fixture before leaving. Because that same wall can freeze again next winter, you also get a few pointers on keeping it warm.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Maineville',

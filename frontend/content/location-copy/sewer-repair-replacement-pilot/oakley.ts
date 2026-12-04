@@ -37,7 +37,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Oakley',
-        body: 'In Oakley, older houses earn a scope every couple of years, and so does a house you are about to buy or a line that has backed up twice. A routine cleanout clears grease, soap and grit before they harden, which matters on old clay and newer plastic alike, and keeps the run moving between inspections. Ask for the recording each time.',
+        body: 'In Oakley, older houses earn a scope every couple of years, and so does a house you are about to buy or a line that has backed up twice. A routine cleanout clears grease, soap and grit before they harden, which matters on old clay and newer plastic alike, and keeps the run moving between inspections. Each scope leaves a recording, so ask for it every time, because comparing one visit’s footage with the next shows whether a joint or crack is getting worse.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Choose Us for Sewer Repair',

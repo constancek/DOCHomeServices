@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow, central air almost always came after the house did, since Census figures show most homes here predate 1940. The ducts and line sets were fitted in later, so upstairs rooms lag first. Many homes heat with electricity, usually through a heat pump. The National Weather Service says much of the village floods at 63 feet on the Meldahl Dam gauge. If your condenser sat in floodwater, leave it off until we test it. We find the fault and price it before starting.',
+    'In Moscow, central air almost always came after the house did, since Census figures show most homes here predate 1940. The ducts and line sets were fitted in later, so upstairs rooms lag first. Many homes heat with electricity, usually through a heat pump, which puts the same outdoor unit to work in both seasons. Flooding is the other local risk: the National Weather Service says much of the village floods at 63 feet on the Meldahl Dam gauge, and if your condenser sat in floodwater, leave it off until we test it. We find the fault and price it before starting.',
   emergencyParagraph:
     'An old Moscow house with a dead AC heats up from the top down, and the upstairs bedrooms get the worst of it, which matters most for older residents. Cincinnati’s official weather records average about 21 days a year at 90 degrees or higher. We repair central air and heat pumps, same day on most calls, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const moscow: LocationServiceCopy = {
     },
     {
       q: 'Why does my Moscow heat pump struggle to cool upstairs?',
-      a: 'In a house built before central air, the ducts were added later and the upstairs runs tend to be long and undersized. A heat pump loses ground if its outdoor coil is dirty or its refrigerant is low. We check the charge and airflow, and if the ducts are the limit, we tell you rather than sell a bigger unit.',
+      a: 'In a house built before central air, the ducts were added later and the upstairs runs tend to be long and undersized, so the top floor is the first to lag. The heat pump itself also loses ground if its outdoor coil is dirty or its refrigerant is low. We check the charge and airflow, and if the ducts are the limit, we tell you rather than sell a bigger unit.',
     },
   ],
   overrides: {
@@ -33,12 +33,12 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Moscow?',
-        body: 'Judge the equipment, not the house. A Moscow house built before 1940 can have a heat pump that’s only a few years old, and that unit deserves a repair when a capacitor or fan motor fails. An old system with a dead compressor usually doesn’t. Clermont County Building Inspection issues the replacement permit. For homes in the floodplain, a swap may also need a county flood permit; that isn’t settled, so we check before we schedule. Short of that, watch your electric bill. If it rises in an ordinary month, a dirty coil or a slow leak is usually why.',
+        body: 'Judge the equipment, not the house. A house in Moscow built before 1940 can have a heat pump that’s only a few years old, and that unit deserves a repair when a capacitor or fan motor fails, while an old system with a dead compressor usually doesn’t. When replacement is the answer, Clermont County Building Inspection issues the permit. For homes in the floodplain, a swap may also need a county flood permit; that isn’t settled, so we check before we schedule. Short of a breakdown, your electric bill gives the earliest warning. If it rises in an ordinary month, a dirty coil or a slow leak is usually why.',
       },
     ],
     whyTitle: 'Why Moscow Homeowners Call Us',
     whyParagraph:
-      'We drive to Moscow for a single repair, and we know how central air gets fitted into prewar houses. Our technicians are licensed and drug-tested, and if the repair isn’t right, you don’t pay.',
+      'We drive to Moscow for a single repair, and our technicians know how central air gets fitted into the prewar houses there. They are licensed and drug-tested, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in Moscow?',

@@ -27,7 +27,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Covedale',
-        body: 'In Covedale, most postwar lots come together with the same short list. Path lights edge the drive and front walk, uplights or flush well lights reach into the backyard trees, and a spotlight or two brings out the front of the house. A step light earns its place at the porch or wherever the grade changes. We use LED fixtures only, because the tiny current they need keeps voltage drop from starving the far end of a run. Switching can be a photocell, a timer, motion sensing or zoned dimming. When the yard goes dark, look first for a fixture the mower knocked flat, then check the GFCI and breaker.',
+        body: 'In Covedale, most postwar lots come together with the same short list. Path lights edge the drive and front walk, uplights or flush well lights reach into the backyard trees, and a spotlight or two brings out the front of the house. A step light earns its place at the porch or wherever the grade changes. We use LED fixtures only, because the tiny current they need keeps voltage drop from starving the far end of a run. To turn it all on and off, the switching can be a photocell, a timer, motion sensing or zoned dimming. Once it’s in, a dark yard usually has a simple cause, so look first for a fixture the mower knocked flat, then check the GFCI and breaker.',
       },
       {
         title: 'Landscape Lighting Design in Covedale',
@@ -52,7 +52,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'What protects landscape lighting from winter damage in Covedale?',
-        a: 'Sealed splices, direct-burial cable, wet-location fixtures and a transformer with headroom mounted above where snow drifts. CVG’s January low averages about 23°F by NOAA figures, and that cold works its way into any cheap connector buried in wet ground.',
+        a: 'Protection comes from sealed splices, direct-burial cable, wet-location fixtures and a transformer with headroom mounted above where snow drifts. Each of those matters in Covedale because CVG’s January low averages about 23°F by NOAA figures, and that cold works its way into any cheap connector buried in wet ground.',
       },
     ],
   },

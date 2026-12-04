@@ -33,7 +33,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Fort Mitchell',
-        body: 'Inspection begins with a lens fed in at the cleanout, its picture live on a screen beside you. A cutter on a cable chews through roots and a jetter rinses out kitchen buildup, after which the lens travels back down to judge the pipe the obstruction had been hiding. Pipe that has failed gets a firm written number before any digging. A lateral that has kept its shape can often take a liner, and a broken or separated piece gets renewed. Pictures of the cause and a recording of the finished run stay with you, handy whenever the house eventually sells.',
+        body: 'Inspection begins with a lens fed in at the cleanout, its picture live on a screen beside you. A cutter on a cable chews through roots and a jetter rinses out kitchen buildup, after which the lens travels back down to judge the pipe the obstruction had been hiding. What it shows decides the repair: a lateral that has kept its shape can often take a liner, while a broken or separated piece gets renewed. Either way, pipe that has failed gets a firm written number before any digging starts. Pictures of the cause and a recording of the finished run stay with you, handy whenever the house eventually sells.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Fort Mitchell',
@@ -46,7 +46,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right now if sewage is backing up in Fort Mitchell?',
-        a: 'Keep kids and pets well back and put all water use on hold, because each flush feeds the mess. If it’s still rising and the supply valve is safe to get to, close it. Carpet and drywall that drank up sewage have to be torn out. A plumber usually comes that day.',
+        a: 'Keep kids and pets well back and put all water use on hold, because each flush feeds the mess. If it’s still rising and the supply valve is safe to get to, close it. A plumber usually comes that day to clear the line, and after that comes the cleanup, where carpet and drywall that drank up sewage have to be torn out.',
       },
       {
         q: 'How much will a sewer backup repair cost in Fort Mitchell?',

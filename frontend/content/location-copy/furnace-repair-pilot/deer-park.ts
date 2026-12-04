@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Nearly every no-heat call in Deer Park is a gas furnace. Census figures put gas heat in 77.4% of homes, and the typical house dates to about 1947, so the furnace has almost surely been replaced since and now pushes air through the original ducts out to the back bedrooms. Most homes are single-family with a basement furnace, and roughly one in four is rented. Our technician tests the furnace, pins down the fault and quotes it before starting.',
   emergencyParagraph:
-    'If a Deer Park house loses heat with an infant, an older parent or someone sick inside, phone sooner rather than later. NOAA normals at CVG put January lows near 23F, and an unheated house that cold risks frozen pipes. We fix gas and electric furnaces, same day on most calls, weekends too.',
+    'If a Deer Park house loses heat with an infant, an older parent or someone sick inside, phone sooner rather than later, because they feel the cold soonest. NOAA normals at CVG put January lows near 23F, and a house left unheated at that temperature also risks frozen pipes. We fix gas and electric furnaces, same day on most calls, weekends too.',
   commonIntro:
     'Deer Park heat is mostly gas furnaces in 1940s and 1950s basements. These are the problems we fix most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Deer Park homeowners can rule out the easy causes in five minutes. Put the thermostat on heat and give it new batteries. Confirm the furnace’s power switch is up and the breaker hasn’t tripped. Pull the filter, and if it’s matted gray, put in a fresh one. Press the front panel until it sits flush, since a gas furnace often won’t fire with that panel loose. Warm air again means no visit needed. Smell gas, though, and leave everything alone, relighting included: walk out and phone the gas company from the yard. Otherwise our technician inspects, explains what failed and quotes the repair for your approval.',
+        body: 'Deer Park homeowners can rule out the easy causes in five minutes. Put the thermostat on heat and give it new batteries, then confirm the furnace’s power switch is up and the breaker hasn’t tripped. Pull the filter, and if it’s matted gray, put in a fresh one. Press the front panel until it sits flush, since a gas furnace often won’t fire with that panel loose. If warm air comes back, no visit is needed. If you smell gas, though, leave everything alone, relighting included, walk out and phone the gas company from the yard. When none of those checks brings the heat back, our technician inspects, explains what failed and quotes the repair for your approval.',
       },
       {
         title: 'Repair or Replace Your Furnace in Deer Park?',
@@ -38,7 +38,7 @@ export const deerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Deer Park Homeowners Call Us',
     whyParagraph:
-      'Older Deer Park houses with gas furnaces make up most of our work in town. Licensed, insured technicians walk you through the fault, and nothing starts until you approve the flat-rate price.',
+      'Older Deer Park houses with gas furnaces make up most of our work in town. The licensed, insured technicians we send walk you through the fault they find, and nothing starts until you approve the flat-rate price.',
     sharedFaqs: [
       {
         q: 'What does a Deer Park furnace repair cost?',

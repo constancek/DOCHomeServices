@@ -27,7 +27,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mount Airy',
-        body: 'Jobs here sort into two camps. Hardware mounted onto siding or brick, such as stoop lanterns, side-door lights or motion floods, draws household current through existing house wiring. Drive markers, path fixtures and tree spots out in grass draw from a 12-volt transformer instead, costing less to operate and posing less shock risk. Each exterior fixture we hang carries wet-location listing, since indoor-rated parts rust quickly under Ohio rain. Everything we supply is LED. Whenever a previously reliable light quits, replace its bulb, peek at its breaker, then push reset on any GFCI receptacle that popped.',
+        body: 'Jobs here sort into two camps. Hardware mounted onto siding or brick, such as stoop lanterns, side-door lights or motion floods, draws household current through existing house wiring. Drive markers, path fixtures and tree spots out in grass draw from a 12-volt transformer instead, costing less to operate and posing less shock risk. Each exterior fixture we hang carries a wet-location listing, since indoor-rated parts rust quickly under Ohio rain, and every lamp we supply is LED. Whenever a previously reliable light quits, replace its bulb, peek at its breaker, then push reset on any GFCI receptacle that popped.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Airy',
@@ -35,7 +35,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Airy',
-        body: 'Exterior cable here faces sleet, thaw and January lows averaging near 23°F under NOAA normals. We pull outdoor-rated cable, seal each splice, guard circuits with GFCI and give heavier loads their own breaker. Trenched runs, plus any switch added indoors, get priced upfront. Inspection Bureau, Inc. (IBI) handles electrical permit review across Cincinnati neighborhoods, and we file whenever one applies.',
+        body: 'Exterior cable here faces sleet, thaw and January lows averaging near 23°F under NOAA normals, so every run is built for that cycle. We pull outdoor-rated cable, seal each splice, guard circuits with GFCI and give heavier loads their own breaker. Trenched runs, plus any switch added indoors, get priced upfront so you know the full cost before digging starts. Inspection Bureau, Inc. (IBI) handles electrical permit review across Cincinnati neighborhoods, and we file whenever one applies.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Mount Airy Choose Us for Outdoor Lighting',

@@ -29,16 +29,16 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In an older Aurora house, try the thermostat first: heat mode, a couple of degrees higher, and the boiler’s switch on. Next walk the radiators. A cold strip along the top means trapped air, and a radiator key lets it out. Bleeding drops pressure, so read the gauge on a hot water boiler and add water to a low reading. Warm rooms afterward mean no visit is needed. We should come if pressure sinks again within days, a valve or the boiler leaks, pipes bang, or a lockout appears. Smell gas? Get out, don’t touch switches, and phone the gas company or 911 after you’re outside.',
+        body: 'In an older house in Aurora, try the thermostat first: heat mode, a couple of degrees higher, and the boiler’s switch on. Next walk the radiators, because a cold strip along the top means trapped air, and a radiator key lets it out. Bleeding drops pressure, so afterward read the gauge on a hot water boiler and add water to a low reading. Warm rooms after that mean no visit is needed. We should come if pressure sinks again within days, a valve or the boiler leaks, pipes bang, or a lockout appears. If you smell gas, get out, don’t touch switches, and phone the gas company or 911 after you’re outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Aurora?',
-        body: 'An 1880s Aurora home can be running a boiler only a few years old, so its install year on the label decides this, not the house. Circulator pumps that wear, zone valves that stick, igniters that fail and expansion tanks that tire all get repaired. When the vessel, a section or the heat exchanger leaks, or the boiler needs us every winter, we put a replacement price next to the repair price. A yearly service before the cold runs about 60 to 90 minutes: pressure, expansion tank, leaks, safety controls, burner and venting, then bleeding every radiator. Where one boiler heats three apartments, one visit covers all three.',
+        body: 'A home in Aurora from the 1880s can be running a boiler only a few years old, so the install year on its label decides this, not the house. Circulator pumps that wear, zone valves that stick, igniters that fail and expansion tanks that tire all get repaired. When the vessel, a section or the heat exchanger leaks, or the boiler needs us every winter, we put a replacement price next to the repair price. A yearly service before the cold runs about 60 to 90 minutes and covers pressure, the expansion tank, leaks, safety controls, burner and venting, then bleeding every radiator. Where one boiler heats three apartments, one visit covers all three.',
       },
     ],
     whyTitle: 'Why Aurora Homeowners and Landlords Call Us',
     whyParagraph:
-      'Over a third of Aurora homes are rented, often in older buildings on one shared boiler. Tenants should report heat problems to the owner; we fix boilers, not leases. Every technician is licensed, insured, background-checked and drug-tested.',
+      'Over a third of homes in Aurora are rented, often in older buildings on one shared boiler, so tenants should report heat problems to the owner, since we fix boilers, not leases. Every technician we send is licensed, insured, background-checked and drug-tested.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Aurora?',

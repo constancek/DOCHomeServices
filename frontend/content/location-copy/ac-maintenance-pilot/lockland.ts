@@ -8,7 +8,7 @@ export const lockland: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent my home in Lockland. Can I book the AC tune-up myself?',
-      a: 'Not if the landlord supplied it, because that booking is the owner’s. Send the owner a note on what you’ve seen. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts a supplied air conditioner on the owner to keep safe and in good working order. We look after equipment, the lease is yours and theirs, and the owner can phone us.',
+      a: 'Not if the landlord supplied it, because that booking is the owner’s, so send the owner a note on what you’ve seen. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts a supplied air conditioner on the owner to keep safe and in good working order. We look after the equipment while the lease stays between you and them, and the owner can phone us to set up the visit.',
     },
     {
       q: 'Does a basement air handler with long ducts change the visit in Lockland?',
@@ -31,7 +31,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A visit earns its fee on an AC with no paperwork behind it, a house that changed hands this year, or a basement coil leaving puddles by the furnace. So does a new buzz, a second floor lagging the first, or an apartment building with several systems. Leave it alone if we serviced it within the year and it runs normally. An AC already out, or iced along its lines, belongs with AC Repair. If we’ve marked it for replacing, the money is better kept for AC Installation & Replacement. Window units don’t need us. Between visits, change a dirty filter, cut back plants and keep vents clear.',
+        body: 'A visit earns its fee on an AC with no paperwork behind it, a house that changed hands this year, or a basement coil leaving puddles by the furnace, and the same goes for a new buzz, a second floor lagging the first, or an apartment building with several systems. Leave it alone if we serviced it within the year and it runs normally. An AC already out, or iced along its lines, belongs with AC Repair instead, and if we’ve marked it for replacing, the money is better kept for AC Installation & Replacement. Window units don’t need us. Between visits, change a dirty filter, cut back plants and keep vents clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Lockland',

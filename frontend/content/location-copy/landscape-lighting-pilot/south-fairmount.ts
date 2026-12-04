@@ -27,7 +27,7 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in South Fairmount',
-        body: 'On a slim lot in South Fairmount, a handful of aimed fixtures does more than a row of stakes. Step lights set into the retaining wall, a path light at each bend of the walk, and one well light or spotlight climbing the trunk of the big tree cover most of these yards. It’s all LED, which pulls so little current that the fixture at the far end matches the first one. A dusk sensor and a midnight timer handle most nights, or you can run it all by phone. When it goes dark, look at the timer and the GFCI outlet before anything else.',
+        body: 'On a slim lot in South Fairmount, a handful of aimed fixtures does more than a row of stakes. Step lights set into the retaining wall, a path light at each bend of the walk, and one well light or spotlight climbing the trunk of the big tree cover most of these yards. It’s all LED, which pulls so little current that the fixture at the far end matches the first one. A dusk sensor and a midnight timer handle most nights, or you can run it all by phone. If the yard ever stays dark when it should be lit, look at the timer and the GFCI outlet before anything else, since a tripped outlet or a timer knocked off schedule is the simplest thing to put right.',
       },
       {
         title: 'Landscape Lighting Design in South Fairmount',
@@ -35,7 +35,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in South Fairmount',
-        body: 'Since price tracks fixture count and cable length, a slim lot in South Fairmount tends to stay modest. Nearly all of it runs on a 12-volt transformer. We match burial-rated cable to each run and seal every joint, because twist-on caps sitting in damp valley soil corrode within a season or two. Line-voltage fixtures or a new circuit are inspected by IBI, and we pull the permit where one is needed.',
+        body: 'Since price tracks fixture count and cable length, a slim lot in South Fairmount tends to stay modest. Nearly all of the system runs off a 12-volt transformer, which keeps the wiring simple, but the cable still has to survive the ground it sits in. We match burial-rated cable to each run and seal every joint, because twist-on caps sitting in damp valley soil corrode within a season or two. Line-voltage fixtures or a new circuit are a different matter, since they are inspected by IBI, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Landscape Lighting',

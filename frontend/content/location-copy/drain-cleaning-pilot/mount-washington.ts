@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mount Washington',
-        body: 'In Mount Washington, pan drippings, coffee grounds and disposal pulp plug more kitchen sinks than anything else, and in apartment blocks a single run may handle a whole column of kitchens. Bathroom vanities and tubs narrow as hair twists together with soap residue. A toilet that keeps overflowing usually points past itself to the main, the one pipe carrying everything downhill to the street, often a long run on these sloping lots. Several fixtures gurgling together confirms it. Fishing hair out of the shower strainer and working a plunger is fair first aid. Our cleaning restores full flow and removes the crust where the next stoppage would start.',
+        body: 'In Mount Washington, pan drippings, coffee grounds and disposal pulp plug more kitchen sinks than anything else, and in apartment blocks a single run may handle a whole column of kitchens. Bathroom vanities and tubs narrow more slowly, as hair twists together with soap residue. A toilet that keeps overflowing usually points past itself to the main, the one pipe carrying everything downhill to the street, often a long run on these sloping lots, and several fixtures gurgling together confirms it. Fishing hair out of the shower strainer and working a plunger is fair first aid for a single slow drain. When that doesn’t hold, our cleaning restores full flow and removes the crust where the next stoppage would start.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mount Washington',
@@ -37,7 +37,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mount Washington',
-        body: 'Bottled openers eat a narrow tunnel through a stoppage, and the sink slows again as the remainder closes back in. Leftover liquid pools against metal drain pipe that, in a house from the Truman or Eisenhower years, has already given decades of service. Mechanical cleaning lifts the buildup out instead, and nothing corrosive stays behind in the line. That keeps the old pipe sound.',
+        body: 'Bottled openers eat a narrow tunnel through a stoppage, and the sink slows again as the remainder closes back in. Leftover liquid pools against metal drain pipe that, in a house from the Truman or Eisenhower years, has already given decades of service. Mechanical cleaning lifts the buildup out instead, and because nothing corrosive stays behind in the line, the old pipe stays sound.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Drain Cleaning',

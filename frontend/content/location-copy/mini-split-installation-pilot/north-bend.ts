@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Old and new sit close together in North Bend. By Census figures, the median house went up in 1991 and about a third came after 1999, yet more than a quarter predate 1940, and one in six is an attached condo or townhouse. The older houses near the river may have no ducts, so a wall head cools them cleanly. Newer houses usually need a loft or lower level done. We quote one firm price first, and we’ll tell you if ductless is wrong for the space.',
+    'Old and new sit close together in North Bend. By Census figures, the median house went up in 1991 and about a third came after 1999, yet more than a quarter predate 1940, and one in six is an attached condo or townhouse. The older houses near the river may have no ducts, so a wall head cools them cleanly, while the newer houses usually need just a loft or lower level done. We quote one firm price first, and we’ll tell you if ductless is wrong for the space.',
   commonIntro:
     'From the hillside houses to the townhouses and the older homes closer to the Ohio, these are the rooms that usually prompt a ductless quote in North Bend:',
   localFaqs: [
@@ -35,16 +35,16 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in North Bend',
-        body: 'Homeowners in North Bend can finance a new ductless system. You learn the credit decision instantly, and there’s no charge for paying ahead. The flat price is approved before installation starts, so the amount you finance stays exactly as quoted. If you’d rather do the loft now and the lower level later, each job can be financed when it happens.',
+        body: 'Homeowners in North Bend can finance a new ductless system, with the credit decision given instantly and no charge for paying ahead. Because the flat price is approved before installation starts, the amount you finance stays exactly as quoted. That also makes it easy to work in stages: if you’d rather do the loft now and the lower level later, each job can be financed when it happens.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Mini-Split Installation',
     whyParagraph:
-      'We plan around hillside lots, river setbacks and association rules so the install goes smoothly. Licensed, insured technicians who pass background checks and drug tests, a family business since 1993, and we make it right or you don’t pay.',
+      'We plan around hillside lots, river setbacks and association rules so the install goes smoothly. Our technicians are licensed and insured and pass background checks and drug tests, we have been a family business since 1993, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a mini-split priced in North Bend?',
-        a: 'A technician measures up the space first. Then you receive one fixed figure, and nothing gets mounted until you approve it. Indoor head count, zones, the copper run from head to condenser, wiring work and pad or bracket mounting decide the total. Financing is an option.',
+        a: 'A technician measures up the space first, and then you receive one fixed figure; nothing gets mounted until you approve it. Indoor head count, zones, the copper run from head to condenser, wiring work and pad or bracket mounting decide the total, and financing is an option if it comes in higher than you planned.',
       },
       {
         q: 'How long does a ductless install take in North Bend?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Almost every home in Pleasant Plain is a detached house, the friendliest layout for a charger when the car parks beside it. Age is the hitch. Census figures date about three in four of the village’s homes to 1939 or before, and some of those still run a small service with little to spare for a 240-volt circuit. Every visit starts by opening the panel and totaling the loads. You’ll hear it if the dealer cord is enough, and you approve a fixed price before we begin.',
+    'Almost every home in Pleasant Plain is a detached house, the friendliest layout for a charger when the car parks beside it. Age is the hitch. Census figures date about three in four of the village’s homes to 1939 or before, and some of those still run a small service with little to spare for a 240-volt circuit. For that reason every visit starts by opening the panel and totaling the loads, which shows whether the service can carry a charger as it stands. You’ll hear it if the dealer cord is enough, and you approve a fixed price before we begin.',
   commonIntro:
     'Out in Pleasant Plain, a charger usually comes up for one of these four reasons.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Pleasant Plain',
-        body: 'Range comes back on a Level 2 unit far quicker than through a wall socket, so the car covers more road per charge and sits less. In Pleasant Plain, that means pulling in at night, plugging in and leaving at dawn with a full battery, without arranging errands around a public station. Power at home often costs less than public charging, and plenty of utilities price off-peak hours lower, so put the question to yours. An electrician who matches breaker, wire and ground to the charger keeps an old house’s wiring from strain. Buyers, too, are starting to want a charger in place.',
+        body: 'Range comes back on a Level 2 unit far quicker than through a wall socket, so the car covers more road per charge and sits less. In Pleasant Plain, that means pulling in at night, plugging in and leaving at dawn with a full battery, without arranging errands around a public station. Power at home often costs less than public charging, and plenty of utilities price off-peak hours lower, so put the question to yours. Faster charging draws more current, though, and an electrician who matches breaker, wire and ground to the charger keeps an old house’s wiring from strain. A charger put in that way also counts when you sell, since buyers are starting to want one in place.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Pleasant Plain',
-        body: 'Light mileage and a working outlet beside the car can be all a household in Pleasant Plain needs, using the slow cord the dealer supplied. On 120 volts it claws back a handful of miles in an hour, and we’ll be straight if that covers your driving. Commuting daily, or adding a second EV, generally calls for Level 2 fed by a 240-volt line nothing else shares. Beforehand, check what else hangs off the cord’s outlet, and keep extension cords and loose, warm outlets out of the setup. A house with no off-street spot usually can’t use a home charger.',
+        body: 'Light mileage and a working outlet beside the car can be all a household in Pleasant Plain needs, using the slow cord the dealer supplied. On 120 volts it claws back a handful of miles in an hour, and we’ll be straight if that covers your driving. If you go that route, check what else hangs off the cord’s outlet beforehand, and keep extension cords and loose, warm outlets out of the setup. Commuting daily, or adding a second EV, generally calls for Level 2 fed by a 240-volt line nothing else shares. Either way, the car needs a place to park by the house, since a home with no off-street spot usually can’t use a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Pleasant Plain',

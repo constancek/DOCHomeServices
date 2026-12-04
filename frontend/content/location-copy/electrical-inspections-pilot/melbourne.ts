@@ -27,16 +27,16 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before calling, check the simple things. Melbourne houses with a fuse box can lose a room to one blown fuse; replace it with the same size, never larger, and if it holds, you’re done. In a breaker panel, one trip followed by a clean reset is normal. A GFCI in the bath or garage may be feeding the dead outlet. We should look when fuses keep blowing, ungrounded outlets run through the house, lights flicker in several rooms, or you’re buying a pre-war home here and nobody knows when it was last rewired.',
+        body: 'Before calling, check the simple things. Houses in Melbourne with a fuse box can lose a room to one blown fuse; replace it with the same size, never larger, and if it holds, you’re done. In a breaker panel, one trip followed by a clean reset is normal. If a single outlet is dead, a GFCI in the bath or garage may be feeding it, so press its reset as well. We should look when fuses keep blowing, ungrounded outlets run through the house, lights flicker in several rooms, or you’re buying a pre-war home here and nobody knows when it was last rewired.',
       },
       {
         title: 'Inspection, Repair or Rewire in Melbourne?',
-        body: 'The year a Melbourne house was built won’t settle it; what’s inside the walls will. Some pre-war homes had their cable replaced decades ago, and others still carry the original. Single faults, like a scorched terminal or one bad breaker, get repaired. A fuse box or early panel that can’t keep up with electric heat gets swapped for a new panel. If old cloth or knob-and-tube cable feeds most rooms, you see a rewire price beside the patch-up price and choose. Permitted jobs end with an official inspection, which we arrange after pulling the permit.',
+        body: 'The year a house in Melbourne was built won’t settle it; what’s inside the walls will. Some pre-war homes had their cable replaced decades ago, and others still carry the original, so what we find decides the fix. Single faults, like a scorched terminal or one bad breaker, get repaired, and a fuse box or early panel that can’t keep up with electric heat gets swapped for a new panel. If old cloth or knob-and-tube cable feeds most rooms, you see a rewire price beside the patch-up price and choose. Permitted jobs end with an official inspection, which we arrange after pulling the permit.',
       },
     ],
     whyTitle: 'Why Melbourne Homeowners Call Us',
     whyParagraph:
-      'Census figures show 95.1% of Melbourne homes are lived in by their owners. We give a plain written answer, flat-rate prices with no overtime fees, and technicians who are licensed, insured and background-checked.',
+      'Census figures show 95.1% of homes in Melbourne are lived in by their owners, so we deal directly with the people who live with the wiring. You get a plain written answer, flat-rate prices with no overtime fees, and technicians who are licensed, insured and background-checked.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection for a Melbourne home?',

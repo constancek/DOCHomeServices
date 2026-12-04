@@ -33,12 +33,12 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Arlington Heights?',
-        body: 'Arlington Heights houses are mostly pre-war, but the boiler inside one might be far newer, so we read its nameplate before talking money. Circulators, zone valves, igniters and expansion tanks wear out and get swapped. Water seeping from the vessel, a cast-iron section or the heat exchanger changes the conversation, as does a boiler that needs us each January, and then you see a replacement quote alongside the repair. An autumn tune-up runs 60 to 90 minutes: we prove the safety controls, test the expansion tank and system pressure, look for seeps, clean the burner, inspect the flue and bleed each radiator.',
+        body: 'Houses in Arlington Heights are mostly pre-war, but the boiler inside one might be far newer, so we read its nameplate before talking money. Circulators, zone valves, igniters and expansion tanks wear out and get swapped. Water seeping from the vessel, a cast-iron section or the heat exchanger changes the conversation, as does a boiler that needs us each January, and then you see a replacement quote alongside the repair. An autumn tune-up runs 60 to 90 minutes: we prove the safety controls, test the expansion tank and system pressure, look for seeps, clean the burner, inspect the flue and bleed each radiator.',
       },
     ],
     whyTitle: 'Why Arlington Heights Residents and Landlords Call Us',
     whyParagraph:
-      'Arlington Heights is split close to evenly between owners and renters. Our technicians are licensed, insured, background-checked and drug-tested, and no work starts until whoever is paying approves the flat-rate price.',
+      'Arlington Heights is split close to evenly between owners and renters, so the person paying isn’t always the person living there. Either way, our technicians are licensed, insured, background-checked and drug-tested, and no work starts until whoever is paying approves the flat-rate price.',
     sharedFaqs: [
       {
         q: 'What will a boiler repair cost in Arlington Heights?',

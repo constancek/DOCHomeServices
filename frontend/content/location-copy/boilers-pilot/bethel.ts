@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'Bethel has more boiler work than its size suggests. Census figures put 26.6% of village homes at 1939 or earlier, and over a third of units sit in buildings of three or more, where one boiler can heat several apartments. Gas and electric heat split the village almost evenly, so the boilers we see are mostly gas-fired. Typical faults are pressure loss, air in upstairs radiators, and pumps or zone valves that have worn out. We find the cause and give you a price to approve first.',
   emergencyParagraph:
-    'When a Bethel boiler goes out, cold sets in fast; the area sees about 100 nights a year at or below freezing (NOAA, CVG station). Babies, older people and anyone recovering from illness feel it first, and a long freeze can threaten radiator pipes. We reach most no-heat calls the same day, Saturdays and Sundays included.',
+    'In Bethel, a boiler that goes out lets the cold in fast, because the area sees about 100 nights a year at or below freezing (NOAA, CVG station). Babies, older people and anyone getting over an illness feel the chill before anyone else, and a long freeze can put the radiator pipes at risk. Most no-heat calls get a technician the same day, Saturdays and Sundays included.',
   commonIntro:
     'In Bethel, boiler calls are split between older houses and the village’s small apartment buildings. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bethel: LocationServiceCopy = {
     },
     {
       q: 'Does a Bethel apartment building boiler need a state inspection?',
-      a: 'It depends on size. Ohio law (ORC 4104.04) exempts boilers in private homes and in buildings with fewer than six units, as long as steam runs at 15 psi or under and hot water at 160 psi or under. Owners of larger Bethel apartment buildings keep state inspections current.',
+      a: 'It depends on the size of the building. Under Ohio law (ORC 4104.04), boilers in private homes and in buildings with fewer than six units are exempt, provided steam runs at 15 psi or under and hot water at 160 psi or under. In Bethel, owners of larger apartment buildings keep their state inspections current.',
     },
   ],
   overrides: {
@@ -29,20 +29,20 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Run a radiator key over each radiator whose top half stays cold, catching drips in a cup. Glance at the boiler gauge; on hot water heat, a reading under its usual mark after bleeding means add water. Thermostat on heat, boiler power switch on. Heat back means you can skip the visit. Tenants on a building boiler should leave the boiler alone and tell management. Bring us in for a gauge that slips day after day, weeping valves, knocking, a lockout code, or a flame gone yellow. Any gas odor: out of the building, hands off switches, gas company called from the sidewalk.',
+        body: 'Begin at any radiator whose top half stays cold, opening it with a radiator key and holding a cup under the drips. On hot water heat, check the boiler gauge after bleeding, and if it sits under its usual mark, add water. The thermostat should be set to heat and the boiler power switch turned on. If heat comes back after that, you won’t need the visit. Tenants on a building boiler should leave it alone and tell management. Call us when the gauge slips day after day, valves weep, the pipes knock, a lockout code shows or the flame has gone yellow. If you smell gas, leave the building without touching any switch and call the gas company from the sidewalk.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Bethel?',
-        body: 'The date plate on a Bethel boiler, not the age of the house, tells you how old it is. Swapping a circulator, zone valve, igniter or expansion tank fixes many winter breakdowns and keeps a sound boiler going. If water seeps from the vessel, a cast-iron section splits or the heat exchanger leaks, or the building has needed boiler work year after year, we quote a new boiler next to the fix. Owners of small apartment buildings on one boiler should book service each fall: roughly an hour to an hour and a half to test pressure, the expansion tank, safety controls, burner and vent, find leaks and bleed radiators.',
+        body: 'How old a boiler in Bethel is shows on its date plate, not in the age of the house. Plenty of winter breakdowns end with a new circulator, zone valve, igniter or expansion tank, and a sound boiler keeps running. Water seeping from the vessel, a split cast-iron section, a leaking heat exchanger or boiler work year after year gets a new-boiler quote alongside the repair price. A small apartment building on one boiler should have it serviced every fall, because when it fails, every unit goes cold, and in roughly an hour to an hour and a half we test pressure, the expansion tank, safety controls, burner and vent, find leaks and bleed radiators.',
       },
     ],
     whyTitle: 'Why Bethel Residents and Landlords Call Us',
     whyParagraph:
-      'About half of Bethel rents, so we hear from tenants, landlords and owners alike. You get a licensed, insured, drug-tested technician, upfront flat-rate pricing and no overtime charges for evenings or weekends.',
+      'About half of Bethel rents, so our calls come from tenants and landlords as often as owners. Each one gets a licensed, insured, drug-tested technician, a flat rate quoted up front and no overtime charge on evenings or weekends.',
     sharedFaqs: [
       {
         q: 'What does boiler repair run in Bethel?',
-        a: 'The diagnosis decides it. Bleeding air or swapping a failed igniter is quick; replacing a leaking section on an old cast-iron boiler takes much longer. Once we know the cause, you get a flat-rate quote, and nothing is replaced until you sign off on it.',
+        a: 'It comes down to what the diagnosis finds. Bleeding air or swapping a failed igniter takes little time, but replacing a leaking section on an old cast-iron boiler is a much longer job. When the cause is known, we give you a flat-rate quote, and no part is replaced until you sign off.',
       },
       {
         q: 'Should a Bethel landlord repair or replace an old boiler?',

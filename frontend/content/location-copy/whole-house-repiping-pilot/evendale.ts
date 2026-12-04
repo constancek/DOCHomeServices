@@ -31,16 +31,16 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Evendale',
-        body: 'A full walkthrough points the way. Frequent leaks, heavy corrosion, or outdated polybutylene or steel make full replacement better value over time. When one branch failed and everything else checks out, a targeted repair is right, and we say so. An addition makes ideal timing, since new rooms and old can share one designed system. If a past owner added a wing, its pipe may differ from the original house, so we check each part on its own. You also get photos of what we found, and the written figure always comes before any work.',
+        body: 'A full walkthrough points the way, because the right answer depends on what the pipe shows. Frequent leaks, heavy corrosion, or outdated polybutylene or steel make full replacement better value over time, but when one branch failed and everything else checks out, a targeted repair is right, and we say so. An addition makes ideal timing, since new rooms and old can share one designed system. If a past owner added a wing, its pipe may differ from the original house, so we check each part on its own. Along with photos of what we found, you get a written figure, and it always comes before any work.',
       },
       {
         title: 'Living at Home During a Repipe in Evendale',
-        body: 'Larger houses in Evendale lean toward the longer side, and a typical job runs a few days to a week depending on home size. You stay home throughout. Crews work room by room, keep water on as much as possible and cut it only briefly to connect each new section. Each morning you hear the plan, and floors are swept nightly.',
+        body: 'Larger houses in Evendale lean toward the longer side of a typical job, which runs a few days to a week depending on home size. You stay home throughout, because crews work room by room, keep water on as much as possible and cut it only briefly to connect each new section. Each morning you hear the plan, and floors are swept nightly.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Repiping',
     whyParagraph:
-      'A licensed plumber traces the whole system, plans replacement pipe around your floor plan, pressure-tests every joint and hauls off debris and old pipe. Work starts once you approve the written figure.',
+      'A licensed plumber traces the whole system first, then plans the replacement pipe around your floor plan so the new runs suit how the rooms are laid out. Every joint is pressure-tested, debris and old pipe are hauled off, and work starts once you approve the written figure.',
     sharedFaqs: [
       {
         q: 'How do I know a house in Evendale needs new supply pipe?',

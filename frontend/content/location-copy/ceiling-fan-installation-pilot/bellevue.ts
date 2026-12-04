@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'In Bellevue, nearly two homes in three went up before 1940, per Census figures. That means plaster on wood lath overhead and a ceiling box screwed up for a still, hanging fixture, never for a fan that turns and tugs on it. Plenty of bedrooms never got a ceiling light at all. Most homes are owner-occupied. We open the box first, tell you if a snug mount or balanced blades will do, and quote before the old light comes down.',
+    'In Bellevue, nearly two homes in three went up before 1940, per Census figures. That means plaster on wood lath overhead and a ceiling box screwed up for a still, hanging fixture, never for a fan that turns and tugs on it, and plenty of bedrooms never got a ceiling light at all. Most homes are owner-occupied, so it’s usually the person living under that ceiling who calls. We open the box first, tell you if a snug mount or balanced blades will do, and quote before the old light comes down.',
   commonIntro:
     'In a small river city where most houses predate 1940, these four fan signs turn up again and again across Bellevue.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Bellevue',
-        body: 'Start with what an owner can do. Go round the screws on each blade iron and the ceiling bracket, then clip on the balance weights from the kit packed with most fans. A dead remote often only wants a battery, and a fan that won’t start may be sitting on the off click of its pull chain or have its wall switch down. Move the direction slider when the furnace comes on. A licensed electrician should handle a fan going onto an old light box, any switch or wire, high work, and a fan that hums, smells hot or flickers lights. We also do Lighting Fixture Installation.',
+        body: 'Start with what an owner can do safely. Go round the screws on each blade iron and the ceiling bracket, since loose hardware is a common source of wobble, then clip on the balance weights from the kit packed with most fans. A dead remote often only wants a battery, and a fan that won’t start may simply be sitting on the off click of its pull chain or have its wall switch down. When the furnace comes on, move the direction slider so the blades push warm air back down. Past those checks, the work belongs with a licensed electrician: a fan going onto an old light box, any switch or wire, high work, and a fan that hums, smells hot or flickers lights all point to the wiring or the mounting. We also do Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Bellevue',
-        body: 'Old windows in prewar houses leak heat, and under tall plaster ceilings the warmth gathers up high. Once the gas furnace is running, put the fan in reverse on its slowest speed. It pulls the warm layer down the walls into the room, smooths out cold spots and lets the furnace take it a bit easier. A fan hung on a proper box is safe in every month.',
+        body: 'Old windows in prewar houses leak heat, and under tall plaster ceilings the warmth gathers up high. Once the gas furnace is running, put the fan in reverse on its slowest speed. It pulls the warm layer down the walls into the room, smooths out cold spots and lets the furnace take it a bit easier. Because a fan hung on a proper box is safe in every month, it can keep doing that job right through the heating season.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Ceiling Fans',

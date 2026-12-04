@@ -29,7 +29,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try a few things before you ring your landlord. In a shared flat the thermostat often ends up on cool or off, so put it back on heat. Hold the filter up to a lamp; if no light gets through, swap it. Two breakers feed the system, outside cabinet and indoor blower, so reset whichever tripped. Clear snow and leaves off the outside unit. Steam, light frost and a quiet fan for a few minutes are just defrost. Warm air again means no visit. Ice that stays on the coil all day, an emergency heat lamp lit nonstop or a fan that won’t turn are faults to report.',
+        body: 'Try a few things before you ring your landlord. In a shared flat the thermostat often ends up on cool or off, so put it back on heat, then hold the filter up to a lamp and swap it if no light gets through. Two breakers feed the system, one for the outside cabinet and one for the indoor blower, so reset whichever tripped, and clear snow and leaves off the outside unit. Steam, light frost and a quiet fan for a few minutes are just the defrost cycle at work. If warm air comes back, no visit is needed. Ice that stays on the coil all day, an emergency heat lamp lit nonstop or a fan that won’t turn are faults to report.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Addyston?',
@@ -50,7 +50,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'Why is my Addyston heat pump blowing cool air?',
-        a: 'Next to a gas furnace, a heat pump sends out gentler air, so lukewarm vents on a cold day are expected. If the air is properly cold and the outdoor unit is crusted in ice or not running, something has failed. Tenants should report it to the landlord and leave the panels shut.',
+        a: 'Next to a gas furnace, a heat pump sends out gentler air, so lukewarm vents on a cold day are expected rather than a sign of trouble. If the air is properly cold and the outdoor unit is crusted in ice or not running, something has failed and needs a look. In a rented house, report it to the landlord and leave the panels shut, since opening up the equipment is the owner’s call.',
       },
     ],
   },

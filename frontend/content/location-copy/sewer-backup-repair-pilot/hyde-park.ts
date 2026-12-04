@@ -14,7 +14,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'Who books the plumber when an apartment building backs up in Hyde Park?',
-      a: 'The owner arranges it, so write to your landlord or manager the day it happens. ORC 5321.04 (A)(4) binds an Ohio landlord to hold furnished plumbing fixtures in good and safe working order. The lease is between you two. Our job is the pipe, and fixing a shared one fixes every flat on it.',
+      a: 'The owner arranges it, so write to your landlord or manager the day it happens. ORC 5321.04 (A)(4) binds an Ohio landlord to keep furnished plumbing fixtures in good and safe working order, and how that plays out is between you two under the lease. Our job is the pipe itself, and fixing a shared one fixes every flat on it.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Hyde Park',
-        body: 'Roots top the list in Hyde Park, and age is the reason. Pre-war clay and cast iron came in short lengths, so joints come often, and a hair-thin gap is all a root needs to move in and thicken. Old pipe also cracks, slumps or caves, and a caved section will not open for any cable. In the apartment blocks, decades of fryer and pan grease shrink the bore until a busy Sunday closes it. Now and then the jam sits in the city main instead. Different culprits want different fixes, so the camera looks first.',
+        body: 'Roots top the list in Hyde Park, and age is the reason. Pre-war clay and cast iron came in short lengths, so joints come often, and a hair-thin gap is all a root needs to move in and thicken. Age does other damage too, because old pipe cracks, slumps or caves, and a caved section will not open for any cable. In the apartment blocks, decades of fryer and pan grease shrink the bore until a busy Sunday closes it. Now and then the jam sits in the city main instead. Each of these culprits wants a different fix, so the camera looks first and tells us which one we’re dealing with.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Hyde Park',
-        body: 'From the cleanout, a camera head travels down the line while you sit at the monitor beside our plumber. A cutting cable takes care of roots, and a jetter blasts grease or silt loose. Afterward the lens makes a return trip, studying the pipe past where the jam was. A failed pipe means a fixed price on paper before any shovel. Sound pipe can often be relined, and a caved or parted stretch is replaced. You learn whether the trouble is yours or the city sewer, and the photos and recording stay with you for a sale or your files.',
+        body: 'From the cleanout, a camera head travels down the line while you sit at the monitor beside our plumber. A cutting cable takes care of roots, and a jetter blasts grease or silt loose. Afterward the lens makes a return trip, studying the pipe past where the jam was, and what it shows sets the repair. Sound pipe can often be relined, while a caved or parted stretch is replaced, and a failed pipe means a fixed price on paper before any shovel goes in. You also learn whether the trouble is yours or the city sewer, and the photos and recording stay with you for a sale or your files.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Hyde Park',
@@ -42,11 +42,11 @@ export const hydePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer jobs attract more needless excavation than anything else we do. Licensed plumbers from our crew play you the footage, tell you whose side the fault is on, split must-replace from can-clear and lock the price beforehand.',
+      'Sewer jobs attract more needless excavation than anything else we do, so our licensed plumbers start by playing you the footage. They tell you whose side the fault is on, split must-replace from can-clear and lock the price before any digging.',
     sharedFaqs: [
       {
         q: 'What is the first thing to do during a sewer backup in Hyde Park?',
-        a: 'Every drain in the house goes unused, little ones and animals keep away, and whoever can get to the valve safely shuts it if the level is still climbing. Then ring MSD. Carpet, drywall and subfloor that drank up sewage are contaminated through and through, so they get torn out, not scrubbed.',
+        a: 'Stop using every drain in the house, keep little ones and animals away, and if the level is still climbing, have whoever can reach the valve safely shut it. Then ring MSD. Anything the sewage soaked into, from carpet to drywall to subfloor, is contaminated through and through, so it gets torn out rather than scrubbed.',
       },
       {
         q: 'What will a sewer backup repair cost me in Hyde Park?',

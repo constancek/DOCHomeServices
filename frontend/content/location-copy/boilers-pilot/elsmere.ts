@@ -10,7 +10,7 @@ export const elsmere: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Elsmere house has radiators and ducts. Who should I call?',
-      a: 'Call for whichever system has stopped. Some older Elsmere homes have a boiler for heat and separate ductwork for air conditioning. If the radiators are cold, that is a boiler call and this page is the right one. If warm air has stopped coming from the vents, ask for furnace repair instead.',
+      a: 'Call for whichever system has stopped. Some older homes in Elsmere have a boiler for heat and separate ductwork for air conditioning, so the two can fail independently. If the radiators are cold, that is a boiler call and this page is the right one. If warm air has stopped coming from the vents, ask for furnace repair instead.',
     },
     {
       q: 'I rent in Elsmere and the radiators are cold. What should I do?',
@@ -29,7 +29,7 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'In a 1950s Elsmere house, start with the easy things. The thermostat should be on heat, and the switch beside the boiler on. A radiator with a hot base and a chilly top has an air pocket; crack its bleed screw until water drips, then read the gauge and add water to a hot water system sitting below its mark. Heat restored means you can skip the service call. Phone us if water collects by the boiler or a valve, the burner flame goes yellow, or the gauge sinks again. Smelling gas, walk out without flipping switches and ring the gas company or 911 outdoors.',
+        body: 'In a 1950s house in Elsmere, start with the easy things: the thermostat should be on heat, and the switch beside the boiler on. A radiator with a hot base and a chilly top has an air pocket, so crack its bleed screw until water drips, then read the gauge and add water to a hot water system sitting below its mark. Heat restored means you can skip the service call. Phone us if water collects by the boiler or a valve, the burner flame goes yellow, or the gauge sinks again, since those point past a simple air pocket. If you smell gas, walk out without flipping switches and ring the gas company or 911 outdoors.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Elsmere?',

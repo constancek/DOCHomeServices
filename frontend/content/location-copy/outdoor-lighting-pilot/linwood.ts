@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'In Linwood, outdoor lighting nearly always involves a pre-war house. By Census count, about four of every five houses in this small east-side neighbourhood predate 1940, and a good share are two-family doubles, so the usual job is a worn porch lamp, a slim side passage between houses and a back door with no light at all. More than half the homes are rented, which leaves the decision with the owner. We tour the lot, test the old circuit and give a fixed figure before any trench or drill bit.',
+    'In Linwood, outdoor lighting nearly always involves a pre-war house. By Census count, about four of every five houses in this small east-side neighborhood predate 1940, and a good share are two-family doubles, so the usual job is a worn porch lamp, a slim side passage between houses and a back door with no light at all. More than half the homes are rented, which leaves the decision with the owner. Once they give the go-ahead, we tour the lot, test the old circuit and give a fixed figure before any trench or drill bit.',
   commonIntro:
     'Old houses set tight together shape the outdoor lighting work in Linwood, and these jobs top the list.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Linwood',
-        body: 'On houses in Linwood, fixtures fastened to the walls carry most of the load, starting with a fresh wet-rated porch lamp, an entry lamp for both doors of a double and a sensor lamp above the rear stoop, all on line voltage. Where space allows, a 12-volt transformer feeds markers down the side passage and soft accent lamps on the front planting. Old porch fixtures usually die from water and rust, so every replacement is wet-listed and LED. When a porch light goes dark, try a fresh bulb and check the breaker first.',
+        body: 'On houses in Linwood, fixtures fastened to the walls carry most of the load, starting with a fresh wet-rated porch lamp, an entry lamp for both doors of a double and a sensor lamp above the rear stoop, all on line voltage. Where space allows, a 12-volt transformer feeds markers down the side passage and soft accent lamps on the front planting. Old porch fixtures usually die from water and rust, so every replacement is wet-listed and LED. If a porch light does go dark later, try a fresh bulb and check the breaker before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Linwood',
-        body: 'Lots here are slim, so the light has to do its job without spilling next door. We decide with you where each fixture sits, usually the porch and front steps, the side passage and the back door, and aim every lamp downward so the route is even and nobody gets glare through a bedroom window. The facade can take a soft wash for depth. Surer footing on old steps and an entry bright enough to help deter unwanted activity are the main gains. We mount, test and fine-tune brightness after nightfall.',
+        body: 'Lots here are slim, so the light has to do its job without spilling next door. We decide with you where each fixture sits, usually the porch and front steps, the side passage and the back door, and aim every lamp downward so the route is even and nobody gets glare through a bedroom window. The facade can take a soft wash for depth. What you gain is surer footing on old steps and an entry bright enough to help deter unwanted activity, and to get that right we mount, test and fine-tune brightness after nightfall.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Linwood',

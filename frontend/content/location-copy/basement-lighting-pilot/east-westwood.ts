@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'In East Westwood, the circuit usually tells us more than the ceiling does. Census counts put the median home at 1958, with close to a third built during the 1950s alone, and many of those basements still run every bulb, the furnace blower and the washer from one original breaker. Apartment buildings make up much of the housing, so our work sits under the houses and two-families, and roughly three in four homes are rented. We open the panel and look overhead, then quote.',
+    'In East Westwood, the circuit usually tells us more than the ceiling does. Census counts put the median home at 1958, with close to a third built during the 1950s alone, and many of those basements still run every bulb, the furnace blower and the washer from one original breaker. Roughly three in four homes are rented and apartment buildings make up much of the housing, so our work sits under the houses and two-families. We open the panel and look overhead, then quote.',
   commonIntro:
     'Across the 1950s houses of East Westwood, landlords and owner-occupants bring us these, more or less in this order.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in East Westwood',
-        body: 'Most 1950s basements here have honest ceiling height and no lighting plan, only sockets wherever the builder stopped. Recessed downlights sort that out, mounted flush in a finished ceiling and spaced so the light lands evenly and the room stops feeling squat. LED keeps them bright and steady, costs less on the meter and adds hardly any heat to a windowless room. We find out how the space gets used, check layout and height, mark spots, plan the cable, install and test to code. A light that dies gets a fresh bulb and a breaker check first.',
+        body: 'Most 1950s basements here have honest ceiling height and no lighting plan, only sockets wherever the builder stopped. Recessed downlights sort that out, mounted flush in a finished ceiling and spaced so the light lands evenly and the room stops feeling squat. Using LED keeps them bright and steady, costs less on the meter and adds hardly any heat to a windowless room. The job starts with how you use the space, and from there we check layout and height, mark spots, plan the cable, then install and test to code. Later on, a light that dies gets a fresh bulb and a breaker check first.',
       },
       {
         title: 'Basement Lighting Layouts in East Westwood',

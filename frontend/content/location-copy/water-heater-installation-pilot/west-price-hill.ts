@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most homes in West Price Hill are detached houses, and the water heater sits in the basement. Census figures show 48.1% of homes were built from 1940 to 1969, with another 36.6% older still, so an install usually means gas pipe and venting from the postwar years, shutoff valves that may no longer seal, and steep cellar steps we work around. Rentals make up half the homes, mostly doubles and small buildings. If a part would solve it, you get a repair price instead.',
+    'Most homes in West Price Hill are detached houses, and the water heater sits in the basement. Census figures show 48.1% of homes were built from 1940 to 1969, with another 36.6% older still, so an install usually means gas pipe and venting from the postwar years, shutoff valves that may no longer seal, and steep cellar steps we work around. Rentals make up half the homes, mostly doubles and small buildings. Not every call ends in a new tank, though: if a part would solve it, you get a repair price instead.',
   emergencyParagraph:
-    'If the tank leaks, crank its top cold valve shut, then turn off gas or breaker. Gas in the air: leave at once, skip every switch and match, call the gas company from the yard. A carbon monoxide alarm: people out first. Babies, grandparents and the sick feel cold water hardest. Same-day replacement on most calls, weekends included.',
+    'If the tank leaks, crank its top cold valve shut, then turn off the gas or the breaker. If you smell gas in the air, leave at once, skip every switch and match, and call the gas company from the yard. If a carbon monoxide alarm sounds, get people out first. Babies, grandparents and the sick feel cold water hardest, and most calls get same-day replacement, weekends included.',
   commonIntro:
     'Most replacements we handle in West Price Hill happen in basements from the 1940s through the 1960s, plus some older ones. Signs to watch:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in West Price Hill',
-        body: 'Size by household, not by the old label: number of people, number of bathrooms, and how much hot water your heaviest hour uses. Gas service is common in West Price Hill, so houses with a gas line generally stay gas and electric houses generally stay electric. Venting and gas pipe are inspected before quoting, since postwar chimneys sometimes need a liner. When something small like a thermocouple or element would do, we’ll say so plainly. Removal of the old heater comes with the job. Tankless gets discussed only if your house suits it.',
+        body: 'Size by household, not by the old label: number of people, number of bathrooms, and how much hot water your heaviest hour uses. Fuel usually stays as it is, and since gas service is common in West Price Hill, houses with a gas line generally stay gas while electric houses generally stay electric. Before quoting, we inspect the venting and gas pipe, because postwar chimneys sometimes need a liner. When something small like a thermocouple or element would do, we’ll say so plainly. If it does come to a new heater, removal of the old one comes with the job, and tankless gets discussed only if your house suits it.',
       },
       {
         title: 'Financing a New Water Heater in West Price Hill',
-        body: 'Paying for a replacement heater over time is an option. You get an instant credit decision, and paying off ahead of schedule carries no penalty. The flat-rate price is fixed and signed before any work, so a failed tank doesn’t have to sit in the basement while you plan around it. Owners with a few doubles or small buildings can use the same plan for several heaters.',
+        body: 'Paying for a replacement heater over time is an option, with an instant credit decision and no penalty for paying off ahead of schedule. Because the flat-rate price is fixed and signed before any work, you know the exact amount you’re financing, and a failed tank doesn’t have to sit in the basement while you plan around it. Owners with a few doubles or small buildings can use the same plan to cover several heaters.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Water Heater Installation',

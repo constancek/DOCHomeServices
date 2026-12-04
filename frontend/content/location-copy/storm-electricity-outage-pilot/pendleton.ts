@@ -4,7 +4,7 @@ export const pendleton: LocationServiceCopy = {
   localParagraph:
     'Our first job at a storm-damaged building in Pendleton is the camera, because the adjuster will want the torn meter or bent riser as the wind left it, and the pictures show how far the damage goes. Census figures show four in every five homes here date from 1939 or earlier, mostly in rowhouses and multi-unit buildings, so old entrance cable and crowded meter banks are common. If yours is the one dark building on the block, the fault sits on owner equipment. You approve the price first.',
   emergencyParagraph:
-    'Between Liberty and Sycamore, a storm outage leaves a building in Pendleton without heat or air conditioning, and the sump in the basement stops while the rain may still be falling. A downed wire is for 911 and Duke Energy Ohio. The morning after is our busiest, yet most calls still see an electrician that same day, weekends included.',
+    'Between Liberty and Sycamore, a storm outage leaves a building in Pendleton without heat or air conditioning, and the sump in the basement stops while the rain may still be falling. If a wire is down, that call goes to 911 and Duke Energy Ohio before anyone else. The morning after a storm is our busiest, yet most calls still see an electrician that same day, weekends included.',
   commonIntro:
     'Rowhouses, two-families and small apartment buildings from before 1940 fill most of Pendleton, with a few new ones among them, and storm calls here usually look like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Pendleton',
-        body: 'You’re in the dark in Pendleton while the building across 13th Street has lights on every floor. That tells you the utility is done with its share, which is the poles, the service line and the meters, and has run into damage on the owner’s side. The owner’s side starts at the weatherhead and runs down the riser to the meter enclosures and the panels, and those enclosures surprise most owners. A crew won’t energise a meter bank hanging off the wall or a riser twisted sideways. Our electricians photograph the damage, put it right, get the inspection done and let the utility know it can reconnect.',
+        body: 'You’re in the dark in Pendleton while the building across 13th Street has lights on every floor. That tells you the utility is done with its share, which is the poles, the service line and the meters, and has run into damage on the owner’s side. The owner’s side starts at the weatherhead and runs down the riser to the meter enclosures and the panels, and those enclosures surprise most owners, because a crew won’t energize a meter bank hanging off the wall or a riser twisted sideways. Our electricians photograph the damage, put it right, get the inspection done and let the utility know it can reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Pendleton',
-        body: 'In a neighbourhood as compact as Pendleton, a wire that falls may come to rest on a front stoop or a fence, so treat it as energised and keep everybody away. Children and pets stay in, branches on the line stay put, and the first calls go to 911 and the utility. Generators must run outdoors, never in a gangway or near a window or door, and appliances plug straight into them. Feeding a generator into an outlet or the panel with no transfer switch pushes power onto the line and can kill a lineworker. Leave a main breaker off after it trips twice. Report meter damage before sweeping up.',
+        body: 'In a neighborhood as compact as Pendleton, a wire that falls may come to rest on a front stoop or a fence, so treat it as energized and keep everybody away. Children and pets stay in, branches on the line stay put, and the first calls go to 911 and the utility. If you run a generator, it must sit outdoors, never in a gangway or near a window or door, and appliances plug straight into it. Feeding a generator into an outlet or the panel with no transfer switch pushes power onto the line and can kill a lineworker. Leave a main breaker off after it trips twice, and report meter damage before sweeping up.',
       },
       {
         title: 'Surge Damage After a Storm in Pendleton',
@@ -50,7 +50,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Which records does an insurer want after a storm hits a building in Pendleton?',
-        a: 'Expect to be asked for photos of every damaged part before repair, plus an invoice listing materials and labour separately. We shoot those photos before unbolting anything and itemise to match. Damage on the owner’s equipment is claimed on the owner’s policy, not the utility’s, and qualifying homeowners can use our financing.',
+        a: 'Expect to be asked for photos of every damaged part before repair, plus an invoice listing materials and labor separately. We shoot those photos before unbolting anything and itemize the invoice to match. Damage on the owner’s equipment is claimed on the owner’s policy, not the utility’s, and qualifying homeowners can use our financing.',
       },
       {
         q: 'How soon could you get to Pendleton after a storm?',

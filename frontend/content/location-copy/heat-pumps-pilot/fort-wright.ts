@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'Most Fort Wright heat pump calls are in owner-occupied houses from the 1960s through the 1990s, a span that covers well over half the city’s homes. Census figures show 65.3% heat with gas and 32.9% with electricity, so we see two setups: all-electric houses running a heat pump with backup strips, and gas homes where a heat pump does the mild-weather heating before the furnace takes over. Duke Energy Kentucky supplies the power. We test both sides of the system and quote the repair before starting.',
+    'Most of our heat pump calls in Fort Wright are in owner-occupied houses from the 1960s through the 1990s, a span that covers well over half the city’s homes. Census figures show 65.3% heat with gas and 32.9% with electricity, so we see two setups: all-electric houses running a heat pump with backup strips, and gas homes where a heat pump does the mild-weather heating before the furnace takes over. Duke Energy Kentucky supplies the power to both. Whichever kind you have, we test both sides of the system and quote the repair before starting.',
   emergencyParagraph:
-    'NOAA’s 1991-2020 normals give CVG around 100 nights a year at or under freezing. Lose heat in a Fort Wright house on one of those and infants, elderly parents and sick family members are the first to struggle. We fix heat pumps, the air handlers inside and the furnaces that back them up, often the day you call, weekends too.',
+    'NOAA’s 1991-2020 normals give CVG around 100 nights a year at or under freezing. Lose heat in a house in Fort Wright on one of those nights and infants, elderly parents and sick family members are the first to struggle, so we fix heat pumps, the air handlers inside and the furnaces that back them up, often the day you call, weekends too.',
   commonIntro:
     'Fort Wright is mostly owner-occupied houses on hilly lots, with some apartment buildings. These four heat pump problems come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Fort Wright?',
-        body: 'The date on the heat pump’s label matters; the house’s age mostly doesn’t. A 1970s Fort Wright split-level may already be on its second or third outdoor unit. If a fan motor or defrost sensor wore out on an otherwise sound system, we fix it. When refrigerant keeps disappearing, or the compressor refuses to start, you get a repair quote and a replacement quote to weigh. Your electric bill is a clue as well: a steep winter climb usually means the backup strips are making the heat. Replacing a heat pump in Kentucky needs a permit, which we pull.',
+        body: 'The date on the heat pump’s label matters; the house’s age mostly doesn’t. A 1970s Fort Wright split-level may already be on its second or third outdoor unit. If a fan motor or defrost sensor wore out on an otherwise sound system, we fix it. When refrigerant keeps disappearing, or the compressor refuses to start, you get a repair quote and a replacement quote to weigh. Your electric bill is a clue as well: a steep winter climb usually means the backup strips are making the heat instead of the heat pump. If replacement wins out, Kentucky requires a permit for it, which we pull.',
       },
     ],
     whyTitle: 'Why Fort Wright Homeowners Call Us',
     whyParagraph:
-      'Some Fort Wright houses heat with a heat pump and electric strips alone, others pair it with a gas furnace, and we repair either setup. Expect licensed, insured, drug-tested technicians from a family business running since 1993.',
+      'Some houses in Fort Wright heat with a heat pump and electric strips alone, others pair it with a gas furnace, and we repair either setup. The technicians who come out are licensed, insured and drug-tested, from a family business running since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Fort Wright?',
@@ -46,7 +46,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Fort Wright heat pump?',
-        a: 'Fix it if one part broke and everything else checks out. A failed compressor, or a unit that needs a refrigerant top-up every winter, usually makes replacement the better buy. We write up both prices side by side, and financing is available.',
+        a: 'Fix it if one part broke and everything else checks out. A failed compressor, or a unit that needs a refrigerant top-up every winter, usually makes replacement the better buy, because the money would keep going into a system that is wearing out. We write up both prices side by side so you can weigh them, and financing is available if you choose the new unit.',
       },
       {
         q: 'Why is my Fort Wright heat pump blowing cool air?',

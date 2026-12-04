@@ -48,7 +48,7 @@ export const wintonHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mini-split priced for a rental in Winton Hills?',
-        a: 'The owner gets one flat price after we’ve seen the units and signs off before work begins. Head count, one zone or several, how far the copper runs, circuit or panel work and how the condenser mounts all push it up or down. Financing covers one house or several.',
+        a: 'The owner gets one flat price after we’ve seen the units and signs off before work begins. Head count, one zone or several, how far the copper runs, circuit or panel work and how the condenser mounts all push it up or down. Financing is available as well, whether the job covers one house or several.',
       },
       {
         q: 'How long does a mini-split take to install in Winton Hills?',

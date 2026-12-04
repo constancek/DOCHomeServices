@@ -44,7 +44,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of recessed cans for an older house in Mount Adams?',
-        a: 'Price comes after we lay out the room together, as one fixed figure. It moves with how many cans you want, how hard the joists are to reach through plaster and how much new cable runs back to the panel. Gutted rooms cost less than intact lath. Qualifying owners can finance, and Saturdays bill like Tuesdays.',
+        a: 'You get one fixed figure after we lay out the room together. It moves with how many cans you want, how hard the joists are to reach through plaster and how much new cable runs back to the panel, which is why gutted rooms cost less than intact lath. Qualifying owners can finance, and Saturdays bill like Tuesdays.',
       },
       {
         q: 'Is a recessed light over the tub safe in a bathroom in Mount Adams?',

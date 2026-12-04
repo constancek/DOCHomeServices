@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison, on the Indiana line, is a young town by local standards, so its stopped drains are mostly cooking grease in a kitchen branch or hair in a bathroom, rarely a worn-out pipe. Census figures put the median home at 1992, and roughly four in ten have gone up since 2000. About one home in ten is a townhouse or other attached unit that may share piping next door, and around a quarter of households rent. We name the price, and you okay it before work.',
+    'Harrison, on the Indiana line, is a young town by local standards, so its stopped drains are mostly cooking grease in a kitchen branch or hair in a bathroom, rarely a worn-out pipe. Census figures put the median home at 1992, and roughly four in ten have gone up since 2000. About one home in ten is a townhouse or other attached unit that may share piping next door, and around a quarter of households rent, so a clog here can involve a neighbor or a landlord as well as you. Whoever is paying, we name the price, and you okay it before work.',
   emergencyParagraph:
-    'Sewage that pushes back into a tub or basement is a health hazard, hardest on little children and anybody whose immune system is weak. Stop flushing and leave the laundry. A high Whitewater River can push water up a floor drain too, and flooring soaks it in. Most backups are cleared on the day of the call, weekends included.',
+    'Sewage that pushes back into a tub or basement is a health hazard, hardest on little children and anybody whose immune system is weak, so stop flushing and leave the laundry until the line is open. A high Whitewater River can push water up a floor drain too, and flooring soaks it in. Most backups are cleared on the day of the call, weekends included.',
   commonIntro:
     'Across the newer subdivisions and townhouse rows of Harrison, these are the complaints we hear most.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Harrison',
-        body: 'With so much housing here built in the last few decades, pipe failure is rare and buildup is the norm. The kitchen branch takes the worst of it, from grease, food scraps and a disposal that runs after every meal. Bathroom drains in a full house fill with hair and soap, and children’s toilets stop on whatever they flush. Pick the hair off the strainer and plunge a single slow drain first. When the tub, toilet and kitchen sink lag together, look to the building sewer. Clearing it end to end restores full flow and means fewer stoppages later.',
+        body: 'With so much housing here built in the last few decades, pipe failure is rare and buildup is the norm. The kitchen branch takes the worst of it, from grease, food scraps and a disposal that runs after every meal, while bathroom drains in a full house fill with hair and soap, and children’s toilets stop on whatever they flush. A single slow drain is worth a try yourself: pick the hair off the strainer and plunge it. When the tub, toilet and kitchen sink lag together, though, look to the building sewer, because clearing it end to end restores full flow and means fewer stoppages later.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Harrison',

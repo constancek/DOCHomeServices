@@ -8,7 +8,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a resident hire you for a charger in the Villages of Roll Hill?',
-      a: 'Not directly. The buildings, panels and parking belong to the property, so management decides whether a charger goes in and books the work. Put the request to the office in writing and keep a copy. We do the wiring, not the lease, and we work through whoever manages the complex.',
+      a: 'Not directly. The buildings, panels and parking belong to the property, so management decides whether a charger goes in and books the work. Put the request to the office in writing and keep a copy. If they approve it, we work through whoever manages the complex and handle the wiring, while the lease stays between you and them.',
     },
     {
       q: 'Can chargers go in a shared parking lot in the Villages of Roll Hill?',
@@ -27,11 +27,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in the Villages of Roll Hill',
-        body: 'For residents, a Level 2 charger close to home means a car that charges much faster than on a wall outlet and is ready each morning, with no trips to hunt for a public station or wait in line. Charging at home also tends to cost less than public charging, and many utilities offer cheaper off-peak rates. For management, a professionally installed charger with the right breaker, wire and grounding keeps a building’s circuits from overheating under a long charge. Charging is also becoming a feature more people look for when choosing a home. Management sets who uses each charger and when.',
+        body: 'For residents, a Level 2 charger close to home means a car that charges much faster than on a wall outlet and is ready each morning, with no trips to hunt for a public station or wait in line. Charging at home also tends to cost less than public charging, and many utilities offer cheaper off-peak rates. For management, a professionally installed charger with the right breaker, wire and grounding keeps a building’s circuits from overheating under a long charge. Charging is also becoming a feature more people look for when choosing a home. Once the chargers are in, management sets who uses each one and when.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in the Villages of Roll Hill',
-        body: 'Plenty of residents may never need more than the slow cord packed with the car, plugged into an ordinary 120-volt socket that management has approved, provided they drive little and park within reach of it. Light driving doesn’t ask for more. Commuters usually want Level 2 on a 240-volt line of its own. Residents shouldn’t feed that cord through an extension cord or a socket that’s old, loose or warm, and should report one that heats up. Management can have us confirm whether the socket shares a breaker. Cars kept on the street can’t realistically use a charger at home.',
+        body: 'Plenty of residents may never need more than the slow cord packed with the car, plugged into an ordinary 120-volt socket that management has approved, provided they drive little and park within reach of it, since light driving doesn’t ask for more. Commuters usually want Level 2 on a 240-volt line of its own. Whichever setup a resident uses, that cord shouldn’t run through an extension cord or a socket that’s old, loose or warm, and a socket that heats up should be reported. Management can have us confirm whether the socket shares a breaker. Cars kept on the street can’t realistically use a charger at home.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in the Villages of Roll Hill',

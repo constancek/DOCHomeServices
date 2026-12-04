@@ -4,7 +4,7 @@ export const cherryGrove: LocationServiceCopy = {
   localParagraph:
     'Cherry Grove went up mostly in one burst: Census figures date 78.1% of its homes to 1960 through 1979, nearly all detached and owner-occupied. In those houses the tank usually shares the furnace flue, and a tankless heater can’t ride along, so a new vent through the rim joist or wall comes with most switches. About 45% of homes here heat with electricity, which puts the panel and whether gas reaches the house on the table early. The flat price is settled first.',
   emergencyParagraph:
-    'If the unit springs a leak, close the cold valve under it first, then the gas or breaker. If there’s a gas smell, leave, flip nothing, relight nothing, and call the gas company from the yard. A carbon monoxide alarm: everyone out. Infants, older relatives and anyone ill shouldn’t wait on hot water. Same day on most calls, weekends included.',
+    'If the unit springs a leak, close the cold valve under it first, then the gas or breaker. If there’s a gas smell, leave, flip nothing, relight nothing, and call the gas company from the yard. When a carbon monoxide alarm sounds, everyone gets out. Infants, older relatives and anyone ill shouldn’t wait on hot water, so we come the same day on most calls, weekends included.',
   commonIntro:
     'Homeowners in Cherry Grove usually reach us over one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Cherry Grove',
-        body: 'With tankless, nothing sits hot in the basement waiting. The heater lights when water moves and goes quiet when it stops, so back-to-back showers draw on the same supply, and a wall bracket replaces the floor footprint. Houses in Cherry Grove get judged on three points: simultaneous use, gas reaching the spot with capacity to spare, and a clean exit for a dedicated vent. Electric units turn on the panel instead. A couple whose tank still works should hold off. It can be financed: instant credit decision on approval, no penalty for paying it off early.',
+        body: 'With tankless, nothing sits hot in the basement waiting. The heater lights when water moves and goes quiet when it stops, so back-to-back showers draw on the same supply, and because it hangs on a wall bracket, the floor space the old tank took is freed up. Before we recommend one for a house in Cherry Grove, we judge it on three points: how much simultaneous use the household has, whether gas reaches the spot with capacity to spare, and whether there’s a clean exit for a dedicated vent. Electric units turn that question onto the panel instead, since the capacity has to come from there. A couple whose tank still works should hold off. When the time does come, it can be financed, with an instant credit decision on approval and no penalty for paying it off early.',
       },
       {
         title: 'Tankless Water Heater Repair in Cherry Grove, and When You Don’t Need It',
-        body: 'Before paying for a visit in Cherry Grove, look at power and gas. The gas handle should run along the pipe and the breaker should be on; a gas unit needs current to spark, so a tripped GFCI shuts it off as surely as an outage. The inlet filter unscrews for rinsing. A gently opened faucet sometimes moves too little water to light it, and a few seconds of cool water between showers is part of how these heaters work. Faults that keep returning, hot-cold swings, mid-shower shutoffs, ignition or flame sensor trouble, scale and wet valves need us. You get a repair price and a replacement price.',
+        body: 'Before paying for a visit in Cherry Grove, look at power and gas. The gas handle should run along the pipe and the breaker should be on, and since a gas unit needs current to spark, a tripped GFCI shuts it off as surely as an outage. The inlet filter unscrews for rinsing. Flow matters in another way too: a gently opened faucet sometimes moves too little water to light the burner, and a few seconds of cool water between showers is part of how these heaters work. Faults that keep returning need us, including hot-cold swings, mid-shower shutoffs, ignition or flame sensor trouble, scale and wet valves. For those, you get a repair price and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Cherry Grove',
-        body: 'Plan on a yearly descale. We connect a pump and hoses to the service valves and circulate a cleaning solution until the mineral layer, which builds in every unit, has dissolved off the heat exchanger. Then the inlet filter gets washed, a gas model’s vent and condensate line are inspected, and we check flow and temperature at a tap. A 1970s utility room usually gives plenty of working room. Price first, always.',
+        body: 'Plan on a yearly descale, because the mineral layer builds in every unit. We connect a pump and hoses to the service valves and circulate a cleaning solution until that layer has dissolved off the heat exchanger. Then the inlet filter gets washed, a gas model’s vent and condensate line are inspected, and we check flow and temperature at a tap. A 1970s utility room usually gives plenty of working room for the pump and hoses, and you see the price before any of it begins.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Tankless Water Heaters',
@@ -54,7 +54,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Does a tankless heater need servicing?',
-        a: 'Yes, a descale once a year. Between visits, a handy owner can close the isolation valves and wash out the inlet filter. Pumping solution through the service valves, and anything on the gas side, is technician work.',
+        a: 'Yes, it needs a descale once a year to clear the scale that builds up inside. Between visits, a handy owner can close the isolation valves and wash out the inlet filter. Pumping solution through the service valves, and anything on the gas side, is technician work.',
       },
     ],
   },

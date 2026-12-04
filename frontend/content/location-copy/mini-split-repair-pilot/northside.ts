@@ -14,7 +14,7 @@ export const northside: LocationServiceCopy = {
     },
     {
       q: 'Can I turn the mini-split back on after water got to the outdoor unit?',
-      a: 'Hold off. Keep the breaker off until someone has opened the unit and dried out or replaced what got wet. Streets around Kirby and Virginia Avenues took on water in the June 2019 storms, and a condenser that stood in runoff can short its board the first time it powers up.',
+      a: 'Hold off. Keep the breaker off until someone has opened the unit and dried out or replaced what got wet. Streets around Kirby and Virginia Avenues took on water in the June 2019 storms, and a condenser that stood in runoff can short its board the first time it powers up, turning a drying job into a bigger repair.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start with fresh remote batteries, and make sure it reads cool, heat or dry, since the fan setting just stirs the room. Flip the breaker back if it tripped, and see that the pull-out disconnect on the wall outside is seated. The indoor unit’s front lifts up to reveal mesh screens; wash those under the tap and air-dry them. After an outage, a brief breaker reset often clears a confused board. Frost on the copper, a flashing light that comes back, drips from the head or a motionless outdoor fan mean it’s our turn. We pull the code, quote the repair and run each room before we go.',
+        body: 'Start with fresh remote batteries, and make sure the remote reads cool, heat or dry, since the fan setting just stirs the room. If the unit still won’t run, flip the breaker back if it tripped, and see that the pull-out disconnect on the wall outside is seated. Next, lift the indoor unit’s front to reveal the mesh screens, wash those under the tap and let them air-dry before they go back in. After an outage, a brief breaker reset often clears a confused board. If none of that helps, or you see frost on the copper, a flashing light that comes back, drips from the head or a motionless outdoor fan, it’s our turn. We pull the code, quote the repair and run each room before we go.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Northside',
@@ -50,7 +50,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Why is water coming out of my mini-split, or warm air instead of cold?',
-        a: 'Drips from the head nearly always mean the drain hose or pump has plugged, or to screens so dusty the coil frosts and then sheds water. For warm air, recheck the remote’s setting and wash the screens. Past that, suspect a refrigerant leak or a failed part. Frost on the copper means shut it down.',
+        a: 'Drips from the head nearly always mean the drain hose or pump has plugged, or the screens are so dusty the coil frosts and then sheds water. For warm air, recheck the remote’s setting and wash the screens first. If that doesn’t fix it, suspect a refrigerant leak or a failed part, and if you see frost on the copper, shut the unit down.',
       },
     ],
   },

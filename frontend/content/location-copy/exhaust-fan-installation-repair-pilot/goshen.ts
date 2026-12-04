@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Goshen has two kinds of houses, and they fail in different ways. Census figures put the median house in the old village center at 1957, with a good share from before 1940, while the township around it has a median of 1983 and plenty built since 2000. The older places often got a fan years after the bathroom, sometimes ducted into the attic. The newer ones have fans, just small ones. We follow the air first and quote the repair before cutting drywall.',
+    'Goshen has two kinds of houses, and they fail in different ways. Census figures put the median house in the old village center at 1957, with a good share from before 1940, while the township around it has a median of 1983 and plenty built since 2000. The older places often got a fan years after the bathroom, sometimes ducted into the attic, while the newer ones have fans that are simply too small. Either way, we follow the air first and quote the repair before cutting drywall.',
   commonIntro:
     'From the older houses near State Route 28 to the newer subdivisions across Goshen Township, these signs bring most of our calls.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Goshen',
-        body: 'Judge the fan, not the house. Lots of township houses from the 2000s still run the builder’s original, and when its housing is intact and its duct exits the roof, a replacement motor or switch often revives it. Swap the whole unit when it’s aged out, too weak for a big bathroom, or dumping steam in the attic. The right-sized fan dries the room before mildew gets going. Near the old center of Goshen, the attic problem turns up a lot. We weigh the airflow, where the duct goes, how safe the wiring is and the cost, then give one recommendation.',
+        body: 'Judge the fan, not the house. Lots of township houses from the 2000s still run the builder’s original, and when its housing is intact and its duct exits the roof, a replacement motor or switch often revives it. Swap the whole unit when it’s aged out, too weak for a big bathroom, or dumping steam in the attic, a problem that turns up a lot near the old center of Goshen. The right-sized fan dries the room before mildew gets going. We weigh the airflow, where the duct goes, how safe the wiring is and the cost, then give one recommendation.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Goshen',
-        body: 'Steam that ends up in the attic doesn’t leave the house. It settles into the insulation, dampens the roof framing and feeds mold, and you may never see it from below. We run the duct to an exterior cap and seal every joint. On a two-story house in the township, the bathroom is usually upstairs under the attic, so the duct goes straight up to a roof cap. For a first-floor bathroom or a basement bathroom, an exterior wall is often the shorter route. In a manufactured home, the vent goes through the roof.',
+        body: 'Steam that ends up in the attic doesn’t leave the house. It settles into the insulation, dampens the roof framing and feeds mold, and you may never see it from below. To keep it out, we run the duct all the way to an exterior cap and seal every joint, with the route set by where the bathroom sits. On a two-story house in the township, the bathroom is usually upstairs under the attic, so the duct goes straight up to a roof cap. For a first-floor bathroom or a basement bathroom, an exterior wall is often the shorter route. In a manufactured home, the vent goes through the roof.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Goshen',
@@ -44,7 +44,7 @@ export const goshen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is an exhaust fan job priced in Goshen?',
-        a: 'You get one fixed figure once we know the air path. Reaching the wiring, the run of duct, your choice of fan and the condition of the outside hood decide it. Qualified owners can finance, and you approve the number first.',
+        a: 'You get one fixed figure once we know the air path. That figure comes from how hard the wiring is to reach, how long the duct run is, which fan you choose and what shape the outside hood is in. You approve the number first, and qualified owners can finance it.',
       },
       {
         q: 'How long does it take to put a new bathroom fan in Goshen?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Addyston was a company town, and Census figures show 28.9% of its homes went up before 1940, with later houses and apartments filling in; 61.1% of households rent. In the small old houses on Main and Church, a tankless heater needs its own vent, usually a bigger gas line, and a basement or utility wall to hang on. Electric units can outrun an old panel. In rentals, the owner decides whether to switch. Either way, the price is fixed before work.',
+    'Addyston was a company town, and Census figures show 28.9% of its homes went up before 1940, with later houses and apartments filling in; 61.1% of households rent. Both numbers shape a tankless job here. In the small old houses on Main and Church, the heater needs its own vent, usually a bigger gas line, and a basement or utility wall to hang on, while an electric unit can outrun an old panel. In rentals, the owner decides whether to switch, so we price it for whoever makes that call. Either way, the price is fixed before work.',
   emergencyParagraph:
-    'Water pouring from the heater: its cold valve gets closed first, fuel or breaker next. A gas odor: walk out, light nothing, switch nothing, and reach the gas company from outside. A carbon monoxide alarm: nobody stays in. Young children, grandparents and sick family need it back fast. Same day on most calls, weekends included.',
+    'If water is pouring from the heater, close its cold valve first, then shut off the fuel or the breaker. If you smell gas, walk out without lighting or switching anything and reach the gas company from outside, and if a carbon monoxide alarm sounds, nobody stays in. Households with young children, grandparents or sick family need hot water back fast, so we come out the same day on most calls, weekends included.',
   commonIntro:
     'Owners and renters in Addyston usually reach us about one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Addyston',
-        body: 'Hanging a tankless heater on the wall gets it up off a basement floor that river water has reached before, and because it heats only while a tap runs, a run of showers doesn’t drain it. In an old company house or an apartment in Addyston, the decision rests on fixtures running together, whether gas and a fresh vent route can reach the wall, or whether an electric panel has room. We pull the permit where one is needed. One or two people on a working tank, or a narrow old house needing a long new gas line for little gain, should simply buy a tank.',
+        body: 'Hanging a tankless heater on the wall gets it up off a basement floor that river water has reached before, and because it heats only while a tap runs, a run of showers doesn’t drain it. In an old company house or an apartment in Addyston, the decision rests on fixtures running together, whether gas and a fresh vent route can reach the wall, or whether an electric panel has room, and if the job goes ahead, we pull the permit where one is needed. One or two people on a working tank, or a narrow old house needing a long new gas line for little gain, should simply buy a tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Addyston, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'A lot of our work in Addyston is in pre-1930 company houses and in rental apartments. Licensed, insured technicians quote a flat price you approve before anything starts, and a job we get wrong is made right, or it’s free.',
+      'A lot of our work in Addyston is in pre-1930 company houses and in rental apartments, and the licensed, insured technicians who do it quote a flat price you approve before anything starts. A job we get wrong is made right, or it’s free.',
     sharedFaqs: [
       {
         q: 'What does a tankless heater cost in Addyston?',
@@ -50,7 +50,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         q: 'Would tankless suit my house in Addyston?',
-        a: 'It suits a household that has two or three fixtures going at the same time, if the gas line and vent, or the panel, can keep pace. If the tank still heats, there are only one or two of you, or money is short, a straight tank swap is the smarter purchase. We’ll tell you.',
+        a: 'It suits a household that has two or three fixtures going at the same time, as long as the gas line and vent, or the panel, can keep pace with that demand. If the tank still heats, there are only one or two of you, or money is short, a straight tank swap is the smarter purchase, and we’ll tell you so once we’ve seen your setup.',
       },
       {
         q: 'How do you look after a tankless heater?',

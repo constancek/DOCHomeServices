@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Platted in 1868 as a railroad suburb, Hartwell still shows its age, with a third of homes standing before 1940 and the median at 1949, per Census figures. Roughly two homes in three are rented, a good share of them in apartment blocks where a single lateral serves every unit, so one blockage reaches several households at once. Prewar clay and cast-iron pipe hands roots plenty of joints. This page serves owners, landlords and tenants alike, and tenants report to management. The written price comes before we cut.',
+    'Platted in 1868 as a railroad suburb, Hartwell still shows its age, with a third of homes standing before 1940 and the median at 1949, per Census figures. That prewar clay and cast-iron pipe hands roots plenty of joints to get into. Roughly two homes in three are rented, a good share of them in apartment blocks where a single lateral serves every unit, so one blockage reaches several households at once. This page serves owners, landlords and tenants alike, with tenants reporting trouble to management, and the written price comes before we cut.',
   emergencyParagraph:
-    'Sewage spreading through a basement or a ground-floor apartment carries germs, so children and animals keep away. Water use stops in every unit. Close the valve if the flow keeps gaining and you can reach it dry. Inside Cincinnati city limits, report the backup to MSD within 48 hours. Most calls see a plumber the same day, weekends too.',
+    'Sewage spreading through a basement or a ground-floor apartment carries germs, so children and animals need to keep away from it. Stop water use in every unit, since each flush or rinse adds to the backup. Close the valve if the flow keeps gaining and you can reach it dry. Inside Cincinnati city limits, report the backup to MSD within 48 hours. Most calls see a plumber the same day, weekends too.',
   commonIntro:
     'Between the apartment buildings and the older houses of Hartwell, sewer trouble tends to show up like this.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         q: 'Will a sewer repair involve digging in Hartwell?',
-        a: 'Not necessarily. A lateral that has kept its round profile can frequently be relined where it lies. A collapsed or separated piece must be dug up and replaced. The camera visit shows which you have, and the price arrives in writing beforehand.',
+        a: 'Not necessarily. A lateral that has kept its round profile can frequently be relined where it lies, without a trench. A collapsed or separated piece leaves nothing sound to line, so it must be dug up and replaced. The camera visit shows which of the two you have, and the price arrives in writing beforehand either way.',
       },
     ],
   },

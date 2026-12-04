@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'In Erlanger, the plan starts with what the room is for, whether that’s a woodshop, a weight bench or a wood-paneled rec room turning into an office. Census counts show nearly half the homes built between 1950 and 1979, and plenty of those basements got paneling or a suspended ceiling decades back while staying on the breaker they were built with. Newer houses tend to have taller poured basements and bare joists. Before quoting, we check above that ceiling and open the panel.',
+    'In Erlanger, the plan starts with what the room is for, whether that’s a woodshop, a weight bench or a wood-paneled rec room turning into an office. Census counts show nearly half the homes built between 1950 and 1979, and plenty of those basements got paneling or a suspended ceiling decades back while staying on the breaker they were built with, while newer houses tend to have taller poured basements and bare joists. Because an older ceiling can hide wiring just as old, we check above it and open the panel before quoting.',
   commonIntro:
     'From mid-century houses to the newer builds, owners in Erlanger tend to ask about one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Erlanger',
-        body: 'Basements here often split into zones, a woodshop or laundry at one end and a family room, gym or office at the other, and every zone gets its own layer. Downlights give the base light, task fixtures cover the bench and the desk, accent lights sit near the television, and LED strips along shelving or a wall show the storage. Careful spacing clears the dark corners. Bare joists wire fastest, a suspended grid comes next and drywall takes longest, yet one working day still handles most installs.',
+        body: 'Basements here often split into zones, a woodshop or laundry at one end and a family room, gym or office at the other, and every zone gets its own layer. Downlights give the base light, task fixtures cover the bench and the desk, accent lights sit near the television, and LED strips along shelving or a wall show the storage, with careful spacing clearing the dark corners in between. How long it takes depends on the ceiling: bare joists wire fastest, a suspended grid comes next and drywall takes longest, yet one working day still handles most installs.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Erlanger',
@@ -52,7 +52,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'Does better basement lighting raise a house’s value in Erlanger?',
-        a: 'Not much on an appraisal by itself. Good light makes a finished basement look like somewhere to spend the evening instead of a storeroom, and buyers pick up on that. If yours is unfinished, spend on lighting you’ll enjoy now, not on resale.',
+        a: 'Not much on an appraisal by itself, though it does change what buyers see. Good light makes a finished basement look like somewhere to spend the evening instead of a storeroom, and buyers pick up on that. If yours is unfinished, spend on lighting you’ll enjoy now, not on resale.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Many Hyde Park heat pumps serve houses built long before central air, with ducts fitted in later. Census figures show about half the homes date from 1939 or earlier, and 32.7% heat with electricity, which counts electric furnaces too. Gas heats most of the rest, so a heat pump here may be backed by a gas furnace. Apartments make up about a third of homes. We check both halves of the system and give you a price before any work starts.',
   emergencyParagraph:
-    'The Cincinnati airport sees roughly 100 freezing nights in a typical NOAA year. When a Hyde Park house or apartment loses its heat pump during one, the rooms chill fast, and infants, grandparents and sick family members feel it first. Our crews fix heat pumps and electric furnaces, often on the day you call, Saturdays and Sundays included.',
+    'The Cincinnati airport sees roughly 100 freezing nights in a typical NOAA year. When a house or apartment in Hyde Park loses its heat pump during one, the rooms chill fast, and infants, grandparents and sick family members feel it first. Our crews fix heat pumps and electric furnaces, often on the day you call, Saturdays and Sundays included.',
   commonIntro:
     'Hyde Park heat pump calls come from pre-war houses with added ductwork and from apartment buildings. These four come up most:',
   localFaqs: [
@@ -38,11 +38,11 @@ export const hydePark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Hyde Park Homeowners and Landlords Call Us',
     whyParagraph:
-      'Hyde Park heat pumps often work through old ductwork or alongside a gas furnace, and we repair both setups. Our technicians are licensed and insured, and you approve the flat-rate price before the work.',
+      'Heat pumps in Hyde Park often work through old ductwork or alongside a gas furnace, and we repair both setups. Our technicians are licensed and insured, and you approve the flat-rate price before the work.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Hyde Park?',
-        a: 'That depends on what failed and where it sits. A contactor in an outdoor unit is quick. A leak in refrigerant lines run through an old house’s walls takes longer to find. We give you a flat-rate price after diagnosis to approve before work. Weekends carry no overtime fees.',
+        a: 'That depends on what failed and where it sits. A contactor in an outdoor unit is quick, while a leak in refrigerant lines run through an old house’s walls takes longer to find. Either way, we give you a flat-rate price after diagnosis to approve before work, and weekends carry no overtime fees.',
       },
       {
         q: 'Is an older heat pump in Hyde Park worth repairing?',

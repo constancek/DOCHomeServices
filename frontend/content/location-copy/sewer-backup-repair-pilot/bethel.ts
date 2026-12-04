@@ -4,7 +4,7 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'In Bethel, backed-up sewage nearly always means one lateral has closed, and filming that pipe tells our plumber whether roots, kitchen fat or broken clay did it. Census figures put about a quarter of the village’s homes at 1939 or earlier, and the middle house dates to 1958. Renters slightly outnumber owners, and over a third of units stand in buildings of three or more apartments, so one choked lateral can flood several households’ drains. You sign off on a fixed written price before any cutting starts.',
   emergencyParagraph:
-    'Whatever is pooling under the basement stairs carries raw sewage, so keep little ones and pets upstairs. Every apartment sharing the line should hold off on flushing. Where the level still climbs and the house shutoff valve sits within dry reach, turn it. Callers in Bethel usually see a licensed plumber that same day, Saturdays and Sundays too.',
+    'Whatever is pooling under the basement stairs carries raw sewage, so keep little ones and pets upstairs. Every apartment sharing the line should hold off on flushing, since each flush adds to the pool. If the level still climbs and the house shutoff valve sits within dry reach, turn it. Callers in Bethel usually see a licensed plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'In Bethel, prewar houses and modest apartment blocks alike tend to drop a hint or two before a lateral closes completely.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const bethel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Owners in Bethel Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Sewer jobs are where owners get talked into the most needless excavation. Ours start with footage you watch, a plain answer on which side of the boundary the fault sits, a split between replacing and clearing, and a fixed price.',
+      'Sewer jobs are where owners get talked into the most needless excavation, so ours start with footage you watch. After that you get a plain answer on which side of the boundary the fault sits, a split between replacing and clearing, and a fixed price.',
     sharedFaqs: [
       {
         q: 'Sewage just came up in my house in Bethel, so what comes first?',
-        a: 'Move kids and animals out of that room, then stop every tap, toilet, dishwasher and washing machine, because each one feeds the overflow. If it keeps rising and you can get to the main valve without wading, close it. Carpet, drywall or subfloor that wicked up sewage has to be torn out, since it can’t be cleaned.',
+        a: 'Move kids and animals out of that room, then stop every tap, toilet, dishwasher and washing machine, because each one feeds the overflow. If it keeps rising and you can get to the main valve without wading, close it. Once the flow stops, remember that carpet, drywall or subfloor that wicked up sewage has to be torn out, since it can’t be cleaned.',
       },
       {
         q: 'What decides the price of fixing a sewer backup in Bethel?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Two-story foyers and stairwell lights are a regular job for us in Forestville, and the height and the box set how the work goes. Census numbers give 1981 as the median year built, and the 1980s and 1990s account for more homes than any other stretch, so most boxes we open are newer and simpler to work with. Over a third of households rent, plenty of them in large complexes. We look over the box and wiring, then name a flat price before the old fixture is lowered.',
+    'Two-story foyers and stairwell lights are a regular job for us in Forestville, and the height and the box set how the work goes. Census numbers give 1981 as the median year built, and the 1980s and 1990s account for more homes than any other stretch, so most boxes we open are newer and simpler to work with. Over a third of households rent, plenty of them in large complexes. In a house or an apartment alike, we look over the box and wiring, then name a flat price before the old fixture is lowered.',
   commonIntro:
     'Most light fixture calls we get in Forestville are one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Forestville',
-        body: 'Builder-grade brass and frosted glass from the 1980s and 1990s still hang in a lot of houses in Forestville, and they date a room quickly. If one quits, borrow a bulb from a working lamp, flip the switch, look over the panel, and confirm the dimmer, if there is one, lists LED. With the old fixture lowered, we inspect the box, the conductors and the ground. Code issues are put right on the spot. The new fixture is secured, connected and switched on to check it, and the old one leaves in our truck.',
+        body: 'Builder-grade brass and frosted glass from the 1980s and 1990s still hang in a lot of houses in Forestville, and they date a room quickly. When one of those old fixtures quits, a few checks come first: borrow a bulb from a working lamp, flip the switch, look over the panel, and confirm the dimmer, if there is one, lists LED. If it still sits dark, we take it down, and with the old fixture lowered we inspect the box, the conductors and the ground behind it. Any code issues we find there are put right on the spot rather than hidden under the new canopy. The new fixture is then secured, connected and switched on to check it, and the old one leaves in our truck.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Forestville',
@@ -39,7 +39,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Forestville',
-        body: 'Open kitchens in Forestville often have an island that wants its own light. Pendants there give task light while ceiling fixtures cover the room, and a family room works best with a mix of overhead and wall lights. In the foyer, one good fixture lights the stairs. LEDs use little power, stay cool and almost never need changing, which matters most where the bulb is hard to reach.',
+        body: 'Open kitchens in Forestville often have an island that wants its own light, and pendants there give task light while ceiling fixtures cover the rest of the room. A family room works best with a mix of overhead and wall lights, and in the foyer one good fixture lights the stairs. In every one of those rooms, LEDs use little power, stay cool and almost never need changing, which matters most where the bulb is hard to reach.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'Can several fixtures go up in the same visit?',
-        a: 'Usually. Most installs are done in a single visit, depending on how many fixtures and connections are on the list. A few swaps on sound boxes fit in one trip, while pendants needing new cable take longer.',
+        a: 'Usually. Most installs are done in a single visit, and the deciding factor is how many fixtures and connections are on the list. A few swaps on sound boxes fit easily in one trip, while pendants needing new cable take longer because the wire has to be run first.',
       },
       {
         q: 'Should a new foyer light use LED bulbs?',

@@ -4,7 +4,7 @@ export const pendleton: LocationServiceCopy = {
   localParagraph:
     'Pendleton is a small, old neighborhood where Census figures put 80.4% of the housing at 1939 or earlier, and almost nothing new went up again until 2010. In its rowhouses and former tenements, the mini-split arrived with a rehab, the head high on a bedroom wall, the copper dropping down a rear wall to an outdoor box in a cramped yard or on a bracket. Most units are rented, so the owner usually books us. We find the fault and settle a price with you first.',
   emergencyParagraph:
-    'The National Weather Service puts the normal July high at 86F, and a flat that loses its only cooling is hardest on babies, older residents and anyone ill. A head leaking into the unit below, or any smell of burning, is reason to switch off its breaker. We come out the same day on most calls, weekends too.',
+    'The National Weather Service puts the normal July high at 86F, and a flat that loses its only cooling is hardest on babies, older residents and anyone ill. If a head is leaking into the unit below, or you smell anything burning, switch off its breaker and leave it off until the technician arrives. We come out the same day on most calls, weekends too.',
   commonIntro:
     'In Pendleton, ductless calls mostly come from rehabbed rowhouses and flats, and these four problems are the usual ones:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const pendleton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Pendleton Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Pendleton is mostly old rowhouses and flats, and the ductless systems in them are what we come to fix. Owners get licensed, background-checked technicians, usually that same day, and a flat price to approve first.',
+      'Pendleton is mostly old rowhouses and flats, and the ductless systems installed in them are what we come to fix. When one stops cooling, the owner gets a licensed, background-checked technician, usually that same day, and a flat price to approve before any repair starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to repair a mini-split in Pendleton?',
@@ -46,7 +46,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Should a mini-split in Pendleton be repaired or replaced?',
-        a: 'Repair a younger system with one failed part. Price a replacement for a dead compressor, a leaking coil, parts nobody makes or a run of breakdowns. The owner gets both prices, so the call rests on the unit itself rather than on how old the building is.',
+        a: 'Repair a younger system with one failed part. A dead compressor, a leaking coil, parts nobody makes or a run of breakdowns point the other way, so price a replacement for those. The owner gets both prices, so the call rests on the unit itself rather than on how old the building is.',
       },
       {
         q: 'Why does the mini-split in my flat leak water or blow warm air?',

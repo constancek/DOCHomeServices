@@ -4,7 +4,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
     'In East Price Hill, the housing changes from one street to the next. Census figures date 40.1% of it to 1939 or earlier, and those houses got central air decades late, with ducts boxed into closet corners and the air handler shoved into a basement or attic. Other parts date from the 1960s, with plenty of large apartment buildings, and 63.2% of homes are rented, so the owner, not the tenant, decides on a replacement. The quote is fixed before work, and any cheaper repair gets mentioned first.',
   emergencyParagraph:
-    'On a top floor in a heat wave, infants, the elderly and asthmatics get into trouble first. National Weather Service records give a normal July high of 86F. If a ceiling drips below the indoor unit, kill its power. Most dead systems are replaced the same day from our shelves, weekends too; if not, you learn our fallback that afternoon.',
+    'On a top floor in a heat wave, infants, the elderly and asthmatics get into trouble first, and National Weather Service records give a normal July high of 86F, so a dead system can’t sit long. If a ceiling drips below the indoor unit, kill its power before anything else. Most dead systems are replaced the same day from our shelves, weekends too; if not, you learn our fallback that afternoon.',
   commonIntro:
     'Between the old houses near Warsaw Avenue and the bigger apartment blocks, these signs come before most replacements.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in East Price Hill',
-        body: 'A new AC doesn’t have to wait for savings. Financing is available, the credit answer arrives while we’re still talking, and paying it down early carries no penalty. The flat price gets approved before any work, so a family isn’t sweating through a hot stretch on a budget timeline. Landlords with several apartments or doubles in East Price Hill can cover a round of replacements under one financed agreement.',
+        body: 'A new AC doesn’t have to wait for savings. Financing is available, the credit answer arrives while we’re still talking, and paying it down early carries no penalty. Since the flat price gets approved before any work, a family isn’t sweating through a hot stretch on a budget timeline. Landlords with several apartments or doubles in East Price Hill can cover a round of replacements under one financed agreement.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Price Hill Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const eastPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a new air conditioner in East Price Hill?',
-        a: 'Your quote is one flat number, set before we touch anything. Bigger apartments and houses need more capacity, a ductless or heat pump system prices differently, and bad ducts, extra wiring, a first-ever install and every flight of stairs between the truck and the unit add work. Ask about financing on any quote.',
+        a: 'Your quote is one flat number, set before we touch anything, and several things move it. Bigger apartments and houses need more capacity, a ductless or heat pump system prices differently, and bad ducts, extra wiring, a first-ever install and every flight of stairs between the truck and the unit add work. Ask about financing on any quote.',
       },
       {
         q: 'When is replacing better than repairing an AC in East Price Hill?',

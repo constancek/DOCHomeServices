@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Most furnaces we maintain in Over-the-Rhine are in 19th-century buildings split into apartments: 70.1% of homes predate 1940 and 85.7% sit in buildings of two or more units, by Census figures. Older basements mean old chimney venting and a furnace that has been swapped more than once, so the flue and heat exchanger get careful checks. Rehabbed units tend to have a closet furnace, booked by the owner. Gas and electricity heat about equal shares. You approve the price first, and we’ll tell you when nothing needs doing.',
+    'Most furnaces we maintain in Over-the-Rhine are in 19th-century buildings split into apartments: 70.1% of homes predate 1940 and 85.7% sit in buildings of two or more units, by Census figures. Older basements mean old chimney venting and a furnace that has been swapped more than once, so the flue and heat exchanger get careful checks. Rehabbed units tend to have a closet furnace, booked by the owner, and gas and electricity heat about equal shares, so we service both kinds. You approve the price first, and we’ll tell you when nothing needs doing.',
   commonIntro:
     'In the apartment buildings and rehabbed rowhouses of Over-the-Rhine, owners usually book after one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Over-the-Rhine',
-        body: 'In Over-the-Rhine, the building decides where we start. Basement furnaces get their flue traced to the old chimney first; closet units get their vent run through the wall or roof checked. Then the same list everywhere: filter swapped if dirty, blower wheel cleaned and motor checked, thermostat and controls tried, terminals tightened, and the flame sensor, pressure switch and limit switch proven. We watch the burners light from the igniter, read the flame, and search the heat exchanger for cracks. The visit closes on one full heating call. Parts and repairs are priced first and wait for the owner’s yes.',
+        body: 'In Over-the-Rhine, the building decides where we start. Basement furnaces get their flue traced to the old chimney first, and closet units get their vent run through the wall or roof checked. After that, every furnace gets the same list: the filter swapped if dirty, the blower wheel cleaned and motor checked, the thermostat and controls tried, terminals tightened, and the flame sensor, pressure switch and limit switch proven. We watch the burners light from the igniter, read the flame, and search the heat exchanger for cracks, and the visit closes on one full heating call. Parts and repairs are priced first and wait for the owner’s yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -52,7 +52,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'What furnace upkeep can residents handle themselves?',
-        a: 'Changing a dirty filter if the landlord allows it, keeping vents and returns free of furniture, and replacing thermostat batteries. Don’t use the furnace closet for storage. Leave the burner compartment and gas valve to a technician; those aren’t for anyone else to open or adjust.',
+        a: 'Changing a dirty filter if the landlord allows it, keeping vents and returns free of furniture, and replacing thermostat batteries are all fine for residents. Keep the furnace closet clear rather than using it for storage. Leave the burner compartment and gas valve to a technician; those aren’t for anyone else to open or adjust.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Walton',
-        body: 'What sends most people in Walton to us is a dark kitchen, or a great room where the lamps never quite reach. Cans cure that when the layout respects how the room is used. Widely spaced, they leave puddles of light and dim seams; crowded, they turn the room bright but flat. We look over the room and the cavity above, mark spots over the counters, the couch and the walkway, choose the housing, then wire, set and test each light. Our recommended fixture count comes with the reasons. If a light flickers today, try a fresh bulb and confirm the dimmer is LED-compatible.',
+        body: 'What sends most people in Walton to us is a dark kitchen, or a great room where the lamps never quite reach. Cans cure that when the layout respects how the room is used: widely spaced, they leave puddles of light and dim seams, and crowded, they turn the room bright but flat. We look over the room and the cavity above, mark spots over the counters, the couch and the walkway, choose the housing, then wire, set and test each light, and our recommended fixture count comes with the reasons. If one of your lights flickers today, try a fresh bulb and confirm the dimmer is LED-compatible.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Walton',
-        body: 'Wherever loose-fill covers the attic floor in Walton, the cans beneath it carry an IC rating. The older houses around South Main may have plaster and barely any headroom under the roof, which changes both the housing and how cable reaches it. Drywall between a garage and a bedroom above is a fire barrier, and we don’t open it without rated protection. A batch of new lights often wants its own circuit, or at least a load tally on the existing one. We leave the old wiring undisturbed. A gutted room is the easy case. Any permit the job needs, we file.',
+        body: 'Wherever loose-fill covers the attic floor in Walton, the cans beneath it carry an IC rating. The older houses around South Main may have plaster and barely any headroom under the roof, which changes both the housing and how cable reaches it. Drywall between a garage and a bedroom above is a fire barrier, and we don’t open it without rated protection. A batch of new lights often wants its own circuit, or at least a load tally on the existing one, and we leave the old wiring undisturbed while we add it. A gutted room is the easy case, and any permit the job needs, we file.',
       },
       {
         title: 'LED Recessed Lighting by Room in Walton',
-        body: 'In Walton, a line of LED cans over the counters lights the cutting board, not the back of your head. A lower-level family room gets even light corner to corner, and the upstairs hall loses its dome fixture for a clean ceiling. Bathrooms get trims listed for damp or wet spots. LEDs last for years, which matters on a two-story great-room ceiling, and they use much less power than incandescents.',
+        body: 'In Walton, a line of LED cans over the counters lights the cutting board, not the back of your head. The same approach gives a lower-level family room even light corner to corner, and the upstairs hall loses its dome fixture for a clean ceiling, while bathrooms get trims listed for damp or wet spots. LEDs last for years, which matters on a two-story great-room ceiling where a bulb change means a tall ladder, and they use much less power than incandescents.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Recessed Lighting',

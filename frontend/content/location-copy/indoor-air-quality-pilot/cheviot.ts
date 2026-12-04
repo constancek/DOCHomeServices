@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'In Cheviot, air quality jobs usually begin downstairs, beside a gas furnace in a basement that has stayed damp for decades. Census figures date the median home to 1946, and 1,746 of the city’s 3,893 homes went up in 1939 or before. Older windows let outdoor air leak in, old foundation walls wick moisture, and ducts installed generations ago spread grit through every floor. Our test runs ahead of any quote, the price is fixed before work begins, and sometimes the honest answer is a clean filter.',
+    'In Cheviot, air quality jobs usually begin downstairs, beside a gas furnace in a basement that has stayed damp for decades. Census figures date the median home to 1946, and 1,746 of the city’s 3,893 homes went up in 1939 or before. Older windows let outdoor air leak in, old foundation walls wick moisture, and ducts installed generations ago spread grit through every floor. Since any of those could be behind the problem, our test runs ahead of any quote, the price is fixed before work begins, and sometimes the honest answer turns out to be a clean filter.',
   commonIntro:
     'Behind Harrison Avenue, in prewar houses and two-family rentals, these four complaints come up again and again.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spend the money if a child wheezes at night, if pets shed into every corner, if the basement smells like a cave, or if furniture needs dusting twice a week. Keep the money if the filter is grey and matted, because a new one may settle it. A single airless bedroom can get by with a portable cleaner. A dripping pipe causing mold needs a plumber before it needs us. Gas odors and carbon monoxide alarms are emergencies, and we treat them that way. Owners can help a lot on their own by swapping dirty filters, running exhaust fans and keeping registers unblocked.',
+        body: 'Spend the money if a child wheezes at night, if pets shed into every corner, if the basement smells like a cave, or if furniture needs dusting twice a week. Keep the money if the filter is gray and matted, because a new one may settle it, and a single airless bedroom can get by with a portable cleaner. A few problems start somewhere other than the air, and a dripping pipe causing mold needs a plumber before it needs us, while gas odors and carbon monoxide alarms are emergencies, which we treat that way. Day to day, owners can help a lot on their own by swapping dirty filters, running exhaust fans and keeping registers unblocked.',
       },
       {
         title: 'Humidity and Filtration for Homes in Cheviot',
-        body: 'Ohio Valley Julys are sticky and furnace-dried Januarys leave skin cracking, so a prewar house here often needs moisture taken out half the year and added back the other half. A dehumidifier attached to the HVAC handles the basement and summer. A furnace-mounted humidifier answers the dry season. Whole-home purifiers and media filters work on every room fed by a duct, removing airborne bacteria and pet dander.',
+        body: 'Ohio Valley Julys are sticky and furnace-dried Januarys leave skin cracking, so a prewar house here often needs moisture taken out half the year and added back the other half. For the summer and the basement, a dehumidifier attached to the HVAC does the work, and a furnace-mounted humidifier answers the dry season. Year round, whole-home purifiers and media filters work on every room fed by a duct, removing airborne bacteria and pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Indoor Air Quality',

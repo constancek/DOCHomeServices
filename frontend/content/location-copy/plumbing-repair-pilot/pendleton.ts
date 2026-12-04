@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is a small grid of rowhouses and walk-up buildings, and Census figures date eight in ten of its homes to 1939 or earlier. Three in four units share a building, so a toilet seal that gives way on one floor often marks the ceiling of another household. Units built since 2010 bring newer faults, like a slipped fitting. About six in ten households rent and report to the owner. We pin down the failed part, and the owner approves a flat rate first.',
+    'Pendleton is a small grid of rowhouses and walk-up buildings, and Census figures date eight in ten of its homes to 1939 or earlier. Three in four units share a building, so a toilet seal that gives way on one floor often marks the ceiling of another household. The units built since 2010 have their own faults, just newer ones, like a slipped fitting. About six in ten households rent, and those tenants report leaks to the owner. We pin down the failed part, and the owner approves a flat rate first.',
   emergencyParagraph:
-    'When a supply line splits or a toilet overflows in a walk-up, the water heads down to the unit underneath, and every hour adds damage. Wet stairs are how older neighbors fall. Close the main or the fixture valve. In a cold snap, pipes along outside walls can freeze. Most repairs are done the same day, weekends included.',
+    'When a supply line splits or a toilet overflows in a walk-up, the water heads down to the unit underneath, and every hour adds damage, so close the main or the fixture valve. The wet stairs it leaves are how older neighbors fall. In a cold snap, pipes along outside walls can freeze too. Most repairs are done the same day, weekends included.',
   commonIntro:
     'Rowhouses, walk-ups and a few newer buildings share these blocks in Pendleton, and these are the signs that bring owners to us:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pendleton: LocationServiceCopy = {
     },
     {
       q: 'Why do my faucets and toilet keep needing new parts in Pendleton?',
-      a: 'Mostly scale. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and it cakes onto faucet cartridges and toilet fill valves until they stop sealing. In a century-old rowhouse with fixtures replaced piecemeal, that wear shows up one part at a time. We swap the worn part in one visit.',
+      a: 'Mostly scale. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and that mineral cakes onto faucet cartridges and toilet fill valves until they stop sealing. In a century-old rowhouse where fixtures have been replaced piecemeal, each one wears out on its own schedule, so the failures show up one part at a time. When one does, we swap the worn part in one visit.',
     },
   ],
   overrides: {
@@ -37,16 +37,16 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Pendleton',
-        body: 'A bathroom faucet that alone runs weak needs its aerator cleared. A whole rowhouse with poor flow has a supply line closing up. A drain that clogs again soon after clearing can be the trap or a deeper section of line, and the fix differs. We sort out which, balance pressure across floors and offer preventive visits, so the repair outlasts the next tenant.',
+        body: 'A bathroom faucet that alone runs weak needs its aerator cleared, but when a whole rowhouse has poor flow, the supply line is closing up. A drain that clogs again soon after clearing can be the trap or a deeper section of line, and the fix differs for each. We sort out which, balance pressure across floors and offer preventive visits, so the repair outlasts the next tenant.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who trace a leak across shared walls to where it actually starts. We explain the cause, set a flat rate before work and finish most repairs in Pendleton in one same-day visit.',
+      'Our licensed plumbers trace a leak across shared walls to where it actually starts. We explain the cause, set a flat rate before work and finish most repairs in Pendleton in one same-day visit.',
     sharedFaqs: [
       {
         q: 'What falls under plumbing repair in Pendleton?',
-        a: 'Toilets that run, leak or clog, dripping faucets, worn shower and tub valves, slow sinks and tubs, uneven water pressure, leaks between units and appliance hookups. Sewer lines and repiping are their own services. If that’s what we find, the owner hears it before anything else happens.',
+        a: 'Plumbing repair here covers toilets that run, leak or clog, dripping faucets, worn shower and tub valves, slow sinks and tubs, uneven water pressure, leaks between units and appliance hookups. Sewer lines and repiping are their own services, so if that’s what we find, the owner hears it before anything else happens.',
       },
       {
         q: 'How does pricing work for plumbing repair in Pendleton?',

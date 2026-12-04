@@ -42,7 +42,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfax Choose Us for Sewer Repair',
     whyParagraph:
-      'Before anybody prices the job, a licensed plumber feeds the camera down your lateral and plays back the video, marking where your pipe ends and the public sewer starts. The plan follows code, and a final video run checks it.',
+      'Before anybody prices the job, a licensed plumber feeds the camera down your lateral and plays back the video, marking where your pipe ends and the public sewer starts. The repair plan then follows code, and a final video run afterward checks the finished work.',
     sharedFaqs: [
       {
         q: 'What tells me the trouble is the main lateral and not a single drain in Fairfax?',

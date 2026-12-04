@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'The Villages of Roll Hill is essentially one complex, garden apartments and townhomes on a hilltop above the Mill Creek valley, opened in the 1960s as Fay Apartments and rebuilt between 2010 and 2012. Census figures for the area show 86.4% of homes rented. That puts any ductless upgrade with the owner and the management office, not the tenant. For an owner, the draw is cooler upstairs bedrooms with no wall demolition. The office approves a fixed price first, and we’ll say if ductless is the wrong tool.',
+    'The Villages of Roll Hill is essentially one complex, garden apartments and townhomes on a hilltop above the Mill Creek valley, opened in the 1960s as Fay Apartments and rebuilt between 2010 and 2012. Census figures for the area show 86.4% of homes rented, which puts any ductless upgrade with the owner and the management office, not the tenant. For an owner, the draw is cooler upstairs bedrooms with no wall demolition. Before anything goes up, the office approves a fixed price, and we’ll say if ductless is the wrong tool.',
   commonIntro:
     'Across the townhome rows and garden buildings on President Drive, these are the requests management hears most often:',
   localFaqs: [
@@ -39,7 +39,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in the Villages of Roll Hill',
-        body: 'Owners can pay for ductless at the Villages of Roll Hill over time. An application gets its credit answer immediately, and settling the balance ahead of schedule brings no penalty. The fixed price is signed off before a ladder goes up, so the financed sum equals the quote. A full row of townhomes, or a whole garden building, can sit under a single plan.',
+        body: 'Owners can pay for ductless at the Villages of Roll Hill over time. An application gets its credit answer immediately, and settling the balance ahead of schedule brings no penalty. Since the fixed price is signed off before a ladder goes up, the financed sum equals the quote, and that holds at any scale: a full row of townhomes, or a whole garden building, can sit under a single plan.',
       },
     ],
     whyTitle: 'Why Landlords and Managers in the Villages of Roll Hill Choose Us for Mini-Split Installation',

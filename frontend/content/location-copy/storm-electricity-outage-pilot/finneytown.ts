@@ -14,7 +14,7 @@ export const finneytown: LocationServiceCopy = {
     },
     {
       q: 'Why do some rooms in my house in Finneytown have power and others not?',
-      a: 'Outside, everything looks fine, yet half the rooms are dead. That pattern usually means the house lost one leg of its service, or a part in the panel failed. Flipping breakers won’t tell you which. It needs proper testing, and sometimes ends in a new panel, which we’d say before starting.',
+      a: 'Usually the house has lost one leg of its service, or a part in the panel has failed, which is how everything outside can look fine while half the rooms are dead. Flipping breakers won’t tell you which of the two it is. Finding out takes proper testing, and sometimes it ends in a new panel, which we’d say before starting.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Finneytown',
-        body: 'Lamps and televisions glow across Galbraith or Winton while your rooms sit dark, and it comes down to who owns what. Duke Energy Ohio is responsible for the poles, the service line and the meter, and restores those first. Apart from the meter, the rest is the homeowner’s, weatherhead and mast hardware, meter box and panel, and the meter box is the piece that catches people out. A crew leaves storm-damaged parts disconnected. We photograph them, repair them and file the permit with Inspection Bureau, Inc. (IBI), the electrical inspector for Springfield Township. Once IBI approves the work, service can return.',
+        body: 'Lamps and televisions glow across Galbraith or Winton while your rooms sit dark, and it comes down to who owns what. Duke Energy Ohio is responsible for the poles, the service line and the meter, and restores those first. Apart from the meter, the rest is the homeowner’s: weatherhead and mast hardware, meter box and panel, and the meter box is the piece that catches people out. When any of those parts are storm-damaged, a crew leaves them disconnected, and that is where our work begins. We photograph them, repair them and file the permit with Inspection Bureau, Inc. (IBI), the electrical inspector for Springfield Township. Once IBI approves the work, service can return.',
       },
       {
         title: 'Storm Safety Before the Repair in Finneytown',
-        body: 'A fallen wire in Springfield Township can look harmless and still carry current, so nobody walks up to it. Kids and dogs stay in, and the limb across it stays put. Report the wire to 911 and the utility first, leaving the electrician for afterward. Generators run out on the lawn or driveway only, with appliances plugged into them, and never connect through a wall socket or the breaker box without a transfer switch, since that energises the street line and can kill the lineworker fixing it. Stop resetting a main breaker that keeps tripping, because each try can hurt damaged gear. Call us about the mast or meter.',
+        body: 'A fallen wire in Springfield Township can look harmless and still carry current, so nobody walks up to it, kids and dogs stay in, and the limb across it stays put. Report the wire to 911 and the utility first, leaving the electrician for afterward. If you run a generator, keep it out on the lawn or driveway with appliances plugged into it, and never connect it through a wall socket or the breaker box without a transfer switch, since that energizes the street line and can kill the lineworker fixing it. Stop resetting a main breaker that keeps tripping, because each try can hurt damaged gear. Once the line is safe, call us about the mast or meter.',
       },
       {
         title: 'Surge Damage After a Storm in Finneytown',
@@ -46,7 +46,7 @@ export const finneytown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why do the neighbors in Finneytown have power when my house doesn’t?',
-        a: 'Restoring power, the utility goes as far as its meter and no further. If your meter box was pried off the wall, the mast kinked or the entrance cable shredded, that gear is yours and damaged, and the crew won’t touch it. The lights wait until a licensed electrician has made the repair and the inspector has approved it.',
+        a: 'When restoring power, the utility goes as far as its meter and no further, which is how the house next door can be lit while yours stays dark. If your meter box was pried off the wall, the mast kinked or the entrance cable shredded, that gear is yours, and the crew won’t touch it while it’s damaged. The lights wait until a licensed electrician has made the repair and the inspector has approved it.',
       },
       {
         q: 'Will my insurance company need anything after storm damage in Finneytown?',

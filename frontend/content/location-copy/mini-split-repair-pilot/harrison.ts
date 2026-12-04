@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'In Harrison, the mini-splits we fix sit mostly in newer houses, keeping a bonus room, a finished lower level or a sunroom comfortable where the central system falls short. Census figures put the median house at 1992, with about four in ten built since 2000, and close to two-thirds of homes on electric heat. A dead head can mean a cold room in January as easily as a hot one in July. A quarter of homes are rented. The fault gets found and priced, and you say yes before work.',
+    'In Harrison, the mini-splits we fix sit mostly in newer houses, keeping a bonus room, a finished lower level or a sunroom comfortable where the central system falls short. Census figures put the median house at 1992, with about four in ten built since 2000, and close to two-thirds of homes on electric heat. With that much electric heat, a dead head can mean a cold room in January as easily as a hot one in July. A quarter of homes are rented, and whoever makes the call, the fault gets found and priced, and you say yes before work.',
   emergencyParagraph:
-    'Where a mini-split heats a bonus room, a January failure can’t sit, and NOAA counts about 100 nights a year at or below freezing. Infants, grandparents and anyone sick get cold soonest. A leaking head, a scorched smell or a breaker that keeps tripping means turn it off. A same-day visit is open on most calls, weekends too.',
+    'Where a mini-split heats a bonus room, a January failure can’t sit, since NOAA counts about 100 nights a year at or below freezing, and infants, grandparents and anyone sick get cold soonest. If you see a leaking head, smell something scorched or have a breaker that keeps tripping, turn the unit off. A same-day visit is open on most calls, weekends too.',
   commonIntro:
     'Harrison has a lot of newer, all-electric homes, and their ductless systems run year-round. These come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Rule out the easy causes first. Give the handheld remote live batteries and set it to cool, heat or dry, since fan mode only stirs air. Both the panel breaker and the outdoor service disconnect need to be on. Under the head’s front panel, the filters lift out, rinse clean and must dry before going back. Sweep snow, leaves or clippings off the outdoor unit. After an outage, switch the breaker off for a bit and back on. If the room recovers, you don’t need a visit. A dripping head, ice on the outdoor unit in summer or a grinding noise means you do, and we price before fixing.',
+        body: 'Rule out the easy causes first. Give the handheld remote live batteries and set it to cool, heat or dry, since fan mode only stirs air, and make sure both the panel breaker and the outdoor service disconnect are on. Dirty filters are the next thing to rule out, and under the head’s front panel they lift out, rinse clean and must dry before going back. Outside, sweep snow, leaves or clippings off the outdoor unit. After an outage, switch the breaker off for a bit and back on. If the room recovers, you don’t need a visit. A dripping head, ice on the outdoor unit in summer or a grinding noise means you do, and we price before fixing.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Harrison',
@@ -50,7 +50,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'Why is my mini-split dripping or blowing the wrong temperature in Harrison?',
-        a: 'First make sure the remote says heat or cool, not fan, and rinse the filters. A short pause in winter while the outdoor unit defrosts is normal. Air that stays the wrong temperature points to refrigerant escaping or a part that’s quit, and dripping usually means a plugged drain. Frost on the copper means switch off.',
+        a: 'Start by making sure the remote says heat or cool, not fan, and rinse the filters. In winter, a short pause while the outdoor unit defrosts is normal. Air that stays the wrong temperature points to refrigerant escaping or a part that’s quit, while dripping usually means a plugged drain. If you see frost on the copper, switch the unit off.',
       },
     ],
   },

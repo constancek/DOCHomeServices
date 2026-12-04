@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Old and new sit side by side in Dayton. Close to half of homes were standing by 1939, per Census figures, and one of those may still be feeding off a modest original service with scant room for a 240-volt line. Nearly one in five arrived after 2000 and generally has space, or can lean on load management. Two in five households rent. We look inside the panel, work the load calculation, tell you if the Level 1 cord is enough, and agree on a price before pulling wire.',
+    'Old and new sit side by side in Dayton. Close to half of homes were standing by 1939, per Census figures, and one of those may still be feeding off a modest original service with scant room for a 240-volt line. Nearly one in five arrived after 2000 and generally has space, or can lean on load management. With two in five households renting, the panel question often involves the owner as well as the driver. We look inside the panel, work the load calculation, tell you if the Level 1 cord is enough, and agree on a price before pulling wire.',
   commonIntro:
     'Houses from before 1940 and after 2000 bring different charger calls, and these are the usual ones in Dayton:',
   localFaqs: [
     {
       q: 'Can a charger go on the outside of a house in Dayton’s Sixth Avenue historic district?',
-      a: 'Possibly, but not without a check. Dayton’s local historic district along Sixth Avenue sends exterior alterations to the Board of Architectural Review for a Certificate of Appropriateness, and an exterior wall charger may qualify as one. We ask the city before mounting anything outside there. Inside work is exempt.',
+      a: 'Possibly, but not without a check. Dayton’s local historic district along Sixth Avenue sends exterior alterations to the Board of Architectural Review for a Certificate of Appropriateness, and an exterior wall charger may count as one, though inside work is exempt. We ask the city before mounting anything outside there.',
     },
     {
       q: 'I rent in Dayton. Who arranges a charger installation?',
-      a: 'Your landlord does, after giving you written approval. The landlord or property manager calls us, and in an apartment building any charger in a shared lot is the owner’s decision. We price the job for them after checking the panel. We install chargers, not lease terms.',
+      a: 'Your landlord does, after giving you written approval. The landlord or property manager calls us, and in an apartment building any charger in a shared lot is the owner’s decision as well. Once we’ve checked the panel, we price the job for them. We install chargers, not lease terms, so lease questions stay between you and the owner.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Dayton',
-        body: 'Dayton sits across the Ohio River from Cincinnati, and a Level 2 charger at home means starting each morning with a full battery, no hunting for a public station, no waiting for a turn. It refills far faster than a household receptacle, and you control the timing. Electricity at home tends to cost less than public charging, and many utilities discount power after dark, so ask yours. On an older service, right-sized breakers, conductors and grounding keep things cool through a long session. If you sell later, buyers increasingly expect a charger on the wall.',
+        body: 'Dayton sits across the Ohio River from Cincinnati, and a Level 2 charger at home means starting each morning with a full battery, no hunting for a public station, no waiting for a turn. It refills far faster than a household receptacle and lets you control the timing, which matters for cost: electricity at home tends to cost less than public charging, and many utilities discount power after dark, so ask yours. On an older service, right-sized breakers, conductors and grounding keep things cool through a long session. The charger also stays with the house, and if you sell later, buyers increasingly expect one on the wall.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Dayton',

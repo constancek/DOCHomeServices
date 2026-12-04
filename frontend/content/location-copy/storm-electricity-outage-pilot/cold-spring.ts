@@ -10,7 +10,7 @@ export const coldSpring: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'We live in a townhouse in Cold Spring. Can you fix the storm damage at our meter?',
-      a: 'Yes, once the association agrees. Repairs to shared meter banks or the outside of the building usually need its approval first. We photograph the damage, send the owner and the association the same itemised price, and start as soon as someone with authority gives the go-ahead.',
+      a: 'Yes, once the association agrees. Repairs to shared meter banks or the outside of the building usually need its approval first. We photograph the damage, send the owner and the association the same itemized price, and start as soon as someone with authority gives the go-ahead.',
     },
     {
       q: 'Several appliances quit after a storm in Cold Spring. Was it a surge?',
@@ -33,7 +33,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Cold Spring',
-        body: 'Silence proves nothing about a fallen wire, so give one on the lawn a wide berth and keep kids and pets in. Any branch lying over it is the line crew’s problem. Your opening calls are 911 and the utility, with us after. If you own a generator, it lives outdoors, well off from doors and windows, and each appliance cords into it. Patched into a wall socket or the panel with no transfer switch, it can energise the street wire and kill a lineworker. A main breaker that keeps dropping should be left down. Tell us about mast or meter damage before you rake the yard.',
+        body: 'Silence proves nothing about a fallen wire, so give one on the lawn a wide berth and keep kids and pets in. Any branch lying over it is the line crew’s problem, and your opening calls are 911 and the utility, with us after. If you own a generator, it lives outdoors, well off from doors and windows, and each appliance cords into it, because patched into a wall socket or the panel with no transfer switch, it can energize the street wire and kill a lineworker. A main breaker that keeps dropping should be left down. Tell us about mast or meter damage before you rake the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Cold Spring',

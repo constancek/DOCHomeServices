@@ -33,11 +33,11 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Fort Thomas',
-        body: 'We size from a room-by-room tally of the summer heat the house absorbs, and what sat outside before doesn’t factor in. Overshoot and the compressor starts and stops in short bursts, which leaves the rooms clammy. Ducts in houses from the 1950s and earlier were drawn for a furnace, so before quoting we find out whether the returns and supply runs can push cooled air up to the second floor. Outside, the condenser sits level on its pad with a dedicated circuit, and indoors its coil is matched to the blower. Ductless heads cover rooms the ductwork misses. Old equipment and refrigerant go out with us.',
+        body: 'We size the new system from a room-by-room tally of the summer heat the house absorbs, and what sat outside before doesn’t factor into it. Overshoot that number and the compressor starts and stops in short bursts, cooling the air before it can pull the moisture out, which leaves the rooms clammy. Ducts in houses from the 1950s and earlier were drawn for a furnace, so before quoting we find out whether the returns and supply runs can push cooled air up to the second floor, and where the ductwork misses a room entirely, a ductless head covers it. Outside, the condenser sits level on its pad with a dedicated circuit, and indoors its coil is matched to the blower so the two halves work as one system. When the new equipment is in, the old equipment and its refrigerant go out with us.',
       },
       {
         title: 'Financing a New AC in Fort Thomas',
-        body: 'Paying for central air in one go isn’t always realistic, which is why we offer financing. Once you’re approved, the credit decision is immediate, and settling up early never costs a penalty. The flat price gets fixed while the old unit is still in place, so a system that quit during a hot spell gets swapped straight away, without waiting for a savings account to recover. We’ll walk you through it at the quote.',
+        body: 'Paying for central air in one go isn’t always realistic, so we offer financing. Once you’re approved, the credit decision is immediate, and settling up early never costs a penalty. The flat price gets fixed while the old unit is still in place, so a system that quit during a hot spell gets swapped straight away, without waiting for a savings account to recover. We’ll walk you through it at the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const fortThomas: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should we budget for a new AC in Fort Thomas?',
-        a: 'We can only say once we’ve seen the house, and then it’s one flat price that you approve before work starts. The capacity needed, the system type, whether the ducts need work, electrical changes and how tight the attic or yard is all count. Adding central air where there was none costs more. Financing is available.',
+        a: 'We can only say once we’ve seen the house, and then it’s one flat price that you approve before work starts. The capacity needed, the system type, whether the ducts need work, electrical changes and how tight the attic or yard is all count, and adding central air where there was none costs more than replacing a system already in place. Financing is available.',
       },
       {
         q: 'Is it worth fixing the AC in an older house in Fort Thomas?',

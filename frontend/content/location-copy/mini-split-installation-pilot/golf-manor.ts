@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Golf Manor is a postwar village. The median home there dates to 1954 by Census figures, and many lots carry a two-family or a four-unit building rather than one house. Ducts from that era were drawn for a gas furnace, which is why the second floor runs warm in July, and a ductless head cools it with no ceilings opened. Half the units, 50.4%, are rented, so the owner signs off. You get a fixed price before we drill, and a straight answer if ductless isn’t worth it.',
+    'Golf Manor is a postwar village. The median home there dates to 1954 by Census figures, and many lots carry a two-family or a four-unit building rather than one house. Ducts from that era were drawn for a gas furnace, which is why the second floor runs warm in July, and a ductless head cools it with no ceilings opened. Half the units, 50.4%, are rented, so the owner signs off on the work. In every case you get a fixed price before we drill, and a straight answer if ductless isn’t worth it.',
   commonIntro:
     'From second-floor bedrooms to the back units of small apartment buildings in Golf Manor, here’s where ductless quotes usually begin:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Golf Manor, and Where It Doesn’t',
-        body: 'A ductless head is worth it in Golf Manor where the 1950s ducts fall short: the upstairs bedrooms, a porch someone closed in, a basement turned family room, or the second flat of a two-family that wants its own thermostat. A house with central air and one lagging bedroom gets an airflow test before any quote, because a register someone shut or a clogged filter is a cheap fix. For a guest room in use a few weeks a year, keep the window unit. When the central system is failing, AC Installation & Replacement could serve the house better. You get numbers for every route.',
+        body: 'A ductless head is worth it in Golf Manor where the 1950s ducts fall short: the upstairs bedrooms, a porch someone closed in, a basement turned family room, or the second flat of a two-family that wants its own thermostat. Not every warm room calls for one, though. A house with central air and one lagging bedroom gets an airflow test before any quote, because a register someone shut or a clogged filter is a cheap fix. For a guest room in use a few weeks a year, keep the window unit. And when the central system itself is failing, AC Installation & Replacement could serve the house better than adding heads. Whichever direction fits, you get numbers for every route.',
       },
       {
         title: 'Choosing the Right Mini-Split in Golf Manor',
-        body: 'Sizing goes room by room. A lone bedroom gets a single-zone system, meaning one head and one condenser, and an upstairs with three bedrooms shares one condenser across several heads. We work out what each room soaks up on a hot Cincinnati afternoon; an oversized head runs in short spurts and the room stays sticky. The head mounts near the ceiling, away from bookcases and drapes. A cramped side yard can take a wall bracket rather than a pad. Lines and drain leave through one small covered opening, a dedicated breaker feeds the system, and we file for a permit wherever the job requires one.',
+        body: 'Sizing goes room by room. A lone bedroom gets a single-zone system, meaning one head and one condenser, and an upstairs with three bedrooms shares one condenser across several heads. We work out what each room soaks up on a hot Cincinnati afternoon, because an oversized head runs in short spurts and the room stays sticky. As for placement, the head mounts near the ceiling, away from bookcases and drapes, and a cramped side yard can take a wall bracket rather than a pad. Lines and drain leave through one small covered opening, a dedicated breaker feeds the system, and we file for a permit wherever the job requires one.',
       },
       {
         title: 'Financing a Mini-Split in Golf Manor',
@@ -44,7 +44,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mini-split priced in Golf Manor?',
-        a: 'Each house gets its own number. We look at the rooms, then quote one flat rate that you sign off on before anyone starts. Head count and zones matter most, followed by line set length, whether the panel needs a fresh circuit, and how the condenser mounts on a tight lot. Financing is offered, and overtime fees aren’t charged.',
+        a: 'Each house gets its own number, because what drives it changes from one house to the next. Head count and zones matter most, followed by line set length, whether the panel needs a fresh circuit, and how the condenser mounts on a tight lot. We look at the rooms, then quote one flat rate that you sign off on before anyone starts. Financing is offered, and overtime fees aren’t charged.',
       },
       {
         q: 'How many days does a mini-split install take in Golf Manor?',

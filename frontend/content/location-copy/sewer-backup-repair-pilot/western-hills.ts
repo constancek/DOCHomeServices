@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Western Hills, more a name than a town, stretches across parts of Cincinnati, Cheviot and Green Township around Glenway Avenue and Ferguson Road. Census figures give its two ZIP codes median build years of 1958 and 1962, and detached houses make up more than half the stock, many with long laterals threading beneath mature trees. Roots in mid-century joints are what usually plugs them. The camera tells you if the plug is yours or in the public sewer, and you sign off on a fixed figure in writing first.',
   emergencyParagraph:
-    'Sewage on a basement floor in Western Hills is a sickness risk, so send kids upstairs. Hold every flush, faucet and wash cycle. If the water keeps creeping up and the main valve is reachable dry, shut it. MSD asks City of Cincinnati addresses to report a backup within 48 hours. Most calls get a plumber the same day.',
+    'Sewage on a basement floor in Western Hills is a sickness risk, so send kids upstairs and keep them there. Hold every flush, faucet and wash cycle, since anything that drains adds to the water below. If it keeps creeping up and the main valve is reachable while you stay dry, shut it. MSD asks City of Cincinnati addresses to report a backup within 48 hours. Most calls get a plumber the same day.',
   commonIntro:
     'Fifties and sixties houses usually drop a few of these hints before the basement takes water.',
   localFaqs: [
@@ -54,11 +54,11 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'What will a sewer backup repair cost me in Western Hills?',
-        a: 'The cause sets it. Cutting roots from a mid-century lateral is a different day’s work than replacing a caved stretch under a driveway, so a phone figure would be fiction. Post-camera, you get a fixed price on paper to approve before anything starts, and qualifying homeowners can finance.',
+        a: 'The cause sets it. Cutting roots from a mid-century lateral is a different day’s work than replacing a caved stretch under a driveway, so a phone figure would be fiction. Once the camera has shown what’s wrong, you get a fixed price on paper to approve before anything starts, and qualifying homeowners can finance.',
       },
       {
         q: 'Does repairing a sewer line in Western Hills mean digging up the yard?',
-        a: 'Seldom the whole yard. A lateral that still holds its round can usually take a liner, while only caved or pulled-apart sections need a trench. The camera footage settles it, and the written figure arrives alongside that answer.',
+        a: 'Seldom the whole yard. A lateral that still holds its round can usually take a liner, while only caved or pulled-apart sections need a trench. The camera footage settles which of those your pipe is, and the written figure arrives alongside that answer, so you learn the method and the price together.',
       },
     ],
   },

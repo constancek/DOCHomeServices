@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'Most homes in Westwood are rented, so a lot of our heat pump work here is for landlords and building owners. Census figures show 48.4% of homes heat with electricity and 48.0% with gas, which puts all-electric apartments a block from houses running a heat pump with a gas furnace behind it. Most of the housing went up between 1940 and 1979, so many heat pumps were added later to existing ductwork. We find the problem and give the owner a price before starting.',
   emergencyParagraph:
-    'January lows near 23 degrees are normal at CVG, by NOAA’s count. In a Westwood apartment or house, losing heat on such a night is hardest on babies, older relatives and anyone who is ill. Heat pumps, electric air handlers and dual fuel systems are all work we do, with most calls reached the same day, Saturdays and Sundays too.',
+    'January lows near 23 degrees are normal at CVG, by NOAA’s count, and in a Westwood apartment or house, losing heat on such a night is hardest on babies, older relatives and anyone who is ill. Heat pumps, electric air handlers and dual fuel systems are all work we do, with most calls reached the same day, Saturdays and Sundays too.',
   commonIntro:
     'Westwood heat pump calls run from all-electric apartment buildings to mid-century houses with dual fuel systems. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westwood: LocationServiceCopy = {
     },
     {
       q: 'Do I need a permit to replace a heat pump in Westwood?',
-      a: 'Yes. Because Westwood is part of the City of Cincinnati, its Department of Buildings & Inspections wants a mechanical permit whenever heating or cooling equipment gets replaced. We have it in hand before the old unit is disconnected. Repairs to your existing heat pump are quoted and done on the visit.',
+      a: 'Yes. Because Westwood is part of the City of Cincinnati, its Department of Buildings & Inspections wants a mechanical permit whenever heating or cooling equipment gets replaced, and we have it in hand before the old unit is disconnected. Repairs are a separate matter: when your existing heat pump only needs fixing, we quote it and do the work on the same visit.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Westwood tenants and owners can rule out the easy causes. The thermostat belongs on heat. A grimy filter comes out and a clean one goes in. At the panel, the condenser and the air handler each have a breaker; reset a tripped one only once. Rake leaves and snow off the condenser. A unit that steams, frosts lightly and stops its fan for a bit is defrosting. Warmth back means skip us, though renters should still tell the landlord. A coil frozen for hours, an emergency heat light that never goes off, or a still condenser fan needs a technician. Gas smell near a backup furnace: get out, then call.',
+        body: 'Tenants and owners in Westwood can rule out the easy causes. The thermostat belongs on heat, and a grimy filter comes out so a clean one can go in. At the panel, the condenser and the air handler each have a breaker; reset a tripped one only once. Rake leaves and snow off the condenser, and don’t mistake defrost for a fault, because a unit that steams, frosts lightly and stops its fan for a bit is defrosting. Warmth back means skip us, though renters should still tell the landlord. A coil frozen for hours, an emergency heat light that never goes off, or a still condenser fan needs a technician. If you smell gas near a backup furnace, get out, then call.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Westwood?',
@@ -42,7 +42,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Westwood?',
-        a: 'We tell you after diagnosis. Swapping a burned contactor on an apartment building’s condenser goes fast, while chasing a leak along refrigerant lines that climb a mid-century house takes more time. Owners approve one flat-rate price before work starts, with no overtime fees for weekend calls.',
+        a: 'We tell you after diagnosis, because the work varies so much from one system to the next. Swapping a burned contactor on an apartment building’s condenser goes fast, while chasing a leak along refrigerant lines that climb a mid-century house takes more time. Either way, owners approve one flat-rate price before work starts, with no overtime fees for weekend calls.',
       },
       {
         q: 'Is an older Westwood heat pump worth repairing?',
@@ -50,7 +50,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'Why is my Westwood heat pump blowing cool air?',
-        a: 'Compared with a gas furnace, heat pump air comes out mild, and in a Westwood home that alone means nothing is broken. Cold vents plus an outside unit that is frozen or quiet do mean trouble. Renters should report it and leave the panels shut. With dual fuel, a furnace that never takes over is also a fault.',
+        a: 'Compared with a gas furnace, heat pump air comes out mild, and in a Westwood home that alone means nothing is broken. Cold vents plus an outside unit that is frozen or quiet do mean trouble, and so does a furnace that never takes over on a dual fuel system. Renters who see either should report it and leave the panels shut.',
       },
     ],
   },

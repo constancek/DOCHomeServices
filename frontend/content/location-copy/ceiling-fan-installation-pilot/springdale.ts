@@ -8,7 +8,7 @@ export const springdale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will you put up a fan for a renter or townhouse owner in Springdale?',
-      a: 'For a renter, yes, after the landlord or property manager approves it and schedules us. Ohio law, ORC 5321.04 (A)(4), makes the landlord keep any fixture they put in, ceiling fans too, safe and in good repair. Our job is the fan, and the lease stays between you and the owner. Renters here can swap the remote’s battery themselves.',
+      a: 'For a renter, yes, after the landlord or property manager approves it and schedules us. Ohio law, ORC 5321.04 (A)(4), makes the landlord keep any fixture they put in, ceiling fans too, safe and in good repair. Renters here can still swap the remote’s battery themselves, but the fan is our job, and the lease stays between you and the owner.',
     },
     {
       q: 'Can you add a fan to a family room in Springdale that has no ceiling light?',
@@ -40,7 +40,7 @@ export const springdale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians start each fan job at the box, checking it and its wiring. If balancing solves it, you hear that first. Otherwise the blades get balanced and the fan is wired to code on a firm anchor.',
+      'Our licensed electricians start each fan job at the box, checking it and its wiring. If balancing alone solves the problem, you hear that first, and if it doesn’t, the fan is wired to code on a firm anchor with its blades balanced.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan install in Springdale?',

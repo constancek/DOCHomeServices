@@ -39,7 +39,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Mount Auburn',
-        body: 'Lots are tight in Mount Auburn, and many tubs go on a small patio or a deck off the back stairs, sometimes on ground falling toward the next street. Conduit and fittings outside are wet-location rated, which keeps rain, slush and frost out of the connections. You can see the spa from the shutoff, which stands back from the rim. The metal around the tub is bonded and the job is inspected.',
+        body: 'Lots are tight in Mount Auburn, and many tubs go on a small patio or a deck off the back stairs, sometimes on ground falling toward the next street. Outside, the conduit and fittings are wet-location rated, which keeps rain, slush and frost out of the connections. The shutoff stands back from the rim but within sight of the spa, so whoever cuts the power can see the tub. The metal around the tub is bonded to finish the job, and the work is inspected.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Hot Tub Wiring',

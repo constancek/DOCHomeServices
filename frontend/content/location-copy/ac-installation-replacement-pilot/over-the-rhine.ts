@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, most cooling replacements happen in 19th-century buildings cut into apartments. Census figures put 70.1% of homes at 1939 or earlier, and seven in ten households rent. Central air came long after the walls, threaded through chases, closets and dropped ceilings, with each outdoor unit set wherever the building had room, and some flats never got ducts and suit ductless better. Recent rehabs and new buildings are simpler. The owner decides, the price is fixed up front, and we’ll say when a repair will do.',
+    'In Over-the-Rhine, most cooling replacements happen in 19th-century buildings cut into apartments. Census figures put 70.1% of homes at 1939 or earlier, and seven in ten households rent. Central air came long after the walls, threaded through chases, closets and dropped ceilings, with each outdoor unit set wherever the building had room, and some flats never got ducts and suit ductless better. Recent rehabs and new buildings are simpler to work on. With so many units rented, the owner makes the decision, the price is fixed up front, and we’ll say when a repair will do.',
   emergencyParagraph:
-    'A dead AC on a top floor turns dangerous for an older tenant, a baby or someone with asthma, and about 21 days a year hit 90F (National Weather Service). Turn it off if it smells hot, re-trips the breaker or leaks into the flat below. Stocked units usually go in that day, weekends included; otherwise we explain today’s options.',
+    'A dead AC on a top floor turns dangerous for an older tenant, a baby or someone with asthma, and about 21 days a year hit 90F (National Weather Service). If the unit smells hot, re-trips the breaker or leaks into the flat below, turn it off and leave it off. When we have the right unit in stock, it usually goes in that day, weekends included; if not, we explain today’s options.',
   commonIntro:
     'In rehabbed walk-ups and newer buildings here, these are the usual signs a system has reached its end:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Over-the-Rhine',
-        body: 'Every system is sized to the space it cools, from the heat that particular flat or house gains through a Cincinnati summer, never by copying the old nameplate. Oversized units short cycle and leave air muggy. In old buildings we measure retrofit ducts and seal leaks, pair the new outdoor unit with the indoor coil and air handler, and plan where it can sit with proper clearance. Ductless suits rooms ducts never reached. Electric heat is common here, so a heat pump may be the better match. We file the mechanical permit with the Department of Buildings & Inspections and remove the old equipment.',
+        body: 'Every system is sized to the space it cools, from the heat that particular flat or house gains through a Cincinnati summer, never by copying the old nameplate, because oversized units short cycle and leave air muggy. In old buildings we measure retrofit ducts and seal leaks, pair the new outdoor unit with the indoor coil and air handler, and plan where it can sit with proper clearance. Where ducts never reached a room, ductless suits it better, and since electric heat is common here, a heat pump may be the better match. Once the plan is set, we file the mechanical permit with the Department of Buildings & Inspections and remove the old equipment.',
       },
       {
         title: 'Financing a New AC in Over-the-Rhine',
@@ -42,11 +42,11 @@ export const overTheRhine: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Residents in Over-the-Rhine Choose Us for AC Installation',
     whyParagraph:
-      'Narrow chases, tight closets and outdoor units fitted wherever a building has room are ordinary work for us in Over-the-Rhine. Licensed, insured technicians, a flat price the owner approves first, and no overtime charges on weekends.',
+      'Narrow chases, tight closets and outdoor units fitted wherever a building has room are ordinary work for us in Over-the-Rhine. Our technicians are licensed and insured, the owner approves a flat price first, and weekends carry no overtime charges.',
     sharedFaqs: [
       {
         q: 'How is a new AC priced in Over-the-Rhine?',
-        a: 'As one flat rate, quoted before work. The capacity the space needs, the system type, duct or electrical changes and, more than anywhere, access set it; hauling a condenser up four flights is not the same job as setting one in a yard. First installs run higher than swaps. Financing is available.',
+        a: 'As one flat rate, quoted before work. The capacity the space needs, the system type, duct or electrical changes and, more than anywhere, access set it; hauling a condenser up four flights is not the same job as setting one in a yard. A first install runs higher than a swap, since nothing is in place yet, and financing is available either way.',
       },
       {
         q: 'For a landlord, when does a new apartment AC beat another repair in Over-the-Rhine?',

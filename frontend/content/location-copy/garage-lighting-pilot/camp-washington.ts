@@ -12,7 +12,7 @@ export const campWashington: LocationServiceCopy = {
     },
     {
       q: 'Can an alley garage in Camp Washington get brighter light on its existing line?',
-      a: 'Sometimes. A sound line that only feeds a bulb may handle a few LED fixtures. If it’s worn, spliced or already shared with outlets, we run a fresh circuit out to the garage and price that before anything starts.',
+      a: 'Sometimes, and it depends on the line’s condition. A sound line that only feeds a bulb may handle a few LED fixtures, since they draw little power. If it’s worn, spliced or already shared with outlets, we run a fresh circuit out to the garage and price that before anything starts.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Camp Washington',
-        body: 'A single light in the middle of a narrow garage leaves the corners dim and drops your shadow over anything you work on. A few fixtures spread across the ceiling fix that, since light then reaches the shelves, the bench and the back wall from different angles. Garages here hold a car, a tenant’s boxes or a landlord’s tools, so each layout follows its real use. Clear light shows up things left on the floor before someone trips on them. Most jobs finish within a few hours.',
+        body: 'A single light in the middle of a narrow garage leaves the corners dim and drops your shadow over anything you work on. A few fixtures spread across the ceiling fix that, since light then reaches the shelves, the bench and the back wall from different angles. Garages here hold a car, a tenant’s boxes or a landlord’s tools, so each layout follows its real use. Clear light also shows up things left on the floor before someone trips on them. Adding those fixtures is usually a short visit, with most jobs finished within a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Camp Washington',
-        body: 'Over the alley door, a weather-rated lamp, and by the gangway, a motion-activated one, make the walk from a parked car less of a stumble. Many of these garages lean on a house circuit wired long before power tools, and once it overloads, we add a dedicated line and say what it costs up front. Fit tool outlets during that trip and you skip a return visit and a second permit. Inspection Bureau, Inc. (IBI) reviews city electrical permits.',
+        body: 'Over the alley door, a weather-rated lamp, and by the gangway, a motion-activated one, make the walk from a parked car less of a stumble. Many of these garages lean on a house circuit wired long before power tools, and once it overloads, we add a dedicated line and say what it costs up front. Fit tool outlets during that trip and you skip a return visit and a second permit, which matters because Inspection Bureau, Inc. (IBI) reviews each electrical permit in the city.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Camp Washington Choose Us for Garage Lighting',

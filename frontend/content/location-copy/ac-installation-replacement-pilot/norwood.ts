@@ -29,7 +29,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Norwood, and When a Repair Will Do',
-        body: 'A house in Norwood may date from 1910 and still hold a sound, recent condenser, so the equipment gets judged by itself. If one component has gone on a newer system, maybe the capacitor, the contactor, a condenser fan motor or a pinhole at a brazed joint, the repair is the right money and we price it that way. Replacement earns its keep with a dead compressor, a leaking evaporator coil, repeat no-cool calls, obsolete parts or upper rooms that stay stuffy after everything. Landlords often replace before summer rather than field tenant calls in July. You see both figures together.',
+        body: 'A house in Norwood may date from 1910 and still hold a sound, recent condenser, so the equipment gets judged by itself rather than by the age of the house. If one component has gone on a newer system, maybe the capacitor, the contactor, a condenser fan motor or a pinhole at a brazed joint, the repair is the right money and we price it that way. Replacement earns its keep with a dead compressor, a leaking evaporator coil, repeat no-cool calls, obsolete parts or upper rooms that stay stuffy after everything. Landlords often replace before summer rather than field tenant calls in July. Whichever way your system leans, you see the repair figure and the replacement figure side by side before you decide.',
       },
       {
         title: 'Choosing the Right New AC in Norwood',
@@ -37,7 +37,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Norwood',
-        body: 'Financing is on the table for a new air conditioner. Approval comes with an instant credit decision, and an early payoff costs nothing extra. The flat price is approved before the work, so a system that died in the middle of a hot week gets replaced without a wait for cash. Owners of two-families and small apartment buildings can put several replacements under one approval.',
+        body: 'Financing is on the table for a new air conditioner, with an instant credit decision and no extra cost for an early payoff. Because the flat price is approved before the work, a system that died in the middle of a hot week gets replaced without a wait for cash. Owners of two-families and small apartment buildings can put several replacements under one approval.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for AC Installation',

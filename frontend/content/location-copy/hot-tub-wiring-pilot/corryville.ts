@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Corryville',
-        body: 'In Corryville, the size of a spa job is set by the panel. Older houses here have usually had circuits bolted on over the decades, leaving few open positions and thin margin. We read the panel rating, check it against the service coming in, add the heater and pumps to what the house already draws, match the spa breaker to the maker’s spec sheet and count empty slots. If it can’t take the tub, Electrical Panel Replacement goes on the quote as a separate line, and the owner hears the choices before we start. Newer townhouses usually need less.',
+        body: 'In Corryville, the size of a spa job is set by the panel. Older houses here have usually had circuits bolted on over the decades, leaving few open positions and thin margin, while newer townhouses usually need less. We read the panel rating, check it against the service coming in, add the heater and pumps to what the house already draws, match the spa breaker to the maker’s spec sheet and count empty slots. If it can’t take the tub, Electrical Panel Replacement goes on the quote as a separate line, and the owner hears the choices before we start.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Corryville',

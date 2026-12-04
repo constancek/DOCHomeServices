@@ -8,7 +8,7 @@ export const westEnd: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you put a new light on the front of a historic rowhouse?',
-      a: 'Inside lights such as a hall sconce or a parlor chandelier are not part of any review. Betts-Longworth is a locally designated historic district, where exterior changes need city approval, so for a porch or doorway light on a house in a local district we check with the city first and only then book the work.',
+      a: 'Yes, with one extra step that inside lights skip: a hall sconce or a parlor chandelier is not part of any review. Betts-Longworth is a locally designated historic district, where exterior changes need city approval, so for a porch or doorway light on a house in a local district we check with the city first and only then book the work.',
     },
     {
       q: 'I rent in the West End. Can I get a light fixture changed?',
@@ -31,11 +31,11 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in the West End',
-        body: 'Plaster ceilings in the West End often hold a shallow pan or a loose box with old ungrounded runs above it, so we correct both before some fixtures may go up. Iron or crystal pendants want a heavy-duty box screwed into the joists, and anything carrying blades calls for one stamped fan-rated. Lighting a rowhouse bedroom that never had a ceiling light means snaking cable past the lath, adding a switch and filing a permit with Inspection Bureau, Inc. (IBI), the city’s electrical reviewer, which we handle.',
+        body: 'Plaster ceilings in the West End often hold a shallow pan or a loose box with old ungrounded runs above it, and some fixtures can’t go up until we correct both. Weight comes next, so iron or crystal pendants want a heavy-duty box screwed into the joists, and anything carrying blades calls for one stamped fan-rated. Lighting a rowhouse bedroom that never had a ceiling light is a bigger job, meaning snaking cable past the lath, adding a switch and filing a permit with Inspection Bureau, Inc. (IBI), the city’s electrical reviewer, which we handle.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in the West End',
-        body: 'LED fixtures stay cool against old plaster, use little power and go years without a bulb change, which landlords with several units notice fast. A tall front parlor looks right with a central fixture plus wall sconces. A long rowhouse hall walks safer with lights spaced end to end, and a kitchen with a peninsula needs pendants over the prep space.',
+        body: 'LED fixtures stay cool against old plaster, use little power and go years without a bulb change, which landlords with several units notice fast. Where they go depends on the room. A tall front parlor looks right with a central fixture plus wall sconces, a long rowhouse hall walks safer with lights spaced end to end, and a kitchen with a peninsula needs pendants over the prep space.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the West End Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to replace a light fixture?',
-        a: 'A single visit covers most jobs. A plaster ceiling that needs a new box takes longer than a swap onto a sound one, and fitting out a walk-up with several units may fill the day. We keep plaster dust to a small patch around each canopy.',
+        a: 'A single visit covers most jobs, and the ceiling is what makes the difference. A plaster ceiling that needs a new box takes longer than a swap onto a sound one, and fitting out a walk-up with several units may fill the day. Whatever the job, we keep plaster dust to a small patch around each canopy.',
       },
       {
         q: 'Are LED fixtures a good choice for a rental?',

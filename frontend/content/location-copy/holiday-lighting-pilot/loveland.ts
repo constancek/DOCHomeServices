@@ -31,11 +31,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Loveland',
-        body: 'Tilted ground plus cold metal ladders is the combination that sends people to us, and we take it off your hands completely. The order never changes. We tour the property, draw up a plan with a fixed price, and hang it once you agree, usually in one day per house. Each run is fastened to ride out wind and wet snow without drooping. The Cincinnati area averages roughly 100 nights a year at or below freezing, by NOAA figures, so shingles ice up early, and our openings shrink through November. Calling in autumn keeps your favorite dates open.',
+        body: 'Tilted ground plus cold metal ladders is the combination that sends people to us, and we take it off your hands completely. The order never changes. We tour the property, draw up a plan with a fixed price, and hang it once you agree, usually in one day per house, with each run fastened to ride out wind and wet snow without drooping. Timing matters because the Cincinnati area averages roughly 100 nights a year at or below freezing, by NOAA figures, so shingles ice up early and our openings shrink through November. Calling in autumn keeps your favorite dates open.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Loveland',
-        body: 'A big modern front means long runs, and long runs pull real power, so we divide the load between separate circuits and protect each outdoor leg with GFCI. Joints are sealed and rated for weather. When a stretch goes dark, push the GFCI reset and glance at the breaker. Anything that fails before Christmas, we come back and fix, and the date for taking it all down is set during your first call.',
+        body: 'A big modern front means long runs, and long runs pull real power, so we divide the load between separate circuits and protect each outdoor leg with GFCI. Joints are sealed and rated for weather. Even so, if a stretch goes dark, push the GFCI reset and glance at the breaker before anything else. Anything that fails before Christmas, we come back and fix, and the date for taking it all down is set during your first call.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'How soon should I book holiday lights in Loveland?',
-        a: 'Sooner beats later. Hanging usually fits in one day per house, but November fills our schedule fast and frosty shingles shut down roof work. When you reserve the install, we lock in the January removal on that same call.',
+        a: 'Sooner beats later. Hanging usually fits in one day per house, but November fills our schedule fast, and once frost coats the shingles, roof work shuts down. When you reserve the install, we lock in the January removal on that same call, so the takedown date is settled before the first light goes up.',
       },
       {
         q: 'What do I gain by hiring holiday light installers in Loveland?',

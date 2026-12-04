@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'A boiler is the less common heat source in East Westwood. Census figures put the median home here at 1958, and roughly six in ten households heat with electricity, so ducted forced air and electric heat are what most people have. We service boilers in the older houses, about a quarter of homes, and in some apartment buildings. For ducts and vents, see our furnace repair page. For radiators, we find the fault and you approve the price before any work.',
+    'A boiler is the less common heat source in East Westwood. Census figures put the median home here at 1958, and roughly six in ten households heat with electricity, so ducted forced air and electric heat are what most people have. We service boilers in the older houses, about a quarter of homes, and in some apartment buildings. If your heat comes through ducts and vents, our furnace repair page is the one to read. If it comes through radiators, we find the fault and you approve the price before any work.',
   emergencyParagraph:
     'Cincinnati averages about 100 nights a year at or below freezing (NOAA normals). If a boiler quits on one of them, small children, older neighbors and anyone who is ill are hit first, and the radiator piping in a building left cold can be at risk. We get to most East Westwood no-heat calls the same day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Radiators cool along the top hold air, so open each bleed valve with a key until water replaces the hissing. On a hot water boiler, the gauge often dips after bleeding; refill it to the usual mark. Then confirm the thermostat is on heat and the boiler’s switch is up. If the apartment building has a boiler service contract, the manager calls that company first. If heat returns, you don’t need us. Persistent pressure loss, leaks, knocking, kettling or a lockout code mean a technician. When a carbon monoxide alarm sounds, everyone leaves before anyone calls.',
+        body: 'Radiators cool along the top hold air, so open each bleed valve with a key until water replaces the hissing. On a hot water boiler, the gauge often dips after bleeding because water has moved into the space the air left, so refill it to the usual mark. Then confirm the thermostat is on heat and the boiler’s switch is up. If the apartment building has a boiler service contract, the manager calls that company first. If heat returns, you don’t need us. Persistent pressure loss, leaks, knocking, kettling or a lockout code mean a technician. When a carbon monoxide alarm sounds, everyone leaves before anyone calls.',
       },
       {
         title: 'Boiler Maintenance or Replacement in East Westwood?',
@@ -42,11 +42,11 @@ export const eastWestwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in East Westwood?',
-        a: 'It depends on the failure. Bleeding a system or replacing a thermocouple is light work; a leaking heat exchanger in an apartment building boiler is heavy. After diagnosing, we quote a flat-rate price and start only when the owner approves it. Weekend calls cost nothing extra in overtime.',
+        a: 'It depends on the failure. Bleeding a system or replacing a thermocouple is light work, while a leaking heat exchanger in an apartment building boiler is heavy, and the price follows that difference. After diagnosing, we quote a flat-rate price and start only when the owner approves it, and the figure holds on a weekend too, because weekend calls cost nothing extra in overtime.',
       },
       {
         q: 'Repair or replace an East Westwood boiler?',
-        a: 'Keep it if the boiler body is sound; a dead pump, a sticking valve or a bad control gets replaced, not the whole unit. If water leaks from the vessel or heat exchanger, or repairs pile up every winter, we put a new-boiler quote next to the repair. Financing is available.',
+        a: 'Keep it if the boiler body is sound, because a dead pump, a sticking valve or a bad control gets replaced on its own, not the whole unit. If water leaks from the vessel or heat exchanger, or repairs pile up every winter, we put a new-boiler quote next to the repair so you can weigh the two, and financing is available.',
       },
       {
         q: 'Why are some radiators cold in my East Westwood home?',

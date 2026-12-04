@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Most of our furnace work in Dayton is in basements of pre-1940 houses: Census figures put 47.5% of homes at 1939 or earlier. A house that age is often on its third furnace, each one vented into the same brick chimney, so draft and the heat exchanger get the slow treatment. Gas heats 62.7% of homes. With 42.9% of households renting, landlords book a big share of visits. The price is agreed before work, and a furnace that’s fine is left alone.',
+    'Most of our furnace work in Dayton is in basements of pre-1940 houses: Census figures put 47.5% of homes at 1939 or earlier. A house that age is often on its third furnace, each one vented into the same brick chimney, so draft and the heat exchanger get the slow treatment, particularly since gas heats 62.7% of homes. With 42.9% of households renting, landlords book a big share of visits. Owners and landlords alike agree the price before work, and a furnace that’s fine is left alone.',
   commonIntro:
     'In the older houses and rental buildings of Dayton, these usually lead to a booking:',
   localFaqs: [
@@ -16,7 +16,7 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'I rent in Dayton and nobody has serviced the furnace in years. Can I book you?',
-      a: 'The furnace is the landlord’s, so the booking is too. Write down what you notice, a smell, a noise, rooms that won’t warm, and send it to them. We service furnaces, not leases. In a managed building, report it to management. Landlords can book every unit in one fall round.',
+      a: 'The furnace is the landlord’s, so the booking is too. Write down what you notice, a smell, a noise, rooms that won’t warm, and send it to them, or to management if you live in a managed building. We service furnaces, not leases, and landlords can book every unit in one fall round.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Dayton, KY',
-        body: 'Every visit in Dayton starts at the filter, which comes out and gets replaced when it’s dirty. The blower wheel is cleaned of basement grit, and the motor gets checked. We have the thermostat call for heat, firm up loose terminals and test the limit switch, flame sensor and pressure switch until each trips. Burners, igniter and flame get watched through a full light-off. The heat exchanger is examined for cracks. Then the venting: in a house from before 1940 we look at flue pipe pitch, joints, the chimney thimble and whether the chimney is actually drawing. A complete cycle finishes, and repairs are quoted before anything’s replaced.',
+        body: 'Every visit in Dayton starts at the filter, which comes out and gets replaced when it’s dirty. Next the blower wheel is cleaned of basement grit and the motor checked. We have the thermostat call for heat, firm up loose terminals and test the limit switch, flame sensor and pressure switch until each trips, then watch the burners, igniter and flame through a full light-off and examine the heat exchanger for cracks. The venting comes last: in a house from before 1940 we look at flue pipe pitch, joints, the chimney thimble and whether the chimney is actually drawing. A complete cycle finishes the visit, and repairs are quoted before anything’s replaced.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a rental round before tenants turn the heat up, a furnace whose history is a blank, or a house you bought this year, a tune-up in Dayton earns its fee. So does a fresh squeal or rattle, cycles getting shorter, or a burnt-dust smell that lingers. It doesn’t earn it on a furnace we had apart last fall that’s run quietly since. A furnace that has stopped heating needs Furnace Repair instead. Where the heat exchanger has already been found cracked, keep the money for the replacement. Boilers and heat pumps get their own services. Once a year is plenty; dirty filters are yours to swap.',
+        body: 'For a rental round before tenants turn the heat up, a furnace whose history is a blank, or a house you bought this year, a tune-up in Dayton earns its fee. So does a fresh squeal or rattle, cycles getting shorter, or a burnt-dust smell that lingers. It doesn’t earn it on a furnace we had apart last fall that’s run quietly since. Bigger problems sit past a tune-up: a furnace that has stopped heating needs Furnace Repair, and where the heat exchanger has already been found cracked, keep the money for the replacement. Boilers and heat pumps get their own services. Once a year is plenty, and between visits the dirty filters are yours to swap.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Dayton, KY',
@@ -56,7 +56,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'What can I do for my furnace between visits?',
-        a: 'Change a grimy filter, leave registers open, put new batteries in the thermostat when its screen dims, and keep the basement floor near the furnace clear of boxes. The burner door and gas valve stay shut except for a technician. Renters: report problems to the landlord.',
+        a: 'Change a grimy filter, leave registers open, put new batteries in the thermostat when its screen dims, and keep the basement floor near the furnace clear of boxes. Past that, the burner door and gas valve stay shut except for a technician. If you rent, report problems to the landlord rather than working on the furnace yourself.',
       },
     ],
   },

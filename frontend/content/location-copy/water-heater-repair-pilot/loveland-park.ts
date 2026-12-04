@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'Loveland Park water heater calls split along the age of the house. Census figures show 37.1% of homes were built before 1960, many on the small wooded lots the Cincinnati Enquirer gave away with subscriptions in the 1920s, and their heaters sit in cramped basements or utility rooms with old valves. Most of the rest went up from 1980 on. Gas service is less common here than in most nearby towns, so electric tanks turn up often. Either way, we find the fault and quote it before any work.',
   emergencyParagraph:
-    'Dripping or pouring tank: close the cold valve over it, then the gas or breaker. With a gas smell, leave the switches alone, get out and call the gas company. A carbon monoxide alarm: clear the house first. Babies, elderly parents and sick people can’t go without hot water; we’re usually there same day, weekends too.',
+    'If the tank is dripping or pouring, close the cold valve over it, then shut off the gas or the breaker. If you smell gas, leave the switches alone, get out and call the gas company, and if a carbon monoxide alarm sounds, clear the house first. Babies, elderly parents and sick people can’t go without hot water for long, so we’re usually there the same day, weekends too.',
   commonIntro:
     'Loveland Park mixes pre-1960 houses on the old river lots with newer homes built since 1980. These water heater problems come up most:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is water heater repair in Loveland Park?',
-        a: 'Not before we see it. Which part failed and which fuel the heater burns set the price: an electric element, a gas control and a heater wedged in a low old basement are different jobs. After diagnosis you get one flat figure and approve it before any work.',
+        a: 'We can’t give a number before we see it, because which part failed and which fuel the heater burns set the price: an electric element, a gas control and a heater wedged in a low old basement are different jobs. After diagnosis you get one flat figure and approve it before any work.',
       },
       {
         q: 'Is it better to repair or replace a Loveland Park water heater?',

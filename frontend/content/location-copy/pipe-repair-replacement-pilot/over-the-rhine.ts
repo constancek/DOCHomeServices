@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, a leak is rarely one household’s problem. Seven in ten homes in the neighbourhood predate 1940, by Census figures, and well over eight in ten share a building with other units, so one cast-iron stack or galvanized riser can feed a whole column of kitchens and baths. Roughly seven in ten households are renters. Owners, landlords and managers book us here, and tenants pass the leak to management. Nothing gets opened until the owner has seen the failed pipe and signed off on a flat price.',
+    'In Over-the-Rhine, a leak is rarely one household’s problem. Seven in ten homes in the neighborhood predate 1940, by Census figures, and well over eight in ten share a building with other units, so one cast-iron stack or galvanized riser can feed a whole column of kitchens and baths. With roughly seven in ten households renting, owners, landlords and managers are the ones who book us here, and tenants pass the leak to management. Nothing gets opened until the owner has seen the failed pipe and signed off on a flat price.',
   emergencyParagraph:
-    'A burst riser in an apartment building in Over-the-Rhine can send water through several floors before the main valve is closed, so tenants should call management right away. Mold in soaked plaster is hardest on residents with asthma. January lows near 23°F can split pipes along outside walls. Most burst pipes get a plumber the same day, weekends included.',
+    'A burst riser in an apartment building in Over-the-Rhine can send water through several floors before the main valve is closed, so tenants should call management right away. The longer plaster stays soaked, the more mold it grows, and that is hardest on residents with asthma. Winter raises the odds, since January lows near 23°F can split pipes along outside walls. Most burst pipes get a plumber the same day, weekends included.',
   commonIntro:
     'In the older multi-unit buildings of Over-the-Rhine, these four signs usually mean a pipe has started to fail.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Over-the-Rhine',
-        body: 'In Over-the-Rhine, pipe damage follows the buildings, most of them older than 1940 and packed with units. Cast-iron drain stacks rust from the inside, and galvanized risers clog and leak at the threads after many decades of service. Where an old stack was patched in the past with newer pipe, the join between materials is a common place for leaks. Pipes in outside walls freeze in a cold snap. Drain cleaner poured down an old stack does more harm than good. We work out which cause it is before choosing the fix, because a riser and a stack are repaired differently.',
+        body: 'In Over-the-Rhine, pipe damage follows the buildings, most of them older than 1940 and packed with units. Cast-iron drain stacks rust from the inside, and galvanized risers clog and leak at the threads after many decades of service. Where an old stack was patched in the past with newer pipe, the join between materials is a common place for leaks, and pipes in outside walls add a winter risk by freezing in a cold snap. Some damage is self-inflicted, since drain cleaner poured down an old stack does more harm than good. We work out which cause it is before choosing the fix, because a riser and a stack are repaired differently.',
       },
       {
         title: 'Pipe Repair or Replacement in Over-the-Rhine',

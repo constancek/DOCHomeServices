@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Riverside',
-        body: 'Hillside houses in Riverside need line-voltage hardware on the building first, a porch or entry lamp plus a motion head above the rear door. The stairs and sloping walks are better served by low-voltage step lights or short bollards on a 12-volt transformer, the safer choice near damp soil. For apartment owners we mount wall packs at each door and over the parking pad. Every part we install is LED and listed for wet locations, because river damp eats indoor hardware fast. If a lamp quits, try another bulb and press reset on a tripped GFCI outlet.',
+        body: 'Hillside houses in Riverside need line-voltage hardware on the building first, a porch or entry lamp plus a motion head above the rear door. The stairs and sloping walks are better served by low-voltage step lights or short bollards on a 12-volt transformer, the safer choice near damp soil. For apartment owners we mount wall packs at each door and over the parking pad. Every part we install is LED and listed for wet locations, because river damp eats indoor hardware fast. Should a lamp quit later, try another bulb and press reset on a tripped GFCI outlet before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Riverside',
@@ -35,7 +35,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Riverside',
-        body: 'Moisture comes off the river and down the hill here, so we run outdoor-rated cable, seal every splice and add GFCI protection, with hardware built for January lows near 23°F. Cable routes across a slope follow the grade so rain does not wash them out. If river water ever touches a fixture or transformer, keep it off until tested. IBI, short for Inspection Bureau, Inc., inspects electrical permits for the city, and we file any permit the job needs.',
+        body: 'Moisture comes off the river and down the hill here, so we run outdoor-rated cable, seal every splice and add GFCI protection, with hardware built for January lows near 23°F. Cable routes across a slope follow the grade so rain does not wash them out. Even with that protection, if river water ever touches a fixture or transformer, keep it off until it has been tested. The same care goes into the paperwork: IBI, short for Inspection Bureau, Inc., inspects electrical permits for the city, and we file any permit the job needs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What affects the price of hillside lighting in Riverside?',
-        a: 'Fixture count and type, line-voltage or low-voltage, how far power travels from the panel, and whether cable is buried along the slope or a new circuit is needed. A long stair climb adds cable and labor. We quote a flat rate first, and financing is available for qualifying homeowners.',
+        a: 'The price comes down to fixture count and type, line-voltage or low-voltage, how far power travels from the panel, and whether cable is buried along the slope or a new circuit is needed. On a hillside, a long stair climb adds cable and labor too. We quote a flat rate first, and financing is available for qualifying homeowners.',
       },
       {
         q: 'How long will it take to light a hillside property in Riverside?',

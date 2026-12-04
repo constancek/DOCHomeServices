@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Elmwood Place is a small, tightly built village, and most electrical inspections here are on houses from before 1940. Census figures put 62.3% of homes at 1939 or earlier, with a median of 1938, so we often open the panel and find cloth-insulated wire, fuses or circuits extended many times over. Most homes are rented, which makes landlords our usual customers. The village has Mill Creek flood elevations on file with FEMA, so low basements are worth a look after high water. We quote first.',
+    'Elmwood Place is a small, tightly built village, and most electrical inspections here are on houses from before 1940. Census figures put 62.3% of homes at 1939 or earlier, with a median of 1938, so we often open the panel and find cloth-insulated wire, fuses or circuits extended many times over. Most homes are rented, which makes landlords our usual customers. Water is a second concern: the village has Mill Creek flood elevations on file with FEMA, so low basements, where panels often sit, are worth a look after high water. We quote first.',
   commonIntro:
     'Elmwood Place is mostly pre-war houses and small rentals packed close together. What we find most:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Elmwood Place?',
-        body: 'Most Elmwood Place houses are pre-war, but two of the same age can be very different inside, so the findings choose the fix. A screw terminal backing out, a breaker that no longer trips cleanly, or a bath with no GFCI: those get repaired. A fuse box or tiny panel swamped by modern loads gets replaced. Cloth or knob-and-tube in most rooms is when a rewire gets priced beside piecemeal fixes for you to weigh. Our report is a safety review; if a fix needs a permit, we file it and book the official inspection. Any electrician can do the work.',
+        body: 'Most Elmwood Place houses are pre-war, but two of the same age can be very different inside, so the findings choose the fix. A screw terminal backing out, a breaker that no longer trips cleanly or a bath with no GFCI gets repaired, while a fuse box or tiny panel swamped by modern loads gets replaced. When cloth or knob-and-tube runs through most rooms, we price a rewire beside piecemeal fixes for you to weigh. Our report is a safety review, and any electrician can do the work it lists; if a fix needs a permit, we file it and book the official inspection.',
       },
     ],
     whyTitle: 'Why Elmwood Place Landlords and Homeowners Call Us',
     whyParagraph:
-      'Elmwood Place has fewer than a thousand homes, most of them old and most rented. Each Elmwood Place visit comes from a licensed, insured technician who has passed background and drug screening. We make it right, or you don’t pay.',
+      'Elmwood Place has fewer than a thousand homes, most of them old and most rented, and every one gets the same standard from us. Each visit comes from a licensed, insured technician who has passed background and drug screening, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Elmwood Place?',
-        a: 'You’ll have a flat figure before we begin. The house’s size and the reason behind the visit set it: a small Elmwood Place rental checked between tenants is less work than a full write-up for a sale. Overtime fees don’t exist with us, and financing is offered.',
+        a: 'You’ll have a flat figure before we begin. The house’s size and the reason behind the visit set it: a small rental in Elmwood Place checked between tenants is less work than a full write-up for a sale. Overtime fees don’t exist with us, and financing is offered.',
       },
       {
         q: 'What does an Elmwood Place electrical inspection cover?',

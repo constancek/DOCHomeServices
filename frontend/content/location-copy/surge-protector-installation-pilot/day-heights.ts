@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Day Heights',
-        body: 'For some owners in Day Heights, the electronics worth fussing over amount to one television and one desktop, and two decent strips settle the matter. A protector at the breaker box makes sense once the house holds central air, a furnace with a control board, newer kitchen and laundry machines and a drawer full of smart gadgets, and the strips stay behind the TV and computer regardless. Watch when the flicker happens. If it shadows one appliance, or a breaker keeps dropping, a wiring or panel fault may be the culprit, and we track that down first. Old strips that took a big hit can be dead.',
+        body: 'For some owners in Day Heights, the electronics worth fussing over amount to one television and one desktop, and two decent strips settle the matter. A protector at the breaker box makes sense once the house holds central air, a furnace with a control board, newer kitchen and laundry machines and a drawer full of smart gadgets, and the strips stay behind the TV and computer regardless. Flicker deserves a closer look before any protector goes in. If it shadows one appliance, or a breaker keeps dropping, a wiring or panel fault may be the culprit, and we track that down first. Check older strips too, since one that took a big hit can be dead.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Day Heights',

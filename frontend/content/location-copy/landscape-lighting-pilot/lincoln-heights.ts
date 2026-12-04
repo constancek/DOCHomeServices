@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Lincoln Heights',
-        body: 'Practically every system in the village is low-voltage, stepped down by a 12-volt transformer so it’s inexpensive to operate and harmless where kids play. Each run gets cable rated for direct burial and sized to its distance, each splice is waterproof, and the transformer has capacity to spare on a GFCI receptacle mounted high enough to stay out of drifts. Fixtures and cable decide the cost. Line-voltage work or a new circuit typically needs a permit, which we pull.',
+        body: 'Practically every system in the village is low-voltage, stepped down by a 12-volt transformer so it’s inexpensive to operate and harmless where kids play. Each run gets cable rated for direct burial and sized to its distance, each splice is waterproof, and the transformer has capacity to spare on a GFCI receptacle mounted high enough to stay out of drifts. The cost comes down to how many fixtures you choose and how much cable they take, and line-voltage work or a new circuit typically needs a permit, which we pull.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Landscape Lighting',

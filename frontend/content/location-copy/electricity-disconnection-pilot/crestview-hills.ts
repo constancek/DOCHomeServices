@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'If Duke Energy Kentucky has pulled your meter or tagged the service in Crestview Hills, it stays off until a licensed electrician fixes the part the owner is answerable for, and an inspector generally has to approve that fix. Census figures date the median home here to 1984, mostly 1980s and 1990s construction, and roughly one home in four is a condo or townhouse. Shared meter banks on end walls are a regular starting point. You hear the cause and see a written number before work begins.',
+    'If Duke Energy Kentucky has pulled your meter or tagged the service in Crestview Hills, it stays off until a licensed electrician fixes the part the owner is answerable for, and an inspector generally has to approve that fix. Census figures date the median home here to 1984, mostly 1980s and 1990s construction, and roughly one home in four is a condo or townhouse, which is why shared meter banks on end walls are a regular starting point. You hear the cause and see a written number before work begins.',
   emergencyParagraph:
-    'Lose the service and a townhouse loses its furnace fan, air conditioner and sump pump at once, and each dark day adds cost. Keep kids away from a meter box sagging off a wall. Wires on the ground mean ringing 911, then the utility. Most of these calls see an electrician the same day, weekends included.',
+    'Lose the service and a townhouse loses its furnace fan, air conditioner and sump pump at once, and each dark day adds cost, so most of these calls see an electrician the same day, weekends included. Until then, keep kids away from a meter box sagging off a wall, and if wires are on the ground, ring 911 first and then the utility.',
   commonIntro:
     'In the townhouse rows, condo buildings and 1980s houses around Crestview Hills, these are the reasons a service most often stays off:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const crestviewHills: LocationServiceCopy = {
     },
     {
       q: 'Who owns the meter on a house in Crestview Hills?',
-      a: 'The utility owns two things here, the wire coming in and the meter. The socket enclosure the meter clips into is yours, as are the mast, the weatherhead, the cable running down the wall and the panel inside. Owners are usually surprised. It explains why a scorched socket or a storm-bent mast falls to you or your insurer.',
+      a: 'The utility owns two things here, the wire coming in and the meter. The socket enclosure the meter clips into is yours, as are the mast, the weatherhead, the cable running down the wall and the panel inside. That split usually surprises owners, and it explains why a scorched socket or a storm-bent mast falls to you or your insurer.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Crestview Hills',
-        body: 'On a home in Crestview Hills, utility crews hang a red tag when they find something unsafe to switch on, typically a cooked socket, a panel in poor shape, bare conductors or no proper ground. They mean it. Cleaning up the scorch marks does not change their answer. The tag comes down after the cause is corrected by a licensed electrician and the work is inspected and approved. Keep the tag or hanger, since the reason written on it points us straight at the fault. A locked meter stays locked. Kentucky treats meter tampering as a crime, and it re-energises equipment already found unsafe.',
+        body: 'On a home in Crestview Hills, utility crews hang a red tag when they find something unsafe to switch on, typically a cooked socket, a panel in poor shape, bare conductors or no proper ground. They mean it, and cleaning up the scorch marks does not change their answer, because the fault behind the marks is still there. The tag comes down only after the cause is corrected by a licensed electrician and the work is inspected and approved. Keep the tag or hanger, since the reason written on it points us straight at the fault. Until then, a locked meter stays locked: Kentucky treats meter tampering as a crime, and breaking the lock re-energizes equipment already found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Crestview Hills',
-        body: 'A condo or house left vacant after a sale gets a slow look before the meter goes back. Some clear after a quick check, and others turn out to need a new panel, which we only say once we’ve seen it. Old gear refitted or a correctly sized modern service both carry identical labour, permit and inspection, so you see the two priced on one quote.',
+        body: 'A condo or house left vacant after a sale gets a slow look before the meter goes back. Some clear after a quick check, and others turn out to need a new panel, which we only say once we’ve seen it. Because refitting the old gear and installing a correctly sized modern service carry identical labor, permit and inspection, you see the two priced side by side on one quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Crestview Hills Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does disconnection repair cost in Crestview Hills?',
-        a: 'What broke decides it. Changing a single socket in a meter bank is a far lighter day than rebuilding the whole service. Once we’ve diagnosed it, a fixed figure goes on paper before work, and anything the utility bills stays on their invoice, not ours. Qualifying homeowners may finance.',
+        a: 'What broke decides it. Changing a single socket in a meter bank is a far lighter day than rebuilding the whole service. Once we’ve diagnosed it, a fixed figure goes on paper before work, and anything the utility bills stays on their invoice, not ours. If that figure is more than you planned for, qualifying homeowners may finance.',
       },
       {
         q: 'How long until the power is back on in Crestview Hills?',
@@ -54,7 +54,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'Can I switch the power back on myself in Crestview Hills?',
-        a: 'No. Both the meter and its lock are utility property, and in Kentucky interfering with them is a criminal offence. The power also went off because something was unsafe, and putting it back before the repair is inspected invites a fire.',
+        a: 'No. Both the meter and its lock are utility property, and in Kentucky interfering with them is a criminal offense. There is a safety reason too: the power went off because something was unsafe, and putting it back on before the repair is inspected invites a fire.',
       },
     ],
   },

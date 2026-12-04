@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills is two neighborhoods in one for a plumber. Its Tudor Revival, Dutch Colonial and bungalow houses predate the war and bring us cracked tank lids, frozen-open angle stops and second-floor sinks that barely flow. The apartment buildings, mostly from the sixties and seventies, bring drippy tub spouts and seepage into the unit underneath, and Census figures say roughly seven in ten households rent and nothing was built after 1979. Renters should tell management. We name the failed piece, and the owner approves one fixed price.',
+    'Paddock Hills is two neighborhoods in one for a plumber. Its Tudor Revival, Dutch Colonial and bungalow houses predate the war and bring us cracked tank lids, frozen-open angle stops and second-floor sinks that barely flow. The apartment buildings, mostly from the sixties and seventies, bring drippy tub spouts and seepage into the unit underneath, and Census figures say roughly seven in ten households rent and nothing was built after 1979. Renters in those buildings should tell management, and once the owner books us, we name the failed piece and the owner approves one fixed price.',
   emergencyParagraph:
-    'Once an upstairs toilet spills over or a supply tube cracks, water finds the ceiling underneath and keeps fanning out. Older family members slip easily on wet floors. Turn the main or apartment shutoff. The National Weather Service gives October 25 as the normal first freeze, and outer-wall lines can ice after it. Most get fixed that day, weekends included.',
+    'Once an upstairs toilet spills over or a supply tube cracks, water finds the ceiling underneath and keeps fanning out, so turn the main or apartment shutoff right away and keep older family members, who slip easily, off the wet floors. A second risk arrives with winter, since the National Weather Service gives October 25 as the normal first freeze, and outer-wall lines can ice after it. Most get fixed that day, weekends included.',
   commonIntro:
     'Whether it’s a period house off Paddock Road or a mid-century apartment block, these warnings come up most often in Paddock Hills:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Paddock Hills',
-        body: 'A feeble bathroom tap typically has a gritty aerator. Feeble flow everywhere in a prewar house means the incoming line is narrowing. A tub that clogs again soon after clearing may be holding hair in its trap, or the blockage sits farther along. We figure out which, even out pressure in apartment buildings and offer occasional checkups so repairs actually last.',
+        body: 'A feeble bathroom tap typically has a gritty aerator, but feeble flow everywhere in a prewar house means the incoming line is narrowing. Drains can mislead in the same way: a tub that clogs again soon after clearing may be holding hair in its trap, or the blockage sits farther along. We figure out which it is, even out pressure in apartment buildings and offer occasional checkups so repairs actually last.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who look past the puddle to whatever caused it, explain that cause before starting and quote one firm number first. Most repairs in Paddock Hills take one visit, frequently the day you reach us.',
+      'Our licensed plumbers look past the puddle to whatever caused it, explain that cause before starting and quote one firm number first. Most repairs in Paddock Hills take one visit, frequently the day you reach us.',
     sharedFaqs: [
       {
         q: 'Which problems count as plumbing repair in Paddock Hills?',
@@ -54,7 +54,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Is toilet repair part of a visit in Paddock Hills?',
-        a: 'Yes. Flappers, fill valves, wax rings and clogs are everyday tasks. When a toilet in an older house has a cracked tank or fails repeatedly, we’d suggest a replacement rather than another patch, and we can install it on that same trip.',
+        a: 'Yes. Flappers, fill valves, wax rings and clogs are everyday tasks on a visit. The exception is a toilet in an older house that has a cracked tank or fails repeatedly, where we’d suggest a replacement rather than another patch, and we can install it on that same trip.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Healthy',
-        body: 'Storage tanks get drained, rinsed and anode-checked. Tankless units get descaled, which means a pump circulates cleaning solution through the heat exchanger, and then the inlet filter, which catches grit before it enters, gets cleaned. Gas heaters get burner and venting checks; electric ones get element and thermostat tests. Gas service is common across Mount Healthy. Ask about tankless and you’ll get a straight answer, never a sales pitch.',
+        body: 'Storage tanks get drained, rinsed and anode-checked. Tankless units get descaled, which means a pump circulates cleaning solution through the heat exchanger, and then the inlet filter, which catches grit before it enters, gets cleaned. Gas service is common across Mount Healthy, so most visits include burner and venting checks on a gas heater, while electric ones get element and thermostat tests. If you ask about tankless, you’ll get a straight answer, never a sales pitch.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Healthy Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Is it fine to drain sediment out on my own?',
-        a: 'An owner who’s handy can let water run from the bottom spigot into a pail and loose sediment comes with it. Tenants should leave the landlord’s heater alone. If the spigot is old and won’t close tight, quit there. Gas burner checks and the relief valve test are ours.',
+        a: 'An owner who’s handy can let water run from the bottom spigot into a pail, and loose sediment comes out with it. If the spigot is old and won’t close tight, quit there rather than force it. Tenants should leave the landlord’s heater alone, and the gas burner checks and the relief valve test are ours.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const hamilton: LocationServiceCopy = {
   localParagraph:
     'Tub valves that weep after shutoff, tanks forever refilling and kitchen spouts with a stubborn drip account for most of what we fix in Hamilton. Census figures show over a quarter of the housing went up in 1939 or earlier, with the middle year at 1956, so countless fixtures here have been patched two or three times already. Nearly half of households rent, which puts owners and landlords on our phone list, while tenants raise problems with them. We name the worn part, and you accept one set price beforehand.',
   emergencyParagraph:
-    'When an upstairs supply tube pops or a bowl keeps spilling, water heads for the ceiling beneath and spreads further every hour. Shut the main valve, then keep older family members off the slick floor. Past the October 25 first freeze, lines running through outer walls can freeze. Most jobs are fixed that same day, including weekends.',
+    'When an upstairs supply tube pops or a bowl keeps spilling, water heads for the ceiling beneath and spreads further every hour. Shut the main valve, then keep older family members off the slick floor. Winter brings its own version of the problem: past the October 25 first freeze, lines running through outer walls can freeze. Most jobs are fixed that same day, including weekends.',
   commonIntro:
     'From the oldest streets near the river to rental flats and newer edges of Hamilton, these warnings bring most calls.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const hamilton: LocationServiceCopy = {
     },
     {
       q: 'I rent a flat in Hamilton and the toilet runs constantly. What should I do?',
-      a: 'Put it in writing to whoever owns the building. Ohio’s ORC 5321.04 (A)(4) makes the landlord keep supplied fixtures safe and working. Disputes over the lease are between you two. After the owner schedules us, we diagnose the tank and give the owner a set price.',
+      a: 'Put it in writing to whoever owns the building, because Ohio’s ORC 5321.04 (A)(4) makes the landlord keep supplied fixtures safe and working, and the toilet is one of them. Any dispute over the lease stays between you two. Once the owner schedules us, we diagnose the tank and give the owner a set price.',
     },
   ],
   overrides: {
@@ -46,11 +46,11 @@ export const hamilton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What jobs does plumbing repair cover in Hamilton?',
-        a: 'Tanks that refill endlessly or seep at the base, dripping basins and spouts, tired tub and shower trim, lazy drains, pressure complaints and hookups for dishwashers or laundry machines. Landlords can have several flats inspected on one trip, each with its own separate figure.',
+        a: 'It covers toilet tanks that refill endlessly or seep at the base, dripping basins and spouts, tired tub and shower trim, lazy drains, pressure complaints and hookups for dishwashers or laundry machines. Landlords can have that list worked through across several flats on one trip, with each flat inspected and given its own separate figure.',
       },
       {
         q: 'How is a plumbing repair priced in Hamilton?',
-        a: 'One fixed number, given once we have looked and before we begin. It reflects the house and the work, so freeing a stuck ballcock costs much less than replacing an old shower valve buried inside a wall. You approve first, and the figure holds.',
+        a: 'It’s one fixed number, given once we have looked and before we begin. It reflects the house and the work, so freeing a stuck ballcock costs much less than replacing an old shower valve buried inside a wall. You approve first, and the figure holds.',
       },
       {
         q: 'Do you fix toilets as part of plumbing repair in Hamilton?',

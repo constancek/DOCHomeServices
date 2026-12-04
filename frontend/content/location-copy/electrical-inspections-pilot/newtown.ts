@@ -27,16 +27,16 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'If half the bathroom went dark, look for the little test-and-reset outlet first. Builders often chained the garage, porch and bath receptacles behind a single GFCI, and pushing its button brings them all back. A breaker that flipped once and holds after you reset it has done its job. Burnt-out bulbs and switch-controlled outlets fool plenty of people too. What’s worth our time: several circuits flickering together, a fuse box, a house full of two-prong receptacles, or a sale or big appliance ahead in an older house no electrician has touched for years.',
+        body: 'If half the bathroom went dark, look for the little test-and-reset outlet first. Builders often chained the garage, porch and bath receptacles behind a single GFCI, and pushing its button brings them all back. A breaker that flipped once and holds after you reset it has done its job. Burnt-out bulbs and switch-controlled outlets fool plenty of people too. The calls worth our time are several circuits flickering together, a fuse box, a house full of two-prong receptacles, or a sale or big appliance ahead in an older house no electrician has touched for years.',
       },
       {
         title: 'Inspection, Repair or Rewire in Newtown?',
-        body: 'A 1930s address doesn’t mean a rewire, and a 1990s one doesn’t mean a clean bill. We judge by what turns up. Tightening a loose neutral, swapping a breaker that won’t trip, adding GFCI protection near water: small repairs. When the panel is undersized or corroding, it gets replaced. When old cloth-insulated or knob-and-tube runs still feed much of the house, you’ll see a rewire price beside a patch-as-needed price. Anything permitted, we file and get signed off. Hire us or anyone else; the report is yours either way.',
+        body: 'A 1930s address doesn’t mean a rewire, and a 1990s one doesn’t mean a clean bill, so we judge by what turns up. Tightening a loose neutral, swapping a breaker that won’t trip and adding GFCI protection near water are small repairs. When the panel is undersized or corroding, it gets replaced, and when old cloth-insulated or knob-and-tube runs still feed much of the house, you’ll see a rewire price beside a patch-as-needed price. Anything permitted, we file and get signed off. Hire us or anyone else; the report is yours either way.',
       },
     ],
     whyTitle: 'Why Newtown Homeowners Call Us',
     whyParagraph:
-      'Newtown fits pre-war village homes and newer subdivisions into about two square miles, so no two of our visits look alike. Licensed, insured electricians who pass background checks and drug tests, and a family business since 1993.',
+      'Newtown fits pre-war village homes and newer subdivisions into about two square miles, so no two of our visits look alike. The electricians who handle them are licensed and insured and pass background checks and drug tests, and we’ve been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'How is a Newtown electrical inspection priced?',

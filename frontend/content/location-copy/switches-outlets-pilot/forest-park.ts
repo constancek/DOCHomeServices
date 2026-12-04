@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park’s first houses went up in 1956, and the city grew fast; Census figures date most of it to the 1960s and 70s, with 1969 as the median. Builders then pictured one TV and a hi-fi in the family room, and plenty of those baths and garages never got GFCIs. Close to half of households rent, so landlords book plenty of our work. A meter goes on the device, the circuit and the panel first, you hear if a reset did it, and the price is set up front.',
+    'Forest Park’s first houses went up in 1956, and the city grew fast; Census figures date most of it to the 1960s and 70s, with 1969 as the median. Builders then pictured one TV and a hi-fi in the family room, so outlets tend to be few and far between, and plenty of those baths and garages never got GFCIs. Close to half of households rent, which is why landlords book plenty of our work. Whoever calls, a meter goes on the device, the circuit and the panel first, you hear if a reset did it, and the price is set up front.',
   emergencyParagraph:
     'A switch that hums in Forest Park can wait. One that’s hot, browned, throwing sparks or smoking needs us the same day, weekends included, and so does a tingle from a cover plate, a melted plug or a breaker that won’t stay pushed back. Stand somewhere dry before shutting that circuit off. With flames or smoke, leave and ring 911.',
   commonIntro: 'In Forest Park, four calls come up again and again:',
@@ -28,11 +28,11 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Forest Park',
-        body: 'In Forest Park, most GFCI requests come from 60s and 70s kitchens and baths that were never given one. Each GFCI keeps a running tally of current flowing out and current flowing back. When the tally slips, current is escaping, sometimes through a person, so the receptacle shuts off in a hurry. It’s blind to water itself; water is just the commonest cause of that escape. Code lists outdoor spots, garages, basements, bathrooms and kitchen counters for this protection. A USB receptacle suits the kitchen counter or a kid’s room where tablets charge overnight.',
+        body: 'In Forest Park, most GFCI requests come from 60s and 70s kitchens and baths that were never given one. Each GFCI keeps a running tally of current flowing out and current flowing back. When the tally slips, current is escaping, sometimes through a person, so the receptacle shuts off in a hurry. It’s blind to water itself; water is just the commonest cause of that escape. Code lists outdoor spots, garages, basements, bathrooms and kitchen counters for this protection. While those receptacles are being changed, a USB version suits the kitchen counter, or a kid’s room where tablets charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Forest Park',
-        body: 'Some dead receptacles in Forest Park need only a finger. Go round to every GFCI, beginning with the bathrooms, garage, basement and outside walls, and push its reset hard; one tripped unit can cut power to a receptacle three rooms over. Scan the panel for a breaker sitting off or stuck halfway. Then work the wall switches, since plenty of 1960s family rooms have a switch feeding a lamp receptacle instead of a ceiling fixture. If power comes back, you owe nothing. USB ports or a smart switch add handiness, not a repair. Heat, a buzz, scorching, sparks, or a breaker that won’t stay reset need a licensed electrician.',
+        body: 'Some dead receptacles in Forest Park need only a finger. Go around to every GFCI, beginning with the bathrooms, garage, basement and outside walls, and push its reset hard; one tripped unit can cut power to a receptacle three rooms over. Next, scan the panel for a breaker sitting off or stuck halfway. Then work the wall switches, since plenty of 1960s family rooms have a switch feeding a lamp receptacle instead of a ceiling fixture. If power comes back, you owe nothing. Adding USB ports or a smart switch brings handiness, not a repair. Heat, a buzz, scorching, sparks, or a breaker that won’t stay reset are a different matter and need a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Forest Park',

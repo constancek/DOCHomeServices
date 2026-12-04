@@ -4,7 +4,7 @@ export const fortThomas: LocationServiceCopy = {
   localParagraph:
     'In Fort Thomas, sewer trouble usually starts with old pipe. By Census figures the median house was finished around 1955 and roughly one in three predates 1940, so many laterals are clay or cast iron, with seams root hairs can work into. In older basements the floor drain sits lower than any toilet or tub, so that is where the mess surfaces. The camera tells us whether the fault is yours or the street sewer’s, and you sign off on a flat price in writing before a wrench turns.',
   emergencyParagraph:
-    'Whatever seeps from that floor drain is raw sewage, so keep kids and animals on the upper floors. Ask the household to stop flushing and leave the washer off. Should the level keep climbing and the house water valve sit somewhere dry and handy, turn it off. Expect a plumber in Fort Thomas that same day, Saturdays and Sundays too.',
+    'Whatever seeps from that floor drain is raw sewage, so keep kids and animals on the upper floors. Ask the household to stop flushing and leave the washer off, since everything sent down the drain adds to what comes back up. Should the level keep climbing and the house water valve sit somewhere dry and handy, turn it off. Expect a plumber in Fort Thomas that same day, Saturdays and Sundays too.',
   commonIntro:
     'Before an old line quits outright in Fort Thomas, it usually drops hints like these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Fort Thomas',
-        body: 'First a camera slides through your cleanout, and our plumber narrates what the screen shows. A cable head shears out roots, and caked grease gets a jetter. The camera then rides the line again to look at the old pipe the clog was hiding. If that pipe is finished, you see a flat price in writing before a shovel touches the yard. Clay or iron that has kept its shape can usually take a liner, while a caved-in or pulled-apart stretch is dug out and swapped. The video also shows where your pipe ends and the public one starts, and we save photos and a recording for you.',
+        body: 'First a camera slides through your cleanout, and our plumber narrates what the screen shows. A cable head shears out roots, and caked grease gets a jetter. The camera then rides the line again to look at the old pipe the clog was hiding. If that pipe is finished, the next question is how to fix it: clay or iron that has kept its shape can usually take a liner, while a caved-in or pulled-apart stretch is dug out and swapped, and either way you see a flat price in writing before a shovel touches the yard. The video also shows where your pipe ends and the public one starts, and we save photos and a recording for you.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Fort Thomas',

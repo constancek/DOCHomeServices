@@ -27,7 +27,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Sedamsville',
-        body: 'Because rear yards in Sedamsville are shallow and stacked, compact fixtures earn their keep. Riser lights and landing markers make a climb safe, while one or two wall lanterns can cover a terrace carved from the hillside. Bistro strings stretched across a small yard need a tensioned support wire, anchored firmly at each end, with strain relief taking the load off the cord. A porch roof overhead means damp-location fixtures are fine there, but open stairs and terraces call for wet-location ones. If an outside lamp goes dark, push the GFCI reset button and test the wall switch first.',
+        body: 'Because rear yards in Sedamsville are shallow and stacked, compact fixtures earn their keep. Riser lights and landing markers make a climb safe, while one or two wall lanterns can cover a terrace carved from the hillside. Bistro strings stretched across a small yard need a tensioned support wire, anchored firmly at each end, with strain relief taking the load off the cord. A porch roof overhead means damp-location fixtures are fine there, but open stairs and terraces call for wet-location ones. If an outside lamp goes dark, the cause is often simpler than a failed fixture, so push the GFCI reset button and test the wall switch first.',
       },
       {
         title: 'Patio Lighting Layouts in Sedamsville',
@@ -35,7 +35,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Sedamsville',
-        body: 'Houses this old seldom came with an exterior outlet, so most jobs in Sedamsville need a dedicated circuit, routed through a soffit or out through the foundation, with an indoor switch if wanted. GFCI guards each new circuit, and all splices sit in sealed weatherproof boxes. NOAA counts about 100 nights a year at or below freezing here, and that cold is what the hardware is chosen for. You see the cost first.',
+        body: 'Houses this old seldom came with an exterior outlet, so most jobs in Sedamsville need a dedicated circuit, routed through a soffit or out through the foundation, with an indoor switch if wanted. GFCI guards each new circuit, and all splices sit in sealed weatherproof boxes, because NOAA counts about 100 nights a year at or below freezing here and the hardware is chosen for that cold. You see the cost before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Are outdoor lights safe on a wet hillside in Sedamsville?',
-        a: 'They are when GFCI protects the circuit, because it trips as soon as moisture creates a stray path. Each fixture is rated damp or wet to suit its position, every splice lives in a sealed box, and strings hang from a support wire. Inspection Bureau, Inc. (IBI) handles electrical permits for city neighbourhoods, and we file one where required.',
+        a: 'They are when GFCI protects the circuit, because it trips as soon as moisture creates a stray path. Each fixture is rated damp or wet to suit its position on the slope, every splice lives in a sealed box, and strings hang from a support wire. Inspection Bureau, Inc. (IBI) handles electrical permits for city neighborhoods like Sedamsville, and we file one where required.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Across Blue Ash, we mostly light basements beneath split-levels and two-stories put up during the Reagan years; Census figures make 1981 the median, with the 1980s the busiest building decade. Poured walls give decent headroom, so the room is either open joists waiting for a plan or a finished family space where the builder left four flush lights in a row. Most households own detached houses. A walk-through of that ceiling, a look at the lighting breaker, then a fixed price before anyone drills.',
+    'Across Blue Ash, we mostly light basements beneath split-levels and two-stories put up during the Reagan years, and Census figures make 1981 the median, with the 1980s the busiest building decade. Poured walls give decent headroom, so the room is either open joists waiting for a plan or a finished family space where the builder left four flush lights in a row. Most households own detached houses. We walk through that ceiling, look at the lighting breaker, then give you a fixed price before anyone drills.',
   commonIntro:
     'Owners of 1970s and 1980s houses off Cooper Road and the streets around it tend to raise one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Blue Ash',
-        body: 'Lower levels here frequently split three ways: a TV zone, a desk alcove and a storage end beside the mechanicals. Good lighting follows those borders. Recessed housings blanket the ceiling, accent light along the screen wall cuts reflections, and a task fixture hovers over the desk or a puzzle table. LED tape under shelving finishes the storage side beside the water heater. Unfinished joists wire quickest. Drywall or a drop ceiling means working above it or through small openings, and most installs are still done within a day.',
+        body: 'Lower levels here frequently split three ways: a TV zone, a desk alcove and a storage end beside the mechanicals. Good lighting follows those borders. Recessed housings blanket the ceiling, accent light along the screen wall cuts reflections, and a task fixture hovers over the desk or a puzzle table. LED tape under shelving finishes the storage side beside the water heater. Unfinished joists wire quickest, while drywall or a drop ceiling means working above it or through small openings, and most installs are still done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Blue Ash',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills was built as a federal Greenbelt town, and Census figures put most homes between 1940 and 1959, after the first 1930s townhomes. The original plans left out basements, so the water heater usually sits in a utility closet or a crawl space. A tankless heater can free that space by hanging on a wall, but it needs a vent of its own and a gas line able to feed it. You approve the price before work starts.',
+    'Greenhills was built as a federal Greenbelt town, and Census figures put most homes between 1940 and 1959, after the first 1930s townhomes. The original plans left out basements, so the water heater usually sits in a utility closet or a crawl space. A tankless heater can free that space by hanging on a wall, but it needs a vent of its own and a gas line able to feed it, so we check both where your heater sits now, and you approve the price before work starts.',
   emergencyParagraph:
-    'Water spreading from the closet heater: its cold valve closes, then the gas or breaker. Any gas odor: everybody outside, nobody touching a switch or the pilot, and the gas company called from the walk. A carbon monoxide alarm: the house empties. Babies and anyone ill need hot water soonest. Same day on most calls, weekends included.',
+    'If water is spreading from the closet heater, close its cold valve, then shut off the gas or the breaker. If you smell gas, everybody goes outside without touching a switch or the pilot, and the gas company gets called from the walk. A carbon monoxide alarm means the house empties. Babies and anyone ill need hot water soonest, and we come the same day on most calls, weekends included.',
   commonIntro:
     'In Greenhills, calls about tankless heaters usually come down to one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Greenhills',
-        body: 'Homes in Greenhills were planned without basements, so floor space is scarce, and a wall-hung tankless heater gives a closet back. It heats water only as it moves, which keeps a second shower as warm as the first. For a home in Greenhills we check how many fixtures your household runs at once, whether the gas line can supply it, and where its own vent can exit without crowding a neighbor’s wall. Gas heat is common here. Financing is on offer; approval comes with an instant credit decision, and early payoff is never penalized. A small household whose tank still works should keep the tank.',
+        body: 'Homes in Greenhills were planned without basements, so floor space is scarce, and a wall-hung tankless heater gives a closet back. It heats water only as it moves, which keeps a second shower as warm as the first. Gas heat is common here, so for a home in Greenhills we check how many fixtures your household runs at once, whether the gas line can supply the heater, and where its own vent can exit without crowding a neighbor’s wall. When the numbers work, financing is on offer, with approval coming as an instant credit decision and early payoff never penalized. A small household whose tank still works should keep the tank.',
       },
       {
         title: 'Tankless Water Heater Repair in Greenhills, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Closets, crawl spaces and the odd row-house utility room: that’s where water heaters in Greenhills live, and where we work. Family owned since 1993, techs licensed and insured, no overtime fees.',
+      'Closets, crawl spaces and the odd row-house utility room are where water heaters in Greenhills live, and that is where we work. The company has been family owned since 1993, with licensed, insured techs and no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does going tankless cost in Greenhills?',
@@ -54,7 +54,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'Do tankless heaters need upkeep?',
-        a: 'Yes, a descaling flush every year. Between visits, someone handy can shut the isolation valves and wash the inlet screen. Flushing through the service valves and any gas work is what you call us for.',
+        a: 'Yes, a descaling flush every year, since minerals in the water slowly crust inside the heat exchanger. Between visits, someone handy can shut the isolation valves and wash the inlet screen. Flushing through the service valves and any gas work are the parts you call us for.',
       },
     ],
   },

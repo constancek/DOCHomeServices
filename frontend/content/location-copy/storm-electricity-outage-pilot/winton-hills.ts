@@ -33,7 +33,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Winton Hills',
-        body: 'Treat a cable sprawled over a lawn, sidewalk or parking lot in Winton Hills as if it could kill. Keep your distance, keep kids and pets in, and let the limb on top of it lie. 911 and the utility get the first calls, ahead of any electrician. Owners using a portable generator should set it outside, clear of windows, doors and the units next door, and plug cords right into it. Tying one into an outlet or panel without a transfer switch sends current up the line toward a lineworker. Leave a main that won’t stay on alone. Tell us about meter damage before clearing debris.',
+        body: 'Treat a cable sprawled over a lawn, sidewalk or parking lot in Winton Hills as if it could kill. Keep your distance, keep kids and pets in, and let the limb on top of it lie, then call 911 and the utility before any electrician. If you run a portable generator while the power is out, set it outside, clear of windows, doors and the units next door, and plug cords right into it, because tying one into an outlet or panel without a transfer switch sends current up the line toward a lineworker. A main that won’t stay on should be left alone, and if the meter took damage, tell us about it before clearing debris.',
       },
       {
         title: 'Surge Damage After a Storm in Winton Hills',
@@ -50,11 +50,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer want from owners after storm damage in Winton Hills?',
-        a: 'Expect the adjuster to ask for pictures of the torn socket or pipe as the storm left it, along with an itemised bill. Whatever broke beyond the meter goes on the property’s policy, and the utility is not part of that claim. We start taking photos as soon as we get there. Qualifying homeowners can finance the work.',
+        a: 'Expect the adjuster to ask for pictures of the torn socket or pipe as the storm left it, along with an itemized bill. Whatever broke beyond the meter goes on the property’s policy, and the utility is not part of that claim. We start taking photos as soon as we get there, so that record exists before repairs begin. Qualifying homeowners can finance the work.',
       },
       {
         q: 'How soon can an electrician reach Winton Hills after a big storm?',
-        a: 'Owners should ring early, because the whole city calls the same morning and inspectors book up fast. Most calls still see an electrician that day, weekends included. Fixing the damage usually takes a single day, and waiting for a slot is the slow part.',
+        a: 'Most calls still see an electrician that day, weekends included, but owners should ring early, because the whole city calls the same morning after a big storm and inspectors book up fast. Fixing the damage usually takes a single day, so waiting for a slot is the slow part of getting the power back.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'In Springdale, half the homes date from the 1960s and 1970s, and the Census median build is 1971. Most of those rooms have grounded receptacles, just not enough for a home office or a counter crowded with appliances, and bathrooms nobody remodeled may lack a GFCI. About four in ten homes are rented, some in big apartment complexes. We check the receptacle, its circuit and the panel, say so if a reset cures it, and price the job before starting.',
+    'In Springdale, half the homes date from the 1960s and 1970s, and the Census median build is 1971. Most of those rooms have grounded receptacles, just not enough for a home office or a counter crowded with appliances, and bathrooms nobody remodeled may lack a GFCI. About four in ten homes are rented, some in big apartment complexes, so many calls reach us through an owner or manager. However the call comes in, we check the receptacle, its circuit and the panel, say so if a reset cures it, and price the job before starting.',
   emergencyParagraph:
     'Any switch or receptacle that’s hot, charred, sparking or smelling burnt gets same-day help on most calls, weekends included, as does a jolt from a plate, a fused plug or a breaker that won’t stay on after a reset. If the panel is dry and reachable, switch off that circuit. Smoke means everyone gets out and someone calls 911.',
   commonIntro:
@@ -33,7 +33,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Springdale',
-        body: 'A lot of houses built in Springdale in the 1960s and 1970s predate the rules that now require ground-fault protection outdoors and in bathrooms, garages, kitchens and basements. A GFCI sets the current on the hot wire against the current on the neutral. When they disagree, the missing part could be going through a person, so it trips almost instantly. It’s blind to water, though water is what usually starts the trouble. An original bathroom or an attached garage is where we’d add protection first. USB receptacles make sense in bedrooms and kitchens where the whole family charges phones every night.',
+        body: 'A lot of houses built in Springdale in the 1960s and 1970s predate the rules that now require ground-fault protection outdoors and in bathrooms, garages, kitchens and basements. A GFCI sets the current on the hot wire against the current on the neutral, and when they disagree, the missing part could be going through a person, so it trips almost instantly. It can’t sense water itself, though water is what usually starts that stray current, which is why the rules target wet rooms. An original bathroom or an attached garage is where we’d add protection first. While we are changing receptacles, USB versions make sense in bedrooms and kitchens where the whole family charges phones every night.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Springdale',

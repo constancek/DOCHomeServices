@@ -26,7 +26,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Kenwood',
-        body: 'In Kenwood, plenty of houses may still be running on the panel they got in the 1960s or 1970s, which has since picked up central air, a remodeled kitchen and more. That box decides how big a spa job becomes. We list what it already feeds, weigh that against what the service supplies, pull the breaker size from the spa’s nameplate and confirm there’s a blank. Short on room or headroom, and Electrical Panel Replacement lands on the same quote as the tub circuit, with every option talked through before work starts.',
+        body: 'In Kenwood, plenty of houses may still be running on the panel they got in the 1960s or 1970s, which has since picked up central air, a remodeled kitchen and more. That box decides how big a spa job becomes. We list what it already feeds, weigh that against what the service supplies, pull the breaker size from the spa’s nameplate and confirm there’s a blank. If the panel is short on room or headroom, Electrical Panel Replacement lands on the same quote as the tub circuit, and we talk through every option before work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Kenwood',

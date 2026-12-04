@@ -31,11 +31,11 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Monfort Heights',
-        body: 'A lone head and condenser handles one room; heads in several rooms share a multi-zone condenser. We run a separate summer heat-gain number for each room, because an oversized head reaches setpoint, cuts out and leaves the room damp, and basements are where that shows most. Heads go near the ceiling with nothing tall in front. The condenser usually lands beside the existing one on a pad or bracket, with copper running up the wall in a cover. Each system needs a new breaker, and if the panel or service is too small, Duke Energy is the utility we coordinate with.',
+        body: 'A lone head and condenser handles one room, while heads in several rooms share a multi-zone condenser. Either way, we run a separate summer heat-gain number for each room, because an oversized head reaches setpoint, cuts out and leaves the room damp, and basements are where that shows most. Heads go near the ceiling with nothing tall in front. Outside, the condenser usually lands beside the existing one on a pad or bracket, with copper running up the wall in a cover. Each system needs a new breaker, and if the panel or service is too small, Duke Energy is the utility we coordinate with.',
       },
       {
         title: 'Financing a Mini-Split in Monfort Heights',
-        body: 'Owners in Monfort Heights can finance a mini-split, and the credit answer comes back instantly on approval. Paying it down early costs nothing. Because you sign the flat price before work begins, the financed amount and the quote are the same number. One approach is the hottest room this year and the basement next, each approved as its own job.',
+        body: 'Owners in Monfort Heights can finance a mini-split, with an instant credit answer on approval and no cost for paying it down early. Because you sign the flat price before work begins, the financed amount and the quote are the same number. That also makes it easy to go room by room, doing the hottest room this year and the basement next, with each approved as its own job.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Mini-Split Installation',

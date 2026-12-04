@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Mount Auburn was annexed in 1849, and its Italianate and Greek Revival houses now stand beside apartment buildings put up since 2010. Census figures show more than half the homes predate 1940 and two in three are rented. In the old houses, clay or cast-iron sewer pipe gives roots their way in, and the cellar drain is where trouble shows first. In the new buildings, fat from many kitchens is likelier. Renters should tell management. We camera the line and you sign a set price before work.',
+    'Mount Auburn was annexed in 1849, and its Italianate and Greek Revival houses now stand beside apartment buildings put up since 2010. Census figures show more than half the homes predate 1940 and two in three are rented. In the old houses, clay or cast-iron sewer pipe gives roots their way in, and the cellar drain is where trouble shows first, while in the new buildings fat from many kitchens is the likelier cause. With so many units rented, renters should tell management, who books the visit. We camera the line and you sign a set price before work.',
   emergencyParagraph:
-    'Wastewater in a cellar is a health hazard, so keep young kids and animals away. Nobody upstairs should shower, flush or do laundry. If it keeps rising and the shutoff is within easy reach, close it. MSD has to hear about the backup within 48 hours, so phone early. A plumber reaches most backup calls the same day, weekends too.',
+    'Wastewater in a cellar is a health hazard, so keep young kids and animals away, and make sure nobody upstairs showers, flushes or does laundry while it’s backing up. If it keeps rising and the shutoff is within easy reach, close it. MSD has to hear about the backup within 48 hours, so phone early. A plumber reaches most backup calls the same day, weekends too.',
   commonIntro:
     'Among the 19th-century houses and newer apartment blocks of Mount Auburn, a sewer in trouble usually shows these signs.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Mount Auburn',
-        body: 'In the old houses here, roots win most often. Sewer pipe from the 1800s and early 1900s was clay or cast iron, and roots slip through the seams, thicken and catch everything behind them. Iron also rusts through and clay cracks or caves, and once a run has fallen in no cable gets past it. Houses split into flats pour several kitchens of grease down one pipe. The new apartment blocks lean toward grease, not roots. Occasionally MSD’s main is backed up instead. Because each of those has its own repair, the camera goes first.',
+        body: 'In the old houses here, roots win most often. Sewer pipe from the 1800s and early 1900s was clay or cast iron, and roots slip through the seams, thicken and catch everything behind them. Age works on the pipe itself as well: iron rusts through and clay cracks or caves, and once a run has fallen in no cable gets past it. Grease is the other common cause. Houses split into flats pour several kitchens of grease down one pipe, and the new apartment blocks lean toward grease, not roots. Occasionally the trouble isn’t on the property at all, and MSD’s main is backed up instead. Because each of those has its own repair, the camera goes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Mount Auburn',
@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Mount Auburn',
-        body: 'A cable drills a gap through the clog and backs out. Everything that made the clog stays, whether that is a root mat at an old seam, a grease skin or a sag, and the backup comes round again on cue. Landlords in Mount Auburn who keep paying for the same rodding are paying to skip a diagnosis. The camera makes that diagnosis.',
+        body: 'A cable drills a gap through the clog and backs out. Everything that made the clog stays, whether that is a root mat at an old seam, a grease skin or a sag, and the backup comes round again on cue. Landlords in Mount Auburn who keep paying for the same rodding are paying to skip a diagnosis, and a camera run through the line is what finally makes one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Sewer Backup Repair',

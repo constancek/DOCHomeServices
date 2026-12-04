@@ -31,7 +31,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Silverton',
-        body: 'In the three- and four-family buildings, each apartment usually gets a single-zone system of its own, so tenants set their own temperature and one breakdown doesn’t spread. Houses with several rooms to cool can tie them to one multi-zone condenser. We work out each room’s heat gain for a Cincinnati summer individually, since an oversized head shuts off before it dries the room. Heads mount high, well clear of curtains. On the narrow lots, a wall bracket often keeps the condenser out of the side path. One small hole carries the copper under a cover, and every system needs its own circuit, sometimes with panel work.',
+        body: 'In the three- and four-family buildings, each apartment usually gets a single-zone system of its own, so tenants set their own temperature and one breakdown doesn’t spread. Houses with several rooms to cool can tie them to one multi-zone condenser instead. Either way, we work out each room’s heat gain for a Cincinnati summer individually, since an oversized head shuts off before it dries the room. The heads mount high, well clear of curtains, and on the narrow lots a wall bracket often keeps the condenser out of the side path. Linking the two takes one small hole that carries the copper under a cover, and every system needs its own circuit, sometimes with panel work.',
       },
       {
         title: 'Financing a Mini-Split in Silverton',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'Can ductless heat an apartment in Silverton in winter?',
-        a: 'Yes, because a mini-split is a heat pump. Most homes in Silverton heat with gas, and owners commonly hold on to the furnace or boiler for the bitter weeks while the heads handle milder days and rooms that run cold.',
+        a: 'Yes, because a mini-split is a heat pump and makes heat as well as cooling. Most homes in Silverton heat with gas, though, so owners commonly hold on to the furnace or boiler for the bitter weeks and let the heads handle milder days and the rooms that run cold.',
       },
     ],
   },

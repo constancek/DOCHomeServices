@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell is a renting neighborhood. Census figures show close to two thirds of homes here are rented, and the median building dates to 1949, with a third from 1939 or earlier. In the older houses and doubles, damp basements and worn ducts are the usual sources of musty, dusty air. In the larger apartment buildings, the owner or manager decides on equipment. We test first, set a price before any work and tell you plainly if a new filter is all it takes.',
+    'Hartwell is a renting neighborhood. Census figures show close to two thirds of homes here are rented, and the median building dates to 1949, with a third from 1939 or earlier. In the older houses and doubles, damp basements and worn ducts are the usual sources of musty, dusty air. In the larger apartment buildings, the owner or manager decides on equipment. Whoever makes that call, we test first, set a price before any work and tell you plainly if a new filter is all it takes.',
   commonIntro:
     'In older doubles, single houses and apartment buildings across Hartwell, poor air tends to show itself this way:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Hartwell',
-        body: 'Cincinnati summers run humid, and the heating season dries rooms out, especially in drafty older buildings. A dehumidifier on the HVAC system keeps basements and damp units drier from spring through fall, and a humidifier adds moisture in winter. A whole-home purifier or media filter treats every room on the ductwork, removing mold spores, germs and the odors that build up between tenants.',
+        body: 'Cincinnati summers run humid, and the heating season dries rooms out, especially in drafty older buildings. A dehumidifier on the HVAC system keeps basements and damp units drier from spring through fall, and a humidifier adds moisture back in winter. Moisture is only half of it, though: a whole-home purifier or media filter treats every room on the ductwork, removing mold spores, germs and the odors that build up between tenants.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Hartwell Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Hartwell, landlords want a unit-by-unit answer and residents want air that’s easy to breathe. We test before quoting, every technician is licensed, insured, background-checked and drug-tested, and there are no overtime fees.',
+      'In Hartwell, landlords want a unit-by-unit answer and residents want air that’s easy to breathe, so we test each space before quoting rather than guessing. Every technician who comes inside is licensed, insured, background-checked and drug-tested, and the price carries no overtime fees.',
     sharedFaqs: [
       {
         q: 'What should a landlord expect to pay for air quality work in Hartwell?',

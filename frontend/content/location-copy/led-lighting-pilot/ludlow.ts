@@ -31,7 +31,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Ludlow',
-        body: 'Houses this old were lit by one ceiling fixture per room, which leaves corners dark, eats bulbs and never suited modern counter work. LED changes that. The light comes straight off a semiconductor rather than a glowing filament, so the fixture runs cooler, the lamps hold out far longer and less of the electric bill goes on light. We look at how each room is laid out, suggest fixtures and positions that even out the light while keeping the period character, plan the connections, install, then test brightness and confirm the job meets electrical code. When a light goes dark, a new bulb and the breaker are worth checking.',
+        body: 'Houses this old were lit by one ceiling fixture per room, which leaves corners dark, eats bulbs and never suited modern counter work. LED changes that. The light comes straight off a semiconductor rather than a glowing filament, so the fixture runs cooler, the lamps hold out far longer and less of the electric bill goes on light. We look at how each room is laid out, suggest fixtures and positions that even out the light while keeping the period character, plan the connections, install, then test brightness and confirm the job meets electrical code. Later on, when a light goes dark, a new bulb and the breaker are worth checking first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Ludlow',

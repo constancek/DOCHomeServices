@@ -12,7 +12,7 @@ export const hartwell: LocationServiceCopy = {
     },
     {
       q: 'I rent in Hartwell and half my outlets have only two prongs. Can I make the landlord fix that?',
-      a: 'Two-prong outlets aren’t a fault by themselves if they work safely. Ones that spark, feel warm or stop working are. Put those in a dated letter to the owner. Hartwell rentals fall under ORC 5321.04 (A)(4): supplied electrical fixtures kept in good and safe working order. We inspect wiring, not leases.',
+      a: 'Only if they’re unsafe. Two-prong outlets aren’t a fault by themselves if they work safely, but ones that spark, feel warm or stop working are. Put those in a dated letter to the owner. Hartwell rentals fall under ORC 5321.04 (A)(4), which requires supplied electrical fixtures to be kept in good and safe working order. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,20 +27,20 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Start with the easy checks in a Hartwell house. Kitchen, bath, garage and porch outlets usually sit behind a GFCI, and the one with the reset button may be two rooms away from the dead outlet. One breaker that trips and stays on after resetting is fine. On a newer Hartwell unit where the buyer’s inspector found nothing, you don’t need us. Book us for two-slot outlets in room after room, an old fuse box, cords pressed into service as wiring, flicker spread over several circuits, or a 1940s house going on the market with no electrical work on record.',
+        body: 'Start with the easy checks in a house in Hartwell. Kitchen, bath, garage and porch outlets usually sit behind a GFCI, and the one with the reset button may be two rooms away from the dead outlet. Likewise, one breaker that trips and stays on after resetting is fine. On a newer unit in Hartwell where the buyer’s inspector found nothing, you don’t need us. Where a visit earns its keep is with two-slot outlets in room after room, an old fuse box, cords pressed into service as wiring, flicker spread over several circuits, or a 1940s house going on the market with no electrical work on record.',
       },
       {
         title: 'Inspection, Repair or Rewire in Hartwell?',
-        body: 'Decide from the findings, since two 1949 houses on the same Hartwell street can be wired very differently. Loose terminations, a tired breaker and kitchens or baths lacking GFCI are all repair work. A fuse box or small panel that can’t keep pace gets replaced with a larger panel. Where cloth-insulated or knob-and-tube wiring still runs most rooms, a rewire quote sits beside the smaller fixes so you can weigh them. Our written report is the safety check; any permit inspection is the city’s step, and we arrange it. Any licensed electrician can do the repairs.',
+        body: 'Decide from the findings, since two 1949 houses on the same street in Hartwell can be wired very differently. Loose terminations, a tired breaker and kitchens or baths lacking GFCI are all repair work, while a fuse box or small panel that can’t keep pace gets replaced with a larger panel. Where cloth-insulated or knob-and-tube wiring still runs most rooms, a rewire quote sits beside the smaller fixes so you can weigh them. Our written report is the safety check; any permit inspection is the city’s step, and we arrange it. Any licensed electrician can do the repairs.',
       },
     ],
     whyTitle: 'Why Hartwell Homeowners and Landlords Call Us',
     whyParagraph:
-      'Hartwell has more renters than owners, and we work for both single-house owners and apartment managers. Every technician is licensed, insured, background-checked and drug-tested. We’ve been family owned since 1993.',
+      'Hartwell has more renters than owners, and we work for both single-house owners and apartment managers. Whoever books us gets a technician who is licensed, insured, background-checked and drug-tested, from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Hartwell?',
-        a: 'The price is a flat rate, quoted before we start, and it depends on the size of the place and the reason. A small house checked before adding a dryer circuit costs less than a full report on a building with several panels. There are no overtime fees.',
+        a: 'The price is a flat rate, quoted before we start, and it depends on the size of the place and the reason for the inspection. A small house checked before adding a dryer circuit costs less than a full report on a building with several panels, and neither carries overtime fees, whatever day we come.',
       },
       {
         q: 'What does an electrical inspection in Hartwell look at?',

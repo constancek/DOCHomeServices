@@ -10,7 +10,7 @@ export const bromley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Bromley basement flooded. Can I run the furnace?',
-      a: 'No. Don’t turn on a furnace that sat in flood water until a technician has checked it. Water can ruin the gas valve, controls and blower motor, and a damaged gas valve is a safety risk. After the April 2025 flood, the mayor estimated 20 to 30 Bromley basements took water. We inspect and tell you what can be saved.',
+      a: 'No. Don’t turn on a furnace that sat in flood water until a technician has checked it. Water can ruin the gas valve, controls and blower motor, and a damaged gas valve is a safety risk. Bromley has seen this recently: after the April 2025 flood, the mayor estimated 20 to 30 Bromley basements took water. We inspect yours and tell you what can be saved.',
     },
     {
       q: 'Do I need a permit to replace a furnace in Bromley?',
@@ -29,11 +29,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Try these before booking. Thermostat set to heat, with a live battery. The furnace’s own power switch, mounted on or beside it, in the on position, and its breaker not tripped. A new filter if the old one is grey. The access door pushed home until it seats, because plenty of furnaces stay off with it loose. Warm air coming back means skip the call. Ring us when the furnace locks itself out, the burners show rust, or high water reached it. Smell gas and you should walk out, leave switches and the pilot alone, and call the gas company once outside. Our visit: inspect, explain, price, test.',
+        body: 'Try these before booking. Check that the thermostat is set to heat with a live battery, that the furnace’s own power switch, mounted on or beside it, is on, and that its breaker hasn’t tripped. Put in a new filter if the old one is gray, and push the access door home until it seats, because plenty of furnaces stay off with it loose. If warm air comes back, skip the call. Ring us when the furnace locks itself out, the burners show rust, or high water reached it. If you smell gas, walk out, leave switches and the pilot alone, and call the gas company once outside. When we visit, we inspect, explain what we found, price the repair and test the heat afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Bromley?',
-        body: 'Bromley’s houses mostly date from the 1930s or before, but the furnace in the basement usually doesn’t, so we size up the unit and ignore the deed. On a healthy furnace, a new igniter, flame sensor, blower motor or control board is money sensibly spent. A cracked heat exchanger is different: carbon monoxide can seep through, so it’s a safety call first. If the CO alarm sounds, everyone leaves the house, then you phone. Heavy rust or one major failure after another usually means it’s time for new, which needs a Kenton County permit we file. A gas bill rising in steady weather says the furnace is slipping.',
+        body: 'Bromley’s houses mostly date from the 1930s or before, but the furnace in the basement usually doesn’t, so we size up the unit and ignore the deed. On a healthy furnace, a new igniter, flame sensor, blower motor or control board is money sensibly spent. A cracked heat exchanger is different: carbon monoxide can seep through, so it’s a safety call first. If the CO alarm sounds, everyone leaves the house, then you phone. Heavy rust or one major failure after another usually means it’s time for new, which needs a Kenton County permit we file. Your gas bill can tip the decision too, since one rising in steady weather says the furnace is slipping.',
       },
     ],
     whyTitle: 'Why Bromley Homeowners Call Us',

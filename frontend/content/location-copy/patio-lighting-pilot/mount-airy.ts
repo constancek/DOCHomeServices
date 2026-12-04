@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Behind many mid-century houses in Mount Airy sits a concrete slab off the kitchen, one porch bulb above the door and a lone receptacle somewhere along the siding. Census figures put the median home at 1964. Apartments and rentals make up a big slice of the neighborhood, so we work for the houses and their owners, plus associations running shared courtyards. Streets this close to Mount Airy Forest get dark after sundown. We size up the slab, map a route for power and price it before any sod is lifted.',
+    'Behind many mid-century houses in Mount Airy sits a concrete slab off the kitchen, one porch bulb above the door and a lone receptacle somewhere along the siding; Census figures put the median home at 1964. Streets this close to Mount Airy Forest get dark after sundown, so that single bulb doesn’t reach far. Apartments and rentals make up a big slice of the neighborhood, so we work for the houses and their owners, plus associations running shared courtyards. We size up the slab, map a route for power and price it before any sod is lifted.',
   commonIntro:
     'Here are the four setups that most often prompt a patio lighting call from Mount Airy.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mount Airy',
-        body: 'Patios in Mount Airy are often bare concrete under open sky, so anything fastened out there must be wet-location listed, though a fixture beneath a carport roof or covered porch can be damp-location listed. Wall lanterns flanking the door plus a pair of short post lights at the slab’s outer corners fit these mid-century backyards. A canopy of café strings over the chairs works when it hangs from a tensioned support cable with strain relief, not from its own wire. Small step lights mark the stoop. If something quits, press the receptacle’s GFCI reset, test the switch and breaker, and inspect each socket.',
+        body: 'Patios in Mount Airy are often bare concrete under open sky, so anything fastened out there must be wet-location listed, though a fixture beneath a carport roof or covered porch can be damp-location listed. Wall lanterns flanking the door plus a pair of short post lights at the slab’s outer corners fit these mid-century backyards. A canopy of café strings over the chairs works when it hangs from a tensioned support cable with strain relief, not from its own wire. Small step lights mark the stoop. Should any of it quit later, press the receptacle’s GFCI reset first, then test the switch and breaker and inspect each socket.',
       },
       {
         title: 'Patio Lighting Layouts in Mount Airy',
@@ -39,7 +39,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Airy',
-        body: 'With nothing to plug into near the slab, a dedicated line goes out through the basement wall or under a slender trench across the lawn, and the price for it comes first. If you’d like the lights on a switch, it lands beside the kitchen door. A GFCI device protects the line, and every splice closes inside a weatherproof box, not tape. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
+        body: 'With nothing to plug into near the slab, a dedicated line goes out through the basement wall or under a slender trench across the lawn, and the price for it comes first. If you’d like the lights on a switch, it lands beside the kitchen door. Out in the weather the line needs more protection than an indoor run, so a GFCI device guards it and every splice closes inside a weatherproof box, not tape. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Airy Choose Us for Patio Lighting',
@@ -56,7 +56,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'How do patio lights in Mount Airy hold up through winter?',
-        a: 'NOAA puts the January low near 23°F, so a joint that isn’t sealed won’t last. Every outdoor line here runs through GFCI protection, open-sky fixtures carry wet ratings, porch-roof ones carry damp ratings, splices close inside weatherproof boxes, and café strings hang from a messenger cable with strain relief.',
+        a: 'NOAA puts the January low near 23°F, so a joint that isn’t sealed won’t last. Every piece of the install is chosen for that cold and wet. Every outdoor line here runs through GFCI protection, open-sky fixtures carry wet ratings, porch-roof ones carry damp ratings, splices close inside weatherproof boxes, and café strings hang from a messenger cable with strain relief.',
       },
     ],
   },

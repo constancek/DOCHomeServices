@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Goshen means two housing pictures. The small center along State Route 28 is old, with Census figures putting about a third of its houses at 1939 or earlier; heaters there sit in cellars with tired flue pipe and drain spigots. Across the wider township the median house dates to 1983, and those visits are a simple drain, anode pull and valve test. Mobile homes account for about 15% of township units, with heaters in snug compartments. Pricing gets settled first, and a tank not worth saving gets named as such.',
+    'Goshen means two housing pictures. The small center along State Route 28 is old, with Census figures putting about a third of its houses at 1939 or earlier, and heaters there sit in cellars with tired flue pipe and drain spigots. Across the wider township the median house dates to 1983, and those visits are a simple drain, anode pull and valve test. Mobile homes account for about 15% of township units, and their heaters sit in snug compartments that take more care to reach. Wherever the tank is, pricing gets settled first, and a tank not worth saving gets named as such.',
   commonIntro:
     'In the old center and the newer roads around the township, these hint that a heater in Goshen is due:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Goshen',
-        body: 'The main event is a drain-down. Whatever minerals your water brings sink to the tank floor, where they cake up, and the burner or elements have to push heat through that cake; rumbling and hot water that bows out early are the result. We rinse until the hose runs clean. Next the anode, a rod that takes the corrosion so the steel doesn’t, is pulled and judged; if it’s spent, there’s a quote. We trip the relief valve to confirm it opens and inspect where it discharges. Gas heaters get burner, pilot, flue and gas fitting checks; electric heaters, elements and thermostats. No repair starts until you say so.',
+        body: 'The main event is a drain-down. Whatever minerals your water brings sink to the tank floor, where they cake up, and the burner or elements have to push heat through that cake, which is what causes rumbling and hot water that bows out early. We rinse until the hose runs clean. Next the anode, a rod that takes the corrosion so the steel doesn’t, is pulled and judged, and if it’s spent, there’s a quote. We trip the relief valve to confirm it opens and inspect where it discharges. On gas heaters we check the burner, pilot, flue and gas fitting, and on electric heaters the elements and thermostats. No repair starts until you say so.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book us when a heater still works but has never been emptied, when you’ve bought a property with no service record, or when rumbling has just begun. A landlord holding a couple of rentals in the township can put them on one trip. Don’t book us for a tank already leaking from its steel; replacement is the fix, and draining won’t change it. Rusty hot water or a heater clearly near retirement gets our honest advice to save the fee toward a new one. Owners who are handy can open the drain and let a little out between visits. Once a year is what we suggest.',
+        body: 'Book us when a heater still works but has never been emptied, when you’ve bought a property with no service record, or when rumbling has just begun, and a landlord holding a couple of rentals in the township can put them on one trip. A tank already leaking from its steel is a different story, because replacement is the fix and draining won’t change it, and rusty hot water or a heater clearly near retirement gets our honest advice to save the fee toward a new one. Once a year is what we suggest, and owners who are handy can open the drain and let a little out between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Goshen',
-        body: 'Storage tanks, the norm in houses and mobile homes here, get drained and an anode inspection. Tankless heaters are descaled, which means pushing a cleaning solution through the heat exchanger, and the inlet filter is cleared. Electric models get element and thermostat testing; gas models, burner and venting checks. Swapping to tankless is something to weigh only when a tank is due for replacement.',
+        body: 'Storage tanks, the norm in houses and mobile homes here, get drained and their anode inspected. Tankless heaters are descaled instead, which means pushing a cleaning solution through the heat exchanger, and their inlet filter is cleared. Fuel changes the rest of the visit: electric models get element and thermostat testing, while gas models get burner and venting checks. If you’re thinking about swapping to tankless, that’s worth weighing only when a tank is due for replacement anyway.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Cellar tanks in the old center, garage tanks in newer houses and compartment heaters in mobile homes all come up in Goshen. Licensed, insured and background checked technicians, with the flat rate agreed first.',
+      'Cellar tanks in the old center, garage tanks in newer houses and compartment heaters in mobile homes all come up in Goshen. Whichever one you have, our technicians are licensed, insured and background checked, and the flat rate is agreed first.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Goshen?',
-        a: 'One flat rate, quoted before work. The heater type, gas or electric, and access set it. Working through a small outdoor compartment on a manufactured home or down a steep cellar stair takes longer than an open garage. No overtime fees at any time, weekends included.',
+        a: 'You get one flat rate, quoted before work, set by the heater type, gas or electric, and how easy it is to reach. Working through a small outdoor compartment on a manufactured home or down a steep cellar stair takes longer than an open garage, so access can move the price. There are no overtime fees at any time, weekends included.',
       },
       {
         q: 'How often should a water heater in Goshen be serviced?',

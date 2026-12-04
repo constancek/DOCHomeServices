@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Detached houses make up 85.3% of homes in Cleves, by Census figures, so most of our tank swaps here are one family, one heater, one basement or garage. Another figure matters more: 26.0% date from 1939 or earlier. In those, the old heater tends to share a cramped corner with an old chimney flue and a gate valve that seized long ago, and we budget for both. Houses from the 1980s on go quicker. A bad thermocouple or relief valve gets fixed, not replaced, and we’ll say which you have.',
   emergencyParagraph:
-    'If the tank drips, turn the cold-water handle above it, then kill the gas valve or breaker. A gas odor means walking out, lights untouched, no relighting, and phoning the gas company from outside. A carbon monoxide alarm empties the house first. Infants, older relatives and anyone ill can’t wait, so most new tanks go in same day, weekends included.',
+    'If the tank drips, turn the cold-water handle above it to stop the refill, then kill the gas valve or breaker. A gas odor changes the order: walk out with the lights untouched, don’t relight anything, and phone the gas company from outside. A carbon monoxide alarm means emptying the house before anything else. Infants, older relatives and anyone ill can’t wait long without hot water, so most new tanks go in same day, weekends included.',
   commonIntro:
     'Around Cleves, the heater we pull out is usually either a basement tank in a pre-war house or the first one fitted to a 1970s or 1980s build. What gives it away:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Cleves',
-        body: 'Forget the number on the old label. We ask how many of you get ready at the same time and how many bathrooms are in use, then size from there. Fuel follows the house: by Census figures, homes in Cleves split close to evenly between gas and electric heat, so we confirm what feeds the current heater before pricing. Gas installs get the flue and supply pipe inspected. Tankless suits a few houses here. We pull the permit where one is needed and cart the old tank off.',
+        body: 'Forget the number on the old label. We ask how many of you get ready at the same time and how many bathrooms are in use, then size from there. Fuel follows the house: by Census figures, homes in Cleves split close to evenly between gas and electric heat, so we confirm what feeds the current heater before pricing, and gas installs get the flue and supply pipe inspected. Tankless suits a few houses here, and we’ll say so if yours is one. We pull the permit where one is needed and cart the old tank off.',
       },
       {
         title: 'Financing a New Water Heater in Cleves',
-        body: 'Nobody plans for a dead tank, so we offer financing. You learn whether you’re approved right away, and settling the balance early carries no penalty. The flat-rate figure is agreed before any pipe is cut, which means a cold house in Cleves can get its new heater today. Owners of one or two rental houses in the village use it too.',
+        body: 'Nobody plans for a dead tank, which is why we offer financing on the replacement. You learn whether you’re approved right away, and settling the balance early carries no penalty. Because the flat-rate figure is agreed before any pipe is cut, a cold house in Cleves can get its new heater today rather than waiting on a budget. Owners of one or two rental houses in the village use the same financing when a tank fails.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Water Heater Installation',
     whyParagraph:
-      'We’ve hauled tanks up steep cellar stairs in Cleves and set new ones in garages of newer houses across the village. Licensed, insured, background-checked technicians, one agreed price, no overtime fees, and family owned since 1993.',
+      'We’ve hauled tanks up steep cellar stairs in Cleves and set new ones in garages of newer houses across the village. Our technicians are licensed, insured and background-checked, you agree one price with no overtime fees, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Cleves?',

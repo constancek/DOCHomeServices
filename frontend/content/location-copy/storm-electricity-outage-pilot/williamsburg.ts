@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'A storm that keeps one house dark in Williamsburg has nearly always broken something the owner pays to fix, and the older the house, the further the trouble tends to run. Census figures show more than a quarter of homes predate 1940, and about three in four stand on their own lot. Plenty still have a pipe up through the shingles, their first service cable and a cramped breaker box, so one ripped connection exposes two more. We take pictures first and settle the price with you before starting.',
   emergencyParagraph:
-    'Once the service is ripped loose in Williamsburg, the furnace or air conditioner quits and the sump pump goes quiet, maybe in the rain. A wire on the ground goes to 911 and the utility before it comes to us. Clermont County phones pile up the next morning, yet we still reach most people that day, weekends included.',
+    'Once the service is ripped loose in Williamsburg, the furnace or air conditioner quits and the sump pump goes quiet, maybe while it’s still raining. If a wire is on the ground, it goes to 911 and the utility first, and only then to us. Clermont County phones pile up the next morning, yet we still reach most people that day, weekends included.',
   commonIntro:
     'Between the village blocks near the East Fork and the newer streets beyond, storm work here tends to land in four places:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'Who books the storm repair when I rent a house in Williamsburg?',
-      a: 'Your landlord does. Ohio’s landlord statute, ORC 5321.04, makes owners responsible for keeping wiring they furnished in good and safe working order. Write to yours, add a couple of photos from the yard, and hang onto a copy. Leases are between the two of you; getting the lights back is our part.',
+      a: 'Your landlord does. Ohio’s landlord statute, ORC 5321.04, makes owners responsible for keeping wiring they furnished in good and safe working order, so storm damage to that wiring is theirs to arrange. Write to yours, add a couple of photos from the yard, and hang onto a copy in case questions come up later. The lease is between the two of you and we stay out of it; once the repair is booked, getting the lights back is our part.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Williamsburg',
-        body: 'Out in the yard in Williamsburg, a wire tangled in fallen limbs might still be carrying current, so give it the distance you’d give a live one. Bring the youngsters and the dog in, and leave the branches piled on it. 911 and the utility answer for downed lines, ahead of any electrician. A portable generator runs outside, well clear of windows and doors, with the freezer and lamps corded straight to it. Joined to a wall outlet or the breaker box without a transfer switch, it backfeeds the line and endangers the crew. If the main trips twice, let it be. Call in meter damage before cleanup.',
+        body: 'Out in the yard in Williamsburg, a wire tangled in fallen limbs might still be carrying current, so give it the distance you’d give a live one. Bring the youngsters and the dog in, and leave the branches piled on it, because 911 and the utility answer for downed lines, ahead of any electrician. If you run a portable generator, keep it outside, well clear of windows and doors, with the freezer and lamps corded straight to it. Joined to a wall outlet or the breaker box without a transfer switch, it backfeeds the line and endangers the crew. Inside, if the main trips twice, let it be, and call in meter damage before cleanup starts.',
       },
       {
         title: 'Surge Damage After a Storm in Williamsburg',
@@ -50,7 +50,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'What should I give my insurer after storm damage in Williamsburg?',
-        a: 'Your insurance company will ask how the mast or meter looked right after the storm, so photographs taken before repair matter, along with an invoice spelling out parts and labour. Whatever failed on your side of the meter is your own policy’s claim; the utility isn’t involved. We take those photos first. Financing is open to qualifying homeowners.',
+        a: 'Your insurance company will ask how the mast or meter looked right after the storm, so photographs taken before repair matter, along with an invoice spelling out parts and labor. Because whatever failed on your side of the meter is your own policy’s claim and the utility isn’t involved, we take those photos first, before anything is touched. Financing is open to qualifying homeowners.',
       },
       {
         q: 'How fast can an electrician get to Williamsburg after a big storm?',

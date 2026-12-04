@@ -29,11 +29,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Harrison, and When a Repair Will Do',
-        body: 'A house from 2005 doesn’t automatically need a brand-new air conditioner. If one part has quit on a healthy system, such as a capacitor, contactor or fan motor, or a fitting has a slow leak, we repair it and price it honestly. Compressor failure, a corroded coil leaking refrigerant, the same unit breaking again and again, or parts no longer in production push toward replacement, as does an upstairs that never cools. Some owners in Harrison would rather replace in spring than risk July, and for a heat pump that also protects next winter. You see both quotes.',
+        body: 'A house from 2005 doesn’t automatically need a brand-new air conditioner. If one part has quit on a healthy system, such as a capacitor, contactor or fan motor, or a fitting has a slow leak, we repair it and price it honestly. Compressor failure, a corroded coil leaking refrigerant, the same unit breaking again and again, or parts no longer in production push toward replacement, as does an upstairs that never cools. Some owners in Harrison would rather replace in spring than risk July, and for a heat pump that also protects next winter. Whichever way your system leans, you see both quotes.',
       },
       {
         title: 'Choosing the Right New AC in Harrison',
-        body: 'Capacity is set by the house’s own heat gain on a Cincinnati summer afternoon rather than the old unit’s nameplate. A unit that’s too large switches off before it wrings out the humidity. In all-electric houses, a heat pump matched to the indoor air handler is the natural replacement; in gas homes, a condenser is paired with the coil and furnace. We check the ducts for leaks and, after a flood, the pad and wiring as well. Older houses without ductwork can go ductless. The old equipment is hauled off with its refrigerant recovered.',
+        body: 'Capacity is set by the house’s own heat gain on a Cincinnati summer afternoon rather than the old unit’s nameplate, because a unit that’s too large switches off before it wrings out the humidity. The type of system follows the fuel. In all-electric houses, a heat pump matched to the indoor air handler is the natural replacement; in gas homes, a condenser is paired with the coil and furnace, and older houses without ductwork can go ductless. Where there are ducts, we check them for leaks, and after a flood we check the pad and wiring as well. The old equipment is hauled off with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Harrison',

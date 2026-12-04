@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Wyoming is a city of owner-occupied detached houses. Census figures put the median at 1954, with the 1950s the busiest decade and about a quarter from 1939 or earlier. Post-war panels are often crowded with circuits, and some of the oldest houses keep a small original service. Gas heats nearly every home, leaving more capacity than electric heat would. Our first visit covers the panel and the load math, and if the Level 1 cord is enough, you’ll hear that. No wire gets pulled until the price is fixed.',
+    'Wyoming is a city of owner-occupied detached houses. Census figures put the median at 1954, with the 1950s the busiest decade and about a quarter from 1939 or earlier. Post-war panels are often crowded with circuits, and some of the oldest houses keep a small original service, though gas heats nearly every home, which leaves more capacity than electric heat would. With that mix, our first visit covers the panel and the load math, and if the Level 1 cord is enough, you’ll hear that. No wire gets pulled until the price is fixed.',
   commonIntro:
     'From the Village Historic District to the Wyoming Hills, owners in Wyoming tend to call for one of these reasons.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Wyoming',
-        body: 'Plenty of drivers in Wyoming can keep their money. When the week is mostly short errands and the car spends the night by a sound outlet, the trunk cord on 120 volts often keeps pace, slow as it is at only a few miles of range an hour. We’ll say which camp you fall into. Longer commutes or a pair of EVs usually point to Level 2 on its own 240-volt circuit. Before booking, find out which rooms go dark when that outlet’s breaker is off. In houses this age, retire any extension cord from charging duty, along with any outlet that feels loose or warm.',
+        body: 'Plenty of drivers in Wyoming can keep their money. When the week is mostly short errands and the car spends the night by a sound outlet, the trunk cord on 120 volts often keeps pace, slow as it is at only a few miles of range an hour, and we’ll say which camp you fall into. Longer commutes or a pair of EVs usually point to Level 2 on its own 240-volt circuit. If you plan to stay on the cord, find out before booking which rooms go dark when that outlet’s breaker is off, because a circuit shared with other rooms is a poor match for hours of charging. In houses this age, retire any extension cord from charging duty, along with any outlet that feels loose or warm.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Wyoming',
@@ -44,7 +44,7 @@ export const wyoming: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of an EV charger installation in Wyoming?',
-        a: 'Three variables set it. They are the charger you pick, the length of wire from the panel to the car’s spot, and whether an older panel needs work first. After the panel check we quote one flat rate, and in the historic district we confirm placement with the city before it’s final. Financing is available.',
+        a: 'The price rests on three variables, the charger you pick, the length of wire from the panel to the car’s spot, and whether an older panel needs work first. After the panel check we quote one flat rate, and in the historic district we confirm placement with the city before it’s final. Financing is available on that figure.',
       },
       {
         q: 'How long does installing an EV charger take in Wyoming?',

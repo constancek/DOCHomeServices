@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'In Newport, the LED complaint we hear most is a wall dimmer that buzzes the moment new bulbs go in. Census figures put the median house in the city at 1947, and close to half were built in 1939 or earlier, so parlours and hallways from East Row to Monmouth Street still carry incandescent dimmers and period fittings on aging wire. Slightly more than half the homes are rented. We look at what’s on the wall and behind it, then give you one price before work.',
+    'In Newport, the LED complaint we hear most is a wall dimmer that buzzes the moment new bulbs go in. Census figures put the median house in the city at 1947, and close to half were built in 1939 or earlier, so parlors and hallways from East Row to Monmouth Street still carry incandescent dimmers and period fittings on aging wire. Slightly more than half the homes are rented, and in owned and rented homes alike, we look at what’s on the wall and behind it, then give you one price before work.',
   commonIntro:
     'Victorian rowhouses, converted flats and a fair number of newer units sit side by side in Newport. The LED requests we see most often look like this:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Newport',
-        body: 'A semiconductor does the work in an LED, turning current into light without the white-hot filament an incandescent bulb needed. Far less power goes to heat, the lamps draw less and they last much longer, so fewer climbs toward a tall ceiling. For a home in Newport, we walk each room, suggest fixtures and placement, map the connections, install, check the brightness and make sure it all meets code. A gloomy front room might want recessed LED or a brighter pendant, and a galley kitchen might want strip light under the cabinets. When a light dies, a fresh bulb and a glance at the breaker come first.',
+        body: 'A semiconductor does the work in an LED, turning current into light without the white-hot filament an incandescent bulb needed. Far less power goes to heat, the lamps draw less and they last much longer, so fewer climbs toward a tall ceiling. For a home in Newport, we walk each room, suggest fixtures and placement, map the connections, install, check the brightness and make sure it all meets code. A gloomy front room might want recessed LED or a brighter pendant, and a galley kitchen might want strip light under the cabinets. If one of those lights later dies, a fresh bulb and a glance at the breaker come first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Newport',
@@ -35,7 +35,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Newport',
-        body: 'The colour of the light sets the mood of a room. Warm light around 2700K suits parlours, bedrooms and period fixtures, and it keeps old plaster and woodwork looking right. A kitchen or bathroom usually reads better at 3000K. In the kitchen, a high-CRI lamp keeps food from looking grey. A dimmer on the front room lets you go softer in the evening.',
+        body: 'The color of the light sets the mood of a room. Warm light around 2700K suits parlors, bedrooms and period fixtures, and it keeps old plaster and woodwork looking right. A kitchen or bathroom usually reads better a step cooler at 3000K, and in the kitchen a high-CRI lamp keeps food from looking gray. For the front room, a dimmer lets you go softer in the evening.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED installation cost in Newport?',
-        a: 'LED fixtures cost little, so you are mainly paying for the labour and wiring behind them, such as recessed housings in plaster, an under-cabinet feed, a new circuit or an old dimmer to retire. The flat rate comes before we start, set by fixture count, install difficulty and lighting type. Qualifying homeowners can use financing.',
+        a: 'LED fixtures cost little, so you are mainly paying for the labor and wiring behind them, such as recessed housings in plaster, an under-cabinet feed, a new circuit or an old dimmer to retire. The flat rate comes before we start, set by fixture count, install difficulty and lighting type. Qualifying homeowners can use financing.',
       },
       {
         q: 'Why do LED bulbs buzz on my old dimmer?',
@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'What colour temperature should each room in Newport get?',
-        a: 'Parlours, living rooms and bedrooms want warm light near 2700K, which is kind to old woodwork and plaster. A kitchen or bath sits well at 3000K, and high-CRI lamps keep kitchen colours true. Basements and garages can run cooler. Dimmers are worth it in rooms you use late.',
+        a: 'Parlors, living rooms and bedrooms want warm light near 2700K, which is kind to old woodwork and plaster. A kitchen or bath sits well at 3000K, with high-CRI lamps keeping kitchen colors true, while basements and garages can run cooler. In rooms you use late, dimmers are worth adding.',
       },
     ],
   },

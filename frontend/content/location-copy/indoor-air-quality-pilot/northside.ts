@@ -31,7 +31,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It makes sense when someone in the family wheezes or sneezes, the basement smells like wet cardboard, January air splits knuckles, a dog or cat sheds into every vent, or the dust is back as soon as it’s gone. It makes no sense when the filter is packed with lint, because a new one costs little and may end it. One muggy bedroom may only need a portable machine. A dripping pipe behind the mold gets repaired before anything else. A gas smell or a carbon monoxide alarm is an emergency, not our kind of visit. Swap filters when they look gray and run the bath fan through every shower.',
+        body: 'It makes sense when someone in the family wheezes or sneezes, the basement smells like wet cardboard, January air splits knuckles, a dog or cat sheds into every vent, or the dust is back as soon as it’s gone. It makes no sense when the filter is packed with lint, because a new one costs little and may end it, and one muggy bedroom may only need a portable machine. If mold is growing from a dripping pipe, that pipe gets repaired before anything else. A gas smell or a carbon monoxide alarm is an emergency, not our kind of visit. Day to day, swap filters when they look gray and run the bath fan through every shower.',
       },
       {
         title: 'Humidity and Filtration for Homes in Northside',
@@ -40,7 +40,7 @@ export const northside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Old-House Owners in Northside Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Whoever comes to your door is licensed and insured, and has cleared a background check and a drug screen like everyone we employ. Our family has run the company since 1993, and we test before we sell.',
+      'Whoever comes to your door is licensed and insured, and has cleared a background check and a drug screen like everyone we employ. Our family has run the company since 1993, and air quality work has always followed one habit here: we test the air before we sell anything.',
     sharedFaqs: [
       {
         q: 'How do you price indoor air quality work in Northside?',

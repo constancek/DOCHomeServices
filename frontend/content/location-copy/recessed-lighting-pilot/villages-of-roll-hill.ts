@@ -27,20 +27,20 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in the Villages of Roll Hill',
-        body: 'One center globe in a townhome kitchen leaves the counter where children do homework half in shade, and families plug in lamps to fill the gap. A good recessed layout solves that without glare. Stretch the gaps and stripes of shadow cross the floor; bunch the cans and a small room turns harsh. For each floor plan we study the ceiling, mark spots over the counter, the table and the stair landing, select a housing, then wire, mount and test every light. Management receives a fixture count per unit type with our reasoning. Before filing a ticket, residents can try a new bulb and the wall switch.',
+        body: 'One center globe in a townhome kitchen leaves the counter where children do homework half in shade, and families plug in lamps to fill the gap. A good recessed layout solves that without glare. Stretch the gaps and stripes of shadow cross the floor; bunch the cans and a small room turns harsh. For each floor plan we study the ceiling, mark spots over the counter, the table and the stair landing, select a housing, then wire, mount and test every light. Management receives a fixture count per unit type with our reasoning. For a single light that has gone out, residents can try a new bulb and the wall switch before filing a ticket.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in the Villages of Roll Hill',
-        body: 'Above a top-floor unit there may be attic space with insulation, and every can there must carry an IC rating. Between stacked garden apartments, the ceiling is a fire separation, so we use rated enclosures or skip that bay rather than weaken it. A run of new cans may need its own circuit from the unit panel; at the least, we tally the load already on it. Any wiring left from before the rebuild is protected. Empty units at turnover are simpler to work in than occupied ones. Inspection Bureau, Inc. (IBI) reviews and inspects the city electrical permit.',
+        body: 'Above a top-floor unit there may be attic space with insulation, and every can there must carry an IC rating. Between stacked garden apartments, the ceiling is a fire separation, so we use rated enclosures or skip that bay rather than weaken it. A run of new cans may need its own circuit from the unit panel, and at the least we tally the load already on it, while any wiring left from before the rebuild is protected. Timing helps too, since empty units at turnover are simpler to work in than occupied ones. Inspection Bureau, Inc. (IBI) reviews and inspects the city electrical permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in the Villages of Roll Hill',
-        body: 'For a property with hundreds of homes, LED cans mean far fewer burned-out-bulb tickets. Over a townhome counter they give kids clear light for homework and parents clear light for cooking. A wet-rated can over the tub shrugs off steam, and a row along a stairwell keeps every step visible with nothing for a ball to hit. They also trim the electric load building by building.',
+        body: 'For a property with hundreds of homes, LED cans mean far fewer burned-out-bulb tickets, and they trim the electric load building by building. Inside each townhome, cans over the counter give kids clear light for homework and parents clear light for cooking. A wet-rated can over the tub shrugs off steam, and a row along a stairwell keeps every step visible with nothing for a ball to hit.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Recessed Lighting',
     whyParagraph:
-      'We look above a sample ceiling in each building type and check the unit circuits before cutting. Licensed electricians lay out even light, wire to code, and the office signs off on a flat price first.',
+      'We look above a sample ceiling in each building type and check the unit circuits before cutting, so the layout fits what is really up there. Licensed electricians then lay out even light and wire to code, and the office signs off on a flat price first.',
     sharedFaqs: [
       {
         q: 'How does management get a price for recessed lights across many units?',

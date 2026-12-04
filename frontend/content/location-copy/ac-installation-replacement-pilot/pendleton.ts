@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is mostly old rowhouses, town homes and tenement buildings, plus a small batch of new construction since 2010 and almost nothing in between. Census figures put 80.4% of units at 1939 or earlier, so central air arrived long after the walls, through closets and chases, with the outdoor unit placed wherever the lot allowed. Some flats still have no ducts. Most households rent, and the building owner decides. Newer units are simple swaps. Every price is fixed first, and we’ll say if a repair is enough.',
+    'Pendleton is mostly old rowhouses, town homes and tenement buildings, plus a small batch of new construction since 2010 and almost nothing in between. Census figures put 80.4% of units at 1939 or earlier, so central air arrived long after the walls, through closets and chases, with the outdoor unit placed wherever the lot allowed, and some flats still have no ducts at all. The newer units are the opposite case, simple swaps of equipment that went in with the building. Most households rent, so the building owner decides. Every price is fixed first, and we’ll say if a repair is enough.',
   emergencyParagraph:
     'Without cooling, a flat turns dangerous for older residents, infants and anyone with a heart or lung condition, and the July normal high is 86F (National Weather Service). A burning smell, a breaker that re-trips, or water seeping through a ceiling means switch it off. Units we stock usually go in that day, weekends included; otherwise we explain the choices.',
   commonIntro:
@@ -14,7 +14,7 @@ export const pendleton: LocationServiceCopy = {
     },
     {
       q: 'Who pays to replace the AC in a rented apartment in Pendleton?',
-      a: 'The owner, as long as the air conditioner was part of the rental. Send the landlord a dated note describing the problem. Under ORC 5321.04, Ohio landlords must keep equipment they supply, cooling included, safe and running. We install air conditioners, not leases, and we’ll quote whoever owns the building.',
+      a: 'The owner, as long as the air conditioner was part of the rental. Under ORC 5321.04, Ohio landlords must keep equipment they supply, cooling included, safe and running, so a broken unit that came with the apartment is theirs to deal with. Send the landlord a dated note describing the problem, which gives you a record of when you reported it. We install air conditioners, not leases, and we’ll quote whoever owns the building.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Pendleton, and When a Repair Will Do',
-        body: 'The building may be old, yet many of the air conditioners inside are not, so the system is what we judge. A newer one with a failed capacitor, contactor or fan motor, or a minor leak at a joint, should be repaired, and we’ll tell the owner that. A seized compressor, a coil with a major leak, breakdown after breakdown, parts no longer available or a flat that stays hot after every fix point to replacing. Owners with several units tend to replace in spring rather than take July calls from tenants. Both options get priced.',
+        body: 'The building may be old, yet many of the air conditioners inside are not, so the system is what we judge. A newer one with a failed capacitor, contactor or fan motor, or a minor leak at a joint, should be repaired, and we’ll tell the owner that. A seized compressor, a coil with a major leak, breakdown after breakdown, parts no longer available or a flat that stays hot after every fix point to replacing. Owners with several units tend to replace in spring rather than take July calls from tenants, and whichever way an owner leans, both options get priced.',
       },
       {
         title: 'Choosing the Right New AC in Pendleton',
@@ -37,7 +37,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Pendleton',
-        body: 'Building owners and homeowners can pay for a new AC over time. Credit decisions are instant on approval, and settling early never adds a charge. You sign the flat-rate price before work, so tenants aren’t sweating through a heat wave while the money comes together. A landlord redoing cooling in several flats of one building can carry the whole job on a single approval.',
+        body: 'Building owners and homeowners can pay for a new AC over time, with credit decisions instant on approval and no charge for settling early. You sign the flat-rate price before work, so tenants aren’t sweating through a heat wave while the money comes together. A landlord redoing cooling in several flats of one building can carry the whole job on a single approval.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace an AC in Pendleton?',
-        a: 'We quote one flat figure before starting. Capacity for the space, the kind of system, any duct or wiring changes and, above all in stacked buildings, access set it; a fourth-floor flat is a different day from a ground-floor one. A first-ever install runs above a swap. You can pay over time.',
+        a: 'We quote one flat figure before starting, and several things set it: the capacity the space needs, the kind of system, any duct or wiring changes and, above all in stacked buildings, access, since a fourth-floor flat is a different day of work from a ground-floor one. A first-ever install runs above a swap because there is no existing equipment to build on. Either way, you can pay over time.',
       },
       {
         q: 'Is it worth repairing an older AC in a rowhouse?',
@@ -54,7 +54,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Can you replace the AC the same day in Pendleton?',
-        a: 'Often, when the matching equipment is on our shelves; a straightforward swap starts and finishes the same day. A first install with new ducts or a ductless system is a longer job. If something must be ordered, you learn that day when it lands and how we can help in the gap.',
+        a: 'Often, yes, when the matching equipment is on our shelves, because a straightforward swap starts and finishes the same day. A first install with new ducts or a ductless system is a longer job, since there is more to build than to swap. If something must be ordered, you learn that day when it lands and how we can help in the gap.',
       },
     ],
   },

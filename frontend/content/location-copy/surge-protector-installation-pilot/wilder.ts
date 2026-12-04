@@ -12,7 +12,7 @@ export const wilder: LocationServiceCopy = {
     },
     {
       q: 'Is it worth guarding a new heat pump in Wilder with a surge unit?',
-      a: 'It’s near the top of the list. The indoor control board and the outdoor unit both take wear from small, frequent spikes, and enough of them cut its service life short. A surge unit at the load center covers it and the rest of the home on the same circuits. Inspection and price come first.',
+      a: 'It’s near the top of the list. The indoor control board and the outdoor unit both take wear from small, frequent spikes, and enough of them cut its service life short. A surge unit at the load center covers the heat pump and the rest of the home on the same circuits, and we inspect the panel and give you the price before fitting it.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Wilder',
-        body: 'Lightning gets the credit for surge damage it rarely earns. Most spikes are small, from grid switching and from compressors and motors cycling, and they stack up over months and years. Because electric heat is so common in Wilder, the heat pump or electric furnace may carry the priciest circuit board in the home, right beside the condenser, the refrigerator and the modem. A surge unit at the load center shunts the excess to ground first. The heating and cooling gear stays shielded, electronics wear more slowly, fire risk from spikes falls, and a stormy evening is less nerve-racking.',
+        body: 'Lightning gets the credit for surge damage it rarely earns. Most spikes are small, coming from grid switching and from compressors and motors cycling, and they stack up over months and years until a circuit board gives out. That wear counts for more in Wilder, where electric heat is so common that the heat pump or electric furnace may carry the priciest circuit board in the home, right beside the condenser, the refrigerator and the modem. A surge unit at the load center shunts the excess to ground before it reaches any of them. With the heating and cooling gear shielded, electronics wear more slowly, fire risk from spikes falls, and a stormy evening is less nerve-racking.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Wilder',
-        body: 'Renters, and owners whose prized gear amounts to a TV and a computer, can often stop at quality outlet strips. We’d rather say so than sell a surge unit that isn’t needed. Once a heat pump or central air, a furnace, keypad-run appliances and a pile of networked equipment share the load center, the unit justifies itself, while strips stay on the delicate electronics. A couple of things are worth ruling out first. Frequent breaker trips or flicker may come from a loose lug or a load-center fault, and we check that before anything else. A strip that once took a hard hit may be worn out.',
+        body: 'Renters, and owners whose prized gear amounts to a TV and a computer, can often stop at quality outlet strips. We’d rather say so than sell a surge unit that isn’t needed. Once a heat pump or central air, a furnace, keypad-run appliances and a pile of networked equipment share the load center, the unit justifies itself, while strips stay on the delicate electronics. A couple of things are worth ruling out first. Frequent breaker trips or flicker may come from a loose lug or a load-center fault, and we check that before anything else. The strips you already own deserve a look too, since one that once took a hard hit may be worn out.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Wilder',
@@ -48,7 +48,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Does a surge unit at the load center cover my TV and computer as well?',
-        a: 'In part. It stops spikes entering through the electric service, which is where the events that ruin several appliances at once begin. A surge made inside by a motor on the same circuit meets less resistance, and coax or network lines are outside its reach. Strips at the desk fill that hole.',
+        a: 'In part. It stops spikes entering through the electric service, which is where the events that ruin several appliances at once begin. It does less against a surge made inside the house by a motor on the same circuit, and coax or network lines are outside its reach entirely, so strips at the desk fill that hole.',
       },
       {
         q: 'Can I wire a surge unit into my load center myself?',

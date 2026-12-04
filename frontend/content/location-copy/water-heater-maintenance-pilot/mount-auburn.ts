@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for a tank that still heats but nobody has ever emptied, for one of the hill’s old houses bought with no service history handed over, or for a burner that has started to knock. Landlords with a heater per unit spare themselves surprise calls by doing the lot together each year. Don’t bother if water already seeps from the shell; draining can’t mend steel, and a replacement is due. Don’t bother either if the hot water comes out orange and the tank has clearly had its day. That money belongs to the next heater. Once a year suits a healthy one.',
+        body: 'Book one for a tank that still heats but nobody has ever emptied, for one of the hill’s old houses bought with no service history handed over, or for a burner that has started to knock. Landlords with a heater per unit spare themselves surprise calls by doing the lot together each year. Don’t bother if water already seeps from the shell, because draining can’t mend steel and a replacement is due. Don’t bother either if the hot water comes out orange and the tank has clearly had its day, since that money belongs to the next heater. For a healthy one, once a year suits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mount Auburn',
-        body: 'Tanks get the drain-out and an anode verdict. Tankless heaters build scale inside rather than settling silt, so they get descaled: a pump circulates descaler round the heat exchanger for a while, and the little mesh where cold water enters is rinsed. Gas service is widespread in Mount Auburn, so burners and vents get checked; electric units have elements and thermostats metered. Tankless is available if you want it, never required.',
+        body: 'Tanks get the drain-out and an anode verdict. Tankless heaters build scale inside rather than settling silt, so they get descaled: a pump circulates descaler round the heat exchanger for a while, and the little mesh where cold water enters is rinsed. Gas service is widespread in Mount Auburn, so burners and vents get checked; electric units have elements and thermostats metered. If you’re weighing a switch from one type to the other, tankless is available if you want it, never required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const mountAuburn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Mount Auburn?',
-        a: 'A flat amount, named before we start. It moves with the heater type, tank or tankless, its fuel, and the climb to reach it: hauling hoses down a narrow cellar stair in Mount Auburn takes longer than opening a hall closet. Worn parts are quoted one by one, and you pick.',
+        a: 'You pay a flat amount, and we name it before we start. The figure moves with the heater type, tank or tankless, with its fuel, and with the climb to reach it, since hauling hoses down a narrow cellar stair in Mount Auburn takes longer than opening a hall closet. If the tune-up turns up worn parts, each one is quoted separately and you pick which to replace.',
       },
       {
         q: 'How often should a water heater get maintenance?',

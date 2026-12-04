@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Elsmere AC calls split about evenly between heat pumps and gas-furnace systems, since Census figures show 49.2% of homes heating with electricity. That changes the job: a heat pump cools and heats, so a failure here can cost you winter heat too. The houses run from prewar to new builds, and the city has 344 mobile homes, whose packaged units and floor ducts need their own checks. We find what failed and quote it before starting.',
+    'AC calls in Elsmere split about evenly between heat pumps and gas-furnace systems, since Census figures show 49.2% of homes heating with electricity. That changes the job, because a heat pump cools and heats, so a failure here can cost you winter heat too. The houses run from prewar to new builds, and the city also has 344 mobile homes, whose packaged units and floor ducts need their own checks. Whatever the setup, we find what failed and quote it before starting.',
   emergencyParagraph:
-    'A mobile home with dead cooling turns hot within hours, and Elsmere has plenty of them, so check on older neighbors who live in one. National Weather Service figures for Cincinnati show around 21 days a year hitting 90 or above. Most Elsmere heat pump and central air repairs get done the day you call, weekends no exception.',
+    'A mobile home with dead cooling turns hot within hours, and Elsmere has plenty of them, so check on older neighbors who live in one. Those hours add up fast in summer, since National Weather Service figures for Cincinnati show around 21 days a year hitting 90 or above. Most heat pump and central air repairs in Elsmere get done the day you call, weekends no exception.',
   commonIntro:
     'Elsmere mixes 1960s and 1970s houses with newer builds and a good number of mobile homes, and nearly half of homes heat with electricity. The repairs we see most:',
   localFaqs: [
@@ -29,28 +29,28 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Elsmere no-cooling problems end with a new filter or a thermostat moved from heat back to cool. Try both, and flip a tripped breaker back on one time. In a mobile home, feel each register; one blowing weak while the rest are strong often means a loose duct underneath, and that is a repair. If every room cools again, there’s no need to book. Call us if the breaker won’t hold, or if frost builds on the copper lines outside. You see what we found, hear a fixed price, and decide before any repair. Afterward we show you the colder air coming out of a vent.',
+        body: 'Plenty of Elsmere no-cooling problems end with a new filter or a thermostat moved from heat back to cool, so try both first, and flip a tripped breaker back on one time. In a mobile home, also feel each register; one blowing weak while the rest are strong often means a loose duct underneath, and that is a repair rather than a reset. If every room cools again after those checks, there’s no need to book. Call us if the breaker won’t hold, or if frost builds on the copper lines outside, since both point to a fault inside the system. Before any repair you see what we found, hear a fixed price and decide, and once the work is done we show you the colder air coming out of a vent.',
       },
       {
         title: 'Repair or Replace Your AC in Elsmere?',
-        body: 'The condenser’s nameplate tells you more than the house does. A 1970 Elsmere house has almost certainly had its air conditioner swapped already, and one built after 2000 may still be on its first. Equipment that’s healthy apart from one failed part deserves the repair. A worn compressor, or refrigerant that escapes again after a leak fix, usually tips it toward replacement, and with a heat pump you’re choosing your winter heat too. Kentucky requires a permit for the swap, issued in Elsmere by Planning and Development Services of Kenton County; we file it. Bigger electric bills often signal a unit that’s low on refrigerant and running longer.',
+        body: 'The condenser’s nameplate tells you more than the house does. A 1970 house in Elsmere has almost certainly had its air conditioner swapped already, and one built after 2000 may still be on its first. Equipment that’s healthy apart from one failed part deserves the repair. Bigger electric bills often signal a unit that’s low on refrigerant and running longer, and if refrigerant escapes again after a leak fix, or the compressor is worn, the math usually tips toward replacement; with a heat pump you’re choosing your winter heat too. Kentucky requires a permit for the swap, issued in Elsmere by Planning and Development Services of Kenton County, and we file it for you.',
       },
     ],
     whyTitle: 'Why Elsmere Homeowners Call Us',
     whyParagraph:
-      'Elsmere owners get the same plain answer whether the unit sits beside a 1950s house or a mobile home. Licensed, insured technicians do the repair, backed by a simple promise: if it doesn’t hold, you pay nothing.',
+      'Owners in Elsmere get the same plain answer whether the unit sits beside a 1950s house or a mobile home. The repair is done by licensed, insured technicians and backed by a simple promise: if it doesn’t hold, you pay nothing.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Elsmere?',
-        a: 'Finding the fault comes before any number. Swapping a capacitor on an Elsmere heat pump is quick work, and a compressor on an older condenser is a much bigger job. You get one fixed figure and decide yes or no before we begin. Night and weekend visits are billed exactly like weekday ones.',
+        a: 'Finding the fault comes before any number. Swapping a capacitor on a heat pump in Elsmere is quick work, and a compressor on an older condenser is a much bigger job. You get one fixed figure and decide yes or no before we begin. Night and weekend visits are billed exactly like weekday ones.',
       },
       {
         q: 'Should I repair or replace an older AC in Elsmere?',
-        a: 'Repair it when a single component failed on a system that otherwise checks out. Replace it once the compressor is wearing out or the coil leaks over and over. Many Elsmere owners are really deciding about a heat pump, so think about winter too: the unit you keep is also the one heating the house in January.',
+        a: 'Repair it when a single component failed on a system that otherwise checks out. Replace it once the compressor is wearing out or the coil leaks over and over. Many owners in Elsmere are really deciding about a heat pump, so think about winter too: the unit you keep is also the one heating the house in January.',
       },
       {
         q: 'Why is my Elsmere AC blowing warm air?',
-        a: 'Before calling, confirm cool mode on the thermostat, a filter you can see light through, and a breaker in the on position. Heat pumps add one more cause: a reversing valve that sticks on heating sends warm air in July. A stalled outdoor fan, or warm vents while it spins, means testing parts and refrigerant, which is our work.',
+        a: 'Usually one of a few causes, and three are worth checking before you call: the thermostat set to cool, a filter you can see light through, and the breaker in the on position. Heat pumps add one more, since a reversing valve stuck on heating sends warm air in July. If the outdoor fan has stalled, or the vents blow warm while it spins, the fault lies in parts or refrigerant, and testing those is our work.',
       },
     ],
   },

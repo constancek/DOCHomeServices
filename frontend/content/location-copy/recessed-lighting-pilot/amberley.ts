@@ -27,15 +27,15 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Amberley',
-        body: 'Living rooms built after the war assumed lamps, and plenty of them here never got an overhead light, while the kitchens got one fixture in the middle that puts the cook in shadow. If a light that was fine looks weak, try a new bulb, flip the switch, peek at the breaker, and read the dimmer for an LED rating. Otherwise we study the room and the attic above, then aim cans at the sofa, the counters and the routes between doorways. Spread too thin, the floor gets dark islands; packed in, it looks like a showroom. We suggest a count, choose housings, wire, install and test.',
+        body: 'Living rooms built after the war assumed lamps, and plenty of them here never got an overhead light, while the kitchens got one fixture in the middle that puts the cook in shadow. When a light that used to be fine looks weak, though, try a new bulb, flip the switch, peek at the breaker, and read the dimmer for an LED rating before planning anything bigger. Otherwise we study the room and the attic above, then aim cans at the sofa, the counters and the routes between doorways. Spacing takes judgment, since cans spread too thin leave dark islands on the floor, while packed in, they look like a showroom. We suggest a count, choose housings, wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Amberley',
-        body: 'Having an attic over the main floor gives us elbow room, but that attic is normally stuffed with insulation, so we use IC-rated housings made to sit right in it. Older cable gets left alone while new runs go in. A fresh circuit is common; if not, we add up what the existing one carries before tapping it. Opened ceilings in a remodel wire up fast, finished ones need careful holes and fishing from above. A garage ceiling under a bedroom may be fire-rated, and we plan that before touching it. We handle any permit the job needs.',
+        body: 'Having an attic over the main floor gives us elbow room, but that attic is normally stuffed with insulation, so we use IC-rated housings made to sit right in it. Older cable gets left alone while new runs go in for the lights. A fresh circuit is common; when we don’t add one, we total what the existing circuit carries before tapping it. How quickly it goes depends on the ceiling: opened ceilings in a remodel wire up fast, while finished ones need careful holes and fishing from above. A garage ceiling under a bedroom may be fire-rated, and we plan around that before cutting into it. We handle any permit the job needs.',
       },
       {
         title: 'LED Recessed Lighting by Room in Amberley',
-        body: 'Mid-century kitchens get an even spread of LED light across the counters in place of one hot spot over the sink. A living room that always ran on lamps gains dimmable overhead light for evenings. A tub gets a damp-location trim above it. Accent cans can wash a bookcase or the brick around a fireplace. With LEDs, bulb changes become rare, and the ceiling reads cleaner than it did under a globe.',
+        body: 'Mid-century kitchens get an even spread of LED light across the counters in place of one hot spot over the sink, and a living room that always ran on lamps gains dimmable overhead light for evenings. Over a tub, a damp-location trim keeps the fixture safe from shower steam, while accent cans can wash a bookcase or the brick around a fireplace. With LEDs, bulb changes become rare, and the ceiling reads cleaner than it did under a globe.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Recessed Lighting',

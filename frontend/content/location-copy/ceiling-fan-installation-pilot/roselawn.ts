@@ -8,11 +8,11 @@ export const roselawn: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I get a fan installed in the apartment I rent in Roselawn?',
-      a: 'Your landlord has to say yes, and then the owner or property manager schedules us. Under Ohio’s ORC 5321.04 (A)(4), whatever electrical fixtures a landlord supplies, a fan they put in among them, must stay in good and safe working order. Fans are our trade, leases aren’t. Changing a remote battery is still yours to do.',
+      a: 'Yes, once your landlord says yes, and then the owner or property manager schedules us. Under Ohio’s ORC 5321.04 (A)(4), whatever electrical fixtures a landlord supplies, including a fan they put in, must stay in good and safe working order, which is why the decision is theirs. Fans are our trade, leases aren’t, though changing a remote battery is still yours to do.',
     },
     {
       q: 'Do you handle fans for a whole four-unit building in Roselawn?',
-      a: 'We do. Each flat gets its own box check, because after decades of tenants and patch jobs, no two ceilings in a building are sure to match. You get a separate price for each unit. Where a permit applies, we take care of it, and in the City of Cincinnati electrical work is inspected by Inspection Bureau, Inc.',
+      a: 'We do. Each flat gets its own box check, because after decades of tenants and patch jobs no two ceilings in a building are sure to match, and for the same reason you get a separate price for each unit. Where a permit applies we take care of it, and in the City of Cincinnati the electrical work is then inspected by Inspection Bureau, Inc.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Roselawn',
-        body: 'Ceilings in these buildings are mostly standard height, which makes a flush mount the usual answer for bedrooms, keeping blades well away from a bunk or a tall wardrobe. Where a living room flows into a dining area, go for a broader blade sweep so both ends get air. Many flats have just one overhead fixture in each room, so a fan with its own light is the practical pick. A house with a vaulted family room needs a down rod. For a stuffy top-floor unit the stronger airflow rating earns its keep, and porches get weather-rated fans only.',
+        body: 'Ceilings in these buildings are mostly standard height, which makes a flush mount the usual answer for bedrooms, keeping blades well away from a bunk or a tall wardrobe. Where a living room flows into a dining area, go for a broader blade sweep so both ends get air. Many flats have just one overhead fixture in each room, so a fan with its own light is the practical pick, since it takes that fixture’s place without leaving the room dark. Houses bring other needs, and a vaulted family room calls for a down rod. For a stuffy top-floor unit the stronger airflow rating earns its keep, and porches get weather-rated fans only.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Roselawn',
@@ -40,7 +40,7 @@ export const roselawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Roselawn Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians look inside each box and at its wiring first. If a rebalance is all the fan needs, you hear that. A new one is fixed to framing, wired to code and balanced, for a price agreed first.',
+      'Licensed electricians look inside each box and at its wiring first, and if a rebalance is all the fan needs, you hear that. A new one is fixed to framing, wired to code and balanced, for a price agreed first.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan installation in Roselawn?',

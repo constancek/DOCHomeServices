@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'St. Bernard has a median build year of 1955, by Census figures, and 17.6% of its homes are in two-family buildings. In those doubles each floor may run its own head, with two condensers crowded into a narrow side yard or hung from wall brackets, while the single houses tend to have one head in a back room or an attic. With 36.1% of households renting, the owner usually makes the call. We pin down the fault and agree the price before any repair begins.',
   emergencyParagraph:
-    'In St. Bernard, upstairs flats in the doubles trap heat once a head stops, and the National Weather Service puts the July normal high at 86F. That’s hardest on grandparents, newborns and people with asthma. When water drips into the flat beneath, flip that head’s breaker off. Most calls get a same-day visit, weekends too.',
+    'In St. Bernard, upstairs flats in the doubles trap heat once a head stops, and the National Weather Service puts the July normal high at 86F, which is hardest on grandparents, newborns and people with asthma. When water drips into the flat beneath, flip that head’s breaker off and call. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'Doubles and older single homes account for most ductless calls in St. Bernard. These four come up more than the rest.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'Can I run a mini-split after Mill Creek flooding in St. Bernard?',
-      a: 'Hold off if water reached the condenser or its disconnect. Parts of St. Bernard sit on low Mill Creek floodplain, and wet wiring or a soaked fan motor can fail badly once powered. Keep the breaker off until we’ve checked it. FEMA’s maps show whether your address is in a flood zone.',
+      a: 'Hold off if water reached the condenser or its disconnect. Parts of St. Bernard sit on low Mill Creek floodplain, and wet wiring or a soaked fan motor can fail badly once powered, so keep the breaker off until we’ve checked it. If you are unsure how exposed your street is, FEMA’s maps show whether your address is in a flood zone.',
     },
   ],
   overrides: {
@@ -46,7 +46,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'Is it better to repair or replace my mini-split in St. Bernard?',
-        a: 'Repair it when a single part has failed on a system that isn’t old. Replace it when the compressor or coil goes, or the same faults keep returning. A house from the 1950s tells you nothing about a head added later. We price both choices.',
+        a: 'Repair it when a single part has failed on a system that isn’t old. Replace it when the compressor or coil goes, or the same faults keep returning. Judge by the age of the mini-split rather than the house, because a house from the 1950s tells you nothing about a head added later. We price both choices so you can weigh them side by side.',
       },
       {
         q: 'In St. Bernard, what makes a mini-split drip water or blow warm air?',

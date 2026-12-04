@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Across the river from downtown Cincinnati, holiday lighting in Covington often means a tall, narrow front on an old house pressed close to its neighbors. Many homes here went up before the Second World War, and the rowhouses tend to have steep roofs, tall windows and stoops right off the sidewalk. Close to half of households rent, so a landlord often decides, and the shops of MainStrasse Village suit a display too. We walk the building, check the outlets and circuits, and quote the design before anyone climbs.',
+    'Across the river from downtown Cincinnati, holiday lighting in Covington often means a tall, narrow front on an old house pressed close to its neighbors. Many homes here went up before the Second World War, and the rowhouses tend to have steep roofs, tall windows and stoops right off the sidewalk. Close to half of households rent, so a landlord often decides, and beyond the houses, the shops of MainStrasse Village suit a display too. We walk the building, check the outlets and circuits, and quote the design before anyone climbs.',
   commonIntro:
     'Tall fronts and tight sidewalks shape most holiday jobs in this river city. These are the reasons we hear.',
   localFaqs: [
@@ -27,20 +27,20 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Covington',
-        body: 'Old fronts in Covington run tall and narrow, so a display climbs rather than spreads. We outline the roofline and cornice, frame tall windows and the doorway, and hang a wreath and garland at the entry. Stoop railings and a little front tree can join in. Along a row, neighbors may match spacing and color. Crisp white or color is yours to pick, as is the focal point. Lines stay level and gaps even, and we hang commercial-grade sets because cheap strands tend to quit before New Year.',
+        body: 'Old fronts in Covington run tall and narrow, so a display climbs rather than spreads. We outline the roofline and cornice, frame tall windows and the doorway, and hang a wreath and garland at the entry, and stoop railings and a little front tree can join in. Along a row, neighbors may match spacing and color with each other. Crisp white or color is yours to pick, as is the focal point. Lines stay level and gaps even, and we hang commercial-grade sets because cheap strands tend to quit before New Year.',
       },
       {
         title: 'Safe Holiday Light Installation in Covington',
-        body: 'Height is the whole puzzle on a rowhouse in Covington, and a narrow sidewalk leaves scant room to foot a ladder without blocking passersby. Our crew does the climbing, so your household stays indoors with the cocoa. We visit, quote and agree the design, then hang it, and a single day handles most homes. Clips grip tight enough for winter storms. The National Weather Service pegs the usual first freeze close to October 25, and iced roofs end climbing, so get your name down early, because our calendar fills from November.',
+        body: 'Height is the whole puzzle on a rowhouse in Covington, and a narrow sidewalk leaves scant room to foot a ladder without blocking passersby. Our crew does the climbing, so your household stays indoors with the cocoa. We visit, quote and agree the design, then hang it, and a single day handles most homes, with clips that grip tight enough for winter storms. Timing matters because iced roofs end climbing, and the National Weather Service pegs the usual first freeze close to October 25, so get your name down early, since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Covington',
-        body: 'An older rowhouse may have no outdoor receptacle near the stoop, so we route the draw across whatever circuits exist, fit GFCI on every outdoor run and use connectors rated for wet weather. If the GFCI clicks off, reset it and peek at the breaker. Unplug a set the moment its plug runs warm. We keep the front glowing through the season, and the takedown lands on the calendar when you first call.',
+        body: 'An older rowhouse may have no outdoor receptacle near the stoop, so we route the draw across whatever circuits exist, fit GFCI on every outdoor run and use connectors rated for wet weather. Should the GFCI click off, reset it and peek at the breaker, and unplug a set the moment its plug runs warm. We keep the front glowing through the season, and the takedown lands on the calendar when you first call.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Holiday Lighting',
     whyParagraph:
-      'Licensed and insured, our crews know tall, narrow fronts, anchor commercial-grade sets that won’t sag over the stoop and split the draw between circuits so nothing trips. You agree the flat price first, with January removal in the plan.',
+      'Our crews are licensed and insured, and they know tall, narrow fronts: they anchor commercial-grade sets that won’t sag over the stoop and split the draw between circuits so nothing trips. You agree the flat price first, and January removal is part of that plan from the start.',
     sharedFaqs: [
       {
         q: 'What sets the cost of holiday lighting on a rowhouse in Covington?',

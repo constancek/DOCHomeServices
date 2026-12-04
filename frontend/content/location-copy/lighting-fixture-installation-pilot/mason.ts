@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Mason',
-        body: 'Around Mason, most houses came with brass vanity strips and frosted builder domes, and those date a room fast. If one quits, try another bulb, flick its switch, look for a tripped breaker, and check that your dimmer is rated for LED. Taking the old piece down lets us see the box, the screws holding it, those conductors and whether a ground is attached. We correct anything below code on the spot. Your replacement gets secured, connected and cycled at the switch, and we sweep up before leaving.',
+        body: 'Around Mason, most houses came with brass vanity strips and frosted builder domes, and those date a room fast. If one quits before you replace it, try another bulb, flick its switch, look for a tripped breaker, and check that your dimmer is rated for LED. When the old piece does come down, we can see the box, the screws holding it, the conductors and whether a ground is attached, and we correct anything below code on the spot. Your replacement then gets secured, connected and cycled at the switch, and we sweep up before leaving.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Mason',
@@ -35,12 +35,12 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Mason',
-        body: 'LED-ready fixtures use a fraction of old power, run cool over a cooktop and rarely ask for a ladder. Around Mason, open kitchens pair recessed or flush ceiling light with island pendants for prep work. Family rooms with tall ceilings feel warmer once sconces or lamps add a second layer. Two-story foyers and upstairs landings deserve light aimed so each stair tread shows.',
+        body: 'LED-ready fixtures use a fraction of old power, run cool over a cooktop and rarely ask for a ladder, and in homes around Mason, each room then gets lit by how it is used. Open kitchens pair recessed or flush ceiling light with island pendants for prep work. Family rooms with tall ceilings feel warmer once sconces or lamps add a second layer, and two-story foyers and upstairs landings deserve light aimed so each stair tread shows.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Light Fixtures',
     whyParagraph:
-      'Mason has plenty of tall ceilings and heavy fixtures. Our licensed electricians verify box, ground and conductors, fasten each piece to rated hardware, wire it per code, and stick with whatever price you approved.',
+      'Mason has plenty of tall ceilings and heavy fixtures, so our licensed electricians verify the box, ground and conductors before anything goes up. They fasten each piece to rated hardware, wire it per code, and stick with whatever price you approved.',
     sharedFaqs: [
       {
         q: 'What sets the price for hanging lights in Mason?',

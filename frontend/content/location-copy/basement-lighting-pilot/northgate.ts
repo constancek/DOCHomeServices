@@ -27,7 +27,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Northgate',
-        body: 'For a finished lower level in Northgate, recessed trims are the request we hear most. Mounted inside the ceiling they keep things clean, and they throw light evenly without fixtures that make a modest ceiling feel lower still. LED earns its place in a basement gym, where steady output matters, running costs fall below incandescent and the fixtures barely warm a room that’s already working hard. We plan around the activity first, then the ceiling height and footprint, positions and the cable route, before mounting, testing and checking each light to code. If one quits, try a new bulb and press reset on any tripped GFCI.',
+        body: 'For a finished lower level in Northgate, recessed trims are the request we hear most. Mounted inside the ceiling they keep things clean, and they throw light evenly without fixtures that make a modest ceiling feel lower still. LED earns its place in a basement gym, where steady output matters, running costs fall below incandescent and the fixtures barely warm a room that’s already working hard. We plan around the activity first, then the ceiling height and footprint, positions and the cable route, before mounting, testing and checking each light to code. Should one quit later, try a new bulb and press reset on any tripped GFCI before calling.',
       },
       {
         title: 'Basement Lighting Layouts in Northgate',
@@ -35,7 +35,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Northgate',
-        body: 'Lower levels here can turn damp, and that calls for damp-rated fixtures plus GFCI protection on the circuit where required. Original wiring in these houses tends to put lights, outlets and laundry on the same breaker, which a treadmill or table saw can overload. We check the panel, add a circuit when needed and explain the cost first. Inspection Bureau, Inc. (IBI) handles electrical permits in Colerain Township, and we file them.',
+        body: 'Lower levels here can turn damp, and that calls for damp-rated fixtures plus GFCI protection on the circuit where required. The circuit matters for another reason too: original wiring in these houses tends to put lights, outlets and laundry on the same breaker, which a treadmill or table saw can overload. We check the panel, add a circuit when needed and explain the cost first. Inspection Bureau, Inc. (IBI) handles electrical permits in Colerain Township, and we file them as part of the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Basement Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Riverside are rentals, Census figures show, and more than a third of units sit in buildings with ten or more apartments. Half the housing dates from 1970 to 1999, when some buildings got aluminum branch wiring. Around four in ten homes heat with electricity, a heavy load on old circuits. The prewar quarter of the stock may still lack a ground. We test before quoting, tell the owner when wiring is fine, and hand over a written scope and flat rate before any wall comes open.',
+    'Most homes in Riverside are rentals, Census figures show, and more than a third of units sit in buildings with ten or more apartments. Half the housing dates from 1970 to 1999, when some buildings got aluminum branch wiring, and around four in ten homes heat with electricity, a heavy load on old circuits. The prewar quarter of the stock may still lack a ground. Since each of those eras hides a different problem, we test before quoting, tell the owner when wiring is fine, and hand over a written scope and flat rate before any wall comes open.',
   commonIntro:
     'Along River Road, the apartment buildings and older houses tend to show these warnings:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Riverside',
-        body: 'Tenants in Riverside can usually stay in their units. We move apartment by apartment, and both owner and residents get advance word on outages. The scope spells out where we’ll open walls or ceilings. Because Riverside is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews the electrical permit and performs the final inspection, and we file for and schedule both on the owner’s behalf.',
+        body: 'Tenants in Riverside can usually stay in their units, because we move apartment by apartment and both owner and residents get advance word on outages. The scope also spells out where we’ll open walls or ceilings, so everyone knows which rooms are affected before work starts. Because Riverside is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews the electrical permit and performs the final inspection, and we file for and schedule both on the owner’s behalf.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Choose Us for Home Rewiring',
     whyParagraph:
-      'Our electricians are licensed and know how grounding and load balance play out in multi-unit buildings, not just houses. Work meets current code, and owners sign a flat price and written scope before we begin.',
+      'Our electricians are licensed and know how grounding and load balance play out in multi-unit buildings, not just houses, and every rewire they do meets current code. Before a wall is opened, owners sign a flat price and a written scope, so the job and its cost are settled from the start.',
     sharedFaqs: [
       {
         q: 'How is rewiring priced for a building in Riverside?',
@@ -52,7 +52,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'Can a landlord rewire a unit without hiring an electrician in Riverside?',
-        a: 'It isn’t a do-it-yourself job, least of all in a rental. Live conductors, strict code, shock and fire hazards, failed inspections and insurance headaches all come with it. A licensed electrician gets grounding and load balance right and carries the permit.',
+        a: 'It isn’t a do-it-yourself job, least of all in a rental in Riverside. Rewiring means working around live conductors under strict code, and getting it wrong brings shock and fire hazards, failed inspections and insurance headaches. A licensed electrician gets grounding and load balance right and carries the permit, so the work stands up when the inspector or an insurer looks at it.',
       },
     ],
   },

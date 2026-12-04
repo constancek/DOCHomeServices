@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'In North Avondale, a replacement water heater usually goes into a large old house. The median home here dates from 1938 and 64.8% were built before 1940, by Census figures, so expect a tank deep in the basement on decades-old gas pipe, venting into a chimney it may share with the furnace or boiler. Apartment buildings on Reading Road are another job: a closet heater per unit, or one big heater for the building. If one part is all that failed, we fix it and leave the tank.',
+    'In North Avondale, a replacement water heater usually goes into a large old house. The median home here dates from 1938 and 64.8% were built before 1940, by Census figures, so expect a tank deep in the basement on decades-old gas pipe, venting into a chimney it may share with the furnace or boiler. Apartment buildings on Reading Road are a different job, with a closet heater per unit or one big heater for the building. Whatever the setup, if one part is all that failed, we fix it and leave the tank in place.',
   emergencyParagraph:
-    'A tank spilling water: shut the cold inlet valve up top, then the gas cock or breaker. Any whiff of gas: out the front door, lights untouched, nothing relit, phone the gas company from the porch. Carbon monoxide alarm: household outside. Babies and elderly family suffer most while the hot water’s gone. Same-day swaps on most calls, weekends too.',
+    'If the tank is spilling water, shut the cold inlet valve up top, then the gas cock or breaker. At any whiff of gas, go out the front door without touching the lights or relighting anything, and phone the gas company from the porch. If the carbon monoxide alarm sounds, get the household outside. Babies and elderly family suffer most while the hot water’s gone, so most calls get a same-day swap, weekends too.',
   commonIntro:
     'In North Avondale’s older houses and apartment buildings, these are the usual reasons to replace:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in North Avondale',
-        body: 'Big houses here run long pipes up to baths on the second and third floor, so a heater that recovers quickly is what keeps the last shower warm. Temperature at the tap stays more even too. With the new tank come new shutoff and relief valves, new connectors on both water lines, and a vent connector seated properly into the chimney. A sound tank lowers the odds of a leak, a real concern under a finished lower level or in a top-floor apartment closet over a neighbor’s ceiling. We size for the people in the house now, often a different number than when the old tank went in.',
+        body: 'Big houses here run long pipes up to baths on the second and third floor, so a heater that recovers quickly is what keeps the last shower warm and the temperature at the tap more even. With the new tank come new shutoff and relief valves, new connectors on both water lines, and a vent connector seated properly into the chimney. A sound tank lowers the odds of a leak, a real concern under a finished lower level or in a top-floor apartment closet over a neighbor’s ceiling. Sizing starts with the people in the house now, often a different number than when the old tank went in.',
       },
       {
         title: 'Choosing the Right New Water Heater in North Avondale',
@@ -42,7 +42,7 @@ export const northAvondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Water Heater Installation',
     whyParagraph:
-      'Old chimneys, long pipe runs and tight apartment closets are normal days for us in North Avondale. Technicians are licensed and insured and have passed background checks and drug tests; prices are flat and approved first; family owned since 1993.',
+      'Old chimneys, long pipe runs and tight apartment closets are normal days for us in North Avondale, and the technicians who handle them are licensed and insured and have passed background checks and drug tests. Prices are flat and approved first, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What sets the price of a new water heater in North Avondale?',

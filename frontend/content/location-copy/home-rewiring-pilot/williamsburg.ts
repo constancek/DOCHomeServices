@@ -31,11 +31,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Williamsburg',
-        body: 'Your test results set the scope, whatever year the house was built. Smaller jobs look like two or three runs replaced, one bedroom done over, a kitchen split onto new circuits, or grounded receptacles put in where two-prong ones sat. When original cable is behind every wall, or knob-and-tube or aluminum keeps surfacing, we quote the whole house alongside the smaller job, with new breakers, the load spread evenly and a panel upgrade if it can’t take more, and you choose. Look for a popped GFCI near the sink, in the bath or garage, or outside first. Old fuses on wiring that tests fine may only need the panel changed.',
+        body: 'Your test results set the scope, whatever year the house was built. Smaller jobs look like two or three runs replaced, one bedroom done over, a kitchen split onto new circuits, or grounded receptacles put in where two-prong ones sat. When original cable is behind every wall, or knob-and-tube or aluminum keeps surfacing, we quote the whole house alongside the smaller job, with new breakers, the load spread evenly and a panel upgrade if it can’t take more, and you choose. Before calling about dead outlets, look for a popped GFCI near the sink, in the bath or garage, or outside. And old fuses on wiring that tests fine may only need the panel changed, not the wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Williamsburg',
-        body: 'Families usually go on living at home through the work. We work through the house in pieces and give you warning before each shutoff. Every cut into a wall or ceiling is marked on the written scope, and in old plaster we keep them small and say how they’ll be patched. Clermont County Building Inspection acts as the village’s building department, and we deal with them on the permit and the final inspection.',
+        body: 'Families usually go on living at home through the work, because we work through the house in pieces and give you warning before each shutoff. Every cut into a wall or ceiling is marked on the written scope, and in old plaster we keep them small and say how they’ll be patched. The paperwork is ours as well: Clermont County Building Inspection acts as the village’s building department, and we deal with them on the permit and the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will rewiring cost for a house in Williamsburg?',
-        a: 'One flat rate, after we test. Square footage, the number of circuits, how much plaster or finished wall stands in the way, and the condition of the panel all count. One bedroom and an entire pre-war house land in very different places.',
+        a: 'You get one flat rate, after we test. Square footage, the number of circuits, how much plaster or finished wall stands in the way, and the condition of the panel all count, which is why one bedroom and an entire pre-war house land in very different places.',
       },
       {
         q: 'Can we stay in our house during a rewire in Williamsburg?',

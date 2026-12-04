@@ -27,11 +27,11 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Ludlow',
-        body: 'Moving to LED gets you a brighter garage on less electricity and far fewer trips up the ladder, and the fixtures barely warm up. Cold is what trips people up in an unheated garage in Ludlow. CVG’s January low sits near 23°F by NOAA’s 1991 to 2020 normals, and an LED rated above that may flicker or refuse to start, so we fit cold-rated shop or utility lights. About 4000K looks crisp. When one dies, a fresh bulb and a check of the switch and breaker come first. We plan around how you use the garage, then mount, wire and test to code.',
+        body: 'Moving to LED gets you a brighter garage on less electricity and far fewer trips up the ladder, and the fixtures barely warm up. Cold is what trips people up in an unheated garage in Ludlow. CVG’s January low sits near 23°F by NOAA’s 1991 to 2020 normals, and an LED not rated for that may flicker or refuse to start, so we fit cold-rated shop or utility lights, and about 4000K looks crisp. We plan around how you use the garage, then mount, wire and test to code. Later on, when one dies, a fresh bulb and a check of the switch and breaker come first.',
       },
       {
         title: 'Garage Lighting Layouts in Ludlow',
-        body: 'Several fixtures spread across the ceiling beat one brighter bulb in the middle, because the middle light is what puts your shadow on the bench. In older garages in Ludlow that hold tools, bikes and the lawn mower, we light the bench, the shelves and the path to the door. Even light cuts trips over stored gear and makes tools easier to see. In a small detached garage, the layout often follows the walls rather than the center of the ceiling. Most installs take a few hours.',
+        body: 'Several fixtures spread across the ceiling beat one brighter bulb in the middle, because the middle light is what puts your shadow on the bench. In older garages in Ludlow that hold tools, bikes and the lawn mower, we light the bench, the shelves and the path to the door, since even light cuts trips over stored gear and makes tools easier to see. In a small detached garage, the layout often follows the walls rather than the center of the ceiling. Even with several fixtures going up, most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Ludlow',

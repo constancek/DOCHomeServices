@@ -27,15 +27,15 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Villa Hills',
-        body: 'In Villa Hills, a bedroom built in 1975 rarely needs the widest blades on the market, so keep the span modest and the fan in scale. Family rooms and later additions handle a broader sweep and a stronger airflow rating. If the ceiling sits low, a hugger mount keeps heads clear, and if a family room rises to a vaulted peak, a down rod brings the blades into range. Roofed decks and porches call for a weather-rated fan. Rooms with just one ceiling outlet do best with a fan that has its own light.',
+        body: 'In Villa Hills, a bedroom built in 1975 rarely needs the widest blades on the market, so keep the span modest and the fan in scale. Family rooms and later additions handle a broader sweep and a stronger airflow rating. If the ceiling sits low, a hugger mount keeps heads clear, and if a family room rises to a vaulted peak, a down rod brings the blades into range. Roofed decks and porches call for a weather-rated fan, and rooms with just one ceiling outlet do best with a fan that has its own light.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Villa Hills',
-        body: 'A loose screw causes plenty of wobbles in Villa Hills. Work around each blade iron and the ceiling bracket with a screwdriver, then use the balancing clip and weights packed with most fans. Try a fresh remote battery, confirm the pull chain setting, and check that the wall switch is fully on. The direction slider takes care of seasonal spin. Call a licensed electrician once the box proves light-only, new cable or a new switch is needed, the ceiling is vaulted or high, or the fan hums, runs hot or flickers the lights. Our electricians handle recessed lighting and lighting fixtures too.',
+        body: 'A loose screw causes plenty of wobbles in Villa Hills. Work around each blade iron and the ceiling bracket with a screwdriver, then use the balancing clip and weights packed with most fans. Try a fresh remote battery, confirm the pull chain setting, and check that the wall switch is fully on. The direction slider takes care of seasonal spin. Call a licensed electrician once the box proves light-only, new cable or a new switch is needed, the ceiling is vaulted or high, or the fan hums, runs hot or flickers the lights. The electricians who hang our fans also handle recessed lighting and lighting fixtures.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Villa Hills',
-        body: 'Houses in Villa Hills from the 1960s and 1970s often have a back bedroom or den that runs colder than the rest. Put the fan in reverse at a slow speed and it peels warm air off the ceiling and spreads it along the walls. The room levels out and the furnace or heat pump runs with less effort. With the fan solidly anchored, winter use is as safe as summer.',
+        body: 'Houses in Villa Hills from the 1960s and 1970s often have a back bedroom or den that runs colder than the rest. Put the fan in reverse at a slow speed and it peels warm air off the ceiling and spreads it along the walls. The room levels out and the furnace or heat pump runs with less effort. Because we anchor the fan solidly, running it through the winter is as safe as running it in summer.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Ceiling Fans',

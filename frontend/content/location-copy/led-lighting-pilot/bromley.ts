@@ -27,7 +27,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Bromley',
-        body: 'Filament bulbs throw off far more heat than light, so in Bromley, the meter in an older house spins for glow you never see. Diodes produce light as current crosses a semiconductor chip, which keeps shades cool, trims what lighting costs and keeps the stepladder in the shed. A fresh bulb, a glance at the breaker and confirming that any dimmer carries an LED rating clear up simple outages. For a proper changeover, we walk each room, propose fittings and spots for them, map the cable, mount everything and judge how even the light falls before signing off on code.',
+        body: 'Filament bulbs throw off far more heat than light, so in Bromley, the meter in an older house spins for glow you never see. Diodes produce light as current crosses a semiconductor chip, which keeps shades cool, trims what lighting costs and keeps the stepladder in the shed. Once they’re in, simple outages usually clear up with a fresh bulb, a glance at the breaker and confirming that any dimmer carries an LED rating. For a proper changeover, we walk each room, propose fittings and spots for them, map the cable, mount everything and judge how even the light falls before signing off on code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Bromley',
@@ -35,7 +35,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Bromley',
-        body: 'An amber 2700K is what feels like home in a parlor or bedroom of an old house in Bromley. Kitchens deserve a sharper 3000K, and high-CRI lamps stop a pot roast from looking grey under the new light. Bluish white suits the cellar workbench and nowhere people relax. Put a dimmer in any room used from breakfast through late television.',
+        body: 'An amber 2700K is what feels like home in a parlor or bedroom of an old house in Bromley. Kitchens deserve a sharper 3000K, and high-CRI lamps stop a pot roast from looking gray under the new light. Bluish white suits the cellar workbench, where you want to see detail, and nowhere people relax. In any room used from breakfast through late television, a dimmer lets the same lamps serve both ends of the day.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'How warm should the light be in each room of my house?',
-        a: 'Parlors and bedrooms feel cozy near 2700K, kitchens and baths cleaner at 3000K, with high color rendering over the counter. Keep bluish white for the cellar or a hobby bench, where reading small markings beats atmosphere.',
+        a: 'Parlors and bedrooms feel cozy near 2700K, while kitchens and baths look cleaner at 3000K, with high color rendering over the counter where you prepare food. Save bluish white for the cellar or a hobby bench, where reading small markings matters more than atmosphere.',
       },
     ],
   },

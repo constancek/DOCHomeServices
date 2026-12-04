@@ -31,7 +31,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment is worth the money in a house where someone sneezes or wheezes all year, where the cellar gives off a mildew smell, where a cat sleeps on every bed, or where dust coats the banister soon after you wipe it. Split lips and staticky blankets each winter point the same way. It’s wasted money when a dirty filter is the culprit, since a fresh one is cheap and may be the whole fix. A single stuffy bedroom can get a portable purifier. If a leak is behind any mold, that repair happens first. Homeowners can swap filters, run the bath fan and keep furniture off the returns.',
+        body: 'Equipment is worth the money in a house where someone sneezes or wheezes all year, where the cellar gives off a mildew smell, where a cat sleeps on every bed, or where dust coats the banister soon after you wipe it. Split lips and staticky blankets each winter point the same way, since both come from air that has dried out. It’s wasted money when a dirty filter is the culprit, because a fresh one is cheap and may be the whole fix, and a single stuffy bedroom can get by with a portable purifier. If a leak is behind any mold, that repair happens before any air equipment goes in. Day to day, homeowners can help by swapping filters, running the bath fan and keeping furniture off the returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in West Price Hill',

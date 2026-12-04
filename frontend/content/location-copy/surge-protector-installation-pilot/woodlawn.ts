@@ -31,7 +31,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Woodlawn',
-        body: 'A good share of people in Woodlawn can skip us. Renters, and anybody whose valuables come down to a television and a computer, are usually well served by sturdy outlet strips, and we’d sooner say that than write a quote. The whole-home protector belongs where central air, a furnace or heat pump, keypad appliances and a pile of networked gear hang off one service panel, while strips stay by the screens. Before you call, rule out two things. Tripping and flicker can be a wiring or panel fault rather than surges, and we check that first. A strip that took a hard hit years ago may be protecting nothing.',
+        body: 'A good share of people in Woodlawn can skip us. Renters, and anybody whose valuables come down to a television and a computer, are usually well served by sturdy outlet strips, and we’d sooner say that than write a quote. The whole-home protector belongs where central air, a furnace or heat pump, keypad appliances and a pile of networked gear hang off one service panel, while strips stay by the screens. Two things are worth ruling out before you call. Tripping and flicker can be a wiring or panel fault rather than surges, so we check for that first, and a strip that took a hard hit years ago may be protecting nothing at all.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Woodlawn',

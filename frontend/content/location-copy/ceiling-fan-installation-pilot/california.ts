@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'California is almost all single houses, with a 1968 median in Census figures. That puts a postwar box that may not take a fan’s weight in one house and a newer room framed for one next door. If a river crest put water in a room, get the switch and wiring checked before the fan runs. We open the box first, tell you if snugging the mount fixes it, and fix the price before the old light comes off.',
+    'California is almost all single houses, with a 1968 median in Census figures, so a postwar box that may not take a fan’s weight can sit in one house while the house next door has a newer room framed for one. Water is the other thing to rule out: if a river crest ever put water in the room, get the switch and wiring checked before the fan runs. We open the box first, tell you if snugging the mount fixes it, and fix the price before the old light comes off.',
   commonIntro:
     'Houses in California run from the 1940s to the 2000s, and these four fan problems are the ones owners here call about.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in California',
-        body: 'A screwdriver fixes a lot of this. Turn every blade screw and the canopy bracket snug, and if the wobble hangs on, use the clip weights from the balancing kit. A remote that ignores you probably has a flat battery. If the fan sits dead, check the pull chain and the wall switch, and move the reversing slide when the furnace season starts. Leave it to us when the old box was never meant for a fan, when wire or a switch must be added, on a tall ceiling, or when the motor hums, smells hot or blinks the lights. Recessed Lighting is ours too.',
+        body: 'A screwdriver fixes a lot of this. Turn every blade screw and the canopy bracket snug, and if the wobble hangs on, use the clip weights from the balancing kit. A remote that ignores you probably has a flat battery. If the fan sits dead, check the pull chain and the wall switch, and move the reversing slide when the furnace season starts. Leave it to us when the old box was never meant for a fan, when wire or a switch must be added, on a tall ceiling, or when the motor hums, smells hot or blinks the lights. We install Recessed Lighting as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in California',

@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Snap pictures before anyone touches the wreckage, because after a storm in Withamsville, your insurer will ask what the meter, riser and panel looked like, and that damage is nearly always on the owner’s side. Census figures put the typical home at 1980, with a big wave of houses from the 1940s and 1950s, and just over half of households rent. Those older houses can hide brittle cable and a worn panel behind the obvious break. Our electrician documents it all, and the price gets agreed before work begins.',
   emergencyParagraph:
-    'Plenty of homes in Withamsville heat with electricity, so a service torn out by wind turns rooms cold or muggy almost at once, and sump pits start rising while the rain carries on. Downed lines belong to 911 and Duke Energy Ohio first. Next-morning calls pour in, though we reach most people that same day, weekends too.',
+    'Plenty of homes in Withamsville heat with electricity, so a service torn out by wind turns rooms cold or muggy almost at once, and sump pits start rising while the rain carries on. Downed lines belong to 911 and Duke Energy Ohio first. Once they’re handled, the damage on your side is ours, and while next-morning calls pour in, we reach most people that same day, weekends too.',
   commonIntro:
     'Across the houses and apartment buildings off Ohio Pike in Union Township, storms usually leave one of these behind:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Withamsville',
-        body: 'In Withamsville, a sagging wire over a driveway or a parking space gets the same caution as one you know is energised. Stay clear, send the kids and pets indoors, and let the limb that pulled it down lie. Downed lines are a matter for 911 and the utility, who come before us. Generators work outdoors only, apart from windows and doors, with cords plugged into them directly; never patch one into a wall outlet or the breaker box unless a transfer switch is in place, because the backfeed can kill a lineworker. Stop resetting a main that trips twice. Phone in meter or mast damage before dragging limbs curbside.',
+        body: 'In Withamsville, a sagging wire over a driveway or a parking space gets the same caution as one you know is energized. Stay clear, send the kids and pets indoors, and let the limb that pulled it down lie, because downed lines are a matter for 911 and the utility, who come before us. If you run a generator while you wait, keep it outdoors, away from windows and doors, with cords plugged into it directly; never patch one into a wall outlet or the breaker box unless a transfer switch is in place, because the backfeed can kill a lineworker. Inside, stop resetting a main that trips twice. Phone in meter or mast damage before dragging limbs curbside.',
       },
       {
         title: 'Surge Damage After a Storm in Withamsville',
@@ -50,11 +50,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'What will my insurance company want after storm damage in Withamsville?',
-        a: 'Insurers ask how the equipment looked straight after the storm, so pictures from before the repair count, and so does a bill that separates parts from labour. Damage on the owner’s side of the meter belongs on the owner’s policy and never involves the utility. Our electrician photographs it first. Financing is available for qualifying homeowners.',
+        a: 'Insurers ask how the equipment looked straight after the storm, so pictures from before the repair count, and so does a bill that separates parts from labor. Our electrician photographs the damage first, before anything is touched, so you have both. Damage on the owner’s side of the meter belongs on the owner’s policy and never involves the utility, and financing is available for qualifying homeowners.',
       },
       {
         q: 'How quickly can an electrician get to Withamsville after a big storm?',
-        a: 'Get on the phone early, because the whole area rings the morning after and inspection slots disappear. Even so, we reach most calls the same day, weekends too. The repair is usually a single day of work; it’s the line ahead of it that gets long.',
+        a: 'We reach most calls the same day, weekends too, but it helps to get on the phone early, because the whole area rings the morning after a big storm and inspection slots disappear. The repair itself is usually a single day of work; it’s the line ahead of it that gets long.',
       },
     ],
   },

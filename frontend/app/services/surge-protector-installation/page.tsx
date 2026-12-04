@@ -47,7 +47,7 @@ const benefits = [
 const faqs = [
   { q: 'What is a whole-home surge protector?', a: 'It is a device installed at your electrical panel that diverts excess voltage safely into the ground before it reaches your circuits, appliances, and connected equipment.' },
   { q: 'Will a whole-home surge protector cover all my electronics?', a: 'Not entirely, and we would rather say so than oversell it. A panel-level device is at its best against surges arriving on the service: utility switching and nearby lightning activity, the events that take out several appliances at once. It does less about a transient created downstream by a compressor or motor starting on the same branch circuit, and nothing at all about a surge coming in on a coax or ethernet line. Point-of-use protection on the sensitive equipment is a genuine second layer rather than an add-on.' },
-  { q: 'Do I still need power strips with surge protection?', a: 'Whole-home protection handles the large surges at the source, while plug-in power strips add point-of-use protection for sensitive electronics. The two work well together.' },
+  { q: 'Do I still need power strips with surge protection?', a: 'Yes, they still earn their place. Whole-home protection handles the large surges at the source, and plug-in power strips add point-of-use protection for sensitive electronics, so the two work well together as layers.' },
   { q: 'Will surge protection increase the value of my home?', a: 'It can be an attractive feature for buyers and it protects valuable systems, but its main benefit is preventing the costly damage a surge can cause.' },
   { q: 'Can I install a surge protector myself?', a: 'No. A whole-home surge protector wires directly into your electrical panel and should be installed by a licensed electrician for safety and to meet code.' },
 ];
@@ -107,8 +107,9 @@ export default function SurgeProtectorPage() {
             electrical panel. It sends surges arriving on the service to ground before they reach the
             furnace, the AC or the fridge, and works best against utility switching and nearby
             lightning. It does less about spikes made inside the house when a motor starts, and nothing
-            about surges on a coax or ethernet line, so plug-in strips still belong at the TV. We check
-            the panel for space, then quote the install up front.
+            about surges on a coax or ethernet line, so plug-in strips still belong at the TV. Since the
+            device has to fit in your panel, we check the panel for space first, then quote the install
+            up front.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -127,7 +128,7 @@ export default function SurgeProtectorPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/surge-protector-installation.webp)' }}
             role="img"
             aria-label="Electrical panel"
@@ -179,12 +180,12 @@ export default function SurgeProtectorPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Professional surge protection provides centralized defense against electrical surges
-              before they spread through your home.
+              Once those steps are done, the protection sits at the one point every circuit shares, so
+              it stops electrical surges before they can spread through your home.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing surge protection with a homeowner"
@@ -239,25 +240,30 @@ export default function SurgeProtectorPage() {
             your branch circuits.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Instead of relying only on outlet surge protectors, whole-home surge protection works at
-            the source, protecting everything connected to your system, from kitchen appliances to
-            air conditioners. For dependable protection against lightning and everyday voltage
-            fluctuations, professional surge protection is a smart investment.
+            Instead of relying only on outlet surge protectors, whole-home surge protection
+            works at the source, so everything connected to your system is covered, from kitchen
+            appliances to air conditioners. That reach is what makes professional surge
+            protection a smart investment against both lightning and everyday voltage
+            fluctuations.
           </p>
 
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Financing a Whole-Home Surge Protector</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            The cost depends on your electrical panel configuration and installation requirements.
-            {' '}{site.name} offers financing for qualifying homeowners to make installation more
-            manageable. Do not wait until a surge causes costly damage. Our team can review your
-            options and help you move forward with confidence.
+            The cost depends on how your electrical panel is configured and what the
+            installation requires, so our team reviews your panel and options before giving a
+            price. {site.name} offers financing for qualifying homeowners to make installation
+            more manageable, which means you do not have to wait until a surge causes costly
+            damage before putting protection in place.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Surge Protection</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A panel-level device stops the big surges arriving on the service, but it does not cover everything, and we say so up front. Plug-in strips on sensitive electronics are still a worthwhile second layer.
+            A panel-level device stops the big surges arriving on the service, but it does not
+            cover everything, and we say so up front. Because it guards the service rather than
+            each outlet, plug-in strips on sensitive electronics are still a worthwhile second
+            layer.
           </p>
 
         </div>

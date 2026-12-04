@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington is the Boone County seat, but its housing is young: Census figures put the median year built at 1998. Most replacements go into the same basement or utility closet the old furnace used, venting already run. Electric heat, counting heat pumps and baseboard, serves 60.1% of homes, so a lot of jobs stay electric. Roughly a quarter of homes are rentals, and the owner decides. You’ll see a price before work, and we’ll tell you if a repair would do.',
+    'Burlington is the Boone County seat, but its housing is young: Census figures put the median year built at 1998. That means most replacements go into the same basement or utility closet the old furnace used, with venting already run. Electric heat, counting heat pumps and baseboard, serves 60.1% of homes, so a lot of jobs stay electric. Roughly a quarter of homes are rentals, where the owner decides. You’ll see a price before work, and we’ll tell you if a repair would do.',
   emergencyParagraph:
-    'Freezing nights number about 100 a year at CVG, the National Weather Service says, and an infant or elderly parent shouldn’t spend one unheated. If you notice any gas odor, get everyone outdoors without touching the lights and call the gas company. A carbon monoxide alarm means everyone gets out. Most calls get same-day replacement when stocked, weekends included.',
+    'Freezing nights number about 100 a year at CVG, the National Weather Service says, and an infant or elderly parent shouldn’t spend one unheated. Before anything else, if you notice any gas odor, get everyone outdoors without touching the lights and call the gas company, and if a carbon monoxide alarm sounds, everyone gets out. Most calls get same-day replacement when the unit is stocked, weekends included.',
   commonIntro:
     'From the older streets near the courthouse to the newer subdivisions in Burlington, these are the signs a furnace has run its course:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Burlington',
-        body: 'Sizing is done on the house, by working out its heat loss for a Cincinnati winter, rather than copying the old nameplate; an oversized furnace short-cycles and heats unevenly. Since electricity heats most homes here, an electric furnace or heat pump is often the replacement, and gas houses keep gas once the line tests sound. Dual fuel may come up, once. Before quoting we look at the venting and duct runs. The old unit goes with us, the Boone County permit gets filed, and you get newer safety controls in the bargain.',
+        body: 'Sizing is done on the house, by working out its heat loss for a Cincinnati winter, rather than copying the old nameplate, because an oversized furnace short-cycles and heats unevenly. Fuel follows what the house already has. Since electricity heats most homes here, an electric furnace or heat pump is often the replacement, gas houses keep gas once the line tests sound, and dual fuel may come up, once. Before quoting we look at the venting and duct runs. On install day the old unit goes with us, the Boone County permit gets filed, and you get newer safety controls in the bargain.',
       },
       {
         title: 'Financing a New Furnace in Burlington',
@@ -42,11 +42,11 @@ export const burlington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Choose Us for Furnace Installation',
     whyParagraph:
-      'Gas furnaces in basements, electric units in townhouse closets, rentals and owner homes alike: we replace them all around Burlington. Technicians are licensed, insured, background-checked and drug-tested, the flat price comes first, and overtime fees don’t exist here.',
+      'We replace gas furnaces in basements and electric units in townhouse closets all around Burlington, in rentals and owner homes alike. Technicians are licensed, insured, background-checked and drug-tested, the flat price comes first, and overtime fees don’t exist here.',
     sharedFaqs: [
       {
         q: 'What does furnace replacement cost in Burlington?',
-        a: 'The number is flat and comes before work. Electric versus gas, the furnace size the home actually needs, the vent route, duct changes and how tight the space is decide it. An electric swap in a utility closet and a gas furnace in a basement are different jobs, priced as such. Financing is offered.',
+        a: 'The number is flat and comes before work, and it is decided by electric versus gas, the furnace size the home actually needs, the vent route, duct changes and how tight the space is. An electric swap in a utility closet and a gas furnace in a basement are different jobs, priced as such, and financing is offered on either.',
       },
       {
         q: 'When should a furnace in Burlington be repaired instead of replaced?',
@@ -54,7 +54,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'Can you replace a furnace the same day in Burlington?',
-        a: 'On most calls the swap happens that day, as long as the right furnace is stocked, and most replacements are done in a day. A furnace that needs ordering is flagged before we leave, with a plain rundown of how to keep the house safe meanwhile.',
+        a: 'On most calls, yes. As long as the right furnace is stocked, the swap happens that day, and most replacements are finished within that one day. If your furnace needs ordering, we flag it before we leave and give you a plain rundown of how to keep the house safe meanwhile.',
       },
     ],
   },

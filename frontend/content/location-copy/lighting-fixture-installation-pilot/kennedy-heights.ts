@@ -12,7 +12,7 @@ export const kennedyHeights: LocationServiceCopy = {
     },
     {
       q: 'Who orders a new light in a rented double in Kennedy Heights?',
-      a: 'The owner does. Tenants need the landlord’s go-ahead before any fixture changes, and Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they furnish in good and safe working order. We’re electricians, not lease referees. Changing a burnt-out bulb is always fine.',
+      a: 'The owner does. Tenants need the landlord’s go-ahead before any fixture changes, and Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they furnish in good and safe working order. Changing a burnt-out bulb is always fine without asking, but anything beyond that goes through the owner, since we’re electricians, not lease referees.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Kennedy Heights',
-        body: 'An old glass shade on a house from the 1940s often sits over wiring nobody has seen in decades. If it just won’t light, test a different bulb, work the switch, check for a tripped breaker, and confirm any dimmer is marked for LED bulbs. With the shade and canopy off, we examine how the box is held, whether the insulation flakes when bent, and whether a ground exists anywhere. Whatever misses code is updated before the new fixture goes up. Then we secure it, seat the canopy flush and check its brightness from the switch.',
+        body: 'An old glass shade on a house from the 1940s often sits over wiring nobody has seen in decades. If the fixture just won’t light, test a different bulb, work the switch, check for a tripped breaker and confirm any dimmer is marked for LED bulbs, since any of those can leave a good fixture dark. When the old light is coming down anyway, we take the shade and canopy off and look at what has been hidden: how the box is held, whether the insulation flakes when bent and whether a ground exists anywhere. Whatever misses code is updated before the new fixture goes up. Then we secure it, seat the canopy flush and check its brightness from the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Kennedy Heights',
-        body: 'What a fixture hangs from matters as much as how it looks. Weighty lights and chandeliers need a box listed for that load, and anything with a fan needs a fan-rated box. Older ceilings on this hilltop frequently lack a ground, so we correct that before metal fixtures are mounted. A brand-new location, like a bedroom getting its first overhead light, takes new cable, a switch where needed and a permit, which Inspection Bureau, Inc. (IBI) handles for the City of Cincinnati. We look after the paperwork.',
+        body: 'What a fixture hangs from matters as much as how it looks. Weighty lights and chandeliers need a box listed for that load, and anything with a fan needs a fan-rated box. Older ceilings on this hilltop frequently lack a ground, so we correct that before metal fixtures are mounted. A brand-new location, like a bedroom getting its first overhead light, takes new cable, a switch where needed and a permit, which Inspection Bureau, Inc. (IBI) handles for the City of Cincinnati, and we look after that paperwork for you.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Kennedy Heights',
-        body: 'LED bulbs now suit most fixtures, drawing less power, running cooler and giving clean, steady light for years. Older kitchens here often rely on one center globe that leaves the counters shadowed, so task light over the work surfaces helps most. Dining rooms want light directed at the table. Living rooms feel better with an overhead fixture plus a pair of sconces.',
+        body: 'LED bulbs now suit most fixtures, drawing less power, running cooler and giving clean, steady light for years. Where the light lands matters as much as the bulb, though. Older kitchens here often rely on one center globe that leaves the counters shadowed, so task light over the work surfaces helps most, while dining rooms want light directed at the table. Living rooms feel better with an overhead fixture plus a pair of sconces.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Can you put up several fixtures on the same visit?',
-        a: 'Usually. Most installs finish in one trip, and the time hinges on how many fixtures and connections there are. A first-time bedroom light takes longer than a swap, because the new cable and switch have to be run through old plaster walls.',
+        a: 'Usually. Most installs finish in one trip, and the time hinges on how many fixtures and connections there are. Straight swaps go quickest, while a first-time bedroom light takes longer because the new cable and switch have to be run through old plaster walls.',
       },
       {
         q: 'Will LED bulbs work in the old fixtures I want to keep?',

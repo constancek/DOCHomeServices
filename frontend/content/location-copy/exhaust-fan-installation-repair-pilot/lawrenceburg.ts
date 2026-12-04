@@ -40,11 +40,11 @@ export const lawrenceburg: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Exhaust Fans',
     whyParagraph:
-      'You get a licensed electrician who measures the fan’s pull and finds the end of its duct before giving an opinion. Fixable fans get fixed. New ones go in wired to code and vented outside, with the price settled ahead.',
+      'A licensed electrician measures how hard your fan pulls and tracks its duct to the end before offering any opinion. A fan worth fixing gets fixed, and one that isn’t gets replaced with a new fan wired to code and vented outside, at a price agreed beforehand.',
     sharedFaqs: [
       {
         q: 'What goes into the price of exhaust fan work in Lawrenceburg?',
-        a: 'Expect a single flat figure, written after we’ve tested the airflow and walked the duct route, and nothing happens until you sign off. It rises or falls with wiring access, how much duct the route takes, your fan choice and any cap repair outside. Qualifying homeowners can finance.',
+        a: 'Expect one flat figure, written once we’ve tested the airflow and walked the duct route, and nothing happens without your sign-off. Wiring access, the amount of duct the route needs, the fan you settle on and any fix to the outside cap each push it up or down. Qualifying homeowners can finance it.',
       },
       {
         q: 'How long does a bathroom exhaust fan job usually take?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue is mostly pre-war housing, with Census figures putting 63.7% of homes at 1939 or earlier. So replacing a furnace here usually means a basement under an old house, a furnace vented into a masonry chimney, and ducts laid out long before anything current. Gas heats 81.6% of homes. Going high-efficiency adds a PVC exhaust through a wall, a condensate drain, and maybe a chimney liner so the water heater can keep venting there. You see our price first, and we’ll say so when a repair is enough.',
+    'Bellevue is mostly pre-war housing, with Census figures putting 63.7% of homes at 1939 or earlier. So replacing a furnace here usually means a basement under an old house, a furnace vented into a masonry chimney, and ducts laid out long before anything current. Gas heats 81.6% of homes, and for those, going high-efficiency adds a PVC exhaust through a wall, a condensate drain, and maybe a chimney liner so the water heater can keep venting there. You see our price first, and we’ll say so when a repair is enough.',
   emergencyParagraph:
-    'About 100 freezing nights a year make a cold house hard on babies, older relatives and the sick. If you smell gas, leave without flipping or relighting anything and call the gas company. Everyone leaves the moment a carbon monoxide alarm sounds. A cracked heat exchanger ends that furnace. Most stocked furnaces go in the same day, weekends too.',
+    'About 100 freezing nights a year make a cold house hard on babies, older relatives and the sick. Safety still comes before heat, so if you smell gas, leave without flipping or relighting anything and call the gas company, and if a carbon monoxide alarm sounds, everyone leaves at once. A cracked heat exchanger ends that furnace’s service. Most stocked furnaces go in the same day, weekends too.',
   commonIntro:
     'Under the old houses of Bellevue, a new furnace usually comes up for one of these reasons:',
   localFaqs: [
     {
       q: 'Who permits a furnace replacement in Bellevue?',
-      a: 'For Bellevue, HVAC permits go through the Campbell County Planning, Zoning and Building Inspection Department, and Kentucky requires one for any furnace replacement. We handle the filing. Inside the Fairfield Avenue or Taylor’s Daughters historic districts, a furnace that will vent out a side wall gets cleared with the city before we cut.',
+      a: 'For Bellevue, HVAC permits go through the Campbell County Planning, Zoning and Building Inspection Department, and Kentucky requires one for any furnace replacement, so we handle that filing as part of the job. Homes inside the Fairfield Avenue or Taylor’s Daughters historic districts have one more step: a furnace that will vent out a side wall gets cleared with the city before we cut.',
     },
     {
       q: 'Can a furnace that sat in floodwater in Bellevue be saved?',
@@ -33,7 +33,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Bellevue',
-        body: 'We size the new furnace from the house itself, calculating the heat it gives up on the coldest nights, rather than reading the old label, which may never have been right. Too big a furnace starts and stops constantly and leaves cold rooms. With gas in most homes here, most replacements stay gas, and if a new line or meter is part of it, we coordinate with Duke Energy Kentucky. Radiators mean a boiler, since a furnace would need ducts added. We check the chimney, gas piping and ductwork, pull the permit, and cart the old furnace off. It runs quieter, too.',
+        body: 'We size the new furnace from the house itself, calculating the heat it gives up on the coldest nights, rather than reading the old label, which may never have been right. Too big a furnace starts and stops constantly and leaves cold rooms. With gas in most homes here, most replacements stay gas, and if a new line or meter is part of it, we coordinate with Duke Energy Kentucky. A house heated by radiators is a different job, since it needs a boiler and a furnace would need ducts added. We check the chimney, gas piping and ductwork, pull the permit and cart the old furnace off, and the new one runs quieter, too.',
       },
       {
         title: 'Financing a New Furnace in Bellevue',
@@ -42,7 +42,7 @@ export const bellevue: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Furnace Installation',
     whyParagraph:
-      'Steep cellar steps and old masonry flues are familiar to our crews in Bellevue. Family run since 1993, with every technician licensed, insured and drug tested, and a flat price agreed before the work.',
+      'Steep cellar steps and old masonry flues are familiar to our crews in Bellevue. We’ve been family run since 1993, every technician is licensed, insured and drug tested, and a flat price is agreed before the work.',
     sharedFaqs: [
       {
         q: 'What decides the cost of a new furnace in Bellevue?',

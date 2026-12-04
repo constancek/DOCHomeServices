@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'In Mount Airy, a typical garage lighting call involves an attached garage that now holds a rowing machine, holiday bins and a lawn mower, still lit by a single fixture beside the opener motor. The neighborhood’s median home dates to 1964 by Census figures, and big apartment buildings line Colerain Avenue, so garages here belong to the mid-century houses and townhouses on the side streets. We find out what goes on in yours, read the circuit that feeds it, and give you one firm price first.',
+    'In Mount Airy, a typical garage lighting call involves an attached garage that now holds a rowing machine, holiday bins and a lawn mower, still lit by a single fixture beside the opener motor. The neighborhood’s median home dates to 1964 by Census figures, and big apartment buildings line Colerain Avenue, so the garages we light here belong to the mid-century houses and townhouses on the side streets. Because one of those garages may be a gym and the next a workshop, we find out what goes on in yours, read the circuit that feeds it, and give you one firm price first.',
   commonIntro:
     'Near the edge of Mount Airy Forest, owners usually reach out about garage light once these start to grate.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Mount Airy',
-        body: 'Mid-century houses near the forest tend to suit shop-style LED bars across the ceiling, with a panel or a clamp-free utility fixture wherever someone tinkers. LEDs give bold light while drawing less power than the old incandescents, stay cool next to stacked cardboard, and keep going long after a bulb would have quit. Colour near 4000K keeps it plain and workmanlike. We ask first what the room is for, then study its layout and existing wire, mark where each fixture lands, mount and connect them, and prove the result against electrical safety standards before we pack up.',
+        body: 'Mid-century houses near the forest tend to suit shop-style LED bars across the ceiling, with a panel or a clamp-free utility fixture wherever someone tinkers. LEDs give bold light while drawing less power than the old incandescents, stay cool next to stacked cardboard, and keep going long after a bulb would have quit. A color temperature near 4000K keeps the light plain and workmanlike, which suits a garage. We ask first what the room is for, then study its layout and existing wire, mark where each fixture lands, mount and connect them, and prove the result against electrical safety standards before we pack up.',
       },
       {
         title: 'Garage Lighting Layouts in Mount Airy',
-        body: 'A hotter bulb hung in that same spot by the opener will never reach the far bay of a two-car garage. Instead we scatter fixtures over the ceiling so the parking side, the shelving and that gym or craft corner each get their own pool of light, and shadows soften rather than wandering. The step up into the house gets lit deliberately, because arms full of groceries plus a dim riser is how ankles get turned. Weights, cords and tools on the floor show up too. Plan on a few hours for most jobs, longer if fresh wire has to go in.',
+        body: 'A hotter bulb hung in that same spot by the opener will never reach the far bay of a two-car garage. Instead we scatter fixtures over the ceiling so the parking side, the shelving and that gym or craft corner each get their own pool of light, and shadows soften rather than wandering. The step up into the house gets lit deliberately, because arms full of groceries plus a dim riser is how ankles get turned, and the same even light shows up the weights, cords and tools left on the floor. As for timing, plan on a few hours for most jobs, longer if fresh wire has to go in.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Airy',
-        body: 'Weather-rated fixtures go over the garage door and down the walk, and motion sensors handle the spots you cross with keys in hand. A 1960s garage often shares a single circuit with the laundry or kitchen. Once that load is too heavy, a dedicated run solves it, and we quote it before touching anything. Tool or gym outlets can join that same trip, which spares you a repeat visit and a second permit.',
+        body: 'Weather-rated fixtures go over the garage door and down the walk, and motion sensors handle the spots you cross with keys in hand. Adding them can strain the wiring, since a 1960s garage often shares a single circuit with the laundry or kitchen. Once that load is too heavy, a dedicated run solves it, and we quote it before touching anything. Tool or gym outlets can join that same trip, which spares you a repeat visit and a second permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Airy Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const mountAiry: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting installation cost in Mount Airy?',
-        a: 'It hinges on fixture count, placement, the wire involved and whether that 1960s circuit needs a partner. We quote one flat figure before starting, and financing is open to qualifying homeowners. Inspection Bureau, Inc. (IBI) reviews electrical permits inside the city, and we pull one whenever a job calls for it.',
+        a: 'It hinges on fixture count, placement, the wire involved and whether that 1960s circuit needs a partner. Once we’ve seen it, we quote one flat figure before starting, and financing is open to qualifying homeowners. When the job calls for a permit we pull it, and inside the city Inspection Bureau, Inc. (IBI) reviews it.',
       },
       {
         q: 'How much time does a garage lighting install usually take?',

@@ -27,7 +27,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Greendale',
-        body: 'When a fixture blinks or stays dark, start with a bulb you know is good, then the wall switch and the breaker panel, and make sure any dimmer on LED bulbs is an LED-rated one. If the fixture is just dated or cracked, a new one is among the least expensive ways to freshen a room. After the old piece comes off, our electrician confirms the box is anchored, the insulation isn’t brittle and a ground is in place. Whatever falls short of code gets updated, then the new light is set level, connected and checked from the switch.',
+        body: 'When a fixture blinks or stays dark, start with a bulb you know is good, then the wall switch and the breaker panel, and make sure any dimmer on LED bulbs is an LED-rated one. If the fixture itself is just dated or cracked, replacing it is among the least expensive ways to freshen a room. After the old piece comes off, our electrician confirms the box is anchored, the insulation isn’t brittle and a ground is in place, and whatever falls short of code gets updated before the new light goes up. Then it is set level, connected and checked from the switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Greendale',

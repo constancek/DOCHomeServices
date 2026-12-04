@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median home in Sharonville at 1974, with the biggest building waves in the 1960s and 1970s and again in the 1980s and 1990s. Fuse boxes are uncommon here. What we find instead are panels that were fine when new and now carry air conditioning plus, in over a third of homes, electric heat. More than four in ten homes are rented. We check from the meter base in, tell you if a fix will do, and price it before work.',
+    'Census figures put the median home in Sharonville at 1974, with the biggest building waves in the 1960s and 1970s and again in the 1980s and 1990s, so fuse boxes are uncommon here. What we find instead are panels that were fine when new and now carry air conditioning plus, in over a third of homes, electric heat. More than four in ten homes are rented, so the person booking is often a landlord rather than the family living there. Either way, we check from the meter base in, tell you if a fix will do, and price it before work.',
   emergencyParagraph:
-    'Water is the first question in a floodplain; if Mill Creek reached the panel, stay clear. A box that’s hot, humming, scorched or sparking, or a breaker that won’t stay reset, needs an electrician the same day on most calls, weekends included. If it’s dry, switch that breaker off. With smoke or fire, get out and call 911.',
+    'Water is the first question in a floodplain: if Mill Creek reached the panel, stay clear of it. If the panel is dry but the box is hot, humming, scorched or sparking, or a breaker won’t stay reset, switch that breaker off and call, since most of those calls get an electrician the same day, weekends included. With smoke or fire, get out and call 911.',
   commonIntro:
     'From 1970s houses to large apartment complexes, these are the panel signs we see most often in Sharonville:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const sharonville: LocationServiceCopy = {
     },
     {
       q: 'Can a landlord replace panels across several apartments in Sharonville?',
-      a: 'Yes, and we plan it so tenants lose power one unit at a time. Each panel is inspected and listed on a single quote with its own price. Ohio’s ORC 5321.04 holds landlords to keeping supplied electrical fixtures in good and safe working order. We replace panels, not leases, and tenants take problems to management.',
+      a: 'Yes, and we plan the work so tenants lose power one unit at a time rather than all at once. Each panel is inspected and listed on a single quote with its own price, so the whole building sits on one page. Ohio’s ORC 5321.04 holds landlords to keeping supplied electrical fixtures in good and safe working order, which is why tenants take problems to management and management books us. We replace panels, not leases.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Sharonville',
-        body: 'Our size recommendation comes from a load count that includes the electric heat and the charger or addition on your list, never from copying the old panel. Apartment panels are sized unit by unit. If the meter base or service line is worn, the scope widens, and you see that before agreeing. Duke Energy Ohio handles the disconnect and reconnect. We pull the permit and arrange the inspection.',
+        body: 'Our size recommendation comes from a load count that includes the electric heat and the charger or addition on your list, never from copying the old panel, and apartment panels are sized unit by unit. If the meter base or service line is worn, the scope widens, and you see that before agreeing. On the day of the swap, Duke Energy Ohio handles the disconnect and reconnect, while we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will a new electrical panel cost in Sharonville?',
-        a: 'You’ll get a flat price after we look at the panel. It’s based on the panel, how much service the house needs, the meter base and the permit. A closet panel in an apartment prices differently from one in a basement. You approve before work, and the price stays put.',
+        a: 'You’ll get a flat price after we look at the panel, based on the panel itself, how much service the house needs, the meter base and the permit. Those pieces vary from home to home, so a closet panel in an apartment prices differently from one in a basement. You approve before work, and the price stays put.',
       },
       {
         q: 'What signs show a panel in Sharonville needs replacing?',

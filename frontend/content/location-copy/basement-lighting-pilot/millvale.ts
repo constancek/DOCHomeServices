@@ -8,7 +8,7 @@ export const millvale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'If I live in public housing in Millvale, can I book basement lighting work directly?',
-      a: 'No. Fixtures in those units belong to the housing authority, so tell management, who schedules the fix. Ohio’s ORC 5321.04 (A)(4) puts upkeep of furnished electrical fixtures on the landlord. Swapping a dead bulb remains fine. Lease questions go to management, and the wiring goes to licensed electricians.',
+      a: 'No. Fixtures in those units belong to the housing authority, so tell management, who then schedules the fix. Ohio’s ORC 5321.04 (A)(4) puts upkeep of furnished electrical fixtures on the landlord, which in public housing means the authority. Swapping a dead bulb yourself is still fine. Beyond that, lease questions go to management, and the wiring goes to licensed electricians.',
     },
     {
       q: 'Our rental house in Millvale has a gloomy basement. Where should upgrades begin?',
@@ -27,11 +27,11 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Millvale',
-        body: 'Owners finishing a lower level in Millvale usually ask first about recessed housings. Those sit flush inside the ceiling, so headroom survives, and they throw light evenly without bulky globes. LED suits rental property particularly well, holding brightness steady, drawing far less power and outlasting incandescent, so fewer tenant calls arrive about dead bulbs. We begin with how residents use that room, then measure clearance, map positions, plan cable routes, mount, test output and confirm code. One tripped GFCI downstairs can darken several fixtures, so press its reset button before anything else.',
+        body: 'Owners finishing a lower level in Millvale usually ask first about recessed housings. Those sit flush inside the ceiling, so headroom survives, and they throw light evenly without bulky globes. LED suits rental property particularly well, holding brightness steady, drawing far less power and outlasting incandescent, so fewer tenant calls arrive about dead bulbs. We begin with how residents use that room, then measure clearance, map positions, plan cable routes, mount, test output and confirm code. If several fixtures downstairs go dark at once later on, one tripped GFCI is the usual reason, so press its reset button before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Millvale',
-        body: 'Rental cellars in Millvale get laid out around chores. Strong task light hangs above the washer and folding shelf, LED tape runs along storage racks, and the staircase gets fixtures top and bottom. Should an owner convert that space into a family room, a recessed grid spreads general light and accent fixtures can frame a television. Bare joists make wiring quickest. Drywall overhead means fishing cable or opening patches, adding time. We finish most installs within a day, so tenants never sit long in darkness.',
+        body: 'Rental cellars in Millvale get laid out around chores. Strong task light hangs above the washer and folding shelf, LED tape runs along storage racks, and the staircase gets fixtures top and bottom. Should an owner convert that space into a family room, the plan shifts to a recessed grid for general light, with accent fixtures to frame a television. How long the wiring takes depends on the ceiling: bare joists make it quickest, while drywall overhead means fishing cable or opening patches, which adds time. Even so, we finish most installs within a day, so tenants never sit long in darkness.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Millvale',

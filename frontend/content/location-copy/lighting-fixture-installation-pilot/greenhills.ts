@@ -27,7 +27,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Greenhills',
-        body: 'A milky glass globe from decades ago can make a tidy room look shabby, and a new fixture solves that in a single visit. If the light has simply died, test it with a good bulb, try the wall switch and look for a tripped breaker. Dimmers on LED bulbs have to be LED-rated, or they hum and flutter. Once the old globe is off, our electrician looks at how the box is held, how worn the wire jackets are and whether there’s any ground. Code problems are corrected first, then the new light goes up, gets wired and is tried at the switch.',
+        body: 'A milky glass globe from decades ago can make a tidy room look shabby, and a new fixture solves that in a single visit. Once the old globe is off, our electrician looks at how the box is held, how worn the wire jackets are and whether there’s any ground. Code problems are corrected first, then the new light goes up, gets wired and is tried at the switch. If you plan to dim LED bulbs, the dimmer has to be LED-rated, or it will hum and flutter. And if your current light has simply died, test it with a good bulb, try the wall switch and look for a tripped breaker before booking.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Greenhills',
@@ -35,7 +35,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Greenhills',
-        body: 'LED fixtures give an even light, draw very little power, stay cool and almost never need a bulb, which helps over a stairwell. Kitchens in the townhomes are narrow, so a bright ceiling fixture plus strips under the cabinets covers the counters. A dining corner wants one light centered over the table, and a sconce or two keeps living room corners from going gloomy in winter.',
+        body: 'LED fixtures give an even light, draw very little power, stay cool and almost never need a bulb, which helps over a stairwell where changing one means a ladder. Kitchens in the townhomes are narrow, so a bright ceiling fixture plus strips under the cabinets covers the counters. Elsewhere, a dining corner wants one light centered over the table, and a sconce or two keeps living room corners from going gloomy in winter.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Light Fixtures',

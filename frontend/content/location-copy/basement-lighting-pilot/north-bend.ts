@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'Where the Ohio bends north at North Bend, the village climbs from the river into newer streets, and that’s where most of our basement lighting work lands. Census figures date the median house to 1991, with about a third built since 2000, so we usually find tall poured walls and either bare joists waiting for wiring or a builder finish with a few lights scattered at random. Roughly one home in six is a townhouse or condo. We study the ceiling and the breaker, then commit to a price.',
+    'Where the Ohio bends north at North Bend, the village climbs from the river into newer streets, and that’s where most of our basement lighting work lands. Census figures date the median house to 1991, with about a third built since 2000, so we usually find tall poured walls and either bare joists waiting for wiring or a builder finish with a few lights scattered at random. Roughly one home in six is a townhouse or condo rather than a detached house. Whichever it is, we study the ceiling and the breaker, then commit to a price.',
   commonIntro:
     'Most owners who call from North Bend have one of these in mind.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in North Bend',
-        body: 'In the taller basements of the newer houses in North Bend, recessed lighting delivers the even, uncluttered look most families picture for a finished room. Trims sit level with the drywall, nothing bulky hangs, and the space reads as one room rather than a string of bright patches. LED keeps its output without flicker, draws less than older bulbs and adds little warmth below grade. It slots straight into a recessed plan. Our steps run from how the room will be used to layout and ceiling height, positions, wiring, installation, testing and a code check. Glance at the bulb and breaker before you call.',
+        body: 'In the taller basements of the newer houses in North Bend, recessed lighting delivers the even, uncluttered look most families picture for a finished room. Trims sit level with the drywall, nothing bulky hangs, and the space reads as one room rather than a string of bright patches. LED slots straight into a recessed plan, keeping its output without flicker, drawing less than older bulbs and adding little warmth below grade. Our steps run from how the room will be used to layout and ceiling height, positions, wiring, installation, testing and a code check. If a basement light you already have has simply quit, glance at the bulb and breaker before you call.',
       },
       {
         title: 'Basement Lighting Layouts in North Bend',
@@ -35,7 +35,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in North Bend',
-        body: 'Poured walls can still sweat in a wet spring, so damp-rated fixtures go in where that happens and GFCI protection covers the run where needed. Builders often tie the basement lights, outlets and sump pump to one breaker. We open the panel, add a circuit when that one is overloaded and give you the cost ahead of time. Jobs like this usually need a permit and inspection, which we take care of.',
+        body: 'Poured walls can still sweat in a wet spring, so damp-rated fixtures go in where that happens and GFCI protection covers the run where needed. The circuit matters as much as the fixtures, because builders often tie the basement lights, outlets and sump pump to one breaker. We open the panel, add a circuit when that one is overloaded and give you the cost ahead of time. Jobs like this usually need a permit and inspection, which we take care of.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Basement Lighting',

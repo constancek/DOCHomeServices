@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Corryville',
-        body: 'Rentals in Corryville get the most from a handful of hardworking fixtures. Low path lights guide the entry walk, step lights sit at stoops and side stairs, and wall-mounted fixtures flank doorways. A flush well light or a single spotlight brings out a front tree or an older house’s facade. Every fixture is LED, and an LED needs so little current that voltage drop never dims the last one on the run. A photocell or timer with zones keeps it all automatic, and phone control lets a manager confirm it’s working. A dead circuit usually comes back to the timer, the GFCI or the breaker.',
+        body: 'Rentals in Corryville get the most from a handful of hardworking fixtures. Low path lights guide the entry walk, step lights sit at stoops and side stairs, and wall-mounted fixtures flank doorways. A flush well light or a single spotlight brings out a front tree or an older house’s facade. Every fixture is LED, and an LED needs so little current that voltage drop never dims the last one on the run. A photocell or timer with zones keeps it all automatic, and phone control lets a manager confirm it’s working. When a run does go dark, the cause usually comes back to the timer, the GFCI or the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Corryville',
@@ -35,7 +35,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Corryville',
-        body: 'Owners usually ask about money first, and the answer hinges on two things, the number of fixtures and how much cable links them. Nearly every property here is fed by a 12-volt transformer, mounted with headroom and plugged into a GFCI-protected outlet well away from where shovels throw snow. Each run gets direct-burial cable matched to it, joined with sealed splices. Line-voltage fixtures or a new circuit may need a permit through Inspection Bureau, Inc. (IBI), and we file it.',
+        body: 'Owners usually ask about money first, and the answer hinges on two things, the number of fixtures and how much cable links them. The parts that carry the power stay much the same from yard to yard. Nearly every property here is fed by a 12-volt transformer, mounted with headroom and plugged into a GFCI-protected outlet well away from where shovels throw snow, and each run gets direct-burial cable matched to it, joined with sealed splices. Line-voltage fixtures or a new circuit may need a permit through Inspection Bureau, Inc. (IBI), and we file it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Corryville Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'How does landscape lighting at rentals handle winter in Corryville?',
-        a: 'Well, if it’s installed properly. Freezing, wet ground eats twist-on connectors, so we use sealed splices, direct-burial cable and wet-location fixtures, with a transformer placed where shoveled snow won’t bury it. NOAA logs about 100 freezing nights a year at CVG.',
+        a: 'Well, if it’s installed properly. NOAA logs about 100 freezing nights a year at CVG, and freezing, wet ground eats twist-on connectors over that many cycles. So we use sealed splices, direct-burial cable and wet-location fixtures, and we place the transformer where shoveled snow won’t bury it.',
       },
     ],
   },

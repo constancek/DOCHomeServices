@@ -33,16 +33,16 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Edgewood',
-        body: 'The film decides between mending and renewing. A cracked coupling or a root ball in one length is mended on its own through a small pit. A clay pipe giving way at joint after joint, iron rotted through its run gets renewed. Should the old pipe still be straight enough, a replacement rides along inside its path, or a liner is fitted, and the lawn and driveway mostly escape. A flattened stretch may still mean a trench. Both prices come in writing, we pull the permit where code requires one, and the camera goes back down at the finish.',
+        body: 'The film decides between mending and renewing. A cracked coupling or a root ball in one length is mended on its own through a small pit, while a clay pipe giving way at joint after joint, or iron rotted through its run, gets renewed. How much digging that takes depends on the old line: should it still be straight enough, a replacement rides along inside its path, or a liner is fitted, and the lawn and driveway mostly escape, though a flattened stretch may still mean a trench. Both prices come in writing, we pull the permit where code requires one, and the camera goes back down at the finish.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Edgewood',
-        body: 'Since so much housing here dates from the 1960s and 1970s, filming the lateral every second year or so is a fair plan, and buyers or anyone dealing with a repeat backup should not wait that long. Clay usually serves 50 to 60 years and cast iron 50 to 75 years, so an original lateral from the 1960s has earned a look. Routine cleanouts strip away grease, soap and grit.',
+        body: 'Since so much housing here dates from the 1960s and 1970s, filming the lateral every second year or so is a fair plan, and buyers or anyone dealing with a repeat backup should not wait that long. Clay usually serves 50 to 60 years and cast iron 50 to 75 years, so an original lateral from the 1960s has earned a look. Between those camera checks, routine cleanouts strip away the grease, soap and grit that would otherwise narrow the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Sewer Repair',
     whyParagraph:
-      'Licensed plumbers scope the pipe before quoting, replay the footage with you and show whether the damage lies on your side of the property line or the public side. They plan to Kentucky code and rescope the finished lateral.',
+      'Licensed plumbers scope the pipe before quoting, then replay the footage with you to show whether the damage lies on your side of the property line or the public side. The repair is planned to Kentucky code, and once it’s done they rescope the finished lateral.',
     sharedFaqs: [
       {
         q: 'What points to the main sewer line rather than one drain in Edgewood?',

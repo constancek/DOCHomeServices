@@ -29,7 +29,7 @@ export const whiteOak: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in White Oak',
-        body: 'Most panels in White Oak were installed for a house with a gas furnace, a few lights per room and maybe one window unit. A new one gives you room for the loads families add now, such as central air, an electric range or a car charger, without breakers tripping when two of them overlap. Where the house still has a fuse box, breakers replace it. Each circuit gets a clear label. Buyers notice too, since their home inspector writes up the panel in every report and an updated one reads well.',
+        body: 'Most panels in White Oak were installed for a house with a gas furnace, a few lights per room and maybe one window unit. A new one gives you room for the loads families add now, such as central air, an electric range or a car charger, without breakers tripping when two of them overlap. Where the house still has a fuse box, breakers replace it, and each circuit gets a clear label so you know what you’re resetting. Buyers notice the change too, since their home inspector writes up the panel in every report and an updated one reads well.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in White Oak',
@@ -37,7 +37,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in White Oak',
-        body: 'We total up what a split-level or ranch really pulls, add the heat pump or addition you have in mind, and size from that number. Whatever the old panel was rated has no bearing. A tired meter base, or an overhead drop too light for extra capacity, widens the job, and the quote spells it out. Duke Energy Ohio pulls the meter and sets it back. IBI signs off at the end.',
+        body: 'We total up what a split-level or ranch really pulls, add the heat pump or addition you have in mind, and size from that number, because whatever the old panel was rated has no bearing on what the house needs now. A tired meter base, or an overhead drop too light for extra capacity, widens the job, and the quote spells it out. On the day, Duke Energy Ohio pulls the meter and sets it back, and IBI signs off on the finished work at the end.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in White Oak Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'How do I know my panel in White Oak needs replacing?',
-        a: 'In these post-war houses, the giveaways are a breaker that drops every time the window units run, lights that sink when the dryer starts, a hot smell near the basement panel, glass fuses still in use, or a range that heats slowly. A lone faulty breaker usually just gets swapped.',
+        a: 'In these post-war houses, the giveaways are a breaker that drops every time the window units run, lights that sink when the dryer starts, a hot smell near the basement panel, glass fuses still in use, or a range that heats slowly. Those signs point at the panel as a whole, while a lone faulty breaker usually just gets swapped.',
       },
       {
         q: 'Why shouldn’t I swap a panel myself in White Oak?',

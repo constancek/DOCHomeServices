@@ -44,7 +44,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of a bathroom fan job in Dry Run?',
-        a: 'First we find where your fan’s air really goes, and then you get one flat price to accept before work starts. How easily we reach the wiring, the length of the duct, the fan you pick and the condition of the roof or wall hood set it. Qualifying homeowners can finance.',
+        a: 'First we find where your fan’s air really goes, because that shapes the rest of the job. How easily we reach the wiring, the length of the duct, the fan you pick and the condition of the roof or wall hood then set one flat price, which you accept before work starts, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does exhaust fan replacement usually take in Dry Run?',

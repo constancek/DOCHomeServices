@@ -31,16 +31,16 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Service makes sense on a heater that works but has gone years undrained, in a house you just bought with no tank paperwork, on a unit that’s begun to pop, and across a rental with several heaters. It makes no sense on a shell that already leaks; that’s a replacement, and rinsing won’t change it. If the hot water runs rusty or the heater is well past its best, we’ll say the fee is better saved toward a new one. Between visits, anyone handy can bleed a bucket from the drain fitting. Our advice in Covington is a yearly visit.',
+        body: 'Service makes sense on a heater that works but has gone years undrained, in a house you just bought with no tank paperwork, on a unit that’s begun to pop, and across a rental with several heaters. It makes no sense on a shell that already leaks; that’s a replacement, and rinsing won’t change it. If the hot water runs rusty or the heater is well past its best, we’ll say the fee is better saved toward a new one. For heaters worth keeping, our advice in Covington is a yearly visit, and between visits anyone handy can bleed a bucket from the drain fitting to pull out some of the sediment.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Covington',
-        body: 'Plenty of homes in Covington run on gas, so a gas heater’s burner and vent get inspected alongside draining and the anode pull. Electric heaters have their elements and thermostats metered instead. Tankless units are descaled: we circulate a descaling mix through the heat exchanger, then clear the inlet screen. Tankless may be worth one conversation when a tank is due, and that’s all.',
+        body: 'Plenty of homes in Covington run on gas, so a gas heater’s burner and vent get inspected alongside draining and the anode pull. Electric heaters have their elements and thermostats metered instead. Tankless units are descaled: we circulate a descaling mix through the heat exchanger, then clear the inlet screen. When a tank is due for replacement anyway, tankless may be worth one conversation, and that’s all.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Pre-1940 cellars and rental closets make up the bulk of our heater visits in Covington. Technicians are licensed, insured, background-checked and drug-tested, and the flat figure is yours to approve before anything starts.',
+      'Most of our heater visits in Covington are to pre-1940 cellars and rental closets, tight spaces where you want someone trustworthy working near the gas and water lines. Every technician we send is licensed, insured, background-checked and drug-tested, and before anything starts, the flat figure is yours to approve.',
     sharedFaqs: [
       {
         q: 'What does servicing a tank cost in Covington?',
@@ -48,11 +48,11 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'How often should a heater in Covington get flushed?',
-        a: 'Yearly is our usual advice. If popping or rumbling starts before then, don’t wait; silt comes out easier early. Landlords with several tanks can do the whole building in one annual round and keep a single record.',
+        a: 'Yearly is our usual advice. If popping or rumbling starts before then, don’t wait for the anniversary, because silt comes out easier early on, before it settles into a hard layer. Landlords with several tanks can do the whole building in one annual round and keep a single record of it.',
       },
       {
         q: 'Is flushing my own heater a good idea?',
-        a: 'In part. Draining a bucket from the fitting at the bottom is fair work for a handy owner. Leave us an old fitting that may leak once opened, anything involving a gas burner, and the relief lever test.',
+        a: 'Partly, yes. Draining a bucket from the fitting at the bottom is fair work for a handy owner. Leave the rest to us: an old fitting that may leak once opened, anything involving a gas burner, and the relief lever test.',
       },
     ],
   },

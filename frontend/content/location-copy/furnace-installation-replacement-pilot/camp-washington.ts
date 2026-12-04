@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Prewar housing is the rule here, and by Census figures 88.9% of it dates from 1939 or before. The typical furnace lives in a cellar, exhausts into a brick chimney and pushes air through duct runs drawn for an older furnace. Moving to high efficiency means plastic exhaust pipe out a wall plus a drain, and a water heater stranded on the chimney may want a liner. Gas serves 61.7% of homes, so gas stays. The price is fixed first, and you’ll hear it if a repair will do.',
+    'Prewar housing is the rule here, and by Census figures 88.9% of it dates from 1939 or before. The typical furnace lives in a cellar, exhausts into a brick chimney and pushes air through duct runs drawn for an older furnace. Moving to high efficiency changes that venting: it means plastic exhaust pipe out a wall plus a drain, and a water heater stranded on the chimney may want a liner. Gas serves 61.7% of homes, so gas stays. The price is fixed first, and you’ll hear it if a repair will do.',
   emergencyParagraph:
-    'A 23F January is hardest on grandparents, newborns and anyone sick. Anyone noticing gas should walk out without flipping a switch and ring the gas utility at the curb. A sounding CO alarm clears the house. Cracked heat exchangers mean no restart. When it’s stocked, we fit the replacement same day for most calls, weekends included, or we give options.',
+    'A 23F January is hardest on grandparents, newborns and anyone sick, so a dead furnace needs fast attention, but safety comes first. Anyone noticing gas should walk out without flipping a switch and ring the gas utility from the curb, and a sounding CO alarm means everyone clears the house. If the heat exchanger is cracked, the furnace is not restarted. When the replacement is stocked, we fit it the same day for most calls, weekends included, or we give options.',
   commonIntro:
     'Housing in Camp Washington is mostly pre-1940 single houses and two- to four-unit buildings, and a worn-out furnace in one of them usually shows it like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Camp Washington, and When a Repair Will Do',
-        body: 'Look past the old brick and at the furnace itself. A fairly young unit with one dead part, the igniter, flame sensor, blower motor or control board, gets fixed, and the quote reads repair. A heat exchanger that has cracked tips it the other way: carbon monoxide becomes a hazard, the unit stays off, and a new one goes in. So does a run of breakdowns, a model nobody stocks parts for, or rear rooms that stay cold after each visit. Some owners would sooner swap in the fall than gamble on January. Both prices land in front of you.',
+        body: 'Look past the old brick and at the furnace itself. A fairly young unit with one dead part, the igniter, flame sensor, blower motor or control board, gets fixed, and the quote reads repair. A heat exchanger that has cracked tips it the other way: carbon monoxide becomes a hazard, the unit stays off, and a new one goes in. A run of breakdowns, a model nobody stocks parts for, or rear rooms that stay cold after each visit lead to the same place. Some owners in that spot would sooner swap in the fall than gamble on January, so both prices land in front of you to weigh.',
       },
       {
         title: 'Choosing the Right New Furnace in Camp Washington',
@@ -37,7 +37,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Camp Washington',
-        body: 'Installment payments can cover a new furnace in Camp Washington. Apply, and the credit decision comes back instantly; settle early and there’s no penalty. Because the flat-rate price is signed off before anyone starts, a furnace that quits in a cold snap needn’t sit until savings catch up. Landlords with two or three rental buildings can run each replacement through it, one at a time or all together.',
+        body: 'Installment payments can cover a new furnace in Camp Washington, and the application is quick: the credit decision comes back instantly, and there’s no penalty if you settle early. That matters most when a furnace quits in a cold snap, because the flat-rate price is signed off before anyone starts, so the replacement doesn’t have to sit until savings catch up. Landlords with two or three rental buildings can use the same plan for each replacement, running them through one at a time or all together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Camp Washington Choose Us for Furnace Installation',
@@ -50,7 +50,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         q: 'How do I decide between repairing and replacing a furnace in Camp Washington?',
-        a: 'Keep a newer furnace that lost one part; that’s a repair. Retire it when the heat exchanger cracks, the fixes keep piling up, parts can’t be found, or certain rooms won’t warm whatever gets replaced. Each route comes with its own price, and in a rental the owner picks.',
+        a: 'Keep a newer furnace that lost one part, since that’s a repair. Retire it when the heat exchanger cracks, the fixes keep piling up, parts can’t be found, or certain rooms won’t warm whatever gets replaced. Each route comes with its own price, and in a rental the owner picks.',
       },
       {
         q: 'Is same-day furnace replacement possible in Camp Washington?',

@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'In Goshen, which pipes fail depends on where your house sits. Census figures date the median house in the small crossroads core to 1957, with roughly a third standing since before the Second World War, so corroded galvanized and old cast iron turn up there. The township around it is younger, with a median of 1983, and about one home in seven is a mobile home whose water lines hang beneath the floor. Wherever you are, the damage and a written price come first, and cutting comes after.',
   emergencyParagraph:
-    'When frost splits a line, water pours into floors, walls or the space under a mobile home until the main valve closes. January lows in the Cincinnati area average close to 23°F. Wet framing invites mold, which hits asthmatic lungs hardest. We usually get a plumber to you in Goshen on the day you call, Saturdays and Sundays included.',
+    'When frost splits a line, water pours into floors, walls or the space under a mobile home until the main valve closes. January lows in the Cincinnati area average close to 23°F, so midwinter is when it happens most, and the wet framing it leaves invites mold, which hits asthmatic lungs hardest. We usually get a plumber to you in Goshen on the day you call, Saturdays and Sundays included.',
   commonIntro:
     'From the older houses in the center of Goshen to the newer ones and the mobile homes across the township, these are the signs we hear about most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Goshen',
-        body: 'A pinhole behind paneling or under a mobile home floor can trickle for weeks unnoticed. Rather than tearing into walls to hunt, our plumbers use detection gear that narrows down where the water escapes, maybe a corroded fitting by the water heater or a shutoff that has started weeping. We fix that one spot. Less demolition means a smaller bill, and the repaired line is tested before we leave.',
+        body: 'A pinhole behind paneling or under a mobile home floor can trickle for weeks unnoticed. Rather than tearing into walls to hunt, our plumbers use detection gear that narrows down where the water escapes, maybe a corroded fitting by the water heater or a shutoff that has started weeping. Once it’s found, we fix that one spot, and the less demolition the search takes, the smaller the bill. The repaired line is tested before we leave.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Pipe Repair',
@@ -50,7 +50,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'What should I expect from a leak repair visit in Goshen?',
-        a: 'Detection comes first, so nobody guesses where to cut. We then expose just enough wall, floor or skirting to reach the fault, remove the damaged piece, fit new pipe and hold the line under pressure to prove it. The price is agreed before any of this begins.',
+        a: 'Detection comes first, so nobody guesses where to cut. We then expose just enough wall, floor or baseboard to reach the fault, remove the damaged piece, fit new pipe and hold the line under pressure to prove the repair. The price is agreed before any of this begins.',
       },
       {
         q: 'Can chemical drain cleaners damage older pipes in Goshen?',

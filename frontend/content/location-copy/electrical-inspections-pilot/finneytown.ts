@@ -8,7 +8,7 @@ export const finneytown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who inspects permitted electrical work in Finneytown?',
-      a: 'Finneytown is part of Springfield Township, which lists electrical permits under Hamilton County; Inspection Bureau, Inc. (IBI) does the inspections. IBI looks only at permitted jobs. Our visit takes in every circuit in the house and you keep the findings. If a fix requires a permit, we apply for it and set up IBI.',
+      a: 'Finneytown is part of Springfield Township, which lists electrical permits under Hamilton County, and Inspection Bureau, Inc. (IBI) does the inspections. IBI looks only at permitted jobs, so the rest of the house goes unchecked. Our visit takes in every circuit, and you keep the findings. If a fix requires a permit, we apply for it and set up the IBI inspection.',
     },
     {
       q: 'Is it worth inspecting a Finneytown house before adding central air or a heat pump?',
@@ -27,7 +27,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Finneytown outages are a tripped GFCI hiding in another room. Track it down and push reset. If one breaker trips, resets and holds, that was likely too much plugged in at once, not a fault. A lamp outlet wired to the wall switch can look dead too. Book an inspection when the house is changing hands, when cords are doing the job of wiring, when lights flicker in several rooms, or before adding a heat pump, spa or EV charger. We go room by room, open the panel and report in writing.',
+        body: 'Plenty of Finneytown outages are a tripped GFCI hiding in another room, so track it down and push reset before anything else. If one breaker trips, resets and holds, that was likely too much plugged in at once, not a fault. A lamp outlet wired to the wall switch can look dead too, until someone flips the switch. An inspection makes sense for bigger questions: when the house is changing hands, when cords are doing the job of wiring, when lights flicker in several rooms, or before adding a heat pump, spa or EV charger. We go room by room, open the panel and report in writing.',
       },
       {
         title: 'Inspection, Repair or Rewire in Finneytown?',
@@ -40,7 +40,7 @@ export const finneytown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Finneytown?',
-        a: 'One flat figure, given up front. The house’s size and your purpose, such as a sale or a planned heat pump, set it. Repairs get their own figure afterward, and we don’t begin any of them until you approve.',
+        a: 'You get one flat figure, given up front, set by the house’s size and your purpose, such as a sale or a planned heat pump. Any repairs the inspection turns up get their own figure afterward, and we don’t begin any of them until you approve.',
       },
       {
         q: 'What gets checked in a Finneytown inspection?',

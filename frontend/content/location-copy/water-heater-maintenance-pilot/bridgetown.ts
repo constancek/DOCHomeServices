@@ -35,7 +35,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Bridgetown',
-        body: 'Tanks get the flush and anode check. A tankless heater gets descaled, with cleaning solution circulated through its heat exchanger and the inlet screen washed out. Gas service is common in Bridgetown, so vent and burner checks come with nearly every visit; electric heaters get element and thermostat tests. When the old tank finally goes, tankless is one option we’ll mention, not sell.',
+        body: 'The type of heater sets the visit. Tanks get the flush and anode check, while a tankless heater gets descaled, with cleaning solution circulated through its heat exchanger and the inlet screen washed out. Gas service is common in Bridgetown, so vent and burner checks come with nearly every visit, and electric heaters get element and thermostat tests instead. When the old tank finally goes, tankless is one option we’ll mention, not sell.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Book Water Heater Maintenance With Us',

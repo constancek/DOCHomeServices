@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Boilers are uncommon in Independence, and we would rather say that up front. Census figures show about half the city’s homes went up in 2000 or later and only 2.3% date from 1939 or earlier, so most houses here heat through ducts. If yours is one of them, our furnace repair page is the better fit. The boilers we do service are in the town’s older houses, and on those we track down the fault and agree a price with you before any work.',
   emergencyParagraph:
-    'January nights in Independence run near a normal low of 23F, per NOAA records at CVG. When a boiler quits in that cold, infants, older family members and anyone sick feel it first, and radiator piping along outside walls can freeze in a long cold spell. Most no-heat calls get a same-day visit, Saturdays and Sundays too.',
+    'January nights in Independence run near a normal low of 23F, per NOAA records at CVG, and that is the cold a dead boiler leaves a house open to. Infants, older family members and anyone sick feel it first, and radiator piping along outside walls can freeze in a long cold spell, so most no-heat calls get a same-day visit, Saturdays and Sundays too.',
   commonIntro:
     'Boiler calls in Independence are few and mostly come from older homes with original radiators. The faults we see:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Independence?',
-        body: 'The boiler’s own label, not the age of the house, is the place to start, because it shows when the unit went in. Most failures are parts: a circulator pump, an igniter, a zone valve, an expansion tank. Those we repair. If the heat exchanger or vessel has started leaking, or the same boiler has needed work several winters running, we give you a replacement price next to the repair price. For a boiler worth keeping, book a service before the heating season; it runs about 60 to 90 minutes and covers leaks, pressure, safety controls, the burner and the vent.',
+        body: 'The boiler’s own label, not the age of the house, is the place to start, because it shows when the unit went in. Most failures come down to parts such as a circulator pump, an igniter, a zone valve or an expansion tank, and those we repair. The picture changes if the heat exchanger or vessel has started leaking, or the same boiler has needed work several winters running: then we give you a replacement price next to the repair price so you can weigh the two. For a boiler worth keeping, book a service before the heating season. It runs about 60 to 90 minutes and covers leaks, pressure, safety controls, the burner and the vent.',
       },
     ],
     whyTitle: 'Why Independence Homeowners Call Us',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'South Cumminsville is mostly detached houses, and Census figures place 45.5% of them at 1939 or earlier. For us that usually means stairs down to a gas heater by the foundation wall, a draft hood and vent connector that may predate the tank, a crusty boiler drain at the bottom, and the gas cock feeding the burner. The 2010-and-later houses are quicker: rinse, anode, valve. Expect a set figure before work, and a straight word if your tank is past saving.',
+    'South Cumminsville is mostly detached houses, and Census figures place 45.5% of them at 1939 or earlier. For us that usually means stairs down to a gas heater by the foundation wall, a draft hood and vent connector that may predate the tank, a crusty boiler drain at the bottom, and the gas cock feeding the burner. The 2010-and-later houses are quicker, usually just a rinse, an anode check and a valve test. Expect a set figure before work, and a straight word if your tank is past saving.',
   commonIntro:
     'Out here, these clues usually come before anyone books a tank service:',
   localFaqs: [
@@ -27,24 +27,24 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in South Cumminsville',
-        body: 'A hose goes on the boiler drain, and the tank empties and rinses until what comes out runs clean. Every tank gathers a bed of mineral grit on its floor; a burner has to fire through that bed, so you get ticking, popping and shorter hot water. Next, the anode, a rod suspended inside that corrodes ahead of the steel, comes out; spent ones get a quoted replacement. The temperature and pressure relief valve gets its lever lifted and its pipe followed. Gas heaters in these basements: burner, pilot, draft hood, vent connector, gas cock. Electric: elements, thermostats. The shutoff and supply lines too. Every repair waits for your nod.',
+        body: 'A hose goes on the boiler drain, and the tank empties and rinses until what comes out runs clean. Every tank gathers a bed of mineral grit on its floor, and a burner has to fire through that bed, so you get ticking, popping and shorter hot water. Next, the anode, a rod suspended inside that corrodes ahead of the steel, comes out, and spent ones get a quoted replacement. The temperature and pressure relief valve gets its lever lifted and its pipe followed. On the gas heaters in these basements we then check the burner, pilot, draft hood, vent connector and gas cock, and on electric models the elements and thermostats, finishing with the shutoff and supply lines. Every repair waits for your nod.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'It pays when the heater still works yet nobody recalls a single flush, when you’ve bought a house here and inherited no paperwork, or when the first ticking has only just begun. It doesn’t pay when the tank’s own shell is seeping. That calls for a replacement, and rinsing sediment won’t plug steel. Same with rusty hot water or a heater obviously at the end; we’ll suggest putting the visit money toward its successor. Owners comfortable with a wrench can draw off a pail of water at the boiler drain between appointments. Our advice is one service per year.',
+        body: 'It pays when the heater still works yet nobody recalls a single flush, when you’ve bought a house here and inherited no paperwork, or when the first ticking has only just begun. It doesn’t pay when the tank’s own shell is seeping, because rinsing sediment won’t plug steel and the answer there is a replacement. The same goes for rusty hot water or a heater obviously at the end, where we’ll suggest putting the visit money toward its successor. Between appointments, owners comfortable with a wrench can draw off a pail of water at the boiler drain, and our advice is one service per year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in South Cumminsville',
-        body: 'Conventional tanks receive the drain-and-rinse plus the anode pull. Tankless heaters gather scale in the heat exchanger, so we pump a descaling solution through the unit and wash out the little screen on the cold inlet. Gas-fired models get burner and vent checks, electric ones elements and wiring. Gas is common in South Cumminsville. If your old tank is due soon, ask about tankless; we won’t lean on you.',
+        body: 'Conventional tanks receive the drain-and-rinse plus the anode pull. Tankless heaters gather scale in the heat exchanger instead, so we pump a descaling solution through the unit and wash out the little screen on the cold inlet. On top of that, gas-fired models get burner and vent checks and electric ones get their elements and wiring tested, and since gas is common in South Cumminsville, we see plenty of the first kind. If your old tank is due soon, ask about tankless, and we won’t lean on you either way.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Gas heaters by foundation walls in pre-war houses, plus utility closets in the post-2010 builds, are what we see here. Technicians are licensed, insured, background-checked and drug-tested, and you sign off on a flat figure first.',
+      'Gas heaters by foundation walls in pre-war houses, plus utility closets in the post-2010 builds, are what we see here, and our technicians work on both. They are licensed, insured, background-checked and drug-tested, and you sign off on a flat figure first.',
     sharedFaqs: [
       {
         q: 'What does a tank service cost in South Cumminsville?',
-        a: 'A flat figure you agree to before we lift a tool. It hinges on what kind of heater you have, how it’s fuelled and how much elbow room surrounds it; a gas tank jammed beside the furnace at the bottom of a tight stair takes longer. Weekend appointments carry no overtime.',
+        a: 'A flat figure you agree to before we lift a tool. It hinges on what kind of heater you have, how it’s fueled and how much elbow room surrounds it, so a gas tank jammed beside the furnace at the bottom of a tight stair takes longer. Weekend appointments carry no overtime.',
       },
       {
         q: 'How often should my water heater get attention?',

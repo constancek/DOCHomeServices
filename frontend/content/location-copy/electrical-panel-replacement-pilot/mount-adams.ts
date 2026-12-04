@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'In Mount Adams, the typical house dates to 1938 by Census figures, and two of every three households rent, in doubles or small apartment houses. Prewar walls sometimes still hold a screw-in fuse block, or a cramped breaker box from a later remodel that can’t take central air and an electric range. We open it up and test each breaker, its wiring and the meter base. If one breaker or a loose lug is the culprit, that’s all you pay for. Replacement prices are fixed before any wire is cut.',
   emergencyParagraph:
-    'A box that smells of hot plastic, sparks, hums, is streaked black or runs hot can’t sit, nor can a breaker that snaps off at every reset. If water reaches the panel, hands off. Touch a breaker only with dry hands and cool metal, and if smoke shows, leave and dial 911. Most get a same-day visit, weekends included.',
+    'A box that smells of hot plastic, sparks, hums, is streaked black or runs hot can’t sit, nor can a breaker that snaps off at every reset. If water reaches the panel, keep your hands off it entirely. Otherwise, touch a breaker only with dry hands and cool metal, and if smoke shows, leave and dial 911. Most of these calls get a same-day visit, weekends included.',
   commonIntro:
     'Steep lots, basement panels and two-family houses shape the panel trouble we see in Mount Adams, and these four come up most.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Mount Adams',
-        body: 'Doubles and older houses in Mount Adams were never wired for two households each running central air, an electric range and maybe an EV charger. A replacement gives each big load its own breaker, so one tenant’s dryer stops knocking out another tenant’s lights. The last screw-in fuses leave with the old box. Our electrician writes a label beside every breaker, so the owner can tell a renter which switch feeds the back bedroom. And when a building on the hill goes up for sale, the buyer’s home inspector opens the panel first, and a new one with a signed-off inspection gives them nothing to write.',
+        body: 'Doubles and older houses in Mount Adams were never wired for two households each running central air, an electric range and maybe an EV charger. A replacement gives each big load its own breaker, so one tenant’s dryer stops knocking out another tenant’s lights. The last screw-in fuses leave with the old box, and our electrician writes a label beside every breaker, so the owner can tell a renter which switch feeds the back bedroom. And when a building on the hill goes up for sale, the buyer’s home inspector opens the panel first, and a new one with a signed-off inspection gives them nothing to write.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Mount Adams',
-        body: 'Whether the box stays or goes depends on what our tester finds, not on the 1938 date. A breaker that’s died, a lug loose or browned from heat, or a lone circuit with a short gets fixed, and the panel stays. Fuses, a box with every slot spoken for, melted or scorched bus bars, or a model with no parts left means a new one. Both prices go in front of you and you pick. Push a tripped breaker off, then on, and see if it stays. Then hit reset on any GFCI by the sink, the tub, the garage or the porch, since one can kill several outlets.',
+        body: 'Whether the box stays or goes depends on what our tester finds, not on the 1938 date. A breaker that’s died, a lug loose or browned from heat, or a lone circuit with a short gets fixed, and the panel stays. Fuses, a box with every slot spoken for, melted or scorched bus bars, or a model with no parts left means a new one. Both prices go in front of you and you pick. Before we arrive, push a tripped breaker off, then on, and see if it stays, then hit reset on any GFCI by the sink, the tub, the garage or the porch, since one can kill several outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mount Adams',
-        body: 'A new panel in Mount Adams is sized off a load calculation for the building as it’s used now, with room for what the owner has in mind, like a charger or a heat pump, instead of copying whatever box came off the wall. Sometimes that load outgrows the meter base or the utility’s service drop, which changes the scope. The utility pulls power for the swap and restores it, and the final inspection closes it.',
+        body: 'A new panel in Mount Adams is sized off a load calculation for the building as it’s used now, with room for what the owner has in mind, like a charger or a heat pump, instead of copying whatever box came off the wall. Sometimes that load outgrows the meter base or the utility’s service drop, which widens the scope beyond the panel. On the day of the swap, the utility pulls power and restores it afterward, and the final inspection closes the job.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a panel swap cost me in Mount Adams?',
-        a: 'One flat figure, set after we’ve looked inside the box. The panel, the size of service the building should have, any meter base work and the permit are what move it. A one-family house usually costs less than a double with two panels. You sign off before we start.',
+        a: 'You get one flat figure, set after we’ve looked inside the box. The panel, the size of service the building should have, any meter base work and the permit are what move it, so a one-family house usually costs less than a double with two panels. You sign off before we start.',
       },
       {
         q: 'How can I tell a panel in Mount Adams is worn out?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck is a mix, so furnace replacements here vary. Census figures put the median home at 1970, with most built from the 1940s through the 1970s, a newer batch since 2000, apartment complexes, and a couple hundred mobile homes. In most houses the furnace stands in a basement or utility room with venting in place, a straight swap. Older homes on a masonry flue may need new venting for high efficiency. A third of homes are rented. Price is approved first, and we say when a repair will do.',
+    'Groesbeck is a mix, so furnace replacements here vary. Census figures put the median home at 1970, with most built from the 1940s through the 1970s, a newer batch since 2000, apartment complexes, and a couple hundred mobile homes. In most houses the furnace stands in a basement or utility room with venting in place, which makes it a straight swap, though older homes on a masonry flue may need new venting for high efficiency. A third of homes are rented, and whoever owns the house approves the price first. We also say when a repair will do.',
   emergencyParagraph:
-    'January nights fall to about 23F here (National Weather Service), so a dead furnace needs fixing that day with infants or elderly parents home. If you smell gas, get out with the switches untouched and phone the gas company. A CO alarm means everyone leaves first. Most calls end with a same-day replacement if we stock your furnace.',
+    'January nights fall to about 23F here (National Weather Service), so with infants or elderly parents home, a dead furnace needs fixing that day. If you smell gas, get out with the switches untouched and phone the gas company, and if a CO alarm sounds, everyone leaves first. When we stock your furnace, most calls end with a same-day replacement.',
   commonIntro:
     'From mid-century houses to newer builds and mobile homes in Groesbeck, these are the usual signs before a replacement:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Groesbeck',
-        body: 'A heat-loss figure for your house through a Cincinnati winter sets the size; the outgoing data plate doesn’t. Buy too big and the burner cycles in short hops, wearing parts and leaving the far rooms cool. Gas heats most homes in Groesbeck, so gas normally follows gas, and houses lacking a gas line keep electric. A heat pump gets one mention if you’re curious, no push. Mobile homes get a unit listed for them. We inspect venting, gas piping and ducts, take care of permits, and haul away the old cabinet. Expect quieter cycles.',
+        body: 'Size comes from a heat-loss figure for your house through a Cincinnati winter, not from the outgoing data plate. Buy too big and the burner cycles in short hops, wearing parts and leaving the far rooms cool, while a furnace matched to the house runs quieter cycles. Gas heats most homes in Groesbeck, so gas normally follows gas, and houses lacking a gas line keep electric; a heat pump gets one mention if you’re curious, with no push. Mobile homes get a unit listed for them. Along with the install, we inspect venting, gas piping and ducts, take care of permits, and haul away the old cabinet.',
       },
       {
         title: 'Financing a New Furnace in Groesbeck',
-        body: 'A furnace in Groesbeck can go on financing. Approved applicants hear back instantly, and clearing the balance early carries no fee. Because the flat figure is locked before the old unit is disconnected, a breakdown during a frigid stretch needn’t sit while savings build. Owners re-equipping several rentals, from duplexes to complex units, can put each furnace through the same plan.',
+        body: 'A furnace in Groesbeck can go on financing. Approved applicants hear back instantly, and clearing the balance early carries no fee. Because the flat figure is locked before the old unit is disconnected, you know exactly what you’re financing, and a breakdown during a frigid stretch needn’t sit while savings build. Owners re-equipping several rentals, from duplexes to complex units, can put each furnace through the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Furnace Installation',
     whyParagraph:
-      'A family firm since 1993, we set furnaces in basements, utility closets and manufactured homes around Groesbeck. Every tech holds a license and insurance and passed a background check and drug screen. You okay one flat price.',
+      'A family firm since 1993, we set furnaces in basements, utility closets and manufactured homes around Groesbeck. Every tech holds a license and insurance and has passed a background check and drug screen, and before any of them starts work, you okay one flat price.',
     sharedFaqs: [
       {
         q: 'How do you price a new furnace in Groesbeck?',

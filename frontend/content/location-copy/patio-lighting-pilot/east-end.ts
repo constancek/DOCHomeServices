@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastEnd: LocationServiceCopy = {
   localParagraph:
-    'Along the river in the East End, patio lighting comes in two flavours. Going by Census figures, the halfway-point house dates from 1938, and old rowhouses on Eastern Avenue usually have a front stoop, a skinny rear yard and wiring that stopped at the back wall. Along Riverside Drive, houses from the 1990s onward tend to have a raised deck with one coach lamp by the slider. We check the stoop or deck, mark where a feed can leave the house and price it before any lawn is cut.',
+    'Along the river in the East End, patio lighting comes in two kinds, because the housing does. Going by Census figures, the halfway-point house dates from 1938, and old rowhouses on Eastern Avenue usually have a front stoop, a skinny rear yard and wiring that stopped at the back wall. Along Riverside Drive, houses from the 1990s onward tend to have a raised deck with one coach lamp by the slider. Whichever you have, we check the stoop or deck, mark where a feed can leave the house and price it before any lawn is cut.',
   commonIntro:
     'From rowhouse stoops on Eastern Avenue to raised decks on Riverside Drive, four requests reach us most along this strip.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in the East End',
-        body: 'Good layouts put the sharpest light where hands are busy and the softest where people unwind. On a Riverside Drive deck, that often means a focused lamp above the grill, a mellow level at the table and low riser lights so nobody misjudges the drop. In a rowhouse courtyard, festoon strings over a bistro table may be all the space needs. We start by asking how evenings there usually go, propose fixture styles and positions, then mount outdoor-rated hardware that works as one scheme. Planting beds could share the plan with landscape lighting later. Most stoop and deck projects here are done in a single day.',
+        body: 'Good layouts put the sharpest light where hands are busy and the softest where people unwind. On a Riverside Drive deck, that often means a focused lamp above the grill, a mellow level at the table and low riser lights so nobody misjudges the drop, while in a rowhouse courtyard, festoon strings over a bistro table may be all the space needs. We start by asking how evenings there usually go, propose fixture styles and positions, then mount outdoor-rated hardware that works as one scheme, leaving room for planting beds to join the plan with landscape lighting later. Even with that planning, most stoop and deck projects here are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in the East End',
-        body: 'We look first for a live receptacle within reach of the chairs. Without one, or for lights on a switch beside the back door, a dedicated circuit goes out through the rowhouse wall, under the deck joists or beneath a narrow cut of sod. GFCI heads every circuit and splices sit in weatherproof boxes, as CVG logs about 100 nights a year at or below freezing. You get the circuit price first, and we pull the permit where one applies.',
+        body: 'We look first for a live receptacle within reach of the chairs. Without one, or for lights on a switch beside the back door, a dedicated circuit goes out through the rowhouse wall, under the deck joists or beneath a narrow cut of sod. GFCI heads every circuit, and the splices sit in weatherproof boxes because CVG logs about 100 nights a year at or below freezing. You get the circuit price first, and we pull the permit where one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Patio Lighting',

@@ -4,7 +4,7 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'Practically every mast in Pleasant Ridge has some years on it. Census figures show more than half the homes went up by 1939, another fifth before 1960, and fewer than one in a hundred since 2000. Two-families and small multi-unit buildings are common, and a little under half of households rent. So the typical call involves a pipe through an old roof, original entrance cable and flashing redone only when the shingles were. Our electrician inspects the whole entrance, and the price is fixed before starting.',
   emergencyParagraph:
-    'A mast peeled back by a falling limb, a weatherhead popping and sparking, or the upstairs flat dark while downstairs still has lights is an emergency. Wires on the ground may be energized, so keep kids and pets well away and report them to Duke Energy Ohio. We answer house-side calls same day on most calls, weekends included.',
+    'A mast peeled back by a falling limb, a weatherhead popping and sparking, or the upstairs flat dark while downstairs still has lights is an emergency. Wires on the ground may be energized, so keep kids and pets well away and report them to Duke Energy Ohio. Most house-side calls get us there the same day, weekends included.',
   commonIntro:
     'Along the side streets off Montgomery Road and Ridge Avenue, these are the mast problems we get called about most in Pleasant Ridge:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Pleasant Ridge',
-        body: 'Think of the clamp holding the overhead wires to your wall as a property line. Toward the pole, and the meter too, belongs to the utility. On the house side sit your mast, weatherhead, riser, entrance cable and meter box. Work proceeds in a set chain, starting with a utility shutoff, then a single day of our electrical work on most jobs, then the inspection, and finally a utility turn-on. Filing at booking keeps the chain moving.',
+        body: 'Think of the clamp holding the overhead wires to your wall as a property line. Toward the pole, and the meter too, everything belongs to the utility, while the house side holds your mast, weatherhead, riser, entrance cable and meter box. Because both sides are involved, work proceeds in a set chain: a utility shutoff, then a single day of our electrical work on most jobs, then the inspection, and finally a utility turn-on. Filing at booking keeps that chain moving without gaps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Mast Repair',
     whyParagraph:
-      'Old houses on the ridge are routine for our licensed electricians. Each visit covers the service entrance, a mast rebuilt to code and a resealed roof opening, with the permit filed at booking and the price agreed first.',
+      'Old houses on the ridge are routine for our licensed electricians, and the mast work follows the same full sequence each time. Each visit covers the service entrance, a mast rebuilt to code and a resealed roof opening, with the permit filed at booking and the price agreed first.',
     sharedFaqs: [
       {
         q: 'How do you price mast work in Pleasant Ridge?',

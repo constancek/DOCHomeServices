@@ -31,7 +31,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Dayton',
-        body: 'People who own the prewar houses near Sixth Avenue usually come to LED tired of lamps popping and of rooms that never brighten past dusky. Inside each LED, current crossing a small semiconductor gives off light without any filament reaching glowing heat, so nearly all the power ends up as light rather than warmth, consumption drops and replacements become rare. On a visit we study the layout, suggest fixtures and locations, map out connections, install, judge the brightness together and confirm compliance with code. Should one light go dark, try a fresh lamp, flip the switch and breaker, and confirm any dimmer on it carries an LED rating.',
+        body: 'People who own the prewar houses near Sixth Avenue usually come to LED tired of lamps popping and of rooms that never brighten past dusky. Inside each LED, current crossing a small semiconductor gives off light without any filament reaching glowing heat, so nearly all the power ends up as light rather than warmth, consumption drops and replacements become rare. A visit starts with the layout: we suggest fixtures and locations, map out connections, install, judge the brightness together and confirm compliance with code. Should one light go dark later, try a fresh lamp, flip the switch and breaker, and confirm any dimmer on it carries an LED rating.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Dayton',
@@ -39,7 +39,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Dayton',
-        body: 'Prewar parlors and bedrooms look their age in the best way under warm 2700K light, especially through old glass shades. Kitchens and baths take 3000K well, clear without a bluish edge. Over a counter, high color rendering keeps vegetables from going drab. Basement workshops can run cooler. Living and dining rooms gain from dimmers as evenings move from supper to reading.',
+        body: 'Prewar parlors and bedrooms look their age in the best way under warm 2700K light, especially through old glass shades. Kitchens and baths take 3000K well, clear without a bluish edge, and over a counter, high color rendering keeps vegetables from going drab. Basement workshops can run cooler still, since seeing the work matters more than mood down there. Living and dining rooms gain from dimmers as evenings move from supper to reading.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for LED Lighting',
@@ -56,7 +56,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature suits an older house?',
-        a: 'For parlors, bedrooms and period fixtures, choose warm 2700K, close to the glow of old filament lamps. Kitchens and bathrooms do better at 3000K. Reserve cool tones for a garage or basement bench. In the kitchen, a high color rendering lamp keeps dinner from looking grey.',
+        a: 'For parlors, bedrooms and period fixtures, choose warm 2700K, close to the glow of the old filament lamps those rooms were lit by. Kitchens and bathrooms need a little more clarity and do better at 3000K, and in the kitchen a high color rendering lamp keeps dinner from looking gray. Save the cool tones for a garage or basement bench, where you want to see the work rather than set a mood.',
       },
     ],
   },

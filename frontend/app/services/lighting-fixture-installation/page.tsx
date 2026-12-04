@@ -55,7 +55,7 @@ const designSpaces = [
 const faqs = [
   { q: 'What types of lighting fixtures do you install?', a: 'We install many types of fixtures including bathroom light fixtures, kitchen light fixtures, dining room light fixtures, ceiling lights, and wall-mounted lighting.' },
   { q: 'Can you replace existing lighting fixtures?', a: 'Yes. Our electricians provide light fixture replacement services for outdated or damaged fixtures.' },
-  { q: 'Do you offer energy-efficient lighting options?', a: 'Yes. Many modern lighting fixtures support LED bulbs that provide strong brightness while using less electricity.' },
+  { q: 'Do you offer energy-efficient lighting options?', a: 'Yes. Many modern lighting fixtures support LED bulbs that provide strong brightness while using less electricity, so a new fixture can light a room well and still cost less to run than the one it replaces.' },
   { q: 'How long will light fixture installation take?', a: 'Most installations can be completed during a single service visit, depending on the number of fixtures and electrical connections involved.' },
   { q: 'Should you DIY or hire a professional to install light fixtures?', a: 'Replacing a light for a similar one on an existing box is a reasonable DIY job if you are confident at the panel. Call someone when the box is not rated for the weight (a heavy fixture or anything with a fan needs a fan-rated box, not a standard one), when there is no ground wire in an older ceiling, or when you are adding a fixture where none existed. That last one needs a permit in most jurisdictions here.' },
 ];
@@ -114,11 +114,13 @@ export default function LightingFixtureInstallationPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Light fixture installation across {site.serviceArea} depends on the box the fixture
-            hangs from. A heavy fixture or anything with a fan needs a fan-rated box. Older ceilings
-            often have no ground wire, which has to be sorted before some fixtures go up. Adding a
-            light where none existed needs a permit in most jurisdictions here. Swapping like for
-            like on an existing box is a reasonable DIY job if you are confident at the panel.
-            Otherwise we check the box and price the job first.
+            hangs from, because that box carries both the weight and the wiring. A heavy fixture
+            or anything with a fan needs a fan-rated box, and older ceilings often have no ground
+            wire, which has to be sorted before some fixtures go up. Placement brings its own
+            rule, since adding a light where none existed needs a permit in most jurisdictions
+            here. Swapping like for like on an existing box is a reasonable DIY job if you are
+            confident at the panel, and for anything past that we check the box and price the
+            job first.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -141,7 +143,8 @@ export default function LightingFixtureInstallationPage() {
             <Link href="/services/indoor-lighting" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               indoor lighting
             </Link>{' '}
-            when replacing outdated fixtures or renovating a room. Modern lighting options provide better
+            when replacing outdated fixtures or renovating a room, since the old fixture is
+            coming down at that point anyway. A modern replacement gives the room better
             brightness, improved energy efficiency, and more flexible design choices.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -155,7 +158,7 @@ export default function LightingFixtureInstallationPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/fixture-types.webp)' }}
             role="img"
             aria-label="Dining room with a decorative light fixture"
@@ -179,8 +182,9 @@ export default function LightingFixtureInstallationPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Many homeowners combine multiple fixture types in the same room. A kitchen may include
-              overhead lighting along with pendant fixtures above the island. This layered approach
+              Many homeowners combine multiple fixture types in the same room, so each one
+              handles a different job. A kitchen may include overhead lighting for the whole
+              room along with pendant fixtures above the island. Layering light this way
               improves visibility and adds visual interest.
             </p>
             <p className="mt-3 text-sm font-bold uppercase tracking-wide text-white">
@@ -198,9 +202,10 @@ export default function LightingFixtureInstallationPage() {
               Our Light Fixture Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Installing a lighting fixture involves more than attaching it to the ceiling. Proper wiring
-              and secure mounting are essential for safe operation. Our electricians follow a simple
-              process to ensure every installation is completed correctly. Our process includes:
+              Installing a lighting fixture involves more than attaching it to the ceiling,
+              because a fixture only runs safely when the wiring is right and the mounting is
+              secure. Our electricians follow a simple process so every installation is done
+              correctly, and it includes:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {process.map((p) => (
@@ -216,7 +221,7 @@ export default function LightingFixtureInstallationPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning a light fixture installation"
@@ -276,8 +281,8 @@ export default function LightingFixtureInstallationPage() {
           {/* Financing */}
           <h2 className="mt-12 section-title text-brand-700">Light Fixture Financing Options</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Lighting upgrades can improve several rooms at once. Financing options make larger lighting
-            projects easier to manage.
+            Lighting upgrades often reach several rooms at once, and when a project grows that
+            large, financing options make it easier to manage.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             {site.name} offers financing options that let homeowners upgrade lighting fixtures without
@@ -288,10 +293,10 @@ export default function LightingFixtureInstallationPage() {
           {/* Design services */}
           <h2 className="mt-12 section-title text-brand-700">Light Fixture Design Services</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Lighting design plays an important role in creating balanced illumination throughout a home.
-            Proper fixture placement helps eliminate dark areas and improves visibility in everyday
-            spaces. Our electricians help homeowners choose lighting fixtures that match the style of
-            their home while providing practical illumination. Lighting design is especially helpful for
+            Good lighting design balances the light across a home, and placing fixtures properly
+            gets rid of dark areas and makes everyday spaces easier to see in. Our electricians
+            help homeowners choose lighting fixtures that match the style of the house and still
+            give practical light where it is needed, and that kind of planning helps most in
             spaces such as:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -309,9 +314,9 @@ export default function LightingFixtureInstallationPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Light Fixture Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Swapping a light for a similar one on an existing box is a fair DIY job. Call us
-            when a heavy fixture or fan needs a rated box, the ceiling has no ground wire, or
-            it’s a brand-new location.
+            Swapping a light for a similar one on an existing box is a fair DIY job. The work
+            changes when a heavy fixture or fan needs a rated box, the ceiling has no ground
+            wire, or it’s a brand-new location, and that is when to call us.
           </p>
 
         </div>
@@ -345,8 +350,9 @@ export default function LightingFixtureInstallationPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Light Fixture Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to install or replace a fixture? {site.name} installs light fixtures across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              {site.name} installs and replaces light fixtures across {site.serviceArea}, so if
+              you have a new fixture ready to go up or an old one that needs swapping, call now
+              or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

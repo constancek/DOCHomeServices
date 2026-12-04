@@ -48,7 +48,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'Which signs tell a tenant the air in the unit is poor?',
-        a: 'A child’s inhaler getting more use at home, a basement or bathroom that smells of mildew, dust back on the sills within a day, water running down the windows in winter and skin that cracks once the heat comes on. Report those to management in writing.',
+        a: 'Watch for a child’s inhaler getting more use at home, a basement or bathroom that smells of mildew, dust back on the sills within a day, water running down the windows in winter and skin that cracks once the heat comes on. Any of those is worth reporting to management in writing.',
       },
       {
         q: 'Who changes the filter in a public housing unit, and when?',

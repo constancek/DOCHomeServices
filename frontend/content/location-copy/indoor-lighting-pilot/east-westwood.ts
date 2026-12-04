@@ -27,7 +27,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in East Westwood',
-        body: 'We sort lighting in East Westwood by asking what happens in each room. Postwar kitchens here need concentrated light at the prep counter, often from recessed cans or a fixture above the sink. A living room lit by one ceiling globe feels flat, so we lay a gentle base glow under accent light aimed at a corner or a wall. Corridors get fixtures placed so neither end falls into gloom. Rental units benefit from sturdy LED fixtures in kitchens, baths and bedrooms that need fewer service calls. If a light goes out, try a fresh bulb and check the breaker before calling.',
+        body: 'We sort lighting in East Westwood by asking what happens in each room. Postwar kitchens here need concentrated light at the prep counter, often from recessed cans or a fixture above the sink. A living room lit by one ceiling globe feels flat, so we lay a gentle base glow under accent light aimed at a corner or a wall. Corridors get fixtures placed so neither end falls into gloom. Rental units benefit from sturdy LED fixtures in kitchens, baths and bedrooms that need fewer service calls. When a light goes out, a fresh bulb and a look at the breaker are worth trying before you call.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in East Westwood',
@@ -52,7 +52,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'What usually turns up inside older houses in East Westwood?',
-        a: 'Two things crop up. Ceiling boxes may lack a ground, which narrows fixture choices, and switch boxes may lack the neutral smart switches depend on. Each has a remedy. We unscrew a plate or two during the first visit, so whatever repair is needed shows up on the quote rather than as a surprise later.',
+        a: 'Two things crop up. Ceiling boxes may lack a ground, which narrows fixture choices, and switch boxes may lack the neutral smart switches depend on. Each has a remedy, and we unscrew a plate or two during the first visit, so whatever repair is needed shows up on the quote rather than as a surprise later.',
       },
     ],
   },

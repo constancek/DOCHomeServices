@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Landscape lighting in Villa Hills is often a second system, not a first. The median house in the city dates from 1981, by Census figures, and most are detached homes built between the 1960s and the 1990s, so the trees planted with them are full grown and plenty of yards still carry an old halogen kit with lights fading at the far end. Some of that cable can stay. We walk the property, test what is already buried, lay out the new plan and give you a flat price first.',
+    'Landscape lighting in Villa Hills is often a second system, not a first. The median house in the city dates from 1981, by Census figures, and most are detached homes built between the 1960s and the 1990s, so the trees planted with them are full grown and plenty of yards still carry an old halogen kit with lights fading at the far end. Not all of that old system has to go, since some of the cable can stay, so we walk the property, test what is already buried, lay out the new plan and give you a flat price first.',
   commonIntro:
     'Yards in Villa Hills have had decades to grow in, and the lighting usually hasn’t kept up with them.',
   localFaqs: [
     {
       q: 'Can you reuse the old landscape lighting cable in my yard in Villa Hills?',
-      a: 'Sometimes. We test each run before deciding. Cable that is direct-burial rated, sized for the load and free of cuts can stay. The old twist-on splices almost never can, so we dig those up and reseal them. Anything brittle or nicked by an edger gets replaced.',
+      a: 'Sometimes, and we test each run before deciding. Cable that is direct-burial rated, sized for the load and free of cuts can stay in the ground. The old twist-on splices almost never can, so we dig those up and reseal them, and anything brittle or nicked by an edger gets replaced along with them.',
     },
     {
       q: 'Is it worth lighting the big oaks and maples on a lot in Villa Hills?',

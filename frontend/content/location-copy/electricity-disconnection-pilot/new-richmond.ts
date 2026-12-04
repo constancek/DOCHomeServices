@@ -4,13 +4,13 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'If the utility has pulled your power in New Richmond, it returns only after an electrician holding a license fixes the gear on your side of the meter, and usually after an inspector has looked that fix over. The village is younger than its river history suggests. Census figures give 1986 as the median build year, a third of houses date from 2000 on, and our calls here lean toward storm-bent masts and newer work that flunked inspection. Expect a diagnosis and a written figure before any tool comes out.',
   emergencyParagraph:
-    'More than half the houses in New Richmond heat with electricity, so a dead meter means a house cooling off fast, and a silent sump pump. Give any meter box sagging off its siding a wide berth. Wires lying on the ground call for 911 first, then the utility. Our electricians usually reach the village that same day, weekends too.',
+    'More than half the houses in New Richmond heat with electricity, so a dead meter means a house cooling off fast and a sump pump that has gone silent. If storm damage caused the outage, give any meter box sagging off its siding a wide berth, and if wires are lying on the ground, call 911 first and then the utility. Once the area is safe, our electricians usually reach the village that same day, weekends too.',
   commonIntro:
     'Here’s what usually sits behind a dead service along the river and up the hill in New Richmond:',
   localFaqs: [
     {
       q: 'Can a panel that sat in floodwater in New Richmond be switched back on?',
-      a: 'Not as it stands. Once river water has been inside a panel or meter socket, silt and corrosion settle into places nobody can clean, and energising it invites arcing. We open up the whole service, quote a replacement on paper and line up the county inspection alongside the job.',
+      a: 'Not as it stands. Once river water has been inside a panel or meter socket, silt and corrosion settle into places nobody can clean, and energizing it invites arcing. So we open up the whole service, quote a replacement on paper and line up the county inspection alongside the job.',
     },
     {
       q: 'Which office signs off electrical work in New Richmond?',
@@ -37,11 +37,11 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in New Richmond',
-        body: 'The utility owns the wires overhead and the meter itself. Everything else, including the metal box that meter plugs into, the mast, the weatherhead, the entrance conductors and the panel, belongs to the owner, which is news to most people we meet in the village. That ownership is why a red tag for a hazardous panel, absent grounding or exposed live parts lands on you. The tag forbids energising until a qualified fix is made and inspected; sweeping away the visible damage changes nothing. Save the hanger, since it often states the cause. A locked meter is off limits, and in Ohio meddling with it is criminal.',
+        body: 'The utility owns the wires overhead and the meter itself. Everything else, including the metal box that meter plugs into, the mast, the weatherhead, the entrance conductors and the panel, belongs to the owner, which is news to most people we meet in the village. That ownership is why a red tag for a hazardous panel, absent grounding or exposed live parts lands on you. The tag forbids energizing until a qualified fix is made and inspected, so sweeping away the visible damage changes nothing. Save the hanger, since it often states the cause. A locked meter is off limits, and in Ohio meddling with it is criminal.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in New Richmond',
-        body: 'A house that stood empty while an estate was sorted out, or a flat waiting for its next renter, gets a slower walk-through before anything is energised, particularly the older homes near Front Street. Some clear with a brief check; others need a new panel, and we say so once we’ve seen it. Rebuilding the old service and putting in a correctly sized new one involve identical labour, permit and inspection, so you see both prices.',
+        body: 'A house that stood empty while an estate was sorted out, or a flat waiting for its next renter, gets a slower walk-through before anything is energized, particularly the older homes near Front Street. Some clear with a brief check while others need a new panel, and we say which once we’ve seen it. Rebuilding the old service and putting in a correctly sized new one involve identical labor, permit and inspection, so you see both prices and can weigh what each one gets you.',
       },
     ],
     whyTitle: 'Why Residents in New Richmond Choose Us for Disconnection Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale is a gas town, so heat pumps here are the minority. Census figures show 87.4% of homes heat with gas and 12.6% with electricity, and most houses date from the 1940s through the 1970s. The heat pumps we see either serve an all-electric house or sit on top of a gas furnace as a dual fuel system. Power comes from the City of Greendale’s own electric department, not Duke Energy. We find what stopped working and agree a price with you before the repair begins.',
+    'Greendale is a gas town, so heat pumps here are the minority: Census figures show 87.4% of homes heat with gas and 12.6% with electricity, and most houses date from the 1940s through the 1970s. The heat pumps we do see either serve an all-electric house or sit on top of a gas furnace as a dual fuel system, and we confirm which setup you have before testing anything. Power comes from the City of Greendale’s own electric department, not Duke Energy. Whichever system is in your house, we find what stopped working and agree a price with you before the repair begins.',
   emergencyParagraph:
     'January lows average close to 23F at CVG, according to NOAA’s 1991-2020 normals. A Greendale house that loses its heat in that weather quickly becomes hard on infants, older relatives and anyone in poor health. We repair heat pumps, air handlers and the gas furnaces paired with them, generally the same day and on weekends.',
   commonIntro:
@@ -29,16 +29,16 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try a few things first. The thermostat should read heat, not cool or off. Pull the filter, and if it’s gray and matted, put in a new one. In the panel, a Greendale heat pump has two breakers, outdoor unit and indoor air handler or furnace, and both belong in the on position. Brush snow or leaves off the outside unit. In winter it may steam, frost over lightly and pause its fan for a few minutes while it defrosts. That’s normal. If heat returns after those checks, you’re fine. Ice that never melts off, an emergency heat light stuck on, or grinding means it’s our job.',
+        body: 'Try a few things first. The thermostat should read heat, not cool or off. Then pull the filter, and if it’s gray and matted, put in a new one. In the panel, a heat pump in Greendale has two breakers, one for the outdoor unit and one for the indoor air handler or furnace, and both belong in the on position. Outside, brush snow or leaves off the unit. Don’t be alarmed if in winter it steams, frosts over lightly and pauses its fan for a few minutes while it defrosts, because that’s normal. If heat returns after those checks, you’re fine. Ice that never melts off, an emergency heat light stuck on, or grinding means it’s our job.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Greendale?',
-        body: 'The heat pump’s condition decides it, not the house’s age. A Greendale ranch from the 1950s may have had its heat pump added only a few years ago. A worn contactor, fan motor or defrost sensor on a sound unit is a repair. A refrigerant leak, or a compressor that has failed, is when we lay out repair and replacement prices together. On a dual fuel system, a furnace that seems to run all the time can mean the heat pump has quietly stopped. We handle the permit on a replacement, and financing is available.',
+        body: 'The heat pump’s condition decides it, not the house’s age, since a ranch in Greendale from the 1950s may have had its heat pump added only a few years ago. A worn contactor, fan motor or defrost sensor on a sound unit is a repair. A refrigerant leak, or a compressor that has failed, is when we lay out repair and replacement prices together. Keep an eye on the furnace in a dual fuel system too, because one that seems to run all the time can mean the heat pump has quietly stopped. If replacement wins out, we handle the permit, and financing is available.',
       },
     ],
     whyTitle: 'Why Greendale Homeowners Call Us',
     whyParagraph:
-      'Heat pumps are less common in Greendale than gas furnaces, and we repair both, including the controls between them. Every technician is licensed, insured and drug-tested, and we’re family owned since 1993.',
+      'Heat pumps are less common in Greendale than gas furnaces, and we repair both, including the controls that pass the work between them. Every technician who does that work is licensed, insured and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost in Greendale?',
@@ -50,7 +50,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Why does my Greendale heat pump blow cool air?',
-        a: 'Compared with the gas furnace most Greendale homes have, heat pump air feels lukewarm, and that’s normal. Truly cold air with the outdoor unit iced over or stopped is a fault. Make sure the thermostat is on heat, then call us.',
+        a: 'Compared with the gas furnace most homes in Greendale have, heat pump air feels lukewarm, and that’s normal. Truly cold air with the outdoor unit iced over or stopped is a fault. Make sure the thermostat is on heat, and if the air still runs cold, call us.',
       },
     ],
   },

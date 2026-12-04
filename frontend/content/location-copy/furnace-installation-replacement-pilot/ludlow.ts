@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow is old-house country for furnace work: Census figures date 60.5% of homes to 1939 or earlier. Expect a cellar at the bottom of a steep stair, a furnace flued into a brick chimney, and ducts cut for something that burned long before this one. Gas heats 71.1% of homes. A high-efficiency furnace abandons that chimney for PVC through a wall and a condensate drain, which can leave a water heater alone in the flue needing a liner. The flat price comes first; a repair, when one will do.',
+    'Ludlow is old-house country for furnace work: Census figures date 60.5% of homes to 1939 or earlier. In a house that age, expect a cellar at the bottom of a steep stair, a furnace flued into a brick chimney, and ducts cut for something that burned long before this one. Gas heats 71.1% of homes, and that is where the chimney question comes up. A high-efficiency furnace abandons the chimney for PVC through a wall and a condensate drain, which can leave a water heater alone in the flue needing a liner. You get the flat price before any of that starts, and when a repair will do, we say so.',
   emergencyParagraph:
-    'Ludlow’s roughly 100 freezing nights a year (NOAA) are hardest on babies and frail or sick relatives. If you smell gas, avoid the switches and pilot and call the gas company from outside. Everyone leaves when the CO alarm sounds. A cracked heat exchanger stays off. Stocked furnaces go in same day on most calls, weekends too, or we explain.',
+    'Ludlow’s roughly 100 freezing nights a year (NOAA) are hardest on babies and frail or sick relatives when the furnace quits. A gas smell means staying away from the switches and pilot and calling the gas company from outside, and a CO alarm means everyone leaves. Keep a furnace with a cracked heat exchanger off. On most calls, weekends too, a stocked furnace goes in the same day, and if it isn’t stocked, we explain the options.',
   commonIntro:
     'Under the old houses and down the narrow cellar stairs of Ludlow, these usually point to a new furnace:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const ludlow: LocationServiceCopy = {
     },
     {
       q: 'Should I run my furnace after the river floods the north end of Ludlow?',
-      a: 'No. Once water has reached it, the gas valve, burners and controls can’t be trusted, so the furnace gets replaced rather than restarted. News reports from April 2025 described low parts of the north end under water as the Ohio came up. After it drains, we look at everything that got soaked and quote the replacement.',
+      a: 'No. Once water has reached it, the gas valve, burners and controls can’t be trusted, so the furnace gets replaced rather than restarted. The risk is real in this part of town: news reports from April 2025 described low parts of the north end under water as the Ohio came up. After it drains, we look at everything that got soaked and quote the replacement.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Ludlow',
-        body: 'Sizing starts with your walls and windows: how much heat the house gives up through a Cincinnati January, not what the last furnace was rated. One that’s too large cycles on and off and warms a room at a time. Gas houses stay gas; the electric ones stay electric. If a house runs on a boiler and radiators, that stays a boiler job, because a furnace would mean adding ducts. We check the chimney, gas line and duct runs, carry the old unit back up the stairs, and file the HVAC permit with PDS.',
+        body: 'Sizing starts with your walls and windows: how much heat the house gives up through a Cincinnati January, not what the last furnace was rated. One that’s too large cycles on and off and warms a room at a time. The fuel doesn’t change either, so gas houses stay gas and electric ones stay electric, and if a house runs on a boiler and radiators, that stays a boiler job, because a furnace would mean adding ducts. Before the swap we check the chimney, gas line and duct runs, and afterward we carry the old unit back up the stairs and file the HVAC permit with PDS.',
       },
       {
         title: 'Financing a New Furnace in Ludlow',
@@ -46,7 +46,7 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace a furnace in Ludlow?',
-        a: 'One flat number, agreed before we start. Fuel, the heating load, the flue, the duct condition and how hard the cellar is to reach all count, and hauling a furnace down a narrow old stair takes more labor than a modern basement does. Financing is on offer.',
+        a: 'One flat number, agreed before we start. Fuel, the heating load, the flue, the duct condition and how hard the cellar is to reach all count toward it, and hauling a furnace down a narrow old stair takes more labor than a modern basement does. Financing is on offer too.',
       },
       {
         q: 'Is it better to fix or replace an old furnace in Ludlow?',

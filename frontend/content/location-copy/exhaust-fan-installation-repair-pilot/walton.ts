@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton has two kinds of houses. The old town along Main Street includes homes built before 1960, and since 2000 subdivisions have added more than half the housing, so Census figures put the typical house at 2002. The older ones often got a bath fan years after they were built, sometimes ducted only into the attic. The newer ones have fans, but builder-grade units are often too small for the bathroom. Our electrician follows the air to its exit and prices the work before opening any ceiling.',
+    'Walton has two kinds of houses. The old town along Main Street includes homes built before 1960, and since 2000 subdivisions have added more than half the housing, so Census figures put the typical house at 2002. Each kind has its own fan trouble. The older ones often got a bath fan years after they were built, sometimes ducted only into the attic, while the newer ones have fans, but builder-grade units are often too small for the bathroom. In both, our electrician follows the air to its exit and prices the work before opening any ceiling.',
   commonIntro:
     'From the old town near Main Street out to the newer subdivisions in Walton, these four fan problems turn up most often:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Walton',
-        body: 'The fan’s age, airflow and venting decide this in Walton, not the age of the house. A fan in sound shape, with a secure housing and a duct that runs outside, usually comes back to life with a new motor, a snugged-up connection or a fresh switch. An older or undersized fan, or one that was installed wrong, is better replaced with one sized for the room. That covers many of the original fans in the old town and plenty of builder units in the newer subdivisions. Airflow, venting, safety and cost decide which one goes in the quote.',
+        body: 'The fan’s age, airflow and venting decide this in Walton, not the age of the house. A fan in sound shape, with a secure housing and a duct that runs outside, usually comes back to life with a new motor, a snugged-up connection or a fresh switch. An older or undersized fan, or one that was installed wrong, is better replaced with one sized for the room, and that describes many of the original fans in the old town as well as plenty of builder units in the newer subdivisions. Airflow, venting, safety and cost decide which option goes in the quote.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Walton',
@@ -35,16 +35,16 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Walton',
-        body: 'At supper time in Walton, pots throw off vapor and skillets a fine mist of grease, and it lands on cabinets, backsplash and ceiling in old-town kitchens and new open plans alike. We get tired kitchen fans pulling again, replace the ones beyond saving and duct them outside so the cooking air leaves the house. The kitchen stays cooler on a busy night and the surfaces stay cleaner.',
+        body: 'At supper time in Walton, pots throw off vapor and skillets a fine mist of grease, and it lands on cabinets, backsplash and ceiling in old-town kitchens and new open plans alike. We get tired kitchen fans pulling again, replace the ones beyond saving and duct them outside so the cooking air leaves the house instead of settling on every surface. With that air gone, the kitchen stays cooler on a busy night and the surfaces stay cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians check the draw at the grille and see where the duct surfaces outside. When repair makes more sense, we say so. A new fan gets code wiring and an outside vent, priced before we start.',
+      'Our licensed electricians check the draw at the grille and see where the duct surfaces outside, which shows whether the fan is worth saving. When repair makes more sense, we say so, and otherwise a new fan gets code wiring and an outside vent, priced before we start.',
     sharedFaqs: [
       {
         q: 'How much will a new exhaust fan cost in Walton?',
-        a: 'Tracing the airflow comes first, then a single flat price you approve. In an old-town house it hinges more on wiring access and the duct route; in a newer one, mostly on the fan you choose and any work the roof cap needs. Qualifying homeowners can finance.',
+        a: 'Tracing the airflow comes first, then a single flat price you approve. What moves that price depends on the house: in an old-town house it hinges more on wiring access and the duct route, and in a newer one mostly on the fan you choose and any work the roof cap needs. Qualifying homeowners can finance the total.',
       },
       {
         q: 'How long does exhaust fan installation take in Walton?',

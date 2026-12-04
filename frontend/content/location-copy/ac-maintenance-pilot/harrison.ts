@@ -8,7 +8,7 @@ export const harrison: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Floodwater reached our AC in Harrison. Will a tune-up sort it out?',
-      a: 'Keep it switched off and skip the maintenance booking. Any condenser, air handler or furnace that sat in water needs a repair visit first, so the controls, wiring and motors are tested dry. News reports had the Whitewater River over flood stage in August 2026, and units that went under then fall in this group.',
+      a: 'No, a tune-up is the wrong visit, so keep the unit switched off and skip the maintenance booking. Any condenser, air handler or furnace that sat in water needs a repair visit first, where the controls, wiring and motors are tested once they are dry. News reports had the Whitewater River over flood stage in August 2026, and units that went under then fall in this group.',
     },
     {
       q: 'Is a permit needed for AC maintenance in Harrison?',
@@ -31,7 +31,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Harrison, paying for a spring checkup makes sense when the AC came without paperwork, the closing was recent, a drain has overflowed, a rattle has started, or a few rooms run warm. Owners renting several units save trips by booking them in one round. It makes no sense for equipment a technician went over within the year that still cools well, and none for window units. Warm air or ice on the copper is an AC Repair call. Where we’ve flagged replacement, AC Installation & Replacement is the better home for the money. Meanwhile, change filters as they dirty and keep the condenser free of clippings.',
+        body: 'In Harrison, paying for a spring checkup makes sense when the AC came without paperwork, the closing was recent, a drain has overflowed, a rattle has started, or a few rooms run warm. Owners renting several units save trips by booking them in one round. It makes no sense for equipment a technician went over within the year that still cools well, and none for window units. A checkup also can’t undo a breakdown, so warm air or ice on the copper is an AC Repair call, and where we’ve flagged replacement, AC Installation & Replacement is the better home for the money. Between visits, change filters as they dirty and keep the condenser free of clippings.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Harrison',

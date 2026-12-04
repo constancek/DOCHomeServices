@@ -60,7 +60,7 @@ const faqs = [
   { q: 'Can I handle a hot tub electrical hook up myself?', a: 'No, and this is one we would talk you out of even if you are handy. A spa needs a dedicated GFCI-protected circuit and a disconnect placed within sight of the tub but set back from it, and the work has to be inspected. Water and 240 volts together is the exact combination those rules exist for.' },
   { q: 'How long does the installation take?', a: 'Most hot tub electrical wiring projects are completed within one day, depending on panel capacity and installation distance.' },
   { q: 'What safety measures do you follow during installation?', a: 'We follow NEC standards, install GFCI protection, verify proper grounding, confirm correct wire gauge, and test system performance.' },
-  { q: 'Is hot tub electrical wiring worth it?', a: 'Yes. Professional installation protects your equipment, prevents electrical hazards, and ensures reliable spa operation.' },
+  { q: 'Is hot tub electrical wiring worth it?', a: 'Yes. A hot tub pairs water with a heavy electrical load, so proper wiring is what keeps the people in it safe and the equipment running. Professional installation prevents electrical hazards, protects the heater, pump and controls, and keeps the spa operating reliably.' },
   { q: 'Will I need to upgrade my breaker panel for a hot tub?', a: 'In some cases, yes. If your existing breaker panel does not have enough capacity for a dedicated circuit, an upgrade may be required. We inspect your electrical system and explain your options before work begins.' },
 ];
 
@@ -122,21 +122,23 @@ export default function HotTubWiringPage() {
             Hot tub wiring across {site.serviceArea} usually means a dedicated 240-volt circuit with
             GFCI protection, a disconnect within sight of the tub but set back from it, and bonding
             around the spa. The panel decides how big the job gets: if it has no space or spare capacity
-            for the spa breaker, that gets sorted first. The work has to be inspected, and most installs
-            take one day. We check the panel against the manufacturer’s requirements, then price it
-            before any conduit goes in.
+            for the spa breaker, that gets sorted first. So we start there, checking the panel against
+            the manufacturer’s requirements and pricing the job before any conduit goes in. Most
+            installs take one day from there, and the finished work has to be inspected.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Hot Tub Wiring
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Installing a hot tub adds comfort and value to your home. Safe, code-compliant hot tub wiring
-            ensures it operates properly and without risk.
+            Installing a hot tub adds comfort and value to your home, but only if the circuit
+            feeding it is right. Safe, code-compliant hot tub wiring is what lets it operate
+            properly and without risk.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            From breaker panel upgrades to complete tub wiring, we manage the entire process. Your spa
-            will operate safely, consistently, and efficiently from the start.
+            From breaker panel upgrades to complete tub wiring, we manage the entire process, so
+            one crew answers for every piece between the panel and the spa. That way your spa
+            operates safely and consistently from the first fill, and efficiently too.
           </p>
         </MainWithSidebar>
       </section>
@@ -145,7 +147,7 @@ export default function HotTubWiringPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/hottub-signs.webp)' }}
             role="img"
             aria-label="Electrical breaker panel and wiring"
@@ -166,8 +168,9 @@ export default function HotTubWiringPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Electrical mistakes can damage pumps, heaters, and control boards. More importantly,
-              improper installation increases safety risks.
+              Getting any of these wrong can damage the pumps, heaters, and control boards the
+              circuit feeds. The bigger worry is the people in the water, because an improper
+              installation raises the safety risk for everyone who uses the tub.
             </p>
           </div>
         </div>
@@ -192,13 +195,14 @@ export default function HotTubWiringPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              We also install the required disconnect within sight of the spa, as outlined by the
-              National Electrical Code. Jacuzzi electrical wiring includes weather-rated fittings that
-              protect the system from moisture and outdoor exposure year-round.
+              Because the tub sits outdoors, the outside parts of the job get as much care as the
+              panel. We install the required disconnect within sight of the spa, as outlined by the
+              National Electrical Code, and the Jacuzzi electrical wiring uses weather-rated fittings
+              that protect the system from moisture and outdoor exposure year-round.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing hot tub wiring requirements"
@@ -234,9 +238,10 @@ export default function HotTubWiringPage() {
             standards.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Mistakes in electrical work can cause equipment failure or serious injury. Because hot tubs
-            combine water and electricity, careful installation is critical. Professional hot tub wiring
-            ensures:
+            A mistake in any of those steps can cause equipment failure or serious injury, and with a
+            hot tub the stakes are higher than usual because water and electricity meet in the same
+            place. Careful installation is what keeps that combination safe, and professional hot tub
+            wiring ensures:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {proEnsures.map((p) => (
@@ -247,14 +252,16 @@ export default function HotTubWiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Hiring a licensed electrician protects your home and helps prevent future problems.
+            With those pieces handled by a licensed electrician, your home is protected and the spa
+            circuit is far less likely to cause problems years down the line.
           </p>
 
           {/* Safety benefits */}
           <h2 className="mt-12 section-title text-brand-700">Safety Benefits of Hot Tub Wiring</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Water increases electrical risk. Proper installation reduces that risk significantly.
-            Professional service provides:
+            Water increases electrical risk, and a hot tub puts the two side by side, so the
+            quality of the installation matters: done properly, it reduces that risk
+            significantly. Professional service provides:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {safety.map((s) => (
@@ -265,7 +272,8 @@ export default function HotTubWiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Safe tub wiring prevents dangerous situations before they occur.
+            Each of those checks closes off a way for current to reach the water, so safe tub wiring
+            prevents dangerous situations before they occur.
           </p>
 
           {/* Why us */}
@@ -307,8 +315,8 @@ export default function HotTubWiringPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Hot Tub Wiring Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Adding a spa? {site.name} provides professional hot tub wiring across {site.serviceArea}.
-              Call now or request an estimate.
+              If you are adding a spa, {site.name} provides professional hot tub wiring across {site.serviceArea},
+              so call now or request an estimate and we will start with a look at your panel.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

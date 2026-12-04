@@ -27,7 +27,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in St. Bernard',
-        body: 'In the village’s older houses and doubles, each room is planned around its daily use. Above the counters, small cans in the ceiling or a light over the sink put brightness on the cutting board rather than behind your shoulders. The living room starts from a wide first layer and then a gentler one on a mantel, shelf or row of framed photos. Bedrooms and baths take fixtures that sit right with the trim, and stairs and basements get coverage so every tread shows. Everything becomes one drawing. If a light quits, test a spare bulb, try the switch and look for a popped breaker.',
+        body: 'In the village’s older houses and doubles, each room is planned around its daily use. Above the counters, small cans in the ceiling or a light over the sink put brightness on the cutting board rather than behind your shoulders. The living room starts from a wide first layer and then a gentler one on a mantel, shelf or row of framed photos. Bedrooms and baths take fixtures that sit right with the trim, and stairs and basements get coverage so every tread shows. Room by room, it all becomes one drawing, so the house is lit as a whole rather than one fixture at a time. If a light quits in the meantime, test a spare bulb, try the switch and look for a popped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in St. Bernard',

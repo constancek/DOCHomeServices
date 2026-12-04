@@ -4,7 +4,7 @@ export const fortMitchell: LocationServiceCopy = {
   localParagraph:
     'Prewar houses and newer apartment buildings share Fort Mitchell, and its pipe calls split the same way. Census counts put about one in six homes at 1939 or earlier and the median at 1971, and roughly four in ten households rent. In the prewar houses we chase rusted steel water lines and iron stacks, and in the apartments, tired fittings and shared risers. Owners, landlords and tenants can use this page, and tenants should tell the owner first. A firm written price comes before any saw.',
   emergencyParagraph:
-    'Once a pipe splits behind plaster or drywall, it can wet two stories before the main gets shut, so locate the valve now. Moisture that lingers invites mold, which is rough on anyone with asthma. Exterior-wall lines are what freeze in a hard cold snap. In Fort Mitchell, most bursts get our plumber the same day, weekends included.',
+    'Once a pipe splits behind plaster or drywall, it can wet two stories before the main gets shut, so locate the valve now. Moisture that lingers afterward invites mold, which is rough on anyone with asthma. The lines most at risk are the ones in exterior walls, since those are what freeze in a hard cold snap. In Fort Mitchell, most bursts get our plumber the same day, weekends included.',
   commonIntro:
     'From prewar houses to newer apartment buildings in Fort Mitchell, these are the complaints we hear most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Fort Mitchell',
-        body: 'Two different kinds of damage show up in Fort Mitchell. In the prewar houses, steel water lines rust inward and choke, and iron stacks scale up and split, so drains slow and seams stay damp. In mid-century and newer housing, apartment buildings included, it’s more often stiff shutoffs, loosened couplings and exterior-wall lines that freeze in a hard cold snap. Roots can push into an old drain joint, and liquid drain openers chew at aging metal. Since a rusted riser and a loose coupling need very different repairs, we confirm the cause before quoting.',
+        body: 'Two different kinds of damage show up in Fort Mitchell. In the prewar houses, steel water lines rust inward and choke, and iron stacks scale up and split, so drains slow and seams stay damp. Those older drains face other threats too, since roots can push into an old joint and liquid drain openers chew at aging metal. In mid-century and newer housing, apartment buildings included, it’s more often stiff shutoffs, loosened couplings and exterior-wall lines that freeze in a hard cold snap. Since a rusted riser and a loose coupling need very different repairs, we confirm the cause before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Fort Mitchell',

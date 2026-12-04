@@ -27,7 +27,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mount Carmel',
-        body: 'Before naming a fixture, we ask what each room does on an ordinary weeknight. A kitchen with dinner cooked nightly wants strong light along the counters, and recessed cans often handle that neatly. A family room is happiest with gentle overhead fill and an accent on a fireplace, a gallery wall or bookcases. Where a corridor runs the length of the house, recessed lights can carry light down it without hot spots. Basements and garages need light reaching every wall. A dead light is worth a new bulb, a switch flick and a breaker check before anything bigger.',
+        body: 'Before naming a fixture, we ask what each room does on an ordinary weeknight. A kitchen with dinner cooked nightly wants strong light along the counters, and recessed cans often handle that neatly. A family room is happiest with gentle overhead fill and an accent on a fireplace, a gallery wall or bookcases. Where a corridor runs the length of the house, recessed lights can carry light down it without hot spots, and basements and garages need light reaching every wall. If an existing light goes dead, a new bulb, a switch flick and a breaker check are worth trying before anything bigger.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Carmel',

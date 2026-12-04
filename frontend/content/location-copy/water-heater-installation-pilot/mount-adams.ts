@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'On Mount Adams, a new water heater often goes into a house or double that’s older than its street-side looks suggest. Census figures show 50.2% of homes were built in 1939 or earlier and 66.1% are rented, much of it in doubles and small apartment buildings. So some jobs are basement tanks with old vents and valves, others are closet heaters on upper floors, and nearly all involve steep steps between our truck and the heater. If a repair would do, we say so.',
+    'On Mount Adams, a new water heater often goes into a house or double that’s older than its street-side looks suggest. Census figures show 50.2% of homes were built in 1939 or earlier and 66.1% are rented, much of it in doubles and small apartment buildings. Some jobs are basement tanks with old vents and valves, others are closet heaters on upper floors, and nearly all mean carrying gear up steep steps between our truck and the heater. Before anyone hauls a tank up those steps, we check whether a repair would do, and if it would, we say so.',
   emergencyParagraph:
-    'Leaking tank: find the cold valve on top and close it, then the gas valve or breaker. Notice gas and you leave, skip switches and relighting, and call the gas company outdoors. A carbon monoxide alarm sends everyone outside. Babies, aging parents and the sick can’t wait long. Same-day replacement on most calls, weekends included.',
+    'With a leaking tank, close the cold valve on top first and then the gas valve or breaker. Gas you can smell means leaving the house, keeping off the switches, not relighting anything and calling the gas company once you’re outdoors. When a carbon monoxide alarm goes off, everyone heads outside. Babies, aging parents and the sick can’t wait long, which is why most calls get a same-day replacement, weekends included.',
   commonIntro:
     'In Mount Adams we find heaters in old basements, in doubles and in upper-floor closets. Signs it’s time for a new one:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Adams',
-        body: 'Size it by people, bathrooms and the hour hot water is in heaviest use. Gas service is common in Mount Adams, and the simple choice is whatever fuel the house already has. Our technician inspects the vent, chimney and gas line, or the circuit for an electric unit, before quoting. The City of Cincinnati Department of Buildings & Inspections issues permits here, and we file the one you need. If a thermocouple or element would revive the old heater, you’ll hear it. We haul the old tank off. Tankless deserves one conversation at most.',
+        body: 'Size it by people, bathrooms and the hour hot water is in heaviest use. Gas service is common in Mount Adams, and the easy choice is to stay with whatever fuel the house already has. Before quoting, our technician inspects the vent, chimney and gas line, or the circuit if the unit is electric, and if a thermocouple or element would bring the old heater back, you’ll hear that first. Permits here come from the City of Cincinnati Department of Buildings & Inspections, and we file the one your job needs. The old tank leaves with us. Tankless deserves one conversation at most.',
       },
       {
         title: 'Financing a New Water Heater in Mount Adams',
-        body: 'Financing is available for a replacement heater, with an instant credit decision and no penalty for paying early. You approve a flat-rate price before the work starts, so a dead tank doesn’t have to wait on the budget. Owners of doubles and small buildings who need several heaters can finance them together and schedule the installs back to back. Ask about it when we quote.',
+        body: 'Financing is available for a replacement heater, with an instant credit decision and no penalty for paying early, so a dead tank doesn’t have to wait on the budget. The flat-rate price you approve before work starts is the figure the financing covers. If you own a double or small building and several heaters are due, they can be financed together and the installs scheduled back to back. Bring it up when we quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Water Heater Installation',

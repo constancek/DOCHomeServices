@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'About three in four households in Lincoln Heights rent, Census figures show, so owners and managers book most panel work. The typical building dates from the late 1960s or 1970s, wired before many households ran air conditioning, an electric range and electric heat together, and nearly half of homes heat with electricity. That’s when breakers trip and panels fill up. We check the panel, breakers, feeder and meter base first, and if one breaker is the whole problem, we fix just that at a price agreed beforehand.',
   emergencyParagraph:
-    'Same-day visits go to a panel giving off a smell like cooking insulation, a box that buzzes or is hot to the hand, charred metal, sparks, or a breaker that refuses to reset. Nobody should handle a wet panel. Leave the breaker alone if anything near it is damp or warm. Smoke means everyone out and a 911 call.',
+    'Same-day visits go to a panel giving off a smell like cooking insulation, a box that buzzes or is hot to the hand, charred metal, sparks, or a breaker that refuses to reset. While you wait, nobody should handle a wet panel, and the breaker stays alone if anything near it is damp or warm. Smoke means everyone out and a 911 call.',
   commonIntro:
     'Apartments from around the 1970s and the single houses near them tend to show the same warnings. In Lincoln Heights, these lead most calls:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Lincoln Heights',
-        body: 'Old walls don’t automatically mean a new panel in each apartment. If one breaker has died, a connection has gone loose or brown, or a lone circuit is faulty, that part gets fixed and the panel remains. Fuse boxes, panels with nowhere to add what a unit requires, burn damage, and panels whose parts nobody carries are swapped out. Owners get two prices and make the call. Tenants can first push the tripped breaker hard toward off, then back on. A GFCI by the kitchen sink, in the bathroom or on the patio may also need its button pressed, because it can feed other outlets down the line.',
+        body: 'Old walls don’t automatically mean a new panel in each apartment. If one breaker has died, a connection has gone loose or brown, or a lone circuit is faulty, that part gets fixed and the panel remains. Fuse boxes, panels with nowhere to add what a unit requires, burn damage, and panels whose parts nobody carries are swapped out. Owners get two prices and make the call. Before any of that, tenants can push the tripped breaker hard toward off, then back on, and check whether a GFCI by the kitchen sink, in the bathroom or on the patio needs its button pressed, because it can feed other outlets down the line.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Lincoln Heights',
-        body: 'A new panel for each apartment is matched to that unit’s present draw and to what the owner has in mind next, heat pumps for instance, rather than cloned from the old box. Should the meter bank, a meter base or the service line need upgrading for extra capacity, the scope widens, and owners hear why ahead of the quote. The electric utility cuts and restores power. Permit filing and the final inspection are handled by us.',
+        body: 'A new panel for each apartment is matched to that unit’s present draw and to what the owner has in mind next, heat pumps for instance, rather than cloned from the old box. Should the meter bank, a meter base or the service line need upgrading for extra capacity, the scope widens, and owners hear why ahead of the quote. On the day of the swap, the electric utility cuts and restores power, while permit filing and the final inspection are handled by us.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Lincoln Heights Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'What are signs a panel in Lincoln Heights needs replacing?',
-        a: 'Breakers that trip often, lights that flicker when the heat or air comes on, a burning smell, scorched spots, buzzing and a warm cover. A panel with no space for a needed circuit, or an old fuse box in a single house, also points to replacement.',
+        a: 'The common signs are breakers that trip often, lights that flicker when the heat or air comes on, a burning smell, scorched spots, buzzing and a warm cover. Capacity counts as well, so a panel with no space for a needed circuit, or an old fuse box in a single house, also points to replacement.',
       },
       {
         q: 'Can building maintenance staff swap a panel?',

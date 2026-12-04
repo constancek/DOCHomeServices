@@ -4,7 +4,7 @@ export const golfManor: LocationServiceCopy = {
   localParagraph:
     'In Golf Manor a water heater call is as likely to come from a tenant in a two-family or fourplex as from a homeowner. Census figures show half the homes are rented and about a third of units sit in buildings of three or four. Most went up between 1940 and 1959, so tanks share cramped basements with old vent pipes and valves, often one heater per unit. We work out which tank failed and why, then quote it before anything is touched.',
   emergencyParagraph:
-    'Leaking tank: shut the cold supply valve over it, then its gas or breaker. Gas odor means everybody out, hands off the switches, and the gas company called from the sidewalk; a carbon monoxide alarm, the same. A baby, an older relative or someone unwell shouldn’t wait, and most calls are same day, weekends included.',
+    'If the tank is leaking, shut the cold supply valve over it, then its gas or breaker. A gas odor means everybody out, hands off the switches, and the gas company called from the sidewalk, and a carbon monoxide alarm calls for the same. A baby, an older relative or someone unwell shouldn’t wait, and most calls are same day, weekends included.',
   commonIntro:
     'Golf Manor water heaters sit in mid-century houses and small multi-unit buildings, often side by side in one basement. These calls come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Golf Manor?',
-        body: 'The building’s age settles nothing here; check the date on the heater’s label. A failed thermocouple, gas control, element, thermostat, anode rod, dip tube or relief valve is a repair on a tank that’s otherwise sound. A tank that weeps from its shell is done, and we replace it. In a two-family or fourplex, each unit’s heater gets its own diagnosis and its own price. You see the repair and the replacement priced together and make the call. Tankless is an option where the venting allows, but we only raise it if you ask.',
+        body: 'The building’s age settles nothing here; check the date on the heater’s label. A failed thermocouple, gas control, element, thermostat, anode rod, dip tube or relief valve is a repair on a tank that’s otherwise sound, while a tank that weeps from its shell is done, and we replace it. In a two-family or fourplex, each unit’s heater gets its own diagnosis and its own price, with the repair and the replacement priced together so you can make the call. Tankless is an option where the venting allows, but we only raise it if you ask.',
       },
     ],
     whyTitle: 'Why Golf Manor Landlords and Residents Call Us for Water Heater Repair',
@@ -42,7 +42,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Golf Manor?',
-        a: 'We can’t say until we’ve seen the heater. The part sets most of the price, and gas and electric tanks use different parts. A thermocouple is a short job; a gas control valve is more. You get a flat rate to approve, and weekend visits carry no overtime fees.',
+        a: 'We can’t say until we’ve seen the heater, because the part sets most of the price and gas and electric tanks use different parts. A thermocouple is a short job, while a gas control valve is more. Once we know which it is, you get a flat rate to approve, and weekend visits carry no overtime fees.',
       },
       {
         q: 'Is it worth repairing an older water heater in Golf Manor?',

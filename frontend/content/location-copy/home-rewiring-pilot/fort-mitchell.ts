@@ -12,7 +12,7 @@ export const fortMitchell: LocationServiceCopy = {
     },
     {
       q: 'I own a rental with old wiring in Fort Mitchell. Where do I start?',
-      a: 'Start with a test of each unit. Tenants should report problems to you in writing, and you or your manager book the work. We quote a partial job, plus a whole-building rewire beside it where wiring fails throughout. We wire buildings and keep out of leases, and we schedule around the tenants.',
+      a: 'Start with a test of each unit, which shows whether the trouble sits in a few circuits or runs through the building. Tenants should report problems to you in writing, and you or your manager book the work. We quote a partial job, plus a whole-building rewire beside it where wiring fails throughout, and we schedule around the tenants while keeping out of the leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Fort Mitchell',
-        body: 'Rewiring a pre-war house swaps knob-and-tube or cloth-covered runs for grounded cable, and that cuts both shock and fire risk. Faulty wiring is one of the leading causes of house fires, especially where old insulation has gone brittle. Added circuits let a modern kitchen, central air and larger appliances run without lights dimming. In a postwar house or apartment, balancing loads steadies the whole system. The work meets current code, adds resale value in districts buyers already seek out, and leaves room for smart devices and new lighting.',
+        body: 'Rewiring a pre-war house swaps knob-and-tube or cloth-covered runs for grounded cable, and that cuts both shock and fire risk. The fire side weighs heaviest, since faulty wiring is one of the leading causes of house fires, especially where old insulation has gone brittle. Added circuits then let a modern kitchen, central air and larger appliances run without the lights dimming each time something kicks on. In a postwar house or apartment, balancing the loads across circuits steadies the whole system. Either way, the finished work meets current code, adds resale value in districts buyers already seek out, and leaves room for smart devices and new lighting.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Fort Mitchell',

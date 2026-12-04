@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Mulberry is mostly newer housing, so water heater calls here are usually a part that wore out or a tank that has reached the end of its run. Census figures put the median home at 1988, and 40.7% of units are in buildings of five or more, with plenty of townhouses besides. Condo and apartment heaters often sit in a utility closet with little clearance. Mulberry is unincorporated Miami Township, not part of Milford. We diagnose the heater and price the repair before we start.',
+    'Mulberry is mostly newer housing, so water heater calls here are usually a part that wore out or a tank that has reached the end of its run. Census figures put the median home at 1988, and 40.7% of units are in buildings of five or more, with plenty of townhouses besides. Condo and apartment heaters often sit in a utility closet with little clearance. Mulberry is also unincorporated Miami Township, not part of Milford. Whatever the setup, we diagnose the heater and price the repair before we start.',
   emergencyParagraph:
-    'Water spreading from a tank in a Mulberry condo can reach a neighbor, so close the cold-water valve at the top and cut the gas or breaker. With a gas smell, get out, leave switches alone, and call the gas company outside. A carbon monoxide alarm clears the house. Same day on most calls, weekends included.',
+    'Water spreading from a tank in a condo in Mulberry can reach a neighbor, so close the cold-water valve at the top and cut the gas or breaker. If you smell gas, get out, leave switches alone, and call the gas company from outside. If a carbon monoxide alarm sounds, everyone leaves the house. We reach most calls the same day, weekends included.',
   commonIntro:
     'In Mulberry most heaters went in with homes built since 1980, many of them townhouses and condos. Expect one of these:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Start with the easy causes. A long run of showers can empty a townhouse-sized tank, so let it recover. Turn the temperature dial back if someone brushed it. For an electric heater, open the panel and check its breaker. If the gas valve was turned off, turn it back on. Those fix it often enough that we’d rather you try them first. Call us when the hot water turns rusty, the tank pops and rumbles, or an electric heater only gets lukewarm. We look, explain what we found, give a flat price, and test the hot water afterward.',
+        body: 'Start with the easy causes. A long run of showers can empty a townhouse-sized tank, so give it time to recover, and turn the temperature dial back if someone brushed it. For an electric heater, open the panel and check its breaker, and if the gas valve on a gas heater was turned off, turn it back on. Those fix it often enough that we’d rather you try them first. The signs that need us are hot water that turns rusty, a tank that pops and rumbles, or an electric heater that only gets lukewarm. We look, explain what we found, give a flat price, and test the hot water afterward.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mulberry?',
-        body: 'Judge by the heater’s label, not the house. A Mulberry home from the late 1980s may be on its first heater or its third. A worn element, thermostat, relief valve or anode rod is a repair. A broken dip tube, which lets cold water mix into the hot, is a repair too. Once the steel tank leaks from its body, replacement is the only answer. We price repair and replacement so you can compare them. If an association has rules on replacements, we work to them. Tankless fits some layouts; we’ll quote it only if you ask.',
+        body: 'Judge by the heater’s label, not the house, because a Mulberry home from the late 1980s may be on its first heater or its third. A worn element, thermostat, relief valve or anode rod is a repair, and so is a broken dip tube, the part that lets cold water mix into the hot once it fails. When the steel tank leaks from its body, though, replacement is the only answer. We price repair and replacement side by side so you can compare them, and if an association has rules on replacements, we work to them. Tankless fits some layouts, but we’ll quote it only if you ask.',
       },
     ],
     whyTitle: 'Why Mulberry Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Newer townhouses and condos in Mulberry tend to need one part, not a new heater, and we fix that. Technicians are licensed and insured, and the flat-rate price is settled before we begin.',
+      'Newer townhouses and condos in Mulberry tend to need one part, not a new heater, and we fix that part. The technicians who do it are licensed and insured, and the flat-rate price is settled before we begin.',
     sharedFaqs: [
       {
         q: 'What does it cost to fix a water heater in Mulberry?',
@@ -46,7 +46,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace a water heater in Mulberry?',
-        a: 'Repair when the tank is sound and one part failed, which is common in newer homes. Replace when the tank body leaks. The install date on the label helps, and we give you both prices so the call is yours.',
+        a: 'Repair when the tank is sound and one part failed, which is common in newer homes, and replace when the tank body leaks. The install date on the label helps settle the closer cases, and we give you both prices so the call is yours.',
       },
       {
         q: 'Why does the hot water in my Mulberry home run out so quickly?',

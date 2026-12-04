@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Along Clough Pike and the streets off it, Dry Run is almost entirely owner-occupied houses, and the typical drain call is a disposal-fed kitchen line gummed with fat or a busy shower knotted with hair. Census figures put the median home at 1986, with close to two in three built in 1980 or later. An aging sewer is rarely the trouble yet, although trees planted with the house can reach the lateral by now. You approve a flat rate before we start.',
   emergencyParagraph:
-    'When the main backs up into a lower-level bath or floor drain, the sewage is a health threat to young kids and anyone with a weak immune system. Drywall and carpet keep wicking it up while it sits. Shut off the dishwasher and washer and stop flushing. Most backups get cleared the same day, weekends included.',
+    'When the main backs up into a lower-level bath or floor drain, the sewage is a health threat to young kids and anyone with a weak immune system, and the damage grows while it sits, because drywall and carpet keep wicking it up. Shut off the dishwasher and washer and stop flushing so nothing more goes down the line. Most backups get cleared the same day, weekends included.',
   commonIntro:
     'Dry Run is nearly all houses built in the last few decades, and these four drain signs come up most in them.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Dry Run',
-        body: 'In Dry Run, kitchen lines bring in more calls than anything else. Fat cools and sticks inside the pipe, and the disposal keeps feeding scraps onto it. Bathroom drains follow, especially where several showers run every morning, so hair and soap scum pile up quickly. Toilets clog on paper and wipes. If drains on two floors slow at the same time, the main is blocked. A strainer pulled clean and a plunger take care of many shower clogs. A full cleaning removes the buildup entirely, so flow comes back all the way and the odor leaves with it.',
+        body: 'In Dry Run, kitchen lines bring in more calls than anything else, because fat cools and sticks inside the pipe and the disposal keeps feeding scraps onto it. Bathroom drains follow, especially where several showers run every morning, so hair and soap scum pile up quickly, and toilets clog on paper and wipes. If drains on two floors slow at the same time, the trouble sits deeper, because the main is blocked. For a single shower, a strainer pulled clean and a plunger take care of many clogs. A full cleaning goes further and removes the buildup entirely, so flow comes back all the way and the odor leaves with it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Dry Run',
-        body: 'Picking the tool comes after finding the clog. On a main line, or a clog that came back, that means a camera run from the cleanout. A snake frees a clog sitting in one spot, like a bathroom sink. Hydro jetting is water at high pressure that strips grease from the pipe walls, our pick for kitchen lines, mains and repeat clogs. Even in a house built since 1980, a returning clog can come from roots or a damaged, sagging section, and the camera tells which. Damage is a repair. Every drain gets tested, and we leave prevention pointers and an optional yearly cleaning.',
+        body: 'Picking the tool comes after finding the clog, and on a main line, or a clog that came back, that means a camera run from the cleanout. A snake frees a clog sitting in one spot, like a bathroom sink. Hydro jetting is water at high pressure that strips grease from the pipe walls, and it’s our pick for kitchen lines, mains and repeat clogs. Even in a house built since 1980, a returning clog can come from roots or a damaged, sagging section, and the camera tells which; damage calls for a repair rather than another cleaning. Every drain gets tested before we leave, along with prevention pointers and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Dry Run',
@@ -42,7 +42,7 @@ export const dryRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Drain Cleaning',
     whyParagraph:
-      'When a clog keeps returning in Dry Run, our licensed plumbers look with a camera. They clear it fully instead of poking through, reach most calls the same day and quote a flat rate first.',
+      'When a clog keeps returning in Dry Run, our licensed plumbers look with a camera so they can clear it fully instead of poking through. They reach most calls the same day and quote a flat rate first.',
     sharedFaqs: [
       {
         q: 'How much will drain cleaning cost in Dry Run?',

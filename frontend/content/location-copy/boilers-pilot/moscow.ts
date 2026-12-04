@@ -42,7 +42,7 @@ export const moscow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Moscow Homeowners Call Us',
     whyParagraph:
-      'Moscow is a small river village where most people own old houses. We send a licensed, insured, drug-tested technician, quote a flat rate up front and stand behind it: we make it right, or you don’t pay.',
+      'Moscow is a small river village where most people own old houses, and the technician we send to one of them is licensed, insured and drug-tested. You get a flat rate quoted up front, and we stand behind it: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in Moscow?',
@@ -54,7 +54,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'Why are the radiators upstairs in my Moscow house cold?',
-        a: 'Water and heat reach the far radiators last, so they show problems first. Air at the top of the radiator is the usual reason; bleed it. On a hot water system, also check the pressure after bleeding. Still cold after that, and it is likely a stuck radiator valve or a circulator that has weakened.',
+        a: 'Water and heat reach the far radiators last, so they show problems first. Air trapped at the top of the radiator is the usual reason, and bleeding it lets that air out; on a hot water system, check the pressure after bleeding too. If they’re still cold after that, it is likely a stuck radiator valve or a circulator that has weakened.',
       },
     ],
   },

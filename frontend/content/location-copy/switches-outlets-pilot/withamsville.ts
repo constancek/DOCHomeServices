@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Along Ohio Pike, the houses from the 1940s and 50s and the apartment complexes bring us different outlet calls. Census counts put roughly three in ten homes in Withamsville in those decades, when garages and basements got plain receptacles and kitchens got few. Later buildings more often need worn devices swapped or USB outlets added. Renters make up just over half of households, so landlords book many of these jobs. We test the outlet, circuit and panel first, say so when a reset was enough, and price real work upfront.',
   emergencyParagraph:
-    'Some outlet calls can’t wait in Withamsville. A hot, smoking, sparking or scorched receptacle or switch, a shock from a fixture, a melted plug and a breaker that trips after a reset all qualify. Flip the circuit off only if the panel is dry and reachable. Call 911 for smoke or fire. Most visits happen that day, weekends too.',
+    'Some outlet calls can’t wait in Withamsville. A hot, smoking, sparking or scorched receptacle or switch, a shock from a fixture, a melted plug and a breaker that trips after a reset all qualify. Until we arrive, flip the circuit off only if the panel is dry and reachable, and call 911 for smoke or fire. Most visits happen that day, weekends too.',
   commonIntro: 'Across houses and apartments in Withamsville, these are the four we fix most.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Withamsville',
-        body: 'Garages and basements are the rooms where we most often find GFCIs missing around Withamsville, especially in houses from the 1940s and 50s. Code now expects them there, along with kitchens, bathrooms and outdoors. Each one reads the current headed out to a tool or appliance against the current returning. A gap means leakage to ground, and a person on a damp concrete floor can be that path, so the GFCI drops the power quickly. Water itself isn’t what it reacts to. For apartments and newer houses, USB receptacles at counters and bedsides save hunting for adapters.',
+        body: 'Garages and basements are the rooms where we most often find GFCIs missing around Withamsville, especially in houses from the 1940s and 50s, and code now expects them there, along with kitchens, bathrooms and outdoors. Each one reads the current headed out to a tool or appliance against the current returning. A gap means leakage to ground, and a person on a damp concrete floor can be that path, so the GFCI drops the power quickly; water itself isn’t what it reacts to. While we’re updating outlets, apartments and newer houses often get USB receptacles at counters and bedsides as well, which saves hunting for adapters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Withamsville',

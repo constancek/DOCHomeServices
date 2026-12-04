@@ -8,7 +8,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What should I do about a dead ceiling light in my rental in Lincoln Heights?',
-      a: 'Write to your landlord or property manager describing what the light does. Under ORC 5321.04 (A)(4), Ohio landlords carry the duty of keeping fixtures they supply in good and safe working order. We repair wiring, not rental agreements. Swapping the bulb first costs nothing to try.',
+      a: 'Write to your landlord or property manager describing what the light does, though swapping the bulb first costs nothing to try. Under ORC 5321.04 (A)(4), Ohio landlords carry the duty of keeping fixtures they supply in good and safe working order, so the owner arranges the repair. We repair wiring, not rental agreements.',
     },
     {
       q: 'In a managed complex in Lincoln Heights, can residents book an electrician directly?',
@@ -31,11 +31,11 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Lincoln Heights',
-        body: 'Small village, same physics. Whatever hangs overhead is held by one metal or plastic box, so a weighty piece demands a box listed for that load, and blades spinning under a light kit demand a fan-rated box. A few 1970s ceilings in the village were wired without grounding, and we fix that ahead of metal fixtures. Bringing light to a dark spot means fresh cable, a switch placed sensibly and, in most places here, a permit, which we obtain. Owners see one number covering every unit.',
+        body: 'Lincoln Heights is a small village, but the physics are the same as anywhere. Whatever hangs overhead is held by one metal or plastic box, so a weighty piece demands a box listed for that load, and blades spinning under a light kit demand a fan-rated box. A few 1970s ceilings in the village were wired without grounding, and we fix that ahead of metal fixtures. Bringing light to a dark spot is more work, since it means fresh cable, a switch placed sensibly and, in most places here, a permit, which we obtain. For owners, the quote is one number covering every unit.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Lincoln Heights',
-        body: 'Modern fixtures run on LED bulbs almost across the board, giving steady light on less current, lasting for years and staying cool. For landlords, that means fewer dead-bulb calls from tenants. Kitchens gain the most from task light over the counters instead of one dim center globe. Corridors and stairwells need fixtures spaced to leave no dark patches, and living rooms feel better with more than one source.',
+        body: 'Modern fixtures run on LED bulbs almost across the board, giving steady light on less current, lasting for years and staying cool, which for landlords means fewer dead-bulb calls from tenants. Where the light goes matters as much as the bulb inside it. Kitchens gain the most from task light over the counters instead of one dim center globe, corridors and stairwells need fixtures spaced to leave no dark patches, and living rooms feel better with more than one source.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         q: 'Can fixtures in several apartments be replaced on one trip?',
-        a: 'Often, yes. One visit covers most work, stretched or shortened by how many fixtures and splices are waiting. Plain swaps across three or four apartments go briskly; a brand-new ceiling location or a worn box needing replacement slows things.',
+        a: 'Often, yes, since one visit covers most work. How long it runs depends on how many fixtures and splices are waiting: plain swaps across three or four apartments go briskly, while a brand-new ceiling location or a worn box needing replacement slows things.',
       },
       {
         q: 'Should landlords put LED fixtures in rental units?',

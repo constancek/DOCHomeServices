@@ -8,11 +8,11 @@ export const covington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you repipe a two- to four-unit building in Covington with tenants living there?',
-      a: 'Yes. Planning happens with ownership, one apartment after another, and each unit loses water only briefly while its fresh lines connect. Landlords receive the timetable early so residents know when to fill a kettle or shower ahead.',
+      a: 'Yes. We plan it with ownership, one apartment after another, so each unit loses water only briefly while its fresh lines connect. Landlords receive the timetable early and can pass it on, so residents know when to fill a kettle or shower ahead.',
     },
     {
       q: 'I rent in Covington and the water comes out rusty. What should I do?',
-      a: 'Write to your landlord or property manager, noting when you first saw it. Building owners are the ones who schedule plumbing work. We regularly work for landlords across the city and can examine supply lines once ownership calls.',
+      a: 'Write to your landlord or property manager, noting when you first saw it, because building owners are the ones who schedule plumbing work. We regularly work for landlords across the city, so once ownership calls, we can examine the supply lines the rusty water is coming through.',
     },
   ],
   overrides: {
@@ -44,15 +44,15 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do I tell if a building in Covington needs a repipe?',
-        a: 'Patterns matter more than one leak. Drips returning across different units or rooms, brownish or yellowish water, weak flow building-wide, knocking pipes and crusty exposed steel all mean supply line is wearing out. A walk-through by our plumber confirms it.',
+        a: 'Patterns matter more than one leak. Drips that keep returning across different units or rooms, brownish or yellowish water, weak flow building-wide, knocking pipes and crusty exposed steel all mean the supply line is wearing out, and the case gets stronger when several show up together. A walk-through by our plumber confirms it.',
       },
       {
         q: 'How long does a repipe take in Covington, and is the water off throughout?',
-        a: 'Smaller houses finish sooner than full buildings. Apartments keep their water for most of each day; it goes off unit by unit only while a new branch is being joined. Tenants, or the household in a single house, get word before every shutoff.',
+        a: 'Smaller houses finish sooner than full buildings, and the water stays on for most of the job. Apartments keep their water for most of each day; it goes off unit by unit only while a new branch is being joined. Tenants, or the household in a single house, get word before every shutoff.',
       },
       {
         q: 'What does whole-house repiping cost in Covington?',
-        a: 'Size of the house or building, fixture count and PEX versus copper drive it. Following our walk-through, one figure goes on paper, and work begins once you approve. Phone quotes are something we avoid, and financing is available.',
+        a: 'The size of the house or building, the fixture count and PEX versus copper drive it. After our walk-through, one figure goes on paper, and work begins once you approve it. We avoid phone quotes because those three things are only clear once we’ve seen the house, and financing is available if you’d rather spread the cost.',
       },
     ],
   },

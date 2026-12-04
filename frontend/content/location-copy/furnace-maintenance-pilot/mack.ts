@@ -27,15 +27,15 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mack',
-        body: 'Furnaces in Mack are mostly builder-installed units from the 1980s and 90s, so the visit is less about old chimneys and more about the parts that wear with use. A dirty filter comes out. We clean the blower wheel, check the motor, and make sure the thermostat starts and stops the furnace on cue. Connections get tightened. The limit switch, flame sensor and pressure switch each get tested, since these are what shut a furnace down. We light the burners, watch the igniter and flame, inspect the heat exchanger for cracks and follow the vent outside. A full cycle confirms it. You approve any repair price first.',
+        body: 'Furnaces in Mack are mostly builder-installed units from the 1980s and 90s, so the visit is less about old chimneys and more about the parts that wear with use. We start by pulling the dirty filter, cleaning the blower wheel, checking the motor and making sure the thermostat starts and stops the furnace on cue, tightening connections along the way. The limit switch, flame sensor and pressure switch each get tested, since these are what shut a furnace down. Then we light the burners, watch the igniter and flame, inspect the heat exchanger for cracks and follow the vent outside, and a full cycle confirms it all works together. You approve any repair price first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking if the original furnace has never been opened, if you bought the house without a service history, if a burnt-dust smell carries on after the first few days of heat, if the blower has started to squeal or rattle, or if the burners shut off early and relight. Not worth booking if a tune-up was done last fall and nothing has changed. A furnace that has stopped making heat is a Furnace Repair call. A cracked heat exchanger we’ve already confirmed means keeping that money for the replacement. Heat pump and boiler homes book those services. You can change filters and keep vents clear.',
+        body: 'A tune-up is worth booking if the original furnace has never been opened, if you bought the house without a service history, if a burnt-dust smell carries on after the first few days of heat, if the blower has started to squeal or rattle, or if the burners shut off early and relight. If a tune-up was done last fall and nothing has changed since, it isn’t worth booking yet. Some problems belong to a different visit altogether: a furnace that has stopped making heat is a Furnace Repair call, and a cracked heat exchanger we’ve already confirmed means keeping that money for the replacement. Heat pump and boiler homes book those services instead. Between visits, you can change filters and keep vents clear yourself.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mack',
-        body: 'In Mack, gas is the main fuel, so the gas side gets the attention: igniter and burners, flame sensor, a check for leaks at the gas line connection, the heat exchanger and the vent pipe. Electric heat is common enough here that we also see electric furnaces; for those it’s elements, sequencers, wiring and airflow. Some electric homes turn out to run a heat pump, which is a separate service.',
+        body: 'In Mack, gas is the main fuel, so the gas side gets the attention: igniter and burners, flame sensor, a check for leaks at the gas line connection, the heat exchanger and the vent pipe. Electric heat is common enough here that we also see electric furnaces, and for those the visit covers elements, sequencers, wiring and airflow. Some of those electric homes turn out to run a heat pump instead, which is a separate service.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Mack?',
-        a: 'We give a flat price up front. The fuel type matters, and so does where the furnace sits; a finished basement with a tight closet takes a little more care. A part that turns out worn gets a separate quote, and you decide if we replace it.',
+        a: 'We give a flat price up front, and two things shape it: the fuel type, and where the furnace sits, since a finished basement with a tight closet takes a little more care to work in. If a part turns out to be worn during the visit, it gets its own separate quote, and you decide whether we replace it.',
       },
       {
         q: 'What is the right time of year for a furnace tune-up?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 50.7% of homes in Springdale to 1960 through 1979, and many of those were built with ducts, so a new AC is usually a swap onto ductwork that has carried a system or two already. We leak-test it before sizing anything. About 40.9% of households rent, many in large complexes where the owner decides. Townhouses squeeze the condenser into tighter spots. You see a flat price before we start, and if a repair is enough, we’ll tell you.',
+    'Census figures date 50.7% of homes in Springdale to 1960 through 1979, and many of those were built with ducts, so a new AC is usually a swap onto ductwork that has carried a system or two already. We leak-test it before sizing anything. About 40.9% of households rent, many in large complexes where the owner decides, and townhouses add their own wrinkle by squeezing the condenser into tighter spots. You see a flat price before we start, and if a repair is enough, we’ll tell you.',
   emergencyParagraph:
-    'A house that won’t cool puts older adults, infants and anyone with breathing trouble at real risk. Expect about 21 days a year at 90F or higher, by National Weather Service counts. If something smells burnt or a breaker won’t stay on, leave the system off. When the unit is stocked, we usually replace it that day, Sunday included.',
+    'A house that won’t cool puts older adults, infants and anyone with breathing trouble at real risk, and that heat comes often here: expect about 21 days a year at 90F or higher, by National Weather Service counts. If something smells burnt or a breaker won’t stay on, leave the system off rather than forcing it to run. When the unit is stocked, we usually replace it that day, Sunday included.',
   commonIntro:
     'Across the houses, townhouses and apartment complexes of Springdale, these signs usually mean it’s time to price a new AC.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Springdale',
-        body: 'The old label tells us what someone installed, not what the house needs. We run a heat-gain calculation for a Cincinnati summer, because an AC that’s too big cycles in short bursts and leaves rooms clammy. Ductwork from the 1960s and 1970s gets tested for leaks and size, and the condenser is matched to the indoor coil and the furnace or air handler. Townhouse units need clearance on each side, and some older panels need a new circuit. Heat pumps suit some houses here. The city permit is pulled first, and the old unit and refrigerant leave on our truck.',
+        body: 'The old label tells us what someone installed, not what the house needs. We run a heat-gain calculation for a Cincinnati summer, because an AC that’s too big cycles in short bursts and leaves rooms clammy. Ductwork from the 1960s and 1970s gets tested for leaks and size, and the condenser is matched to the indoor coil and the furnace or air handler. The site has its own demands, since townhouse units need clearance on each side and some older panels need a new circuit. Heat pumps suit some houses here, and we bring them up where they fit. The city permit is pulled first, and the old unit and refrigerant leave on our truck.',
       },
       {
         title: 'Financing a New AC in Springdale',
-        body: 'Not everyone has a replacement fund, and that’s fine. Our financing hands back an instant credit decision when approved, and nothing is added if you pay it down sooner. The price is flat and agreed before we touch the old unit, so cooling returns this week. Complex owners or anyone with a few rentals in Springdale can finance several systems in one go.',
+        body: 'Not everyone has a replacement fund, and that’s fine. Our financing hands back an instant credit decision when approved, and nothing is added if you pay it down sooner. Because the price is flat and agreed before we touch the old unit, cooling returns this week rather than once the savings catch up. Complex owners or anyone with a few rentals in Springdale can finance several systems in one go.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for AC Installation',

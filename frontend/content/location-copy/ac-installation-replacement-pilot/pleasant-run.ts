@@ -42,7 +42,7 @@ export const pleasantRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for AC Installation',
     whyParagraph:
-      'Ranches and split-levels with a condenser in the back yard make up most installs we do in Pleasant Run. Each technician is licensed, insured and background-checked, your price is set in writing first, and weekend work carries no overtime.',
+      'Ranches and split-levels with a condenser in the back yard make up most installs we do in Pleasant Run, and every technician we send is licensed, insured and background-checked. Your price is set in writing first, and weekend work carries no overtime.',
     sharedFaqs: [
       {
         q: 'How do you price a new air conditioner in Pleasant Run?',

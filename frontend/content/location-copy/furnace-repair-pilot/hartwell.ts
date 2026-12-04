@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Gas furnaces account for most Hartwell heating work. Census figures put 60.1% of homes here on utility gas, about a third on electricity and a small group on propane. Two of every three houses predate 1960, so today’s furnace is rarely the first one in that basement, and it often feeds ductwork that has served several furnaces before it. Renters make up 64.4% of households, which puts the repair decision with the owner. Before any part comes out, you hear what broke and what fixing it costs.',
+    'Most of our heating work in Hartwell is on gas furnaces. Census figures put 60.1% of homes here on utility gas, about a third on electricity and a small group on propane. Two of every three houses predate 1960, so today’s furnace is rarely the first one in that basement, and it often feeds ductwork that has served several furnaces before it. Renters make up 64.4% of households, so in many homes the repair decision sits with the owner rather than the tenant. Whoever makes the call hears what broke and what fixing it costs before any part comes out.',
   emergencyParagraph:
     'Hartwell averages around 100 nights a year at or below freezing, going by NOAA normals for CVG. Without heat on nights like that, infants, grandparents and people fighting an illness get chilled first, and water lines along outside walls can freeze. Gas, electric or propane, we fix the furnace on the same day for most callers, Saturday and Sunday too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const hartwell: LocationServiceCopy = {
     },
     {
       q: 'Will a new furnace in Hartwell need a city permit?',
-      a: 'Yes. Every Hartwell address falls under Cincinnati’s Department of Buildings & Inspections, which issues the mechanical permit for furnace replacements. Ordinary repairs, like swapping an igniter or a blower motor on the existing unit, go ahead without one. On replacement jobs our office files that paperwork, so it isn’t on your list.',
+      a: 'Yes. Every address in Hartwell falls under Cincinnati’s Department of Buildings & Inspections, which issues the mechanical permit for furnace replacements. Ordinary repairs, like swapping an igniter or a blower motor on the existing unit, go ahead without one. On replacement jobs our office files that paperwork, so it isn’t on your list.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Five checks come first. The thermostat needs to read heat and have working batteries. The service switch by the furnace should be up and the breaker untripped. A grey, matted filter needs replacing. The blower door has to sit square, because most furnaces stay off with it loose. If one of those brings the heat back, nobody needs to come out. For a gas odor indoors, walk out, keep your hands off light switches, and ring the gas company once you’re clear of the building. A sounding carbon monoxide alarm sends the whole household outside before anything else. On a visit we test, explain, then quote.',
+        body: 'Five checks come first. The thermostat needs to read heat and have working batteries, the service switch by the furnace should be up, and the breaker should be untripped. A gray, matted filter needs replacing. The blower door has to sit square, because most furnaces stay off with it loose. If one of those brings the heat back, nobody needs to come out. Two situations skip the checklist entirely: for a gas odor indoors, walk out, keep your hands off light switches, and ring the gas company once you’re clear of the building, and a sounding carbon monoxide alarm sends the whole household outside before anything else. On a visit we test, explain, then quote.',
       },
       {
         title: 'Repair or Replace Your Furnace in Hartwell?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'Over-the-Rhine furnace repair happens inside buildings far older than any furnace. Census figures show 70.1% of homes here were built in 1939 or earlier, and most sit in buildings with two or more units, so the heating is a later addition fitted into a closet or a basement. Heat is split almost evenly between electricity and gas. Seven in ten households rent, so the owner or manager usually approves the repair. We trace the fault and give a price before any work starts.',
+    'Furnace repair in Over-the-Rhine happens inside buildings far older than any furnace. Census figures show 70.1% of homes here were built in 1939 or earlier, and most sit in buildings with two or more units, so the heating is a later addition fitted into a closet or a basement. Heat is split almost evenly between electricity and gas, so we work on both kinds of system. Seven in ten households rent, which means the owner or manager usually approves the repair. We trace the fault and give a price before any work starts.',
   emergencyParagraph:
     'January’s normal low at CVG is about 23 degrees, per NOAA, and a top-floor OTR flat with a dead furnace cools quickly. Infants, older residents and anyone ill feel it soonest, and plumbing in an unheated building can freeze. Gas and electric furnace repairs here usually happen the day you call, including Saturdays and Sundays.',
   commonIntro:
@@ -38,7 +38,7 @@ export const overTheRhine: LocationServiceCopy = {
     ],
     whyTitle: 'Why Over-the-Rhine Landlords and Residents Call Us for Heating',
     whyParagraph:
-      'OTR owners hear what broke before they approve a flat price, and a Saturday night call costs what a Tuesday morning one does. Our technicians are licensed and insured, and each one cleared a background check and drug screening.',
+      'OTR owners hear what broke before they approve a flat price, and that price holds whether you call on a Saturday night or a Tuesday morning. The technicians who come out are licensed and insured, and each one cleared a background check and drug screening.',
     sharedFaqs: [
       {
         q: 'How much is furnace repair in Over-the-Rhine?',
@@ -46,7 +46,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older furnace in an OTR building?',
-        a: 'Usually, if one part gave out and the heat exchanger tests sound. Nearly every OTR building predates 1940, but the building’s age tells you nothing about the furnace. A cracked exchanger or a furnace on its third breakdown is where we write up repair and replacement prices for the owner to compare.',
+        a: 'Usually, if one part gave out and the heat exchanger tests sound. Nearly every building in OTR predates 1940, but the building’s age tells you nothing about the furnace inside it. A cracked exchanger or a furnace on its third breakdown is where we write up repair and replacement prices for the owner to compare.',
       },
       {
         q: 'Why does my OTR furnace blow cold air?',

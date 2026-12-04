@@ -4,7 +4,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
     'Furnace work in East Price Hill is one of two kinds. In the older blocks, where the median house dates to 1938, the furnace sits in a basement, often exhausts into a masonry chimney, and blows through ducts drawn for an older unit. The streets built up in the 1960s are closer to a straight swap. Census figures put gas heat in 61% of homes and renters in 63.2%, so landlords sign off on plenty. You’ll know the full cost first, and you’ll hear it when a repair will do.',
   emergencyParagraph:
-    'With January lows near 23F, no heat is urgent for babies, grandparents and anyone ill, as is a furnace shut off over a cracked heat exchanger. Anyone who smells gas should get outside without using a switch and then ring the gas company. Nobody stays in once a CO alarm sounds. Stocked furnaces usually go in that day, weekends too.',
+    'With January lows near 23F, losing heat is urgent for babies, grandparents and anyone ill, and so is a furnace shut off over a cracked heat exchanger. If anyone smells gas, they should get outside without using a switch and then ring the gas company, and once a CO alarm sounds, nobody stays in. When the furnace you need is in stock, it usually goes in that day, weekends too.',
   commonIntro:
     'From cellars under houses near Warsaw Avenue to closets in apartment buildings, these are the warnings we see in East Price Hill:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in East Price Hill',
-        body: 'We size it from the house, tallying what its walls and windows lose on a cold Cincinnati night, instead of copying the old nameplate. A furnace that’s too large flicks on and off and heats unevenly. Gas is common in East Price Hill, so gas houses usually stay gas, while a home with no gas service stays on electric. Boiler-and-radiator homes need a boiler, because a furnace would mean installing ducts. We look over the vent and gas line, check the ducts, pull the city mechanical permit and carry the old unit up the basement stairs. Steadier, quieter heat follows.',
+        body: 'We size it from the house, tallying what its walls and windows lose on a cold Cincinnati night, instead of copying the old nameplate, because a furnace that’s too large flicks on and off and heats unevenly. The fuel usually stays the same: gas is common in East Price Hill, so gas houses usually stay gas, while a home with no gas service stays on electric. Boiler-and-radiator homes need a boiler, because a furnace would mean installing ducts. On install day we look over the vent and gas line, check the ducts, pull the city mechanical permit and carry the old unit up the basement stairs. With the size matched to the house, steadier, quieter heat follows.',
       },
       {
         title: 'Financing a New Furnace in East Price Hill',
@@ -46,7 +46,7 @@ export const eastPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price furnace replacement in East Price Hill?',
-        a: 'Before work you get one flat rate. Fuel type, the heat this house loses, the vent path, duct changes and how the furnace gets in set it. A cellar furnace venting up an old chimney under a 1930s house usually takes more than a closet swap in a 1960s building, and the number shows that. Financing is available on approval.',
+        a: 'Before work you get one flat rate, set by the fuel type, the heat this house loses, the vent path, any duct changes and how the furnace gets in. A cellar furnace venting up an old chimney under a 1930s house usually takes more than a closet swap in a 1960s building, and the number reflects that difference. Financing is available on approval.',
       },
       {
         q: 'When is repairing a furnace the smarter move in East Price Hill?',

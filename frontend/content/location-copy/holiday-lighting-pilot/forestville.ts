@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'In Forestville, holiday lighting mostly means a newer house with a tall front. Along the Beechmont and Five Mile corridor, Census figures put the median home at 1981, and houses from the 1980s and 1990s tend to stack gables over the garage and door, with planted beds and young trees below. Townhouses and apartment buildings fill much of the rest, and about a third of households rent. Owners, associations and landlords book us. Our first step is a walk-around, a check of the outdoor outlets and a design quote.',
+    'In Forestville, holiday lighting mostly means a newer house with a tall front. Along the Beechmont and Five Mile corridor, Census figures put the median home at 1981, and houses from the 1980s and 1990s tend to stack gables over the garage and door, with planted beds and young trees below. Townhouses and apartment buildings fill much of the rest, and about a third of households rent, so owners, associations and landlords all book us. Whoever calls, our first step is a walk-around, a check of the outdoor outlets and a design quote.',
   commonIntro:
     'Gabled fronts from the 1980s and 1990s, plus a fair number of townhouse rows, shape most holiday requests from Forestville. Here is what tends to bring owners to us.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Forestville',
-        body: 'Tall fronts put ladder work high off the ground, and our crew handles all of it so your family stays on the driveway. After a walk-around, we set the design and price with you, then install once you approve. Each fastener is placed to resist winter storms and the wind that hits a tall wall. Most homes wrap up in a single day. According to the National Weather Service, the normal first freeze arrives around October 25, and ice turns a steep roof hazardous, so get on our list early. November is when the calendar fills.',
+        body: 'Tall fronts put ladder work high off the ground, and our crew handles all of it so your family stays on the driveway. After a walk-around, we set the design and price with you, then install once you approve, and most homes wrap up in a single day. Each fastener is placed to resist winter storms and the wind that hits a tall wall. Timing counts as much as anchoring: according to the National Weather Service, the normal first freeze arrives around October 25, and ice turns a steep roof hazardous, so get on our list early, before the calendar fills in November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Forestville',
-        body: 'Lit gables, beds and a driveway add up quickly, so we spread the draw over more than one circuit and breakers stay quiet. Every outside run gets GFCI protection with weather-rated connections. A strand with a cracked socket or a hot plug should be unplugged right away, and then let us know. We handle in-season repairs, and the removal date goes on the books with the install.',
+        body: 'Lit gables, beds and a driveway add up quickly, so we spread the draw over more than one circuit and breakers stay quiet. Every outside run gets GFCI protection with weather-rated connections. If a strand develops a cracked socket or a hot plug during the season, unplug it right away and let us know, because we handle in-season repairs, and the removal date goes on the books with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Holiday Lighting',

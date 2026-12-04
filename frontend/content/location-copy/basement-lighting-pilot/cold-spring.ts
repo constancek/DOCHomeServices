@@ -8,11 +8,11 @@ export const coldSpring: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should lighting go in before drywall when finishing a basement in Cold Spring?',
-      a: 'Yes. With framing up and joists open, we set housings, pull cable and add any circuit with far less effort, and nothing gets cut afterward. Once the ceiling is hung and painted, the same layout means fishing wire and patching holes in your brand new work.',
+      a: 'Yes. With framing up and joists open, we set housings, pull cable and add any circuit with far less effort, and nothing gets cut afterward. Wait until the ceiling is hung and painted, and the same layout means fishing wire and patching holes in your brand new work.',
     },
     {
       q: 'Do you wire lights in townhouse basements in Cold Spring?',
-      a: 'We do. Shared walls often make those basements long and narrow, so fixture spacing decides whether the far end stays dim. Check any association rules on electrical work before we schedule. We lay out the plan, confirm the circuit has room and quote it before starting.',
+      a: 'We do. Shared walls often make those basements long and narrow, so fixture spacing decides whether the far end stays dim. If your townhouse has an association, check its rules on electrical work before we schedule. Then we lay out the plan, confirm the circuit has room and quote it before starting.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Cold Spring',
-        body: 'In Cold Spring, taller ceilings in most basements give recessed cans room to do what they do best, which is a clean, flat ceiling with brightness reaching every wall. Flush trims also suit media rooms and offices, where nothing should hang into sight lines. We fit LED modules in them for an output that never wavers, a much smaller draw than older bulbs and very little added warmth below grade. The order is the same every time. We hear how the room will be used, measure layout and height, mark spots, plan cable, mount, test brightness and confirm code compliance.',
+        body: 'In Cold Spring, taller ceilings in most basements give recessed cans room to do what they do best, which is a clean, flat ceiling with brightness reaching every wall. Flush trims also suit media rooms and offices, where nothing should hang into sight lines. We fit LED modules in them for an output that never wavers, a much smaller draw than older bulbs and very little added warmth below grade. The order is the same every time: we hear how the room will be used, measure the layout and height, mark the spots and plan the cable, then mount, test brightness and confirm code compliance.',
       },
       {
         title: 'Basement Lighting Layouts in Cold Spring',
-        body: 'Families in Cold Spring tend to turn the lower level into a den, a gym and an office at once, so we build the light in layers. Cans spread even brightness overhead, an accent fixture frames the TV or wet bar, a task lamp sits above the desk or craft counter, and LED tape along shelves finishes the walls. Finishing right now gives us open joists, the fastest and tidiest moment to wire. A drywalled ceiling means reaching above it or opening small sections. Most installs are done within a day.',
+        body: 'Families in Cold Spring tend to turn the lower level into a den, a gym and an office at once, so we build the light in layers. Cans spread even brightness overhead, an accent fixture frames the TV or wet bar, a task lamp sits above the desk or craft counter, and LED tape along shelves finishes the walls. If you’re finishing the basement right now, the joists are still open, which is the fastest and tidiest moment to wire, while a drywalled ceiling means reaching above it or opening small sections. Either way, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Cold Spring',
-        body: 'Even a newer poured basement can turn damp near the sump pit or a hairline crack, so those spots get damp-location fixtures and the circuit gets GFCI protection where required. Builders often hang a whole finished floor on a single circuit. We look in the panel, add capacity where the load says so and explain that cost first, and we pull the permit where one is needed.',
+        body: 'Even a newer poured basement can turn damp near the sump pit or a hairline crack, so those spots get damp-location fixtures and the circuit gets GFCI protection where required. Load is the other thing to check, since builders often hang a whole finished floor on a single circuit. We look in the panel, add capacity where the load says so and explain that cost first, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Families in Cold Spring Choose Us for Basement Lighting',

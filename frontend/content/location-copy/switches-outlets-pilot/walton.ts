@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton is two towns in one. By Census figures, about one in five houses predates 1960, clustered around the old South Main Street core, and more than half have gone up since 2000. The old ones run short of receptacles and some have no ground. The new subdivisions call about a garage or patio outlet with no GFCI, or a home office that needs more. Either way, we test before quoting, tell you if a reset was the whole fix, and settle the price before work.',
   emergencyParagraph:
-    'In Walton, a receptacle charred at the slots, a sparking switch, a jolt from a plate, or a breaker that won’t stay up needs us today. If the floor by the panel is dry, shut that circuit off. With smoke, get everyone into the yard and dial 911. Most calls get a truck the same day, weekends included.',
+    'In Walton, a receptacle charred at the slots, a sparking switch, a jolt from a plate, or a breaker that won’t stay up needs us today. Until we arrive, shut that circuit off at the panel if the floor by it is dry, and if there is smoke, get everyone into the yard and dial 911. Most calls get a truck the same day, weekends included.',
   commonIntro: 'Old houses near Main Street and new subdivisions have their own lists in Walton, and these four turn up on both.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Walton',
-        body: 'Current travels in a loop, out on the hot wire and home on the neutral. A GFCI keeps tally of both legs, and when the return comes up short, it assumes the missing part is leaking through you and shuts off quickly. Moisture is just what usually opens that leak; the device can’t sense water. Code puts GFCIs at kitchen counters, in baths, garages and basements, and outside. In Walton, the older houses near Main Street usually need them added at the sink and in the cellar, and newer ones are often missing one on the deck. USB outlets suit desks and counters.',
+        body: 'Current travels in a loop, out on the hot wire and home on the neutral. A GFCI keeps tally of both legs, and when the return comes up short, it assumes the missing part is leaking through you and shuts off quickly. Moisture is just what usually opens that leak, since the device itself can’t sense water. Because those leaks happen where water and outlets meet, code puts GFCIs at kitchen counters, in baths, garages and basements, and outside. In Walton, the older houses near Main Street usually need them added at the sink and in the cellar, and newer ones are often missing one on the deck. While we’re changing outlets for that protection, we can also put in USB outlets, which suit desks and counters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Walton',
@@ -36,7 +36,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Walton',
-        body: 'Outlets don’t get added in Walton until we’ve metered the breaker box and the cable they’d hang off. An old South Main Street house from before 1960 can lack free breaker spaces or have wire that shouldn’t take more, and when it does, Electrical Panel Replacement or Home Rewiring shows up as a separate line under the outlet price. You choose. It’s done to code, and if a permit applies, we file it and book the inspector.',
+        body: 'Outlets don’t get added in Walton until we’ve metered the breaker box and the cable they’d hang off. An old South Main Street house from before 1960 can lack free breaker spaces or have wire that shouldn’t take more load, and when it does, Electrical Panel Replacement or Home Rewiring shows up as a separate line under the outlet price. You choose whether that work goes ahead. Either way the job is done to code, and if a permit applies, we file it and book the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Switches and Outlets',

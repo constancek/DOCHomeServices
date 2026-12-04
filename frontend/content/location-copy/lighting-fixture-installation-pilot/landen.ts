@@ -31,11 +31,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Landen',
-        body: 'Newer ceilings still need the right box. A chandelier or other weighty fixture requires a box listed for that load, and a light kit on a fan, or anything with blades, requires a fan-rated box. Houses here more often have a ground, but we test each one. A spot that never had power, such as an island without pendants, takes new cable, a new switch where needed and, in most places here, a permit. In Deerfield Township, the Warren County Building Department enforces electrical code, and we handle that filing.',
+        body: 'Newer ceilings still need the right box. A chandelier or other weighty fixture requires a box listed for that load, and a light kit on a fan, or anything with blades, requires a fan-rated box. Grounding is less often a problem, since houses here more often have a ground, but we test each one before hanging anything. A spot that never had power, such as an island without pendants, takes new cable, a new switch where needed and, in most places here, a permit. In Deerfield Township, the Warren County Building Department enforces electrical code, and we handle that filing.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Landen',
-        body: 'Almost every fixture made today takes LED bulbs, which shine steadily on little current, last for years and stay cool. Island kitchens in these subdivisions look best with overhead light and pendants working together. Vaulted great rooms gain from layered light instead of one fixture at the ridge. Dining rooms need the table lit, and entries and halls need enough fixtures to erase dark corners.',
+        body: 'Almost every fixture made today takes LED bulbs, which shine steadily on little current, last for years and stay cool, so the real choice is where the light lands in each room. Island kitchens in these subdivisions look best with overhead light and pendants working together, and vaulted great rooms gain from layered light instead of one fixture at the ridge. Dining rooms need the table itself lit, while entries and halls need enough fixtures to erase dark corners.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to replace builder light fixtures in Landen?',
-        a: 'Once we’ve checked the box, you get a flat rate. The fixture’s weight and style set it, along with whether a box needs replacing, whether a ground exists and whether the location is new. Qualifying homeowners can finance, which helps when every brass fixture in the house is going.',
+        a: 'Once we’ve checked the box, you get a flat rate. It is set by the fixture’s weight and style, along with whether a box needs replacing, whether a ground exists and whether the location is new. Qualifying homeowners can finance, which helps when every brass fixture in the house is going.',
       },
       {
         q: 'How long will it take to change every fixture in my house?',

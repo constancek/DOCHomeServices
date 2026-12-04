@@ -29,7 +29,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Aurora',
-        body: 'Roots and rust cause most of the damage under older homes in Aurora. Clay laterals give roots an entrance at each seam, and iron of the same age corrodes until its walls flake and the opening shrinks. Soil that shifts over the years can snap aging pipe or drop a stretch into a low belly that holds sewage. Two-to-four-unit buildings send more grease and paper through a single pipe, so blockages come back sooner. Any of these can end in a collapse. Each needs its own fix, and that is why the footage comes before a recommendation.',
+        body: 'Roots and rust cause most of the damage under older homes in Aurora. Clay laterals give roots an entrance at each seam, and iron of the same age corrodes until its walls flake and the opening shrinks. Soil that shifts over the years can snap aging pipe or drop a stretch into a low belly that holds sewage. Two-to-four-unit buildings send more grease and paper through a single pipe, so blockages come back sooner. Left alone, any of these can end in a collapse, and since each needs its own fix, the footage comes before a recommendation.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Aurora',
@@ -37,7 +37,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Aurora',
-        body: 'For an older house in Aurora, filming the lateral every couple of years is sensible, and every buyer should order it before closing. A repeat backup is reason enough as well. Clay tends to last 50 to 60 years and cast iron 50 to 75 years, so pipe from before the war is well past its span. Cleanouts between visits stop grease, soap and debris from building up where flats share a pipe.',
+        body: 'For an older house in Aurora, filming the lateral every couple of years is sensible, every buyer should order it before closing, and a repeat backup is reason enough as well. The pipe’s age is what makes it worth doing: clay tends to last 50 to 60 years and cast iron 50 to 75 years, so pipe from before the war is well past its span. Between camera visits, cleanouts stop grease, soap and debris from building up where flats share a pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Sewer Repair',

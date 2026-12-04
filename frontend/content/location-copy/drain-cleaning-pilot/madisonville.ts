@@ -4,13 +4,13 @@ export const madisonville: LocationServiceCopy = {
   localParagraph:
     'Madisonville has two drain stories. Around Whetsel and Bramble Avenues, houses mostly predate 1940 and bring iron soil stacks, cellar floor drains and laterals that roots wander into. Near Red Bank and Madison Roads, a newer stretch built largely after 1999 adds big apartment buildings, where pan grease and shower hair do the damage and one stack can link many units. About half of all households rent, so owners, landlords and tenants all read this, and tenants go through management first. Owners okay a fixed price before work starts.',
   emergencyParagraph:
-    'A building sewer forcing waste into a basement puts newborns, young kids and anyone fighting a weakened immune system at risk, and drywall and floors keep absorbing it while it sits. The Metropolitan Sewer District asks that backups be reported within 48 hours. Avoid flushing. We open most of these lines the same day, weekends too.',
+    'A building sewer forcing waste into a basement puts newborns, young kids and anyone fighting a weakened immune system at risk, and drywall and floors keep absorbing it while it sits. Until the line is open, avoid flushing, since whatever goes down comes back into that basement. The Metropolitan Sewer District asks that backups be reported within 48 hours, and we open most of these lines the same day, weekends too.',
   commonIntro:
     'From the old side streets to the new apartment blocks near Red Bank Road, drains in Madisonville tend to warn us in these ways.',
   localFaqs: [
     {
       q: 'Does hard water make my old cast-iron drains clog faster in Madisonville?',
-      a: 'It plays a part. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and over decades that scale roughens the inside of old iron so soap and hair grab hold. The bore shrinks a little each year. Jetting grinds that crust off where a cable only pokes through.',
+      a: 'It plays a part. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and over decades that scale roughens the inside of old iron so soap and hair grab hold, shrinking the bore a little each year. Clearing it properly takes jetting, which grinds that crust off where a cable only pokes through.',
     },
     {
       q: 'My apartment tub fills when the neighbor drains in Madisonville. Who should I tell?',
@@ -29,7 +29,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Madisonville',
-        body: 'The cooking sink plugs more often than any drain, from fat, scraps and disposal mush, and in a large apartment building all that grease meets in one riser. Bath drains snarl with hair caught in soap, and toilets back up as the pipe downstream narrows. On the older streets, the house sewer under the cellar is usually iron holding decades of crust. If several fixtures drag together, the clog is in that sewer. With a single slow shower, pop the strainer, pull the hair and use a plunger. A complete cleaning puts back full flow and chases out the smell left by trapped waste.',
+        body: 'The cooking sink plugs more often than any drain, from fat, scraps and disposal mush, and in a large apartment building all that grease meets in one riser. Bath drains snarl with hair caught in soap, and toilets back up as the pipe downstream narrows. On the older streets, the house sewer under the cellar is usually iron holding decades of crust, and if several fixtures drag together, the clog is in that sewer. A single slow shower is usually just hair, so pop the strainer, pull the hair and use a plunger. When the trouble runs deeper, a complete cleaning puts back full flow and chases out the smell left by trapped waste.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Madisonville',
@@ -54,7 +54,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         q: 'Why does a cleared drain clog again in Madisonville?',
-        a: 'Usually the coat of fat, hair, soap and food was only partly removed. It can also point to roots or a broken, sagging section of pipe. A look on camera tells which, so you aren’t paying for the same plug twice.',
+        a: 'Usually the coat of fat, hair, soap and food was only partly removed, so what was left catches the next load and closes up again. A repeat clog can also point to roots or a broken, sagging section of pipe. A look on camera tells which, so you aren’t paying for the same plug twice.',
       },
     ],
   },

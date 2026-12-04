@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newRichmond: LocationServiceCopy = {
   localParagraph:
-    'A plumbing emergency in New Richmond often traces back to the Ohio. When the river climbs high enough, the National Weather Service expects water in basements and first floors from Market Street to the bank, and a gurgling floor drain soon becomes a flooded room. Away from the river the village is younger than its history suggests, with 1986 as the Census median and about a third of homes built since 2000. Water stopped first, then a flat price you approve.',
+    'A plumbing emergency in New Richmond often traces back to the Ohio. When the river climbs high enough, the National Weather Service expects water in basements and first floors from Market Street to the bank, and a gurgling floor drain soon becomes a flooded room. Away from the river the village is younger than its history suggests, with 1986 as the Census median and about a third of homes built since 2000. Wherever the house sits, we stop the water first, then give you a flat price to approve before the repair.',
   emergencyParagraph:
     'Sewage spreading across a basement where kids play, or a broken line dripping onto a finished room, piles on damage hourly. NOAA normals credit the region with about 100 freezing nights yearly, and pipe tucked against an outer wall can burst on one. Our plumbers reach most calls in the village before the day is done, Saturday and Sunday alike.',
   commonIntro:
@@ -37,7 +37,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in New Richmond',
-        body: 'Get the main valve shut before anything else, and in village houses look low on the basement or street-facing wall beside the meter. Give the sinks and toilets connected to the problem a rest, and keep little ones and pets clear of sewage. A whiff of gas changes the plan, so walk out and ring the gas utility or 911 from the street. Our office stays on the phone until the water quits.',
+        body: 'Get the main valve shut before anything else; in village houses, look low on the basement or street-facing wall beside the meter. With the supply off, give the sinks and toilets connected to the problem a rest so nothing more runs into it, and keep little ones and pets clear of any sewage on the floor. A whiff of gas changes the plan entirely, so walk out and ring the gas utility or 911 from the street. Whatever you are dealing with, our office stays on the phone with you until the water quits.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Call Us for Emergency Plumbing',

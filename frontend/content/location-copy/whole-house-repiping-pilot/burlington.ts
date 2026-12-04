@@ -35,7 +35,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Burlington',
-        body: 'Living at home through a repipe in Burlington is the norm. We handle one area at a time and keep the taps working, with short pauses only while each new line is hooked up. A typical project takes a few days to a week depending on home size. In an apartment building, the owner gets the shutoff schedule to pass to residents. Each step is explained, and work areas are cleaned as we go.',
+        body: 'Living at home through a repipe in Burlington is the norm. We handle one area at a time and keep the taps working, with short pauses only while each new line is hooked up. Depending on home size, a typical project runs a few days to a week on that pattern. In an apartment building, the owner gets the shutoff schedule to pass to residents so nobody is caught off guard. Each step is explained as we reach it, and work areas are cleaned as we go.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Repiping',
@@ -44,11 +44,11 @@ export const burlington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs mean a house in Burlington needs a repipe?',
-        a: 'Leaks that come back in new places, flow dropping at every tap, banging in the walls, rust or corrosion on exposed lines and discolored water. In the newer houses here, repeat leaks at the fittings show up most. We inspect and recommend replacement or a repair.',
+        a: 'Leaks that come back in new places, flow dropping at every tap, banging in the walls, rust or corrosion on exposed lines and discolored water. In the newer houses here, repeat leaks at the fittings show up most often. One of those signs alone doesn’t always mean the whole system is done, so we inspect the lines first and then recommend either replacement or a repair.',
       },
       {
         q: 'How long does a repipe in Burlington take, and is the water shut off?',
-        a: 'Expect a few days to a week depending on home size. Water is off only in short stretches while new lines are connected, and you hear before each one. The rest of the time your kitchen and baths work as usual.',
+        a: 'Expect a few days to a week, depending on the size of the home. The water isn’t off for that whole stretch: it goes off only in short windows while new lines are connected, and you hear from us before each one. The rest of the time your kitchen and baths work as usual.',
       },
       {
         q: 'How much does it cost to repipe a house in Burlington?',

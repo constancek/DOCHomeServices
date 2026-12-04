@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Basements in Linwood are mostly working rooms, a bench for tools, the washer, shelves of paint, and the light down there is often a lone bulb on the joists. Census figures show roughly four of every five homes went up before 1940, so expect stone or block walls that pick up damp, a ceiling low enough to duck and wiring added piece by piece over the decades. Two-family houses are common, and over half the homes are rented. We check ceiling and circuit, then agree a price.',
+    'Basements in Linwood are mostly working rooms, a bench for tools, the washer, shelves of paint, and the light down there is often a lone bulb on the joists. Census figures show roughly four of every five homes went up before 1940, so expect stone or block walls that pick up damp, a ceiling low enough to duck and wiring added piece by piece over the decades. Two-family houses are common and over half the homes are rented, so the owner is often the one who books. We check ceiling and circuit, then agree a price.',
   commonIntro:
     'Owners and landlords of the pre-war houses in Linwood usually come to us with one of these.',
   localFaqs: [

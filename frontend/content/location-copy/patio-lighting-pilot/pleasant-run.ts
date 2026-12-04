@@ -27,7 +27,7 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Pleasant Run',
-        body: 'Most decks in Pleasant Run, raised a few feet off the grade behind the kitchen, are good candidates for light built into the structure itself. Small recessed lights in the posts or fascia trace the edge, under-rail strips throw a low wash across the boards, and riser lights pick out each stair. Over the table, string lights can span from the house to a post once they ride a tensioned steel wire with strain relief. Open decks call for wet-location fixtures, while a pergola with a solid roof needs damp-location ones. When an existing string goes dark, press the outdoor GFCI reset and check the breaker.',
+        body: 'Most decks in Pleasant Run, raised a few feet off the grade behind the kitchen, are good candidates for light built into the structure itself. Small recessed lights in the posts or fascia trace the edge, under-rail strips throw a low wash across the boards, and riser lights pick out each stair. Over the table, string lights can span from the house to a post once they ride a tensioned steel wire with strain relief. Open decks call for wet-location fixtures, while a pergola with a solid roof needs damp-location ones. If an existing string goes dark, the first things to try are pressing the outdoor GFCI reset and checking the breaker that feeds it.',
       },
       {
         title: 'Patio Lighting Layouts in Pleasant Run',
@@ -35,7 +35,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Pleasant Run',
-        body: 'Split-level builders seldom bothered with a receptacle out back, so in Pleasant Run, lighting a deck usually means another circuit leaving the panel, threaded along the floor framing, up a soffit or beneath a slim trench of lawn, plus an indoor switch beside the slider. GFCI protection guards each one, and splices are sealed in gasketed boxes. Our permit paperwork, where required, goes to Inspection Bureau, Inc. (IBI). The cost is on paper first.',
+        body: 'Split-level builders seldom bothered with a receptacle out back, so in Pleasant Run, lighting a deck usually means another circuit leaving the panel, threaded along the floor framing, up a soffit or beneath a slim trench of lawn, plus an indoor switch beside the slider. GFCI protection guards each one, and splices are sealed in gasketed boxes. Where a permit is required, our paperwork goes to Inspection Bureau, Inc. (IBI), and the cost of the whole job is on paper before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Patio Lighting',
@@ -44,15 +44,15 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does deck or patio lighting cost in Pleasant Run?',
-        a: 'Your pick of fixtures moves the number, as does the question of whether any outdoor receptacle already reaches the deck. Any new circuit adds cost by distance, and a bit more for an indoor switch. One flat figure is agreed with you up front, and financing is open to qualifying homeowners.',
+        a: 'Your pick of fixtures moves the number, as does whether any outdoor receptacle already reaches the deck. If none does, a new circuit adds cost by distance, plus a bit more for an indoor switch. One flat figure is agreed with you up front, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long will patio lighting take at our house in Pleasant Run?',
-        a: 'Most patio installs are done in a single day. Hanging lights off a feed that already reaches outside keeps the visit quiet. Running a fresh one may mean cutting a thin slot through the turf, which we tuck back down afterward, or lifting a soffit board, and we name which before starting.',
+        a: 'Most patio installs are done in a single day. Hanging lights off a feed that already reaches outside keeps the visit quiet. If a fresh feed has to be run, that may mean cutting a thin slot through the turf, which we tuck back down afterward, or lifting a soffit board, and we name which before starting.',
       },
       {
         q: 'How do you keep deck lights safe through wet weather in Pleasant Run?',
-        a: 'A GFCI guards the head of each outdoor circuit we install, tripping the instant current strays through water. Open-deck fixtures carry a wet-location label, ones beneath a pergola roof a damp-location label. Splices live in sealed boxes and strings hang from steel wire. NOAA puts the January low near 23°F, so each part has to shrug off frost.',
+        a: 'A GFCI guards the head of each outdoor circuit we install, tripping the instant current strays through water. Open-deck fixtures carry a wet-location label, and ones beneath a pergola roof a damp-location label. Splices live in sealed boxes and strings hang from steel wire. Cold matters as much as rain here, since NOAA puts the January low near 23°F, so each part has to shrug off frost.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Crestview Hills AC repair depends on what kind of home you have. Census figures show 26.3% of homes are attached condos and townhomes, so the association’s rules can decide who handles the outdoor unit. Most homes went up in the 1980s and 1990s, so many systems are already on their second condenser, and heat pumps are common. Replacement permits come from Kenton County’s Planning and Development Services. Either way, we find the failure and you approve the cost before work starts.',
+    'AC repair in Crestview Hills depends on what kind of home you have. Census figures show 26.3% of homes are attached condos and townhomes, where the association’s rules can decide who handles the outdoor unit. Most homes went up in the 1980s and 1990s, so many systems are already on their second condenser, and heat pumps are common. If a repair turns into a replacement, the permit comes from Kenton County’s Planning and Development Services. Either way, we find the failure and you approve the cost before work starts.',
   emergencyParagraph:
-    'Top-floor condo and townhome bedrooms are the first to overheat when cooling stops, and older owners feel it most. National Weather Service normals give CVG an average of 21 days a year at 90 degrees or more. Crestview Hills repairs on straight AC and heat pumps are usually finished the day you call, including Saturdays and Sundays.',
+    'Top-floor condo and townhome bedrooms are the first to overheat when cooling stops, and older owners feel it most. That happens often enough here, with National Weather Service normals giving CVG an average of 21 days a year at 90 degrees or more. In Crestview Hills, repairs on straight AC and heat pumps are usually finished the day you call, including Saturdays and Sundays.',
   commonIntro:
     'Many Crestview Hills homes share a wall with a neighbor, and the bulk date to the 1980s and 90s. Repairs that come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Crestview Hills?',
-        body: 'The outdoor unit’s date matters more than the home’s age. Plenty of Crestview Hills systems are already second-generation, and some of those are aging now. Repair a newer unit when one part goes. For an older system with a failed compressor or coil, we put a replacement quote beside the repair quote. Attached homes usually keep the new unit in the same tight space, so we check sizing and clearance early and ask about association rules. The county issues the replacement permit, and we file for it. Until then, summer Duke Energy Kentucky bills creeping higher year after year often point to a dirty coil or slow leak.',
+        body: 'The outdoor unit’s date matters more than the home’s age, because plenty of Crestview Hills systems are already second-generation, and some of those are aging now. When one part goes on a newer unit, repair it. For an older system with a failed compressor or coil, we put a replacement quote beside the repair quote so you can weigh them. Attached homes usually keep the new unit in the same tight space, so we check sizing and clearance early and ask about association rules, and the county issues the replacement permit, which we file for. Even before anything breaks, summer Duke Energy Kentucky bills creeping higher year after year often point to a dirty coil or slow leak.',
       },
     ],
     whyTitle: 'Why Crestview Hills Owners Call Us',
@@ -46,7 +46,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'When should a Crestview Hills homeowner replace the AC instead of repairing it?',
-        a: 'Replace it when the unit is past its first dozen years and the compressor or coil has failed. Repair it when it’s younger and only one component quit. Most homes here went up in the 1980s and 1990s, so plenty already have a second system. Trust the outdoor unit’s label over the deed.',
+        a: 'Replace it when the unit is past its first dozen years and the compressor or coil has failed, and repair it when it’s younger and only one component quit. Most homes here went up in the 1980s and 1990s, so plenty are already on a second system, which is why the outdoor unit’s label tells you more than the deed does.',
       },
       {
         q: 'Why would my Crestview Hills AC blow warm air?',

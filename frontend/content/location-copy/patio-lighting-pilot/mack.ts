@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'In Mack, patio lighting tends to be deck lighting. The houses on the old Dry Ridge are mostly detached ones from the 1980s and 1990s, the median dating to 1981 by Census count, which usually means a deck with stairs to the yard, a rail around it and a grill corner. Builders of that era hung a single light at the slider and maybe one receptacle on the back wall. We trace a feed and price it before a shovel goes in.',
+    'In Mack, patio lighting tends to be deck lighting. The houses on the old Dry Ridge are mostly detached ones from the 1980s and 1990s, the median dating to 1981 by Census count, which usually means a deck with stairs to the yard, a rail around it and a grill corner. Builders of that era hung a single light at the slider and maybe one receptacle on the back wall, which leaves the stairs, the rail and the grill in the dark. Lighting them takes a new feed, so we trace one from the house and price it before a shovel goes in.',
   commonIntro:
     'In Mack, the calls we get are mostly from owners of 1980s and 1990s houses whose deck goes dark at sunset. These four lead the list.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mack',
-        body: 'If the back wall has no spare receptacle, the fix is a fresh circuit from the panel, leaving through the rim joist or a soffit, and reaching a patio below the deck can mean slicing a narrow trench in the sod. GFCI protects every circuit and splices go into sealed weatherproof boxes. Inspection Bureau, Inc. (IBI) handles electrical inspections in Green Township, and we pull the permit where one is needed, priced first.',
+        body: 'If the back wall has no spare receptacle, the fix is a fresh circuit from the panel, leaving through the rim joist or a soffit, and reaching a patio below the deck can mean slicing a narrow trench in the sod. GFCI protects every circuit and splices go into sealed weatherproof boxes. Inspection Bureau, Inc. (IBI) handles electrical inspections in Green Township, so we pull the permit where one is needed and include it in the price you see first.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Patio Lighting',

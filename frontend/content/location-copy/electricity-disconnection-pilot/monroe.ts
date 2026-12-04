@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'In Monroe, a house built since 2000 usually loses its service to something outside, a limb through the drop, a car or trailer backed into the meter box, or to recent work that failed inspection. The utility won’t set the meter until our electrician has made the homeowner’s side right and the inspection is passed. Census figures put the median home here at 2001, more than half built since 2000, so an old panel is seldom the cause. You get a written price first.',
   emergencyParagraph:
-    'When the service is cut in Monroe, the house loses heating or cooling and its sump pump in the same instant, and the damage builds daily. After a storm, give a meter box dangling from the siding a wide margin. A downed line means 911 first, then the utility. Same-day service covers most calls, weekends included.',
+    'When the service is cut in Monroe, the house loses heating or cooling and its sump pump in the same instant, and the damage builds daily. After a storm, give a meter box dangling from the siding a wide margin, and if a line is down, call 911 first, then the utility. Same-day service covers most calls, weekends included, so the repair on your side can start as soon as the area is safe.',
   commonIntro:
     'From the newer subdivisions off I-75 to the older core of Monroe, the power usually gets cut for one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Monroe',
-        body: 'A bent pipe or a crushed meter box is the visible part of a storm or car hit in Monroe; the rest can hide inside. Our electrician follows the service top to bottom, weatherhead to panel, and checks the ground and bond, since a hard knock shakes connections loose out of sight. The damaged parts are replaced, grounding is brought to what the inspector will ask for, and the permit and inspection are booked with the repair. Once the meter is set, power returns circuit by circuit, the panel is relabelled and you get our notes in writing.',
+        body: 'A bent pipe or a crushed meter box is the visible part of a storm or car hit in Monroe; the rest can hide inside. Our electrician follows the service top to bottom, weatherhead to panel, and checks the ground and bond, since a hard knock shakes connections loose out of sight. The damaged parts are replaced, grounding is brought to what the inspector will ask for, and the permit and inspection are booked with the repair. Once the meter is set, power returns circuit by circuit, the panel is relabeled and you get our notes in writing.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Monroe',
-        body: 'In Monroe, red tags mostly land on recent work that skipped the permit, a failed inspection or conductors torn open by storm damage. Whatever the reason, the tag forbids energising, and patching over the obvious problem won’t cancel it. A licensed electrician has to correct the cause, and the inspector has to pass it, before it comes off. Keep any tag or hanger, since it usually says why the meter was pulled. If there is a seal or lock on the meter, leave it there. Meter tampering is a criminal offence in Ohio, and on a faulted service it would energise gear the crew turned down.',
+        body: 'In Monroe, red tags mostly land on recent work that skipped the permit, a failed inspection or conductors torn open by storm damage. Whatever the reason, the tag forbids energizing, and patching over the obvious problem won’t cancel it. It comes off only after a licensed electrician corrects the cause and the inspector passes it. Keep any tag or hanger, since it usually says why the meter was pulled and points us to the fault. If there is a seal or lock on the meter, leave it there. Meter tampering is a criminal offense in Ohio, and on a faulted service it would energize gear the crew turned down.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Monroe',

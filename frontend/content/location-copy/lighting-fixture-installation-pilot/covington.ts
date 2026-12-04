@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'In Covington, what a new light costs rests on three things up in the ceiling: the box behind the canopy, whether a ground wire was ever run, and whether the fixture takes an old spot or a fresh one. Census figures count 9,268 of the city’s 21,048 homes from 1939 or earlier. Old houses in MainStrasse and Licking Riverside often pair lofty plaster ceilings with a box never sized for weight. Close to half of homes are rented. We open the box, look, and name a fixed price.',
+    'In Covington, what a new light costs rests on three things up in the ceiling: the box behind the canopy, whether a ground wire was ever run, and whether the fixture takes an old spot or a fresh one. Census figures count 9,268 of the city’s 21,048 homes from 1939 or earlier, and old houses in MainStrasse and Licking Riverside often pair lofty plaster ceilings with a box never sized for weight. Close to half of homes are rented, so the price often goes to an owner rather than the person living there. We open the box, look, and name a fixed price.',
   commonIntro:
     'In Covington, narrow rowhouses and tall brick homes bring us these four light fixture jobs most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Covington',
-        body: 'In Covington, retiring a dated fixture changes an old front room more than most people expect. When a light dies, run through the easy checks of a new bulb, the wall switch and the breaker, and if you’re using LED bulbs, confirm the dimmer was built for them. With the canopy down, we look hard at the box, the old conductors behind it and whether any ground exists. Whatever fails code gets put right. Then the replacement is fastened tight, connected and flicked on at the switch while you stand there.',
+        body: 'In Covington, retiring a dated fixture changes an old front room more than most people expect. Before you decide a dead light needs replacing, run through the easy checks of a new bulb, the wall switch and the breaker, and if you’re using LED bulbs, confirm the dimmer was built for them. Once we take the canopy down, we look hard at the box, the old conductors behind it and whether any ground exists, and whatever fails code gets put right before the new fixture goes up. Then the replacement is fastened tight, connected and flicked on at the switch while you stand there.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Covington',
@@ -35,7 +35,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Covington',
-        body: 'LED bulbs drive nearly all current fixtures, giving steady light on less power, staying cool and lasting so long that a lofty ceiling rarely needs the ladder. Down a slim rowhouse hallway in Covington, a string of wall sconces beats a lone ceiling globe. A dining table deserves its own pool of light, and a kitchen does best with overhead light plus something over the counter.',
+        body: 'LED bulbs drive nearly all current fixtures, giving steady light on less power, staying cool and lasting so long that a lofty ceiling rarely needs the ladder. Because the bulbs outlast the old ones, the bigger choice is where the light lands. Down a slim rowhouse hallway in Covington, a string of wall sconces beats a lone ceiling globe, since it carries light along the whole length. A dining table deserves its own pool of light, and a kitchen does best with overhead light plus something over the counter where the cutting and cooking happen.',
       },
     ],
     whyTitle: 'Why Rowhouse Owners and Landlords in Covington Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         q: 'Do LED fixtures suit an older house in Covington?',
-        a: 'They suit it well. Most fixtures sold today take LED bulbs, which shine evenly, draw less electricity and stay cool against old plaster. Since those bulbs last such a long time, a fixture high on a parlour ceiling rarely needs a ladder brought in.',
+        a: 'They suit it well. Most fixtures sold today take LED bulbs, which shine evenly, draw less electricity and stay cool against old plaster. Those bulbs also last a long time, so a fixture high on a parlor ceiling rarely needs a ladder brought in to change one.',
       },
     ],
   },

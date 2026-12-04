@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northBend: LocationServiceCopy = {
   localParagraph:
-    'North Bend is a small river village where new and old plumbing sit side by side. Census figures put its median house at 1991, so most calls involve PEX or copper connections, valves and frozen spigots, yet nearly three houses in ten predate 1940 and can still carry rusting galvanized feed pipe. About one home in six is attached to its neighbor, where a leak can show up on the far side of a shared wall. We quote a fixed written price before we cut.',
+    'North Bend is a small river village where new and old plumbing sit side by side. Census figures put its median house at 1991, so most calls involve PEX or copper connections, valves and frozen spigots, yet nearly three houses in ten predate 1940 and can still carry rusting galvanized feed pipe. About one home in six is attached to its neighbor, where a leak can show up on the far side of a shared wall. Old pipe or new, we find the leak first and quote a fixed written price before we cut.',
   emergencyParagraph:
-    'Water from a split line keeps coming until the main valve is closed. Drywall that stays wet grows mold, and anyone with asthma feels it first. Cincinnati’s January low averages about 23°F, enough to freeze a pipe in an exterior wall. In North Bend, our plumbers reach most burst pipes that same day, including weekends.',
+    'Water from a split line keeps coming until the main valve is closed, so shutting it comes before anything else. Drywall that stays wet grows mold, and anyone with asthma feels it first. Cold is often what splits the pipe in the first place: Cincinnati’s January low averages about 23°F, enough to freeze a pipe in an exterior wall. In North Bend, our plumbers reach most burst pipes that same day, including weekends.',
   commonIntro:
     'From the riverside up toward the hills, pipe trouble in North Bend usually shows itself in one of these four ways.',
   localFaqs: [

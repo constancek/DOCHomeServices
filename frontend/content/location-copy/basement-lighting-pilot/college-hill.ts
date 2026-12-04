@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Most rec rooms in College Hill were put together a generation or two after the house itself, and the lighting shows it. Census figures place about a third of homes at 1939 or earlier and roughly another third between the 1940s and the 1960s, so off Hamilton Avenue you find full basements with paneled walls, acoustic tiles overhead and every fixture on the circuit the builder strung. Owners and renters split almost evenly. Our first move is peeking above the tiles and tracing that circuit, and a fixed price follows.',
+    'Most rec rooms in College Hill were put together a generation or two after the house itself, and the lighting shows it. Census figures place about a third of homes at 1939 or earlier and roughly another third between the 1940s and the 1960s, so off Hamilton Avenue you find full basements with paneled walls, acoustic tiles overhead and every fixture on the circuit the builder strung. Owners and renters split almost evenly, so we hear about these rooms from both. Our first move is peeking above the tiles and tracing that circuit, and a fixed price follows.',
   commonIntro:
     'Paneled rec rooms and tile ceilings are everywhere in College Hill, and these four gripes top the list.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const collegeHill: LocationServiceCopy = {
     },
     {
       q: 'My rental in College Hill has a dead basement light. Who handles it?',
-      a: 'Put it to your landlord in writing, because the owner books electrical work. Under Ohio Revised Code 5321.04(A)(4), a landlord must keep any electrical fixture provided in sound, safe condition. Leases are outside our lane. Changing the bulb is fine, while any new fixture or circuit waits on the owner’s yes.',
+      a: 'Put it to your landlord in writing, because the owner books electrical work. Under Ohio Revised Code 5321.04(A)(4), a landlord must keep any electrical fixture provided in sound, safe condition. Changing the bulb yourself is fine, while any new fixture or circuit waits on the owner’s yes, and once they book it we handle the wiring and leave the lease, which is outside our lane, to the two of you.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in College Hill',
-        body: 'Of every upgrade we make in College Hill, swapping surface fixtures for recessed lights changes a rec room most. The housings ride up inside the ceiling, brightness spreads with no hotspots, and the bulky domes that made old tile ceilings feel even lower disappear. In a suspended grid, flat LED panels drop right into the tile openings. LED keeps its output level, pulls far less current than incandescent lamps and stays cool below grade. We start by asking what the room hosts, then measure, plot spacing, route cable, mount, power up, judge brightness and verify code. When one lamp goes dark, try a bulb and the breaker before anything else.',
+        body: 'Of every upgrade we make in College Hill, swapping surface fixtures for recessed lights changes a rec room most. The housings ride up inside the ceiling, so brightness spreads with no hotspots and the bulky domes that made old tile ceilings feel even lower disappear. If the basement has a suspended grid, flat LED panels drop right into the tile openings instead. Either way, LED keeps its output level, pulls far less current than incandescent lamps and stays cool below grade. The work starts with what the room hosts, and then we measure, plot spacing, route cable, mount, power up, judge brightness and verify code. Later on, when one lamp goes dark, try a bulb and the breaker before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in College Hill',

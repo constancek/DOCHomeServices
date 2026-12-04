@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'Three in four homes in East Westwood are rented, by Census figures, so a ductless project here usually begins with an owner or property manager. Housing is younger than most of Cincinnati, with a median year built of 1958, and many units sit in apartment buildings. There, a wall head replaces the window unit with no ductwork. In the 1950s houses, it reaches back bedrooms the first system missed. The owner approves a flat price first, and we say so if a mini-split won’t solve it.',
+    'Three in four homes in East Westwood are rented, by Census figures, so a ductless project here usually begins with an owner or property manager. Housing is younger than most of Cincinnati, with a median year built of 1958, and many units sit in apartment buildings, where a wall head can replace the window unit with no ductwork at all. In the 1950s houses, a head reaches the back bedrooms the first system missed. Either way, the owner approves a flat price first, and we say so if a mini-split won’t solve the problem.',
   commonIntro:
     'In the apartment buildings and 1950s houses of East Westwood, owners usually call about one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in East Westwood, and Where It Doesn’t',
-        body: 'For apartments with no ducts, back rooms a 1950s layout never served, and additions, ductless is the sensible choice in East Westwood. It isn’t if central air works and one room lags because furniture blocks the vent, the filter was never changed or a duct came loose underneath. Those get checked before any quote. A room used a few weeks a year can keep its window unit. Should a building’s central AC be failing, AC Installation & Replacement may cost the owner less overall. We put prices on each, and the owner decides.',
+        body: 'For apartments with no ducts, back rooms a 1950s layout never served, and additions, ductless is the sensible choice in East Westwood. It isn’t if central air works and one room lags because furniture blocks the vent, the filter was never changed or a duct came loose underneath, so we check for those before any quote. A room used a few weeks a year can keep its window unit. And should a building’s central AC be failing outright, AC Installation & Replacement may cost the owner less overall. We put prices on each, and the owner decides.',
       },
       {
         title: 'Choosing the Right Mini-Split in East Westwood',
@@ -39,7 +39,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in East Westwood',
-        body: 'Owners in East Westwood can finance ductless installs, with an instant credit decision on approval and no prepayment penalties. The flat rate is seen and signed before work begins, so the loan and the quote match exactly. A landlord adding heads to several apartments, in a single building or across a few, can carry the whole project on one financing plan.',
+        body: 'Owners in East Westwood can finance ductless installs, with an instant credit decision on approval and no prepayment penalties. Because the flat rate is seen and signed before work begins, the loan and the quote match exactly. That makes it simple for a landlord adding heads to several apartments, in a single building or across a few, to carry the whole project on one financing plan.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in East Westwood Choose Us for Mini-Split Installation',

@@ -27,11 +27,11 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Several no-power calls get solved on the phone. Push reset on the GFCI receptacles first (kitchen, bath, garage, patio), since a single tripped one can shut down outlets in other rooms. One breaker that dropped, went back on and stayed put isn’t a problem. Nor is a lamp outlet controlled by the wall switch. Schedule an inspection around a sale or purchase, before a heat pump, spa or charger goes in, when several rooms flicker, or if cords have quietly become permanent. The visit covers the panel and every room and ends with a report.',
+        body: 'Several no-power calls get solved on the phone. Push reset on the GFCI receptacles first (kitchen, bath, garage, patio), since a single tripped one can shut down outlets in other rooms. One breaker that dropped, went back on and stayed put isn’t a problem, and neither is a lamp outlet that turns out to be controlled by the wall switch. An inspection earns its place at other moments: around a sale or purchase, before a heat pump, spa or charger goes in, when several rooms flicker, or once extension cords have quietly become permanent. The visit covers the panel and every room and ends with a report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Delhi Hills?',
-        body: 'Test results, not the build year, settle this. In a house from 1965 the usual list is short: a lug that’s backed off, a tired breaker, a bathroom without GFCI protection. A box that’s full, overheating or undersized for a planned load means a panel swap. Rewiring almost never comes up in Delhi Hills homes, and we’ll tell you so. Read the report, then decide; nothing obliges you to hire us. Permits we file ourselves, and IBI does the inspecting once the job is done.',
+        body: 'Test results, not the build year, settle this. In a house from 1965 the usual list is short: a lug that’s backed off, a tired breaker, a bathroom without GFCI protection. A box that’s full, overheating or undersized for a planned load means a panel swap. Rewiring almost never comes up in Delhi Hills homes, and we’ll tell you so. The report is yours to read before you decide, and nothing obliges you to hire us. If you do go ahead, we file the permits ourselves, and IBI does the inspecting once the job is done.',
       },
     ],
     whyTitle: 'Why Delhi Hills Homeowners Call Us',

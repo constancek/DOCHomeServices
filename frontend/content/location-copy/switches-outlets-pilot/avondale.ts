@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Renters hold three of every four homes in Avondale, by Census figures, spread across two-family houses, walk-ups and the large buildings along Reading Road. More than four in ten units went up before 1940, when a bedroom might have one receptacle, so tenants chain cords from it and some outlets lack a ground. Newer units mostly need GFCI work near the kitchen sink. Our electrician meters the outlet, its run and the panel, tells the owner when a reset was enough, and prices it before work.',
   emergencyParagraph:
-    'In Avondale, some trouble can’t sit in a work-order queue. A blackened receptacle, a switch spitting sparks, a plug fused to its outlet, or a jolt off a light fixture should be phoned in at once. Kill the breaker only from dry footing. With smoke in the hallway, clear the building and dial 911. Same-day visits are normal, weekends included.',
+    'In Avondale, some trouble can’t sit in a work-order queue. A blackened receptacle, a switch spitting sparks, a plug fused to its outlet, or a jolt off a light fixture should be phoned in at once. If you shut the breaker off, do it only from dry footing, and with smoke in the hallway, clear the building and dial 911. Same-day visits are normal, weekends included.',
   commonIntro:
     'Across the rentals, two-family houses and owner-occupied homes of Avondale, four calls come in most.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Avondale',
-        body: 'In older rentals around Avondale, the kitchen counter and the bathroom sink are the usual places a GFCI is missing. Picture the device tallying current going out against current coming back. Any shortfall means some of it has left the circuit, maybe through the person holding the hair dryer, and the outlet cuts off quickly. It isn’t a water detector; water only makes the leak likely. Code requires GFCIs in kitchens, bathrooms, basements, garages and outdoors. Landlords also ask us for USB receptacles in bedrooms, where tenants charge phones and laptops.',
+        body: 'In older rentals around Avondale, the kitchen counter and the bathroom sink are the usual places a GFCI is missing. Picture the device tallying current going out against current coming back. Any shortfall means some of it has left the circuit, maybe through the person holding the hair dryer, and the outlet cuts off quickly. It isn’t a water detector; water only makes the leak likely. Code requires GFCIs in kitchens, bathrooms, basements, garages and outdoors, which is why those older rentals so often need them added. On the same visit, landlords also ask us for USB receptacles in bedrooms, where tenants charge phones and laptops.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Avondale',
-        body: 'Before reporting a dead receptacle, a tenant in Avondale has a short list to try. One GFCI in the bath, kitchen, basement or outside can govern outlets in other rooms, so press any reset that has popped. The unit’s panel may show a flipped breaker. A wall switch might be what turns that outlet on. USB ports and smart switches are a convenience, not a fix for anything. Stop and tell the landlord, or call us if you own the place, when a receptacle or switch is warm, humming, scorched or sparking, or a breaker drops again the instant it’s reset.',
+        body: 'Before reporting a dead receptacle, a tenant in Avondale has a short list to try. One GFCI in the bath, kitchen, basement or outside can govern outlets in other rooms, so press any reset that has popped. The unit’s panel may show a flipped breaker, and a wall switch might be what turns that outlet on. Swapping in USB ports or smart switches is a convenience, not a fix for any of this. Stop and tell the landlord, or call us if you own the place, when a receptacle or switch is warm, humming, scorched or sparking, or a breaker drops again the instant it’s reset.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Avondale',
-        body: 'In Avondale, adding receptacles to a unit starts with a load test on the panel and a look at the runs feeding it. A maxed-out panel means Electrical Panel Replacement shows up as a separate line; tired wire means Home Rewiring does. The owner weighs both against the outlet work and chooses. Code covers every splice, and IBI inspects whatever needs a permit.',
+        body: 'In Avondale, adding receptacles to a unit starts with a load test on the panel and a look at the runs feeding it, because new outlets are only as sound as what supplies them. A maxed-out panel means Electrical Panel Replacement shows up as a separate line on the quote; tired wire means Home Rewiring does. The owner weighs both against the outlet work and chooses. Whatever gets done, every splice is made to code, and IBI inspects whatever needs a permit.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Switches and Outlets',

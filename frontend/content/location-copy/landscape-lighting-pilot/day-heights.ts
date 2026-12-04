@@ -12,7 +12,7 @@ export const dayHeights: LocationServiceCopy = {
     },
     {
       q: 'Who issues the permit if a landscape lighting job in Day Heights needs one?',
-      a: 'Day Heights is unincorporated Miami Township, so electrical permits go through Clermont County Permit Central rather than the City of Milford. Plug-in low-voltage stakes are one kind of job; line-voltage fixtures or a new circuit usually call for a permit. When one applies, we file it ourselves.',
+      a: 'Day Heights is unincorporated Miami Township, so electrical permits go through Clermont County Permit Central rather than the City of Milford. Whether a job needs one depends on the work: plug-in low-voltage stakes are one kind of job, while line-voltage fixtures or a new circuit usually call for a permit. When one applies, we file it ourselves.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Day Heights',
-        body: 'Long strings raise the price, since cost tracks how many lights you want and how many feet of wire feed them, and we tally both on the walk. Nearly every system here hangs off a 12-volt transformer with burial-rated wire heavy enough for the distance and gel-sealed joints. Twist-ons buried in damp lawn soil rot and drop stakes one at a time. With January lows around 23°F (NOAA), the transformer mounts above drifts on a GFCI receptacle, with headroom.',
+        body: 'Long strings raise the price, since cost tracks how many lights you want and how many feet of wire feed them, and we tally both on the walk. Nearly every system here hangs off a 12-volt transformer, with burial-rated wire heavy enough for the distance and gel-sealed joints, because twist-ons buried in damp lawn soil rot and drop stakes one at a time. Winter decides where the transformer goes as well: with January lows around 23°F (NOAA), it mounts above drifts on a GFCI receptacle, with headroom.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Landscape Lighting',

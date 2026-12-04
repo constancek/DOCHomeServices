@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'Lots of front rooms in North Fairmount still lean on table lamps, and cans are how people finally retire them. Census figures put the median house at 1938, nearly two-thirds predate 1940, and almost all are detached homes stacked up the hillside above the Mill Creek valley. Expect lath and plaster, a thin cavity under the second floor and rooms built around a lone fixture. Roughly half the homes are rentals. We look into the ceiling first, chalk the layout and agree a number before cutting.',
+    'Lots of front rooms in North Fairmount still lean on table lamps, and cans are how people finally retire them. Census figures put the median house at 1938, nearly two-thirds predate 1940, and almost all are detached homes stacked up the hillside above the Mill Creek valley. Expect lath and plaster, a thin cavity under the second floor and rooms built around a lone fixture. Roughly half the homes are rentals, so the owner is usually the one who signs off. We look into the ceiling first, chalk the layout and settle on a number before cutting.',
   commonIntro:
     'Up and down Baltimore Avenue, Beekman Street and Carll Street, these are the recessed lighting jobs we do most in North Fairmount.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in North Fairmount',
-        body: 'Lamp light is bright in patches and gloomy between them. Cans can level that out, provided the spacing is thought through. Spread them too far and the gloomy patches remain. Bunch them up and the room looks bleached. We find out how you use the room, check plaster and framing, plan where light needs to land, select a housing for each spot, then pull cable, mount and test. You get a fixture count chosen for balanced light. If one of your current lights is acting up, try a fresh bulb and check the switch and breaker.',
+        body: 'Lamp light is bright in patches and gloomy between them, and cans can level that out, provided the spacing is thought through. Spread them too far and the gloomy patches remain; bunch them up and the room looks bleached. So we find out how you use the room, check plaster and framing, plan where light needs to land and select a housing for each spot before we pull cable, mount and test. The fixture count you end up with is chosen for balanced light. In the meantime, if one of your current lights is acting up, try a fresh bulb and check the switch and breaker.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in North Fairmount',
-        body: 'Up under the roof there may be insulation, which means a housing made to sit against it. Second-floor ceilings can be tight, so we measure before choosing. A fire-rated ceiling is never cut blindly; it gets a plan. Pre-war houses carry wiring from several generations, and we protect what’s there while new cable goes in. Added cans usually need a new circuit or at least a load check. A gutted room is quick work, while intact plaster takes slow access. Here in Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit.',
+        body: 'Up under the roof there may be insulation, which means choosing a housing made to sit against it. Second-floor ceilings can also be tight, so we measure before choosing, and a fire-rated ceiling is never cut blindly; it gets a plan. Pre-war houses carry wiring from several generations, so we protect what’s there while new cable goes in, and because added cans usually need a new circuit or at least a load check, we settle that before the first hole. Access sets the pace, since a gutted room is quick work while intact plaster takes slow access. Here in Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in North Fairmount',
-        body: 'LED cans draw little electricity and last long between changes, which suits landlords juggling several houses. In a back kitchen they throw light right onto the counters. Bathrooms get trims meant for steam. A steep stairway or upstairs hall becomes safer after dark, and a walkout basement den gets light all the way into its corners. Small spots can sit over cabinets or a shelf.',
+        body: 'LED cans draw little electricity and last long between changes, which suits landlords juggling several houses, and they fit most rooms in them. In a back kitchen they throw light right onto the counters, while bathrooms get trims meant for steam. A steep stairway or upstairs hall becomes safer after dark, and a walkout basement den gets light all the way into its corners. Where a little accent helps, small spots can sit over cabinets or a shelf.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does recessed lighting cost for a house in North Fairmount?',
-        a: 'After the layout is sketched, we quote one price that won’t change. Fixture count, how hard it is to get above the plaster and the wiring involved set it. A room already opened up costs less than intact plaster. Financing is available for qualifying homeowners.',
+        a: 'After the layout is sketched, we quote one price that won’t change. Fixture count, how hard it is to get above the plaster and the wiring involved set it, which is why a room already opened up costs less than intact plaster. Financing is available for qualifying homeowners who want to spread that price out.',
       },
       {
         q: 'Can recessed lights go in an old bathroom?',

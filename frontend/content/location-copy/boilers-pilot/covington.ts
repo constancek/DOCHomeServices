@@ -4,7 +4,7 @@ export const covington: LocationServiceCopy = {
   localParagraph:
     'Boiler repair in Covington mostly happens in the older half of the city. Census figures count 44.0% of homes as built in 1939 or earlier, many of them brick rowhouses from the 1800s, and those are the houses most likely to have radiators. Newer homes here mostly run forced air, so if yours has ducts and floor vents, you want our furnace team instead. For boilers, the usual faults are trapped air, lost pressure and a tired pump, and we price the fix first.',
   emergencyParagraph:
-    'A boiler that quits on a Covington winter night is hardest on infants, older relatives and anyone who is sick. NOAA counts about 100 nights a year at or below freezing at CVG, roughly 10 miles southwest of the city. Most no-heat boiler calls are handled the same day, including Saturdays and Sundays.',
+    'A boiler that quits on a winter night in Covington is hardest on infants, older relatives and anyone who is sick. NOAA counts about 100 nights a year at or below freezing at CVG, roughly 10 miles southwest of the city. Most no-heat boiler calls are handled the same day, including Saturdays and Sundays.',
   commonIntro:
     'Covington boiler calls come from 1800s brick homes, two-families and small apartment buildings. These are the most common:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Start with the easy checks. Turn the thermostat up a few degrees and make sure the switch near the boiler is on. A radiator that is warm at the bottom and cold at the top has air in it, which a radiator key releases. Look at the gauge on a hot water boiler; low pressure after bleeding often just needs refilling. If heat returns, you don’t need us. Call when the gauge drops again within days, the pipes bang every cycle, or you find water at the boiler or a radiator valve. If a carbon monoxide alarm sounds, get everyone out and call 911 first.',
+        body: 'Start with the easy checks. Turn the thermostat up a few degrees and make sure the switch near the boiler is on. A radiator that is warm at the bottom and cold at the top has air in it, which a radiator key releases, and since bleeding lets some water out, look at the gauge on a hot water boiler afterward; low pressure after bleeding often just needs refilling. If heat returns, you don’t need us. Call when the gauge drops again within days, the pipes bang every cycle, or you find water at the boiler or a radiator valve. If a carbon monoxide alarm sounds, get everyone out and call 911 first.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Covington?',
-        body: 'Age of the house tells you little; age and condition of the boiler tell you a lot. The boiler label usually shows when it went in. Parts such as a circulator pump, relief valve or igniter are repairs. A leaking vessel or heat exchanger, or a boiler that needs a new part every winter, is when we price replacement next to the repair. For a boiler that is worth keeping, one service visit a year before the cold sets in covers pressure, leaks, safety controls, the burner and venting. In a Covington two-family where one boiler heats both units, that visit protects two households.',
+        body: 'Age of the house tells you little; age and condition of the boiler tell you a lot, and the boiler label usually shows when it went in. Parts such as a circulator pump, relief valve or igniter are repairs. A leaking vessel or heat exchanger, or a boiler that needs a new part every winter, is when we price replacement next to the repair. For a boiler that is worth keeping, one service visit a year before the cold sets in covers pressure, leaks, safety controls, the burner and venting. In a Covington two-family where one boiler heats both units, that visit protects two households.',
       },
     ],
     whyTitle: 'Why Covington Homeowners and Landlords Call Us',
     whyParagraph:
-      'Nearly half of Covington homes are rented, and 17.1% sit in two to four unit buildings. You get a licensed, insured technician who passed a background check and drug test, and a price you approve first.',
+      'Nearly half of Covington homes are rented, and 17.1% sit in two to four unit buildings, so the boiler we service may heat more than one household. Whoever books us, landlord or owner, gets a licensed, insured technician who passed a background check and drug test, and a price they approve first.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Covington?',

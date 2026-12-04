@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora was platted beside the Ohio River more than two centuries ago, and its housing still leans old. Census figures show close to four in ten homes predate 1940 and the median dates to 1952. About one home in five is in a building of two to four units, where a pipe failing in one flat soon becomes a neighbor’s stain. Corroded galvanized feeds and tired cast-iron drains are the usual suspects. We find what failed and agree a written price with you before any cutting.',
   emergencyParagraph:
-    'Should a pipe burst in an older house in Aurora, water runs through plaster and into the rooms beneath until the main valve is closed. Mold soon follows, hardest on anyone with asthma. The regional January low, about 23°F on average, is enough to freeze a line in an exterior wall. Most bursts get our plumber that day, weekends included.',
+    'Should a pipe burst in an older house in Aurora, water runs through plaster and into the rooms beneath until the main valve is closed, and mold soon follows, hardest on anyone with asthma. Cold is the usual cause, since the regional January low, about 23°F on average, is enough to freeze a line in an exterior wall. Most bursts get our plumber that day, weekends included.',
   commonIntro:
     'From riverfront houses to doubles and fourplexes, a damaged pipe in Aurora tends to give itself away in these four ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const aurora: LocationServiceCopy = {
     },
     {
       q: 'Can flooding from the Ohio River damage the pipes in my house in Aurora?',
-      a: 'It can. Where floodwater reaches a basement, it can leave silt in floor drains and sit against exposed pipe and valves. Once the river falls, we run a camera through the drains and inspect the supply lines before you count on them again. The National Weather Service notes flooding of riverfront buildings in Aurora at higher river stages.',
+      a: 'It can. The National Weather Service notes flooding of riverfront buildings in Aurora at higher river stages, and where floodwater reaches a basement, it can leave silt in floor drains and sit against exposed pipe and valves. Once the river falls, we run a camera through the drains and inspect the supply lines before you count on them again.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Aurora',
-        body: 'In Aurora, the calendar does most of the damage. Galvanized supply in pre-war houses scales shut from the inside, and the cast-iron drains laid beside it rust and split at the joints. Roots can work into an old drain line wherever a joint has opened. A deep cold snap freezes lines in exterior walls and any crawl space. In two- to four-unit buildings, a worn stop or fitting in one flat leaks down into the next. Caustic drain openers chew through metal that’s already thin. Each cause has a different fix, so we identify it before naming a price.',
+        body: 'In Aurora, the calendar does most of the damage. Galvanized supply in pre-war houses scales shut from the inside, and the cast-iron drains laid beside it rust and split at the joints, which gives roots a way in wherever a joint has opened. Weather adds its own strain, since a deep cold snap freezes lines in exterior walls and any crawl space. In two- to four-unit buildings, a worn stop or fitting in one flat leaks down into the next, so one unit’s problem soon reaches another. Caustic drain openers make matters worse by chewing through metal that’s already thin. Each of these causes has a different fix, so we identify which one you have before naming a price.',
       },
       {
         title: 'Pipe Repair or Replacement in Aurora',

@@ -14,7 +14,7 @@ export const southCumminsville: LocationServiceCopy = {
     },
     {
       q: 'Does a newer house ever need a new panel in South Cumminsville?',
-      a: 'It rarely needs one because of age. Houses built here since 2010 usually have a sound panel. The usual reason is a big new load, like an EV charger, a hot tub or a heat pump, when there are no spaces left. We check what the panel can carry and add a circuit if there’s room.',
+      a: 'Rarely because of age, since houses built here since 2010 usually have a sound panel. The usual reason is a big new load, like an EV charger, a hot tub or a heat pump, arriving when there are no spaces left. Before anything is replaced, we check what the panel can carry and add a circuit if there’s room.',
     },
   ],
   overrides: {

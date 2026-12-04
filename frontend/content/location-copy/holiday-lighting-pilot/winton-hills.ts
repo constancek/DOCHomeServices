@@ -35,7 +35,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Winton Hills',
-        body: 'Even a modest display can be more than one aging outlet wants, so we feed it from separate circuits, each run behind GFCI with connectors rated for snow and rain. If a section quits, the GFCI reset button and the breaker are the two places to look first. Any set with a cracked socket or a warm plug should be unplugged. We come back for mid-season fixes, and the takedown date goes on the books when the owner signs.',
+        body: 'Even a modest display can be more than one aging outlet wants, so we feed it from separate circuits, each run behind GFCI with connectors rated for snow and rain. If a section quits anyway, the GFCI reset button and the breaker are the two places to look first, and any set with a cracked socket or a warm plug should be unplugged. For anything past those checks we come back for mid-season fixes, and the takedown date goes on the books when the owner signs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Winton Hills Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'Why hire a crew for holiday lights in Winton Hills?',
-        a: 'Owners and tenants alike stay off the ladder in December, and the circuit split and GFCI protection get planned with the layout. Once the holidays pass, the display comes down in January on a date already on our calendar.',
+        a: 'Owners and tenants alike stay off the ladder in December, and the circuit split and GFCI protection get planned along with the layout instead of being sorted out on a cold night. The same crew handles the other end of the season too: once the holidays pass, the display comes down in January on a date already on our calendar.',
       },
     ],
   },

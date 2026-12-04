@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Dent, in Green Township, is mostly young housing. Census figures put the median home at 1995, with more than four in ten built since 2000, so supply lines are mostly copper or PEX in good shape. Breakdowns come from a crimp ring, a stop valve or a spigot line that froze. About a quarter of homes sit in buildings of five or more units, where a leak overhead lands in the unit below. Tenants alert management, and owners approve our written flat price before we cut.',
+    'Dent, in Green Township, is mostly young housing. Census figures put the median home at 1995, with more than four in ten built since 2000, so supply lines are mostly copper or PEX in good shape, and the breakdowns we see come from a crimp ring, a stop valve or a spigot line that froze. About a quarter of homes sit in buildings of five or more units, where a leak overhead lands in the unit below. Tenants alert management, and owners approve our written flat price before we cut.',
   emergencyParagraph:
-    'In Dent, a supply line that bursts keeps flooding walls and ceilings until someone shuts the main or the unit valve. Drywall that stays wet sprouts mold, which is worst for residents with asthma. An exterior-wall line can split near 23 degrees. Most burst-pipe calls bring a licensed plumber that same day, with Saturday and Sunday calls handled too.',
+    'In Dent, a supply line that bursts keeps flooding walls and ceilings until someone shuts the main or the unit valve, and drywall that stays wet sprouts mold, which is worst for residents with asthma. Cold snaps raise the odds, since an exterior-wall line can split near 23 degrees. Most burst-pipe calls bring a licensed plumber that same day, with Saturday and Sunday calls handled too.',
   commonIntro:
     'Single houses, townhomes or apartments, homes in Dent usually reveal pipe trouble like this.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Dent',
-        body: 'Most homes in Dent are only a few decades old, so pipe damage nearly always begins at a connection. Crimp rings on PEX, push-fit couplings, braided hoses and stop valves are where drips start. Spigot lines and supply runs along exterior walls freeze during a long cold spell. The older postwar houses are the exception, and there galvanized supply and aging drains wear out the way they do across the county. Caustic drain openers can soften plastic drain joints. A frozen spigot and a seized valve take different repairs, so we establish the cause first.',
+        body: 'Most homes in Dent are only a few decades old, so pipe damage nearly always begins at a connection: crimp rings on PEX, push-fit couplings, braided hoses and stop valves are where drips start. Spigot lines and supply runs along exterior walls are the other weak spot, since they freeze during a long cold spell. The older postwar houses are the exception, and there galvanized supply and aging drains wear out the way they do across the county. Household habits play a part too, because caustic drain openers can soften plastic drain joints. A frozen spigot and a seized valve take different repairs, so we establish the cause first.',
       },
       {
         title: 'Pipe Repair or Replacement in Dent',
-        body: 'Repair settles most pipe trouble in Dent. We cut out the failed coupling, valve or split length and join new pipe to the healthy run on either side. A full run is replaced only when it is cracked, collapsed or corroded along its length, which mostly happens in the older houses, trenchless beneath a basement floor where the layout allows. Repiping a house this young is rarely justified. A written price comes first, and we check the repair under flow before leaving, so any weak joint shows itself while our plumber is still on site.',
+        body: 'Repair settles most pipe trouble in Dent. We cut out the failed coupling, valve or split length and join new pipe to the healthy run on either side. Replacing a full run is the exception, kept for pipe that is cracked, collapsed or corroded along its length, which mostly happens in the older houses; where the layout allows, that work goes trenchless beneath a basement floor. Repiping a house this young is rarely justified. Whatever the fix, a written price comes first, and we check the repair under flow before leaving, so any weak joint shows itself while our plumber is still on site.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Dent',

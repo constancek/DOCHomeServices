@@ -31,11 +31,11 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Clifton',
-        body: 'We size the job from test results, since an 1890s house can still have good wire in places. Partial work covers a handful of bad runs, a single room, new kitchen lines or swapping ungrounded outlets for grounded ones. If the original wire runs on every floor, you get the whole-house figure next to the partial one, including new breakers, a balanced load and a bigger panel if the current one is out of space. You decide which. Before calling, reset any GFCI outlet in the kitchen or bath, and see whether a tripped breaker resets and stays on.',
+        body: 'We size the job from test results, since an 1890s house can still have good wire in places. Partial work covers a handful of bad runs, a single room, new kitchen lines or swapping ungrounded outlets for grounded ones. If the original wire runs on every floor, you get the whole-house figure next to the partial one, including new breakers, a balanced load and a bigger panel if the current one is out of space. You decide which. Before calling, reset any GFCI outlet in the kitchen or bath, and see whether a tripped breaker resets and stays on, because either one can make a sound circuit look dead.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Clifton',
-        body: 'Owners and tenants generally stay in their homes the whole time. Our electricians clear one room before starting another, and we give notice before any power goes down. Plaster openings are spelled out ahead of time in the written scope. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection for the city, and we take care of filing with them and meeting the inspector.',
+        body: 'Owners and tenants generally stay in their homes the whole time, because our electricians clear one room before starting another and give notice before any power goes down. Plaster openings are spelled out ahead of time in the written scope, so nobody is surprised by a hole in the wall. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection for the city, and we take care of filing with them and meeting the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Home Rewiring',

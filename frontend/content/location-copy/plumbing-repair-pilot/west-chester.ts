@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'West Chester Township grew up subdivision by subdivision, Census figures show, with a median build year of 1988 and the 1990s its busiest building decade. That means a generation of shower valves, toilet tanks and kitchen faucets wearing out at roughly the same time. Close to three in four homes are single detached houses, and most belong to the families living in them. Uneven pressure and hooking up a new dishwasher or washer are the other regular jobs. We find what failed and set the price before starting.',
+    'West Chester Township grew up subdivision by subdivision, Census figures show, with a median build year of 1988 and the 1990s its busiest building decade. That means a generation of shower valves, toilet tanks and kitchen faucets wearing out at roughly the same time. Close to three in four homes are single detached houses, and most belong to the families living in them. Alongside those worn fixtures, uneven pressure and hooking up a new dishwasher or washer are the other regular jobs. We find what failed and set the price before starting.',
   emergencyParagraph:
-    'A washer hose that bursts, or a toilet that overflows upstairs, sends water into the ceiling below within moments, and the damage builds with every hour. Turn off the main and keep older relatives off the wet floor. Once the first freeze arrives near October 25, pipes in outside walls can freeze. Most repairs are done that day, weekends included.',
+    'A washer hose that bursts, or a toilet that overflows upstairs, sends water into the ceiling below within moments, and the damage builds with every hour. Turn off the main and keep older relatives off the wet floor. Cold weather adds its own risk, because once the first freeze arrives near October 25, pipes in outside walls can freeze too. In both cases most repairs are done that day, weekends included.',
   commonIntro:
     'Families across the subdivisions of West Chester call us about these signs more than any others.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in West Chester',
-        body: 'When a lone faucet is weak, cleaning its aerator usually restores it. When pressure is weak or uneven around the whole house, we check the supply and the valves on it. A clog at one sink is often the trap, while a drain that clogs repeatedly has something deeper. We fix what caused it, balance pressure and offer preventive checkups, so the problem stays fixed.',
+        body: 'When a lone faucet is weak, cleaning its aerator usually restores it. When pressure is weak or uneven around the whole house, the cause sits further back, so we check the supply and the valves on it. Clogs follow a similar pattern, with a clog at one sink often being the trap, while a drain that clogs repeatedly has something deeper. We fix what caused it, balance pressure and offer preventive checkups, so the problem stays fixed.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const westChester: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does plumbing repair include for houses in West Chester?',
-        a: 'Toilets and sinks, shower and tub fixtures, water pressure problems, clogged or slow drains, and dishwasher and washing machine hookups. In the township’s 1980s and 1990s houses, a lot of it is replacing original valves and faucets worn out by decades of family use.',
+        a: 'It covers toilets and sinks, shower and tub fixtures, water pressure problems, clogged or slow drains, and dishwasher and washing machine hookups. In the township’s 1980s and 1990s houses, a lot of it is replacing original valves and faucets worn out by decades of family use.',
       },
       {
         q: 'How do you price a plumbing repair in West Chester?',
-        a: 'We quote one fixed price before starting, based on your house and the work involved. First we find the cause and walk you through it. The price you approve is the price you pay, even if a seized valve or a cramped cabinet slows us down.',
+        a: 'We quote one fixed price before starting, based on your house and the work involved, once we’ve found the cause and walked you through it. The price you approve is the price you pay, even if a seized valve or a cramped cabinet slows us down.',
       },
       {
         q: 'Rather than replacing it, can you fix our toilet in West Chester?',

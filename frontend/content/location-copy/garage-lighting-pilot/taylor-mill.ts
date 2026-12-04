@@ -27,7 +27,7 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Taylor Mill',
-        body: 'Over benches and storage we hang linkable LED shop strips, using compact ceiling units in smaller garages and utility lamps wherever mowers or outboard motors get serviced. They produce lots of light on little current, stay cool and outlast older bulbs by a wide margin, so ladder trips become rare. Unheated garages need cold-rated fixtures, because NOAA normals count roughly 100 nights yearly at or below freezing around Cincinnati. Around 4000K looks neutral, like a proper shop, minus bluish glare. Each job starts from your uses, then wiring, placement, mounting and testing.',
+        body: 'Over benches and storage we hang linkable LED shop strips, using compact ceiling units in smaller garages and utility lamps wherever mowers or outboard motors get serviced. They produce lots of light on little current, stay cool and outlast older bulbs by a wide margin, so ladder trips become rare. For color, around 4000K looks neutral, like a proper shop, minus bluish glare. Unheated garages need cold-rated fixtures, because NOAA normals count roughly 100 nights yearly at or below freezing around Cincinnati. Each job starts from your uses, then moves through wiring, placement, mounting and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Taylor Mill',
@@ -35,7 +35,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Taylor Mill',
-        body: 'Outdoor fixtures face rain, ice and wind, so we choose sealed, weather-rated lamps over that door and motion sensors along your drive and walkway. If a compressor or chest freezer already overloads your garage breaker, we add a dedicated circuit and walk through its cost first. Any permit gets pulled by us where required, and we arrange that inspection ourselves.',
+        body: 'Outdoor fixtures face rain, ice and wind, so we choose sealed, weather-rated lamps over that door and motion sensors along your drive and walkway. Inside, the load matters as much as the light: if a compressor or chest freezer already overloads your garage breaker, we add a dedicated circuit and walk through its cost with you first. Where a permit is required, we pull it and arrange the inspection ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does garage lighting cost in Taylor Mill?',
-        a: 'You receive one flat figure ahead of work. Fixture count, placement, wiring and whether a dedicated circuit is needed set it, and driveway lamps or receptacles can join that quote. Qualifying homeowners have financing available.',
+        a: 'You receive one flat figure ahead of work, and it’s set by the fixture count, placement, wiring and whether a dedicated circuit is needed. If you want driveway lamps or receptacles too, they can join that same quote rather than becoming a second job. Qualifying homeowners have financing available.',
       },
       {
         q: 'How long does garage lighting installation take in Taylor Mill?',
@@ -52,7 +52,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures hold up best in garages around Taylor Mill?',
-        a: 'Shop-style LEDs with a cold rating, for garages left unheated. They tolerate sawdust, temperature swings and an occasional bump from a ladder. Integrated LED units lack a bulb, so when one finally dies, you swap that whole fixture.',
+        a: 'Shop-style LEDs hold up best, with a cold rating for garages left unheated. They tolerate sawdust, temperature swings and an occasional bump from a ladder. Integrated LED units lack a bulb, though, so when one finally dies, you swap that whole fixture.',
       },
     ],
   },

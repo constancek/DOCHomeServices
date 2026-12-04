@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Emergency calls from North College Hill often start with a faucet that coughs out a trickle, which tells us old supply pipe has finally choked shut or cracked. The Census median year for a house here is 1952. Roughly four homes in five stand detached on side streets off Galbraith Road, and renters fill better than four households in ten, so landlords and tenants dial us as often as owners. Whoever rings, we stop the water first, and your yes on the flat price precedes any repair.',
+    'Emergency calls from North College Hill often start with a faucet that coughs out a trickle, which tells us old supply pipe has finally choked shut or cracked. That fits the housing, since the Census median year for a house here is 1952. Roughly four homes in five stand detached on side streets off Galbraith Road, and renters fill better than four households in ten, so landlords and tenants dial us as often as owners. Whoever rings, we stop the water first, and your yes on the flat price precedes any repair.',
   emergencyParagraph:
-    'A finished room under a broken line, or a toddler near sewage, worsens hourly. NOAA normals credit Cincinnati with about 100 freezing nights a year, each one hard on old pipe by an outer wall. If gas is what you smell, walk out and ring the gas utility or 911 outside. Most get a plumber that day, weekends too.',
+    'A finished room under a broken line, or a toddler near sewage, worsens by the hour. Cold brings breaks of its own, since NOAA normals credit Cincinnati with about 100 freezing nights a year, each one hard on old pipe by an outer wall. If gas is what you smell, walk out and ring the gas utility or 911 from outside. For everything else, most callers get a plumber that day, weekends too.',
   commonIntro:
     'Postwar houses and a scattering of small apartment buildings here throw these four emergencies at us most.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Will a Saturday night leak cost me extra in North College Hill?',
-        a: 'We do not. The flat rate is identical on weekday evenings, Saturdays and Sundays, with no overtime premium. We quote it after the water is off and the cause is known, and you decide whether to go ahead before any permanent work.',
+        a: 'No, we don’t charge extra. The flat rate is identical on weekday evenings, Saturdays and Sundays, with no overtime premium. We quote it after the water is off and the cause is known, and you decide whether to go ahead before any permanent work.',
       },
     ],
   },

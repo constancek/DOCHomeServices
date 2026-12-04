@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'As an old railroad and factory town, Norwood has lots to match, narrow and set close along streets running off Montgomery Road. By Census figures about two homes in three date to 1939 or earlier, with plenty of two-family and three- or four-unit houses among them, so a yard here means a shallow front strip, a walk down the side to the rear door and a grown tree out back. Around half of households rent. We size up the lot, place each fixture and settle the price before starting.',
+    'As an old railroad and factory town, Norwood has lots to match, narrow and set close along streets running off Montgomery Road. By Census figures about two homes in three date to 1939 or earlier, with plenty of two-family and three- or four-unit houses among them, so a yard here means a shallow front strip, a walk down the side to the rear door and a grown tree out back. Around half of households rent, so the owner who approves the lighting is often not the person walking that side path at night. We size up the lot, place each fixture where the narrow spaces allow and settle the price before starting.',
   commonIntro:
     'Every fixture has to justify itself on a narrow lot in Norwood, and four requests reach us most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Norwood',
-        body: 'A shallow yard in Norwood needs compact fixtures. Short markers follow the side walk, a flush well light sits at the trunk of the backyard tree, a step light marks the porch and a small wall fixture covers the rear door. LEDs pull so little current that the lamp at the end of the line holds its brightness, unlike the halogen it replaces. Switching can be a simple photocell or smart home control, with the front and back on separate zones and motion along the side walk. A fixture that stops working is often a cable a mower clipped or a stake somebody kicked flat.',
+        body: 'A shallow yard in Norwood needs compact fixtures. Short markers follow the side walk, a flush well light sits at the trunk of the backyard tree, a step light marks the porch and a small wall fixture covers the rear door. LEDs pull so little current that the lamp at the end of the line holds its brightness, unlike the halogen it replaces. Switching can be a simple photocell or smart home control, with the front and back on separate zones and motion along the side walk. In a yard this tight, fixtures sit close to foot and mower traffic, so one that stops working is often a cable a mower clipped or a stake somebody kicked flat.',
       },
       {
         title: 'Landscape Lighting Design in Norwood',

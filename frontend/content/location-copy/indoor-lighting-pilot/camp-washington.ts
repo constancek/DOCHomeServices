@@ -8,7 +8,7 @@ export const campWashington: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What should a tenant in Camp Washington do about a light that keeps failing?',
-      a: 'Tell the landlord or manager in writing and keep a copy. ORC 5321.04 (A)(4) requires Ohio landlords to keep supplied electrical fixtures in safe, working condition. A fixture that’s hot to touch, or a switch that buzzes or smells scorched, should be left off until it’s looked at. Leases are their side; wiring is ours.',
+      a: 'Tell the landlord or manager in writing and keep a copy, because ORC 5321.04 (A)(4) requires Ohio landlords to keep supplied electrical fixtures in safe, working condition. Until someone looks at it, leave off any fixture that’s hot to touch and any switch that buzzes or smells scorched. The lease is between you and the landlord; once they book us, the wiring is ours.',
     },
     {
       q: 'Can you relight the common halls in a building in Camp Washington?',
@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Camp Washington',
-        body: 'Whole house or single flat, the plan covers one room after another. Cooking corners need light on the worktop, so a fixture above the sink or a few recessed cans along the counter outdo any brighter bulb in the middle. Living rooms feel kinder with an overhead source plus a sconce or lamp for accent. Bedrooms and baths get fixtures that suit them, and corridors and stairs get steady light from one end to the other. Cellars want coverage that reaches the corners. When a fixture dies, try another bulb, work the switch and check for a tripped breaker before anything else.',
+        body: 'Whole house or single flat, the plan covers one room after another. Cooking corners need light on the worktop, so a fixture above the sink or a few recessed cans along the counter outdo any brighter bulb in the middle. Living rooms feel kinder with an overhead source plus a sconce or lamp for accent. Bedrooms and baths get fixtures that suit them, corridors and stairs get steady light from one end to the other, and cellars want coverage that reaches the corners. If an existing fixture dies, try another bulb, work the switch and check for a tripped breaker before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Camp Washington',
@@ -40,7 +40,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Camp Washington Choose Us for Indoor Lighting',
     whyParagraph:
-      'Our licensed electricians look for a ground in the ceiling box before planning anything. Each room or corridor gets light suited to its use, all wiring meets today’s code, and the owner approves the price beforehand.',
+      'Before planning anything, our licensed electricians look for a ground in the ceiling box, since that decides what can safely hang there. Each room or corridor then gets light suited to its use, all wiring meets today’s code, and the owner approves the price beforehand.',
     sharedFaqs: [
       {
         q: 'How much is relighting a house or building in Camp Washington?',

@@ -52,7 +52,7 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         q: 'Why does my bathroom in White Oak stay steamy after the fan runs?',
-        a: 'We nearly always land on one of four causes. Some fans were never strong enough for the room. Others blow into the attic, sit on a duct packed with lint, or have a motor that’s worn out. We sort out which it is before pricing anything.',
+        a: 'We nearly always land on one of four causes: a fan that was never strong enough for the room, one that blows into the attic, a duct packed with lint, or a motor that’s worn out. Each needs a different fix, so we sort out which it is before pricing anything.',
       },
     ],
   },

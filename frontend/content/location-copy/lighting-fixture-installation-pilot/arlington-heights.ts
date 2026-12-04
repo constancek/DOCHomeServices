@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'In Arlington Heights, the village tucked between the lanes of I-75, a fixture job usually begins under plaster hung since before the Second World War. Census figures place the typical home at 1939 or earlier, with close to two in three built before 1940. Ceilings of that vintage often conceal a shallow pancake box for one bulb and no grounding wire, and that box decides what the ceiling can carry. Slightly more than half of homes are rented. You get our price before the old fixture is loosened.',
+    'In Arlington Heights, the village tucked between the lanes of I-75, a fixture job usually begins under plaster hung since before the Second World War. Census figures place the typical home at 1939 or earlier, with close to two in three built before 1940. Ceilings of that vintage often conceal a shallow pancake box for one bulb and no grounding wire, and that box decides what the ceiling can carry. Slightly more than half of homes are rented, so the owner often makes the call, and whoever books gets our price before the old fixture is loosened.',
   commonIntro:
     'In the old houses of Arlington Heights, most requests fall into one of four kinds.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Arlington Heights',
-        body: 'Going LED is an easy improvement for an old house, because LED bulbs hold a steady light, draw less electricity, stay cool and rarely need changing. A kitchen in Arlington Heights often wants a ceiling light plus one aimed at the sink or counter. Keep the dining fixture centered over the table, layer the living room, and give narrow halls enough light to chase out the shadows.',
+        body: 'Going LED is an easy improvement for an old house, because LED bulbs hold a steady light, draw less electricity, stay cool and rarely need changing. A kitchen in Arlington Heights often wants a ceiling light plus one aimed at the sink or counter. Elsewhere in the house, the dining fixture belongs centered over the table, the living room works best with layered light, and narrow halls need enough light to chase out the shadows.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Light Fixtures',

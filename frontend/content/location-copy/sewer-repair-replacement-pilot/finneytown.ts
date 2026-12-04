@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Finneytown is a postwar place, and its sewer trouble mostly comes from pipe laid in the building boom after the war. Census figures put the median house at 1959, more than half were built between 1940 and 1959, and nearly nine in ten are single detached homes, each with its own lateral running from basement to street. Mid-century lots often send a long run under mature yards, which gives roots many joints to try. We play you the video and agree a fixed written figure before a spade goes in.',
   emergencyParagraph:
-    'A lateral that gives way in Finneytown can push foul water up through the lowest basement opening. Infants, small children and relatives with fragile immune systems belong elsewhere until it is cleaned. Pause the washer and keep toilets unflushed. Most of these calls get a plumber that same day, with weekends handled like any weekday.',
+    'A lateral that gives way in Finneytown can push foul water up through the lowest basement opening. Infants, small children and relatives with fragile immune systems belong elsewhere until it is cleaned. Meanwhile pause the washer and keep toilets unflushed, so nothing more goes into a line that can’t carry it. Most of these calls get a plumber that same day, with weekends handled like any weekday.',
   commonIntro:
     'Owners of mid-century houses around Winton and Galbraith tell us about these four warnings more than any others.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Finneytown',
-        body: 'Clay often lasts 50 to 60 years and cast iron 50 to 75 years, which puts plenty of original pipe in Finneytown near the end of its run. A camera check every couple of years suits a postwar house, and one after any backup that comes back is wise. Periodic cleanouts strip roots, soap film and grease and keep an older lateral serviceable.',
+        body: 'Clay often lasts 50 to 60 years and cast iron 50 to 75 years, which puts plenty of original pipe in Finneytown near the end of its run. For a postwar house, that makes a camera check every couple of years sensible, and one after any backup that comes back is wise. Between checks, periodic cleanouts strip roots, soap film and grease and keep an older lateral serviceable.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Sewer Repair',

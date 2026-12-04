@@ -27,7 +27,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Finneytown',
-        body: 'Big trees look best lit from two or more angles, so the crown shows as a shape instead of a bright stripe up one side. Beneath them, short path fixtures guide the walk, small step lamps sit in the back stairs. Every lamp we fit is LED, and since LED hardly loads the cable, a long trench to the back trees costs nothing in brightness. A photocell wakes the system at dusk and a timer puts it to bed late. Phone control, driveway motion and separate front and back zones are options. If everything quits, try the GFCI outlet and breaker.',
+        body: 'Big trees look best lit from two or more angles, so the crown shows as a shape instead of a bright stripe up one side. Beneath them, short path fixtures guide the walk and small step lamps sit in the back stairs. Every lamp we fit is LED, and since LED hardly loads the cable, a long trench to the back trees costs nothing in brightness. A photocell wakes the system at dusk and a timer puts it to bed late, with phone control, driveway motion and separate front and back zones available as options. If everything quits, try the GFCI outlet and breaker.',
       },
       {
         title: 'Landscape Lighting Design in Finneytown',
@@ -35,7 +35,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Finneytown',
-        body: 'We price cable, lamps and transformer as one figure first. Low-voltage setups drop house power through a 12-volt transformer, which costs little to run and is much safer to work around. Lamps on household current are a licensed electrician’s work, and for those or a new circuit, Inspection Bureau, Inc. (IBI) handles the electrical permit; we take care of that where needed. Each joint is sealed and the cable is rated for burial.',
+        body: 'Low-voltage setups drop house power through a 12-volt transformer, which costs little to run and is much safer to work around, and we price the cable, lamps and transformer as one figure first. Lamps on household current are a licensed electrician’s work, and for those or a new circuit, Inspection Bureau, Inc. (IBI) handles the electrical permit, which we take care of where needed. Whichever kind you choose, each joint is sealed and the cable is rated for burial.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Landscape Lighting',

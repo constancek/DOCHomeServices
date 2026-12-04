@@ -4,7 +4,7 @@ export const montgomery: LocationServiceCopy = {
   localParagraph:
     'Montgomery’s hot water calls come almost entirely from homeowners: Census figures show 90.1% of homes owner-occupied and 85.1% single-family detached. The median year built is 1976, so the heater usually sits in the basement of a 1960s or 1970s house and has lost a part or started weeping. With gas service common, pilots, thermocouples and gas valves account for a lot of the work. We identify what failed and set a flat price before anything is opened.',
   emergencyParagraph:
-    'A Montgomery water heater spilling water needs the cold valve on top closed, followed by the gas or breaker. If you smell gas, leave without flipping any switch and call Duke Energy once outside. A carbon monoxide alarm means everyone out first. Babies, older relatives and anyone ill suffer soonest. Most calls are same day, weekends included.',
+    'When a water heater in Montgomery is spilling water, close the cold valve on top, then shut off the gas or flip the breaker. If you smell gas, leave without flipping any switch and call Duke Energy once outside. A carbon monoxide alarm means everyone out first. Losing hot water hits babies, older relatives and anyone ill soonest, and most calls are handled the same day, weekends included.',
   commonIntro:
     'Owner-occupied houses from the 1950s through the 1970s make up most Montgomery water heater calls. The common ones:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const montgomery: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Some Montgomery calls are solved before we pull into the driveway. After a round of showers the tank needs time to heat again. Make sure nobody turned down the dial, that the gas valve is open, and on an electric heater that the breaker is on. Relight a pilot by following the label, but only if you smell no gas. Book us when the tank drips, the relief valve discharges more than once, the hot water turns rusty, or the pilot won’t stay lit. We diagnose, you approve the flat price, and then the repair happens.',
+        body: 'Some calls in Montgomery are solved before we pull into the driveway. After a round of showers the tank simply needs time to heat again, so give it that first. Then make sure nobody turned down the dial, that the gas valve is open, and on an electric heater that the breaker is on. Relight a pilot by following the label, but only if you smell no gas. Book us when the tank drips, the relief valve discharges more than once, the hot water turns rusty, or the pilot won’t stay lit. We diagnose, you approve the flat price, and then the repair happens.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Montgomery?',
-        body: 'The age of a 1976 Montgomery house says little about its water heater, so read the install date on the tank’s rating plate. A worn anode rod, a faulty thermocouple or gas valve, a failed element or a broken dip tube can each be fixed on a sound tank. A tank leaking through its shell is a replacement, full stop. We quote both and leave the choice with you. If tankless interests you, we’ll talk it through, but only if you ask. We handle the permit on every replacement.',
+        body: 'The age of a 1976 house in Montgomery says little about its water heater, so read the install date on the tank’s rating plate instead. On a sound tank, a worn anode rod, a faulty thermocouple or gas valve, a failed element or a broken dip tube can each be fixed, but a tank leaking through its shell is a replacement, full stop. We quote both and leave the choice with you. If tankless interests you, we’ll talk it through, but only if you ask, and we handle the permit on every replacement.',
       },
     ],
     whyTitle: 'Why Montgomery Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Montgomery homeowners want the fault found and fixed without a sales pitch, which is how we work. Licensed, drug-tested technicians come the same day on most calls, and you approve the price up front.',
+      'Homeowners in Montgomery want the fault found and fixed without a sales pitch, which is how we work. Our licensed, drug-tested technicians come the same day on most calls, and you approve the price up front.',
     sharedFaqs: [
       {
         q: 'What does it cost to repair a water heater in Montgomery?',

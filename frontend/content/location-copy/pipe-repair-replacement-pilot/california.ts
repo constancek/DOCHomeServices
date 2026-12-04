@@ -4,7 +4,7 @@ export const california: LocationServiceCopy = {
   localParagraph:
     'Pipe repair in California is mostly about mid-century houses and the river. Census figures put the typical home here at 1968, and the neighborhood is almost entirely single detached houses, with a few mobile homes and nearly nine in ten owner-occupied. Houses from that era can still have some galvanized supply pipe, while later ones run copper. Where the Ohio and the Little Miami meet, high water can reach basements, and wet basement pipe corrodes faster. We find the fault and agree a written flat rate before any work.',
   emergencyParagraph:
-    'A split line keeps soaking floorboards and drywall until the main valve is off, so close it first. Water lines beneath mobile homes are often first to freeze when January nights sink toward their 23°F average. Mold follows, hardest on anyone with asthma. Our plumbers reach most burst pipes in California that same day, weekends included.',
+    'A split line keeps soaking floorboards and drywall until the main valve is off, so close it first. Water lines beneath mobile homes are often first to freeze when January nights sink toward their 23°F average, and once the water has spread, mold follows, hardest on anyone with asthma. Our plumbers reach most burst pipes in California that same day, weekends included.',
   commonIntro:
     'Before a pipe gives out, houses in California usually show one of these signs.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const california: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you decide on repair or replacement for pipes in California?',
-        a: 'Three things weigh in, the material, its age and how widely it has failed. One cracked copper fitting means a repair. Steel supply scaled shut along its length, or a drain the camera finds broken in places, points to replacing that run. We show you the evidence and price each route.',
+        a: 'We weigh three things, the material, its age and how widely it has failed. One cracked copper fitting on otherwise sound pipe means a repair. Steel supply scaled shut along its length, or a drain the camera finds broken in places, has failed too widely to patch, and that points to replacing the run. Either way we show you the evidence and price each route so you can compare them.',
       },
       {
         q: 'What happens on a leaky pipe repair visit in California?',

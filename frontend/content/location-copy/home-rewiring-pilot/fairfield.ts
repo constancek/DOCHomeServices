@@ -8,7 +8,7 @@ export const fairfield: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does aluminum wiring in a 1970s house in Fairfield need replacing?',
-      a: 'It needs a check first. Aluminum swells and contracts more than copper does, which works terminals loose and lets heat build where wire meets device. Houses from that period may contain it. We examine those terminals, then quote swapping the aluminum out alongside any smaller fix.',
+      a: 'It needs a check first. Aluminum swells and contracts more than copper does, which works terminals loose and lets heat build where wire meets device, and houses from that period may contain it. We examine those terminals, then quote swapping the aluminum out alongside any smaller fix, so you can weigh the two.',
     },
     {
       q: 'Who books rewiring for an apartment I rent in Fairfield?',
@@ -27,7 +27,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Fairfield',
-        body: 'For a 1960s or 1970s house, new wiring means circuits matched to today’s demand, electric heat and second fridge included. Pulling aluminum branch runs ends the slow loosening and heat that build at every terminal. Faulty wiring sits among the leading causes of house fires, and spreading loads across more circuits keeps insulation from cooking and outlets from running warm. You come out with a steadier system that passes current code, a stronger position at resale, and spare capacity for smart switches, new light fixtures or a bigger range down the road.',
+        body: 'For a 1960s or 1970s house, new wiring means circuits matched to today’s demand, electric heat and second fridge included. Where the branch runs are aluminum, pulling them ends the slow loosening and heat that build at every terminal. That heat is the real worry, since faulty wiring sits among the leading causes of house fires, and spreading loads across more circuits keeps insulation from cooking and outlets from running warm. You come out with a steadier system that passes current code, a stronger position at resale, and spare capacity for smart switches, new light fixtures or a bigger range down the road.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Fairfield',
@@ -35,7 +35,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Fairfield',
-        body: 'Owners and renters nearly always stay put during a rewire in Fairfield. Work goes one room after the next, with warning before each outage, and the scope lists every wall and ceiling we expect to open. The City of Fairfield Building & Zoning Division requires an electrical permit and a contractor registered with the city. We file it and walk the inspector through.',
+        body: 'Owners and renters nearly always stay put during a rewire in Fairfield, because the work goes one room after the next, with warning before each outage. The scope lists every wall and ceiling we expect to open, so nobody is surprised by a hole. On the paperwork side, the City of Fairfield Building & Zoning Division requires an electrical permit and a contractor registered with the city, and we file it and walk the inspector through.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const fairfield: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to have a house rewired in Fairfield?',
-        a: 'Testing comes first, then a flat quote on paper that you approve. House size, how many circuits go in, how reachable the walls and attic are, and any panel update decide the total. A single room and a full rewire get priced separately so you can compare.',
+        a: 'The total comes as a flat quote on paper, written after testing and approved by you before work starts. House size, how many circuits go in, how reachable the walls and attic are, and any panel update decide that figure. If you are weighing a single room against a full rewire, we price the two separately so you can compare them side by side.',
       },
       {
         q: 'Can tenants or owners stay put while a house in Fairfield is rewired?',

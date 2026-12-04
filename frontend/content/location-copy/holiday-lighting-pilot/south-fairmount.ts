@@ -31,7 +31,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in South Fairmount',
-        body: 'Our crew owns the climbing, and on old steep pitches in South Fairmount that matters most once the weather turns. Frost makes those shingles slick, and with ice on them we come down and wait. The National Weather Service gives this area a normal first freeze around October 25, which is one reason to get on our list early, and the list starts filling from November. First comes a walk-through with an estimate, then a design you sign off on, then the hanging. Clips are set firmly enough to ride out a winter storm.',
+        body: 'Our crew owns the climbing, and on old steep pitches in South Fairmount that matters most once the weather turns, because frost makes those shingles slick and with ice on them we come down and wait. The National Weather Service gives this area a normal first freeze around October 25, which is one reason to get on our list early, and the list starts filling from November. Once you’re on it, the job runs in order: a walk-through with an estimate, then a design you sign off on, then the hanging, with clips set firmly enough to ride out a winter storm.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in South Fairmount',

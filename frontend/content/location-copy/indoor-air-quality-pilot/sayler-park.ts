@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Half the houses in Sayler Park were standing before 1940. Census figures count 638 of 1,256 homes from 1939 or earlier, so we mostly test air in drafty frame houses with stone or block basements and ductwork added long after they were built. Cold air leaks in around old windows, damp rises from below, and dust travels the ducts room to room. About two in five homes are rented. You get readings first, then a flat price per fix, and a straight answer if a filter will do.',
+    'Half the houses in Sayler Park were standing before 1940. Census figures count 638 of 1,256 homes from 1939 or earlier, so we mostly test air in drafty frame houses with stone or block basements and ductwork added long after they were built. Cold air leaks in around old windows, damp rises from below, and dust travels the ducts room to room. About two in five homes are rented, so we test for landlords as often as for owners. Either way, you get readings first, then a flat price per fix, and a straight answer if a filter will do.',
   commonIntro:
     'In the older frame houses between the hillside and River Road in Sayler Park, we hear these most:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Sayler Park',
-        body: 'In houses this old the test starts below, because a damp basement colours the air on every floor. We read humidity down there and in the bedrooms, sample dust and fine particles in the rooms you live in, and check window sashes and plaster for moisture. Next we inspect the furnace, filter and blower, then the ductwork, especially returns cut into old floors that draw straight from the basement. You hear what the numbers mean and what we’d suggest. Each item comes with a price, and you choose what goes in.',
+        body: 'In houses this old the test starts below, because a damp basement colors the air on every floor. We read humidity down there and in the bedrooms, sample dust and fine particles in the rooms you live in, and check window sashes and plaster for moisture. Next we inspect the furnace, filter and blower, then the ductwork, especially returns cut into old floors that draw straight from the basement. You hear what the numbers mean and what we’d suggest. Each item comes with a price, and you choose what goes in.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment earns its cost in a house where the basement smells musty, a family member has asthma or allergies, frost forms on the inside of the windows each winter, or the air crackles dry once the furnace runs. Pets and dust that returns overnight count too. It doesn’t pay for a filthy filter, which you can swap first and see. A single cold, stuffy bedroom might only need a portable unit. Mold creeping from a roof leak or cracked foundation needs the water stopped before anything else. Between visits, keep the filter fresh and run the bathroom fan.',
+        body: 'Equipment earns its cost in a house where the basement smells musty, a family member has asthma or allergies, frost forms on the inside of the windows each winter, or the air crackles dry once the furnace runs, and pets or dust that returns overnight count too. It doesn’t pay when the trouble is a filthy filter, which you can swap first and see. A single cold, stuffy bedroom might only need a portable unit, and mold creeping from a roof leak or cracked foundation needs the water stopped before anything else. Between visits, keep the filter fresh and run the bathroom fan.',
       },
       {
         title: 'Humidity and Filtration for Homes in Sayler Park',
-        body: 'In Sayler Park, pre-war houses swing hard with the seasons. Humid river valley summers soak stone basements, so a dehumidifier on the furnace ducts keeps that damp from feeding mold and mildew upstairs. Drafty rooms dry right out in winter, which a humidifier fixes. A whole-home purifier or media filter cleans the air in every ducted room, eliminating airborne germs and mold spores.',
+        body: 'In Sayler Park, pre-war houses swing hard with the seasons. Humid river valley summers soak stone basements, so a dehumidifier on the furnace ducts keeps that damp from feeding mold and mildew upstairs. Winter turns the problem around, drying drafty rooms right out, and a humidifier puts that moisture back. Through both seasons, a whole-home purifier or media filter cleans the air in every ducted room, eliminating airborne germs and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Indoor Air Quality',
@@ -48,11 +48,11 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What signs suggest the air in an older house is poor?',
-        a: 'A musty smell coming up from the basement, allergies that flare indoors, dust that returns within a day, condensation or frost on windows and dry, itchy skin once the heat is on. Old houses show these more than newer ones. If you notice two or three, book a test.',
+        a: 'The usual signs are a musty smell coming up from the basement, allergies that flare indoors, dust that returns within a day, condensation or frost on windows and dry, itchy skin once the heat is on. Old houses show these more than newer ones. Any one sign on its own can be a fluke, so if you notice two or three together, book a test and we can measure what the air actually holds.',
       },
       {
         q: 'When is it time to replace the furnace filter?',
-        a: 'When it’s dirty. Check it by holding it to the light; a filter you can’t see through needs replacing. Pets, a dusty basement and long heating and cooling seasons all clog filters faster. If a new filter turns grey quickly, the test can show where the dust is coming from.',
+        a: 'Replace it when it’s dirty. Hold it up to the light, and if you can’t see through it, it needs replacing. Pets, a dusty basement and long heating and cooling seasons all clog filters faster, so some houses go through them quicker than others. If a new filter turns gray quickly even so, the test can show where the dust is coming from.',
       },
     ],
   },

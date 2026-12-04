@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'For Crestview Hills, replacing supply lines usually comes down to worn fittings and drips that keep coming back, rarely rusted steel. Census numbers set the midpoint home at 1984, and over half went up across the 1980s and 1990s. When a younger house near Thomas More needs all-new lines, polybutylene splitting at its joints or leaks hopping between rooms usually explain it. Roughly a quarter of homes are condos or townhomes, where owners make the call. We check everything, then price it on paper.',
+    'For Crestview Hills, replacing supply lines usually comes down to worn fittings and drips that keep coming back, rarely rusted steel. Census numbers set the midpoint home at 1984, and over half went up across the 1980s and 1990s. When a younger house near Thomas More needs all-new lines, polybutylene splitting at its joints or leaks hopping between rooms usually explain it. Roughly a quarter of homes are condos or townhomes, where owners make the call on the work. Whatever the house, we check everything before suggesting a full repipe, then price it on paper.',
   commonIntro:
     'Among condos, townhomes and detached houses around Crestview Hills, these clues argue against yet another patch:',
   localFaqs: [
     {
       q: 'How does replumbing a condo or townhome differ in Crestview Hills?',
-      a: 'The craft matches a house, but planning demands extra care. Attached units may route lines past a neighbour’s space, so we map each run before opening anything. Owners sign off on the plan, and shutoffs stay short so adjoining units keep their water.',
+      a: 'The craft matches a house, but planning demands extra care. Attached units may route lines past a neighbor’s space, so we map each run before opening anything. Owners sign off on that plan, and shutoffs stay short so adjoining units keep their water while the work goes on.',
     },
     {
       q: 'Why would a 1980s house need full replumbing in Crestview Hills?',
@@ -27,7 +27,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Crestview Hills',
-        body: 'In Crestview Hills, most owners replumb simply to escape a cycle of repairs. When three different plumbers have visited for three different drips, the material is failing everywhere, and new lines end those calls along with the ceiling stains. Even pressure returns at each fixture once undersized or kinked stretches are gone. Condo and townhome sellers get one fewer question on a buyer’s report, and PEX or copper adds value. We match the replacement material to your layout and budget, sized to the house so every fixture gets its share.',
+        body: 'In Crestview Hills, most owners replumb simply to escape a cycle of repairs. When three different plumbers have visited for three different drips, the material is failing everywhere, and new lines end those calls along with the ceiling stains. Pressure improves as well, evening out at each fixture once undersized or kinked stretches are gone. A sale goes more smoothly too, since condo and townhome sellers get one fewer question on a buyer’s report, and PEX or copper adds value. We match the replacement material to your layout and budget, sized to the house so every fixture gets its share.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Crestview Hills',
@@ -35,7 +35,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Crestview Hills',
-        body: 'Most households stay through it. Plumbers progress one area after another, keep water flowing nearly always and close the supply only briefly while splicing each new line. A compact condo wraps up quickly while a larger detached house runs longer, roughly a few days to a week depending on home size. Daily check-ins keep you informed, and debris gets cleared every evening.',
+        body: 'Most households stay through it. Plumbers progress one area after another, keep water flowing nearly always and close the supply only briefly while splicing each new line. How long it all takes depends on home size, roughly a few days to a week, with a compact condo wrapping up quickly and a larger detached house running longer. Daily check-ins keep you informed, and debris gets cleared every evening.',
       },
     ],
     whyTitle: 'Why Homeowners in Crestview Hills Choose Us for Repiping',
@@ -48,7 +48,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'How long does replumbing a house take in Crestview Hills?',
-        a: 'A few days to a week depending on home size, with condos toward the shorter end. Water is not off throughout. We work one zone at a time and cut supply only during short splices, restoring it right after.',
+        a: 'A few days to a week depending on home size, with condos toward the shorter end. You are not without water for that whole stretch, because we work one zone at a time and cut the supply only during short splices, restoring it right after each one.',
       },
       {
         q: 'How do you figure the cost of replumbing in Crestview Hills?',

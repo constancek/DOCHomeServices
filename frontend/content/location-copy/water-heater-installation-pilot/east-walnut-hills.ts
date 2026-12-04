@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Around DeSales Corner, a new water heater in East Walnut Hills goes one of two ways. Census figures show 49.3% of homes here were built in 1939 or earlier, typically older houses with a cellar tank and aging venting and gas lines to inspect. Much of the rest is mid-century and newer apartment and condo buildings, where a closet heater is a cramped but simpler swap, and 42.6% of homes are rented. If your heater just needs a new element or gas valve, we fix that and keep the tank.',
+    'Around DeSales Corner, a new water heater in East Walnut Hills goes one of two ways. Census figures show 49.3% of homes here were built in 1939 or earlier, typically older houses with a cellar tank and aging venting and gas lines to inspect. Much of the rest is mid-century and newer apartment and condo buildings, where a closet heater is a cramped but simpler swap, and with 42.6% of homes rented, the person booking is often a landlord. If your heater just needs a new element or gas valve, though, we fix that and keep the tank.',
   emergencyParagraph:
-    'With water pooling under the tank, shut the cold-water valve on top, then the gas or breaker. A gas smell means walk out, keep away from switches and the pilot, and call Duke Energy. A carbon monoxide alarm sends people outside first. Babies, older relatives and anyone ill take it hardest. Same-day on most calls, weekends included.',
+    'With water pooling under the tank, shut the cold-water valve on top, then turn off the gas or the breaker that feeds the heater. A gas smell changes that order: walk out, keep away from switches and the pilot, and call Duke Energy. A carbon monoxide alarm also sends people outside first, because babies, older relatives and anyone ill take it hardest. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'Here we replace cellar tanks in older houses near DeSales Corner and closet heaters in the apartment and condo buildings. These are the signs:',
   localFaqs: [
@@ -37,20 +37,20 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in East Walnut Hills',
-        body: 'Size to the household and its busiest hour, never to the tank on its way out. Gas service is common in East Walnut Hills, so a gas-fired heater normally gets a gas replacement and an electric one stays electric. On every gas job we check the venting and the gas line, which in an older house often means a new connector into the chimney. Pulling the city permit is on us. Condo closets get measured before anything is ordered, and the old tank leaves with our crew. Tankless only where it truly fits.',
+        body: 'Size to the household and its busiest hour, never to the tank on its way out. Gas service is common in East Walnut Hills, so a gas-fired heater normally gets a gas replacement and an electric one stays electric. On every gas job we check the venting and the gas line, which in an older house often means a new connector into the chimney, and pulling the city permit is on us. Condo closets get measured before anything is ordered, the old tank leaves with our crew, and we suggest tankless only where it truly fits.',
       },
       {
         title: 'Financing a New Water Heater in East Walnut Hills',
-        body: 'A new heater can be financed and paid off over time. The credit decision arrives instantly, and you can settle the balance early without a penalty. You approve the flat-rate price before any work, so a failed tank is replaced now rather than after you save up. Condo owners who rent out their unit, and landlords with a handful of apartments, can put more than one heater on the plan.',
+        body: 'A new heater can be financed and paid off over time, with an instant credit decision and no penalty for settling the balance early. Because you approve the flat-rate price before any work, a failed tank is replaced now rather than after you save up. Condo owners who rent out their unit, and landlords with a handful of apartments, can put more than one heater on the plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Walnut Hills Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in the older cellars and the condo closets of East Walnut Hills, and we plan every install around the space. Licensed, background-checked technicians and a flat price you approve before we start.',
+      'We work in the older cellars and the condo closets of East Walnut Hills, and we plan every install around the space it has to fit. The work is done by licensed, background-checked technicians at a flat price you approve before we start.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in East Walnut Hills?',
-        a: 'You get one flat rate before work. It turns on the tank type, the fuel, the venting and the access. An upper-floor condo closet is a different job from a cellar under a 1930s house that needs a new vent connector, and the price says so. You approve it before we begin.',
+        a: 'You get one flat rate before any work starts, and it depends on the tank type, the fuel, the venting and how easy the heater is to reach. An upper-floor condo closet is a different job from a cellar under a 1930s house that needs a new vent connector, and the price reflects that difference. You approve it before we begin.',
       },
       {
         q: 'Should I repair or replace a water heater in East Walnut Hills?',

@@ -27,15 +27,15 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mount Washington',
-        body: 'Postwar houses were wired for fewer lights than most families use now, so we work through the rooms you lean on hardest and tie them together. Kitchen counters get aimed light, often from recessed fixtures, with a pendant or flush light over the table. Living rooms get a layered mix, broad light overhead and an accent toward a wall or a reading chair. A hall gets steady light from end to end. Basements, home gyms and workshops get coverage into every corner. Bedrooms and baths get fixtures that look right in them. A light out of action deserves a new bulb, a switch flip and a breaker check first.',
+        body: 'Postwar houses in Mount Washington were wired for fewer lights than most families use now, so we work through the rooms you lean on hardest and tie them together. Kitchen counters get aimed light, often from recessed fixtures, with a pendant or flush light over the table. Living rooms get a layered mix, broad light overhead and an accent toward a wall or a reading chair. A hall gets steady light from end to end, while basements, home gyms and workshops get coverage into every corner. Bedrooms and baths get fixtures that look right in them. Later, if one of those lights goes out of action, try a new bulb, a switch flip and a breaker check first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Washington',
-        body: 'Cable run in the postwar decades commonly arrives at the ceiling with no grounding conductor, limiting what may hang there, and switch boxes from then often lack a neutral, which strands connected switches without power. Each is repairable, best before you purchase fixtures. Our sequence follows the room’s daily use, then a wiring layout, then the install and a test. If a room wants its own circuit or replacement cable, you learn the reason and the cost before we touch it. Inspection Bureau, Inc. (IBI) inspects the electrical permit we take out where one applies, and splices meet present code.',
+        body: 'Cable run in the postwar decades commonly arrives at the ceiling with no grounding conductor, limiting what may hang there, and switch boxes from then often lack a neutral, which strands connected switches without power. Each is repairable, and it’s best sorted out before you purchase fixtures. With that known, our sequence starts from the room’s daily use, moves to a wiring layout, then the install and a test. If a room wants its own circuit or replacement cable, you learn the reason and the cost before we touch it. Inspection Bureau, Inc. (IBI) inspects the electrical permit we take out where one applies, and splices meet present code.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mount Washington',
-        body: 'LED fixtures need less power than incandescent bulbs and last far longer, suiting kitchens, dens and finished lower levels that glow through the evening. Many houses on the hill still hold their original fixtures with old bulbs in them. Moving them to LED gives steadier light and less upkeep, and in apartment corridors tenants see fewer dark gaps between replacements.',
+        body: 'Many houses on the hill still hold their original fixtures with old bulbs in them. LED fixtures need less power than incandescent bulbs and last far longer, which suits kitchens, dens and finished lower levels that glow through the evening. Moving those rooms to LED gives steadier light and less upkeep, and in apartment corridors tenants see fewer dark gaps between replacements.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const mountWashington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Mount Washington?',
-        a: 'Fixtures are the obvious factor. Less obvious are the repairs a postwar box might need, any room that has to get a breaker and cable all its own, and the overall room count. We set one flat amount in advance, and financing exists for qualifying homeowners.',
+        a: 'Fixtures are the obvious factor in the price. Less obvious are the repairs a postwar box might need, any room that has to get a breaker and cable all its own, and the overall room count. We weigh all of that and set one flat amount in advance, and financing exists for qualifying homeowners.',
       },
       {
         q: 'How do I pick the right lighting for each room?',

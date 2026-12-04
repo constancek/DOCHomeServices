@@ -27,11 +27,11 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Norwood',
-        body: 'Outdoors, the condenser coil gets cleaned and anything piled against the cabinet is cleared, which matters behind rowed two-families where units sit inches apart. Indoors, the evaporator coil is inspected and the condensate line flushed, and we check the pan for rust or standing water. Refrigerant pressures are read; a low reading points to a leak, and fixing a leak is quoted as a repair, never a top-off. The capacitor and contactor are tested and wire connections tightened. Then a new filter, an airflow and thermostat check, and the system runs through a full cycle. Any part we’d swap is priced for your approval first.',
+        body: 'Outdoors, the condenser coil gets cleaned and anything piled against the cabinet is cleared, which matters behind rowed two-families where units sit inches apart. Indoors, the evaporator coil is inspected and the condensate line flushed, and we check the pan for rust or standing water. Refrigerant pressures are read, and since a low reading points to a leak, fixing it is quoted as a repair, never a top-off. The capacitor and contactor are tested and wire connections tightened. To finish, we fit a new filter, check airflow and the thermostat and run the system through a full cycle, and any part we’d swap is priced for your approval first.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners with nothing on file for the last service get the most out of a visit. So does someone who just closed on a house, a landlord with tenants reporting drips or a musty smell, or anyone hearing a squeal that’s new this season. Uneven upstairs cooling is a good reason too. It’s money wasted on a system we serviced a year ago that still runs right. A unit that’s stopped cooling or has iced lines is an AC Repair call, and one we’ve said is finished should go toward AC Installation & Replacement. Window units don’t need us. Keep filters fresh and the condenser clear yourself.',
+        body: 'Owners with nothing on file for the last service get the most out of a visit. So does someone who just closed on a house, a landlord with tenants reporting drips or a musty smell, anyone hearing a squeal that’s new this season, or a household with uneven upstairs cooling. It’s money wasted on a system we serviced a year ago that still runs right. Some problems belong to other services: a unit that’s stopped cooling or has iced lines is an AC Repair call, and one we’ve said is finished should go toward AC Installation & Replacement. Window units don’t need us, and on any system you can keep filters fresh and the condenser clear yourself.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Norwood',
@@ -40,7 +40,7 @@ export const norwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Book AC Maintenance With Us',
     whyParagraph:
-      'We’ve spent years in basements and attics of retrofitted houses like these. Licensed, insured technicians, a background check and drug test for every employee, and pricing that’s agreed before any work, with no overtime fees.',
+      'We’ve spent years in basements and attics of retrofitted houses like these. Every technician is licensed and insured, every employee passes a background check and drug test, and pricing is agreed before any work, with no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price AC maintenance in Norwood?',

@@ -4,13 +4,13 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'Houses filled the streets of West Price Hill in the decades after the city annexed it, and the plumbing shows its age. By Census counts, more than a third of homes date from 1939 or before and close to half from the 1940s through the 1960s. That leaves original tub valves, old toilets and faucets rebuilt so often they no longer seal. Six in ten homes are detached, two-family houses are common, and about half are rented. We work out what broke and price it before any wrench comes out.',
   emergencyParagraph:
-    'When the upstairs toilet floods or a sink line breaks loose, water heads for the ceiling below, and the damage grows the longer it runs. Shut the main and get grandparents clear of the wet floor. Lines in exterior walls can freeze from about October 25 on. We sort most of these out the same day, weekend calls included.',
+    'When the upstairs toilet floods or a sink line breaks loose, water heads for the ceiling below, and the damage grows the longer it runs. Shut the main and get grandparents clear of the wet floor before anyone slips. From about October 25 on, lines in exterior walls can freeze as well. We sort most of these out the same day, weekend calls included.',
   commonIntro:
     'In the older singles and two-family houses of West Price Hill, owners and landlords tend to ring us about these.',
   localFaqs: [
     {
       q: 'Why do the faucets and toilet keep dripping in my old house in West Price Hill?',
-      a: 'Decades of use, plus hard city water, chew through washers, cartridges and tank parts. In a house from the 1940s or 1950s, some of those fixtures may never have been replaced. We swap the worn pieces, or the whole fixture when it is past rebuilding, then run it to be sure it seals.',
+      a: 'Decades of use, plus hard city water, chew through washers, cartridges and tank parts, and in a house from the 1940s or 1950s, some of those fixtures may never have been replaced at all. We swap the worn pieces, or the whole fixture when it is past rebuilding, then run it to be sure it seals.',
     },
     {
       q: 'As the owner of a two-family house in West Price Hill, am I on the hook for my tenant’s plumbing?',
@@ -37,7 +37,7 @@ export const westPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in West Price Hill',
-        body: 'A single weak faucet usually has sediment jammed in its aerator, and a rinse fixes that. Weak water everywhere in an older house means the supply line itself has narrowed. A blocked trap takes little time, though a drain that chokes again every few weeks has trouble deeper down. We fix the real source, even out pressure upstairs and down, and offer checkups that catch the next worn part.',
+        body: 'A single weak faucet usually has sediment jammed in its aerator, and a rinse fixes that. When the water is weak everywhere in an older house, though, the supply line itself has narrowed. On the drain side, a blocked trap takes little time, but a drain that chokes again every few weeks has trouble deeper down. In each case we fix the real source, even out pressure upstairs and down, and offer checkups that catch the next worn part.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const westPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is included in plumbing repair in West Price Hill?',
-        a: 'Toilets and sinks, tub and shower fixtures, low or uneven pressure, slow and stopped-up drains, and washer and dishwasher hookups. In the older houses here, much of it is retiring fixtures that have been patched for decades and finally need replacing.',
+        a: 'It covers toilets and sinks, tub and shower fixtures, low or uneven pressure, slow and stopped-up drains, and washer and dishwasher hookups. In the older houses here, much of that work turns out to be retiring fixtures that have been patched for decades and finally need replacing rather than another patch.',
       },
       {
         q: 'How much does a plumber charge for a repair in West Price Hill?',

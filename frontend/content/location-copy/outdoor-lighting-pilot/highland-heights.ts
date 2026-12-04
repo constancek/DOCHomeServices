@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'In Highland Heights, outdoor lighting work is for the houses on streets like Johns Hill Road and for the associations and managers who run its apartment buildings. Nearly half of all homes sit in buildings of five or more units. The houses mostly went up from the 1960s through the 1990s, with a Census median of 1985, so most have a front walk, a driveway, a builder light by the door and often a deck out back. We walk it together, test the circuit and quote before drilling.',
+    'In Highland Heights, outdoor lighting work is for the houses on streets like Johns Hill Road and for the associations and managers who run its apartment buildings, since nearly half of all homes sit in buildings of five or more units. The houses mostly went up from the 1960s through the 1990s, with a Census median of 1985, so most have a front walk, a driveway, a builder light by the door and often a deck out back. We walk it together, test the circuit and quote before drilling.',
   commonIntro:
     'Between Fort Thomas and Cold Spring, the houses on residential streets bring in most lighting calls, and these four lead.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Highland Heights',
-        body: 'Houses here usually need light in two places. Fastened to the house, carriage lights at the entry, the garage and the back door run on household current, and a motion head can sweep the drive or side yard. Down in the yard, lights for the walk, the steps, the deck and a tree or two run at low voltage off a 12-volt transformer. Every outdoor fixture must carry a wet-location rating, because an indoor one mounted outside corrodes within a season or two. LED keeps running costs down and bulbs in service longer. When a light stops, check the bulb, switch, breaker, photocell and any GFCI outlet.',
+        body: 'Houses here usually need light in two places. Fastened to the house, carriage lights at the entry, the garage and the back door run on household current, and a motion head can sweep the drive or side yard. Down in the yard, lights for the walk, the steps, the deck and a tree or two run at low voltage off a 12-volt transformer. Every outdoor fixture must carry a wet-location rating, because an indoor one mounted outside corrodes within a season or two. LED keeps running costs down and bulbs in service longer. Lights still stop now and then, and when one does, check the bulb, switch, breaker, photocell and any GFCI outlet first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Highland Heights',
@@ -40,7 +40,7 @@ export const highlandHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Associations in Highland Heights Choose Us for Outdoor Lighting',
     whyParagraph:
-      'One house or an association’s shared walks, we plan every light with you on site. Licensed electricians mount rain-rated fixtures on cable built for freeze-thaw, wire to code and give you a flat price before starting.',
+      'For a single house or an association’s shared walks, we plan every light with you on site. Licensed electricians then mount rain-rated fixtures on cable built for freeze-thaw, wire to code and give you a flat price before starting.',
     sharedFaqs: [
       {
         q: 'How much does outdoor lighting installation cost in Highland Heights?',
@@ -48,7 +48,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'How long does outdoor lighting take to install in Highland Heights?',
-        a: 'At a single house, most projects are done within one day. Bigger systems, like lighting every walkway on an association’s grounds or adding a circuit at the panel, take longer. The schedule arrives with the price so nobody is caught off guard.',
+        a: 'At a single house, most projects are done within one day. Bigger systems take longer, like lighting every walkway on an association’s grounds or adding a circuit at the panel. Either way, the schedule arrives with the price so nobody is caught off guard.',
       },
       {
         q: 'Should I use low-voltage or line-voltage lights at my house in Highland Heights?',

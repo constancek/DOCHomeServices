@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'After the war, houses went up fast in Finneytown, and Census figures show more than half date from 1940 to 1959. The panels in them were picked for a gas furnace, a fridge and some lamps. Central air, an electric range and the garage freezer came later, one circuit at a time. We test every breaker, look over the conductors and the meter base, and check what’s really drawing power. If one loose terminal is to blame, that’s the fix we quote. You approve a fixed price first.',
   emergencyParagraph:
-    'Hot plastic smells, crackling, sparks or a breaker that snaps off right after a reset need a same-day visit. So does a leak dripping onto the panel; leave that one alone. Shut a breaker off only if you’re dry and nothing is hot, and if there’s smoke, get out and dial 911. Most calls are same day, weekends included.',
+    'Hot plastic smells, crackling, sparks or a breaker that snaps off right after a reset need a same-day visit, and so does a leak dripping onto the panel, which you should leave alone. Shut a breaker off only if you’re dry and nothing is hot, and if there’s smoke, get out and dial 911. Most of these calls are handled the same day, weekends included.',
   commonIntro:
     'These are the complaints that most often end with a new panel in the postwar houses of Finneytown:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Finneytown',
-        body: 'A house in Finneytown from the 1950s usually started with one bathroom, a gas furnace and a modest panel to match. A replacement opens space for central air, an electric range, a hot tub on the patio or a charger by the driveway, and those loads stop knocking each other offline. Any fuses left are retired. Each breaker gets a written name, so the furnace circuit is never a guess. Buyers in this area like to ask how old the panel is, and their inspector checks, so a recent one ends the conversation quickly.',
+        body: 'A house in Finneytown from the 1950s usually started with one bathroom, a gas furnace and a modest panel to match. A replacement opens space for central air, an electric range, a hot tub on the patio or a charger by the driveway, and those loads stop knocking each other offline. The swap also clears out what the old setup left behind: any fuses are retired, and each breaker gets a written name, so the furnace circuit is never a guess. It helps when you sell, too, because buyers in this area like to ask how old the panel is, and their inspector checks, so a recent one ends the conversation quickly.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Finneytown',
@@ -37,12 +37,12 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Finneytown',
-        body: 'Size comes from the house as it runs today plus whatever is planned, a heat pump, a charger or a finished basement, not from the rating stamped on the old box. Worn meter bases and service lines enlarge the job when they need replacing, and we’ll show you why. Duke Energy Ohio drops and restores the power for the swap. We handle the permit and the final inspection.',
+        body: 'Size comes from the house as it runs today plus whatever is planned, whether a heat pump, a charger or a finished basement, not from the rating stamped on the old box. If the meter base or service line is worn, replacing it enlarges the job, and we’ll show you why before it goes on the quote. For the swap itself, Duke Energy Ohio drops the power and restores it afterward, while we handle the permit and the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Most of our panel work in Finneytown is in houses built in the fifties and sixties. Our licensed, insured electricians pass background checks and drug tests, and the flat price is set before the first screw comes out.',
+      'Most of our panel work in Finneytown is in houses built in the fifties and sixties. The electricians opening those panels are licensed and insured and have passed background checks and drug tests, and the flat price is set before the first screw comes out.',
     sharedFaqs: [
       {
         q: 'How do you price a panel replacement in Finneytown?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'As the Clermont County seat, Batavia has its oldest houses gathered around the courthouse and Main Street, and those usually carry a porch lantern on tired wiring. The 1950s blocks beyond them tend to have one stoop fixture plus a deck or patio someone built later with no power out to it. Census figures date the median house to 1955, and roughly four in ten households rent. Calls often start there. We pace the yard, meter the feed and get your yes on a figure before any trench.',
+    'As the Clermont County seat, Batavia has its oldest houses gathered around the courthouse and Main Street, and those usually carry a porch lantern on tired wiring. The 1950s blocks beyond them tend to have one stoop fixture plus a deck or patio someone built later with no power out to it. Census figures date the median house to 1955, and roughly four in ten households rent. Whether the call starts with a tired lantern or a dark deck, we pace the yard, meter the feed and get your yes on a figure before any trench.',
   commonIntro:
     'Between the courthouse blocks and the postwar streets along the East Fork, these four come up most.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const batavia: LocationServiceCopy = {
     },
     {
       q: 'Can renters request new outdoor lighting on a house in Batavia?',
-      a: 'Asking is fine, though the landlord decides and schedules it. Ohio’s ORC 5321.04 puts the duty on landlords to keep the electrical fixtures they furnish safe and repaired. The lease is theirs to manage, the wiring ours. Tenants may still screw in a new bulb and let the owner know when a lantern dies.',
+      a: 'Asking is fine, though the landlord decides whether new lighting goes in and schedules the work. Ohio’s ORC 5321.04 puts the duty on landlords to keep the electrical fixtures they furnish safe and repaired, so the lease is theirs to manage and the wiring is ours once they book it. Tenants may still screw in a new bulb, and when a lantern dies, they should let the owner know.',
     },
   ],
   overrides: {
@@ -56,7 +56,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Is low-voltage or line-voltage lighting better for a garden in Batavia?',
-        a: 'For beds and paths, low-voltage. Those lamps point down at soil and shrubs, with path lights, tree uplights, well lights and step lights all fed by a 12-volt transformer, so running them is cheap and working near them is safer. Line-voltage fixtures belong on the walls of the house.',
+        a: 'Low-voltage suits beds and paths better. Those lamps point down at soil and shrubs, and path lights, tree uplights, well lights and step lights can all run off one 12-volt transformer, which keeps them cheap to run and safer to work near. Line-voltage fixtures belong on the walls of the house instead.',
       },
     ],
   },

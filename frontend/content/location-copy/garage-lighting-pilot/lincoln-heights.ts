@@ -27,7 +27,7 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Lincoln Heights',
-        body: 'LEDs suit a rental garage because they outlast old bulbs by a wide margin, so a landlord fields fewer calls about a dead light. Output is strong, power use is low and they run cool. Without heat, a garage needs cold-rated units, as NOAA normals for CVG count about 100 nights a year at or below freezing, and some LEDs won’t start in that chill. We fit shop-style or ceiling-mounted fixtures over parking and utility lights over storage. Every visit covers use and wiring, placement, mounting and a full safety test.',
+        body: 'LEDs suit a rental garage because they outlast old bulbs by a wide margin, so a landlord fields fewer calls about a dead light, and they give strong output on little power while running cool. In a garage without heat they do need to be cold-rated, because NOAA normals for CVG count about 100 nights a year at or below freezing, and some LEDs won’t start in that chill. We fit shop-style or ceiling-mounted fixtures over parking and utility lights over storage, and every visit covers use and wiring, placement, mounting and a full safety test.',
       },
       {
         title: 'Garage Lighting Layouts in Lincoln Heights',
@@ -35,7 +35,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Lincoln Heights',
-        body: 'A weatherproof lamp above each overhead door and one beside the front path let residents climb out of the car and reach their keys without fumbling, and motion sensing brings them up on arrival. Where garage lighting hangs off a tired, overloaded circuit, landlords get a dedicated run with its cost named first. Ask for tool receptacles at the same time and you avoid paying for another trip and another permit. Required permits are on us.',
+        body: 'A weatherproof lamp above each overhead door and one beside the front path let residents climb out of the car and reach their keys without fumbling, and motion sensing brings them up on arrival. Where garage lighting hangs off a tired, overloaded circuit, landlords get a dedicated run with its cost named first. Ask for tool receptacles at the same time and you avoid paying for another trip and another permit, and whatever permits the job requires are on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lincoln Heights Choose Us for Garage Lighting',

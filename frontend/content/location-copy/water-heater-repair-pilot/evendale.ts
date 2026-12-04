@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Evendale water heater trouble mostly turns up in houses built during the 1980s or 1990s, which make up 57.2% of the village by Census count. Gas service is common here, and nearly every home is a detached house with the heater down in the basement or out in the garage. At that age we usually find a worn component, or a tank that has simply run its course, rather than bad piping. We test, say plainly what failed, and give the price before starting.',
   emergencyParagraph:
-    'Water spreading under the heater: close the cold line at its top, then its gas or power. Gas in the air: everybody out, no switches, no relighting, and call the gas company from the driveway. Same for a carbon monoxide alarm. Infants, grandparents and anyone sick need hot water back, so most visits happen that day, weekends too.',
+    'If water is spreading under the heater, close the cold line at its top, then shut off its gas or power. If you smell gas, everybody goes out without touching switches or trying a relight, and you call the gas company from the driveway; a carbon monoxide alarm means the same steps. Infants, grandparents and anyone sick need hot water back, so most visits happen that day, weekends too.',
   commonIntro:
     'Evendale work is mostly gas tanks in houses from the 1980s and 1990s. These show up:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Evendale?',
-        body: 'Read the sticker on the heater, not the deed. Plenty of Evendale houses from the 1980s may already be on a second tank, and the install date tells you more than the year the house was finished. A faulty thermostat, worn anode rod, bad relief valve or broken dip tube can each be swapped. A tank seeping through its own seams is beyond any part. You get both figures and you decide. On a new heater we handle the permit and check the flue and gas connection before lighting it.',
+        body: 'Read the sticker on the heater, not the deed. Plenty of Evendale houses from the 1980s may already be on a second tank, and the install date tells you more than the year the house was finished. A faulty thermostat, worn anode rod, bad relief valve or broken dip tube can each be swapped, but a tank seeping through its own seams is beyond any part. Either way, you get both figures and you decide. On a new heater we handle the permit and check the flue and gas connection before lighting it.',
       },
     ],
     whyTitle: 'Why Evendale Homeowners Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         q: 'Should I fix my Evendale water heater or put in a new one?',
-        a: 'Fix it if the tank stays dry and one part has failed. Replace it when water is coming through the tank wall. Since many Evendale homes went up in the same twenty years, the date on the sticker is worth a look. We price both options.',
+        a: 'Fix it if the tank stays dry and one part has failed. Replace it when water is coming through the tank wall. Many homes in Evendale went up in the same twenty years, so the date on the sticker is worth a look before you decide. We price both options.',
       },
       {
         q: 'Why does my Evendale hot water run out so quickly?',

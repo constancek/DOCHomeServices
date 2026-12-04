@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside is a narrow strip of the city between River Road and the Ohio, and its housing leans toward apartments. Census figures show over a third of homes in buildings of ten or more units and about six households in ten renting, so one choked building line can put sewage into several units together. A quarter of the stock predates 1940. Tenants report a backup to management. The camera shows whether the plug is in the building’s pipe or MSD’s, and the owner approves a written figure first.',
+    'Riverside is a narrow strip of the city between River Road and the Ohio, and its housing leans toward apartments. Census figures show over a third of homes in buildings of ten or more units and about six households in ten renting, so one choked building line can put sewage into several units together, and a quarter of the stock predates 1940. Tenants should report a backup to management, who books us. The camera then shows whether the plug is in the building’s pipe or MSD’s, and the owner approves a written figure first.',
   emergencyParagraph:
-    'Sewage in a lower apartment or basement is contaminated, so move children and pets out. Ask the building to stop toilets, showers and laundry, because the units above keep feeding it. Close the main valve if it’s rising and safe to reach. MSD wants backups reported within 48 hours. A plumber reaches most calls that day, weekends included.',
+    'Sewage in a lower apartment or basement is contaminated, so move children and pets out. Ask the building to stop toilets, showers and laundry, because the units above keep feeding the backup, and close the main valve if it’s rising and safe to reach. MSD wants backups reported within 48 hours, and a plumber reaches most calls that day, weekends included.',
   commonIntro:
     'Apartment buildings send many households through one outlet pipe, and these clues mean that outlet is closing in Riverside.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Riverside',
-        body: 'Snaking a building line pokes a single hole. The grease coat, the root mass and any sag are all still there afterward, so tenants are calling again on the old timetable. Landlords in Riverside who have paid for repeat snaking of one outlet have funded the same temporary fix several times. Put a camera down and you know what’s inside.',
+        body: 'Snaking a building line pokes a single hole through the blockage. The grease coat, the root mass and any sag are all still there afterward, so tenants are calling again on the old timetable. Landlords in Riverside who have paid for repeat snaking of one outlet have funded the same temporary fix several times. A camera breaks that cycle, because once it has been down the line you know what’s inside and can deal with the cause.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in Riverside Choose Us for Sewer Backup Repair',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'South Cumminsville, around Dreman and Follett Avenues, holds two very different kinds of house. Census figures show nearly half went up in 1939 or earlier, old enough for cast-iron drains and galvanized supply, while about one in six were built in 2010 or later, when plastic supply pipe had become standard. Most are owner-occupied detached houses. In the old ones we expect rust and narrowing pipe, in the new ones a loose fitting or a frozen branch. We find which, and you approve the flat price before work.',
+    'South Cumminsville, around Dreman and Follett Avenues, holds two very different kinds of house. Census figures show nearly half went up in 1939 or earlier, old enough for cast-iron drains and galvanized supply, while about one in six were built in 2010 or later, when plastic supply pipe had become standard. Most homes here are owner-occupied detached houses, but the pipe trouble depends on age: in the old ones we expect rust and narrowing pipe, in the new ones a loose fitting or a frozen branch. We find which you have, and you approve the flat price before work.',
   emergencyParagraph:
-    'When a supply pipe splits in South Cumminsville, water pours into walls and floors until the main stop is shut. Lingering damp can lead to mold, a real risk for anyone with asthma. A branch in an exterior wall can freeze during a bad cold spell. We get a plumber to most burst pipes the same day, weekends included.',
+    'When a supply pipe splits in South Cumminsville, water pours into walls and floors until the main stop is shut. Lingering damp can then lead to mold, a real risk for anyone with asthma. Cold weather adds to the danger, since a branch in an exterior wall can freeze during a bad cold spell. We get a plumber to most burst pipes the same day, weekends included.',
   commonIntro:
     'In both the prewar houses and the newest builds in South Cumminsville, these are the clues that a pipe is failing.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in South Cumminsville',
-        body: 'In South Cumminsville, the cause depends on which house you’re in. In prewar houses, galvanized supply narrows with rust until pressure drops and threads leak, and cast-iron stacks corrode and crack at the hubs. Tree roots can work into an old drain line through a cracked joint. In the new builds the pipe is fine, and the trouble is a fitting pulled loose, a failed stop or a branch frozen in an exterior wall. Every cause needs its own repair, so we pin it down before we write up a price.',
+        body: 'In South Cumminsville, the cause depends on which house you’re in. In prewar houses, galvanized supply narrows with rust until pressure drops and threads leak, and cast-iron stacks corrode and crack at the hubs. A cracked joint like that is also how tree roots work their way into an old drain line. In the new builds the pipe itself is fine, and the trouble is a fitting pulled loose, a failed stop or a branch frozen in an exterior wall. Every cause needs its own repair, so we pin it down before we write up a price.',
       },
       {
         title: 'Pipe Repair or Replacement in South Cumminsville',
-        body: 'For a new build, it’s nearly always a repair. We replace the failed fitting or stop, or cut out a short split length. For a prewar house, we look harder at the pipe beside the leak. Galvanized or cast iron rusted thin along the run gets replaced, since patching only shifts the next leak along. A whole-house repipe is on the table only if failures are spread through the house. Should a line run under a basement floor, trenchless replacement may apply if the layout allows. You approve a written price first, and we test the work.',
+        body: 'For a new build, it’s nearly always a repair: we replace the failed fitting or stop, or cut out a short split length. For a prewar house in South Cumminsville, we look harder at the pipe beside the leak, and galvanized or cast iron rusted thin along the run gets replaced, since patching only shifts the next leak along. A whole-house repipe is on the table only if failures are spread through the house. Should a line run under a basement floor, trenchless replacement may apply if the layout allows. Whichever fix it is, you approve a written price first, and we test the work.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in South Cumminsville',

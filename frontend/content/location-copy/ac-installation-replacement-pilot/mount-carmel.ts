@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median home in Mount Carmel at 1973, and 60.1% were built between 1940 and 1979. Houses that age usually came with ductwork, so replacing the AC tends to mean a new condenser on the old slab plus a matching coil, once we’ve checked whether those original ducts leak or run undersized. Apartment buildings hold 26.5% of homes, and their owners make the decision. Expect a fixed figure before any work, and a plain answer if the old unit just needs one part.',
   emergencyParagraph:
-    'An upstairs bedroom in a 1970s house with the AC down soon beats 86F, the normal July high in National Weather Service figures. Older parents, infants and anyone with breathing problems take that hardest. A scorched smell or a repeat-tripping breaker means leave it off. If we stock the right unit, the swap usually happens that day, weekends included.',
+    'An upstairs bedroom in a 1970s house with the AC down soon beats 86F, the normal July high in National Weather Service figures, and older parents, infants and anyone with breathing problems take that hardest. If you notice a scorched smell or a breaker that keeps tripping, leave the system off until we look. If we stock the right unit, the swap usually happens that day, weekends included.',
   commonIntro:
     'Around Mount Carmel, the replacements we do are mostly on mid-century and 1970s houses, and these signs come first:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'Would repairing my AC make more sense than replacing it in Mount Carmel?',
-        a: 'It would if the unit is fairly new and one part failed. Once the compressor quits, the coil leaks or repair calls become a summer habit, replacing generally makes more sense. Both quotes come from one visit, and you choose which to accept.',
+        a: 'It would if the unit is fairly new and one part failed. The balance tips the other way once the compressor quits, the coil leaks or repair calls become a summer habit, and then replacing generally makes more sense. Both quotes come from one visit, and you choose which to accept.',
       },
       {
         q: 'Is same-day AC replacement available in Mount Carmel?',

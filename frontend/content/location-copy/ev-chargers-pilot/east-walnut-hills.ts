@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Large condo buildings and pre-war houses share the streets around DeSales Corner, and Census figures date about half of all housing in East Walnut Hills to 1939 or earlier. In one of those older detached houses, the original service might leave little slack for a 240-volt run. Condo owners clear the plan with their association first, and shared parking stays the association’s call. We inspect the panel and do the load math first, say so when the slow cord suffices, and fix the price before any cable moves.',
+    'Large condo buildings and pre-war houses share the streets around DeSales Corner, and Census figures date about half of all housing in East Walnut Hills to 1939 or earlier. In one of those older detached houses, the original service might leave little slack for a 240-volt run. Condos bring a different hurdle, since owners clear the plan with their association first, and shared parking stays the association’s call. In either setting, we inspect the panel and do the load math first, say so when the slow cord suffices, and fix the price before any cable moves.',
   commonIntro:
     'From association-run buildings to the old houses off Madison Road and Woodburn Avenue, charging calls here usually start with one of these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in East Walnut Hills',
-        body: 'Time is what Level 2 gives back. It charges at a pace a regular receptacle can’t touch, so a shorter evening session covers more of the week and the battery is rarely the thing holding you up. Connect it once you’re in for the night and the car is full by the time you leave, with no lap around the block looking for an unclaimed station. Home power generally undercuts public prices, and plenty of utilities knock the rate down at off-peak hours. Licensed installation sizes breaker and wire and grounds the circuit, so older wiring isn’t pushed. Around DeSales Corner, buyers are starting to expect a charger.',
+        body: 'Time is what Level 2 gives back. It charges at a pace a regular receptacle can’t touch, so a shorter evening session covers more of the week and the battery is rarely the thing holding you up. Connect it once you’re in for the night and the car is full by the time you leave, with no lap around the block looking for an unclaimed station. Home power generally undercuts public prices, and plenty of utilities knock the rate down at off-peak hours. Licensed installation sizes breaker and wire and grounds the circuit, so older wiring isn’t pushed, and the charger adds something to the house too: around DeSales Corner, buyers are starting to expect one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in East Walnut Hills',
-        body: 'Some readers should keep their money. A short-distance driver parking beside a receptacle in good shape can rely on the cord bundled in the trunk, which runs on ordinary household current and replaces range at a slow, steady drip. Long commutes, everyday use or a pair of EVs normally justify Level 2 wired back to the panel on a separate 240-volt line. Start by learning whether anything else hangs off that receptacle’s breaker. Never route the cord through an extension cord, and retire any old receptacle that feels loose or warm. Where the car lives on the street, a home charger rarely works.',
+        body: 'Some readers should keep their money. A short-distance driver parking beside a receptacle in good shape can rely on the cord bundled in the trunk, which runs on ordinary household current and replaces range at a slow, steady drip. Long commutes, everyday use or a pair of EVs normally justify Level 2 wired back to the panel on a separate 240-volt line. Anyone sticking with the cord should first learn whether anything else hangs off that receptacle’s breaker, should never route the cord through an extension cord, and should retire any old receptacle that feels loose or warm. Where the car lives on the street, a home charger rarely works at all.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in East Walnut Hills',
-        body: 'Whether the building dates from 1938 or 1952 means less than the arithmetic. We add the charger to what the panel already feeds and compare the total with its rating. Room left over earns a breaker for the charger alone. No room earns two quotes, a throttling load-management device or a panel or service upgrade, and you pick. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection for city addresses.',
+        body: 'Whether the building dates from 1938 or 1952 means less than the arithmetic. We add the charger to what the panel already feeds and compare the total with its rating. If there’s room left over, the charger gets a breaker of its own. If there isn’t, you get two quotes, one for a load-management device that throttles charging and one for a panel or service upgrade, and you pick. For city addresses, Inspection Bureau, Inc. (IBI) handles the electrical permit review and inspection on whichever route you choose.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for EV Charger Installation',

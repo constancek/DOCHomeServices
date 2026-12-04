@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'For most garages in Groesbeck, better light means several LED fixtures where one used to hang. Census figures put the median house at 1970, so 1950s and 1960s ranches sit near subdivisions built since the 1980s. Older ranches tend to have a one-car or two-car garage with a lone fixture near the opener, and newer builds were wired at construction but got little more. Apartments house many residents, and garages come with the houses. We check how you use yours and what circuit feeds it, then quote.',
+    'For most garages in Groesbeck, better light means several LED fixtures where one used to hang. Census figures put the median house at 1970, and 1950s and 1960s ranches sit near subdivisions built since the 1980s. The older ranches tend to have a one-car or two-car garage with a lone fixture near the opener, while the newer builds were wired at construction but got little more than that. Apartments house many residents, but the garages come with the houses. We check how you use yours and what circuit feeds it, then quote.',
   commonIntro: 'Across Groesbeck, these four garage complaints come up again and again.',
   localFaqs: [
     {
@@ -26,15 +26,15 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Groesbeck',
-        body: 'Around the ranches and newer streets of Groesbeck, our usual pick is LED strip fixtures or low-profile panels across the ceiling, a bench lamp where the vise sits and, for full hands, a sensor fixture by the house door. Diodes like these use little current next to old incandescent globes, hardly warm the space and rarely need replacing, so the ladder can stay hung. Unheated garages get housings certified to start in the cold. Each visit runs the same way, with questions about your projects, a look at the existing feed, marked spots, then mounting, connecting and a safety-standards test. Dust collects, so wipe lenses now and then.',
+        body: 'Around the ranches and newer streets of Groesbeck, our usual pick is LED strip fixtures or low-profile panels across the ceiling, a bench lamp where the vise sits and, for full hands, a sensor fixture by the house door. Diodes like these use little current next to old incandescent globes, hardly warm the space and rarely need replacing, so the ladder can stay hung. Unheated garages get housings certified to start in the cold. Each visit runs the same way, with questions about your projects, a look at the existing feed, marked spots, then mounting, connecting and a safety-standards test. After that, the only upkeep is wiping dust off the lenses now and then.',
       },
       {
         title: 'Garage Lighting Layouts in Groesbeck',
-        body: 'Several fixtures, spread out, fix what a brighter single bulb can’t. In a two-car garage near West Galbraith Road, we usually light each bay, then the workbench or storage wall, so your shadow stays off the job. Home gyms want light across the floor, and hobby tables want it overhead. Even coverage keeps tools, cords and weights in plain sight and makes the step into the house safer. A pegboard wall earns a fixture of its own as well. Most jobs take a few hours, depending on fixture count and the wiring involved.',
+        body: 'Several fixtures, spread out, fix what a brighter single bulb can’t. In a two-car garage near West Galbraith Road, we usually light each bay, then the workbench or storage wall, so your shadow stays off the job, and a pegboard wall earns a fixture of its own as well. Home gyms want light across the floor, and hobby tables want it overhead. That even coverage keeps tools, cords and weights in plain sight and makes the step into the house safer. Most jobs take a few hours, depending on fixture count and the wiring involved.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Groesbeck',
-        body: 'Outside, weather-rated lights over the overhead door and sensor fixtures covering the drive and walk help you park and reach the door at night. A garage sharing one circuit with the house can trip once a compressor, chest freezer or space heater joins the lights. When a new circuit is needed, we explain its cost before work, and tool receptacles fitted during that visit save a second appointment and permit.',
+        body: 'Outside, weather-rated lights over the overhead door and sensor fixtures covering the drive and walk help you park and reach the door at night. Adding all that light can strain the wiring, though, because a garage sharing one circuit with the house can trip once a compressor, chest freezer or space heater joins the lights. When a new circuit is needed, we explain its cost before work, and tool receptacles fitted during that visit save a second appointment and permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Garage Lighting',
@@ -51,7 +51,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'What fixtures hold up best in a garage in Groesbeck?',
-        a: 'LED shop lights stand up to dust, temperature swings and knocks from ladders. Cold-rated ones go into unheated garages so they start in January, and about 4000K gives clean workshop light with no bluish tint.',
+        a: 'LED shop lights hold up best, because they stand up to dust, temperature swings and knocks from ladders. In an unheated garage, pick cold-rated ones so they still start in January, and about 4000K gives clean workshop light with no bluish tint.',
       },
     ],
   },

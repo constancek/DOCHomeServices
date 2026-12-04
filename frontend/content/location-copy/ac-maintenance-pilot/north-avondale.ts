@@ -35,7 +35,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in North Avondale',
-        body: 'Gas furnaces carry the winter load in most of these houses, which leaves the air conditioner idle from fall to spring, and one spring tune-up covers it. A heat pump is a different case. Because it warms the rooms in January as well as cooling them in July, it earns a second look each fall, including the reversing valve and the defrost board. A ductless mini-split needs its indoor heads and their filters cleaned.',
+        body: 'Gas furnaces carry the winter load in most of these houses, which leaves the air conditioner idle from fall to spring, and one spring tune-up covers it. A heat pump is a different case. Because it warms the rooms in January as well as cooling them in July, it earns a second look each fall, including the reversing valve and the defrost board. A ductless mini-split has its own task on top of that, since its indoor heads and their filters need cleaning.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'What upkeep can I handle on my own AC?',
-        a: 'A fresh filter whenever the old one looks grey does the most good. Pull leaves out from around the condenser after fall, leave every register and return uncovered, and put new batteries in the thermostat each spring. The condenser’s panels, its fins and the copper lines stay ours to handle.',
+        a: 'A fresh filter whenever the old one looks gray does the most good. Pull leaves out from around the condenser after fall, leave every register and return uncovered, and put new batteries in the thermostat each spring. The condenser’s panels, its fins and the copper lines stay ours to handle.',
       },
     ],
   },

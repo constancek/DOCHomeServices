@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'In Loveland, most of our pipe calls are on houses up the hills built after 1980, and Census figures put the median home at 1985. Pipe of that age seldom gives out along its length. Instead, a sweated joint lets go, a stop valve seizes or a line in an exterior wall ices up, and where a basement is finished, the water can wander behind drywall unseen. More than a quarter of the housing is in larger apartment buildings. You approve a written flat price before anything gets opened.',
+    'In Loveland, most of our pipe calls are on houses up the hills built after 1980, and Census figures put the median home at 1985. Pipe of that age seldom gives out along its length. Instead, a sweated joint lets go, a stop valve seizes or a line in an exterior wall ices up, and where a basement is finished, the water can wander behind drywall unseen. Not every call is a house, either, since more than a quarter of the housing is in larger apartment buildings. Whatever the building, you approve a written flat price before anything gets opened.',
   emergencyParagraph:
-    'Shut the main valve straight away when a line bursts, otherwise water keeps pouring into walls and floors. Mold comes next, worst for anyone with asthma. NOAA normals put the January low near 23°F, enough to ice up plumbing in an exterior wall. A burst line in Loveland usually gets a plumber the same day, weekends counted.',
+    'Shut the main valve straight away when a line bursts, otherwise water keeps pouring into walls and floors, and mold comes next, worst for anyone with asthma. The cold here is enough to cause it: NOAA normals put the January low near 23°F, enough to ice up plumbing in an exterior wall. A burst line in Loveland usually gets a plumber the same day, weekends counted.',
   commonIntro:
     'From houses on the hills to the apartment complexes, these are the clues that a pipe in Loveland has failed.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const loveland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Loveland',
-        body: 'In Loveland, house age decides what breaks. Copper and plastic lines from the 1980s and 1990s generally have plenty left, so trouble starts at a sweated joint, a stop valve frozen in place or a run inside an exterior wall that froze solid. The smaller pool of pre-1960 houses adds rusting threaded steel and thinning iron drains. Pouring caustic clog remover down old pipe speeds the decline. A frost split and a corroded run need different answers, so the cause gets confirmed before you see a number.',
+        body: 'In Loveland, house age decides what breaks. Copper and plastic lines from the 1980s and 1990s generally have plenty left, so trouble starts at a sweated joint, a stop valve frozen in place or a run inside an exterior wall that froze solid. The smaller pool of pre-1960 houses adds rusting threaded steel and thinning iron drains, and pouring caustic clog remover down that old pipe speeds the decline. Because a frost split and a corroded run need different answers, the cause gets confirmed before you see a number.',
       },
       {
         title: 'Pipe Repair or Replacement in Loveland',
-        body: 'Most jobs in Loveland are short, a single fitting, a seized stop or a frost-split length, and the surrounding line stays. Pipe that’s cracked, collapsed or corroded through gets a new run, and you’ll know which applies before we start. Where a line crosses beneath a concrete floor, trenchless methods may limit digging when the layout allows. Whole-house repiping is rarely warranted in houses this young, outside the older pockets. We pull the permit where code requires one, put the cost on paper beforehand and pressure-check the result.',
+        body: 'Most jobs in Loveland are short, a single fitting, a seized stop or a frost-split length, and the surrounding line stays. Only pipe that’s cracked, collapsed or corroded through gets a new run, and you’ll know which applies before we start. Where a line crosses beneath a concrete floor, trenchless methods may limit digging when the layout allows. Outside the older pockets, whole-house repiping is rarely warranted in houses this young. Whatever the scope, we pull the permit where code requires one, put the cost on paper beforehand and pressure-check the result.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Loveland',
@@ -54,7 +54,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to pour clog remover into the drains of a house in Loveland?',
-        a: 'We’d rather you didn’t. Caustic clog removers get hot in the trap and can eat away at old or weakened pipe, which matters most in the pre-1960 houses here. Sometimes the bottle does more harm than the blockage. If a drain keeps slowing, a camera tells us why.',
+        a: 'We’d rather you didn’t. Caustic clog removers get hot in the trap and can eat away at old or weakened pipe, which matters most in the pre-1960 houses here, so sometimes the bottle does more harm than the blockage it was meant to clear. If a drain keeps slowing, a camera is the better step, because it tells us why the water backs up and whether the pipe itself is the trouble.',
       },
     ],
   },

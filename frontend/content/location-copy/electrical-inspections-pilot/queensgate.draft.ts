@@ -36,16 +36,16 @@ export const queensgate: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Queensgate?',
-        body: 'The inspection decides. Loose connections, a failing breaker and missing GFCI protection are repairs. A panel that’s too small or failing is a panel replacement. Widespread old wiring is when we price a rewire beside spot repairs. Our inspection is a safety check of the whole unit with a written report. The official inspection is separate: it happens when work needs a permit, and the permit office’s inspector signs it off. We pull the permit and arrange that visit. You keep the report and choose what to fix.',
+        body: 'The inspection decides what comes next. Loose connections, a failing breaker and missing GFCI protection are repairs, while a panel that’s too small or failing calls for a panel replacement, and widespread old wiring is when we price a rewire beside spot repairs. Our inspection is a safety check of the whole unit, written up in a report. The official inspection is separate: it happens when work needs a permit, and the permit office’s inspector signs it off, so we pull the permit and arrange that visit. You keep our report and choose what to fix.',
       },
     ],
     whyTitle: 'Why Queensgate Residents and Owners Call Us',
     whyParagraph:
-      'Queensgate has few homes, and the ones here don’t fit a pattern. We inspect what’s actually there, explain it plainly, and quote a flat price first. Licensed, insured, background-checked technicians.',
+      'Queensgate has few homes, and the ones here don’t fit a pattern, so we inspect what’s actually there rather than assume. We explain it plainly and quote a flat price first, and our technicians are licensed, insured and background-checked.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Queensgate?',
-        a: 'We quote one flat price before we start, set by the size of the home and the reason you’re booking. A single apartment checked for a new tenant is a smaller job than a full review before a sale. No overtime fees.',
+        a: 'We quote one flat price before we start, set by the size of the home and the reason you’re booking. A single apartment checked for a new tenant is a smaller job than a full review before a sale, and neither one carries overtime fees.',
       },
       {
         q: 'What does the inspection cover?',

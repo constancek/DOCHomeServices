@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Before a single bolt comes loose in North Avondale, we photograph the storm damage, since your insurer will want the pictures and they also settle whether a dark house needs a mast fixed or a whole service rebuilt. By Census figures, roughly two of every three homes in the neighbourhood date from 1939 or earlier. On Rose Hill and Clinton Springs that usually means a mast poking through the roof, first-generation entrance cable and a panel nobody has touched in decades, so damage travels further. Prices get your approval first.',
+    'Before a single bolt comes loose in North Avondale, we photograph the storm damage, since your insurer will want the pictures and they also settle whether a dark house needs a mast fixed or a whole service rebuilt. By Census figures, roughly two of every three homes in the neighborhood date from 1939 or earlier. On Rose Hill and Clinton Springs that usually means a mast poking through the roof, first-generation entrance cable and a panel nobody has touched in decades, so damage travels further. Once the scope is clear, prices get your approval before the repair begins.',
   emergencyParagraph:
     'In North Avondale, a large older house without power loses its furnace, its cooling and its sump together, sometimes while water is still sheeting off the gutters. A wire on the pavement is 911’s problem and Duke Energy Ohio’s before it is ours. We get swamped the morning after, but most households still have us there that day, weekends too.',
   commonIntro:
@@ -10,7 +10,7 @@ export const northAvondale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does a mast repair on a house in the historic district in North Avondale need review?',
-      a: 'Since August 2026, part of the neighbourhood has been a local historic district, so outside changes to contributing buildings pass through the city’s Historic Conservation Office. Swapping a mast or meter base for the same thing may be straightforward, yet we still talk to that office before altering anything on the facade, and we photograph the original.',
+      a: 'Since August 2026, part of the neighborhood has been a local historic district, so outside changes to contributing buildings pass through the city’s Historic Conservation Office. Swapping a mast or meter base for the same thing may be straightforward, yet we still talk to that office before altering anything on the facade, and we photograph the original.',
     },
     {
       q: 'My rented apartment in North Avondale has had no power since the storm, so who calls the electrician?',
@@ -29,11 +29,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in North Avondale',
-        body: 'Across the street in North Avondale, the table lamps are on, and your front hall is pitch black. Odds are the storm damaged something on your property. Duke Energy Ohio is responsible for the poles, the wire that reaches the house and the meter, and once those work its trucks move on. Upward from the meter, the weatherhead, the riser, its brackets, the box itself and the panel inside are the owner’s, and owners rarely believe the box is included. A torn box stays unpowered. We photograph, repair, file with Inspection Bureau, Inc. (IBI), the city’s electrical inspector, and coordinate the reconnect.',
+        body: 'Across the street in North Avondale, the table lamps are on, and your front hall is pitch black. When that happens, odds are the storm damaged something on your property. Duke Energy Ohio is responsible for the poles, the wire that reaches the house and the meter, and once those work its trucks move on. Upward from the meter, the weatherhead, the riser, its brackets, the box itself and the panel inside are the owner’s, and owners rarely believe the box is included. A torn box stays unpowered until it is fixed, so we photograph, repair, file with Inspection Bureau, Inc. (IBI), the city’s electrical inspector, and coordinate the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in North Avondale',
-        body: 'After a storm in North Avondale, wires sometimes come to rest across a sidewalk or a lawn, and any of them could still be carrying current. Walk the other way, call the household in, pets too, and let branches lie on it untouched. 911 is the first number, the utility the second. A generator runs out in the yard, with each appliance on its own heavy cord. Wire it to a receptacle or the panel without a transfer switch and the street line goes live, which can kill a lineworker. A main breaker tripping twice is done for the day. Let us know about meter or mast trouble before raking.',
+        body: 'After a storm in North Avondale, wires sometimes come to rest across a sidewalk or a lawn, and any of them could still be carrying current. Walk the other way, call the household in, pets too, and let branches lie on it untouched, then call 911 first and the utility second. If you run a generator, keep it out in the yard with each appliance on its own heavy cord, because wiring it to a receptacle or the panel without a transfer switch makes the street line live, which can kill a lineworker. A main breaker that trips twice is done for the day. If you spot meter or mast trouble, let us know before raking.',
       },
       {
         title: 'Surge Damage After a Storm in North Avondale',
@@ -46,11 +46,11 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in North Avondale still dark when the street has power?',
-        a: 'Line crews put the utility’s side back and finish at your meter. A box swinging off the wall or a leaning mast is owner equipment they won’t energise, so the house stays dark while a licensed electrician rebuilds it and an inspector checks the work.',
+        a: 'Line crews put the utility’s side back and finish at your meter. A box swinging off the wall or a leaning mast is owner equipment they won’t energize, so the house stays dark while a licensed electrician rebuilds it and an inspector checks the work.',
       },
       {
         q: 'What does my insurance adjuster need after storm damage in North Avondale?',
-        a: 'Your adjuster will lean on two things, pictures of the scene before any cleanup and an invoice that names each part. Anything broken past the meter on the owner’s side is your own insurer’s business rather than the utility’s. We take the pictures as soon as we step out of the van. Qualifying homeowners can finance the work.',
+        a: 'Your adjuster will lean on two things, pictures of the scene before any cleanup and an invoice that names each part. Anything broken past the meter on the owner’s side is your own insurer’s business rather than the utility’s, so those pictures carry weight. We take them as soon as we step out of the van, before anything is moved. If the claim doesn’t cover everything, qualifying homeowners can finance the work.',
       },
       {
         q: 'How soon can an electrician come to North Avondale after a storm?',

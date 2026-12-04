@@ -27,15 +27,15 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Hamilton',
-        body: 'Level 2 gets far more charging done overnight than a wall outlet, so more range goes back in and the car spends fewer hours plugged in. Plug in at dinner and it’s finished by morning, so nobody drives across town to a public station and waits there for a free spot. Power through your own meter usually costs less than a public charger, and utilities often bill late-night power at a lower rate, so ask the city utility how it handles that. Correct breaker size, conductor and grounding keep an older electrical system in Hamilton from running warm. Buyers also value a charger.',
+        body: 'Level 2 gets far more charging done overnight than a wall outlet, so more range goes back in and the car spends fewer hours plugged in. Plug in at dinner and it’s finished by morning, and nobody has to drive across town to a public station and wait there for a free spot. Power through your own meter usually costs less than a public charger, and utilities often bill late-night power at a lower rate, so ask the city utility how it handles that. Correct breaker size, conductor and grounding keep an older electrical system in Hamilton from running warm under that nightly load, and a charger put in properly is something buyers value too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Hamilton',
-        body: 'Your car’s own cord is Level 1, built for a standard 120-volt outlet. It refills slowly, a few miles an hour, yet someone in Hamilton who drives lightly and parks beside a working outlet can live with it and won’t need us. Check that the outlet isn’t shared with lights or other rooms, and skip extension cords, along with any outlet that’s cracked, loose or warm. Weekday commuting, or a second EV, is where Level 2 on a separate 240-volt circuit makes sense. Where the car parks on the street, charging from the house usually isn’t practical.',
+        body: 'Your car’s own cord is Level 1, built for a standard 120-volt outlet. It refills slowly, a few miles an hour, yet someone in Hamilton who drives lightly and parks beside a working outlet can live with it and won’t need us. If that’s you, check that the outlet isn’t shared with lights or other rooms, and skip extension cords along with any outlet that’s cracked, loose or warm. Weekday commuting, or a second EV, is where Level 2 on a separate 240-volt circuit makes sense. Where the car parks on the street, charging from the house usually isn’t practical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Hamilton',
-        body: 'In Hamilton, an old house doesn’t automatically need a new panel. The load calculation settles it. Enough capacity means a circuit just for the charger. A shortfall means load management priced beside a panel or service upgrade, and you choose. Hamilton has its own permit office and lets only registered contractors pull electric permits, so we pull ours there and set up the inspection.',
+        body: 'In Hamilton, an old house doesn’t automatically need a new panel, because the load calculation settles it. If there is enough capacity, the charger simply gets a circuit of its own. If there is a shortfall, we price load management beside a panel or service upgrade, and you choose between them. Hamilton has its own permit office and lets only registered contractors pull electric permits, so we pull ours there and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for EV Charger Installation',

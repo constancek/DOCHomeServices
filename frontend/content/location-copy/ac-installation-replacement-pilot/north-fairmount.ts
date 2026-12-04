@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'Up on the hill above Mill Creek, North Fairmount is mostly detached houses built before 1940, 63.9% of them by Census count. Central air came to those houses secondhand, if at all, through ducts squeezed past old chimneys and stair walls, and some still rely on window units. Half the homes are rented, which puts the decision with owners. Sloped yards complicate where a condenser can sit level. You get one fixed price before the work, and when a modest repair will do, we tell you.',
+    'Up on the hill above Mill Creek, North Fairmount is mostly detached houses built before 1940, 63.9% of them by Census count. Central air came to those houses secondhand, if at all, through ducts squeezed past old chimneys and stair walls, and some still rely on window units. The hill itself adds a wrinkle, since sloped yards complicate where a condenser can sit level. Half the homes are rented, which puts the decision with owners, and whoever decides gets one fixed price before the work, plus a straight answer when a modest repair will do.',
   emergencyParagraph:
-    'The Cincinnati area logs about 21 days of 90F or hotter each year (National Weather Service), and a house on this hillside with the cooling gone hits elderly relatives, toddlers and the short of breath first. Burnt smells or a breaker that drops again after resetting mean keep it switched off. In-stock units typically go in that day, weekends too.',
+    'The Cincinnati area logs about 21 days of 90F or hotter each year (National Weather Service), and when the cooling goes in a house on this hillside, elderly relatives, toddlers and the short of breath feel it first. A burnt smell or a breaker that drops again after resetting means keep the system switched off. In-stock units typically go in that day, weekends too.',
   commonIntro:
     'For owners and landlords in North Fairmount, these are the signs that usually point to replacing rather than repairing:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in North Fairmount, and When a Repair Will Do',
-        body: 'Old walls tell you nothing about the box outside, so we judge the AC by its own wear. A newer system with a single failure, such as a capacitor, contactor, outdoor fan motor or a leak where a line joins the unit, gets repaired, and the quote reflects that. Replacement becomes the better spend after a compressor failure, a leak through the evaporator coil, call after call, or parts that have gone out of production. Bedrooms that stay hot regardless count as well. Owners of rentals often replace in spring to avoid a July vacancy problem. We price both.',
+        body: 'Old walls tell you nothing about the box outside, so we judge the AC by its own wear. A newer system with a single failure, such as a capacitor, contactor, outdoor fan motor or a leak where a line joins the unit, gets repaired, and the quote reflects that. Replacement becomes the better spend after a compressor failure, a leak through the evaporator coil, call after call, or parts that have gone out of production, and bedrooms that stay hot regardless count as well. In North Fairmount, owners of rentals often replace in spring to avoid a July vacancy problem. Whichever way you’re leaning, we price both.',
       },
       {
         title: 'Choosing the Right New AC in North Fairmount',
-        body: 'Your capacity number comes out of a room-by-room calculation against Cincinnati summer heat, glass and insulation included, while the faded sticker on the old condenser is ignored. An oversized unit hurries through its cycles, leaving cool spots, warm spots and damp air. In a pre-war house the ducts are often cramped, so we measure and leak-test them, then match coil, furnace and outdoor half. Hillside lots get the pad sorted first. Ductless heads suit rooms ducts can’t reach. An older panel may need a dedicated circuit. Old equipment and refrigerant leave on our truck.',
+        body: 'Your capacity number comes out of a room-by-room calculation against Cincinnati summer heat, glass and insulation included, while the faded sticker on the old condenser is ignored. An oversized unit hurries through its cycles, leaving cool spots, warm spots and damp air. In a pre-war house the ducts are often cramped, so we measure and leak-test them, then match coil, furnace and outdoor half, and on a hillside lot the pad gets sorted before the condenser sits on it. Rooms the ducts can’t reach are where ductless heads suit, and an older panel may need a dedicated circuit for the new equipment. When we finish, the old equipment and refrigerant leave on our truck.',
       },
       {
         title: 'Financing a New AC in North Fairmount',
-        body: 'For a full AC replacement, financing is on the table. Credit answers are instant for approved applicants, and settling up early costs nothing. You approve the fixed figure before any work, which means a tenant or a family doesn’t spend a hot week waiting while money comes together. Owners with more than one rental in North Fairmount can finance a few replacements together.',
+        body: 'For a full AC replacement, financing is on the table, with instant credit answers for approved applicants and nothing extra to pay if you settle up early. You approve the fixed figure before any work, which means a tenant or a family doesn’t spend a hot week waiting while money comes together. Owners with more than one rental in North Fairmount can finance a few replacements together.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for AC Installation',

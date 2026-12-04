@@ -31,7 +31,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Paperwork-free equipment is the usual trigger in the East End, along with a recent purchase, an indoor unit that has started dripping or buzzing, and a second floor lagging the first. Landlords holding a couple of rentals near Eastern Avenue can get every one seen on one trip. If we serviced the system within the past year and it runs right, wait. An AC that has stopped cooling needs AC Repair. When we’ve already said a system is done, that money belongs toward AC Installation & Replacement. Between visits, swap a filthy filter, keep plants off the condenser and leave vents open.',
+        body: 'Paperwork-free equipment is the usual trigger in the East End, along with a recent purchase, an indoor unit that has started dripping or buzzing, and a second floor lagging the first, and landlords holding a couple of rentals near Eastern Avenue can get every one seen on one trip. A tune-up isn’t always the right booking, though. If we serviced the system within the past year and it runs right, wait. An AC that has stopped cooling needs AC Repair, and when we’ve already said a system is done, that money belongs toward AC Installation & Replacement. Between visits, swap a filthy filter, keep plants off the condenser and leave vents open.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in the East End',
@@ -40,7 +40,7 @@ export const eastEnd: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in the East End Book AC Maintenance With Us',
     whyParagraph:
-      'We know the mix here, from pre-war river houses with retrofitted ducts to newer condos. Every technician we send is licensed and insured and has passed a background check and drug test, and you agree to a fixed price first.',
+      'We know the mix in the East End, from pre-war river houses with retrofitted ducts to newer condos, and we send people you can trust into either one. Every technician is licensed and insured and has passed a background check and drug test, and you agree to a fixed price before work starts.',
     sharedFaqs: [
       {
         q: 'How much does an AC tune-up cost in the East End?',
@@ -52,7 +52,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'What AC upkeep can I handle on my own?',
-        a: 'Change the filter when it turns grey, cut back shrubs and sweep clippings off the condenser, keep furniture away from vents and returns, and fit new thermostat batteries when the display fades. Leave the unit’s panels closed, and leave the refrigerant lines and coil fins to us.',
+        a: 'Change the filter when it turns gray, cut back shrubs and sweep clippings off the condenser, keep furniture away from vents and returns, and fit new thermostat batteries when the display fades. Leave the unit’s panels closed, though, and leave the refrigerant lines and coil fins to us, since those bend and leak easily.',
       },
     ],
   },

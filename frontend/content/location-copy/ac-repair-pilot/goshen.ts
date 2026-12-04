@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Across Goshen Township, most of the AC we repair went in during the 1980s or later, since Census figures put the township’s median home at 1983. About 15% of homes here are mobile homes, where the air handler usually sits in a closet and the ducts run under the floor, so a duct leak can go unnoticed for years. Over half the township heats with electricity, which usually means a heat pump. We find the fault and give you the price before any work begins.',
   emergencyParagraph:
-    'Heat is hardest on Goshen’s mobile homes, which warm up fast once the AC stops, and on anyone elderly or very young. National Weather Service records for the Cincinnati area average about 21 days a year at 90 degrees or more. We repair central air and heat pumps, the same day on most calls, weekends included.',
+    'Heat is hardest on Goshen’s mobile homes, which warm up fast once the AC stops, and on anyone elderly or very young. National Weather Service records for the Cincinnati area average about 21 days a year at 90 degrees or more, and a breakdown on one of those days turns a mobile home hot within hours. We repair central air and heat pumps, the same day on most calls, weekends included.',
   commonIntro:
     'Goshen Township has a lot of mobile homes alongside its 1980s and newer houses. These are the repairs we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start at the thermostat. Put in new batteries, then swap the filter and flip the AC breaker off and on at the panel. If cold air comes back and stays, you don’t need us. Call when the breaker trips a second time or the outdoor fan won’t spin. In a mobile home, hold a hand near the floor vents; weak airflow with the system running often points to a duct that has pulled loose underneath. The technician checks both units and tells you what failed. You approve a flat-rate price before anything starts, and after the repair we measure the air at the vents before leaving.',
+        body: 'Start at the thermostat and put in new batteries, then swap the filter and flip the AC breaker off and on at the panel. If cold air comes back and stays, you don’t need us. Call when the breaker trips a second time or the outdoor fan won’t spin. In a mobile home, also hold a hand near the floor vents, since weak airflow with the system running often points to a duct that has pulled loose underneath. When we come out, the technician checks both units and tells you what failed, you approve a flat-rate price before anything starts, and after the repair we measure the air at the vents before leaving.',
       },
       {
         title: 'Repair or Replace Your AC in Goshen?',
-        body: 'Look at the date on the outdoor unit, not the age of the house. A 2000s house in Goshen Township may already be on its second system, and a 1980s one may still have its first. Cheap parts on a system with years left are worth replacing, but a dead compressor on a tired unit usually means it’s time. Clermont County Building Inspection issues the replacement permit, and we pull it for you. Keep an eye on the electric bill in the meantime. A summer bill that runs higher than last year’s with similar weather often means the coil is matted or refrigerant is slowly escaping.',
+        body: 'Look at the date on the outdoor unit, not the age of the house. A 2000s house in Goshen Township may already be on its second system, and a 1980s one may still have its first. Cheap parts on a system with years left are worth replacing, but a dead compressor on a tired unit usually means it’s time, and in that case Clermont County Building Inspection issues the replacement permit, which we pull for you. Until you reach that point, keep an eye on the electric bill, because a summer bill that runs higher than last year’s with similar weather often means the coil is matted or refrigerant is slowly escaping.',
       },
     ],
     whyTitle: 'Why Goshen Township Homeowners Call Us',

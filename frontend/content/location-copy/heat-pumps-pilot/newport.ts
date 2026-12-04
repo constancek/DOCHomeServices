@@ -4,7 +4,7 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Newport has two heat pump jobs, and they behave differently when something breaks. In apartments, an electric air handler is often the only heat, and Census figures show 40.7% of the city’s homes heat with electricity. In older houses, nearly half built in 1939 or before, a heat pump usually sits beside a gas furnace that keeps running when the heat pump stops. We diagnose on the first visit and quote before any repair.',
   emergencyParagraph:
-    'NOAA lists a normal January low near 23F for CVG. Losing heat on that kind of night in a Newport house or flat matters most for infants, older family members and anyone sick. Our technicians reach most calls the same day, Saturday and Sunday included, and fix both the outdoor unit and the electric air handler.',
+    'NOAA lists a normal January low near 23F for CVG, and losing heat on that kind of night in a house or flat in Newport matters most for infants, older family members and anyone sick. Our technicians reach most of those calls the same day, Saturday and Sunday included, and they fix both halves of the system, the outdoor unit and the electric air handler.',
   commonIntro:
     'Newport heat pump calls split between rented apartments heated by electricity and older houses running dual fuel. Four problems come up most:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const newport: LocationServiceCopy = {
     },
     {
       q: 'Do I need a permit to replace a heat pump in Newport?',
-      a: 'Yes. Kentucky law calls for one on heat pump replacements, and in Newport the City of Newport Building Department issues HVAC permits itself instead of Campbell County. We take care of that paperwork for you. Repairs are quoted at the visit, and nothing happens until you agree.',
+      a: 'Yes. Kentucky law calls for one on heat pump replacements, and in Newport the City of Newport Building Department issues HVAC permits itself instead of Campbell County. We take care of that paperwork for you as part of the job. If a repair turns out to be enough, it is quoted at the visit instead, and nothing happens on either until you agree.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Newport?',
-        body: 'Look at the heat pump, not the age of the building. Plenty of Newport houses predate 1940, and the outdoor unit on one may be only a few years old; its label tells you. A bad contactor or defrost sensor on a younger unit is a repair. A failed compressor or a recurring refrigerant leak is where we price replacement next to the fix so you can compare. Duke Energy Kentucky supplies the power, and a heat pump leaning on its backup strips shows up there as a higher winter bill.',
+        body: 'Look at the heat pump, not the age of the building. Plenty of Newport houses predate 1940, and the outdoor unit on one may be only a few years old; its label tells you. A bad contactor or defrost sensor on a younger unit is a repair. A failed compressor or a recurring refrigerant leak is where we price replacement next to the fix so you can compare. Your power bill offers another clue: Duke Energy Kentucky supplies the power, and a heat pump leaning on its backup strips shows up there as a higher winter bill.',
       },
     ],
     whyTitle: 'Why Newport Residents and Landlords Call Us',

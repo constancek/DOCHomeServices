@@ -31,7 +31,7 @@ export const cleves: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Cleves',
-        body: 'In Cleves, lots are big enough that most plans split cleanly into wall work and ground work. On the house, lanterns at the entry, a sconce by the side door and a flood over the back steps run on household current and must carry a wet-location label, because indoor-rated lamps give up outside within a season or two. Across the yard, path lights, in-ground well lights and tree uplights draw from a 12-volt transformer. Motion floods cover the far corners. Everything goes in as LED. If an old lamp died, a fresh bulb or a push on the GFCI reset button may revive it.',
+        body: 'In Cleves, lots are big enough that most plans split cleanly into wall work and ground work. On the house, lanterns at the entry, a sconce by the side door and a flood over the back steps run on household current and must carry a wet-location label, because indoor-rated lamps give up outside within a season or two. Across the yard, path lights, in-ground well lights and tree uplights draw from a 12-volt transformer, and motion floods cover the far corners. Everything goes in as LED. If one of your old lamps has already died, a fresh bulb or a push on the GFCI reset button may revive it.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Cleves',
@@ -39,7 +39,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Cleves',
-        body: 'Exterior cable here sits through rain, snow and roughly 100 freezing nights a year, by NOAA’s count. We run exterior-rated cable with sealed splices and GFCI protection, adding a dedicated circuit only if the load calls for it. Trenching and any switch inside get priced up front, and we pull the permit where one applies. The National Weather Service lists flooding along Route 50 at high river stages, so any lamp that sat underwater needs checking before use.',
+        body: 'Exterior cable here sits through rain, snow and roughly 100 freezing nights a year, by NOAA’s count. We run exterior-rated cable with sealed splices and GFCI protection, adding a dedicated circuit only if the load calls for it. Trenching and any switch inside get priced up front, and we pull the permit where one applies. Flooding is the other hazard, since the National Weather Service lists flooding along Route 50 at high river stages, so any lamp that sat underwater needs checking before it is switched back on.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'How much time does an outdoor lighting job in Cleves take?',
-        a: 'Most projects are done within one day. New entry lanterns plus a motion flood go fast. A whole-yard layout with path lights, tree uplights and a transformer on a deep lot takes longer, and we lay out the schedule for you before any work begins.',
+        a: 'Most projects are done within one day. New entry lanterns plus a motion flood go fast, while a whole-yard layout with path lights, tree uplights and a transformer on a deep lot takes longer. Either way, we lay out the schedule for you before any work begins.',
       },
       {
         q: 'Do house fixtures and yard lights run on the same kind of power?',

@@ -4,7 +4,7 @@ export const kenwood: LocationServiceCopy = {
   localParagraph:
     'Replacements in Kenwood run from ranch-house basements to condo utility closets. Census figures put the median home at 1967, and close to four in ten households rent, many in condos and apartment buildings. In the houses, the tank usually sits beside an aging flue and gas line we check during the swap. In a condo, it’s a tight closet and a neighbor below. We give one flat price before starting, and if a thermostat or relief valve is the real fault, we’ll fix that instead.',
   emergencyParagraph:
-    'Condo leaks reach the neighbor fast. Close the inlet handle above the tank, then cut the burner gas or the power. Gas smell: leave, touching no switch or pilot, and call the gas company outside. Carbon monoxide alarm: everybody out. Babies, older relatives and anyone ill feel it first. Most tanks are replaced that day, weekends too.',
+    'Condo leaks reach the neighbor fast, so close the inlet handle above the tank right away, then cut the burner gas or the power. If you smell gas, leave without touching any switch or pilot and call the gas company from outside, and if the carbon monoxide alarm sounds, everybody goes out. Babies, older relatives and anyone ill feel it first, which is why we replace most tanks that day, weekends too.',
   commonIntro:
     'In Kenwood the tank due for replacement is usually in a 1960s house or a condo closet. These are the signs we see:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Kenwood',
-        body: 'Owners in Kenwood can spread the cost of a new water heater with financing. The credit decision comes back right away, and paying it down early carries no penalty. Your flat price is set and approved before work, so a condo without hot water doesn’t stay that way while you plan the spend. Landlords with several rental units nearby can use the same plan.',
+        body: 'Owners in Kenwood can spread the cost of a new water heater with financing, with a credit decision that comes back right away and no penalty for paying it down early. Because your flat price is set and approved before work, a condo without hot water doesn’t stay that way while you plan the spend. Landlords with several rental units nearby can use the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Choose Us for Water Heater Installation',
     whyParagraph:
-      'Mid-century basements and condo utility closets around Kenwood Road are regular work for us. Licensed, background-checked technicians, a flat rate approved first, same-day swaps on most calls, and no overtime fees.',
+      'Mid-century basements and condo utility closets around Kenwood Road are regular work for us. Our technicians are licensed and background-checked, the flat rate is approved first, most calls get a same-day swap, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Kenwood?',

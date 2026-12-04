@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Most St. Bernard AC repairs are on a central system sitting on a gas furnace, and a good share of them are in doubles. Census figures put 17.6% of homes in two-unit buildings, so one address often has two condensers and two thermostats, and we price each one on its own. The typical house went up in 1955, long before its current air conditioner. Plenty of households here rent, and the owner books those repairs. We find the fault and agree a price with you before any work starts.',
+    'Most St. Bernard AC repairs are on a central system sitting on a gas furnace, and a good share of them are in doubles. Census figures put 17.6% of homes in two-unit buildings, so one address often has two condensers and two thermostats, and we price each one on its own. The typical house went up in 1955, long before its current air conditioner, and plenty of households here rent, in which case the owner books the repair. We find the fault and agree a price with you before any work starts.',
   emergencyParagraph:
-    'Heat climbs to the second floor of a St. Bernard double and stays there. Someone elderly living upstairs alone is who we worry about, and the National Weather Service logs roughly 21 days of 90-degree weather in a normal year. Our technicians fix central air and heat pumps, most of them on the day you phone, weekends at weekday rates.',
+    'Heat climbs to the second floor of a double in St. Bernard and stays there, and the National Weather Service logs roughly 21 days of 90-degree weather in a normal year. Through those days, the person we worry about most is someone elderly living upstairs alone. Our technicians fix central air and heat pumps, most of them on the day you phone, and weekends are billed at weekday rates.',
   commonIntro:
     'St. Bernard’s housing runs from prewar doubles to 1960s and 1970s apartment buildings, most of it on gas heat. Here’s what keeps coming up:',
   localFaqs: [
     {
       q: 'I own a St. Bernard double. Can you fix both units’ AC?',
-      a: 'Yes, in one visit. Many St. Bernard doubles have two separate systems, each with its own thermostat, breaker and condenser out back. We test them one at a time and price each repair separately, so you only approve the work that’s needed. If just the upstairs unit quit, we start there and leave the other alone.',
+      a: 'Yes, in one visit. Many doubles in St. Bernard have two separate systems, each with its own thermostat, breaker and condenser out back. We test them one at a time and price each repair separately, so you only approve the work that’s needed. If just the upstairs unit quit, we start there and leave the other alone.',
     },
     {
       q: 'I rent in St. Bernard. Should I call you directly?',
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three quick things first. Slide a fresh filter into the furnace, turn the thermostat down to cooling mode, and flip the condenser’s breaker off and back on a single time. Cold air back? Then save your money. In a double, be sure the panel and thermostat you’re touching belong to your unit and not the neighbor’s. If basement water reached the furnace or coil, keep the system off and call. Book us when the outdoor fan sits still or frost coats the copper line. We look at both ends, show you the fault, wait for a yes on a flat price, then put a thermometer in the registers afterward.',
+        body: 'Three quick checks come first. Slide a fresh filter into the furnace, turn the thermostat down to cooling mode, and flip the condenser’s breaker off and back on a single time. If cold air comes back, save your money. In a double, be sure the panel and thermostat you’re touching belong to your unit and not the neighbor’s, since flipping the wrong breaker tells you nothing. If basement water reached the furnace or coil, keep the system off and call. Book us when the outdoor fan sits still or frost coats the copper line, because those point past anything a filter or breaker will fix. We look at both ends, show you the fault and wait for a yes on a flat price, then put a thermometer in the registers afterward to confirm the repair.',
       },
       {
         title: 'Repair or Replace Your AC in St. Bernard?',
@@ -38,7 +38,7 @@ export const stBernard: LocationServiceCopy = {
     ],
     whyTitle: 'Why St. Bernard Homeowners and Landlords Call Us',
     whyParagraph:
-      'Owners of St. Bernard doubles want one visit that sorts out upstairs and downstairs, and that’s how we schedule it. Licensed, insured people do the work, all of them drug-screened and background-checked, and the number gets your sign-off first.',
+      'Owners of doubles in St. Bernard want one visit that sorts out upstairs and downstairs, and that’s how we schedule it. Licensed, insured people do the work, all of them drug-screened and background-checked, and the number gets your sign-off first.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in St. Bernard?',
@@ -50,7 +50,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'Why is my St. Bernard AC blowing warm air?',
-        a: 'Filter and breaker come first. In a double, confirm you’re adjusting your own thermostat and not the one for the other floor. Still warm after that? A capacitor in the outdoor unit may have failed, or refrigerant may be leaking out. Either needs gauges and a licensed tech, and we measure before pricing.',
+        a: 'Filter and breaker come first. In a double, confirm you’re adjusting your own thermostat and not the one for the other floor. If the air is still warm after that, a capacitor in the outdoor unit may have failed, or refrigerant may be leaking out. Either needs gauges and a licensed tech, and we measure before pricing.',
       },
     ],
   },

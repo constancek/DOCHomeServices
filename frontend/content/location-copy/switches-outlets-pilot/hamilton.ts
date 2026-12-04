@@ -37,11 +37,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Hamilton',
-        body: 'Start at the GFCIs, because a trip in the bath, the basement, the garage or out back can cut receptacles you’d never connect to it. Reset each one. Over at the panel, scan for a handle that isn’t lined up with its neighbors. Many older rooms here also run a receptacle from the switch by the door, so flip those. Power restored means no visit and no charge. A USB plate or a smart switch is an upgrade rather than a repair. Heat, hum, scorch marks, sparks or a breaker that refuses to stay reset are the signs to call us.',
+        body: 'Start at the GFCIs, because a trip in the bath, the basement, the garage or out back can cut receptacles you’d never connect to it, so reset each one. Then go to the panel and scan for a handle that isn’t lined up with its neighbors. Many older rooms here also run a receptacle from the switch by the door, so flip those too before deciding an outlet is dead. If power comes back, that means no visit and no charge. A USB plate or a smart switch is an upgrade rather than a repair. Heat, hum, scorch marks, sparks or a breaker that refuses to stay reset are the signs to call us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Hamilton',
-        body: 'Before a single new receptacle goes into an older house, the panel and the circuits get tested. A panel without spare room or cable past its useful life shows up as its own priced line, Electrical Panel Replacement or Home Rewiring, set beside the outlet quote so you can choose. Code covers every connection. Electric permits come from the City of Hamilton, which wants a registered contractor, and we take care of that filing when it applies.',
+        body: 'Before a single new receptacle goes into an older house, the panel and the circuits get tested. A panel without spare room or cable past its useful life shows up as its own priced line, Electrical Panel Replacement or Home Rewiring, set beside the outlet quote so you can choose. Whichever you pick, every connection is made to code. Electric permits come from the City of Hamilton, which wants a registered contractor, and we take care of that filing when it applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Switches and Outlets',
@@ -54,7 +54,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         q: 'How does a GFCI keep someone from getting hurt?',
-        a: 'It catches current that goes missing. The device tracks what heads out and what comes home, and a shortfall can mean electricity is passing through somebody, so it shuts off nearly instantly. Moisture isn’t what it reads. Water is just the usual reason current wanders off its proper path.',
+        a: 'It catches current that goes missing. The device tracks what heads out and what comes home, and a shortfall can mean electricity is passing through somebody, so it shuts off nearly instantly. It doesn’t actually read moisture; water only matters because it is the usual reason current wanders off its proper path.',
       },
       {
         q: 'Why not replace an old outlet myself in Hamilton?',

@@ -10,7 +10,7 @@ export const bondHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a landlord in Bond Hill, should I worry when tenants report flickering lights?',
-      a: 'Yes, take it seriously. A loose joint at the weatherhead or inside the meter box often shows up first as flicker. ORC 5321.04 requires Ohio landlords to keep the electrical systems they furnished safe and working. We fix masts, not leases, and once you book we’ll find the fault and quote it.',
+      a: 'Yes, take it seriously, because a loose joint at the weatherhead or inside the meter box often shows up first as flicker. ORC 5321.04 requires Ohio landlords to keep the electrical systems they furnished safe and working. Once you book, we’ll find the fault and quote the mast repair, and the lease side stays yours to handle.',
     },
     {
       q: 'Is mast work on Bella Vista Street subject to historic review?',
@@ -33,7 +33,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Bond Hill',
-        body: 'When a branch drops across the service wires of a house in Bond Hill, the pole stays upright and the pipe on your roof bows instead, since it is the lighter end. A gusty stretch can push it the same way, only slower. The bow turns into a leak once it splits the roof boot or works the wire clamp loose, and the utility won’t put power back to a house in that state. Storm damage on the homeowner’s side is for your insurer to weigh, not the utility. After limbs fall, walk out front and see that the pipe stands upright and the meter box lies flat.',
+        body: 'When a branch drops across the service wires of a house in Bond Hill, the pole stays upright and the pipe on your roof bows instead, since it is the lighter end. A gusty stretch can push it the same way, only slower. The bow turns into a leak once it splits the roof boot or works the wire clamp loose, and the utility won’t put power back to a house in that state. Because that pipe sits on the homeowner’s side, storm damage to it is for your insurer to weigh, not the utility. After limbs fall, walk out front and check that the pipe stands upright and the meter box lies flat against the wall.',
       },
       {
         title: 'The Utility’s Side and Yours in Bond Hill',
@@ -54,7 +54,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         q: 'Why do older masts fail after storms?',
-        a: 'Because a limb on the wires or a long windy stretch bends the pipe, and an older roof seal gives up sooner than a fresh one. That lets water in. Storms are behind most of our mast calls. For damage on your side, talk to your homeowner’s insurance, not the utility.',
+        a: 'Because a limb on the wires or a long windy stretch bends the pipe, and an older roof seal gives up sooner than a fresh one, which lets water in. Storms are behind most of our mast calls, so for damage on your side, talk to your homeowner’s insurance, not the utility.',
       },
     ],
   },

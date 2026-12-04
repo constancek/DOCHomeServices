@@ -27,20 +27,20 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Sedamsville',
-        body: 'A charger on the wall frees you from public stations. Level 2 pours range back into the battery much faster than a household receptacle, which shortens the time the car sits connected and stretches what each charge gets you. Plug it in at bedtime and the car is ready at sunrise. At home, charging usually costs less than at public stations, and many utilities sell overnight power for less. In a house built before 1940, matching the breaker, wire and ground to the charger matters even more, because it stops old circuits from overheating. Owners renting or selling a rehabbed cottage can point to it too.',
+        body: 'A charger on the wall frees you from public stations. Level 2 pours range back into the battery much faster than a household receptacle, which shortens the time the car sits connected and stretches what each charge gets you, so a car plugged in at bedtime is ready at sunrise. Charging at home usually costs less than at public stations as well, and many utilities sell overnight power for less. In a house built before 1940, matching the breaker, wire and ground to the charger matters even more, because it stops old circuits from overheating. Owners renting or selling a rehabbed cottage can point to it too.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Sedamsville',
-        body: 'Not every EV here needs new wiring. Someone making a handful of short trips, with a sound receptacle near where the car sits, can get along on the portable charger that shipped with it, and we’d rather say that than sell you one. Running on 120 volts, it adds range at a crawl. Daily commutes, long drives or a second EV call for Level 2 on its own 240-volt run. In a cottage this old, confirm that outlet feeds nothing else and shows no wear or warmth, and skip power strips and adapters entirely. If your car spends the night at the curb, home charging rarely works out.',
+        body: 'Not every EV here needs new wiring. Someone making a handful of short trips, with a sound receptacle near where the car sits, can get along on the portable charger that shipped with it, and we’d rather say that than sell you one. Running on 120 volts, it adds range at a crawl, which suits that pattern and not much more. Daily commutes, long drives or a second EV call for Level 2 on its own 240-volt run. In a cottage this old, confirm the outlet you use feeds nothing else and shows no wear or warmth, and skip power strips and adapters entirely. Either plan depends on parking near the house, because if your car spends the night at the curb, home charging rarely works out.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Sedamsville',
-        body: 'A pre-1940 house raises the question, and the numbers answer it. When the service has headroom, the charger is wired to a breaker of its own. When it doesn’t, two quotes arrive, one for a controller that holds charging back while the house is busy and one for heavier service with a new panel, and the choice is yours. Electrical permits in Cincinnati are reviewed and inspected by Inspection Bureau, Inc., and we file yours.',
+        body: 'A pre-1940 house raises the question of whether the old service can carry a charger, and a load calculation answers it with numbers. When the service has headroom, the charger is wired to a breaker of its own. When it doesn’t, two quotes arrive, one for a controller that holds charging back while the house is busy and one for heavier service with a new panel, and the choice is yours. Either way the job needs a permit: electrical permits in Cincinnati are reviewed and inspected by Inspection Bureau, Inc., and we file yours.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for EV Charger Installation',
     whyParagraph:
-      'Prewar wiring is ordinary work for our licensed electricians. They open the panel and figure the load before any quote, say plainly if an upgrade or load management is needed, and wire to code at the agreed price.',
+      'Prewar wiring is ordinary work for our licensed electricians, and a charger on that wiring starts with the panel. They open it and figure the load before any quote, say plainly if an upgrade or load management is needed, and wire to code at the agreed price.',
     sharedFaqs: [
       {
         q: 'What does it cost to add an EV charger in Sedamsville?',
@@ -52,7 +52,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Can an owner put in a charger circuit without an electrician?',
-        a: 'We’d talk you out of it. Charger circuits need a breaker and wire matched to the unit, a load calculation that proves the panel can cope, and a permit followed by an inspection. Old wiring leaves less room for error. A licensed electrician should do the work, and that’s who we send.',
+        a: 'We’d talk you out of it. Charger circuits need a breaker and wire matched to the unit, a load calculation that proves the panel can cope, and a permit followed by an inspection, and in a house with old wiring there is even less room for error. A licensed electrician should do the work, and that’s who we send.',
       },
     ],
   },

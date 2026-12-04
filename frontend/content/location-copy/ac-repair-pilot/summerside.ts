@@ -4,7 +4,7 @@ export const summerside: LocationServiceCopy = {
   localParagraph:
     'Most Summerside AC repairs are on systems that have already been replaced once or are close to due. Census figures show 87.7% of homes here went up between 1960 and 1999, with very little built since, so the original equipment is mostly gone. Many homes are townhouses, condos or apartments, which means closet air handlers and condensers lined up behind the buildings. Gas heats most houses, and many all-electric units run heat pumps. We find what failed and give you the price before any work starts.',
   emergencyParagraph:
-    'Many Summerside residents rent, so a landlord or manager has to act, and older adults and infants suffer most in the heat. By National Weather Service figures, Cincinnati averages about 21 days a year reaching 90 degrees. Most heat pump and central air calls get handled same day, Saturdays and Sundays too.',
+    'Many Summerside residents rent, so a landlord or manager has to act, and that step matters because older adults and infants suffer most in the heat. By National Weather Service figures, Cincinnati averages about 21 days a year reaching 90 degrees. Most heat pump and central air calls get handled same day, Saturdays and Sundays too.',
   commonIntro:
     'Summerside is mostly 1960s to 1990s housing, with a large share of condos and apartments. The repairs we handle most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Summerside visits end at a clogged filter, so start there. Swap it, then set the thermostat to cooling a couple of degrees below the room. A breaker that tripped gets one reset. Cold air again means no visit, and renters hand it to the landlord at this point. Get in touch if water spreads from the indoor unit, or that breaker drops a second time. We inspect the equipment, explain what went wrong, and give a flat quote for your approval with nothing touched yet. Once it’s repaired, we check the air at the vents with you.',
+        body: 'Plenty of Summerside visits end at a clogged filter, so start there. Swap it, then set the thermostat to cooling a couple of degrees below the room, and if a breaker tripped, give it one reset. Cold air again means no visit, and renters hand it to the landlord at this point. Get in touch if water spreads from the indoor unit or that breaker drops a second time, since both point to a fault inside the equipment. We inspect it, explain what went wrong, and give a flat quote for your approval with nothing touched yet. Once it’s repaired, we check the air at the vents with you.',
       },
       {
         title: 'Repair or Replace Your AC in Summerside?',
-        body: 'A Summerside house from 1981 has almost certainly replaced its original air conditioner, so look for the build date printed on the condenser’s nameplate. One bad contactor on equipment with years ahead of it deserves a repair. Aging equipment with a seized compressor or a coil that leaks deserves replacing. Condo owners should read the association’s equipment rules before anything outside gets swapped. We take care of the permit for Union Township replacements. A worn-out system stretches its cycles longer every afternoon, and the Duke Energy Ohio statement rises along with it.',
+        body: 'A house in Summerside built in 1981 has almost certainly replaced its original air conditioner, so look for the build date printed on the condenser’s nameplate. One bad contactor on equipment with years ahead of it deserves a repair, while aging equipment with a seized compressor or a coil that leaks deserves replacing. Age also shows on the bill, since a worn-out system stretches its cycles longer every afternoon and the Duke Energy Ohio statement rises along with it. If you do replace, condo owners should read the association’s equipment rules before anything outside gets swapped, and we take care of the permit for replacements in Union Township.',
       },
     ],
     whyTitle: 'Why Summerside Homeowners and Landlords Call Us',
     whyParagraph:
-      'Summerside owners and landlords get a straight answer about whether a system deserves another repair. The technicians are licensed and insured, and the flat price is settled before anything starts, without overtime fees.',
+      'Owners and landlords in Summerside get a straight answer about whether a system deserves another repair. The technicians are licensed and insured, and the flat price is settled before anything starts, without overtime fees.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Summerside?',
@@ -46,11 +46,11 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an older AC in Summerside?',
-        a: 'Repair when one part fails on a system with life left. Replace when the compressor goes or refrigerant leaks keep returning. Most Summerside homes went up between the 1960s and the 1990s, so many systems are already on their second round. Read the age off the condenser label before you decide.',
+        a: 'Repair it when one part fails on a system with life left, and replace it when the compressor goes or refrigerant leaks keep returning. Most Summerside homes went up between the 1960s and the 1990s, so many systems are already on their second round and the house’s age won’t tell you much. Read the age off the condenser label before you decide.',
       },
       {
         q: 'Why is my Summerside AC blowing warm air?',
-        a: 'Make sure cooling is selected and the filter isn’t matted with dust. Apartment residents should see whether the breaker for their own unit has tripped. When the outdoor fan sits idle, a motor or capacitor has usually failed. If it spins and the rooms stay warm, we test the refrigerant charge and compressor before quoting.',
+        a: 'Start by making sure cooling is selected and the filter isn’t matted with dust, and if you’re in an apartment, check whether the breaker for your own unit has tripped. Then look outside. When the outdoor fan sits idle, a motor or capacitor has usually failed. If it spins and the rooms stay warm, we test the refrigerant charge and compressor before quoting.',
       },
     ],
   },

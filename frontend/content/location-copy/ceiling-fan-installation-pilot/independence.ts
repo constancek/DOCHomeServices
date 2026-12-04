@@ -31,16 +31,16 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Independence',
-        body: 'Builder installs cause a lot of fan grief, and some you can settle yourself. Turn the fan off, then work each blade screw and the two bracket screws snug. A fan that still dips on one side gets a weight from its balancing packet. Try a fresh remote battery, check the chain and wall switch, and use the reversing slider as seasons change. We take a fan in a two-story room, a light box without a fan rating, new cable or a new switch, and any fan that hums, gets hot or dims the lights. We do Recessed Lighting and Lighting Fixture Installation as well.',
+        body: 'Builder installs cause a lot of fan grief, and some of it you can settle yourself. Turn the fan off, then work each blade screw and the two bracket screws snug, and if it still dips on one side, add a weight from its balancing packet. A fan that won’t respond may only need a fresh remote battery or a check of the chain and wall switch, and the reversing slider is there to flip as seasons change. Past that point the work is ours: a fan in a two-story room, a light box without a fan rating, new cable or a new switch, and any fan that hums, gets hot or dims the lights. We do Recessed Lighting and Lighting Fixture Installation as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Independence',
-        body: 'Tall rooms in newer houses trap a lot of warm air near the ceiling, and the people on the couch below feel none of it. Run the fan on low in reverse through the heating season so it pushes that air gently down the walls without a draft. The loft and the main floor come closer together, and the heat pump or furnace has less to make up. A well-mounted fan handles both seasons safely.',
+        body: 'Tall rooms in newer houses trap a lot of warm air near the ceiling, and the people on the couch below feel none of it. Running the fan on low in reverse through the heating season pushes that air gently down the walls without a draft, so the loft and the main floor come closer together and the heat pump or furnace has less to make up. The same fan goes back to its normal direction for summer, and when it is well mounted it handles both seasons safely.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Ceiling Fans',
     whyParagraph:
-      'Newer houses still hide light-rated boxes. A licensed electrician opens up the box and its wiring first, says so if a tightened bracket will cure it, and otherwise anchors, wires and balances the fan to code for the quoted price.',
+      'Even newer houses can hide a box rated only for a light, so a licensed electrician opens up the box and its wiring first. If a tightened bracket will cure the problem, we say so; otherwise we anchor, wire and balance the fan to code for the quoted price.',
     sharedFaqs: [
       {
         q: 'How much will you charge to hang a fan in Independence?',

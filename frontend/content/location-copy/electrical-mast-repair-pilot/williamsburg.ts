@@ -14,7 +14,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'Who books the repair if I rent a house in Williamsburg and the mast is leaning?',
-      a: 'The owner. Send your landlord a written note with a photo if you can. Ohio’s ORC 5321.04 puts the duty on landlords to keep supplied electrical systems in good and safe working order. We straighten masts, we don’t referee leases, so your landlord sets the date with us. Keep away from any fallen wire meanwhile.',
+      a: 'The owner books it. Send your landlord a written note, with a photo if you can, because Ohio’s ORC 5321.04 puts the duty on landlords to keep supplied electrical systems in good and safe working order. We straighten masts, we don’t referee leases, so your landlord sets the date with us. In the meantime, keep away from any fallen wire.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Williamsburg',
-        body: 'Rough weather is what most often brings us out for a mast. A limb that settles onto the service drop hauls on the house end, and the pole, set deep for exactly that pull, shrugs it off. Hard wind does it slowly. The concern is a bend big enough to split the roof boot or pry loose the hook the drop hangs from, letting water in and giving the utility cause to leave you disconnected. Anything damaged on the owner’s side belongs with your own homeowner’s insurer. After a storm, check from the curb that the pipe is upright, the weatherhead hugs the wall and the meter box hasn’t shifted.',
+        body: 'Rough weather is what most often brings us out for a mast. A limb that settles onto the service drop hauls on the house end, while the utility pole, set deep for exactly that pull, shrugs it off, and hard wind puts the same strain on the mast more slowly. The concern is a bend big enough to split the roof boot or pry loose the hook the drop hangs from, letting water in and giving the utility cause to leave you disconnected. Because that damage sits on the owner’s side, it belongs with your own homeowner’s insurer. After a storm, check from the curb that the pipe is upright, the weatherhead hugs the wall and the meter box hasn’t shifted.',
       },
       {
         title: 'The Utility’s Side and Yours in Williamsburg',
-        body: 'Everything from the weatherhead down, meaning the mast, riser, entrance cable and meter box, is the property owner’s responsibility. The utility drops service before we begin and restores it when we’re through. We typically finish our side inside a single day, then it’s inspected. Clermont County Building Inspection is the building department for the village, and our permit goes to them the day you book.',
+        body: 'Everything from the weatherhead down, meaning the mast, riser, entrance cable and meter box, is the property owner’s responsibility, so the repair is yours to arrange rather than the utility’s. The utility drops service before we begin and restores it when we’re through. Our side typically takes a single day, and then the work is inspected. Clermont County Building Inspection is the building department for the village, and our permit goes to them the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does service mast repair cost in Williamsburg?',
-        a: 'Expect one flat figure, given once we’ve looked over the entrance. A full new mast costs more than a strap or reseal, and the run of cable and flashing we renew, along with the permit, adds to it. On an old roof-through mast the flashing can be a big share. Qualifying homeowners may finance.',
+        a: 'Expect one flat figure, given once we’ve looked over the entrance. What goes into it depends on the repair: a full new mast costs more than a strap or reseal, and the run of cable and flashing we renew, along with the permit, adds to it. On an old roof-through mast the flashing alone can be a big share. Qualifying homeowners may finance.',
       },
       {
         q: 'How long does a mast repair keep the power off in Williamsburg?',

@@ -37,7 +37,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mason',
-        body: 'Find the main valve and close it. In most houses here it is on the incoming line next to the meter. A single leaking toilet or sink can be closed at the valve underneath. Nobody should flush or run water into drains that are backing up, and kids and pets stay clear of anything dirty. If you smell gas, get out and phone the gas utility or 911 from the yard. We can coach you through it by phone.',
+        body: 'Find the main valve and close it; in most houses here it is on the incoming line next to the meter. If only a single toilet or sink is leaking, you can close the valve underneath it instead. Nobody should flush or run water into drains that are backing up, and kids and pets stay clear of anything dirty. If you smell gas, get out and phone the gas utility or 911 from the yard. Until the plumber arrives, we can coach you through any of this by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Call Us for Emergency Plumbing',

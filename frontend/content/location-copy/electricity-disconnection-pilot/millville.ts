@@ -29,15 +29,15 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Millville',
-        body: 'With the house dark in Millville, our electrician starts high and works down, weatherhead and mast first, then the entrance cable, the meter base and the panel. A house built around 1958 often hides more than the one fault on the tag, and what we find fixes the scope and the permit, which we file. The failure gets repaired and the ground and bond brought to the standard inspectors use now, since they look at both. The inspector is requested with the job. Once the meter is in again, breakers return in turn, the panel is labelled and you get a note on what deserves watching.',
+        body: 'With the house dark in Millville, our electrician starts high and works down, weatherhead and mast first, then the entrance cable, the meter base and the panel. A house built around 1958 often hides more than the one fault on the tag, and what we find fixes the scope and the permit, which we file. The failure gets repaired and the ground and bond brought to the standard inspectors use now, since they look at both, and the inspector is requested along with the job so that visit isn’t a separate wait. Once the meter is in again, breakers return in turn, the panel is labeled and you get a note on what deserves watching.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Millville',
-        body: 'Around Millville, tags on older services usually point to a panel the crew judged unsafe or grounding below what an inspector will pass. The tag is the utility’s written refusal to energise, and there’s a real fault behind it. Patching what you can see leaves it in place; it lifts only after our licensed electrician corrects the cause and the inspector signs. Set the tag or hanger aside for us, as the wording speeds the diagnosis. A meter with a lock or seal on it is left exactly as found. Tampering with utility meters is a crime under Ohio law, and it would feed power into equipment the crew refused.',
+        body: 'Around Millville, tags on older services usually point to a panel the crew judged unsafe or grounding below what an inspector will pass. The tag is the utility’s written refusal to energize, and there’s a real fault behind it, so patching what you can see leaves that fault in place. The tag lifts only after our licensed electrician corrects the cause and the inspector signs. Set the tag or hanger aside for us, as the wording speeds the diagnosis. A meter with a lock or seal on it is left exactly as found, because tampering with utility meters is a crime under Ohio law and it would feed power into equipment the crew refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Millville',
-        body: 'In a village where many houses date from the 1950s, a service in Millville that went unused for a long time is treated with suspicion until we’ve looked it over. Some pass with little more than a check. Some need a replacement panel first, and you learn which before we begin. Rebuilding the old arrangement or stepping up to a modern service that fits the house involves the same trades, paperwork and inspection visit, so we write up both.',
+        body: 'In a village where many houses date from the 1950s, a service in Millville that went unused for a long time is treated with suspicion until we’ve looked it over. Some pass with little more than a check, while others need a replacement panel first, and you learn which before we begin. Where it does need work, rebuilding the old arrangement or stepping up to a modern service that fits the house involves the same trades, paperwork and inspection visit, so we write up both.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to plug the meter back in myself in Millville?',
-        a: 'No, and the law says the same. The meter and its lock are your utility’s property, and tampering with them is a criminal offence in Ohio. Because the cut was made over a fault, forcing the meter back in would energise equipment the crew has refused.',
+        a: 'No, and the law says the same. The meter and its lock are your utility’s property, and tampering with them is a criminal offense in Ohio. Beyond the law, the cut was made over a fault, so forcing the meter back in would energize equipment the crew has refused.',
       },
     ],
   },

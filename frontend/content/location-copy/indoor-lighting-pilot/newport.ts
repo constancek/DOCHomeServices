@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Across the river in Newport, indoor lighting usually starts overhead, at a plaster ceiling that has held the same lone fixture for generations. Nearly half the homes predate 1940, by Census figures, and over half are rented. Those numbers mean boxes without ground, switch legs without neutral and flats where one bulb lights a whole hallway. Owners, condo buyers and landlords relighting units and stairwells all call us. We open the box, show you its guts and price everything before work begins.',
+    'Across the river in Newport, indoor lighting usually starts overhead, at a plaster ceiling that has held the same lone fixture for generations. Nearly half the homes predate 1940, by Census figures, and over half are rented, which shows up in the wiring as boxes without ground, switch legs without neutral and flats where one bulb lights a whole hallway. We meet those conditions whether the call comes from an owner, a condo buyer or a landlord relighting units and stairwells. We open the box, show you its guts and price everything before work begins.',
   commonIntro:
     'Newport’s split-up houses and older flats send us these complaints more than any others.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Newport',
-        body: 'Pre-war houses in Newport were usually wired for one light per room, so we rethink them floor by floor. A narrow kitchen gets focused light right where knives and pans are, not behind the cook. A front parlor can carry a ceiling fixture for general light plus sconces or accent light on the mantel. Stairwells get fixtures placed so every tread shows. Bedrooms and baths take fixtures that respect the age of the place, and a basement gets light into its far corners. When something goes dark, a new bulb, a click of the switch and a look at the breaker panel come first.',
+        body: 'Pre-war houses in Newport were usually wired for one light per room, so we rethink them floor by floor. A narrow kitchen gets focused light right where knives and pans are, not behind the cook. A front parlor can carry a ceiling fixture for general light plus sconces or accent light on the mantel. Stairwells get fixtures placed so every tread shows. Bedrooms and baths take fixtures that respect the age of the place, and a basement gets light into its far corners. If one of those lights goes dark later, try a new bulb, a click of the switch and a look at the breaker panel before anything else.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Newport',

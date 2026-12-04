@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Pleasant Ridge',
-        body: 'Going LED in Pleasant Ridge often means adding light, not just replacing it. A strip can pick out a bookcase or a cabinet crown, lighting below the cabinets brightens the counters, and a few recessed cans can even out a gloomy room. Each LED glows because current passes through a semiconductor, with no wire filament heating up, so very little energy is wasted and it draws less than the bulbs it replaces. We review the space, suggest fixtures and placement, plan connections, install, check brightness and confirm code. If a light quits before we visit, try a new bulb and check the switch and breaker.',
+        body: 'Going LED in Pleasant Ridge often means adding light, not just replacing it. A strip can pick out a bookcase or a cabinet crown, lighting below the cabinets brightens the counters, and a few recessed cans can even out a gloomy room. All of it is cheap to run, because each LED glows when current passes through a semiconductor, with no wire filament heating up, so very little energy is wasted and it draws less than the bulbs it replaces. On the job we review the space, suggest fixtures and placement, plan connections, install, check brightness and confirm code. If a light quits before we visit, try a new bulb and check the switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Pleasant Ridge',
@@ -35,7 +35,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Pleasant Ridge',
-        body: 'Bookcase strips and lounge lights in Pleasant Ridge usually look best warm, about 2700K, with dimming so the room can soften after supper. Kitchens and baths suit about 3000K, and strips of high color rendering below the cabinets keep vegetables looking fresh instead of grey. Cooler light belongs at a basement workbench or in the garage, well away from where you unwind.',
+        body: 'Bookcase strips and lounge lights in Pleasant Ridge usually look best warm, about 2700K, with dimming so the room can soften after supper. Kitchens and baths suit about 3000K, and strips of high color rendering below the cabinets keep vegetables looking fresh instead of gray. Cooler light belongs at a basement workbench or in the garage, well away from where you unwind.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const pleasantRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Pleasant Ridge?',
-        a: 'Strips and fixtures are inexpensive these days, so you mostly pay for labour and wiring, including feeds and drivers for strips, runs below the cabinets, recessed cans, extra circuits or dimmers that need replacing. You get a flat quote first, based on fixture count, how complicated the work is and which lighting you want. Qualifying homeowners can finance.',
+        a: 'Strips and fixtures are inexpensive these days, so most of what you pay for is labor and wiring: feeds and drivers for strips, runs below the cabinets, recessed cans, extra circuits or dimmers that need replacing. The flat quote you get first is built on fixture count, how complicated the work is and which lighting you want, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do my LED lights blink when the dimmer is turned down?',

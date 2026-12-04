@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Homes split roughly in thirds in College Hill: houses from before 1940, houses from the 1940s to the 1960s, and everything newer. By Census figures 35.4% predate 1940, and half of homes are rented. The oldest put a gas furnace in a basement on an aging chimney, where the flue and heat exchanger need care. Post-war houses are usually simpler, a filter, blower, burner and safety-control job. Electric heat covers many of the rest. We quote a price before starting, and say plainly when your furnace needs nothing.',
+    'Homes split roughly in thirds in College Hill: houses from before 1940, houses from the 1940s to the 1960s, and everything newer. By Census figures 35.4% predate 1940, and half of homes are rented. Each group needs something different from a tune-up. The oldest put a gas furnace in a basement on an aging chimney, where the flue and heat exchanger need care, while post-war houses are usually simpler, a filter, blower, burner and safety-control job, and electric heat covers many of the rest. We quote a price before starting, and say plainly when your furnace needs nothing.',
   commonIntro:
     'From the older streets off Hamilton Avenue to the post-war blocks, homeowners and landlords in College Hill tend to call about:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in College Hill',
-        body: 'We open with the safety side: limit switch, flame sensor, pressure switch and the electrical connections feeding them. Then the burners and igniter, the shape and color of the flame, and the heat exchanger, which we inspect for cracks. Venting comes next, and in the older houses in College Hill that means following the flue to the chimney. The filter is checked and replaced, the blower motor and wheel cleaned, and the thermostat tested with the controls. A full heating cycle shows it all working together. Repairs are priced before any work, and nothing is swapped out unless you agree.',
+        body: 'We open with the safety side: limit switch, flame sensor, pressure switch and the electrical connections feeding them. After that we look at the burners and igniter, the shape and color of the flame, and the heat exchanger, which we inspect for cracks. Venting comes next, and in the older houses in College Hill that means following the flue to the chimney. The filter is checked and replaced, the blower motor and wheel cleaned, and the thermostat tested with the controls, and then a full heating cycle shows it all working together. Repairs are priced before any work, and nothing is swapped out unless you agree.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up earns its cost here when the furnace has no paperwork behind it, when you’ve recently moved in, when a burnt-dust smell is still around after the first days of running, when a whine or rattle has crept in, or when it has started short cycling. Landlords with a small building do best booking every unit together. It’s wasted on a furnace that had a proper service in the last year and runs right. A furnace that won’t heat is a Furnace Repair job. A cracked heat exchanger means saving toward a new furnace. Heat pumps and boilers get their own service.',
+        body: 'A tune-up earns its cost here when the furnace has no paperwork behind it, when you’ve recently moved in, when a burnt-dust smell is still around after the first days of running, when a whine or rattle has crept in, or when it has started short cycling. Landlords with a small building do best booking every unit together, so each furnace gets the same check on the same visit. It’s wasted on a furnace that had a proper service in the last year and runs right. Some problems also sit outside a tune-up: a furnace that won’t heat is a Furnace Repair job, and a cracked heat exchanger means saving toward a new furnace. Heat pumps and boilers get their own service.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in College Hill',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'In Lockland, Census figures put 47.9% of homes before 1940 and the median at 1944. So most of our water heater service here happens in a basement corner beside an old flue, a gas line that deserves a look, and a drain spigot nobody has opened in years. Apartment buildings with five or more units, 23.4% of homes, keep tanks in closets on drain pans. We price it flat first, and if a heater doesn’t merit servicing, you’ll hear that.',
+    'In Lockland, Census figures put 47.9% of homes before 1940 and the median at 1944, so most of our water heater service here happens in a basement corner beside an old flue, a gas line that deserves a look, and a drain spigot nobody has opened in years. Apartment buildings with five or more units, 23.4% of homes, are a different setting, with tanks kept in closets on drain pans. In either place we price it flat first, and if a heater doesn’t merit servicing, you’ll hear that.',
   commonIntro:
     'Pre-war cellars and apartment closets in Lockland each give warnings of their own. The ones we hear most:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const lockland: LocationServiceCopy = {
     },
     {
       q: 'Hot water feels weaker in my rental in Lockland. Can I book the service?',
-      a: 'Write to your landlord; booking is theirs, since they own the tank. Ohio Revised Code 5321.04 holds landlords to keeping supplied fixtures and appliances in good, safe order under (A)(4), and to supplying reasonable hot water under (A)(6). We service water heaters, not leases. A single big building heater is management’s decision.',
+      a: 'Write to your landlord, because booking is theirs: they own the tank. Ohio Revised Code 5321.04 holds landlords to keeping supplied fixtures and appliances in good, safe order under (A)(4), and to supplying reasonable hot water under (A)(6), so weak hot water is the owner’s to sort out. We service water heaters, not leases. If the building runs on a single big heater, that decision belongs to management.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Lockland',
-        body: 'Fuel or power goes off first, then the tank drains and gets rinsed until the sediment stops coming out. That gritty bed is what the burner or lower element must heat through, and it’s where noise starts. We unscrew the anode, a rod sacrificed to rust so the tank wall survives, and quote a new one when it’s spent. A lift of the relief valve lever proves it opens, and we follow the discharge pipe. Gas units: burner, pilot, flue, gas fitting. Electric units: elements and thermostats. In the 1930s cellars, old spigots get eased open slowly, and the shutoff gets checked. Every part waits on your yes.',
+        body: 'Fuel or power goes off first, then the tank drains and gets rinsed until the sediment stops coming out. That gritty bed is what the burner or lower element must heat through, and it’s where the noise starts. Next we unscrew the anode, a rod sacrificed to rust so the tank wall survives, and quote a new one when it’s spent. A lift of the relief valve lever proves it opens, and we follow the discharge pipe to see where it ends. On gas units we check the burner, pilot, flue and gas fitting, and on electric units the elements and thermostats. In the 1930s cellars, old spigots get eased open slowly and the shutoff gets checked, and every part we suggest waits on your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Booking makes sense when a tank works but has never been drained, when you’ve moved into a house that came with no heater history, or when popping has just begun. Owners of several apartments save hassle by having all their tanks done in one visit. It makes no sense for a tank leaking through its shell, which only a replacement solves. Should the hot water come out rust-colored, or the heater be plainly worn out, we’ll recommend saving toward the next one. Owners handy with a hose can let a little water out of the bottom spigot between visits.',
+        body: 'Booking makes sense when a tank works but has never been drained, when you’ve moved into a house that came with no heater history, or when popping has just begun. Owners of several apartments save hassle by having all their tanks done in one visit. It makes no sense for a tank leaking through its shell, which only a replacement solves, and if the hot water comes out rust-colored or the heater is plainly worn out, we’ll recommend saving toward the next one. For a tank that’s still healthy, owners handy with a hose can let a little water out of the bottom spigot between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Lockland',
-        body: 'A storage tank gets the drain-down and anode check. A tankless heater gets descaled, meaning we circulate cleaning solution through its heat exchanger with a small pump and then clear the inlet filter. Gas burners get flame and venting checks; electric units get their elements and thermostats tested. Gas service is common across Lockland. In a tight apartment closet, tankless can make sense; we’ll raise it once, no more.',
+        body: 'What we do depends on the heater. A storage tank gets the drain-down and anode check. A tankless heater gets descaled, meaning we circulate cleaning solution through its heat exchanger with a small pump and then clear the inlet filter. Gas burners get flame and venting checks, which covers a lot of heaters here because gas service is common across Lockland, while electric units get their elements and thermostats tested. In a tight apartment closet, tankless can make sense when the old tank is due, and we’ll raise it once, no more.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Book Water Heater Maintenance With Us',

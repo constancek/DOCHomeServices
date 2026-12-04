@@ -31,11 +31,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Goshen',
-        body: 'No one in your family belongs on a ladder in the cold, so the climbing is our crew’s job. It begins with a visit to walk the property and hear what you have in mind. A drawn layout follows, and after you approve it with its cost, we hang it. A single day covers most homes. Every fastener is chosen to stay put through blowing snow and gusty nights. Climbing ends for the season when ice forms on a roof, so we like to finish before the deep cold arrives. Openings in November get claimed early.',
+        body: 'No one in your family belongs on a ladder in the cold, so the climbing is our crew’s job. It begins with a visit to walk the property and hear what you have in mind, and a drawn layout follows. Once you approve it with its cost, we hang it, and a single day covers most homes. Every fastener is chosen to stay put through blowing snow and gusty nights. Because climbing ends for the season when ice forms on a roof, we like to finish before the deep cold arrives, which is why openings in November get claimed early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Goshen',
-        body: 'Displays out here tend to sprawl, from the roof edge to a yard tree to the end of the drive, and that reach means pulling from more than one outlet. We share the draw among circuits and protect each outdoor run with a GFCI. Plugs and splices are rated for about 100 nights a year at or below freezing. Unplug any strand with a warm plug. Failures get a return visit, and removal is booked alongside the install.',
+        body: 'Displays out here tend to sprawl, from the roof edge to a yard tree to the end of the drive, and that reach means pulling from more than one outlet. We share the draw among circuits and protect each outdoor run with a GFCI, and plugs and splices are rated for about 100 nights a year at or below freezing. If a plug feels warm, unplug that strand and let us know, since failures get a return visit. Removal is booked alongside the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'Is it worth hiring a pro for holiday lights in Goshen?',
-        a: 'Two reasons stand out. Your family stays on solid ground through December, and in January the whole display comes down without anyone having to organize it. The wiring gets planned with the design, too, so no single outlet carries the lot and each outdoor run has GFCI protection.',
+        a: 'Two reasons stand out. Your family stays on solid ground through December instead of up a ladder, and in January the whole display comes down without anyone having to organize it. The wiring also gets planned along with the design, so no single outlet carries the lot and each outdoor run has GFCI protection.',
       },
     ],
   },

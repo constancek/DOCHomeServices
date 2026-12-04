@@ -31,7 +31,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Lakeside Park',
-        body: 'Renters can usually skip us, and so can anyone whose valuables come down to one TV and one computer, since a couple of good strips will likely do. We’ll say so before quoting. A panel unit earns its cost once a house carries central air, a furnace, appliances run by electronics and a fair amount of networked gear, and the strips stay behind the delicate items regardless. Flickering and repeat breaker trips may come from a wiring or panel fault, which we check first. An old strip that absorbed a big jolt may now be doing nothing.',
+        body: 'Renters can usually skip us, and so can anyone whose valuables come down to one TV and one computer, since a couple of good strips will likely do, and we’ll say so before quoting. A panel unit earns its cost once a house carries central air, a furnace, appliances run by electronics and a fair amount of networked gear, and the strips stay behind the delicate items regardless. Flickering and repeat breaker trips may come from a wiring or panel fault rather than surges, so we check for that first. Keep in mind too that an old strip that absorbed a big jolt may now be doing nothing.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Lakeside Park',

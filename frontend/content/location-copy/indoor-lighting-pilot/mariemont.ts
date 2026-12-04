@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was laid out by John Nolen for Mary Emery as a planned village, and its houses were wired long before layered light was a thing. The Census sets the typical build year at 1945, and over a third of the village’s homes went up before 1940, with more in the 1940s. Houses that old often have plaster ceilings, a lone fixture per room, ungrounded ceiling boxes and wall switches lacking a neutral. Its apartment buildings add halls. We open the box, show you inside and price the work first.',
+    'Mariemont was laid out by John Nolen for Mary Emery as a planned village, and its houses were wired long before layered light was a thing. The Census sets the typical build year at 1945, and over a third of the village’s homes went up before 1940, with more in the 1940s. Houses that old often have plaster ceilings, a lone fixture per room, ungrounded ceiling boxes and wall switches lacking a neutral, and the village’s apartment buildings add halls to that list. We open the box, show you inside and price the work first.',
   commonIntro:
     'From Wooster Pike to Mariemont Gardens across the tracks, owners keep describing the same handful of signs.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mariemont',
-        body: 'Older houses tend to be lit by one fixture in the middle of each ceiling, which leaves corners dim and counters shaded. We plan the house room by room around how you use it. In the kitchen, task light goes where you prep and clean up. In the living and dining rooms, layered light works well, a soft ambient layer with accent light on a mantel, built-ins or art. Stairways and upstairs halls get even light from end to end. Baths and bedrooms get fixtures chosen to suit the character of the house. A dead fixture deserves a new bulb and a breaker check first.',
+        body: 'Older houses tend to be lit by one fixture in the middle of each ceiling, which leaves corners dim and counters shaded. We plan the house room by room around how you use it. In the kitchen, task light goes where you prep and clean up. In the living and dining rooms, layered light works well, a soft ambient layer with accent light on a mantel, built-ins or art. Stairways and upstairs halls get even light from end to end, and baths and bedrooms get fixtures chosen to suit the character of the house. If an existing fixture has simply gone dark, try a new bulb and a breaker check before counting it in the plan.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mariemont',
@@ -35,7 +35,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Mariemont',
-        body: 'Many older fixtures in Mariemont still run inefficient bulbs, and living rooms and kitchens tend to stay lit all evening. LED fixtures draw less electricity and outlast older bulbs, so they suit the rooms that stay on longest and shrink the upkeep. Fewer bulb changes on old plaster ceilings is a real gain. We choose LED fixtures that keep the look of an older house intact.',
+        body: 'Many older fixtures in Mariemont still run inefficient bulbs, and the living rooms and kitchens that use them tend to stay lit all evening. LED fixtures draw less electricity and outlast those older bulbs, so they suit exactly the rooms that stay on longest and cut the upkeep there. On old plaster ceilings, fewer bulb changes is a real gain, since each change means another trip up the ladder under that plaster. We choose LED fixtures that keep the look of an older house intact.',
       },
     ],
     whyTitle: 'Why Village Homeowners in Mariemont Choose Us for Indoor Lighting',

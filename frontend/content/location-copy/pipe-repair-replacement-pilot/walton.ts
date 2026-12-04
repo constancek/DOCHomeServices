@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'In Walton, housing comes in two ages, and the pipe behind your wall depends on which one you own. Roughly a fifth of local homes were standing before 1960, per Census figures, so galvanized water pipe furred up with rust and iron drains thinning at the hubs still turn up in them. Over half the town arrived after 2000, where the culprit tends to be a crimped joint, a sink connector or an outdoor spigot. Whichever it is, you get the written flat figure before a single cut.',
   emergencyParagraph:
-    'A ruptured line feeds water into framing and flooring nonstop until someone closes the main valve. Soaked materials invite mold, which bothers people with asthma worst. January lows average about 23°F at CVG, cold enough to crack pipe tucked in an exterior wall. In Walton, our plumbers reach most ruptured lines the same day, Saturdays and Sundays too.',
+    'A ruptured line feeds water into framing and flooring nonstop until someone closes the main valve, and the soaked materials it leaves behind invite mold, which bothers people with asthma worst. Cold weather is a real threat here too: January lows average about 23°F at CVG, cold enough to crack pipe tucked in an exterior wall. In Walton, our plumbers reach most ruptured lines the same day, Saturdays and Sundays too.',
   commonIntro:
     'In Walton, old-town houses and post-2000 builds give themselves away differently, yet nearly every pipe call starts with one of these clues.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         q: 'Will chemical drain openers harm older pipes in Walton?',
-        a: 'They can. The caustic stuff sold in stores can chew through aging pipe and leave it worse off than the clog did, and a cast-iron or galvanized drain from before 1960 is that weakened kind. A drain clogging again and again points to trouble in the line, and a camera tells us whether it’s scale, roots or a broken section.',
+        a: 'They can. The caustic stuff sold in stores can chew through aging pipe and leave it worse off than the clog did, and a cast-iron or galvanized drain from before 1960 is that weakened kind. If you keep reaching for the bottle because a drain clogs again and again, that points to trouble in the line itself, and a camera tells us whether it’s scale, roots or a broken section.',
       },
     ],
   },

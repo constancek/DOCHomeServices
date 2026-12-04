@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'Union was mostly farmland until the 1990s, and Census figures put its median house at 2007. Young plumbing changes what we find. Instead of roots or crusted old pipe, a clog in Union is usually close to the fixture, a wad of hair under a shower strainer or bacon fat setting up in the kitchen line. Around four in five homes are detached, most of them owner-occupied. We find the plug, quote one fixed price, and the cable stays coiled until you say yes.',
   emergencyParagraph:
-    'Sewage welling up from a basement floor drain or the lowest shower is dangerous to have around little kids, and to anyone whose immune defenses are down. It creeps into drywall and carpet the longer it stays. Hold every flush. Most of the time we have the line open by evening in Union, weekends too.',
+    'Sewage welling up from a basement floor drain or the lowest shower is dangerous to have around little kids, and to anyone whose immune defenses are down, and it creeps further into drywall and carpet the longer it stays. Hold every flush until the line is clear, since each one sends more water toward the backup. Most of the time we have the line open by evening in Union, weekends too.',
   commonIntro:
     'In the subdivisions of Union, plumbing rarely fails deep underground. It fails right under the sink or the tub, and these are the giveaways.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Union',
-        body: 'In Union, most of our calls begin in the kitchen. A household that cooks every night sends grease, pasta, eggshells and disposal pulp down a single line under the counter, and it narrows a little each week. Bathrooms come second, since showers catch hair that ropes together with soap film. Lift out the strainer, pull what you can reach and give it a few plunges first. A tub that gurgles while a toilet flushes, or two bathrooms going slow the same afternoon, means the problem has moved to the main every fixture drains into. A full cleaning there heads off the next clog.',
+        body: 'In Union, most of our calls begin in the kitchen. A household that cooks every night sends grease, pasta, eggshells and disposal pulp down a single line under the counter, and it narrows a little each week. Bathrooms come second, since showers catch hair that ropes together with soap film. For a single slow sink or tub, lift out the strainer, pull what you can reach and give it a few plunges first. A tub that gurgles while a toilet flushes, or two bathrooms going slow the same afternoon, is a different story: the problem has moved to the main every fixture drains into, and a full cleaning there heads off the next clog.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Union',

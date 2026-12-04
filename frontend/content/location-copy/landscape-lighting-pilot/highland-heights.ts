@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Highland Heights',
-        body: 'Cost comes from fixture count and cable footage, given as one fixed figure. A 12-volt transformer runs most yards in the city, mounted on the wall above where snow drifts, plugged into a weatherproof ground-fault outlet and sized with headroom for later. Cable rated to live underground and gel-sealed joints keep water out. Campbell County Planning, Zoning and Building Inspection handles permits for line-voltage work or a new circuit, and we file whichever one applies.',
+        body: 'Cost comes from fixture count and cable footage, given as one fixed figure. A 12-volt transformer runs most yards in the city; we mount it on the wall above where snow drifts, plug it into a weatherproof ground-fault outlet and size it with headroom for later. Underground, cable rated for burial and gel-sealed joints keep water out. When a job adds line-voltage work or a new circuit, permits come from Campbell County Planning, Zoning and Building Inspection, and we file whichever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Highland Heights Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         q: 'How do you protect landscape lighting from winter in Highland Heights?',
-        a: 'Water in the joints is the enemy, so we seal every one instead of using twist-ons, which corrode in damp soil within a season or two. Cable rated for burial and a transformer with headroom, hung above the drift line, finish the job. January lows here average about 23°F, according to NOAA.',
+        a: 'Water in the joints is the enemy, and January lows here average about 23°F, according to NOAA, so freeze and thaw work on every connection. We seal each one instead of using twist-ons, which corrode in damp soil within a season or two. Cable rated for burial and a transformer with headroom, hung above the drift line, finish the job.',
       },
     ],
   },

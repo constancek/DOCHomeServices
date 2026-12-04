@@ -4,7 +4,7 @@ export const batavia: LocationServiceCopy = {
   localParagraph:
     'Batavia is mostly an older village. Census figures put the median home at 1955, with about one in three built in 1939 or earlier. On those houses, the first thing we usually notice is rust or water at the meter box, because the seals up at the weatherhead and the roof have had decades to dry out. Around four in ten households rent, so the person calling is often a landlord. We look at the whole connection first and settle the price before anything comes apart.',
   emergencyParagraph:
-    'Treat it as urgent if a limb has dragged the mast off the wall, the weatherhead is throwing off sparks or half your lights are out. Assume any wire on the ground is still carrying power, stay away and call Duke Energy Ohio. We come out for the house side the same day on most calls in Batavia, weekends included.',
+    'A mast pulled off the wall by a fallen limb, sparks coming from the weatherhead or half the lights in the house gone dark all call for help right away. Keep clear of any wire lying on the ground, since it may still be live, and phone Duke Energy Ohio about it. For the house side, we get to most calls in Batavia on the day they come in, weekends included.',
   commonIntro:
     'Around the older streets of Batavia, these signs usually point to the mast:',
   localFaqs: [
@@ -41,12 +41,12 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Batavia',
-        body: 'The line from the pole as far as its attachment on your house belongs to Duke Energy Ohio, and so does the meter. Past that point, the pipe, weatherhead, riser, conductors and meter box are the homeowner’s. Duke shuts the power off, our electricians make the repair, normally in a single day, an inspector passes it and Duke switches you back on. Filing the permit at booking keeps that chain from stalling.',
+        body: 'Duke Energy Ohio owns the meter and the overhead line running from its pole up to where that line attaches on your house. Everything beyond the attachment belongs to you as the homeowner, which means the pipe, the weatherhead, the riser, the conductors and the meter box. In order, Duke cuts the power, our electricians do the repair, which normally takes a single day, an inspector signs off, and then Duke restores service. Because we file the permit when you book, none of those steps sits waiting on paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Mast Repair',
     whyParagraph:
-      'Licensed electricians trace the whole connection and repair or rebuild it to code with the roof opening resealed. The permit goes in the day you book, and the price is yours to approve first.',
+      'Our licensed electricians follow the connection from weatherhead to meter, then repair or rebuild it to code and reseal where the pipe passes through your roof. We file the permit on your booking day, and you approve the price before anything starts.',
     sharedFaqs: [
       {
         q: 'What does mast repair cost in Batavia?',

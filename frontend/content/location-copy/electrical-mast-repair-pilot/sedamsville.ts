@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Census figures put nearly three in four homes in Sedamsville at 1939 or earlier, many of them modest worker cottages along River Road and climbing the streets toward Price Hill. There the mast often climbs through the roof, and rain has had a century or more to work under the flashing and into the cable. About two in three households rent, and many buildings are doubles, so it’s usually the owner on the phone. Every piece gets checked, and the price is settled, before any wrench turns.',
+    'Census figures put nearly three in four homes in Sedamsville at 1939 or earlier, many of them modest worker cottages along River Road and climbing the streets toward Price Hill. There the mast often climbs through the roof, and rain has had a century or more to work under the flashing and into the cable. About two in three households rent, and many buildings are doubles, so it’s usually the owner on the phone. Whoever calls, we check every piece of the entrance from the weatherhead down, and the price is settled before any wrench turns.',
   emergencyParagraph:
     'A limb that tears the mast from a cottage wall, a weatherhead crackling with sparks or a house where only the downstairs still has lights is an emergency. Treat a wire lying on the sidewalk or across River Road as energized, keep away and ring Duke Energy Ohio. House-side damage usually gets a visit that same day, weekends too.',
   commonIntro:
@@ -10,7 +10,7 @@ export const sedamsville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who is responsible for a damaged mast on a rented double in Sedamsville?',
-      a: 'The owner is. Under ORC 5321.04, whoever owns a rented double has to keep the electrical systems they supply in good and safe working order, mast included. We fix masts and stay out of the lease. Tenants should tell the landlord about the damage or any flickering in writing, and the owner then books the repair.',
+      a: 'The owner is. Under ORC 5321.04, whoever owns a rented double has to keep the electrical systems they supply in good and safe working order, mast included. Tenants should tell the landlord about the damage or any flickering in writing, and the owner then books the repair. We fix masts and stay out of the lease.',
     },
     {
       q: 'Does the historic district affect mast repair in Sedamsville?',
@@ -33,7 +33,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Sedamsville',
-        body: 'Weather causes most of what we fix on masts in Sedamsville. A falling limb that lands on the drop drags on your mast and leaves the pole alone, since the pole is the sturdy end of that span. Wind does it slowly. The bend gets serious when it loosens the roof penetration or the drop’s bracket, letting water in, and the utility won’t put the power back until that’s sorted. Storm damage on the homeowner’s side is your insurer’s business, not the utility’s. Afterward, step into the street and check the pipe is upright, the cap tight and the meter box flat on the wall.',
+        body: 'Weather causes most of what we fix on masts in Sedamsville. A falling limb that lands on the drop drags on your mast and leaves the pole alone, since the pole is the sturdy end of that span, while wind does the same damage slowly. The bend gets serious when it loosens the roof penetration or the drop’s bracket, letting water in, and the utility won’t put the power back until that’s sorted. Storm damage on the homeowner’s side is your insurer’s business, not the utility’s, so it helps to spot it early: after a storm, step into the street and check the pipe is upright, the cap tight and the meter box flat on the wall.',
       },
       {
         title: 'The Utility’s Side and Yours in Sedamsville',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westEnd: LocationServiceCopy = {
   localParagraph:
-    'In the West End, 87.1% of homes are rented, according to Census figures, so a property owner or manager books most of our mini-split repairs here. Buildings range from Italianate rowhouses older than 1940 to apartment blocks put up in the 1960s and 1970s. In the rowhouses, ductless heads were retrofitted into rooms that never had a duct, with copper run up a rear wall to a condenser in a tiny back lot. We pin down the fault, and the owner approves the price before any repair.',
+    'In the West End, 87.1% of homes are rented, according to Census figures, so a property owner or manager books most of our mini-split repairs here. Buildings range from Italianate rowhouses older than 1940 to apartment blocks put up in the 1960s and 1970s. In the rowhouses, ductless heads were retrofitted into rooms that never had a duct, with copper run up a rear wall to a condenser in a tiny back lot. Whether the head hangs in a rowhouse bedroom or a 1970s apartment, we pin down the fault first, and the owner approves the price before any repair.',
   emergencyParagraph:
-    'A top floor in a rowhouse soaks up heat, and the National Weather Service lists 86F as the normal July high. Tell the landlord when a head dies beside an older tenant, an infant or anyone sick. We’re out that day on most calls, weekends too. Water heading for a neighbor’s ceiling means kill the breaker.',
+    'A top floor in a rowhouse soaks up heat, and the National Weather Service lists 86F as the normal July high, so a dead head up there turns the room hot quickly. Tell the landlord right away when it dies beside an older tenant, an infant or anyone sick. If water from the unit is heading for a neighbor’s ceiling, kill the breaker. We’re out that day on most calls, weekends too.',
   commonIntro:
     'Ductless repairs here land in rowhouses, two-flats and apartment blocks alike, and owners and tenants report the same handful of faults.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners and tenants can rule out a few things before anyone sends for us. A remote with flat batteries, or one left on the fan icon, makes a healthy system look broken. A tripped breaker or a pulled disconnect at the condenser does the same, and that check belongs to the owner. The screens behind the head’s front cover come clean under a tap. Trash and leaves drifted against the condenser starve it of air. A leaking head, frosted copper, a code that refuses to stay cleared, or an outdoor fan sitting still needs a repair. We find the fault, the owner approves the price, and every head gets tested.',
+        body: 'Owners and tenants can rule out a few things before anyone sends for us. A remote with flat batteries, or one left on the fan icon, makes a healthy system look broken, and a tripped breaker or a pulled disconnect at the condenser does the same, though that check belongs to the owner. The screens behind the head’s front cover come clean under a tap, and clearing trash and leaves drifted against the condenser gives back the air they were starving it of. A leaking head, frosted copper, a code that refuses to stay cleared, or an outdoor fan sitting still is past those checks and needs a repair. We find the fault, the owner approves the price, and every head gets tested.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in the West End',

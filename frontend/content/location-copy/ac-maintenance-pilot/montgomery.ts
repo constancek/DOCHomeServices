@@ -31,7 +31,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Montgomery has plenty of houses where the AC came with the deed and no service log, and those should book. Damp spots near the basement unit, an overflowed drain line, a rattle or hum that started this year, or a family room forever last to cool are reasons too. If we were out within twelve months and nothing has changed, save your money. Warm air or a frozen coil is an AC Repair call. When we’ve already judged a system finished, putting tune-up dollars into it makes little sense, so price the new one instead. Filters, shrub trimming, open vents and thermostat batteries are yours. We come yearly.',
+        body: 'Montgomery has plenty of houses where the AC came with the deed and no service log, and those should book. Damp spots near the basement unit, an overflowed drain line, a rattle or hum that started this year, or a family room forever last to cool are reasons too. If we were out within twelve months and nothing has changed, save your money. Warm air or a frozen coil is an AC Repair call instead, and when we’ve already judged a system finished, putting tune-up dollars into it makes little sense, so price the new one instead. Between our yearly visits, filters, shrub trimming, open vents and thermostat batteries are yours.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Montgomery',
@@ -40,11 +40,11 @@ export const montgomery: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Montgomery Book AC Maintenance With Us',
     whyParagraph:
-      'Many of the houses we service in Montgomery are from the 1970s and 1980s, and we know how their basement systems are laid out. Licensed, insured technicians, background checks and drug tests on everyone, and a flat price first.',
+      'Many of the houses we service in Montgomery are from the 1970s and 1980s, and we know how their basement systems are laid out. Our technicians are licensed and insured, everyone passes background checks and drug tests, and you get a flat price first.',
     sharedFaqs: [
       {
         q: 'What does an AC tune-up cost in Montgomery?',
-        a: 'It’s a flat rate, quoted before work starts. System type and access to the basement unit and the condenser set it. Anything the visit turns up, from a weak capacitor to a clogged drain, is priced on its own, and you decide what goes ahead.',
+        a: 'It’s a flat rate, quoted before work starts, and it’s set by the system type and how easy the basement unit and the condenser are to reach. Anything the visit turns up, from a weak capacitor to a clogged drain, is priced on its own, and you decide what goes ahead.',
       },
       {
         q: 'When should I have my air conditioner serviced?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Census figures place three of every four homes in Pleasant Plain before 1940, and nearly all are detached houses. Wiring retrofitted into houses that old may be knob-and-tube or cloth-jacketed with no ground, and none of it was planned for the electric heat many homes in the village depend on. An oil furnace needs a healthy circuit as well, since the burner won’t fire without power. Testing comes first, sound wiring gets called sound, and the scope and a flat-rate price are signed before any wall is opened.',
+    'Census figures place three of every four homes in Pleasant Plain before 1940, and nearly all are detached houses. Wiring retrofitted into houses that old may be knob-and-tube or cloth-jacketed with no ground, and none of it was planned for the electric heat many homes in the village depend on. Homes heated with oil lean on the wiring too, since an oil furnace needs a healthy circuit and the burner won’t fire without power. So testing comes first, sound wiring gets called sound, and the scope and a flat-rate price are signed before any wall is opened.',
   commonIntro:
     'In the older detached houses of Pleasant Plain, these are the wiring warnings we hear about most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Pleasant Plain',
-        body: 'In Pleasant Plain, a rewire replaces wire that has worn out with age and adds the capacity that electric heat and modern appliances need. Breaking insulation and loose connections are what make old wiring a fire risk, and faulty wiring is a leading cause of house fires. A new system brings the house to current code with a ground at every receptacle, so a heat pump, a larger range or a chest freezer can each have a proper circuit. It adds to resale value and leaves the house ready for smart devices and new lighting.',
+        body: 'In Pleasant Plain, a rewire replaces wire that has worn out with age and adds the capacity that electric heat and modern appliances need. Old wiring becomes a fire risk as its insulation breaks and its connections loosen, and faulty wiring is a leading cause of house fires. A new system brings the house to current code with a ground at every receptacle, so a heat pump, a larger range or a chest freezer can each have a proper circuit instead of sharing one. That same upgrade adds to resale value, and it leaves the house ready for smart devices and new lighting whenever you want them.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Pleasant Plain',
-        body: 'The result of testing, not the age of the house, sets the size of the job. Partial work covers one room, a few failing runs, dedicated kitchen circuits, or grounded receptacles in place of two-slot ones. If the original wire or knob-and-tube runs through the whole house, we price a whole-home rewire alongside the partial, with breakers updated, circuits balanced and a panel upgrade if needed, and you decide. Before you call, look for a tripped GFCI in the kitchen, bath or outside. If the wire tests fine but the fuse box is the weak point, replacing the panel alone may do.',
+        body: 'The result of testing, not the age of the house, sets the size of the job. Before you call, look for a tripped GFCI in the kitchen, bath or outside, since a tripped one can pass for a wiring fault. Partial work covers one room, a few failing runs, dedicated kitchen circuits, or grounded receptacles in place of two-slot ones. If the original wire or knob-and-tube runs through the whole house, we price a whole-home rewire alongside the partial, with breakers updated, circuits balanced and a panel upgrade if needed, and you decide. If the wire tests fine but the fuse box is the weak point, replacing the panel alone may do.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Pleasant Plain',
@@ -40,7 +40,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Home Rewiring',
     whyParagraph:
-      'Old houses that heat with electricity or oil are where grounding and load balance matter most, and our licensed electricians know both. New circuits meet current code, and scope and flat price come before work.',
+      'Old houses that heat with electricity or oil are where grounding and load balance matter most, and our licensed electricians know both well. Every new circuit meets current code, and you see the scope and a flat price before any work starts.',
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in Pleasant Plain?',

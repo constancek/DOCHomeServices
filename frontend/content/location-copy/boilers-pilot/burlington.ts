@@ -29,7 +29,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'You can rule out the simple causes in a few minutes. Check that the thermostat is on heat with the temperature set higher than the room. Make sure the boiler’s power switch is on. Bleed any radiator that is cool across the top, then look at the gauge and top up a hot water system if it reads low. When heat comes back, the job is done and you don’t need a visit. Call us for a dripping valve or a puddle under the boiler, a yellow flame, kettling noises, or a zone that gets no heat at all.',
+        body: 'You can rule out the simple causes in a few minutes. Start at the thermostat, which should be on heat with the temperature set higher than the room, then make sure the boiler’s power switch is on. Next, bleed any radiator that is cool across the top, and afterward look at the gauge, topping up a hot water system if it reads low. When heat comes back, the job is done and you don’t need a visit. Call us for a dripping valve or a puddle under the boiler, a yellow flame, kettling noises, or a zone that gets no heat at all.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Burlington?',
@@ -38,7 +38,7 @@ export const burlington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Burlington Homeowners Call Us',
     whyParagraph:
-      'We work on boilers across Northern Kentucky, so an older Burlington boiler is familiar ground. The technician is licensed, insured, background-checked and drug-tested, and you approve a flat price first.',
+      'We work on boilers across Northern Kentucky, so an older boiler in a Burlington house is familiar ground. The technician who comes is licensed, insured, background-checked and drug-tested, and you approve a flat price before any work.',
     sharedFaqs: [
       {
         q: 'How do you price boiler repair in Burlington?',

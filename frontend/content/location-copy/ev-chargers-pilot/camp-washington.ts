@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Camp Washington',
-        body: 'Wiring dates matter less than what the panel can actually spare, and we measure that. Spare room gets the charger its own circuit. A shortfall gets two quotes, one for a controller that slows charging when other loads run and one for more panel or service, and the owner makes the call. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections inside the city, and we arrange both. In a rental, the landlord books.',
+        body: 'What the panel can actually spare matters more than when the wiring went in, and we measure that first. Spare room gives the charger a circuit to itself. A panel that comes up short gets two quotes, one for a controller that holds charging back while other loads run and one for more panel or service, and the owner picks. Permits and inspections inside the city go through Inspection Bureau, Inc. (IBI), and we set up both. In a rental, booking the work falls to the landlord.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Camp Washington Choose Us for EV Charger Installation',

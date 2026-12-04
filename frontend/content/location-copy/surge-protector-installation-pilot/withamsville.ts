@@ -31,11 +31,11 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Withamsville',
-        body: 'Renters make up just over half of households in Withamsville. For them, and for an owner guarding little beyond a TV and a laptop, a few quality outlet strips are enough, and we’ll say that straight. A breaker-panel protector earns its place in a home running central air, a furnace or heat pump, keypad appliances and a stack of connected equipment, with strips left on the fragile gear. Ohio’s ORC 5321.04 (A)(4) puts landlords in charge of keeping the electrical fixtures they supply safe, and our job is the protector, not the lease. Random trips or flicker may be a wiring fault we find first.',
+        body: 'Renters make up just over half of households in Withamsville. For them, and for an owner guarding little beyond a TV and a laptop, a few quality outlet strips are enough, and we’ll say that straight. A breaker-panel protector earns its place in a home running central air, a furnace or heat pump, keypad appliances and a stack of connected equipment, with strips left on the fragile gear. Ohio’s ORC 5321.04 (A)(4) puts landlords in charge of keeping the electrical fixtures they supply safe, and our job is the protector, not the lease. If the house already has random trips or flicker, that may be a wiring fault, and we look for it before quoting a protector.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Withamsville',
-        body: 'A protector has to land in an open space in the breaker panel, in a spot where its leads stay short. Panels that are packed or failing get dealt with first, through Electrical Panel Replacement, and only if you say yes. We wire it to the electrical code and the manufacturer’s guidelines. Across unincorporated Union Township, Clermont County Building Inspection enforces the code and issues electrical permits, so we pull one and set up the inspection where it applies.',
+        body: 'A protector has to land in an open space in the breaker panel, in a spot where its leads stay short. Panels that are packed or failing get dealt with first, through Electrical Panel Replacement, and only if you say yes. Once there is room, we wire it to the electrical code and the manufacturer’s guidelines. Across unincorporated Union Township, Clermont County Building Inspection enforces that code and issues electrical permits, so we pull one and set up the inspection where it applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Surge Protection',

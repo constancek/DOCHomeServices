@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, owners usually ask about repiping after drip upon drip has turned up in different rooms. Census figures show more than half the houses in this railroad village were built before 1940, and threaded steel that has rusted thin tends to give out one joint at a time. Nearly nine in ten homes are detached, and most are lived in by whoever owns them, so a family makes the call. Newer houses rarely need it. Our plumber traces every line first, then you sign off on a paper figure.',
+    'In Glendale, owners usually ask about repiping after drip upon drip has turned up in different rooms. Census figures show more than half the houses in this railroad village were built before 1940, and threaded steel that has rusted thin tends to give out one joint at a time, which is why the leaks keep moving around the house. Newer houses rarely need it. Nearly nine in ten homes are detached, and most are lived in by whoever owns them, so the decision rests with the family. Our plumber traces every line first, then you sign off on a paper figure.',
   commonIntro:
     'Among the prewar houses that make up most of Glendale, owners usually reach us after one of these:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to repipe a house in Glendale?',
-        a: 'House size, fixture count and PEX versus copper set it. After our survey you receive a paper figure and approve it before crews begin. Repiping varies too much to price fairly by phone. Financing remains an option.',
+        a: 'House size, fixture count and PEX versus copper set it, and that mix varies too much from house to house to price fairly by phone. After our survey you receive a figure on paper and approve it before crews begin, and financing remains an option if you’d rather spread the cost.',
       },
     ],
   },

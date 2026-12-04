@@ -35,7 +35,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in St. Bernard',
-        body: 'Steam, heat and grease from the stove settle on cabinets and walls, and in a double the smell can carry to the other unit. Many kitchens here still have an old range fan that recirculates or barely pulls. We repair kitchen exhaust fans, replace failed ones and take the duct outdoors, keeping the kitchen more comfortable and its surfaces cleaner.',
+        body: 'Steam, heat and grease from the stove settle on cabinets and walls, and in a double the smell can carry to the other unit. Many kitchens here still have an old range fan that recirculates the air or barely pulls, so none of that leaves the room. We repair kitchen exhaust fans, replace failed ones and take the duct outdoors, which keeps the kitchen more comfortable and its surfaces cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Exhaust Fans',

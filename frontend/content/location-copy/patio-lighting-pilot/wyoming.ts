@@ -27,7 +27,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Wyoming',
-        body: 'Porch ceilings keep rain off, so a pendant or flush light listed for damp spots fits beneath one, while a lantern beside open steps must be listed for wet spots. Behind a ranch, two wall lanterns flanking the door plus bulb strings carried on a steel cable with strain relief make a slab feel finished. On a deck, small lights under the top rail and in each riser keep footing sure. Any indoor-only fixture that has weathered years on a porch should come down. A dead outside outlet often just needs its GFCI button pressed.',
+        body: 'Porch ceilings keep rain off, so a pendant or flush light listed for damp spots fits beneath one, while a lantern beside open steps must be listed for wet spots. Behind a ranch, two wall lanterns flanking the door plus bulb strings carried on a steel cable with strain relief make a slab feel finished. On a deck, small lights under the top rail and in each riser keep footing sure. Any indoor-only fixture that has weathered years on a porch should come down, since it was never listed for that exposure. And if an outside outlet is dead, it often just needs its GFCI button pressed.',
       },
       {
         title: 'Patio Lighting Layouts in Wyoming',

@@ -4,7 +4,7 @@ export const stBernard: LocationServiceCopy = {
   localParagraph:
     'A meter Duke Energy Ohio has pulled or padlocked at a house in St. Bernard stays out until our licensed electricians repair the owner’s equipment and, usually, an inspector signs it off. The median home here dates from 1955 by Census figures, roughly one in three from before 1940, and the village has plenty of doubles. Services of that age often keep their first panel and a ground well short of today’s code. You get a written price for the repair once we’ve found what failed.',
   emergencyParagraph:
-    'Pull the meter and the furnace or AC goes quiet, the sump pump with it, and damage builds the longer that lasts. A meter box hanging off the wall should be left well alone. For a wire on the ground, phone 911 and the utility first. Most calls in St. Bernard see our electrician that day, weekends too.',
+    'Pull the meter and the furnace or AC goes quiet, the sump pump with it, and damage builds the longer that lasts. While you wait, a meter box hanging off the wall should be left well alone, and for a wire on the ground, phone 911 and the utility before anyone else. Most calls in St. Bernard see our electrician that day, weekends too.',
   commonIntro:
     'Doubles, apartments and older houses make up most of St. Bernard, and their services tend to fail for one of these reasons:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Vacant Homes and Service Upgrades in St. Bernard',
-        body: 'Half a double empty between tenants, or an older house left dark after a sale, needs extra care before reconnecting. A short inspection clears some. With others the panel is done for, and we say so after looking. Restoring the old service carries the same labour, permit and inspection cost as a modern one sized for today’s loads, so both prices go in front of you.',
+        body: 'Half a double empty between tenants, or an older house left dark after a sale, needs extra care before reconnecting. A short inspection clears some of these buildings, while with others the panel is done for, and we say so after looking. Restoring the old service carries the same labor, permit and inspection cost as a modern one sized for today’s loads, so both prices go in front of you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I just reinstall the meter after the repair?',
-        a: 'Because the meter and its lock belong to the utility, and tampering with them is a crime in Ohio. Until an inspector signs off, the service still counts as unsafe, and energising it would feed the equipment that failed. The utility puts the meter back.',
+        a: 'Because the meter and its lock belong to the utility, and tampering with them is a crime in Ohio. Until an inspector signs off, the service still counts as unsafe, and energizing it would feed the same equipment that failed. Once the inspection passes, the utility puts the meter back.',
       },
     ],
   },

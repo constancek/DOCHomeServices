@@ -16,7 +16,7 @@ export const finneytown: LocationServiceCopy = {
     },
     {
       q: 'Who decides whether a rental house in Finneytown gets new lights?',
-      a: 'The landlord does, and they also book us. Under section 5321.04(A)(4) of the Ohio Revised Code, owners are on the hook for keeping the fixtures they provide safe and working. Rent and repairs are between you and them, and we just do the wiring. Bulbs remain yours.',
+      a: 'The landlord does, and they also book us. Under section 5321.04(A)(4) of the Ohio Revised Code, owners are on the hook for keeping the fixtures they provide safe and working. Rent and repairs are between you and them, and we just do the wiring, though changing a bulb remains yours.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Finneytown',
-        body: 'A good share of what we remove in Finneytown dates to the original build or a remodel from decades back. If a light won’t come on, test a working bulb, try the switch, glance at the breaker, and check that any dimmer says it’s for LED. Once the old unit is down, we wiggle the box to see if it’s secure, look at how the wires have aged and check for a ground conductor. Anything below code is corrected, and the replacement is fastened, connected and flicked on to prove it.',
+        body: 'A good share of what we remove in Finneytown dates to the original build or a remodel from decades back. Before you call about a light that won’t come on, test a working bulb, try the switch, glance at the breaker, and check that any dimmer says it’s for LED. If the fixture still needs replacing, we take the old unit down, wiggle the box to see if it’s secure, look at how the wires have aged and check for a ground conductor. Anything below code is corrected, and the replacement is fastened, connected and flicked on to prove it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Finneytown',
@@ -39,7 +39,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Finneytown',
-        body: 'In Finneytown, one overhead light in a 1950s living room leaves the corners dim, so a second fixture or wall sconces layer the room for reading and company. Over a dining table, centering the chandelier matters more than raw brightness. LED lamps give clear light, use little electricity, run cool and outlast the bulbs they replace by a wide margin. We can help pick styles that fit a mid-century house.',
+        body: 'In Finneytown, one overhead light in a 1950s living room leaves the corners dim, so a second fixture or wall sconces layer the room for reading and company. Over a dining table, centering the chandelier matters more than raw brightness. Whatever fixtures go up, LED lamps give clear light, use little electricity, run cool and outlast the bulbs they replace by a wide margin, and we can help pick styles that suit a mid-century house.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Light Fixtures',

@@ -8,7 +8,7 @@ export const oakley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Oakley basement flooded in July. Is the wiring safe to use?',
-      a: 'Not until it’s checked, if water reached the panel, outlets or a furnace circuit. Keep those circuits off, and the main too if the panel got wet. The July 2026 flash flood, when Duck Creek overflowed, put water in plenty of Oakley basements; get the panel and those circuits tested before they go back on.',
+      a: 'Not until it’s checked, if water reached the panel, outlets or a furnace circuit. Keep those circuits off, and the main too if the panel got wet. The July 2026 flash flood, when Duck Creek overflowed, put water in plenty of basements in Oakley, so get the panel and those circuits tested before they go back on.',
     },
     {
       q: 'Who issues electrical permits in Oakley?',
@@ -31,11 +31,11 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A lot of Oakley outages are a button press away. Kitchen, bath, garage and yard outlets are often protected by one GFCI upstream, so find the tripped one and reset it. A breaker that went off once and has held since was a momentary overload, and a lamp outlet might be wired to a wall switch. If a newer apartment or house in Oakley passed the buyer’s home inspection, you can skip us. Book an inspection when an older house has ungrounded outlets throughout, fuses, extension cords doing a circuit’s job, or flicker on several circuits, and always after water reached the panel.',
+        body: 'A lot of outages in Oakley are a button press away. Kitchen, bath, garage and yard outlets are often protected by one GFCI upstream, so find the tripped one and reset it. A breaker that went off once and has held since was a momentary overload, and an outlet that seems dead for a lamp might simply be wired to a wall switch. If a newer apartment or house in Oakley passed the buyer’s home inspection, you can skip us. An older house is a different case, so book an inspection when it has ungrounded outlets throughout, fuses, extension cords doing a circuit’s job, or flicker on several circuits, and always after water reached the panel.',
       },
       {
         title: 'Inspection, Repair or Rewire in Oakley?',
-        body: 'We go by the findings, not the year the house went up. In an Oakley bungalow from 1938 the answer is often a few repairs: a connection tightened, a breaker replaced, GFCI protection added where water is close. A panel that’s full, failing or too small for a charger or a remodel is a panel replacement, which the city inspects. Where cloth or knob-and-tube wire runs through most rooms, we quote a rewire beside the spot repairs. You keep the report and choose who does the work.',
+        body: 'We go by the findings, not the year the house went up. In a bungalow in Oakley from 1938 the answer is often a few repairs: a connection tightened, a breaker replaced, GFCI protection added where water is close. A panel that’s full, failing or too small for a charger or a remodel is a panel replacement, which the city inspects. Where cloth or knob-and-tube wire runs through most rooms, we quote a rewire beside the spot repairs. You keep the report and choose who does the work.',
       },
     ],
     whyTitle: 'Why Oakley Homeowners and Landlords Call Us',

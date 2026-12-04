@@ -27,7 +27,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before you book, try the simple fixes. A GFCI outlet in the kitchen, bath, garage or outside may have tripped and taken others with it; reset it. One breaker that trips and stays on after resetting is nothing to worry about. Look for a burnt bulb or a switched lamp outlet. Book an inspection when a Batavia house built before 1940 has had no electrical work in years and you’re buying, selling or adding something big, or when you see two-prong outlets everywhere, a fuse box, flickering on several circuits, or cords used as wiring.',
+        body: 'Before you book, try the simple fixes. A GFCI outlet in the kitchen, bath, garage or outside may have tripped and taken others with it, so reset it. One breaker that trips and stays on after resetting is nothing to worry about. Look for a burnt bulb or a switched lamp outlet as well. Book an inspection when a house in Batavia built before 1940 has had no electrical work in years and you’re buying, selling or adding something big, or when you see two-prong outlets everywhere, a fuse box, flickering on several circuits, or cords used as wiring.',
       },
       {
         title: 'Inspection, Repair or Rewire in Batavia?',
@@ -40,7 +40,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Batavia?',
-        a: 'A flat rate, quoted before we begin. The size of the house and what the report is for decide it. A prewar house with a fuse box takes more going through than a small apartment. Repairs we find are priced separately, and you approve each.',
+        a: 'A flat rate, quoted before we begin. The size of the house and what the report is for decide it, because a prewar house with a fuse box takes more going through than a small apartment. Any repairs we find are priced separately, and you approve each one before it happens.',
       },
       {
         q: 'What does a Batavia inspection cover?',
@@ -48,7 +48,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Do I have to hire you to make the repairs?',
-        a: 'No. It’s your report to use with us or any other licensed electrician. A lot of Batavia owners deal with the urgent items right away and spread the rest over a year or two. We price repairs only when you ask, never as a condition.',
+        a: 'No. It’s your report to use with us or any other licensed electrician. A lot of owners in Batavia deal with the urgent items right away and spread the rest over a year or two, and the report is written so it works either way. We price repairs only when you ask, never as a condition.',
       },
     ],
   },

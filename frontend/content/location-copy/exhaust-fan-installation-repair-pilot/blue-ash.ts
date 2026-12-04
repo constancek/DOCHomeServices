@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'In Blue Ash, we mostly meet builder-grade fans that drone away while the mirror stays clouded. Census figures place the median home at 1981, and the 1980s added more houses here than any other decade, so nearly every bathroom has a fan, frequently the cheapest model the builder could order. Now and then the duct behind it was never hooked to anything outdoors. Over a quarter of homes are in larger apartment or condo buildings. We find where the air truly goes and quote before any drywall is cut.',
+    'In Blue Ash, we mostly meet builder-grade fans that drone away while the mirror stays clouded. Census figures place the median home at 1981, and the 1980s added more houses here than any other decade, so nearly every bathroom has a fan, frequently the cheapest model the builder could order. Now and then the duct behind it was never hooked to anything outdoors, so the fan runs without clearing the room at all. Over a quarter of homes are in larger apartment or condo buildings, and in those units just as in the houses, we find where the air truly goes and quote before any drywall is cut.',
   commonIntro:
     'In the 1970s and 80s houses and the condo buildings around Blue Ash, these are the signs owners tend to notice first:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const blueAsh: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians start with two questions, how hard the fan pulls and where its duct ends up. Fans worth keeping get repaired. New ones are wired and vented to code, with the price fixed up front.',
+      'Our licensed electricians start with two questions, how hard the fan pulls and where its duct ends up, because those answers decide the job. Fans worth keeping get repaired, and new ones are wired and vented to code, with the price fixed up front.',
     sharedFaqs: [
       {
         q: 'What decides what I pay for exhaust fan work in Blue Ash?',

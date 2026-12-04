@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'Harrison sits on the Indiana line and has grown fast, and the Census puts the median home at 1992, with roughly four in ten built in 2000 or later. Under most of these houses the sewer is plastic, so we chase sags, slipped couplings and debris more than roots or rust. A small share of older houses still drains through clay or iron. Townhouses and apartment buildings add shared outlets to the mix. We show you the video and a fixed written figure, and nothing is dug until you agree.',
   emergencyParagraph:
-    'In Harrison, when the pipe under a house fails, sewage tends to rise through the basement floor drain or the lowest tub. Infants, small children and anyone with a weak immune response should be kept well away, and nobody should run the washer or showers. We reach most sewer calls the same day, Saturdays and Sundays as well.',
+    'In Harrison, when the pipe under a house fails, sewage tends to rise through the basement floor drain or the lowest tub. Keep infants, small children and anyone with a weak immune response well away from it, and stop running the washer and showers, since whatever goes down the drain has nowhere to go but back up at that low point. We reach most sewer calls the same day, Saturdays and Sundays as well.',
   commonIntro:
     'In newer and older houses alike, these are the four tells we see most around Harrison.',
   localFaqs: [

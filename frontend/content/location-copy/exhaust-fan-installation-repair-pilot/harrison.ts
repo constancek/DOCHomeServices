@@ -40,7 +40,7 @@ export const harrison: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician sees how hard the fan pulls and traces the duct. We repair your fan when that makes more sense, or wire and vent a new one to code for a price you sign off on first.',
+      'A licensed electrician sees how hard the fan pulls and traces the duct, which shows whether the fan or its venting is letting you down. We repair your fan when that makes more sense, or wire and vent a new one to code for a price you sign off on first.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace a bathroom fan in Harrison?',

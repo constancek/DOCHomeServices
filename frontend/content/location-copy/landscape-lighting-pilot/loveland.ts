@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'In Loveland, most homes end up with a low-voltage system of path, step and tree lights laid out to suit a hill. Downtown hugs the Little Miami in a valley, while most neighborhoods climb the slopes around it, so stairs, sloped walks and terraced beds are common. Census figures put the median home at 1985, which usually means grown-in trees and beds along the house, and about a quarter of homes are rented. We walk the yard, plan the layout and quote a flat price first.',
+    'In Loveland, most homes end up with a low-voltage system of path, step and tree lights laid out to suit a hill. Downtown hugs the Little Miami in a valley, while most neighborhoods climb the slopes around it, so stairs, sloped walks and terraced beds are common and each one needs its own light. Census figures put the median home at 1985, which usually means grown-in trees and beds along the house to work around, and about a quarter of homes are rented. We walk the yard, plan the layout and quote a flat price first.',
   commonIntro:
     'Hillside lots set the tone for landscape lighting in Loveland. Four requests come up again and again:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const loveland: LocationServiceCopy = {
     },
     {
       q: 'Do landscape lights in the historic district in Loveland need approval?',
-      a: 'Most landscape lights sit low in the yard. Loveland has a local Historic Preservation and Planning District around downtown, and its commission reviews projects that need a building permit, so a fixture on the street face of a house there may need its review. We ask the city first.',
+      a: 'Most landscape lights sit low in the yard, but a fixture on the house itself can be a different matter. Loveland has a local Historic Preservation and Planning District around downtown, and its commission reviews projects that need a building permit, so a fixture on the street face of a house there may need its review. We ask the city first.',
     },
     {
       q: 'What should I do if my landscape lights in Loveland sat under floodwater?',
@@ -39,7 +39,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Loveland',
-        body: 'In Loveland, hills stretch cable, and cable plus fixture count sets the bill. A 12-volt transformer runs most systems, hung on a GFCI outlet above the drift line with headroom. Downhill wire is burial-rated and heavy enough for the distance, and each joint is sealed instead of capped. Line-voltage fixtures or a new circuit usually need a permit. Inspection Bureau, Inc. (IBI) inspects electrical work for the city, and we pull the permit where one is needed.',
+        body: 'In Loveland, hills stretch cable, and cable plus fixture count sets the bill. A 12-volt transformer runs most systems, hung on a GFCI outlet above the drift line with headroom to spare. The wire heading downhill is burial-rated and heavy enough for the distance, and each joint is sealed instead of capped so water running down the slope can’t get in. Line-voltage fixtures or a new circuit usually need a permit, which Inspection Bureau, Inc. (IBI) inspects for the city, and we pull it where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Landscape Lighting',

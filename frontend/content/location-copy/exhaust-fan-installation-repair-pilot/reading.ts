@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Much of Reading was built in the 1940s and 1950s, and Census figures put the median house at 1956, with close to a quarter older than 1940. Those older bathrooms were planned around a window you could open, so the fan arrived decades later and often got aimed into whatever cavity was handy, a stud bay or the attic. Roughly four in ten households rent, which puts landlords on many of these calls. We find where the air truly lands, then quote, and nobody opens a ceiling until you agree.',
+    'Much of Reading was built in the 1940s and 1950s, and Census figures put the median house at 1956, with close to a quarter older than 1940. Those older bathrooms were planned around a window you could open, so the fan arrived decades later and often got aimed into whatever cavity was handy, a stud bay or the attic, where the damp air stays inside the house. Roughly four in ten households rent, which puts landlords on many of these calls. Either way, we find where the air truly lands, then quote, and nobody opens a ceiling until you agree.',
   commonIntro:
     'Between the older blocks near Benson Street and the apartment buildings farther out, Reading keeps sending us these four.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'Mill Creek water got into our basement bathroom in Reading. Is the fan still safe?',
-      a: 'We’d treat it as finished. Silt and moisture inside a motor and its splices can cause a short weeks later, so we put in a new fan, check the circuit back to the panel and clear or replace the duct before power goes back on. Reading has fought Mill Creek flooding since its founding, so this isn’t a rare call.',
+      a: 'We’d treat it as finished. Silt and moisture inside a motor and its splices can cause a short weeks later, so we put in a new fan, check the circuit back to the panel and clear or replace the duct before power goes back on. Reading has fought Mill Creek flooding since its founding, so a flooded basement bathroom fan isn’t a rare call for us here.',
     },
   ],
   overrides: {

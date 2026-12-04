@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'In South Fairmount, most houses predate central air. Census figures put 72.6% of them at 1939 or earlier, so whoever added cooling had to thread ductwork through plaster walls and set the condenser in whatever strip of side yard was left along Queen City or Harrison Avenue. Renters occupy 59.8% of homes, and for those the landlord schedules us. Before a single panel comes off, you see a flat price. An AC that turns out healthy gets a clean bill and nothing sold.',
+    'In South Fairmount, most houses predate central air. Census figures put 72.6% of them at 1939 or earlier, so whoever added cooling had to thread ductwork through plaster walls and set the condenser in whatever strip of side yard was left along Queen City or Harrison Avenue. Renters occupy 59.8% of homes, and for those the landlord schedules us. Whoever books, you see a flat price before a single panel comes off, and an AC that turns out healthy gets a clean bill with nothing sold.',
   commonIntro:
     'Here’s what tends to prompt a spring booking in South Fairmount.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book us if nobody can say when the system last saw a technician, if the deed is fresh, or if water keeps appearing by the furnace. A new rattle, or a top floor running warm while the parlor stays cool, also earns a visit, as does a landlord holding several units. Don’t bother if it was checked in the past year and behaves. An AC already blowing warm, or with frost on its copper, belongs with AC Repair. Where we’ve already advised a replacement, save that money for it. Owners can handle filters, clear brush from the condenser and keep registers open; panels stay shut.',
+        body: 'Book us if nobody can say when the system last saw a technician, if the deed is fresh, or if water keeps appearing by the furnace. A new rattle, or a top floor running warm while the parlor stays cool, also earns a visit, as does a landlord holding several units. Don’t bother if it was checked in the past year and behaves. An AC already blowing warm, or with frost on its copper, needs a repair rather than a tune-up, so it belongs with AC Repair. Where we’ve already advised a replacement, save that money for it. Between visits, owners can handle filters, clear brush from the condenser and keep registers open, but the panels stay shut.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in South Fairmount',

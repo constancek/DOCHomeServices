@@ -37,7 +37,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Withamsville',
-        body: 'Duke Energy Ohio has the line from its pole to the house or building and the meter. The owner has the mast, weatherhead, riser, entrance cable and meter box. After the utility disconnects, we do our part, ordinarily in a single day, Clermont County Building Inspection signs off, and the service is reconnected. We start the permit when the job is booked.',
+        body: 'Duke Energy Ohio has the line from its pole to the house or building, along with the meter, while the owner has the mast, weatherhead, riser, entrance cable and meter box. That split sets the order of the job. After the utility disconnects, we do our part, ordinarily in a single day, then Clermont County Building Inspection signs off and the service is reconnected. To keep those steps moving, we start the permit when the job is booked.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Mast Repair',

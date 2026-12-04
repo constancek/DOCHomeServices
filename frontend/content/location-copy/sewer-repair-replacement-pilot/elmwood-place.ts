@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Beneath most houses in Elmwood Place runs a sewer lateral nearly as old as the village plan itself, which dates to 1875. Census figures show around six in ten homes predate 1940, so clay pipe with root-pried joints and cast iron scaled thin by rust turn up on most of our calls. Around six in ten households rent, so tenants should report trouble to the landlord, who books the work. Our plumber scopes the line, and you approve one fixed written figure before anything is dug.',
+    'Beneath most houses in Elmwood Place runs a sewer lateral nearly as old as the village plan itself, which dates to 1875. Census figures show around six in ten homes predate 1940, so clay pipe with root-pried joints and cast iron scaled thin by rust turn up on most of our calls. Around six in ten households rent as well, so tenants should report trouble to the landlord, who books the work. Whoever books it, our plumber scopes the line first, and you approve one fixed written figure before anything is dug.',
   emergencyParagraph:
     'Sewage welling out of a cellar drain in Elmwood Place is a real danger to infants, small children and anyone with a weakened immune system, so send them upstairs. Stop flushing and turn off the taps until the line is clear. Most sewer calls in this small village bring a licensed plumber that same day, Saturdays and Sundays included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Elmwood Place',
-        body: 'Since most houses here went up before 1940, scoping the lateral every couple of years is a sound habit, along with a look before buying and after any repeat backup. Clay generally lasts 50 to 60 years in the ground and cast iron 50 to 75 years, ages most original pipes here have passed. Cleanouts in between scour off grease, soap and grit.',
+        body: 'Clay generally lasts 50 to 60 years in the ground and cast iron 50 to 75 years, and since most houses here went up before 1940, the original pipes have passed both marks. That makes scoping the lateral every couple of years a sound habit, along with a look before buying and after any repeat backup. Between those camera checks, a cleanout scours off the grease, soap and grit that build up inside old pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Sewer Repair',

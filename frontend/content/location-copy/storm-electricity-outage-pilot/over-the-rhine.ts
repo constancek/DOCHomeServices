@@ -4,13 +4,13 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'When one building stays dark in Over-the-Rhine after the storm while the one across the street has its lights back, the trouble is nearly always on the owner’s equipment, often a meter bank, a riser or the service cable feeding it. Census figures put seven in ten homes here at 1939 or earlier, with most units in buildings of two or more, so old entrance cable and crowded meter banks are typical. We photograph it and agree the price with the owner, landlord or association first.',
   emergencyParagraph:
-    'In Over-the-Rhine, a storm that cuts a building’s power leaves its apartments without heat or cooling and lets the basement sump fall behind the rain. Wires on the ground go straight to 911 and Duke Energy Ohio. The next morning is crowded, but we still get an electrician to most callers that day, Saturday and Sunday included.',
+    'In Over-the-Rhine, a storm that cuts a building’s power leaves its apartments without heat or cooling and lets the basement sump fall behind the rain. If wires are lying on the ground, stay back from them and call 911 and Duke Energy Ohio before anyone else. The morning after a storm is crowded with calls, but we still get an electrician to most callers that day, Saturday and Sunday included, so the heat, cooling and sump can come back on.',
   commonIntro:
     'Most homes in Over-the-Rhine are units in older multi-family buildings, with some rowhouses among them, and the storm calls we take look like this:',
   localFaqs: [
     {
       q: 'I rent an apartment in Over-the-Rhine that is still dark. What do I do?',
-      a: 'Tell the landlord or the building’s manager, in writing, and attach any photos you can take safely; booking the repair is their call. Ohio’s ORC 5321.04 puts the upkeep of the electrical systems a landlord supplies on the landlord, who must keep them safe and in working order. We restore power and stay out of lease matters.',
+      a: 'Tell the landlord or the building’s manager, in writing, and attach any photos you can take safely, because booking the repair is their call. Ohio’s ORC 5321.04 puts the upkeep of the electrical systems a landlord supplies on the landlord, who must keep them safe and in working order. Once they book us, we restore power to the building and stay out of lease matters.',
     },
     {
       q: 'Our condo association shares a meter bank in Over-the-Rhine. Who approves the repair?',
@@ -29,11 +29,11 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Over-the-Rhine',
-        body: 'You’re in a dark stairwell in Over-the-Rhine and the building next door has every window lit. That contrast tells you the utility is finished with what it owns, the poles, the service line and the meters, and has stopped short of your equipment. Weatherhead, riser, meter bank and panels belong to the building owner, and the meter enclosures are the part that surprises people. If they’re pulled off the wall or the riser is twisted, the crew won’t reconnect. We photograph it, make the repair, see the inspection through and pass the utility what it needs.',
+        body: 'You’re in a dark stairwell in Over-the-Rhine and the building next door has every window lit. That contrast tells you the utility is finished with what it owns, the poles, the service line and the meters, and has stopped short of your equipment. Weatherhead, riser, meter bank and panels belong to the building owner, and the meter enclosures are the part that surprises people. If they’re pulled off the wall or the riser is twisted, the crew won’t reconnect, and that is where we come in: we photograph it, make the repair, see the inspection through and pass the utility what it needs.',
       },
       {
         title: 'Storm Safety Before the Repair in Over-the-Rhine',
-        body: 'In a dense neighbourhood like Over-the-Rhine, a wire that comes down can land across a sidewalk or a parked car, so treat it as live and keep people back. Kids and pets belong inside, and branches on the wire stay put until 911 and the utility have the call. Portable generators run outdoors only, never near a window or doorway, with appliances corded straight to them. Patching one into a receptacle or a panel without a transfer switch drives power back into the line and can kill the lineworker restoring the block. A main breaker that trips twice stays off. Call about the meter bank before cleanup.',
+        body: 'In a dense neighborhood like Over-the-Rhine, a wire that comes down can land across a sidewalk or a parked car, so treat it as live and keep people back. Kids and pets belong inside, and branches on the wire stay put until 911 and the utility have the call. If you run a portable generator while you wait, it goes outdoors only, never near a window or doorway, with appliances corded straight to it. Patching one into a receptacle or a panel without a transfer switch drives power back into the line and can kill the lineworker restoring the block. Inside, a main breaker that trips twice stays off, and if the storm pulled at the meter bank, call us about it before you start cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Over-the-Rhine',
@@ -50,11 +50,11 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'What does the building’s insurer need after storm damage in Over-the-Rhine?',
-        a: 'The adjuster will usually want photos of each damaged part before it’s touched and an invoice that lists the work item by item. Our electricians photograph as they arrive and itemise accordingly. Damage on the owner’s side is a matter for the owner’s policy rather than the utility, and qualifying homeowners can use financing.',
+        a: 'The adjuster will usually want photos of each damaged part before it’s touched and an invoice that lists the work item by item. Our electricians photograph as they arrive and itemize the invoice to match. Damage on the owner’s side is a matter for the owner’s policy rather than the utility, and qualifying homeowners can use financing.',
       },
       {
         q: 'How quickly can you reach a building in Over-the-Rhine after a storm?',
-        a: 'Ring as soon as the wind drops. Electricians and inspectors across the city take bookings in strict order the morning after a big storm. Most calls still have an electrician on site before evening, Saturday or Sunday alike. A single meter position is normally rebuilt within a day, though a whole bank can run longer.',
+        a: 'Ring as soon as the wind drops, because electricians and inspectors across the city take bookings in strict order the morning after a big storm. Most calls still have an electrician on site before evening, Saturday or Sunday alike. Once we’re there, a single meter position is normally rebuilt within a day, though a whole bank can run longer.',
       },
     ],
   },

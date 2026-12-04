@@ -4,7 +4,7 @@ export const mountLookout: LocationServiceCopy = {
   localParagraph:
     'Once a village called Delta, Mount Lookout still drains many of its houses through clay laid before the Second World War. The median home dates from 1938, per Census figures, close to eight in ten homes are detached and about three in four are owner-occupied, so each household usually owns both its lateral and the decision. Roots have had nearly a century to work into those clay seams. Before excavation, you review the scope footage and approve a price set down in writing.',
   emergencyParagraph:
-    'A collapsed main pushes sewage up and out of the basement drain. Babies, small kids and people with frail immune systems should stay away, and taps and toilets should rest. Through MSD, the City of Cincinnati asks that backups be reported within 48 hours. We reach most sewer emergencies here the same day, Saturdays and Sundays as well.',
+    'A collapsed main pushes sewage up and out of the basement drain, so babies, small kids and people with frail immune systems should stay away from it, and taps and toilets should rest so nothing more goes down the line. Through MSD, the City of Cincinnati asks that backups be reported within 48 hours. We reach most sewer emergencies here the same day, Saturdays and Sundays as well.',
   commonIntro:
     'Prewar detached houses across Mount Lookout usually reveal a failing sewer through one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Mount Lookout',
-        body: 'Roots top the list in Mount Lookout, because so many homes still drain through clay laid before the war. Every seam in that pipe is a weak point, and roots work into any that have loosened, then swell until the clay splits. Prewar cast iron corrodes and grows a rough interior that grabs grease. A length that settled can droop into a belly that holds water and keeps clogging. Collapse usually comes last, after years of root pressure. The fix depends on the cause, so the camera goes down first.',
+        body: 'Roots top the list in Mount Lookout, because so many homes still drain through clay laid before the war. Every seam in that pipe is a weak point, and roots work into any that have loosened, then swell until the clay splits. Prewar cast iron fails differently, corroding until it grows a rough interior that grabs grease. A length of either that settled can droop into a belly that holds water and keeps clogging. Collapse usually comes last, after years of root pressure. Since each of these needs a different fix, the camera goes down first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Mount Lookout',
-        body: 'When the video shows a single split seam or one knot of roots, we open a small hole and swap that piece. Seams giving way all along the run, or a pipe that has fallen in more than once, make relaying the smarter money, and you weigh both with the footage in view. If the old clay can guide it, the new pipe goes in trenchless or the old one is relined, and mature lawns, patios and drives survive. A caved-in spot still needs a pit. The price is on paper before excavation, Buildings & Inspections issues the plumbing permit, and the camera gets the final say.',
+        body: 'When the video shows a single split seam or one knot of roots, we open a small hole and swap that piece. Seams giving way all along the run, or a pipe that has fallen in more than once, make relaying the smarter money, and you weigh both with the footage in view. If the old clay can guide it, the new pipe goes in trenchless or the old one is relined, and mature lawns, patios and drives survive, though a caved-in spot still needs a pit. The price is on paper before excavation, Buildings & Inspections issues the plumbing permit, and the camera gets the final say once the new pipe is in.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Mount Lookout',
-        body: 'Most clay under these houses went in when the houses were new, so plan on a scope every couple of years, a look before buying here, and another whenever a backup repeats. Clay often serves 50 to 60 years and cast iron 50 to 75 years, and both spans ran out long ago on prewar laterals. A periodic cleanout scrubs away fat, soap film and grit.',
+        body: 'Most clay under these houses went in when the houses were new, so plan on a scope every couple of years, a look before buying here, and another whenever a backup repeats. Clay often serves 50 to 60 years and cast iron 50 to 75 years, and on prewar laterals both spans ran out long ago, which is why the camera earns its keep on these streets. A periodic cleanout between visits scrubs away fat, soap film and grit.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Sewer Repair',

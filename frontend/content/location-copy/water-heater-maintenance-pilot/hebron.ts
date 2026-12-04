@@ -8,7 +8,7 @@ export const hebron: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our house in Hebron still has the water heater it was built with. Is maintenance worth it?',
-      a: 'It comes down to the tank, not the calendar. We date it from the label, look at the base for rust and run the hot tap to check the color. Sound tank: the flush and anode check are money well spent. Tired tank: we’ll tell you to keep that money for a replacement.',
+      a: 'It can be, but it comes down to the tank rather than the calendar. We date it from the label, look at the base for rust and run the hot tap to check the color. If the tank is sound, the flush and anode check are money well spent. If it’s tired, we’ll tell you to keep that money toward a replacement.',
     },
     {
       q: 'Most houses on my street in Hebron have gas. Do you service gas water heaters?',
@@ -27,11 +27,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Hebron',
-        body: 'Gas heaters are common in Hebron, so we usually start at the burner, pilot, flue and gas fitting; an electric tank gets its two elements and thermostats metered. Then what has settled: minerals fallen out of the water onto the bottom, the burner has to heat through that pile, and rumbling and short showers follow. A drain clears it. The anode, a rod that corrodes so the steel tank won’t, is pulled and quoted if it’s used up. The relief valve is worked by hand, and we see where its outlet runs. Shutoff and supply connections come last. Fixes get a price; only your yes starts them.',
+        body: 'Gas heaters are common in Hebron, so we usually start at the burner, pilot, flue and gas fitting, while an electric tank gets its two elements and thermostats metered. Next comes what has settled in the tank. Minerals fall out of the water onto the bottom, the burner has to heat through that pile, and rumbling and short showers follow, so a drain clears it out. The anode, a rod that corrodes so the steel tank won’t, is pulled and quoted if it’s used up. The relief valve is worked by hand, and we see where its outlet runs, with the shutoff and supply connections checked last. Any fix gets a price, and only your yes starts it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spending on a visit makes sense in Hebron for a builder’s tank that still heats but has never been emptied, for a house you closed on without any service history, or for a rumble that only began this season. It makes no sense for a heater whose body is leaking; flushing can’t seal steel, so that one gets replaced. If rust shows in the hot water, or the tank has plainly reached its end, our advice is to save the money for its replacement. Between our visits, a handy homeowner can open the drain valve and fill a bucket. We recommend coming out yearly.',
+        body: 'Spending on a visit makes sense in Hebron for a builder’s tank that still heats but has never been emptied, for a house you closed on without any service history, or for a rumble that only began this season. It makes no sense for a heater whose body is leaking; flushing can’t seal steel, so that one gets replaced. If rust shows in the hot water, or the tank has plainly reached its end, our advice is to save the money for its replacement. For a healthy tank we recommend coming out yearly, and between our visits a handy homeowner can open the drain valve and fill a bucket.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Hebron',
@@ -40,7 +40,7 @@ export const hebron: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Hebron Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Subdivision houses from the 2000s, with the heater in a basement or garage, are most of our maintenance in Hebron. Each technician is licensed, insured, background-checked and drug-tested, and the flat price is yours to approve first.',
+      'Subdivision houses from the 2000s, with the heater in a basement or garage, are most of our maintenance in Hebron, and whoever comes out to yours is licensed, insured, background-checked and drug-tested. The flat price for the visit is yours to approve before any work starts.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in Hebron?',

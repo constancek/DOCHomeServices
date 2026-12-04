@@ -4,13 +4,13 @@ export const eastEnd: LocationServiceCopy = {
   localParagraph:
     'Getting a cut service back in the East End takes two things the utility looks for, our repair to the equipment you own and, most of the time, an inspector’s approval. More than half the houses date from before 1940, by Census figures, and old panels, meter sockets and grounding tend to fall behind today’s code, which hands the inspector a longer list. The condos built along Riverside Drive since the 1990s are more often knocked out by storms. You get a diagnosis, then a written flat price.',
   emergencyParagraph:
-    'Heat, cooling and the basement sump pump all hang on the service, and this close to the Ohio River the pump matters most. Don’t approach a meter box sagging off old brick. Phone 911 and Duke Energy Ohio about any fallen wire first. We’re out the same day on most calls, Saturday and Sunday too.',
+    'Heat, cooling and the basement sump pump all hang on the service, and this close to the Ohio River the pump matters most when the power goes. If a meter box is sagging off old brick, don’t approach it, and phone 911 and Duke Energy Ohio about any fallen wire first. We’re out the same day on most calls, Saturday and Sunday too.',
   commonIntro:
     'Along the river strip of the East End, from the old rowhouses to the newer condos, we keep finding the same four reasons behind a cut service:',
   localFaqs: [
     {
       q: 'Why won’t the utility turn my power back on after the basement flooded?',
-      a: 'Water ruins a panel or meter base for good, and neither can be re-energised once it has been submerged. The National Weather Service notes that basements flood across the East End when the Ohio River climbs high enough, which last happened in April 2025. We swap out the wet equipment and get the inspection booked.',
+      a: 'Water ruins a panel or meter base for good, and neither can be re-energized once it has been submerged, so the utility holds off until that equipment is replaced. The National Weather Service notes that basements flood across the East End when the Ohio River climbs high enough, which last happened in April 2025. We swap out the wet equipment and get the inspection booked so the reconnection can go ahead.',
     },
     {
       q: 'Does the landlord or the utility fix a burned meter box on a rental?',
@@ -33,11 +33,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in the East End',
-        body: 'Utilities red-tag a service when they find something they won’t energise, like a panel in bad shape, grounding that’s missing, live conductors left exposed or a meter box that sat in river water. Cleaning up what you can see won’t take it off. A licensed repair of the real cause, then an inspector’s pass, will. Whatever was left on the door, keep it for us, because the reason is usually written there. A meter that’s been pulled or locked is off limits. Ohio law treats meddling with metering equipment as a crime, and on a faulted service it would send current into gear already found unsafe.',
+        body: 'Utilities red-tag a service when they find something they won’t energize, like a panel in bad shape, grounding that’s missing, live conductors left exposed or a meter box that sat in river water. Cleaning up what you can see won’t take the tag off; a licensed repair of the real cause, followed by an inspector’s pass, will. Whatever was left on the door, keep it for us, because the reason is usually written there. Until then, a meter that’s been pulled or locked is off limits, since Ohio law treats meddling with metering equipment as a crime, and on a faulted service it would send current into gear already found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in the East End',
-        body: 'Empty houses come with their own risk. After a long sale or a gap between renters, we go slower before re-energising, since an old panel and its grounding can lag well behind code. Some houses clear with a short inspection, others leave with a new panel, and you’re told which before work begins. The labour, the permit and the inspection cost you the same either way, old setup or correctly sized modern service, so we price both.',
+        body: 'Empty houses come with their own risk. After a long sale or a gap between renters, we go slower before re-energizing, since an old panel and its grounding can lag well behind code. Some houses clear with a short inspection, others leave with a new panel, and you’re told which before work begins. The labor, the permit and the inspection cost you the same either way, old setup or correctly sized modern service, so we price both.',
       },
     ],
     whyTitle: 'Why Residents in the East End Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to put the meter back in myself?',
-        a: 'Neither safe nor legal. That meter and its lock are utility property, and under Ohio law messing with them is a criminal matter. On top of that, the fault that triggered the shutoff hasn’t gone anywhere, and current would run right back into it. We repair the cause and handle the reconnect.',
+        a: 'Neither safe nor legal. That meter and its lock are utility property, and under Ohio law messing with them is a criminal matter. The danger is just as real, because the fault that triggered the shutoff hasn’t gone anywhere, and current would run right back into it. We repair the cause and handle the reconnect.',
       },
     ],
   },

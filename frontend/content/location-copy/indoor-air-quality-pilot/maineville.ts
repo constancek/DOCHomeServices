@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'In Maineville, air quality mostly comes down to how tightly the house was built. By Census figures the median home dates to 2004, more than half went up in 2000 or later, and nearly nine in ten date from 1980 on. Houses like that let in little outside air, so the smell of dinner, a can of paint thinner or a hot shower stays put, and ventilation is often the fix. We test first, quote a flat price before work, and tell you if a filter change is enough.',
+    'In Maineville, air quality mostly comes down to how tightly the house was built. By Census figures the median home dates to 2004, more than half went up in 2000 or later, and nearly nine in ten date from 1980 on. Houses like that let in little outside air, so the smell of dinner, a can of paint thinner or a hot shower stays put, and ventilation is often the fix. Since the cause is so often the house itself, we test first, quote a flat price before work, and tell you if a filter change is enough.',
   commonIntro:
     'Newer houses around Maineville tend to signal bad air in these ways.',
   localFaqs: [
     {
       q: 'Our house in Maineville was built in the 2000s, so why does it feel stuffy?',
-      a: 'Houses from that building wave were sealed tighter than older ones. That’s good for heating and cooling but keeps stale air and moisture inside. Run the bath fan through showers and the range hood while cooking. If it still feels close, readings tell us whether a ventilation improvement is worth the money.',
+      a: 'Houses from that building wave were sealed tighter than older ones, which is good for heating and cooling but keeps stale air and moisture inside. You can help by running the bath fan through showers and the range hood while cooking, so that moisture leaves where it starts. If it still feels close after that, readings tell us whether a ventilation improvement is worth the money.',
     },
     {
       q: 'Do newer houses in Maineville need a humidifier in winter?',
-      a: 'Some do, some don’t. If readings show dry winter air and you’re living with static shocks, cracked skin or a scratchy throat, a humidifier on the HVAC system helps every room. If the house holds its moisture fine, skip it, and we’ll say so.',
+      a: 'Some do and some don’t, and the readings decide which. If they show dry winter air and you’re living with static shocks, cracked skin or a scratchy throat, a humidifier on the HVAC system helps every room at once. If the house holds its moisture fine, skip it, and we’ll say so.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a house built in the 2000s, equipment is worth buying for a child with asthma, a spouse with allergies, two dogs on the sofa, or rooms that smell of last night’s dinner even after airing out. Dust on the blinds within days and knuckles that split every January are fair reasons too, as is a musty basement in one of the village’s few older houses. It isn’t worth buying to fix a dirty filter; replace it and wait a week. A portable unit can handle one stuffy room. Mold from a leak needs the leak fixed first. Run exhaust fans longer and keep vents clear.',
+        body: 'In a house built in the 2000s, equipment is worth buying for a child with asthma, a spouse with allergies, two dogs on the sofa, or rooms that smell of last night’s dinner even after airing out. Dust on the blinds within days and knuckles that split every January are fair reasons too, as is a musty basement in one of the village’s few older houses. It isn’t worth buying to fix a dirty filter, so replace the filter and wait a week to see whether the air changes. Some problems call for something smaller or different: a portable unit can handle one stuffy room, and mold from a leak needs the leak fixed first. Meanwhile, run exhaust fans longer and keep vents clear.',
       },
       {
         title: 'Humidity and Filtration for Homes in Maineville',
-        body: 'Southern Warren County shares the Ohio Valley’s humid summers and dry, heated winters. A tight newer house traps the summer moisture, which is where a dehumidifier on the system helps, and a humidifier puts moisture back once the heat is running. A whole-home purifier or media filter cleans the air throughout the ductwork’s reach and eliminates lingering odors from cooking and pets.',
+        body: 'Southern Warren County shares the Ohio Valley’s humid summers and dry, heated winters, and a house here has to handle both. A tight newer house traps the summer moisture, which is where a dehumidifier on the system helps, and once the heat is running a humidifier puts moisture back. Alongside either one, a whole-home purifier or media filter cleans the air throughout the ductwork’s reach and eliminates lingering odors from cooking and pets.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Newer houses here often need fresh air more than filters, and our test shows which. Our technicians are licensed and insured, each one background-checked and drug-tested, and we’ve been family owned since 1993.',
+      'Newer houses here often need fresh air more than filters, and the test we run shows which one yours needs. The technicians doing that testing are licensed and insured, each one background-checked and drug-tested, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does indoor air quality work cost in Maineville?',

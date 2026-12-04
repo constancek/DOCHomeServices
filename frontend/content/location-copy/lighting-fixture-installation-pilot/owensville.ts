@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Retiring frosted-glass domes from the Nixon and Carter years in favour of LED fixtures is most of what we do in Owensville, and the box plus the cable behind each dome steer the job. Census figures put the village’s middle home at 1974, with about half built during the 1960s and 1970s. Ranches and apartments of that age usually got one overhead light per room and murky hallways, but workable boxes. Most households rent. We open each box, test it, and confirm a set price first.',
+    'Retiring frosted-glass domes from the Nixon and Carter years in favor of LED fixtures is most of what we do in Owensville, and the box plus the cable behind each dome steer the job. Census figures put the village’s middle home at 1974, with about half built during the 1960s and 1970s. Ranches and apartments of that age usually got one overhead light per room and murky hallways, but workable boxes. Most households rent, and whoever books the work, we open each box, test it, and confirm a set price first.',
   commonIntro:
     'Around Broadway and Main Street in Owensville, these four lighting jobs come up time after time.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const owensville: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Owensville, can I get the old fixtures swapped?',
-      a: 'Ask the owner first. When they say yes, they or their manager set up our visit, and a dead bulb remains yours to change. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they furnish in good and safe working order. Mounting lights is our trade; the rental agreement isn’t.',
+      a: 'Ask the owner first, because Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they furnish in good and safe working order, so changing them is the owner’s call. When they say yes, they or their manager set up our visit, while a dead bulb remains yours to change. Mounting lights is our trade; the rental agreement isn’t.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Owensville',
-        body: 'Fixtures from the bell-bottom era still hang in many houses and apartments in Owensville, and nothing updates a room quicker than replacing them. After the old one drops, we check the box and its fastening, how the splices are holding, and the ground. Anything short of code is brought up to it, then the new fixture is mounted square, connected and proven at the wall switch. If a light dies before we come, try a fresh bulb, toggle the switch, look at the breaker, and pair LED bulbs with a dimmer designed for them.',
+        body: 'Fixtures from the bell-bottom era still hang in many houses and apartments in Owensville, and nothing updates a room quicker than replacing them. If a light dies before we come, try a fresh bulb, toggle the switch, look at the breaker, and pair LED bulbs with a dimmer designed for them. On the day of the swap, once the old fixture drops, we check the box and its fastening, how the splices are holding, and the ground. Anything short of code is brought up to it, then the new fixture is mounted square, connected and proven at the wall switch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Owensville',
@@ -48,7 +48,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'Can a whole house of fixtures be changed in a day?',
-        a: 'Usually most installs finish within one visit, depending on how many fixtures and connections are on the list. A straight swap on a sturdy box goes quickest, and a new location needing cable plus a switch adds time.',
+        a: 'Usually. Most installs finish within one visit, depending on how many fixtures and connections are on the list. A straight swap on a sturdy box goes quickest, while a new location needing cable plus a switch adds time to the day.',
       },
       {
         q: 'Do LED light fixtures beat my old 1970s fixtures?',

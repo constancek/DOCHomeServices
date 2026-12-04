@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'For Arlington Heights, the classic complaint is a trickle from every faucet in a house older than the interstate wrapped around it. The typical home dates to 1938 or before, nearly two of every three predate 1940, and slightly more households rent than own. Houses that old carry tired toilet innards, leaky two-handle faucets and supply lines furred up inside. Owners, landlords and renters each have a role here. First we identify what broke, then you sign off on a set price.',
+    'For Arlington Heights, the classic complaint is a trickle from every faucet in a house older than the interstate wrapped around it. The typical home dates to 1938 or before, nearly two of every three predate 1940, and slightly more households rent than own. Houses that old carry tired toilet innards, leaky two-handle faucets and supply lines furred up inside, and with so many rentals, owners, landlords and renters each have a role in getting them fixed. Whoever calls, we first identify what broke, then you sign off on a set price.',
   emergencyParagraph:
-    'A snapped supply tube or an overflowing toilet soaks the old plaster below, and every hour adds to the bill. Turn the main off and give elderly relatives a steady hand over wet boards. During a deep cold snap, lines in outside walls may freeze. Most calls get a plumber that day, weekends too.',
+    'A snapped supply tube or an overflowing toilet soaks the old plaster below, and every hour adds to the bill, so turn the main off first and give elderly relatives a steady hand over wet boards. Cold weather brings its own version of this, since lines in outside walls may freeze during a deep cold snap. Most calls get a plumber that day, weekends too.',
   commonIntro:
     'Pre-war houses and small rentals fill this tiny village between the I-75 lanes, and these are the warnings that bring us to Arlington Heights.',
   localFaqs: [
     {
       q: 'Who handles weak water pressure in a rented house in Arlington Heights?',
-      a: 'Whoever owns it. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they provide in good and safe working order. Put the pressure complaint in writing. Lease disputes aren’t ours; once the owner calls, we test whether one fixture or the incoming line is at fault.',
+      a: 'Whoever owns it. ORC 5321.04 (A)(4) requires Ohio landlords to keep the plumbing fixtures they provide in good and safe working order, so put the pressure complaint to the owner in writing. Lease disputes aren’t ours to settle, but once the owner calls, we test whether one fixture or the incoming line is at fault.',
     },
     {
       q: 'What causes the pipes to bang inside an old house in Arlington Heights?',
-      a: 'A loud bang as a tap closes usually means water stopping short in a line that’s loose on its hangers, or a worn valve slamming shut. Straps in houses this old often rust away. We find the spot, strap the line or rebuild the valve, then run it again.',
+      a: 'A loud bang as a tap closes usually means water stopping short in a line that’s loose on its hangers, or a worn valve slamming shut. In houses this old the straps holding the pipes often rust away, which leaves the line free to jump each time the flow stops. We find the spot, strap the line or rebuild the valve, then run the water again to make sure the bang is gone.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Arlington Heights',
-        body: 'A sluggish kitchen faucet may simply need its aerator rinsed. When the entire house runs sluggish, the feed line is the likelier suspect, and fresh faucets change nothing. A bathroom sink that plugs month after month could be its trap or a deeper block. We test until we know which, even out pressure between the floors and offer periodic checkups, so the repair holds.',
+        body: 'A sluggish kitchen faucet may simply need its aerator rinsed. When the entire house runs sluggish, though, the feed line is the likelier suspect, and fresh faucets change nothing. A bathroom sink that plugs month after month could be its trap or a deeper block. Rather than guess, we test until we know which, even out pressure between the floors and offer periodic checkups, so the repair holds.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'How do you set prices for plumbing work in Arlington Heights?',
-        a: 'Cause first, then one set figure based on the house and the job, approved by you or the landlord beforehand. Should plaster need opening to reach a leak, that’s already counted in the number you see.',
+        a: 'We find the cause first, then set one figure based on the house and the job, and you or the landlord approve it beforehand. Should plaster need opening to reach a leak, that’s already counted in the number you see, so it doesn’t turn up later as an extra.',
       },
       {
         q: 'Can you fix an old toilet in Arlington Heights?',

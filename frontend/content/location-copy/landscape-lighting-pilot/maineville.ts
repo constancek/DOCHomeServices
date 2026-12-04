@@ -35,7 +35,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Maineville',
-        body: 'Wide subdivision lots in Maineville can mean long cable, and length plus fixture count is the price. These homes suit a 12-volt transformer, which we buy with room for the lights you add once the trees grow, plug into a GFCI outlet and mount where drifting snow can’t reach. Wire is burial-rated and sized for each run, and every joint is sealed. Line-voltage is licensed work, and we’ll compare both.',
+        body: 'Wide subdivision lots in Maineville can mean long cable, and length plus fixture count is the price. These homes suit a 12-volt transformer, which we buy with room for the lights you add once the trees grow, plug into a GFCI outlet and mount where drifting snow can’t reach. Wire is burial-rated and sized for each run, and every joint is sealed. Line-voltage lighting is the other route; it is licensed work, and we’ll price both so you can compare.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Landscape Lighting',

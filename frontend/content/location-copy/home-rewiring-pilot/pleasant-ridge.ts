@@ -31,7 +31,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Pleasant Ridge',
-        body: 'How far the job goes depends on test readings and what we see in the boxes, more than on the age of the house. A partial job could mean replacing some worn-out runs, rewiring one bedroom, giving the kitchen its own lines, or putting grounded receptacles where two-slot ones sit today. Should first-generation cable or knob-and-tube show up in nearly every wall, a full rewire is quoted as a second option, with modern breakers, evened-out circuits and a bigger panel if the present one has no room. Push the reset on any GFCI in a bath, kitchen, garage or porch outlet before booking, since one can silence several others.',
+        body: 'How far the job goes depends on test readings and what we see in the boxes, more than on the age of the house. A partial job could mean replacing some worn-out runs, rewiring one bedroom, giving the kitchen its own lines, or putting grounded receptacles where two-slot ones sit today. Should first-generation cable or knob-and-tube show up in nearly every wall, a full rewire is quoted as a second option, with modern breakers, evened-out circuits and a bigger panel if the present one has no room. Before booking, push the reset on any GFCI in a bath, kitchen, garage or porch outlet, since one can silence several others and make a sound circuit look dead.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Pleasant Ridge',

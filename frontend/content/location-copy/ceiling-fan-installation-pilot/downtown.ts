@@ -31,7 +31,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Downtown Cincinnati',
-        body: 'Some fixes need no visit. Snug a loose blade screw, then slide the balancing clip around the blades until the shake settles. A new battery revives most remotes, and a fan that won’t start may only have its chain parked on off. The reversing slider is yours for winter. Everything else goes through a licensed electrician and the building, including a box meant for a light, any new cable or switch, a tall loft ceiling, and a motor that hums, runs warm or makes the lights waver. Tenants report those to management. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Some fixes need no visit. Snug a loose blade screw, then slide the balancing clip around the blades until the shake settles. A new battery revives most remotes, a fan that won’t start may only have its chain parked on off, and the reversing slider is yours to flip for winter. Everything else goes through a licensed electrician and the building, including a box meant for a light, any new cable or switch, a tall loft ceiling, and a motor that hums, runs warm or makes the lights waver, and tenants report those to management. When that work comes up, we also do Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Downtown Cincinnati',
@@ -44,7 +44,7 @@ export const downtown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is ceiling fan installation priced in Downtown Cincinnati?',
-        a: 'Each fan gets one flat price once we’ve opened the box. Whether that box can hold a fan, how tall the loft ceiling is, any new cable or switch, and an outdoor-rated balcony fan all change it. Building owners can have a floor of units priced together, and qualifying homeowners can use financing.',
+        a: 'Each fan gets one flat price, set once we’ve opened the ceiling box and seen what’s behind it. Whether that box can hold a fan, how tall the loft ceiling is, any new cable or switch, and whether a balcony needs an outdoor-rated fan all change the figure. Building owners can have a floor of units priced together, and qualifying homeowners can use financing.',
       },
       {
         q: 'Can a fan hang safely from a tall loft ceiling?',

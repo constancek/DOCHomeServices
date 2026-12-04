@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Around Groesbeck, outdoor lighting usually means finally lighting the backyard. Census figures put the median house at 1970, so the typical house off West Galbraith Road has a stoop light, a driveway and a concrete patio someone poured years later with no fixture anywhere near it. A third of homes are rented, many in managed apartment complexes where the office handles shared grounds. We look at the patio, test the nearest circuit and price the work before any trench or drill hole.',
+    'Around Groesbeck, outdoor lighting usually means finally lighting the backyard. Census figures put the median house at 1970, so the typical house off West Galbraith Road has a stoop light, a driveway and a concrete patio someone poured years later with no fixture anywhere near it. Not every request comes from a homeowner, though, since a third of homes are rented, many in managed apartment complexes where the office handles shared grounds. Wherever the light is going, we look at the patio, test the nearest circuit and price the work before any trench or drill hole.',
   commonIntro:
     'In Groesbeck, houses from the 1950s through the 1970s send us the same four complaints, mostly about the back of the lot.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Groesbeck',
-        body: 'Houses here take two families of light. Fixtures fastened to the house, at the stoop, the sliding door and the garage, run on household current, and a motion head can watch the driveway. Lights placed in the yard, along the walk, up a tree trunk or tucked under deck rails, run at low voltage from a 12-volt transformer. Any of them that face weather need a wet-location rating, or water works in and kills them in a season or two. We install LED, which is cheap to run. When an existing light quits, check the bulb, switch, breaker, GFCI reset and photocell first.',
+        body: 'Houses here take two families of light. Fixtures fastened to the house, at the stoop, the sliding door and the garage, run on household current, and a motion head can watch the driveway. Lights placed in the yard, along the walk, up a tree trunk or tucked under deck rails, run at low voltage from a 12-volt transformer. Any of them that face weather need a wet-location rating, or water works in and kills them in a season or two. We install LED, which is cheap to run. If one of your existing lights quits, check the bulb, switch, breaker, GFCI reset and photocell before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Groesbeck',

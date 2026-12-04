@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cuf: LocationServiceCopy = {
   localParagraph:
-    'Most AC replacements in CUF are signed off by a landlord, since Census figures show 84.5% of households rent. Clifton Heights and Fairview hold the oldest stock, and 42.3% of the neighborhood’s housing predates 1940, which means cooling was retrofitted through closets and chases into houses never planned for it. Condensers perch on steep, skinny side yards. A few buildings never got ductwork, so the options are new runs or ductless heads. If a part swap will carry a unit through August, the owner hears that before any system quote.',
+    'Most AC replacements in CUF are signed off by a landlord, since Census figures show 84.5% of households rent. Clifton Heights and Fairview hold the oldest stock, and 42.3% of the neighborhood’s housing predates 1940, which means cooling was retrofitted through closets and chases into houses never planned for it. The outdoor side is just as tight, with condensers perched on steep, skinny side yards. A few buildings never got ductwork, so the options there are new runs or ductless heads. If a part swap will carry a unit through August, the owner hears that before any system quote.',
   emergencyParagraph:
-    'Third-floor flats and packed student houses heat up fast once cooling quits, and older tenants, infants and anyone with asthma suffer first. July’s normal high is 86F, per the National Weather Service. Water dripping from an attic unit means switching it off. Most calls, weekends too, get a replacement that day if the size is stocked, or a clear plan.',
+    'Third-floor flats and packed student houses heat up fast once cooling quits, with July’s normal high at 86F per the National Weather Service, and older tenants, infants and anyone with asthma suffer first. If water is dripping from an attic unit, switch it off so the ceiling below stays dry. Most calls, weekends too, get a replacement that day if the size is stocked, or a clear plan if it isn’t.',
   commonIntro:
     'In CUF, split-up houses and big apartment blocks usually signal they need a new system this way:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in CUF, and When a Repair Will Do',
-        body: 'Look at the unit, not the age of the brick around it. Should a reasonably new system lose just one piece, maybe a bulging capacitor, a seized condenser fan, a burned contactor or a slow leak at a flare nut, repairing it is the honest answer. Compressor failure, a coil leaking across several circuits, the same breakdown every summer, or discontinued parts push toward replacement. Bedrooms that stay stuffy after each fix add weight. Landlords who would sooner swap equipment in April than field tenant texts in July make a fair choice. Both prices go to the owner.',
+        body: 'Look at the unit, not the age of the brick around it. Should a reasonably new system lose just one piece, maybe a bulging capacitor, a seized condenser fan, a burned contactor or a slow leak at a flare nut, repairing it is the honest answer. The balance tips toward replacement with compressor failure, a coil leaking across several circuits, the same breakdown every summer, or discontinued parts, and bedrooms that stay stuffy after each fix add weight to that side. Timing counts for landlords as well: those who would sooner swap equipment in April than field tenant texts in July make a fair choice. Either way, both prices go to the owner.',
       },
       {
         title: 'Choosing the Right New AC in CUF',
-        body: 'Sizing follows the rooms, not the sticker on the outgoing unit. We calculate the heat each floor or apartment gains on a summer afternoon, since an oversized machine cycles in short bursts, leaves some rooms cold and others muggy, and barely dries the air. Retrofit ducts in converted houses often leak or run undersized, so we measure them, and where they simply can’t carry the airflow, ductless heads make more sense. Hillside pads get leveled and given breathing room. Older wiring sometimes needs a fresh circuit. Old refrigerant is recovered before the condenser leaves.',
+        body: 'Sizing follows the rooms, not the sticker on the outgoing unit. We calculate the heat each floor or apartment gains on a summer afternoon, since an oversized machine cycles in short bursts, leaves some rooms cold and others muggy, and barely dries the air. Retrofit ducts in converted houses often leak or run undersized, so we measure them, and where they simply can’t carry the airflow, ductless heads make more sense. Outside, hillside pads get leveled and the condenser gets breathing room, and inside, older wiring sometimes needs a fresh circuit to feed the new system. Before the old condenser leaves, its refrigerant is recovered.',
       },
       {
         title: 'Financing a New AC in CUF',
-        body: 'Owners replacing cooling across several rentals in CUF can finance the project rather than pay in one lump, and owner-occupants can too. Approval brings an instant credit decision, and settling the balance early never costs a penalty. You approve a flat figure before any work begins, so tenants aren’t stuck sweating while funds come together. Where most households rent, that keeps units livable.',
+        body: 'Owners replacing cooling across several rentals in CUF can finance the project rather than pay in one lump, and owner-occupants can too. Approval brings an instant credit decision, and settling the balance early never costs a penalty. Since you approve a flat figure before any work begins, the job doesn’t wait on savings and tenants aren’t stuck sweating while funds come together. In a neighborhood where most households rent, that keeps units livable.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for AC Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const delhiHills: LocationServiceCopy = {
   localParagraph:
-    'Delhi Hills is almost entirely owner-occupied detached houses, and 48.0% went up between 1960 and 1979, by Census figures. Homes from those years were mostly built with ducts for forced air, so the tune-up is about the equipment, not old ductwork. Electricity heats about as many homes here as gas does, and some of those run a heat pump that works winter and summer. On a sloped lot we also check the condenser pad is level. We price the visit first and tell you when nothing needs doing.',
+    'Delhi Hills is almost entirely owner-occupied detached houses, and 48.0% went up between 1960 and 1979, by Census figures. Homes from those years were mostly built with ducts for forced air, so the tune-up is about the equipment, not old ductwork. That equipment varies, because electricity heats about as many homes here as gas does, and some of those run a heat pump that works winter and summer. The ground plays a part too: on a sloped lot we also check the condenser pad is level. We price the visit first and tell you when nothing needs doing.',
   commonIntro:
     'These are the usual reasons homeowners book a spring tune-up in Delhi Hills.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Delhi Hills',
-        body: 'Gas and electricity split the heating here almost evenly, by Census figures. Baseboard and electric furnaces sit inside that electric number, so it can’t be read as a heat pump count, but enough houses have one that our technicians come ready for both. Heat pumps are booked twice, in spring and again in fall, when the reversing valve and defrost board are tested. Straight air conditioning beside a gas furnace gets spring alone.',
+        body: 'Gas and electricity split the heating here almost evenly, by Census figures. Baseboard and electric furnaces sit inside that electric number, so it can’t be read as a heat pump count, but enough houses have one that our technicians come ready for both. Heat pumps are booked twice, in spring and again in fall, when the reversing valve and defrost board are tested, while straight air conditioning beside a gas furnace gets spring alone.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Book AC Maintenance With Us',

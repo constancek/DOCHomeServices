@@ -27,24 +27,24 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Cold Spring',
-        body: 'Builders in the 1990s and 2000s often hung one flush-mount per room, so islands, reading chairs and upstairs halls end up in half-light. Our planning starts from your routine. Light belongs on the prep counter, the sink, the couch and the hall runner. Spread cans too thin and dark rings form between them; pack them in and the space looks washed out and glary. From there we suggest a fixture count, choose a housing for trusses or a vault, then run wire, mount and test each light. For flicker on a fixture already in place, a new bulb or an LED-rated dimmer often fixes it.',
+        body: 'Builders in the 1990s and 2000s often hung one flush-mount per room, so islands, reading chairs and upstairs halls end up in half-light. Our planning starts from your routine, which puts light on the prep counter, the sink, the couch and the hall runner. Spread cans too thin and dark rings form between them; pack them in and the space looks washed out and glary. From there we suggest a fixture count, choose a housing for trusses or a vault, then run wire, mount and test each light. If the problem is flicker on a fixture already in place, a new bulb or an LED-rated dimmer often fixes it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Cold Spring',
-        body: 'Over the top floor, newer houses usually have trusses buried in blown insulation, so every can there must be rated for insulation contact and gasketed so attic air stays out. Townhouse ceilings between units can be fire-rated, and we design around keeping that barrier intact. New downlights frequently need a fresh circuit, or at least a load check on the old one, and we keep the builder’s existing wiring protected along the way. A lower level with open joists goes quickest. We pull the permit where one is needed.',
+        body: 'Over the top floor, newer houses usually have trusses buried in blown insulation, so every can there must be rated for insulation contact and gasketed so attic air stays out. Townhouse ceilings between units can be fire-rated, and we design around keeping that barrier intact. New downlights frequently need a fresh circuit, or at least a load check on the old one, and we keep the builder’s existing wiring protected along the way. Of all the ceilings in these houses, a lower level with open joists goes quickest, since the cable runs in plain view. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Cold Spring',
-        body: 'In a big open kitchen in Cold Spring, LED cans spread even light from the island to the pantry door. A finished walkout gets slim LED wafers that keep the ceiling tidy. Bathrooms take a wet-location trim over the shower. Adjustable trims can pick out cabinets or a stone mantel. LEDs use less electricity than old bulbs and rarely need replacing, a relief on a vaulted ceiling.',
+        body: 'In a big open kitchen in Cold Spring, LED cans spread even light from the island to the pantry door, and a finished walkout gets slim LED wafers that keep the ceiling tidy. Bathrooms take a wet-location trim over the shower, while adjustable trims can pick out cabinets or a stone mantel. In every one of those rooms, LEDs use less electricity than old bulbs and rarely need replacing, a relief on a vaulted ceiling where any bulb change means a long ladder.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Recessed Lighting',
     whyParagraph:
-      'Our licensed electricians check the truss space, any fire-rated ceiling and the circuit before any cutting. Every can gets spaced for even light, wired to code and set at one flat price you approve.',
+      'Our licensed electricians check the truss space, any fire-rated ceiling and the circuit before any cutting, so the layout works with what’s overhead. Every can then gets spaced for even light and wired to code, at one flat price you approve.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for recessed lighting in Cold Spring?',
-        a: 'A single flat rate, given after we map out the layout with you. It depends on the number of cans, how easily we can get above the ceiling and how much new circuit wiring is involved. An unfinished lower level costs less than finished drywall. Financing is offered to qualifying homeowners.',
+        a: 'You get a single flat rate, given after we map out the layout with you. That number depends on the number of cans, how easily we can get above the ceiling and how much new circuit wiring is involved, so an unfinished lower level costs less than working through finished drywall. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Are recessed lights allowed above a shower in a newer bathroom in Cold Spring?',

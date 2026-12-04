@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Close to three of every four houses in South Fairmount were put up in 1939 or before, according to Census figures. Some may still have screw-in fuses. Others got a modest breaker box decades back that now feeds central air, a dryer and a crowded kitchen. Six households in ten rent. We open the panel, test each breaker, trace the feed and look at the meter base, then name a fixed price, or a cheaper repair if that’s all it takes.',
+    'Close to three of every four houses in South Fairmount were put up in 1939 or before, according to Census figures. Some may still have screw-in fuses, while others got a modest breaker box decades back that now feeds central air, a dryer and a crowded kitchen. Six households in ten rent, so many of these panels belong to landlords. Whoever owns it, we open the panel, test each breaker, trace the feed and look at the meter base, then name a fixed price, or a cheaper repair if that’s all it takes.',
   emergencyParagraph:
-    'If the basement panel smells scorched, hums, feels hot or shows black marks, or a breaker clicks off the instant you push it back, phone us. Water dripping onto it means stay away. Only throw that breaker if you’re dry and nothing’s hot. With smoke or flame, everyone leaves and dials 911. Most visits happen same day, weekends too.',
+    'If the basement panel smells scorched, hums, feels hot or shows black marks, or a breaker clicks off the instant you push it back, phone us. If water is dripping onto it, stay away, and only throw that breaker if you’re dry and nothing’s hot. With smoke or flame, everyone leaves and dials 911. Most visits happen same day, weekends too.',
   commonIntro:
     'Behind the doors of the older houses and big apartment blocks in South Fairmount, panel trouble tends to show up like this:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in South Fairmount',
-        body: 'In South Fairmount, old wiring plans gave a whole floor to one or two circuits. A replacement panel spreads that load out. Central air, a range, a dryer and those bedroom window units each get a breaker of their own, so one doesn’t starve the others. Fuses disappear for good, which ends the late-night hunt with a flashlight for the right size. Each breaker is marked by room. For a two-family owner, the units’ circuits stay separate and clearly named. When it’s time to sell, an inspector working for the buyer will pull the cover, and a fresh panel leaves nothing to argue over.',
+        body: 'In South Fairmount, old wiring plans gave a whole floor to one or two circuits, and a replacement panel spreads that load out. Central air, a range, a dryer and those bedroom window units each get a breaker of their own, so one doesn’t starve the others. Fuses disappear for good, which ends the late-night hunt with a flashlight for the right size, and each breaker is marked by room. For a two-family owner, the units’ circuits stay separate and clearly named. That labeling pays off again when it’s time to sell, because an inspector working for the buyer will pull the cover, and a fresh panel leaves nothing to argue over.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in South Fairmount',
-        body: 'In South Fairmount, the test decides it. If our test shows one breaker that won’t hold, a lug gone loose with heat, or a lone circuit with a short, we fix just that. Screw-in fuses, a box with every slot spoken for, char marks across the bus, or a make whose breakers are no longer sold are different, and there we quote a new panel beside the repair price. You pick. Two free checks come first. Push any tripped breaker to off, then back on, and press reset on GFCI outlets by sinks, in the basement and outdoors, because one can silence a string of others.',
+        body: 'In South Fairmount, the test decides it, though two free checks come first. Push any tripped breaker to off, then back on, and press reset on GFCI outlets by sinks, in the basement and outdoors, because one can silence a string of others. If our test then shows one breaker that won’t hold, a lug gone loose with heat, or a lone circuit with a short, we fix just that. Screw-in fuses, a box with every slot spoken for, char marks across the bus, or a make whose breakers are no longer sold are different, and there we quote a new panel beside the repair price. You pick.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in South Fairmount',
@@ -54,7 +54,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to swap out a panel myself in South Fairmount?',
-        a: 'It isn’t. The incoming conductors stay energized at high voltage until the utility cuts the service, and the work needs a permit plus a passed inspection, so it belongs with a licensed electrician. Owners can reset breakers and GFCI outlets. Taking off the dead front cover is where that ends.',
+        a: 'It isn’t. The incoming conductors stay energized at high voltage until the utility cuts the service, and the work needs a permit plus a passed inspection, so it belongs with a licensed electrician. What owners can safely do is reset breakers and GFCI outlets, and that is where it stops, because taking off the dead front cover is already past the line.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'Bridgetown, out along Harrison Avenue in Green Township, is mostly single houses lived in by their owners. Census figures put the median at 1962, and the biggest building years came after the war, when a kitchen got two counter receptacles and the basement got one bare bulb. Finished rec rooms came later and borrowed power from whatever circuit was close. We meter the receptacle, its circuit and the panel, tell you when a GFCI reset solves it, and settle a price first.',
   emergencyParagraph:
-    'A receptacle that smells like burnt plastic, a switch plate that’s hot or bit someone, or a plug fused to the face shouldn’t wait. Cut that circuit only from dry footing, well clear of anything hot. If smoke appears, everyone leaves and someone calls 911. In Bridgetown, most of these get a same-day visit, weekends included.',
+    'A receptacle that smells like burnt plastic, a switch plate that’s hot or bit someone, or a plug fused to the face shouldn’t wait. Until we get there, cut that circuit at the panel, but only from dry footing and well clear of anything hot. If smoke appears, everyone leaves and someone calls 911. In Bridgetown, most of these get a same-day visit, weekends included.',
   commonIntro: 'Across the postwar streets of Bridgetown, these four outlet and switch problems come up most.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Bridgetown',
-        body: 'The idea behind a GFCI is simple. It keeps track of current going out and current coming back, and when the two stop matching, it switches off right away, because the missing current may be passing through a person. It can’t sense water. Water is just the usual reason current strays. Code wants GFCIs outdoors and in kitchens, garages, bathrooms and basements, which, for a house in Bridgetown, means the basement laundry, the attached garage, the back patio and kitchens nobody has touched since the 1960s. A USB outlet on the counter or beside a bed is a small upgrade while we’re there.',
+        body: 'The idea behind a GFCI is simple. It keeps track of current going out and current coming back, and when the two stop matching, it switches off right away, because the missing current may be passing through a person. It can’t actually sense water; water is just the usual reason current strays. Code wants GFCIs outdoors and in kitchens, garages, bathrooms and basements, which, for a house in Bridgetown, means the basement laundry, the attached garage, the back patio and kitchens nobody has touched since the 1960s. A USB outlet on the counter or beside a bed is a small upgrade while we’re there.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Bridgetown',

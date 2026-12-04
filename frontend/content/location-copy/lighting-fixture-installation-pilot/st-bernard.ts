@@ -12,7 +12,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in St. Bernard get a broken light fixture fixed?',
-      a: 'Let the owner know, since approval and scheduling sit with them. In Ohio, a landlord’s duty under ORC 5321.04(A)(4) covers keeping furnished electrical fixtures sound and usable. Rent and lease terms stay between you and the owner, and our part is the light itself. Putting in a fresh bulb is always fine.',
+      a: 'Let the owner know, since approval and scheduling sit with them. In Ohio, a landlord’s duty under ORC 5321.04(A)(4) covers keeping furnished electrical fixtures sound and usable. Rent and lease terms stay between you and the owner, and our part is the light itself. Before you report it, putting in a fresh bulb is always fine, and it rules out the simplest cause.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in St. Bernard',
-        body: 'Plenty of what we unhook in St. Bernard still works and simply looks its age, and fresh glass overhead changes a room quicker than a gallon of paint. For a dark fixture, borrow a bulb from a working lamp, click the switch twice and glance over the panel. Older dimmers often misbehave with LED bulbs, so check yours is the right kind. Once the canopy is lowered, we study the box, splices and ground, correcting whatever misses code. Then the new fixture is pulled snug to the ceiling, connected and switched on to prove it.',
+        body: 'Plenty of what we unhook in St. Bernard still works and simply looks its age, and fresh glass overhead changes a room quicker than a gallon of paint. If a fixture has gone dark, borrow a bulb from a working lamp, click the switch twice and glance over the panel before calling, and since older dimmers often misbehave with LED bulbs, check yours is the right kind. Once we lower the canopy, we study the box, splices and ground, correcting whatever misses code. Then the new fixture is pulled snug to the ceiling, connected and switched on to prove it.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in St. Bernard',
@@ -35,7 +35,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in St. Bernard',
-        body: 'LED bulbs now come standard in fixtures, giving flicker-free light, a lighter load on the meter, cooler glass and far fewer trips up the ladder. Kitchens in St. Bernard tend to be compact, where one good overhead fixture and a second light over the sink cover the counter. A dining light ought to fall across the table, and front rooms feel warmer when a sconce joins the ceiling light.',
+        body: 'LED bulbs now come standard in fixtures, giving flicker-free light, a lighter load on the meter, cooler glass and far fewer trips up the ladder. What changes from room to room is placement. Kitchens in St. Bernard tend to be compact, so one good overhead fixture and a second light over the sink cover the counter. A dining light ought to fall across the table, and front rooms feel warmer when a sconce joins the ceiling light.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Light Fixtures',
@@ -48,11 +48,11 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'How long does a light fixture installation take in St. Bernard?',
-        a: 'Usually a single visit. The count of fixtures and connections decides the pace. Swapping a light on a solid box is quick work, while a plaster ceiling needing a new rated box or a ground run takes longer to do properly.',
+        a: 'Usually a single visit, and the count of fixtures and connections decides the pace. Swapping a light on a solid box is quick work, while a plaster ceiling needing a new rated box or a ground run takes longer to do properly.',
       },
       {
         q: 'Should I switch to LED light fixtures?',
-        a: 'Generally yes. LED-ready fixtures shine clearly, draw modest current, keep cool and rarely want relamping, a real help for owners of a double climbing ladders on two floors. Upgrading old fixtures ranks among the easiest efficiency gains a house can get.',
+        a: 'Generally yes. LED-ready fixtures shine clearly, draw modest current, keep cool and rarely want relamping, which is a real help for owners of a double who would otherwise be climbing ladders on two floors. Upgrading old fixtures ranks among the easiest efficiency gains a house can get.',
       },
     ],
   },

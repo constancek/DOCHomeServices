@@ -8,7 +8,7 @@ export const greenhills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'In a row of townhomes in Greenhills, can you light just my unit?',
-      a: 'Yes. We keep the lights to your share of the roof edge, windows and door, and stop cleanly at the line between units so the row still looks tidy. If your townhome belongs to an association, get its approval first. We clip on rather than drill wherever a clip will hold.',
+      a: 'Yes. We keep the lights to your share of the roof edge, windows and door, and stop cleanly at the line between units so the row still looks tidy. On a shared row we also clip on rather than drill wherever a clip will hold, which keeps holes out of the siding and trim. If your townhome belongs to an association, get its approval before we hang anything.',
     },
     {
       q: 'Will you wrap the old shade trees that stand in front of my house in Greenhills?',
@@ -31,16 +31,16 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Greenhills',
-        body: 'Ladder work on a cold morning is ours to do, which leaves your household indoors with the coffee. We begin on the sidewalk, looking at the house with you and settling on a look. A drawn plan follows, and the install happens once you have okayed that plan and its cost. A single day covers most homes. Every hanger is fixed to last through ice storms and gusty nights. Frost on the shingles marks the end of safe climbing, and the first freeze usually lands close to October 25, so claim a date early. November goes quickly.',
+        body: 'Ladder work on a cold morning is ours to do, which leaves your household indoors with the coffee. We begin on the sidewalk, looking at the house with you and settling on a look. A drawn plan follows, and the install happens once you have okayed that plan and its cost. A single day covers most homes, and every hanger is fixed to last through ice storms and gusty nights. Timing is the catch. Frost on the shingles marks the end of safe climbing, and the first freeze usually lands close to October 25, so claim a date early, because November goes quickly.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Greenhills',
-        body: 'A townhome may have a single weatherproof outlet by the door, and a full front can strain it, so we route part of the display to a second circuit where one exists and guard each outdoor run with a GFCI. Splices and plugs carry a weather rating. Unplug any strand with a cracked socket, then mention it to us. We tend the display through the season, and the takedown date is fixed while you book.',
+        body: 'A townhome may have a single weatherproof outlet by the door, and a full front can strain it, so we route part of the display to a second circuit where one exists and guard each outdoor run with a GFCI. Every splice and plug we use carries a weather rating, since those joints sit out in rain and snow all season. If you spot a strand with a cracked socket, unplug it and mention it to us, because we tend the display through the season. The takedown date is fixed while you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Holiday Lighting',
     whyParagraph:
-      'Each display is sized to your townhome or house by licensed, insured crews who fasten commercial-grade lights securely and work the circuits out so breakers hold. A flat price is approved first, with January removal booked at the same time.',
+      'Each display is sized to your townhome or house by licensed, insured crews who fasten commercial-grade lights securely and work out the circuits so breakers hold through the season. You approve a flat price before anything goes up, and January removal is booked at the same time.',
     sharedFaqs: [
       {
         q: 'How much do holiday lights cost for a home in Greenhills?',

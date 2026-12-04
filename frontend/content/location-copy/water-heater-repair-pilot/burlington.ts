@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington water heaters mostly sit in houses built since the 1980s, so the usual repair is a failed part on a tank that is otherwise fine, or a builder tank that has worn through. Census figures put the median home at 1998, and about a quarter of homes here are rented, many in apartment complexes where the tank sits in a closet. Owners, renters and landlords all call us. We work out what broke and give a flat price before anything is taken apart.',
+    'Water heaters in Burlington mostly sit in houses built since the 1980s, so the usual repair is a failed part on a tank that is otherwise fine, or a builder tank that has worn through. Census figures put the median home at 1998, and about a quarter of homes here are rented, many in apartment complexes where the tank sits in a closet, so our calls come from owners, renters and landlords alike. Whoever calls, we work out what broke and give a flat price before anything is taken apart.',
   emergencyParagraph:
     'Leaks come first: shut the supply handle above the heater, then cut its fuel or power. At any whiff of gas, walk out without flipping lights and phone the utility from the lawn. A CO detector going off means everybody outdoors. Infants, elderly parents and anyone sick struggle most. We usually arrive that same day, weekends too.',
   commonIntro:
@@ -29,16 +29,16 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Many Burlington calls end before we leave the shop. A household that just ran laundry and several showers has simply outrun the tank, and it recovers within the hour. A dial nudged toward warm explains tepid taps. Electric models go dark when their panel breaker flips,. Gas models need the supply handle open, and a dead pilot may be relit per its printed steps if nothing smells of gas. We should come out for rust-tinted hot water, a wet floor at the base, or a deep rumble from sediment. Expect a diagnosis and a fixed quote, then the repair once you sign off.',
+        body: 'Many calls in Burlington end before we leave the shop. A household that just ran laundry and several showers has simply outrun the tank, and it recovers within the hour. Tepid taps can come from a dial nudged toward warm. Electric models go dark when their panel breaker flips, so check the panel first. Gas models need the supply handle open, and a dead pilot may be relit per its printed steps if nothing smells of gas. We should come out for rust-tinted hot water, a wet floor at the base, or a deep rumble from sediment, and then you can expect a diagnosis and a fixed quote, with the repair once you sign off.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Burlington?',
-        body: 'Look at the water heater’s label, not the house. A Burlington home built in 2001 may be on its second tank already. A bad thermocouple, gas valve, element or thermostat gets repaired. The relief valve, anode rod and dip tube are repairs as well. A tank leaking from its body has to be replaced, and we quote that next to the repair cost so you can weigh them. Landlords with several units get a price per unit. Boone County handles building permits here and the state handles plumbing inspections; we pull the permit where one is needed. Tankless is one option, never the default.',
+        body: 'Look at the water heater’s label, not the house. A home in Burlington built in 2001 may be on its second tank already, so the house’s age tells you little. A bad thermocouple, gas valve, element or thermostat gets repaired, and so do a failed relief valve, anode rod or dip tube. A tank leaking from its body has to be replaced, and we quote that next to the repair cost so you can weigh them; landlords with several units get a price per unit. Boone County handles building permits here and the state handles plumbing inspections, and we pull the permit where one is needed. Tankless is one option, never the default.',
       },
     ],
     whyTitle: 'Why Burlington Homeowners and Landlords Call Us',
     whyParagraph:
-      'Burlington mixes owner-occupied houses with apartment complexes, and we repair water heaters in both. Technicians are licensed and drug-tested, there are no overtime fees, and you approve the price before work.',
+      'Burlington mixes owner-occupied houses with apartment complexes, and we repair water heaters in both on the same terms. Our technicians are licensed and drug-tested, there are no overtime fees, and you approve the price before work.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Burlington?',
@@ -50,7 +50,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'Why does hot water run out fast or stop coming?',
-        a: 'A burned-out lower element on an electric heater leaves you a short supply of hot water. Sediment and a broken dip tube do something similar. With no hot water at all, the pilot, the thermocouple or the upper element is the usual suspect.',
+        a: 'Running out fast usually points to a burned-out lower element on an electric heater, which leaves only the top of the tank heating and gives you a short supply. Sediment and a broken dip tube do something similar, one by filling space in the tank and the other by mixing cold water into the hot. When no hot water comes at all, the pilot, the thermocouple or the upper element is the usual suspect.',
       },
     ],
   },

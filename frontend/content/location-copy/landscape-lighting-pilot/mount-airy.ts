@@ -27,7 +27,7 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Mount Airy',
-        body: 'Uplights earn their keep in this neighborhood. Aiming from two sides of a broad trunk reveals the whole shape of a tree rather than one flat bright face, and lawn wells sunk flush stay safe from the mower. Low markers trace the front walk, and a flood or wall fixture covers the drive apron. Our LED lamps draw so little that a long run to the back trees still ends in full brightness. A dusk sensor starts the evening, motion can bring the drive up when you pull in, and a dimmer lets you soften the canopy once you see it glowing.',
+        body: 'Uplights earn their keep in this neighborhood. Aiming from two sides of a broad trunk reveals the whole shape of a tree rather than one flat bright face, and lawn wells sunk flush stay safe from the mower. Closer to the house, low markers trace the front walk, and a flood or wall fixture covers the drive apron. Distance isn’t a problem, because our LED lamps draw so little that a long run to the back trees still ends in full brightness. A dusk sensor starts the evening, motion can bring the drive up when you pull in, and a dimmer lets you soften the canopy once you see it glowing.',
       },
       {
         title: 'Landscape Lighting Design in Mount Airy',

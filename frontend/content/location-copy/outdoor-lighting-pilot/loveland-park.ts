@@ -44,7 +44,7 @@ export const lovelandPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does outdoor lighting installation cost in Loveland Park?',
-        a: 'Four things move the number. They are the fixture count, whether each one mounts on the house or sits in the yard on low voltage, how far power must travel, and whether we trench cable or add a circuit. Long wooded runs cost more. You see a flat rate first, with financing for qualifying homeowners.',
+        a: 'The number moves with four things, which are the fixture count, whether each one mounts on the house or sits in the yard on low voltage, how far power must travel, and whether we trench cable or add a circuit. Distance and trenching are why long wooded runs cost more. You see a flat rate first, with financing for qualifying homeowners.',
       },
       {
         q: 'How long will my outdoor lighting project take in Loveland Park?',

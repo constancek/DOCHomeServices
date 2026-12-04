@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Lower Price Hill is mostly rentals, and electric heat is as common here as gas. Census figures show 47.5% of homes on electric heat, slightly more than the 46.0% on gas, so heat pumps and electric air handlers are a regular repair. Much of the housing is in doubles and small multi-unit buildings from before 1940, where the equipment was fitted into basements, closets and back yards. We diagnose the fault and give the owner a price before any work.',
   emergencyParagraph:
-    'Freezing nights are routine here: NOAA’s CVG records log roughly 100 a year. A dead heat pump in an old Lower Price Hill double on a night like that hits infants, elderly tenants and sick residents hardest. Owners can have us out for the heat pump or the electric air handler, usually that day, Saturdays and Sundays too.',
+    'Freezing nights are routine here: NOAA’s CVG records log roughly 100 a year. On a night like that, a dead heat pump in an old Lower Price Hill double hits infants, elderly tenants and sick residents hardest, since they are the ones least able to ride out a cold house. Owners can have us out for the heat pump or the electric air handler, usually that day, Saturdays and Sundays too.',
   commonIntro:
     'Lower Price Hill heat pump calls come mostly from landlords with all-electric units in pre-war doubles and small apartment buildings. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Tenants can try these first. The thermostat should read heat; cool or off leaves rooms cold. A gray, matted filter blocks airflow, so put in a new one. Two breakers serve it, the outdoor unit and the indoor air handler; reset either if tripped. Knock snow and leaves off the back-yard unit. Vapor, light frost and a quiet fan for a few minutes mean the unit is clearing its coil. Heat back means no repair. Ice that stays, an aux light that never goes out or a fan that won’t turn means a fault: tenants report it, owners call us. The owner approves our price before we start.',
+        body: 'Tenants can try a few checks first. The thermostat should read heat, since cool or off leaves rooms cold, and a gray, matted filter blocks airflow, so put in a new one. Two breakers serve the system, one for the outdoor unit and one for the indoor air handler; reset either if it has tripped. Knock snow and leaves off the unit in the back yard. Vapor, light frost and a quiet fan for a few minutes only mean the unit is clearing its coil. If heat comes back, no repair is needed. Ice that stays, an aux light that never goes out or a fan that won’t turn points to a fault, which tenants report and owners call us about. The owner approves our price before we start.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Lower Price Hill?',
-        body: 'Owners: read the heat pump’s nameplate date and ignore the year the building went up. Many houses on these streets date from the 1850s but carry an outdoor unit that is barely broken in, and a burnt contactor or seized fan motor on it is worth fixing. Compressor failure, or refrigerant that won’t stay in, on an aging unit gets two quotes from us, repair and replacement. For a replacement within Cincinnati, Buildings & Inspections issues the mechanical permit, and we apply for it. Watch the tenant’s Duke Energy Ohio statement: backup strips running long show up there first.',
+        body: 'Owners should read the heat pump’s nameplate date and ignore the year the building went up. Many houses on these streets date from the 1850s but carry an outdoor unit that is barely broken in, and a burnt contactor or seized fan motor on it is worth fixing. An aging unit with compressor failure, or refrigerant that won’t stay in, is a closer call, so we give two quotes, repair and replacement. For a replacement within Cincinnati, Buildings & Inspections issues the mechanical permit, and we apply for it. Between visits, keep an eye on the tenant’s Duke Energy Ohio statement, because backup strips running long show up there first.',
       },
     ],
     whyTitle: 'Why Lower Price Hill Landlords and Residents Call Us',

@@ -27,7 +27,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Fairfax',
-        body: 'Two kinds of fixture do the work on a house in Fairfax. Lights screwed to the house itself, meaning the porch lantern, a side-door sconce and a motion flood over the back stoop, run on ordinary household voltage. Out on the lawn, a 12-volt transformer feeds the small stuff, such as walk lights, a step light or two and an uplight under the tree out front. Rain kills indoor-rated fittings within a couple of seasons, so everything we mount carries a wet-location label. We fit LED throughout to keep the load small. When a lantern goes dark, swap the bulb, flip the switch twice and look at the breaker.',
+        body: 'Two kinds of fixture do the work on a house in Fairfax. Lights screwed to the house itself, meaning the porch lantern, a side-door sconce and a motion flood over the back stoop, run on ordinary household voltage. Out on the lawn, a 12-volt transformer feeds the small stuff, such as walk lights, a step light or two and an uplight under the tree out front. Rain kills indoor-rated fittings within a couple of seasons, so everything we mount carries a wet-location label, and we fit LED throughout to keep the load small. If a lantern goes dark later on, swap the bulb, flip the switch twice and look at the breaker.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Fairfax',
@@ -44,7 +44,7 @@ export const fairfax: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will outdoor lighting cost me in Fairfax?',
-        a: 'The quote climbs with each fixture and with the kind you pick, house-mounted line-voltage or yard lights on low voltage. Distance from the power source matters, and so does any cable we bury or circuit we add at the panel. You see one flat figure before we start, and qualifying homeowners can finance it.',
+        a: 'The quote climbs with each fixture and with the kind you pick, house-mounted line-voltage or yard lights on low voltage. It also depends on how far the lights sit from the power source, since that sets how much cable we bury and whether a new circuit goes in at the panel. You see one flat figure before we start, and qualifying homeowners can finance it.',
       },
       {
         q: 'Can my outdoor lights in Fairfax be put in the same day?',

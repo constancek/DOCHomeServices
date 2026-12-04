@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'Can tenants in a fourplex in Silverton have patio lighting installed?',
-      a: 'Not without a yes from the building’s owner, who also does the scheduling. In Ohio, ORC 5321.04 (A)(4) puts landlords on the hook for keeping any electrical fixtures they furnish in good and safe working order. We handle wire and lamps rather than rental agreements, so email the owner about a failed back stoop light.',
+      a: 'Not without a yes from the building’s owner, who also does the scheduling. In Ohio, ORC 5321.04 (A)(4) puts landlords on the hook for keeping any electrical fixtures they furnish in good and safe working order. We handle wire and lamps rather than rental agreements, so if a back stoop light has failed, email the owner about it.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Silverton',
-        body: 'Around Silverton, a small slab only needs a few things done properly. Stronger light hangs above the table or grill, gentler light covers the chairs, and rear steps get a low marker so nobody misjudges that drop. Behind apartment buildings, we light the path to each entrance and keep the shared seating relaxed. We walk the yard with you, suggest fixture styles and positions, and confirm the plan before buying parts. Most patio installs are done in a single day, and a cramped yard becomes usable long after sundown.',
+        body: 'Around Silverton, a small slab only needs a few things done properly. Stronger light hangs above the table or grill, gentler light covers the chairs, and rear steps get a low marker so nobody misjudges that drop. Behind apartment buildings the same thinking carries over to shared space, so we light the path to each entrance and keep the shared seating relaxed. Before buying parts, we walk the yard with you, suggest fixture styles and positions, and confirm the plan. Most patio installs are done in a single day, and a cramped yard becomes usable long after sundown.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Silverton',
@@ -44,7 +44,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What shapes the price of patio lighting in Silverton?',
-        a: 'Lamps you pick account for some of it. The remainder rests on three things, namely an existing outlet near your chairs or not, the length of cable between breaker box and slab, and whether a toggle inside is part of the plan. Expect one flat quote up front, with financing open to qualifying homeowners.',
+        a: 'Part of it is the lamps you pick. The rest depends on whether there is already an outlet near your chairs, how much cable has to run between the breaker box and the slab, and whether a switch inside is part of the plan. Once we know those three things, you get one flat quote up front, with financing open to qualifying homeowners.',
       },
       {
         q: 'How much mess does installing patio lights make in Silverton?',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'What keeps backyard lighting safe in wet weather in Silverton?',
-        a: 'A GFCI device shuts things off once rainwater opens a leakage path, and we fit one on each outdoor breaker. Lamps under an overhang are damp-rated, exposed ones wet-rated, joints live in gasketed boxes, and strands hang from steel wire. With roughly 100 freezing nights a year by NOAA’s count, parts must shrug off frost.',
+        a: 'A GFCI device shuts things off once rainwater opens a leakage path, and we fit one on each outdoor breaker. The parts are matched to their exposure too: lamps under an overhang are damp-rated, exposed ones wet-rated, joints live in gasketed boxes, and strands hang from steel wire. With roughly 100 freezing nights a year by NOAA’s count, every part must also shrug off frost.',
       },
     ],
   },

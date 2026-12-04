@@ -27,7 +27,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Pleasant Ridge',
-        body: 'New counters and cabinets tend to make an old ceiling fixture look even older, and replacing it is what finally finishes a remodelled kitchen. Once we lower it, we test whether the box is tight and properly anchored, read the condition of the original cable, and check for a ground. Shortfalls against code are corrected before the new piece is raised, connected and proven at its switch. When a light simply goes dark, a fresh bulb, the wall toggle and the breaker are worth a look, and LED bulbs pair best with a dimmer made for them.',
+        body: 'New counters and cabinets tend to make an old ceiling fixture look even older, and replacing it is what finally finishes a remodeled kitchen. Once we lower the old one, we test whether the box is tight and properly anchored, read the condition of the original cable, and check for a ground. Any shortfall against code is corrected before the new piece is raised, connected and proven at its switch. If that light later goes dark, a fresh bulb, the wall toggle and the breaker are worth a look first, and if you want it dimmable, LED bulbs pair best with a dimmer made for them.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Pleasant Ridge',
@@ -35,7 +35,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Pleasant Ridge',
-        body: 'LED bulbs drive most modern fixtures, giving crisp, constant light on less electricity while running cool and rarely wanting replacement. A remodelled kitchen looks right with a general ceiling light plus pendants over the island. The dining chandelier focuses on the table, and a long upstairs hall reads far better with two fixtures than with one weak globe at the far end.',
+        body: 'LED bulbs drive most modern fixtures, giving crisp, constant light on less electricity while running cool and rarely wanting replacement. Placement then does the rest. A remodeled kitchen looks right with a general ceiling light plus pendants over the island, the dining chandelier focuses on the table, and a long upstairs hall reads far better with two fixtures than with one weak globe at the far end.',
       },
     ],
     whyTitle: 'Why Homeowners and Two-Family Owners in Pleasant Ridge Choose Us for Light Fixtures',

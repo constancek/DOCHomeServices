@@ -4,7 +4,7 @@ export const landen: LocationServiceCopy = {
   localParagraph:
     'On a house in Landen, the utility reinstalls the meter once a licensed electrician has put right whatever the homeowner owns and, in most cases, an inspector has approved it. Here that is urgent, because Census figures show almost every home heats with electricity, so a cut service leaves the house with no heat whatsoever. With a median year built of 1985, worn-out panels are rarer than wind damage to a mast or a meter socket gone hot. We pin down the fault, then write you a firm price.',
   emergencyParagraph:
-    'Where the furnace or heat pump runs on electricity, a dead service kills heating and cooling outright, the sump pump with them. Give a meter box sagging off the siding a wide margin. Somebody seeing a wire down phones 911, then Duke Energy Ohio. Most homes in Landen see us that same day, weekends included.',
+    'Where the furnace or heat pump runs on electricity, a dead service kills heating and cooling outright, and the sump pump goes with them. While you wait, give a meter box sagging off the siding a wide margin, and anyone who sees a wire down should phone 911 first, then Duke Energy Ohio. Most homes in Landen see us that same day, weekends included.',
   commonIntro:
     'Among the 1970s and 1980s houses, condos and townhomes of Landen, these four problems account for most of the cut services we repair:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Landen',
-        body: 'Utility crews hang a tag when the equipment on your side fails their judgement: an overheated socket, storm damage, no proper ground, or a panel they consider dangerous. That tag carries the weight of an order, and a quick tidy-up does not undo it. Only a corrected cause, done by a licensed electrician and approved at inspection, gets it taken down. Paperwork left on the door normally explains the problem, so set it aside for us. If the meter is gone or locked, it stays that way. Ohio law makes interfering with a utility meter a crime, and forcing power into a flagged service invites the very hazard they found.',
+        body: 'Utility crews hang a tag when the equipment on your side fails their judgment, whether that’s an overheated socket, storm damage, no proper ground, or a panel they consider dangerous. That tag carries the weight of an order, and a quick tidy-up does not undo it. Only a corrected cause, done by a licensed electrician and approved at inspection, gets it taken down. Paperwork left on the door normally explains the problem, so set it aside for us. If the meter is gone or locked, it stays that way, since Ohio law makes interfering with a utility meter a crime and forcing power into a flagged service invites the very hazard they found.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Landen',
-        body: 'Even in a newer subdivision, a house unoccupied after a sale or between renters is checked more carefully before we bring it back. Sometimes one short inspection is enough; sometimes the panel has to go. Our labour and the paperwork barely change between rebuilding the old setup and fitting a correctly sized modern service, so we lay out both figures for you.',
+        body: 'Even in a newer subdivision, a house unoccupied after a sale or between renters is checked more carefully before we bring it back. Sometimes one short inspection is enough; sometimes the panel has to go. If it does, our labor and the paperwork barely change between rebuilding the old setup and fitting a correctly sized modern service, so we lay out both figures for you to compare.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Disconnection Repair',
@@ -46,7 +46,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a disconnection repair usually cost in Landen?',
-        a: 'Price tracks the damage. Straightening a wind-bent mast, replacing a single scorched socket and installing an entire service are three separate jobs. After diagnosis you see one flat figure on paper and approve it before we begin. Utility charges come from them, not us. Qualifying homeowners may finance.',
+        a: 'It depends on what the damage turns out to be. Straightening a wind-bent mast, replacing a single scorched socket and installing an entire service are three separate jobs with three different prices, so we diagnose first. After that you see one flat figure on paper and approve it before we begin. Any utility charges come from the utility, not us, and qualifying homeowners may finance our part of the work.',
       },
       {
         q: 'How long will it take to get the heat back on in Landen?',

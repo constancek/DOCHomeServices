@@ -12,7 +12,7 @@ export const overTheRhine: LocationServiceCopy = {
     },
     {
       q: 'The outlets in my Over-the-Rhine apartment don’t hold a plug. Who fixes them?',
-      a: 'Your landlord does. Put it in writing. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. We inspect wiring, not leases, so the building owner or manager is the one who calls us.',
+      a: 'Your landlord does, so put the problem in writing. Ohio’s ORC 5321.04 (A)(4) requires landlords to keep the electrical fixtures they supply in good and safe working order. We inspect wiring, not leases, so the building owner or manager is the one who calls us.',
     },
   ],
   overrides: {
@@ -31,12 +31,12 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Over-the-Rhine?',
-        body: 'The test results decide. In a 19th-century building, the question is how much of the original wiring is still in service, not the date over the door. A loose splice, a weak breaker or a kitchen missing GFCI protection is a repair. A small or failing panel feeding several units gets replaced. Where cloth or knob-and-tube wire still runs through the upper floors, we price a rewire next to spot repairs, floor by floor. For permitted work, we pull the permit and arrange the inspection. You get the report and decide what happens.',
+        body: 'The test results decide. In a 19th-century building, the question is how much of the original wiring is still in service, not the date over the door, and the answer sorts the work. A loose splice, a weak breaker or a kitchen missing GFCI protection is a repair, while a small or failing panel feeding several units gets replaced. Where cloth or knob-and-tube wire still runs through the upper floors, we price a rewire next to spot repairs, floor by floor, so the owner can compare. For permitted work, we pull the permit and arrange the inspection. You get the report and decide what happens.',
       },
     ],
     whyTitle: 'Why Over-the-Rhine Owners and Landlords Call Us',
     whyParagraph:
-      'We work in everything from untouched walk-ups to fresh condo conversions. Licensed and insured electricians, background checks and drug tests on every employee, and a flat price you approve before work begins.',
+      'We work in everything from untouched walk-ups to fresh condo conversions. Our electricians are licensed and insured, every employee has passed a background check and drug test, and you approve a flat price before work begins.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Over-the-Rhine?',
@@ -44,7 +44,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         q: 'What do you check in an Over-the-Rhine building?',
-        a: 'Panels and breakers or fuses, grounding and bonding, outlets and GFCI and AFCI protection, wiring we can see in basements and attics, and power to smoke alarms. In older walk-ups we also note where original wiring meets newer cable, since those joints cause trouble.',
+        a: 'We check the panels and breakers or fuses, grounding and bonding, the outlets and their GFCI and AFCI protection, the wiring we can see in basements and attics, and power to smoke alarms. In older walk-ups we also note where original wiring meets newer cable, since those joints cause trouble.',
       },
       {
         q: 'Do I need to hire you for the repairs?',

@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'Can you brighten a gloomy basement or garage in Mack?',
-      a: 'Yes, and in the 1960s and 1970s houses it ranks among our most frequent jobs. We plan the fixtures so the whole space lights evenly, see whether the existing circuit can carry them or a new one is needed, and price it up front. Cool light suits a garage bench.',
+      a: 'Yes, and in the 1960s and 1970s houses it ranks among our most frequent jobs. We plan the fixtures so the whole space lights evenly, with cool light over a garage bench where it suits the work, see whether the existing circuit can carry them or a new one is needed, and price it up front.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mack',
-        body: 'Owners here mostly convert because the old lights cost more to run and need replacing more than they should. The family room that stays on for hours, the recessed cans that fail in turn and a garage you can barely see in are the usual prompts. Inside an LED, current flows through a semiconductor that emits light on its own, with no filament to heat, so far less energy is wasted and the lamp lasts a long time. Our electrician sizes up the layout, proposes fixtures and their places, plans the connections, installs, tests brightness and checks code. Try a fresh bulb and the breaker before anything else.',
+        body: 'Owners here mostly convert because the old lights cost more to run and need replacing more than they should. The family room that stays on for hours, the recessed cans that fail in turn and a garage you can barely see in are the usual prompts. Inside an LED, current flows through a semiconductor that emits light on its own, with no filament to heat, so far less energy is wasted and the lamp lasts a long time. If a single light has quit, try a fresh bulb and the breaker before anything else. For a full conversion, our electrician sizes up the layout, proposes fixtures and their places, plans the connections, installs, tests brightness and checks code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mack',
-        body: 'A lot of houses here still have the dimmers that came with the original build, designed for incandescent lamps. Given LEDs they buzz or flicker because they expect a much heavier load, and a dimmer listed for LED puts it right, nothing mysterious. The larger wiring work is recessed housings and under-cabinet runs, plus a new circuit when a garage or workshop takes on extra fixtures. Older fixtures, switches or wiring get brought to code as we go. In Green Township, Inspection Bureau, Inc. (IBI) inspects electrical work, a permit gets pulled wherever one applies, and you agree the wiring cost before anything is opened up.',
+        body: 'A lot of houses here still have the dimmers that came with the original build, designed for incandescent lamps. Paired with LEDs they buzz or flicker because they expect a much heavier load, and a dimmer listed for LED puts it right, nothing mysterious. Beyond the dimmers, the larger wiring work is recessed housings and under-cabinet runs, plus a new circuit when a garage or workshop takes on extra fixtures. Any older fixtures, switches or wiring we come across get brought to code as we go. Because this is Green Township, Inspection Bureau, Inc. (IBI) inspects the electrical work, so a permit gets pulled wherever one applies, and you agree to the wiring cost before anything is opened up.',
       },
       {
         title: 'LED Color Temperature by Room in Mack',
@@ -44,7 +44,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Mack?',
-        a: 'LED fixtures cost little now, so the price follows the labor and wiring, meaning recessed housings, cabinet runs, new circuits and dimmers needing replacement. How many fixtures, how complicated the install and which lighting type set a flat quote you see up front. Financing is there for homeowners who qualify.',
+        a: 'The price follows the labor and wiring more than the fixtures, because LED fixtures cost little now. The work that moves the number is recessed housings, cabinet runs, new circuits and dimmers needing replacement. How many fixtures, how complicated the install and which lighting type you choose set a flat quote you see up front, before anyone starts, and financing is there for homeowners who qualify.',
       },
       {
         q: 'Why do new LED lights flicker on the dimmer that came with my house?',

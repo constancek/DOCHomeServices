@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in New Miami',
-        body: 'Where a basement in New Miami has been finished, recessed lights give the cleanest result, sitting inside the ceiling so a low room doesn’t feel lower. In an open joist basement, LED fixtures fastened between the joists do the same job. Either way we choose LED, since it holds its brightness, sips power compared with incandescent and barely warms a windowless room. When a basement light dies, swap the bulb, flip the wall switch, look for a tripped breaker and push reset on any GFCI that has popped. New work starts with how the room gets used, then placement, cable, mounting, testing and a code check.',
+        body: 'Where a basement in New Miami has been finished, recessed lights give the cleanest result, sitting inside the ceiling so a low room doesn’t feel lower. In an open joist basement, LED fixtures fastened between the joists do the same job. Either way we choose LED, since it holds its brightness, sips power compared with incandescent and barely warms a windowless room. New work starts with how the room gets used, then moves through placement, cable, mounting, testing and a code check. If an existing basement light dies, swap the bulb, flip the wall switch, look for a tripped breaker and push reset on any GFCI that has popped.',
       },
       {
         title: 'Basement Lighting Layouts in New Miami',

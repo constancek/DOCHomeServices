@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia village homes are mostly older, many built before 1960, and plenty are rentals in apartment buildings. Census figures put 34.8% of homes on electric heat and 57.5% on gas. So a Batavia heat pump call could be an all-electric apartment with the backup strips doing too much, or an older gas house where a heat pump was added to share the load with the furnace. A few homes still burn fuel oil. We find the fault and give you the price before any repair.',
+    'Batavia village homes are mostly older, many built before 1960, and plenty are rentals in apartment buildings. Census figures put 34.8% of homes on electric heat and 57.5% on gas, with a few still burning fuel oil. So a heat pump call in Batavia could be an all-electric apartment with the backup strips doing too much, or an older gas house where a heat pump was added to share the load with the furnace. In either case, we find the fault and give you the price before any repair.',
   emergencyParagraph:
-    'On a freezing Batavia night, and NOAA normals put about 100 of them a year at the Cincinnati airport, a failed heat pump hits babies, older relatives and anyone who is ill first. We repair heat pumps and their backup heat, usually the same day, Saturdays and Sundays included.',
+    'On a freezing night in Batavia, and NOAA normals put about 100 of them a year at the Cincinnati airport, a failed heat pump hits babies, older relatives and anyone who is ill first. We repair heat pumps and the backup heat behind them, usually the same day, Saturdays and Sundays included.',
   commonIntro:
     'Batavia heat pump calls split between village apartments and older houses with gas backup. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Some Batavia calls never need a truck. Set the thermostat to heat; on cool or off, nothing warm comes out. Replace a gray filter. One breaker serves the outdoor unit and a second the air handler or furnace indoors, and both must be on. Kick snow and leaves clear of the outside cabinet. Light frost, steam and a fan that rests a few minutes are part of defrost. Warm air again means you can skip us, though renters should still tell the landlord. We need to come out when ice stays put on the coil, the auxiliary heat lamp won’t switch off or the outdoor unit grinds.',
+        body: 'Some calls from Batavia never need a truck. Set the thermostat to heat, since on cool or off nothing warm comes out, and replace a gray filter. One breaker serves the outdoor unit and a second the air handler or furnace indoors, and both must be on. Kick snow and leaves clear of the outside cabinet too. Light frost, steam and a fan that rests a few minutes are part of defrost, not signs of trouble. Warm air again means you can skip us, though renters should still tell the landlord. We need to come out when ice stays put on the coil, the auxiliary heat lamp won’t switch off or the outdoor unit grinds.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Batavia?',
-        body: 'Judge the equipment by its own date. Census figures put 33.7% of Batavia homes before 1940, but the heat pump outside one of them may be quite new, and a bad defrost board or contactor there gets fixed. An older unit losing refrigerant, or one whose compressor has worn out, gets a replacement quote set beside the repair quote. Clermont County Building Inspection issues HVAC replacement permits in the village, and we apply for it. In an all-electric home, a big jump on the Duke Energy Ohio bill usually means the strips are heating the house instead of the heat pump.',
+        body: 'Judge the equipment by its own date rather than the house’s. Census figures put 33.7% of homes in Batavia before 1940, but the heat pump outside one of them may be quite new, and a bad defrost board or contactor there gets fixed. An older unit losing refrigerant, or one whose compressor has worn out, gets a replacement quote set beside the repair quote. If you choose replacement, Clermont County Building Inspection issues HVAC replacement permits in the village, and we apply for it. Keep an eye on the bill either way: in an all-electric home, a big jump on the Duke Energy Ohio bill usually means the strips are heating the house instead of the heat pump.',
       },
     ],
     whyTitle: 'Why Batavia Homeowners and Landlords Call Us',

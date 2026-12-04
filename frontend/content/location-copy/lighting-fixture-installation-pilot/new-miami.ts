@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'In a village of 878 homes, nearly all detached houses, our light fixture calls start with a tired flush mount or kitchen globe someone wants gone. The work turns on the box, whether it has a ground and whether the new light sits where the old one did. The median house in New Miami dates to 1960, Census counts show, and about one in five predates 1940. One overhead light per room is typical, and close to four in ten homes are rented. We open the box, then quote.',
+    'In a village of 878 homes, nearly all detached houses, our light fixture calls start with a tired flush mount or kitchen globe someone wants gone. The median house in New Miami dates to 1960, Census counts show, and about one in five predates 1940. One overhead light per room is typical, and close to four in ten homes are rented. How easily the new light goes in turns on the box, whether it has a ground and whether the new light sits where the old one did, so we open the box, then quote.',
   commonIntro:
     'From Whitaker Avenue to Riverside Drive, four light fixture jobs keep us busy in New Miami.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in New Miami',
-        body: 'A new ceiling fixture is about the quickest refresh a small house can get. When a light quits, start with a fresh bulb, then the wall switch and the breaker, and if a dimmer runs it, check it’s labeled for LED. Once we’ve taken the old one down with the power off, we look over the box, the cable and the ground. Houses from the 1940s and 1950s sometimes turn up a loose box or no ground, and we bring that to code. Then the new fixture is mounted solid and switched on and off in front of you.',
+        body: 'A new ceiling fixture is about the quickest refresh a small house can get. If you’re replacing one because it quit, rule out the easy causes first: a fresh bulb, then the wall switch and the breaker, and if a dimmer runs it, check it’s labeled for LED. Once we’ve taken the old fixture down with the power off, we look over the box, the cable and the ground, since houses from the 1940s and 1950s sometimes turn up a loose box or no ground, and we bring that to code. Then the new fixture is mounted solid and switched on and off in front of you.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in New Miami',
@@ -48,7 +48,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to replace a ceiling light?',
-        a: 'Nearly every install is done in one trip. Its length tracks the fixture count and the connections behind them. Swapping a flush mount on a solid box is brief, while a new living room light, with cable pulled up from the basement and a fresh switch, runs longer.',
+        a: 'Nearly every install is done in one trip, and its length tracks the fixture count and the connections behind them. Swapping a flush mount on a solid box is brief, while a new living room light, with cable pulled up from the basement and a fresh switch, runs longer.',
       },
       {
         q: 'Is an LED light fixture better than my old one?',

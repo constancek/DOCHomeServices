@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Forestville is one of the younger corners of Anderson Township, and younger plumbing tends to choke on kitchen fat long before roots find it. The median home here dates to 1981, Census figures show, and well over a quarter of units are in buildings of five or more, some of them big complexes. About a third of households rent. So this page speaks to homeowners, landlords and property managers, and to residents, who take a backup to the leasing office. Filming comes first, then a fixed quote you sign.',
+    'Forestville is one of the younger corners of Anderson Township, and younger plumbing tends to choke on kitchen fat long before roots find it. The median home here dates to 1981, Census figures show, and well over a quarter of units are in buildings of five or more, some of them big complexes, while about a third of households rent. This page therefore speaks to homeowners, landlords and property managers, and to residents, who take a backup to the leasing office. Whoever calls, filming the line comes first, then a fixed quote you sign.',
   emergencyParagraph:
     'Anything a sewer pushes back up is dirty, germ-laden water, so toddlers and pets belong in another room. Skip the dishwasher, the shower and the toilet until the pipe runs free. Turn off the incoming water valve if the level won’t stop rising and getting there is safe. Forestville usually gets a plumber from us that same day, weekends too.',
   commonIntro:
@@ -42,7 +42,7 @@ export const forestville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Managers in Forestville Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'A licensed plumber shows you the recording, marks the boundary between your lateral and the public sewer and tells you straight what needs replacing and what just needs opening. You sign the fixed quote first.',
+      'A licensed plumber shows you the recording, marks the boundary between your lateral and the public sewer, and tells you straight what needs replacing and what just needs opening. Because you’ve seen the problem for yourself, you sign the fixed quote before any work starts.',
     sharedFaqs: [
       {
         q: 'What should I do first if sewage backs up in Forestville?',
@@ -50,7 +50,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'How do you price sewer backup repair in Forestville?',
-        a: 'The camera sets it. Jetting fat out of a newer lateral is lighter work than trenching out a cracked piece, and a phone call can’t tell those apart. After filming, you get one fixed quote in writing to sign before we begin, and homeowners who qualify can finance it.',
+        a: 'The camera sets it. Jetting fat out of a newer lateral is lighter work than trenching out a cracked piece, and a phone call can’t tell those apart. Once we’ve filmed the line, you get one fixed quote in writing to sign before we begin, and homeowners who qualify can finance it.',
       },
       {
         q: 'Will a sewer repair in Forestville mean digging up the lawn?',

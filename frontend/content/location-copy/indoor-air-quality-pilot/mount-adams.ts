@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Up on the hill in Mount Adams, the median home was built in 1938, by Census figures, and roughly two of every three are rented. That age shows in the air. Old plaster lets drafts whistle through, basements on the hillside hold onto summer damp, and ductwork retrofitted into doubles shuttles grit between floors. Tenants flag problems; owners pick the equipment. Our first move is a reading of your air, then a flat quote, and if a fresh filter would settle it, we say that instead.',
+    'Up on the hill in Mount Adams, the median home was built in 1938, by Census figures, and roughly two of every three are rented. That age shows in the air. Old plaster lets drafts whistle through, basements on the hillside hold onto summer damp, and ductwork retrofitted into doubles shuttles grit between floors. In a rental, the tenant is usually the one who notices and the owner is the one who picks the equipment. Either way, our first move is a reading of your air, then a flat quote, and if a fresh filter would settle it, we say that instead.',
   commonIntro:
     'Tenants and owners on the hill in Mount Adams tend to describe stale-building trouble this way.',
   localFaqs: [
@@ -35,16 +35,16 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Adams',
-        body: 'Ohio Valley summers turn muggy, and January heat bakes indoor air dry, so a building in Mount Adams gets both extremes. A dehumidifier wired into the ductwork tames the sticky months and the cellar. A furnace-mounted humidifier puts some moisture back for winter. Whole-home filtration, either an electronic purifier or a deep media cabinet, scrubs air in every duct-fed room and wipes out airborne germs and mold spores.',
+        body: 'Ohio Valley summers turn muggy, and January heat bakes indoor air dry, so a building in Mount Adams gets both extremes and needs an answer for each. A dehumidifier wired into the ductwork tames the sticky months and the cellar, while a furnace-mounted humidifier puts some moisture back for winter. Running underneath both seasons, whole-home filtration, either an electronic purifier or a deep media cabinet, scrubs air in every duct-fed room and wipes out airborne germs and mold spores.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in Mount Adams Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Doubles and small walk-up buildings on the hill fill much of our calendar in Mount Adams. Each technician carries a license and insurance, staff are background-screened and drug-tested, and a written flat price comes before any work.',
+      'Doubles and small walk-up buildings on the hill fill much of our calendar in Mount Adams. The technician climbing those stairs carries a license and insurance, our staff are background-screened and drug-tested, and you get a written flat price before any work.',
     sharedFaqs: [
       {
         q: 'What should a landlord budget for air quality fixes in Mount Adams?',
-        a: 'There’s no list price until the meter readings are in. After that, each fix gets its own flat rate, driven by the equipment and the furnace or air handler it bolts onto. Cramped utility closets in older doubles add labor, and you’ll see that in writing before deciding.',
+        a: 'No landlord gets a list price until the meter readings are in, because those readings show which fixes the building actually needs. After that, each fix gets its own flat rate, driven by the equipment and the furnace or air handler it bolts onto. Cramped utility closets in older doubles add labor to that rate, and you’ll see the extra in writing before deciding.',
       },
       {
         q: 'How would I know a flat in Mount Adams has unhealthy air?',

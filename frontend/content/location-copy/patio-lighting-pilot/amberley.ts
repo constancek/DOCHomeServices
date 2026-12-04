@@ -27,7 +27,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Amberley',
-        body: 'Behind the mid-century houses of Amberley, flagstone or concrete terraces with brick steps pair nicely with riser lamps and short path lights along the border. A screened or roofed back porch suits a damp-rated ceiling fixture or a pendant over the table; any spot under open sky calls for wet-rated hardware. Bulb strings above a terrace in the yard hang from galvanized wire run between two posts, so wire takes the load, not cords. One small spot can lift a mature oak or a perennial bed next to the chairs. When an exterior receptacle quits, press its GFCI reset and check the breaker.',
+        body: 'Behind the mid-century houses of Amberley, flagstone or concrete terraces with brick steps pair nicely with riser lamps and short path lights along the border. A screened or roofed back porch suits a damp-rated ceiling fixture or a pendant over the table, while any spot under open sky calls for wet-rated hardware. Bulb strings above a terrace in the yard hang from galvanized wire run between two posts, so the wire takes the load, not the cords. Beyond the seating, one small spot can lift a mature oak or a perennial bed next to the chairs. If an exterior receptacle quits on any of these, press its GFCI reset and check the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Amberley',
@@ -52,7 +52,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'How are terrace lights kept safe in rain and frost in Amberley?',
-        a: 'Every circuit we add carries GFCI protection, tripping the moment moisture starts leaking current. NOAA puts the January low near 23°F, so joints sit in gasketed boxes and fixtures carry wet or damp ratings fitting their spot. Bulb strings ride support wire for strain relief.',
+        a: 'Every circuit we add carries GFCI protection, which trips the moment moisture starts leaking current. Frost is the other concern, since NOAA puts the January low near 23°F, so joints sit in gasketed boxes and fixtures carry wet or damp ratings fitting their spot. Bulb strings ride a support wire, which keeps strain off the sockets.',
       },
     ],
   },

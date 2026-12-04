@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Before a fixture goes up under a house in Lockland, we want to know what the old wiring is carrying. The village grew up around the canal locks and the Stearns and Foster works, and Census figures date the typical house to 1944, with close to half older still. Underneath sit squat cellars, timber beams hung low, rubble or block walls that turn clammy and porcelain sockets nailed to joists. Roughly four in ten households rent. Your price is fixed once we’ve studied the ceiling and traced the feed.',
+    'Before a fixture goes up under a house in Lockland, we want to know what the old wiring is carrying. The village grew up around the canal locks and the Stearns and Foster works, and Census figures date the typical house to 1944, with close to half older still. Underneath sit squat cellars, timber beams hung low, rubble or block walls that turn clammy and porcelain sockets nailed to joists. Roughly four in ten households rent, and whoever owns the house gets a price that is fixed once we’ve studied the ceiling and traced the feed.',
   commonIntro:
     'In Lockland, calls from owners and landlords mostly trace back to one of these four complaints:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Lockland',
-        body: 'A basement in Lockland often holds the washer, a bench, the holiday boxes and maybe a couch someone hauled down. We light each zone on its own terms. Shallow recessed cans spread a general wash overhead. A shop fixture over the bench puts light on the vise, not behind you. LED tape under the shelf lips lets you read box labels, and a pair of dimmable wall lights by the couch takes the cellar feel away. Bare joists let cable ride the framing quickly. Plaster, drywall or ceiling tile overhead means fishing wire above it or cutting a neat slot. Most jobs here wrap up inside one working day.',
+        body: 'A basement in Lockland often holds the washer, a bench, the holiday boxes and maybe a couch someone hauled down. We light each zone on its own terms. Shallow recessed cans spread a general wash overhead. A shop fixture over the bench puts light on the vise, not behind you. LED tape under the shelf lips lets you read box labels, and a pair of dimmable wall lights by the couch takes the cellar feel away. How the cable reaches all of them depends on the ceiling: bare joists let it ride the framing quickly, while plaster, drywall or ceiling tile overhead means fishing wire above it or cutting a neat slot. Even so, most jobs here wrap up inside one working day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Lockland',
-        body: 'Clammy rubble walls call for fixtures carrying a damp rating, plus a GFCI breaker or receptacle wherever code wants one. Many of these cellars run every bulb, the furnace and the washer off a single circuit from decades back. We open the panel, judge whether it can take the new load, run a fresh circuit if it can’t and quote that before a wire moves. Where new circuits or ceiling cuts need a permit and inspection, we file for it.',
+        body: 'Clammy rubble walls call for fixtures carrying a damp rating, plus a GFCI breaker or receptacle wherever code wants one. The wiring needs as much thought as the fixtures, because many of these cellars run every bulb, the furnace and the washer off a single circuit from decades back. We open the panel, judge whether it can take the new load, run a fresh circuit if it can’t and quote that before a wire moves. Where new circuits or ceiling cuts need a permit and inspection, we file for it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Basement Lighting',
@@ -48,7 +48,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Can basement lights in Lockland be put in during a single visit?',
-        a: 'Nearly always. Most jobs finish inside one working day, with the count of fixtures and the shape of the room deciding how late we stay. Bare joists speed things up. A plastered or drywalled ceiling slows us down, since wire gets fished above it or a slot is cut and closed.',
+        a: 'Nearly always. Most jobs finish inside one working day, with the count of fixtures and the shape of the room deciding how late we stay. Bare joists speed things up because the cable runs in the open, while a plastered or drywalled ceiling slows us down, since wire gets fished above it or a slot is cut and closed.',
       },
       {
         q: 'Do brighter cellar lights help when I sell a house in Lockland?',

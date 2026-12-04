@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Springdale',
-        body: 'Reliability is what most owners in Springdale are buying with a repipe. Supply lines repaired piece by piece over the decades tend to fail where old meets new, so the drips keep arriving. Pulling all of it and running fresh PEX or copper ends that, and pressure comes back at every fixture where galvanized has closed up. The water clears once the rusty steel is gone. Fresh lines are made to last decades. A seller gets modern plumbing to list, which adds value, and a landlord stops fielding emergency calls between tenants.',
+        body: 'Reliability is what most owners in Springdale are buying with a repipe. Supply lines repaired piece by piece over the decades tend to fail where old meets new, so the drips keep arriving. Pulling all of it and running fresh PEX or copper ends that cycle, and pressure comes back at every fixture where galvanized has closed up inside. The water clears too once the rusty steel is gone, and the fresh lines are made to last decades. The payoff reaches past daily use as well: a seller gets modern plumbing to list, which adds value, and a landlord stops fielding emergency calls between tenants.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Springdale',
@@ -35,12 +35,12 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Springdale',
-        body: 'Nobody needs to pack a bag. The crew goes room by room, keeps the taps working as much as possible and shuts the main only for quick tie-ins. Most houses take a few days to a week depending on home size. You know the plan each morning, the crew arrives when promised, and each room is cleaned before we move on. Tenants in a rental get the same notice an owner would.',
+        body: 'Nobody needs to pack a bag. The crew goes room by room, keeps the taps working as much as possible and shuts the main only for quick tie-ins, so daily life carries on around the work. Most houses take a few days to a week depending on home size. You know the plan each morning, the crew arrives when promised, and each room is cleaned before we move on. Tenants in a rental get the same notice an owner would.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Springdale Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers sort out what each line is made of, plan new runs around the floor plan, size PEX or copper for steady pressure, test every connection and leave things clean. The owner signs the estimate first.',
+      'Licensed plumbers sort out what each line is made of before planning new runs around the floor plan, then size PEX or copper for steady pressure, test every connection and leave things clean. The owner signs the estimate before any of that work begins.',
     sharedFaqs: [
       {
         q: 'What are the clues that supply pipe is failing in a house in Springdale?',

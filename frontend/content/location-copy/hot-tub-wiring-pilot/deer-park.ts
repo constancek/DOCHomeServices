@@ -12,7 +12,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'Where should a hot tub go on a lot in Deer Park?',
-      a: 'Pick somewhere level with space for a shutoff you can see from the tub. Close to the house keeps the conduit short, which keeps the price down. We walk the yard with you and plan the route from the panel before quoting.',
+      a: 'Pick somewhere level, with space for a shutoff you can see from the tub. Keeping the spot close to the house also keeps the conduit run short, and a shorter run keeps the price down. We walk the yard with you and plan the route from the panel before quoting, so the figure matches the spot you chose.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Deer Park',
-        body: 'Back patios and small decks by the kitchen door are the usual spots for a tub in Deer Park. Outdoor-rated conduit and gasketed fittings keep water out of the connections through soggy springs and icy winters. The cutoff hangs where a bather can spot it but can’t touch it, all nearby metal is bonded, and nobody fills the tub until the inspection is passed.',
+        body: 'Back patios and small decks by the kitchen door are the usual spots for a tub in Deer Park, which leaves the wiring out in the weather. Outdoor-rated conduit and gasketed fittings keep water out of the connections through soggy springs and icy winters. The cutoff hangs where a bather can spot it but can’t touch it, all nearby metal is bonded, and nobody fills the tub until the inspection is passed.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Hot Tub Wiring',
@@ -44,7 +44,7 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I budget for hot tub wiring in Deer Park?',
-        a: 'Our electrician checks the panel, then hands you one fixed price; nothing begins until you sign. Open positions and headroom in the box, the trench out to the spa, and any upgrade the panel needs are what change it. Qualifying homeowners can finance the job.',
+        a: 'Our electrician checks the panel, then hands you one fixed price, and nothing begins until you sign. What moves that price is the open positions and headroom in the box, the trench out to the spa, and any upgrade the panel needs. If the total lands higher than you planned, qualifying homeowners can finance the job.',
       },
       {
         q: 'How long will the spa wiring take in Deer Park?',

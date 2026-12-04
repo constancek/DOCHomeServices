@@ -4,7 +4,7 @@ export const eastEnd: LocationServiceCopy = {
   localParagraph:
     'An East End no-heat call usually means a gas furnace far younger than the house around it. Census figures show 79.6% of homes here heating with gas from Duke Energy Ohio and 54.4% built before 1940, so the typical job is a later-model furnace squeezed into an old basement and venting up an old flue. Roughly 44.6% of homes are rented, which means the landlord often has the final word on a repair. You see the fault yourself and get the price before work begins.',
   emergencyParagraph:
-    'If an East End furnace quits overnight, look in on whoever is most at risk, whether that’s an infant, a grandparent or a sick housemate. NOAA averages at CVG show roughly 100 nights each year at freezing or below, and pipes in an unheated riverside house can freeze. Gas and electric furnaces get same-day repair on most calls, weekends included.',
+    'If a furnace in the East End quits overnight, look in on whoever is most at risk, whether that’s an infant, a grandparent or a sick housemate. NOAA averages at CVG show roughly 100 nights each year at freezing or below, and pipes in an unheated riverside house can freeze. To keep that from happening, gas and electric furnaces get same-day repair on most calls, weekends included.',
   commonIntro:
     'Gas furnaces in pre-war East End houses, plus basements that took on river water, account for most of our heating calls. The ones we see again and again:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Begin at the East End thermostat: heat mode, new batteries. Next come the breaker, the power switch on or by the furnace, and the filter. Shove the front panel snugly into place, since most furnaces sit idle with it ajar. Warm air again means you can cancel the visit. We’re worth calling when the burner lights and dies or the breaker trips a second time. Gas smell? Hands off every switch, no relighting, out the door, then call the gas company. A carbon monoxide alarm means everybody outside before anything else. Our technician inspects, explains the fault, prices it for your OK and checks the heat after.',
+        body: 'Begin at the thermostat: set it to heat and put in new batteries. Next check the breaker, the power switch on or by the furnace, and the filter, then shove the front panel snugly into place, since most furnaces sit idle with it ajar. If warm air comes back, you can cancel the visit. We’re worth calling when the burner lights and dies or the breaker trips a second time. If you smell gas, keep your hands off every switch, don’t relight anything, get out the door and then call the gas company, and if a carbon monoxide alarm sounds, everybody goes outside before anything else. When our technician reaches your house in East End, they inspect, explain the fault, price it for your OK and check the heat after.',
       },
       {
         title: 'Repair or Replace Your Furnace in East End?',
-        body: 'Decide by the equipment, not the age of the walls. Plenty of pre-war East End homes got their current furnace just a few winters ago, and when that unit’s igniter or blower motor gives out, repair it. A cracked heat exchanger is where repair ends: the crack lets carbon monoxide reach the bedrooms upstairs, so that furnace gets shut down and we price a new one instead of a patch. Swapping a furnace within city limits takes a permit from the City of Cincinnati Department of Buildings & Inspections, and we pull it. Meanwhile, watch the gas bill: rising run times in steady weather mean the furnace is falling behind.',
+        body: 'Decide by the equipment, not the age of the walls. Plenty of pre-war homes in the East End got their current furnace just a few winters ago, and when that unit’s igniter or blower motor gives out, repair it. A cracked heat exchanger is where repair ends: the crack lets carbon monoxide reach the bedrooms upstairs, so that furnace gets shut down and we price a new one instead of a patch. Swapping a furnace within city limits takes a permit from the City of Cincinnati Department of Buildings & Inspections, and we pull it. Before anything fails outright, the gas bill gives early warning, since rising run times in steady weather mean the furnace is falling behind.',
       },
     ],
     whyTitle: 'Why East End Homeowners and Landlords Call Us',
     whyParagraph:
-      'Pre-war houses or newer riverside homes, East End furnaces are routine work for us. Every technician carries a license and insurance and has cleared a background check and drug test, and nothing starts until you approve the flat-rate price.',
+      'Pre-war houses or newer riverside homes, furnaces in the East End are routine work for us. Every technician carries a license and insurance and has cleared a background check and drug test, and nothing starts until you approve the flat-rate price.',
     sharedFaqs: [
       {
         q: 'What will an East End furnace repair cost?',
-        a: 'Nobody can price an East End furnace sight unseen, because the part that failed decides it. A flame sensor that needs cleaning means a brief visit. A worn blower motor or control board in a damp riverside basement is a longer, pricier job. You okay one flat number first, and nights and weekends cost the same as weekdays.',
+        a: 'Nobody can price a furnace in the East End sight unseen, because the part that failed decides it. A flame sensor that needs cleaning means a brief visit, while a worn blower motor or control board in a damp riverside basement is a longer, pricier job. You okay one flat number first, and nights and weekends cost the same as weekdays.',
       },
       {
         q: 'Is my East End furnace worth repairing?',

@@ -4,7 +4,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
     'East Price Hill has two kinds of housing, and only one is usually heated by a boiler. Some parts of the neighborhood were built mostly before 1940, others mostly in the 1960s, and Census figures put 40.1% of all homes at 1939 or earlier. Our boiler calls come from that older stock: radiators in doubles, four-family buildings and larger apartment houses. Homes with ducts belong on our furnace page. For radiators, we find the failed part and price it before work begins.',
   emergencyParagraph:
-    'With about 100 nights a year at or below freezing around Cincinnati (NOAA normals), a boiler outage in East Price Hill seldom lands on a mild night. A cold apartment is hardest on babies, older relatives and anyone who is ill, and long outages can put radiator pipes at risk. Most are seen the same day, weekends too.',
+    'With about 100 nights a year at or below freezing around Cincinnati (NOAA normals), a boiler outage in East Price Hill seldom lands on a mild night. A cold apartment is hardest on babies, older relatives and anyone who is ill, and the longer the boiler sits idle, the more the radiator pipes are at risk. That is why most outages are seen the same day, weekends too.',
   commonIntro:
     'In East Price Hill the boiler calls come from older doubles, small multi-family buildings and apartment houses with one central boiler. What we see most:',
   localFaqs: [
@@ -38,7 +38,7 @@ export const eastPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why East Price Hill Residents and Landlords Call Us',
     whyParagraph:
-      'East Price Hill has more renters than owners and plenty of multi-family buildings. Owners get a flat price to approve before work; tenants get a straight explanation. Every technician is licensed, insured and background-checked.',
+      'East Price Hill has more renters than owners and plenty of multi-family buildings, so we work for both: owners get a flat price to approve before work, and tenants get a straight explanation. Every technician is licensed, insured and background-checked.',
     sharedFaqs: [
       {
         q: 'How much is boiler repair in East Price Hill?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Most Camp Washington AC repairs start with a tenant’s call and need a landlord’s yes. Census figures show 79.4% of households here rent, and much of the housing is two-family houses and small apartment buildings. Nearly all of it went up before 1940, long before central air, so the cooling was fitted in later with line sets run through old walls. Tenants can report what they notice and let us in. The owner hears what failed and approves a set price before anything gets fixed.',
+    'Most AC repairs in Camp Washington start with a tenant’s call and need a landlord’s yes. Census figures show 79.4% of households here rent, and much of the housing is two-family houses and small apartment buildings. Nearly all of it went up before 1940, long before central air, so the cooling was fitted in later with line sets run through old walls. Tenants can report what they notice and let us in, and the owner then hears what failed and approves a set price before anything gets fixed.',
   emergencyParagraph:
-    'Tenants in Camp Washington’s doubles and walk-up apartments rarely have any way to fix a dead AC, and upstairs rooms heat first. Weather Service records for CVG show 21 days a year, on average, at 90 or above. Most Camp Washington no-cool calls get a technician that day, weekends included, for split systems and heat pumps alike.',
+    'Tenants in the doubles and walk-up apartments of Camp Washington rarely have any way to fix a dead AC themselves, and the upstairs rooms heat first. That matters on the hottest days, and Weather Service records for CVG show 21 days a year, on average, at 90 or above. Most no-cool calls in Camp Washington get a technician that day, weekends included, for split systems and heat pumps alike.',
   commonIntro:
     'Camp Washington’s housing went up before 1940, and its central air came decades later, retrofitted into two-family houses and small apartment buildings. What we fix here most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Camp Washington?',
-        body: 'Every Camp Washington home predates the air conditioner inside it, since nothing here was built after 1979. So the equipment nameplate decides. Younger than roughly 12 years with a single bad part, keep it running. Older, with a compressor that’s quit, a new unit is the sounder choice, and we take care of any permit work. In a two-family house, compare both units’ ages before replacing one, because the second may not be far behind. Short of replacement, watch the Duke Energy Ohio bill, since a grimy coil or a slow leak means longer compressor runs for no extra comfort.',
+        body: 'Every home in Camp Washington predates the air conditioner inside it, since nothing here was built after 1979, so the age of the house tells you little and the equipment nameplate decides. If the unit is younger than roughly 12 years and has a single bad part, keep it running. If it is older and the compressor has quit, a new unit is the sounder choice, and we take care of any permit work. In a two-family house, compare both units’ ages before replacing one, because the second may not be far behind. Short of replacement, watch the Duke Energy Ohio bill, since a grimy coil or a slow leak means longer compressor runs for no extra comfort.',
       },
     ],
     whyTitle: 'Why Camp Washington Landlords and Tenants Call Us',
     whyParagraph:
-      'Most Camp Washington homes are rentals, so each repair gets explained to the person living with the problem and the owner paying for it. Prices are agreed in advance, and every technician is background checked.',
+      'Most homes in Camp Washington are rentals, so each repair gets explained both to the person living with the problem and to the owner paying for it. Prices are agreed in advance, and every technician is background checked.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in a Camp Washington rental?',

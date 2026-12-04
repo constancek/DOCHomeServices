@@ -31,7 +31,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Ludlow',
-        body: 'Trading a faded schoolhouse shade or a chipped glass bowl for something new can freshen a room in Ludlow within an afternoon. If it went dark on its own, swap the bulb, work the switch, look for a tripped breaker and make sure no old incandescent dimmer is fighting the LED. Once the old fixture is off, we look at what holds the box, whether the rubber or cloth on the wires has gone brittle and whether any ground is there. Problems get fixed to code. Then the new piece is fastened, spliced and switched on to show you it works.',
+        body: 'Trading a faded schoolhouse shade or a chipped glass bowl for something new can freshen a room in Ludlow within an afternoon. If the old fixture went dark on its own rather than going out of style, first swap the bulb, work the switch, look for a tripped breaker and make sure no old incandescent dimmer is fighting the LED. Once the old fixture is off, we look at what holds the box, whether the rubber or cloth on the wires has gone brittle and whether any ground is there, and any problems get fixed to code. Then the new piece is fastened, spliced and switched on to show you it works.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Ludlow',
@@ -39,16 +39,16 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Ludlow',
-        body: 'Practically all new fixtures take LED bulbs, putting out bright, even light on less electricity, running cool and lasting a very long time. A narrow kitchen in town does well with one strong ceiling light and a second one above the sink. Dining rooms need the fixture over the table, and a long front hall wants light from end to end.',
+        body: 'Practically all new fixtures take LED bulbs, which put out bright, even light on less electricity, run cool and last a very long time. With that much light from each fixture, placement does most of the work. A narrow kitchen in Ludlow does well with one strong ceiling light and a second above the sink, a dining room needs its fixture over the table, and a long front hall wants light from end to end.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians on our crew check what the box is tied to, test for ground and inspect old splices first in Ludlow. Every fixture gets listed support, code-correct wiring and a written price before work.',
+      'In Ludlow, the licensed electricians on our crew check what the box is tied to, test for ground and inspect old splices first. Then every fixture gets listed support and code-correct wiring, at a written price agreed before work.',
     sharedFaqs: [
       {
         q: 'How much is a light fixture installation in Ludlow?',
-        a: 'One flat price, set after we see inside the box. Weight and style of the fixture drive it, together with a pan too weak to keep, the presence of a ground, and whether we reuse the old spot. Qualifying homeowners relighting several rooms can finance the work.',
+        a: 'One flat price, set after we see inside the box. The weight and style of the fixture drive it, along with a pan too weak to keep, whether a ground is present, and whether we reuse the old spot. Qualifying homeowners relighting several rooms can finance the work.',
       },
       {
         q: 'How long does it take to hang a light in an older house?',

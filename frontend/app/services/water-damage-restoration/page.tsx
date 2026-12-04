@@ -254,7 +254,7 @@ export default function WaterDamageRestorationPage() {
               after flood plumbing
             </Link>{' '}
             to check the system a flood left behind,{' '}
-            <Link href="/services/leak-detection" className="font-semibold text-brand-600 underline">
+            <Link href="/services/leak-detection-repair" className="font-semibold text-brand-600 underline">
               leak detection
             </Link>{' '}
             when the source is hidden,{' '}

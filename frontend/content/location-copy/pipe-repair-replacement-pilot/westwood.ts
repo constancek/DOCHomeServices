@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'In Westwood, the city’s biggest neighborhood, pipe work splits between postwar houses and a large stock of apartment buildings. Census figures show about two homes in three rented and more than four units in ten inside buildings of five or more apartments, while most houses went up from the 1940s through the 1970s. So we see rust-choked galvanized in the houses and leaks that wander from one flat into the next. Tenants should tell management, and owners approve a written flat figure before anything is opened.',
   emergencyParagraph:
-    'Water from a burst line upstairs can pour into the flats beneath before the main gets shut. Damp that lingers breeds mold, worst for anyone with asthma. When January lows near 23°F settle in, a line inside an outer wall can freeze and split. In Westwood, our plumbers reach most ruptures the same day, Saturdays and Sundays as well.',
+    'Water from a burst line upstairs can pour into the apartments beneath before the main gets shut, and the damp that lingers afterward breeds mold, worst for anyone with asthma. Freezing is a common trigger, since once January lows near 23°F settle in, a line inside an outer wall can freeze and split. In Westwood, our plumbers reach most ruptures the same day, Saturdays and Sundays as well.',
   commonIntro:
     'From the postwar houses to the big apartment buildings, a failing pipe in Westwood usually shows itself in one of these ways.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westwood: LocationServiceCopy = {
     },
     {
       q: 'Should a 1950s house in Westwood have its galvanized pipe replaced?',
-      a: 'Not necessarily in one go. With decent pressure and a single drip, we splice that section. With flow fading in every room or leaks recurring, the steel is closing up throughout, and swapping the main runs is the better buy. We saw out a short piece so you can peer inside it yourself.',
+      a: 'Not necessarily in one go, because it depends on how the steel is behaving. With decent pressure and a single drip, we splice that section. With flow fading in every room or leaks recurring, the steel is closing up throughout, and swapping the main runs is the better buy. To help you decide, we saw out a short piece so you can peer inside it yourself.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Westwood',
-        body: 'If the fault is one union, stop or short length, we splice that and keep everything else in service. Galvanized that has closed up end to end, or a stack rusted through or cracked, gets that run renewed. Trenchless tools can sometimes replace a buried line under a slab or floor with less demolition, when the route permits. Repiping an entire house or building is reserved for widespread failure. The owner signs off on a written figure first, we pull the permit where code requires one, and each splice is pressure-tested before the walls go back.',
+        body: 'The repair matches how far the damage goes. If the fault is one union, stop or short length, we splice that and keep everything else in service. Galvanized that has closed up end to end, or a stack rusted through or cracked, gets that run renewed. For a buried line under a slab or floor, trenchless tools can sometimes do the replacement with less demolition, when the route permits. Repiping an entire house or building is reserved for widespread failure. Whatever the scope, the owner signs off on a written figure first, we pull the permit where code requires one, and each splice is pressure-tested before the walls go back.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Westwood',

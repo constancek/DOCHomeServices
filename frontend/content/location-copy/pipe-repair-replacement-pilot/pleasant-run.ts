@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRun: LocationServiceCopy = {
   localParagraph:
-    'Out in Colerain Township, our pipe calls to Pleasant Run have seldom involved rotten century-old iron. Census figures give a median build year of 1974, and no house here predates the Second World War, so what fails is a soldered elbow, a stiff stop valve or a copper branch that iced up inside an exterior wall. Close to nine in ten are owner-lived detached houses. Before a saw touches drywall, you see the bad spot and sign off on a written flat price.',
+    'Out in Colerain Township, our pipe calls to Pleasant Run have seldom involved rotten century-old iron. Census figures give a median build year of 1974, and no house here predates the Second World War, so what fails is a soldered elbow, a stiff stop valve or a copper branch that iced up inside an exterior wall. Close to nine in ten are owner-lived detached houses, so the person who meets us at the door is usually the one deciding on the fix. Before a saw touches drywall, you see the bad spot and sign off on a written flat price.',
   emergencyParagraph:
-    'When a copper line bursts somewhere in Pleasant Run, only the main stop halts it. Soggy drywall and carpet can sprout mold, which troubles asthmatic lungs most. NOAA normals peg the January low around 23°F, and an exterior wall gives copper little shelter. Our plumbers reach most bursts the same day, Saturdays and Sundays alike.',
+    'When a copper line bursts somewhere in Pleasant Run, only the main stop halts it, so find that valve first. Water left sitting in drywall and carpet can sprout mold, which troubles asthmatic lungs most. Cold raises the odds of a burst: NOAA normals peg the January low around 23°F, and an exterior wall gives copper little shelter. Our plumbers reach most bursts the same day, Saturdays and Sundays alike.',
   commonIntro:
     'Plumbing from the late sixties and seventies around Pleasant Run tends to betray itself through these four clues.',
   localFaqs: [

@@ -32,7 +32,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Fairfield',
-        body: 'Run through three checks in Fairfield before booking anyone. Find every GFCI, including the one in the garage and the one by the patio door, and push reset, since a single trip can kill receptacles in other rooms. Open the breaker panel and look for a handle pointing the wrong way. Flip each wall switch near the dead plug, because some switches feed a receptacle rather than a fixture. If power returns, keep your money. Upgrading to USB ports or a smart switch adds handiness but repairs nothing. A plug point that’s warm, humming, blackened or spitting sparks, or a breaker that kicks off again once reset, needs an electrician.',
+        body: 'Run through three checks in Fairfield before booking anyone. Find every GFCI, including the one in the garage and the one by the patio door, and push reset, since a single trip can kill receptacles in other rooms. Open the breaker panel and look for a handle pointing the wrong way. Flip each wall switch near the dead plug, because some switches feed a receptacle rather than a fixture. If power returns, keep your money, and know that swapping in USB ports or a smart switch at that point adds handiness but repairs nothing. What does need an electrician is a plug point that’s warm, humming, blackened or spitting sparks, or a breaker that kicks off again once reset.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Fairfield',
@@ -41,7 +41,7 @@ export const fairfield: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Switches and Outlets',
     whyParagraph:
-      'A licensed electrician with a tester works from the receptacle back to the breakers. If a reset or one new device does it, we tell you. Bigger fixes get a flat price first, then proper grounding to code.',
+      'A licensed electrician with a tester works from the receptacle back to the breakers to find where the fault actually sits. If a reset or one new device does it, we tell you. Bigger fixes get a flat price first, then proper grounding to code.',
     sharedFaqs: [
       {
         q: 'How do you put a price on outlet work in Fairfield?',

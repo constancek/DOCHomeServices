@@ -33,11 +33,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Delhi Hills',
-        body: 'In Delhi Hills, mast damage usually starts with a falling limb. It lands on the wires from the pole, and that pull goes into the pipe on your house, since the pole is far sturdier. Wind over a season does the same quietly. What makes it serious is a loosened seal at the shingles or a loose wire bracket, letting rain inside and giving the utility reason to keep the power off. Insurance, not the utility, deals with storm damage on the homeowner’s side. After branches fall, check from the driveway that the pipe is vertical, the cap tight against the house and the meter flush.',
+        body: 'In Delhi Hills, mast damage usually starts with a falling limb. It lands on the wires from the pole, and because the pole is far sturdier, the pull goes into the pipe on your house. A season of wind does the same thing quietly. It turns serious when the seal at the shingles loosens or a wire bracket works free, letting rain inside and giving the utility reason to keep the power off. Storm damage on the homeowner’s side is for your insurer to handle, not the utility. When branches have come down, walk to the driveway and check that the pipe is vertical, the cap tight against the house and the meter flush.',
       },
       {
         title: 'The Utility’s Side and Yours in Delhi Hills',
-        body: 'In Delhi Hills, everything from the cap down to the meter base belongs to the homeowner, including the mast, riser and cable. The utility’s job is cutting power before we start and restoring it after. It disconnects, we spend a single day on the work, Inspection Bureau, Inc. (IBI) inspects it, and power comes back on. We file the permit at booking so those steps don’t stall.',
+        body: 'In Delhi Hills, everything from the cap down to the meter base belongs to the homeowner, mast, riser and cable included, which leaves the utility with one job, cutting power before we start and turning it back on after. Once it disconnects, we spend a single day on the work, Inspection Bureau, Inc. (IBI) inspects it, and the power returns. Filing the permit at booking keeps that chain from stalling.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Mast Repair',

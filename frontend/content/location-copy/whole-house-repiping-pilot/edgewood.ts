@@ -35,7 +35,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Edgewood',
-        body: 'Families stay put during the job. Crews advance a room at a time, water runs except during brief tie-ins, and bigger detached houses here lean toward the longer end of a few days to a week depending on home size. You hear what comes next at every stage, and floors get swept before we go. Old pipe and offcuts leave in our truck.',
+        body: 'Families stay put during the job. Crews advance a room at a time, and water runs except during brief tie-ins. Bigger detached houses here lean toward the longer end of a few days to a week depending on home size, so you hear what comes next at every stage. The house is left tidy too: floors get swept before we go, and old pipe and offcuts leave in our truck.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'What sets the cost of repiping in Edgewood?',
-        a: 'House size, the count of fixtures and PEX versus copper. We don’t guess by phone. After the survey, a written figure arrives for your approval before work, and financing is offered for those who prefer it.',
+        a: 'House size, the count of fixtures and PEX versus copper set it, which is why we don’t guess by phone. After the survey, a written figure arrives for your approval before work, and financing is offered for those who prefer it.',
       },
     ],
   },

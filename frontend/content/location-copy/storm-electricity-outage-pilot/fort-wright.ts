@@ -14,7 +14,7 @@ export const fortWright: LocationServiceCopy = {
     },
     {
       q: 'I rent in Fort Wright. Who arranges the repair if the storm damaged the meter?',
-      a: 'The owner does. Write your landlord a short note with photos of the damage, shot from well back, and keep it. In apartment and condo buildings, shared meters and exterior walls might need the association’s okay before anything is replaced.',
+      a: 'The owner does. Write your landlord a short note with photos of the damage, shot from well back, and keep a copy. In apartment and condo buildings, the owner may also need the association’s okay before shared meters or exterior walls are replaced.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Fort Wright',
-        body: 'Across the road, lamps glow in every window and yours stay black. The utility’s property runs from the poles through the service line, overhead or buried, to the meter, and that’s what its crews restore. Your share is the weatherhead, riser and attachment hardware, plus the meter box and panel, and owning that box surprises most people. Storm damage on any of it means no reconnect until it’s repaired by a licensed electrician and signed off by an inspector. We photograph everything, make the repair, file the permit, book the inspection, and the utility hooks you back up.',
+        body: 'Across the road, lamps glow in every window and yours stay black, which points to equipment on your side of the meter. The utility’s property runs from the poles through the service line, overhead or buried, to the meter, and that’s what its crews restore. Your share is the weatherhead, riser and attachment hardware, plus the meter box and panel, and owning that box surprises most people in Fort Wright. Storm damage on any of it means no reconnect until it’s repaired by a licensed electrician and signed off by an inspector. We photograph everything, make the repair, file the permit and book the inspection, and once it passes, the utility hooks you back up.',
       },
       {
         title: 'Storm Safety Before the Repair in Fort Wright',
@@ -46,11 +46,11 @@ export const fortWright: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is the rest of the street on while my house in Fort Wright is off?',
-        a: 'Utility crews put back what the utility owns and go no further than the meter. If your meter box was wrenched off, the mast bent or the entrance cable chewed up, they won’t risk energising it. The house waits on a repair by a licensed electrician and an inspector’s sign-off.',
+        a: 'Utility crews put back what the utility owns and go no further than the meter. If your meter box was wrenched off, the mast bent or the entrance cable chewed up, that damage sits on your side of the meter, and they won’t risk energizing it. The house waits on a repair by a licensed electrician and an inspector’s sign-off.',
       },
       {
         q: 'What does my insurance company need after storm damage in Fort Wright?',
-        a: 'Anything the storm broke on the owner’s side of the service is a matter between you and your insurer. Adjusters generally want pictures from before the repair and an invoice that lists each item, and we supply both. Qualifying homeowners can also finance the work.',
+        a: 'Anything the storm broke on the owner’s side of the service is a matter between you and your insurer. Adjusters generally want pictures from before the repair and an invoice that lists each item, and we supply both so the claim has what it needs. Whatever the claim ends up covering, qualifying homeowners can also finance the work.',
       },
       {
         q: 'How quickly can an electrician come to Fort Wright after a storm?',

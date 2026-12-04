@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'College Hill AC repair often comes down to which system you have. Census figures put 39.1% of homes here on electric heat, which usually means one heat pump handles cooling and heating, so a summer failure can cost you heat later too. Houses run from prewar to the late 1960s, with ducts often sized for a furnace. Owners and renters split about evenly, so tenants should report it to the landlord first. We find what failed and price it before any work starts.',
+    'AC repair in College Hill often comes down to which system you have. Census figures put 39.1% of homes here on electric heat, which usually means one heat pump handles cooling and heating, so a summer failure can cost you heat later too. Houses run from prewar to the late 1960s, with ducts often sized for a furnace rather than for cooling. Owners and renters split about evenly, so tenants should report a failure to the landlord first. Either way, we find what failed and price it before any work starts.',
   emergencyParagraph:
-    'When a heat pump fails in July, a College Hill home loses cooling now and heat later. The National Weather Service puts Cincinnati’s yearly average at 21 days of 90 degrees or higher, and top floors in larger apartment buildings heat up first. Our technicians fix heat pumps and central air, often the same day, Saturdays and Sundays included.',
+    'When a heat pump fails in July, a home in College Hill loses cooling now and heat later. The National Weather Service puts Cincinnati’s yearly average at 21 days of 90 degrees or higher, and on those days top floors in larger apartment buildings heat up first. Our technicians fix heat pumps and central air, often the same day, Saturdays and Sundays included.',
   commonIntro:
     'College Hill houses run from prewar to the late 1960s, and many cool with a heat pump rather than a coil sitting on a gas furnace. The repairs we see most often:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC or Heat Pump in College Hill?',
-        body: 'Because a heat pump runs in every season, it wears out sooner than an air conditioner that sits idle all winter. If it is younger than about 10 to 12 years and one part has failed, repair it. Beyond that age, a dead compressor or reversing valve generally makes replacement the better buy. In a 1960s house, we also check whether the existing ducts can move the airflow new equipment requires. Inside city limits, replacement takes a City of Cincinnati mechanical permit, which we arrange. Meanwhile, a heat pump low on refrigerant falls back on its electric backup heat in winter, which shows on the Duke Energy Ohio bill.',
+        body: 'Because a heat pump runs in every season, it wears out sooner than an air conditioner that sits idle all winter. If it is younger than about 10 to 12 years and one part has failed, repair it. Beyond that age, a dead compressor or reversing valve generally makes replacement the better buy. In a 1960s house, we also check whether the existing ducts can move the airflow new equipment requires. Inside city limits, replacement takes a City of Cincinnati mechanical permit, which we arrange. Watch the bills in the meantime, because a heat pump low on refrigerant falls back on its electric backup heat in winter, which shows on the Duke Energy Ohio bill.',
       },
     ],
     whyTitle: 'Why College Hill Homeowners Call Us',
@@ -42,7 +42,7 @@ export const collegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How does AC repair pricing work in College Hill?',
-        a: 'Only after the fault is found. Swapping a heat pump’s capacitor is a short visit, while tracing a refrigerant leak in an older basement coil takes longer. The flat-rate price is yours to approve before anything starts, and we add no overtime fees for weekend visits.',
+        a: 'We price it only after the fault is found, because the work behind one symptom can vary a lot. Swapping a heat pump’s capacitor is a short visit, while tracing a refrigerant leak in an older basement coil takes longer. The flat-rate price is yours to approve before anything starts, and we add no overtime fees for weekend visits.',
       },
       {
         q: 'When does a College Hill AC or heat pump need replacing instead of repair?',

@@ -4,13 +4,13 @@ export const millville: LocationServiceCopy = {
   localParagraph:
     'In Millville, a typical storm call starts with a generator running in the driveway and a house that stayed dark because the meter, mast or panel was damaged. According to the Census, half the village’s homes were built by 1958, and nearly every one is a detached house, so masts through the roof, original entrance cable and older panels turn up often, and a storm that bends one usually strains the rest. We photograph everything and set the price before any repair starts.',
   emergencyParagraph:
-    'A storm outage leaves a house in Millville without heat, cooling or a working sump pump, and after the Indian Creek flooding in March 2026, nobody here needs that explained. Any downed line is a call for 911 and your utility first. The next morning is packed, but most calls still get an electrician that day, weekends too.',
+    'A storm outage leaves a house in Millville without heat, cooling or a working sump pump, and after the Indian Creek flooding in March 2026, nobody here needs that explained. If a line is down, call 911 and your utility first, and once it’s safe, call us. The next morning is packed, but most calls still get an electrician that day, weekends too.',
   commonIntro:
     'Here are the storm repairs we make most often on the older houses of Millville:',
   localFaqs: [
     {
       q: 'How should we run a generator in Millville while we wait for the repair?',
-      a: 'Set it up outdoors, a good distance from the windows and doors, and plug appliances directly into it. Never back-feed the house through an outlet or the panel without a transfer switch, since that can energise the line and kill a lineworker. Switch it off and let it cool down before refuelling.',
+      a: 'Set it up outdoors, a good distance from the windows and doors, and plug appliances directly into it. Never back-feed the house through an outlet or the panel without a transfer switch, since that can energize the line and kill a lineworker. When the tank runs low, switch it off and let it cool down before refueling.',
     },
     {
       q: 'What gets repaired after a storm bends the roof mast on our house in Millville?',
@@ -29,7 +29,7 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Millville',
-        body: 'From a dark front room in Millville, you can watch the neighbours along Ross Hanover Road switch their lamps back on. Being the only house out means the storm has hurt something you own, somewhere between the weatherhead outside and the breaker panel inside. The utility gets its own wires back up, but it won’t send power into a box ripped off the wall or a mast bent over until it’s been put right by a licensed electrician and, in most cases, an inspector has looked. We take photographs, make the repair, file the permit, get the inspection on the calendar and set up the reconnect.',
+        body: 'From a dark front room in Millville, you can watch the neighbors along Ross Hanover Road switch their lamps back on. Being the only house out means the storm has hurt something you own, somewhere between the weatherhead outside and the breaker panel inside. The utility gets its own wires back up, but it won’t send power into a box ripped off the wall or a mast bent over until it’s been put right by a licensed electrician and, in most cases, an inspector has looked. So we take photographs, make the repair, file the permit, get the inspection on the calendar and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Millville',
@@ -50,7 +50,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'What will the insurance company want to see after storm damage in Millville?',
-        a: 'An adjuster will want photos taken before anything was touched and an invoice that splits out parts and labour. In Millville, as anywhere, storm damage on the homeowner’s side goes on your own policy, not the utility’s. Our photos come first, before a single fitting is loosened, and qualifying homeowners can finance the work.',
+        a: 'An adjuster will want photos taken before anything was touched and an invoice that splits out parts and labor. In Millville, as anywhere, storm damage on the homeowner’s side goes on your own policy, not the utility’s. Our photos come first, before a single fitting is loosened, and qualifying homeowners can finance the work.',
       },
       {
         q: 'How soon can an electrician come out to Millville after a storm?',

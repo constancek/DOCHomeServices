@@ -12,7 +12,7 @@ export const covedale: LocationServiceCopy = {
     },
     {
       q: 'Is a 1950s house in Covedale worth inspecting before I buy?',
-      a: 'Usually, yes, if nobody has touched the electrical in decades. Those panels were sized for a different kind of house, and a buyer adding central air, a heat pump or an EV charger often runs out of room. A report before you close shows what to expect. Ohio doesn’t require one to sell.',
+      a: 'Usually, yes, if nobody has touched the electrical in decades. Those panels were sized for a different kind of house, and a buyer adding central air, a heat pump or an EV charger often runs out of room. A report before you close shows what to expect, even though Ohio doesn’t require one to sell.',
     },
     {
       q: 'I rent out a house on the city side of Covedale. What must I keep up?',
@@ -35,7 +35,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Covedale?',
-        body: 'The findings decide. Loose terminations, a worn-out breaker and a bathroom without GFCI protection are repairs. A 1950s panel without space or capacity for a heat pump or car charger is a panel replacement. In the older houses on the city side, if cloth or knob-and-tube wiring still runs most rooms, we price a rewire beside spot repairs and you weigh them. The permit goes to Cincinnati’s Department of Buildings & Inspections or to IBI, depending on the address. You don’t have to hire us for any of it.',
+        body: 'The findings decide. Loose terminations, a worn-out breaker and a bathroom without GFCI protection are repairs. A 1950s panel without space or capacity for a heat pump or car charger is a panel replacement, since adding those loads would overrun it. The biggest call comes in the older houses on the city side of Covedale: if cloth or knob-and-tube wiring still runs most rooms, we price a rewire beside spot repairs and you weigh them. Whichever way you go, the permit goes to Cincinnati’s Department of Buildings & Inspections or to IBI, depending on the address. You don’t have to hire us for any of it.',
       },
     ],
     whyTitle: 'Why Covedale Homeowners Call Us',

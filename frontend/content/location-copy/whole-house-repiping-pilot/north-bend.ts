@@ -27,7 +27,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in North Bend',
-        body: 'In older houses, the headline benefits are clearer water and dependable pressure. Galvanized steel that has corroded inside gives a brown tint along with a feeble stream, and fresh lines cure both together. In newer houses, repiping mostly stops a run of leaks at failing fittings before one soaks a ceiling. Our plumbers install PEX or copper sized for the house and made to endure. Since about four in five homes are owner-occupied in North Bend, many households also prize the boost to resale value when they eventually sell.',
+        body: 'In older houses, the headline benefits are clearer water and dependable pressure. Galvanized steel that has corroded inside gives a brown tint along with a feeble stream, and fresh lines cure both together. In newer houses, repiping mostly stops a run of leaks at failing fittings before one soaks a ceiling. Our plumbers install PEX or copper sized for the house and made to endure, and lines like that still count for something on the day the house changes hands. Since about four in five homes are owner-occupied in North Bend, many households prize that boost to resale value when they eventually sell.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in North Bend',
@@ -52,7 +52,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         q: 'How much does it cost to repipe a house in North Bend?',
-        a: 'Square footage, the number of fixtures drawing water and PEX versus copper set the price. Inspection always comes before pricing, followed by an itemized written estimate that needs your approval. Phone quotes are something we skip, and financing is offered.',
+        a: 'Square footage, the number of fixtures drawing water and PEX versus copper set the price. Those vary too much for phone quotes, so inspection always comes before pricing, followed by an itemized written estimate that needs your approval, and financing is offered.',
       },
     ],
   },

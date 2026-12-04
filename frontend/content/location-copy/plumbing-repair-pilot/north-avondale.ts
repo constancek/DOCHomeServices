@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'In North Avondale, the plumbing calls we take usually trace back to houses built before the war, such as a toilet that cycles on its own, a bathroom faucet with a tired stem or thin flow on the top floor. The Census places about two in three homes at 1939 or earlier, and about a third sit in apartment buildings, where tenants should tell the landlord or manager, who books the visit. You hear the cause and a set price before any work goes ahead.',
   emergencyParagraph:
-    'Upstairs, an overflowing toilet or a supply line that lets go can soak through to the ceiling beneath, and the brown patch grows hour by hour. A soaked floor is where an elderly parent falls. Close the nearest shutoff. After the first freeze, around October 25, lines in outside walls can freeze. Same-day repair is usual, weekends included.',
+    'Upstairs, an overflowing toilet or a supply line that lets go can soak through to the ceiling beneath, and the brown patch grows hour by hour while the floor above turns slick, which is where an elderly parent falls. Close the nearest shutoff first. Cold brings its own risk, since after the first freeze, around October 25, lines in outside walls can freeze. Same-day repair is usual, weekends included.',
   commonIntro:
     'Across the big old houses and apartment blocks of North Avondale, these four turn up again and again:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in North Avondale',
-        body: 'Scale clogs the screen in a faucet’s tip, so one weak tap often needs only that screen soaked or swapped. When every tap in a big old house is weak, look upstream to a supply line or valve. A kitchen sink that keeps backing up may be holding debris in its bend or further down. Knowing which keeps the repair from failing again, and checkups let landlords find small faults before a tenant has to.',
+        body: 'Scale clogs the screen in a faucet’s tip, so one weak tap often needs only that screen soaked or swapped. When every tap in a big old house is weak, the cause sits upstream, in a supply line or valve. A kitchen sink that keeps backing up may be holding debris in its bend or further down the line. Knowing which of these you have keeps the repair from failing again, and for landlords, checkups find small faults like these before a tenant has to.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Plumbing Repair',
     whyParagraph:
-      'Plumbers with a license who chase down why a fixture or line gave out and say so before touching anything. The price is agreed first, and most jobs in North Avondale are wrapped up in one trip, usually that day.',
+      'Our plumbers are licensed, and they chase down why a fixture or line gave out and tell you before touching anything. The price is agreed first, and most jobs in North Avondale are wrapped up in one trip, usually that day.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems do you repair in North Avondale?',

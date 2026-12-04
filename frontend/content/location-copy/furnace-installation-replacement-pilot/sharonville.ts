@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Only half the homes in Sharonville are detached houses, and 42.9% of households rent, Census figures show. The houses, mostly built from the 1960s into the 1990s, keep the furnace in a basement or utility room with its vent already run, so a swap is direct. Apartment furnaces sit in closets, and the owner decides when to replace them. Over a third of homes heat with electricity, which also covers heat pumps. Whoever approves the job sees the price first, and we say when a repair is enough.',
+    'Only half the homes in Sharonville are detached houses, and 42.9% of households rent, Census figures show. The houses, mostly built from the 1960s into the 1990s, keep the furnace in a basement or utility room with its vent already run, so a swap is direct. Apartment furnaces sit in closets, and the owner decides when to replace them. Over a third of homes heat with electricity, a share that also covers heat pumps, so not every swap here is gas. Whoever approves the job sees the price first, and we say when a repair is enough.',
   emergencyParagraph:
-    'About 100 nights a year dip below freezing here, and infants and older tenants feel it first. Anyone who smells gas should head for the parking lot, switches untouched, and call the gas company. Nobody lingers after a carbon monoxide alarm. A cracked exchanger keeps the furnace shut. Stocked sizes usually go in the day you call, weekends included.',
+    'About 100 nights a year dip below freezing here, and infants and older tenants feel a dead furnace first. Anyone who smells gas should head for the parking lot without touching a switch and call the gas company from there, and a carbon monoxide alarm calls for the same exit, with nobody lingering. A cracked exchanger keeps the furnace shut until it is replaced, so we move fast: stocked sizes usually go in the day you call, weekends included.',
   commonIntro:
     'From basement furnaces in houses to closet units in apartments around Sharonville, these are the signs that usually end in a replacement:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Sharonville, and When a Repair Will Do',
-        body: 'Whether a furnace in Sharonville gets fixed or replaced depends on the furnace itself. A younger unit with a dead igniter or tired blower motor gets a repair, and we stop there. We’d go with new when the heat exchanger has cracked, since carbon monoxide can get past a crack and the furnace stays off. The same goes for a third or fourth breakdown, discontinued parts, or back bedrooms that stay cold. Fall swaps spare some owners a January scramble. For landlords, a closet unit that fails twice a winter often costs more in tenant calls than a new one. You get two prices and make the call.',
+        body: 'Whether a furnace in Sharonville gets fixed or replaced depends on the furnace itself. A younger unit with a dead igniter or tired blower motor gets a repair, and we stop there. We’d go with new when the heat exchanger has cracked, since carbon monoxide can get past a crack, and in that case the furnace stays off. The same goes for a third or fourth breakdown, discontinued parts, or back bedrooms that stay cold. Timing counts as well, since fall swaps spare some owners a January scramble, and for landlords, a closet unit that fails twice a winter often costs more in tenant calls than a new one. You get two prices and make the call.',
       },
       {
         title: 'Choosing the Right New Furnace in Sharonville',
@@ -37,7 +37,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Sharonville',
-        body: 'Paying for a new furnace in Sharonville can be spread out. On approval the credit answer is instant, and early payoff carries no penalty. You sign the flat price before anything is disconnected, so a furnace that quits on a freezing night gets replaced instead of waiting on a savings account. Landlords swapping furnaces in a handful of units can finance each one. Ask about it when we quote.',
+        body: 'Paying for a new furnace in Sharonville can be spread out, so a furnace that quits on a freezing night gets replaced instead of waiting on a savings account. On approval the credit answer is instant, and early payoff carries no penalty. You sign the flat price before anything is disconnected, and the financing is set up around that figure. Landlords swapping furnaces in a handful of units can finance each one, so ask about it when we quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for Furnace Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'In Norwood, the fixture that keeps eating bulbs is our most frequent LED call. Census figures say two dwellings in three predate 1940 and barely any were built this century, so sockets have worn, globes trap heat and many switch plates hide dimmers from the incandescent age. A quarter of homes sit in buildings of two to four units off Montgomery Road, where porch and stair lamps burn half the night. We trace each socket, control and run, and you get a price before a screw turns.',
+    'In Norwood, the fixture that keeps eating bulbs is our most frequent LED call, and the housing explains why. Census figures say two dwellings in three predate 1940 and barely any were built this century, so sockets have worn, globes trap heat and many switch plates hide dimmers from the incandescent age. A quarter of homes sit in buildings of two to four units off Montgomery Road, where porch and stair lamps burn half the night. We trace each socket, control and run, and you get a price before a screw turns.',
   commonIntro:
     'Most calls from landlords and owners in Norwood are about something on this list.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Norwood',
-        body: 'For homeowners in Norwood, the push toward LED is usually money or gloom, lights that cost too much to run or never get bright enough. Old bulbs heated a filament and wasted most of their power as warmth. An LED lets current pass through a semiconductor that emits light straight away, so it sips electricity, keeps going for years and holds an even output. Our first step is watching how you use the room. From there we propose fixtures and positions, maybe recessed LED across a kitchen ceiling or brighter units in a basement, plan the connections, hang them, measure brightness and confirm code.',
+        body: 'For homeowners in Norwood, the push toward LED is usually money or gloom, lights that cost too much to run or never get bright enough. Old bulbs heated a filament and wasted most of their power as warmth. An LED lets current pass through a semiconductor that emits light straight away, so it sips electricity, keeps going for years and holds an even output. Before suggesting any of it, we watch how you use the room, then propose fixtures and positions, maybe recessed LED across a kitchen ceiling or brighter units in a basement, plan the connections, hang them, measure brightness and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Norwood',
@@ -44,7 +44,7 @@ export const norwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to move a house in Norwood to LED?',
-        a: 'LED fixtures cost little now. The bill comes from labour and wiring, which might mean recessed housings, a cupboard strip, a dedicated circuit or dimmers that won’t work with LED. You hear a single flat price before we begin, based on how many fixtures, how awkward the install is and which lighting type. Financing exists for qualifying homeowners.',
+        a: 'You hear a single flat price before we begin, and most of it is labor and wiring rather than fixtures, since LED fixtures cost little now. That wiring might mean recessed housings, a cupboard strip, a dedicated circuit or replacing dimmers that won’t work with LED. The price rests on how many fixtures, how awkward the install is and which lighting type, and financing exists for qualifying homeowners.',
       },
       {
         q: 'Why did my lights start blinking after I put in LED bulbs?',

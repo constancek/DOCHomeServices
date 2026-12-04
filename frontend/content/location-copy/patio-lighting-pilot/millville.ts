@@ -27,15 +27,15 @@ export const millville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Millville',
-        body: 'For a 1950s slab in Millville, we often pair two sconces on the siding with a line of café bulbs overhead. Those bulbs clip to a taut steel messenger wire, and a strain-relief grip at each end stops wind from tugging the sockets. On a raised deck, riser lights and a strip tucked under the top rail keep feet safe without shining in anyone’s face. Fixtures exposed to rain carry a wet listing, and ones tucked under the porch ceiling need only a damp listing. When a string goes dead, tap the GFCI reset, flip the breaker and scan for one broken socket.',
+        body: 'For a 1950s slab in Millville, we often pair two sconces on the siding with a line of café bulbs overhead. Those bulbs clip to a taut steel messenger wire, and a strain-relief grip at each end stops wind from tugging the sockets. On a raised deck, riser lights and a strip tucked under the top rail keep feet safe without shining in anyone’s face. Where each fixture sits decides its rating: ones exposed to rain carry a wet listing, while ones tucked under the porch ceiling need only a damp listing. If a string ever goes dead, check the simple things first: tap the GFCI reset, flip the breaker and scan for one broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Millville',
-        body: 'Neighbours here grill and linger, so the plan puts crisp light on the cooking surface and the table, a gentler wash on the chairs and a marker at every step and slab edge. We begin by asking who uses the yard and when, sketch fixture spots with you, then wire them to code and dim or aim them with you on the slab after dark. One quiet light on a maple or a flower bed past the patio stops the yard behind it from feeling like a wall. We finish most of these in a single day.',
+        body: 'Neighbors here grill and linger, so the plan puts crisp light on the cooking surface and the table, a gentler wash on the chairs and a marker at every step and slab edge. We begin by asking who uses the yard and when, sketch fixture spots with you, then wire them to code and dim or aim them with you on the slab after dark. One quiet light on a maple or a flower bed past the patio stops the yard behind it from feeling like a wall. We finish most of these in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Millville',
-        body: 'Without an outlet near the chairs, we bring a fresh circuit out, either under a sliver of lifted turf or along the soffit, and that line item reaches you before any shovel does. A switch beside the kitchen door can run the lot. GFCI guards every new run, splices live in sealed outdoor boxes, and NOAA records about 100 nights a year at or below freezing here. We pull the permit where one is needed.',
+        body: 'Without an outlet near the chairs, we bring a fresh circuit out, either under a sliver of lifted turf or along the soffit, and that line item reaches you before any shovel does. Once it’s in, a switch beside the kitchen door can run the lot. Because NOAA records about 100 nights a year at or below freezing here, the outdoor parts are built for it: GFCI guards every new run and splices live in sealed outdoor boxes. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Patio Lighting',
@@ -44,11 +44,11 @@ export const millville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price of patio lighting in Millville?',
-        a: 'Four things move it. Those are the fixtures themselves, whether an outdoor outlet already sits near the seating, the distance a fresh circuit must travel and whether a wall switch inside is wanted. A slab tight against the kitchen wall comes in lower. You see one flat figure first, and qualifying homeowners can finance it.',
+        a: 'Four things move it, which are the fixtures themselves, whether an outdoor outlet already sits near the seating, the distance a fresh circuit must travel and whether a wall switch inside is wanted. Because of that third point, a slab tight against the kitchen wall comes in lower. You see one flat figure first, and qualifying homeowners can finance it.',
       },
       {
         q: 'In Millville, will patio lighting work leave a mess in the yard?',
-        a: 'Usually very little. We finish most jobs here in a single day. A brand-new circuit can mean slicing a narrow line of turf and laying it back, or opening part of the soffit, and you hear which before we arrive. Hanging fixtures on power that already reaches outside barely makes noise.',
+        a: 'Usually very little, and we finish most jobs here in a single day. A brand-new circuit can mean slicing a narrow line of turf and laying it back, or opening part of the soffit, and you hear which before we arrive. Hanging fixtures on power that already reaches outside barely disturbs anything.',
       },
       {
         q: 'What keeps wired patio lights safe through a storm in Millville?',

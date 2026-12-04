@@ -33,7 +33,7 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Burlington',
-        body: 'Newer pipe fails in its own ways here. The usual culprit is a dip, where trench backfill compacted and left a low length that pools water and catches tissue and fat. A seam glued or seated poorly can drift apart, and roots exploit any gap. Older homes from the 1960s and 1970s more often carry cast iron or clay with rust and root damage. Wipes and cooking fat clog every kind of pipe. Since the remedy depends on which you have, our camera goes in first.',
+        body: 'Newer pipe fails in its own ways here. The usual culprit is a dip, where trench backfill compacted and left a low length that pools water and catches tissue and fat. A seam glued or seated poorly can drift apart, and roots exploit any gap. Older homes from the 1960s and 1970s more often carry cast iron or clay with rust and root damage, and wipes and cooking fat clog every kind of pipe whatever its age. Since the remedy depends on which of these you have, our camera goes in first.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Burlington',
@@ -41,7 +41,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Burlington',
-        body: 'Houses built since the 1990s seldom need routine filming, but a look is worthwhile before a purchase, after any repeat backup and before a remodel ties into the pipe. Older homes here deserve one every couple of years. Clay often lasts 50 to 60 years and cast iron 50 to 75 years. Periodic cleanouts clear grease and soap film from the low spots.',
+        body: 'Houses built since the 1990s seldom need routine filming, but a look is worthwhile before a purchase, after any repeat backup and before a remodel ties into the pipe. Older homes here deserve one every couple of years, since clay often lasts 50 to 60 years and cast iron 50 to 75 years, and the camera shows how far along theirs is. Between those looks, periodic cleanouts clear grease and soap film from the low spots.',
       },
     ],
     whyTitle: 'Why Owners and Property Managers in Burlington Choose Us for Sewer Repair',
@@ -54,7 +54,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'How much does it take to fix a sagging sewer pipe in Burlington?',
-        a: 'That hinges on where the sag lies, its length and whether anything else is wrong, so we won’t give a phone figure. Our footage settles all three. Then you receive one fixed price in writing to approve before work, and financing takes only a brief application.',
+        a: 'That hinges on where the sag lies, how long it runs and whether anything else is wrong with the line, so we won’t give a phone figure. Our camera footage settles all three, and once we have it you receive one fixed price in writing to approve before work begins. If you’d rather spread the cost out, financing takes only a brief application.',
       },
       {
         q: 'Can tree roots damage PVC sewer pipe in Burlington?',

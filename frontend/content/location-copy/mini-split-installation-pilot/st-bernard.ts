@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'The village grew up around P&G’s Ivorydale plant, and housing in St. Bernard is old. Census figures land the middle house in 1955 and count 32.6% standing by 1939, put up without ducts, where a wall head cools a room without cutting plaster. Postwar houses call about an attic bedroom or a back room at the end of the duct run. On a rented side of a double, the owner chooses. The flat price comes first, and we’ll tell you if ductless is a poor match.',
+    'The village grew up around P&G’s Ivorydale plant, and housing in St. Bernard is old. Census figures land the middle house in 1955 and count 32.6% standing by 1939, built without ducts, so a wall head can cool a room there without cutting plaster. Calls from the postwar houses are usually about an attic bedroom or a back room at the far end of the duct run. When the room sits on the rented side of a double, the owner makes the call. You see the flat price before anything else, and we’ll say so if ductless is a poor match for the house.',
   commonIntro:
     'Around the doubles and older houses of St. Bernard, a ductless quote usually starts with one of these:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in St. Bernard, and Where It Doesn’t',
-        body: 'For St. Bernard, the ductless sweet spot is a pre-war house the builders never ducted, an attic bedroom, or one side of a double whose household wants its own thermostat. Skip it in a postwar house with good central air where a single warm room is really a register somebody shut, a filter gone gray or a duct joint come apart, which gets checked before any quote. Window units can keep handling a spare room upstairs that sees use a few weeks a summer. Central AC on its last legs may point to AC Installation & Replacement. We price every route for you.',
+        body: 'For St. Bernard, the ductless sweet spot is a pre-war house the builders never ducted, an attic bedroom, or one side of a double whose household wants its own thermostat. Skip it in a postwar house with good central air, where a single warm room is really a register somebody shut, a filter gone gray or a duct joint come apart, all of which we look for before quoting. An upstairs spare room used a few weeks a summer can stay on its window unit. When the central AC is the part on its last legs, AC Installation & Replacement may suit the house better, and we put a price on each route.',
       },
       {
         title: 'Choosing the Right Mini-Split in St. Bernard',
@@ -40,7 +40,7 @@ export const stBernard: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster walls, tight attics and side-by-side doubles are everyday work for us in St. Bernard. Our installers hold licenses and insurance and clear drug and background screening, and you see pricing before any work.',
+      'Plaster walls, tight attics and side-by-side doubles are everyday work for our crews in St. Bernard. The installers who come out hold licenses and insurance and have cleared drug and background screening, and the price is in front of you before any drilling.',
     sharedFaqs: [
       {
         q: 'How much is a mini-split in St. Bernard?',

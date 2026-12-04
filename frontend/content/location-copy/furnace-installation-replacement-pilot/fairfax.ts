@@ -4,7 +4,7 @@ export const fairfax: LocationServiceCopy = {
   localParagraph:
     'Census figures date 46.5% of the houses in Fairfax before 1940, and most heat with gas. In a house that age, the furnace lives at the bottom of the basement stairs, its flue often tied into a masonry chimney, its ducts cut for a furnace several replacements back. Moving to high efficiency means plastic vent pipe out an exterior wall, a condensate drain, and maybe a liner for the water heater left in the chimney. We price it up front and tell you when a repair is enough.',
   emergencyParagraph:
-    'January nights here bottom out near 23F on average, NOAA says. Anyone smelling gas should leave the switches and pilot alone and call the gas company from outside. Clear the house if the CO alarm sounds. Toddlers and elderly parents feel the cold first. Stocked furnaces usually go in same day, weekends included; if not, you hear today’s options.',
+    'January nights here bottom out near 23F on average, NOAA says, and toddlers and elderly parents feel the cold first when a furnace quits. If you smell gas, leave the switches and pilot alone and call the gas company from outside, and clear the house if the CO alarm sounds. Stocked furnaces usually go in same day, weekends included, and if yours isn’t in stock, you hear today’s options.',
   commonIntro:
     'Prewar basements shape most furnace replacements in Fairfax, and the usual triggers are these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const fairfax: LocationServiceCopy = {
     },
     {
       q: 'Does the village need to approve a furnace replacement in Fairfax?',
-      a: 'The village wants a zoning certificate from its Zoning Officer before any project, and the Hamilton County Building Department handles permits and inspections for Fairfax. We confirm what your furnace job requires, pull the permit where one is needed, and stay on top of the inspection.',
+      a: 'Yes, in two steps. The village wants a zoning certificate from its Zoning Officer before any project, and the Hamilton County Building Department handles permits and inspections for Fairfax. We confirm what your furnace job requires, pull the permit where one is needed, and stay on top of the inspection.',
     },
   ],
   overrides: {
@@ -37,20 +37,20 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Fairfax',
-        body: 'The furnace picked the worst week to die, and savings may not be ready. Financing on a new furnace gives you an instant credit decision once approved, and you can pay it down early with no penalty. Because the flat-rate price is agreed before any work, you know the exact amount up front. Owners nursing a weak furnace can also use it to replace on their own timing in the fall.',
+        body: 'The furnace picked the worst week to die, and savings may not be ready, which is where financing comes in. A new furnace can be financed with an instant credit decision once approved, and you can pay it down early with no penalty. Because the flat-rate price is agreed before any work, you know the exact amount up front. Owners nursing a weak furnace can also use it to replace on their own timing in the fall.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Furnace Installation',
     whyParagraph:
-      'Getting a new furnace down a prewar basement stair is routine for our crews in Fairfax. Family owned since 1993, licensed and insured, background checks and drug tests on everyone, and a flat price you approve first.',
+      'Getting a new furnace down a prewar basement stair is routine for our crews in Fairfax. We have been family owned since 1993, every technician is licensed and insured with background checks and drug tests, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'How do you work out the cost of a new furnace in Fairfax?',
-        a: 'We look at the house, then give one flat price you approve before work begins. Fuel, the size the house needs, whether the vent stays in the chimney or moves to a wall, duct changes and the basement access drive it. A chimney liner, if needed, is listed. Financing is available.',
+        a: 'We look at the house, then give one flat price you approve before work begins. Fuel, the size the house needs, whether the vent stays in the chimney or moves to a wall, duct changes and the basement access drive it, and if a chimney liner is needed, it is listed on the quote. Financing is available for the total.',
       },
       {
         q: 'How do I tell if a furnace should be replaced or repaired in Fairfax?',
-        a: 'Start from the furnace’s condition. One failed part on a newer unit, say an igniter or pressure switch, is a repair. A cracked heat exchanger, repeat failures, parts nobody stocks or rooms that stay cold mean replace. We quote both and leave the choice with you.',
+        a: 'Start from the furnace’s condition. One failed part on a newer unit, say an igniter or pressure switch, is a repair, because fixing it puts an otherwise sound furnace back to work. Replacement makes more sense with a cracked heat exchanger, repeat failures, parts nobody stocks or rooms that stay cold however the furnace runs. We quote both options and leave the choice with you.',
       },
       {
         q: 'Is same-day furnace replacement available in Fairfax?',

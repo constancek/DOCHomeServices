@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Yard lighting in Edgewood is usually a front-to-back plan for one detached house, since almost every home in this Kenton County city is a single house with its owner living in it. Census figures put the median build year at 1976. So the typical lot has a driveway to trace, shrub beds along the front and trees from when the street was new that finally deserve a light. Many also hide a faded kit from decades back. We walk it, sort out zones and price it flat before starting.',
+    'Yard lighting in Edgewood is usually a front-to-back plan for one detached house, since almost every home in this Kenton County city is a single house with its owner living in it. Census figures put the median build year at 1976, so the typical lot has a driveway to trace, shrub beds along the front and trees from when the street was new that finally deserve a light. Many also hide a faded kit from decades back in the beds. We walk it, sort out zones and price it flat before starting.',
   commonIntro:
     'In Edgewood, the phone usually rings after an owner has put up with a dark yard for one winter too many. These four are why.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Edgewood',
-        body: 'Out front we typically set path heads along the walk, low markers down the driveway edge and a spot or well light for each tree worth showing. Around back, wall-mounted heads and riser lights handle a step down from the slider. We fit LED, which loads the cable so lightly that a long haul from the garage wall to the back corner loses nothing you can see. Controls can be any mix of sunset sensor, timer, side-yard motion, phone control and zone dimming. If the yard goes dark, look at the timer, then the GFCI the transformer is plugged into.',
+        body: 'Out front we typically set path heads along the walk, low markers down the driveway edge and a spot or well light for each tree worth showing. Around back, wall-mounted heads and riser lights handle a step down from the slider. We fit LED, which loads the cable so lightly that a long haul from the garage wall to the back corner loses nothing you can see. Controls can be any mix of sunset sensor, timer, side-yard motion, phone control and zone dimming, and they are also the first place to look if the yard goes dark: check the timer, then the GFCI the transformer is plugged into.',
       },
       {
         title: 'Landscape Lighting Design in Edgewood',
-        body: 'Lots here are mostly open lawn with beds hugging the house, so the trick is adding depth without turning the grass into a ball field. We stack the light, with a wash across the house front, uplight on the trees, walk light from the driveway and a little feature light on a stone bed border or mailbox post. It should look natural from the street. You get fewer stumbles, lit entries for security, real curb appeal and a back lawn worth sitting in after sundown. We settle the plan on a walk with you, then price it.',
+        body: 'Lots here are mostly open lawn with beds hugging the house, so the trick is adding depth without turning the grass into a ball field. We stack the light, with a wash across the house front, uplight on the trees, walk light from the driveway and a little feature light on a stone bed border or mailbox post, so it looks natural from the street. Layered that way, the lighting gives you fewer stumbles, lit entries for security, real curb appeal and a back lawn worth sitting in after sundown. We settle the plan on a walk with you, then price it.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Edgewood',
@@ -40,7 +40,7 @@ export const edgewood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Landscape Lighting',
     whyParagraph:
-      'One licensed electrician plans the zones with you, waterproofs every splice, buries cable meant for the ground and picks a transformer with room for more. The flat figure is on the table before a spade comes out.',
+      'One licensed electrician plans the zones with you and then does the work, waterproofing every splice, burying cable meant for the ground and picking a transformer with room for more lights later. The flat figure is on the table before a spade comes out.',
     sharedFaqs: [
       {
         q: 'What does landscape lighting cost for a house in Edgewood?',
@@ -52,7 +52,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         q: 'How do you make landscape lighting last in Northern Kentucky weather?',
-        a: 'Waterproof joints, burial-rated cable, wet-location heads and a transformer with spare room hung above the drifts. The CVG station, close by in Boone County, logs about 100 nights a year at or below freezing (NOAA). Indoor wire nuts put underground are the first parts to fail.',
+        a: 'It comes down to waterproof joints, burial-rated cable, wet-location heads and a transformer with spare room, hung above the drifts. Each of those matters because the CVG station, close by in Boone County, logs about 100 nights a year at or below freezing (NOAA), and indoor wire nuts put underground are the first parts to fail in that cold and wet.',
       },
     ],
   },

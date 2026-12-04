@@ -31,11 +31,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Maineville',
-        body: 'With the median house built in 2004, partial work is the usual answer in Maineville. Expect one room, a couple of runs that fail, another kitchen line, or a circuit sized for new equipment. A quote for the whole house appears only when an older home still has its original wiring everywhere, or aluminum or knob-and-tube across it, and then it sits beside the partial, covering replacement breakers, a balanced load and a larger panel if yours is full. You decide. Before you phone, reset any GFCI in a bath, kitchen or garage and try the breaker. A dead receptacle on its own is normally just the receptacle.',
+        body: 'With the median house built in 2004, partial work is the usual answer in Maineville: one room, a couple of runs that fail, another kitchen line, or a circuit sized for new equipment. A quote for the whole house appears only when an older home still has its original wiring everywhere, or aluminum or knob-and-tube across it, and then it sits beside the partial quote, covering replacement breakers, a balanced load and a larger panel if yours is full. Either way, the decision is yours. Before you phone, reset any GFCI in a bath, kitchen or garage and try the breaker, because a dead receptacle on its own is normally just the receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Maineville',
-        body: 'Nobody in Maineville has to move out for this. We work a room at a time, warn you before power goes off, and the written scope shows which walls or ceilings we’ll open. We arrange the permit and the inspection and don’t call the work finished until it passes. Since most jobs here involve one room or one circuit, shutoffs tend to be few and brief.',
+        body: 'Nobody in Maineville has to move out for this. We work a room at a time, warn you before power goes off, and the written scope shows which walls or ceilings we’ll open. Since most jobs here involve one room or one circuit, shutoffs tend to be few and brief. We also arrange the permit and the inspection, and we don’t call the work finished until it passes.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Home Rewiring',

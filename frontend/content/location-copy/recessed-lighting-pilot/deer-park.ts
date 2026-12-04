@@ -39,7 +39,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Deer Park',
-        body: 'Over the counters, LED cans turn a dim 1950s kitchen into somewhere you can cook after dark. A basement rec room holds onto every bit of headroom with nothing dangling. Bathrooms get damp-rated LED cans, and a small accent trim can graze a bookcase or the fireplace. Power use drops compared with the bulbs being replaced, and years can pass between changes.',
+        body: 'Over the counters, LED cans turn a dim 1950s kitchen into somewhere you can cook after dark. Down in a basement rec room the same cans sit flush, so the room holds onto every bit of headroom with nothing dangling. Bathrooms get damp-rated LED cans, and a small accent trim can graze a bookcase or the fireplace. Wherever they go, power use drops compared with the bulbs being replaced, and years can pass between changes.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Recessed Lighting',
@@ -48,11 +48,11 @@ export const deerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of recessed lighting in Deer Park?',
-        a: 'We sketch the layout with you, then name a flat rate. How many cans, how awkward the ceiling is to get at and the wiring behind them drive the figure, and unfinished basement joists come in well under finished plaster. Homeowners who qualify can finance it.',
+        a: 'We sketch the layout with you first, then name a flat rate built from what we saw. The number of cans, how awkward the ceiling is to get at and the wiring behind them drive the figure, so unfinished basement joists, where cable can be run across open framing, come in well under finished plaster. Homeowners who qualify can finance it.',
       },
       {
         q: 'Are recessed lights a good idea in a bathroom in Deer Park?',
-        a: 'Yes, once a damp-rated can goes in properly. The small 1950s bathroom with a lone fixture over the sink tends to gain the most, because light from overhead finally lands in the tub and the corners. A shower ceiling takes a trim rated for wet locations.',
+        a: 'Yes, once a damp-rated can goes in properly. The small 1950s bathroom with a lone fixture over the sink tends to gain the most, because light from overhead finally lands in the tub and the corners. A can placed over the shower itself needs more than a damp rating, and takes a trim rated for wet locations.',
       },
       {
         q: 'Will recessed lighting raise the value of my house in Deer Park?',

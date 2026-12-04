@@ -27,15 +27,15 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Kennedy Heights',
-        body: 'Minerals in the water build a bed on the tank floor, and because the burner or elements have to push heat through that bed, you hear knocking and baths go cool early. We drain it out, and on an old basement valve we make sure it closes tight. The anode, a rod that wears away in place of the tank, is lifted out and priced if it’s gone. We trip the relief valve and follow its pipe to the end. Gas tanks get burner, pilot, flue connector and gas line checks; electric ones, elements and thermostats; both, the shutoff. Nothing is swapped without your yes.',
+        body: 'Minerals in the water build a bed on the tank floor, and because the burner or elements have to push heat through that bed, you hear knocking and baths go cool early. We drain it out, and on an old basement valve we make sure it closes tight afterward. The anode, a rod that wears away in place of the tank, is lifted out and priced if it’s gone. We trip the relief valve and follow its pipe to the end. Gas tanks get burner, pilot, flue connector and gas line checks, electric ones get their elements and thermostats tested, and both get the shutoff checked. Nothing is swapped without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book us if your heater still works and nobody has ever drained it, if you’ve just moved into a house in Kennedy Heights with no idea of the tank’s history, if knocking began this year, or if you own a double with two tanks to keep on a schedule. Don’t, if water is weeping through the shell: that heater needs replacing and no flush will stop it. A rusty hot tap or a heater that’s clearly worn out earns the same advice, which is to spend that money on the new one. A handy owner can run off some water between visits. Our advice is a yearly service.',
+        body: 'Book us if your heater still works and nobody has ever drained it, if you’ve just moved into a house in Kennedy Heights with no idea of the tank’s history, if knocking began this year, or if you own a double with two tanks to keep on a schedule. Don’t, if water is weeping through the shell: that heater needs replacing and no flush will stop it. A rusty hot tap or a heater that’s clearly worn out earns the same advice, which is to spend that money on the new one. For a tank that is still sound, a handy owner can run off some water between visits, though our advice remains a yearly service to keep it that way.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Kennedy Heights',
-        body: 'Gas service is common in Kennedy Heights, so the usual tank here burns gas and gets the full set: flush, anode, burner, pilot, flue draft. An electric tank trades the burner work for a meter on the elements and thermostats. Tankless heaters get descaled, a cleaning solution circulated through the heat exchanger to strip scale, and the inlet filter cleaned out. Ask about tankless at replacement time if it appeals.',
+        body: 'Gas service is common in Kennedy Heights, so the usual tank here burns gas and gets the full set: flush, anode, burner, pilot and flue draft. An electric tank trades the burner work for a meter on the elements and thermostats. Tankless heaters get descaled, which means circulating a cleaning solution through the heat exchanger to strip scale, and their inlet filter gets cleaned out. If a tank owner likes the sound of tankless, replacement time is the moment to ask about it.',
       },
     ],
     whyTitle: 'Why Homeowners in Kennedy Heights Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a water heater service cost in Kennedy Heights?',
-        a: 'A flat rate, quoted before the first valve turns. Most of it comes from the heater type, tank or tankless, and the rest from fuel and how much room there is to work. A heater at the foot of a steep stair in a pre-war house takes a little longer than one in a laundry room. Never any overtime fee.',
+        a: 'It’s a flat rate, quoted before the first valve turns. Most of it comes from the heater type, tank or tankless, and the rest from fuel and how much room there is to work, so a heater at the foot of a steep stair in a pre-war house takes a little longer than one in a laundry room. There is never any overtime fee.',
       },
       {
         q: 'How often should an older water heater be maintained?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Founded in 1889 around a pipe foundry, the village of Addyston still shows that history in its lighting still splits along that history. Census figures set the median home at 1965, yet the worker cottages on Sekitan, Church and Second Streets are far older, and roughly three households in five rent. Those cottages tend to keep switch-plate dimmers from the incandescent years and period ceiling fixtures, while the later apartment blocks lean on hallway lamps that rarely go dark. We open the boxes, test the dimmers and quote before starting.',
+    'Founded in 1889 around a pipe foundry, the village of Addyston still shows that history in its lighting. Census figures set the median home at 1965, yet the worker cottages on Sekitan, Church and Second Streets are far older, and roughly three households in five rent. Those cottages tend to keep switch-plate dimmers from the incandescent years and period ceiling fixtures, while the later apartment blocks lean on hallway lamps that rarely go dark. Both need checking before LED goes in, so we open the boxes, test the dimmers and quote before starting.',
   commonIntro:
     'Foundry-era cottages and newer rental blocks share the riverbank in Addyston, and their lighting trouble tends to start in one of these spots:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Addyston',
-        body: 'Around Addyston, filament lamps in the cottages burned most of their power off as warmth. An LED works differently, since current crossing a small semiconductor makes it shine with almost no wasted heat, so it draws less from the meter and outlives a filament lamp many times over, a real gain for a rental stairwell lit dusk to dawn. When one light stops, swap the lamp and look at its switch and breaker. For a dim cottage room we look at how it’s used, choose fixtures and where each goes, plan the cable, mount everything, check the brightness and confirm code.',
+        body: 'Around Addyston, filament lamps in the cottages burned most of their power off as warmth. An LED works differently, since current crossing a small semiconductor makes it shine with almost no wasted heat, so it draws less from the meter and outlives a filament lamp many times over, a real gain for a rental stairwell lit dusk to dawn. For a dim cottage room we look at how it’s used, choose fixtures and where each goes, plan the cable, mount everything, check the brightness and confirm code. A single light that stops is a different matter: swap the lamp and look at its switch and breaker first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Addyston',
@@ -35,7 +35,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Addyston',
-        body: 'Front rooms and bedrooms in the old cottages look most at home around 2700K, a honey tone. Kitchens and baths take 3000K, crisp enough to cook by. Ask for lamps with high color rendering over a stove, or a pot of chili turns muddy brown. A dimmer pays off in a parlor used for both homework and a late movie.',
+        body: 'Front rooms and bedrooms in the old cottages look most at home around 2700K, a honey tone. Kitchens and baths take 3000K, crisp enough to cook by, and over a stove it pays to ask for lamps with high color rendering, or a pot of chili turns muddy brown. Back in the parlor, a dimmer earns its place in a room used for both homework and a late movie.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for LED Lighting',

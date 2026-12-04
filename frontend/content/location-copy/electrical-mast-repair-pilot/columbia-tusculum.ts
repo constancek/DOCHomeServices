@@ -33,11 +33,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Columbia-Tusculum',
-        body: 'Weather explains most of the bent masts we see in Columbia-Tusculum. When a limb settles on the service drop, the pull travels to your house, since the pole was set to carry far more than the mast can. Wind does the same thing over months. Our concern is the roof opening or the drop bracket working loose, which lets rain inside and gives the utility a reason to leave the power off. Ask your own insurer, not the utility, about storm damage to equipment you own. Once the limbs are down, stand in the driveway and see whether the pipe on the roof still points straight at the sky.',
+        body: 'Weather explains most of the bent masts we see in Columbia-Tusculum. When a limb settles on the service drop, the pull travels to your house, since the pole was set to carry far more than the mast can, and wind does the same thing slowly over months. What worries us is the roof opening or the drop bracket working loose, because that lets rain inside and gives the utility a reason to leave the power off. If a storm did the damage, ask your own insurer about it, not the utility, since the mast is equipment you own. Once the limbs are down, stand in the driveway and see whether the pipe on the roof still points straight at the sky.',
       },
       {
         title: 'The Utility’s Side and Yours in Columbia-Tusculum',
-        body: 'Duke’s ownership covers the line from the pole to its fastening on your house, and the meter. The weatherhead, the mast, the riser and the cable in it, and the meter box are yours. Duke disconnects first, our electricians typically wrap up within one working day, Inspection Bureau, Inc. (IBI) inspects for the city, and Duke then reconnects. Permit filing happens when you book.',
+        body: 'Duke’s ownership covers the line from the pole to its fastening on your house, and the meter, while the weatherhead, the mast, the riser and the cable in it, and the meter box are yours. Duke disconnects first, our electricians typically wrap up within one working day, Inspection Bureau, Inc. (IBI) inspects for the city, and only then does Duke reconnect. Since the reconnect waits on that inspection, we file the permit when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Mast Repair',

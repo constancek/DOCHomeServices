@@ -37,12 +37,12 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Sedamsville',
-        body: 'Each unit in a double gets its own load count, and the panel is sized to that and to the owner’s plans, never to the box being removed. At this age, a meter base or service line often needs work too, which grows the job, and the owner hears about it first. Duke Energy Ohio drops and restores the service around the swap. We pull the permit and meet the inspector.',
+        body: 'Each unit in a double gets its own load count, and the panel is sized to that and to the owner’s plans, never to the box being removed. In houses this age in Sedamsville, a meter base or service line often needs work too, which grows the job, and the owner hears about it first. On the day of the swap, Duke Energy Ohio drops the service and restores it afterward, while we pull the permit and meet the inspector.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Sedamsville Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Pre-1940 cottages and doubles like the ones in Sedamsville are routine work for us. Each electrician is licensed and insured and has passed a background check, and owners approve a flat price before we start.',
+      'Pre-1940 cottages and doubles like the ones in Sedamsville are routine work for us, and every electrician we send into one is licensed, insured and has passed a background check. Before any old panel comes off the wall, owners approve a flat price.',
     sharedFaqs: [
       {
         q: 'What does a new panel cost an owner in Sedamsville?',

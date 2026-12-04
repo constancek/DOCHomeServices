@@ -27,15 +27,15 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Wilder',
-        body: 'The vanity bar and the fluorescent kitchen box from the early 1990s are usually the first fixtures owners want gone in Wilder. If one stops working, put in a new bulb, try the switch and the breaker, and if a dimmer flickers with LED bulbs, check it’s one rated for them. With the old fixture down, we look at the box, the screws holding it, the splices and whether the ground is tied in. Any of it below code gets fixed before the new fixture is mounted, connected and tested.',
+        body: 'The vanity bar and the fluorescent kitchen box from the early 1990s are usually the first fixtures owners want gone in Wilder. If one simply stops working, put in a new bulb and try the switch and the breaker, and if a dimmer flickers with LED bulbs, check it’s one rated for them. When it is time to replace, we take the old fixture down and look at the box, the screws holding it, the splices and whether the ground is tied in. Any of it below code gets fixed before the new fixture is mounted, connected and tested.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Wilder',
-        body: 'The hardware above a fixture deserves as much care as the splices. Chandeliers and weighty pendants go on a box with a weight rating to suit, and anything combining a light and a fan goes on a fan-rated box. Condo buildings from the late 1980s and 1990s usually brought a ground up to each ceiling box, and we verify that because certain fixtures won’t install without it. Putting a light where there was none means new cable, sometimes a switch, and a permit in most places here, which we pull where one is needed. Shared walls and ceilings shape the route in a condo.',
+        body: 'The hardware above a fixture deserves as much care as the splices. Chandeliers and weighty pendants go on a box with a weight rating to suit, and anything combining a light and a fan goes on a fan-rated box. Condo buildings from the late 1980s and 1990s usually brought a ground up to each ceiling box, and we verify that because certain fixtures won’t install without it. Putting a light where there was none means new cable, sometimes a switch, and a permit in most places here, which we pull where one is needed. In a condo, that new cable also has to find a route around the shared walls and ceilings.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Wilder',
-        body: 'LED bulbs fit most modern fixtures and give strong, steady light while using less electricity, lasting much longer and staying cooler. In Wilder, a small condo gains a lot from layering, such as a kitchen ceiling light with strips under the cabinets, a small chandelier over the dining table and a wall sconce in a tight entry. We help pick fixtures sized for the unit.',
+        body: 'LED bulbs fit most modern fixtures and give strong, steady light while using less electricity, lasting much longer and staying cooler. With the bulbs settled, placement does the rest. In Wilder, a small condo gains a lot from layering, such as a kitchen ceiling light with strips under the cabinets, a small chandelier over the dining table and a wall sconce in a tight entry, and we help pick fixtures sized for the unit.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Wilder Choose Us for Light Fixtures',

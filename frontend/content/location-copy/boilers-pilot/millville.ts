@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millville: LocationServiceCopy = {
   localParagraph:
-    'Millville is an old village with a lot of older basements, and that is where its boilers live. Census figures put the median home at 1958, with 23.4% built in 1939 or earlier, so radiators are common in the older houses. When Indian Creek flooded in March 2026, the mayor said almost every basement in the village took water, and a boiler that sat in it needs checking before it runs. Other calls are lost pressure and worn pumps. We find the fault and quote it before work starts.',
+    'Millville is an old village with a lot of older basements, and that is where its boilers live. Census figures put the median home at 1958, with 23.4% built in 1939 or earlier, so radiators are common in the older houses. When Indian Creek flooded in March 2026, the mayor said almost every basement in the village took water, and a boiler that sat in it needs checking before it runs. Away from flood damage, the usual calls are lost pressure and worn pumps. We find the fault and quote it before work starts.',
   emergencyParagraph:
     'Millville sits in the same cold as the rest of the area: January lows near 23F (NOAA normals, CVG). Without heat, an older house cools quickly, which is hardest on babies, older relatives and anyone ill, and radiator pipes can be at risk in a long cold spell. Most no-heat calls get a technician the same day, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const millville: LocationServiceCopy = {
     },
     {
       q: 'I rent in Millville. Who fixes the boiler?',
-      a: 'The landlord, if the boiler came with the rental. Under Ohio law (ORC 5321.04) landlords must keep supplied heating equipment in good and safe working order and furnish reasonable heat. Report the problem in writing. We fix boilers, not leases, and the person who books approves the price.',
+      a: 'The landlord does, if the boiler came with the rental. Under Ohio law (ORC 5321.04), landlords must keep supplied heating equipment in good and safe working order and furnish reasonable heat, so report the problem to them in writing. We fix boilers, not leases, and whoever books the visit approves the price.',
     },
   ],
   overrides: {

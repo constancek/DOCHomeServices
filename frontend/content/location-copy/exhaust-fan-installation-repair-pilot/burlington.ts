@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Burlington are newer, by Census figures, with the typical one built in 1998 and close to half since 2000. Those bathrooms came with fans, but builders often fitted a basic model that’s too weak for a large primary bath. The result is a fan that runs while the mirror stays fogged. Townhouses, condos and apartments make up close to a third of homes. We check what the fan actually moves and where its duct ends, then quote the fix.',
+    'Most houses in Burlington are newer, by Census figures, with the typical one built in 1998 and close to half since 2000. Those bathrooms came with fans, but builders often fitted a basic model that’s too weak for a large primary bath, and the result is a fan that runs while the mirror stays fogged. Townhouses, condos and apartments make up close to a third of homes, and we work on those the same way as the houses. We check what the fan actually moves and where its duct ends, then quote the fix.',
   commonIntro:
     'Across the subdivisions and condo buildings of Burlington, here’s what usually gets people to call:',
   localFaqs: [

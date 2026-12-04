@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain is a tiny village of old houses: Census figures count 67 homes, and about three in four were built before 1940. Hardly any have piped gas; most heat with electricity or fuel oil. So a tankless unit here is nearly always electric, and an old house’s panel often can’t carry one without an upgrade. Many owners are better off with a new tank, and we’ll tell you if that’s you. Either way, the price is set before work starts.',
+    'Pleasant Plain is a tiny village of old houses: Census figures count 67 homes, and about three in four were built before 1940. Hardly any have piped gas, and most heat with electricity or fuel oil, so a tankless unit here is nearly always electric. That creates the main hurdle, because an old house’s panel often can’t carry one without an upgrade. Many owners are better off with a new tank, and we’ll tell you if that’s you. Either way, the price is set before work starts.',
   emergencyParagraph:
-    'Water seeping from the heater: close its cold inlet underneath, then throw its breaker. Any fuel smell: go outdoors, leave switches alone, call for help from the yard. Carbon monoxide alarm: everybody out first. Infants, elderly parents and sick relatives can’t go long without hot water; same day on most calls, weekends included.',
+    'If water is seeping from the heater, close its cold inlet underneath, then throw its breaker. If you smell any fuel, go outdoors, leave switches alone and call for help from the yard, and if the carbon monoxide alarm sounds, everybody gets out first. Infants, elderly parents and sick relatives can’t go long without hot water, which is why we come the same day on most calls, weekends included.',
   commonIntro:
     'In Pleasant Plain, tankless questions mostly come down to the old houses and the lack of gas:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Pleasant Plain and the water heater is failing. What do I do?',
-      a: 'Write to the owner about it and keep a copy. Ohio landlords answer to ORC 5321.04 (A)(4) and (A)(6), covering provided appliances and reasonable hot water. What kind of heater replaces the old one is the landlord’s pick, not yours or ours. We work on heaters, not leases.',
+      a: 'Write to the owner about it and keep a copy, because the repair is on them: Ohio landlords answer to ORC 5321.04 (A)(4) and (A)(6), covering provided appliances and reasonable hot water. That also makes the choice of heater to replace the old one the landlord’s pick, not yours or ours. We work on heaters, not leases.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Pleasant Plain',
-        body: 'With no storage drum to keep hot, a tankless heater switches its elements on only while a faucet runs, and it clamps to a wall, leaving the cellar floor clear. Since the village has almost no gas mains, you’d be looking at electric, and the panel settles it: these heaters pull heavy current at once, and many pre-war services are close to maxed. One or two people with a working tank will spend far less on a plain tank swap, and we’ll say that. We pull the permit where one is needed. Financing brings a credit answer on the spot and no penalty for paying early.',
+        body: 'With no storage drum to keep hot, a tankless heater switches its elements on only while a faucet runs, and it clamps to a wall, leaving the cellar floor clear. Since the village has almost no gas mains, you’d be looking at electric, and the panel settles it: these heaters pull heavy current at once, and many pre-war services are close to maxed. One or two people with a working tank will spend far less on a plain tank swap, and we’ll say that. If tankless does suit the house, we pull the permit where one is needed, and financing brings a credit answer on the spot with no penalty for paying early.',
       },
       {
         title: 'Tankless Water Heater Repair in Pleasant Plain, and When You Don’t Need It',

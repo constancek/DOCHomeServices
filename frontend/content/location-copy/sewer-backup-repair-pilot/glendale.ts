@@ -29,7 +29,7 @@ export const glendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Glendale',
-        body: 'Roots and tired pipe explain most backups in Glendale. With so many houses older than 1940, clay and iron laterals have had generations for joints to part and roots to move in, where they spin a web that traps paper and grease. Pipe that old can split or slump, and a cable won’t reopen a slumped section. A low dip holds a puddle that collects solids. Once in a while the blockage is in the public main, and we tell you which side of the boundary it’s on before you spend money. Each cause needs different work, so filming comes first.',
+        body: 'Roots and tired pipe explain most backups in Glendale. With so many houses older than 1940, clay and iron laterals have had generations for joints to part and roots to move in, where they spin a web that traps paper and grease. Pipe that old can also split or slump, and a cable won’t reopen a slumped section; the low dip it leaves holds a puddle that collects solids. Once in a while the blockage is in the public main instead, and we tell you which side of the boundary it’s on before you spend money. Each cause needs different work, so filming comes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Glendale',
@@ -37,7 +37,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Glendale',
-        body: 'Snaking carves a tunnel through the root mat, but the roots themselves live on in the joint, regrowing until the line shuts on its old timetable. A crack or a dip doesn’t budge either. Owners in Glendale who have bought that same snaking twice or more are paying for guesswork that no one put to the test. Filming shows what is truly inside.',
+        body: 'Snaking carves a tunnel through the root mat, but the roots themselves live on in the joint, regrowing until the line shuts on its old timetable. A crack or a dip doesn’t budge either. Owners in Glendale who have bought that same snaking twice or more are paying for guesswork that no one put to the test, when filming the line would show what is truly inside.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Sewer Backup Repair',

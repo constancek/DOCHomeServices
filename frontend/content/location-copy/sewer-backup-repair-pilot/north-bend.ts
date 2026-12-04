@@ -41,7 +41,7 @@ export const northBend: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in North Bend',
-        body: 'A snake opens one narrow gap and stops. Roots stay rooted in the seam, grease stays glued along the walls, and a belly keeps pooling water, so blockages return on their familiar rhythm. Homeowners around North Bend who have paid to snake one pipe repeatedly have been buying return trips, never a diagnosis. Camera footage reveals what is truly inside.',
+        body: 'A snake opens one narrow gap and stops. Roots stay rooted in the seam, grease stays glued along the walls, and a belly keeps pooling water, so blockages return on their familiar rhythm. Homeowners around North Bend who have paid to snake one pipe repeatedly have been buying return trips, never a diagnosis. Camera footage changes that by showing what is truly inside, whether it’s roots, grease or a sag, so the fix can match the cause.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is backing up around North Bend, so what should I do first?',
-        a: 'Move children and pets away from the unsanitary water and stop every tap throughout the house. If sewage keeps rising and the main valve is easy to reach, shut it, then phone us. Carpet, drywall or subfloor that soaked up sewage has to be ripped out.',
+        a: 'Move children and pets away from the unsanitary water and stop every tap throughout the house. If sewage keeps rising and the main valve is easy to reach, shut it, then phone us. Once the water is gone, any carpet, drywall or subfloor that soaked up sewage has to be ripped out rather than dried.',
       },
       {
         q: 'How is sewer backup repair priced around North Bend?',

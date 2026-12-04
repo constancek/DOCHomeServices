@@ -31,15 +31,15 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Clifton',
-        body: 'Inside older houses in Clifton, strong flow upstairs is usually what owners notice first after a repipe. Decades of scale leave steel line unable to lift enough water to a second-floor bathroom, while new pipe matched to household demand serves every faucet evenly. Glasses come out clear once rusty steel is gone, and repeat leaks behind old plaster stop. Landlords juggling several units mainly want fewer drips and fewer late-night tenant calls. Sellers like knowing long-lasting PEX or copper raises what buyers will offer and quiets inspectors.',
+        body: 'Inside older houses in Clifton, strong flow upstairs is usually what owners notice first after a repipe. Decades of scale leave steel line unable to lift enough water to a second-floor bathroom, while new pipe matched to household demand serves every faucet evenly. With the rusty steel gone, glasses come out clear and repeat leaks behind old plaster stop. Different owners value different parts of that: landlords juggling several units mainly want fewer drips and fewer late-night tenant calls, while sellers like knowing long-lasting PEX or copper raises what buyers will offer and quiets inspectors.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Clifton',
-        body: 'Every recommendation starts with tracing supply lines through each room, alongside anything owners or tenants have reported. Recurring drips, thick corrosion or steel throughout point toward replacing everything, since patching would simply keep going, one wet ceiling after another. When one riser or one bathroom branch causes all the trouble, fixing that piece alone is what we suggest. Owners renovating kitchens or adding bathrooms often fold a repipe in, because walls already stand open. A signed price sheet comes after our walk-through and before any cutting.',
+        body: 'Every recommendation starts with tracing supply lines through each room and weighing what owners or tenants have reported about them. Recurring drips, thick corrosion or steel throughout point toward replacing everything, since patching that kind of system would simply keep going, one wet ceiling after another. When one riser or one bathroom branch causes all the trouble, though, fixing that piece alone is what we suggest. Owners renovating kitchens or adding bathrooms often fold a repipe into that project, because the walls already stand open and the pipe is right there. A signed price sheet comes after our walk-through and before any cutting.',
       },
       {
         title: 'Living at Home During a Repipe in Clifton',
-        body: 'Owners and tenants keep living there. Crews complete one area, restore it, then move along, cutting water only briefly when new pipe joins old. Inside apartment buildings, ownership receives each shutoff time ahead so residents can plan. Plan on a few days to a week depending on home size. Progress updates arrive each evening, explaining what finished and what comes next, and dust gets swept before we leave.',
+        body: 'Owners and tenants keep living there while we work. Crews complete one area, restore it, then move along, and the water is cut only briefly when new pipe joins old. Inside apartment buildings, ownership receives each shutoff time ahead so residents can plan around it. The whole job takes a few days to a week depending on home size, and progress updates arrive each evening explaining what finished and what comes next, with the dust swept before we leave.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Repiping',

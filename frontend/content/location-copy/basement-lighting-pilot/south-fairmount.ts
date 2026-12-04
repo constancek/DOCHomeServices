@@ -31,11 +31,11 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in South Fairmount',
-        body: 'Cellars here mostly do chores, so the layout follows the chores. Flush LED fixtures down the joists light the path from the stairs to the back wall. A task light lands over the washer, the utility sink and the shelf where paint and tools live. A strip along storage shelving saves hunting with a phone flashlight. Where someone has finished a corner as a den, that end gets its own switched set. Bare joists make the wiring quick compared with plaster, and most installs are done within a day.',
+        body: 'Cellars here mostly do chores, so the layout follows the chores. Flush LED fixtures down the joists light the path from the stairs to the back wall, and task light then lands where the work happens: over the washer, the utility sink and the shelf where paint and tools live. A strip along the storage shelving means you aren’t hunting for a can with a phone flashlight. Where someone has finished a corner as a den, that end gets its own switched set so it can be lit apart from the laundry side. Because the joists are bare, running the wiring is quick compared with plaster, and most installs in South Fairmount are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in South Fairmount',
-        body: 'Rubble foundations wick up water, which is why any fixture close to them should be listed for damp spots, and why that run may want ground-fault protection. Many of these cellars hang every bulb, the furnace and the washer on one worn-out circuit. We read the panel, split off a new circuit when the load demands it and quote it up front. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file whenever one applies.',
+        body: 'Rubble foundations wick up water, which is why any fixture close to them should be listed for damp spots, and why that run may want ground-fault protection. Moisture isn’t the only problem down there, because many of these cellars hang every bulb, the furnace and the washer on one worn-out circuit. We read the panel, split off a new circuit when the load demands it and quote it up front. Inside city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file whenever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Basement Lighting',

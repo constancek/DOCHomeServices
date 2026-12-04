@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Building eras vary across Monfort Heights, so the emergency depends on the street. About a third of homes went up before 1960, Census figures show, and galvanized supply in houses that age can close up until the water slows to a thread or a joint lets go. Nearly a quarter date from 2000 on, where failed fittings and water heaters are the usual call. Most homes are detached and owner-occupied. We halt the leak, trace the fault and set a flat price you approve first.',
+    'Building eras vary across Monfort Heights, so the emergency depends on the street. About a third of homes went up before 1960, Census figures show, and galvanized supply in houses that age can close up until the water slows to a thread or a joint lets go. Nearly a quarter date from 2000 on, where failed fittings and water heaters are the usual call. Most homes are detached and owner-occupied, so the person calling is usually the one deciding, and on any of these streets we halt the leak, trace the fault and set a flat price you approve first.',
   emergencyParagraph:
-    'A supply line letting go over a finished room, or sewage edging toward a play area, spreads damage by the hour. NOAA weather records put Cincinnati at about 100 freezing nights in most years, and a pipe tucked in an exterior wall can crack on one of them. Calls here see a plumber that day, weekends too.',
+    'A supply line letting go over a finished room, or sewage edging toward a play area, spreads damage by the hour. Freezing weather is the other threat: NOAA weather records put Cincinnati at about 100 freezing nights in most years, and a pipe tucked in an exterior wall can crack on one of them. Whatever the cause, calls here see a plumber that day, weekends too.',
   commonIntro:
     'From older houses near North Bend Road to newer builds, these four emergencies lead our calls in Monfort Heights.',
   localFaqs: [

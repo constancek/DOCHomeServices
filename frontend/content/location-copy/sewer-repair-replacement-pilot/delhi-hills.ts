@@ -29,7 +29,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Delhi Hills',
-        body: 'Delhi Township is hilly, carved by ravines running down toward the Ohio River, and soil on ground like that settles and creeps, splitting pipe or nudging joints out of line. Roots rank close behind for houses of the 1960s and 1970s, worming into seams and bursting the pipe over time. Older cast iron rusts and closes up. Where settling leaves a sag, waste pools there and the line plugs again and again. A badly weakened lateral can fold in entirely. The repair depends on which of these you have, so the camera leads.',
+        body: 'Delhi Township is hilly, carved by ravines running down toward the Ohio River, and soil on ground like that settles and creeps, splitting pipe or nudging joints out of line. Roots rank close behind for houses of the 1960s and 1970s, worming into seams and bursting the pipe over time, while older cast iron rusts and closes up from the inside. Where settling leaves a sag, waste pools there and the line plugs again and again, and a badly weakened lateral can fold in entirely. Because the repair depends on which of these you have, the camera leads.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Delhi Hills',
@@ -37,7 +37,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Delhi Hills',
-        body: 'Most houses in Delhi Hills are old enough that a camera check every couple of years pays its way, and so does one before you buy or after a stoppage repeats. Clay lines often last 50 to 60 years and cast iron 50 to 75 years. A periodic cleanout keeps fat and soap from crusting the walls of an ageing lateral.',
+        body: 'Most houses in Delhi Hills are old enough that a camera check every couple of years pays its way, and so does one before you buy or after a stoppage repeats. Age is the reason, since clay lines often last 50 to 60 years and cast iron 50 to 75 years. Between checks, a periodic cleanout keeps fat and soap from crusting the walls of an aging lateral.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Sewer Repair',

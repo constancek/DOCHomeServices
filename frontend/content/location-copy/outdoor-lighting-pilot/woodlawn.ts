@@ -27,7 +27,7 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Woodlawn',
-        body: 'Builders here lit the doors and stopped, so most of what we add is garden lighting. Walk markers, uplights at young trunks, in-ground wells in the mulch and step lights by the patio all share one low-voltage loop from a 12-volt transformer. On the house itself, we can replace a glaring builder lantern with a shielded one, add a motion head by the side door or hang a lamp over the patio, all on household current and switched indoors. Every piece is LED and wet-location rated. When an outside lamp quits, check the bulb, the switch, the GFCI outlet and the photocell first.',
+        body: 'Builders here lit the doors and stopped, so most of what we add is garden lighting. Walk markers, uplights at young trunks, in-ground wells in the mulch and step lights by the patio all share one low-voltage loop from a 12-volt transformer. The house itself gets a different kind of work: we can replace a glaring builder lantern with a shielded one, add a motion head by the side door or hang a lamp over the patio, all on household current and switched indoors. Every piece is LED and wet-location rated. When an outside lamp quits, check the bulb, the switch, the GFCI outlet and the photocell first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Woodlawn',
@@ -35,7 +35,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Woodlawn',
-        body: 'Exterior wiring has to cope with rain, snow and January lows of about 23°F, per NOAA normals. We pull outdoor-rated cable, seal every splice and put GFCI protection at the source, adding a dedicated circuit only if the load requires one. The garden loop gets trenched beside beds and the walk, and new switches land indoors. Transformer sizing keeps the last marker as bright as the first. Costs come first, and we pull the permit where one is needed.',
+        body: 'Exterior wiring has to cope with rain, snow and January lows of about 23°F, per NOAA normals, so we pull outdoor-rated cable, seal every splice and put GFCI protection at the source, adding a dedicated circuit only if the load requires one. The garden loop gets trenched beside beds and the walk, new switches land indoors, and the transformer is sized so the last marker shines as bright as the first. You see the costs first, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Woodlawn Choose Us for Outdoor Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const terracePark: LocationServiceCopy = {
   localParagraph:
-    'Terrace Park is almost entirely houses lived in by their owners, and most went up before 1960; Census figures give a median of 1954. In practice that means a basement furnace that has been replaced once or twice, and in the pre-war houses it often still vents up the original brick chimney, so that flue and the heat exchanger get our closest look. Gas heats 73.8% of homes. We settle the price before starting, and if the furnace needs nothing, we’ll tell you so.',
+    'Terrace Park is almost entirely houses lived in by their owners, and most went up before 1960, with Census figures giving a median of 1954. In practice that means a basement furnace that has been replaced once or twice, and since gas heats 73.8% of homes, it is usually a gas unit that, in the pre-war houses, often still vents up the original brick chimney, so that flue and the heat exchanger get our closest look. We settle the price before starting, and if the furnace needs nothing, we’ll tell you so.',
   commonIntro:
     'Calls for a fall checkup in Terrace Park are usually about one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Terrace Park',
-        body: 'Basements hold nearly all the furnaces in Terrace Park, which keeps access simple. A dirty filter gets replaced. Dust comes off the blower wheel, the motor is checked, and a heat call from the thermostat lets us test the controls. Then the wiring, the high-limit and pressure switches, and the flame sensor. The igniter and burners are watched as they light, the flame judged, and the heat exchanger examined for cracks. In pre-war houses we follow the flue into the chimney and confirm it draws. A full heating cycle ends the visit. Repairs are priced first and wait for your yes.',
+        body: 'Basements hold nearly all the furnaces in Terrace Park, which keeps access simple. We replace a dirty filter, clean the dust off the blower wheel and check the motor, and then a heat call from the thermostat lets us test the controls. The wiring, the high-limit and pressure switches, and the flame sensor come next. We watch the igniter and burners as they light, judge the flame, and examine the heat exchanger for cracks. In pre-war houses we also follow the flue into the chimney and confirm it draws. A full heating cycle ends the visit, and any repair is priced first and waits for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Terrace Park get their money’s worth from a fall visit when the furnace has no paper trail, when the house was bought this year, or when squealing, rattling or short cycling has crept in. A hot-dust odor that lingers well into the heating season is on that list too. Skip it for a furnace that had real service inside the past year and behaves. If yours puts out no heat at all, book Furnace Repair. A heat exchanger already found cracked means saving toward a new furnace. Boiler and heat pump homes have their own services. Once a year is plenty.',
+        body: 'Owners in Terrace Park get their money’s worth from a fall visit when the furnace has no paper trail, when the house was bought this year, or when squealing, rattling, short cycling or a hot-dust odor that lingers well into the heating season has crept in. Skip it for a furnace that had real service inside the past year and behaves. Some problems belong to other services: if yours puts out no heat at all, book Furnace Repair, and a heat exchanger already found cracked means saving toward a new furnace. Boiler and heat pump homes have their own services. For everyone else, once a year is plenty.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Terrace Park',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in Terrace Park?',
-        a: 'You get a flat price before any panel comes off. Fuel type and how the basement is laid out set it. If a part needs replacing, it’s quoted on its own and waits for your answer. Weekend appointments carry no overtime charge.',
+        a: 'You get a flat price before any panel comes off, set by your fuel type and how the basement is laid out. If a part needs replacing, it’s quoted on its own and waits for your answer, and weekend appointments carry no overtime charge.',
       },
       {
         q: 'When should I schedule a furnace tune-up in Terrace Park?',

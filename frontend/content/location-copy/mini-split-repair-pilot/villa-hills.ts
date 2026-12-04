@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Most of Villa Hills was built between 1960 and 1999, and the Census median build year is 1981. Ducts from that era were run for the floor plan as drawn, not for the attic someone finished later or the den added off the kitchen, which is where a ductless head usually ends up. Condensers tend to hang on a wall bracket or squeeze into the gap beside a driveway. Our technician reads the fault code, shows it to you, and you sign off on a fixed figure first.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or above, and finished attics bake on them in Villa Hills. If the head serving a baby, an elderly parent or anyone sick goes down, we’re usually there that day, weekends as well. Water through drywall or a burning odor means flip its breaker off.',
+    'The National Weather Service counts about 21 days a year at 90F or above, and on those days finished attics bake in Villa Hills. If the head serving a baby, an elderly parent or anyone sick goes down, we’re usually there that day, weekends as well. Until we arrive, flip its breaker off if water is coming through drywall or you notice a burning odor.',
   commonIntro:
     'Around Villa Hills, ductless heads mostly fill gaps the original ductwork left, and they fail in a few predictable ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'In Villa Hills, some calls end before we leave the shop. Put fresh batteries in the handheld and check the mode icon, since a fan symbol means the system is only stirring air. Look at the panel breaker and the disconnect mounted near the condenser. Raise the head’s front grille, pull the mesh screens, rinse them in the tub and let them air out. If an outage happened, cut the breaker briefly and restore it. Book us when the coil sweats water onto the wall, the blower knocks, an error keeps flashing, or the head blows air no cooler than the hallway. We find it, price it, then retest.',
+        body: 'In Villa Hills, some calls end before we leave the shop, because the fix is one you can make yourself. Put fresh batteries in the handheld and check the mode icon, since a fan symbol means the system is only stirring air. Then look at the panel breaker and the disconnect mounted near the condenser. If airflow is weak, raise the head’s front grille, pull the mesh screens, rinse them in the tub and let them air out. After an outage, cut the breaker briefly and restore it. Book us when the coil sweats water onto the wall, the blower knocks, an error keeps flashing, or the head blows air no cooler than the hallway, and we find it, price it, then retest.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Villa Hills',
-        body: 'A 1981 house can carry a head installed last spring, so the age of the walls proves nothing. We look at the equipment. A flare connection weeping oil, a fan motor with worn bearings, a faulty sensor, a drain pump that’s gone quiet or a coil furred with dust are all fixable. Our advice shifts when the compressor won’t run, the coil itself is leaking, or the same system has had us out repeatedly. On a multi-zone setup with one dead head and the others aging, both options get priced and you decide.',
+        body: 'A 1981 house can carry a head installed last spring, so the age of the walls proves nothing, and we judge the equipment instead. A flare connection weeping oil, a fan motor with worn bearings, a faulty sensor, a drain pump that’s gone quiet or a coil furred with dust are all fixable. Our advice shifts when the compressor won’t run, the coil itself is leaking, or the same system has had us out repeatedly. On a multi-zone setup with one dead head and the others aging, both options get priced and you decide.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Mini-Split Repair',

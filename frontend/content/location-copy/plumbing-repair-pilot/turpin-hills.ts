@@ -4,7 +4,7 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'Out in Turpin Hills, our plumbers mostly walk into family houses from the 1960s through the 1990s, and the work is usually a toilet, a shower or the laundry. Census figures give a median build of 1977, and roughly nine houses in ten stand alone with the owner living there. So the original tub valves, tank guts and washer boxes have put in decades of service and start to quit one by one. We name the worn part and agree one fixed price before a wrench comes out.',
   emergencyParagraph:
-    'A split washer hose or a toilet tank that won’t quit filling sends water through the subfloor onto the ceiling below, and each hour of it costs more drywall. Grandparents slip on wet tile. Turn the main off. Below freezing, supply runs in outside walls can freeze. We get to most calls that day, Saturdays and Sundays too.',
+    'A split washer hose or a toilet tank that won’t quit filling sends water through the subfloor onto the ceiling below, and each hour of it costs more drywall, while the wet tile it leaves behind is where grandparents slip. Turn the main off as soon as you find it running. When the weather drops below freezing, supply runs in outside walls can freeze too, which is another reason to call. We get to most calls that day, Saturdays and Sundays too.',
   commonIntro:
     'Houses here are mostly 1960s to 1990s builds, and their owners tend to ring us about one of these four.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Turpin Hills',
-        body: 'A single faucet that dribbles usually has grit packed in its aerator, so unscrew it and rinse it. If the whole house dribbles, we check the incoming line and the main valve. A bathroom sink that backs up again a week after it was cleared often hides a hair-packed trap, or a snag further down. We sort out which, even out pressure so showers stop lurching, and offer a yearly look-over.',
+        body: 'A single faucet that dribbles usually has grit packed in its aerator, so unscrew it and rinse it. If the whole house dribbles, the cause sits further upstream, and we check the incoming line and the main valve. A bathroom sink that backs up again a week after it was cleared often hides a hair-packed trap, or a snag further down. We sort out which, even out pressure so showers stop lurching, and offer a yearly look-over.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Plumbing Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evendale: LocationServiceCopy = {
   localParagraph:
-    'Patio lighting in Evendale usually revolves around a generous rear deck or stone terrace, and often a built-in grill counter beside it. Census figures put the median house at 1982, and the village is entirely detached single-family homes, almost all lived in by their owners. A typical builder left one carriage lamp by the sliding door and maybe a single receptacle on the siding. We walk the deck, choose a route for the new feed and agree the price before a spade bites into the yard.',
+    'Patio lighting in Evendale usually revolves around a generous rear deck or stone terrace, and often a built-in grill counter beside it. Census figures put the median house at 1982, and the village is entirely detached single-family homes, almost all lived in by their owners, so the person planning the lights is usually the one who will sit under them. A typical builder left one carriage lamp by the sliding door and maybe a single receptacle on the siding, which leaves most of a deck that size in the dark. We walk the deck, choose a route for the new feed and agree the price before a spade bites into the yard.',
   commonIntro:
     'Behind houses across the village, these four deck and terrace lighting requests reach us most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Evendale',
-        body: 'Our first step is checking for a live receptacle near the lounge chairs. If one is missing, or you want switches indoors, a new feed leaves through a soffit, the rim joist or a narrow slot in the lawn. GFCI protects each feed, and every splice goes into a weatherproof box, since January lows average about 23°F. That cost comes first, and The Inspection Bureau, Inc. handles any electrical permit we pull.',
+        body: 'Our first step is checking for a live receptacle near the lounge chairs. If one is missing, or you want switches indoors, a new feed leaves through a soffit, the rim joist or a narrow slot in the lawn, and you hear that cost first. GFCI protects each feed, and every splice goes into a weatherproof box, since January lows average about 23°F. The Inspection Bureau, Inc. handles any electrical permit we pull.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Patio Lighting',

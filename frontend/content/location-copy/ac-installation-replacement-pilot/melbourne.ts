@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'In Melbourne, plenty of houses were standing long before anyone in Campbell County had central air. Census figures put the median at 1958, with nearly a third from 1939 or earlier, so cooling was retrofitted, often as an attic air handler feeding long ducts, and a few homes never got ductwork at all. Those need ducts run or a ductless setup. Almost every house is detached and lived in by its owner. Your price is settled before we start, and if the old unit can be saved, we say so.',
+    'In Melbourne, plenty of houses were standing long before anyone in Campbell County had central air. Census figures put the median at 1958, with nearly a third from 1939 or earlier, so cooling was retrofitted, often as an attic air handler feeding long ducts, and a few homes never got ductwork at all, which means running ducts or choosing a ductless setup. Almost every house is detached and lived in by its owner, so the person deciding is usually the one living with the result. Your price is settled before we start, and if the old unit can be saved, we say so.',
   emergencyParagraph:
     'July’s normal high is 86F, per the National Weather Service, and heat waves climb past that. A failed AC with an elderly parent, a newborn or anyone short of breath in the house can’t wait. If it smells scorched or a breaker trips twice, the system stays off. Same-day swaps are normal when the unit is in stock, weekends included.',
   commonIntro:
@@ -29,15 +29,15 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Melbourne, and When a Repair Will Do',
-        body: 'Look at the equipment, never the deed date. A fairly new system with one tired part, a run capacitor that’s gone soft, a burnt contactor, a dead outdoor fan or a slow drip at a brazed joint, gets that part and nothing more. Replacing becomes the honest advice once the compressor fails, the coil leaks, breakdowns repeat, parts can’t be sourced, or the downstairs never feels cool however much gets mended. Some owners also prefer a planned spring changeover to a July scramble. You’ll get both costs on one sheet.',
+        body: 'Look at the equipment, never the deed date. A fairly new system with one tired part, whether a run capacitor that’s gone soft, a burnt contactor, a dead outdoor fan or a slow drip at a brazed joint, gets that part and nothing more, since swapping a whole system over one worn piece makes little sense. Replacing becomes the honest advice once the compressor fails, the coil leaks, breakdowns repeat, parts can’t be sourced, or the downstairs never feels cool however much gets mended. Timing plays in too, and some owners prefer a planned spring changeover to a July scramble when the old unit finally quits. To make the choice easier, you’ll get both costs on one sheet.',
       },
       {
         title: 'Choosing the Right New AC in Melbourne',
-        body: 'The right capacity for an older house is calculated from how fast it soaks up heat through its walls, windows and roof, not copied from the old nameplate. Too much capacity cools the air in short bursts and never wrings out the humidity. Attic ducts are checked for gaps and undersized runs, and the new condenser is matched to the indoor coil and air handler. Where ducts can’t go, ductless does. A dedicated circuit is added if needed, and Duke Energy Kentucky gets involved only for a service upgrade. Your old equipment leaves on our truck.',
+        body: 'The right capacity for an older house is calculated from how fast it soaks up heat through its walls, windows and roof, not copied from the old nameplate, because too much capacity cools the air in short bursts and never wrings out the humidity. A new system is only as good as what it connects to, so attic ducts are checked for gaps and undersized runs, and the new condenser is matched to the indoor coil and air handler. Where ducts can’t go, ductless does. If the system needs a dedicated circuit we add it, and Duke Energy Kentucky gets involved only for a service upgrade. Your old equipment leaves on our truck when we do.',
       },
       {
         title: 'Financing a New AC in Melbourne',
-        body: 'You can finance a new system or a first central air project. Approval brings an instant credit decision, and clearing it early carries no penalty. The flat price is agreed before any work, which means a dead AC in a heat wave gets replaced right away rather than once the savings account recovers. The same terms stretch to cover new ductwork.',
+        body: 'You can finance a new system or a first central air project, and the same terms stretch to cover new ductwork. Approval brings an instant credit decision, and clearing it early carries no penalty. Because the flat price is agreed before any work, a dead AC in a heat wave gets replaced right away rather than once the savings account recovers.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for AC Installation',

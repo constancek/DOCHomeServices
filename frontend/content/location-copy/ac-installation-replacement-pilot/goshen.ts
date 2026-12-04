@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Goshen Township has grown fast since the 1980s; its median home dates to 1983 in Census figures, and newer subdivisions usually have ductwork, a concrete pad and a dedicated circuit ready for the next condenser. The old crossroads village on State Route 28 is another story, with many houses that predate central air. Around one home in seven across the township is a manufactured home, and those take equipment designed for them. Our quote is fixed before anything starts, and we say so when a repair beats a replacement.',
   emergencyParagraph:
-    'The area’s July normal high is 86F (National Weather Service), and hotter spells make a house with dead air conditioning dangerous for babies, the elderly and anyone with breathing problems. Any burning smell or a breaker that won’t hold means leave it off. When we stock the matching unit, it often goes in that same day, weekends included.',
+    'The area’s July normal high is 86F (National Weather Service), and hotter spells make a house with dead air conditioning dangerous for babies, the elderly and anyone with breathing problems. While you wait, any burning smell or a breaker that won’t hold means leave the system off. When we stock the matching unit, it often goes in that same day, weekends included, so the house doesn’t sit hot for long.',
   commonIntro:
     'From newer subdivisions to the older houses near the Route 28 crossroads and the township’s manufactured homes, these signs mean it’s time to price a new system in Goshen:',
   localFaqs: [

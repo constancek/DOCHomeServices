@@ -27,7 +27,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Finneytown',
-        body: 'For a postwar slab in Finneytown, two lanterns flanking the back door and bistro strings over the table usually carry the load. Those strings ride a steel cable clamped at both ends, so wind and weight never pull on the cord. Low decks get small lamps in the risers. Where part of the patio sits under a solid roof, those fixtures need a damp listing, and anything the rain reaches needs a wet listing. A soft uplight on a nearby tree or bed makes the space feel finished. If a back receptacle goes dead, try its GFCI reset first.',
+        body: 'For a postwar slab in Finneytown, two lanterns flanking the back door and bistro strings over the table usually carry the load. Those strings ride a steel cable clamped at both ends, so wind and weight never pull on the cord. If the patio steps up to a low deck, small lamps go in the risers so each step shows. The fixture listing depends on exposure: where part of the patio sits under a solid roof, those fixtures need a damp listing, and anything the rain reaches needs a wet listing. A soft uplight on a nearby tree or bed then makes the space feel finished. If a back receptacle goes dead, try its GFCI reset first.',
       },
       {
         title: 'Patio Lighting Layouts in Finneytown',
@@ -35,12 +35,12 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Finneytown',
-        body: 'New cable usually leaves through the rim joist or a soffit, and getting to the back corner of a yard may mean a slit across the lawn, which we flag first. Wired lamps can run from a switch by the kitchen door. A GFCI heads each run and joints go in gasketed boxes, never tape. NOAA puts the January low around 23°F, and frost finds any joint that isn’t sealed.',
+        body: 'New cable usually leaves through the rim joist or a soffit, and getting to the back corner of a yard may mean a slit across the lawn, which we flag first. Once wired, the lamps can run from a switch by the kitchen door. A GFCI heads each run, and joints go in gasketed boxes, never tape, because NOAA puts the January low around 23°F and frost finds any joint that isn’t sealed.',
       },
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who light a patio in Finneytown for supper and late summer evenings alike. Every new circuit gets a GFCI and cable made for weather, lamps are listed for their spot, and you approve the price first.',
+      'Our licensed electricians light a patio in Finneytown for supper and late summer evenings alike. Every new circuit gets a GFCI and cable made for weather, lamps are listed for their spot, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'How much should I budget for patio lighting in Finneytown?',
@@ -48,11 +48,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'Will a patio lighting install tear up my yard in Finneytown?',
-        a: 'Not much. Most patio installs are done in a single day. Where an outdoor circuit already works, adding lamps is quiet. Fresh cable is what disturbs things, maybe a slit across the lawn or a soffit panel off, and we tell you that up front.',
+        a: 'Not much, and most patio installs are done in a single day. Where an outdoor circuit already works, adding lamps is quiet work. Fresh cable is what disturbs things, maybe a slit across the lawn or a soffit panel off, and we tell you that up front.',
       },
       {
         q: 'What keeps outdoor patio wiring safe in Finneytown?',
-        a: 'Each outdoor run starts at a GFCI, which shuts off once rainwater finds a way to ground. Lamps under a roof are damp-listed, open-air ones wet-listed, joints sit in gasketed boxes, and any indoor fixture that has spent years weathering on the patio gets replaced.',
+        a: 'Each outdoor run starts at a GFCI, which shuts the circuit off once rainwater finds a way to ground. Beyond that, the fixtures are matched to where they hang: lamps under a roof are damp-listed and open-air ones wet-listed, joints sit in gasketed boxes, and any indoor fixture that has spent years weathering on the patio gets replaced, since it was never built for that exposure.',
       },
     ],
   },

@@ -33,7 +33,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Florence',
-        body: 'Most people in Florence’s apartments and houses pull out a generator, and it has to stay outdoors on open ground, well away from windows. Run extension cords from it to the refrigerator and a lamp. A generator rigged to the house wiring without a transfer switch pushes current out to the pole, where it can kill a lineworker. Any wire down by the building is presumed live, so children and pets wait inside and nobody tugs at branches on it. Phone 911 and the utility, not an electrician. If the main breaker won’t hold after one reset, leave it. Call us about meter or mast damage before the yard work.',
+        body: 'After a storm, most people in Florence, in apartments and houses alike, pull out a generator, and it has to stay outdoors on open ground, well away from windows, with extension cords run from it to the refrigerator and a lamp. Never rig it to the house wiring without a transfer switch, because that pushes current out to the pole, where it can kill a lineworker. Any wire down by the building is presumed live, so children and pets wait inside and nobody tugs at branches on it, and the calls go to 911 and the utility, not an electrician. If the main breaker won’t hold after one reset, leave it. Once the wire is handled, call us about meter or mast damage before starting the yard work.',
       },
       {
         title: 'Surge Damage After a Storm in Florence',
@@ -46,11 +46,11 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Florence still dark after the street came back?',
-        a: 'Whichever utility feeds your street, its restoration work stops at the meter. If the storm wrenched your meter box loose, bent the mast or ripped the entrance cable, that damaged equipment belongs to you, and no crew will energise it. Power waits until a licensed electrician repairs it and the inspection passes.',
+        a: 'Whichever utility feeds your street, its restoration work stops at the meter. If the storm wrenched your meter box loose, bent the mast or ripped the entrance cable, that damaged equipment belongs to you, and no crew will energize it. Power waits until a licensed electrician repairs it and the inspection passes.',
       },
       {
         q: 'What does my insurer need for storm damage in Florence?',
-        a: 'Usually two things, photos of the damage before anyone touches it and an itemised invoice afterward, and we cover both. Your homeowner’s policy handles storm damage to equipment on the owner’s side, and the utility has nothing to do with it. Qualifying homeowners can finance the work if the claim drags.',
+        a: 'Usually two things, photos of the damage before anyone touches it and an itemized invoice afterward, and we cover both. Your homeowner’s policy handles storm damage to equipment on the owner’s side, and the utility has nothing to do with it. If the claim drags, qualifying homeowners can finance the work in the meantime.',
       },
       {
         q: 'How soon can you reach Florence after a bad storm?',

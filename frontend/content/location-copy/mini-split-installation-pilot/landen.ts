@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Landen were built in the 1980s and 1990s, with a median year built of 1985 by Census figures, and they typically came with ducts. Electricity heats 88.4% of homes here, so a ductless system, which runs on electricity too, fits how most houses already work. The usual job is a finished basement, bonus room or sunroom the main system wasn’t sized for. HOA rules can limit outdoor units. We price it flat up front and tell you when a duct fix will do.',
+    'Most houses in Landen were built in the 1980s and 1990s, with a median year built of 1985 by Census figures, and they typically came with ducts. Electricity heats 88.4% of homes here, so a ductless system, which runs on electricity too, fits how most houses already work. The usual job is a finished basement, bonus room or sunroom the main system wasn’t sized for, though HOA rules can limit outdoor units. We price it flat up front and tell you when a duct fix will do.',
   commonIntro:
     'In the subdivisions and townhomes around Landen Lake, these are the usual reasons people ask about ductless:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Landen',
-        body: 'In a townhome, one head on one outdoor unit, a single-zone system, covers most loft or basement problems. Bigger houses with two problem rooms can share an outdoor unit through multi-zone. Every room gets its own heat-gain estimate for a Cincinnati summer, since a head that’s oversized short-cycles and leaves the room clammy. The head mounts high with nothing blocking it. The outdoor unit sits on a level pad or a bracket, placed where the HOA allows, and the line set and drain go out through a small covered hole. A new circuit is included, plus panel work if yours is full. We handle the county permit.',
+        body: 'In a townhome, one head on one outdoor unit, a single-zone system, covers most loft or basement problems, while bigger houses with two problem rooms can share an outdoor unit through multi-zone. Either way, every room gets its own heat-gain estimate for a Cincinnati summer, since a head that’s oversized short-cycles and leaves the room clammy. The head mounts high with nothing blocking it, and the outdoor unit sits on a level pad or a bracket, placed where the HOA allows, with the line set and drain going out through a small covered hole. A new circuit is included, plus panel work if yours is full, and we handle the county permit.',
       },
       {
         title: 'Financing a Mini-Split in Landen',
@@ -44,7 +44,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Landen?',
-        a: 'There’s one flat rate, quoted after we see the rooms and approved by you before work. Head count, how the zones are laid out, the line set distance, any circuit or panel work, and pad versus bracket mounting all move it. Financing is available.',
+        a: 'There’s one flat rate, quoted after we see the rooms and approved by you before work. It moves with the head count, how the zones are laid out, the line set distance, any circuit or panel work, and whether the outdoor unit sits on a pad or a bracket. Financing is available if you’d rather spread that rate out.',
       },
       {
         q: 'How long does a mini-split install take in Landen?',

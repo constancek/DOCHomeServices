@@ -27,24 +27,24 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Monroe',
-        body: 'Most homes in Monroe still carry the plain fixtures their builder picked, and replacing them makes a house feel like yours quickly. If a light goes out, screw in another bulb, try that switch, check the breaker, and confirm your dimmer is LED-rated. Lowering the old fixture shows us its box, how securely it is fastened, its cable and the ground. Code shortfalls are put right. Your new fixture then gets mounted, connected and tested, and we leave the ceiling and floor clean before heading out.',
+        body: 'Most homes in Monroe still carry the plain fixtures their builder picked, and replacing them makes a house feel like yours quickly. If a light simply goes out, screw in another bulb, try that switch, check the breaker, and confirm your dimmer is LED-rated. When we come to swap a fixture, lowering the old one shows us its box, how securely it is fastened, its cable and the ground, and any code shortfall is put right. Your new fixture then gets mounted, connected and tested, and we leave the ceiling and floor clean before heading out.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Monroe',
-        body: 'New construction does not mean every box can carry anything. Builders usually installed boxes for a simple dome, so a heavy chandelier needs one rated for its weight, and anything with a fan needs fan-duty hardware. Grounding is nearly always there in homes from this century, though the few houses from before 1960 can be exceptions, and a missing ground gets sorted first. A light in a new spot needs fresh cable, a switch where useful and a permit under most local codes, which we arrange.',
+        body: 'New construction does not mean every box can carry anything. Builders usually installed boxes for a simple dome, so a heavy chandelier needs one rated for its weight, and anything with a fan needs fan-duty hardware. Grounding is nearly always there in homes from this century, though the few houses from before 1960 can be exceptions, and a missing ground gets sorted before the fixture goes up. Putting a light in a new spot is a bigger job: it needs fresh cable, a switch where useful and a permit under most local codes, which we arrange.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Monroe',
-        body: 'LED-ready fixtures make a newer house more efficient with almost no effort, since those lamps draw little power, stay cool and outlast old bulbs by years. Open kitchens pair ceiling light with pendants hung over the island. Dining rooms want one fixture above the table, family rooms improve with layered light, and upstairs landings need fixtures placed so stairs are lit.',
+        body: 'LED-ready fixtures make a newer house more efficient with almost no effort, since those lamps draw little power, stay cool and outlast old bulbs by years. That leaves the real decisions to placement, room by room. Open kitchens pair ceiling light with pendants hung over the island, and dining rooms want one fixture above the table. Family rooms improve with layered light, while upstairs landings need fixtures placed so the stairs are lit.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Light Fixtures',
     whyParagraph:
-      'Even a house from 2001 deserves a careful install. Licensed electricians verify box, ground and cable, secure each fixture to rated hardware, wire it per code and settle that price with you first.',
+      'Even a house from 2001 deserves a careful install, since a newer box can still be loose or poorly grounded. Licensed electricians verify box, ground and cable, secure each fixture to rated hardware, wire it per code and settle the price with you first.',
     sharedFaqs: [
       {
         q: 'How much should I expect to pay for new light fixtures in Monroe?',
-        a: 'Expect one flat price, quoted once our electrician sees the box. Weight, fixture style, a box replacement, a missing ground, and existing versus new location determine it. Replacing several rooms of builder lights at once can be financed for qualifying homeowners.',
+        a: 'Expect one flat price, quoted once our electrician sees the box. The fixture’s weight and style, whether the box needs replacing or a ground is missing, and whether the light goes in an existing or new location all determine it. If you are replacing several rooms of builder lights at once, that larger job can be financed for qualifying homeowners.',
       },
       {
         q: 'How long does replacing all the builder lights take?',

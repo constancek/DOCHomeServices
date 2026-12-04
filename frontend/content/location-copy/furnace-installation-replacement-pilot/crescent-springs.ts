@@ -4,7 +4,7 @@ export const crescentSprings: LocationServiceCopy = {
   localParagraph:
     'Replacing a furnace in Crescent Springs is as likely to happen in an apartment closet as a basement. Census figures put 49.8% of homes in buildings with five or more units, and most of the housing went up after 1980, so the vent and wiring are usually ready for a direct swap. Electricity heats 61.8% of households, a count that lumps in heat pumps and baseboard, so we confirm what you actually have before quoting. That quote comes before any work, and a repair gets priced instead if it’s enough.',
   emergencyParagraph:
-    'Close to 100 nights a year freeze here, too cold for a newborn, a grandparent or anyone sick. If there’s a gas odor, get out without touching a light switch and call the gas company. A CO alarm means the household leaves. A split exchanger keeps the furnace dark. Closet units we carry often go in that day, weekends included.',
+    'Close to 100 nights a year freeze here, which is too cold for a newborn, a grandparent or anyone sick to go without heat. If there’s a gas odor, get out without touching a light switch and call the gas company, and if a CO alarm sounds, the household leaves. A split exchanger keeps the furnace dark until it is replaced. Closet units we carry often go in that day, weekends included.',
   commonIntro:
     'Across the condos, apartments and newer houses in Crescent Springs, these are the usual reasons a furnace gets replaced:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Crescent Springs',
-        body: 'An apartment over a garage and a corner condo with three outside walls lose heat very differently, so we figure the load for your unit instead of copying the old label. A furnace bigger than the space needs short-cycles and leaves cold corners. Gas units stay gas where the line already serves the building; electric closets stay electric. Some owners ask about a heat pump, and we’ll talk it through once if it fits. We check the vent route, gas connection and duct sizes, file the permit, and carry the old furnace out. The new one runs quieter in a small closet.',
+        body: 'An apartment over a garage and a corner condo with three outside walls lose heat very differently, so we figure the load for your unit instead of copying the old label, since a furnace bigger than the space needs short-cycles and leaves cold corners. Gas units stay gas where the line already serves the building, and electric closets stay electric, though some owners ask about a heat pump and we’ll talk it through once if it fits. We check the vent route, gas connection and duct sizes, file the permit, and carry the old furnace out. Sized to the unit, the new one also runs quieter in a small closet.',
       },
       {
         title: 'Financing a New Furnace in Crescent Springs',
-        body: 'Paying over time is an option on a furnace in Crescent Springs. Credit gets decided on the spot, and an early payoff carries no penalty. The flat figure is signed before we begin, which keeps a dead January furnace from waiting on a savings account. Investors who own several condos or a small apartment building here can finance every unit under one agreement.',
+        body: 'Paying over time is an option on a furnace in Crescent Springs, with credit decided on the spot and no penalty for an early payoff. The flat figure is signed before we begin, so the amount you finance is settled and a dead January furnace doesn’t have to wait on a savings account. Investors who own several condos or a small apartment building here can finance every unit under one agreement.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Furnace Installation',
@@ -50,7 +50,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing my furnace in Crescent Springs?',
-        a: 'Frequently, since much of the housing here dates from after 1980. A younger furnace with one dead component deserves the repair. A heat exchanger with a split, monthly breakdowns, parts that suppliers dropped, or bedrooms that never warm call for a new one. You get both prices; with a rental, the owner picks.',
+        a: 'Frequently, since much of the housing here dates from after 1980. A younger furnace with one dead component deserves the repair. A heat exchanger with a split, monthly breakdowns, parts that suppliers dropped, or bedrooms that never warm call for a new one instead. Either way you get both prices, and with a rental, the owner picks.',
       },
       {
         q: 'How fast can you replace a furnace in Crescent Springs?',

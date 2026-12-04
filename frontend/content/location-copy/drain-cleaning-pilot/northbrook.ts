@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Between Colerain Avenue and Pippin Road, drain trouble in Northbrook usually follows the age of the house. Census figures put the median at 1970, and about half went up between 1960 and 1979, so laterals run beneath shade trees that grew up with the subdivisions, and a main that keeps stopping may hold roots. Kitchen grease and shower hair make up most other calls. Nearly one unit in five sits in a larger apartment building, where residents go through management. Owners agree the flat rate first.',
+    'Between Colerain Avenue and Pippin Road, drain trouble in Northbrook usually follows the age of the house. Census figures put the median at 1970, and about half went up between 1960 and 1979, so laterals run beneath shade trees that grew up with the subdivisions, and a main that keeps stopping may hold roots. Kitchen grease and shower hair make up most other calls. Nearly one unit in five sits in a larger apartment building, where residents go through management, while owners agree on the flat rate with us before any work.',
   emergencyParagraph:
-    'Sewage creeping across a family room floor or bubbling into a tub is a germ hazard, and newborns, preschoolers and anyone with a weakened immune system are most exposed. Paneling, drywall and carpet keep drawing it in. Hold the flushing, laundry and dishwasher until the line is clear. Most of these are opened the day you call, weekends included.',
+    'Sewage creeping across a family room floor or bubbling into a tub is a germ hazard, and newborns, preschoolers and anyone with a weakened immune system are most exposed. The longer it sits, the more the paneling, drywall and carpet draw it in. Until the line is clear, hold the flushing, laundry and dishwasher, since any water you send down has nowhere to go but back up. Most of these are opened the day you call, weekends included.',
   commonIntro:
     'In the 1960s and 1970s houses and apartment buildings of Colerain Township around Northbrook, drains tend to warn us in these four ways.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Northbrook',
-        body: 'In Northbrook, kitchen sinks stop more often than any other fixture, and houses from the 1960s and 1970s have been collecting pan grease and disposal slurry in that line for decades. Bathrooms add long hair wound into soap film, and toilets catch on wipes. Pull hair from the strainer and work a plunger before anything stronger. When a toilet burbles as the washer drains, or several fixtures slow at once, the stoppage sits in the main that carries them all. Clearing it fully brings back the flow and leaves the next clog much less to cling to.',
+        body: 'In Northbrook, kitchen sinks stop more often than any other fixture, and houses from the 1960s and 1970s have been collecting pan grease and disposal slurry in that line for decades. Bathrooms add long hair wound into soap film, and toilets catch on wipes. For one slow fixture, pull hair from the strainer and work a plunger before anything stronger. When a toilet burbles as the washer drains, or several fixtures slow at once, the stoppage sits in the main that carries them all, and clearing it fully brings back the flow and leaves the next clog much less to cling to.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Northbrook',
-        body: 'Each call starts by diagnosing the line. For a slow main or a clog that comes back, a camera travels down the pipe and shows the cause and its location. A cable machine frees a single sink or tub. Hydro jetting, high-pressure water sprayed around the bore, strips grease and cuts roots, which makes it the right tool for mains and repeat blockages in older laterals. If the video turns up a crushed or sagging stretch, we say once that it needs repair. We flow-test the drains we touched and leave tips and an optional yearly cleaning.',
+        body: 'Each call starts by diagnosing the line, because the cause decides the tool. For a slow main or a clog that comes back, a camera travels down the pipe and shows the cause and its location. A single sink or tub usually needs nothing more than a cable machine. Mains and repeat blockages in older laterals call for hydro jetting, high-pressure water sprayed around the bore, which strips grease and cuts roots. If the video turns up a crushed or sagging stretch, we say once that it needs repair. When the work is done, we flow-test the drains we touched and leave tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Northbrook',
-        body: 'Pouring a bottle of drain chemical into a clogged kitchen line opens a slim path and leaves the bulk to rebuild. Against roots in a lateral it accomplishes nothing at all. It does corrode pipe while it sits, and the half-century-old lines under many homes here have little wear to spare. Leave it on the shelf. We pull out the buildup and roots themselves.',
+        body: 'Pouring a bottle of drain chemical into a clogged kitchen line opens a slim path and leaves the bulk to rebuild, and against roots in a lateral it accomplishes nothing at all. What it does do is corrode pipe while it sits, and the half-century-old lines under many homes here have little wear to spare. Leave it on the shelf and let us pull out the buildup and roots themselves.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Drain Cleaning',
@@ -50,11 +50,11 @@ export const northbrook: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What determines the cost of drain cleaning in Northbrook?',
-        a: 'The stopped drain, how deep the blockage lies and whether the fix needs a cable, a jetter or a camera. A bathroom sink is quick, and jetting roots out of a lateral under a mature tree takes longer. You approve one flat price up front, and qualifying homeowners can finance.',
+        a: 'The price comes down to which drain has stopped, how deep the blockage lies and whether the fix needs a cable, a jetter or a camera. A bathroom sink is quick, while jetting roots out of a lateral under a mature tree takes longer and sits at the higher end. Whichever job yours turns out to be, you approve one flat price up front, and qualifying homeowners can finance.',
       },
       {
         q: 'How often should a house in Northbrook have its drains cleaned?',
-        a: 'Roughly once a year keeps most homes trouble-free. Big trees near the sewer line, a large household or a drain with a clogging history all call for a tighter schedule. Owners of apartment buildings can have every stack serviced on one visit.',
+        a: 'Roughly once a year keeps most homes trouble-free. Some houses need it more often: big trees near the sewer line, a large household or a drain with a clogging history all call for a tighter schedule. Owners of apartment buildings can have every stack serviced on one visit.',
       },
       {
         q: 'Why do clogs keep coming back in Northbrook?',

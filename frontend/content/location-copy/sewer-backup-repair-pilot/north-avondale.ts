@@ -4,7 +4,7 @@ export const northAvondale: LocationServiceCopy = {
   localParagraph:
     'North Avondale is really two places for sewer work. Census figures date roughly two-thirds of its housing to 1939 or before, and in those old houses a clay or cast-iron lateral, gapped at the joints, invites roots, while the basement floor drain sits lowest and overflows first. Roughly a third of households live in apartment blocks of five or more units, where one shared pipe serves everybody. Owners and landlords book us; renters tell management. Nothing gets cut, jetted or dug before you sign off on our written flat rate.',
   emergencyParagraph:
-    'Raw sewage carries germs, so children and pets stay upstairs. Ask the whole building to quit flushing and washing. Shut the main valve if the level keeps climbing and you can get there dry. City of Cincinnati rules give MSD 48 hours to hear about a backup. Most backup calls see a plumber that same day, Saturdays and Sundays too.',
+    'Raw sewage carries germs, so children and pets stay upstairs, and the whole building should quit flushing and washing so no more water goes down the line. Shut the main valve if the level keeps climbing and you can get there dry. City of Cincinnati rules give MSD 48 hours to hear about a backup, so report it promptly. Most backup calls see a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'Grand pre-war houses and big apartment blocks fail differently, though these four clues show up in both around North Avondale.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in North Avondale',
-        body: 'Our plumber feeds a camera through the cleanout while you watch alongside. Whatever shows up decides the tool, either a cutting cable for roots or a water jetter for grease and sludge. Afterward the camera rides through a second time, checking that the pipe beyond is intact. Should the pipe itself have given out, a written flat-rate price arrives before any digging starts. Old pipe that remains structurally solid can often take a liner, whereas broken or pulled-apart sections are swapped out. Permits get pulled where code calls for them, and every finding is photographed and recorded.',
+        body: 'Our plumber feeds a camera through the cleanout while you watch alongside, and whatever shows up decides the tool: a cutting cable for roots or a water jetter for grease and sludge. Afterward the camera rides through a second time to check that the pipe beyond is intact. If the pipe itself has given out, the fix depends on its condition. Old pipe that remains structurally solid can often take a liner, whereas broken or pulled-apart sections are swapped out, and either way a written flat-rate price arrives before any digging starts. Permits get pulled where code calls for them, and every finding is photographed and recorded.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in North Avondale',
-        body: 'Snaking only bores a tunnel. Root masses keep their grip on the joint, grease keeps lining the walls, and a dip keeps collecting sludge, so the clog rebuilds itself at its usual pace. Any owner in North Avondale who has hired the snake again and again for one line has been buying repeat visits in place of an answer. Camera footage settles what is actually inside.',
+        body: 'Snaking only bores a tunnel. Root masses keep their grip on the joint, grease keeps lining the walls, and a dip keeps collecting sludge, so the clog rebuilds itself at its usual pace. Any owner in North Avondale who has hired the snake again and again for one line has been buying repeat visits in place of an answer. Camera footage settles what is actually inside, so the fix can go after the cause rather than the clog.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Sewer Backup Repair',

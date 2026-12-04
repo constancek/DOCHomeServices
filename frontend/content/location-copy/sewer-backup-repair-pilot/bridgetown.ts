@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'In Bridgetown, a lateral that keeps choking is usually reporting one specific defect, and our camera names it. Census figures show four in ten homes went up between 1940 and 1959, with the median house from 1962, and roughly nine in ten are owner-occupied. Postwar lots like these often have a long run of pipe passing beneath grown trees, so we look first for roots in a joint. Occasionally the obstruction is in the public sewer instead. You approve one written, fixed price before work.',
   emergencyParagraph:
-    'Water pushing out of a floor drain during a backup carries sewage, so the basement is off limits to kids and pets. Pause the toilets, showers, dishwasher and washer. Should the level keep rising, close the main valve if you can get to it dry. Most backup calls in Bridgetown see a plumber the same day, weekends included.',
+    'Water pushing out of a floor drain during a backup carries sewage, so the basement is off limits to kids and pets. Pause the toilets, showers, dishwasher and washer, since anything you run adds to what comes up. Should the level keep rising, close the main valve if you can get to it dry. Most backup calls in Bridgetown see a plumber the same day, weekends included.',
   commonIntro:
     'Postwar houses make up most of Bridgetown, and their laterals usually give owners one of these hints before a full backup.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Bridgetown',
-        body: 'Snaking bores through the root mass while leaving its anchor in the seam, so the gap refills on the same schedule. A belly keeps holding water and fat keeps coating the walls. Homeowners in Bridgetown who have paid to snake one lateral repeatedly have usually been funding a diagnosis nobody made. Filming the pipe once reveals the actual cause and what will stop it.',
+        body: 'Snaking bores through the root mass while leaving its anchor in the seam, so the gap refills on the same schedule. Other causes come back just as reliably: a belly keeps holding water, and fat keeps coating the walls, however often a cable passes through. Homeowners in Bridgetown who have paid to snake one lateral repeatedly have usually been funding a diagnosis nobody made. Filming the pipe once reveals the actual cause and what will stop it.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Sewer Backup Repair',

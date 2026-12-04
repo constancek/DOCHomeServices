@@ -31,11 +31,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Norwood',
-        body: 'A garage here was generally built to fit one car tightly, so a light at the centre of the ceiling is always behind whoever is working. Our layouts move light outward, putting a fixture above the bench, another over the car, and more washing the side walls where shelves stand. If weights or a hobby table have moved in, that corner gets its own fixture and switch. People stop catching a foot on extension cords, and the step out to the yard is visible. Count on a few hours for most installs once the plan is agreed.',
+        body: 'A garage in Norwood was generally built to fit one car tightly, so a light at the center of the ceiling is always behind whoever is working. Our layouts move light outward, putting a fixture above the bench, another over the car, and more washing the side walls where shelves stand. If weights or a hobby table have moved in, that corner gets its own fixture and switch. With the edges lit, people stop catching a foot on extension cords, and the step out to the yard is visible. Count on a few hours for most installs once the plan is agreed.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Norwood',
-        body: 'Outdoors, a rain-sealed fixture over the garage door and sensor lights along the path back to the house help after dark, especially beside an unlit lane. When a garage runs off the same old circuit as the kitchen, starting a saw trips it. We then install a dedicated circuit with tool outlets during one visit, so only one permit is involved. Where a permit applies, we pull it, and we price everything first.',
+        body: 'Outdoors, a rain-sealed fixture over the garage door and sensor lights along the path back to the house help after dark, especially beside an unlit lane. Inside, the usual complaint is power: when a garage runs off the same old circuit as the kitchen, starting a saw trips it. In that case we install a dedicated circuit with tool outlets during the same visit as the lighting, so only one permit is involved. Where a permit applies, we pull it, and we price everything first.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'Which garage fixtures cope with winters in Norwood?',
-        a: 'Shop-style LEDs carrying a cold rating, because a garage without heat tracks the outdoor temperature from December into February. For colour we normally fit 4000K, which looks clean like a workshop and skips the bluish tinge of higher numbers, with lenses you can wipe in seconds.',
+        a: 'Shop-style LEDs carrying a cold rating, because a garage without heat tracks the outdoor temperature from December into February. For color we normally fit 4000K, which looks clean like a workshop and skips the bluish tinge of higher numbers, and we choose lenses you can wipe in seconds.',
       },
     ],
   },

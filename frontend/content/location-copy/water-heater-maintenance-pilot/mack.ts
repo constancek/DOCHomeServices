@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'Does an electric water heater in Mack get a different service?',
-      a: 'Only the checklist changes. Electric units have no burner or flue, so we meter the heating elements and thermostats and check the wire connections in the top box. Some 28.0% of homes in Mack heat with electricity, so we see electric tanks often, and the flush is the same for both.',
+      a: 'Only the checklist changes. Electric units have no burner or flue, so instead we meter the heating elements and thermostats and check the wire connections in the top box, while the flush is the same for both. We see electric tanks often here, since some 28.0% of homes in Mack heat with electricity.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking: a working tank that hasn’t been drained in all the years since the house was built, a home you closed on recently, or a heater whose rumble has only begun. Not worth booking: a tank weeping through its jacket, which no flush can cure and which needs replacing. Rust-colored hot water, or a heater at the tail end of its working life, gets the same plain answer: put that money toward a new one. Between visits, a handy owner can bleed a pail off the spigot. Once a year is our recommendation.',
+        body: 'A flush is worth booking for a working tank that hasn’t been drained in all the years since the house was built, a home you closed on recently, or a heater whose rumble has only begun. It isn’t worth booking for a tank weeping through its jacket, since no flush can cure that and the tank needs replacing. Rust-colored hot water, or a heater at the tail end of its working life, gets the same plain answer: put that money toward a new one. We recommend a flush once a year, and between visits, a handy owner can bleed a pail off the spigot.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Mack',
@@ -48,11 +48,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'How often should I have the water heater serviced?',
-        a: 'Yearly is plenty for most homes in Mack. Every tank gathers a bed of minerals from the water on its floor, and the burner or elements heat through it. Rumbling, popping or a shorter run of hot water are reasons to call before the year is out.',
+        a: 'Yearly is plenty for most homes in Mack. Every tank gathers a bed of minerals from the water on its floor, and the burner or elements have to heat through that layer, which is what the yearly service keeps in check. Rumbling, popping or a shorter run of hot water mean the bed is building faster than usual, and they are reasons to call before the year is out.',
       },
       {
         q: 'Is flushing a water heater a do-it-yourself job?',
-        a: 'Partly. Bleeding a pail off the spigot is fine for someone handy. Leave us the builder’s original spigot that has never been opened and may not reseal, anything on the gas burner, and the relief valve test, which can leave a long-idle valve dripping.',
+        a: 'Partly. Bleeding a pail off the spigot is fine for someone handy. Three things are better left to us: a builder’s original spigot that has never been opened and may not reseal, anything on the gas burner, and the relief valve test, which can leave a long-idle valve dripping.',
       },
     ],
   },

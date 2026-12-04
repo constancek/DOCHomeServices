@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'In North College Hill, indoor lighting usually means taking a postwar house past its original wiring plan. By Census figures the median house dates to 1952, and roughly half went up from 1940 through 1959. That era handed down a fixture centered in every ceiling, a shadowy passage to the bedrooms and kitchens lit from a single point. Owners and landlords both bring us in. We loosen the canopy, point out what’s behind it and quote the job before a wire changes.',
+    'In North College Hill, indoor lighting usually means taking a postwar house past its original wiring plan. By Census figures the median house dates to 1952, and roughly half went up from 1940 through 1959. That era handed down a fixture centered in every ceiling, a shadowy passage to the bedrooms and kitchens lit from a single point. Owners and landlords both bring us in to change that, and every job starts the same way: we loosen the canopy, point out what’s behind it and quote the work before a wire changes.',
   commonIntro:
     'From Galbraith Road to Simpson Avenue, these are the lighting complaints we hear in North College Hill.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in North College Hill',
-        body: 'In North College Hill, we relight a postwar house one space after another, starting wherever the family gathers most. Usually that’s the kitchen, which gets concentrated light on the counters and recessed cans overhead. The living room picks up depth from a soft overhead layer plus accents aimed at a bookcase or family pictures. The passage to the bedrooms takes flush or recessed fixtures laid out to avoid dark patches. Bedrooms and baths get fixtures to suit them, and the basement laundry or workbench gets light pushed out to the foundation walls. Should a light quit, try a different bulb, work the switch and see whether a breaker has tripped.',
+        body: 'In North College Hill, we relight a postwar house one space after another, starting wherever the family gathers most. Usually that’s the kitchen, which gets concentrated light on the counters and recessed cans overhead. The living room picks up depth from a soft overhead layer plus accents aimed at a bookcase or family pictures, and the passage to the bedrooms takes flush or recessed fixtures laid out to avoid dark patches. Bedrooms and baths get fixtures to suit them, and the basement laundry or workbench gets light pushed out to the foundation walls. Should one of the existing lights quit in the meantime, try a different bulb, work the switch and see whether a breaker has tripped.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in North College Hill',

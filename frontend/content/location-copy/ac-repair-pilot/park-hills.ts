@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills was first developed in 1926 beside Devou Park, and many of its homes are 1920s to 1950s houses that got central air long after they were built, often with upstairs rooms that never quite cool. Census figures also put 30.1% of homes in apartment buildings of five or more units, where an owner or manager decides on repairs. Gas heat is the norm, so the coil usually sits on a furnace, but heat pumps are common too. We diagnose and price the job before any work.',
+    'Park Hills was first developed in 1926 beside Devou Park, and many of its homes are 1920s to 1950s houses that got central air long after they were built, often with upstairs rooms that never quite cool. Census figures also put 30.1% of homes in apartment buildings of five or more units, where an owner or manager decides on repairs. The equipment varies as well: gas heat is the norm, so the coil usually sits on a furnace, but heat pumps are common too. Either way, we diagnose and price the job before any work.',
   emergencyParagraph:
     'Heat climbs fastest in top-floor apartments and upstairs bedrooms of older Park Hills houses once the AC stops, and elderly neighbors feel it first. National Weather Service figures for CVG show 21 to 22 days hitting 90 in a usual summer. Most central air and heat pump repairs here get done that same day, Saturday and Sunday calls too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Park Hills?',
-        body: 'Skip the house’s age and check the date on the equipment. Many Park Hills houses from the 1920s through 1950s now run a much younger condenser, and plenty of homes here were built since 2000. A single worn component on a fairly new unit is a repair. Replacement starts to pay when an old compressor quits or the coil leaks again and again. Kentucky requires a permit for the new unit, and Planning and Development Services of Kenton County is the office for Park Hills; we file with them. An undercharged system shows up as higher Duke Energy Kentucky totals.',
+        body: 'Skip the house’s age and check the date on the equipment. Many Park Hills houses from the 1920s through 1950s now run a much younger condenser, and plenty of homes here were built since 2000. A single worn component on a fairly new unit is a repair. Replacement starts to pay when an old compressor quits or the coil leaks again and again. Kentucky requires a permit for the new unit, and Planning and Development Services of Kenton County is the office for Park Hills; we file with them. One early sign worth watching is the electric bill, since an undercharged system shows up as higher Duke Energy Kentucky totals.',
       },
     ],
     whyTitle: 'Why Park Hills Homeowners and Landlords Call Us',

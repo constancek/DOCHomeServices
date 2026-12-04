@@ -4,7 +4,7 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'In West Chester Township, a new water heater usually goes into a house that has already had one or two. Census figures give a median year built of 1988, and 63.7% of homes went up between 1970 and 1999, so most installs are a swap in a basement or garage where a tank has been changed before. Condos in larger buildings tend to keep the heater in a hall closet. Some calls end with a part instead of a tank, and you’ll hear that from us before spending more.',
   emergencyParagraph:
-    'Water under the heater: shut the cold inlet, then its gas supply or circuit. Rotten-egg gas odor: leave first, flip nothing, light nothing, phone the utility from the driveway. With a carbon monoxide detector sounding, every person goes outdoors before any checking. Newborns and elderly or unwell relatives cope worst. Replacement usually happens that same day, weekend or not.',
+    'If there’s water under the heater, shut the cold inlet, then its gas supply or circuit. At a rotten-egg gas odor, leave first without flipping or lighting anything, and phone the utility from the driveway. With a carbon monoxide detector sounding, every person goes outdoors before any checking. Newborns and elderly or unwell relatives cope worst, so replacement usually happens that same day, weekend or not.',
   commonIntro:
     'Across West Chester Township, these four signs are what usually lead to a replacement rather than another repair:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in West Chester',
-        body: 'Work out the morning first: who showers, in what order, and how many bathrooms are running at once. Treat the old tank’s capacity as a hint, nothing more. Gas service is common in West Chester, so a basement or garage gas unit is normally replaced like for like once we’ve tested the draft and looked over the supply piping. Electric houses and most condos keep electric. Tankless suits a handful of gas homes and not the rest. Now and then a new part beats a new heater, and we’ll tell you when. The retired tank leaves on our truck.',
+        body: 'Work out the morning first: who showers, in what order, and how many bathrooms are running at once, and treat the old tank’s capacity as a hint, nothing more. The fuel usually stays the same. Gas service is common in West Chester, so a basement or garage gas unit is normally replaced like for like once we’ve tested the draft and looked over the supply piping, while electric houses and most condos keep electric. Tankless suits a handful of gas homes and not the rest. Now and then a new part beats a new heater, and we’ll tell you when. If the replacement goes ahead, the retired tank leaves on our truck.',
       },
       {
         title: 'Financing a New Water Heater in West Chester',
-        body: 'Paying for a new water heater in West Chester can wait even if the install can’t. Credit decisions on our financing come back instantly, and clearing the balance early costs nothing extra. The dead tank can come out the same day, the cost spreads over time, and the flat-rate quote you agreed to before we started work is exactly the sum you finance.',
+        body: 'Paying for a new water heater in West Chester can wait even if the install can’t. Credit decisions on our financing come back instantly, and clearing the balance early costs nothing extra. The dead tank can come out the same day while the cost spreads over time, and the flat-rate quote you agreed to before we started work is exactly the sum you finance.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Water Heater Installation',

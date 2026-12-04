@@ -35,7 +35,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in South Fairmount',
-        body: 'A weatherproof lamp above your overhead door, plus a motion sensor light by that back path, makes crossing the yard at night simple. Garages hanging off one worn household circuit get their own dedicated run, priced before we start. Putting in workbench outlets during that trip avoids paying for another trip and permit later. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file wherever one applies.',
+        body: 'A weatherproof lamp above your overhead door, plus a motion sensor light by the back path, makes crossing the yard at night simple. If the garage hangs off one worn household circuit, we give it its own dedicated run, priced before we start, and adding workbench outlets on that same trip saves paying for another visit and permit later. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file wherever one applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets a garage lighting price in South Fairmount?',
-        a: 'Fixture count, placement, distance back to your house and whether a fresh circuit is required. You see one flat figure ahead of time, and nothing changes once you agree. Older detached garages with tired feeds usually need extra wire. Qualifying homeowners can use financing.',
+        a: 'The price comes from the fixture count, where they go, the distance back to your house and whether a fresh circuit is required. Older detached garages with tired feeds usually need extra wire, which is often what moves a quote up. You see one flat figure ahead of time, nothing changes once you agree, and qualifying homeowners can use financing.',
       },
       {
         q: 'How much of a day does garage lighting take in South Fairmount?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ross: LocationServiceCopy = {
   localParagraph:
-    'Ross is mostly 1960s and 70s ranches and split-levels, so an inspection here is less about old cloth wiring and more about whether the panel has kept up. Census figures put the median home at 1972 and only 3.1% before 1940. Houses from that era were wired for fewer circuits than a family now runs, and decades of add-ons tend to pile onto them. We test every circuit, note what’s safe and what isn’t, and price any repairs before work begins.',
+    'Ross is mostly 1960s and 70s ranches and split-levels, so an inspection here is less about old cloth wiring and more about whether the panel has kept up. Census figures put the median home at 1972 and only 3.1% before 1940. Houses from that era were wired for fewer circuits than a family now runs, and decades of add-ons tend to pile onto them, so that is where we look hardest. We test every circuit, note what’s safe and what isn’t, and price any repairs before work begins.',
   commonIntro:
     'Mid-century houses around Hamilton Cleves Road tend to give us the same short list.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'I own a rental in Ross. What am I responsible for?',
-      a: 'The fixtures you provided. Under Ohio’s ORC 5321.04 (A)(4), a Ross landlord keeps supplied electrical fixtures in good and safe working order. A check between tenants catches the ungrounded outlet or worn breaker before it turns into a call. Tenants write to you; you book us. We inspect wiring, not leases.',
+      a: 'You are responsible for the fixtures you provided. Under Ohio’s ORC 5321.04 (A)(4), a Ross landlord keeps supplied electrical fixtures in good and safe working order, and a check between tenants is an easy way to stay ahead of that, since it catches the ungrounded outlet or worn breaker before it turns into a call. When something does go wrong, tenants write to you and you book us. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -40,7 +40,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Ross Homeowners Call Us',
     whyParagraph:
-      'Most Ross homes are owner-occupied and from one era, which makes the problems predictable. Whoever we send is licensed, insured, background-checked and drug-tested, and you approve a flat price before we start.',
+      'Most homes in Ross are owner-occupied and from one era, which makes the problems predictable. Whoever we send into them is licensed, insured, background-checked and drug-tested, and you approve a flat price before we start.',
     sharedFaqs: [
       {
         q: 'What does a Ross electrical inspection cost?',
@@ -48,7 +48,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'What does the inspection include?',
-        a: 'In a Ross ranch we start at the panel, trying each breaker or fuse and checking the grounding and bonding. Then outlets and their GFCI and AFCI protection, wiring you can see in the basement, attic and garage, and power to the smoke alarms. All of it goes in writing.',
+        a: 'In a Ross ranch we start at the panel, trying each breaker or fuse and checking the grounding and bonding. From there we test outlets and their GFCI and AFCI protection, look over the wiring you can see in the basement, attic and garage, and confirm power to the smoke alarms. All of it goes in writing.',
       },
       {
         q: 'Can I take your report to another electrician?',

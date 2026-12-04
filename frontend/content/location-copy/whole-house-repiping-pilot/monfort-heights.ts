@@ -31,7 +31,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Monfort Heights',
-        body: 'Our plumber examines every reachable supply line before proposing a scope. Frequent leaks, heavy corrosion or mostly outdated pipe put a house in line for complete replacement. A newer house with a single failing stretch gets that stretch repaired, and we say so directly. Remodels and additions are also sensible points to update everything while the walls are already open and the old pipe is easy to reach. The scope and price arrive in writing, work starts only with your signature, and we pull the permit where code requires one.',
+        body: 'Our plumber examines every reachable supply line before proposing a scope, because the condition of the pipe decides the job. Frequent leaks, heavy corrosion or mostly outdated pipe put a house in line for complete replacement, while a newer house with a single failing stretch gets that stretch repaired, and we say so directly. A remodel or addition is also a sensible point to update everything, since the walls are already open and the old pipe is easy to reach. The scope and price arrive in writing, work starts only with your signature, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Monfort Heights',
@@ -52,7 +52,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'What determines the price of repiping in Monfort Heights?',
-        a: 'House size, the number of fixtures and appliances, and copper versus PEX. We don’t price jobs over the phone. After inspecting, we hand you a written figure, and work starts only when you approve it. Financing is available.',
+        a: 'House size, the number of fixtures and appliances, and copper versus PEX determine it. Because those vary so much from one house to the next, we don’t price jobs over the phone; after inspecting, we hand you a written figure, and work starts only when you approve it. Financing is available.',
       },
     ],
   },

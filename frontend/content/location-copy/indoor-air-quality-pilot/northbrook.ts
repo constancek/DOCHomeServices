@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Northbrook',
-        body: 'Muggy summers and dry, heated winters are the Ohio Valley pattern, and both reach every house in Northbrook. Wired into the HVAC system, a dehumidifier keeps a lower level from going musty and helps stop mold and mildew. A humidifier in the same ductwork adds moisture once heating season starts, gas or electric. A whole-home purifier or media filter catches germs and pet dander wherever the ducts run.',
+        body: 'Muggy summers and dry, heated winters are the Ohio Valley pattern, and both reach every house in Northbrook, so we treat the air through the ductwork. Wired into the HVAC system, a dehumidifier keeps a lower level from going musty and helps stop mold and mildew. Once heating season starts, gas or electric, a humidifier in the same ductwork adds moisture back. A whole-home purifier or media filter catches germs and pet dander wherever the ducts run.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'What clues point to poor air inside a house?',
-        a: 'Allergies that act up more at home, air that smells closed-in or musty, dust back on surfaces a day or two after cleaning, windows dripping on cold mornings and a heating season that dries out throats. One clue may mean little; several together justify a test.',
+        a: 'The usual clues are allergies that act up more at home, air that smells closed-in or musty, dust back on surfaces a day or two after cleaning, windows dripping on cold mornings and a heating season that dries out throats. One clue on its own may mean little, but several together justify a test.',
       },
       {
         q: 'How frequently does a furnace filter need replacing?',

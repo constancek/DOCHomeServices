@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'Lockland, a village, grew up beside the first canal locks north of Cincinnati. Census figures give a median build date of 1944, with close to half of it from 1939 or before. In houses like that, threaded steel supply pipe has usually rusted toward a narrow bore, and iron waste lines have carried decades of dishwater. Almost a quarter of homes sit in larger apartment buildings, where a drip upstairs becomes a downstairs ceiling. You okay a written flat price before we saw into a wall.',
   emergencyParagraph:
-    'A split line soaks joists, carpet and drywall until the main valve is turned off. Mold takes hold afterward, and asthma sufferers feel that first. NOAA’s January normal low sits near 23°F, plenty cold to freeze pipe tucked against an exterior wall. A burst pipe in Lockland usually gets a plumber the same day, Saturday and Sunday too.',
+    'A split line soaks joists, carpet and drywall until the main valve is turned off, and mold takes hold afterward, which asthma sufferers feel first. Winter raises the odds, since NOAA’s January normal low sits near 23°F, plenty cold to freeze pipe tucked against an exterior wall. A burst pipe in Lockland usually gets a plumber the same day, Saturday and Sunday too.',
   commonIntro:
     'Around the old canal town of Lockland, a pipe on its way out usually leaves one of these clues.',
   localFaqs: [

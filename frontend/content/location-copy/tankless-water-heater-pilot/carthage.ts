@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage is old housing: the median home dates to 1938 by Census count, and 68.5% of homes went up before 1940. A tankless unit in one of those basements hangs fine on the foundation wall, but the pipe that fed the old tank is often too narrow for it, and it needs its own flue out, since the furnace chimney is off limits. Doubles and small buildings along Vine Street put a landlord in the decision. You see the number before we start.',
+    'Carthage is old housing: the median home dates to 1938 by Census count, and 68.5% of homes went up before 1940. A tankless unit in one of those basements hangs fine on the foundation wall, but the pipe that fed the old tank is often too narrow for it, and it needs its own flue out, since the furnace chimney is off limits. Doubles and small buildings along Vine Street put a landlord in the decision as well, and whoever signs off sees the number before we start.',
   emergencyParagraph:
-    'Water pouring from the unit or its piping: close the cold supply under it, then gas or breaker. Gas odor: everyone out, light switches and pilot left alone, the utility phoned from the sidewalk. A carbon monoxide detector going off clears the house. Infants, grandparents and the sick feel cold taps soonest, and we usually arrive that day, weekends too.',
+    'If water is pouring from the unit or its piping, close the cold supply under it, then the gas or breaker. If you smell gas, everyone goes out, leaving the light switches and pilot alone, and the utility gets phoned from the sidewalk. A carbon monoxide detector going off clears the house. Infants, grandparents and the sick feel cold taps soonest, and we usually arrive that day, weekends too.',
   commonIntro:
     'Most tankless calls from the pre-war houses and doubles of Carthage begin with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Carthage',
-        body: 'Rather than storing heated water, a tankless unit heats it on the way to the tap, so nobody is left with a cold rinse after the evening baths, and it hangs on the wall. In Carthage, the job turns on how many fixtures your household runs together and what it costs to bring a bigger gas line and a fresh vent to the basement. Cincinnati’s Department of Buildings & Inspections permits the work; we file for it. If you’d rather spread the cost, we finance: you hear yes or no on credit instantly, and early payoff costs nothing. A small household with a working tank does better keeping it.',
+        body: 'Rather than storing heated water, a tankless unit heats it on the way to the tap, so nobody is left with a cold rinse after the evening baths, and the unit hangs on the wall. In Carthage, the job turns on how many fixtures your household runs together and what it costs to bring a bigger gas line and a fresh vent to the basement. Cincinnati’s Department of Buildings & Inspections permits the work, and we file for it. If you’d rather spread the cost of that gas and vent work, we finance it: you hear yes or no on credit instantly, and early payoff costs nothing. A small household with a working tank does better keeping it.',
       },
       {
         title: 'Tankless Water Heater Repair in Carthage, and When You Don’t Need It',
-        body: 'Sometimes a dead unit is only a closed gas cock or a tripped breaker. It also runs on house current, gas or not, so a popped GFCI or a Vine Street outage leaves it cold. Grit can clog the inlet screen; a rinse fixes it. Turn the faucet up, because a thin stream won’t register with the unit, and a few seconds of cold between uses is ordinary. Ring us when a code comes back after resetting, water slides tepid or swings, the burner drops out mid-shower, ignition or flame sensing fails, scale builds, or a valve leaks. Fixing and replacing both get a price; the choice is yours.',
+        body: 'Sometimes a dead unit is only a closed gas cock or a tripped breaker. A tankless heater also runs on house current, gas or not, so a popped GFCI or a Vine Street outage leaves it cold too. Grit can clog the inlet screen, and a rinse fixes that. Turn the faucet up, because a thin stream won’t register with the unit, and expect a few seconds of cold between uses, which is ordinary. Ring us when a code comes back after resetting, the water slides tepid or swings, the burner drops out mid-shower, ignition or flame sensing fails, scale builds, or a valve leaks. Fixing and replacing both get a price, and the choice is yours.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Carthage',
-        body: 'Water carries minerals, and they crust inside every tankless heat exchanger. Once a year we pump a descaler through it via the isolation valves, wash the inlet screen, and on gas units inspect the flue and the condensate line. Then we run hot water at a tap to check flow and temperature. A landlord with both halves of a double can have the pair done in one trip.',
+        body: 'Water carries minerals, and they crust inside every tankless heat exchanger, so the yearly visit is built around clearing them. We pump a descaler through it via the isolation valves, wash the inlet screen, and on gas units inspect the flue and the condensate line, then run hot water at a tap to check flow and temperature. A landlord with both halves of a double can have the pair done in one trip.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Tankless Water Heaters',
@@ -50,7 +50,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Is tankless a good fit for my house in Carthage?',
-        a: 'Best case: several people, several fixtures at once, a tank that keeps running dry. Worst case: one or two people, a tank that still works, and a long new gas pipe and flue for little gain. We’ll tell you which describes your house.',
+        a: 'It is when several people use several fixtures at once and the tank keeps running dry. It isn’t when one or two people share a tank that still works and the switch would mean a long new gas pipe and flue for little gain. We’ll tell you which describes your house.',
       },
       {
         q: 'How much upkeep does a tankless water heater need?',

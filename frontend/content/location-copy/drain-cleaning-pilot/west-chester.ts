@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'West Chester is a Butler County township of subdivisions built mostly from the 1970s through the 1990s, and by Census figures the 1990s added more homes here than any other decade. The trees in those front yards have grown large, and their roots have started finding sewer laterals, while years of weeknight cooking have narrowed plenty of kitchen lines. Most homes are detached and owner-occupied, with condos and townhomes on shared drains. We track down the cause, and you agree to the price before the cable goes in.',
+    'West Chester is a Butler County township of subdivisions built mostly from the 1970s through the 1990s, and by Census figures the 1990s added more homes here than any other decade. The trees in those front yards have grown large, and their roots have started finding sewer laterals, while years of weeknight cooking have narrowed plenty of kitchen lines. Most homes are detached and owner-occupied, with condos and townhomes on shared drains, so the first job on any slow drain is working out which of those problems is behind it. We track down the cause, and you agree to the price before the cable goes in.',
   emergencyParagraph:
     'A plugged main that pushes sewage onto a basement floor is a real hazard for babies, toddlers and anyone whose immune system is compromised. Each hour it sits, more of it wicks into drywall, carpet and finished flooring. Turn off the washer and stop flushing. We clear most of these in West Chester before the day is out, weekends included.',
   commonIntro:
@@ -18,7 +18,7 @@ export const westChester: LocationServiceCopy = {
     },
     {
       q: 'I’m renting a house in West Chester. Who should book the drain cleaning?',
-      a: 'The landlord, so put the clog in writing and list which drains are slow. A landlord’s duty under ORC 5321.04 (A)(4) is to keep the plumbing fixtures they supply safe and working. We fix the pipe and leave the lease alone, and we quote the owner directly.',
+      a: 'The landlord books it, so put the clog in writing and list which drains are slow. A landlord’s duty under ORC 5321.04 (A)(4) is to keep the plumbing fixtures they supply safe and working. When the owner calls, we quote them directly and clear the pipe, and the lease stays between the two of you.',
     },
   ],
   overrides: {
@@ -37,11 +37,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in West Chester',
-        body: 'We assess first, putting a camera in the line when the clog is deep or keeps returning. A snake works on a clog in one spot, like a single sink or toilet. Hydro jetting, high-pressure water that strips the pipe walls, clears grease-lined kitchen drains, root growth and mains. A repeat clog may point to roots or a damaged, sagging run of lateral, and the camera settles it, since a damaged line needs repair. Once water moves freely, we leave you prevention tips and an optional cleaning once a year.',
+        body: 'We assess first, putting a camera in the line when the clog is deep or keeps returning, because the right tool depends on what is down there. A snake works on a clog in one spot, like a single sink or toilet, while hydro jetting, high-pressure water that strips the pipe walls, clears grease-lined kitchen drains, root growth and mains. A repeat clog may point to roots or a damaged, sagging run of lateral, and the camera settles it, since a damaged line needs repair rather than another cleaning. Once water moves freely, we leave you prevention tips and an optional cleaning once a year.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in West Chester',
-        body: 'Chemical drain openers get only a thin channel through grease or hair, so the drain slows again soon after. In a house whose drains have been working for decades, those chemicals also corrode pipes and fittings, and roots in the lateral shrug them off. Leave the bottle where it is. Our cleaning pulls the buildup out and leaves nothing harsh in the line.',
+        body: 'Chemical drain openers get only a thin channel through grease or hair, so the drain slows again soon after. In a house whose drains have been working for decades, those chemicals also corrode pipes and fittings, and roots in the lateral shrug them off entirely. Leave the bottle where it is and let the clog come out mechanically, because our cleaning pulls the buildup out and leaves nothing harsh in the line.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Drain Cleaning',
@@ -58,7 +58,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'Why does the same drain plug up again after a cleaning?',
-        a: 'Often the layer of grease, hair, soap and food only came partly out. Roots or a damaged, sagging line can also be the reason. A camera tells them apart, so you know whether to clean deeper or repair.',
+        a: 'Often the layer of grease, hair, soap and food only came partly out the first time, so it builds back fast. Roots or a damaged, sagging line can also be the reason. A camera tells those causes apart, so you know whether to clean deeper or repair.',
       },
     ],
   },

@@ -31,16 +31,16 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Fort Wright',
-        body: 'On a deck above a slope in Fort Wright, the stairs and open edges come first and get steady, low light. After that the grill and the table get the bright fixtures, and the chairs get something gentler that keeps the evening relaxed. We ask how you use the deck, suggest fixture types and spots, and you approve a balanced plan before work. Every fixture is built for outdoor duty, tied into power safely, checked for brightness once it’s up and installed to code. Pairing it with landscape lighting below the deck can come later.',
+        body: 'On a deck above a slope in Fort Wright, the stairs and open edges come first and get steady, low light. After that the grill and the table get the bright fixtures, and the chairs get something gentler that keeps the evening relaxed. We ask how you use the deck, suggest fixture types and spots, and you approve a balanced plan before work. Every fixture is built for outdoor duty, tied into power safely, checked for brightness once it’s up and installed to code. If you later want the yard below the deck lit as well, landscape lighting can be paired with it then.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Fort Wright',
-        body: 'Most decks here never got a circuit of their own. A new one usually leaves through the soffit and follows the deck framing, since trenching down a hillside is rarely the best route, and you hear the route and price before we start. Lights can switch from inside. The run is GFCI-protected from end to end, joints go in sealed outdoor boxes, and we file a permit wherever one is required.',
+        body: 'Most decks here never got a circuit of their own. A new one usually leaves through the soffit and follows the deck framing, since trenching down a hillside is rarely the best route, and you hear the route and price before we start. Because the feed comes from the house, the lights can switch from inside. The run is GFCI-protected from end to end, joints go in sealed outdoor boxes, and we file a permit wherever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Patio Lighting',
     whyParagraph:
-      'Licensed electricians who plan deck light around how you use it and how the lot falls away. Every run is GFCI-protected on weather-rated wire, fixtures match their spot, and the price comes first.',
+      'Our licensed electricians plan deck light around how you use it and how the lot falls away. Every run is GFCI-protected on weather-rated wire, each fixture matches its spot, and the price comes first.',
     sharedFaqs: [
       {
         q: 'What does lighting a deck cost in Fort Wright?',
@@ -52,7 +52,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How do you make deck lights last through rain and frost in Fort Wright?',
-        a: 'With about 100 nights a year at or below freezing, connections have to take frost. A GFCI protects every outdoor light, joints go in sealed boxes, fixtures are wet-listed in the open and damp-listed under a roof, and strings hang from an aircraft cable.',
+        a: 'With about 100 nights a year at or below freezing, connections have to take frost. So a GFCI protects every outdoor light, joints go in sealed boxes, and fixtures are wet-listed in the open and damp-listed under a roof. Any strings hang from an aircraft cable that carries their weight.',
       },
     ],
   },

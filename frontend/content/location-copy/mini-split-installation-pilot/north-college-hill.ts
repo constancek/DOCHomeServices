@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Housing in North College Hill is mostly postwar. By Census figures, half of homes date from the 1940s and 1950s, another quarter are older, and 43.6% are rented. Ductwork in those houses usually serves the main floor well and the finished upstairs poorly, so the half-story bedrooms and enclosed dens run hot. One wall-mounted head handles a room like that with no new ducts. Rental owners decide for their units. You approve our price before work begins, and we’ll say so if ductless is a poor fit.',
+    'Housing in North College Hill is mostly postwar. By Census figures, half of homes date from the 1940s and 1950s, another quarter are older, and 43.6% are rented. Ductwork in houses of that age usually serves the main floor well and the finished upstairs poorly, which is why the half-story bedrooms and enclosed dens run hot. One wall-mounted head handles a room like that with no new ducts to cut in. In a rental, the owner decides for the unit. Either way, you approve our price before work begins, and we’ll say so if ductless is a poor fit for the room.',
   commonIntro:
     'Across the postwar houses and older bungalows on these streets, a ductless estimate usually starts with one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in North College Hill',
-        body: 'Cooling just the upstairs bedroom calls for single-zone, meaning one head and one condenser outside. Cooling both bedrooms plus the den might mean multi-zone, three heads tied to a single condenser. Load is figured per room, based on how hot that space gets under a Cincinnati summer sun, and we avoid oversizing because a big head shuts off before it dehumidifies. Heads mount close to the ceiling with open air in front. The condenser sits on a level pad along the side or back. Copper lines and drain leave through one small hole behind a cover. Expect a dedicated breaker, and older panels may need upgrading first.',
+        body: 'Cooling just the upstairs bedroom calls for single-zone, meaning one head and one condenser outside. Cooling both bedrooms plus the den might mean multi-zone, three heads tied to a single condenser. Load is figured per room, based on how hot that space gets under a Cincinnati summer sun, and we avoid oversizing because a big head shuts off before it dehumidifies. With the load known, heads mount close to the ceiling with open air in front, the condenser sits on a level pad along the side or back, and the copper lines and drain leave through one small hole behind a cover. Expect a dedicated breaker as well, and older panels may need upgrading first.',
       },
       {
         title: 'Financing a Mini-Split in North College Hill',
-        body: 'Ductless installs in North College Hill can be financed. Credit answers come back instantly, and an early payoff costs you nothing more. Since you approve the flat price up front, what you borrow can’t creep past the quote. Landlords who own a few houses in the city can put ductless cooling into each property on one financing arrangement rather than separate ones.',
+        body: 'Ductless installs in North College Hill can be financed, with credit answers that come back instantly and no extra cost for an early payoff. Since you approve the flat price up front, what you borrow can’t creep past the quote. Landlords who own a few houses in the city can also put ductless cooling into each property on one financing arrangement rather than separate ones.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Mini-Split Installation',
@@ -44,7 +44,7 @@ export const northCollegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a mini-split cost in North College Hill?',
-        a: 'We see the rooms first and then quote one flat rate, and nothing is installed until you agree to it. Head count, one zone or several, the distance the copper lines travel, breaker or panel changes, and whether the condenser goes on a pad or a bracket set the total. Financing is offered.',
+        a: 'We see the rooms first and then quote one flat rate, and nothing is installed until you agree to it. The total depends on head count, one zone or several, the distance the copper lines travel, any breaker or panel changes, and whether the condenser goes on a pad or a bracket. Financing is offered if you\'d rather spread that total out.',
       },
       {
         q: 'How long does a mini-split take to install in North College Hill?',

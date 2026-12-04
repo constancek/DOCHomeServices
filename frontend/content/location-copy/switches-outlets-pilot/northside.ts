@@ -29,7 +29,7 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Northside',
-        body: 'Picture a GFCI as a turnstile counter for electricity. It tallies what flows out along the hot conductor and what flows home on the neutral, and if the two counts disagree, some is escaping, maybe through a hand on a hair dryer, so it trips in an instant. Moisture isn’t what it reads, even though damp is behind most trips. Code puts GFCIs in kitchens, bathrooms, garages, basements and outdoors. Lots of Northside’s pre-war baths and basement washer corners were finished generations before anyone wrote that rule. USB receptacles beside a bed or on a kitchen backsplash are a modest comfort, nothing more.',
+        body: 'Picture a GFCI as a turnstile counter for electricity. It tallies what flows out along the hot conductor and what flows home on the neutral, and if the two counts disagree, some is escaping, maybe through a hand on a hair dryer, so it trips in an instant. Moisture isn’t what it reads, even though damp is behind most trips. Because water and current meet most in certain rooms, code puts GFCIs in kitchens, bathrooms, garages, basements and outdoors, yet lots of Northside’s pre-war baths and basement washer corners were finished generations before anyone wrote that rule. USB receptacles beside a bed or on a kitchen backsplash are a different matter, a modest comfort and nothing more.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Northside',

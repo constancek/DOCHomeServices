@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'In Fairfield, furnace repair splits between two kinds of heat. Census figures show 53.4% of homes heating with electricity and 41.5% with gas, so electric furnaces and heat pumps reach us about as often as gas burners do. Roughly a quarter of homes sit in apartment buildings, where an owner or manager okays the work. Most houses date from the 1960s and 1970s, which makes many furnaces second or third replacements. You hear the cause and the price before we start.',
+    'In Fairfield, furnace repair splits between two kinds of heat. Census figures show 53.4% of homes heating with electricity and 41.5% with gas, so electric furnaces and heat pumps reach us about as often as gas burners do. Roughly a quarter of homes sit in apartment buildings, where an owner or manager okays the work. Most houses date from the 1960s and 1970s, which makes many furnaces second or third replacements, so we diagnose the unit in front of us, and you hear the cause and the price before we start.',
   emergencyParagraph:
     'NOAA puts the average January low at CVG near 23 degrees, and a Fairfield house or apartment with no heat loses warmth quickly at that point. Infants, elderly relatives and sick family members suffer first, and cold rooms can freeze plumbing. Gas furnaces, electric furnaces and heat pumps all get repaired, same day on most calls, weekends too.',
   commonIntro:
@@ -38,7 +38,7 @@ export const fairfield: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fairfield Homeowners and Landlords Call Us for Heating Repair',
     whyParagraph:
-      'Fairfield’s electric furnaces and heat pumps get the same attention from us as its gas furnaces, whether the owner lives there or rents it out. Each technician is licensed and background-checked, and you approve a flat price first.',
+      'We give the electric furnaces and heat pumps in Fairfield the same attention as the gas furnaces, whether the owner lives there or rents the house out. Each technician is licensed and background-checked, and you approve a flat price first.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Fairfield?',

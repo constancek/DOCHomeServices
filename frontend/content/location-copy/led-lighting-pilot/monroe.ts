@@ -27,7 +27,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Monroe',
-        body: 'In Monroe, a switch to LED often starts with the cans and fixtures a builder put in around the turn of the century. Converting them with LED trims or retrofits, then adding under-cabinet light and strip accents where they belong, gives balanced light and an end to ladder trips for bulbs. LED light comes from current passing through a semiconductor rather than a filament heated to glowing, so the fixtures stay cool and draw less electricity, a difference you notice in rooms lit every evening. Check the bulb and breaker first if one light quits. We review, recommend fixtures and placement, plan connections, install, test brightness and confirm code.',
+        body: 'In Monroe, a switch to LED often starts with the cans and fixtures a builder put in around the turn of the century. Converting them with LED trims or retrofits, then adding under-cabinet light and strip accents where they belong, gives balanced light and an end to ladder trips for bulbs. LED light comes from current passing through a semiconductor rather than a filament heated to glowing, so the fixtures stay cool and draw less electricity, a difference you notice in rooms lit every evening. If a single light quits, check the bulb and the breaker first. For a full conversion, we review the rooms, recommend fixtures and placement, plan the connections, install, then test brightness and confirm the work meets code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Monroe',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Monroe?',
-        a: 'You get a flat rate before anything starts. LED fixtures cost little now, so labor and wiring make up most of it, such as retrofitting or adding recessed housings, under-cabinet runs, new circuits or dimmer swaps. The number of fixtures, the type of lighting and how complex the job is set the total. Qualifying homeowners can use financing.',
+        a: 'You get a flat rate before anything starts. LED fixtures cost little now, so most of the price is labor and wiring, such as retrofitting or adding recessed housings, under-cabinet runs, new circuits or dimmer swaps. The total then follows the number of fixtures, the type of lighting and how complex the job is. Qualifying homeowners can use financing.',
       },
       {
         q: 'Why do LED bulbs flicker on the dimmers in my house in Monroe?',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'What LED color temperature should I use in a newer house in Monroe?',
-        a: 'Try 3000K in kitchens and bathrooms and warm 2700K in the family room and bedrooms. Keep 4000K and cooler for the garage. In the kitchen, high-CRI lamps make food and countertops look natural rather than grey.',
+        a: 'Try 3000K in kitchens and bathrooms and warm 2700K in the family room and bedrooms, and keep 4000K and cooler for the garage. In the kitchen, high-CRI lamps also make food and countertops look natural rather than gray.',
       },
     ],
   },

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell was a railroad suburb, and by Census figures its median home dates to 1949, with a third older than 1940. Expect a basement furnace exhausting into a masonry flue. Gas heats about six homes in ten. Most households rent, and in the big complexes management makes the call. Going high-efficiency reroutes exhaust through PVC to an exterior wall and adds a condensate line. You approve a flat price before any work, and if a repair will hold, we tell you.',
+    'Hartwell was a railroad suburb, and by Census figures its median home dates to 1949, with a third older than 1940. In houses of that age, expect a basement furnace exhausting into a masonry flue, and gas heats about six homes in ten. Going high-efficiency reroutes exhaust through PVC to an exterior wall and adds a condensate line, which changes what the install involves. Most households rent, and in the big complexes management makes the call. You approve a flat price before any work, and if a repair will hold, we tell you.',
   emergencyParagraph:
-    'Cincinnati logs about 100 freezing nights a year, and an unheated home endangers infants, older family and the sick. If you notice gas, get out with hands off the switches and pilot, then ring the gas company. A carbon monoxide alarm means leaving first. Nobody should run a cracked heat exchanger. Stocked replacements usually happen same day, weekends included.',
+    'Cincinnati logs about 100 freezing nights a year, and an unheated home endangers infants, older family and the sick, so a dead furnace can’t wait long. If you notice gas, get out with hands off the switches and pilot, then ring the gas company, and if a carbon monoxide alarm sounds, leave first. Nobody should run a cracked heat exchanger. When the replacement is stocked, it usually happens same day, weekends included.',
   commonIntro:
     'From pre-war houses to the large apartment complexes, these are the signs we see before a furnace replacement in Hartwell:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Hartwell',
-        body: 'Plenty of houses here have gained new windows or insulation since their last furnace, so the old rating plate is no guide. We figure the heat loss for a Cincinnati freeze and size to it; oversized, a furnace short-cycles and the rooms at the end of each duct run lag. Gas is what most homes here burn, and they keep it; propane or electric stays where no main reaches. A boiler feeding radiators calls for another boiler, as a furnace would need ductwork. We look over the flue, gas piping and ducts, file the city mechanical permit with Buildings & Inspections, and cart off the old unit.',
+        body: 'Plenty of houses here have gained new windows or insulation since their last furnace, so the old rating plate is no guide to what the house needs now. We figure the heat loss for a Cincinnati freeze and size to it, because an oversized furnace short-cycles and the rooms at the end of each duct run lag behind. Gas is what most homes here burn, and they keep it, while propane or electric stays where no main reaches. A boiler feeding radiators calls for another boiler, since a furnace would need ductwork the house doesn’t have. Before the swap we look over the flue, gas piping and ducts, then file the city mechanical permit with Buildings & Inspections and cart off the old unit.',
       },
       {
         title: 'Financing a New Furnace in Hartwell',
@@ -42,11 +42,11 @@ export const hartwell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Furnace Installation',
     whyParagraph:
-      'Hartwell is regular ground for our crews, from 1940s basements to apartment closets. Family owned since 1993; each technician is licensed, insured, background-checked and drug-tested, and the flat price is set before work.',
+      'Hartwell is regular ground for our crews, from 1940s basements to apartment closets. We’ve been family owned since 1993, each technician who comes to the door is licensed, insured, background-checked and drug-tested, and the flat price is set before work.',
     sharedFaqs: [
       {
         q: 'How is a furnace replacement priced in Hartwell?',
-        a: 'One flat rate, quoted after we’ve looked at the furnace and approved by you before we start. Fuel, how much heat the house calls for, chimney or vent work, duct changes and the route to the basement all play into it. Financing is available.',
+        a: 'One flat rate, quoted after we’ve looked at the furnace and approved by you before we start. Fuel, how much heat the house calls for, chimney or vent work, duct changes and the route to the basement all play into that number, and financing is available if you want to spread it out.',
       },
       {
         q: 'How do I know if my furnace in Hartwell needs replacing or just a repair?',

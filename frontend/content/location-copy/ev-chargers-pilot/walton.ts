@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton is two towns of houses. Roughly one in five went up before 1960 around the old center, where a small original service may have little room for a 240-volt line. More than half are from 2000 or later, and those panels usually have spare slots or can lean on load management. Census figures count four in five homes as single detached houses. Whichever half yours belongs to, the panel gets opened and its load totaled first, and you hear if your cord is enough before we price anything.',
+    'Walton is two towns of houses, and Census figures count four in five of them as single detached houses. Roughly one in five went up before 1960 around the old center, where a small original service may have little room for a 240-volt line. More than half are from 2000 or later, and those panels usually have spare slots or can lean on load management. Whichever half yours belongs to, the panel gets opened and its load totaled first, and you hear if your cord is enough before we price anything.',
   commonIntro:
     'These four situations most often bring households in Walton to us about charging.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const walton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Walton',
-        body: 'Owning the charger means you pick the hours, and many utilities price power lower off-peak, so overnight charging can undercut a public station. Level 2 adds range far faster than a wall outlet, meaning less downtime and a full battery when you pull out in the morning. Gone are the trips to a public charger and the wait for a free plug. A professional install matches the breaker, wire and grounding to the charger so the line doesn’t overheat. With more than half the houses here built since 2000, buyers increasingly expect a charging station in the ones they tour.',
+        body: 'Owning the charger means you pick the hours, and many utilities price power lower off-peak, so overnight charging can undercut a public station. Level 2 also adds range far faster than a wall outlet, which means less downtime, a full battery when you pull out in the morning, and no more trips to a public charger or waits for a free plug. A professional install matches the breaker, wire and grounding to the charger so the line doesn’t overheat. With more than half the houses here built since 2000, buyers increasingly expect a charging station in the ones they tour.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Walton',
@@ -44,7 +44,7 @@ export const walton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a home EV charger in Walton?',
-        a: 'Three things decide it, the charger you choose, how much wire it takes to reach from your panel to where you park, and any panel work. An old-town house may need more of that than a newer one. After the panel check you get a single flat rate to approve, with financing available.',
+        a: 'Three things decide it, namely the charger you choose, how much wire it takes to reach from your panel to where you park, and any panel work. An old-town house may need more of that wiring and panel work than a newer one, which is why the panel gets checked first. After that check you get a single flat rate to approve, with financing available.',
       },
       {
         q: 'Will the charger install take all day at my house in Walton?',

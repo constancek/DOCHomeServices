@@ -35,7 +35,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Turpin Hills',
-        body: 'Owners in Turpin Hills can finance ductless work. The lender returns a credit answer right away, and clearing the balance early costs nothing extra. You agree to the flat price before work starts, so the financing covers a number you’ve already seen. Some owners use it to cool the bonus room this summer instead of living with a hot room for one more year.',
+        body: 'Owners in Turpin Hills can finance ductless work, and the lender returns a credit answer right away, with nothing extra to pay if you clear the balance early. Because you agree to the flat price before work starts, the financing covers a number you’ve already seen. Some owners use it to cool the bonus room this summer instead of living with a hot room for one more year.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Mini-Split Installation',

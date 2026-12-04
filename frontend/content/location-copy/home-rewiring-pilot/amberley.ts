@@ -48,7 +48,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'Is it safe for us to stay home during a rewire in Amberley?',
-        a: 'Yes. Nearly every owner stays. We work in sections, so the rest of the house keeps power, and you’re told before every shutoff. Rooms with open walls stay closed off until their section is finished.',
+        a: 'Yes, and nearly every owner stays. We work in sections, so the rest of the house keeps power while one part is opened up, and you’re told before every shutoff. Rooms with open walls stay closed off until their section is finished.',
       },
       {
         q: 'Can a handy homeowner rewire a house alone in Amberley?',

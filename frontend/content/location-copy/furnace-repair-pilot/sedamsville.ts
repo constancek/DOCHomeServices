@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'In Sedamsville the furnace is often the one modern thing in a very old building. Census figures for the area put about 73% of homes at 1939 or earlier, mostly worker cottages and two-family houses, and close to two in three households rent. That makes the landlord the person who approves most repairs. Gas heats most homes, electricity about three in ten, and a few still run on propane tanks. We trace the problem first, then you or your landlord get a firm price to approve.',
   emergencyParagraph:
-    'Sedamsville averages about 100 nights a year at or below freezing (NOAA normals for CVG), and a drafty cottage bleeds heat once the furnace stops. Call early with a baby, an older relative or someone sick in the house; long cold spells can freeze pipes too. Gas, propane or electric, most Sedamsville calls are fixed that day, weekends included.',
+    'Sedamsville averages about 100 nights a year at or below freezing (NOAA normals for CVG), and a drafty cottage bleeds heat once the furnace stops. Long cold spells can freeze pipes too, so call early if there’s a baby, an older relative or someone sick in the house. Whether the furnace runs on gas, propane or electric, most calls here are fixed that day, weekends included.',
   commonIntro:
     'Sedamsville heating mostly means a gas furnace tucked into a 19th or early 20th century cottage, duplex or apartment building. These problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const sedamsville: LocationServiceCopy = {
     },
     {
       q: 'Do you repair propane furnaces in Sedamsville?',
-      a: 'Yes. A small share of Sedamsville homes heat with propane, and those furnaces work much like gas ones, with different burner settings. If the tank reads low or empty, call your propane supplier before you call us, since no repair will light a furnace that has no fuel.',
+      a: 'Yes. A small share of homes in Sedamsville heat with propane, and those furnaces work much like gas ones, with different burner settings. If the tank reads low or empty, call your propane supplier before you call us, since no repair will light a furnace that has no fuel.',
     },
   ],
   overrides: {
@@ -29,16 +29,16 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A Sedamsville no-heat call sometimes ends before we get there. Put the thermostat on heat and try fresh batteries. Hunt for a light switch on or near the furnace that somebody flipped off, then check the breaker. A clogged filter can shut a furnace down, and a front panel that isn’t seated holds it off through a safety switch. Smell gas? Leave without touching a switch and call the gas company once you’re outside. Otherwise, call us when the furnace short cycles, hums without heating or keeps tripping the breaker. We inspect, explain, price the repair for approval and confirm the heat afterward.',
+        body: 'A Sedamsville no-heat call sometimes ends before we get there. Put the thermostat on heat and try fresh batteries, then hunt for a light switch on or near the furnace that somebody flipped off, and check the breaker. A clogged filter can shut a furnace down too, and a front panel that isn’t seated holds it off through a safety switch. If you smell gas, leave without touching a switch and call the gas company once you’re outside. Otherwise, call us when the furnace short cycles, hums without heating or keeps tripping the breaker, and we inspect, explain, price the repair for approval and confirm the heat afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Sedamsville?',
-        body: 'A Sedamsville cottage can be well over a hundred years old with a furnace that’s nearly new, so we date the furnace, not the building. Igniters, inducer motors and pressure switches are repairs worth making. A cracked heat exchanger is not a parts question: it can push carbon monoxide into the rooms, and we won’t leave it running. For landlords with several units, we price repair and replacement on each furnace separately, and we handle the permit on any replacement. On an electric furnace, a Duke Energy Ohio bill that jumps in steady weather often means it’s running longer than it should.',
+        body: 'A cottage in Sedamsville can be well over a hundred years old with a furnace that’s nearly new, so we date the furnace, not the building. On a younger furnace, igniters, inducer motors and pressure switches are repairs worth making. A cracked heat exchanger is not a parts question: it can push carbon monoxide into the rooms, and we won’t leave it running. For landlords with several units, we price repair and replacement on each furnace separately, and we handle the permit on any replacement. Electric furnaces give their own warning sign, since a Duke Energy Ohio bill that jumps in steady weather often means the furnace is running longer than it should.',
       },
     ],
     whyTitle: 'Why Sedamsville Residents and Landlords Call Us',
     whyParagraph:
-      'Sedamsville tenants get plain answers to pass along, and landlords get one flat-rate price per unit before work starts. Each technician is licensed, insured, background-checked and drug-tested, and a repair that isn’t right costs you nothing.',
+      'Tenants in Sedamsville get plain answers to pass along, and landlords get one flat-rate price per unit before work starts. Each technician is licensed, insured, background-checked and drug-tested, and a repair that isn’t right costs you nothing.',
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Sedamsville?',
@@ -50,7 +50,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         q: 'Why is the furnace in my Sedamsville home blowing cold air?',
-        a: 'Thermostat on heat, filter clean: check those two first. When the blower runs and the air stays cold, the burners probably aren’t lighting, often from a bad igniter or a vent problem. Propane homes should read the tank gauge. Anything past that belongs to a technician.',
+        a: 'Check two things first: that the thermostat is on heat and the filter is clean. When the blower runs and the air stays cold anyway, the burners probably aren’t lighting, often from a bad igniter or a vent problem. In a propane home, read the tank gauge as well. Anything past those checks belongs to a technician.',
       },
     ],
   },

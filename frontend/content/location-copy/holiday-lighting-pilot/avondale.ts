@@ -27,15 +27,15 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Avondale',
-        body: 'Big old houses and two-families here have bold lines worth following. We trace roof edges and gables, wrap porch posts, run the rail and frame front windows where they stack neatly. A door wreath with lit garland marks the entry, and a yard tree or hedge can carry color down to the walk. On a small apartment building, a glowing cornice plus the entrance can be plenty. Choose warm white or a multi-color mix and name what to feature. Even spacing and true runs keep a tall facade crisp, and commercial-grade sets keep shining where bargain strands give out.',
+        body: 'Big old houses and two-families here have bold lines worth following. We trace roof edges and gables, wrap porch posts, run the rail and frame front windows where they stack neatly. A door wreath with lit garland marks the entry, and a yard tree or hedge can carry color down to the walk. On a small apartment building, a glowing cornice plus the entrance can be plenty. You choose warm white or a multi-color mix and name what to feature, and we handle the hanging: even spacing and true runs keep a tall facade crisp, and commercial-grade sets keep shining where bargain strands give out.',
       },
       {
         title: 'Safe Holiday Light Installation in Avondale',
-        body: 'Sharp roofs on tall houses are the hazardous part, so our crew does every bit of the climbing. We meet the owner on site for a consultation and estimate, draw up the design, and install after the price is approved. Every clip and tie is anchored to ride out winter storms without marring old trim or gutters. NOAA counts roughly 100 nights a year at or below freezing at the airport, and iced roofs end the climbing, so reserve in early fall. November slots vanish quickly.',
+        body: 'Sharp roofs on tall houses are the hazardous part, so our crew does every bit of the climbing. We meet the owner on site for a consultation and estimate, draw up the design, and install after the price is approved. Every clip and tie is anchored to ride out winter storms without marring old trim or gutters. NOAA counts roughly 100 nights a year at or below freezing at the airport, and iced roofs end the climbing, so reserve in early fall, before the November slots vanish.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Avondale',
-        body: 'Old buildings seldom have exterior plugs where a display wants them. We spread the draw over several circuits, guard each exterior run with GFCI and seal every joint against weather. If a receptacle is missing or worn out, we can sort it during the same visit, quoted first. We come back if anything fails before Christmas, and removal is dated at booking.',
+        body: 'Old buildings seldom have exterior plugs where a display wants them, so we spread the draw over several circuits, guard each exterior run with GFCI and seal every joint against weather. If a receptacle is missing or worn out, we can sort it during the same visit, quoted first. Once the lights are up, we come back if anything fails before Christmas, and removal is dated at booking.',
       },
     ],
     whyTitle: 'Why Owners and Businesses in Avondale Choose Us for Holiday Lighting',
@@ -48,11 +48,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How long will a holiday install take in Avondale, and when should owners reserve it?',
-        a: 'A single day covers most homes. Owners should reserve early, since November fills fast and climbing stops once a roof ices over. We schedule removal during that same call, so the display comes down in January as planned.',
+        a: 'A single day covers most homes. Owners should reserve early, since November fills fast and climbing stops once a roof ices over, which can close the window for an install. We schedule removal during that same call, so the display comes down in January as planned without a second booking.',
       },
       {
         q: 'In Avondale, why should a property owner bring in professionals for holiday lights?',
-        a: 'Nobody on your side climbs a ladder in December, and the display disappears in January without a reminder. Load and GFCI protection also get planned alongside the layout, which matters in older buildings with few exterior plugs.',
+        a: 'Because nobody on your side climbs a ladder in December, and the display comes down in January without anyone needing a reminder. We also plan the load and GFCI protection alongside the layout, which matters in older buildings with few exterior plugs.',
       },
     ],
   },

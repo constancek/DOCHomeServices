@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Nearly two in three homes in North Avondale were built in 1939 or earlier, Census figures show, which puts most ductless repairs here in big old houses on Rose Hill, Clinton Springs and the streets off Reading Road. Those heads usually serve a third floor, a sleeping porch or a back wing the ducts never reached, and their copper drops down an outside wall to the yard. Apartment buildings are common too. Every job starts with the error code, and you hear the flat price before a screwdriver turns.',
+    'Nearly two in three homes in North Avondale were built in 1939 or earlier, Census figures show, which puts most ductless repairs here in big old houses on Rose Hill, Clinton Springs and the streets off Reading Road. Those heads usually serve a third floor, a sleeping porch or a back wing the ducts never reached, and their copper drops down an outside wall to the yard. Apartment buildings are common too, and in either kind of building, every job starts with the error code, and you hear the flat price before a screwdriver turns.',
   emergencyParagraph:
-    'Roughly 21 summer days a year climb past 90F (National Weather Service), and a top floor in these tall old houses stays hot until dawn. That puts aging parents, newborns and asthmatics at real risk. A head spilling water into the room beneath means its breaker goes off. Same-day help is the norm on most calls, weekends too.',
+    'Roughly 21 summer days a year climb past 90F (National Weather Service), and a top floor in these tall old houses stays hot until dawn, which puts aging parents, newborns and asthmatics at real risk. If a head is spilling water into the room beneath, switch off its breaker. Same-day help is the norm on most calls, weekends too.',
   commonIntro:
     'Across the grand houses and the apartment blocks of North Avondale, these are the ductless problems we’re called to fix most.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const northAvondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for mini-split repair in North Avondale?',
-        a: 'The fault and the access decide it. We start with the error code, find the failed part, and look at where the head and outdoor unit sit. A third-floor head and a condenser behind a garden wall take more time. The flat price is given and agreed before work begins.',
+        a: 'The fault and the access decide it. We start with the error code to find the failed part, then look at where the head and outdoor unit sit, since a third-floor head and a condenser behind a garden wall take more time. The flat price is given and agreed before work begins.',
       },
       {
         q: 'Is it worth fixing an older mini-split in North Avondale?',
@@ -50,7 +50,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'What makes a mini-split drip water or blow warm air?',
-        a: 'Water from a head is almost always a drain problem, a plugged line or a pump that stalled, with dust-choked filters next. Warm air on a hot afternoon ranges from a wrong remote setting to dirty filters, a refrigerant leak or a dead part. Ice crusting the copper means power off and phone us.',
+        a: 'Water from a head is almost always a drain problem, a plugged line or a pump that stalled, with dust-choked filters the next most likely cause. Warm air on a hot afternoon has a wider spread of causes, from a wrong remote setting to dirty filters, a refrigerant leak or a dead part. If ice is crusting the copper, switch the power off and phone us.',
       },
     ],
   },

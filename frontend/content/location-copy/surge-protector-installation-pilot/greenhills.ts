@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills was laid out as a New Deal Greenbelt town, and Census figures put the median house at 1955, an age when breaker boxes were small by today’s standards, and many have filled since. The original plans left out basements, so the box may hang in a closet or utility room, and we look at the space around it as closely as the box itself. About a third of households rent. Before quoting, we open the box, tell you if strip protectors would do, and fix the price.',
+    'Greenhills was laid out as a New Deal Greenbelt town, and Census figures put the median house at 1955, an age when breaker boxes were small by today’s standards, and many have filled since. The original plans left out basements, so the box may hang in a closet or utility room, and we look at the space around it as closely as the box itself. About a third of households rent, and owners and residents get the same approach: before quoting, we open the box, tell you if strip protectors would do, and fix the price.',
   commonIntro:
     'In the original townhomes and the postwar houses that fill out Greenhills, these four signs come up most often.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Greenhills',
-        body: 'People picture lightning, yet the slow damage comes from little spikes, sent down the line when the utility shifts loads or a refrigerator, dryer or air conditioner kicks on. Each spike takes a nibble out of the circuit boards in the furnace, the air conditioner and kitchen appliances. A protector in the breaker box meets the spikes from the street and drains them into the grounding system ahead of the house wiring. Many 1940s and 1950s houses in Greenhills have since taken on central air and a newer furnace, and those are the expensive parts it guards. Add lower fire risk, longer-lived electronics and calmer storm nights.',
+        body: 'People picture lightning, yet the slow damage comes from little spikes, sent down the line when the utility shifts loads or a refrigerator, dryer or air conditioner kicks on. Each spike takes a nibble out of the circuit boards in the furnace, the air conditioner and kitchen appliances. A protector in the breaker box meets the spikes from the street and drains them into the grounding system ahead of the house wiring. Many 1940s and 1950s houses in Greenhills have since taken on central air and a newer furnace, and those are the expensive parts it guards. Along with them you get lower fire risk, longer-lived electronics and calmer storm nights.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Greenhills',
-        body: 'If you rent one of the townhomes in Greenhills and your concern is a television and a laptop, quality strip protectors are the sensible buy, and we’ll tell you that rather than sell a device. A breaker-box unit fits the owner whose house has central air, a furnace run by a control board, kitchen appliances with electronics and plenty of connected gear, with the strips left on the sensitive pieces. Look for a plainer cause first. Flicker and frequent trips sometimes come from a slipping connection or an ailing box, which we test for before recommending surge protection, and an old strip that caught one hard hit may be spent.',
+        body: 'If you rent one of the townhomes in Greenhills and your concern is a television and a laptop, quality strip protectors are the sensible buy, and we’ll tell you that rather than sell a device. A breaker-box unit fits the owner whose house has central air, a furnace run by a control board, kitchen appliances with electronics and plenty of connected gear, with the strips left on the sensitive pieces. Before blaming surges at all, rule out a plainer cause: flicker and frequent trips sometimes come from a slipping connection or an ailing box, which we test for before recommending surge protection. And an old strip that caught one hard hit may be spent, so it may not be guarding anything now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Greenhills',
-        body: 'Placement at the box matters as much as the device. It wants a free slot or a mounting point snug against the breakers, on a short run from where power enters the house. When the box is crowded or worn, you hear what a panel replacement involves and decide for yourself. We follow code and the instructions packed with the unit. The village issues its own electrical permits, so we apply, wait until it’s granted and book the inspection.',
+        body: 'Placement at the box matters as much as the device. It wants a free slot or a mounting point snug against the breakers, on a short run from where power enters the house. When the box is crowded or worn, you hear what a panel replacement involves and decide for yourself. Wherever the device ends up, the install follows code and the instructions packed with the unit, and because the village issues its own electrical permits, we apply, wait until it’s granted and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set the price for surge protection in Greenhills?',
-        a: 'We open the breaker box first. Its arrangement and the spot available for the device decide the labor, and you get one fixed price to approve before anything starts. Homeowners who qualify can finance the work.',
+        a: 'We open the breaker box first, because its arrangement and the spot available for the device decide the labor. From that, you get one fixed price to approve before anything starts, and homeowners who qualify can finance the work.',
       },
       {
         q: 'Will a whole-home surge protector cover every device in my house?',

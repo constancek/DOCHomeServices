@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'Up on the hill in Mount Adams, the repairs we get called for are mostly a toilet that sighs and refills all night, a bathroom tap that won’t quit dripping, or an upstairs shower that sputters. Census figures give a median build year of 1938, and half the homes were standing by 1939. Two in three are rented, many inside doubles and small walk-ups where one tenant’s drip becomes the next tenant’s ceiling stain. We name the worn part, then a single fixed price waits for your yes.',
   emergencyParagraph:
-    'A snapped supply tube or an overflowing toilet in an upper unit sends water straight into the ceiling beneath, and each hour spreads it further. Close the main, and walk older neighbors around the puddles. Outside-wall pipes can freeze from about October 25, the National Weather Service’s first-freeze average. Most repairs land the same day, weekends too.',
+    'A snapped supply tube or an overflowing toilet in an upper unit sends water straight into the ceiling beneath, and each hour spreads it further. Close the main to stop it, and walk older neighbors around the puddles while you wait. Cold brings its own version of this, since outside-wall pipes can freeze from about October 25, the National Weather Service’s first-freeze average. Either way, most repairs land the same day, weekends too.',
   commonIntro:
     'Across the doubles and walk-ups clinging to the slope of Mount Adams, these complaints come in most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Adams',
-        body: 'Unscrew and rinse the aerator first if a single bathroom tap in Mount Adams has gone feeble. When every fixture in a unit is weak, the branch supplying it is closing up. A pedestal sink that clogs monthly is either packed in its trap or snagged further down the stack, and we settle which before clearing it. On a building stacked up the slope, balancing pressure floor to floor gives the top unit a fair share.',
+        body: 'Unscrew and rinse the aerator first if a single bathroom tap in Mount Adams has gone feeble, since that small screen is where grit collects. When every fixture in a unit is weak, though, the branch supplying it is closing up. A pedestal sink that clogs monthly is either packed in its trap or snagged further down the stack, and we settle which before clearing it. On a building stacked up the slope, balancing pressure floor to floor gives the top unit a fair share.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the price of plumbing repair in Mount Adams?',
-        a: 'Diagnosis first, then one fixed figure built from the building and the work. A worn fill valve in a ground-floor unit is a small ticket, while a leak traced behind plaster on a top floor is larger. Nothing begins until you agree, and Sunday visits cost what Tuesday ones do.',
+        a: 'We diagnose first, then give one fixed figure built from the building and the work. A worn fill valve in a ground-floor unit is a small ticket, while a leak traced behind plaster on a top floor is larger. Nothing begins until you agree, and Sunday visits cost what Tuesday ones do.',
       },
       {
         q: 'Will you repair or replace a toilet in Mount Adams?',

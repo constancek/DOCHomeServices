@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Most homes in Winton Hills are public housing run by the Cincinnati Metropolitan Housing Authority at Winton Terrace and Findlater Gardens, and nearly every household rents. If you live there, heating repairs go through a CMHA work order, not a private company. Our boiler work here is in the privately owned houses and two-families, and Census figures put the median home at 1955. On those boilers we find the fault and give the owner a price before any work.',
   emergencyParagraph:
-    'In a Winton Hills cold snap, with about 100 nights a year at or below freezing at CVG by NOAA’s count, a house with no heat is hard on babies, older relatives and anyone ill. Pipes feeding radiators can be at risk. Owners get same-day service on most calls, weekends included. CMHA tenants should put in a work order.',
+    'In a Winton Hills cold snap, with about 100 nights a year at or below freezing at CVG by NOAA’s count, a house with no heat is hard on babies, older relatives and anyone ill, and the pipes feeding radiators can be at risk too. Owners get same-day service on most calls, weekends included, while CMHA tenants should put in a work order with the housing authority.',
   commonIntro:
     'Winton Hills boiler calls come from privately owned houses and small rentals, not the CMHA complexes. The problems we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Owners of Winton Hills rentals can rule out the cheap causes by phone. If a radiator is hot near the floor and cold along its crown, there’s air in it; release it at the bleed screw until water spits. Next, the boiler’s dial: if a hot water system reads low after bleeding, it needs water from the fill valve. The thermostat must be in heating mode and the service switch on. If that sorts it, save the call-out. Book us for a dial that keeps sinking, seeping, kettling, a lockout code or a yellow flame. A carbon monoxide alarm means everyone leaves first.',
+        body: 'Owners of Winton Hills rentals can rule out the cheap causes by phone. If a radiator is hot near the floor and cold along its crown, there’s air in it, so release it at the bleed screw until water spits. Then read the boiler’s dial: if a hot water system reads low after bleeding, it needs water from the fill valve. The thermostat must be in heating mode and the service switch on. If that sorts it, save the call-out. Book us when the dial keeps sinking, the boiler seeps or kettles, a lockout code appears or the flame burns yellow. A carbon monoxide alarm means everyone leaves first.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Winton Hills?',
@@ -50,7 +50,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'Why do some radiators in my Winton Hills unit stay cold?',
-        a: 'Air is the most common reason, and bleeding fixes it. Low pressure on a hot water system leaves the farthest radiators cold first. If that doesn’t help, a stuck valve or failing pump is likely. Tenants should report cold radiators to the landlord or manager in writing.',
+        a: 'Air is the most common reason, and bleeding the radiators fixes it. On a hot water system, low pressure also leaves the farthest radiators cold first. If neither explains it, a stuck valve or a failing pump is likely, and since the system belongs to the building, tenants should report cold radiators to the landlord or manager in writing.',
       },
     ],
   },

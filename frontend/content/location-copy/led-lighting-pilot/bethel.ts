@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'Around Bethel, a humming wall dimmer is usually what gets people thinking about LED. Census figures date the typical house in the village to 1958, and roughly one in four was standing before 1940, so plenty of rooms off Main Street still run on controls fitted when filament bulbs were all anyone bought. Renters slightly outnumber owners here, and many live in small apartment blocks of three units or more. Our electrician opens the switch boxes, looks at each fixture and gives you a firm figure ahead of any work.',
+    'Around Bethel, a humming wall dimmer is usually what gets people thinking about LED. Census figures date the typical house in the village to 1958, and roughly one in four was standing before 1940, so plenty of rooms off Main Street still run on controls fitted when filament bulbs were all anyone bought. Renters slightly outnumber owners here, and many live in small apartment blocks of three units or more, where the landlord usually signs off on upgrades. Whoever owns the place, our electrician opens the switch boxes, looks at each fixture and gives a firm figure ahead of any work.',
   commonIntro:
     'Village houses from several eras and modest apartment blocks share Bethel, so the lighting gripes we field run like this.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const bethel: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Bethel, can I order new LED fixtures?',
-      a: 'Whoever owns the building decides on new globes, dimmers or under-counter strips and sets up the appointment with us. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order. Lease questions sit outside our trade, which is wiring. A tenant can still twist in a fresh bulb.',
+      a: 'Not directly, because whoever owns the building decides on new globes, dimmers or under-counter strips and sets up the appointment with us. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they provide in good and safe working order, so a request for new LED fixtures goes to them. Lease questions sit outside our trade, which is wiring, and a tenant can still twist in a fresh bulb without anyone’s sign-off.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Bethel',
-        body: 'The shade of white changes a room more than the fixture does. Bedrooms and parlors in Bethel feel homely near 2700K, while 3000K keeps a kitchen or bath clear without glare. Over a cutting board, pick lamps with a high CRI so tomatoes stay red and bread looks golden. Rooms used for chores by day and reading at night get a dimmer.',
+        body: 'The shade of white changes a room more than the fixture does. Bedrooms and parlors in Bethel feel homey near 2700K, while 3000K keeps a kitchen or bath clear without glare. Over a cutting board, pick lamps with a high CRI so tomatoes stay red and bread looks golden, and give rooms used for chores by day and reading at night a dimmer so the light can change with them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for LED Lighting',

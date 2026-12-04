@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Electric heat leads in Amelia. Census figures put it at 60.8% of homes, a count that mixes heat pumps with electric furnaces, and 43.1% of homes were built in 2000 or later. So a common call here is a newer heat pump with one failed part, in a house or an apartment. Amelia stopped being a village in 2019, and addresses now fall in Pierce or Batavia Township. We locate the fault and quote it before touching anything.',
+    'Electric heat leads in Amelia. Census figures put it at 60.8% of homes, a count that mixes heat pumps with electric furnaces, and 43.1% of homes were built in 2000 or later. So a common call here is a newer heat pump with one failed part, in a house or an apartment. One more local detail: Amelia stopped being a village in 2019, so addresses now fall in Pierce or Batavia Township. Whichever township yours is in, we locate the fault and quote it before touching anything.',
   emergencyParagraph:
-    'By NOAA’s figures, the Cincinnati airport sees January lows of about 23F on a normal night. When an Amelia heat pump fails in that weather, babies, older relatives and anyone ill are the people to watch. We repair heat pumps and electric furnaces, usually the same day, Saturdays and Sundays included.',
+    'By NOAA’s figures, the Cincinnati airport sees January lows of about 23F on a normal night. When a heat pump in Amelia fails in that weather, the house cools fast, and babies, older relatives and anyone ill are the people to watch. We repair heat pumps and electric furnaces, usually the same day, Saturdays and Sundays included.',
   commonIntro:
     'Most Amelia heat pump calls involve equipment installed since 2000, in subdivisions and apartment buildings alike. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Before you book anything in Amelia, run through this. The thermostat belongs on heat; on cool or off it will never warm the rooms. A grimy filter gets replaced. The system has a breaker for the outside unit and another for the air handler indoors, and both need to be on. Sweep snow or leaves away from the outside cabinet. Steam rising off it while the fan sits idle for a few minutes is the defrost cycle at work. If heat comes back, skip the call, though renters should still tell the landlord. Phone us when the emergency heat light stays lit or the system won’t leave cooling mode.',
+        body: 'Before you book anything in Amelia, run through this. The thermostat belongs on heat, because on cool or off it will never warm the rooms, and a grimy filter gets replaced. The system has a breaker for the outside unit and another for the air handler indoors, and both need to be on. Sweep snow or leaves away from the outside cabinet, and don’t worry about steam rising off it while the fan sits idle for a few minutes, since that is the defrost cycle at work. If heat comes back, skip the call, though renters should still tell the landlord. Phone us when the emergency heat light stays lit or the system won’t leave cooling mode.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Amelia?',
-        body: 'Judge the equipment, not the age of the house. Much of the equipment in Amelia went in after 2000, and a burned contactor or worn fan motor on a unit that young is a fix. An older unit with a leaking line or a compressor that has quit gets a replacement price written next to the repair price. A Duke Energy bill that jumps in a mild month usually means the backup strips are doing the heating. In a mobile home we also look at the ducts under the floor, since a torn duct can pass for a weak heat pump.',
+        body: 'Judge the equipment, not the age of the house. Much of the equipment in Amelia went in after 2000, and a burned contactor or worn fan motor on a unit that young is a fix. An older unit with a leaking line or a compressor that has quit gets a replacement price written next to the repair price. Clues show up between visits as well: a Duke Energy bill that jumps in a mild month usually means the backup strips are doing the heating. In a mobile home we also look at the ducts under the floor, since a torn duct can pass for a weak heat pump.',
       },
     ],
     whyTitle: 'Why Amelia Residents Call Us',

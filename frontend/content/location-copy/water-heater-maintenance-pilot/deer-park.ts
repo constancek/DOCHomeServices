@@ -27,7 +27,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Deer Park',
-        body: 'Once the gas is set to pilot or the breaker is off, we hook a hose to the drain spigot and empty the tank until no more grit comes out. That grit is mineral that settles under the flame and makes the heater work harder. Next we unthread the anode, a rod that’s supposed to corrode first; down to bare wire means you get a quote for a new one. The relief valve gets lifted and its pipe traced toward the floor. On gas units we inspect burner, pilot, flue and gas fitting; on electric, elements and thermostats. Old spigots get gentle hands. Nothing changes without your okay.',
+        body: 'Once the gas is set to pilot or the breaker is off, we hook a hose to the drain spigot and empty the tank until no more grit comes out. That grit is mineral that settles under the flame and makes the heater work harder. Next we unthread the anode, a rod that’s supposed to corrode first; if it is down to bare wire, you get a quote for a new one. The relief valve gets lifted and its pipe traced toward the floor. On gas units we inspect burner, pilot, flue and gas fitting, and on electric units the elements and thermostats. Old spigots get gentle hands so they don’t break, and nothing changes without your okay.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const deerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Deer Park Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Tanks tucked beside furnaces in 1940s and 1950s basements are our usual job in Deer Park. Family run since 1993, staffed by technicians who pass background checks and drug tests, with no weekend overtime.',
+      'Tanks tucked beside furnaces in 1940s and 1950s basements are our usual job in Deer Park. We’ve been family run since 1993, our technicians pass background checks and drug tests, and weekend visits carry no overtime.',
     sharedFaqs: [
       {
         q: 'How do you price water heater upkeep in Deer Park?',

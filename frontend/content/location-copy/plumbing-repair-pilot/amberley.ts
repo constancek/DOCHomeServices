@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'In Amberley, most plumbing repair comes down to a fixture as old as the house. The middle-of-the-pack home went up in 1959, three of every four rose between the 1940s and the 1970s, and almost every one is an owner-lived single-family house. Many still keep their first two-handle shower valves, wall-hung tub spouts and toilets on their third or fourth set of guts. Should pressure sag at every faucet together, aging supply lines may be narrowing. We name the worn part and quote it before starting.',
+    'In Amberley, most plumbing repair comes down to a fixture as old as the house. The middle-of-the-pack home went up in 1959, three of every four rose between the 1940s and the 1970s, and almost every one is an owner-lived single-family house. Many still keep their first two-handle shower valves, wall-hung tub spouts and toilets on their third or fourth set of guts. The supply lines behind those fixtures have aged right along with them, so should pressure sag at every faucet together, they may be narrowing. Whichever it is, we name the worn part and quote it before starting.',
   emergencyParagraph:
-    'A toilet spilling over or a vanity supply tube snapping lets water through the ceiling below, and each hour it runs the repair grows. Shut the main in the utility room and give older parents an arm across damp floors. Through a deep freeze, lines tucked inside outer walls may freeze. We reach most homes that day, weekends too.',
+    'A toilet spilling over or a vanity supply tube snapping lets water through the ceiling below, and each hour it runs the repair grows. Shut the main in the utility room and give older parents an arm across damp floors. Winter brings its own version of this, since through a deep freeze, lines tucked inside outer walls may freeze. We reach most homes that day, weekends too.',
   commonIntro:
     'In owner-lived houses from the Eisenhower and Kennedy years across Amberley, these clues usually show up first.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Amberley',
-        body: 'Rinse the screen in a faucet’s tip when that faucet alone slows down. A whole house running thin points at its incoming line, and fresh faucets won’t help. A powder room sink that plugs again and again might have a trap lined with sludge or a block further along. We figure out which, level pressure across floors, and offer periodic checkups.',
+        body: 'When one faucet alone slows down, rinse the screen in its tip. A whole house running thin is a different problem that points at the incoming line, and fresh faucets won’t help there. A powder room sink that plugs again and again can likewise go either way, with a trap lined with sludge or a block further along. We figure out which, level pressure across floors, and offer periodic checkups.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which plumbing repairs come up most for owners in Amberley?',
-        a: 'Dripping tub and shower valves, tired toilets, outdated sink faucets, thin pressure, slow drains, hidden leaks and washer or dishwasher hookups. In houses from the 1950s and 60s, a lot of it means updating fixtures that have simply run out of life.',
+        a: 'The repairs we see most in Amberley are dripping tub and shower valves, tired toilets, outdated sink faucets, thin pressure, slow drains, hidden leaks and washer or dishwasher hookups. In houses from the 1950s and 60s, a lot of that list comes down to fixtures that have simply run out of life, so the repair is often an update rather than a patch.',
       },
       {
         q: 'How do you arrive at a price for plumbing work in Amberley?',
-        a: 'After finding the cause, we hand you one fixed figure based on the house and the job, and wait for your yes. It won’t climb if the work runs long. A valve buried behind tile gets that access counted into the number from the start.',
+        a: 'After finding the cause, we hand you one fixed figure based on the house and the job, and wait for your yes. That figure won’t climb if the work runs long, because the hard parts are counted in from the start: a valve buried behind tile, for example, has the access work built into the number before you ever see it.',
       },
       {
         q: 'Should an old toilet in Amberley be repaired or replaced?',

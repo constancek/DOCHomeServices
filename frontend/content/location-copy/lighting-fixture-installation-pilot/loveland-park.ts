@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'The first homes in Loveland Park sat on wooded river lots handed out with newspaper subscriptions in the 1920s, and that history shapes the lighting. Cabins and cottages from those early decades sit beside houses finished since 1980, and the middle home here dates from 1990. In the older places a living room may have no overhead light, and the ceiling box, if there is one, may lack a ground. The newer houses bring two-story foyers and long islands. Before pricing, we confirm what the box can carry.',
+    'The first homes in Loveland Park sat on wooded river lots handed out with newspaper subscriptions in the 1920s, and that history shapes the lighting. Cabins and cottages from those early decades sit beside houses finished since 1980, and the middle home here dates from 1990. In the older places a living room may have no overhead light, and the ceiling box, if there is one, may lack a ground. The newer houses bring their own layouts, with two-story foyers and long islands. In either kind of house, we confirm what the box can carry before pricing.',
   commonIntro:
     'Out along Shore Road and in the newer streets above it, these four requests cover most of what we do.',
   localFaqs: [
     {
       q: 'Can you put a ceiling light in a river cottage living room in Loveland Park?',
-      a: 'Yes. Most of those cottages were built when a floor lamp did the job. We locate a joist, mount a new box to it, run cable from a working circuit and add a wall switch at the doorway. That counts as a new location, and you approve the route and the figure before we drill.',
+      a: 'Yes. Most of those cottages were built when a floor lamp did the job, so there is usually no ceiling box to start from. We locate a joist, mount a new box to it, run cable from a working circuit and add a wall switch at the doorway. That counts as a new location, and you approve the route and the figure before we drill.',
     },
     {
       q: 'Which office inspects a new light location in Loveland Park?',
@@ -16,7 +16,7 @@ export const lovelandPark: LocationServiceCopy = {
     },
     {
       q: 'Who pays for a new light in a rented house in Loveland Park?',
-      a: 'The owner decides and books it. ORC 5321.04(A)(4) has Ohio landlords keep the electrical fixtures they supplied in good and safe working order. Leases are between tenant and owner, and we just do the wiring. Burnt-out bulbs remain the renter’s chore, and the landlord sets up anything beyond that.',
+      a: 'The owner decides and books it, because ORC 5321.04(A)(4) has Ohio landlords keep the electrical fixtures they supplied in good and safe working order. Burnt-out bulbs remain the renter’s chore, and anything beyond that is for the landlord to set up. The lease is between tenant and owner, so we leave the question of who pays to them and just do the wiring.',
     },
   ],
   overrides: {
@@ -39,7 +39,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Loveland Park',
-        body: 'LED bulbs now come with nearly every fixture, giving calm, even light, low electric use, little heat and long gaps between changes, which matters on a foyer light hung near the ceiling. For an island, we pair general ceiling light with pendants over the work zone. Dining tables want a single centered fixture, and a cottage living room gains a lot from one good overhead light.',
+        body: 'LED bulbs now come with nearly every fixture, giving calm, even light, low electric use, little heat and long gaps between changes, which matters most on a foyer light hung near the ceiling. Beyond the bulb, each room calls for its own arrangement. For an island, we pair general ceiling light with pendants over the work zone, a dining table wants a single centered fixture, and a cottage living room gains a lot from one good overhead light.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Light Fixtures',

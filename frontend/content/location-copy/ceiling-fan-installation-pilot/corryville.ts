@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Census figures show renters in more than nine of every ten occupied homes in Corryville, so an owner or manager books the fan. A third of units date from 1939 or earlier, where plaster ceilings often hide a light box sized for a single bulb. About two in five went up since 2000, mostly big managed apartment blocks. We open the box before anything is hung. If a loose bracket is the whole story, we say so, and the rate is fixed before anyone unscrews the old fixture.',
+    'Census figures show renters in more than nine of every ten occupied homes in Corryville, so an owner or manager books the fan. The buildings split by age. A third of units date from 1939 or earlier, where plaster ceilings often hide a light box sized for a single bulb, and about two in five went up since 2000, mostly big managed apartment blocks. Because the box decides what can hang there, we open it before anything is hung. If a loose bracket is the whole story, we say so, and the rate is fixed before anyone unscrews the old fixture.',
   commonIntro:
     'In Corryville, old rented houses stand next to big new apartment blocks, so the fan trouble we see here comes from both.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Corryville',
-        body: 'Tenants and owners in Corryville can try a few things first. Go round the blades and the mounting bracket, clip on the weights from the balancing kit most fans come with, and put fresh batteries in the remote. A fan that seems dead may have its pull chain or wall switch off. The slider on the motor flips it for winter. The owner should bring in a licensed electrician when the old box was meant for a light only, the room needs a circuit or switch, the ceiling is tall, or the fan hums, runs hot or dims the lights. Recessed lighting can go in on the same trip.',
+        body: 'Tenants and owners in Corryville can try a few things first. Go round the blades and the mounting bracket, clip on the weights from the balancing kit most fans come with, and put fresh batteries in the remote. A fan that seems dead may simply have its pull chain or wall switch off, and when the season turns, the slider on the motor flips it for winter. The owner should bring in a licensed electrician when the old box was meant for a light only, the room needs a circuit or switch, the ceiling is tall, or the fan hums, runs hot or dims the lights. Recessed lighting can go in on the same trip.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Corryville',

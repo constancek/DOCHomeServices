@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'In Dent, much of our plumbing repair traces back to the build, not age. Census figures give the typical home a 1995 date, and over two in five went up after 2000, so we chase loose compression nuts, shower valves never set right and appliance connections, not corroded pipe. About a quarter of homes are in apartment buildings and roughly one in seven is attached, so a leak can cross into the next home. Renters go to management. You okay a set price once we have found the fault.',
+    'In Dent, much of our plumbing repair traces back to the build, not age. Census figures give the typical home a 1995 date, and over two in five went up after 2000, so we chase loose compression nuts, shower valves never set right and appliance connections, not corroded pipe. About a quarter of homes are in apartment buildings and roughly one in seven is attached, which means a leak can cross into the next home before anyone spots it. Renters go through management, and whoever books, you okay a set price once we have found the fault.',
   emergencyParagraph:
-    'One burst braided supply or a toilet that keeps filling past the rim can wet a shared wall or the apartment downstairs, and the damage grows by the hour. Close the shutoff. Older relatives slip on soaked floors. After the first freeze near October 25, outside-wall pipes can freeze. Same-day visits cover most calls, weekend calls too.',
+    'One burst braided supply or a toilet that keeps filling past the rim can wet a shared wall or the apartment downstairs, and the damage grows by the hour, so close the shutoff first. Soaked floors bring their own hazard, since older relatives slip on them. Winter adds another risk, because after the first freeze near October 25, pipes on outside walls can freeze. Same-day visits cover most calls, weekend calls too.',
   commonIntro:
     'Dent is young as housing goes, so these signs usually lead to a part or a connection rather than the pipe itself.',
   localFaqs: [
     {
       q: 'Why does one shower in my newer house in Dent have strong pressure and another weak?',
-      a: 'Newer homes often run uneven because of how they were set up, not because something rotted. A builder may have left a stop valve half shut, a shower cartridge’s limit set wrong or the pressure regulator drifting. We test several fixtures, find the bottleneck and even things out.',
+      a: 'Newer homes often run uneven because of how they were set up, not because something rotted. A builder may have left a stop valve half shut or a shower cartridge’s limit set wrong, or the pressure regulator may be drifting. Any one of those can starve one shower while the other runs strong, so we test several fixtures, find the bottleneck and even things out.',
     },
     {
       q: 'I rent an apartment in Dent. How do I get a leak fixed?',
-      a: 'Tell the landlord or management company in writing and include a photo if you can. Ohio’s ORC 5321.04 (A)(4) puts fixture upkeep on the owner, so they book us. We fix pipes and fixtures, not lease terms, and the owner approves the price before we start.',
+      a: 'Tell the landlord or management company in writing and include a photo if you can. Ohio’s ORC 5321.04 (A)(4) puts fixture upkeep on the owner, so the repair is theirs to book with us. We fix pipes and fixtures, not lease terms, and the owner approves the price before we start.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Dent',
-        body: 'Lost flow at a single faucet almost always means debris in the aerator, often left from the original build, and clearing it is quick. Low flow everywhere sends us to the regulator, a valve or the line coming in. A sink that clogs again and again has a trap issue or a snag deeper in. We figure out which, set the pressure the same on every floor and offer upkeep visits.',
+        body: 'Lost flow at a single faucet almost always means debris in the aerator, often left from the original build, and clearing it is quick. Low flow everywhere is a different problem, and it sends us to the regulator, a valve or the line coming in. A sink that clogs again and again has a trap issue or a snag deeper in the drain. Whichever it turns out to be, we figure out the cause, set the pressure the same on every floor and offer upkeep visits to keep it that way.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Dent Choose Us for Plumbing Repair',
@@ -50,7 +50,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'What decides the cost of a plumbing repair in Dent?',
-        a: 'Your home and the work it needs decide it. Once we have found the fault, you get one flat price, so a loose sink fitting comes in well under a shower valve buried behind tile. Renters’ jobs are approved by the owner. Either way, the work waits for a yes.',
+        a: 'Your home and the work it needs decide it. Once we have found the fault, you get one flat price, so a loose sink fitting comes in well under a shower valve buried behind tile. If you rent, the owner approves the job, and whoever signs off, the work waits for a yes.',
       },
       {
         q: 'Can you repair a toilet in Dent, or do I need a new one?',

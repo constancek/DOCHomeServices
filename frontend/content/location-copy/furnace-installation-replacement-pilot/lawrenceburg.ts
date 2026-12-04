@@ -4,7 +4,7 @@ export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
     'Lawrenceburg has more apartments than people expect from a river town: Census figures count 36.7% of homes in buildings of five or more units, and 41.6% are rented. Those furnaces live in hall closets or ride on a building-wide system, so the landlord or the management office signs off on any replacement. Detached houses usually keep theirs in a basement or utility room, flue already run. Electricity heats 54.4% of homes, heat pumps among them. Expect a fixed quote first, and a straight answer if a repair beats replacing.',
   emergencyParagraph:
-    'Infants, elderly neighbors and anyone recovering are exposed when a furnace dies under 23F January lows. If you catch a gas odor, get clear without touching switches and ring the gas company outside. A carbon monoxide alarm means leaving first. Zero heat or a red-tagged heat exchanger gets same-day replacement on most calls if it’s in our warehouse, weekends too.',
+    'Infants, elderly neighbors and anyone recovering are exposed when a furnace dies under 23F January lows. If you catch a gas odor, get clear without touching switches and ring the gas company from outside, and if a carbon monoxide alarm sounds, leave first. Zero heat or a red-tagged heat exchanger gets same-day replacement on most calls if the furnace is in our warehouse, weekends too.',
   commonIntro:
     'In apartments and houses across Lawrenceburg, these are the signs a furnace needs replacing rather than another repair:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const lawrenceburg: LocationServiceCopy = {
     },
     {
       q: 'Does a new furnace in a downtown building in Lawrenceburg need city review?',
-      a: 'The furnace swap itself happens indoors. Lawrenceburg has its own Historic Preservation Commission, so if a high-efficiency furnace needs a new vent pipe through an outside wall downtown, we check with the city before cutting. We pull any permit the job needs and handle the paperwork.',
+      a: 'Only if the outside of the building changes. The furnace swap itself happens indoors, but Lawrenceburg has its own Historic Preservation Commission, so if a high-efficiency furnace needs a new vent pipe through an outside wall downtown, we check with the city before cutting. We pull any permit the job needs and handle the paperwork.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Lawrenceburg, and When a Repair Will Do',
-        body: 'Hall closet or basement, the verdict comes from the furnace. A younger unit with one worn piece, maybe the igniter, the flame sensor, a pressure switch, the blower motor or its control board, gets fixed, and the paperwork will call it a repair. If the heat exchanger has split, carbon monoxide can reach the living space, and that furnace isn’t turned back on. Chronic breakdowns, discontinued parts and bedrooms that stay chilly after every visit are also grounds for replacing. Landlords with several aging units sometimes do them in October instead of fielding tenant calls in January. Two quotes; in a rental, the owner chooses.',
+        body: 'Hall closet or basement, the verdict comes from the furnace. A younger unit with one worn piece, maybe the igniter, the flame sensor, a pressure switch, the blower motor or its control board, gets fixed, and the paperwork will call it a repair. If the heat exchanger has split, carbon monoxide can reach the living space, and that furnace isn’t turned back on. Chronic breakdowns, discontinued parts and bedrooms that stay chilly after every visit are also grounds for replacing, and landlords with several aging units sometimes do them in October instead of fielding tenant calls in January. Whichever way it leans, you get two quotes, and in a rental the owner chooses.',
       },
       {
         title: 'Choosing the Right New Furnace in Lawrenceburg',
@@ -37,7 +37,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Lawrenceburg',
-        body: 'Financing a furnace here is straightforward. Approval returns an instant credit decision, and settling the balance early never triggers a penalty. Because the flat-rate figure gets your signature before a single bolt comes loose, a breakdown in a freeze can be handled this week rather than whenever the cash is there. Property owners replacing furnaces across multiple apartments can put each one on the same financing.',
+        body: 'Financing a furnace here is straightforward, since the application returns an instant credit decision and settling the balance early never triggers a penalty. Because the flat-rate figure gets your signature before a single bolt comes loose, the financed amount is known, and a breakdown in a freeze can be handled this week rather than whenever the cash is there. Property owners replacing furnaces across multiple apartments can put each one on the same financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lawrenceburg Choose Us for Furnace Installation',

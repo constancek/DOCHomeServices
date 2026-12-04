@@ -37,7 +37,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Pleasant Run',
-        body: 'In Pleasant Run, a house still running on its original lateral deserves a look with the scope every couple of years. Book one too before closing on a house here, and again after any backup that repeats. Clay tends to give 50 to 60 years and cast iron 50 to 75 years, so many of these lines are in their last stretch. Periodic cleanouts strip off grease and soap film before it narrows the pipe.',
+        body: 'In Pleasant Run, a house still running on its original lateral deserves a look with the scope every couple of years, because clay tends to give 50 to 60 years and cast iron 50 to 75 years, and many of these lines are in their last stretch. Book one too before closing on a house here, and again after any backup that repeats. Between those looks, periodic cleanouts strip off grease and soap film before it narrows the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Sewer Repair',

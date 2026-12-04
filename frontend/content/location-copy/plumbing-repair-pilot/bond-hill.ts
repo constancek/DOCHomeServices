@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'In Bond Hill, the usual complaint is a shower upstairs that barely dribbles, or a tank that sighs and refills all night. Census figures show close to half the houses standing by 1939 and plenty more added through the 1940s and 1950s, so faucets, valves and the water service behind them have put in long careers. Barely half are single houses; doubles and three- and four-unit buildings fill out the streets. We locate the worn piece, and you agree a fixed number before anything comes apart.',
   emergencyParagraph:
-    'In a double, an overflowing upstairs toilet or a snapped supply tube soaks the downstairs ceiling fast, and every hour adds to the bill. Spin the main shut and guide an elderly parent past the puddles. After the first freeze, near October 25 per the National Weather Service, outside-wall pipes can freeze. Most visits happen that day.',
+    'In a double, an overflowing upstairs toilet or a snapped supply tube soaks the downstairs ceiling fast, and every hour adds to the bill. Spin the main shut, and if an elderly parent lives with you, guide them past the puddles. Once the first freeze arrives, near October 25 per the National Weather Service, pipes along outside walls can freeze and split as well. Whatever the cause, most visits happen that day.',
   commonIntro:
     'From the pre-war singles to the two-family houses of Bond Hill, these warnings show up most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Bond Hill',
-        body: 'A single feeble kitchen tap usually has scale packed in its aerator, so we unscrew and clear that first. Feeble flow at every fixture means the water service into the house deserves a test before any bigger talk. A tub that backs up every few weeks either has hair and soap packed in its trap or a blockage further along. Sorting out which keeps the fix in place.',
+        body: 'A single feeble kitchen tap usually has scale packed in its aerator, so we unscrew and clear that first. Feeble flow at every fixture means the water service into the house deserves a test before any bigger talk. A tub that backs up every few weeks either has hair and soap packed in its trap or a blockage further along, and sorting out which one it is keeps the fix in place.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Plumbing Repair',

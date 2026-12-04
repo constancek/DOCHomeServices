@@ -4,7 +4,7 @@ export const clifton: LocationServiceCopy = {
   localParagraph:
     'Census figures show 62.2% of homes in Clifton were built in 1939 or earlier, long before anyone pictured a condenser out back. Cooling was retrofitted, so ducts climb through old laundry chutes and closets, the air handler hides in a third-floor attic or a basement corner, and some grand houses still rely on window units. With 63.4% of homes rented, replacing the system in a converted house or apartment building is the owner’s decision. The flat price is agreed before any work, and if a repair suffices, we say so.',
   emergencyParagraph:
-    'Third-floor flats and attic bedrooms trap heat, which hits grandparents, infants and anyone sick or asthmatic first. The National Weather Service counts about 21 days a year at 90F or hotter. If the indoor unit is leaking through plaster below, shut it off. We usually replace a failed system that day when the equipment is available, weekends included.',
+    'Third-floor flats and attic bedrooms trap heat, which hits grandparents, infants and anyone sick or asthmatic first, and the National Weather Service counts about 21 days a year at 90F or hotter. If the indoor unit is leaking through plaster below, shut it off so the ceiling stops taking water. We usually replace a failed system that day when the equipment is available, weekends included.',
   commonIntro:
     'Victorian houses and older apartment buildings in Clifton tend to give the same few warnings when cooling equipment is past saving:',
   localFaqs: [

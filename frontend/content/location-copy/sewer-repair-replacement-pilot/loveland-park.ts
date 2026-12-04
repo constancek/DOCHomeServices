@@ -4,7 +4,7 @@ export const lovelandPark: LocationServiceCopy = {
   localParagraph:
     'In the 1920s, Loveland Park was wooded lots along the Little Miami that the Cincinnati Enquirer handed out with a year’s subscription. Census figures show a split since then. More than a third of houses predate 1960 and lean toward clay or cast-iron laterals that roots attack, while the median home dates from 1990 and drains through PVC, which tends to sag or open at a joint instead. We send a camera down first and you approve the written price before any digging.',
   emergencyParagraph:
-    'A collapsed or snapped main can flood the basement with raw sewage. Young kids and anyone with a fragile immune system face the most risk, so keep them away from that level. Hold off on dishwashers, laundry and showers. On most calls in Loveland Park a plumber arrives the same day, and that holds on Saturdays and Sundays.',
+    'A collapsed or snapped main can flood the basement with raw sewage, and young kids and anyone with a fragile immune system face the most risk, so keep them away from that level. Every drain in the house empties into that same broken line, so hold off on dishwashers, laundry and showers until it is repaired. On most calls in Loveland Park a plumber arrives the same day, and that holds on Saturdays and Sundays.',
   commonIntro:
     'Lot houses from the early decades and newer builds alike tend to warn of a failing main through signs like these.',
   localFaqs: [

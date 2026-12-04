@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Monroe repairs mostly involve first-generation equipment in newer subdivisions. Census figures show over half the city’s homes were built in 2000 or later, so many original condensers and indoor coils are now around 20 years old together. About a third of homes heat with electricity, so a heat pump often handles both summer and winter, and a failure in one season affects the other. The city spans Butler and Warren counties, and the work is the same on either side. We pin down the fault and quote it before starting.',
   emergencyParagraph:
-    'A dead AC in July is hardest on older relatives, infants and anyone with a heart or breathing condition. The National Weather Service records about 21 days a year at 90 degrees or above in the Cincinnati area. We repair central air and heat pumps in Monroe, and most calls are handled the same day, weekends included.',
+    'A dead AC in July is hardest on older relatives, infants and anyone with a heart or breathing condition, and the Cincinnati area gives the heat plenty of chances to matter: the National Weather Service records about 21 days a year at 90 degrees or above. We repair central air and heat pumps in Monroe, and most calls are handled the same day, weekends included, so nobody has to sit through a hot spell waiting.',
   commonIntro:
     'Most Monroe AC calls are for original equipment in subdivision homes built since 2000, plus some older houses from the 1960s and 1970s. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Try the easy checks before you book anything: a clean filter, fresh thermostat batteries and the breaker. If cooling returns and holds, you don’t need a technician. Book one when the breaker trips again or the outdoor unit buzzes while its fan sits still, which in a newer Monroe home often means a worn starting part. A heat pump blowing warm air on the cool setting is another reason to call. The technician tests the indoor and outdoor units and explains the problem. You approve a flat price before any work, and we run the system afterward to confirm it’s cooling.',
+        body: 'Try the easy checks before you book anything: a clean filter, fresh thermostat batteries and the breaker. If cooling returns and holds, you don’t need a technician. Book one when the breaker trips again or the outdoor unit buzzes while its fan sits still, which in a newer home in Monroe often means a worn starting part, or when a heat pump blows warm air on the cool setting. The technician tests the indoor and outdoor units and explains the problem, you approve a flat price before any work, and we run the system afterward to confirm it’s cooling.',
       },
       {
         title: 'Repair or Replace Your AC in Monroe?',
-        body: 'Go by the sticker on the outdoor unit. A Monroe system installed with a 2002 house is now about 24 years old, so a small part like a contactor is still worth replacing, but a dead compressor or a coil that keeps leaking points toward a new system. Homes from the 1970s often have equipment much younger than the house, and those usually deserve the repair. If you replace, we handle the permit with the city. Keep an eye on the electric bill. When a coil is dirty or refrigerant is low, the system runs longer for the same comfort, and the bill shows it before you feel it.',
+        body: 'Go by the sticker on the outdoor unit. A system in Monroe installed with a 2002 house is now about 24 years old, so a small part like a contactor is still worth replacing, but a dead compressor or a coil that keeps leaking points toward a new system. Homes from the 1970s often have equipment much younger than the house, and those usually deserve the repair. If you replace, we handle the permit with the city. Whichever way you go, keep an eye on the electric bill, because when a coil is dirty or refrigerant is low, the system runs longer for the same comfort, and the bill shows it before you feel it.',
       },
     ],
     whyTitle: 'Why Monroe Homeowners Call Us',
@@ -50,7 +50,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Why is my Monroe AC blowing warm air?',
-        a: 'Confirm the thermostat is on cool and the breaker is on. Then look at the fan on top of the outdoor unit. If it sits still while the unit hums, a starting part has likely failed. If it spins and the air stays warm, low refrigerant is the likely cause, and that needs a technician.',
+        a: 'Confirm the thermostat is on cool and the breaker is on, since either one can leave a healthy system blowing warm. Then look at the fan on top of the outdoor unit. If it sits still while the unit hums, a starting part has likely failed. If it spins and the air stays warm, low refrigerant is the likely cause, and that needs a technician.',
       },
     ],
   },

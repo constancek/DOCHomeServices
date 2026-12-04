@@ -4,7 +4,7 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'In New Richmond, panel jobs split two ways. The village is younger than its riverfront looks, with a median build year of 1986 by Census count, so many owners want room for an EV charger, a heat pump or a hot tub. The river-street houses from before 1940 are the exception, and some still run screw-in fuses or a cramped first panel. We look at each breaker, the feeders and the meter base, and tell you if one part will do. You hear a fixed figure before anything is unbolted.',
   emergencyParagraph:
-    'Call that day if the panel smells hot, crackles, sparks or shows black marks, or if one breaker snaps off after every reset. If floodwater got into the panel, don’t touch it. Kill the breaker only from dry footing, touching nothing hot. If there’s smoke, leave and ring 911. Most calls get a visit the day you phone, weekends too.',
+    'Call that day if the panel smells hot, crackles, sparks or shows black marks, or if one breaker snaps off after every reset. Until we get there, floodwater is the deciding factor: if it got into the panel, don’t touch it at all, and if not, kill the breaker only from dry footing, touching nothing hot. If there’s smoke, leave and ring 911. Most calls get a visit the day you phone, weekends too.',
   commonIntro:
     'Along the riverfront and out in the subdivisions past the village center, the panel calls from New Richmond tend to look like this:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in New Richmond',
-        body: 'What we find with the cover off decides it, not the date on the deed. A worn-out breaker, a lug that loosened and ran hot, or one failed circuit gets fixed, and in a 1990s house that’s often the full job. Screw-in fuses, a box with no slot left for the circuits you need, heat scorching, or a panel so old no supplier stocks parts means replacing it. You see both prices and choose. First, push the tripped breaker fully off, then on, and see if it stays. A GFCI outlet in a bathroom, the kitchen, the garage or outdoors can also cut power downstream, so press its reset button.',
+        body: 'What we find with the cover off decides it, not the date on the deed. A worn-out breaker, a lug that loosened and ran hot, or one failed circuit gets fixed, and in a 1990s house that’s often the full job. Screw-in fuses, a box with no slot left for the circuits you need, heat scorching, or a panel so old no supplier stocks parts means replacing it. You see both prices and choose. Before calling about a dead circuit, try two quick checks. Push the tripped breaker fully off, then on, and see if it stays. A GFCI outlet in a bathroom, the kitchen, the garage or outdoors can also cut power downstream, so press its reset button.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in New Richmond',
-        body: 'Sizing follows what the house pulls now and what’s next, maybe a charger or an addition, rather than what the old box was rated for. When the meter base or the incoming line needs work as well, the scope widens and you’ll hear before approving. Duke Energy Ohio owns everything up to the meter, and its crew cuts and restores power on swap day. We file the county permit and stay for the final inspection.',
+        body: 'Sizing follows what the house pulls now and what’s next, maybe a charger or an addition, rather than what the old box was rated for. Sometimes the meter base or the incoming line needs work as well, and when that widens the scope you’ll hear about it before approving anything. The same dividing line shapes swap day: Duke Energy Ohio owns everything up to the meter, so its crew cuts the power and restores it, while we file the county permit and stay for the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'What are the signs my panel needs replacing in New Richmond?',
-        a: 'Breakers tripping week after week, lights sagging when the heat pump kicks in, a scorched smell, dark marks on the breakers, or fuses in one of the old river houses. A newer house that simply can’t fit a charger circuit counts as well. A lone breaker acting up usually means a repair.',
+        a: 'Watch for breakers tripping week after week, lights sagging when the heat pump kicks in, a scorched smell, dark marks on the breakers, or fuses in one of the old river houses. A newer house that simply can’t fit a charger circuit counts as well. A lone breaker acting up, on the other hand, usually means a repair rather than a new panel.',
       },
       {
         q: 'Can I replace my own electrical panel in New Richmond?',

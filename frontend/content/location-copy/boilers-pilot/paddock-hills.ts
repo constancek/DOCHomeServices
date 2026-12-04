@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'Paddock Hills has two kinds of boiler customer. One owns a Dutch Colonial, Tudor or bungalow from the early 1900s, built when radiators were the standard way to heat; Census figures date 41.8% of homes here to 1939 or earlier. The other lives in one of the large apartment buildings, where heat may come from a central boiler or from electric units. For the houses, we find the failing part and quote it first. For the buildings, we work with the owner or manager.',
   emergencyParagraph:
-    'January nights in Cincinnati average a low of about 23F (NOAA normals), and a house or apartment with no heat gets dangerous for infants, elderly residents and anyone who is ill. Long cold snaps can also put radiator pipes at risk. Same-day boiler service is the norm for most Paddock Hills calls, weekends included.',
+    'January nights in Cincinnati average a low of about 23F (NOAA normals), and a house or apartment with no heat gets dangerous for infants, elderly residents and anyone who is ill. The cold works on the building too, since long cold snaps can put radiator pipes at risk. Same-day boiler service is the norm for most calls in Paddock Hills, weekends included.',
   commonIntro:
     'In Paddock Hills the calls come from older single houses and from apartment buildings with a shared heating plant. Most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Start at the thermostat: heat mode, set a few degrees over the room. Then check the boiler’s on/off switch, often on a nearby joist. A radiator hot along its base but cool across the top is holding air; open its bleed valve with a key. If you have hot water heat, the gauge may sit low once you’ve bled, so refill it. Heat back on means no visit needed. Get us out when pressure sinks again, a puddle forms below the boiler, the flame looks yellow, it bangs, or it locks out. Gas odor: walk out, then phone the gas company or 911.',
+        body: 'Start at the thermostat, which should be in heat mode and set a few degrees over the room. Then check the boiler’s on/off switch, often on a nearby joist. A radiator hot along its base but cool across the top is holding air, so open its bleed valve with a key. If you have hot water heat, the gauge may sit low once you’ve bled, so refill it. If the heat comes back on, no visit is needed. Get us out when pressure sinks again, a puddle forms below the boiler, the flame looks yellow, it bangs, or it locks out. If you smell gas, walk out, then phone the gas company or 911.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Paddock Hills?',
@@ -42,11 +42,11 @@ export const paddockHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will my Paddock Hills boiler repair cost?',
-        a: 'That depends on what failed. Bleeding a radiator line or replacing a thermocouple is quick; a cracked section on an older cast-iron boiler is major work. We find the cause, quote one flat price and only begin once you say yes. Evenings and weekends carry no overtime fees.',
+        a: 'That depends on what failed. Bleeding a radiator line or replacing a thermocouple is quick, while a cracked section on an older cast-iron boiler is major work. We find the cause, quote one flat price and only begin once you say yes, and that price is the same on evenings and weekends, with no overtime fees.',
       },
       {
         q: 'Should I fix or replace the boiler in my Paddock Hills house?',
-        a: 'Fix it if one component quit and the boiler body is sound; pumps, valves and controls are made to be replaced. When the heat exchanger leaks or repairs keep coming back each winter, we show you a replacement quote beside the repair quote. Financing is available.',
+        a: 'Fix it if one component quit and the boiler body is sound, since pumps, valves and controls are made to be replaced. When the heat exchanger leaks or repairs keep coming back each winter, we show you a replacement quote beside the repair quote so you can weigh the two, and financing is available if replacement wins.',
       },
       {
         q: 'Why is my Paddock Hills radiator cold when the boiler is running?',

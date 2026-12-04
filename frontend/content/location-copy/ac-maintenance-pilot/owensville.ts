@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, spring service tends to be plain work, because the village grew up largely between 1960 and 1979. Half were standing by 1974, going by Census figures, so ducts were planned alongside the framing and the condenser sits on its own pad out back. We check coil, drain, charge and wiring. The village’s apartment buildings change who calls, since most households rent and owners like the whole building seen on one morning. Our quote comes before the tools do, and a system with nothing wrong is left alone.',
+    'In Owensville, spring service tends to be plain work, because the village grew up largely between 1960 and 1979. Half the homes were standing by 1974, going by Census figures, so ducts were planned alongside the framing and the condenser sits on its own pad out back. That leaves the visit for the parts that wear, and we check coil, drain, charge and wiring. The village’s apartment buildings change who calls, since most households rent and owners like the whole building seen on one morning. Our quote comes before the tools do, and a system with nothing wrong is left alone.',
   commonIntro:
     'Around the village and Stonelick Township, owners mention one of these when they book a tune-up:',
   localFaqs: [
@@ -40,7 +40,7 @@ export const owensville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Book AC Maintenance With Us',
     whyParagraph:
-      'Around the village, we mostly service heat pumps on 1970s ranches and units in small apartment buildings. Every technician is licensed and insured and has passed a background check and drug test, and the flat price comes first.',
+      'Around the village, we mostly service heat pumps on 1970s ranches and units in small apartment buildings. Whichever you have, every technician who comes is licensed and insured and has passed a background check and drug test, and you see the flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Owensville?',
@@ -52,7 +52,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'Is there anything I can maintain myself?',
-        a: 'Put in a fresh filter when the old one has gone grey, keep mulch, clippings and shrubs a step back from the condenser, leave the registers and returns open, and change the thermostat batteries when they run low. The cabinet screws and the copper refrigerant lines stay closed to everyone but us.',
+        a: 'Put in a fresh filter when the old one has gone gray, keep mulch, clippings and shrubs a step back from the condenser, leave the registers and returns open, and change the thermostat batteries when they run low. The cabinet screws and the copper refrigerant lines stay closed to everyone but us.',
       },
     ],
   },

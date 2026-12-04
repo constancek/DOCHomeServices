@@ -27,7 +27,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Pendleton',
-        body: 'Most fixtures here run on household current and fix to brick, like wall lanterns by a front door, lamps over a rear entry and motion heads watching a gate or parking pad. Where a courtyard or small patio exists, low-voltage path, tread and accent lights draw from a 12-volt transformer. All of it has to be listed for wet locations, because an indoor sconce on an exterior wall takes in water and fails within a season or two. We fit LED throughout. When a lamp stops, a fresh bulb, the breaker and any timer or photocell are the first things to check.',
+        body: 'Most fixtures here run on household current and fix to brick, like wall lanterns by a front door, lamps over a rear entry and motion heads watching a gate or parking pad. Where a courtyard or small patio exists, low-voltage path, tread and accent lights draw from a 12-volt transformer. All of it has to be listed for wet locations, because an indoor sconce on an exterior wall takes in water and fails within a season or two. We fit LED throughout, and when a lamp stops, a fresh bulb, the breaker and any timer or photocell are the first things to check.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Pendleton',

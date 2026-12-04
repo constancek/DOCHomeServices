@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Monroe is newer than most towns we serve. Census figures put the median house at 2001, with over half built since 2000, so wiring tends to be sound. Calls usually start when someone adds a car charger, a hot tub or a finished basement to a builder panel with no spaces left. Older houses near Main Street can be another matter. We test breakers, feeders and the meter socket, tell you if one new circuit is all it takes, and set the price before anything starts.',
   emergencyParagraph:
-    'Newer panels fail too. A burning smell, a cover that’s hot or humming, sparks, scorching, or a breaker that pops on reset needs us that day. Leave a wet panel alone. Only turn that breaker off if nothing is wet or hot. With smoke or fire, get out and call 911. Weekends count, and most calls are seen same day.',
+    'Newer panels fail too, so age alone doesn’t rule out trouble. A burning smell, a cover that’s hot or humming, sparks, scorching, or a breaker that pops on reset all need us that day. If the panel is wet, leave it alone; only turn that breaker off if nothing around it is wet or hot. With smoke or fire, get everyone out and call 911. Weekends count as much as weekdays, and most calls are seen same day.',
   commonIntro:
     'In the post-2000 subdivisions and on the older streets close to Main Street, these are what usually bring a call in Monroe:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const monroe: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Monroe. Who calls you about the panel?',
-      a: 'Your landlord or property manager does. Describe the trouble in a dated message and keep a copy for yourself. Ohio’s ORC 5321.04 (A)(4) has landlords keep supplied electrical fixtures in good and safe working order. We replace panels, not leases, so the owner books and approves it.',
+      a: 'Your landlord or property manager does. Describe the trouble in a dated message and keep a copy for yourself, since Ohio’s ORC 5321.04 (A)(4) has landlords keep supplied electrical fixtures in good and safe working order. We replace panels, not leases, so the owner books and approves it.',
     },
   ],
   overrides: {
@@ -33,15 +33,15 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Monroe',
-        body: 'In most of Monroe, a new panel is about adding, not fixing. A car charger, heat pump, spa or basement finish each gets a dedicated circuit, so the kitchen stays on while the car charges overnight. Every circuit is labeled as we go. Where an older house still has a small panel or fuses, breakers take over. At sale time, a buyer’s inspector checks whether the panel has space left, and a new one with open slots answers that before closing. That headroom matters more each year as households add electric equipment.',
+        body: 'In most of Monroe, a new panel is about adding, not fixing. A car charger, heat pump, spa or basement finish each gets a dedicated circuit, so the kitchen stays on while the car charges overnight, and every circuit is labeled as we go. Where an older house still has a small panel or fuses, breakers take over. The open slots pay off later too, because at sale time a buyer’s inspector checks whether the panel has space left, and a new one answers that before closing. That headroom matters more each year as households add electric equipment.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Monroe',
-        body: 'Testing shows the answer, not the build year. In a subdivision house, the fix is often small. One breaker that quit, a lug that worked loose and browned, or a single circuit with a fault gets handled on its own, and the builder panel keeps its place. Replacement makes sense when the box is out of slots for what you’re adding, shows heat damage or scorching, is a model nobody supplies parts for, or still holds fuses. You see both figures before deciding. Flip any tripped handle hard off, then on, and press reset on GFCI outlets in bathrooms, the kitchen, garage and patio, since one can starve the rest.',
+        body: 'Testing shows the answer, not the build year. In a subdivision house, the fix is often small: one breaker that quit, a lug that worked loose and browned, or a single circuit with a fault gets handled on its own, and the builder panel keeps its place. Replacement makes sense when the box is out of slots for what you’re adding, shows heat damage or scorching, is a model nobody supplies parts for, or still holds fuses. You see both figures before deciding. Before you call at all, flip any tripped handle hard off, then on, and press reset on GFCI outlets in bathrooms, the kitchen, garage and patio, since one tripped GFCI can starve the rest.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Monroe',
-        body: 'The right capacity comes from the loads you have and the ones you’re planning, like a charger or a bonus room, rather than from the rating printed on the builder’s door. Now and then the meter base or the service wires need an upgrade too, and that shows as its own line. The electric utility pulls and resets the meter on the day. Permit and inspection are part of our job.',
+        body: 'The right capacity comes from the loads you have and the ones you’re planning, like a charger or a bonus room, rather than from the rating printed on the builder’s door. Working out those loads sometimes shows the meter base or the service wires need an upgrade too, and when they do, that shows as its own line on the quote. On the day, the electric utility pulls and resets the meter, while the permit and inspection stay part of our job.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Electrical Panel Replacement',
@@ -54,11 +54,11 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'Which signs mean my panel in Monroe should be replaced?',
-        a: 'Frequent trips, lights dimming under big loads, a warm or buzzing door, scorch marks, or no room for the equipment you’re adding. In the newer houses here, that last one is the reason most owners call about a panel.',
+        a: 'Frequent trips, lights dimming under big loads, a warm or buzzing door and scorch marks all point to replacement, and so does a panel with no room for the equipment you’re adding. In the newer houses here, that last one is the reason most owners call about a panel.',
       },
       {
         q: 'Why isn’t swapping a panel a do-it-yourself job?',
-        a: 'The incoming service wires stay energized even with the main breaker off, and the utility has to cut power at the meter. The work also needs a permit and a final inspection. A licensed electrician does it, so the house is safe and the sign-off is clean.',
+        a: 'The incoming service wires stay energized even with the main breaker off, so the utility has to cut power at the meter before anyone can safely touch them. On top of that, the work needs a permit and a final inspection. Both go smoothly when a licensed electrician does the job, which keeps the house safe and the sign-off clean.',
       },
     ],
   },

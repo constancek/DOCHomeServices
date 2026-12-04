@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mount Healthy',
-        body: 'Most owners turn to LED after one ladder trip too many, or a kitchen that never quite gets bright. Old incandescent lamps poured most of their power out as heat. LED makes its light straight from a semiconductor, so the same room pulls less electricity and you rarely replace a lamp. On our visit we walk the layout and ask what you need to see, propose fixtures and positions, plan the connections, install, then check brightness and code compliance. Ahead of booking, screw in a spare bulb and glance at the wall switch and breaker.',
+        body: 'Most owners turn to LED after one ladder trip too many, or a kitchen that never quite gets bright. Old incandescent lamps poured most of their power out as heat, while LED makes its light straight from a semiconductor, so the same room pulls less electricity and you rarely replace a lamp. On our visit we walk the layout and ask what you need to see, propose fixtures and positions, plan the connections, install, then check brightness and code compliance. If a light has gone dark, screw in a spare bulb and glance at the wall switch and breaker ahead of booking, so we both know the fixture itself is the trouble.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Healthy',
@@ -44,7 +44,7 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to install LED lighting in Mount Healthy?',
-        a: 'LED fixtures carry a small price tag today. What you pay for is labour plus wiring, meaning recessed housings, cabinet runs, any added circuit and new dimmers. A flat quote comes before work, shaped by the count of lights, how tricky the job proves and which type you want. Qualifying homeowners can arrange financing.',
+        a: 'LED fixtures carry a small price tag today, so most of what you pay for is labor plus wiring, meaning recessed housings, cabinet runs, any added circuit and new dimmers. A flat quote comes before work, shaped by the count of lights, how tricky the job proves and which type you want, and qualifying homeowners can arrange financing.',
       },
       {
         q: 'What makes new LED bulbs flicker or buzz on a dimmer?',
@@ -52,7 +52,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature should go in each room of my house?',
-        a: 'Choose around 2700K for living rooms and bedrooms, 3000K for kitchens and baths. Keep cool light out in the garage or workshop. Over kitchen counters, a high-CRI lamp keeps food appetising. If deciding is hard, we can light a sample in the room so you see it first.',
+        a: 'Choose around 2700K for living rooms and bedrooms and 3000K for kitchens and baths, and save cool light for the garage or workshop. Over kitchen counters, a high-CRI lamp keeps food looking appetizing. If deciding is hard, we can light a sample in the room so you see it before anything is installed.',
       },
     ],
   },

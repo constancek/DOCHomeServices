@@ -4,7 +4,7 @@ export const westwood: LocationServiceCopy = {
   localParagraph:
     'Westwood splits almost evenly between gas and electric heat, and that decides which system we find. Census figures show 48.4% of homes on electricity, which usually means a heat pump in one of the many apartment buildings. Gas usually means a condenser outside a mid-century house, with ducts sized before anyone added cooling. Most homes here are rented, so an owner or manager approves most repairs, and we explain the fault to the tenant as well. Either way, you get the diagnosis and a price first.',
   emergencyParagraph:
-    'Around Cincinnati, about 21 days each year climb to 90 degrees or beyond, the National Weather Service says. With most Westwood homes rented, many residents wait on an owner when the cooling quits, and top-floor apartments heat fastest. Heat pumps, central air and electric air handlers are all on our list, and most get repaired that same day, Sundays included.',
+    'Around Cincinnati, about 21 days each year climb to 90 degrees or beyond, the National Weather Service says. With most Westwood homes rented, many residents wait on an owner when the cooling quits, and top-floor apartments heat fastest during that wait. Heat pumps, central air and electric air handlers are all systems we repair, and most get fixed that same day, Sundays included.',
   commonIntro:
     'Westwood mixes postwar houses with thousands of apartments in mid-size buildings, half of them heated by electricity. These AC problems turn up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace a Mid-Century AC in Westwood?',
-        body: 'A 1950s Westwood house may be on its third condenser, so ignore the house’s age and read the equipment label. Below roughly 12 years, one bad part such as a capacitor gets repaired. Above that, a dead compressor or leaky coil usually justifies new equipment. Much of Westwood went up between the 1950s and the 1970s, so the ducts often predate the cooling and should be measured before sizing. Most addresses sit inside Cincinnati, but some near Werk Road fall outside city limits, so we confirm which office permits your replacement. A worn heat pump also lifts Duke Energy Ohio bills all winter.',
+        body: 'A 1950s house in Westwood may be on its third condenser, so ignore the house’s age and read the equipment label. Below roughly 12 years, one bad part such as a capacitor gets repaired, and above that, a dead compressor or leaky coil usually justifies new equipment. Much of Westwood went up between the 1950s and the 1970s, so the ducts often predate the cooling and should be measured before a new system is sized. The permit depends on the address: most sit inside Cincinnati, but some near Werk Road fall outside city limits, so we confirm which office permits your replacement. A worn heat pump also lifts Duke Energy Ohio bills all winter, which weighs on the decision for an older unit.',
       },
     ],
     whyTitle: 'Why Westwood Homeowners and Landlords Call Us',

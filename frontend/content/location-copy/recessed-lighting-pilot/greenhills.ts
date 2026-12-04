@@ -16,7 +16,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant order recessed lights directly for a rental in Greenhills?',
-      a: 'Opening a ceiling requires the landlord’s consent, so the owner or manager schedules it. Under Ohio’s ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order. We handle the lighting and leave lease matters to tenant and owner. Tenants can still swap a bulb.',
+      a: 'No, because opening a ceiling requires the landlord’s consent, so the owner or manager schedules it. Under Ohio’s ORC 5321.04 (A)(4), landlords must keep the electrical fixtures they supply in good and safe working order, which is part of why the decision sits with them. We handle the lighting and leave lease matters to tenant and owner, though tenants can still swap a bulb on their own.',
     },
   ],
   overrides: {
@@ -31,15 +31,15 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Greenhills',
-        body: 'Most rooms in these homes started with one ceiling fixture, and their corners still show it. New downlights help only when the gaps between them are thought through. Spread them wide and shadowy patches stay on the floor; cram them together and the room bleaches out. Inside a compact townhome room, every light must land over somewhere people cook, sit or pass. We examine the room plus the framing above, then lay out placement, pick housings, wire and mount each one and test brightness. Should a current light flicker, try another bulb and confirm the dimmer is rated for LED.',
+        body: 'Most rooms in these homes started with one ceiling fixture, and their corners are still dim because of it. New downlights help only when the gaps between them are thought through: spread them wide and shadowy patches stay on the floor, cram them together and the room bleaches out. Inside a compact townhome room, every light must land over somewhere people cook, sit or pass. So we examine the room plus the framing above, then lay out placement, pick housings, wire and mount each one and test brightness. If a current light flickers in the meantime, try another bulb and confirm the dimmer is rated for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Greenhills',
-        body: 'In the veterans’ houses, the top ceiling generally lies beneath an insulated attic, so every housing needs approval for contact with that insulation. Townhome ceilings between floors or neighbors may be fire-rated, and those demand a plan before any cut. With no basement under the original units, cable reaches each light through the ceiling cavity, the walls or the attic. Extra lights normally get a fresh circuit or a load check on the present one. Existing wiring stays protected. An open ceiling mid-remodel is easier than a finished one needing gentle access.',
+        body: 'In the veterans’ houses, the top ceiling generally lies beneath an insulated attic, so every housing needs approval for contact with that insulation. Townhome ceilings between floors or neighbors may be fire-rated, and those demand a plan before any cut. With no basement under the original units, cable reaches each light through the ceiling cavity, the walls or the attic, and extra lights normally get a fresh circuit or a load check on the present one, with the existing wiring kept protected along the way. Timing helps too, since an open ceiling mid-remodel is easier to work in than a finished one needing gentle access.',
       },
       {
         title: 'LED Recessed Lighting by Room in Greenhills',
-        body: 'LED downlights shine in small rooms where something hanging would crowd the ceiling. A townhome kitchen gets level light along its worktops. Upstairs, a damp-rated fixture copes with shower steam in the lone bathroom. Stair landings and hallways gain steady light, and a bookcase can get a soft accent. They last many years, consume less electricity than older bulbs and make tight rooms feel roomier.',
+        body: 'LED downlights shine in small rooms where something hanging would crowd the ceiling, which is why they suit the compact rooms of a townhome in Greenhills. In the kitchen they put level light along the worktops, and upstairs a damp-rated fixture copes with shower steam in the lone bathroom. Stair landings and hallways gain steady light, and a bookcase can get a soft accent without a lamp taking up floor space. Because they last many years and consume less electricity than older bulbs, they keep paying back while making tight rooms feel roomier.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Recessed Lighting',

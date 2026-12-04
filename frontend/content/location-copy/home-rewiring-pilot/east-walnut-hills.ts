@@ -31,7 +31,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in East Walnut Hills',
-        body: 'How much wire comes out is a testing question. One dead bedroom run, a kitchen that needs its own lines, or grounded receptacles swapped in for two-slot ones is a contained job with its own price. When original cable fills most walls, or knob-and-tube and aluminum turn up on several floors, you also get a whole-house quote with new breakers, loads balanced and a panel upgrade only if the old one has no room left. Before calling, look for a GFCI that has tripped, since it can cut others, and see whether the breaker stays on.',
+        body: 'How much wire comes out is a testing question. One dead bedroom run, a kitchen that needs its own lines, or grounded receptacles swapped in for two-slot ones is a contained job with its own price. When original cable fills most walls, or knob-and-tube and aluminum turn up on several floors, you also get a whole-house quote with new breakers, loads balanced and a panel upgrade only if the old one has no room left. If the trouble is a dead outlet or two, look for a GFCI that has tripped before calling, since one can cut power to others, and see whether the breaker stays on.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in East Walnut Hills',

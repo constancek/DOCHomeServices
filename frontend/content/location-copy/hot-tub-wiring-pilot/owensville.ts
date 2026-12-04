@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, electric heat is what sets hot tub wiring apart. Census figures show most homes in this small Stonelick Township village are heated by electricity, so the panel is often feeding an electric furnace or heat pump before a spa ever arrives, and the load calculation decides the job. The typical house was built around 1974. We hold the panel up against the spa maker’s requirements and quote the GFCI-protected 240-volt circuit, disconnect and bonding as one price before any conduit goes down.',
+    'In Owensville, electric heat is what sets hot tub wiring apart. Census figures show most homes in this small Stonelick Township village, where the typical house was built around 1974, are heated by electricity, so the panel is often feeding an electric furnace or heat pump before a spa ever arrives, and the load calculation decides the job. We hold the panel up against the spa maker’s requirements and quote the GFCI-protected 240-volt circuit, disconnect and bonding as one price before any conduit goes down.',
   commonIntro:
     'In Owensville and out along the surrounding roads, these four bring most spa calls.',
   localFaqs: [

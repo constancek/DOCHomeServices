@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Paddock Hills',
-        body: 'The panel is the deciding piece for hot tub wiring in Paddock Hills. We check its open spaces, the service and what’s already on it, run the numbers for the spa, and match the breaker to what the manufacturer specifies. Many older houses here have panels that filled up long ago. When there’s no capacity left, that work is priced alongside the tub through Electrical Panel Replacement. You hear the options and the cost before work begins, and the spa line follows once the panel is ready.',
+        body: 'The panel is the deciding piece for hot tub wiring in Paddock Hills. We check its open spaces, the service and what’s already on it, run the numbers for the spa, and match the breaker to what the manufacturer specifies. That check matters here, because many older houses have panels that filled up long ago, and when there’s no capacity left, that work is priced alongside the tub through Electrical Panel Replacement. You hear the options and the cost before work begins, and the spa line follows once the panel is ready.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Paddock Hills',

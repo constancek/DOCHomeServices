@@ -4,13 +4,13 @@ export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
     'In Lawrenceburg, drain work divides between the older houses near downtown and the apartment complexes and newer homes that came after. Census figures show more than a third of the housing is in complexes of five units or more, and about four in ten households rent, so landlords and owners are who this page is for, while tenants pass a clog to management. Older houses add cast-iron and a cellar floor drain, and newer ones choke at the kitchen and bath. The owner okays a fixed price first.',
   emergencyParagraph:
-    'If sewage climbs out of a cellar floor drain or into a tub, keep toddlers and anyone whose immunity is low well away from it. Drywall and carpet draw more of it in as it waits. Hold off on flushing and taps until the main is open. Most of these get cleared that same day, Saturday and Sunday included.',
+    'If sewage climbs out of a cellar floor drain or into a tub, keep toddlers and anyone whose immunity is low well away from it. The longer it sits, the more of it drywall and carpet draw in, so hold off on flushing and taps until the main is open and the water has somewhere to go. Most of these get cleared that same day, Saturday and Sunday included.',
   commonIntro:
     'Between the older blocks near downtown and the newer buildings around them, Lawrenceburg sees drain trouble in a few familiar forms.',
   localFaqs: [
     {
       q: 'After heavy rain in Lawrenceburg, why does my basement floor drain back up?',
-      a: 'The floor drain is the lowest opening in the house, so when the main line is partly blocked, water finds it first, and a heavy rain can expose a clog that was already there. We clear the main and check it with a camera. The city sewer itself is run by Lawrenceburg Municipal Utilities, which handles the city’s wastewater.',
+      a: 'The floor drain is the lowest opening in the house, so when the main line is partly blocked, water finds it first, and heavy rain can expose a clog that was already there. We clear the main and camera it to show where the blockage sat. If the trouble lies further out in the city sewer, that pipe belongs to Lawrenceburg Municipal Utilities, which handles the city’s wastewater.',
     },
     {
       q: 'I rent an apartment in Lawrenceburg. Can I book drain cleaning?',
@@ -29,11 +29,11 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Lawrenceburg',
-        body: 'Apartment kitchens here clog on grease and food scraps, and in a building where units share a stack, one tenant’s clog can stop another’s sink. Bathrooms build up hair and soap scum at the tub and shower drains. In the older houses, the toilet and basement drains often show a main-line problem first, since the main is the line each fixture empties into. When more than one drain slows together, the blockage is in that main. Clearing the hair from the strainer and trying a plunger is a fair start on a single drain. A full cleaning takes out the buildup so the clogs stop coming back.',
+        body: 'Apartment kitchens here clog on grease and food scraps, and in a building where units share a stack, one tenant’s clog can stop another’s sink. Bathrooms have their own pattern, building up hair and soap scum at the tub and shower drains. In the older houses, the toilet and basement drains often show a main-line problem first, since the main is the line each fixture empties into, and when more than one drain slows together, the blockage is in that main. On a single slow drain, clearing the hair from the strainer and trying a plunger is a fair start. A full cleaning goes further and takes out the buildup so the clogs stop coming back.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Lawrenceburg',
-        body: 'We size up the problem before reaching for anything, and the camera rides down whenever a stoppage hides deep, returns or backs up more than one unit. The cable breaks a lone plug near a fixture. Hydro jetting, a high-pressure water spray that peels fat and sludge off the pipe wall, is our pick for shared kitchen stacks and mains that refill. Older laterals near downtown can admit roots or settle into a belly, and the screen tells those apart. Damaged pipe gets explained to the owner as a separate repair. We finish by running the fixtures hard and offering an annual cleaning.',
+        body: 'We size up the problem before reaching for anything, and the camera rides down whenever a stoppage hides deep, returns or backs up more than one unit. The cable breaks a lone plug near a fixture, while hydro jetting, a high-pressure water spray that peels fat and sludge off the pipe wall, is our pick for shared kitchen stacks and mains that refill. Older laterals near downtown can admit roots or settle into a belly, and the screen tells those apart, with any damaged pipe explained to the owner as a separate repair. We finish by running the fixtures hard and offering an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Lawrenceburg',

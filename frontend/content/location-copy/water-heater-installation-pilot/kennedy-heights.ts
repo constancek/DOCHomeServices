@@ -4,7 +4,7 @@ export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
     'Almost half the homes in Kennedy Heights, 46.4% by Census figures, went up in 1939 or earlier, and the median year built is 1944. For a new water heater that tends to mean a narrow staircase, a flue into an old chimney, and gas and water shutoffs that haven’t moved in decades. We check all of it before quoting. If a blown-out pilot or a tripped breaker is the real problem, you don’t need a tank at all. You approve a fixed price before we begin.',
   emergencyParagraph:
-    'Tank leaking: crank the cold supply valve on top closed, then cut the gas at the heater or breaker. Rotten-egg gas smell: walk the household out, leave switches and the pilot alone, and phone the gas company outside. Carbon monoxide alarm: clear the house. Most tanks get replaced same day, weekends too; babies, older relatives and the ill shouldn’t wait.',
+    'If the tank is leaking, crank the cold supply valve on top closed, then cut the gas at the heater or the breaker. If you smell rotten-egg gas, walk the household out, leave switches and the pilot alone, and phone the gas company from outside. If a carbon monoxide alarm sounds, clear the house. Babies, older relatives and the ill shouldn’t wait for hot water, and most tanks get replaced same day, weekends too.',
   commonIntro:
     'Most of the tanks we replace in Kennedy Heights are in pre-war basements, though plenty are in newer houses and apartments too. Watch for these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Kennedy Heights',
-        body: 'If paying all at once doesn’t suit, financing covers a new water heater in Kennedy Heights. Credit is decided on the spot and there’s nothing extra to pay for settling early. You okay the flat-rate price before we start, so a dead tank can be replaced today. Any chimney liner or gas-line work the install needs sits inside that one price and that one plan.',
+        body: 'If paying all at once doesn’t suit, financing covers a new water heater in Kennedy Heights. Credit is decided on the spot and there’s nothing extra to pay for settling early, so once you okay the flat-rate price before we start, a dead tank can be replaced today. Any chimney liner or gas-line work the install needs sits inside that one price and that one plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Kennedy Heights Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a water heater replacement in Kennedy Heights?',
-        a: 'Tank type, fuel, venting and access. An old chimney flue that needs a liner, a gas line that needs updating, or a narrow basement stair all add to the work. We see those on the visit and put them in one flat price, which you approve before the old tank comes out.',
+        a: 'We price it on tank type, fuel, venting and access. An old chimney flue that needs a liner, a gas line that needs updating or a narrow basement stair all add to the work, so we look for them on the visit and fold them into one flat price, which you approve before the old tank comes out.',
       },
       {
         q: 'Should we repair our water heater in Kennedy Heights or buy a new one?',

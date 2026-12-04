@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Dry Run',
-        body: 'On a typical lot off Clough Pike, the power splits two ways. Lanterns at the front door, coach lights flanking the garage and a motion-sensing floodlight over the rear corner use ordinary house current. Across the lawn, a 12-volt transformer feeds stake-mounted markers, riser lights on timber steps, uplights under mature shade trees and well lights hidden among the mulch, plus post caps around the deck. Anything outdoors must hold a wet-location listing, since indoor hardware corrodes within a winter or two. We fit LED. When an older lantern quits, try a bulb, the breaker and any photocell.',
+        body: 'On a typical lot off Clough Pike, the power splits two ways. Lanterns at the front door, coach lights flanking the garage and a motion-sensing floodlight over the rear corner use ordinary house current. Across the lawn, a 12-volt transformer feeds stake-mounted markers, riser lights on timber steps, uplights under mature shade trees and well lights hidden among the mulch, plus post caps around the deck. Anything outdoors must hold a wet-location listing, since indoor hardware corrodes within a winter or two, and every fixture we fit runs on LED. When an older lantern quits, try a bulb, the breaker and any photocell before writing off the fixture.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Dry Run',
@@ -35,7 +35,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Dry Run',
-        body: 'Feeds stretching across a deep back yard need direct-burial cable, gel-packed splices and GFCI protection, with a transformer matched so the farthest marker glows like the nearest. NOAA normals put the January low near 23°F, so every joint gets built for heaving ground. A separate circuit or indoor switch gets priced first. Inspection Bureau, Inc. reviews electrical permits in Anderson Township, and we pull the permit where one is needed.',
+        body: 'Feeds stretching across a deep back yard need direct-burial cable, gel-packed splices and GFCI protection, with a transformer matched so the farthest marker glows like the nearest. Winters are hard on buried wiring, with NOAA normals putting the January low near 23°F, so every joint gets built for heaving ground. If the plan calls for a separate circuit or indoor switch, that gets priced first. Inspection Bureau, Inc. reviews electrical permits in Anderson Township, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Outdoor Lighting',
@@ -48,7 +48,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'How long does outdoor lighting installation take in Dry Run?',
-        a: 'Most projects are done within one day. Doing shade trees, beds, the drive and the deck all together, or anything needing a fresh circuit, stretches further. Few homes here are rented, but Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied fixtures in good and safe working order, and leases aren’t our trade.',
+        a: 'Most projects are done within one day, though doing shade trees, beds, the drive and the deck all together, or anything needing a fresh circuit, stretches further. Few homes here are rented, but on those that are, Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied fixtures in good and safe working order, and leases aren’t our trade.',
       },
       {
         q: 'Should I choose low-voltage or line-voltage lighting for my yard in Dry Run?',

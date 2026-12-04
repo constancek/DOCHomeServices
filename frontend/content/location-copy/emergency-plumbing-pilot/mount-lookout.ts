@@ -37,7 +37,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Lookout',
-        body: 'Close the main valve. In older houses here it normally sits in the basement where the service pipe comes through the front wall. Leave any fixture that is leaking or backing up alone, haul boxes and rugs up to drier ground, and keep children and pets clear of the sewage. If you smell gas, get out first and phone the gas company or 911 from the sidewalk. Stay on with us and we will coach you.',
+        body: 'Close the main valve first. In older houses here it normally sits in the basement where the service pipe comes through the front wall. After that, leave any fixture that is leaking or backing up alone, haul boxes and rugs up to drier ground, and keep children and pets clear of the sewage. If you smell gas, get out first and phone the gas company or 911 from the sidewalk. Stay on the line with us and we will coach you through it.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Call Us for Emergency Plumbing',

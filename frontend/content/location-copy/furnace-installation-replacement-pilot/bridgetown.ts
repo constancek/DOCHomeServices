@@ -4,7 +4,7 @@ export const bridgetown: LocationServiceCopy = {
   localParagraph:
     'In Bridgetown, four in ten houses date from 1940 to 1959 by Census figures, and roughly three-quarters burn gas. So the typical job is a basement furnace whose exhaust climbs a brick chimney beside the water heater’s, feeding ducts hung for the house’s original heating plant. A high-efficiency replacement leaves that chimney, venting out through plastic pipe, and wants a condensate drain; the orphaned water heater may then want a liner. We commit to a fixed price before work, and point out when a repair would do.',
   emergencyParagraph:
-    'January nights at CVG bottom out near 23F, per NOAA. If you smell gas, leave without flicking anything on or off and ring the gas company once you’re clear. A CO alarm clears the house first. A cold house hurts newborns and grandparents most. We usually install stocked furnaces same day, weekends included; otherwise we lay out the next step.',
+    'January nights at CVG bottom out near 23F, per NOAA, and a cold house hurts newborns and grandparents most. If you smell gas, leave without flicking anything on or off and ring the gas company once you’re clear, and if a CO alarm sounds, clear the house first. We usually install stocked furnaces same day, weekends included; otherwise we lay out the next step.',
   commonIntro:
     'Bridgetown’s postwar basements produce a familiar set of furnace replacement calls:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const bridgetown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Furnace Installation',
     whyParagraph:
-      'Postwar basements with narrow stairs and old chimneys are familiar ground for us in Bridgetown. Since 1993 we’ve been family owned; our technicians hold licenses and insurance and clear background and drug screening. Price agreed up front.',
+      'Postwar basements with narrow stairs and old chimneys are familiar ground for us in Bridgetown. We’ve been family owned since 1993, our technicians hold licenses and insurance and clear background and drug screening, and the price is agreed up front.',
     sharedFaqs: [
       {
         q: 'What does a replacement furnace cost in Bridgetown?',

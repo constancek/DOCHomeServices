@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Kenwood',
-        body: 'Gas heats 75.5% of homes in Kenwood, which puts most air conditioners on top of a furnace, and those need only a spring visit. In the homes on electric heat, a heat pump is likelier. It never takes a season off, so it’s seen in spring and again in fall, when its reversing valve and defrost board get tested. Ductless heads are cleaned with their filters.',
+        body: 'Gas heats 75.5% of homes in Kenwood, which puts most air conditioners on top of a furnace, and those need only a spring visit. The homes on electric heat are likelier to have a heat pump, and because it never takes a season off, it’s seen in spring and again in fall, when its reversing valve and defrost board get tested. Ductless heads get cleaned along with their filters.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Book AC Maintenance With Us',

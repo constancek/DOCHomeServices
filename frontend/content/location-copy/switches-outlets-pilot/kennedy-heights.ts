@@ -28,11 +28,11 @@ export const kennedyHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Kennedy Heights',
-        body: 'Inside a GFCI, the two current-carrying wires run through the same sensor, which only cares whether they match. When less comes back than went out, the missing bit could be passing through someone leaning on a washer in a damp basement, and the receptacle cuts power in a blink. Moisture alone won’t trip it. Code lists garages, bathrooms, basements, kitchen counters and outdoor receptacles as places that need it. In Kennedy Heights, the usual gaps are a 1940s kitchen counter, the laundry corner of a basement and the back porch. A USB receptacle by the bed or a homework desk keeps chargers in one place.',
+        body: 'Inside a GFCI, the two current-carrying wires run through the same sensor, which only cares whether they match. When less comes back than went out, the missing bit could be passing through someone leaning on a washer in a damp basement, and the receptacle cuts power in a blink. Moisture alone won’t trip it, but damp places make that kind of leak more likely, which is why code lists garages, bathrooms, basements, kitchen counters and outdoor receptacles as places that need it. In Kennedy Heights, the usual gaps are a 1940s kitchen counter, the laundry corner of a basement and the back porch. A USB receptacle is a simpler comfort, and one by the bed or a homework desk keeps chargers in one place.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Kennedy Heights',
-        body: 'When an outlet dies in Kennedy Heights, suspect a GFCI first. The one guarding it may sit in the bathroom, by the basement laundry, in the garage or on the back porch, and it can kill receptacles in rooms you wouldn’t connect to it, so press its reset. Scan the breaker panel for a handle out of step with the rest. Older rooms often had the doorway switch run a lamp receptacle, so flip it. Adding USB charging or a smart switch makes life easier, but it isn’t a repair. Heat, buzzing, scorch marks or sparks belong to us, as does a breaker that drops again straight away.',
+        body: 'When an outlet dies in Kennedy Heights, suspect a GFCI first. The one guarding it may sit in the bathroom, by the basement laundry, in the garage or on the back porch, and it can kill receptacles in rooms you wouldn’t connect to it, so find it and press its reset. If that doesn’t bring the outlet back, scan the breaker panel for a handle out of step with the rest. In older rooms, the doorway switch was often wired to run a lamp receptacle, so flip it before deciding the outlet is dead. Adding USB charging or a smart switch makes life easier, but that is an upgrade rather than a repair. Heat, buzzing, scorch marks or sparks belong to us, as does a breaker that drops again straight away.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Kennedy Heights',
@@ -41,11 +41,11 @@ export const kennedyHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Choose Us for Switches and Outlets',
     whyParagraph:
-      'Money comes after testing. Our licensed electrician checks the receptacle, follows its circuit into the panel and says if a reset or one device will do. What we fit is grounded to code at the quoted figure.',
+      'We talk money only after testing. Our licensed electrician checks the receptacle, follows its circuit into the panel and tells you if a reset or one device will do, and whatever we fit is grounded to code at the quoted figure.',
     sharedFaqs: [
       {
         q: 'What goes into the price of outlet work in Kennedy Heights?',
-        a: 'One flat rate, given after testing and approved by you before work starts. The total climbs with each extra device, with GFCI or USB units over basic ones, and with any wiring or panel work the job uncovers. Financing is available, and nobody pays overtime.',
+        a: 'You pay one flat rate, given after testing and approved by you before work starts. The total climbs with each extra device, with GFCI or USB units over basic ones, and with any wiring or panel work the job uncovers. Financing is available, and nobody pays overtime.',
       },
       {
         q: 'How does a GFCI tell that something is wrong?',

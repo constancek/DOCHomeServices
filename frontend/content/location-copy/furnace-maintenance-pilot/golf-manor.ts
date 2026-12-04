@@ -8,7 +8,7 @@ export const golfManor: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Golf Manor. Can I book a tune-up on my furnace?',
-      a: 'Ask your landlord to book it; the furnace belongs to the owner. Ohio’s ORC 5321.04 makes landlords keep supplied heating equipment in good and safe working order. We service furnaces, not leases. If yours smells of gas or won’t heat, tell the owner right away and leave the building if you smell gas.',
+      a: 'Ask your landlord to book it, since the furnace belongs to the owner, and Ohio’s ORC 5321.04 makes landlords keep supplied heating equipment in good and safe working order. We service furnaces, not leases. If yours won’t heat, tell the owner right away, and if it smells of gas, leave the building first and report it.',
     },
     {
       q: 'Can you service every furnace in my building in Golf Manor at once?',
@@ -27,11 +27,11 @@ export const golfManor: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Golf Manor',
-        body: 'In the two- and four-unit buildings of Golf Manor, every furnace gets the full list, unit by unit. Filters are changed where dirty. Each blower wheel is cleaned and its motor checked, and each thermostat is tested from the tenant’s wall to the furnace. We tighten wiring and prove the high limit, flame sensor and pressure switch. With the burners firing, we check flame and igniter and put a light into the heat exchanger to look for cracks. Buildings from the 1950s often vent into an old chimney, so the vent connections get time. A full cycle per unit ends it. Each repair is quoted to the owner first.',
+        body: 'In the two- and four-unit buildings of Golf Manor, every furnace gets the full list, unit by unit. Filters are changed where dirty, each blower wheel is cleaned and its motor checked, and each thermostat is tested from the tenant’s wall to the furnace. We tighten wiring and prove the high limit, flame sensor and pressure switch. Then, with the burners firing, we check flame and igniter and put a light into the heat exchanger to look for cracks. Buildings from the 1950s often vent into an old chimney, so the vent connections get extra time. A full cycle per unit ends the visit, and each repair is quoted to the owner first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'The best case for it is an owner with several units and no records, since one fall round shows where every furnace stands. It also pays on a building you just bought, a dusty smell lingering past the first days of heat, a new rattle or whine, or short cycling. It’s wasted on a furnace serviced last fall that runs normally. A unit with no heat needs Furnace Repair. If we’ve already found a cracked heat exchanger, that money goes toward replacement. Units on a boiler or heat pump need those services. Tenants can keep registers clear and tell the owner about dirty filters.',
+        body: 'The best case for it is an owner with several units and no records, since one fall round shows where every furnace stands. It also pays on a building you just bought, or when a dusty smell lingers past the first days of heat, a new rattle or whine shows up, or the furnace starts short cycling. It’s wasted on a furnace serviced last fall that runs normally. Some situations call for a different service altogether: a unit with no heat needs Furnace Repair, units on a boiler or heat pump need those services, and if we’ve already found a cracked heat exchanger, that money goes toward replacement. Between visits, tenants can keep registers clear and tell the owner about dirty filters.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Golf Manor',

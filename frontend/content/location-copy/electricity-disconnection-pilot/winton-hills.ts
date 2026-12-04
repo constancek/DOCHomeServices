@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Before the utility will reconnect a house in Winton Hills, a licensed electrician has to repair what the owner owns and, nearly always, an inspector has to pass it. Almost every household here rents, and most homes sit in the housing authority’s Winton Terrace and Findlater Gardens, where repairs run through management work orders. Census figures put the median build year at 1955, so the privately owned houses and two-families tend to keep older panels and grounding; their landlords call us. We diagnose, then quote the owner in writing.',
   emergencyParagraph:
-    'A rented house in Winton Hills with its meter out loses heat or cooling and the sump pump, and that harm compounds by the day. Keep children well back from a meter box dangling off the wall. Anyone who spots a downed line phones 911 and Duke Energy Ohio first. An electrician usually reaches owners the same day, weekends included.',
+    'A rented house in Winton Hills with its meter out loses heat or cooling and the sump pump, and that harm compounds by the day. Even so, the damaged equipment is no place for anyone to get close: keep children well back from a meter box dangling off the wall, and anyone who spots a downed line phones 911 and Duke Energy Ohio first. An electrician usually reaches owners the same day, weekends included.',
   commonIntro:
     'In the houses and two-families of Winton Hills that private landlords own, these four reasons account for most cut services:',
   localFaqs: [
@@ -37,11 +37,11 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Winton Hills',
-        body: 'The crew red-tags a service in Winton Hills when it finds a hazard it won’t put current through, a panel judged unsafe, grounding gone missing, bare conductors or a socket blackened by heat. That tag is an order, and dressing up the damage doesn’t cancel it. Only a licensed electrician’s correction of the cause, approved by an inspector, takes it off. Owners should hold on to whatever the crew left, since the reason is often written on it. A pulled or locked meter stays as the crew left it. Tampering is a crime under Ohio law, and energising a faulted service hands the danger back to the tenants.',
+        body: 'The crew red-tags a service in Winton Hills when it finds a hazard it won’t put current through, such as a panel judged unsafe, grounding gone missing, bare conductors or a socket blackened by heat. That tag is an order, and dressing up the damage doesn’t cancel it; only a licensed electrician’s correction of the cause, approved by an inspector, takes it off. Owners should hold on to whatever the crew left, since the reason is often written on it and tells us where to start. A pulled or locked meter stays as the crew left it, because tampering is a crime under Ohio law and energizing a faulted service hands the danger back to the tenants.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Winton Hills',
-        body: 'A rented house in Winton Hills that stays empty between tenants for long enough gets a slower check before power returns, since older panels and grounding often lag current code. Some clear after a short inspection; others need a new panel. Rebuilding the old setup costs nearly the same labour and permit as a modern, correctly sized service, so owners get both prices side by side.',
+        body: 'A rented house in Winton Hills that stays empty between tenants for long enough gets a slower check before power returns, since older panels and grounding often lag current code. Some clear after a short inspection, while others need a new panel. Rebuilding the old setup costs nearly the same labor and permit as a modern, correctly sized service, so owners get both prices side by side.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Winton Hills Choose Us for Disconnection Repair',

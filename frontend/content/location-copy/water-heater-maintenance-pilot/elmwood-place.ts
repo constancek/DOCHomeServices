@@ -12,7 +12,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Elmwood Place. Who should book the water heater service?',
-      a: 'The owner. Ohio’s landlord statute, ORC 5321.04, covers this twice: (A)(4) on keeping supplied appliances in good and safe working order, (A)(6) on reasonable hot water. Popping or short showers are worth a written note to your landlord. We service heaters; the lease is between you and the owner.',
+      a: 'The owner should book it. Ohio’s landlord statute, ORC 5321.04, covers this twice: (A)(4) on keeping supplied appliances in good and safe working order, and (A)(6) on reasonable hot water. If the tank is popping or the showers are running short, put that in a written note to your landlord. We service heaters; the lease is between you and the owner.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Most homes in Elmwood Place are rented, and a landlord with tanks in two or three houses gets the most from a yearly round. A heater that runs fine but has never been drained, a house that came with no paperwork, and early popping are good reasons too. Water seeping through the shell is not. That tank is finished, and flushing it only wastes your money. Rusty hot water or a heater plainly worn out gets the same verdict: put the fee toward its replacement. If you’re handy, letting a few gallons run out between our visits does no harm. We suggest booking yearly.',
+        body: 'Most homes in Elmwood Place are rented, and a landlord with tanks in two or three houses gets the most from a yearly round. A heater that runs fine but has never been drained, a house that came with no paperwork, and early popping are good reasons to book too. Water seeping through the shell is not, because that tank is finished and flushing it only wastes your money. Rusty hot water or a heater plainly worn out gets the same verdict, and the fee is better put toward its replacement. We suggest booking yearly, and if you’re handy, letting a few gallons run out between our visits does no harm.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Elmwood Place',
-        body: 'Gas service is common in Elmwood Place. On a gas tank we pair the flush and anode check with a burner, pilot and draft check; on electric, a meter on the elements and thermostats. Tankless heaters need descaling instead, a cleaning solution looped through the heat exchanger for a set time, then a rinse of the inlet filter. Tankless gets a mention at replacement only if the house suits it.',
+        body: 'Gas service is common in Elmwood Place, so on a gas tank we pair the flush and anode check with a burner, pilot and draft check, while an electric tank gets a meter on the elements and thermostats. Tankless heaters need descaling instead: a cleaning solution looped through the heat exchanger for a set time, then a rinse of the inlet filter. When a tank does reach replacement, tankless gets a mention only if the house suits it.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Pre-war cellars and doubles a short walk from Vine Street are nearly all of our maintenance work in Elmwood Place. Every technician is licensed, insured, background-checked and drug-tested, and prices are approved first.',
+      'Pre-war cellars and doubles a short walk from Vine Street make up nearly all of our maintenance work in Elmwood Place. Every technician who goes down those stairs is licensed, insured, background-checked and drug-tested, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'What does water heater maintenance cost in Elmwood Place?',
@@ -52,7 +52,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'Can a homeowner or landlord flush the water heater?',
-        a: 'An owner who’s comfortable with tools can let a few gallons out of the drain valve now and then. Stop if the valve is so old it won’t turn freely. We handle the gas burner and the relief valve test. Tenants should tell the owner instead of opening anything.',
+        a: 'An owner who’s comfortable with tools can let a few gallons out of the drain valve now and then, but should stop if the valve is so old it won’t turn freely. The gas burner and the relief valve test are ours to handle. Tenants should tell the owner instead of opening anything.',
       },
     ],
   },

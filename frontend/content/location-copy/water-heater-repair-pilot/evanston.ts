@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston water heater calls come mostly from pre-war houses. Census figures put 70.9% of homes at 1939 or earlier, many of them single-family houses on narrow lots, so the tank usually sits in a basement with old venting and a stiff shutoff valve. Another 19.0% are in buildings of five or more units, where heaters tend to live in closets. Gas is the main fuel here, and Evanston is a mix of owners and renters. We find the problem and price it before starting.',
+    'Pre-war houses account for most of our water heater calls in Evanston. Census figures put 70.9% of homes at 1939 or earlier, many of them single-family houses on narrow lots, and in those the tank usually sits in a basement with old venting and a stiff shutoff valve. Another 19.0% are in buildings of five or more units, where heaters tend to live in closets. Gas is the main fuel here, and Evanston has a mix of owners and renters. Before starting, we find the problem and price it.',
   emergencyParagraph:
-    'If an Evanston heater is leaking, turn off its cold feed above it, then the gas or the circuit. Any whiff of gas: out the door, no switches, and call the utility from the porch. A beeping CO detector means people outside first. With an older relative at home, we come the same day on most calls, weekends included.',
+    'If a water heater in Evanston is leaking, turn off the cold feed above it, then the gas or the circuit. Catch any whiff of gas and you go out the door, flip no switches, and call the utility from the porch. People come outside first when a CO detector beeps. With an older relative at home, we come the same day on most calls, weekends included.',
   commonIntro:
     'Evanston water heaters are mostly gas tanks in pre-1940 basements, with closet units in the apartment buildings. These are the calls we get most:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const evanston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Evanston?',
-        a: 'It depends on what we find. A thermocouple on a gas tank is a modest job, while a gas valve on a basement heater or new elements on an electric one cost more. We give one flat rate tied to the part and the fuel, and you approve it first.',
+        a: 'It depends on what we find. Replacing a thermocouple on a gas tank is a modest job, while a gas valve on a basement heater or new elements on an electric one cost more. You get one flat rate tied to the part and the fuel, and you approve it before work starts.',
       },
       {
         q: 'Should I repair or replace an old water heater in Evanston?',
-        a: 'Repair it if a single part failed and the tank stays dry. Replace it if the tank body leaks or the heater keeps breaking. An old Evanston house can have a fairly new tank, so check the label date. We quote both ways and you choose.',
+        a: 'Repair it if one part failed and the tank stays dry. Replace it if the tank body leaks or the heater keeps breaking down. An old house in Evanston can hold a fairly new tank, so read the label date rather than guessing from the house. We quote both ways, and the choice is yours.',
       },
       {
         q: 'Why do I keep running out of hot water in my Evanston home?',

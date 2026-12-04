@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'In Linwood, recessed lighting often starts with unhooking a heavy old ceiling fixture and leaving flat plaster behind. Census figures put about four homes in five here at 1939 or earlier, many of them doubles along the streets between Eastern Avenue and Wooster Pike, so the cavity above upper floors is shallow and one family’s ceiling can be the other’s floor. Rooms were wired for one light apiece. We check overhead and the circuit, mark every can and agree the price before cutting.',
+    'In Linwood, recessed lighting often starts with unhooking a heavy old ceiling fixture and leaving flat plaster behind. Census figures put about four homes in five here at 1939 or earlier, many of them doubles along the streets between Eastern Avenue and Wooster Pike, so the cavity above upper floors is shallow and one family’s ceiling can be the other’s floor. Those rooms were also wired for one light apiece, which makes the circuit as much of a question as the ceiling. We check overhead and the circuit, mark every can and agree the price before cutting.',
   commonIntro:
     'In Linwood, these prewar rooms bring most of our recessed lighting calls.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Linwood',
-        body: 'Narrow prewar rooms show poor spacing right away. Cans set far apart leave dark bands across the floor; set too close, they bleach the room. We light the spots you actually use, the counters, a reading chair, the stairs and the upstairs hall, and recommend the fixture count that evens it out. Our steps run from reviewing the room and plaster to placement, housing choice, wiring, mounting and a brightness test. When an old light quits, try a fresh bulb, the switch and the breaker, and check whether its dimmer is LED-rated.',
+        body: 'Narrow prewar rooms show poor spacing right away. Cans set far apart leave dark bands across the floor, while cans set too close bleach the room. To avoid both, we light the spots you actually use, the counters, a reading chair, the stairs and the upstairs hall, and recommend the fixture count that evens it out. The work runs in order from reviewing the room and plaster to placement, housing choice, wiring, mounting and a brightness test. If an old light has simply quit, try a fresh bulb, the switch and the breaker first, and check whether its dimmer is LED-rated.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Linwood',
@@ -35,7 +35,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Linwood',
-        body: 'In tight prewar rooms, LED cans add light without anything hanging into the space. A small kitchen gets even light on its counters. Bathrooms take damp-listed trims over the tub. Upstairs halls and narrow stairs lose their shadows, so every step is easy to see. The LEDs go years without a change and use less electricity than the old bulbs.',
+        body: 'In tight prewar rooms, LED cans add light without anything hanging into the space, which matters where every inch counts. A small kitchen gets even light on its counters, and bathrooms take damp-listed trims over the tub. Upstairs halls and narrow stairs lose their shadows, so every step is easy to see. Once in, the LEDs go years without a change and use less electricity than the old bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Recessed Lighting',

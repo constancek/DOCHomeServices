@@ -40,7 +40,7 @@ export const northside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians lay the plan out with you on the lot in Northside, seal every joint on direct-burial cable and leave the transformer headroom. The price is fixed and yours to accept before a single trench.',
+      'Licensed electricians lay the plan out with you on the lot in Northside, seal every joint on direct-burial cable and leave the transformer headroom. The price is fixed, and it is yours to accept before a single trench is dug.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Northside?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'A scorched or melted meter socket on a cottage in Sedamsville stays out of service as it is, and the utility leaves the house dark until our licensed electrician replaces it and, usually, the inspector passes it. Census figures place nearly three in four homes here at 1939 or earlier, much of it modest worker cottages and two-family houses. Sockets that have run hot for generations and grounding well short of today’s code are common. The written price comes before any work.',
+    'A scorched or melted meter socket on a cottage in Sedamsville stays out of service as it is, and the utility leaves the house dark until our licensed electrician replaces it and, usually, the inspector passes it. The housing explains why we see so many of these. Census figures place nearly three in four homes here at 1939 or earlier, much of it modest worker cottages and two-family houses, where sockets have run hot for generations and grounding falls well short of today’s code. Before any of that work starts, you get the price in writing.',
   emergencyParagraph:
-    'In Sedamsville, a house with its service cut loses the furnace, any air conditioning and the sump pump together. Keep back from a meter box sagging off the wall. Wire lying on River Road or a side street is for 911 and Duke Energy Ohio before us. Most calls get an electrician that same day, Saturdays and Sundays included.',
+    'In Sedamsville, a house with its service cut loses the furnace, any air conditioning and the sump pump together, so these calls don’t sit in a queue. While you wait, keep back from a meter box sagging off the wall, and if wire is lying on River Road or a side street, call 911 and Duke Energy Ohio before us. Most calls get an electrician that same day, Saturdays and Sundays included.',
   commonIntro:
     'In old cottages on the flats and two-family houses up the hillside, these are the disconnections we see most in Sedamsville:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Sedamsville',
-        body: 'Old wiring explains most of the tags we read in Sedamsville. They point to unsafe panels, grounding that isn’t there, conductors in the open, or circuits strung decades ago with no permit. The utility attaches the tag as an order to keep the service dead and writes the reason on it. Neatening up the hazard won’t take it off. It comes off after our licensed electrician fixes the cause and the inspector passes that fix. Save the tag or door notice for us. A meter that is locked or missing is the utility’s business; tampering breaks Ohio law and would feed a service already turned down.',
+        body: 'Old wiring explains most of the tags we read in Sedamsville. They point to unsafe panels, grounding that isn’t there, conductors in the open, or circuits strung decades ago with no permit. The utility attaches the tag as an order to keep the service dead and writes the reason on it, and neatening up the hazard won’t take it off. It comes off only after our licensed electrician fixes the cause and the inspector passes that fix, so save the tag or door notice for us, since the reason written there tells us where to start. A meter that is locked or missing is the utility’s business; tampering breaks Ohio law and would feed a service already turned down.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Sedamsville',
@@ -42,7 +42,7 @@ export const sedamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Sedamsville Choose Us for Disconnection Repair',
     whyParagraph:
-      'Cottages in Sedamsville without service have no heat and a silent sump pump, so we rush these. Our electricians are licensed, make the repair the utility wants to see, file the paperwork, meet the inspector and give the price first.',
+      'Cottages in Sedamsville without service have no heat and a silent sump pump, so we rush these. Our licensed electricians make the repair the utility wants to see, file the paperwork and meet the inspector, and you get the price first.',
     sharedFaqs: [
       {
         q: 'How much does disconnection repair cost in Sedamsville?',

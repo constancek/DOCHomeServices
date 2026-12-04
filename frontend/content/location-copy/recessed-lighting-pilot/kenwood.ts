@@ -12,7 +12,7 @@ export const kenwood: LocationServiceCopy = {
     },
     {
       q: 'Does a condo owner in Kenwood need association approval for recessed lights?',
-      a: 'Usually, because cutting a ceiling can disturb shared framing or the unit overhead. Read the bylaws and get it in writing first. Renters need their landlord to agree and book us; ORC 5321.04 (A)(4) puts supplied fixtures on the owner. Lease disputes stay with the two of you.',
+      a: 'Usually, because cutting a ceiling can disturb shared framing or the unit overhead. Read the bylaws and get approval in writing first. Renters face a similar step with their landlord, who has to agree and book us, since ORC 5321.04 (A)(4) puts supplied fixtures on the owner. Lease disputes stay with the two of you.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Kenwood',
-        body: 'A gloomy ranch kitchen rarely needs a stronger bulb in the old box light. It needs the light relocated over the work. When one of your current fixtures goes dark, try another bulb, then the switch, the breaker and whether the dimmer is LED-rated. For a fresh layout we chart the sink, range, peninsula and the walkway to the garage door. Spaced too wide, cans leave gaps you notice at night; too close, they glare off the counters. We survey the room and ceiling, set placement, choose housings, wire, install and test, and recommend a fixture count.',
+        body: 'A gloomy ranch kitchen rarely needs a stronger bulb in the old box light; it needs the light relocated over the work. If one of your current fixtures has simply gone dark, try another bulb, then the switch, the breaker and whether the dimmer is LED-rated. For a fresh layout we chart the sink, range, peninsula and the walkway to the garage door, because spacing decides how the room feels: cans set too wide leave gaps you notice at night, and set too close they glare off the counters. We survey the room and ceiling, recommend a fixture count, set placement, choose housings, then wire, install and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Kenwood',
-        body: 'Over most top floors in Kenwood, there is batt or blown insulation, and every housing touching it must carry an IC rating. Condo and apartment ceilings between units are often fire-rated, which means no cutting until there is a plan to preserve that barrier. A string of new cans usually earns its own circuit, or at the least a load check on the one it joins. We protect the cable already stapled to the joists. A gutted rec room is the easy case; a finished ceiling needs careful access. Sycamore Township electrical permits go through Inspection Bureau, Inc. (IBI), and we file it.',
+        body: 'Over most top floors in Kenwood, there is batt or blown insulation, so every housing touching it must carry an IC rating. Condo and apartment ceilings between units are often fire-rated, which means no cutting until there is a plan to preserve that barrier. On the wiring side, a string of new cans usually earns its own circuit, or at the least a load check on the one it joins, and we protect the cable already stapled to the joists. A gutted rec room is the easy case, while a finished ceiling needs careful access. Sycamore Township electrical permits go through Inspection Bureau, Inc. (IBI), and we file the permit for you.',
       },
       {
         title: 'LED Recessed Lighting by Room in Kenwood',
-        body: 'LED cans suit the rooms these mid-century houses lean on hardest. A ranch kitchen gets crisp, even light on the laminate or granite. The downstairs rec room stops feeling subterranean. Condo baths take damp-listed trims above the shower. Accent trims can pick out a bar cart or a bookcase. The LEDs outlast old bulbs by years and use less electricity doing it.',
+        body: 'LED cans suit the rooms these mid-century houses lean on hardest. In a ranch kitchen they put crisp, even light on the laminate or granite, and in the downstairs rec room they keep the space from feeling subterranean. Condo baths take damp-listed trims above the shower, and accent trims can pick out a bar cart or a bookcase in the living areas. Wherever they go, the LEDs outlast old bulbs by years and use less electricity doing it.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Recessed Lighting',

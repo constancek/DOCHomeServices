@@ -31,7 +31,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Western Hills',
-        body: 'Mid-century floor plans light best when each room is planned for what goes on in it. In the kitchen, that’s cooking light aimed at the countertop, from recessed cans or strips mounted beneath the upper cabinets instead of one dome. A living room relaxes with a soft overhead layer and something lower, a sconce, picture light or lamp circuit near the fireplace. Hallways want light at both ends so nobody gropes toward the bedrooms. Baths and bedrooms take fixtures in keeping with the era, and basements and garages take light out to the walls. If one goes dark, try a new bulb and check the breaker.',
+        body: 'Mid-century floor plans light best when each room is planned for what goes on in it. In the kitchen, that’s cooking light aimed at the countertop, from recessed cans or strips mounted beneath the upper cabinets instead of one dome. A living room relaxes with a soft overhead layer and something lower, a sconce, picture light or lamp circuit near the fireplace. Hallways want light at both ends so nobody gropes toward the bedrooms. Baths and bedrooms take fixtures in keeping with the era, and basements and garages take light out to the walls. Once the plan is in, a fixture that goes dark is usually a bulb, so try a new one and check the breaker before calling.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Western Hills',

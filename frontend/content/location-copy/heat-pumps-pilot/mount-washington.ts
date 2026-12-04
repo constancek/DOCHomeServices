@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Mount Washington heat pump calls come from two kinds of homes. Census figures show 35.8% heat with electricity and 60.8% with gas, and more than a fifth of units sit in buildings of five or more apartments. In an all-electric apartment, the heat pump and its backup strips are the only heat. In the post-war houses that make up most of the neighborhood, a heat pump usually shares ducts with a gas furnace. We find the fault and agree a price with you first.',
+    'Heat pump calls in Mount Washington come from two kinds of homes. Census figures show 35.8% heat with electricity and 60.8% with gas, and more than a fifth of units sit in buildings of five or more apartments. In an all-electric apartment, the heat pump and its backup strips are the only heat, so a failure leaves nothing behind it. In the post-war houses that make up most of the neighborhood, a heat pump usually shares ducts with a gas furnace. Whichever you have, we find the fault and agree a price with you first.',
   emergencyParagraph:
-    'NOAA normals for CVG put the coldest January nights around 23F. A Mount Washington apartment that loses its heat pump then can cool quickly, which is dangerous for babies, elderly relatives and anyone ill. We fix both setups, all-electric and dual fuel, the same day on most calls, weekends included.',
+    'NOAA normals for CVG put the coldest January nights around 23F, and on a night like that an apartment in Mount Washington that loses its heat pump can cool quickly. That drop is dangerous for babies, elderly relatives and anyone ill, so a dead heat pump in winter gets treated as urgent. We fix both setups, all-electric and dual fuel, the same day on most calls, weekends included.',
   commonIntro:
     'Mount Washington has post-war houses with dual fuel systems and apartment buildings that heat with electricity alone. These four problems turn up most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mount Washington?',
-        body: 'Look at the heat pump, not the year your Mount Washington house was built. Many homes here date from the 1940s through the 1970s, and the outdoor unit may well be newer than the house; its label lists the install date. On a younger unit, a bad contactor or a failed defrost board is a repair. A dead compressor or a coil that keeps losing refrigerant is the point where replacing is worth pricing, and we show you both figures. Duke Energy Ohio serves the neighborhood, and in an all-electric apartment a weak heat pump turns into a much larger electric bill.',
+        body: 'Look at the heat pump, not the year your house in Mount Washington was built. Many homes here date from the 1940s through the 1970s, and the outdoor unit may well be newer than the house; its label lists the install date. On a younger unit, a bad contactor or a failed defrost board is a repair. A dead compressor or a coil that keeps losing refrigerant is the point where replacing is worth pricing, and we show you both figures. The choice matters for running costs too, because Duke Energy Ohio serves the neighborhood, and in an all-electric apartment a weak heat pump turns into a much larger electric bill.',
       },
     ],
     whyTitle: 'Why Mount Washington Residents Call Us',

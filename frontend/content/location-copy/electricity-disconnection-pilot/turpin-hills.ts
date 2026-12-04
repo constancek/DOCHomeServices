@@ -4,7 +4,7 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'Once the utility has cut a house in Turpin Hills, it holds off restoring power until we’ve fixed whatever the owner is responsible for, from the roofline down to the breakers, and usually until an electrical inspector has passed it. Census figures put the median build year at 1977, and nearly nine in ten homes are detached, so plenty run on the meter can and breaker box the builder put in. We pin down the failure, then you see a fixed figure on paper before a tool comes out.',
   emergencyParagraph:
-    'No electricity means no furnace or AC, and the sump pit fills with nothing to empty it. If the meter can is hanging off the siding, keep everyone clear of it. A wire down in a yard is a call to 911 and to the utility first. We arrive the same day on most calls, Saturdays and Sundays too.',
+    'No electricity means no furnace or AC, and the sump pit fills with nothing to empty it, so a cut service gets worse the longer it lasts. If the meter can is hanging off the siding, keep everyone clear of it. A wire down in a yard is a call to 911 and to the utility first. We arrive the same day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'Behind most dead services we’re called to in Turpin Hills sits one of these four:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Turpin Hills',
-        body: 'In these 1970s and 1980s houses, a red tag usually traces to a breaker box nobody should trust, a missing ground, live parts left uncovered, or a remodel that skipped the permit. Treat the tag as a hard stop. Tidying up what looks wrong won’t get it removed; only a proper correction followed by an inspector’s approval does. Save it, along with any door hanger, because it tells us where to start. And leave a locked or pulled meter exactly where it is. Ohio prosecutes tampering with utility meters, and forcing one back energises gear already marked dangerous.',
+        body: 'In these 1970s and 1980s houses, a red tag usually traces to a breaker box nobody should trust, a missing ground, live parts left uncovered, or a remodel that skipped the permit. Treat the tag as a hard stop. Tidying up what looks wrong won’t get it removed; only a proper correction followed by an inspector’s approval does. Save it, along with any door hanger, because it tells us where to start. Leave a locked or pulled meter exactly where it is as well, since Ohio prosecutes tampering with utility meters, and forcing one back energizes gear already marked dangerous.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Turpin Hills',
-        body: 'A house that sat unsold and unpowered for a long while gets a slower, more careful look before anyone energises it. Sometimes that look is all it takes. Other times it uncovers a breaker box ready to retire, and you hear that once we’ve seen it. Labour, permit and inspection cost the same for an identical swap as for a correctly sized new service, so the quote shows both.',
+        body: 'A house that sat unsold and unpowered for a long while gets a slower, more careful look before anyone energizes it. Sometimes that look is all it takes. Other times it uncovers a breaker box ready to retire, and you hear that once we’ve seen it. In that case the quote shows two options, because labor, permit and inspection cost the same for an identical swap as for a correctly sized new service.',
       },
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Disconnection Repair',

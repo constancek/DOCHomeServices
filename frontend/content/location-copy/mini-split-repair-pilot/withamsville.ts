@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Just over half the households in Withamsville rent, 53.7% by Census figures, and 41.4% of homes are apartments in buildings of five units or more, so landlords and managers make many repair calls. About three in ten homes date from the post-war 1940s and 1950s, and another 41.2% from 1980 through 1999. In the older ones, a ductless head usually cools an added room or a finished basement, with copper running down an outside wall. Before any work begins, the fault is named and the price is set.',
+    'Just over half the households in Withamsville rent, 53.7% by Census figures, and 41.4% of homes are apartments in buildings of five units or more, so landlords and managers make many of the repair calls. The housing is mixed in age as well: about three in ten homes date from the post-war 1940s and 1950s, and another 41.2% from 1980 through 1999. In the older ones, a ductless head usually cools an added room or a finished basement, with copper running down an outside wall. Whoever books the visit, the fault is named and the price is set before any work begins.',
   emergencyParagraph:
-    'Freezing nights number about 100 a year at CVG in NOAA normals, and a mini-split in Withamsville may be the only heat in a room. Babies and older relatives are most at risk. Water spilling from the head, or a breaker that snaps off again, means leave the power off. We usually arrive the same day, weekends included.',
+    'Freezing nights number about 100 a year at CVG in NOAA normals, and a mini-split in Withamsville may be the only heat in a room, which puts babies and older relatives most at risk when it stops. If water is spilling from the head, or a breaker snaps off again after you reset it, leave the power off until we get there. We usually arrive the same day, weekends included.',
   commonIntro:
     'Across the apartments and houses of Withamsville, these are the ductless faults we get called for most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const withamsville: LocationServiceCopy = {
     },
     {
       q: 'My apartment mini-split stopped working in Withamsville. Who do I call?',
-      a: 'Phone your landlord or manager, then put the complaint in writing. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied air conditioning working safely, and the same statute calls for reasonable heat. We fix mini-splits, not leases, so management schedules us.',
+      a: 'Phone your landlord or manager first, then put the complaint in writing so there’s a record of it. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping supplied air conditioning working safely, and the same statute calls for reasonable heat. We fix mini-splits, not leases, which is why management is the one who schedules us for the repair.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Withamsville',
-        body: 'The mini-split is often the newest thing in a room in Withamsville, so its condenser nameplate is the age that counts. We fix seeping flare joints, outdoor and indoor fan motors, dead thermistors, stalled condensate pumps and coils gone gray with dust. When a compressor burns out, a coil starts leaking, a board gets discontinued, or the same system fails every season, a replacement price lands on the quote beside the repair. Permits for a swap are on us. Landlords with several units get a separate quote for each. A new system is a Mini-Split Installation job.',
+        body: 'The mini-split is often the newest thing in a room in Withamsville, so its condenser nameplate is the age that counts when we weigh a repair. We fix seeping flare joints, outdoor and indoor fan motors, dead thermistors, stalled condensate pumps and coils gone gray with dust. When a compressor burns out, a coil starts leaking, a board gets discontinued, or the same system fails every season, a replacement price lands on the quote beside the repair so you can compare the two. If you choose the swap, permits are on us, and the new system is handled as a Mini-Split Installation job. Landlords with several units get a separate quote for each.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Withamsville Choose Us for Mini-Split Repair',

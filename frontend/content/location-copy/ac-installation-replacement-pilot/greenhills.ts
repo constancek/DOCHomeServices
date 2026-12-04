@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'Greenhills was planned without basements, and some of its units keep the mechanical equipment in a crawl space, so central air got added later wherever a coil and ducts could squeeze in. Census figures date most houses to 1940 through 1959, with a median of 1955. In the attached townhomes, shared walls limit where an outdoor unit can go. A few houses never got ducts, leaving new runs or ductless as the choices. We fix the price before work starts and tell you when a repair is the better buy.',
+    'Greenhills was planned without basements, and some of its units keep the mechanical equipment in a crawl space, so central air got added later wherever a coil and ducts could squeeze in. Census figures date most houses to 1940 through 1959, with a median of 1955. Where the new equipment can go depends on the house: in the attached townhomes, shared walls limit where an outdoor unit can sit, and a few houses never got ducts at all, leaving new runs or ductless as the choices. Whichever fits, we fix the price before work starts and tell you when a repair is the better buy.',
   emergencyParagraph:
     'Cincinnati’s July normal high is 86F (National Weather Service), and a townhome with no cooling in a hotter spell traps heat quickly, hard on an older parent, an infant or someone ill. Shut the system down if it smells of burning or the breaker refuses to hold. Stocked units are usually swapped the same day, weekends too.',
   commonIntro:
@@ -29,15 +29,15 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Greenhills, and When a Repair Will Do',
-        body: 'The village dates to the 1930s, but that tells you nothing about your air conditioner; the system’s condition does. A younger unit with a failed capacitor, contactor or fan motor, or a leak at one fitting, is fixed rather than replaced, and the quote says so. A dead compressor, an evaporator coil that leaks, failure after failure, parts no supplier carries, or a top floor that won’t cool are what make a new system worth the money. Some owners in Greenhills would rather replace in spring than chance a breakdown in July. You get two prices and make the decision.',
+        body: 'The village dates to the 1930s, but that tells you nothing about your air conditioner; the system’s condition does. A younger unit with a failed capacitor, contactor or fan motor, or a leak at one fitting, is fixed rather than replaced, and the quote says so. A new system becomes worth the money with a dead compressor, an evaporator coil that leaks, failure after failure, parts no supplier carries, or a top floor that won’t cool. Some owners in Greenhills would rather replace in spring than chance a breakdown in July, so in every case you get two prices and make the decision.',
       },
       {
         title: 'Choosing the Right New AC in Greenhills',
-        body: 'Capacity comes from a load calculation for the actual rooms, windows and walls, matched to a Cincinnati summer, not from the plate on the old outdoor unit. Too big a system shuts off before the air dries out. With no basements in the original houses, we trace how the ducts reach each room and check that the crawl space holds the new coil. The condenser is matched to the furnace or air handler, set level, and placed with clearance from shared walls. Houses with no ducts can go ductless. Old equipment leaves with its refrigerant recovered.',
+        body: 'Capacity comes from a load calculation for the actual rooms, windows and walls, matched to a Cincinnati summer, not from the plate on the old outdoor unit, because too big a system shuts off before the air dries out. The original houses have no basements, so we trace how the ducts reach each room and check that the crawl space holds the new coil. Outside, the condenser is matched to the furnace or air handler, set level, and placed with clearance from shared walls. Houses with no ducts can go ductless instead, and the old equipment leaves with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Greenhills',
-        body: 'Financing lets a new air conditioner go in now and be paid for over time. Approval comes with an instant credit decision, and an early payoff costs nothing. The flat-rate quote is settled before anyone climbs into the crawl space, so a townhome that lost cooling in a heat wave doesn’t sit hot while the money is found. Owners in Greenhills who rent out a townhome qualify too.',
+        body: 'Financing lets a new air conditioner go in now and be paid for over time, with an instant credit decision on approval and nothing extra for paying it off early. Because the flat-rate quote is settled before anyone climbs into the crawl space, a townhome that lost cooling in a heat wave doesn’t sit hot while the money is found. Owners in Greenhills who rent out a townhome qualify too.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Choose Us for AC Installation',

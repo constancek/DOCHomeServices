@@ -35,7 +35,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Northbrook',
-        body: 'LED is now standard in nearly every new fixture, so the light stays steady, the electric meter turns slower, the canopy stays cool and bulb changes become rare. Over the dining table, a chandelier should light the place settings, not blind whoever sits opposite. In the kitchen, pair a ceiling light with something over the counters. A family room reads better with overhead light plus lamps, and a long hall wants two fixtures instead of one.',
+        body: 'LED is now standard in nearly every new fixture, so the light stays steady, the electric meter turns slower, the canopy stays cool and bulb changes become rare. With the bulb settled, the real choice is where the light lands in each room. Over the dining table, a chandelier should light the place settings, not blind whoever sits opposite. In the kitchen, pair a ceiling light with something over the counters so you aren’t chopping in your own shadow. A family room reads better with overhead light plus lamps, and a long hall wants two fixtures instead of one.',
       },
     ],
     whyTitle: 'Why Split-Level and Ranch Owners in Northbrook Choose Us for Light Fixtures',

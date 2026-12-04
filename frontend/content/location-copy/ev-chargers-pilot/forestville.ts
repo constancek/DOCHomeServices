@@ -31,11 +31,11 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Forestville',
-        body: 'Some drivers never need more than the cord that came with the car, provided their driving is light and the car parks by a sound receptacle, and you’ll hear that before any quote. Level 1 sips power at 120 volts. Commuters and two-EV households usually go Level 2, on a 240-volt circuit kept for the car. Learn whether that receptacle also powers other rooms, and keep the cord clear of extension cords and anything loose or warm. Cars parked on the street, or in a complex lot someone else runs, usually can’t reach a home charger.',
+        body: 'Some drivers never need more than the cord that came with the car, provided their driving is light and the car parks by a sound receptacle, and you’ll hear that before any quote. That cord is Level 1, which sips power at 120 volts. Commuters and two-EV households usually go Level 2, on a 240-volt circuit kept for the car. If you stay on the cord, learn whether that receptacle also powers other rooms, and keep the cord clear of extension cords and anything loose or warm. Cars parked on the street, or in a complex lot someone else runs, usually can’t reach a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Forestville',
-        body: 'Houses built in the 1980s and 1990s often have capacity to spare, but the worksheet decides. Headroom earns the car a circuit of its own. A shortfall earns a load manager quoted beside a larger panel or service, and you choose between them. Because Forestville is unincorporated Anderson Township territory, Inspection Bureau, Inc. (IBI) reviews and inspects its electrical permits. Our office files the paperwork, and our electrician walks the inspector through the job.',
+        body: 'Houses built in the 1980s and 1990s often have capacity to spare, but the worksheet decides. Where it shows headroom, the car gets a circuit of its own. Where it shows a shortfall, we quote a load manager beside a larger panel or service, and you choose between them. Because Forestville is unincorporated Anderson Township territory, Inspection Bureau, Inc. (IBI) reviews and inspects its electrical permits. Our office files the paperwork, and our electrician walks the inspector through the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for EV Charger Installation',

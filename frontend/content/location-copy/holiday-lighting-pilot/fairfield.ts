@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Two things decide holiday lighting in Fairfield, how far the roofline stretches and whether the outlets can keep up. Most houses in this Butler County city went up between the 1960s and the 1990s, and Census figures put the median at 1978, so ranches and split-levels with a garage, a driveway and a strip of shrubs are the usual canvas. More than a third of households rent. We meet owners and landlords at the house, test the outdoor outlets and agree on a design price ahead of any climbing.',
+    'Two things decide holiday lighting in Fairfield: how far the roofline stretches and whether the outlets can keep up. Most houses in this Butler County city went up between the 1960s and the 1990s, and Census figures put the median at 1978, so ranches and split-levels with a garage, a driveway and a strip of shrubs are the usual canvas. More than a third of households rent, so we meet owners and landlords alike at the house, test the outdoor outlets and agree on a design price ahead of any climbing.',
   commonIntro:
     'Wide ranch fronts and stepped split-level roofs keep our holiday crews busy across Fairfield. Owners and landlords usually bring up one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Fairfield',
-        body: 'Every ladder move belongs to our crew, so nobody from your house is balancing on a frozen driveway with a string of lights. A visit comes first, where we look the house over and quote the plan, then you approve the design and we hang it. Fasteners are chosen to stay put through gusts and winter storms. Most homes in Fairfield take a single day. NOAA counts about 100 nights a year at or below freezing in this region, and frost on a gutter makes roof work treacherous, so autumn dates are the safest. Our calendar starts filling in November.',
+        body: 'Every ladder move belongs to our crew, so nobody from your house is balancing on a frozen driveway with a string of lights. A visit comes first, where we look the house over and quote the plan, then you approve the design and we hang it. Fasteners are chosen to stay put through gusts and winter storms. Most homes in Fairfield take a single day. NOAA counts about 100 nights a year at or below freezing in this region, and frost on a gutter makes roof work treacherous, so autumn dates are the safest, and with our calendar filling from November, booking early is how you get one.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Fairfield',
-        body: 'A long display draws more than one garage outlet should carry, so we divide it among circuits and nothing kicks off. Outdoor runs are GFCI protected and joined with weather-rated connectors. When a section goes dark, try the GFCI reset and the breaker first. Anything that fails before New Year gets fixed on a return trip, and your takedown date is written down the day you book.',
+        body: 'A long display draws more than one garage outlet should carry, so we divide it among circuits and nothing kicks off. Outdoor runs are GFCI protected and joined with weather-rated connectors. If a section goes dark anyway, try the GFCI reset and the breaker first, and anything that still fails before New Year gets fixed on a return trip. Your takedown date is written down the day you book, so the display comes down when you planned.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfield Choose Us for Holiday Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder, outdoor lighting work splits between houses on sloped lots and condo or apartment buildings, where shared grounds are the association’s or owner’s call. Census figures put the median home at 1992, and more units sit in larger buildings than in single houses. For the houses, the usual job is lighting steps and a driveway that climb from the street, plus a deck on the downhill side. Builder fixtures tend to cover the doors and nothing more. We check the slope and circuit, then price it before digging.',
+    'In Wilder, outdoor lighting work splits between houses on sloped lots and condo or apartment buildings, where shared grounds are the association’s or owner’s call. Census figures put the median home at 1992, and more units sit in larger buildings than in single houses. For the houses, the usual job is lighting steps and a driveway that climb from the street, plus a deck on the downhill side, because builder fixtures tend to cover the doors and nothing more. We check the slope and circuit, then price it before digging.',
   commonIntro:
     'Most houses here date from the late 1980s and 1990s, on hilly ground near the Licking River, and these signs come up most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Wilder',
-        body: 'We sort the job into fixtures on the building and lighting in the yard. Entry lights, a fixture over the garage and motion lights at the back are line-voltage, wired like the circuits inside. Step lights set into a stair or retaining wall, path lights along a sloped walk and uplights on trees run low-voltage from a 12-volt transformer. On a hillside, step lights matter most, because a missed riser is where people fall. Every outdoor fixture is LED and wet-location rated. If an existing light quits, swap the bulb, flip the switch, reset the GFCI outlet and check the breaker first.',
+        body: 'We sort the job into fixtures on the building and lighting in the yard. Entry lights, a fixture over the garage and motion lights at the back are line-voltage, wired like the circuits inside. Step lights set into a stair or retaining wall, path lights along a sloped walk and uplights on trees run low-voltage from a 12-volt transformer. On a hillside, step lights matter most, because a missed riser is where people fall. Every outdoor fixture is LED and wet-location rated. When an existing light quits, swap the bulb, flip the switch, reset the GFCI outlet and check the breaker before assuming the fixture has failed.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Wilder',
-        body: 'A sloped lot changes the layout. Light has to follow the grade, so we place step and path lights where each change in level shows from both the bottom and the top, and keep beams low so they stay out of windows downhill. A deck gets under-rail or post lights for evenings outside, and the front of the house gets a soft wash for curb appeal. Light at the entry points and dark corners improves visibility and helps deter unwanted activity. We walk it with you, then test and aim after dusk. Most projects are done within one day.',
+        body: 'A sloped lot changes the layout. Light has to follow the grade, so we place step and path lights where each change in level shows from both the bottom and the top, and keep beams low so they stay out of windows downhill. Beyond the slope itself, a deck gets under-rail or post lights for evenings outside, and the front of the house gets a soft wash for curb appeal. We also put light at the entry points and dark corners, which improves visibility and helps deter unwanted activity. We walk it with you, then test and aim after dusk, and most projects are done within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Wilder',
@@ -44,7 +44,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is outdoor lighting installation priced in Wilder?',
-        a: 'Hillside jobs get priced by fixture count and style, household current versus the garden loop, the distance up or down the grade from your panel, how much trench the slope demands and whether a fresh circuit is involved. One flat figure arrives before anybody digs, and qualifying homeowners can finance it.',
+        a: 'Hillside jobs get priced by fixture count and style, household current versus the garden loop, and the distance up or down the grade from your panel, since the slope decides how much trench the run demands. Whether a fresh circuit is involved counts too. One flat figure arrives before anybody digs, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does outdoor lighting installation take in Wilder?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'In this small Kenton County city beside Devou Park, a repipe usually means pulling galvanized steel out of a house built somewhere between the 1920s and the 1950s. Census figures show about one in five homes went up in 2000 or later, and those seldom call for one. Roughly two in three homes are lived in by their owners. Old steel in the earlier houses rusts inward until the upstairs bath runs weak. We inspect each run, then you approve a written estimate.',
+    'In this small Kenton County city beside Devou Park, a repipe usually means pulling galvanized steel out of a house built somewhere between the 1920s and the 1950s, where the old steel rusts inward until the upstairs bath runs weak. Census figures show about one in five homes went up in 2000 or later, and those seldom call for one. Roughly two in three homes are lived in by their owners, who make the decision themselves, so we inspect each run first and you approve a written estimate before any pipe comes out.',
   commonIntro:
     'In Park Hills, owners most often call us after spotting one of these.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Park Hills',
-        body: 'In Park Hills, families stay in the house through the work. We finish a room, restore its water and move on, so outages are short and announced. The whole job runs a few days to a week depending on home size. In the apartment buildings, we set the schedule with the owner so tenants hear about shutoffs in advance. We clean as we go.',
+        body: 'In Park Hills, families stay in the house through the work, because we finish a room, restore its water and move on, so outages stay short and are announced ahead. The whole job runs a few days to a week depending on home size. In the apartment buildings, we set the schedule with the owner so tenants hear about shutoffs in advance, and in every case we clean as we go.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Repiping',

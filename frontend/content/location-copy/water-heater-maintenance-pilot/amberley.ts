@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley is nearly all owner-occupied houses: 99.4% single-family and 98.1% owned, per Census figures, with a median of 1959. Most went up between 1940 and 1979, and gas heats the large majority. For our visit that means a gas tank in a basement or utility room, often near finished living space where a slow drip ruins carpet and drywall. So we pay close attention to the relief valve pipe. The fee is set before we start, and if the tank isn’t worth it, we say so.',
+    'Amberley is nearly all owner-occupied houses: 99.4% single-family and 98.1% owned, per Census figures, with a median of 1959. Most went up between 1940 and 1979, and gas heats the large majority. For our visit that means a gas tank in a basement or utility room, often near finished living space where a slow drip ruins carpet and drywall, which is why we pay close attention to the relief valve pipe. The fee is set before we start, and if the tank isn’t worth it, we say so.',
   commonIntro:
     'Most heaters we service in Amberley are in single-family houses from the middle of the last century. Owners usually call when:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'It earns its keep on a working tank that’s never been drained, above all one sitting beside carpet and drywall, where a failure means calling a restoration crew as well as us. It also makes sense after buying a house here without records, or when crackling starts. It doesn’t make sense once the tank leaks through its body; that’s a replacement, and flushing won’t slow it. Rusty hot water or a heater close to the end gets a straight answer: put the money toward the new one. If you’re handy, bleed a pail from the spigot between visits. Yearly is the usual advice.',
+        body: 'It earns its keep on a working tank that’s never been drained, above all one sitting beside carpet and drywall, where a failure means calling a restoration crew as well as us. It also makes sense after buying a house here without records, or when crackling starts. It doesn’t make sense once the tank leaks through its body; that’s a replacement, and flushing won’t slow it. Rusty hot water or a heater close to the end gets a straight answer: put the money toward the new one. If you’re handy, bleed a pail from the spigot between visits, with a yearly service being the usual advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Amberley',
-        body: 'Tank heaters get the flush and anode check. Tankless units get descaled: we circulate cleaning solution through the heat exchanger and clean the inlet filter. Gas service is common in Amberley, so burner and venting checks happen on almost every visit, while electric heaters get their elements and thermostats tested. Tankless can be worth a conversation at replacement time, and we’ll leave it at that.',
+        body: 'Tank heaters get the flush and anode check, while tankless units get descaled: we circulate cleaning solution through the heat exchanger and clean the inlet filter. The fuel adds its own checks. Gas service is common in Amberley, so burner and venting checks happen on almost every visit, while electric heaters get their elements and thermostats tested. When replacement time comes, tankless can be worth a conversation, and we’ll leave it at that.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Book Water Heater Maintenance With Us',
@@ -48,11 +48,11 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'How often should a water heater be serviced in Amberley?',
-        a: 'Once a year suits most homes. Dissolved minerals come out of the water and gather on the tank floor, and the burner works through that layer to heat it. If you hear popping or rumbling, or the hot water gives out sooner, book a look before the year ends.',
+        a: 'Once a year suits most homes, because dissolved minerals come out of the water and gather on the tank floor, and the burner has to work through that layer to heat it. If you hear popping or rumbling, or the hot water gives out sooner, that layer is building up, so book a look before the year ends.',
       },
       {
         q: 'Is it safe to flush my water heater myself?',
-        a: 'Bleeding a few gallons from the spigot is fine for a handy homeowner. Leave to us an old spigot that may not reseal after it’s opened, work around the gas burner, and the relief valve test, because a valve that sticks can start dripping and needs replacing.',
+        a: 'Bleeding a few gallons from the spigot is fine for a handy homeowner. The riskier parts are better left to us: an old spigot that may not reseal after it’s opened, any work around the gas burner, and the relief valve test, because a valve that sticks can start dripping and needs replacing.',
       },
     ],
   },

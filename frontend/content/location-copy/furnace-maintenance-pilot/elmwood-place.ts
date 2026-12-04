@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Elmwood Place is old and mostly rented: Census figures date 62.3% of homes to before 1940, and close to two in three are tenant-occupied. The usual job is a pre-war basement where the current furnace is the second or third one to sit there, still exhausting through brick laid for the first, with the owner on the phone. So flue draft and the heat exchanger lead our checklist. Gas heats most of these homes. You’ll have the price before any work, and an all-clear when that’s the truth.',
+    'Elmwood Place is old and mostly rented: Census figures date 62.3% of homes to before 1940, and close to two in three are tenant-occupied. The usual job is a pre-war basement where the current furnace is the second or third one to sit there, still exhausting through brick laid for the first, with the owner on the phone. Gas heats most of these homes, and gas exhaust running up an old chimney is why flue draft and the heat exchanger lead our checklist. You’ll have the price before any work, and an all-clear when that’s the truth.',
   commonIntro:
     'With old houses and lots of rentals, these are what bring owners to call us in Elmwood Place:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'Do older houses in Elmwood Place need a different furnace check?',
-      a: 'Same checklist, more time on the venting. A house from before 1940 has usually swapped furnaces a few times while keeping its chimney, so we check that the flue drafts properly and that the connector pipe is sound. Basements can be cramped, too. Anything needing work is priced before we start.',
+      a: 'Same checklist, more time on the venting. A house from before 1940 has usually swapped furnaces a few times while keeping its chimney, so we check that the flue drafts properly and that the connector pipe is sound. Cramped basements can slow the visit a little, but they don’t change what gets checked. Anything needing work is priced before we start.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Elmwood Place, the clearest win is a landlord’s row of furnaces with no records, all looked at during one fall trip. A house you just closed on qualifies too, as does a burnt-dust smell still hanging around after several days of heat or a rattle, squeal or shortened cycle that’s new this fall. Skip it for a furnace tuned last fall that runs as it should. One that has quit heating is a Furnace Repair job. Once we’ve found a cracked heat exchanger, save the money for a new furnace. Homes on heat pumps or boilers have their own services.',
+        body: 'In Elmwood Place, the clearest win is a landlord’s row of furnaces with no records, all looked at during one fall trip. A house you just closed on qualifies too, since nobody can tell you how its furnace was kept, as does a burnt-dust smell still hanging around after several days of heat or a rattle, squeal or shortened cycle that’s new this fall. Skip it for a furnace tuned last fall that runs as it should. Maintenance also isn’t the answer to every problem: one that has quit heating is a Furnace Repair job, and once we’ve found a cracked heat exchanger, save the money for a new furnace. Homes on heat pumps or boilers have their own services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Elmwood Place',
-        body: 'Gas heats most homes in Elmwood Place, so the gas checklist is the usual one: burners, igniter, flame sensor, the gas fitting at the furnace, heat exchanger and vent. A third of homes use electric heat, which can mean a furnace, heat pump or baseboard. An electric furnace has its elements and sequencers metered and its wiring and airflow checked. Blower and filter get attention on both.',
+        body: 'Gas heats most homes in Elmwood Place, so the gas checklist is the usual one: burners, igniter, flame sensor, the gas fitting at the furnace, heat exchanger and vent. A third of homes use electric heat, which can mean a furnace, heat pump or baseboard, and where it is an electric furnace, its elements and sequencers are metered and its wiring and airflow checked. Whichever fuel the furnace uses, the blower and filter get attention too.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Book Furnace Maintenance With Us',

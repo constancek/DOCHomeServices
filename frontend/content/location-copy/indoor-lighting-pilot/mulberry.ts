@@ -31,7 +31,7 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mulberry',
-        body: 'Open floor plans in newer townhouses and condos blend kitchen, dining and living space, so we light that whole area as one design. Recessed fixtures lay down an even base across it. Over the island and counters, focused light keeps prep work clear of shadow. Accent lighting draws the eye to a fireplace, art or open shelving. Bedrooms and baths receive fittings chosen for their look, and any basement or garage gets light spread right out to its walls. Whenever a light quits, swap in a fresh bulb, retry its switch and check the panel for a tripped breaker.',
+        body: 'Open floor plans in newer townhouses and condos blend kitchen, dining and living space, so we light that whole area as one design. Recessed fixtures lay down an even base across it, focused light over the island and counters keeps prep work clear of shadow, and accent lighting draws the eye to a fireplace, art or open shelving. The rest of the house goes room by room: bedrooms and baths receive fittings chosen for their look, and any basement or garage gets light spread right out to its walls. Once it’s all in, a light that quits usually has a simple cause, so swap in a fresh bulb, retry its switch and check the panel for a tripped breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mulberry',

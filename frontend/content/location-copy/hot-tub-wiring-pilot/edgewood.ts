@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Nearly every home in Edgewood is a detached house, and most belong to the families inside. Census figures place the typical build at 1976. Those 1960s and 70s houses have had decades to fill their panels with add-ons, so our first check is for an empty slot and leftover capacity. Many 1980s and 90s builds pass that easily, and the bigger question becomes how deep in the yard you want the tub. We quote after matching the panel to the spa’s spec sheet.',
+    'Nearly every home in Edgewood is a detached house, most belong to the families inside, and Census figures place the typical build at 1976. Those 1960s and 70s houses have had decades to fill their panels with add-ons, so our first check is for an empty slot and leftover capacity. Many 1980s and 90s builds pass that easily, and the bigger question becomes how deep in the yard you want the tub, since every extra foot from the panel is more wire to run. Whatever the house, we quote after matching the panel to the spa’s spec sheet.',
   commonIntro:
     'Off Dudley Road and around the St. Elizabeth campus, spa calls tend to start with one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const edgewood: LocationServiceCopy = {
     },
     {
       q: 'Will a hot tub overload a 1970s panel in Edgewood?',
-      a: 'Not if we size things first. Decades of finished basements and added appliances can eat into a panel’s headroom. We total the existing load, add the spa from its manufacturer data, and where the math fails, quote the panel upgrade on the same sheet as the spa circuit.',
+      a: 'Not if we size things first. Decades of finished basements and added appliances can eat into a panel’s headroom, so we never assume the room is there. We total the existing load, add the spa from its manufacturer data, and where the math fails, quote the panel upgrade on the same sheet as the spa circuit.',
     },
     {
       q: 'Does spa wiring need a permit in Edgewood?',
@@ -39,7 +39,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Edgewood',
-        body: 'In Edgewood, tubs mostly land on a deck or patio in a roomy backyard, now and then a long way out. Weatherproof fittings and buried conduit handle rain, frost and summer downpours. The shutoff gets mounted where a bather can spot it but can’t touch it from the water, and the frame, rails and nearby metal are bonded together. An inspector checks the whole install.',
+        body: 'In Edgewood, tubs mostly land on a deck or patio in a roomy backyard, now and then a long way out from the house. Over that distance, weatherproof fittings and buried conduit handle rain, frost and summer downpours. The shutoff gets mounted where a bather can spot it but can’t touch it from the water, and the frame, rails and nearby metal are bonded together. When we’re done, an inspector checks the whole install.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Hot Tub Wiring',
@@ -48,7 +48,7 @@ export const edgewood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of hot tub wiring in Edgewood?',
-        a: 'Three things drive most of it. How much room and capacity your panel has, how far the tub sits from it, and whether the panel needs replacing all roll into one flat price that you approve before work. Homeowners who qualify can spread the cost with financing.',
+        a: 'Three things drive most of it: how much room and capacity your panel has, how far the tub sits from it, and whether the panel needs replacing to carry the new load. All three roll into one flat price that you approve before work starts, and homeowners who qualify can spread that cost with financing.',
       },
       {
         q: 'Can a hot tub in Edgewood be wired in one day?',

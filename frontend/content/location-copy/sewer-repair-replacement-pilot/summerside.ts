@@ -33,11 +33,11 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Summerside',
-        body: 'A single dip or broken coupling usually gets mended where it sits. When an older clay or iron lateral is failing in several places, a new one is the better spend. Where the footage shows the pipe is a candidate, we install new line trenchless or reline the old, sparing the lawn and drive. A caved-in stretch may still need a pit, though only there. You get the figure in writing before excavation, if code requires a permit we obtain it, and the camera runs the pipe once more when we wrap up.',
+        body: 'A single dip or broken coupling usually gets mended where it sits, since the rest of the line is still doing its job. When an older clay or iron lateral is failing in several places, though, patching spot after spot only moves the next failure down the line, and a new one is the better spend. Where the camera footage shows the pipe is a candidate, we install new line trenchless or reline the old, sparing the lawn and drive. A caved-in stretch may still need a pit, though only at that spot. You get the figure in writing before excavation, we obtain a permit if code requires one, and the camera runs the pipe once more when we wrap up so you can see the finished line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Summerside',
-        body: 'Houses from the Sixties and Seventies are due a camera look every couple of years. Buyers here should have the lateral filmed before closing, and a backup that keeps returning justifies it at any age. Since clay tends to wear out at 50 to 60 years and iron at 50 to 75 years, the oldest pipe here is getting close. Cleanouts keep fat and soap from building up.',
+        body: 'Houses from the Sixties and Seventies are due a camera look every couple of years, because clay tends to wear out at 50 to 60 years and iron at 50 to 75 years, so the oldest pipe here is getting close. Buyers here should have the lateral filmed before closing, and a backup that keeps returning justifies it at any age. In between, cleanouts keep fat and soap from building up.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Summerside Choose Us for Sewer Repair',

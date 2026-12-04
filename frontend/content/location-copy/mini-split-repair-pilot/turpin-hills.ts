@@ -4,7 +4,7 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'Owner-occupied single-family houses make up almost all of Turpin Hills, and Census figures put the median build year at 1977, with most homes from the 1960s through the 1990s. Ductless heads arrived later, usually for a walkout lower level, a three-season room turned year-round, or a bonus room above the garage the central system couldn’t keep pace with. Many of those heads have run long enough to need a part or two. We diagnose first and agree the price before any repair begins.',
   emergencyParagraph:
-    'Once its head stops, a converted sunroom in Turpin Hills can get much hotter than the 86F July normal high the National Weather Service lists. Elderly relatives, small children and anyone unwell suffer most. A breaker that won’t stay on is a reason to leave the system off. We get to most calls the same day, weekends included.',
+    'Once its head stops, a converted sunroom in Turpin Hills can get much hotter than the 86F July normal high the National Weather Service lists, and elderly relatives, small children and anyone unwell suffer most in that heat. If the breaker won’t stay on, leave the system off rather than resetting it again and again, and call us, since we get to most calls the same day, weekends included.',
   commonIntro:
     'In Turpin Hills, ductless repairs are mostly on systems added to 1970s and 1980s houses. Four of them make up the bulk of the work.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Begin at the remote. Batteries go flat, and a remote bumped onto fan only moves air, so replace them and set cool, heat or dry. Then confirm the breaker is on and the disconnect switch beside the condenser hasn’t been pulled. The head’s filters sit behind its hinged cover, and a rinse plus a full dry brings airflow back. Rake away leaves gathered around the condenser. In Turpin Hills, the calls that need us involve a head that drips, an outdoor fan that won’t spin, or a grinding noise. We read the fault code, price the fix and test each head.',
+        body: 'Begin at the remote. Batteries go flat, and a remote bumped onto fan only moves air, so replace them and set cool, heat or dry. Then confirm the breaker is on and the disconnect switch beside the condenser hasn’t been pulled. If airflow is weak, the head’s filters sit behind its hinged cover, and a rinse plus a full dry brings it back. Outside, rake away leaves gathered around the condenser. In Turpin Hills, the calls that need us involve a head that drips, an outdoor fan that won’t spin, or a grinding noise, and for those we read the fault code, price the fix and test each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Turpin Hills',

@@ -27,15 +27,15 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Landen',
-        body: 'Since most heaters here are electric, the visit leans on the parts that do the heating. Sediment sinks to the floor of the tank and buries the lower element first, so we drain it out, then test both elements and both thermostats, which set how quickly hot water comes back. The anode, a rod that corrodes so the steel doesn’t, comes out for inspection and gets a quote if it’s finished. We lift the T&P lever and check its line. Closet units also get the pan, shutoff and supply hoses examined. Nothing gets fixed without your go-ahead.',
+        body: 'Since most heaters here are electric, the visit leans on the parts that do the heating. Sediment sinks to the floor of the tank and buries the lower element first, so we drain it out, then test both elements and both thermostats, which set how quickly hot water comes back. The anode, a rod that corrodes so the steel doesn’t, comes out for inspection and gets a quote if it’s finished. We also lift the T&P lever and check its line, and closet units get the pan, shutoff and supply hoses examined as well. Nothing gets fixed without your go-ahead.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth booking: a heater that works and has never been drained, a house bought without records, a tank that has started crackling, or several rental units you’d like done on one trip. Not worth booking: a heater leaking through its shell, which means replacing it, since draining can’t seal a hole. Same with rust-tinged hot water or a unit plainly worn out; we’d suggest keeping that money toward a new one. Between visits, a handy owner can run some water off the bottom valve to clear loose grit.',
+        body: 'A service is worth booking for a heater that works and has never been drained, a house bought without records, a tank that has started crackling, or several rental units you’d like done on one trip. It isn’t worth booking for a heater leaking through its shell, which means replacing it, since draining can’t seal a hole. The same goes for rust-tinged hot water or a unit plainly worn out, and in those cases we’d suggest keeping that money toward a new one. Between visits, a handy owner can run some water off the bottom valve to clear loose grit.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Landen',
-        body: 'Electric tanks in Landen get drained, have their anode checked and their elements and thermostats tested. The handful of gas units also get burner, pilot and vent checks. Tankless models are descaled by circulating a cleaning fluid through the heat exchanger, then the intake screen gets rinsed. Tankless might come up when a tank is replaced; at a maintenance visit, we leave it alone.',
+        body: 'Electric tanks in Landen get drained, have their anode checked and their elements and thermostats tested, and the handful of gas units also get burner, pilot and vent checks. Tankless models are descaled by circulating a cleaning fluid through the heat exchanger, then the intake screen gets rinsed. Switching to tankless is a conversation for the day a tank is replaced, so at a maintenance visit, we leave it alone.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const landen: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will a water heater service cost in Landen?',
-        a: 'A single flat figure, given up front. It moves with tank or tankless, electric or gas, and access: a closet heater behind bifold doors takes more doing than one standing free in a garage. No overtime, and no add-ons unless you say yes.',
+        a: 'A single flat figure, given up front. It moves with tank or tankless, electric or gas, and access: a closet heater behind bifold doors takes more doing than one standing free in a garage. Once you approve it, that figure holds, with no overtime and no add-ons unless you say yes.',
       },
       {
         q: 'Is once a year enough for water heater maintenance?',

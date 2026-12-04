@@ -8,7 +8,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I manage rentals in North College Hill. Why book an electrical inspection?',
-      a: 'Because ORC 5321.04 holds Ohio landlords to keeping the electrical fixtures they supply in good and safe working order, and a report shows where each unit stands before a new lease starts. Have tenants send problems to you in writing. We inspect wiring, not leases.',
+      a: 'Because ORC 5321.04 holds Ohio landlords to keeping the electrical fixtures they supply in good and safe working order, and a report shows where each unit stands before a new lease starts. Between inspections, have tenants send problems to you in writing so there’s a record of each one. We inspect wiring, not leases.',
     },
     {
       q: 'Does North College Hill issue its own permits?',
@@ -31,12 +31,12 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in North College Hill?',
-        body: 'Results settle it, not the year the house went up. A loose splice, a breaker on its way out or a kitchen counter without GFCI protection is a repair. An old fuse box, or a postwar panel that can’t handle central air on top of everything else, is a panel replacement. If cloth or knob-and-tube wiring fills most of a prewar house, we put a rewire price beside the spot repairs. Our findings are yours, and any licensed electrician can quote from them. We pull permits and line up the inspection when the work needs one.',
+        body: 'Results settle it, not the year the house went up. A loose splice, a breaker on its way out or a kitchen counter without GFCI protection is a repair. An old fuse box, or a postwar panel that can’t handle central air on top of everything else, calls for a panel replacement. If cloth or knob-and-tube wiring fills most of a prewar house, we put a rewire price beside the spot repairs so you can weigh them. Our findings are yours either way, and any licensed electrician can quote from them. When the work needs a permit, we pull it and line up the inspection.',
       },
     ],
     whyTitle: 'Why North College Hill Owners and Landlords Call Us',
     whyParagraph:
-      'In North College Hill we work for owner-occupants, landlords and building managers. Our technicians are licensed, insured, background-checked and drug-tested, and every inspection and repair comes with a flat-rate price you approve first.',
+      'In North College Hill we work for owner-occupants, landlords and building managers, and all of them get the same technicians: licensed, insured, background-checked and drug-tested. Every inspection and repair those technicians do comes with a flat-rate price you approve first.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in North College Hill?',
@@ -44,7 +44,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'What does an inspection look at?',
-        a: 'Every panel and its breakers or fuses, grounding and bonding, receptacles and switches in each room, GFCI and AFCI coverage, exposed cable in basement and attic, and power to smoke alarms. In North College Hill apartment buildings we go unit by unit and through the common areas.',
+        a: 'It covers every panel and its breakers or fuses, grounding and bonding, receptacles and switches in each room, GFCI and AFCI coverage, exposed cable in basement and attic, and power to smoke alarms. In apartment buildings in North College Hill we go unit by unit and then through the common areas.',
       },
       {
         q: 'Must I hire you for the repairs?',

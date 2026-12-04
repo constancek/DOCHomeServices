@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtonsville: LocationServiceCopy = {
   localParagraph:
-    'Getting proper light onto the kitchen counters, where one fixture in the middle of the ceiling used to do all the work, is a typical lighting job in Newtonsville. The box, the ground and whether the new spot is already wired decide how it goes. Census figures put most houses around Newtonsville, in Wayne Township, in the 1970s and early 1980s, and nearly all of them are detached and owner-occupied. We check the box and wiring, then set the price.',
+    'Getting proper light onto the kitchen counters, where one fixture in the middle of the ceiling used to do all the work, is a typical lighting job in Newtonsville. Census figures put most houses around Newtonsville, in Wayne Township, in the 1970s and early 1980s, and nearly all of them are detached and owner-occupied. How each job goes depends on the box, the ground and whether the new spot is already wired, so we check the box and wiring first and set the price once we know.',
   commonIntro:
     'Out here the houses are mostly 1970s ranches and two-stories on their own lots, and these are the lights people ask us for most.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Newtonsville',
-        body: 'Modern fixtures mostly take LED bulbs, so the light is steady, the electric use drops, the bulbs run cool and they rarely need replacing. In a 1970s kitchen, a brighter overhead fixture plus lights over the counters ends the shadows at the sink. A dining light belongs over the table. A family room gets layered light from a ceiling fixture and lamps, and a hallway needs enough light to see the floor.',
+        body: 'Modern fixtures mostly take LED bulbs, so the light is steady, the electric use drops, the bulbs run cool and they rarely need replacing. That lets us add light where a room has always been short of it. In a 1970s kitchen, a brighter overhead fixture plus lights over the counters ends the shadows at the sink, while in the dining room the light belongs over the table. A family room does best with layered light from a ceiling fixture and lamps, and a hallway needs enough light to see the floor.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Light Fixtures',

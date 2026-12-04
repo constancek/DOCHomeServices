@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Along River Road, the stairwell of an apartment block lit by one weak globe is the lighting call we hear most in Riverside. What the job involves turns on the box, a ground conductor and whether a cable already runs to the spot. The Census median building here is from 1971, a quarter are older than 1940, and roughly six homes in ten are rented. The old houses have plaster and few grounds. Owners get a firm quote once we have opened the box.',
+    'Along River Road, the stairwell of an apartment block lit by one weak globe is the lighting call we hear most in Riverside. The Census median building here is from 1971, a quarter are older than 1940, and roughly six homes in ten are rented, and the old houses among them have plaster and few grounds. Whatever the building, the job turns on the box, a ground conductor and whether a cable already runs to the spot, so owners get a firm quote once we have opened the box.',
   commonIntro:
     'Building owners, landlords and the people living along this stretch of the river usually call about these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'My apartment light quit in Riverside. Who fixes it?',
-      a: 'Screw in a bulb you trust, and if the room stays dark, message the landlord or building office so there is a dated record. Ohio’s ORC 5321.04 (A)(4) leaves fixtures that came with the unit for the owner to keep safe and working, and they send for us. Leases are not our department.',
+      a: 'Screw in a bulb you trust first, and if the room stays dark, message the landlord or building office so there is a dated record of the problem. Ohio’s ORC 5321.04 (A)(4) leaves fixtures that came with the unit for the owner to keep safe and working, so the owner is the one who sends for us. Leases are not our department.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Riverside',
-        body: 'Start with a few checks of your own. Fit a bulb that works elsewhere, try the switch, look at the panel for a tripped breaker, and if there is a dimmer, see that it is meant for LED. When we take down a broken or dated fixture, the box behind it, the jacket on the wires and the presence of a ground all get looked at. Older houses near the river often turn up loose boxes and tired insulation, and those are corrected before anything new is hung. The new fixture is then fastened, connected and switched on to test.',
+        body: 'Start with a few checks of your own. Fit a bulb that works elsewhere, try the switch, look at the panel for a tripped breaker, and if there is a dimmer, see that it is meant for LED. If the fixture is broken or dated, we take it down and look at the box behind it, the jacket on the wires and whether a ground is present. Older houses near the river often turn up loose boxes and tired insulation, and those are corrected before anything new is hung. The new fixture is then fastened, connected and switched on to test.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Riverside',
@@ -35,7 +35,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Riverside',
-        body: 'LED fixtures give bright, even light for less power, stay cool and rarely need a new bulb, which matters most on a stair landing reached by ladder. Several small fixtures spaced down a corridor beat one bright one at the end. A kitchen needs light over the counter, not just the middle of the room, and a living room is easier on the eyes with a softer layer.',
+        body: 'LED fixtures give bright, even light for less power, stay cool and rarely need a new bulb, which matters most on a stair landing reached by ladder. Where they go matters as much as what they are: several small fixtures spaced down a corridor beat one bright one at the end, a kitchen needs light over the counter, not just the middle of the room, and a living room is easier on the eyes with a softer layer.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Riverside Choose Us for Light Fixtures',
@@ -44,7 +44,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How are light fixtures priced for a building or house in Riverside?',
-        a: 'A flat figure, given once the box is open. Fixture weight and style, a box that needs replacing, a missing ground or a new location move the number. Homeowners who qualify can finance the job, and owners often relight several units or a whole stairwell at once.',
+        a: 'A flat figure, given once the box is open, since what’s inside affects the work. Fixture weight and style, a box that needs replacing, a missing ground or a new location all move the number. Owners often relight several units or a whole stairwell at once, and homeowners who qualify can finance the job.',
       },
       {
         q: 'How long will it take to replace the lights in a stairwell?',

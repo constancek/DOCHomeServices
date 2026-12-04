@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median house in Deer Park at 1947, with most built in the 1940s and 1950s and a fair share before that. Many have a mast poking up through the roof, and the conductors inside it are often original and turning brittle. About a quarter of households rent, which puts some of these calls on a landlord’s phone. We follow the service entrance from weatherhead to panel and quote you a flat price before any work.',
   emergencyParagraph:
-    'In Deer Park, get us out right away when a branch knocks the mast crooked, sparks jump from the weatherhead, or half your outlets stop working. A fallen line should be left alone and reported to Duke Energy Ohio, since it can stay live. House-side damage is same day on most calls, weekends included.',
+    'In Deer Park, get us out right away when a branch knocks the mast crooked, sparks jump from the weatherhead, or half your outlets stop working, because each of those means the service entrance has been damaged. A fallen line is another matter, so leave it alone and report it to Duke Energy Ohio, since it can stay live. Damage on the house side is handled same day on most calls, weekends included.',
   commonIntro:
     'Owners of the older houses in Deer Park tend to spot these first:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Deer Park',
-        body: 'Deer Park has plenty of older roof masts, and a storm finds the weak ones. A limb resting on the wires puts its pull on that pipe, since the pole is planted for it. Gusts work at the same fittings slowly. What decides whether it becomes a repair is the roof seal and the wire hook. If either shifts, water reaches the meter, and the utility keeps the power off until it’s corrected. House-side storm damage is something your homeowner’s policy handles, not the utility. Afterward, look up from the front walk. A plumb pipe, a weatherhead flush to the siding and a level meter are what you’re after.',
+        body: 'Deer Park has plenty of older roof masts, and a storm finds the weak ones. A limb resting on the wires puts its pull on that pipe rather than the pole, since the pole is planted for it, and gusts work at the same fittings slowly. What decides whether it becomes a repair is the roof seal and the wire hook, because if either shifts, water reaches the meter, and the utility keeps the power off until it’s corrected. House-side storm damage is something your homeowner’s policy handles, not the utility. After a storm, look up from the front walk: a plumb pipe, a weatherhead flush to the siding and a level meter are what you’re after.',
       },
       {
         title: 'The Utility’s Side and Yours in Deer Park',
-        body: 'The utility’s ownership covers the wire strung from the pole and the meter itself, nothing more. In Deer Park, the homeowner owns the rest of the service entrance, from the weatherhead and riser through the conductors and meter base. Work follows a set order. The utility drops the service, our electricians spend a single day on it, Inspection Bureau, Inc. (IBI) inspects for the city, and the utility brings power back. The permit gets filed the day you book.',
+        body: 'The utility’s ownership covers the wire strung from the pole and the meter itself, nothing more. In Deer Park, the homeowner owns the rest of the service entrance, from the weatherhead and riser through the conductors and meter base, so a mast repair follows a set order. The utility drops the service, our electricians spend a single day on it, Inspection Bureau, Inc. (IBI) inspects for the city, and the utility brings power back. To keep that sequence moving, the permit gets filed the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Mast Repair',

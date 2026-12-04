@@ -27,11 +27,11 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Fort Wright',
-        body: 'We open with the filter and swap it when it’s loaded. Outside, grass and leaves get cleared, the coil gets washed, and a level goes on the pad, since sloped yards here can tip a condenser. Inside, we inspect the evaporator coil, flush its drain and look for standing water in the pan. Pressure gauges follow; a low reading means a leak, quoted separately as a repair. Capacitor, contactor and wiring get metered, blower airflow measured, thermostat confirmed, and one complete cooling cycle run. No part changes without your approval.',
+        body: 'We open with the filter and swap it when it’s loaded. Outside, grass and leaves get cleared, the coil gets washed, and a level goes on the pad, since sloped yards here can tip a condenser. Inside, we inspect the evaporator coil, flush its drain and look for standing water in the pan. Pressure gauges follow, and a low reading means a leak, which is quoted separately as a repair. Last comes the electrical side, with the capacitor, contactor and wiring metered, blower airflow measured, thermostat confirmed, and one complete cooling cycle run. No part changes without your approval.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It’s worth booking when the AC has no service record, after a move, when water appears around the indoor unit or the drain backs up, or when a hum or rattle is new. Split-levels with one floor far warmer than the other deserve a look, and rentals do too. Skip it when the system had proper service within the past year and runs normally. Lost cooling or iced lines call for AC Repair, and where we’ve recommended replacement, AC Installation & Replacement is the better use of that money. Between visits, change filters and keep the pad clear. Annual is enough.',
+        body: 'It’s worth booking when the AC has no service record, after a move, when water appears around the indoor unit or the drain backs up, or when a hum or rattle is new. Split-levels with one floor far warmer than the other deserve a look, and rentals do too. Because annual service is enough, skip it when the system had proper service within the past year and runs normally. Lost cooling or iced lines call for AC Repair instead, and where we’ve recommended replacement, AC Installation & Replacement is the better use of that money. Between visits, change filters and keep the pad clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Fort Wright',
@@ -48,7 +48,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How often should AC maintenance be done?',
-        a: 'Yearly, in spring, before hot weather settles in and while booking is easy. Heat pumps warm the house through winter, so they need a fall visit too. A new noise midsummer is worth a call.',
+        a: 'Yearly, in spring, before hot weather settles in and while booking is easy. Heat pumps also warm the house through winter, so they need a fall visit too. Between visits, a new noise in midsummer is worth a call rather than waiting for the next tune-up.',
       },
       {
         q: 'Which AC upkeep jobs can I do myself?',

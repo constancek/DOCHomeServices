@@ -31,11 +31,11 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Forest Park',
-        body: 'A low roof still means long stretches on a ladder in freezing air, and our crew takes all of it on. Step one is a look around the property and a quote on the plan. After you approve the design, we install it, with every fastener set to hang on through winter storms. A single day covers most homes. Ice on a roof ends safe work up there, and NOAA counts about 100 nights a year at or below freezing in this area, so booking ahead is wise. Our calendar fills from November.',
+        body: 'A low roof still means long stretches on a ladder in freezing air, and our crew takes all of it on. Step one is a look around the property and a quote on the plan, and once you approve the design, we install it, with every fastener set to hang on through winter storms. A single day covers most homes. Timing matters more than people expect, because ice on a roof ends safe work up there and NOAA counts about 100 nights a year at or below freezing in this area. Booking ahead is wise, since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Forest Park',
-        body: 'We add up the display’s draw and divide it among circuits so it never trips a breaker or overloads an outdoor outlet. Every run outside gets GFCI protection and weather-rated connections. If a section quits, try the GFCI reset button first, then the breaker. Our crew returns for repairs during the season, and your takedown has been on the schedule since the day you booked.',
+        body: 'We add up the display’s draw and divide it among circuits so it never trips a breaker or overloads an outdoor outlet, and every run outside gets GFCI protection and weather-rated connections. If a section quits anyway, try the GFCI reset button first, then the breaker. Should that not bring it back, our crew returns for repairs during the season, and your takedown has been on the schedule since the day you booked.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Holiday Lighting',

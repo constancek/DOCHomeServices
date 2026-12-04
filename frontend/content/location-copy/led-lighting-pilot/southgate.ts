@@ -27,15 +27,15 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Southgate',
-        body: 'People in Southgate tend to call after the third dead lamp in a month, or when a living room never quite gets bright. Inside an LED, current moving across a semiconductor chip throws off light with very little heat, which is why it sips electricity and keeps going year after year. Ahead of booking, screw in a new lamp, reset the breaker and check the dimmer is LED-rated. On site we walk through the space, choose fittings and their spots, plan the feeds, mount everything, judge the brightness with you and confirm code.',
+        body: 'People in Southgate tend to call after the third dead lamp in a month, or when a living room never quite gets bright. Inside an LED, current moving across a semiconductor chip throws off light with very little heat, which is why it sips electricity and keeps going year after year. A dark fixture isn’t always a failed lamp, though, so ahead of booking, screw in a new lamp, reset the breaker and check the dimmer is LED-rated. If the room still needs work, on site we walk through the space, choose fittings and their spots, plan the feeds, mount everything, judge the brightness with you and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Southgate',
-        body: 'A buzzing wall control is the classic LED complaint we hear in Southgate. Dimmers from the filament years were built to handle heavy bulbs, so a few diode lamps leave them stuttering, and an LED-rated swap clears it up quickly. Houses from before 1940 can also need old cable, worn switches or tired fittings modernised to current code. Running a strip feed under cabinets, cutting in ceiling cans and giving a room its own circuit make up the larger jobs. Where a permit applies, we pull it, and the wiring price is yours to agree before we begin.',
+        body: 'A buzzing wall control is the classic LED complaint we hear in Southgate. Dimmers from the filament years were built to handle heavy bulbs, so a few diode lamps leave them stuttering, and an LED-rated swap clears it up quickly. Houses from before 1940 can also need old cable, worn switches or tired fittings modernized to current code. Running a strip feed under cabinets, cutting in ceiling cans and giving a room its own circuit make up the larger jobs. Where a permit applies, we pull it, and the wiring price is yours to agree before we begin.',
       },
       {
         title: 'LED Color Temperature by Room in Southgate',
-        body: 'Living rooms and bedrooms in older houses in Southgate feel best near 2700K, a cosy tone for the evening. Bathrooms and galley kitchens want a notch cooler, and a high-CRI kitchen lamp keeps carrots orange instead of dull. A detached garage can take crisp white that would jar on a sofa. Dimmers earn their place in bedrooms and lounges, provided they carry an LED rating.',
+        body: 'Living rooms and bedrooms in older houses in Southgate feel best near 2700K, a cozy tone for the evening. Bathrooms and galley kitchens want a notch cooler for the work done there, and a high-CRI kitchen lamp keeps carrots orange instead of dull. At the far end of the scale, a detached garage can take crisp white that would jar on a sofa. Dimmers earn their place in bedrooms and lounges, provided they carry an LED rating to match the lamps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const southgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of LED lighting in Southgate?',
-        a: 'The diode fittings are cheap now, so labour and wiring make up the bill, whether that’s ceiling cans, a cabinet strip feed, a fresh circuit or swapping an old dimmer. The flat rate we quote first depends on the number of lights, how awkward the install is and the lighting type. Qualifying homeowners can use financing.',
+        a: 'The diode fittings are cheap now, so labor and wiring make up the bill, whether that’s ceiling cans, a cabinet strip feed, a fresh circuit or swapping an old dimmer. The flat rate we quote first depends on the number of lights, how awkward the install is and the lighting type, and qualifying homeowners can use financing to cover it.',
       },
       {
         q: 'Why do my LED lamps hum on the dimmer in my home in Southgate?',
@@ -52,7 +52,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'Which LED colour suits a condo with open rooms?',
-        a: 'Treat it like a house. Lounges and bedrooms suit warm light near 2700K, and the kitchen corner a touch cooler with a high-CRI lamp. In a compact condo in Southgate, keeping one tone through connected rooms stops the place looking patchwork.',
+        a: 'Treat it like a house. Living rooms and bedrooms suit warm light near 2700K, and the kitchen corner a touch cooler with a high-CRI lamp so food and counters show their true color. In a compact condo in Southgate, though, the rooms run into each other, so keeping one tone through the connected spaces stops the place looking patchwork.',
       },
     ],
   },

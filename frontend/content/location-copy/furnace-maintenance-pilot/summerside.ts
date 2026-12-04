@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Summerside were built from the 1960s to the 1990s, and by Census figures about a third sit in buildings of five or more units. That gives us two kinds of tune-up: a basement or garage furnace in a house that has likely already replaced its first one, and a closet furnace in a condo or apartment, which the owner or landlord books. Gas heats 59.1% of homes, so burners and venting are part of most visits. We price first and tell you if your furnace needs nothing.',
+    'Most homes in Summerside were built from the 1960s to the 1990s, and by Census figures about a third sit in buildings of five or more units. That gives us two kinds of tune-up: a basement or garage furnace in a house that has likely already replaced its first one, and a closet furnace in a condo or apartment, which the owner or landlord books. Gas heats 59.1% of homes, so burners and venting are part of most visits. With either kind, we price the tune-up first and tell you if your furnace needs nothing.',
   commonIntro:
     'Across the houses, condos and apartment buildings of Summerside, a fall booking usually starts with one of these:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Summerside, the visit pays off on a furnace whose cabinet holds no service history, in a house or condo you closed on lately, and for a landlord who wants a row of rental units handled in a single trip. Book it as well once burnt dust lingers beyond opening week, once a rattle or squeal turns up, or once the furnace starts short cycling. Pass if it got serviced within the past year and runs normally. Won’t heat at all: book Furnace Repair. If we’ve found its heat exchanger cracked, save toward a new furnace. Heat pump or boiler homes have separate services. Once a year is plenty.',
+        body: 'In Summerside, the visit pays off on a furnace whose cabinet holds no service history, in a house or condo you closed on lately, and for a landlord who wants a row of rental units handled in a single trip. Book it as well once burnt dust lingers beyond opening week, once a rattle or squeal turns up, or once the furnace starts short cycling. Pass if it got serviced within the past year and runs normally, since once a year is plenty. A furnace that won’t heat at all needs Furnace Repair instead, and if we’ve found its heat exchanger cracked, save toward a new furnace. Heat pump or boiler homes have separate services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Summerside',
@@ -40,11 +40,11 @@ export const summerside: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Summerside Book Furnace Maintenance With Us',
     whyParagraph:
-      'Summerside is houses from the 1960s to the 1990s plus plenty of apartments and condos. Each of our technicians holds a license and insurance and has cleared a background check and drug test. Prices are flat and approved first.',
+      'Summerside is houses from the 1960s to the 1990s plus plenty of apartments and condos, and our technicians work in all of them. Each one holds a license and insurance and has cleared a background check and drug test, and every furnace maintenance price is flat and approved first.',
     sharedFaqs: [
       {
         q: 'How much is furnace maintenance in Summerside?',
-        a: 'A flat rate, quoted before we start. It turns on the fuel and the access, since a basement furnace is easier to get at than one squeezed into a condo closet. A part that needs replacing is priced separately and left to your decision. No overtime fee on weekends.',
+        a: 'A flat rate, quoted before we start. It depends on the fuel and the access, since a basement furnace is easier to get at than one squeezed into a condo closet. If a part needs replacing, it’s priced separately and left to your decision, and weekend visits carry no overtime fee.',
       },
       {
         q: 'How often should I book a furnace tune-up in Summerside?',
@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'Can I do any furnace maintenance on my own?',
-        a: 'The simple parts, yes. Change the filter once it looks dirty, keep furniture off vents and returns, and swap thermostat batteries. In a condo closet, don’t stack things in front of the furnace. The burner compartment and the gas valve are off limits.',
+        a: 'The simple parts, yes. Change the filter once it looks dirty, keep furniture off vents and returns, swap thermostat batteries, and if the furnace sits in a condo closet, don’t stack things in front of it. Leave the burner compartment and the gas valve alone, though, because those are off limits to anyone but a technician.',
       },
     ],
   },

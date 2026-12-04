@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Brighter rooms that still look like a 1920s house is the usual LED request in Fort Mitchell. Census figures date the middle home to 1971, yet about one in six went up before 1940, many along Beechwood Road and in Fort Mitchell Heights off Dixie Highway. Those houses keep schoolhouse globes, sconces and old push-button or rotary dimmers, sometimes on wiring that wants attention first. Apartments make up a solid share too. We inspect each fixture, dimmer and box, then hand you a flat price before starting.',
+    'Brighter rooms that still look like a 1920s house is the usual LED request in Fort Mitchell. Census figures date the middle home to 1971, yet about one in six went up before 1940, many along Beechwood Road and in Fort Mitchell Heights off Dixie Highway. Those houses keep schoolhouse globes, sconces and old push-button or rotary dimmers, sometimes on wiring that wants attention first. Apartments make up a solid share too, and in every home, old house or newer unit, we inspect each fixture, dimmer and box, then hand you a flat price before starting.',
   commonIntro:
     'Between the older Dixie Highway streets and the newer apartments of Fort Mitchell, these signs come up most:',
   localFaqs: [
@@ -44,7 +44,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to install LED lighting in Fort Mitchell?',
-        a: 'Fixtures themselves have gotten cheap, so most of the bill is skilled time and wire. Ceiling cans, cabinet strips, a fresh circuit or old dimmers being replaced each add work, and plaster walls can add more. Fixture count, fiddliness and lighting style decide one flat figure, quoted first. Qualifying homeowners may finance it.',
+        a: 'Fixtures themselves have gotten cheap, so most of the bill is skilled time and wire. Ceiling cans, cabinet strips, a fresh circuit or old dimmers being replaced each add work, and plaster walls can add more on top. Putting fixture count, fiddliness and lighting style together, we arrive at one flat figure, quoted first. Qualifying homeowners may finance it.',
       },
       {
         q: 'Why do new LED bulbs flicker in an older house?',

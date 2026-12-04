@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Kennedy Heights',
-        body: 'If you rent here and your worry is a TV and a laptop, a pair of good strips probably covers it, and you won’t need us. The panel unit is the owner’s decision, and Ohio’s ORC 5321.04 already obliges landlords to keep the electrical fixtures they provide in good and safe working order. We install surge protection, not leases. An owner with central air, a furnace, electronic appliances and a house full of networked gear has a real case for one, with strips kept on the delicate stuff. In an old house, flicker may be a loose splice or a tired panel, so we test that first.',
+        body: 'If you rent here and your worry is a TV and a laptop, a pair of good strips probably covers it, and you won’t need us. The panel unit is the owner’s decision, and Ohio’s ORC 5321.04 already obliges landlords to keep the electrical fixtures they provide in good and safe working order, so that question sits with them while we stick to installing surge protection, not settling leases. An owner with central air, a furnace, electronic appliances and a house full of networked gear has a real case for one, with strips kept on the delicate stuff. In an old house, flicker may be a loose splice or a tired panel rather than surges, so we test that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Kennedy Heights',
@@ -44,7 +44,7 @@ export const kennedyHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of a surge protector in Kennedy Heights?',
-        a: 'The panel. After a look we give you a flat rate based on its setup, the position the protector can take and any changes needed to fit it. That figure is approved by you before anything goes in, and financing is open to homeowners who qualify.',
+        a: 'Mostly the panel. After a look we give you a flat rate based on how it’s set up, where the protector can sit and any changes needed to fit it. You approve that figure before anything goes in, and financing is open to homeowners who qualify.',
       },
       {
         q: 'Does a protector at the panel cover everything plugged in at home?',

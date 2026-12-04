@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Four in five homes in Pendleton were built in 1939 or earlier, Census figures show, and almost nothing went up between then and 2010. The rest is new infill, so jobs come in two kinds. One is an old town home or tenement wired piece by piece over generations. The other is a recent unit adding an EV charger or heat pump. We open the panel, test breakers, follow the feed and inspect the meter base. One bad breaker is a small fix. A new panel is priced first.',
+    'Four in five homes in Pendleton were built in 1939 or earlier, Census figures show, and almost nothing went up between then and 2010. The rest is new infill, so jobs come in two kinds: an old town home or tenement wired piece by piece over generations, or a recent unit adding an EV charger or heat pump. In both, we open the panel, test breakers, follow the feed and inspect the meter base before saying what it needs. One bad breaker is a small fix, and if the answer is a new panel, it is priced first.',
   emergencyParagraph:
-    'Don’t sit on a panel that’s hot, crackling, sooty or sparking, a smell like melted plastic, or a breaker that pops again the instant you flip it. Leave a wet panel be. Reach for a breaker only with dry hands and a cool panel. If smoke shows, go outside and phone 911. Same day on most calls, weekends included.',
+    'Don’t sit on a panel that’s hot, crackling, sooty or sparking, one that smells like melted plastic, or a breaker that pops again the instant you flip it. Leave a wet panel alone, and reach for a breaker only with dry hands and a cool panel. If smoke shows, go outside and phone 911. We’re there the same day on most calls, weekends included.',
   commonIntro:
     'Pendleton is mostly old town homes, carriage houses and multi-unit buildings, with a handful of new ones. Owners there tend to notice these signs first:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Pendleton',
-        body: 'We tally the unit’s load now and what the owner has planned, maybe electric heat, a charger or a new kitchen, and choose from that, never from the old panel’s label. Old meter bases and service drops sometimes need replacing as well. Duke Energy Ohio owns them and handles the shutoff. Inspection Bureau, Inc. (IBI) covers electrical permits for the city, and we file ours.',
+        body: 'We tally the unit’s load now and what the owner has planned, maybe electric heat, a charger or a new kitchen, and choose from that, never from the old panel’s label. Sometimes the work reaches past the panel, since old meter bases and service drops may need replacing as well. Duke Energy Ohio owns those and handles the shutoff for that part. Inspection Bureau, Inc. (IBI) covers electrical permits for the city, and we file ours with them.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We know buildings where every unit has its own panel and none of them match. Licensed and insured electricians, all background-checked and drug-tested, and a flat price agreed with the owner first.',
+      'We know buildings where every unit has its own panel and none of them match. Our electricians are licensed and insured, all background-checked and drug-tested, and the flat price is agreed with the owner before work starts.',
     sharedFaqs: [
       {
         q: 'What sets the price of a panel replacement in Pendleton?',
@@ -50,11 +50,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'How do I know a panel in Pendleton is ready to be replaced?',
-        a: 'Trips that keep happening, lights that flicker or sag when the heat or a big appliance starts, a hot smell, fuses where breakers should be, or heating and cooling that run weak. In buildings rewired a bit at a time, these show up unit by unit. We check before quoting.',
+        a: 'The usual signs are trips that keep happening, lights that flicker or sag when the heat or a big appliance starts, a hot smell, fuses where breakers should be, or heating and cooling that run weak. In buildings rewired a bit at a time, these show up unit by unit rather than all at once, so we check each panel before quoting.',
       },
       {
         q: 'Could a rehab contractor swap the panel in a building in Pendleton?',
-        a: 'Only if that contractor is a licensed electrician. The service conductors stay hot until the utility cuts them, and the city wants a permit and a passed inspection. General contractors and handy owners should leave this piece out. Anyone can safely reset a breaker or a GFCI outlet.',
+        a: 'Only if that contractor is a licensed electrician. The service conductors stay hot until the utility cuts them, and the city wants a permit and a passed inspection, so general contractors and handy owners should leave this piece out. What anyone can safely do is reset a breaker or a GFCI outlet.',
       },
     ],
   },

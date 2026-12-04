@@ -27,15 +27,15 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Northside',
-        body: 'Most of what we hang in Northside is LED, because a garage fed through an old house cable needs plenty of light from a modest draw. LEDs also run cool and outlast the incandescent bulbs and humming tubes they replace. Over a hobby bench we mount shop-style units, and above the car a flat ceiling panel or a plain utility fixture is enough. NOAA normals give the region about 100 nights a year at or below freezing, and an alley garage feels them, so each fixture we spec carries a cold-start rating. Swap the bulb, look at the breaker and press reset on a popped GFCI first.',
+        body: 'Most of what we hang in Northside is LED, because a garage fed through an old house cable needs plenty of light from a modest draw. LEDs also run cool and outlast the incandescent bulbs and humming tubes they replace. Over a hobby bench we mount shop-style units, and above the car a flat ceiling panel or a plain utility fixture is enough. NOAA normals give the region about 100 nights a year at or below freezing, and an alley garage feels them, so each fixture we spec carries a cold-start rating. When an existing light quits, swap the bulb, look at the breaker and press reset on a popped GFCI first, since any of those can be the whole problem.',
       },
       {
         title: 'Garage Lighting Layouts in Northside',
-        body: 'In older parts of Northside, builders hung one light at the centre of the garage roof, and anyone standing at the bench blocks it. A brighter bulb in that spot only darkens the shadow. Instead we scatter several fixtures, one zone at a time, so the car bay, the bench and the shelving each get their own light from above. We plan that after hearing what the garage is for and seeing which wiring is already there. Rakes on the floor and the step up into the yard stop catching people out. Expect the work to fit inside a few hours for most garages, longer if new wiring runs far.',
+        body: 'In older parts of Northside, builders hung one light at the center of the garage roof, and anyone standing at the bench blocks it, so a brighter bulb in that spot only darkens the shadow. Instead we scatter several fixtures, one zone at a time, so the car bay, the bench and the shelving each get their own light from above, planned after hearing what the garage is for and seeing which wiring is already there. With the whole floor lit, rakes on the floor and the step up into the yard stop catching people out. Expect the work to fit inside a few hours for most garages, longer if new wiring runs far.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Northside',
-        body: 'Above the garage door we fit a lamp sealed against rain, and on the alley side a fixture that wakes when you walk up. Many garages here borrow power from one tired house circuit, so a table saw or compressor knocks it out. Then we add a dedicated circuit and tool outlets in one trip, sparing a second permit, with the cost given first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file one where required.',
+        body: 'Above the garage door we fit a lamp sealed against rain, and on the alley side a fixture that wakes when you walk up. Inside, many garages here borrow power from one tired house circuit, so a table saw or compressor knocks it out. When that is the case, we add a dedicated circuit and tool outlets in the same trip, which spares a second permit, and you get the cost first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file one where required.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'Which lights hold up in a cold alley garage in Northside?',
-        a: 'Cold-rated LED shop fixtures. A garage standing apart from the house drifts down to outdoor temperature by January, and fixtures below their rating can stutter or refuse to start. For colour, 4000K is our usual pick, crisp enough for a workshop and free of the bluish tint that higher numbers bring.',
+        a: 'Cold-rated LED shop fixtures hold up best. A garage standing apart from the house drifts down to outdoor temperature by January, and fixtures below their rating can stutter or refuse to start. For color, 4000K is our usual pick, crisp enough for a workshop and free of the bluish tint that higher numbers bring.',
       },
     ],
   },

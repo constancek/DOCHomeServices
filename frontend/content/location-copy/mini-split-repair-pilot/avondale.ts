@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Avondale is a renter’s neighborhood, with 76.1% of households renting by Census figures, and 43% of units date to 1939 or earlier. In the old two-families and walk-ups off Reading Road and Burnet Avenue, a mini-split usually went in to cool a room the original ducts never reached, its copper tubing run along an outside wall. In the larger apartment buildings, the manager arranges repairs. We find the fault and put a flat price in front of whoever pays before we touch it.',
   emergencyParagraph:
-    'In Avondale, about 21 days a year reach 90F or more (National Weather Service), and top-floor apartments keep that heat after sunset. Older tenants, infants and people with asthma are most exposed. A wall unit flooding the floor, or tripping its breaker over and over, should be shut off. Most calls get a same-day visit, weekends included.',
+    'In Avondale, about 21 days a year reach 90F or more (National Weather Service), and top-floor apartments keep that heat after sunset, which is hardest on older tenants, infants and people with asthma. If a wall unit is flooding the floor or tripping its breaker over and over, shut it off rather than letting it keep running. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Avondale, most ductless calls come from apartments and older two-families. These four repeat.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Tenants in Avondale can try the first checks without touching anything risky. Swap the remote batteries and confirm cool, heat or dry is showing, not the fan icon. See whether the unit’s breaker has tripped and, if the outside disconnect is within reach, that it is on. The filters lift out from behind the front panel and rinse clean in a sink. Keep trash bags and leaves off the outside unit. After a power cut, a short spell with the breaker off often clears it. Steady dripping, frosted copper or a code that comes back means report it or book us.',
+        body: 'Tenants in Avondale can try the first checks without touching anything risky. Start by swapping the remote batteries and confirming cool, heat or dry is showing, not the fan icon. Then see whether the unit’s breaker has tripped and, if the outside disconnect is within reach, that it is on. Dirty filters are the next thing to rule out: they lift out from behind the front panel and rinse clean in a sink, while the outside unit just needs trash bags and leaves kept off it. After a power cut, a short spell with the breaker off often clears it. Steady dripping, frosted copper or a code that comes back means you report it or book us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Avondale',

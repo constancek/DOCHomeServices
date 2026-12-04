@@ -27,20 +27,20 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before calling about a dead outlet in a Mount Airy kitchen, bath or patio, find the GFCI that feeds it and press reset; one tripped GFCI can take out several outlets. A breaker that trips once and holds after resetting needs nothing from us, and a lamp on a switched outlet isn’t broken. An inspection makes sense when heating circuits trip every winter, lights dim hard when the heat comes on, flicker shows up across several rooms, or you’re buying a building with no recent electrical work. We check it all and put it in writing.',
+        body: 'Before calling about a dead outlet in a kitchen, bath or patio in Mount Airy, find the GFCI that feeds it and press reset; one tripped GFCI can take out several outlets. A breaker that trips once and holds after resetting needs nothing from us, and a lamp on a switched outlet isn’t broken. An inspection makes sense when heating circuits trip every winter, lights dim hard when the heat comes on, flicker shows up across several rooms, or you’re buying a building with no recent electrical work. We check it all and put it in writing.',
       },
       {
         title: 'Inspection, Repair or Rewire in Mount Airy?',
-        body: 'The inspection, not the build date, tells you which. A loose lug, a weakening breaker or a sink outlet without GFCI is repair work. A Mount Airy panel that can’t carry electric heat on top of a range and dryer, or one that’s failing, is swapped for a bigger one. Rewiring rarely comes up in 1960s buildings, though in the older pre-war homes we quote it next to spot fixes when cloth wiring runs through most rooms. Permit work gets its sign-off from the city’s Department of Buildings & Inspections; our visit is the safety check that comes first. Who does the repairs is up to you.',
+        body: 'The inspection, not the build date, tells you which kind of work a house needs. A loose lug, a weakening breaker or a sink outlet without GFCI is repair work. A panel in Mount Airy that can’t carry electric heat on top of a range and dryer, or one that’s failing, is swapped for a bigger one. Rewiring rarely comes up in 1960s buildings, though in the older pre-war homes we quote it next to spot fixes when cloth wiring runs through most rooms. Any of that done under permit gets its sign-off from the city’s Department of Buildings & Inspections, and our visit is the safety check that comes first. Who does the repairs is up to you.',
       },
     ],
     whyTitle: 'Why Mount Airy Residents and Landlords Call Us',
     whyParagraph:
-      'Mount Airy is mostly renters in apartment buildings, with owners in the single houses between them. Our technicians are licensed and insured, background-checked and drug-tested, and we make it right, or you don’t pay.',
+      'Mount Airy is mostly renters in apartment buildings, with owners in the single houses between them, and we inspect for both. Our technicians are licensed and insured, background-checked and drug-tested, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Mount Airy?',
-        a: 'A flat Mount Airy price, settled before testing begins. Size and purpose set it: one apartment’s panel is a short job next to a whole building, and a report for a sale goes wider than checking room for one new appliance. Overtime charges never apply.',
+        a: 'You pay one flat price in Mount Airy, settled before testing begins. Size and purpose set it: one apartment’s panel is a short job next to a whole building, and a report for a sale goes wider than checking room for one new appliance. Whatever the scope turns out to be, overtime charges never apply.',
       },
       {
         q: 'What’s covered in a Mount Airy electrical inspection?',

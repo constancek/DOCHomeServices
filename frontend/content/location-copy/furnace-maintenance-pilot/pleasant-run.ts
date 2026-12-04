@@ -31,11 +31,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Pleasant Run, a tune-up is money well placed when the furnace came with the house and no paperwork, when you’ve just moved in, or when it starts acting up: a burnt-dust smell that won’t leave, a clunk or squeal from the cabinet, heating runs that stop before the rooms are warm. It’s money wasted on a furnace serviced last year that runs normally. Furnaces that have quit heating need Furnace Repair. A cracked heat exchanger that’s already been found points to replacing, not tuning. Heat pump owners should book heat pump service. Filters, clear registers and fresh thermostat batteries are yours to handle. Yearly service is enough.',
+        body: 'In Pleasant Run, a tune-up is money well placed when the furnace came with the house and no paperwork, when you’ve just moved in, or when it starts acting up with a burnt-dust smell that won’t leave, a clunk or squeal from the cabinet, or heating runs that stop before the rooms are warm. It’s money wasted on a furnace serviced last year that runs normally. A furnace that has quit heating needs Furnace Repair instead, a cracked heat exchanger that’s already been found points to replacing rather than tuning, and heat pump owners should book heat pump service. Filters, clear registers and fresh thermostat batteries are yours to handle in between, and yearly service is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Pleasant Run',
-        body: 'Gas and electricity are almost tied in Pleasant Run, 49.2% against 47.0%, and the electric side includes heat pumps and baseboard. On a gas furnace we fire it up to watch the igniter and burners, polish the flame sensor, leak-test the fitting and look over the heat exchanger and vent. An electric furnace gets its elements, sequencers and wiring metered and its airflow felt at the registers. We confirm which before quoting.',
+        body: 'Gas and electricity are almost tied in Pleasant Run, 49.2% against 47.0%, and the electric side includes heat pumps and baseboard, so we confirm which one you have before quoting. On a gas furnace we fire it up to watch the igniter and burners, polish the flame sensor, leak-test the fitting and look over the heat exchanger and vent. An electric furnace gets its elements, sequencers and wiring metered and its airflow felt at the registers.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace maintenance visit cost in Pleasant Run?',
-        a: 'A single flat price, quoted before any work. Gas or electric and the route to the furnace decide it. Turn up a worn part and it’s priced on its own, replaced only if you say yes. A Saturday appointment costs the same as a Wednesday.',
+        a: 'A single flat price, quoted before any work, and two things decide it: whether the furnace is gas or electric, and the route we take to reach it. If we turn up a worn part, it’s priced on its own and replaced only if you say yes. A Saturday appointment costs the same as a Wednesday.',
       },
       {
         q: 'How often does a furnace need maintenance, and in what season?',
@@ -52,7 +52,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         q: 'What maintenance can I do on my own furnace?',
-        a: 'A clean filter, swapped when it greys. Rugs and furniture kept off the registers and return grille. Fresh thermostat batteries. Open floor around the furnace instead of storage. Those are yours; the burner compartment and gas valve belong to a licensed technician.',
+        a: 'You can swap the filter for a clean one when it turns gray, keep rugs and furniture off the registers and return grille, put fresh batteries in the thermostat, and leave the floor around the furnace open instead of using it for storage. Those jobs are yours; the burner compartment and gas valve belong to a licensed technician.',
       },
     ],
   },

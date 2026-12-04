@@ -27,7 +27,7 @@ export const hamilton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Hamilton',
-        body: 'Older porches in Hamilton usually want a damp-rated ceiling fixture under the roof boards and a wet-rated lantern anywhere rain can reach past the eave. Many flickering porch lights turn out to be indoor fixtures that have weathered for decades, and swapping one for a fixture rated for its spot usually cures it. Narrow back yards take strings nicely if a steel messenger wire carries the load and strain relief keeps sockets from bearing weight. Stoop steps and porch stairs get small riser lights. When a porch fixture dies suddenly, flip its breaker off and on and press any nearby GFCI reset.',
+        body: 'Older porches in Hamilton usually want a damp-rated ceiling fixture under the roof boards and a wet-rated lantern anywhere rain can reach past the eave. Many flickering porch lights turn out to be indoor fixtures that have weathered for decades, and swapping one for a fixture rated for its spot usually cures it. Narrow back yards take strings nicely if a steel messenger wire carries the load and strain relief keeps sockets from bearing weight, and stoop steps and porch stairs can get small riser lights so the edges show after dark. When a porch fixture dies suddenly, try the simple fixes first: flip its breaker off and on and press any nearby GFCI reset.',
       },
       {
         title: 'Patio Lighting Layouts in Hamilton',
@@ -35,7 +35,7 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Hamilton',
-        body: 'Older houses here frequently lack any exterior receptacle, so we bring a fresh circuit out from the panel, through the basement wall, along a soffit, or beneath a narrow strip of lifted turf. That route gets priced before anything starts. An indoor switch beside the door can control it. GFCI protection guards every new circuit, and splices live inside weatherproof boxes rather than tape, because January lows near 23°F punish sloppy connections.',
+        body: 'Older houses here frequently lack any exterior receptacle, so we bring a fresh circuit out from the panel, through the basement wall, along a soffit, or beneath a narrow strip of lifted turf, and that route gets priced before anything starts. Once the circuit reaches the patio, an indoor switch beside the door can control it. GFCI protection guards every new circuit, and splices live inside weatherproof boxes rather than tape, because January lows near 23°F punish sloppy connections.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Patio Lighting',

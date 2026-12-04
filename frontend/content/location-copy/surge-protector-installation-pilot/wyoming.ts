@@ -27,7 +27,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Wyoming',
-        body: 'Lightning is only part of the story. Small spikes from the grid and from big appliances cycling happen often, and each one wears a bit more out of the controls in a furnace, a condenser, a dishwasher or a smart thermostat. In an older house in Wyoming that has added central air and new appliances, all of it hangs off one electrical panel. A surge protective device there covers the whole set, keeps excess voltage away from the air conditioner, helps equipment last longer and lowers the chance of a fire from a spike. When storms cross Hamilton County, there’s less on your mind.',
+        body: 'Lightning is only part of the story. Small spikes from the grid and from big appliances cycling happen often, and each one wears a bit more out of the controls in a furnace, a condenser, a dishwasher or a smart thermostat. In an older house in Wyoming that has added central air and new appliances, all of it hangs off one electrical panel. A surge protective device there covers the whole set, keeps excess voltage away from the air conditioner, helps equipment last longer and lowers the chance of a fire from a spike, which counts most on the nights storms cross Hamilton County.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Wyoming',
@@ -35,7 +35,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Wyoming',
-        body: 'The protective device must have an open slot and a suitable location in the panel, and in an older house the panel may have been added onto until nothing is free. Where it’s packed or wearing out, that’s dealt with first through Electrical Panel Replacement, on your say-so. Work follows the electrical code and the maker’s instructions. In Wyoming, Inspection Bureau, Inc. (IBI) handles electrical permits, so we file one and book the inspection.',
+        body: 'The protective device must have an open slot and a suitable location in the panel, and in an older house the panel may have been added onto until nothing is free. Where it’s packed or wearing out, that’s dealt with first through Electrical Panel Replacement, on your say-so. Once there is room, the device goes in following the electrical code and the maker’s instructions. In Wyoming, Inspection Bureau, Inc. (IBI) handles electrical permits, so we file one and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Surge Protection',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Across Spring Grove Village, the conductors inside the mast tend to quit before the pipe itself. More than half of the homes date from 1939 or earlier, Census figures show, and nothing has gone up since 2010, so lots of masts hold their first cable. When a weatherhead seal cracks, rain slips into that cable, runs to the meter and the panel, and corrodes terminals out of sight. About two households in five rent. Our electricians check the hookup end to end and agree a price with you before starting.',
+    'Across Spring Grove Village, the conductors inside the mast tend to quit before the pipe itself. More than half of the homes date from 1939 or earlier, Census figures show, and nothing has gone up since 2010, so lots of masts hold their first cable. When a weatherhead seal cracks, rain slips into that cable, runs to the meter and the panel, and corrodes terminals out of sight. About two households in five rent, so the call may come from a landlord as often as an owner. Our electricians check the hookup end to end and agree a price with you before starting.',
   emergencyParagraph:
     'If a limb has left the mast swinging, the weatherhead is flashing sparks, or half the rooms have gone dark, ask for help right away. A fallen wire may still be live, so give it a wide berth and report it to Duke Energy Ohio. We’re out for house-side damage the same day on most calls, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Spring Grove Village',
-        body: 'In the city, the utility’s ownership covers its wires from the pole to their fastening point on the house, and the meter. Mast, weatherhead, riser, cable and meter base sit on the homeowner’s side. Inspection Bureau, Inc. (IBI) handles electrical inspections here. So the utility shuts off service, our electricians generally finish in a single day, IBI checks the job, and the utility reconnects. We file the permit at booking to get IBI scheduled.',
+        body: 'In the city, the utility’s ownership covers its wires from the pole to their fastening point on the house, and the meter, while the mast, weatherhead, riser, cable and meter base sit on the homeowner’s side. Inspection Bureau, Inc. (IBI) handles electrical inspections here, which sets the order of the day: the utility shuts off service, our electricians generally finish in a single day, IBI checks the job, and the utility reconnects. We file the permit at booking to get IBI scheduled.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Mast Repair',

@@ -33,11 +33,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Maineville',
-        body: 'Being newer doesn’t spare a house from storm damage, the cause of most mast calls in the village. The roofline is the weak spot, not the pole, so a limb resting on the overhead service line bends the pipe while the pole holds. Strong gusts lean it gradually. A bent mast can split the seal around the roof opening or loosen the wire anchor, and with rain getting in, the utility won’t reconnect. Your insurer, not the utility, handles questions about storm damage on the homeowner’s side. When the wind drops, glance up from the driveway to check the mast stands straight.',
+        body: 'Being newer doesn’t spare a house from storm damage, the cause of most mast calls in the village. The roofline is the weak spot, not the pole, so a limb resting on the overhead service line bends the pipe while the pole holds, and strong gusts lean it gradually. A bent mast can split the seal around the roof opening or loosen the wire anchor, and with rain getting in, the utility won’t reconnect. Questions about storm damage on the homeowner’s side go to your insurer, not the utility, so when the wind drops, glance up from the driveway to check the mast stands straight.',
       },
       {
         title: 'The Utility’s Side and Yours in Maineville',
-        body: 'Your house owns everything from the weatherhead down, which means the mast, riser, cable and meter housing. In a repair the utility’s part is simple. It disconnects the power ahead of us and reconnects afterward. Between those visits, our electrical work usually fills a single day and an inspector has to approve it, because the house won’t be re-energized before that. That’s why the permit goes in when you book.',
+        body: 'Your house owns everything from the weatherhead down, meaning the mast, riser, cable and meter housing. The utility’s part in a repair is simple: it disconnects the power ahead of us and reconnects afterward. Between those visits our electrical work usually fills a single day, and an inspector has to approve it before the house is re-energized, so the permit goes in when you book to keep that approval on schedule.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const maineville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does mast repair cost in Maineville?',
-        a: 'Whether the mast is repaired or swapped out moves the price most. After that come the amount of cable and flashing involved and the permit. Our electrician inspects the service entrance, then gives one flat figure that you approve before work begins. Qualifying homeowners in Maineville can finance it.',
+        a: 'The biggest factor is whether the mast is repaired or swapped out. After that, the price moves with the amount of cable and flashing involved and the permit. Our electrician inspects the service entrance first, so the one flat figure you approve before work begins fits what your house actually needs, and qualifying homeowners in Maineville can finance it.',
       },
       {
         q: 'How long does mast replacement take in Maineville?',
@@ -54,7 +54,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Can wind damage a service mast without a tree falling?',
-        a: 'Yes. Wind can lever a mast out of line slowly, though a limb on the overhead service line is the more common cause. Either way, a bent mast can loosen the roof seal and let water run down the cable into the meter. Storm damage to your side goes to your insurer, not the utility.',
+        a: 'Yes. Wind can lever a mast out of line slowly, though a limb on the overhead service line is the more common cause. Either way, a bent mast can loosen the roof seal and let water run down the cable into the meter. Because the mast is on your side of the service, storm damage to it goes to your insurer, not the utility.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in North College Hill',
-        body: 'Overnight charging in your own home means a full battery at breakfast and no detours to public stations. Level 2 runs far faster than a household outlet, adding more range per session and trimming downtime. Home charging typically undercuts a public charger, and many utilities offer reduced off-peak rates. A postwar panel is exactly where professional installation earns its keep, since breaker, wire gauge and grounding get matched to what that panel can carry and the new circuit stays cool. A charger can also help a listing when it’s time to sell in North College Hill.',
+        body: 'Overnight charging in your own home means a full battery at breakfast and no detours to public stations. Level 2 runs far faster than a household outlet, adding more range per session and trimming downtime, and charging at home typically undercuts a public charger, more so where the utility offers reduced off-peak rates. Getting there safely depends on the panel. A postwar panel is exactly where professional installation earns its keep, since breaker, wire gauge and grounding get matched to what that panel can carry and the new circuit stays cool. Done properly, a charger can also help a listing when it’s time to sell in North College Hill.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in North College Hill',
-        body: 'You might not need a new circuit at all. Someone who drives little and parks near a working outlet can often manage with the 120-volt cord from the dealership, and we’ll be upfront about that. Before calling, see whether anything else hangs on that outlet’s breaker. Never pair the cord with an extension cord or with an aging outlet gone soft or discolored. A daily commute, long trips or two EVs in one family usually justify Level 2 on a dedicated 240-volt circuit. Without off-street parking, a home charger usually isn’t practical.',
+        body: 'You might not need a new circuit at all. Someone who drives little and parks near a working outlet can often manage with the 120-volt cord from the dealership, and we’ll be upfront about that. If you go that route, first see whether anything else hangs on that outlet’s breaker, and never pair the cord with an extension cord or with an aging outlet gone soft or discolored. A daily commute, long trips or two EVs in one family usually justify Level 2 on a dedicated 240-volt circuit. Both options assume the car parks near the house, since without off-street parking a home charger usually isn’t practical.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in North College Hill',
-        body: 'A postwar panel’s limits show up in the load calculation, whatever the house’s age suggests. Spare capacity hands the charger a circuit of its own. Missing capacity puts our prices for a load-management device and for a panel or service upgrade next to each other, and you decide. Each install carries a permit and final inspection, and we pull that permit and arrange the visit.',
+        body: 'A postwar panel’s limits show up in the load calculation, whatever the house’s age suggests. If there is spare capacity, the charger gets a circuit of its own. If capacity is missing, we put our prices for a load-management device and for a panel or service upgrade next to each other, and you decide. Either route ends with a permit and final inspection, and we pull that permit and arrange the visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How long does it take to install a home EV charger in North College Hill?',
-        a: 'Several hours handles most installs. A panel upgrade turns it into a bigger job. Either way, our timeline reaches you before starting, including exactly when the power drops, so the day holds no surprises at all.',
+        a: 'Several hours handles most installs, while a panel upgrade turns it into a bigger job. Either way, our timeline reaches you before starting, including exactly when the power drops, so the day holds no surprises at all.',
       },
       {
         q: 'Why isn’t an EV charger a DIY project in North College Hill?',

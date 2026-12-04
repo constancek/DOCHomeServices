@@ -27,7 +27,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Wilder',
-        body: 'We don’t judge a fan by the building’s age. Plenty of the 1990s units in Wilder are still fastened solidly, with ducts that reach the outside, and a new motor, a tight connection or a replacement switch gets them going again. Where the builder chose a fan too weak for the bathroom, installed it carelessly or never vented it out, a correctly sized new fan is worth the money, and it keeps mold and mildew off the ceiling. In condo buildings we try to reuse the existing duct and hood, which leaves the exterior as the association expects. Airflow, venting, safety and cost decide it.',
+        body: 'We don’t judge a fan by the building’s age. Plenty of the 1990s units in Wilder are still fastened solidly, with ducts that reach the outside, and a new motor, a tight connection or a replacement switch gets them going again. Where the builder chose a fan too weak for the bathroom, installed it carelessly or never vented it out, a correctly sized new fan is worth the money, and it keeps mold and mildew off the ceiling. In condo buildings we try to reuse the existing duct and hood, which leaves the exterior as the association expects. Between repair and replacement, airflow, venting, safety and cost make the call.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Wilder',
@@ -40,7 +40,7 @@ export const wilder: LocationServiceCopy = {
     ],
     whyTitle: 'Why Condo Owners and Homeowners in Wilder Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians check airflow and venting before saying a word about price. A fan that can be saved is repaired. A new one goes in to code, ducted outside, for a number you agree to beforehand.',
+      'Our licensed electricians check airflow and venting before saying a word about price, since those two readings show whether the fan is worth keeping. A fan that can be saved is repaired, and a new one goes in to code, ducted outside, for a number you agree to beforehand.',
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan work in Wilder?',

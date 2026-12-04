@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'Harrison is mostly newer houses. Its median house was built in 1992, and over four in ten went up in 2000 or since, by Census figures. A mast that young rarely gives out from age, so most of our calls here begin with a branch on the overhead wires that kinked the pipe or ripped the weatherhead off the fascia. The older houses, a smaller share, bring worn cable and flashing instead. Each visit starts with the full entrance, and you approve the price before we begin.',
   emergencyParagraph:
-    'A branch that tore the mast away, a weatherhead shooting sparks or a house with half its circuits gone dark needs a call right then. Nobody should go near a downed line, which can stay live, so ring Duke Energy Ohio about it. We sort out the house side the same day on most calls, weekends too.',
+    'A branch that tore the mast away, a weatherhead shooting sparks or a house with half its circuits gone dark needs a call right then. If a line came down with it, nobody should go near it, since it can stay live, so ring Duke Energy Ohio about that part. The house side is ours, and we sort it out the same day on most calls, weekends too.',
   commonIntro:
     'Most houses in Harrison are young, so these four signs usually point to storm damage rather than wear.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Harrison',
-        body: 'Harrison was hit by an F4 tornado in 1990, but ordinary storms do more harm. A limb that drops across the overhead wires pulls the house end over, since the pole is built to take it. Gusty weather loosens the mast more slowly. The real problem is what the bend does to the roof boot and the bracket the wires hang from, because water gets in and Duke won’t reconnect. Your side of the damage goes to your homeowner’s insurance, not Duke. After any storm with falling limbs, check from the yard that the mast stands straight, the weatherhead is tight and the meter box is flat.',
+        body: 'Harrison was hit by an F4 tornado in 1990, but ordinary storms do more harm to masts. A limb that drops across the overhead wires pulls the house end over, since the pole is built to take it, and gusty weather loosens the mast more slowly. The real problem is what the bend does to the roof boot and the bracket the wires hang from, because water gets in and Duke won’t reconnect until it is put right. Your side of the damage goes to your homeowner’s insurance, not Duke. After any storm with falling limbs, check from the yard that the mast stands straight, the weatherhead is tight and the meter box is flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Harrison',
-        body: 'Duke Energy Ohio looks after the line running from the pole to its attachment on your house, along with the meter. The pipe, weatherhead, riser and entrance cable, and the meter box, are yours. Duke cuts power on the day, we generally finish in a single day, Inspection Bureau, Inc. (IBI) does the electrical inspection for the city, and Duke reconnects once it passes. We start the permit when you book.',
+        body: 'Duke Energy Ohio looks after the line running from the pole to its attachment on your house, along with the meter, while the pipe, weatherhead, riser, entrance cable and meter box are yours. With both sides involved, the day follows a set order: Duke cuts power, we generally finish in a single day, Inspection Bureau, Inc. (IBI) does the electrical inspection for the city, and Duke reconnects once it passes. We start the permit when you book so that sequence isn’t held up.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Mast Repair',

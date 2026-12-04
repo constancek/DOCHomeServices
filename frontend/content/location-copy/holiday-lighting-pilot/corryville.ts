@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const corryville: LocationServiceCopy = {
   localParagraph:
-    'Corryville, just east of the University of Cincinnati, is overwhelmingly rented, much of it in large newer apartment blocks, so our holiday work is for owners of older houses, landlords who want a building to look cared for, merchants on Short Vine and associations running shared buildings. The older houses stand tall with steep roofs and neighbors close on either side. Tenants need the owner’s okay before anything is clipped up. We walk the property, test the circuits and quote the design before a ladder goes up.',
+    'Corryville, just east of the University of Cincinnati, is overwhelmingly rented, much of it in large newer apartment blocks, so our holiday work is for owners of older houses, landlords who want a building to look cared for, merchants on Short Vine and associations running shared buildings. The older houses stand tall with steep roofs and neighbors close on either side, which shapes how we reach a roofline. With so many residents renting, tenants need the owner’s okay before anything is clipped up. We walk the property, test the circuits and quote the design before a ladder goes up.',
   commonIntro:
     'Here the calls come from owners, landlords and Short Vine businesses rather than tenants, and these are the usual reasons.',
   localFaqs: [
@@ -31,20 +31,20 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Corryville',
-        body: 'Steep roofs on the old houses near campus are where things get dicey, so the climbing belongs to our crew and nobody else. We visit, quote and settle the design first. The landlord or owner gets one walk-through to agree the plan and one date for the hang, and a single day takes care of most homes. Fasteners are chosen to stay put through winter storms. Iced shingles shut roof work down, and NOAA normals peg the January low near 23°F, so owners who ring early get their pick of dates. Our calendar fills from November.',
+        body: 'Steep roofs on the old houses near campus are where things get dicey, so the climbing belongs to our crew and nobody else. We visit, quote and settle the design first, and the landlord or owner gets one walk-through to agree the plan and one date for the hang, with a single day taking care of most homes. Fasteners are chosen to stay put through winter storms. Weather sets the limits on dates, because iced shingles shut roof work down and NOAA normals peg the January low near 23°F. Our calendar fills from November, so owners who ring early get their pick of dates.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Corryville',
-        body: 'Some older houses here have a single outdoor receptacle and others none, so we route the draw across whatever circuits exist, put GFCI on every outside run and seal connections against wet weather. A worn or absent receptacle can be swapped on the same trip, priced first. If the GFCI clicks off, reset it and check the breaker. The display gets looked after through the season, and its removal date is fixed while you book.',
+        body: 'Some older houses here have a single outdoor receptacle and others none, so we route the draw across whatever circuits exist, put GFCI on every outside run and seal connections against wet weather. A worn or absent receptacle can be swapped on the same trip, priced first. Once the lights are up, a GFCI that clicks off just needs a reset and a check of the breaker, and beyond that the display gets looked after through the season, with its removal date fixed while you book.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Corryville Choose Us for Holiday Lighting',
     whyParagraph:
-      'Licensed, insured crews design around whatever building the owner hands us, a rental house or a shopfront, hang commercial-grade sets securely and divide the draw so nothing trips. Approval of the price comes first, and removal is scheduled alongside.',
+      'Licensed, insured crews design the display around whatever building the owner hands us, a rental house or a shopfront, then hang commercial-grade sets securely and divide the draw across circuits so nothing trips. The owner approves the price before any of that starts, and removal is scheduled at the same time.',
     sharedFaqs: [
       {
         q: 'How much does holiday lighting cost for a rental or shop in Corryville?',
-        a: 'Building size, design ambition and materials. A tall house with a lit roofline and porch asks more than a glowing shop window and door. We look in person, and the owner approves a flat number before anybody unpacks a ladder.',
+        a: 'The price depends on building size, design ambition and materials. A tall house with a lit roofline and porch asks more than a glowing shop window and door, since there is more height to reach and more length to light. We look in person, and the owner approves a flat number before anybody unpacks a ladder.',
       },
       {
         q: 'How long does it take, and when should owners book in Corryville?',

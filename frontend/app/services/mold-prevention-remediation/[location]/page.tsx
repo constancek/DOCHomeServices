@@ -40,7 +40,7 @@ const config: ServiceLocationConfig = {
     { slug: 'structural-drying', title: 'Structural Drying' },
     { slug: 'emergency-water-extraction', title: 'Emergency Water Extraction' },
     { slug: 'water-damage-restoration', title: 'Water Damage Restoration' },
-    { slug: 'leak-detection', title: 'Leak Detection' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   ],
   band1Image: '/services/mold-signs.webp',
   band1Heading: 'Signs You Have a Mold Problem in {neighborhood}',
@@ -82,7 +82,7 @@ const config: ServiceLocationConfig = {
     { label: 'Water Damage Restoration', href: '/services/water-damage-restoration' },
     { label: 'Structural Drying', href: '/services/structural-drying' },
     { label: 'Emergency Water Extraction', href: '/services/emergency-water-extraction' },
-    { label: 'Leak Detection', href: '/services/leak-detection' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
   ],
 };
 

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Most Fairfax AC repairs are in owner-occupied houses where central air was added long after the house was built. Census figures put 46.5% of homes before 1940, so the ducts were laid out for a gas furnace, and the cooling coil usually sits on top of it. Small returns and long runs to the second floor are common causes of warm bedrooms. We check the ducts as well as the equipment before blaming a part. We find the fault and quote it before work starts.',
+    'Most Fairfax AC repairs are in owner-occupied houses where central air was added long after the house was built. Census figures put 46.5% of homes before 1940, so the ducts were laid out for a gas furnace, and the cooling coil usually sits on top of it. Small returns and long runs to the second floor are common causes of warm bedrooms, so we check the ducts as well as the equipment before blaming a part. Once we find the fault, we quote it before work starts.',
   emergencyParagraph:
-    'A Fairfax house built before 1940 can hold daytime heat in its upper rooms well past dark when cooling fails. Babies and elderly residents are the ones to watch. The National Weather Service logs around 21 days of 90-plus weather yearly at CVG. Our technicians handle central air and heat pumps, reaching most calls same day, weekends too.',
+    'A house in Fairfax built before 1940 can hold daytime heat in its upper rooms well past dark when cooling fails, and babies and elderly residents are the ones to watch. That kind of heat comes often enough, since the National Weather Service logs around 21 days of 90-plus weather yearly at CVG. Our technicians handle central air and heat pumps, reaching most calls same day, weekends too.',
   commonIntro:
     'Fairfax is mostly gas-heated houses from before 1960, with central air fitted in later, so the same few faults keep coming up:',
   localFaqs: [
@@ -29,28 +29,28 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Rule out the cheap causes first. A filter caked with dust, a thermostat knocked onto heat or fan-only, and a tripped AC breaker all stop cooling, and fixing them costs nothing; if the house cools again afterward, skip the appointment. Fairfax basements add one more: the pump that lifts condensate from the furnace into a drain. If its reservoir is brimming, the safety switch kills the AC. Phone us once ice keeps reappearing on the lines or the condenser fan refuses to spin. Our technician diagnoses at both ends and names the failed part, then waits for your yes on the price. Then they check supply temperatures room by room.',
+        body: 'Rule out the cheap causes first. A filter caked with dust, a thermostat knocked onto heat or fan-only, and a tripped AC breaker all stop cooling, and fixing them costs nothing; if the house cools again afterward, skip the appointment. Basements in Fairfax add one more: the pump that lifts condensate from the furnace into a drain. If its reservoir is brimming, the safety switch kills the AC. Phone us once ice keeps reappearing on the lines or the condenser fan refuses to spin. Our technician diagnoses at both ends, names the failed part and waits for your yes on the price, and after the repair checks supply temperatures room by room.',
       },
       {
         title: 'Repair or Replace Your AC in Fairfax?',
-        body: 'Judge the equipment, not the house. The house may be from the 1940s, yet the condenser outside could be from last decade, and its nameplate date tells you whether repairs will pay off. Worth fixing: a mid-life unit with a single dead motor or switch. Usually not worth it: an aging unit whose compressor has seized, or an indoor coil leaking on top of the furnace. Size any new system to the ductwork these houses have. Fairfax requires a village Zoning Certificate before building work, and we take care of whatever permit applies. Rising Duke Energy Ohio bills with no change in habits mean a tired system.',
+        body: 'Judge the equipment, not the house. The house may be from the 1940s, yet the condenser outside could be from last decade, and its nameplate date tells you whether repairs will pay off. A mid-life unit with a single dead motor or switch is worth fixing. An aging unit whose compressor has seized, or an indoor coil leaking on top of the furnace, usually is not. If a new system is the answer, size it to the ductwork these houses have. Fairfax requires a village Zoning Certificate before building work, and we take care of whatever permit applies. Watch your Duke Energy Ohio bills too, because rising bills with no change in habits mean a tired system.',
       },
     ],
     whyTitle: 'Why Fairfax Homeowners Call Us',
     whyParagraph:
-      'Fairfax homes are mostly owner-occupied, so repair bills here usually land on the people living in the house. We give a straight answer on whether a system is worth fixing, and licensed, background-checked technicians do the work.',
+      'Homes in Fairfax are mostly owner-occupied, so repair bills here usually land on the people living in the house. With that in mind, we give a straight answer on whether a system is worth fixing, and licensed, background-checked technicians do the work.',
     sharedFaqs: [
       {
         q: 'How do you price AC repair in Fairfax?',
-        a: 'Per job, after the technician knows what’s wrong. A clogged condensate drain next to the furnace takes little time; a leaking indoor coil needs refrigerant recovered and a lot more labor. Either way the figure is flat and agreed before any wrench turns, and a job running late doesn’t cost extra because overtime isn’t something we bill.',
+        a: 'We price it per job, once the technician knows what’s wrong, because the work behind a warm house varies a lot. A clogged condensate drain next to the furnace takes little time, while a leaking indoor coil needs the refrigerant recovered and a lot more labor. Either way the figure is flat and agreed before any wrench turns, and since overtime isn’t something we bill, a job that runs late doesn’t cost you extra.',
       },
       {
         q: 'Should I repair or replace the AC in my Fairfax house?',
-        a: 'Look at the system’s own age and the size of the failure. One worn part on a younger unit is a repair. A dead compressor on an older one is usually a replacement. In a 1940s Fairfax house, the new unit should match the airflow your ducts can carry, which is often less than people expect.',
+        a: 'Look at the system’s own age and the size of the failure. One worn part on a younger unit is a repair, while a dead compressor on an older one is usually a replacement. If you do replace, size matters as much as the decision: in a 1940s house in Fairfax, the new unit should match the airflow your ducts can carry, which is often less than people expect.',
       },
       {
         q: 'Why is my Fairfax AC blowing warm air?',
-        a: 'A tripped breaker or a choked filter explains plenty of these. Rule both out. Next, go outside: if the condenser is silent or humming without its fan, an electrical part has likely failed. Ice on the lines near the basement furnace points to low airflow or low refrigerant. Either needs testing, which we do before quoting.',
+        a: 'A tripped breaker or a choked filter explains plenty of these, so rule both out first. Next, go outside: if the condenser is silent or humming without its fan, an electrical part has likely failed, while ice on the lines near the basement furnace points to low airflow or low refrigerant. Either needs testing, which we do before quoting.',
       },
     ],
   },

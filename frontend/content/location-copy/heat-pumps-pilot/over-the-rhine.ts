@@ -4,13 +4,13 @@ export const overTheRhine: LocationServiceCopy = {
   localParagraph:
     'Most heat pump calls in Over-the-Rhine come from apartments and condos in 19th-century buildings, not from detached houses. Census figures show 47.5% of homes heat with electricity and 70.0% are rented, and most units sit in buildings put up before 1940. That puts outdoor units on rooftops and in back courtyards and air handlers in the closets of converted units, so getting to the equipment is part of the job. We find the fault, tell the owner or tenant what failed and price it before any repair.',
   emergencyParagraph:
-    'January in the Cincinnati area averages lows of about 23F, from NOAA normals at CVG. An Over-the-Rhine apartment without heat cools quickly in that weather, and babies, older residents and anyone ill are most at risk. We fix heat pumps, air handlers and backup heat strips, mostly the same day, weekends included.',
+    'January in the Cincinnati area averages lows of about 23F, from NOAA normals at CVG, and an Over-the-Rhine apartment without heat cools quickly in that weather. Babies, older residents and anyone ill are most at risk when it does. We fix heat pumps, air handlers and backup heat strips, mostly the same day, weekends included.',
   commonIntro:
     'Over-the-Rhine is mostly rented apartments and condos in multi-unit buildings, split close to evenly between electric and gas heat. These four heat pump calls come up most:',
   localFaqs: [
     {
       q: 'My OTR apartment heat pump quit. Who’s responsible?',
-      a: 'Your landlord, in most leases. Cincinnati’s rule requires rentals where tenants can’t control the heat to stay at 70F or warmer in cold weather, and Ohio law requires supplied heating to be kept working. Report it in writing. Owners, managers and condo associations can book us. We fix heat pumps, not leases.',
+      a: 'Your landlord, in most leases. Cincinnati’s rule requires rentals where tenants can’t control the heat to stay at 70F or warmer in cold weather, and Ohio law requires supplied heating to be kept working, so report the failure to them in writing. The booking then comes from the owner, manager or condo association, since we fix heat pumps, not leases.',
     },
     {
       q: 'Does the historic district affect replacing a heat pump in Over-the-Rhine?',
@@ -33,11 +33,11 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Check these before booking, or before reporting it to the landlord. The thermostat should be set to heat. Filters in small apartment air handlers clog quickly, so replace yours. Look for a tripped breaker, the outdoor unit’s or the air handler’s; in a larger building the outdoor one may sit in a shared panel. Clear snow or debris off the outdoor unit if you can reach it safely. Steam, light frost and the fan stopping for a few minutes mean it’s defrosting. If heat returns, you don’t need us. Call when ice won’t clear, emergency heat stays on or the vents blow cold.',
+        body: 'Check these before booking, or before reporting it to the landlord. Start with the thermostat, which should be set to heat, then the filter, since filters in small apartment air handlers clog quickly and yours may need replacing. Look for a tripped breaker on either the outdoor unit or the air handler; in a larger building the outdoor one may sit in a shared panel. Clear snow or debris off the outdoor unit if you can reach it safely. Steam, light frost and the fan stopping for a few minutes mean it’s defrosting, not failing. If heat returns, you don’t need us. Call when ice won’t clear, emergency heat stays on or the vents blow cold.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Over-the-Rhine?',
-        body: 'Base it on the heat pump, not the building’s age. Plenty of 19th-century OTR buildings were rehabbed with fairly new equipment. A failed capacitor, fan motor or defrost board on a sound unit is a repair. A compressor failure or repeated refrigerant leaks is the larger call, and we price both options for the owner. A heat pump falling behind lets the backup strips take over, and the Duke Energy bill climbs. Replacements need a City of Cincinnati mechanical permit, which we pull. Rooftop jobs need building access planned ahead, and financing is available.',
+        body: 'Base the decision on the heat pump itself, not the building’s age, because plenty of 19th-century OTR buildings were rehabbed with fairly new equipment. A failed capacitor, fan motor or defrost board on a sound unit is a repair. A compressor failure or repeated refrigerant leaks make it the larger call, and we price both options for the owner. Putting it off has a cost too, since a heat pump falling behind lets the backup strips take over and the Duke Energy bill climbs. If replacement wins, it needs a City of Cincinnati mechanical permit, which we pull, and rooftop jobs need building access planned ahead. Financing is available.',
       },
     ],
     whyTitle: 'Why Over-the-Rhine Owners and Landlords Call Us',

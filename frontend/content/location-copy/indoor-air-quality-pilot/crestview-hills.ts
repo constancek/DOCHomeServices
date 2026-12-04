@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'In Crestview Hills, most of the housing dates from the 1980s and 1990s, Census figures give 1984 as the median, and townhomes with shared walls are common. Houses from that era were sealed better than older ones, which keeps heat in and also traps cooking fumes. Electric heat outnumbers gas here, which parches January air. Our visit opens with a reading of the air. Each fix carries a set price you see beforehand, and if a fresh filter would settle it, you’ll hear that from us.',
+    'In Crestview Hills, most of the housing dates from the 1980s and 1990s, Census figures give 1984 as the median, and townhomes with shared walls are common. Houses from that era were sealed better than older ones, which keeps heat in and also traps cooking fumes, and electric heat, which outnumbers gas here, parches the January air on top of that. Since those problems call for different fixes, our visit opens with a reading of the air. Each fix carries a set price you see beforehand, and if a fresh filter would settle it, you’ll hear that from us.',
   commonIntro:
     'Across Crestview Hills, owners of houses and townhomes mention these first:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Filtration or humidity gear earns its keep when a family member lives with allergies or asthma, when a dog or cat sheds, when a sealed townhome feels close, or when winters on electric heat crack your lips. It’s money wasted when the only fault is a filter packed with dust, so swap it and see. A single close bedroom can often get by with a plug-in air cleaner. If a pipe or roof is still leaking, that repair comes before any mold talk. Your part between visits is a fresh filter when the old one greys, exhaust fans on during showers, and furniture kept off the registers.',
+        body: 'Filtration or humidity gear earns its keep when a family member lives with allergies or asthma, when a dog or cat sheds, when a sealed townhome feels close, or when winters on electric heat crack your lips. It’s money wasted when the only fault is a filter packed with dust, so swap it and see. Likewise, a single close bedroom can often get by with a plug-in air cleaner, and if a pipe or roof is still leaking, that repair comes before any mold talk. Your part between visits is a fresh filter when the old one grays, exhaust fans on during showers, and furniture kept off the registers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Crestview Hills',
@@ -44,15 +44,15 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will cleaner air cost me in Crestview Hills?',
-        a: 'Nothing is priced until we’ve tested. Then every fix gets one flat number, which depends on the piece of equipment and on the heat pump, furnace or air handler it hooks onto. You okay the number first, and a weekend visit carries no overtime charge.',
+        a: 'Nothing is priced until we’ve tested, because the fix depends on what the test turns up. Each fix then gets one flat number, set by the piece of equipment and by the heat pump, furnace or air handler it hooks onto in your home in Crestview Hills. You okay that number before any work starts, and if the visit falls on a weekend it carries no overtime charge.',
       },
       {
         q: 'How can I tell the air in my townhome or house needs work?',
-        a: 'Sneezing that settles down when you’re away, a closed-in or musty smell, dust that’s back by midweek, beads of water on the inside of the glass, and static all winter. If you’re ticking off more than one, testing is worth it.',
+        a: 'The signs are sneezing that settles down when you’re away, a closed-in or musty smell, dust that’s back by midweek, beads of water on the inside of the glass, and static all winter. Any one of those can have a simple cause, but if you’re ticking off more than one, testing is worth it.',
       },
       {
         q: 'When does my furnace or air handler filter need replacing?',
-        a: 'Once it looks grey or clogged. A quick check is to hold it toward a window, and if little daylight comes through, it’s done. Homes with pets, a crowded household, or a stretch of constant heating or cooling will need it sooner.',
+        a: 'Once it looks gray or clogged. A quick check is to hold it toward a window, and if little daylight comes through, it’s done. Homes with pets, a crowded household, or a stretch of constant heating or cooling load the filter faster and will need it sooner.',
       },
     ],
   },

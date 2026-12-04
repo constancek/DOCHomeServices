@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton was laid out on skinny lots, so its houses run deep and narrow, and the hallway down the middle often gets one small globe. Swapping that globe or adding a second light hinges on three things up in the ceiling: what the old box can bear, if a ground conductor reached it, and if wiring already runs there. Census numbers say the typical house went up around 1959. A bit over half of the homes are rented. Your quote comes after we have looked inside the box.',
+    'Silverton was laid out on skinny lots, so its houses run deep and narrow, and the hallway down the middle often gets one small globe. Swapping that globe or adding a second light hinges on three things up in the ceiling: what the old box can bear, if a ground conductor reached it, and if wiring already runs there. Census numbers say the typical house went up around 1959, and a bit over half of the homes are rented, so the owner often signs off on the work. Your quote comes after we have looked inside the box.',
   commonIntro:
     'Owners of village houses and the three- and four-unit buildings along the side streets bring us jobs like these.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Silverton',
-        body: 'LED fixtures put out clean, even light while pulling far less from the meter, and they stay cool and go years between bulb swaps. Narrow rooms reward good placement more than raw brightness. Put task light along the kitchen counter, hang the dining piece over the table rather than mid-room, and give a living room a softer layer at the edges to go with the overhead.',
+        body: 'LED fixtures put out clean, even light while pulling far less from the meter, and they stay cool and go years between bulb swaps. In a narrow room, good placement matters more than raw brightness, so we put task light along the kitchen counter, hang the dining piece over the table rather than mid-room, and give a living room a softer layer at the edges to go with the overhead.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians open the box, test for a ground and read the old wiring before your fixture leaves its carton. It hangs from hardware rated for it, gets wired to code, and the figure is agreed first.',
+      'Licensed electricians open the box, test for a ground and read the old wiring before your fixture leaves its carton. What they find decides how it goes up: the fixture hangs from hardware rated for it and gets wired to code, at a figure agreed before any work starts.',
     sharedFaqs: [
       {
         q: 'What sets the price of hanging a light fixture in Silverton?',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'Do LED fixtures suit a house built around 1959?',
-        a: 'They suit it well. Modern fixtures are designed around LED bulbs, which give steady light, ask less of older circuits, barely warm up and seldom burn out, so the step stool stays in the closet. Swapping fixtures is a simple way to trim what lighting costs you.',
+        a: 'They suit it well. Modern fixtures are designed around LED bulbs, which give steady light, ask less of older circuits, barely warm up and seldom burn out, so the step stool stays in the closet. Because those bulbs draw so little, swapping fixtures is also a simple way to trim what lighting costs you.',
       },
     ],
   },

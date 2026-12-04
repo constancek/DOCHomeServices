@@ -14,7 +14,7 @@ export const kenwood: LocationServiceCopy = {
     },
     {
       q: 'My apartment in Kenwood is still without power after a storm, so who fixes it?',
-      a: 'The landlord or management office handles it. Write to them about the outage, attach any outside photos, and keep what you send. Under ORC 5321.04 an Ohio landlord has to keep the electrical systems furnished with your unit safe and working. They call us, we restore the service, and the lease never comes into it.',
+      a: 'The landlord or management office handles it, because under ORC 5321.04 an Ohio landlord has to keep the electrical systems furnished with your unit safe and working. Write to them about the outage, attach any outside photos, and keep what you send. They call us, we restore the service, and the lease never comes into it.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Kenwood',
-        body: 'From the front step you can see lit windows on both sides of the street, none of them yours. That nearly always means the storm broke something on the homeowner’s side. Utility crews repair their part of the system, and their part ends where the meter plugs in. A meter base hanging off the siding or a mast bent double is not something they will energise, so the house is left disconnected. We photograph it, rebuild what broke and file the electrical permit with Inspection Bureau, Inc. (IBI), the inspector for Sycamore Township. IBI checks the work, the utility sets the meter, and we power the house back up.',
+        body: 'From the front step you can see lit windows on both sides of the street, none of them yours, and that nearly always means the storm broke something on the homeowner’s side. Utility crews repair their part of the system, and their part ends where the meter plugs in. They will not energize a meter base hanging off the siding or a mast bent double, so the house is left disconnected until that is fixed. We photograph it, rebuild what broke and file the electrical permit with Inspection Bureau, Inc. (IBI), the inspector for Sycamore Township. IBI checks the work, the utility sets the meter, and we power the house back up.',
       },
       {
         title: 'Storm Safety Before the Repair in Kenwood',
-        body: 'Consider any wire you see down in Kenwood to be carrying current. Nobody goes near it, the kids and the dog come indoors, and the branch on top of it stays put. Phone 911 and the utility about it, because electricians are not the people for a downed line. Generators are fine in the open air, feeding the fridge over a cord. Connecting one to the panel or an outlet with no transfer switch lets current flow back onto the street wires, which can kill a lineworker. If the main breaker drops again, leave it. Get us booked for the mast or meter before you rake.',
+        body: 'Consider any wire you see down in Kenwood to be carrying current. Nobody goes near it, the kids and the dog come indoors, and the branch on top of it stays where it fell. Phone 911 and the utility about it, because a downed line is the utility’s to handle and electricians are not the people for it. If you run a generator while you wait, keep it in the open air and feed the fridge over a cord. Connecting one to the panel or an outlet with no transfer switch lets current flow back onto the street wires, which can kill a lineworker trying to restore power. If the main breaker drops again, leave it off rather than forcing it back. Get us booked for the mast or meter before you start raking up the yard.',
       },
       {
         title: 'Surge Damage After a Storm in Kenwood',
-        body: 'Storms often cost more in burnt-out electronics than in the outage. Lightning close to the service pushes a spike down the wires, and we tend to find it afterward in televisions, ranges, the furnace’s control board and the heat pump inverter, and now and then in condo panels. The cheapest protection we install is a whole-home surge protector at the panel. Fit it while the service is already apart and it rides on the same visit.',
+        body: 'Storms often cost more in burnt-out electronics than in the outage. Lightning close to the service pushes a spike down the wires, and we tend to find it afterward in televisions, ranges, the furnace’s control board and the heat pump inverter, and now and then in condo panels. The cheapest protection we install is a whole-home surge protector at the panel, and fitting it while the service is already apart lets it ride on the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Kenwood Call Us After a Storm',

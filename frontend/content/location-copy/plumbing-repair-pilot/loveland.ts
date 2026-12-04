@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Most of Loveland sits on the hills above the Little Miami, in fairly recent houses and apartments. Census figures put the median year built at 1985, and close to three in five homes went up in 1980 or later, so the trouble is usually a fixture valve, a joint or a laundry connection rather than the pipe itself. A quarter of homes are in buildings of five or more units, where one leak can reach two households. Renters go through management, and owners get a fixed figure up front.',
   emergencyParagraph:
-    'If a supply tube bursts behind a toilet, water spreads across the floor and works into the unit or room below, with more harm each hour. Shut the main, and keep older family members away from slick floors. Below freezing, lines in outside walls can split. In Loveland, most calls are handled the same day, weekends included.',
+    'If a supply tube bursts behind a toilet, water spreads across the floor and works into the unit or room below, with more harm each hour. Shut the main right away, and keep older family members off the slick floors. Cold snaps bring the same kind of call, since lines in outside walls can split once temperatures drop below freezing. In Loveland, most calls are handled the same day, weekends included.',
   commonIntro:
     'In the hillside houses and apartment complexes of Loveland, the calls usually start with one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Loveland',
-        body: 'Newer construction hides a leak behind drywall or above a finished ceiling, and nobody notices until a stain blooms. In apartment complexes, the household below often spots it first. Over months, a hidden leak can lose tens of thousands of gallons and swell framing and trim. The plumber pins down where the water starts, opens no more than needed, fixes the joint or fixture and tests it under flow. Caught early, a slow drip in Loveland stays a small repair instead of a ceiling job, and mold never gets going.',
+        body: 'Newer construction hides a leak behind drywall or above a finished ceiling, and nobody notices until a stain blooms; in apartment complexes, the household below often spots it first. That delay is the costly part, because over months a hidden leak can lose tens of thousands of gallons and swell framing and trim. The plumber pins down where the water starts, opens no more than needed, fixes the joint or fixture and tests it under flow. Caught early, a slow drip in Loveland stays a small repair instead of a ceiling job, and mold never gets going.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Loveland',
@@ -46,7 +46,7 @@ export const loveland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a plumbing repair visit handle in Loveland?',
-        a: 'Toilet and sink repairs, shower and tub valve swaps, pressure trouble, slow drains, leak tracing and hooking up dishwashers and washing machines. In the newer houses and apartment complexes here, fittings and fixture valves account for most calls, and the truck carries parts for a first-visit fix.',
+        a: 'It handles toilet and sink repairs, shower and tub valve swaps, pressure trouble, slow drains, leak tracing and hooking up dishwashers and washing machines. In the newer houses and apartment complexes here, fittings and fixture valves account for most calls, so the truck carries parts for a first-visit fix.',
       },
       {
         q: 'How is the cost of plumbing repair set in Loveland?',

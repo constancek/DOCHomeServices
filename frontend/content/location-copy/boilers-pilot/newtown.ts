@@ -29,11 +29,11 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Turn the thermostat up past room temperature in heat mode. Make sure the switch near the boiler is on. Feel each radiator; one that is only warm down low needs its air let out with a key. Afterward, glance at the gauge, and add water to a hot water system if the needle sits low. Heat back on means the problem is solved without us. Pressure that falls again, a puddle, banging, a lockout light or a yellow, lazy flame means book a visit. If you smell gas, walk out, touch no switches, and phone the gas company or 911 from the yard.',
+        body: 'Before you book, turn the thermostat up past room temperature in heat mode and make sure the switch near the boiler is on. Then feel each radiator, since one that is only warm down low needs its air let out with a key. Afterward, glance at the gauge, and add water to a hot water system if the needle sits low. Heat back on means the problem is solved without us. Pressure that falls again, a puddle, banging, a lockout light or a yellow, lazy flame all point past what those checks can fix, so book a visit. If you smell gas, walk out, touch no switches, and phone the gas company or 911 from the yard.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Newtown?',
-        body: 'The date on the boiler’s nameplate is the one that counts, not the date on the deed. Parts like a circulator, an igniter, a zone valve or an expansion tank are ordinary fixes on a boiler that isn’t leaking. Water coming from the heat exchanger, a cracked section, or a boiler that needs us winter after winter changes the talk: you get a replacement quote set beside the repair quote, plus financing if you want it. Book a fall tune-up. It runs 60 to 90 minutes and covers pressure, the expansion tank, safety switches, burner, flue, any drips, and bleeding air from each radiator.',
+        body: 'The date on the boiler’s nameplate is the one that counts, not the date on the deed. Parts like a circulator, an igniter, a zone valve or an expansion tank are ordinary fixes on a boiler that isn’t leaking. Water coming from the heat exchanger, a cracked section, or a boiler that needs us winter after winter changes the talk: you get a replacement quote set beside the repair quote, plus financing if you want it. To keep a sound boiler on the repair side of that line, book a fall tune-up. It runs 60 to 90 minutes and covers pressure, the expansion tank, safety switches, burner, flue, any drips, and bleeding air from each radiator.',
       },
     ],
     whyTitle: 'Why Newtown Homeowners Call Us',

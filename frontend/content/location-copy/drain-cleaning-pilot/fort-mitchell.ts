@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Along Dixie Highway in Fort Mitchell, a prewar house with an iron stack can sit a block from an apartment building on one shared stack. Census figures put the median home at 1971, with about one in six built before 1940, and over a third of homes are in buildings of three or more units. Four in ten households rent. The older houses bring basement floor drains and laterals that roots have found, and the buildings bring shared-stack clogs. Tenants report to management, and owners approve the flat rate first.',
+    'Along Dixie Highway in Fort Mitchell, a prewar house with an iron stack can sit a block from an apartment building on one shared stack. Census figures put the median home at 1971, with about one in six built before 1940, and over a third of homes are in buildings of three or more units. The older houses bring basement floor drains and laterals that roots have found, and the buildings bring shared-stack clogs. With four in ten households renting, who books the visit matters: tenants report to management, and owners approve the flat rate first.',
   emergencyParagraph:
-    'Sewage backing out of a basement floor drain or into a lower apartment is a hazard to small children and anyone with a weakened immune system, so keep them out of the room. Stop all flushing and running water. Each hour lets more soak into floors and drywall. We have most backups open the same day, weekends included.',
+    'Sewage backing out of a basement floor drain or into a lower apartment is a hazard to small children and anyone with a weakened immune system, so keep them out of the room. Stop all flushing and running water, because every hour it keeps flowing lets more soak into floors and drywall. We have most backups open the same day, weekends included.',
   commonIntro:
     'Old houses and apartment buildings share the blocks off Dixie Highway in Fort Mitchell, and these drain warnings show up in both.',
   localFaqs: [
@@ -41,7 +41,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Fort Mitchell',
-        body: 'Chemical drain products melt a narrow tunnel through a clog and leave most of the grease and hair where it was. They eat at pipe as well, and the iron drains under older houses in Fort Mitchell take it worst. We clean with a cable or a water jet, remove the buildup itself and leave nothing corrosive behind in your plumbing. That clean pipe also stays open longer.',
+        body: 'Chemical drain products melt a narrow tunnel through a clog and leave most of the grease and hair where it was, so the drain slows again soon after. They eat at pipe as well, and the iron drains under older houses in Fort Mitchell take it worst. We clean with a cable or a water jet instead, removing the buildup itself and leaving nothing corrosive behind in your plumbing, and because the pipe wall ends up truly clean, it stays open longer.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Drain Cleaning',
@@ -58,7 +58,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         q: 'Why do my drains keep clogging in Fort Mitchell?',
-        a: 'Usually because the last clearing left grease, hair, soap and food clinging to the pipe, and fresh waste stuck to it. In older lines, roots or a cracked, sagging section can be to blame. A camera inspection tells which one it is.',
+        a: 'Usually because the last clearing left grease, hair, soap and food clinging to the pipe, and fresh waste sticks to what remains. In older lines, roots or a cracked, sagging section can be to blame instead. A camera inspection tells which one it is, so the next clearing goes after the real cause.',
       },
     ],
   },

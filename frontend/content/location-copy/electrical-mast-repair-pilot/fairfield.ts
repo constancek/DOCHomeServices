@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Fairfield is mostly streets from the 1960s and 1970s, with 1980s and 1990s subdivisions around them, and the median house was built in 1978, Census figures show. A ranch from that stretch usually has a stubby mast and its first run of cable, so the trouble tends to start with a branch hanging on the drop, not old age. A quarter of homes are in apartment buildings and over a third of households rent. We look the service over and quote one flat figure before touching it.',
+    'Fairfield is mostly streets from the 1960s and 1970s, with 1980s and 1990s subdivisions around them, and the median house was built in 1978, Census figures show. A ranch from that stretch usually has a stubby mast and its first run of cable, so the trouble tends to start with a branch hanging on the drop, not old age. A quarter of homes are in apartment buildings and over a third of households rent, and in those the owner books the work. Whoever calls, we look the service over and quote one flat figure before touching it.',
   emergencyParagraph:
     'A mast knocked crooked by a falling branch, a weatherhead throwing sparks or only part of the house still lit is a same-day problem. Treat any wire on the ground as live, stay far from it and ring your utility. On the house side we reach most callers that same day, and weekends are no different.',
   commonIntro: 'Across the ranch houses and subdivisions of Fairfield, owners tend to spot one of these:',
@@ -17,7 +17,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'What should a renter in Fairfield do about a leaning mast?',
-      a: 'Send the landlord or manager a written note and keep your own copy. Ohio’s statute, ORC 5321.04, makes the owner keep supplied electrical fixtures and systems in good and safe working order, a mast included. We fix masts, not leases. The owner calls us in, and after that we plan access around your schedule.',
+      a: 'Send the landlord or manager a written note and keep your own copy. Ohio’s statute, ORC 5321.04, makes the owner keep supplied electrical fixtures and systems in good and safe working order, a mast included, so the repair is theirs to arrange. We fix masts, not leases, and once the owner calls us in, we plan access around your schedule.',
     },
   ],
   overrides: {
@@ -36,11 +36,11 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Fairfield',
-        body: 'Wind and falling branches cause most of the mast work we do in Fairfield. The service drop is anchored at both ends. When a branch hangs on it, the pole barely notices and the short mast on your roof takes the whole pull. Once the mast tips, the boot around the roof hole and the clamp holding the drop start to let go, water finds the gap, and the utility won’t restore service in that state. Storm damage on your side goes to your homeowner’s insurance, not the utility. After a blow, check from the driveway for a tipped mast, a loose weatherhead or a crooked meter box.',
+        body: 'Wind and falling branches cause most of the mast work we do in Fairfield. The service drop is anchored at both ends, so when a branch hangs on it, the pole barely notices and the short mast on your roof takes the whole pull. Once the mast tips, the boot around the roof hole and the clamp holding the drop start to let go, water finds the gap, and the utility won’t restore service in that state. Because that damage sits on your side, it goes to your homeowner’s insurance, not the utility. After a blow, check from the driveway for a tipped mast, a loose weatherhead or a crooked meter box.',
       },
       {
         title: 'The Utility’s Side and Yours in Fairfield',
-        body: 'Everything from the weatherhead down to the meter box, pipe and cable included, is the homeowner’s to repair. Your utility’s crew comes twice. The first visit cuts the service and the second restores it, with our work and an inspection sandwiched between. Our part rarely runs past a single day. Since the power can’t come back until the inspector passes it, we put the permit in the day you book.',
+        body: 'Everything from the weatherhead down to the meter box, pipe and cable included, is the homeowner’s to repair. Your utility’s crew comes twice, once to cut the service and again to restore it, with our work and an inspection sandwiched between. Our part rarely runs past a single day, so the inspection is the piece most likely to stretch the wait. Since the power can’t come back until the inspector passes it, we put the permit in the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Mast Repair',

@@ -4,7 +4,7 @@ export const dayHeights: LocationServiceCopy = {
   localParagraph:
     'Every home counted in Day Heights is a detached house, per Census figures, and the median one dates to 1969. That shapes a tankless install here. The heater usually sits in a basement near the furnace, venting into the same chimney, so the new unit needs a separate vent through an outside wall and often a larger gas supply from the meter. An electric house built in the 1960s may also need panel work. Owners decide for themselves, and the flat price is settled before we begin.',
   emergencyParagraph:
-    'Unit spraying or dripping: the cold-water valve closes first, then its gas or power. Any gas odor: leave the house with lights as they are, relight nothing, phone from the lawn. Carbon monoxide detector sounding: people out first. A newborn or aging parent with no hot water moves up our list; most visits happen that day, weekends too.',
+    'If the unit is spraying or dripping, close the cold-water valve first, then its gas or power. With any gas odor, leave the house with the lights as they are, relight nothing and phone from the lawn. When a carbon monoxide detector sounds, get people out first. A newborn or aging parent with no hot water moves up our list, and most visits happen that day, weekends too.',
   commonIntro:
     'These are the jobs we see most on tankless units in Day Heights:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Day Heights',
-        body: 'On a 1960s house in Day Heights, the tank usually sits by the furnace and shares its chimney. A wall-hung tankless heater can’t, so it gets its own flue pipe through the siding, and the fuel line often needs upsizing from the meter. In return, water heats as it’s drawn and a full morning of showers doesn’t outrun it. How many fixtures you open together, plus the breaker box on an electric house, settles the size. Clermont County Public Health issues the plumbing permit; we file it. Two people with a healthy tank, or a long gas run for little gain, means keep a tank.',
+        body: 'On a 1960s house in Day Heights, the tank usually sits by the furnace and shares its chimney. A wall-hung tankless heater can’t share it, so it gets its own flue pipe through the siding, and the fuel line often needs upsizing from the meter to feed it. What you get in return is water heated as it’s drawn, so a full morning of showers doesn’t outrun it. The size comes down to how many fixtures you open together, plus the breaker box on an electric house. Clermont County Public Health issues the plumbing permit, and we file it. For two people with a healthy tank, or where a long gas run brings little gain, keeping a tank makes more sense.',
       },
       {
         title: 'Tankless Water Heater Repair in Day Heights, and When You Don’t Need It',
-        body: 'A flashlight can save a visit. Look for a fuel valve handle turned across the pipe, or a breaker flipped. Gas units also need a live outlet for their board, so a GFCI that popped or a blink in the power leaves the display blank. Grit on the cold inlet strainer slows things; rinse it. A tap opened a hair won’t register, and a few cold seconds when showers follow one another are normal. Fault codes that return, water that won’t settle, a heater quitting partway through a shower, ignition or flame sensor faults, scale, or seepage at the valves mean a visit. We quote fixing and replacing.',
+        body: 'A flashlight can save a visit. Look for a fuel valve handle turned across the pipe, which means the gas is shut, or a breaker that has flipped. Gas units also need a live outlet for their control board, so a GFCI that popped or a blink in the power leaves the display blank. When the flow seems weak, grit on the cold inlet strainer is a likely cause, and rinsing it usually helps. A tap opened a hair won’t register with the unit, and a few cold seconds when showers follow one another are normal. Fault codes that return, water that won’t settle, a heater quitting partway through a shower, ignition or flame sensor faults, scale, or seepage at the valves all mean a visit, and we quote fixing alongside replacing so you can compare.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Day Heights',

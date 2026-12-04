@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'Maineville is young housing. Census figures give a median build date of 2004, with 54.5% of homes from 2000 on, and electricity heats 52.6% of them. So the mini-splits we fix here mostly sit in a bonus room above the garage, a sunroom off the deck or a basement finished after move-in, often running in heat mode through the winter too. Many were installed during that building wave and are reaching the age where single parts wear out. We diagnose, quote a flat figure and wait for your go-ahead.',
   emergencyParagraph:
-    'January nights near Cincinnati bottom out around 23F on NOAA normals, so a head that heats a bonus room or basement bedroom can’t sit dead for long. Infants, older family members and anyone unwell are most exposed. If water pours from the head or the breaker trips again, leave it off. Most calls get a same-day visit, weekends included.',
+    'January nights near Cincinnati bottom out around 23F on NOAA normals, so a head that heats a bonus room or basement bedroom can’t sit dead for long, least of all with infants, older family members or anyone unwell in the house. If water pours from the head or the breaker trips again, leave it off. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Ductless repairs in Maineville are nearly all in houses built since the 1980s, where a head was added to a room the main system shortchanges. These four lead the list.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Before you book, spend a few moments on the basics. Load new batteries into the remote and make sure it shows cool, heat or dry; fan only won’t touch the temperature. Your breaker should be on, and so should the pull-out disconnect mounted near the outdoor unit. The head’s front cover tips up to reveal the mesh filters, which you can wash and air dry. In winter, knock snow away from the outdoor unit, and keep grass clippings off it in summer. Following an outage, a short spell with the breaker off often resets things. Leaks, iced copper and codes that return mean book us.',
+        body: 'Before you book, spend a few moments on the basics. Load new batteries into the remote and make sure it shows cool, heat or dry; fan only won’t touch the temperature. Your breaker should be on, and so should the pull-out disconnect mounted near the outdoor unit. The head’s front cover tips up to reveal the mesh filters, which you can wash and air dry. In winter, knock snow away from the outdoor unit, and keep grass clippings off it in summer. Following an outage, a short spell with the breaker off often resets things. Leaks, iced copper and codes that keep coming back are faults those basics won’t fix, so that is the point to book us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Maineville',
@@ -38,7 +38,7 @@ export const maineville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Newer houses in Maineville lean heavily on electric heat, and we repair the ductless systems that supplement it. Technicians are licensed, insured and drug-tested, and you see a flat rate before we begin.',
+      'Newer houses in Maineville lean heavily on electric heat, and when the ductless system that supplements it stops working, we repair it. The technician who comes out is licensed, insured and drug-tested, and you see a flat rate before any work begins.',
     sharedFaqs: [
       {
         q: 'How much does mini-split repair cost in Maineville?',

@@ -8,7 +8,7 @@ export const northFairmount: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is it worth rewiring a rental house in North Fairmount between tenants?',
-      a: 'Usually, since an empty house lets us open walls without working around furniture. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures that came with the rental in good and safe working order. We rewire houses, not leases. Tenants should raise any problem with the landlord in writing.',
+      a: 'Usually, since an empty house lets us open walls without working around furniture. It also lines up with the owner’s duty: under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures that came with the rental in good and safe working order. We rewire houses, not leases, and once a new tenant moves in, any problem should go to the landlord in writing.',
     },
     {
       q: 'Can the original wiring shock somebody in North Fairmount?',
@@ -31,11 +31,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in North Fairmount',
-        body: 'Readings from the meter set the scope, not the year on the deed. In North Fairmount, partial work usually looks like a bedroom whose outlets keep failing, a kitchen counter given its own lines, or two-slot receptacles changed to grounded ones. Once knob-and-tube or cloth cable shows up in every room, we quote a whole-home rewire beside the partial, and a panel upgrade if the old panel can’t take the extra circuits. The owner chooses. Before booking, press the reset buttons on the GFCIs by the sinks and in the basement, because one tripped GFCI can black out outlets elsewhere. A lone dead outlet is often just a failed outlet.',
+        body: 'Readings from the meter set the scope, not the year on the deed. In North Fairmount, partial work usually looks like a bedroom whose outlets keep failing, a kitchen counter given its own lines, or two-slot receptacles changed to grounded ones. Once knob-and-tube or cloth cable shows up in every room, we quote a whole-home rewire beside the partial, and a panel upgrade if the old panel can’t take the extra circuits, and the owner chooses. Some problems are smaller than they look, so before booking, press the reset buttons on the GFCIs by the sinks and in the basement, because one tripped GFCI can black out outlets elsewhere. A lone dead outlet is often just a failed outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in North Fairmount',
-        body: 'Owner-occupants nearly always stay put, and the job moves through the house a room at a time with warning before each shutoff. Our written scope shows exactly where the plaster gets opened. Landlords tend to schedule us between leases. For Cincinnati addresses, Inspection Bureau, Inc. (IBI) handles review and inspection of electrical permits, and our office applies and books the final visit.',
+        body: 'Owner-occupants nearly always stay put during a rewire, so the job moves through the house a room at a time with warning before each shutoff, and our written scope shows exactly where the plaster gets opened. Landlords tend to schedule us between leases. Either way, the permit side is handled for you: for Cincinnati addresses, Inspection Bureau, Inc. (IBI) handles review and inspection of electrical permits, and our office applies and books the final visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North Fairmount Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I rewire an old house myself in North Fairmount?',
-        a: 'Old cable may be live and is often spliced into runs nobody mapped, and the code leaves little slack. One error can hide a fire hazard or shock risk, fail inspection and give an insurer grounds to argue. Licensed electricians are trained in grounding and load balance. Flipping a breaker or GFCI back on is a sensible first step.',
+        a: 'Old cable may be live and is often spliced into runs nobody mapped, and the code leaves little slack. One error can hide a fire hazard or shock risk, fail inspection and give an insurer grounds to argue, and the grounding and load balance that prevent those problems are what licensed electricians are trained in. Flipping a breaker or GFCI back on is a sensible first step.',
       },
     ],
   },

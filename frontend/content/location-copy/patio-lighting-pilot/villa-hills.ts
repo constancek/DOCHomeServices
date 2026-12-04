@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Villa Hills',
-        body: 'Out back in Villa Hills, you’ll usually find either a poured slab or a wood deck, and each lights differently. On a deck, under-rail lights and lights set into the boards or risers trace the edges without glare. On a slab, step and path lights show the way out to the yard, and an accent light can pick out a tree or planting bed beside it. Hanging lights over the table go up on a cable with strain relief. A covered spot takes damp-rated fixtures, and open sky takes wet-rated ones. If a patio light stops working, try the GFCI reset and the switch first.',
+        body: 'Out back in Villa Hills, you’ll usually find either a poured slab or a wood deck, and each lights differently. On a deck, under-rail lights and lights set into the boards or risers trace the edges without glare. On a slab, step and path lights show the way out to the yard, and an accent light can pick out a tree or planting bed beside it. Hanging lights over the table go up on a cable with strain relief. A covered spot takes damp-rated fixtures, and open sky takes wet-rated ones. Should a patio light stop working later, try the GFCI reset and the switch first.',
       },
       {
         title: 'Patio Lighting Layouts in Villa Hills',

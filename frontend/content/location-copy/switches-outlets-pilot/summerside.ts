@@ -4,7 +4,7 @@ export const summerside: LocationServiceCopy = {
   localParagraph:
     'In Summerside, almost nine in ten homes were built from 1960 through 1999, and the Census median is 1981. Those houses came with grounded receptacles, so we mostly see worn devices, a bath or garage that never got a GFCI, and kitchens short on outlets for the appliances people own now. A bit over a third of homes are rented, many in apartment buildings. Our electricians test the device, the line and the panel, own up when a reset settles it, and quote before starting.',
   emergencyParagraph:
-    'Heat, crackling, smoke or a scorched smell from a switch or receptacle, a shock from one, a melted plug and a breaker that flips again after a reset get us out the same day on most calls, weekends included. Switch that circuit off only from a dry spot, touching nothing hot. If there’s smoke, leave, then call 911.',
+    'Heat, crackling, smoke or a scorched smell from a switch or receptacle, a shock from one, a melted plug or a breaker that flips again after a reset all get us out the same day on most calls, weekends included. While you wait, switch that circuit off, but only from a dry spot and without touching anything hot. If there’s smoke, leave the house, then call 911.',
   commonIntro:
     'Across the 1960s-to-1990s houses and apartment buildings of Summerside, calls usually start with one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Summerside',
-        body: 'Code requires ground-fault protection by the kitchen counter, in bathrooms, garages and basements, and on outdoor receptacles. Many houses in Summerside were built while those rules were still arriving one room at a time, so the hall bath may have a GFCI while the main bath doesn’t, and older units can wear out. We test each one. Inside, the GFCI balances what leaves on the hot wire against what returns on the neutral, and a shortfall, possibly current crossing a person, makes it open the circuit at once. It reads that leak, never water. USB receptacles fit desks, nightstands and counters.',
+        body: 'Code requires ground-fault protection by the kitchen counter, in bathrooms, garages and basements, and on outdoor receptacles. Many houses in Summerside were built while those rules were still arriving one room at a time, so the hall bath may have a GFCI while the main bath doesn’t, and older units can wear out. We test each one. Inside, the GFCI balances what leaves on the hot wire against what returns on the neutral, and a shortfall, possibly current crossing a person, makes it open the circuit at once. It reads that leak, never water. If you want USB receptacles at desks, nightstands or counters, they can be added to the same quote.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Summerside',

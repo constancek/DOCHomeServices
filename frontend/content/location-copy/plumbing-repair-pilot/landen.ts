@@ -4,7 +4,7 @@ export const landen: LocationServiceCopy = {
   localParagraph:
     'In Landen, most houses rose during one long building boom, so their factory-installed plumbing parts are wearing out on roughly the same schedule. Census counts put the median home at 1985, with about seven in ten built across the 1980s and 1990s. Owners live in the large majority, and a slice are attached homes where water can seep through a party wall. Fill valves, faucet cartridges and shower mixers top our list. We pin down the failed part, set a firm price and begin after you agree.',
   emergencyParagraph:
-    'A ruptured supply tube or an overflowing upstairs toilet sends water through the ceiling, and the harm grows by the hour. In attached homes it may reach the neighbors. Shut the main valve and help older relatives around wet floors. Below freezing, lines in exterior walls can split. Most calls are fixed same-day, weekends included.',
+    'A ruptured supply tube or an overflowing upstairs toilet sends water through the ceiling, and the harm grows by the hour, reaching the neighbors in attached homes. Shut the main valve and help older relatives around wet floors. Cold snaps bring their own risk, because below freezing, lines in exterior walls can split. Most calls are fixed same-day, weekends included.',
   commonIntro:
     'Across the detached and attached homes of Landen, these warning signs come up most:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Landen',
-        body: 'Leaks here usually start at a wax ring, a supply fitting or a shower valve and travel inside drywall or beneath an upstairs floor before anyone notices. With attached homes, the stain may appear next door first. A concealed leak can waste tens of thousands of gallons, swelling subfloors and spotting ceilings all along. We locate the source by testing the fixtures and lines nearest the damage, open only what the repair needs and fix it there. Early repair keeps mold out of the walls.',
+        body: 'Leaks here usually start at a wax ring, a supply fitting or a shower valve and travel inside drywall or beneath an upstairs floor before anyone notices, and with attached homes the stain may appear next door first. All the while, a concealed leak can waste tens of thousands of gallons, swelling subfloors and spotting ceilings. Since the water rarely shows up where it started, we locate the source by testing the fixtures and lines nearest the damage, open only what the repair needs and fix it there. Catching it early keeps mold out of the walls.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Landen',
-        body: 'One faucet running thin usually points to a clogged aerator, and rinsing it often brings flow back. Weak pressure through the entire house points to a failing valve or the main supply line. A sink that clogs soon after clearing has either a trap problem or a deeper restriction. We find which, balance pressure across fixtures and offer preventive visits so the next worn part gets caught early.',
+        body: 'One faucet running thin usually points to a clogged aerator, and rinsing it often brings flow back. Weak pressure through the entire house points to a failing valve or the main supply line. A sink that clogs soon after clearing has either a trap problem or a deeper restriction. In Landen, our plumbers find which of these you’re dealing with and balance pressure across fixtures, and we offer preventive visits so the next worn part gets caught early.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers work out why a part failed and explain it before starting any work. A firm price comes first, a single visit settles most repairs, and we can usually arrive that same day.',
+      'Licensed plumbers work out why a part failed and explain it before starting any work, so the firm price you get first is built on the actual fault. We can usually arrive that same day, and a single visit settles most repairs.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover in Landen?',

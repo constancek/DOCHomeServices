@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'For a plumber, Loveland Park is really two neighborhoods sharing one name. Census figures put the median build year at 1990, yet close to three in ten homes come from the years right after the war, many on the wooded river lots the Enquirer once gave away with subscriptions. One call is a worn supply line in an older house, the next a burst tank in a newer one. Over nine in ten homes are detached and mostly owner-occupied. We stop the water, then price the repair.',
+    'For a plumber, Loveland Park is really two neighborhoods sharing one name. Census figures put the median build year at 1990, yet close to three in ten homes come from the years right after the war, many on the wooded river lots the Enquirer once gave away with subscriptions. That split shows up in the calls, so one is a worn supply line in an older house and the next a burst tank in a newer one. Over nine in ten homes are detached and mostly owner-occupied. Whichever house it is, we stop the water, then price the repair.',
   emergencyParagraph:
-    'Every hour a ruptured line drips onto a finished room, or sewage creeps toward a play area, the drying-out bill climbs. NOAA normals give Cincinnati about 100 freezing nights a year, plenty of chances for pipe in an outside wall to crack. On both sides of the county line, most calls in Loveland Park get a plumber the same day.',
+    'Every hour a ruptured line drips onto a finished room, or sewage creeps toward a play area, the drying-out bill climbs. Winter adds to the risk, since NOAA normals give Cincinnati about 100 freezing nights a year, plenty of chances for pipe in an outside wall to crack. With the clock running like that, most calls in Loveland Park get a plumber the same day, on both sides of the county line.',
   commonIntro:
     'In Loveland Park, postwar houses on the old river lots sit beside homes built since 1980, and these emergencies show up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Loveland Park',
-        body: 'Out in the newer half, the usual call is a tank leaking from its base or a family stuck with cold showers, so we patch the heater or fit a tank or tankless unit before the day is out where we can. If sewage gurgles up into a tub while other drains slow too, the main has choked, and we cut through the blockage and scope the line when clogs keep coming back. Toilets that never quit and pressure that suddenly sags also count. Everything gets safe and usable first, and the permanent repair follows.',
+        body: 'Out in the newer half, the usual call is a tank leaking from its base or a family stuck with cold showers, so we patch the heater or fit a tank or tankless unit before the day is out where we can. If sewage gurgles up into a tub while other drains slow too, the main has choked, and we cut through the blockage and scope the line when clogs keep coming back. Toilets that never quit and pressure that suddenly sags count as urgent too, and on every one of these calls we make things safe and usable first, then follow with the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Loveland Park',

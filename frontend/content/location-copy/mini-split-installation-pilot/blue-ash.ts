@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Blue Ash did most of its building in the 1970s and 1980s. Census figures give a median year built of 1981, and the 1980s alone produced 27.6% of today’s homes, so ducted forced air is the starting point in most houses. Ductless comes in for what that system was never drawn to serve, like a garage bonus room, a sunroom or an addition. Renters, in 35.1% of homes, go through the owner. You get a fixed figure first, and a duct fix when it beats new equipment.',
+    'Blue Ash did most of its building in the 1970s and 1980s. Census figures give a median year built of 1981, and the 1980s alone produced 27.6% of today’s homes, so ducted forced air is the starting point in most houses. Ductless comes in for the spaces that system was never drawn to serve, like a garage bonus room, a sunroom or an addition. Renters live in 35.1% of homes, and for them the decision goes through the owner. In every case you get a fixed figure first, and when a duct fix beats new equipment, that is what we quote.',
   commonIntro:
     'Across the 1970s and 1980s subdivisions of Blue Ash, here are the spaces that most often get a ductless head:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Blue Ash',
-        body: 'One troublesome room takes one head on a dedicated condenser. A sunroom and an office at opposite ends can still share one multi-zone condenser, each head with its own setting. We run a load figure for each room against a Cincinnati summer; when a head is oversized it satisfies the thermostat in minutes and leaves humidity hanging. Heads go up high, away from bookcases and blinds. Condensers sit on a leveled pad by the foundation. Copper and the drain line exit through a small hole under a cover, and a breaker of its own feeds the system.',
+        body: 'One troublesome room takes one head on a dedicated condenser, while a sunroom and an office at opposite ends can still share one multi-zone condenser, each head with its own setting. Either way we run a load figure for each room against a Cincinnati summer, because an oversized head satisfies the thermostat in minutes and leaves humidity hanging. Heads go up high, away from bookcases and blinds, and condensers sit on a leveled pad by the foundation. Copper and the drain line exit through a small hole under a cover, and a breaker of its own feeds the system.',
       },
       {
         title: 'Financing a Mini-Split in Blue Ash',

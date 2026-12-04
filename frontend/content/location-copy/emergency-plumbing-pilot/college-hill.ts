@@ -4,7 +4,7 @@ export const collegeHill: LocationServiceCopy = {
   localParagraph:
     'In College Hill, drains cause as many emergencies as pipes do. Census counts put a third of the housing at 1939 or older, and much of the rest is mid-century, so older houses here may still empty through cast iron. Detached houses make up about half the stock, renters about half the households, and some of those renters live in large apartment blocks. Whatever is flooding, we halt it first, and the repair waits on your okay of a flat price.',
   emergencyParagraph:
-    'Wastewater bubbling from a drain the kids use, or a pipe failing above finished space, gets uglier by the hour. NOAA normals give the area about 100 freezing nights a year. Should you smell gas, get out and reach the gas utility or 911 from the sidewalk. Most callers in College Hill see a plumber that day, Sundays too.',
+    'Wastewater bubbling from a drain the kids use, or a pipe failing above finished space, gets uglier by the hour. Frozen pipes add to the risk here, since NOAA normals give the area about 100 freezing nights a year. If you smell gas, get out and reach the gas utility or 911 from the sidewalk. Most callers in College Hill see a plumber that day, Sundays too.',
   commonIntro:
     'These are the emergencies older houses and apartment buildings in College Hill call us about most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in College Hill',
-        body: 'Shut off the main. Older houses in College Hill tend to have it close to the floor, wherever the water service pokes through the wall. Renters should turn the valve feeding the leaking fixture and let the landlord know at once. No flushing and no running taps, because every drop lands in the backup. Children and pets stay out of any sewage, and rugs and boxes come out of the wet. Someone here stays on the phone with you.',
+        body: 'Shut off the main first. Older houses in College Hill tend to have it close to the floor, wherever the water service pokes through the wall. Renters should turn the valve feeding the leaking fixture and let the landlord know at once. After that, no flushing and no running taps, because every drop lands in the backup. Keep children and pets out of any sewage, and move rugs and boxes out of the wet. Someone here stays on the phone with you while you do it.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in College Hill Call Us for Emergency Plumbing',

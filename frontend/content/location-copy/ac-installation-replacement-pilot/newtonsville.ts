@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Newtonsville, in Wayne Township, is mostly owner-occupied single-family houses from the 1960s through the 1990s, and very few of them burn natural gas. Census figures show just 4.9% on utility gas, with electricity and fuel oil doing the heating. That shapes the install. A new condenser has to match an electric furnace, an oil furnace’s blower or a heat pump’s air handler, and the outdoor unit usually sits in open yard space. You’ll see a firm price before work begins, and a straight answer if a repair makes more sense.',
   emergencyParagraph:
-    'About 21 days a year top 90F out here, according to the National Weather Service, and a house without cooling wears on older parents, small children and anyone with breathing problems. Leave it off if you smell burning or the breaker won’t stay set. With the matching unit in stock, most replacements happen that day, weekends included.',
+    'About 21 days a year top 90F out here, according to the National Weather Service, and a house without cooling wears on older parents, small children and anyone with breathing problems. If you smell burning or the breaker won’t stay set, leave the system off until we arrive. With the matching unit in stock, most replacements happen that day, weekends included.',
   commonIntro:
     'On the lots around Newtonsville, these are the problems that usually end with a new system:',
   localFaqs: [

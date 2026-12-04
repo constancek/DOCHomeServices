@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'In Crescent Springs, whole-house repiping usually targets polybutylene or a string of repeat leaks rather than rusty steel, because most housing here is relatively recent. Census counts put the median house at 1993. Half the housing stock is apartments in complexes of five units or larger, and renters make up a little over four in ten households. So this page is for owners and managers, and for tenants, who should tell the office about drips. After mapping every supply line, we give ownership one written figure to sign first.',
+    'In Crescent Springs, whole-house repiping usually targets polybutylene or a string of repeat leaks rather than rusty steel, because most housing here is relatively recent. Census counts put the median house at 1993. Half the housing stock is apartments in complexes of five units or larger, and renters make up a little over four in ten households, so this page is written for owners and managers, and for tenants, who should tell the office about drips. After mapping every supply line, we give ownership one written figure to sign first.',
   commonIntro:
     'Inside apartment buildings and houses around Crescent Springs, the trouble that ends in a repipe tends to look like this:',
   localFaqs: [
@@ -52,7 +52,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'How is a repipe priced for a home in Crescent Springs?',
-        a: 'Three things move the number, namely square footage, how many sinks, tubs and toilets need lines, and your choice of PEX or copper. Once we have mapped the system, you get it in writing and decide. Phone quotes would only be guesses, and financing is an option.',
+        a: 'Square footage, how many sinks, tubs and toilets need lines, and your choice of PEX or copper are what move the number. A phone quote could only guess at those, so we map the system first and then give you the figure in writing to decide on, with financing as an option.',
       },
     ],
   },

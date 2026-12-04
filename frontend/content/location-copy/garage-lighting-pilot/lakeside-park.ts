@@ -27,11 +27,11 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Lakeside Park',
-        body: 'Most people here choose LED garage lights, which give strong light on modest electricity and outlast old bulbs by a wide margin, so ladders come out less often. Where the garage has no heat, insist on a cold-rated fixture. Northern Kentucky logs about 100 nights a year at or below freezing by NOAA normals for CVG, and some LEDs stall in that chill. We use shop-style lights above a bench, utility fixtures over storage and ceiling-mounted units where the cars sit. The work runs from how you use the room to layout, wiring, placement, mounting and a last test.',
+        body: 'Most people here choose LED garage lights, which give strong light on modest electricity and outlast old bulbs by a wide margin, so ladders come out less often. Where the garage has no heat, insist on a cold-rated fixture, because Northern Kentucky logs about 100 nights a year at or below freezing by NOAA normals for CVG, and some LEDs stall in that chill. The fixture type follows the zone: we use shop-style lights above a bench, utility fixtures over storage and ceiling-mounted units where the cars sit. The work runs from how you use the room to layout, wiring, placement, mounting and a last test.',
       },
       {
         title: 'Garage Lighting Layouts in Lakeside Park',
-        body: 'Light divided among several fixtures across the ceiling outdoes a single stronger bulb in the middle. In an attached garage from the 1960s, we usually set lights over the shelving, the workbench and the parking area, so each zone is lit from more than one side. If the garage has become a hobby room or holds a weight bench, that corner gets light as well. Bright, even coverage keeps tools, hoses and the step into the house visible, so a fall is less likely. Most installs take a few hours.',
+        body: 'Light divided among several fixtures across the ceiling outdoes a single stronger bulb in the middle. In an attached garage from the 1960s, we usually set lights over the shelving, the workbench and the parking area, so each zone is lit from more than one side. If the garage has become a hobby room or holds a weight bench, that corner gets light as well. Bright, even coverage keeps tools, hoses and the step into the house visible, so a fall is less likely. Spreading the light this way doesn’t stretch the job, and most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Lakeside Park',
@@ -44,7 +44,7 @@ export const lakesidePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of garage lighting in Lakeside Park?',
-        a: 'Fixture count, layout, the wiring the garage already has and whether a prewar line out back needs a dedicated circuit. A flat rate is quoted before anything gets installed, and homeowners who qualify can finance the whole job.',
+        a: 'The cost comes down to fixture count, layout, the wiring the garage already has and whether a prewar line out back needs a dedicated circuit. A flat rate is quoted before anything gets installed, and homeowners who qualify can finance the whole job.',
       },
       {
         q: 'How many hours does a garage lighting install usually take?',
@@ -52,7 +52,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'What type of light works best in a garage in Lakeside Park?',
-        a: 'Shop-style LEDs, cold-rated if there’s no heat. Pick roughly 4000K for clean light that skips the blue cast of higher numbers. Labels, paint colours and loose screws on the shelf become far easier to tell apart.',
+        a: 'Shop-style LEDs work best, cold-rated if there’s no heat. Pick roughly 4000K for clean light that skips the blue cast of higher numbers, and labels, paint colors and loose screws on the shelf become far easier to tell apart.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'At first glance, Landen is an easy place to add a spa. Census figures put the median year built at 1985, though nearly nine homes in ten heat with electricity, so the panel already shoulders a heavy winter load. A free slot for the breaker is common. Spare headroom is the real question, and we answer it first. After that it’s the tub’s location, the conduit distance, and a 240-volt GFCI circuit with a shutoff and bonding. You see a price before any trench is cut.',
+    'At first glance, Landen is an easy place to add a spa, with a median year built of 1985 by Census figures. Nearly nine homes in ten heat with electricity, though, so the panel already shoulders a heavy winter load. A free slot for the breaker is common, but a slot is not the same as spare headroom, and headroom is the question we answer first. After that it’s the tub’s location, the conduit distance, and a 240-volt GFCI circuit with a shutoff and bonding. You see a price before any trench is cut.',
   commonIntro: 'Around Landen, these four bring most of the spa calls.',
   localFaqs: [
     {
@@ -11,7 +11,7 @@ export const landen: LocationServiceCopy = {
     },
     {
       q: 'Do I need association approval for a hot tub in Landen?',
-      a: 'Check with your association before you order the tub, since many subdivisions here have one, and townhouse and condo owners usually need approval in writing. The Warren County Building Department handles electrical code enforcement in Deerfield Township, and we take care of that permit and inspection.',
+      a: 'Check with your association before you order the tub, since many subdivisions here have one, and townhouse and condo owners usually need approval in writing. Once the association signs off, the county side is ours to handle: the Warren County Building Department enforces electrical code in Deerfield Township, and we take care of that permit and inspection.',
     },
   ],
   overrides: {
@@ -39,11 +39,11 @@ export const landen: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'A spa is safety work, start to finish. A licensed electrician weighs the panel and its electric heat load before quoting, you sign one price, and the GFCI circuit, shutoff and bonding follow code.',
+      'A spa is safety work, start to finish, so a licensed electrician weighs the panel and its electric heat load before quoting. You sign one price, and the GFCI circuit, shutoff and bonding all follow code.',
     sharedFaqs: [
       {
         q: 'How much does it cost to wire a spa in Landen?',
-        a: 'The number comes after we’ve opened the panel, and nothing begins until you agree to it. Headroom and space in the panel, how long the run to the tub is, and any panel upgrade decide it. Financing is open to qualifying homeowners.',
+        a: 'The number comes after we’ve opened the panel, because headroom and space in the panel, how long the run to the tub is, and any panel upgrade decide it. Nothing begins until you agree to it, and financing is open to qualifying homeowners.',
       },
       {
         q: 'What’s the usual timeline for hot tub wiring in Landen?',

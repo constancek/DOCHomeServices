@@ -16,7 +16,7 @@ export const westernHills: LocationServiceCopy = {
     },
     {
       q: 'I rent in Western Hills and an outlet keeps sparking. Can I book an inspection?',
-      a: 'Shut off that outlet’s breaker now, then notify the owner in writing; they’re the one who schedules us. Western Hills landlords answer to ORC 5321.04 (A)(4), which says supplied electrical fixtures stay in good and safe working order. We inspect wiring, not leases.',
+      a: 'Shut off that outlet’s breaker now, then notify the owner in writing, since they’re the one who schedules us. Landlords in Western Hills answer to ORC 5321.04 (A)(4), which says supplied electrical fixtures stay in good and safe working order. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -31,20 +31,20 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of dead outlets in Western Hills need nothing from us. Bathrooms, kitchens, garages and patios usually hang off GFCI outlets, and a single tripped one upstream can black out a run of others; find its reset button and push it. A breaker that pops once, then holds when switched back, is fine too. Bring us in for repeat tripping, flicker that wanders between rooms, extension cords living behind furniture for years, or a purchase on a 1950s Western Hills house with no rewiring on record. Expect a full system test and a written list of what we find, each fix priced for your approval.',
+        body: 'Plenty of dead outlets in Western Hills need nothing from us. Bathrooms, kitchens, garages and patios usually hang off GFCI outlets, and a single tripped one upstream can black out a run of others, so find its reset button and push it. A breaker that pops once, then holds when switched back, is fine too. Bring us in for repeat tripping, flicker that wanders between rooms, extension cords living behind furniture for years, or a purchase on a 1950s house in Western Hills with no rewiring on record. Expect a full system test and a written list of what we find, each fix priced for your approval.',
       },
       {
         title: 'Inspection, Repair or Rewire in Western Hills?',
-        body: 'Our findings settle it, not the deed date. A neutral working loose, a worn breaker, a kitchen missing GFCI: repair jobs. An overloaded or failing 1950s panel gets swapped for a bigger one. Older 45211 houses where cloth-jacketed wire still serves most rooms get a rewire quote alongside the spot fixes, and you pick. What we deliver is a safety review in writing. The permit inspection is a separate step: the city’s Department of Buildings & Inspections handles it at Cincinnati addresses, and for Cheviot or Green Township homes we file the permit and set up that inspection ourselves.',
+        body: 'Our findings settle it, not the deed date. A neutral working loose, a worn breaker or a kitchen missing GFCI are repair jobs, while an overloaded or failing 1950s panel gets swapped for a bigger one. Older houses in 45211 where cloth-jacketed wire still serves most rooms get a rewire quote alongside the spot fixes, and you pick. What we deliver is a safety review in writing, and the permit inspection is a separate step: the city’s Department of Buildings & Inspections handles it at Cincinnati addresses, and for Cheviot or Green Township homes we file the permit and set up that inspection ourselves.',
       },
     ],
     whyTitle: 'Why Western Hills Homeowners Call Us',
     whyParagraph:
-      'Western Hills crosses city, Cheviot and Green Township lines, and we work in all three. Each technician we send is licensed, insured, background-checked and drug-screened, and the Western Hills price is fixed before anything starts.',
+      'Western Hills crosses city, Cheviot and Green Township lines, and we work in all three, whichever office covers your address. Each technician we send is licensed, insured, background-checked and drug-screened, and your price is fixed before anything starts.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Western Hills?',
-        a: 'One flat number, given up front. What moves it is the house and your purpose: a pre-purchase pass through a two-story Western Hills home is more work than confirming one panel can feed a car charger. We never add overtime, and any follow-up repairs can be financed.',
+        a: 'One flat number, given up front. What moves it is the house and your purpose: a pre-purchase pass through a two-story home in Western Hills is more work than confirming one panel can feed a car charger. We never add overtime, and any follow-up repairs can be financed.',
       },
       {
         q: 'What does an electrical inspection cover in a Western Hills home?',

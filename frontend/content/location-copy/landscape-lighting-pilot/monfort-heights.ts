@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'In Monfort Heights, landscape lighting spans a wide spread of yards across this part of Green Township. Census figures put the median home at 1975, yet the streets run from 1950s houses under grown-in trees to houses built since 2000 with saplings and fresh mulch beds out front. Most are detached and owner-lived. Older lots usually want light on big trunks and front steps, while newer ones rarely have anything beyond the builder’s coach lights. We look it over with you, place each lamp and name a flat price first.',
+    'In Monfort Heights, landscape lighting spans a wide spread of yards across this part of Green Township. Census figures put the median home at 1975, yet the streets run from 1950s houses under grown-in trees to houses built since 2000 with saplings and fresh mulch beds out front, and most are detached and owner-lived. The age of the lot changes the plan: older lots usually want light on big trunks and front steps, while newer ones rarely have anything beyond the builder’s coach lights. We look it over with you, place each lamp and name a flat price first.',
   commonIntro:
     'Up along North Bend and West Fork roads, requests split between older lots and newer ones. These four come up most:',
   localFaqs: [
@@ -48,7 +48,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         q: 'Do LED landscape lights really make a difference?',
-        a: 'Yes, two ways. An LED pulls so little current that voltage loss on a long cable stops dimming the final heads, and buried bulbs stop needing replacement each spring. Old halogen strings were the ones where the far end turned amber.',
+        a: 'Yes, in two ways. An LED pulls so little current that voltage loss on a long cable stops dimming the final heads, which was the trouble with old halogen strings where the far end turned amber. On top of that, buried bulbs stop needing replacement each spring.',
       },
       {
         q: 'Will landscape lights hold up to winter in Monfort Heights?',

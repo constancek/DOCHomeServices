@@ -4,7 +4,7 @@ export const fairfield: LocationServiceCopy = {
   localParagraph:
     'Fairfield is mostly 1960s and 1970s subdivisions, with the median home dating from 1978 in Census figures, plus a quarter of its housing in apartment buildings. In the houses, a mini-split tends to cool the room the original ductwork shortchanged, such as a sunroom off the kitchen, a finished basement or the bonus room over a garage. In the complexes, the owner or property manager decides on the repair. Either way, we diagnose it, say what failed in plain words, and agree the number with you first.',
   emergencyParagraph:
-    'July’s normal high here is 86F by National Weather Service records, and a glass-walled sunroom or top-floor unit climbs well past that once its mini-split dies. Elderly parents and newborns struggle first. Should water reach a ceiling, or the breaker pop straight after a reset, leave the unit off. Expect a technician that same day on most calls, weekends included.',
+    'July’s normal high here is 86F by National Weather Service records, and a glass-walled sunroom or top-floor unit climbs well past that once its mini-split dies, with elderly parents and newborns struggling first. Should water reach a ceiling, or the breaker pop straight after a reset, leave the unit off until the technician sees it. Expect one that same day on most calls, weekends included.',
   commonIntro:
     'Between the 1970s streets off Pleasant Avenue and the apartment complexes across the city, these are the ductless faults we fix most in Fairfield.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Fairfield',
-        body: 'Base the decision on the unit. Most mini-splits here were added to houses built decades before, so the year on the deed tells you nothing about the equipment. A sensor, a fan motor, a blocked drain or a control board the maker still sells are all reasonable fixes. A seized compressor, a coil that leaks or a system failing summer after summer leans the other way, and you get both prices to compare. On a multi-zone setup, one dead head among tired ones is often the tipping point. If you replace it, Mini-Split Installation explains the job, and we handle the paperwork for the permit.',
+        body: 'Base the decision on the unit. Most mini-splits here were added to houses built decades before, so the year on the deed tells you nothing about the equipment. A sensor, a fan motor, a blocked drain or a control board the maker still sells are all reasonable fixes. A seized compressor, a coil that leaks or a system failing summer after summer leans the other way, and you get both prices to compare. Multi-zone setups add a twist, since one dead head among tired ones is often the tipping point. If you replace it, Mini-Split Installation explains the job, and we handle the paperwork for the permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Mini-Split Repair',

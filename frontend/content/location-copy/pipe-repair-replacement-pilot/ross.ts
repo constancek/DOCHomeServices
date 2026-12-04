@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Pipe calls around Ross, out on the Butler County side near the Great Miami, mostly involve houses from the 1970s. Census figures put the median at 1972, with hardly any built before 1940, and more than eight homes in ten are detached houses, most of them owner-occupied. So galvanized is the exception here, and the usual failures are fittings, stop valves, water heater hookups and branches that freeze inside an exterior wall. We pin the leak down, show it to you and agree a written flat price before cutting.',
   emergencyParagraph:
-    'If a pipe gives way in Ross, the water won’t quit until the main stop is closed. Soaked floors and drywall can breed mold, toughest on anyone with asthma. NOAA puts the regional January low near 23 degrees, plenty to split an exterior-wall branch. Most burst pipes get one of our plumbers the same day, weekends no different.',
+    'If a pipe gives way in Ross, the water won’t quit until the main stop is closed, so that valve comes first. The longer floors and drywall stay soaked, the more chance mold has to take hold, and mold is toughest on anyone with asthma. Cold is a common trigger, since NOAA puts the regional January low near 23 degrees, plenty to split an exterior-wall branch. Most burst pipes get one of our plumbers the same day, weekends no different.',
   commonIntro:
     'Across the 1970s houses in Ross, these are the four clues that a pipe has failed.',
   localFaqs: [

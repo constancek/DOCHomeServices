@@ -4,7 +4,7 @@ export const mountLookout: LocationServiceCopy = {
   localParagraph:
     'In Mount Lookout, 50.9% of houses went up in 1939 or earlier and 73.1% burn gas for heat, Census figures show. The new furnace usually lands in a basement, replacing one that vented up the brick chimney through ducts planned for an older heater. Going high-efficiency swaps that chimney for a plastic flue through the wall plus a condensate line, and a water heater left in the chimney may want a liner. The number is agreed up front, and we’ll say when fixing the old one makes more sense.',
   emergencyParagraph:
-    'NOAA puts January lows near 23F, so a dead furnace or one shut off for a cracked heat exchanger can’t wait. If you smell gas, leave without touching a switch and call the gas company from outside. A carbon monoxide alarm means everybody gets outdoors first. Infants and grandparents chill fastest. Most calls, weekends too, get a same-day replacement.',
+    'NOAA puts January lows near 23F, so a dead furnace or one shut off for a cracked heat exchanger can’t wait, least of all with infants or grandparents in the house, since they chill fastest. If you smell gas, leave without touching a switch and call the gas company from outside, and if a carbon monoxide alarm sounds, everybody gets outdoors first. Most calls, weekends too, get a same-day replacement.',
   commonIntro:
     'In Mount Lookout, nearly every furnace we pull out comes from the basement of a 1930s house on a sloped lot. These signs tend to start the talk about a new one:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'Should we replace a furnace that sat in floodwater in Mount Lookout?',
-      a: 'In most cases. Fox19 listed this neighborhood with Hyde Park and Oakley as the East Side areas hit hardest by the July 2026 flooding and sewer backups. Once water reaches the burners, gas valve or circuit board, those parts are done, so keep it switched off. We look first and say if only ductwork got wet.',
+      a: 'In most cases, yes. Fox19 listed Mount Lookout with Hyde Park and Oakley as the East Side areas hit hardest by the July 2026 flooding and sewer backups, so plenty of furnaces here sat in water. Once water reaches the burners, gas valve or circuit board, those parts are done, so keep the furnace switched off until someone looks. We look first, and if only the ductwork got wet, we tell you that.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mount Lookout, and When a Repair Will Do',
-        body: 'The age of your house tells us nothing here; the furnace itself does. If it’s a recent model and the igniter or flame sensor quit, that’s a repair, priced as one, and we’d be wrong to sell you more. A new furnace earns its place when the heat exchanger has cracked, which brings a carbon monoxide risk and keeps the unit off for good. Same goes for a third call in one season, discontinued parts, rooms that stay chilly however many fixes go in, or simply wanting it done in the fall instead of risking a January breakdown. You get both numbers in writing.',
+        body: 'The age of your house tells us nothing here; the furnace itself does. If it’s a recent model and the igniter or flame sensor quit, that’s a repair, priced as one, and we’d be wrong to sell you more. A new furnace earns its place when the heat exchanger has cracked, which brings a carbon monoxide risk and keeps the unit off for good. Same goes for a third call in one season, discontinued parts, rooms that stay chilly however many fixes go in, or simply wanting it done in the fall instead of risking a January breakdown. Whichever way your furnace leans, you get both numbers in writing.',
       },
       {
         title: 'Choosing the Right New Furnace in Mount Lookout',
@@ -46,7 +46,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Mount Lookout?',
-        a: 'One fixed figure, written up once we’ve seen the basement and agreed before anyone starts. Fuel type, the capacity your house calls for, flue work, duct changes and the route down the stairs are what push it up or down. Financing can spread it out.',
+        a: 'One fixed figure, written up once we’ve seen the basement and agreed before anyone starts. Fuel type, the capacity your house calls for, flue work, duct changes and the route down the stairs are what push that figure up or down, which is why we price it in person. If the total is more than you want to pay at once, financing can spread it out.',
       },
       {
         q: 'Should I repair or replace my furnace in Mount Lookout?',

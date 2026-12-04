@@ -12,7 +12,7 @@ export const westernHills: LocationServiceCopy = {
     },
     {
       q: 'I rent out a double in Western Hills. Which heat rule applies to me?',
-      a: 'That turns on which side of a line you’re on. City of Cincinnati addresses follow the 70F rule for rentals where tenants can’t set their own heat. Cheviot and Green Township addresses fall under Ohio’s ORC 5321.04, which calls for reasonable heat. Furnaces are our job and the lease is yours; both units fit one trip.',
+      a: 'That turns on which side of a line you’re on. City of Cincinnati addresses follow the 70F rule for rentals where tenants can’t set their own heat, while Cheviot and Green Township addresses fall under Ohio’s ORC 5321.04, which calls for reasonable heat. Whichever rule applies, the lease is yours to manage and the furnaces are our job, and both units of the double fit one trip.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Western Hills',
-        body: 'First thing out is the filter, and a gray one gets swapped. The blower wheel is cleaned and its motor checked. Thermostat, low-voltage wiring and the three safety devices get tested: the high limit, the pressure switch, and the sensor that proves a flame is lit. We watch the igniter and burners catch and judge the flame color. In postwar basements around Western Hills, a newer furnace often runs into the original chimney, so the draft there and the heat exchanger’s metal get a slow look for cracks. Then one complete heat cycle. Anything needing a part is priced, and waits on your answer.',
+        body: 'First thing out is the filter, and a gray one gets swapped. The blower wheel is cleaned and its motor checked. Thermostat, low-voltage wiring and the three safety devices get tested: the high limit, the pressure switch, and the sensor that proves a flame is lit. We watch the igniter and burners catch and judge the flame color. In postwar basements around Western Hills, a newer furnace often runs into the original chimney, so the draft there and the heat exchanger’s metal get a slow look for cracks. Then the furnace runs one complete heat cycle while we watch. Anything needing a part is priced and waits on your answer.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'If the house came with no receipt or sticker for the furnace, if you closed on it this year, or if the registers still smell of scorched dust a week into the season, a visit is money well spent. A rattle, a squeal or a furnace that clicks off after a minute are worth hearing out too. Our advice runs the other way when somebody serviced it last fall and it behaves. A furnace already blowing cold is a Furnace Repair booking. One we’ve shown you a cracked heat exchanger in should get replacement money, not a tune-up. Heat pumps and boilers live on their own pages.',
+        body: 'If the house came with no receipt or sticker for the furnace, if you closed on it this year, or if the registers still smell of scorched dust a week into the season, a visit is money well spent. A rattle, a squeal or a furnace that clicks off after a minute are worth hearing out too. Our advice runs the other way when somebody serviced it last fall and it behaves. Some furnaces need a different visit than a tune-up: one already blowing cold is a Furnace Repair booking, and one we’ve shown you a cracked heat exchanger in should get replacement money instead. Heat pumps and boilers live on their own pages.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Western Hills',
@@ -44,7 +44,7 @@ export const westernHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Western Hills?',
-        a: 'One flat figure, given before any work. Three things move it: gas versus electric, how much room the basement leaves around the furnace, and what turns up once the panels are off. Parts are priced one at a time and wait on your decision. Saturdays don’t carry a premium, and there’s never an overtime charge.',
+        a: 'You get one flat figure before any work starts. Three things move it: gas versus electric, how much room the basement leaves around the furnace, and what turns up once the panels are off. If that look inside finds a part worth replacing, it is priced on its own and waits on your decision rather than landing on the bill. Saturdays don’t carry a premium, and there’s never an overtime charge, so the day you book doesn’t change the figure.',
       },
       {
         q: 'How often does my furnace want a tune-up?',

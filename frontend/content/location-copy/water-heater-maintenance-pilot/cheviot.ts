@@ -31,11 +31,11 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one for a heater still doing its job but never drained, for a house bought with no clue about the tank, for popping that’s just begun, or for a building where you own several units. Don’t book one if the shell is already weeping; nothing short of a new heater solves that. Rust-colored hot water or a tank obviously at the tail end gets the same advice from us: keep that money for the replacement. Owners comfortable with tools can bleed some water off the drain fitting between our visits. Annually is what we recommend.',
+        body: 'Book one for a heater still doing its job but never drained, for a house bought with no clue about the tank, for popping that’s just begun, or for a building where you own several units. Don’t book one if the shell is already weeping; nothing short of a new heater solves that. Rust-colored hot water or a tank obviously at the tail end gets the same advice from us: keep that money for the replacement. For a tank that’s still sound, owners comfortable with tools can bleed some water off the drain fitting between our visits, and we recommend the full service annually.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Cheviot',
-        body: 'Gas tanks in Cheviot get burner, pilot and vent checks on top of draining and the anode pull. Electric ones get every element and thermostat metered. A tankless heater is descaled, with cleaning solution pumped around its heat exchanger, and its inlet screen rinsed. We’ll bring up tankless only when a tank is due for replacing, and won’t lean on it.',
+        body: 'Gas tanks in Cheviot get burner, pilot and vent checks on top of draining and the anode pull, while electric ones get every element and thermostat metered. A tankless heater is descaled, with cleaning solution pumped around its heat exchanger, and its inlet screen rinsed. We’ll bring up tankless only when a tank is due for replacing, and even then we won’t lean on it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Book Water Heater Maintenance With Us',
@@ -44,15 +44,15 @@ export const cheviot: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a tank tune-up in Cheviot?',
-        a: 'One flat figure before work, and the same figure on a Saturday. It shifts with the heater type, the fuel, and reach: a cellar tank down steep steps, or a closet unit wedged behind a washer, eats more time than an open one.',
+        a: 'You get one flat figure before work, and the same figure on a Saturday. It shifts with the heater type, the fuel and how hard the tank is to reach, since a cellar tank down steep steps, or a closet unit wedged behind a washer, eats more time than an open one.',
       },
       {
         q: 'How often should rental tanks in Cheviot be serviced?',
-        a: 'Annually for each heater, tank or tankless, is our usual advice. Popping or rumbling earlier than that means silt is collecting faster, so call. Landlords find it simplest to do every unit in one month and keep a single record.',
+        a: 'Annually for each heater, tank or tankless, is our usual advice. If a tank starts popping or rumbling before the year is up, silt is collecting faster than normal, so call rather than wait for the next visit. Landlords find it simplest to service every unit in the same month and keep a single record for the building.',
       },
       {
         q: 'Can I empty the tank myself between visits?',
-        a: 'If you’re handy: crack the drain fitting and run a bucket’s worth off. Stop there if the fitting is old and stiff, as it may drip after. Anything on a gas burner, plus tripping the relief lever, is our side of the job.',
+        a: 'Yes, if you’re handy. Crack the drain fitting and run a bucket’s worth off, which carries out some of the sediment between our visits. Stop there if the fitting is old and stiff, as it may drip afterward. Anything on a gas burner, plus tripping the relief lever, is our side of the job.',
       },
     ],
   },

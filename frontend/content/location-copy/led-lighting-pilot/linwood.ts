@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Bringing LED into Linwood usually means coaxing modern light out of very old houses. Census figures date the median home to 1938 and show roughly four in five built before 1940, a good number of them doubles along Eastern Avenue and the side streets. Expect period fixtures worth saving with warm LED lamps, dimmers bought for incandescent bulbs and wiring that sometimes needs work before anything new is hung. Cellars here are often lit by one porcelain socket. We inspect fixtures, dimmers and wiring and settle the price first.',
+    'Bringing LED into Linwood usually means coaxing modern light out of very old houses. Census figures date the median home to 1938 and show roughly four in five built before 1940, a good number of them doubles along Eastern Avenue and the side streets. Expect period fixtures worth saving with warm LED lamps, dimmers bought for incandescent bulbs and wiring that sometimes needs work before anything new is hung. Down in the cellar, the whole space is often lit by one porcelain socket, so that room tends to show the biggest change. We inspect fixtures, dimmers and wiring and settle the price first.',
   commonIntro:
     'Nearly every house in Linwood was built before the war, so the lighting was planned around incandescent bulbs.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Linwood',
-        body: 'In Linwood, most LED work in prewar houses aims to add light without stripping a room of its look. Period glass can stay with warm LED lamps, while a gloomy cellar, a narrow galley kitchen and a stairwell that eats bulbs get new fixtures. An LED passes current through a semiconductor that glows on its own, instead of heating a filament, so little power turns into heat and the lamps outlast incandescents by a long way. We walk each room, suggest fixtures and spots, plan connections, install, test light levels and confirm the whole job meets code. If a lamp dies, first swap in a known-good bulb.',
+        body: 'In Linwood, most LED work in prewar houses aims to add light without stripping a room of its look. Period glass can stay with warm LED lamps, while a gloomy cellar, a narrow galley kitchen and a stairwell that eats bulbs get new fixtures. An LED passes current through a semiconductor that glows on its own, instead of heating a filament, so little power turns into heat and the lamps outlast incandescents by a long way. We walk each room, suggest fixtures and spots, plan connections, install, test light levels and confirm the whole job meets code. Should a lamp die afterward, swap in a known-good bulb before assuming the fixture has failed.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Linwood',
@@ -35,7 +35,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Linwood',
-        body: 'In Linwood, parlors and upstairs bedrooms glow nicely at about 2700K, a shade that sits comfortably behind ribbed or frosted vintage glass. Kitchens and baths do better at 3000K, and a high-CRI lamp above the counter keeps food from turning grey. A cellar used for laundry or storage can take cooler light. LED-rated dimmers help in dining rooms and front parlors.',
+        body: 'In Linwood, parlors and upstairs bedrooms glow nicely at about 2700K, a shade that sits comfortably behind ribbed or frosted vintage glass. Kitchens and baths do better at 3000K, and a high-CRI lamp above the counter keeps food from turning gray. A cellar used for laundry or storage can take cooler light, since nobody lingers there. In dining rooms and front parlors, where the light gets turned down in the evening, LED-rated dimmers help.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting cost for an older house in Linwood?',
-        a: 'Hardware is the cheap part now. Most of the bill covers hands-on hours, whether that means strips under galley cabinets, cans cut into lath and plaster, a new cellar circuit or swapping dimmers. A flat quote comes first, based on how many fixtures, how tricky the plaster makes the install and the lighting type. Qualifying homeowners can finance.',
+        a: 'Hardware is the cheap part now, so most of the bill covers hands-on hours, whether that means strips under galley cabinets, cans cut into lath and plaster, a new cellar circuit or swapping dimmers. Because that labor varies so much from house to house, a flat quote comes first, based on how many fixtures, how tricky the plaster makes the install and the lighting type. Qualifying homeowners can finance it.',
       },
       {
         q: 'Why do my LED bulbs buzz on an old dimmer in Linwood?',
@@ -52,7 +52,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature fits the rooms of a house in Linwood?',
-        a: 'Around 2700K for parlors and bedrooms, 3000K for kitchens and baths, and cooler light for a cellar workbench. In the kitchen, a high-CRI lamp keeps food looking appetising. An LED-rated dimmer gives older rooms that hang from one central fixture more range.',
+        a: 'Around 2700K for parlors and bedrooms, 3000K for kitchens and baths, and cooler light for a cellar workbench where you need to see detail. In the kitchen, a high-CRI lamp also keeps food looking appetizing. Older rooms that hang from one central fixture get more range from an LED-rated dimmer, which lets that single light go from bright to soft.',
       },
     ],
   },

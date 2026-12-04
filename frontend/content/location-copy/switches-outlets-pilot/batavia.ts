@@ -14,7 +14,7 @@ export const batavia: LocationServiceCopy = {
     },
     {
       q: 'Can a landlord leave a broken outlet unfixed in Batavia?',
-      a: 'Ohio law doesn’t allow it. Under ORC 5321.04(A)(4), an owner must keep supplied wiring and fixtures safe and in working order. Tenants put the complaint in writing, and the owner or manager books the visit. A renter can still push a GFCI reset or a breaker back. The lease is between you two; the wiring is ours.',
+      a: 'Ohio law doesn’t allow it. Under ORC 5321.04(A)(4), an owner must keep supplied wiring and fixtures safe and in working order, so tenants put the complaint in writing and the owner or manager books the visit. In the meantime a renter can still push a GFCI reset or a breaker back. The lease is between you two; the wiring is ours.',
     },
     {
       q: 'Should outlets be replaced after floodwater reaches a basement in Batavia?',
@@ -33,15 +33,15 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Batavia',
-        body: 'Plenty of houses in Batavia were built before GFCIs existed, so basements, laundry corners and older bathrooms often lack them. A GFCI keeps checking the current leaving against the current returning. When some is missing, it assumes the gap is flowing through a person and shuts off within a moment. It doesn’t sense water at all; water is merely the most common way current wanders. Code asks for GFCI protection in basements, kitchens, bathrooms, garages and outdoors. USB receptacles fit the spots where the household charges phones, like the kitchen counter or a nightstand.',
+        body: 'Plenty of houses in Batavia were built before GFCIs existed, so basements, laundry corners and older bathrooms often lack them. The device protects by watching current. A GFCI keeps checking the current leaving against the current returning, and when some is missing, it assumes the gap is flowing through a person and shuts off within a moment. It doesn’t sense water at all; water is merely the most common way current wanders, which is why code asks for GFCI protection in basements, kitchens, bathrooms, garages and outdoors. USB receptacles are a handy add in the spots where the household charges phones, like the kitchen counter or a nightstand.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Batavia',
-        body: 'Start at the GFCIs, wherever the house hides them, in a bathroom, the basement, the garage or by the back steps. One that tripped can silence receptacles two rooms away, so press its reset. Next, a peek inside the panel shows whether a breaker flipped. Work the switches by the door too; one of them may feed that outlet. Renters are welcome to try each step. USB receptacles and smart switches belong to comfort, not repair. Warmth, humming, browning, sparks, or a breaker that won’t latch after a reset all call for an electrician.',
+        body: 'Start at the GFCIs, wherever the house hides them, in a bathroom, the basement, the garage or by the back steps. One that tripped can silence receptacles two rooms away, so press its reset. If that doesn’t help, a peek inside the panel shows whether a breaker flipped, and it’s worth working the switches by the door too, since one of them may feed that outlet. Renters are welcome to try each step. Swapping in a USB receptacle or a smart switch adds comfort but won’t repair anything. Warmth, humming, browning, sparks, or a breaker that won’t latch after a reset all call for an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Batavia',
-        body: 'Older houses in Batavia may still run on an undersized panel or decades-old wire, so we test both before adding receptacles. If the panel can’t carry more, Electrical Panel Replacement gets its own price on the quote; if the wiring is worn out, Home Rewiring does too. You decide. The work meets code, and we file with Clermont County for any permit required.',
+        body: 'Older houses in Batavia may still run on an undersized panel or decades-old wire, so we test both before adding receptacles. If the panel can’t carry more, Electrical Panel Replacement gets its own price on the quote, and if the wiring is worn out, Home Rewiring does too, so you can see each piece and decide what to take on. Whatever you choose, the work meets code, and we file with Clermont County for any permit required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Switches and Outlets',

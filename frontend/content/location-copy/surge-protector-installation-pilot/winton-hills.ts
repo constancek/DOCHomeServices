@@ -12,7 +12,7 @@ export const wintonHills: LocationServiceCopy = {
     },
     {
       q: 'I own a two-family in Winton Hills. Does a surge device at the panel make sense?',
-      a: 'It can, where each side runs central air, a furnace and appliances with circuit boards worth guarding. Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply safe and working, and we fit surge devices rather than settle lease questions. Each panel is inspected and priced before work.',
+      a: 'It can, where each side runs central air, a furnace and appliances with circuit boards worth guarding. As the owner you also carry a duty here, since under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply safe and working. We fit surge devices rather than settle lease questions, and each panel is inspected and priced before work.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Winton Hills',
-        body: 'The device needs an open space and the correct position in the panel, and a panel in a building from the 1950s may be full. If it’s full or failing, it gets fixed first, through Electrical Panel Replacement, with the owner deciding. Installation follows the electrical code and the maker’s instructions. Winton Hills is a Cincinnati neighborhood, so Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we handle that where required.',
+        body: 'The device needs an open space and the correct position in the panel, and a panel in a building from the 1950s may be full. If it’s full or failing, it gets fixed first through Electrical Panel Replacement, with the owner deciding. Once there’s room, installation follows the electrical code and the maker’s instructions. Because Winton Hills is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we handle that where required.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Winton Hills Choose Us for Surge Protection',
     whyParagraph:
-      'Our licensed electricians tell tenants when outlet strips will do, inspect an owner’s panel before quoting, and are straight about what a surge device stops and misses. Installation meets code, at a price settled first.',
+      'Our licensed electricians tell tenants when outlet strips will do, inspect an owner’s panel before quoting, and are straight about what a surge device stops and misses. Every installation meets code, and the price is settled with you before any work starts.',
     sharedFaqs: [
       {
         q: 'How is a surge device priced for a rental building in Winton Hills?',

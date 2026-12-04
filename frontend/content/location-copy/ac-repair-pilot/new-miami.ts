@@ -4,7 +4,7 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'In New Miami we mostly repair air conditioning that arrived decades after the house did. Census figures show 80.1% of homes heat with gas and the typical one dates from 1960, so the AC usually means a coil bolted onto the furnace, with ducts that were sized for heat alone. That indoor coil tends to be the oldest and dirtiest piece, so we test it early. Once we know what broke, you get a price, and only then do we pick up tools.',
   emergencyParagraph:
-    'Older relatives and newborns feel it first when cooling fails, and in New Miami’s mid-century houses heat piles up in the bedrooms under the roof. Expect about 21 days a year at 90 degrees or higher, per National Weather Service records. Our crews fix central air and heat pumps, and most calls get a technician the same day, weekends too.',
+    'Older relatives and newborns feel it first when cooling fails, and in New Miami’s mid-century houses heat piles up in the bedrooms under the roof. Those hot spells come often, with about 21 days a year at 90 degrees or higher, per National Weather Service records. Our crews fix central air and heat pumps, and most calls get a technician the same day, weekends too.',
   commonIntro:
     'Most New Miami AC calls are for add-on central air in gas-heated houses built between the 1940s and the 1970s. Here’s what we run into most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three quick things to rule out yourself: the filter, the thermostat setting and the breaker. A new filter or one breaker reset that fixes it for good means you can skip the service call. Phone us if that breaker flips off again, or if a puddle forms beside the furnace, since that’s where New Miami AC coils usually live. Frost on the outdoor copper pipe means the same. Our technician looks over the indoor and outdoor halves, then explains the problem without jargon. Work waits for your yes on a single flat price, and once it’s fixed we measure vent temperatures.',
+        body: 'Three quick things to rule out yourself are the filter, the thermostat setting and the breaker. A new filter or one breaker reset that fixes it for good means you can skip the service call. Phone us if that breaker flips off again, or if a puddle forms beside the furnace, since that’s where AC coils in New Miami usually live, and frost on the outdoor copper pipe means the same. Once there, our technician looks over the indoor and outdoor halves, then explains the problem without jargon. Work waits for your yes on a single flat price, and once it’s fixed we measure vent temperatures.',
       },
       {
         title: 'Repair or Replace Your AC in New Miami?',
-        body: 'Read the manufacture date on the outdoor unit’s label; the house’s age tells you little. Plenty of 1950s New Miami houses got a fresh condenser recently, and a dead fan motor on one of those gets repaired. Once a system nears 20 years and the compressor quits, or the coil leaks a second time, we’d point you to replacement, and we take care of the permit. Your electric bill often flags trouble early. Low refrigerant or a clogged outdoor coil keeps the compressor running for hours longer, so a July bill that jumps in ordinary weather deserves a look.',
+        body: 'Read the manufacture date on the outdoor unit’s label; the house’s age tells you little. Plenty of 1950s New Miami houses got a fresh condenser recently, and a dead fan motor on one of those gets repaired. Once a system nears 20 years and the compressor quits, or the coil leaks a second time, we’d point you to replacement, and we take care of the permit. Before it gets that far, your electric bill often flags trouble early: low refrigerant or a clogged outdoor coil keeps the compressor running for hours longer, so a July bill that jumps in ordinary weather deserves a look.',
       },
     ],
     whyTitle: 'Why New Miami Homeowners and Landlords Call Us',
     whyParagraph:
-      'Add-on central air in older gas-heated houses makes up most New Miami calls. Every technician we send is licensed and drug tested. You agree to the price first, and we make it right or you don’t pay.',
+      'Add-on central air in older gas-heated houses makes up most of our calls in New Miami, and every technician we send to them is licensed and drug tested. You agree to the price first, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What will an AC repair cost me in New Miami?',

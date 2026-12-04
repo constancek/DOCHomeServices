@@ -4,13 +4,13 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Ross has an unusual heating mix for this area. Census figures show nearly 15% of homes still on fuel oil, alongside gas and electric, so some owners here add a ductless system to heat and cool the rooms they use most. Most houses date from the 1960s and 1970s and stand on their own lots, so the outdoor unit usually sits on a pad in the back yard. Our technician pins down the fault, writes the price on the ticket and starts once you sign.',
   emergencyParagraph:
-    'NOAA counts about 100 nights a year at or below freezing here. When the mini-split is what heats the bedrooms, a dead system leaves a newborn or an older parent in the cold. A burning smell, or a breaker that won’t hold, means switch it off and call. We come the same day on most calls, weekends included.',
+    'NOAA counts about 100 nights a year at or below freezing here, so when the mini-split is what heats the bedrooms, a dead system leaves a newborn or an older parent in the cold. A burning smell, or a breaker that won’t hold, means switch it off and call rather than keep resetting it. We come the same day on most calls, weekends included.',
   commonIntro:
     'In Ross, mini-splits often heat as well as cool, many in houses that also run an oil or gas furnace. These problems turn up most:',
   localFaqs: [
     {
       q: 'Should I run my mini-split after the March flash flooding in Ross Township?',
-      a: 'Not if water reached the outdoor unit. The Great Miami River runs along the edge of Ross, and flash flooding hit Ross Township in early March 2026. Keep the breaker off and have the board, fan motor and wiring tested before the system runs again.',
+      a: 'Not if water reached the outdoor unit. The Great Miami River runs along the edge of Ross, and flash flooding hit Ross Township in early March 2026, so check whether the water got that far. If it did, keep the breaker off and have the board, fan motor and wiring tested before the system runs again, since powering up wet parts can do more damage than the water did.',
     },
     {
       q: 'Whose power outage is it when my mini-split dies in Ross?',
@@ -29,7 +29,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Rule out the simple stuff first. Fresh remote batteries and the right setting matter, so pick heat in winter and cool in summer, never fan alone. Make sure the breaker and the pull-out disconnect by the outdoor unit are on. The washable filters under the head’s front cover need a rinse and a full dry. Shovel snow or rake leaves back from the outdoor unit so it can breathe. Some frost in a winter defrost cycle is normal. Thick ice that stays, water down the wall, a fan that won’t turn or an error light that returns means we come out, find it and price it.',
+        body: 'Rule out the simple stuff first. Fresh remote batteries and the right setting matter, so pick heat in winter and cool in summer, never fan alone, and make sure the breaker and the pull-out disconnect by the outdoor unit are on. The washable filters under the head’s front cover need a rinse and a full dry, and the outdoor unit needs snow shoveled or leaves raked back so it can breathe. Some frost in a winter defrost cycle is normal. Thick ice that stays, water down the wall, a fan that won’t turn or an error light that returns means we come out, find it and price it.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Ross',

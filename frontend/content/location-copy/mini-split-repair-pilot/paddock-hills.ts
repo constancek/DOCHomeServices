@@ -29,7 +29,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Many calls come down to the remote or the filter screens. Fit new batteries and pick cool, heat or dry, not fan. Make sure the system’s breaker hasn’t tripped and nobody pulled the outdoor disconnect. Behind the head’s front panel are mesh screens that wash clean in a sink, and they should go back bone dry. When a power cut stops the unit, switch the breaker off for a bit, then on again. A leaking head, frosted copper, a code that comes back, a musty smell or a silent outdoor fan needs us. We read the fault, quote it and test the room.',
+        body: 'Many calls come down to the remote or the filter screens. Fit new batteries in the remote and pick cool, heat or dry, not fan, then make sure the system’s breaker hasn’t tripped and nobody pulled the outdoor disconnect. Behind the head’s front panel are mesh screens that wash clean in a sink, and they should go back bone dry. When a power cut stops the unit, switch the breaker off for a bit, then on again. If none of that helps, or you see a leaking head, frosted copper, a code that comes back, a musty smell or a silent outdoor fan, that needs us, and we read the fault, quote it and test the room.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Paddock Hills',

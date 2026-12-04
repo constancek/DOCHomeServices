@@ -27,15 +27,15 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in College Hill',
-        body: 'Out go the humming tubes and naked bulbs; in go LED garage lights that throw plenty of light for small electric draw, barely warm and almost never need swapping. An unheated garage in College Hill needs the cold-rated kind, since NOAA’s January normal low at CVG is about 23°F and some LEDs flicker or stay off below their rating. We choose shop-style, panel or utility fixtures near 4000K, an honest white for reading a tape measure. Each visit covers how you use the space, the layout, the wiring already there, placement, mounting and a test.',
+        body: 'Out go the humming tubes and naked bulbs; in go LED garage lights that throw plenty of light for small electric draw, barely warm and almost never need swapping. An unheated garage in College Hill needs the cold-rated kind, since NOAA’s January normal low at CVG is about 23°F and some LEDs flicker or stay off below their rating. We choose shop-style, panel or utility fixtures near 4000K, an honest white for reading a tape measure. To get those fixtures where the work happens, each visit covers how you use the space, the layout, the wiring already there, placement, mounting and a test.',
       },
       {
         title: 'Garage Lighting Layouts in College Hill',
-        body: 'Where the light comes from matters more than how bright one fixture is. With one over the bench and others over the car and the shelving, a workspace is lit from several sides and your hands stay visible. In College Hill, garages hold anything from a table saw to a rowing machine to boxes of holiday decorations, and each gets light where it’s used. Lit corners and a lit doorway into the house mean fewer stubbed toes and fewer trips over cords. Plan on a few hours for most installs, depending on fixtures and wiring.',
+        body: 'Where the light comes from matters more than how bright one fixture is. With one over the bench and others over the car and the shelving, a workspace is lit from several sides and your hands stay visible. In College Hill, garages hold anything from a table saw to a rowing machine to boxes of holiday decorations, and each gets light where it’s used. Lit corners and a lit doorway into the house mean fewer stubbed toes and fewer trips over cords. Spreading light this way rarely makes for a long job, and most installs take a few hours, depending on the fixtures and the wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in College Hill',
-        body: 'Fixtures rated for weather above the garage door, and sensor lights down the drive, make parking and the walk inside easier after dark. A workshop running saws on the same old circuit as its lights will keep tripping breakers, so we add a dedicated circuit, go over the cost first and fit tool outlets on that trip, with no second visit or second permit. Electrical permits here go through Inspection Bureau, Inc. (IBI), and we pull them.',
+        body: 'Fixtures rated for weather above the garage door, and sensor lights down the drive, make parking and the walk inside easier after dark. Inside, a workshop running saws on the same old circuit as its lights will keep tripping breakers, so we add a dedicated circuit, go over the cost first and fit tool outlets on that same trip, with no second visit or second permit. Electrical permits here go through Inspection Bureau, Inc. (IBI), and we pull them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Garage Lighting',

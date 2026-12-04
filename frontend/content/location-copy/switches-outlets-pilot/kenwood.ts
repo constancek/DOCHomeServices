@@ -28,7 +28,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Kenwood',
-        body: 'A GFCI only cares about balance. Whatever leaves through the hot slot must come back through the neutral, and if the return falls short, the gap might be passing through someone at the sink, so the receptacle opens the circuit immediately. Wet hands make that leak more likely, but water isn’t what it reads. Code expects this protection in bathrooms, garages, basements, outdoor spots and along kitchen counters. Plenty of 1960s houses in Kenwood were wired before the full list, so a kitchen or hall bath may lack it. USB receptacles suit a nightstand or a kitchen desk.',
+        body: 'A GFCI only cares about balance. Whatever leaves through the hot slot must come back through the neutral, and if the return falls short, the gap might be passing through someone at the sink, so the receptacle opens the circuit immediately. Wet hands make that leak more likely, but water isn’t what it reads. Code expects this protection in bathrooms, garages, basements, outdoor spots and along kitchen counters, and plenty of 1960s houses in Kenwood were wired before the full list, so a kitchen or hall bath may lack it. While those receptacles are being updated, USB versions suit a nightstand or a kitchen desk.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Kenwood',

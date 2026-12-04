@@ -31,7 +31,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For an owner, a purifier or dehumidifier earns its cost when tenants complain of sneezing or wheezing, when basements or ground-floor units smell musty, when dust keeps coming back, when bath fans leave steam behind, or when winter air turns dry enough to crack skin. It isn’t worth it if the filters are overdue; fresh ones may settle the complaint. One stuffy apartment might need only a portable purifier. Mold fed by a plumbing or roof leak gets the leak fixed first. In the meantime, tenants should use the bath and range fans, keep furniture off the vents and tell the owner in writing when a filter looks dirty.',
+        body: 'For an owner, a purifier or dehumidifier earns its cost when tenants complain of sneezing or wheezing, when basements or ground-floor units smell musty, when dust keeps coming back, when bath fans leave steam behind, or when winter air turns dry enough to crack skin. Check the filters before buying anything, because if they’re overdue, fresh ones may settle the complaint and the equipment isn’t worth it yet. One stuffy apartment might need only a portable purifier, and mold fed by a plumbing or roof leak gets the leak fixed first, since the mold returns while the water keeps coming. In the meantime, tenants should use the bath and range fans, keep furniture off the vents and tell the owner in writing when a filter looks dirty.',
       },
       {
         title: 'Humidity and Filtration for Homes in the West End',

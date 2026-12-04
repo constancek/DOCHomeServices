@@ -35,7 +35,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in the West End',
-        body: 'Old rowhouse panels surprise people in both directions, so we do the arithmetic. Headroom gets the charger a line of its own, typically on a 40 to 60 amp breaker depending on the unit. No headroom gets the owner two quotes to weigh, load management or a larger panel or service. Inspection Bureau, Inc. (IBI) reviews and inspects city electrical permits, and the filing is ours.',
+        body: 'Old rowhouse panels surprise people in both directions, so we do the arithmetic before promising anything. If the panel has headroom, the charger gets a line of its own, typically on a 40 to 60 amp breaker depending on the unit. If it has none, the owner gets two quotes to weigh, one for load management and one for a larger panel or service. Inspection Bureau, Inc. (IBI) reviews and inspects city electrical permits, and the filing is ours, so the owner never handles that paperwork.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in the West End Choose Us for EV Charger Installation',

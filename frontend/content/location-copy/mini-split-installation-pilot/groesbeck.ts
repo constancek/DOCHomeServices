@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Half of Groesbeck’s homes were built by 1970, Census figures show, so the furnace ducts came first and air conditioning was added later. The rooms that suffer are the ones added or finished afterward: a converted garage, a lower level or a back bedroom, and one ductless head handles that room without touching the rest. Nearly a quarter of homes are in larger apartment buildings and 33.9% are rented, so owners decide there. The price is fixed before we start, and we’ll flag it when ductless is the wrong buy.',
+    'Half of Groesbeck’s homes were built by 1970, Census figures show, so the furnace ducts came first and air conditioning was added later. The rooms that suffer are the ones added or finished afterward: a converted garage, a lower level or a back bedroom, and one ductless head handles that room without touching the rest. Nearly a quarter of homes are in larger apartment buildings and 33.9% are rented, and in those the owner decides on any new unit. Whoever books, the price is fixed before we start, and we’ll flag it when ductless is the wrong buy.',
   commonIntro:
     'Groesbeck has plenty of rooms the original ducts never planned for, and these are the usual ones:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Groesbeck, and Where It Doesn’t',
-        body: 'Ductless pays off in Groesbeck in rooms the mid-century duct layout never planned for: a family room built into the old garage, a basement finished decades after the house, a bedroom over the garage. Sometimes we advise against it. A single warm room in a house whose central air works can come down to a blocked return, a dirty filter or a loose duct, all cheaper, so we check those first. For a room you only use on holidays, a window unit will do. A central AC near the end may be better replaced through AC Installation & Replacement. Each choice gets a price.',
+        body: 'Ductless pays off in Groesbeck in rooms the mid-century duct layout never planned for: a family room built into the old garage, a basement finished decades after the house, a bedroom over the garage. It isn’t always the answer, and sometimes we advise against it. A single warm room in a house whose central air works can come down to a blocked return, a dirty filter or a loose duct, all cheaper fixes, so we check those first. For a room you only use on holidays, a window unit will do, and a central AC near the end may be better replaced through AC Installation & Replacement. Whichever way the room points, each choice gets a price.',
       },
       {
         title: 'Choosing the Right Mini-Split in Groesbeck',
@@ -35,12 +35,12 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Groesbeck',
-        body: 'Financing is available to owners adding a mini-split in Groesbeck. The application returns a credit answer immediately, and there’s no charge for paying it off early. Because the flat-rate figure gets your approval before work starts, the financed total is locked in. An owner with several apartments or rentals in Colerain Township can cover a number of units in one go.',
+        body: 'Financing is available to owners adding a mini-split in Groesbeck, and the application returns a credit answer immediately, with no charge for paying it off early. Because the flat-rate figure gets your approval before work starts, the financed total is locked in from the first day. An owner with several apartments or rentals in Colerain Township can cover a number of units in one go.',
       },
     ],
     whyTitle: 'Why Homeowners and Apartment Owners in Groesbeck Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Family rooms in old garages, lower levels and apartment units across Groesbeck are regular jobs for our crews. They’re licensed and insured, and each has cleared a background check and drug screening. We’ve been a family company since 1993.',
+      'Family rooms in old garages, lower levels and apartment units across Groesbeck are regular jobs for our crews. Every one of them is licensed and insured and has cleared a background check and drug screening, a standard we’ve kept as a family company since 1993.',
     sharedFaqs: [
       {
         q: 'How much should I expect a mini-split to cost in Groesbeck?',

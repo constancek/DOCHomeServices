@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dryRun: LocationServiceCopy = {
   localParagraph:
-    'Dry Run is a 1980s and 1990s suburb off Clough Pike; Census figures give a median build year of 1986 and almost no rentals. That works in favor of tankless. A garage wall in Dry Run usually gives the unit a place to hang and the vent a short trip outdoors, and gas heat is common, so a line from the meter is often already close. Whether that line is big enough is what we measure. Your flat price comes before any tools come out.',
+    'Dry Run is a 1980s and 1990s suburb off Clough Pike; Census figures give a median build year of 1986 and almost no rentals, and that works in favor of tankless. A garage wall in Dry Run usually gives the unit a place to hang and the vent a short trip outdoors, and with gas heat common, a line from the meter is often already close. Whether that line is big enough to feed the new heater is what we measure. Your flat price comes before any tools come out.',
   emergencyParagraph:
-    'A leak at the heater: twist its cold inlet shut and turn off fuel or power. Any gas odor: leave, flip and relight nothing, dial the utility from the curb. A sounding carbon monoxide detector: all out. A newborn, frail parent or sick person going without hot water also counts. We reach most calls the same day, weekends included.',
+    'If the heater is leaking, twist its cold inlet shut and turn off the fuel or power. If you smell gas, leave the house without flipping or relighting anything, and dial the utility from the curb. When a carbon monoxide detector sounds, everyone goes outside. A newborn, frail parent or sick person going without hot water also counts as urgent, and we reach most calls the same day, weekends included.',
   commonIntro:
     'Owners around Dry Run usually phone about a tankless unit for one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Dry Run',
-        body: 'A tankless heater has no stored water to keep warm; its burner lights when a tap opens and shuts off with it, so the third shower of the morning is as hot as the first, and the box itself hangs on a wall. Three things settle it for a house in Dry Run: how many fixtures run at once on a busy morning, whether the gas line from the meter can carry the extra demand, and where the new vent leaves the garage. Get those right and the quote follows. You can finance it, with an instant credit answer on approval and no charge for paying it down early.',
+        body: 'A tankless heater has no stored water to keep warm; its burner lights when a tap opens and shuts off with it, so the third shower of the morning is as hot as the first, and the box itself hangs on a wall. Three things settle it for a house in Dry Run: how many fixtures run at once on a busy morning, whether the gas line from the meter can carry the extra demand, and where the new vent leaves the garage. Once those are settled the quote follows, and you can finance it, with an instant credit answer on approval and no charge for paying it down early.',
       },
       {
         title: 'Tankless Water Heater Repair in Dry Run, and When You Don’t Need It',
-        body: 'In a garage in Dry Run, the first suspects are a gas valve bumped shut and a tripped breaker. These heaters spark on household current even when they burn gas, so a popped GFCI kills one too. The inlet screen unscrews; rinse it. A faucet barely cracked can fall short of the flow the heater needs to wake, and a cool sip of water between two showers is the design. Bring us in for a fault code that keeps coming back, drift between warm and cold, a mid-rinse shutdown, no ignition, scale, or drips at the valves. Fix or replace, we quote both and you decide.',
+        body: 'In a garage in Dry Run, the first suspects are a gas valve bumped shut and a tripped breaker. These heaters spark on household current even when they burn gas, so a popped GFCI kills one too. Next, unscrew the inlet screen and rinse it. Two other things are by design rather than broken: a faucet barely cracked can fall short of the flow the heater needs to wake, and a cool sip of water between two showers is normal. Bring us in for a fault code that keeps coming back, drift between warm and cold, a mid-rinse shutdown, no ignition, scale, or drips at the valves. Fix or replace, we quote both and you decide.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Dry Run',
-        body: 'A tankless unit in Dry Run wants a descale each year. Minerals carried in any water coat the heat exchanger, so we hook a small pump to the service valves and circulate cleaning solution until it runs clear. The inlet screen is washed, the vent and condensate line on a gas model inspected, and flow and outlet heat tested before we pack up. A garage install is quick work, priced before we start.',
+        body: 'A tankless unit in Dry Run wants a descale each year. Minerals carried in any water coat the heat exchanger, so we hook a small pump to the service valves and circulate cleaning solution until it runs clear. The inlet screen is washed, the vent and condensate line on a gas model inspected, and flow and outlet heat tested before we pack up. When the unit hangs in a garage, it’s quick work, and either way it’s priced before we start.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Tankless Water Heaters',
@@ -54,7 +54,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         q: 'Is there upkeep on a tankless heater?',
-        a: 'One descaling flush a year. Between visits, anyone comfortable with a wrench can close the isolation valves and wash out the inlet screen. The flush, which needs a pump on the service valves, and any gas-side work are what we handle.',
+        a: 'One descaling flush a year keeps it running. Between visits, anyone comfortable with a wrench can close the isolation valves and wash out the inlet screen. The flush itself needs a pump hooked to the service valves, so that part, along with any gas-side work, is what we handle.',
       },
     ],
   },

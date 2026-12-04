@@ -4,13 +4,13 @@ export const woodlawn: LocationServiceCopy = {
   localParagraph:
     'Woodlawn was platted in 1876, but its housing is mostly recent. Census figures put the median home at 1987, with roughly three in ten built since 2000, so supply lines are usually copper or plastic and the failures are fittings, stop valves and fixture connectors rather than rusted pipe. About half the units are in buildings of five or more, and two households in three rent, so this page covers owners, landlords and tenants, who should tell management about a leak. We price the job in writing before cutting.',
   emergencyParagraph:
-    'Close the main or your unit’s valve when a pipe splits, since in a stacked building the water finds the apartment underneath. Mold that follows is hardest on anyone with asthma. By NOAA normals, January averages a 23°F low, cold enough to freeze a line in an exterior wall. Most burst pipes get a plumber the same day, weekends included.',
+    'Close the main or your unit’s valve when a pipe splits, since in a stacked building the water finds the apartment underneath, and the mold that follows is hardest on anyone with asthma. Splits are a real risk here in winter: by NOAA normals, January averages a 23°F low, cold enough to freeze a line in an exterior wall. Most burst pipes get a plumber the same day, weekends included.',
   commonIntro:
     'In Woodlawn, pipe trouble usually comes down to one worn part, and it tends to announce itself in one of these four ways.',
   localFaqs: [
     {
       q: 'Who pays for a leaking pipe repair in a rented apartment in Woodlawn?',
-      a: 'Normally the landlord. ORC 5321.04 requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order. Let management know about the leak in writing the day you spot it. We fix pipes, not leases, and the owner or manager arranges our visit.',
+      a: 'Normally the landlord pays. ORC 5321.04 requires Ohio landlords to keep the plumbing fixtures they supply in good and safe working order, so a leaking pipe in a rented apartment is theirs to fix. Let management know about the leak in writing the day you spot it, which also leaves you a dated record. We fix pipes, not leases, and the owner or manager arranges our visit.',
     },
     {
       q: 'Why would a pipe leak in a 1990s house in Woodlawn?',
@@ -37,7 +37,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Woodlawn',
-        body: 'A concealed leak seldom shows itself at the spot where it starts. In an apartment block, the source can be one or two floors up. Detection equipment follows it to the actual joint, valve or pipe, so we make one small opening instead of several. We repair that piece, test it and leave the rest of the wall as it was.',
+        body: 'A concealed leak seldom shows itself at the spot where it starts, and in an apartment block the source can be one or two floors up from the stain. Detection equipment follows it to the actual joint, valve or pipe, so we make one small opening instead of several. We repair that piece, test it and leave the rest of the wall as it was.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Woodlawn Choose Us for Pipe Repair',

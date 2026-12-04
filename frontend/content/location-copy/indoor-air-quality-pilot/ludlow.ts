@@ -35,12 +35,12 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Ludlow',
-        body: 'Sitting right on the Ohio, Ludlow gets the valley’s damp summers and dry, furnace-heated winters in full. A dehumidifier on the HVAC system keeps an old cellar from going musty between May and September, and a humidifier softens the dry air of heating season. A whole-home purifier or media filter sends cleaner air to every room on the ducts, catching mold spores and dust.',
+        body: 'Sitting right on the Ohio, Ludlow gets the valley’s damp summers and dry, furnace-heated winters in full, so most houses need help in both directions over a year. A dehumidifier on the HVAC system keeps an old cellar from going musty between May and September, and once the furnace takes over, a humidifier softens the dry air of heating season. Through every season, a whole-home purifier or media filter sends cleaner air to every room on the ducts, catching mold spores and dust.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Indoor Air Quality',
     whyParagraph:
-      'We know what high water leaves in a basement here, and we take readings before recommending anything for it. Our licensed, insured technicians have all passed background checks and drug tests.',
+      'We know what high water leaves in a basement here, and we take readings before recommending anything for it. The people taking those readings are licensed, insured technicians who have all passed background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'What does indoor air quality service cost in Ludlow?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const edgewood: LocationServiceCopy = {
   localParagraph:
-    'Across Edgewood, most outdoor lighting happens in the yard rather than on the house. Census figures show nearly every home is detached and over half went up between 1960 and 1979, so a usual lot pairs a stoop light with twin garage lanterns, a driveway sloping to the street and a patio or deck tacked on later. Shade trees and foundation beds have grown in for decades, still unlit. Before anyone digs, we walk the lot with you, test the circuit and write down a price.',
+    'Across Edgewood, most outdoor lighting happens in the yard rather than on the house. Census figures show nearly every home is detached and over half went up between 1960 and 1979, so a usual lot pairs a stoop light with twin garage lanterns, a driveway sloping to the street and a patio or deck tacked on later. Shade trees and foundation beds have had decades to grow in, yet most still sit in the dark once the sun goes down. Before anyone digs, we walk the lot with you, test the circuit and write down a price.',
   commonIntro:
     'Houses from the 1960s and 1970s on roomy Kenton County lots shape what owners here ask us to light. Four signs lead the list.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const edgewood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Edgewood',
-        body: 'Most of our work in Edgewood is out on the lawn, with low-voltage path lights edging the front walk, uplights into mature trees, well lights among the beds and step lights on the deck, all powered by a 12-volt transformer. On the house itself, line-voltage handles replacement garage lanterns, a new entry fixture and motion lights at the side. Each outdoor piece holds a wet-location rating, since indoor ones fail outside within a season or two. We install LED, which sips power and outlasts older bulbs. When a run of yard lights goes out, look at the timer or photocell and the GFCI outlet first.',
+        body: 'Most of our work in Edgewood is out on the lawn, with low-voltage path lights edging the front walk, uplights into mature trees, well lights among the beds and step lights on the deck, all powered by a 12-volt transformer. On the house itself, line-voltage handles replacement garage lanterns, a new entry fixture and motion lights at the side. Each outdoor piece holds a wet-location rating, since indoor ones fail outside within a season or two, and we install LED, which sips power and outlasts older bulbs. If a run of yard lights does go out later, look at the timer or photocell and the GFCI outlet first, before assuming the fixtures failed.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Edgewood',
-        body: 'A Kenton County lot gets used from curb to back fence, so the plan runs the same way. Drive and front walk receive even light for sure footing, the brick or siding on the front gets soft accent light, and trees and beds get uplights that add depth without spilling into bedrooms. Behind the house, patio and deck lighting is matched to how you use it, brighter by the grill and lower around the chairs. The payoff is better visibility, stronger curb appeal and a backyard that works after sunset. Most projects here wrap up within one day.',
+        body: 'A lot in Kenton County gets used from curb to back fence, so the plan runs the same way. The drive and front walk get even light for sure footing, the brick or siding on the front gets soft accent light, and trees and beds get uplights that add depth without spilling into bedrooms. Behind the house, patio and deck lighting is matched to how you use the space, brighter by the grill and lower around the chairs. Laid out in that order, the yard gives you better visibility on the walk, stronger curb appeal from the street and a backyard that still works after sunset, and most projects here wrap up within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Edgewood',

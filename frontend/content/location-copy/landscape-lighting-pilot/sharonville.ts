@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'At a house in Sharonville, the cost of yard lighting rides on head count, wire length and where the transformer can be bolted up. Census figures date the median home to 1974, and the years from 1980 to 1999 added more homes than any other stretch, so plenty of lots have foundation shrubs, a front lawn and subdivision trees finally big enough to uplight. About three homes in ten are in apartment buildings, where associations light the grounds. We walk it and fix the price first.',
+    'At a house in Sharonville, the cost of yard lighting rides on head count, wire length and where the transformer can be bolted up. Census figures date the median home to 1974, and the years from 1980 to 1999 added more homes than any other stretch, so plenty of lots have foundation shrubs, a front lawn and subdivision trees finally big enough to uplight. About three homes in ten are in apartment buildings, where associations light the grounds. For a house lot, we walk it with you and fix the price before any work.',
   commonIntro:
     'Yards planted in the 1980s and 1990s have filled in across Sharonville, and these signs tend to follow.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Sharonville',
-        body: 'The price comes before any part. A 12-volt transformer suits most homes in Sharonville, with household voltage kept for heavier jobs. We splice with gel-packed connectors on wire graded for direct burial, because bare twist-ons in wet ground near Mill Creek go green quickly. The transformer gets spare room and a ground-fault outlet, clear of the snow blower. For line-voltage heads or a new circuit, the City of Sharonville’s Department of Community Development issues the permit, and we pull it.',
+        body: 'The price comes before any part. A 12-volt transformer suits most homes in Sharonville, with household voltage kept for heavier jobs. Wet ground is hard on low-voltage joints, so we splice with gel-packed connectors on wire graded for direct burial, because bare twist-ons in soil near Mill Creek go green quickly. The transformer gets spare room and a ground-fault outlet, mounted clear of the snow blower. For line-voltage heads or a new circuit, the City of Sharonville’s Department of Community Development issues the permit, and we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for Landscape Lighting',

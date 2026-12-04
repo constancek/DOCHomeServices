@@ -31,7 +31,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in CUF',
-        body: 'Landlords in CUF can treat a Level 2 charger as an amenity, something an EV-driving tenant will pick a unit for, and it adds appeal when the building changes hands. Drivers get a car that refills overnight at a far quicker pace than a wall-outlet trickle, without circling for an open public plug or queuing behind someone else. Home electricity is frequently cheaper than public charging, and plenty of utilities price late-night power lower. Correct breaker size, wire gauge and a sound ground matter in a building this old, where a long session can heat tired connections.',
+        body: 'Landlords in CUF can treat a Level 2 charger as an amenity, something an EV-driving tenant will pick a unit for, and it adds appeal when the building changes hands. Drivers get a car that refills overnight at a far quicker pace than a wall-outlet trickle, without circling for an open public plug or queuing behind someone else. Home electricity is frequently cheaper than public charging, and plenty of utilities price late-night power lower, which suits a car that sits plugged in while the tenant sleeps. Those long overnight sessions are also why the install has to be right: correct breaker size, wire gauge and a sound ground matter in a building this old, where hours of steady draw can heat tired connections.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in CUF',
@@ -39,7 +39,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in CUF',
-        body: 'How old the building is matters less than what the load calculation shows. Headroom on the service means the charger gets a line of its own. A shortfall means the owner sees a load-management device priced against a panel or service upgrade and decides. Because CUF is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews and inspects its electrical permits. We file, then meet the IBI inspector for the final.',
+        body: 'How old the building is matters less than what the load calculation shows. Headroom on the service means the charger gets a line of its own, while a shortfall means the owner sees a load-management device priced against a panel or service upgrade and decides between them. Because CUF is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews and inspects its electrical permits, so we file and then meet the IBI inspector for the final.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for EV Charger Installation',

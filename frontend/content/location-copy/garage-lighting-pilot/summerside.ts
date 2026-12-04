@@ -12,7 +12,7 @@ export const summerside: LocationServiceCopy = {
     },
     {
       q: 'Can a condo garage get new lighting in Summerside?',
-      a: 'Usually, once your association approves where its rules require, especially for outdoor fixtures. Inside, we trade one ceiling light for spaced LEDs on your unit’s circuit. Renters need their landlord to book it, since ORC 5321.04 (A)(4) puts supplied fixtures on owners, and we wire garages rather than interpret leases.',
+      a: 'Usually, yes, once your association approves where its rules require it, which matters most for outdoor fixtures. Inside, we trade the single ceiling light for spaced LEDs on your unit’s circuit. Renters are in a different spot: their landlord needs to book the work, since ORC 5321.04 (A)(4) puts supplied fixtures on owners, and we wire garages rather than interpret leases.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Summerside',
-        body: 'We plan for cold first. NOAA’s 1991 to 2020 normals put January lows at CVG around 23°F, and unheated garages run close to that, so we pick cold-rated LED shop strips, flat panels or flush ceiling units that light without hesitation. They give bright output for little current, stay cool and seldom need changing. A task lamp sharpens bench work. When a light quits, try another bulb, its wall switch, your breaker and any tripped GFCI reset. Our visit covers how you use that garage, its wiring, layout, mounting and testing.',
+        body: 'We plan for cold first. NOAA’s 1991 to 2020 normals put January lows at CVG around 23°F, and unheated garages run close to that, so we pick cold-rated LED shop strips, flat panels or flush ceiling units that light without hesitation. Beyond starting in the cold, they give bright output for little current, stay cool and seldom need changing, and a task lamp over the bench sharpens close work. Our visit covers how you use that garage, its wiring, layout, mounting and testing. Later on, when a light quits, try another bulb, its wall switch, your breaker and any tripped GFCI reset before anything else.',
       },
       {
         title: 'Garage Lighting Layouts in Summerside',
-        body: 'Builders lit attached garages here for parking, so far bays, shelving and benches usually fall outside that glow. Instead of hanging a stronger fixture where its predecessor hung, we distribute several overhead so light reaches every wall. When your garage also stores bikes, a workbench or a treadmill, placement follows those spots. Even coverage shows cords and that step up toward your kitchen, cutting trips. Expect a few hours for most installs, varying with fixture numbers and the wire routes through attic or drywall. We confirm that timing on site before mounting anything.',
+        body: 'Builders lit attached garages here for parking, so far bays, shelving and benches usually fall outside that glow. Instead of hanging a stronger fixture where its predecessor hung, we distribute several overhead so light reaches every wall. When your garage also stores bikes, a workbench or a treadmill, placement follows those spots. Light spread that evenly also shows cords on the floor and the step up toward your kitchen, so fewer people trip. Expect a few hours for most installs, varying with fixture numbers and the wire routes through attic or drywall, and we confirm that timing on site before mounting anything.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Summerside',
-        body: 'Sealed lamps near your overhead door and motion sensors down that driveway make parking and walking in after dark straightforward. If one garage breaker also runs a freezer and keeps tripping, we add a dedicated circuit and explain its price first. Tool receptacles fitted that day spare a later visit and permit. Clermont County Permit Central reviews electrical work for Union Township, and we file permits wherever needed.',
+        body: 'Sealed lamps near your overhead door and motion sensors down that driveway make parking and walking in after dark straightforward. Inside, a garage breaker that also runs a freezer and keeps tripping is a sign the space needs a dedicated circuit, which we add after explaining its price. Fitting tool receptacles that same day spares a later visit and a second permit. Clermont County Permit Central reviews electrical work for Union Township, and we file permits wherever needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Summerside Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures suit unheated garages in Summerside?',
-        a: 'Cold-rated, shop-style LEDs, which light without flicker through winter. Choose roughly 4000K for a clean, neutral look at projects, avoiding that blue edge higher numbers bring. Sealed housings keep dust and cobwebs off diodes between cleanings.',
+        a: 'Cold-rated, shop-style LEDs suit them best, because they light without flicker through winter. For color, choose roughly 4000K for a clean, neutral look at projects, avoiding the blue edge higher numbers bring. Sealed housings are worth having too, since they keep dust and cobwebs off the diodes between cleanings.',
       },
     ],
   },

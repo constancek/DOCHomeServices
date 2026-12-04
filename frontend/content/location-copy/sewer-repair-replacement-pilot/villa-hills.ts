@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'In Villa Hills, sewer calls mostly involve laterals that went into the ground alongside the houses themselves, back when this river city filled in. Census figures put its median home at 1981, with nearly half built across the 1960s and 1970s, and detached single-family houses make up four of every five. Pipe from those decades may be vitrified clay or cast iron, and after this long its joints have met roots, settling and rust. A camera run shows the damage, and you sign off on a fixed figure before excavation.',
   emergencyParagraph:
-    'If the lateral collapses in Villa Hills, wastewater climbs out of the basement drain and spreads, and a finished lower level soaks it up into carpet and drywall. Get young children and anyone with poor immunity upstairs and away. Hold off on sinks, tubs and toilets. Our plumbers reach most such calls the day they come in, weekends no exception.',
+    'If the lateral collapses in Villa Hills, wastewater climbs out of the basement drain and spreads, and a finished lower level soaks it up into carpet and drywall. Get young children and anyone with poor immunity upstairs and away from it, and hold off on sinks, tubs and toilets, since whatever goes down the line comes back up there. Our plumbers reach most such calls the day they come in, weekends no exception.',
   commonIntro:
     'In Villa Hills, houses from the 1960s, 1970s and 1980s give us these clues most often.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Villa Hills',
-        body: 'Find a single broken seam or one root-choked length in Villa Hills and a targeted repair usually settles it, with everything else left in service. An older clay or iron lateral cracked, rusted or sagging at several points is better replaced, and both choices land on paper for you to weigh. If the pipe qualifies, we replace it without trenching or reline it, so lawn and drive survive. A caved section still requires a dig. We pull the permit where code requires one and send the camera back through afterward.',
+        body: 'Find a single broken seam or one root-choked length in Villa Hills and a targeted repair usually settles it, with everything else left in service. An older clay or iron lateral cracked, rusted or sagging at several points is better replaced, and both choices land on paper for you to weigh. If the pipe qualifies, we replace it without trenching or reline it, so lawn and drive survive, although a caved section still requires a dig to reach it. We pull the permit where code requires one and send the camera back through afterward to show the finished line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Villa Hills',
-        body: 'Owners of 1960s and 1970s houses do well to scope the sewer every couple of years in Villa Hills, buyers before closing, and anyone after a repeat backup. Expect clay to give 50 to 60 years, iron something like 50 to 75 years, modern PVC longer than both. Periodic cleanouts strip grease, soap and grit before they choke the bore.',
+        body: 'Owners of 1960s and 1970s houses in Villa Hills do well to scope the sewer every couple of years, as do buyers before closing and anyone after a repeat backup. The pipe material tells you how much life is left: expect clay to give 50 to 60 years, iron something like 50 to 75 years, and modern PVC longer than both. Between scopes, periodic cleanouts strip grease, soap and grit before they choke the bore.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Sewer Repair',

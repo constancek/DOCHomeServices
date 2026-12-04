@@ -8,7 +8,7 @@ export const forestPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I own rental houses in Forest Park. Should I book furnace maintenance for all of them at once?',
-      a: 'That’s usually the easiest way. One fall round, with notes on each furnace and repairs priced separately per address, keeps things simple. Ohio’s ORC 5321.04 makes landlords answerable for the heat they supply. We service furnaces, not leases, and the city’s rental registration rules are worth checking on their own.',
+      a: 'That’s usually the easiest way, because one fall round, with notes on each furnace and repairs priced separately per address, keeps the records simple. Keeping every furnace on that schedule also makes sense since Ohio’s ORC 5321.04 makes landlords answerable for the heat they supply. We service furnaces, not leases, so the city’s rental registration rules are worth checking on their own.',
     },
     {
       q: 'Our house in Forest Park is one of the original 1950s homes. Does that change the tune-up?',
@@ -31,7 +31,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Forest Park, the strongest case for a tune-up is a rental owner with a handful of furnaces and no log, followed by a buyer who just got the keys and anyone whose furnace has changed its habits: a burnt-dust smell that hangs on, a squeal, a rattle, runs cut short. The weakest case, one we’ll talk you out of, is a furnace serviced in the last year that runs normally. No heat at all goes to Furnace Repair. A cracked heat exchanger on record means saving for the replacement. Heat pump houses should book that service. Owners can handle filters and clear registers; we come yearly.',
+        body: 'In Forest Park, the strongest case for a tune-up is a rental owner with a handful of furnaces and no log, followed by a buyer who just got the keys and anyone whose furnace has changed its habits, whether that’s a burnt-dust smell that hangs on, a squeal, a rattle or runs cut short. The weakest case, one we’ll talk you out of, is a furnace serviced in the last year that runs normally. Some situations call for a different booking altogether: no heat at all goes to Furnace Repair, a cracked heat exchanger on record means saving for the replacement, and heat pump houses should book that service instead. Between our yearly visits, owners can handle filters and clear the registers.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Forest Park',
@@ -52,7 +52,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         q: 'Which small furnace jobs can I take care of myself?',
-        a: 'Fresh filter when the old one looks grey, nothing blocking floor registers or the return, new batteries in the thermostat, and a tidy space around the furnace. Renters should tell the landlord about trouble rather than adjust anything. Burner compartment and gas valve: technicians only.',
+        a: 'Put in a fresh filter when the old one looks gray, keep floor registers and the return clear, replace the thermostat batteries, and keep the space around the furnace tidy. Anything past that, such as the burner compartment and the gas valve, is for technicians only. Renters should tell the landlord about trouble rather than adjust anything themselves.',
       },
     ],
   },

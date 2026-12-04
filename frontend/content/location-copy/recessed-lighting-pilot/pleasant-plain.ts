@@ -27,15 +27,15 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Pleasant Plain',
-        body: 'Houses this old were built with hardly any overhead light, and it shows in murky kitchens and lamp-lit parlors. If a current light simply died, try a new bulb, its switch, the breaker and an LED-compatible dimmer. Wanting more light, you start with us studying the room and its framing, then plotting cans around where you prep food, sit and walk through. Spread wide, cans leave shadows in between; crowded close, they wash a room flat. You get our suggested count, then we choose housings, run cable, mount and test.',
+        body: 'Houses this old were built with hardly any overhead light, and it shows in murky kitchens and lamp-lit parlors. If a current light simply died, try a new bulb, its switch, the breaker and an LED-compatible dimmer first. If you want more light, we start by studying the room and its framing, then plot cans around where you prep food, sit and walk through. Spacing is the balance to strike: spread wide, cans leave shadows in between, and crowded close, they wash a room flat. You get our suggested count, and then we choose housings, run cable, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Pleasant Plain',
-        body: 'An attic above an old top floor may hold insulation, and any can resting against it needs an insulation-contact housing. Downstairs, a fire-rated ceiling, say beneath a bedroom built over an attached garage, waits for a plan before anyone saws into it. New cans usually call for their own circuit or a measured look at the existing load, and we shield original cable, which in a house this age deserves a slow, close look. A gutted ceiling is the easy version; intact plaster means patient work. We pull the permit where one is needed.',
+        body: 'An attic above an old top floor may hold insulation, and any can resting against it needs an insulation-contact housing so it can sit against that insulation safely. Downstairs, a fire-rated ceiling, say beneath a bedroom built over an attached garage, waits for a plan before anyone saws into it, because every hole has to keep that rating intact. Power is the next question. New cans usually call for their own circuit or a measured look at the existing load, and we shield original cable, which in a house this age deserves a slow, close look. The state of the ceiling sets the pace: a gutted ceiling is the easy version, while intact plaster means patient work. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Pleasant Plain',
-        body: 'Inside an old kitchen in the village, LED cans cast even light along the counters with nothing dangling overhead. Bathrooms get damp-listed trims. A gloomy upstairs hallway brightens from one end to the other. Since LEDs burn only a small part of what incandescent bulbs did and last for years, ladder trips under a tall old ceiling become a rare chore.',
+        body: 'Inside an old kitchen in the village, LED cans cast even light along the counters with nothing dangling overhead. The same approach carries through the rest of the house: bathrooms get damp-listed trims, and a gloomy upstairs hallway brightens from one end to the other. Since LEDs burn only a small part of what incandescent bulbs did and last for years, ladder trips under a tall old ceiling become a rare chore.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Recessed Lighting',

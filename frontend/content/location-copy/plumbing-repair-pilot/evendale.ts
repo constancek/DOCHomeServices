@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'In Evendale, plumbing calls center on the fixtures and fittings of houses built in the 1980s and 1990s. Census figures place the middle home around 1982, every home in the village is a detached single house, and nearly all are lived in by their owners. Original toilets, mixing valves and faucet cartridges are now giving out, and kitchen or laundry updates bring appliance hookups and pressure quirks. We find the failure, tell you why it happened and you approve one flat figure before anything starts.',
   emergencyParagraph:
-    'A ruptured washer line or a runaway toilet pours into the ceiling below, and each hour widens the stain. Close the main. Grandparents visiting can slip on a soaked floor. The National Weather Service puts the first freeze near October 25, and exterior-wall lines can freeze after it. Expect us that day on most calls, Saturdays and Sundays too.',
+    'A ruptured washer line or a runaway toilet pours into the ceiling below, and each hour widens the stain, so close the main first. A soaked floor is also a slipping hazard, especially for grandparents who are visiting. Cold brings its own risk, since the National Weather Service puts the first freeze near October 25, and exterior-wall lines can freeze after it. Expect us that day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'Houses throughout the village of Evendale tend to flag plumbing trouble in these four ways.',
   localFaqs: [

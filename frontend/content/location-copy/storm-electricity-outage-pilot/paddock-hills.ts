@@ -4,7 +4,7 @@ export const paddockHills: LocationServiceCopy = {
   localParagraph:
     'If the Tudor or Dutch Colonial next door in Paddock Hills has its lamps burning and yours is still black, the break almost always sits on owner equipment, from the weatherhead through the meter socket to the breakers, and the utility leaves that switched off until it is mended. Census figures put more than four in ten homes at 1939 or earlier, and nearly as many in the 1960s and 1970s, so expect original entrance cable on the older houses. Our photos and your approved price come first.',
   emergencyParagraph:
-    'Along Paddock Road, a house left without power by a storm loses its heating or cooling, and the sump stops pumping while water is coming off the roof. Anyone who spots a fallen wire should phone 911 and Duke Energy Ohio. Mornings after a storm get hectic, though most callers in Paddock Hills have an electrician by evening, weekends included.',
+    'Along Paddock Road, a house left without power by a storm loses its heating or cooling, and the sump stops pumping while water is still coming off the roof. Anyone who spots a fallen wire should phone 911 and Duke Energy Ohio before anything else. Mornings after a storm get hectic, though most callers in Paddock Hills have an electrician by evening, weekends included.',
   commonIntro:
     'Revival-style houses, bungalows and a good number of apartment buildings make up the area, and the storm damage we repair in Paddock Hills usually looks like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Paddock Hills',
-        body: 'Don’t go near a wire that has come down in Paddock Hills, because it may still be energised. Kids and pets should stay inside, and a branch lying on the wire should be left alone. Report it to 911 and the utility; that call comes before ours. Keep a portable generator outdoors on open ground, clear of windows, doors and vents, and plug appliances into it with cords. Never connect it to a receptacle or the panel unless a transfer switch is fitted, since backfeed travels up the line and can kill the lineworker. Stop resetting a main breaker that keeps tripping. Phone us before the yard cleanup.',
+        body: 'Don’t go near a wire that has come down in Paddock Hills, because it may still be energized. Kids and pets should stay inside, and a branch lying on the wire should be left alone. Report it to 911 and the utility, since that call comes before ours. Running a generator during the outage carries its own danger. Keep a portable generator outdoors on open ground, clear of windows, doors and vents, and plug appliances into it with cords. Never connect it to a receptacle or the panel unless a transfer switch is fitted, since backfeed travels up the line and can kill the lineworker. Stop resetting a main breaker that keeps tripping, and phone us before the yard cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Paddock Hills',
@@ -50,11 +50,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'What does the insurance company need from me after a storm in Paddock Hills?',
-        a: 'Normally the claim rests on pictures of the damage taken before anyone repaired it and a detailed, itemised invoice, and we provide both. Damage on the homeowner’s side of the meter is claimed through the homeowner’s policy, not the utility. Financing is available to qualifying homeowners who would rather not wait for the settlement.',
+        a: 'Normally the claim rests on pictures of the damage taken before anyone repaired it and a detailed, itemized invoice, and we provide both. Damage on the homeowner’s side of the meter is claimed through the homeowner’s policy, not the utility. Financing is available to qualifying homeowners who would rather not wait for the settlement.',
       },
       {
         q: 'How fast will an electrician come to Paddock Hills after a storm?',
-        a: 'Speed depends on your place in a long line, so ring the moment you see the damage. Electricians and inspectors book up in order on the morning after a big storm. We still get to most calls before the day is over, weekend or not, and the repair itself is normally finished within one day.',
+        a: 'Speed depends on your place in a long line, because electricians and inspectors book up in order on the morning after a big storm, so ring the moment you see the damage. Even with that line, we still get to most calls before the day is over, weekend or not, and the repair itself is normally finished within one day.',
       },
     ],
   },

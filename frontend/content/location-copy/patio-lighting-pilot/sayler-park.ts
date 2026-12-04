@@ -27,7 +27,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Sayler Park',
-        body: 'Those wide porches in Sayler Park take a flush ceiling light or a handful of shallow recessed cans tucked between beadboard slats, rated damp-location because a solid roof keeps rain off them. Anything standing out in weather, such as a post lamp beside the patio or a sconce on a bare deck, carries a wet-location rating instead. Riser lights make a tilted stairway readable, and under-rail strips trace a deck edge without glare. Café strings hang from galvanized messenger wire, clamped with strain relief, so their own cord never bears the load. When a string quits, press the outdoor GFCI button and flip the breaker first.',
+        body: 'Those wide porches in Sayler Park take a flush ceiling light or a handful of shallow recessed cans tucked between beadboard slats, rated damp-location because a solid roof keeps rain off them. Anything standing out in weather, such as a post lamp beside the patio or a sconce on a bare deck, carries a wet-location rating instead. Riser lights make a tilted stairway readable, and under-rail strips trace a deck edge without glare. Café strings hang from galvanized messenger wire, clamped with strain relief, so their own cord never bears the load. If a string does quit later on, press the outdoor GFCI button and flip the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Sayler Park',
@@ -35,7 +35,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Sayler Park',
-        body: 'Around Sayler Park, prewar wiring rarely included an exterior outlet, so lighting a porch or yard tends to need a fresh circuit, threaded through a foundation wall or along a soffit, plus an indoor switch beside the kitchen door. Each circuit we install sits behind GFCI, with every splice sealed inside a weatherproof box rather than wrapped in tape. Inspection Bureau, Inc. (IBI) reviews electrical permits for city neighbourhoods, and we file one whenever the job calls for it.',
+        body: 'Around Sayler Park, prewar wiring rarely included an exterior outlet, so lighting a porch or yard tends to need a fresh circuit, threaded through a foundation wall or along a soffit, plus an indoor switch beside the kitchen door. Each circuit we install sits behind GFCI, with every splice sealed inside a weatherproof box rather than wrapped in tape. Inspection Bureau, Inc. (IBI) reviews electrical permits for city neighborhoods, and we file one whenever the job calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'What keeps exterior lights safe through winters in Sayler Park?',
-        a: 'GFCI on every outdoor circuit trips the moment moisture finds a stray path to ground. Ratings match each location, damp beneath a roof or wet in open air, and splices live inside sealed boxes. Strings ride a tensioned support wire. NOAA records a January low near 23°F, so all of it is chosen to survive frost.',
+        a: 'Every outdoor circuit gets GFCI protection, which trips the moment moisture finds a stray path to ground. The fixtures are rated to match each location, damp beneath a roof or wet in open air, and splices live inside sealed boxes where water can’t reach them. Strings ride a tensioned support wire rather than hanging loose. Because NOAA records a January low near 23°F in the area, all of it is chosen to survive frost in Sayler Park.',
       },
     ],
   },

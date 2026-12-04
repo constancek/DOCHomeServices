@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'Renters fill most homes in Millvale, and townhomes and small apartment buildings make up a big slice of the housing, Census figures show, CMHA’s among them. Booking a mast repair here therefore tends to fall to an owner, a landlord or a housing manager, not the household inside. Buildings range from before 1940 to fairly recent, so we don’t guess at the pipe and conductors until we’ve seen them. We inspect the full entrance and agree a price before work.',
   emergencyParagraph:
-    'When a branch drags a mast off the brickwork, the cap starts sparking or half of a home loses power, it can’t wait. Give any wire on the ground a wide berth and ring the utility, since it may be energized. Residents should tell management too. Building-side calls usually get a visit the same day, weekends included.',
+    'When a branch drags a mast off the brickwork, the cap starts sparking or half of a home loses power, it can’t wait. Give any wire on the ground a wide berth, since it may be energized, and ring the utility. Residents should tell management too. Building-side calls usually get a visit the same day, weekends included.',
   commonIntro:
     'In Millvale, townhouses and small apartment buildings show us these mast problems most.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Millvale',
-        body: 'Bad weather is behind most of the mast work we do here. Should a limb come down across the line from the street, it yanks at the building end, since the pole is planted far more firmly. Wind can manage the same over time. Real trouble starts when the lean opens the seal around the pipe at the roof or wall, or loosens the hook holding the wires, because rain enters and the utility holds off on reconnecting. Owner-side damage is an insurance question, not the utility’s. Once limbs are down, check from the sidewalk that the mast stands upright and the meter box sits square.',
+        body: 'Bad weather is behind most of the mast work we do here. Should a limb come down across the line from the street, it yanks at the building end, since the pole is planted far more firmly, and wind can manage the same over time. Real trouble starts when the lean opens the seal around the pipe at the roof or wall, or loosens the hook holding the wires, because rain enters and the utility holds off on reconnecting. That damage sits on the owner’s side, which makes it an insurance question rather than the utility’s. Once limbs are down, check from the sidewalk that the mast stands upright and the meter box sits square.',
       },
       {
         title: 'The Utility’s Side and Yours in Millvale',
-        body: 'Duke Energy Ohio’s part runs from its pole to the hook on the building, and the meter is theirs too. Under that hook, the pipe, cap, riser, conductors and meter box belong to the property owner. Electrical permits in the city are reviewed and inspected by Inspection Bureau, Inc. (IBI). The utility shuts off the service, our work normally takes a single day, IBI inspects, and only then is power restored, so we file at booking.',
+        body: 'Duke Energy Ohio’s part runs from its pole to the hook on the building, and the meter is theirs too. Under that hook, the pipe, cap, riser, conductors and meter box belong to the property owner, and in the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for that work. The utility shuts off the service, our work normally takes a single day, IBI inspects, and only after that is power restored, so we file at booking to keep the wait short.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Millvale Choose Us for Mast Repair',

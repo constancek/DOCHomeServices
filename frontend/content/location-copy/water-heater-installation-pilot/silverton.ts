@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'In Silverton the person paying for a new water heater is often not the person showering. Census figures put renters in 58.6% of homes, and close to half are in three-unit or larger buildings, each flat usually with its own closet tank. The houses on the village’s narrow lots mostly went up in the 1940s and 1950s, so their heaters sit downstairs beside an old flue. A failed element or gas valve gets a repair, not a sales pitch. Owners see the installed price before we begin.',
+    'In Silverton the person paying for a new water heater is often not the person showering. Census figures put renters in 58.6% of homes, and close to half are in three-unit or larger buildings, each flat usually with its own closet tank. The houses on the village’s narrow lots mostly went up in the 1940s and 1950s, so their heaters sit downstairs beside an old flue. Whoever is paying, a failed element or gas valve gets a repair, not a sales pitch, and when a heater does need replacing, owners see the installed price before we begin.',
   emergencyParagraph:
-    'Water around the tank: twist the cold valve on top shut, then kill the gas or flip its breaker. Smelling gas: out of the building, hands off every switch, gas company called from the curb. Carbon monoxide alarm: everyone out. Homes with a baby or elderly parent come first. Most tanks are swapped the same day, weekends too.',
+    'If water is pooling around the tank, twist the cold valve on top shut, then turn off the gas or flip its breaker. If you smell gas, get out of the building without touching any switch and call the gas company from the curb. If a carbon monoxide alarm sounds, everyone leaves. Homes with a baby or elderly parent come first on our schedule, and most tanks are swapped the same day, weekends too.',
   commonIntro:
     'Silverton has small apartment buildings and mid-century houses side by side. These are the signs we see before a new tank goes in:',
   localFaqs: [
     {
       q: 'I rent in Silverton and the water heater died. Who replaces it?',
-      a: 'Tell the landlord in writing and keep a copy. Under Ohio’s ORC 5321.04, the owner must keep appliances they supply safe and working and must provide reasonable hot water. That holds for a closet tank in a small building as much as a house. We install water heaters, not leases, so the manager or owner is who calls us.',
+      a: 'Tell the landlord in writing and keep a copy. Under Ohio’s ORC 5321.04, the owner must keep appliances they supply safe and working and must provide reasonable hot water, and that holds for a closet tank in a small building as much as a house. We install water heaters, not leases, so the manager or owner is the one who calls us to replace it.',
     },
     {
       q: 'My building in Silverton has one big water heater for every unit. Is that different?',
@@ -33,7 +33,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Silverton',
-        body: 'A studio and a three-bedroom family flat need very different heaters, so we size each unit by its occupants and bathrooms. Gas service is common in Silverton, and electric closet units turn up in the apartment buildings; whichever fuel is there stays. The village’s narrow lots and cramped closets limit what fits, so we take measurements before quoting, then check the flue and gas piping. The permit is pulled where one is needed, and the old tank leaves with us. Tankless seldom suits these closets. If a part will do, we fix it.',
+        body: 'A studio and a three-bedroom family flat need very different heaters, so we size each unit by its occupants and bathrooms. Gas service is common in Silverton, and electric closet units turn up in the apartment buildings; whichever fuel is there stays. The village’s narrow lots and cramped closets limit what fits, which is also why tankless seldom suits them, so we take measurements before quoting, then check the flue and gas piping. The permit is pulled where one is needed, and the old tank leaves with us. Replacement isn’t automatic, either: if a part will do, we fix it.',
       },
       {
         title: 'Financing a New Water Heater in Silverton',

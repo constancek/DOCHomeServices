@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow sits on the Ohio west of Covington, and most of its houses are Victorian or early 1900s, so outdoor lighting usually begins with a street-facing porch whose fixture has outlived its wiring. Census figures place the median house at 1938, with detached homes mixed among attached houses and doubles on blocks like Elm, Church and Adela. Out back, lots run narrow to a fence, a shed or an alley. Most owners live there. We inspect house and yard, test the circuit and fix a price before any digging.',
+    'Ludlow sits on the Ohio west of Covington, and most of its houses are Victorian or early 1900s, so outdoor lighting usually begins with a street-facing porch whose fixture has outlived its wiring. Census figures place the median house at 1938, with detached homes mixed among attached houses and doubles on blocks like Elm, Church and Adela. Out back, lots run narrow to a fence, a shed or an alley, and most of those yards belong to owners who live on the property. We inspect house and yard, test the circuit and fix a price before any digging.',
   commonIntro:
     'Victorian porches up front and slim yards behind account for most outdoor lighting work in Ludlow. These four keep coming back.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Ludlow',
-        body: 'River-town wiring has to ride out rain, snow and roughly 100 nights a year at or below freezing, per NOAA normals. Outdoor-rated cable, sealed joints and GFCI protection are standard, and a dedicated circuit goes in where the load needs it. Old porch boxes often need fresh wire before any new fixture hangs. Trenching, indoor switches and transformer size are priced up front, and we pull the permit where one is needed.',
+        body: 'River-town wiring has to ride out rain, snow and roughly 100 nights a year at or below freezing, per NOAA normals, so outdoor-rated cable, sealed joints and GFCI protection are standard, with a dedicated circuit where the load needs it. On older houses, the porch boxes often need fresh wire before any new fixture hangs. Trenching, indoor switches and transformer size are priced up front, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Outdoor Lighting',

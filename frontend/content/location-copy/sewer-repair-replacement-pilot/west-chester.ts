@@ -4,7 +4,7 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'Most of West Chester is subdivision housing from the 1970s through the 1990s, so the laterals we fix here are middle-aged. Census figures put the township’s median home at 1988, and detached houses make up about seven in ten. A line that age has had time for roots to find a loose seam and for a stretch of trench to settle into a dip, and the earliest may still be clay or cast iron. A camera run comes first, then a flat, written price you accept before digging.',
   emergencyParagraph:
-    'In West Chester, sewage spreading over a finished basement ruins flooring and anything stored down there. Keep young kids and anyone with low immunity upstairs, and the household should stop using water until the line flows again. Our plumbers get to most sewer calls the day they come in, weekends as well.',
+    'In West Chester, sewage spreading over a finished basement ruins flooring and anything stored down there, and it isn’t safe to be around. Keep young kids and anyone with low immunity upstairs, and the household should stop using water until the line flows again, since every flush or load of laundry adds to what comes up. Our plumbers get to most sewer calls the day they come in, weekends as well.',
   commonIntro:
     'Across the subdivisions of West Chester, a failing sewer lateral tends to give these warnings.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in West Chester',
-        body: 'If your house in West Chester still has its first lateral, a scope every couple of years is sensible, as is one before buying or after a repeat backup. Clay commonly reaches 50 to 60 years and cast iron 50 to 75 years, while modern PVC goes further. Cleanouts scour away fat, soap and grit and keep a middle-aged lateral in service.',
+        body: 'If your house in West Chester still has its first lateral, a scope every couple of years is sensible, as is one before buying or after a repeat backup. Clay commonly reaches 50 to 60 years and cast iron 50 to 75 years, while modern PVC goes further. Between scopes, cleanouts scour away fat, soap and grit and keep a middle-aged lateral in service.',
       },
     ],
     whyTitle: 'Why Homeowners in West Chester Choose Us for Sewer Repair',
@@ -46,7 +46,7 @@ export const westChester: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What tells me the main sewer is the problem in West Chester?',
-        a: 'Fixtures failing together. A toilet gurgling as the washer drains, water rising at the basement drain, or slow sinks on more than one floor all point past any single fixture. In subdivision houses here, roots at a seam or a sag along the run are what we usually find.',
+        a: 'The sign is several fixtures failing together. A toilet gurgling as the washer drains, water rising at the basement drain, or slow sinks on more than one floor all point past any single fixture to the main line they share. In subdivision houses here, roots at a seam or a sag along the run are what we usually find.',
       },
       {
         q: 'How much should I expect sewer repair to cost in West Chester?',

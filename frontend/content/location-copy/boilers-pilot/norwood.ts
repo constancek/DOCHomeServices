@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Boiler service matters in Norwood because so much of the city is old: two in three homes, 66.5%, were built in 1939 or earlier, against about a quarter across Hamilton County. Many of those brick houses and two-families were built to heat with radiators. The repairs we see most are lost pressure, air in upstairs radiators, worn circulator pumps and controls patched over decades. We find which one it is and give you a price before any part is changed.',
   emergencyParagraph:
-    'When a Norwood boiler stops on a night near January’s normal low of about 23F (NOAA, CVG station), a cold house is a real risk for babies, older parents and anyone recovering from illness. Most no-heat calls get a technician the same day, Saturday and Sunday included.',
+    'When a boiler in Norwood stops on a night near January’s normal low of about 23F (NOAA, CVG station), a cold house is a real risk for babies, older parents and anyone recovering from illness, so we treat it as urgent. Most no-heat calls get a technician the same day, Saturday and Sunday included.',
   commonIntro:
     'Most Norwood boiler calls come from century-old single homes and the city’s two- to four-unit buildings. The usual problems:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A radiator cold along the top is usually trapped air: open its bleed screw with a key and shut it when water appears. On hot water heat, check the gauge after that and add water if the needle has dropped. See that the thermostat calls for heat and the boiler switch is on. If the rooms warm up, there is nothing for us to fix. Phone us if the needle slides down again, you find water at a valve or under the boiler, the flame turns yellow, or an error code stops the boiler. If you smell gas, get out and call the gas company from the street.',
+        body: 'A radiator cold along the top is usually trapped air, so open its bleed screw with a key and shut it when water appears. On hot water heat, check the gauge after that and add water if the needle has dropped, since bleeding lowers the system pressure. Then see that the thermostat calls for heat and the boiler switch is on. If the rooms warm up, there is nothing for us to fix. Phone us if the needle slides down again, you find water at a valve or under the boiler, the flame turns yellow, or an error code stops the boiler. If you smell gas, get out and call the gas company from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Norwood?',
-        body: 'The house’s build date won’t settle this; the boiler’s label shows when it went in. A 1930s Norwood home may have a far younger boiler, and replacing its zone valve, igniter or expansion tank is ordinary repair work. A new boiler is worth pricing once the vessel or heat exchanger leaks, or a repair bill shows up every heating season, and we lay both quotes out side by side. An early fall tune-up covers the pressure, expansion tank, relief valve, burner and venting, and bleeds every radiator. Where a two-family shares one boiler, that visit keeps both floors warm.',
+        body: 'The house’s build date won’t settle this; the boiler’s label shows when it went in. A 1930s home in Norwood may have a far younger boiler, and replacing its zone valve, igniter or expansion tank is ordinary repair work. A new boiler is worth pricing once the vessel or heat exchanger leaks, or a repair bill shows up every heating season, and we lay both quotes out side by side. Whichever way that goes, an early fall tune-up covers the pressure, expansion tank, relief valve, burner and venting, and bleeds every radiator. Where a two-family shares one boiler, that single visit keeps both floors warm.',
       },
     ],
     whyTitle: 'Why Norwood Homeowners and Landlords Call Us',
     whyParagraph:
-      'Norwood is an older city inside a bigger one, with more renters than owners. The technician who comes is licensed, insured, background-checked and drug-tested, and no work starts until you agree to the price.',
+      'Norwood is an older city inside a bigger one, with more renters than owners, so we often work for landlords as well as the people living in the house. Whoever books, the technician who comes is licensed, insured, background-checked and drug-tested, and no work starts until you agree to the price.',
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Norwood?',
@@ -50,7 +50,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         q: 'Why do my Norwood radiators heat unevenly?',
-        a: 'Most of the time it’s air or pressure. The radiators at the far end of the system, usually upstairs, cool off before the rest. Let the air out, add water if a hot water boiler reads low, and wait an hour. When those same radiators are still cold, look for a stuck valve or a circulator pump that has weakened.',
+        a: 'Most of the time it’s air or pressure, and that shows first in the radiators at the far end of the system, usually upstairs, which cool off before the rest. Let the air out, add water if a hot water boiler reads low, and wait an hour. When those same radiators are still cold, look for a stuck valve or a circulator pump that has weakened.',
       },
     ],
   },

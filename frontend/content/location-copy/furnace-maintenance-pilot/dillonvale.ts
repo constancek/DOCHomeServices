@@ -27,11 +27,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Dillonvale',
-        body: 'Dillonvale is basement-and-gas territory, so combustion and venting get most of the visit. Simple things go first anyway: a fresh filter if the old one is dirty, a look at the blower motor and a cleaning for its wheel, a test of thermostat and controls. Then wiring, and each safety control proven in turn, limit switch, flame sensor, pressure switch. After that we watch the igniter work the burners, study the flame, look for cracks across the heat exchanger and inspect the flue where it meets the old chimney. A full cycle of heat ends it. Repairs are quoted first; nothing is replaced without a yes.',
+        body: 'Dillonvale is basement-and-gas territory, so combustion and venting get most of the visit. The simple things still go first: a fresh filter if the old one is dirty, a look at the blower motor and a cleaning for its wheel, and a test of the thermostat and controls. Next comes the wiring, with each safety control proven in turn, from the limit switch to the flame sensor and pressure switch. After that we watch the igniter work the burners, study the flame, look for cracks across the heat exchanger and inspect the flue where it meets the old chimney. A full cycle of heat ends the visit. Repairs are quoted first, and nothing is replaced without a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money in Dillonvale when the furnace’s service history is a mystery, when the house is newly yours, or when a rattle or squeal has crept in. Short cycling and a scorched-dust smell that hangs around once the heating season is a few days old are also reasons. Skip it if the furnace was serviced inside the past year and behaves. A furnace producing no heat at all belongs with Furnace Repair. Where we’ve already shown you a cracked heat exchanger, put that money toward replacing it. Houses heated by a boiler or heat pump should book those services. Our advice is one visit a year.',
+        body: 'Spend the money in Dillonvale when the furnace’s service history is a mystery, when the house is newly yours, or when a rattle or squeal has crept in, and the same goes for short cycling or a scorched-dust smell that hangs around once the heating season is a few days old. If the furnace was serviced inside the past year and behaves, skip it. Some situations call for a different service instead: a furnace producing no heat at all belongs with Furnace Repair, houses heated by a boiler or heat pump should book those services, and where we’ve already shown you a cracked heat exchanger, put that money toward replacing it. For everyone else, our advice is one visit a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Dillonvale',
@@ -40,7 +40,7 @@ export const dillonvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dillonvale Book Furnace Maintenance With Us',
     whyParagraph:
-      'Most houses in Dillonvale are owner-occupied and close in age, so furnace setups repeat street to street. We send licensed, insured technicians who have passed background checks and drug tests, and financing is available for bigger repairs.',
+      'Most houses in Dillonvale are owner-occupied and close in age, so furnace setups repeat street to street and the same faults turn up again and again. The technicians we send are licensed and insured and have passed background checks and drug tests, and financing is available for bigger repairs.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Dillonvale?',
@@ -48,11 +48,11 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'How often should I book furnace maintenance in Dillonvale?',
-        a: 'Every fall, once. The National Weather Service’s normal first freeze date is around October 25, and a September visit leaves time to fix whatever we turn up before the heat runs all night. Older gas furnaces have the most to gain from that habit.',
+        a: 'Every fall, once. The National Weather Service’s normal first freeze date is around October 25, and a September visit leaves time to fix whatever we turn up before the heat runs all night. Older gas furnaces have the most to gain from that habit, because a worn igniter or a dirty burner is more likely to turn up in them, and it is far easier to deal with in September than on the first frozen night.',
       },
       {
         q: 'What can I safely do to my furnace between tune-ups?',
-        a: 'Slide in a new filter whenever the current one is grimy, keep registers and the big cold-air return unblocked, and put fresh batteries in the thermostat before heating season. Paint cans and cardboard don’t belong beside a furnace. The burner compartment and the gas valve are for us.',
+        a: 'Slide in a new filter whenever the current one is grimy, keep registers and the big cold-air return unblocked so air moves freely, and put fresh batteries in the thermostat before heating season. Keep the space around the furnace clear too, since paint cans and cardboard don’t belong beside it. Anything past that, including the burner compartment and the gas valve, is for us.',
       },
     ],
   },

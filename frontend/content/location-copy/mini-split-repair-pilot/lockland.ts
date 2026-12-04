@@ -4,7 +4,7 @@ export const lockland: LocationServiceCopy = {
   localParagraph:
     'Lockland sits where the old canal locks were, and nearly half its housing predates 1940 (47.9%, by Census counts). Those houses got their ductless heads decades later, usually to rescue a stuffy attic bedroom or a kitchen bump-out the furnace ducts skip. Expect copper tubing strapped along an outside wall and an outdoor box perched on wall brackets. Renters occupy 43.3% of homes, so a landlord often makes the call. Our technician pinpoints what quit, writes a fixed price, and starts once you sign off.',
   emergencyParagraph:
-    'Summers bring close to 21 afternoons of 90F or hotter (National Weather Service), and an attic room can turn unsafe without its head. Grandparents, newborns and the sick are hurt soonest. Water sheeting down a wall or a breaker that snaps off twice means leave it off. Most calls get a visit that same day, Saturdays and Sundays included.',
+    'Summers bring close to 21 afternoons of 90F or hotter (National Weather Service), and an attic room can turn unsafe without its head, with grandparents, newborns and the sick hurt soonest. If water is sheeting down a wall or a breaker snaps off twice, leave that breaker off until we get there. Most calls get a visit that same day, Saturdays and Sundays included.',
   commonIntro:
     'In Lockland, a ductless repair usually means a pre-war house where a single head was hung for one hard-to-cool room, or a unit in one of the village’s apartment blocks. Four complaints lead.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Why is my mini-split dripping water or blowing warm air?',
-        a: 'Dripping almost always starts with a slimed-up drain line, though a filter thick with dust can let the coil freeze and later melt. Lukewarm air might be a mode mix-up or that same dusty filter, and occasionally a leak or bad part. Spot frost on the tubing, and shut it down before calling.',
+        a: 'Dripping almost always starts with a slimed-up drain line, though a filter thick with dust can let the coil freeze and later melt. Lukewarm air might be a mode mix-up or that same dusty filter, and occasionally a leak or bad part. If you spot frost on the tubing, shut the unit down before calling so the ice stops building while you wait.',
       },
     ],
   },

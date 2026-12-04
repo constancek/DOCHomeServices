@@ -36,7 +36,7 @@ export const montgomery: LocationServiceCopy = {
     ],
     whyTitle: 'Why Montgomery Homeowners Call Us',
     whyParagraph:
-      'With 90.1% of Montgomery homes owner-occupied, our reports go to the people living there. Our licensed, insured electricians pass background checks and drug tests, and you approve a flat rate before any work.',
+      'With 90.1% of homes in Montgomery owner-occupied, our reports go to the people living there, so we write them for homeowners. Our licensed, insured electricians pass background checks and drug tests, and you approve a flat rate before any work.',
     sharedFaqs: [
       {
         q: 'How much does a Montgomery electrical inspection cost?',

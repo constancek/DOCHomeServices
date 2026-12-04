@@ -12,7 +12,7 @@ export const whiteOak: LocationServiceCopy = {
     },
     {
       q: 'Can I ask for recessed lights in an apartment I rent in White Oak?',
-      a: 'You can ask, but the owner decides, since the ceiling gets opened, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they supply in good and safe working order. We put in lighting, not lease terms. A new bulb is still your call.',
+      a: 'You can ask, but the owner decides, since the ceiling gets opened, and the owner or manager makes the booking. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping the electrical fixtures they supply in good and safe working order, so new fixtures in the unit are theirs to approve. Changing a bulb is still your call, while the cans themselves wait on the owner, because we put in lighting, not lease terms.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const whiteOak: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in White Oak',
-        body: 'We check the attic insulation before anything else, because a housing that touches it has to be built for that. A fire-rated ceiling, like the one under a room built over the garage, doesn’t get opened until there’s a plan for it. In a house this age, one circuit often feeds several rooms, so new cans usually get their own run, or at minimum a check of what the old circuit already carries. Existing cable stays protected. A basement with the ceiling down is simpler than a finished one. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in unincorporated Hamilton County, and we handle that.',
+        body: 'We check the attic insulation before anything else, because a housing that touches it has to be built for that. A fire-rated ceiling, like the one under a room built over the garage, doesn’t get opened until there’s a plan for it either. In a house this age, one circuit often feeds several rooms, so new cans usually get their own run, or at minimum a check of what the old circuit already carries, and existing cable stays protected along the way. A basement with the ceiling down is simpler than a finished one. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in unincorporated Hamilton County, and we handle that filing for you.',
       },
       {
         title: 'LED Recessed Lighting by Room in White Oak',
-        body: 'Over a split-level kitchen counter, LED cans let you see what you’re slicing. An older finished basement gets light spread across the whole floor rather than a bright spot at the stairs. A hallway trades its frosted globe for a smooth ceiling. In the bathroom we use a fixture rated for moisture. LEDs sip power compared with old bulbs and keep going for years.',
+        body: 'LED cans earn their place in several rooms of a house in White Oak. Over a split-level kitchen counter they let you see what you’re slicing, and an older finished basement gets light spread across the whole floor rather than a bright spot at the stairs. A hallway trades its frosted globe for a smooth ceiling, and in the bathroom we use a fixture rated for moisture. Wherever they go, LEDs sip power compared with old bulbs and keep going for years.',
       },
     ],
     whyTitle: 'Why Homeowners in White Oak Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const whiteOak: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the cost of recessed lighting in White Oak?',
-        a: 'The price comes from how many fixtures you want, how hard the ceiling is to get into and how much wiring the job needs. A ranch ceiling below open attic space is the plain version. Once the layout is agreed you get one flat price, and qualifying homeowners can choose financing.',
+        a: 'The price comes from how many fixtures you want, how hard the ceiling is to get into and how much wiring the job needs. A ranch ceiling below open attic space is the plain version, since we can work from above with little cutting. Once the layout is agreed you get one flat price, and qualifying homeowners can choose financing.',
       },
       {
         q: 'Are recessed lights safe in a ranch bathroom in White Oak?',

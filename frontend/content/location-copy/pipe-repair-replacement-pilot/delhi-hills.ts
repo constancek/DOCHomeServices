@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const delhiHills: LocationServiceCopy = {
   localParagraph:
-    'Pipe repair in Delhi Hills usually means copper or early plastic from the sixties and seventies wearing out at its joints and valves. The median house dates from 1971, and Census figures show almost every home is a detached house, about a quarter of them from the forties and fifties, when galvanized was common. Nine in ten are owner-occupied. Where a basement has been finished, a leak can hide behind drywall. You see what is wrong and approve a written flat rate before we cut.',
+    'Pipe repair in Delhi Hills usually means copper or early plastic from the sixties and seventies wearing out at its joints and valves. The local housing explains why, because the median house dates from 1971, and Census figures show almost every home is a detached house, with about a quarter of them from the forties and fifties, when galvanized was common. Nine in ten are owner-occupied, and where an owner has finished the basement, a leak can hide behind drywall for a while before it shows. Before we cut into any wall or pipe, you see what is wrong and approve a written flat rate.',
   emergencyParagraph:
-    'A burst pipe sends water into walls and floors until the main shutoff is closed, so shut it right away. Mold grows in what stays wet, and anyone with asthma feels it most. Lines on outside walls freeze in a hard winter. Most burst pipes in Delhi Hills get our plumber the same day, weekends included.',
+    'A burst pipe sends water into walls and floors until the main shutoff is closed, so shut it right away. Whatever stays wet afterward grows mold, and anyone with asthma feels it most. The danger climbs in a hard winter, when lines on outside walls freeze. Most burst pipes in Delhi Hills get our plumber the same day, weekends included.',
   commonIntro:
     'On the bluff above the river, Delhi Hills is almost all detached houses, and pipe trouble in them tends to show up like this.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const delhiHills: LocationServiceCopy = {
     },
     {
       q: 'Why did a pipe freeze in my house in Delhi Hills?',
-      a: 'Pipes running along an outside wall or out to a hose bib lose heat fastest, and a long cold snap freezes the water inside. The ice splits the pipe or a fitting. We replace the split piece, check the run next to it and show you where insulation would help.',
+      a: 'Pipes running along an outside wall or out to a hose bib lose heat fastest, and a long cold snap freezes the water inside them. Water expands as it turns to ice, and that splits the pipe or a fitting. We replace the split piece, check the run next to it for damage and show you where insulation would help.',
     },
   ],
   overrides: {
@@ -50,7 +50,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'What is involved in fixing a leaky pipe in Delhi Hills?',
-        a: 'Locating it, opening as little as possible and replacing only the failed part. We shut off the water, trace the leak with detection equipment, cut out the bad joint or valve, fit new pipe and turn the water back on to check for drips. Nothing starts until you approve the rate.',
+        a: 'It comes down to locating it, opening as little as possible and replacing only the failed part. We shut off the water, trace the leak with detection equipment, cut out the bad joint or valve, fit new pipe and turn the water back on to check for drips. Nothing starts until you approve the rate.',
       },
       {
         q: 'Will chemical drain cleaner hurt the pipes in Delhi Hills?',

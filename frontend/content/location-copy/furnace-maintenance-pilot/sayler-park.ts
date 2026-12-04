@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Sayler Park is mostly owner-occupied detached houses, and Census figures show 62.3% heat with gas, so the typical booking is a homeowner with a basement furnace. About half the houses went up before 1940. In those, the furnace usually vents into the old chimney and is rarely the original, which is why we spend longer on the flue and heat exchanger. Postwar houses mostly need cleaning and a controls check. You agree the price first, and we’ll say if the furnace can be left alone this year.',
+    'Sayler Park is mostly owner-occupied detached houses, and Census figures show 62.3% heat with gas, so the typical booking is a homeowner with a basement furnace. Age splits the work from there. About half the houses went up before 1940, and in those the furnace usually vents into the old chimney and is rarely the original, which is why we spend longer on the flue and heat exchanger. Postwar houses mostly need cleaning and a controls check. In either kind of house, you agree the price first, and we’ll say if the furnace can be left alone this year.',
   commonIntro: 'Homeowners in Sayler Park tend to pick up the phone for a fall visit after spotting one of these:',
   localFaqs: [
     {
@@ -30,16 +30,16 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Sayler Park, paying for a tune-up makes sense when the furnace’s history is a blank, when you’ve just taken the keys, or when it has started to rattle, squeal or light and quit over and over. It makes no sense for a furnace a technician went through last fall that still behaves. If the house has gone cold, skip maintenance and book Furnace Repair. If a crack in the heat exchanger has already been found, that money should go toward the replacement. Between visits: a fresh filter when the old one is dirty, new thermostat batteries, registers and the furnace corner kept clear. Yearly is right for most.',
+        body: 'In Sayler Park, paying for a tune-up makes sense when the furnace’s history is a blank, when you’ve just taken the keys, or when it has started to rattle, squeal or light and quit over and over. It makes no sense for a furnace a technician went through last fall that still behaves. If the house has gone cold, skip maintenance and book Furnace Repair, and if a crack in the heat exchanger has already been found, that money should go toward the replacement. Between visits your part is small: a fresh filter when the old one is dirty, new thermostat batteries, and registers and the furnace corner kept clear. With that done, yearly is right for most.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Sayler Park',
-        body: 'Gas heats most houses in Sayler Park, so a typical visit means cleaning and checking the burners, testing the igniter and flame sensor, checking the gas line connection, and looking over the heat exchanger and vent. Electricity heats a good share too, though that count includes heat pumps and baseboard heaters. With an electric furnace, we check the elements, the sequencers that switch them on, and the wiring and airflow. Heat pumps and boilers are separate bookings.',
+        body: 'Gas heats most houses in Sayler Park, so a typical visit means cleaning and checking the burners, testing the igniter and flame sensor, checking the gas line connection, and looking over the heat exchanger and vent. Electricity heats a good share too, though that count includes heat pumps and baseboard heaters as well as electric furnaces. With an electric furnace, the visit shifts to the elements, the sequencers that switch them on, and the wiring and airflow. Heat pumps and boilers are separate bookings.',
       },
     ],
     whyTitle: 'Why Homeowners in Sayler Park Book Furnace Maintenance With Us',
     whyParagraph:
-      'In Sayler Park, our maintenance work is mostly detached houses, many with a basement furnace and an old chimney flue. Family owned since 1993, we send licensed, insured technicians and set a flat price before the work.',
+      'In Sayler Park, our maintenance work is mostly detached houses, many with a basement furnace and an old chimney flue. We’ve been family owned since 1993, and we send licensed, insured technicians who set a flat price before the work.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in Sayler Park?',

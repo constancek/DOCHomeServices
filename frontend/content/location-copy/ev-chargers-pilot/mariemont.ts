@@ -27,7 +27,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Mariemont',
-        body: 'In Mariemont, most households own their home, so a charger in a village this settled tends to stay for good. A Level 2 unit restores the day’s driving long before morning, buying more range per session than a household receptacle and less time tied to the wall. Nobody needs to cross Wooster Pike to find a public plug and wait their turn. Electricity at home usually costs less than public charging, and plenty of utilities bill less outside peak demand. A professional install matches breaker, wire and ground to the unit, keeping the circuit cool, and buyers are beginning to look for a charger.',
+        body: 'In Mariemont, most households own their home, so a charger in a village this settled tends to stay for good. A Level 2 unit restores the day’s driving long before morning, buying more range per session than a household receptacle and less time tied to the wall, and nobody needs to cross Wooster Pike to find a public plug and wait their turn. The power costs less as well, since electricity at home usually beats public charging, and plenty of utilities bill less outside peak demand. A professional install matches breaker, wire and ground to the unit, keeping the circuit cool. That matters beyond your own use too, as buyers are beginning to look for a charger.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Mariemont',
@@ -35,12 +35,12 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mariemont',
-        body: 'For a Nolen-era house, the load calculation matters more than the date it was built. Spare capacity earns the charger a breaker of its own. Too little, and you get side-by-side prices for load management and for more service, then choose. The Inspection Bureau, Inc. does electrical plan review and inspections for the village, and we handle the paperwork and the visit.',
+        body: 'For a Nolen-era house, the load calculation matters more than the date it was built, because it shows what the service can actually spare today. With spare capacity, the charger earns a breaker of its own. With too little, you get side-by-side prices for load management and for more service, then choose. Either path goes through The Inspection Bureau, Inc., which does electrical plan review and inspections for the village, and we handle the paperwork and the visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for EV Charger Installation',
     whyParagraph:
-      'Old services and historic review are part of working in Mariemont. A licensed electrician opens the panel and tallies the load first, answers plainly on load control versus an upgrade, and builds to code at the agreed figure.',
+      'Old services and historic review are part of working in Mariemont, so a licensed electrician opens the panel and tallies the load before anything else. You get a plain answer on load control versus an upgrade, and the charger is built to code at the agreed figure.',
     sharedFaqs: [
       {
         q: 'How do you set the price for a charger in Mariemont?',

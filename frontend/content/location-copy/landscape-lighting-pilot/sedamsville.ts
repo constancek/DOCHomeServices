@@ -12,7 +12,7 @@ export const sedamsville: LocationServiceCopy = {
     },
     {
       q: 'Should yard lights by River Road in Sedamsville be checked after high water?',
-      a: 'Yes. The 1937 Ohio River flood did heavy damage in Sedamsville, so near the river we choose wet-location heads and sealed joints to give a system its best odds. If water ever covers your fixtures, splices or transformer, keep everything off until they are checked.',
+      a: 'Yes. The 1937 Ohio River flood did heavy damage in Sedamsville, and that history is why, near the river, we choose wet-location heads and sealed joints to give a system its best odds. If water ever covers your fixtures, splices or transformer, keep everything off until they are checked.',
     },
     {
       q: 'I rent a cottage in Sedamsville. Can I get yard lights?',
@@ -31,7 +31,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Sedamsville',
-        body: 'On a hillside lot in Sedamsville, step lights and short path lights do the heavy lifting, aimed so each tread is lit without throwing glare up the slope. A small spotlight or wall wash can graze a retaining wall or an old stone foundation, and a single uplight is often enough for the one tree a small yard holds. LED keeps every head equally bright even when the run climbs the hill. A dusk sensor switches the lights on, a timer shuts them off, and dimming keeps a small yard from feeling floodlit. If they stop, try the GFCI reset and the breaker first.',
+        body: 'On a hillside lot in Sedamsville, step lights and short path lights do the heavy lifting, aimed so each tread is lit without throwing glare up the slope. A small spotlight or wall wash can graze a retaining wall or an old stone foundation, and a single uplight is often enough for the one tree a small yard holds. LED keeps every head equally bright even when the run climbs the hill. A dusk sensor switches the lights on, a timer shuts them off, and dimming keeps a small yard from feeling floodlit. Should the whole set ever go dark at once, the GFCI reset and the breaker are the first two things to try.',
       },
       {
         title: 'Landscape Lighting Design in Sedamsville',

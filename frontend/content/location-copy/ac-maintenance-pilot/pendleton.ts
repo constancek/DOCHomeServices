@@ -31,7 +31,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spring service earns its fee where a building has no record of any visit, where a townhouse just changed hands, where a drain has dripped through once, or where a unit picked up a new buzz. Floors that cool unevenly, top floors especially, are worth a look. Landlords get the most by covering every unit in one trip. It’s wasted on a system serviced in the past year that still cools well. A unit already blowing warm or frosting over is an AC Repair call. A system we’ve said is at the end should go toward AC Installation & Replacement. Window units we leave to their owners.',
+        body: 'Spring service earns its fee where a building has no record of any visit, where a townhouse just changed hands, where a drain has dripped through once, or where a unit picked up a new buzz. Floors that cool unevenly, top floors especially, are worth a look too, and landlords get the most by covering every unit in one trip. It’s wasted on a system serviced in the past year that still cools well. Some problems belong to other services: a unit already blowing warm or frosting over is an AC Repair call, and a system we’ve said is at the end should go toward AC Installation & Replacement. Window units we leave to their owners.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Pendleton',
@@ -40,7 +40,7 @@ export const pendleton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Pendleton Book AC Maintenance With Us',
     whyParagraph:
-      'Crowded rear yards, closet air handlers and drain lines that run through old brick are what we work around here. Licensed and insured technicians, background-checked and drug-tested staff, and no overtime fees.',
+      'Crowded rear yards, closet air handlers and drain lines that run through old brick are what we work around here. Our technicians are licensed and insured, every staff member is background-checked and drug-tested, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price AC maintenance in Pendleton?',

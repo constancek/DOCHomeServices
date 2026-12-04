@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'In Sayler Park, about half the homes were standing by 1939, Census counts show, and more than half by 1949. Houses that age were wired for a ceiling fixture and a couple of receptacles per room, so front rooms and bedrooms rely on extension cords, and some still have ungrounded two-prong outlets. Most are owner-occupied houses, along with a fair number of two-families. Testing the outlet, circuit and panel comes before any quote, a simple reset gets called a simple reset, and the price is fixed first.',
+    'In Sayler Park, about half the homes were standing by 1939, Census counts show, and more than half by 1949. Houses that age were wired for a ceiling fixture and a couple of receptacles per room, so front rooms and bedrooms now rely on extension cords, and some still have ungrounded two-prong outlets. Most are owner-occupied houses, along with a fair number of two-families. Whichever you live in, we test the outlet, circuit and panel before giving any quote, call a simple reset a simple reset when that is all it takes, and fix the price first.',
   emergencyParagraph:
-    'Old plaster can hide a cooking connection. A receptacle that’s hot or sparking, a switch giving off a burnt smell, a melted plug, a shock, or a breaker that pops off after reset can’t wait. Cut power at the panel only if it’s dry there. With smoke or flames, leave and call 911. Most get a same-day visit, weekends included.',
+    'Old plaster can hide a cooking connection, so a receptacle that’s hot or sparking, a switch giving off a burnt smell, a melted plug, a shock, or a breaker that pops off after reset can’t wait. Cut power at the panel only if it’s dry there, and with smoke or flames, leave and call 911. Most of these calls get a same-day visit, weekends included.',
   commonIntro: 'In the older houses of Sayler Park, these four come up again and again:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Sayler Park',
-        body: 'A GFCI compares two flows of current, the one going out to your appliance and the one coming back. When they don’t match, the difference is escaping somewhere, and if that somewhere is a person, the device cuts power quickly enough to matter. It doesn’t respond to water itself; water is just how most leaks begin. Code wants GFCIs in bathrooms and kitchens, basements and garages, and outside. In Sayler Park, older houses often lack them in the bath, the basement and on the porch, and a GFCI can also protect an ungrounded two-prong outlet. USB receptacles are an easy addition by a bed or kitchen counter.',
+        body: 'A GFCI compares two flows of current, the one going out to your appliance and the one coming back. When they don’t match, the difference is escaping somewhere, and if that somewhere is a person, the device cuts power quickly enough to matter. It doesn’t respond to water itself; water is just how most leaks begin. Code wants GFCIs in bathrooms and kitchens, basements and garages, and outside. In Sayler Park, older houses often lack them in the bath, the basement and on the porch, and a GFCI can also protect an ungrounded two-prong outlet. While we’re changing devices, USB receptacles are an easy addition by a bed or kitchen counter.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Sayler Park',
-        body: 'A porch GFCI is the first suspect when a front-room outlet dies in Sayler Park. That device, or one in the bath, the basement or the garage, may have tripped and cut a run of outlets somewhere else, so press its reset. Have a look in the panel for a breaker that has flipped. Try the switch by each doorway as well, since a pre-war room often has a receptacle wired to it. A USB receptacle or a smart switch is a convenience, not a repair. A warm, buzzing, scorched or sparking device, or a breaker that won’t stay on, should be left off until we get there.',
+        body: 'A porch GFCI is the first suspect when a front-room outlet dies in Sayler Park. That device, or one in the bath, the basement or the garage, may have tripped and cut a run of outlets somewhere else, so press its reset. If that changes nothing, look in the panel for a breaker that has flipped, and try the switch by each doorway as well, since a pre-war room often has a receptacle wired to it. Upgrades like a USB receptacle or a smart switch are a convenience, not a repair. A warm, buzzing, scorched or sparking device, or a breaker that won’t stay on, is a different matter, and it should be left off until we get there.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Sayler Park',

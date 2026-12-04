@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Greendale',
-        body: 'Rungs and rooftops are our end of the deal, so nobody in your family is perched up high when December turns raw. Step one is a look at the house together, step two a sketch you approve along with its price, and step three the hanging itself. One crew usually wraps up a house in a single day. Every clip is pressed home to outlast Indiana sleet and wind. A glazed roof is where we stop for the year, and the normal first freeze arrives close to October 25, so an early call pays off. Our November dates disappear.',
+        body: 'Rungs and rooftops are our end of the deal, so nobody in your family is perched up high when December turns raw. The first step is a look at the house together, the second a sketch you approve along with its price, and the third the hanging itself, which one crew usually wraps up in a single day. Every clip is pressed home to outlast Indiana sleet and wind. Timing matters, because a glazed roof is where we stop for the year and the normal first freeze arrives close to October 25. Our November dates disappear, so an early call pays off.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Greendale',
@@ -40,7 +40,7 @@ export const greendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Holiday Lighting',
     whyParagraph:
-      'Our licensed, insured crews design the lights around your house, hang commercial-grade strands that stay attached and spread the load so the breaker holds. The flat price is agreed first, and January removal is booked up front.',
+      'Our licensed, insured crews design the lights around your house, hang commercial-grade strands that stay attached and spread the load so the breaker holds. Before any of that, the flat price is agreed, and January removal is booked at the same time.',
     sharedFaqs: [
       {
         q: 'What does holiday lighting cost for a house in Greendale?',

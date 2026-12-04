@@ -4,7 +4,7 @@ export const milford: LocationServiceCopy = {
   localParagraph:
     'In Milford, roughly half of households rent and about a third of homes sit in buildings of ten or more units, so a new AC is as likely to go into an apartment complex as a house. Census figures show most houses predate 1980, and the oldest ones near Main Street and the Little Miami got cooling bolted on later, with tight ducts and a condenser jammed against the siding. We quote the work before it begins, and if the old unit just needs a part, that’s the quote.',
   emergencyParagraph:
-    'Heat waves are hard on older relatives, babies and anyone with breathing problems, and the National Weather Service averages about 21 days a year at 90F or hotter. If a breaker keeps tripping, something smells burnt, or a ceiling is dripping below the indoor unit, keep the system off. Stocked units usually go in that day, weekends included.',
+    'Heat waves are hard on older relatives, babies and anyone with breathing problems, and the National Weather Service averages about 21 days a year at 90F or hotter. If a breaker keeps tripping, something smells burnt, or a ceiling is dripping below the indoor unit, keep the system off until we get there. When the unit is in stock, it usually goes in that day, weekends included.',
   commonIntro:
     'In Milford, older riverside houses and big apartment complexes both send us these signs:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Milford',
-        body: 'Capacity is worked out room by room from how much summer sun and heat the house absorbs, and the old data plate doesn’t enter into it. Too big a unit flips off before the air is dry, so rooms feel sticky. We look for leaky or undersized duct runs, pair the condenser with the indoor coil and furnace or air handler, and find it a level spot with clearance, which can be fiddly on a narrow lot near Main Street. Plenty of homes here run on electric heat, making a heat pump a common swap. Old refrigerant is recovered before the unit is hauled off.',
+        body: 'Capacity is worked out room by room from how much summer sun and heat the house absorbs, and the old data plate doesn’t enter into it, because too big a unit flips off before the air is dry and leaves rooms feeling sticky. With the size settled, we look for leaky or undersized duct runs, pair the condenser with the indoor coil and furnace or air handler, and find it a level spot with clearance, which can be fiddly on a narrow lot near Main Street. Plenty of homes here run on electric heat, so a heat pump is a common swap that handles winter as well. Before the old unit is hauled off, its refrigerant is recovered.',
       },
       {
         title: 'Financing a New AC in Milford',
-        body: 'Financing is offered on new systems. Approval comes with an instant credit decision, and paying ahead of schedule carries no charge. Because the flat price is signed before the crew starts, nobody has to sit in a hot apartment while money comes together. Landlords with several tired units can finance the whole batch and book the work building by building.',
+        body: 'Financing is offered on new systems, with an instant credit decision and no charge for paying ahead of schedule. Because the flat price is signed before the crew starts, nobody has to sit in a hot apartment while money comes together. Landlords with several tired units can finance the whole batch the same way and book the work building by building.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for AC Installation',
     whyParagraph:
-      'Old houses by the river and big apartment complexes both keep us busy in Milford. The technicians are licensed, insured and background-checked, overtime costs nothing extra, and if the install isn’t right, you owe nothing.',
+      'Old houses by the river and big apartment complexes both keep us busy in Milford. Whichever you live in, the technicians who come out are licensed, insured and background-checked, overtime costs nothing extra, and if the install isn’t right, you owe nothing.',
     sharedFaqs: [
       {
         q: 'What does a replacement AC cost in Milford?',

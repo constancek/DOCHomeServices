@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is mostly Italianate town homes, carriage houses and old tenement buildings, and Census figures put about four in five units before 1940. Tall plaster ceilings in those rooms often carry a gas-era light outlet or a medallion, not a box built to hold a turning fan. Condos built since 2010 lean toward open lofts that want a down rod, and most units are rented. We check the ceiling box first, say if a tightened mount is all it needs, and fix the price before the old fixture comes down.',
+    'Pendleton is mostly Italianate town homes, carriage houses and old tenement buildings, and Census figures put about four in five units before 1940. Tall plaster ceilings in those rooms often carry a gas-era light outlet or a medallion, not a box built to hold a turning fan. Condos built since 2010 lean toward open lofts that want a down rod. Most units are rented, so the owner usually signs off on the work. Old box or new loft, we check the ceiling box first, say if a tightened mount is all it needs, and fix the price before the old fixture comes down.',
   commonIntro:
     'High plaster ceilings, stacked flats and a handful of new lofts produce the four fan problems we’re called about most in Pendleton.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Pendleton',
-        body: 'Try a few things before booking anyone. Retighten the screws on each blade and on the bracket under the canopy, and use the balance clips packed with most fans to steady a wobble. Swap the remote battery if the fan stopped responding. Check that the pull chain isn’t parked on off, that the wall switch is on, and set the reverse switch for the season. Leave the rest to an electrician, especially a plaster outlet with no fan support, any new wire or switch, a parlor ceiling too high to reach, or a fan that hums, runs hot or dims other lights. We also handle lighting fixture installation.',
+        body: 'Try a few things before booking anyone. Retighten the screws on each blade and on the bracket under the canopy, and use the balance clips packed with most fans to steady a wobble. If the fan has stopped responding, swap the remote battery and check that the pull chain isn’t parked on off and the wall switch is on. While you’re up there, set the reverse switch for the season. Anything past those checks belongs with an electrician, especially a plaster outlet with no fan support, any new wire or switch, a parlor ceiling too high to reach, or a fan that hums, runs hot or dims other lights. We also handle lighting fixture installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Pendleton',

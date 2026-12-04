@@ -27,7 +27,7 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Alexandria',
-        body: 'Cold is what defeats garage fixtures in Alexandria. NOAA normals show CVG at or below freezing on about 100 nights a year, and an attached garage with no heat follows the weather. We fit shop-style or flat panel LEDs rated to fire up regardless. They use less electricity than the builder-grade bulbs they replace, stay cool to the touch and run so long that replacements become rare. A tone near 4000K keeps the bay bright without a hospital blue. When one goes dark, try a fresh bulb, the wall switch and the breaker. After that we look at your uses, the wiring, placement, mounting and a code test.',
+        body: 'Cold is what defeats garage fixtures in Alexandria. NOAA normals show CVG at or below freezing on about 100 nights a year, and an attached garage with no heat follows the weather, so we fit shop-style or flat panel LEDs rated to fire up regardless. They use less electricity than the builder-grade bulbs they replace, stay cool to the touch and run so long that replacements become rare, and a tone near 4000K keeps the bay bright without a hospital blue. When one goes dark, try a fresh bulb, the wall switch and the breaker first. If it stays dark, we look at how you use the garage, then check the wiring, placement and mounting and finish with a code test.',
       },
       {
         title: 'Garage Lighting Layouts in Alexandria',
@@ -35,7 +35,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Alexandria',
-        body: 'Weatherproof lights beside the overhead door and motion-sensing ones along the driveway make coming home after dark less of a fumble. When a freezer, a compressor or a treadmill has filled the original circuit, we add one and quote it before starting, with tool outlets on that visit if you want them. Alexandria’s city office takes electrical permit applications, and we submit ours there.',
+        body: 'Weatherproof lights beside the overhead door and motion-sensing ones along the driveway make coming home after dark less of a fumble. Inside, a freezer, a compressor or a treadmill can fill the original circuit, and when that happens we add one and quote it before starting, with tool outlets on that visit if you want them. That work needs a permit from Alexandria’s city office, which takes electrical permit applications, and we submit ours there.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const alexandria: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the cost of garage lighting in Alexandria?',
-        a: 'Fixture count, layout, the length and route of new wiring, and any added circuit. We walk the garage, then give a single flat price that you approve before work begins. Financing exists for qualifying homeowners who would rather pay over time than all at once.',
+        a: 'Fixture count, layout, the length and route of new wiring, and any added circuit set it. We walk the garage, then give a single flat price that you approve before work begins. Financing exists for qualifying homeowners who would rather pay over time than all at once.',
       },
       {
         q: 'How much time should I set aside for a garage lighting install in Alexandria?',

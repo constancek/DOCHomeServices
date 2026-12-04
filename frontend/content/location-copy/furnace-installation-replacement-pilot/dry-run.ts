@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Swapping a furnace in Dry Run is normally clean work. Houses here are young by Cincinnati standards, with a median year built of 1986 on Census figures, and 74.7% run on gas. Expect the old unit downstairs or off the laundry, its flue and gas cock right there, so we spend our time matching the replacement to ducts sized for it and confirming the vent is sound. Your flat number comes first. If a single part would get you through, that’s what we quote.',
   emergencyParagraph:
-    'January nights drop to about 23F (NOAA normals), so a dead furnace can’t wait. If you catch a gas odor, get out without touching any switch and ring the gas company from the yard. With the CO detector sounding, everybody steps out first. Little ones and grandparents feel it most. Most calls get a new furnace that day, weekends too.',
+    'January nights drop to about 23F (NOAA normals), so a dead furnace can’t wait, least of all for little ones and grandparents, who feel the cold most. If you catch a gas odor, get out without touching any switch and ring the gas company from the yard, and if the CO detector sounds, everybody steps out first. Most calls get a new furnace that day, weekends too.',
   commonIntro:
     'Houses in Dry Run are mostly from the 1960s on, and replacement calls there tend to start with one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Dry Run',
-        body: 'Size comes from the house, never from the sticker on the old unit. We figure the heat your rooms lose on a hard Cincinnati winter night; oversize it and the burner fires in quick bursts while the far bedrooms lag. Gas homes here normally get gas again, and electric ones stay electric unless you’d like service brought in. If a heat pump backed by a gas furnace suits the house, we’ll raise it one time and drop it. Before quoting we inspect the flue and gas piping, then the ducts. Where a permit applies we file it, and the old furnace leaves on our truck.',
+        body: 'Size comes from the house, never from the sticker on the old unit. We figure the heat your rooms lose on a hard Cincinnati winter night, because an oversized furnace fires in quick bursts while the far bedrooms lag. Fuel usually stays the same, so gas homes here normally get gas again, and electric ones stay electric unless you’d like service brought in. If a heat pump backed by a gas furnace suits the house, we’ll raise it one time and drop it. Before quoting we inspect the flue and gas piping, then the ducts, so the price covers what the new unit connects to. Where a permit applies we file it, and the old furnace leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in Dry Run',

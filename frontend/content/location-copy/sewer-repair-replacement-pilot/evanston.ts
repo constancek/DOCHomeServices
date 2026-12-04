@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Before Cincinnati annexed it in 1903, Evanston was the village of Idlewood, and a fair number of its house drains go back almost that far. Roughly seven in ten homes date from 1939 or earlier, per Census figures, so the pipe heading for the street is typically clay that roots have pried open or iron that rust has eaten thin. Many houses sit on small grassy lots, and around four in ten households rent. Owners see the video and agree a set price before any trench.',
+    'Before Cincinnati annexed it in 1903, Evanston was the village of Idlewood, and a fair number of its house drains go back almost that far. Roughly seven in ten homes date from 1939 or earlier, per Census figures, so the pipe heading for the street is typically clay that roots have pried open or iron that rust has eaten thin. Many houses sit on small grassy lots, and around four in ten households rent, so it is the owner who sees the video and agrees a set price before any trench is dug.',
   emergencyParagraph:
-    'A ruptured house drain can flood the cellar with raw waste, and infants, small kids and people with poor immune defenses should stay upstairs. Pause laundry and flushing. MSD expects City of Cincinnati residents to log a backup inside 48 hours. Most such calls get a plumber that same day, weekends too.',
+    'A ruptured house drain can flood the cellar with raw waste, so infants, small kids and people with poor immune defenses should stay upstairs, and laundry and flushing should pause until it’s fixed. MSD expects City of Cincinnati residents to log a backup inside 48 hours. Most such calls get a plumber that same day, weekends too.',
   commonIntro:
     'Long before an old drain line collapses in Evanston, the house usually hints at it.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'I rent near Xavier University in Evanston, so who fixes a backed-up sewer?',
-      a: 'The person you pay rent to. Write to them about it, keep a copy, and go easy on water meanwhile. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts the duty to keep supplied plumbing fixtures in good and safe working order on the owner. They hire us. Leases are outside our trade.',
+      a: 'The person you pay rent to, so write to them about it, keep a copy, and go easy on water meanwhile. Ohio’s landlord statute, ORC 5321.04 (A)(4), puts the duty to keep supplied plumbing fixtures in good and safe working order on the owner, which is why they are the one who hires us. Leases are outside our trade.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Evanston',
-        body: 'A lone fracture or one root-clogged length gets mended where it lies, through one modest hole. Iron gone to rust along its run, clay failing at joint after joint, or a pipe that keeps caving in calls for a new drain line from house to street. On these small lots we first weigh pulling a new pipe along the old path or lining it, where the video says the pipe allows. A crushed or parted stretch may still need a trench. Plumbing permits come from the City of Cincinnati Department of Buildings & Inspections. Owners approve a price on paper, and the camera runs again after.',
+        body: 'A lone fracture or one root-clogged length gets mended where it lies, through one modest hole. Iron gone to rust along its run, clay failing at joint after joint, or a pipe that keeps caving in calls for a new drain line from house to street. On these small lots we first weigh pulling a new pipe along the old path or lining it, where the video says the pipe allows, since either one spares the yard; a crushed or parted stretch may still need a trench. Whichever method fits, plumbing permits come from the City of Cincinnati Department of Buildings & Inspections, owners approve a price on paper, and the camera runs again after to show the finished line.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Evanston',
-        body: 'Since so much housing here predates 1940, having the drain line filmed every second year or so is prudent, and a house purchase or a repeat backup justifies doing it sooner. Clay often survives 50 to 60 years and iron 50 to 75 years, ages most original lines here left behind long ago. Periodic cleanouts strip fat, soap and grit from the walls.',
+        body: 'Since so much housing here predates 1940, having the drain line filmed every second year or so is prudent, and a house purchase or a repeat backup justifies doing it sooner. Pipe of that vintage has used up its expected life, since clay often survives 50 to 60 years and iron 50 to 75 years, and most original lines here passed those ages long ago. Periodic cleanouts strip fat, soap and grit from the walls in the meantime, so what remains of the old pipe keeps flowing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Sewer Repair',

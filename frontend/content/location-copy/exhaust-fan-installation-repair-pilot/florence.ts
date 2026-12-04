@@ -35,7 +35,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Florence',
-        body: 'In a galley kitchen in a condo in Florence, steam, heat and grease build up fast, since the cooking air has so little room to spread out. With no working fan, the grease sticks to cabinet doors and the ceiling over the range. We fix kitchen exhaust fans that have quit or put in new ones, ducting them out of the building where the association permits. Cooking gets more comfortable and wiping down gets easier.',
+        body: 'In a galley kitchen in a condo in Florence, steam, heat and grease build up fast, since the cooking air has so little room to spread out. With no working fan, the grease sticks to cabinet doors and the ceiling over the range. We fix kitchen exhaust fans that have quit or put in new ones, ducting them out of the building where the association permits, so the steam and grease leave with the air, cooking gets more comfortable and wiping down gets easier.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Exhaust Fans',
@@ -44,7 +44,7 @@ export const florence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does bathroom fan repair cost in Florence?',
-        a: 'You’ll get one fixed price after we’ve checked where the air goes, and you okay it before we lift a tool. Reaching the wiring, the amount of duct, the fan you settle on and any work the outside vent needs decide it. Qualifying homeowners can finance.',
+        a: 'You’ll get one fixed price after we’ve checked where the air goes, and you okay it before we lift a tool. That price comes down to how easily we can reach the wiring, the amount of duct, the fan you settle on and any work the outside vent needs. Qualifying homeowners can finance.',
       },
       {
         q: 'How long does a fan replacement take in a condo in Florence?',

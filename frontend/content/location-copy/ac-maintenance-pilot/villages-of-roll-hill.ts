@@ -44,7 +44,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a spring round of tune-ups priced for the complex?',
-        a: 'Before we start, the owner has a flat rate per apartment, and a building goes on one quote. The type of system and how easily we reach the air handler and the condenser decide the rate. Repairs we come across are priced separately and wait for approval.',
+        a: 'The owner has a flat rate per apartment before we start, and a whole building goes on one quote. That rate depends on the type of system and how easily we reach the air handler and the condenser. Any repairs we come across along the way are priced separately and wait for the owner’s approval.',
       },
       {
         q: 'How often should apartment air conditioners get serviced?',

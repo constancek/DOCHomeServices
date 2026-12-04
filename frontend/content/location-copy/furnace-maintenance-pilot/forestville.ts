@@ -27,11 +27,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Forestville',
-        body: 'In Forestville, utility closets and finished basements hold most furnaces, so step one is clearing working room. Old filter out, fresh one in. Motor on the blower checked, wheel cleaned; thermostat and controls run through their paces. We check the wiring and prove each safety control, the limit switch and flame sensor and pressure switch included. On gas furnaces we watch the igniter light the burners, judge the flame, inspect the heat exchanger for cracks and check the flue. An electric unit gets its elements tested instead. Last comes a full cycle of heat. Repairs come with a price and happen only with a yes.',
+        body: 'In Forestville, utility closets and finished basements hold most furnaces, so step one is clearing working room. Then the old filter comes out and a fresh one goes in, the blower motor is checked and its wheel cleaned, and the thermostat and controls are run through their paces. We check the wiring and prove each safety control, the limit switch, flame sensor and pressure switch included. On gas furnaces we watch the igniter light the burners, judge the flame, inspect the heat exchanger for cracks and check the flue, while an electric unit gets its elements tested instead. Last comes a full cycle of heat. Repairs come with a price and happen only with a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Forestville, the visit is worth booking for a furnace with a blank past, a place you’ve just moved into, or one that has begun to short cycle, rattle or squeal. A scorched smell from the registers that outlives the first days of heat is also enough. Landlords do best putting a building’s units on one day. A furnace that got its tune-up in the past year and behaves can skip it. If it no longer heats, that’s Furnace Repair; a cracked heat exchanger we’ve already found means saving for the replacement instead; heat pump homes want heat pump service. Once a year is plenty.',
+        body: 'In Forestville, the visit is worth booking for a furnace with a blank past, a place you’ve just moved into, or one that has begun to short cycle, rattle or squeal. A scorched smell from the registers that outlives the first days of heat is also enough. Landlords do best putting a building’s units on one day. A furnace that got its tune-up in the past year and behaves can skip it, because once a year is plenty. Some calls belong under another service: if it no longer heats, that’s Furnace Repair; a cracked heat exchanger we’ve already found means saving for the replacement instead; and heat pump homes want heat pump service.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Forestville',
@@ -40,7 +40,7 @@ export const forestville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Forestville Book Furnace Maintenance With Us',
     whyParagraph:
-      'Forestville has plenty of owners and renters, and we work for both. Our technicians carry licenses and insurance and pass background checks and drug tests. We make it right, or you don’t pay.',
+      'Forestville has plenty of owners and renters, and we work for both, sending technicians who carry licenses and insurance and have passed background checks and drug tests. We make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a furnace tune-up priced in Forestville?',
@@ -48,7 +48,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'When during the year should I get my furnace serviced in Forestville?',
-        a: 'Once each fall. The National Weather Service gives October 25 as roughly the normal first freeze, so September or early October catches trouble before the heat runs all night. Landlords should fit every unit into those weeks.',
+        a: 'Once each fall, ideally in September or early October. The National Weather Service gives October 25 as roughly the normal first freeze, so a visit in those weeks catches trouble before the heat runs all night. Landlords should fit every unit into that same window so none of them goes into winter unchecked.',
       },
       {
         q: 'Which parts of furnace upkeep can I handle?',

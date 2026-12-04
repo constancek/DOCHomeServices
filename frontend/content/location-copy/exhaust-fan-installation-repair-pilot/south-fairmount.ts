@@ -35,7 +35,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in South Fairmount',
-        body: 'Lots of older kitchens in South Fairmount still make do with a feeble fan above the range, or with nothing. Frying and boiling put out vapor, warmth and grease, and that film collects on cupboard doors and the ceiling paint. We fix kitchen exhaust fans, swap out worn ones and carry the duct outside. A kitchen that breathes properly stays more comfortable while dinner cooks and needs less scrubbing afterward.',
+        body: 'Lots of older kitchens in South Fairmount still make do with a feeble fan above the range, or with nothing at all. Frying and boiling put out vapor, warmth and grease, and with nothing to carry it off, that film collects on cupboard doors and the ceiling paint. We fix kitchen exhaust fans, swap out worn ones and carry the duct outside, so the steam and grease leave the house instead of settling in it. A kitchen that breathes properly stays more comfortable while dinner cooks and needs less scrubbing afterward.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Exhaust Fans',

@@ -72,10 +72,10 @@ const olderHomes = ['Capacity', 'Efficiency', 'Safety', 'Overall performance'];
 
 const faqs = [
   { q: 'What is involved in electrical rewiring?', a: 'Rewiring replaces outdated electrical wiring and updates circuits to meet code. Projects may involve partial home rewiring or full whole-home rewiring, depending on your home’s condition.' },
-  { q: 'Is it safe to live in a home while it’s being rewired?', a: 'In many cases, yes. We plan each project carefully and explain any temporary power interruptions ahead of time so you know what to expect.' },
+  { q: 'Is it safe to live in a home while it’s being rewired?', a: 'In many cases, yes. We plan each project carefully around the household and explain any temporary power interruptions ahead of time, so you know when a room will be without power and can plan your day around it.' },
   { q: `What's the cost of electrical rewiring in ${site.serviceArea}?`, a: `Electrical rewiring cost depends on your home’s size and the scope of the work. We provide a detailed estimate after evaluating your system, so homeowners across ${site.serviceArea} know the price before we begin.` },
   { q: 'Can outdated wiring cause electrical shocks?', a: 'Yes. Damaged or poorly grounded wiring increases the risk of both shock and fire, which is one of the main reasons to replace it.' },
-  { q: 'Can I just rewire one part of my home?', a: 'Yes. Partial rewiring may be possible if the rest of the system is in good condition. We tailor each project to what your home actually needs.' },
+  { q: 'Can I just rewire one part of my home?', a: 'Yes. Partial rewiring may be possible if the rest of the system is in good condition, so we look at the whole system first and tailor each project to what your home actually needs.' },
 ];
 
 const serviceSchema = {
@@ -131,30 +131,33 @@ export default function HomeRewiringPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Home rewiring across {site.serviceArea} usually means replacing what older houses were built
             with: two-prong outlets with no ground, aluminum branch wiring or circuits still fed from an
-            old fuse panel. Rewiring one part of the house, such as a kitchen or an addition, can be
-            enough when the rest tests sound. We test the circuits and find which runs are failing
-            before suggesting anything. The scope and the price are on paper before the first wall is
-            opened.
+            old fuse panel. Not every house needs all of it replaced, though. Rewiring one part, such as
+            a kitchen or an addition, can be enough when the rest tests sound, so we test the circuits
+            and find which runs are actually failing before suggesting anything. Once we know that, the
+            scope and the price go on paper before the first wall is opened.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Home Rewiring
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Old wiring can put your home at risk. Insulation breaks down over time. Connections loosen.
-            Circuits struggle to handle modern demand.
+            Old wiring can put your home at risk, because it wears out in ways you can’t see
+            from the room. Insulation breaks down over time, connections loosen, and circuits
+            laid out for an older household struggle to handle modern demand.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            You may see flickering lights. Breakers may trip often. Outlets can feel warm. These are
-            early warning signs.
+            The early warning signs are usually small ones: lights that flicker, breakers that
+            trip often, or outlets that feel warm to the touch. Each of them points to wiring
+            that is straining under its load or starting to wear out.
           </p>
 
           <h3 className="mt-8 font-display text-2xl font-black uppercase leading-tight text-brand-600">
             Benefits of Home Rewiring Services
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Replacing old wiring strengthens your entire home electrical system. It prepares your home
-            for future upgrades. Rewiring can:
+            Replacing old wiring strengthens your entire home electrical system, and because the new
+            circuits are sized for today’s loads, it also prepares your home for the upgrades you
+            add later. Rewiring can:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {benefits.map((b) => (
@@ -165,8 +168,9 @@ export default function HomeRewiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Whole-home electrical rewiring ensures your home can handle smart devices, new lighting, and
-            larger appliances without strain.
+            Taken together, those changes mean a whole-home electrical rewiring leaves your house able
+            to handle smart devices, new lighting, and larger appliances without straining the circuits
+            that feed them.
           </p>
         </MainWithSidebar>
       </section>
@@ -175,7 +179,7 @@ export default function HomeRewiringPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/rewiring-signs.webp)' }}
             role="img"
             aria-label="Aging electrical wiring and panel"
@@ -185,9 +189,9 @@ export default function HomeRewiringPage() {
               Signs You Need Electrical Rewiring
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Many older homes still rely on original wiring. Over time, materials wear out. Circuits
-              become overloaded. Electrical problems become more common. You may need rewiring services
-              if you notice:
+              Many older homes still rely on original wiring, and over time those materials wear
+              out, circuits become overloaded and electrical problems become more common. You
+              may need rewiring services if you notice:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               {signs.map((s) => (
@@ -198,8 +202,10 @@ export default function HomeRewiringPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Aluminum wire expands more than copper. That movement can create loose connections and
-              heat buildup. If your home is more than 30 years old, a system review is a smart next step.
+              Aluminum wire deserves a special mention, because it expands more than copper and
+              over time that movement can work connections loose until they build up heat. Age
+              is the other clue: if your home is more than 30 years old, its wiring has had long
+              enough to wear that a system review is a smart next step.
             </p>
           </div>
         </div>
@@ -213,7 +219,8 @@ export default function HomeRewiringPage() {
               Our Electrical Rewiring Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Rewiring requires planning and careful work. Our process includes:
+              Rewiring touches every room it runs through, so it takes planning before the
+              careful work starts. Our process includes:
             </p>
             <ul className="mt-4 space-y-2">
               {process.map((p) => (
@@ -226,11 +233,12 @@ export default function HomeRewiringPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Our focus is simple. Improve safety. Improve reliability.
+              Every one of those steps aims at the same two things: a safer electrical system,
+              and one that keeps working reliably long after we leave.
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician reviewing a rewiring plan with a homeowner"
@@ -261,8 +269,8 @@ export default function HomeRewiringPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Why Rewiring Should Be Done by a Professional</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Home rewiring is not a small repair. It involves live wiring and strict safety rules.
-            Improper work can cause:
+            Home rewiring is not a small repair, because it means working on live wiring under
+            strict safety rules, and improper work can cause:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {proRisks.map((r) => (
@@ -273,14 +281,16 @@ export default function HomeRewiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Professional residential electrical rewiring ensures the job meets code. Licensed
-            electricians understand grounding and load balance.
+            Professional residential electrical rewiring ensures the job meets code, because
+            licensed electricians understand grounding and load balance, which are what keep a
+            rewired house safe.
           </p>
 
           {/* Project types */}
           <h2 className="mt-12 section-title text-brand-700">Types of Electrical Rewiring Projects</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Not every home needs full whole-home rewiring. Common projects include:
+            Not every home needs full whole-home rewiring, and many jobs cover only the part of the
+            system that is failing. Common projects include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {projectTypes.map((t) => (
@@ -291,14 +301,15 @@ export default function HomeRewiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We tailor each project to your home’s condition.
+            Which of these fits depends on what the testing shows, so we tailor each project to your
+            home’s condition rather than to a standard package.
           </p>
 
           {/* Safety */}
           <h2 className="mt-12 section-title text-brand-700">Electrical Rewiring and Home Safety</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Faulty wiring is a leading cause of house fires. Overloaded circuits and worn insulation
-            increase risk. Rewiring improves safety by:
+            Faulty wiring is a leading cause of house fires, and overloaded circuits and worn
+            insulation add to that risk as a system ages. Rewiring improves safety by:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {safetyPoints.map((s) => (
@@ -309,15 +320,17 @@ export default function HomeRewiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A modern system protects your home and family.
+            With the worn runs gone and the circuits sized for the load, a modern system protects
+            your home and family from the fire risk that old wiring carries.
           </p>
 
           {/* Older homes */}
           <h2 className="mt-12 section-title text-brand-700">Rewiring Older Homes</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Many homes in {site.serviceArea} still contain outdated wiring. Knob-and-tube systems and
-            aluminum wire were common years ago. Today, these systems often cannot support modern
-            demand. Whole-home rewiring improves:
+            Many homes in {site.serviceArea} still contain outdated wiring, most often the
+            knob-and-tube systems and aluminum wire that were common years ago. Those systems were
+            built for far fewer appliances than a household runs today, and they often cannot support
+            modern demand. Whole-home rewiring improves:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {olderHomes.map((o) => (
@@ -328,7 +341,8 @@ export default function HomeRewiringPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Updating older wiring strengthens your home from the inside out.
+            Because the wiring sits behind every wall and ceiling, updating it in an older house
+            strengthens your home from the inside out.
           </p>
 
           {/* Why us */}
@@ -370,8 +384,9 @@ export default function HomeRewiringPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Electrical Rewiring Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              If you suspect faulty wiring, do not wait. {site.name} provides professional electrical
-              rewiring across {site.serviceArea}. Call now or request an estimate.
+              If you suspect faulty wiring, do not wait to have it looked at. {site.name} provides
+              professional electrical rewiring across {site.serviceArea}, so call now or request
+              an estimate and we will check what your house needs.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

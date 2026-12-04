@@ -33,11 +33,11 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Corryville',
-        body: 'In Corryville, the bulk of our mast work follows bad weather. When a branch lodges on the overhead line, its weight hangs off the building rather than the pole, and the pipe bends first. Strong wind leans it slowly. We check the seal where the pipe meets the roof and the hook carrying the line, because if either has worked free, rain trickles to the meter base and Duke keeps the building unpowered. Storm damage on the owner’s side belongs with the owner’s property insurer, not the utility. After high wind, a look up from the sidewalk shows whether the pipe has leaned.',
+        body: 'In Corryville, the bulk of our mast work follows bad weather. When a branch lodges on the overhead line, its weight hangs off the building rather than the pole, and the pipe bends first, while strong wind leans it slowly. We check the seal where the pipe meets the roof and the hook carrying the line, because if either has worked free, rain trickles to the meter base and Duke keeps the building unpowered. Since this is storm damage on the owner’s side, it belongs with the owner’s property insurer, not the utility. After high wind, a look up from the sidewalk shows whether the pipe has leaned.',
       },
       {
         title: 'The Utility’s Side and Yours in Corryville',
-        body: 'Duke owns the line from the pole as far as the building, and it owns the meter. The owner looks after the weatherhead, the pipe, the riser, the cable running down it and the meter box. Duke powers down, our electricians usually finish in one working day, Inspection Bureau, Inc. (IBI) checks the work, and Duke powers back up. Because we file the permit at booking, tenants spend less time without lights.',
+        body: 'Duke owns the line from the pole as far as the building, and it owns the meter, while the owner looks after the weatherhead, the pipe, the riser, the cable running down it and the meter box. Duke powers down first, our electricians usually finish in one working day, Inspection Bureau, Inc. (IBI) checks the work, and then Duke powers back up. Because we file the permit at booking, those steps move sooner and tenants spend less time without lights.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Corryville Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mast repair priced for a rental in Corryville?',
-        a: 'The owner gets one firm price once we’ve looked over the service entrance. Whether we repair or replace sets most of it, and new cable, flashing and the permit set the rest. Homeowners who qualify can finance. We start when the owner approves.',
+        a: 'The owner gets one firm price once we’ve looked over the service entrance. Whether we repair or replace sets most of it, and new cable, flashing and the permit set the rest. We start when the owner approves that figure, and homeowners who qualify can finance it.',
       },
       {
         q: 'How long are tenants without power during a mast repair?',
@@ -54,7 +54,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         q: 'Can storms damage the mast on a rental building?',
-        a: 'They cause more mast damage than anything else. A limb or a gust drags on the overhead line, and the pipe on the building bends. When the seal at the roof or the hook on the line gives, water gets in, and the power stays off until the owner has the mast repaired.',
+        a: 'Storms cause more mast damage than anything else. A limb or a gust drags on the overhead line, and the pipe on the building bends. Once the seal at the roof or the hook on the line gives, water gets in, and the power stays off until the owner has the mast repaired.',
       },
     ],
   },

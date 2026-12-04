@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'In Landen, replacing the AC often means replacing a heat pump, since Census figures show 88.4% of homes heat with electricity and the outdoor unit in many of them works year-round. Nearly seven in ten homes were built between 1980 and 1999, so ducts, pads and wiring already exist and the job is matching rather than building. Townhomes and condos in the subdivisions tuck air handlers into closets or attics. A flat price comes before any work, along with a straight answer if a repair will do.',
+    'In Landen, replacing the AC often means replacing a heat pump, since Census figures show 88.4% of homes heat with electricity and the outdoor unit in many of them works year-round. Nearly seven in ten homes were built between 1980 and 1999, so ducts, pads and wiring already exist and the job is matching rather than building. In the townhomes and condos of the subdivisions, that matching extends to air handlers tucked into closets or attics. A flat price comes before any work, along with a straight answer if a repair will do.',
   emergencyParagraph:
-    'An older parent, a toddler or anyone ill can’t sit out a July afternoon in a closed-up house, and the National Weather Service records about 21 days a year at 90F. If the breaker keeps tripping, switch it off. Most calls in Landen get a same-day replacement when the matching heat pump or AC is on hand, weekends too.',
+    'An older parent, a toddler or anyone ill can’t sit out a July afternoon in a closed-up house, and the National Weather Service records about 21 days a year at 90F. If the breaker on the failed unit keeps tripping, switch it off and leave it off. Most calls in Landen get a same-day replacement when the matching heat pump or AC is on hand, weekends too.',
   commonIntro:
     'In Landen, where most homes date from the 1980s and 1990s and run on electric heat, these signs usually lead to a replacement quote:',
   localFaqs: [

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Most yards in Lockland get a low-voltage setup, with path, step and tree lights on buried cable. The village grew up around the first canal locks north of Cincinnati. Census figures put the median home at 1944, so lots here often hold a shade tree older than the porch, worn stone or concrete steps and foundation beds. Apartment lighting is the owner’s call. Before a shovel goes in, we pace the yard with you, sketch where each fixture sits and fix the price.',
+    'Most yards in Lockland get a low-voltage setup, with path, step and tree lights on buried cable. The village grew up around the first canal locks north of Cincinnati, and Census figures put the median home at 1944, so lots here often hold a shade tree older than the porch, worn stone or concrete steps and foundation beds for the lights to pick out. At apartment buildings, lighting is the owner’s call. Before a shovel goes in, we pace the yard with you, sketch where each fixture sits and fix the price.',
   commonIntro:
     'Most of our calls start with a yard in Lockland that disappears after sunset or an old set of lights that is giving up. These four come up most:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Lockland',
-        body: 'In Lockland, pricing comes down to fixture count and the length of cable back to the transformer. Nearly every lot here suits a 12-volt system. Splices get sealed, since a twist-on cap in wet ground corrodes within a season or two, and the cable is burial-rated and heavy enough for its length. The transformer mounts high on its GFCI outlet, with headroom, above any snowdrift. Line-voltage or a new circuit usually means a permit, and we pull it.',
+        body: 'In Lockland, pricing comes down to fixture count and the length of cable back to the transformer, and nearly every lot here suits a 12-volt system. What happens below ground decides how long it lasts. Splices get sealed, since a twist-on cap in wet ground corrodes within a season or two, and the cable is burial-rated and heavy enough for its length. The transformer mounts high on its GFCI outlet, with headroom, above any snowdrift. If the design calls for line-voltage or a new circuit, that usually means a permit, and we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Landscape Lighting',

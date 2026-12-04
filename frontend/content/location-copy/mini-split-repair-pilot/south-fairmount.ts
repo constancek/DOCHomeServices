@@ -4,13 +4,13 @@ export const southFairmount: LocationServiceCopy = {
   localParagraph:
     'Census figures date 72.6% of the buildings in South Fairmount to 1939 or earlier, long before anyone framed a wall with cooling in mind. So nearly every mini-split we repair here is a retrofit, usually a head on a third-floor bedroom wall, copper and wiring strapped down the back of the house to a bracket-hung condenser, and a drain tube spilling near the foundation. With 59.8% of households renting, the property owner usually schedules us. Before a wrench turns, you’ll hear what broke and what it costs.',
   emergencyParagraph:
-    'In South Fairmount, upper floors bake on the roughly 21 days a year the National Weather Service averages at 90F or hotter. When a head fails up there, a grandmother, a newborn or a neighbor on oxygen is in trouble. If plaster is soaking under a head, flip its breaker. Same-day help reaches most addresses, weekends included.',
+    'In South Fairmount, upper floors bake on the roughly 21 days a year the National Weather Service averages at 90F or hotter, so when a head fails up there, a grandmother, a newborn or a neighbor on oxygen is in trouble. Same-day help reaches most addresses, weekends included. While you wait, if plaster is soaking under a head, flip its breaker.',
   commonIntro:
     'In South Fairmount, most ductless breakdowns we see trace back to how the system was squeezed into an old building. Four of them account for the bulk of our calls.',
   localFaqs: [
     {
       q: 'If I rent in South Fairmount, who pays to fix the mini-split?',
-      a: 'The owner, as long as the unit came with the place. ORC 5321.04, Ohio’s landlord-tenant law, makes the owner responsible for keeping supplied air conditioning safe and working. Send your landlord a dated note describing the fault, such as a blinking light or a drip. We fix mini-splits, not leases, so we take the booking from the owner.',
+      a: 'The owner, as long as the unit came with the place. ORC 5321.04, Ohio’s landlord-tenant law, makes the owner responsible for keeping supplied air conditioning safe and working. Your part is to send your landlord a dated note describing the fault, such as a blinking light or a drip. We fix mini-splits, not leases, so we take the booking from the owner.',
     },
     {
       q: 'Will a mini-split replacement in South Fairmount need a city permit?',

@@ -4,13 +4,13 @@ export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
     'In Pleasant Ridge, Census figures show 53.8% of homes were built in 1939 or earlier, and gas heat through old ductwork is the norm. Mini-splits get added where that ductwork falls short, most often a third-floor bedroom, a sunroom off the kitchen or a rear addition, and the outdoor box usually ends up beside the driveway. Plenty of two-family houses here rent out a floor, and then the owner calls us. You hear the fault and its price before any work.',
   emergencyParagraph:
-    'Third-floor rooms heat up fastest, and the National Weather Service puts the area at roughly 21 days a year of 90F or more. When the mini-split fails, babies, older relatives and anyone ill are at risk. If water drips through a ceiling or the breaker won’t stay on, switch it off. Most calls are seen that day, weekends too.',
+    'Up on a third floor the heat builds fastest, and the National Weather Service puts this part of town at roughly 21 days a year of 90F or more. A mini-split that quits in one of those rooms leaves babies, older relatives and anyone ill at risk. Should water drip through a ceiling or the breaker refuse to stay on, shut the system off. We see most calls that day, weekends too.',
   commonIntro:
     'Most ductless repairs in Pleasant Ridge are on heads added to older houses and two-families, and these four come up most:',
   localFaqs: [
     {
       q: 'Near the edge of Pleasant Ridge, who issues a permit to replace a mini-split?',
-      a: 'It can. Inside Cincinnati, the Department of Buildings & Inspections issues the mechanical permit for a replacement. Pleasant Ridge has borders with Norwood, Golf Manor, Amberley Village and Columbia Township, which have their own offices, so we confirm the jurisdiction for your address. A repair needs no permit.',
+      a: 'It can. Inside Cincinnati, the Department of Buildings & Inspections issues the mechanical permit when a unit is replaced. Pleasant Ridge has borders with Norwood, Golf Manor, Amberley Village and Columbia Township, each with its own office, so we check which one covers your street before filing. A repair on its own needs no permit.',
     },
     {
       q: 'I rent in Pleasant Ridge, and the landlord won’t fix the mini-split. What can I do?',
@@ -29,7 +29,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Put new batteries in the remote and change the mode off fan to cool, heat or dry. Then find the breaker in the panel and the disconnect beside the outdoor box, and make sure neither is off. Slide out the screens behind the head’s front cover, rinse them and let them air-dry. Pull leaves away from the outdoor box. After a power cut, switching the breaker off for a little while and back on resets plenty of boards. Water out of the head, ice on the copper, a code that returns or an outdoor fan that won’t run needs a technician. We read, quote and test.',
+        body: 'First, fit fresh batteries in the remote and move the mode off fan to cool, heat or dry. Next, find the breaker in the panel and the disconnect beside the outdoor box, and confirm neither has been switched off. The screens behind the head’s front cover slide out, and a rinse plus an air-dry clears them, while the outdoor box breathes again once the leaves are pulled away. If a power cut came first, plenty of boards reset when the breaker sits off for a little while and then goes back on. Water out of the head, ice on the copper, a code that returns or an outdoor fan that won’t run calls for a technician, who reads the fault, quotes it and tests the system.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Pleasant Ridge',

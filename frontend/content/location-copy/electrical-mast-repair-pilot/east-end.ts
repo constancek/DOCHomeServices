@@ -33,11 +33,11 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in the East End',
-        body: 'Down by the river, rough weather explains most bent masts we straighten out. Picture a bough sagging across the span that crosses Eastern Avenue to your cottage. The pole barely registers it, so the old pipe on your roofline takes the strain and tips. A blustery night can nudge it over just as surely. Our real concern is the shingle seal splitting or the wire bracket pulling free, because rainwater follows and Duke keeps you switched off until we mend it. Storm harm on your side lands with your own insurer, not the utility. Afterward, step out to the curb and see whether that pipe still points skyward.',
+        body: 'Down by the river, rough weather explains most bent masts we straighten out. Picture a bough sagging across the span that crosses Eastern Avenue to your cottage. The pole barely registers it, so the old pipe on your roofline takes the strain and tips. A blustery night can nudge it over just as surely. Our real concern is the shingle seal splitting or the wire bracket pulling free, because rainwater follows and Duke keeps you switched off until we mend it. Since the mast sits on your side of the connection, storm harm there lands with your own insurer, not the utility. After any rough night, step out to the curb and see whether that pipe still points skyward.',
       },
       {
         title: 'The Utility’s Side and Yours in the East End',
-        body: 'Duke’s responsibility covers its meter plus the span reaching from the pole to a bracket on your siding. Behind that bracket, weatherhead, mast, riser, entrance cable and meter box fall to you. Duke de-energizes, our crew wraps up inside a single day, Inspection Bureau, Inc. (IBI) reviews it for the city, and Duke reconnects you. Booking us sets the permit filing going straight away.',
+        body: 'Duke’s responsibility covers its meter plus the span reaching from the pole to a bracket on your siding. Behind that bracket, the weatherhead, mast, riser, entrance cable and meter box fall to you, which is where we come in. Booking us sets the permit filing going straight away, and on the day, Duke de-energizes, our crew wraps up inside a single day, Inspection Bureau, Inc. (IBI) reviews it for the city, and Duke reconnects you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does service mast repair cost in the East End?',
-        a: 'Expect a single flat number after we’ve climbed up and opened your meter box. Tightening a strap on a riverside cottage costs far less than building a fresh mast, and extra cable, extra flashing and the permit all nudge it upward. Your yes comes first, and qualifying homeowners can finance.',
+        a: 'Expect a single flat number after we’ve climbed up and opened your meter box. The scope sets most of it, since tightening a strap on a riverside cottage costs far less than building a fresh mast, and extra cable, extra flashing and the permit all nudge it upward. Your yes comes first, and qualifying homeowners can finance.',
       },
       {
         q: 'How long will my house in the East End be without power?',

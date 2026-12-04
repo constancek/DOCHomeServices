@@ -27,7 +27,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in New Richmond',
-        body: 'Every room in New Richmond gets its own plan from us, because a kitchen and a bedroom ask for different things. Over kitchen counters you want focused task light that lands on the cutting board, and recessed cans can carry that glow across an open great room. A family room looks warmer with layers, a gentle overall wash plus accent light on the bookshelf or fireplace. Bathrooms get bright fixtures beside the mirror. A basement rec room wants light reaching every wall. When a light dies, swap in a fresh bulb, flip its switch and peek at the breaker panel.',
+        body: 'Every room in New Richmond gets its own plan from us, because a kitchen and a bedroom ask for different things. Over kitchen counters you want focused task light that lands on the cutting board, and recessed cans can carry that glow across an open great room. A family room looks warmer with layers, a gentle overall wash plus accent light on the bookshelf or fireplace. Bathrooms get bright fixtures beside the mirror, and a basement rec room wants light reaching every wall. Once the plan is in, upkeep is simple: when a light dies, swap in a fresh bulb, flip its switch and peek at the breaker panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in New Richmond',

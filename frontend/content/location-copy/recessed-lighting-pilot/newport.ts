@@ -35,11 +35,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Newport',
-        body: 'Ceilings this old hide things, which is why we open them slowly. Under the roof there may be insulation, and anything touching it needs a housing rated for that contact. A fire-rated ceiling separating the two flats in a duplex can’t take a casual hole, so we work out a method first. Extra cans usually need their own circuit, and the existing one gets a load check either way. Older wiring stays protected while new cable goes in. A gutted room is simple. The City of Newport Building Department handles the electrical permit.',
+        body: 'Ceilings this old hide things, which is why we open them slowly. Under the roof there may be insulation, and anything touching it needs a housing rated for that contact, while a fire-rated ceiling separating the two flats in a duplex can’t take a casual hole, so we work out a method first. Extra cans usually need their own circuit, and the existing one gets a load check either way, with older wiring kept protected while the new cable goes in. A gutted room is simple by comparison. For all of it, the City of Newport Building Department handles the electrical permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Newport',
-        body: 'LED cans burn for years between changes and draw far less power than the old incandescent bulbs. A narrow galley kitchen gets steady light right on the butcher block. Bathrooms get trims built for steam. A steep staircase in a three-story house becomes easier to climb at night, and a small spot can graze exposed brick or a built-in china cabinet.',
+        body: 'LED cans burn for years between changes and draw far less power than the old incandescent bulbs, and in these houses that light goes to work room by room. A narrow galley kitchen gets steady light right on the butcher block, while bathrooms get trims built for steam. A steep staircase in a three-story house becomes easier to climb at night, and a small spot can graze exposed brick or a built-in china cabinet.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does recessed lighting cost for a house in Newport?',
-        a: 'One flat rate, quoted once the layout is drawn. It rises or falls with the fixture count, how hard it is to get above the plaster and what wiring must run. Ceilings already torn open during a rehab cost less to work in. Qualifying homeowners can finance.',
+        a: 'We give one flat rate, quoted once the layout is drawn. It rises or falls with the fixture count, how hard it is to get above the plaster and what wiring must run, so ceilings already torn open during a rehab cost less to work in. Qualifying homeowners can also finance the job.',
       },
       {
         q: 'Are there recessed lights made for showers and damp rooms?',

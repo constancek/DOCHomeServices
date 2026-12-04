@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, patio work often starts in a screened porch tacked onto a 1960s brick ranch, lit by a single bulb over the door and missing an outlet near the glider. Census data puts the median house at 1964, mostly single detached, with older homes along Dixie Highway that still have deep front porches. On either kind, we need a clean route for power from the panel to the seating. We map that on the first visit and price it before a spade touches the yard.',
+    'In Lakeside Park, patio work often starts in a screened porch tacked onto a 1960s brick ranch, lit by a single bulb over the door and missing an outlet near the glider. Census data puts the median house at 1964, mostly single detached, and the older homes along Dixie Highway still have deep front porches that want the same attention. Whether the seating sits on a back porch or a front one, power has to travel along a clean route from the panel to it. We map that route on the first visit and price it before a spade touches the yard.',
   commonIntro:
     'Along the quiet residential streets of Lakeside Park, these four porch and patio requests turn up most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Lakeside Park',
-        body: 'Porches in Lakeside Park get used for long summer evenings, card games and dinner outside, so the plan gives each its own level of light. The grill and table get the brightest. The glider and chairs get a softer glow. Steps and edges get small markers. We review the space with you, settle on fixture types and placement, then mount weather-rated pieces, connect them properly and check the result after dark. The porch becomes somewhere you want to sit, and the yard has fewer shadows. Jobs like this usually finish in a single day.',
+        body: 'Porches in Lakeside Park get used for long summer evenings, card games and dinner outside, so the plan gives each use its own level of light. The grill and table get the brightest, the glider and chairs a softer glow, and steps and edges small markers. We review the space with you, settle on fixture types and placement, then mount weather-rated pieces, connect them properly and check the result after dark. The porch becomes somewhere you want to sit, and the yard has fewer shadows. Jobs like this usually finish in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Lakeside Park',

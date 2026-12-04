@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley has two housing stories as far as pipes go. Census figures show nearly half its homes date from 1939 or earlier, and those prewar houses are where galvanized steel keeps narrowing inside. About one in eight went up in 2000 or later, many of them apartments, and those seldom call for a repipe. Just over half the homes are rented. Our plumber inspects the whole system first, and the owner signs off on a written price before anything is opened up.',
+    'Oakley has two housing stories as far as pipes go. Census figures show nearly half its homes date from 1939 or earlier, and those prewar houses are where galvanized steel keeps narrowing inside. About one in eight went up in 2000 or later, many of them apartments, and those seldom call for a repipe. Just over half the homes are rented, so the person booking is often a landlord. Either way, our plumber inspects the whole system first, and the owner signs off on a written price before anything is opened up.',
   commonIntro:
     'Older houses tend to give these warnings in Oakley before the steel fails outright.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const oakley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Oakley Choose Us for Repiping',
     whyParagraph:
-      'We look at the whole system before recommending anything. Licensed plumbers plan routes around the house, run copper or PEX sized to it, test each line, tidy the work area and get your sign-off on the estimate first.',
+      'We look at the whole system before recommending anything, and then our licensed plumbers plan routes around the house, run copper or PEX sized to it, test each line and tidy the work area. You sign off on the estimate first.',
     sharedFaqs: [
       {
         q: 'What tells me my house in Oakley is ready for a repipe?',

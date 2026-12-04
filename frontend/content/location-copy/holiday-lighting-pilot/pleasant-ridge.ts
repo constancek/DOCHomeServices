@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, a display that stays lit from Thanksgiving through New Year depends as much on the wiring plan as on the bulbs. Census figures show over half the homes on this ridge off Montgomery Road predate the Second World War, and two-family houses turn up often along the side streets. Such houses tend to have one exterior outlet, a deep front porch and a tall roof. Owners narrowly outnumber renters. Our first visit checks the outdoor power, sizes up the roof and ends with a quote.',
+    'In Pleasant Ridge, a display that stays lit from Thanksgiving through New Year depends as much on the wiring plan as on the bulbs. Census figures show over half the homes on this ridge off Montgomery Road predate the Second World War, and two-family houses turn up often along the side streets. Such houses tend to have one exterior outlet, a deep front porch and a tall roof, and each of those shapes where the strands can go and how they get power. Owners narrowly outnumber renters, so on some streets the person booking is a landlord. Our first visit checks the outdoor power, sizes up the roof and ends with a quote.',
   commonIntro:
     'Along the side streets of Pleasant Ridge, these are the problems we get asked about:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Pleasant Ridge',
-        body: 'Reaching a tall roof above a deep porch in the cold is work for a crew with proper ladders, and ours handles every bit. Once ice settles on shingles, roof work stops being safe, so book early. The National Weather Service gives October 25 as the normal first freeze for the Cincinnati area, and our openings thin out from November. We start with a consultation, settle the design and price together, then install, fastening each clip to hold through winter storms. Straight lines and balanced spacing are how we judge the finish.',
+        body: 'Reaching a tall roof above a deep porch in the cold is work for a crew with proper ladders, and ours handles every bit of it. Timing matters as much as the ladders, because once ice settles on shingles, roof work stops being safe. The National Weather Service gives October 25 as the normal first freeze for the Cincinnati area, and our openings thin out from November, so book early. We start with a consultation, settle the design and price together, then install, fastening each clip to hold through winter storms, and we judge the finish by straight lines and balanced spacing.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Pleasant Ridge',
-        body: 'Before the first clip goes up, we work out the load and split it over more than one circuit, so a single porch receptacle isn’t carrying the whole house. Each outdoor run has GFCI protection, with weatherproof connections throughout. Anything that fails mid-season, we come back and fix. Takedown gets booked on the same day as the install, so January takes care of itself.',
+        body: 'Before the first clip goes up, we work out the load and split it over more than one circuit, so a single porch receptacle isn’t carrying the whole house. Each outdoor run has GFCI protection, with weatherproof connections throughout, and if anything fails mid-season, we come back and fix it. Takedown gets booked on the same day as the install, so the lights come down in January without you chasing anyone.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Ridge Choose Us for Holiday Lighting',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Canopy and masonry drive most of our yard lighting in East Walnut Hills. About half the housing here predates 1940, by Census figures, and the old streets off Madison Road and Woodburn Avenue keep the towering trees, stone piers and front walks that careful uplights and walk lights pull back out of the dark. Big condo and apartment buildings sit between them, where an association or manager is the client for the shared grounds. We tour the lot, sketch each fixture and agree one flat price.',
+    'Canopy and masonry drive most of our yard lighting in East Walnut Hills. About half the housing here predates 1940, by Census figures, and the old streets off Madison Road and Woodburn Avenue keep the towering trees, stone piers and front walks that careful uplights and walk lights pull back out of the dark. Big condo and apartment buildings sit between them, where an association or manager is the client for the shared grounds. For a house or a shared yard alike, we tour the lot, sketch each fixture and agree one flat price.',
   commonIntro:
     'Around DeSales Corner and the streets near it, the requests usually start with a tree, a wall or an unlit walk. These are the four we see most.',
   localFaqs: [
@@ -12,11 +12,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     },
     {
       q: 'Do historic district rules apply to landscape lighting in East Walnut Hills?',
-      a: 'Yard fixtures mostly sit low in the beds. Parts of the neighbourhood fall inside local historic districts, though, so if you want a fixture fastened to the street side of the house there, we ask the city before ordering it. Bed lights and tree lights get planned the normal way.',
+      a: 'Yard fixtures mostly sit low in the beds. Parts of the neighborhood fall inside local historic districts, though, so if you want a fixture fastened to the street side of the house there, we ask the city before ordering it. Bed lights and tree lights get planned the normal way.',
     },
     {
       q: 'Can you light the grounds for a condo association in East Walnut Hills?',
-      a: 'Yes. Boards and building managers bring us in for entry walks, front beds and the street trees. A renter who wants lights at a house needs the owner to agree. In Ohio, ORC 5321.04 (A)(4) makes landlords maintain supplied electrical fixtures in good and safe working order; leases are theirs, wiring is ours.',
+      a: 'Yes. Boards and building managers bring us in for entry walks, front beds and the street trees. A rented house works differently, because a renter who wants lights there needs the owner to agree, since in Ohio, ORC 5321.04 (A)(4) makes landlords maintain supplied electrical fixtures in good and safe working order. Leases are theirs; wiring is ours.',
     },
   ],
   overrides: {
@@ -39,7 +39,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in East Walnut Hills',
-        body: 'Fixture tally and cable distance set the price, so we pin those down first. Nearly every yard here suits a 12-volt transformer feeding low-voltage cable. Household-voltage heads or a new circuit at a city address need a permit from Inspections Bureau, Inc. (IBI), which we pull where one is needed. Burial-rated cable sized for the reach, sealed joints and a transformer with headroom on a GFCI receptacle above the snow line finish the job.',
+        body: 'Fixture tally and cable distance set the price, so we pin those down first. Nearly every yard here suits a 12-volt transformer feeding low-voltage cable. Household-voltage heads or a new circuit at a city address are another matter and need a permit from Inspections Bureau, Inc. (IBI), which we pull where one is needed. On every job, burial-rated cable sized for the reach, sealed joints and a transformer with headroom on a GFCI receptacle above the snow line finish the work.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in East Walnut Hills Choose Us for Landscape Lighting',
@@ -56,7 +56,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'What keeps a landscape lighting system working through winter in East Walnut Hills?',
-        a: 'Waterproof joints, cable rated for burial and a transformer with headroom hung clear of piled snow. CVG records roughly 100 nights a year at or below freezing (NOAA). Fixtures built for wet locations shrug that off. Indoor wire nuts shoved into soil do not.',
+        a: 'Waterproof joints, cable rated for burial and a transformer with headroom hung clear of piled snow. Those matter because CVG records roughly 100 nights a year at or below freezing (NOAA), and each one tests every joint in the yard. Fixtures built for wet locations shrug that off, while indoor wire nuts shoved into soil do not.',
       },
     ],
   },

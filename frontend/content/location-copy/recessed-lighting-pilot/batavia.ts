@@ -27,15 +27,15 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Batavia',
-        body: 'When a kitchen stays dark at noon or a living room only works with every lamp lit, the room was built around one fixture. For a light that has dimmed, swap in a new bulb, flick the switch, look at the breaker, then read the dimmer to see whether it’s LED-compatible. A room that never lit well needs a plan, so we study the layout and the space above, then put cans over the sink, the recliner and the stair landing. Leave them too far apart and stripes of shadow form; crowd them and everything glares. That plan sets the count, the housings, the wiring and the testing.',
+        body: 'When a kitchen stays dark at noon or a living room only works with every lamp lit, the room was built around one fixture, and that is a different problem from a light that has simply dimmed. For the dimmed light, swap in a new bulb, flick the switch, look at the breaker, then read the dimmer to see whether it’s LED-compatible. A room that never lit well needs a plan instead, so we study the layout and the space above, then put cans over the sink, the recliner and the stair landing. The spacing is where most layouts go wrong, because cans left too far apart form stripes of shadow and cans crowded together make everything glare. That plan then sets the count, the housings, the wiring and the testing.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Batavia',
-        body: 'Postwar village houses usually have insulation lying in the attic, and a can sitting in it needs an IC rating so it won’t overheat. Apartment blocks can hide a ceiling designed to slow fire between floors, which we never just punch through; we box it with a rated enclosure or find another path. Fresh cans here mostly ride a new circuit, or we total what’s already hanging on the old one first. Existing cable stays untouched while we fish. Kitchens opened to the joists are quick. Lath and plaster in an older house means scoring each hole slowly. Permit paperwork comes along with the job.',
+        body: 'Postwar village houses in Batavia usually have insulation lying in the attic, and a can sitting in it needs an IC rating so it won’t overheat. Apartment blocks can hide a ceiling designed to slow fire between floors, which we never just punch through; we box it with a rated enclosure or find another path. Fresh cans here mostly ride a new circuit, or we total what’s already hanging on the old one first, and existing cable stays untouched while we fish the new runs. How long the work takes depends on the ceiling: kitchens opened to the joists are quick, while lath and plaster in an older house means scoring each hole slowly. Permit paperwork comes along with the job.',
       },
       {
         title: 'LED Recessed Lighting by Room in Batavia',
-        body: 'LED cans give a 1950s kitchen an even spread along the counters, plus accent light over the cabinets if you want it. A basement rec room brightens without fixtures dangling over a low ceiling. Over the shower, a damp-location trim keeps out steam. A long hallway with one weak globe gets steady light from end to end. LEDs run for a long stretch between changes, which landlords appreciate.',
+        body: 'LED cans give a 1950s kitchen an even spread along the counters, plus accent light over the cabinets if you want it, and they solve problems in other rooms too. A basement rec room brightens without fixtures dangling over a low ceiling, a damp-location trim over the shower keeps out steam, and a long hallway with one weak globe gets steady light from end to end. Because LEDs run for a long stretch between changes, landlords appreciate them as well.',
       },
     ],
     whyTitle: 'Why Homeowners in Batavia Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to add recessed lights in Batavia?',
-        a: 'Once we’ve drawn where each light sits, you get a single fixed quote. Three things push it up or down, which are the can count, the trouble of reaching the joists, and the length of fresh cable. An open remodel is cheapest per light, and lath and plaster takes longer. Qualifying homeowners may finance it.',
+        a: 'Once we’ve drawn where each light sits, you get a single fixed quote. The can count, the trouble of reaching the joists and the length of fresh cable push it up or down, so an open remodel is cheapest per light, while lath and plaster takes longer. Qualifying homeowners may finance it.',
       },
       {
         q: 'Can recessed lights go over the tub in a bathroom in Batavia?',

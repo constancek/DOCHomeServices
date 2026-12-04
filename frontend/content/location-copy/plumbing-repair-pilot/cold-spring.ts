@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'In Cold Spring, the houses are young, so plumbing repair rarely means worn-out pipe. The median home was built in 1999, and nearly half date from 2000 or later. What we find instead is a fitting that backed off, a shower valve that can’t balance hot against cold, a dishwasher or washer connection that weeps, or a toilet that runs in a busy family bathroom. Close to nine in ten homes are owner-occupied, and about a quarter are attached. We find the cause, and you approve a set price first.',
+    'In Cold Spring, the houses are young, so plumbing repair rarely means worn-out pipe. The median home was built in 1999, and nearly half date from 2000 or later. What we find instead is a fitting that backed off, a shower valve that can’t balance hot against cold, a dishwasher or washer connection that weeps, or a toilet that runs in a busy family bathroom. Close to nine in ten homes are owner-occupied and about a quarter are attached, and in each of them we find the cause and you approve a set price first.',
   emergencyParagraph:
-    'A burst washer hose or a toilet that won’t stop filling can flood a floor and soak the drywall underneath, and the harm grows the longer it runs. Close the main valve and keep older relatives off the wet floor. Once nights fall below freezing, pipes in outside walls can split. We handle most repairs the same day, weekends included.',
+    'A burst washer hose or a toilet that won’t stop filling can flood a floor and soak the drywall underneath, and the harm grows the longer it runs, so close the main valve first and keep older relatives off the wet floor. Cold brings its own risk, because once nights fall below freezing, pipes in outside walls can split. We handle most repairs the same day, weekends included.',
   commonIntro:
     'In the newer subdivisions and attached houses of Cold Spring, these four usually start the call.',
   localFaqs: [
@@ -33,16 +33,16 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Cold Spring',
-        body: 'In a newer house, a leak usually starts at one connection and hides behind drywall or under a cabinet until a floor or ceiling gives it away. In an attached house, it can reach the wall shared with the neighbors. Left alone it wets the framing, and mold can follow. We find the source with detection tools before opening a wall, cut only what the repair needs, fix the fitting or valve and run the water until the area stays dry. Then the patch goes on.',
+        body: 'In a newer house, a leak usually starts at one connection and hides behind drywall or under a cabinet until a floor or ceiling gives it away. In an attached house, it can also spread to the wall shared with the neighbors. Left alone, the water wets the framing, and mold can follow. So we find the source with detection tools before opening a wall, cut only what the repair needs, fix the fitting or valve and run the water until the area stays dry, and only then does the patch go on.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Cold Spring',
-        body: 'One weak faucet in Cold Spring usually has a clogged aerator, so rinse that first. Weak flow all through the house points to the supply side, often a valve or regulator rather than the pipe itself. A clog that keeps returning lives in the trap or deeper in the drain. We find which, even out the pressure and offer checkup visits, so the repair holds.',
+        body: 'One weak faucet in Cold Spring usually has a clogged aerator, so rinse that first. Weak flow all through the house is a different problem that points to the supply side, often a valve or regulator rather than the pipe itself. A clog that keeps returning lives in the trap or deeper in the drain, past where the last clearing reached. We work out which of these you have, even out the pressure and offer checkup visits, so the repair holds.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a fitting, valve or fixture failed and tell you before starting. You approve a set price first, most repairs wrap up in one visit, and we come the same day on most calls.',
+      'Our licensed plumbers work out why a fitting, valve or fixture failed and tell you before starting. You approve a set price first, most repairs wrap up in one visit, and we come the same day on most calls.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover in Cold Spring?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, who books the lights depends on what kind of home it is. Census figures date the typical home in this Boone County city to 1972, and about half are detached houses, many of them ranches and split-levels with a driveway and a shrub border. The remainder is largely apartments and condos, and just over half of households rent. So house and townhouse owners, associations with shared buildings and shops along the road call us. We size up the property, test the outside outlets and quote the design first.',
+    'In Florence, who books the lights depends on what kind of home it is. Census figures date the typical home in this Boone County city to 1972, and about half are detached houses, many of them ranches and split-levels with a driveway and a shrub border. The remainder is largely apartments and condos, and just over half of households rent, so the calls come from house and townhouse owners, associations with shared buildings and shops along the road. Whoever books, we size up the property, test the outside outlets and quote the design first.',
   commonIntro:
     'Around Florence, a holiday job might be a ranch, a rented duplex or a whole condo row. These are the requests that come up most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Florence',
-        body: 'Ladders and roofs are our crew’s work, so nobody in your household stands on an icy gutter line. A split-level means several ladder setups, and we map them at the first visit while we settle the design and price. Then we install, setting each fastener to hold through winter wind and storms. A single day is enough for most homes. NOAA puts the January low near 23°F, and once ice glazes a roof nobody should climb it, so we try to finish displays early. Reserve a date soon, because November books up.',
+        body: 'Ladders and roofs are our crew’s work, so nobody in your household stands on an icy gutter line. A split-level means several ladder setups, and we map them at the first visit while we settle the design and price. Installation follows, with each fastener set to hold through winter wind and storms, and a single day is enough for most homes. NOAA puts the January low near 23°F, and once ice glazes a roof nobody should climb it, which is why we try to finish displays early and why it pays to reserve a date soon, before November books up.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Florence',
-        body: 'Before plugging in, we tally what the display will draw and split it between circuits, so no breaker trips halfway through the evening. Outside runs carry GFCI protection and weather-rated connections. Pull the plug on a strand with a cracked socket or a plug that runs warm, and hit reset if a GFCI trips. Anything that fails in season gets a repair visit, and January removal is set at booking.',
+        body: 'Before plugging in, we tally what the display will draw and split it between circuits, so no breaker trips halfway through the evening. Outside runs carry GFCI protection and weather-rated connections. On your end, pull the plug on a strand with a cracked socket or a plug that runs warm, and hit reset if a GFCI trips. Anything that fails in season beyond that gets a repair visit, and January removal is set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Florence Choose Us for Holiday Lighting',

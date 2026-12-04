@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Covington is a river city of narrow rowhouses and older doubles, and its drain calls reflect that. The median home dates to 1947 by Census figures, with more than four in ten built in 1939 or earlier, so a typical basement holds a cast-iron stack, a floor drain and a lateral headed for an SD1 sewer. Nearly half of households rent, and where two or more units share a stack, one family’s grease turns into a neighbor’s backup. A flat rate is agreed before we start.',
+    'Covington is a river city of narrow rowhouses and older doubles, and its drain calls reflect that. The median home dates to 1947 by Census figures, with more than four in ten built in 1939 or earlier, so a typical basement holds a cast-iron stack, a floor drain and a lateral headed for an SD1 sewer. Nearly half of households rent, and where two or more units share a stack, one family’s grease turns into a neighbor’s backup. Whichever unit the trouble starts in, a flat rate is agreed before we start.',
   emergencyParagraph:
     'Sewage on a basement floor is not something to mop and forget. It sickens toddlers and anyone with a fragile immune system first, and the plaster and drywall around it keep drinking it in. Turn off the washer and stop flushing in Covington until we arrive, and most of these get cleared the same day, Saturday or Sunday too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Covington',
-        body: 'Kitchen grease is our biggest customer in Covington, catching on the rough, pitted inside of old cast iron along with coffee grounds and disposal pulp. Upper-floor tubs come next, where hair and soap residue braid together. Toilets fail on too much paper or because the main below them is closing. In a rowhouse the main may serve the family next door as well, so several fixtures across both homes going slow at once means the blockage is down in that shared pipe. One sluggish sink deserves a plunger and a clean strainer first. We take the whole deposit out so water runs at full width.',
+        body: 'Kitchen grease is our biggest customer in Covington, catching on the rough, pitted inside of old cast iron along with coffee grounds and disposal pulp. Upper-floor tubs come next, where hair and soap residue braid together, and toilets fail on too much paper or because the main below them is closing. In a rowhouse the main may serve the family next door as well, so several fixtures across both homes going slow at once means the blockage is down in that shared pipe. A single sluggish sink is a smaller matter and deserves a plunger and a clean strainer first. When we do clear a line, we take the whole deposit out so water runs at full width.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Covington',
@@ -37,7 +37,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Covington',
-        body: 'Drain opener from the store eats a narrow tunnel through a blockage and leaves most of it on the wall. Whatever doesn’t rinse away keeps working on the metal, and the generations-old cast iron under many houses in Covington has thinned enough already. In a shared rowhouse stack, your bottle can end up pooled in the neighbor’s line. Mechanical cleaning removes the buildup instead.',
+        body: 'Drain opener from the store eats a narrow tunnel through a blockage and leaves most of it on the wall. Whatever doesn’t rinse away keeps working on the metal, and the generations-old cast iron under many houses in Covington has thinned enough already. In a shared rowhouse stack, your bottle can end up pooled in the neighbor’s line. Mechanical cleaning removes the buildup itself instead of eating a hole through it, so nothing caustic is left sitting in old pipe.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const covington: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Covington?',
-        a: 'A shared rowhouse stack takes more work than a single kitchen sink, and the depth of the clog and the need for snaking, jetting or a camera inspection push it one way or the other. Either way, you sign off on a flat rate before anything starts, and homeowners who qualify can finance.',
+        a: 'The price depends on the job. A shared rowhouse stack takes more work than a single kitchen sink, and the depth of the clog and the need for snaking, jetting or a camera inspection push it one way or the other. Either way, you sign off on a flat rate before anything starts, and homeowners who qualify can finance.',
       },
       {
         q: 'How often should older houses in Covington have their drains cleaned?',

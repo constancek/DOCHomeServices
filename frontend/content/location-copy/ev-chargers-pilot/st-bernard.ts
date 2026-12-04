@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'St. Bernard has a lot of doubles, and that shapes a charger job as much as the car does. Census figures count about one home in six in a two-unit building, with the typical house dating from 1955. In a double, the owner settles which unit’s panel feeds the charger and who pays for the power. Panels from the 1950s are often full already. We open the panel, figure the load, mention it when the factory cord would do, and give you the cost before starting.',
+    'St. Bernard has a lot of doubles, and that shapes a charger job as much as the car does. Census figures count about one home in six in a two-unit building, with the typical house dating from 1955. In a double, the owner settles which unit’s panel feeds the charger and who pays for the power, and the panels themselves can narrow that choice, since those from the 1950s are often full already. We open the panel, figure the load, mention it when the factory cord would do, and give you the cost before starting.',
   commonIntro:
     'Between the doubles, the apartment buildings and the single houses of St. Bernard, these are the four situations that bring charger calls our way.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in St. Bernard',
-        body: 'Whether the panel can take it comes down to the load calculation, not the house’s age. A panel with room gets a dedicated charger circuit. One without room gets two prices, a load-management device or a panel or service upgrade, and you pick. Hamilton County now handles building permits for the village, and we pull the electrical permit and set up the inspection.',
+        body: 'Whether the panel can take a charger comes down to the load calculation, not the house’s age. A panel with room gets a dedicated charger circuit. One without room gets two prices, a load-management device or a panel or service upgrade, and you pick whichever suits your plans. As for paperwork, Hamilton County now handles building permits for the village, and we pull the electrical permit and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for EV Charger Installation',

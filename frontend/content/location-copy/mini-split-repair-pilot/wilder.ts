@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'More than half the homes in Wilder, 59.1% by Census figures, sit in buildings with five or more units, and the median year built is 1992. Four out of five households own, so whoever calls is usually the one paying. Ductless heads in Wilder tend to cool a loft, a sunroom or a top-floor room the original system never kept comfortable. Our technician tells you what failed and gives a flat figure before any part is ordered.',
+    'More than half the homes in Wilder, 59.1% by Census figures, sit in buildings with five or more units, and the median year built is 1992. Four out of five households own, so whoever calls is usually the one paying for the repair. The ductless heads we see here tend to cool a loft, a sunroom or a top-floor room the original system never kept comfortable, and when one fails, that room is the first to feel it. Our technician tells you what failed and gives a flat figure before any part is ordered.',
   emergencyParagraph:
     'January lows near 23F at CVG, per NOAA normals, make a dead head a real problem where a mini-split is a room’s only heat in Wilder. Babies and older parents shouldn’t sit through that. If the head pours water, or a breaker won’t hold after a reset, leave everything off. We reach most calls the same day, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Wilder',
-        body: 'A mini-split in Wilder may be years younger than its building, so trust the date on the condenser’s nameplate. We repair seeping flare connections, fan motors, thermistors, blocked drains or pumps, and grimy coils. Replacement joins the quote when the compressor has quit, the indoor coil leaks, the board has gone out of production, or failures keep piling up. The same goes for one dead head on a tired multi-zone system. You choose with both prices in hand, and the replacement paperwork is ours. New equipment goes through Mini-Split Installation.',
+        body: 'A mini-split in Wilder may be years younger than its building, so trust the date on the condenser’s nameplate. We repair seeping flare connections, fan motors, thermistors, blocked drains or pumps, and grimy coils. Replacement joins the quote when the compressor has quit, the indoor coil leaks, the board has gone out of production, or failures keep piling up, and the same goes for one dead head on a tired multi-zone system. You choose with both prices in hand. If you pick new equipment, it goes through Mini-Split Installation, and the replacement paperwork is ours.',
       },
     ],
     whyTitle: 'Why Homeowners in Wilder Choose Us for Mini-Split Repair',

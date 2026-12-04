@@ -29,11 +29,11 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Pleasant Plain',
-        body: 'Lamps are glowing again in the other houses around Pleasant Plain, while yours sits in the dark. Your utility has finished putting its lines back and has stopped at gear that belongs to you. That gear begins at the weatherhead, includes the mast and the cable coming down the wall, and ends with the meter box and the panel indoors. Owners are nearly always caught out by the meter box being theirs. A crew won’t energise a box ripped off its mounting or a mast folded over until a licensed repair has passed inspection. We photograph, rebuild, file the permit, book the inspector and tell the utility when to reconnect.',
+        body: 'Lamps are glowing again in the other houses around Pleasant Plain, while yours sits in the dark. Your utility has finished putting its lines back and has stopped at gear that belongs to you. That gear begins at the weatherhead, includes the mast and the cable coming down the wall, and ends with the meter box and the panel indoors, and the meter box being theirs is the part that nearly always catches owners out. A crew won’t energize a box ripped off its mounting or a mast folded over until a licensed repair has passed inspection, so we photograph the damage, rebuild, file the permit, book the inspector and tell the utility when to reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Pleasant Plain',
-        body: 'Around Pleasant Plain, a storm can drop a line across a road or a garden, and it may be live, so stay well off. Children and animals belong indoors, any branch lying on the wire stays there, and you ring 911 and your utility before anyone else. Generators run in the open, never close to the windows or doors, each appliance on its own cord. A generator hooked to a socket or the panel without a transfer switch drives current back up the wires and can electrocute the person fixing them. Don’t reset the main breaker more than once. Phone about the mast before the branches are cleared.',
+        body: 'Around Pleasant Plain, a storm can drop a line across a road or a garden, and it may be live, so stay well off. Bring children and animals indoors, leave any branch lying on the wire where it is, and ring 911 and your utility before anyone else. If you run a generator, keep it in the open and away from windows and doors, with each appliance on its own cord. Never hook one to a socket or the panel without a transfer switch, because it drives current back up the wires and can electrocute the person fixing them. Inside, don’t reset the main breaker more than once. If the mast took a hit, phone us about it before the branches are cleared.',
       },
       {
         title: 'Surge Damage After a Storm in Pleasant Plain',
@@ -42,7 +42,7 @@ export const pleasantPlain: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Call Us After a Storm',
     whyParagraph:
-      'We move any house the storm blacked out to the top of our queue in Pleasant Plain. Licensed electricians photograph the damage for the claim, put the mast or meter base right, meet the inspector and price it first.',
+      'When a storm blacks out a house in Pleasant Plain, that house goes to the top of our queue. Licensed electricians then photograph the damage for the claim, put the mast or meter base right, meet the inspector and price it first.',
     sharedFaqs: [
       {
         q: 'The village has power again. Why is my house in Pleasant Plain still dark?',
@@ -50,7 +50,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'What does my insurer want after storm damage in Pleasant Plain?',
-        a: 'An adjuster will want the mast, meter and roof as the storm left them, so those photos come before we touch anything, plus an invoice that itemises every part, which we provide. Owner-side damage is claimed on your homeowner’s policy rather than through the utility, and financing is open to qualifying homeowners.',
+        a: 'An adjuster will want the mast, meter and roof as the storm left them, so those photos come before we touch anything, along with an invoice that itemizes every part, which we provide. Owner-side damage is claimed on your homeowner’s policy rather than through the utility. For whatever the claim leaves uncovered, financing is open to qualifying homeowners.',
       },
       {
         q: 'How quickly can you get out to Pleasant Plain after a storm?',

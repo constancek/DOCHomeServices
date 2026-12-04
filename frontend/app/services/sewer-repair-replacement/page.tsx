@@ -47,16 +47,16 @@ const benefits = [
 const process = [
   { title: 'Initial Assessment', text: 'We start with a full camera inspection to see the blockages, cracks and roots underground, so we have the complete picture.' },
   { title: 'Diagnosis & Strategy', text: 'If there is a clog or buildup, we clear it, then walk through the findings with you and explain whether the next step is a spot fix or full line work.' },
-  { title: 'Repair or Replacement', text: 'Depending on the condition of the pipe, we patch the affected section or move forward with a replacement. Isolated issues usually call for a repair; widespread damage calls for replacement.' },
+  { title: 'Repair or Replacement', text: 'Depending on the condition of the pipe, we patch the affected section or move forward with a replacement. An isolated problem usually calls for a repair, while damage spread along much of the line calls for replacement, since a patch there would only move the next failure further down the pipe.' },
   { title: 'Final Inspection & Cleanup', text: 'We re-inspect with the camera to confirm the line is clean and flowing, then tidy up and get your system back to normal.' },
 ];
 
 
 const faqs = [
-  { q: 'Can I get financing for my sewer line repair or replacement?', a: 'Yes. Sewer work is a bigger investment, so we offer financing with a quick application and flexible terms, so your home does not have to wait for a repair it needs now.' },
+  { q: 'Can I get financing for my sewer line repair or replacement?', a: 'Yes. Sewer work is a bigger investment than most repairs, so we offer financing with a quick application and flexible terms, which means a line your home needs fixed now does not have to wait while you save up for it.' },
   { q: 'What is the life expectancy of a sewer line?', a: 'It depends on the material: clay lines often last 50–60 years, cast iron 50–75, and modern PVC well beyond either. If your home still has an original older line, it is worth a camera inspection.' },
   { q: 'How do I know if my main sewer line is clogged?', a: 'The tell-tale sign is several fixtures backing up at once, such as a toilet that gurgles when the washer drains, water at a basement floor drain, or multiple slow drains. Those point to the main line, not a single fixture.' },
-  { q: 'Can tree roots damage my sewer line?', a: 'Yes. It is one of the most common causes of sewer trouble. Roots are drawn to the moisture in the line and work into joints and small cracks, causing blockages and eventually breaks. A camera inspection confirms it.' },
+  { q: 'Can tree roots damage my sewer line?', a: 'Yes, and it is one of the most common causes of sewer trouble. Roots are drawn to the moisture in the line and work into joints and small cracks, first causing blockages and eventually breaking the pipe. Because all of that happens out of sight, a camera inspection is how we confirm roots are the cause.' },
   { q: 'How often should I have my sewer pipe inspected?', a: 'Every couple of years is reasonable for an older home, and it is smart to inspect before buying a house or after any recurring backup.' },
   { q: 'What causes sewer lines to crack or break?', a: 'Age and corrosion, tree-root intrusion, shifting or settling soil, ground pressure, and bellied (sunken) sections of pipe are the usual culprits.' },
   { q: 'Can I avoid sewer line problems?', a: 'Largely, yes, with regular cleanouts, mindful flushing (no wipes or grease), and periodic camera inspections to catch small issues before they become breaks.' },
@@ -113,12 +113,13 @@ export default function SewerPage() {
             Local Sewer Repair Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Sewer repair across {site.serviceArea} usually comes down to an older lateral line that has
-            cracked, sagged or filled with roots between the house and the street. Clay and cast iron
-            pipe wear out with age, and a sunken belly keeps catching waste no matter how often it is
-            snaked. Inside the City of Cincinnati, plumbing permits go through the Department of
-            Buildings & Inspections. We run a camera down the line first, so you see the damage and the
-            price before anyone digs.
+            Sewer repair across {site.serviceArea} usually comes down to an older lateral line
+            that has cracked, sagged or filled with roots between the house and the street. Clay
+            and cast iron pipe wear out with age, and a sunken belly keeps catching waste no
+            matter how often it is snaked, so snaking alone rarely ends the trouble. We run a
+            camera down the line first, so you see the damage and the price before anyone digs,
+            and for a house inside the City of Cincinnati, the plumbing permit goes through the
+            Department of Buildings & Inspections.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -126,20 +127,23 @@ export default function SewerPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A broken sewer line turns into raw sewage on the basement floor, and that puts small
-            children and anyone with a weak immune system at risk first. Inside the City of Cincinnati,
-            the Metropolitan Sewer District asks for a sewer backup to be reported within 48 hours. We
-            handle most sewer calls the same day, weekends included.
+            children and anyone with a weak immune system at risk first. The clock matters for
+            reporting as well, because inside the City of Cincinnati, the Metropolitan Sewer
+            District asks for a sewer backup to be reported within 48 hours. Getting a camera
+            on the line quickly helps with both, which is why we handle most sewer calls the
+            same day, weekends included.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Sewer Line Repair & Replacement
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            When repairs are not enough, a sewer line replacement may be necessary. Sewer lines,
-            especially older ones, wear out over time, leading to leaks, corrosion, or even full
-            collapses. {site.name} provides expert sewer line repair and replacement across{' '}
-            {site.serviceArea}, helping homeowners replace aging or damaged pipe with minimal
-            disruption to their property.
+            Sewer lines, especially older ones, wear out over time, and the wear shows up as
+            leaks, corrosion or, in the worst cases, a full collapse. A repair handles a single
+            bad spot, but when the damage runs along much of the pipe, a sewer line replacement
+            becomes the fix that lasts. {site.name} provides expert sewer line repair and
+            replacement across {site.serviceArea}, helping homeowners replace aging or damaged
+            pipe with minimal disruption to their property.
           </p>
         </MainWithSidebar>
       </section>
@@ -148,7 +152,7 @@ export default function SewerPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/sewer-problems.webp)' }}
             role="img"
             aria-label="Underground sewer pipes"
@@ -158,9 +162,9 @@ export default function SewerPage() {
               Most Common Types of Sewer Line Problems
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Sewer lines can develop a wide range of issues over time, many of which cause serious
-              damage if not addressed quickly. Homeowners across {site.serviceArea} most often run
-              into:
+              Sewer lines develop problems slowly underground, and many of them cause serious
+              damage once they finally break through if nobody deals with them early. Homeowners
+              across {site.serviceArea} most often run into:
             </p>
             <ul className="mt-4 space-y-2">
               {problems.map((p) => (
@@ -184,10 +188,10 @@ export default function SewerPage() {
               Sewer Line Installation in {site.serviceArea}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Building a new home or renovating an older one? Sewer line installation is a critical
-              part of the process, and a properly installed system saves you from future clogs, leaks,
-              and line breaks. {site.name} specializes in sewer line installation across{' '}
-              {site.serviceArea}, and your new system is built to be durable and to last.
+              Sewer line installation is a critical part of building a new home or renovating an
+              older one, because a properly installed system saves you from future clogs, leaks
+              and line breaks. {site.name} specializes in sewer line installation across {site.serviceArea},
+              and we build each new system to be durable and to last.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Our team uses high-quality materials and proven techniques to lay pipe that handles the
@@ -196,7 +200,7 @@ export default function SewerPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Plumber discussing a sewer line installation with a homeowner"
@@ -227,11 +231,12 @@ export default function SewerPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Fast & Effective Sewer Line Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Not every sewer issue needs a full replacement. In many cases we can fix the problem with
-            a targeted repair, whether it is a minor leak, a stubborn clog, or damage from tree roots,
-            and restore your system quickly. Our licensed technicians use the latest equipment to
-            locate the issue and make precise repairs, so you do not have to worry about recurring
-            problems or future breakdowns.
+            Not every sewer issue needs a full replacement. In many cases we can fix the problem
+            with a targeted repair, whether it is a minor leak, a stubborn clog, or damage from
+            tree roots, and restore your system quickly. A repair like that only works when it
+            lands on the exact spot, so our licensed technicians use the latest equipment to
+            locate the issue and make precise repairs, and you do not have to worry about
+            recurring problems or future breakdowns.
           </p>
 
           {/* Signs */}
@@ -281,17 +286,19 @@ export default function SewerPage() {
               property looking like a construction site.
             </p>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We use advanced trenchless technology to pull a new pipe through your existing line. No
-              major digging and no destroyed lawn, just a reliable, long-lasting solution that keeps
-              your outdoor space intact.
+              We use advanced trenchless technology to pull a new pipe through your existing
+              line, so there is no major digging and no torn-up lawn. You end up with a
+              reliable, long-lasting sewer line, and your outdoor space stays intact while it
+              goes in.
             </p>
           </div>
 
           {/* Benefits */}
           <h2 className="mt-12 section-title text-brand-700">Benefits of Timely Sewer Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Addressing sewer issues without delay saves you from substantial headaches. The biggest
-            benefits of booking timely sewer repair:
+            A cracked or blocked sewer line only gets worse with time, and fixing it early keeps
+            both the damage and the repair smaller. Here are the biggest benefits of booking
+            sewer repair promptly:
           </p>
           <ul className="mt-4 space-y-2">
             {benefits.map((b) => (
@@ -313,15 +320,16 @@ export default function SewerPage() {
             again.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Regular cleanouts extend the life of your sewer system and keep your plumbing in good
-            shape. We use powerful equipment to break up and remove blockages, keeping your system
-            clog-free and running efficiently.
+            Because that buildup returns a little at a time, regular cleanouts are what extend
+            the life of your sewer system and keep your plumbing in good shape between repairs.
+            We use powerful equipment to break up and remove the blockages that have formed, so
+            the line stays clog-free and runs efficiently for longer.
           </p>
 
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Sewer Line Service</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Sewer line work is a major project, and the planning matters as much as the digging. We evaluate the line and local code requirements first, then test the finished work before calling the job done.
+            Sewer line work is a major project, and the planning matters as much as the digging, because a fix aimed at the wrong section or built to the wrong standard has to be dug up again. We evaluate the line and local code requirements first, so the plan fits both your pipe and the rules, then test the finished work before calling the job done.
           </p>
 
         </div>

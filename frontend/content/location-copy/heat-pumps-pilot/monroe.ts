@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'More than half of Monroe’s homes were built in 2000 or later, 53.3% by Census figures, so plenty of heat pumps here went in with the house and have now run for two decades or more. Gas heats 60.8% of homes, so many heat pumps here work alongside a furnace as backup, while electricity, which also counts electric furnaces and baseboard, heats about a third. Monroe sits in both Butler and Warren counties, and we cover both sides. You see the price before we start.',
   emergencyParagraph:
-    'NOAA normals show about 100 nights a year at or below freezing around Cincinnati. When a Monroe heat pump stops on one of those nights, a newborn, an older parent or someone who’s sick is most at risk. We fix heat pumps, dual fuel systems and air handlers, usually the same day, weekends included.',
+    'NOAA normals show about 100 nights a year at or below freezing around Cincinnati. When a heat pump in Monroe stops on one of those nights, a newborn, an older parent or someone who’s sick is most at risk, so these calls don’t wait. We fix heat pumps, dual fuel systems and air handlers, usually the same day, weekends included.',
   commonIntro:
     'Monroe calls mostly come from subdivision houses built since 2000, where the first heat pump is reaching its later years. These four problems show up most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'In a newer Monroe house, the first suspect is usually the thermostat. Make sure it says heat, not cool or off. Then check the filter, both breakers (outdoor unit and indoor air handler) and the ground around the outdoor unit for snow or drifted leaves. Frost, a little steam and a fan that stops for a minute or two are part of defrost. If one of those fixes it, you don’t need us. Call us when the coil stays caked in ice, the auxiliary heat light won’t clear or the outdoor fan grinds. We diagnose and explain, and you approve the price first.',
+        body: 'In a newer house in Monroe, the first suspect is usually the thermostat, so make sure it says heat, not cool or off. Then check the filter, both breakers (outdoor unit and indoor air handler) and the ground around the outdoor unit for snow or drifted leaves. It also helps to know what normal looks like: frost, a little steam and a fan that stops for a minute or two are part of defrost. If one of those fixes it, you don’t need us. Call us when the coil stays caked in ice, the auxiliary heat light won’t clear or the outdoor fan grinds. We diagnose and explain, and you approve the price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Monroe?',
-        body: 'Go by the heat pump’s condition, not the year the subdivision went in. A Monroe unit from the 2000s with a worn contactor or a weak fan motor can be repaired and keep going. A failed compressor, or a refrigerant leak that comes back, is where we write up two prices, repair and replace. Watch the electric bill: a sharp rise in an average winter month usually means the heat strips are doing the work. On a dual fuel system the furnace runs more instead. We handle the permit on replacements.',
+        body: 'Go by the heat pump’s condition, not the year the subdivision went in. A unit in Monroe from the 2000s with a worn contactor or a weak fan motor can be repaired and keep going. A failed compressor, or a refrigerant leak that comes back, is where the math changes, and we write up two prices, repair and replace. Between visits, watch the electric bill: a sharp rise in an average winter month usually means the heat strips are doing the work the heat pump should. On a dual fuel system the furnace runs more instead. If replacement wins out, we handle the permit.',
       },
     ],
     whyTitle: 'Why Monroe Homeowners Call Us',
     whyParagraph:
-      'Monroe grew fast after 2000, and those heat pumps are now old enough to need real repairs. Our technicians are licensed, insured and background-checked, and we’ve been family owned since 1993.',
+      'Monroe grew fast after 2000, and the heat pumps installed then are now old enough to need real repairs. The technicians who handle that work are licensed, insured and background-checked, and they come from a company that has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How is heat pump repair priced in Monroe?',

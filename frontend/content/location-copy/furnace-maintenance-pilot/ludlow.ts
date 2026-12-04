@@ -12,7 +12,7 @@ export const ludlow: LocationServiceCopy = {
     },
     {
       q: 'Floodwater reached our basement in Ludlow in April 2025. Should the furnace get a tune-up?',
-      a: 'If the water touched the furnace, no: book a repair and leave it off until it’s checked, because wet controls and gas valves aren’t safe to fire. Low parts of the north end sat under water that April. If the water stopped short of the cabinet, a regular fall tune-up covers it.',
+      a: 'If the water touched the furnace, no: book a repair and leave it off until it’s checked, because wet controls and gas valves aren’t safe to fire. Low parts of the north end sat under water that April, and the deciding question is how high it rose in your basement. If the water stopped short of the cabinet, a regular fall tune-up covers it.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In a house this old, a tune-up pays off when the furnace has no history, the house just changed hands, a burning-dust smell lingers once the first heating days pass, a squeal or rattle is new, or the burners have begun short cycling. It doesn’t pay on a furnace that was serviced in the last year and runs fine. A furnace that’s stopped heating needs Furnace Repair. If we’ve found a cracked heat exchanger, put the tune-up money toward a new furnace. Homes on a boiler or heat pump should book those services. Keep registers open and replace a dirty filter between visits. Once yearly is our advice.',
+        body: 'In a house this old, a tune-up pays off when the furnace has no history, the house just changed hands, a burning-dust smell lingers once the first heating days pass, a squeal or rattle is new, or the burners have begun short cycling. It doesn’t pay on a furnace that was serviced in the last year and runs fine. Some situations call for a different service altogether: a furnace that’s stopped heating needs Furnace Repair, and if we’ve found a cracked heat exchanger, put the tune-up money toward a new furnace. Homes on a boiler or heat pump should book those services instead. Between visits, keep registers open and replace a dirty filter, and plan on a tune-up once yearly, which is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Ludlow',
-        body: 'Gas heat is the norm in Ludlow, and a gas furnace here gets its burners, igniter, flame sensor and gas connection checked along with the heat exchanger and venting into the chimney. A smaller group of homes heat with electricity, some of them by heat pump. For an electric furnace we test the heating elements and sequencers, inspect wiring and check airflow.',
+        body: 'Gas heat is the norm in Ludlow, and a gas furnace here gets its burners, igniter, flame sensor and gas connection checked along with the heat exchanger and venting into the chimney. A smaller group of homes heat with electricity, some of them by heat pump, and those get a different checklist. For an electric furnace we test the heating elements and sequencers, inspect wiring and check airflow.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Is there anything I can do myself between furnace visits?',
-        a: 'Yes, a few things. A filter gone dirty can be swapped, the thermostat can get new batteries, and floor and wall registers should stay uncovered. Paint cans, boxes and laundry belong well away from a basement furnace. The burner compartment and gas valve are a technician’s territory, so leave those closed.',
+        a: 'Yes, a few things. A filter gone dirty can be swapped, the thermostat can get new batteries, and floor and wall registers should stay uncovered so air can move. Around a basement furnace, keep paint cans, boxes and laundry well away. The burner compartment and gas valve are a technician’s territory, so leave those closed.',
       },
     ],
   },

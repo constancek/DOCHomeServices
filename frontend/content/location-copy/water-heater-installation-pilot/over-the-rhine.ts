@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, a water heater replacement depends on whether we’re walking into an old rehab or a newer build. Census figures show 70.1% of homes date from 1939 or earlier and 85.7% are in buildings of two or more units, so most heaters hide in narrow closets or beneath stairways in 19th-century buildings, often one per apartment. Recently renovated units and buildings put up since 2000 tend to be straightforward. If a repair will do, that’s what we quote.',
+    'In Over-the-Rhine, a water heater replacement depends on whether we’re walking into an old rehab or a newer build. Census figures show 70.1% of homes date from 1939 or earlier and 85.7% are in buildings of two or more units, so most heaters hide in narrow closets or beneath stairways in 19th-century buildings, often one per apartment. Recently renovated units and buildings put up since 2000 tend to be straightforward. In either kind of building a new tank isn’t automatic, and if a repair will do, that’s what we quote.',
   emergencyParagraph:
-    'Stacked apartments turn one leak into two. Shut the cold valve on the tank’s top, then its gas valve or breaker. Gas odor means leaving, lights and pilot untouched, and phoning Duke Energy from outdoors. With a carbon monoxide alarm, everybody exits first. Babies, elderly relatives and the sick suffer most. Most replacements finish same day, weekends included.',
+    'Stacked apartments turn one leak into two, so act fast: shut the cold valve on the tank’s top, then its gas valve or breaker. If you smell gas, leave without touching the lights or the pilot and phone Duke Energy from outdoors. If a carbon monoxide alarm sounds, everybody exits first. Babies, elderly relatives and the sick suffer most. Most replacements finish the same day, weekends included.',
   commonIntro:
     'Over-the-Rhine mixes old buildings with closet heaters and newer units with proper utility rooms. These signs come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Over-the-Rhine',
-        body: 'Base the size on who uses the heater and how many bathrooms it feeds, plus the busiest hour. Gas and electric units are both found in Over-the-Rhine, and the right replacement matches whatever is there now; switching fuel inside an old building is more work than people expect. Before quoting we measure the closet and door, and inspect the vent, gas supply or wiring. Permits go through the City of Cincinnati Department of Buildings & Inspections, filed by us. We carry the old tank down the stairs and off. Tankless works in a few closets, and we’re honest about whether yours is one.',
+        body: 'Base the size on who uses the heater and how many bathrooms it feeds, plus the busiest hour. Gas and electric units are both found in Over-the-Rhine, and the right replacement matches whatever is there now, since switching fuel inside an old building is more work than people expect. Before quoting, we measure the closet and door and inspect the vent, gas supply or wiring, so the new tank suits the space it has to go into. We file the permit with the City of Cincinnati Department of Buildings & Inspections and carry the old tank down the stairs and off. Tankless works in a few closets, and we’re honest about whether yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Over-the-Rhine',

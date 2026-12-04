@@ -31,7 +31,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Oakley',
-        body: 'Plenty gets sorted without us. Snug up the blade and bracket screws, then clip on weights from the little balancing kit that ships in most fan cartons. A dead remote often just wants a battery. Check the pull chain and the wall switch, and set the toggle on the motor for the season. We should handle a fan going onto a box never rated for one, any new wiring or switch, work up near a great room ceiling, and a fan that hums, gives off a hot smell or dims the lights when it starts. Recessed lighting can go in during the same visit.',
+        body: 'Plenty gets sorted without us. Snug up the blade and bracket screws, then clip on weights from the little balancing kit that ships in most fan cartons. A dead remote often just wants a battery, and if the fan still won’t run, check the pull chain and the wall switch, and set the toggle on the motor for the season. We should handle a fan going onto a box never rated for one, any new wiring or switch, work up near a great room ceiling, and a fan that hums, gives off a hot smell or dims the lights when it starts. If you want recessed lighting as well, it can go in during the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Oakley',

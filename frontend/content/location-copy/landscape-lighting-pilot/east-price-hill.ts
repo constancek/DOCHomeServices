@@ -12,11 +12,11 @@ export const eastPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Does the Warsaw Avenue historic district affect landscape lights?',
-      a: 'Most yard fixtures stand low in the beds. Warsaw Avenue from Hawthorne to Purcell is a locally designated district, though, so if you want something fastened to the street face of a house on that stretch, we check with the city before ordering it. Bed and walkway lights get planned as usual.',
+      a: 'Only for fixtures fastened to the house. Most yard fixtures stand low in the beds, but Warsaw Avenue from Hawthorne to Purcell is a locally designated district, so if you want something fastened to the street face of a house on that stretch, we check with the city before ordering it. Bed and walkway lights get planned as usual.',
     },
     {
       q: 'I own a rental in East Price Hill. What do I owe tenants on outdoor fixtures?',
-      a: 'In Ohio, ORC 5321.04 (A)(4) puts any electrical fixture a landlord provides under a good and safe working order duty, and yard lights you add count. We hang lights and leave lease questions to you. A tenant asking for lighting needs your yes, and you or your manager schedule it.',
+      a: 'In Ohio, ORC 5321.04 (A)(4) puts any electrical fixture a landlord provides under a good and safe working order duty, and yard lights you add count. A tenant asking for lighting needs your yes, and you or your manager schedule it. We hang the lights and leave lease questions to you.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Is it worth switching old halogen yard lights to LED?',
-        a: 'Usually. An LED needs so little current that losing voltage along a long hillside run stops mattering, and that loss is why the top lights on many old halogen sets up here looked weak and yellow. Changing buried bulbs on a slope every couple of seasons also ends.',
+        a: 'Usually. An LED needs so little current that losing voltage along a long hillside run stops mattering, and that loss is why the top lights on many old halogen sets up here looked weak and yellow. The switch also ends the chore of changing buried bulbs on a slope every couple of seasons.',
       },
       {
         q: 'How do you keep yard lights working through winter in East Price Hill?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'A tank heater that splits its seam, or quits in a household of several people, is the call we take most from East Westwood. Census figures count roughly three in four households here as renters, and the typical building went up around 1958, during a burst of 1950s construction. Plenty of homes sit in buildings with five or more units. Tenants, landlords and owners can all use this page, and tenants report to management first. We stop the water, and whoever pays approves a flat price before any repair.',
+    'A tank heater that splits its seam, or quits in a household of several people, is the call we take most from East Westwood. Census figures count roughly three in four households here as renters, and the typical building went up around 1958, during a burst of 1950s construction, with plenty of homes in buildings of five or more units. With that mix, tenants, landlords and owners can all use this page, though tenants report to management first. We stop the water, and whoever pays approves a flat price before any repair.',
   emergencyParagraph:
-    'Water through the ceiling of a lower apartment, or sewage near a bathroom where children play, does more harm by the hour. Below freezing, lines along an exterior wall can split. If gas is in the air, leave and ring the gas company or 911 outside. Most of East Westwood sees a plumber within the day, Saturdays and Sundays included.',
+    'Water through the ceiling of a lower apartment, or sewage near a bathroom where children play, does more harm with every hour it runs. Below freezing, lines along an exterior wall can split and add a second leak to the first. If gas is in the air, the water can wait: leave and ring the gas company or 911 from outside. For the rest, most of East Westwood sees a plumber within the day, Saturdays and Sundays included.',
   commonIntro:
     'Apartment buildings and 1950s houses make up much of the neighbourhood, and these four emergencies come up in them again and again.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in East Westwood',
-        body: 'In a house, the main valve usually sits low where the water line comes in through the front wall. In an apartment building, the manager has the key to the room with the riser valves. Tenants can close the small valve behind the toilet or under the sink, then report it. Keep off the fixture that failed, get children and pets away from sewage and lift belongings off a wet floor. Stay on the line and we will guide you.',
+        body: 'In a house, the main valve usually sits low where the water line comes in through the front wall, and closing it stops the flow to everything. In an apartment building the riser valves are in a locked room and the manager has the key, so tenants should close the small valve behind the toilet or under the sink and then report it. Once the water is off, keep off the fixture that failed, get children and pets away from sewage and lift belongings off a wet floor. Stay on the line and we will guide you.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in East Westwood Call Us for Emergency Plumbing',

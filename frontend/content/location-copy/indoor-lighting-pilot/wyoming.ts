@@ -27,7 +27,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Wyoming',
-        body: 'Kitchens in Wyoming were mostly designed for a smaller job than they do today, so we relight a house according to how each room earns its keep now. Counters and an island want task light shining straight down on the work, something no brighter ceiling globe can manage. A den or living room settles down with three sources, a soft overall glow, an accent on a mantel or bookcase and a reading lamp by the chair. Bedrooms and baths get fixtures that respect the house, and the basement and garage get light spread evenly. When a light quits, test a fresh bulb, then the switch and breaker.',
+        body: 'Kitchens in Wyoming were mostly designed for a smaller job than they do today, so we relight a house according to how each room earns its keep now. Counters and an island want task light shining straight down on the work, something no brighter ceiling globe can manage. A den or living room settles down with three sources, a soft overall glow, an accent on a mantel or bookcase and a reading lamp by the chair. Bedrooms and baths get fixtures that respect the house, and the basement and garage get light spread evenly across the floor. Not every dark room needs a relight, though: when a light quits, test a fresh bulb first, then the switch and the breaker, before deciding the fixture has failed.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Wyoming',
@@ -40,11 +40,11 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Indoor Lighting',
     whyParagraph:
-      'Older homes are our usual work here. Before any fixture is chosen, a licensed electrician checks the ceiling box for its ground, then we design around each room’s purpose, follow current code and fix one flat price.',
+      'Older homes are our usual work here, and their ceiling boxes get checked first. Before any fixture is chosen, a licensed electrician confirms the box has its ground, then we design around each room’s purpose, follow current code and fix one flat price.',
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Wyoming?',
-        a: 'It hinges on the fixtures you choose, whether the old boxes need work, whether a room calls for fresh wire or a dedicated circuit, and how many rooms are in the plan. Plaster ceilings can add steps, which we flag early. You approve a flat rate first, and qualifying homeowners can finance it.',
+        a: 'The cost hinges on the fixtures you choose, whether the old boxes need work, whether a room calls for fresh wire or a dedicated circuit, and how many rooms are in the plan. Plaster ceilings can add steps, and we flag those early so they show up in the price instead of halfway through the job. You approve a flat rate first, and qualifying homeowners can finance it.',
       },
       {
         q: 'How do you choose lighting for each room of an older house?',

@@ -40,7 +40,7 @@ export const pleasantRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Book AC Maintenance With Us',
     whyParagraph:
-      'Attic air handlers, cramped side yards and two-families with a unit per floor are everyday work for us here. Licensed and insured technicians, background checks and drug tests on every employee, and no overtime fees.',
+      'Attic air handlers, cramped side yards and two-families with a unit per floor are everyday work for us here. Our technicians are licensed and insured, every employee has passed a background check and drug test, and we charge no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is an AC tune-up in Pleasant Ridge?',
@@ -48,11 +48,11 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'What time of year is right for AC maintenance?',
-        a: 'Spring, before the hot stretch, while the schedule is open and you can pick a day. Once a year handles a central air conditioner. If you heat with a heat pump, book it again in the fall.',
+        a: 'Spring, before the hot stretch, while the schedule is open and you can pick a day. Once a year handles a central air conditioner, and if you heat with a heat pump, book it again in the fall, since that same unit carries the house through winter.',
       },
       {
         q: 'Are there AC tasks I can safely handle?',
-        a: 'Yes. Swap in a fresh filter when the old one greys, rake clippings and leaves out of the gap around the condenser, keep furniture off vents and the return grille, and change the thermostat batteries. Panels on the outdoor cabinet and the refrigerant lines are off limits; those are ours.',
+        a: 'Yes. Swap in a fresh filter when the old one turns gray, rake clippings and leaves out of the gap around the condenser, keep furniture off vents and the return grille, and change the thermostat batteries. Panels on the outdoor cabinet and the refrigerant lines are off limits; those are ours.',
       },
     ],
   },

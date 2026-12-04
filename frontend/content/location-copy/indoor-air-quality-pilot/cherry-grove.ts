@@ -52,7 +52,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'How often should we change the HVAC filter?',
-        a: 'Let its color decide. A cat or dog and long heating or cooling stretches darken it faster. Hold it up to a window, and if daylight barely gets through, swap it. We’ll point out where the filter slot is on your furnace or air handler while we’re there.',
+        a: 'Let its color decide rather than the calendar. A cat or dog and long heating or cooling stretches darken it faster. To check, hold it up to a window, and if daylight barely gets through, swap it. We’ll point out where the filter slot is on your furnace or air handler while we’re there, so the next check is easy.',
       },
     ],
   },

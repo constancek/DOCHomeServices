@@ -31,11 +31,11 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners of doubles in Linwood get two systems checked on one trip, which makes a spring round easy to justify. A visit is also worth it for an AC nobody has records for, a house that just sold, a stain under the attic unit, a new rattle, or a top floor that never cools down. It isn’t worth it for a system that was serviced last spring and runs normally, or for a window unit. An AC blowing warm or wearing ice is an AC Repair call. If we’ve told you it’s finished, that money belongs with AC Installation & Replacement. Filters and a clear condenser are yours.',
+        body: 'Owners of doubles in Linwood get two systems checked on one trip, which makes a spring round easy to justify. A visit is also worth it for an AC nobody has records for, a house that just sold, a stain under the attic unit, a new rattle, or a top floor that never cools down. It isn’t worth it for a system that was serviced last spring and runs normally, or for a window unit. Some problems are past what a tune-up can do: an AC blowing warm or wearing ice is an AC Repair call, and if we’ve told you it’s finished, that money belongs with AC Installation & Replacement. Between visits, filters and a clear condenser are yours to handle.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Linwood',
-        body: 'Nearly every home in Linwood heats with gas, so central air paired with a furnace is the standard setup, and the AC needs a single visit each spring. Heat pumps are rare here, but if you have one, it heats and cools and gets a spring and a fall visit, including the reversing valve and defrost controls. A ductless mini-split gets its heads and filters cleaned.',
+        body: 'Nearly every home in Linwood heats with gas, so central air paired with a furnace is the standard setup, and the AC needs a single visit each spring. Heat pumps are rare here, but if you have one, it both heats and cools, so it gets a spring and a fall visit, including the reversing valve and defrost controls. A ductless mini-split follows its own routine, with its heads and filters cleaned.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Book AC Maintenance With Us',

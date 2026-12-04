@@ -31,7 +31,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Kennedy Heights',
-        body: 'A ladder on a tilted lawn in freezing weather is the part that goes wrong, so our crew takes it on. We begin by walking the house and the grade with you, and then a design and quote land in front of you for approval. For most homes, hanging takes a single day. Every clip and tie is pressed home to hold through winter storms on the ridge. The National Weather Service pegs the usual first freeze near October 25, and our November slots go early, so booking ahead keeps the roof work clear of ice.',
+        body: 'A ladder on a tilted lawn in freezing weather is the part that goes wrong, so our crew takes it on. We begin by walking the house and the grade with you, and then a design and quote land in front of you for approval. For most homes, hanging takes a single day, and every clip and tie is pressed home to hold through winter storms on the ridge. The National Weather Service pegs the usual first freeze near October 25 and our November slots go early, so booking ahead keeps the roof work clear of ice.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Kennedy Heights',
@@ -52,7 +52,7 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         q: 'Why hire someone to hang holiday lights in Kennedy Heights?',
-        a: 'No relative ends up balancing a ladder on a tilted lawn in December. GFCI coverage and circuit loads get worked into the layout. And after New Year, the lights come off without anybody remembering to arrange it. From the street, the lines also look straight.',
+        a: 'Hiring it out means no relative ends up balancing a ladder on a tilted lawn in December. GFCI coverage and circuit loads get worked into the layout from the start, the lines look straight from the street, and after New Year the lights come off without anybody remembering to arrange it.',
       },
     ],
   },

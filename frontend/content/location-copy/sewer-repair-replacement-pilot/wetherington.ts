@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'In Wetherington, built around a private golf club in West Chester Township from the early 1990s on, sewer laterals are young by local standards. Census figures put the median house at 1998, and roughly four in ten went up after 2000. Pipe of that era is generally PVC, which won’t rust, so the faults we chase here are a sag in the bedding or a fitting that was never seated properly. You view the scope video and okay a fixed written price before excavation.',
+    'In Wetherington, built around a private golf club in West Chester Township from the early 1990s on, sewer laterals are young by local standards. Census figures put the median house at 1998, and roughly four in ten went up after 2000. Pipe of that era is generally PVC, which won’t rust, so the faults we chase here are a sag in the bedding or a fitting that was never seated properly, and the camera shows which one it is. You view that scope video yourself and okay a fixed written price before any excavation starts.',
   emergencyParagraph:
     'Sewage spreading over a basement in Wetherington is a contamination problem first. Send toddlers and anyone with a weakened immune system upstairs and keep them there, then stop flushing and running appliances so nothing else heads down the pipe. On most sewer calls, one of our plumbers shows up that same day, Saturdays and Sundays included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Wetherington',
-        body: 'Even with a newer house in Wetherington, scoping the lateral before you buy is money well spent, since a sag never shows above ground. Book another look after a second backup close behind the first. Periodic cleanouts scour off grease, soap film and grit before they harden. A line that scopes clean also helps when it comes time to sell, so most work here is plain upkeep.',
+        body: 'Even with a newer house in Wetherington, scoping the lateral before you buy is money well spent, since a sag never shows above ground. After you move in, book another look if a second backup comes close behind the first. Between those, periodic cleanouts scour off grease, soap film and grit before they harden. Most work here is plain upkeep, and a line that scopes clean also helps when it comes time to sell.',
       },
     ],
     whyTitle: 'Why Owners of Newer Houses in Wetherington Choose Us for Sewer Repair',

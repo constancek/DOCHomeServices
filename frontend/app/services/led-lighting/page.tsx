@@ -47,10 +47,10 @@ const designOptions = [
 
 const faqs = [
   { q: 'What is LED lighting, and how does it work?', a: 'LED stands for light-emitting diode: current passes through a semiconductor and it emits light directly, rather than heating a filament until it glows. That is the whole reason for the efficiency: an incandescent bulb spent most of its energy as heat and gave you light as a side effect.' },
-  { q: 'How does LED lighting save energy?', a: 'They convert far more of the electricity into light instead of heat, which is where an incandescent bulb lost most of it. One thing to watch when switching over: an older dimmer built for incandescent loads often buzzes or makes LEDs flicker, because it was designed for a much heavier load. The fix is an LED-compatible dimmer, and it is a small job rather than a mystery fault.' },
-  { q: 'Where do you install LED lights?', a: 'LED lighting can be installed in kitchens, living rooms, hallways, basements, garages, and other indoor spaces. They are also commonly used for recessed lighting and under-cabinet lighting.' },
-  { q: 'How much do LED lights cost?', a: 'Fixtures themselves are inexpensive now; the cost is in the labour and any wiring involved. Worth saying plainly: swapping bulbs for LED equivalents is something you can do yourself in an afternoon and we would not charge you to watch. Where it becomes our job is recessed housings, under-cabinet runs, new circuits, or dimmers that need changing to work with LED.' },
-  { q: 'How can I customize LED lighting for my home?', a: 'The one that changes how a room feels is colour temperature. Around 2700K is the warm light people expect in living rooms and bedrooms; 3000K suits kitchens and bathrooms; 4000K and above reads cool and belongs in a garage or workshop rather than a lounge. For kitchens also look at colour rendering. A high-CRI lamp is the difference between food looking appetising and looking grey.' },
+  { q: 'How does LED lighting save energy?', a: 'LEDs convert far more of the electricity into light instead of heat, and heat is where an incandescent bulb lost most of it. The savings come with one catch when you switch over: an older dimmer built for incandescent loads often buzzes or makes LEDs flicker, because it was designed for a much heavier load than an LED draws. The fix is an LED-compatible dimmer, a small job rather than a mystery fault.' },
+  { q: 'Where do you install LED lights?', a: 'LED lighting can be installed in kitchens, living rooms, hallways, basements, garages and other indoor spaces, anywhere a room is due for better light. It is also commonly used for recessed lighting and under-cabinet lighting, where a slim LED fitting tucks into the ceiling or beneath the cabinets.' },
+  { q: 'How much do LED lights cost?', a: 'Fixtures themselves are inexpensive now, so the cost is in the labor and any wiring involved. Swapping bulbs for LED equivalents is something you can do yourself in an afternoon, and we would not charge you to watch. The price climbs, and the work becomes ours, once it moves into recessed housings, under-cabinet runs, new circuits, or dimmers that need changing to work with LED.' },
+  { q: 'How can I customize LED lighting for my home?', a: 'Start with color temperature, the setting that changes how a room feels most. Around 2700K is the warm light people expect in living rooms and bedrooms, 3000K suits kitchens and bathrooms, and 4000K and above reads cool, so it belongs in a garage or workshop rather than a lounge. In kitchens, also look at color rendering, since a high-CRI lamp is the difference between food looking appetizing and looking gray.' },
 ];
 
 const serviceSchema = {
@@ -108,20 +108,24 @@ export default function LedLightingPage() {
             Local LED Lighting Pros Who Know {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            LED lighting across {site.serviceArea} is often just a bulb swap, and that part you can
-            do yourself. It becomes our job with recessed housings, under-cabinet runs, new circuits
-            or old dimmers. A dimmer built for incandescent loads often buzzes or makes LEDs
-            flicker. The fix is an LED-compatible dimmer, which is a small job. Colour temperature
-            changes how a room feels: around 2700K for living rooms and bedrooms, 3000K for kitchens
-            and bathrooms. You approve the price for any wiring before we touch it.
+            LED lighting across {site.serviceArea} is often just a bulb swap, and that part you
+            can do yourself. The work becomes ours once the job needs recessed housings,
+            under-cabinet runs, new circuits or a change to old dimmers, and the dimmers catch
+            more people out than anything else. A dimmer built for incandescent loads often
+            buzzes or makes LEDs flicker, and the fix is an LED-compatible dimmer, which is a
+            small job. Once the light is steady, color temperature decides how the room feels:
+            around 2700K suits living rooms and bedrooms, and 3000K suits kitchens and
+            bathrooms. Whatever the wiring involves, you approve the price for it before we
+            touch it.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional LED Light Installation
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            LED lighting has become one of the most popular upgrades for modern homes. Compared to
-            traditional lighting, LEDs last longer, use less electricity, and provide steady brightness
+            LED lighting has become one of the most popular upgrades for modern homes, and the
+            reasons show up both on the electric bill and at the switch. Compared to traditional
+            lighting, LEDs last longer, use less electricity, and provide steady brightness
             throughout the home.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -158,7 +162,7 @@ export default function LedLightingPage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/led-signs.webp)' }}
             role="img"
             aria-label="Room with modern LED recessed lighting"
@@ -168,9 +172,9 @@ export default function LedLightingPage() {
               Signs You Need LED Lighting
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Many homeowners switch to LED lighting when older fixtures no longer meet their needs.
-              Traditional lighting often uses more energy and requires frequent bulb replacements. You
-              may benefit from LED lighting installation if you notice:
+              Many homeowners switch to LED lighting when older fixtures no longer meet their needs,
+              usually because traditional lighting uses more energy and keeps asking for new bulbs.
+              You may benefit from LED lighting installation if you notice:
             </p>
             <ul className="mt-4 grid gap-1.5">
               {signs.map((s) => (
@@ -216,7 +220,7 @@ export default function LedLightingPage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Electrician planning an LED lighting layout"
@@ -252,21 +256,23 @@ export default function LedLightingPage() {
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Energy-Efficient Lighting</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            LED lights use significantly less electricity than incandescent or fluorescent bulbs. Many
-            homeowners upgrade to LED lighting to improve energy efficiency while maintaining bright,
-            reliable lighting.
+            LED lights use significantly less electricity than incandescent or fluorescent
+            bulbs, which is why many homeowners upgrade: they gain energy efficiency while
+            keeping the bright, reliable lighting they already count on.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Because LEDs produce less heat, they waste less energy. This helps reduce overall power
-            consumption while still delivering strong illumination. LED lights also last much longer than
-            traditional bulbs, which means fewer replacements and less maintenance over time.
+            Because LEDs produce less heat, they waste less energy, which helps reduce overall
+            power consumption while still delivering strong illumination. They also last much
+            longer than traditional bulbs, so you replace them less often and spend less time on
+            maintenance over the years.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Custom Design Options</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            LED lighting provides flexible design options for modern homes. These lights are available in
-            different brightness levels, fixture styles, and color temperatures. Common LED lighting
-            solutions include:
+            LED lighting gives you flexible design options in a modern home, because the same
+            technology comes in different brightness levels, fixture styles and color
+            temperatures, so one room can be bright for work while the next stays warm and soft.
+            Common LED lighting solutions include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {designOptions.map((o) => (
@@ -283,9 +289,10 @@ export default function LedLightingPage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for LED Light Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Switching to LED is often a bulb swap you can do yourself. It becomes our job when
-            you need recessed housings, under-cabinet runs, new circuits or LED-compatible
-            dimmers, and our licensed electricians install those to code.
+            Switching to LED is often a bulb swap you can do yourself, so what we bring is the
+            wiring side of the upgrade. It becomes our job when you need recessed housings,
+            under-cabinet runs, new circuits or LED-compatible dimmers, and our licensed
+            electricians install each of those to code.
           </p>
 
         </div>
@@ -319,8 +326,9 @@ export default function LedLightingPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your LED Light Installation Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Ready to upgrade to LED? {site.name} installs energy-efficient LED lighting across{' '}
-              {site.serviceArea}. Call now or request an estimate.
+              If you’re ready to switch to LED, {site.name} installs energy-efficient LED
+              lighting across {site.serviceArea}, and you can call now or request an estimate to
+              get started.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

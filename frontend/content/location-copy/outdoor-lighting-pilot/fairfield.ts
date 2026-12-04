@@ -31,7 +31,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Fairfield',
-        body: 'Anything screwed to the siding, such as the pair of garage coach lights, the porch lantern or a motion flood at the back corner, is a line-voltage fixture fed from the house. Everything staked in the lawn rides on a 12-volt transformer, so walk lights, uplights for the maple out front and soft accent lights washing the brick. Because rain ruins an indoor-rated fitting within a season or so, we only hang lights labeled for wet locations. LED keeps the load light. Before booking anything for a dead light, try a new bulb, look at the timer or photocell, and press reset on the GFCI in the garage.',
+        body: 'Anything screwed to the siding, such as the pair of garage coach lights, the porch lantern or a motion flood at the back corner, is a line-voltage fixture fed from the house. Everything staked in the lawn rides on a 12-volt transformer, such as walk lights, uplights for the maple out front and soft accent lights washing the brick, and using LED throughout keeps the load on it light. Because rain ruins an indoor-rated fitting within a season or so, we only hang lights labeled for wet locations. Before booking anything for a dead light, try a new bulb, look at the timer or photocell, and press reset on the GFCI in the garage.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Fairfield',
@@ -39,7 +39,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Fairfield',
-        body: 'Butler County winters bring January lows near 23°F, so buried runs get direct-burial cable, sealed splices and GFCI protection. Where the load calls for a dedicated circuit, it goes on the quote, and the transformer is sized so the last path light by the patio burns as bright as the first. The city’s Building & Zoning Division issues electrical permits and requires registered contractors, and we pull the permit where one is needed.',
+        body: 'Butler County winters bring January lows near 23°F, and buried wiring in Fairfield has to ride out that cold, so the runs get direct-burial cable, sealed splices and GFCI protection. Where the load calls for a dedicated circuit, it goes on the quote, and the transformer is sized so the last path light by the patio burns as bright as the first. Permits get the same care, since the city’s Building & Zoning Division issues electrical permits and requires registered contractors, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Outdoor Lighting',

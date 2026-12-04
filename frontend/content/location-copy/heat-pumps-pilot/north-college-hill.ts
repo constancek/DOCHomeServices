@@ -4,7 +4,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
     'Heat pump work in North College Hill is mostly on 1940s and 1950s houses, where the heat pump came along years after the house did. Census figures show 72.1% of homes heat with gas and 22.8% with electricity, so a typical call is a dual fuel setup with an older furnace underneath. The ducts in these houses were sized for that furnace, and a heat pump pushing milder air through them can leave back bedrooms short. We pin down the cause and give you the price before starting.',
   emergencyParagraph:
-    'About 100 nights a year fall to freezing or below at CVG, by NOAA normals. A North College Hill home that loses heat on one of them gets cold fast for infants, elderly parents and anyone recovering from illness. We repair heat pumps, the furnaces backing them up and the wiring in between, same day on most calls, weekends too.',
+    'About 100 nights a year fall to freezing or below at CVG, by NOAA normals, and a North College Hill home that loses heat on one of them gets cold fast for infants, elderly parents and anyone recovering from illness. We repair heat pumps, the furnaces backing them up and the wiring in between, same day on most calls, weekends too.',
   commonIntro:
     'North College Hill is mostly mid-century single-family houses on gas, with a fair number of rentals and some apartment buildings. Heat pump calls here usually look like this:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northCollegeHill: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in North College Hill and the heat pump quit. What should I do?',
-      a: 'Tell your landlord in writing, with what stopped working and when. Ohio law requires landlords to keep the heating equipment they supply in good and safe working order. Your landlord or property manager can then book us, and we send them the diagnosis and the price. We fix heat pumps, not leases.',
+      a: 'Tell your landlord in writing, with what stopped working and when. Ohio law requires landlords to keep the heating equipment they supply in good and safe working order, so the repair is theirs to arrange. Your landlord or property manager can then book us, and we send them the diagnosis and the price, since we fix heat pumps, not leases.',
     },
     {
       q: 'My 1950s North College Hill house has a heat pump, but the back bedrooms stay cold. Can you fix that?',
@@ -33,11 +33,11 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Start with the thermostat: heat mode, and a set point above the room temperature. Then the filter, which matters more on a heat pump than most people expect. Check both breakers, the outdoor one and the indoor one. Keep snow and leaves off the outdoor unit. A burst of steam, thin frost and a fan that stops briefly are the defrost cycle doing its job. If the heat returns, you don’t need a technician. We do need to see it when ice covers the coil and won’t clear, emergency heat stays lit, the system is stuck cooling or the outdoor fan won’t turn.',
+        body: 'Start with the thermostat, which should be in heat mode with a set point above the room temperature. Then check the filter, which matters more on a heat pump than most people expect, and both breakers, the outdoor one and the indoor one. Keep snow and leaves off the outdoor unit. A burst of steam, thin frost and a fan that stops briefly are the defrost cycle doing its job, not a fault. If the heat returns, you don’t need a technician. We do need to see it when ice covers the coil and won’t clear, emergency heat stays lit, the system is stuck cooling or the outdoor fan won’t turn.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in North College Hill?',
-        body: 'Judge the heat pump on its own label and condition; a North College Hill house built in the 1950s may have a much younger unit outside. Capacitors, contactors, fan motors and defrost boards all get replaced on a unit that’s otherwise in fair shape. Once the compressor has failed, or refrigerant leaks out again after a fix, we write up a replacement price next to the repair price. One thing to watch in dual fuel houses: a heat pump that has quietly given up hands everything to the gas furnace, so rooms stay warm and the gas bill climbs. We pull the permit on any replacement, and financing is available.',
+        body: 'Judge the heat pump on its own label and condition, since a house in North College Hill built in the 1950s may have a much younger unit outside. Capacitors, contactors, fan motors and defrost boards all get replaced on a unit that’s otherwise in fair shape. Once the compressor has failed, or refrigerant leaks out again after a fix, we write up a replacement price next to the repair price. Dual fuel houses need one extra watch: a heat pump that has quietly given up hands everything to the gas furnace, so rooms stay warm and the gas bill climbs. We pull the permit on any replacement, and financing is available.',
       },
     ],
     whyTitle: 'Why North College Hill Homeowners and Landlords Call Us',

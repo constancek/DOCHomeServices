@@ -29,11 +29,11 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in North Fairmount',
-        body: 'Plenty of old masts on the hill can be saved. If the pipe stands upright and solid, a tightened or new strap, a resealed weatherhead or rebuilt flashing usually does it. A pipe that’s bent, rusted through or flattened in a storm is another story, and it gets replaced. Cable with cracked or chalky insulation is never reused, and on prewar houses in North Fairmount, we often find it in that state. Each replacement is drawn up after we open the panel and meter socket, so it fits the house rather than a catalog. Old wiring indoors may lead us to suggest home rewiring.',
+        body: 'Plenty of old masts on the hill can be saved. If the pipe stands upright and solid, a tightened or new strap, a resealed weatherhead or rebuilt flashing usually does it. A pipe that’s bent, rusted through or flattened in a storm is another story, and it gets replaced. Cable with cracked or chalky insulation is never reused, and on prewar houses in North Fairmount, we often find it in that state. Each replacement is drawn up after we open the panel and meter socket, so it fits the house rather than a catalog, and if that look turns up tired wiring indoors as well, we may suggest home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in North Fairmount',
-        body: 'Storms drive more of our mast work on the hill than anything else. A branch that falls on the line climbing to the house puts its whole pull on the mast, since the pole won’t budge. Wind leans a mast the same way, one blow at a time. Watch for a bend that cracks the roof seal or loosens the bracket on the wall, because then rain gets in and the utility won’t restore power until the service is repaired. Storm damage on the homeowner’s side is something to discuss with your insurer. Once a storm moves through, look up from the street at the weatherhead.',
+        body: 'Storms drive more of our mast work on the hill than anything else. A branch that falls on the line climbing to the house puts its whole pull on the mast, since the pole won’t budge, and wind leans a mast the same way, one blow at a time. Watch for a bend that cracks the roof seal or loosens the bracket on the wall, because then rain gets in and the utility won’t restore power until the service is repaired. Storm damage on the homeowner’s side is something to discuss with your insurer. Once a storm moves through, look up from the street at the weatherhead so any of this gets caught early.',
       },
       {
         title: 'The Utility’s Side and Yours in North Fairmount',
@@ -54,7 +54,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'Can a storm really bend an old mast in North Fairmount?',
-        a: 'It can, and storms are behind most of our calls here. A limb across the line drags the pipe sideways, which may crack the flashing at the roof and let rain run inside the cable to the meter base. Wind does it slowly. Storm damage on your side is a matter for insurance.',
+        a: 'It can, and storms are behind most of our calls here. A limb across the line drags the pipe sideways, which may crack the flashing at the roof and let rain run inside the cable to the meter base. Wind does the same damage slowly, working the mast loose a little at a time. Storm damage on your side is a matter for insurance.',
       },
     ],
   },

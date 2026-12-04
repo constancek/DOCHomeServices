@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck, once called West Union, is a Colerain Township community where the houses span every decade since the war, so its emergencies vary. Census figures put the median build year at 1970, show about a third of households renting and nearly a quarter of homes in buildings of five or more units, with a few hundred mobile homes besides. Expect older galvanized lines splitting, apartment stacks backing up and water heaters quitting. Tenants should alert management; owners call us direct. We stop the water, then you approve one price.',
+    'Groesbeck, once called West Union, is a Colerain Township community where the houses span every decade since the war, so its emergencies vary. Census figures put the median build year at 1970, show about a third of households renting and nearly a quarter of homes in buildings of five or more units, with a few hundred mobile homes besides. With that spread, expect older galvanized lines splitting, apartment stacks backing up and water heaters quitting. Tenants should alert management first, while owners call us direct. Either way, we stop the water before anything else, then you approve one price.',
   emergencyParagraph:
-    'A burst line over a finished room, or sewage oozing into a tub where children bathe, compounds the damage each hour. Cold snaps bring about 100 freezing nights to the Cincinnati area each year, and pipe in a mobile home underbelly or a 1950s outside wall gives first. In Groesbeck, most callers get a plumber that day, weekends included.',
+    'A burst line over a finished room, or sewage oozing into a tub where children bathe, compounds the damage each hour. Cold snaps make bursts more likely, with about 100 freezing nights in the Cincinnati area each year, and pipe in a mobile home underbelly or a 1950s outside wall gives first. In Groesbeck, most callers get a plumber that day, weekends included.',
   commonIntro:
     'Postwar houses, newer subdivisions, apartment complexes and mobile homes all share Groesbeck. These four emergencies come up most:',
   localFaqs: [

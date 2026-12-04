@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'In Blue Ash, emergencies usually start with equipment giving out rather than ancient pipe, such as a tank heater rusting through, a washer hose bursting or a toilet valve stuck open. Census numbers put the typical house at 1981, and the 1980s built more of the city than any other decade, so whole streets of original heaters and fittings are aging together. About a quarter of homes are in large apartment complexes. Whatever failed, we halt the water and price the fix before touching it.',
   emergencyParagraph:
-    'A heater tank splitting beside a finished family room, or a supply hose spraying onto hardwood upstairs, does more harm every hour. NOAA counts about 100 freezing nights a year for Cincinnati, and pipe along an exterior wall can crack on any of them. Most of Blue Ash gets a plumber that same day, weekends included.',
+    'A heater tank splitting beside a finished family room, or a supply hose spraying onto hardwood upstairs, does more harm every hour. Winter adds risk of its own. NOAA counts about 100 freezing nights a year for Cincinnati, and on any of them, pipe along an exterior wall can crack. Most of Blue Ash gets a plumber that same day, weekends included.',
   commonIntro:
     'Built mostly in the 1970s and 1980s, homes in Blue Ash tend to call us for these four reasons.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Blue Ash',
-        body: 'Of everything that brings us out in Blue Ash, water heaters lead, since a large share of the city was framed and plumbed during one busy decade. A tank leaking at the seams or a house with no hot water before work gets a repair, a replacement or a same-day installation, tank or tankless. A blocked main shows up as a toilet, tub and laundry drain backing up together, and in the apartment complexes one stoppage can send waste into a lower unit. Pressure that vanishes throughout the house is another call. We make things safe and usable first, then finish the permanent work.',
+        body: 'Of everything that brings us out in Blue Ash, water heaters lead, since a large share of the city was framed and plumbed during one busy decade. A tank leaking at the seams or a house with no hot water before work gets a repair, a replacement or a same-day installation, tank or tankless. A blocked main is a different kind of call, and it shows up as a toilet, tub and laundry drain backing up together; in the apartment complexes one stoppage can send waste into a lower unit. Pressure that vanishes throughout the house brings us out as well. Whatever the problem, we make things safe and usable first, then finish the permanent work.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Blue Ash',
-        body: 'Know where the main shutoff is, usually beside the water meter or where the line enters the house, and close it fully. If the heater is the culprit, close the cold inlet above it too and cut its gas or flip its breaker. Keep everyone off the wet floor near outlets. If you smell gas, leave the house and call the gas utility or 911 once outside. We stay on the line and walk you through each step.',
+        body: 'Know where the main shutoff is, usually beside the water meter or where the line enters the house, and close it fully. If the heater is the culprit, close the cold inlet above it too and cut its gas or flip its breaker. While water is on the floor, keep everyone off it near outlets. A gas smell changes the order: leave the house and call the gas utility or 911 once outside. Through all of it, we stay on the line and walk you through each step.',
       },
     ],
     whyTitle: 'Why Homeowners and Tenants in Blue Ash Call Us for Emergency Plumbing',

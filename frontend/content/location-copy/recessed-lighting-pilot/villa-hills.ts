@@ -31,11 +31,11 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Villa Hills',
-        body: 'If batts or blown fill cover the attic floor over the bedrooms, each can we hang there wears an IC rating. Drywall between an attached garage and the room above it is a fire barrier; we route around it or cover each opening with a rated enclosure. Adding a string of lights often calls for a dedicated circuit, and we at least add up what the old one carries. Existing cable stays protected. A kitchen gutted to the studs is the easy version, while a painted, finished ceiling needs patient fishing. We pull the permit when one is required in Kenton County.',
+        body: 'If batts or blown fill cover the attic floor over the bedrooms, each can we hang there wears an IC rating. Drywall between an attached garage and the room above it is a fire barrier, so we route around it or cover each opening with a rated enclosure. Adding a string of lights often calls for a dedicated circuit, and at the least we add up what the old one carries, keeping existing cable protected along the way. How much work that takes depends on the ceiling: a kitchen gutted to the studs is the easy version, while a painted, finished ceiling needs patient fishing. We pull the permit when one is required in Kenton County.',
       },
       {
         title: 'LED Recessed Lighting by Room in Villa Hills',
-        body: 'In an original kitchen in Villa Hills, a row of LED cans along the counters puts light on the knife instead of behind it. A foyer or upstairs hall gets an even wash with nothing dangling. Downstairs, small adjustable trims can graze a stone fireplace or the shelves behind a wet bar. LEDs barely warm the ceiling, go years between swaps and draw a fraction of what the old floods did.',
+        body: 'In an original kitchen in Villa Hills, a row of LED cans along the counters puts light on the knife instead of behind it. Elsewhere the same fixtures do quieter work: a foyer or upstairs hall gets an even wash with nothing dangling, and downstairs, small adjustable trims can graze a stone fireplace or the shelves behind a wet bar. LEDs also barely warm the ceiling, go years between swaps and draw a fraction of what the old floods did.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Recessed Lighting',

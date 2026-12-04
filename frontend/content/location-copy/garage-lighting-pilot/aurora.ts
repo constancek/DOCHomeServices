@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, most garage lighting work is about the corners and the back wall, where storage and tools sit in the dark under one old fixture. Platted in 1819, the city has a Census median home of 1952. On lots that old, a detached garage at the back or along an alley is common, often running off a single aged line from the house. About a third of homes are rented. We ask how you use the garage, check its feed and quote first.',
+    'In Aurora, most garage lighting work is about the corners and the back wall, where storage and tools sit in the dark under one old fixture. The city was platted in 1819 and its Census median home dates to 1952, and on lots that old a detached garage at the back or along an alley is common, often running off a single aged line from the house. About a third of homes are rented. We ask how you use the garage, check its feed and quote first.',
   commonIntro:
     'Around Aurora, garage lighting calls tend to begin with one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Aurora',
-        body: 'Most of what we mount in garages in Aurora is LED, either shop fixtures or plain utility lights. Next to a humming fluorescent tube, LED squeezes out more brightness per unit of electricity, hardly warms and outlives it easily, so the stepladder stays on its hook. A garage without heat sits at outdoor temperature, and NOAA puts the January normal low at CVG near 23°F, so every fixture we use is rated to start in that cold. A color close to 4000K reads clean. Garage dust settles everywhere, so sealed lenses earn their place. The job runs from your uses to wiring, placement, mounting and a code test.',
+        body: 'Most of what we mount in garages in Aurora is LED, either shop fixtures or plain utility lights. Next to a humming fluorescent tube, LED squeezes out more brightness per unit of electricity, hardly warms and outlives it easily, so the stepladder stays on its hook. A garage without heat sits at outdoor temperature, and NOAA puts the January normal low at CVG near 23°F, so every fixture we use is rated to start in that cold. For the light itself, a color close to 4000K reads clean, and because garage dust settles everywhere, sealed lenses earn their place. The job runs in order from how you use the space to wiring, placement, mounting and a code test.',
       },
       {
         title: 'Garage Lighting Layouts in Aurora',
@@ -52,7 +52,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'Which lights work in an unheated garage in Aurora?',
-        a: 'Cold-rated LED shop fixtures, so they come on during a freezing morning. Neutral white works for parking and for project work. Wipe the dust from the lenses every so often, and when an integrated LED fixture finally wears out, the whole unit gets replaced.',
+        a: 'Cold-rated LED shop fixtures are the ones to use, because they come on during a freezing morning. Neutral white works for parking and for project work alike. After that, the only routine job is wiping the dust from the lenses every so often, and when an integrated LED fixture finally wears out, the whole unit gets replaced.',
       },
     ],
   },

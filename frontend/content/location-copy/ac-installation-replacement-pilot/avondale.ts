@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Census figures show 76.1% of homes in Avondale are rented, many in big apartment buildings along Reading Road, so replacing cooling there is the owner’s or manager’s decision. The neighborhood’s older single- and two-family houses, many from before 1940, predate central air, so it was retrofitted through cramped ducts or skipped entirely, which leaves new ductwork or ductless heads as the options. Newer infill buildings usually take a straight swap. Where a repair is the honest answer, we quote it.',
   emergencyParagraph:
-    'Near the zoo, top-floor flats turn into ovens soon after cooling quits, hardest on grandparents, newborns and anyone with asthma. The National Weather Service logs about 21 days a year at 90F or more. Leave it off if it smells of hot wiring or keeps tripping. We usually change it out that day if we carry the model, Sundays too.',
+    'Near the zoo, top-floor flats turn into ovens soon after cooling quits, which is hardest on grandparents, newborns and anyone with asthma, and the National Weather Service logs about 21 days a year at 90F or more. If the unit smells of hot wiring or keeps tripping, leave it off rather than forcing it. We usually change it out that day if we carry the model, Sundays too.',
   commonIntro:
     'In Avondale, old houses, two-family homes and apartment buildings sit side by side, and these signs usually lead to a replacement:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Avondale',
-        body: 'Sizing comes from the building itself. We work out each home’s heat gain in a Cincinnati summer instead of copying the old label, because oversized equipment short-cycles and leaves apartments muggy. In older houses we test whether the ducts can move enough air, and if they can’t, we price new runs or ductless heads. Electric heat is common here, so a heat pump that handles both seasons is often the right replacement. The new condenser gets matched to its indoor coil and placed level with breathing room. We take the old unit away and recover its refrigerant.',
+        body: 'Sizing comes from the building itself. We work out each home’s heat gain in a Cincinnati summer instead of copying the old label, because oversized equipment short-cycles and leaves apartments muggy. The right size only helps if the air can reach the rooms, so in older houses we test whether the ducts can move enough of it, and if they can’t, we price new runs or ductless heads. Electric heat is common here, which often makes a heat pump that handles both seasons the right replacement. Whatever goes in, the new condenser gets matched to its indoor coil and placed level with breathing room, and we take the old unit away and recover its refrigerant.',
       },
       {
         title: 'Financing a New AC in Avondale',
-        body: 'Financing is available on new cooling in Avondale, with an instant credit decision once approved and no penalty for early payoff. The flat-rate price is approved first, so tenants aren’t sweating while the paperwork catches up. Landlords and property managers replacing systems across several units or buildings can finance the whole project at once and schedule it around their tenants.',
+        body: 'Financing is available on new cooling in Avondale, with an instant credit decision once approved and no penalty for early payoff. Because the flat-rate price is approved first, the install can go ahead and tenants aren’t sweating while the paperwork catches up. Landlords and property managers replacing systems across several units or buildings can finance the whole project at once and schedule it around their tenants.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for AC Installation',
@@ -50,7 +50,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'Should the owner repair or replace the AC in an apartment in Avondale?',
-        a: 'A newer unit with one bad part is a repair. A failed compressor, a leaking coil or repeated breakdowns mean it’s time to price a replacement. We put both on one quote, which helps owners plan across a building instead of reacting to each failure.',
+        a: 'A newer unit with one bad part is usually a repair. When the compressor has failed, the coil is leaking or the unit keeps breaking down, it’s time to price a replacement alongside the fix. We put both on one quote, which helps owners plan across a building instead of reacting to each failure as it comes.',
       },
       {
         q: 'Can you replace an AC in Avondale on the same day?',

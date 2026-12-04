@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'Bathroom updates in Cherry Grove tend to start at the vanity, where a long bar of exposed bulbs has hung since the house was new, and dining room refreshes start with the original chandelier. Along the streets off Beechmont Avenue, Census figures show nearly four in five homes date from 1960 to 1979, almost all detached and owner-occupied. Boxes from those years usually carry a ground, though many were never meant for real weight. We open the box first and quote before a single wire is undone.',
+    'Along the streets off Beechmont Avenue in Cherry Grove, Census figures show nearly four in five homes date from 1960 to 1979, almost all detached and owner-occupied. Bathroom updates here tend to start at the vanity, where a long bar of exposed bulbs has hung since the house was new, and dining room refreshes start with the original chandelier. Boxes from those years usually carry a ground, though many were never meant for real weight, so we open the box first and quote before a single wire is undone.',
   commonIntro:
     'Houses from the 1960s and 1970s in Cherry Grove usually call for one of these fixture jobs.',
   localFaqs: [
     {
       q: 'Can you replace the strip light over my bathroom vanity in Cherry Grove?',
-      a: 'Yes. Those Hollywood-style bulb bars generally sit on a box centered above the mirror, so a modern vanity light can often use the same spot. Prefer two sconces flanking the mirror instead, and we relocate or add boxes and cable to suit. In both cases the price is agreed first.',
+      a: 'Yes. Those Hollywood-style bulb bars generally sit on a box centered above the mirror, so a modern vanity light can often use the same spot. If you’d rather have two sconces flanking the mirror, we relocate or add boxes and cable to suit. In both cases the price is agreed first.',
     },
     {
       q: 'Will my 1970s dining room box in Cherry Grove hold a heavier chandelier?',
@@ -31,11 +31,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Cherry Grove',
-        body: 'Safety comes from what’s above the canopy, not the fixture’s finish. Heavier pendants and chandeliers have to hang from a box rated for what they weigh, and any light with a fan built in needs a fan-rated box, something stock boxes from the early 1970s rarely were. Ceiling cable from that period normally brings a ground along, yet we test it every time. Lighting a corner that has never had a fixture involves fresh cable, a switch placed where the room wants it and a permit in most places here. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Anderson Township, and we file them.',
+        body: 'Safety comes from what’s above the canopy, not the fixture’s finish. Heavier pendants and chandeliers have to hang from a box rated for what they weigh, and any light with a fan built in needs a fan-rated box, something stock boxes from the early 1970s rarely were. Ceiling cable from that period normally brings a ground along, yet we test it every time rather than assume. A corner that has never had a fixture is a bigger job, since lighting it involves fresh cable, a switch placed where the room wants it and a permit in most places here. In Anderson Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file them for you.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Cherry Grove',
-        body: 'Swapping to LED fixtures brings brighter, steadier light on less power, cooler canopies and rare trips up the ladder, which trims the lighting share of the bill. Inside houses in Cherry Grove, kitchens like overhead light paired with task light at the counters, dining rooms a fixture hung over the table, family rooms ceiling light layered with lamps, and bathrooms light right at the mirror.',
+        body: 'Swapping to LED fixtures brings brighter, steadier light on less power, cooler canopies and rare trips up the ladder, which trims the lighting share of the bill. Each room in a house in Cherry Grove then gets the kind of light it needs: kitchens like overhead light paired with task light at the counters, dining rooms a fixture hung over the table, family rooms ceiling light layered with lamps, and bathrooms light right at the mirror.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Light Fixtures',

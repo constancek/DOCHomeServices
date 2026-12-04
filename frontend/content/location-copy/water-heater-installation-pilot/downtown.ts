@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const downtown: LocationServiceCopy = {
   localParagraph:
-    'Downtown, a new water heater is usually booked by a building manager or a condo owner rather than a tenant. Census figures show 87.3% of homes here are rented and 71.6% are in buildings of 50 or more units, where most apartments have their own closet heater and the building controls access, elevators and water shutoffs. Prewar buildings and towers finished since 2010 make for very different installs. When a single element or thermostat is the fault, we tell you before pricing a tank.',
+    'Downtown, a new water heater is usually booked by a building manager or a condo owner rather than a tenant. Census figures show 87.3% of homes here are rented and 71.6% are in buildings of 50 or more units, where most apartments have their own closet heater and the building controls access, elevators and water shutoffs, so the install gets planned around those rules. Prewar buildings and towers finished since 2010 make for very different installs, and in either one the tank may not need replacing at all: when a single element or thermostat is the fault, we tell you before pricing a tank.',
   emergencyParagraph:
-    'High-rise leaks spread fast. Close the tank’s cold supply valve, switch off the breaker or gas valve, and alert the manager. Gas smell: leave, touch nothing electrical, relight nothing, and call the gas company once outside. Carbon monoxide alarm: everyone out. Babies, elderly residents and anyone ill need hot water restored first. Same-day replacement on most calls, weekends included.',
+    'High-rise leaks spread fast, so close the tank’s cold supply valve, switch off the breaker or gas valve, and alert the manager. If you smell gas, leave, touch nothing electrical, relight nothing, and call the gas company once you’re outside. If the carbon monoxide alarm sounds, get everyone out. Babies, elderly residents and anyone ill need hot water restored first, and most calls get a same-day replacement, weekends included.',
   commonIntro:
     'In Downtown Cincinnati, most heaters sit in closets inside apartments and condos. These signs mean one is due for replacement:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Downtown Cincinnati',
-        body: 'Start with occupants and bathrooms, then fit the answer into the closet, because space is the real limit in most units here. Keep the fuel the unit already uses; piping new gas through a tower is rarely worth the trouble. We check the electrical circuit, or the vent and gas supply, before quoting. The City of Cincinnati Department of Buildings & Inspections issues the permit, and we file for it. The old tank goes out with us, by service elevator where one exists. Tankless suits some condos, and we’ll tell you if yours qualifies.',
+        body: 'Start with occupants and bathrooms, then fit the answer into the closet, because space is the real limit in most units here. Keep the fuel the unit already uses, since piping new gas through a tower is rarely worth the trouble, though tankless suits some condos and we’ll tell you whether yours qualifies. Before quoting, we check the electrical circuit, or the vent and gas supply. The City of Cincinnati Department of Buildings & Inspections issues the permit and we file for it, and on install day the old tank goes out with us, by service elevator where one exists.',
       },
       {
         title: 'Financing a New Water Heater in Downtown Cincinnati',

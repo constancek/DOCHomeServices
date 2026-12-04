@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'In Moscow, the great majority of houses date from before 1940, Census figures show. Wiring from that era assumed very few plugs per room, so cords now snake to heaters and TVs, and some rooms still have two-slot outlets that won’t accept a grounded plug. Electric heat is common here, and winter space heaters push those circuits hard. Before quoting, we test the receptacle, its feed and the panel, say so if a flipped breaker was the whole story, and set the price.',
   emergencyParagraph:
-    'In a prewar house, don’t gamble on a receptacle or switch that’s hot, singed or sparking, a plate that shocks you, or a breaker that drops again after a reset. Reach for the panel only with dry hands and feet, and kill that circuit. Smoke means leaving and calling 911. We’re out the same day on most calls, weekends too.',
+    'A prewar house is no place to gamble on a receptacle or switch that’s hot, singed or sparking, a plate that shocks you, or a breaker that drops again right after a reset. Kill that circuit at the panel, and only with dry hands and dry feet. Smoke means you leave and call 911. Short of that, we’re out the same day on most calls, weekends too.',
   commonIntro: 'In Moscow, prewar houses bring us these four calls more than any others.',
   localFaqs: [
     {
@@ -36,7 +36,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Moscow',
-        body: 'Prewar wiring sets the limits in Moscow, so the panel and the old cable are tested before even one receptacle is added. When capacity runs short or the cable is too tired for more load, we price Electrical Panel Replacement or Home Rewiring next to the outlet job, and you choose. Code covers the lot. Clermont County Building Inspection issues permits in the village, and whenever one is needed, we pull it and book the inspection.',
+        body: 'Prewar wiring sets the limits in Moscow, so before even one receptacle goes in, we test the panel and the old cable. If capacity runs short or the cable is too tired to carry more load, Electrical Panel Replacement or Home Rewiring gets priced alongside the outlet job, and the choice is yours. Everything is done to code. In the village, permits come from Clermont County Building Inspection, and whenever one is needed, we pull it and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Switches and Outlets',

@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'More than eight in ten homes in CUF are rented, by Census figures, so this page is for landlords and owners; tenants should tell management right away. Over four in ten predate 1940, and in the old core of Clifton Heights and Fairview those laterals are clay or cast iron that roots get into. A double or four-unit building shares one pipe out, so one clog floods the lowest flat. The owner signs a flat price after the camera, before we touch the pipe.',
   emergencyParagraph:
-    'Raw sewage is a health hazard, so keep children and pets away. Get the units above to stop draining until the line is open. If water still climbs and the shutoff is safely reachable, turn it off. MSD expects a backup report within 48 hours; make that call early. A plumber usually gets to CUF that day, weekends too.',
+    'Raw sewage is a health hazard, so keep children and pets away, and get the units above to stop draining until the line is open, since everything they send down adds to the backup. If water still climbs and the shutoff is safely reachable, turn it off. MSD expects a backup report within 48 hours, so make that call early. A plumber usually gets to CUF that day, weekends too.',
   commonIntro:
     'Between the pre-war doubles near Fairview and the 1970s apartment blocks, a failing sewer shows up in these ways in CUF.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in CUF',
-        body: 'A cable slices one path through roots in a pre-war joint and leaves the root crown sitting there, so the line chokes again on the old timetable. Landlords in CUF who keep paying to snake one building’s lateral are buying the same visit over and over, because nobody found the cause. Every repeat lands on the tenants in the lowest flat. A camera run shows what is in there and what ends it.',
+        body: 'A cable slices one path through roots in a pre-war joint and leaves the root crown sitting there, so the line chokes again on the old timetable. Landlords in CUF who keep paying to snake one building’s lateral are buying the same visit over and over, because nobody found the cause, and every repeat lands on the tenants in the lowest flat. A camera run breaks that cycle by showing what is in there and what ends it.',
       },
     ],
     whyTitle: 'Why Landlords and Building Owners in CUF Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Licensed plumbers hand the owner camera footage, not a hunch. They point out whether the fault sits on the owner’s side of the property line, split pipe to replace from pipe to clear, and settle the price first.',
+      'Licensed plumbers hand the owner camera footage, not a hunch. With the recording in front of everyone, they point out whether the fault sits on the owner’s side of the property line, separate pipe that must be replaced from pipe that only needs clearing, and settle the price first.',
     sharedFaqs: [
       {
         q: 'What should happen in the first few minutes of a sewer backup in CUF?',
@@ -50,7 +50,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'How is a sewer backup repair priced for a building in CUF?',
-        a: 'It hangs on the cause and on whether the line needs opening or a section replaced. Cutting roots out of the lateral under an old double is a smaller job than replacing a collapsed run beneath the yard. No figure is given by phone. The owner approves a written flat rate after the camera, and qualifying homeowners can finance.',
+        a: 'It hangs on the cause and on whether the line needs opening or a section replaced, since cutting roots out of the lateral under an old double is a smaller job than replacing a collapsed run beneath the yard. For that reason no figure is given by phone. The owner approves a written flat rate after the camera, and qualifying homeowners can finance.',
       },
       {
         q: 'Will the yard or basement floor in CUF have to be opened?',

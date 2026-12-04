@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Every house in Wetherington went up from the early 1990s on, with 41.1% built since 2000 by Census count, and gas service is the norm here. For a tankless conversion that’s about as good as it gets: a gas pipe already near the old tank, a garage or basement wall with space, and a short run to outdoors for the vent. Condo closets take more thought. Most original tanks from the 90s are at the age where owners start asking. We quote a firm figure before starting.',
+    'Every house in Wetherington went up from the early 1990s on, with 41.1% built since 2000 by Census count, and gas service is the norm here. For a tankless conversion that’s about as good as it gets: a gas pipe already near the old tank, a garage or basement wall with space, and a short run to outdoors for the vent. Condo closets take more thought. Timing plays in too, since most original tanks from the 90s are at the age where owners start asking. We quote a firm figure before starting.',
   emergencyParagraph:
-    'Water escaping the unit: shut the cold valve below it, then the gas. Smell gas: get clear of the house, touching no switches and relighting nothing, then phone the gas company. A carbon monoxide alarm sends everyone outside first. Small children, older parents and anyone recovering from illness need hot water back; same day on most calls, weekends included.',
+    'If water is escaping the unit, shut the cold valve below it, then the gas. If you smell gas, get clear of the house without touching switches or relighting anything, then phone the gas company, and if a carbon monoxide alarm sounds, everyone goes outside first. Small children, older parents and anyone recovering from illness need hot water back, so we come the same day on most calls, weekends included.',
   commonIntro:
     'Homeowners in Wetherington usually call us about tankless for one of these reasons:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Wetherington',
-        body: 'With a tankless model, the burner only runs while hot water is being drawn, sized to the number of taps your family opens at the same time, so the guest bath and the laundry can run together. It mounts flat on the wall, which frees garage floor. In Wetherington the gas line and vent are rarely the obstacle; demand is. If you’re empty nesters with a tank that still works, keep it and replace it when it fails, and we’ll tell you that. Financing is available, with an instant credit decision on approval and no charge for paying it off early. We pull the permit where one is needed.',
+        body: 'With a tankless model, the burner only runs while hot water is being drawn, and it is sized to the number of taps your family opens at the same time, so the guest bath and the laundry can run together. It mounts flat on the wall, which frees garage floor. In Wetherington the gas line and vent are rarely the obstacle; demand is what decides it. If you’re empty nesters with a tank that still works, keep it and replace it when it fails, and we’ll tell you that. When tankless does fit, financing is available, with an instant credit decision on approval and no charge for paying it off early, and we pull the permit where one is needed.',
       },
       {
         title: 'Tankless Water Heater Repair in Wetherington, and When You Don’t Need It',
-        body: 'Try a few things first. Make sure the gas valve is on. Gas tankless units also need electricity for the fan and igniter, so look at the outlet, any GFCI and the breaker. A clogged inlet filter cuts flow; rinse it. Very low flow at a single tap can fail to start the burner, and a quick cold slug when another shower just ended is normal. Bring us in for recurring error codes, lukewarm or fluctuating water, a unit that stops mid-shower, ignition or flame sensing faults, scale, or leaks at the valves. Repair or replace depends on the unit, and you see both prices.',
+        body: 'Try a few things first. Make sure the gas valve is on, and since gas tankless units also need electricity for the fan and igniter, look at the outlet, any GFCI and the breaker. A clogged inlet filter cuts flow, so rinse it. Very low flow at a single tap can fail to start the burner, and a quick cold slug when another shower just ended is normal. Bring us in for recurring error codes, lukewarm or fluctuating water, a unit that stops mid-shower, ignition or flame sensing faults, scale, or leaks at the valves. Whether that ends in repair or replacement depends on the unit, and you see both prices.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Wetherington',
@@ -42,11 +42,11 @@ export const wetherington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Most of our tankless jobs in Wetherington are gas conversions in garages and service on units that came with the house. Licensed, insured, family owned since 1993, and we make it right or you don’t pay.',
+      'Most of our tankless jobs in Wetherington are gas conversions in garages and service on units that came with the house. We are licensed, insured and family owned since 1993, and if a job falls short, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is a tankless water heater in Wetherington?',
-        a: 'A flat rate, quoted before anything starts. Gas or electric, any gas line, vent or panel changes, and where it mounts set the price. In most houses here, with gas and a vent path close by, those extras are small.',
+        a: 'A flat rate, quoted before anything starts. The price is set by gas or electric, any gas line, vent or panel changes, and where the unit mounts. In most houses here gas and a vent path sit close by, so those extras stay small.',
       },
       {
         q: 'Should I switch my house in Wetherington to tankless?',
@@ -54,7 +54,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'What upkeep does a tankless unit need?',
-        a: 'Once-a-year descaling, so the exchanger doesn’t choke on chalk. Anyone comfortable closing a couple of valves can wash the strainer in between. Pumping descaler, the burner, the igniter and the vent are our end of it.',
+        a: 'It needs descaling once a year, so the exchanger doesn’t choke on chalk. In between, anyone comfortable closing a couple of valves can wash the strainer. Pumping descaler through it, along with the burner, the igniter and the vent, is our end of it.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'Villa Hills homes are mostly from the 1960s through the 1990s, and the wiring in them is usually sound. Census figures put 84.2% of homes in those decades, and almost none before 1940. So people here rarely book us over old wiring. They book before selling or buying, before a hot tub, addition or EV charger, or because 46.5% of homes heat with electricity and the panel may be close to full. We check the whole system and quote any repair before we start.',
+    'Homes in Villa Hills are mostly from the 1960s through the 1990s, and the wiring in them is usually sound. Census figures put 84.2% of homes in those decades, and almost none before 1940, so people here rarely book us over old wiring. They book before selling or buying, before a hot tub, addition or EV charger, or because 46.5% of homes heat with electricity and the panel may be close to full. We check the whole system and quote any repair before we start.',
   commonIntro:
     'Most Villa Hills homes are owner-occupied houses from the 1960s to the 1990s, so the findings are about capacity and protection:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Many Villa Hills homeowners can sort out a dead outlet themselves. Check the GFCI outlets in bathrooms, the kitchen, garage and outdoors, because one tripped GFCI often shuts off others. A breaker that trips once and stays on after you reset it is fine. In a newer house where the buyer’s home inspector found nothing, you likely don’t need us. Book an inspection for repeated breaker trips, warm outlets, flicker on several circuits, or cords used as permanent wiring, and before adding a charger, hot tub or addition.',
+        body: 'Many homeowners in Villa Hills can sort out a dead outlet themselves. Check the GFCI outlets in bathrooms, the kitchen, garage and outdoors, because one tripped GFCI often shuts off others. A breaker that trips once and stays on after you reset it is fine. In a newer house where the buyer’s home inspector found nothing, you likely don’t need us. Book an inspection for repeated breaker trips, warm outlets, flicker on several circuits, or cords used as permanent wiring, and before adding a charger, hot tub or addition, since each of those puts new load on the system.',
       },
       {
         title: 'Inspection, Repair or Rewire in Villa Hills?',
@@ -36,7 +36,7 @@ export const villaHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Villa Hills Homeowners Call Us',
     whyParagraph:
-      'More than four in five Villa Hills homes are lived in by their owners. You get a licensed, insured electrician who has passed a background check and a drug test, and a flat price before work.',
+      'More than four in five Villa Hills homes are lived in by their owners, and the electrician who comes into yours is licensed, insured, and has passed a background check and a drug test. You get a flat price before work.',
     sharedFaqs: [
       {
         q: 'How much will my Villa Hills inspection cost?',

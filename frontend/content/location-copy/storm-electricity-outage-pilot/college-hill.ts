@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'A generator can keep the fridge and sump pump going at a house in College Hill while it waits for a storm repair, as long as the generator stays outdoors and never feeds the panel without a transfer switch. The damage almost always sits on parts the owner pays for. Census tallies show 1,659 of the 4,692 homes at its core predate 1940, with most others built from the 1940s through the 1960s, so original masts and panels are common. Photos come first, then a price you okay.',
+    'A generator can keep the fridge and sump pump going at a house in College Hill while it waits for a storm repair, as long as the generator stays outdoors and never feeds the panel without a transfer switch. The repair itself almost always lands on parts the owner pays for, and here those parts tend to be old: Census tallies show 1,659 of the 4,692 homes at its core predate 1940, with most others built from the 1940s through the 1960s, so original masts and panels are common. Photos come first, then a price you okay.',
   emergencyParagraph:
-    'A storm that cuts your supply also stops the furnace, the air conditioner and the pump guarding the basement, sometimes in the middle of a downpour. Back away from a fallen line and ring 911, then the utility, before anyone else. Tomorrow’s calendar fills by breakfast, but most calls still see us that same day, Saturdays and Sundays included.',
+    'A storm that cuts your supply also stops the furnace, the air conditioner and the pump guarding the basement, sometimes in the middle of a downpour. If a line is down, back away from it and ring 911, then the utility, before calling anyone else. Calls pile up after a storm and tomorrow’s calendar fills by breakfast, but most callers still see us that same day, Saturdays and Sundays included.',
   commonIntro:
     'Houses from before the war and from the 1950s and 1960s make up most of College Hill, and storm calls there tend to look like these.',
   localFaqs: [
     {
       q: 'How do I run a generator safely in College Hill while I wait for the repair?',
-      a: 'Run it outdoors only, well back from doors and windows, with heavy-duty cords running to each appliance. Unless there is a transfer switch, keep it off every wall outlet and away from the panel, because it can energise the utility line and kill a lineworker. While we’re at the house, we can quote a transfer switch.',
+      a: 'Run it outdoors only, well back from doors and windows, with heavy-duty cords running to each appliance. Unless there is a transfer switch, keep it off every wall outlet and away from the panel, because it can energize the utility line and kill a lineworker. If you want a safe way to feed the house next time, we can quote a transfer switch while we’re there.',
     },
     {
       q: 'I’m a landlord in College Hill with a unit left dark by the storm. What do I need to know?',
@@ -29,7 +29,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in College Hill',
-        body: 'Most people notice from a dark hallway, as the house next door lights up. Duke Energy Ohio looks after the poles, the span of wire reaching your eaves and the meter, and its repair work ends there. Ownership passes to you at the weatherhead and carries down the mast and its fittings to the meter enclosure and the panel, which startles nearly everyone who learns it. Crews won’t put power onto a ripped-off enclosure or a bent mast. Once we fix it, Inspection Bureau, Inc. (IBI) inspects the electrical work for the city, and the utility restores service.',
+        body: 'Most people notice from a dark hallway, as the house next door lights up. Duke Energy Ohio looks after the poles, the span of wire reaching your eaves and the meter, and its repair work ends there. Ownership passes to you at the weatherhead and carries down the mast and its fittings to the meter enclosure and the panel, which startles nearly everyone who learns it. That split matters after a storm, because crews won’t put power onto a ripped-off enclosure or a bent mast until your side is repaired. Once we fix it, Inspection Bureau, Inc. (IBI) inspects the electrical work for the city, and only then does the utility restore service.',
       },
       {
         title: 'Storm Safety Before the Repair in College Hill',
@@ -37,7 +37,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in College Hill',
-        body: 'Lightning landing close by frequently leaves a bigger bill than the blackout. Its surge chases through anything plugged in and settles on furnace boards, heat pump inverters, ovens and TVs. An older breaker box in College Hill can hide burnt breakers behind a cover that looks fine. While your service is being rebuilt after a storm, add a whole-home surge protector at the panel, the least costly protection we put in.',
+        body: 'Lightning landing close by frequently leaves a bigger bill than the blackout itself, because its surge chases through anything plugged in and settles on furnace boards, heat pump inverters, ovens and TVs. An older breaker box in College Hill can also hide burnt breakers behind a cover that looks fine. While your service is being rebuilt after a storm, it makes sense to add a whole-home surge protector at the panel, the least costly protection we put in.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Call Us After a Storm',
@@ -50,7 +50,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         q: 'What do I need for an insurance claim after storm damage in College Hill?',
-        a: 'An adjuster looks for photographs taken while the damage is untouched, then an itemised bill for what we did. Storm damage from the weatherhead to the panel is the homeowner’s to claim on their own policy, not something the utility settles. You get both from us before we leave the job.',
+        a: 'An adjuster looks for photographs taken while the damage is untouched, then an itemized bill for what we did. Storm damage from the weatherhead to the panel is the homeowner’s to claim on their own policy, not something the utility settles, so those two records carry the claim. You get both from us before we leave the job.',
       },
       {
         q: 'How soon can someone come after a storm in College Hill?',

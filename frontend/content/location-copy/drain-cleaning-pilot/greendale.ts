@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale sits next to Lawrenceburg, and most of the drain work here comes from houses of the postwar decades. Census figures put the median at 1958, with over half the homes built before 1960, so laterals have had generations of tree roots growing at them. Close to nine households in ten own, and a typical basement has a floor drain that shows a main line blockage before any sink does. Waste leaves for the South Dearborn Regional Sewer District. We agree the cost with you ahead of the work.',
+    'Greendale sits next to Lawrenceburg, and most of the drain work here comes from houses of the postwar decades. Census figures put the median at 1958, with over half the homes built before 1960, so laterals have had generations of tree roots growing at them. Close to nine households in ten own, and a typical basement has a floor drain that shows a main line blockage before any sink does, which makes it the first place to watch. Past the lateral, waste leaves for the South Dearborn Regional Sewer District. We agree the cost with you ahead of the work.',
   emergencyParagraph:
-    'Dirty water welling up from a basement drain or into the tub carries bacteria, and infants and people with poor immunity get sick from it first. Pause the washer, dishwasher and toilets until the pipe is open. Drywall and carpet it reaches make the cleanup bigger. Most of these we clear the day you call, weekends included.',
+    'Dirty water welling up from a basement drain or into the tub carries bacteria, and infants and people with poor immunity get sick from it first. Every fixture you run sends more water toward the blockage, so pause the washer, dishwasher and toilets until the pipe is open, since any drywall and carpet the water reaches make the cleanup bigger. Most of these we clear the day you call, weekends included.',
   commonIntro:
     'From Ridge Avenue down toward Tanners Creek, this is how drain calls in Greendale usually begin.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Greendale',
-        body: 'The kitchen sink is the drain we open most in Greendale, because cooking fat, crumbs and disposal grindings stick to the line a bit more after each meal. Bath and shower drains narrow as hair and soap bind together, and a toilet stops when somebody flushes what it can’t take. Hooking the hair off the strainer and plunging a lone slow sink are fair first moves. The building sewer hauls everything out to the street, and in a postwar house it’s the pipe roots like best. Opening that whole run brings back full drainage and takes away the debris behind the smell.',
+        body: 'The kitchen sink is the drain we open most in Greendale, because cooking fat, crumbs and disposal grindings stick to the line a bit more after each meal. Bath and shower drains narrow as hair and soap bind together, and a toilet stops when somebody flushes what it can’t take. For a single fixture, hooking the hair off the strainer and plunging a lone slow sink are fair first moves. Every one of those drains empties into the building sewer, which hauls everything out to the street, and in a postwar house it’s the pipe roots like best. When that line is the trouble, opening the whole run brings back full drainage and takes away the debris behind the smell.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Greendale',
@@ -37,7 +37,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Greendale',
-        body: 'Drain chemicals sold in stores only bore a small tunnel, and the fat and hair around it stay stuck to the pipe. Left in the trap, they keep corroding metal, and plenty of houses in Greendale still drain through the original piping they were built with. Clearing the line mechanically removes the grease, hair or roots and doesn’t leave anything caustic sitting in it afterward.',
+        body: 'Drain chemicals sold in stores only bore a small tunnel through a clog, and the fat and hair around it stay stuck to the pipe. Whatever is left sitting in the trap keeps corroding metal, which matters here because plenty of houses in Greendale still drain through the original piping they were built with. Clearing the line mechanically removes the grease, hair or roots themselves and doesn’t leave anything caustic sitting in that old pipe afterward.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Drain Cleaning',

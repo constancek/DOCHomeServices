@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cheviot: LocationServiceCopy = {
   localParagraph:
-    'Cheviot has a lot of houses from before 1940, 44.9% by Census figures, plus two-families and a few big apartment buildings. In the older houses the furnace sits in a basement and usually vents up a masonry chimney; trading it for a high-efficiency model means a PVC exhaust through a side wall, a drain line, and maybe a chimney liner for the water heater. Gas heats 61.1% of homes. In rentals, the owner decides on replacement. We quote before starting and point out when a repair is enough.',
+    'Cheviot has a lot of houses from before 1940, 44.9% by Census figures, plus two-families and a few big apartment buildings. In the older houses the furnace sits in a basement and usually vents up a masonry chimney, so trading it for a high-efficiency model means running a PVC exhaust through a side wall, adding a drain line, and maybe lining the chimney for the water heater left behind. Gas heats 61.1% of homes, so that venting question comes up often. In rentals, the owner decides on replacement. Either way, we quote before starting and point out when a repair is enough.',
   emergencyParagraph:
-    'January lows near 23F are too cold for a newborn, grandparent or sick relative. If the house smells of gas, get outside, leave the switches and pilot be, and phone the gas company. Everybody steps out the moment the carbon monoxide detector beeps. A split heat exchanger shuts that furnace down. Stocked furnaces usually go in that day, weekends too.',
+    'January lows near 23F are too cold for a newborn, grandparent or sick relative to wait out a broken furnace. If the house smells of gas, get outside, leave the switches and pilot be, and phone the gas company. Everybody steps out the moment the carbon monoxide detector beeps, and a furnace with a split heat exchanger gets shut down. Stocked furnaces usually go in that day, weekends too.',
   commonIntro:
     'Across the single houses, two-families and apartment buildings in Cheviot, replacement usually follows one of these:',
   localFaqs: [

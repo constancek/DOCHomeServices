@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Getting your name down early matters most after a storm in Batavia, since the hold-up is waiting for a slot. The village is older than the township around it, with a median build of 1955 and about a third of homes from before 1940, while roughly four in ten households rent, Census figures show. On those older houses a heavy bough on the drop can buckle the riser and tear tired conductors together. We document it in pictures and you approve the cost up front.',
+    'Getting your name down early matters most after a storm in Batavia, since the hold-up is waiting for a slot. What we find when we arrive depends on the house. The village is older than the township around it, with a median build of 1955 and about a third of homes from before 1940, while roughly four in ten households rent, Census figures show. On those older houses a heavy bough on the drop can buckle the riser and tear tired conductors together. We document the damage in pictures, and you approve the cost up front.',
   emergencyParagraph:
     'Once wind knocks out a house in Batavia, the heating or cooling quits and the sump stops pumping, sometimes in heavy rain. A wire lying down is something for 911 and Duke Energy Ohio to hear about before us. Bookings pile up the following morning, and still most homes get an electrician that day, Saturdays and Sundays included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Batavia',
-        body: 'Next door the television is back on and your rooms are silent. Duke Energy Ohio owns the poles, the overhead wire to the house and the meter itself. You own the enclosure that holds the meter, as well as the riser, weatherhead, conductors and panel, and that ownership line explains why storm bills land on homeowners. Duke rebuilds up to the meter and no further. If your enclosure has sprung loose or the riser has kinked, its crew walks away with the service off. Our electrician records the damage in pictures, rebuilds it and gets it inspected, and Duke then reconnects.',
+        body: 'Next door the television is back on and your rooms are silent, and the reason usually comes down to who owns what. Duke Energy Ohio owns the poles, the overhead wire to the house and the meter itself. You own the enclosure that holds the meter, as well as the riser, weatherhead, conductors and panel, and that ownership line explains why storm bills land on homeowners. Duke rebuilds up to the meter and no further, so if your enclosure has sprung loose or the riser has kinked, its crew walks away with the service off. Our electrician records the damage in pictures, rebuilds it and gets it inspected, and Duke then reconnects.',
       },
       {
         title: 'Storm Safety Before the Repair in Batavia',
@@ -46,11 +46,11 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Batavia still off when the street has power?',
-        a: 'Duke brings back its lines and meter, then declines to energise an enclosure, riser or weatherhead on your house that the storm wrecked. A licensed electrician has to rebuild those parts and an inspector has to pass them. After that the meter returns and your circuits come up.',
+        a: 'Because the damage is on your side of the meter. Duke brings back its lines and meter, then declines to energize an enclosure, riser or weatherhead on your house that the storm wrecked. A licensed electrician has to rebuild those parts and an inspector has to pass them, and only after that does the meter return and your circuits come up.',
       },
       {
         q: 'What will my insurer need after storm damage in Batavia?',
-        a: 'Pictures of the broken equipment before anyone touched it, and a bill breaking the repair into its parts. Both come with the job. A claim for damage on the house side goes through your own policy, not Duke, and the adjuster decides it. Homeowners who qualify can finance the work.',
+        a: 'They’ll want pictures of the broken equipment before anyone touched it, and a bill breaking the repair into its parts, and both come with the job. A claim for damage on the house side goes through your own policy, not Duke, and the adjuster decides it. Separately from the claim, homeowners who qualify can finance the work.',
       },
       {
         q: 'How soon can you come to Batavia after a storm?',

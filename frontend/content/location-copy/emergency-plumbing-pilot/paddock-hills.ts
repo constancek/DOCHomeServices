@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, yet the surrounding Census area also counts big apartment buildings, with nothing built after 1979. About four homes in ten predate 1940 and roughly seven households in ten rent. That gives two kinds of emergency, a worn supply pipe failing inside a period house and a backed-up stack sending sewage into a ground-floor unit. Our plumber stops the water, then you or the owner approve a flat price.',
+    'Paddock Hills is known for its Tudor Revival, Dutch Colonial Revival and bungalow houses, yet the surrounding Census area also counts big apartment buildings, with nothing built after 1979. About four homes in ten predate 1940 and roughly seven households in ten rent. That gives two kinds of emergency, a worn supply pipe failing inside a period house and a backed-up stack sending sewage into a ground-floor unit. Whichever one it is, our plumber stops the water first, and then you or the owner approve a flat price for the repair.',
   emergencyParagraph:
     'Sewage rising where small children play, or a soaked ceiling sagging under a burst line above a finished room, gets more expensive by the hour. NOAA normals list about 100 freezing nights for a Cincinnati winter, and old pipe on an outer wall is exposed on every one. Plumbers reach most homes off Paddock Road the same day, Sunday too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const paddockHills: LocationServiceCopy = {
     },
     {
       q: 'My ground-floor apartment tub in Paddock Hills is filling with sewage. What do I do?',
-      a: 'Quit running sinks, showers and toilets in your apartment and phone the manager at once, since waste from upstairs neighbors travels down that common line. Close the valve under an overflowing toilet if needed. Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied plumbing fixtures in good and safe working order. Leases are not our business.',
+      a: 'Quit running sinks, showers and toilets in your apartment and phone the manager at once, since waste from upstairs neighbors travels down that common line. Close the valve under an overflowing toilet if needed. Arranging the repair falls to the owner, because Ohio’s ORC 5321.04 (A)(4) holds landlords to keeping supplied plumbing fixtures in good and safe working order, and leases are not our business.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Paddock Hills',
-        body: 'Where dozens of apartments share one main, a stoppage sends waste upward through ground-floor bathtubs before anyone upstairs suspects trouble. Our plumber augers the main open and scopes it whenever the stoppage comes back. The older houses see their own version, several drains choking at once. Heaters rusting through at the bottom, or simply going cold, get mended, or swapped out that day if a unit is on hand. A toilet that will not stop running is fixed on the visit. Standing water invites mold, so we make the space safe first and complete the permanent repair afterward.',
+        body: 'Where dozens of apartments share one main, a stoppage sends waste upward through ground-floor bathtubs before anyone upstairs suspects trouble, so our plumber augers the main open and scopes it whenever the stoppage comes back. The older houses see their own version, several drains choking at once. Water heaters make up the other big share of calls: those rusting through at the bottom, or simply going cold, get mended, or swapped out that day if a unit is on hand, and a toilet that will not stop running is fixed on the visit. Because standing water invites mold, we make the space safe first and complete the permanent repair afterward.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Paddock Hills',
-        body: 'Shut the house main. Period homes tend to hide it up front by the incoming service pipe, while apartment managers keep track of theirs. Give the troubled fixtures a rest and haul rugs and boxes somewhere dry. Children and pets should keep away from sewage. If there is a gas smell, leave and call the gas utility or 911 from outside. We guide you by phone.',
+        body: 'Shut the house main first. Period homes tend to hide it up front by the incoming service pipe, while apartment managers keep track of theirs. Then give the troubled fixtures a rest, haul rugs and boxes somewhere dry, and keep children and pets away from any sewage. If there is a gas smell, leave and call the gas utility or 911 from outside. We guide you through each step by phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Paddock Hills Call Us for Emergency Plumbing',
     whyParagraph:
-      'Every one of our plumbers is licensed and background-checked, the phones run seven days a week, and most addresses see a truck that day. One flat figure comes before repairs, weekends cost nothing extra and the root fault gets fixed.',
+      'Every one of our plumbers is licensed and background-checked, the phones run seven days a week, and most addresses see a truck that day. Before repairs you get one flat figure, weekends cost nothing extra, and the fix goes after the root fault rather than the symptom.',
     sharedFaqs: [
       {
         q: 'Which problems count as a plumbing emergency in Paddock Hills?',
@@ -50,7 +50,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'What should I do right after a pipe bursts in Paddock Hills?',
-        a: 'Spin the main closed, then crack a downstairs tap to empty what remains in the pipes. Outlets and light fixtures near the water are off limits. Apartment dwellers can close the closest fixture shutoff and buzz the manager. Phone us next, since most callers see a plumber before nightfall.',
+        a: 'Spin the main closed, then crack a downstairs tap to empty what remains in the pipes, and stay away from outlets and light fixtures near the water. Apartment dwellers can close the closest fixture shutoff and buzz the manager. Phone us next, since most callers see a plumber before nightfall.',
       },
       {
         q: 'Do evening and weekend plumbing calls cost more in Paddock Hills?',

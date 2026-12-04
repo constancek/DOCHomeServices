@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const harrison: LocationServiceCopy = {
   localParagraph:
-    'Harrison is a newer city than its 1850 founding suggests. Census figures put the median home at 1992, and more than two in five were built in 2000 or later. Owners here want GFCI protection where today’s code expects it, USB receptacles at the counter, and a dedicated line for a garage freezer or a home office. The pre-1960 houses near downtown can still hide ungrounded outlets. We meter it all first, admit it when a reset was the cure, and settle the price before work.',
+    'Harrison is a newer city than its 1850 founding suggests. Census figures put the median home at 1992, and more than two in five were built in 2000 or later. In houses that young, owners mostly want upgrades: GFCI protection where today’s code expects it, USB receptacles at the counter, and a dedicated line for a garage freezer or a home office. The pre-1960 houses near downtown are a different job, since they can still hide ungrounded outlets. In either case we meter it all first, admit it when a reset was the cure, and settle the price before work.',
   emergencyParagraph:
-    'A receptacle that goes hot, browns, smells of burning or sparks, a shock off a switch or appliance, a plug melted into the face, or a breaker that won’t stay on gets a same-day visit on most calls, weekends included. Cut that circuit only while you’re dry. For smoke or fire, get everyone out and call 911.',
+    'A receptacle that goes hot, browns, smells of burning or sparks, a shock off a switch or appliance, a plug melted into the face, or a breaker that won’t stay on gets a same-day visit on most calls, weekends included. Until we arrive, you can cut that circuit at the panel, but only while you’re dry, and if there is smoke or fire, get everyone out and call 911.',
   commonIntro:
     'Across the newer subdivisions, the townhouses and the older streets of Harrison, these four lead the list:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Harrison',
-        body: 'Each GFCI does a balance check on the circuit it guards. Current that flows out on the hot side should come home on the neutral, and a short return means some is leaking, possibly through you, so the device kills power almost at once. It has no water sensor; damp conditions just make leaks far likelier. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors, and the list has grown since many houses in Harrison were built in the 1990s. We check yours against today’s rules. USB receptacles are simply handy, nice for a kitchen island or a teenager’s desk.',
+        body: 'Each GFCI does a balance check on the circuit it guards. Current that flows out on the hot side should come home on the neutral, and a short return means some is leaking, possibly through you, so the device kills power almost at once. It has no water sensor; damp conditions just make leaks far likelier. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors, and the list has grown since many houses in Harrison were built in the 1990s. We check yours against today’s rules, and if receptacles are being replaced anyway, USB versions are simply handy, nice for a kitchen island or a teenager’s desk.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Harrison',
-        body: 'Subdivision houses love to string several receptacles behind one GFCI, often in the garage, a bath or by the patio door, so a dead kitchen or porch outlet usually means that GFCI needs its reset pushed. After that, open the panel and look for a breaker resting off center. Bedrooms here often have a receptacle tied to the light switch, so try the switch too. Any of these fixes means you can skip calling. USB faceplates and smart switches make life easier without repairing anything. Warmth, a hum, scorching, sparking or a breaker that drops twice in a row is when you call us.',
+        body: 'Subdivision houses love to string several receptacles behind one GFCI, often in the garage, a bath or by the patio door, so a dead kitchen or porch outlet usually means that GFCI needs its reset pushed. After that, open the panel and look for a breaker resting off center. Bedrooms here often have a receptacle tied to the light switch, so try the switch too. Any of these fixes means you can skip calling. Upgrades are a separate matter, since USB faceplates and smart switches make life easier without repairing anything. Warmth, a hum, scorching, sparking or a breaker that drops twice in a row is when you call us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Harrison',
@@ -46,7 +46,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to add or replace outlets in Harrison?',
-        a: 'You get one flat rate after we test. The device count sets most of it, then GFCI or USB choices, then any circuit or panel work that has to come first. Your yes comes before our tools come out. We don’t charge overtime, and financing can spread the cost.',
+        a: 'You get one flat rate once we’ve tested the circuits. The number of devices sets most of it, the choice of GFCI or USB outlets adds to that, and any circuit or panel work that has to come first is priced in as well. Your yes comes before our tools come out, there’s no overtime charge on top, and financing can spread the cost if you’d rather not pay it all at once.',
       },
       {
         q: 'How does a GFCI tell when something is wrong?',

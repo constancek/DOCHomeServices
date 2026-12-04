@@ -31,7 +31,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Walton',
-        body: 'Grab a screwdriver before you grab the phone. Snug every blade-arm screw plus the canopy bracket, clip on the little weights from the balancing packet most fans ship with, pop a fresh cell into the remote, and confirm the pull chain and wall switch agree with each other. That small slider on the motor housing sets summer or winter spin. Hand the job over once the box turns out light-only, fresh wiring or a new switch enters the picture, the ceiling climbs past stepladder reach, or the motor hums, smells scorched or makes lamps dip. We also fit recessed lighting and lighting fixtures.',
+        body: 'Grab a screwdriver before you grab the phone, because the first checks on a fan need no electrician. Snug every blade-arm screw plus the canopy bracket, clip on the little weights from the balancing packet most fans ship with, pop a fresh cell into the remote, and confirm the pull chain and wall switch agree with each other. While you’re up there, the small slider on the motor housing sets summer or winter spin. Hand the job over once the box turns out light-only, fresh wiring or a new switch enters the picture, the ceiling climbs past stepladder reach, or the motor hums, smells scorched or makes lamps dip. That same visit can take in recessed lighting and lighting fixtures, which we also fit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Walton',
@@ -40,7 +40,7 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Ceiling Fans',
     whyParagraph:
-      'Fans outweigh light fixtures and never sit still, so our licensed electricians inspect box and wiring before lifting one. A rebalance is sometimes the whole fix. Otherwise, anchoring, wiring and balancing follow code at your approved price.',
+      'Fans outweigh light fixtures and never sit still, so our licensed electricians inspect box and wiring before lifting one. Sometimes a rebalance is the whole fix; when it isn’t, anchoring, wiring and balancing follow code at your approved price.',
     sharedFaqs: [
       {
         q: 'How do you work out the price of a ceiling fan job in Walton?',

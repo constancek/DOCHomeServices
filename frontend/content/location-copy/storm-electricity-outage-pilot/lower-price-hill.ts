@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Owners of a storm-dark building in Lower Price Hill usually hear from tenants fast, so the first advice is simple. Any generator runs outside on cords, never into the wiring, and the next call is to us about the meter or mast. Census figures put about two-thirds of homes here at 1939 or earlier, and most are row houses, two-families and small apartment buildings with meter banks on the wall. Damage tends to run past the obvious break. We photograph it and settle the price with the owner first.',
+    'Owners of a storm-dark building in Lower Price Hill usually hear from tenants fast, so the first advice is simple. Any generator runs outside on cords, never into the wiring, and the next call is to us about the meter or mast. Census figures put about two-thirds of homes here at 1939 or earlier, and most are row houses, two-families and small apartment buildings with meter banks on the wall. In buildings like these, damage tends to run past the obvious break, so we photograph all of it and settle the price with the owner first.',
   emergencyParagraph:
     'When the power fails in a building in Lower Price Hill, every unit loses heat or cooling and the basement sump stops, sometimes mid-storm. A wire on the pavement is for 911 and Duke Energy Ohio before anyone dials an electrician. Mornings after big storms are packed, yet most owners still get one of us the same day, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Lower Price Hill',
-        body: 'Picture standing in the stairwell with a flashlight while the rest of State Avenue glows. That points to the owner’s equipment. The utility owns the poles, the line into the building and each meter. The owner has the weatherhead, mast, brackets, meter boxes and panels, and owners rarely realise the boxes are theirs. Crews put their side back and won’t energise a building with a twisted mast or a torn box. We photograph it, repair it, and file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Cincinnati, then send the utility what it needs.',
+        body: 'Picture standing in the stairwell with a flashlight while the rest of State Avenue glows. That points to the owner’s equipment rather than the grid. The utility owns the poles, the line into the building and each meter, while the owner has the weatherhead, mast, brackets, meter boxes and panels, and owners rarely realize the boxes are theirs. Crews put their side back and won’t energize a building with a twisted mast or a torn box, so we photograph the damage, repair it, and file with Inspection Bureau, Inc. (IBI), which inspects electrical work in Cincinnati, then send the utility what it needs.',
       },
       {
         title: 'Storm Safety Before the Repair in Lower Price Hill',
@@ -46,15 +46,15 @@ export const lowerPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my building in Lower Price Hill stay dark when the block is lit?',
-        a: 'Restoration stops at the meters. If the storm pulled a box off the wall or bent the mast, crews won’t energise it until a licensed electrician has repaired it and the inspector has approved the work, because connecting a damaged service is unsafe.',
+        a: 'Restoration stops at the meters. If the storm pulled a box off the wall or bent the mast, crews won’t energize it until a licensed electrician has repaired it and the inspector has approved the work, because connecting a damaged service is unsafe.',
       },
       {
         q: 'What does an insurer ask for after storm damage in Lower Price Hill?',
-        a: 'The owner’s own policy handles damage to the owner’s side, and the utility doesn’t. Adjusters tend to ask for before pictures and a bill split into parts and labour, and we hand over both with the job. Financing is available to qualifying homeowners.',
+        a: 'The owner’s own policy handles damage to the owner’s side, and the utility doesn’t pay for it. To process the claim, adjusters tend to ask for before pictures and a bill split into parts and labor, and we hand over both with the job. If the claim leaves a gap, financing is available to qualifying homeowners.',
       },
       {
         q: 'How soon can you repair a building in Lower Price Hill after a storm?',
-        a: 'Ring early. The whole city tries to book electricians and inspectors the same morning, first come, first served. Most calls still see us that day. A single-meter repair is usually finished in a single day, while a building with a bank of meters may take longer to bring back unit by unit.',
+        a: 'Ring early, because the whole city tries to book electricians and inspectors the same morning, first come, first served. Even so, most calls still see us that day. A single-meter repair is usually finished in a single day, while a building with a bank of meters may take longer to bring back unit by unit.',
       },
     ],
   },

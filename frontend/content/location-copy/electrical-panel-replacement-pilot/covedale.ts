@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale is really two places for panel work. The Green Township side is mostly 1950s and 1960s houses, with a median of 1959 and 1,795 of 2,766 homes built between 1940 and 1969, Census figures show. Their panels predate central air and today’s kitchens. On the city side along Glenway, more homes date from 1939 or earlier, and fuses still turn up. We inspect the panel, breakers and meter base, say so if a repair will do, and lock the price first.',
   emergencyParagraph:
-    'On either side of Covedale, a panel that’s hot, humming, sparking, scorched or smelling of burning gets a same-day visit, weekends included, as does a breaker that pops again after a reset. Never touch a wet panel. Turn a breaker off only with dry hands and no heat. If smoke or fire starts, get the family out and call 911.',
+    'On either side of Covedale, a panel that’s hot, humming, sparking, scorched or smelling of burning gets a same-day visit, weekends included, as does a breaker that pops again after a reset. Until we arrive, never touch a wet panel, and turn a breaker off only with dry hands and no heat coming off the panel. If smoke or fire starts, get the family out and call 911.',
   commonIntro:
     'In the mid-century houses and older homes of Covedale, these are the signs that come up most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Covedale',
-        body: 'A good number of 1950s and 1960s panels in Covedale are still in fine shape, so opening the cover comes before any verdict. If the trouble is one breaker that’s failed, a connection discolored by heat, or a circuit that keeps cutting out, we fix that alone. If we find fuses, a full panel when you want central air or a range, burn damage, or a model with no replacement breakers on the market, a new panel is the answer. Each option gets its own price to weigh. Before you call, reset the tripped breaker fully, and test the GFCI outlets in the kitchen, bathrooms, garage and patio.',
+        body: 'A good number of 1950s and 1960s panels in Covedale are still in fine shape, so opening the cover comes before any verdict. If the trouble is one breaker that’s failed, a connection discolored by heat, or a circuit that keeps cutting out, we fix that alone. If we find fuses, a full panel when you want central air or a range, burn damage, or a model with no replacement breakers on the market, a new panel is the answer. Each option gets its own price to weigh. Some outages turn out to have nothing to do with the panel, so before you call, reset the tripped breaker fully, and test the GFCI outlets in the kitchen, bathrooms, garage and patio.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Covedale',
-        body: 'Sizing follows the house as you’ll use it, including the heat pump, finished basement or charger you’ve been thinking about, not whatever the old panel was rated for. When the meter base or the service line coming in needs an upgrade, the quote shows it. Duke Energy owns the meter and line, and it handles the shutoff. We handle the permit and the inspection.',
+        body: 'Sizing follows the house as you’ll use it, including the heat pump, finished basement or charger you’ve been thinking about, not whatever the old panel was rated for. If that bigger plan means the meter base or the service line coming in needs an upgrade, the quote shows it. Duke Energy owns the meter and that line, so it handles the shutoff for the changeover, while we handle the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Electrical Panel Replacement',
@@ -50,7 +50,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'What are the warning signs of a failing panel in Covedale?',
-        a: 'Breakers that trip often, lights that flicker or dim, a burning smell, a fuse box, or appliances and air conditioning that seem underpowered. In the 1950s and 1960s houses that fill much of Covedale, a panel with no room left for new circuits is a frequent sign.',
+        a: 'Watch for breakers that trip often, lights that flicker or dim, a burning smell, a fuse box, or appliances and air conditioning that seem underpowered. In the 1950s and 1960s houses that fill much of Covedale, a panel with no room left for new circuits is a frequent sign as well.',
       },
       {
         q: 'Why shouldn’t I replace my own panel in Covedale?',

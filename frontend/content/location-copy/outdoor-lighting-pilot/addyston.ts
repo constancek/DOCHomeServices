@@ -27,7 +27,7 @@ export const addyston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Addyston',
-        body: 'Nearly every village job falls under two headings. House-mounted line-voltage pieces, such as a porch ceiling globe, a lantern beside the front door or a wall light by the back stoop, tie straight into the home’s own circuits. Ground-level path and step lights along a front walk ride on a 12-volt transformer instead. Each one we hang outdoors carries a wet-location label, since a fixture made for a hallway rusts out after a season or two of Ohio Valley rain. We stick with LED for its lower draw. When a lamp goes dark, swap the bulb, flip the switch, look at the breaker and push the GFCI reset button.',
+        body: 'In Addyston, nearly every village job falls under two headings. House-mounted line-voltage pieces, such as a porch ceiling globe, a lantern beside the front door or a wall light by the back stoop, tie straight into the home’s own circuits. Ground-level path and step lights along a front walk ride on a 12-volt transformer instead. Each one we hang outdoors carries a wet-location label, since a fixture made for a hallway rusts out after a season or two of Ohio Valley rain, and we stick with LED for its lower draw. With fixtures like that, a lamp that goes dark usually has a simple cause, so swap the bulb, flip the switch, look at the breaker and push the GFCI reset button.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Addyston',
@@ -40,7 +40,7 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Outdoor Lighting',
     whyParagraph:
-      'Each light’s spot gets agreed on site between you and a licensed electrician. Then come wet-rated fixtures, outdoor-rated wire chosen for freeze and thaw beside the Ohio, connections made to code and a quoted figure you approve beforehand.',
+      'Each light’s spot gets agreed on site between you and a licensed electrician, and only then does the work begin, with wet-rated fixtures, outdoor-rated wire chosen for freeze and thaw beside the Ohio, connections made to code and a quoted figure you approve beforehand.',
     sharedFaqs: [
       {
         q: 'What goes into the price of outdoor lighting in Addyston?',

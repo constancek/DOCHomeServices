@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Cincinnati annexed Carthage in 1911, and two-thirds of the homes here predate 1940, with a Census median year built of 1938. Panels in houses like these are often too small or out of spaces, so the panel check settles where a protector can go. About four in ten homes are rented, so landlords make many of these calls, and the rest come from owners of single houses along Vine Street and the side streets. We look first, say when strips will do, and fix the price before any work.',
+    'Cincinnati annexed Carthage in 1911, and two-thirds of the homes here predate 1940, with a Census median year built of 1938. Panels in houses that old are often too small or out of spaces, so a panel check comes first and settles where a protector can go. About four in ten homes are rented, which means landlords make many of these calls, while the rest come from owners of single houses along Vine Street and the side streets. Either way, we look first, say when strips will do, and fix the price before any work.',
   commonIntro:
     'Along Vine Street and the older blocks around it, these are the signs that usually come before a surge protection call in Carthage.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'Our TV and microwave both died in the same week in Carthage. Could surges be the cause?',
-      a: 'It could be. Repeated surges from the grid or from big appliances cycling wear down circuit boards until they fail. It could also be a loose neutral or a wiring fault, which can harm electronics too. We check the wiring and panel first, then tell you whether a surge protector is the answer.',
+      a: 'It could be. Repeated surges from the grid or from big appliances cycling wear down circuit boards until they fail. A loose neutral or a wiring fault can harm electronics too, though, and a surge protector won’t fix those. So we check the wiring and panel first, then tell you whether a surge protector is the answer.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Carthage',
-        body: 'Most houses in Carthage heat with gas, and a modern gas furnace still depends on a control board that extra voltage can ruin. Mounted at the panel, the protector bleeds that voltage into the grounding system ahead of every branch circuit, sparing the furnace, the air conditioner, the fridge, the washer and the TV, and helping them all last longer. It lowers the risk of a power spike setting off a fire in older wiring, too. The damage usually builds from many small surges off the grid and from appliances cycling, not one lightning bolt. Stormy evenings feel calmer as a result.',
+        body: 'Most houses in Carthage heat with gas, and a modern gas furnace still depends on a control board that extra voltage can ruin. Mounted at the panel, the protector bleeds that voltage into the grounding system ahead of every branch circuit, sparing the furnace, the air conditioner, the fridge, the washer and the TV, and helping them all last longer. It lowers the risk of a power spike setting off a fire in older wiring, too. That protection works all year, not just in storms, because the damage usually builds from many small surges off the grid and from appliances cycling, not one lightning bolt. Stormy evenings feel calmer as well.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Carthage',
-        body: 'In Carthage, a renter or an owner whose only worry is the television and a laptop rarely needs a panel unit; a few sturdy outlet strips handle that, so save the call. A house with central air, a gas furnace, a fridge and washer with touchpads and a pile of connected gadgets is another story, though the strips still stay by the TV and laptop. One check before you spend anything. In a 1930s house, flicker and frequent trips are often loose or worn wiring rather than surges, and we track that down first. A strip that took a hard hit may be useless now.',
+        body: 'In Carthage, a renter or an owner whose only worry is the television and a laptop rarely needs a panel unit; a few sturdy outlet strips handle that, so save the call. A house with central air, a gas furnace, a fridge and washer with touchpads and a pile of connected gadgets is another story, though the strips still stay by the TV and laptop. Before you spend anything, make one check. In a 1930s house, flicker and frequent trips are often loose or worn wiring rather than surges, and we track that down first. Look over your existing strips too, because one that took a hard hit may be useless now.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Carthage',
-        body: 'A 1930s house in Carthage may have a panel with every space taken, so our electrician first finds a free position and the right mounting point for the protector. When the panel won’t take it, replacing it comes first, through Electrical Panel Replacement, and you decide. Code and the maker’s instructions govern the install, and a test follows. Carthage’s electrical permits and inspections go through IBI, Inspection Bureau, Inc., and we arrange them.',
+        body: 'In a 1930s house in Carthage, the panel may have every space taken, so our electrician first finds a free position and the right mounting point for the protector. When the panel won’t take it, replacing it comes first, through Electrical Panel Replacement, and you decide whether to go ahead. Once the protector goes in, code and the maker’s instructions govern the install, and a test follows. In Carthage, electrical permits and inspections go through IBI, Inspection Bureau, Inc., and we arrange them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Surge Protection',
@@ -48,7 +48,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'Does surge protection at the panel cover every electronic device?',
-        a: 'The panel unit catches surges entering from the street, from grid switching or a strike close by, before they can wreck several appliances at once. Inside the house, it only softens the spike from a compressor or motor starting on a shared circuit, and it can’t touch surges on coax or network lines, so strips still earn their spot.',
+        a: 'Not every one. The panel unit catches surges entering from the street, from grid switching or a strike close by, before they can wreck several appliances at once. Inside the house, it only softens the spike from a compressor or motor starting on a shared circuit, and it can’t touch surges on coax or network lines, so strips still earn their spot.',
       },
       {
         q: 'Is it safe to install a panel surge protector without an electrician?',

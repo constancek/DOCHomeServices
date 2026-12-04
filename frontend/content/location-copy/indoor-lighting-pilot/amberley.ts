@@ -12,7 +12,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'Why does a brand-new smart switch refuse to light up in Amberley?',
-      a: 'Most likely the switch box has no neutral wire, which was normal when these houses were built. Many smart switches need that neutral to stay powered. An electrician can bring one to the box. We open it, show you what’s inside and quote the fix before you buy more switches.',
+      a: 'Most likely the switch box has no neutral wire, which was normal when these houses were built, and many smart switches need that neutral to stay powered. An electrician can bring one to the box, so before you buy more switches, we open it, show you what’s inside and quote the fix.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Amberley',
-        body: 'These houses reward a room-by-room plan. In the kitchen, light belongs over the counters and the sink, not only in the middle of the floor. The living room does best with layers, a soft overall light for company and accents to pick out art, a bookcase or a stone fireplace. Bedroom halls need steady light from end to end, bathrooms need it at the mirror, and the bedrooms themselves can take quieter fixtures that suit the era of the house. If a light quits, try a fresh bulb, toggle the switch and look over the breakers before we come out.',
+        body: 'These houses reward a room-by-room plan, because each room asks for something different. In the kitchen, light belongs over the counters and the sink, not only in the middle of the floor. The living room does best with layers, a soft overall light for company and accents to pick out art, a bookcase or a stone fireplace. Bedroom halls need steady light from end to end, bathrooms need it at the mirror, and the bedrooms themselves can take quieter fixtures that suit the era of the house. If a light quits in any of these rooms, try a fresh bulb, toggle the switch and look over the breakers before we come out.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Amberley',
@@ -52,7 +52,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'What should I expect when relighting an older home in Amberley?',
-        a: 'A pair of quiet leftovers from that era. The ceiling box may have no bare ground conductor, which shortens the list of safe fixtures, and the switch box may have no neutral, which leaves many smart switches powerless. Neither is hard to correct, and hearing about both before shopping keeps fixtures out of the return line.',
+        a: 'Expect a pair of quiet leftovers from that era. The ceiling box may have no bare ground conductor, which shortens the list of safe fixtures, and the switch box may have no neutral, which leaves many smart switches powerless. Neither is hard to correct, and hearing about both before you shop keeps fixtures out of the return line.',
       },
     ],
   },

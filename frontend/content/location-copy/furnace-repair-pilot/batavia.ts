@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia furnace work is mostly gas, with a real minority on electric and a few on oil. Census figures for the village show 57.5% of homes on gas and 34.8% on electricity, and the median house dates to 1955. That means plenty of furnaces sit in basements built for coal or oil, venting through old chimneys. Nearly a quarter of homes are in larger apartment buildings. We check the furnace and its venting, then give you a firm price before we replace anything.',
+    'Furnace work in Batavia is mostly gas, with a real minority on electric and a few on oil. Census figures for the village show 57.5% of homes on gas and 34.8% on electricity, and the median house dates to 1955. That means plenty of furnaces sit in basements built for coal or oil, venting through old chimneys. Nearly a quarter of homes are in larger apartment buildings as well. Wherever the furnace sits, we check it and its venting, then give you a firm price before we replace anything.',
   emergencyParagraph:
-    'NOAA normals for CVG put the average January low at about 23F. A Batavia house with a dead furnace drops fast at that temperature, and the risk falls on babies, older relatives and anyone recovering from illness. A cold house can also freeze pipes. We fix gas, electric and oil furnaces, same day on most calls, weekends included.',
+    'NOAA normals for CVG put the average January low at about 23F, and at that temperature a house in Batavia with a dead furnace loses its heat fast. The risk falls first on babies, older relatives and anyone recovering from illness, and as the rooms keep cooling the plumbing can freeze as well. We fix gas, electric and oil furnaces, same day on most calls, weekends included.',
   commonIntro:
     'Heating in Batavia means postwar basement furnaces in the village houses and electric units in the apartment buildings. These problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run through the quick checks first. Thermostat on heat, fresh batteries, the furnace switch on, the breaker not tripped, a clean filter and the access door seated firmly; many furnaces stay off when that door is loose. If one of those fixes it, you don’t need us. If you smell gas, don’t flip switches or try to relight anything; leave and call the gas company from outside. A carbon monoxide alarm means everyone out, then call. We inspect, explain the fault in plain terms, price it before work and test the heat after.',
+        body: 'Run through the quick checks first: the thermostat on heat with fresh batteries, the furnace switch on, the breaker not tripped, a clean filter and the access door seated firmly, since many furnaces stay off when that door is loose. If one of those fixes it, you don’t need us. Two situations skip the checklist entirely. If you smell gas, don’t flip switches or try to relight anything; leave and call the gas company from outside. A carbon monoxide alarm means everyone out, then call. When the problem is ours to fix, we inspect, explain the fault in plain terms, price it before work and test the heat after.',
       },
       {
         title: 'Repair or Replace Your Furnace in Batavia?',
-        body: 'Go by the furnace, not by when the house went up. A 1950s Batavia home may already be on its third furnace, and a recent one with a bad igniter or pressure switch should be repaired. A cracked heat exchanger changes the answer, because carbon monoxide can get into the air you breathe, so we shut that furnace down. Older oil furnaces with worn burners are often better replaced, especially when converting to gas is an option. Clermont County Building Inspection issues the replacement permit, and we take care of it.',
+        body: 'Go by the furnace, not by when the house went up. A 1950s home in Batavia may already be on its third furnace, and a recent one with a bad igniter or pressure switch should be repaired. A cracked heat exchanger changes the answer, because carbon monoxide can get into the air you breathe, so we shut that furnace down. Older oil furnaces with worn burners are often better replaced, especially when converting to gas is an option. When replacement is the call, Clermont County Building Inspection issues the permit, and we take care of it.',
       },
     ],
     whyTitle: 'Why Batavia Homeowners Call Us',
@@ -46,7 +46,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         q: 'Should I fix or replace an old Batavia furnace?',
-        a: 'Fix it when the heat exchanger is sound and one part has worn out. Replace it when the exchanger is cracked, an oil burner keeps failing, or repairs come every winter. Owners renting out a Batavia unit should know Ohio law requires supplied heating equipment to be kept in good working order.',
+        a: 'Fix it when the heat exchanger is sound and one part has worn out. Replace it when the exchanger is cracked, an oil burner keeps failing, or repairs come every winter. If you rent out a unit in Batavia, the choice has a legal side too, since Ohio law requires supplied heating equipment to be kept in good working order.',
       },
       {
         q: 'Why does my Batavia furnace blow cold air?',

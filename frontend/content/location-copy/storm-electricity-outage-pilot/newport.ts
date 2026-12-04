@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Porch lights blink back on along your street in Newport, yours doesn’t, and the reason is almost certainly a broken piece of the owner’s own service that only a licensed electrician may rebuild before anyone re-energises it. Nearly half of all housing here dates from 1939 or earlier, Census figures show. Houses of that age often run their mast up through the roof, feed an original entrance cable into an old panel, and hide trouble well past the bend you can see. Photos come first, then an agreed price.',
+    'Porch lights blink back on along your street in Newport, yours doesn’t, and the reason is almost certainly a broken piece of the owner’s own service that only a licensed electrician may rebuild before anyone re-energizes it. Census figures show nearly half of all housing here dates from 1939 or earlier. Houses of that age often run their mast up through the roof and feed an original entrance cable into an old panel, so trouble can hide well past the bend you can see. We photograph the damage first and agree a price with you before the rebuild starts.',
   emergencyParagraph:
     'Lose power in Newport and the furnace or AC drops out along with the sump, sometimes in the middle of the downpour. Never go near a fallen wire, and put 911 and Duke Energy Kentucky ahead of us. The day after a blow our schedule crams full, yet most callers still see an electrician before nightfall, Saturday and Sunday included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Newport',
-        body: 'You flick the hall switch in Newport, nothing happens, and through the window the house next door has every lamp lit. That usually puts the fault on your property. The utility looks after its poles, the drop wire reaching your house and the meter, repairs those and walks away. The weatherhead, riser pipe, straps, meter box and panel all belong to the owner, and most owners are amazed the box is theirs. A crew won’t energise a box that’s been half torn down. So we photograph it, rebuild it, get an inspector out and pass the utility what it needs to switch you on.',
+        body: 'You flick the hall switch in Newport, nothing happens, and through the window the house next door has every lamp lit. That usually puts the fault on your property. The utility looks after its poles, the drop wire reaching your house and the meter, repairs those and walks away. The weatherhead, riser pipe, straps, meter box and panel all belong to the owner, and most owners are amazed the box is theirs. Because a crew won’t energize a box that’s been half torn down, we photograph it, rebuild it, get an inspector out and pass the utility what it needs to switch you on.',
       },
       {
         title: 'Storm Safety Before the Repair in Newport',
-        body: 'In Newport, a wire drooping over a fence or curled on the sidewalk should be assumed live. Keep clear, bring the kids and pets in, and don’t yank at the branch that brought it down. 911 and the utility hear from you first, an electrician later. Portable generators stay outdoors and well away from the house’s openings, cords running to each appliance. Hooked up to a wall socket or the panel minus a transfer switch, a generator puts power onto the street wire, which can kill the person mending it. One failed reset is enough for a main breaker. Tell us about meter or mast damage first.',
+        body: 'In Newport, a wire drooping over a fence or curled on the sidewalk should be assumed live. Keep clear, bring the kids and pets in, and don’t yank at the branch that brought it down. Call 911 and the utility first, and an electrician later. If you run a portable generator while you wait, it stays outdoors and well away from the house’s openings, with cords running to each appliance. Hooked up to a wall socket or the panel minus a transfer switch, a generator puts power onto the street wire, which can kill the person mending it. Inside, give a main breaker one reset, and if that fails, leave it alone. Tell us about meter or mast damage first.',
       },
       {
         title: 'Surge Damage After a Storm in Newport',
@@ -50,7 +50,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does my insurer need after storm damage in Newport?',
-        a: 'Your adjuster will likely ask for snapshots of the damage exactly as the storm left it and an invoice listing each fitting. Breakage on the owner’s side of the meter belongs on your own homeowner claim, and the utility won’t be paying for it. We photograph the moment we pull up. Qualifying homeowners can spread the cost with financing.',
+        a: 'Your adjuster will likely ask for snapshots of the damage exactly as the storm left it and an invoice listing each fitting. Breakage on the owner’s side of the meter belongs on your own homeowner claim, and the utility won’t be paying for it, so we photograph the moment we pull up. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How quickly can you send an electrician to Newport after a storm?',

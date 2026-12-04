@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'Downtown, 87.3% of homes are rented, by Census figures, and most sit in buildings of 50 or more units, so tenants start with management. The mini-splits we see here are mostly in condos and in pre-1940 buildings, where heads were added to rooms with no ductwork and outdoor units ended up on a roof or a back wall. Owners and managers get the diagnosis and a flat price before any work.',
   emergencyParagraph:
-    'Electric heat is the norm Downtown, and with January lows near 23F on National Weather Service normals, a dead mini-split matters where it’s the only heat. Older residents, babies and anyone ill feel it first. If water comes through the ceiling from upstairs, or a breaker trips again, cut that breaker. Most calls get same-day service, weekends too.',
+    'Electric heat is the norm Downtown, and with January lows near 23F on National Weather Service normals, a dead mini-split matters where it’s the only heat, with older residents, babies and anyone ill feeling it first. Water is the other emergency, so if it comes through the ceiling from upstairs, or a breaker trips again, cut that breaker. Most calls get same-day service, weekends too.',
   commonIntro:
     'Condo owners, landlords and building managers book most of this work, in older buildings and new ones alike. What we see most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A tenant can check a few things before reporting a fault, and an owner can check them before calling us. The remote needs fresh batteries and a mode of cool, heat or dry, since fan only circulates air. The unit’s breaker should be on. Filters behind the head’s front panel rinse clean and go back dry. After a power cut, a breaker reset often clears the board. Past those, a dripping head, iced lines, a returning error light or room-temperature air means a repair. Rooftop disconnects are for management. We read the code, price the repair for the owner, and test each head.',
+        body: 'A tenant can check a few things before reporting a fault, and an owner can check them before calling us. Start with the remote, which needs fresh batteries and a mode of cool, heat or dry, since fan only circulates air, then make sure the unit’s breaker is on. The filters behind the head’s front panel rinse clean and go back in dry, and after a power cut, a breaker reset often clears the board. Past those checks, a dripping head, iced lines, a returning error light or room-temperature air means a repair, and rooftop disconnects are for management. When we come out, we read the code, price the repair for the owner, and test each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Downtown Cincinnati',

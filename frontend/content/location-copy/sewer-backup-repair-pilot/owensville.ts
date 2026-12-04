@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Grease is often the first thing we look for in Owensville. The village is small, about three hundred homes by Census count, and its median year built is 1974. Most went up between the 1960s and the end of the century, and kitchen grease has had years to coat those pipes, though roots and sagging runs still turn up. Six in ten homes are detached houses, and the apartment buildings share lines between units. You see the camera footage and approve a written price before we start.',
+    'Grease is often the first thing we look for in Owensville. The village is small, about three hundred homes by Census count, with a median year built of 1974, and most went up between the 1960s and the end of the century. Kitchen grease has had years to coat those pipes, though roots and sagging runs still turn up. Six in ten homes are detached houses, while the apartment buildings share lines between units, so a backup there can reach more than one household. Either way, you see the camera footage and approve a written price before we start.',
   emergencyParagraph:
     'A sewer backup is dirty water full of germs, so keep children and pets out of that room. Turn off taps, skip flushing and hold the laundry. If it is still rising and the shutoff valve is safe to reach, close it. In Owensville, a plumber usually reaches a backup the same day, weekends too.',
   commonIntro:
@@ -37,7 +37,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Owensville',
-        body: 'Snaking pokes a hole in a grease plug and leaves the ring on the pipe walls. It cuts a path through roots that grow back, and it can’t raise a sag. That’s why, in Owensville as anywhere, the same line backs up again on a familiar timetable. Owners who have snaked it more than once have been paying to skip a diagnosis. A camera supplies one.',
+        body: 'Snaking pokes a hole in a grease plug and leaves the ring on the pipe walls, it cuts a path through roots that will grow back, and it can’t raise a sag at all. That’s why, in Owensville as anywhere, the same line backs up again on a familiar timetable. Owners who have snaked it more than once have really been paying to skip a diagnosis, and a camera supplies one by showing what is actually inside the line.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Owensville Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage is backing up in my house in Owensville. What should I do first?',
-        a: 'Put every faucet, toilet and appliance in the house on hold, and keep children and animals clear of the spill. If the level keeps creeping up and the shutoff valve is within safe reach, close it. Then ring us. Sewage-soaked carpet, drywall or subfloor is porous, so it gets cut out and replaced.',
+        a: 'Put every faucet, toilet and appliance in the house on hold, and keep children and animals clear of the spill. If the level keeps creeping up and the shutoff valve is within safe reach, close it, then ring us. Once the backup is cleared, anything porous the sewage soaked, such as carpet, drywall or subfloor, gets cut out and replaced.',
       },
       {
         q: 'How much will a sewer backup repair cost in Owensville?',

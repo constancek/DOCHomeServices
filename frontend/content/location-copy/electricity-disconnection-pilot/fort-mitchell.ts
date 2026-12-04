@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'A scorched meter socket is enough to keep the power off at a house in Fort Mitchell, because the utility won’t reconnect until a licensed electrician replaces it and, usually, an inspector passes the job. Housing runs from Beechwood and Fort Mitchell Heights, where homes date from roughly 1890 to the 1930s, to 1970s apartment blocks, with a 1971 median by Census figures. Older services mean a longer inspection list. The written price follows our diagnosis.',
+    'A scorched meter socket is enough to keep the power off at a house in Fort Mitchell, because the utility won’t reconnect until a licensed electrician replaces it and, usually, an inspector passes the job. Housing runs from Beechwood and Fort Mitchell Heights, where homes date from roughly 1890 to the 1930s, to 1970s apartment blocks, with a 1971 median by Census figures. Older services mean a longer inspection list, and the written price follows once our diagnosis is done.',
   emergencyParagraph:
-    'In Fort Mitchell, losing the service takes out the heat, any cooling and the sump pump at a stroke. If the meter box has torn off the house, stay clear of it. A wire on the ground is a 911 call first and a Duke Energy Kentucky call second. Most calls get an electrician that day, weekends too.',
+    'In Fort Mitchell, losing the service takes out the heat, any cooling and the sump pump at a stroke, so it is worth acting fast but carefully. If the meter box has torn off the house, stay clear of it, and if a wire is on the ground, call 911 first and Duke Energy Kentucky second. Once the scene is safe, most calls get an electrician that day, weekends too.',
   commonIntro:
     'Along Dixie Highway and the streets off it, from early 1900s homes to apartment buildings, disconnections in Fort Mitchell tend to come from one of these:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const fortMitchell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Fort Mitchell',
-        body: 'We start a dark house in Fort Mitchell by tracing the whole service. That means the weatherhead, the mast pipe, the wires down to the meter base, then the panel and its grounding electrode and bonding. From there we can say which repair this is and which permit goes with it. While we repair the fault, we correct any grounding or bonding below current code, because the inspector reviews both. We ask for the inspection when the permit goes in. Once the meter is refitted, breakers come on one by one, and we put in writing anything to watch, such as an overloaded subpanel.',
+        body: 'We start a dark house in Fort Mitchell by tracing the whole service: the weatherhead, the mast pipe, the wires down to the meter base, then the panel and its grounding electrode and bonding. With all of that traced, we can say which repair this is and which permit goes with it. While we repair the fault, we correct any grounding or bonding below current code, because the inspector reviews both, and we ask for the inspection when the permit goes in. Once the meter is refitted, breakers come on one by one, and we put in writing anything to watch, such as an overloaded subpanel.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Fort Mitchell',
-        body: 'Plenty of owners take the box holding the meter for utility property. The utility’s share is small, just the overhead line and the meter. The socket box, mast, weatherhead, service wires and panel are the owner’s, so storm damage to them is an insurance matter, not something the utility fixes. When the utility red-tags that equipment, it won’t energise it, and wiping away the visible damage changes nothing. The tag lifts after a licensed electrician corrects the cause and an inspector signs the work. Hand us whatever tag or hanger was left. Never touch a pulled or locked meter, because Kentucky makes tampering with one a criminal offence.',
+        body: 'Plenty of owners take the box holding the meter for utility property. The utility’s share is small, just the overhead line and the meter. The socket box, mast, weatherhead, service wires and panel are the owner’s, so storm damage to them is an insurance matter, not something the utility fixes. When the utility red-tags that equipment, it won’t energize it, and wiping away the visible damage changes nothing. The tag lifts after a licensed electrician corrects the cause and an inspector signs the work, so hand us whatever tag or hanger was left. Never touch a pulled or locked meter, because Kentucky makes tampering with one a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Fort Mitchell',
-        body: 'Some houses near Dixie Highway come to new owners through an estate, and some apartments sit empty between tenants long enough for the utility to want the service checked. On the oldest homes, panel and grounding can trail current code by decades. A short look clears some. Others need a new panel, and we say which after inspecting. Your quote shows a like-for-like refit next to a modern, properly sized service, because labour and permit cost the same.',
+        body: 'Some houses near Dixie Highway come to new owners through an estate, and some apartments sit empty between tenants long enough for the utility to want the service checked. On the oldest homes, panel and grounding can trail current code by decades, so that check tells us a lot. A short look clears some of them, while others need a new panel, and we say which after inspecting. Because labor and permit cost the same either way, your quote shows a like-for-like refit next to a modern, properly sized service.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Disconnection Repair',
@@ -50,7 +50,7 @@ export const fortMitchell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a reconnection repair cost in Fort Mitchell?',
-        a: 'What failed decides it. Fitting a new meter base is a much lighter day than rebuilding an entire service, so we diagnose before giving any number. Then you sign off one flat price in writing, and the utility’s own fees stay separate. Qualifying homeowners can use financing.',
+        a: 'What failed decides it. Fitting a new meter base is a much lighter day than rebuilding an entire service, so we diagnose before giving any number. Then you sign off one flat price in writing, with the utility’s own fees kept separate, and qualifying homeowners can finance our part of the bill.',
       },
       {
         q: 'How long before the power is back in Fort Mitchell?',

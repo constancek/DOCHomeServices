@@ -27,11 +27,11 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Start with the GFCI outlets in the kitchen, bathrooms, garage and outside: one trip can shut down outlets in several rooms, and a reset fixes it. A breaker that trips one time and stays on afterward is nothing to worry about. A dead bulb is just a bulb. Book an inspection when breakers trip often, lights flicker across several circuits, outlets run warm, or cords have become permanent wiring. Buying or selling a 1960s or 1970s Fort Wright house, or adding a heat pump or charger, is also worth a check first.',
+        body: 'Start with the GFCI outlets in the kitchen, bathrooms, garage and outside, because one trip can shut down outlets in several rooms, and a reset fixes it. Some other things look alarming but aren’t: a breaker that trips one time and stays on afterward is nothing to worry about, and a dead bulb is just a bulb. Book an inspection when breakers trip often, lights flicker across several circuits, outlets run warm, or cords have become permanent wiring. A check is also worth having first when you’re buying or selling a 1960s or 1970s house in Fort Wright, or adding a heat pump or charger.',
       },
       {
         title: 'Inspection, Repair or Rewire in Fort Wright?',
-        body: 'Rewiring rarely comes up in Fort Wright; the inspection usually points to the panel or a few circuits. Loose connections, a tired breaker and missing GFCIs are repairs. A panel too small for what the house now runs, or one in poor condition, gets replaced. In the rare older house with cloth or knob-and-tube wiring, we price a rewire next to spot repairs. Ours is a safety inspection with a written report. Permitted work then gets an official inspection, which we arrange after pulling the permit. The decision on repairs stays with you.',
+        body: 'Rewiring rarely comes up in Fort Wright, because the inspection usually points to the panel or a few circuits. Loose connections, a tired breaker and missing GFCIs are repairs, while a panel too small for what the house now runs, or one in poor condition, gets replaced. In the rare older house with cloth or knob-and-tube wiring, we price a rewire next to spot repairs. Ours is a safety inspection with a written report, and it is separate from the official inspection that permitted work gets afterward, which we arrange after pulling the permit. The decision on repairs stays with you.',
       },
     ],
     whyTitle: 'Why Fort Wright Homeowners Call Us',
@@ -44,11 +44,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'What parts of the house do you inspect?',
-        a: 'The main panel and its breakers, grounding and bonding, every outlet and switch we can reach, GFCI and AFCI protection, wiring visible in the basement, garage and attic, and the circuits powering your smoke alarms. You get a written report at the end.',
+        a: 'We inspect the main panel and its breakers, grounding and bonding, every outlet and switch we can reach, GFCI and AFCI protection, wiring visible in the basement, garage and attic, and the circuits powering your smoke alarms. You get a written report at the end covering what we found.',
       },
       {
         q: 'Am I stuck with you for the repair work?',
-        a: 'No. The report is yours, and you can get quotes from any licensed electrician. Choose us and each repair gets a flat price you approve before work begins, no overtime fees, and financing for a larger job like a panel upgrade.',
+        a: 'No. The report is yours, and you can take it to any licensed electrician for quotes. If you choose us for the work, each repair gets a flat price you approve before it begins, with no overtime fees, and a larger job like a panel upgrade can be financed.',
       },
     ],
   },

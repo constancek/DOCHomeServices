@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillon Builders put up Dillonvale as a subdivision in the 1940s, and Census figures show nearly three in four homes date from 1940 through 1959. On houses that old, we worry less about the pipe than the cable it carries. Rain getting past a worn cap follows that cable down into the meter base and toward the panel, rusting lugs until lights begin to flicker. Most homes here are detached and lived in by their owners. We inspect from the cap down and quote a set price before starting.',
+    'Dillon Builders put up Dillonvale as a subdivision in the 1940s, and Census figures show nearly three in four homes date from 1940 through 1959. On houses that old, we worry less about the pipe than the cable it carries, because rain getting past a worn cap follows that cable down into the meter base and toward the panel, rusting lugs until lights begin to flicker. Most homes here are detached and lived in by their owners, so the mast and cable are usually the owner’s to repair. We inspect from the cap down and quote a set price before starting.',
   emergencyParagraph:
     'A mast torn loose by a branch, sparks at the cap or a dead half of the house is worth a same-day call in Dillonvale. Keep a wide berth around any downed wire and let the utility know, since it may still be live. We get to house-side damage same day on most calls, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Dillonvale',
-        body: 'On roofs in Dillonvale, storm damage tends to surface later as a cable problem. A branch lying on the wires drags at the pipe on your house, which gives before the pole would, and wind does the same in small pulls. Each pull can crack the roof seal or work the wire hook loose, and from then on rain slips in and trickles down the cable to the meter. The utility won’t reconnect a mast in that state. Storm repairs on the homeowner’s side go to your insurer. After a storm, look up from the sidewalk to see the pipe plumb, the weatherhead flush and the meter base square.',
+        body: 'On roofs in Dillonvale, storm damage tends to surface later as a cable problem. A branch lying on the wires drags at the pipe on your house, which gives before the pole would, and wind does the same in small pulls. Each pull can crack the roof seal or work the wire hook loose, and from then on rain slips in and trickles down the cable to the meter. The utility won’t reconnect a mast in that state, and since the damage sits on the homeowner’s side, the repair goes to your insurer. After a storm, look up from the sidewalk to see the pipe plumb, the weatherhead flush and the meter base square.',
       },
       {
         title: 'The Utility’s Side and Yours in Dillonvale',
@@ -54,7 +54,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Can a storm bend a mast without me noticing?',
-        a: 'It can, which is why a look after a storm helps. A limb on the wires or steady wind can bend the pipe slightly and loosen the roof seal. Rain then gets in quietly, and the utility won’t reconnect a damaged mast. Storm damage on your side is an insurance matter.',
+        a: 'It can, which is why a look after a storm helps. A limb on the wires or steady wind can bend the pipe slightly and loosen the roof seal, and rain then gets in quietly behind it. That matters because the utility won’t reconnect a damaged mast, and storm damage on your side is an insurance matter.',
       },
     ],
   },

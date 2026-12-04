@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'In Oakley, plumbing calls split into two lists. Census figures put close to half its homes at 1939 or earlier, and those bungalow-era houses bring tired flappers, weeping faucet stems and second floors where the shower barely dribbles. Roughly one home in eight is from 2000 onward, much of it apartments, and those calls are a fitting that crept loose, a mixing valve that swings or a washer box that seeps. Just over half the households rent. We name the failure and quote one set price for your okay.',
+    'In Oakley, plumbing calls split into two lists. Census figures put close to half its homes at 1939 or earlier, and those bungalow-era houses bring tired flappers, weeping faucet stems and second floors where the shower barely dribbles. Roughly one home in eight is from 2000 onward, much of it apartments, and those calls are a fitting that crept loose, a mixing valve that swings or a washer box that seeps. With just over half the households renting, many of those calls reach us through an owner or manager. Whoever books, we name the failure and quote one set price for your okay.',
   emergencyParagraph:
-    'A toilet spilling over or a washer hose bursting upstairs puts water through the ceiling below, and the soaking keeps widening. Grandparents lose their footing on slick tile. Close the main shutoff. Pipes running through exterior walls can ice up during a deep cold spell. Most jobs wrap up that day, Saturday and Sunday included.',
+    'A toilet spilling over or a washer hose bursting upstairs puts water through the ceiling below, and the soaking keeps widening the longer it runs, so close the main shutoff first. Wet floors bring their own danger, since grandparents lose their footing on slick tile. In a deep cold spell, pipes running through exterior walls can ice up as well. Most of these jobs wrap up that day, Saturday and Sunday included.',
   commonIntro:
     'Around Madison Road, prewar bungalows and newer apartment blocks break down differently, and these clues cover both:',
   localFaqs: [
     {
       q: 'In a newer apartment in Oakley, why does the shower go icy whenever a toilet flushes?',
-      a: 'The refilling tank steals water from the same branch, and a shower valve whose balancing spool has stuck can’t adjust. Newer buildings also turn up supply connections cinched down crooked during construction. We test the valve, free or replace that spool and correct the fitting.',
+      a: 'The refilling tank steals water from the same branch, and a shower valve whose balancing spool has stuck can’t adjust to the drop. In newer buildings we also find supply connections that were cinched down crooked during construction, which pinches the flow further. We test the valve, free or replace that spool and correct the fitting.',
     },
     {
       q: 'What causes the white crust on faucets and toilet parts in Oakley?',
@@ -33,16 +33,16 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Oakley',
-        body: 'Hidden water behaves differently by building. Newer units hide it behind drywall around the tub, and the older houses hide it inside plaster ceilings under the bathroom. Either way, nobody notices until paint blisters or flooring turns spongy, and by then mold may be growing. One slow seep can run off tens of thousands of gallons. We shut fixtures down one by one and read moisture, so only one opening gets cut. After fixing it, we run everything again to prove the area stays dry, then tidy up.',
+        body: 'Hidden water behaves differently by building. Newer units hide it behind drywall around the tub, and the older houses hide it inside plaster ceilings under the bathroom. Either way, nobody notices until paint blisters or flooring turns spongy, and by then mold may be growing, since one slow seep can run off tens of thousands of gallons. To find it, we shut fixtures down one by one and read moisture, so only one opening gets cut. After fixing it, we run everything again to prove the area stays dry, then tidy up.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Oakley',
-        body: 'Grit in a spout screen chokes one faucet. A rust-narrowed incoming line chokes all of them in an older bungalow, and only that line repair restores flow. Hair in a sink trap and a blockage farther along the drain also call for different fixes. We figure out which you have, tune pressure in newer buildings and suggest an occasional checkup, so you pay once.',
+        body: 'Weak flow and slow drains each have more than one cause, and each cause needs its own fix. Grit in a spout screen chokes one faucet, while a rust-narrowed incoming line chokes all of them in an older bungalow, and only repairing that line restores flow. On the drain side, hair in a sink trap and a blockage farther along the drain call for different tools. We figure out which you have, tune pressure in newer buildings and suggest an occasional checkup, so you pay once for the right repair.',
       },
     ],
     whyTitle: 'Why Residents in Oakley Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who dig for the reason a part quit, describe it without jargon and attach a firm figure before any wrench turns. Most repairs in Oakley are wrapped up during one visit, usually the day you phone.',
+      'Our licensed plumbers dig for the reason a part quit, describe it without jargon and attach a firm figure before any wrench turns. Most repairs in Oakley are wrapped up during one visit, usually the day you phone.',
     sharedFaqs: [
       {
         q: 'Which plumbing jobs fall under repair in Oakley?',

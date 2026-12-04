@@ -12,7 +12,7 @@ export const kenwood: LocationServiceCopy = {
     },
     {
       q: 'My rented apartment in Kenwood has a dead kitchen light. Who fixes it?',
-      a: 'Tell your property manager in writing, since management approves and schedules fixture repairs. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good and safe working order. Wiring is our end; leases stay with you and the owner. Popping in a spare bulb is fine.',
+      a: 'Tell your property manager in writing, since management approves and schedules fixture repairs, and Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied electrical fixtures in good and safe working order. Popping in a spare bulb while you wait is fine. Wiring is our end; leases stay with you and the owner.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Kenwood',
-        body: 'Amber glass, starburst brass and yellowed acrylic panels from the 1960s and 1970s still turn up across these streets, and retiring them freshens a room quickly. When one goes dark, screw in a spare bulb, try the wall switch, glance at the breaker, and see whether the dimmer suits LED bulbs. With the relic down, we confirm the box sits tight, splices are clean and a ground wire is bonded. Whatever misses code is corrected right there. Then the replacement is fastened square and flicked on and off until it shines evenly without flicker.',
+        body: 'Amber glass, starburst brass and yellowed acrylic panels from the 1960s and 1970s still turn up across these streets, and retiring them freshens a room quickly. If one has simply gone dark, screw in a spare bulb, try the wall switch, glance at the breaker, and see whether the dimmer suits LED bulbs before deciding it has to go. Once the relic is down, we confirm the box sits tight, splices are clean and a ground wire is bonded, and whatever misses code is corrected right there. Then the replacement is fastened square and flicked on and off until it shines evenly without flicker.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Kenwood',
-        body: 'Ranch ceilings were boxed for featherweight glass, not crystal. Anything hefty wants a box listed to carry it, and a light kit sharing space with fan blades wants a fan-rated box. Certain split-levels and ranches from that era ran ungrounded cable to the ceiling, which we remedy ahead of metal fixtures. Brightening a gloomy hallway with a second light means new cable, perhaps three-way switches at both ends, and in most places here a permit. Sycamore Township sits in unincorporated Hamilton County, so Inspection Bureau, Inc. (IBI) takes our electrical filing.',
+        body: 'Ranch ceilings in Kenwood were boxed for featherweight glass, not crystal. Anything hefty wants a box listed to carry it, and a light kit sharing space with fan blades wants a fan-rated box. Grounding is the other gap, because certain split-levels and ranches from that era ran ungrounded cable to the ceiling, which we remedy ahead of metal fixtures. Brightening a gloomy hallway with a second light goes beyond a swap, since it means new cable, perhaps three-way switches at both ends, and in most places here a permit. Sycamore Township sits in unincorporated Hamilton County, so Inspection Bureau, Inc. (IBI) takes our electrical filing.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Kenwood',
-        body: 'Most new fixtures are made for LED bulbs, which stay steady, pull less power, last for years and barely warm up. A split-level kitchen works well with overhead light for the counters plus pendants above an island or peninsula. Ranch hallways need fixtures spaced to kill dark patches. A living room reads warmer in the evening with layered ambient and accent light than with one center fixture.',
+        body: 'Most new fixtures are made for LED bulbs, which stay steady, pull less power, last for years and barely warm up, so the real planning is about where each light goes. A split-level kitchen works well with overhead light for the counters plus pendants above an island or peninsula, while ranch hallways need fixtures spaced to kill dark patches. In the living room, layered ambient and accent light reads warmer in the evening than one center fixture.',
       },
     ],
     whyTitle: 'Why Residents in Kenwood Choose Us for Light Fixtures',

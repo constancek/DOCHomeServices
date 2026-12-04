@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mount Healthy',
-        body: 'We treat the house as one project and go room by room so every light pulls its weight. Food prep wants light landing on the counter, often from recessed fixtures overhead. A living room gets a broad base layer and an accent on a wall, a shelf or a favorite chair. Halls get enough light to see each step and doorway. Bedrooms, baths and basements each get fixtures fitted to their purpose, with the basement lit evenly into the corners. A fixture gone dark first gets a new bulb, a switch cycle and a breaker check.',
+        body: 'We treat the house as one project and go room by room so every light pulls its weight. Food prep wants light landing on the counter, often from recessed fixtures overhead. A living room gets a broad base layer and an accent on a wall, a shelf or a favorite chair. Halls get enough light to see each step and doorway. Bedrooms, baths and basements each get fixtures fitted to their purpose, with the basement lit evenly into the corners. When a single fixture goes dark, though, the fix may be small, so it first gets a new bulb, a switch cycle and a breaker check.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mount Healthy',

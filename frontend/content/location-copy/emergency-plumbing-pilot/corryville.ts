@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Nine in ten households in Corryville rent, so the typical emergency happens in someone else’s building. Newer apartment complexes east of the university hold much of the housing, with about four in ten homes built since 2000 by Census count, while a third have stood since before 1940. This page speaks to owners, landlords and managers, and to tenants, whose job is to alert management fast and shut the fixture valve when water spreads. We stop the water, and the owner signs off on a flat price before repairs.',
   emergencyParagraph:
-    'A burst line or a plugged stack on an upper floor drains straight through the ceilings underneath, adding damage every hour. The city sees about 100 freezing nights a year in NOAA normals. If you smell gas, get out and ring the gas utility or 911 from the street. Most buildings in Corryville see a plumber that day, weekends included.',
+    'A burst line or a plugged stack on an upper floor drains straight through the ceilings underneath, adding damage every hour. Winter makes bursts likelier, since the city sees about 100 freezing nights a year in NOAA normals. If you smell gas, that comes before the water: get out and ring the gas utility or 911 from the street. Most buildings in Corryville see a plumber that day, weekends included.',
   commonIntro:
     'Most of these calls come from big apartment buildings and pre-war houses in Corryville.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Corryville',
-        body: 'Renters can close the valve behind the toilet or beneath the sink, then phone the manager without waiting. An owner or manager who knows the building can shut the main or that floor’s riser valve. Ask the people upstairs to run no water, hold children and pets back from sewage and get your things out from under the drip. We’ll coach whoever calls.',
+        body: 'Renters can close the valve behind the toilet or beneath the sink, then phone the manager without waiting. Shutting the main or that floor’s riser valve is a job for an owner or manager who knows the building. Meanwhile, ask the people upstairs to run no water, hold children and pets back from sewage and get your things out from under the drip. Whoever calls, we’ll coach them through it.',
       },
     ],
     whyTitle: 'Why Landlords, Managers and Tenants in Corryville Call Us for Emergency Plumbing',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'The housing in Sharonville leans newer, with Census figures putting the median at 1974 and a big share built between 1980 and 1999. Almost every bathroom here came with a fan, which sounds like good news until you hear one. Builders tended to fit a bargain unit, small for a roomy main bath and noisier every winter. Roughly three in ten homes are in buildings of five or more units, and over four in ten are rented. We trace the airflow, then price the fix.',
+    'The housing in Sharonville leans newer, with Census figures putting the median at 1974 and a big share built between 1980 and 1999. Almost every bathroom here came with a fan, which sounds like good news until you hear one. Builders tended to fit a bargain unit, small for a roomy main bath and noisier every winter. Roughly three in ten homes are in buildings of five or more units, and over four in ten are rented, so many of those fans belong to an owner or manager rather than the person showering under them. We trace the airflow, then price the fix.',
   commonIntro:
     'From the cul-de-sacs to the apartment complexes off Chester Road, these four complaints top the list in Sharonville.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Sharonville',
-        body: 'Moisture that ends at an attic floor or a wall cavity never left, because it’s soaking into insulation and framing and setting the table for mold. In Sharonville, a second-floor bath below the attic typically gets a foil-taped duct up to a roof cap. A first-floor powder room or a basement bathroom needs a run between the floor joists to an exterior wall. Condo and apartment buildings add a step, since the owner or association chooses where any new cap can go. We fasten the duct at both ends and feel for air at the cap.',
+        body: 'Moisture that ends at an attic floor or a wall cavity never left, because it’s soaking into insulation and framing and setting the table for mold, so every fan has to vent all the way outdoors. In Sharonville, a second-floor bath below the attic typically gets a foil-taped duct up to a roof cap. A first-floor powder room or a basement bathroom has no attic overhead, so it needs a run between the floor joists to an exterior wall. Condo and apartment buildings add a step, since the owner or association chooses where any new cap can go. Whatever the route, we fasten the duct at both ends and feel for air at the cap.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Sharonville',

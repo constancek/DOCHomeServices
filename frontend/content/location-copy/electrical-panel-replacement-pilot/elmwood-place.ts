@@ -4,7 +4,7 @@ export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
     'About six in ten homes in Elmwood Place were built before 1940, Census figures show, in a village laid out in 1875. Houses that old can still have fuses, or a first breaker panel that filled up long ago. Most homes here are rented, many of them doubles, so the call often comes from a landlord. We go over the panel, breakers, feed wiring and meter base first. If a breaker or a tightened connection solves it, you’ll hear that, and the price is set before anything comes out.',
   emergencyParagraph:
-    'Call us right away if the panel smells scorched, feels hot or sparks, or if a breaker trips right after a reset. If floodwater or a leak has reached it, leave it alone. Turn a breaker off only where nothing around it is wet. Smoke or fire means get out and call 911. Same day on most calls, weekends too.',
+    'Call us right away if the panel smells scorched, feels hot or sparks, or if a breaker trips right after a reset. If floodwater or a leak has reached the panel, leave it alone, and only turn a breaker off where nothing around it is wet. Smoke or fire means everyone gets out and you call 911 first. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'In the old houses and doubles that fill the streets of Elmwood Place, these are the signs we’re usually called for:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Elmwood Place',
-        body: 'Even in a village this old, the panel is judged on what we find. A breaker that has stopped holding, a connection that’s loose or blackened, or one faulty circuit is a repair, and a sound panel stays on the wall. Fuses, a panel packed with no slot for another circuit, heat damage, or gear so old that parts aren’t made gets replaced. You see both prices and pick. Before calling, flip the tripped breaker back once. Then find any outlet with test and reset buttons, usually by a sink, in the basement or outside, since one that has tripped can shut a whole run of outlets.',
+        body: 'Even in a village this old, the panel is judged on what we find. A breaker that has stopped holding, a connection that’s loose or blackened, or one faulty circuit is a repair, and a sound panel stays on the wall. We replace it when we find fuses, a panel packed with no slot for another circuit, heat damage, or gear so old that parts aren’t made, and you see both prices and pick. Before calling, flip the tripped breaker back once, then find any outlet with test and reset buttons, usually by a sink, in the basement or outside, since one that has tripped can shut a whole run of outlets.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Elmwood Place',
@@ -50,7 +50,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'What tells me my panel in Elmwood Place needs replacing?',
-        a: 'Breakers that trip or fuses that blow often, lights that dim when something large starts, a burning smell, scorch marks or a warm cover. Here the fuse box is a common one, since so many homes in the village were built before 1940 and never had the panel changed.',
+        a: 'The usual signs are breakers that trip or fuses that blow often, lights that dim when something large starts, a burning smell, scorch marks or a warm cover. Here the fuse box itself is a common one, since so many homes in the village were built before 1940 and never had the panel changed.',
       },
       {
         q: 'Can I swap out my electrical panel myself in Elmwood Place?',

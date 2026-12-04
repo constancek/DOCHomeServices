@@ -27,15 +27,15 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Northbrook',
-        body: 'Charging happens while you sleep, and that’s the real change. Level 2 delivers far more than a standard outlet, so one night on the charger adds more range and trims waiting. Home charging often beats public station prices, and plenty of utilities bill overnight use at lower off-peak rates. You also skip hunting for an open public charger and the line once you find one. A professional install sizes breaker, wiring and grounding correctly, so the circuit neither overheats nor strains a panel already powering electric heat. Buyers shopping for houses in Northbrook are starting to look for one.',
+        body: 'Charging happens while you sleep, and that’s the real change. Level 2 delivers far more than a standard outlet, so one night on the charger adds more range and trims waiting. Home charging often beats public station prices, and plenty of utilities bill overnight use at lower off-peak rates. You also skip hunting for an open public charger and the line once you find one. A professional install sizes breaker, wiring and grounding correctly, so the circuit neither overheats nor strains a panel already powering electric heat, and that install counts later too, since buyers shopping for houses in Northbrook are starting to look for one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Northbrook',
-        body: 'Drive only a little, park by a healthy outlet, and the 120-volt cord riding along in the car may be enough. We’ll tell you so. That cord adds just a few miles per hour of charge, which covers errands and not much more. Check that the outlet answers to a breaker of its own, and never splice in an extension cord or trust an old outlet that sparks, buzzes or warms. Two EVs or a daily commute generally make Level 2 on a dedicated 240-volt circuit worth it. Cars parked on the street usually can’t use a home charger in practice.',
+        body: 'Drive only a little, park by a healthy outlet, and the 120-volt cord riding along in the car may be enough, and we’ll tell you so. That cord adds just a few miles per hour of charge, which covers errands and not much more. If you rely on it, check that the outlet answers to a breaker of its own, and never splice in an extension cord or trust an old outlet that sparks, buzzes or warms. Two EVs or a daily commute generally make Level 2 on a dedicated 240-volt circuit worth it. Cars parked on the street usually can’t use a home charger in practice.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Northbrook',
-        body: 'The year on the house decides nothing, and the load calculation decides plenty. Room in the panel buys the charger a dedicated circuit. With no room, we price a load-management device against a bigger panel or a service upgrade for you to choose between. Load management also lets two chargers share capacity. In unincorporated Colerain Township, Inspection Bureau, Inc. inspects electrical work, and we file the permit and meet the inspector.',
+        body: 'The year on the house decides nothing, and the load calculation decides plenty. If the panel has room, the charger gets a dedicated circuit. With no room, we price a load-management device against a bigger panel or a service upgrade for you to choose between, and load management has a second use, letting two chargers share capacity. In unincorporated Colerain Township, Inspection Bureau, Inc. inspects electrical work, and we file the permit and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for EV Charger Installation',
@@ -48,11 +48,11 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'How long does a charger install take at a house in Northbrook?',
-        a: 'Most jobs take several hours. A panel or service upgrade adds time, and our timeline reaches you before we begin. Two chargers in one visit take longer than one, though less than two separate trips would.',
+        a: 'Most jobs take several hours, and a panel or service upgrade adds to that, so our timeline reaches you before we begin. Two chargers in one visit take longer than one, though less than two separate trips would.',
       },
       {
         q: 'Do I need an electrician to install an EV charger in Northbrook?',
-        a: 'You do. A Level 2 charger needs a properly sized circuit, a load calculation on the panel, and a permit plus inspection. A licensed electrician makes it meet safety standards. Doing it yourself invites overheating and trouble at inspection when you sell.',
+        a: 'You do. A Level 2 charger needs a properly sized circuit, a load calculation on the panel, and a permit plus inspection, and a licensed electrician is the one who makes all of that meet safety standards. Doing it yourself invites overheating, along with trouble at inspection when you go to sell.',
       },
     ],
   },

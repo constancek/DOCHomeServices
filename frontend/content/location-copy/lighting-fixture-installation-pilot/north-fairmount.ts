@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'Porcelain bare-bulb holders still light plenty of closets, basements and back rooms on the hill in North Fairmount, and trading them for LED fixtures depends on the box behind them, a ground and the age of the wire. The median house along Baltimore Avenue and Carll Street dates from 1938, Census records show, and nearly two of every three predate 1940. Expect plaster, shallow boxes and ungrounded cable. Half the homes are rented. We open things up and fix the price before any porcelain comes off.',
+    'Porcelain bare-bulb holders still light plenty of closets, basements and back rooms on the hill in North Fairmount, and trading them for LED fixtures depends on the box behind them, a ground and the age of the wire. The median house along Baltimore Avenue and Carll Street dates from 1938, Census records show, and nearly two of every three predate 1940. Expect plaster, shallow boxes and ungrounded cable, and with half the homes rented, the price often goes to an owner rather than the person living there. We open things up and fix the price before any porcelain comes off.',
   commonIntro:
     'Pre-war frame houses climbing the hill above the Mill Creek valley, about half of them rented, bring in most of our fixture jobs in North Fairmount.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in North Fairmount',
-        body: 'A cheap test comes first, with a new bulb, a flip of the switch and a check of the panel, and a dimmer should carry an LED rating. Once a worn fixture is unscrewed, we see what the 1930s builders left. Typically that is a shallow pan box nailed to lath, cloth-wrapped conductors gone brittle from years of bulb heat, and no ground anywhere. A loose or undersized box gets replaced, damaged insulation gets trimmed or the run updated, and the splice is brought to code. Then the new light is fastened firmly and switched on for a test.',
+        body: 'A cheap test comes first, with a new bulb, a flip of the switch and a check of the panel, plus making sure any dimmer carries an LED rating. Once a worn fixture is unscrewed, we see what the 1930s builders left, which is typically a shallow pan box nailed to lath, cloth-wrapped conductors gone brittle from years of bulb heat, and no ground anywhere. A loose or undersized box gets replaced, damaged insulation gets trimmed or the run updated, and the splice is brought to code. Then the new light is fastened firmly and switched on for a test.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in North Fairmount',
-        body: 'Heavy fixtures and chandeliers need a box rated for what they weigh, and a light with a fan attached needs a fan-rated box. Old pan boxes in pre-war plaster seldom meet either standard. Many ceilings on this hill have no ground conductor, and certain fixtures stay in the carton until that is resolved. Lighting a spot that never had a fixture means new cable, a switch if one is missing and a permit in most places here. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file the paperwork.',
+        body: 'Heavy fixtures and chandeliers need a box rated for what they weigh, and a light with a fan attached needs a fan-rated box, yet old pan boxes in pre-war plaster seldom meet either standard. Grounding is the other hurdle, since many ceilings on this hill have no ground conductor, and certain fixtures stay in the carton until that is resolved. Lighting a spot that never had a fixture is a bigger job, because it means new cable, a switch if one is missing and a permit in most places here. Inside Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file the paperwork.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in North Fairmount',
-        body: 'LED fixtures give steady light on a smaller share of power, keep heat away from tired old boxes and go a long time between bulb changes. Small kitchens on the hill want one strong ceiling light rather than a weak one. Point dining light at the table itself. A front room feels comfortable with a ceiling fixture plus lamps, and steep inside stairs need every tread lit.',
+        body: 'LED fixtures give steady light on a smaller share of power, keep heat away from tired old boxes and go a long time between bulb changes. Placement does the rest of the work in these houses. Small kitchens on the hill want one strong ceiling light rather than a weak one, and dining light should point at the table itself. A front room feels comfortable with a ceiling fixture plus lamps, and steep inside stairs need every tread lit.',
       },
     ],
     whyTitle: 'Why Hillside Homeowners and Landlords in North Fairmount Choose Us for Light Fixtures',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'For a house in Hartwell, the display has to go up without anyone falling and run without blowing a breaker. This corner of Cincinnati grew up around a railroad station, and Census figures date a third of its homes to 1939 or earlier. Many are tall, with sharp pitches, deep porches and steps up from the sidewalk. Close to two in three homes are rented, so we work for owners, landlords and shops. We look the building over, test the outdoor receptacles and quote the design first.',
+    'For a house in Hartwell, the display has to go up without anyone falling and run without blowing a breaker. This corner of Cincinnati grew up around a railroad station, and Census figures date a third of its homes to 1939 or earlier. Many are tall, with sharp pitches, deep porches and steps up from the sidewalk, which makes the ladder work the hard part. Close to two in three homes are rented, so we work for owners, landlords and shops. Whoever books, we look the building over, test the outdoor receptacles and quote the design first.',
   commonIntro:
     'In Hartwell, porch-fronted houses from the railroad era stand near apartments and shops, and these are the reasons their owners hand us the ladder.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Hartwell',
-        body: 'Railroad-era houses in this part of Cincinnati have bold outlines, and the design simply follows them. Sharp gables get straight runs, the upper windows get framed, and the porch gets the full treatment from posts to rail to steps. A front tree or the shrubs along the walk can round it out. For a shop, we keep the light to the windows and the doorway. You choose classic white or multi-color and where the eye goes first. Every bulb is commercial grade and evenly spaced, so the house looks planned instead of pieced together over the years.',
+        body: 'Railroad-era houses in this part of Cincinnati have bold outlines, and the design simply follows them. Sharp gables get straight runs, the upper windows get framed, and the porch gets the full treatment from posts to rail to steps, with a front tree or the shrubs along the walk rounding it out. A storefront calls for a lighter hand, so for a shop we keep the light to the windows and the doorway. On either kind of building, you choose classic white or multi-color and where the eye goes first. Every bulb is commercial grade and evenly spaced, so the house looks planned instead of pieced together over the years.',
       },
       {
         title: 'Safe Holiday Light Installation in Hartwell',
-        body: 'Working a steep pitch above a porch roof in December is the dangerous part, and our crew handles it so your family stays on the ground. We begin by looking the house over with you, draw up the design, and install after you agree to the plan and its cost. Most homes need only a single day. Each hanger and clip is set to hang on through gusts and heavy, wet snow, even on the sharpest pitch. Once a roof ices over, ladder work ends for the year, so lock in a date early. November slots fill fast.',
+        body: 'Working a steep pitch above a porch roof in December is the dangerous part, and our crew handles it so your family stays on the ground. We begin by looking the house over with you, draw up the design, and install after you agree to the plan and its cost. Most homes need only a single day. Each hanger and clip is set to hang on through gusts and heavy, wet snow, even on the sharpest pitch. Once a roof ices over, ladder work ends for the year, and November slots fill fast, so lock in a date early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Hartwell',

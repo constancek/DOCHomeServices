@@ -27,7 +27,7 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Roselawn',
-        body: 'In a fourplex basement we work tank by tank. Each one has a bed of water-borne minerals on its floor, and the burner or elements must heat through it, so the tank rumbles and the upstairs unit runs out first. Draining and flushing clears it. Closet heaters also get their drain pan and line checked. The anode rod gives itself up to corrosion to spare the lining; we pull it and price a new one if needed. We lift each relief valve and look at its pipe. Gas units: burner, pilot, vent, gas line. Electric units: elements, thermostats. Repairs are priced per tank and wait for approval.',
+        body: 'In a fourplex basement we work tank by tank. Each one has a bed of water-borne minerals on its floor, and the burner or elements must heat through it, so the tank rumbles and the upstairs unit runs out first; draining and flushing clears it. Closet heaters also get their drain pan and line checked. The anode rod gives itself up to corrosion to spare the lining, so we pull it and price a new one if needed. We lift each relief valve and look at its pipe, then check the burner, pilot, vent and gas line on gas units, or the elements and thermostats on electric ones. Repairs are priced per tank and wait for approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const roselawn: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Roselawn Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Fourplexes and 1960s houses are most of our maintenance work in Roselawn, often four tanks to a building. Licensed, insured technicians, all background-checked and drug-tested, and prices approved before any work.',
+      'Fourplexes and 1960s houses are most of our maintenance work in Roselawn, often four tanks to a building. Every technician we send is licensed and insured, background-checked and drug-tested, and the owner approves prices before any work starts.',
     sharedFaqs: [
       {
         q: 'What will water heater maintenance cost in Roselawn?',

@@ -8,7 +8,7 @@ export const paddockHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Paddock Hills. Who handles water heater upkeep?',
-      a: 'Your landlord or the company managing the building, because the heater is theirs. Ohio’s ORC 5321.04 (A)(4) and (A)(6) oblige landlords to keep appliances in good, safe working order and to supply reasonable hot water. Send them the details in writing. We tend heaters; settling leases isn’t our role.',
+      a: 'Your landlord or the company managing the building handles it, because the heater is theirs. Ohio’s ORC 5321.04 (A)(4) and (A)(6) oblige landlords to keep appliances in good, safe working order and to supply reasonable hot water, so send them the details in writing. We tend heaters; settling leases isn’t our role.',
     },
     {
       q: 'Our Tudor in Paddock Hills dates from before 1940. Does that basement setup complicate servicing?',
@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Paddock Hills',
-        body: 'We start at the drain spigot: empty the tank, then flush until the water leaving it is clear. Loose minerals from the supply settle as a crust on the bottom, the flame or elements must heat through that crust, and that’s the crackling and the early run-outs. The anode comes out next; this rod corrodes in the tank’s place, and once it’s worn thin we quote a new one. The relief valve’s lever gets lifted and its outlet pipe traced. On gas: burner, pilot, flue, gas union. On electric: elements and thermostats. Apartment closets get the pan and shutoff checked. Repairs are quoted and wait for approval.',
+        body: 'We start at the drain spigot: empty the tank, then flush until the water leaving it is clear. Loose minerals from the supply settle as a crust on the bottom, and the flame or elements must heat through that crust, which is what causes the crackling and the early run-outs. The anode comes out next. This rod corrodes in the tank’s place, and once it’s worn thin we quote a new one. We lift the relief valve’s lever and trace its outlet pipe. On a gas heater we check the burner, pilot, flue and gas union, and on an electric one the elements and thermostats. In apartment closets the pan and shutoff get checked as well. Any repair is quoted and waits for your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Paddock Hills',
-        body: 'Storage tanks get the flush and anode pull. Tankless heaters build scale on the heat exchanger, so we cycle a descaler through and clean the inlet screen. Both gas and electric are common in Paddock Hills, so each gets its own checklist: burner and venting for gas, elements and wiring for electric. Tankless is worth discussing when a tank is near replacement, not sooner, and only if you raise it.',
+        body: 'Storage tanks get the flush and anode pull. Tankless heaters have a different problem, scale on the heat exchanger, so we cycle a descaler through and clean the inlet screen. Both gas and electric are common in Paddock Hills, so each gets its own checklist: burner and venting for gas, elements and wiring for electric. Tankless is worth discussing when a tank is near replacement, not sooner, and only if you raise it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Basement heaters under revival-style houses and closet units in apartment buildings are most of our work in Paddock Hills. Licensed and insured technicians, each background-checked and drug-tested, with a figure agreed before we begin.',
+      'Basement heaters under revival-style houses and closet units in apartment buildings are most of our work in Paddock Hills. The technicians who service them are licensed and insured, each one background-checked and drug-tested, and they work from a figure agreed before we begin.',
     sharedFaqs: [
       {
         q: 'How much is a water heater service in Paddock Hills?',
@@ -52,7 +52,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Can I drain the heater on my own?',
-        a: 'Handy owners can let a few buckets out of the drain spigot. Stop if the spigot is old and won’t shut tight afterward; that’s our job. So are the gas burner and the relief valve test, which on an older valve can leave it dripping.',
+        a: 'Handy owners can let a few buckets out of the drain spigot. Stop if the spigot is old and won’t shut tight afterward, because at that point it’s our job, and so are the gas burner and the relief valve test, which on an older valve can leave it dripping.',
       },
     ],
   },

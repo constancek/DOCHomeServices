@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'Most Walnut Hills AC work is in apartments, not houses. Census figures put 61.4% of homes in buildings of five units or more, and most households rent, so the owner or manager usually books the repair. Electricity heats 63.2% of homes, so the cooling tends to come from a heat pump or an electric air handler in a closet rather than a coil on a gas furnace. Much of the housing predates 1940.Whoever pays learns what broke and what it costs before we start.',
+    'Most Walnut Hills AC work is in apartments, not houses. Census figures put 61.4% of homes in buildings of five units or more, much of the housing predates 1940, and most households rent, so the owner or manager usually books the repair. Electricity heats 63.2% of homes, so the cooling tends to come from a heat pump or an electric air handler in a closet rather than a coil on a gas furnace. Whoever pays learns what broke and what it costs before we start.',
   emergencyParagraph:
     'Many Walnut Hills homes are in large apartment towers, where upper floors heat up fast. A typical year brings 21 days at 90 degrees, by National Weather Service records, and a dead unit up high is hard on older residents. We fix air handlers and heat pumps, mostly the day you contact us, weekends too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace the AC in Your Unit in Walnut Hills?',
-        body: 'Check the install date first. Some Walnut Hills buildings went up in the last few years, and their systems may be new enough that a manufacturer’s parts warranty still covers the failed part. On older equipment, 12 years is the dividing line: below it, fix the one part that broke; above it, a compressor failure is the time to price new equipment. Condo owners should check association rules on outdoor units before replacing. Any replacement needs a mechanical permit from Buildings & Inspections. Before then, a heat pump low on refrigerant leans on backup electric heat in cold weather, and the Duke Energy Ohio bill shows it.',
+        body: 'Check the install date first. Some buildings in Walnut Hills went up in the last few years, and their systems may be new enough that a manufacturer’s parts warranty still covers the failed part. On older equipment, 12 years is the dividing line: below it, fix the one part that broke; above it, a compressor failure is the time to price new equipment. If replacement wins, condo owners should check association rules on outdoor units first, and any replacement needs a mechanical permit from Buildings & Inspections. Until the decision is made, watch the bill, because a heat pump low on refrigerant leans on backup electric heat in cold weather, and the Duke Energy Ohio bill shows it.',
       },
     ],
     whyTitle: 'Why Walnut Hills Renters and Landlords Call Us',

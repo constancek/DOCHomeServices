@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills was laid out from 1926 beside Devou Park, and Census figures put its median home at 1953. Most houses here therefore predate central air and had it threaded in later through an attic or basement, often with ducts too small for what owners expect now and a condenser at the side of the house. Roughly a fifth were built after 2000 and usually take a direct swap. Apartment owners decide for their tenants. We fix the price first and say plainly when a part will do.',
+    'Park Hills was laid out from 1926 beside Devou Park, and Census figures put its median home at 1953. Most houses here therefore predate central air and had it threaded in later through an attic or basement, often with ducts too small for what owners expect now and a condenser at the side of the house. Roughly a fifth were built after 2000 and usually take a direct swap. In the apartment buildings, the owner makes the call for the tenants. Whoever decides, we fix the price first and say plainly when a part will do instead of a new system.',
   emergencyParagraph:
-    'Summer brings about 21 days a year at 90F or more (National Weather Service), and a house that can’t shed heat endangers grandparents, babies and the sick. If anything smells of burning, a breaker trips twice, or water drips from a ceiling, keep the AC off. Stocked equipment usually goes in that day, weekends too, or we say what’s possible.',
+    'Summer brings about 21 days a year at 90F or more (National Weather Service), and a house that can’t shed heat endangers grandparents, babies and the sick. If the AC quits on one of those days, keep it off when anything smells of burning, a breaker trips twice, or water drips from a ceiling. Stocked equipment usually goes in that day, weekends too, or we say what’s possible.',
   commonIntro:
     'From 1920s houses near Devou Park to newer buildings, these are the signs a home in Park Hills needs a new AC:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Park Hills',
-        body: 'With financing, a new AC doesn’t have to be paid for all at once. Approval is decided on the spot, and paying the balance down ahead of schedule never adds a fee. Because the flat price is signed before work starts, a system that quit in a heat wave can come out this week rather than after a summer of saving. Owners of apartment buildings with several tired systems can put them all under one approval.',
+        body: 'With financing, a new AC doesn’t have to be paid for all at once. Approval is decided on the spot, and paying the balance down ahead of schedule never adds a fee, so you can clear it early if money frees up. Because the flat price is signed before work starts, a system that quit in a heat wave can come out this week rather than after a summer of saving. The same approach works at a larger scale, since owners of apartment buildings with several tired systems can put them all under one approval.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for AC Installation',
     whyParagraph:
-      'Older houses with retrofitted ducts, tight side yards and newer homes with everything in place are all regular work for us in Park Hills. Licensed, insured technicians, a flat price approved first, and family owned since 1993.',
+      'Older houses with retrofitted ducts, tight side yards and newer homes with everything in place are all regular work for us in Park Hills. Our technicians are licensed and insured, you approve a flat price first, and we have been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much does it cost to replace an AC in Park Hills?',

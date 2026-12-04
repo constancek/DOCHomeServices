@@ -4,7 +4,7 @@ export const riverside: LocationServiceCopy = {
   localParagraph:
     'Riverside housing is newer than its neighbors along River Road. Census figures put the median year built at 1971, and about half the units date from 1970 to 1999. Many are apartments, with 36.2% of units in buildings of ten or more, so the heater often stands in a utility closet, one tank per unit. The older houses on the hillside side still keep theirs in the basement. We trace the fault, tell you what it is and give you the flat price before work begins.',
   emergencyParagraph:
-    'Leaking tank first: shut the cold-water handle above it, then the gas or the breaker. In a Riverside apartment that smells of gas, walk out, leave every switch alone, and ring the gas company outside. A carbon monoxide alarm means people out first. Infants, older relatives or someone ill make it urgent. Most calls get a same-day visit, weekends included.',
+    'If the tank is leaking, shut the cold-water handle above it first, then the gas or the breaker. In an apartment in Riverside that smells of gas, walk out, leave every switch alone, and ring the gas company from outside. A carbon monoxide alarm means getting people out first. Infants, older relatives or someone ill in the home make any of these urgent, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'Riverside mixes apartment closets and older basements, so the calls vary by building. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const riverside: LocationServiceCopy = {
     },
     {
       q: 'My Riverside apartment has no hot water. Can I call you myself?',
-      a: 'Report it to the landlord or manager in writing first. In Ohio, ORC 5321.04 obliges owners to keep the appliances they supplied in good and safe working order and to provide reasonable hot water. In a Riverside apartment building, management decides who comes out. We fix water heaters, not leases.',
+      a: 'Report it to the landlord or manager in writing first, so there is a record of when the hot water went out. In Ohio, ORC 5321.04 obliges owners to keep the appliances they supplied in good and safe working order and to provide reasonable hot water. In a Riverside apartment building, that means management decides who comes out to fix it. We fix water heaters, not leases, so the request to us comes from the owner.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Apartment closets in Riverside hold small tanks, and a few showers back to back can run one dry; give it time. A dial bumped by whatever is stored beside the heater is common too. If the unit is electric, look at its breaker. If it burns gas, confirm the supply valve is open and the pilot burning, and relight only by the label with no gas odor. After a high river, leave a basement heater off until it’s checked. We’re needed for water collecting under the tank, rust in the hot water, or lukewarm water from electric. Renters tell the landlord. We test, price and retest.',
+        body: 'Apartment closets in Riverside hold small tanks, and a few showers back to back can run one dry, so give it time to recover. A dial bumped by whatever is stored beside the heater is common too. If the unit is electric, look at its breaker; if it burns gas, confirm the supply valve is open and the pilot burning, and relight only by the label with no gas odor. After a high river, leave a basement heater off until it’s checked. We’re needed for water collecting under the tank, rust in the hot water, or lukewarm water from an electric unit, and renters should take those to the landlord. Once we’re called, we test, price and retest.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Riverside?',
-        body: 'Decide on the heater, not the building it sits in. Its label gives the year. Pilot parts, gas controls, electric elements and thermostats, relief valves and anode rods are each replaced on their own, which costs less than a new tank when the shell is sound. A leak from the shell means rust has gone through, and replacement follows. A heater that sat in floodwater is checked part by part. Both prices come before you choose. Riverside is in the City of Cincinnati, where the Department of Buildings & Inspections covers permits, and we pull one where it’s needed.',
+        body: 'Decide on the heater, not the building it sits in, and its label gives the year. Pilot parts, gas controls, electric elements and thermostats, relief valves and anode rods are each replaced on their own, which costs less than a new tank when the shell is sound. A leak from the shell means rust has gone through, and replacement follows, while a heater that sat in floodwater is checked part by part. Both prices come before you choose. Riverside is in the City of Cincinnati, where the Department of Buildings & Inspections covers permits, and we pull one where it’s needed.',
       },
     ],
     whyTitle: 'Why Riverside Residents and Landlords Call Us for Water Heater Repair',
@@ -42,7 +42,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is water heater repair priced in Riverside?',
-        a: 'Prices in Riverside depend on what failed and the fuel. Replacing an element in an apartment closet tank is one job; a gas control valve on a basement heater is another. We diagnose first, then quote one flat rate for the owner to approve, with no overtime fees on weekends.',
+        a: 'Prices in Riverside depend on what failed and the fuel. Replacing an element in an apartment closet tank is one job, and a gas control valve on a basement heater is another with different parts and time. So we diagnose first, then quote one flat rate for the owner to approve, and weekend calls carry no overtime fees.',
       },
       {
         q: 'Should a Riverside landlord repair or replace a failing water heater?',

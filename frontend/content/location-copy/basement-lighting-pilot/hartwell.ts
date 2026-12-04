@@ -12,7 +12,7 @@ export const hartwell: LocationServiceCopy = {
     },
     {
       q: 'I own a double in Hartwell with one shared basement. Who keeps those lights working?',
-      a: 'You do, if you supplied them. Ohio’s ORC 5321.04 (A)(4) puts the electrical fixtures a landlord supplies on the landlord to keep in good and safe working order. We wire basements and stay out of leases. Tenants may change a bulb, while new fixtures, a circuit or ceiling work need your go-ahead and your booking.',
+      a: 'You do, if you supplied them. Ohio’s ORC 5321.04 (A)(4) puts the electrical fixtures a landlord supplies on the landlord to keep in good and safe working order. Tenants may change a bulb, while new fixtures, a circuit or ceiling work need your go-ahead and your booking. Once you call, we handle the wiring and stay out of leases.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Hartwell',
-        body: 'Older foundations in Hartwell often weep, so damp-rated fixtures go in where moisture shows, with GFCI protection on the circuit where it’s required. When the lights share a single old circuit with the furnace and laundry, we check the panel and split the load onto new capacity, explaining the cost first. Inside Cincinnati city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit where one is needed.',
+        body: 'Older foundations in Hartwell often weep, so damp-rated fixtures go in where moisture shows, with GFCI protection on the circuit where it’s required. Moisture is not the only thing an older basement hands us: when the lights share a single old circuit with the furnace and laundry, we check the panel and split the load onto new capacity, explaining the cost first. The paperwork gets the same care. Inside Cincinnati city limits, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Basement Lighting',
@@ -44,11 +44,11 @@ export const hartwell: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price basement lighting for a house in Hartwell?',
-        a: 'One flat rate, given before anything starts. It rests on the fixture count, the layout, whether the joists are open or covered, and whether the lighting needs a new circuit. A landlord with several houses gets a separate figure for each. Qualifying homeowners can finance it.',
+        a: 'One flat rate, given before anything starts. That figure rests on the fixture count, the layout, whether the joists are open or covered, and whether the lighting needs a new circuit, all of which we see on the visit to your basement in Hartwell. A landlord with several houses gets a separate figure for each one, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long does lighting an old basement in Hartwell take?',
-        a: 'Most installs are done within a day. Open joists speed it up. Old splices that have to be sorted out first, or a covered ceiling we work above, slow it down a little. We tell you which kind you have when we quote.',
+        a: 'Most installs are done within a day. Open joists speed it up, while old splices that have to be sorted out first, or a covered ceiling we work above, slow it down a little. We tell you which kind of basement you have when we quote.',
       },
       {
         q: 'Does better basement lighting help when selling or renting out a house in Hartwell?',

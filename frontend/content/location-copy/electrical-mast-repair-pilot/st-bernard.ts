@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'Procter & Gamble’s Ivorydale works shaped this village over a long build-out. Census numbers place the middle house in St. Bernard at 1955, and about a third went up before 1940. On those pre-war roofs, the mast tends to punch through the shingles, wrapped in flashing as old as the house. Almost one dwelling in five belongs to a two-unit building, so doubles fill a good part of our calendar here. Every visit starts at the weatherhead and ends at the meter, and the price comes before the work.',
+    'Procter & Gamble’s Ivorydale works shaped this village over a long build-out, and the houses show it. Census numbers place the middle house in St. Bernard at 1955, and about a third went up before 1940. On those pre-war roofs, the mast tends to punch through the shingles, wrapped in flashing as old as the house. Almost one dwelling in five belongs to a two-unit building, so doubles fill a good part of our calendar here. Every visit starts at the weatherhead and ends at the meter, and the price comes before the work.',
   emergencyParagraph:
     'Call right away about a mast dangling from its straps after a limb strike, a weatherhead crackling with sparks, or one side of a double gone dark. Wires lying across a lawn or sidewalk can still carry power, so keep back and ring Duke Energy Ohio. House-side damage gets a visit the same day on most calls, weekends too.',
   commonIntro:
@@ -29,15 +29,15 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in St. Bernard',
-        body: 'Patch or replace hinges on the pipe. If it’s still plumb and well anchored, we deal with the weak spot only, which is often a slack strap, a dried weatherhead seal or tired flashing. Bent, corroded or storm-mangled pipe comes off entirely. Any conductor whose jacket has split or gone chalky is replaced, never wrapped. Ahead of that, the panel, meter socket and cable get a close look, since a 1925 double and a 1955 single in St. Bernard were rarely wired alike. When the inside wiring is as worn as the cable, home rewiring belongs in the conversation.',
+        body: 'Whether we patch or replace depends on the pipe. If it’s still plumb and well anchored, we deal with the weak spot only, which is often a slack strap, a dried weatherhead seal or tired flashing. Bent, corroded or storm-mangled pipe comes off entirely, and any conductor whose jacket has split or gone chalky is replaced, never wrapped. Before deciding any of that, the panel, meter socket and cable get a close look, since a 1925 double and a 1955 single in St. Bernard were rarely wired alike. When the inside wiring is as worn as the cable, home rewiring belongs in the conversation.',
       },
       {
         title: 'Storm Damage to Service Masts in St. Bernard',
-        body: 'Wind and falling wood cause most of the mast calls we take in St. Bernard. A limb lying across the line from the pole puts the strain into the pipe on your roof, since the pole is set deep and hardly flexes. Long gusty spells tilt a mast gradually as well. The danger point arrives when that tilt splits the seal around the roof hole or drags the clamp out of the siding. Then power stays off until it’s fixed. Your insurer, not the utility, takes questions about storm damage to the owner’s side. Once a storm passes, glance up from the sidewalk at the mast and meter.',
+        body: 'Wind and falling wood cause most of the mast calls we take in St. Bernard. A limb lying across the line from the pole puts the strain into the pipe on your roof, since the pole is set deep and hardly flexes, and long gusty spells tilt a mast gradually as well. The danger point arrives when that tilt splits the seal around the roof hole or drags the clamp out of the siding, because from then on the power stays off until it’s fixed. Storm damage to the owner’s side is a question for your insurer, not the utility. Once a storm passes, glance up from the sidewalk at the mast and meter.',
       },
       {
         title: 'The Utility’s Side and Yours in St. Bernard',
-        body: 'Ownership splits at the clamp on your house. On the pole side, the line belongs to the utility, and so does the meter. On your side sit the pipe, weatherhead, riser, cable and meter base. Expect the order to run this way. The utility cuts service, our crew finishes the electrical part in a single day most of the time, an inspector reviews it, and only then is power restored. Booking us files the permit too.',
+        body: 'Ownership splits at the clamp on your house. On the pole side, the line belongs to the utility, and so does the meter, while your side holds the pipe, weatherhead, riser, cable and meter base. Because the repair crosses that line, it runs in a set order: the utility cuts service, our crew finishes the electrical part in a single day most of the time, an inspector reviews it, and only then is power restored. Booking us files the permit too, so that sequence can start right away.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Mast Repair',

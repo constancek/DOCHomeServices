@@ -27,15 +27,15 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Amelia',
-        body: 'Testing comes first, with a dust count in the main rooms, a humidity reading, and a look for fogged windows, a steamy bath and any damp in the lower level. After that we check the filter, the ducts and the heat pump or furnace pushing the air. Houses built after 2000 usually show stale or dry air, while the older ones here lean toward dust. For apartments, we go unit by unit with the owner or manager. The suggestion you get matches the readings, no more. Each piece of equipment carries a flat price and waits for your sign-off.',
+        body: 'Testing comes first, with a dust count in the main rooms, a humidity reading, and a look for fogged windows, a steamy bath and any damp in the lower level. After that we check the filter, the ducts and the heat pump or furnace pushing the air, since those decide where the dust and moisture travel. The age of the house tends to shape what we find: houses built after 2000 usually show stale or dry air, while the older ones here lean toward dust. In apartments, we go unit by unit with the owner or manager. The suggestion you get matches the readings and goes no further, and each piece of equipment carries a flat price that waits for your sign-off.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a sealed-up house from the 2000s, equipment pays off for a child with asthma, a shedding dog, rooms that still smell of last night’s dinner at breakfast, dust back on the shelves within days, or winter air that splits lips. It’s wasted money on a filter nobody has changed, so swap that first. One stuffy home office can use a portable unit. A leaking supply line or roof gets fixed before anyone treats the mold it caused. Run the range hood while cooking and the bath fan through every shower, and change the filter when it looks dirty.',
+        body: 'In a sealed-up house from the 2000s, equipment pays off for a child with asthma, a shedding dog, rooms that still smell of last night’s dinner at breakfast, dust back on the shelves within days, or winter air that splits lips. It’s wasted money on a filter nobody has changed, so swap that first, and one stuffy home office can use a portable unit. Water problems come ahead of air problems as well, so a leaking supply line or roof gets fixed before anyone treats the mold it caused. Day to day, run the range hood while cooking and the bath fan through every shower, and change the filter when it looks dirty.',
       },
       {
         title: 'Humidity and Filtration for Homes in Amelia',
-        body: 'Ohio Valley summers turn humid and winters dry, and a heat pump cycling all January dries a tight house further. A humidifier on the ductwork puts moisture back during heating season. A dehumidifier takes the summer stickiness out of a basement or lower level. Filtration at the air handler covers every room on the ducts, removing airborne germs and pet dander and leaving the place smelling fresher.',
+        body: 'Ohio Valley summers turn humid and winters dry, and a heat pump cycling all January dries a tight house further. A humidifier on the ductwork answers the winter half by putting moisture back during heating season, and a dehumidifier takes the summer stickiness out of a basement or lower level. Filtration at the air handler covers every room on the ducts, removing airborne germs and pet dander and leaving the place smelling fresher.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         q: 'Which signs point to poor indoor air quality?',
-        a: 'Allergies that flare at home, a stale smell in a house that only went up in the 2000s, dust back fast, fog on the inside of windows and dry winter air. Lingering cooking smells are another clue in tight newer houses. A test sorts out which of these is really going on.',
+        a: 'The usual signs are allergies that flare at home, a stale smell in a house that only went up in the 2000s, dust that comes back fast, fog on the inside of windows and dry winter air. In tight newer houses, cooking smells that linger are another clue. Several of these overlap, so a test sorts out which one is really going on.',
       },
       {
         q: 'How often should the filter be replaced?',

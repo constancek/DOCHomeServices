@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'South Cumminsville is mostly owner-occupied single houses, many built before 1940 and a newer group put up since 2010. Census figures for the blocks around Dreman Avenue show 70.2% of homes heat with gas and 29.8% with electricity, a count that also covers electric furnaces and baseboard. So a heat pump here usually works beside a gas furnace, though some houses run on electric heat alone. We find out which setup you have, then price the repair before starting.',
   emergencyParagraph:
-    'At the Cincinnati airport, NOAA puts the normal January low at about 23F. A South Cumminsville heat pump that fails on a night like that leaves the house cooling, and babies, older family members and anyone ill suffer first. We repair heat pumps and the furnaces that back them up, generally the same day, weekends too.',
+    'At the Cincinnati airport, NOAA puts the normal January low at about 23F. A heat pump in South Cumminsville that fails on a night like that leaves the house cooling hour by hour, and babies, older family members and anyone ill suffer first. We repair heat pumps and the furnaces that back them up, generally the same day, weekends too.',
   commonIntro:
     'Most South Cumminsville calls come from homeowners in older houses off Dreman Avenue and Elmore Street. Here is what we see most:',
   localFaqs: [
@@ -18,7 +18,7 @@ export const southCumminsville: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in South Cumminsville and the heat can’t keep up. What are my rights?',
-      a: 'South Cumminsville is a Cincinnati neighborhood. If your landlord controls the heat, city rules require 70F or warmer once outdoor temperatures stay below 60F for 24 hours. Either way, Ohio law requires landlords to keep heating equipment in good and safe working order. Report the problem in writing and keep a copy. We fix heat pumps, not leases.',
+      a: 'If your landlord controls the heat, city rules apply, because South Cumminsville is a Cincinnati neighborhood: the heat must reach 70F or warmer once outdoor temperatures stay below 60F for 24 hours. Whoever controls it, Ohio law requires landlords to keep heating equipment in good and safe working order. Report the problem in writing and keep a copy, since that record shows when the landlord was told. We fix heat pumps, not leases.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'South Cumminsville homeowners can clear a few causes of a cold house on their own. The thermostat needs to be on heat. Swap a gray filter. At the panel, the outside unit and the air handler each have a breaker, and one can be off while the other is fine. Rake leaves and break up snow around the outside cabinet. A cloud of steam, a little frost and the fan resting for minutes are the defrost cycle at work. Warm air back means you can skip the visit. Ice that never melts off, or an auxiliary heat light that stays lit, does need us. We price before working.',
+        body: 'Homeowners in South Cumminsville can clear a few causes of a cold house on their own. Start with the thermostat, which needs to be on heat, and swap a gray filter. At the panel, the outside unit and the air handler each have a breaker, and one can be off while the other is fine. Outside, rake leaves and break up snow around the cabinet. A cloud of steam, a little frost and the fan resting for minutes are the defrost cycle at work rather than a fault. Warm air back means you can skip the visit. Ice that never melts off, or an auxiliary heat light that stays lit, does need us, and we price before working.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in South Cumminsville?',
@@ -54,7 +54,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Why does my South Cumminsville heat pump blow cool air?',
-        a: 'A heat pump puts out warm air, not hot, and in a South Cumminsville house that also has a gas furnace, the difference stands out. That alone is fine. On the coldest days the furnace should step in. Cold vents with a frozen or stopped outside unit mean a fault for us to find.',
+        a: 'A heat pump puts out warm air, not hot, and in a South Cumminsville house that also has a gas furnace, the difference stands out. That alone is normal, and on the coldest days the furnace should step in to make up the gap. Cold vents along with a frozen or stopped outside unit are different, because they mean a fault for us to find.',
       },
     ],
   },

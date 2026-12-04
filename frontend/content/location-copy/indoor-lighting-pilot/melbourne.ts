@@ -27,7 +27,7 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Melbourne',
-        body: 'Our first stop in a house in Melbourne is wherever the family spends its waking hours, which tends to be the kitchen and the front room. Kitchen counters get task light right where you cut and rinse, whether from recessed lights or fixtures above. A living room gets a soft overhead layer, then wall lights or accent lights by the reading chair. A bath or bedroom gets a fixture chosen for its look, and a basement gets brightness carried down the stairs and out to the far corners. Should a light go dark, swap in a known-good bulb, check its switch and look at the breaker.',
+        body: 'Our first stop in a house in Melbourne is wherever the family spends its waking hours, which tends to be the kitchen and the front room. In the kitchen, the counters get task light right where you cut and rinse, whether from recessed lights or fixtures above. The living room is gentler, with a soft overhead layer and then wall lights or accent lights by the reading chair. Further from the busy rooms, a bath or bedroom gets a fixture chosen for its look, and a basement gets brightness carried down the stairs and out to the far corners. Once the new lights are in, a dark one is often a simple fix: swap in a known-good bulb, check its switch and look at the breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Melbourne',
@@ -35,7 +35,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Melbourne',
-        body: 'Because LED fixtures sip power next to the old bulbs and keep glowing long after an old bulb would quit, they make sense for a kitchen, a living room or a basement workbench in Melbourne that stays lit for hours. Older houses here often still carry fixtures designed around inefficient bulbs. Changing them over trims the power that lighting uses and the ongoing upkeep, and means fewer climbs to reach a fixture above the stairs.',
+        body: 'Because LED fixtures sip power next to the old bulbs and keep glowing long after an old bulb would quit, they make sense for a kitchen, a living room or a basement workbench in Melbourne that stays lit for hours. That counts in the older houses here, which often still carry fixtures designed around inefficient bulbs. Changing them over trims the power that lighting uses and the ongoing upkeep, and it means fewer climbs to reach a fixture above the stairs.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Indoor Lighting',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'The median home in East Westwood dates from 1958, by the Census count, and about three households in four rent. Plenty of those 1950s houses still carry the mast they were built with, so the weatherhead seal and the flashing around the pipe have had a long run of summer sun and winter freeze. Apartment buildings make up a big share too, along with some houses built after 2000. We trace the connection from top to bottom and give the owner a firm price before work.',
+    'The median home in East Westwood dates from 1958, by the Census count, and about three households in four rent. Plenty of those 1950s houses still carry the mast they were built with, so the weatherhead seal and the flashing around the pipe have had a long run of summer sun and winter freeze. Apartment buildings make up a big share too, along with some houses built after 2000, so we don’t assume a mast’s age from the neighborhood. We trace the connection from top to bottom and give the owner a firm price before work.',
   emergencyParagraph:
-    'Call us right away when a falling limb has wrenched the mast free, the weatherhead crackles with sparks or part of the building has lost power. Keep everyone back from a line on the ground and alert Duke Energy Ohio, since it may still be live. House-side repairs normally get a same-day visit, Saturday or Sunday as well.',
+    'Call us right away when a falling limb has wrenched the mast free, the weatherhead crackles with sparks or part of the building has lost power. A line on the ground may still be live, so keep everyone back from it and alert Duke Energy Ohio. House-side repairs normally get a same-day visit, Saturday or Sunday as well.',
   commonIntro:
     'In the 1950s houses, two-families and apartment buildings of East Westwood, landlords and tenants usually call us about these.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in East Westwood',
-        body: 'Duke’s hardware stops at the bracket where its span meets the building, and the meter is Duke’s as well. From that bracket inward, every weatherhead, pipe, riser, entrance cable and meter box belongs to whoever owns the property. Duke shuts off the feed, our crew needs a single day, Inspection Bureau, Inc. (IBI) reviews the job, and then Duke switches the building back on. Booking with us is when the permit gets filed.',
+        body: 'Duke’s hardware stops at the bracket where its span meets the building, and the meter is Duke’s as well. From that bracket inward, every weatherhead, pipe, riser, entrance cable and meter box belongs to whoever owns the property. Duke shuts off the feed, our crew needs a single day, Inspection Bureau, Inc. (IBI) reviews the job, and then Duke switches the building back on. To keep that sequence short, the permit gets filed the day you book with us.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in East Westwood Choose Us for Mast Repair',
@@ -50,11 +50,11 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'How long will tenants in East Westwood be without power during a mast repair?',
-        a: 'Tenants should plan around a single day of our work in most cases. Duke’s shutoff, the inspector’s visit and Duke’s switch-on frame that day, and the building stays dark until the inspector is happy. Reserving the inspection while booking keeps tenants waiting as little as possible.',
+        a: 'In most cases, tenants should plan around a single day of our work. That day is framed by three outside steps, Duke’s shutoff, the inspector’s visit and Duke’s switch-on, and the building stays dark until the inspector is happy with the repair. Reserving the inspection when you book with us keeps tenants waiting as little as possible, because the power can\'t return until that visit happens.',
       },
       {
         q: 'Can storms damage the service mast on an older house?',
-        a: 'Weather tops the list of reasons a 1950s mast fails. Boughs resting on the overhead span strain the old pipe while the pole shrugs, and steady gusts lean it slowly. Once its shingle seal cracks, rain finds the meter base, and Duke holds the reconnect until a repaired mast passes inspection.',
+        a: 'Yes, and weather tops the list of reasons a 1950s mast fails. Boughs resting on the overhead span pull on the old pipe rather than the pole, which shrugs off the load, and steady gusts lean the mast a little further each time. Once that lean cracks its shingle seal, rain runs down to the meter base, and Duke holds the reconnect until a repaired mast passes inspection.',
       },
     ],
   },

@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Newport',
-        body: 'The heart of the visit is draining the tank and rinsing out the silt on its floor. In the older cellars here we test the drain fitting before anything else, since an old one can crack or refuse to close again. Then the anode, which corrodes so the tank wall is spared; a worn one is quoted. We work the relief valve’s handle and check where its line drains, then go over the burner, pilot light, venting and shutoff cock on a gas heater, or elements and thermostats on electric. Closet pans get checked. No part changes without your approval.',
+        body: 'The heart of the visit is draining the tank and rinsing out the silt on its floor. In the older cellars here we test the drain fitting before anything else, since an old one can crack or refuse to close again. Then we check the anode, which corrodes so the tank wall is spared, and quote a new one if it’s worn. We work the relief valve’s handle and check where its line drains, then go over the burner, pilot light, venting and shutoff cock on a gas heater, or the elements and thermostats on an electric one. Where the heater sits in a closet, we check the pan underneath as well. No part changes without your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Newport',
-        body: 'Newport has plenty of gas-heated homes, so a gas tank’s burner, pilot and flue are checked along with the drain and anode. Electric heaters get each element and thermostat tested. A tankless unit is descaled by circulating cleaning solution through its heat exchanger, and the inlet screen is cleared. Tankless gets mentioned once, when a tank is ready to go, and never pushed.',
+        body: 'Newport has plenty of gas-heated homes, so on a gas tank we check the burner, pilot and flue along with the drain and anode. Electric heaters get each element and thermostat tested instead. A tankless unit is descaled by circulating cleaning solution through its heat exchanger, and the inlet screen is cleared. We mention tankless once, when a tank is ready to go, and never push it.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Newport Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Closet heaters in rentals and cellar tanks in pre-1940 houses are most of our heater work in Newport. Family owned since 1993, no overtime fees, and a plain guarantee: we make it right, or you don’t pay.',
+      'Closet heaters in rentals and cellar tanks in pre-1940 houses are most of our heater work in Newport. We’ve been family owned since 1993, we charge no overtime fees, and our guarantee is plain: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is heater maintenance in Newport?',
@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to drain a heater on my own?',
-        a: 'For a handy owner, running some water off the drain fitting between services is fine. It stops being a home job with an old fitting that may not seal after opening, a gas burner needing adjustment, or the relief valve test, which we’d rather handle.',
+        a: 'Yes, for a handy owner, running some water off the drain fitting between services is fine. It stops being a home job when the fitting is old and may not seal after opening, when a gas burner needs adjustment, or when the relief valve needs testing, which we’d rather handle.',
       },
     ],
   },

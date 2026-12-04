@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is subdivision country just west of the airport; Census figures put about 82% of homes after 1990, median 2002, and nearly every one detached. For a tankless heater that usually means an unfinished basement or garage wall, a gas stub a few feet away, and a side wall the vent can punch straight through. Gas service is common here. More often than not, the reason for the call is a family that has outgrown the tank the builder picked. We settle the price before starting.',
+    'Hebron is subdivision country just west of the airport; Census figures put about 82% of homes after 1990, median 2002, and nearly every one detached. Gas service is common here too, so for a tankless heater the setup usually means an unfinished basement or garage wall, a gas stub a few feet away, and a side wall the vent can punch straight through. More often than not, the reason for the call is a family that has outgrown the tank the builder picked, and we settle the price for the switch before starting.',
   emergencyParagraph:
-    'When the wall heater in Hebron leaks, its cold inlet valve closes before the gas or the breaker. Rotten-egg odor: the family leaves, nothing gets switched or relit, and the utility hears from you outdoors. A tripped carbon monoxide alarm empties the house. A newborn or ailing parent at home gets a visit that day on most calls, weekends included.',
+    'When the wall heater in Hebron leaks, close its cold inlet valve before the gas or the breaker. If you catch a rotten-egg odor, the family leaves, nothing gets switched or relit, and the utility hears from you outdoors; a tripped carbon monoxide alarm empties the house the same way. A newborn or ailing parent at home gets a visit that day on most calls, weekends included.',
   commonIntro:
     'Most calls about tankless we take from Hebron begin with one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Hebron',
-        body: 'A tankless heater fires when a hot tap opens and shuts down when it closes, so four showers in a row don’t exhaust it the way they wear down a tank. Bolted to a wall, it hands a basement you’re finishing its corner back. The fit in Hebron depends on how many fixtures run together, the gas supply and a vent path, or panel capacity for electric. Most houses here from the nineties and two-thousands have all three within reach. If yours is a small household with a healthy tank, or the budget calls for a simple swap, a tank is the better buy, and we’ll say so.',
+        body: 'A tankless heater fires when a hot tap opens and shuts down when it closes, so four showers in a row don’t exhaust it the way they wear down a tank. Because it bolts to a wall, it also gives a basement you’re finishing its corner back. Whether it fits a house in Hebron depends on how many fixtures run together, the gas supply and a vent path, or panel capacity for electric, and most houses here from the nineties and two-thousands have all three within reach. If yours is a small household with a healthy tank, or the budget calls for a simple swap, a tank is the better buy, and we’ll say so.',
       },
       {
         title: 'Tankless Water Heater Repair in Hebron, and When You Don’t Need It',
-        body: 'Look at a few things first. Gas valve open, breaker up. A gas tankless unit needs power too, so a garage GFCI that’s tripped, a loose plug or a power cut will stop it. The inlet screen can clog with grit; unscrew it and wash it. A faucet only nudged open may not draw enough to light the burner, and a short cold spell between one shower ending and the next starting is normal. Bring us in for a fault code that keeps returning, temperature drifting or swinging, a heater cutting out mid-shower, ignition or flame sensor problems, scale, or water at the heater. We price fixing and replacing.',
+        body: 'A few checks come first. Make sure the gas valve is open and the breaker is up, and remember that a gas tankless unit needs power too, so a garage GFCI that’s tripped, a loose plug or a power cut will stop it. If the flow seems weak, the inlet screen may have clogged with grit; unscrew it and wash it. A faucet only nudged open may not draw enough to light the burner, and a short cold spell between one shower ending and the next starting is normal. Once those are ruled out, bring us in for a fault code that keeps returning, temperature drifting or swinging, a heater cutting out mid-shower, ignition or flame sensor problems, scale, or water at the heater. We price fixing and replacing side by side.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Hebron',
@@ -42,7 +42,7 @@ export const hebron: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We spend a lot of time in the subdivisions around Hebron, off North Bend Road and Petersburg Road. Family owned since 1993, licensed and insured, no overtime fees, and pricing you see before we begin.',
+      'We spend a lot of time in the subdivisions around Hebron, off North Bend Road and Petersburg Road. We have been family owned since 1993, we are licensed and insured, we charge no overtime fees, and you see the price before we begin.',
     sharedFaqs: [
       {
         q: 'How is a tankless install priced in Hebron?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestPark: LocationServiceCopy = {
   localParagraph:
-    'Forest Park’s first homes opened in 1956, and the Census puts the median house at 1969, so most water heaters here sit in basements or utility rooms of 1960s and 1970s builds, often on the original valves. The city is also 45.2% rented, with about a quarter of units in apartment buildings where each tank lives in a closet. Gas service is common. We test the heater, explain what failed and price the repair before work begins.',
+    'Forest Park’s first homes opened in 1956, and the Census puts the median house at 1969, so most water heaters here sit in basements or utility rooms of 1960s and 1970s builds, often on the original valves. The city is also 45.2% rented, with about a quarter of units in apartment buildings where each tank lives in a closet. Gas service is common in both settings. Whichever one you have, we test the heater, explain what failed and price the repair before work begins.',
   emergencyParagraph:
-    'With a puddle spreading, cut the cold feed on the tank’s top pipe, then its gas cock or circuit. Smell gas and go out, switches untouched, pilot left alone, and phone the gas company from the curb. CO alarm: people out first. Most Forest Park visits are same day, weekends too, so babies, elders and the ill don’t wait.',
+    'With a puddle spreading, cut the cold feed on the tank’s top pipe, then its gas cock or circuit. If you smell gas, go out without touching switches or the pilot, and phone the gas company from the curb. If a CO alarm sounds, people get out first. Most visits in Forest Park are same day, weekends too, so babies, elders and the ill don’t wait long for hot water.',
   commonIntro:
     'Forest Park calls come from 1960s and 1970s houses and from the city’s apartment buildings. These turn up:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Forest Park?',
-        body: 'The plate on the water heater tells you more than the age of the house. A 1960s Forest Park ranch may hold a tank that went in recently. Parts like the thermocouple, gas control, elements and dip tube are repairs. A tank that leaks from its body is done, and we replace it. We price both, you or your landlord choose, and work starts after that. A new tank is also a good time to change an old shutoff that sticks. Tankless gets a quote only when you ask for one.',
+        body: 'The plate on the water heater tells you more than the age of the house, since a ranch from the 1960s in Forest Park may hold a tank that went in recently. Parts like the thermocouple, gas control, elements and dip tube are repairs, while a tank that leaks from its body is done, and we replace it. We price both, you or your landlord choose, and work starts after that. If it does come to a new tank, that is also a good time to change an old shutoff that sticks. Tankless gets a quote only when you ask for one.',
       },
     ],
     whyTitle: 'Why Forest Park Homeowners and Landlords Call Us for Water Heater Repair',
@@ -42,15 +42,15 @@ export const forestPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does water heater repair cost in Forest Park?',
-        a: 'Diagnosis comes first, then a single flat number. Most of that number is the part, and gas units and electric units fail in different places. Swapping a thermocouple goes quickly; a gas control eats more time. Nothing begins until you say yes, and Saturday or Sunday calls bring no overtime.',
+        a: 'Diagnosis comes first, then a single flat number. Most of that number is the part, and since gas units and electric units fail in different places, the part depends on which kind you have. Swapping a thermocouple goes quickly, while a gas control eats more time, so the price follows the repair. Nothing begins until you say yes, and Saturday or Sunday calls bring no overtime.',
       },
       {
         q: 'Should I repair or replace my Forest Park water heater?',
-        a: 'Keep it when one component has quit and the shell is tight. Retire it once the shell itself lets water through. That plate on the jacket dates the heater far better than the house’s year does. Each route gets its own price on our written quote.',
+        a: 'Keep it when one component has quit and the shell is tight, and retire it once the shell itself lets water through. To judge its age, read the plate on the jacket, which dates the heater far better than the house’s year does. Each route gets its own price on our written quote, so you can compare them.',
       },
       {
         q: 'Why does my Forest Park hot water run out early, or not come at all?',
-        a: 'Early run-out tends to trace back to grit piled in the bottom, a cracked inlet tube, or on electric units a burned lower element. Total loss of hot water sends us to the circuit or pilot first. When those look right, we meter the controls and parts inside.',
+        a: 'Early run-out tends to trace back to grit piled in the bottom, a cracked inlet tube, or on electric units a burned lower element. Total loss of hot water is a different problem, so it sends us to the circuit or pilot first, and when those look right, we meter the controls and parts inside.',
       },
     ],
   },

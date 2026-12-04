@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Sharonville were built from the 1960s through the 1990s, Census figures show, with the median house from 1974. A full rewire is rarely needed. Some 1960s and 1970s houses may have aluminum branch wiring, and plenty lack circuits for a modern kitchen. Newer houses book us for an addition, a remodel or one stubborn circuit. About three in ten homes are in apartment buildings. Testing comes first, fine wiring gets called fine, and any work is scoped and priced on paper before a wall opens.',
+    'Most houses in Sharonville were built from the 1960s through the 1990s, Census figures show, with the median house from 1974, so a full rewire is rarely needed. Some 1960s and 1970s houses may have aluminum branch wiring, though, and plenty lack circuits for a modern kitchen. Newer houses book us for an addition, a remodel or one stubborn circuit, and about three in ten homes are in apartment buildings. In every case testing comes first, fine wiring gets called fine, and any work is scoped and priced on paper before a wall opens.',
   commonIntro:
     'Sharonville has plenty of houses from the 1970s through the 1990s, and these are the wiring complaints we hear there:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Sharonville',
-        body: 'We follow the tester, not the plat date, and most jobs here stay partial. That could be one added kitchen line, a few failing runs in an addition, or grounding for leftover two-slot outlets. If aluminum or first-generation wire turns up in most rooms, a whole-house price arrives beside the smaller one, and it covers replacement breakers, loads spread evenly and a panel upgrade when the current one is full. The decision is yours. Before you call, reset GFCIs by sinks, in the garage and outdoors, and see if a tripped breaker holds. A single dead receptacle is usually a worn receptacle.',
+        body: 'We follow the tester, not the plat date, and most jobs here stay partial: one added kitchen line, a few failing runs in an addition, or grounding for leftover two-slot outlets. If aluminum or first-generation wire turns up in most rooms, a whole-house price arrives beside the smaller one, covering replacement breakers, loads spread evenly and a panel upgrade when the current one is full, and you decide between the two. Before you call, reset GFCIs by sinks, in the garage and outdoors, and see if a tripped breaker holds, since a single dead receptacle is usually just a worn receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Sharonville',
@@ -44,7 +44,7 @@ export const sharonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does rewiring cost in Sharonville?',
-        a: 'One flat rate, set after we test. The size of the house, the circuits involved, access to walls and attic, and whether the panel needs replacing determine it. You sign off before anything starts, and financing is available for larger projects.',
+        a: 'It’s one flat rate, set after we test the wiring, since the price depends on things we have to see: the size of the house, the circuits involved, access to walls and attic, and whether the panel needs replacing. You sign off before anything starts, and financing is available for larger projects.',
       },
       {
         q: 'Can we stay home while our house in Sharonville is rewired?',

@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Most Mariemont AC repairs are on central air added to a house built for heat alone. Census figures put the typical village home at 1945, so the ducts were planned for a furnace and the upstairs rooms often lag on a hot afternoon. The village also has apartment buildings and townhouses, where the air handler often sits in a closet and a clogged drain is a common call. We show you the fault, and you approve the price before anything is touched.',
   emergencyParagraph:
-    'Cincinnati passes 90 degrees on about 21 days a summer, by National Weather Service normals. Upper floors in Mariemont’s apartment buildings heat up first, as do top-floor bedrooms in the 1920s and 1930s houses, and older residents and babies feel it most. Most calls get a technician the same day, weekends too.',
+    'Cincinnati passes 90 degrees on about 21 days a summer, by National Weather Service normals, and in Mariemont the heat settles upstairs first, on the upper floors of the apartment buildings and in top-floor bedrooms of the 1920s and 1930s houses. Older residents and babies feel it most, so most calls get a technician the same day, weekends too.',
   commonIntro:
     'Most Mariemont homes predate 1950, and the rest include apartments and townhouses. The village’s recurring cooling faults:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Three free checks come before any booking: cooling mode on the thermostat, a filter you can see light through, and the breaker. When one of those brings back cold air, skip the visit. In apartments and townhouses, standing water in the air handler pan means a clogged drain. Bring a technician in once frost forms on the coil or the condenser fan quits. Short cycling every few minutes needs a look too. We go over both halves of the system and name the failed part, along with a fixed price. You approve before anything is touched, and we read the vent temperature at the end.',
+        body: 'Three free checks come before any booking: cooling mode on the thermostat, a filter you can see light through, and the breaker. When one of those brings back cold air, skip the visit. In apartments and townhouses, also look in the air handler pan, since standing water there means a clogged drain. Bring a technician in once frost forms on the coil or the condenser fan quits, and short cycling every few minutes needs a look too. We go over both halves of the system and name the failed part, along with a fixed price. You approve before anything is touched, and we read the vent temperature at the end to confirm the result.',
       },
       {
         title: 'Repair or Replace Your AC in Mariemont?',
-        body: 'Most village homes were built before 1980, so the house tells you almost nothing about its air conditioner. Look at the condenser’s data plate. If it shows 12 years or less and only one component failed, repair it. Older, with a seized compressor or a coil leaking refrigerant, new equipment usually pays for itself. Ducts squeezed into 1920s and 1940s houses cap the tonnage they can move, so we check airflow before sizing anything. We handle the village paperwork on a replacement. Meanwhile a filthy outdoor coil drags out every cycle on Duke Energy Ohio’s meter.',
+        body: 'Most village homes were built before 1980, so the house tells you almost nothing about its air conditioner; the condenser’s data plate does. If it shows 12 years or less and only one component failed, repair it. If it’s older, with a seized compressor or a coil leaking refrigerant, new equipment usually pays for itself. Ducts squeezed into 1920s and 1940s houses cap the tonnage they can move, so we check airflow before sizing anything, and we handle the village paperwork on a replacement. Whichever way you go, keep the outdoor coil clean in the meantime, because a filthy one drags out every cycle on Duke Energy Ohio’s meter.',
       },
     ],
     whyTitle: 'Why Mariemont Homeowners Call Us',
@@ -46,7 +46,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'Is my Mariemont AC worth repairing?',
-        a: 'Usually, if it’s 12 years old or younger and a single part gave out. An older unit with a dead compressor or a leaking coil is a better candidate for replacement. In a house from the 1920s to 1940s, we check what the ducts can carry before sizing new equipment.',
+        a: 'Usually, if it’s 12 years old or younger and a single part gave out. An older unit with a dead compressor or a leaking coil is a better candidate for replacement, and in a house from the 1920s to 1940s, we check what the ducts can carry before sizing the new equipment.',
       },
       {
         q: 'Why is my Mariemont AC blowing warm air?',

@@ -31,7 +31,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money when the last service sticker is unreadable, when you’ve just signed the closing papers, when a ceiling stain marks a past pan overflow, or when the top floor gives up every July while the parlor stays comfortable. A landlord with a dozen apartments in Clifton is better off with one spring sweep than a string of August emergencies. Hold off for a year if a technician was through last spring and the house still cools. Air coming out warm, or ice on the copper, is an AC Repair job. A system we’ve already condemned should go to AC Installation & Replacement. Window units aren’t our work.',
+        body: 'Spend the money when the last service sticker is unreadable, when you’ve just signed the closing papers, when a ceiling stain marks a past pan overflow, or when the top floor gives up every July while the parlor stays comfortable. A landlord with a dozen apartments in Clifton is better off with one spring sweep than a string of August emergencies. Hold off for a year if a technician was through last spring and the house still cools. Some problems are past what a tune-up covers: air coming out warm, or ice on the copper, is an AC Repair job, and a system we’ve already condemned should go to AC Installation & Replacement. Window units aren’t our work.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Clifton',
@@ -44,7 +44,7 @@ export const clifton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Clifton?',
-        a: 'You hear a single flat number before any tools come out. The type of system matters, and so do the stairs; hauling gauges to a third-floor attic eats more time than walking into a basement. Extra problems get written up line by line with a price each, for you to accept or turn down.',
+        a: 'You hear a single flat number before any tools come out. The type of system matters, and so do the stairs, because hauling gauges to a third-floor attic eats more time than walking into a basement. If we find extra problems, they get written up line by line with a price each, for you to accept or turn down.',
       },
       {
         q: 'How often should I have my AC serviced?',

@@ -4,7 +4,7 @@ export const madisonville: LocationServiceCopy = {
   localParagraph:
     'Think of Madisonville as two places when a pipe lets go. The prewar half clusters around Whetsel and Bramble Avenues, and Census figures put almost half of all homes in the neighborhood before 1940. Elsewhere, large newer apartment buildings stack unit over unit, where one failed fitting can drip through several floors. About half of households rent, so we write this for owners, landlords and tenants together. We stop the flow first and price the repair before any work.',
   emergencyParagraph:
-    'Raw sewage where toddlers crawl, or a ruptured line flooding the apartment beneath, worsens by the minute. Exposed pipe in an older house can crack once nights fall below freezing. A gas smell outranks any leak, so get outside and ring the gas utility or 911 from the street. Most calls in Madisonville get a plumber that day, Sundays too.',
+    'Raw sewage where toddlers crawl, or a ruptured line flooding the apartment beneath, worsens by the minute. Cold adds its own risk, since exposed pipe in an older house can crack once nights fall below freezing. A gas smell outranks any leak, so get outside and ring the gas utility or 911 from the street. For the plumbing itself, most calls in Madisonville get a plumber that day, Sundays too.',
   commonIntro:
     'Prewar houses and big newer apartment buildings throw very different emergencies across Madisonville, and these come up most:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Madisonville',
-        body: 'On the prewar streets, a main that chokes under the house forces sewage back up into the bathtub, and when sinks and toilets join in, the diagnosis is done. The newer apartment buildings fail another way, with a common stack clogging until waste surfaces in the ground-floor unit, so we clear it with a cable and look inside with a camera if it returns. A heater spilling from its base, or a building of tenants with cold taps, gets mended or swapped that day where we can. Endless toilets and collapsing pressure belong on the list too. Safety first is how we work, and the lasting fix follows.',
+        body: 'On the prewar streets, a main that chokes under the house forces sewage back up into the bathtub, and when sinks and toilets join in, the diagnosis is done. The newer apartment buildings fail another way, with a common stack clogging until waste surfaces in the ground-floor unit, so we clear it with a cable and look inside with a camera if it returns. A heater spilling from its base, or a building of tenants with cold taps, gets mended or swapped that day where we can. Toilets that run without stopping and pressure that collapses belong on the same urgent list. On every one of these calls we make the house safe first, and the lasting fix follows.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Madisonville',
-        body: 'Get to the main if you can. In older houses in Madisonville, it hides by the meter where the service pipe pushes through the wall, while apartment dwellers should twist the stop under the sink or behind the toilet. Hold off on flushing or running taps on that line, and steer kids and pets clear of sewage. Renters should ping the manager as they go. We’ll coach you through the shutoff by phone.',
+        body: 'Get to the main if you can. In older houses in Madisonville, it hides by the meter where the service pipe pushes through the wall, while apartment dwellers should twist the stop under the sink or behind the toilet and ping the manager as they go. Until the water is off, hold off on flushing or running taps on that line, and steer kids and pets clear of sewage. We’ll coach you through the shutoff by phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Call Us for Emergency Plumbing',

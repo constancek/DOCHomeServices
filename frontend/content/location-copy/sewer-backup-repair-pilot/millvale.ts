@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'In Millvale, one blocked sewer line can reach several front doors. Much of the neighbourhood is CMHA townhouses from the 1950s and small apartment buildings along the Beekman Street corridor, and Census figures show about nine in ten homes are rented. Attached units can share one line out, so a clog shows up in several places. This page is for owners, CMHA and private landlords, and for residents, who report a backup to management. The owner sees the camera footage and signs a flat price before work.',
+    'In Millvale, one blocked sewer line can reach several front doors. Much of the neighborhood is CMHA townhouses from the 1950s and small apartment buildings along the Beekman Street corridor, and Census figures show about nine in ten homes are rented. Attached units can share one line out, so a single clog shows up in several places at once. This page is for owners, CMHA and private landlords, and for residents, who report a backup to management so the owner can book the work. The owner sees the camera footage and signs a flat price before work.',
   emergencyParagraph:
     'Whatever rises out of a drain is sewage, so get children and pets elsewhere and leave the taps off. Close the water valve if it keeps rising and reaching it is safe. Inside city limits, MSD must hear about a backup within 48 hours, so report it early. Most calls get a plumber that day, weekends too.',
   commonIntro:
@@ -50,11 +50,11 @@ export const millvale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I do right away if sewage backs up in Millvale?',
-        a: 'Stop running water in your unit, keep children and pets away from the wet floor, and tell your neighbours on the same line so they stop too. Report it to management at once. Carpet, drywall or flooring soaked with sewage is contaminated and has to be removed, not cleaned, and management arranges that.',
+        a: 'Stop running water in your unit, keep children and pets away from the wet floor, and tell your neighbors on the same line so they stop too. Report it to management at once. Carpet, drywall or flooring soaked with sewage is contaminated and has to be removed, not cleaned, and management arranges that.',
       },
       {
         q: 'How does pricing work for sewer backup repair in Millvale?',
-        a: 'Pricing follows the cause and whether the shared line needs clearing or a length replaced. Jetting grease from a building lateral is a different job from digging out crushed pipe under a driveway. Nobody can honestly quote that by phone. The owner signs a flat figure after the camera run, and qualifying homeowners can finance.',
+        a: 'Pricing follows the cause and whether the shared line needs clearing or a length replaced. Jetting grease from a building lateral is a different job from digging out crushed pipe under a driveway, and nobody can honestly tell which one it is by phone. So the camera runs first, the owner signs a flat figure after it, and qualifying homeowners can finance.',
       },
       {
         q: 'Does fixing a sewer line in Millvale mean digging up the ground?',

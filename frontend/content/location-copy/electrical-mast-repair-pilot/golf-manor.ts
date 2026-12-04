@@ -33,7 +33,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Golf Manor',
-        body: 'Storms start most of these jobs. The wires from the street are anchored at the pole and at your house, and when a limb drops across them, the house end gives first, so your mast takes the bend. Wind does it slowly. Once the pipe tilts, the seal at the shingles cracks and the wire bracket pulls out. Rain follows the pipe down, and the utility won’t reconnect. That’s a claim for your own house insurance, not Duke. After a storm, walk to the curb and look at the mast, which should be upright, with the weatherhead tight and the meter box flat.',
+        body: 'Storms start most of these jobs. The wires from the street are anchored at the pole and at your house, and when a limb drops across them, the house end gives first, so your mast takes the bend. Wind does the same damage slowly, working the pipe a little with each gust. Once the pipe tilts, the seal at the shingles cracks and the wire bracket pulls out, rain follows the pipe down, and the utility won’t reconnect until it’s fixed. Because the mast belongs to the house, that’s a claim for your own house insurance, not Duke. After a storm, walk to the curb and look at the mast, which should be upright, with the weatherhead tight and the meter box flat.',
       },
       {
         title: 'The Utility’s Side and Yours in Golf Manor',

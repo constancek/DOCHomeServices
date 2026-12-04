@@ -14,7 +14,7 @@ export const southFairmount: LocationServiceCopy = {
     },
     {
       q: 'Can the old wiring at the mast of a pre-war house in South Fairmount be kept?',
-      a: 'Only when its jacket is still flexible and whole. On houses from before 1940, the conductors dropping out of the weatherhead are often original, and once that covering turns powdery or splits, rain travels inside it to the meter and the panel. Wire in that state always gets replaced. We reflash the hole in the roof while we’re up there.',
+      a: 'Only when its jacket is still flexible and whole. On houses from before 1940, the conductors dropping out of the weatherhead are often original, and once that covering turns powdery or splits, rain travels inside it to the meter and the panel. Wire in that state always gets replaced, and since we’re already up at the weatherhead, we reflash the hole in the roof while we’re there.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in South Fairmount',
-        body: 'Bad weather starts more of these jobs than old age. A branch dropping across the overhead line puts its whole pull on the conduit at your house, because the pole holds far better. Strong gusts bend things the same way, slower. Real trouble begins once the lean cracks the roof seal or loosens where the line hooks on. Rain gets in, and the utility won’t restore service until it’s put right. Storm damage on the owner’s side is something to raise with your insurer, never the utility. After a storm in South Fairmount, look up from the sidewalk and check that the mast still stands plumb.',
+        body: 'Bad weather starts more of these jobs than old age. A branch dropping across the overhead line puts its whole pull on the conduit at your house, because the pole holds far better, and strong gusts bend the mast the same way, only slower. Real trouble begins once the lean cracks the roof seal or loosens where the line hooks on, since rain then gets in and the utility won’t restore service until it’s put right. Because that storm damage sits on the owner’s side, it is something to raise with your insurer, never the utility. After a storm in South Fairmount, look up from the sidewalk and check that the mast still stands plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in South Fairmount',
-        body: 'The utility owns its line from the pole as far as the attachment on the house, plus the meter. Past that point, the conduit, weatherhead, riser, cable and meter housing are the owner’s. Inspection Bureau, Inc. (IBI) inspects electrical work in the city, so the order runs like this. The utility shuts off the feed, we finish the repair, most often in a single day, IBI signs off, and power comes back. Our permit goes in the day you book.',
+        body: 'The utility owns its line from the pole as far as the attachment on the house, plus the meter. Past that point, the conduit, weatherhead, riser, cable and meter housing are the owner’s. Inspection Bureau, Inc. (IBI) inspects electrical work in the city, so the job passes through each party in turn: the utility shuts off the feed, we finish the repair, most often in a single day, IBI signs off, and power comes back. To keep that sequence moving, our permit goes in the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Mast Repair',

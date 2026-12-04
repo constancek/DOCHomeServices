@@ -29,11 +29,11 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'On a country property, the remote is the first suspect. Its batteries die quietly, and a setting left on fan in October gives you moving air and no warmth, so pick heat or cool deliberately. Then walk to the panel and to the weatherproof disconnect by the condenser. Rinse the head’s filters, which hide under the hinged front, and dry them. Brush drifted snow and blown leaves off the outdoor unit. Rural lines drop out in storms, so after one, kill the system at its breaker briefly and restart it. If heat returns, no technician needed. Ice that stays put, a repeating code, grinding or tepid air means book us.',
+        body: 'On a country property, the remote is the first suspect. Its batteries die quietly, and a setting left on fan in October gives you moving air and no warmth, so pick heat or cool deliberately. Then walk to the panel and to the weatherproof disconnect by the condenser to make sure both are on. Rinse the head’s filters, which hide under the hinged front, dry them, and brush drifted snow and blown leaves off the outdoor unit. Rural lines drop out in storms, so after one, kill the system at its breaker briefly and restart it. If heat returns, no technician is needed. Ice that stays put, a repeating code, grinding or tepid air means it is time to book us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Newtonsville',
-        body: 'What matters is the condition of the equipment, not when the house was framed. Outdoor fan motors, sensors, a weeping flare joint on the line set or a drain clogged with sludge are everyday repairs. Once a compressor seizes or a coil starts losing refrigerant, a replacement quote belongs next to the repair quote, and the same goes for an obsolete board or a unit that has broken down three winters straight. Where a home leans on electric or oil heat with no gas backup, reliability weighs heavier than usual. You pick. Our Mini-Split Installation crew handles replacements and the county permit.',
+        body: 'What matters is the condition of the equipment, not when the house was framed. Outdoor fan motors, sensors, a weeping flare joint on the line set or a drain clogged with sludge are everyday repairs. Once a compressor seizes or a coil starts losing refrigerant, a replacement quote belongs next to the repair quote, and the same goes for an obsolete board or a unit that has broken down three winters straight. Where a home leans on electric or oil heat with no gas backup, reliability weighs heavier than usual, since the mini-split may be carrying much of the heating. With both quotes in hand, the choice is yours, and if you replace, our Mini-Split Installation crew handles the new system and the county permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Mini-Split Repair',
@@ -46,11 +46,11 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace an aging mini-split in Newtonsville?',
-        a: 'Keep it if a single component let go and everything else tests well. A seized compressor, refrigerant leaking from the coil, chronic failures or unobtainable parts tilt toward new equipment. With no gas furnace to fall back on in most homes here, dependable heat counts. Both prices come together.',
+        a: 'Keep it if a single component let go and everything else tests well. A seized compressor, refrigerant leaking from the coil, chronic failures or unobtainable parts tilt toward new equipment. With no gas furnace to fall back on in most homes here, dependable heat counts for more than usual, so we bring both prices together for you to weigh.',
       },
       {
         q: 'Why is my mini-split dripping or blowing the wrong temperature air?',
-        a: 'Water at the head nearly always comes from a plugged drain line or filthy filters. Air at the wrong temperature can come down to the remote’s mode, those same filters, lost refrigerant or a broken part. Copper lines icing over in July mean switch it off and phone us.',
+        a: 'Water at the head nearly always comes from a plugged drain line or filthy filters. Air at the wrong temperature has more possible causes, from the remote’s mode and those same filters to lost refrigerant or a broken part. If the copper lines are icing over in July, switch the unit off and phone us.',
       },
     ],
   },

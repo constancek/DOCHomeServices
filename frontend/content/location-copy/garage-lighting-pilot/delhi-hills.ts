@@ -31,11 +31,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Delhi Hills',
-        body: 'When the only light hangs over the car, everything stored along the walls sits behind your back. Fixtures spread across the ceiling reach the parking stall, the shelving and the work spots evenly. Garages on these streets usually hold a little of everything, so we put light exactly where people stand, by the freezer, at the bench and along the storage wall. Brighter floors mean fewer stubbed toes on a mower deck and fewer missed steps at the door to the kitchen. A few hours handles most installs.',
+        body: 'When the only light hangs over the car, everything stored along the walls sits behind your back. Fixtures spread across the ceiling reach the parking stall, the shelving and the work spots evenly. Garages on these streets usually hold a little of everything, so we put light exactly where people stand, by the freezer, at the bench and along the storage wall. Brighter floors mean fewer stubbed toes on a mower deck and fewer missed steps at the door to the kitchen, and spreading the fixtures out this way is not a long job, since a few hours handles most installs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Delhi Hills',
-        body: 'On sloped lots, weatherproof fixtures above the overhead door and motion sensors along the walk show you the grade of the driveway at night. If the garage circuit already trips with a freezer and a saw on it, we add a new one and quote it first. In unincorporated Delhi Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one wherever it’s needed.',
+        body: 'On sloped lots, weatherproof fixtures above the overhead door and motion sensors along the walk show you the grade of the driveway at night. New fixtures can be too much for a garage circuit that already trips with a freezer and a saw on it, and in that case we add a new circuit and quote it first. In unincorporated Delhi Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one wherever it’s needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What drives the cost of garage lights in Delhi Hills?',
-        a: 'Fixture count, mounting spots, the wiring involved and whether a dedicated circuit is needed. Those go into a flat price you approve first. Qualifying homeowners can finance a plan that does the inside and the driveway together.',
+        a: 'It comes down to fixture count, mounting spots, the wiring involved and whether a dedicated circuit is needed, and those go into a flat price you approve first. Qualifying homeowners can finance a plan that does the inside and the driveway together.',
       },
       {
         q: 'How long should I expect a garage light install to last?',

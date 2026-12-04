@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Housing in Mount Washington is mostly post-war, with Census figures putting the median year built from 1953 to 1976 depending on the area. A house from the 1950s through the 1970s often has too few circuits for a modern kitchen, and some from the 1960s and 1970s may have aluminum branch wiring. The small group built before 1940 may still hold knob-and-tube with no ground. Our first visit is testing, a good result gets reported as good, and the scope and flat rate land in writing ahead of any cutting.',
+    'Housing in Mount Washington is mostly post-war, with Census figures putting the median year built from 1953 to 1976 depending on the area. A house from the 1950s through the 1970s often has too few circuits for a modern kitchen, and some from the 1960s and 1970s may have aluminum branch wiring. The small group built before 1940 may still hold knob-and-tube with no ground. With that much variety from street to street, our first visit is testing: a good result gets reported as good, and the scope and flat rate land in writing ahead of any cutting.',
   commonIntro:
     'From post-war houses on the side streets to apartment buildings near Beechmont Avenue, these come up most.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Mount Washington',
-        body: 'For a post-war house, the gains are capacity and grounding. Circuits laid out in the 1950s never expected central air, a heat pump, a full kitchen and a home office running all at once, and overloaded runs on aging insulation increase fire risk. Faulty wiring is a leading cause of house fires. A rewire stops the overheating, adds grounded receptacles and brings the house to current code. Where aluminum shows up in a 1960s or 1970s house, replacing it removes connections that loosen and heat up. Smart devices, new lighting and larger appliances fit easily afterward, and buyers count updated wiring toward resale value.',
+        body: 'For a post-war house, the gains are capacity and grounding. Circuits laid out in the 1950s never expected central air, a heat pump, a full kitchen and a home office running all at once, and when overloaded runs sit on aging insulation the fire risk climbs, which matters because faulty wiring is a leading cause of house fires. A rewire stops that overheating, adds grounded receptacles and brings the house to current code. Where aluminum shows up in a 1960s or 1970s house, replacing it removes connections that loosen and heat up. Once the new wiring is in, smart devices, new lighting and larger appliances fit easily, and buyers count updated wiring toward resale value.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Washington',
-        body: 'Our tester decides, and the year on the foundation counts for less. A few dead runs, one room, a kitchen short of appliance circuits or grounded receptacles where the two-prong ones sit now fall under partial work. When every wall still holds original cable, or knob-and-tube or aluminum surfaces throughout, you get a whole-home price laid beside the partial, which adds updated breakers, a balanced load and a bigger panel if needed. Ahead of calling, press reset on any GFCI in a bath, garage, kitchen or outdoor spot. Also, an old fuse box over sound wiring may need nothing more than a panel replacement.',
+        body: 'Our tester decides, and the year on the foundation counts for less. A few dead runs, one room, a kitchen short of appliance circuits or grounded receptacles where the two-prong ones sit now fall under partial work. When every wall still holds original cable, or knob-and-tube or aluminum surfaces throughout, you get a whole-home price laid beside the partial, which adds updated breakers, a balanced load and a bigger panel if needed. Some problems turn out smaller than they look, so ahead of calling, press reset on any GFCI in a bath, garage, kitchen or outdoor spot. Likewise, an old fuse box over sound wiring in Mount Washington may need nothing more than a panel replacement.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Washington',
-        body: 'Nobody has to move out, and households stay put through the rewire. A crew works a room, buttons it up, and moves along, posting notice before any outage. Each wall or ceiling opening is written into the scope. Cincinnati routes electrical permits to Inspection Bureau, Inc. (IBI) for review and inspection, and we file ours and walk the final with their inspector.',
+        body: 'Nobody has to move out, and households stay put through the rewire. A crew works one room, buttons it up, and moves along to the next, posting notice before any outage so you can plan around it. Each wall or ceiling opening is written into the scope, so you know where we will cut before we start. Cincinnati routes electrical permits to Inspection Bureau, Inc. (IBI) for review and inspection, and we file ours and walk the final with their inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Home Rewiring',

@@ -27,7 +27,7 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Southgate',
-        body: 'Pre-war house or unit in one of the larger buildings, the home gets planned as a whole, never one fixture at a time. Over the sink and counters, recessed cans or a pendant throw light where you chop and pour. The living room wants a gentle wash from above and some accent on artwork or a bookcase. Bedrooms and baths take fixtures in proportion to the room, and a basement or garage gets light pushed into its far corners. Inside a unit, the plan stays within what that ceiling can take. If something goes out, test a known good bulb, cycle the switch and glance at the breakers.',
+        body: 'In a pre-war house or a unit in one of the larger buildings, the home gets planned as a whole, never one fixture at a time, so each room’s light suits what happens in it. Over the sink and counters, recessed cans or a pendant throw light where you chop and pour. The living room wants a gentle wash from above, with some accent on artwork or a bookcase. Bedrooms and baths take fixtures in proportion to the room, and a basement or garage gets light pushed into the far corners a single bulb never reaches. Inside a unit, the plan stays within what that ceiling can take. Once everything is in, a fixture that goes out is often a simple matter, so test a known good bulb, cycle the switch and glance at the breakers first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Southgate',

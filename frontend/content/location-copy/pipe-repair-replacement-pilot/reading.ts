@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'In Reading, the typical house dates from 1956 by Census figures, and close to a quarter were already standing by 1939. Houses of that era went up with galvanized supply risers and cast-iron stacks, and where those remain they rust at every threaded coupling until pressure sags or a drip appears. Roughly four households in ten rent, which puts landlords on many of our tickets here. Our plumber finds the failing piece, shows it to whoever owns the building and writes the flat price down before plaster comes off.',
   emergencyParagraph:
-    'If a pipe lets go in Reading, close the main stop first and grab towels later. Soaked plaster and carpet can foster mold, rough on anybody with asthma. Under NOAA normals a Cincinnati January bottoms out near 23°F, and an uninsulated exterior wall offers no protection. Most bursts get our plumber the same day, Saturday and Sunday included.',
+    'If a pipe lets go in Reading, close the main stop first and grab towels later, because every minute of flow soaks more plaster and carpet, and soaked materials can foster mold that is rough on anybody with asthma. Cold makes bursts more likely here: under NOAA normals a Cincinnati January bottoms out near 23°F, and an uninsulated exterior wall offers no protection. Most bursts get our plumber the same day, Saturday and Sunday included.',
   commonIntro:
     'Postwar houses, older doubles and apartment blocks around Reading tend to flag failing pipe through these clues.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Reading',
-        body: 'In Reading, our plumbers let the pipe set the plan. One failed elbow on sound copper means one repair. Galvanized that weeps at a coupling is almost always rotting at its neighbours too, so the smarter quote replaces that run instead of chasing drips around the basement. A split cast-iron stack can frequently be swapped a section at a time. When trouble turns up in every bathroom, we put a whole-house repipe price beside the piecemeal one. Trenchless work under a floor is possible where the layout allows. You get the figure in writing first, and we pull the permit where code requires one.',
+        body: 'In Reading, our plumbers let the pipe set the plan. One failed elbow on sound copper means one repair. Galvanized that weeps at a coupling is almost always rotting at its neighbors too, so the smarter quote replaces that run instead of chasing drips around the basement. A split cast-iron stack can frequently be swapped a section at a time. When trouble turns up in every bathroom, we put a whole-house repipe price beside the piecemeal one, and trenchless work under a floor is possible where the layout allows. Whichever plan fits, you get the figure in writing first, and we pull the permit where code requires one.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Reading',

@@ -31,11 +31,11 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Hyde Park',
-        body: 'We start from the way you move through the lot after dark. On a deep, slim lot in Hyde Park that usually splits into a front facing the street and a back meant for sitting. Layers do the work, with tree canopies and the house face picked out, a path glow where feet go and a grazing light on stonework or a garden wall. It should read as a dusk that lasted, without a beam in anyone’s eyes or a neighbor’s bedroom, and without black holes between fixtures. Lighting entries and side yards adds security. We flag each spot with you, then install, wire and test.',
+        body: 'We start from the way you move through the lot after dark. On a deep, slim lot in Hyde Park that usually splits into a front facing the street and a back meant for sitting. Layers do the work, with tree canopies and the house face picked out, a path glow where feet go and a grazing light on stonework or a garden wall. It should read as a dusk that lasted, without a beam in anyone’s eyes or a neighbor’s bedroom, and without black holes between fixtures. Carrying that same soft light to the entries and side yards adds security without changing the mood. We flag each spot with you, then install, wire and test.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Hyde Park',
-        body: 'A 12-volt transformer runs nearly every yard here, stepping house current down so the system costs little and stays safe to touch. Your price tracks fixture count and cable footage rather than lot size. Joints get sealed connectors instead of twist-ons, cable is direct-burial and matched to each run, and the transformer keeps headroom on a GFCI outlet. For line-voltage work or a new circuit, Inspection Bureau, Inc. (IBI) reviews city permits, and we file them.',
+        body: 'A 12-volt transformer runs nearly every yard here, stepping house current down so the system costs little and stays safe to touch. With low voltage, your price tracks fixture count and cable footage rather than lot size. The parts are chosen to last in the ground: joints get sealed connectors instead of twist-ons, cable is direct-burial and matched to each run, and the transformer keeps headroom on a GFCI outlet. For line-voltage work or a new circuit, Inspection Bureau, Inc. (IBI) reviews city permits, and we file them.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Landscape Lighting',

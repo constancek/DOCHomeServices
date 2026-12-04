@@ -27,20 +27,20 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Millvale',
-        body: 'Each heater gets its drain opened, a full empty, and a rinse until the discharge clears. Minerals carried in the water sink and crust on the tank bottom, the heat source has to punch through that crust, and residents feel it as knocking or showers that quit early. The anode, a rod that sacrifices itself to corrosion so the tank doesn’t, comes out for inspection; the owner gets a price if it’s used up. We test the relief valve and walk its discharge line. Electric units: elements, thermostats. Gas units: burner, pilot, venting, gas line. Closet installs also get the pan and supply valves checked. Owners approve every part.',
+        body: 'Each heater gets its drain opened, a full empty, and a rinse until the discharge clears. Minerals carried in the water sink and crust on the tank bottom, the heat source has to punch through that crust, and residents feel it as knocking or showers that quit early. The anode, a rod that sacrifices itself to corrosion so the tank doesn’t, comes out for inspection, and the owner gets a price if it’s used up. We test the relief valve and walk its discharge line. The rest depends on fuel: on electric units we check the elements and thermostats, and on gas units the burner, pilot, venting and gas line. Closet installs also get the pan and supply valves checked, and owners approve every part.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Across a portfolio of rentals, it plainly pays: a yearly sweep spots tanks clogging with sediment before a resident phones about cold water. It pays as well for a buyer who just took on a house in Millvale with no heater records, or for knocking that has just started. It stops paying when a tank weeps from its jacket; that unit is due for replacement, and no flush helps. Rusty hot water, or a heater visibly at the end, gets the same verdict from us: spend that money on the new heater. Handy owners can bleed some water off between visits. Plan on once a year.',
+        body: 'Across a portfolio of rentals, it plainly pays: a yearly sweep spots tanks clogging with sediment before a resident phones about cold water. It pays as well for a buyer who just took on a house in Millvale with no heater records, or for knocking that has just started. It stops paying when a tank weeps from its jacket, because that unit is due for replacement and no flush helps. Rusty hot water, or a heater visibly at the end, gets the same verdict from us: spend that money on the new heater. For a healthy tank, plan on once a year, and handy owners can bleed some water off between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Millvale',
-        body: 'Nearly everything we open here is a storage tank, which gets the rinse and anode inspection. On the occasional tankless unit, a descaling solution is cycled through the heat exchanger, and its inlet screen gets washed. Electric heaters have elements and wiring tested; gas ones, burner and flue. For rentals, tankless seldom makes sense first, and we raise it only when a space really suits it.',
+        body: 'Nearly everything we open here is a storage tank, which gets the rinse and anode inspection. On the occasional tankless unit, a descaling solution is cycled through the heat exchanger and its inlet screen gets washed. Either type is then checked by fuel: electric heaters have elements and wiring tested, and gas ones have the burner and flue looked over. For rentals, tankless seldom makes sense as a first choice, and we raise it only when a space really suits it.',
       },
     ],
     whyTitle: 'Why Landlords and Managers in Millvale Book Water Heater Maintenance With Us',
     whyParagraph:
-      'We service townhome rows and stand-alone houses in Millvale, each visit priced up front. Licensed, insured technicians who clear background checks and drug tests, from a family-owned company running since 1993.',
+      'We service townhome rows and stand-alone houses in Millvale, with each visit priced up front. The work is done by licensed, insured technicians who clear background checks and drug tests, sent out by a family-owned company that has been running since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price water heater servicing in Millvale?',

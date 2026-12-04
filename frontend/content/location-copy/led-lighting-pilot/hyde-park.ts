@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Hyde Park',
-        body: 'Plenty of houses in Hyde Park still have lighting laid out for bulbs that ran hot and died young. Moving them to LED trims the electricity used in rooms lit all evening, because a diode turns current straight into light inside a semiconductor chip instead of warming a wire filament until it glows. Typical triggers are a pre-war kitchen with one ceiling globe and a basement too gloomy for laundry. We study the room, suggest fixtures and their spots, map out the wiring, fit everything, check light levels and confirm code compliance. A new bulb and a glance at the breaker are worth trying beforehand.',
+        body: 'Plenty of houses in Hyde Park still have lighting laid out for bulbs that ran hot and died young. Moving them to LED trims the electricity used in rooms lit all evening, because a diode turns current straight into light inside a semiconductor chip instead of warming a wire filament until it glows. Typical triggers are a pre-war kitchen with one ceiling globe and a basement too gloomy for laundry. We study the room, suggest fixtures and their spots, map out the wiring, fit everything, check light levels and confirm code compliance. If a single light has simply gone out, a new bulb and a glance at the breaker are worth trying before any of that.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Hyde Park',
@@ -35,7 +35,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Hyde Park',
-        body: 'In Hyde Park, bedrooms and sitting rooms suit warm light near 2700K, close to the glow of a parchment-shade table lamp. Kitchens and baths sit better at 3000K. Over a kitchen counter, pick lamps with a high CRI rating, because they keep tomatoes red and bread golden where cheaper lamps turn them grey. Pair the softer rooms with an LED-rated dimmer so evenings can run low.',
+        body: 'In Hyde Park, bedrooms and sitting rooms suit warm light near 2700K, close to the glow of a parchment-shade table lamp, while kitchens and baths sit better at 3000K. Over a kitchen counter, pick lamps with a high CRI rating, because they keep tomatoes red and bread golden where cheaper lamps turn them gray. Back in the softer rooms, pair the lamps with an LED-rated dimmer so evenings can run low.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for LED Lighting',

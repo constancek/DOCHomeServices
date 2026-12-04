@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Voters ended the village of Amelia in 2019, and its addresses now fall in Pierce or Batavia Township. Census figures put the median home at 1995 and show close to four in ten households renting. So we light plenty of newer houses with open plans and tall entries, plus apartments whose landlords or managers order the work. Owners of houses, townhouses and condos book us directly. We remove a fixture, show you the box behind it and write a price before anything changes.',
+    'Voters ended the village of Amelia in 2019, and its addresses now fall in Pierce or Batavia Township. Census figures put the median home at 1995 and show close to four in ten households renting, which means we light plenty of newer houses with open plans and tall entries, plus apartments whose landlords or managers order the work. Owners of houses, townhouses and condos book us directly. Whoever books, we remove a fixture, show you the box behind it and write a price before anything changes.',
   commonIntro:
     'Around Amelia, lighting calls come from newer houses, older homes nearer the old center and rental units. These signs lead the way.',
   localFaqs: [
     {
       q: 'Can I change the lights in the apartment I rent in Amelia?',
-      a: 'Ask the landlord first, because new fixtures or wiring change their property and need their yes. The landlord or the complex manager then books us. ORC 5321.04 (A)(4) already makes an Ohio landlord keep supplied electrical fixtures safe and working, so a failing light belongs in a written note. Leases are their business. Wiring is ours.',
+      a: 'Ask the landlord first, because new fixtures or wiring change their property and need their yes, and the landlord or the complex manager then books us. If a light you already have is failing, put it in a written note, since ORC 5321.04 (A)(4) already makes an Ohio landlord keep supplied electrical fixtures safe and working. The lease stays between you and the landlord, and the wiring is our part.',
     },
     {
       q: 'How can I light a tall entry in my house in Amelia?',
@@ -27,15 +27,15 @@ export const amelia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Amelia',
-        body: 'Open plans make lighting harder, because one big space has to work for cooking, eating and relaxing. We split it into zones. Recessed lights over the worktops and pendants above an island cover the cooking end. The sofa side gets soft overall light plus accents for a TV wall or shelving. Bedrooms and baths get fixtures matched to their use, and the garage or basement gets level light with nothing left murky. If a light suddenly quits, put in a new bulb, try the switch and check the breaker panel before writing the fixture off.',
+        body: 'Open plans make lighting harder, because one big space has to work for cooking, eating and relaxing. We handle that by splitting the space into zones, with recessed lights over the worktops and pendants above an island covering the cooking end, while the sofa side gets soft overall light plus accents for a TV wall or shelving. The rest of the house is simpler. Bedrooms and baths get fixtures matched to their use, and the garage or basement gets level light with nothing left murky. Later on, if a light suddenly quits, put in a new bulb, try the switch and check the breaker panel before writing the fixture off.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Amelia',
-        body: 'Because so much housing here is recent, grounded ceiling boxes are the usual find. The exceptions sit in the sixties and seventies houses closer to the old village center, where a box without a ground limits the fixture list. Neutrals are a different story. A switch box of any vintage may lack one, and plenty of smart switches won’t boot without it. Better to learn that before the fixtures are ordered. We ask how each zone gets used, draw the wiring, install, then test. A new circuit is explained and priced first, splices meet current code, and Clermont County Building Inspection takes electrical permits where one is required.',
+        body: 'Because so much housing here is recent, grounded ceiling boxes are the usual find. The exceptions sit in the sixties and seventies houses closer to the old village center, where a box without a ground limits the fixture list. Neutrals are a different story, because a switch box of any vintage may lack one, and plenty of smart switches won’t boot without it, so it is better to learn that before the fixtures are ordered. Our process runs from how each zone gets used to a wiring drawing, then installation and testing. A new circuit is explained and priced first, splices meet current code, and Clermont County Building Inspection takes electrical permits where one is required.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Amelia',
-        body: 'Lots of builder fixtures still carry older, inefficient bulbs. LED fixtures use far less electricity and last much longer, so they earn their place in kitchens, family rooms and finished basements lit through long evenings. In apartments and stairwells, landlords see fewer dead bulbs, fewer service requests and lower upkeep from one tenant to the next, with steadier light in the shared halls.',
+        body: 'Lots of builder fixtures still carry older, inefficient bulbs, and replacing them is where most upgrades begin. LED fixtures use far less electricity and last much longer, so they earn their place in kitchens, family rooms and finished basements lit through long evenings. The longer life pays off most in apartments and stairwells, where landlords see fewer dead bulbs, fewer service requests and lower upkeep from one tenant to the next, with steadier light in the shared halls.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Indoor Lighting',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median home in Mack at 1981, and 94.4% are owned by the people living in them, nearly all detached houses. That usually makes a new water heater a clean swap: the tank sits in a basement or garage with space around it and newer piping to connect to. A tank that has started leaking at the base, or one that can’t keep up anymore, is the usual reason to call. When a part would fix it, we tell you, and the price is set first.',
+    'Census figures put the median home in Mack at 1981, and 94.4% are owned by the people living in them, nearly all detached houses. That usually makes a new water heater a clean swap: the tank sits in a basement or garage with space around it and newer piping to connect to. A tank that has started leaking at the base, or one that can’t keep up anymore, is the usual reason to call. Not every tired heater needs replacing, though: when a part would fix it, we tell you, and either way the price is set first.',
   emergencyParagraph:
-    'Stop a leaking tank before the garage or basement floods: cold inlet handle, then gas cock or breaker. On a gas smell, get out, flip nothing, phone the gas utility from the driveway. A carbon monoxide alarm means everyone out first. Babies and older family members feel a cold tap soonest; we fit most new tanks that day, weekends included.',
+    'Stop a leaking tank before the garage or basement floods by closing the cold inlet handle, then the gas cock or breaker. If you smell gas, get out, flip nothing and phone the gas utility from the driveway, and if a carbon monoxide alarm sounds, everyone goes outside first. Babies and older family members feel a cold tap soonest, and we fit most new tanks that day, weekends included.',
   commonIntro:
     'Signs we see in Mack that a tank should be replaced rather than repaired:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Mack',
-        body: 'A new tank brings hot water back faster after the morning rush and keeps the temperature even, which is most of what people notice the first week. It also replaces the shutoff and relief valves and the water connections, which have usually sat there as long as the old tank. If your lower level is finished, a new heater lowers the risk of a leak soaking carpet and drywall. On gas models we check the vent while we’re at it. And the new one gets sized to your household today, not to the house’s first owners.',
+        body: 'A new tank brings hot water back faster after the morning rush and keeps the temperature even, which is most of what people notice the first week. It also replaces the shutoff and relief valves and the water connections, which have usually sat there as long as the old tank. If your lower level is finished, a new heater lowers the risk of a leak soaking carpet and drywall. On gas models we check the vent while we’re at it. Last, the new one gets sized to your household today, not to the house’s first owners.',
       },
       {
         title: 'Choosing the Right New Water Heater in Mack',
-        body: 'Choose by the household: the head count, the bathrooms, and the window when everybody wants hot water together. After that, keep the fuel the house already burns. Census figures show 28.0% of homes in Mack heat with electricity, so electric tanks are a regular job here alongside gas. For gas, the flue and supply line get inspected before any price. Hamilton County Public Health issues the plumbing permit, and we file it. The old tank leaves on our truck. Tankless can be priced if you’d like to compare.',
+        body: 'Choose by the household: the head count, the bathrooms, and the window when everybody wants hot water together. After that, keep the fuel the house already burns. Census figures show 28.0% of homes in Mack heat with electricity, so electric tanks are a regular job here alongside gas, and for gas the flue and supply line get inspected before any price. Hamilton County Public Health issues the plumbing permit, which we file, and the old tank leaves on our truck. If you’d like to compare, we can price tankless alongside the tank.',
       },
       {
         title: 'Financing a New Water Heater in Mack',
-        body: 'A tank that springs a leak in a bad month can still be replaced now. Paying over time is offered, with an instant credit decision on approval and nothing extra for clearing it early. The flat-rate figure is agreed before we start, so the new heater can go in straight away. Ask about it when we give you the quote.',
+        body: 'A tank that springs a leak in a bad month can still be replaced now, because paying over time is offered, with an instant credit decision on approval and nothing extra for clearing it early. The flat-rate figure is agreed before we start, so once the financing is settled the new heater can go in straight away. Ask about it when we give you the quote.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Water Heater Installation',
     whyParagraph:
-      'Family owned since 1993, we fit water heaters along Bridgetown Road and across Green Township. Licensed, insured technicians, each cleared by a background check and drug test, one agreed figure before work, and no weekend overtime.',
+      'Family owned since 1993, we fit water heaters along Bridgetown Road and across Green Township. The technicians who come out are licensed and insured, and each has cleared a background check and drug test. You agree one figure before work starts, and a weekend visit carries no overtime.',
     sharedFaqs: [
       {
         q: 'How much is a new water heater in Mack?',

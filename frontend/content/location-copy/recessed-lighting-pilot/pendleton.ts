@@ -27,7 +27,7 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Pendleton',
-        body: 'Nineteenth-century town homes were never laid out with light where today’s cooks and readers need it, so kitchens dim at the counters and parlors lean on lamps. We study the room, its ceiling and its joists, then decide where light ought to fall. A few cans spread wide leave gloomy gaps; too many bunched close make the room glare. That plan gives our suggested count, after which we choose housings, wire, mount every can and test. On any light that has gone dark, a new bulb, the wall switch, the breaker and an LED-rated dimmer come first.',
+        body: 'Nineteenth-century town homes were never laid out with light where today’s cooks and readers need it, so kitchens dim at the counters and parlors lean on lamps. We study the room, its ceiling and its joists, then decide where light ought to fall. A few cans spread wide leave gloomy gaps; too many bunched close make the room glare. That plan gives our suggested count, after which we choose housings, wire, mount every can and test. Existing lights get a simpler first look: on any light that has gone dark, a new bulb, the wall switch, the breaker and an LED-rated dimmer come first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Pendleton',
@@ -35,7 +35,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Pendleton',
-        body: 'LED cans give a rehabbed kitchen sharp light over the counters and can pick out exposed brick or open shelving. Bathrooms take damp-listed trims. Inside a narrow stair hall, a short row of small cans replaces one dim fixture. An LED sips a sliver of what an old incandescent burned and keeps glowing for years, so a lofty ceiling stops being a headache each time a bulb fails.',
+        body: 'LED cans give a rehabbed kitchen sharp light over the counters and can pick out exposed brick or open shelving. The same fixtures solve problems elsewhere in the house: bathrooms take damp-listed trims, and inside a narrow stair hall a short row of small cans replaces one dim fixture. Because an LED sips a sliver of what an old incandescent burned and keeps glowing for years, a lofty ceiling stops being a headache each time a bulb fails.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Recessed Lighting',

@@ -4,7 +4,7 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'Most clogs we chase in New Miami sit in the lateral of a modest single house built for families who once worked the coke plant and the rolling mill. Census figures place the typical build year at 1960, and better than nine in ten homes stand detached, with close to four in ten rented. Pipe of that vintage holds fat and hair along its seams, and yard trees push roots into it. Owners and landlords schedule us, tenants ring their landlord, and we name a flat price before starting.',
   emergencyParagraph:
-    'If brown water climbs out of a basement floor drain or fills the tub in New Miami, treat it as contaminated. Babies, toddlers and anybody whose body is already fighting illness are the people it hurts first, and paneling and drywall drink it in hour by hour. Quit flushing. We clear most backups that same day, Saturdays and Sundays too.',
+    'If brown water climbs out of a basement floor drain or fills the tub in New Miami, treat it as contaminated. Babies, toddlers and anybody whose body is already fighting illness are the people it hurts first, and paneling and drywall drink it in hour by hour, so the clock matters. Quit flushing, since every flush sends more up through that drain, and call us: we clear most backups that same day, Saturdays and Sundays too.',
   commonIntro:
     'Across the village streets of New Miami in St. Clair Township, these four warnings are the ones homeowners describe to us.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in New Miami',
-        body: 'Bottled drain openers eat a narrow tunnel through a stoppage and leave most of it plastered in place. Whatever liquid stays behind keeps attacking metal, and drain pipe that went in around the Eisenhower years has little wall left to spare. Pulling the buildup out mechanically opens the line properly and leaves nothing corrosive soaking in it. The pipe keeps its strength, too.',
+        body: 'Bottled drain openers eat a narrow tunnel through a stoppage and leave most of it plastered in place. Whatever liquid stays behind keeps attacking metal, and drain pipe that went in around the Eisenhower years has little wall left to spare. Pulling the buildup out mechanically opens the line properly, leaves nothing corrosive soaking in it, and lets that aging pipe keep the strength it still has.',
       },
     ],
     whyTitle: 'Why House Owners in New Miami Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const newMiami: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of drain cleaning in New Miami?',
-        a: 'Which fixture is stopped, how far along the pipe the plug lies and what it takes to shift it, a hand cable, jetting or a camera pass. A root-filled lateral costs more than a bathroom basin. One flat figure gets your approval beforehand, and qualifying homeowners can spread it out with financing.',
+        a: 'The price comes down to which fixture is stopped, how far along the pipe the plug lies and what it takes to shift it, whether a hand cable, jetting or a camera pass. For that reason a root-filled lateral costs more than a bathroom basin. One flat figure gets your approval beforehand, and qualifying homeowners can spread it out with financing.',
       },
       {
         q: 'How regularly should an older house in New Miami get its drains cleaned?',

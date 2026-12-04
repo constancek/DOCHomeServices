@@ -27,7 +27,7 @@ export const highlandHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Highland Heights',
-        body: 'Replacing aluminum branch cable, if a house has it, removes terminals that creep loose and build heat. That lowers fire risk, since wiring faults rank high among the leading causes of house fires and overloaded lines add to it. With electric heat so common here, extra circuits give the system breathing room in January so no run overheats. The house is updated to current code and handles modern HVAC, larger appliances, smart devices and new lighting without strain. Landlords near campus get one less safety worry, and sellers find that updated wiring helps the asking price.',
+        body: 'Replacing aluminum branch cable, if a house has it, removes terminals that creep loose and build heat. That lowers fire risk, since wiring faults rank high among the leading causes of house fires and overloaded lines add to it. Overload is a real concern here, because with electric heat so common, extra circuits give the system breathing room in January so no run overheats. The house is updated to current code and handles modern HVAC, larger appliances, smart devices and new lighting without strain. Landlords near campus get one less safety worry, and sellers find that updated wiring helps the asking price.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Highland Heights',

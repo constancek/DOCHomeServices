@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Kenwood sits in Sycamore Township, and nearly half its housing went up between 1960 and 1979, according to Census figures, with the median home dating from 1967. Copper supply lines and drains from that era are now old enough for pinholes, tired solder and shutoffs that seize. Close to four in ten households rent, and nearly a quarter of the units are in buildings of five or more. We find the failure, explain it plainly and write down a flat rate before cutting into a wall or ceiling.',
+    'Kenwood sits in Sycamore Township, and nearly half its housing went up between 1960 and 1979, according to Census figures, with the median home dating from 1967. Copper supply lines and drains from that era are now old enough for pinholes, tired solder and shutoffs that seize. Close to four in ten households rent, and nearly a quarter of the units are in buildings of five or more. Whether you own the house or manage a building, we find the failure, explain it plainly and write down a flat rate before cutting into a wall or ceiling.',
   emergencyParagraph:
-    'When a supply pipe splits in Kenwood, water floods the walls and whatever room or unit lies below until somebody closes the main. Damp framing invites mold, which residents with asthma feel most. When January lows hover near 23°F, pipe in an outside wall can freeze. Most burst pipes get a plumber that same day, Saturdays and Sundays as well.',
+    'When a supply pipe splits in Kenwood, water floods the walls and whatever room or unit lies below until somebody closes the main, and the damp framing it leaves behind invites mold, which residents with asthma feel most. Winter raises the odds, since pipe in an outside wall can freeze when January lows hover near 23°F. Most burst pipes get a plumber that same day, Saturdays and Sundays as well.',
   commonIntro:
     'Houses and apartments in Kenwood, most of them from the 1960s and 1970s, give away pipe trouble in these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Kenwood',
-        body: 'Middle age, rather than the extreme age of pre-war houses, drives most leaks in Kenwood. Copper put in during the 1960s and 1970s develops pinholes and weak solder joints, and the shutoffs installed alongside it seize, then drip once forced. Drain lines from that era can crack or gather buildup, and harsh store-bought cleaners leave old pipe thinner still. In apartment buildings, one failing joint can soak the unit below. Pipe in outside walls or above garages can freeze on the coldest nights. Each cause needs its own fix, so we identify yours first.',
+        body: 'Middle age, rather than the extreme age of pre-war houses, drives most leaks in Kenwood. Copper put in during the 1960s and 1970s develops pinholes and weak solder joints, and the shutoffs installed alongside it seize, then drip once forced. Drain lines from that era can crack or gather buildup, and harsh store-bought cleaners leave old pipe thinner still. In apartment buildings, one failing joint can soak the unit below, and in any house, pipe in outside walls or above garages can freeze on the coldest nights. Each cause needs its own fix, so we identify yours before pricing anything.',
       },
       {
         title: 'Pipe Repair or Replacement in Kenwood',
@@ -42,7 +42,7 @@ export const kenwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Choose Us for Pipe Repair',
     whyParagraph:
-      'Licensed plumbers locate the leak before cutting drywall, explain whether a splice or a new run is the right fix, and agree the flat rate with you up front. Burst pipes in Kenwood get same-day help.',
+      'Licensed plumbers locate the leak before cutting drywall, so the opening stays small, then explain whether a splice or a new run is the right fix and agree the flat rate with you up front. When a pipe bursts in Kenwood, that help comes the same day.',
     sharedFaqs: [
       {
         q: 'How do you decide between repairing and replacing pipe in Kenwood?',

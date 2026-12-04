@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Two kinds of housing share the name Goshen. The core along State Route 28 is old, with 35.1% of homes built in 1939 or earlier, by Census figures, and 23.6% heat with fuel oil, so many furnaces sit in old basements with a chimney vent. Across the wider township, homes are newer, and about 15% of them are mobile homes, which take a furnace built for manufactured housing. Electricity heats more of the township than gas. The price comes before work, along with a straight answer on repair.',
+    'Two kinds of housing share the name Goshen. The core along State Route 28 is old, with 35.1% of homes built in 1939 or earlier, by Census figures, and 23.6% heat with fuel oil, so many furnaces there sit in old basements with a chimney vent. Across the wider township, homes are newer, electricity heats more of them than gas, and about 15% are mobile homes, which take a furnace built for manufactured housing. Since the right replacement depends on which part of Goshen is home, the price comes before work, along with a straight answer on whether a repair would do.',
   emergencyParagraph:
-    'With January lows near 23F (National Weather Service), a house in Goshen gets cold fast. We usually replace a dead furnace the same day, weekends too, if your size is stocked. If you smell gas, leave without using a switch and phone the gas company outside. If the carbon monoxide alarm sounds, get everyone out, infants and elders first.',
+    'With January lows near 23F (National Weather Service), a house in Goshen gets cold fast once the furnace quits. We usually replace a dead furnace the same day, weekends too, if your size is stocked. Safety comes ahead of any of that: if you smell gas, leave without using a switch and phone the gas company outside, and if the carbon monoxide alarm sounds, get everyone out, infants and elders first.',
   commonIntro:
     'Between old village basements, oil-heated houses and mobile homes across the township, replacement calls in Goshen tend to start with one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Goshen',
-        body: 'Size is a calculation, not a guess from the old label: we work out how much heat the house loses through a Cincinnati winter, since an oversized furnace cycles too often and warms some rooms ahead of others. A mobile home gets a furnace built for manufactured housing. Oil can stay oil, gas stays gas, electric stays electric, unless you want a switch priced. Radiators and a boiler mean a boiler job. We look at the chimney or vent, the ducts and any gas line, file the county permit and haul the old furnace off.',
+        body: 'Size is a calculation, not a guess from the old label: we work out how much heat the house loses through a Cincinnati winter, because an oversized furnace cycles too often and warms some rooms ahead of others. The type of furnace follows the house and what it already burns. A mobile home gets a furnace built for manufactured housing, and oil can stay oil, gas stays gas and electric stays electric, unless you want a switch priced so you can compare. If the house heats with radiators and a boiler, that is a boiler job rather than a furnace swap. Before the new unit goes in, we look at the chimney or vent, the ducts and any gas line it will connect to, then file the county permit and haul the old furnace off.',
       },
       {
         title: 'Financing a New Furnace in Goshen',
-        body: 'A new furnace in Goshen can go on financing, for a village house, a newer place out in the township or a mobile home. Credit gets decided instantly on approval, and early payoff carries no penalty. Because you agree to the flat-rate price first, losing heat in a cold snap doesn’t mean waiting until the money’s together. Oil, gas and electric installs all qualify.',
+        body: 'A new furnace in Goshen can go on financing, whether it heats a village house, a newer place out in the township or a mobile home, and oil, gas and electric installs all qualify. Credit gets decided instantly on approval, and early payoff carries no penalty. Because you agree to the flat-rate price first, losing heat in a cold snap doesn’t mean waiting until the money’s together.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Furnace Installation',

@@ -31,7 +31,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Blue Ash',
-        body: 'Houses built in the 1970s and 1980s nearly always land on the partial side. Separate circuits for a remodeled kitchen, wiring for a basement or addition, or replacing one run that keeps faulting is partial work. Should testing reveal aluminum on most circuits, we write a whole-house price beside the partial one, including fresh breakers, a load split evenly across the panel, and a larger panel if the current one can’t take more circuits. The choice is yours. First, push the reset on any GFCI in the kitchen, baths, garage or outdoors, since one tripped device can darken others. A breaker that resets and stays on may need nothing.',
+        body: 'In Blue Ash, houses built in the 1970s and 1980s nearly always land on the partial side. Separate circuits for a remodeled kitchen, wiring for a basement or addition, or replacing one run that keeps faulting all count as partial work. Should testing reveal aluminum on most circuits, though, we write a whole-house price beside the partial one, including fresh breakers, a load split evenly across the panel, and a larger panel if the current one can’t take more circuits, and the choice is yours. If power has gone out somewhere, push the reset on any GFCI in the kitchen, baths, garage or outdoors first, since one tripped device can darken others. A breaker that resets and stays on may need nothing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Blue Ash',

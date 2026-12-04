@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Withamsville leans toward renting: 53.7% of homes, by Census figures, and many sit in larger apartment complexes. So a lot of our tankless work here is for owners deciding unit by unit, with the heater tucked in a utility closet and the tenant’s job limited to reporting trouble. The houses, mostly from the 1940s to the 1990s, usually offer a garage or basement wall and a short way outside for a flue. On all-electric homes the panel gets checked first. Your price is fixed before we start.',
+    'Withamsville leans toward renting, with 53.7% of homes rented by Census figures, and many sit in larger apartment complexes. A lot of our tankless work here is therefore for owners deciding unit by unit, with the heater tucked in a utility closet and the tenant’s job limited to reporting trouble. The houses, mostly from the 1940s to the 1990s, usually offer a garage or basement wall and a short way outside for a flue. In all-electric homes, the panel gets checked first. Your price is fixed before we start.',
   emergencyParagraph:
-    'In an apartment closet, a leaking unit soaks the floor fast: shut the cold valve under it, then its gas or breaker. Any whiff of gas: out the door, no light switches, no relighting, utility phoned outside. Carbon monoxide alarm: clear the apartment. An infant or grandparent with no hot water is urgent. Same-day help on most, weekends included.',
+    'In an apartment closet, a leaking unit soaks the floor fast, so shut the cold valve under it, then its gas or breaker. At any whiff of gas, go out the door, leave light switches alone, relight nothing, and phone the utility from outside. Clear the apartment for a carbon monoxide alarm. An infant or grandparent with no hot water is urgent, and we give same-day help on most calls, weekends included.',
   commonIntro:
     'Most tankless calls in Withamsville start with one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Withamsville',
-        body: 'Swap a closet tank for a box on the wall and the floor comes back, while water is heated on its way to the tap, so the third shower in a row stays warm. For an owner here, each building comes down to how many fixtures in a unit run together, whether a gas supply and an outside flue route exist, or whether the panel has amps to spare in all-electric units. We file the plumbing permit with Clermont County Public Health. A house with a sound tank and one or two people should keep the tank; we’ll say so rather than sell the switch.',
+        body: 'Swap a closet tank for a box on the wall and the floor comes back, while water heated on its way to the tap keeps the third shower in a row warm. For an owner here, each building comes down to how many fixtures in a unit run together, whether a gas supply and an outside flue route exist, or whether the panel has amps to spare in all-electric units. The plumbing permit gets filed with Clermont County Public Health, and we do the filing. A house with a sound tank and one or two people should keep the tank, and we’ll say so rather than sell the switch.',
       },
       {
         title: 'Tankless Water Heater Repair in Withamsville, and When You Don’t Need It',

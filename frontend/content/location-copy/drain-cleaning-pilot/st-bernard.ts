@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'The village of St. Bernard was built up around the Ivorydale works, and a good share of its homes are two-family doubles where upstairs and downstairs empty into one sewer line, so a grease plug from the top kitchen can surface in the bottom tub. Census figures put the median home at 1955, with about a third older than 1940, so iron stacks and floor drains abound. Low Mill Creek ground can push storm water toward those drains. The owner agrees to a flat rate before our cable goes in.',
+    'The village of St. Bernard was built up around the Ivorydale works, and a good share of its homes are two-family doubles where upstairs and downstairs empty into one sewer line, so a grease plug from the top kitchen can surface in the bottom tub. Census figures put the median home at 1955, with about a third older than 1940, so iron stacks and floor drains abound, and on low Mill Creek ground, storm water can push toward those same drains. Whatever the cause, the owner agrees to a flat rate before our cable goes in.',
   emergencyParagraph:
-    'Backed-up sewage on a basement floor or in a tub is unsanitary, and small children and people with poor immune defenses are the most vulnerable. It wicks deeper into drywall and floor coverings with every hour. In a double, both floors should quit running water until the line is open. Clearing is usually done the same day, weekends as well.',
+    'Backed-up sewage on a basement floor or in a tub is unsanitary, and small children and people with poor immune defenses are the most vulnerable to it. The damage spreads as well, wicking deeper into drywall and floor coverings with every hour. In a double, both floors should quit running water until the line is open, and clearing it is usually done the same day, weekends as well.',
   commonIntro:
     'Across the doubles, older single houses and apartment buildings of St. Bernard, residents tend to call us about one of these.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'We share a double in St. Bernard. Whose clog is it?',
-      a: 'Both halves of a double usually feed the same main line, so a clog started by one household often shows up at the other. The owner arranges the cleaning. Under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they furnish safe and in working order. Pipes are our job, leases are not.',
+      a: 'Both halves of a double usually feed the same main line, so a clog started by one household often shows up at the other. Either way, the owner arranges the cleaning, because under ORC 5321.04 (A)(4), Ohio landlords must keep the plumbing fixtures they furnish safe and in working order. Pipes are our job, leases are not.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in St. Bernard',
-        body: 'Kitchen drains in the village fill with fat, scraps and disposal grit, and a double doubles the load because two kitchens feed one pipe. Bathroom traps collect hair matted with soap scum. A toilet might clog on its own, but one that gurgles while the tub drains is warning you that the main line under both units is closing. Getting all of the blockage out brings full flow back, slows the next clog and clears the debris that causes odor. If only the shower is slow, pull the hair off the strainer and work a plunger.',
+        body: 'Kitchen drains in the village fill with fat, scraps and disposal grit, and a double doubles the load because two kitchens feed one pipe. Bathroom traps collect hair matted with soap scum. A toilet might clog on its own, but one that gurgles while the tub drains is warning you that the main line under both units is closing. Getting all of the blockage out brings full flow back, slows the next clog and clears the debris that causes odor. Not every slow drain runs that deep, though, and if only the shower is slow, pull the hair off the strainer and work a plunger.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in St. Bernard',

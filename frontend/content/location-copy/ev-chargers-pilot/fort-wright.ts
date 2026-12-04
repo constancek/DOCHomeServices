@@ -12,7 +12,7 @@ export const fortWright: LocationServiceCopy = {
     },
     {
       q: 'Will a house built in the 1990s have spare capacity for a charger in Fort Wright?',
-      a: 'Frequently, though we confirm it rather than assume. Heat, water heater, range and dryer all go on the worksheet beside the charger. With room left, the car gets its own circuit. Without it, a load manager that waits for the house to quiet down is usually cheaper than a larger service.',
+      a: 'Frequently, though we check rather than assume. The worksheet lists heat, water heater, range and dryer alongside the charger, and when room is left over, the car gets a circuit of its own. When it isn’t, a load manager that waits for the house to quiet down usually costs less than a larger service.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Fort Wright',
-        body: 'A Level 2 charger changes the morning in Fort Wright, because the car leaves full instead of half-filled. It restores range far faster than a household receptacle, so a night on the charger goes much further and the car spends fewer evenings tethered. Electricity bought through your own meter usually costs less than public charging, and certain utilities discount power late at night, which lets you choose when the car pulls. Proper sizing of breaker, wire and ground keeps the circuit from heating. When the house eventually sells, a charger is a feature buyers increasingly ask after.',
+        body: 'A Level 2 charger changes the morning in Fort Wright, because the car leaves full instead of half-filled. It restores range far faster than a household receptacle, so a night on the charger goes much further and the car spends fewer evenings tethered. Electricity bought through your own meter usually costs less than public charging, and certain utilities discount power late at night, which lets you choose when the car pulls. Getting the breaker, wire and ground sized properly keeps the circuit from heating under those long overnight sessions. Should you sell the house one day, a charger is a feature buyers increasingly ask after.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Fort Wright',
-        body: 'If your driving stays local and the car rests near a sound receptacle, the portable cord in the trunk may be all you need, and you’ll hear that from us first. That cord charges at 120 volts, slowly. Level 2 rides a 240-volt line set aside for the car and fits commuters and two-EV families. Confirm the cord’s receptacle has no other duties, and never feed it through an extension cord or into anything loose or warm. A car parked only on the street usually can’t use a home charger, and we’ll say that up front.',
+        body: 'If your driving stays local and the car rests near a sound receptacle, the portable cord in the trunk may be all you need, and you’ll hear that from us first. That cord trickles power in at 120 volts, so give it a receptacle with no other duties, and never run it through an extension cord or into anything loose or warm. Level 2 runs on a 240-volt line reserved for the car and suits commuters and two-EV families. A car that only parks on the street usually can’t use a home charger, and we’ll tell you so before anything else.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Fort Wright',
-        body: 'The worksheet decides, not the decade on the deed. Headroom means the charger gets a circuit to itself, typically on a 40 to 60 amp breaker depending on the unit. A shortfall means two quotes, a load manager or a bigger panel or service, laid out for you to pick from. Anything involving new service brings in Duke Energy Kentucky. Permit and final inspection are ours to handle.',
+        body: 'The worksheet decides, not the decade on the deed. Headroom on it means the charger gets a circuit to itself, typically on a 40 to 60 amp breaker depending on the unit. A shortfall means two quotes for you to pick from, a load manager or a bigger panel or service. If new service is involved, Duke Energy Kentucky comes into it as well. We take care of the permit and final inspection ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for EV Charger Installation',

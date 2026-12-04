@@ -31,16 +31,16 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Arlington Heights',
-        body: 'Plenty of light drivers in this small village can do without us. A car that makes short hops and sleeps near a healthy receptacle may get by on the trickle from its own cord at 120 volts, a handful of miles back per hour, and we’ll say so when that’s you. Commuters, daily drivers and two-EV homes usually want Level 2 wired on a separate 240-volt line. Find out first whether that receptacle shares a breaker with a bedroom or kitchen, and keep the cord off extension cords and out of old outlets that wobble or warm up. Curbside parking usually rules out a home charger.',
+        body: 'Plenty of light drivers in this small village can do without us. A car that makes short hops and sleeps near a healthy receptacle may get by on the trickle from its own cord at 120 volts, a handful of miles back per hour, and we’ll say so when that’s you. Commuters, daily drivers and two-EV homes usually want Level 2 wired on a separate 240-volt line. Anyone charging off the cord should find out first whether that receptacle shares a breaker with a bedroom or kitchen, and keep the cord off extension cords and out of old outlets that wobble or warm up. Where the car parks matters as well, since curbside parking usually rules out a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Arlington Heights',
-        body: 'A house from the 1920s in Arlington Heights can surprise us either way, so arithmetic decides rather than age. With headroom, the charger is wired on a run nothing else shares, typically on a 40 to 60 amp breaker depending on the unit. Without it, the owner sees two quotes, load management or a panel or service upgrade, and chooses. Electrical Panel Replacement covers the upgrade side. We pull the permit and set up the inspection.',
+        body: 'A house from the 1920s in Arlington Heights can surprise us either way, so arithmetic decides rather than age. With headroom, the charger is wired on a run nothing else shares, typically on a 40 to 60 amp breaker depending on the unit. Without it, the owner sees two quotes, load management or a panel or service upgrade, and chooses, with Electrical Panel Replacement covering the upgrade side. Whichever route you pick, we pull the permit and set up the inspection.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Arlington Heights Choose Us for EV Charger Installation',
     whyParagraph:
-      'Pre-war wiring is normal work for us in Arlington Heights. Our licensed electricians size up the service and panel against everything the house runs, say bluntly if it needs an upgrade or load management, and keep the quoted price.',
+      'Pre-war wiring is normal work for us in Arlington Heights. Before a charger goes in, our licensed electricians size up the service and panel against everything the house runs, say bluntly if it needs an upgrade or load management, and keep the quoted price.',
     sharedFaqs: [
       {
         q: 'How much will a charger installation cost in Arlington Heights?',

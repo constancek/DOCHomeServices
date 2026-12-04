@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Census figures date half the homes in the village of Owensville to 1960 through 1979, with a median year built of 1974. Most also heat with electricity. So the typical panel here is a product of that era, now feeding electric heat, a water heater, a range and central air with no spare room. We open it up, test each breaker, trace the feeders and look at the meter base. When one breaker is at fault, that’s the fix. A new panel is priced before the old one comes out.',
+    'Census figures date half the homes in the village of Owensville to 1960 through 1979, with a median year built of 1974. Most also heat with electricity. So the typical panel here is a product of that era, now feeding electric heat, a water heater, a range and central air with no spare room. We open it up, test each breaker, trace the feeders and look at the meter base, because the fault isn’t always the whole panel. When one breaker is at fault, that’s the fix, and when the panel itself is done, a new one is priced before the old one comes out.',
   emergencyParagraph:
-    'Ring us that day if the panel smells like hot plastic, sizzles, browns or sparks, or if the heat breaker drops every time it’s pushed back, often on a cold night. Keep hands off a wet panel. Work a breaker only when dry. With smoke, leave and call 911. Same day on most calls, Saturdays and Sundays too.',
+    'Ring us that day if the panel smells like hot plastic, sizzles, browns or sparks, or if the heat breaker drops every time it’s pushed back, which often happens on a cold night. Keep your hands off a wet panel, and work a breaker only when everything around it is dry. If there is smoke, leave and call 911. We come the same day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'In the houses and apartment buildings of Owensville, most of them from the 1960s and 1970s, these signs come up again and again:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const owensville: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant call you about a tripping panel in Owensville?',
-      a: 'Tenants tell the landlord, ideally by text or letter so there’s a record, and the landlord calls us. Ohio’s ORC 5321.04 (A)(4) leaves the electrical fixtures an owner provides on the owner to keep safe. We replace panels, not leases. Owners see what we found and a flat price.',
+      a: 'Tenants tell the landlord, ideally by text or letter so there’s a record, and the landlord calls us. Ohio’s ORC 5321.04 (A)(4) leaves the electrical fixtures an owner provides on the owner to keep safe, and the panel is one of those fixtures. We replace panels, not leases, so once we’ve looked it over, the owner sees what we found and a flat price for the work.',
     },
   ],
   overrides: {
@@ -29,20 +29,20 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Owensville',
-        body: 'In an all-electric house, the panel does a lot of work, and the ones put in during the 1960s and 1970s weren’t sized for today’s list. A new panel carries the heat, central air, an electric range and the water heater at once, with room for an EV charger or a heat pump upgrade. Any leftover fuses become breakers. Every circuit is marked, so nobody flips three breakers to find the right one. And if the house goes up for sale, the buyer’s home inspector will check the panel first.',
+        body: 'In an all-electric house, the panel does a lot of work, and the ones put in during the 1960s and 1970s weren’t sized for today’s list. A new panel carries the heat, central air, an electric range and the water heater at once, with room for an EV charger or a heat pump upgrade. Any leftover fuses become breakers in the process, and every circuit is marked, so nobody flips three breakers to find the right one. A clean, labeled panel also counts if the house goes up for sale, because the buyer’s home inspector will check it first.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Owensville',
-        body: 'Nothing about 1974 dooms a panel, so we test before deciding. A breaker that won’t hold, a terminal that worked loose and browned its wire, or a single misbehaving circuit gets a repair and your panel stays. We recommend a new one when there are still fuses, no room is left for circuits the heat or a charger needs, there’s melting or scorching, or the make is so old that parts don’t exist. Both prices go on the quote. Before calling, push the tripped breaker hard to off and then on, and press reset on every GFCI near water or outdoors.',
+        body: 'Nothing about 1974 dooms a panel, so we test before deciding. A breaker that won’t hold, a terminal that worked loose and browned its wire, or a single misbehaving circuit gets a repair and your panel stays. We recommend a new one when there are still fuses, no room is left for circuits the heat or a charger needs, there’s melting or scorching, or the make is so old that parts don’t exist. Both prices go on the quote. One check is worth doing before you call, since it sometimes clears the problem: push the tripped breaker hard to off and then on, and press reset on every GFCI near water or outdoors.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Owensville',
-        body: 'We add the electric heat, water heater, range and cooling to whatever you have planned, maybe a charger or a heat pump, and choose capacity from that total, never from the old box. A worn meter base or service line makes the job bigger. The electric utility owns them and handles power off and back on. Permit and inspection are ours to arrange.',
+        body: 'We add the electric heat, water heater, range and cooling to whatever you have planned, maybe a charger or a heat pump, and choose capacity from that total, never from the old box. Sometimes the work reaches past the panel: a worn meter base or service line makes the job bigger, and since the electric utility owns them, it handles turning power off and back on. Permit and inspection are ours to arrange.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Most of our panel work around Owensville and Stonelick Township is in all-electric houses put up between 1960 and 1979. Licensed, insured electricians, and a flat price you approve before we start.',
+      'Most of our panel work around Owensville and Stonelick Township is in all-electric houses put up between 1960 and 1979, so we know what those panels carry. The electricians are licensed and insured, and you approve a flat price before we start.',
     sharedFaqs: [
       {
         q: 'What does a panel replacement cost in Owensville?',
@@ -50,7 +50,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'How can I tell if my panel is worn out in Owensville?',
-        a: 'Trips that come back every winter, flickering or dimming lights, a burning smell, fuses in place of breakers, or heating and cooling that never seems to get full power. With electric heat, the strain shows on the coldest nights first. The check sorts out whether it’s the panel.',
+        a: 'The usual signs are trips that come back every winter, flickering or dimming lights, a burning smell, fuses in place of breakers, or heating and cooling that never seems to get full power. In a house with electric heat, the strain shows on the coldest nights first, when the panel carries its heaviest load. Some of those symptoms can start elsewhere in the wiring, so our check sorts out whether it’s the panel.',
       },
       {
         q: 'Should I replace my own panel in Owensville?',

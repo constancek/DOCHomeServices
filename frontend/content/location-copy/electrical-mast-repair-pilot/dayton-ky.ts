@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const daytonKy: LocationServiceCopy = {
   localParagraph:
-    'Older houses and post-2000 builds in Dayton need different things from a mast repair. Nearly half the homes date from 1939 or earlier, Census figures show, and on those the pipe often rises through the roof, with original flashing and cable that have weathered a long time. Homes built since 2000 have sturdier masts but still take hits when limbs fall on the wires. About four in ten households rent. Every job starts with a full look at the service entrance and a price you approve.',
+    'Older houses and post-2000 builds in Dayton need different things from a mast repair. Nearly half the homes date from 1939 or earlier, Census figures show, and on those the pipe often rises through the roof, with original flashing and cable that have weathered a long time. Homes built since 2000 have sturdier masts but still take hits when limbs fall on the wires. About four in ten households rent, so the call may come from a landlord as often as a homeowner. Every job starts with a full look at the service entrance and a price you approve.',
   emergencyParagraph:
-    'Call us the same day for a mast a branch has yanked sideways, a weatherhead spitting sparks, or rooms on one side of the house gone dead. A downed line belongs to your utility, so keep clear and phone them, since it may still be energized. House-side damage in Dayton gets us out same day on most calls, weekends included.',
+    'Call us the same day for a mast a branch has yanked sideways, a weatherhead spitting sparks, or rooms on one side of the house gone dead, since each of those means the service entrance is damaged. A line that’s come down belongs to your utility and may still be energized, so keep clear of it and phone them. Damage on the house side in Dayton gets us out same day on most calls, weekends included.',
   commonIntro:
     'Owners and renters in Dayton usually notice one of these first:',
   localFaqs: [

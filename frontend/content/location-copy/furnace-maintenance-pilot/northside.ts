@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'Owners live in most homes we tune up in Northside, and the houses are old. Census figures date 57.3% of them to 1939 or earlier, with another third from the 1940s through the 1970s. The pre-war ones put the furnace in a basement, tied into a chimney that has seen several furnaces come and go, so venting and the heat exchanger get looked at hardest. Gas heats roughly seven homes in ten. The price is fixed before we start, and we’ll say so if it needs nothing.',
+    'Owners live in most homes we tune up in Northside, and the houses are old. Census figures date 57.3% of them to 1939 or earlier, with another third from the 1940s through the 1970s. The pre-war ones put the furnace in a basement, tied into a chimney that has seen several furnaces come and go, and since gas heats roughly seven homes in ten, venting and the heat exchanger get looked at hardest. The price is fixed before we start, and we’ll say so if it needs nothing.',
   commonIntro:
     'Along Hamilton Avenue and the side streets, a homeowner usually books once one of these shows up:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const northside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Northside',
-        body: 'Here’s the order we usually follow in Northside. First the filter, swapped if it’s dirty. Then the blower: motor checked, wheel cleaned of the dust that builds up on its blades. Thermostat and controls are tested next, along with the wiring and the three safety switches, limit, flame sensor and pressure. Then the burners, igniter and flame, the heat exchanger for cracks, and the flue where it meets an old chimney. We end on a full heating cycle and watch it run. If a part is failing, you hear the price, and only your yes gets it replaced.',
+        body: 'Here’s the order we usually follow in Northside. We start with the filter and swap it if it’s dirty, then move to the blower, checking the motor and cleaning off the dust that builds up on the wheel’s blades. Thermostat and controls are tested next, along with the wiring and the three safety switches, limit, flame sensor and pressure. After that come the burners, igniter and flame, the heat exchanger for cracks, and the flue where it meets an old chimney. We end on a full heating cycle and watch it run. If a part is failing, you hear the price, and only your yes gets it replaced.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Northside, the money is well spent on a furnace with no record of anyone ever servicing it, on one that came with a house bought lately, and on one showing a change: scorched dust still in the air past opening week, a squeal or rattle you hadn’t heard before, run times gone short and choppy. Hold off if a technician went over it within the year and nothing seems off. Cold registers mean Furnace Repair, not this. Once we’ve found a cracked heat exchanger, the furnace needs replacing rather than tuning. Boiler and heat pump owners should book those services. One visit yearly is our advice.',
+        body: 'In Northside, the money is well spent on a furnace with no record of anyone ever servicing it, on one that came with a house bought lately, and on one showing a change: scorched dust still in the air past opening week, a squeal or rattle you hadn’t heard before, run times gone short and choppy. If a technician went over it within the year and nothing seems off, hold off. A tune-up also has limits. Cold registers mean Furnace Repair, not this, and once we’ve found a cracked heat exchanger, the furnace needs replacing rather than tuning. Boiler and heat pump owners should book those services instead. For a furnace that is running well, one visit yearly is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Northside',
-        body: 'With gas the clear majority fuel, most furnaces we see here get their burners, igniter, flame sensor, gas line connection, heat exchanger and venting gone over. A smaller group of homes heat electrically, and that group includes heat pumps and baseboard as well as electric furnaces. For the furnaces, we test elements and sequencers, check wiring for heat damage and confirm the blower moves enough air.',
+        body: 'Gas is the clear majority fuel here, so most furnaces we see get their burners, igniter, flame sensor, gas line connection, heat exchanger and venting gone over. A smaller group of homes heat electrically, and that group includes heat pumps and baseboard as well as electric furnaces. For the electric furnaces, the checks change: we test elements and sequencers, check wiring for heat damage and confirm the blower moves enough air.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Book Furnace Maintenance With Us',
     whyParagraph:
-      'Pre-war basements and mid-century houses make up our tune-up days in Northside. Technicians are licensed, insured, background-checked and drug-tested, prices are flat and approved first, and if we get it wrong, we make it right.',
+      'Our tune-up days in Northside are spent mostly in pre-war basements and mid-century houses, and the technicians we send into them are licensed, insured, background-checked and drug-tested. Prices are flat and approved before work starts, and if we get it wrong, we make it right.',
     sharedFaqs: [
       {
         q: 'What will a furnace tune-up cost me in Northside?',

@@ -4,13 +4,13 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'A burned meter socket is one of the likelier reasons for a cut in Hyde Park, and the meter stays out until a licensed electrician rebuilds the owner’s equipment and, nearly always, an inspector approves it. Census figures place about half the homes here before 1940. Those prewar houses tend to hide sockets that have cooked slowly for generations, original panels and grounding nobody has touched since it went in. Our electrician pins down the cause, and you okay a written number before work.',
   emergencyParagraph:
-    'Lose the service and the furnace or air conditioner quits, the sump pump with it, and costs grow by the day. Keep clear of a meter box hanging loose. Ring 911 and Duke Energy Ohio about a wire lying down. Most calls in Hyde Park get an electrician the same day, weekends included.',
+    'Lose the service and the furnace or air conditioner quits, the sump pump with it, and costs grow by the day. While you wait, keep clear of a meter box hanging loose, and if a wire is lying down, ring 911 and Duke Energy Ohio about it. Most calls in Hyde Park get an electrician the same day, weekends included.',
   commonIntro:
     'Most disconnections we see in Hyde Park, in old houses and apartment buildings alike, come down to one of these:',
   localFaqs: [
     {
       q: 'Can a condo building in Hyde Park with a shared meter bank be reconnected?',
-      a: 'It can, after repair and inspection. Many condo buildings mount every owner’s meter in a row on one exterior wall, and altering that row or the facade may require the board to agree first. Owners bring it to the board or manager. With approval in hand we rebuild the scorched position or feeder and arrange inspection.',
+      a: 'It can, after repair and inspection. Many condo buildings mount every owner’s meter in a row on one exterior wall, and because altering that row or the facade may require the board to agree first, owners bring it to the board or manager. With approval in hand we rebuild the scorched position or feeder and arrange inspection.',
     },
     {
       q: 'Who inspects the repair before power is restored in Hyde Park?',
@@ -33,7 +33,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Hyde Park',
-        body: 'In a dark house, what helps is an exact diagnosis, so we go over the service from the roof bracket and weatherhead to the ground rod, with the riser, conductors, socket and panel in between. The result says plainly what we are fixing and which permit covers it. Prewar houses here often fail more than one item at once, and quoting the whole picture beats a second outage. Bonding and grounding are corrected to present code as part of the work. Our inspection request goes in at booking. When the meter is set, breakers are closed one after another, and you keep a short written list of weak spots.',
+        body: 'In a dark house, what helps is an exact diagnosis, so we go over the service from the roof bracket and weatherhead to the ground rod, with the riser, conductors, socket and panel in between. The result says plainly what we are fixing and which permit covers it. Prewar houses here often fail more than one item at once, and quoting the whole picture beats a second outage later. As part of the work, bonding and grounding are corrected to present code, and our inspection request goes in at booking so the inspector is already lined up. When the meter is set, breakers are closed one after another, and you keep a short written list of weak spots.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Hyde Park',
@@ -50,7 +50,7 @@ export const hydePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does disconnection repair cost in Hyde Park?',
-        a: 'Expect the number to follow the damage. Rebuilding one scorched socket on a prewar house is a modest job; replacing a full service is a big one. Once we have traced it, you receive one flat figure on paper and sign before anything starts. Utility charges come separately from them. Qualifying homeowners can finance.',
+        a: 'Expect the number to follow the damage. Rebuilding one scorched socket on a prewar house is a modest job, while replacing a full service is a big one. Once we have traced it, you receive one flat figure on paper and sign before anything starts. Any utility charges come separately from ours, and qualifying homeowners can finance.',
       },
       {
         q: 'How long until the power comes back on in Hyde Park?',

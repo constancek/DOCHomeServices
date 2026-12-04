@@ -8,7 +8,7 @@ export const daytonKy: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I change the porch light on Sixth Avenue in Dayton?',
-      a: 'Sixth Avenue falls inside the city’s local historic district, and exterior changes there go before the Board of Architectural Review. A new lantern on the street face of the house may need its look, so we check with the city first. Replacing a bulb in the existing lantern is another matter entirely.',
+      a: 'Yes, though a new fixture may need a check with the city first. Sixth Avenue falls inside the city’s local historic district, where exterior changes go before the Board of Architectural Review, and a new lantern on the street face of the house may need its look approved, so we check with the city before it goes up. Replacing a bulb in the existing lantern is another matter entirely.',
     },
     {
       q: 'Why does my old porch light in Dayton keep flickering?',
@@ -27,7 +27,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Dayton',
-        body: 'On older houses in Dayton, the porch lantern carries most of the load, along with whatever hangs at the kitchen door. Those run on house current, as do coach lights and any motion-sensing floodlight. Out back, a 12-volt transformer powers stake-mounted path markers, riser lights on the steps, uplights under a tree and lights for a deck or patio. Every piece outdoors must hold a wet-location listing, since an indoor fixture hung on a porch corrodes inside a couple of winters. We fit LED. If a porch lantern dies, try a bulb, then the switch and the breaker.',
+        body: 'On older houses in Dayton, the porch lantern carries most of the load, along with whatever hangs at the kitchen door. Those run on house current, as do coach lights and any motion-sensing floodlight. Out back, the low-voltage side takes over: a 12-volt transformer powers stake-mounted path markers, riser lights on the steps, uplights under a tree and lights for a deck or patio. Every piece outdoors, on either system, must hold a wet-location listing, since an indoor fixture hung on a porch corrodes inside a couple of winters, and everything we fit is LED. If a porch lantern dies, try a bulb first, then the switch and the breaker.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Dayton',
@@ -35,7 +35,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Dayton',
-        body: 'Old porch wiring often needs repair before a new lantern goes up, and we test it first. Exterior runs get burial-rated cable, gel-filled splices and GFCI protection to cope with roughly 100 nights a year at or below freezing (NOAA normals). Trenching, an added circuit and any switch inside get priced up front. We handle the permit where one is needed.',
+        body: 'Old porch wiring often needs repair before a new lantern goes up, so we test it first. Once the lantern has sound wiring behind it, exterior runs get burial-rated cable, gel-filled splices and GFCI protection to cope with roughly 100 nights a year at or below freezing (NOAA normals). Trenching, an added circuit and any switch inside get priced up front, and we handle the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Outdoor Lighting',
@@ -52,7 +52,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'Do I need low-voltage or line-voltage lighting at my house in Dayton?',
-        a: 'Line-voltage covers anything bolted to the building, like porch lanterns, coach lights and floodlights. Low-voltage belongs among the beds and walks, with markers, uplights and well lights drawing from a transformer. It costs less to operate and poses less shock risk if someone digs. Plenty of houses mix both.',
+        a: 'Line-voltage covers anything bolted to the building, like porch lanterns, coach lights and floodlights. Low-voltage belongs among the beds and walks, with markers, uplights and well lights drawing from a transformer, and it costs less to operate and poses less shock risk if someone digs. Since each suits a different part of the property, plenty of houses mix both.',
       },
     ],
   },

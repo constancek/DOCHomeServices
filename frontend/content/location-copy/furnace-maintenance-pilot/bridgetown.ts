@@ -27,15 +27,15 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Bridgetown',
-        body: 'Bridgetown has many houses from the 1950s and early 60s, with the furnace in a basement near where the original one stood. The visit: a dirty filter swapped out, the blower wheel cleaned of dust and the motor checked, the thermostat run through a heat call. Electrical connections tightened. The high limit, flame sensor and pressure switch tested one at a time. Then fire: igniter, burners and flame watched, and a light into the heat exchanger looking for cracks. The flue pipe gets traced to the chimney, joint by joint. A full heating cycle closes it, about an hour in all. Repairs only after your yes.',
+        body: 'Bridgetown has many houses from the 1950s and early 60s, with the furnace in a basement near where the original one stood. The visit starts with a dirty filter swapped out, the blower wheel cleaned of dust and the motor checked, and the thermostat run through a heat call. We tighten the electrical connections and test the high limit, flame sensor and pressure switch one at a time. Then we fire it, watching the igniter, burners and flame, and shine a light into the heat exchanger looking for cracks. The flue pipe gets traced to the chimney, joint by joint, and a full heating cycle closes the visit, about an hour in all. Any repairs happen only after your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book a fall visit if no one can say when the furnace was last serviced, if you’re new to the house, if burning dust is still in the air several days into the season, if there’s a new clank or whine, or if the burners light and quit quickly. Pass on it if the furnace had a tune-up last fall and acts normal. A furnace that isn’t heating needs Furnace Repair. Once we’ve found a crack in the heat exchanger, put the money aside for replacement. Boiler and heat pump owners should book those services. Change dirty filters yourself and keep the registers clear.',
+        body: 'Book a fall visit if no one can say when the furnace was last serviced, if you’re new to the house, if burning dust is still in the air several days into the season, if there’s a new clank or whine, or if the burners light and quit quickly. Pass on it if the furnace had a tune-up last fall and acts normal. Maintenance is for a furnace that still runs, so one that isn’t heating needs Furnace Repair instead, and once we’ve found a crack in the heat exchanger, the money is better put aside for replacement. Boiler and heat pump owners should book those services, since the checks are different. Between visits, change dirty filters yourself and keep the registers clear.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Bridgetown',
-        body: 'Bridgetown leans heavily toward gas, so the burner compartment is where most of the visit happens: igniter, flame, flame sensor, the gas line connection, heat exchanger and vent pipe. Some homes here run electric heat instead. An electric furnace gets elements, sequencers and wiring tested and the airflow checked. If the electric heat is a heat pump, we’ll steer you to that service.',
+        body: 'Bridgetown leans heavily toward gas, so the burner compartment is where most of the visit happens: igniter, flame, flame sensor, the gas line connection, heat exchanger and vent pipe. Not every house fits that pattern, though, and some homes here run electric heat instead. With no burner to inspect, an electric furnace gets its elements, sequencers and wiring tested and its airflow checked. If the electric heat turns out to be a heat pump, that is a different machine, and we’ll steer you to that service.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Book Furnace Maintenance With Us',
@@ -52,7 +52,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'What can I do myself to keep my furnace running well?',
-        a: 'Change the filter when it’s grey, keep floor registers and return grilles uncovered, and fit new thermostat batteries. Don’t stack boxes against the furnace. The burner compartment and the gas valve stay closed to everyone but a licensed technician. Call us if something new shows up.',
+        a: 'Change the filter when it’s gray, keep floor registers and return grilles uncovered, and fit new thermostat batteries. Leave space around the furnace too, rather than stacking boxes against it. The burner compartment and the gas valve stay closed to everyone but a licensed technician, so if something new shows up beyond those simple jobs, call us.',
       },
     ],
   },

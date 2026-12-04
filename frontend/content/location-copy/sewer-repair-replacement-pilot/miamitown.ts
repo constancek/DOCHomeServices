@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'In Miamitown, a broken sewer line is usually a landlord’s call, because four in five households rent and most units sit in apartment buildings of five or more, by Census figures. One failed pipe backs up every unit feeding it. The community by the Great Miami mixes pre-war buildings, about a third of the stock, with complexes from the 1980s and 1990s. It serves owners and managers, plus tenants, who start by telling management. The owner watches the camera recording and approves a written flat rate before excavation.',
+    'In Miamitown, a broken sewer line is usually a landlord’s call, because four in five households rent and most units sit in apartment buildings of five or more, by Census figures. In buildings like those, one failed pipe backs up every unit feeding it. The community by the Great Miami mixes pre-war buildings, about a third of the stock, with complexes from the 1980s and 1990s. We work for owners and managers, and tenants who spot trouble start by telling management. Before any excavation, the owner watches the camera recording and approves a written flat rate.',
   emergencyParagraph:
-    'In Miamitown, sewage rising in a ground-floor apartment puts the youngest residents, and older or ill tenants with weaker immunity, at most risk, so they should stay out of the affected rooms. Neighbors who share the pipe can help by holding off on showers and laundry. Most sewer calls get a plumber on site the same day, weekends no exception.',
+    'In Miamitown, sewage rising in a ground-floor apartment puts the youngest residents, and older or ill tenants with weaker immunity, at most risk, so they should stay out of the affected rooms. Neighbors who share the pipe can help by holding off on showers and laundry, since water they send down the shared line can back up into that apartment. Most sewer calls get a plumber on site the same day, weekends no exception.',
   commonIntro:
     'Whether a building in Miamitown is pre-war or from the 1980s, these are the complaints its owner usually forwards to us.',
   localFaqs: [
     {
       q: 'As a tenant in Miamitown, who should arrange a sewer line repair?',
-      a: 'Management should. Put the problem in writing with dates and the units affected. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied plumbing fixtures in good and safe working order. We repair the pipe, not the lease, so scheduling runs through the owner or property manager.',
+      a: 'Management should. Put the problem in writing with dates and the units affected, since Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep supplied plumbing fixtures in good and safe working order and your note puts the owner on record. We repair the pipe, not the lease, so scheduling runs through the owner or property manager.',
     },
     {
       q: 'Can a Great Miami River flood harm a sewer line in Miamitown?',
@@ -50,7 +50,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'How is sewer work priced for an apartment building in Miamitown?',
-        a: 'By the camera findings and the amount of pipe involved, so phone figures aren’t something we give. The owner receives one flat written rate and approves it before work begins. Because sewer jobs can run large, owners can finance them after a quick application, on terms sized to the project.',
+        a: 'It’s priced by the camera findings and the amount of pipe involved, which is why we don’t give figures over the phone. Once the line has been seen, the owner receives one flat written rate and approves it before work begins. Because sewer jobs can run large, owners can also finance them after a quick application, on terms sized to the project.',
       },
       {
         q: 'Do tree roots really break sewer lines under buildings in Miamitown?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage, about two in three homes date from before 1940, according to Census figures, and 1938 is the median year built. Behind the plaster of a house that age you may find knob-and-tube or cloth-covered wire without a ground, plus outlets later owners spliced onto whichever circuit was handiest. Two-families and small apartment buildings are common, and plenty are rented. Our meter goes on before any quote, you’ll hear it if the wiring holds up, and the scope and flat price are on paper before plaster comes off.',
+    'In Carthage, about two in three homes date from before 1940, according to Census figures, and 1938 is the median year built. Behind the plaster of a house that age you may find knob-and-tube or cloth-covered wire without a ground, plus outlets later owners spliced onto whichever circuit was handiest. Two-families and small apartment buildings are common here, and plenty are rented, so the person calling us is often a landlord weighing old wiring across more than one unit. Our meter goes on before any quote, you’ll hear it if the wiring holds up, and the scope and flat price are on paper before plaster comes off.',
   commonIntro:
     'In the prewar houses and two-families of Carthage, wiring that is due for replacement usually tells you with one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const carthage: LocationServiceCopy = {
     },
     {
       q: 'Who arranges the rewire on a rented two-family in Carthage?',
-      a: 'The owner. Ohio’s ORC 5321.04(A)(4) says a landlord has to keep supplied electrical fixtures in good and safe working order. Tenants should put the problem in a dated note to the landlord and keep a copy. Leases aren’t our business, so whoever owns the building books us and signs off on the price.',
+      a: 'The owner arranges it, because Ohio’s ORC 5321.04(A)(4) says a landlord has to keep supplied electrical fixtures in good and safe working order. Tenants should put the problem in a dated note to the landlord and keep a copy, which leaves a clear record of when the owner was told. Leases aren’t our business, so whoever owns the building books us and signs off on the price.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Carthage',
-        body: 'We price the readings, not the age of the house. A partial job in a two-family might be one unit, a kitchen pulled onto separate circuits, a handful of runs that keep failing, or grounded receptacles replacing the two-slot ones. When the original wire fills the whole house, or knob-and-tube appears floor after floor, a whole-house quote sits beside the partial one, and it covers breaker swaps, rebalanced circuits and more panel room where it’s short. You decide. Before you call, look for a GFCI with its button out and press it. A fuse box sitting over healthy wiring may just need a new panel.',
+        body: 'We price the readings, not the age of the house. A partial job in a two-family might be one unit, a kitchen pulled onto separate circuits, a handful of runs that keep failing, or grounded receptacles replacing the two-slot ones. When the original wire fills the whole house, or knob-and-tube appears floor after floor, a whole-house quote sits beside the partial one, and it covers breaker swaps, rebalanced circuits and more panel room where it’s short. You decide which to do. The readings can also point to a smaller fix, since a fuse box sitting over healthy wiring may just need a new panel. And if a few outlets have gone dead, look for a GFCI with its button out and press it before you call.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Carthage',
